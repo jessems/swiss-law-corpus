@@ -1,0 +1,601 @@
+---
+jurisdiction: "CH"
+sr: "0.814.021.3"
+eli: "https://fedlex.data.admin.ch/eli/cc/2003/455"
+title: "Änderung des Montrealer Protokolls über Stoffe, die zu einem Abbau der Ozonschicht führen, vom 17. September 1997"
+lang: "de"
+version: "2002-11-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/455/20021126/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-455-20021126-de-pdf-a.pdf"
+format: "pdf"
+---
+
+0.814.021.3
+
+Übersetzung1
+
+Änderung des Montrealer Protokolls
+über Stoffe, die zu einem Abbau der Ozonschicht führen
+Abgeschlossen in Montreal am 17. September 1997
+Von der Bundesversammlung genehmigt am 6. Juni 20022
+Ratifikationsurkunde von der Schweiz hinterlegt am 28. August 2002
+In Kraft getreten für die Schweiz am 26. November 2002
+
+(Stand am 9. September 2003)
+
+Art. 1
+
+Änderung
+
+A. Artikel 4 Absatz 1quater
+Nach Artikel 4 Absatz 1ter des Protokolls3 wird folgender Absatz eingefügt:
+1quater. Innerhalb eines Jahres nach Inkrafttreten dieses Absatzes verbietet jede Vertragspartei die Einfuhr des geregelten Stoffes in Anlage E aus jedem Staat, der nicht
+Vertragspartei des Protokolls ist.
+B. Artikel 4 Absatz 2quater
+Nach Artikel 4 Absatz 2ter des Protokolls wird folgender Absatz eingefügt:
+2quater. Vom Ablauf eines Jahres nach Inkrafttreten dieses Absatzes an verbietet jede
+Vertragspartei die Ausfuhr des geregelten Stoffes in Anlage E in jeden Staat, der
+nicht Vertragspartei des Protokolls ist.
+C. Artikel 4 Absätze 5 bis 7
+In Artikel 4 Absätze 5 bis 7 des Protokolls werden die Worte und Gruppe II der Anlage C durch folgende Worte ersetzt: , Gruppe II der Anlage C und Anlage E
+D. Artikel 4 Absatz 8
+In Artikel 4 Absatz 8 des Protokolls werden die Worte Artikel 2G durch folgende
+Worte ersetzt: Artikel 2G und 2H
+E. Artikel 4A
+
+Regelung des Handels mit den Vertragsparteien
+
+Folgender Artikel wird als Artikel 4A in das Protokoll eingefügt:
+1. Ist eine Vertragspartei, obwohl sie alle durchführbaren Schritte zur Erfüllung
+ihrer Verpflichtung aus dem Protokoll unternommen hat, nach Ablauf der für sie
+AS 2003 3288; BBl 2002 947
+1
+Der französische Originaltext findet sich unter der gleichen Nummer in der
+entsprechenden Ausgabe dieser Sammlung.
+2
+AS 2003 3287
+3
+SR 0.814.021
+
+1
+
+0.814.021.3
+
+Schutz des ökologischen Gleichgewichts
+
+geltenden Auslauffrist für einen geregelten Stoff nicht in der Lage, die Produktion
+dieses Stoffes für den nationalen Verbrauch ausser für die Erfüllung von Zwecken,
+die von den Vertragsparteien einvernehmlich als wesentlich erachtet worden sind,
+einzustellen, so verbietet sie die Ausfuhr gebrauchter, wiederverwerteter und zurückgewonnener Mengen dieses Stoffes, sofern die Ausfuhr nicht zum Zweck der
+Vernichtung geschieht.
+2. Absatz 1 dieses Artikels gilt unbeschadet der Wirkungsweise des Artikels 11 des
+Übereinkommens und des nach Artikel 8 des Protokolls entwickelten Nichteinhaltungsverfahrens.
+F. Artikel 4B
+
+Lizenzerteilung
+
+Folgender Artikel wird als Artikel 4B in das Protokoll eingefügt:
+1. Jede Vertragspartei richtet bis zum 1. Januar 2000 oder innerhalb von drei Monaten ab dem Zeitpunkt, zu dem dieser Artikel für sie in Kraft tritt, je nachdem welcher Zeitpunkt der spätere ist, ein System zur Lizenzerteilung für die Einfuhr und
+Ausfuhr von neuen, gebrauchten, wiederverwerteten und zurückgewonnenen geregelten Stoffen der Anlagen A–E ein und setzt es um.
+2. Ungeachtet des Absatzes 1 dieses Artikels kann jede der in Artikel 5 Absatz 1
+bezeichneten Vertragsparteien, die sich nicht in der Lage sieht, ein System zur
+Lizenzerteilung für die Einfuhr und Ausfuhr von geregelten Stoffen der Anlagen C
+und E einzurichten und umzusetzen, solche Massnahmen bis 1. Januar 2005 beziehungsweise 1. Januar 2002 hinausschieben.
+3. Innerhalb von drei Monaten ab dem Zeitpunkt der Einführung ihres Systems zur
+Lizenzerteilung berichtet jede Vertragspartei dem Sekretariat über die Einrichtung
+und die Wirkungsweise des Systems.
+4. Das Sekretariat erstellt in regelmässigen Abständen eine Liste der Vertragsparteien, die ihm über ihre Systeme zur Lizenzerteilung berichtet haben, und übermittelt sie allen Vertragsparteien; das Sekretariat übersendet diese Angaben an den
+Durchführungsausschuss zur Prüfung und zur Abgabe geeigneter Empfehlungen an
+die Vertragsparteien.
+Art. 2
+
+Verhältnis zur Änderung 1992
+
+Kein Staat oder keine Organisation der regionalen Wirschaftsintegration kann eine
+Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde zu dieser Änderung
+hinterlegen, ohne eine solche Urkunde zu der auf der vierten Tagung der Vertragsparteien am 25. November 1992 in Kopenhagen angenommenen Änderung zuvor
+hinterlegt zu haben oder gleichzeitig zu hinterlegen.
+Art. 3
+
+Inkrafttreten
+
+1. Diese Änderung tritt am 1. Januar 1999 in Kraft, sofern mindestens zwanzig
+Ratifikations-, Annahme- oder Genehmigungsurkunden zu der Änderung von Staaten oder Organisationen der regionalen Wirtschaftsintegration hinterlegt sind, die
+Vertragsparteien des Montrealer Protokolls über Stoffe, die zu einem Abbau der
+2
+
+Stoffe, die zu einem Abbau der Ozonschicht führen – Änd. von 1997 des Prot.
+
+0.814.021.3
+
+Ozonschicht führen, sind. Ist diese Bedingung bis zu dem genannten Tag nicht erfüllt, so tritt die Änderung am neunzigsten Tag nach dem Zeitpunkt in Kraft, zu dem
+sie erfüllt worden ist.
+2. Für die Zwecke des Absatzes 1 zählt eine von einer Organisation der regionalen
+Wirtschaftsintegration hinterlegte Urkunde nicht als zusätzliche Urkunde zu den von
+den Mitgliedstaaten der betreffenden Organisation hinterlegten Urkunden.
+3. Nach Inkrafttreten dieser Änderung gemäss Absatz 1 tritt sie für jede andere
+Vertragspartei des Protokolls am neunzigsten Tag nach dem Zeitpunkt der Hinterlegung ihrer Ratifikations-, Annahme- oder Genehmigungsurkunde in Kraft.
+(Es folgen die Unterschriften)
+
+3
+
+0.814.021.3
+
+Schutz des ökologischen Gleichgewichts
+
+Geltungsbereich der Änderung am 28. Juli 2003
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+In-Kraft-Treten
+
+Ägypten
+Antigua und Barbuda
+Argentinien
+Aserbaidschan
+Australien
+Bahrain
+Bangladesch
+Barbados
+Bolivien
+Bulgarien
+Burkina Faso
+Burundi
+Chile
+Deutschland
+Dschibuti
+El Salvador
+Estland
+Europäische Gemeinschaft
+(EG/EU/EWG)
+Finnland
+Gabun
+Georgien
+Grenada
+Guatemala
+Guinea-Bissau
+Guyana
+Haiti
+Indien
+Iran
+Island
+Israel
+Italien
+Japan
+Jemen
+Jordanien
+Kanada
+Kap Verde
+Kenia
+Kirgisistan
+Kolumbien
+Komoren
+Kongo (Brazzaville)
+Korea (Nord-)
+
+20. Juli
+2000
+10. Februar
+2000
+15. Februar
+2001
+28. September 2000
+5. Januar
+1999
+13. März
+2001
+27. Juli
+2001
+10. Dezember 2002 B
+12. April
+1999 B
+24. November 1999
+11. November 2002
+18. Oktober
+2001
+17. Juni
+1998
+5. Januar
+1999
+30. Juli
+1999 B
+8. Dezember 2000 B
+11. April
+2003 B
+
+18. Oktober 2000
+10. Mai
+2000
+16. Mai
+2001
+27. Dezember 2000
+10. November 1999
+11. Juni
+2001
+25. Oktober 2001
+10. März
+2003
+10. November 1999
+22. Februar
+2000
+9. Februar
+2003
+16. Januar
+2002
+10. November 1999
+10. November 1999
+10. November 1999
+8. März
+2001
+10. Juli
+2003
+
+17. November 2000
+18. Juni
+2001
+4. Dezember 2000 B
+12. Juli
+2000 B
+20. Mai
+1999 B
+21. Januar
+2002 B
+12. November 2002 B
+23. Juli
+1999
+29. März
+2000 B
+3. März
+2003 B
+17. Oktober
+2001
+8. Februar
+2000
+28. Mai
+2003
+1. Mai
+2001
+30. August
+2002
+23. April
+2001 B
+3. Februar
+1999
+27. März
+1998
+31. Juli
+2001 B
+12. Juli
+2000
+13. Mai
+2003
+16. Juni
+2003 B
+2. Dezember 2002 B
+19. Oktober
+2001 B
+13. Dezember 2001 B
+
+15. Februar
+2001
+16. September 2001
+4. März
+2001
+10. Oktober 2000
+10. November 1999
+21. April
+2002
+10. Februar
+2003
+10. November 1999
+27. Juni
+2000
+1. Juni
+2003
+15. Januar
+2002
+8. Mai
+2000
+26. August
+2003
+30. Juli
+2001
+28. November 2002
+22. Juli
+2001
+10. November 1999
+10. November 1999
+29. Oktober 2001
+10. Oktober 2000
+11. August
+2003
+14. September 2003
+2. März
+2003
+17. Januar
+2002
+13. März
+2002
+
+4
+
+Stoffe, die zu einem Abbau der Ozonschicht führen – Änd. von 1997 des Prot.
+
+0.814.021.3
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+In-Kraft-Treten
+
+Korea (Süd-)
+Kroatien
+Kuwait
+Lettland
+Libanon
+Luxemburg
+Madagaskar
+Malaysia
+Malediven
+Mali
+Marshallinseln
+Mauritius
+Mazedonien
+Mikronesien
+Monaco
+Mongolei
+Neuseeland
+Tokelau
+Niederlande
+Niger
+Nigeria
+Norwegen
+Österreich
+Palau
+Panama
+Paraguay
+Polen
+Rumänien
+Salomoninseln
+Samoa
+São Tomé und Príncipe
+Schweden
+Schweiz
+Senegal
+Seychellen
+Sierra Leone
+Singapur
+Slowakei
+Slowenien
+Somalia
+Spanien
+Sri Lanka
+St. Kitts und Nevis
+St. Lucia
+Syrien
+
+19. August
+1998
+8. September 2000
+13. Juni
+2003 B
+14. Juni
+2002
+31. Juli
+2000 B
+8. Februar
+1999
+16. Januar
+2002 B
+26. Oktober
+2001
+27. September 2001
+7. März
+2003
+27. Januar
+2003 B
+24. März
+2003
+31. August
+1999 B
+27. November 2001 B
+26. Juli
+2001
+28. März
+2002
+3. Juni
+1999
+3. Juni
+1999
+21. Februar
+2000
+8. Oktober
+1999
+27. September 2001
+30. Dezember 1998
+7. August
+2000
+29. Mai
+2001 B
+5. März
+1999
+27. April
+2001
+6. Dezember 1999
+21. Mai
+2001
+17. August
+1999 B
+4. Oktober
+2001
+19. November 2001 B
+12. Juli
+1999
+28. August
+2002
+12. August
+1999 B
+26. August
+2002 B
+29. August
+2001 B
+22. September 2000 B
+3. November 1999
+15. November 1999
+1. August
+2001 B
+11. Mai
+1999
+20. August
+1999 B
+25. Februar
+1999
+24. August
+1999 B
+30. November 1999 B
+
+10. November 1999
+7. Dezember 2000
+11. September 2003
+12. September 2002
+29. Oktober 2000
+10. November 1999
+16. April
+2002
+24. Januar
+2002
+26. Dezember 2001
+5. Juni
+2003
+27. April
+2003
+22. Juni
+2003
+29. November 1999
+25. Februar
+2002
+24. Oktober 2001
+26. Juni
+2002
+10. November 1999
+10. November 1999
+21. Mai
+2000
+6. Januar
+2000
+26. Dezember 2001
+10. November 1999
+5. November 2000
+27. August
+2001
+10. November 1999
+26. Juli
+2001
+5. März
+2000
+19. August
+2001
+15. November 1999
+2. Januar
+2002
+17. Februar
+2002
+10. November 1999
+26. November 2002
+10. November 1999
+24. November 2002
+27. November 2001
+21. Dezember 2000
+1. Februar
+2000
+13. Februar
+2000
+30. Oktober 2001
+10. November 1999
+18. November 1999
+10. November 1999
+22. November 1999
+28. Februar
+2000
+5
+
+0.814.021.3
+
+Schutz des ökologischen Gleichgewichts
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+In-Kraft-Treten
+
+Tansania
+Thailand
+Togo
+Trinidad und Tobago
+Tschad
+Tschechische Republik
+Tunesien
+Tuvalu
+Uganda
+Ungarn
+Uruguay
+Venezuela
+Vereinigtes Königreich
+Zypern
+
+6. Dezember 2002
+23. Juni
+2003
+26. November 2001
+10. Juni
+1999
+30. Mai
+2001
+5. November 1999
+19. Oktober
+1999
+31. August
+2000
+23. November 1999 B
+26. Juli
+1999
+16. Februar
+2000 B
+13. Mai
+2002
+12. Oktober
+2001
+2. Juni
+2003
+
+6. März
+2003
+22. September 2003
+24. Februar
+2002
+10. November 1999
+28. August
+2001
+3. Februar
+2000
+17. Januar
+2000
+29. November 2000
+21. Februar
+2000
+10. November 1999
+16. Mai
+2000
+11. August
+2002
+10. Januar
+2002
+31. August
+2003
+
+6
