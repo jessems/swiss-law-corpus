@@ -4,33 +4,34 @@ sr: "910.181"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519"
 title: "Verordnung des WBF vom 22. September 1997 über die biologische Landwirtschaft"
 lang: "de"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2519_2519_2519-20020101-de-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519/20030101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2519_2519_2519-20030101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 910.181
 Verordnung des EVD
 über die biologische Landwirtschaft
-vom 22. September 1997 (Stand am 12. Februar 2002)
+vom 22. September 1997 (Stand am 24. Dezember 2002)
 
 Das Eidgenössische Volkswirtschaftsdepartement,
-gestützt auf die Artikel 11 Absatz 2, 12 Absatz 2, 18 Buchstaben b, c und d und 23
+gestützt auf die Artikel 11 Absatz 2, 18 Buchstaben b, c und d, 23 und 24a
 der Verordnung vom 22. September 19971 über die biologische Landwirtschaft
 und die Kennzeichnung biologisch produzierter Erzeugnisse und Lebensmittel
 (Bio-Verordnung),
-im Einvernehmen mit dem Eidgenössischen Departement des Innern,
+im Einvernehmen mit dem Eidgenössischen Departement des Innern,2
 verordnet:
 
-1. Abschnitt: Allgemeine Bestimmungen2
-Art. 1
+1. Abschnitt: Allgemeine Bestimmungen3
+Art. 14
 
-Pflanzenbehandlungsmittel
+Pflanzenschutzmittel
 
-Die Pflanzenbehandlungsmittel nach Anhang 1 sind in der biologischen Landwirtschaft zugelassen.
+Die Pflanzenschutzmittel nach Anhang 1 sind in der biologischen Landwirtschaft
+zugelassen.
 Art. 2
 
-Dünger3
+Dünger5
 
 Die Dünger und diesen gleichgestellte Erzeugnisse nach Anhang 2 sind in der biologischen Landwirtschaft zugelassen.
 Art. 3
@@ -45,20 +46,20 @@ Anhang 3 sind bei der Aufbereitung von Lebensmitteln nach Artikel 1 der Bio-Vero
 2
 
 Für die Aufbereitung von Wein gelten die allgemeinen Bestimmungen der Lebensmittelgesetzgebung.
-Art. 4
-
-Länderliste
-
-Biologische Erzeugnisse aus Ländern, die mit den entsprechenden Spezifikationen
-in Anhang 4 aufgeführt sind, dürfen als biologisch gekennzeichnet vermarktet werden.
 
 AS 1997 2519
 1
 SR 910.18
 2
+Fassung gemäss Ziff. I der V des EVD vom 25. Nov. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 4292).
+3
 Eingefügt durch Ziff. I der V des EVD, im Einvernehmen mit dem EDI, vom 7. Nov.
 2001, in Kraft seit 1. Jan. 2002 (AS 2002 228).
-3
+4
+Fassung gemäss Ziff. I der V des EVD vom 25. Nov. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 4292).
+5
 Ausdruck gemäss Ziff. I der V des EVD vom 13. März 2001 (AS 2001 1322). Diese Änd.
 ist im gesamten Erlass berücksichtigt.
 
@@ -66,9 +67,15 @@ ist im gesamten Erlass berücksichtigt.
 
 910.181
 
-Art. 4a4
+Art. 4
 
 Landwirtschaft
+
+Länderliste
+
+Biologische Erzeugnisse aus Ländern, die mit den entsprechenden Spezifikationen
+in Anhang 4 aufgeführt sind, dürfen als biologisch gekennzeichnet vermarktet werden.
+Art. 4a6
 
 Gattungsspezifische Anforderungen an die biologische
 Nutztierhaltung
@@ -81,21 +88,21 @@ haltung gelten die Bestimmungen nach Anhang 5.
 Die Anforderungen an den Laufhof und den Aussenklimabereich sowie weitere
 Vorschriften für die Unterbringung bei den verschiedenen Tierarten sind in Anhang
 6 festgelegt.
-Art. 4b5
+Art. 4b7
 
 Futtermittel
 
-Die Futtermittel sowie deren Ausgangsprodukte, Einzelkomponenten und Zusatzstoffe nach der Verordnung des EVD vom 10. Juni 19996 über die Produktion und
+Die Futtermittel sowie deren Ausgangsprodukte, Einzelkomponenten und Zusatzstoffe nach der Verordnung des EVD vom 10. Juni 19998 über die Produktion und
 das Inverkehrbringen von Futtermitteln, Zusatzstoffen für die Tierernährung, Silierungszusätzen und Diätfuttermitteln (Futtermittelbuch-Verordnung, FMBV), die die
 zusätzlichen Anforderungen nach Anhang 7 erfüllen, sind in der biologischen Nutztierhaltung zugelassen.
-Art. 4c7
+Art. 4c9
 
 Reinigungs- und Desinfektionsmittel
 
 Die Reinigungs- und Desinfektionsmittel nach Anhang 8 sind in der biologischen
 Nutztierhaltung zugelassen.
 
-2. Abschnitt:8
+2. Abschnitt:10
 Bestimmungen an die Bienenhaltung und Imkereierzeugnisse
 Art. 5
 
@@ -103,19 +110,12 @@ Landwirtschaftliche Nutzfläche
 
 Imkereibetriebe dürfen ihre Erzeugnisse auch dann als biologische Erzeugnisse
 kennzeichnen, wenn sie über keine landwirtschaftliche Nutzfläche verfügen.
-Art. 6
 
-Gesamtbetrieblichkeit
-
-1 Unterhält ein Betreiber mehrere Bienenstände in demselben Gebiet, so müssen alle
-
-Einheiten die Anforderungen dieser Verordnung erfüllen.
-
-4
-5
 6
 7
 8
+9
+10
 
 2
 
@@ -131,8 +131,15 @@ Eingefügt durch Ziff. I der V des EVD, im Einvernehmen mit dem EDI, vom 7. Nov.
 
 Biologische Landwirtschaft – V des EVD
 
+Art. 6
+
 910.181
 
+Gesamtbetrieblichkeit
+
+1 Unterhält ein Betreiber mehrere Bienenstände in demselben Gebiet, so müssen alle
+
+Einheiten die Anforderungen dieser Verordnung erfüllen.
 2 Einzelne Bienenstände können an Standorten gehalten werden, welche die Anfor-
 
 derungen nach Artikel 9 nicht erfüllen, sofern die übrigen Bestimmungen erfüllt
@@ -180,18 +187,19 @@ nicht entsprechen, deren landwirtschaftliche Pflege jedoch den ökologischen
 Leistungsnachweis des Bundes erfüllen und welche die biologische Qualität
 der Imkereierzeugnisse nicht nennenswert beeinträchtigen.
 
-b.
-
-Der Bienenstock muss sich in ausreichender Entfernung von möglichen
-nicht-landwirtschaftlichen Verschmutzungsquellen, wie z. B. städtischen
-Gebieten, Autobahnen, Industriegebieten, Abfalldeponien, Abfallverbrennungsanlagen usw., befinden. Die Zertifizierungsstelle legt Massnahmen
-fest, welche die Einhaltung dieser Anforderung gewährleisten. Die Bestim3
+3
 
 910.181
 
 Landwirtschaft
 
-mungen dieses Buchstabens gelten nicht für Gebiete, in denen keine Pflanzenblüte stattfindet; sie gelten auch nicht während der Ruhezeit der Bienenvölker.
+b.
+
+Der Bienenstock muss sich in ausreichender Entfernung von möglichen
+nicht-landwirtschaftlichen Verschmutzungsquellen, wie z. B. städtischen
+Gebieten, Autobahnen, Industriegebieten, Abfalldeponien, Abfallverbrennungsanlagen usw., befinden. Die Zertifizierungsstelle legt Massnahmen
+fest, welche die Einhaltung dieser Anforderung gewährleisten. Die Bestimmungen dieses Buchstabens gelten nicht für Gebiete, in denen keine Pflanzenblüte stattfindet; sie gelten auch nicht während der Ruhezeit der Bienenvölker.
+
 c.
 
 Der Standort muss genug natürliche Quellen an Nektar, Honigtau und Pollen
@@ -223,7 +231,7 @@ der Standort des Bienenstocks;
 
 b.
 
-Angaben zur Identifizierung der Bienenvölker (gemäss Tierseuchenverordnung vom 27. Juni 19959 – Bestandeskontrolle der Bienenvölker);
+Angaben zur Identifizierung der Bienenvölker (gemäss Tierseuchenverordnung vom 27. Juni 199511 – Bestandeskontrolle der Bienenvölker);
 
 c.
 
@@ -243,11 +251,7 @@ Honig- und Pollenvorräte für die Überwinterung in den Brutwaben belassen werd
 2 Künstliche Fütterung des Bienenvolks ist zulässig, wenn die vom Volk eingela-
 
 gerten Vorräte nicht ausreichen. Für die künstliche Fütterung ist biologisch erzeugter Honig, vorzugsweise aus derselben biologischen Bienenhaltungseinheit, zu verwenden.
-3 Mit Zustimmung des Bundesamtes für Landwirtschaft kann für die künstliche Füt-
-
-terung anstelle von biologisch erzeugtem Honig biologisch erzeugter Zuckersirup
-oder biologisch erzeugter Futterteig verwendet werden, insbesondere wenn eine Kristallisierung des Honigs auf Grund der klimatischen Verhältnisse (z. B. infolge Bildung von Melizitosehonig) dies erfordert.
-9
+11
 
 4
 
@@ -257,6 +261,10 @@ Biologische Landwirtschaft – V des EVD
 
 910.181
 
+3 Mit Zustimmung des Bundesamtes für Landwirtschaft kann für die künstliche Füt-
+
+terung anstelle von biologisch erzeugtem Honig biologisch erzeugter Zuckersirup
+oder biologisch erzeugter Futterteig verwendet werden, insbesondere wenn eine Kristallisierung des Honigs auf Grund der klimatischen Verhältnisse (z. B. infolge Bildung von Melizitosehonig) dies erfordert.
 4 Künstliche Fütterung ist nur zwischen der letzten Honigernte und 15 Tage vor dem
 Beginn der nächsten Nektar- oder Honigtautrachtzeit zulässig.
 5 Die künstliche Fütterung ist im Bienenstockverzeichnis mit folgenden Angaben
@@ -290,7 +298,7 @@ Tierärztliche Behandlung
 
 1 Erkrankte und infizierte Bienenvölker sind unverzüglich nach der Tierseuchenver-
 
-ordnung vom 27. Juni 199510 zu behandeln; erforderlichenfalls sind sie in ein Isolierhaus zu überführen.
+ordnung vom 27. Juni 199512 zu behandeln; erforderlichenfalls sind sie in ein Isolierhaus zu überführen.
 2 Es dürfen nur Tierarzneimittel verwendet werden, die vom Schweizerischen Heil-
 
 mittelinstitut zugelassen sind. Ausgenommen davon sind Ameisensäure, Milchsäure,
@@ -302,13 +310,8 @@ möopathische Erzeugnisse verwendet werden, ausser mit diesen Mitteln könne ein
 Krankheit oder Seuche, welche die Bienenvölker existenziell bedroht, tatsächlich
 oder voraussichtlich nicht wirksam getilgt werden. Behandlungen mit chemischsynthetischen allopathischen Tierarzneimitteln dürfen nur angewendet werden, wenn
 sie unabdingbar sind und durch einen Tierarzt verschrieben werden.
-4 Wird eine Behandlung mit chemisch-synthetischen allopathischen Tierarzneimit-
 
-teln durchgeführt, so sind die betreffenden Bienenvölker während des Behandlungszeitraums in Isolierbienenstöcke zu überführen, und das gesamte Wachs ist durch
-Wachs zu ersetzen, das den Bedingungen dieser Verordnung entspricht. Anschliessend gilt für diese Bienenvölker der Umstellungszeitraum von einem Jahr. Diese
-Bestimmung gilt nicht bei einer Behandlung mit Ameisensäure, Milchsäure, Essig-
-
-10
+12
 
 SR 916.401
 
@@ -318,7 +321,9 @@ SR 916.401
 
 Landwirtschaft
 
-säure und Oxalsäure sowie den Substanzen Menthol, Thymol, Eukalyptol und
+4 Wird eine Behandlung mit chemisch-synthetischen allopathischen Tierarzneimitteln durchgeführt, so sind die betreffenden Bienenvölker während des Behandlungszeitraums in Isolierbienenstöcke zu überführen, und das gesamte Wachs ist durch
+Wachs zu ersetzen, das den Bedingungen dieser Verordnung entspricht. Anschliessend gilt für diese Bienenvölker der Umstellungszeitraum von einem Jahr. Diese
+Bestimmung gilt nicht bei einer Behandlung mit Ameisensäure, Milchsäure, Essigsäure und Oxalsäure sowie den Substanzen Menthol, Thymol, Eukalyptol und
 Kampfer zur Bekämpfung der Varroatose.
 5 Müssen
 
@@ -356,14 +361,19 @@ Massnahmen zur Erfüllung dieser Anforderung sind aufzuzeichnen.
 im Bienenstockverzeichnis zu vermerken.
 
 Art. 16
+1 Die
 
 Eigenschaften der Bienenstöcke und des bei der Bienenzucht
 verwendeten Materials
 
-1 Die
-
 Bienenstöcke müssen hauptsächlich aus natürlichen Materialien bestehen,
 welche die Umwelt oder die Imkereierzeugnisse nicht kontaminieren können.
+
+6
+
+Biologische Landwirtschaft – V des EVD
+
+910.181
 
 2 In den Bienenstöcken dürfen, ausser zur Krankheits- und Seuchenbekämpfung, nur
 
@@ -372,13 +382,6 @@ natürliche Substanzen wie Propolis, Wachs und Pflanzenöle verwendet werden.
 
 sprache mit der Zertifizierungsstelle kann insbesondere im Fall neuer Einrichtungen
 oder während des Umstellungszeitraums, wenn Wachs aus biologischer Bienenzucht
-
-6
-
-Biologische Landwirtschaft – V des EVD
-
-910.181
-
 auf dem Markt nicht erhältlich ist, Wachs, das nicht von biologischen Einheiten
 stammt, verwendet werden.
 4 Waben, die Brut enthalten, dürfen nicht zur Honiggewinnung verwendet werden.
@@ -392,24 +395,49 @@ Säuberung und Desinfizierung von Materialien, Gebäuden, Einrichtungen,
 Werkzeug und Erzeugnissen, die in der Bienenzucht verwendet werden, sind nur die
 in Anhang 8 genannten geeigneten Stoffe zulässig.
 
-3. Abschnitt:11 Schlussbestimmungen
-Art. 17
+2a. Abschnitt:13 Kontrollbescheinigung für Einfuhren
+Art. 16a
 
-Übergangsbestimmung zur Änderung vom 7. November 2001
+Ausstellung der Kontrollbescheinigung
 
-Bis zum 31. Dezember 2002 können in Absprache mit der Zertifizierungsstelle Zuckersirup und Honig, die nicht biologisch erzeugt wurden, für die künstliche Fütterung verwendet werden. Voraussetzung ist, dass nachweislich kein biologisch erzeugtes Futter erhältlich war.
-Art. 1812
+1 Die Kontrollbescheinigung muss ausgestellt werden von:
 
-Inkrafttreten
+a.
 
-Diese Verordnung tritt am 1. Januar 1998 in Kraft.
+der Behörde oder Zertifizierungsstelle nach Anhang 4 für Einfuhren nach
+Artikel 23 der Bio-Verordnung;
 
-11
-12
+b.
 
-Eingefügt durch Ziff. I der V des EVD, im Einvernehmen mit dem EDI, vom 7. Nov.
-2001, in Kraft seit 1. Jan. 2002 (AS 2002 228).
-Ursprünglich Art. 5.
+der Behörde oder Zertifizierungsstelle des Exporteurs im Ursprungsland für
+Einfuhren nach Artikel 24 der Bio-Verordnung.
+
+2 Die Behörde oder Zertifizierungsstelle nach Absatz 1 muss vor der Ausstellung der
+Kontrollbescheinigung:
+
+a.
+
+alle Kontrollunterlagen und Beförderungs- und Handelspapiere des betreffenden Produktes geprüft haben;
+
+b.
+
+eine Warenuntersuchung der betreffenden Sendung vorgenommen haben
+oder eine ausdrückliche Erklärung des Exporteurs erhalten haben, aus der
+hervorgeht, dass die Sendung gemäss den Bestimmungen der BioVerordnung oder der Verordnung (EWG) Nr. 2092/91 des Rates vom
+24. Juni 199114 über den ökologischen Landbau und die entsprechende
+Kennzeichnung der landwirtschaftlichen Erzeugnisse und Lebensmittel
+(EWG-Verordnung) produziert und aufbereitet worden ist.
+
+3 Sie bestätigt mit der Erklärung in Feld 15 der Kontrollbescheinigung, dass das be-
+
+treffende Produkt gemäss den Bestimmungen der Bio-Verordnung oder der EWGVerordnung produziert worden ist.
+
+13
+14
+
+Eingefügt durch Ziff. I der V des EVD vom 25. Nov. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 4292).
+ABl. L 198 vom 22.7.1991, S. 1.
 
 7
 
@@ -417,19 +445,175 @@ Ursprünglich Art. 5.
 
 Landwirtschaft
 
-Anhang 113
+4 Bei Frischprodukten kann eine einzige Kontrollbescheinigung für alle Sendungen
+einer Kalenderwoche, basierend auf den Lieferscheinen, ausgestellt werden (Sammelbescheinigung). Die Sammelbescheinigung muss innerhalb von 14 Tagen nach
+der letzten Sendung der entsprechenden Kalenderwoche beim Importeur sein.
+
+Art. 16b
+
+Bestätigung der Einzelermächtigung
+
+1 Für Einfuhren nach Artikel 23 der Bio-Verordnung aus einem EG-Mitgliedstaat,
+
+denen in der EG eine Einzelermächtigung zugrunde liegt, muss Feld 16 durch die
+zuständige EG-Behörde, die diese Einzelermächtigung ausgestellt hat, ausgefüllt
+sein.
+2 Das Feld 16 muss nicht ausgefüllt werden, wenn:
+
+a.
+
+der Importeur seiner Zertifizierungsstelle eine gültige, vom Bundesamt für
+Landwirtschaft ausgestellte Einzelermächtigung im Original vorlegt;
+
+b.
+
+das Bundesamt für Landwirtschaft der Zertifizierungsstelle des Importeurs
+direkt einen Nachweis zugestellt hat, wonach für die betreffende Sendung
+eine Einzelermächtigung vorhanden ist.
+
+3 Der Nachweis nach Absatz 2 Buchstabe b muss folgende Angaben enthalten:
+
+a.
+
+Nummer der Einzelermächtigung und Datum des Ablaufs der Ermächtigung;
+
+b.
+
+Name und Adresse des Importeurs;
+
+c.
+
+Ursprungsland;
+
+d.
+
+Name und Adresse der Behörde oder Zertifizierungsstelle im Ausland;
+
+e.
+
+Bezeichnungen der betreffenden Produkte.
+
+Art. 16c
+
+Anforderungen an die Kontrollbescheinigung
+
+1 Die Kontrollbescheinigung muss gemäss den Vorgaben nach Anhang 9 Teil A oder
+
+gemäss Anhang 1 der Verordnung (EWG) Nr. 1788/2001 vom 7. September 200115
+und in Deutsch, Französisch, Italienisch oder Englisch erstellt sein.
+2 Nachträgliche Änderungen müssen durch die ausstellende Behörde oder Zertifizie-
+
+rungsstelle beglaubigt werden.
+3 Die Kontrollbescheinigung ist in einem einzigen Original zu erstellen. Der erste
+
+Empfänger oder der Importeur können zur Information der Zertifizierungsstelle eine
+Kopie anfertigen. Jede Kopie muss mit dem Aufdruck «KOPIE» oder «DUPLIKAT»
+versehen sein.
+Art. 16d
+
+Prüfung der Kontrollbescheinigung und der Sendung
+
+1 Für jede Sendung muss der Importeur die Kontrollbescheinigung seiner Zertifizie-
+
+rungsstelle oder, im Fall einer Fleischeinfuhr, dem Grenztierarzt vorlegen. Diese
+prüfen die Sendung und füllen Feld 17 der Kontrollbescheinigung aus.
+
+15
+
+8
+
+ABl. L 243 vom 13.9.2001, S. 3.
+
+Biologische Landwirtschaft – V des EVD
+
+910.181
+
+2 Nach Annahme der Sendung bestätigt der erste Empfänger mit der Erklärung in
+
+Feld 18 der Kontrollbescheinigung, dass er die Annahme der Sendung gemäss Anhang 1 Abschnitt B Ziffer 3 der Bio-Verordnung vorgenommen hat. Anschliessend
+sendet er das Original an den in Feld 11 der Kontrollbescheinigung genannten Importeur. Der Importeur muss die Kontrollbescheinigung mindestens zwei Jahre lang
+aufbewahren.
+Art. 16e
+
+Aufbereitung einer Sendung vor der Verzollung
+
+Soll eine Sendung vor der Verzollung einer oder mehreren Aufbereitungen im Sinne
+von Artikel 4 Buchstabe c der Bio-Verordnung unterworfen werden, so muss vor der
+ersten Aufbereitung das Verfahren nach Artikel 16d Absatz 1 abgeschlossen sein.
+Art. 16f
+
+Aufteilung einer Sendung vor der Verzollung
+
+1 Soll eine Sendung vor der Verzollung in mehrere Partien aufgeteilt werden, so
+
+muss vor der Aufteilung das Verfahren nach Artikel 16d Absatz 1 abgeschlossen
+sein.
+2 Für jede der Partien, die sich aus der Aufteilung ergeben, muss der Zertifizierungs-
+
+stelle des Importeurs zusätzlich eine Teilkontrollbescheinigung vorgelegt werden.
+3 Die Teilkontrollbescheinigung muss gemäss den Vorgaben nach Anhang 9 Teil B
+
+erstellt sein.
+4 Die zuständige Zertifizierungsstelle des Importeurs bestätigt mit der Erklärung in
+Feld 14, dass sich die Teilkontrollbescheinigung auf die in Feld 3 genannte Kontrollbescheinigung bezieht.
+5 Eine Kopie jeder Teilkontrollbescheinigung wird zusammen mit dem Original der
+
+Kontrollbescheinigung vom Importeur aufbewahrt. Sie muss mit dem Aufdruck
+«KOPIE» oder «DUPLIKAT» versehen sein.
+6 Nach der Aufteilung begleiten die Originale der Teilkontrollbescheinigungen die
+
+jeweiligen Partien und werden der Zertifizierungsstelle des Empfängers vorgelegt.
+7 Nach Annahme einer Partie bestätigt der Empfänger dieser Partie mit der Erklärung in Feld 15 der Teilkontrollbescheinigung, dass die Annahme der Lieferung gemäss Anhang 1 Abschnitt B Ziffer 3 der Bio-Verordnung erfolgt ist. Er muss die
+Teilkontrollbescheinigung mindestens zwei Jahre lang aufbewahren.
+
+9
+
+910.181
+
+Landwirtschaft
+
+3. Abschnitt:16 Schlussbestimmungen
+Art. 17
+
+Übergangsbestimmung zur Änderung vom 7. November 2001
+
+Bis zum 31. Dezember 2002 können in Absprache mit der Zertifizierungsstelle Zuckersirup und Honig, die nicht biologisch erzeugt wurden, für die künstliche Fütterung verwendet werden. Voraussetzung ist, dass nachweislich kein biologisch erzeugtes Futter erhältlich war.
+Art. 1817
+
+Inkrafttreten
+
+Diese Verordnung tritt am 1. Januar 1998 in Kraft.
+
+16
+17
+
+10
+
+Eingefügt durch Ziff. I der V des EVD, im Einvernehmen mit dem EDI, vom 7. Nov.
+2001, in Kraft seit 1. Jan. 2002 (AS 2002 228).
+Ursprünglich Art. 5.
+
+Biologische Landwirtschaft – V des EVD
+
+910.181
+
+Anhang 118
 (Art. 1)
 
-Zugelassene Schädlingsbekämpfungsmittel
+Zugelassene Pflanzenschutzmittel
 1. Biologische und biotechnische Massnahmen
-– Insektenabwehr mit Fallen und/oder Dispensern mit naturidentischen Pheromonen wie z. B. die Verwirrungstechnik, Markierungspheromone
+–
+
+Insektenabwehr mit Fallen und/oder Dispensern mit naturidentischen Pheromonen wie z. B. die Verwirrungstechnik, Markierungspheromone
+
 –
 
 Repellents pflanzlicher und tierischer Herkunft
 
 –
 
-natürliche Feinde wie z. B. Schlupfwespen, Raubmilben, Raubwanzen, Gallmücken, Marienkäfer, Nematoden
+natürliche Feinde wie z. B. Schlupfwespen, Raubmilben, Raubwanzen,
+Gallmücken, Marienkäfer, Nematoden
 
 –
 
@@ -438,17 +622,26 @@ natürliche Mikroorganismen wie z.B. Bacillus thuringiensis, Granulosis virus un
 –
 
 mechanische Abwehrmittel wie z. B. Kulturschutznetze, Schneckenzäune,
-beleimte Kunststoff-Fallen, Leimringe
-
-–
-
-...
+beleimte Kunststoff-Fallen, Leimringe.
 
 2. Präparate gegen Pilzkrankheiten (Fungizide)
-– Schwefelpräparate
 –
 
 anorganische Kupferpräparate
+Kupfer in Form von Kupferhydroxid, Kupferoxichlorid, (dreibasischem)
+Kupfersulfat, Kupferoxid
+– Jahreshöchstmenge von 4 kg Kupfer-Metall je ha
+– Weinbau: Jahreshöchstmenge von 6 kg Kupfer-Metall je ha. Innert 5
+aufeinander folgender Jahre maximal 20 kg Kupfer-Metall je ha; die
+Bilanzierung erfolgt ab dem 1. Januar 2002
+
+–
+
+Schwefelpräparate
+
+–
+
+Kaliumpermanganat, nur bei Obstbäumen und Reben
 
 –
 
@@ -466,12 +659,17 @@ Pflanzliche Öle wie z. B. Minzöl, Pinienöl, Kümmelöl, Fenchelöl
 
 Seifenpräparate
 
-3. Präparate gegen tierische Schädlinge (Insektizide, Akarizide)
-– Schwefelpräparate
+3. Präparate gegen tierische Schädlinge (Insektizide, Akarizide, Molluskizide)
 
-13
+18
 
-8
+–
+
+Eisen-(III)-Orthophosphat
+
+–
+
+Schwefelpräparate
 
 –
 
@@ -484,6 +682,14 @@ Pyrethrine (Extrakte von Chrysanthemum cinerariaefolium)
 –
 
 Quassia-Extrakt
+Fassung gemäss Ziff. II Abs. 1 der V des EVD vom 25. Nov. 2002, in Kraft seit 1. Jan.
+2003 (AS 2002 4292).
+
+11
+
+910.181
+
+Landwirtschaft
 
 –
 
@@ -500,19 +706,16 @@ Paraffinöl
 –
 
 Mineralöle (nur in Ausnahmefällen wie z. B. bei Befall durch San-JoséSchildlaus)
-Bereinigt gemäss Ziff. I der V des EVD vom 7. Dez. 1998 (AS 1999 292) und Ziff. II der
-V des EVD vom 23. Aug. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2508).
-
-Biologische Landwirtschaft – V des EVD
 
 –
-
-910.181
 
 Seifenpräparate
 
 4. Wundverschlussmittel im Obst-, Wein- und Zierpflanzenanbau
-– Pflanzliche Wachse und Öle
+–
+
+Pflanzliche Wachse und Öle
+
 –
 
 Bienenwachs
@@ -526,23 +729,26 @@ Tonerdepräparate
 Kalkpräparate
 
 5. Beistoffe
-– Hilfsmittel zur Effizienzsteigerung wie z. B. Kiefernharzöle, Paraffinöle
-6. Erzeugnisse zur Bekämpfung von Schädlingen oder Erkrankungen in
-Stallungen und Haltungseinrichtungen
 –
+
+Hilfsmittel zur Effizienzsteigerung wie z. B. Kiefernharzöle, Paraffinöle
+
+6. Erzeugnisse zur Bekämpfung von Schädlingen oder Erkrankungen
+in Stallungen und Haltungseinrichtungen
+–
+
+12
 
 Rodentizide
 
-9
-
 910.181
 
-Landwirtschaft
+Biologische Landwirtschaft – V des EVD
 
-Anhang 214
+Anhang 219
 (Art. 2)
 
-Zugelassene Dünger 15
+Zugelassene Dünger 20
 Bezeichnung
 
 Beschreibung; Anforderungen an die Zusammensetzung;
@@ -571,11 +777,9 @@ usw.)
 Calcium- und Magnesiumcarbonat
 (z. B. Magnesiumkalk, Magnesiumkalksteinmehl, Dolomit usw.)
 
-14
+19
 
-15
-
-10
+20
 
 Bereinigt gemäss Ziff. I der V des EVD vom 7. Dez. 1998 (AS 1999 292), I Abs. 1 der V
 des EVD vom 14. Dez. 2000 (AS 2001 252), Art. 9 der Düngerbuch-Verordnung des
@@ -584,9 +788,9 @@ EVD vom 28. Febr. 2001(SR 916.171.1) und Ziff. I der V des EVD vom 13. März 200
 Die Bestimmungen der Stoffverordnung vom 9. Juni 1986 (SR 814.013), der DüngerVerordnung vom 10. Jan. 2001 (SR 916.171) und der Düngerbuch-Verordnung vom 28.
 Febr. 2001 (SR 916.171.1) bleiben vorbehalten.
 
-910.181
+13
 
-Biologische Landwirtschaft – V des EVD
+910.181
 
 Bezeichnung
 
@@ -600,6 +804,8 @@ Aufbereitete Tonmineralien
 (z. B. Perlit, Vermiculit usw.)
 Gesteinsmehle (z. B. Quarzmehl,
 Basaltmehl, Tonerdemehl usw.)
+
+Landwirtschaft
 
 Beschreibung; Anforderungen an die Zusammensetzung;
 Verwendungsvorschriften
@@ -623,13 +829,15 @@ kompostierter Stallmist*
 Flüssige tierische Exkremente (Gülle,
 Verwendung nach kontrollierter FermenJauche)*
 tation und/oder geeigneter Verdünnung.
-oder aus anaerober Fermentation bei der
 Kompostierte oder fermentierte
-Biogasproduktion entstanden. Nur
+oder aus anaerober Fermentation bei der
 Haushaltabfälle∗
-pflanzliche und tierische Abfälle. Aus geschlossenen und überwachten Sammelsystemen. Höchstgehalt der Trockenmasse
-in mg/kg: Cadmium: 0,7; Kupfer: 70;
-Nickel: 25; Blei: 45; Zink: 200; Quecksilber: 0,4; Chrom (insgesamt): 70;
+Biogasproduktion entstanden. Nur
+pflanzliche und tierische Abfälle. Aus geschlossenen und überwachten Sammelsystemen. Höchstgehalt der
+Trockenmasse in mg/kg: Cadmium: 0,7;
+Kupfer: 70; Nickel: 25; Blei: 45; Zink:
+200; Quecksilber: 0,4; Chrom
+(insgesamt): 70;
 Chrom (VI): 0**.
 Torf
 Nur für Pflanzenanzucht und Moorbeete.
@@ -638,9 +846,11 @@ Das Ausgangssubstrat darf nur aus den
 nach dieser Liste zulässigen Stoffen bestehen und muss kompostiert werden.
 Exkremente von Würmern (Wurmkompost) und Insekten
 
-11
+14
 
 910.181
+
+Biologische Landwirtschaft – V des EVD
 
 Bezeichnung
 
@@ -671,10 +881,6 @@ Produkte und Nebenprodukte pflanzlichen Ursprungs wie z. B.:
 Schlempe und Schlempeextrakt
 Algen und Algenerzeugnisse*
 
-12
-
-Landwirtschaft
-
 Beschreibung; Anforderungen an die Zusammensetzung;
 Verwendungsvorschriften
 
@@ -702,14 +908,16 @@ c.
 
 Fermentation.
 
-910.181
+15
 
-Biologische Landwirtschaft – V des EVD
+910.181
 
 Bezeichnung
 
 Rindenkompost
 Holzasche
+
+Landwirtschaft
 
 Beschreibung; Anforderungen an die Zusammensetzung;
 Verwendungsvorschriften
@@ -738,22 +946,22 @@ Torfanteil max. 70 Vol. %.
 4. Substrate für die Pilzproduktion
 Für die Pilzerzeugung dürfen Substrate verwendet werden, sofern sich diese ausschliesslich aus folgenden Bestandteilen zusammensetzen:
 4.1 Stallmist und tierische Exkremente Aus Biobetrieben.
-Stallmist von Tieren der Pferdegat- a. Stroh aus biologischem Anbau eintung kann eingesetzt werden,
-setzt.
+Stallmist von Tieren der Pferdegattung kann eingesetzt werden,
 sofern der Halter:
+a. Stroh aus biologischem Anbau einsetzt.
 b. Die Fütterungsrichtlinien der Bio-Verordnung einhält.
 c. Der Zertifizierungsstelle ein Kontrollrecht seiner Pferdehaltung gewährt.
-4.2 Folgende Substrate, die nicht aus Biobetrieben stammen, bis zu einem
+4.2 Folgende Substrate, die nicht aus
+Biobetrieben stammen, bis zu einem
 Anteil von 25 Prozent des Gewichts
 aller Substratbestandteile****, sofern
 dieselben Substrate aus Biobetrieben
 nicht verfügbar sind und sofern der
 Bedarf von der Zertifizierungsstelle
 anerkannt ist:
+16
 
-13
-
-910.181
+Biologische Landwirtschaft – V des EVD
 
 Stallmist
 
@@ -761,11 +969,8 @@ Stallmist
 4.4
 4.5
 4.6
-*
-**
-***
 
-Landwirtschaft
+910.181
 
 Gemisch aus tierischen Exkrementen und
 pflanzlichem Material (Einstreu). Tierarten müssen angegeben werden.
@@ -776,15 +981,19 @@ getrockneter Geflügelmist
 Kompost aus tierischen Exkrementen, Tierarten müssen angegeben werden.
 einschliesslich Geflügelmist und
 kompostierter Stallmist
-Verwendung nach kontrollierter FerFlüssige tierische Exkremente
-(Gülle, Jauche)
+Flüssige tierische Exkremente
+Verwendung nach kontrollierter Fer(Gülle, Jauche)
 mentation und/oder geeigneter Verdünnung.
-Weitere Erzeugnisse landwirtAus Biobetrieben.
-schaftlichen Ursprungs (z.B. Stroh)
+Aus Biobetrieben.
+Weitere Erzeugnisse landwirtschaftlichen Ursprungs (z.B. Stroh)
 Torf, Holz
 Nicht chemisch behandelt.
 Erzeugnisse mineralischen Ursprungs Gemäss Ziffer 2.1 dieses Anhangs.
 Wasser, Erde
+
+*
+**
+***
 
 Bei nachgewiesenem Bedarf
 Nachweisgrenze
@@ -793,25 +1002,31 @@ nur Produkte, die nach Artikel 11 der Dünger-Verordnung vom 10. Jan. 2001 (SR
 **** Berechnet ohne Deckmaterial, vor der Kompostierung und dem Zusatz von
 Wasser
 
-14
+17
 
 910.181
 
-Biologische Landwirtschaft – V des EVD
+Landwirtschaft
 
-Anhang 316
+Anhang 321
 (Art. 3)
 
 Zugelassene Zutaten und Verarbeitungshilfsstoffe
 Einleitung
 In diesem Anhang gelten folgende Definitionen:
 1. Zutaten landwirtschaftlichen Ursprungs:
-a. einzelne landwirtschaftliche Erzeugnisse sowie Erzeugnisse, die daraus unter
+a.
+
+einzelne landwirtschaftliche Erzeugnisse sowie Erzeugnisse, die daraus unter
 Einsatz geeigneter Wasch-, Reinigungs-, thermischer und/oder mechanischer
 und/oder physikalischer Verfahren gewonnen werden, die zu einer Herabsetzung des Feuchtigkeitsgehalts der Erzeugnisse führen;
-b. ferner Erzeugnisse, die aus den unter Buchstabe a genannten Erzeugnissen
-unter Einsatz anderer in der Lebensmittelverarbeitung eingesetzter Verfahren gewonnen werden, sofern diese Erzeugnisse nicht Lebensmittel-zusatzstoffe sind.
-2. Zutaten nichtlandwirtschaftlichen Ursprungs: Zutaten, die nicht zu den Zutaten
+
+b.
+
+ferner Erzeugnisse, die aus den unter Buchstabe a genannten Erzeugnissen
+unter Einsatz anderer in der Lebensmittelverarbeitung eingesetzter Verfahren gewonnen werden, sofern diese Erzeugnisse nicht Lebensmittelzusatzstoffe sind.
+
+2. Zutaten nicht landwirtschaftlichen Ursprungs: Zutaten, die nicht zu den Zutaten
 landwirtschaftlichen Ursprungs, mindestens aber zu einer der folgenden Kategorien
 gehören:
 2.1. Lebensmittelzusatzstoffe einschliesslich Träger dieser Stoffe;
@@ -819,7 +1034,7 @@ gehören:
 2.3. Mikroorganismen, Kulturen;
 2.4. Mineralien (einschliesslich Spurenelemente), Vitamine, Aminosäuren und sonstige stickstoffhaltige Verbindungen.
 
-Teil A
+Teil A:
 Zutaten nicht landwirtschaftlichen Ursprungs
 A.1. Lebensmittelzusatzstoffe, einschliesslich Träger
 Zusatzstoffe zulässig für alle Erzeugnisse
@@ -830,39 +1045,42 @@ Bezeichnung
 
 Bemerkung
 
-E 170
-
-Calciumcarbonat
-
-E 270
-
-Milchsäure
+E 170 Calciumcarbonat
 
 alle zugelassenen Wirkungen ausser
 Färbung
 –
+–
+–
+–
+Antioxidans in Fetten und Ölen
 
-16
+E 270
+E 290
+E 296
+E 300
+E 306
+21
 
-Fassung gemäss Ziff. II der V des EVD vom 23. Aug. 2000 (AS 2000 2508). Bereinigt
-gemäss Ziff. I Abs. 2 der V des EVD vom 14. Dez. 2000 (AS 2001 252) und Ziff. II der
-V des EVD, im Einvernehmen mit dem EDI, vom 7. Nov. 2001, in Kraft seit 1. Jan.
-2002 (AS 2002 228).
+18
 
-15
+Milchsäure
+Kohlendioxid
+Apfelsäure
+Ascorbinsäure
+stark tocopherolhaltige Extrakte
+
+Fassung gemäss Ziff. II Abs. 1 der V des EVD vom 25. Nov. 2002, in Kraft seit 1. Jan.
+2003 (AS 2002 4292).
 
 910.181
 
-Landwirtschaft
+Biologische Landwirtschaft – V des EVD
 
 Bezeichnung
 
 Bemerkung
 
-E 290
-E 296
-E 300
-E 306
 E 322
 E 330
 E 333
@@ -890,10 +1108,6 @@ E 504
 E 516
 E 524
 
-Kohlendioxid
-Apfelsäure
-Ascorbinsäure
-stark tocopherolhaltige Extrakte
 Lecithine
 Citronensäure
 Calciumcitrate
@@ -934,10 +1148,6 @@ Sauerstoff
 –
 –
 –
-Antioxidans in Fetten und Ölen
-–
-–
-–
 –
 –
 –
@@ -966,18 +1176,19 @@ Trennmittel für Kräuter und Gewürze
 –
 –
 
-Aromen: Stoffe und Erzeugnisse nach der Definition in Artikel 15 Absatz 2 Buchstabe a und Absatz 3 der Zusatzstoffverordnung vom 26. Juni 199517
-(ZuV), die nach Artikel 6 Absatz 2 Buchstabe a ZuV als natürlicher Aromastoff oder als Aromaextrakt gekennzeichnet sind.
+Aromen: Stoffe und Erzeugnisse nach der Definition in Anhang 6 Ziffer 24 Buchstaben a und d der Zusatzstoffverordnung vom 27. März 200222 (ZuV),
+die nach Artikel 6 Absatz 4 Buchstabe a ZuV als natürlicher Aromastoff
+oder als Aromaextrakt gekennzeichnet sind.
 
-17
-
-16
+22
 
 SR 817.021.22
 
-Biologische Landwirtschaft – V des EVD
+19
 
 910.181
+
+Landwirtschaft
 
 Zusatzsstoffe zulässig nur für tierische Erzeugnisse
 
@@ -999,7 +1210,8 @@ in Fleischerzeugnissen, sofern nicht
 ausreichend natürliche Quellen vorhanden sind
 in Fleischerzeugnissen, sofern nicht
 ausreichend natürliche Quellen vorhanden sind
--
+–
+–
 
 E 251 Na-Nitrat
 E 252 K-Nitrat
@@ -1020,34 +1232,30 @@ Die normalerweise in der Lebensmittelherstellung verwendeten Kulturen von Mikroo
 A.4. Mineralien (einschliesslich Spurenelemente) und Vitamine
 Diese Stoffe sind insoweit zulässig, als ihre Verwendung in den sie enthaltenden
 Lebensmitteln gesetzlich vorgeschrieben ist.
-Bei Lebensmitteln nach Artikel 183 der Lebensmittelverordnung vom 1. März
-199518 (LMV), denen Mineralien oder Vitamine zugegeben werden, entscheidet das
-Bundesamt für Gesundheit im Rahmen des Bewilligungsverfahrens nach Artikel 168
-LMV, inwieweit diese mit einem Hinweis auf den biologischen Landbau versehen
-werden dürfen. Es hört vorgängig das Bundesamt für Landwirtschaft an.
-18
-
-SR 817.02
-
-17
-
-910.181
-
-Landwirtschaft
-
 A.5. Aminosäuren und sonstige stickstoffhaltige Verbindungen
 Diese Stoffe sind insoweit zulässig, als ihre Verwendung in den sie enthaltenden
 Lebensmitteln gesetzlich vorgeschrieben ist.
 
-Teil B
-Verarbeitungshilfsstoffe und sonstige Erzeugnisse, die bei der
-Verarbeitung biologisch produzierter Zutaten landwirtschaftlichen
+20
+
+910.181
+
+Biologische Landwirtschaft – V des EVD
+
+Teil B:
+Verarbeitungshilfsstoffe und sonstige Erzeugnisse, die bei
+der Verarbeitung biologisch produzierter Zutaten landwirtschaftlichen
 Ursprungs verwendet werden dürfen
-B.1. Direkt eingesetzte Verarbeitungshilfsstoffe und sonstige Erzeugnisse, die
-bei der Verarbeitung biologisch produzierter Zutaten landwirtschaftlichen
+B.1. Direkt eingesetzte Verarbeitungshilfsstoffe und sonstige Erzeugnisse,
+die bei der Verarbeitung biologisch produzierter Zutaten landwirtschaftlichen
 Ursprungs verwendet werden
 Verarbeitungshilfsstoffe zulässig für alle Erzeugnisse
+
+Tabelle 1
+
 Bezeichnung
+
+Bemerkung
 
 Wasser
 Calciumchlorid
@@ -1060,63 +1268,85 @@ Natriumcarbonat
 Zitronensäure
 Natriumhydroxyd
 
-Tabelle 1
-
-Bemerkung
-
+–
 Koagulationsmittel
+–
+–
 Koagulationsmittel
 Koagulationsmittel
 Trocknen von Trauben
 Zuckerherstellung
 Ölherstellung und Stärkehydrolyse
-Zuckerherstellung, Rapsölherstellung
-nur bis 31. März 2002
-Schwefelsäure
+Zuckerherstellung, Rapsölherstellung nur
+bis 31. März 2002
 Zuckerherstellung
+–
+–
+Lösemittel
+Filtrierhilfe
+–
+–
+–
+–
+Schmier-, Trennmittel oder Schaumverhüter
+–
+
+Schwefelsäure
 Kohlendioxid
 Stickstoff
 Ethanol
-Lösemittel
 Gerbsäure
-Filtrierhilfe
 Ovalbumin
 Kasein
 Gelatine
 Fischleim
 Pflanzliche Öle
-Schmier-, Trennmittel oder Schaumverhüter
-Siliciumdioxid als Gel oder kolloidale Lö- sung
+Siliciumdioxid als Gel
+oder kolloidale Lösung
 Aktivkohle
 Talkum
 Bentonit
 Kaolin
 Kieselgur
 Perlit
--
-
-18
-
-910.181
-
-Biologische Landwirtschaft – V des EVD
-
-Bezeichnung
-
-Bemerkung
-
 Haselnussschalen
 Reismehl
 Bienenwachs
 Carnaubawachs
 Isopropanol (Propan-2-ol)
 
+–
+–
+–
+–
+–
+–
+–
+–
 Trennmittel
 Trennmittel
-Im Kristallisationsprozess bei der Zuckerherstellung, bis 31.12.2006
--
+Im Kristallisationsprozess bei der Zuckerherstellung, bis 31. Dezember 2006
+
+21
+
+910.181
+
+Landwirtschaft
+
+Bezeichnung
+
+Bemerkung
 
 Asbestfreie Filtermaterialien
+Natriumhydroxyd
+
+–
+Zuckerherstellung, Ölerzeugung aus Rapssaat (Brassica spp.)
+Nachreifung von Bananen
+Verzögerung der Reifung von Bananen
+
+Ethylen
+Kalialaun (Kalinit)
 
 Zusätzlich für tierische Erzeugnisse zugelassen
 
@@ -1128,15 +1358,16 @@ Bemerkung
 
 Zitronensäure
 Natriumhydroxyd
+Essigsäure
+Milchsäure
 
 Gerinnungshilfsmittel
 pH-Regulierung bei der Ricottaherstellung
 Salzbadregulierung
-Gerinnungshilfsmittel, Salzbadregulierung, pH-Regulierung
+Gerinnungshilfsmittel, Salzbadregulierung,
+pH-Regulierung
 Gerinnungshilfsmittel, Salzbadregulierung
 
-Essigsäure
-Milchsäure
 Fermentiertes Milchserumkonzentrat
 
 B.2. Kulturen von Mikroorganismen und Enzyme
@@ -1146,8 +1377,8 @@ B.3. Nicht direkt eingesetzte Hilfsstoffe und sonstige Erzeugnisse, die bei der
 Verarbeitung biologisch produzierter Zutaten verwendet werden dürfen
 Holz, Späne und Mehle von unbehandelten Hölzern
 Klebstoffe, natürlicher Herkunft
-Natürliche Farbstoffe gemäss
-Art. 164 Abs. 1
+Natürliche Farbstoffe gemäss Art. 164
+Abs. 1 LMV
 Shellack
 Ca- und Mg-Silicat
 Asche
@@ -1164,19 +1395,19 @@ Behandlung von Käserinde
 Zur Kennzeichnung von Eiern, Fleisch und Käse dürfen die in der LMV erlaubten
 Farbstoffe verwendet werden.
 
-19
+22
+
+Biologische Landwirtschaft – V des EVD
 
 910.181
 
-Landwirtschaft
-
-Teil C
-Zutaten landwirtschaftlichen Ursprungs, die nicht biologisch
-erzeugt wurden, einschliesslich wildgesammelte Pflanzen,
-die nicht den Anforderungen der Bio-Verordnung entsprechen
-C.1. Unverarbeitete pflanzliche Erzeugnisse sowie Erzeugnisse,
-die daraus unter Einsatz der Verfahren gemäss Einleitung Ziffer 1 Buchstabe a
-hergestellt werden:
+Teil C:
+Zutaten landwirtschaftlichen Ursprungs, die nicht biologisch erzeugt
+wurden, einschliesslich wildgesammelte Pflanzen, die nicht
+den Anforderungen der Bio-Verordnung entsprechen
+C.1. Unverarbeitete pflanzliche Erzeugnisse sowie Erzeugnisse, die daraus
+unter Einsatz der Verfahren gemäss Einleitung Ziffer 1 Buchstabe a hergestellt
+werden:
 C.1.1. Essbare Früchte, Nüsse und Samen
 Eicheln
 Getrocknete Himbeeren (Rubus idaeus L.)
@@ -1192,7 +1423,7 @@ rosa Pfeffer (Schinus molle L.)
 Saflorblüten (Cartamus tinctoris)
 C.1.3. Verschiedenes
 Algen, einschliesslich Seegras, die für die Herstellung herkömmlicher Lebensmittel
-verwendet werden dürfen
+verwendet werden dürfen.
 C.2. Pflanzliche Erzeugnisse, die unter Einsatz der Verfahren gemäss Einleitung
 Ziffer 1 Buchstabe b hergestellt werden
 C.2.1. Fette und Öle, raffiniert oder nicht, jedoch nicht chemisch verändert,
@@ -1207,14 +1438,14 @@ Saflor (Carthamus tinctorius)
 Sesam (Sesamum indicum)
 Soja (Glycine max)
 C.2.2. Zucker, Stärke, sonstige Erzeugnisse aus Getreide und Knollen
-Rübenzucker, bis 01. April 2003
+Rübenzucker, bis 1. April 2003
 Reispapier
 Reis- und Wachsmaisstärke, nicht chemisch verändert
-20
-
-Biologische Landwirtschaft – V des EVD
+23
 
 910.181
+
+Landwirtschaft
 
 Fruchtzucker
 Oblaten
@@ -1222,50 +1453,23 @@ C.2.3. Verschiedenes
 Erbsenprotein (Pisum ssp.)
 Rum: nur aus Rohrzuckersaft
 Kirsch
-C.3. Unverarbeitete tierische Erzeugnisse sowie Erzeugnisse,
-die daraus unter Einsatz der Verfahren gemäss Einleitung Ziffer 1 Buchstabe a
-hergestellt werden
-Honig bis 30. Juni 2002
+C.3. Unverarbeitete tierische Erzeugnisse sowie Erzeugnisse, die daraus
+unter Einsatz der Verfahren gemäss Einleitung Ziffer 1 Buchstabe a hergestellt
+werden
 Essbare Meereslebewesen, nicht aus Aquakultur, die für die Herstellung herkömmlicher Lebensmittel verwendet werden dürfen.
+Naturdärme, nur bis 1. April 2004
 C.4. Tierische Erzeugnisse, die unter Einsatz der Verfahren gemäss Einleitung
 Ziffer 1 Buchstabe b hergestellt werden
 Gelatine
 Molkenpulver
-Übergangsbestimmungen für Anhang 3 Teil C vom 14. Dezember 200019
-Folgende Produkte dürfen bis zum 25. März 2001 noch verwendet werden:
-Acerola
-Bockshornklee
-Kaschunuss
-Papaja
-Pinienkerne
-Allerleigewürz (Pimenta dioica)
-Ingwer (Zingiber officinale)
-Kardamom (Fructus cardamomi)
-Nelke (Syzygium aromaticum)
-Zimt (Cinnamonmum zeylanicum)
-Curry, zusammengesetzt aus:
-Koriander (Coriandrum sativum)
-Senf (Sinapis alba)
-Fenchel (Foeniculum vulgare)
-Ingwer (Zingiber officinale)
-Fette und Öle, raffiniert oder nicht, jedoch nicht chemisch verändert, aus Pflanzen
-mit Ausnahme von:
-Palmen (Elaeis guineensis)
-Raps (Brassica napus, rapa)
-Saflor (Carthamus tinctorius)
-Sesam (Sesamum indicum)
-Soja (Glycine max)
-19
 
-AS 2001 252
+24
 
-21
+Biologische Landwirtschaft – V des EVD
 
 910.181
 
-Landwirtschaft
-
-Anhang 420
+Anhang 423
 (Art. 4)
 
 Länderliste
@@ -1298,9 +1502,7 @@ Befristung der Aufnahme: Bis zum 30. Juni 2003.
 
 Australien
 
-20
-
-22
+23
 
 1.
 
@@ -1320,11 +1522,14 @@ Zertifizierungsstellen:
 Agriculture, Fisheries and Forestry)
 
 Fassung gemäss Ziff. I Abs. 3 der V des EVD vom 14. Dez. 2000 (AS 2001 252).
-Bereinigt gemäss Ziff. I der V des EVD vom 13. März 2001 (AS 2001 1322) und Ziff. II
-der V des EVD, im Einvernehmen mit dem EDI, vom 7. Nov. 2001, in Kraft seit 1. Jan.
-2002 (AS 2002 228).
+Bereinigt gemäss Ziff. I der V des EVD vom 13. März 2001 (AS 2001 1322), Ziff. II
+der V des EVD, im Einvernehmen mit dem EDI, vom 7. Nov. 2001 (AS 2002 228) und
+Ziff. II Abs. 2 der V des EVD vom 25. Nov. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 4292).
 
-Biologische Landwirtschaft – V des EVD
+25
+
+910.181
 
 –
 –
@@ -1334,7 +1539,7 @@ Biologische Landwirtschaft – V des EVD
 –
 4.
 
-910.181
+Landwirtschaft
 
 Bio-dynamic Research Institute (BDRI)
 Biological Farmers of Australia (BFA)
@@ -1370,6 +1575,9 @@ Plant Protection and Inspection Services (PPIS).
 Befristung der Aufnahme: Bis zum 30. Juni 2003.
 
 EU-Mitgliedstaaten
+
+26
+
 1.
 
 Produkte:
@@ -1386,21 +1594,19 @@ Buchstabe b müssen in der EU erzeugt oder in die EU eingeführt worden
 sein:
 a. aus der Schweiz; oder
 
-23
-
-910.181
-
-Landwirtschaft
+Biologische Landwirtschaft – V des EVD
 
 b.
 
+c.
+
+910.181
+
 aus einem nach Artikel 11 Absatz 1 der Verordnung (EWG) Nr.
-2092/9121 anerkannten Drittland, sofern diese Anerkennung für das betreffende Erzeugnis gilt; oder
+2092/9124 anerkannten Drittland, sofern diese Anerkennung für das betreffende Erzeugnis gilt; oder
 aus einem Drittland, sofern ein EU-Mitgliedstaat nach Artikel 11 Absatz 6 der Verordnung (EWG) Nr. 2092/91 anerkannt hat, dass das betreffende Erzeugnis in diesem Land unter den Bedingungen produziert
 und kontrolliert wurde, die der Verordnung Nr. 2092/91 gleichwertig
 sind.
-
-c.
 
 3.
 
@@ -1409,7 +1615,52 @@ Nach Artikel 15 der Verordnung (EWG) Nr. 2092/91 vorgesehene Kontrollstellen ode
 
 4.
 
-Befristung der Aufnahme: Bis zum 31. Dezember 2002.
+Befristung der Aufnahme: Bis zum 31. Dezember 2003.
+
+Neuseeland
+
+24
+
+1.
+
+Produkte:
+a. Pflanzliche Erzeugnisse sowie Tiere und nicht verarbeitete tierische Erzeugnisse im Sinne von Artikel 1 Absatz 1 Buchstabe a der BioVerordnung vom 22. September 1997, ausser Tieren und tierischen Erzeugnissen, die Hinweise auf die Umstellung auf die biologische
+Landwirtschaft tragen oder tragen sollen;
+b. Verarbeitete, für den menschlichen Verzehr bestimmte pflanzliche und
+tierische Agrarerzeugnisse im Sinne von Artikel 1 Absatz 1 Buchstabe
+b der Bio-Verordnung vom 22. September 1997, ausser tierischen Erzeugnissen, die Hinweise auf die Umstellung auf die biologische
+Landwirtschaft tragen oder tragen sollen, respektive deren Verarbeitungsprodukte.
+
+2.
+
+Herkunft: Die Erzeugnisse unter Punkt 1 Buchstabe a und die aus ökologischem Landbau stammenden Bestandteile der Erzeugnisse unter Punkt 1
+Buchstabe b müssen in Neuseeland erzeugt oder nach Neuseeland eingeführt
+worden sein:
+a. aus der Schweiz; oder
+b. aus einem nach diesem Anhang anerkannten Drittland.
+
+3.
+
+Zertifizierungsstellen:
+– BIO-GRO New Zealand
+– Certenz.
+
+4.
+
+Kontrollbescheinigungserteilende Stelle: New Zealand Ministry of Agriculture and Forestry (MAF).
+
+5.
+
+Befristung der Aufnahme: 31. Dezember 2003.
+
+Zu beziehen bei der Schweiz. Zentrale für Handelsförderung OSEC,
+Stampfenbachstr. 85, 8006 Zürich.
+
+27
+
+910.181
+
+Landwirtschaft
 
 Tschechische Republik
 1.
@@ -1435,9 +1686,7 @@ Befristung der Aufnahme: Bis zum 30. Juni 2003.
 
 Ungarn
 
-21
-
-24
+28
 
 1.
 
@@ -1455,13 +1704,6 @@ in Ungarn erzeugt oder nach Ungarn eingeführt worden sein:
 a. aus der Schweiz; oder
 b. aus einem nach diesem Anhang anerkannten Drittland.
 
-Zu beziehen bei der Schweiz. Zentrale für Handelsförderung OSEC,
-Stampfenbachstr. 85, 8006 Zürich.
-
-Biologische Landwirtschaft – V des EVD
-
-910.181
-
 3.
 
 Zertifizierungsstellen:
@@ -1473,17 +1715,15 @@ KHT
 
 Befristung der Aufnahme: Bis zum 30. Juni 2003.
 
-25
+Biologische Landwirtschaft – V des EVD
 
 910.181
 
-Landwirtschaft
-
-Anhang 522
+Anhang 525
 (Art. 4a Abs. 1)
 
 Gattungsspezifische Anforderungen an die Nutztierhaltung
-Es sind die Anforderungen der RAUS-Verordnung vom 7. Dezember 199823 zu erfüllen.
+Es sind die Anforderungen der RAUS-Verordnung vom 7. Dezember 199826 zu erfüllen.
 
 1
 11
@@ -1531,9 +1771,7 @@ werden.
 Geflügel
 1.
 
-22
-23
-
+25
 26
 
 Die Stallungen für Geflügel müssen folgende Mindestanforderungen erfüllen:
@@ -1545,14 +1783,13 @@ Eingefügt durch Ziff. II der V des EVD vom 23. Aug. 2000, in Kraft seit 1. Jan.
 (AS 2000 2508).
 SR 910.132.5
 
-Biologische Landwirtschaft – V des EVD
-
-b.
-c.
-
-d.
+29
 
 910.181
+
+Landwirtschaft
+
+b.
 
 bei Perlhühnern müssen mindestens 20 cm Sitzstangen pro Tier zur
 Verfügung stehen;
@@ -1566,6 +1803,9 @@ jeder Geflügelstall beherbergt maximal
 2500 Gänse oder Truten;
 im Rahmen der Fleischerzeugung beträgt die Gesamtnutzfläche der Geflügelhäuser je Produktionseinheit maximal 1600 m2.
 
+c.
+
+d.
 2.
 
 Die Besatzdichte im Stall beträgt bei Legehennen maximal 5 Tiere pro m2
@@ -1606,6 +1846,8 @@ Teich oder einem See, wenn die klimatischen Bedingungen dies gestatten.
 
 2
 
+30
+
 Fütterung
 1.
 
@@ -1623,7 +1865,7 @@ Der Anteil nicht biologisch erzeugter Futterkomponenten kann von 20 auf
 35 Prozent der gesamten Futterration von Schweinen, gemessen an der
 Trockensubstanz, erhöht werden, sofern Molkereiabfälle verwendet werden.
 
-27
+Biologische Landwirtschaft – V des EVD
 
 910.181
 
@@ -1642,72 +1884,69 @@ Punkt 58 (Bindemittel, Fliesshilfsstoffe und Gerinnungshilfsstoffe), Punkt 5
 (bestimmte Erzeugnisse für die Tierernährung und Verarbeitungshilfsstoffe
 für die Futtermittelherstellung) genannten Erzeugnisse für die in Bezug auf
 die vorgenannten Kategorien genannten Zwecke verwendet werden.
+
+7.
+
 Futtermittel, Futtermittel-Ausgangserzeugnisse, Mischfuttermittel, Futtermittelzusatzstoffe, Verarbeitungshilfsstoffe für die Futtermittelherstellung und
 bestimmte Erzeugnisse für die Tierernährung dürfen nicht unter Verwendung von gentechnisch veränderte Organismen oder von deren Derivaten
 hergestellt worden sein oder solche enthalten.
 
-7.
-
-28
-
-Landwirtschaft
+31
 
 910.181
 
-Biologische Landwirtschaft – V des EVD
+Landwirtschaft
 
-Anhang 624
+Anhang 627
 (Art. 4a Abs. 2)
 
 Anforderungen an den Laufhof und den Aussenklimabereich
-1.
-
-Laufhof für Tiere der Rindergattung (Milch- und
-Fleischproduktion)
-
-Die Anforderungen nach Anhang 2 Ziffer 1 der RAUS-Verordnung vom 7. Dezember 199825 sind einzuhalten.
-
-2.
+1. Laufhof für Tiere der Rindergattung (Milch- und Fleischproduktion)
+Die Anforderungen nach Anhang 2 Ziffer 1 der RAUS-Verordnung vom
+7. Dezember 199828 sind einzuhalten.
+2. Laufhof für Tiere der Pferdegattung, Schafe und Ziegen
 Tiere
 
-Laufhof für Tiere der Pferdegattung, für Schafe und Ziegen
-Gesamtfläche (siehe Anmerkung)
+Gesamtfläche
+(siehe Anmerkung)
 mindestens ... m2/Tier
 
 Davon müssen
 mindestens ... m2/Tier
 ungedeckt sein
 
-Tiere der Pferde- 9 + 0,7 pro 100 kg 0,7 pro 100 kg
-gattung
-Schafe und Ziegen 4
-2,5
+Von der ungedeckten Fläche
+dürfen maximal aus Spaltenboden
+oder aus Gittern bestehen
 
-Von der ungedeckten Fläche dürfen
-maximal ... aus Spaltenboden oder
-aus Gittern bestehen
+Tiere der
+Pferdegattung
+Schafe und Ziegen
+
+9+0,7 pro 100 kg
+
+0,7 pro 100 kg
 
 0 Prozent
+
+4
+
+2,5
+
 30 Prozent
 
-Die Gesamtfläche umfasst den Liege-, den Fress- und den Laufbereich (inkl. den
-Tieren dauernd zugänglicher Laufhof).
-
-3.
-
-Laufhof für Tiere der Schweinegattung
-
+Die Gesamtfläche umfasst den Liege-, den Fress- und den Laufbereich (inkl. den den
+Tieren dauernd zugänglichen Laufhof).
+3. Laufhof für Tiere der Schweinegattung
 Tiere
 
-Gesamtfläche (Stall und
-Laufhof )
+Gesamtfläche
+(Stall und Laufhof )
 mindestens ... m2/Tier
 
 Laufhoffläche mindestens ... m2/Tier
 
 Nicht säugende Zuchtsauen
-Säugende Zuchtsauen, inkl.
-Ferkel
 Zuchteber
 Remonten und Mastschweine
 über 60 kg
@@ -1716,14 +1955,10 @@ unter 60 kg
 Abgesetzte Ferkel
 
 2,8
-10,5
 10
 1,65
 
 1,3
-6, bei Gruppensäugebuchten ab
-2
-3 Sauen 4 m /Tier
 4
 0,65
 
@@ -1736,48 +1971,43 @@ Abgesetzte Ferkel
 0,30
 
 Mindestens 50 Prozent der minimalen Laufhoffläche müssen ungedeckt sein. Um zu
-vermeiden, dass Tiere, welche während des ganzen Tages Zugang zu einem sonnenexponierten Laufhof haben, Sonnenbrand bekommen, kann die ungedeckte Flä24
-25
-
-Eingefügt durch Ziff. II der V des EVD vom 23. Aug. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2508).
-SR 910.132.5
-
-29
-
-910.181
-
-Landwirtschaft
-
-che zwischen 1. März und 30. September soweit als nötig mit einem Netz beschattet
+vermeiden, dass Tiere, welche während des ganzen Tages Zugang zu einem sonnenexponierten Laufhof haben, Sonnenbrand bekommen, kann die ungedeckte Fläche zwischen 1. März und 30. September soweit als nötig mit einem Netz beschattet
 werden.
 Mindestens 70 Prozent der minimalen Laufhoffläche dürfen weder aus Spaltenboden
 noch aus Gittern bestehen. Die aus Loch-, Schlitzboden und ähnlich perforiertem
 Boden bestehende Fläche ist unbeschränkt.
 
-4.
+27
 
-Aussenklimabereich für Nutzgeflügel
+28
 
-Es sind die Anforderungen nach Anhang 2 Ziffer 4 der RAUS-Verordnung vom
-7. Dezember 199826 einzuhalten.
+32
 
-26
-
-30
-
+Eingefügt durch Ziff. II der V des EVD vom 23. Aug. 2000 (AS 2000 2508). Fassung
+gemäss Ziff. II Abs. 1 der V des EVD vom 25. Nov. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 4292).
 SR 910.132.5
-
-910.181
 
 Biologische Landwirtschaft – V des EVD
 
-Anhang 727
+910.181
+
+4. Aussenklimabereich für Nutzgeflügel
+Die Anforderungen nach Anhang 2 Ziffer 4 der RAUS-Verordnung vom
+7. Dezember 1998 sind einzuhalten.
+
+33
+
+910.181
+
+Landwirtschaft
+
+Anhang 729
 (Art. 4b)
 
 Anforderungen an "Ausgangsprodukte, Einzelkomponenten und
 Zusatzstoffe"
-Grundlage ist die Futtermittelbuch-Verordnung (FMBV) vom 10. Juni 199928.
+Grundlage ist die FMBV30.
 Alle nicht näher definierten Begriffe werden im Sinne der FMBV verwendet.
 1
 
@@ -1790,7 +2020,7 @@ Die Ausgangsprodukte und Einzelfuttermittel sind naturbelassen
 
 111 Keine GVO-Erzeugnisse
 
-Definition gemäss Lebensmittelverordnung vom 1. März 199529 (LMV)
+Definition gemäss Lebensmittelverordnung vom 1. März 199531 (LMV)
 
 112 Keine chemisch veränderten Produkte
 
@@ -1817,10 +2047,12 @@ Artspezifische Rationenzusammensetzung
 
 131 Keine tierischen Futterkomponenten
 
-27
-
-28
 29
+
+30
+31
+
+34
 
 Ausgenommen Milch- und Milchnebenprodukte sowie Fische, andere Meerestiere, deren Produkte und Nebenprodukte
 
@@ -1830,11 +2062,9 @@ EDI, vom 7. Nov. 2001, in Kraft seit 1. Jan. 2002 (AS 2002 228).
 SR 916.307.1
 SR 817.02
 
-31
-
 910.181
 
-Landwirtschaft
+Biologische Landwirtschaft – V des EVD
 
 2
 
@@ -1900,14 +2130,14 @@ Gärqualitäten, ist der Einsatz von
 Ameisen-, Essig-, Propion- und
 Milchsäure erlaubt
 
-32
-
 Muss jeweils von der Kontrollinstanz
 bewilligt werden
 
+35
+
 910.181
 
-Biologische Landwirtschaft – V des EVD
+Landwirtschaft
 
 4
 
@@ -1991,15 +2221,15 @@ Nur natürliche Quellen erlaubt
 Aromastoffe und Appetit anregende
 Stoffe
 
+36
+
 Verboten
 
 Nur natürliche Quellen erlaubt
 
-33
-
 910.181
 
-Landwirtschaft
+Biologische Landwirtschaft – V des EVD
 
 53
 
@@ -2047,13 +2277,13 @@ Gerinnungshilfsstoffe
 
 Nur natürliche Quellen erlaubt
 
-34
-
-Biologische Landwirtschaft – V des EVD
+37
 
 910.181
 
-Anhang 830
+Landwirtschaft
+
+Anhang 832
 (Art. 4c)
 
 Reine Stoffe zur Reinigung und Desinfektion von Stallungen
@@ -2120,8 +2350,10 @@ Natriumcarbonat
 
 2.
 
-30
-31
+32
+33
+
+38
 
 Ferner sind zugelassen:
 –
@@ -2131,7 +2363,7 @@ Produkte auf Jodbasis als Zitzendesinfektionsmittel
 –
 
 Für die Reinigung und Entkeimung von Melkgerätschaften die in der Liste
-der Eidgenössischen Forschungsanstalt für Milchwirtschaft31 für diesen
+der Eidgenössischen Forschungsanstalt für Milchwirtschaft33 für diesen
 Zweck anerkannten Mittel.
 
 Eingefügt durch Ziff. II der V des EVD vom 23. Aug. 2000, in Kraft seit 1. Jan. 2001
@@ -2139,10 +2371,170 @@ Eingefügt durch Ziff. II der V des EVD vom 23. Aug. 2000, in Kraft seit 1. Jan.
 Zu beziehen bei der Forschungsanstalt für Milchwirtschaft, Schwarzenburgstrasse 161,
 3003 Liebefeld-Bern
 
-35
+910.181
+
+Biologische Landwirtschaft – V des EVD
+
+Anhang 934
+(Art. 16b Abs. 1a und 16e)
+
+Teil A:
+Kontrollbescheinigung für die Einfuhr von Erzeugnissen aus
+biologischer Landwirtschaft
+Schweizerische Eidgenossenschaft
+Kontrollbescheinigung für die Einfuhr von Erzeugnissen aus biologischer
+Landwirtschaft
+1. Ausstellende Zertifizierungsstelle oder
+Behörde des Ursprungslandes (Name und
+Adresse)
+
+2. Einfuhr gemäss:
+Bio-Verordnung, Artikel 23 (Länderliste)
+Bio-Verordnung, Artikel 24 (Einzelermächtigung)
+
+3. Laufende Nummer der Kontrollbescheinigung
+
+4. Bezugsnummer der Einzelermächtigung
+gemäss Artikel 24 der Bio-Verordnung
+
+5. Exporteur (Name und Adresse)
+
+6. Kontrollstelle oder -behörde
+(Name und Adresse)
+
+7. Hersteller oder Aufbereiter des Produktes
+(Name und Adresse)
+
+8. Ursprungsland
+9. Bestimmungsland Schweiz
+
+10. Erster Empfänger in der Schweiz
+(Name und Adresse)
+
+11. Importeur (Name und Adresse)
+
+12. Kennzeichnung und Nummern, Container-Nr., Anzahl und Art, Verkehrsbezeichnung der Ware
+
+13. Zolltarifnummer
+
+14. gemeldete Menge
+in entsprechenden
+Einheiten (Kilogramm, Liter usw.)
+
+15. Erklärung der in Feld 1 angegebenen Stelle oder Behörde
+Hiermit wird bestätigt, dass diese Produkte nach Feld 12 gemäss den Bestimmungen
+der Bio-Verordnung oder der Verordnung (EWG) Nr. 2092/91 hergestellt wurden.
+Datum:
+Name und Unterschrift der bevollmächtigten Person
+Stempel der ausstellenden Stelle oder Behörde
+
+34
+
+Eingefügt durch Ziff. II Abs. 3 der V des EVD vom 25. Nov. 2002, in Kraft seit 1. Jan.
+2003 (AS 2002 4292).
+
+39
 
 910.181
 
-36
+Landwirtschaft
+
+16. Für Einfuhren nach Artikel 11 Absatz 6 der Verordnung (EWG) Nr. 2092/91 (Einzelermächtigung): Erklärung der zuständigen EG-Behörde (bei Einfuhr in die EG gemäss Artikel
+11 Absatz 6 der Verordnung (EWG) Nr. 2092/91).
+Hiermit wird bestätigt, dass für die Vermarktung der Produkte nach Feld 12 in einem
+EG-Mitgliedstaat eine Einzelermächtigung nach Artikel 11 Absatz 6 der Verordnung (EWG)
+Nr. 2092/91 erteilt wurde.
+Datum:
+Name und Unterschrift der bevollmächtigten Person
+Stempel der zuständigen Behörde oder Zertifizierungsstelle
+
+17. Prüfung der Sendung durch die zuständige Behörde (Grenztierarzt) oder Zertifizierungsstelle der Schweiz
+Einfuhrregistrierung (Nummer der Zollquittung, Datum der Einfuhr und Zollamt der
+Zollanmeldung):
+Datum:
+Name und Unterschrift der bevollmächtigten Person
+
+Stempel
+
+18. Erklärung des ersten Empfängers
+Hiermit wird bestätigt, dass die Annahme der Waren gemäss Anhang 1 Abschnitt B Ziffer 3
+der Bio-Verordnung erfolgt ist.
+Name des Unternehmens
+Name und Unterschrift der bevollmächtigten Person
+
+40
+
+Datum
+
+910.181
+
+Biologische Landwirtschaft – V des EVD
+
+Teil B: Teilkontrollbescheinigung
+Schweizerische Eidgenossenschaft
+Teilkontrollbescheinigung Nr. ...
+1. Zertifizierungsstelle oder Behörde des
+Ursprungslandes, die die zu Grunde liegende
+Kontrollbescheinigung ausgestellt hat
+(Name und Adresse)
+
+2. Einfuhr gemäss:
+Bio-Verordnung, Artikel 23 (Länderliste)
+Bio-Verordnung Artikel 24 (Einzelermächtigung)
+
+3. Laufende Nummer der zu Grunde
+liegenden Kontrollbescheinigung
+
+4. Bezugsnummer der Einzelermächtigung
+gemäss Artikel 24 der Bio-Verordnung
+
+5. Unternehmen, das die ursprüngliche
+Sendung in Partien aufgeteilt hat
+(Name und Adresse)
+
+6. Kontrollstelle oder -behörde
+(Name und Adresse)
+
+7. Name und Anschrift des Importeurs der
+ursprünglichen Sendung
+
+8. Ursprungsland
+der ursprünglichen
+Sendung
+
+9. Gemeldete Gesamtmenge der ursprünglichen Sendung
+
+10. Empfänger der durch die Aufteilung erhaltenen Partie (Name und Adresse)
+11. Kennzeichnung und Nummern,
+Container-Nr., Anzahl und Art,
+Verkehrsbezeichnung der Partie
+
+12. Zolltarifnummer
+
+13. gemeldete Menge
+der Partie in entsprechenden Einheiten
+(Kilogramm, Liter
+usw.)
+
+14. Erklärung der in Feld 1 angegebenen Zertifizierungsstelle oder Behörde
+Diese Teilbescheinigung gilt für die in Feld 11 beschriebene Partie, die sich aus der
+Aufteilung einer Sendung ergibt, für die eine ursprüngliche Kontrollbescheinigung mit
+der in Feld 3 aufgeführten laufenden Nummer gilt.
+Datum:
+Name und Unterschrift der bevollmächtigten Person
+Stempel der zuständigen Stelle oder Behörde
+
+15. Erklärung des Empfängers der Partie
+Hiermit wird bescheinigt, dass die Annahme der Partie gemäss Anhang 1 Abschnitt B
+Ziffer 3 der Bio-Verordnung erfolgt ist.
+Name des Unternehmens
+Datum:
+Name und Unterschrift der bevollmächtigten Person
+
+41
+
+910.181
+
+42
 
 Landwirtschaft
