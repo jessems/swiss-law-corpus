@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/199"
 title: "Ordonnance du DFI du 27 mars 2002 sur les additifs autorisés dans les denrées alimentaires (Ordonnance sur les additifs, OAdd)"
 short: "OAdd"
 lang: "fr"
-version: "2004-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/199/20040501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-199-20040501-fr-pdf-a.pdf"
+version: "2004-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/199/20040701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-199-20040701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance du DFI
 sur les additifs autorisés dans les denrées alimentaires
 (Ordonnance sur les additifs, OAdd)
-du 27 mars 2002 (Etat le 13 avril 2004)
+du 27 mars 2002 (Etat le 29 juin 2004)
 
 Le Département fédéral de l’intérieur (DFI),
 vu l’art. 8, al. 2, de l’ordonnance du 1er mars 1995 sur les denrées alimentaires
@@ -28,9 +28,11 @@ Principe
 
 al. 1, let. b, ODAl peuvent être utilisées comme additifs. Leur autorisation est régie
 par les annexes 2, 3, 4 et 7.
+
 2 Les substances citées à l’annexe 2 sont des additifs autorisés sans aucune restric-
 
 tion dans toutes les denrées alimentaires.
+
 3 Les substances citées à l’annexe 3 sont des additifs autorisés:
 
 a.
@@ -57,7 +59,6 @@ de manière générale, conformément aux BPF ou compte tenu des éventuelles
 restrictions indiquées dans la liste d’application.3
 
 5 L’annexe 7 (liste d’application) règle l’emploi de tous les additifs dans les denrées
-
 alimentaires, à l’exception des additifs cités à l’annexe 2, et définit les exceptions
 aux dispositions des annexes 3 et 4.
 6 Ne sont pas considérés comme additifs:
@@ -79,9 +80,10 @@ Nouvelle teneur selon le ch. I de l’O du DFI du 15 déc. 2003, en vigueur depu
 1
 
 817.021.22
-b.
 
 Police des denrées alimentaires et de divers objets usuels
+
+b.
 
 les produits contenant de la pectine et obtenus à partir de résidus séchés de
 pommes ou de zestes d’agrumes, ou d’un mélange des deux, par l’action
@@ -157,6 +159,7 @@ Additifs transférés et transfert
 1 Les additifs transférés sont des additifs provenant des différents ingrédients d’une
 
 denrée alimentaire composée.
+
 2 Selon le principe du «carry-over», le transfert est admis pour autant:
 
 2
@@ -184,6 +187,7 @@ Préparations d’additifs
 1 Les additifs peuvent être utilisés sous forme de préparations, c’est-à-dire en com-
 
 binaison avec des supports ou des solvants porteurs.
+
 2 Les supports et les solvants porteurs sont des substances:
 
 a.
@@ -292,6 +296,7 @@ ebis.7 les additifs utilisés comme adjuvants technologiques ne sont pas soumis 
 déclaration obligatoire, à l’exception des sulfites (E 220 à 224, 226 à 228),
 pour autant que leur teneur dans la denrée alimentaire prête à consommer
 soit supérieure à 10 mg SO2 par kilogramme ou par litre;
+
 5
 6
 7
@@ -336,6 +341,7 @@ des denrées alimentaires préemballées
 1 Les denrées alimentaires qui contiennent de l’aspartame (E 951) doivent porter la
 
 mention «contient une source de phénylalanine».
+
 2 L’étiquetage des denrées alimentaires qui contiennent un ou plusieurs édulcorants
 
 servant à leur conférer un goût sucré doit porter l’indication «contient un (ou des)
@@ -348,19 +354,18 @@ des denrées alimentaires dont la teneur en succédanés du sucre
 (E 420, 421, 953, 965, 966 et 967) est supérieure à 100 g par kilogramme ou par litre
 doit porter la mention «peut avoir des effets laxatifs en cas de consommation excessive» à titre d’avertissement.
 
-4 L’étiquetage des denrées alimentaires dont la durée de conservation a été prolon-
-
-gée grâce à l’emploi de gaz d’emballage doit porter la mention «conditionné sous
+4 L’étiquetage des denrées alimentaires dont la durée de conservation a été prolongée grâce à l’emploi de gaz d’emballage doit porter la mention «conditionné sous
 atmosphère protectrice».
+
 Art. 8
 
 Etiquetage des additifs ou des préparations d’additifs destinés
 à la vente en l’état au consommateur
 
 1 Lorsque les additifs ou les préparations d’additifs sont destinés à la vente en l’état
+
 au consommateur, les indications suivantes doivent figurer sur l’emballage ou sur
 l’étiquette:
-
 a.
 
 le nom de la catégorie selon l’annexe 6;
@@ -478,14 +483,19 @@ Dispositions finales
 
 1 L’ordonnance du 26 juin 1995 sur les additifs8 est abrogée.
 2 Les denrées alimentaires peuvent encore être fabriquées, importées et étiquetées
-
 selon l’ancien droit jusqu’au 30 avril 2004. Passé ce délai, elles peuvent encore être
 remises au consommateur jusqu’à expiration du délai de conservation.
 3 La présente ordonnance entre en vigueur le 1er mai 2002.
 
+Disposition finale de la modification du 7 juin 20049
+Les denrées alimentaires peuvent encore être remises aux consommateurs selon
+l’ancien droit jusqu’au 31 décembre 2005.
+
 8
+9
 
 [RO 1995 3218, 1997 1481, 1998 530, 2000 351]
+RO 2004 3039
 
 7
 
@@ -493,7 +503,7 @@ remises au consommateur jusqu’à expiration du délai de conservation.
 
 Police des denrées alimentaires et de divers objets usuels
 
-Annexe 19
+Annexe 110
 (art. 1, al. 1)
 
 Liste des additifs autorisés
@@ -536,7 +546,7 @@ E 162
 E 163
 E 170
 E 171
-9
+10
 
 8
 
@@ -1243,7 +1253,7 @@ Hydrogène
 Ordonnance sur les additifs
 
 817.021.22
-Annexe 310
+Annexe 311
 (art. 1, al. 3)
 
 Additifs autorisés en vertu de l’art. 1, al. 3, dans les denrées
@@ -1286,7 +1296,7 @@ E 401
 E 402
 E 403
 E 404
-10
+11
 
 Carbonates de calcium
 Acide acétique
@@ -1557,7 +1567,7 @@ rapporte à la denrée alimentaire préparée selon les instructions du fabrican
 Ordonnance sur les additifs
 
 817.021.22
-Annexe 411
+Annexe 412
 (art. 1, al. 4)
 
 Additifs autorisés en vertu de l’art. 1, al. 4, dans les poudres et
@@ -1581,15 +1591,9 @@ Diphosphates
 Triphosphates
 Polyphosphates
 
-uniquement dans les poudres
-alimentaires: max. 10 g/kg
-
 E 459
 
 Bêta-cyclodextrine
-
-uniquement dans les comprimés
-alimentaires: selon BPF
 
 E 551
 E 552
@@ -1611,7 +1615,13 @@ E 555
 E 556
 E 559
 
-11
+12
+
+uniquement dans les poudres
+alimentaires: max. 10 g/kg
+
+uniquement dans les comprimés
+alimentaires: selon BPF
 
 dans les poudres alimentaires:
 max. 10 g/kg
@@ -1627,7 +1637,7 @@ Nouvelle teneur selon le ch. III al. 1 de l’O du DFI du 15 déc. 2003, en vigu
 
 Police des denrées alimentaires et de divers objets usuels
 
-Annexe 512
+Annexe 513
 (art. 4, al. 3)
 
 Supports et solvants porteurs autorisés dans les additifs
@@ -1699,6 +1709,15 @@ E 400-404
 Acide alginique et ses sels de
 sodium, de potassium, de calcium et
 d’ammonium
+
+E 405
+E 406
+E 407
+E 410
+E 412
+E 413
+E 414
+
 Alginate de propane-1,2-diol
 Agar-agar
 Carraghénanes
@@ -1715,20 +1734,13 @@ Konjac
 
 |
 
-E 405
-E 406
-E 407
-E 410
-E 412
-E 413
-E 414
 E 415
 E 420
 E 421
 E 422
 E 425
 
-12
+13
 
 22
 
@@ -1760,7 +1772,15 @@ colorants, antioxydants liposolubles,
 agents d’enrobage pour fruits, antimoussant
 
 E 440
+
+Pectines
+
 E 442
+
+Phosphatides d’ammonium
+
+antioxydants
+
 E 459
 E 460
 E 461
@@ -1769,8 +1789,6 @@ E 464
 E 465
 E 466
 
-Pectines
-Phosphatides d’ammonium
 Bêta-cyclodextrine
 Cellulose
 Méthylcellulose
@@ -1779,10 +1797,15 @@ Hydroxypropylméthylcellulose
 Ethylméthylcellulose
 Carboxyméthylcellulose, carboxyméthylcellulose de sodium
 
+max. 1 g/kg
+
 E 468
 
 Carboxyméthylcellulose de sodium
 réticulée
+
+préparations d’édulcorants
+(édulcorants de table)
 
 E 469
 
@@ -1818,9 +1841,6 @@ comprimés
 
 E 472a
 
-arômes, colorants, antioxydants
-liposolubles
-
 E 473
 E 475
 
@@ -1846,9 +1866,6 @@ Monolaurate de sorbitane
 Monooléate de sorbitane
 Monopalmitate de sorbitane
 
-colorants, antimoussants,
-agents d’enrobage pour fruits
-
 E 501
 E 504
 E 508
@@ -1868,11 +1885,11 @@ Sulfates de potassium
 E 472c
 E 472e
 
-antioxydants
-max. 1 g/kg
+arômes, colorants, antioxydants
+liposolubles
 
-préparations d’édulcorants
-(édulcorants de table)
+colorants, antimoussants,
+agents d’enrobage pour fruits
 
 23
 
@@ -1883,6 +1900,8 @@ Police des denrées alimentaires et de divers objets usuels
 Numéro E
 
 Désignation
+
+Restriction d’emploi
 
 E 516
 E 517
@@ -2011,8 +2030,6 @@ Propylène glycol
 
 24
 
-Restriction d’emploi
-
 agent d’enrobage pour fruits
 colorants
 
@@ -2027,7 +2044,7 @@ produit fini)
 
 Ordonnance sur les additifs
 
-Annexe 5a13
+Annexe 5a14
 (art. 4, al. 3)
 
 Antioxydants et agents conservateurs autorisés dans les arômes
@@ -2105,7 +2122,7 @@ a
 autorisés uniquement dans les arômes aqueux dont la teneur en alcool est inférieure
 à 12 % vol.
 
-13
+14
 
 Introduite par le ch. III al. 2 de l’O du DFI du 15 déc. 2003, en vigueur depuis le
 1er mai 2004 (RO 2004 1843).
@@ -2116,7 +2133,7 @@ Introduite par le ch. III al. 2 de l’O du DFI du 15 déc. 2003, en vigueur dep
 
 Police des denrées alimentaires et de divers objets usuels
 
-Annexe 614
+Annexe 615
 (art. 6, al. 1 et 3, let. a, et art. 8, al. 1, let. a)
 
 Description des catégories d’additifs
@@ -2189,7 +2206,7 @@ une certaine consistance par la formation d’un gel.
 «Agents d’enrobage» (y compris agents de glisse): substances qui, appliquées à la surface d’une denrée alimentaire, lui confèrent un aspect brillant
 ou constituent une couche protectrice.
 
-14
+15
 
 26
 
@@ -2326,8 +2343,8 @@ traditionnels de fumaison des denrées alimentaires.
 Ordonnance sur les additifs
 
 817.021.22
-Annexe 715
-(art. 1, al. 5)
+Annexe 716
+(art. 1, al. 1, 3 à 5 et art. 6, al. 5)
 
 Liste d’application
 A. Explications et dispositions spéciales
@@ -2340,14 +2357,13 @@ la systématique de l’ODAl.
 2.
 
 Colonne «Additifs»
-Les numéros des additifs énumérés correspondent aux numéros E. La
-dénomination spécifique des additifs cités figure à l’annexe 1.
+Les numéros des additifs énumérés correspondent aux numéros E. La dénomination spécifique des additifs cités figure à l’annexe 1.
 
 3.
 
 Colonne «Quantité maximale»
 Sauf indication contraire dans la colonne «Remarques», les quantités maximales représentent des valeurs de tolérance au sens de l’art. 10, al. 3, let. a,
-de la loi du 9 octobre 1992 sur les denrées alimentaires16. Sauf indication
+de la loi du 9 octobre 1992 sur les denrées alimentaires17. Sauf indication
 contraire, la quantité maximale d’un additif autorisé s’entend par rapport au
 produit fini. Si la denrée alimentaire nécessite encore une préparation, la
 quantité maximale se rapporte à la denrée alimentaire préparée selon les instructions du fabricant. La quantité maximale s’applique aussi bien aux additifs ajoutés directement qu’aux additifs de transfert, mais ne comprend pas
@@ -2367,11 +2383,11 @@ branche. La dose utilisée ne doit pas dépasser la dose requise pour
 obtenir l’effet recherché. De surcroît, le consommateur ne doit pas être
 induit en erreur;
 
-15
 16
+17
 
-Nouvelle teneur selon le ch. III al. 1 de l’O du DFI du 15 déc. 2003, en vigueur depuis le
-1er mai 2004 (RO 2004 1843).
+Nouvelle teneur selon le ch. III al. 1 de l’O du DFI du 15 déc. 2003 (RO 2004 1843).
+Mise à jour selon le ch. I de l'O du DFI du 7 juin 2004 (RO 2004 3039).
 RS 817.0
 
 29
@@ -2857,8 +2873,9 @@ Vinaigre de fermentation, acide acétique comestible
 
 2.2 Fromage affiné
 
-2. Produits laitiers (art. 49 à 80 ODAl)
 2.1 Fromage non affiné
+
+2. Produits laitiers (art. 49 à 80 ODAl)
 
 Lait, toute teneur en matière grasse
 
@@ -2900,12 +2917,13 @@ phosphates
 1 g/kg
 10 mg/kg
 
+234 Nisine
+
 1 g/l
 
 Quantité maximale
 
 200, 202, 203 Acide sorbique et sorbates
-234 Nisine
 
 Additifs selon annexe 3: interdits
 
@@ -3036,6 +3054,7 @@ BPF
 15 mg/kg
 
 200, 202, 203 Acide sorbique et sorbates
+
 234 Nisine
 338–341, 343, 450–452 Acide phosphorique et
 phosphates
@@ -3047,6 +3066,7 @@ phosphates
 BPF
 
 460 Cellulose
+
 200, 202, 203 Acide sorbique et sorbates
 
 BPF
@@ -3265,6 +3285,7 @@ cas de stérilisation ou de fabrication par voie
 d’acidification
 
 2.9 Lait acidifié
+
 2.10 Babeurre
 
 40
@@ -3425,8 +3446,9 @@ Remarques
 
 42
 
-2.12 Petit-lait, sérum de lait
 2.13 Sérac
+
+2.12 Petit-lait, sérum de lait
 
 Denrée alimentaire
 
@@ -3583,9 +3605,10 @@ appliquée
 
 5. Huile comestible, graisses comestibles (art. 98 à 105 ODAl)
 
-3. Lait provenant d’autres mammifères que la vache et produits laitiers dérivés (art. 82 ODAl)
 Sont autorisés les mêmes additifs que dans le lait de vache et les produits laitiers dérivés du lait de vache.
 Exception: aucun colorant n’est autorisé dans le beurre de lait de chèvre ni dans le beurre de lait de brebis.
+
+3. Lait provenant d’autres mammifères que la vache et produits laitiers dérivés (art. 82 ODAl)
 
 BPF
 
@@ -3814,6 +3837,9 @@ BPF
 10 mg/kg
 BPF
 
+100 Curcumine
+160a Carotènes
+160b Annatto, bixine, norbixine
 Préparations aromatisantes
 Arômes naturels
 Arômes id. aux naturels
@@ -3826,9 +3852,6 @@ sauce à salade
 Quantité maximale
 
 959 Néohespéridine DC
-100 Curcumine
-160a Carotènes
-160b Annatto, bixine, norbixine
 
 Additifs avec no E
 
@@ -5419,56 +5442,6 @@ Remarques
 
 Police des denrées alimentaires et de divers objets usuels
 
-69
-
-11.4 Céréales pour le petit-déjeuner
-
-5 g/kg
-5 g/kg
-
-200 mg/kg
-
-481 Stéaroyl-2-lactylate de sodium
-482 Stéaroyl-2-lactylate de calcium
-120 Cochenille
-162 Rouge de betterave, bétanine
-163 Anthocyanes
-
-30 mg/kg
-
-220–224, 226–228 Anhydride sulfureux et sulfites
-Additifs selon annexe 3: interdits
-338–341, 343, 450–452 Acide phosphorique et
-phosphates
-
-50 mg/kg
-
-BPF
-
-Additifs selon annexe 3: seul est autorisé:
-920 L-Cystéine
-220–224, 226–228 Anhydride sulfureux et sulfites
-
-2,5 g/kg
-
-338–341, 343, 450–452 Acide phosphorique et
-phosphates
-
-11.3 Amidon
-
-20 g/kg
-
-338–341, 343, 450–452 Acide phosphorique et
-phosphates
-
-11.2 Farine
-
-BPF
-
-Quantité maximale
-
-30 mg/kg
-
 Préparations aromatisantes
 Arômes naturels
 Arômes id. aux naturels
@@ -5476,10 +5449,63 @@ Arômes de transformation
 
 Additifs avec no E
 
-11. Céréales, légumineuses, produits de la minoterie (art. 132 à 142 ODAl)
+69
+
+11.4 Céréales pour le petit-déjeuner
+
+11.3 Amidon
+
+11.2 Farine
+
 11.1 Orge perlée
-220–224, 226–228 Anhydride sulfureux et sulfites
+
+30 mg/kg
+5 g/kg
+5 g/kg
+
+200 mg/kg
+
+338–341, 343, 450–452 Acide phosphorique et
+phosphates
+481 Stéaroyl-2-lactylate de sodium
+482 Stéaroyl-2-lactylate de calcium
+120 Cochenille
+162 Rouge de betterave, bétanine
+163 Anthocyanes
+
 Additifs selon annexe 3: interdits
+
+220–224, 226–228 Anhydride sulfureux et sulfites
+
+BPF
+
+Additifs selon annexe 3: seul est autorisé:
+920 L-Cystéine
+50 mg/kg
+
+2,5 g/kg
+
+338–341, 343, 450–452 Acide phosphorique et
+phosphates
+
+220–224, 226–228 Anhydride sulfureux et sulfites
+
+20 g/kg
+
+30 mg/kg
+
+BPF
+
+Quantité maximale
+
+338–341, 343, 450–452 Acide phosphorique et
+phosphates
+
+Additifs selon annexe 3: interdits
+
+220–224, 226–228 Anhydride sulfureux et sulfites
+
+11. Céréales, légumineuses, produits de la minoterie (art. 132 à 142 ODAl)
 
 Denrée alimentaire
 
@@ -6037,6 +6063,8 @@ Poudings, crèmes
 
 14. Pouding, crème (art. 150 et 151 ODAl)
 
+Levure de boulangerie
+
 6 g/kg
 
 6 g/kg
@@ -6065,28 +6093,29 @@ phosphates
 
 3 mg/kg
 
-234 Nisine
-
 BPF
 
+234 Nisine
+
+Additifs selon annexe 3: interdits
+
+491–495 Esters de sorbitane
+
+13. Levure de boulangerie (art. 148 et 149 ODAl)
+
+0,6 g/kg
 15 g/kg*
 
 Ethanol
 
-13. Levure de boulangerie (art. 148 et 149 ODAl)
-Levure de boulangerie
-491–495 Esters de sorbitane
-Additifs selon annexe 3: interdits
-
-0,6 g/kg
-
 Sont autorisés, en plus des additifs autorisés dans
 les produits finis à base de pâte:
-200, 202, 203 Acide sorbique et sorbates
 
 12.4 Pâte à gâteaux et pâte feuilletée
 
 Quantité maximale
+
+200, 202, 203 Acide sorbique et sorbates
 
 Additifs avec no E
 
@@ -6126,43 +6155,31 @@ Denrée alimentaire
 
 817.021.22
 
+6 g/kg
+3 g/kg
+5 g/kg
+2 g/kg
+5 g/kg
 5 g/kg
 5 g/kg
 5 g/kg
 5 mg/kg
+10 mg/kg
 
+BPF
+
+416 Gomme Karaya
+432–436 Polysorbates
+473 Sucroesters d’acides gras
+474 Sucroglycérides
+475 Esters polyglycériques d’acides gras
+477 Esters de propane-1,2-diol d’acides gras
 481 Stéaroyl-2-lactylate de sodium
 482 Stéaroyl-2-lactylate de calcium
 483 Tartrate de stéaryle
 491–495 Esters de sorbitane
 957 Thaumatine
-
-100 Curcumine
-102 Tartrazine
-
-BPF
-
-2 g/kg
-5 g/kg
-
-475 Esters polyglycériques d’acides gras
-477 Esters de propane-1,2-diol d’acides gras
-
-10 mg/kg
-
-5 g/kg
-
-473 Sucroesters d’acides gras
-474 Sucroglycérides
-
 160b Annatto, bixine, norbixine
-
-6 g/kg
-3 g/kg
-
-416 Gomme Karaya
-432–436 Polysorbates
-
 101 Riboflavine
 140 Chlorophylles, chlorophyllines
 141 Complexes cuivriques de chlorophylles et de
@@ -6176,6 +6193,8 @@ chlorophyllines
 170 Carbonate de calcium
 171 Dioxyde de titane
 172 Oxydes et hydroxydes de fer
+100 Curcumine
+102 Tartrazine
 
 5 g/kg
 
@@ -6271,23 +6290,28 @@ Additifs avec no E
 
 200, 202, 203 Acide sorbique et sorbates
 
+1 g/kg
+30 mg /kg, exprimé en
+aluminium
 BPF
 
+475 Esters polyglycériques d’acides gras
 520–523 Sulfates d’aluminium
 1505 Citrate de triéthyle
 
 80
 
+17.1 Aliments spéciaux en général, sauf
+aliments cités ci-après
+
 338–341, 343, 450–452 Acide phosphorique et
 phosphates
 
+En complément ou en dérogation aux additifs
+autorisés dans les denrées alimentaires ordinaires
+(y compris additifs selon annexe 3), sont autorisés
+les additifs suivants:
 5 g/kg
-
-1 g/kg
-30 mg /kg, exprimé en
-aluminium
-
-475 Esters polyglycériques d’acides gras
 
 10 g/kg
 
@@ -6328,12 +6352,6 @@ Police des denrées alimentaires et de divers objets usuels
 200, 202, 203 Acide sorbique et sorbates
 
 17. Aliments spéciaux (art. 165 à 184c ODAl)
-17.1 Aliments spéciaux en général, sauf
-En complément ou en dérogation aux additifs
-aliments cités ci-après
-autorisés dans les denrées alimentaires ordinaires
-(y compris additifs selon annexe 3), sont autorisés
-les additifs suivants:
 
 Ovoproduits
 
@@ -6345,16 +6363,13 @@ Denrée alimentaire
 
 81
 
+En complément ou en dérogation aux additifs
+autorisés dans les denrées alimentaires ordinaires
+(y compris additifs selon annexe 3), sont autorisés
+les additifs suivants:
+
 17.4 Aliments à valeur énergétique réduite
 ou faible
-
-17.3 Aliments exempts de gluten
-
-17.2 Succédané du sel comestible
-
-Denrée alimentaire
-
-Ordonnance sur les additifs
 
 Additifs selon annexe 3: interdits
 En complément aux additifs autorisés dans les
@@ -6362,10 +6377,6 @@ denrées alimentaires ordinaires (y compris additifs
 selon annexe 3), sont autorisés les additifs suivants:
 410 Farine de graines de caroube
 412 Farine de graines de guar
-En complément ou en dérogation aux additifs
-autorisés dans les denrées alimentaires ordinaires
-(y compris additifs selon annexe 3), sont autorisés
-les additifs suivants:
 
 BPF
 BPF
@@ -6404,6 +6415,14 @@ Quantité maximale
 
 Additifs avec no E
 
+17.3 Aliments exempts de gluten
+
+17.2 Succédané du sel comestible
+
+Denrée alimentaire
+
+Ordonnance sur les additifs
+
 Remarques
 
 817.021.22
@@ -6423,21 +6442,6 @@ boulangerie fine, les confitures, gelées, marmelades et
 produits à tartiner, boissons
 instantanées et boissons prêtes
 à consommer
-
-BPF
-
-1,2 g/kg
-
-1 g/kg ou /l
-
-420 Sorbitol
-421 Mannitol
-953 Isomaltol
-965 Maltitol
-966 Lactitol
-967 Xylitol
-950 Acésulfame-K
-
 dans la glace comestible
 dans les confiseries à base de
 fruits secs, de chocolat, de
@@ -6447,10 +6451,24 @@ produits laitiers, les conserves
 de fruits et les préparations à
 base de fruits et de légumes
 
+BPF
+
+1,2 g/kg
+
+1 g/kg ou /l
+
 800 mg/kg
 500 mg/kg
 
 350 mg/kg
+
+420 Sorbitol
+421 Mannitol
+953 Isomaltol
+965 Maltitol
+966 Lactitol
+967 Xylitol
+950 Acésulfame-K
 
 dans le pain
 
@@ -6612,6 +6630,16 @@ Ordonnance sur les additifs
 
 Additifs avec no E
 
+dans les boissons instantanées
+et les boissons prêtes à
+consommer
+dans les confiseries à base de
+fruits secs, de chocolat, de
+glaces comestibles,
+de sucreries
+
+50 mg/kg
+
 dans les boissons non
 alcooliques à base de jus de
 fruits, de lait, de produits
@@ -6619,11 +6647,9 @@ laitiers ou d’eau aromatisée
 
 80 mg/l
 
-dans les confiseries à base de
-fruits secs, de chocolat, de
-glaces comestibles,
-de sucreries
+100 mg/l
 
+dans les soupes
 dans les desserts, les préparations à base de lait ou de
 produits laitiers, les glaces
 comestibles et dans les
@@ -6632,23 +6658,13 @@ teneur en fibres de plus de
 15 %, et contenant au moins
 20 % de son
 
-100 mg/kg
-
-50 mg/kg
-
-dans les soupes
-
 110 mg/l
-
-dans les boissons instantanées
-et les boissons prêtes à
-consommer
 
 dans les produits de boulangerie fine
 
 170 mg/kg
 
-100 mg/l
+100 mg/kg
 
 dans les conserves de fruits,
 les préparations à base de
@@ -6800,6 +6816,20 @@ Denrée alimentaire
 
 Additifs avec no E
 
+dans les sucreries, les confiseries, le chocolat
+dans les desserts, les préparations à base de lait ou de
+produits laitiers, les conserves
+de fruits, les préparations à
+base de fruits et de légumes
+dans les boissons non alcooliques à base de jus de fruits, de
+lait, de produits laitiers ou
+d’eau aromatisée
+
+500 mg/kg
+350 mg/kg
+
+350 mg/l
+
 dans les gommes à mâcher
 dans les confiseries, le
 chocolat, les pastilles
@@ -6808,35 +6838,19 @@ boissons instantanées et les
 boissons prêtes à consommer
 dans les produits de boulangerie fine
 
+5,5 g/kg
 2 g/kg ou /l
 
 1,7 g/kg
 
-dans les boissons non alcooliques à base de jus de fruits, de
-lait, de produits laitiers ou
-d’eau aromatisée
-
-350 mg/l
-
-5,5 g/kg
-
-dans les desserts, les préparations à base de lait ou de
-produits laitiers, les conserves
-de fruits, les préparations à
-base de fruits et de légumes
-
-350 mg/kg
-
 dans les micro-confiseries
 pour rafraîchir l’haleine
-
-dans les sucreries, les confiseries, le chocolat
-
-6 g/kg
 
 dans la glace comestible
 
 800 mg/kg
+
+6 g/kg
 
 dans les confiseries à base
 d’amidon, les produits de
@@ -6845,8 +6859,6 @@ boissons instantanées et les
 boissons prêtes à consommer
 
 Remarques
-
-500 mg/kg
 
 1 g/kg ou /l
 
@@ -6864,7 +6876,6 @@ Ordonnance sur les additifs
 
 Additifs avec no E
 
-dans les produits de boulangerie fine
 dans les gommes à mâcher
 dans les conserves de fruits,
 les confitures, les gelées, les
@@ -6874,22 +6885,27 @@ prêtes à consommer
 dans les sucreries, les confiseries, le chocolat, les produits
 à tartiner
 
-1,6 g/kg
 1,5 g/kg
 1 g/kg ou /l
 
 500 mg/kg
 
+dans les produits de boulangerie fine
+
+1,6 g/kg
+
 dans les boissons non alcooliques à base de jus de fruits, de
 lait, de produits laitiers ou
 d’eau aromatisée
+
+600 mg/l
+
 dans les micro-confiseries
 pour rafraîchir l’haleine
 
 dans la glace comestible
 
 800 mg/kg
-600 mg/l
 
 2,5 g/kg
 
@@ -6923,11 +6939,6 @@ Denrée alimentaire
 
 Additifs avec no E
 
-dans les micro-confiseries
-pour rafraîchir l’haleine
-dans les boissons instantanées
-et les boissons prêtes à
-consommer
 dans les gommes à mâcher
 dans les cornets et les
 gaufrettes pour glace
@@ -6942,13 +6953,21 @@ confitures, les gelées, les
 marmelades, les produits à
 tartiner
 
-1 g/l
-1,2 g/kg
 800 mg/kg
 500 mg/kg
 
 300 mg/kg
 200 mg/kg
+
+dans les boissons instantanées
+et les boissons prêtes à
+consommer
+
+1 g/l
+1,2 g/kg
+
+dans les micro-confiseries
+pour rafraîchir l’haleine
 
 dans les desserts, les préparations à base de lait ou de
 produits laitiers, la glace
@@ -7282,12 +7301,10 @@ Ordonnance sur les additifs
 
 produits sous forme de poudre
 
-tances est ajoutée, la dose
+1) si plus d’une de ces substances est ajoutée, la dose
 maximale établie pour
 chacune d’elle est réduite en
 proportion
-
-1) si plus d’une de ces subs-
 
 dans les préparations de suite
 
@@ -7310,33 +7327,39 @@ Denrée alimentaire
 
 817.021.22
 
+1 g/kg
+
+BPF
+BPF
+
+Extrait de vanille
+Vanilline
+
+341 Orthophosphates de calcium
+
+5 g/l
+
+440 Pectines
+
+1 g/kg
+1 g/kg
+
+1 g/l
+
+412 Farine de graines de guar
+
+338 Acide phosphorique
+339–341 Orthophosphates
+
 dans les préparations de suite
 
 0,3 g/l2)
 1 g/l2)
 1 g/l2)
 
-1 g/l
-
-5 g/l
-BPF
-BPF
-1 g/kg
-1 g/kg
-1 g/kg
-
 407 Carraghénanes
 410 Farine de graines de caroube
 412 Farine de graines de guar
-
-412 Farine de graines de guar
-
-440 Pectines
-Extrait de vanille
-Vanilline
-338 Acide phosphorique
-339–341 Orthophosphates
-341 Orthophosphates de calcium
 
 dans les desserts à base de
 fruits
@@ -7543,26 +7566,22 @@ Remarques
 
 Police des denrées alimentaires et de divers objets usuels
 
-959 Néohespéridine DC
-
-954 Saccharine et ses sels
-
-952 Acide cyclamique et ses sels
-
-951 Aspartame
+500 mg/kg
+350 mg/l
+2 g/kg
+600 mg/l
+500 mg/kg
+400 mg/l
+500 mg/kg
+80 mg/l
+100 mg/kg
+50 mg/l
 
 950 Acésulfame-K
-
-420 Sorbitol
-421 Mannitol
-953 Isomaltol
-965 Maltitol
-966 Lactitol
-967 Xylitol
-
-Sont autorisés les édulcorants suivants:
-
-Additifs avec no E
+951 Aspartame
+952 Acide cyclamique et ses sels
+954 Saccharine et ses sels
+959 Néohespéridine DC
 
 99
 
@@ -7580,40 +7599,46 @@ chlorophyllines
 171 Dioxyde de titane
 172 Oxydes et hydroxydes de fer
 
-17.9 Aliments contenant des extraits de malt 200, 202, 203 Acide sorbique et sorbates
-
-Denrée alimentaire
-
-Ordonnance sur les additifs
-
 BPF
 
-500 mg/kg
-350 mg/l
-2 g/kg
-600 mg/l
-500 mg/kg
-400 mg/l
-500 mg/kg
-80 mg/l
-100 mg/kg
-50 mg/l
 3 g/l
 
 BPF
 
 Quantité maximale
 
+420 Sorbitol
+421 Mannitol
+953 Isomaltol
+965 Maltitol
+966 Lactitol
+967 Xylitol
+
+Sont autorisés les édulcorants suivants:
+
+Additifs avec no E
+
+17.9 Aliments contenant des extraits de malt 200, 202, 203 Acide sorbique et sorbates
+
+Denrée alimentaire
+
+Ordonnance sur les additifs
+
+dans les produits liquides
+
 dans les produits solides
 dans les produits liquides
+
 dans les produits solides
 dans les produits liquides
+
 dans les produits solides
 dans les produits liquides
+
 dans les produits solides
 dans les produits liquides
+
 dans les produits solides
-dans les produits liquides
 dans les produits liquides
 
 Remarques
@@ -7849,13 +7874,22 @@ Police des denrées alimentaires et de divers objets usuels
 prêts à cuire (pelés ou en morceaux)
 
 18.1 Fruits
-
+12 mg/kg, exprimé en
+orthophénylphénol
+50 mg/kg
+BPF
+BPF
 BPF
 
 BPF
 
 BPF
 
+231, 232 Orthophénylphénol et orthophénylphénol
+de sodium
+445 Esters glycériques de résine de bois
+473 Sucroesters d’acides gras
+474 Sucroglycérides
 901 Cire d’abeilles
 902 Cire de candelilla
 903 Cire de carnauba
@@ -7865,30 +7899,13 @@ BPF
 912 Ester de l’acide montanique
 914 Cire de polyéthylène oxydée
 
+800 mg/kg
 300 mg/kg
 
-BPF
-BPF
-
-473 Sucroesters d’acides gras
-474 Sucroglycérides
-
 220–224, 226–228 Anhydride sulfureux et sulfites
-
-50 mg/kg
-
-445 Esters glycériques de résine de bois
-
-800 mg/kg
-
-12 mg/kg, exprimé en
-orthophénylphénol
-
-231, 232 Orthophénylphénol et orthophénylphénol
-de sodium
+220–224, 226–228 Anhydride sulfureux et sulfites
 
 Additifs selon annexe 3: interdits
-220–224, 226–228 Anhydride sulfureux et sulfites
 
 70 mg/kg
 
@@ -8120,9 +8137,27 @@ Denrée alimentaire
 
 817.021.22
 
+BPF
+
+101 Riboflavine
+140 Chlorophylles, chlorophyllines
+141 Complexes cuivriques de chlorophylles et de
+chlorophyllines
+150a–d Caramels
+153 Charbon végétal
+160a Carotènes
+160c Extrait de paprika
+162 Rouge de betterave, bétanine
+163 Anthocyanes
+170 Carbonate de calcium
+171 Dioxyde de titane
+172 Oxydes et hydroxydes de fer
+
 200 mg/kg
 
-BPF
+200 mg/kg
+
+127 Erythrosine
 
 100 Curcumine
 102 Tartrazine
@@ -8143,25 +8178,7 @@ BPF
 160f Ester éthylique de l’acide ß-apo8’caroténoïque (C30)
 161b Lutéine
 
-200 mg/kg
-
-127 Erythrosine
-
 Quantité maximale
-
-101 Riboflavine
-140 Chlorophylles, chlorophyllines
-141 Complexes cuivriques de chlorophylles et de
-chlorophyllines
-150a–d Caramels
-153 Charbon végétal
-160a Carotènes
-160c Extrait de paprika
-162 Rouge de betterave, bétanine
-163 Anthocyanes
-170 Carbonate de calcium
-171 Dioxyde de titane
-172 Oxydes et hydroxydes de fer
 
 Additifs avec no E
 
@@ -8551,22 +8568,24 @@ Remarques
 
 817.021.22
 
+200 mg/kg
+25 mg/kg
 5 g/kg
 
 BPF
 
+220–224, 226–228 Anhydride sulfureux et sulfites
 310–312 Gallates
 320 BHA
 338–341, 343, 450–452 Acide phosphorique et
 phosphates
 100 Curcumine
 
-112
-
 5 mg/kg
 
 BPF
 
+220–224, 226–228 Anhydride sulfureux et sulfites
 959 Néohespéridine DC
 101 Riboflavine, riboflavine-5’-phosphate
 140 Chlorophylles, chlorophyllines
@@ -8582,17 +8601,18 @@ chlorophyllines
 171 Dioxyde de titane
 172 Oxydes et hydroxydes de fer
 
-18a. Tofu, boissons à base de soja, tempeh et autres produits à base de protéines végétales (art. 196a à 196d ODAl)
-18a.1 Tofu, boissons à base de soja, tempeh Additifs selon annexe 3: interdits
 18a.2 Autres produits à base de protéines
-220–224, 226–228 Anhydride sulfureux et sulfites
-200 mg/l
 végétales
 
-200 mg/kg
-25 mg/kg
+112
 
-220–224, 226–228 Anhydride sulfureux et sulfites
+200 mg/l
+
+Additifs selon annexe 3: interdits
+
+18a.1 Tofu, boissons à base de soja, tempeh
+
+18a. Tofu, boissons à base de soja, tempeh et autres produits à base de protéines végétales (art. 196a à 196d ODAl)
 
 400 mg/kg
 
@@ -8647,7 +8667,7 @@ Additifs avec no E
 19.4 Champignons confits, cristallisés ou
 glacés
 
-5 g/kg
+405 Alginate de propane-1,2-diol
 
 220–224, 226–228 Anhydride sulfureux et sulfites
 
@@ -8656,39 +8676,45 @@ glacés
 
 1 g/kg
 
-405 Alginate de propane-1,2-diol
+5 g/kg
+
+338–341, 343, 450–452 Acide phosphorique et
+phosphates
 200, 202, 203 Acide sorbique et sorbates
 
+50 mg/kg
 4 g/kg
 
-50 mg/kg
+220–224, 226–228 Anhydride sulfureux et sulfites
 
-BPF
-BPF
 100 mg/kg
 1 g/kg
 
+220–224, 226–228 Anhydride sulfureux et sulfites
+200, 202, 203 Acide sorbique et sorbates
+
+BPF
+BPF
+
+19.3 Produits à base de champignons,
+à l’exception de ceux cités ci-après
+
 50 mg/kg
+
+220–224, 226–228 Anhydride sulfureux et sulfites
+Additifs selon annexe 3: seuls sont autorisés:
+300–302 Acide ascorbique et ascorbates
+330–333 Acide citrique et citrates
 
 100 mg/l
 
 Quantité maximale
 
-338–341, 343, 450–452 Acide phosphorique et
-phosphates
+19.2 Champignons séchés
+
+19.1 Champignons, congelés ou surgelés
 
 19. Champignons comestibles (art. 197 à 201 ODAl)
-19.1 Champignons, congelés ou surgelés
-220–224, 226–228 Anhydride sulfureux et sulfites
-Additifs selon annexe 3: seuls sont autorisés:
-300–302 Acide ascorbique et ascorbates
-330–333 Acide citrique et citrates
-19.2 Champignons séchés
-220–224, 226–228 Anhydride sulfureux et sulfites
-19.3 Produits à base de champignons,
-200, 202, 203 Acide sorbique et sorbates
-à l’exception de ceux cités ci-après
-220–224, 226–228 Anhydride sulfureux et sulfites
 
 Denrée alimentaire
 
@@ -8756,9 +8782,8 @@ Remarques
 
 Police des denrées alimentaires et de divers objets usuels
 
-220–224, 226–228 Anhydride sulfureux et sulfites
-385 EDTA de calcium disodique
-900 Diméthylpolysiloxane
+BPF
+
 Additifs selon annexe 3: seuls sont autorisés:
 260–263, Acide acétique et acétates
 270, 325–327 Acide lactique et lactates
@@ -8768,13 +8793,16 @@ Additifs selon annexe 3: seuls sont autorisés:
 509 Chlorure de calcium
 575 Glucono-delta-lactone
 
-Préparations aromatisantes
-Arômes naturels
-Arômes id. aux naturels
+220–224, 226–228 Anhydride sulfureux et sulfites
 
-Additifs avec no E
+20.2 Mélasse
 
 115
+
+Additifs selon annexe 3: interdits, sauf dans la
+gelée royale et le pollen sous forme de comprimés
+
+20.1 Miel, gelée royale, pollen
 
 70 mg/kg
 
@@ -8790,27 +8818,31 @@ chlorophyllines
 163 Anthocyanes
 
 20. Miel, mélasse, gelée royale, pollen (art. 202 à 206d ODAl)
-20.1 Miel, gelée royale, pollen
-Additifs selon annexe 3: interdits, sauf dans la
-gelée royale et le pollen sous forme de comprimés
-20.2 Mélasse
-220–224, 226–228 Anhydride sulfureux et sulfites
 
 50 mg/kg
 
-2 g/kg
+220–224, 226–228 Anhydride sulfureux et sulfites
 
-BPF
+2 g/kg
 
 50 mg/kg
 250 mg/kg
 10 mg/kg
 
+220–224, 226–228 Anhydride sulfureux et sulfites
+
 BPF
 
 Quantité maximale
 
-220–224, 226–228 Anhydride sulfureux et sulfites
+385 EDTA de calcium disodique
+900 Diméthylpolysiloxane
+
+Préparations aromatisantes
+Arômes naturels
+Arômes id. aux naturels
+
+Additifs avec no E
 
 19.6 Champignons conservés dans le vinaigre, 200, 202, 203 Acide sorbique et sorbates
 la saumure ou l’huile
@@ -9057,6 +9089,12 @@ Denrée alimentaire
 
 Ordonnance sur les additifs
 
+1 g/kg
+100 mg/kg
+
+650 Acétate de zinc
+900 Diméthylpolysiloxane
+
 BPF
 800 mg/kg
 2,5 g/kg
@@ -9084,13 +9122,10 @@ BPF
 
 5 g/kg
 BPF
-1 g/kg
-100 mg/kg
 
 491–495 Esters de sorbitane
 551–556, 559 Dioxyde de silicium et silicates
-650 Acétate de zinc
-900 Diméthylpolysiloxane
+
 901 Cire d’abeilles
 902 Cire de candelilla
 903 Cire de carnauba
@@ -9268,12 +9303,14 @@ Additifs avec no E
 
 24.1 Jus de fruits
 
+2 g/l
 1 g/l
 350 mg/l
 250 mg/l
 70 mg/l
 50 mg/l
 10 mg/l
+500 mg/l
 
 200, 202, 203 Acide sorbique et sorbates
 210–213 Acide benzoïque et benzoates
@@ -9284,10 +9321,6 @@ Additifs avec no E
 900 Diméthylpolysiloxane
 Additifs selon annexe 3: seuls sont autorisés:
 300 Acide ascorbique
-
-500 mg/l
-
-2 g/l
 
 BPF
 
@@ -9328,6 +9361,7 @@ Denrée alimentaire
 817.021.22
 
 10 mg/l
+BPF
 
 220–224, 226–228 Anhydride sulfureux et sulfites
 Additifs selon annexe 3: seuls sont autorisés:
@@ -9336,7 +9370,18 @@ Additifs selon annexe 3: seuls sont autorisés:
 330–333 Acide citrique et citrates
 334–337 Acide tartrique et tartrates
 440 Pectines
-220–224, 226–228 Anhydride sulfureux et sulfites
+
+Additifs selon annexe 3: mêmes additifs que dans
+les jus de fruits
+
+250 mg/l
+
+3 g/l
+500 mg/l
+5 g/l
+3 g/l
+3 g/l
+
 Additifs selon annexe 3: seuls sont autorisés:
 296 Acide malique
 300 Acide ascorbique
@@ -9344,19 +9389,12 @@ Additifs selon annexe 3: seuls sont autorisés:
 334 Acide tartrique
 440 Pectines
 220–224, 226–228 Anhydride sulfureux et sulfites
-Additifs selon annexe 3: mêmes additifs que dans
-les jus de fruits
-3 g/l
-500 mg/l
-5 g/l
-3 g/l
-3 g/l
-250 mg/l
 
-1 g/l
 50 mg/l
 
-BPF
+220–224, 226–228 Anhydride sulfureux et sulfites
+
+1 g/l
 
 25 mg/l
 
@@ -9614,11 +9652,16 @@ Denrée alimentaire
 
 Ordonnance sur les additifs
 
+300 mg/l
+100 mg/l
+5 g/l
 200 mg/l, calculé en extrait
 anhydre
 
 BPF
 
+444 Acétate isobutyrate de saccharose
+445 Esters glycériques de résine de bois
 473 Sucroesters d’acides gras
 474 Sucroglycérides
 999 Extraits de quillaia
@@ -9640,10 +9683,9 @@ chlorophyllines
 * dose max. autorisée:
 50 mg/l
 
-5 g/l
+300 mg/l
 
-444 Acétate isobutyrate de saccharose
-445 Esters glycériques de résine de bois
+405 Alginate de propane-1,2-diol
 
 100 Curcumine
 104 Jaune de quinoléine
@@ -9655,12 +9697,6 @@ chlorophyllines
 131 Bleu patenté V
 132 Indigotine, carmin d’indigo
 133 Bleu brillant FCF
-
-300 mg/l
-300 mg/l
-100 mg/l
-
-405 Alginate de propane-1,2-diol
 
 10 g/l
 3 g/l
@@ -9703,38 +9739,23 @@ Additifs avec no E
 marmelades et produits à tartiner à base de
 fruits
 
+1 g/kg, la quantité cumulée
+d’acide benzoïque et de
+benzoates ne devant pas
+excéder 500 mg/kg
+50 mg/kg
 25 mg/kg
 10 mg/kg
 5 mg/kg
 
+220–224, 226–228 Anhydride sulfureux et sulfites
 493 Monolaurate de sorbitane
 900 Diméthylpolysiloxane
 959 Néohespéridine DC
 
 BPF
 
-50 mg/kg
-
-220–224, 226–228 Anhydride sulfureux et sulfites
-
-100 Curcumine
-140, Chlorophylles, chlorophyllines
-141 Complexes cuivriques de chlorophylles et de
-chlorophyllines
-150a–d Caramels
-
-1 g/kg, la quantité cumulée
-d’acide benzoïque et de
-benzoates ne devant pas
-excéder 500 mg/kg
-
-BPF
-
 Quantité maximale
-
-à l’exception de la confiture
-extra, de la gelée extra et de la
-crème de marrons
 
 dans les gelées comme
 exhausteur de saveur
@@ -9757,8 +9778,9 @@ Police des denrées alimentaires et de divers objets usuels
 
 27. Confiture, gelée, marmelade, crème de marrons, produits à tartiner (art. 261 à 274 ODAl)
 
-26. Jus de légumes (art. 257 à 260 ODAl)
 Jus de légumes
+
+26. Jus de légumes (art. 257 à 260 ODAl)
 
 Denrée alimentaire
 
@@ -9776,24 +9798,14 @@ BPF
 
 BPF
 
-BPF
-
 Préparations aromatisantes + *
-Arômes naturels*
-Arômes id. aux naturels*
+Arômes naturels *
+Arômes id. aux naturels *
 
 Vanilline
 Ethylvanilline
 
-Additifs selon annexe 3: seuls sont autorisés:
-270 Acide lactique
-296 Acide malique
-300 Acide ascorbique
-327 Lactate de calcium
-330, 331, 333 Acide citrique et citrates
-334 Acide tartrique
-335 Tartrates sodiques
-350 Malates sodiques
+BPF
 
 Quantité maximale
 
@@ -9805,6 +9817,11 @@ Quantité maximale
 160d Lycopène
 161b Lutéine
 
+100 Curcumine
+140, Chlorophylles, chlorophyllines
+141 Complexes cuivriques de chlorophylles et de
+chlorophyllines
+150a–d Caramels
 160a Carotènes
 160c Extrait de paprika
 162 Rouge de betterave, bétanine
@@ -9812,11 +9829,7 @@ Quantité maximale
 
 Additifs avec no E
 
-dans les confitures et gelées à
-base de pommes, de coings ou
-de cynorrhodons et dans la
-crème de marrons
-
+dans les marmelades et les
 marmelades en gelée, uniquement des huiles essentielles provenant d’agrumes
 * dans les confitures quatre
 fruits (les arômes doivent
@@ -9824,7 +9837,11 @@ correspondre aux fruits
 employés) et dans les produits
 à tartiner
 
-+ dans les marmelades et les
++
+
+à l’exception de la confiture
+extra, de la gelée extra et de la
+crème de marrons
 
 à l’exception de la confiture
 extra, de la gelée extra et de la
@@ -9847,29 +9864,16 @@ Denrée alimentaire
 5 g/kg
 4 g/kg
 
-10 g/kg
-10 g/kg
-BPF
-BPF
-10 mg/kg
-
-200, 202, 203 Acide sorbique et sorbates
 405 Alginate de propane-1,2-diol
 475 Esters polyglycériques d’acides gras
 476 Polyricinoléates de polyglycérol
-
-481 Stéaroyl-2-lactylate de sodium
-482 Stéaroyl-2-lactylate de calcium
-491–495 Esters de sorbitane
-100 Curcumine
-160a Carotènes
-160b Annatto, bixine, norbixine
 
 BPF
 
 509 Chlorure de calcium
 524 Hydroxyde de sodium
-2 g/kg
+
+200, 202, 203 Acide sorbique et sorbates
 
 BPF
 BPF
@@ -9877,11 +9881,9 @@ BPF
 440 Pectines
 471 Mono- et diglycérides d’acides gras
 
-200, 202, 203 Acide sorbique et sorbates
+2 g/kg
 
 10 g/kg
-
-Quantité maximale
 
 400–404 Acide alginique et alginates
 406 Agar-Agar
@@ -9890,6 +9892,22 @@ Quantité maximale
 412 Farine de graines de guar
 415 Gomme xanthane
 418 Gomme Gellane
+
+200, 202, 203 Acide sorbique et sorbates
+
+BPF
+
+Quantité maximale
+
+Additifs selon annexe 3: seuls sont autorisés:
+270 Acide lactique
+296 Acide malique
+300 Acide ascorbique
+327 Lactate de calcium
+330, 331, 333 Acide citrique et citrates
+334 Acide tartrique
+335 Tartrates sodiques
+350 Malates sodiques
 
 Additifs avec no E
 
@@ -9923,8 +9941,17 @@ Denrée alimentaire
 
 Ordonnance sur les additifs
 
+2,5 g/kg
+2 g/kg
+5 g/kg
+5 g/kg
+
 BPF
 
+297 Acide fumarique
+355–357 Acide adipinique et adipinates
+405 Alginate de propane-1,2-diol
+416 Gomme Karaya
 101 Riboflavine
 140 Chlorophylles, chlorophyllines
 141 Complexes cuivriques de chlorophylles et de
@@ -9939,30 +9966,9 @@ chlorophyllines
 171 Dioxyde de titane
 172 Oxydes et hydroxydes de fer
 
-200 mg/kg
-* dose max. autorisée:
-50 mg/kg
-
-2,5 g/kg
-2 g/kg
-5 g/kg
-5 g/kg
-
-297 Acide fumarique
-355–357 Acide adipinique et adipinates
-405 Alginate de propane-1,2-diol
-416 Gomme Karaya
-
-100 Curcumine
-102 Tartrazine
-104 Jaune de quinoléine
-110 Sunset Yellow FCF, jaune orangé S*
-120 Cochenille
-122 Azorubine, carmoisine *
-124 Ponceau 4R, rouge cochenille A*
-129 Rouge allura AC
-131 Bleu patenté V
-
+Préparations aromatisantes
+Arômes naturels
+Arômes id. aux naturels
 1 g/kg, la quantité cumulée
 d’acide benzoïque et de
 benzoates ne devant pas
@@ -9970,14 +9976,26 @@ excéder 500 mg/kg
 
 BPF
 
-Quantité maximale
+100 Curcumine
+160a Carotènes
+160b Annatto, bixine, norbixine
 
 200, 202, 203 Acide sorbique et sorbates
 210–213 Acide benzoïque et benzoates
 
-Préparations aromatisantes
-Arômes naturels
-Arômes id. aux naturels
+10 g/kg
+BPF
+BPF
+10 mg/kg
+
+491–495 Esters de sorbitane
+
+10 g/kg
+
+Quantité maximale
+
+481 Stéaroyl-2-lactylate de sodium
+482 Stéaroyl-2-lactylate de calcium
 
 Additifs avec no E
 
@@ -9992,21 +10010,34 @@ Remarques
 1 g/kg
 BPF
 
-Préparations aromatisantes
-Arômes naturels
-Arômes id. aux naturels
+200, 202, 203 Acide sorbique et sorbates
 
 BPF
 
+200 mg/kg
+* dose max. autorisée:
+50 mg/kg
+
 Quantité maximale
 
-200, 202, 203 Acide sorbique et sorbates
+Préparations aromatisantes
+Arômes naturels
+Arômes id. aux naturels
 
 Préparations aromatisantes
 Arômes naturels
 Arômes id. aux naturels
 Arômes artificiels
 
+100 Curcumine
+102 Tartrazine
+104 Jaune de quinoléine
+110 Sunset Yellow FCF, jaune orangé S*
+120 Cochenille
+122 Azorubine, carmoisine *
+124 Ponceau 4R, rouge cochenille A*
+129 Rouge allura AC
+131 Bleu patenté V
 132 Indigotine, carmin d’indigo
 133 Bleu brillant FCF
 142 Vert S
@@ -10019,25 +10050,10 @@ Arômes artificiels
 
 Additifs avec no E
 
-Additifs selon annexe 3: interdits
-
-338–341, 343, 450–452, Acide phosphorique et
-phosphates
-
 132
 
-29.1 Vermouth sans alcool, bitter sans alcool 200, 202, 203 Acide sorbique et sorbates
-
-29. Vermouth sans alcool, bitter, cidre, bière sans alcool (art. 295 à 309 ODAl)
-
-28.2 Eau minérale artificielle
-
-300 mg/l, max. 250 mg/l en
-combinaison avec de
-l’acide benzoïque et des
-benzoates
-
-500 mg/l
+28.1 Eau potable, eau de source, eau minérale Additifs selon annexe 3: interdits
+naturelle, eau gazeuse
 
 uniquement arôme de vanille
 
@@ -10046,8 +10062,6 @@ Remarques
 Police des denrées alimentaires et de divers objets usuels
 
 28. Eau potable, eau de source, eau minérale naturelle, eau minérale artificielle et eau gazeuse (art. 275 à 294 ODAl)
-28.1 Eau potable, eau de source, eau minérale Additifs selon annexe 3: interdits
-naturelle, eau gazeuse
 
 27.4 Confiture de lait
 
@@ -10055,11 +10069,12 @@ Denrée alimentaire
 
 817.021.22
 
+338–341, 343, 450–452, Acide phosphorique et
+phosphates
+
+28.2 Eau minérale artificielle
+
 133
-
-Denrée alimentaire
-
-Ordonnance sur les additifs
 
 250 mg/l à la mise en
 œuvre, résidus non décelables
@@ -10071,30 +10086,20 @@ Ordonnance sur les additifs
 phosphates
 405 Alginate de propane-1,2-diol
 
-10 mg/l
-200 mg/l, calculé en extrait
-anhydre
 BPF
 
-100 mg/l
-
-BPF
-
-900 Diméthylpolysiloxane
-999 Extraits de quillaia
 150a–d Caramels
 100 Curcumine
 101 Riboflavine
 102 Tartrazine
 104 Jaune de quinoléine
-110 Sunset Yellow FCF
-120 Cochenille
-122 Azorubine, carmoisine
-123 Amarante
-124 Ponceau 4R, rouge cochenille A
-129 Allura Red AC
-Préparations aromatisantes
-Arômes naturels
+
+10 mg/l
+200 mg/l, calculé en extrait
+anhydre
+
+900 Diméthylpolysiloxane
+999 Extraits de quillaia
 
 5 g/l
 
@@ -10108,13 +10113,28 @@ Arômes naturels
 
 220–224, 226–228 Anhydride sulfureux et sulfites
 
+300 mg/l, max. 250 mg/l en
+combinaison avec de
+l’acide benzoïque et des
+benzoates
+
+500 mg/l
+
 Quantité maximale
 
 210–213 Acide benzoïque et benzoates
 
+29.1 Vermouth sans alcool, bitter sans alcool 200, 202, 203 Acide sorbique et sorbates
+
+29. Vermouth sans alcool, bitter, cidre, bière sans alcool (art. 295 à 309 ODAl)
+
+Additifs selon annexe 3: interdits
+
 Additifs avec no E
 
-à l’exception du vermouth
+Denrée alimentaire
+
+Ordonnance sur les additifs
 
 dans les boissons anisées
 
@@ -10128,91 +10148,95 @@ Remarques
 
 134
 
-Café, succédanés du café et leurs extraits
-
-901 Cire d’abeilles
-902 Cire de candelilla
-903 Cire de carnauba
-904 Shellak
-
-30. Café, succédanés du café (art. 310 à 319 ODAl)
-
 29.3 Bière sans alcool
 
-200, 202, 203 Acide sorbique et sorbates
-220–224, 226–228 Anhydride sulfureux et sulfites
-
 29.2 Cidre sans alcool
-150a–d Caramels
-160a Carotènes
-160c Extrait de paprika
-161b Lutéine
-Additifs selon annexe 3: seuls sont autorisés:
-296, 350–352 Acide malique et malates
-300–302 Acide ascorbique et ascorbates
-330–333 Acide citrique et citrates
-334–337 Acide tartrique et tartrates
-210–213 Acide benzoïque et benzoates
-220–224, 226–228 Anhydride sulfureux et sulfites
-405 Alginate de propane-1,2-diol
-950 Acésulfame-K
-951 Aspartame
-954 Saccharine et ses sels
-959 Néohespéridine DC
-150a–d Caramels
-Additifs selon annexe 3: seuls sont autorisés:
-270 Acide lactique
-300 Acide ascorbique
-301 Ascorbate de sodium
-330 Acide citrique
-414 Gomme arabique
-
-Additifs avec no E
 
 Denrée alimentaire
 
 817.021.22
 
-BPF
+Additifs selon annexe 3: seuls sont autorisés:
+270 Acide lactique
+300 Acide ascorbique
+
+150a–d Caramels
 
 BPF
 
-BPF
-150 mg/l
-1 g/l
-2,5 g/l
-200 mg/l
-20 mg/l
 100 mg/l
 350 mg/l
 600 mg/l
 80 mg/l
 10 mg/l
+
+950 Acésulfame-K
+951 Aspartame
+954 Saccharine et ses sels
+959 Néohespéridine DC
+
 BPF
+150 mg/l
+1 g/l
+2,5 g/l
+
+405 Alginate de propane-1,2-diol
 
 200 mg/l
 
+Additifs selon annexe 3: seuls sont autorisés:
+296, 350–352 Acide malique et malates
+300–302 Acide ascorbique et ascorbates
+330–333 Acide citrique et citrates
+334–337 Acide tartrique et tartrates
+
+200 mg/l
+20 mg/l
+
 BPF
+
+150a–d Caramels
+160a Carotènes
+160c Extrait de paprika
+161b Lutéine
+
+210–213 Acide benzoïque et benzoates
+220–224, 226–228 Anhydride sulfureux et sulfites
 
 200 mg/l
 80 mg/l
 
+BPF
+
+Préparations aromatisantes
+Arômes naturels
+200, 202, 203 Acide sorbique et sorbates
+220–224, 226–228 Anhydride sulfureux et sulfites
+
+100 mg/l
+
 Quantité maximale
 
-comme agents d’enrobage
-pour les grains de café
+110 Sunset Yellow FCF
+120 Cochenille
+122 Azorubine, carmoisine
+123 Amarante
+124 Ponceau 4R, rouge cochenille A
+129 Allura Red AC
+
+Additifs avec no E
 
 dans la bière en fût
+
+à l’exception du vermouth
 
 Remarques
 
 Police des denrées alimentaires et de divers objets usuels
 
-Additifs selon annexe 3: interdits
-
-Préparations aromatisantes
-Arômes naturels
-Arômes id. aux naturels
+301 Ascorbate de sodium
+330 Acide citrique
+414 Gomme arabique
 
 Additifs avec no E
 
@@ -10222,11 +10246,9 @@ Préparations aromatisantes
 Arômes naturels
 Arômes id. aux naturels
 Arômes de fumée
-BPF
 
-BPF
-
-Quantité maximale
+comme agents d’enrobage
+pour les grains de café
 
 Remarques
 
@@ -10237,36 +10259,18 @@ Remarques
 Boissons instantanées et boissons prêtes à la
 consommation
 
-150 mg/l
-250 mg/l à la mise en
-oeuvre, résidus non décelables
-1 g/l
-
-242 Dicarbonate de diméthyle
-
-297 Acide fumarique
-
+600 mg/l
 300 mg/l, max. 250 mg/l en
 combinaison avec de
 l’acide benzoïque ou des
 benzoates
-
-200, 202, 203 Acide sorbique et sorbates
-
-210–213 Acide benzoïque et benzoates
-
-600 mg/l
+150 mg/l
 
 200, 202, 203 Acide sorbique et sorbates
 210–213 Acide benzoïque et benzoates
+200, 202, 203 Acide sorbique et sorbates
 
-dans les poudres instantanées
-pour boissons à base de thé, de
-plantes à infusion, de fruits ou
-de guarana
-
-dans les concentrés liquides et
-les boissons prêtes à consommer
+210–213 Acide benzoïque et benzoates
 
 dans les boissons prêtes à
 consommer
@@ -10278,12 +10282,45 @@ dans les concentrés liquides
 
 Thé, maté, plantes et fruits à infusion et
 leurs extraits
+BPF
+
+BPF
+
+Préparations aromatisantes
+Arômes naturels
+Arômes id. aux naturels
+Additifs selon annexe 3: interdits
+
+BPF
+
+BPF
+
+Quantité maximale
+
+901 Cire d’abeilles
+902 Cire de candelilla
+903 Cire de carnauba
+904 Shellak
 
 31. Thé, maté, plantes et fruits à infusion (art. 320 à 324 ODAl)
+
+Café, succédanés du café et leurs extraits
+
+30. Café, succédanés du café (art. 310 à 319 ODAl)
 
 Denrée alimentaire
 
 Ordonnance sur les additifs
+
+136
+
+Denrée alimentaire
+
+817.021.22
+
+250 mg/l à la mise en
+oeuvre, résidus non décelables
+1 g/l
 
 2 g/kg
 10 g/l
@@ -10297,6 +10334,10 @@ Ordonnance sur les additifs
 BPF
 BPF
 
+297 Acide fumarique
+
+338–341, 343, 450–452 Acide phosphorique et
+phosphates
 355–357 Acide adipinique et adipinates
 363 Acide succinique
 473 Sucroesters d’acides gras
@@ -10313,29 +10354,11 @@ Arômes naturels
 Arômes id. aux naturels
 Arômes de fumée
 
-136
-
-34.1 Cacao, chocolat et produits contenant
-du cacao ou du chocolat
-
 Quantité maximale
 
-5 g/kg
-10 g/kg
-BPF
+242 Dicarbonate de diméthyle
 
-476 Polyricinoléates de polyglycérol
-492 Tristéarate de sorbitane
-901 Cire d’abeilles
-902 Cire de candelilla
-903 Cire de carnauba
-904 Shellak
-
-comme agents d’enrobage
-pour dragées
-
-dans les chocolats et les
-confiseries à base de cacao
+Additifs avec no E
 
 à l’exception du café et des
 succédanés de café
@@ -10356,20 +10379,30 @@ dans la poudre instantanée
 dans les thés et les infusions
 instantanés
 
+dans les poudres instantanées
+pour boissons à base de thé, de
+plantes à infusion, de fruits ou
+de guarana
+
+dans les concentrés liquides et
+les boissons prêtes à consommer
+
 Remarques
 
 Police des denrées alimentaires et de divers objets usuels
 
-338–341, 343, 450–452 Acide phosphorique et
-phosphates
-
 Additifs avec no E
 
-34. Cacao, chocolat, autres produits à base de cacao (art. 328 à 356 ODAl)
+137
 
-Denrée alimentaire
+34.1 Cacao, chocolat et produits contenant
+du cacao ou du chocolat
 
-817.021.22
+5 g/kg
+10 g/kg
+BPF
+
+BPF
 
 BPF
 
@@ -10386,6 +10419,13 @@ BPF
 sèche dégraissée, exprimé
 en carbonates de potassium
 
+492 Tristéarate de sorbitane
+901 Cire d’abeilles
+902 Cire de candelilla
+903 Cire de carnauba
+904 Shellak
+174 Argent
+175 Or
 Préparations aromatisantes
 Arômes naturels
 Arômes id. aux naturels
@@ -10404,48 +10444,15 @@ Additifs selon annexe 3: seuls sont autorisés:
 524–528 Hydroxydes
 530 Oxyde de magnésium
 
-137
-
-35.1 Epices, préparations d’épices
-
-1 g/l
-150 mg/kg
-
-220–224, 226–228 Anhydride sulfureux et sulfites
-
-BPF
-
-200, 202, 203 Acide sorbique et sorbates
-210–213 Acide benzoïque et benzoates
-
-35. Epices, sel comestible, moutarde (art. 357 à 365 ODAl)
-
-150 a–d Caramels
-
-1 g/l
-
-BPF
-
 Quantité maximale
 
-174 Argent
-175 Or
+476 Polyricinoléates de polyglycérol
 
-Additifs avec no E
-
-34.2 Produits pour la préparation de boissons 200, 202, 203 Acide sorbique et sorbates
-à base de cacao
-210–213 Acide benzoïque et benzoates
+34. Cacao, chocolat, autres produits à base de cacao (art. 328 à 356 ODAl)
 
 Denrée alimentaire
 
 Ordonnance sur les additifs
-
-dans le gingembre séché
-
-dans les préparations d’épices
-
-dans les produits liquides
 
 comme agents d’enrobage
 
@@ -10458,19 +10465,21 @@ lait
 dans les décorations pour
 pralinés
 
+comme agents d’enrobage
+pour dragées
+
+dans les chocolats et les
+confiseries à base de cacao
+
 Remarques
 
 817.021.22
 
+Additifs avec no E
+
 138
 
-Denrée alimentaire
-
-817.021.22
-
-500 mg/kg
-
-BPF
+35.1 Epices, préparations d’épices
 
 101 Riboflavine
 140 Chlorophylles, chlorophyllines
@@ -10485,6 +10494,14 @@ chlorophyllines
 170 Carbonate de calcium
 171 Dioxyde de titane
 172 Oxydes et hydroxydes de fer
+
+500 mg/kg
+
+BPF
+
+310–312 Gallates
+320 BHA
+
 100 Curcumine
 102 Tartrazine
 104 Jaune de quinoléine
@@ -10494,35 +10511,51 @@ chlorophyllines
 124 Ponceau 4R, rouge cochenille A
 129 Rouge allura AC
 131 Bleu patenté V
-132 Indigotine, carmin d’indigo
-133 Bleu brillant FCF
-142 Vert S
-151 Noir brillant BN, noir PN
-155 Brun HT
-160d Lycopène
-160e ß-apo-8’caroténal (C30)
-160f Ester éthylique de l’acide ß-apo8’caroténoïque (C30)
-161b Lutéine
 
+150 mg/kg
 200 mg/kg, rapporté à la
 matière grasse
 
-Quantité maximale
+220–224, 226–228 Anhydride sulfureux et sulfites
 
-310–312 Gallates
-320 BHA
+1 g/l
 
-Additifs avec no E
+BPF
+
+1 g/l
+
+dans les préparations d’épices
 
 dans les préparations d’épices
 
 dans les préparations d’épices
 
+dans le gingembre séché
+
 dans les préparations d’épices
+
+dans les produits liquides
 
 Remarques
 
 Police des denrées alimentaires et de divers objets usuels
+
+Quantité maximale
+
+200, 202, 203 Acide sorbique et sorbates
+210–213 Acide benzoïque et benzoates
+
+35. Epices, sel comestible, moutarde (art. 357 à 365 ODAl)
+
+150 a–d Caramels
+
+34.2 Produits pour la préparation de boissons 200, 202, 203 Acide sorbique et sorbates
+à base de cacao
+210–213 Acide benzoïque et benzoates
+
+Denrée alimentaire
+
+817.021.22
 
 139
 
@@ -10534,14 +10567,10 @@ Denrée alimentaire
 
 Ordonnance sur les additifs
 
+1 g/kg
 500 mg/kg
 250 mg/kg
 BPF
-
-350 mg/kg
-350 mg/kg
-320 mg/kg
-50 mg/kg
 
 220–224, 226–228 Anhydride sulfureux et sulfites
 220–224, 226–228 Anhydride sulfureux et sulfites
@@ -10550,17 +10579,6 @@ BPF
 953 Isomaltol
 965 Maltitol
 966 Lactitol
-967 Xylitol
-950 Acésulfame-K
-951 Aspartame
-954 Saccharine et ses sels
-959 Néohespéridine DC
-101 Riboflavine
-140 Chlorophylles, chlorophyllines
-141 Complexes cuivriques de chlorophylles et de
-chlorophyllines
-
-1 g/kg
 
 BPF
 
@@ -10587,6 +10605,15 @@ Arômes de transformation
 
 Additifs selon annexe 3: interdits dans les épices
 
+132 Indigotine, carmin d’indigo
+133 Bleu brillant FCF
+142 Vert S
+151 Noir brillant BN, noir PN
+155 Brun HT
+160d Lycopène
+160e ß-apo-8’caroténal (C30)
+160f Ester éthylique de l’acide ß-apo8’caroténoïque (C30)
+161b Lutéine
 Préparations aromatisantes
 Arômes naturels
 
@@ -10608,10 +10635,28 @@ Denrée alimentaire
 
 817.021.22
 
-Préparations aromatisantes
-Arômes naturels
-Arômes id. aux naturels
+350 mg/kg
+350 mg/kg
+320 mg/kg
+50 mg/kg
 
+BPF
+
+300 mg/kg
+
+101 Riboflavine
+140 Chlorophylles, chlorophyllines
+141 Complexes cuivriques de chlorophylles et de
+chlorophyllines
+150a–d Caramels
+153 Charbon végétal
+160a Carotènes
+160c Extrait de paprika
+162 Rouge de betterave, bétanine
+163 Anthocyanes
+170 Carbonate de calcium
+171 Dioxyde de titane
+172 Oxydes et hydroxydes de fer
 100 Curcumine
 102 Tartrazine
 104 Jaune de quinoléine
@@ -10628,39 +10673,38 @@ Arômes id. aux naturels
 155 Brun HT
 160d Lycopène
 160e ß-apo-8’caroténal (C30)
-160f Ester éthylique de l’acide ß-apo8’caroténoïque (C30)
-161b Lutéine
-
-150a–d Caramels
-153 Charbon végétal
-160a Carotènes
-160c Extrait de paprika
-162 Rouge de betterave, bétanine
-163 Anthocyanes
-170 Carbonate de calcium
-171 Dioxyde de titane
-172 Oxydes et hydroxydes de fer
-
-Additifs avec no E
-
-BPF
-
-300 mg/kg
-
-BPF
 
 Quantité maximale
+
+950 Acésulfame-K
+951 Aspartame
+954 Saccharine et ses sels
+959 Néohespéridine DC
+
+967 Xylitol
+
+Additifs avec no E
 
 Remarques
 
 Police des denrées alimentaires et de divers objets usuels
 
+Préparations aromatisantes
+Arômes naturels
+Arômes id. aux naturels
+
+160f Ester éthylique de l’acide ß-apo8’caroténoïque (C30)
+161b Lutéine
+
 Additifs avec no E
+
+BPF
 
 Quantité maximale
 
 141
 
+400 mg/l
 260 mg/l
 
 210 mg/l
@@ -10669,10 +10713,6 @@ Quantité maximale
 
 80 mg/l
 
-500 mg/l
-
-BPF
-
 220–224, 226–228 Anhydride sulfureux et sulfites
 
 220–224, 226–228 Anhydride sulfureux et sulfites
@@ -10681,29 +10721,20 @@ BPF
 
 220–224, 226–228 Anhydride sulfureux et sulfites
 
-1105 Lysozyme
+200 mg/l
 
-150a–d Caramels
+220–224, 226–228 Anhydride sulfureux et sulfites
 
-36. Vin, bourru, jus de raisin pasteurisé en cours de fermentation, boissons contenant du vin (art. 366 à 377a ODAl)
 36.1 Vin, vin mousseux, vin pétillant ou
 200, 202, 203 Acide sorbique et sorbates
-200 mg/l
 perlé, vin de liqueur, bourru, jus de raisin, jus
 de raisin en cours de fermentation, pasteurisé
-220–224, 226–228 Anhydride sulfureux et sulfites
-400 mg/l
+
+36. Vin, bourru, jus de raisin pasteurisé en cours de fermentation, boissons contenant du vin (art. 366 à 377a ODAl)
 
 Denrée alimentaire
 
 Ordonnance sur les additifs
-
-dans les vins de liqueur
-
-en cas d’adjonction au vin et
-au moût de raisin, la somme
-des adjonctions ne doit pas
-dépasser 500 mg/l.
 
 dans le bourru, le jus de
 raisin ou moût de raisins en
@@ -10734,25 +10765,19 @@ Remarques
 
 817.021.22
 
-Additifs selon annexe 3: seuls sont autorisés:
-170 Carbonate de calcium
-300 Acide ascorbique
-330 Acide citrique
-334 Acide L(+)- tartrique ou 296 Acide malique
+BPF
 
 174 Argent
 175 Or
 
-Additifs avec no E
+336 Tartrates de potassium
+353 Acide métatartrique
+354 Tartrate de calcium
+501 Carbonate acide de potassium
 
 142
 
 110 Sunset Yellow FCF *
-120 Cochenille
-122 Azorubine, carmoisine
-123 Amarante
-124 Ponceau 4R, rouge cochenille A
-129 Rouge allura AC *
 
 100 mg/l
 
@@ -10766,7 +10791,11 @@ BPF
 
 BPF
 
+150a–d Caramels
+
 30 mg/l
+
+200 mg/l
 
 BPF
 150 mg/l
@@ -10777,13 +10806,22 @@ BPF
 100 mg/l
 BPF
 BPF
-200 mg/l
 
 BPF
 
+150a–d Caramels
+
+Additifs selon annexe 3: seuls sont autorisés:
+170 Carbonate de calcium
+300 Acide ascorbique
+330 Acide citrique
+334 Acide L(+)- tartrique ou 296 Acide malique
+
+500 mg/l
+
+Quantité maximale
+
 dans les bitter soda, bitter vino
-et americano
-* sauf dans l’americano
 
 dans l’americano
 
@@ -10797,18 +10835,21 @@ le bitter vino et l’americano
 dans les vins mousseux ou
 pétillants
 
+dans les vins de liqueur
+
+en cas d’adjonction au vin et
+au moût de raisin, la somme
+des adjonctions ne doit pas
+dépasser 500 mg/l.
+
 Remarques
 
 Police des denrées alimentaires et de divers objets usuels
 
-Quantité maximale
+1105 Lysozyme
 
-150a–d Caramels
+Additifs avec no E
 
-336 Tartrates de potassium
-353 Acide métatartrique
-354 Tartrate de calcium
-501 Carbonate acide de potassium
 36.2 Boissons à base de vin (boissons aroma- 200, 202, 203 Acide sorbique et sorbates
 tisées à base de vin, cocktails aromatisés de
 produits vini-viticoles, vins aromatisés)
@@ -10823,6 +10864,10 @@ Denrée alimentaire
 Denrée alimentaire
 
 Ordonnance sur les additifs
+
+BPF
+
+200 mg/l
 
 100 Curcumine
 102 Tartrazine
@@ -10840,8 +10885,8 @@ Ordonnance sur les additifs
 155 Brun HT
 160d Lycopène
 160e ß-apo-8’caroténal (C30)
-160f Ester éthylique de l’acide ß-apo8’caroténoïque (C30)
-161b Lutéine
+
+Quantité maximale
 
 101 Riboflavine
 140 Chlorophylles, chlorophyllines
@@ -10857,14 +10902,14 @@ chlorophyllines
 171 Dioxyde de titane
 172 Oxydes et hydroxydes de fer
 
+120 Cochenille
+122 Azorubine, carmoisine
+123 Amarante
+124 Ponceau 4R, rouge cochenille A
+129 Rouge allura AC *
+
 Additifs avec no E
 
-200 mg/l
-
-BPF
-
-Quantité maximale
-
 sauf dans les bitter soda,
 bitter vino, americano,
 sangria, clarea et zurra
@@ -10872,6 +10917,9 @@ sangria, clarea et zurra
 sauf dans les bitter soda,
 bitter vino, americano,
 sangria, clarea et zurra
+
+et americano
+* sauf dans l’americano
 
 Remarques
 
@@ -10880,6 +10928,9 @@ Remarques
 Préparations aromatisantes
 Arômes naturels
 Arômes id. aux naturels*
+
+160f Ester éthylique de l’acide ß-apo8’caroténoïque (C30)
+161b Lutéine
 
 Additifs avec no E
 
@@ -10895,18 +10946,16 @@ Police des denrées alimentaires et de divers objets usuels
 
 144
 
-1 g/l
-5 g/l
+37.1 Cidre, cidre dilué, vin de fruits, jus de
+fruits à pépins en cours de fermentation,
+boissons à base de cidre ou de vin de fruits
+
 350 mg/l
 600 mg/l
 250 mg/l
 80 mg/l
 30 mg/l
 
-BPF
-
-338–341, 343, 450–452 Acide phosphorique et
-phosphates
 473 Sucroesters d’acides gras
 474 Sucroglycérides
 950 Acésulfame-K
@@ -10914,6 +10963,14 @@ phosphates
 952 Acide cyclamique et ses sels
 954 Saccharine et ses sels
 959 Néohespéridine DC
+
+BPF
+
+5 g/l
+
+338–341, 343, 450–452 Acide phosphorique et
+phosphates
+
 101 Riboflavine*
 140 Chlorophylles, chlorophyllines*
 141 Complexes cuivriques de chlorophylles et de
@@ -10924,9 +10981,15 @@ chlorophyllines*
 160c Extrait de paprika
 162 Rouge de betterave, bétanine*
 163 Anthocyanes*
-170 Carbonate de calcium*
-171 Dioxyde de titane*
-172 Oxydes et hydroxydes de fer*
+
+200 mg/l
+1 g/l
+
+220–224, 226–228 Anhydride sulfureux et sulfites
+
+200 mg/l
+
+200, 202, 203 Acide sorbique et sorbates
 
 * seulement dans les boissons
 à base de cidre ou de vin de
@@ -10942,13 +11005,6 @@ dans les boissons à base de
 cidre ou de vin de fruits
 
 37. Cidre, vin de fruits, jus de fruits à pépins en cours de fermentation, boissons à base de cidre ou de vin de fruits, hydromel (art. 378 à 393b ODAl)
-37.1 Cidre, cidre dilué, vin de fruits, jus de
-200, 202, 203 Acide sorbique et sorbates
-200 mg/l
-fruits à pépins en cours de fermentation,
-boissons à base de cidre ou de vin de fruits
-220–224, 226–228 Anhydride sulfureux et sulfites
-200 mg/l
 
 Denrée alimentaire
 
@@ -10962,6 +11018,8 @@ Denrée alimentaire
 
 Ordonnance sur les additifs
 
+200, 202, 203 Acide sorbique et sorbates
+
 Additifs selon annexe 3: seuls sont autorisés dans le
 cidre, le cidre dilué, le vin de fruits, le jus de fruits
 à pépins en cours de fermentation:
@@ -10969,10 +11027,6 @@ cidre, le cidre dilué, le vin de fruits, le jus de fruits
 300–302 Acide ascorbique et ascorbates
 330–333 Acide citrique et citrates
 334–337 Acide tartrique et tartrates
-200, 202, 203 Acide sorbique et sorbates
-220–224, 226–228 Anhydride sulfureux et sulfites
-338–341,343, 450–452 Acide phosphorique et
-phosphates
 
 Préparations aromatisantes
 Arômes naturels
@@ -10997,15 +11051,18 @@ Arômes id. aux naturels
 160f Ester éthylique de l’acide ß-apo8’caroténoïque (C30)*
 161b Lutéine
 
+170 Carbonate de calcium*
+171 Dioxyde de titane*
+172 Oxydes et hydroxydes de fer*
+
 Additifs avec no E
+
+200 mg/l
 
 BPF
 150 mg/l
 1 g/l
 2,5 g/l
-200 mg/l
-200 mg/l
-1 g/l
 
 BPF
 
@@ -11034,7 +11091,6 @@ Denrée alimentaire
 
 817.021.22
 
-50 mg/l
 20 mg/l
 100 mg/l
 350 mg/l
@@ -11053,7 +11109,18 @@ BPF
 
 150a–d Caramels
 
+50 mg/l
+
 BPF
+
+5 g/l
+
+200 mg/l
+1 g/l
+
+Quantité maximale
+
+220–224, 226–228 Anhydride sulfureux et sulfites
 
 101 Riboflavine
 140 Chlorophylles, chlorophyllines
@@ -11070,22 +11137,20 @@ chlorophyllines
 172 Oxydes et hydroxydes de fer
 
 220–224, 226–228 Anhydride sulfureux et sulfites
-
-5 g/l
-
-Quantité maximale
-
+338–341,343, 450–452 Acide phosphorique et
+phosphates
 473 Sucroesters d’acides gras
 474 Sucroglycérides
 
 Additifs avec no E
 
-dans les bières ayant une
-acidité minimale de 30 milliéquivalents, exprimée en
 NaOH, dans les bières brunes
 et les bières ayant une
 teneur en alcool ne dépassant
 pas 1,2 % vol.
+
+dans les bières ayant une
+acidité minimale de 30 milliéquivalents, exprimée en
 
 dans la bière subissant une
 seconde fermentation en fût
@@ -11207,6 +11272,8 @@ BPF
 
 100 mg/l
 
+BPF
+
 100 Curcumine
 101 Riboflavine
 102 Tartrazine
@@ -11220,13 +11287,12 @@ BPF
 150a–d Caramels
 
 30 mg/l
-BPF
 
-123 Amarante
+150a–d, Caramels
 
 Quantité maximale
 
-150a–d, Caramels
+123 Amarante
 
 Additifs avec no E
 
@@ -11283,30 +11349,31 @@ Additifs avec no E
 
 149
 
-338–341, 343, 450–452 Acide phosphorique et
-phosphates
-
-39a. Autres boissons contenant de l’alcool (art. 432a à 432d ODAl)
 Autres boissons contenant de l’alcool
-200, 202, 203 Acide sorbique et sorbates
-210–213 Acide benzoïque et benzoates
-220–224, 226–228 Anhydride sulfureux et sulfites
 
-Denrée alimentaire
-
-Ordonnance sur les additifs
-
+200 mg/l
+200 mg/l
+200 mg/l
 1 g/l
 
-200 mg/l
-200 mg/l
-200 mg/l
+220–224, 226–228 Anhydride sulfureux et sulfites
+338–341, 343, 450–452 Acide phosphorique et
+phosphates
 
 BPF
 
 200 mg/l
 
 Quantité maximale
+
+200, 202, 203 Acide sorbique et sorbates
+210–213 Acide benzoïque et benzoates
+
+39a. Autres boissons contenant de l’alcool (art. 432a à 432d ODAl)
+
+Denrée alimentaire
+
+Ordonnance sur les additifs
 
 dans la vodka, les liqueurs,
 les bitters et le carvi
