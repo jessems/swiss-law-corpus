@@ -1,0 +1,75 @@
+---
+jurisdiction: "BS"
+number: "831.290"
+title: "Verordnung über die Erhebung von Verwaltungskostenbeiträgen durch die Kantonale Ausgleichskasse/AHV"
+lang: "de"
+version: "1984-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/831.290/versions/4158/show_as_json"
+lexfind: "https://www.lexfind.ch/fe/de/tol/2929"
+format: "lexwork"
+---
+
+831.290
+
+Verordnung über die Erhebung von Verwaltungskostenbeiträgen durch die Kantonale Ausgleichskasse/AHV
+
+Vom 8. November 1983 (Stand 1. Januar 1984)
+
+Der Regierungsrat des Kantons Basel-Stadt,
+
+gestützt auf Art. 69 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung vom 20. Dezember 1946[^1] und § 15 des kantonalen Einführungsgesetzes zum Bundesgesetz über die Alters- und Hinterlassenenversicherung vom 21. Oktober 1948[^2], Art. 18 Abs. 2 des Bundesgesetzes über Familienzulagen in der Landwirtschaft (FLG) vom 20. Juni 1952[^3], Art. 22 des Bundesgesetzes über die Erwerbsersatzordnung für Wehr- und Zivilschutzpflichtige vom 25. September 1952[^4], Art. 66 des Bundesgesetzes über die Invalidenversicherung vom 19. Juni 1959[^5] und § 2 des kantonalen Einführungsgesetzes zum Bundesgesetz über die Invalidenversicherung vom 11. Januar 1962[^6], in Anwendung von Art. 1 der Verordnung des Eidgenössischen Departements des Innern über den Höchstansatz der Verwaltungskostenbeiträge in der AHV vom 11. Oktober 1972[^7],
+
+beschliesst:
+
+###### § 1
+
+<sup>1</sup> Der Verwaltungskostenbeitrag an die Ausgleichskasse des Kantons Basel-Stadt auf den Arbeitnehmer- und Arbeitgeberbeiträgen der eidgenössischen Alters- und Hinterlassenenversicherung, der eidgenössischen Invalidenversicherung, der Erwerbsersatzordnung sowie auf den Arbeitgeberbeiträgen gemäss FLG beträgt 3%.
+
+###### § 2
+
+<sup>1</sup> Arbeitgebern, die der Kasse für die Buchung einwandfreie Lohnbescheinungen einreichen und ihre Abrechnungs- und Zahlungsfrist gegenüber der Kasse ordnungsgemäss erfüllen, wird der Ansatz des Verwaltungskostenbeitrages wie folgt ermässigt:
+
+Bei einer jährlichen Lohnsumme
+
+von 1 Mio. bis 4 Mio. Franken auf 2,5%
+
+4 Mio. bis 40 Mio. Franken auf 2%
+
+über 40 Mio. Franken auf 1,9%
+
+###### § 3
+
+<sup>1</sup> Gibt das Abrechnungs- und Zahlungsverfahren mehrfach zu Mahnungen und Betreibungen Anlass oder verursacht die Bereinigung der Lohnbescheinigungen eine wesentliche Mehrarbeit, so kann der Verwaltungskostenbeitrag wiederum bis auf 3% erhöht werden.
+
+###### § 4
+
+<sup>1</sup> Der Verwaltungskostenbeitrag auf den Beiträgen der Nichterwerbstätigen und Selbständigerwerbenden an die eidgenössische Alters- und Hinterlassenenversicherung, die eidgenössische Invalidenversicherung und die Erwerbsersatzordnung beträgt 3%.
+
+###### § 5
+
+<sup>1</sup> In Fällen, wo der Kanton Basel-Stadt als Wohnsitzkanton gemäss Art. 11 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung den Minimalbeitrag zu leisten hat, wird auf die Erhebung von Verwaltungskostenbeiträgen verzichtet.
+
+Diese Verordnung ist zu publizieren; sie wird auf den 1. Januar 1984 wirksam und ersetzt die Verordnung über die Erhebung von Verwaltungskostenbeiträgen durch die Kantonale Ausgleichskasse/AHV vom 2. November 1948[^8] sowie den Beschluss des Regierungsrates betreffend Abänderung der Verordnung vom 2. November 1948 über die Erhebung von Verwaltungskostenbeiträgen durch die Ausgleichskasse Basel-Stadt der eidgenössischen AHV vom 21. April 1953.
+
+KB 12.11.1983
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 08.11.1983 | 01.01.1984 | Erlass | Erstfassung | KB 12.11.1983 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 08.11.1983 | 01.01.1984 | Erstfassung | KB 12.11.1983 |
+
+[^1]: SR 831.10.
+[^2]: SG 832.200. Jetzt: Gesetz vom 5. 6. 1991.
+[^3]: SR 836.1.
+[^4]: SR 834.1. Titel jetzt: Bundesgesetz über den Erwerbsersatz für Dienstleistende und bei Mutterschaft (Erwerbsersatzgesetz, EOG).
+[^5]: SR 831.20.
+[^6]: SG 832.500.
+[^7]: SR 831.143.41.
+[^8]: Die Verordnung vom 2. 11. 1948, mit Abänderung vom 21. 4. 1953, ist bereits durch RRB vom 14. 2. 1956 aufgehoben worden.
