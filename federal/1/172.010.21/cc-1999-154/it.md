@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/154"
 title: "Ordinanza del 14 dicembre 1998 sulla gestione immobiliare e la logistica della Confederazione (OILC)"
 short: "OILC"
 lang: "it"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/154/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-154-20040101-it-pdf-a.pdf"
+version: "2005-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/154/20050201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-154-20050201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ della Confederazione
 172.010.21
 
 (OILC)
-del 14 dicembre 1998 (Stato 20 gennaio 2004)
+del 14 dicembre 1998 (Stato 1° febbraio 2005)
 
 Il Consiglio federale svizzero,
 visti gli articoli 43 capoversi 2 e 3, nonché 47 capoverso 2 della legge sull’organizzazione del Governo e dell’Amministrazione1 (LOGA),
@@ -221,8 +221,8 @@ ca, tattica e operativa della gestione immobiliare.
 14
 
 Nuovo testo giusta il n. I dell’O del 14 giu. 2002 (RU 2002 2047).
-Nuovo testo giusta il n. II 2 dell'all. all'O del 19 nov. 2003 sul settore dei PF, in vigore dal
-1° gen. 2004 (RS 414.110.3).
+Nuovo testo giusta il n. II 2 dell’all. all’O del 19 nov. 2003 sul settore dei PF, in vigore
+dal 1° gen. 2004 (RS 414.110.3).
 Nuovo testo giusta il n. I dell’O del 14 giu. 2002 (RU 2002 2047).
 Abrogato dal n. I dell’O del 14 giu. 2002 (RU 2002 2047).
 Nuovo testo giusta il n. I dell’O del 14 giu. 2002 (RU 2002 2047).
@@ -290,7 +290,8 @@ periodico con commento quale controllo dei crediti di pagamento e dei crediti d�
 d.
 
 indagini (audit): il Dipartimento di cui fa parte l’OCI può predisporre la
-realizzazione di indagini per tutti i progetti e i processi della gestione immobiliare.
+realizzazione di indagini per tutti i progetti e i processi della gestione
+immobiliare.
 
 4 Nell’ambito della direzione operativa, essi adempiono segnatamente i seguenti
 
@@ -601,6 +602,7 @@ Stanziamento di crediti nella gestione immobiliare
 liare, il dipartimento di cui fa parte l’OCI chiede ogni anno in un messaggio relativo
 alle costruzioni, e per il settore dei PF nell’allegato del messaggio sul preventivo, un
 credito d’impegno sotto forma di credito collettivo con i seguenti ambiti di attribuzione:30
+a.
 
 28
 29
@@ -608,27 +610,22 @@ credito d’impegno sotto forma di credito collettivo con i seguenti ambiti di a
 
 8
 
-a.
-
 un credito complessivo per tutti i progetti che richiedono spese per oltre 10
 milioni di franchi ciascuno, con spiegazioni per ogni singolo progetto;
 
-b.
-
-un credito complessivo con un elenco commentato delle opere per tutti i
-progetti che richiedono ciascuno oltre 1 milione di franchi, ma non più di 10
-milioni di franchi;
-
 Introdotto dal n. I dell’O del 14 giu. 2002 (RU 2002 2047).
 Nuovo testo giusta il n. I dell’O del 14 giu. 2002 (RU 2002 2047).
-Nuovo testo giusta il n. II 2 dell'all. all'O del 19 nov. 2003 sul settore dei PF, in vigore dal
-1° gen. 2004 (RS 414.110.3).
+Nuovo testo giusta il n. II 2 dell’all. all’O del 19 nov. 2003 sul settore dei PF, in vigore
+dal 1° gen. 2004 (RS 414.110.3).
 
 Gestione immobiliare e logistica della Confederazione
 
-c.
-
 172.010.21
+
+b.31 un credito complessivo con un elenco commentato delle opere per tutti i
+progetti che richiedono ciascuno oltre 3 milioni di franchi, ma non più di
+10 milioni di franchi;
+c.
 
 un credito quadro opportunamente articolato per tutti gli altri progetti di costruzione.
 
@@ -672,12 +669,12 @@ le concezioni globali;
 
 c.
 
-le spese di oltre 10 milioni di franchi per progetto.31
+le spese di oltre 10 milioni di franchi per progetto.32
 
-Art. 1732
+Art. 1733
 
 Capitolo 3: Logistica
-Art. 1833
+Art. 1834
 
 Destinatari
 
@@ -686,8 +683,26 @@ Destinatari
 seguenti destinatari:
 a.
 
-le unità dell’Amministrazione federale secondo l’allegato OLOGA34, senza
+31
+32
+33
+34
+35
+
+le unità dell’Amministrazione federale secondo l’allegato OLOGA35, senza
 le unità dotate di personalità giuridica e di contabilità propria;
+
+Nuovo testo giusta il n. I dell’O del 19 gen. 2005 (RU 2005 481).
+Nuovo testo giusta il n. I dell’O del 14 giu. 2002 (RU 2002 2047).
+Abrogato dal n. I dell’O del 14 giu. 2002 (RU 2002 2047).
+Nuovo testo giusta il n. I dell’O del 14 giu. 2002 (RU 2002 2047).
+RS 172.010.1
+
+9
+
+172.010.21
+
+Organizzazione dell'Amministrazione federale
 
 b.
 
@@ -700,22 +715,7 @@ le commissioni extraparlamentari secondo l’articolo 57 capoverso 2 LOGA.
 2 I destinatari sono tenuti a soddisfare il proprio fabbisogno di beni e di prestazioni
 
 di cui all’articolo 19 tramite l’UFCL.
-31
-32
-33
-34
-
-Nuovo testo giusta il n. I dell’O del 14 giu. 2002 (RU 2002 2047).
-Abrogato dal n. I dell’O del 14 giu. 2002 (RU 2002 2047).
-Nuovo testo giusta il n. I dell’O del 14 giu. 2002 (RU 2002 2047).
-RS 172.010.1
-
-9
-
-172.010.21
-Art. 1935
-
-Organizzazione dell'Amministrazione federale
+Art. 1936
 
 Compiti dell’UFCL
 
@@ -759,6 +759,10 @@ determina la veste tipografica e la tiratura tenendo conto dei principi economic
 ecologici. Assicura la trasparenza dei costi documentando i costi effettivi.
 7 L’UFCL:
 
+36
+
+10
+
 a.
 
 è competente per la pubblicazione di dati della Confederazione (dati degni di
@@ -775,31 +779,26 @@ c.
 prepara e personalizza il passaporto svizzero e altri documenti d’identità e di
 legittimazione della Confederazione;
 
-d.
+Nuovo testo giusta il n. I dell’O del 14 giu. 2002 (RU 2002 2047).
 
-assicura gli invii in blocco, i trasporti, come pure il servizio di corriere a
-Berna.
+Gestione immobiliare e logistica della Confederazione
+
+d.
 
 Art. 20
 
+172.010.21
+
+assicura gli invii in blocco, i trasporti, come pure il servizio di corriere a
+Berna.
 Competenze
 
 1 Il DFF chiede, per tutti i progetti dell’UFCL secondo gli articoli 18 e 19, ad ecce-
 
 zione del settore dei PF, i necessari crediti d’impegno e di pagamento.
-35
-
-10
-
-Nuovo testo giusta il n. I dell’O del 14 giu. 2002 (RU 2002 2047).
-
-Gestione immobiliare e logistica della Confederazione
-
-172.010.21
-
 2 L’UFCL può sbrigare in modo autonomo tutte le operazioni conformemente agli
 
-articoli 18 e 19:36
+articoli 18 e 19:37
 a.
 
 assegnare mandati di fornitura e di prestazioni;
@@ -808,48 +807,41 @@ b.
 
 amministrare crediti d’impegno e di pagamento, nonché ripartire il loro importo tra i destinatari.
 
-3 Nel quadro di convenzioni, l’UFCL può delegare compiti ai destinatari.37
+3 Nel quadro di convenzioni, l’UFCL può delegare compiti ai destinatari.38
 4 L’UFCL può, in determinati settori, su base contrattuale e a prezzi che coprono i
 
 costi, soddisfare i bisogni di beni e di prestazioni dei seguenti servizi, secondo
-l’articolo 19:38
+l’articolo 19:39
 a.
 
 unità dell’Amministrazione federale decentralizzata secondo l’allegato
-OLOGA39 dotate di personalità giuridica e contabilità propria;
+OLOGA40 dotate di personalità giuridica e contabilità propria;
 
 b.
 
 altre amministrazioni pubbliche e istituzioni vicine alla Confederazione che
 perseguono uno scopo pubblico.
 
-Capitolo 4: Compiti speciali dell’UFCL40
+Capitolo 4: Compiti speciali dell’UFCL41
 Art. 21
 1 L’UFCL allestisce una perizia su edifici sussidiati o cofinanziati dalla Confedera-
 
-zione e calcola le spese delle installazioni che ne fanno parte.41
+zione e calcola le spese delle installazioni che ne fanno parte.42
 2 Nel quadro dei compiti di cui al capoverso 1, fornisce la sua consulenza alle
 
 rispettive autorità che concedono sussidi.
 3 Per i progetti concernenti opere d’arte in edifici civili, l’UFCL assume la pianifica-
 
 zione, il coordinamento con gli ulteriori progetti di costruzione, la gestione dei
-crediti necessari, l’organizzazione dei concorsi e dei mandati diretti. Segue la
-realizzazione dei progetti risolvendo questioni di tecnica della costruzione e svolge i
-compiti amministrativi connessi alla loro realizzazione. Disciplina mediante convenzioni la sua collaborazione con l’Ufficio federale della cultura e con la Commissione
-federale delle belle arti.42
-4 Delega membri negli organi statutari della FIPOI (Fondation des immeubles pour
+crediti necessari, l’organizzazione dei concorsi e dei mandati diretti. Segue la realizzazione dei progetti risolvendo questioni di tecnica della costruzione e svolge i
+compiti amministrativi connessi alla loro realizzazione. Disciplina mediante conven-
 
-les organisations internationales) a Ginevra.43
-
-36
 37
 38
 39
 40
 41
 42
-43
 
 Nuovo testo giusta il n. I dell’O del 14 giu. 2002 (RU 2002 2047).
 Nuovo testo giusta il n. I dell’O del 14 giu. 2002 (RU 2002 2047).
@@ -857,8 +849,6 @@ Nuovo testo giusta il n. I dell’O del 14 giu. 2002 (RU 2002 2047).
 RS 172.010.1
 Nuovo testo giusta il n. I dell’O del 14 giu. 2002 (RU 2002 2047).
 Nuovo testo giusta il n. II 1 dell’all. all’O del 19 nov. 2003 sulla formazione professionale, in vigore dal 1° gen. 2004 (RS 412.101).
-Nuovo testo giusta il n. I dell’O del 14 giu. 2002 (RU 2002 2047).
-Nuovo testo giusta il n. I dell’O del 14 giu. 2002 (RU 2002 2047).
 
 11
 
@@ -866,34 +856,45 @@ Nuovo testo giusta il n. I dell’O del 14 giu. 2002 (RU 2002 2047).
 
 Organizzazione dell'Amministrazione federale
 
+zioni la sua collaborazione con l’Ufficio federale della cultura e con la Commissione
+federale delle belle arti.43
+4 Delega membri negli organi statutari della FIPOI (Fondation des immeubles pour
+
+les organisations internationales) a Ginevra.44
+
 Capitolo 5: Disposizioni finali
 Art. 22
 
-Disposizioni d’esecuzione44
+Disposizioni d’esecuzione45
 
 1 Gli OCI emanano, per la loro sfera di competenze, le istruzioni necessarie all’ese-
 
 cuzione della presente ordinanza nell’ambito della gestione immobiliare. Sono fatti
 salvi gli articoli 6 e 14.
-2 L’UFCL emana istruzioni per il settore della logistica.45 È fatta salva l’O del
+2 L’UFCL emana istruzioni per il settore della logistica.46 È fatta salva l’O del
 
-23 febbraio 200046 sull’informatica nell’Amministrazione federale (OIAF).47
-3 Il COCIC definisce l’organizzazione dettagliata per la propria sfera di competenze.48
+23 febbraio 200047 sull’informatica nell’Amministrazione federale (OIAF).48
+3 Il COCIC definisce l’organizzazione dettagliata per la propria sfera di competen-
 
+ze.49
 Art. 23
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1999.
 
+43
 44
 45
 46
 47
 48
+49
 
 12
 
+Nuovo testo giusta il n. I dell’O del 14 giu. 2002 (RU 2002 2047).
+Nuovo testo giusta il n. I dell’O del 14 giu. 2002 (RU 2002 2047).
 Nuovo testo giusta il n. I dell’O del 14 giu. 2002 (RU 2002 2047).
 Nuovo testo del per. giusta il n. I dell’O del 14 giu. 2002 (RU 2002 2047).
 [RU 2000 1227. RU 2003 3687 allegato n. I1]. Vedi ora l’O del 26 set. 2003 (RS
@@ -912,7 +913,7 @@ C
 
 13
 
-49
+50
 
 D3
 
@@ -961,14 +962,14 @@ AFF
 
 Proposta
 
-Allegato 149
+Allegato 150
 (art. 6 cpv. 1 lett. b)
 
 172.010.21
 
 Pr
 
-Introdotto dal n. II 2 dell'all. all'O del 19 nov. 2003 sul settore dei PF, in vigore dal 1° gen. 2004 (RS 414.110.3).
+Introdotto dal n. II 2 dell’all. all’O del 19 nov. 2003 sul settore dei PF, in vigore dal 1° gen. 2004 (RS 414.110.3).
 
 i
 A
@@ -1013,12 +1014,6 @@ D3
 
 D
 
-D
-
-Operazioni immobiliari
-Acquisto / vendita
-Decisione acquisto < 1 milione di fr.
-
 14
 
 D
@@ -1035,19 +1030,18 @@ D
 E
 Pa
 
-D
+OCI
+settore dei PF
+
+Operazioni immobiliari
+Acquisto / vendita
+Decisione acquisto < 1 milione di fr.
 
 DFI
 
-Nuove costruzioni, ristrutturazione, manutenzione e smantellamento
-Richiesta credito d’esecuzione (allegato «Costruzioni», messaggio sul
-preventivo)
-Conteggio finale
+D
 
 D3
-
-i
-i
 
 i
 i
@@ -1055,6 +1049,24 @@ i
 E
 
 UFCL
+
+i
+i
+
+AFF
+
+Nuove costruzioni, ristrutturazione, manutenzione e smantellamento
+Richiesta credito d’esecuzione (allegato «Costruzioni», messaggio sul
+preventivo)
+Conteggio finale
+
+CF
+
+D
+
+Parlamento
+
+Organizzazione dell'Amministrazione federale
 
 Valutazione / capitolati d’oneri
 Valutazione del piano d’azione, approvazione dei capitolati d’oneri
@@ -1076,30 +1088,9 @@ Gestione operativa
 Statistiche sulle costruzioni per l’Ufficio federale di statistica
 Inventario degli immobili della Confederazione
 
-AFF
-
-OCI
-settore dei PF
-
-CF
-
 Compito / attività
 
-Parlamento
-
 172.010.21
-
-Organizzazione dell'Amministrazione federale
-
-A
-
-Decisione acquisto > 1 milione di franchi (Allegato Costruzioni, messaggio sul preventivo)
-Decisione di vendita (documentazione completa, prezzo compreso)
-Locazione e affitto
-Servitù immobiliari/diritti di compera
-Acquisizione/concessione servitù immobiliari, acquisizione diritti di
-compera
-Concessione diritti di compera
 
 i
 i
@@ -1114,43 +1105,29 @@ Costi / rilevazione delle prestazioni, indicatori
 
 i
 
+Occupazione e utilizzo degli immobili
+Indicatori sull’occupazione
+
 D
 
 A
 
 C
 
-UFCL
-
-Occupazione e utilizzo degli immobili
-Indicatori sull’occupazione
+i
 
 D
 
 C
-
-AFF
-
-i
-
-D3
-
-CF
 
 Gestione degli immobili
 Indicatori sulla gestione
 
 Gestione operativa degli immobili
 
-Parlamento
-
-Compito / attività
-
-Gestione immobiliare e logistica della Confederazione
+D3
 
 D2
-
-DFI
 
 E
 
@@ -1169,50 +1146,74 @@ E
 
 D1
 
+A
+
+DFI
+
+Decisione acquisto > 1 milione di franchi (Allegato Costruzioni, messaggio sul preventivo)
+Decisione di vendita (documentazione completa, prezzo compreso)
+Locazione e affitto
+Servitù immobiliari/diritti di compera
+Acquisizione/concessione servitù immobiliari, acquisizione diritti di
+compera
+Concessione diritti di compera
+
+UFCL
+
 OCI
 settore dei PF
 
+AFF
+
+Parlamento
+
+Compito / attività
+
+CF
+
 172.010.21
+
+Gestione immobiliare e logistica della Confederazione
 
 172.010.21
 
 Organizzazione dell'Amministrazione federale
 
-Allegato 250
+Allegato 251
 
 Abrogazioni e modifiche del diritto previgente
 1. Sono abrogate:
 a.
 
-l’ordinanza del 18 dicembre 199151 sulle costruzioni federali;
+l’ordinanza del 18 dicembre 199152 sulle costruzioni federali;
 
 b.
 
-l’ordinanza del 21 dicembre 199452 sull’Ufficio centrale federale degli stampati e del materiale.
+l’ordinanza del 21 dicembre 199453 sull’Ufficio centrale federale degli stampati e del materiale.
 
-2. L’ordinanza dell’11 dicembre 199553 sugli acquisti pubblici è modificata come
+2. L’ordinanza dell’11 dicembre 199554 sugli acquisti pubblici è modificata come
 segue:
 Art. 61 cpv. 3
 ...
 Art. 65
 ...
-3. L’ordinanza del 13 gennaio 199354 sul settore dei Politecnici federali è modificata
+3. L’ordinanza del 13 gennaio 199355 sul settore dei Politecnici federali è modificata
 come segue:
 Art. 1 cpv. 1 lett. d, e, f e 2
 ...
 Art. 10 cpv. 2
 Abrogato
-4. L’ordinanza del 18 ottobre 199555 sull’organizzazione militare è modificata come
+4. L’ordinanza del 18 ottobre 199556 sull’organizzazione militare è modificata come
 segue:
 Art. 13 lett. b
 ...
 
-50
 51
 52
 53
 54
 55
+56
 
 16
 
@@ -1229,11 +1230,11 @@ Gestione immobiliare e logistica della Confederazione
 
 Art. 43 lett. b
 ...
-5. L’ordinanza dell’11 giugno 199056 sulle finanze della Confederazione è modificata come segue:
+5. L’ordinanza dell’11 giugno 199057 sulle finanze della Confederazione è modificata come segue:
 Art. 30 cpv. 1 secondo periodo
 ...
 
-56
+57
 
 RS 611.01. La modificazione qui appresso è inserita nel testo menzionato.
 
