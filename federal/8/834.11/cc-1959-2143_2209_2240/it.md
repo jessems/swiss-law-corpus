@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1959/2143_2209_2240"
 title: "Ordinanza del 24 dicembre 1959 sulle indennità per perdita di guadagno (OIPG)"
 short: "OIPG"
 lang: "it"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/2143_2209_2240/20000101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1959-2143_2209_2240-20000101-it-pdf-a.pdf"
+version: "2002-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/2143_2209_2240/20020501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1959-2143_2209_2240-20020501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,14 +16,14 @@ sulle indennità per perdita di guadagno
 834.11
 
 (OIPG)1
-del 24 dicembre 1959 (Stato 9 novembre 1999)
+del 24 dicembre 1959 (Stato 7 maggio 2002)
 
 Il Consiglio federale svizzero,
-visto l’articolo 34 capoverso 3 della legge federale del 25 settembre 19522 sulle indennità di perdita di guadagno in caso di servizio militare o di protezione civile 3
+visto l’articolo 34 capoverso 3 della legge federale del 25 settembre 19522 sulle indennità di perdita di guadagno in caso di servizio militare o di protezione civile3
 (LIPG),4
 ordina:
 
-I. Diritto all’indennità e rispettivo calcolo 5
+I. Diritto all’indennità e rispettivo calcolo5
 Art. 16
 
 Aventi diritto
@@ -53,9 +53,7 @@ i partecipanti ai corsi per monitori di giovani tiratori;
 è considerato come persona esercitante un’attività lucrativa chi nel corso dei dodici
 mesi che precedono l’entrata in servizio ha esercitato un’attività lucrativa durante
 almeno quattro settimane.
-2 Sono equiparati alle persone esercitanti un’attività lucrativa i disoccupati e le per-
-
-sone i quali rendono plausibile che durante il periodo di servizio avrebbero potuto
+2 Sono equiparati alle persone esercitanti un’attività lucrativa i disoccupati e le persone i quali rendono plausibile che durante il periodo di servizio avrebbero potuto
 assumere una occupazione lucrativa di lunga durata se non fossero stati chiamati in
 servizio. Si considera che essi avrebbero assunto un’occupazione lucrativa nel caso
 in cui abbiano portato a termine la loro formazione immediatamente prima
@@ -66,17 +64,16 @@ RU 1959 2240
 Nuovo tit. giusta il n. I dell’O del 3 dic. 1973 (RU 1973 2153). Secondo la medesima disp. i tit.
 marg. sono stati accentrati.
 2
-RS 834.1. Ora: LF sulle indennità di perdita di guadagno in caso di servizio militare, servizio
-civile o servizio di protezione
+RS 834.1. Ora: LF sulle indennità di perdita di guadagno in caso di servizio militare, servizio civile o servizio di protezione
 3
-Nuova denominazione giusta il n. I dell'O del 27 ott. 1987, in vigore dal 1° gen. 1988 (RU 1987
+Nuova denominazione giusta il n. I dell’O del 27 ott. 1987, in vigore dal 1° gen. 1988 (RU 1987
 1397). Di tale modificazione è tenuto conto in tutto il presente testo.
 4
-Nuovo testo giusta il n. I dell'O del 12 gen. 1976 (RU 1976 63).
+Nuovo testo giusta il n. I dell’O del 12 gen. 1976 (RU 1976 63).
 5
-Nuovo testo giusta il n. I dell'O del 31 mag. 1999, in vigore dal 1° lug. 1999 (RU 1999 1854).
+Nuovo testo giusta il n. I dell’O del 31 mag. 1999, in vigore dal 1° lug. 1999 (RU 1999 1854).
 6
-Nuovo testo giusta il n. I dell'O del 31 mag. 1999, in vigore dal 1° lug. 1999 (RU 1999 1854).
+Nuovo testo giusta il n. I dell’O del 31 mag. 1999, in vigore dal 1° lug. 1999 (RU 1999 1854).
 
 1
 
@@ -84,9 +81,8 @@ Nuovo testo giusta il n. I dell'O del 31 mag. 1999, in vigore dal 1° lug. 1999 
 
 Indennità per perdita di guadagno
 
-3 Le persone che non rispondono ai requisiti di cui al capoverso 1 non sono conside-
+3 Le persone che non rispondono ai requisiti di cui al capoverso 1 non sono considerate come esercitanti un’attività lucrativa.
 
-rate come esercitanti un’attività lucrativa.
 Art. 27
 
 Indennità per salariati in generale
@@ -125,7 +121,7 @@ medesimo, l’indennità è calcolata in base al salario iniziale consuetamente 
 nella loro regione e nella rispettiva professione.
 3 L’indennità per membri di famiglia che collaborano in un’azienda agricola e non
 
-percepiscono un salario in contanti, che prestano servizio anteriormente al 1° gennaio dell’anno successivo a quello in cui hanno compiuto il 20° anno di età, è calcolata sulla base del salario globale di cui all’articolo 14 dell’ordinanza del 31 ottobre 1947 9 sull’assicurazione per la vecchiaia e per i superstiti (OAVS).
+percepiscono un salario in contanti, che prestano servizio anteriormente al 1° gennaio dell’anno successivo a quello in cui hanno compiuto il 20° anno di età, è calcolata sulla base del salario globale di cui all’articolo 14 dell’ordinanza del 31 ottobre 19479 sull’assicurazione per la vecchiaia e per i superstiti (OAVS).
 4 L’ammontare totale dell’indennità per perdita di guadagno di persone che fino
 
 all’entrata in servizio hanno percepito un’indennità giornaliera dell’assicurazione
@@ -152,10 +148,10 @@ b.
 
 hanno interrotto il loro lavoro a causa di malattia, infortunio, disoccupazione, servizio o per un altro motivo indipendente dalla loro volontà.
 
-Nuovo testo giusta il n. I dell'O del 31 mag. 1999, in vigore dal 1° lug. 1999 (RU 1999 1854).
+Nuovo testo giusta il n. I dell’O del 31 mag. 1999, in vigore dal 1° lug. 1999 (RU 1999 1854).
 RS 831.10
 RS 831.101
-Nuovo testo giusta il n. I dell'O del 31 mag. 1999, in vigore dal 1° lug. 1999 (RU 1999 1854).
+Nuovo testo giusta il n. I dell’O del 31 mag. 1999, in vigore dal 1° lug. 1999 (RU 1999 1854).
 
 834.11
 
@@ -208,11 +204,10 @@ Indennità per persone di condizione indipendente
 1 Il calcolo delle indennità per indipendenti si basa sul reddito determinante per
 
 l’ultimo contributo AVS prima dell’entrata in servizio12, convertito in somma giornaliera. Se in seguito, per l’anno di servizio, è deciso un altro contributo, può essere
-richiesto un nuovo calcolo dell’indennità. 13
-2 L'indennità per le persone prestanti servizio14, le quali rendono plausibile che du-
+richiesto un nuovo calcolo dell’indennità.13
+2 L’indennità per le persone prestanti servizio14, le quali rendono plausibile che du-
 
-rante il periodo di servizio avrebbero potuto assumere una occupazione lucrativa
-indipendente di lunga durata, è calcolata sul reddito che avrebbero potuto conseguire.15
+rante il periodo di servizio avrebbero potuto assumere una occupazione lucrativa indipendente di lunga durata, è calcolata sul reddito che avrebbero potuto conseguire.15
 
 11
 12
@@ -220,11 +215,11 @@ indipendente di lunga durata, è calcolata sul reddito che avrebbero potuto cons
 14
 15
 
-Nuovo testo giusta il n. I dell'O del 31 mag. 1999, in vigore dal 1° lug. 1999 (RU 1999 1854).
+Nuovo testo giusta il n. I dell’O del 31 mag. 1999, in vigore dal 1° lug. 1999 (RU 1999 1854).
 Nuova denominazione giusta il n. II del DCF del 1° apr. 1969, in vigore dal 1° gen. 1969
 (RU 1969 324). Di tale modificazione è stato tenuto conto in tutto il presente testo.
-Nuovo testo giusta il n. I dell'O del 31 mag. 1999, in vigore dal 1° lug. 1999 (RU 1999 1854).
-Nuova denominazione giusta il n. I dell'O del 27 ott. 1987, in vigore dal 1° gen. 1988 RU
+Nuovo testo giusta il n. I dell’O del 31 mag. 1999, in vigore dal 1° lug. 1999 (RU 1999 1854).
+Nuova denominazione giusta il n. I dell’O del 27 ott. 1987, in vigore dal 1° gen. 1988 RU
 1987 1397). Di tale modificazione è stato tenuto conto in tutto il presente testo.
 Nuovo testo giusta il n. I del DCF del 3 apr. 1964, in vigore dal 1° gen. 1964 (RU 1964 332).
 
@@ -237,7 +232,7 @@ Indennità per perdita di guadagno
 3 Per una persona indipendente che non è tenuta a pagare i contributi conforme-
 
 mente alla LAVS16, l’indennità è calcolata sulla base del reddito conseguito durante
-l’anno precedente l’entrata in servizio. 17
+l’anno precedente l’entrata in servizio.17
 4 L’ammontare totale dell’indennità per perdita di guadagno di persone che fino
 
 all’entrata in servizio hanno percepito un’indennità giornaliera dell’assicurazione
@@ -258,7 +253,7 @@ Art. 721
 
 Tabelle delle indennità
 
-L'Ufficio federale delle assicurazioni sociali compila tabelle vincolanti delle indennità22, con importi arrotondati a vantaggio degli aventi diritto.
+L’Ufficio federale delle assicurazioni sociali compila tabelle vincolanti delle indennità22, con importi arrotondati a vantaggio degli aventi diritto.
 
 II. Gli assegni per spese di custodia23
 Art. 824
@@ -288,16 +283,16 @@ a.
 
 spese per pasti consumati fuori casa;
 RS 831.10
-Nuovo testo giusta il n. I dell'O del 31 mag. 1999, in vigore dal 1° lug. 1999 (RU 1999 1854).
-Introdotto dall'art. 5 dell'O 84 del 6 lug. 1983 concernente l'adeguamento delle indennità di
-perdita di guadagno all'evoluzione dei salari [RU 1983 919 1180 1376]. Nuovo testo giusta il n.
-I dell'O del 31 mag. 1999, in vigore dal 1° lug. 1999 (RU 1999 1854).
-Nuovo testo giusta il n. I dell'O del 31 mag. 1999, in vigore dal 1° lug. 1999 (RU 1999 1854).
-Introdotto dal n. I dell'O del 31 mag. 1999, in vigore dal 1° lug. 1999 (RU 1999 1854).
-Nuovo testo giusta il n. I dell'O del 27 ott. 1987, in vigore dal 1° gen. 1988 (RU 1987 1397).
-Ottenibili dalla Centrale federale degli stampati e del materiale, 3000 Berna.
-Nuovo testo giusta il n. I dell'O del 31 mag. 1999, in vigore dal 1° gen. 2000 (RU 1999 1854).
-Nuovo testo giusta il n. I dell'O del 31 mag. 1999, in vigore dal 1° gen. 2000 (RU 1999 1854).
+Nuovo testo giusta il n. I dell’O del 31 mag. 1999, in vigore dal 1° lug. 1999 (RU 1999 1854).
+Introdotto dall’art. 5 dell’O 84 del 6 lug. 1983 concernente l’adeguamento delle indennità di
+perdita di guadagno all’evoluzione dei salari [RU 1983 919 1180 1376]. Nuovo testo giusta il n.
+I dell’O del 31 mag. 1999, in vigore dal 1° lug. 1999 (RU 1999 1854).
+Nuovo testo giusta il n. I dell’O del 31 mag. 1999, in vigore dal 1° lug. 1999 (RU 1999 1854).
+Introdotto dal n. I dell’O del 31 mag. 1999, in vigore dal 1° lug. 1999 (RU 1999 1854).
+Nuovo testo giusta il n. I dell’O del 27 ott. 1987, in vigore dal 1° gen. 1988 (RU 1987 1397).
+Ottenibili presso l'UFCL, Diffusione pubblicazioni, 3003 Berna.
+Nuovo testo giusta il n. I dell’O del 31 mag. 1999, in vigore dal 1° gen. 2000 (RU 1999 1854).
+Nuovo testo giusta il n. I dell’O del 31 mag. 1999, in vigore dal 1° gen. 2000 (RU 1999 1854).
 
 834.11
 
@@ -334,16 +329,13 @@ Art. 10 a 1226
 IIa. Gli assegni per l’azienda a favore dei membri di famiglia
 che collaborano in un’azienda agricola27
 Art. 12a28
-1 Hanno diritto all'assegno per l'azienda le persone prestanti servizio che, come fa-
-
-miliari collaboranti, svolgono la loro attività principale in una azienda agricola, e
+1 Hanno diritto all’assegno per l’azienda le persone prestanti servizio che, come familiari collaboranti, svolgono la loro attività principale in una azienda agricola, e
 che possono essere qualificati come contadini di condizione indipendente secondo
-l'articolo 1 capoverso 2 della legge federale del 20 giugno 195229 sugli assegni familiari nell'agricoltura (LAF30).31
-2 Il diritto all'assegno per l'azienda è riconosciuto soltanto alle persone che prestano
-
+l’articolo 1 capoverso 2 della legge federale del 20 giugno 195229 sugli assegni familiari nell’agricoltura (LAF30).31
+2 Il diritto all’assegno per l’azienda è riconosciuto soltanto alle persone che prestano
 servizio per almeno 12 giorni consecutivi e per cui è assunto un sostituto retribuito
 durante almeno 10 giorni con un salario giornaliero in contanti, che raggiunge in
-media almeno l'importo dell'assegno per l'azienda.32
+media almeno l’importo dell’assegno per l’azienda.32
 
 25
 26
@@ -354,16 +346,16 @@ media almeno l'importo dell'assegno per l'azienda.32
 31
 32
 
-Nuovo testo giusta il n. I dell'O del 31 mag. 1999, in vigore dal 1° gen. 2000 (RU 1999 1854).
-Abrogato dal n. I dell'O del 31 mag. 1999 (RU 1999 1854).
-Introdotto dal n. I dell'O del 12 gen. 1976 (RU 1976 63).
-Introdotto dal n. I dell'O del 12 gen. 1976 (RU 1976 63).
+Nuovo testo giusta il n. I dell’O del 31 mag. 1999, in vigore dal 1° gen. 2000 (RU 1999 1854).
+Abrogato dal n. I dell’O del 31 mag. 1999 (RU 1999 1854).
+Introdotto dal n. I dell’O del 12 gen. 1976 (RU 1976 63).
+Introdotto dal n. I dell’O del 12 gen. 1976 (RU 1976 63).
 RS 836.1
-Abbreviazione introdotta dal n. I dell'O del 27 ott. 1987, in vigore dal 1° gen. 1988 (RU 1987
+Abbreviazione introdotta dal n. I dell’O del 27 ott. 1987, in vigore dal 1° gen. 1988 (RU 1987
 1397).
-Nuovo testo giusta l'art. 5 dell'O 82 del 24 giu. 1981 concernente l'adeguamento delle indennità
-di perdita di guadagno all'evoluzione dei salari [RU 1981 1020].
-Nuovo testo giusta il n. I dell'O del 26 set. 1994, in vigore dal 1° gen. 1995 (RU 1994 2177).
+Nuovo testo giusta l’art. 5 dell’O 82 del 24 giu. 1981 concernente l’adeguamento delle indennità
+di perdita di guadagno all’evoluzione dei salari [RU 1981 1020].
+Nuovo testo giusta il n. I dell’O del 26 set. 1994, in vigore dal 1° gen. 1995 (RU 1994 2177).
 
 5
 
@@ -371,8 +363,15 @@ Nuovo testo giusta il n. I dell'O del 26 set. 1994, in vigore dal 1° gen. 1995 
 
 Indennità per perdita di guadagno
 
-III. Indennità per i servizi di avanzamento
-Art. 1333
+III. Indennità per le giornate di reclutamento e i servizi di
+avanzamento33
+Art. 12b34
+
+Giornate di reclutamento
+
+L’indennità giornaliera di base è calcolata, per la durata delle giornate di reclutamento, in base all’articolo 9 della legge federale del 25 settembre 1952 sulle indennità di perdita di guadagno in caso di servizio militare, servizio civile o servizio di
+protezione civile.
+Art. 1335
 
 Servizi di avanzamento
 
@@ -387,15 +386,15 @@ b.
 
 i servizi speciali che servono unicamente all’istruzione supplementare per un
 grado o una funzione superiori e che, di per sé o nell’ambito di un periodo di
-istruzione congiunto, durano almeno 18 giorni. 34
+istruzione congiunto, durano almeno 18 giorni.36
 
 2 Qualora un servizio di avanzamento di una certa durata venga interrotto prima del
 
-tempo, l'indennità speciale è accordata per ogni giorno di servizio attestato.
-3 ...35
+tempo, l’indennità speciale è accordata per ogni giorno di servizio attestato.
+3 ...37
 
-IV. L'esercizio del diritto all'indennità
-Art. 1436
+IV. L’esercizio del diritto all’indennità
+Art. 1438
 
 Formulari
 
@@ -412,19 +411,33 @@ della documentazione necessaria, direttamente alla cassa di compensazione
 competente.
 
 2 Se non è possibile iscrivere nel questionario tutte le indicazioni necessarie per
-
 l’accertamento del diritto all’indennità o per il rispettivo calcolo, occorre compilare
-un foglio completivo. Per quanto possibile, la persona prestante servizio deve consegnarlo al datore di lavoro o alla cassa di compensazione prima dell’entrata in servizio.
-3 L’Ufficio federale delle assicurazioni sociali distribuisce il questionario, il formu-
-
-lario per l’accertamento del diritto agli assegni per spese di custodia e il foglio completivo ai seguenti uffici:
+un foglio completivo. Per quanto possibile, la persona prestante servizio deve
 
 33
 34
 35
 36
+37
+38
 
 6
+
+Originariamente avanti l'art. 13. Nuovo testo giusta il n. 8 dell’all. 2 all’O del 10 apr.
+2002 sul reclutamento (RS 511.11).
+Introdotto dal n. 8 dell’allegato 2 dell’O del 10 apr. 2002 (RU 2002 723).
+Nuovo testo giusta il n. I dell’O del 12 gen. 1976 (RU 1976 63).
+Nuovo testo giusta il n. I dell’O del 31 mag. 1999, in vigore dal 1° lug. 1999 (RU 1999 1854).
+Abrogato dal n. I dell’O del 31 mag. 1999 (RU 1999 1854).
+Nuovo testo giusta il n. I dell’O del 31 mag. 1999, in vigore dal 1° gen. 2000 (RU 1999 1854).
+
+834.11
+
+OIPG
+
+consegnarlo al datore di lavoro o alla cassa di compensazione prima dell’entrata in
+servizio.
+3 L’Ufficio federale delle assicurazioni sociali distribuisce il questionario, il formulario per l’accertamento del diritto agli assegni per spese di custodia e il foglio completivo ai seguenti uffici:
 
 a.
 
@@ -439,72 +452,56 @@ c.
 l’organo federale incaricato dell’esecuzione del servizio civile e i rispettivi
 incaricati.
 
-Nuovo testo giusta il n. I dell’O del 12 gen. 1976 (RU 1976 63).
-Nuovo testo giusta il n. I dell'O del 31 mag. 1999, in vigore dal 1° lug. 1999 (RU 1999 1854).
-Abrogato dal n. I dell'O del 31 mag. 1999 (RU 1999 1854).
-Nuovo testo giusta il n. I dell'O del 31 mag. 1999, in vigore dal 1° gen. 2000 (RU 1999 1854).
-
-834.11
-
-OIPG
-
 4 Il formulario per l’accertamento del diritto degli assegni per spese di custodia e il
-
 foglio completivo possono essere ritirati anche presso il datore di lavoro o la cassa
 di compensazione.
+
 Art. 15
 
-Attestazione dei giorni di servizio37
+Attestazione dei giorni di servizio39
 
-1 I contabili dello stato maggiore, delle unità e degli uffici della protezione civile
-
-incaricati di convocare attestano sul questionario il numero di giorni di servizio o i
-giorni interi rimborsati.38
+1 I contabili dello stato maggiore, delle unità e degli uffici della protezione civile incaricati di convocare attestano sul questionario il numero di giorni di servizio o i
+giorni interi rimborsati.40
 1bis L’organo federale incaricato dell’esecuzione del servizio civile e gli incaricati
-dell’esecuzione nell’ambito dei compiti loro delegati assumono la funzione di contabile per il servizio civile prestato ai sensi della legge del 6 ottobre 199539 sul servizio civile.40
+dell’esecuzione nell’ambito dei compiti loro delegati assumono la funzione di contabile per il servizio civile prestato ai sensi della legge del 6 ottobre 199541 sul servizio civile.42
 2 Il questionario è consegnato alla fine del servizio. Se il servizio dura più di 30
 
 giorni, un primo questionario è consegnato dopo dieci giorni di servizio e in seguito
-alla fine di ogni mese civile. Se la persona prestante servizio o i suoi congiunti
-hanno bisogno di beneficiare dell’indennità a intervalli più brevi, i questionari devono esserle consegnati, durante tutto il servizio, circa ogni dieci giorni. Ogni
-giorno di servizio può essere attestato una volta sola. 41
+alla fine di ogni mese civile. Se la persona prestante servizio o i suoi congiunti hanno bisogno di beneficiare dell’indennità a intervalli più brevi, i questionari devono
+esserle consegnati, durante tutto il servizio, circa ogni dieci giorni. Ogni giorno di
+servizio può essere attestato una volta sola.43
 3 Se il contabile ha erroneamente consegnato un questionario errato o se il questio-
 
 nario va smarrito, la competente cassa di compensazione rilascia un duplicato, nel
-quale, fondandosi sul libretto di servizio, attesta il numero dei giorni con soldo. ... 42
-Art. 15a43
+quale, fondandosi sul libretto di servizio, attesta il numero dei giorni con soldo. ...44
 
-Disciplinamento speciale concernente i corsi per monitori
-
-Il Dipartimento federale della difesa, della protezione della popolazione e dello sport
-disciplina l’accertamento di indennità per perdita di guadagno a favore di partecipanti a corsi di cui all’articolo 1 capoverso 3 LIPG.
-
-37
-38
 39
 40
 41
 42
 43
+44
 
 Nuovo testo giusta il n. I del DCF del 1° apr. 1969, in vigore dal 1° gen. 1969 (RU 1969 324).
-Nuovo testo giusta il n. I dell'O del 31 mag. 1999, in vigore dal 1° lug. 1999 (RU 1999 1854).
+Nuovo testo giusta il n. I dell’O del 31 mag. 1999, in vigore dal 1° lug. 1999 (RU 1999 1854).
 RS 824.0
-Introdotto dal n. 9 dell'appendice 3 all'O dell'11 set. 1996 sul servizio civile (RS 824.01).
-Nuovo testo giusta il n. I dell'O del 31 mag. 1999, in vigore dal 1° lug. 1999 (RU 1999 1854).
-Ultimo per. abrogato dall'art. 5 dell'O 84 del 6 lug. 1983 concernente l'adeguamento delle
-indennità di perdita di guadagno all'evoluzione dei salari [RU 1983 919 1180 1376].
-Introdotto dall'art. 50 n. 1 dell'O del 26 giu. 1972 concernente la LF che promuove la ginnastica
-e lo sport [RU 1972 1181, 1973 2056]. Nuovo testo giusta il n. I dell'O del 31 mag. 1999, in
-vigore dal 1° lug. 1999 (RU 1999 1854).
+Introdotto dal n. 9 dell’appendice 3 all’O dell’11 set. 1996 sul servizio civile (RS 824.01).
+Nuovo testo giusta il n. I dell’O del 31 mag. 1999, in vigore dal 1° lug. 1999 (RU 1999 1854).
+Ultimo per. abrogato dall’art. 5 dell’O 84 del 6 lug. 1983 concernente l’adeguamento delle indennità di perdita di guadagno all’evoluzione dei salari [RU 1983 919 1180 1376].
 
 7
 
 834.11
 
-Art. 15b44
+Art. 15a45
 
 Indennità per perdita di guadagno
+
+Disciplinamento speciale concernente i corsi per monitori
+
+Il Dipartimento federale della difesa, della protezione della popolazione e dello sport
+disciplina l’accertamento di indennità per perdita di guadagno a favore di partecipanti a corsi di cui all’articolo 1 capoverso 3 LIPG.
+Art. 15b46
 
 Compilazione e trasmissione dei formulari
 
@@ -513,42 +510,29 @@ del diritto agli assegni per spese di custodia. Trasmette senza indugio il quest
 al suo datore di lavoro (art. 16) o alla cassa di compensazione competente (art. 19).
 Il formulario per l’esercizio del diritto agli assegni per spese di custodia deve essere
 trasmesso alla cassa di compensazione competente.
-Art. 1645
+Art. 1647
 
 Dichiarazione di salario da parte del datore di lavoro
 
-Per una persona prestante servizio indennizzata quale salariata46, il datore di lavoro
+Per una persona prestante servizio indennizzata quale salariata48, il datore di lavoro
 deve dichiarare sul questionario il salario determinante per il calcolo dell’indennità e
 la durata dell’impiego.
-Art. 1747
+Art. 1749
 Art. 18
 
-Esercizio del diritto all'indennità a opera di congiunti e del datore
+Esercizio del diritto all’indennità a opera di congiunti e del datore
 di lavoro
 
 1 1 I congiunti e il datore di lavoro della persona prestante servizio, legittimati ad
 agire conformemente all’articolo 17 capoverso 1 LIPG, esercitano il diritto
 all’indennità presso la cassa di compensazione competente; se necessario, si procurano direttamente la dichiarazione concernente i giorni di servizio e la dichiarazione
-di salario. Gli articoli 14 - 16 si applicano per analogia. 48
-2 Quando un membro di famiglia, che collabora in un'azienda agricola, ha diritto
+di salario. Gli articoli 14 - 16 si applicano per analogia.50
+2 Quando un membro di famiglia, che collabora in un’azienda agricola, ha diritto
+all’assegno per l’azienda, l’articolo 17 capoverso 1 lettera a, e l’articolo 19 capoverso 2 lettera b della LIPG sono applicabili, per analogia, al proprietario esercente
+l’azienda, qualora quest’ultimo assuma un sostituto e lo retribuisca.51
 
-all'assegno per l'azienda, l'articolo 17 capoverso 1 lettera a, e l'articolo 19 capoverso
-2 lettera b della LIPG sono applicabili, per analogia, al proprietario esercente
-l'azienda, qualora quest'ultimo assuma un sostituto e lo retribuisca. 49
-Art. 1950
-
-Cassa di compensazione competente
-
-1 Di fronte alla cassa di compensazione che ha riscosso, in base alla LAVS51, i con-
-
-tributi sul reddito determinante per il calcolo dell’indennità, gli indipendenti esercitano il loro diritto direttamente, mentre i salariati attraverso il datore di lavoro. Se
-più casse di compensazione sono competenti, la persona prestante servizio sceglie la
-cassa che deve determinare e versare le indennità.
-2 Se la persona prestante servizio non è tenuta a pagare i contributi, esercita il suo
-
-diritto presso la cassa di compensazione del suo Cantone di domicilio.
-44
 45
+
 46
 47
 48
@@ -558,21 +542,32 @@ diritto presso la cassa di compensazione del suo Cantone di domicilio.
 
 8
 
-Introdotto dal n. I dell'O del 27 ott. 1987, in vigore dal 1° gen. 1988 (RU 1987 1397). Nuovo
-testo giusta il n. I dell'O del 31 mag. 1999, in vigore dal 1° gen. 2000 (RU 1999 1854).
-Nuovo testo giusta il n. I dell'O del 31 mag. 1999, in vigore dal 1° lug. 1999 (RU 1999 1854).
-Nuova denominazione giusta il n. I dell'O del 27 ott. 1987, in vigore dal 1° gen. 1988
+Introdotto dall’art. 50 n. 1 dell’O del 26 giu. 1972 concernente la LF che promuove la ginnastica
+e lo sport [RU 1972 1181, 1973 2056]. Nuovo testo giusta il n. I dell’O del 31 mag. 1999, in vigore dal 1° lug. 1999 (RU 1999 1854).
+Introdotto dal n. I dell’O del 27 ott. 1987, in vigore dal 1° gen. 1988 (RU 1987 1397). Nuovo testo giusta il n. I dell’O del 31 mag. 1999, in vigore dal 1° gen. 2000 (RU 1999 1854).
+Nuovo testo giusta il n. I dell’O del 31 mag. 1999, in vigore dal 1° lug. 1999 (RU 1999 1854).
+Nuova denominazione giusta il n. I dell’O del 27 ott. 1987, in vigore dal 1° gen. 1988
 (RU 1987 1397). Di tale modificazione è stato tenuto conto in tutto il presente testo.
-Abrogato dal n. I dell'O del 31 mag. 1999 (RU 1999 1854).
-Nuovo testo giusta il n. I dell'O del 31 mag. 1999, in vigore dal 1° gen. 2000 (RU 1999 1854).
-Introdotto dal n. I dell'O del 12 gen. 1976 (RU 1976 63).
-Nuovo testo giusta il n. I dell'O del 31 mag. 1999, in vigore dal 1° lug. 1999 (RU 1999 1854).
-RS 831.10
+Abrogato dal n. I dell’O del 31 mag. 1999 (RU 1999 1854).
+Nuovo testo giusta il n. I dell’O del 31 mag. 1999, in vigore dal 1° gen. 2000 (RU 1999 1854).
+Introdotto dal n. I dell’O del 12 gen. 1976 (RU 1976 63).
 
 834.11
 
 OIPG
 
+Art. 1952
+
+Cassa di compensazione competente
+
+1 Di fronte alla cassa di compensazione che ha riscosso, in base alla LAVS53, i con-
+
+tributi sul reddito determinante per il calcolo dell’indennità, gli indipendenti esercitano il loro diritto direttamente, mentre i salariati attraverso il datore di lavoro. Se
+più casse di compensazione sono competenti, la persona prestante servizio sceglie la
+cassa che deve determinare e versare le indennità.
+2 Se la persona prestante servizio non è tenuta a pagare i contributi, esercita il suo
+
+diritto presso la cassa di compensazione del suo Cantone di domicilio.
 3 Se la persona prestante servizio è domiciliata all’estero e non è assicurata obbliga-
 
 toriamente in base alla LAVS, esercita il suo diritto presso la Cassa svizzera di compensazione.
@@ -584,7 +579,7 @@ diritto presso la cassa di compensazione che ha versato l’indennità giornalie
 V. Determinazione, pagamento e restituzione delle indennità
 Art. 20
 
-Determinazione dell'indennità
+Determinazione dell’indennità
 
 1 La cassa di compensazione determina da sola gli assegni per spese di custodia e gli
 
@@ -601,25 +596,16 @@ ha avuto un rapporto di lavoro a più livelli;
 
 c.
 
-è stata nel contempo salariata e indipendente. 52
+è stata nel contempo salariata e indipendente.54
 
 1bis La cassa di compensazione stabilisce da sola le indennità anche quando motivi
-particolari lo giustificano.53
+
+particolari lo giustificano.55
 1ter Gli assegni per l’azienda per membri di famiglia che collaborano in un’azienda
-agricola fanno oggetto di una decisione scritta. 54
-2 Il datore di lavoro incaricato di determinare l’indennità deve verificare, nella misura del possibile, l’esattezza delle indicazioni della persona prestante servizio. 55
+agricola fanno oggetto di una decisione scritta.56
+2 Il datore di lavoro incaricato di determinare l’indennità deve verificare, nella misura del possibile, l’esattezza delle indicazioni della persona prestante servizio.57
 3 La cassa di compensazione è tenuta a fornire alla persona prestante servizio che lo
-richiede informazioni sul calcolo delle indennità. Lo stesso vale per il datore di lavoro nel caso in cui egli abbia determinato l’indennità. 56
-4 La cassa di compensazione o il datore di lavoro, ove abbia determinato egli stesso
-
-l'indennità, deve indicare nel questionario il modo, in cui l'indennità è stata calcolata. La cassa di compensazione verifica il calcolo eseguito dal datore di lavoro.
-Art. 21
-
-Versamento dell’indennità57
-
-1 Una volta ricevuto il questionario, il datore di lavoro o la cassa di compensazione
-
-versa senza indugio il rispettivo importo o lo compensa in base agli articoli 19 capoverso 2 lettera c LIPG o 20 capoverso 2 LAVS. Una volta ricevuto il formulario di ac-
+richiede informazioni sul calcolo delle indennità. Lo stesso vale per il datore di lavoro nel caso in cui egli abbia determinato l’indennità.58
 
 52
 53
@@ -627,13 +613,15 @@ versa senza indugio il rispettivo importo o lo compensa in base agli articoli 19
 55
 56
 57
+58
 
-Nuovo testo giusta il n. I dell'O del 31 mag. 1999, in vigore dal 1° gen. 2000 (RU 1999 1854).
-Introdotto dal n. I dell'O del 31 mag. 1999, in vigore dal 1° lug. 1999 (RU 1999 1854).
-Introdotto dal n. I dell'O del 31 mag. 1999, in vigore dal 1° lug. 1999 (RU 1999 1854).
-Nuovo testo giusta il n. I dell'O del 31 mag. 1999, in vigore dal 1° lug. 1999 (RU 1999 1854).
-Nuovo testo giusta il n. I dell'O del 31 mag. 1999, in vigore dal 1° lug. 1999 (RU 1999 1854).
-Nuovo testo giusta il n. I dell'O del 31 mag. 1999, in vigore dal 1° lug. 1999 (RU 1999 1854).
+Nuovo testo giusta il n. I dell’O del 31 mag. 1999, in vigore dal 1° lug. 1999 (RU 1999 1854).
+RS 831.10
+Nuovo testo giusta il n. I dell’O del 31 mag. 1999, in vigore dal 1° gen. 2000 (RU 1999 1854).
+Introdotto dal n. I dell’O del 31 mag. 1999, in vigore dal 1° lug. 1999 (RU 1999 1854).
+Introdotto dal n. I dell’O del 31 mag. 1999, in vigore dal 1° lug. 1999 (RU 1999 1854).
+Nuovo testo giusta il n. I dell’O del 31 mag. 1999, in vigore dal 1° lug. 1999 (RU 1999 1854).
+Nuovo testo giusta il n. I dell’O del 31 mag. 1999, in vigore dal 1° lug. 1999 (RU 1999 1854).
 
 9
 
@@ -641,42 +629,46 @@ Nuovo testo giusta il n. I dell'O del 31 mag. 1999, in vigore dal 1° lug. 1999 
 
 Indennità per perdita di guadagno
 
-certamento, la cassa di compensazione versa senza indugio gli assegni per spese di custodia.58
-2 L’articolo 19 capoverso 2 lettera c LIPG è applicabile anche quando il servizio
+4 La cassa di compensazione o il datore di lavoro, ove abbia determinato egli stesso
 
-cade completamente o in parte durante il tempo libero del salariato. 59
+l’indennità, deve indicare nel questionario il modo, in cui l’indennità è stata calcolata. La cassa di compensazione verifica il calcolo eseguito dal datore di lavoro.
+Art. 21
+
+Versamento dell’indennità59
+
+1 Una volta ricevuto il questionario, il datore di lavoro o la cassa di compensazione ver-
+
+sa senza indugio il rispettivo importo o lo compensa in base agli articoli 19 capoverso 2
+lettera c LIPG o 20 capoverso 2 LAVS. Una volta ricevuto il formulario di accertamento, la cassa di compensazione versa senza indugio gli assegni per spese di custodia.60
+2 L’articolo 19 capoverso 2 lettera c LIPG è applicabile anche quando il servizio ca-
+
+de completamente o in parte durante il tempo libero del salariato.61
 3 Le indennità sono versate su un conto corrente bancario o postale. Su richiesta
-possono essere versate in contanti. 60
-4 I giustificativi interni delle casse, le attestazioni di conteggio della posta o le distinte del conto bancario valgono come ricevute.61
 
-Art. 21a62
+possono essere versate in contanti.62
+4 I giustificativi interni delle casse, le attestazioni di conteggio della posta o le distinte del conto bancario valgono come ricevute.63
+
+Art. 21a64
 
 Conteggio dei contributi per i salariati
 
 1 Se il datore di lavoro versa l’indennità alla persona prestante servizio o la com-
 
 pensa nel salario, deve includerla nel conteggio per la sua cassa di compensazione,
-come se fosse un elemento del salario determinante secondo l’AVS.63 La Cassa gli
-versa insieme con l'indennità, i contributi padronali, inerenti a quest'ultima, per
-l'AVS, l'assicurazione invalidità, l'ordinamento delle IPG e l'assicurazione contro la
-disoccupazione, oppure gli accredita tali contributi.
-2 La Cassa di compensazione versa inoltre al datore di lavoro, insieme con l'inde-
-
-nnità, i contributi padronali inerenti a quest'ultima, dovuti secondo l'articolo 18 capoverso 1 LAF64 per i lavoratori agricoli, oppure gli accredita tali contributi. Essa
-addebita l'importo corrispondente sul conto delle entrate di contributi secondo la
+come se fosse un elemento del salario determinante secondo l’AVS.65 La Cassa gli
+versa insieme con l’indennità, i contributi padronali, inerenti a quest’ultima, per
+l’AVS, l’assicurazione invalidità, l’ordinamento delle IPG e l’assicurazione contro
+la disoccupazione, oppure gli accredita tali contributi.
+2 La Cassa di compensazione versa inoltre al datore di lavoro, insieme con l’indennità, i contributi padronali inerenti a quest’ultima, dovuti secondo l’articolo 18 capoverso 1 LAF66 per i lavoratori agricoli, oppure gli accredita tali contributi. Essa
+addebita l’importo corrispondente sul conto delle entrate di contributi secondo la
 LAF.
-3 La cassa di compensazione, eccezion fatta per gli assegni per spese di cura che essa
 
+3 La cassa di compensazione, eccezion fatta per gli assegni per spese di cura che essa
 versa direttamente al salariato o a un datore di lavoro che non è tenuto a pagare i
 contributi, deduce i contributi che il salariato deve all’AVS, all’assicurazione invalidità, all’ordinamento dell’IPG e all’assicurazione contro la disoccupazione. Essa
 iscrive l’importo dell’indennità nel conto individuale della persona assicurata come
-reddito proveniente da un’attività lucrativa. 65
-4 ...66
-5 L'articolo 8bis OAVS67 sulle rimunerazioni di poco momento provenienti da attività
+reddito proveniente da un’attività lucrativa.67
 
-accessorie non è applicabile.
-
-58
 59
 60
 61
@@ -689,62 +681,58 @@ accessorie non è applicabile.
 
 10
 
-Nuovo testo giusta il n. I dell'O del 31 mag. 1999, in vigore dal 1° gen. 2000 (RU 1999 1854).
-Nuovo testo giusta il n. I dell'O del 31 mag. 1999, in vigore dal 1° lug. 1999 (RU 1999 1854).
-Introdotto dal n. I dell'O del 31 mag. 1999, in vigore dal 1° lug. 1999 (RU 1999 1854).
-Introdotto dal n. I dell'O del 31 mag. 1999, in vigore dal 1° lug. 1999 (RU 1999 1854).
-Introdotto dal n. I dell'O del 27 ott. 1987, in vigore dal 1° gen. 1988 (RU 1987 1397).
-Nuovo testo giusta il n. I dell'O del 31 mag. 1999, in vigore dal 1° lug. 1999 (RU 1999 1854).
+Nuovo testo giusta il n. I dell’O del 31 mag. 1999, in vigore dal 1° lug. 1999 (RU 1999 1854).
+Nuovo testo giusta il n. I dell’O del 31 mag. 1999, in vigore dal 1° gen. 2000 (RU 1999 1854).
+Nuovo testo giusta il n. I dell’O del 31 mag. 1999, in vigore dal 1° lug. 1999 (RU 1999 1854).
+Introdotto dal n. I dell’O del 31 mag. 1999, in vigore dal 1° lug. 1999 (RU 1999 1854).
+Introdotto dal n. I dell’O del 31 mag. 1999, in vigore dal 1° lug. 1999 (RU 1999 1854).
+Introdotto dal n. I dell’O del 27 ott. 1987, in vigore dal 1° gen. 1988 (RU 1987 1397).
+Nuovo testo giusta il n. I dell’O del 31 mag. 1999, in vigore dal 1° lug. 1999 (RU 1999 1854).
 RS 836.1
-Nuovo testo giusta il n. I dell'O del 31 mag. 1999, in vigore dal 1° gen. 2000 (RU 1999 1854).
-Abrogato dal n. I dell'O del 31 mag. 1999 (RU 1999 1854).
-RS 831.101
+Nuovo testo giusta il n. I dell’O del 31 mag. 1999, in vigore dal 1° gen. 2000 (RU 1999 1854).
 
 834.11
 
 OIPG
 
-Art. 21b68
+4 ...68
+5 L’articolo 8bis OAVS69 sulle rimunerazioni di poco momento provenienti da attività accessorie non è applicabile.
+
+Art. 21b70
 
 Conteggio dei contributi per le persone indipendenti
 e per quelle non esercitanti attività lucrative
 
 1 La cassa di compensazione deduce dalle indennità che versa a persone indipen-
 
-denti o che non esercitano un’attività lucrativa, eccettuati gli assegni per spese di
-custodia, i contributi all’AVS, all’assicurazione invalidità e all’ordinamento
-dell’IPG al tasso valevole per i salariati. Essa iscrive l’importo dell’indennità nel
-conto individuale della persona assicurata come reddito proveniente da un’attività
-lucrativa.69
-2 ...70
-3 L'articolo 19 OAVS71 sul reddito di poco momento proveniente da attività esercitate a titolo accessorio non è applicabile.
+denti o che non esercitano un’attività lucrativa, eccettuati gli assegni per spese di custodia, i contributi all’AVS, all’assicurazione invalidità e all’ordinamento dell’IPG
+al tasso valevole per i salariati. Essa iscrive l’importo dell’indennità nel conto individuale della persona assicurata come reddito proveniente da un’attività lucrativa.71
+2 ...72
+3 L’articolo 19 OAVS73 sul reddito di poco momento proveniente da attività eserci-
 
+tate a titolo accessorio non è applicabile.
 Art. 21c
 Abrogato
-Art. 21d72
+Art. 21d74
 
-Pagamento dell'indennità all'estero
+Pagamento dell’indennità all’estero
 
-Il pagamento dell'indennità al datore di lavoro straniero di una persona domiciliata
+Il pagamento dell’indennità al datore di lavoro straniero di una persona domiciliata
 in Svizzera è effettuato dalla cassa di compensazione competente per fissare detta
 indennità.
 Art. 22
 
-Determinazione e pagamento dell'indennità spettante
-a Svizzeri all'estero
+Determinazione e pagamento dell’indennità spettante
+a Svizzeri all’estero
 
 1 La Cassa svizzera di compensazione esperisce le indagini necessarie per accertare
 
-il diritto all'indennità delle persone prestanti servizio residenti all'estero.
+il diritto all’indennità delle persone prestanti servizio residenti all’estero.
 2 La Cassa svizzera di compensazione paga le indennità alle persone residenti al-
 
-l'estero.73
-3 L'indennità è calcolata e determinata in franchi svizzeri. Se l'indennità dev'essere
-
-pagata all'estero, il pagamento è eseguito nella valuta dello Stato di domicilio.
-4 L'articolo 20 capoverso 2 dell'ordinanza del 26 maggio 196174 concernente l'assi-
-
-curazione facoltativa per la vecchiaia, i superstiti e l'invalidità degli Svizzeri dell'estero s'applica per analogia alla conversione dell'indennità in valuta estera. 75
+l’estero.75
+3 L’indennità è calcolata e determinata in franchi svizzeri. Se l’indennità dev’essere
+pagata all’estero, il pagamento è eseguito nella valuta dello Stato di domicilio.
 
 68
 69
@@ -755,15 +743,14 @@ curazione facoltativa per la vecchiaia, i superstiti e l'invalidità degli Svizz
 74
 75
 
-Introdotto dal n. I dell'O del 27 ott. 1987, in vigore dal 1° gen. 1988 (RU 1987 1397).
-Nuovo testo giusta il n. I dell'O del 31 mag. 1999, in vigore dal 1° gen. 2000 (RU 1999 1854).
-Abrogato dal n. I dell'O del 31 mag. 1999 (RU 1999 1854).
+Abrogato dal n. I dell’O del 31 mag. 1999 (RU 1999 1854).
 RS 831.101
-Introdotto dal n. I dell'O del 31 ago. 1992, in vigore dal 1° gen. 1993 (RU 1992 1842).
-Nuovo testo giusta il n. I dell'O del 31 ago. 1992, in vigore dal 1° gen. 1993 (RU 1992 1842).
-RS 831.111
-Nuovo testo giusta l'art. 5 dell'O 82 del 24 giu. 1981 concernente l'adeguamento delle indennità
-di perdita di guadagno all'evoluzione dei salari [RU 1981 1020].
+Introdotto dal n. I dell’O del 27 ott. 1987, in vigore dal 1° gen. 1988 (RU 1987 1397).
+Nuovo testo giusta il n. I dell’O del 31 mag. 1999, in vigore dal 1° gen. 2000 (RU 1999 1854).
+Abrogato dal n. I dell’O del 31 mag. 1999 (RU 1999 1854).
+RS 831.101
+Introdotto dal n. I dell’O del 31 ago. 1992, in vigore dal 1° gen. 1993 (RU 1992 1842).
+Nuovo testo giusta il n. I dell’O del 31 ago. 1992, in vigore dal 1° gen. 1993 (RU 1992 1842).
 
 11
 
@@ -771,7 +758,9 @@ di perdita di guadagno all'evoluzione dei salari [RU 1981 1020].
 
 Indennità per perdita di guadagno
 
-Art. 2376
+4 L’articolo 20 capoverso 2 dell’ordinanza del 26 maggio 196176 concernente l’assicurazione facoltativa per la vecchiaia, i superstiti e l’invalidità degli Svizzeri dell’estero s’applica per analogia alla conversione dell’indennità in valuta estera.77
+
+Art. 2378
 
 Restituzione delle indennità indebitamente riscosse
 
@@ -793,19 +782,18 @@ dal datore di lavoro, nei casi di cui all’articolo 19 capoverso 2 lettera c
 LIPG.
 
 2 Se la persone tenuta alla restituzione contesta l’ordine di restituzione o ne chiede il
-
-condono, sono applicabili per analogia gli articoli 78 e 79 OAVS77. In derogazione
+condono, sono applicabili per analogia gli articoli 78 e 79 OAVS79. In derogazione
 dall’articolo 79 capoverso 1quater OAVS il condono in caso di buona fede è accordato quando l’importo da restituire non supera il 50 per cento dell’indennità totale
-massima come prevista dall’articolo 16a LIPG. Per la restituzione di rendite irrecuperabili è applicabile l’articolo 79 bis OAVS.
+massima come prevista dall’articolo 16a LIPG. Per la restituzione di rendite irrecuperabili è applicabile l’articolo 79bis OAVS.
 
 VI. Disposizioni diverse
-Art. 23a78
+Art. 23a80
 
 Contributi
 
-1 Il contributo riscosso sul reddito di un'attività lucrativa è dello 0,3 per cento. Nei
+1 Il contributo riscosso sul reddito di un’attività lucrativa è dello 0,3 per cento. Nei
 
-limiti della tavola scalare giusta gli articoli 16 e 21 OAVS79 i contributi vengono
+limiti della tavola scalare giusta gli articoli 16 e 21 OAVS81 i contributi vengono
 calcolati come segue:
 Reddito annuo proveniente
 da un’attività lucrativa
@@ -820,31 +808,19 @@ Fr.
 18 300
 20 300
 22 300
-24 300
-26 300
-28 300
-30 300
-32 300
-34 300
-36 300
 
 14 300
 18 300
 20 300
 22 300
 24 300
-26 300
-28 300
-30 300
-32 300
-34 300
-36 300
-38 300
 
 76
 77
 78
 79
+80
+81
 
 12
 
@@ -856,17 +832,13 @@ in percentuale del reddito
 0,169
 0,173
 0,177
-0,181
-0,188
-0,196
-0,204
-0,212
-0,219
-0,227
 
-Nuovo testo giusta il n. I dell'O del 31 mag. 1999, in vigore dal 1° lug. 1999 (RU 1999 1854).
+RS 831.111. Ora: l’O concernente l’assicurazione facoltativa per la vecchiaia, i superstiti e l’invalidità.
+Nuovo testo giusta l’art. 5 dell’O 82 del 24 giu. 1981 concernente l’adeguamento delle indennità
+di perdita di guadagno all’evoluzione dei salari [RU 1981 1020].
+Nuovo testo giusta il n. I dell’O del 31 mag. 1999, in vigore dal 1° lug. 1999 (RU 1999 1854).
 RS 831.101
-Introdotto dal n. I dell'O del 12 gen. 1976 (RU 1976 63). Nuovo testo giusta il n. I dell'O del 13
+Introdotto dal n. I dell’O del 12 gen. 1976 (RU 1976 63). Nuovo testo giusta il n. I dell’O del 13
 set. 1995, in vigore dal 1° gen. 1996 (RU 1995 4388).
 RS 831.101
 
@@ -882,12 +854,26 @@ Fr.
 ma inferiore a
 Fr.
 
+24 300
+26 300
+28 300
+30 300
+32 300
+34 300
+36 300
 38 300
 40 300
 42 300
 44 300
 46 300
 
+26 300
+28 300
+30 300
+32 300
+34 300
+36 300
+38 300
 40 300
 42 300
 44 300
@@ -897,21 +883,28 @@ Fr.
 Tasso del contributo
 in percentuale del reddito
 
+0,181
+0,188
+0,196
+0,204
+0,212
+0,219
+0,227
 0,238
 0,250
 0,262
 0,273
 0,285
 
-80
+82
 
-2 Le persone che non esercitano un'attività lucrativa pagano un contributo annuo da
-
+2 Le persone che non esercitano un’attività lucrativa pagano un contributo annuo da
 12 a 300 franchi. Gli articoli 28-30 OAVS sono applicabili per analogia.
-Art. 2481 Disposizioni applicabili
+
+Art. 2483 Disposizioni applicabili
 Con riserva delle disposizioni contrarie della LIPG o della presente ordinanza, sono
 applicabili per analogia le prescrizioni del capo quarto e gli articoli 34 a 43, 200 a
-203, 205 a 211, 212 bis e 213 OAVS82.
+203, 205 a 211, 212bis e 213 OAVS84.
 Art. 25
 
 Regolamento dei conti
@@ -921,29 +914,26 @@ Art. 26
 
 Obbligo di fornire informazioni
 
-1 Chi fa valere il diritto a un'indennità è tenuto a fornire agli organi competenti in-
+1 Chi fa valere il diritto a un’indennità è tenuto a fornire agli organi competenti in-
 
-formazioni conformi alla verità sulle condizioni determinanti per il calcolo dell'indennità.
-2 Se un datore di lavoro viene a conoscenza che un'indennità è stata pagata su indi-
+formazioni conformi alla verità sulle condizioni determinanti per il calcolo dell’indennità.
+2 Se un datore di lavoro viene a conoscenza che un’indennità è stata pagata su indi-
 
 cazioni erronee, deve informare senza indugio la cassa di compensazione.
 Art. 27
 
 Copertura delle spese amministrative
 
-1 L'aliquota del contributo alle spese di amministrazione, dovuta dai datori di lavoro,
+1 L’aliquota del contributo alle spese di amministrazione, dovuta dai datori di lavo-
 
-dalle persone di condizione indipendente e dalle persone non esercitanti alcuna attività lucrativa, è pari a quella prevista nell'assicurazione per la vecchiaia e per i superstiti.
-2 Il Dipartimento federale dell'interno determina i sussidi eventuali per coprire le
+ro, dalle persone di condizione indipendente e dalle persone non esercitanti alcuna
 
-spese amministrative delle casse di compensazione prelevati dal Fondo di compensazione dell'ordinamento delle indennità per perdita di guadagno.
-
-80
-81
 82
+83
+84
 
-Nuovo testo giusta il n. I dell'O del 25 ago. 1999, in vigore dal 1° gen. 2000 (RU 1999 2689).
-Nuovo testo giusta il n. I dell'O del 27 ott. 1987, in vigore dal 1° gen. 1988 (RU 1987 1397).
+Nuovo testo giusta il n. I dell’O del 25 ago. 1999, in vigore dal 1° gen. 2000 (RU 1999 2689).
+Nuovo testo giusta il n. I dell’O del 27 ott. 1987, in vigore dal 1° gen. 1988 (RU 1987 1397).
 RS 831.101
 
 13
@@ -952,7 +942,12 @@ RS 831.101
 
 Indennità per perdita di guadagno
 
-Art. 2883
+attività lucrativa, è pari a quella prevista nell’assicurazione per la vecchiaia e per i
+superstiti.
+2 Il Dipartimento federale dell’interno determina i sussidi eventuali per coprire le
+spese amministrative delle casse di compensazione prelevati dal Fondo di compensazione dell’ordinamento delle indennità per perdita di guadagno.
+
+Art. 2885
 
 VII. Disposizioni finali
 Art. 29
@@ -960,22 +955,19 @@ Art. 29
 Entrata in vigore e attuazione
 
 1 La presente ordinanza entra in vigore il 1° gennaio 1960.
-2 L'ordinanza d'esecuzione del 26 dicembre 195284 della legge federale sulle inde-
-
-nnità ai militari per perdita di guadagno e l'ordinanza del 9 aprile 195485 concernente l'applicazione dell'ordinamento delle indennità ai militari per gli Svizzeri dell'estero sono abrogate.
-3 Il Dipartimento federale dell'interno è incaricato di eseguire la presente ordinanza.
-
+2 L’ordinanza d’esecuzione del 26 dicembre 195286 della legge federale sulle indennità ai militari per perdita di guadagno e l’ordinanza del 9 aprile 195487 concernente l’applicazione dell’ordinamento delle indennità ai militari per gli Svizzeri dell’estero sono abrogate.
+3 Il Dipartimento federale dell’interno è incaricato di eseguire la presente ordinanza.
 Esso può emanare prescrizioni completive.
 
-Disposizione finale della modificazione del 31 maggio 1999 86
+Disposizione finale della modificazione del 31 maggio 199988
 Le disposizioni della 6a revisione dell’IPG, che entrano in vigore il 1° luglio 1999,
 sono valide per tutti i servizi prestati a partire da quel momento. Per prestazioni iniziate prima di tale data, le disposizioni della 6a revisione dell’IPG fanno stato anche
 per il periodo di conteggio ai sensi dell’articolo 15 capoverso 2, sempreché esse abbiano avuto inizio prima del 1° luglio 1999 e siano portate a termine dopo tale data.
 
-83
-84
 85
 86
+87
+88
 
 14
 

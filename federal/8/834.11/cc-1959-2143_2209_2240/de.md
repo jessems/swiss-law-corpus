@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1959/2143_2209_2240"
 title: "Verordnung vom 24. Dezember 1959 zur Erwerbsersatzordnung (EOV)"
 short: "EOV"
 lang: "de"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/2143_2209_2240/20000101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1959-2143_2209_2240-20000101-de-pdf-a.pdf"
+version: "2002-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/2143_2209_2240/20020501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1959-2143_2209_2240-20020501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ zur Erwerbsersatzordnung
 834.11
 
 (EOV)1
-vom 24. Dezember 1959 (Stand am 9. November 1999)
+vom 24. Dezember 1959 (Stand am 7. Mai 2002)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 34 Absatz 3 des Bundesgesetzes vom 25. September 19522 über
@@ -30,8 +30,7 @@ Grundsatz
 
 1 Nach dieser Verordnung werden Personen als Erwerbstätige entschädigt, die in den
 
-letzten zwölf Monaten vor dem Einrücken während mindestens vier Wochen
-erwerbstätig waren, wenn sie:
+letzten zwölf Monaten vor dem Einrücken während mindestens vier Wochen erwerbstätig waren, wenn sie:
 a.
 
 Dienst in der schweizerischen Armee oder Rotkreuzdienst leisten;
@@ -114,16 +113,12 @@ e.
 
 anderer Gründe, die nicht auf ihr Verschulden zurückzuführen sind.
 
-2 Die
+2 Die Entschädigung für Arbeitnehmerinnen und Arbeitnehmer, die glaubhaft ma-
 
-Entschädigung für Arbeitnehmerinnen und Arbeitnehmer, die glaubhaft
-machen, dass sie während des Dienstes eine unselbstständige Erwerbstätigkeit von
-längerer Dauer aufgenommen hätten oder einen wesentlich höheren Lohn als vor
-dem Einrücken erzielt hätten, bemisst sich nach dem Lohn, der ihnen entgangen ist.
-Haben sie unmittelbar vor dem Einrücken ihre Ausbildung abgeschlossen oder
-hätten sie diese während des Dienstes beendet, so bemisst sich die Entschädigung
-nach dem ortsüblichen Anfangslohn im betreffenden Beruf.
-
+chen, dass sie während des Dienstes eine unselbstständige Erwerbstätigkeit von längerer Dauer aufgenommen hätten oder einen wesentlich höheren Lohn als vor dem
+Einrücken erzielt hätten, bemisst sich nach dem Lohn, der ihnen entgangen ist. Haben sie unmittelbar vor dem Einrücken ihre Ausbildung abgeschlossen oder hätten
+sie diese während des Dienstes beendet, so bemisst sich die Entschädigung nach
+dem ortsüblichen Anfangslohn im betreffenden Beruf.
 3 Die Entschädigung für mitarbeitende Familienglieder ohne Barlohn, die vor dem
 
 1. Januar des der Vollendung des 20. Altersjahres folgenden Jahres Dienst leisten,
@@ -154,8 +149,7 @@ in einem auf Dauer angelegten Arbeitsverhältnis stehen und deren Einkommen kein
 
 b.
 
-ihre Arbeit infolge Krankheit, Unfall, Arbeitslosigkeit, Dienst oder aus
-andern, von ihnen nicht verschuldeten Gründen unterbrochen haben.
+ihre Arbeit infolge Krankheit, Unfall, Arbeitslosigkeit, Dienst oder aus andern, von ihnen nicht verschuldeten Gründen unterbrochen haben.
 
 Fassung gemäss Ziff. I der V vom 31. Mai 1999, in Kraft seit 1. Juli 1999 (AS 1999
 1854).
@@ -169,10 +163,11 @@ Fassung gemäss Ziff. I der V vom 31. Mai 1999, in Kraft seit 1. Juli 1999 (AS 1
 EOV
 
 2 Ein auf Dauer angelegtes Arbeitsverhältnis liegt vor, wenn es unbefristet ist oder
-für mindestens ein Jahr eingegangen wurde.
-3 Das vor Dienstantritt pro Tag erzielte Durchschnittseinkommen wird wie folgt
 
-ermittelt:
+für mindestens ein Jahr eingegangen wurde.
+3 Das vor Dienstantritt pro Tag erzielte Durchschnittseinkommen wird wie folgt er-
+
+mittelt:
 a.
 
 Für Arbeitnehmerinnen und Arbeitnehmer mit Stundenlöhnen wird der letzte
@@ -249,9 +244,7 @@ Art. 617
 Entschädigung für Personen, die gleichzeitig Arbeitnehmerin oder
 Arbeitnehmer und Selbstständigerwerbende sind
 
-Das vordienstliche Durchschnittseinkommen der Personen, die gleichzeitig Arbeitnehmerin oder Arbeitnehmer und Selbstständigerwerbende sind, wird ermittelt,
-indem die nach den Artikeln 2–5 massgebenden und auf den Tag umgerechneten
-Erwerbseinkommen aus unselbstständiger und selbstständiger Tätigkeit zusammengezählt werden.
+Das vordienstliche Durchschnittseinkommen der Personen, die gleichzeitig Arbeitnehmerin oder Arbeitnehmer und Selbstständigerwerbende sind, wird ermittelt, indem die nach den Artikeln 2–5 massgebenden und auf den Tag umgerechneten Erwerbseinkommen aus unselbstständiger und selbstständiger Tätigkeit zusammengezählt werden.
 Art. 6a18
 
 Entschädigung für Personen ohne Erwerbstätigkeit
@@ -291,7 +284,7 @@ Eingefügt durch Ziff. I der V vom 31. Mai 1999, in Kraft seit 1. Juli 1999 (AS 
 1854).
 Fassung gemäss Ziff. I der V vom 27. Okt. 1987, in Kraft seit 1. Jan. 1988 (AS 1987
 1397).
-Zu beziehen bei der Eidgenössischen Drucksachen- und Materialzentrale, 3000 Bern.
+Zu beziehen beim BBL, Vertrieb Publikationen, 3003 Bern.
 
 834.11
 
@@ -314,8 +307,7 @@ Auslagen für Mahlzeiten ausser Hause;
 
 b.
 
-Reise- und Unterbringungskosten für Kinder, die von Dritten betreut
-werden;
+Reise- und Unterbringungskosten für Kinder, die von Dritten betreut werden;
 
 c.
 
@@ -336,24 +328,15 @@ Höhe der Zulage
 
 1 Es werden die tatsächlichen Kosten vergütet, höchstens aber das der Anzahl der
 
-Diensttage entsprechende Vielfache von 27 Prozent des Höchstbetrages der
-Gesamtentschädigung.
+Diensttage entsprechende Vielfache von 27 Prozent des Höchstbetrages der Gesamtentschädigung.
 2 Auslagen unter 20 Franken werden nicht vergütet.
 
 Art. 10 - 1224
-
-IIa.25 Die Betriebszulagen für mitarbeitende Familienmitglieder
-in einem Landwirtschaftsbetrieb
-Art. 12a
-1 Anspruch auf Betriebszulage haben Dienstleistende, die als mitarbeitende Fami-
-
-lienglieder hauptberuflich in einem Landwirtschaftsbetrieb tätig sind und als selbständige Landwirte im Sinne von Artikel 1 Absatz 2 des Bundesgesetzes vom
 
 21
 22
 23
 24
-25
 
 Fassung gemäss Ziff. I der V vom 31. Mai 1999, in Kraft seit 1. Jan. 2000 (AS 1999
 1854).
@@ -362,7 +345,6 @@ Fassung gemäss Ziff. I der V vom 31. Mai 1999, in Kraft seit 1. Jan. 2000 (AS 1
 Fassung gemäss Ziff. I der V vom 31. Mai 1999, in Kraft seit 1. Jan. 2000 (AS 1999
 1854).
 Aufgehoben durch Ziff. I der V vom 31. Mai 1999 (AS 1999 1854).
-Eingefügt durch Ziff. I der V vom 12. Jan. 1976 (AS 1976 63).
 
 5
 
@@ -370,19 +352,45 @@ Eingefügt durch Ziff. I der V vom 12. Jan. 1976 (AS 1976 63).
 
 Erwerbsersatz
 
-20. Juni 1952 26 über die Familienzulagen in der Landwirtschaft (FLG)27 gelten.28
+IIa.25 Die Betriebszulagen für mitarbeitende Familienmitglieder
+in einem Landwirtschaftsbetrieb
+Art. 12a
+1 Anspruch auf Betriebszulage haben Dienstleistende, die als mitarbeitende Fami-
+
+lienglieder hauptberuflich in einem Landwirtschaftsbetrieb tätig sind und als selbständige Landwirte im Sinne von Artikel 1 Absatz 2 des Bundesgesetzes vom
+20. Juni 195226 über die Familienzulagen in der Landwirtschaft (FLG)27 gelten.28
 2 Der Anspruch auf Betriebszulage steht nur Dienstleistenden zu, die ununterbro-
 
 chen mindestens zwölf Tage Dienst leisten und für die während mindestens zehn
 Tagen im Betrieb eine Ersatzkraft tätig ist, deren Barlohn im Tagesdurchschnitt
 mindestens die Höhe der Betriebszulage erreicht.29
 
-III. Die Entschädigungen während Beförderungsdiensten
-Art. 1330
+III. Die Entschädigungen während der Rekrutierungstage und während
+Beförderungsdiensten30
+Art. 12b31
+
+Rekrutierungstage
+
+Die tägliche Grundentschädigung wird für die Dauer der Rekrutierungstage nach
+Artikel 9 des Bundesgesetzes vom 25. September 195232 über die Erwerbsersatzordnung für Dienstleistende in Armee, Zivildienst und Zivilschutz bemessen.
+Art. 1333
 
 Beförderungsdienste
 
 1 Als Ausbildungsdienste von längerer Dauer nach Artikel 10 EOG gelten:
+
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+
+6
 
 a.
 
@@ -392,30 +400,41 @@ b.
 
 Spezialdienste, die ausschliesslich der Weiterausbildung für einen höheren
 Grad oder eine höhere Funktion dienen und für sich allein oder im Rahmen
-eines zusammengehörenden Ausbildungsganges mindestens 18 Tage dauern.31
+eines zusammengehörenden Ausbildungsganges mindestens 18 Tage
+dauern.34
+
+Eingefügt durch Ziff. I der V vom 12. Jan. 1976 (AS 1976 63).
+SR 836.1
+Abkürzung eingefügt durch Ziff. I der V vom 27. Okt. 1987, in Kraft seit 1. Jan. 1988
+(AS 1987 1397).
+Fassung des zweiten Satzteiles gemäss Art. 5 der V 82 vom 24. Juni 1981 über die
+Anpassung der Erwerbsersatzordnung an die Lohnentwicklung [AS 1981 1020].
+Fassung gemäss Ziff. I der V vom 26. Sept. 1994, in Kraft seit 1. Jan. 1995 (AS 1994
+2177).
+Ursprünglich vor Art. 13. Neue Fassung gemäss Anhang 2 Ziff. 8 der V vom 10. April
+2002 über die Rekrutierung (SR 511.11).
+Eingefügt durch Anhang 2 Ziff. 8 der V vom 10. April 2002 über die Rekrutierung
+(SR 511.11).
+SR 834.1
+Fassung gemäss Ziff. I der V vom 12. Jan. 1976 (AS 1976 63).
+Fassung gemäss Ziff. I der V vom 31. Mai 1999, in Kraft seit 1. Juli 1999 (AS 1999
+1854).
+
+834.11
+
+EOV
 
 2 Bei vorzeitigem Abbruch eines Beförderungsdienstes von längerer Dauer wird die
 
 besondere Entschädigung für jeden bescheinigten Diensttag ausgerichtet.
-3 ...32
+3 ...35
 
 IV. Die Geltendmachung des Anspruches
-Art. 1433
+Art. 1436
 
 Formulare
 
 1 Der Anspruch wird geltend gemacht:
-
-26
-27
-28
-29
-30
-31
-32
-33
-
-6
 
 a.
 
@@ -427,24 +446,6 @@ b.
 
 auf die Zulage für Betreuungskosten durch Einreichen des dafür vorgesehenen Formulars und unter Beilage der entsprechenden Belege direkt bei der
 zuständigen Ausgleichskasse.
-
-SR 836.1
-Abkürzung eingefügt durch Ziff. I der V vom 27. Okt. 1987, in Kraft seit 1. Jan. 1988
-(AS 1987 1397).
-Fassung des zweiten Satzteiles gemäss Art. 5 der V 82 vom 24. Juni 1981 über die
-Anpassung der Erwerbsersatzordnung an die Lohnentwicklung [AS 1981 1020].
-Fassung gemäss Ziff. I der V vom 26. Sept. 1994, in Kraft seit 1. Jan. 1995 (AS 1994
-2177).
-Fassung gemäss Ziff. I der V vom 12. Jan. 1976 (AS 1976 63).
-Fassung gemäss Ziff. I der V vom 31. Mai 1999, in Kraft seit 1. Juli 1999 (AS 1999
-1854).
-Aufgehoben durch Ziff. I der V vom 31. Mai 1999 (AS 1999 1854).
-Fassung gemäss Ziff. I der V vom 31. Mai 1999, in Kraft seit 1. Jan. 2000 (AS 1999
-1854).
-
-834.11
-
-EOV
 
 2 Können auf der Meldekarte nicht alle für die Beurteilung des Entschädigungsan-
 
@@ -467,64 +468,50 @@ c.
 
 der Vollzugsstelle des Bundes für den Zivildienst sowie ihren Vollzugsbeauftragten.
 
-4 Das
+4 Das Formular zur Geltendmachung der Zulage für Betreuungskosten und das Er-
 
-Formular zur Geltendmachung der Zulage für Betreuungskosten und das
-Ergänzungsblatt können auch beim Arbeitgeber oder bei der Ausgleichskasse bezogen werden.
-Art. 15
+gänzungsblatt können auch beim Arbeitgeber oder bei der Ausgleichskasse bezogen
+werden.
 
-Bescheinigung der Dienstleistung34
-
-1 Die Rechnungsführer der militärischen Stäbe und Einheiten sowie der aufbieten-
-
-den Stellen des Zivilschutzes bescheinigen auf den Meldekarten die Zahl der Soldtage oder der vergüteten ganzen Tage.35
-1bis Für
-Dienstleistungen nach dem Zivildienstgesetz vom 6. Oktober
-199536 übernehmen die Vollzugsstelle des Bundes für den Zivildienst und ihre
-Vollzugsbeauftragten im Rahmen der ihnen übertragenen Aufgaben die Funktion
-des Rechnungsführers.37
-2 Die Meldekarte ist am Ende des Dienstes abzugeben. Dauert der Dienst länger als
-
-30 Tage, so ist eine Meldekarte erstmals nach zehn Tagen und danach am Ende
-jedes Kalendermonats abzugeben. Ist die dienstleistende Person selber oder ihre
-Angehörigen auf die Auszahlung der Entschädigung in kürzeren Abständen angewiesen, so sind ihr die Meldekarten während des ganzen Dienstes alle zehn Tage
-abzugeben. Jeder Diensttag darf nur einmal bescheinigt werden.38
-3 Hat der Rechnungsführer eine falsche Meldekarte abgegeben oder ist die Melde-
-
-karte verloren gegangen, so stellt die zuständige Ausgleichskasse eine Ersatzkarte
-aus und bescheinigt darauf die Zahl der Soldtage anhand des Dienstbüchleins. ... 39
-34
 35
 36
-37
-38
-39
 
-Fassung gemäss Ziff. I des BRB vom 1. April 1969, in Kraft seit 1. Jan. 1969 (AS 1969
-315).
-Fassung gemäss Ziff. I der V vom 31. Mai 1999, in Kraft seit 1. Juli 1999 (AS 1999
+Aufgehoben durch Ziff. I der V vom 31. Mai 1999 (AS 1999 1854).
+Fassung gemäss Ziff. I der V vom 31. Mai 1999, in Kraft seit 1. Jan. 2000 (AS 1999
 1854).
-SR 824.0
-Eingefügt durch Anhang 3 Ziff. 9 der Zivildienstverordnung vom 11. Sept. 1996 (SR
-824.01).
-Fassung gemäss Ziff. I der V vom 31. Mai 1999, in Kraft seit 1. Juli 1999 (AS 1999
-1854).
-Letzter Satz aufgehoben durch Art. 5 der V 84 vom 6. Juli 1983 über die Anpassung der
-Erwerbsersatzordnung an die Lohnentwicklung [AS 1983 919].
 
 7
 
 834.11
 
-Art. 15a40
+Art. 15
 
 Erwerbsersatz
+
+Bescheinigung der Dienstleistung37
+
+1 Die Rechnungsführer der militärischen Stäbe und Einheiten sowie der aufbieten-
+
+den Stellen des Zivilschutzes bescheinigen auf den Meldekarten die Zahl der Soldtage oder der vergüteten ganzen Tage.38
+1bis Für
+Dienstleistungen nach dem Zivildienstgesetz vom 6. Oktober
+199539 übernehmen die Vollzugsstelle des Bundes für den Zivildienst und ihre
+Vollzugsbeauftragten im Rahmen der ihnen übertragenen Aufgaben die Funktion
+des Rechnungsführers.40
+2 Die Meldekarte ist am Ende des Dienstes abzugeben. Dauert der Dienst länger als
+
+30 Tage, so ist eine Meldekarte erstmals nach zehn Tagen und danach am Ende jedes Kalendermonats abzugeben. Ist die dienstleistende Person selber oder ihre Angehörigen auf die Auszahlung der Entschädigung in kürzeren Abständen angewiesen, so sind ihr die Meldekarten während des ganzen Dienstes alle zehn Tage abzugeben. Jeder Diensttag darf nur einmal bescheinigt werden.41
+3 Hat der Rechnungsführer eine falsche Meldekarte abgegeben oder ist die Melde-
+
+karte verloren gegangen, so stellt die zuständige Ausgleichskasse eine Ersatzkarte
+aus und bescheinigt darauf die Zahl der Soldtage anhand des Dienstbüchleins. ...42
+Art. 15a43
 
 Sonderregelung für Leiterkurse
 
 Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport
 regelt die Geltendmachung der Erwerbsausfallentschädigung für die Teilnehmerinnen und Teilnehmer von Kursen nach Artikel 1 Absatz 3 EOG..
-Art. 15b41
+Art. 15b44
 
 Ausfüllen und Weiterleiten der Formulare
 
@@ -532,47 +519,87 @@ Die dienstleistende Person füllt die Meldekarte oder das Formular zur Geltendma
 an ihren Arbeitgeber (Art. 16) oder an die zuständige Ausgleichskasse (Art. 19)
 weiter. Das Formular zur Geltendmachung der Zulage für Betreuungskosten ist an
 die zuständige Ausgleichskasse weiterzuleiten.
-Art. 1642
+
+37
+38
+39
+40
+41
+42
+43
+
+44
+
+8
+
+Fassung gemäss Ziff. I des BRB vom 1. April 1969, in Kraft seit 1. Jan. 1969 (AS 1969
+315).
+Fassung gemäss Ziff. I der V vom 31. Mai 1999, in Kraft seit 1. Juli 1999 (AS 1999
+1854).
+SR 824.0
+Eingefügt durch Anhang 3 Ziff. 9 der Zivildienstverordnung vom 11. Sept. 1996
+(SR 824.01).
+Fassung gemäss Ziff. I der V vom 31. Mai 1999, in Kraft seit 1. Juli 1999 (AS 1999
+1854).
+Letzter Satz aufgehoben durch Art. 5 der V 84 vom 6. Juli 1983 über die Anpassung der
+Erwerbsersatzordnung an die Lohnentwicklung [AS 1983 919].
+Eingefügt durch Art. 50 Ziff. I der V vom 26. Juni 1972 zum BG über die Förderung von
+Turnen und Sport [AS 1972 1009, 1973 2056]. Fassung gemäss Ziff. I der V vom 31.
+Mai 1999, in Kraft seit 1. Juli 1999 (AS 1999 1854).
+Eingefügt durch Ziff. I der V vom 27. Okt. 1987 (AS 1987 1397), Fassung gemäss Ziff. I
+der V vom 31. Mai 1999, in Kraft seit 1. Jan. 2000 (AS 1999 1854).
+
+834.11
+
+EOV
+
+Art. 1645
 
 Lohnbescheinigung durch den Arbeitgeber
 
-Wird eine dienstleistende Person als Arbeitnehmerin oder Arbeitnehmer43
-entschädigt, so hat der Arbeitgeber auf der Meldekarte den für die Bemessung der
-Entschädigung massgebenden Lohn und die Dauer der Beschäftigung zu
-bescheinigen
-Art. 1744
+Wird eine dienstleistende Person als Arbeitnehmerin oder Arbeitnehmer46 entschädigt, so hat der Arbeitgeber auf der Meldekarte den für die Bemessung der Entschädigung massgebenden Lohn und die Dauer der Beschäftigung zu bescheinigen.
+Art. 1747
 Art. 18
 
 Geltendmachung des Anspruches durch Angehörige und Arbeitgeber
 
 1 Angehörige und Arbeitgeber der dienstleistenden Person, die dazu nach Artikel 17
 
-Absatz 1 EOG befugt sind, machen den Entschädigungsanspruch bei der
-zuständigen Ausgleichskasse geltend und holen, soweit nötig, die Bescheinigung
-über die Soldtage und die Lohnbescheinigung selbst ein. Die Artikel 14–16 gelten
-sinngemäss.45
+Absatz 1 EOG befugt sind, machen den Entschädigungsanspruch bei der zuständigen Ausgleichskasse geltend und holen, soweit nötig, die Bescheinigung über die
+Soldtage und die Lohnbescheinigung selbst ein. Die Artikel 14–16 gelten sinngemäss.48
 2 Besteht Anspruch auf eine Betriebszulage für ein mitarbeitendes Familienglied in
 
 einem Landwirtschaftsbetrieb, so gelten die Artikel 17 Absatz 1 Buchstabe a und 19
 Absatz 2 Buchstabe b EOG sinngemäss auch für den Betriebsinhaber, sofern dieser
-eine Ersatzkraft einstellt und sie selber entlöhnt. 46
+eine Ersatzkraft einstellt und sie selber entlöhnt.49
+Art. 1950
 
-40
+Zuständige Ausgleichskasse
 
-41
-42
-43
-44
+1 Der Anspruch ist von der selbstständigerwerbenden Person direkt und von der Ar-
+
+beitnehmerin oder vom Arbeitnehmer über den Arbeitgeber bei der Ausgleichskasse
+geltend zu machen, welche die Beiträge nach AHVG51 auf dem Einkommen bezogen hat, das für die Bemessung der Entschädigung massgebend ist. Waren gleichzeitig mehrere Ausgleichskassen zuständig, so wählt die dienstleistende Person die
+Ausgleichskasse, welche die Entschädigungen festzusetzen und auszurichten hat.
+2 Ist die dienstleistende Person nicht beitragspflichtig, so macht sie den Anspruch
+
+bei der kantonalen Ausgleichskasse ihres Wohnsitzkantons geltend.
+3 Hat die dienstleistende Person Wohnsitz im Ausland und ist sie nicht nach AHVG
+
+obligatorisch versichert, so macht sie ihren Anspruch bei der Schweizerischen Ausgleichskasse geltend.
+4 Hat die dienstleistende Person unmittelbar vor dem Einrücken ein Taggeld der In-
+
+validenversicherung bezogen, so macht sie den Anspruch bei der Ausgleichskasse
+geltend, die das Taggeld ausgerichtet hat.
+
 45
 46
+47
+48
+49
+50
+51
 
-8
-
-Eingefügt durch Art. 50 Ziff. I der V vom 26. Juni 1972 zum BG über die Förderung von
-Turnen und Sport [AS 1972 1009, 1973 2056]. Fassung gemäss Ziff. I der V vom 31.
-Mai 1999, in Kraft seit 1. Juli 1999 (AS 1999 1854).
-Eingefügt durch Ziff. I der V vom 27. Okt. 1987 (AS 1987 1397), Fassung gemäss Ziff. I
-der V vom 31. Mai 1999, in Kraft seit 1. Jan. 2000 (AS 1999 1854).
 Fassung gemäss Ziff. I der V vom 31. Mai 1999, in Kraft seit 1. Juli 1999 (AS 1999
 1854).
 Ausdruck gemäss Ziff. I der V vom 27. Okt. 1987, in Kraft seit 1. Jan. 1988 (AS 1987
@@ -581,31 +608,15 @@ Aufgehoben durch Ziff. I der V vom 31. Mai 1999 (AS 1999 1854).
 Fassung gemäss Ziff. I der V vom 31. Mai 1999, in Kraft seit 1. Jan. 2000 (AS 1999
 1854).
 Eingefügt durch Ziff. I der V vom 12. Jan. 1976 (AS 1976 63).
+Fassung gemäss Ziff. I der V vom 31. Mai 1999, in Kraft seit 1. Juli 1999 (AS 1999
+1854).
+SR 831.10
+
+9
 
 834.11
 
-EOV
-
-Art. 1947
-
-Zuständige Ausgleichskasse
-
-1 Der Anspruch ist von der selbstständigerwerbenden Person direkt und von der
-
-Arbeitnehmerin oder vom Arbeitnehmer über den Arbeitgeber bei der Ausgleichskasse geltend zu machen, welche die Beiträge nach AHVG48 auf dem Einkommen
-bezogen hat, das für die Bemessung der Entschädigung massgebend ist. Waren
-gleichzeitig mehrere Ausgleichskassen zuständig, so wählt die dienstleistende Person die Ausgleichskasse, welche die Entschädigungen festzusetzen und auszurichten
-hat.
-2 Ist die dienstleistende Person nicht beitragspflichtig, so macht sie den Anspruch
-
-bei der kantonalen Ausgleichskasse ihres Wohnsitzkantons geltend.
-3 Hat die dienstleistende Person Wohnsitz im Ausland und ist sie nicht nach AHVG
-
-obligatorisch versichert, so macht sie ihren Anspruch bei der Schweizerischen Ausgleichskasse geltend.
-4 Hat die dienstleistende Person unmittelbar vor dem Einrücken ein Taggeld der
-
-Invalidenversicherung bezogen, so macht sie den Anspruch bei der Ausgleichskasse
-geltend, die das Taggeld ausgerichtet hat.
+Erwerbsersatz
 
 V. Festsetzung, Auszahlung und Rückerstattung der Entschädigungen
 Art. 20
@@ -627,43 +638,21 @@ in einem mehrstufigen Arbeitsverhältnis stand;
 c.
 
 gleichzeitig Arbeitnehmerin oder Arbeitnehmer und selbstständigerwerbend
-war. 49
+war. 52
 
 1bis
 
-Die Entschädigungen werden von der Ausgleichskasse ebenfalls selbst festgelegt, wenn dafür besondere Gründe vorliegen.50
+Die Entschädigungen werden von der Ausgleichskasse ebenfalls selbst festgelegt, wenn dafür besondere Gründe vorliegen.53
+
 1ter Die Betriebszulage an mitarbeitende Familienglieder in Landwirtschaftsbetrieben
-ist durch eine schriftliche Verfügung festzusetzen.51
-
-47
-48
-49
-50
-51
-
-Fassung gemäss Ziff. I der V vom 31. Mai 1999, in Kraft seit 1. Juli 1999 (AS 1999
-1854).
-SR 831.10
-Fassung gemäss Ziff. I der V vom 31. Mai 1999, in Kraft seit 1. Jan. 2000 (AS 1999
-1854).
-Eingefügt durch Ziff. I der V vom 31. Mai 1999, in Kraft seit 1. Juli 1999 (AS 1999
-1854).
-Eingefügt durch Ziff. I der V vom 31. Mai 1999, in Kraft seit 1. Juli 1999 (AS 1999
-1854).
-
-9
-
-834.11
-
-Erwerbsersatz
-
+ist durch eine schriftliche Verfügung festzusetzen.54
 2 Ist der Arbeitgeber mit der Festsetzung der Entschädigung betraut, so hat er die
 Angaben der dienstleistenden Person soweit als möglich auf ihre Richtigkeit zu
-überprüfen.52
+überprüfen.55
 3 Die Ausgleichskasse ist verpflichtet, der dienstleistenden Person auf deren Begeh-
 
 ren Auskunft über die Berechnung der Entschädigung zu erteilen. Das Gleiche gilt
-für den Arbeitgeber, falls dieser die Entschädigung festgesetzt hat.53
+für den Arbeitgeber, falls dieser die Entschädigung festgesetzt hat.56
 4 Auf der Meldekarte hat die Ausgleichskasse oder der Arbeitgeber, falls dieser die
 
 Entschädigung festgesetzt hat, die nötigen Angaben über die Berechnung der Entschädigung zu machen. Die vom Arbeitgeber vorgenommenen Berechnungen sind
@@ -672,30 +661,10 @@ Art. 21
 
 Auszahlung der Entschädigung
 
-1 Nach
+1 Nach Erhalt der Meldekarte zahlt der Arbeitgeber oder die Ausgleichskasse unver-
 
-Erhalt der Meldekarte zahlt der Arbeitgeber oder die Ausgleichskasse
-unverzüglich den entsprechenden Betrag aus oder verrechnet ihn nach Artikel 19
-Absatz 2 Buchstabe c EOG oder Artikel 20 Absatz 2 AHVG54. Die Zulage für
-Betreuungskosten zahlt die Ausgleichskasse unverzüglich nach Erhalt des Formulars
-zu deren Geltendmachung aus.55
-2 Artikel 19 Absatz 2 Buchstabe c EOG ist auch anwendbar, wenn der Dienst ganz
-
-oder teilweise in die Freizeit der Arbeitnehmerin oder des Arbeitnehmers fällt.56
-3 Die
-
-Entschädigungen werden auf ein Bank- oder Postkonto ausbezahlt. Auf
-Gesuch kann bar ausbezahlt werden.57
-4 Als Zahlungsnachweise gelten die kasseninternen Belege, Verrechnungsausweise
-der Post oder Belastungsanzeigen der Bank. 58
-
-Art. 21a59
-
-Beitragsberechnung für Arbeitnehmerinnen und Arbeitnehmer60
-
-1 Zahlt der Arbeitgeber der dienstleistenden Person die Entschädigung aus oder ver-
-
-rechnet er sie mit dem Lohn, so hat er darüber wie für einen Bestandteil des massge-
+züglich den entsprechenden Betrag aus oder verrechnet ihn nach Artikel 19 Absatz 2
+Buchstabe c EOG oder Artikel 20 Absatz 2 AHVG57. Die Zulage für Betreuungs-
 
 52
 53
@@ -703,35 +672,41 @@ rechnet er sie mit dem Lohn, so hat er darüber wie für einen Bestandteil des m
 55
 56
 57
-58
-59
-60
 
 10
 
+Fassung gemäss Ziff. I der V vom 31. Mai 1999, in Kraft seit 1. Jan. 2000 (AS 1999
+1854).
+Eingefügt durch Ziff. I der V vom 31. Mai 1999, in Kraft seit 1. Juli 1999 (AS 1999
+1854).
+Eingefügt durch Ziff. I der V vom 31. Mai 1999, in Kraft seit 1. Juli 1999 (AS 1999
+1854).
 Fassung gemäss Ziff. I der V vom 31. Mai 1999, in Kraft seit 1. Juli 1999 (AS 1999
 1854).
 Fassung gemäss Ziff. I der V vom 31. Mai 1999, in Kraft seit 1. Juli 1999 (AS 1999
 1854).
 SR 831.10
-Fassung gemäss Ziff. I der V vom 31. Mai 1999, in Kraft seit 1. Jan. 2000 (AS 1999
-1854).
-Fassung gemäss Ziff. I der V vom 31. Mai 1999, in Kraft seit 1. Juli 1999 (AS 1999
-1854).
-Eingefügt durch Ziff. I der V vom 31. Mai 1999, in Kraft seit 1. Juli 1999 (AS 1999
-1854).
-Eingefügt durch Ziff. I der V vom 31. Mai 1999, in Kraft seit 1. Juli 1999 (AS 1999
-1854).
-Eingefügt durch Ziff. I der V vom 27. Okt. 1987, in Kraft seit 1. Jan. 1988 (AS 1987
-1397).
-Fassung gemäss Ziff. I der V vom 31. Mai 1999, in Kraft seit 1. Juli 1999 (AS 1999
-1854).
 
 834.11
 
 EOV
 
-benden Lohnes im Sinne der AHV mit seiner Ausgleichskasse abzurechnen.61 Die
+kosten zahlt die Ausgleichskasse unverzüglich nach Erhalt des Formulars zu deren
+Geltendmachung aus.58
+2 Artikel 19 Absatz 2 Buchstabe c EOG ist auch anwendbar, wenn der Dienst ganz
+
+oder teilweise in die Freizeit der Arbeitnehmerin oder des Arbeitnehmers fällt.59
+3 Die Entschädigungen werden auf ein Bank- oder Postkonto ausbezahlt. Auf Ge-
+
+such kann bar ausbezahlt werden.60
+4 Als Zahlungsnachweise gelten die kasseninternen Belege, Verrechnungsausweise
+der Post oder Belastungsanzeigen der Bank.61
+
+Art. 21a62
+
+Beitragsberechnung für Arbeitnehmerinnen und Arbeitnehmer63
+
+1 Zahlt der Arbeitgeber der dienstleistenden Person die Entschädigung aus oder verrechnet er sie mit dem Lohn, so hat er darüber wie für einen Bestandteil des massgebenden Lohnes im Sinne der AHV mit seiner Ausgleichskasse abzurechnen.64 Die
 Ausgleichskasse vergütet dem Arbeitgeber zusammen mit der Entschädigung die
 darauf entfallenden Arbeitgeberbeiträge für die AHV, die Invalidenversicherung, die
 Erwerbsersatzordnung und die Arbeitslosenversicherung oder schreibt ihm diese
@@ -739,31 +714,17 @@ Beiträge gut.
 2 Die Ausgleichskasse vergütet dem Arbeitgeber zusammen mit der Entschädigung
 
 den darauf entfallenden Arbeitgeberbeitrag für landwirtschaftliche Arbeitnehmer
-nach Artikel 18 Absatz 1 FLG62 oder schreibt ihm diesen Beitrag gut. Sie belastet
+nach Artikel 18 Absatz 1 FLG65 oder schreibt ihm diesen Beitrag gut. Sie belastet
 den entsprechenden Betrag dem Konto der Beitragseinnahmen gemäss FLG.
 3 Von den Entschädigungen, mit Ausnahme der Zulage für Betreuungskosten, wel-
 
-che die Ausgleichskasse Arbeitnehmenden direkt oder einem nicht beitragspflichtigen Arbeitgeber auszahlt, zieht sie die Arbeitnehmerbeiträge für die AHV, die
-Invalidenversicherung, die Erwerbsersatzordnung und die Arbeitslosenversicherung
-ab. Sie trägt die beitragspflichtige Entschädigung im individuellen Konto der versicherten Person als Erwerbseinkommen ein.63
-4 ...64
-5 Artikel 8bis AHVV65 über die geringfügigen Entgelte aus Nebenerwerb ist nicht
+che die Ausgleichskasse Arbeitnehmenden direkt oder einem nicht beitragspflichtigen Arbeitgeber auszahlt, zieht sie die Arbeitnehmerbeiträge für die AHV, die Invalidenversicherung, die Erwerbsersatzordnung und die Arbeitslosenversicherung
+ab. Sie trägt die beitragspflichtige Entschädigung im individuellen Konto der versicherten Person als Erwerbseinkommen ein.66
+4 ...67
 
-anwendbar.
-Art. 21b66
-
-Beitragsabrechnung für Selbständigerwerbende und Nichterwerbstätige
-
-1 Von den Entschädigungen mit Ausnahme der Zulage für Betreuungskosten, welche
-
-die Ausgleichskasse einer selbstständigerwerbenden oder einer nichterwerbstätigen
-Person auszahlt, zieht sie die Beiträge für die AHV, die Invalidenversicherung und
-die Erwerbsersatzordnung zum gleichen Ansatz wie für Arbeitnehmerinnen und
-Arbeitnehmer ab. Sie trägt die beitragspflichtige Entschädigung im individuellen
-Konto der versicherten Person als Erwerbseinkommen ein.67
-2 ...68
-3 Artikel 19 AHVV69 über die geringfügigen Entgelte aus Nebenerwerb ist nicht anwendbar.
-
+58
+59
+60
 61
 62
 63
@@ -771,22 +732,25 @@ Konto der versicherten Person als Erwerbseinkommen ein.67
 65
 66
 67
-68
-69
 
+Fassung gemäss Ziff. I der V vom 31. Mai 1999, in Kraft seit 1. Jan. 2000 (AS 1999
+1854).
+Fassung gemäss Ziff. I der V vom 31. Mai 1999, in Kraft seit 1. Juli 1999 (AS 1999
+1854).
+Eingefügt durch Ziff. I der V vom 31. Mai 1999, in Kraft seit 1. Juli 1999 (AS 1999
+1854).
+Eingefügt durch Ziff. I der V vom 31. Mai 1999, in Kraft seit 1. Juli 1999 (AS 1999
+1854).
+Eingefügt durch Ziff. I der V vom 27. Okt. 1987, in Kraft seit 1. Jan. 1988 (AS 1987
+1397).
+Fassung gemäss Ziff. I der V vom 31. Mai 1999, in Kraft seit 1. Juli 1999 (AS 1999
+1854).
 Fassung gemäss Ziff. I der V vom 31. Mai 1999, in Kraft seit 1. Juli 1999 (AS 1999
 1854).
 SR 836.1
 Fassung gemäss Ziff. I der V vom 31. Mai 1999, in Kraft seit 1. Jan. 2000 (AS 1999
 1854).
 Aufgehoben durch Ziff. I der V vom 31. Mai 1999 (AS 1999 1854).
-SR 831.101
-Eingefügt durch Ziff. I der V vom 27. Okt. 1987, in Kraft seit 1. Jan. 1988 (AS 1987
-1397).
-Fassung gemäss Ziff. I der V vom 31. Mai 1999, in Kraft seit 1. Jan. 2000 (AS 1999
-1854).
-Aufgehoben durch Ziff. I der V vom 31. Mai 1999 (AS 1999 1854).
-SR 831.101
 
 11
 
@@ -794,9 +758,25 @@ SR 831.101
 
 Erwerbsersatz
 
+5 Artikel 8bis AHVV68 über die geringfügigen Entgelte aus Nebenerwerb ist nicht
+
+anwendbar.
+Art. 21b69
+
+Beitragsabrechnung für Selbständigerwerbende und Nichterwerbstätige
+
+1 Von den Entschädigungen mit Ausnahme der Zulage für Betreuungskosten, welche
+die Ausgleichskasse einer selbstständigerwerbenden oder einer nichterwerbstätigen
+Person auszahlt, zieht sie die Beiträge für die AHV, die Invalidenversicherung und
+die Erwerbsersatzordnung zum gleichen Ansatz wie für Arbeitnehmerinnen und Arbeitnehmer ab. Sie trägt die beitragspflichtige Entschädigung im individuellen
+Konto der versicherten Person als Erwerbseinkommen ein.70
+2 ...71
+3 Artikel 19 AHVV72 über die geringfügigen Entgelte aus Nebenerwerb ist nicht an-
+
+wendbar.
 Art. 21c
 Aufgehoben
-Art. 21d70
+Art. 21d73
 
 Auszahlung der Entschädigung ins Ausland
 
@@ -814,16 +794,43 @@ schädigungsberechtigung der im Ausland niedergelassenen Dienstleistenden vor.
 2 Entschädigungen
 
 an im Ausland niedergelassene Personen werden von der
-Schweizerischen Ausgleichskasse ausbezahlt.71
+Schweizerischen Ausgleichskasse ausbezahlt.74
 
 3 Die Entschädigung wird im Schweizerfranken berechnet und festgesetzt. Wird die
 
 Entschädigung ins Ausland bezahlt, so erfolgt die Auszahlung in der Währung des
 Wohnsitzstaates.
+
+68
+69
+70
+71
+72
+73
+74
+
+12
+
+SR 831.101
+Eingefügt durch Ziff. I der V vom 27. Okt. 1987, in Kraft seit 1. Jan. 1988 (AS 1987
+1397).
+Fassung gemäss Ziff. I der V vom 31. Mai 1999, in Kraft seit 1. Jan. 2000 (AS 1999
+1854).
+Aufgehoben durch Ziff. I der V vom 31. Mai 1999 (AS 1999 1854).
+SR 831.101
+Eingefügt durch Ziff. I der V vom 31. Aug. 1992, in Kraft seit 1. Jan. 1993 (AS 1992
+1842).
+Fassung gemäss Ziff. I der V vom 31. Aug. 1992, in Kraft seit 1. Jan. 1993 (AS 1992
+1842).
+
+834.11
+
+EOV
+
 4 Für die Umrechnung der Entschädigung in Fremdwährung gilt Artikel 20 Absatz 2
 
-der Verordnung vom 26. Mai 196172 über die freiwillige Alters-, Hinterlassenenund Invalidenversicherung für Auslandschweizer sinngemäss.73
-Art. 2374
+der Verordnung vom 26. Mai 196175 über die freiwillige Alters-, Hinterlassenenund Invalidenversicherung für Auslandschweizer sinngemäss.76
+Art. 2377
 
 Rückerstattung zu Unrecht bezogener Entschädigungen
 
@@ -845,46 +852,20 @@ vom Arbeitgeber in den Fällen von Artikel 19 Absatz 2 Buchstabe c EOG.
 
 2 Ist die rückerstattungspflichtige Person mit der Rückerstattung nicht einverstanden
 
-oder verlangt sie deren Erlass, so finden die Artikel 78 und 79 AHVV75 sinngemäss
+oder verlangt sie deren Erlass, so finden die Artikel 78 und 79 AHVV78 sinngemäss
 Anwendung. In Abweichung von Artikel 79 Absatz 1quater AHVV wird bei Vorliegen des guten Glaubens der Erlass von Amtes gewährt, wenn der Rückerstattungsbetrag 50 Prozent des Höchstbetrages der Gesamtentschädigung nach Artikel 16a
-70
-71
-72
-73
-74
-75
-
-12
-
-Eingefügt durch Ziff. I der V vom 31. Aug. 1992, in Kraft seit 1. Jan. 1993 (AS 1992
-1842).
-Fassung gemäss Ziff. I der V vom 31. Aug. 1992, in Kraft seit 1. Jan. 1993 (AS 1992
-1842).
-SR 831.111
-Fassung gemäss Art. 5 der V 82 vom 24. Juni 1981 über die Anpassung der
-Erwerbsersatzordnung an die Lohnentwicklung [AS 1981 1020].
-Fassung gemäss Ziff. I der V vom 31. Mai 1999, in Kraft seit 1. Juli 1999 (AS 1999
-1854).
-SR 831.101
-
-834.11
-
-EOV
-
 EOG nicht übersteigt. Für uneinbringliche Rückerstattungen ist Artikel 79bis AHVV
 anwendbar.
 
 VI. Verschiedene Bestimmungen
-Art. 23a76
+Art. 23a79
 
 Beiträge
 
 1
 
-Der Beitrag vom Erwerbseinkommen beträgt 0,3 Prozent. Im Bereich der
-sinkenden Skala nach den Artikeln 16 und 21 AHVV77 berechnen sich die Beiträge
-wie folgt:
-
+Der Beitrag vom Erwerbseinkommen beträgt 0,3 Prozent. Im Bereich der sinkenden Skala nach den Artikeln 16 und 21 AHVV80 berechnen sich die Beiträge wie
+folgt:
 Jährliches Erwerbseinkommen
 in Franken
 
@@ -900,6 +881,52 @@ aber weniger als
 18 300
 20 300
 22 300
+
+14 300
+18 300
+20 300
+22 300
+24 300
+
+75
+76
+77
+78
+79
+80
+
+0,162
+0,165
+0,169
+0,173
+0,177
+
+SR 831.111
+Fassung gemäss Art. 5 der V 82 vom 24. Juni 1981 über die Anpassung der
+Erwerbsersatzordnung an die Lohnentwicklung [AS 1981 1020].
+Fassung gemäss Ziff. I der V vom 31. Mai 1999, in Kraft seit 1. Juli 1999 (AS 1999
+1854).
+SR 831.101
+Eingefügt durch Ziff. I der V vom 12. Jan. 1976 (AS 1976 63). Fassung gemäss Ziff. I
+der V vom 13. Sept. 1995, in Kraft seit 1. Jan. 1996 (AS 1995 4388).
+SR 831.101
+
+13
+
+834.11
+
+Erwerbsersatz
+
+Jährliches Erwerbseinkommen
+in Franken
+
+Beitragsansatz in Prozenten des
+Erwerbseinkommens
+
+von mindestens
+
+aber weniger als
+
 24 300
 26 300
 28 300
@@ -913,11 +940,6 @@ aber weniger als
 44 300
 46 300
 
-14 300
-18 300
-20 300
-22 300
-24 300
 26 300
 28 300
 30 300
@@ -931,11 +953,6 @@ aber weniger als
 46 300
 48 300
 
-0,162
-0,165
-0,169
-0,173
-0,177
 0,181
 0,188
 0,196
@@ -947,35 +964,18 @@ aber weniger als
 0,250
 0,262
 0,273
-0,285 78
+0,285 81
 
 2 Nichterwerbstätige entrichten einen Beitrag von 12–300 Franken im Jahr. Die Ar-
 
 tikel 28–30 AHVV gelten sinngemäss.
-
-76
-77
-78
-
-Eingefügt durch Ziff. I der V vom 12. Jan. 1976 (AS 1976 63). Fassung gemäss Ziff. I
-der V vom 13. Sept. 1995, in Kraft seit 1. Jan. 1996 (AS 1995 4388).
-SR 831.101
-Fassung gemäss Ziff. I der V vom 25. Aug. 1999, in Kraft seit 1. Jan. 2000 (AS 1999
-2689).
-
-13
-
-834.11
-
-Art. 2479
-
-Erwerbsersatz
+Art. 2482
 
 Anwendbare Bestimmungen
 
 Soweit im EOG und in dieser Verordnung nichts Abweichendes bestimmt wird,
 gelten die Vorschriften des vierten Abschnittes sowie die Artikel 34–43, 200–203,
-205–211, 212 bis und 213 AHVV 80 sinngemäss.
+205–211, 212bis und 213 AHVV83 sinngemäss.
 Art. 25
 
 Abrechnung
@@ -993,6 +993,23 @@ Auskunft zu geben.
 
 auf Grund unrichtiger Angaben erfolgte, so hat er der Ausgleichskasse davon ohne
 Verzug Mitteilung zu machen.
+
+81
+82
+83
+
+14
+
+Fassung gemäss Ziff. I der V vom 25. Aug. 1999, in Kraft seit 1. Jan. 2000 (AS 1999
+2689).
+Fassung gemäss Ziff. I der V vom 27. Okt. 1987, in Kraft seit 1. Jan. 1988 (AS 1987
+1397).
+SR 831.101
+
+834.11
+
+EOV
+
 Art. 27
 
 Deckung der Verwaltungskosten
@@ -1003,7 +1020,7 @@ Nichterwerbstätigen gelten die gleichen Ansätze wie in der Alters- und Hinterl
 2 Allfällige Zuschüsse aus dem Ausgleichsfonds der Erwerbsersatzordnung an die
 
 Verwaltungskosten der Ausgleichskassen werden durch das Eidgenössische Departement des Innern festgesetzt.
-Art. 2881
+Art. 2884
 
 VII. Schlussbestimmungen
 Art. 29
@@ -1011,40 +1028,27 @@ Art. 29
 Inkrafttreten
 
 1 Diese Verordnung tritt am 1. Januar 1960 in Kraft.
-2 Die Vollzugsverordnung vom 26. Dezember 195282 zum Bundesgesetz über die
+2 Die Vollzugsverordnung vom 26. Dezember 195285 zum Bundesgesetz über die
+
 Erwerbsausfallentschädigungen an Wehrpflichtige (Erwerbsersatzordnung) sowie
-
-79
-80
-81
-82
-
-14
-
-Fassung gemäss Ziff. I der V vom 27. Okt. 1987, in Kraft seit 1. Jan. 1988 (AS 1987
-1397).
-SR 831.101
-Aufgehoben durch Ziff. I der V vom 27. Okt. 1987 (AS 1987 1397).
-[AS 1952 1033]
-
-834.11
-
-EOV
-
-die Verordnung vom 9. April 195483 über die Durchführung der Erwerbsersatzordnung für Auslandschweizer werden aufgehoben.
+die Verordnung vom 9. April 195486 über die Durchführung der Erwerbsersatzordnung für Auslandschweizer werden aufgehoben.
 3 Das Eidgenössische Departement des Innern ist mit dem Vollzug beauftragt. Es
 
 kann ergänzende Vorschriften erlassen.
 
-Schlussbestimmung der Änderung vom 31. Mai 199984
+Schlussbestimmung der Änderung vom 31. Mai 199987
 Die Bestimmungen der 6. EO-Revision, die am 1. Juli 1999 in Kraft treten, gelten
 für alle Dienste, die nach diesem Zeitpunkt geleistet werden. Für Dienstleistungen,
 die vor dem 1. Juli 1999 begonnen haben, gelten die Bestimmungen der 6. EO-Revision auch für Abrechnungsperioden im Sinne von Artikel 15 Absatz 2, sofern diese
 vor dem 1. Juli 1999 begonnen haben und nach diesem Zeitpunkt enden.
 
-83
 84
+85
+86
+87
 
+Aufgehoben durch Ziff. I der V vom 27. Okt. 1987 (AS 1987 1397).
+[AS 1952 1033]
 [AS 1954 531]
 AS 1999 1854
 
