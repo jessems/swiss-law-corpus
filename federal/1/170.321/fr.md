@@ -4,8 +4,8 @@ sr: "170.321"
 eli: "https://fedlex.data.admin.ch/eli/cc/1958/1421_1492_1498"
 title: "Ordonnance du 30 décembre 1958 relative à la loi sur la responsabilité"
 lang: "fr"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/1421_1492_1498/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1958-1421_1492_1498-20020101-fr-pdf-a.pdf"
+version: "2004-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/1421_1492_1498/20040201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1958-1421_1492_1498-20040201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ relative à la loi sur la responsabilité1
 
 170.321
 
-du 30 décembre 1958 (Etat le 18 septembre 2001)
+du 30 décembre 1958 (Etat le 27 janvier 2004)
 
 Le Conseil fédéral suisse,
 vu l’art. 24 de la loi fédérale du 14 mars 19582 sur la responsabilité
@@ -26,6 +26,7 @@ arrête:
 I. La responsabilité découlant d’un dommage
 Art. 1
 1 Les demandes de dommages-intérêts ou d’indemnité à titre de réparation morale,
+
 formées contre la Confédération en vertu de la loi sur la responsabilité, seront adressées au Département fédéral des finances5 par écrit, avec indication des motifs et en
 deux exemplaires au moins.
 2 Si les demandes ne sont pas de son ressort, le Département fédéral des finances les
@@ -83,9 +84,9 @@ l’art. 1, al. 1, let. a à c, de la loi (art. 10, al. 2, de la loi); le Dépar
 finances prépare la prise de position.9
 1bis Lorsque le Conseil fédéral ne reconnaît que partiellement une prétention, il doit
 préciser exactement dans quelle mesure.10
-2 Le requérant dont la demande est repoussée en tout ou en partie sera informé que
+2 Le requérant dont la demande est repoussée en tout ou en partie sera informé que le
 
-le délai pour intenter action devant le Tribunal fédéral est, sous peine de péremption,
+délai pour intenter action devant le Tribunal fédéral est, sous peine de péremption,
 de six mois dès la réception de l’avis concernant l’attitude prise à l’égard de la demande (art. 20, al. 3, de la loi).
 Art. 411
 Saisie d’une demande de dommages-intérêts ou d’indemnité à titre de réparation
@@ -130,31 +131,34 @@ O sur la responsabilité
 
 170.321
 
-soire contre un employé (art. 7 de la loi) et sur la responsabilité d’un employé à raison d’un dommage (art. 8 de la loi).14
+soire contre un employé (art. 7 de la loi) et sur la responsabilité d’un employé à
+raison d’un dommage (art. 8 de la loi).14
 2 La décision est sujette à recours auprès de la commission de recours en matière de
 
 personnel fédéral.
 3 L’autorité à laquelle appartient ou appartenait l’une des personnes visées à l’art. 1,
+
 al. 1, let. a à c, de la loi intente contre cette personne l’action de droit administratif
 portant sur une demande contestée de dommages-intérêts de la Confédération au
-sens de l’art. 8 de la loi ou sur une action récursoire contestée de la Confédération
-au sens de l’art. 7 de la loi.
+sens de l’art. 8 de la loi ou sur une action récursoire contestée de la Confédération au
+sens de l’art. 7 de la loi.
 4 L’employé qui doit être recherché en sera informé par écrit et avec indication des
-motifs. Le droit de consulter le dossier doit lui être accordé. En outre, un délai convenable lui sera imparti pour présenter ses observations écrites.15
 
+motifs. Le droit de consulter le dossier doit lui être accordé. En outre, un délai convenable lui sera imparti pour présenter ses observations écrites.15
 Art. 6
 1 Le Département fédéral des finances représente la Confédération dans la procédure
 devant le Tribunal fédéral prévue par l’art. 10, al. 2, de la loi.16
-2 Dans des cas particuliers, la Confédération peut être représentée par une autre au-
+2 Dans des cas particuliers, la Confédération peut être représentée par une autre auto-
 
-torité, d’entente avec le Département fédéral des finances.17
+rité, d’entente avec le Département fédéral des finances.17
 3 ...18
 
 II. La responsabilité pénale
 Art. 719
-1 La compétence d’autoriser la poursuite pénale d’employés (art. 15 de la loi) qui ne
+1 La compétence d’autoriser la poursuite pénale (art. 15 de la loi) d’employés de la
 
-sont pas mentionnés à l’art. 2, al. 1, de l’ordonnance du 3 juillet 2001 sur le personnel de la Confédération (OPers)20 est déléguée au Ministère public de la Confédération. Avant de rendre sa décision, celui-ci recueille l’avis de la direction de l’office
+Confédération est déléguées au Ministère public de la Confédération.20 Avant de
+rendre sa décision, celui-ci recueille l’avis de la direction de l’office ou de l’autorité
 
 14
 
@@ -185,7 +189,8 @@ Abrogé par le ch. I de l’O du 22 nov. 2000 (RO 2000 2847).
 Nouvelle teneur selon le ch. II 2 de l’annexe à l’O du 3 juillet 2001 de mise en vigueur de
 la LPers pour l’administration fédérale, en vigueur depuis le 1er janv. 2002
 (RS 172.220.111.2)
-RS 172.220.111.3
+Nouvelle teneur selon le ch. 1 de l'annexe à l'O du 19 déc. 2003, en vigueur depuis le
+1er fév. 2004 (RO 2004 433).
 
 3
 
@@ -193,16 +198,8 @@ RS 172.220.111.3
 
 O sur la responsabilité
 
-ou de l’autorité dont dépend l’employé. Le Ministère public de la Confédération
-transmet une proposition au Département fédéral de justice et police, lorsque:
-a.
-
-des employés visés à l’art. 2, al. 1, OPers sont concernés;
-
-b.
-
-des personnes visées à l’art. 1, let. d et f, de la loi sont concernées;
-
+dont dépend l’employé. Le Ministère public de la Confédération transmet une proposition au Département fédéral de justice et police, lorsque:
+a. et b. ...21
 c.
 
 l’enquête doit être menée par le Ministère public de la Confédération;
@@ -213,16 +210,18 @@ l’autorisation doit être refusée;
 
 e.
 
-l’importance particulière de l’affaire le justifie.
+...22
 
-2 Lorsqu’en application de l’art. 105 de la loi fédérale du 15 juin 1934 sur la procédure pénale21, le Conseil fédéral décide la poursuite judiciaire du délit politique
+2 Lorsqu’en application de l’art. 105 de la loi fédérale du 15 juin 1934 sur la procé-
+
+dure pénale23, le Conseil fédéral décide la poursuite judiciaire du délit politique
 commis par un employé, l’autorisation du Département fédéral de justice et police
 requise par la loi sur la responsabilité est considérée comme accordée.
-
-Art. 7a22
+Art. 7a24
 Celui qui, de façon téméraire, aura provoqué une procédure selon l’art. 7 pourra être
 astreint à rembourser tout ou partie des frais occasionnés à la Confédération.
-L’art. 13 de l’ordonnance du 10 septembre 196923 sur les frais et indemnités en procédure administrative s’applique par analogie au calcul des frais.
+L’art. 13 de l’ordonnance du 10 septembre 196925 sur les frais et indemnités en
+procédure administrative s’applique par analogie au calcul des frais.
 
 III. Dispositions finales
 Art. 8
@@ -235,26 +234,31 @@ Art. 8
 24
 25
 26
+27
+28
 
 4
 
 a.
 
-Les art. 21, 23, al. 3, et 36, al. 5, de l’ordonnance du 26 septembre 195224
+Les art. 21, 23, al. 3, et 36, al. 5, de l’ordonnance du 26 septembre 195226
 sur les rapports de service des fonctionnaires de l’administration générale de
 la Confédération (Règlement des fonctionnaires I);
 
 b.
 
-Les art. 17, 18, al. 3, et 29, al. 4, de l’ordonnance du 26 septembre 195225
+Les art. 17, 18, al. 3, et 29, al. 4, de l’ordonnance du 26 septembre 195227
 sur les rapports de service des fonctionnaires des Chemins de fer fédéraux
 (Règlement des fonctionnaires II);
 
 c.
 
-Les art. 28, 29, 32, al. 2, et 41 de l’ordonnance du 26 septembre 195226 sur
+Les art. 28, 29, 32, al. 2, et 41 de l’ordonnance du 26 septembre 195228 sur
 les rapports de service des employés de l’administration générale de la Confédération (Règlement des employés);
-
+Abrogées par le ch. 1 de l'annexe à l'O du 19 déc. 2003, avec effet au 1er fév. 2004
+(RO 2004 433).
+Abrogée par le ch. 1 de l'annexe à l'O du 19 déc. 2003, avec effet au 1er fév. 2004
+(RO 2004 433).
 RS 312.0
 Introduit par le ch. I de l’O du 12 fév. 1986, en vigueur depuis le 1er avril 1986
 (RO 1986 354).
@@ -267,11 +271,11 @@ O sur la responsabilité
 
 d.
 
-27
+29
 
 170.321
 
-Les art. 29, 30, 33, al. 2, et 42 de l’ordonnance du 28 décembre 195027 sur
+Les art. 29, 30, 33, al. 2, et 42 de l’ordonnance du 28 décembre 195029 sur
 les rapports de service des ouvriers de l’administration générale de la Confédération (Règlement des ouvriers).
 
 [RO 1950 II 1593, 1952 785, 842, 1954 442, 1956 840. RO 1959 1269 art. 89 al. 1]
