@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1959/1271_1321_1317"
 title: "Verkehrsversicherungsverordnung vom 20. November 1959 (VVV)"
 short: "VVV"
 lang: "de"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/1271_1321_1317/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1959-1271_1321_1317-20050101-de-pdf-a.pdf"
+version: "2005-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/1271_1321_1317/20050301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1959-1271_1321_1317-20050301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verkehrsversicherungsverordnung
 741.31
 
 (VVV)1
-vom 20. November 1959 (Stand am 3. Februar 2004)
+vom 20. November 1959 (Stand am 8. März 2005)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 25, 64, 67 Absatz 3, 70 Absatz 3, 72 Absatz 1, 74 Absatz 3,
@@ -206,8 +206,9 @@ Eingefügt durch Ziff. I der V vom 1. Juli 1992 (AS 1992 1338).
 
 Strassenverkehr
 
-b.11 von der Schweizerischen Post für die nicht bei einer Versicherungsunternehmung versicherten Fahrzeuge des Bundes, die
-mit kantonalen Fahrzeugausweisen und Kontrollschildern versehen werden.
+b.11 von der Bundesverwaltung und der Schweizerischen Post für
+die nicht bei einer Versicherungsunternehmung versicherten
+Fahrzeuge des Bundes.
 2 Das Bundesamt für Privatversicherungen12 teilt den kantonalen
 Behörden die Liste der Unternehmungen nach Absatz 1 Buchstabe a
 mit und gibt ihnen die eintretenden Änderungen bekannt.13
@@ -250,8 +251,8 @@ vorhanden sein.15
 
 4
 
-Fassung gemäss Ziff. II 46 der V vom 1. Dez. 1997, in Kraft seit 1. Jan. 1998
-(AS 1997 2779).
+Fassung gemäss Anhang Ziff. II 2 der V vom 23. Febr. 2005 über die Fahrzeuge des
+Bundes und ihre Führer und Führerinnen (SR 514.31).
 Bezeichnung gemäss Art. 1 des nicht veröffentlichten BRB vom 23. April 1980 über die
 Anpassung von bundesrechtlichen Erlassen an die neuen Bezeichnungen der
 Departemente und Ämter. Diese Änderung ist im ganzen Erlass berücksichtigt.
@@ -3606,8 +3607,9 @@ der Kantone (Art. 73 Abs. 2 SVG).
 
 Bereinigt gemäss Ziff. I der V vom 24. Mai 1989 (AS 1989 1189), Anhang 1 Ziff. II 6 der
 V vom 19. Juni 1995 über die technischen Anforderungen an Strassenfahrzeuge
-(SR 741.41), Ziff. II 46 der V vom 1. Dez. 1997, in Kraft seit 1. Jan. 1998
-(AS 1997 2779), und Anhang 1 Ziff. 2 der V vom 2. Sept. 1998 (AS 1998 2352).
+(SR 741.41), Anhang 1 Ziff. 2 der V vom 2. Sept. 1998 (AS 1998 2352) und Anhang
+Ziff. II 2 der V vom 23. Febr. 2005 über die Fahrzeuge des Bundes und ihre Führer und
+Führerinnen (SR 514.31).
 
 741.31
 
@@ -3685,46 +3687,40 @@ für die Vignette zu verwendende Material, mittels Weisungen festlegen.
 
 Strassenverkehr
 
-B.178 Kennzeichen für Fahrräder des Bundes
+B. Kennzeichen für Fahrräder des Bundes
 Die Kennzeichen sind 8 cm hoch und 5 cm breit. Sie sind aus Metall hergestellt. Im
 oberen Teil von 6 cm Höhe, der mit einem rot reflektierenden Belag versehen ist,
 sind ein weisses Schweizerkreuz von 2,3 cm Balkenlänge und 0,7 cm Balkendicke
 und darunter die in der nachfolgenden Liste vorgesehenen Buchstaben von 1,8 cm
-Höhe und 0,2 cm Strichstärke erhaben eingepresst. Im untern unbemalten oder hellfarbigen, nicht reflektierenden Teil von 2 cm Höhe ist entweder eine schwarze Kontrollnummer erhaben eingepresst oder eine kleine, farblose Zahl eingeprägt (Figur 2).
+Höhe und 0,2 cm Strichstärke erhaben eingepresst. Im unteren unbemalten oder
+hellfarbigen, nicht reflektierenden Teil von 2 cm Höhe ist entweder eine schwarze
+Kontrollnummer erhaben eingepresst oder eine kleine, farblose Zahl eingeprägt
+(Figur 2).
 Die Kennzeichen werden von folgenden Amtsstellen abgegeben:
 a.
 
-Vom Servicebereich Transporte der Schweizerischen Post:
+von der Schweizerischen Post:
 für Fahrräder der Schweizerischen Post (Buchstabe P);
-für Fahrräder der Regiebetriebe und von Bundesstellen, die über keine eigenen Kennzeichen verfügen (Buchstaben PR).
+für Fahrräder der Regiebetriebe und der Bundesstellen, die über keine eigenen Kennzeichen verfügen (Buchstaben PR).
 
 b.
 
-Von der Kriegsmaterialverwaltung:
-für Mannschaftsräder und Korpsmaterial-Fahrräder (Buchstabe M);
-für Fahrräder der Militärverwaltung und der Festungswachtformationen
-(Buchstaben MV).
+von der Logistikbasis der Armee:
+für Fahrräder der Grundausrüstung und Fahrräder der Militärverwaltung
+(Buchstabe M).
 
 c.
 
-Von der Eidgenössischen Oberzolldirektion:
+von der Oberzolldirektion:
 für Fahrräder der Zollverwaltung (Buchstaben ZD).
 
-179
-
-178
-179
-
 60
-
-AS 1997 112
-Heute: P
 
 741.31
 
 Verkehrsversicherungsverordnung
 
-Anhang 4180
+Anhang 4178
 
 Mindestanforderungen für die Erteilung
 von Kollektiv-Fahrzeugausweisen
@@ -3788,7 +3784,7 @@ Betrieb verantwortlichen Person:
 in der Branche oder in einer Reparaturwerkstätte oder
 – 6jährige Berufstätigkeit in der Branche oder in einer Reparaturwerkstätte.
 
-180
+178
 
 Aufgehoben durch Ziff. I der V vom 24. Mai 1989 (AS 1989 1189). Fassung gemäss
 Ziff. II der V vom 1. Juli 1992 (AS 1992 1338). Bereinigt gemäss Anhang 1 Ziff. II 6 der
@@ -4693,7 +4689,7 @@ erreicht und die Räumlichkeiten und Betriebseinrichtungen den Anforderungen fü
 
 Verkehrsversicherungsverordnung
 
-Anhang 5181
+Anhang 5179
 (Art. 10b)
 
 Vorläufige Verkehrsberechtigung in der Schweiz
@@ -4725,7 +4721,7 @@ Gültig ab:
 b.
 
 Datum:
-181
+179
 
 Versicherer:
 
