@@ -5,16 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/49/279_279_293"
 title: "Bundesgesetz vom 26. März 1931 über Aufenthalt und Niederlassung der Ausländer (ANAG)"
 short: "ANAG"
 lang: "de"
-version: "2004-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/49/279_279_293/20040401/de/pdf-a/fedlex-data-admin-ch-eli-cc-49-279_279_293-20040401-de-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/49/279_279_293/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-49-279_279_293-20050101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-142.20
 Bundesgesetz
 über Aufenthalt und Niederlassung der Ausländer
+
+142.20
+
 (ANAG)1
-vom 26. März 1931 (Stand am 6. April 2004)
+vom 26. März 1931 (Stand am 30. November 2004)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 in Ausführung von Artikel 69ter der Bundesverfassung2,3
@@ -64,8 +66,7 @@ b.
 
 Bürgerrecht. Niederlassung. Aufenthalt
 
-für Staatsangehörige eines Mitgliedstaates der Europäischen Freihandelsassoziation (EFTA)8 und ihre Familienangehörigen sowie für entsandte
-Arbeitnehmer nur so weit, als das Abkommen vom 21. Juni 20019 zur Änderung des EFTA-Übereinkommens keine abweichende Bestimmung enthält
+für Staatsangehörige eines Mitgliedstaates der Europäischen Freihandelsassoziation (EFTA)8 und ihre Familienangehörigen sowie für entsandte Arbeitnehmer nur so weit, als das Abkommen vom 21. Juni 20019 zur Änderung des EFTA-Übereinkommens keine abweichende Bestimmung enthält
 oder dieses Gesetz eine vorteilhaftere Rechtsstellung vorsieht.
 
 Art. 1a10
@@ -311,7 +312,7 @@ wenn er wegen eines Verbrechens oder Vergehens gerichtlich bestraft wurde;
 
 b.
 
-wenn sein Verhalten im allgemeinen und seine Handlungen darauf schliessen lassen, dass er nicht gewillt oder nicht fähig ist, sich in die im Gaststaat
+wenn sein Verhalten im Allgemeinen und seine Handlungen darauf schliessen lassen, dass er nicht gewillt oder nicht fähig ist, sich in die im Gaststaat
 geltende Ordnung einzufügen;
 
 c.
@@ -401,7 +402,8 @@ zuständige kantonale Behörde einen Ausländer, der keine Aufenthalts- oder Nie
 Aufenthaltsberechtigung für höchstens drei Monate in Haft nehmen, wenn er:
 a.
 
-sich im Asyl- oder Wegweisungsverfahren weigert, seine Identität offenzulegen, mehrere Asylgesuche unter verschiedenen Identitäten einreicht oder
+sich im Asyl- oder Wegweisungsverfahren weigert, seine Identität offen zu
+legen, mehrere Asylgesuche unter verschiedenen Identitäten einreicht oder
 wiederholt einer Vorladung ohne ausreichende Gründe keine Folge leistet;
 
 b.
@@ -486,7 +488,6 @@ lassungsgesuch einreichen. Über das Gesuch hat die richterliche Behörde innert
 Arbeitstagen aufgrund einer mündlichen Verhandlung zu entscheiden. Ein erneutes
 Gesuch um Haftentlassung kann bei der Haft gemäss Artikel 13a nach einem und
 bei der Haft gemäss Artikel 13b nach zwei Monaten gestellt werden.
-5 Die Haft wird beendet, wenn:
 
 26
 27
@@ -506,6 +507,8 @@ Ausländerrecht, in Kraft seit 1. Febr. 1995 (AS 1995 146 151; BBl 1994 I 305).
 Aufenthalt und Niederlassung der Ausländer - BG
 
 142.20
+
+5 Die Haft wird beendet, wenn:
 
 a.
 
@@ -549,13 +552,11 @@ Behörde Beschwerde geführt werden. Die Beschwerde hat keine aufschiebende Wirk
 Art. 13f 32
 An Verfahren nach diesem Gesetz beteiligte Ausländer und Dritte sind verpflichtet,
 an der Feststellung des für die Anwendung dieses Gesetzes massgebenden Sachverhalts mitzuwirken. Sie müssen insbesondere:
-a.
 
 30
 31
 32
 
-zutreffende und vollständige Angaben über die für die Regelung des Aufenthalts wesentlichen Tatsachen machen;
 Eingefügt durch Ziff. I des BG vom 18. März 1994 über Zwangsmassnahmen im
 Ausländerrecht, in Kraft seit 1. Febr. 1995 (AS 1995 146 151; BBl 1994 I 305).
 Eingefügt durch Ziff. I des BG vom 18. März 1994 über Zwangsmassnahmen im
@@ -568,6 +569,10 @@ in Kraft seit 1. April 2004 (AS 2004 1633 1647; BBl 2003 5615).
 142.20
 
 Bürgerrecht. Niederlassung. Aufenthalt
+
+a.
+
+zutreffende und vollständige Angaben über die für die Regelung des Aufenthalts wesentlichen Tatsachen machen;
 
 b.
 
@@ -610,19 +615,19 @@ besteht, dass sich ein weg- oder auszuweisender Ausländer darin verborgen hält
 Art. 14a34
 1 Ist der Vollzug der Weg- oder Ausweisung nicht möglich, nicht zulässig oder nicht
 
-zumutbar, so verfügt das Bundesamt für Flüchtlinge die vorläufige Aufnahme.35
+zumutbar, so verfügt das Bundesamt für Migration35 die vorläufige Aufnahme.36
 2 Der Vollzug ist nicht möglich, wenn der Ausländer weder in den Herkunfts- oder
 
 in den Heimatstaat noch in einen Drittstaat ausreisen oder dorthin gebracht werden
-kann.36
+kann.37
 3 Der Vollzug ist nicht zulässig, wenn völkerrechtliche Verpflichtungen der Schweiz
 
 einer Weiterreise des Ausländers in seinen Heimat-, Herkunfts- oder einen Drittstaat
-entgegenstehen.37
-
+entgegenstehen.38
 33
 34
 35
+
 36
 37
 
@@ -631,10 +636,10 @@ entgegenstehen.37
 Fassung gemäss Ziff. I des BG vom 18. März 1994 über Zwangsmassnahmen im
 Ausländerrecht, in Kraft seit 1. Febr. 1995 (AS 1995 146 151; BBl 1994 I 305).
 Eingefügt durch Ziff. I des BG vom 20. Juni 1986 (AS 1987 1665; BBl 1986 I 1).
+Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung wurde im
+ganzen Text vorgenommen.
 Fassung gemäss Ziff. I des BG vom 18. März 1994 über Zwangsmassnahmen im
 Ausländerrecht, in Kraft seit 1. Febr. 1995 (AS 1995 146 151; BBl 1994 I 305).
-Fassung gemäss Anhang Ziff. 1 des Asylgesetzes vom 26. Juni 1998, in Kraft seit
-1. Okt. 1999 (SR 142.31).
 Fassung gemäss Anhang Ziff. 1 des Asylgesetzes vom 26. Juni 1998, in Kraft seit
 1. Okt. 1999 (SR 142.31).
 
@@ -644,20 +649,20 @@ Aufenthalt und Niederlassung der Ausländer - BG
 
 4 Der Vollzug kann insbesondere nicht zumutbar sein, wenn er für den Ausländer
 
-eine konkrete Gefährdung darstellt.38
+eine konkrete Gefährdung darstellt.39
 4bis Führt der Vollzug der Wegweisung für den Asylbewerber zu einer schwerwie-
 
 genden persönlichen Notlage nach Artikel 44 Absatz 3 des Asylgesetzes vom
-26. Juni 199839, so kann das Bundesamt für Flüchtlinge die vorläufige Aufnahme
-verfügen.40
-5 ...41
+26. Juni 199840, so kann das Bundesamt für Migration die vorläufige Aufnahme
+verfügen.41
+5 ...42
 6 Die Absätze 4 und 4bis finden keine Anwendung, wenn der weg- oder ausgewiese-
 
-ne Ausländer die öffentliche Sicherheit und Ordnung verletzt hat oder in schwerwiegender Weise gefährdet.42
-Art. 14b43
-1 Die vorläufige Aufnahme kann vom Bundesamt für Zuwanderung, Integration und
+ne Ausländer die öffentliche Sicherheit und Ordnung verletzt hat oder in schwerwiegender Weise gefährdet.43
+Art. 14b44
+1 Die vorläufige Aufnahme kann von der Bundesanwaltschaft und von der kantona-
 
-Auswanderung44, von der Bundesanwaltschaft und von der kantonalen Fremdenpolizeibehörde beantragt werden.45
+len Fremdenpolizeibehörde beantragt werden.45
 2 Die vorläufige Aufnahme ist aufzuheben, wenn der Vollzug zulässig und es dem
 
 Ausländer möglich und zumutbar ist, sich rechtmässig in einen Drittstaat oder in
@@ -677,13 +682,15 @@ nach Artikel 10 Absatz 1 Buchstabe a oder b vorliegen.48
 42
 43
 44
-
 45
+
 46
 47
 48
 49
 
+Fassung gemäss Anhang Ziff. 1 des Asylgesetzes vom 26. Juni 1998, in Kraft seit
+1. Okt. 1999 (SR 142.31).
 Fassung gemäss Anhang Ziff. 1 des Asylgesetzes vom 26. Juni 1998, in Kraft seit
 1. Okt. 1999 (SR 142.31).
 SR 142.31
@@ -693,10 +700,9 @@ Aufgehoben durch Anhang Ziff. 1 des Asylgesetzes vom 26. Juni 1998 (SR 142.31).
 Fassung gemäss Anhang Ziff. 1 des Asylgesetzes vom 26. Juni 1998, in Kraft seit
 1. Okt. 1999 (SR 142.31).
 Eingefügt durch Ziff. I des BG vom 20. Juni 1986 (AS 1987 1665; BBl 1986 I 1).
-Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 4a der Publikationsverordnung vom 15. Juni 1998 (SR 170.512.1) angepasst. Die Anpassung wurde im
-ganzen Erlass vorgenommen.
-Fassung gemäss Ziff. I des BG vom 18. März 1994 über Zwangsmassnahmen im
-Ausländerrecht, in Kraft seit 1. Febr. 1995 (AS 1995 146 151; BBl 1994 I 305).
+Fassung gemäss Ziff. I 1 der V vom 3. Nov. 2004 über die Anpassung gesetzlicher
+Bestimmungen infolge der Zusammenlegung der Bundesämter IMES und BFF, in Kraft
+seit 1. Jan. 2005 (AS 2004 4655).
 Fassung gemäss Ziff. I des BG vom 18. März 1994 über Zwangsmassnahmen im
 Ausländerrecht, in Kraft seit 1. Febr. 1995 (AS 1995 146 151; BBl 1994 I 305).
 SR 142.31
@@ -718,12 +724,12 @@ Art. 14c51
 1 Die vorläufige Aufnahme kann unter Vorbehalt von Artikel 14b Absätze 2 und 2bis
 für zwölf Monate verfügt werden. Der Aufenthaltskanton verlängert sie in der Regel
 um jeweils zwölf Monate.
-1bis Das Bundesamt für Flüchtlinge verteilt vorläufig aufgenommene Ausländer nach
+1bis Das Bundesamt für Migration verteilt vorläufig aufgenommene Ausländer nach
 dem in Artikel 27 Absatz 2 des Asylgesetzes vom 26. Juni 199852 festgelegten Verteilschlüssel auf die Kantone, sofern sich diese nicht auf einen anderen Verteilschlüssel einigen können. Es trägt dabei den schützenswerten Interessen der Kantone
 und der vorläufig aufgenommenen Ausländer Rechnung.53
 1ter Das Gesuch um einen Kantonswechsel ist vom vorläufig aufgenommenen Aus-
 
-länder beim Bundesamt für Flüchtlinge einzureichen. Dieses entscheidet unter Vorbehalt von Absatz 1quater nach Anhörung der betroffenen Kantone endgültig.54
+länder beim Bundesamt für Migration einzureichen. Dieses entscheidet unter Vorbehalt von Absatz 1quater nach Anhörung der betroffenen Kantone endgültig.54
 1quater Der Zuweisungsentscheid oder der Entscheid über den Kantonswechsel kann
 nur mit der Begründung angefochten werden, er verletze den Grundsatz der Einheit
 der Familie.55
@@ -772,12 +778,13 @@ Aufenthalt und Niederlassung der Ausländer - BG
 
 142.20
 
-Artikel 14b Absatz 1 oder mit der Anordnung der vorläufigen Aufnahme nach Artikel 14a Absatz 1 und dauert bis zum Zeitpunkt, den das Bundesamt für Flüchtlinge
+Artikel 14b Absatz 1 oder mit der Anordnung der vorläufigen Aufnahme nach Artikel 14a Absatz 1 und dauert bis zum Zeitpunkt, den das Bundesamt für Migration
 mit der Aufhebung der vorläufigen Aufnahme festsetzt.
 6 Vorläufig aufgenommene Ausländer sind verpflichtet, für die Rückerstattung von
 
-Fürsorge-, Verfahrens-, Ausreise- und Vollzugskosten Sicherheit zu leisten. Die Artikel 85–87 sowie die Bestimmungen des 10. Kapitels des Asylgesetzes vom 26. Juni
-1998 gelten sinngemäss.
+Fürsorge-, Verfahrens-, Ausreise- und Vollzugskosten Sicherheit zu leisten. Die
+Artikel 85–87 sowie die Bestimmungen des 10. Kapitels des Asylgesetzes vom
+26. Juni 1998 gelten sinngemäss.
 Art. 14d
 Art. 14e57
 1 Der Bund kann den Bau und die Einrichtung kantonaler Haftanstalten, die aus-
@@ -801,14 +808,14 @@ Aufhebung einer vorläufigen Aufnahme steht;
 
 c.
 
-Personen, deren Inhaftierung im Zusammenhang mit einer Wegweisungsverfügung des Bundesamtes für Flüchtlinge angeordnet wurde;
+Personen, deren Inhaftierung im Zusammenhang mit einer Wegweisungsverfügung des Bundesamtes für Migration angeordnet wurde;
 
 d.
 
 Flüchtlinge, die nach Artikel 44 des Asylgesetzes vom 5. Oktober 197959
 ausgewiesen werden.
 
-Art. 14f 60
+Art. 14f60
 1 Der Bund erstattet den Kantonen die Ausreisekosten für Personen nach Artikel 44a
 
 des Asylgesetzes vom 26. Juni 199861. Artikel 92 des Asylgesetzes gilt sinngemäss.
@@ -868,17 +875,14 @@ Erteilung oder den Fortbestand einer Aufenthalts- oder Niederlassungsbewilligung
 ... ist der kantonalen Fremdenpolizei öder einer ihr übergeordneten Behörde zu
 übertragen. Ausnahmsweise können mit Zustimmung des Bundesrates für Entscheide über Aufenthalt auch untere Behörden zuständig erklärt werden; ebenso für
 Ausweisungen mehrere einander nebengeordnete Behörden.
-3 Das
+3 Das Bundesamt für Migration63 ist für alle keiner anderen eidgenössischen Stelle
+zugewiesenen fremdenpolizeilichen Obliegenheiten des Bundes zuständig.
+4 Das Bundesamt für Migration ist für Anordnung und Vollzug der vorläufigen
 
-Bundesamt für Zuwanderung, Integration und Auswanderung ist für alle
-keiner anderen eidgenössischen Stelle zugewiesenen fremdenpolizeilichen Obliegenheiten des Bundes zuständig.
-
-4 Das Bundesamt für Flüchtlinge ist für Anordnung und Vollzug der vorläufigen
-
-Aufnahme zuständig, soweit dieses Gesetz nicht die Kantone damit beauftragt.63 Das
+Aufnahme zuständig, soweit dieses Gesetz nicht die Kantone damit beauftragt.64 Das
 Eidgenössische Justiz- und Polizeidepartement bestimmt, in welchen Fällen für die
 Einstellung oder Aufhebung einer nach Artikel 10 verfügten, für die ganze Schweiz
-geltenden Ausweisung seine Zustimmung eingeholt werden muss.64
+geltenden Ausweisung seine Zustimmung eingeholt werden muss.65
 Art. 16
 1 Die Bewilligungsbehörden haben bei ihren Entscheidungen die geistigen und wirt-
 
@@ -886,14 +890,17 @@ schaftlichen Interessen sowie den Grad der Überfremdung des Landes zu berücksi
 2 Vor Erteilung einer Bewilligung ist, wenn der Ausländer eine Stelle antreten will,
 
 in der Regel die Begutachtung des zuständigen Arbeitsnachweises einzuholen.
-
 62
 63
+
 64
+65
 
 14
 
 SR 101
+Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung wurde im
+ganzen Text vorgenommen.
 Fassung gemäss Ziff. I des BG vom 18. März 1994 über Zwangsmassnahmen im
 Ausländerrecht, in Kraft seit 1. Febr. 1995 (AS 1995 146 151; BBl 1994 I 305).
 Fassung gemäss Ziff. I des BG vom 20. Juni 1986, in Kraft seit 1. Jan. 1988
@@ -910,18 +917,18 @@ bleiben die vom Bundesrat zu bestimmenden Ausnahmen.
 Art. 17
 1 In der Regel wird die Behörde dem Ausländer, auch wenn er voraussichtlich dau-
 
-ernd im Lande bleibt, zunächst nur Aufenthalt bewilligen. Das Bundesamt für Zuwanderung, Integration und Auswanderung setzt im einzelnen Fall fest, von wann an
-frühestens die Niederlassung bewilligt werden darf.
+ernd im Lande bleibt, zunächst nur Aufenthalt bewilligen. Das Bundesamt für Migration setzt im einzelnen Fall fest, von wann an frühestens die Niederlassung bewilligt werden darf.
 2 Ist dieser Zeitpunkt bereits festgelegt oder ist der Ausländer im Besitz der Nieder-
 
 lassungsbewilligung, so hat sein Ehegatte Anspruch auf Erteilung und Verlängerung
 der Aufenthaltsbewilligung, solange die Ehegatten zusammen wohnen. Nach einem
 ordnungsgemässen und ununterbrochenen Aufenthalt von fünf Jahren hat der Ehegatte ebenfalls Anspruch auf die Niederlassungsbewilligung. Ledige Kinder unter
 18 Jahren haben Anspruch auf Einbezug in die Niederlassungsbewilligung, wenn sie
-mit ihren Eltern zusammen wohnen. Die Ansprüche erlöschen, wenn der Anspruchsberechtigte gegen die öffentliche Ordnung verstossen hat.65
+mit ihren Eltern zusammen wohnen. Die Ansprüche erlöschen, wenn der Anspruchsberechtigte gegen die öffentliche Ordnung verstossen hat.66
 2bis Hinsichtlich der Bewilligung des Nachzugs von ledigen Kindern unter 18 Jahren
 von Inhabern einer Aufenthaltsbewilligung regelt der Bundesrat die notwendigen
-Bewilligungsvoraussetzungen, -auflagen und -bedingungen in der Weise, dass jedenfalls die berufliche Grundbildung dieser Kinder gewährleistet ist.66
+Bewilligungsvoraussetzungen, -auflagen und -bedingungen in der Weise, dass
+jedenfalls die berufliche Grundbildung dieser Kinder gewährleistet ist.67
 
 Art. 18
 1 Der eine Bewilligung verweigernde kantonale Entscheid ist endgültig; vorbehalten
@@ -936,18 +943,18 @@ Schülern auf die Dauer des Schulbesuches,
 Studenten bis zum Abschluss der Studien,
 Kranken in Heilanstalten bis zum Austritt aus der Anstalt;
 
-b.67
+b.68
 
-65
 66
 67
+68
 
 Hausangestellten und Angestellten in der Landwirtschaft bis auf fünf Jahre;
 
 Fassung gemäss Ziff. III des BG vom 23. März 1990, in Kraft seit 1. Jan. 1992
 (AS 1991 1034 1043; BBl 1987 III 293).
-Eingefügt durch Anhang Ziff. II 2 des Berufsbildungsgesetzes vom 13. Dez. 2002, in
-Kraft seit 1. Jan. 2004 (SR 412.10).
+Eingefügt durch Anhang Ziff. II 2 des Berufsbildungsgesetzes vom 13. Dez. 2002,
+in Kraft seit 1. Jan. 2004 (SR 412.10).
 Fassung gemäss Art. 1 des BG vom 8. Okt. 1948, in Kraft seit 21. März 1949
 (AS 1949 I 221 227; BBl 1948 I 1293).
 
@@ -959,50 +966,51 @@ c.
 Bürgerrecht. Niederlassung. Aufenthalt
 
 Saisonarbeitern und -angestellten für eine Saison, jedoch höchstens bis auf
-neun Monate und, soweit das Staatssekretariat für Wirtschaft (seco)68 für bestimmte Berufe eine Höchstzahl der jährlich zuzulassenden Saisonarbeiter
+neun Monate und, soweit das Staatssekretariat für Wirtschaft (seco)69 für bestimmte Berufe eine Höchstzahl der jährlich zuzulassenden Saisonarbeiter
 bestimmt, im Rahmen dieser Höchstzahl.
 
-3 Alle anderen Bewilligungen bedürfen der Zustimmung des Bundesamt für Zuwan-
+3 Alle anderen Bewilligungen bedürfen der Zustimmung des Bundesamtes für Mig-
 
-derung, Integration und Auswanderung. Sofern dieses nichts anderes verfügt, können im Rahmen dieser Zustimmung alle Kantone Bewilligungen erteilen. Die Zustimmung kann für Aufenthalt ... an Bedingungen und Beschränkungen gebunden
-werden.
+ration. Sofern dieses nichts anderes verfügt, können im Rahmen dieser Zustimmung
+alle Kantone Bewilligungen erteilen. Die Zustimmung kann für Aufenthalt ... an
+Bedingungen und Beschränkungen gebunden werden.
 4 Der Bundesrat kann nach Anhörung der Kantone deren Zuständigkeit abweichend
 
-von den Absätzen 2 und 3 ordnen.69
-5 Auch wenn die Zustimmung des Bundesamtes für Zuwanderung, Integration und
+von den Absätzen 2 und 3 ordnen.70
+5 Auch wenn die Zustimmung des Bundesamtes für Migration notwendig ist, können
 
-Auswanderung notwendig ist, können die Kantone, wenn die Aufnahme einer Erwerbstätigkeit durch den Ausländer dringend ist, eine provisorische Aufenthaltsbewilligung ... erteilen; sie haben dies dem Bundesamt für Zuwanderung, Integration
-und Auswanderung sofort zu melden.70
+die Kantone, wenn die Aufnahme einer Erwerbstätigkeit durch den Ausländer dringend ist, eine provisorische Aufenthaltsbewilligung ... erteilen; sie haben dies dem
+Bundesamt für Migration sofort zu melden.71
 6 Die Gesuche sind von den Behörden des Bundes und der Kantone mit Beförderung
 
-zu erledigen.71
+zu erledigen.72
 Art. 19
 1 Soweit nicht die in Artikel 15 Absatz 2 aufgezählten Entscheide dem Regierungs-
 
-rat oder einem Departementschef vorbehalten sind oder nicht ein Rekurs an die eidgenössische Behörde offensteht, muss das kantonale Recht für den Ablehnungsfall
+rat oder einem Departementschef vorbehalten sind oder nicht ein Rekurs an die eidgenössische Behörde offen steht, muss das kantonale Recht für den Ablehnungsfall
 den Rekurs an eine obere kantonale Instanz vorsehen.
 2 Ablehnende
 
 Entscheide über Aufenthalt oder Niederlassung ... sowie Ausweisungs-, Entzugs- und Widerrufsverfügungen sind schriftlich zu begründen; wo ein
-Rekurs offensteht, ist dabei auf die Rekursfrist und die Rekursbehörde hinzuweisen.
+Rekurs offen steht, ist dabei auf die Rekursfrist und die Rekursbehörde hinzuweisen.
 Dem Rekurrenten oder seinem Vertreter ist Einsicht im die Akten zu gewähren,
 soweit nicht die öffentliche Ordnung und Sicherheit dem entgegenstehen.
-Art. 2072
+Art. 2073
 
-1 Eine Beschwerde beim Eidgenössischen Justiz- und Polizeidepartement ist zulässig
-gegen:
+1 Gegen Verfügungen des Bundesamtes für Migration kann beim Eidgenössischen
 
-a.
+Justiz- und Polizeidepartement Beschwerde erhoben werden, sofern nicht die
+Schweizerische Asylrekurskommission zuständig ist.74
 
-68
 69
 70
 71
 72
+73
+74
 
 16
 
-Verfügungen des Bundesamtes für Zuwanderung, Integration und Auswanderung;
 Bezeichnung gemäss nicht veröffentlichtem BB vom 19. Dez. 1997. Diese Änd. ist im
 gesamten Erlass berücksichtigt
 Eingefügt durch Art. 1 des BG vom 8. Okt. 1948, in Kraft seit 21. März 1949
@@ -1012,38 +1020,29 @@ Ursprünglich Abs. 4. Fassung gemäss Art. 1 des BG vom 8. Okt. 1948, in Kraft s
 Ursprünglich Abs. 5
 Fassung gemäss Ziff. II Abs. 1 Ziff. 5 des BG vom 20. Dez. 1968 über die Änderung des
 OG, in Kraft seit 1. Okt. 1969 (SR 173.110 am Schluss, SchlB Änd. vom 20. Dez. 1968).
+Fassung gemäss Ziff. I 1 der V vom 3. Nov. 2004 über die Anpassung gesetzlicher
+Bestimmungen infolge der Zusammenlegung der Bundesämter IMES und BFF, in Kraft
+seit 1. Jan. 2005 (AS 2004 4655).
 
 Aufenthalt und Niederlassung der Ausländer - BG
 
 142.20
 
-b.73 Verfügungen des Bundesamtes für Flüchtlinge über die vorläufige Aufnahme von Ausländern; ausgenommen sind Verfügungen nach Artikel 44
-Absätze 2 und 3 des Asylgesetzes vom 26. Juni 199874.75
 2 Zur Beschwerde sind ausser dem Ausländer auch die zuständige kantonale Behör-
 
 de und andere Mitbeteiligte berechtigt.
 3 Das Eidgenössische Justiz- und Polizeidepartement entscheidet endgültig, soweit
 
 nicht die Verwaltungsgerichtsbeschwerde an das Bundesgericht zulässig ist.
-Art. 2176
-Die Bestimmungen des Verwaltungsverfahrensgesetzes vom 20. Dezember 196877
-und des Bundesrechtspflegegesetzes vom 16. Dezember 194378 über den Fristenstillstand finden im Verfahren nach den Artikeln 13a, 13b und 13e keine Anwendung.
+Art. 2175
+Die Bestimmungen des Verwaltungsverfahrensgesetzes vom 20. Dezember 196876
+und des Bundesrechtspflegegesetzes vom 16. Dezember 194377 über den Fristenstillstand finden im Verfahren nach den Artikeln 13a, 13b und 13e keine Anwendung.
 Art. 22
 Die Beschwerde wegen Verletzung der Bestimmungen von Staatsverträgen über
 Niederlassung wird von diesem Gesetze nicht berührt.
-Art. 22a79
+Art. 22a78
 Das Eidgenössische Justiz- und Polizeidepartement unterstützt die mit dem Vollzug
 der Weg- oder Ausweisung von Ausländern betrauten Kantone, indem es insbesondere:
-
-73
-74
-75
-76
-
-77
-78
-79
-
 a.
 
 bei der Beschaffung von Reisepapieren mitwirkt;
@@ -1057,11 +1056,20 @@ c.
 die Zusammenarbeit zwischen mehreren betroffenen Kantonen sowie mit
 dem Eidgenössischen Departement für auswärtige Angelegenheiten koordiniert.
 
-Fassung gemäss Anhang Ziff. 1 des Asylgesetzes vom 26. Juni 1998, in Kraft seit
-1. Okt. 1999 (SR 142.31).
-SR 142.31
-Fassung gemäss Ziff. I des BG vom 20. Juni 1986, in Kraft seit 1. Jan. 1988
-(AS 1987 1665 1668; BBl 1986 I 1).
+Dritter Abschnitt:79 Datenschutzbestimmungen
+Art. 22b
+Das Bundesamt für Migration und, in seinem Zuständigkeitsbereich, der Beschwerdedienst des Eidgenössischen Justiz- und Polizeidepartements können die zur Erfüllung ihrer gesetzlichen Aufgaben notwendigen Personendaten von Ausländern
+bearbeiten oder bearbeiten lassen. Es dürfen insbesondere folgende Daten bearbeitet
+werden:
+a.
+75
+
+76
+77
+78
+79
+
+die Personalien;
 Aufgehoben durch Art. 51 Ziff. 1 des Asylgesetzes vom 5. Okt. 1979 [AS 1980 1718] .
 Fassung gemäss Ziff. I des BG vom 26. Juni 1998, in Kraft seit 1. Okt. 1999
 (AS 1999 1111 2253; BBl 1996 II 1).
@@ -1069,21 +1077,14 @@ SR 172.021
 SR 173.110
 Eingefügt durch Ziff. I des BG vom 26. Juni 1998, in Kraft seit 1. Okt. 1999
 (AS 1999 1111 2253; BBl 1996 II 1).
+Eingefügt durch Ziff. I des BG vom 26. Juni 1998, in Kraft seit 1. März 1999
+(AS 1999 1111 1117; BBl 1996 II 1).
 
 17
 
 142.20
 
 Bürgerrecht. Niederlassung. Aufenthalt
-
-Dritter Abschnitt:80 Datenschutzbestimmungen
-Art. 22b
-Das Bundesamt für Zuwanderung, Integration und Auswanderung und, in seinem
-Zuständigkeitsbereich, der Beschwerdedienst des Eidgenössischen Justiz- und Polizeidepartements können die zur Erfüllung ihrer gesetzlichen Aufgaben notwendigen
-Personendaten von Ausländern bearbeiten oder bearbeiten lassen. Es dürfen insbesondere folgende Daten bearbeitet werden:
-a.
-
-die Personalien;
 
 b.
 
@@ -1102,13 +1103,13 @@ e.
 nicht erfüllte öffentlich-rechtliche Pflichten oder Alimentenverpflichtungen.
 
 Art. 22c
-1 Das Bundesamt für Zuwanderung, Integration und Auswanderung kann zur Erfül-
+1 Das Bundesamt für Migration kann zur Erfüllung seiner Aufgaben, insbesondere
 
-lung seiner Aufgaben, insbesondere zur Bekämpfung strafbarer Handlungen im
-Ausländerbereich, Personendaten von Ausländern den mit entsprechenden Aufgaben
-betrauten ausländischen Behörden und internationalen Organisationen zur weiteren
-Bearbeitung bekanntgeben, wenn sie für einen gleichwertigen Schutz der übermittelten Daten Gewähr bieten.
-2 Nach Absatz 1 können folgende Personendaten bekanntgegeben werden:
+zur Bekämpfung strafbarer Handlungen im Ausländerbereich, Personendaten von
+Ausländern den mit entsprechenden Aufgaben betrauten ausländischen Behörden
+und internationalen Organisationen zur weiteren Bearbeitung bekannt geben, wenn
+sie für einen gleichwertigen Schutz der übermittelten Daten Gewähr bieten.
+2 Nach Absatz 1 können folgende Personendaten bekannt gegeben werden:
 
 a.
 
@@ -1139,41 +1140,32 @@ Angaben über den Gesundheitszustand, soweit dies im Interesse der betroffenen P
 
 fahren können von Ausländern zur Feststellung der Identität Fingerabdrücke und
 Fotografien erstellt werden. Der Bundesrat erlässt die Ausführungsbestimmungen.
+Art. 22d
+1 Das Bundesamt für Migration führt in Zusammenarbeit mit den in Artikel 22e
 
-80
+aufgeführten Bundesstellen und unter Mitwirkung der Kantone ein automatisiertes
+Register über Ausländer (Zentrales Ausländerregister).
+2 Das Zentrale Ausländerregister dient der Rationalisierung der Arbeitsabläufe, der
+
+Kontrolle im Rahmen der Ausländergesetzgebung, der Erstellung von Statistiken
+über Ausländer, sowie in besonderen Fällen der Erleichterung der Amtshilfe.
+3 Im Weiteren dient das Zentrale Ausländerregister der automatisierten Ausstellung
+
+und Kontrolle von Visa (Sichtvermerken). Zu diesem Zweck wird eine spezielle
+Sammlung von Visadaten geführt. Dabei werden auch besonders schützenswerte
+Daten namentlich über Wegweisungen, Einreisesperren und Ausweisungen bearbeitet.
 
 18
-
-Eingefügt durch Ziff. I des BG vom 26. Juni 1998, in Kraft seit 1. März 1999
-(AS 1999 1111 1117; BBl 1996 II 1).
 
 Aufenthalt und Niederlassung der Ausländer - BG
 
 142.20
 
-Art. 22d
-1 Das Bundesamt für Zuwanderung, Integration und Auswanderung führt in Zusam-
-
-menarbeit mit den in Artikel 22e aufgeführten Bundesstellen und unter Mitwirkung
-der Kantone ein automatisiertes Register über Ausländer (Zentrales Ausländerregister).
-2 Das Zentrale Ausländerregister dient der Rationalisierung der Arbeitsabläufe, der
-
-Kontrolle im Rahmen der Ausländergesetzgebung, der Erstellung von Statistiken
-über Ausländer, sowie in besonderen Fällen der Erleichterung der Amtshilfe.
-3 Im weiteren dient das Zentrale Ausländerregister der automatisierten Ausstellung
-
-und Kontrolle von Visa (Sichtvermerken). Zu diesem Zweck wird eine spezielle
-Sammlung von Visadaten geführt. Dabei werden auch besonders schützenswerte
-Daten namentlich über Wegweisungen, Einreisesperren und Ausweisungen bearbeitet.
 Art. 22e
-1 Das Bundesamt für Zuwanderung, Integration und Auswanderung kann Personen-
+1 Das Bundesamt für Migration kann Personendaten aus dem Zentralen Ausländer-
 
-daten aus dem Zentralen Ausländerregister folgenden Behörden durch ein Abrufverfahren direkt zugänglich machen, soweit dies für die Erfüllung ihrer gesetzlichen
-Aufgaben unerlässlich ist:
-
-81
-82
-
+register folgenden Behörden durch ein Abrufverfahren direkt zugänglich machen,
+soweit dies für die Erfüllung ihrer gesetzlichen Aufgaben unerlässlich ist:80
 a.
 
 den Fremdenpolizeibehörden der Kantone und Gemeinden für die Erfüllung
@@ -1189,10 +1181,16 @@ den Arbeitsmarktbehörden von Bund, Kantonen und Gemeinden für ihre
 Aufgaben nach der Verordnung vom 6. Oktober 198681 über die Begrenzung
 der Zahl der Ausländer;
 
-d.
+d.82 der Asylrekurskommission für ihre Aufgaben nach dem Asylgesetz vom
+26. Juni 199883 und nach dem vorliegenden Gesetz;
 
-den Asylbehörden des Bundes für ihre Aufgaben nach dem Asylgesetz vom
-26. Juni 199882 und nach dem vorliegenden Gesetz;
+80
+
+81
+82
+
+83
+84
 
 e.
 
@@ -1212,25 +1210,40 @@ h.
 
 der Schweizerischen Ausgleichskasse für die Abklärung der Leistungsgesuche ausgereister Ausländer und die Berechnung der ihnen zustehenden Leistungen;
 
+i.
+
+den Bundesbehörden im Bereich der inneren Sicherheit und des Polizeiwesens:
+1. ...84
+2. ausschliesslich zur Personenidentifikation im Zusammenhang mit Aufgaben im Bereich des interkantonalen und internationalen polizeilichen
+Nachrichtenaustausches,
+3. ausschliesslich zur Personenidentifikation im Zusammenhang mit Auslieferungsverfahren, Rechts- und Amtshilfe, der stellvertretenden Straf-
+
+Fassung gemäss Ziff. I 1 der V vom 3. Nov. 2004 über die Anpassung gesetzlicher
+Bestimmungen infolge der Zusammenlegung der Bundesämter IMES und BFF, in Kraft
+seit 1. Jan. 2005 (AS 2004 4655).
 SR 823.21
+Fassung gemäss Ziff. I 1 der V vom 3. Nov. 2004 über die Anpassung gesetzlicher
+Bestimmungen infolge der Zusammenlegung der Bundesämter IMES und BFF, in Kraft
+seit 1. Jan. 2005 (AS 2004 4655).
 SR 142.31
+Aufgehoben durch Ziff. IV 2 des BG vom 24. März 2000 über die Schaffung und die
+Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten
+(AS 2000 1891; BBl 1999 9005).
 
 19
 
 142.20
-i.
 
 Bürgerrecht. Niederlassung. Aufenthalt
 
-den Bundesbehörden im Bereich der inneren Sicherheit und des Polizeiwesens:
-1. ...83
-2. ausschliesslich zur Personenidentifikation im Zusammenhang mit Aufgaben im Bereich des interkantonalen und internationalen polizeilichen
-Nachrichtenaustausches,
-3. ausschliesslich zur Personenidentifikation im Zusammenhang mit Auslieferungsverfahren, Rechts- und Amtshilfe, der stellvertretenden Strafverfolgung und Strafvollstreckung sowie der Kontrolle der RIPOL-Eingaben nach der RIPOL-Verordnung vom 19. Juni 199584,
-4. für die Handhabung der politischen Fremdenpolizei, insbesondere
+4.
+5.
+
+verfolgung und Strafvollstreckung sowie der Kontrolle der RIPOL-Eingaben nach der RIPOL-Verordnung vom 19. Juni 199585,
+für die Handhabung der politischen Fremdenpolizei, insbesondere
 betreffend Einreisesperren und Ausweisungen zur Wahrung der inneren
 und äusseren Sicherheit der Schweiz,
-5. ausschliesslich zur Personenidentifikation bei sicherheits- und gerichtspolizeilichen Ermittlungen.
+ausschliesslich zur Personenidentifikation bei sicherheits- und gerichtspolizeilichen Ermittlungen.
 
 2 Personendaten unbeteiligter Dritter dürfen beim Abrufverfahren in der Regel nicht
 
@@ -1241,32 +1254,14 @@ des Zentralen Ausländerregisters sowie über den Katalog der zu erfassenden Dat
 den Zugriff auf die Daten, die Bearbeitungsberechtigung, die Aufbewahrungsdauer
 der Daten sowie der Archivierung und Löschung der Daten.
 Art. 22f
-Das Bundesamt für Zuwanderung, Integration und Auswanderung betreibt in Zusammenarbeit mit dem Beschwerdedienst des Eidgenössischen Justiz- und Polizeidepartements und den kantonalen und kommunalen Fremdenpolizeibehörden ein
-automatisiertes Personendossier-, Informations- und Dokumentationssystem. Es
-dient zur Vereinfachung der Verfahrensabläufe in Erfüllung der Aufgaben nach
-diesem Gesetz und zum schnellen und einfachen Zugriff auf Dokumentationen.
+Das Bundesamt für Migration betreibt in Zusammenarbeit mit dem Beschwerdedienst des Eidgenössischen Justiz- und Polizeidepartements und den kantonalen und
+kommunalen Fremdenpolizeibehörden ein automatisiertes Personendossier-, Informations- und Dokumentationssystem. Es dient zur Vereinfachung der Verfahrensabläufe in Erfüllung der Aufgaben nach diesem Gesetz und zum schnellen und
+einfachen Zugriff auf Dokumentationen.
 Art. 22g
-Für Beschwerden, die sich auf Bestimmungen dieses Abschnittes berufen, gilt Artikel 25 des Bundesgesetzes vom 19. Juni 199285 über den Datenschutz.
+Für Beschwerden, die sich auf Bestimmungen dieses Abschnittes berufen, gilt Artikel 25 des Bundesgesetzes vom 19. Juni 199286 über den Datenschutz.
 
-83
-
-84
-85
-
-20
-
-Aufgehoben durch Ziff. IV 2 des BG vom 24. März 2000 über die Schaffung und die
-Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten
-(AS 2000 1891; BBl 1999 9005).
-SR 172.213.61
-SR 235.1
-
-Aufenthalt und Niederlassung der Ausländer - BG
-
-142.20
-
-Vierter Abschnitt:86 Strafbestimmungen
-Art. 2387
+Vierter Abschnitt:87 Strafbestimmungen
+Art. 2388
 1 Wer falsche fremdenpolizeiliche Ausweispapiere herstellt oder echte verfälscht,
 
 sowie wer solche wissentlich gebraucht oder verschafft,
@@ -1276,38 +1271,59 @@ wer rechtswidrig das Land betritt oder darin verweilt,
 wer im In- oder Ausland die rechtswidrige Ein- oder Ausreise oder das rechtswidrige
 Verweilen im Lande erleichtert oder vorbereiten hilft,
 wird mit Gefängnis bis zu sechs Monaten bestraft. Mit dieser Strafe kann Busse bis
+85
+86
+87
+88
+
+20
+
+SR 172.213.61
+SR 235.1
+Ursprünglich Dritter Abschnitt.
+Fassung gemäss Art. 1 des BG vom 8. Okt. 1948, in Kraft seit 21. März 1949
+(AS 1949 I 221 227; BBl 1948 I 1293).
+
+Aufenthalt und Niederlassung der Ausländer - BG
+
+142.20
+
 zu 10 000 Franken verbunden werden; in leichten Fällen kann auch nur auf Busse
 erkannt werden.
 2 Wer in der Absicht, sich oder einen anderen unrechtmässig zu bereichern, einem
 
 Ausländer die rechtswidrige Einreise oder das rechtswidrige Verweilen im Lande
 erleichtert oder vorbereiten hilft, wird mit Gefängnis und mit Busse bis zu 100 000
-Franken bestraft. Die gleiche Strafdrohung gilt, wenn der Täter ohne Bereicherungsabsicht für eine Vereinigung oder Gruppe von Personen handelt, die sich zur fortgesetzten Begehung dieser Tat zusammengefunden hat.88
+Franken bestraft. Die gleiche Strafdrohung gilt, wenn der Täter ohne Bereicherungsabsicht für eine Vereinigung oder Gruppe von Personen handelt, die sich zur fortgesetzten Begehung dieser Tat zusammengefunden hat.89
 3 Von der Bestrafung wegen rechtswidriger Einreise kann Umgang genommen wer-
 
 den, wenn der Ausländer sofort ausgeschafft wird. In die Schweiz Geflüchtete sind
 straflos, wenn die Art und Schwere der Verfolgung den rechtswidrigen Grenzübertritt rechtfertigen; Hilfe hierzu ist ebenfalls straflos, soweit sie aus achtenswerten
-Beweggründen geleistet wird.89
+Beweggründen geleistet wird.90
 4 Wer vorsätzlich Ausländer beschäftigt, die nicht berechtigt sind, in der Schweiz zu
 
 arbeiten, wird zusätzlich zu einer allfälligen Bestrafung nach Absatz 1 für jeden
 rechtswidrig beschäftigten Ausländer mit einer Busse bis zu 5000 Franken bestraft.
 Handelt er fahrlässig, so beträgt die Busse bis zu 3000 Franken. In besonders leichten Fällen kann von einer Bestrafung Umgang genommen werden. Wenn der Täter
-aus Gewinnsucht handelt, ist der Richter an diese Höchstbeträge nicht gebunden.90
+aus Gewinnsucht handelt, ist der Richter an diese Höchstbeträge nicht gebunden.91
 5 Wer nach Absatz 4 wegen vorsätzlicher Begehung rechtskräftig verurteilt wurde
 
-und innert fünf Jahren erneut rechtswidrig einen Ausländer beschäftigt, kann zusätzlich zur Busse mit Gefängnis bis zu sechs Monaten oder mit Haft bestraft werden.91
+und innert fünf Jahren erneut rechtswidrig einen Ausländer beschäftigt, kann zusätzlich zur Busse mit Gefängnis bis zu sechs Monaten oder mit Haft bestraft werden.92
+6 Andere Zuwiderhandlungen gegen fremdenpolizeiliche Vorschriften oder Verfü-
 
-86
-87
-88
+gungen der zuständigen Behörden werden mit Busse bis zu 2000 Franken bestraft; in
+besonders leichten Fällen kann von Bestrafung Umgang genommen werden.93
+Art. 23a94
+Wer Massnahmen nach Artikel 13e nicht befolgt, wird mit Gefängnis bis zu einem
+Jahr oder mit Haft bestraft, falls sich erweist, dass der Vollzug der Weg- oder Ausweisung aus rechtlichen oder tatsächlichen Gründen undurchführbar ist.
+
 89
 90
 91
+92
+93
+94
 
-Ursprünglich Dritter Abschnitt.
-Fassung gemäss Art. 1 des BG vom 8. Okt. 1948, in Kraft seit 21. März 1949
-(AS 1949 I 221 227; BBl 1948 I 1293).
 Fassung gemäss Ziff. I des BG vom 9. Okt. 1987, in Kraft seit 1. März 1988
 (AS 1988 332 333; BBl 1986 III 244).
 Fassung gemäss Ziff. I des BG vom 9. Okt. 1987, in Kraft seit 1. März 1988
@@ -1316,6 +1332,10 @@ Eingefügt durch Ziff. I des BG vom 9. Okt. 1987, in Kraft seit 1. März 1988
 (AS 1988 332 333; BBl 1986 III 244).
 Eingefügt durch Ziff. I des BG vom 9. Okt. 1987, in Kraft seit 1. März 1988
 (AS 1988 332 333; BBl 1986 III 244).
+Eingefügt durch Ziff. I des BG vom 9. Okt. 1987, in Kraft seit 1. März 1988
+(AS 1988 332 333; BBl 1986 III 244).
+Eingefügt durch Ziff. I des BG vom 18. März 1994 über Zwangsmassnahmen im
+Ausländerrecht, in Kraft seit 1. Febr. 1995 (AS 1995 146 151; BBl 1994 I 305).
 
 21
 
@@ -1323,63 +1343,31 @@ Eingefügt durch Ziff. I des BG vom 9. Okt. 1987, in Kraft seit 1. März 1988
 
 Bürgerrecht. Niederlassung. Aufenthalt
 
-6 Andere
-
-Zuwiderhandlungen gegen fremdenpolizeiliche Vorschriften oder Verfügungen der zuständigen Behörden werden mit Busse bis zu 2000 Franken bestraft;
-in besonders leichten Fällen kann von Bestrafung Umgang genommen werden.92
-
-Art. 23a93
-Wer Massnahmen nach Artikel 13e nicht befolgt, wird mit Gefängnis bis zu einem
-Jahr oder mit Haft bestraft, falls sich erweist, dass der Vollzug der Weg- oder Ausweisung aus rechtlichen oder tatsächlichen Gründen undurchführbar ist.
-Art. 2494
+Art. 2495
 1 Die Verfolgung und Beurteilung der Zuwiderhandlungen nach den Artikeln 23 und
 
-23a obliegt den Kantonen.95 Die allgemeinen Bestimmungen des Strafgesetzbuches96 finden Anwendung. Ist eine Zuwiderhandlung in mehreren Kantonen
+23a obliegt den Kantonen.96 Die allgemeinen Bestimmungen des Strafgesetzbuches97 finden Anwendung. Ist eine Zuwiderhandlung in mehreren Kantonen
 begangenen worden, so ist zur Verfolgung der Kanton zuständig, der diese zuerst
 aufnimmt.
 2 Bussen können bei nachgewiesener Mittellosigkeit in leichten Fällen von der kan-
 
 tonalen Regierung erlassen werden.
-3 ...97
+3 ...98
 
-Art. 24a98
-Verfälschte und gefälschte Reisedokumente sowie echte Reisedokumente, die missbräuchlich verwendet wurden, können nach Weisung des Bundesamtes für Zuwanderung, Integration und Auswanderung von den schweizerischen Auslandvertretungen, den Grenzposten sowie den zuständigen kantonalen Behörden eingezogen oder
-zuhanden des Berechtigten sichergestellt werden. Vorbehalten bleibt die Einziehung
-im Rahmen eines Strafverfahrens.
+Art. 24a99
+Verfälschte und gefälschte Reisedokumente sowie echte Reisedokumente, die missbräuchlich verwendet wurden, können nach Weisung des Bundesamtes für Migration von den schweizerischen Auslandvertretungen, den Grenzposten sowie den
+zuständigen kantonalen Behörden eingezogen oder zuhanden des Berechtigten
+sichergestellt werden. Vorbehalten bleibt die Einziehung im Rahmen eines Strafverfahrens.
 
-92
-93
-94
-95
-96
-97
-98
-
-22
-
-Eingefügt durch Ziff. I des BG vom 9. Okt. 1987, in Kraft seit 1. März 1988
-(AS 1988 332 333; BBl 1986 III 244).
-Eingefügt durch Ziff. I des BG vom 18. März 1994 über Zwangsmassnahmen im
-Ausländerrecht, in Kraft seit 1. Febr. 1995 (AS 1995 146 151; BBl 1994 I 305).
-Fassung gemäss Art. 1 des BG vom 8. Okt. 1948, in Kraft seit 21. März 1949
-(AS 1949 I 221 227; BBl 1948 I 1293).
-Fassung gemäss Ziff. I des BG vom 18. März 1994 über Zwangsmassnahmen im
-Ausländerrecht, in Kraft seit 1. Febr. 1995 (AS 1995 146 151; BBl 1994 I 305).
-SR 311.0
-Aufgehoben durch Ziff. I des BG vom 9. Okt. 1987 (AS 1988 332; BBl 1986 III 244).
-Eingefügt durch Ziff. I des BG vom 26. Juni 1998, in Kraft seit 1. Okt. 1999
-(AS 1999 1111 2253; BBl 1996 II 1).
-
-Aufenthalt und Niederlassung der Ausländer - BG
-
-142.20
-
-Fünfter Abschnitt:99 Schlussbestimmungen
+Fünfter Abschnitt:100 Schlussbestimmungen
 Art. 25
 1 Dem Bundesrat steht die Oberaufsicht über die Handhabung der fremdenpolizeili-
 
 chen Vorschriften des Bundes zu. Er erlässt die zur Durchführung erforderlichen
 Vorschriften. Er ist insbesondere befugt, die folgenden Gegenstände zu regeln:
+
+95
+
 a.
 
 die Ein- und Ausreise der Ausländer, die Grenzkontrolle und den kleinen
@@ -1399,47 +1387,47 @@ d.
 das Zusammenarbeiten der fremdenpolizeilichen mit anderen Behörden, insbesondere mit denen des Arbeitsnachweises, und die Befugnisse des seco
 gegenüber den kantonalen Arbeitsnachweisen in Fragen des Arbeitsmarktes;
 
-e.100 die Ermächtigung oder Weisung an die Fremdenpolizeibehörden, die Aufenthaltsbewilligung an Saisonarbeiter und -angestellte auf Widerruf zu erteilen; diese Ermächtigung gilt ausnahmsweise auch gegenüber anderen
-Arbeitskräften, wenn die Lage des Arbeitsmarktes unsicher ist, aber trotzdem Bewilligungen langfristig sollen erteilt werden können;
+Fassung gemäss Art. 1 des BG vom 8. Okt. 1948, in Kraft seit 21. März 1949
+(AS 1949 I 221 227; BBl 1948 I 1293).
+96
+Fassung gemäss Ziff. I des BG vom 18. März 1994 über Zwangsmassnahmen im
+Ausländerrecht, in Kraft seit 1. Febr. 1995 (AS 1995 146 151; BBl 1994 I 305).
+97
+SR 311.0
+98
+Aufgehoben durch Ziff. I des BG vom 9. Okt. 1987 (AS 1988 332; BBl 1986 III 244).
+99
+Eingefügt durch Ziff. I des BG vom 26. Juni 1998, in Kraft seit 1. Okt. 1999
+(AS 1999 1111 2253; BBl 1996 II 1).
+100 Ursprünglich Vierter Abschnitt.
+
+22
+
+Aufenthalt und Niederlassung der Ausländer - BG
+
+142.20
+
+e.101 die Ermächtigung oder Weisung an die Fremdenpolizeibehörden, die Aufenthaltsbewilligung an Saisonarbeiter und -angestellte auf Widerruf zu erteilen; diese Ermächtigung gilt ausnahmsweise auch gegenüber anderen Arbeitskräften, wenn die Lage des Arbeitsmarktes unsicher ist, aber trotzdem
+Bewilligungen langfristig sollen erteilt werden können;
 f.
 
 die besondere fremdenpolizeiliche Behandlung von Vertretern fremder Staaten oder von Angehörigen internationaler Organisationen;
 
-g.101 die Voraussetzungen, unter denen Ausländern ohne anerkannte und gültige
+g.102 die Voraussetzungen, unter denen Ausländern ohne anerkannte und gültige
 heimatliche Ausweispapiere die Niederlassungsbewilligung erteilt werden
 kann;
-h.102 die gruppenweise Ein- und Ausreise ausländischer Kinder zur Erholung und
+h.103 die gruppenweise Ein- und Ausreise ausländischer Kinder zur Erholung und
 Kur im Rahmen von Hilfsaktionen und die Bedingungen, nach denen das
 Anwesenheitsverhältnis solcher Kinder zu regeln ist;
-i.103 die Einsetzung einer aus Schweizern und Ausländern bestehenden beratenden Kommission für Ausländerfragen und die Bestimmung ihrer Aufgaben.
+i.104 die Einsetzung einer aus Schweizern und Ausländern bestehenden beratenden Kommission für Ausländerfragen und die Bestimmung ihrer Aufgaben.
 2 Der Bundesrat kann über die Niederlassung von Angehörigen solcher Staaten, die
 
 die Schweizer ungünstiger behandeln als die Schweiz deren Angehörige behandelt,
 Bestimmungen aufstellen, die von den Vorschriften dieses Gesetzes abweichen.
-
-99
-100
-
-Ursprünglich Vierter Abschnitt.
-Fassung gemäss Art. 1 des BG vom 8. Okt. 1948, in Kraft seit 21. März 1949
-(AS 1949 I 221 227; BBl 1948 I 1293).
-101 Eingefügt durch Art. 2 des BG vom 8. Okt. 1948, in Kraft seit 21. März 1949
-(AS 1949 I 221 227; BBl 1948 I 1293).
-102 Eingefügt durch Art. 2 des BG vom 8. Okt. 1948, in Kraft seit 21. März 1949
-(AS 1949 I 221 227; BBl 1948 I 1293).
-103 Eingefügt durch Ziff. I des BG vom 26. Juni 1998, in Kraft seit 1. Okt. 1999
-(AS 1999 1111 2253; BBl 1996 II 1).
-
-23
-
-142.20
-
-Bürgerrecht. Niederlassung. Aufenthalt
-
 3 Die Kantone erlassen die zur Durchführung dieses Gesetzes auf ihrem Gebiet
 
-erforderlichen Vorschriften; sie bezeichnen die zuständigen Behörden und bestimmen deren Befugnisse und Obliegenheiten. ...104
-Art. 25a105
+erforderlichen Vorschriften; sie bezeichnen die zuständigen Behörden und bestimmen deren Befugnisse und Obliegenheiten. ...105
+Art. 25a106
 1 Der Bund kann für die soziale Integration von Ausländern finanzielle Beiträge aus-
 
 richten; diese werden in der Regel nur gewährt, wenn sich die Kantone, Gemeinden
@@ -1450,13 +1438,39 @@ Kommission ist berechtigt, die Ausrichtung von Beiträgen zu beantragen und zu
 eingegangenen Beitragsgesuchen Stellung zu nehmen.
 3 Die Bundesversammlung setzt mit dem Budget den jährlichen Höchstbetrag fest.
 
-Art. 25b106
+101
+102
+103
+104
+105
+106
+
+Fassung gemäss Art. 1 des BG vom 8. Okt. 1948, in Kraft seit 21. März 1949
+(AS 1949 I 221 227; BBl 1948 I 1293).
+Eingefügt durch Art. 2 des BG vom 8. Okt. 1948, in Kraft seit 21. März 1949
+(AS 1949 I 221 227; BBl 1948 I 1293).
+Eingefügt durch Art. 2 des BG vom 8. Okt. 1948, in Kraft seit 21. März 1949
+(AS 1949 I 221 227; BBl 1948 I 1293).
+Eingefügt durch Ziff. I des BG vom 26. Juni 1998, in Kraft seit 1. Okt. 1999
+(AS 1999 1111 2253; BBl 1996 II 1).
+Zweiter Satz aufgehoben durch Ziff. II 11 des BG vom 15. Dez. 1989 über die
+Genehmigung kantonaler Erlasse durch den Bund (AS 1991 362; BBl 1988 II 1333).
+Eingefügt durch Ziff. I des BG vom 26. Juni 1998, in Kraft seit 1. Okt. 1999
+(AS 1999 1111 2253; BBl 1996 II 1).
+
+23
+
+142.20
+
+Bürgerrecht. Niederlassung. Aufenthalt
+
+Art. 25b107
 1 Der Bundesrat kann mit ausländischen Staaten Vereinbarungen über die Visum-
 
 pflicht, über Rückübernahme und Transit von Personen mit unbefugtem Aufenthalt
 in der Schweiz, über die Niederlassung sowie Abkommen über die berufliche Ausund Weiterbildung (Stagiaireabkommen) abschliessen.
 1bis Im Rahmen von Rückübernahme- und Transitvereinbarungen kann der Bundesrat die polizeilich begleitete Durchbeförderung, einschliesslich der Rechtsstellung
-von Begleitpersonen der Vertragsparteien, regeln.107
+von Begleitpersonen der Vertragsparteien, regeln.108
 2 Das Eidgenössische Justiz- und Polizeidepartement kann im Einvernehmen mit
 
 dem Eidgenössischen Departement für auswärtige Angelegenheiten mit ausländischen Migrationsbehörden oder internationalen Organisationen Vereinbarungen über
@@ -1465,32 +1479,14 @@ die technische Durchführung von Rückübernahme- und Transitabkommen treffen.
 
 übrigen interessierten Bundesbehörden mit ausländischen Arbeitsmarktbehörden
 Vereinbarungen über die technische Durchführung der Stagiaireabkommen treffen.
-
-104
-
-Zweiter Satz aufgehoben durch Ziff. II 11 des BG vom 15. Dez. 1989 über die
-Genehmigung kantonaler Erlasse durch den Bund (AS 1991 362; BBl 1988 II 1333).
-105 Eingefügt durch Ziff. I des BG vom 26. Juni 1998, in Kraft seit 1. Okt. 1999
-(AS 1999 1111 2253; BBl 1996 II 1).
-106 Eingefügt durch Ziff. I des BG vom 26. Juni 1998, in Kraft seit 1. März 1999
-(AS 1999 1111 1117; BBl 1996 II 1).
-107 Eingefügt durch Ziff. I des BG vom 22. April 1999, in Kraft seit 1. Okt. 1999
-(AS 1999 2411 2412; BBl 1999 1311).
-
-24
-
-Aufenthalt und Niederlassung der Ausländer - BG
-
-142.20
-
-Art. 25c108
+Art. 25c109
 1 Die zuständigen Behörden können zur Umsetzung der in Artikel 25b erwähnten
 Rückübernahme- und Transitabkommen die erforderlichen Personendaten auch an
-Staaten bekanntgeben, die über keinen der Schweiz gleichwertigen Datenschutz
+Staaten bekannt geben, die über keinen der Schweiz gleichwertigen Datenschutz
 verfügen.
 2 Zum Zweck der Rückübernahme eigener Staatsangehöriger können dem anderen
 
-Vertragsstaat folgende Daten bekanntgegeben werden:
+Vertragsstaat folgende Daten bekannt gegeben werden:
 a.
 
 Personalien (Name, Vorname, Aliasnamen, Geburtsdatum, Geschlecht,
@@ -1507,7 +1503,7 @@ weitere zur Identifikation einer Person erforderliche Daten.
 3 Zum
 
 Zweck der Durchbeförderung Angehöriger von Drittstaaten können dem
-anderen Vertragsstaat folgende Daten bekanngegeben werden:
+anderen Vertragsstaat folgende Daten bekannt gegeben werden:
 a.
 
 Daten nach Absatz 2;
@@ -1524,16 +1520,32 @@ Angaben über Anwesenheitsbewilligung und erteilte Visa.
 
 Zweckbindung, allfällige Sicherheitsmassnahmen sowie die zuständigen
 Behörden sind im entsprechenden Abkommen festzulegen.
-Art. 26
 
+107
+
+Eingefügt durch Ziff. I des BG vom 26. Juni 1998, in Kraft seit 1. März 1999
+(AS 1999 1111 1117; BBl 1996 II 1).
+108 Eingefügt durch Ziff. I des BG vom 22. April 1999, in Kraft seit 1. Okt. 1999
+(AS 1999 2411 2412; BBl 1999 1311).
+109 Eingefügt durch Ziff. I des BG vom 26. Juni 1998, in Kraft seit 1. März 1999
+(AS 1999 1111 1117; BBl 1996 II 1). Siehe dazu Abs. 2 der SchlB Änd. 26.6.1998 am
+Ende dieses Textes.
+
+24
+
+Aufenthalt und Niederlassung der Ausländer - BG
+
+142.20
+
+Art. 26
 1 Mit dem Inkrafttreten dieses Gesetzes sind die Verordnung vom 29. November
 
-1921109 über die Kontrolle der Ausländer sowie die mit diesem Gesetz im Widerspruch stehenden Bestimmungen aufgehoben.
+1921110 über die Kontrolle der Ausländer sowie die mit diesem Gesetz im Widerspruch stehenden Bestimmungen aufgehoben.
 2 Von den bestehenden Aufenthalts- und Niederlassungsbewilligungen verwandeln
 
 sich diejenigen in Niederlassungsbewilligungen dieses Gesetzes, die nicht oder nur
 der Kontrolle halber befristet und nicht an Bedingungen geknüpft sind und deren
-Inhaber nicht mehr der eidgenössischen Kontrolle unterstehen. Alle übrigen Bewilligungen gelten als Aufenthaltsbewilligungen gemäss diesem Gesetz.110
+Inhaber nicht mehr der eidgenössischen Kontrolle unterstehen. Alle übrigen Bewilligungen gelten als Aufenthaltsbewilligungen gemäss diesem Gesetz.111
 3 Die sonstigen beim Inkrafttreten dieses Gesetzes zu Recht bestehenden Verfügun-
 
 gen bleiben in Geltung; für Einreisesperren und Einreisebeschränkungen beginnt die
@@ -1541,40 +1553,15 @@ Frist von Artikel 13 Absätze 1 und 2 mit dem Tage des Inkrafttretens dieses Ges
 4 Die Strafbestimmungen dieses Gesetzes finden auf die vor seinem Inkrafttreten
 
 begangenen Zuwiderhandlungen Anwendung, wenn sie für den Täter milder sind.
-108
-
-Eingefügt durch Ziff. I des BG vom 26. Juni 1998, in Kraft seit 1. März 1999
-(AS 1999 1111 1117; BBl 1996 II 1). Siehe dazu Abs. 2 der SchlB Änd. 26.6.1998 am
-Ende dieses Textes.
-109 [AS 37 825, 41 752, 44 770]
-110 Fassung gemäss Ziff. I des BG vom 20. Juni 1986, in Kraft seit 1. Jan. 1988
-(AS 1987 1665 1668; BBl 1986 I 1).
-
-25
-
-142.20
-
-Bürgerrecht. Niederlassung. Aufenthalt
-
 5 Schwebende Verfahren stehen vom Inkrafttreten dieses Gesetzes an unter dessen
 
 Vorschriften. Wenn aber eine andere Behörde zuständig würde, so kann die bisher
 zuständige Behörde das Verfahren zu Ende führen.
 6 Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
 
-Datum des Inkrafttretens: 1. Januar 1934111
+Datum des Inkrafttretens: 1. Januar 1934112
 
-111
-
-26
-
-BRB vom 5. Mai 1933 (AS 49 289)
-
-Aufenthalt und Niederlassung der Ausländer - BG
-
-142.20
-
-Schlussbestimmungen der Änderung vom 18. März 1994112
+Schlussbestimmungen der Änderung vom 18. März 1994113
 Art. 1
 
 Vollzug
@@ -1592,40 +1579,48 @@ Art. 2
 Für die im Zeitpunkt des Inkrafttretens dieses Gesetzes hängigen Verfahren gilt das
 neue Recht. Die Anordnung einer Vorbereitungs- oder Ausschaffungshaft oder einer
 Durchsuchung aufgrund von Tatsachen, die vor Inkrafttreten dieses Gesetzes eingetreten sind, ist jedoch ausgeschlossen.
+
+110
+111
+
+[AS 37 825, 41 752, 44 770]
+Fassung gemäss Ziff. I des BG vom 20. Juni 1986, in Kraft seit 1. Jan. 1988
+(AS 1987 1665 1668; BBl 1986 I 1).
+112 BRB vom 5. Mai 1933 (AS 49 289)
+113 AS 1995 146; BBl 1994 I 305
+
+25
+
+142.20
 Art. 3
+
+Bürgerrecht. Niederlassung. Aufenthalt
 
 Referendum und Inkrafttreten
 
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Schlussbestimmungen der Änderung vom 26. Juni 1998113
+Schlussbestimmungen der Änderung vom 26. Juni 1998114
 1 Das Eidgenössische Justiz- und Polizeidepartement bleibt zuständig für die im
 
 Zeitpunkt des Inkrafttretens dieser Gesetzesänderung bei ihm hängigen Beschwerden.
 2 Artikel 25c gilt nur für die nach dem Inkrafttreten dieser Gesetzesänderung abgeschlossenen Rückübernahme- und Transitabkommen.
 
-Schlussbestimmungen zur Änderung vom 19. Dezember 2003114
+Schlussbestimmungen zur Änderung vom 19. Dezember 2003115
 Der Bund kann den Kantonen für Personen, deren Nichteintretensentscheid nach den
 Artikeln 32–34 und Wegweisungsentscheid nach Artikel 44 des Asylgesetzes vom
-26. Juni 1998115 vor Inkrafttreten dieses Gesetzes rechtskräftig wurden, Pauschalbeiträge nach Artikel 14f Absatz 2 ausrichten. Diese Pauschalbeiträge können längstens
+26. Juni 1998116 vor Inkrafttreten dieses Gesetzes rechtskräftig wurden, Pauschalbeiträge nach Artikel 14f Absatz 2 ausrichten. Diese Pauschalbeiträge können längstens
 bis neun Monate nach Inkrafttreten dieses Gesetzes ausgerichtet werden, ausser für
-Personen, für deren Wegweisungsvollzug das Bundesamt für Flüchtlinge die Kantone vor Inkrafttreten dieses Gesetzes unterstützt.
+Personen, für deren Wegweisungsvollzug das Bundesamt für Migration die Kantone
+vor Inkrafttreten dieses Gesetzes unterstützt.
 
-112
-113
 114
 115
+116
 
-AS 1995 146; BBl 1994 I 305
+26
+
 AS 1999 1111 2253; BBl 1996 II 1
 AS 2004 1633; BBl 2003 5615
 SR 142.31
-
-27
-
-142.20
-
-28
-
-Bürgerrecht. Niederlassung. Aufenthalt
