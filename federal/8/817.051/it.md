@@ -5,24 +5,23 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/3445_3445_3445"
 title: "Ordinanza del DFI del 26 giugno 1995 sui requisiti igienici-microbiologici delle derrate alimentari, degli oggetti d'uso, dei locali, degli impianti e del personale (Ordinanza sui requisiti igienici, ORI)"
 short: "ORI"
 lang: "it"
-version: "2000-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3445_3445_3445/20000701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3445_3445_3445-20000701-it-pdf-a.pdf"
+version: "2002-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3445_3445_3445/20020501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3445_3445_3445-20020501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 817.051
-Ordinanza
-sui requisiti igienici e microbiologici delle derrate
-alimentari, degli oggetti d’uso, dei locali, degli impianti e
-del personale1
+Ordinanza del DFI
+sui requisiti igienici-microbiologici delle derrate alimentari,
+degli oggetti d’uso, dei locali, degli impianti e del personale1
 (Ordinanza sui requisiti igienici, ORI)
-del 26 giugno 1995 (Stato 11 luglio 2000)
+del 26 giugno 1995 (Stato 7 maggio 2002)
 
 Il Dipartimento federale dell’interno,
-visti gli articoli 10 capoverso 2 e 17 capoverso 4 dell'ordinanza del 1° marzo 19952
+visti gli articoli 10 capoverso 2 e 17 capoverso 4 dell’ordinanza del 1° marzo 19952
 sulle derrate alimentari (ODerr);
-nonché l'articolo 2 capoverso 2 dell'ordinanza del 1° marzo 19953 sugli oggetti d'uso
-(OUso),
+nonché l’articolo 2 capoverso 2 dell’ordinanza del 1° marzo 19953 sugli oggetti
+d’uso (OUso),
 ordina:
 
 Sezione 1: Disposizioni generali
@@ -32,7 +31,7 @@ Principio
 
 1 Chiunque produce, tratta, immagazzina, trasporta o commercia derrate alimentari o
 
-oggetti d'uso deve vegliare affinché questi non subiscano alcun deterioramento dovuto a microrganismi.
+oggetti d’uso deve vegliare affinché questi non subiscano alcun deterioramento dovuto a microrganismi.
 2 Qualora manipolando derrate alimentari si costati la presenza di
 
 microrganismi
@@ -56,7 +55,8 @@ prodotti pronti per il consumo:
 
 RU 1995 3445
 1
-Nuovo testo giusta il n. I dell’O del DFI del 30 gen. 1998 (RU 1998 321).
+Nuovo testo giusta il n. I dell’O del DFI del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 839).
 2
 RS 817.02
 3
@@ -74,19 +74,12 @@ Nuovo testo giusta il n. I dell’O del DFI del 30 gen. 1998 (RU 1998 321).
 
 Polizia degli alimenti e degli oggetti d’uso e consumo
 
-2.
-
-alimenti pronti per il consumo dopo pulitura, lavaggio, pelatura, essiccazione all’aria, macinatura, acidificazione, riduzione dei germi a
-freddo o conservazione chimica, senza un trattamento termico,
-alimenti pronti per il consumo dopo un trattamento tecnologico quale
-fermentazione, maturazione, riscaldamento parziale, esposizione a radiazioni, ecc.,
-alimenti pronti per il consumo dopo un trattamento termico (art. 13
+2.7 alimenti pronti per il consumo dopo pulitura, lavaggio, pelatura, essiccazione all’aria, macinatura, acidificazione, fermentazione, maturazione
+o altri trattamenti tecnologici di tipo biologico, chimico o fisico, senza
+un trattamento termico;
+3.8 alimenti pronti per il consumo dopo un trattamento termico (art. 13
 ODerr) o trattamenti quali cottura o cottura al forno, arrostimento, frittura, scioglimento in un liquido bollente, ecc.;
-
-3.
-
-4.
-
+4.9 ...
 c.
 
 prodotti non pronti per il consumo:
@@ -97,39 +90,52 @@ d.
 
 Art. 3
 
-oggetti d'uso, quali cosmetici, materiali d'imballaggio, giocattoli e altri prodotti destinati ai bambini e lattanti.
+oggetti d’uso, quali cosmetici, materiali d’imballaggio, giocattoli e altri prodotti destinati ai bambini e lattanti.
 Valori limite e valori di tolleranza per i microrganismi
 
-1 I valori limite, di cui nell'allegato 1, definiscono la quantità di microrganismi, oltre
+1 I valori limite di cui nell’allegato 1 definiscono la quantità di microrganismi oltre
 
-la quale un prodotto diviene pericoloso per la salute, è alterato o inutilizzabile.
-2 I valori di tolleranza, di cui nell'allegato 2, definiscono la quantità di microrgani-
+la quale un prodotto è ritenuto pericoloso per la salute.10
+2 I valori di tolleranza, di cui nell’allegato 2, definiscono la quantità di microrgani-
 
-smi che, in base all'esperienza, non viene superata se le materie prime sono state
+smi che, in base all’esperienza, non viene superata se le materie prime sono state
 scelte accuratamente, se è stata rispettata la buona pratica di fabbricazione e il prodotto è stato conservato adeguatamente. I prodotti, i cui valori di tolleranza sono
 stati superati, sono considerati scadenti.
-3 ...7
+3 ...11
 
 Art. 4
 
 Metodi di analisi
 
 Il controllo ufficiale dei campioni viene eseguito in base alla metodologia riportata
-nel capitolo 56, «microbiologia», del Manuale svizzero delle derrate alimentari8
-(metodi di riferimento) (edizione 2000).9 Sono ammessi altri metodi di controllo
-purché sia provato che essi giungano alle medesime valutazioni dei metodi di riferimento.10
+nel capitolo 56, «Microbiologia», del Manuale svizzero delle derrate alimentari12
+(metodi di riferimento).13 Sono ammessi altri metodi di controllo purché sia provato
+che essi giungano alle medesime valutazioni dei metodi di riferimento.14
 
 7
 8
 9
 10
+11
+12
+13
+14
 
 2
 
+Nuovo testo giusta il n. I dell’O del DFI del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 839).
+Nuovo testo giusta il n. I dell’O del DFI del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 839).
+Abrogato dal n. I dell’O del DFI del 27 mar. 2002 (RU 2002 839).
+Nuovo testo giusta il n. I dell’O del DFI del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 839).
 Abrogato dal n. I dell’O del DFI del 31 gen. 2000 (RU 2000 368).
-Non pubblicato nella RU; ottenibile presso l’EDMZ, 3003 Berna.
-Nuovo testo del per. giusta il n. I dell'O del DFI del 22 giu. 2000 (RU 2000 1764).
-Nuovo testo del per. giusta il n. I dell'O del DFI del 31 gen. 2000, in vigore dal 1° mar.
+Non pubblicato nella RU; può essere richiesto presso l’UFCL, Distribuzione
+pubblicazioni, 3003 Berna.
+Nuovo testo giusta il n. I dell’O del DFI del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 839).
+Nuovo testo del per. giusta il n. I dell’O del DFI del 31 gen. 2000, in vigore dal 1° mar.
 2000 (RU 2000 368).
 
 Requisiti igienico-microbiologici
@@ -145,12 +151,11 @@ Locali e impianti
 I locali e gli impianti destinati alla fabbricazione, alla lavorazione, alla conservazione o alla consegna di derrate alimentari nonché i veicoli utilizzati per il trasporto
 delle stesse devono essere mantenuti puliti e in buono stato. Devono essere concepiti
 e costruiti in modo che:
-a.11 sia possibile pulire o, se necessario, disinfettare convenientemente;
-b.12 siano garantite condizioni di termiche appropriate e verificabili;
+a.15 sia possibile pulire o, se necessario, disinfettare convenientemente;
+b.16 siano garantite condizioni di termiche appropriate e verificabili;
 c.
 
-vi sia una ventilazione naturale o meccanica sufficiente, ma evitando nel
-caso della ventilazione meccanica che si creino correnti d'aria da un settore
+vi sia una ventilazione naturale o meccanica sufficiente, ma evitando nel caso della ventilazione meccanica che si creino correnti d’aria da un settore
 contaminato verso un settore pulito;
 
 d.
@@ -159,11 +164,11 @@ si possa accedere facilmente ai filtri e ad altri elementi dei sistemi di ventil
 
 e.
 
-vi sia ovunque nell'azienda una sufficiente illuminazione naturale o artificiale;
+vi sia ovunque nell’azienda una sufficiente illuminazione naturale o artificiale;
 
 f.
 
-si possa evitare l'entrata di sporcizia o animali dalle finestre;
+si possa evitare l’entrata di sporcizia o animali dalle finestre;
 
 g.
 
@@ -190,18 +195,14 @@ Bancarelle per alimentari
 
 Le bancarelle di mercato e altre installazioni mobili destinate alla presentazione di
 derrate alimentari, devono rispondere ai requisiti seguenti:
-a.13 devono essere provviste di mezzi ed equipaggiamenti idonei al servizio e, se
+a.17 devono essere provviste di mezzi ed equipaggiamenti idonei al servizio e, se
 necessario, di un impianto di lavaggio e di un dispositivo per la raccolta dei rifiuti;
-b.
 
-11
-12
-13
+15
+16
+17
 
-i banchi di lavoro e di vendita devono:
-1. essere di un materiale liscio e facile da pulire,
-
-Nuovo testo giusta il n. I dell'O del DFI del 31 gen. 2000, in vigore dal 1° mar. 2000
+Nuovo testo giusta il n. I dell’O del DFI del 31 gen. 2000, in vigore dal 1° mar. 2000
 (RU 2000 368).
 Nuovo testo giusta il n. I dell’O del DFI del 30 gen. 1998 (RU 1998 321).
 Nuovo testo giusta il n. I dell’O del DFI del 30 gen. 1998 (RU 1998 321).
@@ -212,9 +213,11 @@ Nuovo testo giusta il n. I dell’O del DFI del 30 gen. 1998 (RU 1998 321).
 
 Polizia degli alimenti e degli oggetti d’uso e consumo
 
-2.
+b.
 
-possedere un congegno adeguato per proteggere la merce esposta dal
+i banchi di lavoro e di vendita devono:
+1. essere di un materiale liscio e facile da pulire,
+2. possedere un congegno adeguato per proteggere la merce esposta dal
 pubblico, dagli animali e dall’ambiente circostante;
 
 c.
@@ -222,14 +225,14 @@ c.
 devono essere provviste di un apparecchio frigorifero per la conservazione
 della merce deperibile o soggetta a refrigerazione.
 
-Art. 714
+Art. 718
 
 Celle frigorifere
 
 La conservazione a freddo delle derrate alimentari deve essere assicurata in ogni
 momento mediante termometri adeguati e impianti di raffreddamento e congelazione
 e controllata nell’ambito del controllo autonomo (art. 23 della legge sulle derrate
-alimentari15).
+alimentari19).
 Art. 8
 
 Presenza di animali
@@ -250,7 +253,7 @@ Apparecchi, strumenti e distributori automatici
 1 Gli apparecchi, strumenti e accessori che entrano in contatto con derrate alimentari
 
 o che possono originare una contaminazione devono essere facilmente accessibili e
-tali da permettere un'efficace pulizia e disinfezione. Devono inoltre:
+tali da permettere un’efficace pulizia e disinfezione. Devono inoltre:
 a.
 
 essere costruiti, per quanto possibile, con materiali resistenti alla corrosione
@@ -260,25 +263,23 @@ derrate alimentari;
 
 b.
 
-essere installati in modo da consentire una pulizia adeguata dell'apparecchio,
-degli strumenti e dell'area circostante; se necessario devono essere installati
-adeguati dispositivi per la pulizia e la disinfezione.
+essere installati in modo da consentire una pulizia adeguata
+dell’apparecchio, degli strumenti e dell’area circostante; se necessario devono essere installati adeguati dispositivi per la pulizia e la disinfezione.
 
-2 I distributori automatici devono essere costruiti e installati in modo da evitare il
+2 I distributori automatici devono essere costruiti e installati in modo da evitare il pe-
 
-pericolo di contaminazione delle derrate alimentari o l'insediamento di insetti nocivi.
+ricolo di contaminazione delle derrate alimentari o l’insediamento di insetti nocivi.
 Art. 10
 
 Produzione di vapore, acqua non potabile
 
 1 Il vapore utilizzato per le derrate alimentari o posto a loro diretto contatto deve
 
-possedere gli stessi requisiti dell'acqua potabile.
-3 L'acqua non potabile, utilizzata per la produzione di vapore, la refrigerazione, lo
+possedere gli stessi requisiti dell’acqua potabile.
+3 L’acqua non potabile, utilizzata per la produzione di vapore, la refrigerazione, lo
 
-spegnimento di incendi o altri scopi non connessi alle derrate alimentari, deve affluire e defluire entro sistemi separati. Tali sistemi devono essere facilmente identificabili e non devono in nessun caso avere raccordi con la condotta dell'acqua potabile né permettere il riflusso in tale condotta.
-14
-15
+spegnimento di incendi o altri scopi non connessi alle derrate alimentari, deve afflui18
+19
 
 4
 
@@ -289,9 +290,11 @@ Requisiti igienico-microbiologici
 
 817.051
 
+re e defluire entro sistemi separati. Tali sistemi devono essere facilmente identificabili e non devono in nessun caso avere raccordi con la condotta dell’acqua potabile
+né permettere il riflusso in tale condotta.
+
 Sezione 3:
-Sicurezza delle derrate alimentari, igiene delle materie prime e dei
-prodotti
+Sicurezza delle derrate alimentari, igiene delle materie prime e dei prodotti
 Art. 11
 
 Sicurezza delle derrate alimentari
@@ -302,8 +305,8 @@ ODerr) e l’esecuzione di provvedimenti di sicurezza devono essere garantiti da
 punti seguenti:
 a.
 
-identificare e analizzare i potenziali rischi per la salute in ogni fase del processo produttivo di una derrata alimentare; è opportuno considerare le materie prime utilizzate, la tecnologia di fabbricazione, l'immagazzinamento, la
-vendita e l'utilizzazione cui è destinato il prodotto finale;
+identificare e analizzare i potenziali rischi per la salute in ogni fase del processo produttivo di una derrata alimentare; è opportuno considerare le materie prime utilizzate, la tecnologia di fabbricazione, l’immagazzinamento, la
+vendita e l’utilizzazione cui è destinato il prodotto finale;
 
 b.
 
@@ -315,11 +318,11 @@ stabilire valori standard e fasce di tolleranza (criteri CCP) vincolanti e deter
 
 d.
 
-stabilire una procedura di sorveglianza (monitoraggio) che permetta di verificare l'osservanza dei criteri CCP previsti;
+stabilire una procedura di sorveglianza (monitoraggio) che permetta di verificare l’osservanza dei criteri CCP previsti;
 
 e.
 
-stabilire i provvedimenti da adottare qualora il monitoraggio evidenzi l'inosservanza dei criteri CCP;
+stabilire i provvedimenti da adottare qualora il monitoraggio evidenzi l’inosservanza dei criteri CCP;
 
 f.
 
@@ -329,12 +332,12 @@ g.
 
 documentare i provvedimenti di cui alle lettere a-f.
 
-2 Il sistema di controllo di cui al capoverso 1 va adeguato all'entità dei rischi e com-
+2 Il sistema di controllo di cui al capoverso 1 va adeguato all’entità dei rischi e com-
 
 misurato al volume di produzione.
 3 Le necessarie disposizioni per la sicurezza delle derrate alimentari devono essere
 
-note ai dipendenti. Il responsabile aziendale deve applicarle e verificarne l'adempimento.
+note ai dipendenti. Il responsabile aziendale deve applicarle e verificarne l’adempimento.
 Art. 12
 
 Igiene delle materie prime e igiene di produzione
@@ -345,18 +348,17 @@ in condizioni tali da ridurre o da impedire la moltiplicazione di microrganismi 
 2 Gli alimenti crudi non pronti al consumo devono essere conservati separatamente
 
 dalle derrate pronte al consumo. Durante la trasformazione o la lavorazione (lavaggio, preparazione, ecc.) è opportuno adottare adeguati provvedimenti in tal senso.
-3 Le materie prime alterate a causa di microrganismi o che contengono tossine mi-
-
-crobiche non possono più essere trasformate in alimenti. Devono essere dichiarate
-non commestibili ed essere eliminate in recipienti sicuri e separati.
-
 5
 
 817.051
 
-Art. 1316
-
 Polizia degli alimenti e degli oggetti d’uso e consumo
+
+3 Le materie prime alterate a causa di microrganismi o che contengono tossine mi-
+
+crobiche non possono più essere trasformate in alimenti. Devono essere dichiarate
+non commestibili ed essere eliminate in recipienti sicuri e separati.
+Art. 1320
 
 Conserve
 
@@ -384,7 +386,7 @@ e.
 le conserve hanno caratteristiche organolettiche atipiche (ad es. odore, gusto,
 colore).
 
-Art. 1417
+Art. 1421
 
 Temperatura delle derrate alimentari
 
@@ -402,19 +404,18 @@ Art. 15
 Immagazzinaggio e trasporto
 
 Le derrate alimentari devono essere immagazzinate e trasportate in modo da evitare
-per quanto possibile ogni contaminazione.18 Possono essere immagazzinate o trasportate in contenitori utilizzati anche per altre merci solo se è esclusa ogni forma di
+per quanto possibile ogni contaminazione.22 Possono essere immagazzinate o trasportate in contenitori utilizzati anche per altre merci solo se è esclusa ogni forma di
 sporcizia o alterazione.
 Art. 16
 
 Esposizione e vendita
 
 Le derrate alimentari non imballate, offerte al consumatore in self-service, in locali
-di vendita o di ristorazione oppure altrimenti accessibili, non devono subire deteriorazione alcuna. Per il self-service devono essere messi a disposizione dell'utente accessori e imballaggi adeguati. Le aree adibite a questo tipo di servizio devono essere
-sorvegliate dal personale di vendita.
+di vendita o di ristorazione oppure altrimenti accessibili, non devono subire deteriorazione alcuna. Per il self-service devono essere messi a disposizione dell’utente ac-
 
-16
-17
-18
+20
+21
+22
 
 6
 
@@ -424,9 +425,11 @@ Nuovo testo giusta il n. I dell’O del DFI del 30 gen. 1998 (RU 1998 321).
 
 Requisiti igienico-microbiologici
 
-Art. 17
-
 817.051
+
+cessori e imballaggi adeguati. Le aree adibite a questo tipo di servizio devono essere
+sorvegliate dal personale di vendita.
+Art. 17
 
 Eliminazione dei rifiuti
 
@@ -435,7 +438,7 @@ Eliminazione dei rifiuti
 locali in cui sono fabbricate o trattate derrate alimentari, a meno che durante il regolare esercizio non si possa fare diversamente.
 2 Per la raccolta dei rifiuti si devono utilizzare contenitori adeguati, chiaramente
 
-contrassegnati. Le derrate alimentari, l'acqua potabile, l'attrezzatura e le superfici di
+contrassegnati. Le derrate alimentari, l’acqua potabile, l’attrezzatura e le superfici di
 lavoro vanno protette dalla contaminazione con rifiuti.
 3 I vani adibiti ai rifiuti devono essere mantenuti puliti e esenti da parassiti. Se ne-
 
@@ -446,10 +449,10 @@ Art. 18
 
 Igiene personale
 
-1 Le persone occupate in un'azienda alimentare a contatto con derrate alimentari de-
+1 Le persone occupate in un’azienda alimentare a contatto con derrate alimentari de-
 
-vono rispettare un'adeguata igiene e pulizia personale. Gli abiti di lavoro devono essere adatti e puliti.
-2 Le aziende del settore alimentare devono disporre di spogliatoi e dei necessari impianti sanitari per la cura dell'igiene personale. In particolare valgono le disposizioni
+vono rispettare un’adeguata igiene e pulizia personale. Gli abiti di lavoro devono essere adatti e puliti.
+2 Le aziende del settore alimentare devono disporre di spogliatoi e dei necessari impianti sanitari per la cura dell’igiene personale. In particolare valgono le disposizioni
 seguenti:
 a.
 
@@ -459,25 +462,24 @@ derrate alimentari;
 
 b.
 
-il responsabile dell'azienda deve provvedere affinché il personale curi
-l'igiene delle mani, del corpo e degli abiti.
+il responsabile dell’azienda deve provvedere affinché il personale curi
+l’igiene delle mani, del corpo e degli abiti.
 
 Art. 19
 
 Formazione
 
 Il responsabile aziendale deve provvedere affinché, a seconda delle mansioni che
-svolge, il personale sia istruito dal profilo dell'igiene nella manipolazione delle derrate alimentari.
+svolge, il personale sia istruito dal profilo dell’igiene nella manipolazione delle derrate alimentari.
 
 Sezione 5: Disposizioni finali
 Art. 20
 
 Diritto previgente: abrogazione
 
-L'ordinanza del 1° luglio 198719 sui requisiti igienici-microbiologici delle derrate
-alimentari, degli oggetti d'uso e degli articoli di consumo è abrogata.
-
-19
+L’ordinanza del 1° luglio 198723 sui requisiti igienici-microbiologici delle derrate
+alimentari, degli oggetti d’uso e degli articoli di consumo è abrogata.
+23
 
 [RU 1987 903, 1988 386]
 
@@ -504,15 +506,15 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 1995.
 
-Disposizioni finali della modificazione del 30 gennaio 199820
+Disposizioni finali della modificazione del 30 gennaio 199824
 1 Le derrate alimentari possono essere prodotte, importate e consegnate ai consu-
 
-matori secondo il diritto anteriore (versione del 26 giugno 199521) fino al 31 dicembre 1999.
+matori secondo il diritto anteriore (versione del 26 giugno 199525) fino al 31 dicembre 1999.
 2 In deroga alle disposizioni del capoverso 1, i nuovi valori limite e di tolleranza
 elencati negli allegati 1 e 2 della presente ordinanza vanno rispettati immediatamente, a partire dalla sua entrata in vigore.
 
-20
-21
+24
+25
 
 8
 
@@ -523,23 +525,24 @@ RU 1995 3445
 
 Requisiti igienico-microbiologici
 
-Allegato 122
+Allegato 126
 (art. 3 cpv. 1)
 
 Valori limite per microrganismi
 Leggenda:
-
-Metodi:
 
 nr
 = non reperibili
 UFC
 = unità formanti colonia
 Valore Qw = valore d’attività dell’acqua
-=
+≤
 = minore-uguale
-Capitolo 56, «Microbiologia», del Manuale svizzero delle derrate
-alimentari23
+
+Metodi:
+
+Capitolo 56,
+«Microbiologia», del Manuale svizzero delle derrate alimentari27
 
 Microrganismi
 
@@ -559,35 +562,44 @@ Listeria monocytogenes
 Pseudomonas aeruginosa
 Salmonella spp.
 
-22
-23
+Stafilococchi a coagulasi
+positiva
 
-– derrate alimentari non pronte
-per il consumo
+26
+27
+
+– derrate alimentari non pronte per il consumo
 – derrate alimentari pronte per il consumo,
 eccetto le spezie
-– alimenti per lattanti e alimenti di seguito,
-pronti o meno per il consumo
+– alimenti per lattanti e alimenti di
+proseguimento, pronti o meno per il
+consumo
 – derrate alimentari pronte per il consumo
 – derrate alimentari non pronte
 per il consumo
 – derrate alimentari pronte per il consumo
-– alimenti per lattanti e alimenti di seguito,
-pronti o meno per il consumo
+– alimenti per lattanti e alimenti di proseguimento, pronti o meno per il consumo
 – derrate alimentari pronte per il consumo
 – prodotti di carne con un valore aw ≤ 0,92
 – prodotti congelati da consumarsi come tali
 – pesce affumicato a freddo
-– cosmetici per bimbi e cosmetici da
-applicarsi in prossimità degli occhi
+– cosmetici per bimbi e cosmetici
+da applicarsi in prossimità degli occhi
 – acqua potabile
 – alimenti per lattanti e alimenti di proseguimento pronti o meno per il consumo
 – derrate alimentari pronte per il consumo
-– spezie
+– derrate alimentari non pronte
+per il consumo
+– derrate alimentari pronte per il consumo
+– alimenti per lattanti e alimenti di
+proseguimento non pronti per il consumo
+– alimenti per lattanti e alimenti
+di proseguimento pronti per il consumo
 
 105 per g
 104 per g
 103 per g
+
 nr per 25 g
 105 pro g
 104 pro g
@@ -600,11 +612,15 @@ nr in 25 g
 nr per 5 l
 nr in 50 g
 nr in 25 g
-nr in 25 g
+105 per g
+104 per g
+103 per g
+102 per g
 
-Nuovo testo giusta il n. II dell'O del DFI del 31 gen. 2000, in vigore dal 1° mar. 2000
-(RU 2000 368).
-Non pubblicato nella RU; ottenibile presso l’EDMZ, 3003 Berna.
+Nuovo testo giusta il n. II dell’O del DFI del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 839).
+Non pubblicato nella RU; può essere richiesto presso l’UFCL, Distribuzione
+pubblicazioni, 3003 Berna.
 
 9
 
@@ -612,86 +628,58 @@ Non pubblicato nella RU; ottenibile presso l’EDMZ, 3003 Berna.
 
 Polizia degli alimenti e degli oggetti d’uso e consumo
 
-Microrganismi
-
-Categorie di prodotti/Prodotti
-
-Valori limite UFC
-
-Stafilococchi a coagulasi
-positiva
-
-– derrate alimentari non pronte
-per il consumo
-– derrate alimentari pronte per il consumo
-– alimenti per lattanti e alimenti di proseguimento non pronti per il consumo
-– alimenti per lattanti e alimenti di proseguimento pronti per il consumo
-
-105 per g
-
-10
-
-104 per g
-103 per g
-102 per g
-
-817.051
-
-Requisiti igienico-microbiologici
-
-Allegato 224
+Allegato 228
 (art. 3 cpv. 2)
 
 A. Valori di tolleranza per prodotti
 Legenda:
+
+UFC
+
 Metodi:
 
-nr
-=nnon reperibile
-UFC =nunità formanti colonia
-Capitolo 56, «Microbiologia», del Manuale svizzero delle derrate
-alimentari25
+Capitolo 56,
+«Microbiologia», del Manuale svizzero delle derrate alimentari29
+
+=nunità formanti colonia
 
 Prodotto
 
 Criteri d’analisi
 
-Valori di
-tolleranza
+Valori
+di tolleranza
 UFC
+
+Osservazioni
 
 1
 
-Latte speciale
-
-20 000/g
-100/g
-100/g
-
-2
-
 Latte pastorizzato
-
-3
-
 Latticello, siero di
 latte, bevande a base
 di latte, di siero di
 latte, di latticello
 
-Germi aerobi, mesofili
-Enterobacteriaceae
-Stafilococchi a coagulasi
-positiva
+100 000/g
+10/g
+100 000/g
+10/g
+
+nnnin
+
+2
+
 Germi aerobi, mesofili
 Enterobacteriaceae
 Germi aerobi, mesofili
 Enterobacteriaceae
 
-4
+3
 
 Latte acido, yogurt,
-denso, rimestato, liquido, con o senza
+denso, rimestato,
+liquido, con o senza
 ingredienti
 Kefir
 Latte in polvere
@@ -710,112 +698,113 @@ Enterobacteriaceae
 50 000/g
 10/g
 
+4
 5
 6
-7
-71
+61
+62
 
-72
-
-24
-25
+63
 
 Panna
-– fluida (pastorizzata Germi aerobi, mesofili
-o a base di latte
+– fluida, pastorizzata Germi aerobi, mesofili
 Enterobacteriaceae
-speciale)
-– montata (pastoriz- Germi aerobi, mesofili
-zata o a base di latte Escherichia coli
-speciale)
+– montata,
+Germi aerobi, mesofili
+pastorizzata
+Escherichia coli
 Stafilococchi a coagulasi
 positiva
+– montata, riscaldata Germi aerobi, mesofili
+a temperatura ultra Enterobacteriaceae
+alta
 
-100 000/g
-10/g
-100 000/g
-10/g
-
-Osservazioni
-
-nnnin
 Per i prodotti
 acidulati non è
 possibile applicare il valore
-relativo ai germi
-aerobici mesofili.
+relativo ai
+germi aerobici
+mesofili.
 
 100 000/g
 10/g
 1 mio/g
 10/g
 100/g
+100 000/g
+10/g
 
-Nuovo testo giusta il n. II dell'O del DFI del 31 gen. 2000, in vigore dal 1° mar. 2000
-(RU 2000 368).
-Non pubblicato nella RU; ottenibile presso l’EDMZ, 3003 Berna.
-
-11
-
-817.051
-
-Prodotto
-
-Polizia degli alimenti e degli oggetti d’uso e consumo
-
-Criteri d’analisi
-
-73
-
-– montata (alta pasto- Germi aerobi, mesofili
-rizzazione, UHT) Enterobacteriaceae
-
-8
-81
+7
+71
 
 Formaggi
 Formaggi extra duri
 Escherichia coli
-e duri nonché forStafilococchi a coagulasi
-maggio grattugiato
-positiva
-o mescolanze per fondue a base di formaggi
-duri
+e duri nonché
+Stafilococchi a coagulasi
+formaggio grattugiato positiva
+e mescolanze a base di
+formaggi duri
+
+28
+
+Nuovo testo giusta il n. II dell’O del DFI del 27 mar. 2002, in vigore dal 1° mag. 2002
+(RU 2002 839).
+Non pubblicato nella RU; può essere richiesto presso l’ UFCL, Distribuzione
+pubblicazioni, 3003 Berna.
+
+29
+
+10
+
+10/g
+100/g
+
+Formaggi
+grattugiati e
+mescolanze
+per fondue:
+v. anche articolo 57 ODerr.
+
+817.051
+
+Requisiti igienico-microbiologici
+
+Prodotto
+
+Criteri d’analisi
+
+Valori
+di tolleranza
+UFC
+
+Osservazioni
+
+Formaggi grattugiati e mescolanze
+per fondue:
+v. anche articolo 57 ODerr.
+
+72
+
 Formaggi semiduri
 Escherichia coli
-(o miscele per fondue Stafilococchi a coagulasi
-addizionate di forpositiva
-maggi semiduri)
+nonché formaggio
+Stafilococchi a coagulasi
+grattugiato
+positiva
+e mescolanze a base di
+formaggi semiduri
 
-82
+1000/g
+1000/g
 
-83
-
-84
-
-85
-
-9
-91
-
-92
+73
 
 Formaggio a pasta
 molle (compresa la
 porzione di crosta
 commestibile)
 Formaggio fresco
-
-Osservazioni
-
-100 000/g
-10/g
-
-10/g
-100/g
-
-1000/g
-1000/g
 
 Escherichia coli
 Stafilococchi a coagulasi
@@ -834,61 +823,58 @@ Stafilococchi a coagulasi
 da spalmare, prepara- positiva
 zioni di formaggio fuso
 Burro
-– da panna pastoriz- Germi aerobi, mesofili
-zata
+– da panna
+Germi aerobi, mesofili
+pastorizzata
 Escherichia coli
 Lieviti
 
 1000/g
 100/g
 
-– da panna non
-pastorizzata
+82
 
-Germi aerobi, mesofili
-Escherichia coli
-Stafilococchi a coagulasi
-positiva
+– da panna
+non pastorizzata
 
 1 mio/g
 10/g
 100/g
 
-Escherichia coli
+9
+91
 
-1000/g
-
+Prodotti a base di carne
+– Carne cruda smi- Escherichia coli
+nuzzata o macinata
+per tartare o
+prodotti simili che
+vengono consumati
+crudi
+– Prodotti a base
 Enterobacteriaceae
+di carne da
 Clostridium perfringens
+consumare crudi, Stafilococchi a coagulasi
+stagionati
+positiva
+(prodotti salmistrati
+crudi e insaccati
+crudi maturati)
+
+74
+
+75
+
+8
+81
+
+92
+
+Germi aerobi, mesofili
+Escherichia coli
 Stafilococchi a coagulasi
 positiva
-
-100/g
-100/g
-1000/g
-
-10 Prodotti di carne
-101 – Carne macinata
-per tartare o prodotti simili pronti
-per il consumo
-102 – Insaccati crudi
-e prodotti salmistrati crudi
-(stagionati)
-
-12
-
-Valori di
-tolleranza
-UFC
-
-Formaggi grattugiati e mescolanze per
-fondue: v.
-anche art. 78
-ODerr.
-Formaggi grattugiati e miscele
-per fondue: v.
-anche art. 78
-ODerr.
 
 10/g
 100/g
@@ -897,12 +883,132 @@ ODerr.
 10/g
 50 000/g
 
-Per il burro di
-panna acidula
+Per il burro
+acidulato di cui
+all’articolo 65
+capoverso 2
+lettera b ODerr
 non è possibile
-applicare il valore relativo ai
-germi aerobici
-mesofili.
+applicare il
+valore relativo
+ai germi aerobici mesofili.
+
+1000/g
+
+100/g
+100/g
+1000/g
+
+11
+
+817.051
+
+Prodotto
+
+93
+
+Polizia degli alimenti e degli oggetti d’uso e consumo
+
+Criteri d’analisi
+
+– Prodotti a base
+Enterobacteriaceae
+di carne
+Clostridium perfringens
+da consumare crudi, Stafilococchi a coagulasi
+da maturazione
+positiva
+interrotta
+(insaccati crudi
+da maturazione
+interrotta)
+94 – Prodotti a base di Germi aerobi, mesofili
+carne cotti, in pezzi Enterobacteriaceae
+interi
+Prodotti
+Clostridium perfringens
+non salmistrati
+95 – Prodotti a base di Germi aerobi, mesofili
+carne cotti, affettati Enterobacteriaceae
+Prodotti
+Clostridium perfringens
+non salmistrati
+96 – Prodotti
+Germi aerobi, mesofili
+pastorizzati
+Enterobacteriaceae
+nell’imballaggio
+Prodotti
+Clostridium perfringens
+non salmistrati
+97 – Pesci affumicati
+Germi aerobi, mesofili
+Enterobacteriaceae
+Stafilococchi a coagulasi
+positiva
+98 – Prodotti a base di Germi aerobi, mesofili
+pesce, crostacei e Enterobacteriaceae
+molluschi cotti
+Stafilococchi a coagulasi
+positiva
+10 Minestre
+101 – pronte per il
+Germi aerobi, mesofili
+consumo
+Escherichia coli
+Stafilococchi a coagulasi
+positiva
+11 Paste alimentari
+non cotte
+111 – secche
+Germi aerobi, mesofili
+Enterobacteriaceae
+Stafilococchi a coagulasi
+positiva
+112 – non essiccate
+Germi aerobi, mesofili
+Enterobacteriaceae
+Stafilococchi a coagulasi
+positiva
+
+12
+
+Valori
+di tolleranza
+UFC
+
+10 000/g
+100/g
+1000/g
+
+100 000/g
+100/g
+100/g
+1 mio/g
+1000/g
+100/g
+10 000/g
+10/g
+10/g
+1 mio/g
+1000/g
+1000/g
+100 000/g
+100/g
+1000/g
+
+100 000/g
+10/g
+100/g
+
+100 000/g
+1000/g
+10 000/g
+1 mio/g
+10 000/g
+1000/g
+
+Osservazioni
 
 817.051
 
@@ -910,134 +1016,28 @@ Requisiti igienico-microbiologici
 
 Prodotto
 
-Criteri d’analisi
+113 – non essiccate
+e farcite
 
-Valori di
-tolleranza
-UFC
+12
 
-Enterobacteriaceae
-Clostridium perfringens
-Stafilococchi a coagulasi
-positiva
-
-10 000/g
-100/g
-1000/g
-
-104 – Prodotti salmiGermi aerobi, mesofili
-strati cotti, salsicce Enterobacteriaceae
-di carne precotta
-e insaccati scottati,
-in pezzi interi
-Prodotti non
-Clostridium perfringens
-salmistrati
-105 – Prodotti salmiGermi aerobi, mesofili
-strati cotti, salsicce Enterobacteriaceae
-di carne precotta
-e insaccati scottati,
-affettati
-Prodotti non
-Clostridium perfringens
-salmistrati
-106 – Prodotti pastoriz- Germi aerobi, mesofili
-zati nell’imbalEnterobacteriaceae
-laggio
-Prodotti non
-Clostridium perfringens
-salmistrati
-107 – Pesci affumicati
-Germi aerobi, mesofili
-Enterobacteriaceae
-Stafilococchi a coagulasi
-positiva
-108 – Crevettes, cotte
-Germi aerobi, mesofili
-e pelate
-Enterobacteriaceae
-Stafilococchi a coagulasi
-positiva
-11 Minestre
-111 – non pronte per il
-Escherichia coli
-consumo
-Stafilococchi a coagulasi
-positiva
-112 – pronte per il
-Germi aerobi, mesofili
-consumo
-Escherichia coli
-Stafilococchi a coagulasi
-positiva
-12 Paste alimentari
-non cotte
-121 – secche
-Germi aerobi, mesofili
-Enterobacteriaceae
-Stafilococchi a coagulasi
-positiva
-
-100 000/g
-100/g
-
-103 – Insaccati crudi
-di maturazione interrotta e insaccati crudi da
-spalmare
-
-Osservazioni
-
-100/g
-1 mio/g
-1000/g
-
-100/g
-10 000/g
-10/g
-10/g
-1 mio/g
-1000/g
-1000/g
-100 000/g
-100/g
-1000/g
-
-100/g
-1000/g
-100 000/g
-10/g
-100/g
-
-100 000/g
-1000/g
-10 000/g
-
-13
-
-817.051
-
-Prodotto
-
-Polizia degli alimenti e degli oggetti d’uso e consumo
+Uova e prodotti
+d’uova
 
 Criteri d’analisi
 
-Valori di
-tolleranza
-UFC
-
-Germi aerobi, mesofili
-Enterobacteriaceae
-Stafilococchi a coagulasi
-positiva
-Come 122, ma con la seguente
+Come 112, ma con la seguente
 aggiunta:
-Clostridium perfringens
-Bacillus cereus
+ripieno di carne Clostridium
+perfringens
+ripieno vegetale Bacillus cereus
 nnni
 
-1 mio/g
-10 000/g
+Valori
+di tolleranza
+UFC
+
+100/g
 1000/g
 
 Germi aerobi, mesofili
@@ -1049,9 +1049,9 @@ positiva
 10/g
 100/g
 
-Alimenti per lattanti
-e alimenti di seguito
-141 – pronti per il
+Alimenti per lattanti,
+alimenti di proseguimento
+131 – pronti per il
 consumo
 
 Germi aerobi, mesofili
@@ -1060,103 +1060,97 @@ Enterobacteriaceae
 10 000/g
 10/g
 
-142 – non pronti per
+132 – non pronti per
 il consumo
 
 Germi aerobi, mesofili
 Enterobacteriaceae
 
-50 000/g
+10 000/g
 100/g
-
-122 – non essiccate
-
-123 – non essiccate
-e farcite
-
-13
-
-Uova e prodotti
-d’uova
-
-100/g
-1000/g
 
 Osservazioni
 
 n Per i prodotti
 n con ingredienti
 fermentati non è
-possibile
-applicare il
-valore relativo
-ai germi aerobici mesofili.
+possibile applicare il valore
+relativo ai
+germi aerobici
+mesofili.
+
+13
 
 14
 
-15
-
-10/g
-
-16
-
-Insalate tagliate,
-Escherichia coli
-pronte per il consumo, senza salsa
 Articoli di pasticceria Germi aerobi, mesofili
 Escherichia coli
 Stafilococchi a coagulasi
 positiva
 
-17
+1 mio/g
+10/g
+100/g
+
+15
 
 Gelati
 
-18
+16
 
-Bevande da distributori automatici
+Bevande da
+distributori automatici
 
 100 000/g
 100/g
 100/g
 100 000/g
-
-14
 
 Germi aerobi, mesofili
 Enterobacteriaceae
 Stafilococchi a coagulasi positiva
 Germi aerobi, mesofili
 
-1 mio/g
-10/g
-100/g
+Per i prodotti
+con ingredienti
+fermentati non
+è possibile applicare il valore
+relativo ai
+germi aerobici
+mesofili.
+Per i prodotti
+con ingredienti
+fermentati non
+è possibile applicare il valore
+relativo ai
+germi aerobici
+mesofili.
+Per i prodotti
+con ingredienti
+fermentati non
+è possibile applicare il valore
+relativo ai
+germi aerobici
+mesofili.
 
-Per i prodotti
-con ingredienti
-fermentati non è
-possibile applicare il valore
-relativo ai germi
-aerobici mesofili.
-Per i prodotti
-con ingredienti
-fermentati non è
-possibile applicare il valore
-relativo ai germi
-aerobici mesofili.
-
-Per i prodotti
-con ingredienti
-fermentati non è
-possibile applicare il valore
-relativo ai germi
-aerobici mesofili.
+13
 
 817.051
 
-Requisiti igienico-microbiologici
+Polizia degli alimenti e degli oggetti d’uso e consumo
 
-B. Valori di tolleranza per l’acqua potabile
+B. Valori di tolleranza per acqua potabile, acqua minerale,
+acqua sorgiva e ghiaccio
+Legenda:
+
+nr
+UFC
+
+Metodi:
+
+Capitolo 56,
+«Microbiologia», del Manuale svizzero delle derrate alimentari30
+
 Prodotto
 
 1
@@ -1164,12 +1158,16 @@ Prodotto
 
 Acqua potabile non
 trattata
-– alla fonte
+– nel punto di
+captazione
+
+= non reperibili
+= unità formanti colonia
 
 Criteri d’analisi
 
-Valori di
-tolleranza
+Valori
+di tolleranza
 UFC
 
 Germi aerobi, mesofili
@@ -1214,7 +1212,8 @@ Come 12
 distribuzione
 – in recipienti
 Come 13
-Acqua minerale
+Acqua minerale e
+acqua sorgiva
 – alla fonte
 Germi aerobi, mesofili
 Escherichia coli
@@ -1241,6 +1240,10 @@ Pseudomonas aeruginosa
 
 4
 
+30
+
+14
+
 Osservazioni
 
 20/ml
@@ -1259,34 +1262,57 @@ nr/100 ml
 nr/100 ml
 nr/100 ml
 
-15
+Non pubblicato nella RU; può essere richiesto presso l’UFCL, Distribuzione
+pubblicazioni, 3003 Berna.
 
 817.051
 
-Polizia degli alimenti e degli oggetti d’uso e consumo
+Requisiti igienico-microbiologici
 
 C. Valori di tolleranza per categorie di prodotti
+Legenda:
+
+UFC
+
+Metodi:
+
+Capitolo 56,
+«Microbiologia», del Manuale svizzero delle derrate alimentari31
+
 Prodotto
+
+= unità formanti colonia
 
 Criteri d’analisi
 
-Valori di
-tolleranza
+Valori
+di tolleranza
 UFC
 
 Osservazioni
 
+I valori di tolleranza per gruppi
+di prodotti non
+si applicano
+quando dei
+valori specifici
+siano già
+presenti
+nell’allegato 2,
+elenco A, «Valori di tolleranza
+per prodotti».
+come al punto 1
+
 1
 
 Derrate alimentari
-crude, pronte
-per il consumo
-(art. 2 lett. b
-n. 2 e 3)
-
 Escherichia coli
-Stafilococchi a coagulasi
+pronte per il consumo Stafilococchi a coagulasi
+allo stato naturale
 positiva
+e crude, pronte per
+il consumo
+(art. 2 lett. b n. 1 e 2).
 
 10/g
 100/g
@@ -1298,15 +1324,21 @@ Germi aerobi, mesofili
 che hanno subìto un Enterobacteriaceae
 trattamento termico, Stafilococchi a coagulasi
 pronte per il consumo positiva
-(art. 2 lett. b n. 4)
+(art. 2 lett. b n. 3)
 Prodotti pronti per
 Germi aerobi, mesofili
-il consumo eccettuati Escherichia coli
-quelli fermentati
-Stafilococchi a coagulasi
-o con ingredienti
+il consumo non appar- Escherichia coli
+tenenti alle categorie Stafilococchi a coagulasi
+C1 o C2
 positiva
-fermentati
+(prodotti miscelati)
+
+1 mio/g
+100/g
+100/g
+
+4
+
 Derrate alimentari
 Muffe
 pronte per il consumo,
@@ -1314,33 +1346,37 @@ eccettuati gli alimenti
 fatti maturare con
 muffe specifiche
 
-I valori di tolleranza per gruppi
-di prodotti non
-si applicano
-quando dei valori specifici
-siano già presenti nell’allegato 2, elenco
-A, «Valori di
-tolleranza per
-prodotti».
-come al punto 1
+Muffa
+non
+visibile a
+occhio
+nudo
+
+31
+
+Non pubblicato nella RU; può essere richiesto presso l’UFCL, Distribuzione
+pubblicazioni, 3003 Berna.
 
 3
-
-4
-
-16
-
-1 mio/g
-100/g
-100/g
 
 10 mio/g
 1000/g
 1000/g
 
-Muffa
-visibile a
-occhio
-nudo
-
 come al punto 1
+Il valore per
+germi aerobi,
+mesofili, non
+può essere
+applicato a
+prodotti con
+ingredienti
+fermentati.
+
+15
+
+817.051
+
+16
+
+Polizia degli alimenti e degli oggetti d’uso e consumo
