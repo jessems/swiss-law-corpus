@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/1694_1694_1694"
 title: "Ordonnance du 20 août 1997 sur la publication de la pharmacopée (Ordonnance sur la pharmacopée, OPha)"
 short: "OPha"
 lang: "fr"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1694_1694_1694/20000101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1694_1694_1694-20000101-fr-pdf-a.pdf"
+version: "2001-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1694_1694_1694/20010101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1694_1694_1694-20010101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,10 +16,10 @@ sur la publication de la pharmacopée1
 812.211
 
 (Ordonnance sur la pharmacopée, OPha)
-du 20 août 1997 (Etat le 28 décembre 1999)
+du 20 août 1997 (Etat le 23 janvier 2001)
 
 Le Conseil fédéral suisse,
-vu l’article 5, 1er alinéa, de la loi du 6 octobre 1989 2 sur la pharmacopée,
+vu l’article 5, 1er alinéa, de la loi du 6 octobre 19892 sur la pharmacopée,
 arrête:
 
 Art. 1
@@ -32,35 +32,35 @@ Art. 2
 
 Modifications à court terme de la Pharmacopoea Europaea
 
-1 Le Département fédéral de l'intérieur peut mettre en vigueur pour une durée limitée
+1 Le Département fédéral de l’intérieur peut mettre en vigueur pour une durée limi-
 
-les modifications rapides de la Pharmacopea Europaea adoptées par le Comité du
-Conseil de l'Europe pour la santé publique. Ces modifications restent en vigueur
-jusqu'à la prochaine modification de l'annexe adoptée par le Conseil fédéral.
+tée les modifications rapides de la Pharmacopea Europaea adoptées par le Comité du
+Conseil de l’Europe pour la santé publique. Ces modifications restent en vigueur
+jusqu’à la prochaine modification de l’annexe adoptée par le Conseil fédéral.
 2 Les titres des modifications rapides sont publiés dans la Feuille fédérale et leur
 
-texte intégral dans une publication de l'Office fédéral de la santé publique.
+texte intégral dans une publication de l’Office fédéral de la santé publique.
 Art. 3
 
 Audition concernant la Pharmacopoea Helvetica
 
-A la demande de la Commission fédérale de la pharmacopée, l'Office fédéral de la
-santé publique procède à l'audition des cantons et des milieux intéressés pour ce qui
+A la demande de la Commission fédérale de la pharmacopée, l’Office fédéral de la
+santé publique procède à l’audition des cantons et des milieux intéressés pour ce qui
 concerne une modification ou une nouvelle édition de la Pharmacopoea Helvetica.
 Art. 4
 
 Abrogation du droit en vigueur
 
-L'ordonnance du 4 avril 1990 3 sur la pharmacopée est abrogée.
+L’ordonnance du 4 avril 19903 sur la pharmacopée est abrogée.
 Art. 5
 
 Entrée en vigueur
 
-La présente ordonnance entre en vigueur le 1 er octobre 1997.
+La présente ordonnance entre en vigueur le 1er octobre 1997.
 
 RO 1997 1694
 1
-Nouvelle teneur du tit. selon le ch. I de l'O du 13 déc. 1999 (RO 1999 3598).
+Nouvelle teneur du tit. selon le ch. I de l’O du 13 déc. 1999 (RO 1999 3598).
 2
 RS 812.21
 3
@@ -77,18 +77,20 @@ Annexe4
 
 Pharmacopée
 Sont réputées pharmacopée, les éditions suivantes:
-Pharmacopoea Europaea, 3 e édition (Ph. Eur. 3) de juin 1996 5,
+Pharmacopoea Europaea, 3e édition (Ph. Eur. 3) de juin 19965,
 
 a.
 
 Addendum 1998 à la Pharmacopoea Europaea de mai 1997
 Addendum 1999 à la Pharmacopoea Europaea de mai 1998
-et Addendum 2000 à la Pharmacopoea europaea d'avril 1999 6;
+Addendum 2000 à la Pharmacopoea europaea d’avril 1999
+et Addendum 20001 à la Pharmacopoea de mai 20006;
 b.
 
-Pharmacopoea Helvetica, 8e édition (Ph. Helv. 8), d’août 1997 7,
+Pharmacopoea Helvetica, 8e édition (Ph. Helv. 8), d’août 19977,
 Supplément 1998 à la Pharmacopoea Helvetica de juin 1998
-et Supplément 1999 à la Pharmacopoea Helvetica de juin 1999 8
+Supplément 1999 à la Pharmacopoea Helvetica de juin 1999
+et Supplément 2000 à la Pharmacopoea Helvetica de décembre 20008.
 
 4
 5
@@ -101,16 +103,15 @@ et Supplément 1999 à la Pharmacopoea Helvetica de juin 1999 8
 
 2
 
-Nouvelle teneur selon le ch. I de l'O du 13 déc. 1999 (RO 1999 3598).
+Nouvelle teneur selon le ch. I de l'O du 20 déc. 2000 (RO 2001 134).
+L’original est publié par le Conseil de l’Europe. On peut obtenir l’édition originale française et les traductions allemande et italienne à l’EDMZ, 3003 Berne, aux conditions
+fixées par l’O du 21 déc. 1994 sur les émoluments de l’OCFIM (RS 172.041.11).
 L’original est publié par le Conseil de l’Europe. On peut obtenir l’édition originale
-française et les traductions allemande et italienne à l'EDMZ, 3003 Berne, aux conditions
-fixées par l’O du 21 déc. 1994 sur les émoluments de l'OCFIM (RS 172.041.11).
-L’original est publié par le Conseil de l’Europe. On peut obtenir l’édition originale,
 française et la traduction allemande à l’EDMZ, 3003 Berne, aux conditions fixées par l’O
 du 21 déc. 1994 sur les émoluments de l'OCFIM (RS 172.041.11).
 Est publiée par le Département fédéral de l’intérieur; on peut l’obtenir à l’EDMZ, 3003
-Berne, aux conditions fixées par l’O du 21 déc. 1994 sur les émoluments de l'OCFIM (RS
-172.041.11).
-Est publiée par le Département fédéral de l'intérieur; on peut l'obtenir à l’EDMZ, 3003
-Berne, aux conditions fixées par l'O du 21 déc. 1994 sur les émoluments de l'OCFIM (RS
-172.041.11).
+Berne, aux conditions fixées par l’O du 21 déc. 1994 sur les émoluments de l’OCFIM
+(RS 172.041.11).
+Est publiée par le Département fédéral de l’intérieur; on peut l’obtenir à l’EDMZ, 3003
+Berne, aux conditions fixées par l’O du 21 déc. 1994 sur les émoluments de l’OCFIM
+(RS 172.041.11).
