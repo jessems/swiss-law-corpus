@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/446"
 title: "Verordnung vom 18. Oktober 2000 über Gebühren des Bundesamtes für Landwirtschaft (GebV BLW)"
 short: "GebV BLW"
 lang: "de"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/446/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-446-20010101-de-pdf-a.pdf"
+version: "2001-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/446/20010701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-446-20010701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,12 +16,12 @@ Verordnung
 910.11
 
 (GebV BLW)
-vom 18. Oktober 2000 (Stand am 28. November 2000)
+vom 18. Oktober 2000 (Stand am 8. Mai 2001)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 177 Absatz 1 des Landwirtschaftsgesetzes vom 29. April 19981
-sowie auf Artikel 4 des Bundesgesetzes vom 4. Oktober 19742 über Massnahmen
-zur Verbesserung des Bundeshaushaltes,
+sowie auf Artikel 4 des Bundesgesetzes vom 4. Oktober 19742
+über Massnahmen zur Verbesserung des Bundeshaushaltes,
 verordnet:
 
 1. Abschnitt: Allgemeine Bestimmungen
@@ -43,11 +43,11 @@ Entschädigungen im Verwaltungsverfahren.
 2 Die Gebührenansätze für die Löschung von Einfuhren landwirtschaftlicher Erzeug-
 
 nisse mit Generaleinfuhrbewilligung (GEB) sind im Anhang 7 der Agrareinfuhrverordnung vom 7. Dezember 19985 geregelt.
-3 Diese Verordnung gilt nicht für Dienstleistungen für Dritte, welche deren Ergeb-
+2bis Die Gebühren für Kontrollen im Zusammenhang mit der Ausstellung eines Aus-
 
-nisse gewerblich nutzen wollen. Für solche Dienstleistungen wird ein Entgelt auf
-der Grundlage des Vollkostendeckungsprinzips und nach den Bedingungen des
-Markts vereinbart.
+tauschpflanzenpasses oder eines Pflanzenschutzzeugnisses für die Ausfuhr sowie die
+Gebühren für Pflanzenschutzkontrollen an der Grenze sind in Artikel 48 der Pflanzenschutzverordnung vom 28. Februar 20016 geregelt.7
+3 Diese Verordnung gilt nicht für Dienstleistungen für Dritte, welche deren Ergebnisse gewerblich nutzen wollen. Für solche Dienstleistungen wird ein Entgelt auf
 
 AS 2000 2698
 1
@@ -60,14 +60,21 @@ SR 910.1
 SR 172.041.0
 5
 SR 916.01
+6
+SR 916.20
+7
+Eingefügt durch Art. 51 Ziff. 5 der Pflanzenschutzverordung vom 28. Febr. 2001,
+in Kraft seit 1. Juli 2001(SR 916.20).
 
 1
 
 910.11
 
-Art. 3
-
 Landwirtschaft
+
+der Grundlage des Vollkostendeckungsprinzips und nach den Bedingungen des
+Markts vereinbart.
+Art. 3
 
 Gebührenpflicht
 
@@ -85,8 +92,9 @@ Gebührenfreiheit
 1 Behörden und, im Falle des Gegenrechts, Institutionen des Bundes, der Kantone
 
 und Gemeinden müssen keine Gebühren und Auslagen bezahlen, wenn die Dienstleistung oder Verfügung sie selbst betrifft.
-2 Für Dienstleistungen und Verfügungen des Bundesamtes, welche Finanzhilfen
+2 Für
 
+Dienstleistungen und Verfügungen des Bundesamtes, welche Finanzhilfen
 oder Abgeltungen zum Gegenstand haben, werden keine Gebühren erhoben.
 Art. 5
 
@@ -99,9 +107,9 @@ Stunde berechnet, soweit nicht ein Ansatz im Anhang festgelegt ist.
 
 festgelegt ist, einen ungewöhnlichen Verwaltungsaufwand, werden die Gebühren
 nach Aufwand berechnet.
-3
+3 Das
 
-Das Eidgenössische Volkswirtschaftsdepartement kann Gebührenpositionen im
+Eidgenössische Volkswirtschaftsdepartement kann Gebührenpositionen im
 Anhang ergänzen, streichen oder Gebührenansätze ändern.
 Art. 6
 
@@ -153,8 +161,8 @@ Vorankündigungen von Gebühren und Auslagen
 aussichtliche Gebühren und Auslagen.
 2 Es unterrichtet die gebührenpflichtige Person in jedem Fall, wenn die voraussicht-
 
-liche Gebühr für eine Dienstleistung, die nach Zeitaufwand bemessen wird, 1000
-Franken übersteigt.
+liche Gebühr für eine Dienstleistung, die nach Zeitaufwand bemessen wird,
+1000 Franken übersteigt.
 Art. 10
 
 Vorschuss
@@ -182,6 +190,7 @@ Verjährung
 
 1 Forderungen verjähren fünf Jahre nach Eintritt der Fälligkeit.
 2 Die Verjährung wird durch jede Verwaltungshandlung unterbrochen, mit der die
+
 Forderung geltend gemacht wird.
 
 2. Abschnitt: Schlussbestimmungen
@@ -197,7 +206,7 @@ Folgende Erlasse werden aufgehoben:
 Verordnung vom 17. Juni 19965 über die Gebühren der eidgenössischen
 landwirtschaftlichen Forschungsanstalten
 
-AS 1996 1808
+[AS 1996 1808]
 
 3
 
@@ -225,14 +234,13 @@ Diese Verordnung tritt am 1. Januar 2001 in Kraft.
 
 4
 
-AS 1998 3088
+[AS 1998 3088]
 
 Gebühren des BLW
 
 910.11
 
 Anhang
-(Art. 5)
 
 Gebühren für Dienstleistungen und Verfügungen
 in Anwendung folgender Verordnungen:
@@ -298,7 +306,8 @@ nach Umfang
 3.2
 4
 
-Verordnung des BLW vom 7. Dezember 199810 über die Kontrolle von Traubenmost, Traubensäften und Weinen für die
+Verordnung des BLW vom 7. Dezember 199810 über die
+Kontrolle von Traubenmost, Traubensäften und Weinen für die
 Ausfuhr:
 
 4.1
@@ -373,8 +382,8 @@ b. Klee- und Gräserarten
 
 6
 
-Saat- und Pflanzgut-Verordnung des EVD vom 7. Dezember
-199812:
+Saat- und Pflanzgut-Verordnung des EVD
+vom 7. Dezember 199812:
 
 6.1
 
@@ -412,11 +421,13 @@ Pflanzenschutzmittel-Verordnung vom 23. Juni 199913:
 
 7.1
 
-Grundgebühr für die Behandlung eines Gesuchs für die Bewilligung eines Pflanzenschutzmittels (Art. 4)
+Grundgebühr für die Behandlung eines Gesuchs für die
+Bewilligung eines Pflanzenschutzmittels (Art. 4)
 
 1400
 
-Erteilung einer Zweitbewilligung mit Einwilligung der Inhaberin oder des Inhabers der Erstbewilligung (Art. 14)
+Erteilung einer Zweitbewilligung mit Einwilligung der
+Inhaberin oder des Inhabers der Erstbewilligung (Art. 14)
 
 700
 
@@ -463,7 +474,8 @@ Dünger-Verordnung vom 26. Januar 199414:
 
 8.1
 
-Grundgebühr für die Behandlung eines Gesuchs für die Bewilligung eines Düngers (Art. 11)
+Grundgebühr für die Behandlung eines Gesuchs für die
+Bewilligung eines Düngers (Art. 11)
 
 200
 
@@ -511,13 +523,15 @@ Grundgebühr für die Behandlung eines Gesuchs um die Aufnahme in die GVO-Futter
 
 9.3
 
-Grundgebühr für die Behandlung eines Gesuchs für die Bewilligung eines Futtermittels (Art. 8)
+Grundgebühr für die Behandlung eines Gesuchs für die
+Bewilligung eines Futtermittels (Art. 8)
 
 1400
 
 9.4
 
-Erteilung einer Zweitbewilligung mit Einwilligung der Inhaberin oder des Inhabers der Erstbewilligung (Art. 9)
+Erteilung einer Zweitbewilligung mit Einwilligung der
+Inhaberin oder des Inhabers der Erstbewilligung (Art. 9)
 
 700
 
@@ -542,15 +556,22 @@ bei der Milchproduktion:
 
 10.1
 
-Grundgebühr für die Behandlung eines Gesuchs für die Anerkennung von
-a. chemischen Mitteln für die kombinierte Reinigung und
-Entkeimung (Art. 22 Abs. 1 und 25 Abs. 3)
+Grundgebühr für die Behandlung eines Gesuchs für die
+Anerkennung von
 
 14
 15
 16
 
+a. chemischen Mitteln für die kombinierte Reinigung und
+Entkeimung (Art. 22 Abs. 1 und 25 Abs. 3)
+
 650
+
+b. chemischen Mitteln für die Reinigung (Art. 22 Abs. 1 und
+25 Abs. 3)
+
+500
 
 SR 916.171
 SR 916.307
@@ -565,11 +586,6 @@ Landwirtschaft
 Franken
 
 10.2
-
-b. chemischen Mitteln für die Reinigung (Art. 22 Abs. 1 und
-25 Abs. 3)
-
-500
 
 c. chemischen Mitteln für die Entkeimung (Art. 22 Abs. 1 und
 25 Abs. 3)
@@ -586,7 +602,8 @@ e. Mitteln auf Insektizidbasis für die Fliegenbekämpfung
 
 500
 
-Erteilung einer Zweitanerkennung mit Einwilligung der Inhaberin oder des Inhabers der Erstanerkennung
+Erteilung einer Zweitanerkennung mit Einwilligung der
+Inhaberin oder des Inhabers der Erstanerkennung
 
 330
 
@@ -597,7 +614,8 @@ bei der gewerblichen Milchverarbeitung:
 
 11.1
 
-Grundgebühr für die Behandlung eines Gesuchs für die Anerkennung von
+Grundgebühr für die Behandlung eines Gesuchs für die
+Anerkennung von
 
 11.2
 
@@ -605,7 +623,8 @@ Grundgebühr für die Behandlung eines Gesuchs für die Anerkennung von
 
 8
 
-a. chemischen Mitteln für die kombinierte Reinigung und Entkeimung (Art. 29 Abs. 1, 64 Abs. 1 und 92 Abs. 1)
+a. chemischen Mitteln für die kombinierte Reinigung und
+Entkeimung (Art. 29 Abs. 1, 64 Abs. 1 und 92 Abs. 1)
 
 650
 
@@ -619,7 +638,8 @@ Abs. 1 und 92 Abs. 1)
 
 650
 
-Erteilung einer Zweitanerkennung mit Einwilligung der Inhaberin oder des Inhabers der Erstanerkennung
+Erteilung einer Zweitanerkennung mit Einwilligung der
+Inhaberin oder des Inhabers der Erstanerkennung
 
 330
 
