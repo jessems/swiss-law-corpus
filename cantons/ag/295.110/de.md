@@ -1,0 +1,832 @@
+---
+jurisdiction: "AG"
+number: "295.110"
+title: "Notariatsordnung"
+lang: "de"
+version: "1993-07-01"
+source: "https://www.lexfind.ch/tolv/180/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/35"
+format: "pdf"
+---
+
+295.110
+
+Notariatsordnung
+Vom 28. Dezember 1911
+
+Der Grosse Rat des Kantons Aargau,
+in Vollziehung des § 4 des Einführungsgesetzes vom 27. März 1911 zum
+Schweizerischen Zivilgesetzbuch 1),
+auf den Vorschlag des Regierungsrates,
+beschliesst:
+Erster Abschnitt
+
+Aufsichtsbehörden
+§ 1
+Das Notariat steht unter der Aufsicht des Regierungsrates, der Justizdirektion 2) und der ihr beigegebenen Notariatskommission.
+§ 2
+Die Notariatskommission besteht aus dem Justizdirektor 3) als Präsidenten,
+zwei Mitgliedern des Obergerichts, die es selbst bezeichnet, und vier
+weitern vom Regierungsrat zu ernennenden Mitgliedern, von denen
+wenigstens zwei dem Notariatsstande angehören müssen.
+§ 3
+Soweit der Notar als Parteivertreter in streitigen Rechtssachen handelt, ist
+er der gleichen Aufsicht unterstellt wie der Anwalt.
+
+1) SAR 210.100
+2) Heute: Departement Volkswirtschaft und Inneres
+3) Heute: Vorsteher des Departementes Volkswirtschaft und Inneres
+
+1
+
+295.110
+
+Notariatsordnung
+
+Zweiter Abschnitt
+
+Prüfung und Patentierung
+I. Titel
+
+Voraussetzung und Gegenstand der Prüfung
+A. Für Notare
+§ 4
+Für die Zulassung zur Notariatsprüfung ist erforderlich, dass der Bewerber
+1. handlungsfähig und im Besitze der bürgerlichen Ehren und Rechte
+ist,
+2. wenigstens zwei Klassen einer höheren Mittelschule (Kantonsschule,
+Seminar) mit gutem Erfolg besucht hat,
+3. entweder während ein und eines halben Jahres bei einem praktizierenden Notar und während eines halben Jahres bei einem Grundbuchamte praktische Kenntnisse im Notariatsfache erworben und
+nachher während eines Jahres an einer Rechtsschule Vorlesungen
+gehört hat, oder während vier Jahren bei einem praktizierenden Notar
+und einem Grundbuchamte tätig gewesen ist.
+§ 5
+Die Bewerber werden schriftlich und mündlich geprüft über Zivilrecht,
+Zivilprozess, Schuldbetreibung und Konkurs sowie über die Grundzüge
+des öffentlichen Rechts.
+§ 6
+Bewerber, die das Fürsprecherpatent besitzen, werden zur Notariatsprüfung zugelassen, wenn sie ein Jahr bei einem praktizierenden Notar
+tätig gewesen sind; sie haben nur die schriftliche Prüfung in den praktischen Arbeiten für öffentliche Beurkundung zu bestehen.
+
+B. Für die Urkundsberechtigung der Gemeindeschreiber
+§ 7
+Zur Prüfung für die Urkundsberechtigung der Gemeindeschreiber wird
+zugelassen:
+
+2
+
+Notariatsordnung
+
+295.110
+
+1.
+
+wer handlungsfähig und im Besitze der bürgerlichen Ehren und
+Rechte ist,
+2. die vier Klassen der aargauischen Bezirksschule oder einer andern
+gleichwertigen Schule mit gutem Erfolg besucht und
+3. bei einem Notar oder urkundsberechtigten Gemeindeschreiber eine
+dreijährige Lehrzeit bestanden hat.
+Vorbehalten bleibt die Einrichtung besonderer obligatorischer Fachkurse.
+§ 8
+Die Prüfung ist schriftlich und mündlich und erstreckt sich auf das Zivilrecht, insbesondere Sachenrecht und die öffentliche Beurkundung.
+II. Titel
+
+Entscheid über die Zulassung
+§ 9
+Über die Zulassung entscheidet die Notariatskommission. Gegen ihren
+Entscheid kann beim Regierungsrat Beschwerde geführt werden.
+§ 10
+Ausnahmsweise kann ein Bewerber zu einer Prüfung zugelassen werden,
+wenn er aus besondern Gründen die vorgeschriebene Vorbildung sich
+nicht verschaffen konnte, aber durch seine Begabung und infolge einer
+auf andere Weise erworbenen Ausbildung zu dem Berufe hinreichend
+befähigt erscheint.
+§ 11
+Ein Bewerber kann zu einer Prüfung nicht mehr zugelassen werden, wenn
+er bereits dreimal zurückgewiesen worden ist.
+III. Titel
+
+Durchführung der Prüfung
+§ 12
+1
+Über die Durchführung der Prüfung erlässt der Regierungsrat ein Reglement.
+2
+Für die Abnahme der Prüfung sorgt die Notariatskommission. Sie
+bestellt hierfür aus ihrer Mitte einen Ausschuss und kann überdies weitere
+Fachleute dazu beiziehen.
+3
+
+295.110
+
+Notariatsordnung
+
+§ 13
+Für die Prüfung ist vom Bewerber eine vom Regierungsrate zu bestimmende Gebühr zu entrichten, die vor Antritt der Prüfung an die Justizdirektion 1) bezahlt werden muss.
+§ 14
+Auf Grund der abgelegten Prüfung stellt die Notariatskommission dem
+Regierungsrate ihren Antrag.
+IV. Titel
+
+Patentierung, Kaution und Inpflichtnahme
+§ 15
+1
+Der Regierungsrat entscheidet über die Erteilung oder Verweigerung des
+Patentes.
+2
+Die Erteilung des Patentes ist im Amtsblatt zu veröffentlichen.
+§ 16
+Die Notare haben vor Aushändigung des Patentes eine Kaution im
+Betrage von Fr. 5'000.– bei der Finanzdirektion 2) zu leisten.
+2
+Wer das Patent als urkundsberechtigter Gemeindeschreiber besitzt, hat
+eine Kaution im Betrage von Fr. 3'000.– beim Bezirksamt zu hinterlegen.
+1
+
+§ 17
+Von jeder Leistung der Kaution ist der Justizdirektion 3) Anzeige zu
+machen.
+2
+Die Kaution darf nur mit Einwilligung der Notariatskommission
+zurückgegeben werden.
+3
+Die Kaution dient als Sicherheit für den Schaden, der durch Verschulden
+in der Ausübung des Berufes verursacht worden ist.
+1
+
+§ 18
+Der Notar wird vom Regierungsrate bei der Übergabe des Patentes in
+Pflicht genommen, der urkundsberechtigte Gemeindeschreiber vom
+Bezirksamt, sobald er als Gemeindeschreiber gewählt ist.
+
+1) Heute: Departement Volkswirtschaft und Inneres
+2) Heute: Departement Finanzen und Ressourcen
+3) Heute: Departement Volkswirtschaft und Inneres
+
+4
+
+Notariatsordnung
+
+295.110
+
+Dritter Abschnitt
+
+Ausübung des Berufes
+I. Titel
+
+Zuständigkeit
+A. Notare
+§ 19
+Die Notare sind zuständig:
+1. zur öffentlichen Beurkundung, die vom Gesetz für die Gültigkeit
+eines Rechtsgeschäftes vorgeschrieben oder von den Parteien vereinbart ist,
+2. zu sonstigen Beurkundungen, sofern nicht eine bestimmte Behörde
+oder ein bestimmter Beamter damit betraut ist.
+§ 20
+Die Zuständigkeit erstreckt sich auf das ganze Gebiet des Kantons.
+§ 21
+Seine Befugnisse kann der Notar ausüben, sobald er das Notariatspatent
+erhalten und im Kanton festen Wohnsitz genommen hat.
+
+B. Gemeindeschreiber
+§ 22
+1
+Der Gemeindeschreiber, der das Patent zur öffentlichen Beurkundung
+von Liegenschaftsverträgen besitzt, ist zuständig zur öffentlichen Beurkundung folgender Verträge:
+1. über Veräusserung (Kauf, Tausch, Teilung, Schenkung) und Verpfändung von Liegenschaften,
+2. über Aufhebung oder Abänderung gesetzlicher Eigentumsbeschränkungen,
+3. über Dienstbarkeiten, die der öffentlichen Beurkundung bedürfen.
+2
+Ausgeschlossen sind alle familienrechtlichen Verträge, Erbverträge und
+letztwilligen Verfügungen, auch wenn darin über das Eigentum oder
+beschränkte dingliche Rechte an Liegenschaften verfügt wird.
+
+5
+
+295.110
+
+Notariatsordnung
+
+§ 23
+1
+Seine Zuständigkeit zur öffentlichen Beurkundung erstreckt sich nur auf
+die in seiner Gemeinde gelegenen Liegenschaften.
+2
+Betrifft der nämliche Vertrag Grundstücke, die in verschiedenen
+Gemeinden liegen, so ist der Gemeindeschreiber, in dessen Gemeinde der
+grössere Teil der Grundstücke liegt, auch für die übrigen Grundstücke
+zuständig.
+§ 24
+Die Befugnisse können vom Inhaber des Patentes erst dann und nur so
+lange ausgeübt werden, als er als Gemeindeschreiber gewählt ist.
+II. Titel
+
+Verschiedene Vorschriften
+§ 25
+Wer auf Grund des Patentes den Beruf ausüben will, hat einen amtlichen
+Stempel und ein amtliches Siegel zu führen; die Notariatskommission
+trifft hierüber die nähern Bestimmungen.
+§ 26
+1
+Die Urkundsperson ist verpflichtet, über die ihr in Ausübung ihres
+Berufes anvertrauten Geheimnisse, sowie in den Fällen, in denen es im
+Interesse der Parteien geboten ist, über die Verhandlungen Verschwiegenheit zu bewahren und dafür besorgt zu sein, dass vom Inhalt aller die
+öffentliche Beurkundung betreffenden Akten kein Unberechtigter
+Kenntnis erhält.
+2
+Abschriften darf er nur den Parteien oder ihren Rechtsnachfolgern
+verabfolgen.
+§ 27
+Mit der Ausübung der Urkundsberechtigung sind unvereinbar:
+1. das Wirtschaftsgewerbe sowie der Handel mit geistigen Getränken.
+Den Urkundspersonen ist auch untersagt, das Wirtschaftsgewerbe
+durch die Ehefrau oder durch andere in der Hausgemeinschaft
+lebende Personen betreiben zu lassen,
+2. die dauernde Anstellung im Staatsdienste oder bei einem Geldinstitute,
+3. der gewerbsmässige Betrieb des Wechsel- und Diskontogeschäftes,
+4. Börsenspekulationen.
+6
+
+Notariatsordnung
+
+295.110
+
+III. Titel
+
+Verfahren und Formen
+§ 28
+1
+Für das Verfahren und die Form der öffentlichen Beurkundung sind in
+erster Linie die Vorschriften massgebend, welche die Gesetze darüber
+aufstellen.
+2
+Soweit die Notariatsordnung darüber noch Bestimmungen aufstellt, sind
+sie in dem Sinne massgebend, dass ihre Nichtbefolgung Disziplinarstrafe
+nach sich zieht.
+§ 29
+1
+Der Beurkundende darf nur beurkunden, was er mit seinen eigenen
+Sinnen wahrgenommen hat.
+2
+Findet der Beurkundende, dass das, was von ihm beurkundet werden
+soll, strafrechtlich verboten oder unsittlich oder zivilrechtlich unzulässig
+ist, so soll er die öffentliche Beurkundung verweigern.
+§ 30
+Der Beurkundende soll durch angemessenes Befragen den wahren Willen
+der Parteien erforschen und ihn in der Urkunde vollständig und mit
+unzweideutigen Worten wiedergeben.
+§ 31
+1
+Die Urkundsperson darf zu keiner der Parteien in einem dauernden
+privatrechtlichen Dienstverhältnis stehen.
+2
+Eine Urkundsperson darf nicht handeln in Geschäften, an denen eine
+Aktiengesellschaft, Kommanditaktiengesellschaft, Genossenschaft, ein
+Verein oder eine Stiftung beteiligt ist, deren geschäftsleitenden Verwaltungsbehörde (Bankvorstände usw.) sie angehört.
+§ 32
+1
+Der Beurkundende soll die bei der Beurkundung mitwirkenden Personen
+(Parteien, Zeugen, Übersetzer) über ihre zur Mitwirkung erforderlichen
+Eigenschaften befragen.
+2
+Sie sind verpflichtet, ihm wahrheitsgetreue Angaben zu machen.
+3
+Die Urkundsperson haftet nicht für Schaden, der infolge unrichtiger
+Angaben entsteht.
+
+7
+
+295.110
+
+Notariatsordnung
+
+§ 33
+1
+Bedarf ein Rechtsgeschäft der Zustimmung einer Behörde, so ist der
+beurkundete Vertrag ihr einzureichen und ihre Zustimmung darin einzutragen.
+2
+Bedarf eine Partei für das Rechtsgeschäft der Einwilligung eines Dritten,
+so haben beide bei der Beurkundung als Partei mitzuwirken und kann der
+eine für den andern nicht als Bevollmächtigter handeln.
+§ 34
+Jede öffentliche Urkunde muss ausser dem Inhalt des Rechtsgeschäftes
+enthalten:
+1. die das Rechtsgeschäft benennende Überschrift,
+2. Namen, Geburtsjahr, Beruf, Heimat- und Wohnort und soweit erforderlich weitere kennzeichnende Merkmale der Parteien, ferner die
+deutliche Benennung ihrer Vertreter, der Zeugen und des Übersetzers. Bei mehreren Vornamen ist der Rufname zu unterstreichen,
+3. Ort, Jahr, Monat und Tag, an dem die Urkunde errichtet wird,
+4. die eigenhändige Unterzeichnung der Urkunde durch diejenigen
+Personen, deren Unterschrift erforderlich ist,
+5. Namen und Wohnort des Beurkundenden, sowie dessen Erklärung,
+dass die Urkunde von ihm verfasst und bei deren Errichtung die
+gesetzlichen Vorschriften befolgt worden sind,
+6. seine eigenhändige Unterschrift und
+7. seinen Amtsstempel.
+§ 35
+1
+Die Urkunde muss in dauerhafter, deutlicher Schrift geschrieben sein
+und darf keine Einschaltungen oder Änderungen enthalten.
+2
+Wichtige Zahlen (Kaufsumme, Vermächtnisbetrag u.a.) sind neben der
+Ziffer noch in Worten zu schreiben.
+§ 36
+Sollten nach Abfassung der Urkunde Änderungen, Einschränkungen oder
+Ergänzungen des Inhaltes notwendig werden, so können solche nur am
+Schlusse der Urkunde angebracht werden. Sie sind in gleicher Weise wie
+die Urkunde zu unterzeichnen.
+§ 37
+1
+Wenn eine Urkunde mehrere Bogen oder Blätter umfasst, so sind diese
+mit einer durch Siegel gehaltenen Schnur zu verbinden.
+8
+
+Notariatsordnung
+
+295.110
+
+2
+In gleicher Weise ist eine allfällige Übersetzung der Urkunde mit ihr zu
+verbinden.
+
+§ 38
+1
+Die für das Grundbuchamt bestimmten Verträge sind immer in deutscher
+Sprache zu verfassen, und es ist für sie ein gleichmässiges, von der
+Notariatskommission zu bestimmendes Format zu verwenden.
+2
+Sie müssen in Original dem Grundbuchamt eingereicht werden, ebenso
+alle übrigen für das Grundbuchamt bestimmten Belege.
+3
+Die Anmeldungen zur Eintragung einer Eigentümer- oder Inhabergült
+oder eines Eigentümer- oder Inhaberschuldbriefes erfolgen ausschliesslich
+durch die Urkundspersonen.
+§ 39
+Letztwillige Verfügungen und Erbverträge, die dem Gerichtspräsidenten
+zur Aufbewahrung übergeben werden wollen, sind ihm in Original einzureichen; der Partei ist der dafür vom Gerichtspräsidenten ausgestellte
+Empfangsschein zu verabfolgen.
+§ 40
+Originalurkunden, die nicht einer Behörde eingereicht werden müssen,
+sind den Parteien einzuhändigen oder auf deren Wunsch vom Notar
+aufzubewahren.
+§ 41
+1
+Die Notare haben ein eingebundenes und mit fortlaufender Seitenzahl
+versehenes Protokoll zu führen, in das die von ihnen beurkundeten familienrechtlichen Verträge, letztwilligen Verfügungen und Erbverträge der
+Zeitfolge nach einzutragen sind, mit der Angabe, wem das Original
+eingehändigt worden ist.
+2
+Von den übrigen Verträgen hat der Beurkundende in einem Tagebuch
+die Namen der Parteien, die Art des Vertrages, die Zeit der Beurkundung
+und der Zustellung einzutragen.
+3
+Von jeder Verabfolgung von Abschriften ist im Protokolle oder Tagebuch Vormerkung zu nehmen.
+4
+Die Wechselproteste sind in ein besonderes Register einzutragen.
+§ 42
+1
+Die auf die Beurkundungen sich beziehenden Schriftstücke, die nicht
+einer Behörde oder der Partei selbst verabfolgt werden, sind sorgfältig
+
+9
+
+295.110
+
+Notariatsordnung
+
+aufzubewahren, und zwar vom Notar in seinem Büro, vom Gemeindeschreiber im Archiv der Gemeindekanzlei.
+2
+Beim Tode eines Notars sind die Akten von der Notariatskommission
+einzuziehen, die Akten der Gemeindeschreiber bleiben im Gemeindearchiv.
+
+Vierter Abschnitt
+
+Disziplinarstrafen und Erlöschen des Patentes
+§ 43
+1
+Der Regierungsrat ist berechtigt, nach vorausgegangener Untersuchung
+durch die Notariatskommission einen Notar oder urkundsberechtigten
+Gemeindeschreiber, der den Vorschriften der Notariatsordnung oder
+gesetzlichen Bestimmungen zuwiderhandelt, mit Verweis oder
+Ordnungsbusse bis auf Fr. 200.– zu belegen oder ihn im Berufe vorübergehend bis auf drei Monate einzustellen oder ihm das Patent zu entziehen.
+2
+Er kann das Patent auch entziehen, wenn die Urkundsperson zur Ausübung des Berufes sich als unfähig erweist.
+§ 44
+Das Patent erlischt:
+1. mit dem Verzicht auf dasselbe,
+2. mit dem Verzicht auf das Schweizerbürgerrecht,
+3. mit dem Verlust der bürgerlichen Ehren und Rechte,
+4. mit der Entmündigung,
+5. wenn die mangelhaft oder wertlos gewordene Kaution nicht ersetzt
+wird,
+6. mit dem Entzug durch den Regierungsrat oder durch gerichtliches
+Urteil.
+§ 45
+Die vorübergehende Einstellung und das Erlöschen des Patentes sind im
+Amtsblatte zu veröffentlichen.
+2
+Die Notariatskommission sorgt überdies für die Einziehung der Protokolle, Akten, Stempel und Siegel.
+1
+
+10
+
+Notariatsordnung
+
+295.110
+
+Fünfter Abschnitt
+
+Tarif
+A. Allgemeine Bestimmungen 1)
+§ 46 2)
+1
+Die Urkundspersonen beziehen für die öffentlichen Beurkundungen das Honorar
+in diesem Tarif festgelegte Honorar. Der Tarif darf nach oben nicht
+überschritten werden.
+2
+Die Urkundsperson kann ganz oder teilweise auf das Honorar verzichten, wenn eine gemeinnützige Institution zahlungspflichtig ist.
+§ 46a 3)
+1
+Das Honorar bemisst sich nach dem Wert der Sache, nach Zeitaufwand Bemessung
+oder nach festen Ansätzen.
+2
+Bei der Berechnung des Honorars nach Zeitaufwand gelangt ein Stundenansatz von Fr. 170.– bis Fr. 225.– zur Anwendung. Für die Festlegung
+des Stundenansatzes sind die Bedeutung und die Schwierigkeit der Sache
+sowie die damit verbundene Verantwortung der Urkundsperson
+massgebend.
+3
+Grundsätzlich hat der Kunde das Recht, eine detaillierte Offerte zu
+verlangen. Die Urkundsperson hat eine detaillierte Rechnung auszustellen.
+§ 46b 4)
+1
+Das Honorar ist das Entgelt für die allgemeinen Vorbereitungsarbeiten Gegenstand des
+nach
+(Feststellen der Identität, Erheben der Personalien, Einsichtnahme in die Honorars
+dem Wert der
+Register, Ermitteln des Parteiwillens, Entwerfen und Ausfertigen der Sache
+Originalurkunde), für den eigentlichen Beurkundungsakt, die Ausfertigung und Beglaubigung der notwendigen Kopien sowie die Grundbuchanmeldung.
+
+1) Fassung gemäss Dekret vom 16. März 1993, in Kraft seit 1. Juli 1993 (AGS
+
+Bd. 14 S. 299).
+2) Eingefügt durch Dekret vom 16. März 1993, in Kraft seit 1. Juli 1993 (AGS
+
+Bd. 14 S. 299).
+3) Eingefügt durch Dekret vom 16. März 1993, in Kraft seit 1. Juli 1993 (AGS
+
+Bd. 14 S. 299).
+4) Eingefügt durch Dekret vom 16. März 1993, in Kraft seit 1. Juli 1993 (AGS
+
+Bd. 14 S. 299).
+
+11
+
+295.110
+
+Notariatsordnung
+
+Im Honorar nicht inbegriffen ist das Entgelt für zusätzliche Vorbereitungsarbeiten wie Dienstbarkeitsbereinigungen, Pfandentlassungen,
+Nachgangserklärungen, Verfassen von Nutzungs- und Verwaltungsordnungen für Stockwerk- oder Miteigentümergemeinschaften, Ausarbeiten von Gesellschaftsstatuten oder allgemeinen Sacheinlageverträgen usw.
+sowie für die Einholung von Genehmigungen und für Nachbeurkundungen.
+
+2
+
+Auslagen
+
+Verletzung
+des Tarifs
+
+Anpassung an
+die Teuerung
+
+§ 46c 1)
+Ausser dem Honorar hat die Urkundsperson Anspruch auf den Ersatz der
+notwendigen Auslagen (Reisespesen, Porti, Telefon-, Telegramm-, Telexund Telefaxgebühren, Kopien usw.).
+2
+Die Entschädigung für Fahrten entspricht derjenigen der Staatsbeamten
+für Dienstreisen mit dem privaten Motorfahrzeug.
+3
+Die Entschädigung für eine kopierte Seite beträgt Fr. –.45.
+1
+
+§ 46d 2)
+Urkundspersonen, die den Tarif nicht einhalten, unterliegen den in § 43
+der Notariatsordnung vorgesehenen Disziplinarstrafen.
+§ 46e 3)
+Der Regierungsrat kann alle frankenmässig festgesetzten Beträge einschliesslich der Fixbeträge durch Verordnung um rund 10 % erhöhen,
+sobald die Teuerung gegenüber der letzten Anpassung 10 % ausmacht.
+Massgebend ist der Landesindex der Konsumentenpreise gemäss Bundesamt für Statistik. Ausgangspunkt ist der Indexstand per Inkrafttreten.
+
+1) Eingefügt durch Dekret vom 16. März 1993, in Kraft seit 1. Juli 1993 (AGS
+
+Bd. 14 S. 299).
+2) Eingefügt durch Dekret vom 16. März 1993, in Kraft seit 1. Juli 1993 (AGS
+
+Bd. 14 S. 299).
+3) Eingefügt durch Dekret vom 16. März 1993, in Kraft seit 1. Juli 1993 (AGS
+
+Bd. 14 S. 299).
+
+12
+
+Notariatsordnung
+
+295.110
+
+B. Honorar für Beurkundungen 1)
+§ 47 2)
+1
+Das Honorar für die Beurkundung von Verträgen zur Übertragung von Handänderung
+Grundstücken und für die Erstellung von Steigerungsprotokollen richtet von
+Grundstücken,
+sich nach dem Vertragswert und beträgt:
+Begründung von
+Stockwerk4‰
+von den ersten Fr. 600'000.–,
+mindestens Fr. 300.– eigentum sowie
+von
+plus 2 ‰
+von Fr. 600'001.– bis Fr. 3'000'000.–
+selbstständigen
+und dauernden
+plus 1 ‰
+von Fr. 3'000'001.– bis Fr. 15 Mio.
+Baurechten
+plus 0,5 ‰ vom Mehrbetrag über Fr. 15 Mio.
+2
+Wird keine Vertragssumme genannt oder liegt diese wesentlich unter
+dem Wert der Sache, ist der massgebliche Wert gemäss § 8 Abs. 2 des
+Gesetzes über die Grundbuchabgaben vom 7. Mai 1980 3) zu berechnen.
+3
+Bei der Begründung von Stockwerkeigentum sowie von selbstständigen
+und dauernden Baurechten berechnet sich das Honorar nach den vorstehenden Ansätzen. Dabei sind der Verkehrswert des Bodens und der
+Errichtungswert des erstellten oder zu erstellenden Gebäudes massgebend.
+4
+Die Summen, von denen das Honorar berechnet wird, sind auf jeweils
+Fr. 1'000.– auf- oder abzurunden.
+§ 47a 4)
+1
+Das Honorar für die Beurkundung eines Vorvertrages richtet sich nach Vorvertrag,
+demjenigen für den Hauptvertrag. Wird dieser von der gleichen limitiertes
+Vorkaufsrecht,
+Urkundsperson beurkundet, so beträgt das Honorar für den Hauptvertrag Kaufs- und
+Rückkaufsrecht
+die Hälfte.
+2
+Bei der Begründung oder Übertragung eines limitierten Vorkaufsrechts,
+Kaufs- und Rückkaufsrechts bemisst sich das Honorar nach den Ansätzen
+von § 47. Erfolgt die Begründung oder Übertragung eines limitierten
+Vorkaufsrechts, Kaufs- oder Rückkaufsrechts im Zusammenhang mit
+einem Handänderungsvertrag, beträgt das Honorar die Hälfte der Ansätze
+von § 47.
+
+1) Fassung gemäss Dekret vom 16. März 1993, in Kraft seit 1. Juli 1993 (AGS
+
+Bd. 14 S. 299).
+2) Fassung gemäss Dekret vom 16. März 1993, in Kraft seit 1. Juli 1993 (AGS
+
+Bd. 14 S. 299).
+3) SAR 725.100
+4) Eingefügt durch Dekret vom 16. März 1993, in Kraft seit 1. Juli 1993 (AGS
+
+Bd. 14 S. 299).
+
+13
+
+295.110
+
+Pfandverträge
+
+Übrige sachenrechtliche
+Urkunden
+
+Eheverträge;
+Verfügungen von
+Todes wegen;
+Inventar
+
+Gesellschaften
+
+Notariatsordnung
+
+§ 47b 1)
+1
+Das Honorar für die Beurkundung von Grundpfandverträgen und für die
+Errichtung oder Erhöhung von Eigentümer- und Inhaberschuldbriefen
+richtet sich nach der Pfandsumme und beträgt zwei Drittel der Ansätze
+von § 47, mindestens Fr. 200.–.
+2
+Werden in der gleichen öffentlichen Urkunde mehrere Pfandrechte
+errichtet, berechnet sich das Honorar vom Gesamtbetrag der Pfandsummen.
+3
+Das Honorar für die Rangänderungsurkunden, Teilung und Umwandlung
+von Schuldbriefen und dergleichen bemisst sich nach dem Zeitaufwand.
+§ 47c 2)
+Das Honorar für übrige sachenrechtliche Urkunden wie Parzellierungen,
+die Begründung von Dienstbarkeiten, Grundlasten, An- und Vormerkungen, bemisst sich nach dem Zeitaufwand.
+§ 47d 3)
+1
+Das Honorar für Eheverträge, letztwillige Verfügungen, Erbverträge und
+die Errichtung eines Inventars berechnet sich nach Zeitaufwand.
+2
+Bei Grundstückübertragungen durch Ehevertrag gilt § 47 in Verbindung
+mit § 46b.
+§ 47e 4)
+1
+Das Honorar für die Beurkundung der Gründung einer Aktiengesellschaft oder Gesellschaft mit beschränkter Haftung richtet sich nach dem
+Gesellschaftskapital und beträgt:
+4‰
+von den ersten Fr. 200'000.–,
+mindestens Fr. 400.–
+plus 2,5 ‰ von Fr. 200'001.– bis Fr. 500'000.–
+plus 1 ‰
+von Fr. 500'001.– bis Fr. 2'000'000.–
+plus 0,5 ‰ vom Mehrbetrag über Fr. 2'000'000.–.
+2
+Bei Kapitalerhöhungen oder -herabsetzungen gelangen die gleichen
+Ansätze für den Betrag der Erhöhung oder Herabsetzung zur Anwendung.
+
+1) Eingefügt durch Dekret vom 16. März 1993, in Kraft seit 1. Juli 1993 (AGS
+
+Bd. 14 S. 299).
+2) Eingefügt durch Dekret vom 16. März 1993, in Kraft seit 1. Juli 1993 (AGS
+
+Bd. 14 S. 299).
+3) Eingefügt durch Dekret vom 16. März 1993, in Kraft seit 1. Juli 1993 (AGS
+
+Bd. 14 S. 299).
+4) Eingefügt durch Dekret vom 16. März 1993, in Kraft seit 1. Juli 1993 (AGS
+
+Bd. 14 S. 299).
+
+14
+
+Notariatsordnung
+
+295.110
+
+Bei Herabsetzungen mit gleichzeitiger Wiedererhöhung des Kapitals wird
+je die Hälfte nach den vorstehenden Ansätzen berechnet.
+3
+Bei einer Fusion wird das Honorar nach den vorstehenden Ansätzen von
+der Differenz zwischen dem neuen und dem bisherigen Grundkapital
+berechnet. Findet keine Veränderung des Grundkapitals statt, berechnet
+sich das Honorar nach Zeitaufwand.
+§ 47f 1)
+Das Honorar für die Errichtung einer Stiftung berechnet sich nach Zeit- Stiftungen
+aufwand.
+§ 47g 2)
+Das Honorar für die Abtretung eines Gesellschaftsanteils einer Gesell- Abtretung eines
+schaft mit beschränkter Haftung berechnet sich nach den Ansätzen von Gesellschaftsanteils einer
+§ 47e. Massgebend ist das übertragene Kapital bzw. die Gegenleistung, GmbH
+wenn diese höher ist.
+2
+Wird nur die Verpflichtung beurkundet oder eine beurkundete Verpflichtung vollzogen, beträgt das Honorar die Hälfte.
+1
+
+§ 47h 3)
+Das Honorar für übrige gesellschaftsrechtliche Urkunden wie Statu- Übrige geselltenänderungen, Änderungen von Stiftungsurkunden, Feststellungen usw. schaftsrechtliche
+Urkunden
+berechnet sich nach Zeitaufwand.
+§ 47i 4)
+Das Honorar für einen Wechselprotest beträgt 1 ‰ der Wechselsumme, Wechselprotest
+mindestens Fr. 100.–.
+§ 47k 5)
+Bei der Errichtung eines Verpfründungsvertrages ist das Honorar vom VerpfründungsVermögenswert nach den Ansätzen von § 47 zu berechnen, wenn Grund- vertrag
+1) Eingefügt durch Dekret vom 16. März 1993, in Kraft seit 1. Juli 1993 (AGS
+
+Bd. 14 S. 299).
+2) Eingefügt durch Dekret vom 16. März 1993, in Kraft seit 1. Juli 1993 (AGS
+
+Bd. 14 S. 299).
+3) Eingefügt durch Dekret vom 16. März 1993, in Kraft seit 1. Juli 1993 (AGS
+
+Bd. 14 S. 299).
+4) Eingefügt durch Dekret vom 16. März 1993, in Kraft seit 1. Juli 1993 (AGS
+
+Bd. 14 S. 299).
+5) Eingefügt durch Dekret vom 16. März 1993, in Kraft seit 1. Juli 1993 (AGS
+
+Bd. 14 S. 299).
+
+15
+
+295.110
+
+Notariatsordnung
+
+stücke übertragen werden. Bei Verpfründungen ohne Grundstückübertragungen bemisst sich das Honorar nach dem Zeitaufwand.
+
+Bürgschaft
+
+§ 47l 1)
+Bei der Beurkundung von Bürgschaften beträgt das Honorar 1 ‰ der
+Haftungssummen, mindestens Fr. 100.–.
+
+Andere
+Beurkundungen
+
+§ 47m 2)
+Bei der Beurkundung von beurkundungsbedürftigen Geschäften, für die
+keine besondere Tarifposition besteht, ist das Honorar nach Zeitaufwand
+zu berechnen.
+
+C. Honorar für Beglaubigungen 3)
+
+Unterschriften
+
+Kopien und
+Auszüge
+
+§ 47n 4)
+1
+Das Honorar für die Beglaubigung einer Unterschrift beträgt Fr. 20.–.
+2
+Bei gleichzeitiger Beglaubigung mehrerer Unterschriften auf dem gleichen Schriftstück beträgt das Honorar Fr. 20.– für die erste und Fr. 5.– für
+jede weitere Unterschrift.
+§ 47o 5)
+1
+Bei der Beglaubigung von Kopien (Abschriften, Fotokopien, Durchschlagskopien usw.) oder Auszügen (Buch-, Protokollauszügen usw.)
+beträgt das Honorar Fr. 10.– für die erste und Fr. 2.– für jede weitere
+Seite.
+2
+Bei der Beglaubigung von selbst verfassten Urkunden beträgt das
+Honorar Fr. 1.– pro Seite.
+
+1) Eingefügt durch Dekret vom 16. März 1993, in Kraft seit 1. Juli 1993 (AGS
+
+Bd. 14 S. 299).
+2) Eingefügt durch Dekret vom 16. März 1993, in Kraft seit 1. Juli 1993 (AGS
+
+Bd. 14 S. 299).
+3) Fassung gemäss Dekret vom 16. März 1993, in Kraft seit 1. Juli 1993 (AGS
+
+Bd. 14 S. 299).
+4) Eingefügt durch Dekret vom 16. März 1993, in Kraft seit 1. Juli 1993 (AGS
+
+Bd. 14 S. 299).
+5) Eingefügt durch Dekret vom 16. März 1993, in Kraft seit 1. Juli 1993 (AGS
+
+Bd. 14 S. 299).
+
+16
+
+Notariatsordnung
+
+295.110
+
+D. Amtliche Festsetzung der Entschädigung der
+Urkundsperson 1)
+§ 48 2)
+1
+Ist die Höhe der Entschädigung streitig, können die Urkundsperson oder Verfahren
+die Klientschaft die Notariatskommission um deren amtliche Festsetzung
+ersuchen.
+2
+Die Parteien können den Entscheid der Notariatskommission innert
+20 Tagen an den Regierungsrat weiterziehen, welcher endgültig entscheidet.
+3
+Im Übrigen richtet sich das Verfahren nach dem Gesetz über die Verwaltungsrechtspflege vom 9. Juli 1968 3).
+§ 48a 4)
+1
+Die Klientschaft hat das Gesuch um Festsetzung der Entschädigung Einleitung des
+Verfahrens
+innert dreissig Tagen seit Erhalt der Rechnung einzureichen.
+Hat sie die Rechnung vorbehaltlos bezahlt, kann sie die amtliche Festsetzung nicht mehr verlangen.
+2
+Die Urkundsperson kann die amtliche Festsetzung jederzeit unter Vorlage ihrer Rechnung verlangen, wenn die Klientschaft die Höhe der
+Rechnung ganz oder teilweise bestreitet.
+
+Übergangs- und Schlussbestimmungen
+§ 49
+Diese Verordnung tritt mit 1. Januar 1912 in Kraft.
+§ 50
+Die vor ihrem Erlass erteilten Notariatspatente und die auf Grund des
+§ 160 des Einführungsgesetzes erteilten Patente für Beurkundung von
+Liegenschaftsverträgen werden den in dieser Verordnung vorgesehenen
+Patenten gleichgestellt.
+
+1) Fassung gemäss Dekret vom 16. März 1993, in Kraft seit 1. Juli 1993 (AGS
+
+Bd. 14 S. 299).
+2) Fassung gemäss Dekret vom 16. März 1993, in Kraft seit 1. Juli 1993 (AGS
+
+Bd. 14 S. 299).
+3) SAR 271.100
+4) Eingefügt durch Dekret vom 16. März 1993, in Kraft seit 1. Juli 1993 (AGS
+
+Bd. 14 S. 299).
+
+17
+
+295.110
+
+Notariatsordnung
+
+§ 51
+Die vom Obergericht vor Inkrafttreten dieser Verordnung gewährten
+Zulassungen zur Notariatsprüfung bleiben anerkannt; jedoch findet die
+Durchführung der Prüfung nach den neuen Vorschriften statt.
+§ 52
+Der Regierungsrat ist mit dem weiteren Vollzug der Verordnung beauftragt.
+
+18
