@@ -4,8 +4,8 @@ sr: "910.181"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519"
 title: "Verordnung des WBF vom 22. September 1997 über die biologische Landwirtschaft"
 lang: "de"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2519_2519_2519-20010101-de-pdf-a.pdf"
+version: "2001-03-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519/20010315/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2519_2519_2519-20010315-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des EVD
 
 910.181
 
-vom 22. September 1997 (Stand am 6. Februar 2001)
+vom 22. September 1997 (Stand am 13. März 2001)
 
 Das Eidgenössische Volkswirtschaftsdepartement,
 gestützt auf die Artikel 11 Absatz 2, 12 Absatz 2, 18 Buchstaben b, c und d und 23
@@ -107,7 +107,7 @@ SR 916.307.1
 Eingefügt durch Ziff. I der V des EVD vom 23. Aug. 2000, in Kraft seit 1. Jan. 2001 (AS
 2000 2508).
 
-Biologische – V des EVD
+Biologische Landwirtschaft – V des EVD
 
 910.181
 
@@ -232,7 +232,7 @@ Rodentizide
 
 910.181
 
-Biologische – V des EVD
+Biologische Landwirtschaft – V des EVD
 
 Anhang 28
 (Art. 2)
@@ -266,30 +266,22 @@ Calciumcarbonat natürlichen Ursprungs (z. B. Kreide, Mergel, Kalksteinmehl, Alg
 usw.)
 Calcium- und Magnesiumcarbonat
 (z. B. Magnesiumkalk, Magnesiumkalksteinmehl, Dolomit usw.)
+
 8
+
 9
 
-Bereinigt gemäss Ziff. I der V des EVD vom 7. Dez. 1998 (AS 1999 292) und I Abs. 1
-der V des EVD vom 14. Dez. 2000 (AS 2001 252).
-Die Bestimmungen der Stoffverordnung vom 9. Juni 1986 (SR 814.013), der DüngerVerordnung vom 26. Jan. 1994 (SR 916.171) und der Düngerbuch-Verordnung vom
-8. Mai 1995 (SR 916.171.1) bleiben vorbehalten. Als Dünger und diesen gleichgestellte
-Erzeugnisse gelten nach der Dünger-Verordnung: Dünger, Zusätze zu Düngern, Kompostierungsmittel, Bodenverbesserungsmittel, Kulturen von Mikroorganismen zur Behandlung von Böden, Saatgut oder Pflanzen sowie Mittel zur Beeinflussung biologischer
-Vorgänge im Boden.
+Bereinigt gemäss Ziff. I der V des EVD vom 7. Dez. 1998 (AS 1999 292), I Abs. 1 der V
+des EVD vom 14. Dez. 2000 (AS 2001 252) und Art. 9 der Düngerbuch-Verordnung des
+EVD vom 28. Febr. 2001(SR 916.171.1).
+Die Bestimmungen der Stoffverordnung vom 9. Juni 1986 (SR 814.013), der DüngerVerordnung vom 10. Jan. 2001 (SR 916.171) und der Düngerbuch-Verordnung vom 28.
+Febr. 2001 (SR 916.171.1) bleiben vorbehalten.
 
 5
 
 910.181
 
 Bezeichnung
-
-*
-
-Landwirtschaft
-
-Beschreibung; Anforderungen an die Zusammensetzung;
-Verwendungsvorschriften
-
-Bei nachgewiesenem Bedarf
 
 Industriekalk aus der Zuckerproduktion (Ricokalk)*
 Magnesiumsulfat (z. B. Kieserit)*
@@ -301,6 +293,11 @@ Aufbereitete Tonmineralien
 (z. B. Perlit, Vermiculit usw.)
 Gesteinsmehle (z. B. Quarzmehl,
 Basaltmehl, Tonerdemehl usw.)
+
+Landwirtschaft
+
+Beschreibung; Anforderungen an die Zusammensetzung;
+Verwendungsvorschriften
 
 Ausschliesslich natürlichen Ursprungs.
 Blattbehandlung bei nachgewiesenem
@@ -335,34 +332,27 @@ nach dieser Liste zulässigen Stoffen bestehen und muss kompostiert werden.
 Exkremente von Würmern (Wurmkompost) und Insekten
 Guano*
 Pflanzenkompost*
-*
 
 6
 
-Bei nachgewiesenem Bedarf
-
 910.181
 
-Biologische – V des EVD
+Biologische Landwirtschaft – V des EVD
 
 Bezeichnung
 
-**
-
-Nachweisgrenze
-
 Folgende Produkte oder Nebenprodukte tierischen Ursprungs*:
-– Blutmehl
-– Knochenmehl
-– Fleischmehl
-– Hufmehl
-– Hornmehl
-– Knochenkohle
+– Blutmehl***
+– Knochenmehl***
+– Fleischmehl***
+– Hufmehl***
+– Hornmehl***
+– Knochenkohle***
 – Fischmehl
 – Federn- und Haarmehl
 – Wolle
 – Walkhaare (Filzherstellung),
-Fellteile (Ledermehl)
+– Fellteile (Ledermehl)
 – Haare und Borsten
 – Milcherzeugnisse
 Produkte und Nebenprodukte pflanzlichen Ursprungs wie z. B.:
@@ -377,12 +367,11 @@ Algen und Algenerzeugnisse*
 
 Rindenkompost
 Holzasche
-*
 
 Beschreibung; Anforderungen an die Zusammensetzung;
 Verwendungsvorschriften
 
-Maximale Konzentration in mg/kg Trockensubstanz von Chrom (VI): 0**.
+Maximale Konzentration in mg/kg Trockensubstanz von Chrom (VI): 0**
 
 Schweizer Herkunft, keine Ammoniakschlempe
 Ausschliesslich und auf direktem Weg
@@ -407,22 +396,16 @@ wurde.
 Von Holz, das nicht chemisch behandelt
 wurde.
 
-Bei nachgewiesenem Bedarf
-
 7
 
 910.181
 
 Bezeichnung
 
-**
-
 Landwirtschaft
 
 Beschreibung; Anforderungen an die Zusammensetzung;
 Verwendungsvorschriften
-
-Nachweisgrenze
 
 Pflanzliche Extrakte und Präparate
 wie Aufgüsse und Tee
@@ -435,11 +418,24 @@ Keine gentechnisch veränderten MikroBakterien)*
 organismen.
 3. Substrate
 Substrate
+
 *
+
+Bei nachgewiesenem Bedarf
+
+**
+
+Nachweisgrenze
 
 Torfanteil max. 70 Vol. %.
 
-Bei nachgewiesenem Bedarf
+*** nur Produkte, die nach Artikel 11 der Dünger-Verordnung bewilligt sind
+
+8
+
+Biologische Landwirtschaft – V des EVD
+
+910.181
 
 4. Substrate für die Pilzproduktion
 Für die Pilzerzeugung dürfen Substrate verwendet werden, sofern sich diese ausschliesslich aus folgenden Bestandteilen zusammensetzen:
@@ -454,37 +450,29 @@ Anteil von 25 Prozent des Gewichts
 aller Substratbestandteile***, sofern
 dieselben Substrate aus Biobetrieben
 nicht verfügbar sind und sofern der
-Bedarf
-von der Zertifizierungsstelle anerkannt ist:
+Bedarf von der Zertifizierungsstelle
+anerkannt ist:
 Gemisch aus tierischen Exkrementen und
 Stallmist
 pflanzlichem Material (Einstreu). Tierarten müssen angegeben werden.
 Getrockneter Stallmist und
-8
-
 Tierarten müssen angegeben werden.
-
-Biologische – V des EVD
-
-910.181
-
 getrockneter Geflügelmist
 Kompost aus tierischen Exkrementen, Tierarten müssen angegeben werden.
 einschliesslich Geflügelmist und
 kompostierter Stallmist
-Verwendung nach kontrollierter FerFlüssige tierische Exkremente
-(Gülle, Jauche)
+Flüssige tierische Exkremente
+Verwendung nach kontrollierter Fer(Gülle, Jauche)
 mentation und/oder geeigneter Verdünnung.
-***
-
-Berechnet ohne Deckkmaterial, vor der Kompostierung und dem Zusatz von Wasser
-
 4.3 Weitere Erzeugnisse landwirtAus Biobetrieben.
 schaftlichen Ursprungs (z.B. Stroh)
 4.4 Torf, Holz
 Nicht chemisch behandelt.
 4.5 Erzeugnisse mineralischen Ursprungs Gemäss Ziffer 2.1 dieses Anhangs.
 4.6 Wasser, Erde
+
+*** Berechnet ohne Deckmaterial, vor der Kompostierung und dem Zusatz von
+Wasser
 
 9
 
@@ -550,7 +538,7 @@ gemäss Ziff. I Abs. 2 der V des EVD vom 14. Dez. 2000 (AS 2001 252).
 
 910.181
 
-Biologische – V des EVD
+Biologische Landwirtschaft – V des EVD
 
 Bezeichnung
 
@@ -730,7 +718,7 @@ SR 817.02
 
 910.181
 
-Biologische – V des EVD
+Biologische Landwirtschaft – V des EVD
 
 A.5. Aminosäuren und sonstige stickstoffhaltige Verbindungen
 Diese Stoffe sind insoweit zulässig, als ihre Verwendung in den sie enthaltenden
@@ -865,7 +853,7 @@ Farbstoffe verwendet werden.
 
 14
 
-Biologische – V des EVD
+Biologische Landwirtschaft – V des EVD
 
 910.181
 
@@ -958,7 +946,7 @@ Raps (Brassica napus, rapa)
 
 16
 
-Biologische – V des EVD
+Biologische Landwirtschaft – V des EVD
 
 910.181
 
@@ -1028,7 +1016,7 @@ a. aus der Schweiz; oder
 
 Fassung gemäss Ziff. I Abs. 3 der V des EVD vom 14. Dez. 2000 (AS 2001 252).
 
-Biologische – V des EVD
+Biologische Landwirtschaft – V des EVD
 
 b.
 
@@ -1116,6 +1104,9 @@ Laufhöfe und Aussenklimabereiche sind so einzurichten und zu betreiben,
 dass die Umwelt, namentlich die ober- und unterirdischen Gewässer, nicht
 gefährdet werden.
 
+12
+
+Säugetiere
 1.
 
 Die Haltung von Kälbern, Lämmern und Ziegen in Einzelboxen ist nicht
@@ -1129,31 +1120,26 @@ der Säugeperiode. Ferkel dürfen nicht in Flatdecks- oder Ferkelkäfigen gehalt
 vorhanden sein. Zum Wühlen können verschiedene Materialien verwendet
 werden.
 
-1.
-
-Die Stallungen für Geflügel müssen folgende Mindestanforderungen erfüllen:
-a. Mindestens ein Drittel der Bodenfläche (begehbare Fläche) muss eine
-feste Konstruktion sein, d.h. darf nicht aus Spalten- oder Gitterkonstruktionen bestehen. Sie muss mit ausreichend Streumaterial bedeckt
-sein;
-
-12
-
-Säugetiere
-
 13
+
+Geflügel
+1.
 
 15
 16
 
 20
 
-Geflügel
+Die Stallungen für Geflügel müssen folgende Mindestanforderungen erfüllen:
+a. Mindestens ein Drittel der Bodenfläche (begehbare Fläche) muss eine
+feste Konstruktion sein, d.h. darf nicht aus Spalten- oder Gitterkonstruktionen bestehen. Sie muss mit ausreichend Streumaterial bedeckt
+sein;
 
 Eingefügt durch Ziff. II der V des EVD vom 23. Aug. 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 2508).
 SR 910.132.5
 
-Biologische – V des EVD
+Biologische Landwirtschaft – V des EVD
 
 b.
 c.
@@ -1263,7 +1249,7 @@ Landwirtschaft
 
 910.181
 
-Biologische – V des EVD
+Biologische Landwirtschaft – V des EVD
 
 Anhang 617
 (Art. 4a Abs. 2)
@@ -1381,7 +1367,7 @@ SR 910.132.5
 
 910.181
 
-Biologische – V des EVD
+Biologische Landwirtschaft – V des EVD
 
 Anhang 720
 (Art. 4b)
@@ -1446,13 +1432,15 @@ SR 817.02
 
 910.181
 
-2
-21
-
 Landwirtschaft
+
+2
 
 Allgemeine Kriterien für die Beurteilung von Zusatzstoffen
 (FMBV Anh. 2)
+
+21
+
 Die Zusatzstoffe sind naturbelassen
 oder möglichst naturnah
 
@@ -1503,12 +1491,6 @@ Erlaubt sind Bakterien, die Milch-,
 Essig-, Ameisen- und Propionsäure
 bilden
 
-26
-
-910.181
-
-Biologische – V des EVD
-
 34
 
 Erlauben generell schwierige
@@ -1516,6 +1498,15 @@ Wetterverhältnisse keine guten
 Gärqualitäten, ist der Einsatz von
 Ameisen-, Essig-, Propion- und
 Milchsäure erlaubt
+
+26
+
+Muss jeweils von der Kontrollinstanz
+bewilligt werden
+
+910.181
+
+Biologische Landwirtschaft – V des EVD
 
 4
 
@@ -1526,9 +1517,6 @@ und Einzelfuttermittel (FMBV Anh. 1 Teile 1 - 4)
 
 FMBV Anhang. 1 Teil 1:
 Einzelfuttermittel und Ausgangsprodukte
-
-Muss jeweils von der Kontrollinstanz
-bewilligt werden
 
 411 Abschnitt 1:
 Getreidekörner sowie deren
@@ -1585,14 +1573,6 @@ analoge Produkte
 FMBV Anhang 1 Teil 4:
 Nichtproteinhaltige Stickstoffverbindungen (NPN-Verbindungen)
 
-Verboten
-
-27
-
-910.181
-
-Landwirtschaft
-
 5
 
 Spezielle Bestimmungen für die Beurteilung von Zusatzstoffen
@@ -1609,6 +1589,16 @@ FMBV Anhang 2 Abschnitt B:
 Nur natürliche Quellen erlaubt
 Aromastoffe und Appetit anregende
 Stoffe
+
+Verboten
+
+Nur natürliche Quellen erlaubt
+
+27
+
+910.181
+
+Landwirtschaft
 
 53
 
@@ -1658,9 +1648,7 @@ Nur natürliche Quellen erlaubt
 
 28
 
-Nur natürliche Quellen erlaubt
-
-Biologische – V des EVD
+Biologische Landwirtschaft – V des EVD
 
 910.181
 

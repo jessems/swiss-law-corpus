@@ -4,8 +4,8 @@ sr: "910.181"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519"
 title: "Ordinanza del DEFR del 22 settembre 1997 sull'agricoltura biologica"
 lang: "it"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519/20010101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2519_2519_2519-20010101-it-pdf-a.pdf"
+version: "2001-03-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519/20010315/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2519_2519_2519-20010315-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sull’agricoltura biologica
 
 910.181
 
-del 22 settembre 1997 (Stato 6 febbraio 2001)
+del 22 settembre 1997 (Stato 13 marzo 2001)
 
 Il Dipartimento federale dell’economia,
 visti gli articoli 11 capoverso 2, 12 capoverso 2, 18 lettere b, c e d e 23
@@ -40,9 +40,8 @@ Ingredienti e sostanze ausiliarie per la lavorazione
 
 1 Gli ingredienti (derrate alimentari e additivi) e le sostanze ausiliarie per la lavora-
 
-zione elencati nell’allegato 3 sono autorizzati nella preparazione delle derrate alimentari menzionate nell’articolo 1 dell’ordinanza del 22 settembre 19973
-sull’agricoltura biologica. Sono fatte salve le disposizioni della legislazione relativa
-alle derrate alimentari.
+zione elencati nell’allegato 3 sono autorizzati nella preparazione delle derrate alimentari menzionate nell’articolo 1 dell’ordinanza del 22 settembre 19973 sull’agricoltura biologica. Sono fatte salve le disposizioni della legislazione relativa alle
+derrate alimentari.
 2 Le disposizioni generali della legislazione relativa alle derrate alimentari sono ap-
 
 plicabili alla preparazione del vino.
@@ -266,26 +265,30 @@ di magnesio*
 
 Solfato di potassio*
 
+Prodotto con sale grezzo di potassa.
+Da utilizzare soltanto dopo che sia stata messa in evidenza una carenza di
+potassio sulla base di campioni di terreno
+Prodotto con sale grezzo di potassa.
+Da utilizzare soltanto dopo che sia stata messa in evidenza una carenza di
+potassio sulla base di campioni di terreno
+
+Carbonato di calcio di origine naturale
+(p.es. creta, marna, calcare macinato, alghe
+calcaree, creta fosfatica ecc.)
 *
+
 9
+
 10
 
-Prodotto con sale grezzo di potassa.
-Da utilizzare soltanto dopo che sia stata messa in evidenza una carenza di
-potassio sulla base di campioni di terreno
-Prodotto con sale grezzo di potassa.
-Da utilizzare soltanto dopo che sia stata messa in evidenza una carenza di
-potassio sulla base di campioni di terreno
-
 Da utilizzare in caso di bisogno comprovato
-Aggiornato dal n. I dell’O del DFE del 7 dic. 1998 (RU 1999 292) e dal n. I cpv. 1 dell’O
-del DFE del 14 dic. 2000 (RU 2001 252).
+
+Aggiornato dal n. I dell’O del DFE del 7 dic. 1998 (RU 1999 292), dal n. I cpv. 1 dell’O
+del DFE del 14 dic. 2000 (RU 2001 252) e dall’art. 9 dell'O del DFE del 28 feb. 2001 sul
+libro dei concimi (RS 916.171.1).
 Sono salve le disposizioni dell’O del 9 giu. 1986 sulle sostanze (RS 814.013, dell’O del
-26 gen. 1994 sui concimi (RS 916.171) e dell’O dell’8 mag. 1995 sul libro dei fertilizzanti (RS 916.171.1). In virtù dell’ordinanza sui concimi, per concimi e prodotti ad essi
-equiparati si intendono: i concimi, gli additivi per concimi, i prodotti per la formazione di
-terriccio, i prodotti per rettificare il terreno, le colture di microrganismi per il trattamento
-di terreni, sementi o piante nonché i prodotti che influiscono sui processi biologici nel
-terreno.
+10 gen. 2001 sui concimi (RS 916.171) e dell’O del 28 feb. 2001 sul libro dei fertilizzanti
+(RS 916.171.1).
 
 5
 
@@ -298,9 +301,6 @@ Agricoltura
 Descrizione; requisiti in materia di composizione;
 condizioni per l’uso
 
-Carbonato di calcio di origine naturale
-(p.es. creta, marna, calcare macinato, alghe
-calcaree, creta fosfatica ecc.)
 Carbonato di calcio e magnesio
 (p. es. creta magnesiaca, calcare magnesiaco,
 dolomite, ecc.)
@@ -329,6 +329,8 @@ pollina e il letame*
 Escrementi liquidi di animali (liquame, urina)*
 Composto di rifiuti domestici organici*
 
+Torba
+
 Prodotto costituito dal miscuglio di
 escrementi animali e da materiali vegetali (lettiera). Indicazione delle specie animali
 Indicazione delle specie animali
@@ -338,6 +340,7 @@ Composto di rifiuti domestici raccolti
 separatamente. Unicamente rifiuti vegetali e animali. Prodotti in un sistema
 di raccolta chiuso e controllato. Concentrazione massima di cromo (VI) in
 mg/kg di materia secca: 0**
+Unicamente per l’allevamento di piantine e i letturini
 
 * Da utilizzare in caso di bisogno comprovato.
 ** Limite di determinazione.
@@ -352,14 +355,11 @@ Designazione
 
 Descrizione; requisiti in materia di composizione; condizioni per l’uso
 
-Torba
+Residui di fungaie
 
-Unicamente per l’allevamento di piantine e i letturini
 La composizione iniziale del substrato
 deve essere limitata ai prodotti del presente elenco. Il substrato dev’essere
 compostato.
-
-Residui di fungaie
 
 Deiezioni di vermi (Vermicompost) e
 di insetti
@@ -369,27 +369,27 @@ I prodotti o sottoprodotti di origine animale
 citati di seguito*:
 –
 
-farina di sangue
+farina di sangue***
 
 –
 
-polvere di ossa
+polvere di ossa***
 
 –
 
-farina di carne
+farina di carne***
 
 –
 
-polvere di zoccoli
+polvere di zoccoli***
 
 –
 
-polvere di corna
+polvere di corna***
 
 –
 
-nero animale (carbone animale)
+nero animale (carbone animale)***
 
 –
 
@@ -402,13 +402,13 @@ polvere di piume e di peli
 –
 
 lana
-cascami della fabbricazione del
-feltro, pellami (farina di pelli)
-
-–
 
 Concentrazione massima di cromo
-(VI) in mg/kg di materia secca: 0**
+(VI) in mg/kg di materia secca: 0**.
+
+cascami della fabbricazione del
+feltro, pellami (farina di pelli)
+–
 
 peli e crini
 
@@ -438,8 +438,9 @@ vinaccia, melassa
 
 fecce
 
-* Da utilizzare in caso di bisogno comprovato.
-** Limite di determinazione.
+* Da utilizzare in caso di bisogno comprovato
+** Limite di determinazione
+*** Solo prodotti autorizzati in virtù dell’articolo 11 dell’ordinanza sui concimi
 
 7
 
@@ -454,46 +455,33 @@ Descrizione; requisiti in materia di composizione; condizioni per l’uso
 Borlande ed estratti di borlande
 
 Di origine svizzera, escluse le borlande estratte con sali ammoniacali
-
-Alghe e prodotti a base di alghe*
-
 Ottenuti direttamente e unicamente
 mediante:
 a. trattamenti fisici, ivi compresa la
 disidratazione, il congelamento e
 la macinazione; o
 b. estrazione con acqua o con soluzioni acquose acide e/o basiche; o
-c
+c. fermentazione
+Legname non trattato chimicamente
+Legname non trattato chimicamente
+Legname non trattato chimicamente
+
+Alghe e prodotti a base di alghe*
 
 Segatura e trucioli di legno
 Cortecce compostate
 Cenere di legno
-
-fermentazione
-
-Legname non trattato chimicamente
-Legname non trattato chimicamente
-Legname non trattato chimicamente
-
 Estratti e preparati vegetali come infusi e tè
 Preparati bio-dinamici
 2.3 Oligoelementi
 Oligoelementi*
+
 2.4 Colture di microrganismi per il trattamento dei suoli
 Preparati di microrganismi (funghi, batteri)* Esclusi i microrganismi modificati geneticamente
 3. Substrati
 Substrati
 
 Quota di torba: max. 70% vol.
-
-* Da utilizzare in caso di bisogno comprovato.
-** Limite di determinazione.
-
-8
-
-Agricoltura biologica – O del DFE
-
-910.181
 
 4. Substrati per la produzione di funghi
 Per la produzione di funghi possono essere utilizzati substrati, sempreché siano costituiti esclusivamente dalle componenti seguenti:
@@ -505,6 +493,16 @@ mente;
 se il detentore:
 b. osserva le direttive sul foraggiamento
 dell’ordinanza sull’agricoltura biologica;
+c. concede all’ente di certificazione un
+diritto di controllo del proprio allevamento equino.
+* Da utilizzare in caso di bisogno comprovato.
+** Limite di determinazione.
+
+8
+
+Agricoltura biologica – O del DFE
+
+Designazione
 
 4.2
 
@@ -513,8 +511,10 @@ dell’ordinanza sull’agricoltura biologica;
 4.5
 4.6
 
-c. concede all’ente di certificazione un
-diritto di controllo del proprio allevamento equino.
+910.181
+
+Descrizione; requisiti in materia di composizione; condizioni per l’uso
+
 I substrati seguenti non provenienti da aziende biologiche, composti nella misura del 25 per cento del peso di tutte le componenti del substrato***, sempreché in aziende biologiche non siano disponibili gli stessi substrati e il loro
 bisogno sia riconosciuto dall’ente di certificazione:
 Letame
@@ -1063,14 +1063,15 @@ Coriandro (Coriandrum sativum)
 Senape (Sinapis alba)
 Composta di finocchio (Foeniculum vulgare)
 Zenzero (Zingiber officinale)
-Grassi ed oli, anche raffinati, ma non modificati chimicamente, derivati da vegetali
-diversi da:
+
 16
 
 Agricoltura biologica – O del DFE
 
 910.181
 
+Grassi ed oli, anche raffinati, ma non modificati chimicamente, derivati da vegetali
+diversi da:
 Palma (Elaeis guineensis)
 Colza (Brassica napus, rapa)
 Cartamo (Carthamus tinctorius)
@@ -1183,7 +1184,8 @@ Skal (Ufficio in Ungheria).
 
 Data limite di ammissione: 30 giugno 2003.
 
-Ottenibile presso l’Ufficio svizzero per l’espansione commerciale (USEC), Stampfenbachstrasse 85, 8006 Zurigo.
+Ottenibile presso l’Ufficio svizzero per l’espansione commerciale (USEC),
+Stampfenbachstrasse 85, 8006 Zurigo.
 
 19
 
@@ -1220,9 +1222,6 @@ il bestiame possono essere utilizzati unicamente i prodotti elencati nell’alle
 Le corti e le aree con clima esterno devono essere sistemate e utilizzate in
 modo da non mettere in pericolo l’ambiente, segnatamente le acque superficiali e sotterranee.
 
-12
-
-Mammiferi
 1.
 
 La detenzione di vitelli, agnelli e capre in box individuali è vietata se detti
@@ -1236,6 +1235,10 @@ durante il periodo dell’allattamento. I suinetti non possono essere tenuti in
 batterie «flat decks» o in gabbie apposite. Gli spazi riservati al movimento
 devono permettere le deiezioni per consentire agli animali di grufolare. Per
 grufolare possono essere usati diversi materiali.
+
+12
+
+Mammiferi
 
 13
 
