@@ -4,8 +4,8 @@ sr: "946.231.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/710"
 title: "Verordnung vom 29. November 2002 über den internationalen Handel mit Rohdiamanten (Diamantenverordnung)"
 lang: "de"
-version: "2003-10-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20031021/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-710-20031021-de-pdf-a.pdf"
+version: "2003-11-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20031130/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-710-20031130-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,14 +13,13 @@ format: "pdf"
 Verordnung
 über den internationalen Handel mit Rohdiamanten
 (Diamantenverordnung)
-vom 29. November 2002 (Stand am 28. Oktober 2003)
+vom 29. November 2002 (Stand am 25. November 2003)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021,
 in Ausführung des Beschlusses der Kimberley-Prozess-Konferenz
 vom 5. November 20022,
 verordnet:
-
 Art. 1
 
 Gegenstand
@@ -81,7 +80,6 @@ SR 632.10 Anhang
 1
 
 946.231.11
-
 Art. 4
 
 Aussenhandel
@@ -159,11 +157,11 @@ Jahren vom Datum der zollamtlichen Abfertigung an aufzubewahren und den zuständ
 
 2
 
-946.231.11
-
 Diamantenverordnung
 
 Art. 10
+
+946.231.11
 
 Kontrollen
 
@@ -187,9 +185,9 @@ Embargogesetzes bestraft.
 3 Verstösse nach den Artikeln 9 und 10 des Embargogesetzes werden vom seco
 
 verfolgt und beurteilt.
-4 Vorbehalten bleiben
+4 Vorbehalten
 
-die Artikel 11 Absatz 2 und 14 Absatz 2 des Embargo-
+bleiben die Artikel 11 Absatz 2 und 14 Absatz 2 des Embargo-
 
 gesetzes.
 Art. 12
@@ -205,7 +203,6 @@ Art. 5
 Sierra Leone
 Art. 2a
 ...
-
 Art. 13
 
 Übergangsbestimmung
@@ -239,11 +236,13 @@ Armenien
 Australien
 Belarus
 Botswana
+Brasilien
 Bulgarien
 China
 Côte d’Ivoire (Elfenbeinküste)
 Demokratische Republik Kongo
 Europäische Gemeinschaft
+Ghana
 Guinea
 Guyana
 Indien
@@ -261,6 +260,7 @@ Namibia
 Polen
 Republik Kongo
 Republik Korea
+Rumänien
 Russland
 Schweiz
 Sierra Leone
@@ -270,6 +270,7 @@ Sri Lanka
 Südafrika
 Tansania
 Thailand
+Togo
 Ukraine
 Ungarn
 Venezuela
@@ -285,5 +286,5 @@ Der Handel mit Rohdiamanten ist auch mit dem Chinesischen Taipei gestattet.
 4
 
 Fassung gemäss Ziff. I der V des EVD vom 20. Mai 2003 (AS 2003 1200). Bereinigt
-gemäss Ziff. I der V des EVD vom 28. Aug. 2003 (AS 2003 3260), 22. Sept. 2003 (AS
-2003 3493) und 20. Okt. 2003 (AS 2003 3771).
+gemäss Ziff. I der V des EVD vom 28. Aug. 2003 (AS 2003 3260), 22. Sept. 2003
+(AS 2003 3493), 20. Okt. 2003 (AS 2003 3771) und 13. Nov. 2003 (AS 2003 4075).

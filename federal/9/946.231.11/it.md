@@ -4,8 +4,8 @@ sr: "946.231.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/710"
 title: "Ordinanza del 29 novembre 2002 sul commercio internazionale di diamanti grezzi (Ordinanza sui diamanti)"
 lang: "it"
-version: "2003-10-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20031021/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-710-20031021-it-pdf-a.pdf"
+version: "2003-11-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20031130/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-710-20031130-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,14 +15,13 @@ sul commercio internazionale di diamanti grezzi
 946.231.11
 
 (Ordinanza sui diamanti)
-del 29 novembre 2002 (Stato 28 ottobre 2003)
+del 29 novembre 2002 (Stato 25 novembre 2003)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi;
 in esecuzione della decisione del 5 novembre 2002 della conferenza sul processo
 Kimberley2,
 ordina:
-
 Art. 1
 
 Oggetto
@@ -152,6 +151,7 @@ Uffici doganali competenti
 
 aeroporti di Basilea, Ginevra e Zurigo.
 2 D’intesa con il Seco la Direzione generale delle dogane può dichiarare competenti
+
 per lo sdoganamento altri uffici doganali.
 
 2
@@ -172,9 +172,10 @@ Art. 10
 Controlli
 
 1 Il Seco esegue i controlli. Può ordinare sequestri o confische.
-2 I controlli al confine sono di competenza dell’Amministrazione federale delle
-dogane.
+2I
 
+controlli al confine sono di competenza dell’Amministrazione federale delle
+dogane.
 Art. 11
 
 Disposizioni penali
@@ -182,7 +183,6 @@ Disposizioni penali
 1 Chi viola gli articoli 3–7 è punito secondo l’articolo 9 della legge sugli embarghi.
 2 Chi viola l’articolo 9 è punito secondo l’articolo 10 della legge sugli embarghi.
 3 Le infrazioni di cui agli articoli 9 e 10 della legge sugli embarghi sono perseguite e
-
 giudicate dal Seco.
 4 Sono salvi gli articoli 11 capoverso 2 e 14 capoverso 2 della legge sugli embarghi.
 
@@ -231,6 +231,7 @@ Armenia
 Australia
 Belarus
 Botswana
+Brasile
 Bulgaria
 Canada
 Cina
@@ -239,6 +240,7 @@ Congo
 Costa d’Avorio
 Croazia
 Emirati arabi uniti
+Ghana
 Giappone
 Guinea
 Guyana
@@ -255,6 +257,7 @@ Polonia
 Repubblica del Centrafrica
 Repubblica democratica del Congo
 Repubblica di Corea
+Romania
 Russia
 Sierra Leone
 Slovenia
@@ -264,6 +267,7 @@ Sudafrica
 Svizzera
 Tailandia
 Tanzania
+Togo
 Ucraina
 Ungheria
 Venezuela
@@ -278,4 +282,4 @@ Il commercio di diamanti grezzi è anche permesso con il Taipei cinese.
 
 Nuovo testo giusta il n. 1 dell’O del DFE del 20 mag. 2003 (RU 2003 1200). Aggiornato
 dal n. I dell’O del DFE del 28 ago. 2003 (RU 2003 3260), del 22 set. 2003 (RU 2003
-3493) e del 20 ott. 2003 (RU 2003 3771).
+3493), del 20 ott. 2003 (RU 2003 3771) e del 13 nov. 2003 (RU 2003 4075).
