@@ -4,8 +4,8 @@ sr: "910.181"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519"
 title: "Ordonnance du DEFR du 22 septembre 1997 sur l'agriculture biologique"
 lang: "fr"
-version: "2001-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519/20010401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2519_2519_2519-20010401-fr-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2519_2519_2519-20020101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,13 +14,18 @@ sur l’agriculture biologique
 
 910.181
 
-du 22 septembre 1997 (Etat le 15 mai 2001)
+du 22 septembre 1997 (Etat le 12 février 2002)
 
 Le Département fédéral de l’économie1,
-vu les articles 11, 2e alinéa, 12, 2e alinéa, 18, lettres b, c et d, et 23, de l’ordonnance
-du 22 septembre 19972 sur l’agriculture biologique;
+vu les art. 11, al. 2, 12, al. 2, 18, let. b, c et d, et 23, de l’ordonnance
+du 22 septembre 1997 sur l’agriculture biologique et la désignation des produits et
+des denrées alimentaires biologiques (Ordonnance sur l’agriculture biologique)2;
 en accord avec le Département fédéral de l’intérieur,
 arrête:
+
+Section 1
+
+Dispositions générales3
 
 Art. 1
 
@@ -30,7 +35,7 @@ Les produits de traitement des plantes énumérés dans l’annexe 1 sont autori
 l’agriculture biologique.
 Art. 2
 
-Engrais3
+Engrais4
 
 Les engrais et les produits assimilés aux engrais énumérés dans l’annexe 2 sont autorisés dans l’agriculture biologique.
 Art. 3
@@ -41,7 +46,8 @@ Ingrédients et auxiliaires technologiques
 
 Les ingrédients (denrées alimentaires et additifs) et les auxiliaires technologiques
 énumérés dans l’annexe 3 sont autorisés dans la préparation des denrées alimentaires
-visées à l’article 1er de l’ordonnance du 22 septembre 1997 sur l’agriculture biologique. Les dispositions de la législation relative aux denrées alimentaires sont réservées.
+visées à l’art. 1 de l’ordonnance sur l’agriculture biologique. Les dispositions de la
+législation relative aux denrées alimentaires sont réservées.
 2
 
 Les dispositions générales de la législation relative aux denrées alimentaires sont
@@ -52,21 +58,23 @@ Liste de pays
 
 Les produits biologiques provenant des pays énumérés dans l’annexe 4 avec les spécifications nécessaires peuvent être commercialisés avec la désignation prévue pour
 l’agriculture biologique.
-
 RO 1997 2519
 1
 Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
 2
 RS 910.18
 3
-Nouvelle expression selon le ch. I de l'O du DFE du 13 mars 2001 (RO 2001 1322). Il a
+Introduit par le ch. I de l'O du DFE, en accord avec le DFI, du 7 nov. 2001, en vigueur
+depuis le 1er janv. 2002 (RO 2002 228).
+4
+Nouvelle expression selon le ch. I de l’O du DFE du 13 mars 2001 (RO 2001 1322). Il a
 été tenu compte de cette modification dans tout le présent texte.
 
 1
 
 910.181
 
-Art. 4a4
+Art. 4a5
 
 Agriculture
 
@@ -79,30 +87,49 @@ propres au genre en matière de garde biologique des animaux de rente.
 d’autres caractéristiques relatives à l’hébergement des diverses espèces d’animaux,
 sont fixées dans l’annexe 6.
 
-Art. 4b5
+Art. 4b6
 
 Aliments pour animaux
 
 Les aliments pour animaux, ainsi que les matières premières dont ils sont issus, les
-composants simples et les additifs selon l’ordonnance du 10 juin 1999 sur le livre
-des aliments pour animaux6, conformes aux exigences supplémentaires fixées dans
-l’annexe 7, sont autorisés dans la garde biologique des animaux de rente.
-Art. 4c7
+composants simples et les additifs selon l’ordonnance du DFE du 10 juin 1999 sur la
+production et la mise dans le commerce des aliments pour animaux, des additifs
+destinés à l’alimentation animale, des agents d’ensilage et des aliments diététiques
+pour animaux (O sur le Livre des aliments pour animaux, OLAA)7, conformes aux
+exigences supplémentaires fixées dans l’annexe 7, sont autorisés dans la garde biologique des animaux de rente.
+Art. 4c8
 
 Produits de nettoyage et de désinfection
 
 Les produits de nettoyage et de désinfection selon l’annexe 8 sont autorisés dans la
 garde biologique des animaux de rente.
+
+Section 29
+
+Exigences concernant l’apiculture et les produits apicoles
+
 Art. 5
 
-Entrée en vigueur
+Surface agricole utile
 
-La présente ordonnance entre en vigueur le 1er janvier 1998.
+Les produits des exploitations apicoles ne disposant pas de surface agricole utile
+peuvent être désignés comme des produits biologiques.
+Art. 6
 
-4
+Principe de la globalité
+
+1 Lorsqu’un apiculteur exploite plusieurs unités apicoles dans la même zone, elles
+
+doivent toutes satisfaire aux exigences fixées dans la présente ordonnance.
+2 Des unités apicoles peuvent être exploitées à des endroits qui ne satisfont pas aux
+
+exigences fixées à l’art. 9, pour autant que les autres dispositions sont respectées.
+
 5
 6
 7
+8
+9
 
 2
 
@@ -113,13 +140,291 @@ Introduit par le ch. I de l’O du DFE du 23 août 2000, en vigueur depuis le 1e
 RS 916.307.1
 Introduit par le ch. I de l’O du DFE du 23 août 2000, en vigueur depuis le 1er janv. 2001
 (RO 2000 2508).
+Introduite par le ch. I de l'O du DFE, en accord avec le DFI, du 7 nov. 2001, en vigueur
+depuis le 1er janv. 2002 (RO 2002 228).
 
 Agriculture biologique - O du DFE
 
 910.181
 
-Annexe 18
-(art. 1er)
+Les produits de ces unités ne peuvent être vendus sous la désignation de produits
+biologiques.
+Art. 7
+
+Reconversion
+
+1 Les exploitations apicoles qui se sont reconverties à la production biologique peu-
+
+vent désigner leurs produits comme produits biologiques une année au plus tôt après
+leur reconversion. Les produits ne peuvent être commercialisés avec la référence au
+mode de production biologique.
+2 La cire doit être remplacée, durant la période de reconversion, conformément aux
+
+exigences prévues à l’art. 16.
+Art. 8
+
+Origine des abeilles
+
+1 Lors du choix des races, il convient de tenir compte de la capacité d’adaptation des
+
+animaux aux conditions du milieu, de leur vitalité et de leur résistance aux maladies.
+La préférence sera donnée aux espèces européennes d’Apis mellifera et à leurs écotypes locaux.
+2 Aux fins du renouvellement de l’effectif, 10 % par an de reines et d’essaims ne répondant pas aux dispositions de la présente ordonnance peuvent être intégrés à
+l’unité biologique, à condition d’être placés dans des ruches dont les rayons ou les
+cires gaufrées proviennent d’unités biologiques. Dans ce cas, il n’y a pas de période
+de reconversion.
+3 En cas de mortalité élevée causée par des maladies ou par des catastrophes,
+l’Office fédéral de l'agriculture peut permettre la reconstitution de l’effectif par
+l’achat de colonies traditionnelles, lorsque des colonies biologiques ne sont pas disponibles; la période de reconversion d’un an est requise en l’espèce.
+
+Art. 9
+
+Emplacement des ruches
+
+L’emplacement de la ruche doit:
+a.
+
+être tel que, dans un rayon de 3 km, les sources de nectar et de pollen soient
+constituées essentiellement de cultures produites selon le mode biologique
+et/ou d’une flore spontanée visée au chapitre 2 de l’ordonnance sur
+l’agriculture biologique, ou encore de cultures non conformes à la présente
+ordonnance; l’entretien de ces dernières doit toutefois être assuré par des
+méthodes compatibles avec les exigences des prestations écologiques requises, c’est-à-dire ayant un impact minimal sur la qualité biologique des produits apicoles.
+
+b.
+
+être suffisamment éloigné de toute source de pollution non agricole pouvant
+entraîner une contamination, comme un centre urbain, une autoroute, une
+zone industrielle, une décharge, un incinérateur de déchets, etc. L’organisme
+de certification édicte les mesures garantissant le respect de cette exigence.
+Les dispositions de la présente lettre ne s’appliquent ni aux régions sans floraison ni à la période de sommeil des colonies;
+
+3
+
+910.181
+
+c.
+
+Agriculture
+
+garantir que les abeilles disposent de sources naturelles suffisantes de nectar,
+de miellat, de pollen et d’eau.
+
+Art. 10
+
+Registre des emplacements
+
+1 L’apiculteur fournit à l’organisme de certification une carte à l’échelle appropriée,
+
+indiquant l’emplacement des ruches (information sur les champs, le terrain), la
+miellée, le nombre de colonies, les entrepôts pour la production et éventuellement
+les lieux où ont été effectués la transformation et/ou l’emballage. S’il n’est pas en
+mesure de désigner les emplacements, il doit présenter la documentation et les justificatifs appropriés, y compris, si nécessaire, les analyses prouvant que les zones accessibles à ses colonies répondent aux conditions fixées dans la présente ordonnance.
+2 L’organisme de certification doit être informé des déplacements des ruches dans un
+
+délai convenu avec lui (p. ex. registre des migrations).
+Art. 11
+
+Registre des colonies
+
+Chaque colonie doit être inscrite dans un registre des colonies qui renseigne sur:
+a.
+
+l’emplacement de la ruche;
+
+b.
+
+l’identification des colonies (en vertu de l'O du 27 juin 1995 sur les épizooties10: contrôle d’effectif des colonies d’abeilles);
+
+c.
+
+l’alimentation artificielle;
+
+d.
+
+le retrait des rayons et les opérations d’extraction.
+
+Art. 12
+
+Alimentation
+
+1 Au terme de la saison de production, il faut laisser aux ruches des réserves de miel
+
+et de pollen suffisantes pour assurer l’hivernage dans les cellules de couvain.
+2 La colonie d’abeilles peut être alimentée artificiellement lorsque les réserves constituées par cette dernière ne sont pas suffisantes. L’alimentation artificielle doit être
+constituée de miel issu de l’apiculture biologique, provenant de préférence de la
+même unité biologique.
+3 Pour l’alimentation artificielle, l’Office fédéral de l’agriculture peut autoriser
+l’utilisation de sirop de sucre ou de pâtes à sucre produits biologiquement au lieu de
+miel issu de l’agriculture biologique, en particulier lorsque des conditions climatiques provoquant la cristallisation du miel l’exigent (p. ex. formation de miel à mélicitose).
+4 La colonie ne peut être alimentée artificiellement qu’entre la dernière récolte de
+
+miel et les quinze jours précédant le début de la miellée suivante.
+5 Doivent figurer dans le registre des ruches les indications suivantes relatives à
+
+l’alimentation artificielle: le type de produit, les dates d’utilisation, les quantités et
+les colonies qui ont été alimentées de la sorte.
+10
+
+4
+
+RS 916.401
+
+Agriculture biologique - O du DFE
+
+Art. 13
+
+910.181
+
+Prophylaxie
+
+1 La prévention des maladies dans l’apiculture se fonde sur:
+
+a.
+
+le choix de races résistantes appropriées;
+
+b.
+
+certaines pratiques favorisant une bonne résistance aux maladies et la prévention des infections, telles que le rajeunissement régulier des colonies, le
+contrôle systématique des ruches afin de déceler les anomalies sur le plan
+sanitaire, la maîtrise du couvain mâle dans les ruches, la désinfection du
+matériel et des équipements à intervalles réguliers au moyen des produits
+autorisés en apiculture biologique, énumérés à l’annexe 8, la destruction du
+matériel ou des sources contaminés, le renouvellement régulier des cires et la
+constitution de réserves suffisantes de pollen et de miel dans les ruches.
+
+2 L’utilisation de médicaments vétérinaires allopathiques chimiques de synthèse
+pour des traitements préventifs est interdite.
+
+Art. 14
+
+Traitement vétérinaire
+
+1 Les colonies d’abeilles malades et contaminées doivent être traitées immédiate-
+
+ment conformément à l’ordonnance du 27 juin 1995 sur les épizooties11. Elles doivent, s’il y a lieu, être transférées dans des ruches d’isolement.
+2 Ne peuvent être administrés que les médicaments vétérinaires homologués par
+
+l’Institut suisse des produits thérapeutiques. Font exception les acides formique,
+lactique, acétique et oxalique ainsi que le menthol, le thymol, l’eucalyptol et le camphre, utilisés dans la lutte contre la varroase.
+3 Seuls peuvent être utilisés contre les maladies et les épizooties des produits phytothérapiques et homéopathiques, à moins que ces moyens ne permettent pas de venir à bout d’une maladie ou d’une épizootie qui menace l’existence des colonies
+d’abeilles. Les produits allopathiques chimiques de synthèse ne peuvent être utilisés
+que sur ordonnance et uniquement en cas de nécessité.
+4 Lorsqu’un traitement est administré avec des produits allopathiques chimiques de
+synthèse, les colonies traitées doivent être placées, pendant la période des soins,
+dans des ruches d’isolement, et toute la cire doit être remplacée par de la cire répondant aux dispositions de la présente ordonnance. La période de conversion d’un an
+s’applique à ces colonies. Ne sont pas visés par cette disposition les traitements aux
+acides formique, lactique, acétique et oxalique ni le menthol, le thymol, l’eucalyptol
+et le camphre utilisés contre la varroase.
+5 Lorsque des médicaments vétérinaires doivent être utilisés, il y a lieu de noter clai-
+
+rement le type de produit (en précisant les principes actifs) ainsi que les détails du
+diagnostic, de la posologie (dosage), du mode d’administration, la durée du traitement et le délai d’attente légal; ces informations doivent être communiquées à
+l’organisme de certification, qui statue sur une commercialisation de ces produits en
+tant que produits biologiques.
+
+11
+
+RS 916.401
+
+5
+
+910.181
+
+Agriculture
+
+6 Au demeurant, sont applicables les directives du Centre de recherches apicoles de
+la Station fédérale de recherches laitières relatives à la lutte contre les maladies des
+abeilles.
+7 Sont réservés les soins vétérinaires ou le traitement de colonies, de rayons, etc.
+prescrits par la législation.
+
+Art. 15
+
+Gestion de l’élevage
+
+1 La destruction des abeilles dans les rayons pour récolter des produits apicoles est
+
+interdite.
+2 Toute mutilation telle que le rognage des ailes des reines est interdite.
+3 L’élimination des anciennes reines aux fins de remplacement est autorisée. Seront
+utilisés de préférence des procédés de sélection et de multiplication naturels. Il sera
+tenu compte, en l’occurrence, de la fièvre d’essaimage. L’insémination instrumentale et l’utilisation d’abeilles génétiquement modifiées sont interdites.
+4 L’élimination du couvain de faux-bourdons n’est autorisée que pour endiguer la
+
+varroase.
+5 L’utilisation de répulsifs chimiques de synthèse est interdite au cours des opérations d’extraction du miel.
+6Il convient de veiller particulièrement à garantir une extraction, une transformation
+
+et un stockage adéquats des produits apicoles. Toutes les mesures visant à satisfaire
+à cette exigence seront consignées.
+7 Le retrait des rayons de miel et les opérations d’extraction doivent être inscrits sur
+le registre des ruches.
+
+Art. 16
+
+Caractéristiques des ruches et des matériaux utilisés dans l’apiculture
+
+1 Les ruches doivent être essentiellement constituées de matériaux naturels ne pré-
+
+sentant aucun risque de contamination pour l’environnement ou pour les produits
+apicoles.
+2 A l’exception des produits de lutte contre les maladies et les épidémies, seules des
+substances naturelles telles que la propolis, la cire et les huiles végétales peuvent
+être utilisées à l’intérieur des ruches.
+3 La cire destinée aux nouveaux cadres doit provenir d’unités biologiques.
+L’organisme de certification peut autoriser l’utilisation de cire non produite dans de
+telles unités notamment pour de nouvelles installations ou pendant la période de reconversion, lorsqu’il n’est pas possible de trouver, sur le marché, de la cire issue du
+mode de production biologique.
+4 L’utilisation de rayons qui contiennent des couvains est interdite pour l’extraction
+du miel.
+5 Seules les substances énumérées à l’annexe 1 sont autorisées pour la protection du
+matériel (cadres, ruches, rayons) notamment contre les organismes nuisibles.
+6 Les traitements physiques, tels que la vapeur ou la flamme directe, sont autorisés.
+
+6
+
+Agriculture biologique - O du DFE
+
+910.181
+
+7 Seules les substances appropriées énumérées à l’annexe 8 sont autorisées pour le
+nettoyage et la désinfection du matériel, des bâtiments, des équipements et des ustensiles ou des produits utilisés en apiculture.
+
+Section 312
+
+Dispositions finales
+
+Art. 17
+
+Dispositions transitoires
+relatives à la modification du 7 novembre 2001
+
+Le sirop de sucre et le miel qui ne satisfont pas aux exigences de la présente ordonnance peuvent être utilisés pour l’alimentation artificielle, avec l’accord de
+l’organisme de certification, au plus tard jusqu’au 31 décembre 2002. Le requérant
+doit prouver qu’aucun aliment produit biologiquement n’est disponible.
+Art. 1813
+
+Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 1er janvier 1998.
+
+12
+13
+
+Introduite par le ch. I de l’O du DFE, en accord avec le DFI, du 7 nov. 2001, en vigueur
+depuis le 1er janv. 2002 (RO 2002 228).
+Anciennement art. 5.
+
+7
+
+910.181
+
+Agriculture
+
+Annexe 114
+(art. 1)
 
 Pesticides autorisés
 1.
@@ -184,6 +489,8 @@ Préparations à base de savon.
 
 3.
 
+14
+
 8
 
 Préparations contre les ravageurs (insecticides, acaricides)
@@ -214,7 +521,7 @@ Huiles végétales, p. ex. de menthe, de pin, de carvi et de colza
 Mise à jour selon le ch. I de l’O du DFE du 7 déc. 1998 (RO 1999 292) et le ch. II de l’O
 du DFE du 23 août 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2508).
 
-3
+Agriculture biologique - O du DFE
 
 910.181
 
@@ -266,20 +573,18 @@ dans les bâtiments et les installations où sont gardés des
 animaux:
 –
 
-4
-
-Agriculture
-
 Rodenticides
+
+9
 
 910.181
 
-Agriculture biologique - O du DFE
+Agriculture
 
-Annexe 29
+Annexe 215
 (art. 2)
 
-Engrais autorisés10
+Engrais autorisés16
 Dénomination
 
 Description; exigences concernant la composition;
@@ -295,7 +600,8 @@ Phosphate naturel tendre*
 Phosphate alumino-calcique*
 scories provenant de la fabrication de fer
 et d’acier*
-Sel brut de potasse (p. ex. kaïnite, sylvinite)*
+Sel brut de potasse (p. ex. kaïnite,
+sylvinite)*
 Sulfate de potassium contenant du sel de
 magnésium*
 
@@ -315,25 +621,28 @@ Carbonate de calcium d’origine naturelle
 marines], craie phosphatée)
 Carbonate de calcium et de magnésium
 (p. ex.: craie magnésienne, roche calcique
-9
+magnésienne moulue, dolomite)
+
+15
+
+16
 
 10
 
 Mise à jour selon le ch. I de l’ O du DFE du 7 déc. 1998 (RO 1999 292), le ch. I al. 1
 de l’O du DFE du 14 déc. 2000 (RO 2001 252), l’art. 9 de l’O du DFE du 28 fév. 2001
-sur le Livre des engrais (RS 916.171.1) et le ch. I de l'O du DFE du 13 mars 2001
+sur le Livre des engrais (RS 916.171.1) et le ch. I de l’O du DFE du 13 mars 2001
 (RO 2001 1322).
 Les dispositions de l’O du 9 juin 1986 sur les substances (RS 814.013), de l’O du 10
 janv. 2001 sur les engrais (RS 916.171) et de l’O du 28 fév. 2001 sur le Livre des engrais
 (RS 916.171.1) sont réservées.
 
-5
-
 910.181
+
+Agriculture biologique - O du DFE
 
 Dénomination
 
-magnésienne moulue, dolomite)
 Chaux dérivée de la production de sucre
 (Ricokalk)*
 Sulfate de magnésium (p. ex. kiésérite)*
@@ -348,8 +657,6 @@ de basalte, d’argile)
 Farines de pierre (poudres de roche; p. ex.
 farines de quartz, de basalte, d’argile)
 
-Agriculture
-
 Description; exigences concernant la composition;
 règles d’utilisation
 
@@ -363,13 +670,15 @@ Fumier*
 Mélange d’excréments animaux et de
 matière végétale (litière). Indication
 des espèces animales
-Fumier séché et fiente de volaille déshyIndication des espèces animales
-dratée*
-Compost d’excréments animaux, y comIndication des espèces animales
-pris les fientes de volaille et le fumier
-composté*
-Utilisation après fermentation contrôExcréments animaux liquides (lisier,
-urine)*
+Fumier séché et fiente de volaille
+Indication des espèces animales
+déshydratée*
+Compost d’excréments animaux,
+Indication des espèces animales
+y compris les fientes de volaille et le
+fumier composté*
+Excréments animaux liquides (lisier,
+Utilisation après fermentation contrôurine)*
 lée et/ou dilution appropriée
 Déchets ménagers triés, compostés ou
 Déchets ménagers compostés
@@ -387,19 +696,15 @@ Uniquement pour la sélection végétale
 et les terres de bruyère
 Substrat de champignonnières
 La composition initiale du substrat
-doit être limitée à des produits men6
+doit être limitée à des produits mentionnés dans la présente liste, et le
+substrat doit être composté
 
-Agriculture biologique - O du DFE
-
-Dénomination
+11
 
 910.181
 
-Description; exigences concernant la composition;
-règles d’utilisation
+Dénomination
 
-tionnés dans la présente liste, et le
-substrat doit être composté
 Déjections de vers (lombricompost) et
 d’insectes
 Guano*
@@ -419,8 +724,9 @@ animale mentionnés ci-dessous*:
 – chiquettes
 – poils
 – produits laitiers
-Par exemple les produits et les sousproduits d’origine végétale mentionnés
-ci-dessous:
+Par exemple les produits et les
+sous-produits d’origine végétale
+mentionnés ci-dessous:
 – farine de tourteau d’oléagineux
 – coques de cacao
 – radicelles de malt
@@ -429,6 +735,15 @@ ci-dessous:
 – marc
 Drêche et extraits de drêche
 Algues et produits d’algues*
+
+Sciures et copeaux de bois
+Compost d’écorces
+12
+
+Agriculture
+
+Description; exigences concernant la composition;
+règles d’utilisation
 
 Mélanges de matériel végétal,
 compostés ou issus de la fermentation
@@ -439,7 +754,7 @@ Teneur maximale de la matière sèche
 en chrome (VI) en mg/kg: 0**
 
 D’origine suisse, exclusion des
-drêches amoniacales
+drêches ammoniacales
 Obtenus directement et uniquement
 par:
 a. traitements physiques incluant déshydratation, congélation et broyage;
@@ -448,26 +763,23 @@ b. extraction à l’eau, ou avec des
 solutions aqueuses acides et/ou
 basiques; ou
 c. fermentation.
-7
+Bois non traité chimiquement
+Bois non traité chimiquement
 
 910.181
 
-Agriculture
+Agriculture biologique - O du DFE
 
 Dénomination
 
 Description; exigences concernant la composition;
 règles d’utilisation
 
-Sciures et copeaux de bois
-Compost d’écorces
 Cendres de bois
 Extraits et préparations végétales tels que
 les infusions et le thé
 Préparations bio-dynamiques
 
-Bois non traité chimiquement
-Bois non traité chimiquement
 Bois non traité chimiquement
 
 2.3. Oligo-éléments
@@ -507,26 +819,26 @@ Excréments animaux liquides
 Utilisation après fermentation contrôlée
 (lisier, urine)
 et/ou dilution appropriée
-8
+4.3 Autres produits d’origine agricole Provenant d’exploitations biologiques
+(paille p. ex.)
+
+13
 
 910.181
 
-Agriculture biologique - O du DFE
+Agriculture
 
 Dénomination
+
+4.4 Tourbe, bois
+4.5 Produits d’origine minérale
 
 Description; exigences concernant la composition;
 règles d’utilisation
 
-4.3 Autres produits d’origine agricole Provenant d’exploitations biologiques
-(paille p. ex.)
-4.4 Tourbe, bois
 Non traités chimiquement
-
-4.5 Produits d’origine minérale
-
-Conformément au chiffre 2.1 de la
-présente annexe
+Conformément au ch. 2.1 de la présente
+annexe
 
 4.6 Eau, terre
 *
@@ -534,29 +846,36 @@ présente annexe
 ***
 ****
 
+14
+
 A utiliser après mise en évidence du besoin
 Limite de détermination
 Seulement les produits autorisés selon l’art. 11 de l’O du 10 janvier 2001 sur les
 engrais (RS 916.171)
-Pourcentage calculé sans matériel d'isolation, avant le compostage et l'addition d'eau
-
-9
+Pourcentage calculé sans matériel d’isolation, avant le compostage et l’addition
+d’eau
 
 910.181
 
-Agriculture
+Agriculture biologique - O du DFE
 
-Annexe 311
+Annexe 317
 (art. 3)
 
 Ingrédients et auxiliaires technologiques autorisés
 Introduction
 Aux fins de la présente annexe, les définitions suivantes sont applicables:
 1. Ingrédients d’origine agricole:
-a. les produits agricoles simples et les produits qui en dérivent, obtenus par lavage, nettoyage ou par des procédés thermiques et/ou mécaniques et/ou physiques appropriés ayant pour effet de réduire la teneur en eau du produit;
-b. les produits dérivés des produits mentionnés sous la lettre a, obtenus par
+a.
+
+les produits agricoles simples et les produits qui en dérivent, obtenus par lavage, nettoyage ou par des procédés thermiques et/ou mécaniques et/ou physiques appropriés ayant pour effet de réduire la teneur en eau du produit;
+
+b.
+
+les produits dérivés des produits mentionnés sous la let. a, obtenus par
 d’autres procédés utilisés dans la transformation des produits alimentaires, à
 moins que ces produits n’entrent dans la catégorie des additifs alimentaires.
+
 2. Ingrédients d’origine non agricole: les ingrédients autres que les ingrédients d’origine agricole, qui appartiennent au moins à une des catégories suivantes:
 2.1 additifs alimentaires, y compris les supports pour additifs alimentaires;
 2.2 eau et sel;
@@ -569,7 +888,7 @@ A.1.
 
 Additifs alimentaires, y compris les supports
 
-Additifs admissibles pour tous les produits
+Additifs tolérés pour tous les produits
 
 Tableau 1
 
@@ -591,34 +910,33 @@ Dioxyde de carbone
 Acide malique
 Acide ascorbique
 
-E 306
-
-Extrait riche en tocophérol
-
 Toutes fonctions autorisées sauf
 coloration
 –
 –
 –
-Sauf si les sources naturelles ne sont
-pas disponibles en quantité suffisante
-Antioxydant dans les graisses et les
-huiles
+–
 
-11
-
-10
+17
 
 Nouvelle teneur selon le ch. II de l’O du DFE du 23 août 2000 (RO 2000 2508). Mise à
-jour selon le ch. I al. 2 de l’O du DFE du 14 déc. 2000 (RO 2001 252).
+jour selon le ch. I al. 2 de l’O du DFE du 14 déc. 2000 (RO 2001 252) et le ch. II de l'O
+du DFE, en accord avec le DFI, du 7 nov. 2001, en vigueur depuis le 1er janv. 2002
+(RO 2002 228).
+
+15
 
 910.181
 
-Agriculture biologique - O du DFE
+Agriculture
 
 Désignation
 
 Remarque:
+
+E 306
+
+Extrait riche en tocophérol
 
 E 322
 E 330
@@ -665,7 +983,7 @@ Farine de graines de caroube
 Farine de graines de guar
 Gomme adragante, tragacanthe
 Gomme arabique
-Gomme Xanthane
+Xanthan
 Gomme Karaya
 Glycérine
 Pectine
@@ -688,6 +1006,8 @@ Argon
 Azote
 Oxygène
 
+Antioxydant dans les graisses et les
+huiles
 –
 –
 –
@@ -723,18 +1043,18 @@ Antiagglomérant pour fines herbes et
 –
 
 Arômes: Substances et produits conformes à la définition donnée à l’art. 15, al. 2,
-let. a, et al. 3, de l’O du 26 juin 1995 sur les additifs (OAdd)12, qui sont
+let. a, et al. 3, de l’O du 26 juin 1995 sur les additifs (OAdd)18, qui sont
 désignés comme substances aromatisantes naturelles ou comme préparations aromatisantes selon l’art. 6, al. 2, let. a, OAdd.
 
-12
+18
+
+16
 
 RS 817.021.22
 
-11
-
 910.181
 
-Agriculture
+Agriculture biologique - O du DFE
 
 Additifs admissibles uniquement dans les produits animaux
 
@@ -748,9 +1068,8 @@ E 250 Nitrite de sodium
 
 Saumure pour produits à base de
 viande, à l’exception des saucisses à
-rôtir, des préparations de viande
-hachée, des préparations de poissons,
-de crustacés et de mollusques
+rôtir, des préparations de viande hachée, des préparations de poissons, de
+crustacés et de mollusques
 Produits de salaison et de charcuterie
 crus
 Produits de salaison et de charcuterie
@@ -792,22 +1111,20 @@ Minéraux (oligo-éléments y compris) et vitamines
 
 Ils sont autorisés si leur emploi dans les denrées alimentaires dans lesquelles ils sont
 incorporés est exigé par la loi.
-Lorsque les denrées alimentaires visées à l’article 183 de l’ordonnance du 1er mars
-1995 sur les denrées alimentaires (ODAI)13 sont additionnées de minéraux ou de
+Lorsque les denrées alimentaires visées à l’art. 183 de l’ordonnance du 1er mars
+1995 sur les denrées alimentaires (ODAI)19 sont additionnées de minéraux ou de
 vitamines, l’Office fédéral de la santé publique décide, dans le cadre de la procédure
-d’autorisation prévue à l’article 168 ODAI, jusqu’à quel point elles peuvent être
-13
-
-12
+d’autorisation prévue à l’art. 168 ODAI, jusqu’à quel point elles peuvent être pour19
 
 RS 817.02
 
+17
+
 910.181
 
-Agriculture biologique - O du DFE
+Agriculture
 
-pourvues d’une référence à l’agriculture biologique. Il entend au préalable l’Office
-fédéral de l’agriculture.
+vues d’une référence à l’agriculture biologique. Il entend au préalable l’Office fédéral de l’agriculture.
 A.5.
 
 Acides aminés et autres composés azotés
@@ -816,16 +1133,16 @@ Ils sont autorisés si leur emploi dans les denrées alimentaires dans lesquelle
 incorporés est exigé par la loi.
 
 Partie B
-Auxiliaires technologiques et autres produits pouvant être utilisés
-pour la transformation des ingrédients d’origine agricole produits
-d’une manière biologique
+Auxiliaires de fabrication et autres produits pouvant être utilisés
+directement dans la transformation d’ingrédients d’origine agricole
+produits biologiquement
 B.1.
 
-Auxiliaires technologiques et autres produits utilisés directement
-dans la transformation d’ingrédients d’origine agricole produits
+Auxiliaires de fabrication et autres produits utilisés directement dans
+la transformation d’ingrédients d’origine agricole produits
 biologiquement
 
-Auxiliaires technologiques admissibles pour tous les produits
+Additifs tolérés pour tous les produits
 
 Tableau 1
 
@@ -850,13 +1167,14 @@ Séchage du raisin
 Production de sucre
 Production d’huile et hydrolyse de
 l’amidon
-Production de sucre, fabrication d’huile de
-colza
+Production de sucre, fabrication d’huile
+de colza jusqu’au 31 mars 2002 au plus
+tard
 Production de sucre
 Solvant
 Auxiliaire de filtration
-Agent de graissage, antiagglomérant, ou
-agent antimousse
+Agent de graissage, anti-agglomérant,
+ou agent antimousse
 -
 
 Hydroxyde de sodium
@@ -872,20 +1190,18 @@ Ichtyocolle
 Huiles végétales
 Gel ou solution colloïdale de dioxyde
 de silicium
-Charbon activé
 
--
-
-13
+18
 
 910.181
 
-Agriculture
+Agriculture biologique - O du DFE
 
 Désignation
 
 Remarque:
 
+Charbon activé
 Talc
 Bentonite
 Kaolin
@@ -900,8 +1216,8 @@ Isopropanol (Propanol-2)
 Antiagglomérant
 Antiagglomérant
 Processus de cristallisation dans la
-production de sucre, jusqu’au 31
-décembre 2006
+production de sucre, jusqu’au
+31 décembre 2006
 -
 
 Matériaux filtrants exempts d’amiante
@@ -919,10 +1235,8 @@ Agent de coagulation
 Régulation du pH dans la fabrication de
 ricotta
 Régulation de saumures
-Agent de coagulation, régulation de
-saumures, régulation du pH
-Agent de coagulation, régulation de
-saumures
+Agent de coagulation, régulation de saumures, régulation du pH
+Agent de coagulation, régulation de saumures
 
 Acide acétique
 Acide lactique
@@ -945,17 +1259,17 @@ Colorants naturels selon l’art. 164, al. 1,
 ODAI
 Shellac
 Silicates de calcium et de magnésium
-14
 
 Production de fumé pour la fumaison
 Etiquetage de meules de fromage
 Coloration de coquilles d’œufs
 Agent d’enrobage pour œufs
 Agent d’enrobage pour œufs
+19
 
 910.181
 
-Agriculture biologique - O du DFE
+Agriculture
 
 Cendres
 Graisses animales naturelles
@@ -968,11 +1282,14 @@ de viande et de fromage.
 
 Partie C
 Ingrédients d’origine agricole n’ayant pas été produits selon le mode
-de production biologique, y compris plantes sauvages cueillies ne
-répondant pas aux exigences fixées dans l’ordonnance
-sur l’agriculture biologique
-C.1. Produits végétaux non transformés et leurs produits dérivés, obtenus
+de production biologique, y compris plantes sauvages cueillies
+ne répondant pas aux exigences fixées dans l’ordonnance sur
+l’agriculture biologique
+C.1.
+
+Produits végétaux non transformés et leurs produits dérivés, obtenus
 selon les procédés mentionnés dans l’introduction, ch. 1, let. a
+
 C.1.1. Fruits, noix et graines comestibles
 Glands
 Framboises séchées (Rubus idaeus L.)
@@ -984,13 +1301,15 @@ C.1.2. Epices et herbes comestibles
 Cresson de fontaine (Nasturtium officinale)
 Petit galanga (Alpinia officinarum)
 Graines de raifort (Armoracia)
-Poivre vert (Piper nigrum) jusqu’au 30 avril 2001
 Poivre d’Amérique (Schinus molle L.)
 Safran bâtard (Cartamus tinctorius)
 C.1.3. Divers
 Algues, y compris les algues marines, dont l’utilisation est autorisée dans les méthodes traditionnelles d’élaboration des denrées alimentaires.
-C.2. Produits végétaux transformés selon les procédés mentionnés dans
+C.2.
+
+Produits végétaux transformés selon les procédés mentionnés dans
 l’introduction, ch. 1, let. b
+
 C.2.1. Graisses et huiles, raffinées ou non raffinées, n’ayant pas été modifiées
 chimiquement, provenant de végétaux autres que les végétaux suivants:
 cacao (Theobroma cacao)
@@ -998,14 +1317,14 @@ noix de coco (Cocos nucifera)
 olives (Olea europea)
 tournesols (Helianthus annuus)
 palme (Elaeis guineensis)
+colza (Brassica napus, rapa)
 
-15
+20
+
+Agriculture biologique - O du DFE
 
 910.181
 
-Agriculture
-
-colza (Brassica napus, rapa)
 safran bâtard (Carthamus tinctorius)
 sésame (Sesamum indicum)
 soja (Glycine max)
@@ -1019,25 +1338,29 @@ C.2.3. Divers
 Protéine de pois (Pisum ssp)
 Rhum: obtenu exclusivement à partir de jus de canne à sucre
 Kirsch
-C.3. Produits animaux non transformés et leurs produits dérivés obtenus selon
-les procédés mentionnés dans l’introduction, ch. 1, let. a
-Miel
+C.3.
+
+Produits animaux non transformés et leurs produits dérivés obtenus
+selon les procédés mentionnés dans l’introduction, ch. 1, let. a
+
+Miel, jusqu’au 30 juin 2002
 Organismes aquatiques, ne provenant pas de l’aquaculture et autorisés dans les méthodes traditionnelles d’élaboration des denrées alimentaires
-C.4. Produits animaux obtenus selon les procédés mentionnés dans
+C.4.
+
+Produits animaux obtenus selon les procédés mentionnés dans
 l’introduction, ch. 1, let. b
+
 Gélatine
-Babeurre en poudre, jusqu’au 1er août 2001
-Sucre de lait (Lactose), jusqu’au 1er août 2001
 Petit-lait en poudre
 
-16
-
-Agriculture biologique - O du DFE
+21
 
 910.181
 
+Agriculture
+
 Dispositions transitoires pour l’annexe 3, partie C, de la modification
-du 14 décembre 200014
+du 14 décembre 200020
 Les produits suivants peuvent être utilisés jusqu’au 25 mars 2001:
 Acérole
 Fenugrec
@@ -1061,17 +1384,17 @@ safran bâtard (Carthamus tinctorius)
 sésame (Sesamum indicum)
 soja (Glycine max)
 
-14
+20
+
+22
 
 RO 2001 252
 
-17
+Agriculture biologique - O du DFE
 
 910.181
 
-Agriculture
-
-Annexe 415
+Annexe 421
 (art. 4)
 
 Liste de pays
@@ -1079,15 +1402,13 @@ Argentine
 1.
 
 Produits:
-a. produits d’origine végétale, animaux et produits animaux non transformés au sens de l’art. 1, al. 1, let. a, de l’ordonnance du 22 septembre
-1997 sur l’agriculture biologique, sauf animaux et produits animaux
-portant ou destinés à porter des indications concernant la conversion à
-l’agriculture biologique;
+a. produits d’origine végétale, animaux et produits animaux non transformés au sens de l’art. 1, al. 1, let. a, de l’ordonnance sur l’agriculture
+biologique, sauf animaux et produits animaux portant ou destinés à
+porter des indications concernant la conversion à l’agriculture biologique;
 b. produits agricoles d’origine végétale et animale, transformés et devant
 servir à l’alimentation humaine, au sens de l’art. 1, al. 1, let. b, de
-l’ordonnance du 22 septembre 1997 sur l’agriculture biologique, sauf
-produits animaux portant ou destinés à porter des indications concernant la conversion à l’agriculture biologique et produits provenant de
-leur transformation.
+l’ordonnance sur l’agriculture biologique, sauf produits animaux portant ou destinés à porter des indications concernant la conversion à
+l’agriculture biologique et produits provenant de leur transformation.
 
 2.
 
@@ -1109,14 +1430,12 @@ Admission valable jusqu’au 30 juin 2003.
 
 Australie
 
-15
-
-18
+21
 
 1.
 
-Produits: les produits végétaux ainsi que les denrées alimentaires qui contiennent pour l’essentiel lesdits produits selon l’art. 1 de l’ordonnance du
-22 septembre 1997 sur l’agriculture biologique.
+Produits: les produits végétaux ainsi que les denrées alimentaires qui contiennent pour l’essentiel lesdits produits selon l’art. 1 de l’ordonnance sur
+l’agriculture biologique.
 
 2.
 
@@ -1128,13 +1447,17 @@ des produits végétaux doivent avoir été produits en Australie.
 Organes de certification:
 – Australian Quarantine and Inspection Service (AQIS) (Department of
 Agriculture, Fisheries and Forestry)
-– Bio-dynamic Research Institute (BDRI)
 
 Nouvelle teneur selon le ch. I, al. 3 de l’O du DFE du 14 déc. 2000 (RO 2001 252). Mise
-à jour selon le ch. I de l'O du DFE du 13 mars 2001 (RO 2001 1322).
+à jour selon le ch. I de l’O du DFE du 13 mars 2001 (RO 2001 1322) et le ch. II de l'O du
+DFE, en accord avec le DFI, du 7 nov. 2001, en vigueur depuis le 1er janv. 2002
+(RO 2002 228).
 
-Agriculture biologique - O du DFE
+23
 
+910.181
+
+–
 –
 –
 –
@@ -1142,8 +1465,9 @@ Agriculture biologique - O du DFE
 –
 4.
 
-910.181
+Agriculture
 
+Bio-dynamic Research Institute (BDRI)
 Biological Farmers of Australia (BFA)
 Organic Vignerons Association of Australia Inc. (OVAA)
 Organic Herb Growers of Australia Inc. (OHGA)
@@ -1171,7 +1495,7 @@ d’un mode de production écologique, des produits visés au point 1, let. b,
 doivent provenir de l’UE ou y avoir été importés:
 a. de Suisse; ou
 b. d’un pays tiers reconnu en vertu de l’art. 11, al. 1, du règlement (CEE)
-no 2092/9116, dans la mesure où cette reconnaissance est applicable au
+no 2092/9122, dans la mesure où cette reconnaissance est applicable au
 produit concerné; ou
 c. d’un pays tiers, dans la mesure où un pays membre de l’UE a reconnu,
 en vertu de l’art. 11, al. 6, du règlement (CEE) no 2092/91, que dans le
@@ -1190,24 +1514,23 @@ Admission valable jusqu’au 31 décembre 2002.
 Hongrie
 1.
 
-16
+22
+
+24
 
 Produits:
-a. produits végétaux au sens de l’art. 1, al. 1, let. a, de l’ordonnance du
-22 septembre 1997 sur l’agriculture biologique;
+a. produits végétaux au sens de l’art. 1, al. 1, let. a, de l’ordonnance sur
+l’agriculture biologique;
 b. produits agricoles végétaux, transformés et destinés à l’alimentation
 humaine ainsi que produits contenant pour l’essentiel ces composants,
 
 Peut être obtenu à l’OSEC, Stampfenbachstrasse 85, 8006 Zurich
 
-19
+Agriculture biologique - O du DFE
 
 910.181
 
-Agriculture
-
-au sens de l’art. 1, al. 1, let. b, de l’ordonnance du 22 septembre 1997
-sur l’agriculture biologique.
+au sens de l’art. 1, al. 1, let. b, de l’ordonnance sur l’agriculture biologique.
 2.
 
 Provenance: les produits visés au ch. 1, let. a, et les composants, issus d’un
@@ -1229,18 +1552,14 @@ KHT
 Admission valable jusqu’au 30 juin 2003.
 
 Israël
-
-20
-
 1.
 
 Produits:
-a. produits végétaux au sens de l’art. 1, al. 1, let. a, de l’ordonnance du
-22 septembre 1997 sur l’agriculture biologique;
+a. produits végétaux au sens de l’art. 1, al. 1, let. a, de l’ordonnance sur
+l’agriculture biologique;
 b. produits agricoles végétaux, transformés et destinés à l’alimentation
 humaine ainsi que produits contenant pour l’essentiel ces composants,
-au sens de l’art. 1, al. 1, let. b, de l’ordonnance du 22 septembre 1997
-sur l’agriculture biologique.
+au sens de l’art. 1, al. 1, let. b, de l’ordonnance sur l’agriculture biologique.
 
 2.
 
@@ -1250,25 +1569,45 @@ let. b, contenant pour l’essentiel ces produits, doivent provenir d’Israël.
 
 3.
 
-Organisme de certification: «Ministry of Agriculture and
-Development», Plant Protection and Inspection Services (PPI).
+Organisme de certification: «Ministry of Agriculture and Rural Development», Plant Protection and Inspection Services (PPIS).
 
 4.
 
 Admission valable jusqu’au 30 juin 2003.
 
-Rural
+République tchèque
+1.
 
-Agriculture biologique - O du DFE
+Produits: les produits végétaux ainsi que les denrées alimentaires qui contiennent pour l’essentiel lesdits produits selon l’art. 1 de l’ordonnance sur
+l’agriculture biologique.
+
+2.
+
+Provenance: les produits végétaux ainsi que les composants, issus de l’agriculture biologique, des denrées alimentaires qui contiennent pour l’essentiel
+des produits végétaux doivent avoir été produits en République tchèque.
+
+3.
+
+Organismes de certification:
+– KEZ o.p.s.
+– Division Politique structurelle et écologie (ministère de l’agriculture)
+
+4.
+
+Admission valable: jusqu’au 30 juin 2003.
+
+25
 
 910.181
 
-Annexe 517
+Agriculture
+
+Annexe 523
 (art. 4a, al. 1)
 
 Exigences propres au genre en matière de garde d’animaux de
 rente
-Les exigences fixées dans l’ordonnance SRPA du 7 décembre 199818 doivent être
+Les exigences fixées dans l’ordonnance SRPA du 7 décembre 199824 doivent être
 remplies.
 
 1
@@ -1304,7 +1643,7 @@ n’est pas admissible lorsqu’ils sont âgés de plus d’une semaine.
 
 2.
 
-Les animaux de l’espèce porcine doivent être gardés en groupes, à l'exception de la période de saillie (dix jours au maximum), de quelques jours précédant la mise bas et de la période d’allaitement. Les porcelets ne peuvent
+Les animaux de l’espèce porcine doivent être gardés en groupes, à l’exception de la période de saillie (dix jours au maximum), de quelques jours précédant la mise bas et de la période d’allaitement. Les porcelets ne peuvent
 être gardés sur des flat-decks ou dans des cages. Des aires d’exercice doivent
 permettre aux animaux de satisfaire leurs besoins naturels et de fouir. Pour
 cette dernière activité, différents substrats peuvent être utilisés.
@@ -1314,8 +1653,10 @@ cette dernière activité, différents substrats peuvent être utilisés.
 Volaille
 1.
 
-17
-18
+23
+24
+
+26
 
 Pour toutes les volailles, les bâtiments doivent remplir les conditions minimales suivantes:
 a. un tiers au moins de la surface (accessible) doit être en dur et ne peut
@@ -1326,14 +1667,14 @@ Introduite par le ch. II de l’O du DFE du 23 août 2000, en vigueur depuis le 
 2001 (RO 2000 2508).
 RS 910.132.5
 
-21
-
-910.181
-
-Agriculture
+Agriculture biologique - O du DFE
 
 b.
 c.
+
+d.
+
+910.181
 
 les pintades doivent disposer chacune de perchoirs de 20 cm au moins;
 chaque bâtiment avicole ne compte pas plus de
@@ -1347,7 +1688,6 @@ chaque bâtiment avicole ne compte pas plus de
 la surface totale utilisable des bâtiments avicoles pour volailles de chair
 de toute unité de production ne doit pas dépasser 1600 m2.
 
-d.
 2.
 
 La densité de peuplement des poules pondeuses par bâtiment est, pour la
@@ -1388,8 +1728,6 @@ un lac lorsque les conditions météorologiques le permettent.
 
 2
 
-22
-
 Alimentation
 1.
 
@@ -1406,9 +1744,13 @@ La part de composants produits d’une manière non biologique dans l’extrait
 sec peut être relevée dans les aliments pour porcs de 20 à 35% pour autant
 qu’il s’agisse de déchets de laiterie.
 
-Agriculture biologique - O du DFE
+27
 
 910.181
+
+28
+
+Agriculture
 
 4.
 
@@ -1437,13 +1779,11 @@ pour animaux et certains produits destinés à l’alimentation des animaux ne
 doivent pas avoir été obtenus par l’utilisation d’organismes génétiquement
 modifiés ou de leurs dérivés ou contenir de tels produits.
 
-23
-
 910.181
 
-Agriculture
+Agriculture biologique - O du DFE
 
-Annexe 619
+Annexe 625
 (art. 4a, al. 2)
 
 Exigences en matière de parcours et d’aire à climat extérieur
@@ -1452,7 +1792,7 @@ Exigences en matière de parcours et d’aire à climat extérieur
 Parcours pour les bovins (production de lait et de viande)
 
 Les exigences fixées dans l’annexe 2, ch. 1, de l’ordonnance SRPA du 7 décembre
-199820 doivent être remplies.
+199826 doivent être remplies.
 
 2.
 
@@ -1460,10 +1800,10 @@ Parcours pour les équidés, les moutons et les chèvres
 
 Animaux
 
-Surface totale (voir
-dont au moins ... m2 /
-remarque) au moins ... m2 animal non couverts
-/ animal
+Surface totale (voir remar- dont au moins ... m2 /
+que) au moins ... m2 /
+animal non couverts
+animal
 
 Animaux de
 9 + 0,7 par 100 kg 0,7 par 100 kg
@@ -1519,23 +1859,19 @@ Verrats
 Animaux de renouvellement 1,65
 et porcs à l’engrais de plus de
 60 kg
-Animaux de renouvellement 1,10
-et porcs à l’engrais de moins
-de 60 kg
-19
-20
 
-24
-
-0,45
+25
+26
 
 Introduite par le ch. II de l’O du DFE du 23 août 2000, en vigueur depuis le 1er janv.
 2001 (RO 2000 2508).
 RS 910.132.5
 
+29
+
 910.181
 
-Agriculture biologique - O du DFE
+Agriculture
 
 Animaux
 
@@ -1545,7 +1881,14 @@ au moins ... m2/animal
 
 Surface du parcours au moins ... m2/animal
 
+Animaux de renouvellement
+et porcs à l’engrais de moins
+de 60 kg
 Porcelets sevrés
+
+1,10
+
+0,45
 
 0,80
 
@@ -1563,25 +1906,24 @@ ni grilles. La surface présentant des trous, des fentes ou d’autres perforati
 Aire à climat extérieur pour la volaille de rente
 
 Les exigences fixées dans l’annexe 2, ch. 4, de l’ordonnance SRPA du 7 décembre
-199821 doivent être remplies.
+199827 doivent être remplies.
 
-21
+27
+
+30
 
 RS 910.132.5
 
-25
-
 910.181
 
-Agriculture
+Agriculture biologique - O du DFE
 
-Annexe 722
+Annexe 728
 (art. 4b)
 
 Exigences auxquelles doivent répondre «les matières premières,
 les composants simples et les additifs»
-L’ordonnance du DFE du 10 juin 1999 sur la production et la mise dans le commerce des aliments pour animaux, des additifs destinés à l’alimentation animale, des
-agents d’ensilage et des aliments diététiques pour animaux (O sur le Livre des aliments pour animaux, OLAA)23 sert de référence.
+L’ordonnance sur le Livre des aliments pour animaux (OLAA)29 sert de référence.
 Toutes les notions qui ne sont pas définies dans le détail sont utilisées au sens du
 Livre des aliments pour animaux.
 
@@ -1600,7 +1942,7 @@ naturel
 
 Pas de produits à base d’OGM
 
-Définition selon ODAI24
+Définition selon ODAI30
 
 112
 
@@ -1609,13 +1951,11 @@ modifiés
 
 Les procédés mentionnés dans
 l’annexe 1 OLAA autorisées, avec
-quatre restrictions. Sont interdites:
+trois restrictions. Sont interdites:
 – l’extraction par des solvants
 organiques (à l’exception de
 l’éthanol)
 – la solidification des graisses
-– l’hydrolyse par des acides ou
-bases
 – le raffinage au moyen d’un
 traitement chimique.
 
@@ -1631,22 +1971,24 @@ courtes sont autorisés dans la
 conservation d’ensilages et
 d’aliments pour volailles.
 
-22
-23
-24
+28
 
-26
+29
+30
 
 Cf. restrictions sous ch. 34
 
-Introduite par le ch. II de l’O du DFE du 23 août 2000, en vigueur depuis le 1er janv.
-2001 (RO 2000 2508).
+Introduite par le ch. II de l’O du DFE du 23 août 2000 (RO 2000 2508). Mise à jour selon
+le ch. II de l'O du DFE, en accord avec le DFI, du 7 nov. 2001, en vigueur depuis le 1er
+janv. 2002 (RO 2002 228).
 RS 916.307.1
 RS 817.02
 
+31
+
 910.181
 
-Agriculture biologique - O du DFE
+Agriculture
 
 13
 
@@ -1723,13 +2065,13 @@ ordonnance pour les matières
 premières et les aliments simples
 sont autorisés
 
+32
+
 Interdits
 
-27
+Agriculture biologique - O du DFE
 
 910.181
-
-Agriculture
 
 32
 
@@ -1820,14 +2162,14 @@ Seuls les levures tuées des genres
 Saccharomyces et Candida sont
 autorisées.
 
-28
-
 Doit être autorisée par l’organe de
 contrôle.
 
+33
+
 910.181
 
-Agriculture biologique - O du DFE
+Agriculture
 
 43
 
@@ -1885,10 +2227,7 @@ Sources naturelles uniquement
 OLAA, annexe 2, section E:
 Agents conservateurs
 
-Seuls sont autorisés les acides
-lactique, acétique, formique et
-propionique destinés aux aliments
-pour volailles et aux ensilages.
+Seuls sont autorisés les acides lactique, acétique, formique et propionique destinés aux aliments pour volailles et aux ensilages.
 
 56
 
@@ -1918,13 +2257,13 @@ coagulants
 
 Sources naturelles uniquement
 
-29
+34
+
+Agriculture biologique - O du DFE
 
 910.181
 
-Agriculture
-
-Annexe 825
+Annexe 831
 (art. 4c)
 
 Produits purs pour le nettoyage et la désinfection des bâtiments
@@ -1933,6 +2272,10 @@ et des installations servant à la garde d’animaux
 1.
 
 Produits autorisés
+-
+
+savons à base de potasse ou de soude
+
 -
 
 eau et vapeur
@@ -1987,12 +2330,8 @@ carbonate de sodium
 
 2.
 
-25
-26
-
-30
-
-savons à base de potasse ou de soude
+31
+32
 
 En outre, sont autorisés
 -
@@ -2002,9 +2341,17 @@ les produits à base de iode pour la désinfection des trayons
 -
 
 les produits détergents et désinfectants destinés aux installations de traite
-énumérés dans la liste pertinente de la Station fédérale de recherches laitières26.
+énumérés dans la liste pertinente de la Station fédérale de recherches laitières32.
 
 Introduite par le ch. II de l’O du DFE du 23 août 2000, en vigueur depuis le 1er janv.
 2001 (RO 2000 2508).
 A commander à la Station fédérale de recherches laitières, Schwarzenburgstrasse 161,
 3003 Liebefeld-Bern
+
+35
+
+910.181
+
+36
+
+Agriculture
