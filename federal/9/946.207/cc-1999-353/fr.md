@@ -4,8 +4,8 @@ sr: "946.207"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/353"
 title: "Ordonnance du 23 juin 1999 instituant des mesures à l'encontre de certaines personnes originaires de l'ancienne République fédérale de Yougoslavie"
 lang: "fr"
-version: "2002-11-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/353/20021129/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-353-20021129-fr-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/353/20030101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-353-20030101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,8 @@ de la République fédérale de Yougoslavie
 du 23 juin 19991 (Etat le 10 décembre 2002)
 
 Le Conseil fédéral suisse,
-vu l’art. 102, ch. 8, de la constitution2,3
+vu l’art. 2 de la loi fédérale du 22 mars 2002 sur l’application de sanctions
+internationales (loi sur les embargos)2,3
 arrête:
 
 Art. 14
@@ -45,16 +46,16 @@ créances monétaires, les lettres de change, les mandats ou autres moyens de
 paiement, les dépôts, les créances et reconnaissances de dette, les titres et
 titres de dette, les certificats de titres, les obligations, les titres de créance,
 les options, les lettres de gage, les dérivés; les recettes d’intérêts, les dividendes ou autres revenus ou plus-values engendrés par des biens en capital;
-les crédits, les droits à des compensations, les cautions, les garanties d’exécution de contrats ou autres engagements financiers; les accréditifs, les connaissements, les contrats d’assurance, les documents de titrisation de parts à
+les crédits, les droits à des compensations, les cautions, les garanties d’exécution de contrats ou autres engagements financiers; les accréditifs, les con-
 
 RO 1999 2224
 1
 Mise en vigueur par décision présidentielle du 15 juillet 1999
 2
-[RS 1 3]. A la disposition mentionnée correspond actuellement l’art. 184, al. 3 de la
-Constitution du 18 avril 1999 (RS 101).
+RS 946.231
 3
-Nouvelle teneur selon le ch. I de l’O du 27 nov. 2000 (RO 2001 110).
+Nouvelle teneur selon le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 3961).
 4
 Abrogé par le ch. I de l’O du 19 déc. 2001 (RO 2002 238).
 5
@@ -70,6 +71,7 @@ Abrogées par le ch. I de l’O du 27 nov. 2000 (RO 2001 110).
 
 Commerce extérieur
 
+naissements, les contrats d’assurance, les documents de titrisation de parts à
 des fonds ou à d’autres ressources financières et tout autre instrument de financement des exportations;
 d.
 
@@ -94,34 +96,25 @@ avoirs dont il y a lieu d’admettre qu’ils tombent sous le coup du gel des av
 2 Sur la déclaration doivent figurer le nom du bénéficiaire, ainsi que l’objet et le
 
 montant des avoirs gelés.
-Art. 7
+Art. 6a11
+
+Contrôles
+
+1 Le seco procède aux contrôles.
+2 Le contrôle à la frontière incombe à l’Administration fédérale des douanes.
+
+Art. 712
 
 Dispositions pénales
 
-1 Celui qui, intentionnellement, aura violé une disposition de la présente ordonnance
+1 Quiconque aura violé les dispositions de l’art. 2 sera puni conformément à l’art. 9
 
-sera puni des arrêts ou d’une amende de 500 000 francs au plus.
-2 En cas d’infraction par négligence, l’amende sera de 50 000 francs au plus.
-3 La tentative est punissable.
-4 L’action pénale se prescrit par cinq ans.
-5 La loi fédérale du 22 mars 1974 sur le droit pénal administratif11 est applicable. Le
-
-seco est chargé de la poursuite et du jugement des infractions, sous réserve de l’art.
-21, al. 1 et 3, de ladite loi.
-6 et 7 ... 12
-
-Art. 8
-
-Collaboration avec des autorités étrangères et les Nations Unies
-
-1 Les autorités compétentes en matière d’exécution, de contrôle, de prévention et de
-
-poursuite judiciaire peuvent collaborer avec les autorités étrangères compétentes et
-avec les Nations Unies.
-2 Elles peuvent notamment demander aux autorités étrangères et aux Nations Unies
-de leur transmettre les renseignements nécessaires. A cette fin, elles sont autorisées à
-leur communiquer des informations concernant la nature, la quantité, les lieux de
-destination et d’utilisation prévus, le but de l’utilisation, les destinataires des mar-
+de la loi sur les embargos.
+2 Quiconque aura violé les dispositions de l’art. 6 sera puni conformément à l’art. 10
+de la loi sur les embargos.
+3 Le seco est chargé de la poursuite et du jugement des infractions au sens des art. 9
+et 10 de la loi sur les embargos; il peut ordonner des saisies ou des confiscations.
+4 Les art. 11 et 14, al. 2, de la loi sur les embargos sont réservés.
 
 8
 9
@@ -134,129 +127,62 @@ destination et d’utilisation prévus, le but de l’utilisation, les destinata
 Abrogée par le ch. I de l’O du 27 nov. 2000 (RO 2001 110).
 Abrogé par le ch. I de l’O du 10 oct. 2000 (RO 2000 2589).
 Nouvelle teneur selon le ch. I de l’O du 27 nov. 2000 (RO 2001 110).
-RS 313.0
-Abrogés par le ch. I de l’O du 19 déc. 2001 (RO 2002 238).
+Introduit par le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 3961).
+Nouvelle teneur selon le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 3961).
 
 Mesures à l'encontre de la République fédérale de Yougoslavie
 
 946.207
 
-chandises, des composants et des technologies ainsi que les personnes qui ont pris
-part à leur fabrication, à leur livraison ou à leur activité d’intermédiaire, lorsque
-l’autorité étrangère ou les Nations Unies:
-a.
-
-sont tenues au secret de fonction, et
-
-b.
-
-donnent l’assurance que les renseignements seront uniquement utilisés pour
-l’obtention des informations désirées.
-
-Art. 9
-
-Entraide administrative au profit d’autorités étrangères et
-des Nations Unies
-
-1 Les autorités compétentes en matière d’exécution, de contrôle, de prévention et de
-poursuite judiciaire sont aussi habilitées à fournir des renseignements aux autorités
-étrangères et aux Nations Unies, conformément à l’art. 8, al. 2, lorsque l’autorité requérante:
-
-a.
-
-a besoin de ces renseignements pour la prévention ou la poursuite d’actes
-délictueux dans son pays;
-
-b.
-
-est tenue au secret de fonction;
-
-c.
-
-confirme que les renseignements obtenus ne seront utilisés dans une procédure pénale que dans les cas où l’entraide judiciaire internationale ne serait
-pas exclue; le seco décide en accord avec l’Office fédéral de la police;
-
-d.
-
-donne l’assurance que les renseignements obtenus seront uniquement utilisés
-à des fins conformes à celles de la présente ordonnance et ne seront pas
-transmis à des tiers, et
-
-e.
-
-assure la réciprocité.
-
-2 La loi du 20 mars 1981 sur l’entraide pénale internationale13 est réservée. Les vio-
-
-lations de l’embargo ne constituent pas des infractions à des mesures monétaires,
-économiques ou commerciales au sens de l’art. 3, al. 3, de cette loi.
-Art. 10
-
-Utilisation des renseignements
-
-Les autorités suisses ne sont autorisées à utiliser les renseignements obtenus qu’aux
-fins de l’exécution de la présente ordonnance. L’utilisation de ces renseignements
-dans une autre procédure pénale est réservée pour autant que des éléments concrets
-permettent de présumer qu’ils peuvent apporter des éclaircissements dans cette procédure.
+Art. 8 à 1013
 Art. 11
 
 Abrogation du droit en vigueur
 
 L’ordonnance du 1er juillet 1998 instituant des mesures à l’encontre à l’encontre de
 la République fédérale de Yougoslavie14 est abrogée.
+Art. 11a15
+Art. 12
+
+Entrée en vigueur16
+
+1 La présente ordonnance entre en vigueur le 16 juillet 1999, à 12 heures.
+2 ...17
 
 13
 14
+15
+16
+17
 
-RS 351.1
+Abrogés par le ch. I de l’O du 30 oct. 2002 (RO 2002 3961).
 [RO 1998 1845 2696, 1999 1793]
+Introduit par le ch. I de l’O du 10 oct. 2000 (RO 2000 2589). Abrogé par le ch. I de l’O
+du 30 oct. 2002 (RO 2002 3961).
+Nouvelle teneur selon le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 3961).
+Introduit par le ch. I de l’O du 27 nov. 2000 (RO 2001 110). Abrogé par le ch. I de l’O du
+30 oct. 2002 (RO 2002 3961).
 
 3
 
 946.207
 
-Art. 11a15
-
 Commerce extérieur
-
-Adaptation des annexes
-
-Le Département fédéral de l’économie peut, après consultation du Département fédéral des affaires étrangères et du Département fédéral de justice et police, adapter
-l’annexe 2.
-Art. 12
-
-Entrée en vigueur et durée de validité16
-
-1 La présente ordonnance entre en vigueur le 16 juillet 1999, à 12 heures.
-2 Elle a effet jusqu’au 31 décembre 2002.17
-
-15
-16
-17
-
-4
-
-Introduit par le ch. I de l’O du 10 oct. 2000 (RO 2000 2589). Nouvelle teneur selon le
-ch. I de l’O du 19 déc. 2001 (RO 2002 238).
-Nouvelle teneur selon le ch. I de l’O du 27 nov. 2000 (RO 2001 110).
-Introduit par le ch. I de l’O du 27 nov. 2000 (RO 2001 110). Nouvelle teneur selon le ch.
-I de l’O du 20 nov. 2002 (RO 2002 3963).
-
-Mesures à l'encontre de la République fédérale de Yougoslavie
-
-946.207
 
 Annexe 118
 
 18
 
-Abrogée par le ch. II de l’O du 19 déc. 2001 (RO 2002 238).
+4
 
-5
+Abrogée par le ch. II de l’O du 19 déc. 2001 (RO 2002 238).
 
 946.207
 
-Commerce extérieur
+Mesures à l'encontre de la République fédérale de Yougoslavie
 
 Annexe 219
 (art. 2, al. 1, et art. 6)
@@ -325,24 +251,18 @@ République du Monténégro, le 13 juin 1953
 
 19
 
-6
-
 Nouvelle teneur selon le ch. II de l’O du 19 déc. 2001 (RO 2002 238).
 
-Mesures à l'encontre de la République fédérale de Yougoslavie
+5
 
 946.207
+
+Commerce extérieur
 
 Annexe 320
 
 20
 
+6
+
 Abrogée par le ch. I de l’O du 10 oct. 2000 (RO 2000 2589).
-
-7
-
-946.207
-
-8
-
-Commerce extérieur
