@@ -1,0 +1,363 @@
+---
+jurisdiction: "TI"
+number: "5.4.3.1.1"
+title: "Regolamento d’applicazione della legge concernente il promovimento, il coordinamento ed il sussidiamento delle colonie di vacanza del 17 dicembre 1973"
+lang: "it"
+version: "2003-01-01"
+source: "https://www.lexfind.ch/tolv/111592/it"
+lexfind: "https://www.lexfind.ch/fe/de/tol/20752"
+format: "pdf"
+---
+
+5.4.3.1.1
+Regolamento
+d’applicazione della legge concernente il promovimento,
+il coordinamento ed il sussidiamento delle colonie di vacanza
+del 17 dicembre 1973
+(del 22 maggio 1974)
+IL CONSIGLIO DI STATO
+DELLA REPUBBLICA E CANTONE TICINO
+-
+
+-
+
+vista la legge sull’introduzione dei nuovi sistemi di sussidiamento a enti, istituti, associazioni,
+1
+fondazioni e aziende autonome nei settori di competenza del Dipartimento delle opere sociali
+del 5 giugno 2001;
+vista la relativa modificazione del 5 giugno 2001 degli art. 6 e 7 della legge sul promovimento
+e il coordinamento delle colonie di vacanza del 17 dicembre 1973;
+visto l’art. 22 della legge sul promovimento e il coordinamento delle colonie di vacanza del 17
+2
+dicembre 1973 (qui abbreviata: legge cantonale),
+decreta:
+Capitolo I
+Norme diverse
+
+Dipartimento competente
+3
+Art. 1
+Il Dipartimento della sanità e della socialità (qui abbreviato: Dipartimento) è incaricato
+dell’applicazione della legge cantonale e dei relativi decreti e regolamento; esso si avvale della
+Sezione del sostegno a enti e attività sociali (di seguito: Sezione) e dell’Ufficio dei giovani, della
+maternità e dell’infanzia (di seguito: Ufficio).
+Sussidi
+a) per la costruzione, la ricostruzione, l’ampliamento e
+l’ammodernamento
+1I sussidi per la costruzione, la ricostruzione, l’ampliamento l’ammodernamento di
+Art. 2
+colonie di vacanza (qui denominate colonie), l’acquisto di terreni idonei, di attrezzature ed
+arredamento, sono concessi solo se le attività cui sono riferite rientrano nel quadro della
+pianificazione cantonale e le opere proposte soddisfano le direttive tecniche emanate.
+2In particolare per l’acquisto di terreni e per la costruzione di nuove colonie devono essere
+osservate le norme seguenti:
+a) l’ubicazione deve essere di regola discosta dai centri abitati e tenere conto delle condizioni
+climatiche;
+b) il terreno deve possibilmente avere una superficie di mq 35 per posto letto, una buona
+insolazione estiva e invernale, ed essere di facile accessibilità veicolare e pedonale. Possono
+essere concesse deroghe, purché la superficie delle aree libere circostanti e del terreno
+acquistato equivalga a quella del terreno indicata in 35 mq per posto letto;
+c) la costruzione deve essere architettonicamente sobria, aderente al contesto ambientale e ai
+criteri di economicità e razionalità;
+d) la capienza delle colonie non deve superare di regola i 200 posti letto.
+3Il sussidio è limitato alle opere votate dal Gran Consiglio o dal Consiglio di Stato e non può
+estendersi ad opere aggiuntive realizzate nel corso della costruzione, ricostruzione, ampliamento e
+ammodernamento di colonie.
+Può essere fatta eccezione per lavori suppletori di provata utilità riservato il consenso preliminare
+del Consiglio di Stato.
+4
+
+b) per spese di esercizio
+5
+1Il contributo fisso versato dallo Stato è stabilito, dopo accertamento da parte dell’Ufficio
+Art. 3
+dei dati di preventivo e tenuto conto del risultato d’esercizio precedente, in base a un punteggio
+commisurato al luogo e alle strutture logistiche, alla durata e al numero dei turni di colonia
+
+1
+
+Denominazione modificata in «Dipartimento della sanità e della socialità» DE del 12.3.2002 in vigore
+dal 15.3.2002 BU 2002, 76.
+2
+Ingresso modificato dal R 3.12.2002; in vigore dal 1.1.2003 - BU 2002, 424.
+3
+Art. modificato dal R 3.12.2002; in vigore dal 1.1.2003 - BU 2002, 424.
+4
+Nota marginale modificata dal R 24.8.1994; in vigore dal 1.1.1995 - BU 1994, 459.
+5
+Art. modificato dal R 3.12.2002; in vigore dal 1.1.2003 - BU 2002, 427; precedenti modifiche: BU 1994,
+459; BU 1995, 114.
+
+1
+
+riconosciuti, alla fascia d’età preponderante e al numero degli ospiti del turno di colonia, e agli anni
+di riconoscimento della colonia.
+2Il contributo è versato solo per le giornate di effettiva occupazione dei posti letto da parte dei
+minorenni domiciliati nel Cantone.
+aa) soggiorno per normodotati
+6
+(art. 6 Legge cantonale)
+3Per i bambini bisognosi di cure accolti in colonie per bambini normodotati, il contributo fisso per
+giornata di presenza/ospite equivale all’importo corrispondente al punteggio massimo possibile.
+4Il Dipartimento emana tramite direttiva la ponderazione dei criteri di cui al cpv 1.
+bb) soggiorno di vacanza per minorenni bisognosi di
+cure (art. 7 Legge cantonale)
+7
+1Il contributo fisso versato dallo Stato per i soggiorni di vacanza per minorenni bisognosi
+Art. 3a
+di particolare cura è stabilito a preventivo tenuto conto del costo per giornata di presenza/ospite
+avuto dall’ente nell’anno precedente, calcolato sulla base dei dati di consuntivo.
+2Il costo per giornata di presenza/ospite per i nuovi enti e per enti esistenti che hanno subito
+modifiche rilevanti, viene calcolato sulla base del preventivo d’esercizio consegnato e
+concordemente a quanto stabilito per le colonie analoghe esistenti.
+3Il contributo è versato solo per le giornate di effettiva occupazione dei posti letto da parte dei
+minorenni domiciliati nel Cantone.
+4Per i bambini normodotati accolti in colonie per bambini bisognosi di cure, il contributo fisso per
+giornata di presenza/ospite equivale all’importo corrispondente al punteggio massimo possibile ai
+sensi dell’art. 3 di questo Regolamento.
+cc) versamento del contributo
+8
+1Il contributo fisso per giornata di presenza/ospite così come il numero massimo di
+Art. 3b
+giornate/ospiti sussidiato, sono decisi dall’Ufficio sui dati di preventivo.
+2Il sussidio versato a consuntivo corrisponde alle giornate di presenza effettive moltiplicate per il
+contributo fisso, tenuto conto del numero massimo di giornate/ospite stabilite a preventivo. L’Ufficio
+può versare entro il 30 giugno di ogni anno un adeguato acconto del sussidio.
+3Contro la decisione dell’Ufficio può essere interposto reclamo ai sensi dell’art. 4 cpv. 3 della
+Legge concernente le competenze organizzative del Consiglio di Stato e dei suoi Dipartimenti del
+25 giugno 1928 e del relativo regolamento.
+c) per soggiorni di vacanza
+9
+1L’Ufficio riconosce, quale canone locatizio massimo, i costi del capitale investito dedotti
+Art. 4
+i sussidi ed altre spese pertinenti dell’edificio messo a disposizione, calcolati in rapporto al periodo
+di occupazione.
+2Contro la decisione dell’Ufficio può essere interposto reclamo ai sensi dell’art. 4 cpv. 3 della
+Legge concernente le competenze organizzative del Consiglio di Stato e dei suoi Dipartimenti del
+25 giugno 1928 e del relativo regolamento.
+10
+
+Formazione e perfezionamento del personale
+11
+1L’ente da cui dipende una colonia riconosciuta deve provvedere alla formazione del
+Art. 5
+personale dirigente e dei monitori in collaborazione con l’Ufficio o con associazioni da essa
+riconosciute.
+2Il sussidio è deciso dall’Ufficio.
+3Contro la decisione dell’Ufficio può essere interposto reclamo ai sensi dell’art. 4 cpv. 3 della
+Legge concernente le competenze organizzative del Consiglio di Stato e dei suoi Dipartimenti del
+25 giugno 1928 e del relativo regolamento.
+Capitolo II
+Riconoscimento ed organizzazione interna delle colonie
+Riconoscimento
+12
+1L’erogazione dei sussidi è subordinata al riconoscimento della conformità delle colonie
+Art. 6
+alle disposizioni della legge cantonale e di questo regolamento.
+6
+
+Nota marginale introdotta dal R 3.12.2002; in vigore dal 1.1.2003 - BU 2002, 427.
+Art. introdotto dal R 3.12.2002; in vigore dal 1.1.2003 - BU 2002, 427.
+8
+Art. introdotto dal R 3.12.2002; in vigore dal 1.1.2003 - BU 2002, 427.
+9
+Art. modificato dal R 3.12.2002; in vigore dal 1.1.2003 - BU 2002, 427; precedenti modifiche: BU 1994,
+459; BU 1995, 114.
+10
+Nota marginale modificata dal R 24.8.1994, in vigore dal 1.1.1995 - BU 1994, 459.
+11
+Art. modificato dal R 3.12.2002; in vigore dal 1.1.2003 - BU 2002, 427; precedenti modifiche: BU 1994,
+459; BU 1995, 114.
+12
+Art. modificato dal R 3.12.2002; in vigore dal 1.1.2003 - BU 2002, 427.
+7
+
+2
+
+2Le colonie possono essere riconosciute per delega dalla Sezione alle condizioni indicate all’art. 2
+
+della legge cantonale e dal presente regolamento.
+3Le colonie che intendono ottenere il riconoscimento devono formulare istanza scritta entro il 31
+marzo corredata dei seguenti documenti:
+a) statuto e l’elenco degli anni in cui la colonia è stata riconosciuta;
+b) bilanci patrimoniali e conti d’esercizio dell’anno precedente;
+c) relazione sull’organizzazione della colonia indicando il genere, il numero e l’età degli ospiti, il
+luogo, il numero dei turni e la loro durata, il programma di occupazione annuale e la proprietà
+della colonia;
+d) elenco del personale per l’anno in corso e della relativa qualificazione;
+e) proposta per la determinazione della retta.
+Requisiti generali
+13
+1Ai fini del sussidiamento possono essere riconosciute le colonie di vacanza che, oltre
+Art. 6a
+quelli posti dalla legge cantonale, adempiono cumulativamente ai seguenti requisiti:
+a) una durata residenziale di almeno 14 giorni;
+b) un numero di partecipanti per turno di almeno 25 unità.
+2La Sezione, in considerazione di esigenze e situazioni particolari, può eccezionalmente
+riconoscere anche colonie che non soddisfano i requisiti prescritti al capoverso precedente, e
+segnatamente colonie speciali o per adolescenti.
+3Questo articolo annulla e sostituisce il Decreto esecutivo del 4 marzo 1998 concernente il
+riconoscimento delle colonie di vacanza ai fini del sussidiamento.
+Requisiti per il personale
+14
+Art. 7
+Le colonie devono disporre, secondo le disposizioni dipartimentali, di personale
+dirigente, educativo e assistenziale in numero sufficiente e con requisiti professionali richiesti
+dall’attività svolta dalla colonia.
+Requisiti per le strutture logistiche e le attrezzature
+Art. 8
+Le colonie devono adeguare i locali e le attrezzature in base alle direttive tecniche del
+Dipartimento.
+Capitolo III
+Procedura per la richiesta di sussidi
+Istanza di sussidio:
+1) di acquisto del terreno
+Art. 9
+Prima di avviare la procedura di acquisto di terreno dev’essere trasmessa al
+Dipartimento una proposta preliminare con la relazione sulla necessità e sul tipo di colonia che si
+intende realizzare, corredata dai seguenti documenti:
+a) estratto del Registro fondiario;
+b) costo presumibile del sedime;
+c) piano presumibile di finanziamento dell’acquisto;
+d) copia dello statuto oppure indicazioni sulla forma giuridica che si intende dare all’ente
+promotore.
+2) costruzione, ricostruzione, ampliamento
+e ammodernamento
+1Prima della elaborazione dei progetti definitivi deve essere trasmessa al Dipartimento
+Art. 10
+una domanda preliminare con una relazione indicante il tipo di colonia che si intende realizzare, il
+numero dei posti letto previsti, il genere e l’età degli ospiti, i turni e il programma annuo di
+occupazione.
+2Ottenuta dal Dipartimento l’autorizzazione preliminare l’amministrazione dell’ente che intende
+ottenere i sussidi previsti agli art. 4 e 5 della legge cantonale deve presentare una domanda
+corredata dai seguenti atti, in triplice copia:
+a) piano di situazione in scala 1:1000;
+b) progetto di massima in scala 1:100;
+c) preventivi dettagliati di spesa;
+d) programma di realizzazione dell’opera;
+e) relazione sulla situazione finanziaria dell’ente promotore.
+3L’inizio dei lavori è subordinato all’autorizzazione del Consiglio di Stato.
+3) attrezzature ed arredamento
+
+13
+14
+
+Art. introdotto dal R 3.12.2002; in vigore dal 1.1.2003 - BU 2002, 427.
+Art. introdotto dal R 3.12.2002; in vigore dal 1.1.2003 - BU 2002, 427.
+
+3
+
+1L’istanza per ottenere i sussidi previsti agli art. 4 e 5 della legge cantonale dev’essere
+Art. 11
+presentata prima dell’acquisto delle attrezzature e dell’arredamento e deve contenere:
+a) una relazione sulla necessità degli acquisti previsti;
+b) il preventivo di spesa;
+c) il piano di finanziamento.
+2L’acquisto è subordinato all’autorizzazione del Consiglio di Stato.
+
+4) esercizio
+15
+1L’istanza per ottenere i sussidi previsti dagli art. 6 e 7 della legge cantonale, deve
+Art. 12
+essere presentata ogni anno entro la fine del mese di marzo all’Ufficio giovani, della maternità e
+dell’infanzia e deve essere corredata dai seguenti atti:
+a) statuto e elenco degli anni in cui la colonia è stata riconosciuta;
+b) bilanci patrimoniali e conti d’esercizio dell’anno precedente;
+c) relazione sull’organizzazione della colonia indicando il genere, il numero e l’età degli ospiti, il
+luogo, il numero dei turni e la loro durata, il programma di occupazione annuale e la proprietà
+della colonia;
+d) elenco del personale per l’anno in corso e della relativa qualificazione;
+e) preventivo d’esercizio e proposta per la determinazione della retta.
+2Entro la metà del mese di ottobre all’Ufficio vanno presentati i seguenti documenti:
+a) bilancio patrimoniale dell’anno in corso;
+b) elenco del numero, del periodo e del luogo dei turni di colonia riconosciuti;
+c) l’elenco nominativo, il domicilio, l’anno di nascita ed i rispettivi giorni di presenza effettiva dei
+minorenni ospitati;
+d) le generalità del proprietario della casa in cui si é svolto il turno di colonia;
+e) conto di esercizio economico di consuntivo;
+3L’Ufficio stabilisce le modalità di presentazione dei documenti di preventivo e di consuntivo.
+5) soggiorni di vacanza
+16
+1Prima dell’organizzazione del soggiorno di vacanza l’ente che promuove per la prima
+Art. 13
+volta una colonia sottopone all’Ufficio una relazione dalla quale si possa desumere:
+a) il genere e l’età degli ospiti;
+b) l’indicazione del luogo e dello stabile nel quale si svolge il soggiorno di vacanza;
+c) il numero e la qualificazione del personale;
+d) il preventivo di spesa e il canone di locazione;
+e) le modalità di organizzazione del soggiorno di vacanza.
+2La concessione del sussidio è subordinata all’autorizzazione dell’Ufficio.
+6) formazione del personale
+17
+Art. 14
+Prima dell’inizio del corso di formazione deve essere chiesta l’autorizzazione all’Ufficio,
+indicando il periodo e il programma di formazione che si intende seguire e il relativo preventivo di
+spesa.
+Capitolo IV
+Commissione consultiva
+Composizione
+18
+Art. 15
+La Commissione consultiva (qui abbreviata commissione) è composta dai
+rappresentanti dei Dipartimenti della sanità e della socialità, dell’educazione, cultura e sport e di
+enti, servizi e istituti che si occupano di colonie di vacanza.
+Competenze
+Art. 16
+La commissione esprime il proprio parere:
+a) sulle istanze di costruzione;
+b) sulle modalità di concessione del sussidio ricorrente annuale;
+c) su ogni proposta di modificazione della legge cantonale e del relativo regolamento di
+applicazione.
+Convocazione
+15
+
+Art. modificato dal R 3.12.2002; in vigore dal 1.1.2003 - BU 2002, 427; precedenti modifiche: BU 1994,
+459; BU 1995, 114.
+16
+Art. modificato dal R 3.12.2002; in vigore dal 1.1.2003 - BU 2002, 427; precedenti modifiche: BU 1994,
+459; BU 1995, 114.
+17
+Art. modificato dal R 3.12.2002; in vigore dal 1.1.2003 - BU 2002, 427; precedenti modifiche: BU 1994,
+459; BU 1995, 114.
+18
+Art. modificato dal R 3.12.2002; in vigore dal 1.1.2003 - BU 2002, 427; precedente modifica: BU 1993,
+391.
+
+4
+
+Art. 17
+La commissione è convocata dal presidente o ad istanza di almeno tre membri. Il
+presidente in via eccezionale ha la facoltà di consultare la commissione mediante la circolazione
+degli atti.
+Votazione
+1Le decisioni sono prese a maggioranza assoluta dei presenti.
+Art. 18
+2Il presidente vota per ultimo.
+3In caso di parità di voti, il presidente decide.
+Indennità
+Art. 19
+I membri della commissione ricevono le indennità riconosciute dalle commissioni
+nominate dal Consiglio di Stato.
+Norma transitoria
+1Per il 2003, il contributo fisso accordato agli enti sulla base degli art. 3 e 3a del
+Art. 20
+presente Regolamento, verrà calcolato tenuto conto della necessità di evitare un eventuale
+19
+consistente calo delle risorse rispetto all’anno 2002.
+2Le colonie che intendono ottenere il riconoscimento devono formulare istanza scritta corredata dai
+documenti indicati dall’art. 6, cpv. 2, entro il 30 settembre 1974.
+Entrata in vigore
+20
+Art. 21
+Il presente regolamento entra in vigore con la pubblicazione nel Bollettino ufficiale
+delle leggi e degli atti esecutivi.
+
+Pubblicato nel BU 1974, 175.
+
+19
+20
+
+Cpv. modificato dal R 3.12.2002; in vigore dal 1.1.2003 - BU 2002, 427.
+Entrata in vigore: 7 giugno 1974 - BU 1974, 175.
+
+5
