@@ -4,8 +4,8 @@ sr: "916.131.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/50"
 title: "Ordonnance du 7 décembre 1998 sur les mesures en faveur du marché des fruits et des légumes (Ordonnance sur les fruits et les légumes)"
 lang: "fr"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/50/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-50-20040101-fr-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/50/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-50-20050101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ et des légumes
 916.131.11
 
 (Ordonnance sur les fruits et les légumes)1
-du 7 décembre 1998 (Etat le 22 décembre 2003)
+du 7 décembre 1998 (Etat le 7 décembre 2004)
 
 Le Conseil fédéral suisse,
 vu les art. 10, 177, al. 1, et 185, al. 3, de la loi du 29 avril 1998 sur l’agriculture
@@ -31,7 +31,8 @@ Contributions pour des mesures internes
 
 1 La Confédération peut allouer des contributions pour des mesures d’allégement du
 
-marché des cerises et des pruneaux de table, notamment pour les livraisons aux régions de montagne.
+marché des cerises et des pruneaux de table, notamment pour les livraisons aux
+régions de montagne.
 2 Les contributions allouées par voie de décision par l’Office fédéral de l’agriculture
 
 (office) se calculent en fonction des frais d’emballage, de transport et de mise en
@@ -48,7 +49,8 @@ conserve transformées.4
 2 ...5
 3 Les contributions à l’exportation des cerises noires à conserve transformées ne sont
 
-versées que si les récoltes de cerises à conserve sont prises en charge. Ces contributions sont allouées en fonction de la prise en charge de la récolte du pays par les entreprises.
+versées que si les récoltes de cerises à conserve sont prises en charge. Ces contributions sont allouées en fonction de la prise en charge de la récolte du pays par les
+entreprises.
 RO 1999 415
 1
 Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
@@ -246,7 +248,7 @@ porte sur des surfaces reconverties inférieures à 1,5 ha.
 4
 
 Introduite par le ch. I de l’O du 26 nov. 2003, en vigueur du 1er janv. 2004
-jusqu'au 31 déc. 2011 (RO 2003 4909).
+jusqu’au 31 déc. 2011 (RO 2003 4909).
 RS 910.91
 
 916.131.11
@@ -284,9 +286,9 @@ d.
 toute autre culture pérenne de fruits ou légumes de table qui ne bénéficient
 pas d’une protection à la frontière.
 
-3 La plantation doit avoir lieu dans un délai maximal d’un an à compter du dépôt de
+3 La plantation doit avoir lieu dans un délai maximal de 18 mois à compter du jour
 
-la requête.
+du dépôt de la requête.8
 4 Aucune contribution n’est versée lorsque la requête d’un groupe de producteurs
 
 porte sur des surfaces reconverties inférieures à 1 ha.
@@ -295,7 +297,7 @@ Art. 9d
 Montant des contributions
 
 1 Le montant des contributions est calculé sur la base suivante:
-fr./ha
+Fr./ha
 
 Reconversion:
 Cultures de cerisiers
@@ -307,19 +309,29 @@ Cultures de pruniers
 Cultures novatrices:
 Cultures de cerisiers pour la conserve
 Cultures de pêchers et de nectariniers
-Cultures de pruniers
+Cultures de mirabelles et de reines-claudes
+Cultures de prunes américano-japonaises
 Vignes de raisins de table
 Cultures d’asperges
 
 14 000
 14 000
+14 000
 22 000
 37 000
-12 000
+12 000.9
 
 2 Pour les cultures novatrices au sens de l’art. 9c, al. 2, let d, le montant des contri-
 
 butions est fixé sur la base de 30 % de la valeur standard du capital plantes.
+
+8
+9
+
+Nouvelle teneur selon le ch. I de l’O du 10 nov. 2004, en vigueur depuis le 1er janv. 2005
+(RO 2004 4909).
+Nouvelle teneur selon le ch. I de l’O du 10 nov. 2004, en vigueur depuis le 1er janv. 2005
+(RO 2004 4909).
 
 5
 
@@ -407,8 +419,9 @@ Art. 11
 
 Relevés statistiques
 
-L’office alloue des contributions pour les relevés statistiques réalisés dans le domaine des fruits au sens de l’ordonnance du 30 juin 1993 concernant l’exécution des
-relevés statistiques fédéraux8.
+L’office alloue des contributions pour les relevés statistiques réalisés dans le
+domaine des fruits au sens de l’ordonnance du 30 juin 1993 concernant l’exécution
+des relevés statistiques fédéraux10.
 
 Section 5
 
@@ -460,7 +473,7 @@ d’allégement du marché et de mise en valeur.
 
 centré de jus de pommes et de poires, l’office consulte les organisations associées.
 
-8
+10
 
 RS 431.012.1
 
@@ -474,8 +487,8 @@ Agriculture
 
 Dispositions finales
 
-Art. 169
-Art. 16a10
+Art. 1611
+Art. 16a12
 
 Dispositions transitoires de la modification du 26 novembre 2003
 
@@ -488,8 +501,8 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1999.
 
-9
-10
+11
+12
 
 8
 

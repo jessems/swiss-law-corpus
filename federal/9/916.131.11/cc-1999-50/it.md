@@ -4,8 +4,8 @@ sr: "916.131.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/50"
 title: "Ordinanza del 7 dicembre 1998 concernente provvedimenti a favore del mercato della frutta e della verdura (Ordinanza sulla frutta e la verdura)"
 lang: "it"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/50/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-50-20040101-it-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/50/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-50-20050101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,11 @@ della frutta e della verdura
 916.131.11
 
 (Ordinanza sulla frutta e la verdura)1
-del 7 dicembre 1998 (Stato 22 dicembre 2003)
+del 7 dicembre 1998 (Stato 7 dicembre 2004)
 
 Il Consiglio federale svizzero,
-visti gli articoli 10, 177 capoverso 1 e 185 capoverso 3 della legge del 29 aprile
-19982 sull’agricoltura (LAgr),3
+visti gli articoli 10, 177 capoverso 1 e 185 capoverso 3 della legge del
+29 aprile 19982 sull’agricoltura (LAgr),3
 ordina:
 
 Sezione 1:
@@ -32,10 +32,11 @@ Contributi a provvedimenti interni
 1 La Confederazione può versare contributi per provvedimenti di sgravio del mercato
 
 delle ciliegie e delle prugne da tavola, soprattutto per forniture nelle regioni di montagna.
-2 I contributi stanziati dall’Ufficio federale dell’agricoltura (Ufficio federale) me-
+2I
 
-diante decisione sono commisurati all’onere per le spese di imballaggio, trasporto e
-smercio.
+contributi stanziati dall’Ufficio federale dell’agricoltura (Ufficio federale)
+mediante decisione sono commisurati all’onere per le spese di imballaggio, trasporto
+e smercio.
 Art. 2
 
 Contributi all’esportazione
@@ -51,21 +52,21 @@ versati in funzione dei ritiri indigeni comprovati dalle aziende.
 
 RU 1999 415
 1
-Nuovo testo giusta il n. I dell'O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003
-4909).
+Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4909).
 2
 RS 910.1
 3
-Nuovo testo giusta il n. I dell'O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003
-4909).
+Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4909).
 4
-Nuovo testo giusta il n. I dell'O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003
-4909).
+Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4909).
 5
-Nuovo testo giusta il n. I dell'O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003
-4909).
+Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4909).
 6
-Abrogato dal n. I dell'O del 26 nov. 2003, con effetto dal 1° gen. 2004 (RU 2003 4909).
+Abrogato dal n. I dell’O del 26 nov. 2003, con effetto dal 1° gen. 2004 (RU 2003 4909).
 
 1
 
@@ -215,14 +216,14 @@ Art. 9b
 
 Contributi per le riconversioni
 
-1 Sono concessi contributi per la riconversione di colture di mele, pere, prugne e ci-
+1 Sono concessi contributi per la riconversione di colture di mele, pere, prugne e
 
-liegie comprendenti il numero minimo di alberi previsto all’articolo 22 capoverso 2
-dell’ordinanza del 7 dicembre 19988 sulla terminologia agricola.
+ciliegie comprendenti il numero minimo di alberi previsto all’articolo 22 capoverso 2 dell’ordinanza del 7 dicembre 19988 sulla terminologia agricola.
 2 Per riconversione si intendono l’estirpazione di una coltura di mele, pere, prugne e
 
-ciliegie e il reimpianto di una coltura di prugne o di ciliegie su una superficie di dimensioni uguali durante lo stesso anno o l’anno successivo. Sono concessi contributi
-per l’impianto di colture:
+ciliegie e il reimpianto di una coltura di prugne o di ciliegie su una superficie di
+dimensioni uguali durante lo stesso anno o l’anno successivo. Sono concessi
+contributi per l’impianto di colture:
 a.
 
 di almeno 300 alberi per ha per le prugne e 500 alberi per ha per le ciliegie;
@@ -255,7 +256,7 @@ di verdura delle quali è stata prevista la commercializzazione.
 
 4
 
-Introdotta dal n. I dell'O del 26 nov. 2003, in vigore dal 1° gen. 2004 fino al 31 dic. 2011
+Introdotta dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 fino al 31 dic. 2011
 (RU 2003 4909).
 RS 910.91
 
@@ -284,7 +285,7 @@ d.
 ogni altra coltura perenne di frutta o verdura da tavola per la quale non vi è
 una protezione alla frontiera.
 
-3 L’impianto deve avvenire entro un anno dall’inoltro della domanda.
+3 L’impianto deve avvenire entro 18 mesi dall’inoltro della domanda.9
 4 Non vengono concessi contributi qualora la domanda di un gruppo di produttori
 
 concerna superfici di riconversione inferiori a 1 ha.
@@ -305,15 +306,17 @@ Colture di prugne
 Colture innovatrici:
 Colture di ciliegie da conserva
 Colture di pesche e nettarine
-Colture di prugne
+Colture di mirabelle e regina claudia
+Colture di prugne americano-giapponesi
 Vigneti di uva da tavola
 Colture di asparagi
 
 14 000
 14 000
+14 000
 22 000
 37 000
-12 000
+12 000.10
 
 2 Per le colture innovatrici di cui all’articolo 9c capoverso 2 lettera d l’ammontare
 
@@ -324,6 +327,9 @@ Domande
 
 1 La domanda deve contenere le indicazioni seguenti:
 
+9
+10
+
 a.
 
 nome e indirizzo del gestore;
@@ -332,6 +338,17 @@ b.
 
 nome e indirizzo dei membri del gruppo di produttori nell’ambito del quale
 vengono coordinati la riconversione o l’impianto di colture innovatrici;
+
+Nuovo testo giusta il n. I dell’O del 10 nov. 2004, in vigore dal 1° gen. 2005
+(RU 2004 4909).
+Nuovo testo giusta il n. I dell’O del 10 nov. 2004, in vigore dal 1° gen. 2005
+(RU 2004 4909).
+
+5
+
+916.131.11
+
+Agricoltura
 
 c.
 
@@ -345,12 +362,6 @@ numero di catasto delle particelle;
 e.
 
 superficie da impiantare o, se del caso, da estirpare, in m2;
-
-5
-
-916.131.11
-
-Agricoltura
 
 f.
 
@@ -398,17 +409,9 @@ Art. 11
 Rilevazioni statistiche
 
 L’Ufficio federale accorda contributi per le rilevazioni statistiche nell’ambito della
-frutta conformemente all’ordinanza del 30 giugno 19939 sull’esecuzione di rilevazioni statistiche federali.
+frutta conformemente all’ordinanza del 30 giugno 199311 sull’esecuzione di rilevazioni statistiche federali.
 
-Sezione 5: Organizzazioni
-Art. 12
-
-Collaborazione di organizzazioni
-
-1 L’Ufficio federale può valersi di organizzazioni nell’esecuzione dei provvedimenti
-
-di sgravio del mercato e di valorizzazione.
-9
+11
 
 6
 
@@ -418,6 +421,14 @@ RS 431.012.1
 
 Frutta e verdura
 
+Sezione 5: Organizzazioni
+Art. 12
+
+Collaborazione di organizzazioni
+
+1 L’Ufficio federale può valersi di organizzazioni nell’esecuzione dei provvedimenti
+
+di sgravio del mercato e di valorizzazione.
 2 L’organizzazione che collabora deve garantire:
 
 a.
@@ -439,7 +450,8 @@ Esecuzione dei provvedimenti di sgravio del mercato
 e di valorizzazione
 
 L’Ufficio federale decide, su richiesta delle organizzazioni e in base alla situazione
-vigente sul mercato e in materia di approvvigionamento, circa l’esecuzione e la durata dei provvedimenti. Fissa i dettagli dell’esecuzione.
+vigente sul mercato e in materia di approvvigionamento, circa l’esecuzione e la
+durata dei provvedimenti. Fissa i dettagli dell’esecuzione.
 Art. 14
 
 Ricorso a ditte
@@ -457,9 +469,15 @@ vedimenti di sgravio del mercato e di valorizzazione e li valuta.
 
 concentrato di mele e pere, l’Ufficio federale sente l’organizzazione coinvolta.
 
+7
+
+916.131.11
+
+Agricoltura
+
 Sezione 6: Disposizioni finali
-Art. 1610
-Art. 16a11
+Art. 1612
+Art. 16a13
 
 Disposizioni transitorie della modifica del 26 novembre 2003
 
@@ -472,16 +490,10 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1999.
 
-10
-11
-
-Abrogato dal n. I dell'O del 26 nov. 2003, con effetto dal 1° gen. 2004 (RU 2003 4909).
-Introdotto dal n. I dell'O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4909).
-
-7
-
-916.131.11
+12
+13
 
 8
 
-Agricoltura
+Abrogato dal n. I dell’O del 26 nov. 2003, con effetto dal 1° gen. 2004 (RU 2003 4909).
+Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4909).
