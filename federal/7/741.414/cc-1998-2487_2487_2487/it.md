@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/2487_2487_2487"
 title: "Ordinanza del 2 settembre 1998 concernente le esigenze tecniche per motoveicoli, quadricicli leggeri a motore, quadricicli a motore e tricicli a motore (OETV 3)"
 short: "OETV 3"
 lang: "it"
-version: "2002-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2487_2487_2487/20021001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2487_2487_2487-20021001-it-pdf-a.pdf"
+version: "2003-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2487_2487_2487/20030801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2487_2487_2487-20030801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ e tricicli a motore
 741.414
 
 (OETV 3)
-del 2 settembre 1998 (Stato 15 ottobre 2002)
+del 2 settembre 1998 (Stato 1° luglio 2003)
 
 Il Consiglio federale svizzero,
 visti gli articoli 8 capoverso 1, 9 capoversi 1 e 3, 18 capoverso 2 nonché 106 capoversi 1, 6 e 10 della legge sulla circolazione stradale (LCStr)1,
@@ -126,8 +126,10 @@ Esigenze generali
 
 1.2.15
 
-I veicoli che rientrano nel campo d’applicazione della presente ordinanza devono corrispondere completamente alle prescrizioni della CE (direttive CEE/CE), menzionate ai numeri 2.4–2.10, o della Commissione
-economica per l’Europa (regolamenti ECE), come anche ai dati del fabbricante conformemente all’elenco completo giusta l’allegato I della direttiva n. 92/61/CEE del Consiglio, del 30 giugno 1992, relativa
+I veicoli che rientrano nel campo d’applicazione della presente ordinanza devono corrispondere completamente alle prescrizioni della CE
+(direttive CEE/CE), menzionate ai numeri 2.4–2.10, o della Commissione economica per l’Europa (regolamenti ECE), come anche ai dati del
+fabbricante conformemente all’elenco completo giusta l’allegato I della
+direttiva n. 92/61/CEE del Consiglio, del 30 giugno 1992, relativa
 all’omologazione dei veicoli a motore a due o tre ruote, o conformemente all’elenco completo giusta l’allegato I della direttiva
 n. 2002/24/CE del Parlamento europeo e del Consiglio, del 18 marzo
 2002, relativa all’omologazione dei veicoli a motore a due o tre ruote e
@@ -152,12 +154,14 @@ quadricicli a motore e tricicli a motore
 
 1.2.1.16
 
-Le esigenze tecniche giusta il n. 1.2.1 sono adempiute se sono stati presentati un’approvazione generale CE o un certificato di conformità CE
-giusta la direttiva n. 92/61/CEE del Consiglio, del 30 giugno 1992, relativa all’omologazione dei veicoli a motore a due o tre ruote. Inoltre la
-conformità alle esigenze tecniche può essere provata mediante approvazioni parziali CE, approvazioni internazionali equivalenti o dichiarazioni
-di conformità, o giusta la direttiva n. 2002/24/CE del Parlamento europeo e del Consiglio, del 18 marzo 2002, relativa all’omologazione dei
-veicoli a motore a due o tre ruote e che abroga la direttiva n. 92/61/CEE
-del Consiglio.
+Le esigenze tecniche giusta il n. 1.2.1 sono adempiute se sono stati
+presentati un’approvazione generale CE o un certificato di conformità
+CE giusta la direttiva n. 92/61/CEE del Consiglio, del 30 giugno 1992,
+relativa all’omologazione dei veicoli a motore a due o tre ruote. Inoltre
+la conformità alle esigenze tecniche può essere provata mediante approvazioni parziali CE, approvazioni internazionali equivalenti o dichiarazioni di conformità, o giusta la direttiva n. 2002/24/CE del Parlamento
+europeo e del Consiglio, del 18 marzo 2002, relativa all’omologazione
+dei veicoli a motore a due o tre ruote e che abroga la direttiva n.
+92/61/CEE del Consiglio.
 
 1.2.1.2
 
@@ -244,11 +248,14 @@ Esigenze tecniche
 Alle singole esigenze tecniche per motoveicoli, quadricicli leggeri a
 motore, quadricicli a motore e tricicli a motore, corrispondentemente
 alla loro classificazione si applicano le prescrizioni della CE (direttive
-CEE/CE), menzionate ai numero 2.4–2.10, o della Commissione economica per l’Europa (regolamenti ECE) e i dati del fabbricante conformemente all’elenco completo giusta l’allegato I della direttiva
+CEE/CE), menzionate ai numero 2.4–2.10, o della Commissione
+economica per l’Europa (regolamenti ECE) e i dati del fabbricante
+conformemente all’elenco completo giusta l’allegato I della direttiva
 n. 92/61/CEE del Consiglio, del 30 giugno 1992, relativa all’omologazione dei veicoli a motore a due o tre ruote, o conformemente all’elenco
-completo dell’allegato I della direttiva n. 2002/24/CE del Parlamento europeo e del Consiglio, del 18 marzo 2002, relativa all’omologazione dei
-veicoli a motore a due o tre ruote e che abroga la direttiva n. 92/61/CEE
-del Consiglio.
+completo dell’allegato I della direttiva n. 2002/24/CE del Parlamento
+europeo e del Consiglio, del 18 marzo 2002, relativa all’omologazione
+dei veicoli a motore a due o tre ruote e che abroga la direttiva n.
+92/61/CEE del Consiglio.
 
 2.1a10
 
@@ -258,7 +265,8 @@ CE pertinenti.
 
 2.2
 
-I testi delle direttive CEE/CE e dei regolamenti ECE menzionati non sono pubblicati né nella Raccolta ufficiale (RU), né nella Raccolta
+I testi delle direttive CEE/CE e dei regolamenti ECE menzionati non
+sono pubblicati né nella Raccolta ufficiale (RU), né nella Raccolta
 sistematica del diritto federale (RS). Possono essere esaminati presso
 l’Ufficio federale delle strade (USTRA). I testi delle direttive CE possono essere ottenuti, contro pagamento, presso il Centro svizzero
 d’informazioni sulle norme tecniche (switec), Bürglistrasse 29,
@@ -305,27 +313,22 @@ Dati prescritti
 Posto per il montaggio della targa
 ufficiale posteriore
 
-2.5
+2.513
 
-Propulsione/Gas di scarico/
+Propulsione/Gas di scarico/Livello sonoro
 
-Capitolo Reg. ECE
-n.
-
-93/93/CEE
-93/34/CEE
-93/94/CEE
-
-Livello sonoro
 2.5.1
-2.5.2
-2.5.3
 
 Velocità massima, coppia massima,
 potenza utile massima del motore
 Provvedimenti contro
 l’inquinamento atmosferico
 Livello sonoro ammesso e dispositivo di scappamento
+Provvedimenti contro l'inquinamento atmosfero
+
+2.5.2
+2.5.3
+2.5.4
 
 2.6
 
@@ -364,6 +367,15 @@ Dispositivi d’illuminazione
 
 Installazione dei dispositivi di illuminazione e di segnalazione luminosa
 
+13
+
+Capitolo Reg. ECE
+n.
+
+93/93/CEE
+93/34/CEE
+93/94/CEE
+
 95/1/CE
 97/24/CE
 
@@ -373,11 +385,18 @@ Installazione dei dispositivi di illuminazione e di segnalazione luminosa
 
 9
 
+2002/51/CE
+
 97/24/CE
 
 1
 
 93/14/CEE
+
+ECE-R 30
+ECE-R 54
+ECE-R 64
+ECE-R 75
 
 ECE-R 78
 
@@ -393,14 +412,12 @@ ECE-R 78
 
 93/92/CEE
 
-ECE-R 30
-ECE-R 54
-ECE-R 64
-ECE-R 75
-
 ECE-R 16
 
 ECE-R 53
+
+Nuovo testo giusta il n. I dell'O del 16 giu. 2003, in vigore dal 1°ago. 2003
+(RU 2003 1824).
 
 5
 
@@ -442,9 +459,9 @@ Indicatore di velocità
 2.10.8
 2.10.9
 2.10.10
-2.10.1113
+2.10.1114
 
-13
+14
 
 6
 
@@ -537,15 +554,17 @@ gli obblighi che potrebbero accompagnare queste facilitazioni.
 3.3.2
 
 Per l’applicazione dei regolamenti internazionali menzionati in Allegato
-2 OETV14 15 vigono le disposizioni transitorie di detti regolamenti; tuttavia la data dell’importazione o della costruzione in Svizzera è determinante per l’immatricolazione.
+2 OETV15 16 vigono le disposizioni transitorie di detti regolamenti;
+tuttavia la data dell’importazione o della costruzione in Svizzera è
+determinante per l’immatricolazione.
 
 3.4
 
 Entrata in vigore
 La presente ordinanza entra in vigore il 1° ottobre 1998.
 
-14
 15
+16
 
 RS 741.41
 Nuovo termine giusta il n. I dell’O del 21 ago. 2002, in vigore dal 1° ott. 2002
@@ -557,9 +576,9 @@ Nuovo termine giusta il n. I dell’O del 21 ago. 2002, in vigore dal 1° ott. 2
 
 Circolazione stradale
 
-Allegato16
+Allegato17
 
-16
+17
 
 8
 

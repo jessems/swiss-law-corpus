@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/2487_2487_2487"
 title: "Ordonnance du 2 septembre 1998 concernant les exigences techniques requises pour les motocycles, quadricycles légers à moteur, quadricycles à moteur et tricycles à moteur (OETV 3)"
 short: "OETV 3"
 lang: "fr"
-version: "2002-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2487_2487_2487/20021001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2487_2487_2487-20021001-fr-pdf-a.pdf"
+version: "2003-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2487_2487_2487/20030801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2487_2487_2487-20030801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ quadricycles à moteur et tricycles à moteur
 741.414
 
 (OETV 3)
-du 2 septembre 1998 (Etat le 15 octobre 2002)
+du 2 septembre 1998 (Etat le 1er juillet 2003)
 
 Le Conseil fédéral suisse,
 vu les articles 8, 1er alinéa, 9, 1er et 3e alinéas, 18, 2e alinéa et 106, 1er, 6e et
@@ -131,10 +131,10 @@ et abrogeant la directive no 92/61/CEE du Conseil.
 
 2
 
-Nouvelle teneur selon le ch. I de l'O du 21 août 2002, en vigueur depuis le 1er oct. 2002
+Nouvelle teneur selon le ch. I de l’O du 21 août 2002, en vigueur depuis le 1er oct. 2002
 (RO 2002 3184).
 RS 0.741.10
-Nouvelle teneur selon le ch. I de l'O du 21 août 2002, en vigueur depuis le 1er oct. 2002
+Nouvelle teneur selon le ch. I de l’O du 21 août 2002, en vigueur depuis le 1er oct. 2002
 (RO 2002 3184).
 
 Motocycles, quadricycles et tricycles à moteur. Exigences techniques
@@ -217,10 +217,10 @@ Le terme «quadricycles» correspond, en droit suisse, au terme «quadricycles �
 7
 8
 
-Nouvelle teneur selon le ch. I de l'O du 21 août 2002, en vigueur depuis le 1er oct. 2002
+Nouvelle teneur selon le ch. I de l’O du 21 août 2002, en vigueur depuis le 1er oct. 2002
 (RO 2002 3184).
 RS 741.511
-Abrogé par le ch. I de l'O du 21 août 2002 (RO 2002 3184).
+Abrogé par le ch. I de l’O du 21 août 2002 (RO 2002 3184).
 
 3
 
@@ -271,69 +271,91 @@ Directive de
 base CE
 
 2.4.1
-2.4.2
+
+Dimensions et poids
+Inscriptions réglementaires
+
+93/34/CEE
+
 2.4.3
 
-9
+Emplacement pour le montage de la
+plaque d’immatriculation arrière
+
+93/94/CEE
+
 10
 11
 12
 
 4
 
-Dimensions et poids
-Inscriptions réglementaires
-Emplacement pour le montage de la
-plaque d’immatriculation arrière
-
-Chapitre
-
 No du
 règl. ECE
 
 93/93/CEE
-93/34/CEE
-93/94/CEE
 
-Nouvelle teneur selon le ch. I de l'O du 21 août 2002, en vigueur depuis le 1er oct. 2002
+2.4.2
+
+9
+
+Chapitre
+
+Nouvelle teneur selon le ch. I de l’O du 21 août 2002, en vigueur depuis le 1er oct. 2002
 (RO 2002 3184).
-Introduit par le ch. I de l’O du 6 sept. 2000, en vigueur depuis le 15 oct. 2000 (RO 2000
-2403).
-Nouvelle teneur de la phrase selon le ch. I de l'O du 21 août 2002, en vigueur depuis le
+Introduit par le ch. I de l’O du 6 sept. 2000, en vigueur depuis le 15 oct. 2000
+(RO 2000 2403).
+Nouvelle teneur de la phrase selon le ch. I de l’O du 21 août 2002, en vigueur depuis le
 1er oct. 2002 (RO 2002 3184).
-Nouvelle teneur selon le ch. I de l'O du 21 août 2002, en vigueur depuis le 1er oct. 2002
+Nouvelle teneur selon le ch. I de l’O du 21 août 2002, en vigueur depuis le 1er oct. 2002
 (RO 2002 3184).
+
+741.414
 
 Motocycles, quadricycles et tricycles à moteur. Exigences techniques
 
-2.5
+2.513
 
 Propulsion / gaz d’échappement / niveau sonore
-Directive de
-base CE
+Directive de base Chapitre
+CE
 
 2.5.1
-
-2.5.2
-2.5.3
-
-2.6
 
 Vitesse maximale, couple maximal
 et puissance utile maximale du
 moteur
+
+95/1/CE
+
+2.5.2
+
 Mesures contre la pollution
 atmosphérique
+
+97/24/CE
+
+5
+
+2.5.3
+
 Niveau sonore admissible et
 dispositif d’échappement
 
-No du
-règl. ECE
+97/24/CE
 
-97/24/CE 5
-97/24/CE 9
+9
+
+2.5.4
+
+Mesures contre la pollution atmosphé- 2002/51/CE
+rique
+
+2.6
 
 Roues / pneumatiques
+Directive de
+base CE
 
 2.6.1
 
@@ -350,12 +372,6 @@ Dispositifs de freinage
 2.8
 
 Carrosserie / châssis
-
-Saillies extérieures
-Ancrage des ceintures de sécurité et
-ceintures de sécurité
-Vitrages, essuie-glaces, lave-glaces,
-dispositifs de dégivrage et de désembuage
 
 Chapitre
 
@@ -382,79 +398,71 @@ Chapitre
 Directive de
 base CE
 
-2.8.3
-
-Chapitre
-
-95/1/CE
-
-Directive de
-base CE
-
-2.8.1
-2.8.2
-
-741.414
-
 ECE-R 78
 
 Chapitre
 
+2.8.1
+
+Saillies extérieures
+
 97/24/CE 3
+
+2.8.2
+
+Ancrage des ceintures de sécurité et
+ceintures de sécurité
+
 97/24/CE 11
+
+2.8.3
+
+Vitrages, essuie-glaces, lave-glaces,
+dispositifs de dégivrage et de désembuage
+
+97/24/CE 12
+
+13
+
+No du
+règl. ECE
 
 No du
 règl. ECE
 
 ECE-R 16
 
-97/24/CE 12
+Nouvelle teneur selon le ch. I de l’O du 16 juin 2003, en vigueur depuis le 1er août 2003
+(RO 2003 1824).
 
 5
 
 741.414
 
+2.9
+
 Circulation routière
 
+Eclairage
 Directive de
 base CE
 
 Chapitre
 
-2.9
-
-Eclairage
+No du
+règl. ECE
 
 2.9.1
 
 Installation des dispositifs d’éclairage 93/92/CEE
 et de signalisation lumineuse
-Dispositifs d’éclairage et de signali- 97/24/CE 2
-sation lumineuse
+
+ECE-R 53
 
 2.9.2
 
-2.10
+Dispositifs d’éclairage et de signalisation lumineuse
 
-2.10.1
-2.10.2
-
-Rétroviseurs
-Identification des commandes,
-témoins et indicateurs
-2.10.3 Installation d’avertisseurs acoustiques
-2.10.4 Béquille
-2.10.5 Système de retenue pour passagers
-2.10.6 Dispositif antivol
-2.10.7 Réservoir à carburant
-2.10.8 Mesures contre la manipulation
-2.10.9 Compatibilité électromagnétique
-2.10.10 Dispositif d’attelage de remorques
-2.10.1113 Compteur de vitesse
-
-6
-
-ECE-R 53
 ECE-R 3
 ECE-R 19
 ECE-R 20
@@ -466,44 +474,98 @@ ECE-R 57
 ECE-R 72
 ECE-R 82
 
+2.10
+
 Autres exigences et équipement supplémentaire
+
+97/24/CE 2
+
 Directive de
 base CE
-
-13
-
-No du
-règl. ECE
 
 Chapitre
 
 No du
 règl. ECE
 
+2.10.1
+
+Rétroviseurs
+
 97/24/CE 4
-93/29/CEE
 
 ECE-R 81
+
+2.10.2
+
+Identification des commandes,
+témoins et indicateurs
+
+93/29/CEE
+
 ECE-R 60
+
+2.10.3
+
+Installation d’avertisseurs acoustiques
 
 93/30/CEE
 
 ECE-R 28
 
+2.10.4
+
+Béquille
+
 93/31/CEE
+
+2.10.5
+
+Système de retenue pour passagers
+
 93/32/CEE
+
+2.10.6
+
+Dispositif antivol
+
 93/33/CEE
+
+2.10.7
+
+Réservoir à carburant
+
 97/24/CE 6
+
+2.10.8
+
+Mesures contre la manipulation
+
 97/24/CE 7
+
+2.10.9
+
+Compatibilité électromagnétique
+
 97/24/CE 8
+
+2.10.10 Dispositif d’attelage de remorques
+
 97/24/CE 10
+
+2.10.1114 Compteur de vitesse
+
 2000/7/CE
+
+14
+
+6
 
 ECE-R 62
 
 ECE-R-39
 
-Introduit par le ch. I de l'O du 21 août 2002, en vigueur depuis le 1er oct. 2002
+Introduit par le ch. I de l’O du 21 août 2002, en vigueur depuis le 1er oct. 2002
 (RO 2002 3184).
 
 Motocycles, quadricycles et tricycles à moteur. Exigences techniques
@@ -537,7 +599,7 @@ qu’ils satisfont aux charges et conditions dont ils pourraient être assortis.
 
 3.3.2
 
-S’agissant de l’application des réglementations internationales mentionnées dans l’annexe 2 OETV14 15, on se référera aux dispositions transitoires desdites réglementations; toutefois, la date de l’importation ou de la
+S’agissant de l’application des réglementations internationales mentionnées dans l’annexe 2 OETV15 16, on se référera aux dispositions transitoires desdites réglementations; toutefois, la date de l’importation ou de la
 construction en Suisse est déterminante pour l’immatriculation.
 
 3.4
@@ -545,11 +607,11 @@ construction en Suisse est déterminante pour l’immatriculation.
 Entrée en vigueur
 La présente ordonnance entre en vigueur le 1er octobre 1998.
 
-14
 15
+16
 
 RS 741.41
-Nouveau terme selon le ch. I de l'O du 21 août 2002, en vigueur depuis le 1er oct. 2002
+Nouveau terme selon le ch. I de l’O du 21 août 2002, en vigueur depuis le 1er oct. 2002
 (RO 2002 3184).
 
 7
@@ -558,9 +620,9 @@ Nouveau terme selon le ch. I de l'O du 21 août 2002, en vigueur depuis le 1er o
 
 Circulation routière
 
-Annexe16
+Annexe17
 
-16
+17
 
 8
 
