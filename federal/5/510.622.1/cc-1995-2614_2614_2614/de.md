@@ -4,8 +4,8 @@ sr: "510.622.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/2614_2614_2614"
 title: "Verordnung vom 24. Mai 1995 über die Benützung des eidgenössischen Kartenwerkes"
 lang: "de"
-version: "2001-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2614_2614_2614/20010701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-2614_2614_2614-20010701-de-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2614_2614_2614/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-2614_2614_2614-20040101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Kartenwerkes
 
 510.622.1
 
-vom 24. Mai 1995 (Stand am 10. Juli 2001)
+vom 24. Mai 1995 (Stand am 2. Dezember 2003)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 Absatz 2 des Bundesgesetzes vom 21. Juni 19351
@@ -27,10 +27,9 @@ Art. 1
 
 Gegenstand
 
-1 Diese
+1 Diese Verordnung regelt die Benützung des eidgenössischen Kartenwerkes (Kar-
 
-Verordnung regelt die Benützung des eidgenössischen Kartenwerkes
-(Karten).
+ten).
 2 Zum Kartenwerk gehören die Landeskarten, die geotopografischen und kartografi-
 
 schen Datensätze des Bundesamtes für Landestopographie sowie deren Bestandteile
@@ -234,7 +233,6 @@ Eingefügt durch Ziff. I der V vom 5. Juni 2001 (AS 2001 1643).
 3
 
 510.622.1
-
 Art. 10
 
 Organisation und Verwaltung
@@ -279,17 +277,22 @@ b.
 
 geographische Ausdehnung;
 
-c.13 Auflage und Endformat;
+c.13
+
+Auflage und Endformat;
+
 d.
 
 Verwendungszweck;
 
-e.14 Anzahl der Arbeitsplätze beim Endbenutzer, auf denen die digitalen Erzeugnisse verwendet werden;
-f.15 Medium für die Ausgabe sowie die Aufzeichnungsart bzw. das Aufzeichnungsformat (Analog-, Raster-, Vektorformat).
-2 Für
+e.14
 
-Umarbeitungen ist dem Bewilligungsgesuch eine Ausführungsskizze
-(Maquette) beizulegen.
+Anzahl der Arbeitsplätze beim Endbenutzer, auf denen die digitalen Erzeugnisse verwendet werden;
+
+f.15 Medium für die Ausgabe sowie die Aufzeichnungsart bzw. das Aufzeichnungsformat (Analog-, Raster-, Vektorformat).
+2 Für Umarbeitungen ist dem Bewilligungsgesuch eine Ausführungsskizze (Maquet-
+
+te) beizulegen.
 Art. 1216
 
 Voranschlag
@@ -372,11 +375,9 @@ Art. 18
 
 Widerhandlungen und Strafverfolgung
 
-1 Wer
+1 Wer vorsätzlich oder fahrlässig Kartendaten benützt, ohne im Besitz der erforderli-
 
-vorsätzlich oder fahrlässig Kartendaten benützt, ohne im Besitz der
-erforderlichen Bewilligung zu sein, wird mit Busse bis zu 5000 Franken bestraft.
-Die Strafverfolgung ist Sache der Kantone.
+chen Bewilligung zu sein, wird mit Busse bis zu 5000 Franken bestraft. Die Strafverfolgung ist Sache der Kantone.
 2 Das Bundesamt kann bei Widerhandlung die ihm entstehenden Kosten für die ad-
 
 ministrativen Aufwendungen zusätzlich in Rechnung stellen.18
@@ -390,7 +391,6 @@ Eingefügt durch Ziff. I der V vom 5. Juni 2001 (AS 2001 1643).
 5
 
 510.622.1
-
 Art. 1919
 
 Organisation und Verwaltung
@@ -400,6 +400,11 @@ Einziehung
 Wäre die Bewilligung auch bei ordnungsgemässer Gesuchseinreichung nicht erteilt
 worden, können die unter rechtswidriger Benützung von Kartendaten hergestellten
 Produkte eingezogen und das Löschen der Daten veranlasst werden.
+
+5a Abschnitt:20 Internationaler Austausch von Kartendaten
+Art. 19a
+Das Bundesamt ist ermächtigt, Vereinbarungen über den Austausch von Kartendaten
+mit anderen Ländern selbständig abzuschliessen.
 
 6. Abschnitt: Schlussbestimmungen
 Art. 20
@@ -411,7 +416,7 @@ Art. 21
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 6. November 199120 über die Benützung des eidgenössischen
+Die Verordnung vom 6. November 199121 über die Benützung des eidgenössischen
 Kartenwerkes wird aufgehoben.
 Art. 22
 
@@ -427,25 +432,28 @@ Diese Verordnung tritt am 1. Juli 1995 in Kraft.
 
 19
 20
+21
 
 6
 
 Fassung gemäss Ziff. I der V vom 5. Juni 2001 (AS 2001 1643).
+Eingefügt durch Ziff. I der V vom 5. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003
+4183).
 [AS 1991 2480]
 
 510.622.1
 
 Benützung des eidgenössischen Kartenwerkes
 
-Anhang21
+Anhang22
 (Art. 9, Abs. 1)
 
 Tarif für die Benützung von Kartendaten
 1
 
 Berechnungsgrundlage
-Die Gebühr für die Benützung von Kartendaten wird nach dem Endmassstab berechnet, sofern es sich nicht um analoge Aufzeichnungen oder
-digitale Kartendaten handelt. Die Mindestgebühr für Vervielfältigungen
+Die Gebühr für die Benützung von Kartendaten wird bei direkter Verwendung auf der Basis der Originaldaten resp. des Originalmassstabes
+berechnet. Für Umarbeitungen gilt der Endmassstab. Die Mindestgebühr
 beträgt 50 Franken.
 
 2
@@ -465,23 +473,23 @@ Rp.
 
 Massstab
 
-Rp.
-
 1: 25 000
 1: 50 000
-1:100 000
+1: 100 000
 
+11.0
 13.0
-15.0
-15.0
+13.0
 
-1:200 000
-1:500 000
-1:1 Million
+1: 200 000
+1: 500 000
+1: 1 Million
 
-7.5
-7.5
-7.5
+Rp.
+
+6.5
+6.5
+0.0
 
 Für Umarbeitungen der Karten in die Massstäbe bis 1:300 000 gelten folgende Gebührenansätze pro dm2 und gedrucktes Exemplar:
 Massstab
@@ -496,24 +504,25 @@ Rp.
 1: 25 000
 1: 50 000
 
-1.6
+0.9
+5.5
 6.5
-7.5
 
 1: 100 000
 1: 200 000
 1: 250 000
 1: 300 000
 
-7.5
-1.9
-1.2
-0.8
+6.5
+1.6
+1.0
+0.7
 
 23
 
-Für analoge Aufzeichnungen von Kartendaten (auf Disc, Microfiche, Videofilm und andere Datenträger) gelten die gleichen Gebührenansätze
-wie nach Ziffer 21 bzw. 22, wobei der Originalmassstab des aufgezeichneten Werkes und die Anzahl der davon hergestellten Kopien massgebend sind.
+Für analoge Aufzeichnungen von Kartendaten (auf Disc, Mikrofiche,
+Videofilm und andere Datenträger) gelten die gleichen Gebührenansätze
+wie nach Ziffer 21 bzw. 22.
 
 24
 
@@ -530,9 +539,10 @@ Pauschalgebühren
 Kartenausschnitte für nicht kommerzielle Veranstaltungen, Nachdrucke
 in Prospekten und Büchern
 
-21
+22
 
-Fassung gemäss Ziff. II der V vom 5. Juni 2001 (AS 2001 1643).
+Fassung gemäss Ziff. II der V vom 5. Juni 2001 (AS 2001 1643). Bereinigt durch Ziff. II
+der V vom 5. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4183).
 
 7
 
@@ -569,12 +579,10 @@ des Formates. Bei Auflagen über 100 000 Exemplaren wird die Pauschalgebühr bis
 einer Kartenfläche von über 12,5 dm2 gilt der Tarif gemäss Ziffer 21.
 
 33
+34
 
 Für umgearbeitete Kartenausschnitte werden die Pauschalgebühren auf
 die Hälfte reduziert. Die Mindestgebühr beträgt Fr. 50.–.
-
-34
-
 Derivate von Kartendaten
 Für den Nachdruck von Derivaten der Kartendaten beträgt die Pauschalgebühr pro 6,3 dm2 (Format A4) höchstens 500 Franken pro Kartenausschnitt resp. Bild. Bei Auflagen über 10 000 Exemplaren wird die Pauschalgebühr bis auf das Fünffache erhöht.
 
@@ -617,9 +625,9 @@ Datenanteil resp. der Datenqualität herabgesetzt werden.
 
 43
 
-Die Gebührenansätze nach den Ziffern 21 und 22 werden für die Zwischenmassstäbe linear interpoliert. Bei rein photomechanischen Vergrösserungen betragen sie maximal das Doppelte und bei Verkleinerungen
-mindestens die Hälfte des entsprechenden Gebührenansatzes für den Originalmassstab. Werden umgearbeitete Karten kleineren Massstabes als
-1:300 000 vergrössert, gilt der Ansatz 1:300 000.
+Die Gebührenansätze nach Ziffer 22 werden für die Zwischenmassstäbe
+linear interpoliert. Werden umgearbeitete Karten kleineren Massstabes
+als 1:300 000 vergrössert, gilt der Ansatz 1:300 000.
 
 44
 
@@ -643,24 +651,25 @@ so dass die Herstellungskosten der verwendeten Kartendaten nicht überschritten 
 45
 
 Flächenrabatt
-Bei der Reproduktion von grossen zusammenhängenden Karten in analoger oder digitaler Form sowie in Atlanten oder CD-ROM-Produkten,
-werden folgende Flächenrabatte gewährt:
+Bei der Reproduktion von grossen zusammenhängenden Karten in analoger oder digitaler Form sowie in Atlanten oder CD-ROM-Produkten werden folgende Flächenrabatte gewährt:
 Fläche
 
 Rabatt
 
-51 bis 80 dm2
-81 bis 99 dm2
-100 bis 299 dm2
-300 bis 499 dm2
-500 und mehr dm2
+über 50 bis 80 dm2
 
-15%
-25%
-40%
-50%
-60%
+15 %
+25 %
+35 %
+40 %
+50 %
+60 %
 
+über 80 bis 100 dm2
+über 100 bis 150 dm2
+über 150 bis 300 dm2
+über 300 bis 500 dm2
+über 500 dm2
 5
 
 Zahlungserleichterungen und gebührenfreie Exemplare
@@ -682,12 +691,13 @@ für PR-Zwecke gebührenfrei.
 
 Organisation und Verwaltung
 
-Flugaufnahmen und Orthofotos
+Flugaufnahmen und Orthophotos
 Die Gebühr für die einmalige analoge Reproduktion von originalen Flugaufnahmen des Bundesamtes für Landestopographie beträgt pro Bild
-130 Franken. Für die Reproduktion von Orthofotos wird eine Gebühr
-von Fr. 100.– pro A5-Fläche erhoben. Für die Abbildung in Zeitungen
-und Zeitschriften gilt Ziffer 32. Bei der Benützung digitaler Daten gelten
-die Bestimmungen gemäss Ziffer 24.
+130 Franken. Für die Reproduktion von Orthophotos wird eine Gebühr
+von 100 Franken pro A5-Fläche erhoben. Bei Auflagen über 10 000
+Exemplaren wird die Pauschalgebühr bis auf das Fünffache erhöht. Für
+die Abbildung in Zeitungen und Zeitschriften gilt Ziffer 32. Bei der
+Benützung digitaler Daten gelten die Bestimmungen gemäss Ziffer 24.
 
 7
 
