@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Ordinanza del 7 dicembre 1998 concernente l'importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr)"
 short: "OIAgr"
 lang: "it"
-version: "2001-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20010401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20010401-it-pdf-a.pdf"
+version: "2001-05-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20010528/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20010528-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’importazione di prodotti agricoli
 916.01
 
 (Ordinanza sulle importazioni agricole, OIAgr)
-del 7 dicembre 1998 (Stato 3 aprile 2001)
+del 7 dicembre 1998 (Stato 5 giugno 2001)
 
 Il Consiglio federale svizzero,
 visti gli articoli 20 capoversi 1-3, 21 capoversi 2 e 5, 24 capoverso 1, 177 e 185
@@ -35,8 +35,8 @@ Permesso generale d’importazione
 
 1 Per l’importazione di prodotti agricoli delle voci di tariffa doganale riportate in
 
-uno degli allegati della presente ordinanza o in un’ordinanza concernente l’importazione di prodotti specifici occorre un permesso. Il permesso è rilasciato sotto
-forma di permesso generale d’importazione (PGI) per determinati prodotti. Le deroghe all’obbligo del permesso sono stabilite nel capitolo 4, nell’allegato 1 o nelle ordinanze concernenti l’importazione di prodotti specifici.
+uno degli allegati della presente ordinanza o in un’ordinanza concernente l’importazione di prodotti specifici occorre un permesso. Il permesso è rilasciato sotto forma di permesso generale d’importazione (PGI) per determinati prodotti. Le deroghe
+all’obbligo del permesso sono stabilite nel capitolo 4, nell’allegato 1 o nelle ordinanze concernenti l’importazione di prodotti specifici.
 2 Il PGI è rilasciato su richiesta scritta a persone fisiche e giuridiche come pure a
 
 comunità di persone (in seguito persone) con domicilio o sede sul territorio doganale svizzero.
@@ -287,8 +287,7 @@ Art. 19
 Prezzo d’aggiudicazione e termine di pagamento
 
 1 Il prezzo d’aggiudicazione corrisponde al prezzo offerto.
-2 Non è autorizzata l’importazione all’aliquota di dazio del contingente (ADC)
-prima di aver versato l’intero prezzo d’aggiudicazione.
+2 Non è autorizzata l’importazione all’aliquota di dazio del contingente (ADC) prima di aver versato l’intero prezzo d’aggiudicazione.
 3 Fatto salvo il capoverso 2, il termine di pagamento è di 60 giorni dopo il passaggio
 
 in giudicato.
@@ -6136,12 +6135,12 @@ doganale
 
 18
 
-Aggiornato giusta l’O dell’UFAG del 30 marzo 1999 concernente l’importazione di burro
-(RS 916.357.1), il n. II dell’O del 17 nov. 1999 (RU 1999 3628), il n. I dell’O del DFE
-del 14 feb. 2000 (RU 2000 620), il n. I dell’O dell’UFAG del 18 set. 2000 (RU 2000
-2378), il n. I dell’O dell’UFAG del 17 ott. 2000 (RU 2000 2580), il n. II cpv. 2 dell’O del
-1° nov. 2000 (RU 2000 2838), il n. I dell’O dell’UFAG del 6 nov. 2000, in vigore dal
-1° gen. 2001 (RU 2000 2926) e il n. I cpv. 2 dell’O del 10 gen. 2001 (RU 2001 299).
+Aggiornato giusta art. 8 dell’O dell’UFAG del 30 marzo 1999 concernente l’importazione
+di burro (RS 916.357.1), il n. II dell’O del 17 nov. 1999 (RU 1999 3628), il n. I dell’O
+dell’UFAG del 18 set. 2000 (RU 2000 2378), il n. I dell’O dell’UFAG del 17 ott. 2000
+(RU 2000 2580), il n. I dell’O dell’UFAG del 6 nov. 2000 (RU 2000 2926), il n. I cpv. 2
+dell’O del 10 gen. 2001 (RU 2001 299) e il n. I dell’O del DFE del 18 mag. 2001 (RU
+2001 1474).
 
 39
 
@@ -6176,8 +6175,7 @@ doganale
 Animali per la macellazione, carne
 prodotta prevalentemente sulla base
 di foraggio grezzo, di animali della
-specie bovina, equina, ovina e
-caprina:
+specie bovina, equina, ovina e caprina:
 Carne secca, essiccata all’aria
 Conserve di carni bovine
 
@@ -6972,8 +6970,7 @@ Fiori recisi
 
 Contingente
 doganale
-(tonnellate
-)
+(tonnellate)
 
 1031 4.590
 1041 [1]
@@ -6989,19 +6986,12 @@ da semina e prodotti a base di patate
 Numero del
 contingente
 doganale
+[1]
 
 Prodotto
 
 Voce/i
 di tariffa
-
-Contingente
-doganale
-(tonnellate)
-
-[1]
-
-[1]
 
 [1]
 
@@ -7014,41 +7004,42 @@ prodotti a base di patate
 di cui:
 Patate, comprese patate da semina
 
-0701.1010
-9010
-0710.1010
-9010
-
-18 250
-
 14.1
 14.1.1
-
-Aumento temporaneo del contingente doganale
-per il 20001)
-
 14.2
 
+Aumento temporaneo del contingente doganale
+per il 200119
 Prodotti a base di patate
 
-0710.1010
+0701. 1010
+9010
+0710. 1010
+9010
+0710. 1010
 9021
-0712.9021
-1105.1011
+0712. 9021
+1105. 1011
 2011
-2001.9031
-2004.1011
+2001. 9031
+2004. 1011
 1091
 9028
 9051
-2005.2021
+2005. 2021
 2022
 2092
 2093
 9021
 9051
 
-25 750
+Contingente
+doganale
+(tonnellate)
+[1]
+
+18 250
+7 500
 4 000
 
 [1] In corsivo e grassetto le indicazioni che divergono dalla tariffa generale
@@ -7074,6 +7065,10 @@ Ortaggi o legumi
 
 0702.
 
+0703.
+
+19
+
 Contingente
 doganale
 (tonnellate)
@@ -7084,9 +7079,16 @@ doganale
 0020
 0021
 0030
+0031
+0090
+0091
+1011
+1013
 
 166.076
 [2]
+
+Valido dal 28 maggio 2001.
 
 47
 
@@ -7108,8 +7110,6 @@ di tariffa
 
 [1]
 
-0703.
-
 0704.
 
 0704.
@@ -7122,11 +7122,6 @@ doganale
 (tonnellate)
 [1]
 
-0031
-0090
-0091
-1011
-1013
 1020
 1021
 1030
@@ -7177,6 +7172,11 @@ doganale
 1191
 1198
 1910
+1911
+1920
+1921
+1930
+1931
 
 916.01
 
@@ -7200,16 +7200,13 @@ di tariffa
 
 0707.
 
+0708.
+
 Contingente
 doganale
 (tonnellate)
 [1]
 
-1911
-1920
-1921
-1930
-1931
 1940
 1941
 1950
@@ -7260,6 +7257,11 @@ doganale
 0040
 0041
 0050
+1010
+1011
+1020
+1021
+2010
 
 49
 
@@ -7281,8 +7283,6 @@ di tariffa
 
 [1]
 
-0708.
-
 0709.
 
 0709.
@@ -7292,11 +7292,6 @@ doganale
 (tonnellate)
 [1]
 
-1010
-1011
-1020
-1021
-2010
 2021
 2028
 2031
@@ -7466,26 +7461,7 @@ doganale
 
 916.01
 
-Numero del
-contingente
-doganale
-[1]
-
 Agricoltura
-
-Prodotto
-
-Voce/i
-di tariffa
-
-[1]
-
-[1]
-
-Contingente
-doganale
-(tonnellate)
-[1]
 
 [1] In corsivo e grassetto le indicazioni che divergono dalla tariffa generale
 [2] È possibile superare il quantitativo previsto dal contingente doganale
@@ -7559,13 +7535,6 @@ Prodotti a base di frutta a granella
 (in equivalenti di frutta a granella)
 contingente doganale autonomo
 
-52
-
-Contingente
-doganale
-(tonnellate)
-[1]
-
 2009. 7018 3100
 7021
 7031
@@ -7583,36 +7552,18 @@ doganale
 9071
 2206. 0011
 
-916.01
+[1] In corsivo e grassetto le indicazioni che divergono dalla tariffa generale
 
-Importazione di prodotti agricoli
-
-Numero del
-contingente
-doganale
-[1]
-
-Prodotto
-
-Voce/i
-di tariffa
-
-[1]
-
-[1]
+52
 
 Contingente
 doganale
 (tonnellate)
 [1]
 
-[1] In corsivo e grassetto le indicazioni che divergono dalla tariffa generale
-
-53
-
 916.01
 
-Agricoltura
+Importazione di prodotti agricoli
 
 12. Disciplinamento del mercato: grano duro, cereali panificabili e cereali grezzi
 Numero del
@@ -7675,6 +7626,12 @@ Cereali panificabili
 
 Cereali grezzi per l’alimentazione umana
 
+70.000.00
+[2]
+
+70.000.00
+[2]
+
 [1] In corsivo e grassetto le indicazioni che divergono dalla tariffa generale
 [2] È possibile superare il quantitativo previsto dal contingente doganale
 
@@ -7729,17 +7686,11 @@ doganale
 [1] In corsivo e grassetto le indicazioni che divergono dalla tariffa generale
 [2] È possibile superare il quantitativo previsto dal contingente doganale
 
-54
-
-70.000.00
-[2]
-
-70.000.00
-[2]
+53
 
 916.01
 
-Importazione di prodotti agricoli
+Agricoltura
 
 14. Preparazioni dei tipi utilizzati per l’alimentazione
 degli animali
@@ -7788,6 +7739,10 @@ Caseina
 
 3501.
 
+[1] È possibile superare il quantitativo previsto dal contingente doganale
+
+54
+
 Contingente
 doganale
 (tonnellate)
@@ -7797,13 +7752,9 @@ doganale
 
 697 [1]
 
-[1] È possibile superare il quantitativo previsto dal contingente doganale
-
-55
+Importazione di prodotti agricoli
 
 916.01
-
-Agricoltura
 
 Allegato 5
 (art. 26)
@@ -7865,11 +7816,11 @@ Legumi e ortaggi, freschi
 
 illimitato
 
-56
-
-Importazione di prodotti agricoli
+55
 
 916.01
+
+Agricoltura
 
 Legumi e ortaggi, surgelati
 
@@ -7911,11 +7862,11 @@ Vino naturale bianco o rosso
 
 illimitato
 
-57
+56
 
 916.01
 
-Agricoltura
+Importazione di prodotti agricoli
 
 Allegato 6
 (art. 26)
@@ -7958,8 +7909,6 @@ Uve fresche per la torchiatura
 Succo d’uva, anche diluito con acqua o gassato
 Vino naturale bianco o rosso, invecchiato per almeno 17 anni
 
-58
-
 0.5 kg
 
 1.0 kg
@@ -7983,11 +7932,13 @@ Vino naturale bianco o rosso, invecchiato per almeno 17 anni
 illimitato
 complessivi 20.0 l
 
+57
+
 916.01
 
-Importazione di prodotti agricoli
+Agricoltura
 
-Allegato 719
+Allegato 720
 (art. 31)
 
 Elenco delle aliquote di tassa applicabili al traffico merci
@@ -8019,7 +7970,9 @@ secca, conserve di carne ecc.
 j. Vino bianco e rosso, vini dolci e succo d’uva
 a
 
-19
+20
+
+58
 
 
 
@@ -8055,11 +8008,3 @@ Per scarico si intende ogni singolo lotto sdoganato.
 
 Nuovo testo giusta il n. II cpv. 3 dell’O del 1° nov. 2000, in vigore dal 1° gen. 2001
 (RU 2000 2838).
-
-59
-
-916.01
-
-60
-
-Agricoltura
