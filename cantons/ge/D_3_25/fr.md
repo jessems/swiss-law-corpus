@@ -1,0 +1,1051 @@
+---
+jurisdiction: "GE"
+number: "D 3 25"
+title: "Loi sur les droits de succession"
+lang: "fr"
+version: "2004-06-01"
+source: "https://www.lexfind.ch/tolv/173760/fr"
+lexfind: "https://www.lexfind.ch/fe/de/tol/31275"
+format: "pdf"
+---
+
+Loi sur les droits de succession
+
+D 3 25
+
+Tableau historique
+du 26 novembre 1960
+(Entrée en vigueur : 1 er janvier 1961)
+
+Le GRAND CONSEIL de la République et canton de Genève
+décrète ce qui suit :
+
+Titre I Objet des droits
+Art. 1 Définition
+1 Les droits de succession sont un impôt perçu par l'administration de l'enregistrement, des droits de succession et du timbre, ci-après dénommée : administration de l'enregistrement et
+du timbre.
+2 Cet impôt frappe :
+a) toute transmission de biens résultant d'un décès ou d'une déclaration d'absence, à quelque titre que cette transmission ait lieu;
+b) toute attribution de biens résultant de dispositions matrimoniales contractuelles déployant leur effet au moment du décès ou de la déclaration d'absence, et ayant pour
+conséquence d'accorder au conjoint survivant une quotité de biens supérieure à celle à laquelle il aurait eu droit si le partage s'était effectué en application des normes légales de
+liquidation du régime matrimonial adopté.
+3 Ces dispositions s'appliquent quels que soient le lieu et la date de la conclusion du contrat.
+
+Titre II Assujettissement
+Art. 2 Principe
+1 Les droits de succession sont dus par ceux qui, à la suite d'un décès ou d'une déclaration d'absence, acquièrent des biens ou en sont bénéficiaires.
+2 Le domicile et la nationalité de l'ayant droit sont sans effet sur cette obligation.
+Art. 3 For
+1 Est ouverte dans le canton de Genève la succession de celui qui y était domicilié au sens des articles 23 et suivants du code civil.
+2 Le domicile des conseillers fédéraux, des juges fédéraux et du chancelier de la Confédération, qui sont d'origine genevoise, est déterminé conformément à la législation fédérale sur
+les garanties politiques et de police en faveur de la Confédération.
+3 Les consuls étrangers et leur personnel en fonction à Genève sont assujettis à la présente loi. Toutefois, en ce qui concerne les consuls étrangers, le Conseil d'Etat peut accorder
+une exemption partielle ou totale des droits, en raison des règles de courtoisie admises entre les Etats, sous réserve de réciprocité. Le Conseil d'Etat statue sur chaque cas particulier
+qui lui est soumis.(4)
+4 Est réservée l'application de la convention de Vienne sur les relations consulaires, du 24 avril 1963. (4)
+Art. 4 Successions ouvertes dans le canton de Genève
+1 Pour les successions ouvertes dans le canton de Genève, les droits sont dus sur tous les biens qui en dépendent, quelle que soit leur nature et dans quelque lieu qu'ils soient situés, à
+l'exception des immeubles situés hors du canton, à condition qu'il n'en résulte pas une double imposition contraire au droit fédéral et aux traités internationaux.
+Successions ouvertes dans un autre canton
+
+2 Pour les successions ouvertes dans un autre canton, les droits sont dus sur les immeubles situés dans le canton de Genève, ainsi que sur les meubles meublants, collections et
+objets d'art de toute nature qui se trouvent dans ce canton, à condition qu'il n'en résulte pas une double imposition contraire au droit fédéral.
+Répartition du passif
+
+3 Le passif est réparti proportionnellement à l'actif imposable dans chacun des cantons intéressés.
+4 Cette répartition se fait sur la base d'une attestation fournie par l'autorité fiscale du canton où s'ouvre la succession.
+Successions ouvertes à l'étranger
+
+5 Pour les successions ouvertes à l'étranger, les droits sont dus :
+a) sur les immeubles situés dans le canton de Genève;
+b) sur les meubles meublants, collections et objets d'art de toute nature qui se trouvent dans ce canton;
+c) sur les autres biens sis dans le canton de Genève, spécifiés dans une convention internationale en matière de double imposition, lorsque celle-ci autorise leur assujettissement
+aux droits au lieu de leur situation.
+6 Aucune dette n'est déductible des actifs ci-dessus, sous réserve des dispositions des conventions internationales en matière de double imposition.
+Définition des biens immobiliers
+
+7 Sont réputés immeubles, au sens de la présente loi, les biens considérés comme tels par la loi du lieu de leur situation, sous réserve des stipulations des traités internationaux.
+Art. 5 (10) Réduction de droits concernant certaines successions d'étrangers
+1 Dans les cas visés à l'article 6A, alinéa 2, les successions des étrangers à la Suisse, ouvertes dans le canton de Genève, bénéficient d'une réduction de 50% des droits de
+succession sur les parts dévolues aux héritiers légaux de la première catégorie visée à l'article 17 (héritiers en ligne directe et conjoint survivant) si toutes les conditions de l'alinéa 2
+sont réunies.(27)
+2 La réduction est accordée lorsque tant la personne décédée que la personne qui était son conjoint au moment du décès sont nées hors de Suisse, qu'elles n'en ont jamais possédé la
+nationalité et n'y ont jamais exercé d'activité lucrative, qu'elles se sont établies dans le canton avant le 1er juillet 1979 et y ont été domiciliées sans interruption jusqu'au moment de ce
+décès.(16)
+3 Pour la personne qui, au moment de son décès était au bénéfice d'une imposition spéciale selon l'article 14 de la loi sur l'imposition des personnes physiques (Objet de l'impôt Assujettissement à l'impôt), l'activité qu'elle a pu avoir au sein d'une organisation internationale ayant conclu un accord de siège avec la Confédération suisse n'est pas considérée
+comme activité lucrative exercée en Suisse au sens de l'alinéa 2. (25)
+4 La réduction n'est accordée que sur demande des héritiers intéressés, qui doivent justifier que toutes les conditions requises sont remplies.
+5 Cette réduction n'est pas applicable aux donations entre vifs.
+6 Les successions bénéficiant de la réduction restent soumises aux autres dispositions de la présente loi.
+Art. 6 Exonérations de certaines institutions
+1 Sont exempts de tous droits, pour toute succession, les institutions d'héritiers, les legs et autres libéralités à cause de mort faits :
+a) aux Eglises, pour les besoins des cultes, si elles exercent leur activité dans le canton de Genève;
+b) à la Confédération et à tous les fonds administrés par celle-ci, dans les limites des prescriptions fédérales en la matière;
+c) à l'Etat de Genève, ainsi qu'aux établissements qui en dépendent;
+d) aux communes du canton de Genève, ainsi qu'aux établissements qui en dépendent;
+e) à l'hospice général, au bureau central d'aide sociale (a) et aux institutions qui en dépendent;
+f) à l'hôpital cantonal universitaire et aux services qui en dépendent; (18)
+g) aux institutions universitaires de psychiatrie; (18)
+h) à l'hôpital de Loëx; (18)
+i) aux cliniques genevoises de Joli-Mont et de Montana; (18)
+j) à la maison de retraite du Petit-Saconnex créée par la loi du 17 septembre 1993; (20)
+k) à la fondation officielle de la jeunesse;
+l) à l'office des allocations aux personnes âgées, veuves, orphelins et invalides créé par la loi du 25 octobre 1968; (3)
+m) aux caisses de secours des sapeurs-pompiers visées par la loi du 22 mars 1899;
+n) à la fondation de secours mutuels aux orphelins;
+o) (8)
+p) à la Croix-Rouge suisse ou à sa section genevoise; (7)
+q) au Comité international de la Croix-Rouge.
+2 En outre, le Conseil d'Etat peut exempter partiellement ou totalement des droits d'autres sociétés et institutions ayant la personnalité civile, à la double condition qu'elles exercent une
+activité d'utilité publique, philanthropique ou de charité et que le testateur n'ait pas mis les droits à la charge des héritiers légaux ou institués.
+3 Le Conseil d'Etat statue sur chaque cas particulier qui lui est soumis. Sa décision est définitive. (24)
+
+Art. 6A (27) Exonération de certains bénéficiaires
+1 Sont exemptes de tous droits les transmissions et attributions de biens au sens de l'article 1, alinéa 2, en faveur :
+a) du conjoint survivant;
+b) des parents en ligne directe; l'enfant adopté au sens du code civil suisse a le statut d'un enfant de l'adoptant, même si l'adoption n'est prononcée qu'après le décès de celui-ci;
+l'enfant mineur placé en vue d'une future adoption peut bénéficier, sur demande, du même statut que l'enfant adopté s'il est établi par une attestation de l'autorité tutélaire que le
+placement était effectivement fait en vue d'adoption future au sens du code civil suisse et conformément à la procédure prévue par les dispositions d'application.
+2 L'alinéa 1 n'est pas applicable lorsque, selon l'une ou l'autre des trois dernières décisions de taxation définitives au jour du décès, le défunt était au bénéfice d'une imposition d'après
+la dépense au sens de l'article 14 de la loi sur l'imposition des personnes physiques (Objet de l'impôt - Assujettissement à l'impôt - LIPP-I), du 22 septembre 2000.
+Art. 7 Exonérations de base
+1 Lorsque les conditions à l'exonération selon l'article 6A, alinéa 1, ne sont pas réunies, sont exempts de tous droits pour les successions ouvertes dans le canton de Genève : (27)
+a) les parts héréditaires, legs, assurances, rentes et autres libéralités d'une valeur n'excédant pas 5 000 F pour tout successible de la première catégorie visée à l'article 17; le
+bénéfice de cette disposition est accordé au conjoint survivant quelle que soit la nature de son droit successoral;(27)
+b) les libéralités résultant de legs, d'assurances, de rentes et d'institutions d'héritiers d'une valeur n'excédant pas 2 500 F en faveur de bénéficiaires de l'article 17 qui n'ont pas la
+qualité d'héritiers légaux;
+c) les legs et parts héréditaires d'une valeur n'excédant pas 500 F par ayant droit pour toutes les autres catégories;
+d) la première tranche des parts héréditaires, legs, assurances, rentes et autres libéralités, à concurrence de 10 000 F au total, revenant à un descendant mineur, s'il est héritier
+légal;
+e) la première tranche de 1 000 F de toute libéralité faite par le disposant à tout employé de maison qui est ou a été au service personnel du défunt ou de son conjoint. Toutefois,
+cette tranche est portée à 5 000 F si le contrat de travail, aux conditions ci-dessus, a duré au moins dix ans; les absences pour cause de force majeure ne sont pas déduites de
+cette période, même s'il y a eu rupture momentanée du contrat.
+2 Les exonérations prévues ci-dessus ne sont pas applicables aux transmissions de biens dépendant de successions ouvertes hors du canton de Genève. Dans ce cas, le montant qui,
+de ce chef, n'est pas exonéré est assujetti aux droits sans exonération de base, aux taux prévus pour la première tranche de la catégorie correspondante.
+
+Titre III Estimation
+Art. 8 Principe
+1 Quel que soit le mode de liquidation de la succession, l'estimation des biens délaissés s'établit d'après leur valeur au jour du décès ou, s'il s'agit d'une déclaration d'absence, à la date
+à laquelle remontent les effets de cette déclaration.
+2 Cette disposition s'applique également en cas de liquidation officielle, sauf en cas de liquidation par l'office des faillites (art. 593, 594, 595 et 596 du code civil).
+3 Cette estimation, sous réserve de l'expertise prévue par la présente loi, est établie :
+a) par la déclaration des parties;
+b) par toutes pièces justificatives.
+Art. 9 Meubles
+1 Les meubles meublants, collections, objets d'art, tableaux et généralement tous objets et effets mobiliers sont estimés à leur valeur vénale.
+2 Il en est de même des cheptels, matériels et approvisionnements de ferme et de tous produits agricoles.
+3 Exceptionnellement, pour les meubles meublants, objets et effets mobiliers, l'estimation peut être remplacée d'entente avec l'administration de l'enregistrement et du timbre, par une
+évaluation globale.
+4 La présentation des polices d'assurance-incendie peut être exigée.
+5 Les fonds de commerce, les industries, les bureaux et autres établissements sont estimés en déterminant la valeur de l'agencement, du mobilier, du matériel, des marchandises et de
+tous autres éléments incorporels, tels que bail et clientèle, qui font partie intégrante du fonds, le tout en tenant compte des usages locaux existants.
+6 La production des pièces justificatives du passif commercial peut être exigée.
+Art. 10(13) Immeubles
+Principe
+
+Les immeubles et droits immobiliers sont estimés à leur valeur vénale au jour du décès.
+Art. 10A(13) Exception
+
+1 Les immeubles et droits immobiliers ruraux sont estimés à leur valeur de rendement au jour du décès pour autant que l'héritier ou les héritiers continuent à les exploiter ou à les faire
+exploiter à des fins exclusivement agricoles durant dix ans, au moins, dès la date du décès.
+2 Si, dans cette période, l'héritier ou les héritiers cessent partiellement ou totalement l'exploitation, sauf pour cause de décès, l'administration perçoit les droits de succession tels qu'ils
+auraient été dus si les immeubles et droits immobiliers, ainsi désaffectés de leur vocation agricole, avaient été estimés à leur valeur vénale lors de la succession. La reprise est calculée
+sur la différence entre la valeur de rendement retenue pour la perception des droits de succession et la valeur vénale qui doit être déclarée, pour mémoire, au jour du décès.
+3 Le Conseil d'Etat fixe le mode d'estimation de la valeur de rendement en fonction des dispositions fédérales en la matière.
+4 Une mention au registre foncier est prise par l'administration lorsque la valeur de rendement est retenue pour la taxation.
+5 L'estimation fiscale de l'administration des contributions publiques est communiquée, à titre indicatif, à l'administration de l'enregistrement et du timbre.
+Art. 11 Titres et créances
+1 Les actions, obligations, parts sociales et autres titres sont estimés au cours ou à leur valeur au jour du décès. En ce qui concerne les actions de sociétés anonymes immobilières, leur
+estimation est effectuée en prenant comme base la valeur vénale des biens immobiliers et autres actifs de ces sociétés, sous déduction du passif dont il est justifié.
+2 Les créances sont estimées au pair, à moins qu'à raison de l'insolvabilité plus ou moins complète du débiteur, il n'y ait lieu de les considérer comme partiellement ou totalement
+perdues.
+Art. 12 Assurances et rentes
+1 Les sommes, rentes, prestations ou émoluments quelconques, dus par l'assureur ou par toute autre personne, tant au preneur qu'aux bénéficiaires d'assurance (notamment
+assurance-vie, assurance-accidents et rentes viagères) en raison ou à l'occasion du décès de l'assuré, sont soumis aux droits de succession établis par la présente loi, en tenant
+compte du degré de parenté existant entre l'assuré et les bénéficiaires effectifs.
+Fondation bénéficiaire
+
+2 Il n'est pas perçu de droits lorsqu'une fondation de prévoyance sociale ayant son siège à Genève et soumise au contrôle de l'autorité de surveillance fédérale ou genevoise reçoit, en
+sa qualité de preneur ou de bénéficiaire, tout ou partie des sommes dues par l'assureur.
+Rétrocession
+
+3 Toutefois, si cette fondation de prévoyance sociale rétrocède gratuitement à un tiers tout ou partie des prestations auxquelles elle avait droit, ce dernier est considéré, dans cette
+mesure, comme le bénéficiaire direct du contrat et est tenu au paiement des droits de succession, en tenant compte du degré de parenté existant entre l'assuré et le tiers attributaire du
+capital.
+Déduction des primes payées par le bénéficiaire
+
+4 Dans le cas où le bénéficiaire effectif d'une assurance justifie avoir acquitté tout ou partie des primes au moyen de ses propres deniers, le montant des primes payées par le
+bénéficiaire est déduit du montant de l'assurance, sans toutefois que le total des primes déduites puisse excéder le capital net touché par le bénéficiaire.
+Répudiation
+
+5 Lorsqu'en application de l'article 85 de la loi fédérale sur le contrat d'assurance du 2 avril 1908, l'assurance échoit aux bénéficiaires, même s'ils ont répudié la succession, les droits
+sont dus par eux sur le montant de l'assurance.
+Rentes viagères
+
+6 Sont soumises aux droits de succession :
+a) les rentes qui deviennent exigibles ensuite d'un décès;
+b) les rentes sur la tête du survivant des époux mariés sous le régime de la participation aux acquêts, de l'union de biens, de la communauté de biens ou sous tout autre régime
+analogue;(16)
+c) les rentes sur la tête du survivant des époux mariés sous le régime de la séparation de biens ou sous tout autre régime analogue, lorsque le capital constitutif de la rente a été
+payé des deniers du défunt;
+d) les rentes réversibles en tout ou partie sur la tête de tout bénéficiaire.
+7 Les dispositions ci-dessus s'appliquent également aux rentes non réductibles ou partiellement réductibles, constituées sur deux ou plusieurs têtes.
+8 Les primes payées par le bénéficiaire, de ses propres deniers, sont déduites à concurrence de la valeur capitalisée de la rente qui lui échoit.
+Conversion en capital
+
+9 Pour le calcul des droits, la rente est convertie en capital, calculé d'après l'âge du ou des rentiers au moment de l'ouverture de leur droit, conformément au tableau de l'alinéa 12 du
+présent article.
+Réversibilité de l'exercice de l'usufruit - Cas analogues
+
+10 Ces dispositions sont applicables au cas où l'exercice de l'usufruit est réversible et à toute autre transmission analogue, notamment aux institutions de fidéicommis et aux trusts.
+Assurances et rentes différées
+
+11 Les assurances et rentes différées sont estimées à leur valeur de rachat.
+Capitalisation des rentes viagères et des pensions
+
+12 Dans les constitutions de rentes viagères, pensions et autres prestations périodiques, le capital est évalué à raison de :
+17
+
+fois la rente annuelle
+
+jusqu'à l'âge de 39 ans,
+
+15
+
+fois la rente annuelle
+
+de 40 à 44 ans,
+
+13
+
+fois la rente annuelle
+
+de 45 à 49 ans,
+
+11½
+
+fois la rente annuelle
+
+de 50 à 54 ans,
+
+10
+
+fois la rente annuelle
+
+de 55 à 59 ans,
+
+8½
+
+fois la rente annuelle
+
+de 60 à 64 ans,
+
+7
+
+fois la rente annuelle
+
+de 65 à 69 ans,
+
+5½
+
+fois la rente annuelle
+
+de 70 à 74 ans,
+
+4
+
+fois la rente annuelle
+
+de 75 à 79 ans,
+
+3
+
+fois la rente annuelle
+
+de 80 à 84 ans,
+
+2
+
+fois la rente annuelle
+
+à partir de 85 ans.
+
+Cas d'exonération
+
+13 Ne sont soumises à aucun droit de succession :
+a) les rentes et pensions payables au conjoint survivant d'un salarié, à ses descendants et à ses père et mère, lesquelles deviennent exigibles par suite du décès de celui qui était
+titulaire d'une fonction ou d'un emploi;
+b) les allocations et indemnités autres que celles définies à l'alinéa 3, payables aux mêmes ayants droit que ci-dessus, pour lesquelles le défunt et ses héritiers n'ont payé ni
+primes ni cotisations et qui sont versées au décès par un employeur ou un fonds de prévoyance. La part proportionnelle de l'allocation ou de l'indemnité correspondant aux
+versements du salarié reste soumise aux droits de succession;
+c) les indemnités et rentes payées aux ayants droit du défunt par suite de l'application de dispositions sur la responsabilité civile, l'assurance militaire, l'assurance-vieillesse et
+survivants et l'assurance-invalidité;(4)
+d) une tranche du montant total des assurances-vie et accidents et de la valeur capitalisée des rentes, à l'exclusion de celles visées à la lettre a du présent alinéa, dues au
+conjoint survivant et s'ils sont héritiers légaux aux descendants mineurs; cette tranche est de 25 000 F pour le conjoint survivant et de 10 000 F par descendant mineur; cette
+déduction n'est applicable en totalité qu'au profit de l'ayant droit dont la part héréditaire nette, assurances et valeur capitalisée des rentes non comprises, ne dépasse pas 20 000
+F. Si la part héréditaire définie ci-dessus dépasse 20 000 F, l'exonération sur l'ensemble des assurances et rentes est diminuée d'une somme égale à la différence entre cette
+part héréditaire et 20 000 F. Si la part héréditaire du conjoint survivant dépasse 45 000 F, ce dernier ne bénéficie d'aucune exonération. Si la part héréditaire du descendant
+mineur dépasse 30 000 F, ce dernier ne bénéficie d'aucune exonération;
+e) les sommes uniques découlant d'assurances et les prestations en capital provenant de la prévoyance dans la mesure où elles sont soumises à l'impôt sur le revenu. (27)
+Art. 13 Avances d'hoirie et donations
+1 Les héritiers légaux et les héritiers institués ont l'obligation de déclarer, pour la perception des droits en conformité des dispositions de la présente loi, toutes les libéralités, quelle que
+soit leur date, reçues du défunt à titre soit d'avances d'hoirie soit de donations, tant en pleine propriété qu'en nue-propriété ou en usufruit, ainsi que les remises de dettes et autres
+avantages semblables.
+2 Les légataires et autres bénéficiaires de libéralités sont tenus aux mêmes obligations que ci-dessus; toutefois, ils en sont dispensés pour les libéralités faites plus de cinq ans avant le
+décès du donateur.
+Art. 14 Passif
+Principe
+
+1 Il est distrait de toute succession ouverte dans le canton de Genève les dettes non prescrites dont elle est grevée et dont il est justifié, notamment par la production d'actes réguliers,
+de jugements, de reconnaissances, de factures et de quittances.
+Cautionnements
+
+2 Les cautionnements ne peuvent être déduits qu'en cas d'insolvabilité constatée du débiteur principal.
+Dettes hypothécaires au porteur
+
+3 Les dettes hypothécaires constituées sous forme de titres au porteur ne peuvent être déduites que si les porteurs sont indiqués par l'ayant droit à la succession et déterminés d'une
+façon certaine. L'administration de l'enregistrement et du timbre peut en outre exiger que l'ayant droit apporte la preuve par une attestation fiscale que la créance ou les intérêts en
+dérivant ont été effectivement déclarés antérieurement au décès à l'administration fiscale du domicile du porteur.
+Reconnaissances de dette
+
+4 Les reconnaissances de dette qui se trouvent insérées dans un testament sont en principe considérées comme des legs à moins que les intéressés ne prouvent par des titres déjà
+entre leurs mains ou par d'autres moyens de preuve qu'ils sont réellement créanciers et que la mention insérée dans le testament n'est que la confirmation de sa dette par le testateur.
+Passif déductible :
+En matière intercantonale
+
+5 Lorsqu'il existe dans un autre canton un actif non imposable dans le canton de Genève, les dettes grevant la succession sont réparties proportionnellement à l'actif existant dans
+chacun des cantons intéressés, conformément aux principes du droit fédéral en matière de double imposition.
+En matière internationale
+
+6 Lorsqu'une succession ouverte dans le canton de Genève comprend des immeubles situés à l'étranger, la distraction des dettes n'est admise, à défaut de convention internationale
+en matière de double imposition, que pour ce qui excède la valeur de ces immeubles.
+7 Lorsqu'une succession ouverte dans le canton de Genève comprend des biens situés à l'étranger soumis à la législation fiscale étrangère en application d'une convention
+internationale en matière de double imposition, la distraction des dettes n'est admise que pour ce qui excède la valeur de ces biens, à moins que cette convention ne prévoie d'autres
+règles en matière de défalcation des dettes.
+Art. 15 Expertise
+Principe
+
+1 Si le capital, la valeur ou le prix, énoncé dans une déclaration de succession, paraît inférieur au prix réel ou à la valeur vénale, le directeur de l'administration de l'enregistrement et du
+timbre peut ordonner une estimation par expert. Le droit de faire procéder à une expertise appartient également à la personne chargée de la liquidation, visée à l'article 29, alinéa 3,
+lettre i.
+2 L'administration de l'enregistrement et du timbre peut demander l'expertise dans le délai d'un an et le liquidateur dans le délai de trente jours à compter du jour du dépôt de la
+déclaration de succession; l'absence de réponse dans le délai de trente jours, à partir de la réception de la demande d'expertise, équivaut à un refus de l'expertise amiable.
+Procédure amiable
+
+3 Le directeur de l'administration de l'enregistrement et du timbre peut convenir avec le liquidateur que l'estimation sera faite par un ou des experts désignés d'un commun accord.
+Expertise judiciaire
+
+4 Dans le cas où le directeur de l'administration de l'enregistrement et du timbre et le liquidateur ne peuvent convenir d'une expertise amiable, le président du Tribunal de première
+instance nomme un ou trois experts, sur requête adressée par la partie la plus diligente dans les dix jours et en double exemplaire; si les parties y consentent, il n'est désigné qu'un
+seul expert.
+5 Le président du tribunal, après avoir convoqué les parties dans les dix jours, sans frais, par lettre recommandée, et les avoir entendues si elles se présentent, décide souverainement
+du choix des experts.
+6 Le président du tribunal établit la mission d'expertise et la communique aux experts avec l'indication du délai fixé pour le dépôt du rapport; les experts ne procèdent que parties
+entendues ou dûment appelées.
+Rapport d'expertise
+
+7 Le rapport est remis par les experts en deux exemplaires à l'administration de l'enregistrement et du timbre; il énonce l'avis motivé des experts et, en cas de diversité d'opinions, celle
+de chacun d'eux; il est daté et muni de la signature des experts.
+Communication
+
+8 L'administration de l'enregistrement et du timbre communique sans retard au liquidateur un exemplaire du rapport d'expertise.
+9 Le directeur de l'administration de l'enregistrement et du timbre et le liquidateur sont liés par un avis unanime des experts ou par l'avis de la majorité d'entre eux; en l'absence d'avis
+unanime ou majoritaire, le directeur de l'administration de l'enregistrement et du timbre décide. Dans ce dernier cas, le liquidateur peut utiliser les voies de recours prévues au titre X.
+Frais et honoraires d'expertise
+
+10 Quand l'expertise a été demandée par l'administration de l'enregistrement et du timbre, les frais et honoraires résultant soit de la procédure amiable, soit de la procédure judiciaire,
+sont à la charge des ayants droit, si l'expertise donne un résultat supérieur au prix indiqué dans la déclaration de succession; dans les autres cas, l'Etat prend à sa charge les frais et
+
+honoraires d'expertise.
+11 Quand l'expertise a été demandée par le liquidateur, les frais sont, dans tous les cas, à la charge des ayants droit.
+
+Titre IV Calcul des droits
+Art. 16 Principe
+Les droits de succession sont calculés :
+a) sur les parts héréditaires nettes;
+b) sur les legs;
+c) sur les assurances et rentes dévolues aux bénéficiaires et attributaires;
+d) sur les avances d'hoirie et donations;
+e) sur la part attribuée au conjoint, conformément à l'article 1, alinéa 2, lettre b.
+Art. 17 1re catégorie : ligne directe, conjoint survivant et alliés (27)
+1 La présente disposition est applicable pour les personnes appartenant à la première catégorie qui ne bénéficient pas de l'exemption des droits prévue à l'article 6A, alinéa 1. (27)
+2 Le tarif des droits de succession pour les enfants, pour les père et mère, et entre époux est fixé à : (27)
+2%
+
+de
+
+5 001 à 10 000 F
+
+3%
+
+de
+
+10 001 à 50 000 F
+
+3,5%
+
+de
+
+50 001 à 100 000 F
+
+4%
+
+de
+
+100 001 à 200 000 F
+
+4,5%
+
+de
+
+200 001 à 300 000 F
+
+5%
+
+de
+
+300 001 à 500 000 F
+
+6%
+
+au-dessus de
+
+500 000 F
+
+3 Les donations, les libéralités résultant de legs, d'assurances, de rentes et d'institutions d'héritiers, en faveur de bénéficiaires de la présente catégorie, qui n'ont pas la qualité
+d'héritiers légaux, sont, dans tous les cas, taxées au taux de 2% sur la tranche de 2 501 à 5 000 F.(27)
+4 Les droits prévus aux alinéas 2 et 3 ci-dessus sont applicables aux petits-enfants et aux grands-parents avec une majoration de 20%. (27)
+5 Pour les autres descendants et ascendants, les droits prévus à l'alinéa 2 sont majorés de 30%. (27)
+6 Pour les conjoints des descendants du défunt jusqu'aux petits-enfants inclus, pour les conjoints de ses ascendants jusqu'aux grands-parents inclus, pour ses beaux-fils et belles-filles
+ainsi que pour le père et la mère du conjoint, le droit est doublé.(27)
+7 L'enfant adopté au sens du code civil suisse a le statut d'un enfant de l'adoptant, même si l'adoption n'est prononcée qu'après le décès de celui-ci. (27)
+8 L'enfant d'un des époux que l'autre a adopté, ou l'enfant qu'ils ont adopté tous les deux est réputé issu de leur mariage. (27)
+9 L'enfant mineur placé en vue d'une future adoption peut bénéficier, sur demande, du même statut que l'enfant adopté; il doit établir par une attestation de l'autorité tutélaire que le
+placement était effectivement fait en vue d'adoption future au sens du code civil suisse et conformément à la procédure prévue par les dispositions d'application. (27)
+Art. 18(27)
+Art. 19 3e catégorie : frères et soeurs
+1 Le tarif des droits de succession entre frères et soeurs est fixé à :
+6%
+
+de
+
+501 à 2 000 F
+
+7,5%
+
+de
+
+2 001 à 5 000 F
+
+8,5%
+
+de
+
+5 001 à 100 000 F
+
+10%
+
+de
+
+100 001 à 200 000 F
+
+11%
+
+au-dessus de
+
+200 000 F
+
+2 Pour les conjoints des frères et soeurs du défunt et pour les frères et soeurs du conjoint du défunt, les droits sont doublés.
+Art. 20 4e catégorie : oncles, tantes, grands-oncles, grand-tantes, neveux, nièces, petits-neveux, petites-nièces
+Le tarif des droits de succession entre oncles ou tantes, grands-oncles ou grand-tantes, et neveux ou nièces, petits-neveux ou petites-nièces est fixé à :
+8%
+
+de
+
+501 à 2 000 F
+
+9,5%
+
+de
+
+2 001 à 5 000 F
+
+10,5%
+
+de
+
+5 001 à 100 000 F
+
+12%
+
+de
+
+100 001 à 200 000 F
+
+13%
+
+au-dessus de
+
+200 000 F
+
+Art. 21 5e catégorie : autres cas
+Pour tous les cas non prévus aux articles 17 à 20, le tarif est fixé à :
+20%
+
+de
+
+501 à 2 000 F
+
+22%
+
+de
+
+2 001 à 5 000 F
+
+24%
+
+de
+
+5 001 à 100 000 F
+
+26%
+
+au-dessus de
+
+100 000 F
+
+Art. 22(27) Exemption des centimes additionnels
+Il n'est perçu aucun centime additionnel sur les droits de succession de la première catégorie, visée à l'article 17.
+Art. 23 Calcul des droits
+1 Les legs, assurances, rentes et autres libéralités en faveur de l'héritier s'ajoutent à sa part héréditaire pour le calcul des droits; il en est de même en ce qui concerne les légataires ou
+autres bénéficiaires.
+2 Le calcul des droits s'effectue conformément aux barèmes prévus aux articles 17, et 19 à 21, en tenant compte des taux applicables aux tranches inférieures ainsi que de
+l'exonération de base.(27)
+3 La perception des droits proportionnels et progressifs suit les sommes et valeurs de 10 en 10 F inclusivement et sans fraction, sans que, dans aucun cas, ce droit puisse être inférieur
+à 2 F.
+4 Pour les successions ouvertes hors du canton de Genève, les dispositions de l'article 7, alinéa 2, demeurent applicables.
+Art. 24 Donations antérieures au décès
+
+Lorsqu'un donataire devient plus tard héritier ou légataire du donateur, il est tenu compte des donations antérieures pour le calcul des droits sur la part héréditaire ou le legs. Toutefois,
+pour le calcul des droits sur la part héréditaire ou le legs, il n'est pas tenu compte des donations dont l'enregistrement remonte à plus de dix ans avant le décès.
+Art. 25 Rentes conclues dans les 90 jours avant le décès
+1 Les aliénations à fonds perdus de biens quelconques, dont le prix consiste, en tout ou partie, dans le paiement d'une rente viagère ou temporaire ou de toute autre prestation
+s'éteignant au décès de l'aliénateur, sont assimilées aux donations et soumises aux droits comme telles, si le décès de l'aliénateur se produit moins de 90 jours après la date de l'acte.
+Dans ce cas, les droits d'enregistrement perçus sur l'acte d'aliénation sont imputés sur les droits de succession.
+2 Les dispositions de l'alinéa précédent ne sont pas applicables lorsque l'aliénation de biens a été faite à des établissements d'assurances qui pratiquent ce genre d'opérations.
+Art. 26(4) Répudiation et renonciation
+En cas de répudiation d'une succession, de renonciation à celle-ci, à un legs ou à une donation, le droit de mutation par décès exigible sur les biens qui, par l'effet de la répudiation ou
+de la renonciation, adviennent aux héritiers, donataires ou légataires acceptants, ne peut pas être inférieur à celui qui aurait été dû par l'auteur de la répudiation ou de la renonciation s'il
+avait accepté, lorsque l'administration de l'enregistrement et du timbre apporte la preuve que la répudiation ou la renonciation a eu pour but de frustrer l'Etat des droits qui lui sont dus.
+Sont réservées les dispositions de l'article 12, alinéa 3.
+Art. 27 Usufruit
+Lorsque la transmission a pour objet des biens grevés d'usufruit,
+a) l'usufruitier paie :
+1° s'il est âgé de moins de 50 ans, sur la moitié de leur valeur;
+2° s'il est âgé de 50 à 59 ans révolus, sur le tiers de leur valeur;
+3° s'il est âgé de 60 à 69 ans révolus, sur le quart de leur valeur;
+4° s'il est âgé de plus de 69 ans, sur le huitième de leur valeur;
+Nue-propriété
+
+b) le nu-propriétaire paie :
+1° dans le premier cas, sur la moitié de la valeur des biens;
+2° dans le second cas, sur les deux tiers de la valeur des biens;
+3° dans le troisième cas, sur les trois quarts de la valeur des biens;
+4° dans le quatrième cas, sur les sept huitièmes de la valeur des biens.
+Art. 28 Substitution
+1 En cas de substitution, l'héritier grevé de la substitution et l'appelé ont chacun à supporter les droits de succession calculés d'après leur degré de parenté avec le défunt.
+2 Les droits sont perçus, pour le grevé, au moment du décès du testateur, sur l'ensemble des biens, sans tenir compte de la substitution.
+3 Ils sont perçus, pour l'appelé, au moment où s'ouvre la substitution, sur tous les biens qui lui adviennent et aux taux qui sont alors en vigueur.
+
+Titre V Déclaration de succession
+Art. 29 Principe
+1 La déclaration de succession est l'énonciation des biens délaissés par le défunt.
+Forme
+
+2 Cette déclaration est rédigée sur une formule délivrée par l'administration de l'enregistrement et du timbre.
+Contenu
+
+3 Elle contient :
+a) l'intitulé, soit les noms, prénoms du défunt (la femme figure également sous son nom de naissance), sa filiation, son âge, sa profession, sa nationalité, son domicile, le lieu et la
+date de son décès, ainsi que l'état civil complet du conjoint survivant ou prédécédé;
+b) le détail des biens composant l'avoir brut du défunt; l'avoir des deux époux doit être déclaré intégralement, sauf en cas de séparation de biens;
+c) les avances d'hoirie et donations résultant ou non d'actes enregistrés;
+d) le régime matrimonial applicable et sa justification;
+e) les reprises des époux et les attributions de biens résultant de dispositions matrimoniales contractuelles définies à l'article 1, alinéa 2, lettre b;
+f) les dettes du défunt dont il est justifié conformément à l'article 14;
+g) l'actif net délaissé par le défunt;
+h) la dévolution, c'est-à-dire l'état des parts héréditaires, des legs, des assurances et autres libéralités;
+i) la date et la signature de la personne responsable de l'exactitude de la déclaration ainsi que le domicile et les qualités de celle qui est chargée de la liquidation.
+Art. 30 Justifications
+1 Le directeur de l'administration de l'enregistrement et du timbre est en droit d'exiger la production des pièces justificatives de l'actif, du passif, des reprises matrimoniales, de la
+dévolution, ainsi que de toute pièce et de tout document utiles au contrôle de la succession.
+2 Si ces justifications ne sont pas fournies dans les délais impartis, le directeur de l'administration de l'enregistrement et du timbre peut taxer la succession d'après les indications et
+renseignements dont il dispose. Le droit de réclamation et le droit de recours demeurent réservés.
+3 La production de toute pièce ou de tout document au cours de la procédure d'inventaire, au sens des articles 62 à 67 de la loi de procédure fiscale, du 4 octobre 2001, ne dispense
+pas les ayants droit ou les liquidateurs des obligations résultant du présent article. (26)
+4 En cas de nécessité, le directeur de l'administration de l'enregistrement et du timbre peut également :
+a) demander la comparution personnelle de tout intéressé à la succession;
+b) exiger du ou des signataires de la déclaration qu'ils en confirment l'exactitude, si cette formalité n'a pas été accomplie lors de la procédure d'inventaire, au sens des articles 62
+à 67 de la loi de procédure fiscale, du 4 octobre 2001.(26)
+Art. 31 Déclarant
+1 Doit déposer la formule de déclaration de succession à l'administration de l'enregistrement et du timbre :
+a) tout héritier légal ou institué, tout attributaire de biens, tout héritier grevé ou appelé, tout usufruitier;
+b) tout héritier présomptif d'une personne déclarée absente;
+c) tout bénéficiaire ou attributaire d'assurance ou de rente imposable en vertu de la présente loi, tout bénéficiaire de libéralité;
+d) l'exécuteur testamentaire, le tuteur, le curateur, l'administrateur, le liquidateur de la succession et tout autre mandataire régulièrement constitué ou représentant désigné par
+l'autorité compétente.
+2 Le dépôt de la déclaration par l'une des personnes visées à l'alinéa 1 dispense les autres de cette formalité.
+3 La demande de bénéfice d'inventaire ou de liquidation officielle ne dispense pas le déclarant de déposer la formule de déclaration.
+4 L'obligation de déposer la déclaration subsiste dans le cas où :
+a) la succession paraît déficitaire;
+b) la succession ne présente pas d'actif imposable;
+c) la succession peut être exonérée des droits.
+Art. 32 Délais
+1 Le délai pour la remise des déclarations de succession est de trois mois, à dater du décès, pour les successions ouvertes dans le canton de Genève et de six mois pour les
+successions ouvertes hors du canton.
+2 Pour les déclarations d'absence, le délai est de trois mois à partir du jour où le jugement déclaratif d'absence est devenu définitif.
+3 L'accomplissement de la formalité de remise de la déclaration n'emporte pas renonciation au droit d'accepter la succession sous bénéfice d'inventaire, de demander la liquidation
+officielle, de répudier la succession, de discuter ou d'attaquer la validité d'un testament ou d'un legs.
+4 Dans des cas exceptionnels, le directeur de l'administration de l'enregistrement et du timbre est autorisé à prolonger les délais fixés pour le dépôt de la déclaration de succession.
+
+Titre VI Attributions et compétences administratives
+Art. 33 Serment et secret professionnel
+1 Le personnel de l'administration de l'enregistrement et du timbre prête le serment de remplir ses fonctions avec ponctualité et impartialité et de garder le secret le plus absolu sur tout
+ce dont il a connaissance dans l'exercice de ses fonctions. Ce personnel reste tenu au secret fiscal lors même qu'il n'exerce plus ses fonctions.(1)
+2 Tout employé ou fonctionnaire qui, sans autorisation, révèle à un tiers un renseignement dont il a eu connaissance dans l'exercice de ses fonctions est passible de la révocation, sans
+préjudice des peines prévues par le code pénal.
+Exceptions
+
+3 Par exception, les fonctionnaires de l'administration de l'enregistrement et du timbre communiquent :
+a) aux administrations fiscales fédérales,
+b) aux divers départements de l'administration cantonale genevoise,
+tout renseignement utile à leurs services, à condition qu'une disposition légale oblige les fonctionnaires de l'administration de l'enregistrement et du timbre à cette communication.
+
+4 Les requérants doivent produire le texte légal applicable et justifier de leurs qualités et pouvoirs.
+5 Le directeur de l'administration de l'enregistrement et du timbre communique tout renseignement ou extrait concernant les successions :
+a) sur leur demande, aux ayants droit qui justifient de leurs qualités;
+b) en vertu d'une ordonnance motivée, aux juges de paix, aux présidents du Tribunal tutélaire, (22) du Tribunal de première instance et de la Cour de justice du canton de
+Genève, pour les causes portées devant eux.
+Art. 34 Obligations de l'état civil
+1 L'officier de l'état civil est tenu, dès qu'il a connaissance du décès d'une personne habitant le canton de Genève, d'en aviser immédiatement l'administration de l'enregistrement et du
+timbre ainsi que le juge de paix, même si l'acte de décès n'a pas encore été dressé.
+2 Si les circonstances l'exigent, cette communication écrite doit être précédée d'un avis téléphonique.
+3 L'officier de l'état civil mentionne dans l'avis de décès l'indication précise du domicile du défunt, ainsi que les noms, prénoms et adresses de ses plus proches parents.
+4 S'il est notoire que le défunt était sans fortune, l'avis en fait mention.
+5 L'officier de l'état civil ne peut réclamer ni émolument ni remboursement de frais pour cette communication.
+Art. 35 Obligations de la Justice de paix
+1 Le greffier de la Justice de paix adresse d'office et sans frais à l'administration de l'enregistrement et du timbre :
+a) une copie certifiée conforme aux dispositions de dernière volonté; cette communication a lieu en même temps que celle faite aux ayants droit, conformément à l'article 558,
+alinéa 1, du code civil, et au plus tard dans les trente jours de l'ouverture des dispositions testamentaires;
+b) les noms et qualités des héritiers des successions répudiées;
+c) les noms des administrateurs de succession nommés d'office lorsque cette nomination ne fait pas l'objet d'une ordonnance enregistrée.
+2 Les communications prévues à l'alinéa 1, lettres b et c, doivent être faites dans les trente jours de la répudiation de la succession ou de la nomination d'administrateur.
+Art. 36 Renseignements à fournir par les administrations et par les autorités judiciaires
+1 Les administrations publiques cantonales et communales, les institutions dépendant de l'Etat, les greffes des tribunaux et, sur demande, les autorités judiciaires, sont tenus de fournir
+gratuitement à l'administration de l'enregistrement et du timbre tous les renseignements dont ils disposent, utiles au contrôle des successions.(4)
+2 Il en est de même des administrations fédérales, dans la mesure où elles sont tenues elles-mêmes de fournir ces renseignements.
+Art. 37 Avertissement
+1 L'administration de l'enregistrement et du timbre adresse un avertissement, soit aux ayants droit ou à leurs mandataires, soit au déclarant du décès à l'état civil, les invitant à lui
+remettre la déclaration de succession dans les délais prévus à l'article 32.
+2 Le fait de n'avoir pas reçu l'avertissement ne dispense pas les personnes visées à l'article 31 de faire la déclaration de succession.
+Art. 38 Attributions de l'administration de l'enregistrement et du timbre
+Toutes les décisions et opérations incombant à l'administration de l'enregistrement et du timbre en vertu de la présente loi sont prises et exécutées sous la signature de son directeur
+ou de son remplaçant et sous l'autorité du conseiller d'Etat chargé du département des finances.(21)
+Art. 39 Timbre
+Les documents produits lors du dépôt de la déclaration de succession sont soumis à la législation sur le timbre, dans la mesure où celle-ci les y assujettit.
+
+Titre VII Contrôle et taxation
+Art. 40 Détermination des droits
+Lorsque la déclaration de succession a été remise ou que les délais impartis à cet effet sont expirés, l'administration de l'enregistrement et du timbre procède au contrôle des éléments
+de la succession et détermine le montant des droits.
+Art. 41 Audition de l'héritier
+1 Tout héritier et tout mandataire d'un héritier peut :
+a) demander à être entendu par l'administration de l'enregistrement et du timbre;
+b) produire toute pièce utile.
+2 Il doit être fait droit à sa demande.
+Art. 42 Taxation d'office
+1 L'administration de l'enregistrement et du timbre peut taxer d'office la succession si l'ayant droit ou son mandataire, après en avoir reçu la demande par avis recommandé, ne remet
+pas sa déclaration dans le délai imparti.
+2 Dans ce cas, la taxation n'est pas susceptible de réclamation ou de recours, à moins que le redevable ne prouve qu'il a été empêché de faire sa déclaration pour cause de force
+majeure.
+3 L'administration de l'enregistrement et du timbre procède à la taxation d'office d'après les renseignements et indications dont elle dispose.
+Art. 43 Bordereau
+1 L'administration de l'enregistrement et du timbre notifie un bordereau au liquidateur de la succession, au déclarant ou à tout autre redevable.
+2 Le bordereau mentionne le montant des droits à payer et le délai dans lequel le paiement doit être effectué.
+3 Il indique les modalités et les délais de réclamation et de recours.
+Art. 44 Mesures de sûreté
+1 Les mesures de sûreté sont, outre les mesures conservatoires prévues par la loi fédérale sur la poursuite pour dettes et la faillite :
+a) la mise sous scellés,
+b) l'inventaire au décès, au sens des articles 62 à 67 de la loi de procédure fiscale, du 4 octobre 2001, (26)
+c) la mainmise,
+d) l'hypothèque légale.
+2 Ces mesures sont requises par le directeur de l'administration de l'enregistrement et du timbre et levées par lui dès qu'il ne les juge plus nécessaires.
+Art. 45 Mise sous scellés
+1 Le directeur de l'administration de l'enregistrement et du timbre peut, s'il y a lieu de craindre la disparition d'éléments de la succession, faire procéder à la mise sous scellés
+immédiate des biens à inventorier.
+2 Les scellés sont apposés conformément aux dispositions des articles 481 et suivants de la loi de procédure civile. (15)
+Art. 46(26)
+Art. 47 Mainmise
+1 Indépendamment des mesures conservatoires prévues aux articles 45 et 46, le directeur de l'administration de l'enregistrement et du timbre peut, dans toute succession dont les
+héritiers sont domiciliés soit dans le canton de Genève, soit hors du canton, bloquer par écrit en mains de toutes personnes, de tous établissements et de toutes administrations
+publiques, les fonds, valeurs et tous autres biens meubles appartenant ou ayant appartenu au défunt ou à son conjoint :
+a) lorsqu'il y a lieu de craindre le non-paiement des droits;
+b) en cas de silence de l'ayant droit ou de son mandataire;
+c) en cas de refus de l'ayant droit ou de son mandataire de fournir les justifications requises.
+2 Les dispositions du présent article sont également applicables aux assurances et rentes passibles de droits en vertu de la présente loi.
+3 Tout paiement fait au mépris de cette défense n'est pas opposable à l'administration de l'enregistrement et du timbre et rend ceux qui l'ont fait solidairement responsables des droits,
+intérêts, amendes, frais et émoluments dont le recouvrement s'opère comme à l'égard de tout débiteur de droits de succession.(4)
+Art. 48(12) Hypothèque légale
+Les droits de succession sont au bénéfice d'une hypothèque légale sans inscription (art. 836 du code civil) dans les termes prévus par l'article 80 de la loi d'application du code civil et
+du code des obligations.
+
+Titre VIII Pénalités
+
+Art. 49(19) Inobservation des délais de déclaration
+Celui qui, tenu par la présente loi de déposer une déclaration de succession, n'accomplit pas cette formalité dans les délais prescrits, alors même qu'il résulte de l'état de cette
+succession qu'elle n'est passible d'aucun droit, est passible d'une amende égale à un vingtième du montant total des droits, mais de 100 F au minimum.
+Art. 50 Fraude
+1 Celui qui frustre l'Etat de tout ou partie des droits de succession est passible d'une amende égale au double des droits éludés.
+Cas
+
+2 Se rend notamment coupable de fraude celui qui, en vue de frustrer l'Etat :
+a) n'indique pas, n'indique que d'une manière incomplète ou évalue sciemment d'une manière fausse l'état des biens délaissés;
+b) élude les obligations qui lui incombent dans les procédures prévues aux articles 44 à 47;
+c) indique sciemment un régime matrimonial ou des reprises non conformes au droit applicable;
+d) indique un passif inexistant;
+e) déclare d'une manière inexacte, incomplète ou fausse les qualités et degrés de parenté des ayants droit (héritiers, légataires ou autres bénéficiaires);
+f) fait usage de documents, livres, pièces ou actes falsifiés, contrefaits ou altérés, pour se soustraire en totalité ou en partie au paiement des droits.
+3 Celui qui déclare un bien pour une valeur qui, ensuite de la procédure d'expertise prévue à l'article 15, se trouve majorée d'un tiers ou plus, est passible d'une amende; celle-ci est au
+maximum égale au montant de la différence des droits due par le fait du supplément d'estimation; en cas de fraude, l'alinéa 1 reste applicable.
+4 Alors même que la succession ne donne pas lieu à perception de droits, une amende de 20 à 2 000 F peut être infligée dans les cas prévus au présent article.
+5 Est passible des mêmes pénalités que l'auteur des actes et omissions mentionnés au présent article, celui qui y incite ou qui, intentionnellement ou par négligence, y participe ou les
+favorise.
+Art. 51 Dispositions diverses
+1 Les pénalités prévues en cas d'inobservation des délais et en cas de fraude peuvent être cumulées.
+2 Le directeur de l'administration de l'enregistrement et du timbre fixe la quotité de ces amendes.
+3 Le recouvrement des amendes a lieu de la même manière que celui des droits de succession.
+Art. 52 Poursuite pénale
+1 Celui qui, au sens des dispositions de l'article 50, frustre l'Etat des droits de succession peut être en outre puni des arrêts et de l'amende.
+2 Les arrêts sont d'un jour au moins et de trente jours au plus.
+3 L'amende est au maximum de 2 000 F.
+4 Les deux peines peuvent être cumulées.
+5 Est passible des mêmes peines que l'auteur de la contravention, celui qui y incite ou qui, intentionnellement ou par négligence, y participe ou la favorise.
+6 Ces dispositions s'appliquent également aux représentants mentionnés à l'article 53, alinéa 2.
+7 Le Tribunal de police connaît des infractions prévues au présent article.
+8 Le département des finances (21) adresse la plainte au procureur général qui décide de la poursuite pénale.
+9 Lorsque la décision relative aux faits reprochés à l'ayant droit peut être l'objet d'un recours à la commission cantonale de recours ou à la Cour de justice, la poursuite pénale ne peut
+avoir lieu que lorsque les instances de recours ont été épuisées ou lorsque les délais légaux de recours sont expirés.
+10 La prescription de l'action pénale ne court pas pendant la procédure de recours.
+
+Titre IX Paiement et recouvrement
+Art. 53 Débiteurs des droits
+1 Les héritiers légaux et institués, les usufruitiers, les légataires, les bénéficiaires et attributaires d'assurances, de rentes et de libéralités sont tenus d'acquitter les droits de succession,
+intérêts, amendes, frais et émoluments.
+2 Les exécuteurs testamentaires, administrateurs d'office et liquidateurs officiels sont tenus d'acquitter sur les biens de la succession les droits de succession, intérêts, amendes, frais
+et émoluments.
+3 Les dispositions ci-dessus s'appliquent également aux mandataires des héritiers ou de tous autres bénéficiaires, dans la mesure où ils détiennent des biens passibles de droits de
+succession.
+Art. 54 Solidarité
+1 Dans tous les cas, les héritiers légaux et institués sont tenus, solidairement et sur tous leurs biens, au paiement des droits, intérêts, frais et émoluments dus sur les parts héréditaires,
+legs, rentes et autres libéralités.
+2 Les héritiers, usufruitiers, légataires, bénéficiaires et attributaires d'assurances, de rentes et de libéralités, les tuteurs et curateurs, administrateurs d'office et liquidateurs officiels, par
+le fait desquels des contraventions ont eu lieu, en sont personnellement responsables.
+Art. 55 Usufruit
+Dans le cas où tout ou partie d'une succession est grevée d'usufruit, l'avance des droits est faite par la masse héréditaire.
+Art. 56 Recours contre les légataires autres bénéficiaires
+Dans le cas où les héritiers ont acquitté les droits dus par les légataires particuliers et autres bénéficiaires, ils peuvent exercer leur recours contre ces derniers, sauf dans le cas où le
+testateur aurait mis ces droits à la charge de la succession.
+Art. 57 Impossibilité par un légataire d'entrer en possession
+Dans le cas où un légataire établit que, par le fait des héritiers, il ne peut entrer en possession de son legs, les droits afférents à celui-ci doivent être acquittés par les héritiers
+conformément à l'article 54.
+Art. 58 Liquidation officielle d'une succession
+1 Dans le cas de liquidation officielle d'une succession (art. 593, 594, 595 et 596 du code civil), le liquidateur et les ayants droit qui entrent en possession de l'actif sont solidairement
+débiteurs des droits, à concurrence toutefois du montant dont ils entrent en possession. L'actif successoral est déterminé par application des dispositions de la présente loi, sans
+déduction des droits et des frais de liquidation dont les ayants droit peuvent être tenus à quelque titre que ce soit.
+2 Dès la clôture de la liquidation officielle, le juge de paix est tenu de communiquer sans retard à l'administration de l'enregistrement et du timbre le montant mis à la disposition des
+ayants droit.
+Art. 59 Liquidation d'une succession par l'office des faillites
+1 Dans le cas de liquidation d'une succession par l'office des faillites (art. 597 du code civil), les ayants droit qui entrent en possession de l'actif sont solidairement débiteurs des droits,
+mais seulement à concurrence du solde actif de la liquidation, qui seul est taxable (art. 573, al. 2, du code civil).
+2 Dès la clôture de la liquidation, le préposé à l'office des faillites est tenu de communiquer sans retard à l'administration de l'enregistrement et du timbre le montant du solde actif mis à
+la disposition des ayants droit.
+Art. 60 Délais
+1 Le délai de paiement des droits de succession est :
+a) de quatre mois, dès la date du décès, pour les successions ouvertes dans le canton de Genève;
+b) de sept mois, dès la date du décès, pour les successions ouvertes hors du canton de Genève;
+c) de quatre mois, à partir du jour où le jugement qui a déclaré l'absence est passé en force de chose jugée.
+2 Toutefois, ces délais sont prolongés du temps nécessaire pour que le paiement des droits ne soit pas exigible moins de trente jours après la notification du bordereau.
+3 Si, au cours d'une liquidation officielle, des biens sont délivrés aux ayants droit, les droits afférents à ces biens sont immédiatement exigibles.
+4 Les délais ci-dessus sont maintenus, quelles que soient les modifications apportées au contenu du bordereau.
+5 Dans des cas exceptionnels, le directeur de l'administration de l'enregistrement et du timbre est autorisé à prolonger les délais fixés pour le paiement des droits.
+Art. 61 Paiement
+Lieu
+
+1 Les droits de succession sont payables à la caisse de l'Etat de Genève.
+2 (19)
+Maintien du droit de recours de l'Etat
+
+3 Le fait, par l'administration de l'enregistrement et du timbre, de recevoir en paiement tout ou partie des droits contestés n'emporte pas renonciation par l'Etat au droit de recourir aux
+instances compétentes.
+
+Art. 61A(19) Intérêts
+1 Le montant des droits (y compris les centimes additionnels) porte intérêt au taux légal dès l'expiration des délais prescrits à l'article 60, alinéa 1.
+2 L'intérêt se calcule sur tous les montants impayés à l'expiration de ces délais, pour quelque raison que ce soit, dans la mesure où ils sont finalement dus.
+Art. 62(19) Sommation de payer avec surtaxe
+1 Les débiteurs qui ne se sont pas acquittés de leurs droits (y compris les centimes additionnels), intérêts, amendes, pénalités, frais, débours et émoluments selon décision entrée en
+force dans le délai de paiement imparti sont astreints à une surtaxe d'un vingtième du montant dû, sans qu'il soit besoin d'un rappel préalable.
+2 Le directeur de l'administration de l'enregistrement et du timbre leur adresse une sommation de payer les montants dus, y compris la surtaxe, dans un délai de 10 jours, précisant qu'à
+défaut de paiement l'administration de l'enregistrement et du timbre procède au recouvrement conformément à la loi fédérale sur la poursuite pour dettes et la faillite.
+3 Cette sommation est assimilée à un jugement exécutoire selon ladite loi fédérale.
+Art. 63 Recouvrement
+1 Si les droits, amendes, intérêts, pénalités, frais, débours et émoluments ne sont pas payés à l'expiration du délai de sommation, l'administration de l'enregistrement et du timbre
+procède à leur recouvrement, conformément à la loi fédérale sur la poursuite pour dettes et la faillite.
+2 Les poursuites en matière de droits de succession sont faites à la requête du conseiller d'Etat chargé du département des finances, (21) au nom de l'Etat.
+Art. 64 Obligations et responsabilités des notaires, exécuteurs testamentaires, liquidateurs et administrateurs
+1 Les notaires ne doivent recevoir aucun acte de mutation immobilière ou de transfert d'immeuble sans qu'ils se soient préalablement assurés du paiement des droits de succession
+afférents à l'immeuble dont ils requièrent la mutation ou le transfert, sous réserve des dispositions de l'article 73.
+2 En cas d'infraction à ces dispositions, les notaires sont personnellement responsables des droits dus à l'Etat.
+3 Les notaires, les exécuteurs testamentaires et tous autres liquidateurs et administrateurs ne doivent ni procéder ni faire procéder à la délivrance de tout ou partie d'une succession
+sans qu'ils se soient préalablement assurés du paiement des droits de succession ou qu'ils aient fourni des sûretés suffisantes, sous peine d'être rendus personnellement responsables
+de ces droits.
+
+Titre X Réclamation et recours
+Art. 65 Réclamation
+1 Tout débiteur de droits de succession auquel a été notifié un bordereau de droits de succession peut réclamer contre la taxation de l'administration de l'enregistrement et du timbre.
+Délai
+
+2 Le délai de réclamation est de trente jours dès la notification du bordereau.
+Procédure
+
+3 La réclamation motivée est adressée au département des finances, (21) par écrit, sur papier libre, avec pièces justificatives à l'appui s'il y a lieu.
+Paiement partiel
+
+4 Le montant non contesté des droits doit être versé à la caisse de l'Etat, au plus tard dans le délai fixé par le bordereau.
+5 (19)
+Notification de la décision
+
+6 La décision motivée du département des finances (21) est notifiée au débiteur par lettre recommandée.
+7 Elle doit rappeler que les modalités et le délai de recours figurent au verso du bordereau antérieurement notifié.
+Art. 66 Contestation en matière d'assujettissement
+1 En cas de contestation en matière d'assujettissement, l'administration de l'enregistrement et du timbre peut, même avant l'expiration du délai prévu pour le dépôt de la déclaration de
+succession, notifier sa décision aux ayants droit; celle-ci a force exécutoire.
+2 Cette notification mentionne qu'elle peut être l'objet d'une réclamation ou d'un recours en application du droit cantonal, fédéral ou international.
+Art. 67(5) Recours ordinaire à la commission cantonale de recours
+1 Le débiteur ou l'ayant droit, dont la réclamation n'a pas été intégralement admise, peut recourir contre la décision du département des finances (21) à la commission cantonale de
+recours prévue en matière d'impôts.
+Paiement partiel
+
+2 Le montant non contesté des droits de succession doit être versé à la caisse de l'Etat, au plus tard dans le délai fixé par le bordereau.
+Art. 68 Recours au Tribunal administratif
+1 En cas de recours au Tribunal administratif contre la décision de la commission cantonale de recours, si le débiteur ou l'ayant droit n'a pas encore acquitté la somme qu'il reconnaît
+devoir, l'Etat peut, à la première audience, obtenir par provision jugement pour la somme reconnue.(24)
+2 Ce jugement est immédiatement exécutoire. (24)
+3 Si, lors du jugement sur le recours, la somme qui n'a pas été contestée par le débiteur ou l'ayant droit est reconnue manifestement trop faible, celui-ci est passible de l'amende prévue
+par les articles 41 à 46 et 49 de la loi de procédure civile.(24)
+Art. 69 Remise exceptionnelle
+1 Dans des cas exceptionnels, une remise partielle des droits de succession peut être accordée par le conseiller d'Etat chargé du département des finances (21) au débiteur qui se
+trouve, par suite de circonstances indépendantes de sa volonté, dans une situation telle que le paiement intégral de la somme due aurait pour lui des conséquences particulièrement
+dures.
+Procédure
+
+2 La demande de remise partielle des droits de succession doit être présentée dans le délai de paiement fixé par le bordereau; toutefois, en cas de réclamation ou de recours, le
+débiteur peut encore formuler cette demande dans les trente jours de la date où le bordereau est devenu définitif.
+3 Elle est adressée au conseiller d'Etat chargé du département des finances, (21) par écrit, sur papier libre, avec justification des motifs et, s'il y a lieu, production des pièces
+justificatives.
+4 La décision du conseiller d'Etat chargé du département des finances (21) est sans recours.
+Art. 70 Restitution des droits
+1 Le débiteur ou l'ayant droit peut demander, dans le délai d'une année à compter de la notification du bordereau, restitution de l'indu, avec intérêts au taux légal, s'il établit : (19)
+a) qu'il a payé par suite d'une erreur essentielle, dont il lui était manifestement impossible de se rendre compte au moment du dépôt de la déclaration de succession;
+b) qu'il a payé une somme supérieure au montant qui lui était réclamé;
+c) qu'une erreur de calcul ou de taux a été commise par l'administration de l'enregistrement et du timbre concernant la taxation de la succession;
+d) que tout ou partie de la taxation constitue manifestement un déni de justice.
+Procédure
+
+2 La demande motivée est adressée au département des finances, (21) sur papier libre, avec pièces justificatives à l'appui s'il y a lieu.
+3 La décision du département des finances (21) est susceptible des recours prévus aux articles 67 et 68.
+
+Titre XI Computation des délais et prescription
+Art. 71 Computation des délais
+1 Le délai fixé par jours ne comprend pas le jour à partir duquel il court; il expire à la fin du dernier jour.
+2 Le délai fixé par mois ou années expire à la fin du jour qui correspond par son quantième à celui à partir duquel il court.
+3 S'il n'y a pas de jour correspondant dans le dernier mois, le délai expire le dernier jour dudit mois.
+4 Lorsque le dernier jour du délai tombe un samedi, un dimanche ou un jour légalement férié, le délai expire à la fin du premier jour ouvrable suivant. (4)
+5 Les délais fixés par la présente loi ne peuvent être prolongés, sous réserve des dispositions des articles 32, 60 et 72 de la présente loi et 33 de la loi de procédure civile, du 10 avril
+1987.(26)
+Art. 72 Prolongation de délais
+1 La réclamation et le recours tardifs sont néanmoins recevables si le débiteur ou l'ayant droit établit que, par suite de maladie grave dont il est atteint ou de service militaire, il a été
+empêché de présenter sa réclamation ou son recours en temps utile et qu'il l'a présenté dans les dix jours après la disparition de l'empêchement.
+2 Cette disposition ne s'applique pas aux cas prévus aux articles 69 et 70.
+3 Le conseiller d'Etat chargé du département des finances (21) statue sur la prolongation du délai en matière de réclamation tardive.
+
+4 La commission cantonale de recours en matière d'impôts statue sur la prolongation du délai en matière de recours tardif.
+5 Les décisions visées aux alinéas 3 et 4 sont susceptibles des recours prévus aux articles 67 et 68.
+Art. 73 Prescription en matière fiscale
+1 Les droits de l'Etat résultant de l'assujettissement aux droits de succession se prescrivent par :
+a) deux ans et trois mois à compter du jour du décès, en cas de perception insuffisante à la suite d'une estimation erronée d'un élément de la succession, d'une erreur de calcul
+ou de taxation ou de fausse indication sur les qualités et degrés de parenté des ayants droit; (14)
+b) deux ans à compter du jour de la cessation d'exploitation en cas de reprise conformément à l'article 10A, alinéa 2; (13)
+c) cinq ans à compter du jour du dépôt de la déclaration de succession à l'administration de l'enregistrement et du timbre, en cas d'omission ou de fausse déclaration des
+biens; (13)
+d) dix ans à compter de la première présentation à l'administration de l'enregistrement et du timbre d'un acte constatant le décès, pour les successions non déclarées. (13)
+Prescription en matière pénale
+
+2 Sans préjudice des dispositions ci-dessus, les droits de succession, intérêts, amendes, frais, débours et émoluments se prescrivent par 5 ans à compter de l'envoi du bordereau. (4)
+3 Les articles 129 à 142 du code des obligations sont applicables par analogie. (4)
+4 L'action pénale pour fraude envers l'Etat se prescrit par un an à compter du jour du dépôt de la déclaration de succession. (4)
+
+Titre XII Dispositions finales
+Art. 74(4) Clause abrogatoire
+Ne s'appliquent pas aux droits de succession :
+a) les articles 92 à 265, 285 et 371 de la loi générale sur les contributions publiques, du 9 novembre 1887; (26)
+b) (17)
+Art. 75(4) Entrée en vigueur
+La présente loi entre en vigueur le 1 er janvier 1961.
+Art. 76(4) Dispositions transitoires
+Les successions ouvertes avant l'entrée en vigueur de la présente loi restent soumises aux dispositions des lois qui étaient alors en vigueur, sauf en ce qui concerne les attributions et
+compétences administratives, le contrôle, les modalités de paiement, de recouvrement et de recours, qui sont régis par la présente loi.
+
+RSG
+
+Intitulé
+
+D 3 25
+
+L sur les droits de succession
+
+Date d'adoption
+
+Entrée en vigueur
+
+26.11.1960
+
+01.01.1961
+
+24.09.1965
+16.03.1967
+25.10.1968
+15.11.1968
+
+06.11.1965
+01.01.1967
+01.01.1969
+28.12.1968
+
+06.12.1968
+
+01.03.1969
+
+29.05.1970
+
+21.06.1970
+
+20.11.1970
+19.02.1971
+01.12.1972
+01.10.1975
+26.04.1979
+17.05.1979
+
+20.11.1970
+03.04.1971
+01.01.1973
+15.11.1975
+01.07.1979
+01.07.1979
+
+07.05.1981
+15.09.1983
+
+01.01.1982
+12.11.1983
+
+01.12.1983
+10.04.1987
+04.11.1988
+25.11.1988
+09.11.1990
+12.02.1993
+
+01.01.1984
+01.08.1987
+01.01.1989
+21.01.1989
+12.01.1991
+01.01.1995
+
+17.09.1993
+28.04.1994
+26.01.1996
+26.04.1996
+11.06.1999
+
+13.11.1993
+25.06.1994
+23.03.1996
+01.01.1997
+01.01.2000
+
+22.09.2000
+04.10.2001
+
+01.01.2001
+01.01.2002
+
+08.02.2004
+
+01.06.2004
+
+Modifications et commentaire :
+1. n.t. : 33/1
+2. n.t. : 5
+3. n.t. : 6/1l
+4. n.t. : 3/3-4, 5/3, 12/13c, 17/3-4, 17/6, 26, 36/1, 46/14, 47/3, 71/4, 73/2-4, 74;
+(d. : 75
+76), (d. : 76
+75)
+5. n.t. : 68/1;
+a. : 67/2-3 ( d. : 67/4-5
+67/2-3),
+67/6-7 (d. : 67/8-9
+67/4-5),
+68/2-4 (d. : 68/5-8
+68/2-5)
+6. n.t. : 68/1;
+a. : 67/4-5
+a. ad 6/1e : nouvelle teneur selon statuts approuvés par le Conseil d'Etat
+7. n.t. : 6/1p
+8. a. : 6/1o
+9. n.t. : 10/1
+10. n.t. : 5
+11. n. : 17/8;
+n.t. : 17/6-7;
+a. : 17/2 (d. : 17/3-6
+17/2-5);
+12. n.t. : 48
+13. n. : 10A, ( d. : 73/1b-c
+73/1c-d) 73/1b;
+n.t. : 10
+14. n.t. : 73/1a
+15. n.t. : 45/2, 46/11, 68/4, 71/5
+16. n.t. : 5/2, 12/6b, 46/1
+17. a. : 74/b
+18. n.t. : 6/1f-i
+19. n. : 61A;
+n.t. : 49, 62, 70/1 phr. 1;
+a. : 61/2, 65/5, 67/3, 68/5
+20. n.t. : 6/1j
+21. n.t. : dénomination du département (38, 52/8, 63/2, 65/3, 65/6, 67/1, 69/1, 69/3-4, 70/2-3, 72/3)
+22. n.t. : 33/5b
+23. n.t. : 46/6-7, 46/11, 46/13-15
+24. n.t. : 6/3, 68/1;
+a. : 68/2 (d. : 68/3-4
+68/2-3)
+25. n.t. : 5/3
+26. n.t. : 30/3, 30/4b, 44/1b, 71/5, 74/a;
+a. : 46, 50/6 (sous-note), 50/6
+27. n. : 6A, 12/13e, (d. : 17/1-8
+17/2-9) 17/1;
+n.t. : 5/1, 7/1a, 17 (note), 17/2, 17/4, 17/5, 22, 23/2;
+a. : 18
+
+LÃ©gende: n. (nouveau), n.t. (nouvelle teneur), d. (dÃ©placement), a. (abrogation), d.t. (disposition transitoire).
