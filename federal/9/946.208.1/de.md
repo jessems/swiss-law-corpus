@@ -4,8 +4,8 @@ sr: "946.208.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/262"
 title: "Verordnung vom 27. Juni 2001 über Massnahmen gegenüber Liberia"
 lang: "de"
-version: "2002-06-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/262/20020628/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-262-20020628-de-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/262/20030101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-262-20030101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,10 +14,11 @@ Verordnung
 
 946.208.1
 
-vom 27. Juni 2001 (Stand am 23. Juli 2002)
+vom 27. Juni 2001 (Stand am 10. Dezember 2002)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 184 Absatz 3 der Bundesverfassung1,
+gestützt auf Artikel 2 des Bundesgesetzes vom 22. März 20021 über
+die Durchsetzung von internationalen Sanktionen (Embargogesetz, EmbG),2
 verordnet:
 
 Art. 1
@@ -37,7 +38,7 @@ für auswärtige Angelegenheiten Ausnahmen bewilligen.
 oder Ausbildung im Zusammenhang mit der Lieferung, der Herstellung, dem Unterhalt oder der Verwendung von Gütern nach Absatz 1 an Liberia sind verboten.
 4 Die Absätze 1 und 3 gelten nur so weit, als nicht das Güterkontrollgesetz vom
 
-13. Dezember 19962 sowie das Kriegsmaterialgesetz vom 13. Dezember 19963 und
+13. Dezember 19963 sowie das Kriegsmaterialgesetz vom 13. Dezember 19964 und
 deren Ausführungsverordnungen anwendbar sind.
 Art. 2
 
@@ -57,169 +58,95 @@ a.
 hochrangige Angehörige der Regierung und der Streitkräfte Liberias sowie
 deren Ehepartner;
 
-b.
-
-Personen, die bewaffnete Rebellengruppen in Nachbarländern Liberias finanziell oder militärisch unterstützen.
-
 AS 2001 1686
 1
-SR 101
+SR 946.231
 2
-SR 946.202
+Fassung gemäss Ziff. I der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3964).
 3
+SR 946.202
+4
 SR 514.51
 
 1
 
 946.208.1
 
+b.
+
 Aussenhandel
+
+Personen, die bewaffnete Rebellengruppen in Nachbarländern Liberias
+finanziell oder militärisch unterstützen.
 
 2 Die von den Massnahmen nach Absatz 1 betroffenen Personen sind im Anhang
 aufgeführt.
 3 Das Bundesamt für Ausländerfragen kann in Übereinstimmung mit den Beschlüssen des Sicherheitsrates der Vereinten Nationen oder zur Wahrung schweizerischer
 Interessen Ausnahmen gewähren.
 
-Art. 4
+Art. 3a5
+
+Kontrolle
+
+1 Das seco führt die Kontrollen durch.
+2 Die Kontrolle an der Grenze obliegt der Eidgenössischen Zollverwaltung.
+
+Art. 46
 
 Strafbestimmungen
 
-1 Wer vorsätzlich gegen eine Bestimmung dieser Verordnung verstösst, wird mit
+1 Wer gegen die Artikel 1–3 dieser Verordnung verstösst, wird nach Artikel 9 des
 
-Haft oder Busse bis zu 500 000 Franken bestraft.
-2 Bei Fahrlässigkeit beträgt die Busse bis zu 50 000 Franken.
-3 Der Versuch ist strafbar.
-4 Die Strafverfolgung verjährt in fünf Jahren.
-5 Das Bundesgesetz vom 22. März 19744 über das Verwaltungsstrafrecht ist an-
+Embargogesetzes bestraft.
+2 Verstösse nach den Artikeln 9 und 10 des Embargogesetzes werden vom seco
 
-wendbar. Verstösse werden vom seco verfolgt und beurteilt.
-6 Das seco kann Güter nach den Artikeln 1 und 2 sowie Transportmittel, mit denen
+verfolgt und beurteilt; dieses kann Beschlagnahmungen oder Einziehungen anordnen.
+3 Vorbehalten bleiben die Artikel 11 und 14 Absatz 2 des Embargogesetzes.
 
-diese Güter befördert werden, beschlagnahmen oder einziehen.
-7 Liegt gleichzeitig ein Verstoss gegen die Bestimmungen des Zollgesetzes vom
+Art. 5–87
+Art. 98
 
-1. Oktober 19255, des Kriegsmaterialgesetzes vom 13. Dezember 19966 oder des
-Güterkontrollgesetzes vom 13. Dezember 19967 vor, so gelten ausschliesslich die
-Strafbestimmungen des betreffenden Gesetzes.
-Art. 5
+Inkrafttreten
 
-Zusammenarbeit mit ausländischen Behörden und
-den Vereinten Nationen
+Diese Verordnung tritt am 28. Juni 2001 in Kraft.
 
-1 Die für Vollzug, Kontrolle, Verhütung und Strafverfolgung zuständigen Behörden
-
-können mit den ausländischen Behörden und den Vereinten Nationen zusammenarbeiten.
-2 Sie können die ausländischen Behörden und die Vereinten Nationen namentlich
-
-um Herausgabe der für den Vollzug dieser Verordnung erforderlichen Daten ersuchen. Zu diesem Zweck können sie ihnen Daten bekannt geben über Beschaffenheit,
-Menge, Bestimmungs- und Verwendungsort, Verwendungszweck, Empfänger der
-Güter, Bestandteile und Technologien sowie an deren Herstellung, Lieferung oder
-Vermittlung beteiligte Personen, sofern die ausländischen Behörden oder die Vereinten Nationen:
-
-4
 5
 6
 7
+8
 
 2
 
-a.
-
-an das Amtsgeheimnis gebunden sind;
-
-b.
-
-zusichern, dass die Daten ausschliesslich zur Beschaffung der gewünschten
-Informationen verwendet werden.
-
-SR 313.0
-SR 631.0
-SR 514.51
-SR 946.202
+Eingefügt durch Ziff. I der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3964).
+Fassung gemäss Ziff. I der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3964).
+Aufgehoben durch Ziff. I der V vom 30. Okt. 2002 (AS 2002 3964).
+Fassung gemäss Ziff. I der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3964).
 
 Massnahmen gegenüber Liberia
 
-Art. 6
-
 946.208.1
 
-Amtshilfe zu Gunsten ausländischer Behörden und
-der Vereinten Nationen
-
-1 Die für Vollzug, Kontrolle, Verhütung und Strafverfolgung zuständigen Behörden
-
-können den ausländischen Behörden oder den Vereinten Nationen die Daten nach
-Artikel 5 Absatz 2 auch bekannt geben, wenn die ersuchende Stelle:
-a.
-
-die Daten im Zusammenhang mit der Verhütung oder Verfolgung von strafbaren Handlungen in ihrem Land benötigt;
-
-b.
-
-an das Amtsgeheimnis gebunden ist;
-
-c.
-
-bestätigt, dass die Daten nur dann in einem Strafverfahren verwendet werden, wenn die Rechtshilfe in Strafsachen nicht wegen der Art der Straftat
-ausgeschlossen wäre; das seco entscheidet im Einvernehmen mit dem Bundesamt für Justiz;
-
-d.
-
-zusichert, dass die Daten ausschliesslich für Massnahmen nach dieser Verordnung verwendet und nicht weitergegeben werden; und
-
-e.
-
-Gegenrecht hält.
-
-2 Das Rechtshilfegesetz vom 20. März 19818 (IRSG) bleibt vorbehalten. Embargo-
-
-verletzungen gelten nicht als währungs-, handels- oder wirtschaftspolitische Delikte
-im Sinne von Artikel 3 Absatz 3 IRSG.
-Art. 7
-
-Verwendung von Daten
-
-1 Die schweizerischen Behörden dürfen die Daten, die im Zusammenhang mit dieser
-
-Verordnung anfallen, nur zum Vollzug dieser Verordnung verwenden.
-2 Vorbehalten bleibt die Verwendung in einem anderen Strafverfahren, sofern konkrete Anhaltspunkte bestehen, dass die Daten in diesem Verfahren Aufschluss geben
-können.
-
-Art. 8
-
-Nachführung des Anhangs und Verlängerung der Geltungsdauer
-
-Das Eidgenössische Volkswirtschaftsdepartement kann den Anhang dieser Verordnung nach Rücksprache mit dem Eidgenössischen Departement für auswärtige Angelegenheiten nachführen und die Geltungsdauer dieser Verordnung um eine befristete Zeitspanne verlängern.
-Art. 9
-
-Inkrafttreten und Geltungsdauer
-
-1 Diese Verordnung tritt am 28. Juni 2001 in Kraft und gilt bis zum 28. Juni 2002.
-2 Die Geltungsdauer dieser Verordnung wird bis zum 28. Juni 2003 verlängert.9
-
-8
-9
-
-SR 351.1
-Eingefügt durch Ziff. I der V des EVD vom 19. Juni 2002 (AS 2002 1949).
-
-3
-
-946.208.1
-
-Aussenhandel
-
-Anhang10
+Anhang9
 (Art. 3 Abs. 1 und 2)
 
 Personen, gegen die sich das Ein- und Durchreiseverbot richtet
 
-10
-
-4
+9
 
 Der Text dieses Anhangs wird in der AS nicht veröffentlicht. Separatdrucke des Anhangs
 sind beim Staatssekretariat für Wirtschaft (seco), Ressort Exportkontrollpolitik und
 Sanktionen, Effingerstrasse 1, 3003 Bern, erhältlich. Der Anhang ist auch im Internet
 (http://www.seco-admin.ch) abrufbar. Verbindlich ist die gedruckte Fassung (Siehe
 AS 2002 1949).
+
+3
+
+946.208.1
+
+4
+
+Aussenhandel
