@@ -4,8 +4,8 @@ sr: "415.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/1703_1703_1703"
 title: "Ordinanza del 21 ottobre 1987 sul promovimento della ginnastica e dello sport (Ordinanza sul promovimento dello sport)"
 lang: "it"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1703_1703_1703/20010101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1703_1703_1703-20010101-it-pdf-a.pdf"
+version: "2002-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1703_1703_1703/20020501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1703_1703_1703-20020501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sul promovimento della ginnastica e dello sport
 
 415.01
 
-del 21 ottobre 1987 (Stato 28 dicembre 2000)
+del 21 ottobre 1987 (Stato 7 maggio 2002)
 
 Il Consiglio federale svizzero,
 visto l’articolo 16 capoverso 2 della legge federale del 17 marzo 19721 che promuove
@@ -142,9 +142,9 @@ Formazione di insegnanti di educazione fisica
 1 I candidati a un diploma federale di insegnante di educazione fisica devono seguire
 
 e portare a termine con successo i corsi universitari e quelli completivi organizzati
-dalla Scuola federale dello sport di Macolin (SFSM)8, secondo l’ordinanza del
-21 ottobre 19879 concernente la formazione degli insegnanti di educazione fisica
-nelle università.
+dall’Ufficio federale dello sport (UFSPO) 8, sezione Scuola federale dello sport di
+Macolin (sez. SFSM)9, secondo l’ordinanza del 21 ottobre 198710 concernente la
+formazione degli insegnanti di educazione fisica nelle università.
 2 L’organizzazione degli studi in scienze sportive con conseguimento di licenza o di
 
 dottorato spetta alle Università.
@@ -176,22 +176,21 @@ riunioni e manifestazioni sportive organizzate su piano nazionale.
 
 Conferenza dei direttori degli istituti universitari di sport per gli incaricati di corsi e
 diplomati di detti istituti.
-3 Il Dipartimento federale della difesa, della protezione della popolazione e dello
-
-sport (Dipartimento) stabilisce, d’intesa con il Dipartimento federale delle finanze,
-l’ammontare delle indennità versate ai monitori e ai partecipanti dei corsi centrali.10
 
 7
 8
+
 9
+
 10
 
 Nuovo testo giusta il n. I dell’O del 13 nov. 1996, in vigore dal 1° gen. 1997 (RU 1996
 3018).
-Nuova denominazione giusta il n. I dell’O del 16 mag. 1990, in vigore dal 1° dic. 1990
-(RU 1990 981). Di tale modificazione è tenuto conto in tutto il presente testo.
+La designazione dell’unità amministrativa è stata adattata giusta l’art. 4a dell’O del 15
+giu. 1998 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta modificazione è stato tenuto conto in tutto il presente testo.
+La designazione dell’unità amministrativa è stata adattata giusta l’art. 4a dell’O del 15
+giu. 1998 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta modificazione è stato tenuto conto in tutto il presente testo.
 RS 415.023
-Nuovo testo giusta il n. I dell’O del 13 mag. 1998 (RU 1998 1472).
 
 3
 
@@ -199,6 +198,10 @@ Nuovo testo giusta il n. I dell’O del 13 mag. 1998 (RU 1998 1472).
 
 Ginnastica e sport
 
+3 Il Dipartimento federale della difesa, della protezione della popolazione e dello
+
+sport (Dipartimento) stabilisce, d’intesa con il Dipartimento federale delle finanze,
+l’ammontare delle indennità versate ai monitori e ai partecipanti dei corsi centrali.11
 4 La Confederazione può sussidiare le pubblicazioni di educazione fisica scolastica
 
 utili al perfezionamento degli insegnanti.
@@ -231,17 +234,19 @@ essere posti in pericolo;
 c.
 
 l’obiettivo ideale e pedagogico delle discipline sportive deve corrispondere
-alle basi etiche della società.11
+alle basi etiche della società.12
 
 2 Il Dipartimento, dopo consultazione della CFS, designa le discipline sportive, i cor-
 
-si di formazione e gli esami.12
+si di formazione e gli esami.13
 Art. 12
 
 Gestione e direzione
 
 1 I Cantoni designano un ufficio competente per G + S.
-2 La direzione di G + S è affidata alla SFSM13. I Cantoni e le associazioni e istituzioni federali interessate collaborano a titolo consultivo.
+2 La direzione di G + S è affidata all’UFSPO. I Cantoni e le associazioni e istituzioni
+
+federali interessate collaborano a titolo consultivo.
 
 11
 12
@@ -249,11 +254,10 @@ Gestione e direzione
 
 4
 
+Nuovo testo giusta il n. I dell’O del 13 mag. 1998 (RU 1998 1472).
 Nuovo testo giusta il n. I dell’O del 6 giu. 1994 (RU 1994 1392).
 Nuovo testo giusta il n. I dell’O del 13 nov. 1996, in vigore dal 1° gen. 1997 (RU 1996
 3018).
-Nuova sigla giusta il n. I dell’O del 16 mag. 1990, in vigore dal 1° dic. 1990 (RU 1990
-981). Di tale modificazione è tenuto conto in tutto il presente testo.
 
 415.01
 
@@ -322,10 +326,10 @@ G+S;
 Nuovo testo giusta il n. I dell’O del 4 dic. 2000 (RU 2000 2966).
 Nuovo testo giusta il n. I dell’O del 26 apr. 1995, in vigore dal 1° gen. 1995 (RU 1995
 1392).
-Nuovo testo giusta il n. I dell'O del 4 dic. 2000 (RU 2000 2966).
+Nuovo testo giusta il n. I dell’O del 4 dic. 2000 (RU 2000 2966).
 RS 172.221.10
-Introdotto dal n. I dell'O del 4 dic. 2000 (RU 2000 2966).
-Introdotto dal n. I dell'O del 4 dic. 2000 (RU 2000 2966).
+Introdotto dal n. I dell’O del 4 dic. 2000 (RU 2000 2966).
+Introdotto dal n. I dell’O del 4 dic. 2000 (RU 2000 2966).
 
 5
 
@@ -491,8 +495,8 @@ Ammontare dei contributi e procedura
 1 Il Dipartimento stabilisce l’ammontare dei contributi d’intesa con il Dipartimento
 
 federale delle finanze e disciplina le modalità d’assegnazione.
-2 Esso versa un’indennità forfettaria alle federazioni delle discipline sportive cui la
-SFSM concede soltanto prestazioni ridotte.
+2 Esso versa un’indennità forfettaria alle federazioni delle discipline sportive cui
+l’UFSPO concede soltanto prestazioni ridotte.
 3 Sono applicabili le disposizioni della legge sui sussidi del 5 ottobre 199028.29
 
 Art. 20
@@ -500,9 +504,8 @@ Art. 20
 Assicurazione
 
 1 ...30
-2 In manifestazioni nazionali autorizzate dalla SFSM, la Confederazione copre la re-
+2 In manifestazioni nazionali autorizzate dall’UFSPO, la Confederazione copre la responsabilità dei partecipanti nei confronti di terzi al medesimo titolo come un assicuratore di responsabilità civile. È fatta salva la legge del 14 marzo 195831 sulla responsabilità32.
 
-sponsabilità dei partecipanti nei confronti di terzi al medesimo titolo come un assicuratore di responsabilità civile. È fatta salva la legge del 14 marzo 195831 sulla responsabilità32.
 Art. 2133
 D’intesa con il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle
 comunicazioni34, il Dipartimento designa le persone per le quali la Confederazione
@@ -543,12 +546,12 @@ O
 
 2 Il deposito, il ripristino e la spedizione del materiale in prestito sono effettuati dagli
 
-arsenali federali e cantonali, a carico dell’Ufficio federale delle intendenze delle Forze terrestri.
+arsenali federali e cantonali, a carico dell’Ufficio federale delle intendenze delle Forze terrestri (UFIFT).
 Art. 23
 
 Insegne, stampati e distinzioni
 
-La Confederazione mette a disposizione dei Cantoni e delle organizzazioni le insegne, gli stampati e le distinzioni necessari. La SFSM stabilisce, di caso in caso, la
+La Confederazione mette a disposizione dei Cantoni e delle organizzazioni le insegne, gli stampati e le distinzioni necessari. L’UFSPO stabilisce, di caso in caso, la
 parte dei costi a carico del destinatario. È salva la partecipazione dell’Ufficio centrale
 federale degli stampati e del materiale alla consegna di stampati.
 
@@ -592,13 +595,8 @@ Art. 23b
 Beneficiari dei sussidi
 
 I contributi forfettari sono concessi agli organizzatori delle attività G+S.
-Art. 23c
 
-Competenza
-
-1 Le notificazioni e i conteggi delle attività G+S dei gruppi d’utenti 1 e 2, dei campi
-
-G+S locali del gruppo d’utenti 3 nonché delle attività del gruppo d’utenti 4 organiz36
+36
 
 Introdotta dal n. I dell’O del 4 dic. 2000 (RU 2000 2966).
 
@@ -608,7 +606,13 @@ Introdotta dal n. I dell’O del 4 dic. 2000 (RU 2000 2966).
 
 Ginnastica e sport
 
-zate sotto la responsabilità dei Comuni o dei Cantoni devono essere presentati al
+Art. 23c
+
+Competenza
+
+1 Le notificazioni e i conteggi delle attività G+S dei gruppi d’utenti 1 e 2, dei campi
+
+G+S locali del gruppo d’utenti 3 nonché delle attività del gruppo d’utenti 4 organizzate sotto la responsabilità dei Comuni o dei Cantoni devono essere presentati al
 pertinente ufficio cantonale.
 2 Le notificazioni e i conteggi dei campi G+S regionali, cantonali e nazionali del
 gruppo d’utenti 3, delle attività del gruppo d’utenti 4 organizzate sotto la responsabilità di una federazione sportiva e dei corsi G+S per il promovimento delle nuove
@@ -1088,15 +1092,15 @@ Art. 27
 
 Ricerca scientifica nell’ambito sportivo
 
-1 La SFSM si occupa della ricerca fondamentale e della ricerca applicata nel campo
+1 L’UFSPO si occupa della ricerca fondamentale e della ricerca applicata nel campo
 
 delle scienze sportive come la medicina, la sociologia, la psicologia e la pedagogia
-sportive nonché della sistemazione degli impianti sportivi. Essa partecipa alla pianificazione e al coordinamento in materia di politica della ricerca conformemente alla
+sportive nonché della sistemazione degli impianti sportivi. Esso partecipa alla pianificazione e al coordinamento in materia di politica della ricerca conformemente alla
 legge del 7 ottobre 198339 sulla ricerca.
-2 A complemento dei lavori di ricerca della SFSM, la Confederazione può sostenere i
-
+2 A complemento dei lavori di ricerca dell’UFSPO, la Confederazione può sostenere i
 progetti di ricerca scientifica nell’ambito sportivo mediante contributi del 30 al 70
 per cento dei costi sussidiabili. Sono di regola considerati costi sussidiabili:
+
 a.
 
 la rimunerazione dei collaboratori incaricati di realizzare il progetto e del personale ausiliario necessario;
@@ -1159,7 +1163,7 @@ Art. 30
 
 Domande di contributi
 
-1 Le domande di contributi devono essere inviate alla SFSM prima dell’inizio dei la-
+1 Le domande di contributi devono essere inviate all’UFSPO prima dell’inizio dei la-
 
 vori, corredate della necessaria documentazione.
 2 Qualsiasi modifica o estensione di un progetto deve essere oggetto di una domanda
@@ -1197,9 +1201,9 @@ Art. 32
 
 Pagamento dei contributi
 
-1 A progetto ultimato, deve essere inviato alla SFSM un conteggio particolareggiato.
-2 Dopo aver verificato il conteggio e l’esecuzione del progetto, la SFSM versa il contributo.
-3 In casi debitamente motivati, la SFSM può anticipare sino all’80 per cento del contributo definitivo.
+1 A progetto ultimato, deve essere inviato all’UFSPO un conteggio particolareggiato.
+2 Dopo aver verificato il conteggio e l’esecuzione del progetto, l’UFSPO versa il contributo.
+3 In casi debitamente motivati, l’UFSPO può anticipare sino all’80 per cento del contributo definitivo.
 
 40
 41
@@ -1235,30 +1239,32 @@ b.
 
 il beneficiario non adempie il proprio compito o lo adempie soltanto parzialmente.
 
-Capitolo 7: Scuola federale dello sport di Macolin (SFSM)
+Capitolo 7: Ufficio federale dello sport (UFSPO)
 Art. 34
 
 Sede
 
-La SFSM ha sede a Macolin. Il Centro sportivo di Tenero (CST) le è aggregato.
+L’UFSPO ha sede a Macolin. Il Centro sportivo di Tenero (CST) gli è aggregato.
 Art. 35
 
 Compiti generali
 
-1 La SFSM incoraggia lo sport quale elemento della nostra cultura. Inoltre essa inse-
+1 L’UFSPO incoraggia lo sport quale elemento della nostra cultura. Inoltre esso inse-
 
 gna, studia e sostiene lo sport al servizio dell’educazione, della salute e dell’occupazione del tempo libero.
-2 Tratta, per la Confederazione, tutti i problemi inerenti alla ginnastica e agli sport.
+2 Tratta, per la Confederazione, tutti i problemi inerenti alla ginnastica e allo sport.
 
-Dirige il movimento G + S. In collaborazione con lo Stato maggiore dell’Aggruppamento dell’istruzione organizza l’esame delle attitudini fisiche dei reclutandi e delle
-candidate al servizio femminile dell’esercito.
-2bis Essa propone, in collaborazione con la scuola universitaria professionale di Berna,
-un ciclo federale di studi universitari professionali nel campo dello sport. La Confederazione e il Cantone di Berna regolano la collaborazione in un contratto.43
+Dirige il movimento G+S. In collaborazione con il Gruppo del personale
+dell’esercito partecipa all’esame delle attitudini fisiche nell’ambito del
+reclutamento.43
+2bis Esso propone, in collaborazione con la scuola universitaria professionale di Berna, un ciclo federale di studi universitari professionali nel campo dello sport. La Confederazione e il Cantone di Berna regolano la collaborazione in un contratto.44
 
 3 Assume compiti amministrativi della CFS e designa i delegati che collaborano nei
-gruppi di lavoro e nei gruppi di progetto.44
-4 Essa tratta per l’Ufficio federale dell’industria, delle arti e mestieri e del lavoro e
-per l’Ufficio federale dell’agricoltura i problemi tecnici concernenti l’insegnamento
+
+gruppi di lavoro e nei gruppi di progetto.45
+4 Esso tratta per l’Ufficio federale della formazione professionale e della tecnologia46
+
+e per l’Ufficio federale dell’agricoltura i problemi tecnici concernenti l’insegnamento
 dell’educazione fisica nelle scuole professionali.
 5 Acquista il materiale di ginnastica e di sport della Confederazione.
 
@@ -1266,24 +1272,29 @@ Art. 36
 
 Centro di formazione e di corsi
 
-La SFSM organizza, autonomamente o in collaborazione con le istituzioni competenti, i cicli di formazione e i corsi seguenti:
+L’UFSPO organizza, autonomamente o in collaborazione con le istituzioni competenti, i cicli di formazione e i corsi seguenti:
 1
-
-a.
 
 43
 44
+45
+46
 
-corsi di monitori e quadri per G+S;
-
+Nuovo testo giusta il n. 2 dell’all. 2 all’O del 10 apr. 2002 sul reclutamento (RS 511.11).
 Introdotto dal n. I dell’O del 13 mag. 1998 (RU 1998 1472).
-Nuovo testo giusta il n. I dell'O del 4 dic. 2000 (RU 2000 2966).
+Nuovo testo giusta il n. I dell’O del 4 dic. 2000 (RU 2000 2966).
+La designazione dell’unità amministrativa è stata adattata giusta l’art. 4a dell’O del 15
+giu. 1998 sulle pubblicazioni ufficiali (RS 170.512.1).
 
 17
 
 415.01
 
 Ginnastica e sport
+
+a.
+
+corsi di monitori e quadri per G+S;
 
 b.
 
@@ -1304,56 +1315,47 @@ congressi nazionali o internazionali;
 
 f.
 
-corsi di quadri per lo sport militare.45
+corsi di quadri per lo sport militare.47
 
-2 La SFSM elabora i programmi di formazione dei quadri dello sport militare. Piani-
+2 L’UFSPO elabora i programmi di formazione dei quadri dello sport militare. Piani-
 
 fica e organizza i corsi di sport militare ordinati dal capo dell’istruzione dell’esercito
 come anche quelli del corpo delle guardie delle fortificazioni e delle guardie di confine. Coordina l’acquisto del materiale sportivo destinato all’esercito e a G + S.
-3 La SFSM mette le proprie istallazioni a disposizione delle federazioni di ginnastica
+3 L’UFSPO mette le proprie istallazioni a disposizione delle federazioni di ginnastica
 
-e di sport per la formazione superiore dei monitori nonché delle squadre nazionali
-titolari e di rincalzo.
-4 La SFSM tratta taluni problemi generali riguardanti lo sviluppo della ginnastica e
+e di sport per la formazione superiore dei monitori nonché delle squadre nazionali titolari e di rincalzo.
+4 L’UFSPO tratta taluni problemi generali riguardanti lo sviluppo della ginnastica e
 
 dello sport. Può pubblicare manuali d’insegnamento e, in casi speciali, mettere allenatori a disposizione dello sport di punta nonché collaborare sul piano tecnico con i
 centri sportivi regionali.
 Art. 37
 
-Studi di diploma nello sport46
+Studi di diploma nello sport48
 
-1 La SFSM organizza, nel quadro del ciclo federale di studi universitari professionali,
+1 L’UFSPO (sez. SFSM) organizza, nel quadro del ciclo federale di studi universitari
 
-studi di diploma triennali per formare specialisti nei diversi settori dello sport. 47
-2 La SFSM può rilasciare un brevetto di specializzazione in una disciplina sportiva
+professionali, studi di diploma triennali per formare specialisti nei diversi settori
+dello sport. 49
+2 L’UFSPO (sez. SFSM) può rilasciare un brevetto di specializzazione in una disci-
 
-specifica alle persone che:
+plina sportiva specifica alle persone che:
 a.
 
 dispongono di un diploma di una federazione sportiva privata che le abilita ad
 esercitare un’attività di formazione nella disciplina in questione; e
 
-b. 48 hanno concluso almeno il primo anno degli studi di cui al capoverso 1 e hanno superato il primo esame propedeutico.49
-3 Il Dipartimento disciplina l’ammissione agli studi di diploma, il contenuto dell’insegnamento e gli esami. 50
+b. 50 hanno concluso almeno il primo anno degli studi di cui al capoverso 1 e hanno superato il primo esame propedeutico.51
+3 Il Dipartimento disciplina l’ammissione agli studi di diploma, il contenuto dell’insegnamento e gli esami. 52
 4 Agli studenti della scuola universitaria professionale (SUP) che terminano con successo gli studi di diploma nello sport, sono conferiti i titoli protetti seguenti:
 
-45
-46
 47
 48
 49
 50
 51
+52
 
 18
-
-a.
-
-maestro di sport SUP;
-
-b.
-
-manager sportivo SUP.51
 
 Nuovo testo giusta il n. I dell’O del 13 mag. 1998 (RU 1998 1472).
 Nuovo testo giusta il n. I dell’O del 13 mag. 1998 (RU 1998 1472).
@@ -1361,28 +1363,35 @@ Nuovo testo giusta il n. I dell’O del 13 mag. 1998 (RU 1998 1472).
 Nuovo testo giusta il n. I dell’O del 13 mag. 1998 (RU 1998 1472).
 Nuovo testo giusta il n. I dell’O del 18 ott. 1995 (RU 1995 4424).
 Nuovo testo giusta il n. I dell’O del 13 mag. 1998 (RU 1998 1472).
-Introdotto dal n. I dell’O del 13 mag. 1998 (RU 1998 1472).
 
 415.01
 
 O
 
-5 Al titolo protetto è consentito aggiungere la menzione «diplomato». Il titolo può
-anche essere completato con l’indicazione della specializzazione. 52
+a.
 
+maestro di sport SUP;
+
+b.
+
+manager sportivo SUP.53
+
+5 Al titolo protetto è consentito aggiungere la menzione «diplomato». Il titolo può an-
+
+che essere completato con l’indicazione della specializzazione. 54
 Art. 38
 
 Compiti di documentazione, di consulenza e di assistenza
 
-La SFSM assume compiti di documentazione, di consulenza e di assistenza nel campo della ginnastica e dello sport.
+L’UFSPO assume compiti di documentazione, di consulenza e di assistenza nel campo della ginnastica e dello sport.
 Art. 39
 
 Tasse e emolumenti
 
-Il Dipartimento emana un regolamento delle trasse e degli emolumenti per le prestazioni della SFSM.
+Il Dipartimento emana un regolamento delle trasse e degli emolumenti per le prestazioni dell’UFSPO.
 
 Capitolo 8: Commissione federale dello sport
-Art. 4053
+Art. 4055
 
 Composizione, nomine e subordinazione
 
@@ -1390,14 +1399,14 @@ Composizione, nomine e subordinazione
 
 formazione, della ricerca, dell’AOS e delle federazioni sportive, dell’esercito come
 anche di altre personalità competenti.
-2 Il Dipartimento nomina il presidente e i membri della CFS. ...54
+2 Il Dipartimento nomina il presidente e i membri della CFS. ...56
 3 La CFS è direttamente subordinata al capo del Dipartimento.
 
 Art. 41
 
 Compiti quale organo tecnico
 
-1 La CFS55, in qualità di organo tecnico della Confederazione, assume i compiti se-
+1 La CFS57, in qualità di organo tecnico della Confederazione, assume i compiti se-
 
 guenti:
 a.
@@ -1414,16 +1423,17 @@ sostiene i congressi nazionali e internazionali indetti in Svizzera.
 
 condo il proprio apprezzamento. Il Dipartimento la consulta prima di ogni decisione
 importante.
-
-52
 53
 54
 55
+56
+57
 
+Introdotto dal n. I dell’O del 13 mag. 1998 (RU 1998 1472).
 Introdotto dal n. I dell’O del 13 mag. 1998 (RU 1998 1472).
 Nuovo testo giusta il n. I dell’O del 13 nov. 1996, in vigore dal 1° gen. 1997 (RU 1996
 3018).
-Per. abrogato dal n. I dell'O del 4 dic. 2000 (RU 2000 2966).
+Per. abrogato dal n. I dell’O del 4 dic. 2000 (RU 2000 2966).
 Nuova denominazione giusta il n. I dell’O del 13 nov. 1996, in vigore dal 1° gen. 1997
 (RU 1996 3018). Di detta modificazione è stato tenuto conto in tutto il presente testo.
 
@@ -1431,59 +1441,56 @@ Nuova denominazione giusta il n. I dell’O del 13 nov. 1996, in vigore dal 1° 
 
 415.01
 
-Art. 4256
+Art. 4258
 
 Ginnastica e sport
 
 Compiti della CFS quale organo di sorveglianza della Divisione
 SFSM e della Scuola universitaria professionale federale dello
-sport57
+sport59
 
-1 La CFS esercita la sorveglianza sulla Divisione SFSM, segnatamente per quanto
+1 La CFS esercita la sorveglianza sulla Divisione SFSM, segnatamente per quanto ri-
 
-riguarda la Scuola universitaria professionale federale dello sport.58 Effettua presso
+guarda la Scuola universitaria professionale federale dello sport.60 Effettua presso
 quest’ultima visite periodiche e si fa informare sulle pratiche importanti.
 2 La CFS deve essere consultata per le questioni fondamentali riguardanti l’organiz-
 
-zazione e gli incarichi e presenta un resoconto al Dipartimento. 59
-Art. 4360
+zazione e gli incarichi e presenta un resoconto al Dipartimento. 61
+Art. 4362
 
 Sorveglianza su G+S
 
 1 La CFS si accerta del buon andamento di G+S.
 
-2 Essa nomina un delegato che fa regolarmente rapporto alla Commissione. 61
+2 Essa nomina un delegato che fa regolarmente rapporto alla Commissione. 63
 
 Art. 44
 
 Alta vigilanza esercitata in materia di formazione d’insegnanti
 d’educazione fisica
 
-La CFS coordina e sorveglia la formazione degli insegnanti d’educazione fisica giusta l’ordinanza del 21 ottobre 198762 sulla preparazione dei maestri di ginnastica e di
+La CFS coordina e sorveglia la formazione degli insegnanti d’educazione fisica giusta l’ordinanza del 21 ottobre 198764 sulla preparazione dei maestri di ginnastica e di
 sport nelle università.
-Art. 4563
+Art. 4565
 
 Alta vigilanza sull’educazione fisica nelle scuole professionali
 
 1 Unitamente all’Ufficio federale della formazione professionale e della tecnologia, la
 
 CFS esercita l’alta vigilanza sull’educazione fisica nelle scuole professionali.
-2 A tale scopo, la CFS può nominare un delegato che le fa regolarmente rapporto. 64
+2 A tale scopo, la CFS può nominare un delegato che le fa regolarmente rapporto. 66
 
 Art. 46
 
-Compiti riguardanti l’educazione fisica nella scuola elementare e media
+Compiti riguardanti l’educazione fisica nella scuola elementare
+e media
 
-1 La CFS pubblica documenti didattici e organizza periodicamente la Conferenza dei
-
-responsabili cantonali dell’educazione fisica nella scuola (CRCEFS).65
+1 La CFS pubblica documenti didattici e organizza periodicamente la CRCEFS.67
 2 Coordina
 
 la formazione degli insegnanti incaricati dell’educazione fisica nelle
 scuole elementari.
 
-56
-57
 58
 59
 60
@@ -1492,20 +1499,22 @@ scuole elementari.
 63
 64
 65
+66
+67
 
 20
 
 Nuovo testo giusta il n. I dell’O del 13 nov. 1996, in vigore dal 1° gen. 1997 (RU 1996
 3018).
-Nuovo testo giusta il n. I dell'O del 4 dic. 2000 (RU 2000 2966).
-Nuovo testo giusta il n. I dell'O del 4 dic. 2000 (RU 2000 2966).
-Nuovo testo giusta il n. I dell'O del 4 dic. 2000 (RU 2000 2966).
+Nuovo testo giusta il n. I dell’O del 4 dic. 2000 (RU 2000 2966).
+Nuovo testo giusta il n. I dell’O del 4 dic. 2000 (RU 2000 2966).
+Nuovo testo giusta il n. I dell’O del 4 dic. 2000 (RU 2000 2966).
 Nuovo testo giusta il n. I dell’O del 13 nov. 1996, in vigore dal 1° gen. 1997 (RU 1996
 3018).
-Nuovo testo giusta il n. I dell'O del 4 dic. 2000 (RU 2000 2966).
+Nuovo testo giusta il n. I dell’O del 4 dic. 2000 (RU 2000 2966).
 RS 415.023
 Nuovo testo giusta il n. I dell’O del 13 mag. 1998 (RU 1998 1472).
-Introdotto dal n. I dell'O del 4 dic. 2000 (RU 2000 2966).
+Introdotto dal n. I dell’O del 4 dic. 2000 (RU 2000 2966).
 Nuovo testo giusta il n. I dell’O del 13 nov. 1996, in vigore dal 1° gen. 1997 (RU 1996
 3018).
 
@@ -1523,7 +1532,7 @@ Coordinamento della ricerca scientifica in materia di sport
 
 La CFS coordina la ricerca scientifica in materia di sport e collabora specialmente
 con la Conferenza universitaria svizzera.
-Art. 4866
+Art. 4868
 
 Organizzazione
 
@@ -1544,8 +1553,7 @@ nistrativo, la segreteria generale è subordinata all’UFSPO.
 
 Capitolo 9: Giurisdizione
 Art. 49
-1 Le decisioni di prima istanza pronunciate dalla SFSM possono essere impugnate
-
+1 Le decisioni di prima istanza pronunciate dall’UFSPO possono essere impugnate
 davanti al Dipartimento entro 30 giorni dalla notifica.
 2 Ai ricorsi contro decisioni di prima istanza o decisioni su ricorso del Dipartimento
 
@@ -1558,47 +1566,48 @@ Abrogazione del diritto anteriore
 
 Sono abrogate:
 
-66
-67
 68
 69
+70
 
 1.
 
-l’ordinanza del 26 giugno 197267 concernente la legge federale che promuove
+l’ordinanza del 26 giugno 197269 concernente la legge federale che promuove
 la ginnastica e lo sport;
 
 2.
 
-l’ordinanza del DMF del 21 dicembre 197268 concernente l’educazione fisica
+l’ordinanza del DMF del 21 dicembre 197270 concernente l’educazione fisica
 nella scuola;
-
-3.
-
-l’ordinanza del 20 dicembre 197269 sui sussidi alle attrezzature per l’educazione sportiva;
 
 Nuovo testo giusta il n. Idell’O del 4 dic. 2000 (RU 2000 2966).
 [RU 1972 1181, 1976 1403 art. 18, 1977 2273 n. I 51, 1983 1055 art. 3 lett. a]
 [RU 1973 323, 1978 38, 1983 1055 art. 15 cpv. 2 lett. a]
-[RU 1973 185, 1977 2273 n. I 52, 1983 1055 art. 3 lett. b]
 
 21
 
 415.01
 
+Ginnastica e sport
+
+3.
+
+l’ordinanza del 20 dicembre 197271 sui sussidi alle attrezzature per l’educazione sportiva;
+
 4.
+
+l’ordinanza del DMF del 27 febbraio 197372 concernente le domande di sussidi per gli impianti di ginnastica e sport.
 
 Art. 51
 
-Ginnastica e sport
-
-l’ordinanza del DMF del 27 febbraio 197370 concernente le domande di sussidi per gli impianti di ginnastica e sport.
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1988.
 
-70
+71
+72
 
 22
 
+[RU 1973 185, 1977 2273 n. I 52, 1983 1055 art. 3 lett. b]
 [RU 1976 505, 1978 39, 1983 1055 art. 15 cpv. 2 lett. f]
