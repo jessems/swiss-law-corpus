@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863"
 title: "Ordonnance du 28 octobre 1998 sur la protection des eaux (OEaux)"
 short: "OEaux"
 lang: "fr"
-version: "2001-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863/20010301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2863_2863_2863-20010301-fr-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2863_2863_2863-20020101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,14 +16,17 @@ sur la protection des eaux
 814.201
 
 (OEaux)
-du 28 octobre 1998 (Etat le 6 mars 2001)
+du 28 octobre 1998 (Etat le 18 décembre 2001)
 
 Le Conseil fédéral suisse,
 vu les art. 9, 14, al. 7, 16, 19, al. 1, 27, al. 2, 46, al. 2, 47, al. 1, 57, al. 4, et 62, al. 4,
 de la loi fédérale du 24 janvier 19911 sur la protection des eaux (LEaux),
 arrête:
 
-Chapitre 1: Dispositions générales
+Chapitre 1
+
+Dispositions générales
+
 Art. 1
 
 But et principe
@@ -31,9 +34,9 @@ But et principe
 1 La présente ordonnance a pour but de protéger les eaux superficielles et les eaux
 
 souterraines contre les atteintes nuisibles et de permettre leur utilisation durable.
-2 A cet effet, toutes les mesures prises en vertu de la présente ordonnance doivent
+2 A cet effet, toutes les mesures prises en vertu de la présente ordonnance doivent te-
 
-tenir compte des objectifs écologiques fixés pour les eaux (annexe 1).
+nir compte des objectifs écologiques fixés pour les eaux (annexe 1).
 Art. 2
 
 Champ d’application
@@ -91,10 +94,14 @@ RS 814.20
 
 814.201
 
+Chapitre 2
+Section 1
+
 Protection de l'équilibre écologique
 
-Chapitre 2: Evacuation des eaux
-Section 1: Notions d’eaux polluées et d’eaux non polluées
+Evacuation des eaux
+Notions d’eaux polluées et d’eaux non polluées
+
 Art. 3
 1 L’autorité détermine si, en cas de déversement dans les eaux ou en cas d’infiltration, les eaux à évacuer sont considérées comme polluées ou non, en fonction:
 
@@ -158,7 +165,7 @@ phytosanitaires, en vigueur depuis le 1er août 1999 (RS 916.161).
 
 Ordonnance sur la protection des eaux
 
-Section 2:
+Section 2
 
 Planification de l’évacuation des eaux
 
@@ -258,7 +265,7 @@ lorsqu’un PREE est établi ou modifié.
 
 4 Il est accessible au public.
 
-Section 3:
+Section 3
 
 Evacuation des eaux polluées
 
@@ -305,10 +312,9 @@ Art. 7
 
 Déversement dans les égouts publics
 
-1 L’autorité autorise le déversement dans les égouts publics des eaux industrielles
+1 L’autorité autorise le déversement dans les égouts publics des eaux industrielles vi-
 
-visées dans l’annexe 3.2 ou d’autres eaux polluées visées dans l’annexe 3.3 si les
-exigences desdites annexes sont respectées.
+sées dans l’annexe 3.2 ou d’autres eaux polluées visées dans l’annexe 3.3 si les exigences desdites annexes sont respectées.
 
 4
 
@@ -447,7 +453,7 @@ b.
 
 d’évacuer des substances d’une façon non conforme aux indications apportées par le fabricant sur l’étiquette ou le mode d’emploi.
 
-Section 4:
+Section 4
 Construction et exploitation d’installations d’évacuation et d’épuration
 des eaux
 Art. 11
@@ -642,7 +648,10 @@ après avoir consulté l’autorité cantonale, faire effectuer des analyses com
 obligations supplémentaires de déclarer et d’informer prévues par
 l’ordonnance sur les accidents majeurs sont réservées.
 
-Chapitre 3: Elimination des boues d’épuration
+Chapitre 3
+
+Elimination des boues d’épuration
+
 Art. 18
 
 Plan d’élimination des boues d’épuration
@@ -679,9 +688,9 @@ Protection de l'équilibre écologique
 
 Installations de stockage
 
-1 Le détenteur d’une station d’épuration doit veiller à pouvoir stocker les boues
+1 Le détenteur d’une station d’épuration doit veiller à pouvoir stocker les boues jus-
 
-jusqu’à ce qu’une élimination respectueuse de l’environnement soit garantie.
+qu’à ce qu’une élimination respectueuse de l’environnement soit garantie.
 2 Si les boues d’une station centrale d’épuration ne peuvent être éliminées en tout
 temps dans le respect des exigences de la protection de l’environnement, le détenteur de la station doit disposer des capacités de stockage suivantes:
 
@@ -746,7 +755,7 @@ Ordonnance sur la protection des eaux
 
 814.201
 
-Chapitre 4:
+Chapitre 4
 Exigences imposées aux exploitations pratiquant la garde
 d’animaux de rente
 Art. 22
@@ -806,18 +815,17 @@ les entreprises chargées d’effectuer des essais ou travaillant dans les secte
 de la recherche ou du développement (stations de recherche, exploitations
 d’instituts universitaires, centres de testage, centres d’insémination, etc.);
 
-11
-
-814.201
-
-Protection de l'équilibre écologique
-
 b.
 
 les exploitations porcines, pour autant que 30 % au moins des besoins énergétiques des porcs soient couverts grâce à des sous-produits issus de la
 transformation du lait;
+11
+
+814.201
 
 c.
+
+Protection de l'équilibre écologique
 
 les exploitations porcines, pour autant que 40 % au moins des besoins énergétiques des porcs soient couverts par des déchets d’abattage ou de boucherie ou par des déchets alimentaires.
 
@@ -833,9 +841,9 @@ Contrats de prise en charge d’engrais
 
 cantonale les contrats qu’il a conclus avec le preneur.
 2 L’autorité cantonale donne son approbation s’il est garanti que le preneur respectera les prescriptions relatives à l’utilisation des engrais.
-3 Les contrats de prise en charge des engrais doivent être conclus pour une durée
-minimale d’un an. Les cantons peuvent prescrire une durée minimale plus longue.
+3 Les contrats de prise en charge des engrais doivent être conclus pour une durée mi-
 
+nimale d’un an. Les cantons peuvent prescrire une durée minimale plus longue.
 Art. 27
 
 Registre des remises d’engrais de ferme
@@ -853,8 +861,6 @@ ferme soient contrôlées régulièrement; la fréquence des contrôles est déf
 fonction du risque de pollution des eaux.
 2 On contrôlera que:
 
-12
-
 a.
 
 l’installation dispose de la capacité de stockage prescrite;
@@ -871,11 +877,10 @@ d.
 
 les installations sont utilisées correctement.
 
-Ordonnance sur la protection des eaux
+Chapitre 5
 
-814.201
+Mesures d’organisation du territoire relatives aux eaux
 
-Chapitre 5: Mesures d’organisation du territoire relatives aux eaux
 Art. 29
 
 Détermination des secteurs de protection des eaux et délimitation des
@@ -883,8 +888,14 @@ zones et des périmètres de protection des eaux souterraines
 
 1 Lorsqu’ils subdivisent leur territoire en secteurs de protection des eaux (art. 19
 LEaux), les cantons déterminent les secteurs particulièrement menacés et les autres
-secteurs. Les secteurs particulièrement menacés décrits à l’annexe 4, ch. 11, comprennent:
 
+12
+
+Ordonnance sur la protection des eaux
+
+814.201
+
+secteurs. Les secteurs particulièrement menacés décrits à l’annexe 4, ch. 11, comprennent:
 a.
 
 le secteur Au de protection des eaux, destiné à protéger les eaux souterraines
@@ -926,21 +937,13 @@ Cartes de protection des eaux
 1 Les cantons établissent des cartes de protection des eaux et les adaptent en fonction
 
 des besoins. Ces dernières comportent au moins:
-a.
+
 13
 14
 
+a.
+
 les secteurs de protection des eaux;
-RS 814.013
-Nouvelle expression selon le ch. 4 de l’annexe 2 à l’O du 23 juin 1999 sur les produits
-phytosanitaires, en vigueur depuis le 1er août 1999 (RS 916.161). Il a été tenu compte de
-cette modification dans tout le présent texte.
-
-13
-
-814.201
-
-Protection de l'équilibre écologique
 
 b.
 
@@ -954,6 +957,17 @@ d.
 
 les résurgences, les captages et les installations d’alimentation artificielle
 importants pour l’approvisionnement en eau.
+
+RS 814.013
+Nouvelle expression selon le ch. 4 de l’annexe 2 à l’O du 23 juin 1999 sur les produits
+phytosanitaires, en vigueur depuis le 1er août 1999 (RS 916.161). Il a été tenu compte de
+cette modification dans tout le présent texte.
+
+13
+
+814.201
+
+Protection de l'équilibre écologique
 
 2 Les cartes de protection des eaux sont accessibles au public. Les cantons remettent
 à l’office et à chaque canton limitrophe concerné un exemplaire des cartes des zones
@@ -1021,8 +1035,6 @@ d.
 
 les drainages et les irrigations permanents;
 
-Ordonnance sur la protection des eaux
-
 e.
 
 les mises à découvert de la nappe phréatique;
@@ -1030,6 +1042,8 @@ les mises à découvert de la nappe phréatique;
 f.
 
 les forages.
+
+Ordonnance sur la protection des eaux
 
 814.201
 
@@ -1040,7 +1054,10 @@ cas échéant, le résultat des investigations hydrogéologiques).
 4 L’autorité accorde l’autorisation lorsque, en posant des obligations et des conditions, il est possible de garantir une protection des eaux suffisante; elle fixe aussi les
 exigences relatives à la mise hors service des installations.
 
-Chapitre 6: Maintien de débits résiduels convenables
+Chapitre 6
+
+Maintien de débits résiduels convenables
+
 Art. 33
 
 Prélèvements dans des cours d’eau
@@ -1263,7 +1280,10 @@ Prélèvements déjà au bénéfice d’une concession
 Les art. 36 à 40 sont applicables par analogie aux prélèvements en projet pour lesquels la concession a été octroyée avant l’entrée en vigueur de la loi sur la protection
 des eaux (art. 83 LEaux).
 
-Chapitre 7: Prévention d’autres atteintes nuisibles aux eaux
+Chapitre 7
+
+Prévention d’autres atteintes nuisibles aux eaux
+
 Art. 42
 
 Curage et vidange des bassins de retenue
@@ -1368,7 +1388,10 @@ b.
 d’autres exigences relatives au déversement dans les cours d’eau si cela
 s’impose.
 
-Chapitre 8: Exécution
+Chapitre 8
+
+Exécution
+
 Art. 4517
 
 Exécution par les cantons et la Confédération
@@ -1380,8 +1403,7 @@ que celle-ci ne confie
 l’exécution à la Confédération.
 2 Lorsque les autorités fédérales appliquent d’autres lois fédérales, des accords inter-
 
-nationaux ou des décisions internationales qui touchent des objets relevant de la présente ordonnance, elles exécutent également la présente ordonnance. La collaboration de l’office et des cantons est régie par l’art. 48, al. 1, LEaux; les dispositions
-légales sur l’obligation de garder le secret sont réservées.
+nationaux ou des décisions internationales qui touchent des objets relevant de la présente ordonnance, elles exécutent également la présente ordonnance. La collaboration de l’office et des cantons est régie par l’art. 48, al. 1, LEaux; les dispositions légales sur l’obligation de garder le secret sont réservées.
 3 Les autorités fédérales prennent en compte, à la demande des cantons, les prescrip-
 
 tions et mesures arrêtées par ceux-ci, pour autant qu’elles ne les empêchent pas
@@ -1418,7 +1440,8 @@ soit effectué et que les nappes d’eaux souterraines soient exploitées de man
 population contre les odeurs fixées dans la loi du 7 octobre 198318 sur la protection
 de l’environnement, ainsi que des exigences de protection de la santé du personnel
 que doivent respecter les installations d’évacuation et d’épuration des eaux en vertu
-de la loi sur le travail19 et de la loi fédérale sur l’assurance-accidents20.
+de la loi du 13 mars 1964 sur le travail19 et de la loi fédérale du 20 mars 1981 sur
+l’assurance-accidents20.
 
 Art. 47
 
@@ -1460,7 +1483,6 @@ de normalisation)21 ou d’autres normes qui permettent d’obtenir des résulta
 
 mode et la fréquence des prélèvements ainsi que sur la manière de procéder pour
 déterminer si les exigences sont respectées, l’autorité fixe elle-même des prescriptions au cas par cas.
-
 18
 19
 20
@@ -1578,8 +1600,12 @@ tions qui ont été approuvées.
 
 sions internationales chargées de la protection des eaux.26
 
-Chapitre 9: Octroi de subventions fédérales
-Section 1: Droit aux aides et aux indemnités fédérales
+Chapitre 9
+Section 1
+
+Octroi de subventions fédérales
+Droit aux aides et aux indemnités fédérales
+
 Art. 52
 
 Installations et équipements servant à l’élimination de l’azote
@@ -1679,7 +1705,7 @@ b.
 
 les taxes et les impôts.
 
-Section 2:
+Section 2
 Montant des aides et des indemnités fédérales et procédure
 Art. 58
 
@@ -1782,7 +1808,7 @@ Ordonnance sur la protection des eaux
 
 814.201
 
-Chapitre 10: Entrée en vigueur
+Chapitre 10 Entrée en vigueur
 Art. 62
 La présente modification entre en vigueur le 1er janvier 1999.
 
@@ -1820,15 +1846,19 @@ naturels, les échanges naturels entre l’eau et le lit ainsi que les interacti
 l’environnement.
 3 La qualité de l’eau doit être telle que:
 
-a.
-b.
-c.
-
 26
 
+a.
+
 le régime de température présente des caractéristiques proches de l’état naturel;
+
+b.
+
 l’eau, les matières en suspension et les sédiments ne contiennent pas de
 substances de synthèse persistantes;
+
+c.
+
 d’autres substances pouvant polluer les eaux et y aboutir par suite de
 l’activité humaine:
 – ne s’accumulent pas dans les végétaux, les animaux, les micro-organismes, les matières en suspension ou les sédiments;
@@ -1869,11 +1899,15 @@ hydraulique) doivent présenter des caractéristiques proches de l’état natur
 3 La qualité des eaux du sous-sol doit être telle que:
 
 a.
-b.
-c.
 
 la température présente des caractéristiques proches de l’état naturel;
+
+b.
+
 l’eau ne contienne pas de substances de synthèse persistantes;
+
+c.
+
 d’autres substances pouvant polluer les eaux et y aboutir par suite de
 l’activité humaine:
 – ne s’accumulent pas dans la biocénose ni dans la matière inerte de
@@ -2097,7 +2131,8 @@ Exigences
 Pesticides organiques (produits
 0,1 µg/l pour chaque substance
 phytosanitaires, visés à l’annexe 4.3 de Sont réservées les autres exigences fixées sur la
-l’Osubst 28, produits de conservation du base de l’appréciation des différentes substanbois, antifoulings, etc.)
+28
+l’Osubst , produits de conservation du base de l’appréciation des différentes substanbois, antifoulings, etc.)
 ces dans le cadre de la procédure d’autorisation.
 Zinc (Zn)
 
@@ -2105,9 +2140,7 @@ Zinc (Zn)
 
 a
 
-La valeur indiquée pour la concentration dissoute est déterminante. Si la valeur indiquée pour la
-concentration totale est respectée, on partira du principe que celle qui est fixée pour la concentration
-dissoute l’est également.
+La valeur indiquée pour la concentration dissoute est déterminante. Si la valeur indiquée pour la concentration totale est respectée, on partira du principe que celle qui est fixée pour la concentration dissoute l’est également.
 
 13
 
@@ -2206,11 +2239,14 @@ Ammonium
 4
 5
 6
+7
 
 Nitrate (N-NO3-)
 Sulfate (SO42-)
 Chlorure (Cl-)
 Hydrocarbures aliphatiques
+Hydrocarbures aromatiques
+monocycliques
 
 2 mg/l C
 Dans des conditions oxydantes: 0,08 mg/l N
@@ -2219,6 +2255,7 @@ Dans des conditions anoxiques: 0,4 mg/l N
 (correspond à 0,5 mg/l ammonium)
 5,6 mg/l N (correspond à 25 mg/l nitrate)
 40 mg/l SO4240 mg/l Cl0,001 mg/l pour chaque substance
+0,001 mg/l pour chaque substance
 
 31
 
@@ -2230,11 +2267,8 @@ N°
 
 Paramètres
 
-7
+8
 
-Hydrocarbures aromatiques
-0,001 mg/l pour chaque substance
-monocycliques
 Hydrocarbures aromatiques
 0,1 µg/l pour chaque substance
 polycycliques (HAP)
@@ -2245,11 +2279,11 @@ adsorbables (AOX)
 Pesticides organiques (produits
 0,1 µg/l pour chaque substance
 phytosanitaires visés à l’annexe 4.3 de Sont réservées les autres exigences fixées sur la
-l’Osubst 29, produits de conservation
+29
+l’Osubst , produits de conservation
 base de l’appréciation des différentes substandu bois, antifoulings, etc.)
 ces dans le cadre de la procédure d’autorisation.
 
-8
 9
 10
 11
@@ -2269,7 +2303,7 @@ Ordonnance sur la protection des eaux
 Annexe 3
 
 Exigences relatives au déversement d’eaux polluées
-Annexe 3.1
+Annexe 3.130
 (art. 6, al. 1)
 
 Déversement d’eaux polluées communales dans les eaux
@@ -2289,7 +2323,7 @@ b.
 les eaux de ruissellement s’écoulant des surfaces bâties ou imperméabilisées
 et évacuées avec les eaux des ménages.
 
-2 Les exigences qui suivent sont applicables aux eaux polluées communales provenant des stations d’épuration de plus de 200 équivalent-habitants (EH30). Elles sont
+2 Les exigences qui suivent sont applicables aux eaux polluées communales provenant des stations d’épuration de plus de 200 équivalent-habitants (EH31). Elles sont
 applicables au point de déversement pour l’exploitation normale; les situations exceptionnelles, telles que de très fortes précipitations, sont réservées.
 3 L’autorité fixe cas par cas, en fonction des conditions locales, les exigences auxquelles doivent satisfaire les eaux polluées communales provenant de stations
 d’épuration de 200 EH ou moins et les eaux de déversoirs d’orage dans les réseaux
@@ -2302,7 +2336,10 @@ si les différentes eaux étaient traitées séparément et dans le respect des 
 formulées aux annexes correspondantes.
 
 30
+31
 
+Mise à jour selon le ch. I de l'O du 31 oct. 2001, en vigueur depuis le 1er janv. 2002
+(RO 2001 3168).
 Un EH correspond à une charge polluante organique biologiquement dégradable
 déterminée par une demande biochimique en oxygène de 60 g O2/jour pendant 5 jours.
 
@@ -2367,9 +2404,8 @@ Ammonium
 Si les concentrations d’ammonium dans les eaux polluées peuvent
 (somme de N-NH4+ avoir des effets néfastes sur la qualité d’un cours d’eau, les valeurs
 et
-suivantes sont applicables si la température des eaux polluées est
-N-NH3)
-supérieure à 10° C:
+suivantes sont applicables si la température des eaux polluées est suN-NH3)
+périeure à 10° C:
 – concentration dans les eaux déversées: 2 mg/l N
 et
 – taux d’efficacité du traitement: 90 %, exprimé comme il suit:
@@ -2426,11 +2462,11 @@ d’azote possible lors de l’épuration des eaux et du traitement des
 boues. On procédera à toutes les adaptations de construction possibles à peu de frais; ce principe est valable en particulier pour les
 installations qui effectuent déjà une nitrification.
 Les cantons situés dans le bassin versant du Rhin établissent d’ici au
-31 décembre 2000 une planification fixant comment, à partir de
-2005, les stations d’épuration déverseront chaque année 2000 t
-d’azote de moins qu’en 1995. Les installations destinées à
-l’élimination de l’azote et qui sont prévues dans cette planification
-devront procéder à l’élimination à partir de 2005 au plus tard.
+28 février 2002 une planification fixant comment, à partir de 2005,
+les stations d’épuration déverseront chaque année 2600 t d’azote de
+moins qu’en 1995. Les installations destinées à l’élimination de
+l’azote et qui sont prévues dans cette planification devront procéder
+à l’élimination à partir de 2005 au plus tard.
 
 2
 
@@ -2466,8 +2502,7 @@ installations de Au moins douze échantillons durant l’année suivant la
 2000 EH et plus mise en service ou l’agrandissement de l’installation.
 Quatre échantillons au moins les années suivantes si les
 eaux polluées respectent les exigences durant la première
-année; si l’un des quatre échantillons dépasse la valeur
-limite, il conviendra d’analyser à nouveau douze échantillons au moins l’année suivante.
+année; si l’un des quatre échantillons dépasse la valeur limite, il conviendra d’analyser à nouveau douze échantillons au moins l’année suivante.
 
 c.
 
@@ -2492,8 +2527,7 @@ d’échantillons à analyser.
 
 Dépassements admissibles
 
-1 Le nombre maximal d’échantillons pour lesquels des dépassements de la valeur
-limite sont autorisés est fixé en fonction du nombre de prélèvements selon le tableau
+1 Le nombre maximal d’échantillons pour lesquels des dépassements de la valeur limite sont autorisés est fixé en fonction du nombre de prélèvements selon le tableau
 suivant.
 2 Aucun échantillon ne doit dépasser les valeurs suivantes:
 
@@ -2650,10 +2684,9 @@ b.
 pour les eaux à évacuer provenant de branches industrielles données, les
 exigences particulières du ch. 3, applicables à des substances déterminées.
 
-4 Lorsque le détenteur de l’exploitation apporte la preuve qu’il a pris les mesures
-requises selon l’état de la technique telles qu’elles sont mentionnées à l’al. 2, et que
-le respect des exigences générales fixées au ch. 2 serait disproportionné, l’autorité
-fixe des valeurs moins sévères.
+4 Lorsque le détenteur de l’exploitation apporte la preuve qu’il a pris les mesures requises selon l’état de la technique telles qu’elles sont mentionnées à l’al. 2, et que le
+respect des exigences générales fixées au ch. 2 serait disproportionné, l’autorité fixe
+des valeurs moins sévères.
 5 Lorsque les mesures requises selon l’état de la technique telles qu’elles sont mentionnées à l’al. 2 permettent de respecter des exigences plus sévères que celles qui
 sont définies aux ch. 2 et 3, l’autorité peut, sur la base des indications du détenteur
 et après l’avoir consulté, fixer des valeurs plus sévères.
@@ -2663,9 +2696,9 @@ fondant sur l’état de la technique. Ce faisant, elle tient compte des normes 
 
 38
 
-814.201
-
 Ordonnance sur la protection des eaux
+
+814.201
 
 tionales ou nationales, des directives publiées par l’office ou des normes élaborées
 par la branche industrielle concernée en collaboration avec l’office.
@@ -2699,48 +2732,70 @@ Température
 
 3
 
-5
-6
-7
-8
-
 Transparence
 (d’après
 la méthode
 de Snellen)
-Substances non
-dissoutes totales
+Substances non dis- 20 mg/l
+––
+soutes totales
 Arsenic (As)
+0,1 mg/l As (total)
+0,1 mg/l As (total)
 Plomb (Pb)
+0,5 mg/l Pb (total)
+0,5 mg/l Pb (total)
 Cadmium (Cd)
+0,1 mg/l Cd (total)
+0,1 mg/l Cd (total)
 Chrome (Cr)
+2 mg/l Cr (total);
+2 mg/l Cr (total)
+0,1 mg/l Cr-VI
+Cobalt (Co)
+0,5 mg/l Co (total)
+0,5 mg/l Co (total)
+Cuivre (Cu)
+0,5 mg/l Cu (total)
+1 mg/l Cu (total)
+Molybdène (Mo)
+––
+1 mg/l Mo (total)
+Nickel (Ni)
+2 mg/l Ni (total)
+2 mg/l Ni (total)
+Zinc (Zn)
+2 mg/l Zn (total)
+2 mg/l Zn (total)
+Cyanures (CN-)
+0,1 mg/l CN- (cyanure libre et fa- 0,5 mg/l CN- (cyanure libre et
+cilement libérable)
+facilement libérable)
+Hydrocarbures to- 10 mg/l
+20 mg/l
+taux
+Hydrocarbures chlo- 0,1 mg/l Cl
+0,1 mg/l Cl
+rés volatils
+ou
+ou
+ou
+hydrocarbures halo- 0,1 mg/l X
+0,1 mg/l X
+génés volatils
 
+4
+5
+6
+7
+8
 9
 10
 11
 12
 13
 14
-
-Cobalt (Co)
-Cuivre (Cu)
-Molybdène (Mo)
-Nickel (Ni)
-Zinc (Zn)
-Cyanures (CN-)
-
 15
-
-Hydrocarbures
-totaux
-Hydrocarbures
-chlorés volatils
-ou
-hydrocarbures
-halogénés volatils
-
-4
-
 16
 
 Colonne 2:
@@ -2751,54 +2806,12 @@ dans les égouts publics
 autres eaux dans les égouts est
 suffisant.
 maximum 30° C. L’autorité peut maximum 60° C.
-autoriser des dépassements
-La température de l’eau dans les
-minimes, de courte durée, en été. égouts ne dépassera pas 40° C
+autoriser des dépassements mini- La température de l’eau dans les
+mes, de courte durée, en été.
+égouts ne dépassera pas 40° C
 après mélange.
 30 cm
 ––
-
-20 mg/l
-
-––
-
-0,1 mg/l As (total)
-0,5 mg/l Pb (total)
-0,1 mg/l Cd (total)
-2 mg/l Cr (total);
-0,1 mg/l Cr-VI
-0,5 mg/l Co (total)
-0,5 mg/l Cu (total)
-––
-2 mg/l Ni (total)
-2 mg/l Zn (total)
-0,1 mg/l CN- (cyanure libre et
-facilement libérable)
-10 mg/l
-
-0,1 mg/l As (total)
-0,5 mg/l Pb (total)
-0,1 mg/l Cd (total)
-2 mg/l Cr (total)
-
-0,1 mg/l Cl
-
-0,1 mg/l Cl
-
-ou
-0,1 mg/l X
-
-ou
-0,1 mg/l X
-
-0,5 mg/l Co (total)
-1 mg/l Cu (total)
-1 mg/l Mo (total)
-2 mg/l Ni (total)
-2 mg/l Zn (total)
-0,5 mg/l CN- (cyanure libre et
-facilement libérable)
-20 mg/l
 
 39
 
@@ -2812,12 +2825,12 @@ Exigences particulières pour des substances déterminées
 provenant de branches industrielles données
 
 En plus des exigences suivantes, les décisions et les recommandations internationales qui ont été approuvées par le Conseil fédéral ou le département en vertu de
-l’art. 51 sont applicables sur l’ensemble du territoire suisse.31
+l’art. 51 sont applicables sur l’ensemble du territoire suisse.32
 
 31
 N°
 
-31
+32
 
 40
 
@@ -2860,14 +2873,11 @@ polluées communales sont des graisses et des
 applicables.
 huiles doivent
 Sont exceptées les exis’équiper au besoin
-gences relatives au
-de séparateurs.
-phosphore total dans les cas
-où l’adjonction de
-phosphore dans la station
-d’épuration est nécessaire
-pour le traitement
-biologique des eaux
+gences relatives au phos- de séparateurs.
+phore total dans les cas où
+l’adjonction de phosphore
+dans la station d’épuration
+est nécessaire pour le traitement biologique des eaux
 polluées.
 
 Commande: Office fédéral de l’environnement, des forêts et du paysage, 3003 Berne
@@ -3323,8 +3333,7 @@ taires
 L’autorité fixe les exigences Les unités de soins qui utilicas par cas.
 sent des amalgames doivent
 être équipées d’un séparateur
-d’amalgame présentant un
-degré d’efficacité de 95 % au
+d’amalgame présentant un degré d’efficacité de 95 % au
 moins.
 
 3
@@ -3548,7 +3557,7 @@ p. ex.).
 
 Ordonnance sur la protection des eaux
 
-Annexe 432
+Annexe 433
 (art. 29 et 31)
 
 Mesures d’organisation du territoire relatives aux eaux
@@ -3600,7 +3609,7 @@ Aire d’alimentation Zo
 
 L’aire d’alimentation Zo couvre le bassin d’alimentation duquel provient la majeure
 partie de la pollution des eaux superficielles.
-32
+33
 
 Mise à jour selon le ch. 4 de l’annexe 2 à l’O du 23 juin 1999 sur les produits
 phytosanitaires, en vigueur depuis le 1er août 1999 (RS 916.161).
@@ -3750,7 +3759,7 @@ Secteurs Au et Ao de protection des eaux
 1 Dans les secteurs Au et Ao de protection des eaux, on ne mettra pas en place des
 installations qui présentent un danger particulier pour les eaux; pour la construction
 de grands réservoirs destinés au stockage de liquides pouvant polluer les eaux,
-l’art. 9, al. 1, de l’ordonnance du 1er juillet 199833 sur la protection des eaux contre
+l’art. 9, al. 1, de l’ordonnance du 1er juillet 199834 sur la protection des eaux contre
 les liquides pouvant les polluer (OPEL) est applicable.
 2 Dans le secteur Au de protection des eaux, on ne mettra pas en place des installa-
 
@@ -3764,7 +3773,7 @@ u de
 
 protection des eaux, il y a lieu:
 
-33
+34
 
 54
 
@@ -3794,7 +3803,7 @@ Aires d’alimentation Zu et Zo
 
 Lorsque les eaux sont polluées par l’exploitation des sols dans les aires
 d’alimentation Zu et Zo, du fait de l’entraînement par le ruissellement et par la lixiviation de substances telles que des produits phytosanitaires visés à l’annexe 4.3 de
-l’Osubst34 ou des engrais35, les cantons définissent les mesures nécessaires pour assurer la protection des eaux. Sont par exemple considérées comme telles les mesures
+l’Osubst35 ou des engrais36, les cantons définissent les mesures nécessaires pour assurer la protection des eaux. Sont par exemple considérées comme telles les mesures
 consistant à:
 a.
 
@@ -3836,10 +3845,10 @@ Zone de protection éloignée (zone S3)
 
 1 Ne sont pas autorisées dans la zone S3, sous réserve de l’al. 3:
 
-34
 35
-
 36
+
+37
 
 a.
 
@@ -3863,11 +3872,11 @@ la réduction importante des couches de couverture protectrices;
 
 e.
 
-les canalisations soumises à la loi du 4 octobre 196336 sur les installations de
+les canalisations soumises à la loi du 4 octobre 196337 sur les installations de
 transport par conduites, à l’exception des conduites de gaz.
 
 RS 814.013
-Nouvelle expression selon le ch. 3 de l'annexe à l'O du 10 janv. 2001 sur les engrais, en
+Nouvelle expression selon le ch. 3 de l’annexe à l’O du 10 janv. 2001 sur les engrais, en
 vigueur depuis le 1er mars 2001 (RS 916.171). Il a été tenu compte de cette modification
 dans tout le présent texte.
 RS 746.1
@@ -3878,11 +3887,11 @@ RS 746.1
 
 Protection de l'équilibre écologique
 
-2 L’utilisation de produits phytosanitaires visés à l’art. 4.3 de l’Osubst37, de produits
+2 L’utilisation de produits phytosanitaires visés à l’art. 4.3 de l’Osubst38, de produits
 pour la conservation du bois ainsi que d’engrais est régie par les annexes 4.3, 4.4 et
 4.5 de l’Osubst.
 3 Les installations utilisant des liquides pouvant altérer les eaux sont soumises à
-l’art. 9, al. 3, OPEL38.
+l’art. 9, al. 3, OPEL39.
 
 222
 
@@ -3908,11 +3917,11 @@ d.
 les autres activités susceptibles de réduire la quantité d’eau potable et
 d’altérer sa qualité.
 
-2 L’utilisation de produits phytosanitaires visés à l’annexe 4.3 de l’Osubst39, de produits pour la conservation du bois ainsi que d’engrais est régie par les annexes 4.3,
+2 L’utilisation de produits phytosanitaires visés à l’annexe 4.3 de l’Osubst40, de produits pour la conservation du bois ainsi que d’engrais est régie par les annexes 4.3,
 4.4 et 4.5 de l’Osubst.
 3 Les installations qui utilisent des liquides pouvant polluer les eaux sont soumises à
 
-l’art. 9, al. 2, OPEL40.
+l’art. 9, al. 2, OPEL41.
 
 223
 
@@ -3922,10 +3931,10 @@ Dans la zone S1, seuls les travaux de construction et les activités servant à
 l’approvisionnement en eau potable sont autorisés; une exception est consentie pour
 l’herbe fauchée laissée sur place.
 
-37
 38
 39
 40
+41
 
 56
 
@@ -3965,25 +3974,25 @@ Abrogation et modification du droit en vigueur
 1. Sont abrogés:
 a.
 
-l’ordonnance générale du 19 juin 197241 sur la protection des eaux;
+l’ordonnance générale du 19 juin 197242 sur la protection des eaux;
 
 b.
 
-l’ordonnance du 8 décembre 197542 sur le déversement des eaux usées;
+l’ordonnance du 8 décembre 197543 sur le déversement des eaux usées;
 
 c.
 
-l’ordonnance du 22 octobre 198143 sur la représentation cartographique;
+l’ordonnance du 22 octobre 198144 sur la représentation cartographique;
 
 d.
 
-le règlement du 9 août 197244 de la Commission fédérale de la protection
+le règlement du 9 août 197245 de la Commission fédérale de la protection
 des eaux.
 
-2. L’ordonnance du 2 novembre 199445 sur l’aménagement des cours d’eau est modifiée comme suit:
+2. L’ordonnance du 2 novembre 199446 sur l’aménagement des cours d’eau est modifiée comme suit:
 Art. 21
 ...
-3. L’ordonnance du 9 juin 198646 sur les substances est modifiée comme suit:
+3. L’ordonnance du 9 juin 198647 sur les substances est modifiée comme suit:
 Préambule, deuxième partie
 ...
 Art. 2, al. 3, dernière partie de la phrase
@@ -3993,12 +4002,12 @@ Art. 21, al. 1, let. c, phrase introductive et rubrique « Service de réception
 Art. 36, al. 4
 Abrogé
 
-41
 42
 43
 44
 45
 46
+47
 
 58
 
@@ -4042,19 +4051,19 @@ Annexe 4.5, ch. 33, al. 1, let. c et d, al. 2 à 4
 
 Protection de l'équilibre écologique
 
-4. L’ordonnance du 1er juillet 199847 sur la protection des eaux contre les liquides
+4. L’ordonnance du 1er juillet 199848 sur la protection des eaux contre les liquides
 pouvant les polluer est modifiée comme suit:
 Art. 9, al. 1, première phrase, et al. 2
 ...
-5. L’ordonnance du 26 août 199848 sur les sites contaminés est modifiée comme
+5. L’ordonnance du 26 août 199849 sur les sites contaminés est modifiée comme
 suit:
 Art. 9, al. 2, let. b et c
 ...
 Art. 15, al. 2, let. c
 ...
 
-47
 48
+49
 
 60
 
