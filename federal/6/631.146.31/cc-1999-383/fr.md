@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Ordonnance du 20 septembre 1999 sur l'allégement douanier selon l'emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OAD"
 lang: "fr"
-version: "2002-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20021101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20021101-fr-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20030101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20030101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’allégement douanier selon l’emploi
 631.146.31
 
 (Ordonnance sur les allégements douaniers, OADou1)
-du 20 septembre 1999 (Etat le 12 novembre 2002)
+du 20 septembre 1999 (Etat le 21 janvier 2003)
 
 Le Département fédéral des finances,
 vu l’arrêté du Conseil fédéral du 21 juillet 1942
@@ -232,7 +232,7 @@ du 20 déc. 2001 (RO 2002 206), du 28 fév. 2002 (RO 2002 327), du 27 mars 2002
 (RO 2002 568), du 29 mai 2002 (RO 2002 1472), du 31 mai 2002 (RO 2002 1473
 1475), du 27 juin 2002 (RO 2002 1768), du 28 juin 2002 (RO 2002 1927), du 20 août
 2002 (RO 2002 2711), du 13 sept. 2002 (RO 2002 3000), du 30 sept. 2002
-(RO 2002 3173) et du 30 oct. 2002 (RO 2002 3479).
+(RO 2002 3173), du 30 oct. 2002 (RO 2002 3479) et du 31 déc. 2002 (RO 2003 135).
 
 3
 
@@ -614,7 +614,7 @@ kg brut
 
 8.00
 
-12.50
+14.50
 
 12.50
 
@@ -872,7 +872,7 @@ pour l’alimentation humaine
 40.—
 
 10.—
-18.00
+17.40
 
 10.—
 10.—
@@ -985,8 +985,8 @@ les denrées alimentaires
 1.50
 10.—
 
+7.70
 8.75
-9.80
 1.85
 
 1.—
