@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/194_194_194"
 title: "Verordnung vom 14. Januar 1998 über Einreise und Anmeldung von Ausländerinnen und Ausländern (VEA)"
 short: "VEA"
 lang: "de"
-version: "2004-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/194_194_194/20040601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-194_194_194-20040601-de-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/194_194_194/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-194_194_194-20050101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ und Ausländern
 142.211
 
 (VEA)
-vom 14. Januar 1998 (Stand am 25. Mai 2004)
+vom 14. Januar 1998 (Stand am 7. Dezember 2004)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 2 Absatz 3, 3 Absatz 1, 22c Absatz 3 und 25 Absatz 1
@@ -108,9 +108,9 @@ c.
 die Reiseleiterin oder der Reiseleiter einen gültigen und anerkannten Pass
 besitzt.
 
-4 Das Bundesamt für Zuwanderung, Integration und Auswanderung3 (Bundesamt)
+4 Das
 
-kann in besonderen Fällen Ausnahmen von der Passpflicht bewilligen.
+Bundesamt für Migration3 (Bundesamt) kann in besonderen Fällen Ausnahmen von der Passpflicht bewilligen.
 Art. 3
 
 Visumpflicht
@@ -151,7 +151,7 @@ e.
 Flugpassagiere des konzessionierten Linienverkehrs, die sich im Transit
 befinden, nach Artikel 5 Absätze 1 und 3;
 
-Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 4a der Publikationsverordnung vom 15. Juni 1998 (SR 170.512.1) angepasst.
+Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 Fassung gemäss Ziff. I der V vom 5. Sept. 2001 (AS 2001 2325).
 SR 0.748.0
 
@@ -220,9 +220,8 @@ gewöhnlichen Passes ausgestellt durch Taiwan14.
 Schengenvisa (Abs. 2 Bst. d) in Zusammenarbeit mit dem Eidgenössischen Departement für auswärtige Angelegenheiten (EDA) in einer Weisung.15
 4 Das Bundesamt kann im Einzelfall Angehörige weiterer Staaten von der Visum-
 
-pflicht befreien. Es kann die Visumformalitäten in Zusammenarbeit mit den
-zuständigen Behörden des Bundes und der Kantone vereinfachen und mit Reiseveranstaltern ein Memorandum abschliessen, welches die Modalitäten und Pflichten
-im Rahmen dieser Verordnung festlegt.16
+pflicht befreien. Es kann die Visumformalitäten in Zusammenarbeit mit den zuständigen Behörden des Bundes und der Kantone vereinfachen und mit Reiseveranstaltern ein Memorandum abschliessen, welches die Modalitäten und Pflichten im
+Rahmen dieser Verordnung festlegt.16
 Art. 5
 
 Visumbestimmungen für Flugpassagiere im Transit
@@ -347,7 +346,7 @@ Verfahren
 Behörde kontrolliert.
 2 Den interessierten Behörden, namentlich den Fürsorgebehörden, können in begrün-
 
-deten Einzelfällen Daten über die Garantieerklärung bekanntgegeben werden.
+deten Einzelfällen Daten über die Garantieerklärung bekannt gegeben werden.
 
 5
 
@@ -613,19 +612,20 @@ Zuständigkeit des Bundesamtes
 1 Das
 
 Bundesamt ist für die Visumerteilung zuständig. Vorbehalten bleiben die
-Zuständigkeiten des EDA nach Artikel 16, des Bundesamts für Flüchtlinge nach den
-Artikeln 13b, 13c und 13d des Asylgesetzes vom 5. Oktober 197932 und der kantonalen Fremdenpolizeibehörden, sofern für den vorgesehenen Aufenthalt eine Aufenthaltsbewilligung erforderlich ist.
+Zuständigkeiten des EDA nach Artikel 16 und der kantonalen Fremdenpolizeibehörden, sofern für den vorgesehenen Aufenthalt eine Aufenthaltsbewilligung erforderlich ist.32
 
+2 Das Bundesamt ist für alle weiteren Aufgaben zuständig, die keiner anderen Bun-
+
+desbehörde zugewiesen werden, insbesondere für die Regelung der Konsultationspflicht im Einzelfall, der Berichterstattung über erteilte und verweigerte Visa sowie
+der Visumstatistik.
 30
 31
 32
 
 SR 0.191.01
 SR 0.191.02
-[AS 1980 1718, 1986 2062, 1987 1674, 1990 938 1587 Art. 3 Abs. 1, 1994 1634
-Ziff. I 8.1 2876, 1995 146 Ziff. II 1126 Ziff. II 1 4356, 1997 2372 2394, 1998 1582.
-AS 1999 2262 Art. 120 Bst. a]. Siehe heute das Asylgesetz vom 26. Juni 1998
-(SR 142.31).
+Fassung gemäss Anhang Ziff. 3 der V vom 3. Nov. 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 4813).
 
 9
 
@@ -633,10 +633,6 @@ AS 1999 2262 Art. 120 Bst. a]. Siehe heute das Asylgesetz vom 26. Juni 1998
 
 Bürgerrecht. Niederlassung. Aufenthalt
 
-2 Das Bundesamt ist für alle weiteren Aufgaben zuständig, die keiner anderen Bun-
-
-desbehörde zugewiesen werden, insbesondere für die Regelung der Konsultationspflicht im Einzelfall, der Berichterstattung über erteilte und verweigerte Visa sowie
-der Visumstatistik.
 3 Es erlässt die erforderlichen Weisungen.
 
 Art. 19
@@ -756,8 +752,8 @@ c.
 
 dem Staatssekretariat für Wirtschaft (seco)36;
 SR 142.201
-Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 4a der Publikationsverordnung vom 15. Juni 1998 (SR 170.512.1) gestrichen.
-Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 4a der Publikationsverordnung vom 15. Juni 1998 (SR 170.512.1) angepasst.
+Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 4a der Publikationsverordnung vom 15. Juni 1998 [AS 2000 1294] gestrichen.
+Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 4a der Publikationsverordnung vom 15. Juni 1998 [AS 2000 1294] angepasst.
 Ausdruck gemäss Art. 22 Abs. 3 der V vom 17. Nov. 1999, in Kraft seit 1. Juli 1999
 (AS 2000 187).
 
@@ -816,12 +812,6 @@ Strafbestimmung
 Zuwiderhandlungen gegen diese Verordnung werden nach den Artikeln 23 und 24
 ANAG geahndet.
 
-12
-
-Einreise und Anmeldung von Ausländerinnen und Ausländern
-
-142.211
-
 8. Kapitel: Schlussbestimmungen
 Art. 29
 
@@ -829,7 +819,18 @@ Aufhebung bisherigen Rechts
 
 Die Verordnung vom 10. April 194637 über Einreise und Anmeldung der Ausländer
 wird aufgehoben.
+37
+
+12
+
+[BS 1 139; AS 1988 126, 1992 1266, 1993 2024, 1994 1453 Art. 12 Abs. 2, 1996 894,
+1997 2442]
+
+Einreise und Anmeldung von Ausländerinnen und Ausländern
+
 Art. 30
+
+142.211
 
 Änderung bisherigen Rechts
 
@@ -842,11 +843,8 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Februar 1998 in Kraft.
 
-37
 38
 
-[BS 1 139; AS 1988 126, 1992 1266, 1993 2024, 1994 1453 Art. 12 Abs. 2, 1996 894,
-1997 2442]
 SR 142.241. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 
 13

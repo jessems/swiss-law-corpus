@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/194_194_194"
 title: "Ordonnance du 14 janvier 1998 concernant l'entrée et la déclaration d'arrivée des étrangers (OEArr)"
 short: "OEArr"
 lang: "fr"
-version: "2004-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/194_194_194/20040601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-194_194_194-20040601-fr-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/194_194_194/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-194_194_194-20050101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des étrangers
 142.211
 
 (OEArr)
-du 14 janvier 1998 (Etat le 25 mai 2004)
+du 14 janvier 1998 (Etat le 7 décembre 2004)
 
 Le Conseil fédéral suisse,
 vu les art. 2, al. 3, 3, al. 1, 22c, al. 3, et 25, al. 1, de la loi fédérale
@@ -41,7 +41,8 @@ Suisse, d’un passeport (art. 2) et d’un visa (art. 3 à 5).
 
 a.
 
-ne présenter aucun danger ni pour l’ordre et la sécurité publics ni pour les relations internationales de la Suisse;
+ne présenter aucun danger ni pour l’ordre et la sécurité publics ni pour les
+relations internationales de la Suisse;
 
 b.
 
@@ -61,15 +62,15 @@ Art. 2
 
 Obligation du passeport
 
-1 Tout étranger doit être muni, pour entrer en Suisse, d’un passeport valable et re-
+1 Tout étranger doit être muni, pour entrer en Suisse, d’un passeport valable et
 
-connu. Les dispositions contraires contenues dans des accords bilatéraux ou multilatéraux demeurent réservées.
+reconnu. Les dispositions contraires contenues dans des accords bilatéraux ou multilatéraux demeurent réservées.
 
 RO 1998 194
 1
 RS 142.20
 2
-Nouvelle teneur selon le ch. I de l'O du 12 mai 2004 (RO 2004 2575).
+Nouvelle teneur selon le ch. I de l’O du 12 mai 2004 (RO 2004 2575).
 
 1
 
@@ -107,9 +108,9 @@ c.
 
 le chef du groupe est titulaire d’un passeport valable et reconnu.
 
-4 L’Office fédéral de l’immigration, de l’intégration et de l’émigration3 (office fédé-
+4 L’Office fédéral des migrations3 (office fédéral) peut, dans des cas particuliers,
 
-ral) peut, dans des cas particuliers, autoriser des exceptions à l’obligation du passeport.
+autoriser des exceptions à l’obligation du passeport.
 Art. 3
 
 Obligation du visa
@@ -121,13 +122,6 @@ Libération de l’obligation du visa
 
 1 Sont dispensés du visa:
 
-3
-
-4
-5
-
-2
-
 a.
 
 les ressortissants d’Etats étrangers avec lesquels la Suisse a conclu des
@@ -137,9 +131,13 @@ b.
 
 les citoyens ayant la double nationalité suisse et étrangère;
 
-c.4
+c.4 les étrangers titulaires d’une autorisation de séjour, d’une autorisation d’établissement ou d’une autorisation frontalière en cours de validité;
 
-les étrangers titulaires d’une autorisation de séjour, d’une autorisation d’établissement ou d’une autorisation frontalière en cours de validité;
+3
+4
+5
+
+2
 
 d.
 
@@ -152,9 +150,8 @@ e.
 les passagers d’entreprises de transport aérien bénéficiaires d’une concession
 en Suisse, voyageant en transit selon l’art. 5, al. 1 et 3;
 
-La désignation de l’unité administrative a été adaptée selon l’art. 4a de l’O du
-15 juin 1998 sur les publications officielles (RS 170.512.1). Il a été tenu compte de cette
-modification dans tout le présent texte.
+La désignation de l’unité administrative a été adaptée selon l’art. 16 al. 3 de l’O du
+17 nov. 2004 sur les publications officielles (RS 170.512.1).
 Nouvelle teneur selon le ch. ch. I de l’O du 5 sept. 2001 (RO 2001 2325).
 RS 0.748.0
 
@@ -171,11 +168,11 @@ l’AELE7; l’existence de cette autorisation de séjour doit être prouvée pa
 document (titre de séjour) valable et muni d’une protection appropriée
 contre les falsifications.
 
-2 Dans la mesure où les conditions d’entrée prévues à l’article premier sont remplies
+2 Dans la mesure où les conditions d’entrée prévues à l’art. 1 sont remplies et que
 
-et que notamment la sortie de Suisse dans les délais impartis est garantie, sont en
-outre dispensés de l’obligation du visa pour un séjour ne dépassant pas trois mois
-effectué aux fins visées à l’art. 11, al. 1:8
+notamment la sortie de Suisse dans les délais impartis est garantie, sont en outre
+dispensés de l’obligation du visa pour un séjour ne dépassant pas trois mois effectué
+aux fins visées à l’art. 11, al. 1:8
 a.9 les ressortissants d’Etats étrangers avec lesquels la Suisse a conclu des
 accords bilatéraux ou multilatéraux pertinents, ainsi que les ressortissants
 d’Afrique du Sud, d’Argentine, d’Australie, du Brésil, du Canada, d’El Salvador, des Etats-Unis d’Amérique, du Guatemala, du Guyana, du Mexique,
@@ -409,7 +406,7 @@ Visa
 
 1 Un visa peut être délivré à tout étranger qui satisfait aux conditions d’entrée pré-
 
-vues à l’article premier.
+vues à l’art. 1.
 2 Le visa est apposé dans le document de voyage de l’étranger sous forme d’une
 
 vignette de sécurité servant d’attestation de contrôle. Il contient des données sur le
@@ -423,7 +420,7 @@ autant que leurs membres entrent en Suisse et en sortent ensemble.
 
 6
 
-Introduite par le ch. I de l'O du 12 mai 2004 (RO 2004 2575).
+Introduite par le ch. I de l’O du 12 mai 2004 (RO 2004 2575).
 RS 361.3
 
 Entrée et déclaration d’arrivée des étrangers
@@ -490,7 +487,7 @@ du R d’ex. du 1er mars 1949 de la LF sur le séjour et l’établissement des
 27
 28
 
-Introduit par le ch. I de l’O du 28 avril 1999 (RO 2000 661). Abrogé par le ch. I de l'O du
+Introduit par le ch. I de l’O du 28 avril 1999 (RO 2000 661). Abrogé par le ch. I de l’O du
 12 mai 2004 (RO 2004 2575).
 Nouvelle teneur selon le ch. ch. I de l’O du 5 sept. 2001 (RO 2001 2325).
 Nouvelle teneur selon le ch. ch. I de l’O du 5 sept. 2001 (RO 2001 2325).
@@ -588,8 +585,7 @@ Annulation du visa
 1 L’office fédéral peut ordonner aux organes de contrôle à la frontière d’annuler un
 
 visa d’une manière informelle, s’il est constaté après coup que les conditions
-d’entrée requises à l’article premier ne sont pas remplies. L’office fédéral édicte les
-instructions correspondantes. L’art. 14, al. 4, s’applique par analogie.
+d’entrée requises à l’art. 1 ne sont pas remplies. L’office fédéral édicte les instructions correspondantes. L’art. 14, al. 4, s’applique par analogie.
 2 Les organes de contrôle à la frontière annulent le visa d’une manière informelle
 
 lorsqu’un étranger:
@@ -663,12 +659,11 @@ Droit de cité. Etablissement. Séjour
 
 Compétence de l’office fédéral
 
-1 L’office fédéral est compétent en matière d’octroi de visas. Sont réservées les com-
+1 L’office fédéral est compétent en matière d’octroi de visas. Sont réservées les
 
-pétences du DFAE selon l’art. 16, de l’Office fédéral des réfugiés selon les art. 13b,
-13c et 13d de la loi du 5 octobre 197932 sur l’asile et des autorités cantonales de
-police des étrangers, dans la mesure où une autorisation de séjour est exigée pour le
-séjour envisagé.
+compétences du DFAE selon l’art. 16, et des autorités cantonales de police des
+étrangers, dans la mesure où une autorisation de séjour est exigée pour le séjour
+envisagé.32
 2 L’office fédéral est compétent pour toutes les tâches non dévolues à d’autres auto-
 
 rités fédérales. Il réglemente en particulier l’obligation de consulter d’autres services
@@ -724,9 +719,8 @@ dans des accords bilatéraux ou multilatéraux.
 
 10
 
-[RO 1980 1718, 1986 2062, 1987 1674, 1990 938 1587 art. 3 al. 1, 1994 1634 ch. I 8.1
-2876, 1995 146 ch. II 1126 ch. II 1 4356, 1997 2372 2394, 1998 1582. RO 1999 2262
-art. 120 let. a]. Voir actuellement la loi du 26 juin 1998 (RS 142.31).
+Nouvelle teneur selon le ch. 3 de l'annexe à l'O du 3 nov. 2004, en vigueur depuis le
+1er janv. 2005 (RO 2004 4813).
 
 Entrée et déclaration d’arrivée des étrangers
 
@@ -907,8 +901,8 @@ La présente ordonnance entre en vigueur le 1er février 1998.
 36
 37
 
-[RS 1 129; RO 1988 126, 1992 1266, 1993 2024, 1994 1453 art. 12 al. 2, 1996 894, 1997
-2442]
+[RS 1 129; RO 1988 126, 1992 1266, 1993 2024, 1994 1453 art. 12 al. 2, 1996 894,
+1997 2442]
 RS 142.241. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
 
 13
