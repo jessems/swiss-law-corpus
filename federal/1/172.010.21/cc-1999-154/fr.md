@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/154"
 title: "Ordonnance du 14 décembre 1998 concernant la gestion de l'immobilier et la logistique de la Confédération (OILC)"
 short: "OILC"
 lang: "fr"
-version: "1999-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/154/19990101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-154-19990101-fr-pdf-a.pdf"
+version: "2000-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/154/20000401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-154-20000401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,11 +17,11 @@ la logistique de la Confédération
 172.010.21
 
 (OILC)
-du 14 décembre 1998 (Etat le 23 mars 1999)
+du 14 décembre 1998 (Etat le 16 mai 2000)
 
 Le Conseil fédéral suisse,
-vu les art. 43, al. 2 et 3, et 47 al. 2, de la loi sur l’organisation du gouvernement et de
-l’administration1 (LOGA),
+vu les art. 43, al. 2 et 3, et 47 al. 2, de la loi sur l’organisation du gouvernement et
+de l’administration1 (LOGA),
 arrête:
 
 Chapitre 1
@@ -85,36 +85,29 @@ Champ d’application
 
 immeubles du domaine des Ecoles polytechniques fédérales (domaine des EPF).
 2 Sont considérés comme des immeubles au sens de la présente ordonnance tous les
-
 biens-fonds et les constructions qui sont la propriété de la Confédération, ou qui se
 trouvent en sa possession, en particulier en vertu d’un contrat de bail à loyer, de bail
 à ferme ou de leasing.
-3 Sont considérés comme des immeubles civils tous les immeubles qui ne servent ni à
+3 Sont considérés comme des immeubles civils tous les immeubles qui ne servent ni
+à des buts militaires, ni à l’accomplissement de tâches dans le domaine des EPF.
+Font également partie des immeubles civils les immeubles destinés à l'accomplissement de tâches des tribunaux fédéraux et des commissions extraparlementaires, visées à l’art. 57, al. 2, LOGA.
+4 Sont considérés comme des immeubles militaires tous les immeubles du Département fédéral de la défense, de la protection de la population et des sports (DDPS), à
+l’exception des immeubles abritant l’administration du DDPS dans la région de
+Berne, et des immeubles qui servent à l’accomplissement de tâches dans le domaine
+de la protection de la population et des sports.
+5 Sont considérés comme des immeubles du domaine des EPF tous les immeubles
+qui servent à l’accomplissement de tâches dans le domaine des EPF.
 
-des buts militaires, ni à l’accomplissement de tâches dans le domaine des EPF. Font
-également partie des immeubles civils les immeubles destinés à l'accomplissement de
-tâches des tribunaux fédéraux et des commissions extraparlementaires, visées à l’art.
-57, al. 2, LOGA.
-4 Sont considérés comme des immeubles militaires tous les immeubles du Départe-
-
-ment fédéral de la défense, de la protection de la population et des sports (DDPS), à
-l’exception des immeubles abritant l’administration du DDPS dans la région de Berne,
-et des immeubles qui servent à l’accomplissement de tâches dans le domaine de la
-protection de la population et des sports.
-5 Sont considérés comme des immeubles du domaine des EPF tous les immeubles qui
-
-servent à l’accomplissement de tâches dans le domaine des EPF.
 Art. 5
 
 Définitions
 
-1 La gestion de l’immobilier comprend l’ensemble des mesures destinées à couvrir les
+1 La gestion de l’immobilier comprend l’ensemble des mesures destinées à couvrir
 
-besoins en locaux de l’administration fédérale et à sauvegarder les intérêts de la
+les besoins en locaux de l’administration fédérale et à sauvegarder les intérêts de la
 Confédération en tant que propriétaire ou possesseur d’immeubles, ainsi en tant que
 maître d’ouvrage.
 2 Sont désignées comme organisations d’utilisateurs les unités d’organisation qui
-
 utilisent un immeuble.
 
 Section 2
@@ -147,17 +140,13 @@ c.
 
 172.010.21
 
-le Groupe de la planification de l’Etat-major général, avec l’Office fédéral du
-matériel de l’armée et des constructions du Groupement de l’armement, pour
-les immeubles militaires, et pour les ouvrages de conduite du gouvernement;
-le DDPS fixe les détails des responsabilités des SCI et des organisations
-d'utilisateurs dans des directives.
+le Groupe de la planification de l’Etat-major général, avec l’Office fédéral
+du matériel de l’armée et des constructions du Groupement de l’armement,
+pour les immeubles militaires, et pour les ouvrages de conduite du gouvernement; le DDPS fixe les détails des responsabilités des SCI et des organisations d'utilisateurs dans des directives.
 
 2 Pour les immeubles à affectation mixte, la responsabilité est définie en fonction de
-
 l’affectation principale.
 3 Si, dans un cas particulier, il subsiste des doutes au sujet de la responsabilité, et si
-
 une entente ne peut pas être trouvée, les départements concernés règlent la question
 entre eux. S’ils n’arrivent pas à trouver une solution, le chef du Département fédéral
 des finances (DFF) statue.
@@ -169,10 +158,9 @@ Art. 7
 
 Tâches principales
 
-1 Dans leur domaine de compétence, les SCI sont responsables du pilotage stratégique
+1 Dans leur domaine de compétence, les SCI sont responsables du pilotage stratégi-
 
-et opérationnel de la gestion de l’immobilier. Ils assument en particulier les tâches
-suivantes:
+que et opérationnel de la gestion de l’immobilier. Ils assument en particulier les tâches suivantes:
 a. examen des besoins: élaborer des directives pour la définition des besoins destinées aux organisations d’utilisateurs et examiner les besoins annoncés sous
 l’angle de la légalité, de l’opportunité, de l’économie et des possibilités de financement;
 b. planification et pilotage des investissements: planifier et piloter les crédits
@@ -187,27 +175,26 @@ e. gestion des projets:
 solution choisie, gérer les projets de construction, de démolition, de
 transformation et de mise en état des immeubles, à des conditions optimales et en respectant les exigences du cahier des charges correspondant;
 f. gestion des ouvrages:
-1. utilisation des ouvrages: assurer une utilisation des ouvrages optimale sur
-le plan des coûts et de l’utilité, pendant la durée de leur utilisation,
+1. utilisation des ouvrages: assurer une utilisation des ouvrages optimale
+sur le plan des coûts et de l’utilité, pendant la durée de leur utilisation,
 2. planification de l’occupation: viser une occupation optimale des immeubles,
-
 3
 
 172.010.21
+
 3.
 4.
 
 Organisation de l'administration fédérale
 
-exploitation des ouvrages: assurer une exploitation des ouvrages efficace,
-sans perturbations et axée sur les besoins des utilisateurs,
+exploitation des ouvrages: assurer une exploitation des ouvrages efficace, sans perturbations et axée sur les besoins des utilisateurs,
 «petits travaux d’entretien» des ouvrages: assurer par des mesures de
 maintenance que les ouvrages sont utilisables.
 
 2 Dans le cadre d’une planification pluriannuelle continue, ils élaborent des objectifs
-
 stratégiques et définissent, chaque année, des objectifs opérationnels en fonction de
 ceux-ci.
+
 Art. 8
 
 Compétences
@@ -229,8 +216,7 @@ et d’autres droits réels limités;
 
 c.
 
-de la location et de l’affermage d’immeubles ou de parties d’immeubles, ainsi
-que de l’encaissement des loyers et des frais accessoires correspondants;
+de la location et de l’affermage d’immeubles ou de parties d’immeubles, ainsi que de l’encaissement des loyers et des frais accessoires correspondants;
 
 d.
 
@@ -281,11 +267,9 @@ Organisations d’utilisateurs
 
 Art. 9
 1 Les organisations d’utilisateurs formulent leurs besoins en matière de gestion de
-
 l’immobilier et elles annoncent au SIC les besoins qui ont été approuvés par l'organisme désigné par le SCI compétent, en joignant une justification objective.
-2 Elles collaborent à l’exécution des tâches définies dans la présente ordonnance, dans
-
-le cadre des directives émises par les SCI.
+2 Elles collaborent à l’exécution des tâches définies dans la présente ordonnance,
+dans le cadre des directives émises par les SCI.
 
 Section 4
 
@@ -297,7 +281,6 @@ Délégation des services de la construction et des immeubles
 de l’administration fédérale
 
 1 La Délégation des services de la construction et des immeubles de l’administration
-
 fédérale (DSCI) est composée des trois SCI. L’OFCL la dirige et gère son secrétariat.
 2 Elle crée les organes paritaires suivants de la DSCI et désigne leurs membres:
 
@@ -334,18 +317,17 @@ Art. 11
 
 Objectifs, tâches et compétences de la DSCI
 
-1 La DSCI défend les intérêts de l’administration fédérale en tant que maître d'ouvrage
+1 La DSCI défend les intérêts de l’administration fédérale en tant que maître d'ou-
 
-et propriétaire ou possesseur d’immeubles. Elle poursuit en particulier les objectifs
-suivants:
+vrage et propriétaire ou possesseur d’immeubles. Elle poursuit en particulier les objectifs suivants:
 a.
 
 obtenir une collaboration optimale entre les SCI;
 
 b.
 
-encourager l’échange d’expériences entre les SCI et les représentants d’autres
-institutions dans le domaine des constructions et des immeubles;
+encourager l’échange d’expériences entre les SCI et les représentants
+d’autres institutions dans le domaine des constructions et des immeubles;
 
 c.
 
@@ -356,7 +338,6 @@ d.
 
 respecter les standards de qualité qui ont été définis pour des produits et des
 services;
-
 5
 
 172.010.21
@@ -365,8 +346,8 @@ Organisation de l'administration fédérale
 
 e.
 
-garantir une utilisation économe des moyens pendant la durée d’utilisation des
-immeubles;
+garantir une utilisation économe des moyens pendant la durée d’utilisation
+des immeubles;
 
 f.
 
@@ -415,10 +396,8 @@ des immeubles
 
 1 La Coordination des services fédéraux de la construction et des immeubles (CSFC)
 
-comprend au moins les membres suivants: les trois SCI et l’Office fédéral des routes.
-La CSFC peut admettre d’autres membres, en particulier d’autres offices fédéraux, les
-Chemins de fer fédéraux, la Poste Suisse, ainsi que les représentants de maîtres
-d’ouvrages cantonaux et communaux.
+comprend au moins les membres suivants: les trois SCI et l’Office fédéral des routes. La CSFC peut admettre d’autres membres, en particulier d’autres offices fédéraux, les Chemins de fer fédéraux, la Poste Suisse, ainsi que les représentants de
+maîtres d’ouvrages cantonaux et communaux.
 2 Elle crée les organes paritaires suivants de la CSFC et désigne leurs membres:
 
 a.
@@ -433,9 +412,9 @@ c.
 
 les Groupes spécialisés.
 
-3 Les organes de la CSFC sont en général composés des organes de la DSCI, complétés
+3 Les organes de la CSFC sont en général composés des organes de la DSCI, com-
 
-par d’autres représentants.
+plétés par d’autres représentants.
 4 Les organes de la CSFC assument en particulier les tâches suivantes:
 
 a.
@@ -501,29 +480,25 @@ le biais d’un message sur les constructions, un crédit d’engagement, sous l
 d’un crédit de programme, dont la présentation dépend des projets:
 a.
 
-pour l’ensemble des projets qui entraînent des coûts dépassant 10 millions de
-francs, un crédit d’ensemble avec des explications pour chaque projet;
+pour l’ensemble des projets qui entraînent des coûts dépassant 10 millions
+de francs, un crédit d’ensemble avec des explications pour chaque projet;
 
 b.
 
-pour tous les projets dont les coûts excèdent 1 million de francs, sans toutefois
-dépasser 10 millions de francs, un crédit d’ensemble, accompagné d’une liste
-des ouvrages avec des commentaires;
+pour tous les projets dont les coûts excèdent 1 million de francs, sans toutefois dépasser 10 millions de francs, un crédit d’ensemble, accompagné d’une
+liste des ouvrages avec des commentaires;
 
 c.
 
-pour tous les autres projets de construction, un crédit-cadre avec une structure
-adéquate.
+pour tous les autres projets de construction, un crédit-cadre avec une structure adéquate.
 
 2 Le département dont fait partie le SCI sollicite par la voie du budget les crédits de
-
 paiement nécessaires pour réaliser les projets prévus et pour exploiter les immeubles.
 3 Dans le cadre de la gestion de l’immobilier, les SCI peuvent:
 
 a.
 
-statuer sur des crédits de mise à l’étude de projets et sur la libération de crédits
-destinés à des projets d’investissement déterminés;
+statuer sur des crédits de mise à l’étude de projets et sur la libération de crédits destinés à des projets d’investissement déterminés;
 
 b.
 
@@ -533,25 +508,24 @@ c.
 
 gérer des crédits d’engagement et des crédits de paiement.
 
-Art. 16
-
-Pilotage financier
-
-1 Les SCI établissent chaque année pour leurs domaines de compétence respectifs une
-
-planification des investissements continue sur quatre ans, ainsi qu’une planification
-des investissements à plus long terme au niveau de la gestion de l’immobilier.
 7
 
 172.010.21
 
+Art. 16
+
 Organisation de l'administration fédérale
 
-2 Les planifications qui entraînent des effets financiers importants, en particulier la
+Pilotage financier
 
+1 Les SCI établissent chaque année pour leurs domaines de compétence respectifs
+
+une planification des investissements continue sur quatre ans, ainsi qu’une planification des investissements à plus long terme au niveau de la gestion de l’immobilier.
+2 Les planifications qui entraînent des effets financiers importants, en particulier la
 planification sur quatre ans et celle à plus long terme, les conceptions globales et les
 dépenses de plus de 10 millions de francs par projet, sont soumises à temps à
 l’Administration fédérale des finances (AFF) pour prise de position.
+
 Art. 17
 
 Réglementations de plus grande portée
@@ -567,14 +541,14 @@ Art. 18
 
 Tâches
 
-1 L’OFCL couvre de manière centralisée les besoins des utilisateurs suivants en biens
+1 L’OFCL couvre de manière centralisée les besoins des utilisateurs suivants en
 
-et en services liés à des biens:
+biens et en services liés à des biens:
 a.
 
-les unités de l’administration fédérale, énumérées dans l’annexe de l’OLOGA,
-à l’exception des unités qui disposent à la fois de la personnalité juridique et
-de leur propre comptabilité;
+les unités de l’administration fédérale, énumérées dans l’annexe de
+l’OLOGA, à l’exception des unités qui disposent à la fois de la personnalité
+juridique et de leur propre comptabilité;
 
 b.
 
@@ -584,72 +558,67 @@ c.
 
 les commissions extra-parlementaires visées à l’art. 57, al. 2, LOGA.
 
-2 Dans ce contexte, il achète des biens et des services liés à des biens dans les domaines
+2 Dans ce contexte, il achète des biens et des services liés à des biens dans les do-
 
-suivants: le mobilier, les articles de ménage, les articles de bureau, les publications,
-les imprimés, la bureautique, ainsi que les moyens informatiques et de télécommunication, dans la mesure où ils ne font pas partie des besoins de l’armée.
-3 Il fournit en outre des services en particulier dans les domaines suivants: photocopie,
-
-microfilms, photographie, prêt de matériel, envois en grand nombre, expédition et
-élimination des biens acquis, transports et courrier.
-4 Il est par ailleurs responsable de la vente et de la distribution, aux autres services de
-
-la Confédération et au public, des publications et des imprimés dont la parution a été
-décidée par les services compétents de la Confédération.
-Art. 19
-
-Autres tâches particulières
-
-1 L’OFCL prend des mesures préventives pour pouvoir fournir aux utilisateurs énu-
-
-mérés à l’art. 18, al. 1, les biens indispensables en cas de perturbation grave de l’approvisionnement ou de situations extraordinaires.
-2 Il s’occupe de l’échange international des documents en vertu de la Convention du
-
-15 mars 1886 concernant les échanges internationaux pour les documents officiels et
-pour les publications scientifiques et littéraires3.
+maines suivants: le mobilier, les articles de ménage, les articles de bureau, les publications, les imprimés, la bureautique. Pour le domaine de l'informatique et de la télécommunication, il achète des biens, des services liés à des biens et des services généraux dans la mesure où ils ne sont pas imputables aux besoins de l’armée.3
+3 Il fournit en outre des services en particulier dans les domaines suivants: photocopie, microfilms, photographie, prêt de matériel, envois en grand nombre, expédition
+et élimination des biens acquis, transports et courrier.
+4 Il est par ailleurs responsable de la vente et de la distribution, aux autres services
+de la Confédération et au public, des publications et des imprimés dont la parution a
+été décidée par les services compétents de la Confédération.
 
 3
 
 8
 
-RS 0.434.1
+Nouvelle teneur selon le ch. II 3 de l'annexe à l'O du 23 fév. 2000 sur l'informatique dans
+l'administration fédérale, en vigueur depuis le 1er avril 2000 (RS 172.010.58).
 
 Gestion de l'immobilier et logistique de la Confédération
 
-Art. 20
+Art. 19
 
 172.010.21
 
+Autres tâches particulières
+
+1 L’OFCL prend des mesures préventives pour pouvoir fournir aux utilisateurs énu-
+
+mérés à l’art. 18, al. 1, les biens indispensables en cas de perturbation grave de
+l’approvisionnement ou de situations extraordinaires.
+2 Il s’occupe de l’échange international des documents en vertu de la Convention du
+15 mars 1886 concernant les échanges internationaux pour les documents officiels et
+pour les publications scientifiques et littéraires4.
+
+Art. 20
+
 Compétences
 
-1 Pour tous les projets de l’OFCL visés aux les art. 18 et 19, à l’exception du domaine
+1 Pour tous les projets de l’OFCL visés aux les art. 18 et 19, à l’exception du do-
 
-des EPF, le DFF demande les crédits d’engagement et les crédits de paiement
+maine des EPF, le DFF demande les crédits d’engagement et les crédits de paiement
 nécessaires.
-2 L’OFCL peut, sous réserve de l’ordonnance du 11 décembre 1989 portant création
+2 L’OFCL peut, sous réserve de l’ordonnance du 23 février 2000 sur l’informatique
+dans l'administration fédérale (OIAF)5, exécuter toutes les tâches visées aux art. 18
+et 19 de manière autonome.6 Il s’agit en particulier:
 
-de l’Office fédéral de l’informatique et réglant la coordination de l’informatique au
-sein de l’administration fédérale4 (OINFAF), exécuter toutes les tâches visées aux art.
-19 et 20 de manière autonome. Il s’agit en particulier:
 a.
 
 de l’adjudication de marchés de fournitures et de services;
 
 b.
 
-de la gestion des crédits d’engagement et des crédits de paiement ainsi que de
-la répartition des montants de ces crédits entre les utilisateurs.
+de la gestion des crédits d’engagement et des crédits de paiement ainsi que
+de la répartition des montants de ces crédits entre les utilisateurs.
 
 3 L’OFCL peut déléguer des tâches aux utilisateurs dans le cadre de conventions.
-4 Dans certains domaines, l’OFCL peut, sur une base contractuelle et à des prix cou-
+4 Dans certains domaines, l’OFCL peut, sur une base contractuelle et à des prix couvrant les coûts, satisfaire les besoins des organes suivants en biens et en services visés à l’art. 18, al. 2 et 3:
 
-vrant les coûts, satisfaire les besoins des organes suivants en biens et en services visés
-à l’art. 18, al. 2 et 3:
 a.
 
-les unités de l’administration fédérale décentralisée, énumérées dans l’annexe
-de l’OLOGA, qui disposent de la personnalité juridique et de leur propre
-comptabilité;
+les unités de l’administration fédérale décentralisée, énumérées dans
+l’annexe de l’OLOGA, qui disposent de la personnalité juridique et de leur
+propre comptabilité;
 
 b.
 
@@ -661,8 +630,24 @@ de la logistique
 Art. 21
 1 L’OFCL expertise les constructions subventionnées par la Confédération ou au
 
-financement desquelles elle participe, et calcule les coûts des installations qui en font
-partie, en particulier pour:
+financement desquelles elle participe, et calcule les coûts des installations qui en
+font partie, en particulier pour:
+
+4
+5
+6
+
+RS 0.434.1
+RS 172.010.58
+Nouvelle teneur selon le ch. II 3 de l'annexe à l'O du 23 fév. 2000 sur l'informatique dans
+l'administration fédérale, en vigueur depuis le 1er avril 2000 (RS 172.010.58).
+
+9
+
+172.010.21
+
+Organisation de l'administration fédérale
+
 a.
 
 les hautes écoles cantonales;
@@ -681,27 +666,14 @@ l’exécution des peines et des mesures;
 
 e.
 
-les constructions destinées aux coopératives de construction et d’habitation du
-personnel de la Confédération.
+les constructions destinées aux coopératives de construction et d’habitation
+du personnel de la Confédération.
 
 2 Dans le cadre des tâches définies à l’al. 1, il conseille les autorités qui accordent les
-
 subventions.
-
-4
-
-RS 172.010.58
-
-9
-
-172.010.21
-
-Organisation de l'administration fédérale
-
-3 Si nécessaire, il apporte son soutien, au niveau de l’estimation de la valeur vénale et
-
-du conseil juridique, aux services chargés de l’encouragement de la construction de
-logements en faveur du personnel de la Confédération.
+3 Si nécessaire, il apporte son soutien, au niveau de l’estimation de la valeur vénale
+et du conseil juridique, aux services chargés de l’encouragement de la construction
+de logements en faveur du personnel de la Confédération.
 4 Il exploite le service «Gestion de l’immobilier et logistique» du centre de compé-
 
 tences SAP de l’administration fédérale (CCSAP AF).
@@ -718,59 +690,64 @@ Exécution
 
 latives à l’exécution de la présente ordonnance dans le domaine de la gestion de
 l’immobilier. Les art. 6 et 14 sont réservés.
-2 L’OFCL
-
-édicte également des instructions pour le domaine de la logistique.
-L’OINFAF est réservée.
+2 L’OFCL édicte également des instructions pour le domaine de la logistique. Sont
+réservées les dispositions de l'OIAF.7
 3 La DSCI et la CSFC définissent l’organisation de détail pour leurs domaines de
-
 compétence respectifs.
+
 Art. 23
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1999.
 
+7
+
 10
+
+Nouvelle teneur de la phrase selon le ch. II 3 de l'annexe à l'O du 23 fév. 2000 sur
+l'informatique dans l'administration fédérale, en vigueur depuis le 1er avril 2000 (RS
+172.010.58).
 
 Gestion de l'immobilier et logistique de la Confédération
 
 172.010.21
+
 Annexe
 
 Abrogation et modification du droit en vigueur
 1. Sont abrogées:
 a.
 
-l’ordonnance du 18 décembre 1991 sur les constructions fédérales5;
+l’ordonnance du 18 décembre 1991 sur les constructions fédérales8;
 
 b.
 
 l’ordonnance du 21 décembre 1994 sur l’Office central fédéral des imprimés
-et du matériel6.
+et du matériel9.
 
-2. Ordonnance du 11 décembre 1995 sur les marchés publics7 est modifiée comme
+2. Ordonnance du 11 décembre 1995 sur les marchés publics10 est modifiée comme
 suit:
 Art. 61, al. 3
 ...
 Art. 65
 ...
-3. Ordonnance du 13 janvier 1993 sur le domaine des EPF8 est modifiée comme suit:
+3. Ordonnance du 13 janvier 1993 sur le domaine des EPF11 est modifiée comme
+suit:
 Art. 1, al. 1, let. d à f et 2
 ...
 Art. 10, al. 2
 Abrogé
-4. Ordonnance du 18 octobre 1995 sur l’organisation militaire9 est modifiée comme
+4. Ordonnance du 18 octobre 1995 sur l’organisation militaire12 est modifiée comme
 suit:
 Art. 13, let. b
 ...
-Art. 43, let. b
-...
-5
-6
-7
+
 8
 9
+10
+11
+12
 
 [RO 1992 366, 1997 2779 ch. II 6]
 [RO 1995 165 4085, 1997 2779 ch. II 9]
@@ -778,7 +755,8 @@ RS 172.056.11. Les modifications mentionnées ci-dessous sont insérées dans la
 ordonnance.
 RS 414.110.3. Les modifications mentionnées ci-dessous sont insérées dans ladite
 ordonnance.
-RS 510.21. Les modifications mentionnées ci-dessous sont insérées dans ladite ordonnance.
+RS 510.21. Les modifications mentionnées ci-dessous sont insérées dans ladite
+ordonnance.
 
 11
 
@@ -786,12 +764,14 @@ RS 510.21. Les modifications mentionnées ci-dessous sont insérées dans ladite
 
 Organisation de l'administration fédérale
 
-5. Ordonnance du 11 juin 1990 sur les finances de la Confédération10 est modifiée
+Art. 43, let. b
+...
+5. Ordonnance du 11 juin 1990 sur les finances de la Confédération13 est modifiée
 comme suit:
 Art. 30, al. 1, deuxième phrase
 ...
 
-10
+13
 
 12
 
