@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/24"
 title: "Legge federale del 19 dicembre 1997 concernente una tassa sul traffico pesante commisurata alle prestazioni (Legge sul traffico pesante, LTTP)"
 short: "LTTP"
 lang: "it"
-version: "2000-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/24/20000201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-24-20000201-it-pdf-a.pdf"
+version: "2000-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/24/20000401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-24-20000401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ commisurata alle prestazioni
 641.81
 
 (Legge sul traffico pesante, LTTP)
-del 19 dicembre 1997 (Stato 25 gennaio 2000)
+del 19 dicembre 1997 (Stato 9 maggio 2000)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 24septies, 36quater e 36sexies della Costituzione federale e l’articolo 23
@@ -319,11 +319,10 @@ del traffico stradale da essi sopportati.
 
 cussioni particolari della tassa nelle regioni di montagna e nelle regioni periferiche.
 Per il rimanente, la ripartizione dei contributi ai Cantoni è calcolata in base a:
+a.
 
 5
 6
-
-a.
 
 la lunghezza della rete stradale aperta ai veicoli a motore;
 
@@ -334,7 +333,6 @@ l’onere stradale dei Cantoni;
 c.
 
 la popolazione cantonale;
-
 RS 313.0
 [CS 1 3; RU 1999 742]. Vedi ora l’art. 196 n. 3 della Cost. federale del 18 apr. 1999 (RS
 101).
@@ -445,8 +443,9 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell'entrata in vigore: Solo l’art. 11 cpv. 2 entra in vigore il 1° febbraio 2000.
-Le altre disposizioni entreranno in vigore ulteriormente.15
+Data dell'entrata in vigore: 1° gennaio 200115
+art. 11 cpv. 2: 1° febbraio 200016
+art. 23: 1° aprile 200017
 
 10
 11
@@ -454,6 +453,8 @@ Le altre disposizioni entreranno in vigore ulteriormente.15
 13
 14
 15
+16
+17
 
 RS 172.021
 RS 173.110
@@ -462,7 +463,9 @@ apr. 1999 (RS 101).
 [RU 1994 2509, 1995 4425 all. 1 n. II 12, 1998 1796 art. 1 n. 19, 1999 1750 3385]
 [CS 1 3; RU 1994 1096]. Vedi ora l'art. 85 della Cost. federale del 18 apr. 1999 (RS
 101).
+O del 6 mar. 2000 (RU 2000 1169).
 DCF del 23 dic. 1999 (RU 2000 105).
+O del 6 mar. 2000 (RU 2000 1169).
 
 7
 

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/24"
 title: "Loi fédérale du 19 décembre 1997 concernant une redevance sur le trafic des poids lourds liée aux prestations (Loi relative à une redevance sur le trafic des poids lourds, LRPL)"
 short: "LRPL"
 lang: "fr"
-version: "2000-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/24/20000201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-24-20000201-fr-pdf-a.pdf"
+version: "2000-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/24/20000401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-24-20000401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,12 +17,12 @@ des poids lourds liée aux prestations
 641.81
 
 (Loi relative à une redevance sur le trafic des poids lourds, LRPL)
-du 19 décembre 1997 (Etat le 25 janvier 2000)
+du 19 décembre 1997 (Etat le 9 mai 2000)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 24septies, 36quater et 36sexies ainsi que l’art. 23 des dispositions transitoires
 de la constitution fédérale1;
-vu le message du Conseil fédéral du 11 septembre 1996 2,
+vu le message du Conseil fédéral du 11 septembre 19962,
 arrête:
 
 Section 1
@@ -118,8 +118,8 @@ kilométrage.
 2 Dans le cas des ensembles de véhicules, le poids de l’ensemble autorisé pour le
 véhicule tracteur peut servir de référence.
 3 La redevance peut en outre être perçue en fonction des émissions produites ou de
-la consommation.
 
+la consommation.
 Art. 7
 
 Couverture des coûts
@@ -128,6 +128,7 @@ Couverture des coûts
 
 couverts et les coûts supportés par la collectivité.
 2 Les coûts supportés par la collectivité correspondent au solde des coûts et des
+
 avantages externes de prestations de service public du trafic des poids lourds.
 3 Les coûts et avantages externes du trafic des poids lourds seront tenus à jour
 régulièrement. Ces comptes seront établis en fonction de l’état des connaissances
@@ -146,7 +147,7 @@ a.
 le taux doit être d’au moins 0,6 centime et ne doit pas dépasser 2,5 centimes
 par kilomètre parcouru et par tonne de poids total autorisé;
 
-Redevance sur le trafic des poids lourds
+Redevance sur le trafic des poids lourds - LF
 
 641.81
 
@@ -166,6 +167,7 @@ supérieures à la moyenne et réduit pour les véhicules produisant des
 émissions inférieures à la moyenne.
 
 2 Le Conseil fédéral peut introduire les tarifs de manière échelonnée et les moduler
+
 par catégorie de véhicules. Il peut adapter au renchérissement le taux maximal de la
 redevance prévue à l’al. 1 dès le 1er janvier 2005.
 3 Pour l’introduction de la redevance et l’adaptation des tarifs, le Conseil fédéral
@@ -246,9 +248,9 @@ Naissance et extinction de l’obligation fiscale
 véhicule à la circulation. Elle s’éteint le jour où les plaques d’immatriculation sont
 restituées ou le permis de circulation annulé.
 2 L’obligation fiscale relative aux véhicules étrangers naît lors de leur entrée sur le
+
 territoire suisse et s’éteint au plus tard lors de leur sortie. La créance fiscale devient
 exigible au plus tard au moment de la sortie de Suisse.
-
 Art. 13
 
 Période fiscale
@@ -266,9 +268,9 @@ garanties ainsi que des procédures simplifiées.
 art. 123 et 124 de la loi fédérale du 1er octobre 1925 sur les douanes3
 concernant le dépôt de sûretés sont applicables par analogie.
 3 Les décisions entrées en force concernant la créance fiscale sont assimilées à des
+
 jugements exécutoires au sens des art. 80 ss de la loi fédérale sur la poursuite pour
 dettes et la faillite4.
-
 Art. 15
 
 Prescription
@@ -278,8 +280,10 @@ Prescription
 elle est devenue exigible. Les durées de prescription plus longues du droit pénal sont
 réservées.
 2 Le droit au remboursement se prescrit par cinq ans à compter du paiement indu de
+
 la créance.
 3 La prescription est interrompue par toute mise en demeure ou rectification émanant
+
 de l’autorité compétente; elle est suspendue tant que l’assujetti ne peut pas être
 poursuivi en Suisse.
 4 Dans tous les cas, la créance fiscale s’éteint après quinze ans.
@@ -292,7 +296,7 @@ poursuivi en Suisse.
 RS 631.0
 RS 281.1
 
-Redevance sur le trafic des poids lourds
+Redevance sur le trafic des poids lourds - LF
 
 Art. 16
 
@@ -305,13 +309,15 @@ Entraide judiciaire et obligation de notifier
 l’accomplissement de leur tâche; elles se communiquent les informations requises et
 s’accordent mutuellement, sur demande, l’accès aux documents officiels.
 2 Les autorités de police et de taxation de la Confédération, des cantons et des
+
 communes communiquent sur demande toutes les informations nécessaires aux
 autorités chargées d’exécuter la présente loi.
 3 Les organes administratifs de la Confédération et des cantons qui, au cours de leurs
+
 activités usuelles, constatent une infraction ou en sont informés sont tenus de la
 dénoncer à l’autorité de taxation.
 4 L’assistance judiciaire entre les autorités fédérales et cantonales se fonde sur
-l’art. 30 de la loi fédérale sur le droit pénal administratif 5.
+l’art. 30 de la loi fédérale sur le droit pénal administratif5.
 
 Art. 17
 
@@ -323,9 +329,9 @@ partiellement l’assujetti en
 situation de détresse du paiement des montants dus lorsque le paiement de l’impôt
 ou de l’intérêt entraînerait une rigueur excessive.
 2 La demande de remise, dûment motivée, doit parvenir à l’autorité compétente un
+
 an au plus à compter de la décision de taxation. La décision de cette autorité peut
 faire l’objet d’un recours auprès de la Direction générale des douanes.
-
 Art. 18
 
 Statistique
@@ -339,8 +345,11 @@ Utilisation du produit de la redevance
 
 Art. 19
 1 Un tiers du produit net est destiné aux cantons au titre d’une dépense liée, tandis
+
 que les deux autres tiers restent acquis à la Confédération.
-2 La part de la Confédération au produit net est destinée en premier lieu au
+2 La
+
+part de la Confédération au produit net est destinée en premier lieu au
 financement des grands projets ferroviaires, au sens de l’art. 23 des dispositions
 transitoires de la constitution fédérale6, ainsi qu’à la couverture des coûts non
 couverts du trafic routier qu’elle supporte.
@@ -401,11 +410,11 @@ monte à 100 francs au moins.
 procédé à une estimation d’office.
 3 La tentative et la complicité sont punissables.
 4 Si un acte constitue à la fois une mise en péril ou une soustraction de la redevance
+
 et une infraction à d’autres dispositions fédérales régissant des redevances
 poursuivies par l’Administration des douanes ou une infraction douanière, c’est la
 peine applicable à l’infraction la plus grave qui est prononcée; celle-ci sera aggravée
 proportionnellement.
-
 Art. 21
 
 Autres infractions
@@ -433,7 +442,7 @@ RS 313.0
 RS 313.0
 RS 313.0
 
-Redevance sur le trafic des poids lourds
+Redevance sur le trafic des poids lourds - LF
 
 Art. 23
 
@@ -451,8 +460,9 @@ des douanes dans un délai de 30 jours.
 3 La décision de la Direction générale des douanes peut faire l’objet d’un recours
 auprès de la Commission fédérale de recours en matière de douanes.
 4 Au demeurant, la procédure de recours se fonde sur les dispositions générales
+
 régissant l’organisation judiciaire fédérale, en particulier sur la loi fédérale relative à
-la procédure administrative10 et sur la loi fédérale d’organisation judiciaire 11.
+la procédure administrative10 et sur la loi fédérale d’organisation judiciaire11.
 
 Section 7
 
@@ -474,7 +484,7 @@ Disposition transitoire
 
 Jusqu’à l’entrée en vigueur d’une base constitutionnelle relative à l’utilisation
 prévue à l’art. 19, al. 2, du produit de la redevance, cette utilisation est régie par
-l’art. 36quater de la constitution fédérale 14.
+l’art. 36quater de la constitution fédérale14.
 Art. 26
 
 Référendum et entrée en vigueur
@@ -482,15 +492,17 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Entrée en vigueur:
-seul l'art. 11 al. 2 entre vigueur le 1er février 200015
-
+Entrée en vigueur: 1er janvier 200115
+Art. 11 al. 2: 1er février 200016
+Art. 23: 1er avril 200017
 10
 11
 12
 13
 14
 15
+16
+17
 
 RS 172.021
 RS 173.110
@@ -498,7 +510,9 @@ RS 173.110
 1999" (RS 101).
 RS 741.71
 [RS 1 3; RO 1994 1096]. Actuellement "l'art. 85 de la cst. du 18 avril 1999" (RS 101).
+O du 6 mars 2000 (RO 2000 1169).
 ACF du 23 déc. 1999 (RO 2000 105)
+O du 6 mars 2000 (RO 2000 1169).
 
 7
 
