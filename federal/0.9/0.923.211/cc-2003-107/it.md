@@ -4,8 +4,8 @@ sr: "0.923.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/107"
 title: "Regolamento d'applicazione del 7 dicembre 2000 dell'Accordo tra il Consiglio federale svizzero e il Governo della Repubblica francese concernente la pesca nel lago Lemano (con All.)"
 lang: "it"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/107/20010101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-107-20010101-it-pdf-a.pdf"
+version: "2003-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/107/20031015/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-107-20031015-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dalla Commissione Consultiva il 7 dicembre 2000
 Concluso mediante scambio di note del 19/28 dicembre 20002
 Entrato in vigore il 7 maggio 2001, si applica dal 1° gennaio 2001
 
-(Stato 18 marzo 2003)
+(Stato 25 maggio 2004)
 
 Capitolo I
 Diritto di pesca
@@ -52,8 +52,8 @@ Requisiti
 
 nel lago Lemano.
 2 Le autorizzazioni di pesca professionale possono essere rilasciate unicamente alle
-persone che:
 
+persone che:
 a)
 
 praticano la pesca personalmente per proprio conto e a titolo di attività principale;
@@ -65,7 +65,7 @@ del Lemano.
 
 RU 2003 477
 1
-Il testo originale è pubblicato sotto lo stesso numero nell'ediz. franc. della presente
+Il testo originale è pubblicato sotto lo stesso numero nell’ediz. franc. della presente
 Raccolta.
 2
 RS 0.923.212
@@ -73,7 +73,6 @@ RS 0.923.212
 1
 
 0.923.211
-
 Art. 3
 
 Pesca
@@ -100,11 +99,14 @@ Diritto di pesca nelle acque dell’altro Stato
 1 Nelle acque dell’altro Stato, i pescatori professionisti possono tendere unicamente
 
 il tramaglio.
-2 Possono tendere il tramaglio unicamente all’interno della zone comuni che si
+2 Possono
+
+tendere il tramaglio unicamente all’interno della zone comuni che si
 estendono al 15 per cento della larghezza del lago da una parte e dall’altra della sua
 frontiera mediana a est d’una linea collegante il campanile della chiesa d’Yvoire alla
 punta di Promenthoux e al 10 per cento della larghezza del lago a ovest di questa
 linea.
+
 3 Hanno il diritto di ritirare i tramagli nell’insieme del lago.
 
 Capitolo II
@@ -130,6 +132,7 @@ largo, formando un terrazzo litoraneo immerso a lieve pendenza.
 
 formazioni litoranee verso il largo.
 3 Il bordo del declivio è la zona di rottura di pendenza tra le formazioni litoranee e il
+
 declivio.
 4 Il profondo è la regione profonda del lago a partire dai piedi della pendenza del
 
@@ -149,6 +152,7 @@ Tipi di pesca
 
 o ritirare l’attrezzo, ma non lo manovra durante il procedimento di cattura propriamente detto.
 2 Con pesca attiva va intesa quella dove il pescatore manovra l’attrezzo durante il
+
 procedimento di cattura.
 3 Con pesca in battuta va inteso il fatto di cacciare volontariamente il pesce in dire-
 
@@ -200,6 +204,7 @@ due tipi di bedina: la bedina vera e propria e la paranza.
 
 loro sommità.
 7 Il guadino o guadino a mano è una rete a forma di tasca, munito di un manico e
+
 montato su un quadro rigido.
 
 3
@@ -260,6 +265,7 @@ Lenze
 una pesca attiva.
 2 La lenza galleggiante è una lenza munita di un galleggiante fisso.
 3 La lenza da fondo è una lenza con piombini munita di un galleggiante scorrevole o
+
 senza galleggiante.
 4 La moschetta («Hegene») è una lenza da fondo con piombini senza galleggiante,
 
@@ -306,8 +312,7 @@ lacci;
 
 e)
 
-prodotti chimici oppure mezzi ottici o acustici che servono ad attirare i
-pesci;
+prodotti chimici oppure mezzi ottici o acustici che servono ad attirare i pesci;
 
 f)
 
@@ -319,9 +324,9 @@ Art. 14
 
 Apparecchi vietati
 
-Sui natanti utilizzati per la pesca con la paranza o con la bedina oppure su un
-natante che partecipa a detta pesca è vietata la detenzione di apparecchi di sondaggio
-a onde o sonar che consentono di rivelare la presenza di pesci.
+Sui natanti utilizzati per la pesca con la paranza o con la bedina oppure su un natante
+che partecipa a detta pesca è vietata la detenzione di apparecchi di sondaggio a onde
+o sonar che consentono di rivelare la presenza di pesci.
 Art. 15
 
 Pesca in battuta
@@ -359,15 +364,20 @@ per i bertovelli, le maglie quadrate, rettangolari o esagonali.
 
 Pesca
 
-2 Le maglie devono essere misurate su reti precedentemente bagnate mediante permanenza in acqua. Per procedere alla misurazione occorre tendere, nel senso della
-lunghezza, una maglia della rete, senza tuttavia tirarla: si misura la distanza fra due
-nodi in diagonale; la misurazione va ripetuta per le quattro maglie contigue. Il risultato di ognuna delle cinque misurazioni viene poi diviso per due. Tutta l’operazione
-va ripetuta su un’altra parte della rete. La media delle dieci misure così ottenute dà
-la dimensione delle maglie della rete.
+2 Le
+
+maglie devono essere misurate su reti precedentemente bagnate mediante
+permanenza in acqua. Per procedere alla misurazione occorre tendere, nel senso
+della lunghezza, una maglia della rete, senza tuttavia tirarla: si misura la distanza fra
+due nodi in diagonale; la misurazione va ripetuta per le quattro maglie contigue. Il
+risultato di ognuna delle cinque misurazioni viene poi diviso per due. Tutta
+l’operazione va ripetuta su un’altra parte della rete. La media delle dieci misure così
+ottenute dà la dimensione delle maglie della rete.
+
 3 Per determinare le dimensioni delle maglie dei bertovelli, occorre misurare la
+
 distanza più corta fra due lati paralleli della maglia, senza tenere conto dello spessore del filo. La misurazione viene ripetuta su nove maglie contigue: la media delle
 dieci misure così ottenute dà la dimensione delle maglie del bertovello.
-
 Art. 18
 
 1 – Reti
@@ -378,8 +388,8 @@ a) in generale
 
 vietato trainarle.
 2 Il sacco della bedina può essere tirato nella barca soltanto dopo aver lasciato
-fuggire i pesci in grado di attraversare le maglie.
 
+fuggire i pesci in grado di attraversare le maglie.
 Art. 19
 
 b) bedina vera e propri
@@ -468,9 +478,8 @@ autorizzata a partire dalle ore 17 e la levata deve avvenire entro le ore 10;
 
 d)
 
-l’intervallo tra la superficie dell’acqua e il bordo superiore dev’essere di
-almeno 3 m. Tuttavia, dal 1° febbraio al 31 maggio, l’intervallo può essere
-di almeno 2 m per le reti in monofilo;
+l’intervallo tra la superficie dell’acqua e il bordo superiore dev’essere di almeno 3 m. Tuttavia, dal 1° febbraio al 31 maggio, l’intervallo può essere di
+almeno 2 m per le reti in monofilo;
 
 e)
 
@@ -548,13 +557,11 @@ Art. 24
 Piccola rete:
 a) in generale
 
-1 La piccola rete
-
-è a intreccio semplice. Non deve
-lunghezza e 2 m di altezza.
+1 La piccola rete è a intreccio semplice. Non deve
 
 misurare più di 100 m di
 
+lunghezza e 2 m di altezza.
 2 L’impiego della piccola rete è sottoposto alle seguenti restrizioni:
 
 a)
@@ -571,12 +578,10 @@ nelle acque ginevrine diverse da quelle di Céligny, queste reti possono essere 
 
 d)
 
-l’intervallo tra la superficie dell’acqua e il bordo superiore dev’essere di
-almeno 3 m. Tuttavia, dal 1° febbraio al 30 settembre, questo intervallo può
+l’intervallo tra la superficie dell’acqua e il bordo superiore dev’essere di almeno 3 m. Tuttavia, dal 1° febbraio al 30 settembre, questo intervallo può
 essere inferiore a 2 m per le reti da posa, a condizione che siano posate al
-più presto un’ora prima del tramonto e ritirate al più tardi un’ora dopo
-l’alba. Questa deroga non si applica né nei porti né entro un raggio di 50 m
-dalla loro entrata.
+più presto un’ora prima del tramonto e ritirate al più tardi un’ora dopo l’alba.
+Questa deroga non si applica né nei porti né entro un raggio di 50 m dalla loro entrata.
 
 Art. 25
 
@@ -587,8 +592,10 @@ b) piccola rete a maglie inferiori a 32 mm
 Soltanto 6 reti possono avere maglie inferiori a 26 mm. Una rete di 100 m di
 lunghezza può essere sostituita da 2 reti di una lunghezza massima di 50 m.
 2 È vietato a un pescatore avere simultaneamente sul suo natante trote, salmerini,
+
 temoli, coregoni e lucci e piccole reti di maglie comprese tra 28 e 31,9 mm.
 3 L’impiego di piccole reti a maglie inferiori a 32 mm è sottoposto alle seguenti
+
 restrizioni:
 
 8
@@ -620,9 +627,9 @@ Art. 26
 
 c) piccola rete di almeno 32 mm di maglia
 
-1 Al posto e in vece dei tramagli di fondo di cui all’articolo 23, il pescatore può uti-
+1 Al posto e in vece dei tramagli di fondo di cui all’articolo 23, il pescatore può
 
-lizzare un numero massimo di 30 piccole reti di fondo aventi maglie di almeno
+utilizzare un numero massimo di 30 piccole reti di fondo aventi maglie di almeno
 32 mm. Solamente 15 di queste reti possono essere utilizzate a oltre 45 m di profondità.
 2 Le restrizioni di utilizzazione dei tramagli di fondo di cui all’articolo 23 capover-
 
@@ -636,16 +643,15 @@ d) piccola rete flottante da 32 a 39,9 mm di maglia
 39,9 mm. Il numero delle reti è incluso nel contingente di 30 piccole reti fisse di cui
 all’articolo 26 capoverso 1.
 2 L’impiego delle piccole reti flottanti a maglie da 32 a 39,9 mm è sottoposto alle
-seguenti restrizioni:
 
+seguenti restrizioni:
 a)
 
 è vietato durante il periodo di protezione dei salmonidi;
 
 b)
 
-le reti possono essere tese soltanto nelle zone del lago la cui profondità è
-superiore a 35 m. Devono essere tese almeno a 8 m sotto la superficie
+le reti possono essere tese soltanto nelle zone del lago la cui profondità è superiore a 35 m. Devono essere tese almeno a 8 m sotto la superficie
 dell’acqua e almeno a 10 m sopra il fondo del lago.
 
 Art. 28
@@ -656,6 +662,7 @@ Rete a tramaglio per la pesca della bottatrice
 
 le sue maglie non devono essere inferiori a 23 mm.
 2 È possibile utilizzare 8 tramagli al massimo. L’accoppiamento in lunghezza è
+
 limitato a 4 reti.
 3 Le reti a tramaglio possono essere utilizzate:
 
@@ -674,7 +681,6 @@ tramaglio avranno un’altezza massima di 1 m e una maglia di soli 23 mm.
 9
 
 0.923.211
-
 Art. 29
 
 Pesca
@@ -683,6 +689,7 @@ Rete da ghiozzi
 
 1 La rete da ghiozzi deve avere maglie da 12 a 16 mm.
 2 È consentito utilizzare al massimo 5 reti da ghiozzi di una lunghezza massima di
+
 100 m e di un’altezza massima di 2 m; ogni rete di 100 m può essere sostituita da
 due reti da due reti di 50 m.
 3 L’impiego della rete da ghiozzi è sottoposto alle seguenti restrizioni:
@@ -706,14 +713,15 @@ Assemblaggio di reti
 
 1 È vietato assemblare reti nel senso dell’altezza.
 2 È vietato a due pescatori riunire i loro complessi di reti. I complessi di tramagli
-possono tuttavia essere riuniti a condizione d’essere distanziati di almeno 10 m.
 
+possono tuttavia essere riuniti a condizione d’essere distanziati di almeno 10 m.
 Art. 31
 
 2 – Trappole
 Bertovello per pesci
 
 1 Il bertovello per pesci deve avere delle maglie di almeno 23 mm. Il volume del
+
 bertovello non deve eccedere 4 m3, dispositivo d’entrata compreso.
 2 È consentito utilizzare al massimo 6 bertovelli per pesci.
 3 L’impiego del bertovello è sottoposto alle seguenti restrizioni:
@@ -745,15 +753,15 @@ Art. 33
 Fili flottanti e fissi (palamiti)
 
 1 I fili flottanti o fissi (palamiti) devono avere una lunghezza massima di 50 m e
+
 comportare al massimo 25 ami; gli ami devono avere un’apertura di almeno 10 mm.
+2 L’impiego dei fili flottanti o dei palamiti è sottoposto alle seguenti restrizioni:
 
 10
 
 Nel Lago Lemano – Regolamento d’applicazione
 
 0.923.211
-
-2 L’impiego dei fili flottanti o dei palamiti è sottoposto alle seguenti restrizioni:
 
 a)
 
@@ -776,8 +784,10 @@ Segnalazione degli attrezzi da pesca professionali
 segno galleggiante che permette di identificare in modo leggibile il titolare del
 permesso di pesca.
 2 I contrassegni di segnalazione devono essere legati a un attrezzo da pesca, fatta
+
 eccezione per quelli concernenti il tramaglio flottante ancorato e la rete per trote.
 3 I tramagli devono essere segnalati mettendo a un’estremità un guidone nero largo
+
 almeno 0,40 m e alto almeno 0,70 m, ad almeno 1,40 m sopra il pelo dell’acqua, e
 all’altra estremità una luce ordinaria bianca fissa.
 4 Le reti per trote devono essere segnalate a ogni estremità:
@@ -792,9 +802,8 @@ con un galleggiante sormontato da un guidone giallo. Il guidone dev’essere
 collocato sull’asse della rete a una distanza compresa fra 5 e 10 m dalla luce
 fissa. Dev’essere largo almeno 0,40 m e alto almeno 0,70 m; il suo bordo
 superiore deve trovarsi ad almeno 1,40 m sopra il pelo dell’acqua ed essere
-teso perpendicolarmente all’asta. I galleggianti possono essere lasciati al
-loro posto durante la giornata, ma il guidone giallo deve essere lasciato a
-guisa di segnale.
+teso perpendicolarmente all’asta. I galleggianti possono essere lasciati al loro posto durante la giornata, ma il guidone giallo deve essere lasciato a guisa
+di segnale.
 
 5 Le reti da posa devono essere segnalati mediante i seguenti dispositivi:
 
@@ -803,36 +812,39 @@ a)
 le piccole reti devono essere segnalate mettendo a ognuna delle estremità un
 galleggiante rosso dal lato riva e un galleggiante nero dal lato lago, ad almeno 30 cm sopra il pelo dell’acqua. Nelle acque ginevrine diverse da quelle di
 Céligny, il galleggiante rosso dev’essere collocato verso la riva destra e il
-galleggiante nero verso la riva sinistra. Nelle zone profonde del lago, le
-autorità competenti di ogni Stato potranno approntare una segnalazione
+galleggiante nero verso la riva sinistra. Nelle zone profonde del lago, le autorità competenti di ogni Stato potranno approntare una segnalazione
 particolare consistente nel sostituire i due galleggianti con un solo galleggiante rosso e nero lato terra, per la tesa di una sola rete;
 
 b)
 
-le reti di oltre 2 m di altezza devono essere segnalate a ognuna delle estremità da un galleggiante sormontato da un guidone di 0,30 m di lato, rosso
-dal lato terra e nero dal lato lago, fissato a 0,30 m sopra il pelo dell’acqua.
-Nelle acque ginevrine diverse da quelle di Céligny, il guidone rosso
-dev’essere collocato verso la riva destra e il guidone nero verso la riva
-sinistra. A ovest della linea collegante il campanile della chiesa d’Yvoire
-alla punta di Promenthoux, i suddetti galleggianti potranno essere sostituiti
-da una sola bandiera rossa di 1 m di lato, fissata a 1,40 m sopra il pelo
-dell’acqua. Nelle zone profonde del lago, le autorità competenti di ogni
-Stato potranno approntare una segnalazione particolare consistente nel
+le reti di oltre 2 m di altezza devono essere segnalate a ognuna delle estremità da un galleggiante sormontato da un guidone di 0,30 m di lato, rosso dal
+lato terra e nero dal lato lago, fissato a 0,30 m sopra il pelo dell’acqua. Nelle
+acque ginevrine diverse da quelle di Céligny, il guidone rosso dev’essere
+collocato verso la riva destra e il guidone nero verso la riva
+sinistra. A ovest della linea collegante il campanile della chiesa d’Yvoire alla punta di Promenthoux, i suddetti galleggianti potranno essere sostituiti da
+una sola bandiera rossa di 1 m di lato, fissata a 1,40 m sopra il pelo
+dell’acqua. Nelle zone profonde del lago, le autorità competenti di ogni Stato
+potranno approntare una segnalazione particolare consistente nel sostituire i
+suddetti dispositivi con un solo galleggiante rosso e nero lato terra, per la tesa di una sola rete;
 11
 
 0.923.211
 
 Pesca
 
-sostituire i suddetti dispositivi con un solo galleggiante rosso e nero lato terra, per la tesa di una sola rete;
 6 Il bertovello per pesci dev’essere segnalato con un galleggiante bianco sormontato
+
 da un guidone bianco collocato ad almeno 0,30 m sopra il pelo dell’acqua. Tuttavia,
 nei porti, le autorità competenti di ogni Stato potranno approntare dispositivi particolari per facilitare la navigazione.
-7 Il bertovello per gamberi dev’essere segnalato con un galleggiante bianco
+7 Il
+
+bertovello per gamberi dev’essere segnalato con un galleggiante bianco
 sormontato da un guidone giallo collocato ad almeno 0,30 m sopra il pelo
 dell’acqua. Tuttavia, le serie di 6 casse possono essere segnalate con un unico
 segnale.
+
 8 I fili flottanti o fissi (palamiti) devono essere segnalati a ognuna delle estremità da
+
 una bandiera bianconera.
 
 Capitolo V
@@ -863,9 +875,12 @@ giante, lenza da lancio, lenza da posa, lenza da fondo o moschetta («Hegene»).
 provvista di più di sei ami articolati.
 L’amo deve avere una lunghezza massima di 15 mm tra la punta e il gambo, indipendentemente dal numero di punte.
 
-3 L’uso delle lenze di cui al capoverso 1 è autorizzato soltanto dalla riva del lago o
+3 L’uso delle lenze di cui al capoverso 1 è autorizzato soltanto dalla
+
+riva del lago o
 da un natante fermo. Quest’ultimo non dev’essere ormeggiato a un contrassegno
 segnalante un attrezzo da pesca professionale.
+
 4 L’uso della moschetta («Hegene») è vietato dal 1° al 25 maggio.
 
 Art. 37
@@ -875,6 +890,9 @@ Bottiglie per pesci da esca o acchiappamosche
 1 È consentito utilizzare al massimo 2 bottiglie per pesci da esca o acchiappamosche;
 
 la loro capacità unitaria non deve superare i 3 litri.
+2 La bottiglia per pesci da esca può essere utilizzata soltanto per la cattura di esche
+
+per uso personale.
 
 12
 
@@ -882,9 +900,6 @@ la loro capacità unitaria non deve superare i 3 litri.
 
 Nel Lago Lemano – Regolamento d’applicazione
 
-2 La bottiglia per pesci da esca può essere utilizzata soltanto per la cattura di esche
-
-per uso personale.
 Art. 38
 
 Guadino
@@ -965,6 +980,10 @@ pesce persico (Perca fluviatilis)
 
 o la coda del pesce catturato prima di essere arrivato al proprio domicilio o, per il
 pescatore professionista, alla propria capanna da pesca.
+4 Ogni pesce persico catturato con la lenza dai titolari di un permesso di pesca
+
+amatoriale deve essere serbato e non può in alcun caso essere rimesso nell’acqua,
+nemmeno se la sua lunghezza è inferiore a 15 cm.
 
 13
 
@@ -972,10 +991,8 @@ pescatore professionista, alla propria capanna da pesca.
 
 Pesca
 
-4 Ogni pesce persico catturato con la lenza dai titolari di un permesso di pesca
-amatoriale deve essere serbato e non può in alcun caso essere rimesso nell’acqua,
-nemmeno se la sua lunghezza è inferiore a 15 cm.
 5 Fatte salve le disposizioni del precedente capoverso, i pesci che non raggiungono
+
 la lunghezza minima devono essere immediatamente e accuratamente rimessi in
 acqua.
 6 La pesca del gambero di fiume (Austropotamobius pallipes e Astacus astacus) è
@@ -987,8 +1004,9 @@ Periodi di protezione
 
 1
 
-La pesca dei pesci delle specie elencate in seguito è vietata durante i periodi
-seguenti:
+La pesca dei pesci delle specie elencate in seguito è vietata durante i periodi seguenti:
+a)
+
 salmonidi: trota (Salmo trutta)
 salmerino alpino
 (Salvelinus alpinus)
@@ -996,6 +1014,8 @@ e coregone (Coregonus sp.)
 
 dal 1° gennaio al 20 gennaio 2001
 dal 22 ottobre 2001 al 19 gennaio 2002
+
+b)
 
 temolo (Thymallus thymallus)
 
@@ -1013,10 +1033,6 @@ pesce persico (Perca fluviatilis)
 
 dal 1° maggio al 25 maggio
 
-a)
-
-b)
-
 dal 21 ottobre 2002 al 18 gennaio 2003
 dal 20 ottobre 2003 al 17 gennaio 2004
 dal 18 ottobre 2004 al 15 gennaio 2005
@@ -1024,13 +1040,15 @@ dal 17 ottobre al 31 dicembre 2005
 
 2 Le reti destinate a catturare i salmonidi possono essere levate anche il primo giorno
 
-del periodo di protezione dei salmonidi. I salmonidi catturati possono essere portati
-a terra.
+del periodo di protezione dei salmonidi. I salmonidi catturati possono essere portati a
+terra.
 3 Le reti e i bertovelli destinati a catturare il pesce persico possono essere levati fino
+
 al 1° maggio alle ore 12; possono essere tesi e posati senza essere levati a partire dal
 25 maggio alle ore 12.
-4 I pesci catturati durante il periodo in cui sono protetti, devono essere immediatamente e accuratamente rimessi in acqua.
+4 I pesci catturati durante il periodo in cui sono protetti, devono essere immediata-
 
+mente e accuratamente rimessi in acqua.
 Art. 43
 
 Numero massimo di catture
@@ -1064,7 +1082,8 @@ Art. 44
 
 Esche
 
-È vietato utilizzare come esche:
+1 È vietato utilizzare come esche:
+
 a)
 
 pesci appartenenti alle specie di cui all’articolo 42 capoverso 1;
@@ -1081,6 +1100,12 @@ d)
 
 uova di pesce o loro imitazioni.
 
+2 L’utilizzazione di pesci da esca vivi è autorizzata per la pesca dalla riva del lago o
+
+da un natante non azionato appositamente e solo qualora vengano impiegati un filo
+fisso (palamito) o una lenza galleggiante, da posa o da fondo, ad eccezione della
+moschetta («Hegene»). In caso di pesca con la lenza, i pesci da esca vivi possono
+essere attaccati soltanto per la bocca.3
 Art. 45
 
 Zone e perimetri di protezione
@@ -1093,8 +1118,8 @@ b) imbocchi
 
 Per la Svizzera
 1 Durante tutto l’anno, qualsiasi pesca con reti, bertovelli per pesci, tirlindane, fili
-fissi (palamiti) e fili flottanti è vietata:
 
+fissi (palamiti) e fili flottanti è vietata:
 a)
 
 a meno di 100 m di raggio dall’estremità dei moli del canale Stockalper, del
@@ -1112,10 +1137,12 @@ a meno di 50 m di raggio dall’imbocco del Vieux-Rhône.
 2 Durante il periodo di protezione dei salmonidi, qualsiasi pesca con reti, bertovelli
 
 per pesci, tirlindane, fili fissi (palamiti) e fili flottanti è vietata:
+
+3
+
 a)
 
-a meno di 300 m di raggio dall’imbocco del canale Stockalper, del Gran
-Canal, dell’Eau Froide, della Morges, de Le Boiron di Morges e della
+a meno di 300 m di raggio dall’imbocco del canale Stockalper, del Gran Canal, dell’Eau Froide, della Morges, de Le Boiron di Morges e della
 Dullive;
 
 b)
@@ -1125,6 +1152,14 @@ Montreux, Ognonnaz (Vevey-La Tour), Salenche (Saint-Saphorin), Lutrive,
 Paudèze, Vuachère, Chamberonne, Asse (Nyon), Le Boiron di Nyon, Nant
 di Pry, Brassu, Nant di Braille e Hermance, Veraye (Veytaux), Baye di Clarens, Veveyse e Forestay (Rivaz). Tuttavia, nei perimetri della Veraye, della
 Baye di Clarens, della Veveyse e del Forestay l’uso del bertovello è autorizzato.
+
+Introdotto dalla mod. del 15 ott. 2003 (RU 2004 2597).
+
+15
+
+0.923.211
+
+Pesca
 
 Per la Francia
 3 Qualsiasi pesca con attrezzi diversi dalle lenze è vietata:
@@ -1137,15 +1172,9 @@ b)
 
 durante la chiusura della pesca delle trote, in una zona di 100 m attorno
 all’imbocco dell’Hermance, della Morge, del Pamphiot, del Foron, del
-
-15
-
-0.923.211
-
-Pesca
-
 Redon e del Vion. I limiti di queste zone di protezione sono indicati da cippi
 o da contrassegni collocati sulla riva.
+
 Art. 47
 
 c) zone dei salmerini
@@ -1159,12 +1188,13 @@ per la cattura dei pesci persici è autorizzata dal giorno della chiusura della 
 salmonidi al 30 ottobre incluso.
 3 I limiti di queste zone dei salmerini sono fissati come segue:
 
+16
+
 a)
 
 zona dei salmerini di Saint-Gingolph
 limite est:
-linea perpendicolare alla riva passante per la villa
-Eugénie;
+linea perpendicolare alla riva passante per la villa Eugénie;
 limite sud:
 riva del lago;
 limite ovest:
@@ -1205,33 +1235,31 @@ linea collegante l’isola di Salagnon a Clarens
 all’edificio del Forum, ossia l’angolo sud-ovest della
 place du Marché a Montreux.
 
+Nel Lago Lemano – Regolamento d’applicazione
+
 d)
+
+0.923.211
 
 zona dei salmerini di Meillerie, costituita su 1000 m di larghezza a partire
 dalla riva da due settori, denominati uno Locum e l’altro Meillerie
 settore di Locum (cave di pietra):
 limite est:
-normale alla quota passante all’appiombo del sottopassaggio della ferrovia fra i cippi ettometrici 1 e 2
-
-16
-
-Nel Lago Lemano – Regolamento d’applicazione
-
-limite ovest:
-
-0.923.211
-
-della strada nazionale, a ovest di Locum
+normale alla quota passante all’appiombo del sottopassaggio della ferrovia fra i cippi ettometrici 1 e 2 della
+strada nazionale, a ovest di Locum
 (punto segnalato);
+limite ovest:
 appiombo del contrassegno a est del passaggio a livello
 (strada ferrovia) fra Locum e Meillerie.
-
 settore di Meillerie (cave di pietra):
 limite est:
 appiombo della roccia a picco del Baleyron e della
 roccia contrassegnata sulla riva del lago;
 limite ovest:
-appiombo dell’opera sulla ferrovia precedente la galleria di Meillerie e di una roccia, parimenti contrassegnata sulla riva del lago.
+appiombo dell’opera sulla ferrovia precedente la galleria
+di Meillerie e di una roccia, parimenti contrassegnata
+sulla riva del lago.
+
 e)
 
 zona dei salmerini della Dranse
@@ -1252,14 +1280,19 @@ la riva del lago e l’imbocco della Dranse.
 
 f)
 
-zona dei salmerini di Ripaille costituita su 1000 m di larghezza a partire
-dalla riva
+zona dei salmerini di Ripaille costituita su 1000 m di larghezza a partire dalla riva
 limite est:
 normale alla quota in località La Rivière
 (punto segnalato);
 limite ovest:
 normale alla quota in località Fin du Bois
 (punto segnalato).
+
+17
+
+0.923.211
+
+Pesca
 
 Capitolo VII
 Altre limitazioni
@@ -1268,16 +1301,15 @@ Art. 48
 Orario di pesca
 a) pesca professionale
 
-1 La pesca professionale è aperta dalle 3 alle 22 tutto l’anno (ora estiva, ora invernale).
-2 È vietato tendere, posare, ritirare, ristagnare o lasciare sul posto le reti e i bertovelli al di fuori di queste ore.
+1 La pesca professionale è aperta dalle 3 alle 22 tutto l’anno (ora estiva, ora inverna-
 
-17
+le).
+2 È vietato tendere, posare, ritirare,
 
-0.923.211
+ristagnare o lasciare sul posto le reti e i bertovel-
 
+li al di fuori di queste ore.
 Art. 49
-
-Pesca
 
 b) pesca amatoriale
 
@@ -1303,10 +1335,9 @@ bile, sul modulo ufficiale delle statistiche, il peso e, per ogni specie interes
 numero dei pesci catturati.
 2 I pescatori professionisti sono tenuti a restituire il proprio modulo delle statistiche
 nei 5 giorni seguenti la fine di ogni mese.
-3 Ciascuno
+3 Ciascuno Stato può fissare prescrizioni complementari per quanto riguarda la pesca
 
-Stato può fissare prescrizioni complementari per quanto riguarda la
-pesca professionale.
+professionale.
 Art. 52
 
 Pesca amatoriale
@@ -1315,23 +1346,29 @@ Pesca amatoriale
 
 controllo.
 2 È tenuto a iscrivere con inchiostro indelebile, per ciascuna specie, il numero e il
+
 peso dei pesci catturati, conformemente alle istruzioni figuranti nell’agenda.
 3 L’agenda di controllo dev’essere restituita ai Servizi della pesca competenti:
 
 a)
 
+18
+
 dai titolari dell’autorizzazione alla ripresa dell’autorizzazione, ma al più
 tardi il 30 aprile dell’anno seguente;
 
+Nel Lago Lemano – Regolamento d’applicazione
+
 b)
+
+0.923.211
 
 dai titolari di autorizzazioni mensili o giornaliere al più tardi 8 giorni dopo
 che è spirata la validità di questa autorizzazione.
 
-4 Ciascuno
+4 Ciascuno Stato può fissare prescrizioni complementari per quanto riguarda la pesca
 
-Stato può fissare prescrizioni complementari per quanto riguarda la
-pesca amatoriale.
+amatoriale.
 Art. 53
 
 Ripopolamento
@@ -1340,14 +1377,8 @@ Ripopolamento
 
 fauna ittica ottimale. Tali operazioni vanno effettuate allo scopo di assicurare una
 gestione razionale del patrimonio ittico rispettando gli equilibri biologici.
-
-18
-
-Nel Lago Lemano – Regolamento d’applicazione
-
-0.923.211
-
 2 I pesci utilizzati a tale scopo devono provenire da riproduttori autoctoni; almeno
+
 l’80 per cento delle uova raccolte da riproduttori del lago devono essere utilizzate
 per il ripopolamento del lago o dei suoi affluenti.
 3 Gli obiettivi del piano di ripopolamento annuale sono i seguenti:
@@ -1372,6 +1403,7 @@ trota di lago:
 
 Ciascuno Stato partecipa in modo uguale alla realizzazione di questi obiettivi.
 4 Il ripopolamento dei salmerini e delle trote di lago può essere effettuato anche con
+
 preestivali, tenendo tuttavia conto che un estivale corrisponde a due preestivali.
 Sono considerati estivali i pesci immessi a partire dal 1° luglio o quelli la cui
 lunghezza è pari o superiore a 5 cm.
@@ -1399,31 +1431,32 @@ gestione razionale del patrimonio ittico.
 le, derogare al presente regolamento.
 3 In deroga alle disposizioni dell’articolo 42, ciascuno Stato può aprire la pesca dei
 
-riproduttori in vista della raccolta delle loro uova per adempiere gli obiettivi di ripopolamento definiti dalla Commissione Consultiva.
+riproduttori in vista della raccolta delle loro uova per adempiere gli obiettivi di
+ripopolamento definiti dalla Commissione Consultiva.
+
+19
+
+0.923.211
 Art. 55
+
+Pesca
 
 Principio della gestione mirata del pesce persico
 
-Le autorità competenti valutano l’importanza delle popolazioni di pesci persici nonché l’età e la crescita di tali pesci. Sulla base di tale valutazione possono prendere,
-di comune accordo, misure intese a limitare l’intensità della pesca del pesce persico,
-in particolare aumentando la lunghezza minima che ne permette la cattura.
+Le autorità competenti valutano l’importanza delle popolazioni di pesci persici
+nonché l’età e la crescita di tali pesci. Sulla base di tale valutazione possono prendere, di comune accordo, misure intese a limitare l’intensità della pesca del pesce
+persico, in particolare aumentando la lunghezza minima che ne permette la cattura.
 Art. 56
 
 Trasporto dei gamberi vivi
 
-1 Il trasporto dei gamberi vivi fuori del piano d’acqua, in vista della loro commer-
+1 Il trasporto dei gamberi vivi fuori del piano d’acqua, in vista della loro commercia-
 
-cializzazione, è autorizzato soltanto per la pesca professionale. È oggetto di un’autorizzazione individuale rilasciata dalle autorità competenti.
-2 I gamberi vivi devono essere commercializzati attraverso un intermediario che pre-
+lizzazione, è autorizzato soltanto per la pesca professionale. È oggetto di un’autorizzazione individuale rilasciata dalle autorità competenti.
+2 I gamberi vivi devono essere commercializzati attraverso un intermediario che
 
-senti tutte le garanzie necessarie contro la loro propagazione e a determinate condi19
-
-0.923.211
-
-Pesca
-
-zioni. Dette condizioni saranno emesse di comune accordo dalle autorità competenti,
-che potranno fissare regole differenti applicabili in ciascuno degli Stati.
+presenti tutte le garanzie necessarie contro la loro propagazione e a determinate
+condizioni. Dette condizioni saranno emesse di comune accordo dalle autorità competenti, che potranno fissare regole differenti applicabili in ciascuno degli Stati.
 Art. 57
 
 Disposizioni regolamentari proprie di ciascuno Stato
@@ -1434,9 +1467,9 @@ Art. 58
 
 Clausola abrogatoria
 
-Il presente Regolamento d’applicazione abroga quello del 17 marzo 19953.
+Il presente Regolamento d’applicazione abroga quello del 17 marzo 19954.
 
-3
+4
 
 20
 
@@ -1445,7 +1478,6 @@ Il presente Regolamento d’applicazione abroga quello del 17 marzo 19953.
 Nel Lago Lemano – Regolamento d’applicazione
 
 0.923.211
-
 Allegato 1
 
 Lista dei pesci e dei gamberi presenti nel lago Lemano
