@@ -4,8 +4,8 @@ sr: "0.631.256.934.952"
 eli: "https://fedlex.data.admin.ch/eli/cc/49/1003_1028_"
 title: "Lodo del 1<sup>o</sup> dicembre 1933 concernente l'importazione in Svizzera dei prodotti delle zone franche dell'Alta Savoia e del Paese di Gex"
 lang: "it"
-version: "1933-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/49/1003_1028_/19331201/it/xml/fedlex-data-admin-ch-eli-cc-49-1003_1028_-19331201-it-xml-5.xml"
+version: "1962-03-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/49/1003_1028_/19620323/it/xml/fedlex-data-admin-ch-eli-cc-49-1003_1028_-19620323-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -17,9 +17,7 @@ Traduzione[^1]
 
 Lodo<sup>[^2]</sup><br>concernente l’importazione in Svizzera<br>dei prodotti delle zone franche<br>dell’Alta Savoia e del Paese di Gex
 
-del 1° dicembre 1933
-
-(Stato 1° dicembre 1933)
+del 1° dicembre 1933 (Stato 23 marzo 1962)
 
 I
 
@@ -225,8 +223,8 @@ stabiliscono il Regolamento[^12] e l’Annesso qui uniti concernenti le importaz
 
 Fatto e firmato il 1° dicembre 1933, in tre esemplari, due dei quali saranno trasmessi rispettivamente al Governo francese e al Governo svizzero.
 
-|  | Osten Undén<br>John Baldwin<br>J. Lopez Olivan<br>Staffan Söderblom |
-|---|---|
+| Osten Undén<br>John Baldwin<br>J. Lopez Olivan<br>Staffan Söderblom |
+|---|
 
 [^1]: Il testo originale è pubblicato sotto lo stesso numero nell’ediz. franc. della presente Raccolta.
 [^2]: Il Tribunale arbitrale che ha pronunciato questo lodo era stato istituito, su proposta della Svizzera davanti alla Corte Permanente di Giustizia Internazionale, per regolare gli scambi fra le zone franche e la Svizzera. Vedi qui appresso la dichiarazione dell’agente del Governo svizzero.
