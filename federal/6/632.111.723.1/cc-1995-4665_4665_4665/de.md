@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665"
 title: "Verordnung vom 26. Oktober 1995 über die Ausfuhrbeitragsansätze für landwirtschaftliche Grundstoffe"
 lang: "de"
-version: "2000-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665/20001001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4665_4665_4665-20001001-de-pdf-a.pdf"
+version: "2001-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4665_4665_4665-20010101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ für landwirtschaftliche Grundstoffe
 
 632.111.723.1
 
-vom 26. Oktober 1995 (Stand am 19. September 2000)
+vom 26. Oktober 1995 (Stand am 21. November 2000)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf Artikel 3 der Verordnung vom 18. Oktober 19951 über die Ausfuhrbeiträge für Erzeugnisse aus Landwirtschaftsprodukten,
@@ -37,9 +37,9 @@ ex
 2010/2090
 3020
 
-015.60
-028.70b
-252.10b
+010.80
+029.60b
+260.80b
 
 ex 0402.1000
 ex
@@ -53,12 +53,12 @@ ex
 ex
 9110/9910
 
-275.10
-371.70
-347.50c
-590.20
-128.70
-120.30c
+221.50
+348.50
+316.10c
+623.40
+120.60
+109.40c
 
 ex 0405.1011/1019
 ex
@@ -72,14 +72,9 @@ ex
 
 0408.1110/1190
 1910/1990
-9110/9190
-ex
-9910/9990
 
 215.15
-082.95
-156.73
-043.23
+082.95d
 
 ex
 
@@ -89,19 +84,25 @@ Ansatz je 100 kg
 Eigengewicht
 Fr.
 
+0408.9110/9190
+9910/9990
+
+156.73
+043.23
+
 1101.0029
 
-111.70d
+103.30
 
 1102.1029
 
-111.70d
+103.30
 
 1103.1199
 1919
 
-111.70d
-111.70d
+103.30
+103.30
 
 ex 1104.1919
 ex
@@ -111,10 +112,10 @@ ex
 ex
 3089
 
-111.70d
-111.70d
-95.40e
-65.30f
+103.30
+103.30
+94.30e
+64.80f
 
 1701.1100
 1200
@@ -124,13 +125,7 @@ ex
 040.40
 040.20
 
-1702.1100/1900
-1100/1900
-2010
-
-014.65
-15.95g
-18.89
+ex
 
 ex
 
@@ -138,15 +133,25 @@ AS 1995 4665
 1
 SR 632.111.723
 2
-Fassung gemäss Ziff. I der V des EFD vom 8. Sept. 2000 (AS 2000 2227).
+Fassung gemäss Ziff. I der V des EFD vom 24. Okt. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2669).
 
 1
 
 632.111.723.1
 
+Schweizerischer Zolltarif
+
 Zolltarifnummer a
 
-1702.2020
+Ansatz je 100 kg
+Eigengewicht
+Fr.
+
+1702.1100/1900
+1100/1900
+2010
+2020
 3029
 3032
 3038
@@ -156,7 +161,6 @@ Zolltarifnummer a
 4021
 4029
 6010
-6021
 a.
 b.
 c.
@@ -165,14 +169,9 @@ e.
 f.
 g.
 
-Schweizerischer Zolltarif
-
-Ansatz je 100 kg
-Eigengewicht
-Fr.
-
-Zolltarifnummer
-
+14.65
+15.95g
+18.89
 —.—
 
 15.40
@@ -184,19 +183,22 @@ Zolltarifnummer
 53.55
 27.01
 18.89
-53.55
+
+Zolltarifnummer
 
 Ansatz je 100 kg
 Eigengewicht
 Fr.
 
-1702.6028
+1702.6021
+6028
 9019
 9029
 9031
 9032
 9039
 
+53.55
 11.—
 40.40
 18.89
@@ -222,7 +224,10 @@ ex 0401.2010/2090
 ex 0401.3020
 0–.—
 Bei Importverzicht
-Ansatz gültig ab 1. November 2000: Fr. 100.70
+Zur Herstellung von Mayonnaise,
+1.05
+Salatsaucen oder ähnlichen Produkten
+im Sinne der Art. 114 – 117 der Lebensmittelverordnung (SR 817.02)
 Für Waren der Tarif-Nr. 1904.10
 Für andere Waren der Kap. 15-22
 In Sirupform
