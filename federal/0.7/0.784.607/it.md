@@ -4,8 +4,8 @@ sr: "0.784.607"
 eli: "https://fedlex.data.admin.ch/eli/cc/1989/1926_1926_1926"
 title: "Convenzione del 3 settembre 1976 istitutiva dell'Organizzazione internazionale per le telecomunicazioni mobili via satellite (con Acc. operativo e All.)"
 lang: "it"
-version: "1994-12-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/1926_1926_1926/19941209/it/pdf-a/fedlex-data-admin-ch-eli-cc-1989-1926_1926_1926-19941209-it-pdf-a.pdf"
+version: "1997-06-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/1926_1926_1926/19970626/it/pdf-a/fedlex-data-admin-ch-eli-cc-1989-1926_1926_1926-19970626-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,10 +14,11 @@ Traduzione1
 0.784.607
 
 Convenzione istitutiva
-dell’Organizzazione internazionale per le telecomunicazioni
-mobili via satellite (Inmarsat)2
+dell’Organizzazione internazionale
+per le telecomunicazioni marittime via satellite
+(INMARSAT)
 Conclusa a Londra il 3 settembre 1976
-Approvata dall’Assemblea federale il 16 dicembre 19883
+Approvata dall’Assemblea federale il 16 dicembre 19882
 Strumento d’adesione depositato dalla Svizzera il 17 maggio 1989
 Entrata in vigore per la Svizzera il 17 maggio 1989
 
@@ -30,10 +31,10 @@ comunicare al più presto possibile per mezzo di satellite su base mondiale e no
 discriminatoria,
 Considerando le relative disposizioni del trattato sui principii che regolano le attività
 degli Stati nel campo dell’esplorazione e dell’utilizzazione dello spazio extra-atmosferico, compresa la luna e gli altri corpi celesti, trattato concluso il 27 gennaio
-19674, ed in particolare l’articolo I, il quale afferma che lo spazio extra-atmosferico
+19673, ed in particolare l’articolo I, il quale afferma che lo spazio extra-atmosferico
 deve essere utilizzato a vantaggio e nell’interesse di tutti i Paesi,
 Tenuto conto dell’importanza che rivestono i trasporti marittimi, aerei e terrestri per
-il commercio mondiale,5
+il commercio mondiale,4
 Consapevoli della possibilità di migliorare notevolmente il sistema marittimo di
 soccorso e di sicurezza, e il collegamento tra le navi, e tra queste e le loro compagnie, nonché tra gli equipaggi o i passeggeri a bordo e le persone a terra, con
 l’utilizzo dei satelliti,
@@ -49,14 +50,11 @@ RU 1989 1926
 Il testo originale è pubblicato sotto lo stesso numero nell’ediz. franc. della presente
 Raccolta.
 2
-Nuovo testo giusta l'emendamento dell'Assemblea Inmarsat del 9 dic. 1994
-(RU 2007 3949)
-3
 RU 1989 1925
-4
+3
 RS 0.790
-5
-Nuovo testo giusta l’emendamento dell’Assemblea Inmarsat del 19 gen. 1989,
+4
+Nuovo testo giusta l'emendamento dell’Assemblea d’INMARSAT del 19 gen. 1989,
 in vigore dal 26 giu. 1997 (RU 2007 3363).
 
 1
@@ -66,7 +64,7 @@ in vigore dal 26 giu. 1997 (RU 2007 3363).
 Telecomunicazioni
 
 Dichiarando che un sistema marittimo a satelliti deve essere aperto anche alle comunicazioni aeronautiche e mobili terrestri, come pure alle comunicazioni via acqua
-che non fanno parte dell’ambiente marino, nell’interesse di tutti i Paesi,6
+che non fanno parte dell’ambiente marino, nell’interesse di tutti i Paesi,5
 Hanno convenuto quanto segue:
 Art. 1
 
@@ -76,7 +74,8 @@ Ai fini della presente convenzione:
 a)
 
 l’espressione «Accordo operativo» indica l’accordo operativo relativo
-all’Organizzazione internazionale per le telecomunicazioni mobili via satellite (Inmarsat), compreso il suo allegato;
+all’Organizzazione internazionale per le telecomunicazioni marittime via
+satellite (INMARSAT), compreso il suo allegato;
 
 b)
 
@@ -97,55 +96,57 @@ funzionamento di tali satelliti;
 
 e)
 
-l’espressione «settore spaziale Inmarsat » indica il settore spaziale di cui l’
-Inmarsat è proprietaria o locataria;
+l’espressione «settore spaziale INMARSAT» indica il settore spaziale di cui
+l’INMARSAT è proprietaria o locataria;
 
-f)7 il termine «nave» indica un’imbarcazione di qualsiasi tipo usata nell’ambiente marino o in acque non facenti parte dell’ambiente marino e include
+f)6 il termine «nave» indica un’imbarcazione di qualsiasi tipo usata nell’ambiente marino o in acque non facenti parte dell’ambiente marino e include
 fra l’altro i congegni a portanza dinamica, i sommergibili, i natanti e le piattaforme non ancorate in permanenza;
 g)
 
 il termine «beni» indica qualsiasi elemento nei confronti del quale possa
 essere esercitato il diritto di proprietà, ivi inclusi i diritti contrattuali;
 
-h)8 il termine «aeromobili» indica qualsiasi apparecchio che possa sostenersi
+h)7 il termine «aeromobili» indica qualsiasi apparecchio che possa sostenersi
 nell’atmosfera grazie a reazioni dell’aria diverse da quelle esercitate sulla
 superficie terrestre;
-i)9
+i)8
+
+5
 
 6
-
 7
 8
-9
 
 2
 
 il termine «stazione terrestre mobile» indica una stazione terrestre del servizio mobile via satellite destinata a essere utilizzata in movimento o durante
 le soste in punti non determinati;
 
-Introdotto dall’Assemblea Inmarsat il 16 ott. 1985. 1989. Nuovo testo giusta
-l’emendamento dell’Assemblea Inmarsat del 19 gen. 1989, in vigore dal
+Introdotto dall’Assemblea d’INMARSAT il 16 ott. 1985. 1989. Nuovo testo giusta
+l'emendamento dell’Assemblea d’INMARSAT del 19 gen. 1989, in vigore dal
 26 giu. 1997 (RU 2007 3363).
-Nuovo testo giusta l’emendamento dell’Assemblea Inmarsat del 19 gen. 1989,
+Nuovo testo giusta l'emendamento dell’Assemblea d’INMARSAT del 19 gen. 1989,
 in vigore dal 26 giu. 1997 (RU 2007 3363).
-Introdotto dall’Assemblea Inmarsat il 16 ott. 1985; entrato in vigore il 13 ott. 1989.
-Introdotto dall’emendamento dell’Assemblea Inmarsat del 19 gen. 1989, in vigore dal 26
-giu. 1997 (RU 2007 3363).
+Introdotto dall’Assemblea d’INMARSAT il 16 ott. 1985; entrato in vigore il 13 ott. 1989.
+Introdotto dall'emendamento dell’Assemblea d’INMARSAT del 19 gen. 1989, in vigore
+dal 26 giu. 1997 (RU 2007 3363).
 
-Inmarsat - Convenzione istitutiva
+INMARSAT - Convenzione istitutiva
+
+j)9
+
+Art. 2
 
 0.784.607
 
-j)10 il termine «stazione terrestre di terra» indica una stazione terrestre del servizio fisso via satellite o, in determinati casi, del servizio mobile via satellite,
+il termine «stazione terrestre di terra» indica una stazione terrestre del servizio fisso via satellite o, in determinati casi, del servizio mobile via satellite,
 situata in un determinato punto al suolo o all’interno di una zona determinata
 al suolo e destinata ad assicurare il collegamento di connessione del servizio
 mobile via satellite.
-Art. 2
+Creazione dell’INMARSAT
 
-Creazione dell’ Inmarsat
-
-1) L’Organizzazione internazionale per le telecomunicazioni mobili via satellite
-(Inmarsat), cui si fa qui riferimento come l’«Organizzazione», viene creata dalla
+1) L’Organizzazione internazionale per le telecomunicazioni marittime via satellite
+(INMARSAT), cui si fa qui riferimento come l’«Organizzazione», viene creata dalla
 presente convenzione.
 2) L’accordo operativo concluso conformemente alle disposizioni della presente
 convenzione è aperto alla firma contemporaneamente a questa.
@@ -163,19 +164,19 @@ migliorare le comunicazioni marittime e, per quanto possibile, quelle aeronautic
 mobili terrestri, come pure le comunicazioni nelle acque non facenti parte dell’ambiente marino, contribuendo in tal modo a migliorare le comunicazioni di soccorso,
 quelle per la salvaguardia della vita umana e quelle per i servizi della circolazione
 aerea, nonché l’efficienza e la gestione dei trasporti via mare, aria e terra, i servizi
-marittimi, aeronautici e altri servizi mobili di corrispondenza pubblica e le possibilità di radiointercettazione.11
-2) L’Organizzazione mira a servire tutte le aree in cui esiste la necessità di comunicazioni marittime, aeronautiche, nonché di altre comunicazioni mobili.12
+marittimi, aeronautici e altri servizi mobili di corrispondenza pubblica e le possibilità di radiointercettazione.10
+2) L’Organizzazione mira a servire tutte le aree in cui esiste la necessità di comunicazioni marittime, aeronautiche, nonché di altre comunicazioni mobili.11
 3) L’Organizzazione eserciterà le sue attività esclusivamente per fini pacifici.
 
+9
 10
 11
-12
 
-Introdotto dall’emendamento dell’Assemblea Inmarsat del 19 gen. 1989, in vigore dal 26
-giu. 1997 (RU 2007 3363).
-Nuovo testo giusta l’emendamento dell’Assemblea Inmarsat del 19 gen. 1989,
+Introdotto dall'emendamento dell’Assemblea d’INMARSAT del 19 gen. 1989, in vigore
+dal 26 giu. 1997 (RU 2007 3363).
+Nuovo testo giusta l'emendamento dell’Assemblea d’INMARSAT del 19 gen. 1989,
 in vigore dal 26 giu. 1997 (RU 2007 3363).
-Nuovo testo giusta l’emendamento dell’Assemblea Inmarsat del 19 gen. 1989,
+Nuovo testo giusta l'emendamento dell’Assemblea d’INMARSAT del 19 gen. 1989,
 in vigore dal 26 giu. 1997 (RU 2007 3363).
 
 3
@@ -232,35 +233,35 @@ Art. 7
 
 Accesso al settore spaziale
 
-1) Il settore spaziale Inmarsat dovrà essere aperto all’uso da parte delle navi e degli
-aeromobili di tutti i Paesi, nonché delle stazioni terrestri mobili di terra, alle condizioni che saranno decise dal Consiglio. Nel fissare tali condizioni, il Consiglio non
-dovrà procedere a discriminazioni tra le navi, gli aeromobili o le stazioni terrestri
-mobili di terra sulla base della loro nazionalità.13
-2) Il Consiglio potrà autorizzare l’accesso al settore spaziale Inmarsat a stazioni
+1) Il settore spaziale INMARSAT dovrà essere aperto all’uso da parte delle navi e
+degli aeromobili di tutti i Paesi, nonché delle stazioni terrestri mobili di terra, alle
+condizioni che saranno decise dal Consiglio. Nel fissare tali condizioni, il Consiglio
+non dovrà procedere a discriminazioni tra le navi, gli aeromobili o le stazioni terrestri mobili di terra sulla base della loro nazionalità.12
+2) Il Consiglio potrà autorizzare l’accesso al settore spaziale INMARSAT a stazioni
 terrestri situate su strutture operanti nell’ambiente marino, diverse dalle navi, e a
 stazioni terrestri mobili situate su punti fissi al suolo, se e finché l’utilizzo di tali
-13
+12
 
 4
 
-Nuovo testo giusta l’emendamento dell’Assemblea Inmarsat del 19 gen. 1989,
+Nuovo testo giusta l'emendamento dell’Assemblea d’INMARSAT del 19 gen. 1989,
 in vigore dal 26 giu. 1997 (RU 2007 3363).
 
-Inmarsat - Convenzione istitutiva
+INMARSAT - Convenzione istitutiva
 
 0.784.607
 
 stazioni di terra non rischia di ostacolare in maniera significativa l’erogazione dei
-servizi mobili via satellite.14
-3) Le stazioni terrestri di terra comunicanti tramite il settore spaziale Inmarsat
+servizi mobili via satellite.13
+3) Le stazioni terrestri di terra comunicanti tramite il settore spaziale INMARSAT
 dovranno essere su un territorio di terraferma posto sotto la giurisdizione di una
 Parte e saranno interamente di proprietà delle Parti o degli organismi soggetti alla
 loro giurisdizione. Il Consiglio potrà autorizzare deroghe a tale norma se riterrà che
-ciò sia nell’interesse dell’Organizzazione.15
-4) L’utilizzazione del settore spaziale Inmarsat da parte di stazioni terrestri mobili
-situate nel perimetro di un territorio terrestre posto sotto la giurisdizione di uno Stato
-è sottoposta alle norme applicabili alle radiocomunicazioni di tale Stato e non dovrà
-pregiudicare la sicurezza dello stesso Stato.16
+ciò sia nell’interesse dell’Organizzazione.14
+4) L’utilizzazione del settore spaziale INMARSAT da parte di stazioni terrestri
+mobili situate nel perimetro di un territorio terrestre posto sotto la giurisdizione di
+uno Stato è sottoposta alle norme applicabili alle radiocomunicazioni di tale Stato e
+non dovrà pregiudicare la sicurezza dello stesso Stato.15
 Art. 8
 
 Altri settori spaziali
@@ -269,9 +270,9 @@ Altri settori spaziali
 persona dipendente dalla loro giurisdizione si propone di adottare disposizioni per
 utilizzare o porre in servizio, singolarmente o congiuntamente, installazioni di un
 settore spaziale distinto per rispondere a certi o a tutti gli obiettivi marittimi del
-settore spaziale Inmarsat al fine di garantirne la compatibilità sul piano tecnico con il
-sistema Inmarsat e di evitare che questo sistema subisca danni economici
-significativi.17
+settore spaziale INMARSAT al fine di garantirne la compatibilità sul piano tecnico
+con il sistema INMARSAT e di evitare che questo sistema subisca danni economici
+significativi.16
 2) Il Consiglio esprime il suo parere sotto forma di una raccomandazione di carattere non obbligatorio relativa alla compatibilità tecnica e comunica all’Assemblea il
 suo parere in merito ai danni economici.
 3) L’Assemblea esprime il suo parere, sotto forma di raccomandazione di carattere
@@ -284,18 +285,18 @@ dell’Unione internazionale delle telecomunicazioni.
 5) Le disposizioni del presente articolo non si applicano alla messa in opera,
 all’acquisizione, all’uso o al proseguimento dell’uso di impianti di un settore spaziale separato per fini di sicurezza nazionale, o che erano stati oggetto di un contratto o
 messi in opera, acquisiti o utilizzati prima dell’entrata in vigore della presente convenzione.
+13
 14
 15
 16
-17
 
-Nuovo testo giusta l’emendamento dell’Assemblea Inmarsat del 19 gen. 1989,
+Nuovo testo giusta l'emendamento dell’Assemblea d’INMARSAT del 19 gen. 1989,
 in vigore dal 26 giu. 1997 (RU 2007 3363).
-Nuovo testo giusta l’emendamento dell’Assemblea Inmarsat del 19 gen. 1989,
+Nuovo testo giusta l'emendamento dell’Assemblea d’INMARSAT del 19 gen. 1989,
 in vigore dal 26 giu. 1997 (RU 2007 3363).
-Introdotto dall’emendamento dell’Assemblea Inmarsat del 19 gen. 1989,
+Introdotto dall'emendamento dell’Assemblea d’INMARSAT del 19 gen. 1989,
 in vigore dal 26 giu. 1997 (RU 2007 3363).
-Modificato dall’Assemblea Inmarsat il 16 ott. 1985; entrato in vigore il
+Modificato dall’Assemblea d’INMARSAT il 16 ott. 1985; entrato in vigore il
 13 ott. 1989.
 
 5
@@ -353,17 +354,17 @@ assicura che le attività dell’Organizzazione siano compatibili con la present
 convenzione e con gli obiettivi ed i principi della Carta dell’ONU, nonché
 con qualsiasi altro trattato dal quale l’Organizzazione decida di essere vincolata;
 
-c)18 autorizza, su raccomandazione del Consiglio, la messa in funzione di
+c)17 autorizza, su raccomandazione del Consiglio, la messa in funzione di
 impianti addizionali del settore spaziale il cui scopo speciale o primario sia
 quello di assicurare servizi di intercettazione radio, di soccorso o di sicurezza. Tuttavia, gli impianti del settore spaziale destinati a fornire servizi marittimi e aeronautici, nonché altri servizi mobili, di corrispondenza pubblica
-18
+17
 
 6
 
-Nuovo testo giusta l’emendamento dell’Assemblea Inmarsat del 19 gen. 1989,
+Nuovo testo giusta l'emendamento dell’Assemblea d’INMARSAT del 19 gen. 1989,
 in vigore dal 26 giu. 1997 (RU 2007 3363).
 
-Inmarsat - Convenzione istitutiva
+INMARSAT - Convenzione istitutiva
 
 0.784.607
 
@@ -472,7 +473,7 @@ devono mai portare la quota di investimento di uno qualsiasi dei Firmatari oltre
 
 8
 
-Inmarsat - Convenzione istitutiva
+INMARSAT - Convenzione istitutiva
 
 0.784.607
 
@@ -495,28 +496,27 @@ il Consiglio sarà incaricato di fornire il settore spaziale necessario per real
 obiettivi dell’Organizzazione nella maniera più economica ed efficace conformemente alle disposizioni della presente convenzione e dell’accordo operativo. Al fine
 di adempiere a tale compito il Consiglio disporrà dei poteri necessari per esercitare
 tutte le funzioni adeguate, ivi incluse le seguenti:
-a)19 determinazione delle esigenze relative alle telecomunicazioni marittime,
+a)18 determinazione delle esigenze relative alle telecomunicazioni marittime,
 aeronautiche, nonché ad altre telecomunicazioni mobili via satellite e adozione delle politiche, dei piani, dei programmi, delle procedure e delle misure relative alla progettazione, messa a punto, costruzione, impianto, acquisizione mediante acquisto o affitto, sfruttamento, mantenimento e utilizzo del
-settore spaziale Inmarsat, incluse le stipule dei contratti al fine di assicurare
-tutti i necessari servizi di lancio per rispondere a tali esigenze;
+settore spaziale INMARSAT, incluse le stipule dei contratti al fine di assicurare tutti i necessari servizi di lancio per rispondere a tali esigenze;
 b)
 
 adozione ed attuazione delle disposizioni relative alla gestione e richiedenti
 da parte del direttore generale la stipula di contratti per l’esecuzione di funzioni tecniche e di utilizzazione allorché questo sia vantaggioso per
 l’Organizzazione;
 
-c)20 adozione di criteri e procedure di approvazione di stazioni terrestri di terra,
+c)19 adozione di criteri e procedure di approvazione di stazioni terrestri di terra,
 di stazioni terrestri mobili e di stazioni terrestri di strutture in ambiente
-marittimo che debbono avere accesso al settore spaziale Inmarsat nonché di
-verifica e di sorveglianza del funzionamento di stazioni terrestri aventi accesso a tale settore e che ne facciano uso. Nel caso di stazioni terrestri mobili, i criteri debbono essere abbastanza precisi da consentirne l’uso
+marittimo che debbono avere accesso al settore spaziale INMARSAT nonché di verifica e di sorveglianza del funzionamento di stazioni terrestri aventi accesso a tale settore e che ne facciano uso. Nel caso di stazioni terrestri
+mobili, i criteri debbono essere abbastanza precisi da consentirne l’uso
 discrezionale da parte delle autorità nazionali incaricate della concessione di
 licenze di utilizzazione, in vista dell’approvazione per tipo;
+18
 19
-20
 
-Nuovo testo giusta l’emendamento dell’Assemblea Inmarsat del 19 gen. 1989,
+Nuovo testo giusta l'emendamento dell’Assemblea d’INMARSAT del 19 gen. 1989,
 in vigore dal 26 giu. 1997 (RU 2007 3363).
-Nuovo testo giusta l’emendamento dell’Assemblea Inmarsat del 19 gen. 1989,
+Nuovo testo giusta l'emendamento dell’Assemblea d’INMARSAT del 19 gen. 1989,
 in vigore dal 26 giu. 1997 (RU 2007 3363).
 
 9
@@ -541,10 +541,9 @@ e dell’accordo operativo;
 g)
 
 adozione della politica finanziaria; approvazione del regolamento finanziario, del bilancio annuale e dei rendiconti finanziari annuali; determinazione
-periodica dei canoni per l’utilizzo del settore spaziale Inmarsat e adozione di
-decisioni relative a tutte le altre questioni finanziarie, comprese le quote di
-investimento e il tetto del capitale conformemente alle disposizioni della
-presente convenzione e dell’accordo operativo;
+periodica dei canoni per l’utilizzo del settore spaziale INMARSAT e adozione di decisioni relative a tutte le altre questioni finanziarie, comprese le
+quote di investimento e il tetto del capitale conformemente alle disposizioni
+della presente convenzione e dell’accordo operativo;
 
 h)
 
@@ -552,7 +551,7 @@ determinazione delle disposizioni da adottare per la consultazione su base
 permanente di organismi riconosciuti dal Consiglio come rappresentanti i
 proprietari di navi, gli esercenti di aeromobili e i gestori di trasporti terrestri,
 il personale dei trasporti marittimi, aeronautici e terrestri e altri utenti delle
-telecomunicazioni marittime e aeronautiche, nonché di altre telecomunicazioni mobili;21
+telecomunicazioni marittime e aeronautiche, nonché di altre telecomunicazioni mobili;20
 
 i)
 
@@ -582,14 +581,14 @@ all’Assemblea le ragioni che hanno motivato tale decisione.
 dell’Organizzazione; egli è responsabile davanti al Consiglio e opera sotto l’autorità
 di esso.
 
-21
+20
 
 10
 
-Nuovo testo giusta l’emendamento dell’Assemblea Inmarsat del 19 gen. 1989,
+Nuovo testo giusta l'emendamento dell’Assemblea d’INMARSAT del 19 gen. 1989,
 in vigore dal 26 giu. 1997 (RU 2007 3363).
 
-Inmarsat - Convenzione istitutiva
+INMARSAT - Convenzione istitutiva
 
 0.784.607
 
@@ -621,14 +620,14 @@ Art. 19
 
 Fissazione dei canoni di utilizzazione
 
-1) Il Consiglio fisserà le unità di misura applicabili alle varie categorie di utilizzazione del settore spaziale Inmarsat e le aliquote dei canoni per l’utilizzo di detto
+1) Il Consiglio fisserà le unità di misura applicabili alle varie categorie di utilizzazione del settore spaziale INMARSAT e le aliquote dei canoni per l’utilizzo di detto
 settore. Tali canoni hanno lo scopo di procurare all’Organizzazione introiti sufficienti a coprire i suoi costi di gestione, di mantenimento e di amministrazione, per costituire il fondo di rotazione che il Consiglio può giudicare necessario per ammortizzare gli investimenti effettuati dai Firmatari e per il versamento delle somme dovute a
 titolo di remunerazione del capitale in conformità alle disposizioni dell’accordo
 operativo.
 2) A tutti i Firmatari di ciascuna categoria di utilizzazione debbono essere applicate
 le stesse aliquote di canone di utilizzazione.
 3) Per gli organismi non Firmatari, autorizzati in base all’articolo 7 ad utilizzare il
-settore spaziale Inmarsat, il Consiglio può fissare aliquote di canone di utilizzo
+settore spaziale INMARSAT, il Consiglio può fissare aliquote di canone di utilizzo
 diverse da quelle applicabili ai Firmatari. Le quote applicabili agli organismi
 sopraindicati dovranno essere le stesse per ciascun tipo di utilizzazione.
 
@@ -702,7 +701,7 @@ nulla più di quei diritti che sono necessari nell’interesse comune dell’Org
 diritti vengono ottenuti a titolo non esclusivo.
 12
 
-Inmarsat - Convenzione istitutiva
+INMARSAT - Convenzione istitutiva
 
 0.784.607
 
@@ -714,11 +713,11 @@ a)
 
 il diritto di avere accesso gratuito a tutte le invenzioni e informazioni tecniche risultanti da tali lavori;
 
-b)22 il diritto di comunicare e di far comunicare tali invenzioni e tali informazioni
+b)21 il diritto di comunicare e di far comunicare tali invenzioni e tali informazioni
 tecniche alle Parti, ai Firmatari e a chiunque altro dipenda dalla giurisdizione
 di una Parte, nonché il diritto di utilizzare, autorizzare o di fare autorizzare
-Parti, Firmatari o tali altre persone a utilizzare quelle invenzioni e informazioni tecniche a titolo gratuito in relazione al settore spaziale Inmarsat e a
-qualsiasi altra stazione terrestre mobile o stazione terrestre di terra funzionante in collegamento con questa.
+Parti, Firmatari o tali altre persone a utilizzare quelle invenzioni e informazioni tecniche a titolo gratuito in relazione al settore spaziale INMARSAT e
+a qualsiasi altra stazione terrestre mobile o stazione terrestre di terra funzionante in collegamento con questa.
 3) Nel corso di lavori effettuati sotto contratto, il contraente conserva la proprietà
 dei diritti sulle invenzioni e informazioni tecniche risultanti da tale contratto.
 4) L’Organizzazione assicurerà inoltre a se stessa il diritto, secondo modalità e
@@ -749,12 +748,12 @@ assicurare tale protezione di diritti durante il periodo richiesto.
 7) Per quanto riguarda le invenzioni e le informazioni tecniche sulle quali l’Organizzazione abbia acquisito diritti in maniera diversa da quella prevista dal paragrafo 2), essa deve, su richiesta e nella misura in cui è abilitata a farlo:
 a)
 
-22
+21
 
 comunicare o far comunicare le dette invenzioni e informazioni tecniche a
 tutte le Parti e a tutti i Firmatari, con riserva di rimborso di ogni pagamento
 
-Nuovo testo giusta l’emendamento dell’Assemblea Inmarsat del 19 gen. 1989,
+Nuovo testo giusta l'emendamento dell’Assemblea d’INMARSAT del 19 gen. 1989,
 in vigore dal 26 giu. 1997 (RU 2007 3363).
 
 13
@@ -769,8 +768,9 @@ b)
 consentire ad ogni Parte o Firmatario il diritto di comunicare o di far comunicare le dette invenzioni e informazioni tecniche a tutti coloro che si trovino
 sotto la propria giurisdizione nonché il diritto di utilizzarle e di autorizzare o
 di far autorizzare tali persone ad utilizzarle;
-i)23 a titolo gratuito per quanto riguarda il settore spaziale Inmarsat o qualsiasi altra stazione terrestre di terra o stazione terrestre mobile operante
-in collegamento con essa;
+i)22 a titolo gratuito per quanto riguarda il settore spaziale INMARSAT o
+qualsiasi altra stazione terrestre di terra o stazione terrestre mobile
+operante in collegamento con essa;
 ii) per ogni altro fine, secondo modalità e condizioni eque e ragionevoli
 definite tra i Firmatari, o altre persone sotto la giurisdizione di ogni Parte, e l’Organizzazione o il proprietario delle dette invenzioni e informazioni tecniche o qualsiasi altro organismo o persona autorizzati ed aventi una parte della proprietà delle dette invenzioni o informazioni
 tecniche e con riserva di rimborso di ogni pagamento effettuato
@@ -800,14 +800,14 @@ Costi esclusi
 Le imposte sul reddito derivante dalle somme versate dall’Organizzazione ad ogni
 Firmatario non costituiscono parte delle spese dell’Organizzazione.
 
-23
+22
 
 14
 
-Nuovo testo giusta l’emendamento dell’Assemblea Inmarsat del 19 gen. 1989,
+Nuovo testo giusta l'emendamento dell’Assemblea d’INMARSAT del 19 gen. 1989,
 in vigore dal 26 giu. 1997 (RU 2007 3363).
 
-Inmarsat - Convenzione istitutiva
+INMARSAT - Convenzione istitutiva
 
 Art. 24
 
@@ -833,7 +833,7 @@ Privilegi ed immunità
 convenzione da tutte le imposte nazionali sul reddito e da tutte le imposte dirette
 nazionali sui beni, da tutti i diritti doganali sui satelliti di telecomunicazione, nonché
 sugli elementi e sui pezzi dei detti satelliti che debbano essere lanciati in vista della
-loro utilizzazione nel settore spaziale Inmarsat. Ogni Parte si impegna a fare il
+loro utilizzazione nel settore spaziale INMARSAT. Ogni Parte si impegna a fare il
 possibile per fare concedere, in conformità alla procedura nazionale applicabile,
 tutte le altre esenzioni fiscali sui redditi e le imposte dirette sui beni nonché sui
 diritti doganali se ciò è auspicabile, tenendo presente il carattere specifico dell’Organizzazione.
@@ -869,7 +869,7 @@ Telecomunicazioni
 periodo in cui si trovano sul territorio delle Parti con lo scopo di esercitare le proprie
 funzioni. Tale protocollo è indipendente dalla presente convenzione e stabilirà le
 condizioni per la propria cessazione.
-Art. 2724
+Art. 2723
 
 Rapporti con le altre organizzazioni internazionali
 
@@ -880,10 +880,9 @@ deve tener conto in particolare delle norme internazionali, delle regole, delle 
 L’Organizzazione rispetta le disposizioni pertinenti della convenzione internazionale
 delle telecomunicazioni ed i regolamenti che ne derivano e tiene conto, al momento
 della progettazione, della messa a punto, della costruzione e della messa in opera del
-settore spaziale Inmarsat nonché nelle procedure stabilite per regolamentare lo
-sfruttamento del settore spaziale Inmarsat e delle stazioni terrestri, delle risoluzioni,
-delle raccomandazioni e delle procedure pertinenti adottate dagli organi dell’Unione
-internazionale delle telecomunicazioni.
+settore spaziale INMARSAT nonché nelle procedure stabilite per regolamentare lo
+sfruttamento del settore spaziale INMARSAT e delle stazioni terrestri, delle risoluzioni, delle raccomandazioni e delle procedure pertinenti adottate dagli organi
+dell’Unione internazionale delle telecomunicazioni.
 Art. 28
 
 Notifica dell’Unione internazionale delle telecomunicazioni
@@ -905,14 +904,14 @@ Firmatario designato dalla Parte, o della Parte stessa in qualità di Firmatario
 seconda dei casi.
 2) Dal momento della ricezione da parte del Depositario della notifica di una decisione di ritiro, la Parte che la notifica ed ogni Firmatario da essa designato, o il
 Firmatario per conto del quale la notifica viene fatta, a seconda dei casi, cessano di
-avere qualsiasi diritto di rappresentanza e di voto in seno agli organi dell’Organizzazione quali essi siano, e non incorreranno in nessun obbligo dopo la suddetta rice24
+avere qualsiasi diritto di rappresentanza e di voto in seno agli organi dell’Organizzazione quali essi siano, e non incorreranno in nessun obbligo dopo la suddetta rice23
 
 16
 
-Modificato dall’Assemblea Inmarsat il 16 ott. 1985; entrato in vigore il
+Modificato dall’Assemblea d’INMARSAT il 16 ott. 1985; entrato in vigore il
 13 ott. 1989.
 
-Inmarsat - Convenzione istitutiva
+INMARSAT - Convenzione istitutiva
 
 0.784.607
 
@@ -1007,7 +1006,7 @@ una Parte, ogni regolamento finanziario fra l’Organizzazione e ogni Firmatario
 
 18
 
-Inmarsat - Convenzione istitutiva
+INMARSAT - Convenzione istitutiva
 
 0.784.607
 
@@ -1071,7 +1070,7 @@ Telecomunicazioni
 3) Allorché diviene Parte della presente convenzione o in qualsiasi momento dopo
 questa data, uno Stato può fare conoscere, mediante notifica scritta indirizzata al
 Depositario, quali sono i registri marittimi, gli aeromobili e le stazioni terrestri
-mobili di terra sotto la sua autorità e le stazioni terrestri di terra sotto la sua giurisdizione alle quali si applicherà la convenzione.25
+mobili di terra sotto la sua autorità e le stazioni terrestri di terra sotto la sua giurisdizione alle quali si applicherà la convenzione.24
 4) Nessuno Stato diviene Parte della presente convenzione prima di aver firmato
 l’accordo operativo o prima che l’organismo da esso designato abbia firmato il
 suddetto accordo.
@@ -1108,14 +1107,14 @@ tale emendamento da parte dei due terzi degli Stati che, alla data della sua ado
 da parte dell’Assemblea, erano Parti e rappresentavano almeno i due terzi del totale
 delle quote di investimento. Quando entra in vigore, l’emendamento diviene vincolante per tutte le Parti e per tutti i Firmatari, ivi inclusi coloro che non l’hanno accettato.
 
-25
+24
 
 20
 
-Nuovo testo giusta l’emendamento dell’Assemblea Inmarsat del 19 gen. 1989,
+Nuovo testo giusta l'emendamento dell’Assemblea d’INMARSAT del 19 gen. 1989,
 in vigore dal 26 giu. 1997 (RU 2007 3363).
 
-Inmarsat - Convenzione istitutiva
+INMARSAT - Convenzione istitutiva
 
 Art. 35
 
@@ -1123,7 +1122,7 @@ Art. 35
 
 Depositario
 
-1) Il Depositario della presente convenzione sarà il Segretario generale dell’Organizzazione marittima internazionale.26
+1) Il Depositario della presente convenzione sarà il Segretario generale dell’Organizzazione marittima internazionale.25
 2) Il Depositario informa al più presto possibile tutti gli Stati che firmano la convenzione o che aderiscono ad essa e tutti i Firmatari:
 a)
 
@@ -1168,9 +1167,9 @@ sistema marittimo internazionale a satelliti e al Governo di ogni altro Stato ch
 la convenzione o che vi aderisca.
 (Seguono le firme)
 
-26
+25
 
-Modificato dall’Assemblea Inmarsat il 16 ott. 1985; entrato in vigore il
+Modificato dall’Assemblea d’INMARSAT il 16 ott. 1985; entrato in vigore il
 13 ott. 1989.
 
 21
@@ -1229,7 +1228,7 @@ delle Parti né deve essere al servizio di alcuna di esse.
 
 22
 
-Inmarsat - Convenzione istitutiva
+INMARSAT - Convenzione istitutiva
 
 0.784.607
 
@@ -1315,7 +1314,7 @@ nel caso.
 
 24
 
-Inmarsat - Convenzione istitutiva
+INMARSAT - Convenzione istitutiva
 
 0.784.607
 
@@ -1366,9 +1365,9 @@ Accordo operativo
 
 I Firmatari del presente accordo operativo,
 Considerando che gli Stati Parti della convenzione istitutiva dell’Organizzazione
-internazionale per le telecomunicazioni mobili via satellite (Inmarsat) si impegnano
-nella suddetta convenzione a firmare il presente accordo operativo o a designare un
-organismo competente per firmarlo,
+internazionale per le telecomunicazioni marittime via satellite (INMARSAT) si
+impegnano nella suddetta convenzione a firmare il presente accordo operativo o a
+designare un organismo competente per firmarlo,
 hanno convenuto quanto segue:
 Art. I
 
@@ -1377,12 +1376,12 @@ Definizioni
 1) Ai fini del presente accordo:
 a)
 
-il termine «convenzione» indica la convenzione istitutiva dell’Organizzazione internazionale per le telecomunicazioni mobili via satellite (Inmarsat),
-compreso il suo allegato;
+il termine «convenzione» indica la convenzione istitutiva dell’Organizzazione internazionale per le telecomunicazioni marittime via satellite
+(INMARSAT), compreso il suo allegato;
 
 b)
 
-il termine «Organizzazione» indica l’Organizzazione internazionale di telecomunicazioni mobili via satellite (Inmarsat) creata dalla convenzione;
+il termine «Organizzazione» indica l’Organizzazione internazionale di telecomunicazioni marittime via satellite (INMARSAT) creata dalla convenzione;
 
 c)
 
@@ -1408,19 +1407,18 @@ proporzione della sua quota di investimento e riceve il rimborso e la remunerazi
 del capitale alle condizioni fissate dal Consiglio conformemente alle disposizioni
 della convenzione e del presente accordo.
 
-2) Sono compresi nelle richieste di capitale:
 26
 
-Inmarsat - Convenzione istitutiva
+INMARSAT - Convenzione istitutiva
 
 0.784.607
 
+2) Sono compresi nelle richieste di capitale:
 a)
 
 tutti i costi diretti e indiretti relativi alla progettazione, alla messa a punto,
 all’acquisizione, alla costruzione e alla messa in opera del settore spaziale
-Inmarsat, all’acquisizione di diritti contrattuali mediante locazione, nonché
-agli altri beni dell’Organizzazione;
+INMARSAT, all’acquisizione di diritti contrattuali mediante locazione, nonché agli altri beni dell’Organizzazione;
 
 b)
 
@@ -1437,7 +1435,7 @@ somma non pagata alla scadenza fissata dal Consiglio.
 versare nel corso di un esercizio finanziario qualsiasi supera del 50 per cento il
 limite fissato in applicazione dell’articolo IV durante il periodo che precede la prima
 determinazione delle quote di investimento, fondata sull’utilizzazione del settore
-spaziale Inmarsat conformemente alle disposizioni dell’articolo V, il Consiglio
+spaziale INMARSAT conformemente alle disposizioni dell’articolo V, il Consiglio
 prevede l’adozione di altre misure, tra cui il ricorso ad uno scoperto finanziario
 provvisorio per consentire a quei Firmatari che lo desiderino, di scaglionare il pagamento dei contributi supplementari nel corso degli anni successivi. Il Consiglio
 determinerà il tasso di interesse da applicarsi in tali casi tenendo conto delle spese
@@ -1458,22 +1456,22 @@ Art. V
 
 Quote d’investimento
 
-1) Le quote di investimento dei Firmatari saranno determinate sulla base dell’utilizzazione del settore spaziale Inmarsat. Ogni Firmatario avrà una quota di investimento pari alla sua percentuale del totale dell’utilizzazione del settore spaziale Inmarsat
-da parte di tutti i Firmatari. L’utilizzazione del settore spaziale Inmarsat si misura
-sulla base dei canoni percepiti dall’Organizzazione per l’utilizzazione del settore
-spaziale Inmarsat conformemente all’articolo 19 della convenzione e all’articolo
-VIII del presente accordo.
+1) Le quote di investimento dei Firmatari saranno determinate sulla base dell’utilizzazione del settore spaziale INMARSAT. Ogni Firmatario avrà una quota di investimento pari alla sua percentuale del totale dell’utilizzazione del settore spaziale
+INMARSAT da parte di tutti i Firmatari. L’utilizzazione del settore spaziale
+INMARSAT si misura sulla base dei canoni percepiti dall’Organizzazione per
+l’utilizzazione del settore spaziale INMARSAT conformemente all’articolo 19 della
+convenzione e all’articolo VIII del presente accordo.
 2) Per la determinazione delle quote di investimento, l’utilizzazione nei due sensi
 sarà divisa in due parti uguali, una corrispondente al territorio, una corrispondente
 alla stazione terrestre mobile. La parte corrispondente alla nave, all’aeromobile o
-alla stazione terrestre mobile di terra da cui proviene o a cui è destinato il traffico
-sarà attribuita al Firmatario designato dalla Parte che esercita la sua autorità sulla
 27
 
 0.784.607
 
 Telecomunicazioni
 
+alla stazione terrestre mobile di terra da cui proviene o a cui è destinato il traffico
+sarà attribuita al Firmatario designato dalla Parte che esercita la sua autorità sulla
 nave, sull’aeromobile o sulla stazione terrestre mobile di terra. La parte corrispondente al territorio del Paese dal quale proviene o al quale è destinato il traffico verrà
 attribuita al Firmatario designato dalla Parte corrispondente al territorio dal quale
 proviene o al quale il traffico è destinato. Tuttavia allorché per un dato Firmatario il
@@ -1481,15 +1479,17 @@ rapporto fra le parti corrispondenti alla stazione terrestre mobile e le parti c
 che egli ne avrà fatto richiesta al Consiglio, una quota di utilizzazione equivalente a
 due volte la parte corrispondente al territorio oppure ad una quota di investimento
 dello 0,1 per cento se questa è più elevata. Ai fini del presente paragrafo si considerano navi le strutture utilizzate nell’ambiente marino per le quali il Consiglio ha
-autorizzato l’accesso al settore spaziale Inmarsat.27
+autorizzato l’accesso al settore spaziale INMARSAT.26
 3) Prima di determinare le quote di investimento sulla base dell’utilizzazione,
 conformemente ai paragrafi 1), 2) e 4), sarà fissata la quota di investimento di ogni
 Firmatario conformemente all’allegato del presente accordo.
 4) La prima determinazione delle quote di investimento sulla base dell’utilizzo del
-settore spaziale Inmarsat conformemente ai paragrafi 1) e 2) avrà luogo a non meno
-di due anni e a non più di tre anni dall’entrata in servizio operativo del settore spaziale Inmarsat nelle zone dell’Atlantico, del Pacifico e dell’Oceano Indiano; la data
-esatta della determinazione sarà decisa dal Consiglio. Ai fini di questa prima determinazione l’utilizzo si misura su un periodo di un anno anteriormente alla prima
-determinazione delle quote di investimento.
+settore spaziale INMARSAT conformemente ai paragrafi 1) e 2) avrà luogo a non
+meno di due anni e a non più di tre anni dall’entrata in servizio operativo del settore
+spaziale INMARSAT nelle zone dell’Atlantico, del Pacifico e dell’Oceano Indiano;
+la data esatta della determinazione sarà decisa dal Consiglio. Ai fini di questa prima
+determinazione l’utilizzo si misura su un periodo di un anno anteriormente alla
+prima determinazione delle quote di investimento.
 5) Dopo la prima determinazione delle quote di investimento che si fondano sulla
 utilizzazione, le quote di investimento dovranno essere rideterminate per essere
 effettive:
@@ -1514,15 +1514,14 @@ le loro rispettive quote di investimento prima di tale adeguamento. Nel caso di 
 ritiro volontario od obbligatorio di un Firmatario, le quote di investimento dello 0,05
 per cento fissate conformemente alle disposizioni del paragrafo 8) non verranno
 aumentate.
-
-27
+26
 
 28
 
-Nuovo testo giusta l’emendamento dell’Assemblea Inmarsat del 19 gen. 1989,
+Nuovo testo giusta l'emendamento dell’Assemblea d’INMARSAT del 19 gen. 1989,
 in vigore dal 26 giu. 1997 (RU 2007 3363).
 
-Inmarsat - Convenzione istitutiva
+INMARSAT - Convenzione istitutiva
 
 0.784.607
 
@@ -1592,7 +1591,8 @@ conformemente alle modalità adottate dal Consiglio. Tali modalità si atterrann
 più strettamente possibile ai metodi di contabilità riconosciuti in materia di telecomunicazioni internazionali.
 2) A meno che il Consiglio non decida altrimenti, i Firmatari e gli organismi di
 telecomunicazione autorizzati saranno incaricati di fornire informazioni alla Organizzazione per consentirle di determinare l’utilizzazione totale del settore spaziale
-Inmarsat e di determinare le quote di investimento. Il Consiglio adotterà la procedura da seguire per fornire tali informazioni all’Organizzazione.
+INMARSAT e di determinare le quote di investimento. Il Consiglio adotterà la
+procedura da seguire per fornire tali informazioni all’Organizzazione.
 3) Il Consiglio adotterà le sanzioni appropriate nel caso in cui il pagamento dei
 canoni di utilizzo sia in ritardo di quattro mesi o più rispetto alla scadenza.
 4) Un interesse calcolato ad un tasso fissato dal Consiglio sarà aggiunto ad ogni
@@ -1625,7 +1625,7 @@ per versare, a beneficio di un Firmatario, ritiratosi dall’Organizzazione o ch
 sia stato privato della qualità di membro, le somme che possono essergli
 dovute in applicazione dell’articolo XIII;
 
-Inmarsat - Convenzione istitutiva
+INMARSAT - Convenzione istitutiva
 
 e)
 
@@ -1636,7 +1636,7 @@ alle loro rispettive quote di investimento, del saldo disponibile a titolo di re
 
 2) In occasione della determinazione del tasso di remunerazione del capitale dei
 Firmatari, il Consiglio istituirà un’indennità per i rischi legati agli investimenti
-effettuati nell’Inmarsat e, tenendo conto di tale indennità, fisserà un tasso il più
+effettuati nell’INMARSAT e, tenendo conto di tale indennità, fisserà un tasso il più
 vicino possibile al costo del danaro sul mercato internazionale.
 3) Nella misura in cui le entrate dell’Organizzazione non basteranno a coprire le
 spese di gestione, di mantenimento e di amministrazione dell’Organizzazione, il
@@ -1727,7 +1727,7 @@ come previsto al paragrafo 3). La notifica comprenderà una nota:
 
 32
 
-Inmarsat - Convenzione istitutiva
+INMARSAT - Convenzione istitutiva
 
 0.784.607
 
@@ -1771,9 +1771,10 @@ Art. XIV
 
 Approvazione delle stazioni terrestri
 
-1) Per poter utilizzare il settore spaziale Inmarsat, tutte le stazioni terrestri dovranno
-essere approvate dall’Organizzazione conformemente ai criteri e alle procedure
-fissate dal Consiglio in applicazione del comma e) dell’articolo 15 della convenzione.
+1) Per poter utilizzare il settore spaziale INMARSAT, tutte le stazioni terrestri
+dovranno essere approvate dall’Organizzazione conformemente ai criteri e alle
+procedure fissate dal Consiglio in applicazione del comma e) dell’articolo 15 della
+convenzione.
 2) Qualsiasi richiesta per tale approvazione sarà presentata all’Organizzazione dal
 Firmatario designato dalla Parte sul territorio della quale la stazione terrestre di terra
 è o sarà situata, o dalla Parte o dal Firmatario designato dalla Parte sotto l’autorità
@@ -1787,24 +1788,23 @@ della quale la stazione terrestre mobile o la stazione terrestre situata su una 
 operante in ambiente marino ottiene la licenza oppure, nel caso di stazioni terrestri
 di terra e di stazioni terrestri mobili situate su un territorio, su una nave, su un aeromobile o in una stazione terrestre su una struttura operante in ambiente marino che
 non sia sotto la giurisdizione di una Parte, da un organismo delle telecomunicazioni
-autorizzato.28
+autorizzato.27
 3) Chiunque richieda l’approvazione di cui al paragrafo 2) assumerà nei confronti
 dell’Organizzazione, per quanto riguarda le stazioni terrestri per le quali egli ha
 presentato una richiesta, la responsabilità di far rispettare le procedure e le norme
 previste dall’Organizzazione a meno che, nel caso in cui la richiesta sia stata presentata da un Firmatario, la Parte che lo ha designato non si assuma tale responsabilità.
 Art. XV
 
-Utilizzazione del settore spaziale Inmarsat
+Utilizzazione del settore spaziale INMARSAT
 
-1) Ogni richiesta di utilizzazione del settore spaziale Inmarsat sarà presentata
+1) Ogni richiesta di utilizzazione del settore spaziale INMARSAT sarà presentata
 all’Organizzazione da un Firmatario o, nel caso di un territorio non sottoposto alla
 giurisdizione di una Parte, da un organismo di telecomunicazioni autorizzato.
 2) L’utilizzazione sarà autorizzata dall’Organizzazione secondo i criteri e le procedure fissate dal Consiglio ai sensi del comma c) dell’articolo 15 della convenzione.
 3) Ogni Firmatario od organismo di telecomunicazioni autorizzato a servirsi del
-settore spaziale Inmarsat è tenuto a rispettare le condizioni fissate dall’Organizzazione a proposito di tale utilizzazione, a meno che, nel caso i cui la richiesta sia stata
-presentata da un Firmatario, la Parte che lo ha designato non accetti di assumersi tale
-responsabilità per le autorizzazioni concesse a favore di tutte o di alcune stazioni
-terrestri che non siano di proprietà del detto Firmatario né da esso usate.
+settore spaziale INMARSAT è tenuto a rispettare le condizioni fissate dall’Organizzazione a proposito di tale utilizzazione, a meno che, nel caso i cui la richiesta sia
+stata presentata da un Firmatario, la Parte che lo ha designato non accetti di assumersi tale responsabilità per le autorizzazioni concesse a favore di tutte o di alcune
+stazioni terrestri che non siano di proprietà del detto Firmatario né da esso usate.
 Art. XVI
 
 Composizione delle controversie
@@ -1823,14 +1823,14 @@ cui tale regolamento è stato richiesto da una qualsiasi delle parti in contrast
 3) Ogni Firmatario che abbia cessato di essere tale resta vincolato dal presente
 articolo per quanto riguarda le controversie relative ai diritti e agli obblighi derivanti
 dal fatto che è stato Firmatario del presente accordo.
-28
+27
 
 34
 
-Nuovo testo giusta l’emendamento dell’Assemblea Inmarsat del 19 gen. 1989,
+Nuovo testo giusta l'emendamento dell’Assemblea d’INMARSAT del 19 gen. 1989,
 in vigore dal 26 giu. 1997 (RU 2007 3363).
 
-Inmarsat - Convenzione istitutiva
+INMARSAT - Convenzione istitutiva
 
 Art. XVII
 
@@ -1868,11 +1868,11 @@ Art. XIX
 Depositario
 
 1) Depositario del presente accordo sarà il Segretario generale dell’Organizzazione
-marittima internazionale.29
+marittima internazionale.28
 2) Il Depositario informerà sollecitamente tutti gli Stati che firmano la convenzione
 o che vi aderiscono e tutti i Firmatari:
 
-29
+28
 
 a)
 
@@ -1895,7 +1895,7 @@ e)
 
 di ogni sospensione e di ogni ritiro obbligatorio;
 
-Modificato dall’Assemblea Inmarsat il 16 ott. 1985; entrato in vigore il
+Modificato dall’Assemblea d’INMARSAT il 16 ott. 1985; entrato in vigore il
 13 ott. 1989.
 
 35
@@ -1920,7 +1920,7 @@ ad ogni Firmatario.
 
 36
 
-Inmarsat - Convenzione istitutiva
+INMARSAT - Convenzione istitutiva
 
 0.784.607
 Allegato
@@ -2038,11 +2038,12 @@ I Firmatari interessati informeranno il Depositario il quale stabilirà un elenc
 c) Il Firmatario designato da uno Stato non menzionato al paragrafo a), se firmerà
 l’accordo operativo prima della sua entrata in vigore, indicherà al Depositario la sua
 quota di investimento iniziale, che corrisponderà alla relativa utilizzazione del
-settore spaziale Inmarsat che egli prevede di fare. Il Depositario aggiungerà il nuovo
-Firmatario e la sua quota di investimento iniziale all’elenco delle quote di investimento iniziali figuranti al paragrafo a). L’elenco così modificato sarà comunicato a
-tutti gli Stati in esso menzionati. La quota iniziale di investimento del nuovo Firmatario sarà successivamente sottoposta al Consiglio per la sua approvazione o modifica. Se il Consiglio modificherà tale quota, dovrà modificare proporzionalmente le
-quote di investimento iniziali e successivamente le quote d’investimento di tutti i
-Firmatari.
+settore spaziale INMARSAT che egli prevede di fare. Il Depositario aggiungerà il
+nuovo Firmatario e la sua quota di investimento iniziale all’elenco delle quote di
+investimento iniziali figuranti al paragrafo a). L’elenco così modificato sarà comunicato a tutti gli Stati in esso menzionati. La quota iniziale di investimento del nuovo
+Firmatario sarà successivamente sottoposta al Consiglio per la sua approvazione o
+modifica. Se il Consiglio modificherà tale quota, dovrà modificare proporzionalmente le quote di investimento iniziali e successivamente le quote d’investimento di tutti
+i Firmatari.
 d) Al momento dell’entrata in vigore dell’accordo operativo, le quote di investimento dei Firmatari saranno determinate modificando proporzionalmente le quote di
 investimento iniziali dei Firmatari in modo che la somma di tutte le quote di investimento rappresenti il 100 per cento.
 e) La quota di investimento iniziale di ogni Firmatario che non sia menzionato al
@@ -2058,7 +2059,7 @@ di tutte le quote di investimento rappresenti il 100 per cento.
 
 38
 
-Inmarsat - Convenzione istitutiva
+INMARSAT - Convenzione istitutiva
 
 0.784.607
 
@@ -2289,7 +2290,7 @@ Entrata in vigore
 
 0.784.607
 
-Inmarsat - Convenzione istitutiva
+INMARSAT - Convenzione istitutiva
 
 Stati partecipanti
 
