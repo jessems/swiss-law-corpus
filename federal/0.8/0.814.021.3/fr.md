@@ -4,8 +4,8 @@ sr: "0.814.021.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/455"
 title: "Amendement au Protocole de Montréal relatif à des substances qui appauvrissent la couche d'ozone, du 17 septembre 1997"
 lang: "fr"
-version: "2002-11-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/455/20021126/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-455-20021126-fr-pdf-a.pdf"
+version: "2004-06-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/455/20040610/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-455-20040610-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 6 juin 20021
 Instrument de ratification déposé par la Suisse le 28 août 2002
 Entré en vigueur pour la Suisse le 26 novembre 2002
 
-(Etat le 9 septembre 2003)
+(Etat le 24 août 2004)
 
 Art. 1
 
@@ -47,10 +47,7 @@ E. Art. 4A
 Réglementation des échanges commerciaux avec les Parties
 
 L’article ci-après est ajouté au Protocole en tant qu’art. 4A:
-1. Lorsque, après la date d’élimination qui lui est applicable pour une substance
-réglementée donnée, une Partie n’est pas en mesure, bien qu’ayant pris toutes les
-mesures pratiques pour s’acquitter de ses obligations en vertu du Protocole, de met-
-
+1. Lorsque, après la date d’élimination qui lui est applicable pour une substance réglementée donnée, une Partie n’est pas en mesure, bien qu’ayant pris toutes les mesures pratiques pour s’acquitter de ses obligations en vertu du Protocole, de mettre
 RO 2003 3288; FF 2002 906
 1
 RO 2003 3287
@@ -63,8 +60,10 @@ RS 0.814.021
 
 Protection de l'équilibre écologique
 
-tre un terme à la production de ladite substance destinée à la consommation intérieure, aux fins d’utilisations autres que celles que les Parties ont décidé de considérer comme essentielles, ladite Partie interdit l’exportation de quantités utilisées, recyclées et régénérées de ladite substance lorsque ces quantités sont destinées à
-d’autres fins que la destruction.
+un terme à la production de ladite substance destinée à la consommation intérieure,
+aux fins d’utilisations autres que celles que les Parties ont décidé de considérer
+comme essentielles, ladite Partie interdit l’exportation de quantités utilisées, recyclées et régénérées de ladite substance lorsque ces quantités sont destinées à d’autres
+fins que la destruction.
 2. Le par. 1 du présent article s’applique sous réserve de l’application de l’art. 11 de
 la Convention et de la procédure de non respect élaborée au titre de l’art. 8 du Protocole.
 F. Art. 4B
@@ -100,16 +99,14 @@ Entrée en vigueur
 
 1. Le présent Amendement entre en vigueur le 1er janvier 1999, sous réserve du dépôt à cette date d’au moins 20 instruments de ratification, d’acceptation ou
 d’approbation de l’Amendement ou d’adhésion à l’Amendement par des Etats ou
-des organisations régionales d’intégration économique Parties au Protocole de
-Montréal relatif à des substances qui appauvrissent la couche d’ozone. Si à cette
+des organisations régionales d’intégration économique Parties au Protocole de Montréal relatif à des substances qui appauvrissent la couche d’ozone. Si à cette date ces
 2
 
-Substances qui appauvrissent la couche d’ozone Amendement au Prot. de Montréal du 17 sept. 1997
+Substances qui appauvrissent la couche d'ozone Amendement au Prot. de Montréal du 17 sept. 1997
 
 0.814.021.3
 
-date ces conditions n’ont pas été remplies, le présent Amendement entre en vigueur
-le quatre-vingt-dixième jour suivant la date à laquelle ces conditions ont été remplies.
+conditions n’ont pas été remplies, le présent Amendement entre en vigueur le quatrevingt-dixième jour suivant la date à laquelle ces conditions ont été remplies.
 2. Aux fins du par. 1, aucun desdits instruments déposés par une organisation régionale d’intégration économique ne doit être considéré comme un instrument venant s’ajouter aux instruments déjà déposés par les Etats membres de ladite organisation.
 3. Postérieurement à l’entrée en vigueur du présent Amendement, comme cela est
 prévu au par. 1, l’Amendement entre en vigueur pour toute autre Partie au Protocole
@@ -122,7 +119,7 @@ le quatre-vingt-dixième jour à compter de la date du dépôt de son instrument
 
 Protection de l'équilibre écologique
 
-Champ d’application de l’amendement le 28 juillet 2003
+Champ d’application de l’amendement le 10 juin 2004
 Etats parties
 
 Ratification
@@ -138,6 +135,7 @@ Bahreïn
 Bangladesh
 Barbade
 Bolivie
+Bosnie et Herzégovine
 Bulgarie
 Burkina Faso
 Burundi
@@ -153,12 +151,15 @@ Congo (Brazzaville)
 Corée (Nord)
 Corée (Sud)
 Croatie
+Danemark*
 Djibouti
 Egypte
 El Salvador
 Espagne
 Estonie
+Etats-Unis
 Finlande
+France
 Gabon
 Géorgie
 Grenade
@@ -167,10 +168,6 @@ Guinée-Bissau
 Guyana
 Haïti
 Hongrie
-Inde
-Iran
-Islande
-Israël
 
 5 janvier
 10 février
@@ -182,6 +179,7 @@ Israël
 27 juillet
 10 décembre
 12 avril
+11 août
 24 novembre
 11 novembre
 18 octobre
@@ -201,6 +199,7 @@ Israël
 2001
 2002 A
 1999 A
+2003 A
 1999
 2002
 2001
@@ -220,6 +219,7 @@ Israël
 25 octobre
 10 mars
 10 novembre
+9 novembre
 22 février
 9 février
 16 janvier
@@ -239,6 +239,7 @@ Israël
 2001
 2003
 1999
+2003
 2000
 2003
 2002
@@ -254,12 +255,15 @@ Israël
 13 décembre
 19 août
 8 septembre
+24 septembre
 30 juillet
 20 juillet
 8 décembre
 11 mai
 11 avril
+1er octobre
 18 juin
+25 juillet
 4 décembre
 12 juillet
 20 mai
@@ -268,10 +272,6 @@ Israël
 23 juillet
 29 mars
 26 juillet
-3 mars
-17 octobre
-8 février
-28 mai
 
 2000
 2002 A
@@ -279,24 +279,23 @@ Israël
 2001 A
 1998
 2000
-1999 A
-2000
-2000 A
-1999
-2003 A
-2001
-2000 A
-2000 A
-1999 A
-2002 A
-2002 A
-1999
-2000 A
-1999
-2003 A
-2001
-2000
 2003
+1999 A
+2000
+2000 A
+1999
+2003 A
+2003
+2001
+2003
+2000 A
+2000 A
+1999 A
+2002 A
+2002 A
+1999
+2000 A
+1999
 
 15 février
 2 mars
@@ -304,12 +303,15 @@ Israël
 13 mars
 10 novembre
 7 décembre
+23 décembre
 10 novembre
 18 octobre
 8 mars
 10 novembre
 10 juillet
+30 décembre
 16 septembre
+23 octobre
 4 mars
 10 octobre
 10 novembre
@@ -318,10 +320,6 @@ Israël
 10 novembre
 27 juin
 10 novembre
-1er juin
-15 janvier
-8 mai
-26 août
 
 2001
 2003
@@ -329,12 +327,15 @@ Israël
 2002
 1999
 2000
+2003
 1999
 2000
 2001
 1999
 2003
+2003
 2001
+2003
 2001
 2000
 1999
@@ -343,10 +344,6 @@ Israël
 1999
 2000
 1999
-2003
-2002
-2000
-2003
 
 4
 
@@ -354,14 +351,21 @@ Entrée en vigueur
 
 0.814.021.3
 
-Substances qui appauvrissent la couche d’ozone Amendement au Prot. de Montréal du 17 sept. 1997
+Substances qui appauvrissent la couche d'ozone Amendement au Prot. de Montréal du 17 sept. 1997
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Iles Cook
+Iles Marshall
+Inde
+Iran
+Islande
+Israël
 Italie
+Jamaïque
 Japon
 Jordanie
 Kenya
@@ -369,19 +373,22 @@ Kirghizistan
 Koweït
 Lettonie
 Liban
+Liechtenstein
+Lituanie
 Luxembourg
 Macédoine
 Madagascar
 Malaisie
 Maldives
 Mali
-Marshall, Iles
+Malte
 Maurice
 Micronésie
 Monaco
 Mongolie
 Niger
 Nigéria
+Nioué
 Norvège
 Nouvelle-Zélande
 Tokelau
@@ -391,22 +398,19 @@ Panama
 Paraguay
 Pays-Bas
 Pologne
+Portugal
 République tchèque
 Roumanie
 Royaume-Uni
-Sainte-Lucie
-Saint-Kitts-et-Nevis
-Salomon, Iles
-Samoa
-Sao Tomé-et-Principe
-Sénégal
-Seychelles
-Sierra Leone
-Singapour
-Slovaquie
-Slovénie
 
+22 décembre
+27 janvier
+3 mars
+17 octobre
+8 février
+28 mai
 1er mai
+24 septembre
 30 août
 3 février
 12 juillet
@@ -414,19 +418,22 @@ Slovénie
 13 juin
 14 juin
 31 juillet
+23 décembre
+17 mars
 8 février
 31 août
 16 janvier
 26 octobre
 27 septembre
 7 mars
-27 janvier
+22 décembre
 24 mars
 27 novembre
 26 juillet
 28 mars
 8 octobre
 27 septembre
+22 décembre
 30 décembre
 3 juin
 3 juin
@@ -436,24 +443,21 @@ Slovénie
 27 avril
 21 février
 6 décembre
+3 octobre
 5 novembre
 21 mai
 12 octobre
-24 août
-25 février
-17 août
-4 octobre
-19 novembre
-12 août
-26 août
-29 août
-22 septembre
-3 novembre
-15 novembre
 
 Entrée en vigueur
 
+2003 A
+2003 A
+2003 A
 2001
+2000
+2003
+2001
+2003 A
 2002
 1999
 2000
@@ -461,19 +465,22 @@ Entrée en vigueur
 2003 A
 2002
 2000 A
+2003
+2004
 1999
 1999 A
 2002 A
 2001
 2001
 2003
-2003 A
+2003
 2003
 2001 A
 2001
 2002
 1999
 2001
+2003 A
 1998
 1999
 1999
@@ -483,22 +490,19 @@ Entrée en vigueur
 2001
 2000
 1999
+2003
 1999
 2001
 2001
-1999 A
-1999
-1999 A
-2001
-2001 A
-1999 A
-2002 A
-2001 A
-2000 A
-1999
-1999
 
+23 mars
+27 avril
+1er juin
+15 janvier
+8 mai
+26 août
 30 juillet
+23 décembre
 28 novembre
 10 novembre
 10 octobre
@@ -506,19 +510,22 @@ Entrée en vigueur
 11 septembre
 12 septembre
 29 octobre
+22 mars
+15 juin
 10 novembre
 29 novembre
 16 avril
 24 janvier
 26 décembre
 5 juin
-27 avril
+21 mars
 22 juin
 25 février
 24 octobre
 26 juin
 6 janvier
 26 décembre
+21 mars
 10 novembre
 10 novembre
 10 novembre
@@ -528,22 +535,19 @@ Entrée en vigueur
 26 juillet
 21 mai
 5 mars
+1er janvier
 3 février
 19 août
 10 janvier
-22 novembre
-10 novembre
-15 novembre
-2 janvier
-17 février
-10 novembre
-24 novembre
-27 novembre
-21 décembre
-1er février
-13 février
 
+2004
+2003
+2003
+2002
+2000
+2003
 2001
+2003
 2002
 1999
 2000
@@ -551,19 +555,22 @@ Entrée en vigueur
 2003
 2002
 2000
+2004
+2004
 1999
 1999
 2002
 2002
 2001
 2003
+2004
 2003
-2003
 2002
 2001
 2002
 2000
 2001
+2004
 1999
 1999
 1999
@@ -573,21 +580,10 @@ Entrée en vigueur
 2001
 2000
 2000
+2004
 2000
 2001
 2002
-1999
-1999
-1999
-2002
-2002
-1999
-2002
-2001
-2000
-2000
-2000
-
 5
 
 0.814.021.3
@@ -599,7 +595,20 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Rwanda
+Sainte-Lucie
+Saint-Kitts-et-Nevis
+Salomon, Iles
+Samoa
+Sao Tomé-et-Principe
+Sénégal
+Seychelles
+Sierra Leone
+Singapour
+Slovaquie
+Slovénie
 Somalie
+Soudan
 Sri Lanka
 Suède
 Suisse
@@ -608,14 +617,29 @@ Tanzanie
 Tchad
 Thaïlande
 Togo
+Tonga
 Trinité-et-Tobago
 Tunisie
+Turquie
 Tuvalu
 Uruguay
 Venezuela
 Yémen
 
+7 janvier
+24 août
+25 février
+17 août
+4 octobre
+19 novembre
+12 août
+26 août
+29 août
+22 septembre
+3 novembre
+15 novembre
 1er août
+18 mai
 20 août
 12 juillet
 28 août
@@ -624,18 +648,35 @@ Yémen
 30 mai
 23 juin
 26 novembre
+26 novembre
 10 juin
 19 octobre
+24 octobre
 31 août
 16 février
 13 mai
 23 avril
 
+*
+
 6
 
 Entrée en vigueur
 
+2004 A
+1999 A
+1999
+1999 A
+2001
 2001 A
+1999 A
+2002 A
+2001 A
+2000 A
+1999
+1999
+2001 A
+2004 A
 1999 A
 1999
 2002
@@ -644,14 +685,29 @@ Entrée en vigueur
 2001
 2003
 2001
+2003
 1999
 1999
+2003
 2000
 2000 A
 2002
 2001 A
 
+6 avril
+22 novembre
+10 novembre
+15 novembre
+2 janvier
+17 février
+10 novembre
+24 novembre
+27 novembre
+21 décembre
+1er février
+13 février
 30 octobre
+16 août
 18 novembre
 10 novembre
 26 novembre
@@ -660,14 +716,29 @@ Entrée en vigueur
 28 août
 22 septembre
 24 février
+24 février
 10 novembre
 17 janvier
+24 janvier
 29 novembre
 16 mai
 11 août
 22 juillet
 
+2004
+1999
+1999
+1999
+2002
+2002
+1999
+2002
 2001
+2000
+2000
+2000
+2001
+2004
 1999
 1999
 2002
@@ -676,9 +747,17 @@ Entrée en vigueur
 2001
 2003
 2002
+2004
 1999
 2000
+2004
 2000
 2000
 2002
 2001
+
+Déclarations, voir ci-après.
+Les déclarations ne sont pas publiées au RO. Les textes en français et en anglais pourront
+être consultés à l’adresse du site Internet des Nations Unies: http://untreaty.un.org/
+ou obtenus à la Direction du droit international public (DDIP),
+Section des traités internationaux, 3003 Berne.
