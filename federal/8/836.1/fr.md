@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1952/823_843_839"
 title: "Loi fédérale du 20 juin 1952 sur les allocations familiales dans l'agriculture (LFA)"
 short: "LFA"
 lang: "fr"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/823_843_839/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1952-823_843_839-20020101-fr-pdf-a.pdf"
+version: "2002-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/823_843_839/20020601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1952-823_843_839-20020601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,10 +16,10 @@ sur les allocations familiales dans l’agriculture
 836.1
 
 (LFA)1
-du 20 juin 1952 (Etat le 28 décembre 2001)
+du 20 juin 1952 (Etat le 7 mai 2002)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu les art. 31bis, al. 3, let. b, 34quinquies, al. 2, et 64bis de la constitution fédérale2;3
+vu les art. 31bis, al. 3, let. b, et 64bis de la constitution fédérale2;3
 vu le message du Conseil fédéral du 15 février 19524,
 arrête:
 
@@ -53,11 +53,12 @@ Nouvelle teneur selon le ch. I de la LF du 14 déc. 1979, en vigueur depuis
 le 1er avril 1980 (RO 1980 276 280; FF 1979 II 737). Selon la même disposition,
 les titres marginaux ont été remplacés par des titres médians.
 2
-[RS 1 3; RO 1996 2503]
+[RS 1 3; RO 1996 2502]. Aux dispositions mentionnées correspondent actuellement les
+art. 104 et 123 de la cst. du 18 avril 1999 (RS 101).
 3
-Nouvelle teneur selon le ch. I de la LF du 14 déc. 1979, en vigueur depuis
-le 1er avril 1980 (RO 1980 276 280; FF 1979 II 737). Selon la même disposition, les titres
-marginaux ont été remplacés par des titres médians.
+Nouvelle teneur selon le ch. I 11 de la LF du 8 oct. 1999 sur l'Ac. entre d'une part, la
+Confédération suisse et, d'autre part, la CE et ses Etats membres sur la libre circulation
+des personnes, en vigueur depuis le 1er juin 2002 (RO 2002 701 721; FF 1999 5440).
 4
 FF 1952 I 208
 5
@@ -174,14 +175,6 @@ de compensation cantonales.
 4 Afin d’éviter des cas de rigueur, il fixe une limite de revenu flexible ou prévoit un
 échelonnement des allocations. Il tient compte, à cet effet, de l’évolution économique et des répercussions financières.18
 
-Art. 6
-
-Délimitation des régions de montagne
-
-1 La limite type établie par le cadastre fédéral de la production agricole est indicative
-
-pour la délimitation des régions de montagne.
-
 14
 15
 16
@@ -201,9 +194,18 @@ Introduit par le ch. I de la LF du 16 déc. 1983, en vigueur depuis le 1er avril
 
 836.1
 
+Art. 6
+
 Allocations familiales
 
-2 Les exploitations séparées, c’est-à-dire sises partiellement dans une région de
+Délimitation des régions de montagne
+
+1 La limite type établie par le cadastre fédéral de la production agricole est indicative
+
+pour la délimitation des régions de montagne.
+2 Les
+
+exploitations séparées, c’est-à-dire sises partiellement dans une région de
 plaine et partiellement dans une région de montagne doivent être considérées comme
 exploitations de montagne si la partie la plus importante de l’exploitation, du point
 de vue économique, se trouve en montagne.
@@ -516,8 +518,73 @@ Dispositions pénales
 Les art. 87 à 91 de la loi sur l’assurance-vieillesse et survivants sont applicables aux
 personnes qui violent les dispositions de la présente loi de l’une des manières qualifiées dans ces articles.
 
-V. Dispositions d’exécution et dispositions finales
-Art. 2438
+V. 38 Relation avec le droit européen
+Art. 23a39
+Sont également applicables aux personnes visées à l’art. 2 du Règlement
+no 1408/7140 en ce qui concerne les prestations prévues à l’art. 4 dudit règlement
+tant qu’elles sont comprises dans le champ d’application matériel de la présente loi:
+a.
+
+35
+36
+37
+38
+
+39
+
+40
+
+41
+42
+
+43
+
+l’Accord du 21 juin 1999 entre, d’une part, la Confédération suisse et,
+d’autre part, la Communauté européenne et ses Etats membres sur la libre
+circulation des personnes41, son annexe II et les Règlements nos 1408/71 et
+574/7242 dans leur version adaptée43;
+RS 173.110
+Nouvelle teneur selon le ch. I de la LF du 14 déc. 1973, en vigueur depuis
+le 1er avril 1974 (RO 1974 689; FF 1973 I 1370).
+Pour la procédure devant le TFA sont actuellement applicables les art. 132 à 135 OJ,
+dans la teneur du 20 déc. 1968 (RS 173.110).
+Introduit par le ch. I 11 de la LF du 8 oct. 1999 sur l'Ac. entre d'une part, la
+Confédération suisse et, d'autre part, la CE et ses Etats membres sur la libre circulation
+des personnes, en vigueur depuis le 1er juin 2002 (RO 2002 701 721; FF 1999 5440).
+Nouvelle teneur selon le ch. I 10 de la LF du 14 déc. 2001 relative aux dispositions
+concernant la libre circulation des personnes de l'Ac. amendant la Conv. instituant
+l'AELE, en vigueur depuis le 1er juin 2002 (RO 2002 685 700; FF 2001 4729).
+Règlement (CEE) no 1408/71 du Conseil, du 14 juin 1971 relatif à l’application des
+régimes de sécurité sociale aux travailleurs salariés et à leur famille qui se déplacent à
+l’intérieur de la Communauté (JO no L 149 du 5 juillet 1971) (codifié par le Règlement
+(CE) no 118/97 du Conseil, du 2 déc. 1996 (JO no L 28 du 30 janv. 1997);
+modifié en dernier lieu par le Règlement (CE) no 307/1999 du Conseil, du 8 fév. 1999
+(JO no L 38 du 12 fév. 1999).
+RS 0.142.112.681; FF 1999 6319
+Règlement (CEE) no 574/72 du Conseil du 21 mars 1972 relatif à l’application du
+Règlement (CEE) 1408/71 (JO no L 74 du 27 mars 1972) (également codifié par le
+Règlement (CE) no 118/97 du Conseil, du 2 déc. 1996 (JO no L 28 du
+30 janv. 1997); modifié en dernier lieu par le Règlement (CE) no 307/1999 du Conseil,
+du 8 fév. 1999 (JO no L 38 du 12 fév. 1999).
+RS 0.831.109.268.1/.11. Une version consolidée provisoire des Règlements (CEE) nos
+1408/71 et 574/72, y compris les modifications introduites par le Règlement (CE) no
+307/1999 du Conseil, peut être obtenue à l’Office fédéral des assurances sociales, 3003
+Berne. Seule fait foi la version publiée dans le Journal Officel des CE.
+
+9
+
+836.1
+
+Allocations familiales
+
+b.
+
+l’Accord du 21 juin 2001 amendant la Convention instituant l’Association
+européenne de libre-échange44, son annexe O, l’appendice 2 de l’annexe O
+et les Règlements nos 1408/71 et 574/72 dans leur version adaptée45.
+
+VI.46 Dispositions d’exécution et dispositions finales
+Art. 2447
 
 Relation avec le droit cantonal
 
@@ -542,34 +609,25 @@ Art. 25
 
 Application de la loi sur l’assurance-vieillesse et survivants
 
-A défaut d’une prescription d’exécution suffisante dans la présente loi, sont applicables, par analogie, les dispositions de la loi sur l’assurance-vieillesse et survivants39.
-
-35
-36
-37
-38
-39
-
-RS 173.110
-Nouvelle teneur selon le ch. I de la LF du 14 déc. 1973, en vigueur depuis
-le 1er avril 1974 (RO 1974 689; FF 1973 I 1370).
-Pour la procédure devant le TFA sont actuellement applicables les art. 132 à 135 OJ,
-dans la teneur du 20 déc. 1968 (RS 173.110).
-Nouvelle teneur selon le ch. I de la LF du 16 mars 1962, en vigueur depuis
-le 1er juillet 1962 (RO 1962 795 798; FF 1961 II 457).
-RS 831.10
-
-9
-
-836.1
-
+A défaut d’une prescription d’exécution suffisante dans la présente loi, sont applicables, par analogie, les dispositions de la loi sur l’assurance-vieillesse et survivants48.
 Art. 26
-
-Allocations familiales
 
 Entrée en vigueur et exécution
 
 1 La présente loi entre en vigueur le 1er janvier 1953.
 2 Le Conseil fédéral est chargé de son exécution; il édicte les dispositions d’application.
 
+44
+45
+46
+47
+48
+
 10
+
+RS 0.632.31; FF 2001 4792
+RS 0.831.106.1/.11
+Anciennement V.
+Nouvelle teneur selon le ch. I de la LF du 16 mars 1962, en vigueur depuis
+le 1er juillet 1962 (RO 1962 795 798; FF 1961 II 457).
+RS 831.10
