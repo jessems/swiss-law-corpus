@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/3324_3324_3324"
 title: "Ordinanza del DFF del 19 ottobre 1993 sull'imposta alla fonte nel quadro dell'imposta federale diretta (Ordinanza sull'imposta alla fonte, OIFo)"
 short: "OIFo"
 lang: "it"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3324_3324_3324/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3324_3324_3324-20020101-it-pdf-a.pdf"
+version: "2002-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3324_3324_3324/20020601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3324_3324_3324-20020601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ dell’imposta federale diretta
 642.118.2
 
 (Ordinanza sull’imposta alla fonte, OIFo1)
-del 19 ottobre 1993 (Stato 4 settembre 2001)
+del 19 ottobre 1993 (Stato 9 luglio 2002)
 
 Il Dipartimento federale delle finanze,
 visti gli articoli 88 capoverso 4, 90 capoverso 2, 92 capoverso 5,
@@ -222,8 +222,8 @@ fini della determinazione dell’aliquota d’imposta è calcolato il reddito me
 20 per cento delle entrate lorde. È fatta salva la possibilità di documentare spese più
 elevate.
 4 Le prestazioni in natura vengono di regola valutate secondo le tariffe vigenti per
-
 l’assicurazione federale per la vecchiaia e per i superstiti.
+
 Art. 8
 
 Amministratori
@@ -287,6 +287,12 @@ Provvigione di riscossione
 Per la sua collaborazione il debitore della prestazione imponibile riceve una provvigione di riscossione (art. 88 cpv. 4 e 100 cpv. 3 LIFD) la cui aliquota e le cui modalità sono fissate dal Cantone; l’aliquota non deve tuttavia essere inferiore al 2 per
 cento né superare il 4 per cento dell’ammontare complessivo dell’imposta alla fonte;
 può essere differenziata a seconda della natura e dell’ammontare delle entrate imponibili.
+Art. 13a6
+
+Obbligo di annunciare dei datori di lavoro
+
+I datori di lavoro che impiegano cittadini degli Stati membri della Comunità europea
+(CE) e dell’Associazione europea di libero scambio (AELS) hanno l’obbligo di annunciarli all’autorità fiscale competente, entro otto giorni dall’inizio della loro attività, tramite il modulo previsto.
 Art. 14
 
 Competenza territoriale
@@ -311,7 +317,17 @@ Restituzione
 
 Se il debitore della prestazione imponibile ha operato una trattenuta troppo elevata
 (art. 138 cpv. 2 LIFD) e ha già consegnato i conteggi alla competente autorità fiscale, questa può restituire la somma eccedente direttamente al contribuente.
+6
+
+Introdotto dal n. I dell’O del DFF del 13 mag. 2002 (RU 2002 1621).
+
+5
+
+642.118.2
+
 Art. 17
+
+Imposte
 
 Ripartizione tra la Confederazione e i Cantoni
 
@@ -321,15 +337,7 @@ alla fonte trattenute dal Cantone richiede un dispendio sproporzionato, il conte
 va compilato su base forfettaria.
 2 L’Amministrazione federale delle contribuzioni stabilisce questa quota forfettaria
 d’intesa con il Cantone, fondandosi su criteri di calcolo uniformi.
-
-5
-
-642.118.2
-
-Imposte
-
 3 Conformemente all’articolo 196 LIFD, i Cantoni versano la quota federale delle
-
 somme riscosse nel corso di un mese entro la fine del mese successivo.
 
 Sezione 4: Disposizioni finali
@@ -353,7 +361,7 @@ La presente ordinanza entra in vigore il 1° gennaio 1995.
 
 Imposta alla fonte
 
-Appendice6
+Appendice7
 1.
 
 L’imposta alla fonte sui proventi sostitutivi di cui all’articolo 3 capoverso 3
@@ -392,7 +400,7 @@ Sulle prestazioni in capitale superiori a 725 000 franchi l’imposta alla fonte
 ammonta uniformemente al 2,30 per cento dell’ammontare lordo.
 4.
 
-6
+7
 
 Conformemente all’articolo 12 OIFo l’imposta alla fonte non è riscossa se le
 entrate lorde imponibili sono inferiori a:

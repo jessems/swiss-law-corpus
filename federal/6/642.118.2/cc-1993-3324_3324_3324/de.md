@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/3324_3324_3324"
 title: "Verordnung des EFD vom 19. Oktober 1993 über die Quellensteuer bei der direkten Bundessteuer (Quellensteuerverordnung, QStV)"
 short: "QStV"
 lang: "de"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3324_3324_3324/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3324_3324_3324-20020101-de-pdf-a.pdf"
+version: "2002-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3324_3324_3324/20020601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3324_3324_3324-20020601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ bei der direkten Bundessteuer
 642.118.2
 
 (Quellensteuerverordnung, QStV)
-vom 19. Oktober 1993 (Stand am 4. September 2001)
+vom 19. Oktober 1993 (Stand am 9. Juli 2002)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf die Artikel 88 Absatz 4, 90 Absatz 2, 92 Absatz 5, 100 Absatz 3
@@ -209,11 +209,8 @@ und Referenten
 mindert um die direkt durch die Veranstaltung bedingten Gewinnungskosten
 (Abs. 3), dividiert durch die Zahl der Auftritts- und Probetage.
 2 Ist bei Gruppen der Anteil des einzelnen Mitglieds nicht bekannt oder schwer zu
-
 ermitteln, wird für die Bestimmung des Steuersatzes das durchschnittliche Tageseinkommen pro Kopf berechnet.
-3 Für den Abzug der Gewinnungskosten ist eine Pauschale von 20 Prozent der Brut-
-
-toeinkünfte zulässig. Der Nachweis höherer Kosten bleibt vorbehalten.
+3 Für den Abzug der Gewinnungskosten ist eine Pauschale von 20 Prozent der Bruttoeinkünfte zulässig. Der Nachweis höherer Kosten bleibt vorbehalten.
 4 Naturalleistungen werden in der Regel nach den für die eidgenössische Alters- und
 
 Hinterlassenenversicherung geltenden Ansätzen bewertet.
@@ -239,12 +236,10 @@ Im Ausland wohnhafte Empfängerinnen und Empfänger von Renten
 
 keine abweichende staatsvertragliche Regelung besteht, unterliegen die
 Renten nach den Artikeln 95 und 96 DBG der Quellensteuer.
-
-2 Wird die Quellensteuer nicht erhoben, weil die Besteuerung dem andern Vertrags-
-
-staat zusteht, so hat sich der Schuldner der steuerbaren Leistung den ausländischen
+2 Wird die Quellensteuer nicht erhoben, weil die Besteuerung dem andern Vertragsstaat zusteht, so hat sich der Schuldner der steuerbaren Leistung den ausländischen
 Wohnsitz der Empfängerin oder des Empfängers schriftlich bestätigen zu lassen und
 diesen periodisch zu überprüfen.
+
 Art. 11
 
 Im Ausland wohnhafte Empfängerinnen und Empfänger
@@ -285,6 +280,14 @@ Bezugsprovision
 Der Schuldner der steuerbaren Leistung erhält für seine Mitwirkung eine Bezugsprovision (Art. 88 Abs. 4 und 100 Abs. 3 DBG), deren Ansatz und Modalitäten der
 Kanton festlegt, jedoch mindestens 2 und höchstens 4 Prozent des gesamten Quellensteuerbetrages; sie kann nach Art und Höhe der steuerbaren Einkünfte abgestuft
 werden.
+Art. 13a5
+
+Meldepflicht der Arbeitgeber
+
+Arbeitgeber haben die Beschäftigung von Staatsangehörigen der Mitgliedstaaten der
+Europäischen Gemeinschaft (EG) und der Europäischen Freihandelsassoziation
+(EFTA) der zuständigen Steuerbehörde innert acht Tagen ab Stellenantritt auf dem
+hierfür vorgesehenen Formular zu melden.
 Art. 14
 
 Örtliche Zuständigkeit
@@ -296,7 +299,18 @@ Steuerabzüge nach den Tarifen und Weisungen seines Wohnsitz-, Sitz- oder Betrie
 
 ren Leistung in den Fällen nach Absatz 1, zweiter Satz, die Steuer nach dem Tarif
 des zuständigen Kantons erheben und sie direkt diesem Kanton abliefern.
+
+5
+
+Eingefügt durch Ziff. I der V des EFD vom 13. Mai 2002 (AS 2002 1621).
+
+5
+
+642.118.2
+
 Art. 15
+
+Steuern
 
 Fälligkeit der Steuer
 
@@ -308,13 +322,7 @@ Rückerstattung
 
 Hat der Schuldner der steuerbaren Leistung einen zu hohen Steuerabzug vorgenommen (Art. 138 Abs. 2 DBG) und hierüber bereits mit der zuständigen Steuerbehörde
 abgerechnet, so kann diese den Differenzbetrag direkt der oder dem Steuerpflichtigen zurückerstatten.
-5
-
-642.118.2
-
 Art. 17
-
-Steuern
 
 Abrechnung zwischen Bund und Kantonen
 
@@ -351,7 +359,7 @@ Diese Verordnung tritt am 1. Januar 1995 in Kraft.
 
 Quellensteuerverordnung
 
-Anhang5
+Anhang6
 
 1.
 
@@ -392,7 +400,7 @@ DBG:
 Auf Kapitalleistungen über 725 000 Franken beträgt die Quellensteuer einheitlich 2,30 Prozent des Bruttobetrages.
 4.
 
-5
+6
 
 Die Quellensteuer wird nach Artikel 12 QStV nicht erhoben, wenn die steuerbaren Bruttoeinkünfte weniger betragen als:
 – bei Künstlerinnen, Künstlern, Sportlerinnen, Sportlern, Referentinnen und
