@@ -4,8 +4,8 @@ sr: "946.208.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/430"
 title: "Ordinanza del 2 ottobre 2000 che istituisce provvedimenti nei confronti del Myanmar"
 lang: "it"
-version: "2002-11-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/430/20021120/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-430-20021120-it-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/430/20030101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-430-20030101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,10 +15,10 @@ del Myanmar
 
 946.208.2
 
-del 2 ottobre 2000 (Stato 24 dicembre 2002)
+del 2 ottobre 2000 (Stato 10 dicembre 2002)
 
 Il Consiglio federale svizzero,
-visto l’articolo 184 capoverso 3 della Costituzione federale1,
+visto l’articolo 2 della legge federale del 22 marzo 20021 sull’applicazione di sanzioni internazionali (Legge sugli embarghi, LEmb),2
 ordina:
 
 Art. 1
@@ -34,7 +34,7 @@ accessori e pezzi di ricambio, a destinazione del Myanmar.
 nell’allegato 1, che possono essere utilizzati per la repressione interna o a fini terroristici, a destinazione del Myanmar.
 3 I capoversi 1 e 2 si applicano soltanto per quanto non siano applicabili la legge del
 
-13 dicembre 19962 sul controllo dei beni a duplice impiego e la legge del 13 dicembre 19963 sul materiale bellico con le relative ordinanze d’esecuzione.
+13 dicembre 19963 sul controllo dei beni a duplice impiego e la legge del 13 dicembre 19964 sul materiale bellico con le relative ordinanze d’esecuzione.
 Art. 2
 
 Blocco degli averi e del traffico dei pagamenti
@@ -50,27 +50,31 @@ tamente o indirettamente a loro disposizione.
 
 essere eccezionalmente autorizzati se servono a tutelare interessi svizzeri. Il Segretariato di Stato dell’economia (Seco) si pronuncia su queste eccezioni dopo aver consultato la Direzione politica del Dipartimento federale degli affari esteri (DFAE) e
 l’Amministrazione federale delle finanze (AFF).
-Art. 3
 
-Dichiarazione obbligatoria
-
-1 Le persone e le istituzioni che detengono o gestiscono averi che si deve presumere
-
-siano soggetti al blocco degli averi di cui all’articolo 2 capoverso 1 devono dichiararli senza indugio al Seco.
 RU 2000 2648
 1
-RS 101
+RS 946.231
 2
-RS 946.202
+Nuovo testo giusta il n. I dell’O del 30 ott. 2002, in vigore dal 1° gen. 2003
+(RU 2002 3955).
 3
+RS 946.202
+4
 RS 514.51
 
 1
 
 946.208.2
 
+Art. 3
+
 Commercio con l’estero
 
+Dichiarazione obbligatoria
+
+1 Le persone e le istituzioni che detengono o gestiscono averi che si deve presumere
+
+siano soggetti al blocco degli averi di cui all’articolo 2 capoverso 1 devono dichiararli senza indugio al Seco.
 2 Nella dichiarazione devono figurare i nomi dei beneficiari, l’oggetto e l’importo
 degli averi bloccati.
 
@@ -85,7 +89,7 @@ loro famiglie.
 2 L’Ufficio federale degli stranieri può, per ragioni umanitarie comprovate, concede-
 
 re deroghe per la partecipazione a riunioni di organismi internazionali, di conferenze
-internazionali o a dialoghi politici concernenti il Myanmar oppure per tutelare interessi svizzeri.4
+internazionali o a dialoghi politici concernenti il Myanmar oppure per tutelare interessi svizzeri.5
 Art. 5
 
 Definizioni
@@ -93,10 +97,14 @@ Definizioni
 Nella presente ordinanza si intendono per:
 a.
 
-averi: valori patrimoniali, compresi denaro contante, assegni, crediti monetari, cambiali, ordini o altri strumenti di pagamento, depositi, debiti e riconoscimenti di debito, cartevalori e titoli di debito, certificati azionari, obbligazioni, titoli di credito, opzioni, obbligazioni fondiarie, derivati; interessi,
-dividendi o altri redditi o plusvalori generati da valori patrimoniali; crediti,
-diritti a compensazione, garanzie, fideiussioni o altri impegni finanziari; accrediti, polizze di carico, contratti di assicurazione, documenti di titolarizzazione di quote di fondi o altre risorse finanziarie e qualsiasi altro strumento
-di finanziamento delle esportazioni;
+averi: valori patrimoniali, compresi denaro contante, assegni, crediti
+monetari, cambiali, ordini o altri strumenti di pagamento, depositi, debiti e
+riconoscimenti di debito, cartevalori e titoli di debito, certificati azionari,
+obbligazioni, titoli di credito, opzioni, obbligazioni fondiarie, derivati;
+interessi, dividendi o altri redditi o plusvalori generati da valori patrimoniali;
+crediti, diritti a compensazione, garanzie, fideiussioni o altri impegni finanziari; accrediti, polizze di carico, contratti di assicurazione, documenti di
+titolarizzazione di quote di fondi o altre risorse finanziarie e qualsiasi altro
+strumento di finanziamento delle esportazioni;
 
 b.
 
@@ -104,149 +112,63 @@ blocco degli averi: l’impedimento di ogni atto che permetta la gestione o
 l’utilizzazione degli averi, fatte salve le normali operazioni effettuate dagli
 istituti finanziari.
 
-Art. 6
+Art. 5a6
 
-Disposizioni penali
+Controllo
 
-1 Chiunque viola intenzionalmente una disposizione della presente ordinanza è pu-
+1 Il Seco effettua i controlli.
+2 Il controllo al confine compete all’Amministrazione federale delle dogane.
 
-nito con l’arresto o con la multa fino a 500 000 franchi.
-2 In caso di infrazione colposa il massimo della multa è di 50 000 franchi.
-3 Il tentativo è punibile.
-4 L’azione penale si prescrive in cinque anni.
-5 La legge federale del 22 marzo 19745 sul diritto penale amministrativo è applica-
-
-bile. Il Seco è incaricato di perseguire e giudicare le infrazioni.
-6 Il Seco può sequestrare o confiscare le merci di cui all’articolo 1 nonché i veicoli o
-
-altri mezzi impiegati per il trasporto delle stesse.
-
-4
 5
+6
 
 2
 
 Nuovo testo giusta il n. I dell’O del 30 set. 2002 (RU 2002 3126).
-RS 313.0
+Introdotto dal n. I dell’O del 30 ott. 2002, in vigore dal 1° gen. 2003 (RU 2002 3966).
 
 Provvedimenti nei confronti del Myanmar
 
+Art. 67
+
 946.208.2
 
-7 Se vi è violazione simultanea delle disposizioni della presente ordinanza e di
+Disposizioni penali
 
-quelle della legge federale del 1° ottobre 19256 sulle dogane, della legge federale del
-13 dicembre 19967 sul materiale bellico o della legge del 13 dicembre 19968 sul
-controllo dei beni a duplice impiego, si applicano esclusivamente le disposizioni penali della legge in questione, fatte salve le infrazioni alla dichiarazione obbligatoria
-di cui all’articolo 3 della presente ordinanza.
-Art. 7
+1 Chiunque viola gli articoli 1, 2 e 4 della presente ordinanza è punito conforme-
 
-Collaborazione con le autorità estere e con le Nazioni Unite
+mente all’articolo 9 della legge sugli embarghi.
+2 Chiunque
 
-1 Le autorità preposte all’esecuzione, controllo, prevenzione e perseguimento penale
+viola l’articolo 3 della presente ordinanza è punito conformemente
+all’articolo 10 della legge sugli embarghi.
+3 Le infrazioni punibili conformemente agli articoli 9 e 10 della legge sugli embar-
 
-possono collaborare con le autorità estere competenti e con le Nazioni Unite.
-2 Esse possono in particolare chiedere alle autorità estere e alle Nazioni Unite la
+ghi sono perseguite e giudicate dal Seco; esso può ordinare sequestri o confische.
+4 Sono fatti salvi gli articoli 11 e 14 capoverso 2 della legge sugli embarghi.
 
-messa a disposizione dei dati necessari. A tale scopo possono fornire loro informazioni concernenti averi e conti bloccati, la natura, la quantità, il luogo di destinazione e di utilizzazione, lo scopo dell’utilizzazione, i destinatari delle merci, degli
-elementi costitutivi e delle tecnologie, nonché indicazioni concernenti le persone
-che hanno preso parte alla loro fabbricazione, fornitura o mediazione, se l’autorità
-estera o le Nazioni Unite:
-a.
+Art. 7–108
+Art. 119
 
-sono vincolate dal segreto d’ufficio;
+Entrata in vigore
 
-b.
+La presente ordinanza entra in vigore il 3 ottobre 2000.
 
-garantiscono che i dati sono utilizzati esclusivamente per ottenere le informazioni desiderate.
-
-Art. 8
-
-Assistenza amministrativa a favore di autorità estere
-e delle Nazioni Unite
-
-1 Le autorità preposte all’esecuzione, controllo, prevenzione e perseguimento penale
-
-possono parimenti fornire informazioni alle autorità estere competenti o alle Nazioni
-Unite, conformemente all’articolo 7 capoverso 2, se il servizio richiedente:
-
-6
 7
 8
+9
 
-a.
-
-necessita di tali informazioni in relazione alla prevenzione o al perseguimento di reati nel proprio Paese;
-
-b.
-
-è vincolato dal segreto d’ufficio;
-
-c.
-
-conferma che i dati ottenuti saranno utilizzati in un procedimento penale
-soltanto se l’assistenza giudiziaria internazionale non è esclusa per il genere
-di reato in questione; il Seco decide d’intesa con l’Ufficio federale di giustizia;
-
-d.
-
-garantisce che i dati ottenuti saranno utilizzati esclusivamente per provvedimenti conformemente alla presente ordinanza e non saranno trasmessi a
-terzi; e
-
-e.
-
-garantisce la reciprocità.
-
-RS 631.0
-RS 514.51
-RS 946.202
+Nuovo testo giusta il n. I dell’O del 30 ott. 2002, in vigore dal 1° gen. 2003
+(RU 2002 3966).
+Abrogati dal n. I dell’O del 30 ott. 2002 (RU 2002 3966).
+Nuovo testo giusta il n. I dell’O del 30 ott. 2002, in vigore dal 1° gen. 2003
+(RU 2002 3966).
 
 3
 
 946.208.2
 
 Commercio con l’estero
-
-2 La legge del 20 marzo 19819 sull’assistenza in materia penale (AIMP) rimane
-
-salva. Le violazioni dell’embargo non costituiscono infrazioni a provvedimenti monetari, economici o commerciali ai sensi dell’articolo 3 capoverso 3 AIMP.
-Art. 9
-
-Utilizzazione delle informazioni
-
-1 Le autorità svizzere possono utilizzare i dati ottenuti soltanto ai fini dell’esecu-
-
-zione della presente ordinanza.
-2 È fatta salva l’utilizzazione di tali dati nell’ambito di un altro procedimento penale,
-
-purché elementi concreti permettano di presumere che esse apportino chiarimenti in
-questo procedimento.
-Art. 10
-
-Aggiornamento degli allegati e proroga della durata di validità
-
-Il Dipartimento federale dell’economia, dopo aver consultato il DFAE e il Dipartimento federale delle finanze, può aggiornare gli allegati 1 e 2 e prorogare la validità
-della presente ordinanza per un periodo limitato.
-Art. 11
-
-Entrata in vigore e durata di validità
-
-1 La presente ordinanza entra in vigore il 3 ottobre 2000 e ha effetto sino al 3 ottobre
-
-2002.
-2 La durata di validità è prorogata sino al 3 ottobre 2003.10
-
-9
-10
-
-4
-
-RS 351.1
-Introdotto dal n. I dell’O del 30 set. 2002 (RU 2002 3126).
-
-946.208.2
-
-Provvedimenti nei confronti del Myanmar
 
 Allegato 1
 (art. 1 cpv. 2)
@@ -275,15 +197,16 @@ accessori appositamente progettati o modificati
 militari – e loro componenti appositamente progettate
 15. Tenute di protezione – tranne quelle prodotte secondo norme o specificazioni militari – e loro componenti appositamente progettate
 16. Qualsiasi veicolo utilitario a quattro ruote motrici che possa essere utilizzato
-come fuoristrada e abbia una protezione balistica, di serie o aggiunta; armature profilate per detti veicoli
+come fuoristrada e abbia una protezione balistica, di serie o aggiunta;
+armature profilate per detti veicoli
 17. Idranti e loro componenti appositamente progettate o modificate
 18. Veicoli muniti di idranti
 
-5
+4
+
+Provvedimenti nei confronti del Myanmar
 
 946.208.2
-
-Commercio con l’estero
 
 19. Veicoli specificamente progettati o modificati per essere elettrificati onde respingere gli assalitori; loro componenti appositamente progettate o modificate a tale scopo
 20. Apparecchi acustici presentati dal fabbricante o dal fornitore come dispositivi antirissa; loro componenti appositamente progettate
@@ -296,16 +219,22 @@ autodifesa mediante sostanze paralizzanti (quali i gas lacrimogeni o i gas
 irritanti); loro componenti appositamente progettate
 23. Apparecchi portatili progettati o modificati come dispositivi antirissa o di
 autodifesa mediante scariche elettriche (compresi i manganelli a scariche
-elettriche, gli scudi a scariche elettriche, i fucili a proiettili di gomma e i fucili a proiettili elettrici (taser); loro componenti specificamente progettate o
-modificate a tale scopo
+elettriche, gli scudi a scariche elettriche, i fucili a proiettili di gomma e i
+fucili a proiettili elettrici (taser); loro componenti specificamente progettate
+o modificate a tale scopo
 24. Apparecchiature elettroniche per l’individuazione degli esplosivi nascosti e
 loro componenti appositamente progettate, tranne:
 – gli apparecchi d’ispezione televisivi o a raggi x
-25. Apparecchiature elettroniche di disturbo (interferenza), specificamente progettate per impedire la detonazione telecomandata di ordigni esplosivi artigianali; loro componenti appositamente progettate
+25. Apparecchiature elettroniche di disturbo (interferenza), specificamente
+progettate per impedire la detonazione telecomandata di ordigni esplosivi
+artigianali; loro componenti appositamente progettate
 26. Apparecchi e dispositivi specificamente progettati per provocare esplosioni
-con mezzi elettrici o non elettrici, compresi gli apparecchi di innesco, i detonatori, gli ignitori, gli acceleranti di esplosione e le corde di detonazione e
-le loro componenti appositamente progettate, tranne:
-– quelli specificamente progettati per un uso commerciale specifico consistente nell’azionamento o nel funzionamento di altri apparecchi o dispositivi non destinati a provocare esplosioni (p. es. i dispositivi per
+con mezzi elettrici o non elettrici, compresi gli apparecchi di innesco, i
+detonatori, gli ignitori, gli acceleranti di esplosione e le corde di detonazione
+e le loro componenti appositamente progettate, tranne:
+– quelli specificamente progettati per un uso commerciale specifico
+consistente nell’azionamento o nel funzionamento di altri apparecchi o
+dispositivi non destinati a provocare esplosioni (p. es. i dispositivi per
 gonfiare gli airbag e i protettori di sovratensione degli attuatori di
 sprinkler antincendio)
 27. Apparecchi e dispositivi specificamente progettati per l’eliminazione degli
@@ -315,11 +244,11 @@ ordigni esplosivi, tranne:
 28. Apparecchiature per la visione notturna e la registrazione di immagini termiche, amplificatori d’immagine o sensori a stato solido destinati a questi scopi
 29. Carica esplosiva a taglio lineare
 
-6
-
-Provvedimenti nei confronti del Myanmar
+5
 
 946.208.2
+
+Commercio con l’estero
 
 30. Esplosivi e sostanze collegate, come segue:
 – amatolo
@@ -329,7 +258,104 @@ Provvedimenti nei confronti del Myanmar
 – cloruro di picrile
 – trinitrofenilmetilnitrammina (tetrile)
 – 2,4,6 trinitrotoluene (TNT).
-31. Software specificamente progettato per gli equipaggiamenti elencati e tecnologia necessaria
+31. Software specificamente progettato per gli equipaggiamenti elencati e
+tecnologia necessaria
+
+6
+
+946.208.2
+
+Provvedimenti nei confronti del Myanmar
+
+Allegato 2
+(art. 2 cpv. 1 e 2 nonché art. 4)
+
+Elenco delle persone interessate dai provvedimenti
+di cui agli articoli 2 e 4
+1. Consiglio di Stato per la pace e lo sviluppo (SPDC):
+Comandante in capo dell’esercito
+Generale Than Shwe
+
+Presidente, anche primo ministro
+e ministro della difesa (2.2.1933,
+Kyaukse)
+
+Generale Maung Aye
+
+Vicepresidente (25.12.1937, Kon
+Balu)
+
+Tenente generale Khin Nyunt
+
+Primo segretario (11.10.1939, Kyauktan)
+
+Tenente generale Tin Oo
+
+Secondo segretario (13.5.1933)
+
+Tenente generale Win Myint
+
+Terzo segretario
+
+Contrammiraglio Nyunt Thein
+
+Comandante in capo della marina
+
+Generale di brigata Kyaw Than
+
+Comandante in capo delle forze aeree
+(14.6.1941, Bago)
+
+Maggiore generale Aung Htwe
+
+Comandante regione Ovest
+
+Maggiore generale Ye Myint
+
+Comandante regione centrale
+
+Maggiore generale Khin Maung Than
+
+Comandante Yangon
+
+Tenente generale Kyaw Win
+
+Comandante Nord
+
+Maggiore generale Thein Sein
+
+Comandante regione del Triangolo
+
+Maggiore generale Thura Thiha Thura
+Sit Maung
+
+Comandante regione costiera
+
+Generale di brigata Thura Shwe Mann
+
+Comandante regione Sud-Ovest
+
+Generale di brigata Myint Aung
+
+Comandante regione Sud-Est
+(10.2.1932)
+
+Generale di brigata Maung Bo
+
+Comandante regione Est
+
+Generale di brigata Thiha Thura Tin
+Aung Myint Oo
+
+Comandante regione Nord-Est
+
+Generale di brigata Soe Win
+
+Comandante regione Nord-Ovest
+
+Generale di brigata Tin Aye
+
+Comandante regione Sud
 
 7
 
@@ -337,435 +363,473 @@ Provvedimenti nei confronti del Myanmar
 
 Commercio con l’estero
 
-Allegato 211
-(art. 2 cpv. 1 e 2 nonché art. 4 cpv. 1)
+2. Ex membri dello SLORC (gruppo consultivo):
+Tenente generale Phone Myint (5.1.1931)
+Tenente generale Aung Ye Kyaw (12.12.1930)
+Tenente generale Sein Aung (11.11.1931)
+Tenente generale Chit Swe (18.1.1932)
+Tenente generale Mya Thin (31.12.1931)
+Tenente generale Kyaw Ba (7.6.1932)
+Tenente generale Tun Kyi (1.5.1938)
+Tenente generale Myo Nyunt (30.9.1930)
+Tenente generale Maung Thint (25.8.1932)
+Tenente generale Aye Thoung (13.3.1930)
+Tenente generale Kyaw Min (22.6.1932, Hanlada)
+Tenente generale Maung Hla
+Maggiore generale Soe Myint
+Tenente generale Mying Aung
+3. Comandanti regionali supplenti:
+Generale di brigata Aung Thein (regione Ovest)
+Colonnello Nay Win (regione centrale)
+Colonnello Hsan Hsint (Rangoon)
+Colonnello Myint Swe (regione del Triangolo)
+Generale di brigata Tin Latt (regione costiera)
+Colonnello Tint Swe (regione Sud-Ovest)
+Generale di brigata Aung Thein (regione Sud-Est)
+Generale di brigata Myint Thein (regione Est)
+Generale di brigata San Thein (regione Nord-Est)
+Generale di brigata Soe Myint (regione Nord-Ovest)
+Generale di brigata Thura Maung Nyi (regione Sud)
+4. Altri comandanti, responsabili per gli Stati/le Province:
+Colonnello Thein Kyaing
 
-Elenco delle persone interessate dai provvedimenti
-di cui agli articoli 2 e 4
-(*: modifiche a partire dal 20 novembre 2002)
-1. Consiglio di Stato per la pace e lo sviluppo (SPDC):
-Gen. Than Shwe
-Gen. Maung Aye, Vicecomandante
-delle forze armate
-Gen. Khin Nyunt
-Ten. Gen. Thura Shwe Mann
-Ten. Gen. Ye Myint
-Ten. Gen. Aung Htwe
-Ten. Gen. Khin Maung Than
-Ten. Gen. Maung Bo
-Ten. Gen. Soe Win
-Ten. Gen. Kyaw Win
-Ten. Gen. Thein Sein
-Ten. Gen. (Thiha Thura)
-Tin Aung Myint Oo
-Ten. Gen. Tin Aye
+Provincia Magwe
 
-Presidente; primo ministro e ministro
-della Difesa (2.2.1933, Kyaukse)
-Vicepresidente (25.12.1937, Kon Balu)
-Primo segretario e consigliere politico
-(11.10.1939, Kyauktan)
-Capo di Stato maggiore coordinatore
-delle operazioni speciali
-Operazioni speciali 1
-Operazioni speciali 2
-Operazioni speciali 3
-Operazioni speciali 4
-Capo della difesa aerea
-Capo dell’addestramento delle forze
-armate
-Aiutante generale
-Generale responsabile della logistica di
-supporto
-Capo dell’approvvigionamento militare e
-responsabile dell’UMEH
+Colonnello Aung Thwin
 
-2. Ex membri dello SLORC:
-Ten. Gen. Phone Myint (5.1.1931)
-Ten. Gen. Aung Ye Kyaw (12.12.1930)
-Ten. Gen. Sein Aung (11.11.1931)
-Ten. Gen. Chit Swe (18.1.1932)
-Ten. Gen. Mya Thin (31.12.1931)
-Ten. Gen. Kyaw Ba (7.6.1932)
-Ten. Gen. Tun Kyi (1.5.1938)
-Ten. Gen. Myo Nyunt (30.9.1930)
-Ten. Gen. Maung Thint (25.8.1932)
-11
+Stato Chin
+
+Colonnello Saw Khin Soe
+
+Stato Karen
+
+Colonnello Kyaw Win
+
+Stato Kayah
 
 8
-
-Nuovo testo giusta il n. I dell’O del DFAE del 19 nov. 2002 (RU 2002 4350).
 
 946.208.2
 
 Provvedimenti nei confronti del Myanmar
 
-Ten. Gen. Aye Thoung (13.3.1930)
-Ten. Gen. Kyaw Min (22.6.1932, Hanzada)
-Ten. Gen. Maung Hla
-Magg. Gen. Soe Myint
-Ten. Gen. Myint Aung
-3. Ex membri dello SPDC:
-Ammiraglio Nyunt Thein
-Magg. Gen. Kyaw Than
+5. Ex militari d’alto rango:
+Colonnello Thein Lwin
 
-Ex comandante in capo della marina
-Ex comandante in capo dell’aeronautica
-(14.6.1941, Bago)
+Ex comandante territoriale
 
-4. Comandanti regionali:
-Magg. Gen. Myint Swe
-Brig. Gen. Ye Myint
-*Brig. Gen. Maung Oo
-*Brig. Gen. Maung Maung Swe
-*Brig. Gen. Khin Maung Myint
-*Brig. Gen. Khin Zaw
-*Brig. Gen. Thar Aye
-*Brig. Gen. Htay Oo
-*Brig. Gen. Thura Myint Aung
-*Brig. Gen. Myint Hlaing
-*Brig. Gen. Soe Naing
-*Brig. Gen. Aung Min
+Colonnello Aye Myint Kyu
 
-Comando Yangon
-Comando centro
-Comando ovest
-Comando nord
-Comando est
-Comando triangolo
-Comando costa
-Comando sud-ovest
-Comando sud-est
-Comando nord-est
-Comando nord-ovest
-Comando sud
+Ex comandante regionale supplente
 
-5. Vicecomandati regionali:
-Brig. Gen. Nay Win
-Brig. Gen. Tin Latt
-Col. Myint Aung
-Brig. Gen. San Thein
-*Brig. Gen. San Tun
-Brig. Gen. Soe Myint
-*Brig. Gen. Myo Hla
-Brig. Gen. Tint Swe
-Brig. Gen. Aung Thein
-Brig. Gen. Thura Maung Ni
-Brig. Gen. Hsan Hsint
-Col. Myint Aung
+Generale di brigata Pyay Sone
 
-Comando centro
-Comando costa
-Comando est
-Comando nord-est
-Comando nord
-Comando nord-ovest, ex vicecomandante
-regionale del comando nord
-Comando sud-est
-Comando sud-ovest
-Comando ovest
-Comando sud
-Comando Rangoon
-Comando triangolo
+Ex comandante regionale
+
+6. Ministri:
+Viceammiraglio Maung Maung
+Khin
+
+Vice primo ministro
+(23.11.1929)
+
+Tenente generale Tin Tun
+
+Vice primo ministro
+(28.3.1930)
+
+Tenente generale Tin Hla
+
+Vice primo ministro,
+ministro degli affari militari
+
+Maggiore generale Nyunt Tin
+
+Ministro dell’agricoltura e l’irrigazione
+
+U Aung Thaung
+
+Ministro dell’industria I
+
+Maggiore generale Hla Myint Swe
+
+Ministro dei trasporti
+
+U Win Aung
+
+Ministro degli affari esteri (28.2.1944,
+Dawei)
+
+U Soe Tha
+
+Ministro della pianificazione statale
+e dello sviluppo economico
+
+Viceammiraglio Tin Aye
+
+Ministro del lavoro
+
+U Aung San
+
+Ministro delle cooperative
+
+U Pan Aung
+
+Ministro dei trasporti ferroviari
+
+Generale di brigata Lun Thi
+
+Ministro dell’energia
+
+U Than Aung
+
+Ministro dell’istruzione
+
+Maggiore generale Ket Sein
+
+Ministro della sanità
+
+Generale di brigata Pyi Zon (Sone)
+
+Ministro del commercio
+
+Maggiore generale Saw Lwin
+
+Ministro dell’albergheria e del turismo
+(1939)
+
+Generale di brigata Win Tin
+
+Ministro delle telecomunicazioni, delle poste
+e dei telegrafi (1935, Moulmein)
+
+U Khin Maung Thein
+
+Ministro delle finanze e delle contribuzioni
+11.11.1934, Mandalay)
+
+U Aung Khin
+
+Ministro delle questioni religiose
+
+Maggiore generale Saw Tun
+
+Ministro dell’edilizia
+
+U Thaung
+
+Ministro della scienza e della tecnica
+
+U Win Sein
+
+Ministro della cultura (10.10.1940,
+Kyaukky)
 
 9
 
 946.208.2
 
+U Saw Tun
+
 Commercio con l’estero
 
-6. Altri ufficiali di Stato maggiore/comandanti di divisione:
-Col. Thein Kyaing
-Col. Aung Thwin
-Col. Saw Khin Soe
-Col. Kyaw Win
+Ministro dell’immigrazione e della
+popolazione
 
-Provincia di Magwe
-Stato Chin
-Stato Karen
-Stato Kayah
+Maggiore generale Kyi Aung
 
-7. Ministri:
-Magg. Gen. Nyunt Tin
-U Aung Thaung
-Magg. Gen. Saw Lwin
-Magg. Gen. Hla Myint Swe
-U Win Aung
-U Soe Tha
-Ten. Gen. Tin Ngwe
-U Than Shwe
-*U Tin Win
-U Pan Aung
-Brig. Gen. Lun Thi
-U Than Aung
-Magg. Gen. Ket Sein
-Brig. Gen. Pyi Sone
-*Magg. Gen. Thein Zaw
+Ministro dell’informazione
 
-U Khin Maung Thein
-U Aung Khin
-Magg. Gen. Saw Tun
-U Thaung
-Magg. Gen. Kyi Aung
-Magg. Gen. Sein Htwa
+Colonnello Thein Nyunt
 
-*Brig. Gen. Kyaw Hsan
+Ministro del progresso nelle zone frontaliere,
+delle etnie nazionali e dello sviluppo
+
+Maggiore generale Tin Htut
+
+Ministro dell’elettricità
+
+Generale di brigata Thura Aye Myint Ministro dello sport
+U Aung Phone
+
+Ministro dell’economia forestale
+
+Colonnello Tin Hlaing
+
+Ministro dell’interno
+
+Generale di brigata Ohn Myint
+
+Ministro dell’industria mineraria
+
+Maggiore generale Sein Htwa
+
+Ministro delle questioni sociali,
+dell’assistenza sociale e del ripopolamento
+
+Generale di brigata Maung
+Maung Thein
+
+Ministero dell’allevamento di bestiame e
+della pesca
+
+Tenente generale Min Thein
+
+Ministro nell’ufficio del presidente del
+SPDC
+
+Generale di brigata Lun Maung
+
+Ministro nel gabinetto del primo ministro
+
+Maggiore generale Tin Ngwe
+
+Ministro nel gabinetto del primo ministro
+
+Generale di brigata David Abel
+
+Ministro nell’ufficio del presidente del
+SPDC (28.2.1935, Mamyo)
+
+Maggiore generale Saw Lwin
+
+Ministro dell’industria II (1939)
+
+7. Altri funzionari nel settore del turismo:
+Generale di brigata Aye Myint Kyu
+
+Ministro supplente dell’albergheria e del
+turismo
+
+U Aung (Ohn) Myint
+
+Capoufficio del ministro dell’albergheria e
+del turismo
+
+Tenente colonnello Khin
+Maung Latt
+
+Direttore generale nel ministero
+dell’albergheria e del turismo
+
+U Naing Bwa
+
+Direttore generale supplente nel ministero
+dell’albergheria e del turismo
+
+8. Altri ufficiali d’alto rango nel Ministero della difesa:
+Capitano di vascello Kyi Min
+
+Capo dello stato maggiore della marina
+
+Generale di brigata Myint Swe
+
+Capo dello stato maggiore delle forze
+aeree
+
+Maggiore generale Tin Ngwe
+
+Generale nell’ufficio delle risorse
+personali
 
 10
-
-Ministro dell’Agricoltura e
-dell’irrigazione
-Ministro dell’Industria I
-Ministro dell’Industria II (1939)
-Ministro dei Trasporti
-Ministro degli Affari esteri
-(28.2.1944, Dawei)
-Ministro della Pianificazione nazionale e
-dello sviluppo economico
-Ministro delle Cooperative
-Ministro presso il Gabinetto del primo
-ministro
-Ministro del Lavoro ed ex ambasciatore
-presso gli Stati Uniti
-Ministro dei Trasporti ferroviari
-Ministro dell’Energia
-Ministro dell’Istruzione
-Ministro della Sanità
-Ministro del Commercio
-Ministro del Settore alberghiero e del
-turismo e ministro delle Telecomunicazioni, poste e telegrafi
-Ministro delle Finanze e delle entrate
-dello Stato (11.11.1934, Mandalay)
-Ministro per gli Affari religiosi
-Ministro dell’Edilizia
-Ministro della Scienza e della tecnologia
-Ministro della Cultura
-Ministro dell’Immigrazione e delle forze
-lavoro e ministro della Previdenza
-sociale, degli aiuti e del reinsediamento
-Ministro dell’Informazione,
-ex viceministro del Commercio
 
 946.208.2
 
 Provvedimenti nei confronti del Myanmar
 
-Col. Thein Nyunt
+Generale di brigata Thein Soe
 
-Magg. Gen. Tin Htut
-Brig. Gen. Thura Aye Myint
-U Aung Phone
-Col. Tin Hlaing
-Brig. Gen. Ohn Myint
-Brig. Gen. Maung Maung Thein
-Ten. Gen. Min Thein
-Brig. Gen. David Abel
+Capo della giustizia militare
 
-Ministro per gli Affari riguardanti il
-progresso delle zone di confine, i gruppi
-etnici nazionali e lo sviluppo
-Ministro dell’Energia elettrica
-Ministro dello Sport
-Ministro delle Foreste
-Ministro degli Affari interni
-Ministro delle Miniere
-Ministro dell’Allevamento e della pesca
-Ministro della Presidenza dello SPDC
-Ministro della Presidenza dello SPDC
-(28.2.1935, Maymyo)
+Generale di brigata Lun Maung
 
-8. Altre autorità in materia di turismo:
-Brig. Gen. Aye Myint Kyu
-U Aung Myint
-Ten. Col. Khin Maung Latt
-*U Myo Lwin
+Ispettore generale
 
-Ministro aggiunto per il Settore
-alberghiero e il turismo
-Capo Gabinetto del ministro per il Settore alberghiero e del turismo
-Direttore generale, ministero del Settore
-alberghiero e del turismo
-Direttore generale aggiunto, ministero
-del Settore alberghiero e del turismo
+Generale di brigata Khin
+Aung Myint
 
-9. Altri alti ufficiali del Ministero della difesa:
-Ammiraglio di squadra Kyi Min
-*Brig. Gen. Myat Hein
-Col. Khin Aung Myint
-Brig. Gen. Win Hlaing
-*Col. Thein Tun
-*Col. Hla Tun
-Col. Than Htay
-Brig. Gen. Maung Nyo
-Brig. Gen. Kyaw Win
-Magg. Gen. Tin Ngwe
-Col. Khin Maung Sann
+Pubbliche relazioni e guerra psicologica
 
-Comandante in capo della Marina.
-Coniugato con Daw Aye Aye
-Comandante in capo dell’aeronautica
-Direttore delle relazioni pubbliche e
-della guerra psicologica
-Direttore generale, direzione del
-materiale di difesa
-Direttore delle teletrasmissioni
-Direttore dei servizi del materiale
-militare
-Direttore delle forniture e dei trasporti
-Vice aiutante generale
-Vice generale responsabile della
-logistica di supporto
-Generale responsabile dell’assegnazione
-del personale militare
-Colonnello responsabile
+Generale di brigata Win Hlaing
+
+Acquisti
+
+Colonnello Than Htay
+
+Rifornimento e trasporto
+
+Generale di brigata Khi Win
+
+Artiglieria e truppe corazzate
+
+Generale di brigata Aung Myint
+
+Telecomunicazioni
+
+Generale di brigata Chit Than
+
+Equipaggiamento
+
+Generale di brigata Khin
+Maung Win
+
+Industria dell’armamento
+
+Colonnello Saw Hla
+
+Capo della polizia militare
+
+Generale di brigata Aung Kyi
+
+Istruzione militare
+
+Generale di brigata Maung Nyo
+
+Aiutante generale supplente
+
+Generale di brigata Kyaw Win
+
+Quartiermastro generale supplente
+
+Colonnello Khin Maung Sann
+
+Colonnello nell’ufficio delle risorse
+personali
+
+9. Membri della Direzione dei servizi d’informazione militare (DDSI):
+Generale di brigata Kyaw Win
+
+Direttore supplente
+
+Tenente colonnello Sann Pwint
+
+Direttore supplente
+
+Tenente colonnello Maung Than
+
+Direttore supplente
+
+Tenente colonnello Tin Hla
+
+Direttore supplente
+
+Tenente colonnello Nyan Lin
+
+Direttore supplente
+
+Tenente colonnello Myint Aung Kyaw Direttore supplente
+Tenente colonnello Ko Ko Maung
+
+Direttore supplente
+
+Maggiore Myo Lwin
+
+Direttore supplente
+
+Comandante Ngwe Tun
+
+Responsabile del servizio di collegamento,
+DDSI
+
+Maggiore Myo Khins
+
+Sostituto del responsabile del servizio di
+collegamento, DDSI
+
+Capitano Soe Than
+
+Ufficiale di collegamento, DDSI
+
+Tenente Htin Aung Kyaw
+
+Ufficiale di collegamento, DDSI
+
+Capitano Moe Kyaw
+
+Ufficiale di collegamento, DDSI
+
 11
 
 946.208.2
 
-Magg. Gen. Thein Soe
-Brig. Gen. Saw Hla
-*Contrammiraglio Soe Thane
-Col. Myint Swe
-*Ten. Col. Zin Aye
-*Cap. Kyaw Naing Myint
-*Brig.Gen. Khi Yi
-
 Commercio con l’estero
 
-dell’assegnazione del personale militare
-Giudice, avvocato generale
-Capo della polizia militare
-Capo di Stato maggiore della marina
-Capo di Stato maggiore dell’aeronautica
-Colonnello, arma aeronautica
-Direzione del materiale di difesa,
-ministero della Difesa
-Direttore generale delle forze di polizia
-della Birmania/Myanmar
-(ex comandante MOMC 21 con base
-a Mong Mit)
-
-10. Membri dell’ufficio del capo dei servizi di informazione militare (OCMI):
-Magg. Gen. Kyaw Win
-*Brig. Gen. Myint Zaw
-*Brig. Gen. Hla Aung
-*Brig. Gen. Kyaw Han
-*Col. San Pwint
-*Magg. Shwe Moe
-*Lt- Col Khin Maung Thein
-Brig. Gen. Thein Swe
-Brig. Gen. Kyaw Thein
-Brig. Gen. Si Thu
-Ten. Col. Than Aye
-Col. Than Tun
-*Ten. Col. Maung Htay
-Ten. Col. Hla Min
-Comandante Ngwe Tun
-*Magg. Myo Khine
-*Cap. Ko Ko Oo
-Ten. Htin Aung Kyaw
-Cap. Soe Than
-
-Capodivisione
-Capodivisione
-
-11.11.1934 – Mandalay
-Capodivisione
+10. Ufficio di studi strategici (OSS):
+Colonnello Thein Swe
 
 Capodivisione
 
-Capo delle relazioni con l’estero OCMI
-Vicecapo delle relazioni con l’estero,
-OCMI
-Ufficiale di collegamento con l’estero,
-OCMI
-Ufficiale di collegamento con l’estero,
-OCMI
-Ufficiale di collegamento con l’estero,
-OCMI
+Colonnello Kyaw Thein
 
-11. Ex membri del governo:
-Ten. Gen. Thein Win
-Brig. Gen. Myo Thant
+Capodivisione
 
-12
+Colonnello San Maung
 
-Ex ministro dei Trasporti (1937)
-Ex ministro presso il Gabinetto del
-primo ministro
+Capodivisione
 
-946.208.2
+Colonnello Than Tun
 
-Provvedimenti nei confronti del Myanmar
+Capodivisione
+
+Colonnello Than Aye
+
+Capodivisione
+
+Tenente colonnello Tin Oo
+
+Ufficiale di stato maggiore generale
+
+Tenente colonnello Hla Min
+
+Ufficiale di stato maggiore generale
+
+Tenente colonnello Si Thu
+
+Ufficiale di stato maggiore generale
+
+Tenente colonnello Than Aung
+
+Ufficiale di stato maggiore generale
+
+Tenente colonnello Min Lwin
+
+Ufficiale di stato maggiore generale
+
+11. Ex membri del Governo:
+Tenente generale Thein Win
+
+Ex ministro dei trasporti (1937)
+
+Generale di brigata Myo Thant
+
+Ex ministro nel gabinetto del primo ministro
 
 U Kyin Maung Yin
+
+Ex ministro nel gabinetto del vice primo
+ministro (9.4.1931)
+
 U Ohn Gyaw
-Magg. Gen. Kyaw Than
-Brig. Gen. Sein Win
-Col. Thein Lwin
-Col. Aye Myint Kyu
-Brig. Gen. Pyay Sone
 
-Ex ministro presso il Gabinetto del vice
-primo ministro (9.4.1931)
-Ex ministro degli Affari esteri (3.3.1932)
-Ex ministro del Commercio
-Ex ministro dello Sport
-Ex comandante regionale di settore
-Ex vice comandante regionale
-Ex comandante regionale
+Ex ministro degli affari esteri (3.3.1932)
 
-12. Ex membri del governo aggiunti dal 2000:
-Ammiraglio di squadra
-Maung Maung Khin
-Ten. Gen. Tin Tun
-Ten. Gen. Win Myint
-Ten. Gen. Tin Hla
+Maggiore generale Kyaw Than
 
-U Aung San
-Ammiraglio di squadra Tin Aye
-Magg. Gen. Saw Lwin
-Brig. Gen. Win Tin
-U Win Sein
-Magg. Gen. Lun Maung
-*Brig. Gen. Kyaw Saw
-Brig. Gen. Maung Maung
+Ex ministro del commercio
 
-*Then Saw
-Brig. Gen. Chit Than
-*Brig. Gen. Aye Kyway
+Generale di brigata Sein Win
 
-Vice primo ministro – 23.11.1929
-Vice primo ministro — 28.3.1930
-Ex terzo segretario dell’SPDC
-Ex vice primo ministro e ministro per
-gli Affari militari; ex generale del
-commissario
-Ex ministro delle Cooperative
-Ex ministro del Lavoro
-Ex ministro per il Settore alberghiero e
-del turismo – 1939
-Ex ministro delle Telecomunicazioni,
-poste e telegrafi
-Ex ministro della Cultura – 10.10.1940
-Kyaukkyi
-Ex ministro del Gabinetto del primo
-ministro
-Ex ministro dell’informazione
-Ex vice comandante regionale, Comando
-sud; ex ministro presso il Presidente
-dello SPDC
-Ministro per il Settore alberghiero e del
-turismo – 1939
-Ex comandante regionale, Comando
-della regione del triangolo
-Ex comandante regionale, Comando
-della regione costiera
+Ex ministro dello sport
 
-13
+U Than Shwe
 
-946.208.2
+Ex ministro nel gabinetto del primo ministro
+(14.12.1936)
 
-14
+Generale di brigata Maung Maung
 
-Commercio con l’estero
+Ex ministro nell’ufficio del presidente del
+SPDC
+
+12
