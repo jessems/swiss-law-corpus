@@ -1,0 +1,321 @@
+---
+jurisdiction: "GL"
+number: "IX B/22/1"
+title: "Gesetz über das Gastgewerbe und den Kleinhandel mit gebrannten Wassern"
+lang: "de"
+version: "1999-01-01"
+source: "https://www.lexfind.ch/tolv/32924/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/6738"
+format: "pdf"
+---
+
+Kanton Glarus
+1998
+
+IX B/22/1
+
+Gesetz über das Gastgewerbe und den Kleinhandel
+mit gebrannten Wassern
+(Gastgewerbegesetz)
+(Erlassen von der Landsgemeinde am 3. Mai 1998)
+
+I. Allgemeine Bestimmungen
+Art. 1
+Zweck
+Dieses Gesetz regelt die Ausübung gastgewerblicher Tätigkeiten und den
+Kleinhandel mit gebrannten Wassern. Es bezweckt den Schutz der Jugend,
+die Aufrechterhaltung der öffentlichen Ruhe, Ordnung und Sicherheit sowie
+die Vollziehung des Bundesrechts.
+Art. 2
+Grundsatz
+Als gastgewerbliche Tätigkeit gilt
+a. die entgeltliche Abgabe alkoholischer Getränke zum Genuss an Ort und
+Stelle;
+b. die entgeltliche Abgabe von Speisen und alkoholfreien Getränken zum
+Genuss an Ort und Stelle, wenn der Betrieb wenigstens sechs Steh- oder
+Sitzplätze aufweist;
+c. das Zurverfügungstellen von Räumlichkeiten oder Platz für die entgeltliche Abgabe von Speisen und Getränken;
+d. die gewerbsmässige Beherbergung von Gästen.
+Art. 3
+Ausnahmen
+Im Bereich Gastgewerbe sind dem Gesetz nicht unterstellt:
+a. Spitäler, Heilstätten;
+b. Kinder-, Alters-, Pflege-, Erziehungs- und andere auf gemeinnütziger
+Grundlage geführte Heime;
+c. Jugendlokale sowie Jugendherbergen, die der Institution «Schweizer
+Jugendherbergen» angeschlossen sind;
+d. Schul- und Betriebskantinen, soweit Speisen und Getränke nicht an Dritte
+abgegeben werden. Besucher und Personal gelten nicht als Dritte;
+e. Unterkunftshütten des Schweizerischen Alpenclubs, im Gebirge gelegene Unterkunftshütten von Vereinen und ideellen Institutionen;
+1. 7.1998 – 23
+
+1
+
+IX B/22/1
+
+Gastgewerbegesetz
+
+f. Lokale von Vereinen, wenn
+1. sie ausschliesslich im Rahmen von Vereinsanlässen betrieben werden;
+2. sie nur Mitgliedern und gelegentlichen Gästen in deren Begleitung
+zugänglich sind;
+3. der Betrieb der Vereinswirtschaft innerhalb der Vereinstätigkeit eine
+untergeordnete Stellung einnimmt;
+g. Alp- oder Sömmerungsbetriebe, wenn die gastgewerbliche Tätigkeit zur
+Hauptsache der Direktvermarktung von Alpprodukten dient;
+h. Warenverkaufsautomaten für Speisen und alkoholfreie Getränke;
+i. Kioske für die Abgabe von einfachen Speisen und für die Abgabe von
+alkoholfreien Getränken zum Genuss an Ort und Stelle;
+k. Degustationen von Speisen sowie alkoholfreien und nichtgebrannten
+alkoholischen Getränken.
+Art. 4
+Vollzug
+Der Vollzug dieses Gesetzes obliegt der Ortsgemeinde.
+Art. 5
+Aufsicht
+Die Polizeidirektion übt die Aufsicht über den Vollzug dieses Gesetzes aus.
+
+II. Gastgewerbliche Tätigkeit
+A. Bewilligungswesen
+Art. 6
+Bewilligungspflicht
+Für die Ausübung einer gastgewerblichen Tätigkeit gemäss Artikel 2 dieses
+Gesetzes ist dem Gemeinderat ein Bewilligungsgesuch einzureichen.
+Art. 7
+Zuständigkeit
+1 Der Gemeinderat ist für die Erteilung und den Entzug der Bewilligung
+zuständig.
+2 Er holt vor der Erteilung die Stellungnahme der glarnerischen Fachstelle
+für Brandschutz und Feuerwehr (KSV) sowie der kantonalen Fachstelle für
+Lebensmittel- und Giftkontrolle (Lebensmittelinspektorat) ein.
+
+Art. 8
+Bewilligung
+1 Die
+
+Bewilligung bezieht sich auf eine bestimmte Person und einen bestimmten Betrieb oder Anlass.
+2 Sie wird in der Regel auf unbestimmte Zeit erteilt.
+2
+
+Gastgewerbegesetz
+
+IX B/22/1
+
+Art. 9
+Voraussetzung der Bewilligung
+Die Bewilligung wird nur erteilt, wenn
+a. die gesuchstellende Person mündig und gut beleumdet ist;
+b. sich aus den Stellungnahmen gemäss Artikel 7 Absatz 2 keine Hinderungsgründe ergeben.
+Art. 10
+Entzug der Bewilligung
+Die Bewilligung kann auf bestimmte oder unbestimmte Zeit entzogen werden, wenn:
+a. im Betrieb gegen Vorschriften der Betäubungsmittelgesetzgebung, der
+Lebensmittelgesetzgebung, der Arbeitsgesetzgebung sowie der feuerpolizeilichen Gesetzgebung verstossen worden ist;
+b. sich der Betriebsinhaber oder die Betriebsinhaberin anderweitiger
+schwerer Verstösse, insbesondere Vergehen oder Verbrechen, schuldig
+gemacht hat.
+Art. 11
+Erlöschen der Bewilligung
+Die Bewilligung erlischt:
+a. mit dem Tod oder durch Verzicht des Bewilligungsinhabers oder der
+Bewilligungsinhaberin;
+b. mit dem Abbruch oder der Zweckänderung der Räume oder Betriebseinrichtungen;
+c. wenn während mehr als zwei aufeinanderfolgenden Jahren von ihr kein
+Gebrauch gemacht wurde.
+B. Schliessungszeit
+Art. 12
+Grundsatz
+1 Die Schliessungszeit dauert von 24.00 Uhr bis 5.00 Uhr.
+2 In
+
+Beherbergungsbetrieben dürfen Speisen und Getränke an übernachtende Gäste ohne zeitliche Einschränkung abgegeben werden.
+Art. 13
+Ausnahmen
+1 Der Beginn der Schliessungszeit kann für Freitag/Samstag und Samstag/Sonntag auf 1.00 Uhr festgelegt werden.
+
+1. 7.1998 – 23
+
+3
+
+IX B/22/1
+
+Gastgewerbegesetz
+
+2 Sofern Bewilligungsinhaber oder -inhaberinnen für ihren Betrieb generell
+
+andere Schliessungszeiten beantragen, prüft der Gemeinderat die folgenden Kriterien:
+a. Betriebsführung;
+b. örtliche Lage des Betriebes;
+c. Art und Umfang des Betriebes.
+Er kann eine andere Schliessungszeit bewilligen, wenn die Prüfung aller Kriterien ergibt, dass der Jugendschutz, die öffentliche Ruhe, Ordnung und
+Sicherheit gewährleistet sind.
+3 In Einzelfällen kann der Präsident oder die Präsidentin der Ortsgemeinde
+für eine Veranstaltung oder einen Anlass die Schliessungszeit auf Gesuch
+hin verkürzen oder aufheben. Solche Entscheide sind endgültig.
+4 Der Gemeinderat verfügt für einzelne Betriebe kürzere Oeffnungszeiten,
+wenn der Schutz der Jugend, die öffentliche Ruhe, Ordnung und Sicherheit
+dies erfordern.
+Art. 14
+Freinächte
+Die Schliessungszeit entfällt an folgenden Tagen:
+a. im ganzen Kanton am Neujahrstag, am Samstag und Sonntag der Herrenfasnacht, am Samstag und Sonntag der Alten Fasnacht, an der Näfelser Fahrt, am Landsgemeindesonntag, am 1. August und am Silvester;
+b. in den betreffenden Gemeinden am Kirchweihsamstag und -sonntag
+sowie an kantonalen und interkantonalen Festanlässen;
+c. bei Hochzeiten in der betreffenden Gaststätte.
+C. Pflichten des Bewilligungsinhabers oder der Bewilligungsinhaberin
+Art. 15
+Betriebsführung
+1 Der Bewilligungsinhaber oder die Bewilligungsinhaberin ist für die Einhal-
+
+tung der Vorschriften dieses Gesetzes verantwortlich.
+2 Er oder sie hat insbesondere
+a. dafür zu sorgen, dass die Nachbarschaft nicht durch übermässige Einwirkungen belästigt wird;
+b. die Schliessungszeit vorher anzukünden und die Gäste zum rechtzeitigen
+Verlassen des Betriebes aufzufordern;
+c. Art und Preise der gastgewerblichen Leistungen in geeigneter Weise
+bekanntzugeben;
+d. Gäste, die der Aufforderung zur Einhaltung der Ordnung keine Folge
+leisten, wegzuweisen. Ist die Wegweisung nicht durchsetzbar, kann die
+Hilfe der Polizei beansprucht werden.
+4
+
+Gastgewerbegesetz
+
+IX B/22/1
+
+Art. 16
+Verbot der Abgabe von alkoholischen Getränken
+1 Es dürfen keine alkoholischen Getränke abgegeben werden:
+a. an betrunkene, psychischkranke, alkohol- oder drogenabhängige Personen;
+b. an Jugendliche unter 16 Jahren.
+2
+An Jugendliche unter 18 Jahren dürfen keine gebrannten Wasser abgegeben werden.
+
+D. Besondere Bestimmungen
+Art. 17
+Gästekontrolle
+1 Wer
+
+gegen Entgelt Gäste beherbergt, hat von jedem Gast bei dessen
+Ankunft einen Meldeschein ausfüllen zu lassen.
+2 Die Meldescheine sind der Polizei und den beauftragten Organen vierzehntäglich zur Erhebung der Beherbergungs- und Kurtaxen zur Verfügung
+zu stellen. Die Doppel sind fünf Jahre aufzubewahren.
+Art. 18
+Spiel und Wette
+1
+Glücksspielunternehmungen richten sich nach den Bestimmungen der eidgenössischen Lotteriegesetzgebung.
+2
+Der Regierungsrat erlässt für das Aufstellen von Spielautomaten sowie für
+die Eröffnung und den Betrieb von Spielsalons und ähnlichen Lokalen
+besondere Bestimmungen, insbesondere zum Schutze der Jugend und zur
+Aufrechterhaltung der öffentlichen Ruhe, Ordnung und Sicherheit.
+3 Das Aufstellen von Spielautomaten sowie die Eröffnung und der Betrieb
+von Spielsalons und ähnlichen Lokalen werden durch die Polizeidirektion
+nach Anhören des Gemeinderates bewilligt.
+4
+Für den Betrieb ist eine jährliche Gebühr zu entrichten, deren Höhe die
+Polizeidirektion festsetzt.
+
+III. Kleinhandel mit gebrannten Wassern
+Art. 19
+Bewilligungspflicht
+Der Kleinhandel mit gebrannten Wassern ist nach Massgabe des Bundesrechts bewilligungspflichtig.
+1. 7.1998 – 23
+
+5
+
+IX B/22/1
+
+Gastgewerbegesetz
+
+Art. 20
+Zuständigkeit
+1 Der
+
+Gemeinderat ist für die Erteilung und den Entzug der Bewilligung
+zuständig.
+2
+Er hat für die Erteilung oder den Entzug die Bestimmungen dieses Gesetzes bezüglich Bewilligung (Art. 8), Voraussetzung der Bewilligung (Art. 9)
+und Entzug der Bewilligung (Art. 10) sinngemäss anzuwenden.
+Art. 21
+Verbot der Abgabe von gebrannten Wassern
+Gebrannte Wasser dürfen nicht abgegeben werden
+a. an betrunkene, psychischkranke, alkohol- oder drogenabhängige Personen;
+b. an Jugendliche unter 18 Jahren;
+c. zum Genuss an Ort und Stelle. Vorbehalten bleibt eine Ausnahmebewilligung gemäss Artikel 41 Absatz 2 Buchstabe c Alkoholgesetz.
+
+IV. Gebühren
+Art. 22
+1
+
+Die Behörden beziehen für ihre Amtshandlungen kostendeckende Gebühren.
+2 Die Gebühren trägt, wer die Amtshandlung im eigenen Interesse beantragt
+oder durch sein Verhalten veranlasst hat.
+3 Die einmalige Bewilligungsgebühr für gastgewerbliche Tätigkeiten gemäss
+Artikel 2 richtet sich nach dem Verwaltungsaufwand und beträgt mindestens
+50 Franken und höchstens 1500 Franken. Der Gemeinderat hat bei der Festlegung der Gebühren die Art des Betriebes, die Betriebsgrösse, den Standort und die Oeffnungszeiten zu berücksichtigen.
+4 Für den Kleinhandel mit gebrannten Wassern wird eine jährliche Abgabe
+bis höchstens 1500 Franken erhoben. Der Gemeinderat setzt die Abgabe
+nach Art und Bedeutung des Betriebes fest.
+
+V. Oeffentliche Bekanntgabe
+Art. 23
+1 Die Polizeidirektion veröffentlicht einmal jährlich im Amtsblatt folgende
+Angaben:
+a. Name und Vorname des Inhabers oder der Inhaberin einer unbefristeten
+Bewilligung;
+b. Adresse des bewilligten Betriebes;
+c. generell geänderte Oeffnungszeiten.
+
+6
+
+Gastgewerbegesetz
+
+IX B/22/1
+
+2 Der Gemeinderat ist verpflichtet, diese Angaben auf Gesuch hin anderen
+
+Behörden bekanntzugeben.
+
+VI. Strafbestimmung
+Art. 24
+1
+
+Uebertretungen dieses Gesetzes werden mit Haft oder Busse bestraft.
+Gäste, die sich während der Schliessungszeit in einem Betrieb aufhalten,
+verfallen in eine Busse von 20 Franken. Diese wird von der Polizei bzw. von
+einem vom Gemeinderat hiezu ermächtigten Gemeindeorgan an Ort und
+Stelle erhoben.
+3
+Logiergäste verfallen keiner Busse.
+2
+
+VII. Rechtsschutz
+Art. 25
+1
+
+Gegen Verfügungen des Gemeinderates und der Polizeidirektion kann binnen 30 Tagen beim Regierungsrat Beschwerde erhoben werden.
+2
+Verfügungen und Entscheide des Regierungsrates unterliegen nach Massgabe des Verwaltungsrechtspflegegesetzes1) der Beschwerde an das Verwaltungsgericht.
+
+VIII. Uebergangs- und Schlussbestimmungen
+Art. 26
+Uebergangsbestimmung
+Der Gemeinderat ersetzt bestehende Patente für das Gastgewerbe und den
+Kleinhandel innert dreier Monate nach Inkrafttreten durch eine Bewilligung
+gemäss diesem Gesetz.
+Art. 27
+Aufhebung bisherigen Rechts
+Mit dem Inkrafttreten dieses Gesetzes wird das Gesetz vom 3. Mai 1964
+über das Gastgewerbe sowie den Handel mit alkoholhaltigen Getränken
+(Wirtschaftsgesetz) aufgehoben.
+Art. 28
+Inkrafttreten
+Der Regierungsrat setzt das Inkrafttreten fest.
+Datum des Inkrafttretens: 1. Januar 19992)
+1) GS III G/1
+2) B des RR vom 11. Mai 1998
+
+1. 7.1998 – 23
+
+7
