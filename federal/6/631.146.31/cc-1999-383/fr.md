@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Ordonnance du 20 septembre 1999 sur l'allégement douanier selon l'emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OAD"
 lang: "fr"
-version: "2002-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20020701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20020701-fr-pdf-a.pdf"
+version: "2002-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20021001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20021001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’allégement douanier selon l’emploi
 631.146.31
 
 (Ordonnance sur les allégements douaniers, OADou1)
-du 20 septembre 1999 (Etat le 23 juillet 2002)
+du 20 septembre 1999 (Etat le 15 octobre 2002)
 
 Le Département fédéral des finances,
 vu l’arrêté du Conseil fédéral du 21 juillet 1942
@@ -164,11 +164,6 @@ autres que de rentea
 pour la fabrication de
 fourrages pour animaux
 autres que de rentea
-pour la fabrication de
-denrées alimentaires ou
-comme aliment de
-complément pour les
-jeunes animaux
 
 —.10
 
@@ -197,9 +192,6 @@ Viandes et abats comestibles des
 Viandes et abats comestibles de lapins
 10 00 ou de lièvres ou de gibier, congelés
 90 10
-0404.
-Lactosérum en poudre, déminéralisé
-10 00
 
 Taux du droit
 Fr. par 100
@@ -208,8 +200,6 @@ kg brut
 —.10
 
 —.10
-
-50.—
 
 a
 
@@ -230,7 +220,9 @@ du 28 août 2001 (RO 2001 2268), du 28 sept. 2001 (RO 2001 2448), du 29 oct. 200
 (RO 2001 2556), du 29 nov. 2001 (RO 2001 2980), du 23 nov. 2001 (RO 2001 3077),
 du 20 déc. 2001 (RO 2002 206), du 28 fév. 2002 (RO 2002 327), du 27 mars 2002
 (RO 2002 568), du 29 mai 2002 (RO 2002 1472), du 31 mai 2002 (RO 2002 1473
-1475), du 27 juin 2002 (RO 2002 1768) et du 28 juin 2002 (RO 2002 1927).
+1475), du 27 juin 2002 (RO 2002 1768), du 28 juin 2002 (RO 2002 1927), du 20 août
+2002 (RO 2002 2711), du 13 sept. 2002 (RO 2002 3000) et du 30 sept. 2002
+(RO 2002 3173).
 
 3
 
@@ -244,10 +236,15 @@ Désignation de la marchandise
 
 Emploi
 
-0407.
+0404.
 
-Oeufs d’oiseaux, en coquilles, frais
+Lactosérum en poudre, déminéralisé
 
+pour la fabrication de
+denrées alimentaires ou
+comme aliment de
+complément pour les
+jeunes animaux
 œufs de transformation
 destinés à l’industrie
 alimentaire
@@ -276,7 +273,13 @@ pour la fabrication de
 confitures
 pour la mise en œuvre
 
+10 00
+
+0407.
+
+Oeufs d’oiseaux, en coquilles, frais
 00 10
+
 0407.
 
 Oeufs d’oiseaux, en coquilles, frais
@@ -310,9 +313,9 @@ Fruits, non cuits ou cuits à l’eau ou à la
 Froment (blé) dur, non dénaturé
 pour usages techniques
 10 39
-
 a
 
+35.—
 1.—
 
 1.—
@@ -330,7 +333,7 @@ Remarques
 
 4
 
-35.—
+50.—
 
 Sont considérés comme animaux de rente : les animaux des espèces chevaline, bovine,
 porcine, ovine et caprine, ainsi que les lapins et les volailles domestiques
@@ -605,7 +608,7 @@ kg brut
 
 8.00
 
-11.50
+12.50
 
 12.50
 
@@ -815,7 +818,7 @@ pour l’affouragement
 pour la fabrication de
 corn-flakes
 
-10.80
+13.20
 
 pour usages techniques
 
@@ -863,7 +866,7 @@ pour l’alimentation humaine
 40.—
 
 10.—
-15.00
+18.00
 
 10.—
 10.—
@@ -976,8 +979,8 @@ les denrées alimentaires
 1.50
 10.—
 
-7.70
 8.75
+9.80
 1.85
 
 1.—
@@ -1529,9 +1532,9 @@ leurs esters et d’acide
 gluconique
 pour le raffinage
 
-20.58
+27.58
 
-35.05
+41.40
 
 pour usages techniques
 
@@ -1850,9 +1853,14 @@ films antistatiques ou
 couchés pour
 l’impression ou
 l’écriture
-pour le tannage
+pour la fabrication de
+fibrociment
 
 10.—
+
+pour le tannage
+
+—.30
 
 1.50
 1.—
@@ -1871,24 +1879,22 @@ Autres plaques, feuilles et pellicules en
 99 00 associées à d’autres matières, sans
 support
 
-4104.
+3920
 
+Masse fibreuse formée de fibrilles
+10.00 en polyéthylène, sous forme de plaques
+rectangulaires, imbibées d’eau
+4104.
 Cuirs prétannés humides, présentant
 11 00/ une teneur en poids d’eau de plus de
 19 00 50 %
-
-—.30
-
 4105.
 10 00
-4106.
-21 00/
-31 00
-40 00
-91 00
 *
 
 2309.
+
+3.80
 
 Remarques
 
@@ -1901,15 +1907,13 @@ Indiquer dans la déclaration d’importation le nom du produit selon l’autori
 
 631.146.31
 
-Bases de la perception des droits
-
 No du tarif
+
+Bases de la perception des droits
 
 Désignation de la marchandise
 
 Emploi
-
-4703.
 
 Pâtes chimiques de bois, au sulfate,
 autres que la pâte à dissoudre
@@ -1918,6 +1922,16 @@ pour la fabrication de
 papiers et cartons,
 couches et similaires
 
+Taux du droit
+Fr. par 100
+kg brut
+
+4106.
+21 00/
+31 00
+40 00
+91 00
+4703.
 21 00
 29 00
 4705.
@@ -1966,10 +1980,6 @@ Tissus de laine peignée ou de poils fins
 19 90
 90 10
 90 90
-5208.
-Batiste, calicot, cambric, mousseline,
-11 00/ nansouk, percale et voile, tissées, de co19 00 ton, écrus, d’un poids n’excédant pas 60
-g par m2
 
 18
 
@@ -1990,10 +2000,6 @@ de stands pour foires
 pour la fabrication
 d’emballages
 broderie industrielle
-
-Taux du droit
-Fr. par 100
-kg brut
 
 —.10
 —.35
@@ -2021,10 +2027,6 @@ broderie chimique
 
 25.—
 
-broderie industrielle
-
-50.—
-
 631.146.31
 
 Allégement douanier selon l'emploi
@@ -2035,6 +2037,10 @@ Désignation de la marchandise
 
 5208.
 
+Batiste, calicot, cambric, mousseline,
+11 00/ nansouk, percale et voile, tissées, de co19 00 ton, écrus, d’un poids n’excédant pas 60
+g par m2
+5208.
 Batiste, calicot, cambric, mousseline,
 12 00/ nansouk, percale et voile, tissées, de co19 00 ton, écrus, pesant de 60 jusqu’à 120 g
 par m2
@@ -2087,15 +2093,16 @@ au détail
 5404.
 Monofilaments (élastomères) en poly10 00 uréthane, écrus, blanchis ou matés en
 blanc
-Monofilaments synthétiques, d’une
-longueur maximale de 1,5 m, même en
-bottes ou mélangés à d’autres fibres
 
 Emploi
 
 Taux du droit
 Fr. par 100
 kg brut
+
+broderie industrielle
+
+50.—
 
 broderie industrielle
 
@@ -2131,13 +2138,6 @@ pour le guipage
 
 10.—
 
-pour la fabrication
-d’ouvrages de brosserie,
-pinceaux, balais et
-plumeaux
-
-30.—
-
 55.—
 40.—
 70.—
@@ -2153,6 +2153,18 @@ No du tarif
 Bases de la perception des droits
 
 Désignation de la marchandise
+
+Emploi
+
+Monofilaments synthétiques, d’une
+longueur maximale de 1,5 m, même en
+bottes ou mélangés à d’autres fibres
+
+pour la fabrication
+d’ouvrages de brosserie,
+pinceaux, balais et
+plumeaux
+broderie industrielle
 
 Tissus de fils de filaments synthétiques,
 41 00 écrus, blanchis, matés en blanc ou teints
@@ -2206,21 +2218,14 @@ Autres tissus de fibres synthétiques
 12 10
 12 20
 13 10
-13 20
-19 10
-19 20
-21 10
-21 20
 
 20
-
-Emploi
 
 Taux du droit
 Fr. par 100
 kg brut
 
-broderie industrielle
+30.—
 
 100.—
 
@@ -2258,6 +2263,11 @@ Taux du droit
 Fr. par 100
 kg brut
 
+13 20
+19 10
+19 20
+21 10
+21 20
 22 10
 22 20
 29 10
