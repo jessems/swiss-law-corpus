@@ -4,8 +4,8 @@ sr: "632.110.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/160"
 title: "Ordonnance du 8 mars 2002 sur l'importation et l'exportation de fromage entre la suisse et la Communauté européenne (Ordonnance sur le commerce de fromage avec la CE)"
 lang: "fr"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/160/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-160-20040101-fr-pdf-a.pdf"
+version: "2004-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/160/20040601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-160-20040601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ entre la Suisse et la Communauté européenne
 632.110.411
 
 (Ordonnance sur le commerce de fromage avec la CE)
-du 8 mars 2002 (Etat le 22 décembre 2003)
+du 8 mars 2002 (Etat le 30 mars 2004)
 
 Le Conseil fédéral suisse,
 vu l’art. 41 de la loi du 29 avril 1998 sur l’agriculture1,
@@ -187,7 +187,7 @@ de douane
 exempt
 exempt
 
-0406. 40 10 / Fromages à pâte persillée
+0406. 40 10/ Fromages à pâte persillée
 40 89
 
 exempt
@@ -353,7 +353,7 @@ de douane
 
 ex 0406. 10 90 Mozzarella
 
-700 t
+950 t
 
 exempt
 
@@ -367,7 +367,7 @@ en poudre
 ex 0406. 90 19 Fromages à pâte molle
 (autres que mentionnés à l’annexe 1)
 
-3300 t
+4850 t
 
 exempt
 
@@ -390,8 +390,8 @@ exempt
 
 123
 
+5700 t
 ex 0406. 90 91 Fromages à pâte dure ou mi-dure
-5000 t
 ex 0406. 90 99 (autres que ceux mentionnés à
 l’annexe 1, autres que le fromage à racler
 selon la description à l’annexe 5 et autres
@@ -404,7 +404,8 @@ exempt
 
 6
 
-Mise à jour selon le ch. I de l’O du DFE du 2 mai 2003 (RO 2003 1020).
+Mise à jour selon le ch. I des O du DFE du 2 mai 2003 (RO 2003 1020) et du
+12 mars 2004, en vigueur depuis le 1er juin 2004 (RO 2004 1587).
 Y compris le contingent de Fontal selon l’annexe 4 ch. 4 de l’O du 7 déc. 1998 sur
 l’importation de produits agricoles (organisation du marché des produits laitiers, contingent tarifaire no 07.5 – RS 916.01).
 
@@ -906,8 +907,8 @@ Commerce de fromage avec la CE
 
 Le fromage est admis au droit de douane convenu seulement si chaque morceau
 porte sur l’emballage l’adresse complète du fabricant et la mention que le fromage a
-été fabriqué uniquement à base de lait de brebis ou, le cas échéant, avec ajout
-de lait de chèvre.
+été fabriqué uniquement à base de lait de brebis ou, le cas échéant, avec ajout de lait
+de chèvre.
 3. Manchego
 Numéro du tarif
 
@@ -1067,21 +1068,21 @@ coagulé à l’aide de ferments lactiques et d’autres produits
 coagulants. Le caillé est pressé; en règle générale, le grain de
 caillé est lavé. Maturation minimale de 8 semaines.
 
+12
+
+Commerce de fromage avec la CE
+
 Teneur en graisse
 de la matière sèche
 
 45 % au moins
 
-12
-
-Commerce de fromage avec la CE
-
 Teneur
 en matière sèche
 
-632.110.411
-
 55 % au moins
+
+632.110.411
 
 7. Mozzarella conservée en liquide (saumure)
 Numéro du tarif
