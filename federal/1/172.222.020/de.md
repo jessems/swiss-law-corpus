@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/38"
 title: "Verordnung vom 18. Dezember 2002 über die Versicherung der Angestellten der Bundesverwaltung in der Pensionskasse des Bundes PUBLICA (VVAP)"
 short: "VVAP"
 lang: "de"
-version: "2003-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/38/20030601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-38-20030601-de-pdf-a.pdf"
+version: "2003-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/38/20031101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-38-20031101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ in der Pensionskasse des Bundes PUBLICA
 172.222.020
 
 (VVAP)
-vom 18. Dezember 2002 (Stand am 4. Februar 2003)
+vom 18. Dezember 2002 (Stand am 14. Oktober 2003)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 4 Absätze 2 und 3 des PKB-Gesetzes vom 23. Juni 20001,
@@ -43,11 +43,6 @@ der Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 19984, w
 Bundespersonalverordnung vom 3. Juli 20015 (BPV) fallen, und für Angestellte dieser Verwaltungseinheiten, wenn sie nach dem Obligationenrecht6
 angestellt sind oder zu einer Angestelltenkategorie nach Anhang 3 Buchstaben d–h gehören;
 
-b.
-
-Angestellte der eidgenössischen Schieds- und Rekurskommissionen, der
-Parlamentsdienste und des Bundesgerichts;
-
 AS 2003 241
 1
 SR 172.222.0
@@ -66,9 +61,11 @@ SR 220
 
 172.222.020
 
-c.
-
 Bundespersonal
+
+b.7 Angestellte der eidgenössischen Schieds- und Rekurskommissionen, des
+Bundesstrafgerichts und der ihm administrativ unterstellten Verwaltungseinheiten, der Parlamentsdienste und des Bundesgerichts;
+c.
 
 Personen, die durch das Eidgenössische Departement für auswärtige Angelegenheiten (EDA) im Ausland angestellt werden (Lokalpersonal) und für
 die das EDA gegenüber der AHV beitragspflichtig ist.
@@ -84,7 +81,7 @@ Art. 3
 
 Massgebender Jahreslohn
 
-Leistungen des Arbeitgebers nach Kapitel 4 BPV7, die in dieser Verordnung nicht
+Leistungen des Arbeitgebers nach Kapitel 4 BPV8, die in dieser Verordnung nicht
 erwähnt sind, werden in den Vorsorgeplänen nicht versichert.
 Art. 4
 
@@ -93,51 +90,52 @@ Versicherung im Kernplan und Ergänzungsplan
 1 Die Anhänge 1 und 2 bezeichnen die Löhne und Zulagen zum Lohn, die im Kern-
 
 plan beziehungsweise im Ergänzungsplan versichert werden.
-2 Anhang 3 bezeichnet die Angestelltenkategorien, die ausschliesslich im Ergänzungsplan versichert werden.
+2 Anhang 3 bezeichnet die Angestelltenkategorien, die ausschliesslich im Ergän-
+
+zungsplan versichert werden.
 
 3. Abschnitt: Sonderfälle
 Art. 5
 
 Vereinbarung über den unbezahlten Urlaub
 
-1 Gewährt eine Einheit nach Artikel 1 Absatz 2 einen unbezahlten Urlaub, so ver-
+1 Gewährt eine Einheit nach Artikel 1 Absatz 2 einen unbezahlten Urlaub, so verein-
 
-einbart sie vorher mit der angestellten Person, ob und wie die Versicherung und die
+bart sie vorher mit der angestellten Person, ob und wie die Versicherung und die
 Beitragspflicht im Kernplan oder Ergänzungsplan weiterbestehen sollen.
 2 Wurde vereinbart, dass die Beitragspflicht weiter besteht, so werden die Beiträge
 
 ab dem Ende des Urlaubs der angestellten Person vom Lohn abgezogen.
 3 Ist der Urlaub teilweise bezahlt, so werden auf den unbezahlten Teil des Urlaubes
-
 die Absätze 1 und 2 sinngemäss angewendet.
-Art. 6
-
-Meldung des massgebenden Lohnes
-
-1 Wird einer angestellten Person nach den Artikeln 40 Absätze 1 und 2 oder 52 Ab-
-
-satz 7 BPV8 keine Teuerungszulage ausgerichtet oder wird ihr Lohn nach Artikel 56
-Absätze 2 und 3 BPV herabgesetzt, so meldet die für sie zuständige Einheit nach
-Artikel 1 Absatz 2 den bisherigen massgebenden Lohn an PUBLICA, bis die Teue-
 
 7
 8
 
 2
 
-SR 172.220.111.3
+Fassung gemäss Anhang Ziff. 4 der V vom 26. Sept. 2003 über die Arbeitsverhältnisse
+des Personals, in Kraft seit 1. Nov. 2003 (SR 172.220.117).
 SR 172.220.111.3
 
 Versicherung der Angestellten der Bundesverwaltung
 in der Pensionskasse des Bundes PUBLICA
 
+Art. 6
+
 172.222.020
 
-rungszulage wieder ausgerichtet wird oder der Lohnanspruch bei Krankheit oder
-Unfall erlischt.
+Meldung des massgebenden Lohnes
+
+1 Wird einer angestellten Person nach den Artikeln 40 Absätze 1 und 2 oder 52
+
+Absatz 7 BPV9 keine Teuerungszulage ausgerichtet oder wird ihr Lohn nach Artikel 56 Absätze 2 und 3 BPV herabgesetzt, so meldet die für sie zuständige Einheit
+nach Artikel 1 Absatz 2 den bisherigen massgebenden Lohn an PUBLICA, bis die
+Teuerungszulage wieder ausgerichtet wird oder der Lohnanspruch bei Krankheit
+oder Unfall erlischt.
 2 Wählt eine angestellte Person ein Arbeitszeit-Bandbreitenmodell nach Artikel 31
 
-der Verordnung des EFD vom 6. Dezember 20019 zur Bundespersonalverordnung
+der Verordnung des EFD vom 6. Dezember 200110 zur Bundespersonalverordnung
 (VBPV), so meldet die für sie zuständige Einheit nach Artikel 1 Absatz 2 an
 PUBLICA den massgebenden Lohn, welcher der Normalarbeitszeit entspricht.
 3 Im Falle von Massnahmen bei Umstrukturierungen nach Artikel 104 BPV legt der
@@ -158,7 +156,7 @@ Art. 8
 
 Änderung bisherigen Rechts
 
-Die Lohnüberführungsverordnung vom 30. November 200110 wird wie folgt geändert:
+Die Lohnüberführungsverordnung vom 30. November 200111 wird wie folgt geändert:
 Art. 3
 Aufgehoben
 Anhang 2
@@ -171,14 +169,12 @@ Art. 9
 
 nach Anhang 2 Buchstabe f und Anerkennungsprämien nach
 Anhang 2 Buchstabe h werden ab dem 1. Oktober 2003 versichert.
-2 Angestellte in einem Anstellungsverhältnis nach Anhang 3 Buchstabe a Ziffer 1
-
-werden im Ergänzungsplan versichert, wenn das Anstellungsverhältnis nach dem
-Inkrafttreten dieser Verordnung begründet wurde.
 
 9
 10
+11
 
+SR 172.220.111.3
 SR 172.220.111.31
 SR 172.221.110
 
@@ -186,9 +182,13 @@ SR 172.221.110
 
 172.222.020
 
-Art. 10
-
 Bundespersonal
+
+2 Angestellte in einem Anstellungsverhältnis nach Anhang 3 Buchstabe a Ziffer 1
+werden im Ergänzungsplan versichert, wenn das Anstellungsverhältnis nach dem
+Inkrafttreten dieser Verordnung begründet wurde.
+
+Art. 10
 
 Inkrafttreten
 
@@ -206,12 +206,12 @@ Anhang 1
 
 Im Kernplan versicherte Löhne und Zulagen zum Lohn
 
-11
 12
+13
 
 a.
 
-der Monatslohn nach Artikel 36 BPV11, die Lohnentwicklung nach Artikel 39 Absätze 1–5 BPV und die ausserordentlichen Lohnanpassungen nach
+der Monatslohn nach Artikel 36 BPV12, die Lohnentwicklung nach Artikel 39 Absätze 1–5 BPV und die ausserordentlichen Lohnanpassungen nach
 Artikel 40 Absatz 4 BPV bis zum Maximum der Beurteilungsstufe A
 
 b.
@@ -225,7 +225,7 @@ der Teuerungsausgleich nach Artikel 44 Absatz 2 Buchstaben a und b BPV
 d.
 
 der nach Artikel 23 Absatz 1 Buchstabe c der PKB-Statuten vom 24. August
-199412 koordinierte massgebende Jahreslohn von Angestellten, die im Zeitpunkt des Inkrafttretens dieser Verordnung das 55. Altersjahr vollendet
+199413 koordinierte massgebende Jahreslohn von Angestellten, die im Zeitpunkt des Inkrafttretens dieser Verordnung das 55. Altersjahr vollendet
 haben (Art. 71 Abs. 1 PKBV 1)
 
 SR 172.220.111.3
@@ -246,7 +246,7 @@ Koordinationsbetrag
 
 a. für Angestellte nach Anhang 3 Buchstaben a und b:
 1. der monatlich ausgerichtete Lohn nach Artikel 36
-BPV13, die Lohnentwicklung nach Artikel 39
+BPV14, die Lohnentwicklung nach Artikel 39
 Absätze 1–5 BPV und die ausserordentlichen
 Lohnanpassungen nach Artikel 40 Absatz 4 BPV
 bis zum Maximum der Beurteilungsstufe A
@@ -258,7 +258,7 @@ Buchstaben a und b BPV
 Jahreslohnes, höchstens
 aber der untere Grenzbetrag nach Artikel 8
 Absatz 1 des Bundesgesetzes vom 25. Juni
-198214 über die berufliche Alters- Hinterlassenen- und Invalidenvorsorge (BVG).
+198215 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG).
 
 b. für Angestellte nach Anhang 3 Buchstaben c–h:
 1. der monatlich ausgerichtete Lohn
@@ -284,7 +284,7 @@ kein Koordinationsbetrag
 
 f. Einsatzprämien nach den Artikeln 47 BPV und 114
 Absatz 2 Buchstabe g BPV, sofern sie den Betrag
-nach Artikel 14 VBPV15 übersteigen
+nach Artikel 14 VBPV16 übersteigen
 
 kein Koordinationsbetrag
 
@@ -302,9 +302,9 @@ i. Arbeitsmarktzulagen nach Artikel 50 BPV
 
 kein Koordinationsbetrag
 
-13
 14
 15
+16
 
 6
 
@@ -320,12 +320,11 @@ in der Pensionskasse des Bundes PUBLICA
 Koordinationsbetrag
 (Art. 12 PKBV 2)
 
-j. der nach Artikel 25 Absätze 2 und 3 der PKBkein Koordinationsbetrag
-Statuten vom 24. August 199416 vor dem Inkrafttreten
-dieser Verordnung beibehaltene Teil des versicherten
-Verdienstes (Art. 71 Abs. 2 PKBV 1)
+j. der nach Artikel 25 Absätze 2 und 3 der PKB-Statuten kein Koordinationsbetrag
+vom 24. August 199417 vor dem Inkrafttreten dieser
+Verordnung beibehaltene Teil des versicherten Verdienstes (Art. 71 Abs. 2 PKBV 1)
 
-16
+17
 
 SR 172.222.1
 
@@ -340,8 +339,8 @@ Anhang 3
 
 Im Ergänzungsplan versicherte Angestellte
 
-17
 18
+19
 
 8
 
@@ -355,7 +354,7 @@ Angestellte, mit denen vereinbart wurde:
 b.
 
 Angestellte, die eine Invalidenrente nach dem Bundesgesetz vom 19. Juni
-195917 über die Invalidenversicherung beziehen (Eingliederungsfälle)
+195918 über die Invalidenversicherung beziehen (Eingliederungsfälle)
 
 c.
 
@@ -363,7 +362,7 @@ das unregelmässig eingesetzte Personal der Reinigungsdienste
 
 d.
 
-Lehrlinge nach dem Bundesgesetz vom 19. April 197818 über die Berufsbildung (BBG), die das 17. Altersjahr vollendet haben
+Lehrlinge nach dem Bundesgesetz vom 19. April 197819 über die Berufsbildung (BBG), die das 17. Altersjahr vollendet haben
 
 e.
 
