@@ -4,8 +4,8 @@ sr: "741.55"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/474"
 title: "Verordnung vom 18. Oktober 2000 über das automatisierte Administrativmassnahmen-Register (ADMAS-Register-Verordnung)"
 lang: "de"
-version: "2003-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/474/20030401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-474-20030401-de-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/474/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-474-20050101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Administrativmassnahmen-Register
 741.55
 
 (ADMAS-Register-Verordnung)
-vom 18. Oktober 2000 (Stand am 22. Oktober 2002)
+vom 18. Oktober 2000 (Stand am 15. Juni 2004)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 104b des Strassenverkehrsgesetzes vom 19. Dezember 19581
@@ -160,9 +160,7 @@ a.
 
 Verweigerung und Entzug von:
 1. Lernfahr- und Führerausweisen (Art. 14 Abs. 2 und Art. 16 SVG),
-2. Fahrlehrerausweisen (Art. 61 der Verordnung vom 27. Okt. 19763 über
-die Zulassung von Personen und Fahrzeugen zum Strassenverkehr,
-VZV),
+2. Fahrlehrerausweisen (Art. 61 der V vom 27. Okt. 19763 über die Zulassung von Personen und Fahrzeugen zum Strassenverkehr, VZV),
 3.4 Bewilligung zur Ausbildung von Lastwagenführer-Lehrlingen (Art. 20
 VZV);
 
@@ -248,8 +246,8 @@ als Personenstammdaten:
 7. Nationalität,
 8. Beruf (fakultativ),
 9. zu verwendende Amtssprache,
-10. bei Verwechslungsgefahr: die Identität präzisierende Bemerkungen, wie
-Elternnamen;
+10. bei Verwechslungsgefahr: die Identität präzisierende Bemerkungen,
+wie Elternnamen;
 
 d.
 
@@ -271,7 +269,9 @@ als Massnahmedaten:
 5. Angabe, ob es sich um einen Rückfall handelt,
 6. Angabe, mit welcher Fahrzeugart die Widerhandlung begangen wurde,
 7. Datum der Widerhandlung,
-8. verfügende Behörde und Verfügungsdatum.
+8. verfügende Behörde und Verfügungsdatum,
+9.7 Angabe, ob die Widerhandlung als schwer, mittelschwer oder leicht
+beurteilt wurde.
 
 Art. 9
 
@@ -281,22 +281,28 @@ Datenerfassung und Korrektur fehlerhafter Einträge
 
 in ADMAS eingetragen.
 2 Stellen die Entzugsbehörden fehlerhafte Eintragungen fest, berichtigen, ergänzen
+
 oder vernichten sie die entsprechenden Daten selbst.
 3 Das Bundesamt kontrolliert die eingegebenen Daten auf Vollständigkeit und Plau-
 
 sibilität.
+
+7
+
+4
+
+Eingefügt durch Ziff. I der V vom 28. April 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 2871).
+
+ADMAS-Register-Verordnung
+
+741.55
+
 4 Bei unvollständigen oder unplausiblen Einträgen veranlasst das Bundesamt deren
 
 Berichtigung, Ergänzung oder Vernichtung durch die Entzugsbehörden oder nimmt
 nach Rücksprache mit diesen die erforderlichen Anpassungen selbst vor.
-
-4
-
-ADMAS-Register-Verordnung
-
 Art. 10
-
-741.55
 
 Entfernung von Massnahmen
 
@@ -312,11 +318,13 @@ b.
 
 als Warnungsmassnahme wegen Fahrens in angetrunkenem Zustand, Vereitelung der Blutprobe oder Fahrens unter Betäubungs- oder Arzneimitteleinfluss.
 
-2 Andere als die in Absatz 1 erwähnten Verweigerungen, Entzüge und Aberkennungen des Lernfahr-, Führer-, oder Fahrlehrerausweises sowie Fahrverbote werden
+2 Andere als die in Absatz 1 erwähnten Verweigerungen, Entzüge und Aberkennun-
+
+gen des Lernfahr-, Führer-, oder Fahrlehrerausweises sowie Fahrverbote werden
 fünf Jahre nach deren Aufhebung oder Ablauf aus ADMAS entfernt.
 3 Folgende Massnahmen sind fünf Jahre nach Eintreten der Rechtskraft aus ADMAS
-zu entfernen:
 
+zu entfernen:
 a.
 
 Aufgebot zum Verkehrsunterricht;
@@ -358,7 +366,12 @@ c.
 
 die zuständige Behörde ihr Ableben meldet.
 
+5
+
+741.55
 Art. 12
+
+Strassenverkehr
 
 Übernahme von Daten aus ADMAS in andere
 automatisierte Register
@@ -373,11 +386,6 @@ die Zulassung von Personen zum Strassenverkehr;
 b.
 
 die Auskunftserteilung an Strafverfolgungs- und -gerichtsbehörden betreffend den automobilistischen Leumund einer Person.
-5
-
-741.55
-
-Strassenverkehr
 
 4. Abschnitt: Auskunftsrechte
 Art. 13
@@ -386,16 +394,21 @@ Auskunfts- und Berichtigungsrecht der betroffenen Person
 
 1 Jede Person hat das Recht, bei der Entzugsbehörde ihres Wohnortes Auskunft über
 
-ihre eigenen Daten zu verlangen. Bei Urteilsunfähigen steht das Auskunftsrecht
-auch dem gesetzlichen Vertreter oder der gesetzlichen Vertreterin zu, aber ausschliesslich im Namen und im Interesse der betroffenen Person. Die Auskunft verlangende Person beziehungsweise deren gesetzlicher Vertreter oder gesetzliche Vertreterin hat sich auszuweisen und ein schriftliches Gesuch einzureichen.
+ihre eigenen Daten zu verlangen. Bei Urteilsunfähigen steht das Auskunftsrecht auch
+dem gesetzlichen Vertreter oder der gesetzlichen Vertreterin zu, aber ausschliesslich
+im Namen und im Interesse der betroffenen Person. Die Auskunft verlangende
+Person beziehungsweise deren gesetzlicher Vertreter oder gesetzliche Vertreterin hat
+sich auszuweisen und ein schriftliches Gesuch einzureichen.
 2 Die Behörde gibt die Daten innert 30 Tagen nach Erhalt des Auskunftsbegehrens
 
 vollständig, unentgeltlich und in der Regel schriftlich bekannt.
 3 Personen nach Absatz 1 können verlangen, dass Daten, die sie betreffen, berichtigt,
+
 ergänzt oder aus dem Register entfernt werden. Sie müssen das Begehren schriftlich
 bei der zuständigen Behörde einreichen.
-4 Auskunfts- und Berichtigungsbegehren von Privatpersonen mit Wohnsitz im Ausland werden vom Bundesamt an die zuletzt verfügende Behörde weitergeleitet.
+4 Auskunfts- und Berichtigungsbegehren von Privatpersonen mit Wohnsitz im Aus-
 
+land werden vom Bundesamt an die zuletzt verfügende Behörde weitergeleitet.
 Art. 14
 
 Ansprüche und Verfahren
@@ -409,7 +422,14 @@ Bekanntgabe von Daten an Polizeibehörden
 
 Die mit der Überwachung des Strassenverkehrs beauftragten Polizeibehörden erhalten von der kantonalen oder liechtensteinischen Entzugsbehörde in Einzelfällen
 Auskunft darüber, ob der Lernfahr-, Führer- oder Fahrlehrerausweis einer verdächtigten Person aktuell entzogen, aberkannt oder verweigert ist.
+
+6
+
+ADMAS-Register-Verordnung
+
 Art. 16
+
+741.55
 
 Bekanntgabe von Daten an ausländische Behörden
 
@@ -428,14 +448,7 @@ tung im eigenen Bereich.
 2 Sie stellen insbesondere sicher, dass nur richtige und vollständig nachgeführte
 
 Daten in ADMAS eingetragen oder der zuständigen Stelle gemeldet werden.
-
-6
-
-ADMAS-Register-Verordnung
-
 Art. 18
-
-741.55
 
 Organisatorische und technische Massnahmen
 
@@ -446,10 +459,10 @@ Daten vor Verlust und gegen jegliche unbefugte Bearbeitung, Kenntnisnahme oder
 Entwendung geschützt sind. Sie regeln insbesondere den Zugang zu den Datenstationen und sichern die Arbeitsräume wirksam gegen den Zutritt unbefugter Personen.
 2 Für die Gewährleistung der Datensicherheit gelten die Verordnung vom 14. Juni
 
-19937 zum Bundesgesetz über den Datenschutz und die Artikel 14 und 15 der Bundesinformatikverordnung vom 23. Februar 20008.
+19938 zum Bundesgesetz über den Datenschutz und die Artikel 14 und 15 der Bundesinformatikverordnung vom 23. Februar 20009.
 3 Das Bundesamt für Informatik und Telekommunikation ist für den technischen
-
 Unterhalt und die Einhaltung der Sicherheitsanforderungen sowie für die Verwaltung der Zugriffsberechtigungen verantwortlich.
+
 Art. 19
 
 Automatische Protokollierung
@@ -463,35 +476,31 @@ Art. 20
 Statistik über ADMAS
 
 Das Bundesamt veröffentlicht jährlich eine Statistik über die Administrativmassnahmen im Strassenverkehr.
-Art. 21
-
-Bekanntgabe von Daten zu Statistik- oder Forschungszwecken
-
-Die Bekanntgabe von in ADMAS erfassten Daten zu Statistik- oder Forschungszwecken richtet sich nach den Bestimmungen des DSG und der Verordnung vom
-14. Juni 19939 zum Bundesgesetz über den Datenschutz sowie nach dem Bundesstatistikgesetz vom 9. Oktober 199210.
-
-7
 8
 9
-10
 
 SR 235.11
-SR 172.010.58
-SR 235.11
-SR 431.01
+[AS 2000 1227. AS 2003 3687 Anhang Ziff. I 1]. Siehe heute: die V vom 26. Sept. 2003
+(SR 172.010.58).
 
 7
 
 741.55
+Art. 21
 
 Strassenverkehr
+
+Bekanntgabe von Daten zu Statistik- oder Forschungszwecken
+
+Die Bekanntgabe von in ADMAS erfassten Daten zu Statistik- oder Forschungszwecken richtet sich nach den Bestimmungen des DSG und der Verordnung vom
+14. Juni 199310 zum Bundesgesetz über den Datenschutz sowie nach dem Bundesstatistikgesetz vom 9. Oktober 199211.
 
 7. Abschnitt: Schlussbestimmungen
 Art. 22
 
 Änderung bisherigen Rechts
 
-Die Verordnung vom 27. Oktober 197611 über die Zulassung von Personen und
+Die Verordnung vom 27. Oktober 197612 über die Zulassung von Personen und
 Fahrzeugen zum Strassenverkehr wird wie folgt geändert:
 Art. 118 und 129
 Aufgehoben
@@ -501,8 +510,12 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2001 in Kraft.
 
+10
 11
+12
 
 8
 
+SR 235.11
+SR 431.01
 SR 741.51

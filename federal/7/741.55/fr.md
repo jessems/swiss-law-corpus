@@ -4,8 +4,8 @@ sr: "741.55"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/474"
 title: "Ordonnance du 18 octobre 2000 sur le registre automatisé des mesures administratives (Ordonnance sur le registre ADMAS)"
 lang: "fr"
-version: "2003-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/474/20030401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-474-20030401-fr-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/474/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-474-20050101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance
 sur le registre automatisé des mesures administratives
 (Ordonnance sur le registre ADMAS)
-du 18 octobre 2000 (Etat le 22 octobre 2002)
+du 18 octobre 2000 (Etat le 15 juin 2004)
 
 Le Conseil fédéral suisse,
 vu l’art. 104b de la loi fédérale du 19 décembre 1958
@@ -78,8 +78,8 @@ a.
 enregistrer:
 
 saisir des données à l’écran (en ligne) ou les transmettre et
-les introduire automatiquement dans le registre (transfert
-de fichier);
+les introduire automatiquement dans le registre (transfert de
+fichier);
 
 b.
 
@@ -113,8 +113,7 @@ l’Office fédéral;
 b.
 
 les autorités des cantons et de la Principauté de Liechtenstein compétentes
-en matière de retrait des permis d’élève conducteur, de conduire et de
-moniteur de conduite (autorités de retrait).
+en matière de retrait des permis d’élève conducteur, de conduire et de moniteur de conduite (autorités de retrait).
 
 2 Les autorités ayant accès à ADMAS désignent les personnes habilitées à traiter les
 
@@ -134,9 +133,8 @@ moniteur de conduite;
 
 b.
 
-les autorités chargées des poursuites pénales et les autorités judiciaires
-pénales de Suisse et de la Principauté de Liechtenstein, dans le cadre des
-procédures visant à évaluer les infractions commises en matière de circulation routière;
+les autorités chargées des poursuites pénales et les autorités judiciaires pénales de Suisse et de la Principauté de Liechtenstein, dans le cadre des procédures visant à évaluer les infractions commises en matière de circulation
+routière;
 
 c.
 
@@ -144,6 +142,7 @@ le Contrôle fédéral des véhicules, pour la délivrance et le retrait des per
 de conduire militaires.
 
 2 Les autorités visées à l’al. 1 qui ne sont pas reliées directement (en ligne) à
+
 ADMAS peuvent obtenir, de la part des autorités de retrait compétentes, les renseignements figurant dans le registre qui sont nécessaires à l’accomplissement de leurs
 tâches légales.
 3 Les autorités ayant accès à ADMAS désignent les personnes habilitées à consulter
@@ -179,7 +178,8 @@ refus et retrait:
 16 LCR),
 2. du permis de moniteur de conduite (art. 61 de l’O du 27 oct. 1976
 réglant l’admission des personnes et des véhicules à la circulation routière, OAC3),
-3.4 des autorisations de former des apprentis conducteurs de camions
+4
+3. des autorisations de former des apprentis conducteurs de camions
 (art. 20 OAC);
 
 b.
@@ -206,7 +206,8 @@ administrative;
 
 g.
 
-prescription de conditions (art. 10, al. 3, LCR) dans le cadre d’une procédure administrative;
+prescription de conditions (art. 10, al. 3, LCR) dans le cadre d’une procédure
+administrative;
 
 h.6 prescription d’un nouvel examen de conduite (art. 14, al. 3, LCR, et art. 28,
 al. 1 et 2, OAC);
@@ -235,7 +236,6 @@ Nouvelle teneur selon le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 
 3
 
 741.55
-
 Art. 8
 
 Circulation routière
@@ -286,7 +286,8 @@ données relatives aux mesures:
 5. indication précisant s’il s’agit d’une récidive,
 6. indication du genre de véhicule avec lequel l’infraction a été commise,
 7. date de l’infraction,
-8. autorité de décision et date de la décision.
+8. autorité de décision et date de la décision,
+9.7 indication précisant si l’infraction a été qualifiée de grave, de moyennement grave ou de légère.
 
 Art. 9
 
@@ -295,23 +296,26 @@ Saisie des données et correction des inscriptions erronées
 1 Les données sont enregistrées dans ADMAS par les autorités de retrait des cantons
 
 et de la Principauté de Liechtenstein.
-2 Si les autorités de retrait constatent des inscriptions erronées, elles procèdent elles-
 
-mêmes à leur rectification, complètement ou destruction.
-3 L’Office fédéral contrôle l’exhaustivité et la vraisemblance des données introdui-
-
-tes.
+7
 
 4
+
+Introduit par le ch. I de l’O du 28 avril 2004, en vigueur depuis le 1er janv. 2005
+(RO 2004 2871).
 
 O sur le registre ADMAS
 
 741.55
 
+2 Si les autorités de retrait constatent des inscriptions erronées, elles procèdent ellesmêmes à leur rectification, complètement ou destruction.
+3 L’Office fédéral contrôle l’exhaustivité et la vraisemblance des données introdui-
+
+tes.
 4 En cas d’inscriptions incomplètes ou invraisemblables, l’Office fédéral ordonne
+
 leur rectification, complètement ou destruction par les autorités de retrait ou procède
 lui-même aux adaptations nécessaires après entente avec ces autorités.
-
 Art. 10
 
 Elimination des mesures
@@ -332,12 +336,13 @@ soumettre à une prise de sang ou conduite sous l’influence de stupéfiants ou
 de médicaments.
 
 2 Les refus et les retraits des permis d’élève conducteur, de conduire ou de moniteur
+
 de conduite, les interdictions d’en faire usage et les interdictions de circuler qui ont
 été décidés pour d’autres motifs que ceux énumérés à l’al. 1 sont éliminés
 d’ADMAS cinq ans après leur révocation ou leur échéance.
 3 Les mesures suivantes doivent être éliminées d’ADMAS cinq ans après qu’elles
-sont devenues exécutoires:
 
+sont devenues exécutoires:
 a.
 
 la convocation à un cours d’éducation routière;
@@ -380,7 +385,6 @@ prononcée avant qu’elle n’atteigne l’âge de 85 ans ;
 c.
 
 lorsque l’autorité compétente annonce le décès de la personne.
-
 5
 
 741.55
@@ -392,8 +396,9 @@ Art. 12
 Reprise de données d’ADMAS dans d’autres registres automatisés
 
 Les autorités des cantons et de la Principauté de Liechtenstein compétentes en
-matière de délivrance et de retrait de permis de conduire peuvent reprendre des données d’ADMAS dans leurs propres systèmes de données dans la mesure où elles en
-garantissent la protection et la sécurité et les utilisent exclusivement en vue de:
+matière de délivrance et de retrait de permis de conduire peuvent reprendre des
+données d’ADMAS dans leurs propres systèmes de données dans la mesure où elles
+en garantissent la protection et la sécurité et les utilisent exclusivement en vue de:
 a.
 
 l’admission de personnes à la circulation routière;
@@ -432,8 +437,8 @@ Art. 14
 Prétentions et procédure
 
 La personne concernée peut faire valoir ses droits à l’obtention de renseignements et
-à la rectification auprès des autorités cantonales compétentes, conformément au
-droit cantonal applicable.
+à la rectification auprès des autorités cantonales compétentes, conformément au droit
+cantonal applicable.
 Art. 15
 
 Communication de données à des autorités policières
@@ -471,8 +476,8 @@ Surveillance du traitement des données
 
 soient traitées conformément aux prescriptions.
 2 Elles s’assurent notamment que seules des données exactes et exhaustives sont
-introduites dans ADMAS ou annoncées à l’organe compétent.
 
+introduites dans ADMAS ou annoncées à l’organe compétent.
 Art. 18
 
 Mesures organisationnelles et techniques
@@ -484,12 +489,12 @@ aux terminaux de données et assurent une protection efficace des locaux de trav
 contre les personnes non autorisées.
 2 L’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des don-
 
-nées7, de même que les art. 14 et 15 de l’ordonnance du 23 février 2000 sur
-l’informatique dans l’administration fédérale8, sont applicables en matière de garantie de sécurité des données.
+nées8, de même que les art. 14 et 15 de l’ordonnance du 23 février 2000 sur
+l’informatique dans l’administration fédérale9, sont applicables en matière de garantie de sécurité des données.
 3 L’Office fédéral de l’informatique et de la télécommunication est responsable de
+
 l’entretien technique, du respect des exigences en matière de sécurité ainsi que de la
 gestion des autorisations d’accès.
-
 Art. 19
 
 Journalisation automatique
@@ -498,11 +503,12 @@ Une journalisation automatique a lieu dans le cadre du traitement des données; 
 indique quel est l’utilisateur à l’origine de l’état des données du moment et quand
 l’opération a été effectuée.
 
-7
 8
+9
 
 RS 235.11
-RS 172.010.58
+[RO 2000 1227. RO 2003 3687 annexe ch. I 1]. Voir actuellement l’O du 26 sept. 2003
+(RS 172.010.58)
 
 7
 
@@ -525,9 +531,9 @@ Art. 21
 Communication de données à des fins statistiques ou de recherche
 
 La communication de données figurant dans ADMAS à des fins statistiques ou de
-recherche est régie par les dispositions de la LPD et de l’ordonnance du 14 juin
-1993 relative à la loi fédérale sur la protection des données9 ainsi que par la loi du
-9 octobre 1992 sur la statistique fédérale10.
+recherche est régie par les dispositions de la LPD et de l’ordonnance du 14 juin 1993
+relative à la loi fédérale sur la protection des données10 ainsi que par la loi du
+9 octobre 1992 sur la statistique fédérale11.
 
 Section 7
 
@@ -537,7 +543,8 @@ Art. 22
 
 Modification du droit en vigueur
 
-L’ordonnance du 27 octobre 1976 réglant l’admission des personnes et des véhicules à la circulation routière11 est modifiée comme suit:
+L’ordonnance du 27 octobre 1976 réglant l’admission des personnes et des véhicules
+à la circulation routière12 est modifiée comme suit:
 Art. 118 et 129
 Abrogés
 Art. 23
@@ -546,9 +553,9 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2001.
 
-9
 10
 11
+12
 
 8
 
