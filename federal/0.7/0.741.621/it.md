@@ -5,26 +5,25 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249"
 title: "Accordo del 30 settembre 1957 relativo al trasporto internazionale su strada delle merci pericolose (ADR)"
 short: "ADR"
 lang: "it"
-version: "2001-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249/20010701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1972-1073_1085_1249-20010701-it-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249/20030101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1972-1073_1085_1249-20030101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 Traduzione1
 
+0.741.621
+
 Accordo europeo
 relativo al trasporto internazionale su strada
 delle merci pericolose (ADR) e protocollo di firma
-
-0.741.621
-
 Conchiuso a Ginevra, il 30 settembre 1957
 Approvato dall’Assemblea federale il 4 dicembre 19692
 Istrumento di ratificazione depositato il 20 giugno 1972
 Entrata in vigore per la Svizzera il 20 luglio 1972
 Allegati A e B emendati il 29 gennaio 1968, 26 ottobre 1970 e 30 dicembre 1971
 
-(Stato 26 marzo 2002)
+(Stato 24 dicembre 2002)
 
 Le parti contraenti,
 nell’intento di accrescere la sicurezza dei trasporti internazionali su strada,
@@ -54,14 +53,11 @@ Art. 2
 1. Salvo quanto disposto al paragrafo 3 dell’articolo 4, le merci pericolose, delle
 quali l’allegato A esclude il trasporto, non devono formare oggetto di trasporto internazionale.
 2. I trasporti internazionali di altre merci pericolose sono autorizzati, purché vengano osservate:
-a.
-
-le condizioni previste nell’allegato A per le merci predette, specialmente per
-quanto concerne l’imballaggio e l’apposizione delle etichette di pericolo;
 
 RU 1972 1249; FF 1969 II 1
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della presente Raccolta.
+Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc.
+della presente Raccolta.
 2
 RU 1972 1245
 3
@@ -72,9 +68,14 @@ possono ottenere presso l’UFCL, Distribuzione pubblicazioni, 3000 Berna.
 
 0.741.621
 
-b.
-
 Circolazione stradale
+
+a.
+
+le condizioni previste nell’allegato A per le merci predette, specialmente per
+quanto concerne l’imballaggio e l’apposizione delle etichette di pericolo;
+
+b.
 
 le condizioni previste nell’allegato B, specialmente per quanto concerne la
 costruzione, l’equipaggiamento e la circolazione dei veicoli adibiti al trasporto delle merci in questione, salvo quanto prescritto al paragrafo 2 dell’articolo 4.
@@ -96,13 +97,17 @@ contraenti, non firmatarie degli accordi stessi.
 Art. 5
 I trasporti ai quali si applica il presente Accordo restano soggetti alle norme nazionali o internazionali riguardanti, in via generale, la circolazione stradale, i trasporti
 stradali internazionali o gli scambi internazionali di merci.
+
+2
+
+Trasporto internazionale delle merci pericolose Acc. europeo
+
+0.741.621
+
 Art. 6
 1. I Paesi membri della Commissione economica per l’Europa e i Paesi ammessi
 alla Commissione a titolo consultivo in conformità del paragrafo 8 del mandato della
 Commissione medesima, possono diventare Parti contraenti del presente Accordo:
-
-2
-
 a.
 
 firmandolo;
@@ -114,10 +119,6 @@ ratificandolo dopo averlo firmato con riserva di ratifica;
 c.
 
 aderendovi.
-
-Trasporto internazionale delle merci pericolose Acc. europeo
-
-0.741.621
 
 2. I Paesi che possono partecipare a taluni lavori della Commissione economica per
 l’Europa in applicazione del paragrafo 11 del mandato della Commissione medesima possono divenire Parti contraenti del presente Accordo aderendovi dopo la sua
@@ -132,30 +133,35 @@ cinque i Paesi indicati al paragrafo 1 dell’articolo 6 che l’avranno firmato
 Tuttavia, i suoi allegati si applicheranno soltanto nei mesi dopo l’entrata in vigore
 dell’Accordo stesso.
 2. Per ogni Paese che ratificherà il presente Accordo o vi aderirà, dopo che cinque
-dei Paesi indicati al paragrafo 1 dell’articolo 6 l’avranno firmato senza riserva di ratifica o avranno depositato il loro strumento di ratifica o di adesione, il presente Accordo entrerà in vigore un mese dopo il deposito dello strumento di ratifica o di adesione da parte di detto Paese, e i suoi allegati diverranno applicabili per questo Paese, sia alla stessa data, se sono già in vigore in quel momento, ovvero alla data in cui
-gli allegati medesimi si applicheranno in virtù delle disposizioni del paragrafo 1 del
-presente articolo.
+dei Paesi indicati al paragrafo 1 dell’articolo 6 l’avranno firmato senza riserva di
+ratifica o avranno depositato il loro strumento di ratifica o di adesione, il presente
+Accordo entrerà in vigore un mese dopo il deposito dello strumento di ratifica o di
+adesione da parte di detto Paese, e i suoi allegati diverranno applicabili per questo
+Paese, sia alla stessa data, se sono già in vigore in quel momento, ovvero alla data in
+cui gli allegati medesimi si applicheranno in virtù delle disposizioni del paragrafo 1
+del presente articolo.
 Art. 8
 1. Ciascuna parte contraente potrà denunciare il presente Accordo con notifica indirizzata al Segretario generale dell’Organizzazione delle Nazioni Unite.
 2. La denuncia avrà effetto dodici mesi dopo la data in cui il Segretario generale ne
 avrà ricevuto notifica.
 Art. 9
-1. Il presente Accordo cesserà di produrre i suoi effetti se, dopo la sua entrata in vigore, il numero delle Parti contraenti dovesse risultare inferiore a cinque per dodici
-mesi consecutivi.
-2. Nel caso in cui venisse concluso un accordo mondiale per la disciplina del trasporto di merci pericolose le disposizioni del presente Accordo che fossero in contraddizione con una qualsiasi delle disposizioni di detto Accordo mondiale sarebbero, nei rapporti tra le Parti del presente Accordo divenute Parti all’accordo mondiale, e a datare dal giorno dell’entrata in vigore di quest’ultimo, automaticamente
-abolite e sostituite ipso facto dalla corrispondente disposizione dell’accordo mondiale.
-
+1. Il presente Accordo cesserà di produrre i suoi effetti se, dopo la sua entrata in
+vigore, il numero delle Parti contraenti dovesse risultare inferiore a cinque per dodici mesi consecutivi.
 3
 
 0.741.621
 
 Circolazione stradale
 
+2. Nel caso in cui venisse concluso un accordo mondiale per la disciplina del trasporto di merci pericolose le disposizioni del presente Accordo che fossero in contraddizione con una qualsiasi delle disposizioni di detto Accordo mondiale sarebbero, nei rapporti tra le Parti del presente Accordo divenute Parti all’accordo
+mondiale, e a datare dal giorno dell’entrata in vigore di quest’ultimo, automaticamente abolite e sostituite ipso facto dalla corrispondente disposizione dell’accordo
+mondiale.
 Art. 10
 1. Ciascun Paese, all’atto della firma del presente Accordo senza riserva di ratifica o
 al momento del deposito del suo strumento di ratifica o di adesione o in ogni momento successivo, potrà dichiarare, mediante notifica indirizzata al Segretario generale dell’Organizzazione delle Nazioni Unite, che il presente Accordo sarà applicabile in tutti od in parte dei territori che esso rappresenta sul piano internazionale.
 L’Accordo e i suoi allegati saranno applicabili nel territorio o nei territori indicati
-nella notifica un mese dopo il ricevimento di tale notifica da parte del Segretario generale.
+nella notifica un mese dopo il ricevimento di tale notifica da parte del Segretario
+generale.
 2. Ciascun Paese che avrà fatto, in conformità del paragrafo 1 del presente articolo,
 una dichiarazione che abbia per effetto di rendere il presente Accordo applicabile in
 un territorio che esso rappresenta sul piano internazionale, potrà, in conformità dell’articolo 8, denunciare l’Accordo per quanto riguarda detto territorio.
@@ -173,20 +179,22 @@ presente articolo sarà obbligatoria per le Parti contraenti in causa.
 Art. 12
 1. Ciascuna Parte contraente, al momento in cui firmerà o ratificherà il presente Accordo o vi aderirà, potrà dichiarare che non si considera vincolata dall’articolo 11.
 Le altre Parti contraenti non saranno vincolate dall’articolo 11 nei confronti di ciascuna Parte contraente che avrà formulato tale riserva.
-2. Ciascuna Parte contraente che avrà formulato una riserva in conformità del paragrafo 1 del presente articolo potrà in ogni momento togliere questa riserva con notifica indirizzata al Segretario generale dell’Organizzazione delle Nazioni Unite.
-Art. 13
-1. Dopo che il presente Accordo sarà stato in vigore per tre anni, ogni Parte contraente, con notifica indirizzata al segretario generale dell’Organizzazione delle Nazioni Unite, potrà chiedere la convocazione di una conferenza allo scopo di riesaminare il testo dell’Accordo. Il Segretario generale notificherà tale richiesta a tutte le
+
 4
 
 Trasporto internazionale delle merci pericolose Acc. europeo
 
 0.741.621
 
+2. Ciascuna Parte contraente che avrà formulato una riserva in conformità del paragrafo 1 del presente articolo potrà in ogni momento togliere questa riserva con notifica indirizzata al Segretario generale dell’Organizzazione delle Nazioni Unite.
+Art. 13
+1. Dopo che il presente Accordo sarà stato in vigore per tre anni, ogni Parte contraente, con notifica indirizzata al segretario generale dell’Organizzazione delle Nazioni Unite, potrà chiedere la convocazione di una conferenza allo scopo di riesaminare il testo dell’Accordo. Il Segretario generale notificherà tale richiesta a tutte le
 Parti contraenti e convocherà una conferenza di revisione se, entro un termine di
 quattro mesi a datare dalla notifica a lui indirizzata, almeno un quarto delle Parti
 contraenti gli avrà comunicato il proprio assenso a tale richiesta.
-2. Se una conferenza viene convocata in conformità del paragrafo 1 del presente articolo, il Segretario generale ne darà notizia a tutte le Parti contraenti e le inviterà a
-comunicare, entro il termine di tre mesi, gli argomenti che esse propongono di far
+2. Se una conferenza viene convocata in conformità del paragrafo 1 del presente
+articolo, il Segretario generale ne darà notizia a tutte le Parti contraenti e le inviterà
+a comunicare, entro il termine di tre mesi, gli argomenti che esse propongono di far
 esaminare dalla conferenza. Il Segretario generale comunicherà a tutte le Parti contraenti l’ordine del giorno provvisorio della conferenza, nonché il testo delle proposte formulate, almeno tre mesi prima della data di inizio della conferenza.
 3. Il Segretario generale inviterà ad ogni conferenza convocata in conformità del
 presente articolo tutti i Paesi indicati al paragrafo 1 dell’articolo 6, nonché i Paesi
@@ -199,10 +207,21 @@ potrà anche proporre modifiche agli allegati al presente Accordo.
 conformità del paragrafo 1 del presente articolo.
 3.4 Qualsiasi progetto di emendamento degli allegati sarà ritenuto accettato a meno
 che, entro un termine di tre mesi a decorrere dalla data alla quale il Segretario generale lo avrà trasmesso, un terzo almeno delle Parti contraenti, o cinque di esse ove
-un terzo fosse superiore a questo numero, non abbiano notificato per scritto al Segretario generale la loro opposizione all’emendamento proposto. Se sarà ritenuto accettato, l’emendamento entrerà in vigore per tutte le Parti contraenti allo scadere di
-un nuovo termine di tre mesi, salvo nei casi qui di seguito:
+un terzo fosse superiore a questo numero, non abbiano notificato per scritto al
+Segretario generale la loro opposizione all’emendamento proposto. Se sarà ritenuto
+accettato, l’emendamento entrerà in vigore per tutte le Parti contraenti allo scadere
+di un nuovo termine di tre mesi, salvo nei casi qui di seguito:
 
 4
+
+Nuovo testo giusta il Prot. d’emendamento, entrato in vigore il 19 apr. 1985
+(RU 1985 816).
+
+5
+
+0.741.621
+
+Circolazione stradale
 
 a)
 
@@ -219,19 +238,11 @@ la Parte contraente che presenta il progetto di emendamento potrà specificare
 nella sua proposta un termine di durata superiore a tre mesi per l’entrata in
 vigore dell’emendamento accettato.
 
-Nuovo testo giusta il Prot. d’emendamento, entrato in vigore il 19 apr. 1985
-(RU 1985 816).
-
-5
-
-0.741.621
-
-Circolazione stradale
-
 4. Il Segretario generale comunicherà quanto prima possibile a tutte e Parti contraenti e a tutti i Paesi indicati al paragrafo 1 dell’articolo 6 le obiezioni ricevute
 dalle Parti contraenti contro una proposta di modifica.
 5. Se la proposta di modifica degli allegati non è stata accettata, ma se almeno una
-Parte contraente che non sia quella che l’ha proposta, ha notificato per iscritto al Segretario generale il suo accordo sulla proposta, sarà convocata dal Segretario generale una riunione di tutte le Parti contraenti e di tutti i paesi indicati al paragrafo 1
+Parte contraente che non sia quella che l’ha proposta, ha notificato per iscritto al
+Segretario generale il suo accordo sulla proposta, sarà convocata dal Segretario generale una riunione di tutte le Parti contraenti e di tutti i paesi indicati al paragrafo 1
 dell’articolo 6, entro il termine di tre mesi a decorrere dalla scadenza del termine di
 tre mesi previsto dal paragrafo 3 del presente articolo, per opporsi alla modifica in
 questione. Il Segretario generale può invitare a questa riunione anche rappresentanti:
@@ -251,6 +262,9 @@ dalla maggioranza delle Parti contraenti che hanno preso parte alla riunione.
 Art. 15
 Oltre alle notifiche previste dagli articoli 13 e 14, il Segretario generale dell’Organizzazione delle Nazioni Unite notificherà ai Paesi indicati al paragrafo 1 dell’articolo 6, come pure ai Paesi divenuti Parti contraenti in applicazione del paragrafo 2
 dell’articolo 6:
+
+6
+
 a.
 
 le firme, le ratifiche e le adesioni di cui all’articolo 6;
@@ -272,6 +286,10 @@ e.
 
 le notifiche e le denunce ricevute di cui all’articolo 10;
 
+Trasporto internazionale delle merci pericolose Acc. europeo
+
+0.741.621
+
 f.
 
 le dichiarazioni e le notifiche di cui ai paragrafi 1 e 2 dell’articolo 12;
@@ -285,13 +303,6 @@ Art. 16
 dell’Accordo stesso, di cui sarà considerato parte integrante.
 2. Nessuna riserva al presente Accordo è ammessa al di fuori di quelle iscritte nel
 Protocollo di firma e di quelle formulate in conformità dell’articolo 12.
-
-6
-
-Trasporto internazionale delle merci pericolose Acc. europeo
-
-0.741.621
-
 Art. 17
 Dopo il 15 dicembre 1957, l’originale del presente Accordo sarà depositato presso il
 Segretario generale dell’Organizzazione delle Nazioni Unite, che ne trasmetterà copie conformi a ciascuno dei Paesi indicati nel paragrafo 1 dell’articolo 6.
@@ -325,10 +336,8 @@ A dell’ADR, sia a quelle vigenti nel Regno Unito per quanto riguarda il traspo
 
 2.
 
-prendono nota di una dichiarazione del rappresentante della Francia, secondo la quale il Governo della Repubblica francese si riserva, in deroga al
-paragrafo 2 dell’articolo 4, il diritto di autorizzare i veicoli in servizio sul
-territorio di un’altra Parte contraente, qualunque sia la data della loro entrata
-in servizio, ad effettuare trasporti di merci pericolose sul territorio francese
+prendono nota di una dichiarazione del rappresentante della Francia, secondo la quale il Governo della Repubblica francese si riserva, in deroga al paragrafo 2 dell’articolo 4, il diritto di autorizzare i veicoli in servizio sul territorio di un’altra Parte contraente, qualunque sia la data della loro entrata in
+servizio, ad effettuare trasporti di merci pericolose sul territorio francese
 soltanto se questi veicoli rispondono sia alle condizioni previste per questi
 trasporti nell’allegato B, sia alle condizioni previste nelle norme francesi per
 il trasporto su strada delle merci pericolose;
@@ -396,6 +405,8 @@ Ungheria*
 20 giugno
 19 luglio
 
+*
+
 Entrata in vigore
 
 1973
@@ -458,7 +469,7 @@ Entrata in vigore
 1972
 1979
 
-* Riserve e dichiarazioni, vedi qui appresso.
+Riserve e dichiarazioni, vedi qui appresso.
 
 Riserve e dichiarazioni
 Cecoslovacchia
@@ -466,12 +477,14 @@ La Repubblica socialista cecoslovacca dichiara, giusta l’articolo 12 paragrafo
 non si considera vincolata dall’articolo 11 paragrafi 2 e 3 dell’accordo.
 Francia
 Vedi protocollo di firma del 30 settembre 1957, pubblicato qui avanti.
+
 5
 
-Gli allegati A e B et le loro modificazioni non son pubblicati né nella RU, né nella presente Raccolta. Estratti si possono ottenere presso l’UFCL, Distribuzione pubblicazioni,
-3000 Berna (vedi RU 1972 1258 1556, 1973 1339, 1974 843 1395, 1975 1607, 1978
-1610, 1980 222, 1982 300, 1983 441, 1985 494, 1987 1625, 1989 2486, 1993 191, 1994
-2856, 1997 422, 1999 751, 2002 455).
+Gli allegati A e B et le loro modificazioni non son pubblicati né nella RU, né nella
+presente Raccolta. Estratti si possono ottenere presso l’UFCL, Distribuzione
+pubblicazioni, 3000 Berna (vedi RU 1972 1258 1556, 1973 1339, 1974 843 1395,
+1975 1607, 1978 1610, 1980 222, 1982 300, 1983 441, 1985 494, 1987 1625,
+1989 2486, 1993 191, 1994 2856, 1997 422, 1999 751, 2002 455 4363).
 
 9
 
@@ -480,7 +493,7 @@ Gli allegati A e B et le loro modificazioni non son pubblicati né nella RU, né
 Circolazione stradale
 
 Gran Bretagna
-Vedi protocollo di firma del 30 settembre, pubblicato qui avanti.
+Vedi protocollo di firma del 30 settembre 1957, pubblicato qui avanti.
 Paesi Bassi
 L’accordo si applica unicamente al Regno in Europa.
 Ungheria
