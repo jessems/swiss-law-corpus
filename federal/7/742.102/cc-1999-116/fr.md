@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/116"
 title: "Ordonnance du 25 novembre 1998 sur les émoluments pour les transports publics (OEmol-TP)"
 short: "OEmol-TP"
 lang: "fr"
-version: "1999-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/116/19990101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-116-19990101-fr-pdf-a.pdf"
+version: "2000-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/116/20000301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-116-20000301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de l’Office fédéral des transports
 742.102
 
 (Ordonnance sur les émoluments de l’OFT, OseOFT)
-du 25 novembre 1998 (Etat le 23 février 1999)
+du 25 novembre 1998 (Etat le 28 mars 2000)
 
 Le Conseil fédéral suisse,
 vu l’art. 94 de la loi fédérale du 20 décembre 1957 sur les chemins de fer1 (LCdF);
@@ -38,8 +38,8 @@ Champ d’application
 1 La présente ordonnance régit les émoluments requis pour les prestations de service
 
 de l’autorité administrative, de concession et de surveillance, dans les domaines des
-chemins de fer, des automobiles, des trolleybus, de la navigation, des funiculaires, des
-téléphériques, des ascenseurs, des funiluges et des moyens de transport similaires.
+chemins de fer, des automobiles, des trolleybus, de la navigation, des funiculaires,
+des téléphériques, des ascenseurs, des funiluges et des moyens de transport similaires.
 2 Elle régit également les émoluments requis pour les prestations de service relatives
 
 à l’exécution des traités internationaux sur les transports routiers de personnes et de
@@ -52,7 +52,6 @@ Régime des émoluments
 
 1. Les débours sont calculés à part, mais, en règle générale, exigés avec les émoluments.
 2 Si l’émolument requis pour une prestation est à la charge de plusieurs personnes,
-
 celles-ci en répondent solidairement.
 
 RO 1999 754
@@ -83,12 +82,9 @@ Exemption d’émoluments
 1 Les autorités et les institutions de la Confédération sont exemptes d’émoluments
 
 lorsqu’elles sollicitent une prestation en leur faveur.
-2 Les autorités des cantons et des communes sont exonérées d’émolument lorsqu’elles
-
-sollicitent une prestation en leur faveur. Elles sont néanmoins soumises à émolument
-lorsqu’elles requièrent une concession ou une autorisation fédérale ou lorsqu’elles
-donnent lieu à une prestation en qualité de titulaires d’une telle concession ou
-autorisation.
+2 Les autorités des cantons et des communes sont exonérées d’émolument lorsqu’elles sollicitent une prestation en leur faveur. Elles sont néanmoins soumises à
+émolument lorsqu’elles requièrent une concession ou une autorisation fédérale ou
+lorsqu’elles donnent lieu à une prestation en qualité de titulaires d’une telle concession ou autorisation.
 3 Les entreprises qui réalisent des projets de construction sur mandat de la Confédé-
 
 ration ou qui fournissent des prestations incombant à celle-ci peuvent être exemptées
@@ -108,23 +104,26 @@ a.
 
 émoluments de concession ou d’autorisation:
 1. l’émolument de base: l’émolument pour l’examen des demandes
-d’octroi, de renouvellement, de modification ou de transfert d’une concession ou d’une autorisation, ainsi que pour l’extension des délais fixés
-dans une concession ou une autorisation,
+d’octroi, de renouvellement, de modification ou de transfert d’une concession ou d’une autorisation, ainsi que pour l’extension des délais
+fixés dans une concession ou une autorisation,
 2. l’émolument de régale: l’émolument pour le droit de transport octroyé,
 renouvelé ou étendu par une concession ou une autorisation;
 
 b.
 
 émoluments de surveillance:
-1. l’émolument d’approbation de plans: l’émolument pour l’examen et l’approbation de plans et de modifications de plans de constructions et d’installations, y compris les équipements et dispositifs électriques, des entreprises de transport concessionnaires, de même que pour l’homologation
-d’éléments de construction, d’installations, de véhicules ou de parties de
-ceux-ci,
-2. l’émolument d’autorisation d’exploiter: l’émolument pour l’essai, la réception, l’octroi et la modification de l’autorisation d’exploiter des constructions, des installations et des véhicules, y compris les équipements et
-dispositifs électriques, des entreprises de transport concessionnaires; de
-même que pour l’autorisation d’exploiter des véhicules transformés ou
-repris d’autres entreprises,
-3. l’émolument annuel de contrôle: l’émolument perçu chaque année à forfait pour les contrôles et inspections, effectués régulièrement, de nature
-technique ou portant sur l’exploitation de constructions, d’installations et
+1. l’émolument d’approbation de plans: l’émolument pour l’examen et
+l’approbation de plans et de modifications de plans de constructions et
+d’installations, y compris les équipements et dispositifs électriques, des
+entreprises de transport concessionnaires, de même que pour
+l’homologation d’éléments de construction, d’installations, de véhicules
+ou de parties de ceux-ci,
+2. l’émolument d’autorisation d’exploiter: l’émolument pour l’essai, la réception, l’octroi et la modification de l’autorisation d’exploiter des
+constructions, des installations et des véhicules, y compris les équipements et dispositifs électriques, des entreprises de transport concessionnaires; de même que pour l’autorisation d’exploiter des véhicules
+transformés ou repris d’autres entreprises,
+3. l’émolument annuel de contrôle: l’émolument perçu chaque année à
+forfait pour les contrôles et inspections, effectués régulièrement, de
+nature technique ou portant sur l’exploitation de constructions,
 
 Emoluments relatifs aux tâches de l'OFT
 
@@ -134,11 +133,12 @@ c.
 
 742.102
 
-de véhicules appartenant à des entreprises concessionnaires de chemins
-de fer, de navigation et de transport à câbles; de même que pour ceux des
-constructions et installations des entreprises concessionnaires de trolleybus,
-l’émolument pour les contrôles des véhicules: l’émolument pour les contrôles, contrôles subséquents et inspections, effectués régulièrement, de
-nature technique ou portant sur l’exploitation des véhicules des entreprises concessionnaires;
+d’installations et de véhicules appartenant à des entreprises concessionnaires de chemins de fer, de navigation et de transport à câbles; de
+même que pour ceux des constructions et installations des entreprises
+concessionnaires de trolleybus,
+l’émolument pour les contrôles des véhicules: l’émolument pour les
+contrôles, contrôles subséquents et inspections, effectués régulièrement,
+de nature technique ou portant sur l’exploitation des véhicules des entreprises concessionnaires;
 
 émoluments administratifs particuliers: les émoluments pour les procédures
 administratives ainsi que pour les autres prestations dans le domaine des
@@ -162,8 +162,8 @@ de matériel;
 
 c.
 
-les frais de port, de téléphone, de télégramme, de télex et de télécopie, les frais
-bancaires ou de la poste;
+les frais de port, de téléphone, de télégramme, de télex et de télécopie, les
+frais bancaires ou de la poste;
 
 d.
 
@@ -181,20 +181,13 @@ Art. 6
 
 Calcul des émoluments
 
-1 Les émoluments sont calculés d’après les taux fixés à cet effet. S’il existe un barème,
+1 Les émoluments sont calculés d’après les taux fixés à cet effet. S’il existe un ba-
 
-l’émolument se calcule, en principe, en fonction du temps consacré.
-2 L’émolument de régale est calculé pour toute la durée de validité du droit de trans-
+rème, l’émolument se calcule, en principe, en fonction du temps consacré.
+2 L’émolument de régale est calculé pour toute la durée de validité du droit de transport concédé, sur la base des taux annuels fixés. Pour une durée inférieure à six
+mois, il est perçu la moitié du taux annuel, pour celle supérieure à six mois, le taux
+entier.
 
-port concédé, sur la base des taux annuels fixés. Pour une durée inférieure à six mois,
-il est perçu la moitié du taux annuel, pour celle supérieure à six mois, le taux entier.
-Art. 7
-
-Emoluments selon le temps consacré
-
-L’émolument selon le temps consacré est compris entre 100 et 200 francs par heure
-de travail. Le cas échéant, le barème peut être réduit ou majoré en fonction de l’intérêt
-et du bénéfice de l’assujetti, ainsi qu’en fonction de l’intérêt public.
 6
 
 RS 172.311
@@ -202,16 +195,23 @@ RS 172.311
 3
 
 742.102
-Art. 8
+
+Art. 7
 
 Chemins de fer
+
+Emoluments selon le temps consacré
+
+L’émolument selon le temps consacré est compris entre 100 et 200 francs par heure
+de travail. Le cas échéant, le barème peut être réduit ou majoré en fonction de
+l’intérêt et du bénéfice de l’assujetti, ainsi qu’en fonction de l’intérêt public.
+Art. 8
 
 Supplément d’émolument
 
 Des suppléments, jusqu’à concurrence de 50 % de l’émolument, peuvent être perçus
 pour les prestations qui exigent un travail administratif extraordinaire, ou qui sont
-effectuées sur demande ou en raison d’une faute de l’assujetti, d’urgence ou en dehors
-des heures normales de travail.
+effectuées sur demande ou en raison d’une faute de l’assujetti, d’urgence ou en dehors des heures normales de travail.
 Art. 9
 
 Remise d’émoluments
@@ -220,13 +220,10 @@ Remise d’émoluments
 
 raisons le justifient ou si le travail exigé est négligeable.
 2 La Confédération peut remettre les émoluments, en tout ou en partie, de l’octroi, de
-
 la modification ou du transfert de la concession, si elle en est à l’origine et qu’elle y
 ait un intérêt important.
-3 En règle générale, il n’est pas perçu d’émolument pour l’approbation d’actes can-
+3 En règle générale, il n’est pas perçu d’émolument pour l’approbation d’actes cantonaux, pour l’octroi de prestations financières ainsi que pour le traitement des affaires liées au personnel de la Confédération.
 
-tonaux, pour l’octroi de prestations financières ainsi que pour le traitement des affaires
-liées au personnel de la Confédération.
 Art. 10
 
 Devis
@@ -235,7 +232,6 @@ Devis
 
 semblablement à acquitter, ou il en obtient un devis écrit.
 2 L’assujetti peut également être informé par écrit des émoluments et débours qu’il
-
 aura vraisemblablement à acquitter, notamment lorsqu’il sollicite pour la première
 fois une prestation onéreuse ou occasionnant des débours très élevés ou lorsqu’il
 forme une demande d’emblée dépourvue de toute chance de succès.
@@ -246,17 +242,15 @@ Art. 11
 Perception des émoluments
 
 1 L’office fédéral perçoit les émoluments en principe sitôt la prestation fournie.
-2 Une avance peut être exigée pour les émoluments si elle est justifiée par des cir-
-
-constances particulières, notamment lorsqu’il s’agit d’un assujetti domicilié à l’étranger ou en demeure pour le paiement d’émoluments. La prestation n’est pas effectuée
-aussi longtemps que l’avance n’a pas été versée. Les nouvelles demandes ne sont pas
-traitées aussi longtemps que les anciens émoluments de concession et d’autorisation
-ne sont pas payés.
+2 Une avance peut être exigée pour les émoluments si elle est justifiée par des circonstances particulières, notamment lorsqu’il s’agit d’un assujetti domicilié à
+l’étranger ou en demeure pour le paiement d’émoluments. La prestation n’est pas
+effectuée aussi longtemps que l’avance n’a pas été versée. Les nouvelles demandes
+ne sont pas traitées aussi longtemps que les anciens émoluments de concession et
+d’autorisation ne sont pas payés.
 3 L’émolument annuel de contrôle est perçu pour l’année en cours jusqu’au 30 juin.
 4 Les émoluments jusqu’à concurrence de 200 francs peuvent être perçus contre rem-
 
 boursement.
-
 4
 
 Emoluments relatifs aux tâches de l'OFT
@@ -283,12 +277,10 @@ c.
 entièrement, lorsqu’il n’est pas donné suite à la demande, parce que la Confédération se charge de la construction et de l’exploitation.
 
 2 Si l’entreprise renonce à la concession ou à l’autorisation au moins un an avant
-
 l’expiration de sa durée de validité, l’émolument de régale est, sur demande, restitué
 de façon proportionnée.
-3 Aucun émolument n’est remboursé lorsque la concession ou l’autorisation est retirée
+3 Aucun émolument n’est remboursé lorsque la concession ou l’autorisation est retirée ou annulée en raison d’infraction à leurs dispositions ou aux prescriptions légales.
 
-ou annulée en raison d’infraction à leurs dispositions ou aux prescriptions légales.
 Art. 13
 
 Décision sur les émoluments
@@ -322,9 +314,8 @@ Art. 16
 Prescription
 
 1 La créance d’émoluments se prescrit par cinq ans dès l’échéance.
-2 La prescription est interrompue par tout acte administratif faisant valoir la créance à
-
-l’égard de l’assujetti.
+2 La prescription est interrompue par tout acte administratif faisant valoir la créance
+à l’égard de l’assujetti.
 
 5
 
@@ -367,8 +358,7 @@ la prolongation de délais fixés dans une concession
 
 500
 
-L’émolument peut être calculé en fonction du temps consacré dans les cas nécessitant
-un travail administratif extraordinaire.
+L’émolument peut être calculé en fonction du temps consacré dans les cas nécessitant un travail administratif extraordinaire.
 Art. 18
 
 Emoluments de base pour la concession et l’autorisation du transport
@@ -404,15 +394,14 @@ tarifs de lignes déjà concédées
 
 500
 
-L’émolument peut être calculé en fonction du temps consacré dans les cas nécessitant
-un travail administratif extraordinaire.
+L’émolument peut être calculé en fonction du temps consacré dans les cas nécessitant un travail administratif extraordinaire.
 Art. 19
 
 Emoluments de régale
 
-L’émolument de régale est perçu pour l’octroi, l’extension et le renouvellement d’une
-concession ou d’une autorisation lorsque celle-ci autorise le transport régulier de
-voyageurs. Il s’élève par année de validité de la concession ou de l’autorisation:
+L’émolument de régale est perçu pour l’octroi, l’extension et le renouvellement
+d’une concession ou d’une autorisation lorsque celle-ci autorise le transport régulier
+de voyageurs. Il s’élève par année de validité de la concession ou de l’autorisation:
 
 6
 
@@ -428,8 +417,8 @@ longues distances.
 
 c.
 
-pour tous les autres moyens de transport, à quatre francs pour une capacité de
-dix places assises.
+pour tous les autres moyens de transport, à quatre francs pour une capacité
+de dix places assises.
 
 Emoluments relatifs aux tâches de l'OFT
 
@@ -443,16 +432,14 @@ Emoluments pour l’accès au réseau selon l’ordonnance du
 
 L’émolument est compris entre 800 et 3000 francs pour l’octroi de l’autorisation
 d’accéder au réseau et entre 500 et 2000 francs pour le renouvellement de cette autorisation. L’émolument pour le retrait est fixé en fonction des frais.
-Art. 21
-
 Emoluments pour le certificat de sécurité selon l’OARF8
 
-1 L’émolument pour la délivrance d’un certificat de sécurité selon l’article 7 OARF
+Art. 21
 
+1 L’émolument pour la délivrance d’un certificat de sécurité selon l’article 7 OARF
 est compris entre 300 et 5000 francs. Il se calcule de manière dégressive en fonction
 de la longueur du tronçon pour lequel le certificat est demandé, ainsi que de la complexité et de l’urgence de l’examen.
 2 L’émolument pour le renouvellement du certificat de sécurité se monte à la moitié
-
 du montant demandé pour l’octroi, mais à 300 francs au moins.
 3 L’émolument pour l’annulation est calculé en fonction du temps consacré.
 
@@ -511,12 +498,9 @@ Emolument d’approbation de plans
 
 500 et 30 000 francs. Il est calculé en fonction du temps consacré, du genre et de
 l’urgence de la procédure ainsi que du nombre et de la complexité des oppositions.
-2 L’émolument pour la détermination de zones réservées et d’alignements est compris
-
-entre 700 et 20 000 francs.
-3 L’émolument d’approbation de plans peut être perçu simultanément avec celui con-
-
-cernant l’autorisation d’exploiter.
+2 L’émolument pour la détermination de zones réservées et d’alignements est compris entre 700 et 20 000 francs.
+3 L’émolument d’approbation de plans peut être perçu simultanément avec celui
+concernant l’autorisation d’exploiter.
 
 7
 8
@@ -530,10 +514,12 @@ RS 742.122
 
 Chemins de fer
 
-4 Il n’est pas versé d’indemnités aux parties dans la procédure ordinaire d’approbation
+4Aucune indemnité n’est allouée aux parties dans les procédures d’approbation des
 
-de plans. L’allocation de telles indemnités dans la procédure combinée d’approbation
-des plans est régie par l’art. 115 de la loi fédérale sur l’expropriation9.
+plans simplifiées et ordinaires. Font exception à cette règle les procédures ordinaires
+concernant des demandes qui nécessitent des expropriations. Dans de tels cas,
+l’indemnité est régie par l’art. 115 de la loi fédérale du 20 juin 1930 sur
+l’expropriation9.10
 Art. 24
 
 Emolument d’autorisation d’exploiter
@@ -547,30 +533,30 @@ Emoluments pour les approbations de véhicules et d’installations
 
 1 L’émolument d’examen et d’approbation des cahiers des charges, des croquis de
 
-véhicules ou des plans d’installations de sécurité selon l’art. 18, al. 1bis, LCdF est
-calculé en fonction du temps consacré, mais il s’élève à 400 francs au moins.
-2 L’émolument d’approbation des constructions visées à l’art. 18a LCdF est com-pris,
+véhicules ou des plans des installations de sécurité visés à l’art. 18w, al. 2, LCdF est
+calculé en fonction du temps investi, mais s’élève à 400 francs au moins.11
+2 ...12
+3 L’émolument pour l’homologation de série selon l’art. 7 de l’ordonnance du
+23 novembre 1983 sur les chemins de fer13 est calculé en fonction du temps consacré.
 
-selon le temps consacré, entre 200 et 15 000 francs.
-3 L’émolument
-
-pour l’homologation de série selon l’art. 7 de l’ordonnance du
-23 novembre 1983 sur les chemins de fer10 est calculé en fonction du temps consacré.
 Art. 26
 
 Emolument annuel de contrôle
 
 La gestionnaire de l’infrastructure doit acquitter un émolument de contrôle annuel.
-Celui-ci est compris entre 300 et 50 000 francs. Il se calcule de manière dégressive en
-fonction de la longueur du tronçon.
+Celui-ci est compris entre 300 et 50 000 francs. Il se calcule de manière dégressive
+en fonction de la longueur du tronçon.
 
 Section 4: Automobiles
 Art. 27
-L’émolument pour le contrôle des véhicules qu’une entreprise titulaire d’une concession utilise pour le transport public, s’élève pour:
-Francs
+L’émolument pour le contrôle des véhicules qu’une entreprise titulaire d’une conFrancs
+cession utilise pour le transport public, s’élève pour:
 
 9
 10
+11
+12
+13
 
 8
 
@@ -592,6 +578,19 @@ un autobus articulé:
 
 160
 
+RS 711
+Nouvelle teneur selon l'art. 10 ch. 2 de l'O du 2 fév. 2000 sur la procédure d'approbation
+des plans des installations ferroviaires (RS 742.142.1).
+Nouvelle teneur selon l'art. 10 ch. 2 de l'O du 2 fév. 2000 sur la procédure d'approbation
+des plans des installations ferroviaires (RS 742.142.1).
+Abrogé par l'art. 10 ch. 2 de l'O du 2 fév. 2000 sur la procédure d'approbation des plans
+des installations ferroviaires (RS 742.142.1).
+RS 742.141.1
+
+Emoluments relatifs aux tâches de l'OFT
+
+742.102
+
 d.
 
 une remorque pour le transport de personnes:
@@ -603,13 +602,6 @@ e.
 une remorque pour le transport de marchandises:
 
 70
-
-RS 711
-RS 742.141.1
-
-Emoluments relatifs aux tâches de l'OFT
-
-742.102
 
 Section 5: Trolleybus
 Art. 28
@@ -686,10 +678,8 @@ concession
 
 1 L’émolument d’approbation de plans est compris entre 500 et 30 000 francs.
 2 Pour les bateaux neufs ou transformés, l’émolument pour l’approbation de plans et
-
-la délivrance des autorisations d’exploiter se calcule comme suit:
-
 Francs
+la délivrance des autorisations d’exploiter se calcule comme suit:
 
 a.
 
@@ -703,6 +693,12 @@ supplément par passager admis:
 
 nn15
 
+9
+
+742.102
+
+Chemins de fer
+
 c.
 
 supplément pour bacs par tonne de capacité:
@@ -715,16 +711,10 @@ délivrance de l’autorisation d’exploiter:
 
 n250
 
-9
-
-742.102
-
-Chemins de fer
-
 3 L’émolument pour la réception, l’approbation des plans de transformation et les
+révisions se calcule en fonction du temps consacré. Il ne dépasse cependant pas
+1000 francs par journée de travail et par personne chargée de la prestation.
 
-révisions se calcule en fonction du temps consacré. Il ne dépasse cependant pas 1000
-francs par journée de travail et par personne chargée de la prestation.
 Art. 32
 
 Emoluments d’autorisation d’exploiter
@@ -736,9 +726,9 @@ Art. 33
 
 Emolument de contrôle annuel
 
-1 L’émolument de contrôle annuel comprend un émolument de base et un supplément.
+1 L’émolument de contrôle annuel comprend un émolument de base et un supplé-
 
-Il s’élève à 500 francs au moins.
+ment. Il s’élève à 500 francs au moins.
 2 L’émolument de base s’élève à 400 francs par bateau, à 600 francs par bac-autos et
 
 le supplément par passager à 1 franc.
@@ -759,16 +749,12 @@ Section 7: Téléphériques, funiculaires, ascenseurs et funiluges
 Art. 35
 1 L’émolument d’approbation de plans est compris entre 500 et 30 000 francs.
 2 L’émolument d’autorisation d’exploiter est calculé en fonction du temps consacré.
-
 Il ne dépasse pas 1000 francs par journée de travail et par personne chargée de la
 prestation.
-3 L’émolument de contrôle annuel est calculé par section. Il s’élève à 700 francs pour
-
-la première section d’une société. Il se réduit de 50 francs pour chaque section
-supplémentaire, jusqu’à concurrence d’un montant minimal de 350 francs par section
-pour la huitième section et toutes celles qui la suivent.
+3 L’émolument de contrôle annuel est calculé par section. Il s’élève à 700 francs
+pour la première section d’une société. Il se réduit de 50 francs pour chaque section
+supplémentaire, jusqu’à concurrence d’un montant minimal de 350 francs par section pour la huitième section et toutes celles qui la suivent.
 4 Par section au sens de l’al. 3, on entend la plus petite partie d’une installation de
-
 transport à câbles qui peut être exploitée de manière autonome du point de vue technique.
 
 10
@@ -779,19 +765,13 @@ Emoluments relatifs aux tâches de l'OFT
 
 Section 8: Autres moyens de transport
 Art. 36
-1 Des émoluments sont également perçus pour les prestations relatives aux moyens de
-
-transport qui nécessitent une concession ou une autorisation de la Confédération et
-qui ne sont pas expressément mentionnés dans le champ d’application de la pré-sente
-ordonnance. Cela concerne en particulier les gyrobus, les véhicules à chenilles ou les
-installations de transport similaires aux funiculaires, téléphériques, ascenseurs et
-funiluges, mues ou portées par câbles.
-2 Pour les émoluments, les dispositions correspondantes de l’ordonnance sont appli-
-
-quées par analogie suivant le type de concession ou d’autorisation.
-3 Dans des cas particuliers, le montant de l’émolument peut être réduit de façon pro-
-
-portionnée.
+1 Des émoluments sont également perçus pour les prestations relatives aux moyens
+de transport qui nécessitent une concession ou une autorisation de la Confédération
+et qui ne sont pas expressément mentionnés dans le champ d’application de la présente ordonnance. Cela concerne en particulier les gyrobus, les véhicules à chenilles
+ou les installations de transport similaires aux funiculaires, téléphériques, ascenseurs
+et funiluges, mues ou portées par câbles.
+2 Pour les émoluments, les dispositions correspondantes de l’ordonnance sont appliquées par analogie suivant le type de concession ou d’autorisation.
+3 Dans des cas particuliers, le montant de l’émolument peut être réduit de façon proportionnée.
 
 Section 9: Emoluments administratifs particuliers
 Art. 37
@@ -799,23 +779,21 @@ Art. 37
 Autorisations de transport ou autres droits de transport découlant des
 traités internationaux
 
-1 En matière d’exécution de traités internationaux sur les transports routiers interna-
-
-tionaux de personnes et de marchandises, des émoluments sont perçus pour l'octroi, la
-modification et le contrôle des autorisations ou des autres droits de transport.
+1 En matière d’exécution de traités internationaux sur les transports routiers internationaux de personnes et de marchandises, des émoluments sont perçus pour l'octroi,
+la modification et le contrôle des autorisations ou des autres droits de transport.
 2 Les émoluments sont calculés en fonction de la durée de validité et de l’étendue
-
 territoriale de l’autorisation ou des autres droits de transport ainsi que du nombre de
 courses qui peuvent être effectuées. L’émolument concernant une autorisation ou un
-autre droit de transport pour une course aller et retour s’élève à 70 francs au plus, celui
-pour un nombre illimité de courses pendant une année civile ne dépasse pas 1000
-francs.
+autre droit de transport pour une course aller et retour s’élève à 70 francs au plus,
+celui pour un nombre illimité de courses pendant une année civile ne dépasse pas
+1000 francs.
+
 Art. 38
 
 Cahiers de courses
 
-L’émolument pour le cahier de courses des services de navette internationaux est fixé
-à 60 francs.
+L’émolument pour le cahier de courses des services de navette internationaux est
+fixé à 60 francs.
 Art. 39
 
 Mesures pour le système du surplus
@@ -838,13 +816,13 @@ compris entre 500 et 10 000 francs.
 Chemins de fer
 
 2 Si une prestation spéciale relative à des nuisances à l’environnement causées par la
-
 construction et l’exploitation d’une entreprise de transport est effectuée sur requête
 d’un tiers, l’émolument est perçu comme suit:
+
 a.
 
-en cas d’atteintes inadmissibles, l’émolument est à la charge de l’entreprise de
-transport responsable;
+en cas d’atteintes inadmissibles, l’émolument est à la charge de l’entreprise
+de transport responsable;
 
 b.
 
@@ -857,35 +835,33 @@ Approbations
 1 L’émolument pour l’approbation d’une inscription dans le Registre foncier est
 
 compris entre 100 et 2000 francs
-2 L’émolument pour l’approbation selon l’art. 6, al. 2, de l’ordonnance du 26 juin 1991
+2 L’émolument pour l’approbation selon l’art. 6, al. 2, de l’ordonnance du 26 juin
+1991 sur la procédure d’approbation des projets d’installations à courant fort14 est
+compris entre 100 et 2000 francs.
 
-sur la procédure d’approbation des projets d’installations à courant fort11 est compris
-entre 100 et 2000 francs.
 Art. 42
 
 Indicateur officiel, horaire, desserte des gares, tarifs
 
 1 L’émolument pour l’établissement et la rédaction de l’indicateur officiel des entre-
 
-prises de transport concessionnaires se calcule en fonction du temps consacré. Par jour
-de travail et par personne chargée de la prestation, il s’élève à 1000 francs au
+prises de transport concessionnaires se calcule en fonction du temps consacré. Par
+jour de travail et par personne chargée de la prestation, il s’élève à 1000 francs au
 maximum.
 2 L’émolument pour la décision relative à des litiges concernant l’élaboration de
-
 l’horaire est compris entre 500 et 2000 francs.
-3 L’émolument pour la décision sur la modification, durant la période de l’horaire, de
-
-l’horaire publié dans l’indicateur officiel est compris entre 100 et 2000 francs.
+3 L’émolument pour la décision sur la modification, durant la période de l’horaire,
+de l’horaire publié dans l’indicateur officiel est compris entre 100 et 2000 francs.
 4 L’émolument pour la décision relative à des litiges concernant l’inobservation de
-
 l’horaire est compris entre 200 et 1000 francs.
+
 Art. 43
 
 Procédure de contestation
 
 Dans la procédure de contestation visée à l’art. 40 LCdF, les frais et l’obligation de
 verser des indemnités sont régis par l’ordonnance du 10 septembre 1969 sur les frais
-et indemnités en procédure administrative12.
+et indemnités en procédure administrative15.
 Art. 44
 
 Voies de raccordement
@@ -895,23 +871,27 @@ Voies de raccordement
 dû par le raccordé pour l’octroi de l’accord concernant le plan
 d’affectation ou l’autorisation de construire des voies de raccordement est compris
 entre 300 et 5000 francs.
-2 L’émolument pour la délivrance de l’autorisation d’exploiter et l’approbation des
 
-prescriptions de service est compris entre 300 et 5000 francs.
+14
 
-11
-12
+15
 
 12
 
-RS 734.25
+[RO 1991 1476, 1992 638 2499 art. 15 ch. 2, 1997 1016 annexe ch. 4, 1998 54 annexe
+ch. 3, 1999 704 ch. II 19 754 annexe ch. 2. RO 2000 734]. Voir actuellement l’O du
+2 fév. 2000 sur la procédure d’approbation des plans des installations électriques
+(RS 734.25).
 RS 172.041.0
 
 Emoluments relatifs aux tâches de l'OFT
 
-Art. 45
-
 742.102
+
+2 L’émolument pour la délivrance de l’autorisation d’exploiter et l’approbation des
+prescriptions de service est compris entre 300 et 5000 francs.
+
+Art. 45
 
 Services accessoires
 
@@ -924,20 +904,15 @@ Constitution de gages et liquidation forcée des entreprises de
 chemins de fer, de trolleybus et de navigation soumises à concession
 
 1 Pour l’autorisation de constituer un gage et son inscription au registre des gages, il
-
 est perçu un émolument compris entre 200 et 5000 francs. Lors de l’extension d’une
 ligne déjà grevée, l’émolument n’est perçu qu’en fonction de la fraction qui correspond au nouveau tronçon par rapport à la longueur totale de la ligne mise en gage.
 2 Pour le timbrage des titres, il est perçu un émolument compris entre 200 et 1500
-
 francs.
-3 Pour toute nouvelle inscription au registre des gages, notamment pour un change-
-
-ment de rang, de créancier ou de la nature de la créance, en cas de conversion des
+3 Pour toute nouvelle inscription au registre des gages, notamment pour un changement de rang, de créancier ou de la nature de la créance, en cas de conversion des
 titres ou de radiation du gage, il est perçu un émolument compris entre 200 et 5000
 francs.
-4 Pour des extraits du registre des gages, des légalisations et des prestations analogues,
+4 Pour des extraits du registre des gages, des légalisations et des prestations analogues, il est perçu un émolument compris entre 100 et 300 francs.
 
-il est perçu un émolument compris entre 100 et 300 francs.
 Art. 47
 
 Expertises, études et conseils d’une certaine envergure
@@ -951,9 +926,9 @@ Art. 48
 Fixation d’un délai en cas d’inobservation de prescriptions
 et d’injonctions
 
-L’émolument pour la fixation d’un délai aux entreprises de transport et aux tiers pour
-satisfaire aux obligations découlant de la loi, de la concession, de l’autorisation ou de
-la décision de l’autorité de surveillance, est compris entre 200 et 700 francs.
+L’émolument pour la fixation d’un délai aux entreprises de transport et aux tiers
+pour satisfaire aux obligations découlant de la loi, de la concession, de l’autorisation
+ou de la décision de l’autorité de surveillance, est compris entre 200 et 700 francs.
 Art. 49
 
 Demandes rejetées
@@ -966,9 +941,8 @@ En matière de concession et d’autorisation par l’émolument de base;
 
 b.
 
-En matière de surveillance ou d’autres activités administratives en fonction du
-temps consacré.
-
+En matière de surveillance ou d’autres activités administratives en fonction
+du temps consacré.
 13
 
 742.102
@@ -993,35 +967,36 @@ La présente ordonnance entre en vigueur le 1er janvier 1999.
 Emoluments relatifs aux tâches de l'OFT
 
 742.102
+
 Annexe
 
 Abrogation et modification du droit en vigueur
-1. L’ordonnance du 1er juillet 1987 sur les émoluments de l’OFT13 est abrogée.
-2. L’ordonnance du 26 juin 1991 sur la procédure d’approbation des projets d'installations à courant fort14 est modifiée comme suit:
+1. L’ordonnance du 1er juillet 1987 sur les émoluments de l’OFT16 est abrogée.
+2. L’ordonnance du 26 juin 1991 sur la procédure d’approbation des projets d'installations à courant fort17 est modifiée comme suit:
 Art. 32, let. a
 ...
 3. Le règlement du 11 janvier 1918 concernant l’organisation et la tenue du registre
-des gages sur les entreprises de chemins de fer et de navigation15 est modifié comme
+des gages sur les entreprises de chemins de fer et de navigation18 est modifié comme
 suit:
 Art. 18
 ...
-4. L’ordonnance du 8 novembre 1978 sur l’octroi de concessions aux téléphériques16
-est modifiée comme suit:
+4. L’ordonnance du 8 novembre 1978 sur l’octroi de concessions aux téléphériques19 est modifiée comme suit:
 Art. 14
 ...
-5. L’ordonnance du 10 mars 1986 sur les installations de transport à câbles17:
+5. L’ordonnance du 10 mars 1986 sur les installations de transport à câbles20:
 Art. 5, al. 4
 ...
 
-13
-14
-15
 16
 17
+18
+19
+20
 
-[RO 1987 1052, 1993 2599, 1996 146 ch. I 3 470 art. 55 al. 3; RS 740.716 art. 7, 742.141.51
-art. 25 al. 3]
-RS 734.25. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
+[RO 1987 1052, 1992 573 art. 25 al. 3, 1993 1375 art. 7 2599, 1996 146 ch. I 3 470 art.
+55 al. 3]
+[RO 1991 1476, 1992 638 2499 art. 15 ch. 2, 1997 1016 annexe ch. 4, 1998 54 annexe
+ch. 3, 1999 704 ch. II 19. RO 2000 734]
 RS 742.211.1. La modification mentionnée ci-dessous est insérée dans ledit règlement.
 RS 743.11. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
 RS 743.12. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
@@ -1032,19 +1007,19 @@ RS 743.12. La modification mentionnée ci-dessous est insérée dans ladite ordo
 
 Chemins de fer
 
-6. L’ordonnance du 6 juillet 1951 sur les trolleybus18 est modifiée comme suit:
+6. L’ordonnance du 6 juillet 1951 sur les trolleybus21 est modifiée comme suit:
 Dbis.
 ...
 Art. 25a
 ...
 7. L’ordonnance du 13 décembre 1993 sur les prescriptions relatives aux gaz
-d’échappement des moteurs de bateaux dans les eaux suisses19 est modifiée comme
+d’échappement des moteurs de bateaux dans les eaux suisses22 est modifiée comme
 suit:
 14.2
 ...
 
-18
-19
+21
+22
 
 16
 
