@@ -4,8 +4,8 @@ sr: "946.111.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/144"
 title: "Verordnung des EVD vom 15. Februar 2000 über die Zuteilung von Importländern zu den Länderkategorien für Exportrisikogarantien"
 lang: "de"
-version: "2000-01-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/144/20000131/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-144-20000131-de-pdf-a.pdf"
+version: "2000-05-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/144/20000509/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-144-20000509-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,67 +13,24 @@ format: "pdf"
 Verordnung des EVD
 über die Zuteilung von Importländern
 zu den Länderkategorien für Exportrisikogarantien
-vom 2. August 1999 (Stand am 16. November 1999)
+vom 15. Februar 2000 (Stand am 25. Juli 2000)
 
 Das Eidgenössische Volkswirtschaftsdepartement,
-gestützt auf Artikel 16 Absatz 5 der Verordnung vom 15. Juni 1998 1 über die
+gestützt auf Artikel 16 Absatz 5 der Verordnung vom 15. Juni 19981 über die
 Exportrisikogarantie,
 verordnet:
+
 Art. 1
-Die Zuteilung der Importländer zu den Länderkategorien wird wie folgt geändert:
-
-Costa Rica
-Ecuador
-Ghana
-Honduras
-Jordanien
-Malta
-Oman
-Uganda
-Peru
-Seychellen
-St. Vincent und die Grenadinen
-
-Alte Einteilung
-
-Neue Einteilung
-
-5
-6
-6
-6
-5
-2
-3
-6
-6
-6
-–
-
-4
-7
-5
-7
-6
-3
-4
-7
-5
-7
-7
-
+Die Zuteilung der Importländer zu den Länderkategorien erfolgt gemäss Anhang.
 Art. 2
-Die Zuteilung der Importländer zu den Länderkategorien erfolgt, die Änderungen in
-Artikel 1 berücksichtigend, gemäss Anhang.
-Art. 3
-1 Die Verordnung des EVD vom 8. März 19992 über die Zuteilung von Importlän-
+1 Die Verordnung des EVD vom 2. August 19992 über die Zuteilung von Importlän-
 
-dern nach Länderkategorien wird aufgehoben.
-2 Diese Verordnung tritt rückwirkend auf den 1. Juli 1999 in Kraft.
+dern nach Länderkategorien für Exportrisikogarantien wird aufgehoben.
+2 Diese Verordnung tritt rückwirkend auf den 31. Januar 2000 in Kraft.
 
-AS 1999 2738
+AS 2000 941
 SR 946.111
-[AS 1999 1536]
+[AS 1999 2738]
 
 1
 2
@@ -84,27 +41,25 @@ SR 946.111
 
 Aussenhandel
 
-Anhang
-(Art. 2)
+Anhang3
+Importland:
 
-Zuteilung der Importländer zu den Länderkategorien
-Importland
+Abkürzung:
 
-Abkürzung
-
-Länderkategorie
+Länderkategorie:
 
 Afghanistan
 Ägypten
 Albanien
 Algerien
 Angola
-Antigua und Barbados
+Antigua & Barbuda
 Antillen Niederländische
 Äquatorial-Guinea
 Arabische Emirate
 Argentinien
 Armenien
+Aruba
 Aserbaidschan
 Äthiopien
 Australien
@@ -121,6 +76,7 @@ Bolivien
 Bosnien-Herzegowina
 Botswana
 Brasilien
+1
 Brunei
 Bulgarien
 Burkina Faso
@@ -134,7 +90,6 @@ Deutschland
 Dominikanische Republik
 Dschibuti
 Ecuador
-El Salvador
 
 AF
 EG
@@ -147,6 +102,7 @@ GQ
 AE
 AR
 AM
+AN
 AZ
 ET
 AU
@@ -176,7 +132,6 @@ DE
 DO
 DJ
 EC
-SV
 
 7
 4
@@ -184,11 +139,12 @@ SV
 6
 7
 7
-4
+6
 7
 2
-5
+6
 7
+4
 7
 7
 1
@@ -201,42 +157,46 @@ SV
 6
 4
 6
-6
-7
-2
-6
-2
-6
 7
 7
 2
+6
+1
+6
+7
+7
 2
-4
+2
+3
 1
 7
 1
 5
 7
 7
-4
+
+3
 
 2
+
+Bereinigt gemäss Ziff. I der V des EVD vom 5. Juli 2000, in Kraft seit 9. Mai 2000
+(AS 2000 1887)
 
 946.111.6
 
-Zuteilung von Importländern
-zu den Länderkategorien für Exportrisikogarantien
+Länderkategorien für Exportrisikogarantien
 
-Importland
+Importland:
 
-Abkürzung
+Abkürzung:
 
-Länderkategorie
+Länderkategorie:
 
+El Salvador
 Elfenbeinküste
 Eritrea
 Estland
-Fidschi-Inseln
+Fidschi
 Finnland
 Frankreich
 Französisch-Guyana
@@ -276,9 +236,10 @@ Kap Verde
 Kasachstan
 Katar
 Kenia
-Kirgisistan
+Kirgisien
 Kiribati
 
+SV
 CI
 ER
 EE
@@ -325,6 +286,7 @@ KE
 KG
 KI
 
+4
 7
 7
 3
@@ -351,7 +313,7 @@ KI
 3
 6
 7
-6
+5
 1
 1
 3
@@ -376,11 +338,11 @@ KI
 
 Aussenhandel
 
-Importland
+Importland:
 
-Abkürzung
+Abkürzung:
 
-Länderkategorie
+Länderkategorie:
 
 Kolumbien
 Komoren
@@ -391,6 +353,7 @@ Kroatien
 Kuba
 Kuwait
 Laos
+1
 Lesotho
 Lettland
 Libanon
@@ -401,6 +364,7 @@ Luxemburg
 Macao
 Madagaskar
 Malawi
+1
 Malaysia
 Malediven
 Mali
@@ -476,7 +440,7 @@ PK
 PA
 PG
 
-4
+5
 7
 7
 7
@@ -485,7 +449,7 @@ PG
 7
 3
 7
-5
+6
 4
 5
 7
@@ -495,16 +459,16 @@ PG
 2
 7
 7
-3
+2
 5
 7
 3
 4
 1
 7
-2
+3
 7
-4
+3
 7
 7
 7
@@ -527,14 +491,13 @@ PG
 
 946.111.6
 
-Zuteilung von Importländern
-zu den Länderkategorien für Exportrisikogarantien
+Länderkategorien für Exportrisikogarantien
 
-Importland
+Importland:
 
-Abkürzung
+Abkürzung:
 
-Länderkategorie
+Länderkategorie:
 
 Paraguay
 Peru
@@ -556,20 +519,23 @@ Senegal
 Seychellen
 Sierra Leone
 Singapur
-Slowakei
+Slowakische Republik
 Slowenien
 Somalia
 Spanien
 Sri Lanka
-St. Vincent und die Grenadinen
+St. Kitts und Nevis
+St. Vincent und Grenadinen
+1
 Südafrika
 Sudan
-Suriname
+Surinam
 Swasiland
 Syrien
 Tadschikistan
 Taiwan
 Tansania
+1
 Thailand
 Togo
 Trinidad und Tobago
@@ -577,7 +543,7 @@ Tschad
 Tschechische Republik
 Tunesien
 Türkei
-Turkmenistan
+Turkmenien
 Tuvalu
 Uganda
 Ukraine
@@ -607,6 +573,7 @@ SI
 SO
 ES
 LK
+KN
 VC
 ZA
 SD
@@ -628,10 +595,10 @@ TV
 UG
 UA
 
-5
+6
 5
 3
-3
+2
 1
 2
 1
@@ -641,7 +608,7 @@ UA
 6
 6
 7
-6
+7
 3
 1
 6
@@ -653,18 +620,19 @@ UA
 7
 1
 5
+4
 7
-3
+4
 7
-6
+7
 6
 7
 7
 1
 7
-4
-7
 3
+7
+2
 7
 2
 3
@@ -679,11 +647,11 @@ UA
 
 Aussenhandel
 
-Importland
+Importland:
 
-Abkürzung
+Abkürzung:
 
-Länderkategorie
+Länderkategorie:
 
 Ungarn
 Uruguay
@@ -694,6 +662,7 @@ Venezuela
 Vietnam
 Weissrussland
 Zentralafrikanische Republik
+1
 Zimbabwe
 Zypern
 
@@ -709,8 +678,8 @@ CF
 ZW
 CY
 
+2
 3
-4
 1
 7
 6
@@ -718,7 +687,12 @@ CY
 6
 7
 7
-6
-3
+7
+4
+
+1
+
+Im Vergleich zur Ländereinteilung vom 2. August 1999 wurde die
+Klassifizierung dieser Länder geändert.
 
 6
