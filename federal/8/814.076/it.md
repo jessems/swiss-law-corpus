@@ -5,31 +5,33 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1990/1086_1086_1086"
 title: "Ordinanza del 27 giugno 1990 che designa le organizzazioni di protezione dell'ambiente nonché di protezione della natura e del paesaggio legittimate a ricorrere (ODO)"
 short: "ODO"
 lang: "it"
-version: "2000-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1086_1086_1086/20001201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1086_1086_1086-20001201-it-pdf-a.pdf"
+version: "2003-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1086_1086_1086/20030601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1086_1086_1086-20030601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-814.076
 Ordinanza
 che designa le organizzazioni di protezione
-dell'ambiente nonché di protezione della natura e del
-paesaggio legittimate a ricorrere
-(ODO) 1
-del 27 giugno 1990 (Stato 21 novembre 2000)
+dell’ambiente nonché di protezione della natura
+e del paesaggio legittimate a ricorrere
+
+814.076
+
+(ODO)1
+del 27 giugno 1990 (Stato 20 maggio 2003)
 
 Il Consiglio federale svizzero,
 visto l’articolo 55 capoverso 2 della legge del 7 ottobre 19832 sulla protezione
-dell’ambiente (LPA);
-visto l’articolo 12 capoverso 2 della legge federale del 1° luglio 19663 sulla protezione della natura e del paesaggio (LPN),4
+dell’ambiente (LPAmb);
+visto l’articolo 12 capoverso 2 della legge federale del 1° luglio 19663
+sulla protezione della natura e del paesaggio (LPN),4
 ordina:
 
 Art. 15
 
 Organizzazioni legittimate a ricorrere
 
-Le organizzazioni legittimate a ricorrere ai sensi dell'articolo 55 LPA o dell’articolo
-12 LPN figurano nell’allegato.
+Le organizzazioni legittimate a ricorrere ai sensi dell’articolo 55 LPAmb o dell’articolo 12 LPN figurano nell’allegato.
 Art. 2
 
 Controllo
@@ -40,15 +42,17 @@ gnazione, le organizzazioni legittimate a ricorrere devono avvertirne senza indu
 Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni (Dipartimento).6
 2 Il Dipartimento verifica se le organizzazioni legittimate a ricorrere adempiono le
 condizioni per il diritto al ricorso.7 Se accerta che tale non è più il caso, propone al
-Consiglio federale le pertinenti modifiche dell'allegato.
+Consiglio federale le pertinenti modifiche dell’allegato.
 
 Art. 3
 
 Richiesta di altre organizzazioni
 
-1 Le organizzazioni che adempiono le condizioni dell’articolo 55 capoverso 1 LPA o
+1 Le
 
-dell’articolo 12 capoverso 1 LPN sono iscritte, a richiesta, nell’elenco delle organizzazioni legittimate a ricorrere (allegato).8
+organizzazioni che adempiono le condizioni dell’articolo 55 capoverso 1
+LPAmb o dell’articolo 12 capoverso 1 LPN sono iscritte, a richiesta, nell’elenco
+delle organizzazioni legittimate a ricorrere (allegato).8
 
 RU 1990 1086
 1
@@ -75,8 +79,8 @@ Nuovo testo giusta il n. I dell’O del 15 giu. 1998 (RU 1998 1570).
 Protezione dell’equilibrio ecologico
 
 2 La richiesta deve essere presentata al Consiglio federale almeno 18 mesi prima
-
 della data in cui esse intendono fruire di tale diritto.
+
 Art. 49
 
 Disposizione transitoria
@@ -103,100 +107,126 @@ Allegato10
 (art. 1)
 
 Elenco delle organizzazioni legittimate a ricorrere
-ai sensi della LPA o della LPN
+ai sensi della LPAmb o della LPN
 Organizzazioni
 
-1. Rheinaubund (Comunità svizzera di lavoro
-per la natura e il paesaggio)
-2. Associazione svizzera per il piano di sistemazione
-nazionale (ASPAN)
-3. WWF Svizzera
-4. Associazione svizzera per la protezione
-degli uccelli (ASPU)
-5. Lega svizzera del patrimonio nazionale (LSP)
-6. Pro Natura
-7. Club alpino svizzero (CAS)
-8. Società svizzera per la protezione dell’ambiente
-(SPA)
-9. Helvetia Nostra
-10. Associazione svizzera di tecnica sanitaria (ASTS)
-11. Lega svizzera contro il rumore
-12. Fondazione per la pratica della protezione
-dell’ambiente in Svizzera
-13. Fondazione svizzera per la tutela
-del paesaggio (FP)
-14. Fondazione svizzera per l’energia (FSE)
-15. Federazione svizzera degli amici della natura
-(FSAN)
-16. Associazione svizzera dei professionisti della
-protezione delle acque (VSA)
-17. Aqua viva (Comunità nazionale per la protezione
-dei fiumi e dei laghi)
-18. Federazione svizzera di pesca e piscicoltura (FSPP)
-19. Fondazione svizzera dei trasporti (FST)
-20. Associazione svizzera dei trasporti (AST)
-21. Federazione svizzera per i sentieri (FSS)
-22. Società svizzera di preistoria e d’archeologia
-(SSPA)
-23. Greenpeace Svizzera
-24. Pro Campagna, Organizzazione svizzera per la cura
-dell’architettura e della cultura rurali
-25. Fondazione svizzera della Greina (FSG)
-26. Federazione delle Associazioni svizzere di caccia
-(FACS)
-27. Società Svizzera di Speleologia
-28. Società di storia dell’arte in Svizzera (SSAS)
-29. Medici per l’ambiente
-a-b
+legittimate a
+ricorrere ai sensi
+della LPAmba
+
+legittimate a
+ricorrere ai sensi
+della LPNb
+
+1.
+
+x
+
+x
+
+x
+
+x
+
+x
+x
+
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+
+x
+
+x
+
+x
+x
+
+x
+x
+
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+10.
+11.
+12.
+13.
+14.
+15.
+16.
+17.
+18.
+19.
+20.
+21.
+22.
+23.
+24.
+25.
+26.
+27.
 
 10
 
-legittimate a ricorrere ai sensi
-della LPAa
+Rheinaubund (Comunità svizzera di lavoro
+per la natura e il paesaggio)
+Associazione svizzera per il piano di sistemazione
+nazionale (ASPAN)
+WWF Svizzera
+Associazione svizzera per la protezione
+degli uccelli (ASPU)
+Lega svizzera del patrimonio nazionale (LSP)
+Pro Natura
+Club alpino svizzero (CAS)
+Equiterre, partner per lo sviluppo sostenibile
+Helvetia Nostra
+Associazione svizzera di tecnica sanitaria (ASTS)
+Lega svizzera contro il rumore
+Fondazione per la pratica della protezione
+dell’ambiente in Svizzera
+Fondazione svizzera per la tutela
+del paesaggio (FP)
+Fondazione svizzera per l’energia (FSE)
+Federazione svizzera degli amici della natura
+(FSAN)
+Associazione svizzera dei professionisti della
+protezione delle acque (VSA)
+Aqua viva (Comunità nazionale per la protezione dei
+fiumi e dei laghi)
+Federazione svizzera di pesca e piscicoltura (FSPP)
+Fondazione svizzera dei trasporti (FST)
+Associazione svizzera dei trasporti (AST)
+Federazione svizzera per i sentieri (FSS)
+Società svizzera di preistoria e d’archeologia
+(SSPA)
+Greenpeace Svizzera
+Pro Campagna, Organizzazione svizzera per la cura
+dell’architettura e della cultura rurali
+Fondazione svizzera della Greina (FSG)
+Federazione delle Associazioni svizzere di caccia
+(FACS)
+Società Svizzera di Speleologia
 
-legittimate a ricorrere ai sensi
-della LPNb
-
-x
-
-x
-
-x
-
-x
-
-x
-x
-
-x
-x
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-x
-
-x
-
-x
-
-x
-x
-
-x
 x
 
 x
@@ -215,25 +245,50 @@ x
 x
 
 x
+x
+
+x
+x
 
 x
 x
 x
-x
-x
-x
-
-x
-
-Le organizzazioni contrassegnate con una «x» sono legittimate a ricorrere ai sensi dell’articolo 55 LPA o dell’articolo 12 LPN.
 
 Nuovo testo giusta il n. II dell’O del 15 giu. 1998 (RU 1998 1570). Aggiornato dal n. I
-dell'O del 18 ott. 2000, in vigore dal 1° dic. 2000 (RU 2000 2671).
+dell’O del 18 ott. 2000 (RU 2000 2671) e del 16 apr. 2003, in vigore dal 1° giu. 2003
+(RU 2003 1142).
 
 3
 
 814.076
 
-4
+Organizzazioni
+
+28.
+29.
+30.
+
+Società di storia dell’arte in Svizzera (SSAS)
+Medici per l’ambiente
+Iniziativa delle Alpi
 
 Protezione dell’equilibrio ecologico
+
+legittimate a
+ricorrere ai sensi
+della LPAmba
+
+legittimate a
+ricorrere ai sensi
+della LPNb
+
+x
+x
+x
+
+x
+
+a–b Le organizzazioni contrassegnate con una «x» sono legittimate a ricorrere ai sensi
+dell’articolo 55 LPAmb o dell’articolo 12 LPN.
+
+4
