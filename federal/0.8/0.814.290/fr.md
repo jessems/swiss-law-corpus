@@ -4,8 +4,8 @@ sr: "0.814.290"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/1016_1016_1016"
 title: "Convention internationale de 1990 du 30 novembre 1990 sur la préparation, la lutte et la coopération en matière de pollution par les hydrocarbures (avec annexe)"
 lang: "fr"
-version: "2003-07-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1016_1016_1016/20030717/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1016_1016_1016-20030717-fr-pdf-a.pdf"
+version: "2004-12-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1016_1016_1016/20041217/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1016_1016_1016-20041217-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 11 décembre 19951
 Instrument d’adhésion déposé par la Suisse le 4 juillet 1996
 Entrée en vigueur pour la Suisse le 4 octobre 1996
 
-(Etat le 5 août 2003)
+(Etat le 12 avril 2005)
 
 Les Parties à la présente Convention,
 Conscientes de la nécessité de préserver l’environnement humain en général et
@@ -34,8 +34,8 @@ afin d’éviter avant tout une pollution par les hydrocarbures, et de la néces
 d’appliquer rigoureusement les instruments internationaux existants ayant trait à la
 sécurité maritime et à la prévention de la pollution des mers et, en particulier, la
 Convention internationale de 19742 pour la sauvegarde de la vie humaine en mer,
-telle que modifiée3, et la Convention internationale de 19734 pour la prévention de
-la pollution par les navires, telle que modifiée par le Protocole de 19785 y relatif tel
+telle que modifiée3, et la Convention internationale de 19734 pour la prévention de la
+pollution par les navires, telle que modifiée par le Protocole de 19785 y relatif tel
 que modifié, et également d’élaborer dans les meilleurs délais des normes plus rigoureuses pour la conception, l’exploitation et l’entretien des navires transportant
 des hydrocarbures, ainsi que des unités au large,
 Conscientes également qu’en cas d’événement de pollution par les hydrocarbures
@@ -44,9 +44,6 @@ pourraient résulter d’un tel événement,
 Soulignant l’importance d’une préparation efficace pour lutter contre les événements
 de pollution par les hydrocarbures et le rôle primordial que les industries pétrolière
 et maritime ont à cet égard,
-Reconnaissant en outre l’importance d’une assistance mutuelle et d’une coopération
-internationale en ce qui concerne notamment l’échange d’informations sur les
-moyens dont disposent les Etats pour lutter contre des événements de pollution par
 
 RO 1998 1016; FF 1995 IV 233
 1
@@ -66,14 +63,19 @@ RS 0.814.288.2
 
 Protection de l’équilibre écologique
 
+Reconnaissant en outre l’importance d’une assistance mutuelle et d’une coopération
+internationale en ce qui concerne notamment l’échange d’informations sur les
+moyens dont disposent les Etats pour lutter contre des événements de pollution par
 les hydrocarbures, l’établissement de plans d’urgence contre la pollution par les hydrocarbures, l’échange de rapports sur des événements importants susceptibles de
 toucher l’environnement marin ou le littoral et les intérêts connexes des Etats, ainsi
 que les programmes de recherche-développement portant sur les moyens de combattre la pollution du milieu marin par les hydrocarbures,
 Tenant compte du principe «pollueur-payeur» en tant que principe général du droit
 international de l’environnement,
-Tenant compte également de l’importance des instruments internationaux sur la responsabilité et l’indemnisation pour les dommages dus à la pollution par les hydrocarbures, y compris la Convention internationale de 19696 sur la responsabilité civile pour les dommages dus à la pollution par les hydrocarbures et la Convention
-internationale de 19717 portant création d’un Fonds international d’indemnisation
-pour les dommages dus à la pollution par les hydrocarbures, et de la nécessité impérative d’une entrée en vigueur dans les meilleurs délais des Protocoles de 1984 modifiant ces deux conventions,
+Tenant compte également de l’importance des instruments internationaux sur la responsabilité et l’indemnisation pour les dommages dus à la pollution par les hydrocarbures, y compris la Convention internationale de 19696 sur la responsabilité civile
+pour les dommages dus à la pollution par les hydrocarbures et la Convention internationale de 19717 portant création d’un Fonds international d’indemnisation pour les
+dommages dus à la pollution par les hydrocarbures, et de la nécessité impérative
+d’une entrée en vigueur dans les meilleurs délais des Protocoles de 1984 modifiant
+ces deux conventions,
 Tenant compte en outre de l’importance des accords et arrangements bilatéraux et
 multilatéraux, y compris les conventions et accords régionaux,
 Considérant les dispositions pertinentes de la Convention des Nations Unies sur le
@@ -84,7 +86,6 @@ Considérant que la meilleure façon d’atteindre ces objectifs est de conclure
 Convention internationale sur la préparation, la lutte et la coopération en matière de
 pollution par les hydrocarbures,
 Sont convenues de ce qui suit:
-
 Art. 1
 
 Dispositions générales
@@ -96,16 +97,15 @@ par les hydrocarbures.
 2) L’Annexe de la présente Convention fait partie intégrante de la Convention et
 toute référence à la présente Convention constitue en même temps une référence à
 son annexe.
-
 6
 7
 
 2
 
 RS 0.814.291
-[RO 1998 1046]
+[RO 1998 1046. RO 1999 740]
 
-Pollution par les hydrocarbures. Préparation, lutte et coopération - Conv.
+Pollution par les hydrocarbures. Préparation, lutte et coopération
 
 0.814.290
 
@@ -162,28 +162,25 @@ d’hydrocarbures.
 «Secrétaire général» désigne le Secrétaire général de l’Organisation.
 
 Art. 3
-
-Plans d’urgence contre la pollution par les hydrocarbures
-
 1) a)
 
+Plans d’urgence contre la pollution par les hydrocarbures
 Chaque Partie exige que les navires autorisés à battre son pavillon aient à
-bord un plan d’urgence de bord contre la pollution par les hydrocarbures
-selon les prescriptions et conformément aux dispositions adoptées à cette fin
+bord un plan d’urgence de bord contre la pollution par les hydrocarbures selon les prescriptions et conformément aux dispositions adoptées à cette fin
 par l’Organisation.
 
-b)
-
-Un navire tenu d’avoir à bord un plan d’urgence de bord contre la pollution
-par les hydrocarbures conformément à l’alinéa a), lorsqu’il se trouve dans un
-port ou un terminal au large relevant de la juridiction d’une Partie, est soumis à une inspection par les agents dûment autorisés de cette Partie, confor3
+3
 
 0.814.290
+b)
 
 Protection de l’équilibre écologique
 
-mément aux pratiques prévues dans les accords internationaux existants ou
+Un navire tenu d’avoir à bord un plan d’urgence de bord contre la pollution
+par les hydrocarbures conformément à l’alinéa a), lorsqu’il se trouve dans un
+port ou un terminal au large relevant de la juridiction d’une Partie, est soumis à une inspection par les agents dûment autorisés de cette Partie, conformément aux pratiques prévues dans les accords internationaux existants ou
 dans sa législation nationale.
+
 2) Chaque Partie exige que les exploitants d’unités au large relevant de sa juridiction aient des plans d’urgence de bord contre la pollution par les hydrocarbures qui
 soient coordonnés avec le système national établi conformément à l’article 6 et approuvés conformément aux procédures prévues par l’autorité nationale compétente.
 3) Chaque Partie exige que les autorités ou les exploitants ayant la charge des ports
@@ -202,23 +199,20 @@ Procédures de notification en cas de pollution par les hydrocarbures
 
 a)
 
-exige que les capitaines ou autres personnes ayant la charge de navires battant son pavillon ainsi que les personnes ayant la charge d’unités au large
-relevant de sa juridiction signalent sans retard tout événement survenu à
-bord de leur navire ou de leur unité au large qui entraîne ou risque
-d’entraîner un rejet d’hydrocarbures:
+exige que les capitaines ou autres personnes ayant la charge de navires battant son pavillon ainsi que les personnes ayant la charge d’unités au large relevant de sa juridiction signalent sans retard tout événement survenu à bord
+de leur navire ou de leur unité au large qui entraîne ou risque d’entraîner un
+rejet d’hydrocarbures:
 i) dans le cas d’un navire, à l’Etat côtier le plus proche;
-ii) dans le cas d’une unité au large, à l’Etat côtier à la juridiction duquel
-est soumise l’unité;
+ii) dans le cas d’une unité au large, à l’Etat côtier à la juridiction duquel est
+soumise l’unité;
 
 b)
 
-exige que les capitaines ou autres personnes ayant la charge de navires battant son pavillon ainsi que les personnes ayant la charge d’unités au large
-relevant de sa juridiction signalent sans retard tout événement observé en
-mer qui entraîne un rejet d’hydrocarbures ou toute présence
-d’hydrocarbures:
+exige que les capitaines ou autres personnes ayant la charge de navires battant son pavillon ainsi que les personnes ayant la charge d’unités au large relevant de sa juridiction signalent sans retard tout événement observé en mer
+qui entraîne un rejet d’hydrocarbures ou toute présence d’hydrocarbures:
 i) dans le cas d’un navire, à l’Etat côtier le plus proche;
-ii) dans le cas d’une unité au large, à l’Etat côtier à la juridiction duquel
-est soumise l’unité;
+ii) dans le cas d’une unité au large, à l’Etat côtier à la juridiction duquel est
+soumise l’unité;
 
 c)
 
@@ -231,14 +225,14 @@ d)
 donne à ses navires ou aéronefs chargés de l’inspection des mers et à ses autres services ou agents compétents des instructions les invitant à signaler
 sans retard à l’autorité nationale compétente ou, selon le cas, à l’Etat côtier
 le plus proche, tout événement observé en mer, dans un port maritime ou
-dans une installation de manutention d’hydrocarbures, qui entraîne un rejet
-d’hydrocarbures ou toute présence d’hydrocarbures;
 
-Pollution par les hydrocarbures. Préparation, lutte et coopération - Conv.
-
-e)
+Pollution par les hydrocarbures. Préparation, lutte et coopération
 
 0.814.290
+
+dans une installation de manutention d’hydrocarbures, qui entraîne un rejet
+d’hydrocarbures ou toute présence d’hydrocarbures;
+e)
 
 prie les pilotes d’aéronefs civils de signaler sans retard à l’Etat côtier le plus
 proche tout événement observé en mer qui entraîne un rejet d’hydrocarbures
@@ -292,7 +286,6 @@ d’autres Etats et avec l’Organisation.
 5
 
 0.814.290
-
 Art. 6
 
 Protection de l’équilibre écologique
@@ -303,8 +296,7 @@ Systèmes nationaux et régionaux de préparation et de lutte
 a)
 
 la désignation:
-i) de l’autorité ou des autorités nationales compétentes chargées de la
-préparation et de la lutte contre la pollution par les hydrocarbures;
+i) de l’autorité ou des autorités nationales compétentes chargées de la préparation et de la lutte contre la pollution par les hydrocarbures;
 ii) du point ou des points de contact opérationnels nationaux chargés de
 recevoir et de transmettre les rapports de pollution par les hydrocarbures visés à l’article 4; et
 iii) d’une autorité qui est habilitée à agir au nom de l’Etat pour demander
@@ -315,8 +307,8 @@ b)
 un plan d’urgence national pour la préparation et la lutte qui comporte le
 schéma des relations entre les divers organismes concernés, qu’ils soient publics ou privés, en tenant compte des directives élaborées par l’Organisation.
 
-2) En outre, chaque Partie, dans la mesure de ses moyens, soit individuellement,
-soit dans le cadre d’une coopération bilatérale ou multilatérale et, le cas échéant, en
+2) En outre, chaque Partie, dans la mesure de ses moyens, soit individuellement, soit
+dans le cadre d’une coopération bilatérale ou multilatérale et, le cas échéant, en
 coopération avec les industries pétrolière et maritime, les autorités portuaires et les
 autres entités appropriées, met en place:
 a)
@@ -363,7 +355,7 @@ c)
 
 son plan d’urgence national.
 
-Pollution par les hydrocarbures. Préparation, lutte et coopération - Conv.
+Pollution par les hydrocarbures. Préparation, lutte et coopération
 
 Art. 7
 
@@ -411,7 +403,6 @@ d’autres organisations internationales compétentes l’élaboration de normes
 7
 
 0.814.290
-
 Art. 9
 
 Protection de l’équilibre écologique
@@ -461,10 +452,9 @@ Arrangements institutionnels
 
 1) Les Parties chargent l’Organisation, sous réserve de son accord et de la disponibilité de ressources suffisantes pour maintenir ces activités, d’assurer les fonctions et
 les activités ci-après:
+a)
 
 8
-
-a)
 
 services d’information:
 i) recevoir, collationner et diffuser sur demande les informations fournies
@@ -473,19 +463,16 @@ renseignements pertinents fournis par d’autres sources; et
 ii) fournir une assistance pour aider à identifier les sources de financement
 provisoire des frais [voir par exemple l’article 7 2)];
 
+Pollution par les hydrocarbures. Préparation, lutte et coopération
+
+0.814.290
+
 b)
 
 Enseignement et formation:
 i) promouvoir la formation en matière de préparation et de lutte contre la
 pollution par les hydrocarbures (voir par exemple l’article 9); et
-
-Pollution par les hydrocarbures. Préparation, lutte et coopération - Conv.
-
-ii)
-
-0.814.290
-
-encourager la tenue de colloques internationaux [voir par exemple
+ii) encourager la tenue de colloques internationaux [voir par exemple
 l’article 8 3)];
 
 c)
@@ -527,6 +514,13 @@ Amendements
 1) La présente Convention peut être modifiée selon l’une des procédures définies
 dans les paragraphes ci-après.
 2) Amendement après examen par l’Organisation:
+
+9
+
+0.814.290
+
+Protection de l’équilibre écologique
+
 a)
 
 Tout amendement proposé par une Partie à la Convention est soumis à
@@ -537,11 +531,6 @@ b)
 
 Tout amendement proposé et diffusé selon la procédure ci-dessus est soumis
 pour examen au Comité de la protection du milieu marin de l’Organisation.
-9
-
-0.814.290
-
-Protection de l’équilibre écologique
 
 c)
 
@@ -562,7 +551,6 @@ acceptation.
 f)
 
 i)
-
 ii)
 
 g)
@@ -575,9 +563,9 @@ Un amendement à un article ou à l’Annexe de la Convention est réputé
 avoir été accepté à la date à laquelle il est accepté par les deux tiers des
 Parties.
 Un amendement à un appendice est réputé avoir été accepté à
-l’expiration d’un délai qui est fixé par le Comité de la protection du
-milieu marin lors de son adoption mais qui n’est pas inférieur à dix
-mois, à moins que pendant cette période, une objection n’ait été communiquée au Secrétaire général par un tiers au moins des Parties.
+l’expiration d’un délai qui est fixé par le Comité de la protection du milieu marin lors de son adoption mais qui n’est pas inférieur à dix mois, à
+moins que pendant cette période, une objection n’ait été communiquée
+au Secrétaire général par un tiers au moins des Parties.
 Un amendement à un article ou à l’Annexe de la Convention qui est accepté conformément à l’alinéa f) i) entre en vigueur six mois après la
 date à laquelle il est réputé avoir été accepté à l’égard des Parties qui
 ont notifié au Secrétaire général qu’elles l’acceptent.
@@ -588,6 +576,9 @@ peut à tout moment retirer une objection communiquée antérieurement
 en soumettant une notification écrite à cet effet au Secrétaire général.
 
 3) Amendement par une conférence:
+
+10
+
 a)
 
 A la demande d’une Partie, appuyée par un tiers au moins des Parties, le Secrétaire général convoque une conférence des Parties à la Convention pour
@@ -596,8 +587,7 @@ examiner des amendements à la Convention.
 b)
 
 Un amendement adopté par cette conférence à la majorité des deux tiers des
-Parties présentes et votantes est communiqué par le Secrétaire général à
-toutes les Parties pour acceptation.
+Parties présentes et votantes est communiqué par le Secrétaire général à toutes les Parties pour acceptation.
 
 c)
 
@@ -605,18 +595,15 @@ A moins que la conférence n’en décide autrement, l’amendement est réputé
 avoir été accepté et entre en vigueur conformément aux procédures prévues
 aux alinéas 2) f) et g).
 
+Pollution par les hydrocarbures. Préparation, lutte et coopération
+
+0.814.290
+
 4) L’adoption et l’entrée en vigueur d’un amendement consistant à ajouter une annexe ou un appendice sont soumises aux procédures applicables à un amendement à
 l’Annexe.
 5) Toute Partie qui n’a pas accepté un amendement à un article ou à l’Annexe en
 vertu de l’alinéa 2) f) i) ou un amendement consistant à ajouter un appendice ou une
 annexe en vertu du paragraphe 4), ou qui a communiqué une objection à un amendement à un appendice en vertu de l’alinéa 2) f) ii), est considérée comme non Partie
-
-10
-
-Pollution par les hydrocarbures. Préparation, lutte et coopération - Conv.
-
-0.814.290
-
 aux seules fins de l’application de cet amendement, et ce jusqu’à la soumission
 d’une notification d’acceptation en vertu de l’alinéa 2) f) i) ou de retrait de
 l’objection en vertu de l’alinéa 2) g) ii).
@@ -657,11 +644,6 @@ moins quinze Etats ont, soit signé cette convention sans réserve quant à la r
 l’article 15.
 2) Pour les Etats qui ont déposé un instrument de ratification, d’acceptation,
 d’approbation de la présente Convention ou d’adhésion à celle-ci après que les conditions régissant son entrée en vigueur ont été remplies mais avant son entrée en vigueur, la ratification, l’acceptation, l’approbation ou l’adhésion prend effet à la date
-de l’entrée en vigueur de la présente Convention, ou trois mois après la date du dépôt de l’instrument si cette dernière date est postérieure.
-3) Pour les Etats qui ont déposé un instrument de ratification, d’acceptation,
-d’approbation de la présente Convention ou d’adhésion à celle-ci après son entrée
-en vigueur, la présente Convention prend effet trois mois après la date du dépôt de
-l’instrument.
 
 11
 
@@ -669,6 +651,11 @@ l’instrument.
 
 Protection de l’équilibre écologique
 
+de l’entrée en vigueur de la présente Convention, ou trois mois après la date du dépôt de l’instrument si cette dernière date est postérieure.
+3) Pour les Etats qui ont déposé un instrument de ratification, d’acceptation,
+d’approbation de la présente Convention ou d’adhésion à celle-ci après son entrée en
+vigueur, la présente Convention prend effet trois mois après la date du dépôt de
+l’instrument.
 4) Tout instrument de ratification, d’acceptation, d’approbation ou d’adhésion déposé après la date à laquelle un amendement à la présente Convention est réputé
 avoir été accepté conformément à l’article 14 s’applique à la Convention dans sa
 forme modifiée.
@@ -690,8 +677,7 @@ Dépositaire
 2) Le Secrétaire général:
 a)
 
-informe tous les Etats qui ont signé la présente Convention ou qui y ont
-adhéré:
+informe tous les Etats qui ont signé la présente Convention ou qui y ont adhéré:
 i) de toute nouvelle signature ou de tout dépôt d’un nouvel instrument de
 ratification, d’acceptation, d’approbation ou d’adhésion, ainsi que de
 leur date;
@@ -706,12 +692,6 @@ transmet des copies certifiées conformes de la présente Convention aux gouvern
 3) Dès l’entrée en vigueur de la présente Convention, une copie certifiée conforme
 en est transmise par le dépositaire au Secrétaire général de l’Organisation des Nations Unies pour être enregistrée et publiée conformément à l’article 102 de la
 Charte des Nations Unies8.
-Art. 19
-
-Langues
-
-La présente Convention est établie en un seul exemplaire original en langues anglaise, arabe, chinoise, espagnole, française et russe, chaque texte faisant également
-foi.
 
 8
 
@@ -719,10 +699,16 @@ foi.
 
 RS 0.120
 
-Pollution par les hydrocarbures. Préparation, lutte et coopération - Conv.
+Pollution par les hydrocarbures. Préparation, lutte et coopération
+
+Art. 19
 
 0.814.290
 
+Langues
+
+La présente Convention est établie en un seul exemplaire original en langues anglaise, arabe, chinoise, espagnole, française et russe, chaque texte faisant également
+foi.
 En foi de quoi, les soussignés, dûment autorisés à cet effet par leurs gouvernements
 respectifs, ont apposé leur signature à la présente Convention.
 Fait à Londres ce trente novembre mil neuf cent quatre-vingt-dix.
@@ -743,8 +729,8 @@ l’événement de pollution par les hydrocarbures, chaque Partie assume les
 coûts des mesures qu’elle a prises pour faire face à une pollution, conformément aux dispositions de l’alinéa i) ou de l’alinéa ii) ci-après.
 i) Si des mesures sont prises par une Partie sur la requête expresse d’une
 autre Partie, la Partie requérante rembourse à la Partie assistante le coût
-de ces mesures. La Partie requérante peut annuler sa requête à tout
-moment, mais dans ce cas elle assume les frais déjà encourus ou engagés par la Partie assistante.
+de ces mesures. La Partie requérante peut annuler sa requête à tout moment, mais dans ce cas elle assume les frais déjà encourus ou engagés
+par la Partie assistante.
 ii) Si des mesures sont prises par une Partie de sa propre initiative, cette
 Partie assume le coût de ces mesures.
 b)
@@ -764,20 +750,20 @@ assistante de renoncer au remboursement des frais qui dépassent les sommes inde
 paragraphe 2). Elle peut également demander à surseoir au remboursement de ces
 frais. Lorsqu’elles examinent une telle demande, les Parties assistantes tiennent dûment compte des besoins des pays en développement.
 4) Les dispositions de la présente Convention ne doivent pas être interprétées
-comme portant atteinte de quelque manière que ce soit aux droits des Parties de recouvrer auprès de tiers le coût des mesures prises pour faire face à une pollution ou
-à une menace de pollution en vertu d’autres dispositions et règles applicables du
-droit national et international. Une attention particulière doit être accordée à la Convention internationale de 1969 sur la responsabilité civile pour les dommages dus à
+comme portant atteinte de quelque manière que ce soit aux droits des Parties de recouvrer auprès de tiers le coût des mesures prises pour faire face à une pollution ou à
+une menace de pollution en vertu d’autres dispositions et règles applicables du droit
+national et international. Une attention particulière doit être accordée à la Convention internationale de 1969 sur la responsabilité civile pour les dommages dus à
 la pollution par les hydrocarbures et à la Convention internationale de 1971 portant
 création d’un Fonds international d’indemnisation pour les dommages dus à la pollution par les hydrocarbures ou à tout amendement apporté ultérieurement à ces
 conventions.
 
 14
 
-Pollution par les hydrocarbures. Préparation, lutte et coopération - Conv.
-
 0.814.290
 
-Champ d’application de la convention le 17 juillet 2003
+Pollution par les hydrocarbures. Préparation, lutte et coopération
+
+Champ d’application le 17 décembre 2004
 Etats parties
 
 Ratification
@@ -788,18 +774,24 @@ Angola
 Antigua-et-Barbuda
 Argentine
 Australie
+Azerbaïdjan
 Bahamas
+Bangladesh
 Brésil
 Bulgarie
 Canada
+Cap-Vert
 Chili
 Chine*
 Comores
+Congo (Brazzaville)
+Congo (Kinshasa)
 Corée (Sud)
 Croatie
 Danemark
 Iles Féroé
 Djibouti
+Dominique
 Egypte
 El Salvador
 Equateur
@@ -819,31 +811,31 @@ Israël
 Italie
 Jamaïque
 Japon
-Kenya
-Lettonie
-Lituanie
-Libéria
-Madagascar
-Malaisie
-Malte
+Jordanie
 
 15 février
 4 octobre
 5 janvier
 13 juillet
 6 juillet
+16 juillet
 4 octobre
+23 juillet
 21 juillet
 5 avril
 7 mars
+4 juillet
 15 octobre
 30 mars
 5 janvier
+7 décembre
+7 septembre
 9 novembre
 12 janvier
 22 octobre
 18 février
 19 janvier
+31 août
 29 juin
 9 octobre
 29 janvier
@@ -863,13 +855,7 @@ Malte
 2 mars
 8 septembre
 17 octobre
-21 juillet
-30 novembre
-23 décembre
-5 octobre
-20 mai
-30 juillet
-21 janvier
+14 avril
 
 Entrée en vigueur
 
@@ -878,18 +864,24 @@ Entrée en vigueur
 1999 A
 1994
 1992 A
+2004 A
 2001 A
+2004 A
 1998
 2001 A
 1994 A
+2003 A
 1997 A
 1998 A
 2000 A
+2004 A
+2004 A
 1999 A
 1998 A
 1996
 2003
 1998 A
+2001 A
 1992
 1995 A
 2002 A
@@ -909,31 +901,31 @@ Entrée en vigueur
 1999
 2000 A
 1995 A
-1999 A
-2001 A
-2002
-1995 A
-2002
-1997 A
-2003
+2004 A
 
 15 mai
 4 janvier
 5 avril
 13 mai
 13 mai
+16 octobre
 4 janvier
+23 octobre
 21 octobre
 5 juillet
 13 mai
+4 octobre
 15 janvier
 30 juin
 5 avril
+7 décembre
+7 septembre
 9 février
 12 avril
 22 janvier
 18 février
 19 avril
+30 novembre
 13 mai
 9 janvier
 29 avril
@@ -953,31 +945,31 @@ Entrée en vigueur
 2 juin
 8 décembre
 17 janvier
-21 octobre
-28 février
-23 mars
-5 janvier
-20 août
-30 octobre
-21 avril
+14 juillet
 
 1995
 2002
 1999
 1995
 1995
+2004
 2002
+2004
 1998
 2001
 1995
+2003
 1998
 1998
 2000
+2004
+2005
 2000
 1998
 1997
 2003
 1998
+2001
 1995
 1996
 2002
@@ -997,13 +989,7 @@ Entrée en vigueur
 1999
 2000
 1996
-1999
-2002
-2003
-1996
-2002
-1997
-2003
+2004
 15
 
 0.814.290
@@ -1015,6 +1001,15 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Kenya
+Lettonie
+Libéria
+Libye
+Lituanie
+Madagascar
+Malaisie
+Malte
+Maroc
 Marshall, Iles
 Maurice
 Mauritanie
@@ -1026,8 +1021,12 @@ Nouvelle-Zélande
 Pakistan
 Pays-Bas*
 Pérou
+Pologne
 Roumanie
 Royaume-Uni
+Ile de Man
+Sainte-Lucie
+Samoa
 Sénégal
 Seychelles
 Singapour
@@ -1043,6 +1042,15 @@ Uruguay
 Vanuatu
 Venezuela
 
+21 juillet
+30 novembre
+5 octobre
+18 juin
+23 décembre
+20 mai
+30 juillet
+21 janvier
+29 avril
 16 octobre
 2 décembre
 22 novembre
@@ -1054,8 +1062,12 @@ Venezuela
 21 juillet
 1er décembre
 24 avril
+12 juin
 17 novembre
 16 septembre
+16 mai
+20 mai
+18 mai
 24 mars
 26 juin
 10 mars
@@ -1073,8 +1085,21 @@ Venezuela
 
 *
 
+16
+
+Déclarations, voir ci-après.
+
 Entrée en vigueur
 
+1999 A
+2001 A
+1995 A
+2004 A
+2002
+2002
+1997 A
+2003
+2003
 1995 A
 1999 A
 1999 A
@@ -1086,8 +1111,12 @@ Entrée en vigueur
 1993 A
 1994
 2002
+2003
 2000 A
 1997 A
+2003
+2004 A
+2004 A
 1994
 1992 A
 1999 A
@@ -1103,6 +1132,15 @@ Entrée en vigueur
 1999 A
 1994
 
+21 octobre
+28 février
+5 janvier
+18 septembre
+23 mars
+20 août
+30 octobre
+21 avril
+29 juillet
 16 janvier
 2 mars
 22 février
@@ -1114,8 +1152,12 @@ Entrée en vigueur
 13 mai
 13 mai
 24 juillet
+12 septembre
 17 février
 16 décembre
+16 mai
+20 août
+18 août
 13 mai
 13 mai
 10 juin
@@ -1131,6 +1173,15 @@ Entrée en vigueur
 18 mai
 13 mai
 
+1999
+2002
+1996
+2004
+2003
+2002
+1997
+2003
+2003
 1996
 2000
 2000
@@ -1142,8 +1193,12 @@ Entrée en vigueur
 1995
 1995
 2002
+2003
 2001
 1997
+2003
+2004
+2004
 1995
 1995
 1999
@@ -1159,7 +1214,9 @@ Entrée en vigueur
 1999
 1995
 
-Déclarations, voir ci-après.
+Pollution par les hydrocarbures. Préparation, lutte et coopération
+
+0.814.290
 
 Déclarations
 Chine
@@ -1169,4 +1226,10 @@ Région administrative spéciale de Hong Kong et de celle de Macao, avec effet a
 Pays-Bas
 La convention est applicable au Royaume en Europe.
 
-16
+17
+
+0.814.290
+
+18
+
+Protection de l’équilibre écologique
