@@ -4,8 +4,8 @@ sr: "142.215"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/2859_2859_2859"
 title: "Verordnung vom 23. November 1994 über das Zentrale Ausländerregister (ZAR-Verordnung)"
 lang: "de"
-version: "2004-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2859_2859_2859/20040601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2859_2859_2859-20040601-de-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2859_2859_2859/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2859_2859_2859-20050101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 142.215
 
 (ZAR-Verordnung)
-vom 23. November 1994 (Stand am 30. März 2004)
+vom 23. November 1994 (Stand am 7. Dezember 2004)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 22b–22g sowie 25b und 25c des Bundesgesetzes
@@ -27,9 +27,7 @@ Art. 1
 
 Verantwortliches Organ
 
-Das Bundesamt für Zuwanderung, Integration und Auswanderung3 (Bundesamt)
-führt in Zusammenarbeit mit den interessierten Bundesstellen und den Kantonen ein
-automatisiertes Register der Ausländer (Zentrales Ausländerregister: ZAR).
+Das Bundesamt für Migration3 (Bundesamt) führt in Zusammenarbeit mit den interessierten Bundesstellen und den Kantonen ein automatisiertes Register der Ausländer (Zentrales Ausländerregister: ZAR).
 Art. 24
 
 Aufgaben
@@ -60,8 +58,7 @@ SR 142.20
 2
 Fassung gemäss Ziff. I der V vom 17. Febr. 1999 (AS 1999 1240).
 3
-Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 4a der Publikationsverordnung vom 15. Juni 1998 (SR 170.512.1) angepasst. Die Anpassung wurde im
-ganzen Erlass vorgenommen.
+Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 4
 Fassung gemäss Ziff. I der V vom 17. Febr. 1999 (AS 1999 1240).
 5
@@ -70,7 +67,7 @@ Personenverkehrs (SR 142.203).
 6
 SR 0.142.112.681
 7
-SR 0.632.31; BBl 2001 5028
+SR 0.632.31
 
 1
 
@@ -108,6 +105,9 @@ Grundsatz
 gen Personendaten über Ausländer und Ausländerinnen oder lässt sie durch die
 kantonalen und kommunalen Fremdenpolizeibehörden sowie die Grenzposten und
 Auslandvertretungen erheben.
+1bis Es bearbeitet auch die Personendaten der anerkannten Flüchtlinge, die Daten
+über die Beendigung des Asyls sowie die für die Ausstellung von Ausweisen notwendigen Personendaten von Asylsuchenden, vorläufig aufgenommenen Ausländern
+und Ausländerinnen sowie von Schutzbedürftigen.11
 2 Es werden namentlich Personendaten der folgenden Kategorien erhoben:
 
 a.
@@ -122,23 +122,8 @@ c.
 
 Einreise, Aufenthalt und Ausreise;
 
-d.11 Garantieerklärungen sowie Name und Adresse der Garanten und Garantinnen;
-e.
+d.12 Garantieerklärungen sowie Name und Adresse der Garanten und Garantinnen;
 
-Erwerbstätigkeit, Arbeitgeber und Arbeitgeberinnen;
-
-f.
-
-Entfernungs- und Fernhaltemassnahmen;
-
-g.
-
-Strukturierte Bemerkungen;
-
-h.12 Pflegeeltern.
-3 Im Anhang werden die im ZAR enthaltenen Personendaten aufgeführt und der
-
-Umfang des Zugriffes sowie die Berechtigung zur Datenbearbeitung festgelegt.
 8
 
 9
@@ -148,18 +133,34 @@ Umfang des Zugriffes sowie die Berechtigung zur Datenbearbeitung festgelegt.
 
 2
 
+e.
+
+Erwerbstätigkeit, Arbeitgeber und Arbeitgeberinnen;
+
+f.
+
+Entfernungs- und Fernhaltemassnahmen;
 Eingefügt durch Art. 18 Ziff. 1 der V vom 21. Mai 2003 über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer (SR 823.201). Fassung gemäss Ziff. II 3 der
 V vom 18. Febr. 2004, in Kraft seit 1. Juni 2004 (AS 2004 1569).
 SR 823.201
 SR 142.201
+Eingefügt durch Anhang Ziff. 4 der V vom 3. Nov. 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 4813).
 Fassung gemäss Ziff. I der V vom 17. Febr. 1999 (AS 1999 1240).
-Eingefügt durch Ziff. I der V vom 4. Dez. 1995 (AS 1996 194).
 
 Zentrales Ausländerregister
 
-Art. 4
+g.
 
 142.215
+
+Strukturierte Bemerkungen;
+
+h.13 Pflegeeltern.
+3 Im Anhang werden die im ZAR enthaltenen Personendaten aufgeführt und der
+
+Umfang des Zugriffes sowie die Berechtigung zur Datenbearbeitung festgelegt.
+Art. 4
 
 Meldungen der Kantone und Gemeinden
 
@@ -181,7 +182,7 @@ d.
 
 die Austrittsmeldungen der Arbeitgeber und Arbeitgeberinnen;
 
-e.13 den Zu-, Um- und Wegzug von Ausländerinnen und Ausländern;
+e.14 den Zu-, Um- und Wegzug von Ausländerinnen und Ausländern;
 f.
 
 die neuerteilten Niederlassungsbewilligungen;
@@ -206,10 +207,10 @@ l.
 
 die Änderungen und die Berichtigungen der Personalien;
 
-m.14 die entsandten Arbeitnehmerinnen und Arbeitnehmer im Sinne von Artikel 1
-des Bundesgesetzes vom 8. Oktober 199915 über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer;
-n.16 die Zusicherungen der Aufenthaltsbewilligung;
-o.17 die entsandten Arbeitnehmerinnen und Arbeitnehmer nach Artikel 1 des
+m.15 die entsandten Arbeitnehmerinnen und Arbeitnehmer im Sinne von Artikel 1
+des Bundesgesetzes vom 8. Oktober 199916 über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer;
+n.17 die Zusicherungen der Aufenthaltsbewilligung;
+o.18 die entsandten Arbeitnehmerinnen und Arbeitnehmer nach Artikel 1 des
 Bundesgesetzes vom 8. Oktober 1999 über die in die Schweiz entsandten
 Arbeitnehmerinnen und Arbeitnehmer sowie die übrigen Arbeitnehmerinnen
 und Arbeitnehmer und die selbständig Erwerbstätigen, die keine Kurzaufenthalts- oder Aufenthaltsbewilligung benötigen.
@@ -218,22 +219,15 @@ und Arbeitnehmer und die selbständig Erwerbstätigen, die keine Kurzaufenthalts
 kommunalen Arbeitsmarktbehörden melden dem ZAR lau-
 
 fend:
-
 13
 14
-
 15
+
 16
 17
+18
 
-a.
-
-die Adressen der um eine Bewilligung ersuchenden Arbeitgeber und Arbeitgeberinnen;
-
-b.
-
-die Entscheide über Bewilligungen.
-
+Eingefügt durch Ziff. I der V vom 4. Dez. 1995 (AS 1996 194).
 Fassung gemäss Art. 35 Ziff. 3 der V vom 22. Mai 2002 über die Einführung des freien
 Personenverkehrs (SR 142.203).
 Eingefügt durch Ziff. I der V vom 17. Febr. 1999 (AS 1999 1240). Fassung gemäss
@@ -247,9 +241,18 @@ Eingefügt durch Ziff. II 3 der V vom 18. Febr. 2004, in Kraft seit 1. Juni 2004
 3
 
 142.215
-Art. 5
 
 Bürgerrecht. Niederlassung. Aufenthalt
+
+a.
+
+die Adressen der um eine Bewilligung ersuchenden Arbeitgeber und Arbeitgeberinnen;
+
+b.
+
+die Entscheide über Bewilligungen.
+
+Art. 5
 
 Meldungen weiterer Stellen
 
@@ -257,20 +260,21 @@ Meldungen weiterer Stellen
 
 a.
 
-...18
+...19
 
-b.19 das Bundesamt für Flüchtlinge laufend die anerkannten Flüchtlinge, die
-Beendigung des Asyls sowie die für die Ausstellung von Ausweisen notwendigen Personendaten von Asylsuchenden, vorläufig aufgenommenen
-Ausländern und Ausländerinnen sowie von Schutzbedürftigen;
-c.
+b.
 
 ...20
+
+c.
+
+...21
 
 d.
 
 das Bundesamt für Statistik die BUR-Nummer der Unternehmen und Betriebe sowie deren Branchenzugehörigkeit;
 
-e.21 die politische Direktion des Eidgenössischen Departements für auswärtige
+e.22 die politische Direktion des Eidgenössischen Departements für auswärtige
 Angelegenheiten sowie die schweizerischen Auslandvertretungen die Personendaten nach den Weisungen des Bundesamtes im Zusammenhang mit der
 Erteilung von Visa, soweit diese Personendaten für die Erfüllung der Aufgaben nach dem ANAG benötigt werden;
 f.
@@ -278,7 +282,7 @@ f.
 die Grenzposten die Personendaten über Rückweisungen und die Erteilung
 von Ausnahmevisa nach Weisung des Bundesamtes;
 
-g.22 die zuständigen Behörden des Bundes und der Kantone die Listen von Ausländern und Ausländerinnen, bei denen eine vertiefte Prüfung von allfälligen
+g.23 die zuständigen Behörden des Bundes und der Kantone die Listen von Ausländern und Ausländerinnen, bei denen eine vertiefte Prüfung von allfälligen
 Einreise- oder Aufenthaltsgesuchen erforderlich ist.
 2 Das Bundesamt kann auch Meldungen über Ausländer und Ausländerinnen auf-
 
@@ -306,18 +310,17 @@ schriftlich (Meldeformulare).
 
 matisiert gemeldet werden können und wie sie bei automatisierter Meldung vor der
 Übermittlung zu überprüfen sind (Plausibilitätstests).
-3 Das Bundesamt erlässt Weisungen über die Meldung der Personendaten durch die
-
-Bundesstellen, Kantone und Gemeinden sowie durch die schweizerischen Vertretungen im Ausland und die Grenzposten; es genehmigt zudem die Meldeformu18
 19
 20
 21
 22
+23
 
 4
 
 Aufgehoben durch Ziff. I der V vom 21. Nov. 2001 (AS 2001 3184).
-Fassung gemäss Ziff. I der V vom 17. Febr. 1999 (AS 1999 1240).
+Aufgehoben durch Anhang Ziff. 4 der V vom 3. Nov. 2004, mit Wirkung seit 1. Jan. 2005
+(AS 2004 4813).
 Aufgehoben durch Ziff. I der V vom 17. Febr. 1999 (AS 1999 1240).
 Fassung gemäss Ziff. I der V vom 17. Febr. 1999 (AS 1999 1240).
 Eingefügt durch Ziff. I der V vom 17. Febr. 1999 (AS 1999 1240).
@@ -326,7 +329,9 @@ Zentrales Ausländerregister
 
 142.215
 
-lare.23 Die Bundesstellen, Kantone und Gemeinden werden hinsichtlich des Meldeverfahrens angehört.
+3 Das Bundesamt erlässt Weisungen über die Meldung der Personendaten durch die
+
+Bundesstellen, Kantone und Gemeinden sowie durch die schweizerischen Vertretungen im Ausland und die Grenzposten; es genehmigt zudem die Meldeformulare.24 Die Bundesstellen, Kantone und Gemeinden werden hinsichtlich des Meldeverfahrens angehört.
 
 3. Abschnitt: Bekanntgabe von Personendaten durch das Bundesamt
 Art. 7
@@ -345,9 +350,10 @@ b.
 dem Beschwerdedienst des Eidgenössischen Justiz- und Polizeidepartements
 für die Instruktion der Beschwerden;
 
-c.24 den kantonalen und kommunalen Arbeitsmarktbehörden für ihre Aufgaben
-nach der Verordnung vom 6. Oktober 198625 über die Begrenzung der Zahl
-der Ausländer;
+c.
+
+...25
+
 d.
 
 den Grenzposten für die Durchführung der Personenkontrolle an der Grenze
@@ -360,7 +366,6 @@ automatisierte Ausstellung und Kontrolle der Visa.
 
 bekannt:
 
-23
 24
 25
 26
@@ -373,8 +378,8 @@ für die Bildung der AHV-Nr.;
 
 b.
 
-der Schweizerischen Ausgleichskasse für die Abklärung der Leistungsgesuche ausgereister Ausländer und Ausländerinnen sowie die Berechnung der
-ihnen zustehenden Leistungen;
+der Schweizerischen Ausgleichskasse für die Abklärung der Leistungsgesuche ausgereister Ausländer und Ausländerinnen sowie die Berechnung
+der ihnen zustehenden Leistungen;
 
 c.
 
@@ -387,8 +392,8 @@ den Polizeibehörden der Kantone und Gemeinden für ihre fremdenpolizeilichen Ko
 kriminalpolizeilichen Ermittlungen;
 
 Fassung gemäss Ziff. I der V vom 17. Febr. 1999 (AS 1999 1240).
-Fassung gemäss Ziff. I der V vom 17. Febr. 1999 (AS 1999 1240).
-SR 823.21
+Aufgehoben durch Anhang Ziff. 4 der V vom 3. Nov. 2004, mit Wirkung seit 1. Jan. 2005
+(AS 2004 4813).
 Fassung gemäss Ziff. I der V vom 17. Febr. 1999 (AS 1999 1240).
 [AS 1980 1718, 1986 2062, 1987 1674, 1990 938 1587 Art. 3, 1994 1634 Ziff. I 8.1 2876,
 1995 146 Ziff. II 1126 Ziff. II 1 4356, 1997 2372 2394, 1998 1582. AS 1999 2262
@@ -439,8 +444,9 @@ SR 172.213.61
 SR 361.3
 Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. Jan. 2002
 (AS 2001 3184).
-Eingefügt durch Art. 18 Ziff. 1 der V vom 21. Mai 2003 über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer (SR 823.201). Fassung gemäss Ziff. II 3 der
-V vom 18. Febr. 2004, in Kraft seit 1. Juni 2004 (AS 2004 1569).
+Eingefügt durch Art. 18 Ziff. 1 der V vom 21. Mai 2003 über die in die Schweiz
+entsandten Arbeitnehmerinnen und Arbeitnehmer (SR 823.201). Fassung gemäss
+Ziff. II 3 der V vom 18. Febr. 2004, in Kraft seit 1. Juni 2004 (AS 2004 1569).
 SR 823.20
 SR 823.201
 
@@ -463,9 +469,9 @@ Gemeinden jene Personendaten bekannt, die sie für die Erfüllung ihrer Aufgaben
 nach dem ANAG benötigen.
 2 Es kann Personendaten über Ausländer und Ausländerinnen den Behörden und pri-
 
-vaten Personen oder Organisationen bekanntgeben, wenn seine Aufgaben es erfordern.
+vaten Personen oder Organisationen bekannt geben, wenn seine Aufgaben es erfordern.
 3 Es kann im Einzelfall durch das System EVA anderen Bundesbehörden sowie den
-kantonalen Fremdenpolizeibehörden Personendaten bekanntgeben, um Auskünfte
+kantonalen Fremdenpolizeibehörden Personendaten bekannt geben, um Auskünfte
 über eine ausländische Person zu erhalten, die ein Einreisegesuch gestellt hat.36
 
 Art. 9
@@ -474,7 +480,7 @@ Bekanntgabe im Einzelfall für andere Zwecke
 
 1 Das Bundesamt kann im Einzelfall den Behörden des Bundes, der Kantone und
 
-Gemeinden jene Personendaten bekanntgeben, die sie für die Erfüllung ihrer gesetzlichen Aufgaben benötigen. Das Bundesamt leitet Anfragen von ausländischen
+Gemeinden jene Personendaten bekannt geben, die sie für die Erfüllung ihrer gesetzlichen Aufgaben benötigen. Das Bundesamt leitet Anfragen von ausländischen
 Behörden sowie von privaten Personen und Organisationen an die betroffene Person
 zur allfälligen Beantwortung weiter. Dabei wird diese darauf aufmerksam gemacht,
 dass keine Pflicht zur Beantwortung der Anfrage besteht und dass das Bundesamt
@@ -482,7 +488,7 @@ die gewünschte Auskunft nicht erteilen wird; Absatz 2 bleibt vorbehalten.
 2 Es kann ausnahmsweise Personendaten, namentlich Adresse und Art der fremden-
 
 polizeilichen Bewilligung eines Ausländers oder einer Ausländerin, ausländischen
-Behörden oder privaten Personen und Organisationen bekanntgeben, wenn der
+Behörden oder privaten Personen und Organisationen bekannt geben, wenn der
 Empfänger glaubhaft macht, dass die betroffene Person die Auskunft verweigert hat,
 um ihm die Durchsetzung von Rechtsansprüchen oder die Wahrnehmung anderer
 schutzwürdiger Interessen zu verwehren; der betroffenen Person ist vorher wenn
@@ -564,26 +570,29 @@ schweizerischen Amtsstellen zur Durchführung von statistischen Auswertungen.
 
 3 Ausnahmsweise können diesen Stellen im Einvernehmen mit dem Eidgenössischen
 
-Datenschutzbeauftragten auch nicht anonymisierte Personendaten bekanntgegeben
+Datenschutzbeauftragten auch nicht anonymisierte Personendaten bekannt gegeben
 werden. In einem solchen Falle ist der Schutz der Persönlichkeit durch Auflagen zu
 gewährleisten und namentlich festzulegen:
-a.
+
 39
 40
 
 8
 
-wie die Personendaten verwendet werden dürfen;
 SR 235.1
 SR 235.1
 
 Zentrales Ausländerregister
 
-142.215
+a.
+
+wie die Personendaten verwendet werden dürfen;
 
 b.
 
 wer Einsicht in die Personendaten nehmen darf;
+
+142.215
 
 c.
 
@@ -598,7 +607,7 @@ Art. 12
 
 Beschränkungen der Bekanntgabe
 
-Das Bundesamt darf Personendaten über einen anerkannten Flüchtling an ausländische Behörden oder privaten Personen und Organisationen nur bekanntgegeben,
+Das Bundesamt darf Personendaten über einen anerkannten Flüchtling an ausländische Behörden oder privaten Personen und Organisationen nur bekannt gegeben,
 wenn eine Beeinträchtigung seiner schützenswerten Interessen ausgeschlossen ist.
 
 4. Abschnitt:
@@ -607,7 +616,7 @@ Art. 13
 1 Die Fremdenpolizeibehörden der Kantone, die Amtsstellen, die für die Gemeinden
 
 die Kontrolle der Ausländer und Ausländerinnen führen, sowie alle anderen Amtsstellen, die in Verfahren nach dem ANAG Personendaten über Ausländer und Ausländerinnen erheben oder verwenden, dürfen diese Personendaten anderen Behörden
-nur bekanntgeben, wenn das Amtsgeheimnis und die kantonalen und kommunalen
+nur bekannt geben, wenn das Amtsgeheimnis und die kantonalen und kommunalen
 Vorschriften über den Datenschutz es zulassen und keine schutzwürdigen Interessen
 des Ausländers oder der Ausländerin beeinträchtigt werden.
 2 Soweit keine kantonalen Datenschutzvorschriften bestehen, gelten für die Bekannt-
@@ -629,11 +638,6 @@ Art. 14
 1 Das Bundesamt erstellt, soweit es zur Erfüllung der Aufgaben nach dem ANAG
 
 erforderlich ist, in Zusammenarbeit mit dem Bundesamt für Statistik periodische
-Statistiken über Ausländer und Ausländerinnen und im Besonderen über abgelehnte
-Gesuche um Visumerteilung.41
-41
-
-Fassung gemäss Ziff. I der V vom 17. Febr. 1999 (AS 1999 1240).
 
 9
 
@@ -641,6 +645,8 @@ Fassung gemäss Ziff. I der V vom 17. Febr. 1999 (AS 1999 1240).
 
 Bürgerrecht. Niederlassung. Aufenthalt
 
+Statistiken über Ausländer und Ausländerinnen und im Besonderen über abgelehnte
+Gesuche um Visumerteilung.41
 2 Es gibt den Behörden des Bundes, der Kantone und Gemeinden die Statistiken ab,
 
 die sie für die Erfüllung ihrer Aufgaben nach dem ANAG benötigen.
@@ -652,8 +658,6 @@ zur Verfügung stellen.
 
 tische Auswertungen vornehmen.
 5 Die Statistiken dürfen keine Rückschlüsse auf die Betroffenen zulassen.
-
-mmkjioopopopbggtzztrttzt
 
 6. Abschnitt: Kontrollen
 Art. 15
@@ -687,19 +691,22 @@ schützen.
 3 Die Personendaten und Programme des ZAR müssen nach einer Zerstörung, Ent-
 
 wendung oder einem Verlust mittels separat gesicherter Kopien wiederhergestellt
-werden können. Es ist dafür zu sorgen, dass das Register nach einem Ausfall der
-Anlagen in zweckmässiger Weise weitergeführt werden kann.
+
+41
 42
 
 10
 
+Fassung gemäss Ziff. I der V vom 17. Febr. 1999 (AS 1999 1240).
 Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
 
 Zentrales Ausländerregister
 
-Art. 17
-
 142.215
+
+werden können. Es ist dafür zu sorgen, dass das Register nach einem Ausfall der
+Anlagen in zweckmässiger Weise weitergeführt werden kann.
+Art. 17
 
 Datenschutzberatung
 
@@ -730,12 +737,11 @@ ZAR zu löschen.
 
 dieser bekannt ist; spätestens einen Monat nach Erhalt der Meldung über die Adoption müssen alle Daten über das Pflegekind und die Pflegeeltern im ZAR gelöscht
 werden.44
-4 Die nach Artikel 5 Absatz 1 Buchstabe b vom Bundesamt für Flüchtlinge gemel-
+4 Die zur Ausstellung von Ausweisen über Asylsuchende, vorläufig aufgenommene
 
-deten Personendaten zur Ausstellung von Ausweisen über Asylsuchende, vorläufig
-aufgenommene Ausländer und Ausländerinnen und Schutzbedürftige dürfen den
-ZAR-Benutzern nur für diesen Zweck und für die Erhebung der damit verbundenen
-Gebühren zugänglich gemacht werden.45
+Ausländer und Ausländerinnen und Schutzbedürftige gemeldeten Personendaten
+dürfen den ZAR-Benutzern nur für diesen Zweck und für die Erhebung der damit
+verbundenen Gebühren zugänglich gemacht werden.45
 5 Sämtliche zur Löschung bestimmten Daten werden dem Bundesarchiv nach dem
 
 Archivierungsgesetz vom 26. Juni 199846 zur Archivierung angeboten. Die vom
@@ -749,8 +755,8 @@ Bundesarchiv als nicht archivwürdig bezeichneten Daten werden vernichtet.47
 
 Eingefügt durch Ziff. I der V vom 17. Febr. 1999 (AS 1999 1240).
 Eingefügt durch Ziff. I der V vom 4. Dez. 1995 (AS 1996 194).
-Eingefügt durch Ziff. I der V vom 4. Dez. 1995 (AS 1996 194). Fassung gemäss Ziff. I
-der V vom 17. Febr. 1999 (AS 1999 1240).
+Eingefügt durch Ziff. I der V vom 4. Dez. 1995 (AS 1996 194). Fassung gemäss Anhang
+Ziff. 4 der V vom 3. Nov. 2004, in Kraft seit 1. Jan. 2005 (AS 2004 4813).
 SR 152.1
 Eingefügt durch Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. Jan. 2002
 (AS 2001 3184).
@@ -780,7 +786,7 @@ besondere Auswertungen nach den Artikeln 11 und 14 Absatz 4 für kantonale und k
 3 Es kann die Gebühr ausnahmsweise ermässigen oder ganz darauf verzichten. Es
 regelt die Einzelheiten in einer Weisung.49
 4 Die allgemeinen Bestimmungen der Gebührenverordnung ANAG vom 20. Mai
-199750 sind anwendbar.51
+198750 sind anwendbar.51
 
 9. Abschnitt: Kostenteilung und technische Anforderungen
 Art. 21
@@ -838,7 +844,7 @@ Diese Verordnung tritt am 1. Januar 1995 in Kraft.
 Bürgerrecht. Niederlassung. Aufenthalt
 
 Anhang53
-(Art. 3 Abs. 3)
+(Ziff. II /4 und 13)
 
 Zeichenerklärung
 Zugriffsstufen:
@@ -847,6 +853,7 @@ A1:
 A2:
 A3:
 A4:
+A5
 B:
 B1:
 B2:
@@ -864,12 +871,12 @@ Anfragen beschränkt auf Visumverfahren
 Anfragen beschränkt auf Personen mit fremdenpolizeilich geregelter
 Einreise und Anwesenheit sowie Personen im Zusammenhang mit
 Grenzkontrollrapporten und Visumverfahren
+Anfragen betreffend entsandte Arbeitnehmerinnen und Arbeitnehmer
 Bearbeiten
 Anfragen. Bearbeiten nur im Zusammenhang mit Grenzkontrollrapporten sowie Visumverfahren
 Anfragen. Bearbeiten beschränkt auf Personen mit Fernhaltemassnahmen
 Anfragen. Bearbeiten beschränkt auf Personendaten für den Ausdruck von Ausweisen betreffend die Asylbewerber/-bewerberinnen,
-die vorläufige Aufnahme, die Schutzbedürftige sowie im
-Zusammenhang mit asylrechtlichen Visumverfahren
+die vorläufige Aufnahme, die Schutzbedürftige sowie im Zusammenhang mit asylrechtlichen Visumverfahren
 Bearbeiten beschränkt auf Visumverfahren
 kein Zugriff
 
@@ -880,11 +887,9 @@ AV:
 BAP:
 – I:
 – II:
-– III:
-– IV:
+– III
+– IV
 BD/EJPD:
-BFF:
-BJ
 
 53
 54
@@ -902,37 +907,41 @@ Nationales Zentralbüro Interpol, Auskunftsstelle 24/24, Einsatzleitstelle BKP, 
 vermissten Personen, AFIS Services
 Sektion RIPOL
 Beschwerdedienst EJPD
-Bundesamt für Flüchtlinge
-Bundesamt für Justiz, Abteilung Internationale Rechtshilfe
 
-Fassung gemäss Ziff. II der V vom 17. Febr. 1999 (AS 1999 1240). Bereinigt gemäss
-Ziff. II der V vom 21. Nov. 2001, in Kraft seit 1. Jan. 2002 (AS 2001 3184).
-Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
+Fassung gemäss Anhang Ziff. 4 der V vom 3. Nov. 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 4813).
+Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dezember 1997.
 
 Zentrales Ausländerregister
 
-EDA:
-FREPO:
-GREPO:
-IMES:
+BFM:
 – I:
 – II:
 – III:
+– IV:
+BJ
+EDA:
+FREPO:
+GREPO:
+KOM:
 KAPO:
 KGA:
 ZAS/SAK:
 
 142.215
 
+Bundesamt für Migration
+Zentrales Ausländerregister
+Sachbearbeiter Ausländerbereich
+Registratur
+Sachbearbeiter Asylbereich
+Bundesamt für Justiz, Abteilung Internationale Rechtshilfe
 Eidgenössisches Departement für auswärtige Angelegenheiten,
 Staatssekretariat und politische Direktion
 kantonale, regionale und kommunale Fremdenpolizeibehörden,
 Fremdenpolizeibehörde des Fürstentum Liechtensteins
 Grenzkontrollorgane des Bundes und der Kantone
-Bundesamt für Zuwanderung, Integration und Auswanderung
-Zentrales Ausländerregister
-Sachbearbeiter
-Registratur
+tripartite Kommissionen
 kantonale und kommunale Polizeikommandos
 kantonale und kommunale Arbeitsämter
 Zentrale Ausgleichsstelle und Schweizerische Ausgleichskasse
@@ -948,6 +957,26 @@ A
 A
 B
 A
+
+A
+A
+B
+A
+A
+
+B
+B
+B
+B
+B
+B
+B
+A
+
+B
+
+B
+
 B
 B
 B
@@ -957,11 +986,14 @@ B
 B
 B
 
-A
-A
 B
-A
+
 B
+
+B
+
+B
+
 B
 B
 B
@@ -970,66 +1002,113 @@ B
 B
 B
 
-B
-B
-B
-B
-B
+A
 
-B
-B
-B
-B
-B
+A
 
-B
-B
+A
+A
+A
 A
 B
 B
-
-A
+B
 
 III
 
+B2
+
+B2
+B2
+B2
+B2
+B2
 A
+A
+
+A
+A
+A
+A
+B3
+A
+
+IV
+
+B
+
+B
+
+B
+B
+B
+B
+B
+B
+B
+B
+
+A
+A
+A
+A
+B
+A
+B
+
+*
 
 II
 
 I
 
+B
+
+B
+
+B
+B
+B
+B
+B
+B
+B
+B
+
+A
+A
+B
+A
+B
+
+A
+
+KGA
+
+FREPO
+
 *
 
-A
-A
-A
-A
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
+*
 
 *
 
-IMES
-
 *
+
+BFM-Partner
+
+BFM
 
 EVA-Anschluss und EVA-Daten
 
 1. Personalien
 ZAR-Nummer
-BFF-Personennummer
+AUPER-Personennummer
 Ersterfassungsdatum
 Personenstatus (Code)
 Alias-Name (Code)
 AHV-Nummer
+ausl. Sozialversicherungsnummer
 Name, Vorname
 *
 Geburtsdatum
@@ -1042,15 +1121,13 @@ Staatsangehörigkeit
 *
 Herkunftsland
 Herkunftsort
+Aufenthaltsstatus im
+Entsendestaat
 Staatsangehörigkeit
 *
 Ehegatte
 Geburtsort
 *
-In der Schweiz geboren
-gestorben am
-Ehegatte Schweizer/in
-Ausländerausweis der Eltern
 
 ZAR-Datenfelder
 
@@ -1058,88 +1135,33 @@ Zentrales Ausländerregister ZAR
 
 Bürgerrecht. Niederlassung. Aufenthalt
 
-B
-B
-B
-B
-B
-
-A
-A
-A
-A
-B
-A
-B
-B
-B
-B
-B
-B
-B
-B
-
-*
-
-B
-B
-A
-B
-B
-
-A
-A
-B
-A
-B
-B
-B
-B
-B
-B
-B
-B
-
-A
-
-KGA
-
-IMES-Partner
-FREPO
+B1
 
 B1
-A4
-A
-A4
 
+B1
+B1
+B1
+B1
 B1
 
 A
 A
 B1
 A4
-B1
-B1
-B1
-B1
-B1
 
 A
 
 *
 
-GREP
-O
-
-A4
-
-A4
+GREPO
 
 A4
 A4
 A4
 A4
 A4
+
 A4
 A4
 A4
@@ -1149,59 +1171,28 @@ A4
 KAPO
 
 B3
-A1
-A
-A1
 
+B3
+
+B3
+B3
+B3
+B3
 B3
 
 A
 A
 B2
 A1
-B3
-B3
-B3
-B3
-B3
 
 A
 
-Bern
-
-B2
+A
 A
 A
 A
 A
 
-A
-A
-A
-A
-B3
-A
-B2
-B2
-B2
-B2
-B2
-A
-A
-
-*
-
-ABD BFF
-
-A
-A
-A
-
-A
-A
-A
-A
-A
 A
 A
 A
@@ -1211,17 +1202,15 @@ A
 
 I
 
-BAP
+ABD BAP
+Bern
 
 A
 A
 A
+A
+A
 
-A
-A
-A
-A
-A
 A
 A
 A
@@ -1234,12 +1223,9 @@ II
 A
 A
 A
+A
+A
 
-A
-A
-A
-A
-A
 A
 A
 A
@@ -1248,8 +1234,6 @@ A
 A
 
 III
-
-A
 
 A
 
@@ -1267,6 +1251,12 @@ A
 IV
 
 A
+
+A
+
+A
+A
+A
 A
 A
 A
@@ -1276,32 +1266,16 @@ A
 A
 A
 A
-A
-A
-A
-A
-A
-A
-A
-A
 
 A
-
-EJPD
 
 BD/
+EJPD
 
-A
-A
-A
-A
 A
 
 A
-A
-A
-A
-A
+
 A
 A
 A
@@ -1311,15 +1285,15 @@ A
 A
 
 A
+A
+A
+A
 
-SAK
+A
 
 ZAS/
-
-B4
-A3
-
-B4
+SAK
+*
 
 B4
 B4
@@ -1327,100 +1301,73 @@ B4
 B4
 B4
 
-A3
-A3
-A3
+B4 B4
 
-A3
+B4 B4
+
+B4
+B4
+B4
+B4
+B4
+
+A3 A3
+A3 A3
+A3 A3
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+
+A
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+
+EDA ARK BJ
+
+A3 A3
 
 *
 
 AV
 
-B4
-A3
+A5
 
-B4
+A5
+A5
+A5
+A5
+A5
+A5
 
-B4
-B4
-B4
-B4
-B4
+A5
 
-A3
-A3
-A3
+A5
+A5
+A5
 
-A3
+A5
 
-*
-
-EDA
-
-A
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-
-A
-
-ARK
-
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-
-BJ
+KOM
 
 142.215
-
-B
-B
-B
-A
-A
-
-*
-
-*
-*
-*
-*
-*
-
-2. Adressen
-Inlandadresse
-Wohngemeinde
-Auslandadresse
-Zustelladresse
-Adresse gültig ab
-
-3. Reisedokumente
-Art des Ausweispapiers
-Ausstellende Behörde
-Ausstelldatum
-Gültigkeitsdauer
-Nummer
 
 17
 
@@ -1430,14 +1377,9 @@ A
 
 B
 
-EVA-Anschluss und EVA-Daten
+A
 
 B
-B
-B
-B
-B
-
 B
 B
 
@@ -1446,32 +1388,144 @@ B
 
 B
 B
-B
-B
-B
 
 B
-B
-B
-
 B
 B
 A
+A
+B
+
+B
+B
+B
+B
+B
+B
+A
+
+B
+B
+B
+B
+B
+B
+B
+
+B
+B
+B
+
+A
+
+B
+B
+
+B
+A
+B
+B
+B
+B
+
+III
+
+B3
+B3
+B2
+B3
+B3
+
+A
+
+A
+A
+
+A
+A
+A
+A
+A
+B3
+A
+
+IV
+
+B
+B
+B
+B
+B
+B
+
+A
+
+B
+B
+
+B
+B
+B
+B
+B
+B
+B
+
+*
 
 II
 
 I
 
 B
+
 B
 B
+B
+
+A
+A
+
+B
+A
+B
+B
+B
+B
+B
+
+KGA
+
+BFM-Partner
+*
+
+FREPO
 
 *
 
-IMES
+*
+
+BFM
 
 *
 
+EVA-Anschluss und EVA-Daten
+
+2. Adressen
+Inlandadresse
+Wohngemeinde
+Auslandadresse
+*
+Zustelladresse
+Adresse gültig ab
+Inländische oder ausländische
+Kontaktadresse entsandter
+Arbeitnehmer
+
+In der Schweiz geboren
+gestorben am
+Ehegatte Schweizer/in
+Ausländerausweis der Eltern
 Elternteil Schweizer/in
 Name, Vorname der Eltern
 Name, Vorname, Geburtsdatum der Kinder
@@ -1484,80 +1538,6 @@ ZAR-Datenfelder
 
 Zentrales Ausländerregister
 
-A
-A
-A
-A
-A
-
-B
-B
-B
-
-A
-
-B
-B
-
-B
-B
-
-III
-
-*
-
-B
-B
-B
-B
-B
-
-B
-B
-B
-B
-B
-
-A
-
-B
-B
-
-B
-B
-B
-
-*
-
-FREPO
-
-B
-B
-B
-B
-B
-
-B
-B
-B
-
-A
-A
-
-B
-B
-B
-
-KGA
-
-IMES-Partner
-
-B1
-B1
-B1
-B1
-B1
-
 B1
 B1
 B1
@@ -1566,35 +1546,30 @@ A
 
 A4
 B1
+A4
+
+A4
+A
 A4
 
 *
 
-GREP
-O
-
-A4
-A4
-A4
-A4
-A4
+GREPO
 
 A4
 A4
 A4
 
 A
+
+A4
+
+A4
 
 A4
 
 KAPO
 
-B3
-B3
-B3
-B3
-B3
-
 B2
 B2
 B3
@@ -1605,61 +1580,36 @@ A1
 B2
 
 A1
-A1
-A1
-A1
+A
 A1
 
-B3
-B3
-B2
-B3
-B3
+A
+A
+A
+
+A
 
 A
 
 A
 A
-
-A
-B3
 A
 
-*
+I
 
-ABD BFF
+ABD BAP
 Bern
 
 A
 A
 A
-A
-A
-
-A
-A
-A
 
 A
 
 A
 
-I
-
-BAP
-
 A
 A
-A
-A
-A
-
-A
-A
-A
-
-A
-
 A
 
 II
@@ -1667,15 +1617,13 @@ II
 A
 A
 A
+
 A
+
 A
 
 A
 A
-A
-
-A
-
 A
 
 III
@@ -1688,109 +1636,92 @@ A
 
 A2
 
+A
+
 IV
 
+A
+A
+A
+
+A
+
+A
+A
+
+A
+A
+A
+A
+A
+A
+
 BD/
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-
-A
-
-A
-A
-
-A
-A
-
 EJPD
 
+A
+A
+A
+
+A
+A
+
+A
+A
+A
+A
+A
+A
+
 ZAS/
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-
-A
-A
-
 SAK
+*
 
-B4
-B4
-B4
-B4
-B4
+B4 B4
+B4 B4
+B4 B4
 
-B4
-B4
-B4
+B4 A
 
-B4
+B4 B4
 
-B4
+A
+A
+A
+
+A
+
+A
+A
+A
+
+A
+
+A
+
+A
+A
+A
+
+EDA ARK BJ
+
+A3 A3
 
 *
 
 AV
 
-B4
-B4
-B4
-B4
-B4
+A5
 
-B4
-B4
-B4
-
-A
-
-B4
-
-*
-
-EDA
-
-A
-A
-A
-
-ARK
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-
-A
-
-A
-
-BJ
+KOM
 
 142.215
+
+*
+*
+*
+*
+*
 
 18
 
@@ -1814,6 +1745,70 @@ B
 B
 
 B
+
+B
+
+B
+B
+B
+
+B
+
+B
+B
+B
+B
+B
+
+B
+B
+
+B
+B
+B
+B
+B
+
+A
+
+A
+A
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+A
+A
+A
+A
+
+III
+
+B3
+
+A
+
+A
+B2
+
+A1
+A1
+A1
+A1
+A1
+
+IV
+
+B
+
+B
 B
 B
 
@@ -1825,26 +1820,48 @@ B
 
 B
 B
-B
-
-B
-
-B
 
 B
 B
 B
-
-II
-
-I
-
 B
 B
 
 *
 
-IMES
+II
+
+I
+
+A
+
+A
+
+A
+
+A
+
+B
+A
+
+B
+B
+B
+B
+B
+
+KGA
+
+BFM-Partner
+*
+
+FREPO
+
+*
+
+*
+
+BFM
 
 *
 
@@ -1858,8 +1875,8 @@ Einreiseentscheid gültig
 von/bis
 Voraussichtliche
 Aufenthaltsdauer
-*
 Anzahl mitreisende
+*
 Angehörige
 Beruf
 *
@@ -1871,91 +1888,18 @@ Aufenthaltsdauer
 Art der Deckung der
 *
 Aufenthaltskosten
-Gastgeber/Geschäftspartner
-(Name, Adresse)
-Garantieerklärung ja/nein *
-Garantin (Name/Adresse) *
+
+3. Reisedokumente
+Art des Ausweispapiers
+Ausstellende Behörde
 Ausstelldatum
-*
-Garantieerklärung
+Gültigkeitsdauer
+Nummer
 
 ZAR-Datenfelder
 
 Bürgerrecht. Niederlassung. Aufenthalt
 
-A
-A
-A
-
-A
-
-A
-
-A
-A
-A
-
-A
-
-A
-
-A
-
-A
-
-III
-
-*
-
-B
-B
-B
-
-B
-
-B
-
-B
-B
-B
-
-B
-
-B
-
-B
-
-B
-B
-
-*
-
-FREPO
-
-A
-A
-
-A
-
-A
-
-A
-
-A
-
-B
-A
-
-KGA
-
-IMES-Partner
-
-A4
-B1
-B1
-
-B1
-
 B1
 
 B1
@@ -1969,24 +1913,31 @@ B1
 A4
 
 A4
+B1
+
+B1
+B1
+B1
+B1
 B1
 
 *
 
-GREP
-O
+GREPO
 
 A4
 
 A4
 
+A4
+
+A4
+A4
+A4
+A4
 A4
 
 KAPO
-
-B3
-B3
-B3
 
 B3
 
@@ -2001,35 +1952,30 @@ A1
 B3
 
 B3
-
+B3
+B3
+B3
 B3
 
+A4
+A4
+
+A4
+
+A4
+
+A4
+
 A
-
 A
-B2
-
-*
-
-ABD BFF
-Bern
-
-A4
-
-A4
-A4
-
-A4
-
-A4
-
-A4
+A
+A
+A
 
 I
 
-BAP
-
-A4
+ABD BAP
+Bern
 
 A4
 A4
@@ -2039,6 +1985,12 @@ A4
 A
 
 A4
+
+A
+A
+A
+A
+A
 
 II
 
@@ -2050,102 +2002,106 @@ A4
 
 A4
 
+A
+A
+A
+A
+A
+
 III
 
 A2
 
 IV
 
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+A
+A
+A
+A
+
 BD/
-
-A
-
-A
-
-A
-
-A
-
-A
-
 EJPD
 
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+A
+A
+A
+A
+
 ZAS/
-
-A
-
-A
-
-A
-
-A
-
-A
-
 SAK
 
-A3
 B4
 B4
-
-B4
-
-B4
-
 B4
 B4
 B4
 
-B4
+*
+
+B4 B4
+
+B4 B4
+B4 B4
+B4 B4
+
+B4 B4
+
+B4 B4
+
+A3 A3
+
+A4
+A4
+
+A4
+
+A4
+
+A4
+
+A
+A
+A
+A
+A
+
+EDA ARK BJ
+
+B4 B4
 
 B4
-
-A3
-
+B4
+B4
+B4
 B4
 
 *
 
 AV
 
-A3
-B4
-B4
-
-B4
-
-B4
-
-B4
-B4
-B4
-
-B4
-
-B4
-
-A3
-
-B4
-
-*
-
-EDA
-
-ARK
-
-A4
-
-A4
-A4
-
-A4
-
-A4
-
-A4
-
-BJ
+KOM
 
 142.215
 
@@ -2156,23 +2112,7 @@ BJ
 B
 
 B
-A
 B
-B
-B
-B
-B
-
-B
-B
-B
-B
-A
-B
-B
-
-B
-
 B
 
 B
@@ -2191,31 +2131,156 @@ B
 B
 A
 B
-B
 
 B
 
 B
 
 B
+B
+B
+
+B
+
+B
+A
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+A
+B
+
+B
+
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+
+A
+
+A
+A
+A
+
+A
+
+III
+
+B3
+
+B3
+
+IV
+
+B
+
+B
+B
+B
+B
+A
+B
+B1
+
+B1
+B1
+B1
+B1
+A4
+B1
+
+B1
+B1
+B1
+B1
+B1
+
+B
+B
+B
+B
+B
+
+B1
+
+A4
+B1
+B1
+
+B1
+
+A
+A
+
+B1
+
+*
+
+GREPO
+
+B
+
+B
+
+B
+B
+B
+
+B
+
+*
 
 II
 
 I
 
-B
+KGA
+
+BFM-Partner
+*
+
+FREPO
 
 *
 
-IMES
+*
+
+BFM
 
 *
 
 EVA-Anschluss und EVA-Daten
 
+Gastgeber/Geschäftspartner
+(Name, Adresse)
+Garantieerklärung ja/nein *
+Garantin (Name/Adresse) *
+Ausstelldatum
+*
+Garantieerklärung
 Personalien und Beruf von *
-Familienangehörigen (nur
-bei Familienvisum)
+Familienangehörigen
+(nur bei Familienvisum)
 Ausländerkategorie Ehegatte
 Stellungnahme
 *
@@ -2226,8 +2291,8 @@ Zielstaat
 Zielstaat-Visum gültig bis *
 Flugscheinnummer
 *
-*
 Temporäre
+*
 Übersteuerungsmitteilung
 Visumart
 *
@@ -2238,118 +2303,19 @@ Visumzweck
 *
 Visumnummer
 *
-Zusatzangaben zum Visum *
+Zusatzangaben zum
+*
+Visum
 Anzahl der max.
 *
 Aufenthaltstage
-Gültigkeitsdauer des
-*
-Visums
-Anzahl bewilligte Einrei*
-sen
-Visummeldung
-*
 
 ZAR-Datenfelder
 
 Zentrales Ausländerregister
 
-A
-
-A
-
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-A
-
-III
-
-*
-
-B
-
-B
-
-B
-
-B
-B
-B
-B
-A
-B
-B
-
-B1
-
-B1
-
-B1
-
-B1
-B1
-B1
-B1
-A4
-B1
-B1
-
-B1
-B1
-B1
-B1
-B1
-
-B
-B
-B
-B
-B
-
-B1
-
-*
-
-GREP
-O
-
-B1
-
-A
-
-KGA
-
-B
-
-B
-
-*
-
-FREPO
-
-IMES-Partner
-
 A4
 
-A4
-
-A4
 A4
 A4
 A4
@@ -2364,15 +2330,10 @@ KAPO
 B3
 
 B3
-
-B3
-
-B3
 B3
 B3
 B3
 A3
-B3
 B3
 
 A
@@ -2383,17 +2344,11 @@ B3
 B3
 
 B3
+
+B3
+B3
 B3
 
-*
-
-ABD BFF
-Bern
-
-A4
-
-A4
-
 A4
 
 A4
@@ -2402,35 +2357,31 @@ A4
 A4
 A4
 A4
+
 A4
 
 A4
 
 I
 
-BAP
+ABD BAP
+Bern
 
 A4
 
 A4
+A4
+A4
+A4
+A4
+A4
 
-A4
-
-A4
-A4
-A4
-A4
-A4
-A4
 A4
 
 II
 
 A4
 
-A4
-
-A4
 A4
 A4
 A4
@@ -2444,30 +2395,17 @@ III
 
 IV
 
+A
+A
+
+A
+
 BD/
-
-A
-
-A
-
-A
-A
-
-A
-
 EJPD
 
 ZAS/
-
-A
-
 SAK
-
-B4
-
-B4
-
-B4
+*
 
 B4
 B4
@@ -2475,82 +2413,162 @@ B4
 B4
 A3
 B4
-B4
+B4 B4
 
 B4
 B4
 B4
 B4
+A3
 B4
 
-B4
+B4 B4
+A3
+B4 B4
+B4 B4
+B4 B4
+B4 B4
+B4 B4
 
-B4
+B4 B4
+
+A3 A3
+B4 B4
+B4 B4
+
+A4
+
+A4
+A4
+A4
+A4
+A4
+A4
+
+A4
+
+A4
+
+EDA ARK BJ
+
+B4 B4
 
 *
 
 AV
 
-B4
-
-B4
-
-B4
-
-B4
-B4
-B4
-B4
-A3
-B4
-B4
-
-B4
-A3
-B4
-B4
-B4
-B4
-B4
-
-B4
-
-*
-
-EDA
-
-ARK
-
-A4
-
-A4
-
-A4
-
-A4
-A4
-A4
-A4
-A4
-A4
-A4
-
-A4
-
-BJ
+KOM
 
 142.215
-
-*
-*
-*
-*
-*
 
 20
 
 *
 
+EVA-Anschluss und EVA-Daten
+
+B
+B
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+B
+
+*
+*
+*
+*
+*
+*
+
+B
+
+A
+B
+B
+
+B
+
+*
+
+B
+
+A
+B
+B
+
+B
+
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+
+A
+
+III
+
+A1
+A
+
+A
+A
+A
+A1
+
+A
+B3
+A
+
+IV
+
+B
+B
+B
+B
+B
+B
+A
+
 A
 B
 B
@@ -2561,53 +2579,47 @@ B
 B
 B
 B
-B
 
 B
 
 B
-B
 
-A
-B
-B
-
-B
-B
-B
-B
-B
-B
-B
-
-B
-
-B
-B
-
-B
-B
-B
-B
-B
+*
 
 II
 
 I
 
+A
+A
 B
 B
 B
 B
+A
+
+A
 B
+A
+
+A
+
+KGA
+
+BFM-Partner
+*
+
+FREPO
 
 *
 
-IMES
+*
+
+BFM
 
 *
 
-EVA-Anschluss und EVA-Daten
+*
 
 5. Aufenthalt und Ausreise
 Art des Ausweises
@@ -2621,13 +2633,14 @@ Bewilligung gültig von/bis *
 Art der Zulassung (Code) *
 Aufenthaltszweck
 *
-IMES-Zustimmung (Art und
+BFM-Zustimmung (Art und
 Datum)
-Wohnortswechsel (Code und
-Datum)
-Aufenthaltsbedingungen
-Hinweis Vorentscheid
 
+Gültigkeitsdauer des
+Visums
+Anzahl bewilligte
+Einreisen
+Visummeldung
 Verweigerungsgrund
 Verweigerungsverfügung
 Annullierungsart
@@ -2638,81 +2651,6 @@ ZAR-Datenfelder
 
 Bürgerrecht. Niederlassung. Aufenthalt
 
-A
-A
-
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-A
-A
-
-III
-
-*
-
-B
-B
-
-B
-
-B
-B
-B
-B
-B
-B
-A
-
-A
-B
-B
-
-B
-B
-B
-B
-B
-
-*
-
-FREPO
-
-B
-B
-
-A
-
-A
-A
-B
-B
-B
-B
-A
-
-A
-B
-A
-
-KGA
-
-IMES-Partner
-
 A4
 A3
 A4
@@ -2721,15 +2659,19 @@ A4
 A4
 
 B1
+B1
 A4
 B1
 B1
+B1
+
+B1
+
 B1
 
 *
 
-GREP
-O
+GREPO
 
 A4
 
@@ -2740,12 +2682,14 @@ A4
 
 A4
 A4
+A4
+
+A4
+
 A4
 
 KAPO
 
-A
-
 B3
 B3
 B3
@@ -2758,27 +2702,54 @@ B3
 B3
 B3
 B3
-
-A
-A
-
-A
-
-A1
-A
-
-A
-A
-A
-A1
-
-A
 B3
+
+B3
+
+B3
+
 A
 
-*
+A
 
-ABD BFF
+A
+
+A
+
+A
+A
+A
+
+A4
+A4
+A4
+A4
+
+A4
+A4
+A4
+A4
+
+A
+A
+
+A4
+
+A4
+
+A4
+
+II
+
+A4
+
+A4
+
+A4
+
+I
+
+ABD BAP
 Bern
 
 A
@@ -2786,47 +2757,14 @@ A
 A
 
 A
-
-A
 A
 
 A4
 A4
 A4
-A4
-
-I
-
-BAP
-
-A
-
-A
-
-A
-
-A
-A
-A
 
 A4
-A4
-A4
-A4
 
-II
-
-A
-
-A
-
-A
-
-A
-A
-
-A4
-A4
 A4
 
 III
@@ -2836,108 +2774,102 @@ A
 
 IV
 
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+
+A
+
+A
+
 BD/
-
-A
-A
-
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-
 EJPD
 
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+
+A
+
 ZAS/
-
-A
-A
-
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-
 SAK
-
-A3
-A3
-A3
+*
 
 B4
+B4
+B4
+B4
+B4
+B4
+
+A3 A3
+A3 A3
+A3 A3
+
+B4
+B4
 A3
 B4
 B4
 B4
+
+B4 B4
+
+A
+A
+A
+A
+
+A
+A
+
+A
+A
+A
+
+A
+
+A
+
+A
+A
+
+A4
+A4
+A4
+A4
+A4
+A4
+
+A4
+
+A4
+
+EDA ARK BJ
+
+B4 B4
 
 *
 
 AV
 
-A3
-A3
-A3
-
-B4
-B4
-B4
-B4
-B4
-
-*
-
-EDA
-
-A
-
-A
-A
-A
-A
-
-A
-A
-
-A
-A
-A
-
-ARK
-
-A
-
-A
-
-A
-
-A
-A
-
-A4
-A4
-A4
-A4
-A4
-
-BJ
+KOM
 
 142.215
 
@@ -2951,23 +2883,24 @@ Gültigkeitsdauer der
 Verfügung
 Kontingentsart
 Kontingentsnummer
-Kontingentsperiode
-Anzahl Kontingentseinheiten
-Eingangsdatum
-Gesuchsdatum
 
+Wohnortswechsel (Code und
+Datum)
+Aufenthaltsbedingungen
+Hinweis Vorentscheid
 Einbürgerungsart
 Einbürgerungsgemeinde
 Einbürgerungsdatum
 Annullierungsdatum der
 Verfügung
-Meldung Asylgesuch (Datum)
+Meldung Asylgesuch
+(Datum)
 Datum vorläufige Aufnahme
 Nummer des
 Aufnahmezentrums
 Hinweis auf Aktion
-Hinweis Einreiseentscheid gilt
-gleichzeitig als
+Hinweis Einreiseentscheid
+gilt gleichzeitig als
 Aufenthaltsbewilligung
 
 ZAR-Datenfelder
@@ -2980,10 +2913,6 @@ B
 
 A
 A
-B
-A
-B
-B
 
 B
 
@@ -2991,14 +2920,7 @@ B
 
 A
 A
-B
-A
-B
-B
-B
-B
 
-A
 A
 A
 
@@ -3006,20 +2928,21 @@ A
 
 A
 
-A
-A
-A
-A
+B3
+
 A
 A
 
 A
 
-B
+B3
+B3
 
-B
-B
-
+A
+A
+A
+A
+A
 A
 
 A
@@ -3028,66 +2951,98 @@ A
 A
 A
 A
+A
+A
+A
+
+A
+
+B3
+
+B
+B
+A
+A
+A
 B
 
-*
-
-FREPO
-
+B
+B
+B
 B
 B
 B
 
 A
+
+IV
+
 A
-A
-A
+
+B
+
+B
 
 III
 
+A
+A
+
+A
+
+B
+
+B
+B
+
+B
+B
+
+B
+
+B
+B
+A
+A
+A
+B
+
+B
+
 *
-
-A
-A
-B
-A
-A
-A
-
-B
-
-B
-
-A
-A
-A
-B
-
-KGA
-
-IMES-Partner
-
-A
-A
-A
-
-A
-A
-A
-B
 
 II
 
 I
 
+A
+A
+
+B
+
+B
+
 B
 B
+A
+A
+A
 B
-B
+
+A
+
+KGA
+
+BFM-Partner
+*
+
+FREPO
 
 *
 
-IMES
+*
+
+BFM
 
 *
 
@@ -3095,8 +3050,7 @@ A4
 
 *
 
-GREP
-O
+GREPO
 
 A4
 
@@ -3107,31 +3061,24 @@ A1
 A
 A
 
-B3
-
-B3
-B3
-B3
-
-A
-A
-A
 A
 
-*
-
-ABD BFF
-Bern
+A
 
 A
 
 I
 
-BAP
+ABD BAP
+Bern
+
+A
 
 A
 
 II
+
+A
 
 A
 
@@ -3142,51 +3089,54 @@ A
 
 IV
 
+A
+A
+
+A
+
+A
+
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+
 BD/
-
-A
-A
-
-A
-A
-A
-
-A
-
-A
-
-A
-
-A
-A
-A
-A
-
 EJPD
 
+A
+A
+A
+A
+A
+A
+
+A
+
 ZAS/
-
-A
-A
-A
-A
-
 SAK
 *
 
 AV
-
 *
 
-EDA
+A
 
 A
 
-ARK
+A
 
 A
 
-BJ
+EDA ARK BJ
+
+KOM
 
 142.215
 
@@ -3195,23 +3145,16 @@ BJ
 A
 B
 B
-B
-B
-B
-B
 
 8. Betriebe
 Bur-Nr.
 Firmenname
 Adresse
-Agglomeration
-Erwerbsgruppe
-Arbeitsgemeinde
-BFS-gemeldet
 
 A
 B
 B
+
 B
 B
 B
@@ -3220,9 +3163,6 @@ A
 B
 B
 B
-
-B
-B
 B
 
 B
@@ -3246,16 +3186,125 @@ B
 B
 
 B
+A
+B
+B
+B
+
+B
+A
+B
+B
+B
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+B
+B
+B
+
+B
+
+B
+B
+B
+
+A
+
+III
+
+A
+B3
+B3
+
+A
+B3
+A
+
+B3
+B3
+B3
+
+IV
+
+A
+B
+B
+
+B
+B
+B
+B
+
+B
+B
+B
+
+A
+A
+A
+
+A
+
+A
+A
+A
+A
+A
+
+*
 
 II
 
 I
 
+A
 B
+B
+
+B
+B
+B
+B
+
+B
+B
+B
+
+A
+A
+A
+
+A
+
+B
+A
+A
+A
+A
+
+KGA
+
+BFM-Partner
+*
+
+FREPO
 
 *
 
-IMES
+*
+
+BFM
 
 *
 
@@ -3267,7 +3316,12 @@ Erwerbstätigkeit
 Arbeitsland
 Nebenerwerb
 Arbeitsstunden pro Woche
+Einsatzort (PLZ)
 
+Kontingentsperiode
+Anzahl Kontingentseinheiten
+Eingangsdatum
+Gesuchsdatum
 Artikel (nachgesucht/
 bewilligt)
 Anzahl Monate
@@ -3280,90 +3334,6 @@ ZAR-Datenfelder
 
 Bürgerrecht. Niederlassung. Aufenthalt
 
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-
-B
-B
-B
-
-B
-
-B
-
-III
-
-*
-
-A
-B
-B
-B
-B
-B
-A
-
-B
-B
-B
-
-B
-B
-B
-
-A
-A
-A
-
-A
-
-A
-
-*
-
-FREPO
-
-A
-B
-B
-B
-B
-B
-A
-
-B
-B
-B
-
-B
-B
-B
-
-A
-A
-A
-
-A
-
-A
-
-KGA
-
-IMES-Partner
-
 A4
 A4
 
@@ -3371,8 +3341,7 @@ B1
 
 *
 
-GREP
-O
+GREPO
 
 A4
 A4
@@ -3387,34 +3356,14 @@ A1
 B2
 
 A
-B3
-B3
-B3
-B3
-B3
-A
-
-A
-B3
-A
-
-B3
-B3
-B3
-
-*
-
-ABD BFF
-Bern
-
-A
 A
 
 A
 
 I
 
-BAP
+ABD BAP
+Bern
 
 A
 A
@@ -3434,87 +3383,84 @@ A2
 
 IV
 
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+A
+
+A
+A
+A
+
+A
+
 BD/
-
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-
-A
-
-A
-
 EJPD
 
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
 ZAS/
-
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-
 SAK
+*
 
-B4
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+
+A
+A
+
+A
+
+EDA ARK BJ
+
+B4 B4
 
 *
 
 AV
 
-B4
+A5
+A5
+A5
 
-*
+A5
 
-EDA
+A5
+A5
+A5
 
-A
-
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-
-ARK
-
-A
-A
-
-A
-
-BJ
+KOM
 
 142.215
 
@@ -3534,15 +3480,17 @@ Ausreisefrist erstreckt bis
 Ausreisedatum
 Erstreckungsdatum
 Suspension von/bis
-Bemerkung gemäss
-Verfügung
 
+Agglomeration
+Erwerbsgruppe
+Arbeitsgemeinde
+BFS-gemeldet
 Letzte Mutation
 (Benutzer/Datum)
 Land (Code)
 Unternehmungssammelnummer
-Höchstzahl TänzerInnen pro
-Betrieb
+Höchstzahl TänzerInnen
+pro Betrieb
 
 ZAR-Datenfelder
 
@@ -3564,7 +3512,6 @@ B
 B
 B
 B
-B
 
 B
 B
@@ -3573,6 +3520,80 @@ B
 B
 
 B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+
+B
+B
+B
+A
+A
+
+B
+B
+B
+B
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+B
+
+A
+A
+
+A
+A
+A
+A
+A
+
+III
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+B3
+B3
+
+B3
+B3
+B3
+A
+A
+
+IV
+
 B
 B
 B
@@ -3587,70 +3608,23 @@ B
 B
 
 A
+
+B
+B
+
+B
+B
+B
+A
+A
+
+*
 
 II
 
 I
 
 A
-
-*
-
-IMES
-
-*
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-B
-
-A
-A
-
-A
-
-III
-
-*
-
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-
-A
-
-B
-B
-
-A
-
-*
-
-FREPO
-
-A
 A
 
 A
@@ -3658,13 +3632,27 @@ A
 B
 B
 
+B
+B
+B
+A
 A
 
 KGA
 
-IMES-Partner
+BFM-Partner
+*
 
-B2
+FREPO
+
+*
+
+*
+
+BFM
+
+*
+
 B2
 B2
 B2
@@ -3680,8 +3668,7 @@ B2
 
 *
 
-GREP
-O
+GREPO
 
 KAPO
 
@@ -3697,31 +3684,6 @@ B2
 B2
 B2
 B2
-B2
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-B3
-B3
-
-A
-
-*
-
-ABD BFF
-Bern
 
 A
 A
@@ -3742,7 +3704,8 @@ A
 
 I
 
-BAP
+ABD BAP
+Bern
 
 A
 A
@@ -3763,49 +3726,51 @@ A2
 
 IV
 
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+
+A
+A
+A
+A
+A
+
 BD/
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-
-A
-
 EJPD
 
+A
+A
+
+A
+A
+
+A
+A
+A
+A
+A
+
 ZAS/
-
-A
-A
-
-A
-A
-
-A
-
 SAK
 *
 
 AV
-
 *
 
-EDA
-
-ARK
+A
 
 A
 A
@@ -3815,7 +3780,18 @@ A
 
 A
 
-BJ
+EDA ARK BJ
+
+A5
+A5
+
+A5
+A5
+A5
+A5
+A5
+
+KOM
 
 142.215
 
@@ -3823,6 +3799,67 @@ BJ
 
 *
 
+*
+
+*
+
+*
+*
+
+A
+
+A
+
+B
+
+B
+
+A
+A
+A
+A
+
+B
+B
+B
+B
+
+A
+
+A
+A
+A
+A
+A
+A
+
+B
+B
+B
+B
+B
+B
+
+B
+
+A
+A
+
+B
+
+B
+B
+
+B
+
+A
+
+A
+
+A
+
+A
+A
 A
 A
 
@@ -3835,53 +3872,79 @@ A
 
 A
 A
+
+A
+
+III
+
+A
+
+A1
+
+A
+
+A1
+
+A
+A
+A
+
+A1
+A1
+
+A
+
+IV
+
+A
+
+A
+
+A
+
+A
+A
 A
 A
 
 A
-
+A
+A
+A
+A
 A
 
 A
-
-B
-B
-B
-B
-B
-B
-
-B
-B
-B
-B
+A
 
 B
 
-B
-
-B
+*
 
 II
 
 I
 
-B
-B
+KGA
+
+BFM-Partner
+*
+
+FREPO
 
 *
 
-IMES
+*
+
+BFM
 
 *
 
 EVA-Anschluss und EVA-Daten
 
 10. Grenzkontrollrapport
-*
 Grenzposten-Nummer
-Grenzposten*
-Bezeichnung/Beamter
+GrenzpostenBezeichnung/Beamter
 Grenzübertrittsort
 Ein-/Ausreise/Gelände
 Transportmittel
@@ -3893,99 +3956,47 @@ Sachverhalt
 interne Vermerke
 Fälschungsbeschreibung
 Datum/Zeit der
-*
 Rückweisung
 Polizeirapport erstellt
 (Ja/Nein)
 Rückweisungsgründe
-*
 (Code)
-Datum/Zeit der Übergabe an
-Polizei
+Datum/Zeit der Übergabe
+an Polizei
+
+Bemerkung gemäss
+Verfügung
 
 ZAR-Datenfelder
 
 Bürgerrecht. Niederlassung. Aufenthalt
 
-A
+B1
 
-A
+B1
 
-A
+B1
 
-A
-A
-A
-A
+B1
+B1
+B1
+B1
 
-A
-A
-A
-A
-A
-A
+B1
+B1
+B1
+B1
+B1
+B1
 
-A
-A
+B1
+B1
 
-III
+B2
 
 *
 
-A
-
-A
-
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-
-*
-
-FREPO
-
-KGA
-
-IMES-Partner
-
-B1
-
-B1
-
-B1
-
-B1
-B1
-B1
-B1
-
-B1
-B1
-B1
-B1
-B1
-B1
-
-B1
-B1
-
-*
-
-GREP
-O
+GREPO
 
 A1
 
@@ -4019,25 +4030,7 @@ A1
 A
 A
 
-A
-
-A1
-
-A
-
-A1
-
-A
-A
-A
-
-A1
-A1
-
-*
-
-ABD BFF
-Bern
+B2
 
 A
 
@@ -4056,7 +4049,8 @@ A
 
 I
 
-BAP
+ABD BAP
+Bern
 
 A
 
@@ -4094,106 +4088,80 @@ III
 
 IV
 
+A
+
+A
+
+A
+
+A
+
+A
+A
+A
+
+A
+A
+
+A
+
 BD/
-
-A
-
-A
-
-A
-
-A
-
-A
-A
-A
-
-A
-A
-
 EJPD
 
 ZAS/
 SAK
+*
 
-A3
+A3 A3
 
-A3
+A3 A3
 
-A3
-A3
+A
+
+A
+
+A
+
+A
+
+A
+A
+A
+
+A
+A
+
+EDA ARK BJ
+
+A3 A3
+A3 A3
 
 *
 
 AV
 
-A3
-
-A3
-
-A3
-A3
-
-*
-
-EDA
-
-ARK
-
-A
-
-A
-
-A
-
-A
-
-A
-A
-A
-
-A
-A
-
-BJ
+KOM
 
 142.215
 
 25
 
 12. Adressanfragen
-Gesuchsteller (Name/Adresse
+Gesuchsteller (Name/Adresse B
 nur für Gebührenabrechnung)
 
-11. Strukturierte
-Bemerkungen
-Heirat am
-Erster Aufenthalt vom/bis
-Zuzug von/am
-Einverständnis vom/bis
-Niederlassungsbewilligung
-seit
-Kontrollentlassungsdatum
-Auslandaufenthalt vom/bis
-Grund des Auslandaufenthalts
-Verfüg. vom ... ist aufgehoben
-Frühere Akten siehe Ref.-Nr.
-Bemerkungscodes
-Bemerkungscodes gültig
-vom/bis
-Sachbearbeiter
-Benutzer
-Mutationsdatum
+A
+A
+A
+A
+A
 
-ZAR-Datenfelder
+A
+A
+A
+A
 
-Zentrales Ausländerregister
-
-B
-B
-B
-B
-B
+A
 B
 B
 
@@ -4206,6 +4174,9 @@ B
 B
 B
 B
+
+B
+B
 B
 B
 
@@ -4214,74 +4185,62 @@ B
 B
 
 B
+B
+B
+
+III
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+IV
+
+B
+B
+B
+
+B
+B
+B
+
+B
+B
+B
+B
 
 B
 B
 B
 B
 B
+
+*
 
 II
 
 I
 
-B
-B
-B
-B
-B
-
-*
-
-IMES
-
-*
-
-B
-B
-B
-
-A
-A
-A
-A
-A
-B
-B
-
-A
-A
 A
 A
 A
 
-III
-
-*
-
 B
-B
-B
-
-B
-B
-B
-B
-B
-B
-B
-
-B
-B
-B
-B
-B
-
-*
-
-FREPO
-
-A
 A
 A
 
@@ -4289,9 +4248,6 @@ A
 A
 A
 B
-B
-A
-A
 
 A
 A
@@ -4301,98 +4257,120 @@ A
 
 KGA
 
-IMES-Partner
+BFM-Partner
+*
+
+FREPO
 
 *
 
-GREP
-O
+*
+
+BFM
+
+*
+
+11. Strukturierte
+Bemerkungen
+Heirat am
+B
+Erster Aufenthalt vom/bis
+B
+Zuzug von/am
+B
+Einverständnis vom/bis
+B
+Niederlassungsbewilligung
+B
+seit
+Kontrollentlassungsdatum
+B
+Auslandaufenthalt vom/bis
+B
+Grund des Auslandaufenthalts B
+Verfüg. vom ... ist
+B
+aufgehoben
+Frühere Akten siehe Ref.-Nr. B
+Bemerkungscodes
+B
+Bemerkungscodes gültig
+B
+vom/bis
+Sachbearbeiter
+B
+Benutzer
+B
+Mutationsdatum
+B
+
+ZAR-Datenfelder
+
+Zentrales Ausländerregister
+
+*
+
+GREPO
 
 KAPO
-
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-
-*
-
-ABD BFF
-Bern
 I
 
-BAP
-
+ABD BAP
+Bern
 II
 
 III
 
 IV
 
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
 BD/
-
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-
 EJPD
 
+A
+A
+
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
 ZAS/
-
-A
-A
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-
 SAK
 *
 
 AV
-
 *
 
-EDA
+EDA ARK BJ
 
-ARK
-
-BJ
+KOM
 
 142.215
 
@@ -4401,26 +4379,24 @@ BJ
 *
 **
 
-EVA-Anschluss und EVA-Daten
-EPOS-Anschluss und EPOS-Daten
-
-B
 B
 
 B
 B
+B
 
 B
+B
+B
+
 A
-B
-B
 
-15. Dossierverwaltung
-**
-IMES-Dossiernummer
-BFF-Dossiernummer
-Kantonale Referenznummer
-Gemeinde Referenznummer
+A
+A
+A
+A
+A
+A
 
 A
 
@@ -4430,6 +4406,12 @@ A
 
 A
 
+B
+A
+B
+B
+B
+
 A
 A
 A
@@ -4437,47 +4419,113 @@ A
 A
 A
 
+B
+B
+
+B
+B
+
 A
+A
+A
+A
+A
+A
+
+B
+
+B
 
 III
 
+A
+B3
+A
+A
+A
+
+A
+
+A
+A
+A
+A
+A
+A
+
+IV
+
+A
+B
+B
+B
+B
+
+A
+
+A
+A
+A
+A
+A
+A
+
+B
+B
+
+B
+
 *
-
-B
-
-A
-A
-A
-A
-A
-A
-
-B
-B
-
-B
-B
-
-A
-A
-A
-A
-A
-A
-
-B
 
 II
 
 I
 
 B
+A
+A
+
+A
+
+A
+
+A
+A
+A
+A
+A
+A
+
+B
+
+B
+
+KGA
+
+BFM-Partner
+*
+
+FREPO
 
 *
 
-IMES
+*
+
+BFM
 
 *
+
+EVA-Anschluss und EVA-Daten
+EPOS-Anschluss und EPOS-Daten
+
+15. Dossierverwaltung
+EPOS-Dossiernummer
+**
+AUPER-Dossiernummer
+Kantonale Referenznummer
+Gemeinde Referenznummer
+Dossier (Standort/Datum/Zeit
+von-bis)
 
 14. Mutationsprotokoll
 Mutationsarten
@@ -4490,8 +4538,8 @@ antragsstellende Behörde
 Art der Verfügung
 
 13. Gebühren
-*
 Fremdenpolizeiliche
+*
 Gebühren
 Arbeitsmarktliche Gebühren
 Saldo Kasse
@@ -4499,51 +4547,6 @@ Saldo Kasse
 ZAR-Datenfelder
 
 Bürgerrecht. Niederlassung. Aufenthalt
-
-A
-B
-B
-B
-
-A
-
-A
-A
-A
-A
-A
-A
-
-B
-B
-
-B
-
-*
-
-FREPO
-
-B
-A
-
-A
-
-A
-
-A
-A
-A
-A
-A
-A
-
-B
-
-B
-
-KGA
-
-IMES-Partner
 
 A
 
@@ -4562,8 +4565,7 @@ B1
 
 *
 
-GREP
-O
+GREPO
 
 A4
 
@@ -4583,25 +4585,6 @@ A1
 B3
 
 A
-B3
-A
-A
-
-A
-
-A
-A
-A
-A
-A
-A
-
-*
-
-ABD BFF
-Bern
-
-A
 
 A
 
@@ -4609,7 +4592,8 @@ A
 
 I
 
-BAP
+ABD BAP
+Bern
 
 A
 
@@ -4634,47 +4618,42 @@ A2
 
 IV
 
+A
+A
+A
+
+A
+
+A
+
+A
+A
+A
+A
+A
+A
+
 BD/
-
-A
-A
-
-A
-
-A
-
-A
-A
-A
-A
-A
-A
-
 EJPD
 
+A
+A
+A
+
+A
+
+A
+
+A
+A
+A
+A
+A
+A
+
 ZAS/
-
-A
-A
-
-A
-
-A
-
-A
-A
-A
-A
-A
-A
-
 SAK
-
-A3
-
-A3
-
-A3
+*
 
 A3
 A3
@@ -4683,45 +4662,39 @@ A3
 A3
 A3
 
-B4
+A3 A3
+
+A3 A3
+
+A3 A3
+
+A3
+A3
+A3
+A3
+A3
+A3
+
+A
+A
+
+A
+
+A
+
+A
+
+A
+
+EDA ARK BJ
+
+B4 B4
 
 *
 
 AV
 
-A3
-
-A3
-
-A3
-
-A3
-A3
-A3
-A3
-A3
-A3
-
-B4
-
-*
-
-EDA
-
-A
-A
-
-A
-
-ARK
-
-A
-
-A
-
-A
-
-BJ
+KOM
 
 142.215
 
@@ -4730,61 +4703,111 @@ BJ
 **
 
 B
-
-B
 A
 B
 B
 B
 A
-B
-B
-B
 B
 B
 B
 
-A
 B
 B
-A
-A
+B
 
-B
-B
-B
-B
-B
 A
-B
-B
 B
 B
 A
 A
 
+B
+B
+B
+B
+B
+A
+B
+B
+B
+
+B
+A
+A
+
 A
 A
 A
 A
 A
+
+A
+A
+A
+A
+A
+
+B
+A
+A
+
+B
+B
+B
+B
+B
+A
+B
+B
+B
+
+III
+
+IV
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+
+*
 
 II
 
 I
 
-B
+KGA
+
+BFM-Partner
+*
+
+FREPO
 
 *
 
-IMES
+*
+
+BFM
 
 *
 
 EPOS-Anschluss und EPOS-Daten
 
-Dossier (Standort/Datum/
-Zeit von ... bis ...)
 Zuständiger Sachbearbeiter
 Dokumentenkategorie
 **
@@ -4795,18 +4818,18 @@ Annullierungsdatum
 **
 Dossierinhaber
 **
-Kürzel des Mitarbeiters
-**
+Kürzel des Mitarbeiters **
 Name des Mitarbeiters
 **
-Vorname des Mitarbeiters **
+Vorname des Mit**
+arbeiters
 Kennung
 **
 Eröffnungsdatum
 **
-**
 Belastungsdatum
-(von ... bis ...)
+**
+(von-bis)
 Anzahl Belastungen
 **
 Hinweis
@@ -4822,124 +4845,53 @@ ZAR-Datenfelder
 
 Zentrales Ausländerregister
 
-A
-A
-A
-A
-A
-
-B
-B
-B
-B
-B
-A
-B
-B
-B
-B
-A
-A
-
-B
-
-III
-
 *
 
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-B
-
-*
-
-FREPO
-
-A
-
-KGA
-
-IMES-Partner
-
-*
-
-GREP
-O
+GREPO
 
 KAPO
-
-A
-
-*
-
-ABD BFF
-Bern
 I
 
-BAP
-
+ABD BAP
+Bern
 II
 
 III
 
 IV
 
+A
+A
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+
 BD/
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-
 EJPD
 
 ZAS/
-
-A
-
 SAK
 *
 
 AV
-
 *
 
-EDA
+EDA ARK BJ
 
-ARK
-
-BJ
+KOM
 
 142.215
 
