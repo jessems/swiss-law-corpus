@@ -1,0 +1,526 @@
+---
+jurisdiction: "CH"
+sr: "632.111.723.1"
+eli: "https://fedlex.data.admin.ch/eli/cc/2005/132"
+title: "Verordnung des EFD vom 27. Januar 2005 über die Ausfuhrbeitragsansätze für landwirtschaftliche Grundstoffe"
+lang: "de"
+version: "2005-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20050201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20050201-de-pdf-a.pdf"
+format: "pdf"
+---
+
+Verordnung des EFD
+über die Ausfuhrbeitragsansätze
+für landwirtschaftliche Grundstoffe
+
+632.111.723.1
+
+vom 27. Januar 2005 (Stand am 22. Februar 2005)
+
+Das Eidgenössische Finanzdepartement,
+gestützt auf die Artikel 4 Absatz 1 und 6 Absätze 1 und 2 der Ausfuhrbeitragsverordnung vom 22. Dezember 20041
+sowie im Einvernehmen mit dem Eidgenössischen Volkswirtschaftsdepartement,
+verordnet:
+Art. 1
+
+Ausfuhrbeitragsansätze
+
+Die Methoden zur Berechnung der Ausfuhrbeitragsansätze und die Ausfuhrbeitragsansätze sind im Anhang festgelegt.
+Art. 2
+
+Ausfuhren nach bestimmten Ländern
+
+Ausfuhren nach Andorra, San Marino, Vatikan, Ceuta und Melilla sowie nach den
+schweizerischen Zollausschlussgebieten werden den Ausfuhren nach EU-Mitgliedsstaaten gleichgestellt.
+Art. 3
+
+Aufhebung bisherigen Rechts
+
+Die Verordnung vom 26. Oktober 19952 über die Ausfuhrbeitragsansätze für landwirtschaftliche Grundstoffe wird aufgehoben.
+Art. 4
+
+Inkrafttreten
+
+Diese Verordnung tritt am 1. Februar 2005 in Kraft.
+
+AS 2005 1045
+1
+SR 632.111.72
+2
+[AS 1995 4665, 2004 4267]
+
+1
+
+632.111.723.1
+
+Schweizerischer Zolltarif
+
+Anhang
+(Art. 1)
+
+A
+
+Die Methoden zur Berechnung
+der Ausfuhrbeitragsansätze für Milchgrundstoffe
+
+1. Zur Berechnung der Ausfuhrbeitragsansätze für Milchgrundstoffe gelten folgende Anteile an Milchfett und Milchprotein:
+Zolltarifnummer
+
+Referenzprodukt (Kurzbezeichnung)
+
+Anteil
+Milchfett
+
+(a )
+
+Anteil
+Milchprotein
+
+(b )
+
+ex 0402.1000
+ex 0402.2111/
+2119
+ex 0405.1011/
+1019
+
+Magermilchpulver (MMP)
+Vollmilchpulver (VMP)
+
+0.35 %
+26.0 %
+
+0.0035
+0.26
+
+34.2 %
+25.0 %
+
+0.342
+0.25
+
+Butter (BUT)
+
+82.0 %
+
+0.82
+
+1.0 %
+
+0.01
+
+2. Zur Berechnung der Ausfuhrbeitragsansätze gelten folgende Preisunterschiede
+und Inlandbeihilfen3:
+
+(c )
+
+(cWelt )
+
+(d )
+
+(e EU = c EU + d )
+
+(eWelt = cWelt + d )
+
+Kurzbezeichnung
+
+Preisunterschied
+Schweiz – EU
+Fr./100 kg
+
+Preisunterschied
+Schweiz –
+andere Länder
+Fr./100 kg
+
+Inlandbeihilfe
+Fr./100 kg
+
+Summe
+Preisunterschied
+Schweiz – EU und
+Inlandbeihilfe
+Fr./100 kg
+
+Summe
+Preisunterschied
+Schweiz – andere
+Länder und
+Inlandbeihilfe
+Fr./100 kg
+
+MMP
+VMP
+BUT
+
+135.60
+195.00
+449.00
+
+205.90
+315.90
+672.00
+
+0.00
+70.00
+274.00
+
+135.60
+265.00
+723.00
+
+205.90
+385.90
+946.00
+
+EU
+
+3
+
+2
+
+Ziff. 1 des Anhangs zur V des EVD vom 7. Dez. 1998 über die Höhe der Beihilfen für
+Milchprodukte und Vorschriften für die Einfuhr von Vollmilchpulver (SR 916.350.21).
+
+632.111.723.1
+
+Ausfuhrbeitragsansätze für landwirtschaftliche Grundstoffe
+
+3. Für Grundstoffe, deren Verhältnis von Milchfett zu Milchprotein kleiner als 1,04
+ist, gelten folgende Ansätze:
+Ausfuhren nach EU-Mitgliedsstaaten
+
+Ansatz Milchfett EU =
+
+Ansatz in
+Fr. je 100 kg
+
+MMP
+VMP
+e VMP
+− e MMP
+EU ⋅ b
+EU ⋅ b
+
+aVMP ⋅ b MMP − a MMP ⋅ b VMP
+
+Ansatz Milchprotein EU =
+
+MMP
+VMP
+e VMP
+− e MMP
+EU ⋅ a
+EU ⋅ a
+
+b VMP ⋅ a MMP − b MMP ⋅ a VMP
+
+=
+
+644.30
+
+=
+
+389.90
+
+Andere Ausfuhren
+
+Ansatz Milchfett Welt =
+
+Ansatz in
+Fr. je 100 kg
+MMP
+MMP
+e VMP
+− e Welt
+⋅ b VMP
+Welt ⋅ b
+
+aVMP ⋅ b MMP − a MMP ⋅ b VMP
+
+Ansatz Milchprotein Welt =
+
+MMP
+MMP
+e VMP
+− e Welt
+⋅ a VMP
+Welt ⋅ a
+
+b VMP ⋅ a MMP − b MMP ⋅ a VMP
+
+=
+
+914.30
+
+=
+
+592.70
+
+4. Für Grundstoffe, deren Verhältnis von Milchfett zu Milchprotein 1,04 oder
+grösser ist, gelten folgende Ansätze:
+Ausfuhren nach EU-Mitgliedsstaaten
+
+Ansatz Milchfett EU =
+
+Ansatz in
+Fr. je 100 kg
+
+VMP
+BUT
+e BUT
+− e VMP
+EU ⋅ b
+EU ⋅ b
+
+a BUT ⋅ b VMP − a VMP ⋅ b BUT
+
+Ansatz Milchprotein EU =
+
+VMP
+BUT
+e BUT
+− e VMP
+EU ⋅ a
+EU ⋅ a
+
+b BUT ⋅ a VMP − b VMP ⋅ a BUT
+
+=
+
+879.90
+
+=
+
+144.90
+
+Andere Ausfuhren
+
+Ansatz Milchfett Welt =
+
+Ansatz in
+Fr. je 100 kg
+BUT
+BUT
+e Welt
+⋅ b VMP − e VMP
+Welt ⋅ b
+
+a BUT ⋅ b VMP − a VMP ⋅ b BUT
+
+Ansatz Milchprotein Welt =
+
+BUT
+BUT
+e Welt
+⋅ a VMP − e VMP
+Welt ⋅ a
+
+b BUT ⋅ a VMP − b VMP ⋅ a BUT
+
+=
+
+1149.40
+
+=
+
+348.20
+
+5. Die berechneten Ausfuhrbeitragsansätze werden um die Inlandbeihilfen reduziert.
+
+3
+
+632.111.723.1
+
+B
+
+Schweizerischer Zolltarif
+
+Ausfuhrbeitragsansätze für andere als Milchgrundstoffe
+
+Die Ausfuhrbeitragsansätze für folgende landwirtschaftliche Grundstoffe betragen:
+Zolltarifnummer
+
+0408. 1110/1190
+1910/1990
+9110/9190
+ex
+9910/9990
+1101. 0029
+1102. 1029
+1103. 1199
+ex
+1919
+ex 1104. 1919
+ex
+2919
+ex
+3089
+1701. 1100
+1200
+9999
+1702. 1100/1900
+2010
+2020
+3029
+3032
+3038
+3042
+3048
+4019
+4021
+4029
+6010
+6021
+6028
+9019
+9022
+9023
+9028
+9031
+9032
+9033
+9034
+9038
+ex
+
+4
+
+Ansatz in Fr. je 100 kg
+Für Ausfuhren
+nach EU-Mitgliedsstaaten
+
+Für Ausfuhren
+nach anderen Ländern
+
+215.15
+82.95
+156.73
+43.23
+66.202
+66.202
+66.202
+66.202
+66.202
+66.202
+28.80
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+215.15
+82.951
+156.73
+43.23
+66.202
+66.202
+66.202
+66.202
+66.202
+66.202
+28.80
+49.493
+49.423
+49.253
+14.653, 4
+18.893
+03
+15.403
+61.613
+18.893
+42.903
+11.003
+61.613
+53.553
+42.903
+18.893
+53.553
+11.003
+49.493
+29.983
+18.893
+18.893
+53.553
+33.833
+17.823
+11.003
+11.003
+
+632.111.723.1
+
+Ausfuhrbeitragsansätze für landwirtschaftliche Grundstoffe
+
+Zolltarifnummer
+
+Ansatz in Fr. je 100 kg
+Für Ausfuhren
+nach EU-Mitgliedsstaaten
+
+1703. 1010
+1090
+9010
+9099
+
+0
+0
+0
+0
+
+Für Ausfuhren
+nach anderen Ländern
+
+53.553
+10.503
+53.553
+10.503
+Ansatz
+
+1
+2
+
+3
+
+4
+
+Zur Herstellung von Produkten der Tarifnummer 2103.9000 1.05
+Der Ausfuhrbeitragsansatz entspricht der Preisdifferenz
+für Weichweizenmehl gemäss Protokoll Nr. 2 über bestimmte
+landwirtschaftliche Verarbeitungserzeugnisse des Abkommens
+vom 22. Juli 1972 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Wirtschaftsgemeinschaft
+(SR 0.632.401.2; BBl 2004 6303)
+Für Waren, die zu einem reduzierten Zollansatz eingeführt
+worden sind, entspricht der Ausfuhrbeitragsansatz dem
+reduzierten Zollansatz
+In Sirupform
+15.95
+
+5
+
+632.111.723.1
+
+6
+
+Schweizerischer Zolltarif
