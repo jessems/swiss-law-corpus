@@ -4,8 +4,8 @@ sr: "173.111.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1979/46_46_46"
 title: "Regolamento del Tribunale federale del 14 dicembre 1978"
 lang: "it"
-version: "2000-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/46_46_46/20000701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1979-46_46_46-20000701-it-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/46_46_46/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1979-46_46_46-20020101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ del Tribunale federale
 
 173.111.1
 
-del 14 dicembre 1978 (Stato 12 settembre 2000)
+del 14 dicembre 1978 (Stato 28 dicembre 2001)
 
 Il Tribunale federale,
 fondandosi sulla legge federale sull’organizzazione giudiziaria1 (OG),
@@ -48,7 +48,7 @@ materie:
 – assistenza giudiziaria internazionale in materia penale (estradizione e
 altri atti di assistenza),
 – diritto edilizio e pianificazione del territorio,
-– protezione dell'ambiente,
+– protezione dell’ambiente,
 – protezione delle acque,
 – foreste,
 
@@ -58,11 +58,11 @@ RS 173.110
 2
 Tit. introdotto dall’O del TF del 6 set. 1990, in vigore dal 1° gen. 1991 (RU 1991 378).
 3
-Nuovo testo giusta l'O del TF del 24 nov. 1992 (RU 1993 3165).
+Nuovo testo giusta l’O del TF del 24 nov. 1992 (RU 1993 3165).
 4
-Nuovo testo giusta l'O del TF del 24 nov. 1992 (RU 1993 3165).
+Nuovo testo giusta l’O del TF del 24 nov. 1992 (RU 1993 3165).
 5
-Abrogati dall'O del TF del 24 nov. 1992 (RU 1993 3165).
+Abrogati dall’O del TF del 24 nov. 1992 (RU 1993 3165).
 
 1
 
@@ -78,7 +78,7 @@ protezione della natura e del paesaggio,
 lavori pubblici,
 bonifiche fondiarie (segnatamente raggruppamenti terreni e urbanizzazioni),
 espropriazioni,
-promovimento della costruzione di abitazioni e dell'accesso alla loro
+promovimento della costruzione di abitazioni e dell’accesso alla loro
 proprietà (in quanto la causa sollevi delle questioni concernenti la pianificazione del territorio),
 percorsi pedonali e sentieri;
 
@@ -88,7 +88,7 @@ percorsi pedonali e sentieri;
 –
 2.
 
-i ricorsi di diritto pubblico (in quanto l'oggetto della controversia non sia attribuito alla Seconda corte di diritto pubblico) per violazione:
+i ricorsi di diritto pubblico (in quanto l’oggetto della controversia non sia attribuito alla Seconda corte di diritto pubblico) per violazione:
 – della libertà personale,
 – del diritto al matrimonio,
 – della libertà di espressione e di riunione,
@@ -97,11 +97,11 @@ i ricorsi di diritto pubblico (in quanto l'oggetto della controversia non sia at
 – della libertà di associazione,
 – della garanzia della proprietà,
 – della garanzia del giudice costituzionale,
-– delle norme di diritto federale concernenti la delimitazione della competenza per materia e per territorio (in quanto l'oggetto della causa non
+– delle norme di diritto federale concernenti la delimitazione della competenza per materia e per territorio (in quanto l’oggetto della causa non
 sia attribuito a una corte civile),
-– dell'autonomia comunale,
+– dell’autonomia comunale,
 – della procedura penale cantonale,
-– del diritto penale cantonale (in quanto l'oggetto della causa non sia attribuito a un'altra corte);
+– del diritto penale cantonale (in quanto l’oggetto della causa non sia attribuito a un’altra corte);
 
 3.
 
@@ -109,7 +109,7 @@ le azioni di diritto pubblico;
 
 4.
 
-i ricorsi di diritto pubblico, in particolare per violazione dell'articolo 4 della
+i ricorsi di diritto pubblico, in particolare per violazione dell’articolo 4 della
 Costituzione federale6, non attribuiti a una diversa sezione del Tribunale.7
 
 2 Essa esercita la vigilanza sulla gestione delle Commissioni federali di stima e dei
@@ -132,8 +132,8 @@ i ricorsi di diritto pubblico e i ricorsi di diritto amministrativo nelle seguen
 materie:
 – polizia degli stranieri,
 
-[CS 1 3; RU 1981 1243]. Alla disposizione menzionata corrisponde ora l’art. 8 della cost.
-del 18 apr. 1999 (RS 101).
+[CS 1 3; RU 1981 1243]. Alla disposizione menzionata corrispondono ora gli art. 8, 9 e
+29 della Cost. del 18 apr. 1999 (RS 101).
 Nuovo testo giusta l’O del TF del 24 nov. 1992 (RU 1993 3165).
 Nuovo testo giusta l’O del TF del 24 nov. 1992 (RU 1993 3165).
 
@@ -173,9 +173,9 @@ Regolamento del Tribunale federale
 
 173.111.1
 
-diritto dei funzionari (inclusa la responsabilità, ad eccezione della responsabilità dello Stato per attività medica), 9
+rapporti di lavoro di diritto pubblico (inclusa la responsabilità, ad eccezione della responsabilità dello Stato per attività medica),9
 istruzione e formazione,
-acquisto di fondi da parte di persone all'estero,
+acquisto di fondi da parte di persone all’estero,
 cinematografia,
 protezione degli animali,
 difesa nazionale (servizio militare, protezione civile e difesa economica),
@@ -184,10 +184,10 @@ imposte e tributi (contributi di miglioria, tasse di allacciamento, tasse,
 ecc.),
 circolazione stradale (eccettuate le revoche della licenza di condurre), 10
 navigazione,
-trasporti (strade, ferrovia, navigazione aerea, eccettuate la pianificazione, l'espropriazione o la costruzione di impianti),
+trasporti (strade, ferrovia, navigazione aerea, eccettuate la pianificazione, l’espropriazione o la costruzione di impianti),
 poste e telecomunicazioni,
 concessioni e monopoli, appalti pubblici,
-energia (fornitura d'acqua, elettricità),
+energia (fornitura d’acqua, elettricità),
 sanità,
 polizia delle derrate alimentari,
 legislazione sul lavoro,
@@ -199,17 +199,18 @@ agricoltura,
 caccia e pesca,
 lotterie,
 economia (vigilanza sulle banche e sulle assicurazioni, autorizzazioni a
-esercitare l'attività),
+esercitare l’attività),
 cartelli e sorveglianza dei prezzi,
-commercio con l'estero,
+commercio con l’estero,
 libere professioni;
 
 i ricorsi di diritto pubblico per violazione;
 – della libertà di credenza e di coscienza così come della libertà di culto,
 – della libertà di esprimersi nella propria lingua,
-– della libertà di commercio e d'industria;
+– della libertà di commercio e d’industria;
 
-Nuovo testo giusta l’O del TF del 27 giu. 2000 (RU 2000 2191).
+Nuovo testo giusta l’art. 88 n. 1 dell’O del 27 ago. 2001 sul personale del Tribunale
+federale, in vigore dal 1° gen. 2002 (RS 172.220.114).
 Nuovo testo giusta l’O del TF del 27 giu. 2000 (RU 2000 2191).
 
 3
@@ -250,20 +251,20 @@ nelle seguenti materie:
 – proprietà intellettuale,
 – diritto privato della concorrenza,
 – responsabilità civile relativa alla circolazione stradale (ad eccezione
-delle cause dipendenti dal contratto d'assicurazione contro la responsabilità civile);
+delle cause dipendenti dal contratto d’assicurazione contro la responsabilità civile);
 
 2.
 
 i ricorsi di diritto pubblico concernenti la responsabilità dello Stato per attività medica, come pure i ricorsi di diritto pubblico che concernono le materie
 menzionate nel numero 1 del presente articolo o la relativa procedura cantonale, incluso il diritto cantonale dell’esecuzione forzata:13
-– per violazione dell'articolo 4 della Costituzione federale14,
+– per violazione dell’articolo 4 della Costituzione federale14,
 – per violazione della garanzia del foro del domicilio,
 – per violazione di concordati o di trattati internazionali (art. 84 cpv. 1
 lett. b e c OG),
 – per violazione delle norme di diritto federale sulla delimitazione della
 competenza delle autorità per materia o territorio (art. 84 cpv. 1 lett. d
 OG),
-– in materia di arbitrati, inclusi i ricorsi ai sensi dell'articolo 85 lettera c
+– in materia di arbitrati, inclusi i ricorsi ai sensi dell’articolo 85 lettera c
 OG;
 
 3.
@@ -278,8 +279,8 @@ le azioni di diritto amministrativo basate sulla responsabilità della Confedera
 Nuovo testo giusta l’O del TF del 27 giu. 2000 (RU 2000 2191).
 Nuovo testo giusta l’O del TF del 24 nov. 1992 (RU 1993 3165).
 Nuovo testo giusta l’O del TF del 27 giu. 2000 (RU 2000 2191).
-[CS 1 3; RU 1981 1243]. Alla disposizione menzionata corrisponde ora l’art. 8 della Cost.
-federale del 18 apr. 1999 (RS 101).
+[CS 1 3; RU 1981 1243]. Alla disposizione menzionata corrispondono ora gli art. 8, 9 e
+29 della Cost. del 18 apr. 1999 (RS 101).
 
 Regolamento del Tribunale federale
 
@@ -288,7 +289,7 @@ Regolamento del Tribunale federale
 173.111.1
 
 come pure nelle seguenti cause:
-– le cause civili previste dall'articolo 69 capoverso 1 lettera a della legge
+– le cause civili previste dall’articolo 69 capoverso 1 lettera a della legge
 federale del 23 dicembre 195315 sulla Banca nazionale svizzera, che si
 riferiscono a materie disciplinate dal diritto civile federale,
 – le cause deferite al Tribunale federale dagli articoli 26 e 44 della legge
@@ -316,7 +317,7 @@ i ricorsi per riforma e i ricorsi per nullità nelle seguenti materie:
 – diritto di famiglia,
 – diritto successorio,
 – diritti reali,
-– contratto d'assicurazione,
+– contratto d’assicurazione,
 – esecuzione e fallimento,
 – responsabilità civile delle imprese di strade ferrate,
 – responsabilità civile per impianti elettrici, per impianti di trasporto in
@@ -324,23 +325,23 @@ condotta e in materia nucleare;
 
 2.
 
-i ricorsi di diritto pubblico che concernono le materie menzionate nel numero 1 del presente articolo o la relativa procedura cantonale, incluso il diritto cantonale dell'esecuzione forzata:
-– per violazione dell'articolo 4 della Costituzione federale18,
+i ricorsi di diritto pubblico che concernono le materie menzionate nel numero 1 del presente articolo o la relativa procedura cantonale, incluso il diritto cantonale dell’esecuzione forzata:
+– per violazione dell’articolo 4 della Costituzione federale18,
 – per violazione della garanzia del foro del domicilio,
 – per violazione di concordati o di trattati internazionali (art. 84 cpv. 1
 lett. b e c OG),
 – per violazione delle norme di diritto federale sulla delimitazione della
 competenza delle autorità per materia o territorio (art. 84 cpv. 1 lett. d
 OG),
-– in materia di arbitrati, inclusi i ricorsi ai sensi dell'articolo 85 lettera c
+– in materia di arbitrati, inclusi i ricorsi ai sensi dell’articolo 85 lettera c
 OG,
-– i ricorsi di diritto pubblico che concernono il riconoscimento e l'esecuzione di decisioni straniere (art. 25 segg. LDIP19);
+– i ricorsi di diritto pubblico che concernono il riconoscimento e l’esecuzione di decisioni straniere (art. 25 segg., LF del 18 dic. 198719 sul diritto internazionale privato, LDIP);
 
 RS 951.11
 RS 742.211
 Nuovo testo giusta l’O del TF del 24 nov. 1992 (RU 1993 3165).
-[CS 1 3; RU 1981 1243]. Alla disposizione menzionata corrisponde ora l’art. 8 della Cost.
-federale del 18 apr. 1999 (RS 101).
+[CS 1 3; RU 1981 1243]. Alla disposizione menzionata corrispondono ora gli art. 8, 9 e
+29 della Cost. del 18 apr. 1999 (RS 101).
 RS 291
 
 5
@@ -358,7 +359,7 @@ nel numero 1 del presente articolo;
 
 i ricorsi di diritto amministrativo:
 – in materia di cittadinanza,
-– in materia di collocamento in vista d'adozione e in materia di affiliazione,
+– in materia di collocamento in vista d’adozione e in materia di affiliazione,
 – in materia di diritto fondiario rurale e di misure contro la speculazione
 fondiaria,
 – contro le decisioni delle autorità di vigilanza sulle fondazioni, esclusi
@@ -373,21 +374,21 @@ le seguenti cause:
 strade ferrate e di navigazione e la liquidazione forzata di queste imprese, riservata la competenza della Prima corte civile; con riserva della
 competenza della Camera delle esecuzioni e dei fallimenti, la Corte
 statuisce pure in merito ai concordati concernenti queste imprese;
-– i ricorsi contro le decisioni dell'autorità di concordato che omologano i
+– i ricorsi contro le decisioni dell’autorità di concordato che omologano i
 concordati proposti da banche (art. 19 del Regolamento del Tribunale
-federale dell'11 aprile 193521 concernente la procedura del concordato
+federale dell’11 aprile 193521 concernente la procedura del concordato
 per le banche e le casse di risparmio);
 
 2 Essa è competente:
 
 –
 
-per rifiutare la convocazione dell'assemblea dei creditori nei prestiti per obbligazioni, omologare le decisioni delle assemblee dei creditori e annullarle,
+per rifiutare la convocazione dell’assemblea dei creditori nei prestiti per obbligazioni, omologare le decisioni delle assemblee dei creditori e annullarle,
 
 –
 
-per dichiarare obbligatori dei concordati in virtù dell'articolo 3 capoverso 4
-della legge federale del 4 dicembre 194722 sull'esecuzione per debiti contro i
+per dichiarare obbligatori dei concordati in virtù dell’articolo 3 capoverso 4
+della legge federale del 4 dicembre 194722 sull’esecuzione per debiti contro i
 Comuni e altri enti di diritto pubblico cantonale.
 
 Art. 6
@@ -405,8 +406,7 @@ Camera delle esecuzioni e dei fallimenti
 
 6
 
-giudica i ricorsi e i reclami previsti dall’articolo 19 della legge federale sulla
-esecuzione e sul fallimento23;
+giudica i ricorsi e i reclami previsti dall’articolo 19 della legge federaledell'11 aprile 188923 sulla esecuzione e sul fallimento;
 
 RS 742.211
 RS 952.831
@@ -421,7 +421,7 @@ Regolamento del Tribunale federale
 
 esercita le attribuzioni conferite al Tribunale federale dalla legge federale del
 4 dicembre 194724 sull’esecuzione per debiti contro i Comuni e gli altri enti
-di diritto pubblico cantonale, in quanto l'oggetto della controversia non sia
+di diritto pubblico cantonale, in quanto l’oggetto della controversia non sia
 attribuito alla Seconda corte civile;25
 
 3.
@@ -434,8 +434,8 @@ sorveglianza del commissario,
 c. la nomina, la direzione e la sorveglianza del commissario incaricato
 dell’incanto, giusta l’articolo 48;
 
-4.27 giudica i ricorsi ai sensi dell'articolo 53 capoverso 2 del regolamento del 30
-agosto 196128 d'esecuzione della legge federale sulle banche e le casse di risparmio, riservata la competenza della Seconda corte civile.
+4.27 giudica i ricorsi ai sensi dell’articolo 53 capoverso 2 del regolamento del 30
+agosto 196128 d’esecuzione della legge federale sulle banche e le casse di risparmio, riservata la competenza della Seconda corte civile.
 2 Essa è incaricata degli affari che competono al Tribunale federale come autorità di
 
 vigilanza in materia di esecuzione e di fallimento.
@@ -459,19 +459,18 @@ La Corte di cassazione penale giudica:
 1.
 
 i ricorsi per cassazione contro decisioni emanate nei Cantoni dai tribunali
-penali e dalle autorità di rinvio a giudizio (art. 268 della legge federale sulla
-procedura penale30);
+penali e dalle autorità di rinvio a giudizio (art. 268 della LF del 15 giugno
+193430 sulla procedura penale);
 
 2.
 
-i ricorsi di diritto pubblico per violazione dell'articolo 4 della Costituzione
+i ricorsi di diritto pubblico per violazione dell’articolo 4 della Costituzione
 federale31 connessi con un ricorso per cassazione pendente;
 
 3.
 
 i ricorsi di diritto amministrativo concernenti:
-– l'esecuzione delle pene (pene, misure di sicurezza e altre misure previste
-dal Codice penale),
+– l’esecuzione delle pene (pene, misure di sicurezza e altre misure previste dal Codice penale),
 – le revoche della licenza di condurre ai sensi della legge federale del 19
 dicembre 195832 sulla circolazione stradale. 33
 
@@ -482,8 +481,8 @@ Introdotto dall’O del TF del 24 nov. 1992 (RU 1992 3165).
 RS 952.821
 Nuovo testo giusta l’O del TF del 24 nov. 1992 (RU 1993 3165).
 RS 312.0
-[CS 1 3; RU 1981 1243]. Alla disposizione menzionata corrisponde ora l’art. 8 della Cost.
-federale del 18 apr. 1999 (RS 101).
+[CS 1 3; RU 1981 1243]. Alla disposizione menzionata corrispondono ora gli art. 8, 9 e
+29 della Cost. del 18 apr. 1999 (RS 101).
 RS 741.01
 Nuovo testo del trattino giusta l’O del TF del 27 giu. 2000 (RU 2000 2191).
 
@@ -506,9 +505,9 @@ preponderante.
 derogato ove la natura dell’affare, la sua connessione con altri o la suddivisione
 equitativa del lavoro lo giustifichino.
 3 I presidenti delle sezioni s’intendono in tali casi sulla ripartizione. In caso di dubbio o di disaccordo, decide il presidente del Tribunale.
-4 La Corte plenaria può attribuire temporaneamente gruppi di affari in deroga alle
+4 La Corte plenaria può attribuire temporaneamente gruppi di affari in deroga alle re-
 
-regole previste dagli articoli 2 a 7 del presente regolamento, allo scopo di equilibrare
+gole previste dagli articoli 2 a 7 del presente regolamento, allo scopo di equilibrare
 la suddivisione del lavoro.
 
 Capo terzo: Funzionamento del Tribunale34
@@ -521,19 +520,20 @@ Ripartizione del lavoro
 
 Art. 1036
 
-Cancellieri, segretari e collaboratori personali
+Cancellieri
 
-1 I cancellieri e i segretari provvedono ai verbali delle udienze, redigono le decisioni
+1 I cancellieri collaborano all’istruzione e al giudizio delle cause. Hanno voto con-
 
-(sentenze, decisioni, decreti), comunicano i dispositivi delle sentenze nei casi previsti dalla legge, adattano le decisioni destinate alla pubblicazione e adempiono altre
-funzioni ufficiali per le sezioni o per l’insieme del Tribunale.
-2 I cancellieri, i segretari e i collaboratori personali possono essere chiamati a colla-
+sultivo.
+2 Elaborano rapporti; redigono e firmano le sentenze del Tribunale federale.
+3 Inoltre provvedono ai verbali delle udienze, comunicano i dispositivi delle sentenze
+nei casi previsti dalla legge, adattano e anonimizzano, in quanto necessario, le decisioni destinate alla pubblicazione o consegnate a terzi e adempiono altri compiti per
+le Corti, le Camere e il Tribunale.
+4 I cancellieri prestano, davanti al Tribunale, il giuramento di adempiere fedelmente
+il loro dovere.
+5 Ogni membro del Tribunale può chiedere che un cancelliere gli sia attribuito per-
 
-borare nell'allestimento di rapporti.37
-3 I collaboratori personali dei giudici possono essere incaricati dei compiti menzio-
-
-nati nel capoverso 1, sempreché abbiano prestato giuramento come i cancellieri o i
-segretari.
+sonalmente.
 Art. 11
 
 Preparazione delle sedute
@@ -541,27 +541,26 @@ Preparazione delle sedute
 1 I presidenti delle sezioni convocano alle sedute, di regola almeno sei giorni prima,
 
 indicando l’ordine del giorno.
-2 Gli inserti degli affari da trattare debbono essere messi a disposizione dei giudici al
-
-più tardi dal momento della convocazione.
 
 34
 35
 36
-37
 
 8
 
 Nuovo testo giusta l’O del TF del 6 set. 1990, in vigore dal 1° gen. 1991 (RU 1991 378).
-Abrogato dall'O del TF del 24 nov. 1992 (RU 1992 3165).
-Nuovo testo giusta l’O del TF del 6 set. 1990, in vigore dal 1° gen. 1991 (RU 1991 378).
-Nuovo testo giusta l'O del TF del 24 nov. 1992 (RU 1993 3165).
+Abrogato dall’O del TF del 24 nov. 1992 (RU 1992 3165).
+Nuovo testo giusta l’art. 88 n. 1 dell’O del 27 ago. 2001 sul personale del Tribunale
+federale, in vigore dal 1° gen. 2002 (RS 172.220.114).
 
 Regolamento del Tribunale federale
 
-Art. 12
-
 173.111.1
+
+2 Gli inserti degli affari da trattare debbono essere messi a disposizione dei giudici al
+
+più tardi dal momento della convocazione.
+Art. 12
 
 Deliberazione
 
@@ -592,7 +591,7 @@ membri di ciascuna delle sezioni interessate sono presenti.
 delle sezioni riunite un rapporto; è designato altresì un secondo giudice relatore.
 3 In caso di parità di voti, è mantenuta la giurisprudenza in vigore.
 
-Art. 15 e 16...38
+Art. 15 e 16...37
 Art. 17
 
 Approvazione dei progetti di decisione
@@ -610,7 +609,7 @@ Pubblicazione
 Ogni sezione determina quali delle proprie decisioni debbano essere pubblicate nella
 raccolta ufficiale delle decisioni del Tribunale federale; essa può delegare tale compito a una commissione, al proprio presidente o a uno dei propri membri.
 
-38
+37
 
 Abrogati dall’O del TF del 24 nov. 1992 (RU 1993 3165).
 
@@ -620,9 +619,9 @@ Abrogati dall’O del TF del 24 nov. 1992 (RU 1993 3165).
 
 Giurisdizione del Tribunale federale
 
-Titolo secondo: Amministrazione del Tribunale39
-Capo quarto: Corte plenaria40
-Art. 1941
+Titolo secondo: Amministrazione del Tribunale38
+Capo quarto: Corte plenaria39
+Art. 1940
 
 Competenza
 
@@ -652,15 +651,16 @@ OG);
 
 5.
 
-procedere alla nomina dei cancellieri, dei segretari e dei collaboratori personali (art. 7 cpv. 2 OG);
+...41
 
 6.
 
 risolvere problemi giuridici che concernono tutte le sezioni del Tribunale
 (art. 16 cpv. 1 OG);
 
-7.42 nominare i membri della Commissione amministrativa, della Commissione di
-ricorso, come pure i loro presidenti e il Segretario generale;
+7.42 nominare i membri della Commissione amministrativa e del suo presidente,
+due giudici membri della Commissione di ricorso, come pure il segretario
+generale e il suo sostituto;
 8.
 
 approvare il rapporto di gestione;
@@ -683,6 +683,7 @@ atti.
 
 così richiesto da almeno tre giudici.
 
+38
 39
 40
 41
@@ -694,8 +695,10 @@ così richiesto da almeno tre giudici.
 Introdotto dall’O del TF del 6 set. 1990, in vigore dal 1° gen. 1991 (RU 1991 378).
 Nuovo testo giusta l’O del TF del 6 set. 1990, in vigore dal 1° gen. 1991 (RU 1991 378).
 Nuovo testo giusta l’O del TF del 6 set. 1990, in vigore dal 1° gen. 1991 (RU 1991 378).
-Nuovo testo giusta l'art. 17 n. 1 dell'O del TF del 27 set. 1999 relativa all'applicazione
-della legge sull'archiviazione (RS 152.21).
+Abrogato dall’art. 88 n. 1 dell’O del 27 ago. 2001 sul personale del Tribunale federale
+(RS 172.220.114).
+Nuovo testo giusta l’art. 88 n. 1 dell’O del 27 ago. 2001 sul personale del Tribunale
+federale, in vigore dal 1° gen. 2002 (RS 172.220.114).
 Nuovo testo giusta l’O del TF del 6 set. 1990, in vigore dal 1° gen. 1991 (RU 1991 378).
 
 Regolamento del Tribunale federale
@@ -836,10 +839,10 @@ dalla loro attività presso la sezione di cui fanno parte.
 12
 
 Nuovo testo giusta l’O del TF del 6 set. 1990, in vigore dal 1° gen. 1991 (RU 1991 378).
-Nuovo testo giusta l'O del TF dell'8 dic. 1992 (RU 1993 3165).
+Nuovo testo giusta l’O del TF dell’8 dic. 1992 (RU 1993 3165).
 Introdotto dall’O del TF del 6 set. 1990, in vigore dal 1° gen. 1991 (RU 1991 378).
 Nuovo testo giusta l’O del TF del 6 set. 1990, in vigore dal 1° gen. 1991 (RU 1991 378).
-Nuovo testo del per. giusta l'O del TF dell'8 dic. 1992 (RU 1993 3165).
+Nuovo testo del per. giusta l’O del TF dell’8 dic. 1992 (RU 1993 3165).
 
 Regolamento del Tribunale federale
 
@@ -869,45 +872,31 @@ proposte destinate all’Assemblea federale;
 
 2.
 
-emanare direttive e norme uniformi per l’allestimento degli incarti;
+...58
 
-3.58 occuparsi di tutte le ulteriori questioni amministrative non attribuite o delegate ad altri organi, al Segretario generale o ad altri funzionari.
+3.59 occuparsi di tutte le ulteriori questioni amministrative non attribuite o delegate ad altri organi, al Segretario generale o ad altri funzionari.
 
-Capo ottavo59 : Cancelleria e servizi scientifici
-Art. 2960
+Capo ottavo60 : Cancelleria e servizi scientifici
+Art. 2961
 
 Segretario generale
 
 1 Il Segretario generale provvede alla segreteria della Corte plenaria, della Confe-
 
-renza dei Presidenti e della Commissione amministrativa. Egli dirige l'amministrazione del Tribunale, ivi inclusi i servizi scientifici e amministrativi.
+renza dei Presidenti e della Commissione amministrativa. Egli dirige l’amministrazione del Tribunale, ivi inclusi i servizi scientifici e amministrativi.
 2 Egli è, in particolare, competente per:
 
 1.
 
-controllare l'amministrazione, i vari servizi e la sicurezza;
+controllare l’amministrazione, i vari servizi e la sicurezza;
 
 2.
 
 provvedere alla gestione degli edifici (utilizzazione, costruzione, locazione);
 
-3.
-
-preparare il preventivo e controllare la gestione finanziaria;
-
-4.
-
-organizzare le pubblicazioni e le relazioni pubbliche e sociali;
-
-5.
-
-dare esecuzione alle decisioni della Corte plenaria, della Conferenza dei presidenti e della Commissione amministrativa;
-
-6.
-
-fissare le ferie giudiziarie e adottare disposizioni complementari per il personale.
-
-3 La Commissione amministrativa disciplina la supplenza.
+3.62 emanare direttive e norme uniformi per l’allestimento degli incarti;
+4.63 preparare il preventivo e controllare la gestione finanziaria;
+5.64 organizzare le pubblicazioni e le relazioni pubbliche e sociali;
 
 55
 56
@@ -915,27 +904,43 @@ fissare le ferie giudiziarie e adottare disposizioni complementari per il person
 58
 59
 60
+61
+62
+63
+64
 
 Introdotto dall’O del TF del 6 set. 1990, in vigore dal 1° gen. 1991 (RU 1991 378).
-Nuovo testo del per. giusta l'O del TF dell'8 dic. 1992 (RU 1993 3165).
+Nuovo testo del per. giusta l’O del TF dell’8 dic. 1992 (RU 1993 3165).
 Introdotto dall’O del TF del 6 set. 1990, in vigore dal 1° gen. 1991 (RU 1991 378).
-Nuovo testo giusta l'O del TF dell'8 dic. 1992 (RU 1993 3165).
+Abrogato dall’art. 88 n. 1 dell’O del 27 ago. 2001 sul personale del Tribunale federale
+(RS 172.220.114).
+Nuovo testo giusta l’O del TF dell’8 dic. 1992 (RU 1993 3165).
 Introdotto dall’O del TF del 6 set. 1990, in vigore dal 1° gen. 1991 (RU 1991 378).
-Nuovo testo giusta l'O del TF dell'8 dic. 1992 (RU 1993 3165).
+Nuovo testo giusta l’O del TF dell’8 dic. 1992 (RU 1993 3165).
+Introdotto dall’art. 88 n. 1 dell’O del 27 ago. 2001 sul personale del Tribunale federale, in
+vigore dal 1° gen. 2002 (RS 172.220.114).
+Originariamente n. 3
+Originariamente n. 4
 
 13
 
 173.111.1
 
-Art. 30
-
 Giurisdizione del Tribunale federale
+
+6.65 dare esecuzione alle decisioni della Corte plenaria, della Conferenza dei presidenti e della Commissione amministrativa;
+7.66 emanare le decisioni in materia di personale secondo l’ordinanza del
+27 agosto 200167 sul personale del Tribunale federale;
+8.68 fissare le ferie giudiziarie.
+3 La Commissione amministrativa disciplina la supplenza.
+
+Art. 30
 
 Firma
 
 1 Il Segretario generale impegna il Tribunale federale con la sua firma in tutti gli af-
 
-fari amministrativi.61
+fari amministrativi.69
 2 Egli firma a due: - insieme con il Presidente del Tribunale federale, negli affari di
 
 competenza della Corte plenaria o della Conferenza dei presidenti o laddove il Presidente del Tribunale federale rappresenti quest’ultimo nei rapporti esterni (art. 22
@@ -952,7 +957,7 @@ cpv. 2);
 insieme con il presidente della Commissione amministrativa, negli affari di
 competenza di tale commissione.
 
-Art. 3162
+Art. 3170
 
 Stampa
 
@@ -962,131 +967,64 @@ che intendono adempiere la funzione di cronista giudiziario per i mass media pub
 2 I giornalisti accreditati hanno accesso alle informazioni esposte per loro nel tribu-
 
 nale e ricevono, a richiesta, le informazioni a loro destinate riguardanti procedimenti
-pendenti. Ai giornalisti che esercitano la professione a titolo principale nell'ambito
+pendenti. Ai giornalisti che esercitano la professione a titolo principale nell’ambito
 della giurisdizione federale, il tribunale offre servizi supplementari.
 3 Le direttive di accreditamento regolano i particolari.
 
-Capo nono:63 Funzionari e impiegati
-Art. 32
-
-Nomina, promozione, licenziamento
-
-1 La competenza per l’assunzione, la determinazione del salario, la promozione e il
-
-licenziamento è regolata come segue:
-1.
-
-la Commissione amministrativa è competente quando si tratti di collaboratori
-giuristi e scientifici, come pure di responsabili di servizi amministrativi, con
-riserva della competenza spettante alla Corte plenaria (art. 19 cpv. 1 n. 5);
-
-2.64 quando si tratti di altri funzionari o impiegati, è competente il Segretario generale.
-2 I presidenti delle sezioni possono presentare proposte per quanto concerne i loro
-
-collaboratori. I capi dei servizi sono sentiti previamente.
-61
-62
-63
-64
-
-14
-
-Nuovo testo giusta l’O del TF dell’8 dic. 1992 (RU 1993 3165).
-Nuovo testo giusta il n. I dell'O del TF del 14 gen. 1994, in vigore dal 1° mar. 1994 (RU
-1994 294).
-Introdotto dall’O del TF del 6 set. 1990, in vigore dal 1° gen. 1991 (RU 1991 378).
-Nuovo testo giusta l'O del TF dell'8 dic. 1992 (RU 1993 3165).
-
-Regolamento del Tribunale federale
-
-173.111.1
-
-3 Per la nomina e l’attribuzione dei collaboratori personali devono essere consultati i
-
-giudici interessati.
-Art. 33
-
-Condizioni di lavoro, disciplina
-
-1 La Commissione amministrativa e il Segretario generale decidono sulle domande di
-
-congedo,65 sulle condizioni di lavoro particolari in singoli casi, sulle attività accessorie e sulle misure disciplinari che concernono i funzionari e gli impiegati.
-2 I presidenti delle sezioni vigilano sui cancellieri, sui segretari e sugli altri collabo-
-
-ratori attribuiti alla loro sezione, nella misura in cui tale vigilanza non incomba al
-Segretario generale o al suo personale.66
-
-Capo decimo:67 Commissione di ricorso68
-Art. 3469
-
-Composizione
-
-La Commissione di ricorso è costituita da tre giudici ordinari scelti dalla Corte plenaria ma non facenti parte della Commissione amministrativa.
-Art. 3570
-
-Competenza
-
-1 Contro decisioni emanate dall’autorità di nomina in affari di carattere non pecunia-
-
-rio concernenti il personale è esperibile il ricorso alla Commissione di ricorso. Questo ricorso non è ammissibile contro decisioni della Corte plenaria.
-2 Il ricorso in affari concernenti il personale è in particolare ammissibile negli ambiti
-
-seguenti:
-1. prolungamento del periodo di prova, nomina quale impiegato permanente,
-promozione;
-2. rifiuto di rinnovare la nomina, licenziamento e disdetta del rapporto di servizio;
-3. provvedimenti disciplinari;
-4. trasferimento ad altro servizio, attribuzione di un’altra attività o diniego d’autorizzazione di un’attività accessoria.
-3 La Commissione di ricorso decide inoltre nelle controversie previste dall’art. 16
-
-dell’ordinanza del Tribunale federale del 27 settembre 199971 relativa all’applicazio65
+65
 66
 67
 68
 69
 70
-71
 
-Nuovo testo del per. giusta l’O del TF dell’8 dic. 1992 (RU 1993 3165).
-Nuovo testo del per. giusta l’O del TF dell’8 dic. 1992 (RU 1993 3165).
-Introdotto dall’O del TF del 6 set. 1990, in vigore dal 1° gen. 1991 (RU 1991 378).
-Nuovo testo giusta l'art. 17 n. 1 dell'O del TF del 27 set. 1999 relativa all'applicazione
-della legge sull'archiviazione (RS 152.21).
-Nuovo testo giusta l'art. 17 n. 1 dell'O del TF del 27 set. 1999 relativa all'applicazione
-della legge sull'archiviazione (RS 152.21).
-Nuovo testo giusta l'art. 17 n. 1 dell'O del TF del 27 set. 1999 relativa all'applicazione
-della legge sull'archiviazione (RS 152.21).
-RS 152.21
+14
 
-15
+Originariamente n. 5
+Nuovo testo giusta l’art. 88 n. 1 dell’O del 27 ago. 2001 sul personale del Tribunale federale, in vigore dal 1° gen. 2002 (RS 172.220.114).
+RS 172.220.114
+Introdotto l’art. 88 n. 1 dell’O del 27 ago. 2001 sul personale del Tribunale federale, in
+vigore dal 1° gen. 2002 (RS 172.220.114).
+Nuovo testo giusta l’O del TF dell’8 dic. 1992 (RU 1993 3165).
+Nuovo testo giusta il n. I dell’O del TF del 14 gen. 1994, in vigore dal 1° mar. 1994
+(RU 1994 294).
+
+Regolamento del Tribunale federale
 
 173.111.1
 
-Giurisdizione del Tribunale federale
+Capo nono:71 Sorveglianza
+Art. 32
+Abrogato
+Art. 33
+I presidenti delle sezioni sono responsabili della vigilanza sui cancellieri e gli altri
+collaboratori attribuiti alla loro sezione, per quanto la sorveglianza non incomba al
+segretario generale o ai quadri a lui subordinati.
 
-ne della legge sull’archiviazione in materia di diniego o restrizione della consultazione di documenti archiviati nel Tribunale federale.
-Art. 36
+Capo decimo:72 Commissione di ricorso73
+Art. 3474
 
-Procedura
+Composizione
 
-La procedura di ricorso è disciplinata conformemente alle disposizioni della legge
-federale sulla procedura amministrativa72 (art. 1 cpv. 2 lett. b ed art. 44 segg.).
+1 La Commissione di ricorso è costituita di tre giudici ordinari. Essa è presieduta dal
 
-Disposizioni finali73
-Art. 3774
+presidente del Tribunale federale. Due giudici sono eletti dalla Corte plenaria.
+2 Per i ricorsi previsti dall’articolo 81 dell’ordinanza del 27 agosto 200175 sul perso-
 
-Disposizioni finali del regolamento del 14 dicembre 1978
+nale del Tribunale federale, la Commissione è composta dei tre giudici e di due rappresentanti scelti dal personale.
+3 La Commissione di ricorso istruisce e redige le proprie decisioni senza l’ausilio di
 
-1 Il regolamento del Tribunale federale svizzero del 21 ottobre 194475 è abrogato.
-2 Il presente regolamento entra in vigore il 1° febbraio 1979.
+un cancelliere.
+Art. 3576
 
-Art. 3876
+Competenza
 
-Disposizione finale della modifica del 6 settembre 199077
+La Commissione di ricorso decide nelle controversie previste dall’articolo 16 dell’ordinanza del Tribunale federale del 27 settembre 199977 relativa all’applicazione
+della legge sull’archiviazione, dall’articolo 19 delle direttive del 24 agosto 199478
+concernenti la cronaca giudiziaria presso il Tribunale federale e dall’articolo 81
+dell’ordinanza del 27 agosto 200179 sul personale del Tribunale federale.
 
-1 Gli articoli 10 e 19 a 26 del regolamento del 14 dicembre 197878, come pure il regolamento del 6 luglio 193279 concernente la cancelleria del Tribunale federale, sono
-abrogati.
-2 La presente modificazione entra in vigore il 1° gennaio 1991.
+71
 
 72
 73
@@ -1096,6 +1034,60 @@ abrogati.
 77
 78
 79
+
+Introdotto dall’O del TF del 6 set. 1990 (RU 1991 378). Nuovo testo giusta l’art. 88 n. 1
+dell’O del 27 ago. 2001 sul personale del Tribunale federale, in vigore dal 1° gen. 2002
+(RS 172.220.114).
+Introdotto dall’O del TF del 6 set. 1990, in vigore dal 1° gen. 1991 (RU 1991 378).
+Nuovo testo giusta l’art. 17 n. 1 dell’O del TF del 27 set. 1999 relativa all’applicazione
+della legge sull’archiviazione (RS 152.21).
+Nuovo testo giusta l’art. 88 n. 1 dell’O del 27 ago. 2001 sul personale del Tribunale
+federale, in vigore dal 1° gen. 2002 (RS 172.220.114).
+RS 172.220.114
+Nuovo testo giusta l’art. 88 n. 1 dell’O del 27 ago. 2001 sul personale del Tribunale
+federale, in vigore dal 1° gen. 2002 (RS 172.220.114).
+RS 152.21
+RS 173.111.18
+RS 172.220.114
+
+15
+
+173.111.1
+
+Art. 36
+
+Giurisdizione del Tribunale federale
+
+Procedura
+
+La procedura di ricorso è disciplinata conformemente alle disposizioni della legge
+federale del 20 dic. 196880 sulla procedura amministrativa (art. 1 cpv. 2 lett. b ed art.
+44 segg.).
+
+Disposizioni finali81
+Art. 3782
+
+Disposizioni finali del regolamento del 14 dicembre 1978
+
+1 Il regolamento del Tribunale federale svizzero del 21 ottobre 194483 è abrogato.
+2 Il presente regolamento entra in vigore il 1° febbraio 1979.
+
+Art. 3884
+
+Disposizione finale della modifica del 6 settembre 199085
+
+1 Gli articoli 10 e 19 a 26 del regolamento del 14 dicembre 197886, come pure il regolamento del 6 luglio 193287 concernente la cancelleria del Tribunale federale, sono
+abrogati.
+2 La presente modificazione entra in vigore il 1° gennaio 1991.
+
+80
+81
+82
+83
+84
+85
+86
+87
 
 16
 
