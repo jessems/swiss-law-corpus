@@ -4,17 +4,19 @@ sr: "916.113.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/15"
 title: "Verordnung vom 7. Dezember 1998 über die Verwertung sowie die Ein- und Ausfuhr von Kartoffeln (Kartoffelverordnung)"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/15/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-15-20040101-de-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/15/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-15-20050101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-916.113.11
 Verordnung
 über die Verwertung sowie die Ein- und Ausfuhr
 von Kartoffeln
+
+916.113.11
+
 (Kartoffelverordnung)
-vom 7. Dezember 1998 (Stand am 30. Dezember 2003)
+vom 7. Dezember 1998 (Stand am 7. Dezember 2004)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 21 Absätze 2 und 4, 24 Absatz 1, 177 Absatz 1 und 180
@@ -112,21 +114,25 @@ entstehen und nicht durch Mitgliederbeiträge gedeckt sind, kann die beauftragte
 Organisation angemessene Gebühren erheben. Die Gebühren müssen zuvor vom
 Eidgenössischen Volkswirtschaftsdepartement genehmigt werden.
 
-2
-
-Kartoffelverordnung
-
-916.113.11
-
 2. Abschnitt: Verwertung von Kartoffeln (exkl. Saatkartoffeln)
 Art. 73
 
 Beiträge
 
-Der Bund richtet für die Verwertung der Kartoffeln (exkl. Saatkartoffeln) für die
-Dauer vom 1. Juli 2003 bis zum 31. Dezember 2007 einen Pauschalbeitrag von
-jährlich 18 Millionen Franken aus.
+Der Bund richtet für die Verwertung der Kartoffeln (exkl. Saatkartoffeln) jährlich
+einen Pauschalbeitrag aus.
+3
+
+2
+
+Fassung gemäss Ziff. I der V vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 4907).
+
+Kartoffelverordnung
+
 Art. 8
+
+916.113.11
 
 Verwertungsmassnahmen
 
@@ -164,7 +170,9 @@ Produzentinnen und Produzenten, die auf eigene Rechnung und Gefahr produzierte u
 
 b.
 
-Lagerhalterinnen und Lagerhalter, die auf eigene Rechnung und Gefahr deklassierte Kartoffeln auf dem Betrieb verfüttern oder zur Verfütterung weiterverkaufen.4
+Lagerhalterinnen und Lagerhalter, die auf eigene Rechnung und Gefahr
+deklassierte Kartoffeln auf dem Betrieb verfüttern oder zur Verfütterung
+weiterverkaufen.4
 
 2 Die Produzentinnen und Produzenten haben die Gesuche für Beiträge samt Men-
 
@@ -174,23 +182,7 @@ genangabe bis zum 31. Dezember des laufenden Jahres bei der beauftragten Organis
 zum 30. November des laufenden Jahres ihren Lagerbestand beim Bundesamt zu
 melden. Die Gesuche für Beiträge samt Mengenangabe haben sie bis zum 31. Mai
 des folgenden Jahres bei der beauftragten Organisation einzureichen.5
-3
-4
-5
-
-Fassung gemäss Ziff. I der V vom 30. Okt. 2002, in Kraft seit 1. Juli 2003
-(AS 2002 4062).
-Fassung gemäss Ziff. I der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 4062).
-Eingefügt durch Ziff. I der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 4062).
-
-3
-
-916.113.11
 Art. 10
-
-Landwirtschaft
 
 Kontrolle der deklassierten Kartoffeln
 
@@ -201,6 +193,20 @@ enangabe.
 
 Lagerhalter die vom Kontrolleur korrigierte Menge, so werden die Kartoffeln unter
 Aufsicht gewogen. Liegt das Resultat um zehn Prozent oder mehr über der Mengenangabe des Kontrolleurs, so trägt die beauftragte Organisation die Kosten für die
+4
+5
+
+Fassung gemäss Ziff. I der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 4062).
+Eingefügt durch Ziff. I der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 4062).
+
+3
+
+916.113.11
+
+Landwirtschaft
+
 Wägung. In allen anderen Fällen trägt die Produzentin oder der Produzent oder die
 Lagerhalterin oder der Lagerhalter die Kosten für die Wägung.6
 3 Die Kosten für die Wägung werden nach einem üblichen Stundensatz für landwirt-
@@ -234,9 +240,18 @@ anzuwenden. Bei den Angeboten sind die Transportkosten mit einzuschliessen.
 Anbieterin sich der beauftragten Organisation gegenüber schriftlich verpflichtet, den
 Produzentinnen und Produzenten den von der beauftragten Organisation nach Anhörung der interessierten Kreise festgelegten Mindestpreis für die gelieferten Kartoffeln zu bezahlen.
 
+3. Abschnitt: Verwertung von Saatkartoffeln
+Art. 139
+
+Pauschalbeitrag für die Verwertung
+
+Der Bund richtet für die Verwertung von inländischen Saatkartoffeln, die nicht für
+den Anbau im Inland vermarktet werden können, jährlich einen Pauschalbeitrag aus.
+
 6
 7
 8
+9
 
 4
 
@@ -244,21 +259,14 @@ Fassung gemäss Ziff. I der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 4062).
 SR 172.056.1
 SR 172.056.11
+Fassung gemäss Ziff. I der V vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 4907).
 
 Kartoffelverordnung
 
-916.113.11
-
-3. Abschnitt: Verwertung von Saatkartoffeln
-Art. 139
-
-Pauschalbeitrag für die Verwertung
-
-Der Bund richtet für die Verwertung von inländischen Saatkartoffeln, die nicht für
-den Anbau im Inland vermarktet werden können, für die Dauer vom 1. Juli 2003 bis
-zum 31. Dezember 2007 einen Pauschalbeitrag von jährlich 2,6 Millionen Franken
-aus.
 Art. 14
+
+916.113.11
 
 Verwertungsmassnahmen
 
@@ -308,21 +316,16 @@ zu belegen.
 2 Das Bundesamt spricht die Beiträge nach Massgabe der zur Verfügung stehenden
 
 Mittel in der Reihenfolge des Eingangs der Beitragsgesuche zu.
+3 Am Tag der Ausschöpfung der Beitragslimite oder der Mengenbeschränkung wer-
 
-9
-
-Fassung gemäss Ziff. I der V vom 30. Okt. 2002, in Kraft seit 1. Juli 2003
-(AS 2002 4062).
+den die Beiträge proportional auf die an diesem Tag eingegangenen Gesuche
+gekürzt.
 
 5
 
 916.113.11
 
 Landwirtschaft
-
-3 Am Tag der Ausschöpfung der Beitragslimite oder der Mengenbeschränkung wer-
-
-den die Beiträge proportional auf die an diesem Tag eingegangenen Gesuche gekürzt.
 
 3. Kapitel: Einfuhr
 1. Abschnitt: Grundsätze
@@ -359,11 +362,16 @@ Veredlungskartoffeln.
 geteilt:
 a.
 
-Halbfabrikate;
+Halbfabrikate zur Herstellung von Produkten der Tarifnummern 2103.9000
+und 2104.1000;
 
 b.
 
-Fertigprodukte.
+Halbfabrikate, andere;
+
+c.
+
+Fertigprodukte.10
 
 4 Die Zuordnung der Zolltarifnummern zu den einzelnen Warenkategorien ist im
 
@@ -388,7 +396,12 @@ Das Eidgenössische Volkswirtschaftsdepartement kann die Teilzollkontingente
 Kartoffeln und Kartoffelprodukte bei ungenügender Versorgung des inländischen
 Marktes nach Anhörung der interessierten Kreise vorübergehend erhöhen.
 
+10
+
 6
+
+Fassung gemäss Ziff. I der V vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 4907).
 
 Kartoffelverordnung
 
@@ -454,15 +467,19 @@ Art. 25
 
 Zuteilung
 
-Zollkontingentsanteile für Kartoffelprodukte werden durch Versteigerung zugeteilt.
+1 Zollkontingentsanteile für Kartoffelprodukte werden durch Versteigerung zuge-
 
+teilt.
 7
 
 916.113.11
 
 Landwirtschaft
 
-Art. 2610
+2 Für Halbfabrikate nach Artikel 18 Absatz 3 Buchstabe a sind nur Personen zoll-
+
+kontingentanteilsberechtigt, welche diese Produkte im eigenen Betrieb weiterverarbeiten.11
+Art. 2612
 
 4. Kapitel: Schlussbestimmungen
 Art. 27
@@ -471,18 +488,21 @@ Vollzug
 
 Das Bundesamt vollzieht diese Verordnung, soweit damit nicht andere Behörden
 betraut sind.
-Art. 2811
+Art. 2813
 Art. 29
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1999 in Kraft.
 
-10
 11
+12
+13
 
 8
 
+Eingefügt durch Ziff. I der V vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 4907).
 Aufgehoben durch Ziff. I der V vom 26. Nov. 2003, mit Wirkung seit 1. Jan. 2004
 (AS 2003 5419).
 Aufgehoben durch Ziff. I der V vom 26. Nov. 2003, mit Wirkung seit 1. Jan. 2004
@@ -494,7 +514,7 @@ Kartoffelverordnung
 Anhang
 (Art. 18 Abs. 4)
 
-Tarifnummer12
+Tarifnummer14
 
 Warenbezeichnung
 
@@ -525,7 +545,7 @@ Fertigprodukte
 2005.2021, 2022
 2005.2092, 2093
 
-12
+14
 
 Kartoffeln, auch in Wasser oder Dampf gekocht, gefroren, innerhalb des
 Zollkontingents Nr. 14 eingeführt
