@@ -4,8 +4,8 @@ sr: "361.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/258"
 title: "Ordonnance du 31 mai 2000 sur le système d'information fondé sur les profils d'ADN (Ordonnance ADNS)"
 lang: "fr"
-version: "2000-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/258/20000701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-258-20000701-fr-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/258/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-258-20020101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance
 sur le système d’information fondé sur les profils d’ADN
 (Ordonnance ADNS)
-du 31 mai 2000 (Etat le 11 juillet 2000)
+du 31 mai 2000 (Etat le 22 janvier 2002)
 
 Le Conseil fédéral suisse,
 vu les art. 351septies et 351octies du code pénal (CP)1,
@@ -30,7 +30,7 @@ But
 1 La
 
 Confédération gère aux fins d’identification des délinquants, un système
-d’information permettant d'effectuer:
+d’information permettant d’effectuer:
 a.
 
 sur le plan national, la comparaison de profils d’ADN;
@@ -308,7 +308,7 @@ Déroulement
 d’identité connues ou des données relatives aux lieux de l’infraction au Service
 AFIS. Elle ne transmet pour le traitement dans le système d’information que les
 données qui satisfont aux exigences de la présente ordonnance.
-2 L'institut établit le profil d’ADN et le transmet avec le numéro de contrôle du processus au Service de coordination qui les saisit dans le système d’information et les
+2 L’institut établit le profil d’ADN et le transmet avec le numéro de contrôle du processus au Service de coordination qui les saisit dans le système d’information et les
 
 4
 
@@ -387,8 +387,8 @@ a.
 
 à la demande de l’autorité requérante; celle-ci doit ordonner l’effacement
 des profils d’ADN établis dans les cas énoncés à l’art. 5 lorsqu’il s’est avéré,
-au cours de l'enquête, que la personne concernée ne pouvait être l'auteur de
-l'infraction;
+au cours de l’enquête, que la personne concernée ne pouvait être l’auteur de
+l’infraction;
 
 b.
 
@@ -500,39 +500,7 @@ Art. 21
 Saisie de profils d’ADN existants
 
 Les profils d’ADN établis avant l’entrée en vigueur de la présente ordonnance peuvent être saisis dans le système d’information s’ils satisfont aux exigences de celleci.
-Art. 22
-
-Traitement d’autres données personnelles dans IPAS
-
-1 Jusqu’à l’entrée en vigueur de l’ordonnance IPAS, le traitement, dans IPAS, des
-
-données relatives à des personnes faisant l’objet d’un traitement signalétique par le
-Service AFIS est régi par les dispositions de l’ordonnance du 1er décembre 1986
-concernant le Service d’identification7, notamment par les art. 10 à 18.
-
-6
-7
-
-RS 172.010.58
-RS 172.213.57
-
-7
-
-361.1
-
-Coordination et prestation de service de la police
-
-2 Lors du prélèvement de frottis de la muqueuse jugale, une note est saisie dans
-IPAS sur l’existence d’un profil d’ADN en sus des données mentionnées à l’art. 12
-de l’ordonnance du 1er décembre 1986 concernant le Service d’identification.
-3 Lorsque le matériel signalétique traité concorde avec des empreintes digitales conservées dans AFIS, le Service AFIS communique les autres données personnelles
-conservées dans IPAS à l’autorité requérante et aux autorités concernées.
-4 Lors de l’effacement de profils d’ADN selon les art. 15 et 16, les autres données
-relatives à la personne concernée, conservées dans IPAS, sont effacées, si aucun autre matériel signalétique ne se rapporte à la même personne.
-5 Lorsque les autres données conservées dans IPAS ne peuvent pas être effacées, la
-
-note établie selon l’al. 2 portant sur l’existence d’un profil d’ADN devra être effacée
-en même temps que le profil d’ADN.
+Art. 227
 Art. 23
 
 Entrée en vigueur et durée de validité
@@ -540,4 +508,16 @@ Entrée en vigueur et durée de validité
 La présente ordonnance entre en vigueur le 1er juillet 2000 et a effet jusqu’au
 31 décembre 2004.
 
+6
+7
+
+RS 172.010.58
+Abrogé par l'art. 19 ch. 1 de l'O IPAS du 21 nov. 2001 (RS 361.2)
+
+7
+
+361.1
+
 8
+
+Coordination et prestation de service de la police
