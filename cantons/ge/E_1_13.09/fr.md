@@ -1,0 +1,89 @@
+---
+jurisdiction: "GE"
+number: "E 1 13.09"
+title: "Règlement fixant le tarif des émoluments en matière de changement de nom"
+lang: "fr"
+version: "2001-09-27"
+source: "https://www.lexfind.ch/tolv/173723/fr"
+lexfind: "https://www.lexfind.ch/fe/de/tol/31270"
+format: "pdf"
+---
+
+Règlement fixant le tarif des émoluments en
+matière de changement de nom
+
+E 1 13.09
+
+Tableau historique
+du 8 décembre 1999
+(Entrée en vigueur : 1 er janvier 2000)
+
+Le CONSEIL D'ETAT de la République et canton de Genève,
+vu l'article 10 de la loi sur l'état civil, du 19 décembre 1953,
+arrête :
+Art. 1 Disposition générale
+Le département des institutions perçoit des taxes et émoluments conformément aux articles 1 à 6 du règlement sur les émoluments de l'administration cantonale, du 15 septembre
+1975, et au tarif prévu à l'article 2.
+Art. 2 Changement de nom
+Changement de nom en application de l'article 30, alinéa 1, du code civil :
+1°
+
+francisation du prénom
+
+gratuit
+
+2°
+
+changement de prénom
+
+200 F
+
+3°
+
+changement de nom d'un enfant
+
+250 F
+
+4°
+
+option de nom conformément à la loi fédérale sur le droit international privé, du 18 décembre 1987
+120 F
+
+5°
+
+autre cas
+
+500 F
+
+Art. 3 Indigence
+Sur requête, les émoluments prévus à l'article 2 peuvent être remis, partiellement ou totalement, à une personne privée de ressources suffisantes.
+Art. 4 Perception
+1 La direction cantonale de l'état civil est habilitée à percevoir les émoluments dès le dépôt de la requête et à différer l'examen de celle-ci en cas de non-paiement.
+2 Les émoluments restent acquis ou dus en cas de rejet ou de retrait de la requête.
+Art. 5 Clause abrogatoire
+Le règlement fixant le tarif des émoluments en matière de changement de nom et des émoluments perçus par la direction cantonale de l'état civil, du 18 décembre 1991, est abrogé.
+Art. 6 Entrée en vigueur
+Le présent règlement entre en vigueur le 1 er janvier 2000.
+
+RSG
+
+Intitulé
+
+E 1 13.09
+
+R fixant le tarif des émoluments en matière de changement de nom
+
+Date d'adoption
+
+Entrée en vigueur
+
+08.12.1999
+
+01.01.2000
+
+19.09.2001
+
+27.09.2001
+
+Modification :
+1. a. : 2/2
