@@ -4,36 +4,33 @@ sr: "0.742.105"
 eli: "https://fedlex.data.admin.ch/eli/cc/1959/605_627_607"
 title: "Abkommen vom 20. Oktober 1955 über die Gründung der «Eurofima», Europäische Gesellschaft für die Finanzierung von Eisenbahnmaterial (mit Zusatzprotokoll und Unterzeichnungsprotokoll)"
 lang: "de"
-version: "1998-05-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/605_627_607/19980504/de/pdf-a/fedlex-data-admin-ch-eli-cc-1959-605_627_607-19980504-de-pdf-a.pdf"
+version: "2001-11-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/605_627_607/20011121/de/pdf-a/fedlex-data-admin-ch-eli-cc-1959-605_627_607-20011121-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 Originaltext
 
-0.742.105
-
 Abkommen
 über die Gründung der «Eurofima»,
 Europäische Gesellschaft für die Finanzierung
 von Eisenbahnmaterial
+
+0.742.105
+
 Abgeschlossen in Bern am 20. Oktober 1955
 Von der Bundesversammlung genehmigt am 22. Dezember 19551
 Schweizerische Ratifikationsurkunde hinterlegt am 30. März 1956
 In Kraft getreten für die Schweiz am 22. Juli 1959
 
-(Stand am 15. März 2005)
+(Stand am 20. August 2002)
 
 Die Regierungen der Bundesrepublik Deutschland, der Republik Österreich, des
-Königreichs Belgien, des Königreichs Dänemark, Spaniens, der Französischen
-Republik, der Italienischen Republik, des Grossherzogtums Luxemburg, des
-Königreichs Norwegen, des Königreichs der Niederlande, der Portugiesischen
-Republik, Schwedens, der Schweizerischen Eidgenossenschaft und der Föderativen
-Volksrepublik Jugoslawien,
+Königreichs Belgien, des Königreichs Dänemark, Spaniens, der Französischen Republik, der Italienischen Republik, des Grossherzogtums Luxemburg, des Königreichs Norwegen, des Königreichs der Niederlande, der Portugiesischen Republik,
+Schwedens, der Schweizerischen Eidgenossenschaft und der Föderativen Volksrepublik Jugoslawien,
 in der Erwägung, dass die Eisenbahnen ihre Aufgabe in der Gesamtwirtschaft nur
 dann erfüllen können, wenn sie in der Lage sind, die einer normalen Erneuerung und
-einer unumgänglichen Modernisierung des rollenden Materials entsprechenden
-Investitionen durchzuführen; dass die Fortschritte, die bei der Standardisierung und
+einer unumgänglichen Modernisierung des rollenden Materials entsprechenden Investitionen durchzuführen; dass die Fortschritte, die bei der Standardisierung und
 bei der gemeinsamen Verwendung des Materials erzielt wurden, ihre logische Ergänzung in der Einführung eines Verfahrens zur internationalen Finanzierung der
 Materialeinkäufe finden;
 in der Erwägung, dass ein solches Finanzierungsverfahren zur Festigung der Bemühungen auf technischem Gebiet um eine fortschreitende Integration der Eisenbahnen
@@ -44,8 +41,10 @@ in der Erwägung, dass die Deutsche Bundesbahn, die Nationale Gesellschaft der
 französischen Eisenbahnen, die Italienischen Staatsbahnen, die Nationale Gesellschaft der belgischen Eisenbahnen, die Schweizerischen Bundesbahnen, die Niederländischen Eisenbahnen, die Schwedischen Staatsbahnen, das Nationale Netz der
 Spanischen Eisenbahnen, die Nationale Gesellschaft der Luxemburgischen Eisenbahnen, die Jugoslawischen Eisenbahnen, die Portugiesische Eisenbahngesellschaft,
 die Österreichischen Bundesbahnen, die Dänischen Staatsbahnen, die Norwegischen
-Staatsbahnen vereinbart haben, die «Eurofima», Europäische Gesellschaft für die
-Finanzierung von Eisenbahnmaterial (im nachstehenden «Die Gesellschaft» genannt) zu gründen;
+Staatsbahnen vereinbart haben, die «Eurofima», Europäische Gesellschaft für die Finanzierung von Eisenbahnmaterial (im nachstehenden «Die Gesellschaft» genannt)
+zu gründen;
+in der Erwägung, dass die Gesellschaft sowohl nach ihrer Zusammensetzung als
+auch nach ihrem Zweck einem öffentlichen Interesse dient und ein Gebilde internationaler Prägung darstellt;
 
 AS 1959 605; BBl 1955 II 1005
 1
@@ -57,19 +56,14 @@ AS 1959 603
 
 Eisenbahnen
 
-in der Erwägung, dass die Gesellschaft sowohl nach ihrer Zusammensetzung als
-auch nach ihrem Zweck einem öffentlichen Interesse dient und ein Gebilde internationaler Prägung darstellt;
 in der Feststellung, dass die Gesellschaft den Zweck hat, die Ausrüstung und den der
 Öffentlichkeit dienenden Betrieb der Eisenbahnen der Vertragsparteien zu bestmöglichen Bedingungen zu fördern;
 von dem Wunsche geleitet, unter diesen Umständen jede der Gesellschaft mögliche
 Unterstützung zu gewähren;
-in der Erkenntnis, dass die Tätigkeit der Gesellschaft auf wirtschaftlichem und
-Finanziellem Gebiet durch Ausnahmeregelungen begünstigt werden muss, und dass
+in der Erkenntnis, dass die Tätigkeit der Gesellschaft auf wirtschaftlichem und Finanziellem Gebiet durch Ausnahmeregelungen begünstigt werden muss, und dass
 die Gründung und Tätigkeit der Gesellschaft nicht dazu führen darf, dass den beteiligten Eisenbahnverwaltungen höhere Lasten an Steuern und Abgaben erwachsen,
-als wenn jede von ihnen ihre Materialeinkäufe mit eigenen Mitteln finanzieren
-würde;
-in der Erwägung, dass der Kredit der Gesellschaft, die ihre Materialeinkäufe grossenteils durch Anleihen finanzieren muss, nur geschaffen und aufrechterhalten
-werden kann, wenn die von den Eisenbahnverwaltungen der Gesellschaft gegenüber
+als wenn jede von ihnen ihre Materialeinkäufe mit eigenen Mitteln finanzieren würde;
+in der Erwägung, dass der Kredit der Gesellschaft, die ihre Materialeinkäufe grossenteils durch Anleihen finanzieren muss, nur geschaffen und aufrechterhalten werden kann, wenn die von den Eisenbahnverwaltungen der Gesellschaft gegenüber
 eingegangenen Verpflichtungen unter allen Umständen eingehalten werden;
 haben die unterzeichneten Vertreter ernannt, die ordnungsgemäss bevollmächtigt,
 folgendes vereinbart haben:
@@ -99,11 +93,6 @@ den Sitz der Gesellschaft,
 –
 
 den Zweck,
-In der AS nicht veröffentlicht.
-
-Gründung der Eurofima
-
-0.742.105
 
 –
 
@@ -112,6 +101,11 @@ die Dauer,
 –
 
 die Bedingungen für die Aufnahme einer Eisenbahnverwaltung in die Gesellschaft als Aktionär,
+In der AS nicht veröffentlicht.
+
+Gründung der Eurofima
+
+0.742.105
 
 –
 
@@ -133,21 +127,21 @@ enthalten), bedürfen der Zustimmung der Regierung des Sitzstaates.
 d) die Regierung des Sitzstaates wird unverzüglich den anderen Regierungen alle
 von der Gesellschaft beschlossenen Statutenänderungen mitteilen. In den Fällen der
 Absätze b und c dieses Artikels werden diese Änderungen innerhalb einer Frist von
-3 Monaten, gerechnet von der Bekanntgabe der Änderungen an, wirksam, wenn
-keine Regierung, deren Zustimmung nach den genannten Absätzen erforderlich ist,
+3 Monaten, gerechnet von der Bekanntgabe der Änderungen an, wirksam, wenn keine Regierung, deren Zustimmung nach den genannten Absätzen erforderlich ist,
 Einspruch erhoben hat. Solche Einsprüche sind der Regierung des Sitzstaates mitzuteilen, die sie den anderen Regierungen zur Kenntnis bringt.
 e) Erhebt eine Regierung Einspruch, so wird sie mit den anderen Regierungen auf
 Ersuchen einer derselben in Beratung eintreten, um die Zweckmässigkeit der betreffenden Änderungen zu prüfen.
 Art. 3
-a) Wenn die zwischen der Gesellschaft und den Eisenbahnverwaltungen abgeschlossenen Verträge über die Zurverfügungstellung des durch die Gesellschaft
-gekauften Materials dem Recht des Sitzstaates unterworfen werden, bleibt die Gesellschaft solange Eigentümerin des betreffenden Materials, sofern darüber nicht
-ausdrücklich etwas anderes vereinbart ist, bis sie den vollständigen Kaufpreis erhalten hat, ohne dass eine Eintragung in das Register notwendig ist. In diesem Falle hat
-die Gesellschaft, wenn ein Vertrag wegen Verzugs einer Eisenbahnverwaltung
-hinfällig wird, das Recht, neben Schadenersatz wegen Nichterfüllung des Vertrages
-auch die Rückgabe des betreffenden Materials zu verlangen, ohne die bereits empfangenen Zahlungen zurückerstatten zu müssen.
+a) Wenn die zwischen der Gesellschaft und den Eisenbahnverwaltungen abgeschlossenen Verträge über die Zurverfügungstellung des durch die Gesellschaft gekauften Materials dem Recht des Sitzstaates unterworfen werden, bleibt die Gesellschaft solange Eigentümerin des betreffenden Materials, sofern darüber nicht ausdrücklich etwas anderes vereinbart ist, bis sie den vollständigen Kaufpreis erhalten
+hat, ohne dass eine Eintragung in das Register notwendig ist. In diesem Falle hat die
+Gesellschaft, wenn ein Vertrag wegen Verzugs einer Eisenbahnverwaltung hinfällig
+wird, das Recht, neben Schadenersatz wegen Nichterfüllung des Vertrages auch die
+Rückgabe des betreffenden Materials zu verlangen, ohne die bereits empfangenen
+Zahlungen zurückerstatten zu müssen.
 b) Werden die Gerichte des Sitzstaates angerufen, so werden sie über Streitigkeiten
-aus Verträgen, die zwischen der Gesellschaft und den Eisenbahnverwaltungen
-abgeschlossen und dem Recht des Sitzstaates unterworfen sind, erkennen.
+aus Verträgen, die zwischen der Gesellschaft und den Eisenbahnverwaltungen abgeschlossen und dem Recht des Sitzstaates unterworfen sind, erkennen.
+Art. 4
+a) Die Regierungen werden ihren Eisenbahnverwaltungen die Genehmigungen erteilen, die sie für alle Handlungen, die sich auf die Gründung der Gesellschaft beziehen, benötigen.
 
 3
 
@@ -155,10 +149,6 @@ abgeschlossen und dem Recht des Sitzstaates unterworfen sind, erkennen.
 
 Eisenbahnen
 
-Art. 4
-a) Die Regierungen werden ihren Eisenbahnverwaltungen die Genehmigungen
-erteilen, die sie für alle Handlungen, die sich auf die Gründung der Gesellschaft
-beziehen, benötigen.
 b) Die Regierungen werden alle Handlungen ihrer Eisenbahnverwaltungen erleichtem, die sich auf die Tätigkeit der Gesellschaft beziehen.
 Art. 5
 a) Falls der Staat nicht schon auf Grund bestehender innerstaatlicher Bestimmungen
@@ -183,24 +173,21 @@ von gemeinsamem Interesse sowie über die sich hiefür notwendig erweisenden
 Massnahmen beraten.
 Art. 7
 a) Die an diesem Abkommen beteiligten Regierungen werden, soweit erforderlich,
-die notwendigen Massnahmen treffen, damit die von der Gesellschaft getätigten
-Geschäfte zur Versorgung der Eisenbahnverwaltungen mit Eisenbahnmaterial, mit
-sofortigem oder späterem Eigentumsübergang, so durchgeführt werden können, dass
+die notwendigen Massnahmen treffen, damit die von der Gesellschaft getätigten Geschäfte zur Versorgung der Eisenbahnverwaltungen mit Eisenbahnmaterial, mit sofortigem oder späterem Eigentumsübergang, so durchgeführt werden können, dass
 sich daraus im Vergleich zum unmittelbaren Erwerb gleichen Materials durch die
 Eisenbahnverwaltungen keine zusätzlichen steuerlichen Belastungen ergeben.
 b) In gleicher Weise werden die Regierungen, soweit erforderlich, die notwendigen
 Massnahmen treffen, damit die Ein- und Ausfuhr von Eisenbahnmaterial im Rahmen
-der im vorstehenden Absatz umschriebenen Geschäfte so durchgeführt werden
+der im vorstehenden Absatz umschriebenen Geschäfte so durchgeführt werden können, dass sich daraus im Vergleich zur unmittelbaren Ein- und Ausfuhr gleichen
+Materials durch die Eisenbahnverwaltungen keine zusätzlichen Steuerund Zollbelastungen ergeben.
+c) Die besonderen steuerlichen Vorteile, die der Sitzstaat der Gesellschaft für ihre
+Gründung und ihre Geschäftstätigkeit gewährt, bilden Gegenstand eines zwischen
 4
 
 Gründung der Eurofima
 
 0.742.105
 
-können, dass sich daraus im Vergleich zur unmittelbaren Ein- und Ausfuhr gleichen
-Materials durch die Eisenbahnverwaltungen keine zusätzlichen Steuerund Zollbelastungen ergeben.
-c) Die besonderen steuerlichen Vorteile, die der Sitzstaat der Gesellschaft für ihre
-Gründung und ihre Geschäftstätigkeit gewährt, bilden Gegenstand eines zwischen
 der Regierung des Sitzstaates und den übrigen am Abkommen beteiligten Regierungen abgeschlossenen Zusatzprotokolls zu diesem Abkommen.
 Art. 8
 Die an diesem Abkommen beteiligten Regierungen werden, soweit erforderlich, die
@@ -227,33 +214,27 @@ c) Der Beitritt zu diesem Abkommen hat den Beitritt zu dem in Artikel 7, Absatz 
 erwähnten Zusatzprotokoll zur Folge.
 Art. 12
 Dieses Abkommen ist für die Dauer des Bestehens der Gesellschaft abgeschlossen.
-
-5
+Art. 13
+a) Eine an diesem Abkommen beteiligte Regierung, von der keine Eisenbahnverwaltung Aktionär der Gesellschaft ist oder von der alle Eisenbahnverwaltungen als
+Aktionär aus der Gesellschaft ausgeschieden sind, kann vom Abkommen durch eine
+Mitteilung an die Schweizerische Regierung, unter Einhaltung einer dreimonatigen
+Kündigungsfrist, zurücktreten. Tritt jedoch die Regierung des Sitzstaates vom Ab5
 
 0.742.105
 
 Eisenbahnen
 
-Art. 13
-a) Eine an diesem Abkommen beteiligte Regierung, von der keine Eisenbahnverwaltung Aktionär der Gesellschaft ist oder von der alle Eisenbahnverwaltungen als
-Aktionär aus der Gesellschaft ausgeschieden sind, kann vom Abkommen durch eine
-Mitteilung an die Schweizerische Regierung, unter Einhaltung einer dreimonatigen
-Kündigungsfrist, zurücktreten. Tritt jedoch die Regierung des Sitzstaates vom Abkommen zurück, so wird sie aus dem Abkommen so lange nicht entlassen, als der
+kommen zurück, so wird sie aus dem Abkommen so lange nicht entlassen, als der
 Sitz der Gesellschaft nicht in einen anderen Staat verlegt ist.
 b) Ist eine Regierung gemäss diesem Artikel aus dem Abkommen ausgeschieden, so
-werden dadurch ihre Verpflichtungen aus Art. 5 für die Verbindlichkeiten ihrer
-Eisenbahnverwaltung oder Eisenbahnverwaltungen, die diese als Aktionär der
-Gesellschaft eingegangen sind, nicht berührt.
+werden dadurch ihre Verpflichtungen aus Art. 5 für die Verbindlichkeiten ihrer Eisenbahnverwaltung oder Eisenbahnverwaltungen, die diese als Aktionär der Gesellschaft eingegangen sind, nicht berührt.
 Artikel 14
 Jede Streitigkeit zwischen den am Abkommen beteiligten Regierungen über die
 Auslegung und Anwendung dieses Abkommens wird, mangels einer Einigung über
 ein anderes Verfahren, der Entscheidung des Internationalen Gerichtshofes unterworfen.
 Art. 15
-a) Dieses Abkommen tritt einen Monat, nachdem es von der Schweizerischen
-Regierung zusammen mit dem in Artikel 7, Absatz c erwähnten Zusatzprotokoll
-ratifiziert worden ist und wenn soviel andere Regierungen entweder ohne Ratifikationsvorbehalt unterzeichnet oder ihre Ratifikationsurkunden hinterlegt haben, dass
-der Aktienbesitz der Eisenbahnverwaltungen dieser Regierungen 80 Prozent des
-Grundkapitals der Gesellschaft ausmacht, in Kraft.
+a) Dieses Abkommen tritt einen Monat, nachdem es von der Schweizerischen Regierung zusammen mit dem in Artikel 7, Absatz c erwähnten Zusatzprotokoll ratifiziert worden ist und wenn soviel andere Regierungen entweder ohne Ratifikationsvorbehalt unterzeichnet oder ihre Ratifikationsurkunden hinterlegt haben, dass der
+Aktienbesitz der Eisenbahnverwaltungen dieser Regierungen 80 Prozent des Grundkapitals der Gesellschaft ausmacht, in Kraft.
 b) Für jeden Unterzeichner, der das Abkommen später ratifiziert, tritt es mit der
 Hinterlegung der Ratifikationsurkunde in Kraft.
 c) Die Ratifikationsurkunden werden bei der Schweizerischen Regierung hinterlegt.
@@ -264,8 +245,13 @@ Verfassungsbestimmungen ihres Landes erlauben. Bei der Unterzeichnung wird jede
 Regierung bekanntgeben, unter welchen Bedingungen und in welchem Umfange sie
 dieses Abkommen vorläufig in Kraft setzen wird.
 b) Dieser Artikel tritt für alle Regierungen, die dieses Abkommen mit oder ohne
-Ratifikationsvorbehalt unterzeichnet haben, in Kraft, sobald die Schweizerische
-Regierung dieses Abkommen und das in Artikel 7, Absatz c erwähnte Zusatzprotokoll ratifiziert hat.
+Ratifikationsvorbehalt unterzeichnet haben, in Kraft, sobald die Schweizerische Regierung dieses Abkommen und das in Artikel 7, Absatz c erwähnte Zusatzprotokoll
+ratifiziert hat.
+Art. 17
+Die Schweizerische Regierung gibt allen am Abkommen beteiligten Regierungen
+und der Gesellschaft Kenntnis von der Hinterlegung der Ratifikationsurkunden, der
+Beitrittserklärungen und Kündigungen. In gleicher Weise gibt sie den Zeitpunkt des
+Inkrafttretens des Abkommens bekannt.
 
 6
 
@@ -273,15 +259,9 @@ Gründung der Eurofima
 
 0.742.105
 
-Art. 17
-Die Schweizerische Regierung gibt allen am Abkommen beteiligten Regierungen
-und der Gesellschaft Kenntnis von der Hinterlegung der Ratifikationsurkunden, der
-Beitrittserklärungen und Kündigungen. In gleicher Weise gibt sie den Zeitpunkt des
-Inkrafttretens des Abkommens bekannt.
 Zu Urkund dessen haben die unterzeichneten Vertreter nach Mitteilung ihrer in guter
 und gehöriger Form befundenen Vollmachten das vorliegende Abkommen unterzeichnet.
-So geschehen in Bern am 20. Oktober 1955 in deutscher, französischer und italienischer Sprache, in einem einzigen Exemplar, das im Archiv der Schweizerischen
-Regierung hinterlegt wird, und von welchem sie allen Regierungen, die Mitglied der
+So geschehen in Bern am 20. Oktober 1955 in deutscher, französischer und italienischer Sprache, in einem einzigen Exemplar, das im Archiv der Schweizerischen Regierung hinterlegt wird, und von welchem sie allen Regierungen, die Mitglied der
 Europäischen Konferenz der Verkehrsminister sind, eine gleichlautende beglaubigte
 Abschrift zukommen lässt.
 (Es folgen die Unterschriften)
@@ -294,27 +274,28 @@ Eisenbahnen
 
 Zusatz-Protokoll
 Die Regierungen der Bundesrepublik Deutschland, der Republik Österreich, des
-Königreichs Belgien, des Königreichs Dänemark, Spaniens, der Französischen
-Republik, der Italienischen Republik, des Grossherzogtums Luxemburg, des
-Königreichs Norwegen, des Königreichs der Niederlande, der Portugiesischen
-Republik, Schwedens und der Föderativen Volksrepublik Jugoslawien
+Königreichs Belgien, des Königreichs Dänemark, Spaniens, der Französischen Republik, der Italienischen Republik, des Grossherzogtums Luxemburg, des Königreichs Norwegen, des Königreichs der Niederlande, der Portugiesischen Republik,
+Schwedens und der Föderativen Volksrepublik Jugoslawien
 einerseits, und
 der Regierung der Schweizerischen Eidgenossenschaft
 anderseits,
-die das Abkommen über die Gründung einer Europäischen Gesellschaft für die
-Finanzierung von Eisenbahnmaterial (im folgenden «das Abkommen» genannt)
-unterzeichnet haben
+die das Abkommen über die Gründung einer Europäischen Gesellschaft für die Finanzierung von Eisenbahnmaterial (im folgenden «das Abkommen» genannt) unterzeichnet haben
 im Hinblick auf Absatz c des Artikels 7 des Abkommens,
 in der Feststellung, dass die Statuten der Europäischen Gesellschaft für die Finanzierung von Eisenbahnmaterial (im folgenden «die Gesellschaft» genannt), die dem
 Abkommen beigefügt sind, vorsehen, dass der Sitz der Gesellschaft in Basel
 (Schweiz) sein wird,
-in der Erkenntnis, dass die Schweizerische Regierung bereit ist, der Gesellschaft
-besondere Steuervorteile für ihre Gründung und ihre Tätigkeit zu gewähren,
+in der Erkenntnis, dass die Schweizerische Regierung bereit ist, der Gesellschaft besondere Steuervorteile für ihre Gründung und ihre Tätigkeit zu gewähren,
 haben folgendes vereinbart:
+
 Art. 1
 Die Gesellschaft geniesst in der Schweiz, solange sie dort ihren Sitz hat und ohne
 dass hierdurch die Bestimmungen des Artikels 7, Absatz a und b des Abkommens
 berührt werden, folgende steuerlichen Befreiungen:
+
+3
+
+8
+
 1.
 
 Befreiung von der Emissionsabgabe auf Aktien der Gesellschaft.
@@ -323,27 +304,22 @@ Befreiung von der Emissionsabgabe auf Aktien der Gesellschaft.
 
 Befreiung von der Wehrsteuer vom Einkommen und vom Kapital und Reserven sowie von jeder an ihre Stelle tretenden künftigen direkten Bundessteuer.
 
-3.3 a) Befreiung von der Emissionsabgabe für die Titel sämtlicher nach dem
-31. März 1993 ausgegebenen Anleihen der Gesellschaft;
-b) Befreiung von der Pflicht zur Entrichtung der Umsatzabgabe für die nach
-dem 31. März 1993 getätigten Wertschriftengeschäfte der Gesellschaft;
-c) Befreiung von der Verrechnungssteuer für die Zinsen von Anleihen der
-Gesellschaft, die ausschliesslich im Ausland zur Zeichnung aufgelegt, nicht
-an schweiserischen Börsen kotiert werden und deren Zinsen- und Rückzahlungsdienst ausschliesslich von ausländischen Stellen besorgt wird.
-3
+3.
 
-8
-
-Fassung gemäss Ziff. I der Änd. vom 26. April 1994, in Kraft getreten für die Schweiz am
-4. Mai 1998 (AS 2005 1291).
-
-Gründung der Eurofima
-
-0.742.105
+Befreiung von der Emissionsabgabe, der Stempelabgabe auf Coupons3 und
+der Verrechnungssteuer für die Titel und Zinsen von Anleihen der Gesellschaft, die ausschliesslich im Ausland zur Zeichnung aufgelegt, nicht an den
+schweizerischen Börsen kotiert werden und deren Zinsen- und Rückzahlungsdienst ausschliesslich von ausländischen Stellen besorgt wird.
 
 4.
 
 Nichterhebung der Verrechnungssteuer auf die Dividenden, welche die Gesellschaft an die Bahnverwaltungen ausschüttet.
+
+Die Stempelabgabe auf Coupons wird nicht mehr erhoben (Art. 71 Abs. 1 des BG vom
+13. Okt. 1965 über die Verrechnungssteuer – SR 642.21).
+
+Gründung der Eurofima
+
+0.742.105
 
 5.
 
@@ -354,25 +330,14 @@ Nichterhebung des Zuschlages zur Grundgebühr für die Eintragung ins Handelsreg
 Befreiung von der kantonalen und kommunalen Steuer vom Einkommen und
 vom Vermögen der Gesellschaft im Kanton Basel-Stadt.
 
-7.4 Befreiung, mit Wirkung ab 1. Januar 1995, von der Mehrwertsteuer des
-Bundes, das heisst Befreiung von der Subjektiven Steuerpflicht, verbunden
-mit dem Anspruch auf Entlastung von der Vorsteuer.
 Art. 2
 Das vorstehende Protokoll tritt mit seiner Ratifizierung durch die Schweizerische
 Regierung in Kraft, die ihrerseits den anderen unterzeichneten Regierungen diese
 Ratifikation bekanntgibt.
-Zu Urkund dessen haben die unterzeichneten Vertreter, nach Mitteilung ihrer in
-guter und gehöriger Form befundenen Vollmachten das vorliegende Protokoll unterzeichnet.
-So geschehen in Bern am 20. Oktober 1955, in deutscher, französischer und italienischer Sprache, in einem einzigen Exemplar, das im Archiv der Schweizerischen
-Regierung hinterlegt wird und von welchem sie allen Regierungen, die Mitglied der
-Europäischen Konferenz der Verkehrsminister sind, gleichlautende beglaubigte
-Abschrift zukommen lässt.
+Zu Urkund dessen haben die unterzeichneten Vertreter, nach Mitteilung ihrer in guter und gehöriger Form befundenen Vollmachten das vorliegende Protokoll unterzeichnet.
+So geschehen in Bern am 20. Oktober 1955, in deutscher, französischer und italienischer Sprache, in einem einzigen Exemplar, das im Archiv der Schweizerischen Regierung hinterlegt wird und von welchem sie allen Regierungen, die Mitglied der
+Europäischen Konferenz der Verkehrsminister sind, gleichlautende beglaubigte Abschrift zukommen lässt.
 (Es folgen die Unterschriften)
-
-4
-
-Eingefügt durch Ziff. I der Änd. vom 26. April 1994, in Kraft getreten für die Schweiz am
-4. Mai 1998 (AS 2005 1291).
 
 9
 
@@ -382,8 +347,7 @@ Eisenbahnen
 
 Unterzeichnungs-Protokoll
 Die Vertreter der Regierungen, die das heute abgeschlossene Abkommen über die
-Gründung der «Eurofima», Europäische Gesellschaft für die Finanzierung von
-Eisenbahnmaterial (im folgenden «das Abkommen» genannt), unterzeichnet haben,
+Gründung der «Eurofima», Europäische Gesellschaft für die Finanzierung von Eisenbahnmaterial (im folgenden «das Abkommen» genannt), unterzeichnet haben,
 I. Haben übereinstimmend folgendes festgestellt:
 a)
 
@@ -446,8 +410,8 @@ Kraft sein wird; ausgenommen sind
 – für die Regierung des Königreichs Belgien die Artikel 5, 7a und b, 8
 und 14;
 – für die Regierung der Französischen Republik die Artikel 7a und b;
-– für die Regierung der Italienischen Republik die Artikel 3b, 5, 7a und b,
-8, 9, 11c und 14;
+– für die Regierung der Italienischen Republik die Artikel 3b, 5, 7a und
+b, 8, 9, 11c und 14;
 – für die Regierung des Grossherzogtums Luxemburg die Artikel 7a und
 b und 8.
 Bezüglich dieser Artikel haben diese Regierungen erklärt, dass sie die genannten Massnahmen ergreifen, sobald sie das Abkommen ratifiziert haben
@@ -455,9 +419,8 @@ werden.
 
 b)
 
-Die Regierungen der Republik Österreich, des Königreichs Dänemark, Spaniens, des Königreichs Norwegen, des Königreichs der Niederlande, Schwedens und der Föderativen Volksrepublik Jugoslawien haben sich bereit erklärt, sobald sie das Abkommen ratifiziert haben werden und nach
-Inkrafttreten des Artikels 16 die Massnahmen zu ergreifen, die für die Anwendung des Abkommens gefordert sind, wenn dieses in Kraft sein wird;
-ausgenommen ist
+Die Regierungen der Republik Österreich, des Königreichs Dänemark, Spaniens, des Königreichs Norwegen, des Königreichs der Niederlande, Schwedens und der Föderativen Volksrepublik Jugoslawien haben sich bereit erklärt, sobald sie das Abkommen ratifiziert haben werden und nach Inkrafttreten des Artikels 16 die Massnahmen zu ergreifen, die für die Anwendung
+des Abkommens gefordert sind, wenn dieses in Kraft sein wird; ausgenommen ist
 – für die Regierung des Königreichs der Niederlande der Artikel 5.
 Bezüglich dieses Artikels erklärt die Regierung des Königreichs der Niederlande, dass sie die Massnahmen nach Artikel 5 ergreifen wird, sobald die
 den Eisenbahnverwaltungen gehörenden Aktien derjenigen Regierungen, die
@@ -470,10 +433,11 @@ Die Regierung der Bundesrepublik Deutschland hat erklärt, sie werde die
 Massnahmen ergreifen, die für die Anwendung des Abkommens gefordert
 sind, nachdem es in der Bundesrepublik ratifiziert ist.
 
-IV. Die Regierungen Spaniens, der Französischen Republik, der Italienischen
-Republik, des Königreichs Norwegen, Schwedens und der Föderativen Volksrepublik Jugoslawien erklären unter Bezugnahme auf den Beschluss der Minister der
-Besonderen Gruppe Nr. 1 der Europäischen Konferenz der Verkehrsminister vom 8.
-Juli 1955, dass sie unter sich und in ihren Beziehungen zu den andern Unterzeichnern den französischen Wortlaut des Abkommens, des Zusatzprotokolls zum Abkommen und des vorliegenden, heute unterzeichneten Protokolls im Falle von textlichen Abweichungen als massgebend ansehen.
+IV. Die Regierungen Spaniens, der Französischen Republik, der Italienischen Republik, des Königreichs Norwegen, Schwedens und der Föderativen Volksrepublik
+Jugoslawien erklären unter Bezugnahme auf den Beschluss der Minister der Besonderen Gruppe Nr. 1 der Europäischen Konferenz der Verkehrsminister vom 8. Juli
+1955, dass sie unter sich und in ihren Beziehungen zu den andern Unterzeichnern
+den französischen Wortlaut des Abkommens, des Zusatzprotokolls zum Abkommen
+und des vorliegenden, heute unterzeichneten Protokolls im Falle von textlichen Abweichungen als massgebend ansehen.
 
 11
 
@@ -481,16 +445,18 @@ Juli 1955, dass sie unter sich und in ihren Beziehungen zu den andern Unterzeich
 
 Eisenbahnen
 
-So geschehen in Bern am 20. Oktober 1955 in französischer, deutscher und italienischer Sprache, in einem einzigen Exemplar, das im Archiv der Schweizerischen
-Regierung hinterlegt wird, und von welchem sie allen Regierungen, die Mitglieder
-der Europäischen Konferenz der Verkehrsminister sind, eine gleichlautende beglaubigte Abschrift zukommen lässt.
+So geschehen in Bern am 20. Oktober 1955 in französischer, deutscher und italienischer Sprache, in einem einzigen Exemplar, das im Archiv der Schweizerischen Regierung hinterlegt wird, und von welchem sie allen Regierungen, die Mitglieder der
+Europäischen Konferenz der Verkehrsminister sind, eine gleichlautende beglaubigte
+Abschrift zukommen lässt.
 (Es folgen die Unterschriften)
 
-Geltungsbereich des Abkommens am 27. Januar 2005
+Geltungsbereich des Abkommens am 21. November 2001
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+
+In-Kraft-Treten
 
 Belgien
 Bosnien und Herzegowina
@@ -500,6 +466,7 @@ Deutschland
 Frankreich
 Griechenland
 Italien
+Jugoslawien
 Kroatien
 Luxemburg
 Mazedonien
@@ -509,119 +476,99 @@ Norwegen
 Portugal
 Schweden
 Schweiz
-Serbien und Montenegro
 Slowakei
 Slowenien
 Spanien
-Tschechische Republik
 Türkei
-Ungarn*
+Ungarn
 
-22. Februar
-19. September
-2. April
-29. Juni
-16. November
-6. April
-16. August
-22. Juni
-10. März
-29. Januar
-27. November
-28. Mai
-7. Mai
-6. Februar
-25. Juli
-21. Februar
-30. März
-18. September
-21. November
-6. Mai
-18. März
-26. Juli
-18. März
-12. März
-
-*
-
-12
-
-In-Kraft-Treten
-
+22 Februar
 1960
-1996 B
+19. September 1996 B
+2. April
 1998 B
+29. Juni
 1956
-1956
+16. November 1956
+6. April
 1959
+16. August
 1957 B
+22. Juni
 1959
+18. September 1956
+10. März
 1993 B
+29. Januar
 1957
-1996 B
+27. November 1996 B
+28. Mai
 1956
+7. Mai
 1956
+6. Februar
 1961
+25. Juli
 1956
+21. Februar
 1956
+30. März
 1956
-1956
-2000 B
+21. November 2000 B
+6. Mai
 1993 B
+18. März
 1957
-2002 B
+18. März
 1957 B
+12. März
 1991 B
 
-22. Februar
-19. September
+22 Februar
+1960
+19. September 1996
 2. April
+1998
 22. Juli
+1959
 22. Juli
+1959
 22. Juli
+1959
 22. Juli
+1959
 22. Juli
+1959
+22. Juli
+1959
 10. März
+1993
 22. Juli
-27. November
+1959
+27. November 1996
 22. Juli
+1959
 22. Juli
+1959
 6. Februar
+1961
 22. Juli
+1959
 22. Juli
+1959
 22. Juli
-22. Juli
-21. November
+1959
+21. November 2000
 6. Mai
+1993
 22. Juli
-26. Juli
+1959
 22. Juli
+1959
 22. Mai
+1991*
 
-Datum der Zulassung als Mitglied der Europäischen Konferenz der Transportminister
+* Datum der Zulassung als Mitglied der Europäischen Konferenz der Transportminister
 (ECMT).
 
-1960
-1996
-1998
-1959
-1959
-1959
-1959
-1959
-1993
-1959
-1996
-1959
-1959
-1961
-1959
-1959
-1959
-1959
-2000
-1993
-1959
-2002
-1959
-1991
+12
