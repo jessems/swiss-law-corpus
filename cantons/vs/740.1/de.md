@@ -1,0 +1,353 @@
+---
+jurisdiction: "VS"
+number: "740.1"
+title: "Gesetz über den öffentlichen Verkehr"
+lang: "de"
+version: "1999-06-01"
+source: "https://www.lexfind.ch/tolv/94771/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/18779"
+format: "pdf"
+---
+
+740.1
+-1-
+
+Gesetz
+über den öffentlichen Verkehr (GöV)
+vom 28. September 1998
+
+Der Grosse Rat des Kantons Wallis
+eingesehen die Artikel 6, 31 und 69 der Kantonsverfassung;
+eingesehen das Eisenbahngesetz vom 20. Dezember 1957, das am 24. März
+1995 abgeändert wurde und dessen Ausführungsvorschriften;
+auf Antrag des Staatsrates,
+verordnet:
+
+1. Abschnitt: Allgemeine Bestimmungen
+Art. 1
+Zweck
+1
+Das vorliegende Gesetz soll wirtschaftlich und sozialpolitisch ein ausreichendes Angebot an Leistungen des öffentlichen Verkehrs gewährleisten.
+2
+Es bezweckt die Wahrung und den Schutz der Umwelt und den rationellen
+Energieverbrauch sowie die angemessene und sinnvolle Raumordnung in
+Anwendung der einschlägigen eidgenössischen und kantonalen Weisungen.
+3
+Zu diesem Zweck ermöglicht es dem Kanton:
+a) Anreize zu schaffen für die Umlagerung des privaten Personen- und Güterverkehrs auf die Unternehmen des öffentlichen Verkehrs (nachstehend
+Transportunternehmung);
+b) die wirtschaftliche Erschliessung der vom Hauptverkehr abgelegenen
+Bergdörfer und Talschaften zu unterstützen;
+c) die Koordination zwischen den Transportunternehmungen einerseits und
+zwischen dem öffentlichen Verkehr und dem Individualverkehr andererseits zu verbessern;
+d) die aktive Zusammenarbeit mit den Nachbarkantonen und den benachbarten Ländern zu pflegen;
+e) die Kompetenzen des Grossrates, des Staatsrates, des mit dem Verkehr
+betrauten Departements (nachstehend Departement), der sozioökonomischen Regionen, der Gemeinden und der Unternehmen in Sachen öffentlicher Verkehr zu präzisieren.
+4
+Es dient der Umsetzung des eidgenössischen Eisenbahngesetzes und seiner
+Ausführungsvorschriften.
+
+740.1
+-25
+
+Es will ebenfalls die Verwirklichung und Bewirtschaftung der Infrastrukturen unterstützen und fördern, die zur Erschliessung des Kantons im Bereich
+des öffentlichen Verkehrs und auf dem Luftweg notwendig sind.
+Art. 2
+Grundsätze
+Die Transportunternehmungen erstellen das Angebot und die Kostenplanrechnung für die gemeinsam vom Bund und Kanton bestellten Leistungen im Regionalverkehr und beteiligen sich nötigenfalls und auf Begehren des Departements an der Information der Regionen und Gemeinden.
+Art. 3
+Massnahmen
+1
+Der Kanton legt in den Richtlinien der Regierungspolitik auf kurze, mittlere
+und lange Sicht hin seine verkehrspolitischen Grundsätze und Zielsetzungen
+fest.
+2
+Er leistet den Transportunternehmungen, im Sinne der eidgenössischen Gesetzgebung, Abgeltungen, Beiträge und Darlehen für ihre Investitions- und
+Betriebskosten.
+3
+Er kann sich an Transportunternehmungen beteiligen.
+4
+Er kann sich organisatorisch und finanziell an Gründungen und am Betrieb
+von Tarifverbünden und weiteren Tarifmassnahmen beteiligen.
+
+2. Abschnitt: Massnahmen zur Förderung des öffentlichen
+Verkehrs
+Art. 4
+Gewährleistung des Angebots
+1
+Der Kanton umschreibt im Einvernehmen mit dem Bund, gegebenenfalls mit
+den anderen betroffenen Kantonen die Grundsätze, nach welchen sich das
+Angebot des öffentlichen Verkehrs ausrichten soll. Er legt die Angebots- und
+Tarifgestaltung sowie einen minimalen Auslastungs- und Kostendeckungsgrad
+fest und schliesst mit den Transportunternehmungen Angebotsvereinbarungen
+ab.
+2
+Gemeinden, Private oder weitere Organisationen können mit den Transportunternehmungen zusätzliche Leistungen oder Tariferleichterungsmassnahmen
+vereinbaren, sofern die ungedeckten Mehrkosten von den Antragstellern übernommen werden.
+Art. 5
+Betriebsbeiträge
+1
+Zur Sicherstellung des Leistungsangebotes nach Artikel 4, Absatz 1 leistet
+der Kanton den Transportunternehmungen des Regionalverkehrs nach Massgabe des Bundesrechts Abgeltungen.
+2
+Abgeltungen werden insbesondere geleistet für:
+a) ungedeckte geplante Kosten,
+b) vom Kanton bestellte Leistungen.
+3
+Er kann Finanzhilfen im Sinne der kantonalen Subventionsgesetzgebung für
+die Leistungen im Agglomerationsverkehr oder für weitere Leistungen gewähren, die für den Kanton oder für eine seiner Regionen eine gewisse Bedeutung
+haben.
+
+740.1
+-3Art. 6
+Investitionsbeiträge
+1
+Gemäss Bundesrecht gewährt der Kanton Darlehen und Finanzhilfen für die
+Finanzierung von Investitionen der Unternehmungen des öffentlichen Verkehrs.
+2
+Als Investitionen gelten namentlich Bauten, Ersetzungen und Ergänzungen
+von Anlagen und Einrichtungen und Anschaffungen von Fahrzeugen, welche
+dazu bestimmt sind:
+a) die Wirtschaftlichkeit und die Leistungsfähigkeit zu erhöhen;
+b) die Sicherheit des Betriebs sicherzustellen und zu verbessern;
+c) den Behinderten den Zugang zu erleichtern.
+3
+Unter der Berücksichtigung der Verhältnismässigkeit, sind die Fahrzeuge
+und Anlagen so zu gestalten, dass ihre Benützung auch den Behinderten offen
+steht.
+Art. 7
+Voraussetzungen
+1
+Abgeltungen, Darlehen und Finanzhilfen werden Transportunternehmungen
+nur soweit gewährt, als diese Leistungen im Rahmen der Grundsätze und
+Massnahmen nach Artikel 2 und 3 erbringen, eine effiziente Betriebsführung
+ausweisen und angemessene und anerkannte Tarife erheben.
+2
+Der Kanton kann diese Gewährung davon abhängig machen, dass Transportunternehmungen, Angebote, Kostenplanrechnungen und Buchhaltung vorlegen, gemäss den Anforderungen, die in der Bundesgesetzgebung vorgesehen
+sind, insbesondere im Bereich der Anstellungsbedingungen des Personals.
+Art. 8
+Weitere Leistungen
+1
+Der Kanton kann, ausnahmsweise, an Transportunternehmungen für weitere
+Leistungen, die er bestellt oder anerkennt, Finanzhilfen im Sinne der kantonalen Subventionsgesetzgebung gewähren, namentlich für touristische Transporte und/oder Gütertransporte sowie an interkantonale und internationale Verbindungen, die nicht ganzjährig betrieben werden.
+2
+Er kann diese Hilfen von den vorgeschriebenen Buchhaltungsgrundsätzen
+abhängig machen.
+3
+Zwecks Förderung des öffentlichen Verkehrs führt, unterstützt oder koordiniert der Kanton öffentliche Informationskampagnen, wenn sie den Aufgabenbereich der Transportunternehmungen überschreiten.
+Art. 9
+Bewilligungen von Personenbeförderungen
+1
+In Anwendung der eidgenössischen Bestimmungen betreffend die Automobilkonzessionen erteilt der Kanton die Bewilligungen, welche Unternehmungen oder Privatpersonen ermächtigen, gewerbsmässige Fahrten zu unternehmen, die nicht eidgenössischen Konzessionen unterstellt sind.
+2
+Der Staatsrat regelt das Vernehmlassungs- und Bewilligungsverfahren.
+3
+Der Kanton erhebt für die Erteilung von Bewilligungen eine Gebühr zwischen 250 und 1000 Franken. Die Gebühren werden dem Landeskostenindex
+angepasst.
+
+740.1
+-4-
+
+3. Abschnitt: Die Finanzierung des regionalen öffentlichen
+Verkehrs
+Art. 10
+Grundsätze
+1
+Bund und Kanton gelten den Transportunternehmungen aufgrund der Kostenplanrechnungen die anerkannten geplanten ungedeckten Kosten im Regionalverkehr gemäss den im eidgenössischen Eisenbahngesetz und in seinen
+Ausführungsvorschriften vorgesehenen Bestimmungen ab.
+2
+Die Gemeinden beteiligen sich an den Abgeltungen des Regionalverkehrs
+und an der Finanzhilfe für den Betrieb des Agglomerationsverkehrs.
+3
+Bund und Kanton können den Bahn-, Luftseilbahn-, Schiffahrt- und konzessionierten Automobilunternehmungen Investitionsbeiträge gewähren.
+4
+Die Beteiligung des Kantons am Betriebsverlust und an den Investitionskosten der Flughäfen von kantonaler Bedeutung wird auf 50 Prozent festgelegt.
+5
+Der Grosse Rat bewilligt die jährlich benötigten Kredite für die Bezahlung
+der kantonalen Anteile auf dem Wege des ordentlichen Finanzhaushaltes.
+Art. 11
+Aufteilung zwischen Kanton und Gemeinden
+1
+Der kantonale Anteil der Finanzhilfe für den Betrieb des Regional- und Agglomerationsverkehrs wird zwischen dem Kanton und den Gemeinden entsprechend der Transportart und ihrer Bedeutung wie folgt aufgeteilt:
+a) Eisenbahnen, öffentlicher Verkehr von interkantonaler und/oder grenzüberschreitender Bedeutung:
+Kanton
+60 %
+sämtliche Gemeinden des Kantons
+20 %
+bediente Gemeinden
+20 %
+b) öffentlicher Verkehr von regionaler Bedeutung:
+Kanton
+60 %
+Gemeinden der Region
+20 %
+bediente Gemeinden
+20 %
+c) öffentlicher Agglomerationsverkehr:
+Kanton
+15 %
+Gemeinden der Region
+15 %
+bediente Gemeinden
+70 %
+2
+Das Departement wird mit der Aufteilung der Abgeltungen und Finanzhilfen
+zwischen dem Kanton und den Gemeinden, die sich an der Finanzierung der
+Leistungen im Regional- und Agglomerationsverkehr beteiligen, beauftragt.
+3
+Unter Agglomerationsverkehr versteht man jenen Verkehr, welcher Agglomerationen und Städte im Sinne der Definition des Bundesamtes für Statistik
+und der Definition in der Verkehrstrennungsverordnung erschliesst.
+Art. 12
+Interkommunale Aufteilung
+1
+Die Aufteilung der kommunalen Beteiligungen erfolgt nach der jährlich vom
+Departement zu erstellenden Tabelle, indem zu gleichen Teilen folgende Faktoren zu berücksichtigen sind:
+a) Bevölkerungszahl;
+b) Finanzkraft (Bevölkerung × Finanzkraftindex);
+
+740.1
+-5c) Verkehrsangebot (Anzahl Haltestellen × Anzahl Fahrten).
+2
+Die kommunalen Beteiligungen werden den Gemeinden durch das Departement eröffnet.
+Art. 13
+Beschwerde
+1
+Die Verfügungen betreffend die kommunalen Beteiligungen können beim
+Departement beanstandet werden.
+2
+Der Beschwerdeentscheid wird vom Staatsrat gefällt und kann innert 30 Tagen seit seiner Eröffnung bei dem Kantonsgericht angefochten werden.
+
+4. Abschnitt: Zuständigkeiten
+Art. 14
+Grosser Rat
+Der Grosse Rat hat folgende Befugnisse:
+a) Er bewilligt jedes Jahr auf dem Weg des ordentlichen Finanzhaushaltes die
+zum Vollzug des vorliegenden Gesetzes erforderlichen Kredite.
+b) Er behandelt periodisch die Zielsetzungen der dargelegten Verkehrspolitik
+und der Investitionen im öffentlichen Verkehr.
+c) Er legt durch Beschluss die Kantonsbeiträge für die Finanzierung der Investitionen fest.
+Art. 15
+Staatsrat
+1
+Der Staatsrat übt die Oberaufsicht im öffentlichen Verkehr aus.
+2
+Er hat namentlich folgende Befugnisse:
+a) er bestimmt periodisch die Zielsetzungen der kantonalen Verkehrspolitik
+sowie die Investitionen im öffentlichen Verkehr;
+b) er unterbreitet die finanziellen Investitionsbeiträge dem Grossen Rat zum
+Entscheid, wenn diese im Kompetenzbereich dieser Instanz liegen;
+c) er unterbreitet der Bundesbehörde die Stellungnahme des Kantons betreffend die Konzessionsgesuche für den Bau und den Betrieb von Eisenbahnen und Flugplätzen;
+d) er schliesst in seinem Zuständigkeitsbereich unter Vorbehalt der Genehmigung des Grossen Rates mit dem Bund und den übrigen Kantonen Vereinbarungen betreffend den öffentlichen Verkehr und die Tarifverbünde ab;
+e) er bezeichnet die Staatsdelegierten in den Verwaltungs- oder Unternehmungskontrollorganen;
+f) er bezeichnet die Mitglieder der kantonalen Fahrplankommission;
+g) er entscheidet über die finanziellen Beiträge im Rahmen seiner Befugnis.
+Art. 16
+Departement
+Das Departement hat namentlich folgende Befugnisse:
+a) es erarbeitet die kantonale Verkehrsplanung und die diesbezügliche Information;
+b) es entscheidet über die finanziellen Beiträge im Rahmen seiner Befugnisse;
+c) es übt alle verkehrsbedingten Amtsbefugnisse aus, die aufgrund der Gesetzgebung nicht einer anderen Behörde übertragen werden;
+
+740.1
+-6d) es unterbreitet der Bundesbehörde nach Anhörung der betroffenen Gemeinden, Dienst- und Fachstellen die Stellungnahme des Kantons betreffend:
+1. die Konzessionsgesuche im Zuständigkeitsbereich der Bundesbehörde
+für die Automobil-, Bus- und Schiffverkehrslinien sowie für die Luftseilbahnanlagen;
+2. die Bauvorhaben der Transportunternehmungen und Seilbahnen, deren
+Genehmigung im Zuständigkeitsbereich des Bundes liegt.
+e) es erteilt, nach Anhörung der betroffenen Gemeinden, Dienst- und Fachstellen, die Bau- und Betriebsbewilligungen für die Luftseilbahnen und
+Skilifte ohne Bundeskonzession;
+f) es führt in Einvernehmen mit dem Bund, den Kantonen und den betroffenen Regionen die Bestellung und die Untersuchung des Leistungsangebots
+durch und unterzeichnet die diesbezüglichen Vereinbarungen;
+g) es konsultiert auf angemessene Art und Weise die Regionen und betroffenen Gemeinden, was die Leistungen des Regionalverkehrs angeht;
+h) es erteilt die Transportbewilligungen, für die es zuständig ist, nach Massgabe der eidgenössischen Bestimmungen betreffend die Automobilkonzessionen;
+i) es erstellt jährlich in Anwendung von Artikel 12 die Aufteilung der Gemeindeanteile.
+Art. 17
+Regionen und Gemeinden
+1
+Als Verkehrsregionen gelten die acht sozioökonomischen Regionen, welche
+in Anwendung des Gesetzes über die Investitionen im Berggebiet gebildet
+wurden.
+2
+Die Verkehrsregionen gewährleisten die Koordination zwischen den Gemeinden im Rahmen der Ausgestaltung, der Rationalisierung und der Harmonisierung des regionalen Angebots im öffentlichen Verkehr.
+3
+Für die Lösung von transportspezifischen Problemen, welche sie direkt
+betreffen, können sich die Gemeinden nach Orientierung der Region an das
+Departement wenden.
+4
+Jede einzelne Region bestimmt einen(e) Vertreter(in) für die kantonale Fahrplankommission.
+Art. 18
+Kantonale Fahrplankommission
+1
+Die kantonale Fahrplankommission ist ein Konsultativorgan, welches vom
+Staatsrat eingesetzt wird und umfasst namentlich:
+a) zwei Vertreter(innen) des mit dem Verkehr betrauten Departements;
+b) zwei Vertreter(innen) des mit der Erziehung betrauten Departements;
+c) einen(e) Vertreter(in) der jeweiligen acht Regionen (Art. 17, Abs. 4);
+d) fünf Vertreter(innen) aus Wirtschafts- und Tourismuskreisen;
+e) zwei Vertreter(innen) der Verkehrs- und Umweltschutzverbände;
+f) einen(e) Vertreter(in) aus Gewerkschaftskreisen.
+2
+Die Transportunternehmungen werden nach Bedarf zu den Arbeiten der
+Fahrplankommission beigezogen.
+3
+Die Kommission hat folgende Aufgaben:
+
+740.1
+-7a) sie erarbeitet Vorschläge und nimmt Stellung zur öffentlichen Verkehrspolitik sowie zu den gesetzten Zielen;
+b) sie nimmt Stellung zur Schaffung, Abänderung oder Aufhebung von Linien des öffentlichen Verkehrs;
+c) sie nimmt Stellung zu den Angebots- und Fahrplanvorschlägen und prüft
+die Abänderungen und Anpassungen, die eine interregionale Koordination
+und Harmonisierung erfordern.
+
+5. Abschnitt: Übergangs- und Schlussbestimmungen
+Art. 19
+Vollzugsbestimmungen
+1
+Der Staatsrat erlässt die zum Vollzug des Gesetzes erforderlichen weiteren
+Bestimmungen.
+2
+Er erlässt ebenfalls eine Verordnung betreffend das Verfahren und die Kompetenzen für den Bau und Betrieb der nicht eidgenössisch konzessionierten
+Luftseilbahnen und Skilifte.
+Art. 20
+Änderung und Aufhebung von Erlassen
+1
+Werden die Artikel 128 und 136, Absätze 1 und 2 des Strassengesetzes vom
+3. September 1965 wie folgt abgeändert:
+Art. 128
+Die Bestimmungen des kantonalen Gesetzes über den öffentlichen Verkehr
+(GöV) sind für den Bau und die Renovation der unter Artikel 127 erwähnten
+Verkehrsmittel anwendbar.
+Art. 136
+1
+Wurde anstelle eines Verkehrsweges ein öffentliches Transportmittel gebaut
+und erweist sich jedoch der Bau einer Strasse nachträglich aus Gründen des
+öffentlichen Verkehrs dennoch als notwendig, so kann die gemäss Artikel 17
+zuständige Behörde nach Anhören der Gemeinde die Aufhebung oder den
+Weiterbestand des öffentlichen Transportmittels beschliessen. Im Fall des
+Weiterbestehens des öffentlichen Transportmittels sind die Bestimmungen des
+Gesetzes über den öffentlichen Verkehr anwendbar.
+2
+Im Falle des Bestehens eines kantonalen Verkehrsweges und eines im Eigentum der Gemeinde stehenden öffentlichen Transportmittels und wenn beide
+Werke als Verbindung zum Tal im Interesse des öffentlichen Verkehrs jedoch
+notwendig sind, bleibt die Gemeinde Eigentümerin der Transportanlage. Die
+gemäss Artikel 17 zuständige Behörde kann diesfalls der Gemeinde die vom
+Gesetz über den öffentlichen Verkehr vorgesehenen Abgeltungen und Finanzhilfen gewähren.
+2
+Alle diesem Gesetz widersprechenden Vorschriften sind nach dem Inkrafttreten dieses Gesetzes aufgehoben, namentlich:
+a) das Gesetz vom 3. Februar 1975 über die Förderung von Unternehmen des
+öffentlichen Verkehrs;
+b) das Dekret vom 15. November 1995 betreffend die Anwendung des eidgenössischen Eisenbahngesetzes.
+
+740.1
+-8Art. 21
+Inkrafttreten
+1
+Das vorliegende Gesetz untersteht dem fakultativen Referendum.
+2
+Der Staatsrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes 1.
+So angenommen in zweiter Lesung im Grossen Rate zu Sitten, den 28. September 1998.
+Der Präsident des Grossen Rates: François Gay
+Die Schriftführer: Hans-Peter Constantin, Grégoire Dayer
+1
+
+Inkrafttreten am 1. Juni 1999.
