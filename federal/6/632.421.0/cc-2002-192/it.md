@@ -4,8 +4,8 @@ sr: "632.421.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/192"
 title: "Ordinanza dell' 8 marzo 2002 sulle aliquote di dazio per le merci nel traffico con l'AELS e la CE (Ordinanza sul libero scambio)"
 lang: "it"
-version: "2002-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/192/20020601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-192-20020601-it-pdf-a.pdf"
+version: "2003-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/192/20030401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-192-20030401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ con l’AELS e la CE
 632.421.0
 
 (Ordinanza sul libero scambio)
-dell’8 marzo 2002 (Stato 4 giugno 2002)
+dell’8 marzo 2002 (Stato 25 marzo 2003)
 
 Il Consiglio federale svizzero,
 visto l’articolo 3 della legge federale del 25 giugno 19821 sulle misure economiche
@@ -312,10 +312,10 @@ n. 9 5215 n. II 5453, 1996 1673 n. I e II 1974 2683 3058 allegato n. 3, 1997 209
 
 Tariffe doganali
 
-Allegato 1
+Allegato 122
 (art. 1)
 
-Voce di tariffa22
+Voce di tariffa23
 
 Aliquota di dazio preferenziale in fr. per 100 kg lordi
 Per gli Stati CE
@@ -351,11 +351,9 @@ applicabile
 9019/
 0508.0010
 0508. 0099/
-0510.0000
-
 22
-
 23
+
 24
 25
 26
@@ -363,6 +361,7 @@ applicabile
 28
 29
 30
+31
 
 6
 
@@ -378,9 +377,9 @@ meno
 esente
 10.–
 esente
-23
-
 24
+
+25
 
 10.–
 10.–
@@ -391,30 +390,31 @@ esente
 10.–
 9.–
 
-25
 26
 27
+28
 
-em28
+em29
 100.–
 
 esente
 em
 100.–
 
+31
+
+esente
+esente
+esente
+esente
+esente
+
 30
 
 esente
-esente
-esente
-esente
-esente
 
-29
-
-esente
-esente
-
+Aggiornato giusta il n. 4 dell'all. all'O del 26 feb. 2003, in vigore dal 1° apr. 2003 (RU
+2003 529).
 Per i testi concernenti le voci elencate nella colonna «Voce di tariffa» vedasi RS 632.10
 allegato, rispettivamente la Tariffa generale svizzera (pubblicata su Internet sotto
 www.dogana.admin.ch) oppure la Tariffa doganale svizzera D 3 (ottenibile presso la
@@ -441,6 +441,7 @@ Aliquota di dazio preferenziale in fr. per 100 kg lordi
 Per gli Stati CE
 applicabile
 
+0510.0000
 0602. 1000
 2011/2049
 2051/2059
@@ -490,8 +491,6 @@ applicabile
 6011
 9050
 0710. 4000
-8090
-31
 32
 
 Per gli Stati AELS
@@ -503,7 +502,6 @@ applicabile
 esente
 
 esente
-
 esente
 
 esente
@@ -513,12 +511,14 @@ esente
 esente
 
 esente
+
+esente
 esente
 esente
 
 esente
 
-31
+32
 29
 29
 
@@ -586,10 +586,8 @@ em
 em
 
 29
-32
 
 nell’ambito di una quantità annua giusta l’Allegato 2 = esente.
-ex 0710.8090: funghi = esente.
 
 7
 
@@ -603,6 +601,7 @@ Aliquota di dazio preferenziale in fr. per 100 kg lordi
 Per gli Stati CE
 applicabile
 
+8090
 0711. 2000
 9000
 0712. 9081/9089
@@ -644,8 +643,6 @@ applicabile
 1501. 0018/0019
 0028/0029
 1502. 0091/0099
-1504. 1010
-1098/1099
 33
 34
 35
@@ -655,10 +652,9 @@ applicabile
 39
 40
 41
+42
 
 8
-
-34
 
 Per gli Stati AELS
 Tariffa normale
@@ -670,60 +666,61 @@ Tariffa normale
 meno
 
 33
-32
 35
+
+34
+32
+36
 
 esente
 esente
 esente
-36
+37
 
 esente
 34
 
 esente
 esente
-37
-35
-35
-
-esente
-esente
-
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
 38
+35
+35
+
+esente
+esente
+
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
 39
-
-esente
-
-esente
-esente
-esente
-esente
-esente
-esente
-esente
 40
-38
+
+esente
+
+esente
+esente
+esente
+esente
+esente
+esente
+esente
 41
+38
+42
 
-esente
-esente
-
+ex 0710.8090: funghi = esente.
 ex 0711.2000: nere = esente.
 ex 0711.9000: granoturco dolce = fr. 3.–.
 ex 0712.9081/9089: aglio non mescolato = esente.
@@ -744,6 +741,8 @@ Aliquota di dazio preferenziale in fr. per 100 kg lordi
 Per gli Stati CE
 applicabile
 
+1504. 1010
+1098/1099
 2091/2099
 3091/3099
 1505. 0019
@@ -774,7 +773,7 @@ applicabile
 1604. 1100/
 1605.9000
 1702. 5000
-9029
+9024
 1704. 1010/1030
 9010/9031
 9032
@@ -785,7 +784,6 @@ applicabile
 2011/2019
 2091/9029
 
-42
 43
 44
 45
@@ -807,31 +805,33 @@ esente
 esente
 esente
 esente
-42
-
-54.55
-77.75
-54.55
-77.75
-
+esente
+esente
 43
+
+54.55
+77.75
+54.55
+77.75
+
+44
 
 12.–
 esente
 esente
-46
+47
 44
-44
-
 44
 
 45
+
+46
 44
 44
 44
 
 5.–
-47
+48
 45
 
 esente
@@ -840,11 +840,10 @@ esente
 esente
 esente
 esente
-48
-
-esente
 49
 
+esente
+esente
 em
 em
 em
@@ -853,8 +852,7 @@ em
 
 esente
 esente
-47
-
+esente
 em
 em
 esente
@@ -873,7 +871,6 @@ ex 1516.2010/2099: olio di ricino idrogenato («opal-wax») = esente.
 ex 1518.0098/0099: linossina = esente.
 ex 1603.0000: estratti di carne di balena, estratti e sughi di crostacei, molluschi o di altri
 invertebrati acquatici, sughi di pesci = esente.
-ex 1702.9029: maltosio chimicamente puro = esente.
 
 9
 
@@ -1093,7 +1090,6 @@ applicabile
 9040
 9081/9096
 9099
-
 55
 56
 57
@@ -1378,7 +1374,6 @@ applicabile
 3823. 1110
 1190
 1210
-1290
 72
 73
 74
@@ -1481,7 +1476,6 @@ esente
 5.–
 esente
 –.50
-esente
 
 nell’ambito di una quantità annua giusta l’Allegato 2 = esente.
 ex 3301.9090: diversi dalle oleoresine di estrazione della liquirizia e del luppolo = esente.
@@ -1503,6 +1497,7 @@ Aliquota di dazio preferenziale in fr. per 100 kg lordi
 Per gli Stati CE
 applicabile
 
+1290
 1300
 1910
 1990/7000
@@ -1528,18 +1523,19 @@ Per gli Stati AELS
 Tariffa normale
 meno
 
-esente
-
 applicabile
 
 Tariffa normale
 meno
 
 esente
+esente
+
+esente
+
 –.50
 esente
 1.50
-
 esente
 
 1.50
@@ -1774,7 +1770,7 @@ dal 1° gennaio a fine febbraio
 – Witloof, fresca o refrigerata:
 dal 21 maggio al 30 settembre
 – Melanzane, fresche o refrigerate:
-dal 16 ottobre al 31maggio
+dal 16 ottobre al 31 maggio
 – Zucchine (incluse le zucchine con fiore), fresche
 o refrigerate:
 dal 31 ottobre al 19 aprile
