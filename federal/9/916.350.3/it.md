@@ -4,8 +4,8 @@ sr: "916.350.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/162"
 title: "Ordinanza del 7 dicembre 1998 concernente la transizione al nuovo disciplinamento del mercato lattiero (Ordinanza di transizione nel settore del latte)"
 lang: "it"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/162/20000101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-162-20000101-it-pdf-a.pdf"
+version: "2001-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/162/20010501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-162-20010501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,10 +14,10 @@ Ordinanza
 concernente la transizione al nuovo disciplinamento
 del mercato lattiero
 (Ordinanza di transizione nel settore del latte)
-del 7 dicembre 1998 (Stato 22 febbraio 2000)
+del 7 dicembre 1998 (Stato 20 marzo 2001)
 
 Il Consiglio federale svizzero,
-visti gli articoli 177 e 187 capoversi 2, 3, 5 e 14 della le gge sull’agricoltura1,
+visti gli articoli 177 e 187 capoversi 2, 3, 5 e 14 della legge sull’agricoltura1,
 ordina:
 
 Capitolo 1:
@@ -28,8 +28,8 @@ Commercializzazione del formaggio dell’Unione da parte
 dell’Unione svizzera del commercio del formaggio
 
 1 A partire dal 1° maggio 1999 l’Unione svizzera del commercio del formaggio SA
-
 (USF) esercita ancora i seguenti compiti secondo il diritto previgente:
+
 a.
 
 ritira il formaggio dell’Unione fabbricato mediante latte commercializzato
@@ -67,9 +67,8 @@ Commercializzazione di burro da parte della BUTYRA
 
 del burro (BUTYRA) esercita ancora i seguenti compiti secondo il diritto previgente:
 RU 1999 1197
-RS 910.1
-
 1
+RS 910.1
 
 1
 
@@ -104,16 +103,15 @@ Scioglimento della BUTYRA
 
 1 La società cooperativa BUTYRA dev’essere sciolta.
 2 Il DFE assume l’insieme dei diritti sui marchi elaborati e protetti dalla BUTYRA.
-
 Esso può cederli a terzi per utilizzazione e amministrazione mediante contratto di
 licenza.
+
 Art. 4
 
 Spese e introiti derivanti dalla liquidazione dell’UFS
 e della BUTYRA
 
 1 Le spese e gli introiti derivanti dalla liquidazione dell’USF e della BUTYRA
-
 sono iscritti e conteggiati separatamente dalle spese e dagli introiti derivanti dall’attività ordinaria.
 2 Per spese di liquidazione si intendono segnatamente le spese concernenti:
 
@@ -123,7 +121,8 @@ i piani sociali e i gruppi di lavoro interinali;
 
 b.
 
-gli oneri organizzativi e amministrativi in relazione con il ritiro dell'anticipazione;
+gli oneri organizzativi e amministrativi in relazione con il ritiro
+dell’anticipazione;
 
 c.
 
@@ -184,7 +183,7 @@ latte, il disciplinamento del mercato caseario e il decreto sull’economia latt
 f.
 
 i contributi intesi a promuovere la qualità e lo smercio conformemente
-all’ordinanza del 20 aprile 1988 5 sul formaggio alpestre.
+all’ordinanza del 20 aprile 19885 sul formaggio alpestre.
 
 Art. 6
 
@@ -239,7 +238,7 @@ aprile 1999.
 2
 
 Per la riscossione delle tasse a destinazione vincolata è versata l’indennità pro rata
-temporis secondo l’ordinanza del 26 novembre 1982 8 concernente l’indennità per la
+temporis secondo l’ordinanza del 26 novembre 19828 concernente l’indennità per la
 riscossione delle tasse sul latte e sulla panna destinati al consumo e l’indennità secondo l’ordinanza del 20 dicembre 19899 concernente il tenore di grasso del latte
 scremato e dei latticini scremati e la relativa tassa.
 Art. 7
@@ -327,10 +326,17 @@ Domande
 
 interno di formaggio o per l’esportazione di formaggio nei Paesi della CE devono
 essere presentate mensilmente al servizio d’amministrazione conformemente all’articolo 17 OSL11.
-2 Alla
-
-domanda di aiuti all’esportazione dev’essere allegata una dichiarazione
+2 Alla domanda di aiuti all’esportazione dev’essere allegata una dichiarazione
 d’esportazione delle autorità doganali svizzere.
+
+Art. 11a12
+
+Conteggio e perenzione del diritto agli aiuti
+
+1 Il periodo di conteggio degli aiuti va dal 1° novembre al 31 ottobre.
+2 Il diritto agli aiuti si estingue qualora non sia presentata una domanda al più tardi
+
+entro il 15 dicembre.
 
 Sezione 2: Aiuti per il burro
 Art. 12
@@ -340,14 +346,22 @@ Aiuti per il burro speciale e le mescolanze di burro
 1 Per il burro speciale e le mescolanze di burro possono essere versati aiuti fino al 30
 
 aprile 2004.
-2 Il burro speciale e le mescolanze di burro devono essere fabbricati e venduti nella
+11
+12
 
+RS 916.350.2
+Introdotto dal n. I dell'O del 10 gen. 2001, in vigore dal 1° mag. 2001 (RU 2001 843).
+
+5
+
+916.350.3
+
+Agricoltura
+
+2 Il burro speciale e le mescolanze di burro devono essere fabbricati e venduti nella
 propria azienda.
 3 Gli aiuti per il burro non sono concessi per il burro speciale e le mescolanze di
-
 burro trasformati in:
-
-11
 
 a.
 
@@ -357,26 +371,18 @@ b.
 
 burro a tenore ridotto di calorie;
 
-RS 916.350.2
-
-5
-
-916.350.3
-
 c.
-
-Agricoltura
 
 margarina, grassi commestibili e grassi da cucina con un tenore di grasso del
 latte superiore al 20 per cento destinati al consumo;
 
-d.12 burro della panna di siero o burro di caseificio;
-e.13 altri prodotti da spalmare sul pane.
+d.13 burro della panna di siero o burro di caseificio;
+e.14 altri prodotti da spalmare sul pane.
 4 Il DFE determina l’importo degli aiuti.
 5 Non si concedono aiuti per il burro importato all’aliquota di dazio del contingente
 
 doganale a favore di un permesso generale d’importazione (PGI) per burro destinato
-all’industria alimentare.14
+all’industria alimentare.15
 Art. 13
 
 Burro speciale
@@ -417,6 +423,12 @@ Mescolanze di burro
 
 1 Sono considerate mescolanze di burro le mescolanze:
 
+13
+14
+15
+
+6
+
 a.
 
 prodotte con burro speciale e/o burro d’importazione con burro di panna di
@@ -427,34 +439,34 @@ b.
 che adempiono i requisiti di qualità e le prescrizioni relative al rapporto di
 mescolamento secondo l’allegato 1.
 
-2 Il DFE determina la procedura di mescolamento.
-3 Le mescolanze di burro devono essere commercializzate con il marchio protetto “Il
-
-burro” e con l’imballaggio originale autorizzato dal DFE.
-4 Il DFE può incaricare un’organizzazione privata del controllo di qualità e dell’am-
-
-ministrazione del marchio “Il burro”.
-
-12
-13
-14
-
-6
-
 Nuovo testo giusta il n. I dell’O del 12 gen. 2000 (RU 2000 408).
 Introdotta dal n. I dell’O del 12 gen. 2000 (RU 2000 408).
 Introdotto dal n. I dell’O del 12 gen. 2000 (RU 2000 408).
 
 Transizione nel settore del latte
 
-Art. 15
-
 916.350.3
+
+2 Il DFE determina la procedura di mescolamento.
+3 Le mescolanze di burro devono essere commercializzate con il marchio protetto “Il
+
+burro” e con l’imballaggio originale autorizzato dal DFE.
+4 Il DFE può incaricare un’organizzazione privata del controllo di qualità e dell’amministrazione del marchio “Il burro”.
+
+Art. 15
 
 Domande
 
 Le domande di aiuti per il burro devono essere presentate mensilmente al servizio
 d’amministrazione.
+Art. 15a16
+
+Conteggio e perenzione del diritto agli aiuti
+
+1 Il periodo di conteggio degli aiuti va dal 1° novembre al 31 ottobre.
+2 Il diritto agli aiuti si estingue qualora non sia presentata una domanda al più tardi
+
+entro il 15 dicembre.
 
 Sezione 3: Aiuti per il latte intero in polvere e per il latte condensato
 Art. 16
@@ -467,19 +479,40 @@ digeno nella propria azienda possono essere versati aiuti fino al 30 aprile 2002
 2 Il DFE determina l’aiuto per ogni chilogrammo netto di latte intero in polvere con
 
 un tenore di grasso del latte del 26 per cento. Per i destinatari che rinunciano al loro
-diritto d’importazione, il DFE può determinare un aiuto superi ore.
+diritto d’importazione, il DFE può determinare un aiuto superiore.
 3 Il DFE può versare l’aiuto anche alle aziende che fabbricano e trasformano nella
 
 propria azienda il latte indigeno in latte intero in polvere o in latte condensato.
 4 Se è trasformato nella propria azienda, il condensato di latte indigeno è equiparato
 
-alla polvere di latte intero. 15
+alla polvere di latte intero.17
 Art. 17
 
 Domande
 
 Le domande di aiuti per il latte intero in polvere e per il latte condensato devono
 essere presentate mensilmente al servizio d’amministrazione.
+Art. 17a18
+
+Conteggio e perenzione del diritto agli aiuti
+
+1 Il periodo di conteggio degli aiuti va dal 1° novembre al 31 ottobre.
+2 Il diritto agli aiuti si estingue qualora non sia presentata una domanda al più tardi
+
+entro il 15 dicembre.
+16
+17
+18
+
+Introdotto dal n. I dell'O del 10 gen. 2001, in vigore dal 1° mag. 2001 (RU 2001 843).
+Introdotto dal n. I dell’O del 12 gen. 2000 (RU 2000 408).
+Introdotto dal n. I dell'O del 10 gen. 2001, in vigore dal 1° mag. 2001 (RU 2001 843).
+
+7
+
+916.350.3
+
+Agricoltura
 
 Capitolo 3: Supplementi e contributi alle spese
 Art. 18
@@ -488,8 +521,8 @@ Supplemento per il foraggiamento senza insilati
 
 1 Il supplemento per il foraggiamento senza insilati conformemente all’articolo 3
 
-OSL16 è versato fino al 30 aprile 2000 per l’insieme del latte proveniente da vacche
-nutrite senza insilati, trasformato in varietà di formaggio conformemente all’ordinanza del 19 ottobre 198317 concernente la classificazione in zone e il promovimento della produzione di formaggio.
+OSL19 è versato fino al 30 aprile 2000 per l’insieme del latte proveniente da vacche
+nutrite senza insilati, trasformato in varietà di formaggio conformemente all’ordinanza del 19 ottobre 198320 concernente la classificazione in zone e il promovimento della produzione di formaggio.
 2 Le domande devono essere presentate mensilmente al servizio d’amministrazione.
 
 Art. 19
@@ -498,30 +531,12 @@ Supplementi in caso di raggruppamento della produzione di formaggio
 
 1 I supplementi in caso di raggruppamento della produzione di formaggio assegnati
 
-in virtù dell’articolo 8 dell’ordinanza del 19 ottobre 198318 concernente la classifi15
-16
-17
-18
-
-Introdotto dal n. I dell’O del 12 gen. 2000 (RU 2000 408).
-RS 916.350.2
-[RU 1983 1424, 1993 2892, 1995 1122, 1996 783, 1997 1226, 1998 2311. RU 1999 295
-art. 2 lett. n]
-[RU 1983 1424, 1993 2892, 1995 1122, 1996 783, 1997 1226, 1998 2311. RU 1999 295
-art. 2 lett. n]
-
-7
-
-916.350.3
-
-Agricoltura
-
-cazione in zone e il promovimento della produzione di formaggio, articolo abrogato
+in virtù dell’articolo 8 dell’ordinanza del 19 ottobre 198321 concernente la classificazione in zone e il promovimento della produzione di formaggio, articolo abrogato
 dalla modifica del 12 aprile 1995, possono essere versati fino al 30 aprile 2000.
 2 Le domande di versamento dei supplementi devono essere presentate al servizio
-
 d’amministrazione in maggio e in novembre.
-Art. 2019
+
+Art. 2022
 
 Contributi alle spese volti a garantire la produzione di formaggio
 nella zona d’insilamento
@@ -530,12 +545,37 @@ nella zona d’insilamento
 
 buti alle spese volti a garantire la produzione di formaggio in zona d’insilamento,
 beneficieranno di detti contributi fino al 30 aprile 2002.
-2 Il contributo alle spese ammonta a 6 centesimi al chilogrammo di latte della pro-
+2 Il contributo alle spese ammonta a 6 centesimi al chilogrammo di latte della propria azienda fornito durante il semestre estivo.
+3 Durante il semestre estivo, le domande di versamento dei contributi alle spese devono essere presentate mensilmente al servizio d’amministrazione.
 
-pria azienda fornito durante il semestre estivo.
-3 Durante il semestre estivo, le domande di versamento dei contributi alle spese de-
+Art. 20a23
 
-vono essere presentate mensilmente al servizio d’amministrazione.
+Conteggio e perenzione del diritto agli aiuti
+
+1 Il periodo di conteggio dei supplementi e dei contributi alle spese va dal 1° no-
+
+vembre al 31 ottobre.
+2 Il diritto ai supplementi e ai contributi alle spese si estingue qualora non sia presentata una domanda al più tardi entro il 15 dicembre.
+
+19
+20
+21
+22
+23
+
+8
+
+RS 916.350.2
+[RU 1983 1424, 1993 2892, 1995 1122, 1996 783, 1997 1226, 1998 2311. RU 1999 295
+art. 2 lett. n]
+[RU 1983 1424, 1993 2892, 1995 1122, 1996 783, 1997 1226, 1998 2311. RU 1999 295
+art. 2 lett. n]
+Nuovo testo giusta il n. I dell’O del 12 gen. 2000 (RU 2000 408).
+Introdotto dal n. I dell'O del 10 gen. 2001, in vigore dal 1° mag. 2001 (RU 2001 843).
+
+916.350.3
+
+Transizione nel settore del latte
 
 Capitolo 4:
 Acquisizione di capitali per il finanziamento di scorte di formaggio e di
@@ -548,10 +588,9 @@ Finanziamento delle scorte di formaggio
 
 cedere alle ditte commerciali mutui alle condizioni del mercato per l’immagazzinamento del formaggio che necessita di un periodo di stagionatura di cinque o più
 mesi.
-2 L’Ufficio federale determina i limiti superiori dei mutui, i quali sono ridotti an-
-
-nualmente del 20 per cento, in considerazione della futura diminuzione dei prezzi di
+2 L’Ufficio federale determina i limiti superiori dei mutui, i quali sono ridotti annualmente del 20 per cento, in considerazione della futura diminuzione dei prezzi di
 costo. Il limite superiore dei mutui è calcolato in funzione degli averi dell’USF rimasti scoperti presso le ditte commerciali il 1° maggio 1999.
+
 Si applicano le aliquote massime seguenti:
 a.
 
@@ -578,18 +617,7 @@ altre garanzie equivalenti commisurate al mutuo richiesto.
 4 Le ditte associate dell’USF devono adempire i loro obblighi finanziari derivanti
 
 dagli acquisti di formaggio presso l’USF fino al 31 ottobre 1999.
-
-19
-
-8
-
-Nuovo testo giusta il n. I dell’O del 12 gen. 2000 (RU 2000 408).
-
-Transizione nel settore del latte
-
 Art. 22
-
-916.350.3
 
 Finanziamento delle scorte di burro
 
@@ -598,7 +626,6 @@ Finanziamento delle scorte di burro
 condizioni del mercato per l’immagazzinamento del burro, al più tardi fino al 30
 aprile 2004.
 2 La Tesoreria federale calcola l’importo del capitale investito in considerazione
-
 delle fluttuazioni stagionali future della produzione di burro, della diminuzione dei
 prezzi del burro nonché dei termini di pagamento da estendere sin dall’inizio. Essa
 si basa sui dati dell’Ufficio federale.
@@ -606,6 +633,12 @@ si basa sui dati dell’Ufficio federale.
 
 Tesoreria federale. Esse devono contenere segnatamente una garanzia bancaria o
 altre garanzie equivalenti commisurate al mutuo richiesto.
+
+9
+
+916.350.3
+
+Agricoltura
 
 Capitolo 5: Determinazione del prezzo medio del latte
 Art. 23
@@ -642,18 +675,10 @@ Calcolo e pubblicazione
 1 Per il calcolo del prezzo medio del latte realizzato devono essere considerati tutti i
 
 dati sui prezzi secondo i metodi statistici.
-2 Per prezzo del latte pagato si intende quello del latte nella composizione determi-
-
-nata dal Consiglio federale sul luogo di rilevazione (fornito al centro di raccolta o
+2 Per prezzo del latte pagato si intende quello del latte nella composizione determinata dal Consiglio federale sul luogo di rilevazione (fornito al centro di raccolta o
 alla fattoria; prima della deduzione dell’imposta sul valore aggiunto).
 3 L’Ufficio federale decide i supplementi e le deduzioni autorizzati.
 4 I prezzi medi del latte pagati ai produttori devono essere pubblicati mensilmente.
-
-9
-
-916.350.3
-
-Agricoltura
 
 Capitolo 6: Conto lattiero pro rata
 Art. 25
@@ -667,13 +692,20 @@ Art. 26
 Esecuzione
 
 L’Ufficio federale esegue la presente ordinanza.
+
+10
+
+Transizione nel settore del latte
+
 Art. 27
+
+916.350.3
 
 Amministrazione degli aiuti, dei supplementi e dei
 contributi alle spese
 
 Salvo osservazione contraria, l’amministrazione degli aiuti, dei supplementi e dei
-contributi alle spese è retta dalla Sezione 5 OSL 20.
+contributi alle spese è retta dalla Sezione 5 OSL24.
 Art. 28
 
 Entrata in vigore e durata di validità
@@ -681,15 +713,15 @@ Entrata in vigore e durata di validità
 1 La presente ordinanza entra in vigore il 1° maggio 1999.
 2 Essa permane in vigore fino al 30 aprile 2004.
 
-20
-
-10
+24
 
 RS 916.350.2
 
+11
+
 916.350.3
 
-Transizione nel settore del latte
+Agricoltura
 
 Allegato 1
 (art. 13 e 14)
@@ -769,16 +801,15 @@ negativa
 1) metodo di misurazione e valutazione secondo JANZ, a 15 °C
 2) secondo lo schema di valutazione nell’allegato 2
 3) in caso di burro acidificato devono essere determinati i germi estranei
-
 (A) percentuale di panna di siero o di burro di caseificio
 (B) ODerr: - burro speciale mass. 12 mmol NaOH/kg grasso - mescolanze di burro mass. 15
 mmol NaOH/kg grasso
 
-11
+12
 
 916.350.3
 
-Agricoltura
+Transizione nel settore del latte
 
 Allegato 2
 (art. 13)
@@ -794,8 +825,6 @@ Qualità superiore
 puro, aroma fine, aroma fine
 di burro di caseificio o di burro di siero (valido solo per il
 burro di caseificio e per il burro di panna di siero)
-Qualità buona
-leggeri scarti
 
 4
 
@@ -806,6 +835,9 @@ leggeri scarti
 1
 
 0
+
+Qualità buona
+leggeri scarti
 
 Difettoso
 impuro, sapore di vecchio,
@@ -848,9 +880,7 @@ bicolore, rigato
 Punteggio WATOR 5
 sapore lattiginoso, sabbioso
 
-bicolore, rigato,
-con particelle
-estranee
+bicolore, rigato, con particelle estranee
 
 Punteggio WATOR 5
 mal lavorato, frantumato, gravi difetti di consistenza e di
@@ -865,11 +895,9 @@ Osservazioni
 Il livello qualitativo è determinato di massima dalla posizione con il peggior punteggio.
 In virtù del diritto sulle derrate alimentari, il burro di siero è un prodotto semilavorato, che non può essere commercializzato direttamente.
 
-12
+13
 
 916.350.3
-
-Transizione nel settore del latte
 
 Livelli qualitativi
 Burro speciale
@@ -877,15 +905,11 @@ Burro speciale
 Burro grezzo da fondere
 Deteriorato
 
+14
+
+Agricoltura
+
 > 4 punti
 > 3 punti
 > 0,5 punti
 ≤ 0,5 punti
-
-13
-
-916.350.3
-
-14
-
-Agricoltura
