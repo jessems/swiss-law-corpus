@@ -4,8 +4,8 @@ sr: "0.274.133"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/2835_2835_2835"
 title: "Convention du 25 octobre 1980 tendant à faciliter l'accès international à la justice (avec annexe)"
 lang: "fr"
-version: "2002-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2835_2835_2835/20020701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2835_2835_2835-20020701-fr-pdf-a.pdf"
+version: "2004-11-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2835_2835_2835/20041103/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2835_2835_2835-20041103-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 9 juin 19941
 Instrument de ratification déposé par la Suisse le 28 octobre 1994
 Entrée en vigueur pour la Suisse le 1er janvier 1995
 
-(Etat le 10 septembre 2002)
+(Etat le 1er mars 2005)
 
 Les Etats signataires de la présente Convention,
 Désirant faciliter l’accès international à la justice,
@@ -37,8 +37,7 @@ en matière civile et commerciale dans chaque Etat contractant dans les mêmes c
 Les personnes auxquelles les dispositions de l’alinéa précédent ne s’appliquent pas,
 mais qui ont eu leur résidence habituelle dans un Etat contractant dans lequel une
 procédure judiciaire est ou sera engagée, seront néanmoins admises au bénéfice de
-l’assistance judiciaire aux conditions prévues à l’alinéa précédent, si la cause de
-l’action découle de cette ancienne résidence habituelle.
+l’assistance judiciaire aux conditions prévues à l’alinéa précédent, si la cause de l’action découle de cette ancienne résidence habituelle.
 Dans les Etats où l’assistance judiciaire existe en matière administrative, sociale ou
 fiscale, les dispositions du présent article s’appliquent aux affaires portées devant les
 tribunaux compétents en ces matières.
@@ -106,8 +105,8 @@ Les frais de traductions entraînés par l’application des alinéas précéden
 l’Etat requis demeurent à sa charge.
 Art. 8
 L’Autorité centrale réceptrice statue sur la demande d’assistance judiciaire ou prend
-les mesures nécessaires pour qu’il soit statué sur celle-ci par l’autorité compétente
-de l’Etat requis.
+les mesures nécessaires pour qu’il soit statué sur celle-ci par l’autorité compétente de
+l’Etat requis.
 Elle transmet les demandes de renseignements complémentaires à l’autorité expéditrice et l’informe de toute difficulté relative à l’examen de la demande, ainsi que de
 la décision prise.
 Art. 9
@@ -147,8 +146,9 @@ de résidence dans l’Etat où l’action est intentée, des personnes, physiqu
 La même règle s’applique au versement qui serait exigé des demandeurs ou des intervenants pour garantir les frais judiciaires.
 Art. 15
 Les condamnations aux frais et dépens du procès, prononcées dans l’un des Etats
-contractants contre toute personne dispensée de la caution, du dépôt ou du versement en vertu soit de l’article 14, soit de la loi de l’Etat où l’action est intentée, seront, à la demande du créancier, rendues gratuitement exécutoires dans tout autre
-Etat contractant.
+contractants contre toute personne dispensée de la caution, du dépôt ou du versement
+en vertu soit de l’article 14, soit de la loi de l’Etat où l’action est intentée, seront, à la
+demande du créancier, rendues gratuitement exécutoires dans tout autre Etat contractant.
 Art. 16
 Chaque Etat contractant désigne une ou plusieurs autorités expéditrices chargées de
 transmettre les demandes d’exequatur visées par l’article 15 à l’Autorité centrale
@@ -243,9 +243,9 @@ Accès international à la justice
 
 Art. 22
 La présente Convention remplace, dans les rapports entre les Etats qui l’auront ratifiée, les articles 17 à 24 de la Convention relative à la procédure civile, signée à La
-Haye le 17 juillet 19052, ou les articles 17 à 26 de la Convention relative à la procédure civile, signée à La Haye le 1er mars 19543, pour les Etats qui sont Parties à
-l’une ou l’autre de ces Conventions, même si la réserve du deuxième alinéa de
-l’article 28, lettre c, est faite.
+Haye le 17 juillet 19052, ou les articles 17 à 26 de la Convention relative à la procédure civile, signée à La Haye le 1er mars 19543, pour les Etats qui sont Parties à l’une
+ou l’autre de ces Conventions, même si la réserve du deuxième alinéa de l’article 28,
+lettre c, est faite.
 Art. 23
 Les accords additionnels aux Conventions de 1905 et de 1954, conclus par les Etats
 contractants, sont considérés comme également applicables à la présente Convention, dans la mesure où ils sont compatibles avec celle-ci, à moins que les Etats intéressés n’en conviennent autrement.
@@ -354,8 +354,8 @@ c.
 le retrait de toute réserve.
 
 Art. 30
-Les formules modèles annexées à la présente Convention pourront être amendées
-par décision d’une Commission spéciale à laquelle seront invités tous les Etats contractants et tous les Etats Membres de la Conférence de La Haye et qui sera convoquée par le Secrétaire général de la Conférence de La Haye. La proposition d’amender les formules devra être portée à l’ordre du jour qui sera joint à la convocation.
+Les formules modèles annexées à la présente Convention pourront être amendées par
+décision d’une Commission spéciale à laquelle seront invités tous les Etats contractants et tous les Etats Membres de la Conférence de La Haye et qui sera convoquée par le Secrétaire général de la Conférence de La Haye. La proposition d’amender les formules devra être portée à l’ordre du jour qui sera joint à la convocation.
 Les amendements seront adoptés par la Commission spéciale à la majorité des Etats
 contractants présents et prenant part au vote. Ils entreront en vigueur pour tous les
 Etats contractants le premier jour du septième mois après la date à laquelle le Secrétaire général les aura communiqués à tous les Etats contractants.
@@ -382,10 +382,11 @@ Art. 32
 Tout autre Etat pourra adhérer à la Convention.
 L’instrument d’adhésion sera déposé auprès du Ministère des Affaires Etrangères du
 Royaume des Pays-Bas.
-L’adhésion n’aura d’effet que dans les rapports entre l’Etat adhérant et les Etats contractants qui n’auront pas élevé d’objection à son encontre dans les douze mois
-après la réception de la notification prévue au chiffre 2 de l’article 36. Une telle objection pourra également être élevée par tout Etat Membre au moment d’une ratification, acceptation ou approbation de la Convention, ultérieure à l’adhésion. Ces
-objections seront notifiées au Ministère des Affaires Etrangères du Royaume des
-Pays-Bas.
+L’adhésion n’aura d’effet que dans les rapports entre l’Etat adhérant et les Etats contractants qui n’auront pas élevé d’objection à son encontre dans les douze mois après
+la réception de la notification prévue au chiffre 2 de l’article 36. Une telle objection
+pourra également être élevée par tout Etat Membre au moment d’une ratification,
+acceptation ou approbation de la Convention, ultérieure à l’adhésion. Ces objections
+seront notifiées au Ministère des Affaires Etrangères du Royaume des Pays-Bas.
 Art. 33
 Tout Etat, au moment de la signature, de la ratification, de l’acceptation, de l’approbation ou de l’adhésion, pourra déclarer que la Convention s’étendra à l’ensemble
 des territoires qu’il représente sur le plan international ou à l’un ou plusieurs d’entre
@@ -409,11 +410,12 @@ pour les territoires ou les unités territoriales auxquels la Convention a été
 du calendrier après la notification visée dans ces articles.
 
 Art. 35
-La Convention aura une durée de cinq ans à partir de la date de son entrée en vigueur conformément à l’article 34, alinéa premier, même pour les Etats qui l’auront
-postérieurement ratifiée, acceptée ou approuvée ou qui y auront adhéré.
+La Convention aura une durée de cinq ans à partir de la date de son entrée en vigueur
+conformément à l’article 34, alinéa premier, même pour les Etats qui l’auront postérieurement ratifiée, acceptée ou approuvée ou qui y auront adhéré.
 La Convention sera renouvelée tacitement de cinq ans en cinq ans, sauf dénonciation.
 La dénonciation sera, au moins six mois avant l’expiration du délai de cinq ans, notifiée au Ministère des Affaires Etrangères du Royaume des Pays-Bas. Elle pourra se
 limiter à certains territoires ou unités territoriales auxquels s’applique la Convention.
+
 10
 
 Accès international à la justice
@@ -472,11 +474,11 @@ Annexe à la convention
 Formule de transmission de demande d’assistance judiciaire
 Convention tendant à faciliter l’accès international à la justice,
 signée à La Haye, le 25 octobre 1980
-Identité et adresse
-de l’autorité expéditrice
-
 Adresse de l’Autorité centrale
 réceptrice
+
+Identité et adresse
+de l’autorité expéditrice
 
 L’autorité expéditrice soussignée a l’honneur de faire parvenir ci-joint à l’Autorité
 centrale réceptrice la demande d’assistance judiciaire ainsi que son annexe (déclaration concernant la situation économique du demandeur), aux effets du chapitre I de
@@ -502,9 +504,7 @@ Demande d’assistance judiciaire
 Convention tendant à faciliter l’accès international à la justice,
 signée à La Haye, le 25 octobre 1980
 1 Nom et adresse du demandeur d’assistance judiciaire
-
 2 Juridiction où le litige a été ou doit être introduit (si connue)
-
 3 a)
 
 Objet(s) du litige: montant du litige, le cas échéant
@@ -520,9 +520,7 @@ Nom et adresse de la partie adverse1)
 4 Tous délais ou dates relatifs au litige entraînant des conséquences juridiques
 pour le demandeur, justifiant une urgence particulière dans le traitement de
 la demande1)
-
 5 Toute autre information utile1)
-
 6 Fait à
 
 , le
@@ -545,13 +543,9 @@ d’assistance judiciaire
 Déclaration concernant la situation économique du demandeur
 I. Situation personnelle
 8 nom (nom de jeune fille, s’il y a lieu)
-
 9 prénom(s)
-
 10 date et lieu de naissance
-
 11 nationalité
-
 12 a)
 b)
 
@@ -560,13 +554,9 @@ résidence habituelle antérieure (date du début et de la fin de la
 résidence)
 
 13 état civil (célibataire, marié(e), veuf(veuve), divorcé(e), séparé(e))
-
 14 nom et prénom(s) du conjoint
-
 15 noms, prénoms et date de naissance des enfants à charge de l’intéressé(e)
-
 16 autres personnes à charge de l’intéressé(e)
-
 17 renseignements complémentaires sur la situation familiale
 
 14
@@ -577,9 +567,7 @@ Accès international à la justice
 
 II. Situation financière
 18 activité professionnelle
-
 19 nom et adresse de l’employeur ou lieu d’exercice de l’activité professionnelle
-
 20 Revenus
 
 21
@@ -681,13 +669,9 @@ des personnes
 l’intéressé(e)
 
 24 impôts sur revenus et contributions à la sécurité sociale de l’année précédente
-
 25 observations de l’intéressé(e)
-
 26 le cas échéant, énumération des documents à l’appui
-
 27 Je soussigné(e), informé(e) des conséquences pénales d’une fausse déclaration, certifie sur l’honneur que la présente déclaration est complète et exacte.
-
 28 Fait à (lieu)
 29 le (date)
 30 (signature de l’intéressé(e))
@@ -698,114 +682,139 @@ l’intéressé(e)
 
 Accès international à la justice
 
-Champ d’application de la convention le 1er juillet 2002
+Champ d’application de la convention le 3 novembre 2004
 Etats parties
 
 Ratification
 Adhésion (A)
-Succession (S)
+Déclaration de
+succession (S)
 
 Bélarus*
-Bosnie-Herzégovine*
+Bosnie et Herzégovine*
 Bulgarie*
+Chypre*
 Croatie*
 Espagne*
 Estonie*
 Finlande*
 France*
 Lettonie*
+Lituanie*
+Luxembourg*
 Macédoine*
 Pays-Bas*
 Pologne*
 République tchèque*
+Roumanie*
+Serbie et Monténégro*
+Slovaquie*
 Slovénie*
 Suède*
 Suisse*
-Yougoslavie*
 
 18 décembre
 1er octobre
 23 novembre
+27 juillet
 23 avril
 8 février
 2 février
 13 juin
 22 décembre
 20 décembre
+4 août
+6 février
 23 septembre
 2 mars
 10 août
 3 avril
+21 août
+26 avril
+11 mars
 8 juin
 15 janvier
 28 octobre
-26 avril
+
+*
 
 Entrée en vigueur
 
 1997 A
 1993 S
 1999 A
+2000 A
 1993 S
 1988
 1996 A
 1988
 1982
 1999 A
+2000 A
+2003
 1993 S
 1992
 1992 A
 2001
+2003 A
+2001 S
+2003
 1992 S
 1987
 1994
-2001 S
 
 1er mars
-1998
 6 mars
-1992
 1er février
-2000
+1er octobre
 8 octobre
-1991
 1er mai
-1988
 1er mai
-1996
-1er septembre 1988
+1er septembre
 1er mai
-1988
 1er mars
-2000
-8 septembre 1991
-1er juin
-1992
-1er décembre 1992
-1er juillet
-2001
-25 juin
-1991
+1er novembre
 1er mai
-1988
-1er janvier
-1995
+8 septembre
+1er juin
+1er décembre
+1er juillet
+1er novembre
 27 avril
+1er juin
+25 juin
+1er mai
+1er janvier
+
+1998
 1992
+2000
+2000
+1991
+1988
+1996
+1988
+1988
+2000
+2000
+2003
+1991
+1992
+1992
+2001
+2003
+1992
+2003
+1991
+1988
+1995
 
-* Réserves et déclarations, voir ci-après.
-
-Réserves et déclarations
-Bélarus
-Conformément aux art. 3, 4 et 16 de la convention, l’Autorité centrale de la République du Bélarus est le
-Ministère de la Justice de la République du Bélarus
-ul. Kollektornaya 10,
-220084 Minsk
-Tél. 00375 172 208 687/208 829; fax 209 684.
-Bosnie-Herzégovine
-Le Gouvernement de la République de Bosnie-Herzégovine a désigné «the Ministry
-of Justice and Administration of the Republic of Bosnia and Herzevogina» comme
-autorité prévue aux articles 3, 4 et 16 de la convention.
+Réserves et déclarations.
+Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées
+au RO. Les textes en français et en anglais pourront être consultés à l’adresse du site
+Internet de la Conférence de la Haye: http://hcch.e-vision.nl/index_fr.php ou obtenus à
+la Direction du droit international public (DDIP), Section des traités internationaux,
+3003 Berne.
 
 17
 
@@ -813,182 +822,14 @@ autorité prévue aux articles 3, 4 et 16 de la convention.
 
 Procédure civile
 
-Bulgarie
-Réserve concernant l’art. 28, al. 2, let. a
-La Bulgarie exclut l’usage de l’anglais et du français dans le cas prévu à l’art. 7,
-al. 2 de la convention.
-Déclaration concernant les art. 3, 4 et 16
-La Bulgarie désigne le Ministère de la Justice et de l’Intégration juridique eurpéenne
-comme Autorité centrale compétente pour recevoir et transmettre les demandes
-d’assistance judiciaire conformément à l’art. 29.
-Croatie
-L’autorité centrale chargée de recevoir les demandes conformément à l’article 3 de
-la convention et de transmettre les demandes à un pays étranger conformément à
-l’article 4 de la convention est le Ministère de la Justice et de l’Administration de la
-République de Croatie.
-Espagne
-a)
-
-Conformément aux articles 3, 4 et 16, l’Espagne déclare que l’autorité centrale et expéditrice est «la Dirección General de Codificación y Cooperación
-Jurídica Internacional, Ministerio de Justicia e Interior».
-
-b)
-
-Se référant à l’article 5, l’Espagne déclare qu’il sera possible de présenter
-des demandes par voie consulaire.
-
-Autorité centrale, à partir du 8 mars 1999:
-Secretaria General Técnica del Ministerio de Justicia
-Calle San Bernardo No 62
-28071 Madrid
-Estonie
-Conformément à l’art. 16 de la convention, l’Estonie n’acceptera pas de demandes
-transmises directement.
-Finlande
-La Finlande a désigné «le Ministère de la Justice» comme autorité prévue aux articles 3, 4 et 16.
-France
-Par application des dispositions de l’article 28, alinéa 1, la France se réserve le droit
-d’exclure l’application de l’article premier aux personnes qui ne sont pas ressortissantes d’un Etat contractant, mais qui ont leur résidence habituelle dans un Etat contractant autre que celui qui a fait la réserve ou qui ont eu leur résidence habituelle
-dans l’Etat qui a fait la réserve, s’il n’existe aucune réciprocité entre l’Etat qui a fait
-la réserve et l’Etat dont le demandeur à l’assistance judiciaire est le ressortissant.
-
-18
-
-Accès international à la justice
-
-0.274.133
-
-Conformément aux dispositions de l’article 29 et par application de l’article 3, le
-Ministère de la Justice, représenté par le Bureau de l’Entraide Judiciaire Internationale à la Direction des Affaires Civiles et du Sceau, est désigné comme autorité centrale chargée de recevoir les demandes d’assistance judiciaire et d’y donner suite.
-Conformément aux dispositions de l’article 29 et par application de l’article 4, le
-Ministère de la Justice, représenté par le Bureau de l’Entraide Judiciaire Internationale à la Direction des Affaires Civiles et du Sceau, est désigné comme autorité expéditrice chargée de transmettre les demandes d’assistance judiciaire.
-Conformément aux dispositions de l’article 29 et par application de l’article 16, alinéa 1, le Ministère de la Justice, représenté par le Bureau de l’Entraide Judiciaire
-Internationale à la Direction des Affaires Civiles et du Sceau, est désigné comme
-autorité expéditrice chargée de transmettre les demandes d’assistance judiciaire.
-Conformément aux dispositions de l’article 29 et par application de l’article 16, alinéa 1, le Ministère de la Justice, représenté par le Bureau de l’Entraide Judiciaire
-Internationale à la Direction des Affaires Civiles et du Sceau, est désigné comme
-autorité centrale chargée de recevoir les demandes d’exéquatur visées par l’article
-15.
-Conformément aux dispositions de l’article 28, alinéa 2, lettre a, et par application
-de l’article 7, alinéa 2, la France ne donnera suite qu’aux demandes rédigées en langue française ou accompagnées d’une traduction dans cette langue.
-Conformément aux dispositions de l’article 33, elle déclare que la convention s’appliquera à l’ensemble du territoire de la République française.
-Lettonie
-Réserve concernant l’art. 28, al. 2, let. a
-Conformément à l’art. 28, al. 2, let. a, de la convention, la Lettonie se réserve le
-droit d’exclure l’usage du français dans le cas prévu à l’art. 7, al. 2.
-Déclaration concernant les art. 3, 4 et 16
-Conformément à l’art. 29 de la convention la Lettonie déclare qu’aux fins des art. 3,
-4 et 16 de la convention, l’autorité expéditrice et l’Autorité centrale de la République de Lettonie est:
-Le Ministère de la Justice
-Brivibas blvd 36
-Riga, LV - 1536
-tél.: +371.7.280.437/+371.7.282.607
-fax: +371.7.285.575.
-Lituanie
-Déclaration concernant les art. 3, 4 et 16:
-Vu les dispositions des art. 3, 4 et 16 de la convention, la Lituanie désigne le
-Ministère de la Justice de la République de Lituanie comme l’Autorité centrale
-chargée de recevoir les demandes d’assistance judiciaire qui lui sont présentées
-conformément à la présente Convention et d’y donner dûment suite.
-19
-
-0.274.133
-
-Procédure civile
-
-Réserve concernant l’art. 16:
-Vu les dispositions de l’art. 16 de ladite convention, la Lituanie n’acceptera aucune
-demande présentée directement.
-Réserve concernant les art. 7 et 17:
-Vu les dispositions des art. 7 et 17 de ladite convention, la Lituanie déclare qu’elle
-n’acceptera que les demandes d’entraide judiciaire rédigées en lituanien, en anglais,
-en français ou en russe, ou, si la demande n’est rédigée en aucune de ces langues,
-que la demande d’entraide judiciaire et les documents à l’appui doivent être accompagnés d’une traduction en lituanien, en anglais, en français ou en russe.
-Macédoine
-Désignation de l’autorité centrale:
-L’ex-République yougoslave de Macédoine a désigné le Ministère de la Justice
-comme Autorité centrale prévue à l’art. 3 de la convention.
-Pays-Bas
-Le Royaume des Pays-Bas a déposé un instrument d’acceptation de la convention
-pour le Royaume en Europe.
-Réserve
-L’article 13, paragraphe 2, ne s’applique pas au Royaume en Europe.
-Déclarations
-a)
-
-Les documents adressés à l’autorité centrale du Royaume en Europe peuvent
-être rédigés ou traduits, outre dans les langues prévues aux articles 7 et 17,
-en allemand.
-
-b)
-
-Le Gouvernement des Pays-Bas a désigné comme autorité centrale, prévue
-aux articles 3 et 16, paragraphe 2, de la convention, le bureau d’assistance
-judiciaire dans l’arrondissement de La Haye (het bureau van consultatie in
-het arrondissement ’s-Gravenhage).
-
-c)
-
-Le Gouvernement des Pays-Bas a désigné comme autorité, prévue aux articles 4 et 16, paragraphe 1, de la convention, les bureaux d’assistance judiciaire dans tous les arrondissements (de bureaus van consultatie in alle arrondissementen).
-
-Pologne
-La République de Pologne a désigné le Ministère de la Justice de la République de
-Pologne comme autorité centrale pour les matières prévues aux articles 3 et 16 et les
-présidents des cours d’appel des provinces comme autorités expéditrices conformément aux articles 4 et 16 de la convention.
-
-20
-
-Accès international à la justice
-
-0.274.133
-
-République tchèque
-Conformément à l’art. 29 de la convention, la République tchèque a désigné comme
-Autorité centrale:
-Ministry of Justice of the Czech Republic
-Praha 2
-Vyšehradská 16.
-Slovénie
-Le Gouvernement de la République de Slovénie désigne le Ministère de la Justice et
-de l’Administration de la République de Slovénie comme autorité compétente pour
-les matières prévues aux articles 3, 4 et 16 de la convention.
-Suède
-1. L’assistance judiciaire prévue à l’article 13, paragraphe 2, ne sera pas disponible
-en Suède (article 28, paragraphe 2b).
-2. Les documents qui seront adressés à l’autorité centrale peuvent être rédigés ou
-traduits en langue danoise ou norvégienne (article 24).
-3. Le Ministère des Affaires Etrangères a été désigné comme autorité centrale prévue à l’article 3 et comme l’autorité expéditrice prévue aux articles 4 et 16 (article
-29).
-A partir du 1er octobre 2000 le Ministère de la Justice a été désigné comme Autorité
-centrale prévue à l’art. 3 et comme l’autorité expéditrice prévue aux art. 4 et 16
-(art. 29).
-L’adresse du Ministère de la Justice est la suivante:
-Ministry of Justice
-Division for Criminal Cases and International Judicial Co-operation
-Central Authority
-S-103 33 Stockholm
-Sweden
-tel.: +46 (8) 405 4500 (secrétariat)
-fax: +46 (8) 405 4676
-e-mail: birs@justice.ministry.se
+Réserves et déclarations
 Suisse4
 1. Ad articles 3 et 16
 Conformément à l’article 29, alinéa 1, la Suisse désigne les autorités cantonales
 énumérées ci-après en tant qu’autorités centrales au sens des articles 3 et 16 de la
 convention. Les demandes émanant de l’étranger en matière d’assistance judiciaire
-ou d’exéquatur des condamnations aux frais et dépens peuvent également être adressées au Département fédéral de justice et police à Berne, qui se chargera de les
+ou d’exequatur des condamnations aux frais et dépens peuvent également être adressées au Département fédéral de justice et police à Berne, qui se chargera de les
 transmettre aux autorités centrales compétentes.
-
-4
-
-Art. 3 al. 3 de l’AF du 9 juin 1994 (RO 1994 2807)
-
-21
-
-0.274.133
-
-Procédure civile
-
 Dans la mesure où l’assistance judiciaire ou l’exequatur des condamnations aux frais
 et dépens concernent des procédures qui, en vertu des règles de compétence interne
 ou de la succession interne d’instances, doivent se dérouler devant les autorités fédérales, le Département fédéral de justice et police transmet les demandes y relatives
@@ -997,242 +838,49 @@ aux autorités fédérales compétentes en la matière. Si de telles demandes so
 Conformément à l’article 29, alinéa 1, la Suisse déclare que les autorités désignées
 en vertu de l’article 3 prennent également en charge les tâches des autorités expéditrices au sens de l’article 4, alinéa 1, et de l’article 16, alinéa 1.
 3. Ad articles 5 et 9
-Conformément à l’article 29, alinéa 2, la Suisse déclare, s’agissant des articles 5 et
-9, que l’autorité centrale réceptrice suisse accepte également les requêtes qui lui sont
+Conformément à l’article 29, alinéa 2, la Suisse déclare, s’agissant des articles 5 et 9,
+que l’autorité centrale réceptrice suisse accepte également les requêtes qui lui sont
 transmises directement par la poste ou par une représentation diplomatique ou consulaire.
 4. Ad articles 7, alinéa 2, 24 et 25
 Conformément aux articles 28 et 29, la Suisse déclare, s’agissant des articles 7, 24 et
 25, que la demande d’assistance judiciaire et ses annexes doivent être rédigées dans
 la langue de l’autorité requise, c’est-à-dire en langue allemande, française ou italienne, ou accompagnées d’une traduction dans l’une de ces langues, en fonction de
-la région de Suisse dans laquelle la demande doit être exécutée (cf. Liste des autorités suisses ci-après). Les documents rédigés dans une autre langue que celle de l’autorité requise, ou accompagnés d’une traduction dans une autre langue, peuvent aussi être refusés lorsqu’une traduction dans la langue de l’autorité requise n’est que
-difficilement réalisable dans l’Etat requérant.
-5. Ad articles 17, alinéa 1, 24 et 25
-Conformément à l’article 29, la Suisse déclare que, s’agissant des articles 17, alinéa
-1, 24 et 25, la demande d’exequatur de la condamnation aux frais et dépens et ses
-annexes doivent être rédigées dans la langue de l’autorité requise, c’est-à-dire en
-langue allemande, française ou italienne, ou accompagnées d’une traduction dans
-l’une de ces langues, en fonction de la région de Suisse dans laquelle la demande
-doit être exécutée (cf. Liste des autorités suisses ci-après).
+la région de Suisse dans laquelle la demande doit être exécutée (cf. Liste des autorités suisses ci-après). Les documents rédigés dans une autre langue que celle de l’autorité requise, ou accompagnés d’une traduction dans une autre langue, peuvent aussi
+être refusés lorsqu’une traduction dans la langue de l’autorité requise n’est que difficilement réalisable dans l’Etat requérant.
 
-22
+4
 
-0.274.133
+18
+
+Art. 3 al. 3 de l’AF du 9 juin 1994 (RO 1994 2807)
 
 Accès international à la justice
 
-Liste des autorités suisses
-a) Autorités centrales cantonales
-Cantons
-
-Langue(s) officielle(s)
-(a = allemand)
-(f = français)
-(i = italien)
-
-Adresses
-
-Aargau (AG)
-
-a
-
-Obergericht des Kantons Aargau,
-Obere Vorstadt 40, 5000 Aarau
-
-Appenzell
-Ausserrhoden
-(AR)
-
-a
-
-Kantonsgericht Appenzell A.Rh.,
-9043 Trogen
-
-Appenzell
-Innerrhoden (AI)
-
-a
-
-Kantonsgericht Appenzell I.Rh.,
-9050 Appenzell
-
-Basel-Landschaft a
-(BL)
-
-Obergericht des Kantons Basel- Landschaft,
-4410 Liestal
-
-Basel-Stadt (BS)
-
-a
-
-Appellationsgericht Basel-Stadt, 4051 Basel
-
-Bern (BE)
-
-a/f
-
-Justiz-, Gemeinde- und Kirchendirektion des
-Kantons Bern, Münstergasse 2, 3011 Bern
-
-Fribourg (FR)
-
-f/a
-
-Tribunal cantonal, 1700 Fribourg
-
-Genève (GE)
-
-f
-
-Parquet du Procureur général, 1211 Genève 3
-
-Glarus (GL)
-
-a
-
-Obergericht des Kantons Glarus,
-8750 Glarus
-
-Graubünden (GR) a
-
-Justiz-, Polizei- und Sanitätsdepartement
-Graubünden, 7001 Chur
-
-Jura (JU)
-
-f
-
-Département de la Justice, Service juridique
-2800 Delémont
-
-Luzern (LU)
-
-a
-
-Obergericht des Kantons Luzern, 6002 Luzern
-
-Neuchâtel (NE)
-
-f
-
-Département de la justice, de la santé et de la sécurité;
-service de la justice, Château, 2001 Neuchâtel
-
-Nidwalden (NW) a
-
-Kantonsgericht Nidwalden, 6370 Stans
-
-Obwalden (OW)
-
-Kantonsgericht Obwalden, Postfach 1260
-6061 Sarnen
-
-a
-
-Schaffhausen (SH) a
-
-Obergericht des Kantons Schaffhausen,
-Postfach 568, 8201 Schaffhausen
-
-Schwyz (SZ)
-
-a
-
-Kantonsgericht Schwyz, 6430 Schwyz
-
-Solothurn (SO)
-
-a
-
-Obergericht des Kantons Solothurn,
-4500 Solothurn
-
-23
-
 0.274.133
 
-Procédure civile
+5. Ad articles 17, alinéa 1, 24 et 25
+Conformément à l’article 29, la Suisse déclare que, s’agissant des articles 17, alinéa
+1, 24 et 25, la demande d’exequatur de la condamnation aux frais et dépens et ses
+annexes doivent être rédigées dans la langue de l’autorité requise, c’est-à-dire en langue allemande, française ou italienne, ou accompagnées d’une traduction dans l’une
+de ces langues, en fonction de la région de Suisse dans laquelle la demande doit être
+exécutée (cf. Liste des autorités suisses ci-après).
 
-Cantons
-
-Langue(s) officielle(s)
-(a = allemand)
-(f = français)
-(i = italien)
-
-Adresses
-
-St. Gallen (SG)
-
-a
-
-Kantonsgericht St. Gallen,
-Klosterhof 1, 9001 St. Gallen
-
-Thurgau (TG)
-
-a
-
-Obergericht des Kantons Thurgau,
-8500 Frauenfeld
-
-Ticino (TI)
-
-i
-
-Tribunale di appello, 6901 Lugano
-
-Uri (UR)
-
-a
-
-Landgericht Uri, 6460 Altdorf
-
-Valais (VS)
-
-f/a
-
-Tribunal cantonal, 1950 Sion
-
-Vaud (VD)
-
-f
-
-Tribunal cantonal, 1014 Lausanne
-
-Zug (ZG)
-
-a
-
-Obergericht des Kantons Zug,
-Rechtshilfe, 6300 Zug
-
-Zürich (ZH)
-
-a
-
-Obergericht des Kantons Zürich,
-Rechtshilfe, 8023 Zürich
-
+Liste des autorités suisses
+a) Autorités centrales cantonales
+Une liste mise à jour des autorités centrales cantonales avec leurs coordonnées peut
+être consultée en ligne à l’adresse suivante:
+http:/www.ofj.admin.ch/rhf/d/service/recht/Kantonale-Zentralbehoerden.pdf
+Pour déterminer l’autorité centrale compétente à raison du lieu, on peut consulter en
+ligne la banque de données des localités et tribunaux suisses à l’adresse suivante:
+http:/www.elorge.admin.ch
 b) Autorités fédérales
 Département fédéral de justice et police, DFJP, Office fédéral de la justice, 3003
 Berne
-Yougoslavie
-L’Autorité centrale chargée de recevoir et de transmettre les demandes d’assistance
-judiciaire conformément aux art. 3 et 4 de la convention, et l’autorité centrale chargée de recevoir et de transmettre les requêtes conformément à l’art. 16 de la convention sont:
-1.
 
-le Ministère de la Justice et de l’Autonomie locale de la République de Serbie,
-22, rue Nemanjina,
-Belgrade
-téléphone/fax: +381 11 361 287, et
+19
 
-2.
+0.274.133
 
-le Ministère de la Justice de la République du Monténégro
-division de la Justice
-Podgorica
-3, rue Vuka Karadzika
-téléphone/fax: +381 081 248 541.
+20
 
-24
+Procédure civile

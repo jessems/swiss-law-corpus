@@ -4,25 +4,24 @@ sr: "0.274.133"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/2835_2835_2835"
 title: "Übereinkommen vom 25. Oktober 1980 über den internationalen Zugang zur Rechtspflege (mit Anhang)"
 lang: "de"
-version: "2002-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2835_2835_2835/20020701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2835_2835_2835-20020701-de-pdf-a.pdf"
+version: "2004-11-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2835_2835_2835/20041103/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2835_2835_2835-20041103-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 Übersetzung1
 
+0.274.133
+
 Übereinkommen
 über den internationalen Zugang
 zur Rechtspflege
-
-0.274.133
-
 Abgeschlossen in Den Haag am 25. Oktober 1980
 Von der Bundesversammlung genehmigt am 9. Juni 19942
 Schweizerische Ratifikationsurkunde hinterlegt am 28. Oktober 1994
 Inkrafttreten für die Schweiz am 1. Januar 1995
 
-(Stand am 10. September 2002)
+(Stand am 1. März 2005)
 
 Die Unterzeichnerstaaten dieses Übereinkommens,
 in dem Wunsch, den internationalen Zugang zur Rechtspflege zu erleichtern,
@@ -32,8 +31,8 @@ die folgenden Bestimmungen vereinbart:
 Kapitel I:
 Unentgeltliche Rechtspflege
 Art. 1
-Angehörige eines Vertragsstaats und Personen, die ihren gewöhnlichen Aufenthalt
-in einem Vertragsstaat haben, werden zur unentgeltlichen Rechtspflege in Zivil- und
+Angehörige eines Vertragsstaats und Personen, die ihren gewöhnlichen Aufenthalt in
+einem Vertragsstaat haben, werden zur unentgeltlichen Rechtspflege in Zivil- und
 Handelssachen in jedem Vertragsstaat unter denselben Voraussetzungen zugelassen
 wie Angehörige dieses Staates, die dort ihren gewöhnlichen Aufenthalt haben.
 Personen, auf die Absatz 1 keine Anwendung findet, die jedoch früher ihren gewöhnlichen Aufenthalt in einem Vertragsstaat hatten, in dem ein gerichtliches Verfahren anhängig ist oder anhängig gemacht werden soll, werden gleichwohl unter
@@ -46,10 +45,10 @@ Anwendung, die vor die hierfür zuständigen Gerichte gebracht werden.
 Art. 2
 Artikel 1 findet auf die unentgeltliche Rechtsberatung Anwendung, wenn sich der
 Antragsteller in dem Staat aufhält, in dem sie beantragt wird.
-
 AS 1994 2835, 1995 962; BBl 1993 III 1261
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung
+Der französische Originaltext findet sich unter der gleichen Nummer in der
+entsprechenden Ausgabe dieser Sammlung
 2
 Art. 3 Abs. 1 des BB vom 9. Juni 1994 (AS 1994 2807)
 
@@ -71,7 +70,8 @@ zuständige zentrale Behörde weiterleiten.
 Die Anträge auf Bewilligung der unentgeltlichen Rechtspflege werden ohne Beteiligung einer weiteren Behörde unter Verwendung des diesem Übereinkommen beigefügten Musters übermittelt.
 Jedem Vertragsstaat steht es frei, einen Antrag auf diplomatischem Weg zu übermitteln.
 Art. 5
-Befindet sich die Person, die unentgeltliche Rechtspflege begehrt, nicht im ersuchten Staat, so kann sie ihren Antrag einer Übermittlungsbehörde des Vertragsstaats
+Befindet sich die Person, die unentgeltliche Rechtspflege begehrt, nicht im ersuchten
+Staat, so kann sie ihren Antrag einer Übermittlungsbehörde des Vertragsstaats
 vorlegen, in dem sie ihren gewöhnlichen Aufenthalt hat; alle sonstigen Übermittlungswege, die ihr zur Einreichung des Antrags bei der zuständigen Behörde des ersuchten Staates offenstehen, bleiben unberührt.
 Der Antrag ist nach dem Muster zu stellen, das diesem Übereinkommen beigefügt
 ist. Ihm sind alle notwendigen Schriftstücke beizufügen; dem ersuchten Staat bleibt
@@ -295,8 +295,8 @@ Art. 28
 Jeder Vertragsstaat kann sich bei der Unterzeichnung, der Ratifikation, der Annahme, der Genehmigung oder dem Beitritt das Recht vorbehalten, Artikel 1 nicht
 auf Personen anzuwenden, die, ohne Angehörige eines Vertragsstaats zu sein, ihren
 gewöhnlichen Aufenthalt in einem anderen als dem den Vorbehalt anbringenden
-Vertragsstaat haben oder früher dort hatten; dies gilt jedoch nur, wenn zwischen
-dem den Vorbehalt anbringenden Staat und dem Staat, dessen Angehöriger die unentgeltliche Rechtspflege beantragt, keine Gegenseitigkeit besteht.
+Vertragsstaat haben oder früher dort hatten; dies gilt jedoch nur, wenn zwischen dem
+den Vorbehalt anbringenden Staat und dem Staat, dessen Angehöriger die unentgeltliche Rechtspflege beantragt, keine Gegenseitigkeit besteht.
 Jeder Vertragsstaat kann sich bei der Unterzeichnung, der Ratifikation, der Annahme, der Genehmigung oder dem Beitritt das Recht vorbehalten, folgendes auszuschliessen:
 a)
 
@@ -397,9 +397,8 @@ Ein solcher Einspruch kann von einem Mitgliedstaat auch dann erhoben werden,
 wenn er das Übereinkommen nach einem Beitritt ratifiziert, annimmt oder genehmigt. Jeder derartige Einspruch wird dem Ministerium für Auswärtige Angelegenheiten des Königreichs der Niederlande notifiziert.
 Art. 33
 Jeder Staat kann bei der Unterzeichnung, der Ratifikation, der Annahme, der Genehmigung oder dem Beitritt erklären, dass sich das Übereinkommen auf alle oder
-auf einzelne der Hoheitsgebiete erstreckt, deren internationale Beziehungen er
-wahrnimmt. Eine solche Erklärung wird wirksam, sobald das Übereinkommen für
-den betreffenden Staat in Kraft tritt.
+auf einzelne der Hoheitsgebiete erstreckt, deren internationale Beziehungen er wahrnimmt. Eine solche Erklärung wird wirksam, sobald das Übereinkommen für den
+betreffenden Staat in Kraft tritt.
 Eine solche Erklärung sowie jede spätere Erstreckung wird dem Ministerium für
 Auswärtige Angelegenheiten des Königreichs der Niederlande notifiziert.
 Art. 34
@@ -412,13 +411,14 @@ Danach tritt das Übereinkommen in Kraft
 10
 
 für jeden Staat, der es später ratifiziert, annimmt oder genehmigt oder der
-ihm später beitritt, am ersten Tag des dritten Kalendermonats nach Hinterlegung seiner Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde;
+ihm später beitritt, am ersten Tag des dritten Kalendermonats nach Hinter-
 
 Internationaler Zugang zur Rechtspflege
 
-2.
-
 0.274.133
+
+legung seiner Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde;
+2.
 
 für jedes Hoheitsgebiet oder jede Gebietseinheit, auf die es nach Artikel 26
 oder 33 erstreckt worden ist, am ersten Tag des dritten Kalendermonats nach
@@ -474,7 +474,8 @@ Zu Urkund dessen haben die hierzu gehörig befugten Unterzeichneten dieses Über
 Geschehen in Den Haag am 25. Oktober 1980 in französischer und englischer Sprache, wobei jeder Wortlaut gleichermassen verbindlich ist, in einer Urschrift, die im
 Archiv der Regierung des Königreichs der Niederlande hinterlegt wird und von der
 jedem Staat, der während der Vierzehnten Tagung der Haager Konferenz für Internationales Privatrecht Mitglied der Konferenz war, sowie jedem anderen Staat, der
-auf dieser Tagung an der Ausarbeitung des Übereinkommens mitgewirkt hat, auf diplomatischem Weg eine beglaubigte Abschrift übermittelt wird.
+auf dieser Tagung an der Ausarbeitung des Übereinkommens mitgewirkt hat, auf
+diplomatischem Weg eine beglaubigte Abschrift übermittelt wird.
 (Es folgen die Unterschriften)
 
 12
@@ -573,13 +574,9 @@ auf unentgeltliche Rechtspflege
 Erklärung über die wirtschaftliche Lage des Antragstellers
 I. Persönliche Verhältnisse
 8. Name (gegebenenfalls Geburtsname)
-
 9. Vorname(n)
-
 10. Tag und Ort der Geburt
-
 11. Staatsangehörigkeit
-
 12. a)
 b)
 
@@ -588,14 +585,10 @@ Früherer gewöhnlicher Aufenthalt (Tag des Beginns und der
 Beendigung)
 
 13. Familienstand (ledig, verheiratet, verwitwet, geschieden, getrennt)
-
 14. Name und Vorname(n) des Ehegatten
-
 15. Name, Vorname(n) und Geburtsdatum der unterhaltsberechtigten Kinder des
 Antragstellers
-
 16. Andere unterhaltsberechtigte Person
-
 17. Ergänzende Angaben über die Familienverhältnisse
 
 15
@@ -606,7 +599,6 @@ Zivilrechtspflege
 
 II. Finanzielle Lage
 18. Ausgeübter Beruf
-
 19. Name und Adresse des Arbeitgebers oder Ort, an dem der Beruf
 ausgeübt wird
 des Antragstellers
@@ -614,7 +606,8 @@ des Antragstellers
 20. Einkommen
 a)
 
-Gehalt, Lohn (einschliesslich Naturalleistungen)
+Gehalt, Lohn
+(einschliesslich Naturalleistungen)
 
 b)
 
@@ -646,8 +639,8 @@ andere Einkommensquellen
 (bitte Wert und Belastung
 angeben)
 22. Andere Vermögenswerte
-(Wertpapiere, Gewinnbeteiligungen, Forderungen,
-Bankkonten, Geschäftsvermögen usw.)
+(Wertpapiere, Gewinnbeteiligungen, Forderungen, Bankkonten, Geschäftsvermögen
+usw.)
 
 16
 
@@ -671,13 +664,15 @@ Personen
 finanzielle Belastungen
 a)
 
-Darlehen (bitte den noch
-zu zahlenden Betrag sowie die jährlichen/monatlichen Rückzahlungen angeben)
+Darlehen
+(bitte den noch zu zahlenden Betrag sowie die
+jährlichen/monatlichen
+Rückzahlungen angeben)
 
 b)
 
-Unterhaltspflichten (nennen Sie die monatlichen
-Beträge)
+Unterhaltspflichten
+(nennen Sie die monatlichen Beträge)
 
 c)
 
@@ -690,17 +685,13 @@ d)
 Andere regelmässig anfallende Kosten
 
 24. Lohn- oder Einkommensteuer und Sozialversicherungsbeiträge für das vergangene Jahr
-
 25. Bemerkungen des Antragstellers
-
 26. Gegebenenfalls Aufzählung und Belege
-
 27. Ich, der/die Unterzeichnete, bin über die strafrechtlichen Folgen falscher
 Angaben belehrt worden und erkläre hiermit, dass die obigen Angaben vollständig und richtig sind.
-
-28. Ausgefüllt in (Ort) ...........................................................................................
-29. am ....................................................................................................................
-30. Unterschrift des Antragstellers ........................................................................
+28. Ausgefüllt in (Ort) .............................................................................................
+29. am ......................................................................................................................
+30. Unterschrift des Antragstellers ..........................................................................
 
 17
 
@@ -708,7 +699,7 @@ Angaben belehrt worden und erkläre hiermit, dass die obigen Angaben vollständi
 
 Zivilrechtspflege
 
-Geltungsbereich des Übereinkommens am 1. Juli 2002
+Geltungsbereich des Übereinkommens am 3. November 2004
 Vertragsstaaten
 
 Ratifikation
@@ -721,16 +712,22 @@ Bulgarien*
 Estland*
 Finnland*
 Frankreich*
-Jugoslawien*
 Kroatien*
+Litauen*
 Lettland*
+Luxemburg*
 Mazedonien*
 Niederlande*
 Polen*
+Rumänien*
 Schweden*
 Schweiz*
+Serbien und Montenegro*
+Slowakei*
 Slowenien*
+Spanien*
 Tschechische Republik*
+Zypern*
 
 18. Dezember
 1. Oktober
@@ -738,16 +735,22 @@ Tschechische Republik*
 2. Februar
 13. Juni
 22. Dezember
-26. April
 23. April
+4. August
 20. Dezember
+6. Februar
 23. September
 2. März
 10. August
+21. August
 15. Januar
 28. Oktober
+26. April
+11. März
 8. Juni
+8. Februar
 3. April
+27. Juli
 
 *
 
@@ -759,16 +762,22 @@ In-Kraft-Treten
 1996 B
 1988
 1982
-2001 N
 1993 N
+2000 B
 1999 B
+2003
 1993 N
 1992
 1992 B
+2003 B
 1987
 1994
+2001 N
+2003
 1992 N
+1988
 2001
+2000 B
 
 1. März
 6. März
@@ -776,16 +785,22 @@ In-Kraft-Treten
 1. Mai
 1. September
 1. Mai
-27. April
 8. Oktober
+1. November
 1. März
+1. Mai
 8. September
 1. Juni
 1. Dezember
+1. November
 1. Mai
 1. Januar
+27. April
+1. Juni
 25. Juni
+1. Mai
 1. Juli
+1. Oktober
 
 1998
 1992
@@ -793,213 +808,50 @@ In-Kraft-Treten
 1996
 1988
 1988
-1992
 1991
 2000
+2000
+2003
 1991
 1992
 1992
+2003
 1988
 1995
+1992
+2003
 1991
+1988
 2001
+2000
 
-Vorbehalte und Erklärungen siehe hiernach.
+Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
+jener der Schweiz. Die französischen und englischen Texte können auf der Internet-Seite
+der Haager Konferenz: http://hcch.e-vision.nl/index_fr.php eingesehen oder bei der
+Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 
 Vorbehalte und Erklärungen
-Belarus
-Nach den Artikeln 3, 4 und 16 des Übereinkommens ist das
-Justizministerium der Republik Belarus
-ul. Kollektornaya 10
-220084 Minsk
-Tel. 00375 172 208 687/ 208 829; Fax 209 684
-die Zentrale Behörde der Republik Belarus.
-Bosnien-Herzegowina
-Die Regierung der Republik von Bosnien und Herzegowina bestimmt das Justizund Verwaltungsministerium der Republik von Bosnien-Herzegowina als zuständige
-Behörde nach den Artikeln 3, 4 und 16 des Übereinkommens.
-Bulgarien
-Vorbehalt betreffend Artikel 28, Absatz 2, Buchstabe a
-Bulgarien schliesst die Verwendung des Englischen und des Französischen in dem
-in Artikel 7, Absatz 2 des Übereinkommens vorgesehenen Fall aus.
-
-18
-
-Internationaler Zugang zur Rechtspflege
-
-0.274.133
-
-Erklärung betreffend Artikel 3, 4 und 16:
-Bulgarien bezeichnet das Ministerium für Justiz und Europarechtliche Integration
-als zuständige Zentrale Behörde für den Empfang und die Weiterleitung der Rechtshilfeersuchen gemäss Art. 29.
-Estland
-Entsprechend Artikel 16 des Übereinkommens akzeptiert Estland keine direkt zugestellten Anträge.
-Finnland
-Finnland hat die folgende in den Artikeln 3, 4 und 16 vorgesehene Behörde bestimmt:
-Das Justizministerium.
-Frankreich
-In Anwendung der Ausführungen des Artikels 28 Absatz 1 behält sich Frankreich
-das Recht vor, die Anwendung des Artikels 1 für Personen ohne Staatsangehörigkeit
-eines Vertragsstaates, aber mit gewöhnlichem Aufenthalt in einem Vertragsstaat ausser in dem Staat, der den Vorbehalt angebracht hat, oder für Personen, die ihren
-gewöhnlichen Aufenthalt in dem Staat gehabt haben, der den Vorbehalt angebracht
-hat, auszuschliessen, wenn zwischen dem Staat, der den Vorbehalt angebracht hat,
-und dem Staat, dessen Staatsangehöriger um unentgeltliche Rechtspflege nachsucht,
-keine Gegenseitigkeit besteht.
-Gemäss den Bestimmungen von Artikel 29 und in Anwendung von Artikel 3 ist das
-Justizministerium, vertreten durch das Bureau de l’Entraide Judiciaire Internationale
-à la Direction des Affaires Civiles et du Sceau, als Zentralbehörde bestimmt, welche
-damit beauftragt ist, Gesuche um unentgeltliche Rechtspflege entgegenzunehmen
-und das Weitere zu veranlassen.
-Gemäss den Bestimmungen von Artikel 29 und in Anwendung von Artikel 4 ist das
-Justizministerium, vertreten durch das Bureau de l’Entraide Judiciaire Internationale
-à la Direction des Affaires Civiles et du Sceau, als Übermittlungsbehörde bestimmt,
-welche damit beauftragt ist, Gesuche um unentgeltliche Rechtspflege weiterzuleiten.
-Gemäss den Bestimmungen von Artikel 29 und in Anwendung von Artikel 16 Absatz 1 ist das Justizministerium, vertreten durch das Bureau de l’Entraide Judiciaire
-Internationale à la Direction des Affaires Civiles et du Sceau, als Übermittlungsbehörde bestimmt, welche damit beauftragt ist, Gesuche um unentgeltliche Rechtspflege weiterzuleiten.
-Gemäss den Bestimmungen von Artikel 29 und in Anwendung von Artikel 16 Absatz 1 ist das Justizministerium, vertreten durch das Bureau de l’Entraide Judiciaire
-Internationale à la Direction des Affaires Civiles et du Sceau, als Zentralbehörde bestimmt, welche damit beauftragt ist, die Gesuche um Vollstreckbarerklärung gemäss
-Artikel 15 zu empfangen.
-Gemäss den Bestimmungen von Artikel 28 Absatz 2 Buchstabe a und in Anwendung
-von Artikel 7 Absatz 2 werden ausschliesslich Gesuche berücksichtigt, die entweder
-
-19
-
-0.274.133
-
-Zivilrechtspflege
-
-in französischer Sprache abgefasst oder von einer Übersetzung in diese Sprache begleitet sind.
-Gemäss den Bestimmungen von Artikel 33 wird erklärt, dass sich das Übereinkommen auf das gesamte französische Territorium erstreckt.
-Jugoslawien
-Die Zentrale Behörde gemäss Artikel 3 und 4 des Übereinkommens, die zum Empfang und zur Weiterleitung der Anträge beauftragt ist, sowie die Zentrale Behörde
-die beauftragt ist, Anträge gemäss Artikel 16 des Übereinkommens entgegenzunehmen und weiterzuleiten, sind:
-1.
-
-Das Ministerium für Justiz und lokale Autonomie der
-Republik Serbien
-22 rue Nemanjina
-Belgrad
-Tel./Fax: +381 081 248 541 und
-
-2.
-
-Das Justizministerium der Republik Montenegro
-Justizabteilung
-Podgorica 3
-rue Vuka Karadzika
-Tel./Fax: +381 081 248 541.
-
-Kroatien
-Die Regierung der Republik Kroatien hat das Justiz- und Verwaltungsministerium
-Kroatiens als Zentralbehörde für die Entgegennahme der Gesuche gemäss Artikel 3
-des Übereinkommens und für die Übermittlung der Anträge an ausländische Staaten
-gemäss Artikel 4 des Übereinkommens bestimmt.
-Lettland
-Vorbehalt betreffend Artikel 28, Absatz 2, Buchstabe a
-Gemäss Artikel 28, Absatz 2, Buchstabe a des Übereinkommens behält sich Lettland
-das Recht vor, den Gebrauch des Französischen in dem in Artikel 7, Absatz 2
-vorgesehenen Fall auszuschliessen.
-Erklärung betreffend Artikel 3, 4 und 16:
-Gemäss Artikel 19 des Übereinkommens erklärt die Lettland, dass zum Zwecke der
-Artikel 3, 4 und 16 des Übereinkommens die zustellende und zentrale Behörde der
-Republik Lettland ernannt worden ist:
-Justizministerium
-Brivibas blvd 36
-Riga, LV - 1536
-Tel.: +371.7.280.437/+371.7.282.607
-Fax: +371.7.285.575.
-
-20
-
-Internationaler Zugang zur Rechtspflege
-
-0.274.133
-
-Litauen
-Erklärung betreffend Artikel 3, 4 und 16
-Gemäss den Bestimmungen der Artikel 3, 4 und 16 des Übereinkommens, bezeichnet Litauen das Justizministerium als die Zentrale Behörde zur Entgegennahme und
-Weiterleitung der Anträge, die ihr gemäss dem vorliegenden Übereinkommen unterbreitet werden.
-Vorbehalt betreffend Artikel 16
-Gemäss den Bestimmungen des Artikels 16 des Übereinkommens nimmt Litauen
-keine direkt zugestellten Anträge entgegen.
-Vorbehalt betreffend Artikel 7 und 17
-Gemäss den Bestimmungen der Artikel 7 und 17 des Übereinkommens erklärt
-Litauen, dass es nur in litauisch, englisch, französisch oder russisch verfasste Anträge entgegennimmt, oder falls der Antrag in keiner von diesen Sprachen verfasst ist,
-dass der Antrag und die dazugehörigen Unterlagen von einer Übersetzung ins
-Litauische, Englische, Französische oder Russische begleitet sein muss.
-Mazedonien
-Bezeichnung der Zentralen Behörde
-Die ehemalige jugoslawische Republik Mazedonien hat nach Artikel 3 des Übereinkommens das Justizministerium als Zentrale Behörde bestimmt.
-Niederlande
-Das Königreich der Niederlande hat eine Urkunde betreffend Annahme des Übereinkommens für das Königreich in Europa hinterlegt.
-Vorbehalt
-Artikel 13 Absatz 2 ist für das Königreich der Niederlande in Europa nicht anwendbar.
-Erklärungen
-a)
-
-Die an die Zentralbehörde des Königreichs in Europa gesandten Dokumente
-können, nebst den in den Artikeln 7 und 17 vorgesehenen Sprachen des
-Übereinkommens, auf deutsch abgefasst oder in deutscher Übersetzung erfolgen.
-
-b)
-
-Die Regierung der Niederlande hat die Abteilung für unentgeltliche Rechtspflege im Bezirk von Den Haag (het bureau van consultatie in het arrondissement ’s-Gravenhage) als Zentralbehörde gemäss Artikel 3 und Artikel 16 Absatz 2 des Übereinkommens bestimmt.
-
-c)
-
-Die Regierung der Niederlande hat die Abteilungen für unentgeltliche
-Rechtspflege aller Bezirke (de bureaus van consultatie in alle arrondissementen) als Behörden gemäss Artikel 4 und Artikel 16 Absatz 1 des Übereinkommens bestimmt.
-
-21
-
-0.274.133
-
-Zivilrechtspflege
-
-Polen
-Die Republik Polen hat das Justizministerium von Polen als Zentralbehörde gemäss
-den Artikeln 3 und 16 und die Präsidenten der Appellationsgerichte der Provinzen
-als Übermittlungsbehörden gemäss Artikel 4 und 16 des Übereinkommens bestimmt.
-Schweden
-1. Die unentgeltliche Rechtspflege gemäss Artikel 13 Absatz 2 wird in Schweden
-nicht gewährt (Artikel 28 Absatz 2b).
-2. Schriftstücke an die Zentralbehörde können in dänischer oder in norwegischer
-Sprache abgefasst oder in eine dieser Sprachen übersetzt sein (Artikel 24).
-3. Das Ministerium für auswärtige Angelegenheiten wird als Zentralbehörde nach
-Artikel 3 und als Übermittlungsbehörde gemäss den Artikeln 4 und 16 bestimmt
-(Artikel 29).
-Mit Wirkung ab 1. Oktober 2000 bestimmt Schweden das Justizministerium als
-Zentralbehörde nach Artikel 13 und als Übermittlungsbehörde gemäss den Artikeln
-4 und 16.
-Die Adresse des Justizministerium lautet:
-Ministry of Justice
-Division for Criminal Cases and International Judicial Co-operation
-Central Authority
-S-103 33 Stockholm
-Sweden
-tel.: +46 (8) 405 4500 (secretariat)
-fax: +46 (8) 405 4676
-e-mail: birs@justice.ministry.se
 Schweiz6
 1. Zu den Artikeln 3 und 16
 Gemäss Artikel 29 Absatz 1 bezeichnet die Schweiz als Zentralbehörden im Sinne
 der Artikel 3 und 16 des Übereinkommens die nachstehend genannten kantonalen
 Behörden. Aus dem Ausland stammende Gesuche um Erteilung der unentgeltlichen
 Prozessführung oder Anträge auf Vollstreckbarerklärungen von Kostenentscheiden
-werden nebst den genannten Zentralbehörden auch vom Eidgenössischen Justizund Polizeidepartement in Bern entgegengenommen und an die im Einzelfall zuständigen Zentralbehörden weitergeleitet.
-Sofern die unentgeltliche Prozessführung oder die zu vollstreckenden Kostenentscheide Verfahren betreffen, die aufgrund der innerstaatlichen Kompetenzordnung
-oder aufgrund des innerstaatlichen Instanzenzuges vor Behörden des Bundes stattzufinden haben, leitet das Eidgenössische Justiz- und Polizeidepartement die entsprechenden Gesuche an die zuständigen Bundesbehörden weiter. Werden solche
-Verfahren betreffende Gesuche bei den kantonalen Zentralbehörden eingereicht,
+werden nebst den genannten Zentralbehörden auch vom Eidgenössischen Justiz6
 
-6
-
-22
+18
 
 Art. 3 Abs. 3 des BB vom 9. Juni 1994 (AS 1994 2807)
 
-0.274.133
-
 Internationaler Zugang zur Rechtspflege
 
+0.274.133
+
+und Polizeidepartement in Bern entgegengenommen und an die im Einzelfall zuständigen Zentralbehörden weitergeleitet.
+Sofern die unentgeltliche Prozessführung oder die zu vollstreckenden Kostenentscheide Verfahren betreffen, die aufgrund der innerstaatlichen Kompetenzordnung
+oder aufgrund des innerstaatlichen Instanzenzuges vor Behörden des Bundes stattzufinden haben, leitet das Eidgenössische Justiz- und Polizeidepartement die entsprechenden Gesuche an die zuständigen Bundesbehörden weiter. Werden solche
+Verfahren betreffende Gesuche bei den kantonalen Zentralbehörden eingereicht,
 leiten sie diese von Amtes wegen an das Eidgenössische Justiz- und Polizeidepartement weiter.
 2. Zu den Artikeln 4 und 16
 Gemäss Artikel 29 Absatz 1 erklärt die Schweiz, dass die unter Artikel 3 bezeichneten Behörden auch die Aufgaben der Übermittlungsbehörden im Sinne der Artikel 4
@@ -1024,255 +876,22 @@ der Sprache der ersuchten Behörde, d. h. auf deutsch, französisch oder italien
 abgefasst oder mit einer Übersetzung in eine dieser Sprachen versehen sein müssen,
 je nachdem in welchem Teil der Schweiz das Gesuch zu erledigen ist
 (s. nachstehende Liste der schweizerischen Behörden).
-Liste der schweizerischen Behörden
-a) Kantonale Zentralbehörden
-Kantone
 
-Amtssprache(n)
-(d= deutsch)
-(f = französisch)
-(i = italienisch
-
-Adressen
-
-Aargau (AG)
-
-d
-
-Obergericht des Kantons Aargau,
-Obere Vorstadt 40, 5000 Aarau
-
-Appenzell
-Ausserrhoden (AR)
-
-d
-
-Kantonsgericht Appenzell A.Rh.,
-9043 Trogen
-
-Appenzell
-Innerrhoden (AI)
-
-d
-
-Kantonsgericht Appenzell I.Rh.,
-9050 Appenzell
-23
+19
 
 0.274.133
 
 Zivilrechtspflege
 
-Kantone
-
-Amtssprache(n)
-(d= deutsch)
-(f = französisch)
-(i = italienisch
-
-Adressen
-
-Basel-Landschaft
-(BL)
-
-d
-
-Obergericht des Kantons Basel- Landschaft,
-4410 Liestal
-
-Basel-Stadt (BS)
-
-d
-
-Appellationsgericht Basel-Stadt, 4051 Basel
-
-Bern (BE)
-
-d/f
-
-Justiz-, Gemeinde- und Kirchendirektion des
-Kantons Bern, Münstergasse 2, 3011 Bern
-
-Fribourg (FR)
-
-f/d
-
-Tribunal cantonal, 1700 Fribourg
-
-Genève (GE)
-
-f
-
-Parquet du Procureur général, 1211 Genève 3
-
-Glarus (GL)
-
-d
-
-Obergericht des Kantons Glarus,
-8750 Glarus
-
-Graubünden (GR)
-
-d
-
-Justiz-, Polizei- und Sanitätsdepartement
-Graubünden, 7001 Chur
-
-Jura (JU)
-
-f
-
-Département de la Justice, Service juridique
-2800 Delémont
-
-Luzern (LU)
-
-d
-
-Obergericht des Kantons Luzern, 6002 Luzern
-
-Neuchâtel (NE)
-
-f
-
-Département de la justice, de la santé et de la
-sécurité;
-service de la justice, Château, 2001 Neuchâtel
-
-Nidwalden (NW)
-
-d
-
-Kantonsgericht Nidwalden, 6370 Stans
-
-Obwalden (OW)
-
-d
-
-Kantonsgericht Obwalden, Postfach 1260
-6061 Sarnen
-
-Schaffhausen (SH)
-
-d
-
-Obergericht des Kantons Schaffhausen,
-Postfach 568, 8201 Schaffhausen
-
-Schwyz (SZ)
-
-d
-
-Kantonsgericht Schwyz, 6430 Schwyz
-
-Solothurn (SO)
-
-d
-
-Obergericht des Kantons Solothurn,
-4500 Solothurn
-
-St. Gallen (SG)
-
-d
-
-Kantonsgericht St. Gallen,
-Klosterhof 1, 9001 St. Gallen
-
-Thurgau (TG)
-
-d
-
-Obergericht des Kantons Thurgau,
-8500 Frauenfeld
-
-Ticino (TI)
-
-i
-
-Tribunale di appello, 6901 Lugano
-
-Uri (UR)
-
-d
-
-Landgericht Uri, 6460 Altdorf
-
-Valais (VS)
-
-f/d
-
-Tribunal cantonal, 1950 Sion
-
-Vaud (VD)
-
-f
-
-Tribunal cantonal, 1014 Lausanne
-
-24
-
-0.274.133
-
-Internationaler Zugang zur Rechtspflege
-
-Kantone
-
-Amtssprache(n)
-(d= deutsch)
-(f = französisch)
-(i = italienisch
-
-Adressen
-
-Zug (ZG)
-
-d
-
-Obergericht des Kantons Zug,
-Rechtshilfe, 6300 Zug
-
-Zürich (ZH)
-
-d
-
-Obergericht des Kantons Zürich,
-Rechtshilfe, 8023 Zürich
-
+Liste der schweizerischen Behörden
+a) kantonale Zentralbehörden
+Eine aktualisierte Liste der kantonalen Zentralebehörden mit den vollständigen
+Adressen ist im Internet an folgender Adresse abrufbar:
+http:/www.ofj.admin.ch/rhf/d/service/recht/Kantonale-Zentralbehoerden.pdf
+Die örtlich zuständige schweizerische Behörde kann im Internet auf der Orts- und
+Gerichtsdatenbank Schweiz ermittelt werden: http:/www.elorge.admin.ch
 b) Bundesbehörden
 Eidgenössisches Justiz- und Polizeidepartement, EJPD, Bundesamt für Justiz,
 3003 Bern
-Slowenien
-Die Regierung der Republik von Slowenien bestimmt das Justiz- und Verwaltungsministerium Sloweniens als zuständige Zentralbehörde nach den Artikeln 3, 4 und
-16 des Übereinkommens.
-Spanien
-a)
 
-Spanien erklärt, dass die Zentral- und Übermittlungsbehörde gemäss den
-Artikeln 3, 4 und 16 «la Dirección General de Codificación y Cooperación
-Jurídica Internacional, Ministerio de Justicia e Interior» ist.
-
-b)
-
-Spanien erklärt bezüglich Artikel 5, dass Gesuche auch auf konsularischem
-Weg übermittelt werden können.
-
-Zentrale Behörde ab 8. März 1999:
-Secretaria General Técnica del Ministerio de Justicia
-Calle San Bernardo No 62
-28071 Madrid
-Tschechische Republik
-Gemäss Artikel 29 des Übereinkommens hat die tschechische Republik das
-Ministry of Justice of the Czech Republic
-Praha 2
-Vyšehradská 16.
-als zentrale Behörde bezeichnet.
-
-25
-
-0.274.133
-
-26
-
-Zivilrechtspflege
+20
