@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/44"
 title: "Ordonnance du 7 décembre 1998 sur les contributions à la surface et à la transformation dans la culture des champs (Ordonnance sur les contributions à la culture des champs, OCCCh)"
 short: "OCCC"
 lang: "fr"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/44/20010101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-44-20010101-fr-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/44/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-44-20020101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,14 +17,18 @@ et à la transformation dans la culture des champs
 910.17
 
 (Ordonnance sur les contributions à la culture des champs, OCCCh1)
-du 7 décembre 1998 (Etat le 6 février 2001)
+du 7 décembre 1998 (Etat le 30 octobre 2001)
 
 Le Conseil fédéral suisse,
-vu l’art. 177, al. 1, de la loi du 29 avril 1998 sur l’agriculture2,
+vu l’art. 177, al. 1 et 180, al. 3, de la loi du 29 avril 1998 sur l’agriculture2,3
 arrête:
 
-Chapitre 1: Contributions à la culture
-Section 1: Dispositions générales
+Chapitre 1
+Section 1
+
+Contributions à la culture
+Dispositions générales
+
 Art. 1
 
 Droit aux contributions
@@ -33,22 +37,25 @@ Droit aux contributions
 
 qui a son domicile civil en Suisse touche, par hectare et par an, les contributions à la
 culture suivantes:
-a.3 1500 francs pour le colza, le soja, le tournesol, le chanvre et les courges à
+a.4 1500 francs pour le colza, le soja, le tournesol, le chanvre et les courges à
 huile;
-b.4 1260 francs pour les féveroles, les pois protéagineux et les lupins destinés à
+b.5 1500 francs pour les féveroles, les pois protéagineux et les lupins destinés à
 l’affouragement;
 c.
 
 2000 francs pour les plantes à fibres, sans le chanvre;
 
-d....5
+d.
+
+...6
+
 2 Les contributions pour le chanvre utilisé comme oléagineux et comme matière
 
 première renouvelable sont versées uniquement pour les variétés contenues à
-l’annexe 4 de l’ordonnance du 7 décembre 1998 sur le catalogue des variétés 6 7.
-3 Les surfaces des différentes cultures doivent représenter au moins 20 ares par parcelle.
-4 Les taux de contributions applicables aux surfaces exploitées par tradition dans la
-zone limitrophe étrangère représentent 75 % de ceux qui sont appliqués en Suisse.
+l’annexe 4 de l’ordonnance du 7 décembre 1998 sur le catalogue des variétés 7 8.
+3 Les surfaces des différentes cultures doivent représenter au moins 20 ares par par-
+
+celle.
 
 RO 1999 393
 1
@@ -56,23 +63,30 @@ RO 1999 1698
 2
 RS 910.1
 3
-Nouvelle teneur selon le ch. I de l’O du 10 janv. 2001 (RO 2001 250).
+Nouvelle teneur selon le ch. I de l’O du 21 sept. 2001, en vigueur depuis le 1er janv. 2002
+(RO 2001 2507).
 4
-Nouvelle teneur selon le ch. I de l’O du 12 janv. 2000 (RO 2000 380).
+Nouvelle teneur selon le ch. I de l’O du 10 janv. 2001 (RO 2001 250).
 5
-Abrogée par le ch. I de l’O du 10 janv. 2001 (RO 2001 250).
+Nouvelle teneur selon le ch. I de l’O du 21 sept. 2001, en vigueur depuis le 1er janv. 2002
+(RO 2001 2507).
 6
-RS 916.151.6
+Abrogée par le ch. I de l’O du 10 janv. 2001 (RO 2001 250).
 7
+RS 916.151.6
+8
 RO 1999 1698
 
 1
 
 910.17
 
-Art. 2
-
 Agriculture
+
+4 Les taux de contributions applicables aux surfaces exploitées par tradition dans la
+
+zone limitrophe étrangère représentent 75 % de ceux qui sont appliqués en Suisse.
+Art. 2
 
 Conditions et charges
 
@@ -89,14 +103,14 @@ pente et en terrasses;
 b.
 
 l’exploitant fournit les prestations écologiques requises, conformément au
-titre 1, chapitre 3, de l’ordonnance du 7 décembre 1998 sur les paiements directs versés à l’agriculture8;
+titre 1, chapitre 3, de l’ordonnance du 7 décembre 1998 sur les paiements directs versés à l’agriculture9;
 
 c.
 
 les besoins en travail de l’exploitation représentent au moins 0,3 unité de
 main-d’œuvre standard;
 
-d.9 50 % au moins des travaux à effectuer dans l’exploitation sont accomplis par
+d.10 50 % au moins des travaux à effectuer dans l’exploitation sont accomplis par
 la main-d’œuvre de l’exploitation; le calcul se fonde sur le budget, édition
 1996, de la Station fédérale de recherches en économie et technologie agricoles de Tänikon.
 Art. 3
@@ -118,28 +132,20 @@ les parcelles ou parties de parcelles fortement envahies par des mauvaises
 herbes posant des problèmes, telles que le rumex, le chardon des champs, le
 chiendent ou la folle avoine;
 
-d.10 les surfaces affectées aux cultures prévues à l’art. 1, al. 1, let. a (sans le
+d.11 les surfaces affectées aux cultures prévues à l’art. 1, al. 1, let. a (sans le
 chanvre), et let. b , qui ne sont pas récoltées à maturité pour la graine;
 e.
 
 les surfaces affectées aux cultures prévues à l’art. 1, al. 1, let. c, qui ne sont
 pas récoltées à maturité;
 
-f.11 les surfaces affectées à la culture de courges à huile, qui ne sont pas battues
+f.12 les surfaces affectées à la culture de courges à huile, qui ne sont pas battues
 sur le champ.
-Art. 4
 
-Limite d’âge
-
-1 N’ont pas droit aux contributions à la culture les personnes physiques qui ont at-
-
-teint l’âge de 65 ans avant le 1er janvier de l’année de contributions.
-2 Si une exploitation est gérée par une société de personnes, l’âge de l’exploitant le
-plus jeune est déterminant.
-8
 9
 10
 11
+12
 
 2
 
@@ -150,11 +156,23 @@ Introduite par le ch. I de l’O du 10 janv. 2001 (RO 2001 250).
 
 Contributions à la culture des champs
 
+Art. 4
+
 910.17
 
+Limite d’âge
+
+1 N’ont pas droit aux contributions à la culture les personnes physiques qui ont at-
+
+teint l’âge de 65 ans avant le 1er janvier de l’année de contributions.
+2 Si une exploitation est gérée par une société de personnes, l’âge de l’exploitant le
+plus jeune est déterminant.
 3 Dans le cas des communautés d’exploitation, l’exploitation membre dont l’exploitant a atteint la limite d’âge perd son droit aux contributions.
 
-Section 2: Procédure
+Section 2
+
+Procédure
+
 Art. 5
 
 Demandes
@@ -165,7 +183,7 @@ mande doit être adressée à l’autorité désignée par le canton de domicile
 2 Entre le 15 avril et le 15 mai et en complément aux données portant sur les structu-
 
 res des exploitations prévues dans l’ordonnance du 7 décembre 1998 sur les données
-agricoles12, l’exploitant indique à l’autorité désignée par son canton de domicile les
+agricoles13, l’exploitant indique à l’autorité désignée par son canton de domicile les
 parcelles affectées aux cultures donnant droit aux contributions à la culture.
 3 Le canton peut:
 
@@ -184,17 +202,16 @@ Retrait de la demande
 1 Le requérant qui ne remplit plus les conditions et les charges liées à l’octroi des
 
 contributions à la culture est tenu de retirer sans délai sa demande de contributions.
-2 Avant de prendre des mesures entraînant le non-respect des conditions et des char-
+2 Avant de prendre des mesures entraînant le non-respect des conditions et des charges précitées, il est tenu d’en informer par écrit l’autorité compétente.
 
-ges précitées, il est tenu d’en informer par écrit l’autorité compétente.
 Art. 7
 
 Contrôles
 
-1 L’autorité compétente de la commune ou du canton vérifie les données fournies par
+1 L’autorité compétente de la commune ou du canton vérifie les données fournies
 
-l’exploitant; elle contrôle le mode d’exploitation et apprécie l’état des cultures avant
-la récolte.
+par l’exploitant; elle contrôle le mode d’exploitation et apprécie l’état des cultures
+avant la récolte.
 2 Si les contrôles sont effectués par l’autorité compétente de la commune, celle-ci
 
 transmet les résultats au canton.
@@ -204,11 +221,8 @@ l’autorité communale.
 4 Si l’autorité compétente de la commune ou du canton constate que les indications
 
 concernant la surface sont inexactes, que l’état des cultures n’est pas satisfaisant ou
-que le mode d’exploitation ou d’utilisation indiqué n’est pas appliqué, ou si les acquéreurs lui signalent de tels faits, elle en informe immédiatement l’exploitant.
-5 Si l’exploitant conteste les résultats du contrôle, il peut, dans les trois jours ouvrables qui suivent, exiger que le canton procède à un nouveau contrôle de l’exploitation ou des champs dans les 48 heures. La récolte ne peut avoir lieu sur le champ
-concerné qu’après ce deuxième contrôle.
 
-12
+13
 
 RS 919.117.71
 
@@ -218,10 +232,13 @@ RS 919.117.71
 
 Agriculture
 
+que le mode d’exploitation ou d’utilisation indiqué n’est pas appliqué, ou si les acquéreurs lui signalent de tels faits, elle en informe immédiatement l’exploitant.
+5 Si l’exploitant conteste les résultats du contrôle, il peut, dans les trois jours ouvrables qui suivent, exiger que le canton procède à un nouveau contrôle de l’exploitation ou des champs dans les 48 heures. La récolte ne peut avoir lieu sur le champ
+concerné qu’après ce deuxième contrôle.
 6 Les cantons établissent, selon les indications de l’Office fédéral de l’agriculture
+
 (office), un rapport annuel relatif à leur activité de contrôle et aux sanctions qu’ils
 ont infligées.
-
 Art. 8
 
 Versement des contributions et décompte
@@ -249,99 +266,71 @@ adresse à l’office les décomptes définitifs de toutes les contributions jus
 
 ton les rembourse à l’office.
 3 L’office édicte des directives pour l’établissement des listes de paiements et fixe,
-
 en collaboration avec les cantons, les modalités techniques et organisationnelles de
 la remise des données.
 4 Il contrôle les listes de paiements et verse au canton la somme totale qu’il a autori-
 
 sée.
 
-Chapitre 2: Contributions à la transformation
-Art. 9
+Chapitre 2
 
-Compensation de rendement pour les entreprises de pressage
+Contributions à la transformation
 
-1 Pour compenser les incidences économiques des différences en matière de prélè-
+Art. 914
 
-vements à la frontière sur le colza, le soja et le tournesol comestibles, l’office octroie
-des contributions aux huileries qui produisent de l’huile par pressage uniquement
-(entreprises de pressage), et non par extraction.
-2 Le prélèvement à la frontière se compose des droits de douane et des contributions
+Transformation d'oléagineux
 
-au fonds de garantie servant à financer la constitution de réserves obligatoires. Les
-droits de douane correspondent aux taux fixés dans l’ordonnance du 7 décembre
-1998 sur les droits de douane en matière agricole13, applicables au moment de la
-transformation.
-3 Les contributions allouées au titre de compensation de rendement équivalent:
+1 La
 
-13
+Confédération verse des contributions pour la transformation d’oléagineux
+(colza, soja et tournesol).
+
+2 Un montant annuel maximal de 8,5 millions de francs est alloué en 2002 et 2003
+
+pour les contributions visées à l’al. 1 et à l’art. 10, al. 4.
+
 14
 
 4
 
-a.
-
-pour le colza à la différence entre les prélèvements sur les importations des
-numéros de tarif14 1205.0053 et 1205.0054;
-
-b.
-
-pour le soja à la différence entre les prélèvements sur les importations des
-numéros de tarif 1201.0023 et 1201.0024;
-
-RS 916.01
-RS 632.10 annexe
-
-910.17
+Nouvelle teneur selon le ch. I de l’O du 21 sept. 2001, en vigueur depuis le 1er janv. 2002
+(RO 2001 2507).
 
 Contributions à la culture des champs
 
-c.
+Art. 1015
 
-pour le tournesol, à la différence entre les prélèvements sur les importations
-des numéros de tarif 1206.0023 et 1206.0024.
+910.17
 
-Art. 10
+Transformation par les installations pilotes et les installations
+de démonstration
 
-Contributions aux installations pilotes et aux installations de démonstration
+1 La Confédération verse des contributions pour la transformation de matières pre-
 
-1 L’office octroie aux installations pilotes et aux installations de démonstration des
-contributions destinées à réduire le prix de la matière première pour la transformation des matières premières renouvelables qui peuvent servir à des fins aussi bien
-alimentaires qu’industrielles.
-2 Sont réputées installations pilotes et installations de démonstration les installations
-qui:
+mières renouvelables à condition que celles-ci puissent servir à des fins aussi bien
+alimentaires qu’industrielles. Ces contributions sont versées uniquement aux installations pilotes et aux installations de démonstration reconnues par l’office.
+2 Sont reconnues comme installations pilotes et installations de démonstration les
 
+installations qui:
 a.
 
 servent à tester des systèmes et permettent de saisir de nouvelles données
-scientifiques ou techniques; ou
+scientifiques ou techniques, ou
 
 b.
 
 servent à la prospection du marché et permettent surtout d’apprécier si un
 lancement de ces systèmes sur le marché se justifie du point de vue économique.
 
-3 Les contributions sont les suivantes:
+3 Les matières premières renouvelables servant à l’alimentation des hommes ou des
 
-a.15
-
-oléagineux (colza, soja, tournesol)
-
-b.
-
-biomasse produite sur la sur- au max. 200 fr.
-face agricole utile (sans oléagineux)
-
-30 fr.
-
-par q
-par hl d’éthanol pur en
-résultant, ou 4 ct. par
-kWh d’énergie produite.
-
-4 Les matières premières renouvelables ne doivent pas servir à l’alimentation des
-hommes ou des animaux. Les sous-produits issus de la transformation peuvent être
-utilisés comme fourrages.
+animaux ne donnent pas droit aux contributions. Celles-ci ne sont toutefois pas limitées si les sous-produits issus de la transformation sont utilisés comme aliments
+pour animaux.
+4 L’organisation mandatée par l’office verse les contributions pour la transformation
+d’oléagineux.
+5 L’office verse les contributions pour la biomasse produite sur la surface agricole
+utile (sauf les oléagineux). Leur montant maximal est de 200 francs par hl d’éthanol
+pur en résultant, ou de 4 ct. par kWh d’énergie ainsi produite.
 
 Art. 11
 
@@ -361,17 +350,17 @@ transformation pour une quantité de colza importé correspondante, mais au maxi
 15
 16
 
-Nouvelle teneur selon le ch. I de l’O du 12 janv. 2000 (RO 2000 380). Elle ne s’applique
-qu’à la récolte 2000 (ch. II de ladite modification).
-Introduit par le ch. I de l'O du 10 janv. 2001 (RO 2001 250).
+Nouvelle teneur selon le ch. I de l’O du 21 sept. 2001, en vigueur depuis le 1er janv. 2002
+(RO 2001 2507).
+Introduit par le ch. I de l’O du 10 janv. 2001 (RO 2001 250).
 
 5
 
 910.17
 
-Art. 12
-
 Agriculture
+
+Art. 12
 
 Enregistrements
 
@@ -384,23 +373,79 @@ b.
 
 des quantités et des acquéreurs des produits transformés.
 
-Art. 13
+Art. 12a17
+
+Convention de prestations
+
+1 L’office charge une organisation (organisation mandatée) d’attribuer les contributions visées aux art. 9, al. 1 et 10, al. 4.
+2 Le mandat lui est confié pour deux ans par contrat écrit. L’office vérifie annuellement le respect des dispositions contractuelles et l’utilisation des fonds conformément à l’al. 3.
+3 L’organisation mandatée est tenue d’utiliser les contributions en vue d’une optimisation de la valeur ajoutée et d’une transformation efficace. A cet effet, elle doit respecter les conditions suivantes:
+
+a.
+
+la contribution maximale est de 35 fr./100 kg d’oléagineux transformés;
+
+b.
+
+la contribution à la transformation de matières premières renouvelables dans
+des installations pilotes et des installations de transformation s’élève au
+moins à 20 fr./100 kg d’oléagineux.
+
+c.
+
+tous les requérants doivent être traités de la même manière; l’organisation
+mandatée statue sur les demandes de contributions par voie de décision,
+après consultation des milieux concernés;
+
+d.
+
+l’organisation mandatée peut percevoir des émoluments équitables pour
+couvrir les frais occasionnés par l’exécution de la convention de prestations;
+ces émoluments doivent être approuvés par le Département fédéral de
+l’économie.
+
+Art. 1318
 
 Demandes
 
-1 Les
+1 Les installations pilotes ou installations de démonstration doivent présenter leur
 
-demandes de contributions à la transformation doivent être présentées à
-l’office au plus tard quatre mois après la transformation.
+demande de reconnaissance à l’office au plus tard quatre mois avant de solliciter
+l’octroi de contributions.
+2 Les demandes de contributions visées aux art. 9, al. 1, et 10, al. 4, doivent être présentées à l’organisation mandatée au plus tard quatre mois après la transformation
+des oléagineux. Les entreprises de transformation sont tenues d’annoncer avant le
+1er avril à l’organisation mandatée la quantité de la prochaine récolte qu’elles
+comptent transformer.
 
-2 Si la demande est incomplète ou erronée, l’autorité compétente accorde au requé-
+17
+18
 
-rant un délai supplémentaire de trois jours ouvrables pour la rectifier.
-3 Les demandes présentées par fax sont admises, à condition que l’original parvienne
+6
 
-à l’office le jour ouvrable suivant (le timbre postal fait foi ou, en cas de remise personnelle, la date de réception).
+Introduit par le ch. I de l’O du 21 sept. 2001, en vigueur depuis le 1er janv. 2002
+(RO 2001 2507).
+Nouvelle teneur selon le ch. I de l’O du 21 sept. 2001, en vigueur depuis le 1er janv. 2002
+(RO 2001 2507).
 
-Chapitre 3: Sanctions et notification des décisions
+Contributions à la culture des champs
+
+910.17
+
+3 Les demandes de contributions visées à l’art. 10, al. 5, doivent être présentées à
+
+l’office au plus tard quatre mois après la transformation des matières premières renouvelables.
+4 Si la demande est incomplète ou erronée, l’autorité compétente accorde un délai
+
+supplémentaire de trois jours ouvrables pour la rectifier.
+5 Les demandes présentées par fax sont admises, à condition que l’original parvienne
+
+à l’office le jour ouvrable suivant. Le cachet de la poste fait foi, ou, en cas de remise
+personnelle, la date de réception.
+
+Chapitre 3
+
+Sanctions et notification des décisions
+
 Art. 14
 
 Réduction et refus des contributions
@@ -434,28 +479,38 @@ exécutoire.
 2 En cas de violation intentionnelle ou répétée des prescriptions, les cantons peuvent
 
 refuser l’octroi de contributions pendant deux à cinq ans au maximum.
-Art. 15
+Art. 1519
 
 Notification des décisions
 
-Les cantons notifient leurs décisions sur recours à l’office; ils lui transmettent les
-décisions relatives à l’octroi de contributions sur demande uniquement.
+1 Les décisions relatives à l’octroi de contributions sont notifiées à l’office sur de-
 
-6
+mande uniquement.
+2 Les cantons notifient à l’office leurs décisions sur recours.
 
-Contributions à la culture des champs
+19
+
+Nouvelle teneur selon le ch. I de l’O du 21 sept. 2001, en vigueur depuis le 1er janv. 2002
+(RO 2001 2507).
+
+7
 
 910.17
 
-Chapitre 4: Dispositions finales
-Art. 16
+Agriculture
+
+Chapitre 4
+
+Dispositions finales
+
+Art. 1620
 
 Exécution
 
 1 L’office est chargé d’exécuter la présente ordonnance dans la mesure où cette tâche
 
-n’incombe pas aux cantons.
-2 L’office surveille l’exécution dans les cantons.
+n’incombe pas aux cantons ou à l'organisation mandatée.
+2 Il surveille l’exécution de la présente ordonnance par les cantons et par l'organisation mandatée.
 
 Art. 17
 
@@ -463,31 +518,34 @@ Dispositions transitoires
 
 1 La culture et la mise en valeur des récoltes d’oléagineux de 1998 et 1999 sont ré-
 
-gies par les dispositions de l’ordonnance du 24 mai 1995 sur les oléagineux17 et par
-l’ordonnance du 2 décembre 1991 sur l’orientation de la production végétale18.
+gies par les dispositions de l’ordonnance du 24 mai 1995 sur les oléagineux21 et par
+l’ordonnance du 2 décembre 1991 sur l’orientation de la production végétale22.
 2 La contribution versée pour les oléagineux de la récolte de 1999, utilisés en tant
 
 que matière première renouvelable, est de 2000 francs par hectare.
 3 Les exploitants qui ne fournissent pas les prestations écologiques requises resteront
 
 au bénéfice des contributions à la culture des champs jusqu’au 31 décembre 2001.
+4 Les installations pilotes et les installations de démonstration déjà bénéficiaires de
+
+contributions au moment de l’entrée en vigueur de la présente modification sont réputées installations reconnues selon l’art. 10 jusqu’à fin 2003.23
 Art. 18
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1999.
 
-17
-18
-
-[RO 1995 2798, 1996 827, 1997 1215. RO 1999 295 art. 4 let. i]
-[RO 1991 2614, 1993 1591, 1994 682 1688 annexe 2 ch. 5, 1995 920 5518 art. 1er ch. 2,
-1996 770, 1998 690. RO 1999 295 art. 4 let. a]
-
-7
-
-910.17
+20
+21
+22
+23
 
 8
 
-Agriculture
+Nouvelle teneur selon le ch. I de l’O du 21 sept. 2001, en vigueur depuis le 1er janv. 2002
+(RO 2001 2507).
+[RO 1995 2798, 1996 827, 1997 1215. RO 1999 295 art. 4 let. i]
+[RO 1991 2614, 1993 1591, 1994 682 1688 annexe 2 ch. 5, 1995 920 5518 art. 1er ch. 2,
+1996 770, 1998 690. RO 1999 295 art. 4 let. a]
+Introduit par le ch. I de l’O du 21 sept. 2001, en vigueur depuis le 1er janv. 2002
+(RO 2001 2507).
