@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/221"
 title: "Loi fédérale du 3 octobre 2003 sur la Banque nationale suisse (Loi sur la Banque nationale, LBN)"
 short: "LBN"
 lang: "fr"
-version: "2004-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/221/20040501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-221-20040501-fr-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/221/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-221-20050101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -129,7 +129,8 @@ Obligation d’informer et de rendre compte
 
 économique, la politique monétaire et les questions d’actualité en relation avec la
 politique économique de la Confédération. Avant de prendre des décisions importantes en matière de politique économique et monétaire, le Conseil fédéral et la Banque nationale s’informent mutuellement de leurs intentions. Le rapport annuel et les
-comptes annuels de la Banque nationale sont soumis à l’approbation du Conseil fédéral avant d’être présentés à l’assemblée générale.
+comptes annuels de la Banque nationale sont soumis à l’approbation du Conseil
+fédéral avant d’être présentés à l’assemblée générale.
 2 La Banque nationale présente chaque année à l’Assemblée fédérale un rapport ren-
 
 dant compte de l’accomplissement de ses tâches selon l’art. 5. Elle expose régulièrement la situation économique et sa politique monétaire aux commissions de
@@ -180,7 +181,8 @@ ouvrir des comptes auprès de banques et d’autres intervenants sur les marché
 
 c.
 
-opérer sur les marchés financiers, soit en achetant et en vendant, au comptant et à terme, soit en prêtant et empruntant des créances et des valeurs mobilières libellées en francs suisses et en monnaies étrangères ainsi que des
+opérer sur les marchés financiers, soit en achetant et en vendant, au comptant et à terme, soit en prêtant et empruntant des créances et des valeurs
+mobilières libellées en francs suisses et en monnaies étrangères ainsi que des
 métaux précieux et des créances en métaux précieux;
 
 d.
@@ -231,7 +233,8 @@ Art. 12
 
 Détention de participations et de droits sociaux
 
-La Banque nationale peut participer au capital de sociétés ou d’autres personnes morales et acquérir des droits sociaux dans de telles sociétés, en tant que cela sert à
+La Banque nationale peut participer au capital de sociétés ou d’autres personnes
+morales et acquérir des droits sociaux dans de telles sociétés, en tant que cela sert à
 l’accomplissement de ses tâches.
 Art. 13
 
@@ -296,8 +299,11 @@ agrégées de manière à assurer leur confidentialité.
 3 Elle est autorisée à transmettre les données collectées, sous forme agrégée, aux
 
 autorités et organisations visées à l’art. 14, al. 2.
-4 Elle est autorisée à échanger les données collectées avec les autorités suisses chargées de la surveillance des marchés financiers.
+4 Elle est autorisée à échanger les données collectées avec les autorités suisses char-
+
+gées de la surveillance des marchés financiers.
 5 Au demeurant la loi fédérale du 19 juin 1992 sur la protection des données4 est
+
 applicable.
 
 Section 2
@@ -377,7 +383,8 @@ Modalités
 
 1 L’exploitant d’un système de paiement traitant des montants élevés ou d’un sys-
 
-tème de règlement des opérations sur titres doit, sur demande, fournir toutes les informations nécessaires à la Banque nationale, mettre à la disposition de cette dernière les documents requis et lui donner accès à ses installations.
+tème de règlement des opérations sur titres doit, sur demande, fournir toutes les
+informations nécessaires à la Banque nationale, mettre à la disposition de cette dernière les documents requis et lui donner accès à ses installations.
 2 La Banque nationale peut imposer des exigences minimales pour l’exploitation de
 
 systèmes de paiement ou de systèmes de règlement des opérations sur titres pouvant
@@ -407,7 +414,8 @@ cette autorité et consulte celle-ci avant d’édicter une recommandation ou de
 une décision.
 2 En vue de surveiller les systèmes de paiement et les systèmes de règlement des
 
-opérations sur titres pouvant engendrer des risques pour la stabilité du système financier, la Banque nationale peut:
+opérations sur titres pouvant engendrer des risques pour la stabilité du système
+financier, la Banque nationale peut:
 a.
 
 collaborer avec des autorités de surveillance étrangères et leur demander des
@@ -439,11 +447,14 @@ le résultat de leur contrôle dans le rapport de révision. S’ils constatent 
 des réserves minimales, ils en informent la Banque nationale et l’autorité de surveillance compétente.
 2 La Banque nationale peut vérifier ou faire vérifier par des réviseurs que les obliga-
 
-tions de renseigner et de détenir des réserves minimales sont respectées. S’il y a infraction aux prescriptions, les coûts du contrôle sont à la charge de la personne soumise à l’obligation de renseigner ou de détenir des réserves minimales.
+tions de renseigner et de détenir des réserves minimales sont respectées. S’il y a
+infraction aux prescriptions, les coûts du contrôle sont à la charge de la personne
+soumise à l’obligation de renseigner ou de détenir des réserves minimales.
 3 S’il y a infraction à l’obligation de renseigner ou à l’obligation de fournir le relevé
 
 attestant la détention des réserves minimales prescrites, ou s’il y a obstruction à un
-contrôle ordonné ou effectué par la Banque nationale, celle-ci dénonce le cas au Département fédéral des finances (département).
+contrôle ordonné ou effectué par la Banque nationale, celle-ci dénonce le cas au
+Département fédéral des finances (département).
 Art. 23
 
 Sanctions de droit administratif
@@ -461,7 +472,8 @@ de réserves insuffisantes. La Banque nationale fixe le taux d’intérêt déte
 taux peut dépasser de 5 points au maximum le taux appliqué sur le marché monétaire aux crédits interbancaires pour la même période.
 2 Lorsque l’exploitant d’un système de paiement ou d’un système de règlement des
 
-opérations sur titres pouvant engendrer des risques pour la stabilité du système financier ne remplit pas les exigences minimales prescrites, la Banque nationale en
+opérations sur titres pouvant engendrer des risques pour la stabilité du système
+financier ne remplit pas les exigences minimales prescrites, la Banque nationale en
 informe les autorités de surveillance suisses et étrangères compétentes. Elle respecte
 en l’occurrence les conditions fixées à l’art. 21, al. 2, let. b. En outre, elle peut:
 a.
@@ -584,9 +596,9 @@ Art. 31
 
 Répartition du bénéfice
 
-1 Sur le bénéfice porté au bilan, un dividende représentant au maximum 6 % du ca-
+1 Sur le bénéfice porté au bilan, un dividende représentant au maximum 6 % du
 
-pital-actions est versé.
+capital-actions est versé.
 6
 
 RS 952.0
@@ -713,7 +725,8 @@ Décisions
 
 absolue des voix attribuées aux actions représentées. En cas d’égalité des voix, le
 président a voix prépondérante.
-2 Les votes et les élections ont lieu à main levée. Ils ont lieu au scrutin secret sur décision du président ou sur demande de 20 actionnaires présents.
+2 Les votes et les élections ont lieu à main levée. Ils ont lieu au scrutin secret sur
+décision du président ou sur demande de 20 actionnaires présents.
 
 Section 3
 
@@ -766,9 +779,10 @@ Art. 42
 
 Tâches
 
-1 Le conseil de banque surveille et contrôle la gestion des affaires de la Banque na-
+1 Le conseil de banque surveille et contrôle la gestion des affaires de la Banque
 
-tionale; il s’assure en particulier que la loi, les règlements et les directives sont respectés.
+nationale; il s’assure en particulier que la loi, les règlements et les directives sont
+respectés.
 2 Il a notamment les tâches suivantes:
 
 12
@@ -866,10 +880,10 @@ Conditions
 
 chable et avoir une expérience reconnue dans les domaines monétaire, bancaire et
 financier. Ils doivent être de nationalité suisse et avoir leur domicile en Suisse.
-2 Ils ne peuvent exercer aucune autre activité professionnelle ou commerciale ni au-
+2 Ils ne peuvent exercer aucune autre activité professionnelle ou commerciale ni
 
-cune fonction au service de la Confédération ou d’un canton. Le conseil de banque
-peut autoriser des exceptions si l’exercice de tels mandats est utile à l’accomplissement des tâches de la Banque nationale.
+aucune fonction au service de la Confédération ou d’un canton. Le conseil de banque peut autoriser des exceptions si l’exercice de tels mandats est utile à
+l’accomplissement des tâches de la Banque nationale.
 3 Les conditions définies dans le présent article s’appliquent également aux sup-
 
 pléants des membres de la direction générale.
@@ -929,8 +943,7 @@ elle remplit les tâches relevant de la coopération monétaire internationale;
 
 f.
 
-elle fixe les salaires du personnel des sièges, des succursales et des
-représentations; ce personnel est engagé par contrat de droit privé;
+elle fixe les salaires du personnel des sièges, des succursales et des représentations; ce personnel est engagé par contrat de droit privé;
 
 g.
 
@@ -1007,9 +1020,9 @@ Art. 51
 
 Responsabilité
 
-1 La responsabilité de la Banque nationale, de ses organes et de ses employés est ré-
+1 La responsabilité de la Banque nationale, de ses organes et de ses employés est
 
-gie par la loi du 14 mars 1958 sur la responsabilité9.
+régie par la loi du 14 mars 1958 sur la responsabilité9.
 2 Pour les actes relevant du droit privé, la responsabilité de la Banque nationale, de
 
 ses organes et de ses employés est régie par le droit privé.
@@ -1103,11 +1116,11 @@ la Banque nationale, qui passe de 50 millions à 25 millions de francs (art. 25)
 
 RS 220
 
-951.11
-
 Loi sur la Banque nationale
 
 Art. 58
+
+951.11
 
 Créances inscrites au livre de la dette
 
@@ -1131,13 +1144,10 @@ Art. 59
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l'entrée en vigueur:12
-Annexe ch. II/5 art. 4:
+Date de l’entrée en vigueur:12 1er mai 2004
+Annexe ch. II/5 art. 4: 1er janvier 2005
 
 12
-
-1er mai 2004
-1er janvier 2005
 
 ACF du 24 mars 2004 (RO 2004 2002)
 
@@ -1185,7 +1195,6 @@ Art. 1028, al. 2
 ...
 Art. 1118
 ...
-
 13
 14
 15
@@ -1221,24 +1230,21 @@ Abrogée
 Art. 1bis
 ...
 Art. 4
-1 Chaque banque est tenue de disposer, sur une base consolidée, d’un volume suffi-
-
-sant de fonds propres et de liquidités.
-2 Le Conseil fédéral définit les éléments constituant les fonds propres et les liquidi-
-
-tés. Il fixe les exigences minimales en fonction du genre d’activité et des risques. La
-Commission des banques peut édicter des dispositions d’exécution.
-3 Dans des cas particuliers, la commission peut décider d’assouplir ou au contraire
-
-de renforcer les exigences minimales.
-4 Une banque ne peut détenir une participation qualifiée dépassant 15 % de ses fonds
-
-propres dans une entreprise dont l’activité se situe hors du secteur financier ou des
-assurances. Le total de ces participations ne peut excéder 60 % des fonds propres. Le
-Conseil fédéral règle les exceptions.
+...
 Chapitre V (art. 7 à 9)
 Abrogé
 Art. 23bis, al. 3 et 4
+...
+Art. 46, al. 1
+h.
+
+abrogée
+
+i.
+
+...
+
+Art. 48
 ...
 19
 20
@@ -1251,11 +1257,6 @@ RS 952.0. Les modifications mentionnées ci-dessous sont insérées dans ladite 
 19
 
 951.11
-Art. 46, al. 1
-h. abrogée
-i. ...
-Art. 48
-...
 Art. 49, al. 1, let. e
 ...
 

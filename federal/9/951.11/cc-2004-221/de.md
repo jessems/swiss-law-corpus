@@ -5,14 +5,16 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/221"
 title: "Bundesgesetz vom 3. Oktober 2003 über die Schweizerische Nationalbank (Nationalbankgesetz, NBG)"
 short: "NBG"
 lang: "de"
-version: "2004-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/221/20040501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-221-20040501-de-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/221/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-221-20050101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-951.11
 Bundesgesetz
 über die Schweizerische Nationalbank
+
+951.11
+
 (Nationalbankgesetz, NBG)
 vom 3. Oktober 2003 (Stand am 13. April 2004)
 
@@ -186,9 +188,10 @@ f.
 
 die in diesem Artikel bezeichneten Vermögenswerte halten und verwalten.
 
-2 Die Nationalbank legt die allgemeinen Bedingungen fest, zu denen sie die Ge-
+2 Die
 
-schäfte nach Absatz 1 abschliesst.
+Nationalbank legt die allgemeinen Bedingungen fest, zu denen sie die
+Geschäfte nach Absatz 1 abschliesst.
 Art. 10
 
 Geschäfte mit anderen Zentralbanken und mit internationalen
@@ -196,19 +199,19 @@ Organisationen
 
 Die Nationalbank kann mit ausländischen Zentralbanken und mit internationalen
 Organisationen Beziehungen aufnehmen und mit ihnen alle Arten von Bankgeschäften, einschliesslich der Aufnahme und Gewährung von Krediten in Schweizerfranken, Fremdwährungen oder internationalen Zahlungsmitteln, tätigen.
+
+3
+
+951.11
 Art. 11
+
+Kredit
 
 Geschäfte für den Bund
 
 1 Die Nationalbank kann dem Bund Bankdienstleistungen erbringen. Sie erbringt
 
 diese gegen angemessenes Entgelt, jedoch unentgeltlich, wenn sie die Durchführung
-3
-
-951.11
-
-Kredit
-
 der Geld- und Währungspolitik erleichtern. Die Einzelheiten werden in Vereinbarungen zwischen Bundesstellen und der Nationalbank geregelt.
 2 Die
 
@@ -253,15 +256,14 @@ fonds und Vertretungen ausländischer Anlagefonds sind verpflichtet, der Nationa
 blick über den Zahlungsverkehr, die Erstellung der Zahlungsbilanz oder für die
 Statistik über die Auslandvermögen erforderlich ist, kann die Nationalbank bei
 weiteren natürlichen oder juristischen Personen, namentlich bei Versicherungen,
-Einrichtungen der beruflichen Vorsorge, Anlage- und Holdinggesellschaften, Betreibern von Zahlungs- und Effektenabwicklungssystemen gemäss Artikel 19 Absatz 1
-sowie der Post, statistische Daten über deren Geschäftstätigkeit erheben.
-
-4
+Einrichtungen der beruflichen Vorsorge, Anlage- und Holdinggesellschaften, Betrei4
 
 Nationalbankgesetz
 
 951.11
 
+bern von Zahlungs- und Effektenabwicklungssystemen gemäss Artikel 19 Absatz 1
+sowie der Post, statistische Daten über deren Geschäftstätigkeit erheben.
 3 Die Nationalbank legt in einer Verordnung fest, welche Angaben in welchem
 
 zeitlichen Abstand geliefert werden müssen; ferner legt sie die Organisation und das
@@ -307,9 +309,9 @@ gelten auf Schweizerfranken lautende, von den Banken gehaltene Münzen, Banknote
 
 lautenden Verbindlichkeiten der Banken nicht überschreiten. Als kurzfristige Verbindlichkeiten gelten Verbindlichkeiten auf Sicht oder mit einer Restlaufzeit von
 höchstens drei Monaten sowie Verbindlichkeiten gegenüber Kunden in Spar- oder
-Anlageform (ohne gebundene Vorsorgegelder). Soweit der Gesetzeszweck es zulässt, können einzelne Kategorien von Verbindlichkeiten teilweise oder ganz von der
-Reservepflicht befreit werden.
-
+Anlageform (ohne gebundene Vorsorgegelder). Soweit der Gesetzeszweck es
+zulässt, können einzelne Kategorien von Verbindlichkeiten teilweise oder ganz von
+der Reservepflicht befreit werden.
 4
 
 SR 235.1
@@ -367,8 +369,8 @@ Zusammenarbeit mit Aufsichts- und Überwachungsbehörden
 
 1 Die Nationalbank arbeitet bei der Überwachung von Zahlungs- und Effektenab-
 
-wicklungssystemen mit der zuständigen schweizerischen Finanzmarktaufsichtsbehörde zusammen. Sie stimmt ihre Tätigkeit mit dieser ab und hört diese an, bevor sie
-eine Empfehlung abgibt oder eine Verfügung erlässt.
+wicklungssystemen mit der zuständigen schweizerischen Finanzmarktaufsichtsbehörde zusammen. Sie stimmt ihre Tätigkeit mit dieser ab und hört diese an, bevor
+sie eine Empfehlung abgibt oder eine Verfügung erlässt.
 
 6
 
@@ -386,7 +388,9 @@ mit ausländischen Aufsichts- und Überwachungsbehörden zusammenarbeiten und di
 
 b.
 
-ausländischen Aufsichts- und Überwachungsbehörden nicht öffentlich zugängliche Auskünfte und Unterlagen über Systembetreiber übermitteln, sofern diese Behörden:
+ausländischen Aufsichts- und Überwachungsbehörden nicht öffentlich
+zugängliche Auskünfte und Unterlagen über Systembetreiber übermitteln,
+sofern diese Behörden:
 1. solche Informationen ausschliesslich zur direkten Beaufsichtigung oder
 Überwachung von solchen Systemen oder deren Teilnehmern verwenden, und
 2. an das Amts- oder Berufsgeheimnis gebunden sind.
@@ -420,15 +424,16 @@ nalbank den Fehlbetrag für die Dauer zu verzinsen, während der der vorgeschrie
 Interbankkredite für die gleiche Periode liegen.
 2 Erfüllt ein Betreiber eines Zahlungs- oder Effektenabwicklungssystems, von dem
 
-Risiken für die Stabilität des Finanzsystems ausgehen, die festgelegten Mindestanforderungen nicht, so bringt die Nationalbank ihren Befund den zuständigen in- und
-ausländischen Aufsichts- oder Überwachungsbehörden zur Kenntnis. Dabei beachtet
-sie die Voraussetzungen von Artikel 21 Absatz 2 Buchstabe b. Ferner kann sie:
+Risiken für die Stabilität des Finanzsystems ausgehen, die festgelegten Mindestanforderungen nicht, so bringt die Nationalbank ihren Befund den zuständigen inund ausländischen Aufsichts- oder Überwachungsbehörden zur Kenntnis. Dabei
+
 7
 
 951.11
 
 Kredit
 
+beachtet sie die Voraussetzungen von Artikel 21 Absatz 2 Buchstabe b. Ferner kann
+sie:
 a.
 
 dem Betreiber die Eröffnung eines Sichtkontos verweigern oder ein bestehendes Sichtkonto kündigen;
@@ -485,23 +490,23 @@ buch eingetragen ist. Der Bankrat regelt die Einzelheiten der Eintragung.
 2 Die Eintragung einer Aktionärin oder eines Aktionärs ist auf höchstens 100 Aktien
 
 beschränkt. Diese Beschränkung gilt nicht für schweizerische Körperschaften und
-Anstalten des öffentlichen Rechts sowie für Kantonalbanken im Sinne von Artikel 3a
-des Bankengesetzes vom 8. November 19346.
+
 5
-6
 
 8
 
 SR 313.0
-SR 952.0
 
 Nationalbankgesetz
 
 951.11
 
+Anstalten des öffentlichen Rechts sowie für Kantonalbanken im Sinne von Artikel 3a
+des Bankengesetzes vom 8. November 19346.
 3 Die Eintragung wird verweigert, wenn die Erwerberin oder der Erwerber trotz
 
-Verlangen der Nationalbank nicht ausdrücklich erklärt, die Aktien im eigenen Namen und auf eigene Rechnung erworben zu haben und zu halten.
+Verlangen der Nationalbank nicht ausdrücklich erklärt, die Aktien im eigenen
+Namen und auf eigene Rechnung erworben zu haben und zu halten.
 Art. 27
 
 Kotierungsbestimmungen
@@ -546,16 +551,21 @@ tals ausgerichtet.
 einem Drittel an den Bund und zu zwei Dritteln an die Kantone. Das Departement
 und die Nationalbank vereinbaren für einen bestimmten Zeitraum die Höhe der
 jährlichen Gewinnausschüttungen an Bund und Kantone mit dem Ziel, diese mittelfristig zu verstetigen. Die Kantone werden vorgängig informiert.
-3 Der den Kantonen zufallende Anteil wird zu 5/8 unter Berücksichtigung ihrer
-Wohnbevölkerung und zu 3/8 unter Berücksichtigung ihrer Finanzkraft verteilt. Der
-Bundesrat regelt die Einzelheiten nach Anhörung der Kantone.
+6
+
+SR 952.0
 
 9
 
 951.11
-Art. 32
 
 Kredit
+
+3 Der den Kantonen zufallende Anteil wird zu 5/8 unter Berücksichtigung ihrer
+Wohnbevölkerung und zu 3/8 unter Berücksichtigung ihrer Finanzkraft verteilt. Der
+Bundesrat regelt die Einzelheiten nach Anhörung der Kantone.
+
+Art. 32
 
 Liquidation
 
@@ -604,17 +614,16 @@ mit Anträgen von Aktionärinnen und Aktionären; diese müssen von mindestens
 zwanzig Aktionärinnen und Aktionären unterzeichnet sein und der Präsidentin oder
 dem Präsidenten rechtzeitig vor Erlass der Einladung schriftlich eingereicht werden.
 
-3 Über Anträge zu Verhandlungsgegenständen, die nicht in der Einberufung ange-
-
-kündigt wurden, können keine Beschlüsse gefasst werden.
-
 10
 
 Nationalbankgesetz
 
-Art. 36
-
 951.11
+
+3 Über Anträge zu Verhandlungsgegenständen, die nicht in der Einberufung ange-
+
+kündigt wurden, können keine Beschlüsse gefasst werden.
+Art. 36
 
 Befugnisse
 
@@ -762,7 +771,8 @@ Er bereitet die Generalversammlung vor und führt ihre Beschlüsse aus.
 h.
 
 Er stellt die Wahlvorschläge für die Mitglieder des Direktoriums und deren
-Stellvertreterinnen und Stellvertreter auf und kann Abberufungsanträge zuhanden des Bundesrats stellen.
+Stellvertreterinnen und Stellvertreter auf und kann Abberufungsanträge
+zuhanden des Bundesrats stellen.
 
 Nationalbankgesetz
 
@@ -822,13 +832,7 @@ wenn die Übernahme des Mandats im Interesse der Aufgabenerfüllung der National
 3 Die Voraussetzungen dieses Artikels gelten auch für die Stellvertreterinnen und
 
 Stellvertreter der Direktoriumsmitglieder.
-Art. 45
 
-Abberufung und Ersatzwahl
-
-1 Ein Mitglied des Direktoriums oder eine Stellvertreterin oder ein Stellvertreter
-
-kann während der Amtsdauer vom Bundesrat auf Antrag des Bankrats des Amtes
 7
 
 SR 172.220.1
@@ -839,6 +843,13 @@ SR 172.220.1
 
 Kredit
 
+Art. 45
+
+Abberufung und Ersatzwahl
+
+1 Ein Mitglied des Direktoriums oder eine Stellvertreterin oder ein Stellvertreter
+
+kann während der Amtsdauer vom Bundesrat auf Antrag des Bankrats des Amtes
 enthoben werden, wenn die betreffende Person die Voraussetzungen für dessen
 Ausübung nicht mehr erfüllt oder eine schwere Verfehlung begangen hat.
 2 In einem solchen Fall hat der Bundesrat Ersatzwahlen nach Artikel 43 vorzuneh-
@@ -1018,8 +1029,8 @@ Art. 56
 
 Zahlungs- und Effektenabwicklungssysteme
 
-Betreiber von Zahlungssystemen mit hohem Betragsvolumen oder von Effektenabwicklungssystemen haben sich innerhalb von drei Monaten nach Inkrafttreten dieses
-Gesetzes bei der Nationalbank zu melden.
+Betreiber von Zahlungssystemen mit hohem Betragsvolumen oder von Effektenabwicklungssystemen haben sich innerhalb von drei Monaten nach Inkrafttreten
+dieses Gesetzes bei der Nationalbank zu melden.
 
 10
 
@@ -1035,9 +1046,9 @@ Art. 57
 
 Herabsetzung des Aktienkapitals, Übertragung des Reservefonds
 
-1 Die Artikel 732–735 OR11 sind auf die Herabsetzung des Aktienkapitals der Nati-
+1 Die Artikel 732–735 OR11 sind auf die Herabsetzung des Aktienkapitals der Natio-
 
-onalbank von bisher 50 Millionen Franken auf neu 25 Millionen Franken (Art. 25)
+nalbank von bisher 50 Millionen Franken auf neu 25 Millionen Franken (Art. 25)
 nicht anwendbar.
 2 Der Reservefonds wird auf die Rückstellungen gemäss Artikel 30 Absatz 1 über-
 
@@ -1152,40 +1163,17 @@ Aufgehoben
 Art. 1bis
 ...
 Art. 4
-1 Die Banken müssen einzeln und auf konsolidierter Basis über angemessene Ei-
-
-genmittel und Liquidität verfügen.
-2 Der Bundesrat bestimmt die Elemente der Eigenmittel und der Liquidität. Er legt
-
-die Mindestanforderungen nach Massgabe der Geschäftstätigkeit und der Risiken
-fest. Die Bankenkommission ist ermächtigt, Ausführungsvorschriften zu erlassen.
-3 Die Bankenkommission kann in besonderen Fällen Erleichterungen von den Min-
-
-destanforderungen zulassen oder Verschärfungen anordnen.
-4 Die qualifizierte Beteiligung einer Bank an einem Unternehmen ausserhalb des
-
-Finanz- und Versicherungsbereichs darf 15 Prozent ihrer eigenen Mittel nicht überschreiten. Solche Beteiligungen dürfen insgesamt nicht mehr als 60 Prozent der
-eigenen Mittel betragen. Der Bundesrat regelt die Ausnahmen.
-
-19
-20
-21
-
-SR 611.0. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-SR 951.31
-SR 952.0. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-
-19
-
-951.11
-
-Kredit
-
+...
 5. Abschnitt (Art. 7–9)
 Aufgehoben
 Art. 23bis Abs. 3 und 4
 ...
 Art. 46 Abs. 1
+
+19
+20
+21
+
 h.
 
 Aufgehoben
@@ -1193,7 +1181,13 @@ Aufgehoben
 i.
 
 ...
+SR 611.0. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+SR 951.31
+SR 952.0. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 
+19
+
+951.11
 Art. 48
 ...
 Art. 49 Abs. 1 Bst. e
@@ -1210,3 +1204,5 @@ Art. 34bis
 20
 
 SR 954.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+
+Kredit
