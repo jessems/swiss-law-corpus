@@ -3,221 +3,147 @@ jurisdiction: "AR"
 number: "761.111"
 title: "Verordnung zum Einführungsgesetz vom 24. April 1983 zum Bundesgesetz vom 19. Dezember 1958 über den Strassenverkehr (EG SVG)"
 lang: "de"
-version: "1998-01-01"
-source: "https://www.lexfind.ch/tolv/7086/de"
+version: "1998-08-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/761.111/versions/351/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1967"
-format: "pdf"
+format: "lexwork"
 ---
 
-684
-
-Ausserrhodische Gesetzessammlung
-
 761.111
 
-Verordnung
-zum Einführungsgesetz vom 24. April 19831)
-zum Bundesgesetz vom 19. Dezember 19582)
-über den Strassenverkehr (EG SVG)
-vom 14. November 1983
+Verordnung<br>zum Einführungsgesetz vom 24. April 1983 zum Bundesgesetz vom 19. Dezember 1958 über den Strassenverkehr (EG SVG)
+
+vom 14.11.1983 (Stand 01.08.1998)
 
 Der Kantonsrat des Kantons Appenzell A.Rh.,
-gestützt auf Art. 8 des Einführungsgesetzes vom 24. April 19831) zum Bundesgesetz vom 19. Dezember 19582) über den Strassenverkehr (EG SVG),
+
+gestützt auf Art. 8 des Einführungsgesetzes vom 24. April 1983 zum Bundesgesetz vom 19. Dezember 1958 über den Strassenverkehr[^1],
+
 verordnet:
-Zuständigkeiten
-a) Verwaltungspolizei
-1
-Die Verwaltungspolizei vollzieht das Bundesgesetz über den Strassenverkehr2) und das kantonale Einführungsgesetz1), soweit nicht eine andere Stelle
-mit dem Vollzug betraut ist.
-2
-Sie ist namentlich zuständig für den Entzug von Ausweisen und den Erlass
-von Fahrverboten.
-Art. 13)
 
-Art. 2
+###### Art. 1 \* Zuständigkeiten a) Verwaltungspolizei
 
-b) Motorfahrzeugkontrolle
+<sup>1</sup> Die Verwaltungspolizei vollzieht das Strassenverkehrsgesetz[^2] und das kantonale Einführungsgesetz, soweit nicht eine andere Stelle mit dem Vollzug betraut ist.
 
-Der Motorfahrzeugkontrolle obliegen:
-a) alle Massnahmen im Zusammenhang mit der Zulassung von Führern und
-Fahrzeugen,
-b) die Erteilung von Ausnahmebewilligungen für Nachtfahrten, Sonntagsfahrten, Übergewichte, Übergrössen, besondere Einrichtungen, besondere
-Fahrzeuge, besondere Verwendung, Arbeits- und Ruhezeit usw.,
-c) der Bezug von Steuern und Gebühren,
-d) der Einzug von Fahrzeugausweisen und -schildern und von Bewilligungen
-infolge Wegfalls der Zulassungserfordernisse oder Nichtbezahlung von
-Steuern oder Gebühren.
-Bereinigte Fassung; Stand 1. August 1998
-1)
-bGS 761.11
-2)
-SR 741.01
-3)
-Geändert am 24. Oktober 1994 (lf. Nr. 529)
+<sup>2</sup> Sie ist namentlich zuständig für den Entzug von Ausweisen und den Erlassvon Fahrverboten.
 
-1
+###### Art. 2 b) Motorfahrzeugkontrolle
 
-761.111
+<sup>1</sup> Der Motorfahrzeugkontrolle obliegen:
 
-Strassenverkehr
+- a) alle Massnahmen im Zusammenhang mit der Zulassung von Führern und Fahrzeugen;
+- b) die Erteilung von Ausnahmebewilligungen für Nachtfahrten, Sonntagsfahrten, Übergewichte, Übergrössen, besondere Einrichtungen, besondere Fahrzeuge, besondere Verwendung, Arbeits- und Ruhezeit usw.;
+- c) der Bezug von Steuern und Gebühren;
+- d) der Einzug von Fahrzeugausweisen und -schildern und von Bewilligungen infolge Wegfalls der Zulassungserfordernisse oder Nichtbezahlung von Steuern oder Gebühren.
 
-Art. 31) Steueransätze
-1
-Es werden folgende Jahressteuern erhoben:
-11. Personenwagen
-bis 500 kg Gesamtgewicht
-für die folgenden 1000 kg Gesamtgewicht je weitere
-angebrochene 10 kg
-je weitere angebrochene 10 kg
-12. Motorräder
-bis 300 kg Gesamtgewicht
-je weitere angebrochene 10 kg
-13. Kleinmotorrad, Kleinmotorrad-Dreirad
-14. Motorfahrräder
-15. Landwirtschaftliche Arbeits- und Motorkarren, landw.
-Motoreinachser
-16. Arbeitskarren und Motoreinachser
-17. Arbeits-, Motorrad- und landwirtschaftliche Anhänger
-18. Wechselschilder
-Motorräder und landwirtschaftliche Fahrzeuge
-alle übrigen
-19. Tagesbewilligungen alle Fahrzeugarten pro 24 Std.
-10. Kollektivschilder
-Motorwagen
-alle übrigen
-11. Alle übrigen Fahrzeuge und Anhänger
-bis 500 kg Gesamtgewicht
-für die folgenden 3000 kg Gesamtgewicht je weitere
-angebrochene 10 kg
-je weitere angebrochene 100 kg
+###### Art. 3 \* Steueransätze
 
-684
+<sup>1</sup> Es werden folgende Jahressteuern erhoben:
 
-Franken
-142
-2.85
-3.35
-105
-9.45
-53
-21
-53
-84
-42
-37
-132
-16
-840
-420
-132
-2.1
-8.95
+- 1. Personenwagen
+  -  bis 500 kg Gesamtgewicht
+  -  für die folgenden 1000 kg Gesamtgewicht je weitere angebrochene 10 kg
+  -  je weitere angebrochene 10 kg
+- 2. Motorräder
+  -  bis 300 kg Gesamtgewicht
+  -  je weitere angebrochene 10 kg
+- 3. Kleinmotorrad, Kleinmotorrad-Dreirad
+- 4. Motorfahrräder
+- 5. Landwirtschaftliche Arbeits- und Motorkarren, landw. Motoreinachser
+- 6. Arbeitskarren und Motoreinachser
+- 7. Arbeits-, Motorrad- und landwirtschaftliche Anhänger
+- 8. Wechselschilder
+  -  Motorräder und landwirtschaftliche Fahrzeuge
+  -  alle übrigen
+- 9. Tagesbewilligungen alle Fahrzeugarten pro 24 Std.
+- 10. Kollektivschilder
+  -  Motorwagen
+  -  alle übrigen
+- 11. Alle übrigen Fahrzeuge und Anhänger
+  -  bis 500 kg Gesamtgewicht
+  -  für die folgenden 3 000 kg Gesamtgewicht je weitere angebrochene 10 kg
+  -  je weitere angebrochene 100 kg
 
-2
-Unter Berücksichtigung einer Minimalsteuer von Fr. 50.– werden die Ansätze
-gemäss Abs. 1 ermässigt auf:
-a) die Hälfte für Motorkarren und Motorschlitten,
-b) die Hälfte für Anhänger, wobei eine Besteuerung nur bis zu einem Gesamtgewicht von 10 000 kg erfolgt,
-c) einen Viertel für landwirtschaftliche Traktoren und Kombinationsfahrzeuge,
-d) einen Sechstel für Arbeitsmotorwagen.
-3
-Für Fahrzeuge mit elektrischem oder Hybridantrieb wird die Hälfte der ordentlichen Steuern erhoben.
+<sup>2</sup> Unter Berücksichtigung einer Minimalsteuer von Fr. 50.– werden die Ansätze gemäss Abs. 1 ermässigt auf:
 
-1)
+- a) die Hälfte für Motorkarren und Motorschlitten;
+- b) die Hälfte für Anhänger, wobei eine Besteuerung nur bis zu einem Gesamtgewicht von 10 000 kg erfolgt;
+- c) einen Viertel für landwirtschaftliche Traktoren und Kombinationsfahrzeuge;
+- d) einen Sechstel für Arbeitsmotorwagen.
 
-2
+<sup>3</sup> Für Fahrzeuge mit elektrischem oder Hybridantrieb wird die Hälfte der ordentlichen Steuern erhoben.
 
-Geändert am 15. Juni 1992 (lf. Nr. 402), am 4. September 1995 (lf. Nr. 568) und am 15.
-September 1997 (lf. Nr. 649)
+###### Art. 4 \* Wechselfahrzeuge
 
-684
-Art. 4
+<sup>1</sup> Werden mehrere Fahrzeuge mit dem gleichen Kontrollschild in Verkehr gesetzt, ist für das am höchsten veranschlagte Fahrzeug die ordentliche und für die Wechselfahrzeuge die ermässigte Steuer gemäss Art. 3 Abs. 1 Ziff. 8 zu entrichten.
 
-Strassenverkehr
+###### Art. 5 Steuerbezug
 
-761.111
+<sup>1</sup> Für provisorisch zugelassene Fahrzeuge und Tagesausweise wird die Steuer für die Dauer der Zulassung erhoben.
 
-Wechselfahrzeuge1)
+<sup>2</sup> Für Fahrräder und gleichgestellte Fahrzeuge wird nur eine Jahressteuer erhoben; Steuern werden in keinem Fall zurückerstattet.
 
-Werden mehrere Fahrzeuge mit dem gleichen Kontrollschild in Verkehr gesetzt, ist für das am höchsten veranschlagte Fahrzeug die ordentliche und für
-die Wechselfahrzeuge die ermässigte Steuer gemäss Art. 3 Abs. 1 Ziff. 8 zu
-entrichten
-Art. 5
+<sup>3</sup> Sind Steuern fällig, werden die Kontrollschilder nach Ablauf eines Monats eingezogen. Werden Gebühren geschuldet, kann die betreffende Bewilligung nach Ablauf eines Monats zurückgezogen werden.
 
-Steuerbezug
+###### Art. 6 Fälligkeiten, Verjährung
 
-Für provisorisch zugelassene Fahrzeuge und Tagesausweise wird die Steuer für die Dauer der Zulassung erhoben.
-2
-Für Fahrräder und gleichgestellte Fahrzeuge wird nur eine Jahressteuer erhoben; Steuern werden in keinem Fall zurückerstattet.
-3
-Sind Steuern fällig, werden die Kontrollschilder nach Ablauf eines Monats
-eingezogen. Werden Gebühren geschuldet, kann die betreffende Bewilligung
-nach Ablauf eines Monats zurückgezogen werden.
-1
+<sup>1</sup> Steuern werden mit der Inverkehrsetzung des Fahrzeuges und Gebühren mit der sie auslösenden amtlichen Verrichtung fällig.
 
-Art. 6
+<sup>2</sup> Für Fahrzeuge, die auf Jahresende nicht ausser Verkehr gesetzt werden, wird die Steuer am 1. Januar fällig.
 
-Fälligkeiten, Verjährung
+<sup>3</sup> Steuern und Gebühren sowie Rückerstattungsansprüche verjähren nach Ablauf von fünf Jahren.
 
-Steuern werden mit der Inverkehrsetzung des Fahrzeuges und Gebühren mit
-der sie auslösenden amtlichen Verrichtung fällig.
-2
-Für Fahrzeuge, die auf Jahresende nicht ausser Verkehr gesetzt werden,
-wird die Steuer am 1. Januar fällig.
-3
-Steuern und Gebühren sowie Rückerstattungsansprüche verjähren nach
-Ablauf von fünf Jahren.
-4
-Es werden keine Verzugszinsen berechnet.
-1
+<sup>4</sup> Es werden keine Verzugszinsen berechnet.
 
-Art. 7
+###### Art. 7 Mindestbeträge
 
-Mindestbeträge
+<sup>1</sup> Abrechnungssaldi von Steuer- und Gebührenbetreffnissen unter zehn Franken werden weder belastet noch zurückerstattet.
 
-Abrechnungssaldi von Steuer- und Gebührenbetreffnissen unter zehn Franken werden weder belastet noch zurückerstattet.
-Art. 8
+###### Art. 8 Kontrollschilder
 
-Kontrollschilder
+<sup>1</sup> Kontrollschilder werden zu den Selbstkosten abgegeben; sie bleiben im Eigentum des Kantons.
 
-Kontrollschilder werden zu den Selbstkosten abgegeben; sie bleiben im
-Eigentum des Kantons.
-2
-Beschädigte oder unleserliche Schilder werden auf Kosten des Halters ersetzt.
-1
+<sup>2</sup> Beschädigte oder unleserliche Schilder werden auf Kosten des Halters ersetzt.
 
-1)
+###### Art. 9 Prüfung von Motorfahrrädern
 
-Geändert am 15. September 1997 (lf. Nr. 649)
+<sup>1</sup> Motorfahrräder werden jährlich auf ihre Betriebssicherheit geprüft. Zu kontrollieren sind insbesondere Lenkung, Bremsen, Beleuchtung, Geschwindigkeit, Allgemeinzustand.
 
-3
+<sup>2</sup> Die Prüfung kann privaten Fachleuten überlassen werden.
 
-761.111
-Art. 9
+###### Art. 10 \* Rekurs
 
-Strassenverkehr
+<sup>1</sup> Verfügungen der Verwaltungspolizei und der Motorfahrzeugkontrolle können mit Rekurs an das Departement Sicherheit und Justiz weitergezogen werden.
 
-684
+###### Art. 11 Inkrafttreten
 
-Prüfung von Motorfahrrädern
+<sup>1</sup> Das EG SVG und diese Verordnung treten am 1. Januar 1984 in Kraft.
 
-Motorfahrräder werden jährlich auf ihre Betriebssicherheit geprüft. Zu kontrollieren sind insbesondere Lenkung, Bremsen, Beleuchtung, Geschwindigkeit, Allgemeinzustand.
-2
-Die Prüfung kann privaten Fachleuten überlassen werden.
-1
+Lf. Nr. / Abl. 684
 
-Art. 101) Rekurs
-Verfügungen der Verwaltungspolizei und der Motorfahrzeugkontrolle können
-mit Rekurs an die Polizeidirektion weitergezogen werden.
-Art. 11 Inkrafttreten
-Das Einführungsgesetz vom 24. April 19832) zum Bundesgesetz vom 19. Dezember 19583) über den Strassenverkehr (EG SVG) und diese Verordnung treten am 1. Januar 1984 in Kraft.
+# Änderungstabelle - Nach Beschluss
 
-1)
-2)
-3)
+| Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| 14.11.1983 | 01.01.1984 | Erlass | Erstfassung | 684 |
+| 15.06.1992 | 01.01.1993 | Art. 3 | totalrevidiert | 402 / 1992, S. 561 |
+| 24.10.1994 | 01.01.1995 | Art. 1 | totalrevidiert | 529 / 1994, S. 887 |
+| 24.10.1994 | 01.01.1995 | Art. 10 | totalrevidiert | 529 / 1994, S. 887 |
+| 04.09.1995 | 01.01.1996 | Art. 3 | totalrevidiert | 568 / 1995, S. 757 |
+| 15.09.1997 | 01.01.1998 | Art. 3 | totalrevidiert | 649 / 1997, S. 737 |
+| 15.09.1997 | 01.01.1998 | Art. 4 | totalrevidiert | 649 / 1997, S. 737 |
 
-4
+# Änderungstabelle - Nach Artikel
 
-Geändert am 24. Oktober 1994 (lf. Nr. 529)
-bGS 761.11
-SR 741.01
+| Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| Erlass | 14.11.1983 | 01.01.1984 | Erstfassung | 684 |
+| Art. 1 | 24.10.1994 | 01.01.1995 | totalrevidiert | 529 / 1994, S. 887 |
+| Art. 3 | 15.06.1992 | 01.01.1993 | totalrevidiert | 402 / 1992, S. 561 |
+| Art. 3 | 04.09.1995 | 01.01.1996 | totalrevidiert | 568 / 1995, S. 757 |
+| Art. 3 | 15.09.1997 | 01.01.1998 | totalrevidiert | 649 / 1997, S. 737 |
+| Art. 4 | 15.09.1997 | 01.01.1998 | totalrevidiert | 649 / 1997, S. 737 |
+| Art. 10 | 24.10.1994 | 01.01.1995 | totalrevidiert | 529 / 1994, S. 887 |
+
+[^1]: EG SVG (bGS 761.11)
+[^2]: SVG (SR 741.01)
