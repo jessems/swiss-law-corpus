@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/2487_2487_2487"
 title: "Verordnung vom 2. September 1998 über technische Anforderungen an Motorräder, Leicht-, Klein- und dreirädrige Motorfahrzeuge (TAFV 3)"
 short: "TAFV 3"
 lang: "de"
-version: "2002-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2487_2487_2487/20021001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2487_2487_2487-20021001-de-pdf-a.pdf"
+version: "2003-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2487_2487_2487/20030801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2487_2487_2487-20030801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Leicht-, Klein- und dreirädrige Motorfahrzeuge
 741.414
 
 (TAFV 3)
-vom 2. September 1998 (Stand am 15. Oktober 2002)
+vom 2. September 1998 (Stand am 1. Juli 2003)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 8 Absatz 1, 9 Absätze 1 und 3, 18 Absatz 2 sowie Artikel
@@ -140,11 +140,11 @@ Richtlinie Nr. 2002/24/EG des Europäischen Parlaments und des
 
 2
 
-Fassung gemäss Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Okt. 2002 (AS 2002
-3184).
+Fassung gemäss Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Okt. 2002
+(AS 2002 3184).
 SR 0.741.10
-Fassung gemäss Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Okt. 2002 (AS 2002
-3184).
+Fassung gemäss Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Okt. 2002
+(AS 2002 3184).
 
 Technische Anforderungen an Motorräder, Leicht-,
 Klein- und dreirädige Motorfarzeuge
@@ -166,7 +166,8 @@ oder Konformitätserklärungen nachgewiesen werden.
 
 1.2.1.2
 
-Soweit in dieser Verordnung keine technischen Anforderungen definiert sind, gilt die VTS.
+Soweit in dieser Verordnung keine technischen Anforderungen
+definiert sind, gilt die VTS.
 
 1.2.2
 
@@ -216,8 +217,8 @@ dem Begriff «Kleinmotorräder» (Art. 14 Bst. b VTS).
 7
 8
 
-Fassung gemäss Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Okt. 2002 (AS 2002
-3184).
+Fassung gemäss Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Okt. 2002
+(AS 2002 3184).
 SR 741.511
 Aufgehoben durch Ziff. I der V vom 21. Aug. 2002 (AS 2002 3184).
 
@@ -235,8 +236,8 @@ Abs. 1 VTS).
 1.4.4
 
 Der Begriff «Vierrädrige Leichtkraftfahrzeuge» entspricht im
-schweizerischen Recht dem Begriff «Leichtmotorfahrzeuge» (Art.
-15 Abs. 2 VTS).
+schweizerischen Recht dem Begriff «Leichtmotorfahrzeuge»
+(Art. 15 Abs. 2 VTS).
 
 1.4.5
 
@@ -277,8 +278,8 @@ Strassen, 3003 Bern, gegen Bezahlung bezogen werden.11
 
 4
 
-Fassung gemäss Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Okt. 2002 (AS 2002
-3184).
+Fassung gemäss Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Okt. 2002
+(AS 2002 3184).
 Eingefügt durch Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000
 (AS 2000 2403).
 Fassung des dritten Satzes gemäss Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Okt.
@@ -322,7 +323,7 @@ Rückseite
 
 93/34/EWG
 
-2.5
+2.513
 
 Antrieb / Abgase / Geräusche
 EG-GrundRichtlinie
@@ -353,9 +354,24 @@ und Auspuffanlage
 
 9
 
+2.5.4
+
+Massnahmen gegen die
+Verunreinigung der Luft
+
+2002/51/EG
+
 2.6
 
 Räder / Reifen
+
+2.6.1
+
+12
+13
+
+Luftreifen
+
 EG-GrundRichtlinie
 
 Kapitel
@@ -371,43 +387,37 @@ ECE-R 54
 ECE-R 64
 ECE-R 75
 
-EG-GrundRichtlinie
-
-Kapitel
-
-ECERegl. Nr.
-
-2.6.1
-
-Luftreifen
-
-2.7
-
-Bremsen
-
-2.7.1
-
-12
-
-Bremsanlagen
-
-93/14/EWG
-
-ECE-R 78
-
-Fassung gemäss Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Okt. 2002 (AS 2002
-3184).
+Fassung gemäss Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Okt. 2002
+(AS 2002 3184).
+Fassung gemäss Ziff. I der V vom 16. Juni 2003, in Kraft seit 1. Aug. 2003
+(AS 2003 1824).
 
 5
 
 741.414
 
-2.8
+2.7
 
 Strassenverkehr
 
-Aufbau / Rahmen
+Bremsen
 EG-GrundRichtlinie
+
+2.7.1
+
+Bremsanlagen
+
+2.8
+
+Aufbau / Rahmen
+
+Kapitel
+
+93/14/EWG
+
+EG-GrundRichtlinie
+
+ECE-R 78
 
 Kapitel
 
@@ -454,6 +464,23 @@ Beleuchtungs- und Lichtsignaleinrichtungen
 
 Weitere Anforderungen und Zusatzausrüstung
 
+97/24/EG
+
+4
+
+Rückspiegel
+
+Kennzeichnung der Betäti- 93/29/EWG
+gungseinrichtungen, Kontrolleuchten und Anzeiger
+
+6
+
+2
+
+Kapitel
+
+2.10.2
+
 ECERegl. Nr.
 
 ECE-R 16
@@ -462,7 +489,11 @@ ECERegl. Nr.
 
 ECE-R 53
 
-2
+EG-GrundRichtlinie
+
+2.10.1
+
+ECERegl. Nr.
 
 ECE-R 3
 ECE-R 19
@@ -475,36 +506,25 @@ ECE-R 57
 ECE-R 72
 ECE-R 82
 
-EG-GrundRichtlinie
-
-Kapitel
-
 ECERegl. Nr.
 
-97/24/EG
-
-4
-
 ECE-R 81
-
-2.10.1
-
-Rückspiegel
-
-2.10.2
-
-Kennzeichnung der Betäti- 93/29/EWG
-gungseinrichtungen, Kontrolleuchten und Anzeiger
-
 ECE-R 60
 
+741.414
+
+Technische Anforderungen an Motorräder, Leicht-,
+Klein- und dreirädige Motorfarzeuge
+
+EG-GrundRichtlinie
+
 2.10.3
+
+Kapitel
 
 Einrichtungen für Schallzeichen
 
 93/30/EWG
-
-ECE-R 28
 
 2.10.4
 
@@ -518,17 +538,6 @@ Halteeinrichtung für
 Beifahrer
 
 93/32/EWG
-
-6
-
-741.414
-
-Technische Anforderungen an Motorräder, Leicht-,
-Klein- und dreirädige Motorfarzeuge
-
-EG-GrundRichtlinie
-
-Kapitel
 
 2.10.6
 
@@ -569,7 +578,7 @@ Anhänger
 
 10
 
-2.10.1113
+2.10.1114
 
 Geschwindigkeitsmesser
 
@@ -584,6 +593,8 @@ Straf- und Schlussbestimmungen
 Strafbestimmungen
 
 ECERegl. Nr.
+
+ECE-R 28
 
 ECE-R 62
 
@@ -605,9 +616,20 @@ Die vor dem 1. Oktober 1998 in Verkehr gesetzten Fahrzeuge müssen den Anforderu
 diese Verordnung eingeführten Erleichterungen werden gewährt,
 wenn diese Fahrzeuge die damit allenfalls verbundenen Bedingungen und Auflagen erfüllen.
 
+14
+
+Eingefügt durch Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Okt. 2002
+(AS 2002 3184).
+
+7
+
+741.414
+
+Strassenverkehr
+
 3.3.2
 
-Für die Anwendung der im Anhang 2 VTS14 aufgeführten internationalen Regelungen gelten die in den jeweiligen Regelungen enthaltenen Übergangsbestimmungen, wobei für die Zulassung auf den
+Für die Anwendung der im Anhang 2 VTS15 aufgeführten internationalen Regelungen gelten die in den jeweiligen Regelungen enthaltenen Übergangsbestimmungen, wobei für die Zulassung auf den
 Zeitpunkt der Einfuhr oder der Herstellung in der Schweiz abgestellt
 wird.
 
@@ -616,23 +638,27 @@ wird.
 Inkrafttreten
 Diese Verordnung tritt am 1. Oktober 1998 in Kraft.
 
-13
-14
-
-Eingefügt durch Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Okt. 2002
-(AS 2002 3184).
-SR 741.41
-
-7
-
-741.414
-
-Strassenverkehr
-
-Anhang 15
-
 15
 
 8
 
+SR 741.41
+
+Technische Anforderungen an Motorräder, Leicht-,
+Klein- und dreirädige Motorfarzeuge
+
+741.414
+
+Anhang 16
+
+16
+
 Aufgehoben durch Ziff. II der V vom 21. Aug. 2002 (AS 2002 3184).
+
+9
+
+741.414
+
+10
+
+Strassenverkehr
