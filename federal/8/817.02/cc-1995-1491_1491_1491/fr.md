@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/1491_1491_1491"
 title: "Ordonnance du 1<sup>er</sup> mars 1995 sur les denrées alimentaires (ODAI)"
 short: "ODAl"
 lang: "fr"
-version: "2004-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1491_1491_1491/20040501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1491_1491_1491-20040501-fr-pdf-a.pdf"
+version: "2004-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1491_1491_1491/20040701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1491_1491_1491-20040701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les denrées alimentaires
 817.02
 
 (ODAl)
-du 1er mars 1995 (Etat le 27 juillet 2004)
+du 1er mars 1995 (Etat le 29 juin 2004)
 
 Le Conseil fédéral suisse,
 vu la loi du 9 octobre 1992 sur les denrées alimentaires (LDAl)1,
@@ -123,8 +123,8 @@ sur l’étiquette.12
 
 2
 
-Nouvelle teneur selon le ch. I de l’O du 7 juin 2004 (RO 2004 3035).
-Nouvelle teneur selon le ch. I de l’O du 7 juin 2004 (RO 2004 3035).
+Nouvelle teneur selon le ch. I de l'O du 7 juin 2004 (RO 2004 3035).
+Nouvelle teneur selon le ch. I de l'O du 7 juin 2004 (RO 2004 3035).
 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
 (RO 2002 573).
 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
@@ -199,7 +199,7 @@ Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 20
 (RO 2002 573).
 Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
 (RO 2002 573).
-Introduit par le ch. I de l’O du 7 juin 2004 (RO 2004 3035).
+Introduit par le ch. I de l'O du 7 juin 2004 (RO 2004 3035).
 
 3
 
@@ -1705,7 +1705,7 @@ lieu d’indiquer le numéro d’autorisation prévu à l’art. 3, al. 5, dans 
 
 Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
 (RO 2004 457). Voir aussi les disp. fin. de cette modification à la fin du présent texte.
-Introduit par le ch. I de l’O du 7 juin 2004 (RO 2004 3035).
+Introduit par le ch. I de l'O du 7 juin 2004 (RO 2004 3035).
 
 Ordonnance sur les denrées alimentaires
 
@@ -2406,7 +2406,7 @@ partie des composants du lait.
 
 Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
 (RO 2004 457).
-Nouvelle teneur selon le ch. I de l’O du 7 juin 2004 (RO 2004 3035).
+Nouvelle teneur selon le ch. I de l'O du 7 juin 2004 (RO 2004 3035).
 Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
 (RO 2004 457).
 Introduit par le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
@@ -2674,7 +2674,7 @@ Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1
 Abrogée par le ch. I de l’O du 15 déc. 2003, avec effet au 1er mai 2004 (RO 2004 457).
 Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
 (RO 2004 457).
-Nouvelle teneur selon le ch. I de l’O du 7 juin 2004 (RO 2004 3035).
+Nouvelle teneur selon le ch. I de l'O du 7 juin 2004 (RO 2004 3035).
 Introduit par le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
 (RO 2004 457).
 Introduit par le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
@@ -3275,7 +3275,7 @@ yogourt à la crème, obtenu à partir de lait et de crème: égale ou supérieu
 
 Introduit par le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er fév. 2004
 (RO 2004 457)
-135 Nouvelle teneur selon le ch. I de l’O du 7 juin 2004 (RO 2004 3035).
+135 Nouvelle teneur selon le ch. I de l'O du 7 juin 2004 (RO 2004 3035).
 136 Introduit par le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
 (RO 2004 457).
 
@@ -3333,7 +3333,7 @@ tion, à partir de babeurre et de babeurre acide.
 
 Introduit par le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
 (RO 2004 457).
-138 Nouvelle teneur selon le ch. I de l’O du 7 juin 2004 (RO 2004 3035).
+138 Nouvelle teneur selon le ch. I de l'O du 7 juin 2004 (RO 2004 3035).
 139 Introduit par le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
 (RO 2004 457).
 140 Introduit par le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
@@ -3546,7 +3546,7 @@ b.148 la teneur en matière grasse en grammes par kilogramme, en grammes par
 suel que la dénomination spécifique.
 Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
 (RO 2004 457).
-148 Nouvelle teneur selon le ch. I de l’O du 7 juin 2004 (RO 2004 3035).
+148 Nouvelle teneur selon le ch. I de l'O du 7 juin 2004 (RO 2004 3035).
 149 Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
 (RO 2004 457).
 147
@@ -3607,7 +3607,7 @@ b.
 % de lait de brebis» si le lait destiné à la fabrication a été additionné de
 moins de 500 g de lait de chèvre ou de lait de brebis par kilogramme.
 
-Nouvelle teneur selon le ch. I de l’O du 7 juin 2004 (RO 2004 3035).
+Nouvelle teneur selon le ch. I de l'O du 7 juin 2004 (RO 2004 3035).
 Abrogé par le ch. I de l’O du 15 déc. 2003, avec effet au 1er mai 2004 (RO 2004 457).
 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
 (RO 2002 573).
@@ -4156,9 +4156,9 @@ produits de salaison crus),
 conformément à l’usage professionnel) à consommer cru» pour les produits pouvant être consommés crus (p. ex. produits de salaison crus,
 produits de charcuterie crus),
 
-Nouvelle teneur selon le ch. II 1 de l’O du 23 juin 2004 (RO 2004 3065).
+Nouvelle teneur selon le ch. II 1 de l'O du 23 juin 2004 (RO 2004 3065).
 RS 916.401
-Nouvelle teneur selon le ch. II 1 de l’O du 23 juin 2004 (RO 2004 3065).
+Nouvelle teneur selon le ch. II 1 de l'O du 23 juin 2004 (RO 2004 3065).
 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
 (RO 2002 573).
 
@@ -4690,7 +4690,7 @@ a.
 les céréales perlées ou mondées: grains entiers ou particules de grains ronds,
 décortiqués et polis;
 
-Nouvelle teneur selon le ch. I de l’O du 7 juin 2004 (RO 2004 3035).
+Nouvelle teneur selon le ch. I de l'O du 7 juin 2004 (RO 2004 3035).
 Nouvelle teneur selon le ch. I de l’O du 19 déc. 1997 (RO 1998 108).
 
 65
@@ -4843,7 +4843,7 @@ L’al. 3 est réservé.
 199
 200
 
-Introduit par le ch. I de l’O du 7 juin 2004 (RO 2004 3035).
+Introduit par le ch. I de l'O du 7 juin 2004 (RO 2004 3035).
 Introduit par le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
 (RO 2002 573).
 
@@ -5239,10 +5239,10 @@ espèces d’oiseaux.
 213
 214
 
-Abrogés par le ch. I de l’O du 7 juin 2004 (RO 2004 3035).
-Nouvelle teneur selon le ch. I de l’O du 7 juin 2004 (RO 2004 3035).
-Introduit par le ch. I de l’O du 7 juin 2004 (RO 2004 3035).
-Introduit par le ch. I de l’O du 7 juin 2004 (RO 2004 3035).
+Abrogés par le ch. I de l'O du 7 juin 2004 (RO 2004 3035).
+Nouvelle teneur selon le ch. I de l'O du 7 juin 2004 (RO 2004 3035).
+Introduit par le ch. I de l'O du 7 juin 2004 (RO 2004 3035).
+Introduit par le ch. I de l'O du 7 juin 2004 (RO 2004 3035).
 
 73
 
@@ -7276,12 +7276,12 @@ b.
 
 matière sèche: au moins 98 % masse;
 
-Nouvelle teneur selon le ch. I de l’O du 7 juin 2004 (RO 2004 3035).
-Nouvelle teneur selon le ch. I de l’O du 7 juin 2004 (RO 2004 3035).
-Introduite par le ch. I de l’O du 7 juin 2004 (RO 2004 3035).
-Introduit par le ch. I de l’O du 7 juin 2004 (RO 2004 3035).
-Nouvelle teneur selon le ch. I de l’O du 7 juin 2004 (RO 2004 3035).
-Introduit par le ch. I de l’O du 7 juin 2004 (RO 2004 3035).
+Nouvelle teneur selon le ch. I de l'O du 7 juin 2004 (RO 2004 3035).
+Nouvelle teneur selon le ch. I de l'O du 7 juin 2004 (RO 2004 3035).
+Introduite par le ch. I de l'O du 7 juin 2004 (RO 2004 3035).
+Introduit par le ch. I de l'O du 7 juin 2004 (RO 2004 3035).
+Nouvelle teneur selon le ch. I de l'O du 7 juin 2004 (RO 2004 3035).
+Introduit par le ch. I de l'O du 7 juin 2004 (RO 2004 3035).
 
 101
 
@@ -7344,8 +7344,8 @@ signés comme «sucre vanilliné».
 
 102
 
-Nouvelle teneur selon le ch. I de l’O du 7 juin 2004 (RO 2004 3035).
-Introduite par le ch. I de l’O du 7 juin 2004 (RO 2004 3035).
+Nouvelle teneur selon le ch. I de l'O du 7 juin 2004 (RO 2004 3035).
+Introduite par le ch. I de l'O du 7 juin 2004 (RO 2004 3035).
 
 Ordonnance sur les denrées alimentaires
 
@@ -8680,7 +8680,7 @@ traitements de déshydratation autres que la lyophilisation.
 
 325
 
-Nouvelle teneur selon le ch. I de l’O du 7 juin 2004 (RO 2004 3035).
+Nouvelle teneur selon le ch. I de l'O du 7 juin 2004 (RO 2004 3035).
 
 121
 
@@ -12709,8 +12709,8 @@ boissons spiritueuses.
 
 exigences minimales d’une catégorie de boissons spiritueuses ne peuvent pas porter
 le nom de la catégorie correspondante. Elles doivent être dénommées «boisson spiritueuse», «spiritueux» ou «boisson alcoolique».
-2bis En cas de coupage, les boissons spiritueuses suivantes ne peuvent plus porter
-leur dénomination spécifique:
+2bis Le coupage avec de l’alcool éthylique d’origine agricole est interdit pour les
+boissons spiritueuses suivantes:
 
 a.
 
@@ -12744,7 +12744,7 @@ eau-de-vie de fruit (art. 408);
 
 Introduit par le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
 (RO 2004 457).
-465 Abrogé par le ch. I de l’O du 7 juin 2004 (RO 2004 3035).
+465 Abrogé par le ch. I de l'O du 7 juin 2004 (RO 2004 3035).
 466 Nouvelle teneur selon le ch. I de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002
 (RO 2002 573).
 
@@ -12830,11 +12830,11 @@ blanc, le sureau, les cynorhodons et le cassis.
 8 Les eaux-de-vie de baies ou autres fruits obtenues par macération de fruits entiers
 
 non fermentés dans de l’alcool éthylique d’origine agricole, suivie d’une distillation,
+
 467
 
 Introduit par le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er mai 2004
-(RO 2004 457 3553). Voir aussi les disp. fin. de cette modification à la fin
-du présent texte.
+(RO 2004 457). Voir aussi les disp. fin. de cette modification à la fin du présent texte.
 
 179
 

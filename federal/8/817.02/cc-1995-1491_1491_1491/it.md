@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/1491_1491_1491"
 title: "Ordinanza del 1<sup>o</sup> marzo 1995 sulle derrate alimentari (ODerr)"
 short: "Oderr"
 lang: "it"
-version: "2004-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1491_1491_1491/20040501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1491_1491_1491-20040501-it-pdf-a.pdf"
+version: "2004-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1491_1491_1491/20040701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1491_1491_1491-20040701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle derrate alimentari
 817.02
 
 (ODerr)
-del 1° marzo 1995 (Stato 27 luglio 2004)
+del 1° marzo 1995 (Stato 29 giugno 2004)
 
 Il Consiglio federale svizzero,
 vista la legge del 9 ottobre 19921 sulle derrate alimentari (LDerr);
@@ -138,7 +138,7 @@ mercio un elenco delle derrate alimentari autorizzate.12
 
 2
 
-Nuovo testo giusta il n. I dell’O del 7 giu. 2004 (RU 2004 3035).
+Nuovo testo giusta il n. I dell'O del 7 giu. 2004 (RU 2004 3035).
 Introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
 Vedi anche cpv. 7 delle disp. trans. di detta modificazione alla fine del presente testo.
 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
@@ -211,7 +211,7 @@ c.
 
 la pubblicità ammissibile.
 
-Introdotto dal n. I dell’O del 7 giu. 2004 (RU 2004 3035).
+Introdotto dal n. I dell'O del 7 giu. 2004 (RU 2004 3035).
 
 3
 
@@ -658,7 +658,8 @@ per le bevande alcoliche: indicazioni che comunque si riferiscono alla salute,
 come «rinforzante», «fortificante», «energetico», «per la vostra salute»,
 «tonico»;
 
-g.33 indicazioni o presentazioni di ogni genere che possono dare origine a confusione con definizioni protette secondo l’ordinanza del 28 maggio 199734 sulle DOP e le IGP, una legislazione cantonale analoga oppure un trattato internazionale concluso con la Svizzera;
+g.33 indicazioni o presentazioni di ogni genere che possono dare origine a confusione con definizioni protette secondo l’ordinanza del 28 maggio 199734 sulle DOP e le IGP, una legislazione cantonale analoga oppure un trattato
+internazionale concluso con la Svizzera;
 h.35 nel caso di prodotti soggetti ad autorizzazione: richiami pubblicitari all’autorizzazione rilasciata dall’Ufficio federale.
 2 Il capoverso 1 vale anche per la pubblicità.
 
@@ -1675,7 +1676,7 @@ arachidi;
 Nuovo testo giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
 (RU 2004 457). Vedi anche le disp. trans. di detta modificazione alla fine del presente
 testo.
-Introdotto dal n. I dell’O del 7 giu. 2004 (RU 2004 3035).
+Introdotto dal n. I dell'O del 7 giu. 2004 (RU 2004 3035).
 Nuovo testo giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
 (RU 2004 457). Vedi anche le disp. trans. di detta modificazione alla fine del presente
 testo.
@@ -2300,7 +2301,7 @@ Nuovo testo giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 200
 (RU 2004 457).
 Nuovo testo giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
 (RU 2004 457).
-Nuovo testo giusta il n. I dell’O del 7 giu. 2004 (RU 2004 3035).
+Nuovo testo giusta il n. I dell'O del 7 giu. 2004 (RU 2004 3035).
 Nuovo testo giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
 (RU 2004 457).
 Introdotto dal n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
@@ -3186,7 +3187,7 @@ almeno 10 000 lieviti vitali per grammo di prodotto finito.
 128
 129
 
-Nuovo testo giusta il n. I dell’O del 7 giu. 2004 (RU 2004 3035).
+Nuovo testo giusta il n. I dell'O del 7 giu. 2004 (RU 2004 3035).
 Introdotto dal n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
 (RU 2004 457).
 130 Introdotto dal n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
@@ -3444,8 +3445,8 @@ disposizioni dei capitoli 1 e 2.
 139
 140
 
-Nuovo testo giusta il n. I dell’O del 7 giu. 2004 (RU 2004 3035).
-Nuovo testo giusta il n. I dell’O del 7 giu. 2004 (RU 2004 3035).
+Nuovo testo giusta il n. I dell'O del 7 giu. 2004 (RU 2004 3035).
+Nuovo testo giusta il n. I dell'O del 7 giu. 2004 (RU 2004 3035).
 Abrogato dal n. I dell’O del 15 dic. 2003, con effetto dal 1° mag. 2004
 (RU 2004 457).
 141 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
@@ -3942,7 +3943,7 @@ fabbricare gelatina commestibile, sevo o prodotti a base di sevo o per produrre
 Vedi anche le disp. fin. della modificazione del 19 dic. 1997 alla fine del presente testo.
 Nuovo testo giusta il n. I dell’O del 19 dic. 1997 (RU 1998 108). Vedi anche le disp. fin.
 di detta modificazione alla fine del presente testo.
-155 Nuovo testo giusta il n. II 1 dell’O del 23 giu. 2004 (RU 2004 3065).
+155 Nuovo testo giusta il n. II 1 dell'O del 23 giu. 2004 (RU 2004 3065).
 156 RS 916.401
 
 54
@@ -3988,7 +3989,7 @@ crostacei o molluschi che devono essere riscaldati prima del consumo,
 157
 158
 
-Nuovo testo giusta il n. II 1 dell’O del 23 giu. 2004 (RU 2004 3065).
+Nuovo testo giusta il n. II 1 dell'O del 23 giu. 2004 (RU 2004 3065).
 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
 (RU 2002 573).
 159 Nuovo testo giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
@@ -4476,7 +4477,7 @@ Le leguminose sono i semi maturi e secchi di determinate papilionacee, in partic
 187
 
 Nuovo testo giusta il n. I dell’O del 19 dic. 1997 (RU 1998 108).
-Nuovo testo giusta il n. I dell’O del 7 giu. 2004 (RU 2004 3035).
+Nuovo testo giusta il n. I dell'O del 7 giu. 2004 (RU 2004 3035).
 Nuovo testo giusta il n. I dell’O del 19 dic. 1997 (RU 1998 108).
 
 61
@@ -4627,7 +4628,7 @@ almeno del 25 per cento in massa.190
 189
 190
 
-Introdotto dal n. I dell’O del 7 giu. 2004 (RU 2004 3035).
+Introdotto dal n. I dell'O del 7 giu. 2004 (RU 2004 3035).
 Introdotto dal n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
 
 63
@@ -4968,7 +4969,7 @@ Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 200
 (RU 2002 573).
 201 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
 (RU 2002 573).
-202 Abrogati dal n. I dell’O del 7 giu. 2004 (RU 2004 3035).
+202 Abrogati dal n. I dell'O del 7 giu. 2004 (RU 2004 3035).
 
 68
 
@@ -5032,9 +5033,9 @@ c.
 
 pellicola del guscio: la membrana situata tra l’albume ed il guscio calcareo.
 
-Nuovo testo giusta il n. I dell’O del 7 giu. 2004 (RU 2004 3035).
-Introdotto dal n. I dell’O del 7 giu. 2004 (RU 2004 3035).
-Introdotto dal n. I dell’O del 7 giu. 2004 (RU 2004 3035).
+Nuovo testo giusta il n. I dell'O del 7 giu. 2004 (RU 2004 3035).
+Introdotto dal n. I dell'O del 7 giu. 2004 (RU 2004 3035).
+Introdotto dal n. I dell'O del 7 giu. 2004 (RU 2004 3035).
 
 69
 
@@ -6958,12 +6959,12 @@ stallizzato. Esso deve soddisfare le seguenti esigenze:
 277
 278
 
-Nuovo testo giusta il n. I dell’O del 7 giu. 2004 (RU 2004 3035).
-Nuovo testo giusta il n. I dell’O del 7 giu. 2004 (RU 2004 3035).
-Introdotta dal n. I dell’O del 7 giu. 2004 (RU 2004 3035).
-Introdotto dal n. I dell’O del 7 giu. 2004 (RU 2004 3035).
-Nuovo testo giusta il n. I dell’O del 7 giu. 2004 (RU 2004 3035).
-Introdotto dal n. I dell’O del 7 giu. 2004 (RU 2004 3035).
+Nuovo testo giusta il n. I dell'O del 7 giu. 2004 (RU 2004 3035).
+Nuovo testo giusta il n. I dell'O del 7 giu. 2004 (RU 2004 3035).
+Introdotta dal n. I dell'O del 7 giu. 2004 (RU 2004 3035).
+Introdotto dal n. I dell'O del 7 giu. 2004 (RU 2004 3035).
+Nuovo testo giusta il n. I dell'O del 7 giu. 2004 (RU 2004 3035).
+Introdotto dal n. I dell'O del 7 giu. 2004 (RU 2004 3035).
 
 95
 
@@ -7041,8 +7042,8 @@ vanno designate come «zucchero vanillinato».
 
 96
 
-Nuovo testo giusta il n. I dell’O del 7 giu. 2004 (RU 2004 3035).
-Introdotta dal n. I dell’O del 7 giu. 2004 (RU 2004 3035).
+Nuovo testo giusta il n. I dell'O del 7 giu. 2004 (RU 2004 3035).
+Introdotta dal n. I dell'O del 7 giu. 2004 (RU 2004 3035).
 
 Ordinanza sulle derrate alimentari
 
@@ -8371,7 +8372,7 @@ re, oltre alla liofilizzazione, altri trattamenti di disidratazione.
 
 Nuovo testo giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
 (RU 2004 457).
-322 Nuovo testo giusta il n. I dell’O del 7 giu. 2004 (RU 2004 3035).
+322 Nuovo testo giusta il n. I dell'O del 7 giu. 2004 (RU 2004 3035).
 
 115
 
@@ -12361,8 +12362,8 @@ specifica.
 esigenze minime di una categoria di bevande spiritose non possono assumere la
 relativa denominazione specifica. Esse devono essere designate come «bevanda
 spiritosa» o «bevanda alcolica».
-2bis Se le seguenti bevande spiritose vengono tagliate, esse non possono recare la
-propria denominazione specifica:
+2bis Le seguenti bevande spiritose non possono essere tagliate con alcool etilico di
+origine agricola:
 
 a.
 
@@ -12394,7 +12395,7 @@ acquavite di frutta (art. 408);
 
 h.
 
-acquavite di sidro di mele474, acquavite di sidro di pere (art. 409);
+acquavite di sidro di mele, acquavite di sidro di pere (art. 409);
 
 i.
 
@@ -12408,23 +12409,21 @@ k.
 
 acquavite di patate (art. 415);
 
-l.475 acquavite di erbe (art. 420).
+l.474 acquavite di erbe (art. 420).
 
 470
 471
 472
 473
 474
-475
 
 Introdotto dal n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
 (RU 2004 457).
-Abrogato dal n. I dell’O del 7 giu. 2004 (RU 2004 3035).
+Abrogato dal n. I dell'O del 7 giu. 2004 (RU 2004 3035).
 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
 (RU 2002 573).
 Nuovo testo giusta il n. I dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
 (RU 2002 573).
-RU 2004 3553
 Introdotto dal n. I dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004 (RU 2004 457).
 Vedi anche le disp. trans. di detta modificazione alla fine del presente testo.
 
@@ -12511,27 +12510,27 @@ Ordinanza sulle derrate alimentari
 
 817.02
 
-28 maggio 1997476 sulle DOP e le IPG.477 L’indicazione del Paese di produzione è
-regolata dall’articolo 22a478.
+28 maggio 1997475 sulle DOP e le IPG.476 L’indicazione del Paese di produzione è
+regolata dall’articolo 22a477.
 3 Le
 
 denominazioni di fantasia utilizzate per le bevande spiritose all’anice non
 devono dare l’impressione che potrebbe trattarsi di assenzio oppure di imitazioni di
-assenzio.479
+assenzio.478
 
 4 Nella denominazione di alcool etilico o di distillato di origine agricola può essere
 
-menzionata soltanto una determinata materia prima se l’alcool è ottenuto esclusivamente da tale materia prima.480
+menzionata soltanto una determinata materia prima se l’alcool è ottenuto esclusivamente da tale materia prima.479
 5 In deroga all’articolo 22 capoverso 1 lettera b, per le bevande spiritose di cui agli
 
-articoli 401-421a l’elenco degli ingredienti non deve essere indicato.481
+articoli 401-421a l’elenco degli ingredienti non deve essere indicato.480
 6 L’etichetta dei tagli menzionati nell’articolo 427 capoverso 2bis può recare il rife-
 
 rimento a una categoria di bevande spiritose soltanto al di fuori della denominazione
 specifica. In tal caso, dopo la denominazione «miscela di bevande spiritose», devono
 essere indicati i singoli componenti alcolici seguiti dalla percentuale in volume di
 tutto il tenore alcolico della mescolanza in ordine decrescente secondo i quantitativi
-impiegati.482
+impiegati.481
 Art. 429
 
 Designazioni negli esercizi pubblici
@@ -12541,12 +12540,13 @@ Designazioni negli esercizi pubblici
 spiritose la denominazione specifica, il tenore alcolico e la quantità. L’obbligo di
 indicare la quantità e il tenore alcolico sulle liste delle bevande non si applica alle
 bevande spiritose o alle bevande a base di bevande spiritose preparate appositamente
-nell’esercizio stesso.483
+nell’esercizio stesso.482
 2 Sui recipienti di bevande spiritose venduti negli esercizi pubblici devono figurare,
 
 in modo ben visibile e leggibile, la denominazione specifica, il Paese di produzione
 ed il tenore alcolico in per cento in volume.
 
+475
 476
 477
 478
@@ -12554,7 +12554,6 @@ ed il tenore alcolico in per cento in volume.
 480
 481
 482
-483
 
 RS 910.12
 Per. introdotto dall’art. 24 dell’O del 28 mag. 1997 sulle DOP/IGP, in vigore dal
@@ -12577,7 +12576,7 @@ Nuovo testo del per. giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1°
 Ordinanza sulle derrate alimentari
 
 Sezione 4: Disposizioni speciali
-Art. 430484
+Art. 430483
 
 Bevande spiritose estere
 
@@ -12594,12 +12593,12 @@ Art. 431
 Altro diritto applicabile
 
 Sono fatte salve le disposizioni della legge federale sull’alcool del 21 giugno
-1932485 e del corrispondente diritto di esecuzione.
+1932484 e del corrispondente diritto di esecuzione.
 
 ...
-Art. 432486
+Art. 432485
 
-Capitolo 39a:487 Altre bevande alcoliche
+Capitolo 39a:486 Altre bevande alcoliche
 Art. 432a
 
 Definizione
@@ -12609,7 +12608,7 @@ a.
 
 hanno un tenore alcolico superiore allo 0,5 per cento in volume; e
 
-b.488 non sono disciplinate negli articoli 366–431.
+b.487 non sono disciplinate negli articoli 366–431.
 Art. 432b
 
 Esigenze minime e caratteristiche di composizione
@@ -12621,11 +12620,11 @@ litro.
 
 litro, calcolata come chinina cloridrato.
 
+483
 484
 485
 486
 487
-488
 
 174
 
@@ -12915,24 +12914,24 @@ Abrogazione di diritto vigente
 Sono abrogate:
 a.
 
-l’ordinanza del 26 maggio 1936489 sul commercio delle derrate alimentari e
+l’ordinanza del 26 maggio 1936488 sul commercio delle derrate alimentari e
 degli oggetti d’uso e consumo;
 
 b.
 
-il decreto del Consiglio federale del 26 novembre 1940490 che autorizza il
+il decreto del Consiglio federale del 26 novembre 1940489 che autorizza il
 Dipartimento dell’interno a modificare l’ordinanza sul commercio delle derrate alimentari e degli oggetti d’uso e consumo;
 
 c.
 
-l’ordinanza del DFI del 28 giugno 1989491 sui limiti massimi di vendita della
+l’ordinanza del DFI del 28 giugno 1989490 sui limiti massimi di vendita della
 carne e delle preparazioni di carne (OLV);
 
 d.
 
-l’ordinanza del 9 aprile 1975492 sul trattamento dell’acqua potabile;
+l’ordinanza del 9 aprile 1975491 sul trattamento dell’acqua potabile;
 
-489
+488
 
 [CS 4 473; RU 1948 499, 1951 132, 1952 905, 1954 1415, 1957 953 art. 120 cpv. 2 1009,
 1960 318, 1963 1198, 1964 941 1476, 1965 411 1316, 1966 525, 1967 1565, 1969 245,
@@ -12940,9 +12939,9 @@ l’ordinanza del 9 aprile 1975492 sul trattamento dell’acqua potabile;
 1979 1760, 1980 216 1155 1514, 1981 1364 2004, 1982 1966 2304, 1983 254,
 1984 427 602 876, 1985 633, 1986 418 1924 n. II 1, 1987 530 art. 14 1727, 1988 800
 art. 89 n. 2 1345, 1989 2365 2498, 1990 1549 art. 37, 1991 370 all. n. 7 1981 II n. 2].
-490 [CS 4 616]
-491 [RU 1989 1444]
-492 [RU 1975 665, 1976 2738]
+489 [CS 4 616]
+490 [RU 1989 1444]
+491 [RU 1975 665, 1976 2738]
 
 178
 
@@ -12952,18 +12951,18 @@ Ordinanza sulle derrate alimentari
 
 e.
 
-l’ordinanza d’esecuzione del 12 dicembre 1912493 per la legge federale sul
+l’ordinanza d’esecuzione del 12 dicembre 1912492 per la legge federale sul
 divieto del vino artificiale e del sidro artificiale;
 
 f.
 
-l’ordinanza del 20 agosto 1965494 sul divieto dell’assenzio.
+l’ordinanza del 20 agosto 1965493 sul divieto dell’assenzio.
 
 Art. 440
 
 Modificazione di diritto vigente
 
-1. L’ordinanza sulle uova del 15 agosto 1990495 è modificata come segue:
+1. L’ordinanza sulle uova del 15 agosto 1990494 è modificata come segue:
 Art. 15 cpv. 3 secondo periodo
 ...
 Art. 17 cpv. 1
@@ -12972,10 +12971,10 @@ Art. 20 cpv. 1 e 2
 ...
 2 Abrogato
 
-2. L’ordinanza del 9 giugno 1986496 sulle sostanze pericolose per l’ambiente (ordinanza sulle sostanze, OSos) è modificata come segue:
+2. L’ordinanza del 9 giugno 1986495 sulle sostanze pericolose per l’ambiente (ordinanza sulle sostanze, OSos) è modificata come segue:
 Art. 20 cpv. 1 lett. b
 ...
-3. L’ordinanza del 15 luglio 1970497 sulle dichiarazioni è modificata come segue:
+3. L’ordinanza del 15 luglio 1970496 sulle dichiarazioni è modificata come segue:
 Art. 11
 ...
 Art. 441
@@ -12984,14 +12983,14 @@ Disposizioni transitorie
 
 1 Le derrate alimentari possono essere fabbricate, imballate, caratterizzate ed impor-
 
-tate secondo il vecchio diritto fino al 31 dicembre 1997. Esse possono essere consegnate ai consumatori fino al 31 dicembre 1998.498
+tate secondo il vecchio diritto fino al 31 dicembre 1997. Esse possono essere consegnate ai consumatori fino al 31 dicembre 1998.497
 
+492
 493
 494
 495
 496
 497
-498
 
 [CS 4 694]
 [RU 1965 665, 1991 952]
@@ -13012,7 +13011,7 @@ a.
 
 il vino secondo l’articolo 366 nonché le bevande spiritose secondo l’articolo
 399 possono essere ancora fabbricati conformemente al vecchio diritto fino
-al 31 dicembre 1997.499 I prodotti fabbricati fino a questa data possono
+al 31 dicembre 1997.498 I prodotti fabbricati fino a questa data possono
 essere ancora consegnati ai consumatori secondo il vecchio diritto;
 
 b.
@@ -13027,12 +13026,12 @@ il termine transitorio non è applicabile agli articoli 15 capoverso 2 e 22 capo
 imballaggi o sulle etichette, la menzione «prodotto OGM» giusta l’articolo
 22 capoverso 1 lettera k può essere apposta altrove (ad es. su cartelloni
 sistemati presso gli scaffali, su lavagne o su tavole). In ogni caso occorre
-assicurarsi che tale indicazione risulti ben visibile e facilmente leggibile.500
+assicurarsi che tale indicazione risulti ben visibile e facilmente leggibile.499
 
-d.501 alla consegna della carne di animali di cui all’articolo 121 lettere a e b, nonché di prodotti a base di carne di questi animali, il termine transitorio concernente l’indicazione del Paese di produzione (art. 22 cpv. 1 lett. e) è il
+d.500 alla consegna della carne di animali di cui all’articolo 121 lettere a e b, nonché di prodotti a base di carne di questi animali, il termine transitorio concernente l’indicazione del Paese di produzione (art. 22 cpv. 1 lett. e) è il
 30 aprile 1996. Per le altre derrate alimentari il termine transitorio è fissato
-al 31 dicembre 1999502.
-e.503 per l’articolo 17 si applica un termine transitorio fino al 30 giugno 1997.
+al 31 dicembre 1999501.
+e.502 per l’articolo 17 si applica un termine transitorio fino al 30 giugno 1997.
 3 Le autorizzazioni rilasciate secondo il vecchio diritto devono essere rinnovate
 
 entro il 30 giugno 1998. Le autorizzazioni non rinnovate entro tale data diventano
@@ -13043,15 +13042,16 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 1995.
 
-Disposizioni finali della modificazione del 19 dicembre 1997504
+Disposizioni finali della modificazione del 19 dicembre 1997503
 1 Le derrate alimentari possono essere consegnate al consumatore conformemente al
 
-diritto anteriore (versione del 1° marzo 1995505) sino al 31 dicembre 1999.
+diritto anteriore (versione del 1° marzo 1995504) sino al 31 dicembre 1999.
 2 L’indicazione del Paese di produzione per le carni di animali di cui all’articolo 121
 
 lettere a e b, nonché per i prodotti a base di carne contenenti carni di tali animali è
 retta, sino a scadenza del termine transitorio ai sensi del capoverso 1, dal diritto
-anteriore (compresa la revisione del 3 aprile 1996506).
+anteriore (compresa la revisione del 3 aprile 1996505).
+498
 499
 500
 501
@@ -13059,7 +13059,6 @@ anteriore (compresa la revisione del 3 aprile 1996506).
 503
 504
 505
-506
 
 180
 
@@ -13083,11 +13082,11 @@ Ordinanza sulle derrate alimentari
 conformemente al diritto anteriore anche dopo.
 4 Nessun termine transitorio si applica all’articolo 122 capoversi 2 e 3.
 
-Disposizione finale della modificazione del 14 giugno 1999507
+Disposizione finale della modificazione del 14 giugno 1999506
 I prodotti di cui all’articolo 22b capoversi 1a 3 possono ancora essere consegnati ai
 consumatori conformemente al diritto vigente fino al 31 dicembre 1999.
 
-Disposizioni finali della modificazione del 27 marzo 2002508
+Disposizioni finali della modificazione del 27 marzo 2002507
 1 Le derrate alimentari possono essere fabbricate, importate e caratterizzate secondo
 
 il diritto anteriore fino al 30 aprile 2004. Esse possono essere consegnate ai consumatori fino a esaurimento delle scorte. Sono fatti salvi i capoversi 3-7.
@@ -13105,10 +13104,10 @@ stata presentata richiesta di rinnovo entro questo termine.
 
 4 Le bevande spiritose e i vini aromatizzati, le bevande aromatizzate a base di vino e
 i cocktail a base di alcool aromatizzati protetti in virtù dell’allegato 8 dell’accordo
-del 21 giugno 1999509 tra la Comunità europea e la Confederazione Svizzera sul
+del 21 giugno 1999508 tra la Comunità europea e la Confederazione Svizzera sul
 commercio di prodotti agricoli e che sono fabbricati, caratterizzati e presentati in
 vendita fino al 30 giugno 2002, possono essere consegnati secondo il diritto anteriore fino al 30 giugno 2003 dai commercianti all’ingrosso (art. 39 cpv. 3 della L del
-21 giu. 1932510 sull’alcool) e fino a esaurimento delle scorte dai commercianti al
+21 giu. 1932509 sull’alcool) e fino a esaurimento delle scorte dai commercianti al
 minuto (art. 39 cpv. 4 della L del 21 giu. 1932 sull’alcool).
 5 Il vino rosso svizzero e il vino rosato svizzero delle categorie 1 e 2 possono essere
 
@@ -13117,10 +13116,10 @@ Essi possono essere consegnati ai consumatori fino a esaurimento delle scorte.
 6 Il vino bianco svizzero delle categorie 1 e 2 può essere tagliato con vino estero
 secondo il diritto anteriore fino all’annata 2001 compresa. Esso può essere consegnato ai consumatori fino a esaurimento delle scorte.
 
+506
 507
 508
 509
-510
 
 RU 1999 1848
 RU 2002 573
@@ -13147,26 +13146,26 @@ c.
 
 l’articolo 124 capoverso 6.
 
-Disposizioni finali della modifica del 19 novembre 2003511
+Disposizioni finali della modifica del 19 novembre 2003510
 Gli organismi modificati con tecnologia genetica e i prodotti da essi derivati contrassegnati con le menzioni «ottenuto da X geneticamente modificato», «ottenuto da Y
 geneticamente modificato» o «geneticamente modificato» conformemente all’articolo 22b possono essere messi in commercio fino al 31 dicembre 2004.
 
-Disposizioni finali della modifica del 15 dicembre 2003512
+Disposizioni finali della modifica del 15 dicembre 2003511
 1 Le bevande contenenti vino di cui agli articoli 376–377 possono essere consegnate
 
 ai consumatori secondo il diritto vigente soltanto fino al 31 maggio 2005.
-2 Agli articoli 28 capoverso 1bis513, 29 capoverso 2, 30, 30a, 427 capoverso 2bis e
+2 Agli articoli 28 capoverso 1bis512, 29 capoverso 2, 30, 30a, 427 capoverso 2bis e
 
 428 capoverso 6 si applica un periodo transitorio fino al 31 maggio 2005.
 
-Disposizione finale della modifica del 7 giugno 2004514
+Disposizione finale della modifica del 7 giugno 2004513
 Le derrate alimentari possono essere consegnate ai consumatori secondo il diritto
 anteriore ancora fino al 31 dicembre 2005.
 
+510
 511
 512
 513
-514
 
 182
 
@@ -13179,11 +13178,12 @@ RU 2004 3035
 
 Ordinanza sulle derrate alimentari
 
-Allegato 1515
+Allegato 1514
 
 Elenco delle ordinanze del Dipartimento emanate in virtù
 delle disposizioni di delega della presente ordinanza
 
+514
 515
 516
 517
@@ -13194,58 +13194,57 @@ delle disposizioni di delega della presente ordinanza
 522
 523
 524
-525
 
 a.
 
 ad articoli 6 e 36 capoverso 3:
-ordinanza del DFI del 26 giugno 1995516 sul valore nutritivo;
+ordinanza del DFI del 26 giugno 1995515 sul valore nutritivo;
 
 b.
 
 ad articoli 7, 9 capoverso 2 e 16 capoverso 3:
-ordinanza del DFI del 26 giugno 1995517 sulle sostanze estranee e sui componenti;
+ordinanza del DFI del 26 giugno 1995516 sulle sostanze estranee e sui componenti;
 
 c.
 
 ad articolo 8 capoverso 2:
-ordinanza del DFI del 27 marzo 2002518 sugli additivi;
+ordinanza del DFI del 27 marzo 2002517 sugli additivi;
 
 d.
 
 ad articoli 10 capoverso 2 e 17 capoverso 4:
-ordinanza del DFI del 26 giugno 1995519 sui requisiti igienici;
+ordinanza del DFI del 26 giugno 1995518 sui requisiti igienici;
 
 e.
 
 ad articolo 15 capoverso 4:
-ordinanza del 19 novembre 1996520 concernente la procedura di autorizzazione per le derrate alimentari OMG, gli additivi OMG e le sostanze ausiliarie di lavorazione OMG;
+ordinanza del 19 novembre 1996519 concernente la procedura di autorizzazione per le derrate alimentari OMG, gli additivi OMG e le sostanze ausiliarie di lavorazione OMG;
 
 f.
 
 ad articolo 22a capoverso 5:
-ordinanza del 6 marzo 2000521 sulla dichiarazione delle materie prime;
+ordinanza del 6 marzo 2000520 sulla dichiarazione delle materie prime;
 
 g.
 
 ad articolo 56 capoverso 2 lettera e:
-ordinanza del DFI del 10 dicembre 1981522 concernente la designazione dei
+ordinanza del DFI del 10 dicembre 1981521 concernente la designazione dei
 formaggi svizzeri;
 
 h.
 
 ad articolo 201 lettere a–e:
-ordinanza del DFI del 26 giugno 1995523 sui funghi;
+ordinanza del DFI del 26 giugno 1995522 sui funghi;
 
 i.
 
 ad articolo 201 lettera f:
-ordinanza del DFI del 26 giugno 1995524 sui micologi;
+ordinanza del DFI del 26 giugno 1995523 sui micologi;
 
 j.
 
 ad articolo 280 capoverso 2:
-ordinanza del 12 febbraio 1986525 sul riconoscimento delle acque minerali
+ordinanza del 12 febbraio 1986524 sul riconoscimento delle acque minerali
 naturali;
 
 Nuovo testo giusta il n. II cpv. 1 dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
@@ -13267,14 +13266,14 @@ RS 817.364
 
 k.
 
-526
+525
 
 184
 
 Ordinanza sulle derrate alimentari
 
 ad articolo 368 capoverso 4:
-ordinanza del DFI del 27 marzo 2002526 concernente le procedure e i trattamenti enologici ammessi.
+ordinanza del DFI del 27 marzo 2002525 concernente le procedure e i trattamenti enologici ammessi.
 
 RS 817.022.361
 
@@ -13282,7 +13281,7 @@ RS 817.022.361
 
 Ordinanza sulle derrate alimentari
 
-Allegato 2527
+Allegato 2526
 (art. 182 cpv. 3 lett. a e abis)
 
 Composizione essenziale di alimenti per lattanti
@@ -13338,7 +13337,7 @@ A parità di valore energetico l’alimento deve contenere tutti gli aminoacidi
 essenziali e semiessenziali in quantità almeno pari a quella della proteina di
 riferimento (latte materno, secondo il n. 26); in questo calcolo è tuttavia possibile sommare assieme i tenori di metionina e cistina.
 
-527
+526
 
 Nuovo testo giusta il n. II dell’O del 19 dic. 1997 (RU 1998 108). Aggiornato dal n. II
 cpv. 1 dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004 (RU 2004 457).
@@ -13382,7 +13381,7 @@ necessaria a tale fine.
 25
 
 I tenori in acidi amminici delle proteine del latte materno sono i seguenti (in
-g/100g di proteine)528:
+g/100g di proteine)527:
 Arginina
 Cistina
 Istidina
@@ -13396,7 +13395,7 @@ Triptofano
 Tirosina
 Valina
 
-528
+527
 
 186
 
@@ -13627,11 +13626,11 @@ Cloro (mg)
 Calcio (mg)
 Fosforo (mg)
 Magnesio (mg)
-Ferro (mg)529
+Ferro (mg)528
 Zinco (mg)
 Rame (g)
 Iodio (g)
-Selenio (g)530
+Selenio (g)529
 
 ogni 100 kcal
 
@@ -13705,8 +13704,8 @@ ogni 100 kJ
 Ferro (mg)
 Zinco (mg)
 
+528
 529
-530
 
 ogni 100 kcal
 
@@ -13745,12 +13744,12 @@ Vitamine
 ogni 100 kJ
 almeno
 
-Vitamina A (-ER)531
-Vitamina D (g)532
+Vitamina A (-ER)530
+Vitamina D (g)531
 
 Tiamina (g) 12
 Riboflavina (g)
-Niacina (mg-NE)533
+Niacina (mg-NE)532
 Acido pantotenico (g)
 Vitamina B 6 (g)
 Biotina (g)
@@ -13758,7 +13757,7 @@ Acido folico (g)
 Vitamina B 12 (g)
 Vitamina C (mg)
 Vitamina K (g)
-Vitamina E (mg--ET)534
+Vitamina E (mg--ET)533
 
 7
 
@@ -13848,17 +13847,17 @@ adenosina-5monofosfato
 guanosina-5monofosfato
 inosina-5monofosfato
 
+530
 531
 532
 533
 534
-535
 
 ogni 100 kcal
 
-al massimo535
+al massimo534
 
-al massimo536
+al massimo535
 
 mg/100 kJ
 
@@ -13882,7 +13881,7 @@ EN=equivalente niacina=mg acido nicotinico+mg triptofano/60.
 ET=equivalente tocoferolo.
 La concentrazione globale di nucleotidi non deve superare 1,2 mg/100 Kj
 (5 mg/100 kcal).
-536 La concentrazione globale di nucleotidi non deve superare 1,2 mg/100 kJ
+535 La concentrazione globale di nucleotidi non deve superare 1,2 mg/100 kJ
 (5 mg/100 kcal).
 
 190
@@ -13891,7 +13890,7 @@ La concentrazione globale di nucleotidi non deve superare 1,2 mg/100 Kj
 
 Ordinanza sulle derrate alimentari
 
-Allegato 3537
+Allegato 3536
 (art. 182 cpv. 3 lett. c, e cpv. 4 lett. b)
 
 Sostanze nutritive
@@ -13949,7 +13948,7 @@ Vitamina E
 
 Vitamina K
 
-537
+536
 
 Nuovo testo giusta il n. II dell’O del 19 dic. 1997 (RU 1998 108).
 
@@ -14097,7 +14096,7 @@ Ordinanza sulle derrate alimentari
 
 Ordinanza sulle derrate alimentari
 
-Allegato 4538
+Allegato 4537
 (art. 182 cpv. 4 lett. a e abis)
 
 Composizione essenziale di alimenti di proseguimento
@@ -14130,7 +14129,7 @@ al massimo
 
 L’indice chimico delle proteine presenti non è inferiore all’80 per cento in
 massa di quello della proteina di riferimento (caseina o latte materno) i cui
-tenori in acidi amminici sono i seguenti (g/100g di proteina)539:
+tenori in acidi amminici sono i seguenti (g/100g di proteina)538:
 
 Arginina
 Cistina
@@ -14175,11 +14174,11 @@ Latte materno
 3,2
 4,5
 
-538
+537
 
 Nuovo testo giusta il n. I cpv. 1 dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004
 (RU 2004 457).
-539 Tenore in acidi amminici delle derrate alimentari e dati biologici sulle proteine. Studi
+538 Tenore in acidi amminici delle derrate alimentari e dati biologici sulle proteine. Studi
 della FAO sulla nutrizione, n. 14, Roma 1970, art. 375 e 383.
 
 195
@@ -14405,14 +14404,14 @@ Vitamine
 ogni 100 kJ
 almeno
 
-Vitamina A (µg-ER)540
-Vitamina D (µg)541
+Vitamina A (µg-ER)539
+Vitamina D (µg)540
 Vitamina C (mg)
-Vitamina E (mg-α-ET)542
+Vitamina E (mg-α-ET)541
 
+539
 540
 541
-542
 
 198
 
@@ -14477,9 +14476,9 @@ adenosina-5’ monofosfato
 guanosina-5’ monofosfato
 inosina-5’ monofosfato
 
-al massimo543
+al massimo542
 
-al massimo544
+al massimo543
 
 (mg/100 kJ)
 
@@ -14497,11 +14496,11 @@ al massimo544
 0,50
 1,00
 
-543
+542
 
 La concentrazione globale di nucleotidi non deve superare 1,2 mg/100 kJ
 (5 mg/100 kcal).
-544 La concentrazione globale di nucleotidi non deve superare 1,2 mg/100 kJ
+543 La concentrazione globale di nucleotidi non deve superare 1,2 mg/100 kJ
 (5 mg/100 kcal).
 
 199
@@ -14510,7 +14509,7 @@ La concentrazione globale di nucleotidi non deve superare 1,2 mg/100 kJ
 
 Ordinanza sulle derrate alimentari
 
-Allegato 5545
+Allegato 5544
 (art. 182 cpv. 7)
 
 Criteri per la composizione di alimenti per lattanti
@@ -14550,7 +14549,7 @@ Il lattosio è l’unico glucide presente.
 
 Senza lattosio
 
-Assenza di lattosio546.
+Assenza di lattosio545.
 
 6.
 
@@ -14584,8 +14583,8 @@ c. Sugli animali, l’alimento per lattanti non
 dovrebbe provocare sensibilizzazione alcuna nei confronti delle proteine intatte di
 cui è costituito.
 
+544
 545
-546
 
 Nuovo testo giusta il n. II dell’O del 19 dic. 1997 (RU 1998 108).
 Se determinato con un metodo i cui limiti di rivelazione verranno stabiliti più tardi.
@@ -14609,7 +14608,7 @@ vanno presentati dati oggettivi e scientificamente validi.
 
 Ordinanza sulle derrate alimentari
 
-Allegato 6547
+Allegato 6546
 (art. 182 cpv. 6bis e 183 cpv. 6)
 
 Valori di riferimento per la caratterizzazione
@@ -14651,7 +14650,7 @@ Rame
 (µg)
 (mg)
 
-547
+546
 
 202
 
@@ -14678,7 +14677,7 @@ cpv. 1 dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004 (RU 2004 457).
 
 Ordinanza sulle derrate alimentari
 
-Allegato 7548
+Allegato 7547
 (art. 181 cpv. 2 e 5)
 
 Criteri per la composizione di alimenti
@@ -14717,10 +14716,10 @@ lettere a e b deve provenire almeno per il 25 per cento e al massimo per il
 Le prescrizioni di cui sopra, relative alle proteine, si riferiscono a proteine il
 cui indice chimico corrisponde a quello delle seguenti proteine di riferimento della FAO/WHO (1985).
 
+547
 548
-549
 
-Proteine di riferimento549
+Proteine di riferimento548
 
 g/100 g proteine
 
@@ -14894,7 +14893,7 @@ Manganese
 
 Ordinanza sulle derrate alimentari
 
-Allegato 8550
+Allegato 8549
 (art. 47 cpv. 1 lett. a e 48 lett. d)
 
 Pittogramma indicante la temperatura massima
@@ -14902,7 +14901,7 @@ di conservazione autorizzata
 
 6
 
-550
+549
 
 206
 
@@ -14913,7 +14912,7 @@ Introdotto dal n. II cpv. 3 dell’O del 27 mar. 2002, in vigore dal 1° mag. 20
 
 Ordinanza sulle derrate alimentari
 
-Allegato 9551
+Allegato 9550
 (art. 183 cpv. 3 lett. a e 5 lett. c)
 
 Composizione essenziale di alimenti per lo svezzamento
@@ -14959,7 +14958,7 @@ essere pari almeno al 70 per cento di quello della proteina di riferimento. In
 tutti i casi si possono aggiungere aminoacidi esclusivamente allo scopo di
 migliorare il valore nutritivo della miscela proteica e unicamente nella proporzione necessaria a tal fine.
 
-551
+550
 
 Introdotto dal n. II cpv. 3 dell’O del 27 mar. 2002 (RU 2002 573). Nuovo testo giusta il
 n. II cpv. 1 dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004 (RU 2004 457).
@@ -15131,7 +15130,7 @@ sono aggiunte ad altri alimenti per lo svezzamento a base di cereali.
 
 Ordinanza sulle derrate alimentari
 
-Allegato 10552
+Allegato 10551
 (art. 183 cpv. 3 lett. b e 5 lett. c)
 
 Composizione essenziale di altre pappe di complemento
@@ -15174,7 +15173,7 @@ a. la parte menzionata di carne, volatili, pesce, interiora o di altre fonti
 tradizionali di proteine deve costituire almeno l’8 per cento in massa
 del prodotto totale;
 
-552
+551
 
 210
 
@@ -15290,11 +15289,11 @@ vitamina C del prodotto finito non deve essere inferiore a 6 mg/100 kJ
 
 Vitamina A
 Nel succo di verdura il tenore di vitamina A del prodotto finito non deve
-essere inferiore a 25 µg ER/100 kJ (100 µg ER/100 kcal)553. La vitamina A
+essere inferiore a 25 µg ER/100 kJ (100 µg ER/100 kcal)552. La vitamina A
 non può essere aggiunta ad altre pappe di complemento.
 53
 
-553
+552
 
 212
 
@@ -15307,7 +15306,7 @@ Ordinanza sulle derrate alimentari
 
 817.02
 
-Allegato 11554
+Allegato 11553
 ((art. 183 cpv. 3 lett. c, 5bis e 6)
 
 Sostanze nutritive
@@ -15342,7 +15341,7 @@ Acido folico
 Vitamina B12
 Cianocobalamina
 Idrossocobalamina
-554
+553
 
 Introdotto dal n. II cpv. 3 dell’O del 27 mar. 2002 (RU 2002 573). Nuovo testo giusta il
 n. II cpv. 1 dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004 (RU 2004 457).
@@ -15478,7 +15477,7 @@ Ordinanza sulle derrate alimentari
 
 Ordinanza sulle derrate alimentari
 
-Allegato 12555
+Allegato 12554
 (art. 183 cpv. 7)
 
 Quantità massime di vitamine, sali minerali e oligoelementi
@@ -15540,7 +15539,7 @@ d
 e
 f
 
-555
+554
 
 In conformità alle disposizioni degli allegati 9 e 10.
 Valore massimo applicabile ai prodotti arricchiti di ferro.
@@ -15559,7 +15558,7 @@ n. II cpv. 1 dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004 (RU 2004 457
 
 219
 
-556
+555
 
 in mg per 100 g/100 ml e fino a 3 volte il fabbisoper razione giornaliera
 gno giornaliero per
@@ -15640,7 +15639,7 @@ Sostanza
 
 817.02
 
-Allegato 13556
+Allegato 13555
 (art. 184 cpv. 6)
 
 Elenco delle sostanze permesse negli alimenti per persone con un elevato fabbisogno nutritivo ed energetico
@@ -15758,7 +15757,7 @@ RU 2002
 
 817.02 sulle derrate alimentari
 Ordinanza
-Allegato 14557
+Allegato 14556
 (art. 184 cpv. 6, 184a cpv. 4 e 184b cpv. 2–4)
 
 Vitamine e sali minerali permessi negli integratori alimentari
@@ -15825,7 +15824,7 @@ Cloro
 4000 mg
 3500 mg
 
-557
+556
 
 Introdotto dal n. II cpv. 3 dell’O del 27 mar. 2002 (RU 2002 573). Nuovo testo giusta il
 n. II cpv. 1 dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004 (RU 2004 457).
@@ -15836,7 +15835,7 @@ n. II cpv. 1 dell’O del 15 dic. 2003, in vigore dal 1° mag. 2004 (RU 2004 457
 
 O sulle derrate alimentari
 
-Allegato 15558
+Allegato 15557
 (art. 400 cpv. 1)
 
 Proprietà dell’alcool etilico di origine agricola
@@ -15862,7 +15861,7 @@ Residuo (solido) di evaporazione
 Basi azotate volatili, espresse come azoto
 Furfurolo
 
-558
+557
 
 0.015
 0.013
