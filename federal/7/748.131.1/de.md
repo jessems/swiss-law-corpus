@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/3050_3050_3050"
 title: "Verordnung vom 23. November 1994 über die Infrastruktur der Luftfahrt (VIL)"
 short: "VIL"
 lang: "de"
-version: "2000-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/3050_3050_3050/20000301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-3050_3050_3050-20000301-de-pdf-a.pdf"
+version: "2000-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/3050_3050_3050/20000501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-3050_3050_3050-20000501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 748.131.1
 
 (VIL)
-vom 23. November 1994 (Stand am 28. März 2000)
+vom 23. November 1994 (Stand am 6. Juni 2000)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 3, 6a, 8, 12, 36, 40, 41, 42 und 111 des Luftfahrtgesetzes
@@ -42,9 +42,7 @@ Flughafen: Flugplatz mit Zulassungszwang;
 Flugplatz: festgelegtes Gebiet auf dem Lande oder Wasser einschliesslich der als
 Flugplatzanlagen bezeichneten Bauten und Anlagen für die Ankunft und den Abflug
 von Luftfahrzeugen, für deren Stationierung und Wartung, für den Verkehr der Passagiere und für den Umschlag von Gütern;
-Flugplatzanlagen: Bauten und Anlagen, die aufgrund seiner Zweckbestimmung
-örtlich und funktionell zum Flugplatz gehören und seinem ordnungsgemässen und
-reibungslosen Betrieb dienen;
+Flugplatzanlagen: Bauten und Anlagen, die aufgrund seiner Zweckbestimmung örtlich und funktionell zum Flugplatz gehören und seinem ordnungsgemässen und reibungslosen Betrieb dienen;
 Flugplatzleiter, Flugplatzleiterin: vom Flugplatzhalter ernannte und vom Bundesamt für Zivilluftfahrt mit bestimmten Aufsichtsaufgaben beauftragte Person;
 Flugsicherungsanlagen: radioelektrische Navigations- und Übermittlungsanlagen
 für die Leitung und sichere Durchführung des Luftverkehrs;
@@ -70,10 +68,8 @@ Betrieb von Luftfahrzeugen oder von Flugsicherungsanlagen erschweren, gefährden
 oder verunmöglichen könnten;
 Nebenanlagen: Bauten und Anlagen auf Flugplätzen, die nicht zu den Flugplatzanlagen gehören;
 Sachplan Infrastruktur der Luftfahrt: Sachplan nach Artikel 13 des Raumplanungsgesetzes vom 22. Juni 19792 über die raumwirksame Infrastruktur der schweizerischen Zivilluftfahrt;3
-Zulassungszwang: Verpflichtung, einen Flughafen im Rahmen der allgemeinen
-Vorschriften über die Luftfahrt und der speziellen Konzessionsbestimmungen allen
-im internen und internationalen Luftverkehr zugelassenen Luftfahrzeugen für die
-ordentliche Benützung zur Verfügung zu stellen.
+Zulassungszwang: Verpflichtung, einen Flughafen im Rahmen der allgemeinen Vorschriften über die Luftfahrt und der speziellen Konzessionsbestimmungen allen im
+internen und internationalen Luftverkehr zugelassenen Luftfahrzeugen für die ordentliche Benützung zur Verfügung zu stellen.
 Art. 3
 
 Luftfahrtspezifische Anforderungen
@@ -966,8 +962,8 @@ Art. 37
 
 Sonn- und Feiertage
 
-Im Betriebsreglement können Platz-, Schlepp-, Kontroll- und Rundflüge sowie
-Flüge zum Absetzen von Fallschirmspringern an Sonn- und Feiertagen eingeschränkt werden.
+Im Betriebsreglement können Platz-, Schlepp-, Kontroll- und Rundflüge sowie Flüge zum Absetzen von Fallschirmspringern an Sonn- und Feiertagen eingeschränkt
+werden.
 Art. 38
 
 Rundflüge
@@ -980,196 +976,116 @@ den.
 festzulegen. Diese sollen abwechslungsweise benützt werden.
 
 2. Abschnitt: Nachtflugordnung
-Art. 39
+Art. 3917
 
-Nachtzeit (22.00–6.00 Uhr)
+Grundsätze
 
-1 Bei der Bewilligung von Abflügen und Landungen durch Luftfahrzeuge mit mo-
+1 Starts und Landungen nicht gewerbsmässiger Flüge sind zwischen 22 und 06 Uhr
 
-torischem Antrieb in der Zeit zwischen 22.00 und 6.00 Uhr ist ohne Rücksicht auf
-die Gesamtzahl der Bewegungen grösste Zurückhaltung zu üben.
-2 Zugelassen sind:
+untersagt.
+2 Starts und Landungen gewerbsmässiger Flüge zwischen 22 und 06 Uhr sind nach
 
-a.
+den Vorschriften der Artikel 39a und 39b eingeschränkt.
+3 Der Flugplatzhalter kann bei unvorhergesehenen ausserordentlichen Ereignissen
 
-b.
-1.
+Ausnahmen von den Vorschriften der Absätze 1 und 2 gewähren. Er meldet diese
+Ausnahmen dem Bundesamt.
+4 Keiner Beschränkung unterliegen Notlandungen sowie Starts und Landungen zu
 
-ohne besondere Bewilligung:
-1. Flüge des Linienverkehrs, die gestützt auf die vom Bundesamt
-genehmigten Flugpläne ausgeführt werden,
-2. Such- und Rettungsflüge,
-3. Flüge von schweizerischen Militärluftfahrzeugen;
-mit Bewilligung des Bundesamtes:
-gewerbsmässige Flüge des Nichtlinienverkehrs,
+Such- und Rettungsflügen, Ambulanzflügen, Polizeiflügen, zur Katastrophenhilfe,
+
+17
+
+Fassung gemäss Beilage Ziff. 2 der V vom 12. April 2000 (AS 2000 1388).
+
 15
 
 748.131.1
 
 Luftfahrt
 
-2.
+zu Flügen mit schweizerischen Militärflugzeugen und zu vom Bundesamt bewilligten Flügen von Staatsluftfahrzeugen.
+5 Die Anzahl der Starts und Landungen zwischen 22 und 06 Uhr sowie die eingesetzten Flugzeugtypen sind in der Flugplatzstatistik auszuweisen.
+6 Die Flugbetriebsunternehmen üben bei der Planung von Flügen zwischen 22 und
 
-Flüge von Staatsluftfahrzeugen oder Flüge zu polizeilichen und zu
-Überwachungszwecken;
+06 Uhr grösste Zurückhaltung.
+Art. 39a18
 
-c.
+Einschränkungen für gewerbsmässige Flüge bei den
+Landesflughäfen Genf und Zürich
 
-mit Bewilligung des Flugplatzleiters oder der Flugplatzleiterin:
-1. private Flüge nach oder von einem anderen schweizerischen Flugplatz,
-sofern dessen Flugplatzleiter oder dessen Flugplatzleiterin zugestimmt
-hat,
-2. private Flüge ins oder vom Ausland,
-3. dringliche Kontrollflüge,
-4. Übungsflüge, soweit sie nicht durch das Betriebsreglement des Flugplatzes zur Nachtzeit ausgeschlossen sind.
+1 Starts bei den Landesflughäfen Genf und Zürich sind:
 
-3 Die
+a.
 
-Ordnung der Nachtflüge in den Flughafenkonzessionen und weitere Beschränkungen in den genehmigten Betriebsreglementen der Flugplätze bleiben vorbehalten.
+erlaubt zwischen 22 und 24 Uhr:
+1.19 zu gewerbsmässigen Flügen mit einer Nonstop-Flugdistanz von über
+5000 km mit Flugzeugen, deren Emissionen den Lärmindex 98 nicht
+übersteigen,
+2. zu den übrigen gewerbsmässigen Flügen mit Flugzeugen, deren Emissionen den Lärmindex 96 nicht übersteigen;
 
-4 Die Zahl der Abflüge und Landungen zur Nachtzeit ist in der Flugplatzstatistik
+b.
 
-auszuweisen.
+verboten zwischen 24 und 06 Uhr.
 
-3. Abschnitt: Lärmzonen
-Art. 40
+2 Landungen gewerbsmässiger Flüge bei den Landesflughäfen Genf und Zürich sind:
 
-Grundsätze
+a.
 
-1 Für jeden Flughafen in der Schweiz sind vom Flughafenhalter Lärmzonen festzu-
+erlaubt zwischen 22 und 24 Uhr und nach 05 Uhr;
 
-legen. Für den Flughafen Basel-Mülhausen werden die Lärmzonen wenn nötig vom
-Bundesamt festgelegt.
-2 Die Regierungen der interessierten Kantone, das Bundesamt und das Bundesamt
+b.
 
-für Umwelt, Wald und Landschaft (BUWAL) sind anzuhören.
-3 Die öffentliche Planauflage, das Einspracheverfahren, die Genehmigung und die
+verboten zwischen 24 und 05 Uhr.
 
-Veröffentlichung der Zonenpläne sowie die Entschädigung der belasteten Grundeigentümer richten sich nach den Artikeln 43 und 44 LFG.
-4 Bei wesentlicher Änderung der Verhältnisse, namentlich durch Änderung des Be-
+3 Gegenüber dem Flugplan verspätete Starts oder Landungen sind bis spätestens um
 
-triebs eines Flughafens, oder bei neuen Erkenntnissen ordnet das Departement an,
-dass die Lärmzonen neu festzulegen sind, und setzt die Fristen dafür fest.
-Art. 41
+00.30 Uhr erlaubt.
+Art. 39b20
 
-Lärmbelastung
+Einschränkungen für gewerbsmässige Flüge bei den übrigen
+Flugplätzen
 
-1 Um jeden Flughafen werden entsprechend der Lärmbelastung die Lärmzonen A, B
+1 Starts und Landungen gewerbsmässiger Flüge bei den übrigen Flughäfen sind:
 
-und C festgelegt.
-2 Das Departement erlässt im Einvernehmen mit dem Eidgenössischen Departement
+a.
 
-des Innern Vorschriften über die Ermittlung der Lärmbelastung und bestimmt die
-Lärmgrenzwerte zur Festlegung der Zonen.
-3 Bei der Ermittlung der Lärmbelastung zur Festlegung der Lärmzonen muss die
-voraussehbare bauliche und betriebliche Entwicklung des Flughafens berücksichtigt
-werden.
+erlaubt zwischen 22 und 23 Uhr mit Flugzeugen, deren Emissionen den
+Lärmindex 87 nicht übersteigen;
+
+b.
+
+verboten zwischen 23 und 06 Uhr.
+
+2 Starts und Landungen gewerbsmässiger Flüge bei Flugfeldern sind zwischen 22
+
+und 06 Uhr verboten.
+
+18
+19
+20
 
 16
+
+Eingefügt durch Beilage Ziff. 2 der V vom 12. April 2000 (AS 2000 1388).
+Siehe auch die SchlB Änd. 12. 4. 2000 am Ende dieses Textes.
+Eingefügt durch Beilage Ziff. 2 der V vom 12. April 2000 (AS 2000 1388).
 
 748.131.1
 
 Infrastruktur
 
-Art. 42
+Art. 39c21
 
-Zulässige Nutzung
+Massgebender Lärmindex
 
-1 In den Lärmzonen sind folgende Nutzungen zulässig:
+Als massgebender Lärmindex gilt der arithmetische Mittelwert der beiden Zulassungswerte lateral und flyover eines Flugzeugmusters, ermittelt nach der Norm der
+internationalen Zivilluftfahrtorganisation Anhang 16, Volumen 1, Kapitel 322.
 
-Zone A
+3. Abschnitt: 23 ...
+Art. 40 - 47
 
-Zone B
-
-Zone C
-
-1.
-2.
-3.
-4.
-1.
-2.
-3.
-4.
-1.
-2.
-3.
-4.
-
-Landwirtschaft,
-Lagerhäuser,
-militärische Bauten und Anlagen,
-Flughafengebäude;
-Nutzungen nach Zone A,
-Industrie- und Gewerbebauten,
-Geschäfts- und Bürohäuser mit Schallschutz,
-Abwartwohnungen mit Schallschutz;
-Nutzungen nach den Zonen A und B,
-Geschäfts- und Bürohäuser,
-Wohnhäuser mit Schallschutz,
-Schulhäuser mit Schallschutz.
-
-2 Innerhalb der Lärmzonen dürfen keine Spitäler und Pflegeheime gebaut oder we-
-
-sentlich erweitert werden.
-3 Die nach kantonalem Recht zuständigen Behörden dürfen innerhalb der Lärmzo-
-
-nen keine neuen Baugebiete mit Wohnhäusern ausscheiden.
-4 Das Bundesamt kann im Einzelfall aus wichtigen Gründen besondere Nutzungen
-
-zulassen, die von den Absätzen 1 und 2 abweichen. Es holt die Zustimmung des
-BUWAL ein.
-5 Ein Gebäude in einer Lärmzone, das vor der Planauflage errichtet wurde, darf in
-
-bisheriger Weise weiter benutzt werden.
-Art. 43
-
-Zonengrenzen
-
-Die Grenzen der einzelnen Zonen folgen im Interesse einer zweckmässigen Ortsplanung geeigneten Geländelinien (Strassen, Bäche, Waldränder, Flurgrenzen), doch
-darf von den errechneten Lärmwertkurven nicht wesentlich abgewichen werden.
-Art. 44
-
-Schallschutz
-
-Das Departement setzt im Einvernehmen mit dem Eidgenössischen Departement des
-Innern die Mindestanforderungen fest, denen die Gebäude mit Schallschutz entsprechen müssen.
-Art. 45
-
-Baubewilligung
-
-Die zuständige Baupolizeibehörde darf die Baubewilligung für ein Gebäude, das innerhalb einer Lärmzone liegt, nur erteilen, wenn:
-a.
-b.
-
-das Gebäude in der betreffenden Lärmzone zugelassen ist;
-die allfällig vorgeschriebenen Schallschutzmassnahmen realisiert werden.
-17
-
-748.131.1
-
-Art. 46
-
-Luftfahrt
-
-Umbauten und Zweckänderung
-
-1 Ist für Umbauten nach kantonalem Recht eine Bewilligung erforderlich, gilt Arti-
-
-kel 45 sinngemäss.
-2 In den Lärmzonen darf die Zweckbestimmung bestehender Gebäude oder Gebäu-
-
-deteile nur geändert werden, wenn die neue Zweckbestimmung der zulässigen
-Nutzung entspricht.
-Art. 47
-
-Öffentliche Auflage
-
-Der Zonenplan ist in den Gemeinden öffentlich aufzulegen. Bei neuen Flughäfen
-muss die Auflage vor Beginn der Bauarbeiten gestützt auf eine vom Bundesamt und
-vom BUWAL genehmigte Schätzung der voraussichtlichen Lärmbelastung erfolgen.
-
-3. Titel: ... 17
+3. Titel: 24...
 Art. 48 - 49
 
 4. Titel: Aussenlandungen
@@ -1180,13 +1096,10 @@ Aussenlandebewilligung
 
 1 Für Aussenlandungen von Luftfahrzeugen ist, unter Vorbehalt der Artikel 54–57,
 
-eine im Einzelfall oder auf eine bestimmte Zeit erteilte Bewilligung erforderlich.
-Zuständig für die Erteilung der Bewilligung ist das Bundesamt.
-2 Aussenlandungen
+eine im Einzelfall oder auf eine bestimmte Zeit erteilte Bewilligung erforderlich. Zuständig für die Erteilung der Bewilligung ist das Bundesamt.
+2 Aussenlandungen zu Ausbildungszwecken werden nur im Einzelfall bewilligt. Zu-
 
-zu Ausbildungszwecken werden nur im Einzelfall bewilligt.
-Zuständig für die Erteilung der Bewilligung ist der Fluglehrer oder die Fluglehrerin.
-
+ständig für die Erteilung der Bewilligung ist der Fluglehrer oder die Fluglehrerin.
 3 Das Bundesamt muss nicht überprüfen, ob die für Aussenlandungen vorgesehenen
 
 Stellen benützt werden können. Die Bewilligung öffentlicher Flugveranstaltungen
@@ -1204,17 +1117,23 @@ der Gesuchsteller nachweist, dass die zuständige kantonale Behörde keine Einwe
 2 Aussenlandungen in Zollausschlussgebieten dürfen nur nach Anhörung der Ober-
 
 zolldirektion bewilligt werden.
-17
+21
+22
+23
+24
 
-18
-
+Eingefügt durch Beilage Ziff. 2 der V vom 12. April 2000 (AS 2000 1388).
+Bezugsquelle: Bundesamt für Zivilluftfahrt, 3003 Bern.
+Aufgehoben durch Beilage Ziff. 2 der V vom 12. April 2000 (AS 2000 1388).
 Aufgehoben durch Ziff. II 6 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
+
+17
 
 748.131.1
 
-Infrastruktur
-
 Art. 52
+
+Luftfahrt
 
 Berücksichtigung der Wohngebiete
 
@@ -1231,7 +1150,7 @@ freiwilligen Betriebsregeln zum Schutze der Natur für bestimmte Kategorien von
 Luftfahrzeugen.
 2 Das Departement kann zum Schutz der Natur in genau bezeichneten Gebieten für
 
-bestimmte Kategorien von Luftfahrzeugen Start-, Lande- oder Überflugbeschränkungen erlassen.18
+bestimmte Kategorien von Luftfahrzeugen Start-, Lande- oder Überflugbeschränkungen erlassen.25
 
 2. Kapitel: Gebirgslandeplätze
 Art. 54
@@ -1242,7 +1161,7 @@ Bezeichnung
 
 Zwecken oder der Personenbeförderung zu touristischen Zwecken dienen, sind vom
 Departement im Einvernehmen mit dem VBS sowie den zuständigen kantonalen
-Behörden als Gebirgslandeplätze zu bezeichnen.19
+Behörden als Gebirgslandeplätze zu bezeichnen.26
 2 Vor der Bezeichnung sind die Eidgenössische Natur- und Heimatschutzkommis-
 
 sion, der Schweizerische Alpenclub und die interessierten Kurvereine anzuhören.
@@ -1269,27 +1188,26 @@ hinaus in Gebieten über 2000 m über Meer, die vom Departement bezeichnet worde
 
 2 Solche Aussenlandungen dürfen nur von Flugschülern ausgeführt werden, welche
 
-die vom Departement im Reglement vom 25. März 197520 über die Ausweise für
+die vom Departement im Reglement vom 25. März 197527 über die Ausweise für
+25
+26
+27
+
 18
-19
-20
 
 Fassung gemäss Ziff. II 6 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
 Fassung gemäss Ziff. II 6 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
 SR 748.222.1
 
-19
-
 748.131.1
 
-Luftfahrt
+Infrastruktur
 
 Flugpersonal (RFP) festgesetzten Voraussetzungen erfüllen. Das Mitführen von
 Fluggästen gegen Entgelt ist nicht zulässig.
 3 Für die Weiterbildung von Personen, die im Dienste von Rettungsorganisationen
 
-stehen, kann das Bundesamt ausserhalb von Gebirgslandeplätzen während einer
-bestimmten Zeit Aussenlandungen bewilligen. Bei diesen Flügen dürfen nur
+stehen, kann das Bundesamt ausserhalb von Gebirgslandeplätzen während einer bestimmten Zeit Aussenlandungen bewilligen. Bei diesen Flügen dürfen nur
 Personen mitgeführt werden, die zur Mitwirkung bei Hilfeleistungen ausgebildet
 werden.
 
@@ -1336,17 +1254,17 @@ Kantonale Meldestelle
 
 Die Kantone bezeichnen kantonale Stellen zur Entgegennahme und zur Weiterleitung von Meldungen über Luftfahrthindernisse an das Bundesamt.
 Art. 60
-1 Das
 
 Verzeichnis
 
-Bundesamt führt ein Verzeichnis der gemeldeten oder festgestellten Luftfahrthindernisse.
+1 Das Bundesamt führt ein Verzeichnis der gemeldeten oder festgestellten Luft-
 
-20
+fahrthindernisse.
+19
 
 748.131.1
 
-Infrastruktur
+Luftfahrt
 
 2 Die kantonalen und kommunalen Behörden und die Eigentümer von Luftfahrthin-
 
@@ -1386,8 +1304,7 @@ Kataster enthalten nebst den Hindernisbegrenzungsflächen die für die Bezeichnu
 
 3 Das Bundesamt
 
-stellt die Hindernisbegrenzungskataster den Kantonen und Gemeinden zu. Diese tragen dem Kataster in ihrer Nutzungsordnung Rechnung und
-bestimmen die meldepflichtigen Anlagen.
+stellt die Hindernisbegrenzungskataster den Kantonen und Gemeinden zu. Diese tragen dem Kataster in ihrer Nutzungsordnung Rechnung und bestimmen die meldepflichtigen Anlagen.
 
 2. Kapitel: Meldepflicht
 Art. 63
@@ -1399,13 +1316,11 @@ Erstellung und Änderung von Luftfahrthindernissen
 pflichtig, wenn das Objekt:
 a.
 
-in einer überbauten Zone eine Höhe oder einen lotrecht gemessenen
-Bodenabstand von 60 m und mehr erreicht;
+in einer überbauten Zone eine Höhe oder einen lotrecht gemessenen Bodenabstand von 60 m und mehr erreicht;
 
 b.
 
-in einem anderen Gebiet eine Höhe oder einen lotrecht gemessenen
-Bodenabstand von 25 m und mehr erreicht;
+in einem anderen Gebiet eine Höhe oder einen lotrecht gemessenen Bodenabstand von 25 m und mehr erreicht;
 
 c.
 
@@ -1419,13 +1334,13 @@ Bau und Änderung von Hochspannungsleitungen
 
 Bau- und Änderungsprojekte für Hochspannungsleitungen sind vom Eidgenössischen Starkstrominspektorat dem BAMF zuhanden des Bundesamtes zu melden.
 
-21
+20
 
 748.131.1
 
-Art. 65
+Infrastruktur
 
-Luftfahrt
+Art. 65
 
 Veräusserung oder Beseitigung von Luftfahrthindernissen
 
@@ -1446,8 +1361,7 @@ Prüfung und Entscheid
 gibt es im Einvernehmen mit dem BAMF der kantonalen Meldestelle bekannt:
 a.
 
-ob der Bau, die Anlage oder die Bepflanzung ein Hindernis darstellt und
-errichtet werden darf;
+ob der Bau, die Anlage oder die Bepflanzung ein Hindernis darstellt und errichtet werden darf;
 
 b.
 
@@ -1466,8 +1380,7 @@ Anpassung bestehender Anlagen
 
 1 Stellt sich nachträglich heraus, dass bestehende Bauten, Anlagen oder Bepflan-
 
-zungen ein Luftfahrthindernis darstellen, ordnet das Bundesamt die notwendigen
-Sicherheitsmassnahmen an.
+zungen ein Luftfahrthindernis darstellen, ordnet das Bundesamt die notwendigen Sicherheitsmassnahmen an.
 2 Muss eine Anlage ganz oder teilweise beseitigt werden, so kann das Departement
 
 das Enteignungsrecht ausüben oder dieses auf Dritte übertragen.
@@ -1483,17 +1396,19 @@ Unterhalt
 
 Der Eigentümer eines Luftfahrthindernisses ist für den einwandfreien Zustand der
 angeordneten Markierungen und das richtige Funktionieren der installierten Befeuerungen verantwortlich.
+
+21
+
+748.131.1
+
 Art. 70
+
+Luftfahrt
 
 Kosten
 
 Markierungs-, Befeuerungs- und Unterhaltskosten sowie Kosten für den Abbruch
 stillgelegter Anlagen gehen zu Lasten des Eigentümers.
-22
-
-748.131.1
-
-Infrastruktur
 
 4. Kapitel: Sicherheitszonen
 Art. 71
@@ -1541,8 +1456,7 @@ eines Flugweges vom Bundesamt.
 
 2 Von der Auflage an darf ohne Bewilligung des Auflegers keine Verfügung über ein
 
-belastetes Grundstück mehr getroffen werden, welche dem Sicherheitszonenplan
-widerspricht.
+belastetes Grundstück mehr getroffen werden, welche dem Sicherheitszonenplan widerspricht.
 3 Werden Einsprachen erhoben, sind Einigungsverhandlungen zu führen. Ist keine
 
 Einigung möglich, entscheidet das Departement.
@@ -1553,23 +1467,23 @@ legten Sicherheitszonenpläne.
 
 kantonalen Publikationsorganen verbindlich.
 
-23
+22
 
 748.131.1
 
-Luftfahrt
+Infrastruktur
 
 6. Titel: Schlussbestimmungen
 Art. 74
 
 Änderung bisherigen Rechts
 
-Die Verordnung vom 19. Oktober 198821 über die Umweltverträglichkeitsprüfung
+Die Verordnung vom 19. Oktober 198828 über die Umweltverträglichkeitsprüfung
 (UVPV) wird wie folgt geändert:
 Anhang
 Nr. 14.1, 14.2 und 14.3
 ...
-Art. 74a22
+Art. 74a29
 
 Übergangsbestimmung
 
@@ -1586,10 +1500,23 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1995 in Kraft.
 
-21
-22
+Schlussbestimmung der Änderung vom 12. April 200030
+Starts zu gewerbsmässigen Flügen nach Artikel 39a Absatz 1 Buchstabe a Ziffer 1
+sind bis am 31. März 2002 auch mit Flugzeugen zulässig, deren Emissionen den
+Lärmindex 98 übersteigen.
 
-24
+28
+29
+30
 
 SR 814.011. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 Eingefügt durch Ziff. II 6 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
+AS 2000 1388
+
+23
+
+748.131.1
+
+24
+
+Luftfahrt
