@@ -1,0 +1,62 @@
+---
+jurisdiction: "FR"
+number: "111.21"
+title: "Beschluss betreffend die Verwendung der statistischen Angaben über den Bevölkerungsbestand"
+lang: "fr"
+version: "1996-07-01"
+source: "https://www.lexfind.ch/tolv/24677/fr"
+lexfind: "https://www.lexfind.ch/fe/de/tol/5515"
+format: "pdf"
+---
+
+111.21
+Arrêté
+du 2 novembre 1981
+
+concernant l’utilisation des données statistiques relatives à
+l’effectif de la population
+
+Le Conseil d’Etat du canton de Fribourg
+Considérant :
+Le droit cantonal fait un usage fréquent du critère de la population. Il a été
+édicté à une époque où seul le chiffre de la population résidante, établi
+chaque décennie, était connu.
+Or, depuis cette année, deux données statistiques sont disponibles : l’une
+relative à la population résidante et l’autre à la population dite «légale». En
+outre, celle-ci sera adaptée annuellement.
+Les textes légaux et réglementaires doivent être adaptés à cette situation
+nouvelle. Des motifs de logique et d’équité postulent que leurs
+modifications interviennent simultanément.
+Dans l’intervalle, il y a lieu de maintenir comme critère celui qui était pris
+en considération par les textes : le chiffre de la population selon le
+recensement fédéral décennal.
+La grande majorité des décisions utilisant le critère de la population
+concerne des relations financières. Celles-ci sont le plus souvent annuelles,
+semestrielles ou trimestrielles. En outre, elles sont étroitement liées à la
+classification des communes.
+Dans ces circonstances, il se justifie d’ordonner que l’application des
+données statistiques nouvelles prendra effet au premier janvier 1982. Dans
+les quelques cas où la période déterminante aura commencé à courir avant
+cette date, le calcul devra se faire en proportion du temps.
+Sur la proposition de la Direction de l’intérieur, de l’industrie, du
+commerce et de l’artisanat et de celle de la justice, des communes et des
+paroisses,
+
+Arrête :
+1
+
+111.21
+Art. 1
+Sauf disposition contraire, les résultats généraux définitifs du recensement
+fédéral de la population en 1980 sont déterminants lorsque le droit
+cantonal se réfère au critère de la population.
+Art. 2
+L’article 2 de l’arrêté du 1er juin 1971 indiquant les résultats généraux,
+pour le canton de Fribourg, du recensement fédéral de la population du 1er
+décembre 1970 est abrogé.
+Art. 3
+1 Le présent arrêté entre en vigueur le 1er janvier 1982.
+2 Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et
+imprimé en livrets.
+
+2
