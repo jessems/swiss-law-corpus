@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Ordonnance du 20 septembre 1999 sur l'allégement douanier selon l'emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OAD"
 lang: "fr"
-version: "2003-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20031101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20031101-fr-pdf-a.pdf"
+version: "2003-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20031201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20031201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’allégement douanier selon l’emploi
 631.146.31
 
 (Ordonnance sur les allégements douaniers, OADou1)
-du 20 septembre 1999 (Etat le 11 novembre 2003)
+du 20 septembre 1999 (Etat le 16 décembre 2003)
 
 Le Département fédéral des finances,
 vu l’arrêté du Conseil fédéral du 21 juillet 1942
@@ -218,8 +218,8 @@ du 30 sept. 2002 (RO 2002 3173), du 30 oct. 2002 (RO 2002 3479), du 31 déc. 200
 (RO 2003 135), du 28 fév. 2003 (RO 2003 467), du 9 mai 2003 (RO 2003 1194),
 du 30 mai 2003 (RO 2003 1559), du 5 juin 2003 (RO 2003 1636), du 30 juin 2003
 (RO 2003 2178), du 29 juillet 2003 (RO 2003 2573), du 31 juillet 2003 (RO 2003 2674),
-du 27 août 2003 (RO 2003 3241), du 29 août 2003 (RO 2003 3367), 26 sept. 2003
-RO 2003 3519) et du 31 oct. 2003 (RO 2003 3979).
+du 27 août 2003 (RO 2003 3241), du 29 août 2003 (RO 2003 3367), du 26 sept. 2003
+RO 2003 3519), du 31 oct. 2003 (RO 2003 3979) et du 28 nov. 2003 (RO 2003 4343).
 
 3
 
@@ -631,28 +631,18 @@ Gruaux, semoules et agglomérés sous
 forme de pellets, de céréales
 – gruaux et semoules
 11 19 – – fin finot de blé dur
-11 19
-11 99
-13 90
-13 90
-19 19
-19 19
-19 29
-19 29
-19 39
-19 39
-19 99
-19 99
-20 19
-20 29
-20 99
-20 99
-
-1104.
-
-12 90
-
-19 29
+11 19 – – semoule de blé dur
+11 99 – – autres
+13 90 – – de maïs
+13 90 – – de maïs
+19 19 – – de seigle, de méteil ou de triticale
+19 19 – – de seigle, de méteil ou de triticale
+19 29 – – d’avoine
+19 29 – – d’avoine
+19 39 – – de riz
+19 39 – – de riz
+– d’autres céréales
+19 99 – – – d’autres céréales
 
 Emploi
 
@@ -666,54 +656,49 @@ pour usages techniques
 
 pour la fabrication de
 pâtes
-– – semoule de blé dur
 pour usages techniques
-– – autres
 pour usages techniques
-– – de maïs
 pour l’alimentation
 humaine sans résidus
 pour l’affouragement
-– – de maïs
 pour la fabrication
 d’alcool ou pour usages
 techniques
-– – de seigle, de méteil ou de triticale pour l’alimentation
-humaine sans résidus
-pour l’affouragement
-– – de seigle, de méteil ou de triticale pour usages techniques
-– – d’avoine
 pour l’alimentation
 humaine sans résidus
 pour l’affouragement
-– – d’avoine
 pour usages techniques
-– – de riz
 pour l’alimentation
 humaine sans résidus
 pour l’affouragement
-– – de riz
 pour usages techniques
-– d’autres céréales
-– – – d’autres céréales
 pour l’alimentation
 humaine sans résidus
 pour l’affouragement
-– – – d’autres céréales
 pour usages techniques
+
+48.—
+
+pour l’alimentation
+humaine sans résidus
+pour l’affouragement
+pour usages techniques
+
+10.—
+
+19 99 – – – d’autres céréales
 – agglomérés sous forme de pellets
-– – de froment (blé)
+20 19 – – de froment (blé)
 pour usages techniques
 – – d’autres céréales
-– – – de seigle, de méteil ou de
-pour usages techniques
-triticale
-– – – d’autres céréales
+20 29 – – – de seigle, de méteil ou de triticale pour usages techniques
+20 99 – – – d’autres céréales
 pour l’alimentation
 humaine sans résidus
 pour l’affouragement
-– – – von anderem Getreide
+20 99 – – – von anderem Getreide
 pour usages techniques
+1104.
 Grains de céréales autrement travaillés
 (mondés, aplatis, en flocons, perlés,
 tranchés ou concassés, par exemple),
@@ -721,17 +706,16 @@ tranchés ou concassés, par exemple),
 de céréales, entiers, aplatis, en flocons ou
 moulus
 – grains aplatis ou en flocons
-– – d’avoine
+12 90 – – d’avoine
 pour l’alimentation
 humaine sans résidus
 pour l’affouragement
 – – d’autres céréales
-– – d’orge
+19 29 – – d’orge
 pour l’alimentation
 humaine sans résidus
 pour l’affouragement
 
-48.—
 4.50
 40.—
 4.50
@@ -742,7 +726,7 @@ pour l’affouragement
 10.—
 4.50
 4.50
-10.—
+
 10.—
 40.—
 40.—
@@ -764,6 +748,50 @@ Bases de la perception des droits
 Désignation de la marchandise
 
 19 99 – – – d’autres céréales
+19 99 – – – flocons d’autres céréales
+– autres grains travaillés (mondés,
+perlés, tranchés ou concassés,
+par exemple)
+22 20 – – d’avoine
+22 20 – – d’avoine
+
+22 20 – – avoine de mouture, décortiquée,
+contenant environ 10 % de grains
+non décortiqués
+23 90 – – de maïs
+23 90 – – gruaux de maïs, c.-à-d. grains de
+maïs grossièrement cassés
+(concassés) dégermés et mondés
+23 90 – – grains de maïs concassés
+– – d’autres céréales
+29 19 – – – épeautre dépaillé (perlé)
+29 19 – – – de froment (blé), de seigle, de
+méteil ou de triticale, mondé ou
+perlés
+29 22 – – – de millet
+
+29 22 – – – de millet
+29 32 – – d’orge
+
+29 32 – – d’orge
+29 99 – – – d’autres céréales
+29 99 – – – d’autres céréales
+30 89 – germes de céréales, entiers, aplatis,
+en flocons ou moulus
+30 89 – germes de blé
+
+8
+
+Emploi
+
+Taux du droit
+Fr. par 100 kg
+brut
+
+pour l’alimentation
+humaine sans résidus
+pour l’affouragement
+pour usages techniques
 
 10.—
 
@@ -792,87 +820,36 @@ pour usages techniques
 
 pour l’alimentation
 humaine
-– – – de froment (blé), de seigle, de pour usages techniques
-méteil ou de triticale,
-mondé ou
-perlés
-– – – de millet
-pour la fabrication de
-denrées alimentaires
-avec résidus pour
-l’affouragement
-– – – de millet
-pour l’alimentation
-humaine sans résidus
-pour l’affouragement
-– – d’orge
-pour la fabrication de
-denrées alimentaires
-avec résidus pour
-l’affouragement
-– – d’orge
-pour l’alimentation
-humaine sans résidus
-pour l’affouragement
-– – – d’autres céréales
-pour l’alimentation
-humaine sans résidus
-pour l’affouragement
-– – – d’autres céréales
 pour usages techniques
-– germes de céréales, entiers, aplatis,
-pour l’alimentation
-en flocons ou moulus
-humaine, mais pas pour
-dégraissage partiel
 
 110.—
 
-22 20 – – d’avoine
-
-22 20 – – avoine de mouture, décortiquée,
-contenant environ 10 % de
-grains
-non décortiqués
-23 90 – – de maïs
-23 90 – – gruaux de maïs, c.-à-d. grains de
-maïs grossièrement cassés
-(concassés) dégermés et
-mondés
-23 90 – – grains de maïs concassés
-– – d’autres céréales
-29 19 – – – épeautre dépaillé (perlé)
-
-29 22
-
-29 22
-29 32
-
-29 32
-29 99
-29 99
-30 89
-
-8
-
-Taux du droit
-Fr. par 100 kg
-brut
-
+pour la fabrication de
+denrées alimentaires
+avec résidus pour
+l’affouragement
+pour l’alimentation
+humaine sans résidus
+pour l’affouragement
+pour la fabrication de
+denrées alimentaires
+avec résidus pour
+l’affouragement
+pour l’alimentation
+humaine sans résidus
+pour l’affouragement
 pour l’alimentation
 humaine sans résidus
 pour l’affouragement
 pour usages techniques
+pour l’alimentation
+humaine, mais pas pour
+dégraissage partiel
+pour dégraissage partiel
+pour l’alimentation
+humaine
 
-19 99 – – – flocons d’autres céréales
-– autres grains travaillés (mondés,
-perlés, tranchés ou concassés,
-par exemple)
-22 20 – – d’avoine
-
-29 19
-
-Emploi
+4.00
 
 10.—
 
@@ -885,15 +862,14 @@ Emploi
 
 40.—
 
-4.00
-
 10.—
-16.20
+14.40
 
 10.—
 10.—
 10.—
 26.13
+28.80
 
 631.146.31
 
@@ -903,7 +879,6 @@ No du tarif
 
 Désignation de la marchandise
 
-30 89 – germes de blé
 30 89 – germes de blé, entiers, aplatis,
 en flocons ou moulus
 1107.
@@ -952,12 +927,9 @@ Taux du droit
 Fr. par 100 kg
 brut
 
-pour dégraissage partiel
-pour l’alimentation
-humaine
 pour usages techniques
 
-28.80
+10.—
 
 pour l’alimentation
 humaine sans résidus
@@ -1000,8 +972,6 @@ pour l’extraction d’huile
 et la fabrication de
 produits du numéro de
 tarif 2103.9000
-
-10.—
 
 10.—
 
@@ -1378,11 +1348,8 @@ No du tarif
 
 Désignation de la marchandise
 
-19 98 –
+19 98 – semi-raffinées
 29 98
-
-semi-raffinées
-
 *29 18 Fractions de l’huile de babassu, non
 *29 19 chimiquement modifiées, ayant un point
 de fusion situé au-dessus de celui de
@@ -1469,7 +1436,7 @@ Désignation de la marchandise
 
 Emploi
 
-–
+– semi-raffinées
 
 pour la fabrication de
 graisses et d’huiles
@@ -1494,8 +1461,6 @@ brut
 90 18
 90 28
 90 98
-
-semi-raffinées
 
 1516.
 
@@ -2105,6 +2070,8 @@ No du tarif
 5402.
 5402.
 
+5402.
+
 Désignation de la marchandise
 
 Batiste, calicot, cambric, mousseline,
@@ -2179,11 +2146,17 @@ pour le retordage ou le
 titrant de 180 à 370 dtex
 tissage
 
+Cordura, fils texturés de polyamide,
+
+pour le retordage ou le
+
 40.—
 10.—
 
 8.—
 55.—
+
+40.—
 
 19
 
@@ -2195,11 +2168,7 @@ Bases de la perception des droits
 
 Désignation de la marchandise
 
-5402.
-
-Cordura, fils texturés de polyamide,
 32 00 titrant de 560 dtex
-5402.
 Fils de filaments de polyamide, texturés
 32 00 et retors ou câblés
 5402.
@@ -2213,6 +2182,8 @@ Monofilaments (élastomères) en polyuré10 00 thane, écrus, blanchis ou matés
 Monofilaments synthétiques, d’une
 longueur maximale de 1,5 m, même en
 bottes ou mélangés à d’autres fibres
+5402.
+
 5407.
 
 Tissus de fils de filaments synthétiques,
@@ -2252,23 +2223,25 @@ Tissus de fibres synthétiques disconti11 00 nues, écrus, blanchis ou teints
 99 10
 Tissus de fibres synthétiques discontinues, écrus, blanchis ou teints, d’un
 poids par m2
+5513.
+– n’excédant pas 170 g
+11 00/
 
 20
 
 Emploi
 
-Taux du droit
-Fr. par 100 kg
-brut
-
-pour le retordage ou le
 tissage
 pour la fabrication de
 tapis
 pour le guipage
 
-40.—
+Taux du droit
+Fr. par 100 kg
+brut
+
 70.—
+10.—
 
 pour le guipage
 
@@ -2281,8 +2254,6 @@ plumeaux
 broderie industrielle
 
 30.—
-
-10.—
 
 100.—
 
@@ -2300,6 +2271,7 @@ broderie industrielle
 50.—
 
 broderie industrielle
+50.—
 
 631.146.31
 
@@ -2309,26 +2281,21 @@ No du tarif
 
 Désignation de la marchandise
 
-5513.
+Emploi
 
-– n’excédant pas 170 g
+Taux du droit
+Fr. par 100 kg
+brut
 
-50.—
-
-–
-
-50.—
-
+29 00
 5514.
 
-11 00/
-29 00
 11 00/
 29 00
 
 5515.
 
-supérieur à 170 g
+– supérieur à 170 g
 
 Autres tissus de fibres synthétiques
 11 10 discontinues, écrus, blanchis ou teints
@@ -2365,6 +2332,7 @@ Bonneterie de jute, imprégnée de caout91 00 chouc naturel par immersion, en pi
 6309.
 
 6403.
+7019.
 
 10 00
 10 00
@@ -2372,13 +2340,9 @@ Bonneterie de jute, imprégnée de caout91 00 chouc naturel par immersion, en pi
 00 00
 
 19 00
+90 90
 
-Emploi
-
-Taux du droit
-Fr. par 100 kg
-brut
-
+50.—
 broderie industrielle
 
 50.—
@@ -2412,6 +2376,8 @@ Souliers
 pour la fabrication de
 patins à glace ou à
 roulettes
+Sacs-filtres en nontissé de polyester avec pour la fabrication de
+couches intermédiaires en fibres de verre filtres
 
 38.—
 5. —
@@ -2420,6 +2386,7 @@ roulettes
 —.03
 
 48.—
+27.—
 
 21
 
@@ -2427,15 +2394,12 @@ roulettes
 
 No du tarif
 
-7019.
+7204.
 
 Bases de la perception des droits
 
 Désignation de la marchandise
 
-Sacs-filtres en nontissé de polyester avec
-90 90 couches intermédiaires en fibres de verre
-7204.
 Véhicules automobiles, usagés, en fer
 49 00 ou en acier
 7225.
@@ -2456,26 +2420,25 @@ Fils en aluminium
 
 Emploi
 
-pour la fabrication de
-filtres
+Taux du droit
+Fr. par 100 kg
+brut
+
 pour découpage au
 shredder
 construction de parties
 électriques de machines
 et d’appareils
 
+exempt
+
 pour matriçage, laminage ou étirage
 pour l’étirage et pour
 la mise en oeuvre
 industrielle
 
-Taux du droit
-Fr. par 100 kg
-brut
+10.—
 
-27.—
-exempt
 —.20
 
-10.—
 —.60
