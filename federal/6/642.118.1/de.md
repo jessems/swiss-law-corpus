@@ -4,8 +4,8 @@ sr: "642.118.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1363_1363_1363"
 title: "Verordnung des EFD vom 10. Februar 1993 über den Abzug der Berufskosten unselbstständig Erwerbstätiger bei der direkten Bundessteuer (Berufskostenverordnung)"
 lang: "de"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1363_1363_1363/20030101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1363_1363_1363-20030101-de-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1363_1363_1363/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1363_1363_1363-20040101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ bei der direkten Bundessteuer
 
 642.118.1
 
-vom 10. Februar 1993 (Stand am 6. August 2002)
+vom 10. Februar 1993 (Stand am 16. September 2003)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf Artikel 26 des Bundesgesetzes vom 14. Dezember 19901
@@ -24,7 +24,6 @@ gestützt auf Artikel 26 des Bundesgesetzes vom 14. Dezember 19901
 sowie Artikel 1 Buchstabe a der Verordnung vom 18. Dezember 19912
 über Kompetenzzuweisungen bei der direkten Bundessteuer an das Finanzdepartement,
 verordnet:
-
 Art. 1
 
 Grundsatz
@@ -61,7 +60,6 @@ SR 642.118
 1
 
 642.118.1
-
 Art. 4
 
 Steuern
@@ -85,6 +83,7 @@ Benützung privater Fahrzeuge sind als notwendige Kosten die Auslagen
 abziehbar, die bei Benützung der öffentlichen Verkehrsmittel anfallen würden.
 
 3 Steht kein öffentliches Verkehrsmittel zur Verfügung oder ist dessen Benützung
+
 objektiv nicht zumutbar, so können die Kosten des privaten Fahrzeugs gemäss den
 Pauschalen nach Artikel 3 abgezogen werden. Der Nachweis höherer berufsnotwendiger Kosten bleibt vorbehalten (Art. 4).
 4 Die Steuerbehörde kann eine Abstufung der Fahrkostenpauschalen nach Artikel 3
@@ -119,21 +118,21 @@ Abzug ist mangels Mehrkosten zulässig, wenn der Arbeitgeber bei der
 Bewertung von Naturalbezügen die von den Steuerbehörden festgelegten Ansätze
 unterschreitet oder wenn sich der Steuerpflichtige zu Preisen verpflegen kann, die
 unter diesen Bewertungsansätzen liegen.
-4 Der
 
-Schichtarbeit ist die gestaffelte (unregelmässige) Arbeitszeit gleichgestellt,
+4 Der Schichtarbeit ist die gestaffelte (unregelmässige) Arbeitszeit gleichgestellt,
 sofern beide Hauptmahlzeiten nicht zur üblichen Zeit zu Hause eingenommen werden können.
 5 Die Anzahl Tage mit Schicht- oder Nachtarbeit ist vom Arbeitgeber im Lohnausweis anzugeben.
-6 Der Pauschalabzug nach Absatz 1 oder 2 kann nicht gleichzeitig mit jenem nach
-Artikel 9 Absatz 2 beansprucht werden.
 
 2
 
 Abzug von Berufskosten der unselbständigen Erwerbstätigkeit
 
-Art. 7
-
 642.118.1
+
+6 Der Pauschalabzug nach Absatz 1 oder 2 kann nicht gleichzeitig mit jenem nach
+
+Artikel 9 Absatz 2 beansprucht werden.
+Art. 7
 
 Übrige Berufskosten
 
@@ -143,8 +142,9 @@ lagen für Berufswerkzeuge (inkl. EDV-Hard- und -Software), Fachliteratur, priva
 Arbeitszimmer, Berufskleider, besonderen Schuh- und Kleiderverschleiss, Schwerarbeit usw. als Pauschale nach Artikel 3 abgezogen werden. Vorbehalten bleiben der
 Nachweis höherer Kosten (Art. 4) sowie der Abzug der Weiterbildungs- und
 Umschulungskosten (Art. 8).
-2 Der Pauschalabzug ist angemessen zu kürzen, wenn die unselbständige Erwerbstätigkeit bloss während eines Teils des Jahres oder als Teilzeitarbeit ausgeübt wird.
+2 Der Pauschalabzug ist angemessen zu kürzen, wenn die unselbständige Erwerbs-
 
+tätigkeit bloss während eines Teils des Jahres oder als Teilzeitarbeit ausgeübt wird.
 Art. 8
 
 Weiterbildungs- und Umschulungskosten
@@ -174,7 +174,13 @@ Gelegentlicher Nebenerwerb
 
 Für die mit gelegentlicher Nebenerwerbstätigkeit verbundenen Berufskosten ist ein
 Pauschalabzug nach Artikel 3 zulässig. Der Nachweis höherer Kosten bleibt vorbehalten (Art. 4).
+
+3
+
+642.118.1
 Art. 11
+
+Steuern
 
 Schlussbestimmungen
 
@@ -185,60 +191,31 @@ den Abzug von Berufsauslagen bei der direkten Bundessteuer wird aufgehoben.
 
 3
 
-[AS 1992 1166]
+4
 
-3
+[AS 1992 1166]
 
 642.118.1
 
-Steuern
+Abzug von Berufskosten der unselbständigen Erwerbstätigkeit
 
 Anhang4
 (Art. 3)
-Die Pauschalansätze nach Artikel 3 betragen:
-Pauschalabzug für
-
-Fahrkosten privater Fahrzeuge (Art. 5 Abs. 3)
-– Fahrräder, Motorfahrräder, Kleinmotorräder5 im Jahr
+Die Pauschalansätze nach Artikel 3 betragen für das Bemessungsjahr 2004:
+Fahrkosten privater Fahrzeuge
+(Art. 5 Abs. 3)
+– Fahrräder,
+Motorfahrräder,
+im Jahr
+Kleinmotorräder5
 – Motorräder6
 pro Fahrkilometer7
 – Autos
 pro Fahrkilometer8
-
-Bemessungsjahr
-2001
-Fr.
-
-2002
-Fr.
-
-2003
-Fr.
-
-700.—
-–.40
-–.65
-
-700.—
-–.40
-–.65
-
-700.—
-–.40
-–.65
-
-14.—
-3000.—
-
-14.—
-3000.—
-
-14.—
-3000.—
-
 Mehrkosten für Verpflegung
-a. Bei auswärtiger Verpflegung bzw. Schicht- oder
-Nachtarbeit (Art. 6 Abs. 1 und 2)
+a. Bei auswärtiger Verpflegung
+bzw. Schicht- oder Nachtarbeit
+(Art. 6 Abs. 1 und 2)
 – Voller Abzug
 pro Hauptmahlzeit
 bzw. Tag
@@ -252,62 +229,35 @@ b. Bei auswärtigem Wochenaufenthalt
 – Voller Abzug
 im Tag
 im Jahr
-9
-– Gekürzter Abzug
 im Tag
+– Gekürzter Abzug9
 im Jahr
 
+Fr.
+
+700.—
+–.40
+–.65
+
+14.—
+3000.—
 7.—
 1500.—
-
-7.—
-1500.—
-
-7.—
-1500.—
-
 28.—
 6000.—
 21.—
 4500.—
 
-28.—
-6000.—
-21.—
-4500.—
-
-28.—
-6000.—
-21.—
-4500.—
-
-Übrige Berufskosten (Art. 7 Abs. 1)
+Übrige Berufskosten
+(Art. 7 Abs. 1)
 3 % des Nettolohns,
 mindestens im Jahr
 höchstens im Jahr
-
-1900.—
-3800.—
-
-1900.—
-3800.—
-
-1900.—
-3800.—
-
-Gelegentlicher Nebenerwerb (Art. 10)
+Gelegentlicher Nebenerwerb
+(Art. 10)
 20 % der Nettoeinkünfte,
 mindestens im Jahr
 höchstens im Jahr
-
-700.—
-2200.—
-
-700.—
-2200.—
-
-700.—
-2200.—
 
 4
 
@@ -316,18 +266,33 @@ höchstens im Jahr
 7
 
 8
+
 9
 
-4
+1900.—
+3800.—
+
+700.—
+2200.—
 
 Eingefügt durch Ziff. I der V des EFD vom 29. Juni 1994 (AS 1994 1673). Fassung
-gemäss Ziff. I der V des EFD vom 26. Juni 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 2474).
+gemäss Ziff. I der V des EFD vom 21. Aug. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 3309).
 Hubraum bis 50 cm3, Kontrollschild mit gelbem Grund.
 Hubraum über 50 cm3, Kontrollschild mit weissem Grund.
-Vorbehalten bleibt Artikel 5 Absatz 4 (Abstufung im Verhältnis zur Fahrleistung,
+Vorbehalten bleibt Art. 5 Abs. 4 (Abstufung im Verhältnis zur Fahrleistung,
 Beschränkung für Hin- und Rückfahrt über Mittag auf den vollen Abzug für auswärtige
 Verpflegung).
-Siehe Fussnote 7.
-Der gekürzte Abzug ist anzuwenden, wenn gemäss Artikel 6 Absatz 2 für eine der beiden
+Vorbehalten bleibt Art. 5 Abs. 4 (Abstufung im Verhältnis zur Fahrleistung,
+Beschränkung für Hin- und Rückfahrt über Mittag auf den vollen Abzug für auswärtige
+Verpflegung).
+Der gekürzte Abzug ist anzuwenden, wenn gemäss Art. 6 Abs. 2 für eine der beiden
 täglichen Hauptmahlzeiten nur ein halber Abzug zulässig ist.
+
+5
+
+642.118.1
+
+6
+
+Steuern
