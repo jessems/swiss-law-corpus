@@ -1,0 +1,220 @@
+---
+jurisdiction: "GE"
+number: "J 7 15.01"
+title: "Règlement d'application de la loi sur les prestations cantonales complémentaires à l'assurance-vieillesse et survivants et à l'assurance-invalidité"
+lang: "fr"
+version: "2005-01-01"
+source: "https://www.lexfind.ch/tolv/170016/fr"
+lexfind: "https://www.lexfind.ch/fe/de/tol/30902"
+format: "pdf"
+---
+
+Règlement d'application de la loi sur les
+prestations cantonales complémentaires à
+l'assurance-vieillesse et survivants et à
+l'assurance-invalidité
+
+J 7 15.01
+
+Tableau historique
+du 25 juin 1999
+(Entrée en vigueur : 1 er janvier 1999)
+
+Le CONSEIL D'ETAT de la République et canton de Genève,
+vu l'article 3, alinéa 3, de la loi sur les prestations cantonales complémentaires à l'assurance-vieillesse et survivants et à l'assurance-invalidité, du 25 octobre 1968; (2)
+vu l'ordonnance 03 concernant les adaptations dans le régime des prestations complémentaires à l'AVS/AI arrêtée par le Conseil fédéral, (2)
+arrête :
+
+Chapitre I Conditions pour bénéficier des prestations
+Art. 1 Résidence et placement
+1 Le bénéficiaire qui séjourne hors du canton plus de 3 mois au total par année perd son droit aux prestations à moins qu'il ne s'agisse d'une hospitalisation ou d'un placement dans un
+home ou dans un établissement médico-social pour personnes âgées ou invalides.
+2 Sont notamment considérées comme autorités compétentes pour le placement de l'intéressé hors canton : les Hôpitaux universitaires de Genève, le tuteur général, le service de
+protection de la jeunesse, Pro Infirmis.
+3 Exceptionnellement, des prestations peuvent être versées à un orphelin ou un invalide placé hors du canton par ses propres parents ou représentants légaux. L'opportunité du
+placement peut être soumise à l'appréciation a posteriori des autorités mentionnées à l'alinéa 2. Les prestations sont calculées de façon à ne pas assurer au bénéficiaire une situation
+économique réelle plus aisée que s'il avait été placé dans le canton.
+Art. 2 Durée de domicile et de séjour
+1 La durée de domicile de l'intéressé est comptée à dater du premier jour du mois où il a déposé des papiers à l'office cantonal de la population, à moins qu'il ne puisse faire la preuve
+qu'il avait constitué son domicile dans le canton à une date antérieure.
+2 Pour la computation de la durée de séjour des Suisses et des étrangers, il n'est pas tenu compte, lors de la demande de prestations, d'interruptions de moins de 3 mois. Si le délai est
+interrompu par un séjour de plus de 3 mois hors du canton, le délai recommence à courir à partir de la nouvelle entrée à Genève. Si, pour des cas de force majeure, le séjour est
+prolongé, le délai de carence n'est pas considéré comme interrompu, dans la mesure où l'intéressé conserve le centre de tous ses intérêts à Genève.
+3 Si lors de son départ, le Suisse ou l'étranger reçoit déjà une prestation, son droit à celle-ci reprend dès le retour, pour autant qu'il ne se soit pas écoulé plus d'une année depuis le
+départ. Dans le cas contraire, le délai de carence recommence à courir.
+
+Chapitre II Règles pour le calcul des prestations
+Art. 3 Montants
+1 Le revenu minimum cantonal d'aide sociale garanti, dès le 1 er janvier 2005, s'élève à :
+a) 23 477 F, s'il s'agit d'une personne célibataire, veuve, divorcée, séparée de corps ou de fait;
+b) 35 216 F, s'il s'agit d'un couple, dont l'un des conjoints a atteint l'âge de la retraite;
+c) 11 739 F, s'il s'agit d'un orphelin;
+d) 23 477 F, s'il s'agit d'un invalide dont le taux d'invalidité est inférieur à 70%;
+e) 26 999 F, s'il s'agit d'un invalide dont le taux d'invalidité est de 70% ou plus;
+f) 35 216 F, s'il s'agit d'un invalide dont le taux d'invalidité est inférieur à 70% et dont le conjoint est, soit une personne valide, soit une personne invalide dont le taux d'invalidité
+est inférieur à 70%;
+g) 38 738 F, s'il s'agit d'un invalide dont le taux d'invalidité est de 70% ou plus et dont le conjoint est, soit une personne valide, soit une personne invalide dont le taux d'invalidité
+est inférieur à 70%;
+h) 41 085 F, s'il s'agit d'un invalide dont le taux d'invalidité est de 70% ou plus et dont le conjoint est un invalide dont le taux d'invalidité est de 70% ou plus;
+i) 11 739 F, pour le 1 er et 2 e enfant à charge;
+j) 7 747 F, pour le 3 e et 4 e enfant ou orphelin;
+k) 3 874 F, à partir du 5 e enfant ou orphelin et pour les suivants. (4)
+2 Lorsque le bénéficiaire d'une prestation d'invalidité atteint l'âge de la retraite, son revenu minimum cantonal d'aide sociale est calculé avec les montants prévus pour la couverture
+des besoins vitaux des invalides. S'il est marié, le montant prévu pour la couverture des besoins vitaux du couple correspond aux montants prévus sous lettres g ou h, mentionnés cidessus.
+3 Le forfait pour dépenses personnelles, prévu par l'article 6, alinéa 2, lettre b, de la loi, s'élève à 3 600 F par an pour les personnes âgées et à 4 800 F par an pour les invalides. Son
+versement est suspendu lorsque le pensionnaire dispose d'un montant capitalisé supérieur à 1 200 F.
+Art. 4 Dépense pour loyer
+1 La dépense maximale reconnue par année pour le loyer, au sens de l'article 6, alinéa 1, lettre a, de la loi, s'élève à 13 200 F pour les personnes seules et à 15 000 F pour les couples
+et les personnes qui ont des enfants ayant ou donnant droit à une rente.(1)
+2 Si la location d'un appartement permettant la circulation d'une chaise roulante est nécessaire, le montant maximum des frais de loyer est majoré de 3 600 F.
+Art. 5 Calcul de la fortune
+La vente d'une exploitation agricole est admise à sa valeur de rendement lorsque l'acheteur est un membre de la famille.
+
+Chapitre III Frais de maladie et d'invalidité
+Art. 6 (4) Définition des frais de maladie et d'invalidité
+1 Sont considérés comme frais de maladie et d'invalidité les frais reconnus au sens de la législation fédérale.
+2 Sont en outre reconnus :
+a) les frais de lunettes médicales, une fois par année, à concurrence de 150 F pour la monture et du coût effectif pour des verres simples et adéquats, sous déduction de la
+participation de la caisse-maladie;
+b) les frais de pédicure sur prescription médicale, une fois par mois au maximum, au tarif convenu entre l'office cantonal des personnes âgées (ci-après l'office) et l'association
+cantonale genevoise des pédicures-podologues.
+Art. 7 Lieu du traitement
+En règle générale, seuls sont admis les frais résultant d'achats effectués en Suisse et les frais de traitement administrés à Genève. Toutefois, des dérogations sont possibles :
+a) si les frais surviennent au lieu où l'intéressé est placé;
+b) si les mesures thérapeutiques appropriées ne peuvent être appliquées à Genève, les séjours de convalescence et les cures balnéaires à l'étranger n'étant cependant jamais
+pris en considération;
+c) en cas de séjour à l'étranger, s'il est patent que les frais de rapatriement auraient augmenté considérablement la dépense totale;
+d) en cas de force majeure, notamment si l'intéressé est intransportable.
+
+Chapitre IIIA(4) Autres avantages sociaux
+Art. 7A (4) Participation financière et modalités pour la remise des abonnements annuels UNIRESO des TPG
+1 La participation financière forfaitaire des bénéficiaires au coût de l'abonnement annuel UNIRESO des Transports publics genevois (ci-après : TPG), valable sur le territoire du canton,
+est de 60 F par année et par abonnement.
+2 L'office communique aux TPG, par voie électronique, la liste des personnes pouvant bénéficier de la remise d'un abonnement.
+3 Les TPG sont chargés de la remise des abonnements aux ayants droit, sur présentation du justificatif du paiement de la participation financière.
+4 Les TPG communiquent à l'office, par voie électronique, la liste des personnes ayant effectivement bénéficié de la remise d'un abonnement et le type d'abonnement délivré.
+
+Chapitre IV Procédure de demande, de versement et de restitution des prestations indues et demande de
+
+remise (3)
+Art. 8 Information
+1 L'office pratique une politique d'information à l'égard des ayants droit potentiels.
+2 Périodiquement et lors de modifications légales, il informe les bénéficiaires de leurs droits et de leurs devoirs, notamment en ce qui concerne l'incidence sur la prestation allouée des
+modifications légales et de tout fait nouveau.
+Art. 9 Demande
+1 La demande déposée au titre de la loi sur les prestations fédérales complémentaires à l'assurance-vieillesse et survivants et à l'assurance-invalidité, du 14 octobre 1965, tient lieu de
+demande pour les prestations complémentaires cantonales.
+2 L'ayant droit, son représentant légal, son conjoint, ses parents ou grands-parents, ses enfants ou petits enfants, ses frères et sœurs, ainsi que le tiers ou l'autorité au sens de l'article
+22 de la loi, sont compétents pour faire la demande. Ils doivent la signer.
+3 L'intéressé qui déclare à l'office un fait de nature à entraîner le versement de prestations de la loi qui est à la base du présent règlement est dispensé de présenter une nouvelle
+demande, s'il s'agit :
+a) d'un bénéficiaire de la loi sur les prestations complémentaires fédérales;
+b) d'une personne qui, au cours de l'année civile, a déposé une demande qui a fait l'objet d'un refus.
+4 Lorsque la remise de la formule officielle a été précédée d'une demande écrite, c'est la date de cette dernière qui est déterminante, pour autant que la formule officielle soit déposée
+dans les trois mois qui suivent.(3)
+Art. 10 Vérification et contrôle
+1 La demande de prestations peut être suivie d'une enquête. Au besoin, les renseignements sont demandés au représentant légal, à la famille, aux organismes et aux personnes
+susceptibles de les fournir.
+2 L'office peut en tout temps vérifier l'exactitude des renseignements concernant l'intéressé ou les personnes tenues à son égard à une obligation d'entretien en vertu du droit de la
+famille.
+Art. 11 Rejet de la demande
+L'office peut rejeter la demande lorsque les renseignements exigés par les dispositions légales et réglementaires ne sont pas fournis.
+Art. 12 Notification de la décision
+1 La décision de prestations mensuelles comporte tous les éléments de revenu et de fortune influençant le calcul de la prestation, ainsi que toutes les charges retenues pour le calcul.
+2 La décision de supplément de prestations pour frais de maladie mentionne les frais présentés et le montant qui est remboursé.
+3 Les décisions sont notifiées par écrit à l'intéressé ou à son représentant légal; sur demande, elles peuvent l'être au tiers ou à l'autorité, au sens de l'article 22, alinéa 2, de la loi, ainsi
+qu'à l'établissement où séjourne l'intéressé et qui s'occupe en permanence des affaires de ce dernier.
+Art. 13(1) Versement
+En principe, la prestation est versée sur un compte postal ou sur un compte en banque.
+Art. 14(3) Restitution des prestations indues
+1 L'office doit demander la restitution des prestations indûment touchées au bénéficiaire, à ses héritiers ou aux autres personnes mentionnées à l'article 2 de l'ordonnance fédérale sur
+la partie générale du droit des assurances sociales, du 11 septembre 2002, appliqué par analogie.
+2 Il fixe l'étendue de l'obligation de restituer par décision.
+3 Dans sa décision en restitution, l'office indique la possibilité d'une demande de remise.
+4 Lorsqu'il est manifeste que les conditions d'une remise sont réunies, l'office décide, dans sa décision, de renoncer à la restitution.
+Art. 15(3) Remise
+1 La restitution entière ou partielle des prestations allouées indûment, mais reçues de bonne foi, ne peut être exigée si l'intéressé se trouve dans une situation difficile.
+2 La demande de remise doit être présentée par écrit. Elle doit être motivée, accompagnée des pièces utiles et déposée au plus tard 30 jours à compter de l'entrée en force de la
+décision en restitution.
+3 La remise fait l'objet d'une décision.
+Art. 16(3) Situation difficile
+1 Est déterminant, pour apprécier s'il y a une situation difficile, le moment où la décision de restitution est exécutoire.
+2 Il y a une situation difficile lorsque les conditions de l'article 5 de l'ordonnance fédérale sur la partie générale du droit des assurances sociales, du 11 septembre 2002, appliqué par
+analogie, sont réalisées.
+3 Les autorités auxquelles les prestations ont été versées en vertu de l'article 20 de la loi fédérale sur la partie générale du droit des assurances sociales, du 6 octobre 2000 (ci-après :
+LPGA) ou des dispositions des lois spéciales ne peuvent invoquer le fait qu'elles seraient mises dans une situation difficile.
+
+Chapitre V(3) Voies de droit et assistance juridique gratuite
+Art. 17(3) Procédure d'opposition
+1 L'opposition peut être formée par écrit ou par oral, lors d'un entretien personnel à l'office.
+2 L'opposition écrite doit être signée par l'opposant ou par son représentant légal. En cas d'opposition orale, l'office consigne l'opposition dans un procès-verbal signé par l'opposant ou
+son représentant légal.
+3 Si l'opposition ne satisfait pas aux exigences de l'article 42, alinéa 2, de la loi, ou si elle n'est pas signée, l'office impartit un délai convenable pour réparer le vice, avec l'avertissement
+qu'à défaut, l'opposition ne sera pas recevable.
+Art. 18(3) Effet suspensif
+1 L'opposition a un effet suspensif, sauf dans les cas prévus par l'article 11 de l'ordonnance fédérale sur la partie générale du droit des assurances sociales, du 11 septembre 2002,
+appliqué par analogie.
+2 L'office peut, sur requête ou d'office, retirer l'effet suspensif ou rétablir l'effet suspensif retiré dans la décision. Une telle requête doit être traitée sans délai.
+Art. 19(3) Décision sur opposition
+1 L'office n'est pas lié par les conclusions de l'opposant. Il peut modifier la décision à l'avantage ou au détriment de l'opposant.
+2 Si l'office envisage de modifier la décision au détriment de l'opposant, il donne à celui-ci l'occasion de retirer son opposition.
+Art. 20(3) Assistance juridique gratuite
+1 L'assistance juridique gratuite mentionnée à l'article 43C, alinéa 1, de la loi est octroyée conformément aux prescriptions fédérales en matière de contentieux dans l'AVS, l'AI, les APG
+et les PC, appliquées par analogie.
+2 Elle ne peut être octroyée que si les conditions cumulatives suivantes sont réunies :
+a) la démarche ne paraît pas vouée à l'échec;
+b) la complexité de l'affaire l'exige;
+c) l'intéressé est dans le besoin.
+3 Le refus de l'assistance juridique gratuite fait l'objet d'une décision susceptible d'être attaquée par la voie du recours auprès du Tribunal cantonal des assurances sociales.
+
+Chapitre VI(3) Dispositions finales
+Art. 21(3) Clause abrogatoire
+1 Le règlement d'application de la loi sur les prestations cantonales complémentaires à l'assurance-vieillesse et survivants et à l'assurance-invalidité, du 23 décembre 1998, est abrogé.
+Modification du 22 décembre 2004
+
+2 Le règlement relatif à la remise d'abonnements des transports publics, du 5 janvier 1972, est abrogé. (4)
+Art. 22(3) Entrée en vigueur
+
+Le présent règlement entre en vigueur rétroactivement le 1 er janvier 1999.
+Art. 23(3) Disposition transitoire
+Le département de l'action sociale et de la santé est chargé de discuter avec les associations représentatives des bénéficiaires les modalités de versement rétroactif des prestations
+pour l'année 1999.
+
+RSG
+
+Intitulé
+
+Date d'adoption Entrée en vigueur
+
+J 7 15.01
+
+R d'application de la loi sur les prestations cantonales complémentaires à l'assurance-vieillesse et
+survivants et à l'assurance-invalidité
+
+25.06.1999
+
+01.01.1999
+
+15.12.2000
+18.12.2002
+20.09.2004
+
+01.01.2001
+01.01.2003
+01.10.2004
+
+22.12.2004
+
+01.01.2005
+
+Modifications :
+1. n.t. : 3/1, 4/1, 13
+2. n.t. : 1°-2°cons., 3/1; a. : 3°cons.
+3. n. : (d. : 15-17
+21-23) 15-20, (d. : chap. V
+n.t. : 9/4, 14, chap. IV
+4. n. : chap. IIIA, 7A, 21/2; n.t. : 3/1, 6
+
+chap. VI) chap. V;
+
+Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
