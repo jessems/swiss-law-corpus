@@ -1,0 +1,102 @@
+---
+jurisdiction: "FR"
+number: "551.78"
+title: "Beschluss über die Beteiligung des Staates an den Kosten der Krankenversicherung der mit Polizeigewalt ausgestatteten Beamten (Übergangsregelung)"
+lang: "de"
+version: "2003-01-01"
+source: "https://www.lexfind.ch/tolv/18241/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/4260"
+format: "pdf"
+---
+
+551.78
+Beschluss über die Beteiligung des Staates an den Kosten
+der Krankenversicherung der mit Polizeigewalt
+ausgestatteten Beamten (Übergangsregelung)
+vom 22.12.1995 (Fassung in Kraft getreten am 01.01.2003)
+
+Der Staatsrat des Kantons Freiburg
+gestützt auf das Bundesgesetz vom 18. März 1994 über die Krankenversicherung;
+gestützt auf das Ausführungsgesetz vom 24. November 1995 zum Bundesgesetz über die Krankenversicherung;
+gestützt auf den Artikel 51a des Gesetzes vom 15. November 1990 über die
+Kantonspolizei;
+auf Antrag der Justiz-, Polizei- und Militärdirektion im Einvernehmen mit
+der Direktion des Innern und der Landwirtschaft,
+
+beschliesst:
+Art. 1
+1
+Der Staat beteiligt sich an den Kosten der Krankenversicherung der mit
+Polizeigewalt ausgestatteten Beamten, die der Übergangsregelung nach Artikel 51a des Gesetzes über die Kantonspolizei unterstehen.
+2
+Zu diesem Zweck richtet er diesen Beamten eine Entschädigung aus, deren
+Betrag jenem der Grundprämie für die obligatorische Krankenversicherung
+entspricht.
+3
+Der Beamte beteiligt sich an der sich daraus für den Staat ergebenden Aus gabe mit einem Beitrag in der Höhe von 7 ‰ des massgebenden AHV-Lohnes.
+4
+Die vom Staat auszurichtende Entschädigung wird gekürzt oder fällt ganz
+weg, wenn und soweit der Beamte aufgrund der Gesetzgebung über die
+Krankenversicherung als Versicherter in wirtschaftlich bescheidenen Ver hältnissen eine Prämienverbilligung erhält.
+
+1
+
+551.78
+Art. 2
+1
+Die Sicherheits- und Justizdirektion wird beauftragt, in Zusammenarbeit
+mit dem Amt für Personal und Organisation und den anderen zuständigen
+Organen die Durchführung dieses Beschlusses näher zu regeln.
+Art. 3
+1
+Der Beschluss vom 20. Dezember 1994 über die Beteiligung des Staates
+an den Kosten der Krankenversicherung für die mit Polizeigewalt ausgestatteten Beamten (Übergangsregelung) (SGF 551.78) wird aufgehoben.
+Art. 4
+1
+Dieser Beschluss tritt am 1. Januar 1996 in Kraft.
+2
+Er wird im Amtsblatt veröffentlicht, in die Amtliche Gesetzessammlung
+aufgenommen und im Sonderdruck herausgegeben.
+
+2
+
+551.78
+Änderungstabelle – Nach Beschlussdatum
+Beschluss
+22.12.1995
+14.11.2002
+
+Berührtes Element
+Erlass
+Art. 2
+
+Änderungstyp
+Grunderlass
+geändert
+
+Inkrafttreten Quelle (ASF seit 2002)
+01.01.1996
+BL/AGS 1995 f 659 / d 657
+01.01.2003
+2002_120
+
+Änderungstabelle – Nach Artikel
+Berührtes Element
+Erlass
+Art. 2
+
+Änderungstyp
+Grunderlass
+geändert
+
+Beschluss
+22.12.1995
+14.11.2002
+
+3
+
+Inkrafttreten Quelle (ASF seit 2002)
+01.01.1996
+BL/AGS 1995 f 659 / d 657
+01.01.2003
+2002_120
