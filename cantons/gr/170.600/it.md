@@ -1,0 +1,93 @@
+---
+jurisdiction: "GR"
+number: "170.600"
+title: "Verordnung über die Unterschriftsberechtigung für Verfügungen und Beschwerdeentscheide in den Departementen und Ämtern"
+lang: "it"
+version: "1995-03-01"
+source: "https://www.lexfind.ch/tolv/49706/it"
+lexfind: "https://www.lexfind.ch/fe/de/tol/9393"
+format: "pdf"
+---
+
+170.600 Ordinanza sul diritto di firma per decisioni e decisioni su gravame nei Dipartimenti e negli uffici
+emanata dal Governo il 31 gennaio 1995
+visto l'art. 1 cpv. 1 del regolamento organico del Governo del Cantone dei Grigioni del 26 febbraio 1972 1
+Art.
+
+1
+
+Campo d’applicazione
+
+La presente ordinanza disciplina il diritto di firma per decisioni e decisioni su gravame nei Dipartimenti, nonché negli
+uffici e nelle unità organizzative dell'Amministrazione cantonale ad essi equiparati, qualora atti normativi speciali non
+dispongano altrimenti.
+Art.
+
+2
+
+Diritto di firma
+1. Nei Dipartimenti
+a) Principio
+
+I Direttori dei Dipartimenti firmano le decisioni e le decisioni su gravame emanate dal rispettivo Dipartimento.
+Art.
+
+3
+
+b. Supplenza
+
+In caso di impedimento del Direttore del Dipartimento firma il suo supplente o, se dovesse essere impedito anche lui, un
+altro membro del Governo.
+Art.
+
+4
+
+2. Negli uffici
+a. Principio, delega
+
+I capi degli uffici e delle unità organizzative ad essi equiparate disciplinano il diritto di firma nel loro settore. I funzionari
+autorizzati firmano a nome dell'ufficio.
+Art.
+
+5
+
+b. Forma della delega di firma
+
+La delega del diritto di firma deve avvenire sotto forma di una descrizione generale (regolamento di servizio, direttiva,
+mansionario).
+Art.
+
+6
+
+c. Presa in visione pubblica
+
+Su richiesta, agli esterni deve essere consentita la presa in visione dei documenti relativi alla delega di firma.
+Art.
+
+7
+
+Forme di firma
+1. In caso di decisioni singole e di decisioni su gravame
+
+1 Decisioni singole e decisioni su gravame devono di regola recare una firma autografa.
+2 In casi straordinari, in particolare in caso di urgenza, le decisioni possono essere firmate con timbro facsimile.
+
+Art.
+
+8
+
+2. In caso di decisioni collettive
+
+Decisioni che vengono emanate in gran numero in via elettronica o meccanica, possono essere firmate con un timbro
+facsimile o non recare alcuna firma.
+Art.
+
+9
+
+Entrata in vigore
+
+La presente ordinanza entra in vigore il 1° marzo 1995.
+Note finali
+1
+
+CSC 170.320
