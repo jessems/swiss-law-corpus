@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/468"
 title: "Ordonnance du 20 septembre 2002 sur les documents d'identité des ressortissants suisses (Ordonnance sur les documents d'identité, OLDI)"
 short: "OLDI"
 lang: "fr"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/468/20030101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-468-20030101-fr-pdf-a.pdf"
+version: "2003-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/468/20030801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-468-20030801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les documents d’identité des ressortissants suisses
 143.11
 
 (Ordonnance sur les documents d’identité, OLDI)
-du 20 septembre 2002 (Etat le 15 octobre 2002)
+du 20 septembre 2002 (Etat le 29 juillet 2003)
 
 Le Conseil fédéral suisse,
 vu les art. 1, al. 3, 3, 4, al. 3, 5, al. 2, 9 et 15 de la loi du 22 juin 2001
@@ -263,7 +263,10 @@ Art. 14
 
 Contenu du document d’identité
 
-1 Le nom officiel est celui qui figure au registre des familles.
+1 Le nom selon l’art. 2, al. 1, let. a, LDI est celui qui figure au registre des familles
+
+ou au registre électronique de l’état civil. Le requérant peut toutefois demander
+l’inscription de son nom d’alliance.2
 2 Si le requérant a plusieurs lieux d’origine, il peut choisir le lieu d’origine qui sera
 inscrit dans le document d’identité. L’autorité d’établissement inscrit au plus trois
 lieux d’origine supplémentaires dans le système d’information relatif aux documents
@@ -271,17 +274,25 @@ d’identité (ISA).
 3 Les indications concernant la taille sont omises pour les enfants de moins de
 14 ans. La taille peut être omise pour les personnes en fauteuil roulant.
 4 Les enfants de moins de 7 ans et les personnes durablement ou temporairement incapables d’écrire ne doivent pas signer la formule de demande.
+
+2
+
+4
+
+Nouvelle teneur selon le ch. I de l’O du 2 juillet 2003 (RO 2003 2195).
+
+Documents d'identité - O
+
+143.11
+
 5 La personne qui désire faire apposer une inscription selon l’art. 2, al. 4, LDI doit
 
 rendre vraisemblables les faits correspondants. La personne qui désire faire inscrire
 un nom d’artiste doit prouver qu’elle est généralement connue sous ce nom.
 L’autorité d’établissement statue sur cette inscription.
-6 Les inscriptions particulières selon l’art. 2, al. 4 et 5, LDI sont exclues pour la
-carte d’identité.
+6 A l’exception du nom d’alliance, les inscriptions particulières selon l’art. 2, al. 4
 
-4
-
-Documents d'identité - O
+et 5, LDI sont exclues pour la carte d’identité.3
 
 Section 3
 
@@ -290,8 +301,6 @@ Procédure d’établissement
 Art. 15
 
 Autorité d’établissement à l’étranger
-
-143.11
 
 L’autorité d’établissement à l’étranger est une représentation diplomatique ou consulaire.
 Art. 16
@@ -339,7 +348,18 @@ fier les données selon l’al. 1, let. b à d.
 3 Le cas échéant, elle notifie au requérant une décision de refus indiquant les voies
 
 de recours. Elle informe l’autorité chargée de transmettre la demande du refus.
+
+3
+
+Nouvelle teneur selon le ch. I de l’O du 2 juillet 2003 (RO 2003 2195).
+
+5
+
+143.11
+
 Art. 18
+
+Droit de cité. Etablissement. Séjour
 
 Confection des passeports provisoires
 
@@ -354,12 +374,6 @@ Conservation de la formule de demande
 Passé ce délai, elle la détruit.
 2 Si la décision concernant une demande dépend de l’issue d’un procès, la formule
 correspondante est conservée jusqu’à ce que ce procès ait fait l’objet d’une décision.
-
-5
-
-143.11
-
-Droit de cité. Etablissement. Séjour
 
 Section 4
 
@@ -409,6 +423,12 @@ RIPOL.
 
 un document d’identité de remplacement signalent de surcroît la perte du document
 d’identité à un bureau de police suisse après leur retour en Suisse.
+6
+
+Documents d'identité - O
+
+143.11
+
 4 Le requérant d’un document d’identité de remplacement doit présenter un avis de
 
 perte:
@@ -429,10 +449,6 @@ Documents d’identité disparus et retrouvés
 cessent d’être utilisables.
 2 Les documents d’identité retrouvés doivent être remis à une autorité d’établissement. Celle-ci informe la police.
 
-6
-
-Documents d'identité - O
-
 Section 6
 
 Restitution et annulation
@@ -440,8 +456,6 @@ Restitution et annulation
 Art. 25
 
 Principe
-
-143.11
 
 1 L’ancien document d’identité est remis à l’autorité auprès de laquelle le nouveau
 
@@ -474,18 +488,18 @@ d’identité à l’adresse indiquée sur la formule de demande.
 2 Le Département fédéral des affaires étrangères (DFAE) peut édicter des disposi-
 
 tions dérogatoires pour la remise de documents d’identité à l’étranger.
-3 Les documents d’identité qui n’ont pas pu être remis ou dont le titulaire n’a pas
-
-pris livraison sont remis à l’autorité d’établissement. Celle-ci les conserve pendant
-12 mois à compter de la date d’établissement puis les détruit.
-4 La personne qui reçoit le document d’identité doit immédiatement vérifier qu’il ne
-contient pas d’erreurs et qu’il n’a pas été endommagé. Le centre chargé de confectionner les documents informe expressément le destinataire de cette obligation.
 
 7
 
 143.11
 
 Droit de cité. Etablissement. Séjour
+
+3 Les documents d’identité qui n’ont pas pu être remis ou dont le titulaire n’a pas
+pris livraison sont remis à l’autorité d’établissement. Celle-ci les conserve pendant
+12 mois à compter de la date d’établissement puis les détruit.
+4 La personne qui reçoit le document d’identité doit immédiatement vérifier qu’il ne
+contient pas d’erreurs et qu’il n’a pas été endommagé. Le centre chargé de confectionner les documents informe expressément le destinataire de cette obligation.
 
 Chapitre 3
 Section 1
@@ -562,6 +576,10 @@ c.
 
 le retrait d’un document d’identité;
 
+Documents d'identité - O
+
+143.11
+
 d.
 
 les mesures de protection des mineurs ou des interdits visées à l’art. 11,
@@ -571,10 +589,6 @@ e.
 
 la perte de la nationalité du fait de la loi ou la révocation de la nationalité
 par l’autorité.
-
-143.11
-
-Documents d'identité - O
 
 Section 2
 
@@ -620,7 +634,14 @@ possibilités pour l’enregistrement des données dans ISA.
 2 Si des difficultés apparaissent dans les représentations étrangères, notamment en ce
 
 qui concerne le traitement électronique des données, l’office établit des règles en accord avec le DFAE.
+
+9
+
+143.11
+
 Art. 35
+
+Droit de cité. Etablissement. Séjour
 
 Rectification et regroupement des données
 
@@ -636,13 +657,7 @@ d’établissement de sorte que les liens apparaissent entre les données.
 3 Si le changement de nom résulte d’une adoption ou d’un changement de sexe, les
 données ne sont pas regroupées.
 
-9
-
-143.11
-
 Art. 36
-
-Droit de cité. Etablissement. Séjour
 
 Exactitude des données
 
@@ -692,7 +707,14 @@ Journalisation
 2 Les procès-verbaux sont conservés pendant une année et sous une forme répondant
 
 aux exigences de la révision.
+
+10
+
+Documents d'identité - O
+
 Art. 41
+
+143.11
 
 Surveillance de la Confédération
 
@@ -702,10 +724,6 @@ ses activités avec les autorités participant à ISA.
 2 Il édicte un règlement à l’attention des utilisateurs.
 3 Il veille au respect de la présente ordonnance et des directives qui en découlent.
 
-10
-
-Documents d'identité - O
-
 Section 4
 
 Droits des intéressés
@@ -714,24 +732,20 @@ Art. 42
 
 Droit à l’information et à la rectification des données
 
-143.11
-
 1 Toute personne peut demander par écrit à l’office si des données la concernant
 
 sont traitées.
 2 Les renseignements sont fournis par écrit et gratuitement. Ils comprennent toutes
 
 les données sur le requérant qui sont enregistrées dans le système d’information.
-3 L’art. 9 de la loi du 19 juin 1992 sur la protection des données2 s’applique au re-
-
-fus, à la restriction et au report de la communication des renseignements.
+3 L’art. 9 de la loi du 19 juin 1992 sur la protection des données4 s’applique au refus, à la restriction et au report de la communication des renseignements.
 4 Toute personne peut demander la rectification des données inexactes la concernant.
 
 Art. 43
 
 Autres droits des intéressés
 
-L’art. 25 de la loi du 19 juin 1992 sur la protection des données3 s’applique aux autres droits des intéressés.
+L’art. 25 de la loi du 19 juin 1992 sur la protection des données5 s’applique aux autres droits des intéressés.
 
 Section 5
 
@@ -748,19 +762,8 @@ de distribution sur leur territoire.
 d’acquisition et d’exploitation de leurs appareils si ceux-ci ne font pas partie des
 équipements financés par la Confédération.
 
-Chapitre 4
-
-Emoluments
-
-Art. 45
-
-Emoluments pour les documents d’identité
-
-Quiconque demande une carte d’identité, un passeport ordinaire ou un passeport
-provisoire doit s’acquitter d’un émolument.
-
-2
-3
+4
+5
 
 RS 235.1
 RS 235.1
@@ -771,6 +774,16 @@ RS 235.1
 
 Droit de cité. Etablissement. Séjour
 
+Chapitre 4
+
+Emoluments
+
+Art. 45
+
+Emoluments pour les documents d’identité
+
+Quiconque demande une carte d’identité, un passeport ordinaire ou un passeport
+provisoire doit s’acquitter d’un émolument.
 Art. 46
 
 Emoluments pour d’autres prestations
@@ -847,6 +860,10 @@ notamment:
 
 12
 
+Documents d'identité - O
+
+143.11
+
 a.
 
 les frais de port, de téléphone et de télécopie tant vers la Suisse que vers
@@ -860,11 +877,7 @@ c.
 
 les frais de matériel et de diffusion.
 
-Documents d'identité - O
-
 Art. 50
-
-143.11
 
 Encaissement
 
@@ -910,18 +923,18 @@ d’établissement lui fournit les documents justifiant la production gratuite d
 5 L’office tranche en cas de divergences entre l’autorité d’établissement et le centre
 chargé de confectionner les documents.
 
+13
+
+143.11
+
+Droit de cité. Etablissement. Séjour
+
 Art. 53
 
 Décompte et répartition des émoluments
 
 1 La Confédération et les cantons se répartissent les émoluments.
 2 La répartition est réglée à l’annexe 3.
-
-13
-
-143.11
-
-Droit de cité. Etablissement. Séjour
 
 Chapitre 5
 
@@ -985,19 +998,18 @@ l’étranger dans le cadre d’une commission parlementaire.
 2 Ces documents d’identité peuvent être remis aux ayants droit pour une durée limitée ou illimitée.
 3 Le DFAE règle les détails.
 
-Art. 56
-
-Particularités
-
-Le DFAE règle les modalités relatives aux passeports diplomatiques et aux passeports de service selon les chap. 1 à 5 de la présente ordonnance.
-
 14
 
 Documents d'identité - O
 
-Art. 57
+Art. 56
 
 143.11
+
+Particularités
+
+Le DFAE règle les modalités relatives aux passeports diplomatiques et aux passeports de service selon les chap. 1 à 5 de la présente ordonnance.
+Art. 57
 
 Décisions
 
@@ -1029,26 +1041,25 @@ Abrogation du droit en vigueur
 Sont abrogées:
 1.
 
-Ordonnance du 17 juillet 1959 relative aux passeports4;
+Ordonnance du 17 juillet 1959 relative aux passeports6;
 
 2.
 
-Ordonnance du 18 mai 1994 relative à la carte d’identité suisse5.
+Ordonnance du 18 mai 1994 relative à la carte d’identité suisse7.
 
 Art. 60
 
 Modification du droit en vigueur
 
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
-1. Ordonnance du 27 octobre 1999 sur les émoluments en matière d’état civil6
+1. Ordonnance du 27 octobre 1999 sur les émoluments en matière d’état civil8
 Annexe 1, ch. 2.1
 ...
 Annexe 4, ch. 3.1 à 3.1.2
 Abrogés
-
-4
-5
 6
+7
+8
 
 [RO 1959 603, 1969 81 ch. II let. C ch. 1]
 [RO 1994 1412]
@@ -1062,15 +1073,15 @@ ordonnance.
 Droit de cité. Etablissement. Séjour
 
 2. Ordonnance du 17 novembre 1999 sur l’organisation du Département fédéral
-de justice et police7
+de justice et police9
 Art. 11, al. 4
 ...
 
-3. Ordonnance RIPOL du 19 juin 19958
+3. Ordonnance RIPOL du 19 juin 199510
 Art. 3, al. 3, let. i
 ...
 4. Ordonnance du 30 janvier 1985 sur les émoluments à percevoir
-par les représentations diplomatiques et consulaires suisses9
+par les représentations diplomatiques et consulaires suisses11
 Art. 14
 Abrogé
 Art. 61
@@ -1084,7 +1095,33 @@ crite dans ISA.
 carte d’identité 95 et leurs registres cantonaux aussi longtemps qu’y figurent des enregistrements de documents d’identité valables. A cet effet, elles peuvent comparer
 les données d’ISA avec celles de leurs registres.
 
+Art. 61bis12
+
+Nouveau document d’identité avec nom d’alliance
+
+1 Quiconque a reçu ou commandé un document d’identité sur lequel ne figure pas le
+
+nom d’alliance peut demander un nouveau document d’identité sur lequel celui-ci
+figure, et ce à un prix réduit du fait de la déduction de la participation de la Confédération (part production et part fédérale au sens étroit; annexe 3). La présente disposition ne s’applique pas aux passeports provisoires.
+2 La présente réglementation est en vigueur jusqu’au 31 juillet 2004.
+
+9
+10
+11
+12
+
+16
+
+RS 172.213.1. La disposition mentionnée ci-dessous est insérée dans ladite ordonnance.
+RS 172.213.61. La disposition mentionnée ci-dessous est insérée dans ladite ordonnance.
+RS 191.11
+Introduit par le ch. I de l'O du 2 juillet 2003 (RO 2003 2195).
+
+Documents d'identité - O
+
 Art. 62
+
+143.11
 
 Entrée en vigueur
 
@@ -1093,21 +1130,13 @@ Entrée en vigueur
 l’al. 2.
 2 Les art. 59 et 60 entrent en vigueur le 1er janvier 2003.
 
-7
-8
-9
-
-16
-
-RS 172.213.1. La disposition mentionnée ci-dessous est insérée dans ladite ordonnance.
-RS 172.213.61. La disposition mentionnée ci-dessous est insérée dans ladite ordonnance.
-RS 191.11
+17
 
 143.11
 
-Documents d'identité - O
+Droit de cité. Etablissement. Séjour
 
-Annexe 1
+Annexe 113
 (art. 30, al. 1)
 
 Autorisation de traiter ou de consulter des données enregistrées
@@ -1128,8 +1157,8 @@ A. pol. Vérif. id.
 
 A. pol. Perte doc.
 
-Nom officiel, art. 2, al. 1,
-let. a, LDI
+Nom selon art. 2, al. 1,
+let. a, LDI, ou nom d’alliance
 
 E
 
@@ -1423,6 +1452,72 @@ A
 
 E
 
+C. co.
+
+DFAE Int A. ét.
+
+Tiers
+
+DFAE Ext A. ét.
+
+Cantons
+
+OFP Pol
+
+Confédération
+
+OFP Doc. id.
+
+Nom du champ de données
+
+Enregistrement documents
+d’identité + banque
+de données
+I. Données relatives
+aux documents d’identité
+
+13
+
+18
+
+Mise à jour selon le ch. II de l'O du 2 juillet 2003 (RO 2003 2195).
+
+143.11
+
+Nom du champ de données
+
+Confédération
+
+OFP Doc. id.
+
+OFP Pol
+
+DFAE Ext A. ét.
+
+DFAE Int A. ét.
+
+DFAE Int APP
+
+DFAE Ext APP
+
+Cgfr
+
+Cant. A. ét.
+
+APP
+
+A. pol. Vérif. id.
+
+A. pol. Perte doc.
+
+C. co.
+
+Documents d'identité - O
+
+Cantons
+
+Tiers
+
 Numéro du document, let. m
 
 E
@@ -1473,68 +1568,6 @@ A
 
 A
 
-C. co.
-
-DFAE Int A. ét.
-
-Tiers
-
-DFAE Ext A. ét.
-
-Cantons
-
-OFP Pol
-
-Confédération
-
-OFP Doc. id.
-
-Nom du champ de données
-
-Enregistrement documents
-d’identité + banque
-de données
-I. Données relatives
-aux documents d’identité
-
-17
-
-143.11
-
-Nom du champ de données
-
-Confédération
-
-OFP Doc. id.
-
-OFP Pol
-
-DFAE Ext A. ét.
-
-DFAE Int A. ét.
-
-DFAE Int APP
-
-DFAE Ext APP
-
-Cgfr
-
-Cant. A. ét.
-
-APP
-
-A. pol. Vérif. id.
-
-A. pol. Perte doc.
-
-C. co.
-
-Droit de cité. Etablissement. Séjour
-
-Cantons
-
-Tiers
-
 Zone de lecture automatisée,
 art. 2, al. 2, LDI
 
@@ -1559,8 +1592,6 @@ E
 A
 
 A
-
-E
 
 Restrictions de validité, al. 3
 
@@ -1902,38 +1933,54 @@ A
 
 A
 
-Mesures de protection des
 E
-mineurs et des interdits, let. g
-
-A
-
-E
-
-E
-
-A
-
-A
-
-A
-
-E
-
-A
-
-A
-
-A
 
 II. Données supplémentaires
 de la banque de données
 
-18
+19
 
 143.11
 
-DFAE Ext APP
+Droit de cité. Etablissement. Séjour
+
+Cgfr
+
+Cant. A. ét.
+
+APP
+
+A. pol. Vérif. id.
+
+A. pol. Perte doc.
+
+A
+
+E
+
+E
+
+A
+
+A
+
+A
+
+E
+
+A
+
+A
+
+A
+
+Signature des représentants
+légaux pour les documents
+d’identité des mineurs, let. h
+
+E
+
+A
 
 E
 
@@ -1942,6 +1989,16 @@ E
 E
 
 E
+
+A
+
+E
+
+E
+
+A
+
+A
 
 Perte et révocation
 de la nationalité, let. i
@@ -1958,6 +2015,10 @@ E
 
 E
 
+E
+
+A
+
 Particularités des documents
 d’identité diplomatiques
 et consulaires, let. j
@@ -1971,98 +2032,79 @@ E
 
 C. co.
 
-DFAE Int APP
+DFAE Ext APP
 
-A
-
-A. pol. Perte doc.
-
-DFAE Int A. ét.
-
+Mesures de protection des
 E
-
-A. pol. Vérif. id.
-
-DFAE Ext A. ét.
-
-Signature des représentants
-légaux pour les documents
-d’identité des mineurs, let. h
-
-Tiers
-
-APP
-
-OFP Pol
-
-Cantons
-
-Cant. A. ét.
-
-Confédération
-
-Cgfr
-
-Nom du champ de données
+mineurs et des interdits, let. g
 
 OFP Doc. id.
 
-Documents d'identité - O
+DFAE Int APP
 
-A
+Tiers
 
-E
+DFAE Int A. ét.
 
-E
+Cantons
 
-A
+DFAE Ext A. ét.
 
-A
+Confédération
+
+OFP Pol
+
+Nom du champ de données
 
 K
-
-E
-
-A
 
 Abréviations:
 OFP Doc. id.:
 
+OFP Pol:
+DFAE Int A. ét.:
+DFAE Int APP:
+
+DFAE Ext A. ét.:
+DFAE Ext APP:
+Cgfr:
+Cant. A. ét.:
+APP:
+A. pol. Vérif. id.:
+
+20
+
 Section Documents d’identité de l’Office fédéral
 de la police (service compétent de la Confédération,
 art. 12, al. 1, let. a, LDI)
-OFP Pol:
 Office fédéral de la police en tant que service de police
 compétent de la Confédération (art. 12, al. 2, let. e, LDI)
-DFAE Int A. ét.:
 Autorité d’établissement interne du DFAE pour
 les passeports diplomatiques et les passeports de service
-DFAE Int APP:
 Autorité d’établissement interne du DFAE pour
 les passeports diplomatiques provisoires et les passeports
 de service provisoires
-DFAE Ext A. ét.:
 Autorité d’établissement externe du DFAE = représentation
 suisse à l’étranger
-DFAE Ext APP:
 Autorité d’établissement externe du DFAE
 pour les passeports provisoires à l’étranger
-Cgfr:
 Corps des gardes-frontière (art. 12, al. 2, let. c, LDI)
-Cant. A. ét.:
 Autorité d’établissement cantonale (art. 12, al. 1, let. b, LDI)
-APP:
 Autorité d’établissement pour les passeports provisoires
-A. pol. Vérif. id.:
 Autorités de police désignées par les cantons pour vérifier
 l’identité
+
+Documents d'identité - O
+
+143.11
+
 A. pol. Perte doc. id.: Autorités de police désignées par les cantons
 pour enregistrer les annonces de perte
 C. co.:
 Centre chargé de confectionner les documents d’identité
 ordinaires (art. 12, al. 1, let. c, LDI)
 
-19
+21
 
 143.11
 
@@ -2126,7 +2168,7 @@ c.
 
 Suppléments facultatifs (al. 2):
 
-20
+22
 
 a.
 
@@ -2228,10 +2270,10 @@ Passeport provisoire
 
 70.—
 
-21
+23
 
 143.11
 
-22
+24
 
 Droit de cité. Etablissement. Séjour
