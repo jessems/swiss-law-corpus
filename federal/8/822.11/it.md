@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1966/57_57_57"
 title: "Legge federale del 13 marzo 1964 sul lavoro nell'industria, nell'artigianato e nel commercio (Legge sul lavoro, LL)"
 short: "LL"
 lang: "it"
-version: "2000-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/57_57_57/20000801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1966-57_57_57-20000801-it-pdf-a.pdf"
+version: "2000-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/57_57_57/20000901/it/pdf-a/fedlex-data-admin-ch-eli-cc-1966-57_57_57-20000901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,23 +17,24 @@ e nel commercio
 822.11
 
 (Legge sul lavoro)
-del 13 marzo 1964 (Stato 27 giugno 2000)
+del 13 marzo 1964 (Stato 2 agosto 2000)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto gli articoli 26, 31bis capoverso 2, 34bis, 34ter, 36, 64, 64bis, 85, 103 e 114bis
-della Costituzione federale1;
-visto il messaggio del Consiglio federale del 30 settembre 19602,
+della Costituzione federale1;2
+visto il messaggio del Consiglio federale del 30 settembre 19603,
 decreta:
 
 I. Campo d’applicazione
 Art. 1
 Campo di
 applicazione
-aziendale e personale
+aziendale e
+personale
 
 1 La legge è applicabile, fatti salvi gli articoli 2-4, a tutte le aziende
 
-pubbliche e private.3
+pubbliche e private.4
 2 La legge intende per azienda l'ente formato da un datore di lavoro e
 
 da uno o più lavoratori, stabilmente o temporaneamente occupati, prescindendo dall'uso di impianti o di locali determinati. Se le condizioni
@@ -42,30 +43,23 @@ un'azienda, queste soltanto sono assoggettate alla legge.
 3 La legge è applicabile, per quanto possibile, ai lavoratori occupati in
 
 Svizzera da un'azienda stabilita all'estero.
-Art. 2
-Eccezioni circa
-le aziende
-
-1 La legge non si applica, salvo l'articolo 3a:4
-
-a.
-
-alle amministrazioni federali, cantonali e comunali, riservato il
-capoverso 2;
 
 RU 1966 57
 1
-[CS 1 3; RU 1976 2001]. Vedi ora gli art. 13, 41, 45, 57, 59, 63, 87, 92, 94 a 96, 98, 103,
-110, 117, 122, 123, 147, 164, 166 a 169, 172, 173, 177, 178, 187, 188, 190 et 191 della
-Cost. federale del 18 apr. 1999 (RS 101).
+[CS 1 3; RU 1976 2001]. Queste disposizioni corrispondono ora agli art. 63, 87, 92, 95,
+110, 117, 122, 177 capoverso 3, 188 capoverso 2 e 190 capoverso 1 (entrato in vigore che
+sia il relativo decreto federale dell’8 ottobre 1999 sulla riforma giudiziaria; FF 1999
+7454; art. 188 cpv. 2, 189 cpv. 1, 191 cpv. 3 e 191a cpv. 2) della Cost. federale del
+18 apr. 1999 (RS 101).
 2
-FF 1960 1313
+Nuovo testo giusta il n. VII 3 della LF del 24 mar. 2000 concernente l’istituzione e
+l’adeguamento di basi legali per il trattamento di dati personali, in vigore dal 1° set. 2000
+(RU 2000 1891 1913; FF 1999 7979).
 3
+FF 1960 1313
+4
 Nuovo testo giusta il n. I della LF del 20 mar. 1998, in vigore dal 1° ago. 2000 (RU 2000
 1569 1580; FF 1998 978).
-4
-Nuovo testo giusta il n. I della LF dell'8 ott. 1993, in vigore dal 1° mag. 1994 (RU 1994
-1035 1036; FF 1993 I 609).
 
 1
 
@@ -73,7 +67,18 @@ Nuovo testo giusta il n. I della LF dell'8 ott. 1993, in vigore dal 1° mag. 199
 
 Tutela dei lavoratori
 
-b.5 alle aziende soggette alla legislazione federale sul lavoro nelle imprese di trasporti pubblici;
+Art. 2
+Eccezioni circa
+le aziende
+
+1 La legge non si applica, salvo l’articolo 3a:5
+
+a.
+
+alle amministrazioni federali, cantonali e comunali, riservato il
+capoverso 2;
+
+b.6 alle aziende soggette alla legislazione federale sul lavoro nelle imprese di trasporti pubblici;
 c.
 
 alle aziende soggette alla legislazione federale sulla navigazione marittima sotto bandiera svizzera;
@@ -105,13 +110,20 @@ e comunali cui la legge è applicabile sono determinati per ordinanza.
 
 bili, per ordinanza, ad aziende prevalentemente adibite alla produzione di piante, che formano apprendisti, nella misura in cui tale applicazione sia necessaria per la protezione dei medesimi.
 4 Le disposizioni della legge e delle sue ordinanze concernenti l'età
-minima si applicano alle aziende ai sensi del capoverso 1 lettere d-g.6
+minima si applicano alle aziende ai sensi del capoverso 1 lettere d-g.7
 
 Art. 3
 Eccezioni circa
 le persone
 
-La legge non è applicabile:7
+5
+6
+7
+8
+
+2
+
+La legge non è applicabile:8
 a.
 
 agli ecclesiastici e altre persone al servizio di chiese nè ai
@@ -121,29 +133,12 @@ b.
 
 al personale, domiciliato in Svizzera, di amministrazioni pubbliche di Stati esteri o di organizzazioni internazionali;
 
-c.8 agli equipaggi delle imprese svizzere di trasporto aereo;
-
-5
-6
-7
-8
-
-2
-
-d.
-
-ai lavoratori che esercitano un ufficio direttivo elevato, un'attività scientifica o un'attività artistica indipendente;
-
-e.
-
-ai medici assistenti, ai docenti delle scuole private, nè ai docenti, assistenti, educatori, nè ai sorveglianti negli istituti;
-
-Nuovo testo giusta l’art. 28 cpv. 2 della L dell’8 ott. 1971 sulla durata del lavoro, in vigore
+Nuovo testo giusta il n. I della LF dell'8 ott. 1993, in vigore dal 1° mag. 1994 (RU 1994
+1035 1036; FF 1993 I 609).
+Nuovo testo giusta l'art. 28 cpv. 2 della L dell'8 ott. 1971 sulla durata del lavoro, in vigore
 dal 28 mag. 1972 (RS 822.21).
 Introdotto dal n. I della LF del 19 mar. 1999, in vigore dal 1° ago. 2000 (RU 2000 1568;
 FF 1999 447).
-Nuovo testo giusta il n. II 2 della LF del 18 giu. 1993, in vigore dal 1° gen. 1995
-(RU 1994 3010 3024; FF 1992 I 540).
 Nuovo testo giusta il n. II 2 della LF del 18 giu. 1993, in vigore dal 1° gen. 1995
 (RU 1994 3010 3024; FF 1992 I 540).
 
@@ -151,26 +146,32 @@ Lavoro nell'industria, artigianato e commercio – LF
 
 822.11
 
-f.9
+c.9 agli equipaggi delle imprese svizzere di trasporto aereo;
+d.
 
-ai lavoratori a domicilio;
+ai lavoratori che esercitano un ufficio direttivo elevato, un’attività scientifica o un'attività artistica indipendente;
 
+e.
+
+ai medici assistenti, ai docenti delle scuole private, nè ai docenti, assistenti, educatori, nè ai sorveglianti negli istituti;
+
+f.10 ai lavoratori a domicilio;
 g.
 
 ai viaggiatori di commercio nel senso della legislazione federale;
 
-h.10 ai lavoratori che sono sottoposti all’accordo del 21 maggio
-195411 concernente le condizioni di lavoro dei battellieri del
+h.11 ai lavoratori che sono sottoposti all'accordo del 21 maggio
+195412 concernente le condizioni di lavoro dei battellieri del
 Reno.
-Art. 3a12
+Art. 3a13
 Disposizioni
 relative alla
 protezione della
-salute 13
+salute 14
 
 Le disposizioni concernenti la protezione della salute contenute nella
-presente legge (art. 6, 35 e 36a) sono tuttavia applicabili:14
-a.15 alle amministrazioni federali, cantonali e comunali;
+presente legge (art. 6, 35 e 36a) sono tuttavia applicabili:15
+a.16 alle amministrazioni federali, cantonali e comunali;
 b.
 
 ai lavoratori che esercitano una funzione dirigente superiore,
@@ -192,10 +193,6 @@ figliastri e figli adottivi del datore di lavoro.
 2 In un'azienda che, oltre alle persone indicate nel capoverso 1, ne oc-
 
 cupa altre, la legge è applicabile solo a queste.
-3 Singole disposizioni della legge possono, per ordinanza, essere di-
-
-chiarate applicabili ai giovani familiari del titolare dell'azienda, di cui
-al capoverso 1, in quanto sia richiesto per proteggerne la vita e la salute o salvaguardarne la moralità.
 
 9
 10
@@ -204,8 +201,11 @@ al capoverso 1, in quanto sia richiesto per proteggerne la vita e la salute o sa
 13
 14
 15
+16
 
-Nuovo testo giusta l’art. 21 n. 2 della LF del 20 mar. 1981 sul lavoro a domicilio, in
+Nuovo testo giusta il n. II 2 della LF del 18 giu. 1993, in vigore dal 1° gen. 1995
+(RU 1994 3010 3024; FF 1992 I 540).
+Nuovo testo giusta l'art. 21 n. 2 della LF del 20 mar. 1981 sul lavoro a domicilio, in
 vigore dal 1° apr. 1983 (RS 822.31).
 Introdotta dal n. II 2 della LF del 18 giu. 1993, in vigore dal 1° gen. 1995 (RU 1994 3010
 3024; FF 1992 I 540).
@@ -225,6 +225,10 @@ Nuovo testo giusta il n. I della LF del 20 mar. 1998, in vigore dal 1° ago. 200
 
 Tutela dei lavoratori
 
+3 Singole disposizioni della legge possono, per ordinanza, essere di-
+
+chiarate applicabili ai giovani familiari del titolare dell’azienda, di cui
+al capoverso 1, in quanto sia richiesto per proteggerne la vita e la salute o salvaguardarne la moralità.
 Art. 5
 Prescrizioni
 speciali
@@ -234,7 +238,7 @@ industriali
 1 Le disposizioni speciali della presente legge sulle aziende industriali
 
 sono applicabili alla singola azienda, o a una sua parte, solo previa
-decisione d’assoggettamento dell’Ufficio federale dello sviluppo economico e del lavoro (Ufficio federale)16.17
+decisione d’assoggettamento dell’Ufficio federale dello sviluppo economico e del lavoro (Ufficio federale)17.18
 2 Sono industriali le aziende che usano impianti fissi permanenti per
 
 produrre, trasformare o trattare dei beni o per generare, trasformare o
@@ -252,30 +256,27 @@ c.
 
 la vita o la salute dei lavoratori siano esposte a pericoli particolari.
 
-II. Protezione della salute18 e approvazione dei piani19
-Art. 620
+II. Protezione della salute19 e approvazione dei piani20
+Art. 621
 Obblighi del
 datore di lavoro
 e del lavoratore
 
+17
+
+18
+19
+
+20
+21
+22
+
+4
+
 1 A tutela della salute dei lavoratori, il datore di lavoro deve prendere
 
 tutti i provvedimenti, che l’esperienza ha dimostrato necessari, realizzabili secondo lo stato della tecnica e adeguati alle condizioni d’esercizio. Deve inoltre prendere i provvedimenti necessari per la tutela
-dell’integrità personale dei lavoratori.21
-2 Egli deve segnatamente apprestare gli impianti e ordinare il lavoro in
-
-modo da preservare il più possibile i lavoratori dai pericoli per la salute e dagli spossamenti.
-
-16
-
-17
-18
-
-19
-20
-21
-
-4
+dell’integrità personale dei lavoratori.22
 
 Oggi: «Segretariato di Stato dell’economia (Seco)» (art. 5 dell’O del 14 giu. 1999
 sull’organizzazione del Dipartimento federale dell’economia, RS 172.216.1;
@@ -296,9 +297,12 @@ Lavoro nell'industria, artigianato e commercio – LF
 
 822.11
 
+2 Egli deve segnatamente apprestare gli impianti e ordinare il lavoro in
+
+modo da preservare il più possibile i lavoratori dai pericoli per la salute e dagli spossamenti.
 2bis Il datore di lavoro veglia affinché il lavoratore non debba consumare
 
-bevande alcoliche o altri prodotti psicotropi nell’esercizio della sua attività professionale. Il Consiglio federale disciplina le eccezioni.22
+bevande alcoliche o altri prodotti psicotropi nell’esercizio della sua attività professionale. Il Consiglio federale disciplina le eccezioni.23
 3 Egli fa cooperare i lavoratori ai provvedimenti sulla protezione della
 
 salute nel lavoro. Questi devono secondare il datore di lavoro quanto
@@ -307,7 +311,7 @@ alla loro applicazione.
 
 provvedimenti sulla protezione della salute nel lavoro necessari
 nelle aziende sono definiti mediante ordinanza.
-Art. 723
+Art. 724
 
 Approvazione
 dei piani
@@ -329,14 +333,14 @@ gli impianti dell'azienda risultano conformi ai piani approvati.
 4 Se la costruzione o la trasformazione di un’impresa richiede una de-
 
 cisione d’approvazione dei piani di un’autorità federale, quest’ultima
-approva i piani secondo la procedura di cui al capoverso 1. La procedura d’eliminazione delle divergenze in seno all’Amministrazione federale di cui agli articoli 62a e 62b della legge del 21 marzo 199724
+approva i piani secondo la procedura di cui al capoverso 1. La procedura d’eliminazione delle divergenze in seno all’Amministrazione federale di cui agli articoli 62a e 62b della legge del 21 marzo 199725
 sull’organizzazione del Governo e dell’Amministrazione si applica ai
-rapporti e ai corapporti.25
+rapporti e ai corapporti.26
 
-22
 23
 24
 25
+26
 
 Introdotto dal n. I della LF del 20 mar. 1998, in vigore dal 1° ago. 2000 (RU 2000 1569
 1580; FF 1998 978).
@@ -353,7 +357,7 @@ delle procedure d'approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3
 
 Tutela dei lavoratori
 
-Art. 826
+Art. 827
 Aziende
 non industriali
 
@@ -368,14 +372,14 @@ settimanale
 
 1 La durata massima della settimana lavorativa è di:
 
-a.27 45 ore per i lavoratori delle aziende industriali, il personale
+a.28 45 ore per i lavoratori delle aziende industriali, il personale
 d’ufficio, gli impiegati tecnici e altri, compreso il personale di
 vendita delle grandi aziende del commercio al minuto;
 b.
 
 cinquanta ore, per tutti gli altri lavoratori.
 
-2 ...28
+2 ...29
 3 Per determinate categorie di aziende o di lavoratori, la durata mas-
 
 sima della settimana lavorativa può essere prolungata temporaneamente, per ordinanza, di quattro ore al più, purché essa rimanga osservata nella media annuale.
@@ -389,14 +393,14 @@ il tempo in cui il prolungamento sia giustificato da motivi impellenti.
 impiegati tecnici e altri, compreso il personale di vendita delle grandi
 aziende del commercio al minuto, sono occupati con lavoratori, per i
 quali la durata massima della settimana lavorativa è maggiore, tale durata è parimente applicabile a essi.
-Art. 1029
+Art. 1030
 Lavoro diurno
 e serale
 
-26
 27
 28
 29
+30
 
 6
 
@@ -471,12 +475,12 @@ le 170 ore per i lavoratori con una durata massima della settimana lavorativa di
 
 b.
 
-le 140 ore per i lavoratori con una durata massima della settimana lavorativa di 50 ore.30
+le 140 ore per i lavoratori con una durata massima della settimana lavorativa di 50 ore.31
 
-3 e 4 ...31
+3 e 4 ...32
 
-30
 31
+32
 
 Nuovo testo giusta il n. I della LF del 20 mar. 1998, in vigore dal 1° ago. 2000 (RU 2000
 1569 1580; FF 1998 978).
@@ -501,7 +505,7 @@ vendita delle grandi aziende del commercio al minuto, solo per il lavoro straord
 2 Se il lavoro straordinario è compensato, con il consenso del lavora-
 
 tore ed entro un periodo adeguato, mediante un corrispondente congedo, non è pagato alcun supplemento.
-Art. 1432
+Art. 1433
 
 2. Durata del riposo
 Art. 15
@@ -524,7 +528,7 @@ un'ora, se dura più di nove ore.
 2 Le pause contano come lavoro, quando al lavoratore non è consenti-
 
 to di lasciare il posto di lavoro.
-Art. 15a33
+Art. 15a34
 Riposo
 giornaliero
 
@@ -535,13 +539,13 @@ undici ore consecutive.
 
 mana fino a otto ore, a condizione che nella media di due settimane
 venga rispettata la durata di undici ore.
-Art. 1634
+Art. 1635
 Divieto del
 lavoro notturno
 
-32
 33
 34
+35
 
 8
 
@@ -558,7 +562,7 @@ Lavoro nell'industria, artigianato e commercio – LF
 
 822.11
 
-Art. 1735
+Art. 1736
 Deroghe al
 divieto del
 lavoro notturno
@@ -581,7 +585,7 @@ l’autorità cantonale, il lavoro notturno temporaneo.
 6 Il datore di lavoro non può occupare il lavoratore nel lavoro notturno
 
 senza il suo consenso.
-Art. 17a36
+Art. 17a37
 Durata del
 lavoro notturno
 
@@ -593,7 +597,7 @@ uno spazio di dieci ore, pause incluse.
 
 la durata del lavoro giornaliero può ammontare a dieci ore alle condizioni stabilite nell’ordinanza; essa deve tuttavia rimanere compresa in
 uno spazio di dodici ore, pause incluse.
-Art. 17b37
+Art. 17b38
 Supplemento
 di tempo e
 supplemento
@@ -613,9 +617,9 @@ fine delle ore notturne, non supera un’ora.
 3 Il tempo di riposo compensativo conformemente al capoverso 2 non
 
 deve essere accordato se:
-35
 36
 37
+38
 
 Nuovo testo giusta il n. I della LF del 20 mar. 1998, in vigore dal 1° ago. 2000 (RU 2000
 1569 1580; FF 1998 978).
@@ -650,7 +654,7 @@ per applicazione analogica delle disposizioni di diritto pubblico.
 sensi del capoverso 3 lettera c, devono essere esaminate dall’Ufficio
 federale che si pronuncia sulla loro equivalenza con il tempo di riposo
 compensativo legale, ai sensi del capoverso 2.
-Art. 17c38
+Art. 17c39
 Visita medica e
 consulenza
 
@@ -664,20 +668,20 @@ la visita medica per determinati gruppi di lavoratori.
 
 lenza, nella misura in cui non rispondano la cassa malati o un altro
 assicuratore del lavoratore.
-Art. 17d39
+Art. 17d40
 Inidoneità al
 lavoro notturno
 
 Nella misura del possibile, il datore di lavoro deve trasferire il lavoratore giudicato inidoneo al lavoro notturno per motivi di salute a un
 lavoro diurno analogo, per il quale è idoneo.
-Art. 17e40
+Art. 17e41
 
 Altri provvedimenti in caso di
 lavoro notturno
 
-38
 39
 40
+41
 
 10
 
@@ -701,7 +705,7 @@ Lavoro nell'industria, artigianato e commercio – LF
 2 Le autorità competenti possono subordinare a oneri adeguati i per-
 
 messi concernenti la durata del lavoro.
-Art. 1841
+Art. 1842
 Divieto
 del lavoro
 domenicale
@@ -714,7 +718,7 @@ le 23 della domenica. Rimane salvo l’articolo 19.
 sua assenza, della maggioranza dei lavoratori interessati, l’intervallo
 di 24 ore fissato nel capoverso 1 può essere anticipato o differito di
 un’ora al massimo.
-Art. 1942
+Art. 1943
 Deroghe al
 divieto del
 lavoro
@@ -733,7 +737,7 @@ gente bisogno. Il datore di lavoro accorda al lavoratore un supplemento salarial
 5 Il datore di lavoro non può occupare il lavoratore nel lavoro domeni-
 
 cale senza il suo consenso.
-Art. 2043
+Art. 2044
 Domenica libera
 e riposo
 compensativo
@@ -750,9 +754,9 @@ ore consecutive durante un giorno lavorativo, seguente il riposo giornaliero, de
 3 Il datore di lavoro può occupare temporaneamente i lavoratori du-
 
 rante il riposo compensativo, se ciò è necessario per impedire il deperimento di beni o per prevenire o correggere disfunzioni d’esercizio; il
-41
 42
 43
+44
 
 Nuovo testo giusta il n. I della LF del 20 mar. 1998, in vigore dal 1° ago. 2000 (RU 2000
 1569 1580; FF 1998 978).
@@ -769,7 +773,7 @@ Tutela dei lavoratori
 
 riposo compensativo deve essere allora accordato entro la settimana
 successiva.
-Art. 20a44
+Art. 20a45
 Giorni festivi
 e cerimonie
 religiose
@@ -800,16 +804,16 @@ tranne nelle settimane comprendenti un giorno libero.
 dette semigiornate in una sol volta per quattro settimane al più, purchè
 la durata massima della settimana lavorativa rimanga osservata nella
 media.
-3 L'articolo 20 capoverso 3 è applicabile per analogia.45
+3 L'articolo 20 capoverso 3 è applicabile per analogia.46
 
-Art. 2246
+Art. 2247
 Divieto
 di sostituzione
 del riposo
 
-44
 45
 46
+47
 
 12
 
@@ -827,9 +831,9 @@ Lavoro nell'industria, artigianato e commercio – LF
 
 822.11
 
-3. Lavoro continuo47
-Art. 2348
-Art. 2449
+3. Lavoro continuo48
+Art. 2349
+Art. 2450
 Lavoro continuo
 
 1 Il lavoro continuo è soggetto ad autorizzazione.
@@ -849,8 +853,8 @@ regola, la durata massima della settimana lavorativa deve essere osservata nella
 
 notturno e domenicale.
 
-4. Altre disposizioni50
-Art. 2551
+4. Altre disposizioni51
+Art. 2552
 Rotazione
 
 1 La durata del lavoro deve essere suddivisa in modo tale che il sin-
@@ -867,11 +871,11 @@ notturno.
 e gli oneri stabiliti dall’ordinanza, è possibile prolungare la durata di
 sei settimane oppure rinunciare del tutto all’alternanza delle squadre.
 
-47
 48
 49
 50
 51
+52
 
 Nuovo testo giusta il n. I della LF del 20 mar. 1998, in vigore dal 1° ago. 2000 (RU 2000
 1569 1580; FF 1998 978).
@@ -896,7 +900,7 @@ protettive
 1 A tutela dei lavoratori e nei limiti della durata massima della setti-
 
 mana lavorativa, possono essere emanate in via d’ordinanza altre disposizioni concernenti il lavoro straordinario, notturno e domenicale,
-come anche il lavoro a squadre e il lavoro continuo.52
+come anche il lavoro a squadre e il lavoro continuo.53
 2 La durata massima della settimana lavorativa può, per determinate
 
 categorie di aziende o di lavoratori, essere ridotta, per ordinanza, di
@@ -913,15 +917,15 @@ o di lavoratori
 
 soggettate, mediante ordinanza, a disposizioni speciali che sostituiscono, totalmente o parzialmente, gli articoli 9-17a, 17b capoverso 1,
 18-20, 21, 24, 25, 31 e 36, in quanto ciò sia necessario data la loro
-particolare situazione.53
+particolare situazione.54
 1bis Le piccole aziende artigianali, in particolare, sono esonerate dal-
 
-l’obbligo d’autorizzazione per il lavoro notturno e domenicale se necessari per la loro attività.54
+l’obbligo d’autorizzazione per il lavoro notturno e domenicale se necessari per la loro attività.55
 2 Dette disposizioni speciali possono essere statuite in particolare per:
 
-52
 53
 54
+55
 
 14
 
@@ -995,7 +999,7 @@ Nei permessi concernenti la durata del lavoro, l'autorità può eccezionalmente 
 qualora l'applicazione rigorosa suscitasse difficoltà straordinarie e in
 quanto la maggioranza dei lavoratori interessati o la loro rappresentanza nell'azienda vi acconsenta.
 
-IV. Disposizione di protezione speciale55
+IV. Disposizione di protezione speciale56
 1. Giovani
 Art. 29
 In generale
@@ -1024,7 +1028,7 @@ e a quali condizioni:
 
 a.
 
-55
+56
 
 giovani di oltre 13 anni possono essere incaricati di eseguire
 commissioni e lavori leggeri;
@@ -1041,7 +1045,7 @@ Tutela dei lavoratori
 b.
 
 giovani minori di 15 anni possono essere occupati in occasione
-di manifestazioni culturali, artistiche, sportive e pubblicitarie.56
+di manifestazioni culturali, artistiche, sportive e pubblicitarie.57
 
 3 I Cantoni, ove l’obbligo scolastico cessa prima del compimento dei
 
@@ -1056,18 +1060,18 @@ e del riposo
 
 degli altri lavoratori della stessa azienda o, in difetto, quella ammessa
 dall'uso locale, nè in alcun caso nove ore. L’eventuale lavoro straordinario come pure i corsi obbligatori svolti nel tempo di lavoro sono
-computati nella durata del lavoro.57
+computati nella durata del lavoro.58
 2 Il lavoro diurno dei giovani deve essere compreso in uno spazio di
 
 dodici ore, pause incluse. I giovani minori di 16 anni compiuti possono lavorare fino alle 20, mentre i giovani di oltre 16 anni fino alle
 22 al massimo. Rimangono salve le disposizioni derogatorie
-sull’occupazione di giovani ai sensi dell’articolo 30 capoverso 2.58
+sull’occupazione di giovani ai sensi dell’articolo 30 capoverso 2.59
 3 I giovani minori di 16 anni compiuti non possono essere occupati in
 
-lavoro straordinario.59
+lavoro straordinario.60
 4 Il datore di lavoro non può occupare giovani durante la notte o di
 
-domenica. Deroghe possono essere previste per ordinanza, segnatamente nell’interesse della formazione professionale e per l’occupazione di giovani ai sensi dell’articolo 30 capoverso 2.60
+domenica. Deroghe possono essere previste per ordinanza, segnatamente nell’interesse della formazione professionale e per l’occupazione di giovani ai sensi dell’articolo 30 capoverso 2.61
 Art. 32
 Doveri speciali
 del datore
@@ -1081,11 +1085,11 @@ cautele necessarie.
 
 sti provvede a una nutrizione sufficiente e adeguata all'età e a un alloggio conforme alle esigenze dell'igiene e della morale.
 
-56
 57
 58
 59
 60
+61
 
 16
 
@@ -1104,9 +1108,9 @@ Lavoro nell'industria, artigianato e commercio – LF
 
 822.11
 
-Art. 33 e 3461
+Art. 33 e 3462
 
-2.62 Donne incinte e madri che allattano63
+2.63 Donne incinte e madri che allattano64
 Art. 35
 Tutela della
 salute durante la
@@ -1162,9 +1166,9 @@ l’ottava e la sedicesima settimana dopo il parto.
 
 salario, oltre agli eventuali supplementi per il lavoro notturno, e a
 un’indennità adeguata per il salario in natura venuto a mancare nei
-61
 62
 63
+64
 
 Abrogati dal n. I della LF del 20 mar. 1998 (RU 2000 1569; FF 1998 978).
 Nuovo testo giusta il n. I della LF del 20 mar. 1998, in vigore dal 1° ago. 2000 (RU 2000
@@ -1180,8 +1184,8 @@ Tutela dei lavoratori
 periodi fissati dal capoverso 1, qualora non possa essere loro offerto
 un lavoro equivalente.
 
-3. Lavoratori con responsabilità familiari64
-Art. 3665
+3. Lavoratori con responsabilità familiari65
+Art. 3666
 1 Il datore di lavoro, determinando le ore del lavoro e del riposo, deve
 
 prestare particolare riguardo ai lavoratori con responsabilità familiari.
@@ -1196,7 +1200,7 @@ pausa meridiana di almeno un’ora e mezzo.
 
 concedere un permesso, fino a tre giorni, ai lavoratori che hanno responsabilità familiari per il tempo necessario alle cure dei figli ammalati.
 
-4.66 Altri gruppi di lavoratori
+4.67 Altri gruppi di lavoratori
 Art. 36a
 L’ordinanza può vietare o subordinare a condizioni particolari, per
 motivi di salute, l’occupazione di altri gruppi di lavoratori in lavori
@@ -1212,9 +1216,9 @@ Emanazione
 alle aziende non industriali, in quanto tale regolamento sia giustificato
 dalla natura dell'esercizio o dal numero dei lavoratori.
 
-64
 65
 66
+67
 
 18
 
@@ -1236,7 +1240,7 @@ dale, conformandosi al presente capo.
 
 voro e una delegazione liberamente eletta dai lavoratori o è emanato
 dal datore di lavoro dopo consultazione con i lavoratori.
-Art. 3867
+Art. 3868
 Contenuto
 
 1 Il regolamento aziendale deve stabilire disposizioni su la protezione
@@ -1252,13 +1256,13 @@ disciplinata usualmente, nel rispettivo ramo professionale, per contratto collet
 
 3 Il contenuto del regolamento aziendale non può contraddire il diritto
 
-imperativo nè i contratti collettivi vincolanti il datore di lavoro.68
+imperativo nè i contratti collettivi vincolanti il datore di lavoro.69
 Art. 39
 Controllo, effetti
 
 1 Il regolamento aziendale dev'essere sottoposto all'autorità cantonale;
 se questa accerta che disposizioni del regolamento aziendale non corrispondono alle norme della presente legge, si applica la procedura
-prevista nell'articolo 51.69
+prevista nell'articolo 51.70
 2 Con la pubblicazione nell'azienda, il regolamento aziendale vincola
 
 il datore di lavoro e i lavoratori.
@@ -1270,9 +1274,9 @@ Art. 40
 
 a.
 
-67
 68
 69
+70
 
 disposizioni per ordinanza nei casi espressamente previsti
 dalla legge;
@@ -1299,9 +1303,9 @@ c.
 
 disposizioni amministrative destinate alle autorità di esecuzione e di vigilanza.
 
-2 Prima di emanare le disposizioni previste nel capoverso 1 lettere a e
+2 Prima di emanare le disposizioni previste nel capoverso 1 lettere a
 
-b il Consiglio federale consulta i Cantoni, la Commissione federale
+e b il Consiglio federale consulta i Cantoni, la Commissione federale
 del lavoro e le organizzazioni economiche interessate.
 
 2. Attribuzioni e organizzazione delle autorità
@@ -1331,7 +1335,7 @@ legge attribuisce espressamente alla sua competenza, e provvede all'esecuzione d
 3 Le attribuzioni della Confederazione, previste nei capoversi 1 e 2,
 
 sono esercitate dal seco, per quanto non sono riservate al Consiglio
-federale o al Dipartimento federale dell'economia70.
+federale o al Dipartimento federale dell'economia71.
 4 Nell'esercizio delle sue attribuzioni, l'Ufficio federale dispone degli
 
 Ispettorati federali del lavoro e del Servizio medico del lavoro. Se necessario, esso può ricorrere a ispettorati specializzati o a periti.
@@ -1341,7 +1345,7 @@ lavoro
 
 composta di rappresentanti dei Cantoni, di uomini di scienza, di rap-
 
-70
+71
 
 20
 
@@ -1358,32 +1362,152 @@ di quelle dei lavoratori, come anche di rappresentanti di altre organizzazioni.
 
 autorità federali, il suo parere su questioni legislative ed esecutive.
 Essa può fare proposte di propria iniziativa.
-Art. 44
+Art. 4472
 Obbligo
 del segreto
 
-Le persone, cui è affidata l'esecuzione o la vigilanza o che vi collaborano, e i membri della Commissione federale del lavoro sono tenuti al
-segreto d'ufficio sui fatti, di cui vengono a conoscenza nell'esercizio
-della loro attività.
+1 Le persone che sono incaricate di svolgere compiti secondo la pre-
+
+sente legge o vi partecipano sono tenute al segreto nei confronti di
+terzi sui fatti di cui vengono a conoscenza nell’esercizio della loro attività.
+2 Le
+
+autorità cantonali incaricate della vigilanza e dell’esecuzione
+della presente legge e l’Ufficio federale si prestano reciproca assistenza nell’adempimento dei loro compiti; si scambiano gratuitamente
+le necessarie informazioni e su richiesta si accordano il diritto di consultare gli atti ufficiali. I fatti segnalati o constatati nell’applicazione
+della presente prescrizione sottostanno all’obbligo del segreto di cui al
+capoverso 1.
+Art. 44a73
+Comunicazione
+di dati
+
+72
+
+73
+
+74
+
+1 L’Ufficio federale o la competente autorità cantonale, su domanda
+scritta motivata, può comunicare dati:
+
+a.
+
+alle autorità di vigilanza e d’esecuzione delle prescrizioni sulla
+sicurezza del lavoro secondo la legge federale del 20 marzo
+198174 sull’assicurazione contro gli infortuni, in quanto lo
+esiga l’adempimento dei loro compiti;
+
+b.
+
+ai tribunali e alle autorità istruttorie penali, in quanto lo esiga
+l’accertamento di un fatto giuridicamente rilevante;
+
+c.
+
+agli assicurati, in quanto lo esiga l’accertamento di un rischio
+assicurato;
+
+d.
+
+al datore di lavoro, in quanto lo esiga la prescrizione di misure
+nei confronti di una persona;
+
+e.
+
+agli organi dell’Ufficio federale di statistica in quanto lo esiga
+l’adempimento dei loro compiti.
+
+Nuovo testo giusta il n. VII 3 della LF del 24 mar. 2000 concernente l’istituzione e
+l’adeguamento di basi legali per il trattamento di dati personali, in vigore dal 1° set. 2000
+(RU 2000 1891 1913; FF 1999 7979).
+Introdotto dal n. VII 3 della LF del 24 mar. 2000 concernente l’istituzione e
+l’adeguamento di basi legali per il trattamento di dati personali, in vigore dal 1° set. 2000
+(RU 2000 1891 1913; FF 1999 7979).
+RS 832.20
+
+21
+
+822.11
+
+Tutela dei lavoratori
+
+2 I dati possono essere comunicati, su domanda scritta e motivata, ad
+
+altre autorità federali, cantonali e comunali o a terzi se la persona interessata ha dato il suo consenso scritto o le circostanze permettono di
+desumere tale consenso.
+3 I dati possono essere eccezionalmente comunicati quando si tratta di
+
+evitare un pericolo per la vita o la salute del lavoratore o di terzi.
+4 La comunicazione di dati resi anonimi, utilizzati segnatamente per la
+
+pianificazione, la statistica o la ricerca, può essere effettuata senza il
+consenso della persona interessata.
+5 Il Consiglio federale può generalizzare la comunicazione di dati non
+
+degni di particolare protezione ad autorità o istituzioni, in quanto tali
+dati siano necessari per l’adempimento dei loro compiti legali. A tale
+scopo può prevedere una procedura di richiamo.
+Art. 44b75
+Sistemi
+d’informazione
+e di
+documentazione
+
+1 I Cantoni e l’Ufficio federale gestiscono sistemi d’informazione e di
+
+documentazione per l’adempimento dei compiti, conformemente alla
+presente legge.
+2 I sistemi d’informazione e di documentazione possono contenere
+dati degni di particolare protezione concernenti:
+
+a.
+
+lo stato di salute di un singolo lavoratore per quanto concerne
+gli esami medici, le analisi dei rischi e le perizie previsti dalla
+presente legge e dalle relative ordinanze;
+
+b.
+
+i procedimenti amministrativi e penali secondo la presente
+legge.
+
+3 Il Consiglio federale determina le categorie dei dati da rilevare e la
+
+loro durata di conservazione, il diritto di accesso e di trattamento. Disciplina la collaborazione con gli organi interessati, lo scambio di dati
+e la sicurezza dei dati.
 
 3. Obblighi dei datori di lavoro e dei lavoratori
 Art. 45
 Obbligo
 d’informazione
 
-1 Il datore di lavoro e il lavoratore devono fornire agli organi di esecu-
+75
 
-zione e di vigilanza le informazioni necessarie all'esecuzione della
-legge e delle ordinanze.
+22
+
+1 Il datore di lavoro, i suoi lavoratori e le persone, che su mandato del
+
+datore di lavoro svolgono compiti in virtù della presente legge, de-
+
+Introdotto dal n. VII 3 della LF del 24 mar. 2000 concernente l’istituzione e
+l’adeguamento di basi legali per il trattamento di dati personali, in vigore dal 1° set. 2000
+(RU 2000 1891 1913; FF 1999 7979).
+
+Lavoro nell'industria, artigianato e commercio – LF
+
+822.11
+
+vono fornire alle autorità d’esecuzione e di vigilanza tutte le informazioni che queste necessitano per adempiere i loro compiti.76
 2 Il datore di lavoro deve permettere agli organi di esecuzione e di vi-
 
 gilanza l'accesso all'azienda, gli accertamenti e il prelievo di campioni.
-Art. 46
+Art. 4677
 Elenchi
 e altri atti
 
-Il datore di lavoro deve tenere a disposizione delle autorità d'esecuzione e di vigilanza gli elenchi e gli altri atti, da cui risultano le indicazioni necessarie all'esecuzione della legge e delle ordinanze.
-Art. 4771
+Il datore di lavoro deve tenere a disposizione delle autorità d’esecuzione e di vigilanza gli elenchi e gli altri atti, da cui risultano le indicazioni necessarie all’esecuzione della presente legge e delle relative
+ordinanze. Per il resto sono applicabili le disposizioni della legge federale del 19 giugno 199278 sulla protezione dei dati.
+Art. 4779
 
 Affissione
 dell’orario
@@ -1404,21 +1528,9 @@ b.
 le relative disposizioni di protezione speciale.
 
 2 L’ordinanza stabilisce quali orari di lavoro devono essere comunicati
-
 all’autorità cantonale.
 
-71
-
-Nuovo testo giusta il n. I della LF del 20 mar. 1998, in vigore dal 1° ago. 2000 (RU 2000
-1569 1580; FF 1998 978).
-
-21
-
-822.11
-
-Tutela dei lavoratori
-
-Art. 4872
+Art. 4880
 Informazione
 e consultazione
 dei lavoratori
@@ -1442,9 +1554,35 @@ notturno.
 
 2 Il diritto di essere consultati comprende quello di essere sentiti su talune questioni e di discuterne, prima che il datore di lavoro prenda una
 decisione, come anche il diritto alla motivazione della decisione, se
+
+76
+
+77
+
+78
+79
+80
+
+Nuovo testo giusta il n. VII 3 della LF del 24 mar. 2000 concernente l’istituzione e
+l’adeguamento di basi legali per il trattamento di dati personali, in vigore dal 1° set. 2000
+(RU 2000 1891 1913; FF 1999 7979).
+Nuovo testo giusta il n. VII 3 della LF del 24 mar. 2000 concernente l’istituzione e
+l’adeguamento di basi legali per il trattamento di dati personali, in vigore dal 1° set. 2000
+(RU 2000 1891 1913; FF 1999 7979).
+RS 235.1
+Nuovo testo giusta il n. I della LF del 20 mar. 1998, in vigore dal 1° ago. 2000 (RU 2000
+1569 1580; FF 1998 978).
+Nuovo testo giusta il n. I della LF del 20 mar. 1998, in vigore dal 1° ago. 2000 (RU 2000
+1569 1580; FF 1998 978).
+
+23
+
+822.11
+
+Tutela dei lavoratori
+
 quest’ultima non tiene in considerazione, o considera solo parzialmente,
 le obiezioni dei lavoratori o della loro rappresentanza nell’azienda.
-
 Art. 49
 Domande
 di permesso
@@ -1459,7 +1597,7 @@ di lavoro la presenterà il più presto possibile, motivando il ritardo. Nei
 casi imprevedibili di minima importanza, egli può rinunciare alla presentazione tardiva della domanda.
 3 Per il rilascio dei permessi concernenti la durata del lavoro, può es-
 
-sere riscossa solo una modica tassa di cancelleria.73
+sere riscossa solo una modica tassa di cancelleria.81
 
 4. Decisioni e provvedimenti amministrativi
 Art. 50
@@ -1473,39 +1611,39 @@ domanda devono essere motivate e indicare il diritto, i termini e l'autorità di
 2 Le decisioni possono essere modificate o abrogate in ogni tempo, se
 
 mutano i fatti che le hanno motivate.
-
-72
-73
-
-22
-
-Nuovo testo giusta il n. I della LF del 20 mar. 1998, in vigore dal 1° ago. 2000 (RU 2000
-1569 1580; FF 1998 978).
-Nuovo testo giusta il n. II art. 5 della LF del 25 giu. 1971 sulla revisione dei tit. X e Xbis
-CO (Contratto di lavoro), in vigore dal 1° gen. 1972 (RS 220 in fine, disp. fin. e trans.
-tit. X).
-
-Lavoro nell'industria, artigianato e commercio – LF
-
-822.11
-
 Art. 51
 Intervento
 preliminare in
 caso d’infrazione
 
-1 In caso d’infrazione alla legge, a una ordinanza o a una decisione,
+1 In caso d'infrazione alla legge, a una ordinanza o a una decisione,
 
 l'autorità cantonale, l'Ispettorato federale del lavoro o il Servizio medico del lavoro rende attento il contravventore e lo richiama al rispetto
 della norma o della decisione violata.
 2 Se il contravventore non ottempera al richiamo, l'autorità cantonale
 prende la decisione voluta, sotto comminatoria della pena prevista
-nell'articolo 292 del Codice penale svizzero74.
+nell'articolo 292 del Codice penale svizzero82.
 3 Se una infrazione secondo il capoverso 1 costituisce nel contempo
 
 una violazione di un contratto collettivo di lavoro, l'autorità cantonale
 può considerare, in modo adeguato, i provvedimenti presi dalle parti
 contraenti per l'applicazione del contratto collettivo.
+
+81
+
+82
+
+24
+
+Nuovo testo giusta il n. II art. 5 della LF del 25 giu. 1971 sulla revisione dei tit. X e Xbis
+CO (Contratto di lavoro), in vigore dal 1° gen. 1972 (RS 220 in fine, disp. fin. e trans.
+tit. X).
+RS 311.0
+
+Lavoro nell'industria, artigianato e commercio – LF
+
+822.11
+
 Art. 52
 Provvedimenti
 di coercizione
@@ -1541,18 +1679,8 @@ Denunce
 alla legge, a un'ordinanza o a una decisione e, se la denuncia è fondata, a procedere conformemente agli articoli 51, 52 e 53.
 2 Se l'autorità competente non interviene o prende provvedimenti insufficienti, l'autorità superiore può essere adita.
 
-74
-
-RS 311.0
-
-23
-
-822.11
-
-Tutela dei lavoratori
-
 5. Giurisdizione amministrativa
-Art. 5575
+Art. 5583
 Decisioni
 di prima istanza
 o su ricorso
@@ -1568,17 +1696,28 @@ Ricorso contro
 le decisioni
 cantonali
 
+83
+
 1 Le decisioni
 
 dell'autorità cantonale possono essere impugnate davanti all'autorità cantonale di ricorso, entro trenta giorni dalla loro
 comunicazione.
+
+Nuovo testo giusta il n. 33 dell'all. alla LF del 4 ott. 1991, in vigore dal 1° gen. 1994
+(RU 1992 288; RS 173.110.01 art. 2 cpv. 1; FF 1991 II 413).
+
+25
+
+822.11
+
+Tutela dei lavoratori
 
 2 La decisione sul ricorso, con indicazione dei motivi e dei rimedi di
 
 diritto, deve essere comunicata per iscritto al ricorrente e all'autorità
 che ha emanato la decisione impugnata. Per il rimanente, la procedura
 è disciplinata dal diritto cantonale.
-Art. 5776
+Art. 5784
 Ricorso contro
 le decisioni
 dell’ultima
@@ -1588,35 +1727,21 @@ Le decisioni d'ultima istanza cantonale sono impugnabili con ricorso
 al Consiglio federale, in quanto non sia ammissibile il ricorso di diritto amministrativo al Tribunale federale.
 Art. 58
 
-Legittimazione al 1 Sono legittimati al ricorso i datori di lavoro e i lavoratori interessati,
-ricorso
+Legittimazione
+al ricorso
+ed effetto
+sospensivo
+
+1 Sono legittimati al ricorso i datori di lavoro e i lavoratori interessati,
+
 come anche le loro associazioni e qualsiasi persona giustificante un
-ed effetto sospensivo
-interesse diretto.77
+interesse diretto.85
 2 I ricorsi secondo gli articoli 55 capoverso 1, e 57 capoverso 1 hanno
 
 effetto sospensivo.
 
-75
-76
-77
-
-24
-
-Nuovo testo giusta il n. 33 dell'all. alla LF del 4 ott. 1991, in vigore dal 1° gen. 1994
-(RU 1992 288; RS 173.110.01 art. 2 cpv. 1; FF 1991 II 413).
-Nuovo testo giusta il n. 33 dell'all. alla LF del 4 ott. 1991, in vigore dal 1° gen. 1994
-(RU 1992 288; RS 173.110.01 art. 2 cpv. 1; FF 1991 II 413).
-Ora: il diritto di ricorrere è disciplinato nella procedura amministrativa dall'art. 48 PA
-(RS 172.021) e, nella procedura di ricorso davanti al TF, dall'art. 103 OG, nel testo del
-20 dic. 1968 (RS 173.110).
-
-Lavoro nell'industria, artigianato e commercio – LF
-
-822.11
-
 6. Disposizioni penali
-Art. 5978
+Art. 5986
 Responsabilità
 penale del datore
 di lavoro
@@ -1636,20 +1761,45 @@ c.
 
 protezione speciale dei giovani o delle donne, intenzionalmente o per negligenza.
 
-2 È applicabile l'articolo 6 della legge federale sul diritto penale amministrativo79.
+2 È applicabile l'articolo 6 della legge federale del 22 marzo 197487 sul
+diritto penale amministrativo.
 
-Art. 6080
+Art. 6088
 Responsabilità
 penale
 del lavoratore
+84
+85
+
+86
+87
+88
+
+26
 
 1 Il lavoratore è punibile se viola intenzionalmente le prescrizioni sulla
 
 protezione della salute nel lavoro.
-2 Se mette seriamente in pericolo altre persone, è punibile anche la
 
+Nuovo testo giusta il n. 33 dell'all. alla LF del 4 ott. 1991, in vigore dal 1° gen. 1994
+(RU 1992 288; RS 173.110.01 art. 2 cpv. 1; FF 1991 II 413).
+Ora: il diritto di ricorrere è disciplinato nella procedura amministrativa dall'art. 48 PA
+(RS 172.021) e, nella procedura di ricorso davanti al TF, dall'art. 103 OG, nel testo del
+20 dic. 1968 (RS 173.110).
+Nuovo testo giusta il n. 9 dell'all. alla LF del 20 mar. 1981 sull'assicurazione contro gli
+infortuni, in vigore dal 1° gen. 1984 (RS 832.20, 832.201 art. 1 cpv. 1).
+RS 313.0
+Nuovo testo giusta il n. 9 dell'all. alla LF del 20 mar. 1981 sull'assicurazione contro gli
+infortuni, in vigore dal 1° gen. 1984 (RS 832.20, 832.201 art. 1 cpv. 1).
+
+Lavoro nell'industria, artigianato e commercio – LF
+
+822.11
+
+2 Se mette seriamente in pericolo altre persone, è punibile anche la
 violazione per negligenza.
-Art. 6181
+
+Art. 6189
 1 Il datore di lavoro è punito con la detenzione fino a sei mesi o con la
 
 Pene
@@ -1662,29 +1812,8 @@ Codice penale
 e perseguimento
 penale
 
-78
-79
-80
-81
-82
-
-1 Sono riservate le disposizioni speciali del Codice penale svizzero82.
+1 Sono riservate le disposizioni speciali del Codice penale svizzero90.
 2 Il perseguimento penale spetta ai Cantoni.
-
-Nuovo testo giusta il n. 9 dell’all. alla LF del 20 mar. 1981 sull’assicurazione contro gli
-infortuni, in vigore dal 1° gen. 1984 (RS 832.20, 832.201 art. 1 cpv. 1).
-RS 313.0
-Nuovo testo giusta il n. 9 dell'all. alla LF del 20 mar. 1981 sull'assicurazione contro gli
-infortuni, in vigore dal 1° gen. 1984 (RS 832.20, 832.201 art. 1 cpv. 1).
-Nuovo testo giusta il n. 9 dell'all. alla LF del 20 mar. 1981 sull'assicurazione contro gli
-infortuni, in vigore dal 1° gen. 1984 (RS 832.20, 832.201 art. 1 cpv. 1).
-RS 311.0
-
-25
-
-822.11
-
-Tutela dei lavoratori
 
 VII. Modificazione di leggi federali
 Art. 63
@@ -1692,84 +1821,106 @@ Legge federale
 sull’esecuzione
 e sul fallimento
 
-La legge federale dell’11 aprile 188983 sulla esecuzione e sul fallimento è modificata come segue:
+La legge federale dell'11 aprile 188991 sulla esecuzione e sul fallimento è modificata come segue:
 Art. 219 cpv. 4 prima classe
 ...
-Art. 6484
+Art. 6492
 
 Legge sulla
 partecipazione
 
-La legge del 17 dicembre 199385 sulla partecipazione è modificata
+La legge del 17 dicembre 199393 sulla partecipazione è modificata
 come segue:
 Art. 10 lett. a
 ...
-Art. 65
 
-Legge federale
-sull’assicurazione
-contro
-le malattie
-e gli infortuni
-
-La legge federale del 13 giugno 191186 sull'assicurazione contro le
-malattie e gli infortuni è modificata come segue:
-1. Art. 60 cpv. 1 n. 287
-...
-2. Art. 60bis n. 388
-...
-3. Art. 65 cpv. 1, 1bis e 389
-...
-4. Art. 65ter90
-...
-
-83
-84
-
-85
-86
-87
-88
 89
 90
+91
+92
 
-26
+93
 
+Nuovo testo giusta il n. 9 dell’all. alla LF del 20 mar. 1981 sull’assicurazione contro gli
+infortuni, in vigore dal 1° gen. 1984 (RS 832.20, 832.201 art. 1 cpv. 1).
+RS 311.0
 RS 281.1. Le modificazioni sono inserite nella LF menzionata.
 Abrogato dal n. II art. 6 n. 12 della LF del 25 giu. 1971 sulla revisione dei tit. X e Xbis CO
 (Contratto di lavoro) (RS 220 in fine, disp. fin. e trans. tit. X). Nuovo testo giusta il n. I
 della LF del 20 mar. 1998, in vigore dal 1° ago. 2000 (RU 2000 1569 1580; FF 1998
 978).
 RS 822.14. La modificazione è inserita nella LF menzionata.
-RS 832.10. Ora: LF sull'assicurazione contro le malattie.
-L'articolo menzionato è abrogato.
-L'articolo menzionato è abrogato.
-L'articolo menzionato è abrogato.
-L'articolo menzionato è abrogato.
 
-Lavoro nell'industria, artigianato e commercio – LF
+27
 
 822.11
 
-5. Art. 13291
+Tutela dei lavoratori
+
+Art. 65
+Legge federale
+sull’assicurazione
+contro
+le malattie
+e gli infortuni
+
+La legge federale del 13 giugno 191194 sull’assicurazione contro le
+malattie e gli infortuni è modificata come segue:
+1. Art. 60 cpv. 1 n. 295
 ...
-Art. 6692
+2. Art. 60bis n. 396
+...
+3. Art. 65 cpv. 1, 1bis e 397
+...
+4. Art. 65ter98
+...
+5. Art. 13299
+...
+Art. 66100
 Art. 67
+
 Legge federale
 sull’ordinamento
 dei funzionari
 federali
 
-La legge federale del 30 giugno 192793 sull’ordinamento dei funzionari federali è modificata come segue:
+La legge federale del 30 giugno 1927101 sull'ordinamento dei funzionari federali è modificata come segue:
 Art. 62 cpv. 1 per. 1 e 2
-...94
-Art. 68
+...102
 
+94
+95
+96
+97
+98
+99
+100
+101
+102
+
+28
+
+RS 832.10. Ora: LF sull’assicurazione contro le malattie.
+L'articolo menzionato è abrogato.
+L'articolo menzionato è abrogato.
+L'articolo menzionato è abrogato.
+L'articolo menzionato è abrogato.
+L'articolo menzionato è abrogato.
+Abrogato dall'art. 28 cpv. 1 della L dell'8 ott. 1971 sulla durata del lavoro (RS 822.21).
+RS 172.221.10. Le modificazioni sono inserite nella LF menzionata.
+RU 1968 980
+
+Lavoro nell'industria, artigianato e commercio – LF
+
+822.11
+
+Art. 68
 Legge federale
 sul lavoro
 a domicilio
 
-La legge federale del 12 dicembre 194095 sul lavoro a domicilio è modificata come segue:
+La legge federale del 12 dicembre 1940103 sul lavoro a domicilio è
+modificata come segue:
 1. Art. 3 cpv. 1
 ...
 2. Art. 8 cpv. 5
@@ -1782,36 +1933,17 @@ abrogato
 ...
 6. Art. 16 cpv. 2
 ...
-
-91
-92
-93
-94
-95
-
-L'articolo menzionato è abrogato.
-Abrogato dall'art. 28 cpv. 1 della L dell'8 ott. 1971 sulla durata del lavoro (RS 822.21).
-RS 172.221.10. Le modificazioni sono inserite nella LF menzionata.
-RU 1968 980
-[CS 8 223; RU 1951 1273 art. 14 cpv. 2; RS 220 in fine, disp. fin. e trans. tit. X art. 6
-n. 4. RS 822.31 art. 21 n. 3]
-
-27
-
-822.11
-
-Tutela dei lavoratori
-
 7. Art. 20 cpv. 1 lett. c
 abrogato
 Art. 69
+
 Legge federale
 sulle condizioni
 d’impiego dei
 commessi
 viaggiatori
 
-La legge federale del 13 giugno 194196 sulle condizioni d’impiego dei
+La legge federale del 13 giugno 1941104 sulle condizioni d'impiego dei
 commessi viaggiatori è modificata come segue:
 ...
 Art. 70
@@ -1821,12 +1953,27 @@ sulla
 organizzazione
 giudiziaria
 
-La legge federale del 16 dicembre 194397 sull'organizzazione giudiziaria è modificata come segue:
+La legge federale del 16 dicembre 1943105 sull'organizzazione giudiziaria è modificata come segue:
 ...
+
+103
+
+[CS 8 223; RU 1951 1273 art. 14 cpv. 2; RS 220 in fine, disp. fin. e trans. tit. X art. 6
+n. 4. RS 822.31 art. 21 n. 3]
+104 [CS 2 763. RS 220 in fine, disp. fin. e trans. tit. X art. 6 n. 5]
+105 RS 173.110. Trattasi della modificazione dell’art. 99 n. IX del testo del 16 dic. 1943,
+concernente il ricorso di diritto amministrativo (CS 3 499), ora ridisciplinato.
+
+29
+
+822.11
+
+Tutela dei lavoratori
 
 VIII. Disposizioni finali e transitorie
 Art. 71
-Riserva del diritto pubblico
+Riserva del
+diritto pubblico
 
 Sono riservate in particolare:
 a.
@@ -1835,7 +1982,7 @@ la legislazione federale sulla formazione professionale, sulla
 prevenzione degli infortuni e delle malattie professionali e
 sulla durata del lavoro e del riposo dei conducenti professionali di autoveicoli;
 
-b.98 le prescrizioni federali, cantonali e comunali sui rapporti di lavoro di diritto pubblico; le prescrizioni in materia di protezione della salute possono tuttavia essere oggetto di deroghe
+b.106 le prescrizioni federali, cantonali e comunali sui rapporti di lavoro di diritto pubblico; le prescrizioni in materia di protezione della salute possono tuttavia essere oggetto di deroghe
 solo nell’interesse dei lavoratori;
 c.
 
@@ -1848,52 +1995,56 @@ Art. 72
 Abrogazione
 di leggi federali
 
-96
-97
-98
+106
+107
+108
+109
+110
+111
 
-28
+30
 
 1 Con l'entrata in vigore della presente legge, sono abrogate le seguenti
 
 leggi federali:
+a.
 
-[CS 2 763. RS 220 in fine, disp. fin. e trans. tit. X art. 6 n. 5]
-RS 173.110. Trattasi della modificazione dell’art. 99 n. IX del testo del 16 dic. 1943,
-concernente il ricorso di diritto amministrativo (CS 3 499), ora ridisciplinato.
+la legge federale del 2 novembre 1898107 concernente la fabbricazione e la vendita dei fiammiferi;
+
+b.
+
+la legge federale del 18 giugno 1914108 sul lavoro nelle fabbriche, riservato il capoverso 2, qui appresso;
+
+c.
+
+la legge federale del 31 marzo 1922109 sull'impiego degli adolescenti e delle donne nelle arti e mestieri;
+
+d.
+
+la legge federale del 26 settembre 1931110 sul riposo settimanale;
+
+e.
+
+la legge federale del 24 giugno 1938111 sull'età minima dei lavoratori.
+
 Nuovo testo giusta il n. I della LF del 20 mar. 1998, in vigore dal 1° ago. 2000 (RU 2000
 1569 1580; FF 1998 978).
+[CS 8 113]
+RS 821.41
+[CS 8 200]
+[CS 8 121]
+[CS 8 211 215]
 
 Lavoro nell'industria, artigianato e commercio – LF
 
 822.11
 
-a.
-
-la legge federale del 2 novembre 189899 concernente la fabbricazione e la vendita dei fiammiferi;
-
-b.
-
-la legge federale del 18 giugno 1914100 sul lavoro nelle fabbriche, riservato il capoverso 2, qui appresso;
-
-c.
-
-la legge federale del 31 marzo 1922101 sull’impiego degli adolescenti e delle donne nelle arti e mestieri;
-
-d.
-
-la legge federale del 26 settembre 1931102 sul riposo settimanale;
-
-e.
-
-la legge federale del 24 giugno 1938103 sull'età minima dei lavoratori.
-
-2 Le seguenti disposizioni della legge federale del 18 giugno 1914104 sul
+2 Le seguenti disposizioni della legge federale del 18 giugno 1914112 sul
 
 lavoro nelle fabbriche rimangono applicabili alle aziende industriali:
 a.
 
-...105
+...113
 
 b.
 
@@ -1905,7 +2056,7 @@ Abrogazione
 di prescrizioni
 cantonali
 
-1 Con l'entrata in vigore della presente legge sono, inoltre, abrogate:
+1 Con l’entrata in vigore della presente legge sono, inoltre, abrogate:
 
 a.
 
@@ -1920,59 +2071,49 @@ capoverso 2, qui appresso.
 2 Le prescrizioni cantonali prevedenti vacanze più lunghe di
 
 quelle
-stabilite nell'articolo 341bis capoverso 1 del Codice delle obbligazioni106 rimangono in vigore come disposizioni di diritto civile nell'ambito del capoverso 2 del predetto articolo.
+stabilite nell'articolo 341bis capoverso 1 del Codice delle obbligazioni114 rimangono in vigore come disposizioni di diritto civile nell'ambito del capoverso 2 del predetto articolo.
 3 Sono riservate le prescrizioni cantonali sulla visita medica dei gio-
 
 vani, nella misura in cui la Confederazione non usa della competenza
 conferitale nell'articolo 29 capoverso 4.
-4 ...107
-
-99
-100
-101
-102
-103
-104
-105
-
-[CS 8 113]
-RS 821.41
-[CS 8 200]
-[CS 8 121]
-[CS 8 211 215]
-RS 821.41
-Abrogata dal n. II art. 6 n. 12 della LF del 25 giu. 1971 sulla revisione dei tit. X e Xbis CO
-(Contratto di lavoro) (RS 220 in fine, disp. fin. e trans. tit. X).
-106 RS 220. All’art. 341bis cpv. 1 e 2, nel testo della presente L (RU 1966 57 art. 64),
-corrisponde ora l’art, 329a cpv. 1, nel testo del 16 dic. 1983.
-107 Abrogato dal n. II 408 della LF del 15 dic. 1989 concernente l’approvazione di atti
-legislativi dei Cantoni da parte della Confederazione (RU 1991 362; FF 1988 II 1149).
-
-29
-
-822.11
-
-Tutela dei lavoratori
+4 ...115
 
 Art. 74
 Entrata in vigore
 
-1 Il Consiglio federale stabilisce la data dell’entrata in vigore della legge.
+1 Il Consiglio federale stabilisce la data dell'entrata in vigore della legge.
 
 Esso può differire l'entrata in vigore di singole parti o disposizioni.
 2 Il Consiglio federale, se non mette simultaneamente in vigore tutte le
 
 disposizioni della legge, determina con l'entrata in vigore delle singole
 disposizioni se e in quale misura sono abrogate le leggi federali indicate nell'articolo 72 capoverso 1.
-Data dell'entrata in vigore: 1° febbraio 1966108
+Data dell'entrata in vigore: 1° febbraio 1966116
 
-Disposizione finale della modificazione del 20 marzo 1998109
+112
+113
+
+RS 821.41
+Abrogata dal n. II art. 6 n. 12 della LF del 25 giu. 1971 sulla revisione dei tit. X e Xbis CO
+(Contratto di lavoro) (RS 220 in fine, disp. fin. e trans. tit. X).
+114 RS 220. All'art. 341bis cpv. 1 e 2, nel testo della presente L (RU 1966 57 art. 64),
+corrisponde ora l'art, 329a cpv. 1, nel testo del 16 dic. 1983.
+115 Abrogato dal n. II 408 della LF del 15 dic. 1989 concernente l'approvazione di atti
+legislativi dei Cantoni da parte della Confederazione (RU 1991 362; FF 1988 II 1149).
+116 DCF del 14 gen. 1966 (RU 1966 84).
+
+31
+
+822.11
+
+Tutela dei lavoratori
+
+Disposizione finale della modificazione del 20 marzo 1998117
 L’articolo 17b cpv. 2-4 entra in vigore:
 
-108
-109
+117
 
-30
+32
 
 1.
 
@@ -1984,5 +2125,4 @@ notturno e che ora sono tenute a lavorare di notte: contemporaneamente alle altr
 per gli altri lavoratori: tre anni dopo l’entrata in vigore delle
 altre disposizioni della presente legge.
 
-DCF del 14 gen. 1966 (RU 1966 84).
 RU 2000 1569 1580; FF 1998 978
