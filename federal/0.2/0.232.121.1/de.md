@@ -4,8 +4,8 @@ sr: "0.232.121.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/55/1264_1304_1292"
 title: "Haager Abkommen betreffend die internationale Hinterlegung der gewerblichen Muster oder Modelle, revidiert in London am 2. Juni 1934"
 lang: "de"
-version: "2004-06-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/55/1264_1304_1292/20040614/de/pdf-a/fedlex-data-admin-ch-eli-cc-55-1264_1304_1292-20040614-de-pdf-a.pdf"
+version: "2005-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/55/1264_1304_1292/20050201/de/pdf-a/fedlex-data-admin-ch-eli-cc-55-1264_1304_1292-20050201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -47,8 +47,8 @@ Der Originaltext findet sich unter der gleichen Nummer in der französischen Aus
 dieser Sammlung.
 2
 Dieses Abkommen gilt für die Schweiz nur noch im Verhältnis zu jenen Vertragsstaaten,
-die dem am 28. Nov. 1960 revidierten Haager Abk. (SR 0.232.121.2 Art. 31 Abs. 1) nicht
-beigetreten sind. Siehe die Liste der Vertragsstaaten hiernach.
+die dem am 28. Nov. 1960 revidierten Haager Abk. (SR 0.232.121.2 Art. 31 Abs. 1)
+nicht beigetreten sind. Siehe die Liste der Vertragsstaaten hiernach.
 3
 Art. 1 Abs. 1 Ziff. 4 des BB vom 19. Juni 1939 (AS 55 1235)
 4
@@ -68,9 +68,9 @@ SR 0.232.121.14
 Gewerblicher Rechtsschutz
 
 Art. 3
-(1) Sobald das internationale Büro das Gesuch um internationale Hinterlegung erhalten hat, trägt es dieses Gesuch in ein besonderes Register ein und veröffentlichtes,
-wobei es jeder Verwaltung unentgeltlich die gewünschte Anzahl von Exemplaren
-des periodisch erscheinenden Blattes zustellt, in welchem es die Eintragungen veröffentlicht.
+(1) Sobald das internationale Büro das Gesuch um internationale Hinterlegung
+erhalten hat, trägt es dieses Gesuch in ein besonderes Register ein und veröffentlichtes, wobei es jeder Verwaltung unentgeltlich die gewünschte Anzahl von Exemplaren des periodisch erscheinenden Blattes zustellt, in welchem es die Eintragungen
+veröffentlicht.
 (2) Die Hinterlegungen werden im Archiv des internationalen Büros aufbewahrt.
 Art. 4
 (1) Wer die internationale Hinterlegung eines gewerblichen Musters oder Modelles
@@ -113,7 +113,8 @@ Art. 7
 Die Dauer des internationalen Schutzes beträgt 15 Jahre, vom Zeitpunkt der Hinterlegung beim internationalen Büro an gerechnet; diese Frist zerfällt in zwei Perioden,
 nämlich in eine Periode von 5 Jahren und in eine solche von 10 Jahren.
 Art. 8
-Während der ersten Schutzperiode werden die Hinterlegungen sowohl offen als unter versiegeltem Umschlag, während der zweiten Periode nur als offene zugelassen.
+Während der ersten Schutzperiode werden die Hinterlegungen sowohl offen als
+unter versiegeltem Umschlag, während der zweiten Periode nur als offene zugelassen.
 Art. 9
 Während der ersten Schutzperiode können die versiegelten Hinterlegungen auf
 Verlangen des Hinterlegers oder eines zuständigen Gerichtes geöffnet werden; beim
@@ -129,7 +130,8 @@ Frist ein Verlängerungsgesuch einzureichen.
 allen Verwaltungen durch Zustellung der gewünschten Anzahl von Exemplaren dieses Blattes an.
 Art. 12
 Muster oder Modelle, welche in nicht verlängerten Hinterlegungen enthalten sind
-oder deren Schutz abgelaufen ist, werden so, wie sie sind, ihren Eigentümern auf deren Verlangen und auf deren Kosten zurückgegeben. Werden sie nicht zurückverlangt, so werden sie nach zwei Jahren vernichtet.
+oder deren Schutz abgelaufen ist, werden so, wie sie sind, ihren Eigentümern auf
+deren Verlangen und auf deren Kosten zurückgegeben. Werden sie nicht zurückverlangt, so werden sie nach zwei Jahren vernichtet.
 
 3
 
@@ -171,8 +173,8 @@ erste Periode von 5 Jahren: Fr. 10.–;
 
 4.
 
-für eine mehrere Muster oder Modelle enthaltende Hinterlegung beim Ablauf der ersten Periode und für die Dauer der zweiten Periode von 10 Jahren:
-Fr. 50.–.
+für eine mehrere Muster oder Modelle enthaltende Hinterlegung beim
+Ablauf der ersten Periode und für die Dauer der zweiten Periode von 10 Jahren: Fr. 50.–.
 
 Art. 16
 Der jährliche Reinertrag der Gebühren wird vom internationalen Büro nach Abzug
@@ -198,15 +200,19 @@ angezeigt werden; es veröffentlicht sie in seinem Blatt und teilt sie allen Ver
 (2) Für diese Amtshandlungen kann eine Gebühr erhoben werden, welche durch die
 Vollziehungsverordnung bestimmt wird.
 (3) Der Inhaber einer internationalen Hinterlegung kann das Eigentum daran auch
-nur für einen Teil der mehreren in einer Hinterlegung enthaltenen Muster oder Modelle oder auch nur für eines oder mehrere der vertragschliessenden Länder abtreten;
-handelt es sich jedoch in diesen Fällen um eine versiegelte Hinterlegung, so hat das
-internationale Büro, bevor es die Übertragung in seinen Registern einträgt, die Hinterlegung zu öffnen.
+nur für einen Teil der mehreren in einer Hinterlegung enthaltenen Muster oder
+Modelle oder auch nur für eines oder mehrere der vertragschliessenden Länder
+abtreten; handelt es sich jedoch in diesen Fällen um eine versiegelte Hinterlegung,
+so hat das internationale Büro, bevor es die Übertragung in seinen Registern einträgt,
+die Hinterlegung zu öffnen.
 Art. 18
 (1) Auf Verlangen und gegen eine durch die Verordnung bestimmte Gebühr verabfolgt das internationale Büro jedermann eine Ausfertigung der ein bestimmtes Muster oder Modell betreffenden Registereintragungen.
-(2) Der Ausfertigung kann, wenn das Muster oder Modell sich dazu eignet, ein Exemplar oder eine Wiedergabe des Musters oder Modelles beigefügt werden, welche
-etwa dem internationalen Büro geliefert worden sein sollten und deren Übereinstimmung mit dem offen hinterlegten Gegenstand es bescheinigt. Wenn das Büro
-nicht im Besitz derartiger Exemplare oder Wiedergaben ist, so lässt es auf Verlangen
-der Beteiligten und auf deren Kosten solche anfertigen.
+(2) Der Ausfertigung kann, wenn das Muster oder Modell sich dazu eignet, ein
+Exemplar oder eine Wiedergabe des Musters oder Modelles beigefügt werden,
+welche etwa dem internationalen Büro geliefert worden sein sollten und deren
+Übereinstimmung mit dem offen hinterlegten Gegenstand es bescheinigt. Wenn das
+Büro nicht im Besitz derartiger Exemplare oder Wiedergaben ist, so lässt es auf
+Verlangen der Beteiligten und auf deren Kosten solche anfertigen.
 Art. 19
 Das Archiv des internationalen Büros ist dem Publikum zugänglich, soweit es offene
 Hinterlegungen enthält. Jedermann kann von diesen in Gegenwart eines Beamten
@@ -236,28 +242,30 @@ lassen sie die Anwendung der Bestimmungen der im Jahre 192811 revidierten Berner
 Übereinkunft über den Schutz der Kunstwerke und der Werke der angewandten
 Kunst fortbestehen.
 Art. 22
-(1) Die dem Verband angehörenden Länder, welche an dem gegenwärtigen Abkommen nicht teilgenommen haben, werden auf ihren Antrag und in der durch die
-Art. 16 und 16bis der allgemeinen Übereinkunft12 vorgeschriebenen Form zum Beitritt zugelassen.
+(1) Die dem Verband angehörenden Länder, welche an dem gegenwärtigen
+Abkommen nicht teilgenommen haben, werden auf ihren Antrag und in der durch
+die Art. 16 und 16bis der allgemeinen Übereinkunft12 vorgeschriebenen Form zum
+Beitritt zugelassen.
 (2) Die Anzeige des Beitrittes verschafft den gewerblichen Mustern oder Modellen,
 welche im Zeitpunkt des Beitrittes im Genuss der internationalen Hinterlegung stehen, im Gebiet des beitretenden Landes ohne weiteres die Vorteile der vorstehenden
 Bestimmungen.
 (3) Indessen kann jedes Land bei seinem Beitritt zum gegenwärtigen Abkommen
-erklären, dass die Anwendung dieses Vertrages sich beschränken soll auf die gewerblichen Muster oder Modelle, welche von dem Tag an hinterlegt werden, an welchem dieser Beitritt wirksam wird.
+erklären, dass die Anwendung dieses Vertrages sich beschränken soll auf die
+gewerblichen Muster oder Modelle, welche von dem Tag an hinterlegt werden, an
+welchem dieser Beitritt wirksam wird.
 (4) Im Fall der Kündigung des gegenwärtigen Abkommens ist Art. 17bis der allgemeinen Übereinkunft13 anwendbar. Die bis zu dem Zeitpunkt, an welchem die Kündigung wirksam wird, international hinterlegten Muster und Modelle bleiben während der Dauer des internationalen Schutzes sowohl in dem Land, welches gekündigt
 hat, als auch in den andern Ländern des engern Verbandes im Genuss des nämlichen
 Schutzes, wie wenn sie dortselbst direkt hinterlegt worden wären.
 Art. 23
-(1) Das gegenwärtige Abkommen soll ratifiziert und die Ratifikationsurkunden sollen in London spätestens am 1. Juli 19 3 8 hinterlegt werden.
+(1) Das gegenwärtige Abkommen soll ratifiziert und die Ratifikationsurkunden sollen in London spätestens am 1. Juli 1938 hinterlegt werden.
 (2) Es tritt unter den Ländern, welche es ratifiziert haben, einen Monat nach diesem
 Zeitpunkt in Kraft und besitzt die gleiche Geltung und Dauer wie die allgemeine
 Übereinkunft14.
-(3) Dieser Vertrag ersetzt im Verhältnis unter den Ländern, welche ihn ratifiziert
-haben, das Haager Abkommen von 192515 . Das letztere bleibt jedoch in Kraft in
+
 11
 12
 13
 14
-15
 
 6
 
@@ -268,22 +276,17 @@ SR 0.232.01/.04. Für die Vertragsstaaten der Stockholmer Ergänzungsvereinbarun
 SR 0.232.01/.04. Für die Vertragsstaaten der Stockholmer Ergänzungsvereinbarung vom
 14. Juli 1967 siehe jedoch Art. 6 Abs. 1 Bst. e jener Vereinbarung (SR 0.232.121.12).
 SR 0.232.01/.04
-[BS 11 1039]
+
+0.232.121.1
 
 Internationale Hinterlegung der gewerblichen Muster und Modelle –
 Haager Abkommen, revidiert in London
 
-0.232.121.1
-
+(3) Dieser Vertrag ersetzt im Verhältnis unter den Ländern, welche ihn ratifiziert
+haben, das Haager Abkommen von 192515 . Das letztere bleibt jedoch in Kraft in
 den Beziehungen zu den Ländern, welche den gegenwärtigen Vertrag nicht ratifiziert haben.
 Geschehen in London, in einem einzigen Exemplar, am 2. Juni 1934.
 (Es folgen die Unterschriften)
-
-7
-
-0.232.121.1
-
-Gewerblicher Rechtsschutz
 
 Geltungsbereich des Abkommens am 14. Juni 2004
 Vertragsstaaten
@@ -294,7 +297,7 @@ Nachfolgeerklärung (N)
 
 Ägypten
 Benin
-Côte d'Ivoire
+Côte d’Ivoire
 Deutschland
 Frankreich
 Heiliger Stuhl
@@ -309,7 +312,6 @@ Senegal
 Spanien
 Suriname
 Tunesien
-Ungarn
 
 6. März
 2. Oktober
@@ -361,7 +363,6 @@ Ungarn
 21. Dezember
 16. November
 18. August
-7. März
 
 1948 B
 1939 B
@@ -369,7 +370,6 @@ Ungarn
 1955 B
 1976 N
 1942 B
-1984 B
 
 5. August
 24. November
@@ -377,7 +377,6 @@ Ungarn
 2. März
 25. November
 4. Oktober
-7. April
 
 1948
 1939
@@ -385,8 +384,17 @@ Ungarn
 1956
 1975
 1942
-1984
+
+15
+
+In-Kraft-Treten
+
+[BS 11 1039]
+
+7
+
+0.232.121.1
 
 8
 
-In-Kraft-Treten
+Gewerblicher Rechtsschutz

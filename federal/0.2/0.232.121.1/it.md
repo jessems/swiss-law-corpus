@@ -4,8 +4,8 @@ sr: "0.232.121.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/55/1264_1304_1292"
 title: "Accordo dell'Aja concernente il deposito internazionale dei disegni o modelli industriali, riveduto a Londra il 2 giugno 1934"
 lang: "it"
-version: "2004-06-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/55/1264_1304_1292/20040614/it/pdf-a/fedlex-data-admin-ch-eli-cc-55-1264_1304_1292-20040614-it-pdf-a.pdf"
+version: "2005-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/55/1264_1304_1292/20050201/it/pdf-a/fedlex-data-admin-ch-eli-cc-55-1264_1304_1292-20050201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -25,14 +25,13 @@ Entrato in vigore per la Svizzera il 24 novembre 1939
 (Stato 24 agosto 2004)
 
 I Sottoscritti plenipotenziari debitamente autorizzati a questo scopo, hanno, di
-comune accordo, stabilito l’Accordo seguente che sostituisce quello dell’Aja del 6
-novembre 19254:
+comune accordo, stabilito l’Accordo seguente che sostituisce quello dell’Aja del
+6 novembre 19254:
 Art. 1
 I cittadini di ciascuno dei paesi contraenti, nonché tutte le persone che avranno
 soddisfatto nel territorio dell’Unione ristretta alle condizioni stabilite dall’articolo 3
 della Convenzione generale5, potranno assicurarsi in tutti gli altri paesi contraenti la
-protezione dei loro disegni o modelli industriali per mezzo di un deposito internazionale da farsi all’Ufficio internazionale per la protezione della proprietà industriale
-a Berna6.
+protezione dei loro disegni o modelli industriali per mezzo di un deposito internazionale da farsi all’Ufficio internazionale per la protezione della proprietà industriale a Berna6.
 Art. 2
 (1) Il deposito internazionale comprenderà i disegni o modelli sia sotto forma dei
 prodotto industriale al quale essi sono destinati, sia sotto quella di un disegno, di una
@@ -76,8 +75,7 @@ numero d’esemplari richiesti del giornale periodico in cui pubblicherà le isc
 (2) I depositi saranno conservati negli archivi dell’Ufficio internazionale.
 Art. 4
 (1) Chi fa il deposito internazionale di un disegno o modello industriale è considerato fino a prova contraria come proprietario dell’opera.
-(2) Il deposito ha semplicemente carattere dichiarativo. Come deposito, esso
-produrrà nei paesi contraenti gli stessi effetti come se ivi i disegni o modelli fossero
+(2) Il deposito ha semplicemente carattere dichiarativo. Come deposito, esso produrrà nei paesi contraenti gli stessi effetti come se ivi i disegni o modelli fossero
 stati direttamente depositati alla data del deposito internazionale, col beneficio
 tuttavia delle disposizioni stabilite dal presente Accordo.
 (3) La pubblicità menzionata nell’articolo precedente sarà considerata in tutti i paesi
@@ -191,8 +189,7 @@ Regolamento d’esecuzione.
 (3) Il titolare di un deposito internazionale può trasferirne la proprietà per una
 determinata parte dei disegni o dei modelli compresi in un deposito multiplo o
 soltanto per uno o parecchi paesi contraenti; in tal caso, se si tratta di deposito fatto
-sotto piego suggellato, l’Ufficio internazionale dovrà procedere, prima
-dell’iscrizione del trasferimento nei suoi registri, all’apertura del deposito.
+sotto piego suggellato, l’Ufficio internazionale dovrà procedere, prima dell’iscrizione del trasferimento nei suoi registri, all’apertura del deposito.
 9
 
 4
@@ -238,10 +235,10 @@ dagli articoli 16 e 16bis della Convenzione generale12.
 11
 12
 
-Per gli Stati partecipanti all’atto complementare di Stoccolma del 14 lug. 1967, vedi
-nondimeno l’art. 6 cpv. 1 lett. c dello stesso atto (RS 0.232.121.12).
-RS 0.231.12. Per gli Stati partecipanti all’atto complementare di Stoccolma del 14 lug.
-1967, vedi nondimeno l’art. 6 cpv. 1 lett. d dello stesso atto (RS 0.232.121.12).
+Per gli Stati partecipanti all’atto complementare di Stoccolma del 14 lug. 1967,
+vedi nondimeno l’art. 6 cpv. 1 lett. c dello stesso atto (RS 0.232.121.12).
+RS 0.231.12. Per gli Stati partecipanti all’atto complementare di Stoccolma del
+14 lug. 1967, vedi nondimeno l’art. 6 cpv. 1 lett. d dello stesso atto (RS 0.232.121.12).
 RS 0.232.01/.04. Per gli Stati partecipanti all’atto complementare di Stoccolma del
 14 lug. 1967, vedi nondimeno l’art. 6 cpv. 1 lett. e dello stesso atto (RS 0.232.121.12)
 
@@ -257,8 +254,8 @@ aderente, il beneficio delle disposizioni che precedono ai disegni e modelli ind
 l’applicazione di questo Atto sarà limitata ai disegni ed ai modelli che saranno
 depositati dal giorno in cui tale adesione diverrà effettiva.
 (4) In caso di denuncia del presente Accordo, fa stato l’articolo 17bis della Convenzione generale13. 1 disegni ed i modelli internazionali depositati fino al giorno in cui
-la denuncia diventa effettiva continueranno, per la durata della protezione internazionale, a godere, nel paese che ha denunciato l’Accordo come pure negli altri paesi
-dell’Unione limitata, della stessa protezione come se fossero stati direttamente
+la denuncia diventa effettiva continueranno, per la durata della protezione internazionale, a godere, nel paese che ha denunciato l’Accordo come pure negli altri
+paesi dell’Unione limitata, della stessa protezione come se fossero stati direttamente
 depositati.
 Art. 23
 (1) Il presente Accordo sarà ratificato e le ratificazioni saranno depositate a Londra
@@ -269,7 +266,6 @@ data e avrà la stessa forza e durata della Convenzione generale14.
 dell’Aja del 192515. Tuttavia, questo resterà in vigore nei rapporti coi paesi che non
 avranno ratificato il presente Atto.
 Fatto a Londra, in un solo esemplare, il 2 giugno 1934.
-
 (Seguono le firme)
 
 13
@@ -288,14 +284,12 @@ RS 0.232.01/.04
 Deposito internazionale dei disegni o modelli industriali –
 Acc. dell’Aja riveduto a Londra
 
-Campo d’applicazione dell’accordo il 14 giugno 2004
+Campo d’applicazione dell’accordo il 14 giugno 2005
 Stati partecipanti
 
 Ratificazione
 Adesione (A)
 Successione (S)
-
-Entrata in vigore
 
 Benin
 Città del Vaticano
@@ -314,7 +308,6 @@ Spagna
 Surinam
 Svizzera
 Tunisia
-Ungheria
 
 2 ottobre
 3 agosto
@@ -366,7 +359,6 @@ Ungheria
 16 novembre
 24 ottobre
 18 agosto
-7 marzo
 
 1948 A
 1984 A
@@ -374,7 +366,6 @@ Ungheria
 1976 S
 1939 A
 1942 A
-1984 A
 
 5 agosto
 30 giugno
@@ -382,7 +373,6 @@ Ungheria
 25 novembre
 24 novembre
 4 ottobre
-7 aprile
 
 1948
 1984
@@ -390,9 +380,12 @@ Ungheria
 1975
 1939
 1942
-1984
 
-* I Paesi Bassi hanno denunciato, con effetto dal 1° gen. 1975, l’accordo per il Regno in
+*
+
+Entrata in vigore
+
+I Paesi Bassi hanno denunciato, con effetto dal 1° gen. 1975, l’accordo per il Regno in
 Europa, ma non per le Antille olandesi.
 
 7
