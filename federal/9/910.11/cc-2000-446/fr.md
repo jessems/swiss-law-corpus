@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/446"
 title: "Ordonnance du 18 octobre 2000 sur les émoluments perçus par l'Office fédéral de l'agriculture (OEmol OFAG)"
 short: "OEmol OFAG"
 lang: "fr"
-version: "2001-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/446/20010701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-446-20010701-fr-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/446/20030101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-446-20030101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de l’agriculture
 910.11
 
 (OEmol OFAG)
-du 18 octobre 2000 (Etat le 8 mai 2001)
+du 18 octobre 2000 (Etat le 21 janvier 2003)
 
 Le Conseil fédéral suisse,
 vu l’art. 177, al. 1, de la loi du 29 avril 1998 sur l’agriculture1,
@@ -169,9 +169,8 @@ Art. 10
 
 Avance
 
-L’office peut, pour de justes motifs, exiger une avance appropriée de la personne
-assujettie, notamment si celle-ci doit s’acquitter d’arriérés ou si elle a son domicile
-ou son siège social à l’étranger.
+L’office peut, pour de justes motifs, exiger une avance appropriée de la personne assujettie, notamment si celle-ci doit s’acquitter d’arriérés ou si elle a son domicile ou
+son siège social à l’étranger.
 Art. 11
 
 Décision d’émoluments
@@ -240,7 +239,7 @@ Emoluments perçus par l'OFAG
 
 910.11
 
-Annexe
+Annexe10
 (art. 5)
 
 Emoluments perçus pour des prestations de services et décisions
@@ -249,13 +248,13 @@ Francs
 
 1
 
-Ordonnance du 28 mai 1997 sur les AOP et les IGP 10:
+Ordonnance du 28 mai 1997 sur les AOP et les IGP 11:
 Consultation du registre (art. 13)
 
 2
 
 Ordonnance du 22 septembre 1997 sur l’agriculture
-biologique 11:
+biologique 12:
 
 2.1
 
@@ -292,7 +291,7 @@ droit (art. 36)
 3
 
 Ordonnance du 7 décembre 1998 sur les zones
-agricoles12:
+agricoles13:
 
 3.1
 
@@ -313,7 +312,7 @@ limites de zones, selon l’étendue
 
 Ordonnance de l’OFAG du 7 décembre 1998 concernant
 le contrôle des moûts de raisin, jus de raisin et vins
-destinés à l’exportation 13:
+destinés à l’exportation 14:
 
 4.1
 
@@ -333,7 +332,9 @@ moûts de raisin partiellement fermentés (art. 2)
 11
 12
 13
+14
 
+Mise à jour selon le ch. II de l'O du 18 déc. 2002 (RO 2003 152).
 RS 910.12
 RS 910.18
 RS 912.1
@@ -358,7 +359,7 @@ b. Cendre seule, gravimétrie
 
 5
 
-Ordonnance du 7 décembre 1998 sur les semences14:
+Ordonnance du 7 décembre 1998 sur les semences15:
 
 5.1
 
@@ -388,7 +389,7 @@ b. d’espèces de trèfles et de graminées
 6
 
 Ordonnance du DFE du 7 décembre 1998 sur les semences
-et plants 15:
+et plants 16:
 
 6.1
 
@@ -424,7 +425,7 @@ Contrôle cultural, par échantillon
 7
 
 Ordonnance du 23 juin 1999 sur les produits
-phytosanitaires 16:
+phytosanitaires 17:
 
 7.1
 
@@ -447,9 +448,9 @@ la première autorisation (art. 14)
 7.2
 7.3
 
-14
 15
 16
+17
 
 6
 
@@ -478,7 +479,7 @@ Etablissement de certificats d’exportation (art. 9, al. 5)
 
 8
 
-Ordonnance du 26 janvier 1994 sur les engrais 17:
+Ordonnance du 26 janvier 1994 sur les engrais 18:
 
 8.1
 
@@ -516,7 +517,7 @@ Co, Cr, Cu, Hg, Mo, Ni, Pb, Zn
 9
 
 Ordonnance du 26 mai 1999 sur les aliments pour
-animaux18:
+animaux19:
 
 9.1
 
@@ -565,8 +566,8 @@ nécessaire
 9.3
 9.4
 
-17
 18
+19
 
 RS 916.171
 RS 916.307
@@ -582,7 +583,7 @@ Francs
 10
 
 Ordonnance du 13 avril 1999 réglant l’assurance de la
-qualité dans l’exploitation de production laitière 19:
+qualité dans l’exploitation de production laitière 20:
 
 10.1
 
@@ -623,7 +624,7 @@ du titulaire de la première reconnaissance
 11
 
 Ordonnance du 13 avril 1999 sur l’assurance de la qualité
-pour la transformation artisanale du lait 20:
+pour la transformation artisanale du lait 21:
 
 11.1
 
@@ -631,11 +632,7 @@ Emolument de base pour le traitement d’une demande de
 reconnaissance des
 
 11.2
-
-19
-20
-
-8
+12
 
 a. produits chimiques de nettoyage et de désinfection
 (art. 29, al. 1, 64, al. 1, et 92, al. 1)
@@ -657,5 +654,19 @@ du titulaire de la première reconnaissance
 
 330
 
+Ordonnance du 7 décembre 1998 sur le contingentement
+laitier22:
+Emolument de traitement pour une annonce a posteriori
+(art. 11, al. 2bis)
+
+20
+21
+22
+
+8
+
 RS 916.351.021.1
 RS 916.351.021.3
+RS 916.350.1
+
+25
