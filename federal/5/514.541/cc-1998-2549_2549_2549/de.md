@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/2549_2549_2549"
 title: "Verordnung vom 21. September 1998 über Waffen, Waffenzubehör und Munition (Waffenverordnung, WV)"
 short: "WV"
 lang: "de"
-version: "2002-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2549_2549_2549/20020801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2549_2549_2549-20020801-de-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2549_2549_2549/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2549_2549_2549-20040101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 514.541
 
 (Waffenverordnung, WV)
-vom 21. September 1998 (Stand am 27. August 2002)
+vom 21. September 1998 (Stand am 30. Dezember 2003)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Waffengesetz vom 20. Juni 19971 (WG, Gesetz) und
@@ -70,7 +70,6 @@ SR 813.0
 1
 
 514.541
-
 Art. 48
 
 Ausrüstung
@@ -174,8 +173,9 @@ Art. 7
 Verbote für Messer und Dolche
 (Art. 5 Abs. 1 Bst. b WG)
 
-1 Weder erworben noch getragen noch an Empfänger und Empfängerinnen im Inland vermittelt noch eingeführt werden dürfen:15
+1 Weder erworben noch getragen noch an Empfänger und Empfängerinnen im Inland
 
+vermittelt noch eingeführt werden dürfen:15
 a.
 
 Dolche nach Artikel 6 Absatz 2 Buchstabe a;
@@ -223,7 +223,6 @@ Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
 3
 
 514.541
-
 Art. 9
 
 Ausrüstung
@@ -231,10 +230,10 @@ Ausrüstung
 Verbot für Angehörige bestimmter Staaten
 (Art. 7 Abs. 1 WG)
 
-1 Der Erwerb von Waffen, wesentlichen Waffenbestandteilen, Waffenzubehör, Mu-
+1 Der
 
-nition und Munitionsbestandteilen sowie das Tragen von Waffen sind Angehörigen
-folgender Staaten verboten:
+Erwerb von Waffen, wesentlichen Waffenbestandteilen, Waffenzubehör,
+Munition und Munitionsbestandteilen sowie das Tragen von Waffen sind Angehörigen folgender Staaten verboten:
 a.
 
 Bundesrepublik Jugoslawien;
@@ -273,8 +272,8 @@ und das Tragen erteilen, insbesondere Personen, die an Jagd- oder Sportveranstal
 Bewilligung ist zu befristen und kann mit Auflagen verbunden werden. Vorbehalten
 bleibt Artikel 30.
 3 Personen, die um eine Ausnahmebewilligung nach Absatz 2 ersuchen, haben das
-dafür vorgesehene Formular auszufüllen und mit den folgenden Beilagen der Zentralstelle Waffen einzureichen:
 
+dafür vorgesehene Formular auszufüllen und mit den folgenden Beilagen der Zentralstelle Waffen einzureichen:
 a.
 
 Auszug aus dem Zentralstrafregister, der vor höchstens drei Monaten ausgestellt wurde;
@@ -301,7 +300,6 @@ Gesuch um Erteilung eines Waffenerwerbsscheins
 1 Wer einen Erwerbsschein für Waffen oder wesentliche Waffenbestandteile erhalten
 
 will, hat das dafür vorgesehene Formular auszufüllen und mit den folgenden Beilagen der zuständigen kantonalen Behörde einzureichen:17
-
 17
 
 4
@@ -380,19 +378,20 @@ SR 311.0
 5
 
 514.541
-
 b.
 
 Ausrüstung
 
-für eine Waffe einen Waffenerwerbsschein vorlegt, der ihm oder ihr vor weniger als zwei Jahren ausgestellt worden ist.
+für eine Waffe einen Waffenerwerbsschein vorlegt, der ihm oder ihr vor
+weniger als zwei Jahren ausgestellt worden ist.
 
 3 Muss die übertragende Person aufgrund der Umstände daran zweifeln, dass die
 
 Voraussetzungen für die Übertragung erfüllt sind, hat sie von der erwerbenden Person einen Auszug aus dem Zentralstrafregister, der vor höchstens drei Monaten ausgestellt wurde, oder mit deren Zustimmung die erforderlichen Informationen von
 den zuständigen Behörden oder Personen zu verlangen.
-4 Der Auszug aus dem Zentralstrafregister ist zusammen mit dem schriftlichen Vertrag aufzubewahren.
+4 Der Auszug aus dem Zentralstrafregister ist zusammen mit dem schriftlichen Ver-
 
+trag aufzubewahren.
 Art. 14
 
 Repetiergewehre
@@ -430,7 +429,9 @@ der Reparatur keinen Waffenerwerbsschein für eine Ersatzwaffe der gleichen Art.
 2 Wird ein wesentlicher Waffenbestandteil durch einen neuen ersetzt, so ist für den
 
 neuen Bestandteil kein Waffenerwerbsschein erforderlich, wenn der ersetzte Bestandteil beim Veräusserer bleibt.
-3 Wer für eine Waffe oder einen wesentlichen Waffenbestandteil eine Einfuhrbewilligung besitzt, benötigt für den Erwerb dieser Gegenstände keinen Waffenerwerbsschein.
+3 Wer für eine Waffe oder einen wesentlichen Waffenbestandteil eine Einfuhrbewil-
+
+ligung besitzt, benötigt für den Erwerb dieser Gegenstände keinen Waffenerwerbsschein.
 
 22
 
@@ -456,6 +457,7 @@ Serienfeuerwaffen
 nach Artikel 5 Absatz 1 Buchstabe a des Gesetzes handelt, muss bei der Zentralstelle
 Waffen eine Typenprüfung beantragt werden.23
 2 Ist für einen Waffentyp eine Typenprüfung beantragt worden, gibt die Zentralstelle
+
 Waffen dies den Vollzugsbehörden bekannt; Waffen dieses Typs dürfen erst erworben, eingeführt oder gehandelt werden, wenn die Prüfung ergeben hat, dass es sich
 nicht um eine verbotene Seriefeuerwaffe handelt.
 3 Die Ergebnisse der Prüfung werden den antragstellenden Personen oder Amtsstel-
@@ -470,9 +472,8 @@ Art. 17
 Verbotene Munition
 (Art. 6 WG)
 
-1 Verboten sind der Erwerb, die Herstellung und die Einfuhr folgender Munitions-
+1 Verboten sind der Erwerb, die Herstellung und die Einfuhr folgender Munitionsarten:
 
-arten:
 a.
 
 Munition mit Hartkerngeschossen (Stahl, Wolfram, Porzellan usw.);
@@ -548,12 +549,10 @@ b.
 
 über ein eidgenössisches Fähigkeitszeugnis für Büchsenmacher verfügen.
 
-4 Wer über eine gültige, ausländische Waffenhandelsbewilligung verfügt
+4 Wer über eine gültige, ausländische Waffenhandelsbewilligung verfügt und an
 
-und an
 öffentlichen Waffenbörsen in der Schweiz teilnehmen will, benötigt für die Dauer
 der entsprechenden Veranstaltung keine schweizerische Waffenhandelsbewilligung.28
-
 Art. 19
 
 Juristische Personen
@@ -565,14 +564,7 @@ dem Gesetz verantwortlich ist, benötigt eine Waffenhandelsbewilligung.
 2 Das verantwortliche Mitglied der Geschäftsleitung muss sicherstellen, dass die ge-
 
 setzlichen Vorschriften jederzeit eingehalten werden.
-Art. 20
 
-Buchführung
-(Art. 21 WG)
-
-1 Die Inhaber und Inhaberinnen von Waffenhandelsbewilligungen haben die Waf-
-
-fenerwerbsscheine geordnet aufzubewahren.
 25
 26
 27
@@ -591,8 +583,16 @@ Eingefügt durch Ziff. I der V vom 16. März 2001, in Kraft seit 1. Mai 2001
 
 Waffenverordnung
 
+Art. 20
+
 514.541
 
+Buchführung
+(Art. 21 WG)
+
+1 Die Inhaber und Inhaberinnen von Waffenhandelsbewilligungen haben die Waf-
+
+fenerwerbsscheine geordnet aufzubewahren.
 2 Sie müssen über Herstellung und Beschaffung sowie Übertragung oder sonstigen
 
 Vertrieb von Waffen, wesentlichen Waffenbestandteilen, Waffenzubehör, Munition
@@ -600,8 +600,7 @@ und Munitionsbestandteilen ein fortlaufendes Verzeichnis führen und darin angeb
 a.
 
 Anzahl, Art, Bezeichnung und Nummer von hergestellten, beschafften oder
-übertragenen Waffen, wesentlichen Waffenbestandteilen und Waffenzubehör
-sowie Datum der Beschaffung, Herstellung oder Übertragung;
+übertragenen Waffen, wesentlichen Waffenbestandteilen und Waffenzubehör sowie Datum der Beschaffung, Herstellung oder Übertragung;
 
 b.
 
@@ -615,9 +614,10 @@ d.
 
 Lagerbestand.
 
-3 Sie müssen den zuständigen Behörden jederzeit Einsicht in die einschlägigen Ak-
+3 Sie
 
-ten gewähren. Dritten ist die Einsicht zu verweigern.
+müssen den zuständigen Behörden jederzeit Einsicht in die einschlägigen
+Akten gewähren. Dritten ist die Einsicht zu verweigern.
 
 5. Kapitel: Einfuhr29
 1. Abschnitt: Gewerbsmässige Ein-, Aus- und Durchfuhr
@@ -632,13 +632,13 @@ Art. 22
 Bewilligung für die gewerbsmässige Einfuhr30
 (Art. 24 WG)
 
-1 Das Gesuch um die Bewilligung für die gewerbsmässige Einfuhr von Waffen, we-
+1 Das Gesuch um die Bewilligung für die gewerbsmässige Einfuhr von Waffen,
 
-sentlichen Waffenbestandteilen, Munition oder Munitionsbestandteilen ist mit dem
-dafür vorgesehenen Formular und mit einer Kopie der Waffenhandelsbewilligung
-der Zentralstelle Waffen einzureichen.31
-2 Die Zentralstelle Waffen prüft, ob die Voraussetzungen für das Erteilen der Bewilligung erfüllt sind.32
-3 Die Bewilligung gilt für ein Jahr.
+wesentlichen Waffenbestandteilen, Munition oder Munitionsbestandteilen ist mit
+dem dafür vorgesehenen Formular und mit einer Kopie der Waffenhandelsbewilligung der Zentralstelle Waffen einzureichen.31
+2 Die Zentralstelle Waffen prüft, ob die Voraussetzungen für das Erteilen der Bewil-
+
+ligung erfüllt sind.32
 
 29
 30
@@ -660,18 +660,19 @@ Fassung gemäss Ziff. I der V vom 16. März 2001, in Kraft seit 1. Mai 2001
 
 Ausrüstung
 
+3 Die Bewilligung gilt für ein Jahr.
+
 Art. 2333
 ...34
-Bewilligung für die nicht gewerbsmässige Einfuhr35
-
 Art. 24
 
+Bewilligung für die nicht gewerbsmässige Einfuhr35
 (Art. 25 Abs. 1 WG)
-1 Das Gesuch um die Bewilligung für die nicht gewerbsmässige Einfuhr von Waffen,
 
-wesentlichen Waffenbestandteilen, Munition oder Munitionsbestandteilen ist mit
-dem dafür vorgesehenen Formular und mit den folgenden Beilagen der Zentralstelle
-Waffen einzureichen:36
+1 Das Gesuch um die Bewilligung für die nicht gewerbsmässige Einfuhr von Waf-
+
+fen, wesentlichen Waffenbestandteilen, Munition oder Munitionsbestandteilen ist
+mit dem dafür vorgesehenen Formular und mit den folgenden Beilagen der Zentralstelle Waffen einzureichen:36
 a.
 
 Auszug aus dem Zentralstrafregister, der vor höchstens drei Monaten ausgestellt wurde;
@@ -689,8 +690,8 @@ Kopie des von der zuständigen kantonalen Behörde ausgestellten Waffenerwerbssc
 such eine Bestätigung nach Artikel 12 Absatz 3 des Gesetzes beizulegen.
 3 ...38
 4 Die Bewilligung berechtigt zur gleichzeitigen Einfuhr von höchstens drei Waffen
-oder wesentlichen Waffenbestandteilen. Sie ist sechs Monate gültig und kann längstens um drei Monate verlängert werden.
 
+oder wesentlichen Waffenbestandteilen. Sie ist sechs Monate gültig und kann längstens um drei Monate verlängert werden.
 Art. 24a39
 
 Bewilligung für die Einfuhr von ausnahmebewilligungspflichtigen
@@ -698,8 +699,6 @@ Waffen
 (Art. 5, 24 und 25 WG)
 
 Das Gesuch um eine Ausnahmebewilligung für die Einfuhr von Waffen, Waffenzubehör, wesentlichen Waffenbestandteilen oder besonders konstruierten Waffenbestandteilen im Sinne von Artikel 5 Absatz 1 Buchstabe a des Gesetzes ist mit dem
-dafür vorgesehenen Formular und mit den folgenden Beilagen der Zentralstelle
-Waffen einzureichen:
 
 33
 34
@@ -728,6 +727,8 @@ Waffenverordnung
 
 514.541
 
+dafür vorgesehenen Formular und mit den folgenden Beilagen der Zentralstelle
+Waffen einzureichen:
 a.
 
 Auszug aus dem Zentralstrafregister, der vor höchstens drei Monaten ausgestellt worden ist;
@@ -768,8 +769,6 @@ b.44 von ausländischen Staaten beauftragte Sicherheitsbegleiter für offizielle
 c.45 von der Schweiz beauftragte Sicherheitsbegleiter nach offiziellen, angemeldeten Besuchen im Ausland, wenn sie dieselben Waffen wieder einführen;
 d.46 Personen, die glaubhaft machen, dass sie ihre Waffen mit dazugehöriger
 Munition für die Jagd oder den Schiess- oder Kampfsport in der Schweiz
-benötigen, und dass sie dieselben Waffen anschliessend wieder ausführen
-werden;
 
 40
 41
@@ -798,6 +797,8 @@ Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
 
 Ausrüstung
 
+benötigen, und dass sie dieselben Waffen anschliessend wieder ausführen
+werden;
 e.47 Personen, die glaubhaft machen, dass sie ihre Waffen mit dazugehöriger
 Munition für die Jagd oder den Schiess- oder Kampfsport im Ausland benötigt haben, und dass es sich um dieselben Waffen handelt, die sie dazu ausgeführt haben;
 f.48 ausländische Truppen und deren Angehörige, die zu Ausbildungszwecken in
@@ -821,9 +822,6 @@ b.53 von ausländischen Staaten beauftragte Sicherheitsbegleiter bei offiziellen
 angemeldeten Besuchen, wenn sie ihre Waffen mit dazugehöriger Munition
 einführen;
 c.54 von der Schweiz beauftragte Sicherheitsbegleiter bei offiziellen, angemeldeten Besuchen im Ausland, wenn sie ihre Waffen mit dazugehöriger Munition wieder einführen;
-d.55 Personen, die glaubhaft machen, dass sie ihre Waffen mit dazugehöriger
-Munition für die Jagd oder den Schiess- oder Kampfsport im Ausland benötigt haben und dass es sich um dieselben Waffen handelt, die sie dazu
-ausgeführt haben;
 
 47
 48
@@ -833,7 +831,6 @@ ausgeführt haben;
 52
 53
 54
-55
 
 12
 
@@ -851,13 +848,13 @@ Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
 (AS 2002 319).
 Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
 (AS 2002 319).
-Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
-(AS 2002 319).
 
 Waffenverordnung
 
 514.541
 
+d.55 Personen, die glaubhaft machen, dass sie ihre Waffen mit dazugehöriger
+Munition für die Jagd oder den Schiess- oder Kampfsport im Ausland benötigt haben und dass es sich um dieselben Waffen handelt, die sie dazu ausgeführt haben;
 e.56 Personen, die glaubhaft machen, sass sie ihre Waffen mit dazugehöriger
 Munition für die Jagd oder den Schiess- oder Kampfsport in der Schweiz
 benötigen, und dass sie dieselben Waffen wieder ausführen werden.
@@ -901,14 +898,12 @@ Prüfungen zugelassen.
 3 Die praktische Teilprüfung muss nur für Hand- und Faustfeuerwaffen abgelegt
 
 werden.
-4 Für das erneute Ausstellen der Waffentragbewilligung ist die praktische Prüfung
-
-nur abzulegen, wenn diese länger als drei Jahre zurückliegt. Auf die theoretische
-Prüfung kann unter der gleichen Voraussetzung verzichtet werden, wenn die gesetzlichen Vorschriften nicht massgeblich geändert haben und keine Zweifel an den ausreichenden Kenntnissen der rechtlichen Voraussetzungen für den Waffengebrauch
-bestehen.
+55
 56
 57
 
+Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
+(AS 2002 319).
 Eingefügt durch Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
 (AS 2002 319).
 Fassung gemäss Ziff. I der V vom 16. März 2001, in Kraft seit 1. Mai 2001
@@ -920,6 +915,11 @@ Fassung gemäss Ziff. I der V vom 16. März 2001, in Kraft seit 1. Mai 2001
 
 Ausrüstung
 
+4 Für das erneute Ausstellen der Waffentragbewilligung ist die praktische Prüfung
+
+nur abzulegen, wenn diese länger als drei Jahre zurückliegt. Auf die theoretische
+Prüfung kann unter der gleichen Voraussetzung verzichtet werden, wenn die gesetzlichen Vorschriften nicht massgeblich geändert haben und keine Zweifel an den ausreichenden Kenntnissen der rechtlichen Voraussetzungen für den Waffengebrauch
+bestehen.
 Art. 30
 
 Waffentragbewilligungen für Diplomaten, staatlich beauftragte
@@ -928,7 +928,8 @@ Sicherheitsbegleiter sowie Personal ausländischer Fluggesellschaften
 
 1 Ausländischen Mitgliedern der diplomatischen Missionen, der ständigen Missio-
 
-nen, der konsularischen Posten und der Sondermissionen wird die Waffentragbewilligung vom Bundesamt für Polizei erteilt. Dieses nimmt vor dem Erteilen der Bewilligung Rücksprache mit dem Eidgenössischen Departement für auswärtige Angelegenheiten.
+nen, der konsularischen Posten und der Sondermissionen wird die Waffentragbewilligung vom Bundesamt für Polizei erteilt. Dieses nimmt vor dem Erteilen der Bewilligung Rücksprache mit dem Eidgenössischen Departement für auswärtige
+Angelegenheiten.
 2 Staatlich beauftragten Sicherheitsbegleitern bei offiziellen, angemeldeten Besuchen oder Durchreisen wird die Waffentragbewilligung vom Bundesamt für Polizei
 erteilt.
 3 Die Zentralstelle Waffen kann ausländischen Fluggesellschaften Rahmenbewilli-
@@ -952,6 +953,7 @@ d.
 Schutz von Geschäftsniederlassungen.
 
 4 Auf der Grundlage einer Rahmenbewilligung nach Absatz 3 erteilt die Zentralstelle
+
 Waffen Bediensteten dieser Fluggesellschaften Waffentragbewilligungen. Vor dem
 Erteilen kann sie die notwendigen Auskünfte einholen.
 
@@ -965,6 +967,12 @@ berechtigt, angemessen erscheint.
 
 Munition befinden.
 
+14
+
+Waffenverordnung
+
+514.541
+
 7. Kapitel: Bewilligungen, Kontrolle und administrative Sanktionen
 Art. 32
 
@@ -974,9 +982,6 @@ Allgemeine Bewilligungsvoraussetzungen; Formulare
 1 Die Bewilligungen nach dem Gesetz werden erteilt, wenn die gesuchstellende Per-
 
 son insbesondere folgende Voraussetzungen erbringt:
-
-14
-
 a.
 
 Identitätsnachweis;
@@ -984,10 +989,6 @@ Identitätsnachweis;
 b.
 
 Handlungsfähigkeit;
-
-Waffenverordnung
-
-514.541
 
 c.
 
@@ -1007,6 +1008,7 @@ Eidgenössische Justiz- und Polizeidepartement erstellt die Formulare für
 Gesuche und Bewilligungen (Art. 10 Abs. 1, 18 Abs. 1, 22 Abs. 1, 23 Abs. 1, 24
 Abs. 1, 25 Abs. 1, 25a Abs. 1, 29 Abs. 1 und 47 Abs. 4). Sie können bei der zuständigen kantonalen Behörde oder beim Bundesamt für Bauten und Logistik bezogen
 werden.58
+
 3 An die zuständigen Behörden eingereichte und zurückgesandte Formulare sind
 
 nach 15 Jahren zu vernichten.
@@ -1015,29 +1017,17 @@ Art. 33
 Kontrolle
 (Art. 29 WG)
 
-1 Die zuständige kantonale Behörde übt die Kontrolle aus über Herstellung, Be-
+1 Die zuständige kantonale Behörde übt die Kontrolle aus über Herstellung, Beschaffung, Vertrieb und Vermittlung von Waffen, wesentlichen und besonders konstruierten Waffenbestandteilen, Waffenzubehör, Munition und Munitionsbestandteilen.59
+2 Sie
 
-schaffung, Vertrieb und Vermittlung von Waffen, wesentlichen und besonders konstruierten Waffenbestandteilen, Waffenzubehör, Munition und Munitionsbestandteilen.59
-2 Sie kontrolliert insbesondere, ob die Waffenhandlungen entsprechend den Bestimmungen des Gesetzes, dieser Verordnung und den vom Eidgenössischen Justizund Polizeidepartement aufgestellten Mindestanforderungen für Geschäftsräume
+kontrolliert insbesondere, ob die Waffenhandlungen entsprechend den Bestimmungen des Gesetzes, dieser Verordnung und den vom Eidgenössischen Justizund Polizeidepartement aufgestellten Mindestanforderungen für Geschäftsräume
 sowie den an die Bewilligung geknüpften Bedingungen und Auflagen betrieben
 werden.
-3 Die Zentralstelle Waffen übt die Kontrolle aus über die Einfuhr von Waffen, we-
 
-sentlichen Waffenbestandteilen, besonders konstruierten Waffenbestandteilen im
+3 Die Zentralstelle Waffen übt die Kontrolle aus über die Einfuhr von Waffen,
+wesentlichen Waffenbestandteilen, besonders konstruierten Waffenbestandteilen im
 Sinne von Artikel 5 Absatz 1 Buchstabe a des Gesetzes, Munition und Munitionsbestandteilen.60
-Art. 34
 
-Verfahren nach der Beschlagnahme, wenn keine Einziehung erfolgt
-und die Rückgabe nicht möglich ist
-(Art. 31 Abs. 4 WG)
-
-1 Ist der Erwerb eines Gegenstandes, der nach Artikel 31 des Gesetzes beschlag-
-
-nahmt worden ist, nicht verboten, so kann die zuständige Behörde frei darüber verfügen.
-2 Ist der Erwerb verboten, so kann die zuständige Behörde den Gegenstand aufbe-
-
-wahren, zerstören oder an einen wissenschaftlichen Dienst der Kriminalpolizei oder
-ein Museum einer öffentlich-rechtlichen Körperschaft übertragen.
 58
 59
 60
@@ -1052,11 +1042,24 @@ Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
 15
 
 514.541
+Art. 34
 
 Ausrüstung
 
-3 Ist der beschlagnahmte Gegenstand legal erworben worden, so muss die eigentumsberechtigte Person entschädigt werden, wenn er ihr nicht zurückgegeben werden kann, insbesondere weil:
+Verfahren nach der Beschlagnahme, wenn keine Einziehung erfolgt
+und die Rückgabe nicht möglich ist
+(Art. 31 Abs. 4 WG)
 
+1 Ist der Erwerb eines Gegenstandes, der nach Artikel 31 des Gesetzes beschlag-
+
+nahmt worden ist, nicht verboten, so kann die zuständige Behörde frei darüber verfügen.
+2 Ist der Erwerb verboten, so kann die zuständige Behörde den Gegenstand aufbe-
+
+wahren, zerstören oder an einen wissenschaftlichen Dienst der Kriminalpolizei oder
+ein Museum einer öffentlich-rechtlichen Körperschaft übertragen.
+3 Ist der beschlagnahmte Gegenstand legal erworben worden, so muss die eigen-
+
+tumsberechtigte Person entschädigt werden, wenn er ihr nicht zurückgegeben werden kann, insbesondere weil:
 a.
 
 sie die Voraussetzungen von Artikel 8 Absatz 2 Buchstaben b–d des Gesetzes nicht erfüllt; oder
@@ -1082,6 +1085,17 @@ Art. 3561
 
 Für die Behandlung von Bewilligungsgesuchen sowie das Aufbewahren beschlagnahmter Waffen gelten die Gebühren gemäss Anhang.
 
+61
+
+16
+
+Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
+(AS 2002 319).
+
+Waffenverordnung
+
+514.541
+
 2. Abschnitt:
 Verfahren für die Erhebung von Gebühren durch Bundesbehörden
 Art. 36
@@ -1106,18 +1120,8 @@ b.
 im Fall der Anfechtung mit der Rechtskraft des Beschwerdeentscheides.
 
 2 Die Zahlungsfrist beträgt 30 Tage ab Rechnungsstellung.
-61
-
-16
-
-Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
-(AS 2002 319).
-
-Waffenverordnung
 
 Art. 38
-
-514.541
 
 Inkasso
 (Art. 32 WG)
@@ -1144,9 +1148,23 @@ Aufgaben
 
 a.
 
+62
+
 Führen einer automatisierten Datenbank über den Erwerb von Waffen durch
 ausländische Staatsangehörige ohne Niederlassungsbewilligung (DEWA,
 Art. 14 WG);
+
+Fassung gemäss Ziff. I der V vom 16. März 2001, in Kraft seit 1. Mai 2001
+(AS 2001 1009). Die Bestimmungen über die Datenbank DEBBWA (Abs. 1 Bst. b) sind
+bis zum Inkrafttreten der Revision des Waffengesetzes vom 20. Juni 1997, längstens aber
+bis zum 31. Dez. 2006 befristet (Ziff. II Abs. 2 dieser Änd. vom 15. Dez. 2003 – AS 2003
+5143).
+
+17
+
+514.541
+
+Ausrüstung
 
 b.
 
@@ -1168,11 +1186,6 @@ Erteilen von Bestätigungen im Sinne von Artikel 12 Absatz 4 des Gesetzes;
 f.63 Erteilen und Erneuern der Bewilligungen für die Einfuhr von Waffen, wesentlichen Waffenbestandteilen sowie besonders konstruierten Waffenbestandteilen und Waffenzubehör im Sinne der Artikel 4 und 5 Absatz 1
 Buchstabe a des Gesetzes, Munition und Munitionsbestandteilen (Art. 24
 Abs. 5 WG und Art. 25 Abs. 3 WG);
-
-62
-
-63
-
 g.
 
 Erteilen von Bewilligungen nach Artikel 30 Absatz 3 und 4 dieser Verordnung;
@@ -1185,17 +1198,6 @@ i.
 
 Beraten von Bürgern und Bürgerinnen sowie der Verwaltung (Art. 39 Abs. 2
 WG);
-Fassung gemäss Ziff. I der V vom 16. März 2001, in Kraft seit 1. Mai 2001
-(AS 2001 1009). Die Bestimmungen über die Datenbank DEBBWA (Abs. 1 Bst. b) sind
-bis zum 31. Dezember 2003 befristet.
-Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
-(AS 2002 319).
-
-17
-
-514.541
-
-Ausrüstung
 
 j.
 
@@ -1218,9 +1220,9 @@ Bereitstellen aller gesetzlich vorgesehenen Formulare in informatisierter
 Form zuhanden des Bundesamtes für Bauten und Logistik und der zuständigen kantonalen Behörden;
 
 2 Die Zentralstelle Waffen kann Aufgaben nach Absatz 1 Buchstaben c, d und j
+
 delegieren. Sie kann Experten beiziehen und mit den entsprechenden Fachstellen
 Verträge abschliessen.
-
 Art. 4164
 
 Zugriffsberechtigung auf die Daten der DEWA und der DEBBWA
@@ -1228,7 +1230,23 @@ Zugriffsberechtigung auf die Daten der DEWA und der DEBBWA
 
 Auf die Daten der DEWA und der DEBBWA hat allein die Zentralstelle Waffen
 Zugriff.
+63
+64
+
+18
+
+Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
+(AS 2002 319).
+Fassung gemäss Ziff. I der V vom 16. März 2001, in Kraft seit 1. Mai 2001
+(AS 2001 1009). Die Bestimmungen über die Datenbank DEBBWA sind bis zum
+Inkrafttreten der Revision des Waffengesetzes vom 20. Juni 1997, längstens aber bis zum
+31. Dez. 2006 befristet (Ziff. II Abs. 2 dieser Änd. vom 15. Dez. 2003 – AS 2003 5143).
+
+Waffenverordnung
+
 Art. 4265
+
+514.541
 
 Inhalt der DEWA und der DEBBWA
 (Art. 14 und 39 WG)
@@ -1251,13 +1269,6 @@ Datum der Erfassung in der Datenbank
 2 Die DEBBWA enthält zusätzlich zu den in Absatz 1 genannten Daten die folgen-
 
 den Angaben:
-
-64
-
-65
-
-18
-
 a.
 
 Umstände, die zum Entzug der Bewilligung geführt haben;
@@ -1270,23 +1281,13 @@ c.
 
 weitere Verfügung über beschlagnahmte Waffen.
 
-Fassung gemäss Ziff. I der V vom 16. März 2001, in Kraft seit 1. Mai 2001
-(AS 2001 1009). Die Bestimmungen über die Datenbank DEBBWA sind bis zum
-31. Dezember 2003 befristet.
-Fassung gemäss Ziff. I der V vom 16. März 2001, in Kraft seit 1. Mai 2001
-(AS 2001 1009). Die Bestimmungen über die Datenbank DEBBWA sind bis zum
-31. Dezember 2003 befristet.
-
-Waffenverordnung
-
 Art. 43
 
-514.541
-
-Bekanntgabe der Daten der DEWA und der DEBBWA66
+Bekanntgabe der Daten der DEWA und der DEBBWA
 (Art. 14 und 39 WG)
 
-Die Daten der DEWA und DEBBWA können folgenden Behörden zur Erfüllung ihrer gesetzlichen Aufgaben bekannt gegeben werden:67
+Die Daten der DEWA und DEBBWA können folgenden Behörden zur Erfüllung
+ihrer gesetzlichen Aufgaben bekannt gegeben werden:66
 a.
 
 den zuständigen Behörden des Wohnsitz- oder Heimatstaates;
@@ -1308,13 +1309,35 @@ Art. 44
 Rechte der Betroffenen
 (Art. 14 und 39 WG)
 
-Die Rechte der Betroffenen richten sich nach den Bestimmungen des Bundesgesetzes vom 19. Juni 199268 über den Datenschutz.
+Die Rechte der Betroffenen richten sich nach den Bestimmungen des Bundesgesetzes vom 19. Juni 199267 über den Datenschutz.
+
+65
+
+66
+
+67
+
+Fassung gemäss Ziff. I der V vom 16. März 2001, in Kraft seit 1. Mai 2001
+(AS 2001 1009). Die Bestimmungen über die Datenbank DEBBWA sind bis zum
+Inkrafttreten der Revision des Waffengesetzes vom 20. Juni 1997, längstens aber bis zum
+31. Dez. 2006 befristet (Ziff. II Abs. 2 dieser Änd. vom 15. Dez. 2003 – AS 2003 5143).
+Fassung gemäss Ziff. I der V vom 16. März 2001, in Kraft seit 1. Mai 2001
+(AS 2001 1009). Die Bestimmungen über die Datenbank DEBBWA sind bis zum
+Inkrafttreten der Revision des Waffengesetzes vom 20. Juni 1997, längstens aber bis zum
+31. Dez. 2006 befristet (Ziff. II Abs. 2 dieser Änd. vom 15. Dez. 2003 – AS 2003 5143).
+SR 235.1
+
+19
+
+514.541
 Art. 45
+
+Ausrüstung
 
 Dauer der Datenaufbewahrung
 (Art. 14 und 39 WG)
 
-Aus der DEWA und der DEBBWA entfernt werden die Daten:69
+Aus der DEWA und der DEBBWA entfernt werden die Daten:68
 a.
 
 von Personen, deren Ableben von einer Behörde gemeldet wird;
@@ -1329,81 +1352,75 @@ Art. 46
 Vollzug durch die Zollbehörden
 (Art. 40 Abs. 4 WG)
 
-1 Die Zollabfertigung richtet sich nach den Bestimmungen der Zollgesetzgebung.70
-2 Die Zollbehörden melden der Bewilligungsbehörde vollständig gelöschte Einfuhrbewilligungen. Sie erteilen der Bewilligungsbehörde auf Anfrage hin Auskünfte
-über die Einfuhr von Waffen.71
+1 Die Zollabfertigung richtet sich nach den Bestimmungen der Zollgesetzgebung.69
+2 Die
 
-66
-67
-
-68
-69
-
-70
-71
-
-Fassung gemäss Ziff. I der V vom 16. März 2001, in Kraft seit 1. Mai 2001
-(AS 2001 1009).
-Fassung gemäss Ziff. I der V vom 16. März 2001, in Kraft seit 1. Mai 2001
-(AS 2001 1009). Die Bestimmungen über die Datenbank DEBBWA sind bis zum
-31. Dezember 2003 befristet.
-SR 235.1
-Fassung gemäss Ziff. I der V vom 16. März 2001, in Kraft seit 1. Mai 2001
-(AS 2001 1009). Die Bestimmungen über die Datenbank DEBBWA sind bis zum
-31. Dezember 2003 befristet.
-Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
-(AS 2002 319).
-Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
-(AS 2002 319).
-
-19
-
-514.541
-
-Ausrüstung
+Zollbehörden melden der Bewilligungsbehörde vollständig gelöschte Einfuhrbewilligungen. Sie erteilen der Bewilligungsbehörde auf Anfrage hin Auskünfte
+über die Einfuhr von Waffen.70
 
 3 Werden bei Kontrollen Widerhandlungen nach Artikel 33 des Gesetzes festgestellt,
+
 so verweigern die Zollbehörden die Weiterreise und bieten die zuständige kantonale
-Polizei auf.72
+Polizei auf.71
 4 Ist der Beizug der kantonalen Polizei nicht zweckmässig oder nicht möglich, so er-
 
 stellen die Zollbehörden nach Rücksprache mit ihr die Feststellungsprotokolle und
 übergeben diese zusammen mit den beschlagnahmten Gegenständen der zuständigen
-Untersuchungsbehörde zur Einleitung eines Strafverfahrens.73
+Untersuchungsbehörde zur Einleitung eines Strafverfahrens.72
 Art. 47
 
 Meldungen an die Zentralstelle Waffen
 
 1 Die kantonalen Vollzugsbestimmungen sind der Zentralstelle Waffen mitzuteilen.
 2 Der Entzug kantonaler Bewilligungen sowie die Beschlagnahme von Waffen sind
-der Zentralstelle Waffen unverzüglich zu melden.74
+
+der Zentralstelle Waffen unverzüglich zu melden.73
 3 Die Erteilung und der Entzug von Waffenhandelsbewilligungen sind der Zentral-
 
 stelle Waffen unverzüglich zu melden. Diese informiert die Bundesbehörde, die mit
-dem Vollzug der Kriegsmaterialgesetzgebung betraut ist.75
+dem Vollzug der Kriegsmaterialgesetzgebung betraut ist.74
+68
+
+69
+70
+71
+72
+73
+
+20
+
+Fassung gemäss Ziff. I der V vom 16. März 2001, in Kraft seit 1. Mai 2001
+(AS 2001 1009). Die Bestimmungen über die Datenbank DEBBWA sind bis zum
+Inkrafttreten der Revision des Waffengesetzes vom 20. Juni 1997, längstens aber bis zum
+31. Dez. 2006 befristet (Ziff. II Abs. 2 dieser Änd. vom 15. Dez. 2003 – AS 2003 5143).
+Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
+(AS 2002 319).
+Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
+(AS 2002 319).
+Fassung gemäss Ziff. I der V vom 16. März 2001, in Kraft seit 1. Mai 2001
+(AS 2001 1009).
+Fassung gemäss Ziff. I der V vom 16. März 2001, in Kraft seit 1. Mai 2001
+(AS 2001 1009).
+Fassung gemäss Ziff. I der V vom 16. März 2001, in Kraft seit 1. Mai 2001
+(AS 2001 1009).
+
+Waffenverordnung
+
+514.541
+
 4 Für die Meldungen nach Artikel 13 des Gesetzes ist das amtliche Formular zu ver-
 
-wenden.76
+wenden.75
 Art. 48
 
-Ausnahmebewilligungen77
+Ausnahmebewilligungen76
 
 1 Kantonale Ausnahmebewilligungen (Art. 5 Abs. 3, 19 Abs. 2 und 20 Abs. 2 WG)
 
-können nur in begründeten Einzelfällen, für eine bestimmte Person und grundsätzlich nur für eine einzige Waffe, einen einzigen wesentlichen Waffenbestandteil, einen einzigen besonders konstruierten Waffenbestandteil im Sinne von Artikel 5 Absatz 1 Buchstabe a des Gesetzes oder ein einziges Waffenzubehör eines bestimmten
-Waffentyps erteilt werden. Sie sind zu befristen und können mit Auflagen verbunden
-werden.78
+können nur in begründeten Einzelfällen, für eine bestimmte Person und grundsätzlich nur für eine einzige Waffe, einen einzigen wesentlichen Waffenbestandteil,
+einen einzigen besonders konstruierten Waffenbestandteil im Sinne von Artikel 5
+Absatz 1 Buchstabe a des Gesetzes oder ein einziges Waffenzubehör eines bestimmten Waffentyps erteilt werden. Sie sind zu befristen und können mit Auflagen verbunden werden.77
 2 Die Kantone erteilen Ausnahmebewilligungen insbesondere für:
-
-72
-73
-74
-75
-76
-77
-78
-
-20
 
 a.
 
@@ -1413,31 +1430,12 @@ b.
 
 verbotene Messer, die durch Behinderte oder bestimmte Berufsgruppen verwendet werden.
 
-Fassung gemäss Ziff. I der V vom 16. März 2001, in Kraft seit 1. Mai 2001
-(AS 2001 1009).
-Fassung gemäss Ziff. I der V vom 16. März 2001, in Kraft seit 1. Mai 2001
-(AS 2001 1009).
-Fassung gemäss Ziff. I der V vom 16. März 2001, in Kraft seit 1. Mai 2001
-(AS 2001 1009).
-Fassung gemäss Ziff. I der V vom 16. März 2001, in Kraft seit 1. Mai 2001
-(AS 2001 1009).
-Eingefügt durch Ziff. I der V vom 16. März 2001, in Kraft seit 1. Mai 2001
-(AS 2001 1009).
-Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
-(AS 2002 319).
-Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
-(AS 2002 319).
-
-Waffenverordnung
-
-514.541
-
 3 Personen, die über eine Waffenhandelsbewilligung verfügen, kann eine Bewilli-
 
 gung zur Einfuhr oder zur Vermittlung im Inland von mehr als einer Waffe, mehr als
 einem wesentlichen Waffenbestandteil, mehr als einem besonders konstruierten
 Waffenbestandteil im Sinne von Ártikel 5 Absatz 1 Buchstabe a des Gesetzes oder
-mehr als einem einzigen Waffenzubehör ausgestellt werden, sofern:79
+mehr als einem einzigen Waffenzubehör ausgestellt werden, sofern:78
 a.
 
 diese Personen nachweisen können, dass dies für die Sicherstellung der Bedürfnisse von Behörden im Sinne von Artikel 2 Absatz 1 des Gesetzes und
@@ -1446,7 +1444,7 @@ von Sicherheitsfirmen notwendig ist; oder
 b.
 
 diese Personen nachweisen können, dass die Bestellenden im Besitz einer
-Ausnahmebewilligung für die entsprechenden Waffen, wesentlichen Waffenbestandteile oder das Waffenzubehör sind.80
+Ausnahmebewilligung für die entsprechenden Waffen, wesentlichen Waffenbestandteile oder das Waffenzubehör sind.79
 
 Art. 49
 
@@ -1455,50 +1453,27 @@ Aufhebung bisherigen Rechts
 Es werden aufgehoben:
 a.
 
-die Verordnung vom 30. Juni 199381 über den Erwerb und das Tragen von
-Schusswaffen durch türkische Staatsangehörige;
-
-b.
-
-die Verordnung vom 18. Dezember 199182 über den Erwerb und das Tragen
-von Schusswaffen durch jugoslawische Staatsangehörige;
-
-c.
-
-die Verordnung vom 3. Juni 199683 über den Erwerb und das Tragen von
-Schusswaffen durch srilankische Staatsangehörige;
-
-d.
-
-die Verordnung vom 3. März 199784 über den Erwerb und das Tragen von
-Schusswaffen und Munition durch algerische Staatsangehörige.
-
-Art. 50
-
-Änderung bisherigen Rechts
-
-1. Die Verordnung vom 23. Dezember 197185 über verbotene giftige Stoffe wird wie
-folgt geändert:
-Art. 13
-Aufgehoben
-
+74
+75
+76
+77
+78
 79
-80
-81
-82
-83
-84
-85
 
+die Verordnung vom 30. Juni 199380 über den Erwerb und das Tragen von
+Schusswaffen durch türkische Staatsangehörige;
+Fassung gemäss Ziff. I der V vom 16. März 2001, in Kraft seit 1. Mai 2001
+(AS 2001 1009).
+Eingefügt durch Ziff. I der V vom 16. März 2001, in Kraft seit 1. Mai 2001
+(AS 2001 1009).
+Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
+(AS 2002 319).
+Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
+(AS 2002 319).
 Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
 (AS 2002 319).
 Eingefügt durch Ziff. I der V vom 16. März 2001, in Kraft seit 1. Mai 2001
 (AS 2001 1009).
-[AS 1993 2045 2410, 1996 3117]
-[AS 1992 23, 1994 2996, 1996 3118]
-[AS 1996 1861 2432]
-[AS 1997 808]
-SR 814.839
 
 21
 
@@ -1506,45 +1481,87 @@ SR 814.839
 
 Ausrüstung
 
-2. Die Verordnung vom 25. Februar 199886 über das Kriegsmaterial wird wie folgt
+b.
+
+die Verordnung vom 18. Dezember 199181 über den Erwerb und das Tragen
+von Schusswaffen durch jugoslawische Staatsangehörige;
+
+c.
+
+die Verordnung vom 3. Juni 199682 über den Erwerb und das Tragen von
+Schusswaffen durch srilankische Staatsangehörige;
+
+d.
+
+die Verordnung vom 3. März 199783 über den Erwerb und das Tragen von
+Schusswaffen und Munition durch algerische Staatsangehörige.
+
+Art. 50
+
+Änderung bisherigen Rechts
+
+1. Die Verordnung vom 23. Dezember 197184 über verbotene giftige Stoffe wird wie
+folgt geändert:
+Art. 13
+Aufgehoben
+2. Die Verordnung vom 25. Februar 199885 über das Kriegsmaterial wird wie folgt
 geändert:
 Art. 13 Abs. 1
 ...
-Art. 13 Abs. 2bisa
-...
+Art. 13 Abs. 2bis
+Aufgehoben
 Art. 21
 ...
-3.87 Die Verordnung vom 25. Februar 199888 über das Kriegsmaterial wird
-wie folgt geändert:
+3.86 Die Verordnung vom 25. Februar 199887 über das Kriegsmaterial wird wie folgt
+geändert:
 Art. 9a
 ...
+
+80
+81
+82
+83
+84
+85
+86
+87
+
+22
+
+[AS 1993 2045 2410, 1996 3117]
+[AS 1992 23, 1994 2996, 1996 3118]
+[AS 1996 1861 2432]
+[AS 1997 808]
+SR 813.39
+SR 514.511. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+Eingefügt durch Ziff. I der V vom 16. März 2001, in Kraft seit 1. Mai 2001
+(AS 2001 1009).
+SR 514.511. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+
+Waffenverordnung
+
+514.541
+
 Art. 9b
 ...
-Art. 5189
+Art. 5188
 Art. 52
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1999 in Kraft.
 
-86
-87
 88
-89
 
-22
-
-SR 514.511. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-Eingefügt durch Ziff. I der V vom 16. März 2001, in Kraft seit 1. Mai 2001
-(AS 2001 1009).
-SR 514.511. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 Aufgehoben durch Ziff. I der V vom 21. Nov. 2001 (AS 2002 319).
 
-Waffenverordnung
+23
 
 514.541
 
-Anhang90
+Ausrüstung
+
+Anhang89
 (Art. 35)
 
 Gebühren für die Behandlung von Bewilligungsgesuchen
@@ -1553,6 +1570,10 @@ Für die Behandlung von Bewilligungsgesuchen sowie das Aufbewahren beschlagnahmt
 Franken
 
 a.
+
+89
+
+24
 
 Waffenerwerbsschein für:
 1. Gasschusswaffen und Schreckschusswaffen
@@ -1595,25 +1616,25 @@ des Gesetzes
 120.—
 100.—
 
+d.
+
 Ausnahmebewilligungen für das Schiessen mit Seriefeuerwaffen
 (Art. 5 Abs. 3 WG)
 
 100.—
+
+e.
 
 Ausnahmebewilligung für die nicht gewerbsmässige Herstellung
 und den nicht gewerbsmässigen Umbau (Art. 19 WG)
 
 50.—
 
+f.
+
 Ausnahmebewilligung für verbotene Abänderungen (Art. 20 WG)
 
 50.—
-
-d.
-e.
-f.
-
-90
 
 20.—
 20.—
@@ -1621,14 +1642,12 @@ f.
 150.—
 50.—
 
-Eingefügt durch Ziff. II der V vom 21. Nov. 2001 (AS 2002 319). Bereinigt gemäss
-Ziff. I der V vom 26. Juni 2002, in Kraft seit 1. Aug. 2002 (AS 2002 2671).
+Eingefügt durch Ziff. II der V vom 21. Nov. 2001 (AS 2002 319). Bereinigt gemäss Ziff. I
+der V vom 26. Juni 2002, in Kraft seit 1. Aug. 2002 (AS 2002 2671).
 
-23
+Waffenverordnung
 
 514.541
-
-Ausrüstung
 
 Franken
 
@@ -1684,8 +1703,6 @@ i.
 m. Bewilligung für die Einfuhr von Waffen und Munition
 für Sicherheitsbegleiter (Art. 25a)
 
-24
-
 50.—
 
 n.
@@ -1708,15 +1725,22 @@ Staaten (Art. 9 Abs. 2)
 
 50.—
 
-q.
-
 Rahmenbewilligung für ausländische Fluggesellschaften
 (Art. 30 Abs. 3)
 
 500.—
 
-r.
-
 Waffentragbewilligung für Bedienstete ausländischer Fluggesellschaften (Art. 30 Abs. 4)
 
 50.—
+
+q.
+r.
+
+25
+
+514.541
+
+26
+
+Ausrüstung
