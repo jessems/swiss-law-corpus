@@ -1,0 +1,62 @@
+---
+jurisdiction: "SG"
+number: "217.29"
+title: "Grossratsbeschluss über den Ergänzungsbau der Hochschule St.Gallen für Wirtschafts- und Sozialwissenschaften"
+lang: "de"
+version: "1985-09-23"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/217.29/versions/183/show_as_json"
+lexfind: "https://www.lexfind.ch/fe/de/tol/15673"
+format: "lexwork"
+---
+
+217.29
+
+Grossratsbeschluss<br>über den Ergänzungsbau der Hochschule St.Gallen für Wirtschafts- und Sozialwissenschaften
+
+vom 22.09.1985 (Stand 23.09.1985)
+
+Der Grosse Rat des Kantons St.Gallen
+
+hat von der Botschaft des Regierungsrates vom 17./30. Oktober 1984[^1] Kenntnis genommen und
+
+beschliesst:[^2]
+
+###### Art. 1
+
+<sup>1</sup> Das Projekt und der Kostenvoranschlag von Fr. 31 675 000.– für den Ergänzungsbau der Hochschule St.Gallen werden genehmigt.
+
+###### Art. 2
+
+<sup>1</sup> Zur Deckung der Kosten wird nach Abzug der Beiträge ein Kredit von Fr. 12 755 500.– gewährt.
+
+<sup>2</sup> Der Kredit wird dem Vorschusskonto «Verwaltungsliegenschaften» mit einer 20jährigen Tilgungsfrist von 1986 bis 2005 belastet.
+
+###### Art. 3
+
+<sup>1</sup> Über Nachtragskredite für Mehrkosten, die auf die Teuerung oder auf ausserordentliche, nicht voraussehbare Umstände zurückgehen, beschliesst der Grosse Rat endgültig.
+
+###### Art. 4
+
+<sup>1</sup> Der Regierungsrat wird ermächtigt, im Rahmen des Kostenvoranschlages bauliche Änderungen zu beschliessen, soweit sie aus betrieblichen oder architektonischen Gründen notwendig sind und das Gesamtprojekt dadurch nicht wesentlich umgestaltet wird.
+
+###### Art. 5
+
+<sup>1</sup> Dieser Beschluss untersteht gemäss Art. 6 des Gesetzes über Referendum und Initiative[^3] dem obligatorischen Finanzreferendum.
+
+nGS 20–96
+
+# \* Änderungstabelle - Nach Bestimmung
+
+| Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 20–96 | 22.09.1985 | 23.09.1985 |
+
+# \* Änderungstabelle - Nach Erlassdatum
+
+| Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
+|---|---|---|---|---|
+| 22.09.1985 | 23.09.1985 | Erlass | Grunderlass | 20–96 |
+
+[^1]: ABl 1984, 1877.
+[^2]: Vom Grossen Rat erlassen am 8. Mai 1985; in der Volksabstimmung angenommen worden und rechtsgültig geworden am 22. September 1985; in Vollzug ab 23. September 1985.
+[^3]: sGS 125.1.
