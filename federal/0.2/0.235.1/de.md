@@ -4,8 +4,8 @@ sr: "0.235.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/422"
 title: "Übereinkommen vom 28. Januar 1981 zum Schutz des Menschen bei der automatischen Verarbeitung personenbezogener Daten"
 lang: "de"
-version: "1998-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/422/19980201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-422-19980201-de-pdf-a.pdf"
+version: "2004-07-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/422/20040713/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-422-20040713-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 5. Juni 19972
 Schweizerische Ratifikationsurkunde hinterlegt am 2. Oktober 1997
 Für die Schweiz in Kraft getreten am 1. Februar 1998
 
-(Stand am 17. September 2002)
+(Stand am 14. September 2004)
 
 Präambel
 Die Mitgliederstaaten des Europarats, die dieses Übereinkommen unterzeichnen –
@@ -31,8 +31,8 @@ Schutz der Rechte und Grundfreiheiten jedes Menschen, vor allem das Recht auf
 Achtung des Persönlichkeitsbereichs, zu erweitern,
 unter gleichzeitiger Bekräftigung, für eine Informationsfreiheit ohne Rücksicht auf
 Staatsgrenzen einzutreten,
-in Anerkennung der Notwendigkeit, die grundlegenden Werte der Achtung des Persönlichkeitsbereichs und des freien Informationsaustausches zwischen den Völkern
-in Einklang zu bringen –
+in Anerkennung der Notwendigkeit, die grundlegenden Werte der Achtung des
+Persönlichkeitsbereichs und des freien Informationsaustausches zwischen den Völkern in Einklang zu bringen –
 sind wie folgt übereingekommen:
 
 Kapitel I
@@ -41,21 +41,21 @@ Art. 1
 
 Gegenstand und Zweck
 
-Zweck dieses Übereinkommens ist es, im Hoheitsgebiet jeder Vertragspartei für jedermann ungeachtet seiner Staatsangehörigkeit oder seines Wohnorts sicherzustellen, dass seine Rechte und Grundfreiheiten, insbesondere sein Recht auf einen
+Zweck dieses Übereinkommens ist es, im Hoheitsgebiet jeder Vertragspartei für
+jedermann ungeachtet seiner Staatsangehörigkeit oder seines Wohnorts sicherzustellen, dass seine Rechte und Grundfreiheiten, insbesondere sein Recht auf einen
 Persönlichkeitsbereich, bei der automatischen Verarbeitung personenbezogener
 Daten geschützt werden («Datenschutz»).
 
 AS 2002 2847; BBl 1997 I 717
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der
-entsprechenden Ausgabe dieser Sammlung.
+Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe
+dieser Sammlung.
 2
 AS 2002 2845
 
 1
 
 0.235.1
-
 Art. 2
 
 Datenschutz
@@ -81,8 +81,10 @@ ganz oder teilweise mit Hilfe automatisierter Verfahren durchgeführt werden: da
 d.
 
 bedeutet «Verantwortlicher für die Datei/Datensammlung» die natürliche
-oder juristische Person, die Behörde, die Einrichtung oder jede andere Stelle, die nach dem innerstaatlichen Recht zuständig ist, darüber zu entscheiden, welchen Zweck die automatisierte Datei/Datensammlung haben soll,
-welche Arten personenbezogener Daten gespeichert und welche Verarbeitungsverfahren auf sie angewendet werden sollen.
+oder juristische Person, die Behörde, die Einrichtung oder jede andere Stelle,
+die nach dem innerstaatlichen Recht zuständig ist, darüber zu entscheiden,
+welchen Zweck die automatisierte Datei/Datensammlung haben soll, welche
+Arten personenbezogener Daten gespeichert und welche Verarbeitungsverfahren auf sie angewendet werden sollen.
 
 Art. 3
 
@@ -94,13 +96,12 @@ Dateien/Datensammlungen und automatische Verarbeitungen von personenbezogenen Da
 durch Erklärung an den Generalsekretär des Europarats bekanntgeben,
 a.
 
-dass er dieses Übereinkommen auf bestimmte Arten von automatisierten
-Dateien/Datensammlungen mit personenbezogenen Daten nicht anwendet,
-und hinterlegt ein Verzeichnis dieser Arten. In das Verzeichnis darf er jedoch Arten automatisierter Dateien/Datensammlungen nicht aufnehmen, die
-nach seinem innerstaatlichen Recht Datenschutzvorschriften unterliegen. Er
-ändert dieses Verzeichnis durch eine neue Erklärung, wenn weitere Arten
-von automatisierten Dateien/Datensammlungen mit personenbezogenen
-Daten seinen innerstaatlichen Datenschutzvorschriften unterstellt werden;
+dass er dieses Übereinkommen auf bestimmte Arten von automatisierten Dateien/Datensammlungen mit personenbezogenen Daten nicht anwendet, und
+hinterlegt ein Verzeichnis dieser Arten. In das Verzeichnis darf er jedoch
+Arten automatisierter Dateien/Datensammlungen nicht aufnehmen, die nach
+seinem innerstaatlichen Recht Datenschutzvorschriften unterliegen. Er ändert dieses Verzeichnis durch eine neue Erklärung, wenn weitere Arten von
+automatisierten Dateien/Datensammlungen mit personenbezogenen Daten
+seinen innerstaatlichen Datenschutzvorschriften unterstellt werden;
 
 b.
 
@@ -113,16 +114,21 @@ c.
 
 dass er dieses Übereinkommen auch auf Dateien/Datensammlungen mit personenbezogenen Daten anwendet, die nicht automatisch verarbeitet werden.
 
-3. Jeder Staat, der den Geltungsbereich dieses Übereinkommens durch eine Erklärung nach Absatz 2 Buchstabe b oder c erweitert hat, kann in dieser Erklärung bekannt geben, dass die Erweiterung nur für bestimmte Arten von Dateien/Daten2
+3. Jeder Staat, der den Geltungsbereich dieses Übereinkommens durch eine Erklärung nach Absatz 2 Buchstabe b oder c erweitert hat, kann in dieser Erklärung
+bekannt geben, dass die Erweiterung nur für bestimmte Arten von Dateien/Daten2
 
-Schutz des Menschen bei der automatischen Verarbeitung personenbezogener Daten 0.235.1
+Schutz des Menschen bei der automatischen Verarbeitung personenbezogener Daten
+
+0.235.1
 
 sammlungen mit personenbezogenen Daten gilt; er hinterlegt ein Verzeichnis dieser
 Arten.
 4. Hat eine Vertragspartei bestimmte Arten von automatisierten Dateien/Datensammlungen mit personenbezogenen Daten durch eine Erklärung nach Absatz 2
 Buchstabe a ausgeschlossen, so kann sie nicht verlangen, dass eine Vertragspartei,
-die diese Arten nicht ausgeschlossen hat, das Übereinkommen auf diese Arten anwendet.
-5. Ebenso kann eine Vertragspartei, die keine Erweiterung nach Absatz 2 Buchstabe b oder c vorgenommen hat, in diesen Punkten die Anwendung dieses Übereinkommens nicht verlangen von einer Vertragspartei, die eine solche Erweiterung vorgenommen hat.
+die diese Arten nicht ausgeschlossen hat, das Übereinkommen auf diese Arten
+anwendet.
+5. Ebenso kann eine Vertragspartei, die keine Erweiterung nach Absatz 2 Buchstabe b oder c vorgenommen hat, in diesen Punkten die Anwendung dieses Übereinkommens nicht verlangen von einer Vertragspartei, die eine solche Erweiterung
+vorgenommen hat.
 6. Die Erklärungen nach Absatz 2 werden mit Inkrafttreten des Übereinkommens
 für den Staat wirksam, der sie abgegeben hat, wenn sie im Zeitpunkt der Unterzeichnung oder der Hinterlegung seiner Ratifikations-, Annahme-, Genehmigungsoder Beitrittsurkunde abgegeben worden sind, oder drei Monate nach ihrem Eingang
 beim Generalsekretär des Europarats, wenn sie später abgegeben worden sind. Diese
@@ -152,8 +158,7 @@ und verarbeitet werden;
 
 b.
 
-müssen für festgelegte und rechtmässige Zwecke gespeichert sein und dürfen
-nicht so verwendet werden, dass es mit diesen Zwecken unvereinbar ist;
+müssen für festgelegte und rechtmässige Zwecke gespeichert sein und dürfen nicht so verwendet werden, dass es mit diesen Zwecken unvereinbar ist;
 
 c.
 
@@ -167,7 +172,6 @@ sein;
 3
 
 0.235.1
-
 e.
 
 Art. 6
@@ -186,7 +190,8 @@ Art. 7
 Datensicherung
 
 Für den Schutz personenbezogener Daten, die in automatisierten Dateien/Datensammlungen gespeichert sind, werden geeignete Sicherungsmassnahmen getroffen
-gegen die zufällige oder unbefugte Zerstörung, gegen zufälligen Verlust sowie unbefugten Zugang, unbefugte Veränderung oder unbefugtes Bekanntgeben.
+gegen die zufällige oder unbefugte Zerstörung, gegen zufälligen Verlust sowie
+unbefugten Zugang, unbefugte Veränderung oder unbefugtes Bekanntgeben.
 Art. 8
 
 Zusätzlicher Schutz für den Betroffenen
@@ -224,7 +229,9 @@ in diesem Artikel vorgesehenen.
 
 4
 
-Schutz des Menschen bei der automatischen Verarbeitung personenbezogener Daten 0.235.1
+Schutz des Menschen bei der automatischen Verarbeitung personenbezogener Daten
+
+0.235.1
 
 2. Eine Abweichung von den Artikeln 5, 6 und 8 ist zulässig, wenn sie durch das
 Recht der Vertragspartei vorgesehen und in einer demokratischen Gesellschaft eine
@@ -266,7 +273,8 @@ und innerstaatliches Recht
 
 1. Werden personenbezogene Daten, die automatisch verarbeitet werden oder für
 eine solche Verarbeitung beschafft worden sind, – mittels welcher Datenträger auch
-immer – über die Staatsgrenzen hinweg weitergegeben, so finden die folgenden Bestimmungen Anwendung.
+immer – über die Staatsgrenzen hinweg weitergegeben, so finden die folgenden
+Bestimmungen Anwendung.
 2. Eine Vertragspartei darf allein zum Zweck des Schutzes des Persönlichkeitsbereichs den grenzüberschreitenden Verkehr personenbezogener Daten in das Hoheitsgebiet einer anderen Vertragspartei nicht verbieten oder von einer besonderen
 Genehmigung abhängig machen.
 3. Jede Vertragspartei ist jedoch berechtigt, von Absatz 2 abzuweichen,
@@ -276,11 +284,9 @@ soweit ihr Recht für bestimmte Arten von personenbezogenen Daten oder
 automatisierten Dateien/Datensammlungen mit personenbezogenen Daten
 wegen der Beschaffenheit dieser Arten besondere Vorschriften enthält, es sei
 denn, die Vorschriften der anderen Vertragspartei sehen einen gleichwertigen Schutz vor;
-
 5
 
 0.235.1
-
 b.
 
 Datenschutz
@@ -346,9 +352,11 @@ c.
 
 den Zweck des Antrags.
 
-Schutz des Menschen bei der automatischen Verarbeitung personenbezogener Daten 0.235.1
+Schutz des Menschen bei der automatischen Verarbeitung personenbezogener Daten
 
 Art. 15
+
+0.235.1
 
 Sicherheiten bei Hilfeleistung durch bezeichnete Behörden
 
@@ -357,7 +365,8 @@ Auskünfte nur zu den Zwecken verwenden, die dem Antrag oder Ersuchen zugrunde
 liegen.
 2. Jede Vertragspartei sorgt dafür, dass die Personen, die der bezeichneten Behörde
 angehören oder in ihrem Namen handeln, durch entsprechende Verpflichtungen zur
-Geheimhaltung oder zur vertraulichen Behandlung dieser Auskünfte gebunden werden.
+Geheimhaltung oder zur vertraulichen Behandlung dieser Auskünfte gebunden
+werden.
 3. Es ist einer bezeichneten Behörde in keinem Fall erlaubt, nach Artikel 14 Absatz 2 im Namen eines im Ausland wohnenden Betroffenen von sich aus und ohne
 dessen ausdrückliche Zustimmung einen Antrag auf Unterstützung zu stellen.
 Art. 16
@@ -387,10 +396,13 @@ Kosten und Verfahren
 
 1. Für Hilfe, welche die Vertragsparteien einander nach Artikel 13 leisten, oder für
 Unterstützung, die sie Betroffenen im Ausland nach Artikel 14 leisten, werden keine
-Auslagen oder Gebühren ausser für Sachverständige und Dolmetscher erhoben. Diese Auslagen oder Gebühren werden von der Vertragspartei getragen, welche die ersuchende Behörde bezeichnet hat.
+Auslagen oder Gebühren ausser für Sachverständige und Dolmetscher erhoben.
+Diese Auslagen oder Gebühren werden von der Vertragspartei getragen, welche die
+ersuchende Behörde bezeichnet hat.
 2. Der Betroffene kann nicht verpflichtet werden, für Schritte, die im Hoheitsgebiet
 einer anderen Vertragspartei für ihn unternommen werden, höhere Auslagen oder
-Gebühren zu zahlen, als von Personen erhoben werden können, die im Hoheitsgebiet der betreffenden Vertragspartei wohnen.
+Gebühren zu zahlen, als von Personen erhoben werden können, die im Hoheitsgebiet
+der betreffenden Vertragspartei wohnen.
 3. Die sonstigen Einzelheiten im Zusammenhang mit der Hilfeleistung oder Unterstützung, insbesondere hinsichtlich der Form und der Verfahren sowie der zu verwendenden Sprachen, werden unmittelbar zwischen den beteiligten Vertragsparteien
 festgelegt.
 
@@ -451,7 +463,9 @@ der Vertreter der Vertragsparteien anwesend ist.
 
 8
 
-Schutz des Menschen bei der automatischen Verarbeitung personenbezogener Daten 0.235.1
+Schutz des Menschen bei der automatischen Verarbeitung personenbezogener Daten
+
+0.235.1
 
 Kapitel VI
 Änderungen
@@ -459,7 +473,9 @@ Art. 21
 
 Änderungen
 
-1. Änderungen dieses Übereinkommens können von einer Vertragspartei, vom Ministerkomitee des Europarats oder vom Beratenden Ausschuss vorgeschlagen werden.
+1. Änderungen dieses Übereinkommens können von einer Vertragspartei, vom
+Ministerkomitee des Europarats oder vom Beratenden Ausschuss vorgeschlagen
+werden.
 2. Der Generalsekretär des Europarats teilt jeden Änderungsvorschlag den Mitgliedstaaten des Europarats sowie jedem Nichtmitgliedstaat mit, der diesem Übereinkommen beigetreten ist oder der nach Artikel 23 eingeladen worden ist, ihm beizutreten.
 3. Darüber hinaus wird jede von einer Vertragspartei oder vom Ministerkomitee
 vorgeschlagene Änderung dem Beratenden Ausschuss übermittelt; dieser teilt dem
@@ -481,14 +497,14 @@ Inkrafttreten
 1. Dieses Übereinkommen liegt für die Mitgliedstaaten des Europarats zur Unterzeichnung auf. Es bedarf der Ratifikation, Annahme oder Genehmigung. Die Ratifikations-, Annahme- oder Genehmigungsurkunden werden beim Generalsekretär des
 Europarats hinterlegt.
 2. Dieses Übereinkommen tritt am ersten Tag des Monats in Kraft, der auf einen
-Zeitabschnitt von drei Monaten nach dem Tag folgt, an dem fünf Mitgliedstaaten
-des Europarats nach Absatz 1 ihre Zustimmung ausgedrückt haben, durch das Übereinkommen gebunden zu sein.
-3. Für jeden Mitgliedstaat, der später seine Zustimmung ausdrückt, durch das Übereinkommen gebunden zu sein, tritt es am ersten Tag des Monats in Kraft, der auf einen Zeitabschnitt von drei Monaten nach Hinterlegung der Ratifikations-, Annahmeoder Genehmigungsurkunde folgt.
+Zeitabschnitt von drei Monaten nach dem Tag folgt, an dem fünf Mitgliedstaaten des
+Europarats nach Absatz 1 ihre Zustimmung ausgedrückt haben, durch das Übereinkommen gebunden zu sein.
+3. Für jeden Mitgliedstaat, der später seine Zustimmung ausdrückt, durch das Übereinkommen gebunden zu sein, tritt es am ersten Tag des Monats in Kraft, der auf
+einen Zeitabschnitt von drei Monaten nach Hinterlegung der Ratifikations-, Annahme- oder Genehmigungsurkunde folgt.
 
 9
 
 0.235.1
-
 Art. 23
 
 Datenschutz
@@ -496,7 +512,8 @@ Datenschutz
 Beitritt von Nichtmitgliedstaaten
 
 1. Nach Inkrafttreten dieses Übereinkommens kann das Ministerkomitee des Europarats durch einen mit der in Artikel 20 Buchstabe d der Satzung vorgesehenen
-Mehrheit und mit einhelliger Zustimmung der Vertreter der Vertragsstaaten, die Anspruch auf einen Sitz im Komitee haben, gefassten Beschluss jeden Nichtmitgliedstaat des Rates einladen, dem Übereinkommen beizutreten.
+Mehrheit und mit einhelliger Zustimmung der Vertreter der Vertragsstaaten, die
+Anspruch auf einen Sitz im Komitee haben, gefassten Beschluss jeden Nichtmitgliedstaat des Rates einladen, dem Übereinkommen beizutreten.
 2. Für jeden beitretenden Staat tritt das Übereinkommen am ersten Tag des Monats
 in Kraft, der auf einen Zeitabschnitt von drei Monaten nach Hinterlegen der Beitrittsurkunde beim Generalsekretär des Europarats folgt.
 Art. 24
@@ -512,7 +529,8 @@ von drei Monaten nach Eingang der Erklärung beim Generalsekretär folgt.
 3. Jede nach den Absätzen 1 und 2 abgegebene Erklärung kann in Bezug auf jedes
 darin bezeichnete Hoheitsgebiet durch eine an den Generalsekretär des Europarats
 gerichtete Notifikation zurückgenommen werden. Die Zurücknahme wird am ersten
-Tag des Monats wirksam, der auf einen Zeitabschnitt von sechs Monaten nach Eingang der Notifikation beim Generalsekretär folgt.
+Tag des Monats wirksam, der auf einen Zeitabschnitt von sechs Monaten nach
+Eingang der Notifikation beim Generalsekretär folgt.
 Art. 25
 
 Vorbehalte
@@ -522,14 +540,16 @@ Art. 26
 
 Kündigung
 
-1. Jede Vertragspartei kann dieses Übereinkommen jederzeit durch eine an den Generalsekretär des Europarats gerichtete Notifikation kündigen.
+1. Jede Vertragspartei kann dieses Übereinkommen jederzeit durch eine an den
+Generalsekretär des Europarats gerichtete Notifikation kündigen.
 2. Die Kündigung wird am ersten Tag des Monats wirksam, der auf einen Zeitabschnitt von sechs Monaten nach Eingang der Notifikation beim Generalsekretär
 folgt.
 Art. 27
 
 Notifikationen
 
-Der Generalsekretär des Europarats notifiziert den Mitgliedstaaten des Rates und jedem Staat, der diesem Übereinkommen beigetreten ist:
+Der Generalsekretär des Europarats notifiziert den Mitgliedstaaten des Rates und
+jedem Staat, der diesem Übereinkommen beigetreten ist:
 
 10
 
@@ -541,7 +561,9 @@ b.
 
 jede Hinterlegung einer Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde;
 
-Schutz des Menschen bei der automatischen Verarbeitung personenbezogener Daten 0.235.1
+Schutz des Menschen bei der automatischen Verarbeitung personenbezogener Daten
+
+0.235.1
 
 c.
 
@@ -563,12 +585,13 @@ Archiv des Europarats hinterlegt wird. Der Generalsekretär des Europarats über
 
 Datenschutz
 
-Geltungsbereich des Übereinkommens am 1. März 2002
+Geltungsbereich des Übereinkommens am 13. Juli 2004
 Vertragsstaaten
 
 Ratifikation
 
 Belgien*
+Bulgarien
 Dänemark*
 Deutschland*
 Estland*
@@ -576,16 +599,20 @@ Finnland*
 Frankreich*
 Griechenland
 Irland*
-Island
+Island*
 Italien*
 Lettland*
-Litauen*
+Liechtenstein*
+Litauen
 Luxemburg*
+Malta*
 Niederlande*
 Norwegen*
 Österreich*
+Polen
 Portugal
-Schweden*
+Rumänien*
+Schweden
 Schweiz*
 Slowakei*
 Slowenien*
@@ -594,10 +621,12 @@ Tschechische Republik*
 Ungarn*
 Vereinigtes Königreich*
 Guernsey
-Insel Man
+Insel Man*
 Jersey
+Zypern*
 
 28. Mai
+18. September
 23. Oktober
 19. Juni
 14. November
@@ -608,12 +637,16 @@ Jersey
 25. März
 29. März
 30. Mai
+11. Mai
 1. Juni
 10. Februar
+28. Februar
 24. August
 20. Februar
 30. März
+23. Mai
 2. September
+27. Februar
 29. September
 2. Oktober
 13. September
@@ -625,10 +658,16 @@ Jersey
 26. August
 21. Januar
 26. August
+21. Februar
+
+*
+
+12
 
 In-Kraft-Treten
 
 1993
+2002
 1989
 1985
 2001
@@ -639,12 +678,16 @@ In-Kraft-Treten
 1991
 1997
 2001
+2004
 2001
 1988
+2003
 1993
 1984
 1988
+2002
 1993
+2002
 1982
 1997
 2000
@@ -656,8 +699,10 @@ In-Kraft-Treten
 1987
 1993
 1987
+2002
 
 1. September
+1. Januar
 1. Februar
 1. Oktober
 1. März
@@ -668,12 +713,16 @@ In-Kraft-Treten
 1. Juli
 1. Juli
 1. September
+1. September
 1. Oktober
+1. Juni
 1. Juni
 1. Dezember
 1. Oktober
 1. Juli
+1. September
 1. Januar
+1. Juni
 1. Oktober
 1. Februar
 1. Januar
@@ -685,8 +734,10 @@ In-Kraft-Treten
 1. Dezember
 1. Mai
 1. Dezember
+1. Juni
 
 1993
+2003
 1990
 1985
 2002
@@ -697,12 +748,16 @@ In-Kraft-Treten
 1991
 1997
 2001
+2004
 2001
 1988
+2003
 1993
 1985
 1988
+2002
 1994
+2002
 1985
 1998
 2001
@@ -714,371 +769,24 @@ In-Kraft-Treten
 1987
 1993
 1987
+2002
 
-*Erklärungen, siehe hiernach.
+Vorbehalte und Erklärungen siehe hiernach.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
+jener der Schweiz. Die französischen und englischen Texte können auf der Internet-Seite
+des Europarates: http://conventions.coe.int/treaty/FR/cadreprincipal htm eingesehen oder
+bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+
+Schutz des Menschen bei der automatischen Verarbeitung personenbezogener Daten
+
+0.235.1
 
 Erklärungen
-Belgien
-Nach Artikel 3 Absatz 2 Buchstabe a des Übereinkommens wendet Belgien das
-Übereinkommen nicht an
-
-12
-
-–
-
-auf die Verarbeitung personenbezogener Daten durch natürliche Personen,
-soweit sie ihrem Wesen nach zu privaten, familiären oder häuslichen Zwecken bestimmt ist und bleibt;
-
-–
-
-auf die Verarbeitung ausschliesslich solcher personenbezogener Daten, die
-kraft Gesetzes oder einer sonstigen Vollmacht bekanntgemacht werden;
-
-Schutz des Menschen bei der automatischen Verarbeitung personenbezogener Daten 0.235.1
-
-–
-
-auf die Verarbeitung ausschliesslich solcher personenbezogener Daten, die
-von der Person auf die sie sich beziehen, oder auf deren Veranlassung bekanntgemacht werden, sofern bei der Verarbeitung der Zweck dieser Bekanntmachung beachtet wird.
-
-Nach Artikel 3 Absatz 2 Buchstabe c des Übereinkommens wendet Belgien das
-Übereinkommen auch auf Dateien/Datensammlungen mit personenbezogenen Daten
-an, die auf nicht automatisierten Datenträgern geführt werden.
-Artikel 13
-Die für die Erteilung der Auskünfte nach Artikel 13 Absatz 3 Buchstabe a bezeichnete Behörde ist das
-Ministère de la Justice
-Administration des Affaires civiles et criminelles
-Place Poelaert, 3
-1000 Bruxelles
-Die für die Erteilung der Auskünfte nach Artikel 13 Absatz 3 Buchstabe b zuständige Behörde ist die
-Commission de la protection de la vie privée
-Place Poelaert, 3
-1000 Bruxelles
-Die nach Artikel 14 bezeichnete Behörde ist die
-Commission de la protection de la vie privée
-Place Poelaert, 3
-1000 Bruxelles
-Dänemark
-Das Übereinkommen findet keine Anwendung auf die Färöer und Grönland.
-Dänemark hat folgende Behörde nach Artikel 13 Absatz 2 Buchstabe a bezeichnet:
-Data Surveillance Authority (D.S.A.)
-(Registertilsynet)
-Christians Brygge 28, 4
-DK-1559 Copenhagen V
-Deutschland
-Deutschland geht davon aus, dass einem Auskunftsverlangen nach Artikel 8 Buchstabe b nicht entsprochen werden kann, wenn der Betroffene nicht imstande ist, sein
-Auskunftsverlangen hinreichend zu spezifizieren.
-Deutschland geht unter der Bezugnahme auf Abschnitt 67, Absatz 5 des erläuternden Berichts zu dem Übereinkommen davon aus, dass Artikel 12 Absatz 2 es einer
-Vertragspartei unbenommen lässt, in ihrem innerstaatlichen Datenschutzrecht Vorschriften vorzusehen, die im Einzelfall eine Weitergabe personenbezogener Daten
-mit Rücksicht auf schutzwürdige Belange des Betroffenen nicht erlauben.
-
-13
-
-0.235.1
-
-Artikel 13
-Die für den Bereich des Bundes zuständige Behörde:
-Bundesministerium des Innern
-Graurheindorfer Strasse 198
-53117 Bonn
-Die für den Bereich der Länder zuständigen Behörden:
-Baden-Württemberg
-Innenministerium Baden-Württemberg
-Dorotheenstrasse 6
-70173 Stuttgart
-Freistaat Bayern
-Bayerisches Staatsministerium des Innern
-Odeonsplatz 3
-80539 München
-Berlin
-Senatsverwaltung für Inneres von Berlin
-Fehrbelliner Platz 2
-10707 Berlin
-Brandenburg
-Ministerium des Innern des Landes Brandenburg
-Postfach 60 11 65
-14411 Potsdam
-Freie Hansestadt Bremen
-Senator für Inneres und Sport der Freien Hansestadt Bremen
-Postfach 10 15 05
-28203 Bremen
-Freie und Hansestadt Hamburg
-Finanzbehörde
-– Amt für Informations- und Kommunikationstechnik –
-Steckelhörn 12 (Gotenhof)
-20457 Hamburg
-Hessen
-Hessisches Ministerium des Innern und für Europaangelegenheiten
-Friedrich-Ebert-Allee 12
-65185 Wiesbaden
-Mecklenburg-Vorpommern
-Innenminister des Landes
-Mecklenburg-Vorpommern
-Karl-Marx-Strasse 1
-19055 Schwerin
-
-14
-
-Datenschutz
-
-Schutz des Menschen bei der automatischen Verarbeitung personenbezogener Daten 0.235.1
-
-Niedersachsen
-Niedersächsisches Innenministerium
-Postfach 2 21
-30002 Hannover
-Nordrhein-Westfalen
-Innenministerium des Landes
-Nordrhein-Westfalen
-40190 Düsseldorf
-Rheinland-Pfalz
-Ministerium des Innern und für Sport
-Postfach 32 80
-55022 Mainz
-Saarland
-Ministerium des Innern des Saarlandes
-Postfach 10 24 41
-66024 Saarbrücken
-Freistaat Sachsen
-Sächsisches Staatsministerium des Innern
-01095 Dresden
-Sachsen-Anhalt
-Ministerium des Innern des Landes Sachsen-Anhalt
-Postfach 35 60
-39010 Magdeburg
-Schleswig-Holstein
-Innenminister des Landes
-Schleswig Holstein
-Düsternbrooker Weg 92
-24105 Kiel
-Freistaat Thüringen
-Innenministerium Thüringen
-Postfach 2 61
-99006 Erfurt
-Estland
-Gemäss Artikel 3 Absatz 2 Buchstabe a des Übereinkommens erklärt die Republik
-Estland, dass sie das genannte Übereinkommen auf die Verarbeitung personenbezogener Daten durch Privatpersonen zu privaten Zwecken nicht anwendet.
-Gemäss Artikel 13 Absatz 2 Buchstabe a des Übereinkommens, bezeichnet die Republik Estland das Datenschutzbüro als zuständige Behörde.
-
-15
-
-0.235.1
-
-Datenschutz
-
-Finnland
-Finnland bezeichnet folgende zuständige Behörde:
-Data Protection Ombudsman
-Kauppakartanonkatu 7 A 41
-P.O. Box 31
-00931 Helsinki
-Finnland
-Frankreich
-Frankreich erklärt im Einklang mit Artikel 3 Absatz 2 Buchstabe c, dass es dieses
-Übereinkommen auch auf Dateien/Datensammlungen mit personenbezogenen Daten
-anwendet, die nicht automatisch verarbeitet werden.
-Frankreich bezeichnet die folgende zuständige Behörde:
-Commission Nationale de l’Informatique et des Libertés
-21, rue Saint-Guillaume
-75007 Paris
-Irland
-1. Die Regierung von Irland möchte eine Erklärung nach Artikel 3 Absatz 2 Buchstabe a des Übereinkommens dahingehend abgeben, dass das Übereinkommen auf
-folgende Arten von automatisierten Dateien/Datensammlungen, die in Abschnitt 1
-Absatz 4 des Datenschutzgesetzes von 1988 aufgeführt sind, keine Anwendung findet:
-a.
-
-personenbezogene Daten, die nach Auffassung des Justizministers oder des
-Verteidigungsministers zur Wahrung der Sicherheit des Staates geführt werden oder zu irgendeiner Zeit geführt wurden;
-
-b.
-
-personenbezogene Daten, die nach Auffassung des Justizministers zur Wahrung der Sicherheit des Staates geführt werden oder zu irgendeiner Zeit geführt wurden;
-
-c.
-
-personenbezogene Daten, die von einer natürlichen Person geführt werden
-und nur die Gestaltung ihrer persönlichen, familiären oder Haushaltsangelegenheiten betreffen oder die von einer natürlichen Person nur als Freizeitbeschäftigung geführt werden.
-
-2. Die Regierung von Irland hat als zuständige Behörde nach Artikel 13 Absatz 2
-Buchstabe a bezeichnet:
-Mr. Dónal Linehan
-Data Protection Commissioner
-Earl Court
-Adelaide Road
-Dublin 2
-Irland
-
-16
-
-Schutz des Menschen bei der automatischen Verarbeitung personenbezogener Daten 0.235.1
-
-Italien
-Italien erklärt nach Artikel 3 Absatz 2 Buchstabe a des Übereinkommens, dass es
-das Übereinkommen nicht auf die Verarbeitung personenbezogener Daten durch
-natürliche Personen anwendet, sofern diese Daten nicht zur systematischen Mitteilung oder zur Bekanntgabe bestimmt sind.
-–
-
-Verzeichnis nach Artikel 3 Absatz 2 Buchstabe a:
-Verarbeitung personenbezogener Daten durch natürliche Personen für ausschliesslich persönliche Zwecke, sofern die Daten nicht zur systematischen
-Mitteilung oder zur Bekanntgabe bestimmt sind.
-
-Italien erklärt nach Artikel 3 Absatz 2 Buchstabe b des Übereinkommens, dass es
-das Übereinkommen auch auf die Verarbeitung personenbezogener Daten über juristische Personen, Personengruppen, Stiftungen und Vereinigungen anwendet.
-Italien erklärt nach Artikel 3 Absatz 2 Buchstabe c des Übereinkommens, dass es
-das Übereinkommen auch auf Daten anwendet, die ohne Zuhilfenahme elektronischer oder automatisierter Mittel klassiert werden.
-Italien erklärt, dass die für die Zusammenarbeit und gegenseitig Hilfeleistung zwischen den Vertragsparteien nach Kapitel IV des Übereinkommens bezeichnete Behörde der: «Garante per la tutela delle persone e di altre soggetti rispetto al trattamento dei dati personali» ist, der seinen provisorischen Sitz bei der Abgeordnetenkammer, Palazzo Montecitorio, I-00100 Rom, hat.
-Lettland
-Nach Artikel 3 Absatz 2 Buchstabe a des Übereinkommens erklärt die Republik
-Lettland, dass sie das besagte Übereinkommen auf folgende Kategorien automatisierter personenbezogener Datenbanken nicht anwendet:
-1.
-
-jene die Träger eines Staatsgeheimnisses sind;
-
-2.
-
-jene die durch öffentliche Stellen hinsichtlich der nationalen Sicherheit und
-der Strafgesetzgebung geführt werden.
-
-Nach Artikel 13 Absatz 2 Buchstabe a des Übereinkommens bezeichnet die Republik Lettland die folgende zuständige Behörde:
-Data State Inspection
-Kr. Barona Street 5-4
-Riga, LV-1050
-Latvia
-Litauen
-Nach Artikel 13 Absatz 2 Buchstabe a des Übereinkommens bezeichnet die Republik Litauen die folgende zuständige Behörde:
-Bureau d’Etat pour la Protection des données
-Gedimino pr.27/2
-LT-2600 Vilnius
-Lituanie
-
-17
-
-0.235.1
-
-Datenschutz
-
-Luxemburg
-Luxemburg erklärt, dass es sich im Rahmen des Artikels 3 Absatz 2 Buchstabe a des
-Übereinkommens das Recht vorbehält, das Übereinkommen nicht anzuwenden
-a.
-
-auf Datenbanken, die auf Grund eines Gesetzes oder einer sonstigen Vorschrift der Öffentlichkeit zugänglich sind,
-
-b.
-
-auf Datenbanken, die ausschliesslich mit dem Eigentümer der Datenbank zusammenhängende Daten enthalten,
-
-c.
-
-auf Datenbanken, die für Rechnung völkerrechtlicher Einrichtungen angelegt werden.
-
-Luxemburg bezeichnet als zuständige Behörde für die Hilfeleistung bei der Durchführung dieses Übereinkommens die
-Commission consultative instituée par la loi du 31 mars 1979 réglementant l’utilisation des données nominatives dans les traitement informatiques
-c/o Ministère de la Justice,
-L-2910 Luxemburg.
-Niederlande
-Im Einklang mit Artikel 24 Absatz 1 findet das Übereinkommen auf das Königreich
-in Europa Anwendung.
-Nach Artikel 3 Absatz 2 Buchstabe a des Übereinkommens erklärt das Königreich
-der Niederlande (für das Königreich in Europa) folgendes:
-
-18
-
-I.
-
-Das Übereinkommen findet keine Anwendung auf folgende Dateien/Datensammlungen mit personenbezogenen Daten:
-– Dateien/Datensammlungen mit personenbezogenen Daten, die wegen
-ihrer Beschaffenheit für den persönlichen oder häuslichen Gebrauch
-bestimmt sind;
-– Dateien/Datensammlungen mit personenbezogenen Daten, die ausschliesslich zum Zweck der Information der Öffentlichkeit durch Presse, Rundfunk oder Fernsehen geführt werden;
-– Bücher und andere schriftliche Veröffentlichung oder dazugehörige
-Verzeichnisse;
-– Dateien/Datensammlungen mit personenbezogenen Daten, die in Archiven geführt werden, die von Gesetzes wegen für diesen Zweck bestimmt sind;
-– Dateien/Datensammlungen mit personenbezogenen Daten, die von Gesetzes wegen angelegt wurden und öffentlich zugänglich sein müssen;
-– Dateien/Datensammlungen mit personenbezogenen Daten, die zum
-Zweck der Durchführung des Wahlgesetzes («Kieswet») geführt werden.
-
-II.
-
-Das Übereinkommen findet bisher keine Anwendung auf folgende Dateien/Datensammlungen mit personenbezogenen Daten:
-
-Schutz des Menschen bei der automatischen Verarbeitung personenbezogener Daten 0.235.1
-
-–
-
-–
-
-–
-
-–
-
-Dateien/Datensammlungen mit personenbezogenen Daten, die aufgrund
-oder infolge des Gesetzes über Strafregister und Führungszeugnisse
-(«Wet op de justitiële documentatie en op de verklaringen omtrent he
-gedrag») angelegt worden sind:
-Dateien/Datensammlungen mit personenbezogenen Daten, die auftgrund des Gesetzes über Einwohner- und Aufenthaltsregister («Wet bevolkings- en verblijfsregisters») angelegt worden sind;
-das Zentralregister der Studierenden an Einrichtungen der höheren Bildung, das aufgrund des Gesetzes über die Hochschulbildung, des Gesetzes über weiterführende Berufsbildung und des Gesetzes über die offene Universität («Wet op het wetenschappelijk onderwijs, Wet op het
-hoger beroepsonderwijs, Wet op de open universiteit») angelegt worden
-ist, sowie
-Dateien/Datensammlungen über Registrierungsnummern zugelassener
-Fahrzeuge und über ausgestellte Führerscheine, die aufgrund des Strassenverkehrsgesetzes («Wegenverkeerswet») angelegt worden sind.
-
-Nach Artikel 13 Absatz 2 Buchstabe a des Übereinkommens ist die vom Königreich
-der Niederlande bezeichnete Behörde (für das Königreich in Europa) die
-Registratiekamer
-Postbus 3011
-NL-2280 GA Rijswijk
-Niederlande
-Norwegen
-Das Übereinkommen findet keine Anwendung auf private personenbezogene Datensammlungen, die nicht im privaten Bereich, oder von Gesellschaften oder Stiftungen
-verwendet werden.
-Das Übereinkommen findet auch auf Informationen über Vereinigungen und Stiftungen Anwendung.
-Das Übereinkommen findet keine Anwendung auf Spitzbergen (Svalbard).
-Norwegen bestimmt folgende Behörde gemäss Artikel 13 Absatz 2 Buchstabe a:
-Datatilsynet
-Postboks 8177 Dep.
-N-Oslo 1
-Österreich
-Die Republik Österreich geht davon aus, dass der Begriff «Bekanntgeben» den Begriffen «Übermitteln» und «Überlassen» des § 3 Z 9 und Z 10 des Österreichischen
-Datenschutzgesetzes in der Fassung der Novelle BGBL Nr. 370/1986 entspricht.
-Die Republik Österreich geht davon aus, dass dieser Verpflichtung (Art. 5e) durch
-die Regelungen des Österreichischen Datenschutzgesetzes über die Löschung von
-Daten auf Antrag des Betroffenen in vollem Umfang entsprochen ist.
-Die Republik Österreich geht davon aus, das sich der Inhalt der Wendung «durch
-das Recht der Vertragspartei vorgesehen» im Einleitungssatz des Artikel 9 Absatz 2
-19
-
-0.235.1
-
-Datenschutz
-
-der Konvention mit dem Inhalt der Wendung «gesetzlich vorgesehen» in Artikel 8
-Absatz 2 der Europäischen Menschenrechtskonvention3 deckt, und dass es daher mit
-der Konvention vereinbar ist, wenn nach dem österreichischen Grundrecht auf Datenschutz eine Einschränkung dieses Grundrechts nur dann zulässig ist, wenn sie
-vom Gesetz vorgesehen wird.
-Die Republik Österreich geht weiters davon aus, dass die Einschränkung zugunsten
-der «Währungsinteressen des Staates» in Artikel 9 Absatz 2 Buchstabe a der Konvention in Verbindung mit der Einschränkung des Absatz 2 Buchstabe b in seinem
-Umfang der in Artikel 8 Absatz 2 der Europäischen Menschenrechtskonvention enthaltenen Einschränkung zugunsten des «wirtschaftlichen Wohles eines Landes» entspricht.
-Entsprechend dem Artikel 13 Absatz 2 wird mitgeteilt, dass die für die Hilfeleistung
-bei der Durchführung dieses Übereinkommens zuständige Behörde in Österreich ist:
-Bundeskanzleramt
-Ballhausplatz 2
-A-1014 Wien
-Gemäss Artikel 3 Absatz 2 Buchstabe b wird bekanntgegeben, dass Österreich dieses Übereinkommen auch auf Informationen über Personengruppen, Vereinigungen,
-Stiftungen, Gesellschaften, Körperschaften oder andere Stellen anwendet, die unmittelbar oder mittelbar aus natürlichen Personen bestehen, unabhängig davon, ob diese
-Stellen Rechtspersönlichkeit besitzen oder nicht (juristische Personen oder Personengemeinschaften im Sinne des § 3 Z 2 des Datenschutzgesetzes).
-Schweden
-Schweden bestimmt folgende Behörde gemäss Artikel 13 Absatz 2 Buchstabe a:
-The Data Inspection Board
-Box 12050
-S-102 22 Stockholm
-Schweiz4
-A.
+Schweiz3
 
 3
-4
 
-20
+A.
 
 Die Schweiz gibt gemäss Artikel 3 des Übereinkommens die nachstehende
 Erklärung ab:
@@ -1091,129 +799,19 @@ kantonalen Parlamenten im Rahmen ihrer Beratungen angelegt
 und benutzt werden,
 b. Datensammlungen des Internationalen Komitees vom Roten
 Kreuz,
-
-SR 0.101
-Art. 2 des BB vom 5. Juni 1997 (AS 2002 2845)
-
-Schutz des Menschen bei der automatischen Verarbeitung personenbezogener Daten 0.235.1
-
-c.
+c. Sammlungen von Personendaten, die eine natürliche Person ausschliesslich zum persönlichen Gebrauch bearbeitet und deren Daten sie nicht an Aussenstehende bekanntgibt.
 
 B.
-
-Sammlungen von Personendaten, die eine natürliche Person ausschliesslich zum persönlichen Gebrauch bearbeitet und deren Daten sie nicht an Aussenstehende bekanntgibt.
 
 Der «Eidgenössische Datenschutzbeauftragte» ist die für die Hilfeleistung
 bei der Durchführung des Übereinkommens zuständige Behörde.
 
-Slowakei
-Nach Artikel 13 Absatz 2 des Übereinkommens, bezeichnet die Slowakei die folgende zuständige Behörde:
-The Government Commissioner
-for the Protection of Personal Data in Information Systems
-and Inspection Unit für the Protection of Personal Data
-Government Office of the Slovak Republic
-Namestie slobody 1
-SK-813709 Bratislava 1
-Slovak Republic
-Slowenien
-Slowenien bestimmt nach Artikel 13 Absatz 2 folgende zuständige Behörde:
-Ministry of Justice of the Republic of Slovenia
-0-RåHâDQWRYHF
-Counsellor to the Government
-(Chief of the Data Protection Sector)
-äXSDQþLþHYD
-6100 Ljubljana
-Spanien
-Zuständige Behörde:
-Ministerio de Justicia
-Secretaría General Técnica
-San Bernardo, 45
-28071 Madrid
-España
-Tschechische Republik
-Office for Personal Data
-Protection
-Büro zum Schutz bei der automatischen Verarbeitung
-personenbezogener Daten
-Havelkova 22
-130 00 Praha 3
+Art. 2 des BB vom 5. Juni 1997 (AS 2002 2845)
 
-21
+13
 
 0.235.1
 
-Datenschutz
-
-Ungarn
-Die Regierung der Republik Ungarn erklärt hiermit nach Artikel 3 Absatz 2 Buchstabe c des Übereinkommens, dass sie das Übereinkommen auch auf Daten anwendet, die ohne Zuhilfenahme elektronischer oder automatischer Datenverarbeitung
-klassiert werden.
-Im Einklang mit Artikel 13 Absatz 2 Buchstabe a des Übereinkommens wurde das
-Justizministerium der Republik Ungarn von der Regierung der Republik Ungarn als
-die Behörde bezeichnet, die dafür zuständig ist, den Vertragsparteien bei der Durchführung des Übereinkommens Hilfe zu leisten.
-Die Adresse des Justizministeriums der Republik Ungarn lautet:
-Igazságügyi Minisztérium
-H-1363 Budapest
-Szalay u. 16
-Vereinigtes Königreich
-Artikel 3.2
-Das Vereinigte Königreich macht die folgende auf das Vereinigte Königreich beschränkte Erklärung:
-Das Vereinigte Königreich wird das Übereinkommen auf personenbezogene Datensammlungen anwenden, die nicht automatisch verarbeitet werden, welche aber in einem sachdienlichen Karteisystem gehalten werden. «Sachdienliches Karteisystem»
-bedeutet, jegliche personenbezogene Datensammlung, die obwohl, sie nicht automatisch mittels gezielten Befehlen verarbeitet wird, im Gesamten solcherart strukturiert ist, dass sie Hinweise auf Einzelpersonen enthält oder nach Kriterien abgelegt
-ist, die es ermöglichen, eine spezifische Information betreffend eine bestimmte Einzelperson ohne weitere Nachforschung einzusehen.
-Auf Jersey, Guernsey und die Insel Man beschränkte Erklärung:
-Das Übereinkommen wird auf folgende Kategorien automatisierter personenbezogener Dateien/ Datensammlungen nicht angewendet:
-
-22
-
-a.
-
-Lohn- und Rentenregister: personenbezogene Daten, welche eigens dazu angelegt wurden, die Entlohnung und Renten des Personals oder Abzüge davon zu berechnen;
-
-b.
-
-Buchhaltungs- und Umsatzdateien: personenbezogene Datensammlungen,
-die ausschliesslich zum Zwecke der Kontenführung oder zur Umsatzkontrolle geführt werden;
-
-c.
-
-Kraft des Gesetzes der Öffentlichkeit zugängliche Informationen: personenbezogene Daten, welche der Öffentlichkeit aufgrund eines Erlasses zugänglich sein müssen.
-
-Schutz des Menschen bei der automatischen Verarbeitung personenbezogener Daten 0.235.1
-
-Erklärung nur für die Insel Man:
-Nach Artikel 3 Absatz 2 Buchstabe a des Übereinkommens findet das Übereinkommen keine Anwendung auf Dateien/Datensammlungen mit personenbezogenen Daten, die lediglich für die Verteilung oder zum Zweck der Aufzeichnung der Verteilung oder Lieferung von Gegenständen, Informationen oder Dienstleistungen an die
-Betroffenen geführt werden.
-Nach Artikel 13 Absatz 2 Buchstaben a des Übereinkommens sind die bezeichneten
-Behörden
-Für das Vereinigte Königreich:
-The Information Commissioner
-Wycliffe House, Water Lane, Wilmslow
-Cheshire, SK9 5AF
-Für die Vogtei Guernsey:
-The Data Protection Commissioner
-Sir Charles Frossard House, PO Box 43
-La Charroterie
-St Peter Port, Guernsey, GY1 1FH
-Für die Vogtei Jersey:
-The Data Protection Registrar
-The Data Protection Registry
-Morier House
-Halkett Place
-St Helier – Jersey JE1 1DD
-Für die Insel Man:
-The Isle of Man Data Protection Registrar
-Willow House, Main Road, Onchan,
-Isle of Man, IM3 4PR
-Artikel 24
-Ausser dem Vereinigten Königreich von Grossbritannien und Nordirland wird das
-Übereinkommen auch auf die Vogtei Jersey und die Vogtei Guernsey angewendet.
-Am 21. Januar 1993 hat die Regierung des Vereinigten Königreichs erklärt, dass das
-Übereinkommen auf die Insel Man angewendet wird, ein Hoheitsgebiet dessen internationale Beziehungen in ihrer Zuständigkeit liegen.
-
-23
-
-0.235.1
-
-24
+14
 
 Datenschutz
