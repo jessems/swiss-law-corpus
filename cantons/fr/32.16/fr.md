@@ -1,0 +1,61 @@
+---
+jurisdiction: "FR"
+number: "32.16"
+title: "Tarif der Parteientschädigungen in Strafsachen"
+lang: "fr"
+version: "1998-12-01"
+source: "https://www.lexfind.ch/tolv/19664/fr"
+lexfind: "https://www.lexfind.ch/fe/de/tol/4549"
+format: "pdf"
+---
+
+32.16
+Tarif
+du 16 novembre 1998
+
+des indemnités de partie en matière pénale
+
+Le Conseil d’Etat du canton de Fribourg
+Vu l’article 241 al. 3 du code du 14 novembre 1996 de procédure pénale
+(CPP) ;
+Sur la proposition de la Direction de la justice, de la police et des affaires
+militaires,
+
+Arrête :
+Art. 1
+
+Frais de représentation ou d’assistance
+a) Honoraires
+Les honoraires alloués pour la représentation ou l’assistance de la partie
+sont fixés entre 200 et 5000 francs. Dans les affaires d’une ampleur ou
+d’une complexité particulière, le maximum s’élève à 20 000 francs.
+Art. 2
+b) Débours
+1 Les débours nécessaires à la conduite de l’affaire sont remboursés au prix
+coûtant, sous réserve des alinéas 2 et 3.
+2 Il est calculé 30 centimes par photocopie isolée (format A4) ; lorsque de
+nombreuses photocopies pouvaient être réalisées ensemble, l’autorité peut
+réduire ce montant par copie.
+3 Les indemnités de déplacement, englobant tous les frais (transport, repas,
+etc.) ainsi que le temps consacré au déplacement, sont fixées
+conformément à l’arrêté fixant les indemnités de déplacement des avocats.
+Art. 3
+Autres frais de la partie
+L’indemnité pour les autres frais de la partie comprend notamment les frais
+de déplacement et la compensation d’une éventuelle perte de gain.
+
+1
+
+32.16
+Art. 4
+Fixation
+La personne qui demande une indemnité doit faire parvenir à l’autorité un
+récapitulatif des opérations effectuées et, au besoin, les pièces justificatives
+des débours engagés.
+Art. 5
+Entrée en vigueur et publication
+1 Ce tarif entre en vigueur le 1er décembre 1998.
+2 Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et
+imprimé en livrets.
+
+2
