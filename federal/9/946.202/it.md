@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/1697_1697_1697"
 title: "Legge federale del 13 dicembre 1996 sul controllo dei beni utilizzabili a fini civili e militari, dei beni militari speciali e dei beni strategici (Legge sul controllo dei beni a duplice impiego, LBDI)"
 short: "LBDI"
 lang: "it"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1697_1697_1697/20030101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1697_1697_1697-20030101-it-pdf-a.pdf"
+version: "2004-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1697_1697_1697/20040801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1697_1697_1697-20040801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,10 +17,10 @@ e militari e sui beni militari speciali
 946.202
 
 (Legge sul controllo dei beni a duplice impiego, LBDI)
-del 13 dicembre 1996 (Stato 26 novembre 2002)
+del 13 dicembre 1996 (Stato 27 luglio 2004)
 
 L’Assemblea federale della Confederazione Svizzera,
-vista la competenza della Confederazione in materia di affari esteri1;
+vista la competenza della Confederazione in materia di affari esteri1,
 visto l’articolo 64bis della Costituzione federale2;3
 visto il messaggio del Consiglio federale del 22 febbraio 19954,
 decreta:
@@ -41,25 +41,25 @@ Campo d’applicazione
 speciali che sono oggetto di accordi internazionali.
 2 Il Consiglio federale determina quali beni a duplice impiego e quali beni militari
 
-speciali, oggetto di misure di controllo internazionali non obbligatorie dal profilo
-del diritto internazionale, rientrano nel campo d’applicazione della presente legge.
-3 La presente legge è applicabile soltanto in quanto non siano applicabili la legge fe-
+speciali, oggetto di misure di controllo internazionali non obbligatorie dal profilo del
+diritto internazionale, rientrano nel campo d’applicazione della presente legge.
+3 La presente legge è applicabile soltanto in quanto non siano applicabili la legge
 
-derale del 13 dicembre 19965 sul materiale bellico e la legge del 23 dicembre 1959
+federale del 13 dicembre 19965 sul materiale bellico e la legge del 23 dicembre 1959
 sull’energia nucleare6.
 
 RU 1997 1697
 1
-A questa attribuzione di competenza corrisponde l’art. 54 cpv. 1 della Cost. del 18 apr.
-1999 (RS 101).
+A questa attribuzione di competenza corrisponde l’art. 54 cpv. 1 della Cost. del
+18 apr. 1999 (RS 101).
 2
 [CS 1 3]. A questa disposizione corrisponde l’art. 123 della Cost. del 18 apr. 1999
 (RS 101).
 3
-Nuovo testo giusta il n. I 4 della LF del 22 giu. 2001 concernente il coordinamento della
-legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni
-utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248 256; FF 2000
-2971).
+Nuovo testo giusta il n. I 4 della LF del 22 giu. 2001 concernente il coordinamento
+della legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni
+utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248 256,
+FF 2000 2971).
 4
 FF 1995 II 1106
 5
@@ -70,7 +70,6 @@ RS 732.0
 1
 
 946.202
-
 Art. 3
 
 Commercio con l’estero
@@ -88,8 +87,8 @@ beni a duplice impiego: beni utilizzabili a fini civili e militari;
 
 c.
 
-beni militari speciali: beni concepiti o modificati a fini militari, pur non essendo armi, munizioni, esplosivi, oggetti da combattimento o per
-l’istruzione al combattimento, come pure velivoli d’esercitazione con punti
+beni militari speciali: beni concepiti o modificati a fini militari, pur non
+essendo armi, munizioni, esplosivi, oggetti da combattimento o per l’istruzione al combattimento, come pure velivoli d’esercitazione con punti
 d’aggancio;
 
 d.
@@ -125,7 +124,8 @@ Art. 5
 
 Sostegno ad altre misure internazionali
 
-Per sostenere misure di controllo internazionali non obbligatorie dal profilo del diritto internazionale e per quanto tali misure siano sostenute anche dai principali
+Per sostenere misure di controllo internazionali non obbligatorie dal profilo del
+diritto internazionale e per quanto tali misure siano sostenute anche dai principali
 partner commerciali della Svizzera, il Consiglio federale può, per l’importazione,
 l’esportazione, il transito e la mediazione di beni:
 
@@ -141,10 +141,10 @@ b.
 
 ordinare misure di sorveglianza.
 
-Nuovo testo giusta il n. I 4 della LF del 22 giu. 2001 concernente il coordinamento della
-legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni
-utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248 256; FF 2000
-2971).
+Nuovo testo giusta il n. I 4 della LF del 22 giu. 2001 concernente il coordinamento
+della legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni
+utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248 256,
+FF 2000 2971).
 
 L sul controllo dei beni a duplice impiego
 
@@ -162,7 +162,8 @@ l’attività prevista contravviene ad accordi internazionali;
 
 b.
 
-l’attività prevista contravviene a misure di controllo internazionali non obbligatorie dal profilo del diritto internazionale, sostenute dalla Svizzera;
+l’attività prevista contravviene a misure di controllo internazionali non
+obbligatorie dal profilo del diritto internazionale, sostenute dalla Svizzera;
 
 c.
 
@@ -170,11 +171,13 @@ sono state ordinate misure coercitive corrispondenti conformemente alla
 legge sugli embarghi del 22 marzo 20028.9
 
 1bis L’autorizzazione è pure rifiutata se vi è motivo di ritenere che l’attività prevista è
+
 destinata a sostenere cerchie terroristiche o il crimine organizzato.10
 2 L’autorizzazione per beni militari speciali è pure rifiutata qualora le Nazioni Unite
-o Stati che con la Svizzera partecipano a misure internazionali di controllo delle esportazioni, come pure i principali partner commerciali della Svizzera, vietano
-l’esportazione di tali beni.
 
+o Stati che con la Svizzera partecipano a misure internazionali di controllo delle
+esportazioni, come pure i principali partner commerciali della Svizzera, vietano
+l’esportazione di tali beni.
 Art. 7
 
 Revoca dell’autorizzazione
@@ -183,15 +186,15 @@ Revoca dell’autorizzazione
 
 modo tale che sono adempiute le condizioni di un rifiuto secondo l’articolo 6.
 2 L’autorizzazione può essere revocata se le condizioni e gli oneri ad essa connessi
-non sono rispettati.
 
+non sono rispettati.
 Art. 8
 
 Misure nei confronti di singoli Paesi di destinazione
 
-1 In applicazione di accordi internazionali, il Consiglio federale può escludere il ri-
+1 In applicazione di accordi internazionali, il Consiglio federale può escludere il
 
-lascio dell’autorizzazione per taluni Paesi di destinazione.
+rilascio dell’autorizzazione per taluni Paesi di destinazione.
 2 Il Consiglio federale può prevedere agevolazioni o eccezioni a misure di controllo
 
 nei confronti di taluni Paesi di destinazione, in particolare per:
@@ -210,12 +213,12 @@ Paesi che partecipano alle misure di controllo non obbligatorie dal profilo
 del diritto internazionale, sostenute dalla Svizzera.
 
 RS 946.231
-Nuovo testo giusta l’art. 17 n. 2 della legge sugli embarghi del 22 mar. 2002, in vigore
-dal 1° gen. 2003 (RS 946.231).
+Nuovo testo giusta l’art. 17 n. 2 della legge sugli embarghi del 22 mar. 2002, in vigore dal
+1° gen. 2003 (RS 946.231).
 Introdotto dal n. I 4 della LF del 22 giu. 2001 concernente il coordinamento della
 legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni
-utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248 256; FF 2000
-2971).
+utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248 256,
+FF 2000 2971).
 
 3
 
@@ -228,9 +231,9 @@ Art. 9
 
 Obbligo d’informazione
 
-1 Chi presenta una domanda di autorizzazione o è titolare di un’autorizzazione è te-
+1 Chi presenta una domanda di autorizzazione o è titolare di un’autorizzazione è
 
-nuto a fornire agli organi di controllo tutte le informazioni e i documenti necessari
+tenuto a fornire agli organi di controllo tutte le informazioni e i documenti necessari
 per la valutazione globale o per i relativi controlli.
 2 Chi sottostà in un altro modo alle misure di controllo della presente legge è pure
 
@@ -248,12 +251,12 @@ se vi è sospetto di reato.
 organi d’inchiesta dell’Amministrazione delle dogane. Se vi sono indizi di infrazioni
 alla presente legge, possono fare intervenire gli organi di polizia federali competenti.
 3 Gli organi di controllo possono, nel quadro degli obiettivi della presente legge,
-
 trattare dati personali. Tra i dati personali degni di particolare protezione, possono
 essere trattati soltanto quelli concernenti procedimenti e sanzioni amministrative o
 penali. Possono essere trattati ulteriori dati personali degni di particolare protezione,
 se indispensabili per la trattazione del singolo caso.
 4 Essi sono tenuti al segreto d’ufficio e adottano nel loro ambito tutte le precauzioni
+
 necessarie per evitare lo spionaggio economico.
 
 Sezione 4: Procedura e rapporti
@@ -266,7 +269,8 @@ Art. 1211
 
 Rimedi giuridici
 
-La procedura di ricorso contro decisioni fondate sulla presente legge è retta dalle disposizioni generali della procedura amministrativa federale.
+La procedura di ricorso contro decisioni fondate sulla presente legge è retta dalle
+disposizioni generali della procedura amministrativa federale.
 
 11
 
@@ -274,8 +278,8 @@ La procedura di ricorso contro decisioni fondate sulla presente legge è retta d
 
 Nuovo testo giusta il n. I 4 della LF del 22 giu. 2001 concernente il coordinamento della
 legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni
-utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248 256; FF 2000
-2971).
+utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248 256,
+FF 2000 2971).
 
 L sul controllo dei beni a duplice impiego
 
@@ -325,12 +329,13 @@ esercita o fa esercitare la mediazione di beni, li fornisce o li fa fornire, li 
 f.
 
 procura a un terzo beni, sapendo o potendo presumere che saranno deviati
-direttamente o indirettamente verso un destinatario finale al quale non potrebbero essere forniti,
+direttamente o indirettamente verso un destinatario finale al quale non
+potrebbero essere forniti,
 
 è punito con la detenzione o con la multa sino a un milione di franchi.
-2 Nei casi gravi, la pena è della reclusione fino a dieci anni. In via accessoria può es-
+2 Nei casi gravi, la pena è della reclusione fino a dieci anni. In via accessoria può
 
-sere pronunciata la multa fino a cinque milioni di franchi.
+essere pronunciata la multa fino a cinque milioni di franchi.
 3 Se l’autore ha agito per negligenza, la pena è della detenzione fino a sei mesi o
 
 della multa fino a 100 000 franchi.
@@ -348,7 +353,6 @@ secondo gli articoli 9 e 10 capoverso 1 o fornisce false indicazioni in merito;
 5
 
 946.202
-
 b.
 
 Commercio con l’estero
@@ -361,8 +365,9 @@ punibile secondo un’altra fattispecie penale,
 è punito con l’arresto o la multa fino a 100 000 franchi.
 2 Il tentativo e la complicità sono punibili.
 3 Se l’autore ha agito per negligenza, la pena è della multa fino a 40 000 franchi.
-4 L’azione penale si prescrive in cinque anni. In caso d’interruzione, il termine ordinario della prescrizione non può essere superato di più della metà.
+4 L’azione penale si prescrive in cinque anni. In caso d’interruzione, il termine ordi-
 
+nario della prescrizione non può essere superato di più della metà.
 Art. 15a12
 
 Inosservanza di prescrizioni d’ordine
@@ -387,47 +392,49 @@ Infrazioni commesse nell’ambito della conduzione aziendale
 
 Se l’infrazione è commessa nell’ambito della conduzione aziendale, è applicabile
 l’articolo 6 della legge federale sul diritto penale amministrativo13.
-Art. 17
+Art. 1714
 
 Confisca di materiale
 
 Il giudice, indipendentemente dalla punibilità di una data persona, ordina la confisca
 del materiale in causa se e nella misura in cui non è data la garanzia di un ulteriore
-impiego conforme al diritto. Il materiale confiscato come pure il prodotto eventuale
-della realizzazione sono devoluti alla Confederazione.
-Art. 18
-
-Giurisdizione, obbligo di denuncia
-
-1 Il perseguimento e il giudizio delle infrazioni ai sensi degli articoli 14 e 15 sotto-
-
-stanno alla giurisdizione penale federale.14
+impiego conforme al diritto. Il materiale confiscato nonché l’eventuale ricavo della
+realizzazione sono devoluti alla Confederazione fatta salva l’applicazione della
+legge federale del 19 marzo 200415 sulla ripartizione dei valori patrimoniali confiscati.
 
 12
 
 13
 14
+15
 
 6
 
 Introdotto dal n. I 4 della LF del 22 giu. 2001 concernente il coordinamento della
 legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni
-utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248 256; FF 2000
-2971).
+utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248 256,
+FF 2000 2971).
 RS 313.0
-Nuovo testo giusta il n. I 4 della LF del 22 giu. 2001 concernente il coordinamento della
-legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni
-utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248 256; FF 2000
-2971).
+Nuovo testo giusta il n. 6 dell'all. alla LF del 19 mar. 2004 sulla ripartizione dei valori
+patrimoniali confiscati, in vigore dal 1° ago. 2004 (RS 312.4).
+RS 312.4
 
 L sul controllo dei beni a duplice impiego
 
+Art. 18
+
 946.202
 
-1bis Le infrazioni di cui all’articolo 15a sono perseguite e giudicate secondo la legge
+Giurisdizione, obbligo di denuncia
 
-federale del 22 marzo 197415 sul diritto penale amministrativo.16
-2 Le autorità preposte al rilascio delle autorizzazioni e al controllo, gli organi di polizia cantonali e comunali nonché le autorità doganali sono tenuti a denunciare al
+1 Il perseguimento e il giudizio delle infrazioni ai sensi degli articoli 14 e 15 sotto-
+
+stanno alla giurisdizione penale federale.16
+1bis Le infrazioni di cui all’articolo 15a sono perseguite e giudicate secondo la legge
+federale del 22 marzo 197417 sul diritto penale amministrativo.18
+2 Le autorità preposte al rilascio delle autorizzazioni e al controllo, gli organi di
+
+polizia cantonali e comunali nonché le autorità doganali sono tenuti a denunciare al
 Ministero pubblico della Confederazione le infrazioni alla presente legge che hanno
 accertato o di cui hanno avuto notizia nell’esercizio delle loro funzioni.
 
@@ -446,7 +453,8 @@ Assistenza amministrativa tra autorità svizzere ed estere
 1 Le autorità federali competenti in materia d’esecuzione, di controllo, di preven-
 
 zione dei reati e di perseguimento penale possono collaborare con le autorità estere
-competenti nonché con organizzazioni o consessi internazionali e coordinare le indagini qualora:
+competenti nonché con organizzazioni o consessi internazionali e coordinare le
+indagini qualora:
 a.
 
 sia necessario all’applicazione della presente legge o di prescrizioni straniere
@@ -464,8 +472,29 @@ sessi internazionali la comunicazione dei dati necessari. A tale scopo, esse pos
 fornire loro dati concernenti:
 a.
 
+16
+
+17
+18
+
 la natura, la quantità, il luogo di destinazione e d’utilizzazione, l’impiego
 nonché il destinatario dei beni;
+
+Nuovo testo giusta il n. I 4 della LF del 22 giu. 2001 concernente il coordinamento
+della legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni
+utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248 256,
+FF 2000 2971).
+RS 313.0
+Introdotto dal n. I 4 della LF del 22 giu. 2001 concernente il coordinamento della
+legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni
+utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248 256,
+FF 2000 2971).
+
+7
+
+946.202
+
+Commercio con l’estero
 
 b.
 
@@ -477,35 +506,25 @@ le modalità finanziarie dell’operazione.
 
 3 Se lo Stato estero accorda la reciprocità, le autorità federali di cui al capoverso 1
 
-possono, di propria iniziativa o su domanda, comunicare i dati secondo il capoverso
-2, a condizione che l’autorità estera assicuri che tali dati:
+possono, di propria iniziativa o su domanda, comunicare i dati secondo il capoverso 2, a condizione che l’autorità estera assicuri che tali dati:
 a.
-15
-16
 
 saranno trattati unicamente per scopi conformi alla presente legge e
-RS 313.0
-Introdotto dal n. I 4 della LF del 22 giu. 2001 concernente il coordinamento della
-legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni
-utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248 256; FF 2000
-2971).
-
-7
-
-946.202
 
 b.
 
-Commercio con l’estero
-
 saranno utilizzati in un procedimento penale soltanto se ottenuti successivamente secondo le disposizioni sull’assistenza giudiziaria internazionale.
 
-4 Le autorità federali menzionate nel capoverso 1 possono comunicare i dati in questione anche alle organizzazioni e consessi internazionali alle condizioni previste al
-capoverso 3; in tal caso si può tuttavia rinunciare al requisito della reciprocità.
-5 Sono salve le disposizioni sull’assistenza giudiziaria internazionale in materia pe-
+4 Le autorità federali menzionate nel capoverso 1 possono comunicare i dati in que-
 
-nale.
-Art. 2117
+stione anche alle organizzazioni e consessi internazionali alle condizioni previste al
+capoverso 3; in tal caso si può tuttavia rinunciare al requisito della reciprocità.
+5 Sono
+
+salve le disposizioni sull’assistenza giudiziaria internazionale in materia
+
+penale.
+Art. 2119
 
 Servizio d’informazione
 
@@ -518,10 +537,10 @@ Art. 22
 Esecuzione
 
 1 Il Consiglio federale emana le disposizioni d’esecuzione.
-2 Il Dipartimento federale dell’economia18 può tenere a giorno gli elenchi stabiliti
+2 Il Dipartimento federale dell’economia20 può tenere a giorno gli elenchi stabiliti
 
-dal Consiglio federale in applicazione degli articoli 2 capoversi 1 e 2 e 8 capoverso
-2 lettera b.
+dal Consiglio federale in applicazione degli articoli 2 capoversi 1 e 2 e 8 capoverso 2
+lettera b.
 Art. 23
 
 Referendum ed entrata in vigore
@@ -529,18 +548,18 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° ottobre 199719
+Data dell’entrata in vigore: 1° ottobre 199721
 
-17
-
-18
 19
+
+20
+21
 
 8
 
-Nuovo testo giusta il n. I 4 della LF del 22 giu. 2001 concernente il coordinamento della
-legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni
-utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248 256; FF 2000
-2971).
+Nuovo testo giusta il n. I 4 della LF del 22 giu. 2001 concernente il coordinamento
+della legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni
+utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248 256,
+FF 2000 2971).
 Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
 DCF del 25 giu. 1997 (RU 1997 1703).
