@@ -1,0 +1,42 @@
+---
+jurisdiction: "CH"
+sr: "0.632.401.814"
+eli: "https://fedlex.data.admin.ch/eli/cc/1987/204_204_204"
+title: "Echange de lettres du 14 juillet 1986 entre la Suisse et la Commission des CE concernant les exportations de la Communauté vers la Suisse de fruits et légumes"
+lang: "fr"
+version: "1987-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/204_204_204/19870101/fr/xml/fedlex-data-admin-ch-eli-cc-1987-204_204_204-19870101-fr-xml-2.xml"
+format: "akn"
+---
+
+(Etat le 5 novembre 1999)0.632.401.814Nicht löschen bitte "[^1] " !!
+
+0.632.401.814
+
+Echange de lettres du 14 juillet 1986<br>entre la Suisse et la Commission des CE<br>concernant les exportations de la Communauté<br>vers la Suisse de fruits et légumes
+
+Approuvé par l’Assemblée fédérale le 8 octobre 1986[^2]<br>Entré en vigueur le 1<sup>er</sup> janvier 1987
+
+Texte original
+
+Bruxelles, le 14 juillet 1986
+
+Monsieur,
+
+J’ai l’honneur d’accuser réception de votre lettre de ce jour libellée comme suit:
+
+- «Me référant aux protocoles additionnels[^3] aux accords entre la Confédération suisse et les Communautés européennes à la suite de l’adhésion du Royaume d’Espagne et de la République portugaise aux Communautés et à d’autres accords signés aujourd’hui, je vous confirme que la Confédération suisse part de l’idée que, à la suite de l’adhésion du Royaume d’Espagne et de la République portugaise, les exportations de fruits et légumes de la Communauté vers la Suisse ne compromettront pas l’écoulement de la production indigène à des prix équitables.
+- Elle a pris note de la volonté commune des deux parties de maintenir entre elles les contacts les plus étroits en vue de contribuer au déroulement harmonieux des échanges pendant les campagnes de commercialisation des fruits et légumes et, au cas où des problèmes d’écoulement devaient se poser, d’entrer en consultations et, le cas échéant, de prendre des mesures appropriées.
+- Je vous prie de bien vouloir confirmer votre accord sur une telle forme de coopération.»
+
+J’ai l’honneur de vous confirmer l’accord de la Communauté économique européenne.
+
+Veuillez agréer, Monsieur, l’assurance de ma très haute considération.
+
+|  | Au nom du Conseil<br>des Communautés européennes: |
+|---|---|
+|  | David Hannay<br>G. Giola |
+
+[^1]: RO 1987 204; FF 1986 III 1
+[^2]: Art. 1er let. g de l’AF du 8 oct. 1986 (RO 1987 118)
+[^3]: RS 0.632.401.81, 0.632.401.82 et FF 1986 III 80
