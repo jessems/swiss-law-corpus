@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/1202_1202_1202"
 title: "Bundesgesetz vom 10. Oktober 1997 über die Rüstungsunternehmen des Bundes (BGRB)"
 short: "BGRB"
 lang: "de"
-version: "2001-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1202_1202_1202/20010701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1202_1202_1202-20010701-de-pdf-a.pdf"
+version: "2003-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1202_1202_1202/20030201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1202_1202_1202-20030201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 934.21
 
 (BGRB)
-vom 10. Oktober 1997 (Stand am 26. Juni 2001)
+vom 10. Oktober 1997 (Stand am 28. Januar 2003)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 64 der Bundesverfassung1,2
@@ -49,13 +49,10 @@ Beteiligungsgesellschaft
 1 Die Beteiligungen des Bundes an den Aktiengesellschaften werden durch eine Be-
 
 teiligungsgesellschaft in der Form einer Aktiengesellschaft des privaten Rechts gehalten.
-2 Die Aktionärsrechte des Bundes an der Beteiligungsgesellschaft werden nach der
+2 Der Bundesrat bezeichnet das Departement, das die Aktionärsrechte des Bundes an
 
-Gründung durch das VBS wahrgenommen; es hält sich dabei an die vom Bundesrat
-formulierte Eignerstrategie.
-3 Eine Abtretung der Kapital- oder Stimmenmehrheit des Bundes an Dritte bedarf
-
-der Zustimmung der Bundesversammlung.
+der Beteiligungsgesellschaft nach der Gründung wahrnimmt; das Departement hält
+sich dabei an die vom Bundesrat formulierte Eignerstrategie.5
 
 AS 1998 1202
 1
@@ -69,14 +66,21 @@ BBl 1997 III 769
 4
 Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997. Diese Änd. ist im
 ganzen Erlass berücksichtigt.
+5
+Fassung gemäss Anh. Ziff. II 12 des BG vom 22. März 2002 über die Anpassung von
+Organisationsbestimmungen des Bundesrechts, in Kraft seit 1. Febr. 2003 (AS 2003 187
+188; BBl 2001 3845).
 
 1
 
 934.21
 
-Art. 4
-
 Verarbeitende Industrie
+
+3 Eine Abtretung der Kapital- oder Stimmenmehrheit des Bundes an Dritte bedarf
+der Zustimmung der Bundesversammlung.
+
+Art. 4
 
 Vertretung im Verwaltungsrat
 
@@ -97,7 +101,7 @@ schaften des privaten Rechts übergeführt.
 henden Rüstungsbetriebe werden unter Beachtung anerkannter Bewertungsgrundsätze in die Aktiengesellschaften eingebracht.
 3 Der Bundesrat regelt die Einzelheiten.
 
-Art. 5a5
+Art. 5a6
 
 Rekapitalisierung
 
@@ -109,7 +113,7 @@ Aktiengesellschaften für deren angemessene Ausstattung mit Eigenkapital.
 Umfang der erforderlichen Rekapitalisierung. Die dem Bund daraus entstehende
 Belastung wird in der Bestandesrechnung des Bundes aktiviert und zu Lasten der
 Erfolgsrechnung über mehrere Jahre abgeschrieben.
-Art. 5b6
+Art. 5b7
 
 Nachträgliche Erhöhung des Deckungskapitals
 
@@ -124,12 +128,9 @@ angemessene Eigenkapitalausstattung der Rüstungsunternehmen. Massgebend sind
 die beim Abschluss der Dossierbereinigung geltenden Rechnungslegungsstandards.
 Der Bundesrat bestimmt die Art der Durchführung sowie den Zeitpunkt und den
 Umfang der erforderlichen Rekapitalisierung.
-3 Die Belastung, die dem Bund aus den Absätzen 1 und 2 entsteht, wird in der Be-
 
-standesrechnung des Bundes aktiviert und zu Lasten der Erfolgsrechnung über mehrere Jahre abgeschrieben.
-
-5
 6
+7
 
 2
 
@@ -140,9 +141,12 @@ Eingefügt durch Ziff. I des BG vom 6. Okt. 2000, in Kraft seit 1. Juli 2001
 
 Rüstungsunternehmen des Bundes – BG
 
-Art. 6
-
 934.21
+
+3 Die Belastung, die dem Bund aus den Absätzen 1 und 2 entsteht, wird in der Be-
+
+standesrechnung des Bundes aktiviert und zu Lasten der Erfolgsrechnung über mehrere Jahre abgeschrieben.
+Art. 6
 
 Anstellungsverhältnisse
 
@@ -156,23 +160,23 @@ Art. 7
 
 Änderung bisherigen Rechts
 
-1.7 Das Verwaltungsorganisationsgesetz8 wird wie folgt geändert:
+1.8 Das Verwaltungsorganisationsgesetz9 wird wie folgt geändert:
 Art. 58 Abs. 1 Bst. C
 ...
-2. Das Militärgesetz9 wird wie folgt geändert:
+2. Das Militärgesetz10 wird wie folgt geändert:
 Art. 123 Abs. 2 Bst. a
 ...
-3. Das Finanzhaushaltgesetz10 wird wie folgt geändert:
+3. Das Finanzhaushaltgesetz11 wird wie folgt geändert:
 Art. 37 Sachüberschrift
 Aufgehoben
 Art. 38
 Aufgehoben
 
-7
 8
-
 9
+
 10
+11
 
 Diese Änd.ist mit der Inkraftsetzung des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997 (SR 172.010) hinfällig geworden.
 [AS 1979 114, 1983 170 931 Art. 59 Ziff. 2, 1985 699, 1987 226 Ziff. II 2 808,
@@ -196,9 +200,9 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Mai 199811
+Datum des Inkrafttretens: 1. Mai 199812
 
-11
+12
 
 4
 
