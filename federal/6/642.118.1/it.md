@@ -4,8 +4,8 @@ sr: "642.118.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1363_1363_1363"
 title: "Ordinanza del DFF del 10 febbraio 1993 sulla deduzione delle spese professionali delle persone esercitanti un'attività lucrativa dipendente ai fini dell'imposta federale diretta (Ordinanza sulle spese professionali)"
 lang: "it"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1363_1363_1363/20030101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1363_1363_1363-20030101-it-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1363_1363_1363/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1363_1363_1363-20040101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ dipendente ai fini dell’imposta federale diretta
 
 642.118.1
 
-del 10 febbraio 1993 (Stato 6 agosto 2002)
+del 10 febbraio 1993 (Stato 16 settembre 2003)
 
 Il Dipartimento federale delle finanze,
 visto l’articolo 26 della legge federale del 14 dicembre 19901 sull’imposta federale
@@ -25,7 +25,6 @@ visto l’articolo 1 lettera a dell’ordinanza del Consiglio federale del
 18 dicembre 19912 su deleghe di competenza al Dipartimento delle finanze per
 quanto concerne l’imposta federale diretta,
 ordina:
-
 Art. 1
 
 Principio
@@ -63,7 +62,6 @@ RS 642.118
 1
 
 642.118.1
-
 Art. 4
 
 Imposte
@@ -120,8 +118,10 @@ prezzo inferiore a dette aliquote.
 
 non possono essere presi a domicilio all’ora consueta.
 5 Il totale dei giorni di lavoro a turni o notturno dev’essere attestato dal datore di
+
 lavoro nel certificato di salario.
 6 Le deduzioni forfettarie di cui ai capoversi 1 o 2 non possono essere rivendicate
+
 contemporaneamente con quelle indicate all’articolo 9 capoverso 2.
 
 2
@@ -137,10 +137,11 @@ Altre spese professionali
 
 1 Sono considerate altre spese professionali per le quali è possibile rivendicare la
 
-deduzione forfettaria di cui all’articolo 3, le spese richieste dall’esercizio
-dell’attività professionale per attrezzi e strumenti di lavoro (compresi hard e software EED), riviste e libri specializzati, l’uso di una camera privata per scopi professionali, abiti di lavoro, l’usura particolare delle scarpe e degli abiti, lavori pesanti, ecc.
-Sono salve la giustificazione di spese più elevate (art. 4) nonché la deduzione di
-spese di perfezionamento o di riqualificazione professionale (art. 8).
+deduzione forfettaria di cui all’articolo 3, le spese richieste dall’esercizio dell’attività
+professionale per attrezzi e strumenti di lavoro (compresi hard e software EED),
+riviste e libri specializzati, l’uso di una camera privata per scopi professionali, abiti
+di lavoro, l’usura particolare delle scarpe e degli abiti, lavori pesanti, ecc. Sono salve
+la giustificazione di spese più elevate (art. 4) nonché la deduzione di spese di perfezionamento o di riqualificazione professionale (art. 8).
 2 La deduzione forfettaria va ridotta in modo adeguato se l’attività lucrativa dipen-
 
 dente è esercitata solamente durante una parte dell’anno o a tempo parziale.
@@ -160,7 +161,6 @@ Soggiorno fuori domicilio
 sano di conseguenza la notte ma che, i giorni festivi, rientrano regolarmente al proprio domicilio fiscale, possono dedurre le spese supplementari del soggiorno fuori
 domicilio.
 2 Per le spese supplementari causate dai pasti presi fuori casa sono fissate deduzioni
-
 forfettarie (art. 3). È esclusa la giustificazione di spese più elevate.
 3 Per le spese supplementari causate dall’alloggio possono essere dedotte le spese
 
@@ -197,56 +197,21 @@ Imposte
 
 Appendice4
 (art. 3)
-Le deduzioni forfettarie secondo l’articolo 3 ammontano a:
-Deduzione forfettaria per
-
-Spese di trasporto del veicolo privato (art. 5 cpv. 3)
-– bicicletta, ciclomotore,
+Le deduzioni forfettarie secondo l’art. 3 ammontano per l’anno di calcolo 2004 a:
+Spese di trasporto del veicolo privato
+(art. 5 cpv. 3)
+– bicicletta,
+ciclomotore,
 l’anno
 motoleggera5
-6
-– motocicletta
+– motocicletta6
 il km7
 – automobile
 il km8
-
-Anno di calcolo
-2001
-Fr.
-
-2002
-Fr.
-
-2003
-Fr.
-
-700.—
-
-700.—
-
-700.—
-
-–.40
-–.65
-
-–.40
-–.65
-
-–.40
-–.65
-
-14.—
-3000.—
-
-14.—
-3000.—
-
-14.—
-3000.—
-
 Spese supplementari per pasti
-a. Per i pasti presi fuori casa, rispettivamente in caso di
-lavoro a turni o notturno (art. 6 cpv. 1 e 2)
+a. Per i pasti presi fuori casa,
+rispettivamente in caso di lavoro a turni o notturno
+(art. 6 cpv. 1 e 2)
 – deduzione intera
 per ogni pasto principale
 rispettivamente al giorno
@@ -255,40 +220,32 @@ l’anno
 per ogni pasto principale
 rispettivamente al giorno
 l’anno
-b. Per soggiorno fuori domicilio (art. 9 cpv. 2)
+b. Per soggiorno fuori domicilio
+(art. 9 cpv. 2)
 – deduzione intera
 al giorno
 l’anno
-9
-– deduzione parziale
 al giorno
+– deduzione parziale9
 l’anno
 
+Fr.
+
+700.—
+–.40
+–.65
+
+14.—
+3000.—
 7.—
 1500.—
-
-7.—
-1500.—
-
-7.—
-1500.—
-
 28.—
 6000.—
 21.—
 4500.—
 
-28.—
-6000.—
-21.—
-4500.—
-
-28.—
-6000.—
-21.—
-4500.—
-
-Altre spese professionali (art. 7 cpv. 1)
+Altre spese professionali
+(art. 7 cpv. 1)
 3 % del salario netto,
 minimo l’anno
 massimo l’anno
@@ -296,22 +253,11 @@ massimo l’anno
 1900.—
 3800.—
 
-1900.—
-3800.—
-
-1900.—
-3800.—
-
-Professione accessoria occasionale (art. 10)
+Professione accessoria occasionale
+(art. 10)
 20 % del reddito netto,
 minimo l’anno
 massimo l’anno
-
-700.—
-2200.—
-
-700.—
-2200.—
 
 700.—
 2200.—
@@ -322,17 +268,20 @@ massimo l’anno
 7
 
 8
+
 9
 
 4
 
 Introdotta dal n. I dell’O del DFF del 29 giu. 1994 (RU 1994 1673). Nuovo testo giusta il
-n. I dell’O del DFF del 26 giu. 2002, in vigore dal 1° gen 2003 (RU 2002 2474).
+n. I dell’O del DFF del 21 ago. 2003, in vigore dal 1° gen. 2004 (RU 2003 3309).
 Cilindrata fino a 50 cm3, targa di controllo su fondo giallo.
 Cilindrata oltre 50 cm3, targa di controllo su fondo bianco.
-È salvo l’articolo 5 capoverso 4 (tariffa graduale delle deduzioni forfettarie in rapporto
+È salvo l’art. 5 cpv. 4 (tariffa graduale delle deduzioni forfettarie in rapporto ai chilometri
+percorsi, deduzione per il viaggio di andata e ritorno a mezzogiorno limitata alla
+deduzione massima accordata per pasti presi fuori casa).
+È salvo l’art. 5 cpv. 4 (tariffa graduale delle deduzioni forfettarie in rapporto
 ai chilometri percorsi, deduzione per il viaggio di andata e ritorno a mezzogiorno limitata
 alla deduzione massima accordata per pasti presi fuori casa).
-Vedi nota 7.
-La deduzione parziale dev’essere applicata se, conformemente all’articolo 6 capoverso 2,
-per uno dei pasti principali è concessa soltanto la mezza deduzione.
+La deduzione parziale dev’essere applicata se, conformemente all’art. 6 cpv. 2, per uno
+dei pasti principali è concessa soltanto la mezza deduzione.
