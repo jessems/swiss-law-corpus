@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Ordinanza del 20 settembre 1999 sull'agevolazione doganale secondo l'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OAD"
 lang: "it"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20010101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20010101-it-pdf-a.pdf"
+version: "2001-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20010401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20010401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’agevolazione doganale secondo l’impiego
 631.146.31
 
 (Ordinanza sulle agevolazioni doganali, OADo)
-del 20 settembre 1999 (Stato 20 febbraio 2001)
+del 20 settembre 1999 (Stato 10 aprile 2001)
 
 Il Dipartimento federale delle finanze,
 visto il decreto del Consiglio federale del 21 luglio 19421 che delega al
@@ -172,7 +172,7 @@ prodotti alimentari o
 come foraggio di complemento per animali
 giovani
 come uova di trasformazione destinate all’industria alimentare
-come uova di trasformazione destinate all’industria alimentare, per l'ottenimento di tuorli liquidi
+come uova di trasformazione destinate all’industria alimentare, per l’ottenimento di tuorli liquidi
 destinati alla fabbricazione di maionese, salse per
 insalata e prodotti simili
 ai sensi degli art. 114 –
@@ -197,14 +197,15 @@ peso lordo
 
 1.––
 
-Aggiornato dal n. I dell'O del DFF del 29 set. 1999 (RU 1999 2706), dal n. I dell'O del
-DFF del 30 nov. 1999 (RU 1999 3550 ), dal n. II dell'O del DFF del 10 dic. 1999 (RU
-2000 209), dal n. I dell'O del DFF del 19 gen. 2000 (RU 2000 321), dal n. I dell'O del
-DFF del 30 marzo 2000 (RU 2000 1016), dal n. I dell'O del DFF del 7 apr. 2000 (RU
-2000 1133), dal n. I dell'O del DFF del 24 mag. 2000 (RU 2000 1432), dal n. I dell'O del
-DFF del 29 giu. 2000 (RU 2000 1752), dal n. I dell'O del 12 set. 2000 (RU 2000 2483),
-dal n. I dell'O del DFF del 29 sett. 2000 (RU 2000 2533), dal n. II dell'O del DFF del
-5 dic. 2000 (RU 2001 129) e dal n. I dell'O del DFF dell'8 gen. 2001 (RU 2001 321).
+Aggiornato dal n. I dell’O del DFF del 29 set. 1999 (RU 1999 2706), dal n. I dell’O del
+DFF del 30 nov. 1999 (RU 1999 3550 ), dal n. II dell’O del DFF del 10 dic. 1999 (RU
+2000 209), dal n. I dell’O del DFF del 19 gen. 2000 (RU 2000 321), dal n. I dell’O del
+DFF del 30 marzo 2000 (RU 2000 1016), dal n. I dell’O del DFF del 7 apr. 2000 (RU
+2000 1133), dal n. I dell’O del DFF del 24 mag. 2000 (RU 2000 1432), dal n. I dell’O del
+DFF del 29 giu. 2000 (RU 2000 1752), dal n. I dell’O del 12 set. 2000 (RU 2000 2483),
+dal n. I dell’O del DFF del 29 sett. 2000 (RU 2000 2533), dal n. II dell’O del DFF del
+5 dic. 2000 (RU 2001 129), dal n. I dell’O del DFF dell’8 gen. 2001 (RU 2001 321) e dal
+n. I dell’O del DFF del 29 mar. 2001 (RU 2001 984).
 RS 817.02
 
 3
@@ -272,8 +273,6 @@ per usi tecnici
 per la fabbricazione di
 estratti di malto per
 alimenti
-per la fabbricazione
-di pop–corn
 
 2.––
 
@@ -309,9 +308,6 @@ Segala
 1003.
 Orzo
 00 69
-1005.
-Granoturco
-90 29
 
 Dazio di
 favore
@@ -324,7 +320,6 @@ peso lordo
 
 28. ––
 1.85
-––.50
 
 *
 Voce di tariffa Osservazioni
@@ -354,10 +349,15 @@ Voce di tariffa Designazione della merce
 
 Impiego
 
+1005.
+Granoturco
+90 29
 1007.
 Sorgo a grani
 00 29
 
+per la fabbricazione
+di pop–corn
 per la fabbricazione di
 derrate alimentari, con
 residui per il foraggiamento
@@ -401,18 +401,22 @@ Triticale
 Altri cereali
 90 59
 1101.
-Farina industriale di frumento,
-*00 29 non denaturata
+*00 29
 1101.
-Farina di frumento
 00 29
+
+Farina industriale di frumento,
+non denaturata
+Farina di frumento
+(grano) o dal frumento segalato
 
 Dazio di
 favore
 Fr. / 100 kg
 peso lordo
 
-10.50
+––.50
+9.50
 
 ––.60
 
@@ -440,68 +444,88 @@ L’agevolazione doganale è concessa solo se dalla farina importata non viene
 
 631.146.31
 
-Voce di tariffa Designazione della merce
-
-Farine di cereali diversi dal frumento
-(grano) o dal frumento segalato
-10 19 – di segala, non denaturata
-10 29 – di segala, non denaturata
-20 11 – di granturco, non denaturata
-
 Fondamenti per la riscossione del dazio
 
+Voce di tariffa Designazione della merce
+
+1102.
+10 19
+10 29
+20 11
+
+Farine di cereali diversi dal frumento
+– di segala, non denaturata
+– di segala, non denaturata
+– di granturco, non denaturata
+
+30 11 – di riso, non denaturata
+90 10 – di triticale, non denaturata
+90 29 – di altri cereali, non denaturati
+90 29 – di altri cereali, non denaturati
+
 Impiego
+
+per usi tecnici
+per usi tecnici
+per l’alimentazione
+umana, senza residui per
+il foraggiamento
+per l’alimentazione
+umana, senza residui per
+il foraggiamento
+per usi tecnici
+per l’alimentazione
+umana, senza residui per
+il foraggiamento
+per usi tecnici
 
 Dazio di
 favore
 Fr. / 100 kg
 peso lordo
 
-1102.
+10. ––
+40. ––
+20. ––
+20. ––
+40. ––
+20. ––
+19.50
 
-30 11 – di riso, non denaturata
-90 10 – di triticale, non denaturata
-90 29 – di altri cereali, non denaturati
-
-per usi tecnici
-per usi tecnici
-per l’alimentazione
-umana, senza residui per
-il foraggiamento
-per l’alimentazione
-umana, senza residui per
-il foraggiamento
-per usi tecnici
-per l’alimentazione
-umana, senza residui per
-il foraggiamento
-per usi tecnici
-
-90 29 – di altri cereali, non denaturati
-Semole, semolini e agglomerati in forma di
 1103.
+
+11 19
+11 19
+11 99
+12 90
+12 90
+13 90
+13 90
+
+Semole, semolini e agglomerati in forma di
 pellets, di cereali
 – semole e semolini
 per la fabbricazione
-11 19 – – friscello, di grano duro
+– – friscello, di grano duro
 di pasta
 per usi tecnici
-11 19 – – semolino di grano duro
+– – semolino di grano duro
 per usi tecnici
-11 99 – – altri
+– – altri
 per l’alimentazione
-12 90 – – di avena
+– – di avena
 umana, senza residui per
 il foraggiamento
 per usi tecnici
-12 90 – – di avena
+– – di avena
 per l’alimentazione
-13 90 – – di granoturco
+– – di granoturco
 umana, senza residui per
 il foraggiamento
 per la produzione di alcol
-13 90 – – di granoturco
+– – di granoturco
 o per usi tecnici
+
 14 90 – – di riso
 14 90 – – di riso
 – di altri cereali
@@ -512,14 +536,6 @@ o di triticale
 19 99 – – – di altri cereali
 
 6
-
-10. ––
-40. ––
-20. ––
-20. ––
-40. ––
-20. ––
-19.50
 
 48. ––
 4.50
@@ -628,7 +644,7 @@ prodotti finiti di avena
 per l’alimentazione
 umana
 
-15.00
+13.20
 
 10.––
 
@@ -884,8 +900,8 @@ peso lordo
 
 come mezzo ausiliario
 
+6.35
 7.40
-8.50
 1.85
 
 1.––
@@ -1484,7 +1500,7 @@ Voce di tariffa Osservazioni
 
 1904
 
-Merci nel traffico con la Comunità economica europea, con l'Associazione euro90 99 pea di libero scambio e con Paesi che beneficiano di agevolazioni secondo
+Merci nel traffico con la Comunità economica europea, con l’Associazione euro90 99 pea di libero scambio e con Paesi che beneficiano di agevolazioni secondo
 l’ordinanza del 27 giugno 19957 sulle aliquote di dazio per le merci nel traffico
 con gli Stati con cui esistono accordi di libero scambio: fr. 4.80.
 
@@ -1562,7 +1578,7 @@ alcoliche
 2207.
 Alcole etilico non denaturato con titolo
 inviato direttamente al10 00 alcolometrico volumico di 80 % vol
-l'alcosuisse, centro di
+l’alcosuisse, centro di
 o più
 profitti della Regia
 federale degli alcool,
@@ -1571,7 +1587,7 @@ per scorte obbligatorie
 Alcole etilico non denaturato con titolo
 per la denaturazione da
 10 00 alcolometrico volumico di 80 % vol
-parte dell'alcosuisse, ceno più
+parte dell’alcosuisse, ceno più
 tro di profitto della Regia
 federale degli alcool
 
@@ -1815,7 +1831,7 @@ utilizzate per la fabbricazione di display o come
 materiale da stand delle
 fiere
 per la fabbricazione
-d'imballaggi
+d’imballaggi
 ricami industriali
 
 Dazio di

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Verordnung vom 20. September 1999 über die Zollbegünstigung nach Verwendungszweck (Zollbegünstigungsverordnung, ZBV)"
 short: "ZBV"
 lang: "de"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20010101-de-pdf-a.pdf"
+version: "2001-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20010401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20010401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Zollbegünstigung nach Verwendungszweck
 (Zollbegünstigungsverordnung, ZBV1)
-vom 20. September 1999 (Stand am 20. Februar 2001)
+vom 20. September 1999 (Stand am 10. April 2001)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf den Bundesratsbeschluss vom 21. Juli 19422 betreffend Ermächtigung
@@ -173,8 +173,7 @@ Herstellung von Mayonnaise, Salatsaucen oder
 ähnlichen Produkten im
 Sinne der Art. 114-117
 der Lebensmittelverordnung7
-zur Herstellung von
-Mayonnaise, Salatsaucen
+zur Herstellung von Mayonnaise, Salatsaucen
 oder ähnlichen Produkten
 im Sinne der Art. 114–
 117 der Lebensmittelverordnung
@@ -203,7 +202,6 @@ Waren dieser Nummer
 0804.
 Feigen, getrocknet
 20 20
-
 6
 
 7
@@ -228,8 +226,9 @@ Bereinigt gemäss Ziff. I der V des EFD vom 29. Sept. 1999 (AS 1999 2706), vom
 209), Ziff. I der V des EFD vom 19. Januar 2000 (AS 2000 321), vom 30. März 2000
 (AS 2000 1016), vom 7. April 2000 (AS 2000 1133), vom 24. Mai 2000 (AS 2000
 1432), vom 29. Juni 2000 (AS 2000 1752), vom 12. Sept. 2000 (AS 2000 2483), vom
-29. Sept. 2000 (AS 2000 2533), II der V des EFD vom 5. Dez. 2000 (AS 2001 129) und
-Ziff. I der V des EFD vom 8. Jan. 2001 (AS 2001 321).
+29. Sept. 2000 (AS 2000 2533), II der V des EFD vom 5. Dez. 2000 (AS 2001 129) Ziff.
+I der V des EFD vom 8. Jan. 2001 (AS 2001 321) und vom 29. März 2001 (AS 2001
+984).
 SR 817.02
 
 3
@@ -242,21 +241,9 @@ Grundlagen der Zollerhebung
 
 Warenbezeichnung
 
-Verwendung
-
-Zollansatz
-Fr. je 100 kg
-brutto
-
 0805.
 Bitterorangen, nicht gewickelt, in loser
 10 00 Schüttung
-
-zur Herstellung von
-Konfitüre
-
-3.—
-
 0811.
 Früchte, nicht gekocht oder in Wasser
 *10 00 oder Dampf gekocht, gefroren,
@@ -280,9 +267,33 @@ Saatroggen
 1002.
 Roggen
 00 39
+1003.
+Gerste
+00 69
+1005.
+Maiskörner
+90 29
+1007.
+Körnersorghum
+00 29
+1008.
+Buchweizen
+10 29
+10 29
 
+Tarif-Nr. *
+
+Verwendung
+
+Zollansatz
+Fr. je 100 kg
+brutto
+
+zur Herstellung von
+Konfitüre
 zur Weiterverarbeitung
 
+3.—
 10.—
 
 zu technischen Zwecken
@@ -323,28 +334,12 @@ Futtermittelanfall
 
 2.—
 
-1003.
-Gerste
-00 69
-1005.
-Maiskörner
-90 29
-1007.
-Körnersorghum
-00 29
-1008.
-Buchweizen
-10 29
-10 29
-
-Tarif-Nr. *
-
 1.60
 
 28.—
 1.85
 —.50
-10.50
+9.50
 —.60
 8.50
 
@@ -582,6 +577,8 @@ Verwendung
 10.—
 10.—
 
+10.—
+
 631.146.31
 
 Zollbegünstigungsverordnung
@@ -614,46 +611,55 @@ zur menschlichen
 21 20 – – von Gerste
 Ernährung ohne Futtermittelanfall
 22 20 – – von Hafer
-22 20 – – von Hafer
-22 20 – – Mahlhafer, geschält, noch ca. 10%
-ungeschälte Körner enthaltend
-23 90 – – von Mais
-23 90 – – Maisgrütze, d.h. grob gebrochene
-(geschrotete) Maiskörner, entkeimt
-und geschliffen
-23 90 – – Maiskörner geschrotet
-– – von anderem Getreide
-29 19 – – – Dinkel entspelzt (gerollt)
-29 19 – – – Weizen, Roggen, Mengkorn oder
-Triticale, geschält oder gerollt
-29 22 – – – von Hirse
-29 22 – – – von Hirse
-29 99 – – – von anderem Getreide
-
 zur menschlichen
 Ernährung ohne Futtermittelanfall
 zur Herstellung von
+22 20 – – von Hafer
 Nahrungsmitteln mit
 Futtermittelanfall
 zur Herstellung von
+22 20 – – Mahlhafer, geschält, noch ca. 10%
 fertigen Haferprodukten
+ungeschälte Körner enthaltend
 für die menschliche
 Ernährung
 zur menschlichen
+23 90 – – von Mais
 Ernährung ohne Futtermittelanfall
-zur Herstellung von CornFlakes
+zur Herstellung von Corn23 90 – – Maisgrütze, d.h. grob gebrochene
+Flakes
+(geschrotete) Maiskörner, entkeimt
+und geschliffen
+zu technischen Zwecken
+23 90 – – Maiskörner geschrotet
+– – von anderem Getreide
+zur menschlichen
+29 19 – – – Dinkel entspelzt (gerollt)
+Ernährung
+29 19 – – – Weizen, Roggen, Mengkorn oder
+zu technischen Zwecken
+Triticale, geschält oder gerollt
+29 22 – – – von Hirse
+zur Herstellung von
+Nahrungsmitteln mit
+Futtermittelanfall
+29 22 – – – von Hirse
+zur menschlichen
+Ernährung ohne Futtermittelanfall
+29 99 – – – von anderem Getreide
+zur menschlichen
+Ernährung ohne Futtermittelanfall
 
 Zollansatz
 Fr. je 100 kg
 brutto
 
 10.—
-10.—
 
 10.—
 10.—
 
-15.—
+13.20
 10.—
 13.80
 15.60
@@ -661,29 +667,10 @@ brutto
 
 10.—
 4.50
-
-zu technischen Zwecken
-
 1.—
-
-zur menschlichen
-Ernährung
-zu technischen Zwecken
-
 110.—
-
-zur Herstellung von
-Nahrungsmitteln mit
-Futtermittelanfall
-zur menschlichen
-Ernährung ohne Futtermittelanfall
-zur menschlichen
-Ernährung ohne Futtermittelanfall
-
-6.50
-
 40.—
-
+6.50
 10.—
 
 10.—
@@ -723,32 +710,30 @@ Malz, auch geröstet
 – geröstet
 20 12 – – nicht zerkleinert
 20 93 – – anderes
-1107.
-
-Malz
-
-10 12
-20 12
-1107.
-10 12
-20 12
-1108.
-11 90
-
-– nicht geröstet
-– geröstet
-Malz, auch geröstet
 Stärke
-– Weizenstärke
-
+1108.
+11 90 – Weizenstärke
 11 90 – Weizenstärke
 12 90 – Maisstärke
 12 90 – Maisstärke
-13 90 – Kartoffelstärke
-14 90 – Maniokstärke
-19 99 – andere Stärken
+13 90
+14 90
+19 99
 1201.
+00 23
+00 24
+
+– Kartoffelstärke
+– Maniokstärke
+– andere Stärken
 Sojabohnen
+
+1206.
+Sonnenblumensamen
+00 23
+00 24
+00 53
+00 54
 
 8
 
@@ -763,13 +748,6 @@ Ernährung ohne Futtermittelanfall
 zur menschlichen
 Ernährung ohne Futtermittelanfall
 zur Herstellung von
-Nahrungsmitteln mit
-Futtermittelanfall
-
-zur Herstellung von
-Malzextrakten für
-Nahrungsmittel
-zur Herstellung von
 Dextrin und Glukose
 zu anderen technischen
 Zwecken
@@ -781,6 +759,14 @@ zu technischen Zwecken
 zu technischen Zwecken
 zu technischen Zwecken
 zur Ölgewinnung und
+Herstellung von Mayonnaise, Salatsaucen oder
+ähnlichen Produkten im
+Sinne von Art. 114–117
+der Lebensmittelverordnung
+zur Ölgewinnung und
+Herstellung von Mayonnaise, Salatsaucen oder
+ähnlichen Produkten im
+Sinne von Art. 114–117
 
 Zollansatz
 Fr. je 100 kg
@@ -791,15 +777,11 @@ brutto
 28.80
 10.—
 
-1.50
-10.—
-
-1.50
-10.—
-
 7.40
+10.—
+
 8.50
-1.85
+10.—
 
 1.—
 1.70
@@ -810,146 +792,70 @@ brutto
 1.—
 —10
 
+—.10
+
 631.146.31
 
 Zollbegünstigungsverordnung
 
 Tarifnummer
 
-00 23
-00 24
-
-1206.
-00 23
-00 24
-00 53
-00 54
-1213.
-00 99
-1404.
-20 90
-
 Warenbezeichnung
 
-Herstellung von Mayonnaise, Salatsaucen oder
-ähnlichen Produkten im
-Sinne von Art. 114–117
+Verwendung
+
 der Lebensmittelverordnung
-Sonnenblumensamen
-zur Ölgewinnung und
-Herstellung von Mayonnaise, Salatsaucen oder
-ähnlichen Produkten im
-Sinne von Art. 114–117
-der Lebensmittelverordnung
+1213.
 Stroh und Spreu von Getreide, andere
 als Einstreue für Ställe
-als zu technischen Zwecken und
+00 99 als zu technischen Zwecken und
 oder zur Herstellung von
 andere als unverarbeitetes Stroh
 Einstreue
-Baumwoll-Linters, gebleicht und entfettet für die Spinnerei oder Papierfabrikation, zur Herstellung von Explosivstoffen, Kollodiumwolle,
+1404.
+Baumwoll-Linters, gebleicht und entfettet für die Spinnerei oder Pa20 90
+pierfabrikation, zur Herstellung von Explosivstoffen, Kollodiumwolle,
 Celluloid, Cellulose-Azetat und Viskose
-Schweineschmalz, ausgeschmolzen oder zur Herstellung von
-ausgepresst
-Speisefetten
-
 1501.
-00 18
+Schweineschmalz, ausgeschmolzen oder zur Herstellung von
+00 18 ausgepresst
+Speisefetten
 00 19
 00 19 Schweineschmalz
-00 18
-00 19
+als Hilfsmittel bei der
+Schinkenherstellung
+00 18 Schweinefett (einschliesslich Schweinezu technischen Zwecken
+00 19 schmalz) und Geflügelfett
 00 28
 00 29
 1502.
+Fette von Tieren der Rindvieh-, Schafzur Herstellung von
+00 91 oder Ziegengattung, roh oder
+Speisefetten
+00 99 ausgeschmolzen, auch ausgepresst oder
+mit Lösungsmitteln ausgezogen
 00 91
-00 99
-00 91
+zu technischen Zwecken
 00 99
 1503.
-00 91
-00 99
+Schmalzstearin, Schmalzöl, Oleostearin, zu technischen Zwecken
+00 91 Oleomargarin und Talgöl, weder emulgiert,
+00 99 vermischt noch in anderer Weise zubereitet
+Fette und Öle und ihre Fraktionen, von
+zu technischen Zwecken
 1504.
-10 98
-10 99
+10 98 Fischen oder Meeressäugetieren, auch
+10 99 raffiniert, aber nicht chemisch modifiziert
 20 91
 20 99
 30 91
 30 99
 1504.
-10 98
+Lebertran
+zu veterinär-medizini10 98
+schen Zwecken
 10 99
 1506.
-
-Verwendung
-
-Zollansatz
-Fr. je 100 kg
-brutto
-
-—.10
-
-3.—
-3.—
-
-20.—
-
-als Hilfsmittel bei der
-Schinkenherstellung
-zu technischen Zwecken
-
-20.—
-
-zur Herstellung von
-Speisefetten
-
-15.—
-
-zu technischen Zwecken
-
-1.—
-
-Schmalzstearin, Schmalzöl, Oleostearin, zu technischen Zwecken
-Oleomargarin und Talgöl, weder emulgiert,
-vermischt noch in anderer Weise zubereitet
-Fette und Öle und ihre Fraktionen, von
-zu technischen Zwecken
-Fischen oder Meeressäugetieren, auch
-raffiniert, aber nicht chemisch modifiziert
-
-1.—
-
-Lebertran
-
-zu veterinär-medizinischen Zwecken
-
-1.—
-
-Andere tierische Fette und Öle und ihre
-
-zu technischen Zwecken
-
-1.—
-
-Schweinefett (einschliesslich Schweineschmalz) und Geflügelfett
-Fette von Tieren der Rindvieh-, Schafoder Ziegengattung, roh oder
-ausgeschmolzen, auch ausgepresst oder
-mit Lösungsmitteln ausgezogen
-
-1.—
-
-1.—
-
-9
-
-631.146.31
-
-Grundlagen der Zollerhebung
-
-Tarifnummer
-
-Warenbezeichnung
-
 00 91
 00 99
 1507.
@@ -961,6 +867,8 @@ Warenbezeichnung
 90 99
 1507.
 
+Andere tierische Fette und Öle und ihre
+zu technischen Zwecken
 Fraktionen, auch raffiniert, aber nicht
 chemisch modifiziert
 Sojaöl und seine Fraktionen, halbraffiniert, zur Herstellung von
@@ -971,6 +879,43 @@ zu technischen Zwecken
 
 Fraktionen von Sojaöl, nicht chemisch
 modifiziert, mit einem Schmelzpunkt,
+
+Zollansatz
+Fr. je 100 kg
+brutto
+
+3.—
+3.—
+
+20.—
+20.—
+1.—
+
+15.—
+
+1.—
+1.—
+1.—
+
+1.—
+
+1.—
+139.70
+1.—
+
+zur Herstellung von
+Speiseölen und -fetten
+
+9
+
+631.146.31
+
+Tarifnummer
+
+Grundlagen der Zollerhebung
+
+Warenbezeichnung
+
 der über demjenigen des Sojaöls liegt
 *90 18 – halbraffiniert
 *90 19 – raffiniert
@@ -984,12 +929,6 @@ Pflanzliche Fette und Öle, roh
 Pflanzliche Fette und Öle, raffiniert
 
 Verwendung
-
-139.70
-1.—
-
-zur Herstellung von
-Speiseölen und -fetten
 
 zur Raffination und Herstellung von Mayonnaise,
 Salatsaucen oder ähnlichen Produkten im Sinne
@@ -1016,8 +955,6 @@ modifiziert, mit einem Schmelzpunkt, der Speiseölen und -fetten
 über demjenigen des Erdnussöls liegt
 *90 18 – halbraffiniert
 *90 19 – raffiniert
-*
-Tarif-Nr.
 
 Zollansatz
 Fr. je 100 kg
@@ -1035,6 +972,9 @@ brutto
 
 142.70
 148.—
+
+*
+Tarif-Nr.
 
 Bemerkungen
 
@@ -1088,9 +1028,8 @@ Mischungen dieser Öle oder Fraktionen mit
 Palmöl und seine Fraktionen,
 zur Herstellung von
 139.70
-90 98 halbraffiniert, aber nicht chemisch
-Speiseölen und -fetten
-modifiziert
+90 98 halbraffiniert, aber nicht chemisch modifi- Speiseölen und -fetten
+ziert
 10 90 – auch raffiniert
 zu technischen Zwecken 1.—
 90 18
@@ -1103,27 +1042,24 @@ modifiziert, mit einem Schmelzpunkt, der Speiseölen und -fetten
 über demjenigen des Palmöls liegt
 *90 18 – halbraffiniert
 *90 19 – raffiniert
-zur Herstellung von
 1512.
-Sonnenblumenöl, Safloröl oder
-Speiseölen und -fetten
-19 98 Baumwollsamenöl und ihre Fraktionen,
-29 91 halbraffiniert, aber nicht chemisch
-11 90 modifiziert
+Sonnenblumenöl, Safloröl oder Baumwoll- zur Herstellung von
+19 98 samenöl und ihre Fraktionen, halbraffiniert, Speiseölen und -fetten
+29 91 aber nicht chemisch modifiziert
+11 90 – auch raffiniert
 zu technischen Zwecken
-19 18 – auch raffiniert
+19 18
 19 19
 19 98
 19 99
 21 90
 29 91
-29 99
-Fraktionen von Sonnenblumenöl oder Saf- zur Herstellung von
-loröl, aber nicht chemisch modifiziert, mit Speiseölen und -fetten
-einem Schmelzpunkt, der über demjenigen
+29 99 Fraktionen von Sonnenblumenöl oder Safloröl, aber nicht chemisch modifiziert, mit zur Herstellung von
+einem Schmelzpunkt, der über demjenigen Speiseölen und -fetten
 des Sonnenblumen- oder Safloröls liegt
-*19 18 – halbraffiniert
-*19 19 – raffiniert
+– halbraffiniert
+*19 18 – raffiniert
+*19 19
 *
 
 142.70
@@ -1252,8 +1188,6 @@ Tarifnummer
 
 Warenbezeichnung
 
-Verwendung
-
 1515.
 – halbraffiniert
 19 91
@@ -1265,17 +1199,22 @@ Verwendung
 90 18
 90 98
 
+Verwendung
+
 zur Herstellung von
 Speiseölen und -fetten
 
+zur Herstellung von
 1516.
 Tierische oder pflanzliche Fette und Öle
+Speiseölen und -fetten
 *10 91 und ihre Fraktionen, ganz oder teilweise
 *10 99 hydriert, umgeestert, wiederverestert oder
 *20 91 elaidiniert, jedoch nicht anders zubereitet
 *20 99 andere als Kokos- und Palmkernöle
 – halbraffiniert
 – raffiniert
+zu technischen Zwecken
 10 91 Tierische oder pflanzliche Fette und Öle
 10 99 und ihre Fraktionen, ganz oder teilweise
 20 91 hydriert, umgeestert, wiederverestert oder
@@ -1283,26 +1222,28 @@ Tierische oder pflanzliche Fette und Öle
 anders zubereitet
 1517.
 Flüssige, geniessbare Mischungen oder
-90 61/ Zubereitungen von tierischen oder
-90 99 pflanzlichen Fetten oder Ölen oder von
-Fraktionen verschiedener Fette oder Öle
+zu technischen Zwecken
+90 61/ Zubereitungen von tierischen oder pflanzli90 99 chen Fetten oder Ölen oder von Fraktionen
+verschiedener Fette oder Öle
 1518.
 Nicht geniessbare Mischungen
+zu technischen Zwecken
 00 19 pflanzlicher Öle
 1701.
 Kristallzucker, fest, unbearbeitet, ohne
-11 00 Zusatz von Aroma- oder Farbstoffen
+zur Herstellung von Man11 00 Zusatz von Aroma- oder Farbstoffen
+nit, Sorbit, deren Ester
 12 00
+und Gluconsäure
 99 99
 11 00 Rohzucker, fest, unbearbeitet, ohne
+zur Raffinierung
 12 00 Zusatz von Aroma- oder Farbstoffen
 1702.
 Glukose, fest, chemisch rein oder nicht
+zu technischen Zwecken
 30 29
 30 38
-
-zur Herstellung von
-Speiseölen und -fetten
 
 Zollansatz
 Fr. je 100 kg
@@ -1310,31 +1251,16 @@ brutto
 
 139.70
 
-zu technischen Zwecken
-
 142.70
 148.—
 1.—
 
-zu technischen Zwecken
-
 1.—
 
-zu technischen Zwecken
-
 1.—
-
-zur Herstellung von Mannit, Sorbit, deren Ester
-und Gluconsäure
-
 20.58
 
-zur Raffinierung
-
 35.05
-
-zu technischen Zwecken
-
 7.—
 
 *
@@ -1532,11 +1458,8 @@ Getränken
 zur Denaturierung durch
 alcosuisse, Profitcenter
 der Eidg. Alkoholverwaltung
-direkt an alcosuisse
-Profitcenter der Eidg.
-Alkoholverwaltung
-eingehend, für
-Pflichtlager
+direkt an alcosuisse Profitcenter der Eidg. Alkoholverwaltung eingehend,
+für Pflichtlager
 zu diätetischen Zwecken
 für die menschliche
 Ernährung
@@ -1900,9 +1823,8 @@ anderen Fasern gemischt
 Besen und Staubwischern
 Gewebe aus synthetischen
 gewerbsmässige
-Filamentgarnen, roh, gebleicht, weiss
-Stickerei
-mattiert oder gefärbt
+Filamentgarnen, roh, gebleicht, weiss mat- Stickerei
+tiert oder gefärbt
 
 Gewebe aus Filamentgarnen aus
 Polyvinylalkohol, roh oder gefärbt, mit
