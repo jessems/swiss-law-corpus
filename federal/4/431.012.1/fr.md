@@ -4,8 +4,8 @@ sr: "431.012.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100"
 title: "Ordonnance du 30 juin 1993 concernant l'exécution des relevés statistiques fédéraux (Ordonnance sur les relevés statistiques)"
 lang: "fr"
-version: "2000-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100/20000801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2100_2100_2100-20000801-fr-pdf-a.pdf"
+version: "2000-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100/20001101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2100_2100_2100-20001101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ des relevés statistiques fédéraux
 
 431.012.1
 
-du 30 juin 1993 (Etat le 11 juillet 2000)
+du 30 juin 1993 (Etat le 14 novembre 2000)
 
 Le Conseil fédéral suisse,
 vu les articles 5, 1er alinéa, et 6, 1er alinéa, de la loi fédérale du 9 octobre 19921
@@ -405,8 +405,8 @@ Mise à jour selon le ch. I des O du 29 juin 1994 (RO 1994 1580), du 27 juin 199
 (RO 1997 1529), le ch. II 23 de l’O du 1er déc. 1997 (RO 1997 2779), le ch. I de l’O du
 8 juin 1998 (RO 1998 1750), le ch. II 12 de l'O du 25 nov. 1998 (RO 1999 704), le ch. I
 de l'O du 7 juin 1999 (RO 1999 2117), le ch. II 9 de l'annexe à l'O du 23 fév. 2000 sur
-l'informatique dans l'administration fédérale (RS 172.010.58) et le ch. I de l'O du 13 juin
-2000, en vigueur depuis le 1er août 2000 (RO 2000 1723).
+l'informatique dans l'administration fédérale (RS 172.010.58), le ch. I des O du 13 juin
+2000 (RO 2000 1723) et du 18 oct. 2000 (RO 2000 2619).
 
 7
 
@@ -1957,8 +1957,7 @@ Obligatoire
 Tous les cinq ans
 Etat-major général/logistique, Contrôle fédéral des véhicules
 Enquête complémentaire: trafic marchandises
-routier international (responsable: Service
-d'étude des transports)
+routier international (responsable: Office fédéral du développement territorial)
 
 53
 
@@ -2618,6 +2617,7 @@ universitaires;
 le titre, le lieu et la date d’obtention du titre
 donnant accès aux études universitaires;
 la date de naissance et le sexe de l’étudiant.
+
 71
 
 431.012.1
@@ -4138,52 +4138,18 @@ aucune
 Organe responsable de l'enquête:
 Définition de l'enquête:
 Objet de l'enquête:
-
 Type et méthode d'enquête:
 Milieux interrogés:
-
 Renseignement:
 Date de l'enquête:
 Périodicité:
 Milieux participant à l'enquête:
+
 Dispositions particulières:
 
 118
 
 Statistique
-
-Office fédéral de l'aménagement
-du territoire
-Installations de transport touristique
-en Suisse
-renseignements d'ordre technique sur les exploitations de transport à câbles à concession
-fédérale et sur les téléphériques, les funiculaires et les skilifts cantonaux
-enquête exhaustive
-Concordat intercantonal sur les téléphériques
-et skilifts CITS à Thoune, entreprises de
-transport à câbles à concession fédérale.
-obligatoire
-à partir de 1978
-tous les trois à cinq ans
-Office fédéral des transports, Office fédéral
-de la statistique.
-aucune
-
-Exécution des relevés statistiques fédéraux
-
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-Type et méthode d'enquête:
-Milieux interrogés:
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-
-Dispositions particulières:
-
-431.012.1
 
 Administration fédérale des finances
 Statistique financière des administrations publiques
@@ -4200,9 +4166,7 @@ cantons et des communes, offices cantonaux
 de statistique
 aucune
 
-119
-
-431.012.1
+Exécution des relevés statistiques fédéraux
 
 Organe responsable de l'enquête:
 Définition de l'enquête:
@@ -4217,9 +4181,7 @@ Milieux participant à l'enquête:
 
 Dispositions particulières:
 
-120
-
-Statistique
+431.012.1
 
 Administration fédérale des finances
 Statistique des acquisitions
@@ -4236,7 +4198,9 @@ annuelle
 administrations de la Confédération; administrations des cantons et des communes ultérieurement
 aucune
 
-Exécution des relevés statistiques fédéraux
+119
+
+431.012.1
 
 Organe responsable de l'enquête:
 Définition de l'enquête:
@@ -4250,7 +4214,9 @@ Périodicité:
 Milieux participant à l'enquête:
 Dispositions particulières:
 
-431.012.1
+120
+
+Statistique
 
 Administration fédérale des
 contributions
@@ -4267,9 +4233,7 @@ administrations fiscales cantonales
 Les cantons fournissent les données au
 moyen de supports informatiques ou de listes.
 
-121
-
-431.012.1
+Exécution des relevés statistiques fédéraux
 
 Organe responsable de l'enquête:
 Définition de l'enquête:
@@ -4284,9 +4248,7 @@ Périodicité:
 Milieux participant à l'enquête:
 Dispositions particulières:
 
-122
-
-Statistique
+431.012.1
 
 Administration fédérale des
 contributions
@@ -4303,9 +4265,9 @@ Les cantons communiquent leurs données au
 moyen de supports de données informatiques
 ou de listes.
 
-431.012.1
+121
 
-Exécution des relevés statistiques fédéraux
+431.012.1
 
 Organe responsable de l'enquête:
 Définition de l'enquête:
@@ -4318,6 +4280,10 @@ Date de l'enquête:
 Périodicité:
 Milieux participant à l'enquête:
 Dispositions particulières:
+
+122
+
+Statistique
 
 Administration fédérale des
 contributions
@@ -4333,9 +4299,7 @@ annuelle
 administrations fiscales cantonales
 aucune
 
-123
-
-431.012.1
+Exécution des relevés statistiques fédéraux
 
 Organe responsable de l'enquête:
 Définition de l'enquête:
@@ -4348,9 +4312,7 @@ Périodicité:
 Milieux participant à l'enquête:
 Dispositions particulières:
 
-124
-
-Statistique
+431.012.1
 
 Administration fédérale des
 contributions
@@ -4367,7 +4329,9 @@ administrations fiscales cantonales
 Les cantons fournissent les données au
 moyen de supports informatiques ou de listes.
 
-Exécution des relevés statistiques fédéraux
+123
+
+431.012.1
 
 Organe responsable de l'enquête:
 Définition de l'enquête:
@@ -4381,7 +4345,9 @@ Périodicité:
 Milieux participant à l'enquête:
 Dispositions particulières:
 
-431.012.1
+124
+
+Statistique
 
 Administration fédérale des
 contributions
@@ -4398,6 +4364,37 @@ Obligatoire
 Annuelle
 –
 Aucune
+
+Exécution des relevés statistiques fédéraux
+
+Organe responsable de l'enquête:
+Définition de l'enquête:
+Objet de l'enquête:
+
+Type et méthode d'enquête:
+Milieux interrogés:
+Renseignement:
+Date de l'enquête:
+Périodicité:
+Milieux participant à l'enquête:
+Dispositions particulières:
+
+431.012.1
+
+Administration fédérale des douanes
+Statistique du commerce extérieur
+importations et exportations en quantité et en
+valeur d'après les positions du tarif des douanes suisses (RS 632.10 annexe), ventilées par
+pays producteur et par pays destinataire
+enquête exhaustive
+importateurs, exportateurs, maisons d'expédition
+obligatoire
+––
+mensuelle
+––
+En dérogation à l'article 10, les importations
+et les exportations sont publiées selon les positions du tarif douanier suisse. Ces positions
+peuvent être regroupées dans certains cas.
 
 125
 
@@ -4420,19 +4417,17 @@ Dispositions particulières:
 Statistique
 
 Administration fédérale des douanes
-Statistique du commerce extérieur
-importations et exportations en quantité et en
-valeur d'après les positions du tarif des douanes suisses (RS 632.10 annexe), ventilées par
-pays producteur et par pays destinataire
-enquête exhaustive
-importateurs, exportateurs, maisons d'expédition
+Statistique du transit
+transit des marchandises en quantité, ventilé
+par groupe de produits, pays, mode de transport et zone de passage
+enquête exhaustive; exploitation de titres de
+transport ou de transit
+transit par rail: CFF; transit par route: personnes assujetties à la déclaration de douane
 obligatoire
 ––
 mensuelle
 ––
-En dérogation à l'article 10, les importations
-et les exportations sont publiées selon les positions du tarif douanier suisse. Ces positions
-peuvent être regroupées dans certains cas.
+aucune
 
 Exécution des relevés statistiques fédéraux
 
@@ -4449,39 +4444,6 @@ Milieux participant à l'enquête:
 Dispositions particulières:
 
 431.012.1
-
-Administration fédérale des douanes
-Statistique du transit
-transit des marchandises en quantité, ventilé
-par groupe de produits, pays, mode de transport et zone de passage
-enquête exhaustive; exploitation de titres de
-transport ou de transit
-transit par rail: CFF; transit par route: personnes assujetties à la déclaration de douane
-obligatoire
-––
-mensuelle
-––
-aucune
-
-127
-
-431.012.1
-
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-
-Type et méthode d'enquête:
-Milieux interrogés:
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-Dispositions particulières:
-
-128
-
-Statistique
 
 Administration fédérale des douanes
 statistique de l'impôt sur les huiles
@@ -4497,11 +4459,13 @@ mensuelle
 ––
 ––
 
-Exécution des relevés statistiques fédéraux
+127
+
+431.012.1
 
 Organe responsable de l'enquête:
 
-431.012.1
+Statistique
 
 Définition de l'enquête:
 
@@ -4526,6 +4490,40 @@ annuelle
 ––
 aucune
 
+128
+
+Exécution des relevés statistiques fédéraux
+
+Organe responsable de l'enquête:
+Définition de l'enquête:
+Objet de l'enquête:
+
+Type et méthode d'enquête:
+Milieux interrogés:
+Renseignement:
+Date de l'enquête:
+Périodicité:
+Milieux participant à l'enquête:
+Dispositions particulières:
+
+431.012.1
+
+Secrétariat d’Etat à l’économie
+Activités de placement et de location
+de services, bureaux publics et privés
+activités de placement en général, pour les
+personnes des professions artistiques ou apparentées ainsi qu'à l'étranger, conformément
+à la loi fédérale du 6 octobre 1989 sur le service de l'emploi et la location de services
+(LSE) (RS 823.11).
+enquête partielle
+demandeurs d'emploi, employeurs
+obligatoire
+––
+mensuelle
+cantons, communes, bureaux de placement
+privés
+aucune
+
 129
 
 431.012.1
@@ -4547,20 +4545,21 @@ Dispositions particulières:
 Statistique
 
 Secrétariat d’Etat à l’économie
-Activités de placement et de location
-de services, bureaux publics et privés
-activités de placement en général, pour les
-personnes des professions artistiques ou apparentées ainsi qu'à l'étranger, conformément
-à la loi fédérale du 6 octobre 1989 sur le service de l'emploi et la location de services
-(LSE) (RS 823.11).
-enquête partielle
-demandeurs d'emploi, employeurs
+Licenciements et fermetures d’entreprises
+résiliations du contrat de travail, licenciements et fermetures d'entreprises, entreprises
+et employeurs touchés
+enquête exhaustive pour les entreprises dont
+dix employés au moins sont concernés
+employeurs
 obligatoire
 ––
 mensuelle
-cantons, communes, bureaux de placement
-privés
-aucune
+offices cantonaux du travail
+conformément à l'article 10 de l'ordonnance
+du 27 septembre 1982 concernant les tests
+d'application d'un système d'information en
+matière de placement et de statistique du
+marché du travail (PLASTA) (RS 823.114).
 
 Exécution des relevés statistiques fédéraux
 
@@ -4579,21 +4578,20 @@ Dispositions particulières:
 431.012.1
 
 Secrétariat d’Etat à l’économie
-Licenciements et fermetures d’entreprises
-résiliations du contrat de travail, licenciements et fermetures d'entreprises, entreprises
-et employeurs touchés
-enquête exhaustive pour les entreprises dont
-dix employés au moins sont concernés
-employeurs
+Statistique sur l'assurance-chômage
+et l'indemnité en cas d'insolvabilité
+finances et montants des prestations de l'assurance-chômage: cotisations, prestations,
+prêts, fonds de garantie, dépenses administratives; caractéristiques des bénéficiaires de
+prestations
+enquête exhaustive
+assurés
 obligatoire
 ––
 mensuelle
-offices cantonaux du travail
-conformément à l'article 10 de l'ordonnance
-du 27 septembre 1982 concernant les tests
-d'application d'un système d'information en
-matière de placement et de statistique du
-marché du travail (PLASTA) (RS 823.114).
+caisses de l'assurance-chômage
+conformément à l'article 6 de l'ordonnance du
+28 novembre 1983 sur le système d'information et de paiement de l'assurance-chômage
+(SIPAC) (RS 837.063.1).
 
 131
 
@@ -4616,27 +4614,26 @@ Dispositions particulières:
 Statistique
 
 Secrétariat d’Etat à l’économie
-Statistique sur l'assurance-chômage
-et l'indemnité en cas d'insolvabilité
-finances et montants des prestations de l'assurance-chômage: cotisations, prestations,
-prêts, fonds de garantie, dépenses administratives; caractéristiques des bénéficiaires de
-prestations
-enquête exhaustive
-assurés
+Réduction de l'horaire de travail
+réduction de l'horaire de travail, conformément à la loi sur l'assurance-chômage (LACI)
+(RS 837.0).
+enquête exhaustive pour les entreprises occupant six personnes ou plus
+employeurs
 obligatoire
 ––
 mensuelle
-caisses de l'assurance-chômage
-conformément à l'article 6 de l'ordonnance du
-28 novembre 1983 sur le système d'information et de paiement de l'assurance-chômage
-(SIPAC) (RS 837.063.1).
+offices cantonaux du travail
+conformément à l'article 10 de l'ordonnance
+du 27 septembre 1982 concernant les tests
+d'application d'un système d'information en
+matière de placement et de statistique du
+marché du travail (PLASTA) (RS 823.114).
 
 Exécution des relevés statistiques fédéraux
 
 Organe responsable de l'enquête:
 Définition de l'enquête:
 Objet de l'enquête:
-
 Type et méthode d'enquête:
 Milieux interrogés:
 Renseignement:
@@ -4648,15 +4645,14 @@ Dispositions particulières:
 431.012.1
 
 Secrétariat d’Etat à l’économie
-Réduction de l'horaire de travail
-réduction de l'horaire de travail, conformément à la loi sur l'assurance-chômage (LACI)
-(RS 837.0).
-enquête exhaustive pour les entreprises occupant six personnes ou plus
+Places vacantes
+places vacantes annoncées aux offices du travail
+enquête partielle
 employeurs
-obligatoire
+facultatif
 ––
 mensuelle
-offices cantonaux du travail
+offices du travail cantonaux et communaux
 conformément à l'article 10 de l'ordonnance
 du 27 septembre 1982 concernant les tests
 d'application d'un système d'information en
@@ -4683,11 +4679,13 @@ Dispositions particulières:
 Statistique
 
 Secrétariat d’Etat à l’économie
-Places vacantes
-places vacantes annoncées aux offices du travail
-enquête partielle
-employeurs
-facultatif
+Chômeurs inscrits et demandeurs
+d'emploi non chômeurs
+demandeurs d'emploi en fonction de critères
+socio-économiques
+enquête exhaustive
+demandeurs d'emploi
+obligatoire pour les ayants droit aux prestations de l'assurance-chômage
 ––
 mensuelle
 offices du travail cantonaux et communaux
@@ -4702,6 +4700,7 @@ Exécution des relevés statistiques fédéraux
 Organe responsable de l'enquête:
 Définition de l'enquête:
 Objet de l'enquête:
+
 Type et méthode d'enquête:
 Milieux interrogés:
 Renseignement:
@@ -4713,16 +4712,17 @@ Dispositions particulières:
 431.012.1
 
 Secrétariat d’Etat à l’économie
-Chômeurs inscrits et demandeurs
-d'emploi non chômeurs
-demandeurs d'emploi en fonction de critères
-socio-économiques
+Mesures relatives au marché
+du travail (MMT)
+mesures relatives au marché du travail, conformément à la loi sur l'assurance-chômage
+(RS 837.0)
 enquête exhaustive
-demandeurs d'emploi
-obligatoire pour les ayants droit aux prestations de l'assurance-chômage
+assurés remplissant les conditions requises,
+institutions publiques et privées
+obligatoire
 ––
-mensuelle
-offices du travail cantonaux et communaux
+annuelle
+cantons
 conformément à l'article 10 de l'ordonnance
 du 27 septembre 1982 concernant les tests
 d'application d'un système d'information en
@@ -4750,40 +4750,6 @@ Dispositions particulières:
 Statistique
 
 Secrétariat d’Etat à l’économie
-Mesures relatives au marché
-du travail (MMT)
-mesures relatives au marché du travail, conformément à la loi sur l'assurance-chômage
-(RS 837.0)
-enquête exhaustive
-assurés remplissant les conditions requises,
-institutions publiques et privées
-obligatoire
-––
-annuelle
-cantons
-conformément à l'article 10 de l'ordonnance
-du 27 septembre 1982 concernant les tests
-d'application d'un système d'information en
-matière de placement et de statistique du
-marché du travail (PLASTA) (RS 823.114).
-
-Exécution des relevés statistiques fédéraux
-
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-
-Type et méthode d'enquête:
-Milieux interrogés:
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-Dispositions particulières:
-
-431.012.1
-
-Secrétariat d’Etat à l’économie
 Examens professionnels et examens
 professionnels supérieurs
 examens et candidats aux examens selon les
@@ -4798,9 +4764,7 @@ annuelle
 cantons
 aucune
 
-137
-
-431.012.1
+Exécution des relevés statistiques fédéraux
 
 Organe responsable de l'enquête:
 Définition de l'enquête:
@@ -4813,9 +4777,7 @@ Périodicité:
 Milieux participant à l'enquête:
 Dispositions particulières:
 
-138
-
-Statistique
+431.012.1
 
 Secrétariat d’Etat à l’économie
 Indice du climat de consommation
@@ -4829,7 +4791,9 @@ trimestrielle
 instituts de sondage
 aucune
 
-Exécution des relevés statistiques fédéraux
+137
+
+431.012.1
 
 Organe responsable de l'enquête:
 Définition de l'enquête:
@@ -4843,7 +4807,9 @@ Périodicité:
 Milieux participant à l'enquête:
 Dispositions particulières:
 
-431.012.1
+138
+
+Statistique
 
 Office fédéral de la formation professionnelle et de la technologie
 Orientation professionnelle
@@ -4856,9 +4822,7 @@ annuelle
 cantons
 aucune
 
-139
-
-431.012.1
+Exécution des relevés statistiques fédéraux
 
 Organe responsable de l'enquête:
 
@@ -4872,9 +4836,7 @@ Périodicité:
 Milieux participant à l'enquête:
 Dispositions particulières:
 
-140
-
-Statistique
+431.012.1
 
 Office fédéral de l'agriculture
 (Station fédérale de recherche d'économie d'entreprise et de génie rural)
@@ -4889,9 +4851,9 @@ annuelle
 cantons
 aucune
 
-431.012.1
+139
 
-Exécution des relevés statistiques fédéraux
+431.012.1
 
 Organe responsable de l'enquête:
 Définition de l'enquête:
@@ -4904,6 +4866,10 @@ Date de l'enquête:
 Périodicité:
 Milieux participant à l'enquête:
 Dispositions particulières:
+
+140
+
+Statistique
 
 Office fédéral de l'agriculture
 Cultures fruitières en Suisse
@@ -4923,9 +4889,7 @@ Office fédéral de la statistique
 Les stations cantonales d'arboriculture sont
 indemnisées pour leur travail
 
-141
-
-431.012.1
+Exécution des relevés statistiques fédéraux
 
 Organe responsable de l'enquête:
 Définition de l'enquête:
@@ -4940,9 +4904,7 @@ Périodicité:
 Milieux participant à l'enquête:
 Dispositions particulières:
 
-142
-
-Statistique
+431.012.1
 
 Office fédéral de l'agriculture
 Rendement des cultures fruitières de
@@ -4959,9 +4921,9 @@ Annuelle
 Office arboricole professionnel, Lausanne
 Aucune
 
-431.012.1
+141
 
-Exécution des relevés statistiques fédéraux
+431.012.1
 
 Organe responsable de l'enquête:
 Définition de l'enquête:
@@ -4974,6 +4936,10 @@ Date de l’enquête:
 Périodicité:
 Milieux participant à l’enquête:
 Dispositions particulières:
+
+142
+
+Statistique
 
 Office fédéral de l'agriculture
 Statistique viticole
@@ -4992,9 +4958,7 @@ relevées par les cantons dans le cadre de
 l’ordonnance sur la viticulture et
 l’importation de vin.
 
-143
-
-431.012.1
+Exécution des relevés statistiques fédéraux
 
 Organe responsable de l'enquête:
 Définition de l'enquête:
@@ -5008,9 +4972,7 @@ Périodicité:
 Milieux participant à l'enquête:
 Dispositions particulières:
 
-144
-
-Statistique
+431.012.1
 
 Office fédéral de l'agriculture
 Estimation des récoltes des cultures de
@@ -5029,11 +4991,14 @@ Annuelle
 Les stations cantonales d'arboriculture sont
 indemnisées pour leur travail
 
+143
+
 431.012.1
 
-Exécution des relevés statistiques fédéraux
-
 Organe responsable de l'enquête:
+
+Statistique
+
 Définition de l'enquête:
 
 Office vétérinaire fédéral
@@ -5057,6 +5022,37 @@ hebdomadaire
 offices vétérinaires cantonaux
 aucune
 
+144
+
+Exécution des relevés statistiques fédéraux
+
+Organe responsable de l'enquête:
+Définition de l'enquête:
+Objet de l'enquête:
+
+Type et méthode d'enquête:
+Milieux interrogés:
+Renseignement:
+Date de l'enquête:
+Périodicité:
+Milieux participant à l'enquête:
+Dispositions particulières:
+
+431.012.1
+
+Office vétérinaire fédéral
+Statistique du contrôle des viandes
+nombre d'animaux de boucherie contrôlés et
+décisions des contrôleurs concernant leur
+comestibilité
+enquête exhaustive
+contrôleurs des viandes
+obligatoire
+––
+annuelle
+communes, offices vétérinaires cantonaux
+aucune
+
 145
 
 431.012.1
@@ -5078,35 +5074,6 @@ Dispositions particulières:
 Statistique
 
 Office vétérinaire fédéral
-Statistique du contrôle des viandes
-nombre d'animaux de boucherie contrôlés et
-décisions des contrôleurs concernant leur
-comestibilité
-enquête exhaustive
-contrôleurs des viandes
-obligatoire
-––
-annuelle
-communes, offices vétérinaires cantonaux
-aucune
-
-431.012.1
-
-Exécution des relevés statistiques fédéraux
-
-Organe responsable de l'enquête:
-Définition de l'enquête:
-Objet de l'enquête:
-
-Type et méthode d'enquête:
-Milieux interrogés:
-Renseignement:
-Date de l'enquête:
-Périodicité:
-Milieux participant à l'enquête:
-Dispositions particulières:
-
-Office vétérinaire fédéral
 Statistique des expériences
 sur animaux
 nombre d'animaux utilisés en Suisse lors
@@ -5120,9 +5087,9 @@ annuelle
 offices vétérinaires cantonaux
 aucune
 
-147
-
 431.012.1
+
+Exécution des relevés statistiques fédéraux
 
 Organe responsable de l'enquête:
 Définition de l'enquête:
@@ -5134,10 +5101,6 @@ Date de l'enquête:
 Périodicité:
 Milieux participant à l'enquête:
 Dispositions particulières:
-
-148
-
-Statistique
 
 Office fédéral du logement
 Activité des commissions
@@ -5153,6 +5116,44 @@ directions cantonales de la justice, tribunaux
 cantonaux de dernière instance
 aucune
 
+147
+
+431.012.1
+
+Organe responsable de l'enquête:
+Définition de l'enquête:
+Objet de l'enquête:
+
+Type et méthode d'enquête:
+Milieux interrogés:
+
+Renseignement:
+Date de l'enquête:
+Périodicité:
+Milieux participant à l'enquête:
+Dispositions particulières:
+
+148
+
+Statistique
+
+Office fédéral du développement
+territorial
+Installations de transport touristique
+en Suisse
+renseignements d'ordre technique sur les exploitations de transport à câbles à concession
+fédérale et sur les téléphériques, les funiculaires et les skilifts cantonaux
+enquête exhaustive
+Concordat intercantonal sur les téléphériques
+et skilifts CITS à Thoune, entreprises de
+transport à câbles à concession fédérale.
+obligatoire
+à partir de 1978
+tous les trois à cinq ans
+Office fédéral des transports, Office fédéral
+de la statistique.
+aucune
+
 Exécution des relevés statistiques fédéraux
 
 Organe responsable de l'enquête:
@@ -5171,7 +5172,8 @@ Dispositions particulières:
 
 431.012.1
 
-Service d'étude des transports
+Office fédéral du développement
+territorial
 Transport de marchandises par route
 et par rail à travers les Alpes
 nombre de poids lourds marchandises et caractéristiques techniques; origine, destination, poids et catégorie des marchandises;
@@ -5206,7 +5208,8 @@ Dispositions particulières:
 
 Statistique
 
-Service d'étude des transports
+Office fédéral du développement
+territorial
 Trafic de marchandises routier aux
 frontières de la Suisse
 Poids lourds marchandises immatriculés à
@@ -5237,7 +5240,8 @@ Dispositions particulières:
 
 431.012.1
 
-Service d'étude des transports
+Office fédéral du développement
+territorial
 Trafic voyageurs à travers les Alpes et
 trafic voyageurs international
 trafic voyageurs par le rail et la route à travers les Alpes suisses et trafic international
@@ -5269,7 +5273,8 @@ Dispositions particulières:
 
 Statistique
 
-Service d'étude des transports
+Office fédéral du développement
+territorial
 Microrecensement «Transports»
 moyens de transport utilisés et trajets parcourus par la population résidante
 sondage représentatif
@@ -5297,7 +5302,8 @@ Dispositions particulières:
 
 431.012.1
 
-Service d'étude des transports
+Office fédéral du développement
+territorial
 Enquête périodique sur les distances
 parcourues
 données concernant les distances parcourues
