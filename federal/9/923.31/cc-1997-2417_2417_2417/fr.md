@@ -4,8 +4,8 @@ sr: "923.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2417_2417_2417"
 title: "Ordonnance du DETEC du 9 octobre 1997 sur la pêche dans le lac Supérieur de Constance"
 lang: "fr"
-version: "2002-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2417_2417_2417/20020901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2417_2417_2417-20020901-fr-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2417_2417_2417/20030101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2417_2417_2417-20030101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -1239,17 +1239,16 @@ Dans le lac Supérieur de Constance
 2
 Les cantons de Saint-Gall et de Thurgovie peuvent, avec l’approbation de la Conférence plénipotentiaire internationale, également déterminer des zones de protection en pleine eau.28
 
-Utilisation de poissons d’appât29
+Art. 2929
 
-Art. 29
+Utilisation de poissons d’appât
+
 1
 
 Seuls les grémilles et les poissons blancs qui proviennent du lac de Constance et
-pour lesquels aucune longueur minimale ni période de protection ne sont fixées peuvent être utilisés comme poissons d’appât.30
+pour lesquels aucune longueur minimale ni période de protection ne sont fixées peuvent être utilisés comme poissons d’appât.
 
-2
-
-Les poissons d’appât viables ne doivent être accrochés à l’hameçon que par la mâchoire.
+2 Il est interdit d’utiliser des poissons d’appât vivants.
 
 Chapitre 4
 
@@ -1291,7 +1290,6 @@ considérés comme un seul engin. Cette mesure s’applique également aux pêch
 être immédiatement remis au garde-pêche du pays dont le pêcheur est ressortissant.
 
 4
-
 Les propriétaires de poissonneries et d’entreprises de restauration ont l’obligation
 d’autoriser l’autorité de surveillance de la pêche à contrôler les poissons capturés, de
 donner des renseignements sur l’origine des poissons et de produire les attestations
@@ -1299,13 +1297,10 @@ correspondantes.
 
 28
 29
-30
 
 Introduit par le ch. I de l’O du 30 août 1999 (RO 1999 2221).
 Nouvelle teneur selon le ch. I de l’O du DETEC du 15 oct. 2001, en vigueur depuis le
-1er janv. 2002 (RO 2001 3581).
-Nouvelle teneur selon le ch. I de l’O du DETEC du 15 oct. 2001, en vigueur depuis le
-1er janv. 2002 (RO 2001 3581).
+1er janv. 2002 et depuis le 1er janv. 2003 pour l'al. 2 (RO 2001 3581).
 
 15
 
@@ -1370,7 +1365,7 @@ Les filets de fond d’une hauteur maximale de 2 m ayant une ouverture de maille
 
 Dans le lac Supérieur de Constance
 
-Art. 33a31
+Art. 33a30
 
 923.31
 
@@ -1406,7 +1401,7 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 15 novembre 1997.
 
-31
+30
 
 Introduit par le ch. I de l’O du 30 août 1999 (RO 1999 2221).
 
@@ -1416,7 +1411,7 @@ Introduit par le ch. I de l’O du 30 août 1999 (RO 1999 2221).
 
 Pêche
 
-Annexe32
+Annexe31
 
 Tableau de calcul de la hauteur du filet en fonction du nombre
 de mailles
@@ -1515,7 +1510,7 @@ de mailles
 81
 78
 
-32
+31
 
 18
 

@@ -4,8 +4,8 @@ sr: "923.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2417_2417_2417"
 title: "Verordnung des UVEK vom 9. Oktober 1997 über die Fischerei im Bodensee-Obersee"
 lang: "de"
-version: "2002-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2417_2417_2417/20020901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2417_2417_2417-20020901-de-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2417_2417_2417/20030101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2417_2417_2417-20030101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 923.31
 
-vom 9. Oktober 1997 (Stand am 10. Dezember 2002)
+vom 9. Oktober 1997 (Stand am 28. Dezember 2001)
 
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und
 Kommunikation1,

@@ -4,8 +4,8 @@ sr: "923.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2417_2417_2417"
 title: "Ordinanza del DATEC del 9 ottobre 1997 concernente la pesca nel Lago Superiore di Costanza"
 lang: "it"
-version: "2002-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2417_2417_2417/20020901/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2417_2417_2417-20020901-it-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2417_2417_2417/20030101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2417_2417_2417-20030101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -164,7 +164,7 @@ Nuovo testo giusta il n. I dell’O del DATEC del 15 ott. 2001, in vigore dal 1�
 Nuovo testo giusta il n. I dell’O del DATEC del 15 ott. 2001, in vigore dal 1° gen. 2002
 (RU 2001 3581).
 
-Nel lago superiore di Costanza
+Lago superiore di Costanza
 
 923.31
 
@@ -304,7 +304,7 @@ alla misura minima o la supera. La rete è bagnata quando è rimasta a bagno per
 
 4
 
-Nel lago superiore di Costanza
+Lago superiore di Costanza
 
 923.31
 
@@ -449,7 +449,7 @@ Introdotto dal n. I dell’O del DATEC del 30 ago. 1999 (RU 1999 2221). Abrogato
 dell’O del 30 ago. 2002 (RU 2002 3952).
 Nuovo testo giusta il n. I dell’O del DATEC del 30 ago. 2002 (RU 2002 3952).
 
-Nel lago superiore di Costanza
+Lago superiore di Costanza
 
 923.31
 
@@ -612,7 +612,7 @@ Nuovo testo giusta il n. I dell’O del DATEC del 15 ott. 2001, in vigore dal 1�
 (RU 2001 3581).
 Nuovo testo giusta il n. I dell’O del DATEC del 30 ago. 1999 (RU 1999 2221).
 
-Nel lago superiore di Costanza
+Lago superiore di Costanza
 
 923.31
 
@@ -766,7 +766,7 @@ dell’articolo 29 per il proprio fabbisogno.
 
 Nuovo testo del per. giusta il n. I dell’O del DATEC del 30 ago. 1999 (RU 1999 2221).
 
-Nel lago superiore di Costanza
+Lago superiore di Costanza
 
 923.31
 
@@ -895,7 +895,7 @@ Nuovo testo giusta il n. I dell’O del DATEC del 30 ago. 2002 (RU 2002 3952).
 
 923.31
 
-Nel lago superiore di Costanza
+Lago superiore di Costanza
 
 Art. 26
 
@@ -1054,7 +1054,7 @@ né periodi di divieto né lunghezze minime.
 Nuovo testo del per. giusta il n. I dell’O del DATEC del 30 ago. 1999 (RU 1999 2221).
 Introdotto dal n. I dell’O del DATEC del 30 ago. 1999 (RU 1999 2221).
 
-Nel lago superiore di Costanza
+Lago superiore di Costanza
 
 923.31
 
@@ -1182,7 +1182,7 @@ competenti.
 
 Introdotto dal n. I dell’O del DATEC del 30 ago. 1999 (RU 1999 2221).
 
-Nel lago superiore di Costanza
+Lago superiore di Costanza
 
 Art. 34
 
