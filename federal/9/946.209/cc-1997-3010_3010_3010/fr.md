@@ -4,15 +4,15 @@ sr: "946.209"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/3010_3010_3010"
 title: "Ordonnance du 8 décembre 1997 instituant des mesures à l'encontre de la Sierra Leone"
 lang: "fr"
-version: "2004-04-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/3010_3010_3010/20040407/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-3010_3010_3010-20040407-fr-pdf-a.pdf"
+version: "2004-11-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/3010_3010_3010/20041115/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-3010_3010_3010-20041115-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.209
 Ordonnance
 instituant des mesures à l’encontre de la Sierra Leone
-du 8 décembre 1997 (Etat le 6 avril 2004)
+du 8 décembre 1997 (Etat le 9 novembre 2004)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi fédérale du 22 mars 2002 sur l’application de sanctions
@@ -45,12 +45,12 @@ de l’Organisation des Nations Unies.
 
 Art. 2
 
-Champ d’application de l’article premier
+Champ d’application de l’art. 1
 
-L’article premier ne s’applique que dans la mesure où la loi fédérale du 30 juin
-19724 sur le matériel de guerre, la loi du 23 décembre 19595 sur l’énergie atomique,
-la loi du 13 décembre 19966 sur le contrôle des biens ainsi que leurs ordonnances
-d’exécution ne sont pas applicables.
+L’art. 1 ne s’applique que dans la mesure où la loi fédérale du 30 juin 19724 sur le
+matériel de guerre, la loi du 23 décembre 19595 sur l’énergie atomique, la loi du 13
+décembre 19966 sur le contrôle des biens ainsi que leurs ordonnances d’exécution ne
+sont pas applicables.
 
 RO 1997 3010
 1
@@ -207,114 +207,75 @@ BRIMA, Alex Tamba/Staff Sergeant
 
 Arrested
 
-CATER-TARAWALLIE, J.B./Major
 COLLINS, Eldred/Lieutenant
-
-Principal Liaison Officer II, Works and
-Labour, Sierra Tel, Customs and Excise,
-SALPOST
-Secretary of State, Works, Energy &
-Power (RUF, Liberian)
-
 CONTEH, Franklyn/Warrant Officer II
 KABIA, Moses/Staff Sergeant
-Chief Security Officer
 KALLAY, K./Sergeant
 KALLON, David G./Mr.
 KALLON, Morris/Major
-KAMARA, Brima Bazzy/Staff Sergeant, Principal Liaison Officer III, Agriculture
+KAMARA, Brima Bazzy/Staff Sergeant,
 aka Ibraham Bazzy
-Forestry and Fisheries, Energy and
-Power, Lotto and Income Tax
 KAMARA, Mohamed Saidu/Mr.
 KARGBO, Samuel/Warrant Officer II
 KHANU, S.B./Sergeant
 KOROMA, Johnny Paul/Major
-Chairman of the Supreme Council of the
-Armed Forces Revolutionary Council
-(AFRC), Head of State & Commander-inChief
+
 KURRARY-BANGURA, Bai Hinga/Mr.
 LAMIN, Michael S./Colonel
-Member of the People’s Army Leadership
 MASSAQUOI, Gibril/Colonel
-Arrested
 MUNU, Abdulai Michael/Mr.
-SANKOH, Haroun S./Mr.
 SESAY, Abdul M./Lance Corporal
 SESAY, Ibrahim D./Lance Corporal
 SESAY, Issa H./Colonel
 TURAY, Sulaiman/Sergeant
+WOMANDIA, Lawrence S./Captain
+
 19
 
+Principal Liaison Officer II, Works and
+Labour, Sierra Tel, Customs and Excise,
+SALPOST
+Secretary of State, Works, Energy & Power
+(RUF, Liberian)
+Chief Security Officer
+
+Principal Liaison Officer III, Agriculture
+Forestry and Fisheries, Energy and Power,
+Lotto and Income Tax
+
+Chairman of the Supreme Council of the
+Armed Forces Revolutionary Council
+(AFRC), Head of State & Commander-inChief
+Member of the People’s Army Leadership
+Arrested
+
+Secretary of State, Trade, Industry and State
+Enterprises
+
 Intoduite par le ch. II de l’O du 15 oct. 2003 (RO 2003 3767). Nouvelle teneur selon le
-ch. I de l'O du DFE du 31 mars 2004 (RO 2004 1785).
+ch. I de l’O du DFE du 29 oct. 2004 (RO 2004 4555).
 
 5
 
 946.209
-WOMANDIA, Lawrence S./Captain
 
 Commerce extérieur
-
-Secretary of State, Trade, Industry and
-State Enterprises
 
 Secretaries of State
 Name
 
 Title
 
-BANGALI, Joe Amara/Mr.
-BANGURA, Alimamy Pallo/Mr.
-
-Secretary of State, Finance
-Secretary of State, Foreign Affairs &
-International Cooperation
-Secretary of State, Religious Affairs
-Secretary of State, Information, Tourism
-and Cultural Affairs
-Secretary of State, Development & Economic Planning
-Secretary of State, Northern Region
-Secretary of State, Education
-
 BANGURA, David/Reverend
 BANGURA, Kandeh S./Mr.
-BRANDON, Victor O.F./Mr.
-GOTTOR, Fatoma Sanoh/Major
-KAIGBANGA, Sahr Kondewa/Mr.,
-Aka J. K. Kaibanga
-KAMARA, Augustine F./Major
-KAMARA, Karefa I.S./Colonel
-LEIGH, Baila/Dr.
-MANLEY-SPAINE, Ajibola E./Mr.
 
-Secretary of State, Southern Region
-Secretary of State, Internal Affairs
-Secretary of State, Health and Sanitation
-Attorney General & Secretary of State,
-Judicial Matters
-MANSARAY, A.Y.K./Captain
+Secretary of State, Religious Affairs
+Secretary of State, Information, Tourism and
+Cultural Affairs
 Secretary of State, Eastern Region
-OSHO-WILLIAMS, Cecil Akindele/Mr. Secretary of State, Transport & Communications
-SESAY, UmaruDin/Mr.
-Secretary of State, Recreational Sports
-THOMAS, Paul/Captain
 Secretary of State, Marine Resources
 
-Others
-Name
-
-Title
-
-KAMARA, Allieu Badara/Mr.
-
-Under-Secretary of State, Information &
-Spokesman
-Under-Secretary of State, Foreign Affairs
-& International Cooperation
-Acting Director of Information
-
-TURAY, Gabriel/Major
-MILTON, John E./Major
+MANSARAY, A.Y.K./Captain
+THOMAS, Paul/Captain
 
 6
