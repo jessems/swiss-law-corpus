@@ -1,0 +1,133 @@
+---
+jurisdiction: "BE"
+number: "321.120"
+title: "Einführungsverordnung zum Bundesgesetz vom 20. Juni 2003 über die verdeckte Ermittlung"
+lang: "fr"
+version: "2005-01-01"
+source: "https://www.lexfind.ch/tolv/119797/fr"
+lexfind: "https://www.lexfind.ch/fe/de/tol/21708"
+format: "pdf"
+---
+
+321.120
+20 octobre 2004
+
+Ordonnance
+portant introduction de la loi fédérale du 20 juin 2003 sur
+l’investigation secrète (OiLFIS)
+Le Conseil-exécutif du canton de Berne,
+vu l’article 88, alinéa 3 de la Constitution cantonale [RSB 101.1] et l’article 9, alinéa 3 de la loi fédérale du
+20 juin 2003 sur l’investigation secrète (LFIS) [RS 312.8],
+arrête:
+
+Art. 1
+Principe
+L’investigation secrète est régie par la loi fédérale sur l’investigation secrète.
+Art. 2
+Autorité ordonnant l’intervention
+L’autorité ordonnant l’intervention est le commandant ou la commandante de police lors de recherches de
+police (art. 5 LFIS [RS 312.8]), l’autorité d’instruction lors de l’instruction et le ou la juge dirigeant la
+procédure du tribunal compétent lors des débats et en procédure de recours (art. 14 LFIS).
+Art. 3
+Autorité autorisant l’investigation
+L’autorité autorisant l’investigation au sens de la loi fédérale sur l’investigation secrète est le président ou
+la présidente de la Chambre d’accusation de la Cour suprême.
+Art. 4
+Mesures de protection
+Les mesures de protection des agents ou des agentes infiltrés ainsi que des tiers qui ont participé à
+l’investigation secrète sont régies par la loi fédérale sur l’investigation secrète.
+Art. 5
+Prescriptions de la législation sur le personnel applicables
+Les rapports de travail des agents et des agentes infiltrés employés à titre provisoire sont régis par la
+législation cantonale sur le personnel.
+Art. 6
+Dédommagement des frais supplémentaires
+1 Les frais supplémentaires des personnes prenant part à l’investigation secrète, qui ne sont pas couverts
+
+par les indemnités prévues par la législation cantonale sur le personnel, donnent droit à un
+dédommagement pour autant qu’ils soient nécessaires au rôle que ces personnes assument.
+2 Les frais supplémentaires doivent être justifiés et, dans la mesure du possible, attestés.
+
+Art. 7
+Prestations en cas de dommages matériels
+Le canton indemnise les agents et les agentes infiltrés ainsi que les personnes de contact pour les
+dommages matériels qu’ils ou elles ont subis dans le cadre de leur activité professionnelle sans qu’aucune
+faute ne puisse leur être imputée.
+Art. 8
+
+Accident professionnel
+Sont notamment considérés comme accidents professionnels des personnes prenant part à l’investigation
+secrète les accidents dus à une action qui, du fait de leur fonction, était exercée contre elles.
+Art. 9
+Protection de l’agent ou de l’agente infiltrée
+Si, en raison d’une prestation financière fournie en faveur d’une personne prenant part à l’investigation
+secrète, le canton est subrogé à l’égard de tiers dans ses droits, il doit renoncer à faire valoir le dommage
+si
+a
+
+la vraie identité ne peut être tenue secrète ou si
+
+b
+
+la vie ou l’intégrité physique de la personne prenant part à l’investigation secrète ou de ses
+proches est sérieusement mise en danger.
+
+Art. 10
+Autres prestations
+1 Des mesures visant à protéger l’intégrité physique ou la vie des personnes prenant part à l’investigation
+
+secrète ou de leurs proches, qui s’avèrent nécessaires au cours de la mission ou lorsque celle-ci est
+terminée, doivent être prises par l’autorité de police compétente.
+2 Si les ressources de l’autorité de police sont insuffisantes et que les mesures doivent être mises en
+
+œuvre par des tiers, l’autorité de police prend intégralement ou partiellement les coûts à sa charge. La
+prise en charge des coûts ne s’applique en principe qu’aux mesures qui ont été préalablement approuvées
+par l’autorité de police compétente. Si une action urgente s’impose, il est possible de renoncer à une
+approbation préalable.
+Art. 11
+Employé ou employée d’un autre corps de police du pays ou de l’étranger
+1 L’autorité de police compétente conclut une convention de prestations avec le service concerné lors de
+
+l’engagement d’un agent infiltré ou d’une agente infiltrée provenant d’un autre corps de police du pays ou
+de l’étranger.
+2 La convention de prestations porte en particulier sur les points suivants:
+
+a
+
+la durée et le but de la mission;
+
+b
+
+le caractère secret de la mission;
+
+c
+
+la subordination relevant du droit du travail et la compétence de donner des instructions;
+
+d
+
+le port et l’utilisation de l’arme à feu;
+
+e
+
+l’indemnisation des frais supplémentaires et les dommages-intérêts;
+
+f
+
+les prestations en cas de maladie et d’accident;
+
+g
+
+la responsabilité lors de dommages corporels et matériels qui sont causés par la personne
+engagée dans le cadre de l’accomplissement de sa mission.
+
+Art. 12
+Entrée en vigueur
+La présente ordonnance entre en vigueur le 1er janvier 2005 et reste valable jusqu’au 31 décembre 2009.
+Berne, le 20 octobre 2004
+Au nom du Conseil-exécutif,
+la présidente: Egger-Jenzer
+le chancelier: Nuspliger
+Appendice
+20.10.2004 Oi
+ROB 04–85; en vigueur dès le 1. 1. 2005
