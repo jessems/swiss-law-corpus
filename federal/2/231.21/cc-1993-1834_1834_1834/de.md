@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/1834_1834_1834"
 title: "Verordnung vom 26. April 1993 über den Schutz von Topographien von Halbleitererzeugnissen (Topographienverordnung, ToV)"
 short: "ToV"
 lang: "de"
-version: "2002-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1834_1834_1834/20020701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1834_1834_1834-20020701-de-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1834_1834_1834/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1834_1834_1834-20050101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ von Halbleitererzeugnissen
 231.21
 
 (Topographienverordnung, ToV)
-vom 26. April 1993 (Stand am 28. Mai 2002)
+vom 26. April 1993 (Stand am 21. Dezember 2004)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 2 Absatz 2, 12 und 18 des Topographiengesetzes vom
@@ -69,14 +69,34 @@ Ausdruck gemäss Ziff. I der V vom 25. Okt. 1995, in Kraft seit 1. Jan. 1996
 
 231.21
 
-Art. 36
-
 Urheberrecht
+
+Art. 2a6
+
+Unterschrift
+
+1 Eingaben müssen unterzeichnet sein.
+2 Fehlt auf einer Eingabe die rechtsgültige Unterschrift, so wird das ursprüngliche
+
+Einreichungsdatum anerkannt, wenn eine inhaltlich identische und unterzeichnete
+Eingabe innerhalb eines Monats nach Aufforderung durch das Institut nachgereicht
+wird.
+3 Die Anmeldung zum Registereintrag muss nicht unterzeichnet sein. Das Institut
+
+kann weitere Dokumente bestimmen, für welche die Unterschrift nicht nötig ist.
+Art. 2b7
+
+Elektronische Kommunikation
+
+1 Das Institut kann die elektronische Kommunikation zulassen.
+2 Es legt die technischen Einzelheiten fest und veröffentlicht sie in geeigneter Weise.
+
+Art. 38
 
 Gebühren
 
 Die Gebühren, die nach dem ToG oder nach dieser Verordnung erhoben werden,
-richten sich nach der Verordnung vom 25. Oktober 19957 über die Gebühren des
+richten sich nach der Verordnung vom 25. Oktober 19959 über die Gebühren des
 Eidgenössischen Instituts für Geistiges Eigentum.
 
 2. Abschnitt: Anmeldeverfahren
@@ -88,8 +108,8 @@ Mehrere Anmelder und Anmelderinnen
 
 eine von ihnen oder eine Drittperson als gemeinsame Vertreterin zu bezeichnen.
 2 Solange trotz Aufforderung des Institutes keine Vertreterin bezeichnet ist, gilt die
-in der Anmeldung zuerst genannte Person als Vertreterin.
 
+in der Anmeldung zuerst genannte Person als Vertreterin.
 Art. 5
 
 Unterlagen zur Identifizierung
@@ -97,6 +117,14 @@ Unterlagen zur Identifizierung
 1 Folgende Unterlagen sind zur Identifizierung und Veranschaulichung der Topogra-
 
 phie zugelassen:
+
+6
+7
+8
+9
+
+2
+
 a.
 
 Zeichnungen oder Fotografien von Darstellungen (Layouts) zur Herstellung
@@ -106,7 +134,18 @@ b.
 
 Zeichnungen oder Fotografien von Masken oder Maskenteilen zur Herstellung des Halbleitererzeugnisses;
 
+Eingefügt durch Ziff. I der V vom 3. Dez. 2004 (AS 2004 5037).
+Eingefügt durch Ziff. I der V vom 3. Dez. 2004 (AS 2004 5037).
+Fassung gemäss Ziff. I der V vom 25. Okt. 1995, in Kraft seit 1. Jan. 1996
+(AS 1995 5156).
+[AS 1995 5174, 1997 773]. Heute: die Gebührenordnung des Eidgenössischen Instituts für
+Geistiges Eigentum vom 28. April 1997 (SR 232.148).
+
+Topographienverordnung
+
 c.
+
+231.21
 
 Zeichnungen oder Fotografien von einzelnen Schichten des Halbleitererzeugnisses.
 
@@ -115,10 +154,14 @@ Zeichnungen oder Fotografien von einzelnen Schichten des Halbleitererzeugnisses.
 zelner Schichten von Topographien festgehalten sind, oder Computer-Ausdrucke
 davon sowie die Halbleitererzeugnisse selbst hinterlegt werden.
 3 Die Unterlagen sind im Format DIN A4 (21×29,7 cm) oder auf dieses Format
+
 gefaltet einzureichen. Grossflächige Zeichnungen, Pläne oder Fotografien, die nicht
 gefaltet werden können, müssen in Zeichenrollen eingereicht werden, die höchstens
 1,5 m lang und 15 cm dick sein dürfen.
+4 Soweit das Institut die Unterlagen zur Identifizierung elektronisch entgegennimmt
 
+(Art. 2b), kann es von diesem Artikel abweichende Anforderungen festlegen; es
+veröffentlicht diese in geeigneter Weise.10
 Art. 6
 
 Unvollständige Anmeldung
@@ -126,23 +169,9 @@ Unvollständige Anmeldung
 1 Bei unvollständiger oder mangelhafter Anmeldung räumt das Institut dem Anmel-
 
 der oder der Anmelderin eine Frist zur Vervollständigung der Anmeldung ein.
-2 Ist
+2 Ist der Mangel nach Ablauf der Frist nicht behoben, tritt das Institut auf die Anmel-
 
-der Mangel nach Ablauf der Frist nicht behoben, tritt das Institut auf die
-Anmeldung nicht ein.
-
-6
-7
-
-2
-
-Fassung gemäss Ziff. I der V vom 25. Okt. 1995, in Kraft seit 1. Jan. 1996
-(AS 1995 5156).
-SR 232.148
-
-Topographienverordnung
-
-231.21
+dung nicht ein.
 
 3. Abschnitt: Das Topographienregister
 Art. 7
@@ -176,10 +205,23 @@ f.
 das Datum und der Ort einer allfälligen ersten geschäftlichen Verbreitung der
 Topographie;
 
-g.8 das Datum der Veröffentlichung;
+g.11 das Datum der Veröffentlichung;
 h.
 
+10
+11
+
 Änderungen des gewöhnlichen Aufenthaltes oder der geschäftlichen Niederlassung der an der Topographie Berechtigten;
+
+Eingefügt durch Ziff. I der V vom 3. Dez. 2004 (AS 2004 5037).
+Fassung gemäss Anhang Ziff. 1 der Designverordnung vom 8. März 2002, in Kraft seit
+1. Juli 2002 (SR 232.121).
+
+3
+
+231.21
+
+Urheberrecht
 
 i.
 
@@ -205,54 +247,65 @@ geheimnis offenbaren, werden auf Antrag ausgesondert.
 
 Gesamtheit ausgesondert werden.
 3 Auf ausgesonderte Urkunden wird im Aktenheft hingewiesen.
-4 Über die Einsicht in ausgesonderte Urkunden entscheidet das Institut nach Anhö-
+4 Über die Einsicht in ausgesonderte Urkunden entscheidet das Institut nach Anhörung der an der Topographie Berechtigten, die im Register eingetragen sind.
 
-rung der an der Topographie Berechtigten, die im Register eingetragen sind.
 Art. 10
 
 Bescheinigung
 
 Nach der Eintragung stellt das Institut eine entsprechende Bescheinigung aus.
-
-8
-
-Fassung gemäss Anhang Ziff. 1 der Designverordnung vom 8. März 2002, in Kraft seit
-1. Juli 2002 (SR 232.121).
-
-3
-
-231.21
-
-Art. 119
-
-Urheberrecht
+Art. 1112
 
 Veröffentlichung
 
 1 Das Institut veröffentlicht die im Register eingetragenen Angaben.
 2 Es bestimmt das Publikationsorgan.
-3 Die Veröffentlichung kann auch in elektronischer Form erfolgen.
-4 Die elektronische Veröffentlichung ist nur dann massgebend, wenn die Daten aus-
+3 Auf Antrag und gegen Kostenersatz erstellt es Papierkopien von ausschliesslich
 
-schliesslich elektronisch veröffentlicht werden.
+elektronisch veröffentlichten Daten.13
+4 ...14
+
 Art. 12
 
 Änderung und Löschung von Einträgen
 
-1 Der Antrag auf Änderung von Registereintragungen (Art. 7 Bst. c, h oder i) sowie
+1 Der Antrag auf Änderung von Registereintragungen (Art. 7 Bst. c, h oder i) ist
 
-der Antrag auf vollständige oder teilweise Löschung einer eingetragenen Topographie ist schriftlich einzureichen.
-2 Für jeden Änderungsantrag muss eine vom Institut in Rechnung gestellte Gebühr
+gebührenpflichtig.15
+2 Wird für dieselbe Topographie gleichzeitig die Eintragung mehrerer Änderungen
 
-bezahlt werden.10
+beantragt, so ist nur die einfache Gebühr zu entrichten.16
 3 Änderungen, die auf einem vollstreckbaren Gerichtsurteil oder auf einer Vollstre-
 
 ckungsmassnahme beruhen, sowie Verfügungsbeschränkungen von Gerichten und
 Vollstreckungsbehörden werden gebührenfrei eingetragen. Es ist eine Kopie des
 Urteils mit Bescheinigung der Rechtskraft beizufügen.
-4 Änderungen werden im Aktenheft vorgemerkt, im Register eingetragen und vom
-Institut bescheinigt.
+12
+13
+14
+15
+16
 
+4
+
+Fassung gemäss Anhang Ziff. 1 der Designverordnung vom 8. März 2002, in Kraft seit
+1. Juli 2002 (SR 232.121).
+Fassung gemäss Ziff. I der V vom 3. Dez. 2004 (AS 2004 5037).
+Aufgehoben durch Ziff. I der V vom 3. Dez. 2004 (AS 2004 5037).
+Fassung gemäss Ziff. I der V vom 3. Dez. 2004 (AS 2004 5037).
+Fassung gemäss Ziff. I der V vom 3. Dez. 2004 (AS 2004 5037).
+
+Topographienverordnung
+
+231.21
+
+4 Änderungen werden im Aktenheft vorgemerkt, im Register eingetragen und vom
+
+Institut bescheinigt.
+5 Die
+
+vollständige Löschung ist gebührenfrei. Für eine Teillöschung erhebt das
+Institut eine Gebühr.17
 Art. 13
 
 Berichtigung
@@ -261,8 +314,8 @@ Berichtigung
 
 unverzüglich berichtigt.
 2 Beruht der Fehler auf einem Versehen des Institutes, so erfolgt die Berichtigung
-von Amtes wegen.
 
+von Amtes wegen.
 Art. 14
 
 Registerauszüge
@@ -272,28 +325,16 @@ Art. 15
 
 Aufbewahrung und Rückgabe
 
-1 Das Institut bewahrt die Akten sowie die hinterlegten Datenträger und Halbleiterer-
+1 Das Institut bewahrt die Akten sowie die hinterlegten Datenträger und Halbleiter-
 
-zeugnisse nach der gültigen Anmeldung während 20 Jahren auf.
-2 Werden die Datenträger und Halbleitererzeugnisse nach Ablauf der Aufbewahrungsfrist nicht zurückverlangt, kann sie das Institut auch ohne Antrag zurückschicken. Kann die Adresse der Berechtigten nicht ausfindig gemacht werden, so
+erzeugnisse nach der gültigen Anmeldung während 20 Jahren auf.
+2 Werden die Datenträger und Halbleitererzeugnisse nach Ablauf der Aufbewah-
+
+rungsfrist nicht zurückverlangt, kann sie das Institut auch ohne Antrag zurückschicken. Kann die Adresse der Berechtigten nicht ausfindig gemacht werden, so
 werden die hinterlegten Gegenstände zusammen mit den Akten vernichtet.
 
-9
-10
-
-4
-
-Fassung gemäss Anhang Ziff. 1 der Designverordnung vom 8. März 2002, in Kraft seit
-1. Juli 2002 (SR 232.121).
-Fassung gemäss Ziff. I der V vom 25. Okt. 1995, in Kraft seit 1. Jan. 1996
-(AS 1995 5156).
-
-Topographienverordnung
-
-231.21
-
 4. Abschnitt: Hilfeleistung der Zollverwaltung
-Art. 1611
+Art. 1618
 
 Umfang
 
@@ -307,7 +348,24 @@ Antrag auf Hilfeleistung
 
 1 Die Berechtigten müssen den Antrag auf Hilfeleistung bei der Oberzolldirektion
 
-stellen. In dringenden Fällen kann der Antrag unmittelbar beim Zollamt gestellt werden, bei dem verdächtige Halbleitererzeugnisse ein- oder ausgeführt werden sollen.12
+stellen. In dringenden Fällen kann der Antrag unmittelbar beim Zollamt gestellt werden, bei dem verdächtige Halbleitererzeugnisse ein- oder ausgeführt werden sollen.19
+
+17
+18
+19
+
+Eingefügt durch Ziff. I der V vom 3. Dez. 2004 (AS 2004 5037).
+Fassung gemäss Ziff. I der V vom 17. Mai 1995, in Kraft seit 1. Juli 1995
+(AS 1995 1779).
+Fassung gemäss Ziff. I der V vom 17. Mai 1995, in Kraft seit 1. Juli 1995
+(AS 1995 1779).
+
+5
+
+231.21
+
+Urheberrecht
+
 2 Der Antrag gilt während zwei Jahren, wenn er nicht für eine kürzere Geltungsdauer
 
 gestellt wird. Er kann erneuert werden.
@@ -325,37 +383,26 @@ Halbleitererzeugnisse zu besichtigen. Die zur Verfügung über die Halbleitererz
 3 Steht
 
 schon vor Ablauf der Frist nach Artikel 77 Absatz 2 beziehungsweise
-Absatz 2bis URG fest, dass die Antragsteller oder Antragstellerinnen vorsorgliche
-Massnahmen nicht erwirken können, so werden die Halbleitererzeugnisse sogleich
-freigegeben.13
+Absatz 2bis des BG vom 9. Oktober 199220 über das Urheberrecht und verwandte
+Schutzrechte fest, dass die Antragsteller oder Antragstellerinnen vorsorgliche Massnahmen nicht erwirken können, so werden die Halbleitererzeugnisse sogleich freigegeben.21
 Art. 19
 
 Gebühren
 
 Die Gebühren für die Behandlung des Antrags auf Hilfeleistung sowie für die Verwahrung zurückbehaltener Halbleitererzeugnisse richten sich nach der Verordnung
-vom 22. August 198414 über die Gebühren der Zollverwaltung.
-
-11
-12
-13
-14
-
-Fassung gemäss Ziff. I der V vom 17. Mai 1995, in Kraft seit 1. Juli 1995
-(AS 1995 1779).
-Fassung gemäss Ziff. I der V vom 17. Mai 1995, in Kraft seit 1. Juli 1995
-(AS 1995 1779).
-Fassung gemäss Ziff. I der V vom 17. Mai 1995, in Kraft seit 1. Juli 1995
-(AS 1995 1779).
-SR 631.152.1
-
-5
-
-231.21
+vom 22. August 198422 über die Gebühren der Zollverwaltung.
 
 5. Abschnitt: Inkrafttreten
 Art. 20
 Diese Verordnung tritt am 1. Juli 1993 in Kraft.
 
+20
+21
+22
+
 6
 
-Urheberrecht
+SR 231.1
+Fassung gemäss Ziff. I der V vom 17. Mai 1995, in Kraft seit 1. Juli 1995
+(AS 1995 1779).
+SR 631.152.1
