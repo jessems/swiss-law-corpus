@@ -3,103 +3,80 @@ jurisdiction: "TG"
 number: "188.272"
 title: "Verordnung des Katholischen Kirchenrates des Kantons Thurgau betreffend die Stiftungsaufsicht"
 lang: "de"
-version: "1982-12-30"
-source: "https://www.lexfind.ch/tolv/89802/de"
+version: "1983-01-29"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/188.272/versions/2453/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18112"
-format: "pdf"
+format: "lexwork"
 ---
 
 188.272
 
-Verordnung des Katholischen Kirchenrates des
-Kantons Thurgau betreffend die Stiftungsaufsicht
-vom 30. Dezember 1982
+Verordnung des Katholischen Kirchenrates des Kantons Thurgau betreffend die Stiftungsaufsicht
 
-Der Kirchenrat des Kantons Thurgau, gestützt auf §§ 34 und 38 EG
-ZGB 1) und § 34 Absatz 2 KOG 2)
-beschliesst:
-§ 1
-Diese Verordnung regelt die Aufsicht über die kirchlichen Stiftungen des
-öffentlichen und privaten Rechts mit Sitz im Thurgau, soweit sie der
-römisch-katholischen Kirche angehören.
+vom 30.12.1982 (Stand 29.01.1983)
 
-Geltungsbereich
+Der Kirchenrat des Kantons Thurgau, gestützt auf § 34 und § 38 EG ZGB[^1] und § 34 Abs. 2 KOG[^2]
 
-§ 2
-Nach Kenntnisnahme der Errichtung einer kirchlichen Stiftung prüft der
-Kirchenrat, ob diese seiner Aufsicht untersteht. Er nimmt mit der kantonalen Stiftungsaufsicht Rücksprache.
+**beschliesst:**
 
-Prüfung der
-Zuständigkeit
+###### § 1 Geltungsbereich
 
-§ 3
-Ist die Stiftung der Aufsicht des Kirchenrates zu unterstellen, so erlässt er
-eine entsprechende Verfügung. Sie ist der kantonalen Stiftungsaufsicht
-mitzuteilen.
+<sup>1</sup> Diese Verordnung regelt die Aufsicht über die kirchlichen Stiftungen des öffentlichen und privaten Rechts mit Sitz im Thurgau, soweit sie der römisch-katholischen Kirche angehören.
 
-Unterstellungsbeschluss
+###### § 2 Prüfung der Zuständigkeit
 
-§ 4
-Das Aktuariat des Kirchenrates führt ein Register über alle Stiftungen.
-Dieses enthält folgende Angaben:
-1. Name;
-2. Sitz;
-3. Zustelladresse;
-4. Stiftungszweck;
-5. Name des Stifters;
+<sup>1</sup> Nach Kenntnisnahme der Errichtung einer kirchlichen Stiftung prüft der Kirchenrat, ob diese seiner Aufsicht untersteht. Er nimmt mit der kantonalen Stiftungsaufsicht Rücksprache.
 
-Register
+###### § 3 Unterstellungsbeschluss
 
-1) Jetzt § 37 EG ZGB vom 3. Juli 1991; 210.
-2) 188.21
+<sup>1</sup> Ist die Stiftung der Aufsicht des Kirchenrates zu unterstellen, so erlässt er eine entsprechende Verfügung. Sie ist der kantonalen Stiftungsaufsicht mitzuteilen.
 
-1/2000
+###### § 4 Register
 
-1
+<sup>1</sup> Das Aktuariat des Kirchenrates führt ein Register über alle Stiftungen. Dieses enthält folgende Angaben:
 
-188.272
+- 1. Name;
+- 2. Sitz;
+- 3. Zustelladresse;
+- 4. Stiftungszweck;
+- 5. Name des Stifters;
+- 6. Gründungsdatum;
+- 7. Änderung der Stiftungsurkunde;
+- 8. Stiftungsrat;
+- 9. Zeichnungsberechtigung;
+- 10. Stiftungskapital per Ende Jahr.
 
-Stiftungsaufsicht – V des Kath. Kirchenrates
+###### § 5 Prüfung der Jahresrechnung
 
-06. Gründungsdatum;
-07. Änderung der Stiftungsurkunde;
-08. Stiftungsrat;
-09. Zeichnungsberechtigung;
-10. Stiftungskapital per Ende Jahr.
+<sup>1</sup> Die Stiftungsrechnungen sind vom Stiftungsrat jährlich unaufgefordert dem Revisor des Kirchenrates für die Kirchgemeinde- und Stiftungsrechnungen zur Prüfung vorzulegen.
 
-Prüfung der
-Jahresrechnung
+###### § 6 Vermögensverwaltung
 
-Vermögensverwaltung
+<sup>1</sup> Die Stiftungsorgane haben das Vermögen nach den Grundsätzen einer sicheren Anlage zu verwalten.
 
-Stiftungen in
-Verwaltung des
-Kirchenrates
+###### § 7 Stiftungen in Verwaltung des Kirchenrates
 
-Rechtsmittel
+<sup>1</sup> Stiftungen in der Verwaltung des Kirchenrates werden vom Pfleger des Kirchenrates betreut. Die Rechnungsprüfung besorgt der Revisor der kirchenrätlichen Rechnung.
 
-Inkrafttreten
+###### § 8 Rechtsmittel
 
-§ 5
-Die Stiftungsrechnungen sind vom Stiftungsrat jährlich unaufgefordert
-dem Revisor des Kirchenrates für die Kirchgemeinde- und Stiftungsrechnungen zur Prüfung vorzulegen.
-§ 6
-Die Stiftungsorgane haben das Vermögen nach den Grundsätzen einer
-sicheren Anlage zu verwalten.
-§ 7
-Stiftungen in der Verwaltung des Kirchenrates werden vom Pfleger des
-Kirchenrates betreut. Die Rechnungsprüfung besorgt der Revisor der
-kirchenrätlichen Rechnung.
-§ 8
-1 Revisionsentscheide sowie Entscheide des kirchenrätlichen Aktuariats
-können innert 14 Tagen an den Kirchenrat weitergezogen werden.
-2 Die Bestimmungen von §§ 48 ff. KOG 1) sind singemäss anwendbar.
-§ 9
-Diese Verordnung tritt mit Veröffentlichung im Amtsblatt des Kantons
-Thurgau in Kraft.
+<sup>1</sup> Revisionsentscheide sowie Entscheide des kirchenrätlichen Aktuariats können innert 14 Tagen an den Kirchenrat weitergezogen werden.
 
-1) 188.21
+<sup>2</sup> Die Bestimmungen von §§ 48 ff. KOG[^3] sind singemäss anwendbar.
 
-2
+###### § 9 Inkrafttreten
 
-1/2000
+<sup>1</sup> Diese Verordnung tritt mit Veröffentlichung im Amtsblatt des Kantons Thurgau in Kraft[^4].
+
+4/1983
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
+|---|---|---|---|---|
+| Erlass | 30.12.1982 | 29.01.1983 | Erstfassung | 4/1983 |
+
+[^1]: Heute: § 37 EG ZGB (RB 210.1)
+[^2]: RB 188.21
+[^3]: RB 188.21
+[^4]: In Kraft getreten auf den 29. Januar 1983.
