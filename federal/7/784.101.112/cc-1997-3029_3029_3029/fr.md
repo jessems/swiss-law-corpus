@@ -4,8 +4,8 @@ sr: "784.101.112"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/3029_3029_3029"
 title: "Ordonnance de la Commission fédérale de la communication du 17 novembre 1997 relative à la loi sur les télécommunications"
 lang: "fr"
-version: "2001-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/3029_3029_3029/20010801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-3029_3029_3029-20010801-fr-pdf-a.pdf"
+version: "2001-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/3029_3029_3029/20011101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-3029_3029_3029-20011101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,11 +15,11 @@ relative à la loi sur les télécommunications
 
 784.101.112
 
-du 17 novembre 1997 (Etat le 10 juillet 2001)
+du 17 novembre 1997 (Etat le 9 octobre 2001)
 
 La Commission fédérale de la communication,
-vu les art. 5, al. 2, et 28, al. 4, de la loi du 30 avril 19971 sur les télécommunications
-(LTC),
+vu les art. 5, al. 2, et 28, al. 4, de la loi du 30 avril 19971
+sur les télécommunications (LTC),
 arrête:
 
 Section 1
@@ -277,7 +277,7 @@ Annexe 1
 
 Prescriptions techniques et administratives concernant la portabilité
 des numéros entre fournisseurs de services de télécommunication
-(4e édition)
+(5e édition)
 
 Annexe 2
 
@@ -288,7 +288,7 @@ du fournisseur des liaisons nationales et internationales (4e édition)
 
 Les annexes 1 et 2 et leurs modifications ne sont pas publiées au RO. Elles peuvent être
 obtenues auprès de l’Office fédéral de la communication, rue de l’Avenir 44,
-case postale 1003, 2501 Bienne (voir RO 2001 1652).
+case postale 1003, 2501 Bienne (voir RO 2001 1652 2432).
 
 5
 
