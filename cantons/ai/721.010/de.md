@@ -3,208 +3,152 @@ jurisdiction: "AI"
 number: "721.010"
 title: "Wasserbauverordnung"
 lang: "de"
-version: "2004-10-25"
-source: "https://www.lexfind.ch/tolv/187747/de"
+version: "2004-11-22"
+source: "https://ai.clex.ch/api/de/texts_of_law/721.010/versions/1561/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/746"
-format: "pdf"
+format: "lexwork"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
-1
+721.010
 
-712
+Wasserbauverordnung \*
 
-Wasserbauverordnung (WBauV)
-vom 19. November 20011
+(WBauV)
+
+vom 19.11.2001 (Stand 22.11.2004)
+
 Der Grosse Rat des Kantons Appenzell I.Rh.,
-gestützt auf Art. 27 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872 und
-Art. 33 des Wasserbaugesetzes vom 29. April 2001 (WbauG),2
+
+gestützt auf Art. 33 des Wasserbaugesetzes vom 29. April 2001 (WBauG), \*
+
 beschliesst:
-I. Allgemeine Bestimmungen
-Art. 13
-Mit der Realisierung eines Gewässerbauprojektes darf erst begonnen werden, wenn
-das Perimeterverfahren gemäss Art. 4 - 9 dieser Verordnung rechtskräftig abgeschlossen ist. Über Ausnahmen entscheidet die Standeskommission.
 
-Baubeginn
+# I. Allgemeine Bestimmungen
 
-Art. 24
-1
+###### Art. 1 \* Baubeginn
 
-Die Höhe von Kantonsbeiträgen gemäss Art. 18 ff. WbauG richtet sich insbesondere nach dem Verhältnis zwischen den durch die Unterhalts- oder Baumassnahmen
-vermiedenen Personen- oder Sachschäden und den Gesamtkosten der Massnahmen. Der Beitrag wird umso höher angesetzt, je besser das Kosten-NutzenVerhältnis ist.
+<sup>1</sup> Mit der Realisierung eines Gewässerbauprojektes darf erst begonnen werden, wenn das Perimeterverfahren gemäss Art. 4–9 dieser Verordnung rechtskräftig abgeschlossen ist. Über Ausnahmen entscheidet die Standeskommission.
 
-Bemessung von
-Kantonsbeiträgen
+###### Art. 2 Bemessung von Kantonsbeiträgen
 
-2
+<sup>1</sup> Die Höhe von Kantonsbeiträgen gemäss Art. 18 ff. WBauG richtet sich insbesondere nach dem Verhältnis zwischen den durch die Unterhalts- oder Baumassnahmen vermiedenen Personen- oder Sachschäden und den Gesamtkosten der Massnahmen. Der Beitrag wird umso höher angesetzt, je besser das Kosten-Nutzen-Verhältnis ist. \*
 
-Besondere Anstrengungen im Interesse des Natur- und Landschaftsschutzes können beitragserhöhend berücksichtigt werden.
-3
+<sup>2</sup> Besondere Anstrengungen im Interesse des Natur- und Landschaftsschutzes können beitragserhöhend berücksichtigt werden.
 
-Das Departement kann Richtlinien zur Beitragsbemessung erlassen, welche von
-der Standeskommission zu genehmigen sind.
-Art. 3
-Die Höhe der Gebühr für die Entnahme von Material aus Rüfen, Flüssen und Bächen wird unter Berücksichtigung der Entnahmemenge und der Materialqualität festgelegt, wobei von marktüblichen Ansätzen ausgegangen wird. Die Gebührenansätze
-werden jährlich neu vom Departement bekanntgegeben.
+<sup>3</sup> Das Departement kann Richtlinien zur Beitragsbemessung erlassen, welche von der Standeskommission zu genehmigen sind.
 
-1 Mit Revision vom 25. Oktober 2004.
-2 Titel und Ingress abgeändert durch GrRB vom 25. Oktober 2004.
-3 Abgeändert durch GrRB vom 25. Oktober 2004 und 22. November 2004.
-4 Abgeändert (Abs. 1) durch GrRB vom 25. Oktober 2004.
+###### Art. 3 Gebühr für Materialentnahmen
 
-Gebühr für Materialentnahmen
+<sup>1</sup> Die Höhe der Gebühr für die Entnahme von Material aus Rüfen, Flüssen und Bächen wird unter Berücksichtigung der Entnahmemenge und der Materialqualität festgelegt, wobei von marktüblichen Ansätzen ausgegangen wird. Die Gebührenansätze werden jährlich neu vom Departement bekanntgegeben.
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+# II. Perimeterverfahren
 
-712
+###### Art. 4 Einleitung
 
-2
+<sup>1</sup> Das Perimeterverfahren wird vom Departement eingeleitet und durchgeführt.
 
-II. Perimeterverfahren
-Art. 4
-Einleitung
+###### Art. 5 Umgrenzung
 
-Das Perimeterverfahren wird vom Departement eingeleitet und durchgeführt.
-Art. 5
+<sup>1</sup> Der Perimeter umfasst die Grundstücke oder Teile davon sowie Anlagen eines Gebietes, welche durch Massnahmen des Gewässerbaus oder -unterhalts einen Vorteil erfahren.
 
-Umgrenzung
+###### Art. 6 Vorteilsausgleich
 
-Der Perimeter umfasst die Grundstücke oder Teile davon sowie Anlagen eines Gebietes, welche durch Massnahmen des Gewässerbaus oder -unterhalts einen Vorteil
-erfahren.
-Art. 6
+<sup>1</sup> Die Perimeterbeiträge dienen dem Ausgleich des Vorteils, den die Grundstücke und Anlagen durch den Gewässerbau und -unterhalt erfahren.
 
-Vorteilsausgleich
+<sup>2</sup> Der Vorteil wird insbesondere nach der Fläche, der möglichen Nutzung und der Anstosslänge der Grundstücke bemessen. Es können weitere Bemessungskriterien berücksichtigt werden wie der Verkehrswert der Grundstücke, das Mass der abgewendeten Gefahr oder ein besonderer Nutzen.
 
-1
+###### Art. 7 \* Massgebende Kosten
 
-Die Perimeterbeiträge dienen dem Ausgleich des Vorteils, den die Grundstücke und
-Anlagen durch den Gewässerbau und -unterhalt erfahren.
-2
+<sup>1</sup> Für die Berechnung der Perimeterbeiträge massgebend sind die gesamten Unterhalts- oder Baukosten sowie die Kosten für die Erstellung des Perimeterplans, abzüglich allfälliger Beiträge des Bundes, des Kantons oder von Dritten. Bei baulichen Massnahmen fallen neben den Baukosten im engeren Sinne insbesondere auch die Aufwendungen für Ufergestaltung, Grundstückserwerb, Entschädigungen, Vermarkung, Vermessung, Projektierung, Bauleitung und Bauzinsen darunter.
 
-Der Vorteil wird insbesondere nach der Fläche, der möglichen Nutzung und der
-Anstosslänge der Grundstücke bemessen. Es können weitere Bemessungskriterien
-berücksichtigt werden wie der Verkehrswert der Grundstücke, das Mass der abgewendeten Gefahr oder ein besonderer Nutzen.
-Art. 71
-Massgebende
-Kosten
+###### Art. 8 Perimeterplan
 
-Für die Berechnung der Perimeterbeiträge massgebend sind die gesamten Unterhalts- oder Baukosten sowie die Kosten für die Erstellung des Perimeterplans, abzüglich allfälliger Beiträge des Bundes, des Kantons oder von Dritten. Bei baulichen
-Massnahmen fallen neben den Baukosten im engeren Sinne insbesondere auch die
-Aufwendungen für Ufergestaltung, Grundstückserwerb, Entschädigungen, Vermarkung, Vermessung, Projektierung, Bauleitung und Bauzinsen darunter.
-Art. 8
+<sup>1</sup> Im Perimeterplan werden mindestens festgelegt:
 
-Perimeterplan
+- a) die vorgesehenen Schutzbauten und -anlagen bzw. Unterhaltsmassnahmen;
+- b) die mutmasslich anfallenden massgebenden Kosten;
+- c) die beitragpflichtigen Grundstücke und Anlagen;
+- d) die auf die einzelnen Grundstücke und Anlagen entfallenden prozentualen Kostenanteile;
+- e) allfällige Anzahlungs- und Sicherstellungsverfügungen.
 
-Im Perimeterplan werden mindestens festgelegt:
-a.
-b.
-c.
-d.
-e.
+###### Art. 9 Auflage des Perimeterplans
 
-die vorgesehenen Schutzbauten und -anlagen bzw. Unterhaltsmassnahmen;
-die mutmasslich anfallenden massgebenden Kosten;
-die beitragpflichtigen Grundstücke und Anlagen;
-die auf die einzelnen Grundstücke und Anlagen entfallenden prozentualen Kostenanteile;
-allfällige Anzahlungs- und Sicherstellungsverfügungen.
+<sup>1</sup> Der Perimeterplan wird vom Departement vor Baubeginn während 30 Tagen öffentlich aufgelegt. Den Beitragspflichtigen ist die Auflage mit eingeschriebenem Brief anzuzeigen.
 
-1 Abgeändert durch GrRB vom 25. Oktober 2004.
+<sup>2</sup> Während der Auflagefrist kann beim Departement gegen die Beitragspflicht als solche, gegen die prozentuale Aufteilung der Kosten und gegen allfällige Anzahlungs- und Sicherstellungsverfügungen Einsprache erhoben werden.
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
-3
+###### Art. 10 \* Definitiver Kostenverteiler
 
-712
+<sup>1</sup> Nach Vorliegen der Bauabrechnung werden gestützt auf den Perimeterplan die auf die Pflichtigen entfallenden Beiträge festgelegt.
 
-Art. 9
-1
+<sup>2</sup> Haben sich seit Inkrafttreten des Perimeterplanes die Voraussetzungen für die Festlegung der Kostenanteile verändert, insbesondere durch Veränderungen der Grundstücksflächen im Zusammenhang mit Handänderungen, ist die neue Situation bei der Festlegung des definitiven Kostenverteilers zu berücksichtigen.
 
-Der Perimeterplan wird vom Departement vor Baubeginn während 30 Tagen öffentlich aufgelegt. Den Beitragspflichtigen ist die Auflage mit eingeschriebenem Brief
-anzuzeigen.
+<sup>3</sup> Der definitive Kostenverteiler ist während 30 Tagen öffentlich aufzulegen. Die Beitragspflichtigen sind schriftlich zu benachrichtigen.
 
-Auflage des Perimeterplans
+<sup>4</sup> Während der Auflagefrist kann beim Departement gegen die Bauabrechnung und gegen die Berechnung der Beiträge, nicht aber gegen die Beitragspflicht als solche und den prozentualen Kostenverteiler, Einsprache erhoben werden. In Fällen gemäss Abs. 2 dieses Artikels ist auch der prozentuale Kostenverteiler anfechtbar.
 
-2
+###### Art. 11 Fälligkeit und Stundung
 
-Während der Auflagefrist kann beim Departement gegen die Beitragspflicht als solche, gegen die prozentuale Aufteilung der Kosten und gegen allfällige Anzahlungsund Sicherstellungsverfügungen Einsprache erhoben werden.
-Art. 101
-1
+<sup>1</sup> Die Perimeterbeiträge werden 30 Tage nach Ablauf der Einsprachefrist zum definitiven Kostenverteiler zur Zahlung fällig, und zwar auch dann, wenn gegen den Kostenverteiler ein Rechtsmittel ergriffen worden ist. \*
 
-Nach Vorliegen der Bauabrechnung werden gestützt auf den Perimeterplan die auf
-die Pflichtigen entfallenden Beiträge festgelegt.
+<sup>2</sup> Nach Massgabe des Baufortschrittes können angemessene Teilzahlungen bis zu 80 Prozent der mutmasslich auf die Grundeigentümer entfallenden Beiträge eingefordert werden.
 
-Definitiver Kostenverteiler
+<sup>3</sup> In Härtefällen können auf Gesuch hin Ratenzahlungen gewährt und Beitragsleistungen gestundet werden. Die Stundung darf in der Regel fünf Jahre nicht überschreiten. In Bauzonen ist die Stundung in der Regel ausgeschlossen.
 
-2
+<sup>4</sup> Die geschuldeten Beiträge sind ab dem Fälligkeitstermin zum Satz für 1. Hypotheken der Appenzeller Kantonalbank zu verzinsen.
 
-Haben sich seit Inkrafttreten des Perimeterplanes die Voraussetzungen für die
-Festlegung der Kostenanteile verändert, insbesondere durch Veränderungen der
-Grundstücksflächen im Zusammenhang mit Handänderungen, ist die neue Situation
-bei der Festlegung des definitiven Kostenverteilers zu berücksichtigen.
-3
+###### Art. 12 \* Nachführung
 
-Der definitive Kostenverteiler ist während 30 Tagen öffentlich aufzulegen. Die Beitragspflichtigen sind schriftlich zu benachrichtigen.
-4
+<sup>1</sup> Bei Unterhaltsperimetern wird der Perimeterplan nachgeführt, wenn sich die Voraussetzungen für die Festlegung der Kostenanteile erheblich verändert haben. Eine Nachführung erfolgt namentlich wenn:
 
-Während der Auflagefrist kann beim Departement gegen die Bauabrechnung und
-gegen die Berechnung der Beiträge, nicht aber gegen die Beitragspflicht als solche
-und den prozentualen Kostenverteiler, Einsprache erhoben werden. In Fällen gemäss Abs. 2 dieses Artikels ist auch der prozentuale Kostenverteiler anfechtbar.
-Art. 112
-1
+- a) sich die Gefährdungssituation für einzelne Grundstücke wesentlich verändert hat;
+- b) ein Grundstück aufgeteilt worden ist;
+- c) sich die Nutzungsmöglichkeiten bei einem Grundstück infolge Um-, Auf- oder Abzonung erheblich verändert haben.
 
-Die Perimeterbeiträge werden 30 Tage nach Ablauf der Einsprachefrist zum definitiven Kostenverteiler zur Zahlung fällig, und zwar auch dann, wenn gegen den Kostenverteiler ein Rechtsmittel ergriffen worden ist.
-2
+<sup>2</sup> Sind die Voraussetzungen nach Abs. 1 dieses Artikels gegeben, erfolgt die Nachführung von Amtes wegen. Den Betroffenen ist von der Nachführung schriftlich Mitteilung zu machen und eine Frist von 30 Tagen zur Einsprache an das Departement zu eröffnen.
 
-Nach Massgabe des Baufortschrittes können angemessene Teilzahlungen bis zu
-80 Prozent der mutmasslich auf die Grundeigentümer entfallenden Beiträge eingefordert werden.
-3
+# III. Schlussbestimmung \*
 
-In Härtefällen können auf Gesuch hin Ratenzahlungen gewährt und Beitragsleistungen gestundet werden. Die Stundung darf in der Regel fünf Jahre nicht überschreiten. In Bauzonen ist die Stundung in der Regel ausgeschlossen.
-4
+###### Art. 13 \* …
 
-Die geschuldeten Beiträge sind ab dem Fälligkeitstermin zum Satz für 1. Hypotheken der Appenzeller Kantonalbank zu verzinsen.
+###### Art. 14 \* Inkrafttreten
 
-1 Abgeändert durch GrRB vom 25. Oktober 2004.
-2 Abgeändert (Abs. 1) durch GrRB vom 25. Oktober 2004.
+<sup>1</sup> Diese Verordnung tritt nach Annahme durch den Grossen Rat gleichzeitig mit dem Wasserbaugesetz am 1. Januar 2002 in Kraft.
 
-Fälligkeit und
-Stundung
+cGS -
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+# Änderungstabelle – Nach Beschluss
 
-712
+| Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| 19.11.2001 | 01.01.2002 | Erlass | Erstfassung | - |
+| 25.10.2004 | 25.10.2004 | Erlasstitel | geändert | - |
+| 25.10.2004 | 25.10.2004 | Ingress | geändert | - |
+| 25.10.2004 | 25.10.2004 | Art. 1 | geändert | - |
+| 25.10.2004 | 25.10.2004 | Art. 2 Abs. 1 | geändert | - |
+| 25.10.2004 | 25.10.2004 | Art. 7 | geändert | - |
+| 25.10.2004 | 25.10.2004 | Art. 10 | geändert | - |
+| 25.10.2004 | 25.10.2004 | Art. 11 Abs. 1 | geändert | - |
+| 25.10.2004 | 25.10.2004 | Art. 12 | geändert | - |
+| 25.10.2004 | 25.10.2004 | Titel III. | eingefügt | - |
+| 25.10.2004 | 25.10.2004 | Art. 13 | aufgehoben | - |
+| 25.10.2004 | 25.10.2004 | Art. 14 | geändert | - |
+| 22.11.2004 | 22.11.2004 | Art. 1 | geändert | - |
 
-4
+# Änderungstabelle – Nach Artikel
 
-Art. 121
-Nachführung
-
-1
-
-Bei Unterhaltsperimetern wird der Perimeterplan nachgeführt, wenn sich die Voraussetzungen für die Festlegung der Kostenanteile erheblich verändert haben. Eine
-Nachführung erfolgt namentlich wenn:
-a.
-b.
-c.
-
-sich die Gefährdungssituation für einzelne Grundstücke wesentlich verändert
-hat;
-ein Grundstück aufgeteilt worden ist;
-sich die Nutzungsmöglichkeiten bei einem Grundstück infolge Um-, Auf- oder
-Abzonung erheblich verändert haben.
-
-2
-
-Sind die Voraussetzungen nach Abs. 1 dieses Artikels gegeben, erfolgt die Nachführung von Amtes wegen. Den Betroffenen ist von der Nachführung schriftlich Mitteilung zu machen und eine Frist von 30 Tagen zur Einsprache an das Departement
-zu eröffnen.
-III. Schlussbestimmung2
-Art. 133
-Art. 144
-Inkrafttreten
-
-Diese Verordnung tritt nach Annahme durch den Grossen Rat gleichzeitig mit dem
-Wasserbaugesetz am 1. Januar 2002 in Kraft.
-
-1 Abgeändert durch GrRB vom 25. Oktober 2004.
-2 Neuer Titel durch GrRB vom 25. Oktober 2004.
-3 Aufgehoben durch GrRB vom 25. Oktober 2004.
-4 Abgeändert durch GrRB vom 25. Oktober 2004.
+| Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| Erlass | 19.11.2001 | 01.01.2002 | Erstfassung | - |
+| Erlasstitel | 25.10.2004 | 25.10.2004 | geändert | - |
+| Ingress | 25.10.2004 | 25.10.2004 | geändert | - |
+| Art. 1 | 25.10.2004 | 25.10.2004 | geändert | - |
+| Art. 1 | 22.11.2004 | 22.11.2004 | geändert | - |
+| Art. 2 Abs. 1 | 25.10.2004 | 25.10.2004 | geändert | - |
+| Art. 7 | 25.10.2004 | 25.10.2004 | geändert | - |
+| Art. 10 | 25.10.2004 | 25.10.2004 | geändert | - |
+| Art. 11 Abs. 1 | 25.10.2004 | 25.10.2004 | geändert | - |
+| Art. 12 | 25.10.2004 | 25.10.2004 | geändert | - |
+| Titel III. | 25.10.2004 | 25.10.2004 | eingefügt | - |
+| Art. 13 | 25.10.2004 | 25.10.2004 | aufgehoben | - |
+| Art. 14 | 25.10.2004 | 25.10.2004 | geändert | - |
