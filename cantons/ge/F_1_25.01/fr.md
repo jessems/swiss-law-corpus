@@ -1,0 +1,98 @@
+---
+jurisdiction: "GE"
+number: "F 1 25.01"
+title: "Règlement d'application de la loi sur les renseignements et les dossiers de police et la délivrance des certificats de bonne vie et mœurs"
+lang: "fr"
+version: "2000-07-13"
+source: "https://www.lexfind.ch/tolv/175072/fr"
+lexfind: "https://www.lexfind.ch/fe/de/tol/31383"
+format: "pdf"
+---
+
+Règlement d'application de la loi sur les
+renseignements et les dossiers de police et la
+délivrance des certificats de bonne vie et mœurs
+
+F 1 25.01
+
+Tableau historique
+du 12 décembre 1977
+(Entrée en vigueur : 1 er janvier 1978)
+
+Le CONSEIL D'ETAT de la République et canton de Genève,
+vu la loi sur les renseignements et les dossiers de police et la délivrance des certificats de bonne vie et mœurs (ci-après : loi),
+arrête :
+
+Chapitre I Communication des renseignements
+Art. 1 Service des passeports et de la nationalité
+En cas de perte ou de vol de passeport, le service des passeports et de la nationalité est autorisé à recevoir des renseignements du service des dossiers afin de pouvoir se conformer
+aux articles 8 et 9 de l'ordonnance du Conseil fédéral relative aux passeports, du 17 juillet 1959.
+Art. 2 Service des automobiles
+La direction du service des automobiles est autorisée à recevoir des renseignements du service des dossiers afin de pouvoir faire application des dispositions de la loi fédérale sur la
+circulation routière, du 19 décembre 1958, plus particulièrement de ses articles 14 et 16.
+Art. 3 Département militaire cantonal
+Le département militaire cantonal, autorisé à recevoir des renseignements du service des dossiers selon l'article 4, alinéa 1, lettre f, de la loi, les communique aux autorités et
+commandements militaires qui, en vertu des prescriptions légales fédérales, sont tenus de prendre des renseignements conformément notamment aux dispositions de l'ordonnance du
+département militaire fédéral concernant les demandes de renseignements sur les militaires, du 15 juillet 1965.
+Art. 4 Services de l'Etat chargés des enquêtes
+Les services de l'Etat chargés des enquêtes, à savoir l'office du personnel de l'Etat, la division du personnel des services administratifs et financiers du département de l'instruction
+publique, le service du personnel de l'université, et la chancellerie d'Etat pour les traducteurs-jurés, à l'exclusion de tout autre, sont autorisés à recevoir des renseignements de la part
+du service des dossiers, conformément à l'article 4, alinéa 1, lettre g, de la loi, pour les candidats aux fonctions et emplois suivants :(4)
+a) les membres du personnel chargés de fonctions d'autorité au sein de l'Etat et des institutions publiques;
+b) les fonctionnaires et employés de l'Etat et des institutions publiques appelés à dresser procès-verbal de faits susceptibles d'entraîner des sanctions;
+c) les fonctionnaires et employés de l'Etat et des institutions publiques appelés à effectuer des enquêtes, des saisies ou des actes analogues;
+d) le personnel des contributions publiques;
+e) le directeur et les adjoints du contrôle financier cantonal;
+f) les auxiliaires de la justice et les traducteurs-jurés; (4)
+g) le personnel de la police et des établissements pénitentiaires; (3)
+h) les fonctionnaires de l'Etat et des institutions publiques qui doivent être assermentés; (3)
+i) les fonctionnaires de l'Etat et les employés des établissements publics chargés de l'approvisionnement de la population en énergie et en eau potable, ainsi que ceux ayant
+accès à la sphère privée des usagers de ces services. (3)
+Art. 5 Fonctionnaires autorisés
+Chaque département indique par écrit au chef de la police le nom et les prénoms des fonctionnaires autorisés à demander des renseignements conformément à l'article 5 de la loi.
+
+Chapitre II Emolument
+Art. 6 (2) Emolument
+Pour toute demande de délivrance d'un certificat de bonne vie et mœurs ou de l'attestation prévue à l'article 14 de la loi, un émolument, frais et recherches compris, est perçu
+conformément au règlement sur les émoluments et frais des services de police, du 15 décembre 1982.
+
+Chapitre III Dispositions finales
+Art. 7 Clause abrogatoire
+Les règlements suivants sont abrogés :
+a) le règlement relatif à la communication des dossiers de police, du 11 septembre 1951;
+b) le règlement relatif à la délivrance des certificats de bonne vie et mœurs, du 29 septembre 1951.
+Art. 8 Entrée en vigueur
+Le présent règlement entre en vigueur le 1 er janvier 1978.
+
+RSG
+
+Intitulé
+
+Date d'adoption Entrée en vigueur
+
+F 1 25.01
+
+R d'application de la loi sur les renseignements et les dossiers de police et la délivrance des certificats
+de bonne vie et moeurs
+
+12.12.1977
+
+01.01.1978
+
+17.09.1980
+22.12.1982
+24.04.1991
+05.07.2000
+
+25.09.1980
+11.01.1983
+02.05.1991
+13.07.2000
+
+Modifications :
+1. n.t. : 6/1
+2. n.t. : 6
+3. n.t. : 4 phr. 1, 4/g-i
+4. n.t. : 4 phr. 1, 4/f
+
+Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
