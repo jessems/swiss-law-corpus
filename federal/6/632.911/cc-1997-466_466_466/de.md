@@ -4,8 +4,8 @@ sr: "632.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/466_466_466"
 title: "Verordnung vom 29. Januar 1997 über die Präferenz-Zollansätze zugunsten der Entwicklungsländer (Zollpräferenzenverordnung)"
 lang: "de"
-version: "2004-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/466_466_466/20040501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-466_466_466-20040501-de-pdf-a.pdf"
+version: "2004-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/466_466_466/20041201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-466_466_466-20041201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ zugunsten der Entwicklungsländer
 632.911
 
 (Zollpräferenzenverordnung)
-vom 29. Januar 1997 (Stand am 23. März 2004)
+vom 29. Januar 1997 (Stand am 30. November 2004)
 
 Der Schweizerische Bundesrat,
 gestützt auf den Zollpräferenzenbeschluss vom 9. Oktober 19811,
@@ -301,7 +301,6 @@ Guinea
 Guinea-Bissau
 Kamerun
 Kap Verde
-Kenia
 16
 
 6
@@ -329,24 +328,26 @@ Sierra Leone
 Somalia
 Südafrika
 Sudan
-Swasiland
 
 Bereinigt gemäss Ziff. I der V vom 28. Sept. 1998 (AS 1998 2679), der V vom
 14. Juni 1999 (AS 1999 1694), der V vom 5. Okt. 1999 (AS 1999 3584), Ziff. II
 der V vom 31. Jan. 2001 (AS 2001 720), Ziff. I der V vom 21. Nov. 2001(AS 2001 3380)
-Ziff. III 2 der V vom 15. Juni 2002 (AS 2002 740) und Ziff. II der V vom 5. März 2004,
-in Kraft für die Streichung von Malta seit 1. Mai 2004 (AS 2004 1427).
+Ziff. III 2 der V vom 15. Juni 2002 (AS 2002 740), Ziff. II der V vom 5. März 2004
+(AS 2004 1427) und Ziff. I der V vom 28. April 2004, in Kraft seit 1. Dez. 2004
+(AS 2004 4707).
 
 632.911
 
 Zollpräferenzverordnung
 
+Kenia
 Komoren
 Togo
 Tschad
 Tunesien
 Uganda
 
+Swasiland
 Tansania
 Westsahara
 Zaïre
@@ -395,7 +396,6 @@ Barbados
 Belize
 Bolivien
 Brasiliend)
-Chile
 Costa Rica
 Dominica
 Dominikanische Republik
@@ -406,10 +406,9 @@ Guatemala
 Guyana
 Haiti
 Honduras
-
+Jamaika
 17
 
-Jamaika
 Jungfern-Inseln, Amerikanische
 Jungfern-Inseln, Britische
 Kolumbien

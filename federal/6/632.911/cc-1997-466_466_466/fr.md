@@ -4,8 +4,8 @@ sr: "632.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/466_466_466"
 title: "Ordonnance du 29 janvier 1997 fixant les droits de douane préférentiels en faveur des pays en développement (Ordonnance sur les préférences tarifaires)"
 lang: "fr"
-version: "2004-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/466_466_466/20040501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-466_466_466-20040501-fr-pdf-a.pdf"
+version: "2004-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/466_466_466/20041201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-466_466_466-20041201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ en faveur des pays en développement
 632.911
 
 (Ordonnance sur les préférences tarifaires)
-du 29 janvier 1997 (Etat le 23 mars 2004)
+du 29 janvier 1997 (Etat le 30 novembre 2004)
 
 Le Conseil fédéral suisse,
 vu l’arrêté fédéral du 9 octobre 19811, sur les préférences tarifaires,
@@ -309,7 +309,7 @@ Congo
 Côte-d’Ivoire
 Djibouti
 Egypte
-Erithrée
+Erythrée
 Ethiopie
 Gabon
 Gambie
@@ -346,8 +346,8 @@ Somalie
 Mise à jour selon le ch. I des O du 28 sept. 1998 (RO 1998 2679), du 14 juin 1999
 (RO 1999 1694), du 5 oct. 1998 (RO 1999 3584), le ch. II de l’O du 31 janv. 2001
 (RO 2001 720), le ch. I de l’O du 21 nov. 2001 (RO 2001 3380), le ch. III de l’O du
-15 juin 2001 (RO 2002 740) et le ch. II al. 1 de l’O du 5 mars 2004, en vigueur pour le
-retrait de Malte depuis le 1er mai 2004 (RO 2004 1427).
+15 juin 2001 (RO 2002 740), le ch. II al. 1 de l’O du 5 mars 2004 (RO 2004 1427) et le
+ch. I de l'O du 28 avril 2004, en vigueur depuis le 1er déc. 2004 (RO 2004 4707).
 
 632.911
 
@@ -407,7 +407,6 @@ Barbade
 Bélize
 Bolivie
 Brésild)
-Chili
 Colombie
 Costa Rica
 Cuba
@@ -418,10 +417,10 @@ Equateur
 Géorgie du Sud et Iles Sandwich du Sud
 Grenade
 Guatemala
+Guyane
 
 19
 
-Guyane
 Haïti
 Honduras
 Jamaïque
@@ -483,7 +482,7 @@ Cap-Vert
 Centrafricaine, République
 Comores
 Djibouti
-Erithrée
+Erythrée
 Ethiopie
 Gambie
 Guinée
