@@ -1,0 +1,984 @@
+---
+jurisdiction: "BE"
+number: "935.11"
+title: "Gastgewerbegesetz"
+lang: "fr"
+version: "2000-12-01"
+source: "https://www.lexfind.ch/tolv/99831/fr"
+lexfind: "https://www.lexfind.ch/fe/de/tol/19510"
+format: "pdf"
+---
+
+935.11
+11 novembre 1993
+
+Loi
+sur l'hôtellerie et la restauration (LHR)
+Le Grand Conseil du canton de Berne,
+vu les articles 31 et 32quater de la Constitution fédérale,
+sur proposition du Conseil-exécutif,
+arrête:
+I. Dispositions générales
+Article premier
+But
+1 La présente loi régit les activités de l'hôtellerie et de la restauration ainsi que le commerce de boissons
+
+alcooliques.
+2 Des restrictions sont admises en particulier lorsqu'elles visent
+
+a
+
+la lutte contre l'alcoolisme,
+
+b
+
+la protection de la santé,
+
+c
+
+la protection de la jeunesse,
+
+d
+
+la protection des consommateurs,
+
+e
+
+le maintien de l'ordre et de la tranquillité,
+
+f
+
+la protection du voisinage contre des immissions excessives et
+
+g
+
+la protection de la dignité des employés et des employées.
+
+Art. 2
+Champ d'application
+1 La présente loi s'applique uniquement aux activités exercées à titre lucratif.
+2 Sont réputés activités de l'hôtellerie et de la restauration
+
+a
+
+l'hébergement de clients,
+
+b
+
+le service de mets et de boissons à consommer sur place, et
+
+c
+
+la mise à disposition de locaux pour la consommation de mets et de boissons.
+
+3 Est réputée commerce de boissons alcooliques la vente au consommateur, si les boissons ne sont pas
+
+destinées à être consommées sur place.
+Art. 3
+Exceptions
+1 L'hôtellerie et la restauration ne comprennent pas
+
+a
+
+les hôpitaux, les foyers pour personnes âgées et les foyers médicalisés qui ne gèrent pas un
+établissement public d'hôtellerie et de restauration;
+
+b
+
+les homes d'enfants;
+
+c
+
+les internats, les foyers pour apprentis et pour étudiants;
+
+d
+
+les restaurants de personnel où le droit d'accès est contrôlé;
+
+e
+
+les distributeurs automatiques de boissons sans alcool et d'en-cas;
+
+f
+
+les kiosques servant des boissons sans alcool et des en-cas et disposant de six places debout
+ou assises au plus;
+
+g
+
+les locaux d'associations non tenues de s'inscrire au registre du commerce, dans la mesure où
+seuls leurs membres et les personnes les accompagnant sont admis, et où le local est géré pour
+le compte de l'association;
+
+h
+
+les lieux de rencontre qui n'assurent la restauration qu'occasionnellement et qui ne servent, en
+règle générale, que des boissons sans alcool;
+
+i
+
+les cabanes de montagne et la restauration occasionnelle faite par des bergers et des bergères
+de montagne;
+
+k
+
+les chambres chez des particuliers, les logements et maisons de vacances, et
+
+l
+
+les foyers de vacances et de repos.
+
+2 Le commerce de boissons alcooliques ne comprend pas
+
+a
+
+les commerces pour lesquels les prescriptions fédérales prévoient un permis spécial ou
+l'exemption de permis;
+
+b
+
+la vente au détail d'alcool dénaturé, ni
+
+c
+
+la vente par des pharmacies et drogueries des boissons alcooliques mentionnées dans le Manuel
+suisse des médicaments.
+
+3 Les prescriptions de la législation fédérale sur l'alcool sont réservées.
+
+II. Autorisations
+Art. 4
+Principe
+1 Les autorisations peuvent être liées à des conditions et à des charges et être limitées dans le temps.
+2 Les activités peuvent être exercées librement dans la mesure où la présente loi ne prévoit pas
+
+l'obligation de requérir une autorisation.
+Art. 5
+Exceptions
+Les autorisations peuvent, pour de justes motifs, être délivrées à titre exceptionnel pour une durée
+déterminée, même si toutes les conditions ne sont pas remplies.
+Art. 6
+Autorisation d'exploiter
+1 L'autorisation d'exploiter est délivrée pour un immeuble donné et fixe la catégorie d'établissement
+
+autorisé et son étendue.
+2 L'exploitation des établissements d'hôtellerie et de restauration nécessite une des autorisations
+
+suivantes:
+A
+
+établissement public d'hôtellerie et de restauration avec débit d'alcool,
+
+B
+
+établissement public d'hôtellerie et de restauration sans débit d'alcool,
+
+C
+
+établissement d'hôtellerie et de restauration avec débit d'alcool non ouvert au public,
+
+D
+
+établissement d'hôtellerie et de restauration sans débit d'alcool non ouvert au public, ou
+
+E
+
+local pour manifestations privées.
+
+3 La vente de boissons alcooliques nécessite une des autorisations suivantes:
+
+A
+
+établissement public d'hôtellerie et de restauration avec débit d'alcool,
+
+R
+
+commerce de boissons alcooliques non distillées, ou
+
+S
+
+commerce de boissons alcooliques distillées et non distillées.
+
+Art. 7
+
+Autorisation unique
+1 Les manifestations nécessitent une des autorisations uniques suivantes:
+
+F
+
+établissement occasionnel,
+
+G
+
+dégustation publique d'échantillons de boissons alcooliques, ou
+
+T
+
+commerce de boissons alcooliques.
+
+2 L'autorisation unique F est refusée lorsque la manifestation risque de compromettre le repos pendant les
+
+jours de grande fête selon la législation sur le repos pendant les jours fériés officiels. [Teneur du 10. 4.
+2000]
+
+Art. 8
+Validité
+1 Les autorisations d'exploiter sont valables sans limite de durée.
+2 Elles s'éteignent définitivement
+
+a
+
+lorsque l'exploitation prend fin avec l'accord du ou de la propriétaire de l'immeuble, ou
+
+b
+
+lorsque l'établissement est fermé et que la redevance selon l'article 44, 3e alinéa reste impayée
+malgré sommation écrite.
+
+3 Les autorisations uniques ne sont valables que pour des manifestations données, de dates et de durée
+
+déterminées.
+Art. 9
+Conditions d'exploitation
+1 Le Conseil-exécutif peut édicter des dispositions complémentaires par voie d'ordonnance, dans la
+
+mesure où le droit régissant la police des constructions, la police du feu et la police des denrées
+alimentaires ne prévoit pas de prescriptions, en particulier s'agissant
+a
+
+de l'aération des locaux de débit,
+
+b
+
+des toilettes,
+
+c
+
+des amplificateurs de son,
+
+d
+
+des effets de lumière et de laser,
+
+e
+
+des vestiaires pour artistes de variétés, et
+
+f
+
+de la délimitation de la surface de vente des boissons alcooliques par rapport aux autres
+marchandises.
+
+2 Il détermine en outre pour quels établissements un certificat de capacité ou une autre formation
+
+reconnue selon l'article 20 est obligatoire.
+3 Le Conseil-exécutif
+
+a
+
+consulte les associations professionnelles et
+
+b
+
+tient compte de l'étendue et de l'importance des différentes catégories d'établissements.
+
+Art. 10
+Vente de boissons alcooliques [Teneur du 10. 4. 2000]
+1 ... [Abrogé le 10. 4. 2000]
+2 ... [Abrogé le 10. 4. 2000]
+3 Les autorisations R et S sont délivrées exclusivement
+
+a
+
+aux magasins d'alimentation,
+
+b
+
+aux magasins spécialisés dans les boissons et aux établissements de production de boissons,
+
+c
+
+aux services de livraison à domicile, et
+
+d
+
+aux drogueries et pharmacies.
+
+III. Heures d'ouverture
+Art. 11
+Horaire d'exploitation
+1 Les établissements d'hôtellerie et de restauration ne peuvent pas ouvrir avant 05.00 heures et doivent
+
+fermer au plus tard à 00.30 heure le lendemain.
+2 Les établissements peuvent fixer librement leur horaire d'exploitation dans ces limites.
+3 Les clients doivent avoir quitté l'établissement à l'heure de fermeture fixée par la personne responsable,
+
+mais au plus tard à l'heure prescrite au 1er alinéa.
+Art. 12
+Magasins
+1 Les magasins sont régis par les dispositions sur l'ouverture des magasins, même s'ils sont rattachés à
+
+un établissement d'hôtellerie et de restauration.
+2 Si le magasin ne peut pas être séparé de l'établissement d'hôtellerie et de restauration, les dispositions
+
+sur l'ouverture des magasins sont applicables à l'ensemble de l'établissement.
+Art. 13
+Nuits libres
+1 Le service compétent de la Direction de l'économie publique [Teneur du 29. 10. 1997] fixe les nuits libres
+
+cantonales.
+2 Les préfets et les préfètes fixent les nuits libres régionales.
+3 Les communes fixent les nuits libres locales.
+4 Il est possible d'autoriser une prolongation de l'horaire au lieu d'une nuit libre.
+
+Art. 14
+Dépassement de l'horaire
+1 L'autorité compétente peut autoriser une prolongation de l'horaire jusqu'à 03.30 heures du lendemain au
+
+plus tard
+a
+
+pour 24 manifestations au plus à choisir librement, ou
+
+b
+
+de façon permanente.
+
+2 Elle peut délivrer des autorisations uniques supplémentaires pour des manifestations spéciales.
+3 Les autorisations de prolongations à choisir librement
+
+a
+
+doivent être payées d'avance;
+
+b
+
+échoient à la fin de l'année civile sans possibilité de remboursement et
+
+c
+
+ne peuvent pas être transmises à un autre établissement.
+
+Art. 15
+Exceptions
+1 Une autorisation de dépassement d'horaire n'est pas nécessaire pour
+
+a
+
+les nuits libres,
+
+b
+
+le service des clients hébergés dans le même établissement,
+
+c
+
+les manifestations privées dans des locaux au bénéfice d'une autorisation d'exploiter E, et
+
+d
+
+les fêtes de famille, telles que mariages et anniversaires, auxquelles les hôtes sont invités
+personnellement.
+
+2 Les restaurants d'autoroute et les établissements d'hôtellerie et de restauration situés sur le domaine
+
+des chemins de fer peuvent fixer librement leur horaire d'exploitation dans les limites de la législation
+fédérale.
+
+3 Les manifestations spéciales peuvent bénéficier à titre exceptionnel d'une prolongation au delà de 03.30
+
+heures.
+IV. Cas spéciaux
+Art. 16
+Dégustations
+1 Les dégustations de boissons alcooliques requièrent une autorisation. [Teneur du 10. 4. 2000]
+2 Elles sont admises sans autorisation supplémentaire
+
+a
+
+dans les magasins au bénéfice d'une autorisation fédérale ou cantonale de commerce, et
+[Teneur du 10. 4. 2000]
+
+b
+
+dans les exploitations viticoles.
+
+3 S'il est servi plus que des échantillons, une autorisation d'établissement occasionnel est requise.
+
+Art. 17
+Jeux
+1 Les jeux dont les gains en espèces ou en nature dépendent uniquement du hasard sont interdits dans
+
+les établissements d'hôtellerie et de restauration.
+2 La législation fédérale sur les loteries est réservée.
+3 L'exploitation des casinos nécessite, en plus de l'autorisation d'exploiter, une concession de jeu selon
+
+l'article 35 de la Constitution fédérale.
+Art. 18
+Boîtes de nuit
+1 Le striptease et les autres représentations analogues nécessitent une autorisation supplémentaire.
+2 L'autorité compétente fixe les charges nécessaires à la protection des artistes.
+3 Elle interdit toute représentation qui constitue une violation de la dignité humaine.
+
+V. Personne responsable et tâches lui incombant
+Art. 19
+Conditions
+1 Chaque établissement compte une personne physique responsable, qui
+
+a
+
+garantit une exploitation correcte;
+
+b
+
+prouve être habilitée selon le droit civil à gérer l'établissement;
+
+c
+
+dirige l'ensemble de l'établissement personnellement et sous sa propre responsabilité;
+
+d
+
+a l'exercice des droits civils et jouit d'une bonne réputation, et
+
+e
+
+dispose d'un certificat de capacité d'hôtellerie et de restauration ou a accompli une formation
+reconnue selon l'article 20, si celle-ci est prescrite dans l'autorisation d'exploiter.
+
+2 Ne sont en général pas considérées jouir d'une bonne réputation les personnes
+
+a
+
+dont le casier judiciaire indique plusieurs condamnations liées à l'exercice d'une activité de
+l'hôtellerie et de la restauration ou du commerce de boissons alcooliques;
+
+b
+
+qui, en tant qu'employeurs, ont enfreint gravement et à plusieurs reprises les dispositions du droit
+du travail, du droit régissant la police des étrangers, ou de la Convention collective nationale de
+travail pour les hôtels, restaurants et cafés, ou
+
+c
+
+qui ont subi une peine privative de liberté de plus de six mois dans les cinq ans qui ont précédé
+la transmission de l'autorisation à la personne responsable.
+
+Art. 20
+Formation
+
+1 Le service compétent de la Direction de l'économie publique [Teneur du 29. 10. 1997] reconnaît les
+
+diplômes d'associations professionnelles bernoises comme certificats bernois de capacité d'hôtellerie et de
+restauration, dans la mesure où ils sanctionnent l'acquisition des connaissances de base généralement
+reconnues permettre de gérer un établissement d'hôtellerie et de restauration et de l'éthique
+professionnelle, notamment celles figurant dans les règlements et directives des associations suisses de la
+profession.
+2 Il reconnaît, après avoir entendu les associations professionnelles, les autres certificats, formations et
+
+activités professionnelles qui habilitent à diriger un établissement d'hôtellerie et de restauration.
+3 Les associations professionnelles organisent cours et examens.
+
+Art. 21
+Obligations
+1 La personne responsable
+
+a
+
+veille à l'ordre et à la tranquillité dans son établissement;
+
+b
+
+dirige l'établissement de sorte qu'il ne résulte pas d'immissions excessives pour le voisinage;
+
+c
+
+veille à ce que sa clientèle ne cause pas de bruit inutile aux alentours de l'établissement, et
+
+d
+
+signale l'heure de fermeture en temps utile à sa clientèle et lui enjoint de quitter l'établissement.
+
+2 Elle peut renvoyer de son établissement les personnes qui n'obéissent pas à ses injonctions ou se
+
+comportent de façon inconvenante.
+Art. 22
+Remplacement
+1 La personne responsable qui s'absente plus d'un mois désigne une personne appropriée pour la
+
+remplacer et communique le nom de cette dernière à l'autorité qui délivre les autorisations.
+2 Elle reste responsable du respect de toutes les prescriptions.
+
+Art. 23
+Contrôles
+1 Les organes de contrôle et de surveillance compétents doivent être assistés dans l'accomplissement de
+
+leurs tâches.
+2 Il convient de leur permettre à tout moment d'accéder à tous les locaux de l'établissement et de
+
+consulter les livres, si cela est nécessaire pour l'accomplissement de leurs tâches.
+Art. 24
+Contrôle des clients
+1 A des fins de sécurité, les clients et les clientes hébergés dans un établissement d'hôtellerie font l'objet
+
+d'un contrôle conformément aux instructions de la Direction de l'économie publique.
+2 Les documents sont conservés en bon ordre pendant au moins cinq ans et mis à la disposition des
+
+organes de contrôle à tout moment pour consultation.
+3 Les prescriptions fédérales sur la déclaration d'arrivée des étrangers sont réservées.
+
+Art. 25
+Protection des consommateurs
+1 Les prestations d'hôtellerie et de restauration sont décrites de façon claire et correcte.
+2 Les prix aux consommateurs sont indiqués de manière appropriée.
+3 Il est permis d'indiquer un prix forfaitaire, si plusieurs prestations sont offertes ensemble.
+
+Art. 26
+Protection de la jeunesse
+1 Les jeunes de moins de 16 ans ne peuvent être servis après 21.00 heures ou hébergés que si la
+
+personne responsable peut supposer qu'ils sont autorisés par leur représentant légal ou leur
+
+représentante légale à fréquenter l'établissement.
+2 L'accès des dancings est interdit aux jeunes de moins de 16 ans.
+3 L'accès des boîtes de nuit est interdit aux jeunes de moins de 18 ans.
+
+Art. 27
+Zones non-fumeurs
+Il convient de tenir compte des intérêts des non-fumeurs, par exemple en aménageant une zone réservée.
+Art. 28
+Boissons sans alcool
+Les établissements d'hôtellerie et de restauration avec débit d'alcool proposent un choix d'au moins trois
+boissons sans alcool qui, à quantité égale, sont moins chères que la boisson alcoolique la moins chère.
+Art. 29
+Interdiction de servir de l'alcool
+1 Il est interdit de servir et de vendre
+
+a
+
+des boissons alcooliques aux jeunes de moins de 16 ans ainsi qu'aux élèves soumis à la
+scolarité obligatoire,
+
+b
+
+des boissons alcooliques distillées aux jeunes de moins de 18 ans,
+
+c
+
+des boissons alcooliques à des personnes en état d'ébriété, et
+
+d
+
+des boissons alcooliques dans des distributeurs automatiques accessibles au public.
+
+2 Il n'est pas permis d'inciter la clientèle à consommer des boissons alcooliques; il est interdit en
+
+particulier
+a
+
+d'employer des entraîneurs et des entraîneuses ou de les tolérer dans l'établissement;
+
+b
+
+d'obliger le personnel à boire avec la clientèle ou de le rémunérer pour le faire, et
+
+c
+
+d'augmenter la vente de boissons alcooliques par des jeux ou des concours.
+
+3 La vente et la consommation de boissons alcooliques sont interdites dans les établissements d'hôtellerie
+
+et de restauration sans alcool.
+Art. 30
+Action en justice
+Si les boissons alcooliques sont consommées sur incitation ou vendues à des personnes en état
+d'ébriété, les créances qui en résultent ne peuvent pas faire l'objet d'une action en justice.
+VI. Compétences et procédure
+Art. 31
+Procédure relevant de l'hôtellerie et de la restauration [Teneur du 10. 4. 2000]
+1 Le préfet ou la préfète est l'autorité qui délivre les autorisations selon la présente loi. [Teneur du 10. 4.
+
+2000]
+2 Les demandes sont déposées à la commune où se situe le projet; celle-ci examine et transmet les
+
+demandes avec son préavis à l'autorité qui délivre les autorisations. [Teneur du 10. 4. 2000]
+3 ... [Abrogé le 10. 4. 2000]
+
+Art. 32
+Transmission [Teneur du 10. 4. 2000]
+1 L'autorité qui délivre les autorisations transmet l'autorisation d'exploiter à la personne responsable si
+
+celle-ci satisfait aux exigences prévues à l'article 19 et si les prescriptions de la police du feu, de la police
+des denrées alimentaires et de la police de l'hôtellerie et de la restauration sont respectées. [Teneur du 10.
+4. 2000]
+2 Si la personne responsable n'a pas encore accompli la formation prescrite à l'article 20, l'autorité qui
+
+délivre les autorisations lui impartit un délai d'une année au plus pour l'acquérir. [Teneur du 10. 4. 2000]
+3 ... [Abrogé le 10. 4. 2000]
+
+VII. Surveillance et mesures administratives
+Art. 37
+Surveillance
+1 Les communes surveillent l'observation de la présente loi.
+2 La police cantonale peut être appelée pour certaines tâches.
+3 Les communes et la police cantonale sont soumises à la surveillance du préfet ou de la préfète.
+
+Art. 38
+Fermeture
+1 L'autorité qui délivre les autorisations ordonne la fermeture d'un établissement
+
+a
+
+lorsqu'il est exploité sans autorisation;
+
+b
+
+lorsqu'il n'y a pas de personne responsable ou qu'elle ne possède pas les aptitudes requises;
+
+c
+
+lorsque la tranquillité ou l'ordre dans un établissement sont sérieusement troublés ou des
+personnes directement menacées;
+
+d
+
+lorsque la sécurité n'est plus assurée;
+
+e
+
+lorsque les améliorations nécessaires de l'établissement ou de ses installations n'ont pas été
+effectuées en dépit d'une sommation écrite, ou
+
+f
+
+lorsque les redevances selon l'article 41 n'ont pas été payées en dépit d'une sommation écrite.
+
+2 Les recours contre les décisions de fermeture n'ont pas d'effet suspensif, sauf si la décision en cause le
+
+prévoit.
+Art. 39
+Fermeture temporaire
+1 L'autorité qui délivre les autorisations ou les organes de contrôle peuvent ordonner la fermeture
+
+temporaire d'un établissement s'il y a danger imminent ou que la tranquillité et l'ordre soient sérieusement
+troublés.
+2 L'organe de contrôle informe immédiatement l'autorité qui délivre les autorisations de la fermeture d'un
+
+établissement qu'il a ordonnée.
+3 Cette autorité décide si l'établissement reste fermé.
+
+Art. 40
+Mesures administratives
+1 L'autorité qui délivre les autorisations peut dans les limites de l'article premier, 2e alinéa ordonner une
+
+mesure administrative, en particulier,
+a
+
+des charges comme la fermeture de fenêtres ou la réduction de la puissance des amplificateurs
+de son;
+
+b
+
+la limitation ou l'interdiction de servir des boissons alcooliques;
+
+c
+
+l'interdiction de spectacles;
+
+d
+
+la limitation ou la suppression de la possibilité des prolongations d'horaire à choisir librement;
+
+e
+
+l'avancement de l'heure de fermeture;
+
+f
+
+la limitation de l'offre;
+
+g
+
+la mise à disposition de places de stationnement supplémentaires ou l'organisation d'un service
+de parking;
+
+h
+
+l'acquisition d'une formation selon l'article 20 ou la fréquentation de cours spécialisés.
+
+2 Si les troubles sont imputables à la personne responsable, l'autorité peut en outre prononcer
+
+a
+
+un avertissement,
+
+b
+
+la fermeture provisoire de l'établissement jusqu'à trois mois, ou
+
+c
+
+la fermeture définitive de l'établissement.
+
+VIII. Redevances
+Art. 41
+Principe
+1 Le canton perçoit pour les autorisations qui comprennent le droit de servir ou de vendre des boissons
+
+alcooliques une redevance d'alcool qu'il verse au Fonds de lutte contre les toxicomanies de la Direction
+cantonale de la santé publique et de la prévoyance sociale aux fins de lutter contre l'alcoolisme.
+2 Les redevances sont fixées à la réception de l'établissement et perçues annuellement pour les
+
+autorisations d'exploiter; pour les autorisations uniques, elles sont fixées et perçues au moment de l'octroi.
+3 Les services chargés de la perception reçoivent une indemnité équivalant à cinq pour cent au plus des
+
+redevances perçues.
+Art. 42
+Barème
+1 La redevance d'alcool est fixée comme suit par année civile:
+
+autorisations d'exploiter A, C, R et S
+autorisations permanentes de dépasser l'horaire et
+autorisations de striptease
+
+fr.
+100.– à 3000.–
+500.– à 6000.–
+
+2 Elle est par ailleurs fixée comme suit:
+
+autorisations uniques
+autorisations uniques de dépasser l'horaire
+
+fr.
+50.– à 500.–
+20.– à 300.–
+
+Art. 43
+Evaluation
+1 La Direction de l'économie publique édicte des directives pour évaluer la redevance d'alcool et fixe le
+
+montant de l'indemnité de perception.
+2 Les directives tiennent compte
+
+a
+
+des surfaces de débit ou de vente pour les boissons alcooliques,
+
+b
+
+de l'emplacement de l'établissement,
+
+c
+
+de la catégorie d'établissement, et
+
+d
+
+de la durée annuelle d'exploitation.
+
+3 Il convient de consulter les associations professionnelles.
+
+Art. 44
+Perception
+1 L'autorité qui délivre les autorisations perçoit les redevances ou charge la commune où se trouve
+
+l'établissement d'en assurer la perception.
+2 Répondent solidairement de la redevance annuelle
+
+a
+
+toutes les personnes qui ont dirigé l'établissement en question au cours de l'année, ainsi que
+
+b
+
+le ou la propriétaire de l'immeuble.
+
+3 La redevance est réduite de quatre cinquièmes sur requête si l'établissement reste fermé pendant plus
+
+de six mois.
+
+Art. 45
+Recouvrement
+1 La redevance est perçue a posteriori si les activités soumises à la présente loi sont exercées sans les
+
+autorisations nécessaires.
+2 Il peut être perçu, en sus, une redevance répressive qui n'excède pas le quintuple du montant
+
+normalement dû.
+3 La plainte pénale est réservée dans les cas graves en lieu et place de la redevance répressive.
+
+Art. 46
+Remboursement et remise
+1 La redevance est réduite ou remboursée sur requête si l'autorisation est définitivement abandonnée.
+2 Elle n'est pas remboursée ni remise rétroactivement.
+3 L'autorité qui délivre les autorisations renonce à la redevance pour certaines manifestations lorsque
+
+a
+
+le produit est employé à des fins d'utilité publique, ou que
+
+b
+
+la manifestation n'a pas pu avoir lieu.
+
+IX. Exécution, voies de droit et dispositions pénales
+Art. 47
+Dispositions d'exécution
+Le Conseil-exécutif édicte les dispositions d'exécution nécessaires.
+Art. 48
+Voies de droit
+1 Les recours administratifs formés contre les décisions rendues en vertu de la présente loi sont jugés par
+
+la Direction de l'économie publique. [Teneur du 10. 4. 2000]
+2 Les décisions rendues par les associations professionnelles bernoises d'hôtellerie et de restauration
+
+concernant l'admission aux cours et aux examens ou le refus de délivrer un certificat de capacité selon
+l'article 20 ne peuvent être attaquées que si elles sont liées à la reprise d'un établissement d'hôtellerie et
+de restauration.
+3 Au surplus, la loi de coordination du 21 mars 1994 (LCoord) [RSB 724.1] et la loi du 23 mai 1989 sur la
+
+procédure et la juridiction administratives (LPJA) [RSB 155.21] sont applicables. [Teneur du 10. 4. 2000]
+Art. 49
+Dispositions pénales
+1 Sera puni d'une amende de 20 [Teneur du 10. 4. 2000] à 20 000 francs quiconque
+
+a
+
+exerce une activité soumise à autorisation d'après la présente loi sans être en possession de
+l'autorisation nécessaire;
+
+b
+
+ne s'acquitte pas des tâches fixées dans la présente loi;
+
+c
+
+outrepasse les droits conférés par une autorisation;
+
+d
+
+n'observe pas les ordres donnés en vertu des articles 38 à 40;
+
+e
+
+ne ferme pas l'établissement à l'heure prescrite, sans être en possession d'une autorisation
+valable de dépasser l'horaire, ou
+
+f
+
+n'a pas en tant que client ou cliente quitté un établissement d'hôtellerie et de restauration à
+l'heure de fermeture.
+
+2 Dans les cas graves, il est en outre possible de prononcer une peine d'arrêts.
+3 Dans les cas de très peu de gravité, l'auteur peut être exempté de toute peine.
+
+Art. 50
+
+Infraction dans la gestion d'une société
+1 Si l'infraction a été commise dans la gestion d'une personne morale, d'une société en nom collectif ou
+
+d'une société en commandite, celle-ci répond solidairement de l'amende, des frais et des redevances.
+2 La société peut exercer les droits de partie dans la procédure pénale.
+
+Art. 51
+Communications
+1 Tous les jugements pénaux rendus en vertu de la présente loi sont communiqués à la préfecture
+
+compétente à raison du lieu.
+2 Les données obtenues lors de l'exécution de la présente loi peuvent être communiquées aux autorités
+
+suivantes, dans la mesure où elles leur sont nécessaires pour remplir leurs tâches légales:
+a
+
+d'autres autorités chargées de l'exécution de la présente loi,
+
+b
+
+la police du feu et la police des denrées alimentaires,
+
+c
+
+la Régie fédérale des alcools,
+
+d
+
+l'Office cantonal de l'industrie, des arts et métiers et du travail,
+
+e
+
+l'Office cantonal de la formation professionnelle,
+
+f
+
+l'Office de contrôle de la Convention collective nationale de travail pour les hôtels, restaurants et
+cafés, et
+
+g
+
+les autorités de poursuite pénale.
+
+3 L'autorité qui délivre les autorisations est compétente pour les communications prescrites par la loi sur
+
+l'alcool [RS 680].
+X. Dispositions transitoires et finales
+Art. 52
+Validité
+1 Les patentes, permis et certificats de capacité gardent leur validité dans le cadre de la présente loi.
+2 La limitation de la validité à la période de patente est supprimée.
+
+Art. 53
+Droit applicable
+Les procédures en cours à l'entrée en vigueur de la présente loi sont soumises au nouveau droit.
+Art. 54
+Fonds de l'hôtellerie et de la restauration
+1 L'avoir du Fonds de l'hôtellerie et de la restauration est transféré au Fonds de l'hôtellerie conformément
+
+à la loi du 12 février 1990 sur l'encouragement du tourisme [Abrogée par L du 20. 6. 2005 sur le
+développement du tourisme (LDT); RSB 935.211].
+2 Il est employé en premier lieu pour honorer les engagements pris en vertu de l'ancien droit.
+3 Un montant unique de 500 000 francs est mis à la disposition de la commission d'experts en matière de
+
+formation d'hôtellerie et de restauration du canton de Berne à titre de contribution affectée à la promotion
+de la relève professionnelle.
+Art. 55
+Adaptation au nouveau droit
+1 Le Conseil-exécutif fixe des délais transitoires pour adapter les catégories d'établissements ainsi que les
+
+redevances de patente et de permis.
+2 Les catégories d'établissements qui disparaissent avec le nouveau droit doivent en général être
+
+adaptées à ce dernier.
+3 Si, pour des raisons particulières, l'adaptation est impossible, les établissements sont maintenus.
+
+Art. 56
+Modification d'actes législatifs
+Les actes législatifs ci-après sont modifiés comme suit:
+1. Loi du 12 février sur l'encouragement du tourisme (RSB 935.211) [Abrogée par L du 20. 6. 2005
+sur le développement du tourisme (LDT); RSB 935.211]
+
+2. Loi du 3 décembre 1961 sur les uvres sociales (RSB 860.1)
+Art. 57
+Abrogation de textes législatifs
+Les textes législatifs suivants sont abrogés:
+1. loi du 11 février 1982 sur l'hôtellerie et la restauration ainsi que sur le commerce de boissons
+alcooliques et
+2. décret du 30 août 1983 sur l'exploitation à titre professionnel des établissements de danse et de
+spectacles ainsi que sur le jeu dans les établissements de l'hôtellerie et de la restauration.
+Art. 58
+Entrée en vigueur
+Le Conseil-exécutif fixe la date d'entrée en vigueur de la présente loi.
+Berne, 11 novembre 1993
+Au nom du Grand Conseil,
+le président: Bieri
+le vice-chancelier: Krähenbühl
+ACE no 1205 du 13 avril 1994:
+entrée en vigueur le 1er juillet 1994
+Appendice
+11.11.1993 L
+ROB 94–37; en vigueur dès le 1. 7. 1994
+Modifications
+29.10.1997 O
+ROB 97–94; en vigueur dès le 1. 1. 1998
+10.4.2000 L
+ROB 00–74; en vigueur dès le 1. 12. 2000
