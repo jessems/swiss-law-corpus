@@ -4,8 +4,8 @@ sr: "0.748.410"
 eli: "https://fedlex.data.admin.ch/eli/cc/50/438_450_499"
 title: "Convenzione del 12 ottobre 1929 per l'unificazione di alcune norme sul trasporto aereo internazionale (con Protocollo add.)"
 lang: "it"
-version: "1996-02-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/50/438_450_499/19960215/it/pdf-a/fedlex-data-admin-ch-eli-cc-50-438_450_499-19960215-it-pdf-a.pdf"
+version: "1998-06-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/50/438_450_499/19980614/it/pdf-a/fedlex-data-admin-ch-eli-cc-50-438_450_499-19980614-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,9 +15,9 @@ Traduzione1
 
 Convenzione
 per l’unificazione di alcune norme
-sul trasporto aereo internazionale
+sul trasporto aereo internazionale2
 Conchiusa a Varsavia il 12 ottobre 1929
-Approvata dall’Assemblea federale il 22 marzo2
+Approvata dall’Assemblea federale il 22 marzo3
 Ratificazione depositata dalla Svizzera il 9 maggio 1934
 Entrata in vigore per la Svizzera il 7 agosto 1934
 
@@ -50,6 +50,8 @@ CS 13 605; FF 1933 II 895 ted. 907 franc.
 Il testo originale è pubblicato sotto lo stesso numero nell’ediz. franc. della presente
 Raccolta.
 2
+Vedere anche i prot. agg. n. 1, 2 e 4 del 25 set. 1975 (RS 0.748.410.3/6)
+3
 RU 1950 497
 
 1
@@ -77,7 +79,7 @@ eseguiti integralmente in un territorio soggetto alla sovranità, al protettorat
 mandato o all'autorità d'una medesima alta Parte contraente.
 Art. 2
 1 La Convenzione si applica ai trasporti effettuati dallo Stato o dalle altre persone
-giuridiche di diritto pubblico, nelle condizioni previste all’art. 13.4
+giuridiche di diritto pubblico, nelle condizioni previste all’art. 14.5
 2 Sono esenti dall'applicazione della presente Convenzione i trasporti effettuati sotto
 
 l'impero di convenzioni postali internazionali.
@@ -89,8 +91,8 @@ Art. 3
 
 il quale deve contenere le menzioni seguenti:
 
-3
 4
+5
 
 2
 
@@ -162,7 +164,7 @@ il numero e il peso dei colli;
 
 g.
 
-l'importo del valore dichiarato conformemente all'art. 22, cpv. 2;
+l'importo del valore dichiarato conformemente all'art. 22 cpv. 2;
 
 h.
 
@@ -199,8 +201,7 @@ tente. Il secondo esemplare porta la menzione «per il destinatario»; esso vien
 dal mittente e dal vettore e accompagna la merce. Il terzo esemplare vien firmato dal
 vettore e da questi consegnato al mittente dopo accettata la merce.
 3 La firma del vettore dev'essere apposta dopo l'accettazione della mercé.
-4 La firma del vettore può essere sostituita con un timbro; quella del mittente può
-essere stampata o sostituita con un timbro.
+4 La firma del vettore può essere sostituita con un timbro; quella del mittente può essere stampata o sostituita con un timbro.
 5 Se, a richiesta del mittente, il vettore stabilisce la lettera di trasporto aereo, questi è
 
 considerato, fino a prova del contrario, come agente per conto del mittente.
@@ -266,7 +267,7 @@ I.
 se l'invio è fatto contro rimborso, il prezzo delle merci e, eventualmente,
 l'importo delle spese;
 
-m. l'importo del valore dichiarato conformemente all'art. 22, cpv. 2;
+m. l'importo del valore dichiarato conformemente all'art. 22 cpv. 2;
 n.
 
 il numero d'esemplari della lettera di trasporto aereo ;
@@ -363,8 +364,9 @@ Unificazione di alcune norme sul trasporto aereo internazionale – Conv.
 0.748.410
 
 Art. 16
-Il mittente è tenuto a fornire le informazioni e ad unire alla lettera di trasporto aereo
-i documenti che, prima di consegnare la merce al destinatario, sono necessari per
+1 Il mittente è tenuto a fornire le informazioni e ad unire alla lettera di trasporto ae-
+
+reo i documenti che, prima di consegnare la merce al destinatario, sono necessari per
 procedere alle formalità doganali, daziarie o di polizia. Il mittente è responsabile
 verso il vettore di ogni danno che potrebbe risultare dalla mancanza, dall’insufficienza o dall’irregolarità di queste indicazioni e documenti, salvo il caso di colpa da
 parte del vettore o dei suoi preposti.
@@ -456,16 +458,6 @@ da una colpa che, secondo la legge del tribunale adito, è considerata come equi
 2 Parimenti, questo diritto gli sarà rifiutato se il danno è stato causato nelle mede-
 
 sime condizioni da un suo preposto nell'esercizio delle sue funzioni.
-Art. 25A5
-1 Il preposto contro cui è promossa l’azione per un danno di cui alla presente Con-
-
-venzione, può valersi dei limiti di responsabilità concessi al vettore in virtù dell’articolo 22, qualora provi d’avere agito nell’esercizio del suo ufficio.
-2 In questo caso, l’ammontare del risarcimento che può essere ottenuto dal vettore o
-dal suo preposto, non deve superare i detti limiti.
-3 Le disposizioni dei capoversi 1 e 2 del presente articolo non si applicano, qualora
-
-sia provato che il danno derivi da azione od omissione del preposto, commessa
-nell’intento di cagionarlo o temerariamente e nella consapevolezza che verosimilmente ne sarebbe risultato un danno.
 Art. 26
 1 Il ricevimento dei bagagli e delle merci senza protesta da parte del destinatario
 
@@ -485,20 +477,10 @@ no irricevibili, salvo in caso di frode da parte di quest’ultimo.
 Art. 27
 In caso di morte del debitore l’azione per responsabilità, entro i limiti previsti dalla
 presente Convenzione, si esercita contro i suoi aventi diritto.
-
-5
-
-Introdotto dall’art. XIV del Port. dell’Aia del 28 set. 1955, in vigore dal 1° ago. 1963
-(RS 0.748.410.1).
-
-9
-
-0.748.410
-
-Aviazione
-
 Art. 28
-1 L’azione per responsabilità dovrà essere promossa a scelta del richiedente, nel territorio d’una delle alte Parti contraenti, sia davanti il tribunale del domicilio del
+1 L’azione per responsabilità dovrà essere promossa a scelta del richiedente, nel ter-
+
+ritorio d’una delle alte Parti contraenti, sia davanti il tribunale del domicilio del
 vettore, della sede principale del suo servizio o del luogo in cui egli possiede uno
 stabilimento per cura del quale il contratto è stato concluso, sia davanti il tribunale
 del luogo di destinazione.6
@@ -509,6 +491,15 @@ Art. 29
 termine di due anni a contare dall’arrivo a destinazione o dal giorno in cui l’aeromobile avrebbe dovuto arrivare o da quello in cui il trasporto fu interrotto.
 2 Il modo di calcolare il termine è determinato dalla legge del tribunale chiamato a
 giudicare.
+6
+
+Rettificazione, secondo il testo originale, della traduzione italiana pubblicata nella RU.
+
+9
+
+0.748.410
+
+Aviazione
 
 Art. 30
 1 Nei casi di trasporto retti dalla definizione dell’art. 1, cpv. 3, da eseguire da diversi
@@ -517,9 +508,7 @@ vettori successivi, ogni vettore accettante dei viaggiatori, dei bagagli o delle
 soggetto alle regola stabilite da questa Convenzione ed è considerato come una delle
 parti contraenti del contratto di trasporto, in quanto questo contratto si riferisca alla
 parte del trasporto effettuata sotto il suo controllo.
-2 Nel caso d’un tale trasporto, il viaggiatore od i suoi aventi diritto non potranno
-
-ricorrere se non contro il vettore che ha effettuato il trasporto nel corso del quale
+2 Nel caso d’un tale trasporto, il viaggiatore od i suoi aventi diritto non potranno ricorrere se non contro il vettore che ha effettuato il trasporto nel corso del quale
 l’infortunio o il ritardo si è verificato eccettuato il caso in cui, per espressa stipulazione, il primo vettore avrà assicurato la responsabilità per tutto il viaggio.
 3 Se trattasi di bagagli o di merci, il mittente si rivolgerà al primo vettore ed il desti-
 
@@ -533,17 +522,6 @@ Art. 31
 altro mezzo di trasporto, le stipulazioni della presente Convenzione non si applicano
 se non al trasporto aereo, e ciò solo se esso risponde alle condizioni dell’art. 1.
 2 Nella presente Convenzione nulla impedisce alle parti, nel caso di trasporti combinati, di inserire nel titolo di trasporto aereo delle condizioni relative ad altri mezzi di
-
-6
-
-10
-
-Rettificazione, secondo il testo originale, della traduzione italiana pubblicata nella RU.
-
-Unificazione di alcune norme sul trasporto aereo internazionale – Conv.
-
-0.748.410
-
 trasporto, purché le stipulazioni della presente Convenzione siano rispettate per
 quanto concerne il trasporto per aria.
 
@@ -557,6 +535,12 @@ Art. 33
 La presente Convenzione non può impedire ad un vettore di rifiutare la conclusione
 d’un contratto di trasporto o di formulare dei regolamenti che non siano contrari alle
 disposizioni della presente Convenzione.
+10
+
+Unificazione di alcune norme sul trasporto aereo internazionale – Conv.
+
+0.748.410
+
 Art. 34
 La presente Convenzione non è applicabile né ai trasporti aerei internazionali eseguiti a titolo di prove iniziali da imprese di navigazione aerea in vista della creazione
 di linee regolari di navigazione aerea, né ai trasporti effettuati in circostanze straordinarie all'infuori di ogni operazione normale del servizio aereo.
@@ -568,20 +552,15 @@ conforme sarà trasmessa al Governo di ciascuna alta Parte contraente per cura d
 Governo polacco.
 Art. 37
 1 La presente Convenzione sarà ratificata. Gli istrumenti di ratifica saranno deposti
+
 negli archivi del Ministero degli affari esteri di Polonia, il quale ne notificherà il deposito al Governo di ciascuna alta Parte contraente.
 2 Quando la presente Convenzione sarà stata ratificata da cinque alte Parti contraenti, essa entrerà in vigore fra di loro il novantesimo giorno dopo il deposito della
 quinta ratifica. In seguito essa entrerà in vigore tra le alte Parti contraenti che
-
-11
-
-0.748.410
-
-Aviazione
-
 l’avranno ratificata e l’alta Parte contraente che depositerà il suo istrumento di ratifica, il novantesimo giorno dopo il deposito.
-3 Spetterà al Governo della Repubblica di Polonia di notificare al Governo di ciascuna alta Parte contraente la data dell’entrata in vigore della presente Convenzione
-e quella del deposito di ogni ratifica.
+3 Spetterà al Governo della Repubblica di Polonia di notificare al Governo di cia-
 
+scuna alta Parte contraente la data dell’entrata in vigore della presente Convenzione
+e quella del deposito di ogni ratifica.
 Art. 38
 1 Dopo la sua entrata in vigore, la presente Convenzione resterà aperta all’adesione
 
@@ -596,6 +575,13 @@ Art. 39
 1 Ogni alta Parte contraente potrà denunciare la presente Convenzione mediante
 
 notifica al Governo della Repubblica di Polonia, il quale ne avviserà immediatamente il Governo di ciascuna alta Parte contraente.
+
+11
+
+0.748.410
+
+Aviazione
+
 2 La denuncia produrrà i suoi effetti sei mesi dopo la notifica della denuncia e solamente nei riguardi della Parte che l’ha presentata.
 
 Art. 40
@@ -609,28 +595,6 @@ territorio sotto il loro protettorato, esclusi colla loro dichiarazione original
 3 Esse potranno pure, conformandosi alle sue disposizioni, denunciare la presente
 Convenzione separatamente per tutti o per parte delle loro colonie, protettorati, territori sotto mandato, per qualsiasi altro territorio soggetto alla loro sovranità o alla
 loro autorità o per qualsiasi altro territorio sotto il loro protettorato.
-
-Art. 40A7
-1 La locuzione alta Parte contraente, negli articoli 37, capoverso 2, e 40, capoverso
-
-1, significa Stato. In tutti gli altri casi, la locuzione alta Parte contraente significa
-
-7
-
-12
-
-Introdotto dall’art. XVII del Prot. dell’Aia del 28 set. 1955, in vigore dal 1° ago. 1963
-(RS 0.748.410.1).
-
-Unificazione di alcune norme sul trasporto aereo internazionale – Conv.
-
-0.748.410
-
-uno Stato la cui ratificazione o l’adesione alla convenzione abbia avuto effetto e la
-cui disdetta non sia ancora attuata.
-2 Secondo la presente convenzione, la parola territorio significa tanto il territorio
-metropolitano di uno Stato, come ogni territorio che esso rappresenti nelle relazioni
-estere.
 
 Art. 41
 Due anni dopo la messa in vigore della presente Convenzione al più presto, ogni alta
@@ -647,20 +611,20 @@ Le alte Parti contraenti si riservano il diritto di dichiarare, al momento della
 o dell’adesione, che l’art. 2, cpv. 1, della presente Convenzione, non si applicherà ai
 trasporti internazionali aerei direttamente effettuati dallo Stato, dalle sue colonie, dai
 suoi protettorati, dai territori sotto mandato o da qualsiasi altro territorio sotto la sua
-sovranità, dominio o autorità.8
+sovranità, dominio o autorità.7
 Fatto a Varsavia il 12 ottobre 1929.
-(Seguono le firme)
 
-8
+(Seguono le firme)
+7
+
+12
 
 Il Consiglio federale svizzero non intende fare uso di questo diritto (art. 2 del DF del 22
 mar. 1934 (RU 50 497).
 
-13
+Unificazione di alcune norme sul trasporto aereo internazionale – Conv.
 
 0.748.410
-
-Aviazione
 
 Campo d’applicazione il 1° maggio 1989
 Stati partecipanti
@@ -715,8 +679,6 @@ Finlandia
 21 marzo
 
 *
-
-14
 
 Entrata in vigore
 
@@ -787,8 +749,6 @@ Entrata in vigore
 9 novembre 1950 A
 3 luglio
 1937
-
-Riserve e dichiarazioni, vedere qui di seguito.
 
 21 maggio
 27 aprile
@@ -870,7 +830,11 @@ Riserve e dichiarazioni, vedere qui di seguito.
 1951
 1937
 
-Unificazione di alcune norme sul trasporto aereo internazionale – Conv.
+Riserve e dichiarazioni, vedere qui di seguito.
+
+13
+
+0.748.410
 
 Stati partecipanti
 
@@ -918,6 +882,9 @@ Nepal
 Niger
 Nigeria
 Norvegia
+14
+
+Aviazione
 
 Ratificazione
 Adesione (A)
@@ -967,8 +934,6 @@ Successione (S)
 20 febbraio
 9 ottobre
 3 luglio
-
-0.748.410
 
 Entrata in vigore
 
@@ -1103,11 +1068,10 @@ Entrata in vigore
 1960
 1960
 1937
-15
+
+Unificazione di alcune norme sul trasporto aereo internazionale – Conv.
 
 0.748.410
-
-Aviazione
 
 Stati partecipanti
 
@@ -1292,13 +1256,15 @@ Togo
 
 *
 
-16
+Entrata in vigore
 
 Riserve e dichiarazioni, vedere qui di seguito.
 
-Entrata in vigore
+15
 
-Unificazione di alcune norme sul trasporto aereo internazionale – Conv.
+0.748.410
+
+Aviazione
 
 Stati partecipanti
 
@@ -1338,8 +1304,6 @@ Zimbabwe
 27 luglio
 25 marzo
 27 ottobre
-
-0.748.410
 
 Entrata in vigore
 
@@ -1400,20 +1364,19 @@ Cina
 La Convenzione s’applica a tutto il territorio cinese, compresa Taiwan.
 Congo (Brazzaville)
 Il Governo della Repubblica popolare del Congo, richiamando il Protocollo addizionale del 1929 (art. 2 della Convenzione) e l’articolo XXVI del Protocollo
-dell’Aja del 19559, ha comunicato che dette disposizioni non si applicheranno ai
-trasporti internazionali aerei effettuati direttamente dallo Stato né ai trasporti di persone, merci e bagagli effettuati dalle proprie autorità militari mediante aeromobili,
+dell’Aja del 19558, ha comunicato che dette disposizioni non si applicheranno ai trasporti internazionali aerei effettuati direttamente dallo Stato né ai trasporti di persone, merci e bagagli effettuati dalle proprie autorità militari mediante aeromobili,
 immatricolati nel Congo, la cui capacità è interamente riservata alle autorità o per
 conto di queste.
 
-9
+8
+
+16
 
 RS 0.748.410.1
 
-17
+Unificazione di alcune norme sul trasporto aereo internazionale – Conv.
 
 0.748.410
-
-Aviazione
 
 Cuba
 I disposti del paragrafo 1 dell’articolo 2 della Convenzione non si applicano ai trasporti aerei internazionali effettuati direttamente dalla Repubblica di Cuba.
@@ -1428,4 +1391,10 @@ Stati Uniti d’America
 Il capoverso 1 dell’articolo 2 della Convenzione non s’applica ai trasporti aerei internazionali effettuabili dagli Stati Uniti d’America o da qualsiasi altro territorio o
 possedimento posto sotto la loro giurisdizione.
 
+17
+
+0.748.410
+
 18
+
+Aviazione
