@@ -4,123 +4,123 @@ sr: "531.215.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/1004_1004_1004"
 title: "Ordinanza del 6 luglio 1983 concernente la costituzione di scorte obbligatorie di medicamenti"
 lang: "it"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1004_1004_1004/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1004_1004_1004-20020101-it-pdf-a.pdf"
+version: "2004-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1004_1004_1004/20040401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1004_1004_1004-20040401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 Ordinanza
 concernente la costituzione di scorte
-obbligatorie di antibiotici
+obbligatorie di medicamenti1
 
 531.215.31
 
-del 6 luglio 1983 (Stato 28 dicembre 2001)
+del 6 luglio 1983 (Stato 16 marzo 2004)
 
 Il Consiglio federale svizzero,
-visti gli articoli 8, 27, 52 e 55 della legge dell’8 ottobre 19821
-sull’approvvigionamento del Paese (LAP),
+visti gli articoli 8, 27, 52, 55 e 57 della legge dell’8 ottobre 19822
+sull’approvvigionamento del Paese (LAP),3
 ordina:
+Art. 14
 
-Art. 1
+Obbligo di costituire scorte
 
-Principio
+Le merci elencate in allegato sottostanno alla costituzione di scorte obbligatorie, per
+assicurare l’approvvigionamento del Paese con medicamenti.
+Art. 25
 
-1 Al fine di assicurare la costituzione di scorte obbligatorie, le merci menzionate qui
+Costituzione di scorte obbligatorie da parte di chi mette per la
+prima volta merci in circolazione
 
-appresso possono essere importate soltanto con un permesso speciale conformemente all’articolo 3:
-Voce di tariffa2
+1 È tenuta alla costituzione di scorte obbligatorie la persona che mette per la prima
 
-Designazione della merce
+volta merci in circolazione all’interno del Paese, conformemente all’allegato, come
+rappresentante di una ditta commerciale o produttore importando dette merci o
+trasformandole.
+2 Detta persona è allora tenuta a concludere con l’Ufficio federale dell’approvvigionamento economico del Paese (UFAE) un contratto per la costituzione di scorte
+obbligatorie (art. 8 cpv. 5 LAP). L’UFAE può esentare una persona da questo obbligo a condizione che essa si impegni per scritto a fornire prestazioni finanziarie
+identiche a quelle risultanti dalla conclusione di un contratto propriamente detto per
+la costituzione di scorte obbligatorie.
+3 La persona tenuta alla costituzione di scorte obbligatorie deve costituire, sul territo-
 
-ex 2309.9089, 9090
+rio doganale svizzero e per tutta la durata del contratto, una scorta obbligatoria di
+merci secondo il capoverso 1.
+4 Sono considerati territorio nazionale svizzero, oltre al territorio nazionale svizzero
 
-Preparazioni contenenti antibiotici e con attività antibiotica utilizzate
-per l’alimentazione degli animali
-Sostanze con attività antibiotica
-Sostanze con attività antibiotica
-Sostanze con attività antibiotica
-Antibiotici
-Medicinali contenenti antibiotici e con attività antibiotica
-(puri o mescolati con altre sostanze medicamentose),
-anche per la medicina veterinaria.3
-
-ex 2933.4900
-ex 2933.5920, 9910
-ex 2934.9920
-2941.1000/9000
-ex 3003.1000/2000
-ex 3004.1000/2000
-
-2 L’Ufficio fiduciario degli importatori svizzeri di antibiotici (OFISA) è competente
-per il rilascio del permesso. Esso decide su mandato dell’Ufficio federale per l’approvvigionamento economico del Paese (Ufficio federale).
-3 Il Dipartimento federale dell’economia (DFE)4
-
-può svincolare dall’obbligo del
-permesso gli antibiotici la cui produzione indigena basta a sopperire ai bisogni
-dell’approvvigionamento del Paese.
+in senso stretto, le enclave doganali, ma non i territori extradoganali.
 
 RU 1983 1004
 1
-RS 531
+Nuovo testo giusta il n. I dell’O del 18 feb. 2004, in vigore dal 1° apr. 2004
+(RU 2004 1361).
 2
-RS 632.10 allegato
+RS 531
 3
-Nuovo testo giusta il n. I dell’O del 27 giu. 1995 (RU 1995 2622). Aggiornato dal n. 5
-dell’all. all’O del 3 lug. 2001, in vigore dal 1° gen. 2002 (RU 2001 2091).
+Nuovo testo giusta il n. I dell’O del 18 feb. 2004, in vigore dal 1° apr. 2004
+(RU 2004 1361).
 4
-Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
-Di detta modificazione è stato tenuto conto in tutto il presente testo.
+Nuovo testo giusta il n. I dell’O del 18 feb. 2004, in vigore dal 1° apr. 2004
+(RU 2004 1361).
+5
+Nuovo testo giusta il n. I dell’O del 18 feb. 2004, in vigore dal 1° apr. 2004
+(RU 2004 1361).
 
 1
 
 531.215.31
-
-Art. 25
+Art. 36
 
 Difesa economica
 
-Definizioni
+Obblighi di dichiarare
 
-Sono antibiotici, giusta la presente ordinanza, i prodotti delle voci 2933.4900,
-2933.5920,9910, 2934.9920, 2941.1000/9000 della tariffa doganale6 , i medicamenti
-(ex 3003.1000/2000, 3004.1000/2000) nonché le sostanze attive e di complemento
-destinate all’alimentazione animale (ex 2309.9089,9090) in grado di distruggere o di
-inibire la crescita di microrganismi quali batteri, funghi e virus e appartenenti alle
-sostanze menzionate nell’allegato (lista positiva).
-Art. 37
+1 La persona che mette in circolazione per la prima volta merci secondo il capover-
 
-Procedura
+so 1 deve informare spontaneamente e senza indugio l’Ufficio fiduciario dei proprietari di scorte obbligatorie di agenti terapeutici (UFAT).
+2 Qualsiasi persona tenuta alla costituzione di scorte obbligatorie deve dichiarare
 
-Sono rilasciati permessi d’importazione generali. Essi conferiscono agli importatori
-il diritto d’importare le merci di cui all’articolo 1 da tutti i Paesi e senza limitazioni
-quantitative o temporali.
-Art. 48
+periodicamente all’UFAT, secondo le istruzione dell’UFAE, il tipo e la quantità di
+merci che mette in circolazione.
+3 L’UFAT informa l’UFAE sul contenuto di queste dichiarazioni quando si tratta di
 
-Condizioni per il rilascio della licenza
+concludere, di modificare o di disdire un contratto per la costituzione di scorte obbligatorie.
+Art. 47
 
-1 Il rilascio del permesso d’importazione generale è subordinato alla conclusione e
+Costatazione dell’obbligo di costituire scorte
 
-all’adempimento di un contratto in cui l’importatore si impegni a tenere, all’interno
-del territorio doganale svizzero e per la durata del contratto, una scorta obbligatoria
-di antibiotici.
-2 Trattandosi di piccole importazioni oppure di merci per le quali non è richiesta la
+1 Nel caso di una controversia, l’UFAE, basandosi sulle dichiarazioni dell’UFAT,
 
-costituzione di scorte obbligatorie (art. 6), possono essere rilasciati permessi
-d’importazione generali qualora l’importatore s’impegni per scritto ad assumere gli
-stessi oneri finanziari di quelli che gli deriverebbero dal contratto per scorte obbligatorie.
-Art. 59
+fissa in una decisione destinata alla persona che mette per la prima volta in circolazione le merci di cui nell’articolo 1:
+a.
 
-Revoca e rifiuto di licenze generali
+l’obbligo di concludere un contratto sulla costituzione di scorte obbligatorie
+per queste merci;
 
-L’Ufficio federale può, di moto proprio o su proposta dell’OFISA, revocare o rifiutare i permessi generali qualora l’importatore violi o non adempia le condizioni connesse concernenti la costituzione di scorte obbligatorie o gli impegni assunti in connessione con l’esenzione dall’obbligo di costituire le scorte.
-Art. 6
+b.
+
+il momento in cui la persona deve costituire la scorta obbligatoria;
+
+c.
+
+la soppressione dell’obbligo di costituire una scorta obbligatoria.
+
+2 L’Amministrazione federale delle dogane e l’Istituto svizzero per gli agenti tera-
+
+peutici trasmettono in modo adeguato all’UFAE le informazioni necessarie
+sull’importazione di merci secondo l’articolo 1.
+Art. 58
+
+Contratto sulla costituzione di scorte obbligatorie
+
+Le modalità della costituzione di scorte obbligatorie sono disciplinate da contratti di
+tenore uniforme conclusi tra l’UFAE e i proprietari di scorte obbligatorie
+Art. 69
 
 Volume e qualità delle scorte obbligatorie
 
-Udite le cerchie economiche interessate, il DFE determina:
+Dopo aver consultato gli ambienti economici interessati, il Dipartimento federale
+dell’economia (DFE) determina:
 
-5
 6
 7
 8
@@ -130,48 +130,65 @@ Udite le cerchie economiche interessate, il DFE determina:
 
 a.
 
-le merci che devono essere immagazzinate;
+le merci di cui nell’allegato che devono essere oggetto di scorte obbligatorie;
 
 b.
 
-il volume e la qualità delle scorte obbligatorie per la difesa nazionale economica e per le situazioni di grave penuria, come anche i criteri per determinare
-il volume delle scorte obbligatorie dei singoli depositari.
+il volume e la qualità delle scorte obbligatorie nonché gli elementi che permettono di calcolare l’entità delle scorte obbligatorie dei singoli proprietari.
 
-Nuovo testo giusta il n. I dell’O del 27 giu. 1995 (RU 1995 2622). Aggiornato dal n. 5
-dell’all. all’O del 3 lug. 2001, in vigore dal 1° gen. 2002 (RU 2001 2091).
-RS 632.10 allegato
-Nuovo testo giusta il n. I dell’O del 27 giu. 1995 (RU 1995 2622).
-Nuovo testo giusta il n. I dell’O del 27 giu. 1995 (RU 1995 2622).
-Nuovo testo giusta il n. I dell’O del 27 giu. 1995 (RU 1995 2622).
+Nuovo testo giusta il n. I dell’O del 18 feb. 2004, in vigore dal 1° apr. 2004
+(RU 2004 1361).
+Nuovo testo giusta il n. I dell’O del 18 feb. 2004, in vigore dal 1° apr. 2004
+(RU 2004 1361).
+Nuovo testo giusta il n. I dell’O del 18 feb. 2004, in vigore dal 1° apr. 2004
+(RU 2004 1361).
+Nuovo testo giusta il n. I dell’O del 18 feb. 2004, in vigore dal 1° apr. 2004
+(RU 2004 1361).
 
-Scorte obbligatorie di antibiotici
+Scorte obbligatorie di medicamenti
 
-Art. 7
+Art. 710
 
 531.215.31
 
-Contratti per scorte obbligatorie
+Dichiarazioni periodiche
 
-I particolari circa la costituzione delle scorte obbligatorie sono regolati mediante
-contratti uniformi tra l’Ufficio federale e i depositari delle scorte.
-Art. 8
+Il proprietario di una scorta obbligatoria è tenuto, conformemente alle istruzioni
+dell’UFAE, a dichiarare periodicamente la totalità delle sue scorte (scorte obbligatorie e scorte costituite volontariamente) di merci di cui nell’allegato.
+Art. 811
 
-Annuncio obbligatorio
+Controlli
 
-Il depositario della scorta obbligatoria deve indicare periodicamente la quantità
-complessiva delle sue scorte (sia volontarie sia obbligatorie) di merci menzionate
-nell’articolo 1, conformemente alle istruzioni del DFE.
+1 Per costatare l’obbligo di costituire scorte, l’UFAE può in ogni momento esaminare
+
+e controllare i documenti commerciali delle ditte e aziende, i loro locali, i siti, i
+depositi, i sili e i mezzi di trasporto.
+2 L’UFAE può incaricare l’UFAT o terzi di esaminare le condizioni della costituzio-
+
+ne di scorte obbligatorie e conferire loro i diritti relativi.
 Art. 9
 
 Disposizioni finali
 
-1 Il DFE e il Dipartimento federale delle finanze sono incaricati dell’esecuzione.
-2 Il decreto del Consiglio federale del 30 dicembre 197010 sulla costituzione di scorte
+1 L’UFAE è incaricato dell’esecuzione della presente ordinanza. Il DFE può modifi-
+
+care l’allegato dopo aver consultato gli ambienti economici interessati.12
+2 Il decreto del Consiglio federale del 30 dicembre 197013 sulla costituzione di scorte
+
 di antibiotici è abrogato.
 3 La presente ordinanza entra in vigore il 1° settembre 1983.
 
 10
+11
+12
+13
 
+Nuovo testo giusta il n. I dell’O del 18 feb. 2004, in vigore dal 1° apr. 2004
+(RU 2004 1361).
+Nuovo testo giusta il n. I dell’O del 18 feb. 2004, in vigore dal 1° apr. 2004
+(RU 2004 1361).
+Nuovo testo giusta il n. I dell’O del 18 feb. 2004, in vigore dal 1° apr. 2004
+(RU 2004 1361).
 [RU 1970 1676, 1975 1035]
 
 3
@@ -180,16 +197,74 @@ di antibiotici è abrogato.
 
 Difesa economica
 
-Allegato11
-(art. 2)
+Allegato14
+(art. 1)
 
-Elenco degli antibiotici conosciuti in Svizzera (lista positiva)12
+Lista delle merci
+1. Antibiotici
+Voci di tariffa15
 
-11
-12
+Designazione della merce
+
+ex
+
+2309.9089, 9090
+
+antibiotici e preparati con effetti antibiotici per
+l’alimentazione degli animali
+
+ex
+
+2933.4900
+
+sostanze con effetti antibiotici
+
+ex
+
+2933.5920, 9910
+
+sostanze con effetti antibiotici
+
+ex
+
+2934.9920
+
+sostanze con effetti antibiotici
+
+2941.1000/9000
+
+antibiotici
+
+ex
+
+3003.1000/2000
+
+medicamenti contenenti antibiotici e medicamenti con
+effetti antibiotici (puri o
+
+ex
+
+3004.1000/2000
+
+mescolati con altre sostanze medicinali), anche per la
+medicina veterinaria.
+
+2. Virostatici
+Codice ATC16
+
+Designazione della merce
+
+J05AH
+
+Inibitori della neuramidasi
+
+14
+15
+16
 
 4
 
-Introdotto dal n. II 3 dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002 (RU 2001 3294).
-Il testo di questo elenco non è pubblicato nella Raccolta ufficiale delle legge federali. Può
-essere richiesto all’Ufficio fiduciario degli importatori svizzeri di antibiotici, 3001 Berna.
+Introdotto dal n. II 3 dell’O del 17 ott. 2001 (RU 2001 3294). Nuovo testo giusta il n. II
+dell’O del 18 feb. 2004, in vigore dal 1° apr. 2004 (RU 2004 1361).
+Vedi RS 632.10 allegato
+Anatomic Therapeutic, Chemical Classification Code (ATC).
