@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/165"
 title: "Verordnung vom 7. Dezember 1998 über Zulagen und Beihilfen im Milchbereich (Milchpreisstützungsverordnung, MSV)"
 short: "MSV"
 lang: "de"
-version: "2001-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/165/20010501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-165-20010501-de-pdf-a.pdf"
+version: "2002-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/165/20020501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-165-20020501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über Zielpreis, Zulagen und Beihilfen im Milchbereich
 (Milchpreisstützungsverordnung, MSV)
-vom 7. Dezember 1998 (Stand am 20. März 2001)
+vom 7. Dezember 1998 (Stand am 5. Februar 2002)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 28 Absatz 2, 29 Absatz 1, 38 Absatz 2, 39 Absatz 2,
@@ -179,8 +179,9 @@ Margarine, Speise- und Kochfetten mit einem Milchfettanteil von über
 d.6 Butter, die in Bäckereien und in der Industrie verwendet wird und deren
 Fettanteil zu mehr als 50 Prozent aus entwässerter Butter besteht;
 e.7 anderen Brotaufstrichen.
-6 Keine Beihilfe wird für Butter ausgerichtet, die gestützt auf eine «Generaleinfuhrbewilligung (GEB) für Butter für die Nahrungsmittelindustrie» zum Kontingentszollansatz eingeführt wird.8
+6 Keine Beihilfe wird für Butter ausgerichtet, die gestützt auf eine «Generaleinfuhr-
 
+bewilligung (GEB) für Butter für die Nahrungsmittelindustrie» zum Kontingentszollansatz eingeführt wird.8
 Art. 7
 
 Beihilfe für verarbeitete Magermilch
@@ -240,6 +241,18 @@ Art. 8
 Beihilfe für verfütterte Magermilch
 
 Der Bund richtet eine Beihilfe aus für die im eigenen Betrieb anfallende oder zugekaufte inländische Magermilch, die frisch verfüttert wird.
+Art. 8a9
+
+Beihilfe für Vollmilchpulver und Milchkondensat
+
+1 Der Bund richtet eine Beihilfe aus für die Verarbeitung von inländischem Voll-
+
+milchpulver im eigenen Betrieb, wenn auf die Importe zum Kontingentszollansatz
+verzichtet wird. Die Beihilfe wird auch ausgerichtet, wenn das Vollmilchpulver aus
+inländischer Milch im eigenen Betrieb hergestellt wird.
+2 Die Beihilfe wird je Kilogramm netto für Vollmilchpulver mit einem Milchfettgehalt von 26 Prozent festgelegt.
+3 Kondensat aus inländischer Milch wird dem Vollmilchpulver gleichgestellt.
+
 Art. 9
 
 Höhe
@@ -255,7 +268,19 @@ einzureichen.
 2 Gesuche um Beihilfen an Sömmerungsbetriebe sind mindestens jährlich einmal der
 
 Administrationsstelle einzureichen.
+
+9
+
+4
+
+Eingefügt durch Ziff. I der V vom 7. Nov. 2001, in Kraft seit 1. Mai 2002
+(AS 2002 213).
+
+Milchpreisstützungsverordnung
+
 Art. 11
+
+916.350.2
 
 Abrechnung und Verwirkung des Anspruchs
 
@@ -274,16 +299,10 @@ Ausrichtung
 1 Der Bund richtet Exporteuren und Exporteurinnen folgender Produkte eine Aus-
 
 fuhrbeihilfe aus:
-4
-
-Milchpreisstützungsverordnung
-
-916.350.2
-
 a.
 
 Käse der Tarifnummern 0406.10, 0406.20, 0406.30, ex 0406.40 und
-0406.90 des Zolltarifgesetzes9, der in Länder ausserhalb der EG exportiert
+0406.90 des Zolltarifgesetzes10, der in Länder ausserhalb der EG exportiert
 wird;
 
 b.
@@ -325,19 +344,8 @@ tionsstelle einzureichen.
 
 als Käse ist dem Bundesamt für Landwirtschaft (Bundesamt) die Rezeptur des Produktes zusammen mit der Angabe der Gehaltsäquivalente und der Zolltarifnummer
 einzureichen.
-3 Das Bundesamt berechnet die Ausfuhrbeihilfe je Kilogramm Produkt und ent-
 
-scheidet über die Anspruchsberechtigung nach den Artikeln 12 Absatz 1 Buchstabe b und 13.
-4 Dem Gesuch sind der Entscheid des Bundesamtes nach Absatz 3 und die Ausfuhr-
-
-deklaration der Schweizer Zollbehörden beizulegen.
-5 Für Käse muss die Ausfuhr zusätzlich mit einer Einfuhrdeklaration der Zollbehör-
-
-den des Ziellandes nachgewiesen werden. Wird das Produkt per Luftfracht oder per
-Schiff versandt, kann anstelle der Einfuhrdeklaration das Konossement (Bill of
-Lading) oder die Airway Bill anerkannt werden. Im Zweifelsfalle ist die Einfuhrdeklaration des Ziellandes nachzuliefern.
-
-9
+10
 
 SR 632.10; Anhang
 
@@ -345,9 +353,16 @@ SR 632.10; Anhang
 
 916.350.2
 
-Art. 16
-
 Handel
+
+3 Das Bundesamt berechnet die Ausfuhrbeihilfe je Kilogramm Produkt und entscheidet über die Anspruchsberechtigung nach den Artikeln 12 Absatz 1 Buchstabe b und 13.
+4 Dem Gesuch sind der Entscheid des Bundesamtes nach Absatz 3 und die Ausfuhrdeklaration der Schweizer Zollbehörden beizulegen.
+5 Für Käse muss die Ausfuhr zusätzlich mit einer Einfuhrdeklaration der Zollbehör-
+
+den des Ziellandes nachgewiesen werden. Wird das Produkt per Luftfracht oder per
+Schiff versandt, kann anstelle der Einfuhrdeklaration das Konossement (Bill of
+Lading) oder die Airway Bill anerkannt werden. Im Zweifelsfalle ist die Einfuhrdeklaration des Ziellandes nachzuliefern.
+Art. 16
 
 Abrechnung und Verwirkung des Anspruchs
 
@@ -382,8 +397,8 @@ Sie übermittelt dem Bundesamt die Daten, welche dieses für den Entscheid
 
 c.
 
-Sie erstellt je Gesuchsperiode zuhanden jedes Gesuchstellers oder jeder Gesuchstellerin eine detaillierte Abrechnung über die auszuzahlenden Zulagen
-und Beihilfen.
+Sie erstellt je Gesuchsperiode zuhanden jedes Gesuchstellers oder jeder
+Gesuchstellerin eine detaillierte Abrechnung über die auszuzahlenden Zulagen und Beihilfen.
 
 d.
 
@@ -399,7 +414,13 @@ Sie erhebt weitere Produktions- und Verwertungsdaten.
 
 3 Die Administrationsstelle untersteht der Aufsicht des Bundesamtes.
 
+6
+
+Milchpreisstützungsverordnung
+
 Art. 18
+
+916.350.2
 
 Leistungsauftrag
 
@@ -407,7 +428,7 @@ Leistungsauftrag
 
 ren, Bedingungen und Abgeltung der verlangten Leistungen sind in einem Vertrag
 geregelt.
-2 Der Leistungsauftrag wird nach dem Bundesgesetz vom 16. Dezember 199410 über
+2 Der Leistungsauftrag wird nach dem Bundesgesetz vom 16. Dezember 199411 über
 
 das öffentliche Beschaffungswesen vergeben.
 Art. 19
@@ -417,17 +438,7 @@ Entscheid über die Gesuche und Auszahlung
 1 Das Bundesamt entscheidet über die Gesuche.
 2 Es zahlt die Zulagen und Beihilfen aus.
 
-10
-
-6
-
-SR 172.056.1
-
-Milchpreisstützungsverordnung
-
 Art. 20
-
-916.350.2
 
 Auszahlungs- und Buchführungspflicht des Milchverwerters
 
@@ -464,7 +475,7 @@ trolle zu führen und diese den Kontrollorganen des Bundesamtes auf Verlangen vo
 3 Der Milchverwerter oder die Milchverwerterin hat die zur Kontrolle nötigen Auf-
 
 zeichnungen, Rapporte und Belege betreffend Beihilfen und Zulagen mindestens
-drei Jahre aufzubewahren.11
+drei Jahre aufzubewahren.12
 
 6. Abschnitt: Schlussbestimmungen
 Art. 22
@@ -472,22 +483,31 @@ Art. 22
 Vollzug
 
 Das Bundesamt vollzieht diese Verordnung.
-Art. 23
-
-Inkrafttreten und Geltungsdauer
-
-1 Diese Verordnung tritt am 1. Mai 1999 in Kraft.
-2 Sie gilt bis zum 30. April 2009.
 
 11
+12
 
+SR 172.056.1
 Eingefügt durch Ziff. I der V vom 12. Jan. 2000 (AS 2000 406).
 
 7
 
 916.350.2
 
+Art. 23
+
 Handel
+
+Inkrafttreten und Geltungsdauer
+
+1 Diese Verordnung tritt am 1. Mai 1999 in Kraft.
+2 Sie gilt bis zum 30. April 2009.
+
+8
+
+916.350.2
+
+Milchpreisstützungsverordnung
 
 Anhang
 (Art. 7 Abs. 4)
@@ -504,8 +524,6 @@ Säuregrad
 pH-Wert
 Löslichkeit
 Filterprobe
-
-8
 
 Anforderung
 
@@ -526,3 +544,11 @@ g/100 g
 g/100 g
 % Milchsäure
 ml
+
+9
+
+916.350.2
+
+10
+
+Handel
