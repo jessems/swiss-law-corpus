@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1978/1836_1836_1836"
 title: "Legge federale del 23 giugno 1978 sulla sorveglianza degli istituti d'assicurazione privati (Legge sulla sorveglianza degli assicuratori, LSA)"
 short: "LSA"
 lang: "it"
-version: "2004-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1836_1836_1836/20040701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1978-1836_1836_1836-20040701-it-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1836_1836_1836/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1978-1836_1836_1836-20050101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -46,11 +46,11 @@ Svizzera.
 
 RU 1978 1836
 1
-[CS 1 3]. Queste disposizioni corrispondono agli art. 82, 98 e 117 della Cost. federale del
-18 apr. 1999 (RS 101).
+[CS 1 3]. A queste disposizioni corrispondono ora gli art. 98 cpv. 3 e 117 della Cost.
+federale del 18 apr. 1999 (RS 101).
 2
-Nuovo testo giusta il n. 28 dell’all. alla L del 24 mar. 2000 sul foro, in vigore dal
-1° gen. 2001 (RS 272).
+Nuovo testo giusta il n. 4 dell’all. alla LF del 3 ott. 2003 (1a revisione della LPP),
+in vigore dal 1o gen. 2005 (RU 2004 1677 1699; FF 2000 2431).
 3
 FF 1976 II 859
 4
@@ -86,13 +86,12 @@ le istituzioni d’assicurazione in favore del personale di un datore di lavoro
 privato, di uno o più datori di lavoro pubblici come anche di più datori di
 lavoro privati fra i quali sussistono stretti vincoli economici o finanziari;
 
-c.bis6 le istituzioni d’assicurazione in favore del personale di associazioni professionali o interprofessionali o d’istituzioni analoghe che esercitano l’assicurazione come compito accessorio ed assicurano soltanto il loro personale, i
-loro membri e i lavoratori da questi occupati; queste istituzioni d’assicurazione devono essere iscritte nel registro della previdenza professionale
-(art. 48 cpv. 1 della LF del 25 giu. 19827 sulla previdenza professionale per
-la vecchiaia, i superstiti e l’invalidità [LPP]) ove non si tratti di fondazioni di
-previdenza in favore del personale operanti nel settore della previdenza per la
-vecchiaia, i superstiti e l’invalidità;
-c.ter8 l’istituto collettore previsto nell’articolo 60 LPP;
+c.bis 6 le istituzioni d’assicurazione in favore del personale di associazioni professionali o interprofessionali o istituzioni analoghe che esercitano l’assicurazione soltanto come compito accessorio; queste istituzioni d’assicurazione
+devono essere iscritte nel registro della previdenza professionale (art. 48
+cpv. 1 della legge federale del 25 giugno 19827 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità, LPP) ove non si tratti di
+fondazioni di previdenza in favore del personale operanti nel settore della
+previdenza per la vecchiaia, i superstiti e l’invalidità;
+c.ter 8 l’istituto collettore previsto nell’articolo 60 LPP;
 d.
 
 le casse d’assicurazione contro la disoccupazione, riconosciute dalla Confederazione;
@@ -101,8 +100,11 @@ e.
 
 ...9
 
-f.10 le casse malati ai sensi dell’articolo 12 della legge federale del 18 marzo
+f.10
+
+le casse malati ai sensi dell’articolo 12 della legge federale del 18 marzo
 199411 sull’assicurazione malattie (LAMal);
+
 g.12 i riassicuratori parificati alle casse malati in applicazione dell’articolo 14
 capoverso 2 LAMal.
 2 Il Dipartimento federale di giustizia e polizia può esonerare dalla sorveglianza altri
@@ -110,6 +112,7 @@ capoverso 2 LAMal.
 istituti in cui condizioni analoghe lo giustificano.
 
 6
+
 7
 8
 9
@@ -119,8 +122,9 @@ istituti in cui condizioni analoghe lo giustificano.
 
 2
 
-Introdotta dal n. I della LF del 9 ott. 1987, in vigore dal 1° apr. 1988
-(RU 1988 414 415; FF 1986 III 109).
+Introdotta dal n. I della LF del 9 ott. 1987 (RU 1988 414; FF 1986 III 109). Nuovo testo
+giusta il n. 4 dell’all. alla LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal
+1o gen. 2005 (RU 2004 1677 1699; FF 2000 2431).
 RS 831.40
 Introdotta dal n. I della LF del 9 ott. 1987, in vigore dal 1° apr. 1988
 (RU 1988 414 415; FF 1986 III 109).
@@ -151,11 +155,11 @@ Consiglio federale, per tutelare gli assicurati, può emanare disposizioni restr
 quanto all’esercizio di singoli rami assicurativi.
 2 Non abbisognano d’autorizzazione gli istituti d’assicurazione aventi sede in uno
 
-Stato con cui la Svizzera ha concluso, su base di reciprocità, un accordo internazionale che preveda il riconoscimento di prescrizioni e provvedimenti in materia di
-sorveglianza e garantisca che tale Stato applichi normative equivalenti a quelle
-svizzere per l’assicurazione dei grandi rischi secondo l’allegato alla legge del 20
-marzo 199216 sull’assicurazione contro i danni come anche per le assicurazioni secondo gli articoli 12 e 13 della legge del 18 giugno 199317 sull’assicurazione vita
-concluse su iniziativa dello stipulante.18
+Stato con cui la Svizzera ha concluso, su base di reciprocità, un accordo internazionale che preveda il riconoscimento di prescrizioni e provvedimenti in materia di sorveglianza e garantisca che tale Stato applichi normative equivalenti a quelle svizzere
+per l’assicurazione dei grandi rischi secondo l’allegato alla legge del 20 marzo
+199216 sull’assicurazione contro i danni come anche per le assicurazioni secondo gli
+articoli 12 e 13 della legge del 18 giugno 199317 sull’assicurazione vita concluse su
+iniziativa dello stipulante.18
 Art. 8
 
 Domanda
@@ -228,8 +232,7 @@ nazionale di garanzia;
 b.
 
 comunicare all’autorità di sorveglianza nome e indirizzo del mandatario per
-la liquidazione dei sinistri da essi designato in ogni Stato dello Spazio
-economico europeo conformemente all’articolo 79b della legge federale del
+la liquidazione dei sinistri da essi designato in ogni Stato dello Spazio economico europeo conformemente all’articolo 79b della legge federale del
 19 dicembre 195820 sulla circolazione stradale.21
 
 3 Gli elementi del piano d’esercizio secondo il capoverso 1 lettera g devono essere
@@ -264,7 +267,6 @@ Garanzia
 
 Gli istituti d’assicurazione devono offrire la garanzia necessaria agli assicurati, in
 particolare riguardo alla loro solvibilità, organizzazione e gestione.
-
 20
 21
 
@@ -304,18 +306,17 @@ Attività estranee all’assicurazione
 Il Consiglio federale può prevedere eccezioni.
 2 Le partecipazioni determinanti degli istituti in imprese estranee all’assicurazione
 sottostanno ad autorizzazione. Il Consiglio federale disciplina i particolari.
-3 L’autorizzazione è accordata se la partecipazione, per natura e importanza, non
+3 L’autorizzazione è accordata se la partecipazione, per natura e importanza, non pre-
 
-pregiudica gli interessi degli assicurati. Può essere subordinata a condizioni.
+giudica gli interessi degli assicurati. Può essere subordinata a condizioni.
 Art. 13
 
 Separazione dei rami
 
-1 Gli
+1 Gli istituti d’assicurazione che esercitano l’assicurazione diretta sulla vita non pos-
 
-istituti d’assicurazione che esercitano l’assicurazione diretta sulla vita non
-possono esercitare altro ramo, eccettuate le assicurazioni complementari di invalidità, di morte per infortunio e malattia, come anche l’assicurazione malattie e invalidità.25
-
+sono esercitare altro ramo, eccettuate le assicurazioni complementari di invalidità, di
+morte per infortunio e malattia, come anche l’assicurazione malattie e invalidità.25
 2 ...26
 3 Il Consiglio federale stabilisce in quale misura l’assicurazione per l’indennità di
 
@@ -340,8 +341,8 @@ assicurativo, precedentemente praticato da una di esse.28
 
 2 Essi devono mantenere una sede in Svizzera per l’insieme dei loro affari svizzeri e
 
-designare un mandatario generale per dirigere detta sede. La designazione e la
-procura di quest’ultimo devono essere approvate dall’autorità di sorveglianza.
+designare un mandatario generale per dirigere detta sede. La designazione e la procura di quest’ultimo devono essere approvate dall’autorità di sorveglianza.
+
 24
 25
 26
@@ -458,12 +459,12 @@ al 31 dicembre.37
 mento di riserve latenti non si applicano alle riserve tecniche.38
 3 Il Consiglio federale è autorizzato ad emanare in materia di ammortamento delle
 
-spese di costituzione, d’aumento del capitale e di organizzazione, come pure in materia di stima degli attivi e di iscrizione al bilancio dei plusvalori, disposizioni in
+spese di costituzione, d’aumento del capitale e di organizzazione, come pure in
+materia di stima degli attivi e di iscrizione al bilancio dei plusvalori, disposizioni in
 deroga al Codice delle obbligazioni.39
-4 L’autorità
+4 L’autorità di sorveglianza provvede che i bilanci siano pubblicati nel Foglio uffi-
 
-di sorveglianza provvede che i bilanci siano pubblicati nel Foglio
-ufficiale svizzero di commercio.40
+ciale svizzero di commercio.40
 
 34
 35
@@ -571,10 +572,10 @@ Art. 3046
 Disposizioni contrattuali contrarie
 
 Sono nulle le disposizioni dei contratti d’assicurazione contrarie al presente capitolo.
-Sono salvi gli articoli 101b e 101c della legge federale del 2 aprile 190847 sul
-contratto d’assicurazione concernenti la libera scelta del diritto applicabile come
-anche la proroga di competenza nel caso di grandi rischi secondo la convenzione di
-Lugano del 16 settembre 198848 concernente la competenza giurisdizionale e l’esecuzione delle decisioni in materia civile e commerciale.
+Sono salvi gli articoli 101b e 101c della legge federale del 2 aprile 190847 sul contratto d’assicurazione concernenti la libera scelta del diritto applicabile come anche
+la proroga di competenza nel caso di grandi rischi secondo la convenzione di Lugano
+del 16 settembre 198848 concernente la competenza giurisdizionale e l’esecuzione
+delle decisioni in materia civile e commerciale.
 
 Capitolo sesto: Disposizioni speciali per la sorveglianza semplificata
 Art. 31 a 3649
@@ -585,11 +586,10 @@ Art. 37 e 38
 
 Sezione 2:52 Assicurazione contro i danni causati dagli elementi naturali
 Art. 38a
-1 Gli
+1 Gli istituti d’assicurazione possono stipulare contratti d’assicurazione contro l’in-
 
-istituti d’assicurazione possono stipulare contratti d’assicurazione contro
-l’incendio per rischi situati in Svizzera soltanto se vi includono la copertura dei
-danni causati dagli elementi naturali.
+cendio per rischi situati in Svizzera soltanto se vi includono la copertura dei danni
+causati dagli elementi naturali.
 
 45
 46
@@ -682,9 +682,9 @@ Legge sulla sorveglianza
 
 961.01
 
-2 Il trasferimento deve essere pubblicato tre volte a spese dell’istituto nel Foglio uf-
+2 Il trasferimento deve essere pubblicato tre volte a spese dell’istituto nel Foglio
 
-ficiale svizzero di commercio. Gli assicurati possono fare opposizione al trasferimento entro tre mesi a contare dalla prima pubblicazione. L’autorità di sorveglianza
+ufficiale svizzero di commercio. Gli assicurati possono fare opposizione al trasferimento entro tre mesi a contare dalla prima pubblicazione. L’autorità di sorveglianza
 può stabilire un termine più lungo.
 3 Il Dipartimento federale di giustizia e polizia autorizza il trasferimento soltanto se
 
@@ -719,7 +719,6 @@ esso ripristini la situazione legale.
 
 soddisfatto tutti gli obblighi menzionati nell’articolo 2 della legge federale del
 4 febbraio 191961 sulle cauzioni delle società estere d’assicurazione.62
-
 55
 56
 57
@@ -762,10 +761,7 @@ sorveglianza secondo l’articolo 40 capoverso 2, in modo che agli assicurati si
 la possibilità, entro un termine di tre mesi a contare dalla prima pubblicazione, di
 fare opposizione alla restituzione della cauzione.
 3 Se un istituto trasferisce, secondo l’articolo 39 capoverso 1, il complesso del suo
-portafoglio svizzero con i diritti e gli obblighi a un altro istituto sottoposto alla
-sorveglianza e rinuncia simultaneamente all’autorizzazione secondo l’articolo 40
-capoverso 2, la pubblicazione giusta il capoverso 2 del presente articolo può essere
-omessa.
+portafoglio svizzero con i diritti e gli obblighi a un altro istituto sottoposto alla sorveglianza e rinuncia simultaneamente all’autorizzazione secondo l’articolo 40 capoverso 2, la pubblicazione giusta il capoverso 2 del presente articolo può essere omessa.
 4 Le pubblicazioni sono fatte tre volte nel Foglio ufficiale svizzero di commercio, a
 spese dell’istituto.
 
@@ -794,8 +790,7 @@ Dipartimento di giustizia e polizia; Ufficio delle assicurazioni
 
 1 La sorveglianza e la facoltà decisionale incombono all’Ufficio federale delle assi-
 
-curazioni private65 in tutti i casi in cui non è stato esplicitamente dichiarato
-competente il Dipartimento federale di giustizia e polizia.
+curazioni private65 in tutti i casi in cui non è stato esplicitamente dichiarato competente il Dipartimento federale di giustizia e polizia.
 
 63
 64
@@ -807,7 +802,8 @@ Nuovo testo giusta il n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 199
 (RU 1995 5679 5680; FF 1995 I 29).
 Nuovo testo giusta il n. 12 dell’all. alla LF del 3 ott. 2003 sulla fusione, in vigore dal
 1° lug. 2004 (RS 221.301).
-Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997. Di detta modificazione è stato tenuto conto in tutto il presente testo.
+Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997. Di detta
+modificazione è stato tenuto conto in tutto il presente testo.
 
 Legge sulla sorveglianza
 
@@ -821,10 +817,12 @@ Art. 44
 
 Sorveglianza in virtù di più leggi
 
-Il Consiglio federale, se la Confederazione esercita la sorveglianza degli istituti d’assicurazione in virtù di più leggi, provvede che i rapporti di sorveglianza con gli
-istituti siano mantenuti soltanto da un’unica autorità.
+Il Consiglio federale, se la Confederazione esercita la sorveglianza degli istituti d’assicurazione in virtù di più leggi, provvede che i rapporti di sorveglianza con gli istituti siano mantenuti soltanto da un’unica autorità.
 Art. 4566
-Art. 45a67 Commissione di ricorso
+Art. 45a67
+
+Commissione di ricorso
+
 1 La commissione di ricorso in materia di sorveglianza delle assicurazioni private
 
 giudica in prima istanza i ricorsi contro le decisioni prese dall’Ufficio delle assicurazioni e dal Dipartimento federale di giustizia e polizia in applicazione della presente legge e di altri atti legislativi in materia di sorveglianza degli assicuratori.
@@ -843,15 +841,6 @@ come notificazione della decisione secondo l’articolo 36 della legge federale 
 20 dicembre 196870 sulla procedura amministrativa. I ricorsi devono essere presentati entro i successivi trenta giorni. Durante il termine di ricorso, le decisioni possono
 essere consultate presso l’Ufficio federale delle assicurazioni private.
 4 I ricorsi contro decisioni sulle tariffe non hanno effetto sospensivo.
-
-Capitolo decimo: Altre competenze
-Art. 47
-
-Tribunali
-
-1 Il giudice decide le controversie di diritto privato che sorgono fra gli istituti d’assi-
-
-curazione oppure fra questi ultimi e gli assicurati.
 
 66
 67
@@ -873,22 +862,27 @@ RS 172.021
 
 Assicurazione privata
 
+Capitolo decimo: Altre competenze
+Art. 47
+
+Tribunali
+
+1 Il giudice decide le controversie di diritto privato che sorgono fra gli istituti d’assi-
+
+curazione oppure fra questi ultimi e gli assicurati. È fatto salvo l’articolo 73 capoverso 1 LPP71.72
 2 Per
 
 le contestazioni relative alle assicurazioni complementari all’assicurazione
-sociale malattie giusta la LAMal71 sull’assicurazione malattie, i Cantoni prevedono
+sociale malattie giusta la LAMal73 sull’assicurazione malattie, i Cantoni prevedono
 una procedura semplice e spedita, nella quale il giudice accerta d’ufficio i fatti e
-valuta liberamente le prove.72
-3 Nelle
+valuta liberamente le prove.74
+3 Nelle contestazioni giusta il capoverso 2, non possono essere addossate spese pro-
 
-contestazioni giusta il capoverso 2, non possono essere addossate spese
-procedurali alle parti; tuttavia il giudice può mettere tutte queste spese o una parte di
-esse a carico della parte temeraria.73
-
+cedurali alle parti; tuttavia il giudice può mettere tutte queste spese o una parte di esse a carico della parte temeraria.75
 4 I tribunali svizzeri devono trasmettere gratuitamente all’autorità di sorveglianza
 
 una copia di tutte le sentenze civili concernenti disposizioni del diritto in materia di
-contratto d’assicurazione.74 75
+contratto d’assicurazione.76 77
 Art. 48
 
 Cantoni
@@ -899,7 +893,7 @@ zione contro l’incendio. Per il portafoglio svizzero, essi possono imporre, ag
 d’assicurazione privati contro l’incendio, modici contributi destinati alla protezione
 contro il fuoco e riscossi sui premi d’assicurazione contro l’incendio nonché esigere
 che essi forniscano al riguardo indicazioni sulle somme dell’assicurazione contro
-l’incendio, inerenti al loro territorio.76
+l’incendio, inerenti al loro territorio.78
 2 Sono riservate le disposizioni legislative dei Cantoni riguardo agli istituti cantonali.
 
 Capitolo undicesimo: Disposizioni penali
@@ -910,12 +904,6 @@ Inosservanza di prescrizioni d’ordine
 1 Gli istituti d’assicurazione che violano una prescrizione della presente legge o di
 
 un’ordinanza, un’istruzione generale emanata in virtù di siffatte prescrizioni oppure
-una singola decisione loro comunicata con la comminatoria della pena prevista nel
-presente articolo sono puniti con una multa disciplinare di 5000 franchi al massimo.
-Nei casi poco gravi, invece della pena può essere pronunciato un ammonimento.77
-1bis Il capoverso 1 si applica anche in caso di infrazioni all’articolo 79c capoverso 1
-della legge federale del 19 dicembre 195878 sulla circolazione stradale relativo alla
-
 71
 72
 73
@@ -927,6 +915,9 @@ della legge federale del 19 dicembre 195878 sulla circolazione stradale relativo
 
 14
 
+RS 831.40
+Per. introdotto dal n. 4 dell’all. alla LF del 3 ott. 2003 (1a revisione della LPP), in vigore
+dal 1o gen. 2005 (RU 2004 1677 1699; FF 2000 2431).
 RS 832.10
 Introdotto dal n. 2 dell’all. alla LF del 18 mar. 1994, in vigore dal 1° gen. 1996
 (RS 832.10, 832.101 art. 1)
@@ -937,20 +928,22 @@ dall’assicurazione sulla vita, in vigore dal 1° gen. 1993 (RS 961.71).
 Originario cpv. 2.
 Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1994
 (RU 1993 3204 3208; FF 1993 I 609).
-Nuovo testo giusta il n. 2 dell’all. alla L del 20 mar. 1992 sull’assicurazione diretta diversa
-dall’assicurazione sulla vita, in vigore dal 1° gen. 1993 (RS 961.71).
-RS 741.01
 
 Legge sulla sorveglianza
 
 961.01
 
+una singola decisione loro comunicata con la comminatoria della pena prevista nel
+presente articolo sono puniti con una multa disciplinare di 5000 franchi al massimo.
+Nei casi poco gravi, invece della pena può essere pronunciato un ammonimento.79
+1bis Il capoverso 1 si applica anche in caso di infrazioni all’articolo 79c capoverso 1
+della legge federale del 19 dicembre 195880 sulla circolazione stradale relativo alla
 corretta liquidazione dei sinistri nel settore dell’assicurazione di responsabilità civile
-dei veicoli a motore.79
+dei veicoli a motore.81
 2 L’Ufficio
 
 federale delle assicurazioni private persegue e giudica le infrazioni
-secondo la legge federale del 22 marzo 197480 sul diritto penale amministrativo.
+secondo la legge federale del 22 marzo 197482 sul diritto penale amministrativo.
 Sono applicabili le disposizioni generali di quest’ultima (art. 2 a 13).
 Art. 50
 
@@ -962,9 +955,9 @@ negozia assicurazioni dirette per un istituto d’assicurazione non autorizzato 
 espone in modo contrario alla verità o dissimula la situazione degli affari dell’istituto
 all’autorità di sorveglianza,
 esercita un’attività in libera prestazione di servizio secondo l’articolo 7d della legge
-del 20 marzo 199281 sull’assicurazione contro i danni o secondo l’articolo 12 della
-legge del 18 giugno 199382 sull’assicurazione vita e non ha trasmesso all’autorità di
-vigilanza i documenti prescritti,83
+del 20 marzo 199283 sull’assicurazione contro i danni o secondo l’articolo 12 della
+legge del 18 giugno 199384 sull’assicurazione vita e non ha trasmesso all’autorità di
+vigilanza i documenti prescritti,85
 è punito con la detenzione fino a sei mesi o con la multa.
 2. Se l’autore ha agito per negligenza la pena è della multa.
 3. Il giudice può vietare, per cinque anni al massimo, l’esercizio di qualsiasi attività
@@ -973,11 +966,8 @@ a una pena di detenzione.
 4. L’istruzione e il giudizio delle fattispecie penali indicate nel presente articolo
 incombono ai Cantoni. L’Ufficio federale delle assicurazioni private può esigere
 l’apertura dell’istruzione, secondo l’articolo 258 della legge federale del 15 giugno
-193484 sulla procedura penale.
+193486 sulla procedura penale.
 5. Per le contravvenzioni l’azione si prescrive in due anni e la pena in cinque anni.
-6. Alle infrazioni commesse in un’azienda, da un mandatario o da un rappresentante,
-è applicabile l’articolo 6 della legge federale del 22 marzo 197485 sul diritto penale
-amministrativo.
 
 79
 80
@@ -986,7 +976,11 @@ amministrativo.
 83
 84
 85
+86
 
+Nuovo testo giusta il n. 2 dell’all. alla L del 20 mar. 1992 sull’assicurazione diretta diversa
+dall’assicurazione sulla vita, in vigore dal 1° gen. 1993 (RS 961.71).
+RS 741.01
 Introdotto dal n. I della LF del 4 ott. 2002, in vigore dal 1° feb. 2003
 (RU 2003 232 233; FF 2002 3913).
 RS 313.0
@@ -995,7 +989,6 @@ RS 961.61
 Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1994
 (RU 1993 3204 3208; FF 1993 I 609).
 RS 312.0
-RS 313.0
 
 15
 
@@ -1003,15 +996,19 @@ RS 313.0
 
 Assicurazione privata
 
+6. Alle infrazioni commesse in un’azienda, da un mandatario o da un rappresentante,
+è applicabile l’articolo 6 della legge federale del 22 marzo 197487 sul diritto penale
+amministrativo.
+
 Capitolo dodicesimo: Disposizioni finali
 Sezione prima: Abrogazione e modificazione di leggi federali
 Art. 51
 
 Abrogazioni
 
-La legge federale del 25 giugno 188586 sulla sorveglianza delle imprese private in
+La legge federale del 25 giugno 188588 sulla sorveglianza delle imprese private in
 materia d’assicurazione, come anche gli articoli 12, 13, 18 e 25 capoverso 2 della
-legge federale del 4 febbraio 191987 sulle cauzioni delle società d’assicurazioni sono
+legge federale del 4 febbraio 191989 sulle cauzioni delle società d’assicurazioni sono
 abrogati.
 Art. 52
 
@@ -1023,7 +1020,7 @@ questo è parte integrante della presente legge.
 Sezione seconda: Disposizioni transitorie ed entrata in vigore
 Art. 53
 
-Sorveglianza semplificata88
+Sorveglianza semplificata90
 
 1 Gli istituti d’assicurazione, che sono sottoposti alla sorveglianza semplificata giusta
 
@@ -1038,23 +1035,19 @@ non è applicabile alla liquidazione delle assicurazioni in corso.
 
 3 Gli istituti d’assicurazione sinora sottoposti alla sorveglianza semplificata devono
 
-adeguarsi alla modificazione della presente legge del 18 giugno 199389 entro dieci
-anni a contare dalla sua entrata in vigore.90
-Art. 53a91 Assicurazione di responsabilità civile per i veicoli a motore
-1 Per la cessazione del sistema della tariffa unitaria nell’assicurazione di responsa-
+adeguarsi alla modificazione della presente legge del 18 giugno 199391 entro dieci
+anni a contare dalla sua entrata in vigore.92
 
-bilità civile per i veicoli a motore, il Consiglio federale determina contenuto e data
-dell’ultimo calcolo retrospettivo globale e individuale.
-
-86
 87
 88
 89
 90
 91
+92
 
 16
 
+RS 313.0
 [CS 10 283; RU 1974 1857 all. n. 23]
 RS 961.02. Ora: LF sulle cauzioni delle società estere d’assicurazione.
 Nuovo testo giusta il n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996
@@ -1062,13 +1055,19 @@ Nuovo testo giusta il n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 199
 RU 1993 3204 3208
 Introdotto dal n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1994
 (RU 1993 3204 3208; FF 1993 I 609).
-Introdotto dal n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996
-(RU 1995 5679 5680; FF 1995 I 29).
 
 Legge sulla sorveglianza
 
+Art. 53a93
+
 961.01
 
+Assicurazione di responsabilità civile per i veicoli a motore
+
+1 Per la cessazione del sistema della tariffa unitaria nell’assicurazione di responsa-
+
+bilità civile per i veicoli a motore, il Consiglio federale determina contenuto e data
+dell’ultimo calcolo retrospettivo globale e individuale.
 2 Nell’ambito dell’ultimo calcolo retrospettivo globale, il Consiglio federale deter-
 
 mina la quota delle riserve di compensazione, per spese e di sicurezza, che spetta agli
@@ -1089,10 +1088,13 @@ Entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 197992
+Data dell’entrata in vigore: 1° gennaio 197994
 
-92
+93
+94
 
+Introdotto dal n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996
+(RU 1995 5679 5680; FF 1995 I 29).
 Art. 1 del DCF del 22 nov. 1978 (RS 961.011).
 
 17
@@ -1104,14 +1106,15 @@ Assicurazione privata
 Allegato
 
 Modificazione di atti legislativi
-1. Legge sulle cauzioni93
-Art. 1 cpv. 1 e 394
+1. Legge del 4 febbraio 191995 sulle cauzioni
+Art. 1 cpv. 1 e 396
 ...
 Art. 10 cpv. 1
 ...
 Art. 19
 ...
-2. Legge sulla garanzia95
+
+2. Legge del 25 giugno 193097 sulla garanzia
 Art. 1 cpv. 1
 ...
 Art. 3
@@ -1121,9 +1124,9 @@ Art. 4 cpv. 1
 Art. 19 e 31
 ...
 
-93
-94
 95
+96
+97
 
 18
 
@@ -1136,7 +1139,7 @@ Legge sulla sorveglianza
 
 961.01
 
-3. Legge sul contratto d’assicurazione96
+3. Legge del 2 febbraio 190898 sul contratto d’assicurazione
 Art. 22
 ...
 Art. 36 marg. e cpv. 1
@@ -1147,25 +1150,27 @@ Art. 98 cpv. 1
 ...
 Art. 101
 ...
-4. Legge sull’assicurazione contro le malattie e gli infortuni97
+
+4. Legge del 13 giugno 191199 sull’assicurazione contro le malattie
+e gli infortuni
 Art. 3 cpv. 5
 ...
 Art. 33 cpv. 4 lett. c
 ...
-5. Legge federale sulla procedura amministrativa98
+
+5. Legge federale del 20 dicembre 1968100 sulla procedura
+amministrativa
 Art. 55 cpv. 5
 ...
 
-96
-97
-
 98
+99
 
 RS 221.229.1. Le modificazioni qui appresso sono inserite nella L menzionata.
 [CS 8 273; RU 1959 876, 1964 981, 1968 65, 1971 1461 n. II art. 6 n. 2, 1982 196 1676
 all. n. 1 2184 art. 114, 1990 1091, 1991 362 n. II 412, 1992 288 all. n. 37, 1995 511.
 RU 1995 1328 all. n. 1]
-RS 172.021. La modificazione qui appresso è inserita nella L menzionata.
+100 RS 172.021. La modificazione qui appresso è inserita nella L menzionata.
 
 19
 
