@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/1704_1704_1704"
 title: "Verordnung vom 25. Juni 1997 über die Aus-, Ein- und Durchfuhr zivil und militärisch verwendbarer Güter sowie besonderer militärischer Güter (Güterkontrollverordnung, GKV)"
 short: "GKV"
 lang: "de"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1704_1704_1704/20000101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1704_1704_1704-20000101-de-pdf-a.pdf"
+version: "2001-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1704_1704_1704/20010201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1704_1704_1704-20010201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 über die Aus-, Ein- und Durchfuhr zivil und militärisch
 verwendbarer Güter sowie besonderer militärischer Güter
 (Güterkontrollverordnung, GKV)
-vom 25. Juni 1997 (Stand am 1. Februar 2000)
+vom 25. Juni 1997 (Stand am 13. Februar 2001)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 2 Absatz 2, 11 und 22 Absatz 1 des Güterkontrollgesetzes
@@ -327,7 +327,7 @@ nicht höher ist als der in Spalte «Erleichterungen» aufgeführte Wert; Ausfuh
 
 b.
 
-Personen, die ihre Waffen oder ihre Munition für den Jagd- oder Schiesssport im Ausland benötigen und sie wieder einführen. 11
+Personen, die ihre Waffen oder ihre Munition für den Jagd- oder Schiesssport im Ausland benötigen und sie wieder einführen.11
 
 Art. 1412
 
@@ -393,7 +393,22 @@ für chemische Industrie (SGCI) oder andere fachkundige Organisationen sowie Exp
 
 2 Das Personal der fachkundigen Organisationen und die Experten sind zur Wahrung
 
-des Amtsgeheimnisses im Sinne von Artikel 320 des Strafgesetzbuches15 verpflichtet.
+des Amtsgeheimnisses
+ches15 verpflichtet.
+
+im
+
+Sinne
+
+von
+
+Artikel
+
+320
+
+des
+
+Strafgesetzbu-
 
 5. Abschnitt: Pflichten des Exporteurs
 Art. 18
@@ -424,10 +439,8 @@ Art. 19
 Angabe der Bewilligungsnummer bei der Ausfuhr
 
 Wer Güter mit einer Bewilligung ausführt, hat auf dem Verzollungsantrag die Bewilligungsnummer anzugeben. Handelt es sich um eine Einzelbewilligung, so ist
-diese zusammen mit dem Abfertigungsantrag dem Abfertigungszollamt zur
-Löschung beziehungsweise dem Kontrollzollamt zur Begutachtung vorzulegen.
-Handelt es sich um eine Generalausfuhrbewilligung, so muss auf der Zolldeklaration
-die Nummer der Bewilligung (OGB Nr. bzw. AGB Nr.) angebracht werden:
+diese zusammen mit dem Abfertigungsantrag dem Abfertigungszollamt zur Löschung beziehungsweise dem Kontrollzollamt zur Begutachtung vorzulegen. Handelt es sich um eine Generalausfuhrbewilligung, so muss auf der Zolldeklaration die
+Nummer der Bewilligung (OGB Nr. bzw. AGB Nr.) angebracht werden:
 Art. 20
 
 Nachweis der bewilligungsfreien Ausfuhr
@@ -633,11 +646,11 @@ Diese Verordnung tritt am 1. Oktober 1997 in Kraft.
 
 10
 
-Güterkontrollverordnung
-
 946.202.1
 
-Anhang 1 25
+Güterkontrollverordnung
+
+Anhang 125
 
 Begriffsbestimmungen
 Hinweise auf die entsprechende(n) Kategorie(n) befinden sich am linken Seitenrand.
@@ -716,7 +729,7 @@ Anwenderzugängliche Programmierbarkeit
 (user-accessible programmability):
 die Möglichkeit für den Anwender, Programme einzufügen, zu ändern
 oder auszutauschen durch andere Massnahmen als durch
-a. eine physikalische Veränderung der Verdrahtung oder von Verbindu ngen oder
+a. eine physikalische Veränderung der Verdrahtung oder von Verbindungen oder
 b. das Setzen von Funktionsbedienelementen einschliesslich Parametereingaben.
 
 6
@@ -1199,8 +1212,9 @@ Genauigkeit (accuracy):
 
 6
 
-die maximale positive oder negative Abweichung eines angezeigten Wertes
-von einem anerkannten Richtmass oder dem wahren Wert. Sie wird gewöhnlich als Ungenauigkeit (Positionsunsicherheit, Messunsicherheit) gemessen.
+die maximale positive oder negative Abweichung eines angezeigten Wertes von einem anerkannten Richtmass oder dem wahren Wert. Sie wird
+gewöhnlich als Ungenauigkeit (Positionsunsicherheit, Messunsicherheit)
+gemessen.
 
 6
 
@@ -1219,9 +1233,8 @@ pro Zeiteinheit, die zwischen korrespondierenden Geräten in einem digitalen Üb
 Gesamtstromdichte (overall current density):
 die Gesamtzahl der Amperewindungen in der Spule (das ist die Summe der
 Windungen multipliziert mit dem maximalen Strom, der in jeder Windung
-fliesst), geteilt durch die gesamte Querschnittfläche der Spule
-(einschliesslich der supraleitenden Drähte, der metallischen Matrizen, in
-denen die supraleitenden Drähte eingebettet sind, des Ummantelungsmaterials, aller Kühlkanäle u. ä.).
+fliesst), geteilt durch die gesamte Querschnittfläche der Spule (einschliesslich der supraleitenden Drähte, der metallischen Matrizen, in denen die supraleitenden Drähte eingebettet sind, des Ummantelungsmaterials, aller
+Kühlkanäle u. ä.).
 
 5
 
@@ -1309,8 +1322,7 @@ c. Daten ausgeben.
 
 2
 
-Hydrostatisches Umformen mit direkter Druckbeaufschlagung (direct
-acting hydraulic pressing):
+Hydrostatisches Umformen mit direkter Druckbeaufschlagung (direct acting hydraulic pressing):
 ein Umformverfahren, bei dem ein flüssigkeitsgefülltes, elastisches Kissen
 in unmittelbarem Kontakt mit dem Werkstück steht.
 
@@ -1499,8 +1511,8 @@ Bestimmung der Höhe ist.
 
 Linearität (linearity):
 die maximale Abweichung der Ist-Kennlinie (Mittelwert der oberen und
-unteren Messwerte), in positiver oder negativer Richtung, von einer Geraden, die so gelegt ist, dass die grössten Abweichungen ausgeglichen und so
-klein wie möglich gehalten werden.
+unteren Messwerte), in positiver oder negativer Richtung, von einer Geraden, die so gelegt ist, dass die grössten Abweichungen ausgeglichen und
+so klein wie möglich gehalten werden.
 
 4
 
@@ -1513,10 +1525,7 @@ Anmerkung:
 Datengerät (data device):
 Geräte, die digitale Datenfolgen senden oder empfangen können.
 
-1, 7, 9,
-
-Luftfahrzeug (aircraft):
-
+1, 7, 9, Luftfahrzeug (aircraft):
 ML 8
 ML 9
 ML 10
@@ -1528,7 +1537,8 @@ zivile Luftfahrzeuge).
 
 Magnetfeldgradientenmesser (magnetic gradiometers):
 Geräte zur Messung des Gradienten eines Magnetfelds, die einen einzelnen
-Magnetfeldgradienten-Messwertaufnehmer sowie zugehörige Elektronikschaltungen enthalten und ein zum gemessenen Magnetfeldgradienten proportionales Ausgangssignal liefern (siehe auch intrinsische Magnetfeldgradientenmesser).
+Magnetfeldgradienten-Messwertaufnehmer sowie zugehörige Elektronikschaltungen enthalten und ein zum gemessenen Magnetfeldgradienten
+proportionales Ausgangssignal liefern (siehe auch intrinsische Magnetfeldgradientenmesser).
 
 6
 
@@ -1587,7 +1597,8 @@ Messunsicherheit (measurement uncertainty):
 die Kenngrösse, die angibt, in welchem Bereich um den angegebenen Wert
 der richtige Wert der Messgrösse mit einer statistischen Sicherheit von
 95% (Bezug: VDI/VDE 2617) (Bezug: ISO 10360-2) liegt. Sie umfasst die
-nicht korrigierten systematischen Abweichungen, die nicht korrigierte Umkehrspanne und die zufälligen Abweichungen.
+nicht korrigierten systematischen Abweichungen, die nicht korrigierte
+Umkehrspanne und die zufälligen Abweichungen.
 
 3
 
@@ -1756,10 +1767,8 @@ elektrische Signale.
 5
 
 Optische Verstärkung (optical amplification):
-eine Verstärkertechnik für die optische Kommunikation, die eine Verstärkung
-optischer Signale, die durch eine separate optische Quelle generiert werden,
-ohne Umwandlung in elektrische Signale erlaubt, z. B. durch Verwendung
-von optischen Halbleiterverstärkern, LWL-Luminiszenzverstärkern.
+eine Verstärkertechnik für die optische Kommunikation, die eine Verstärkung optischer Signale, die durch eine separate optische Quelle generiert
+werden, ohne Umwandlung in elektrische Signale erlaubt, z. B. durch Verwendung von optischen Halbleiterverstärkern, LWL-Luminiszenzverstärkern.
 
 4
 
@@ -1860,11 +1869,8 @@ h. ohne mechanischen Eingriff.
 Anmerkung:
 Diese Definition umfasst nicht folgende Geräte:
 1. ausschliesslich hand- oder fernsteuerbare Handhabungssysteme.
-2. Handhabungssysteme mit festem Ablauf (Bewegungsautomaten), die mechanisch
-festgelegte Bewegungen ausführen. Das Programm wird durch feste Anschläge
-wie Stifte oder Nocken mechanisch begrenzt. Der Bewegungsablauf und die
-Wahl der Bahnen oder Winkel können mechanisch, elektronisch oder elektrisch
-nicht geändert werden.
+2. Handhabungssysteme mit festem Ablauf (Bewegungsautomaten), die mechanisch festgelegte Bewegungen ausführen. Das Programm wird durch feste Anschläge wie Stifte oder Nocken mechanisch begrenzt. Der Bewegungsablauf und
+die Wahl der Bahnen oder Winkel können mechanisch, elektronisch oder elektrisch nicht geändert werden.
 3. mechanisch gesteuerte Handhabungssysteme mit veränderlichem Ablauf (Bewegungsautomaten), die mechanisch festgelegte Bewegungen ausführen. Das Programm wird durch feste, aber verstellbare Anschläge wie Stifte und Nocken mechanisch begrenzt. Der Bewegungsablauf und die Wahl der Bahnen oder Winkel
 sind innerhalb des festgelegten Programmablaufs veränderbar. Veränderungen
 oder Modifikationen des Programmablaufs (z. B. durch Wechsel von Stiften oder
@@ -1909,8 +1915,8 @@ bei Abkühlungsraten grösser als 1000 K/s.
 2
 
 Schwenkspindel (tilting spindle):
-eine Werkzeugspindel, welche die Winkelposition ihrer Spindel-Mittellinie
-zu jeder anderen Achse während des Bearbeitungsvorgangs verändert.
+eine Werkzeugspindel, welche die Winkelposition ihrer SpindelMittellinie zu jeder anderen Achse während des Bearbeitungsvorgangs
+verändert.
 
 1
 
@@ -1938,13 +1944,13 @@ Signaldatenverarbeitung (signal processing):
 die Verarbeitung von aussen kommender informationstragender Signale
 durch Algorithmen wie Zeitkompression, Filterung, Auszug, Auswahl,
 Korrelation, Konvolution oder Transformationen zwischen Bereichen (z.
-B. Fast-Fourier-Transformation oder Walsh-Transformation).
 
 Güterkontrollverordnung
 
-5
-
 946.202.1
+
+B. Fast-Fourier-Transformation oder Walsh-Transformation).
+5
 
 Signalisierung über zentralen Zeichengabekanal (common channel signalling):
 ein Signalisierungsverfahren zwischen Vermittlungen, bei dem über einen
@@ -1964,10 +1970,7 @@ Die Signallaufzeit des Grundgatters ist nicht mit der Eingangs-/Ausgangsverzöge
 
 Skalierungsfaktor (Kreisel oder Beschleunigungsmesser) (scale factor [gyro
 or accelerometer]):
-das Verhältnis zwischen einer Änderung der Ausgangsgrösse und der Änderung der zu messenden Grösse. Als Skalierungsfaktor wird im Allgemeinen die Steigung einer geraden Linie bezeichnet, die nach dem Verfahren
-der kleinsten Quadrate an die Ein- und Ausgangswerte angepasst werden
-kann, indem die Eingangsgrösse zyklisch über den Eingangsgrössenbereich
-verändert wird.
+das Verhältnis zwischen einer Änderung der Ausgangsgrösse und der Änderung der zu messenden Grösse. Als Skalierungsfaktor wird im Allgemeinen die Steigung einer geraden Linie bezeichnet, die nach dem Verfahren der kleinsten Quadrate an die Ein- und Ausgangswerte angepasst werden kann, indem die Eingangsgrösse zyklisch über den Eingangsgrössenbereich verändert wird.
 
 ASA
 
@@ -1986,12 +1989,11 @@ Befehlsregister eingeleitet wird.
 5
 
 Speicherprogrammierbar (stored programm controlled):
-eine Steuerung, die in einem elektronischen Speicher Befehle speichert, die
-ein Prozessor zur Ausführung von vorher festgelegten Funktionsabläufen
-verwenden kann.
+eine Steuerung, die in einem elektronischen Speicher Befehle speichert,
+die ein Prozessor zur Ausführung von vorher festgelegten Funktionsabläufen verwenden kann.
 Anmerkung:
-Ausrüstung kann unabhängig davon speicherprogrammierbar sein, ohne Rücksicht, ob
-sich der elektronische Speicher innerhalb oder ausserhalb der Ausrüstung befindet.
+Ausrüstung kann unabhängig davon speicherprogrammierbar sein, ohne Rücksicht,
+ob sich der elektronische Speicher innerhalb oder ausserhalb der Ausrüstung befindet.
 
 1
 
@@ -1999,15 +2001,15 @@ Spezifischer Modul (specific modulus):
 der Young’sche Modul gemessen in Pascal entsprechend N/m2, dividiert
 durch das spezifische Gewicht gemessen in N/m3, bei einer Temperatur
 von 296 K ± 2 K (23 °C ± 2 °C) und bei einer relativen Luftfeuchtigkeit
-von 50% ± 5%.
 
 31
 
 946.202.1
 
-1
-
 Aussenhandel
+
+von 50% ± 5%.
+1
 
 Spezifische Zugfestigkeit (specific tensile strength):
 Höchstfestigkeit gemessen in Pascal entsprechend N/m2, dividiert durch
@@ -2072,7 +2074,6 @@ Superplastisches Umformen (superplastic forming):
 2
 
 ein Warmumformverfahren für Metalle, deren im herkömmlichen Zugversuch bei Raumtemperatur ermittelte Bruchdehnung weniger als 20% beträgt; durch Wärmezufuhr werden Dehnungen erzielt, die mindestens das
-Zweifache des vorgenannten Wertes betragen.
 
 32
 
@@ -2080,6 +2081,7 @@ Güterkontrollverordnung
 
 946.202.1
 
+Zweifache des vorgenannten Wertes betragen.
 ML 18
 
 Supraleitend (superconductive)
@@ -2116,8 +2118,8 @@ handelt es sich um mit Flugplanpositionen kombinierte Radarzieldaten.
 4
 
 Systolischer Array-Rechner (systolic array computer):
-ein Rechner, bei dem Datenfluss und -modifikation durch den Benutzer auf
-der Ebene der Schaltkreistechnik dynamisch gesteuert werden können.
+ein Rechner, bei dem Datenfluss und -modifikation durch den Benutzer
+auf der Ebene der Schaltkreistechnik dynamisch gesteuert werden können.
 
 7
 
@@ -2150,14 +2152,14 @@ ML 7
 
 Tränengase (tear gases)
 Gase, die vorübergehende Reizungen oder Behinderungen hervorrufen, die
-innerhalb weniger Minuten nach Beendigung der Einwirkung verschwinden.
 33
 
 946.202.1
 
-6
-
 Aussenhandel
+
+innerhalb weniger Minuten nach Beendigung der Einwirkung verschwinden.
+6
 
 Transfer-Laser (transfer laser):
 ein Laser, bei dem das Laser-Material durch den Energietransfer erregt
@@ -2185,8 +2187,8 @@ ATM
 
 auf Technologie oder Software angewendet, bezieht sich ausschliesslich
 auf den Teil der Technologie oder Software, der besonders dafür verantwortlich ist, dass die erfassten Leistungsmerkmale, Charakteristiken oder
-Funktionen erreicht oder überschritten werden. Diese unverzichtbare Technologie oder Software kann auch für verschiedenartige Produkte einsetzbar
-sein.
+Funktionen erreicht oder überschritten werden. Diese unverzichtbare
+Technologie oder Software kann auch für verschiedenartige Produkte einsetzbar sein.
 
 1
 
@@ -2236,14 +2238,14 @@ Güterkontrollverordnung
 946.202.1
 
 Verstellbare Blattprofilgeometrie (variable geometry airfoils):
-Verwendung von Klappen oder Trimmblechen an der Blatthinterkante oder
-an der Blattvorderkante, angebauten Vorflügeln oder einer beweglichen
-Blattnase, deren Position während des Fluges gesteuert werden kann.
+Verwendung von Klappen oder Trimmblechen an der Blatthinterkante
+oder an der Blattvorderkante, angebauten Vorflügeln oder einer beweglichen Blattnase, deren Position während des Fluges gesteuert werden kann.
 
 7
 
 Vollautomatische Regelung eines Fluges (total control of flight):
-bedeutet eine automatisierte Regelung der Zustandsgrössen oder des Flugweges von Flugzeugen zur Erfüllung von Einsatzzielen, die auf Echtzeitänderungen von Daten bezüglich Zielen, Gefahren oder anderer Flugzeugen anspricht.
+bedeutet eine automatisierte Regelung der Zustandsgrössen oder des
+Flugweges von Flugzeugen zur Erfüllung von Einsatzzielen, die auf Echtzeitänderungen von Daten bezüglich Zielen, Gefahren oder anderer Flugzeugen anspricht.
 
 7
 9
@@ -2251,7 +2253,9 @@ bedeutet eine automatisierte Regelung der Zustandsgrössen oder des Flugweges vo
 Volldigitale Triebwerksregelung (FADEC) (full authority digital engine
 control):
 ein elektronisches Regelungssystem für Gasturbinentriebwerke oder
-Triebwerke mit kombiniertem Arbeitszyklus unter Verwendung eines Digitalrechners zur Steuerung der Variablen, die für die Regelung des Triebwerksschubes oder der Triebwerkswellenleistung über den gesamten Betriebsbereich des Triebwerkes vom Beginn der Kraftstoffzumessung bis
+Triebwerke mit kombiniertem Arbeitszyklus unter Verwendung eines Digitalrechners zur Steuerung der Variablen, die für die Regelung des
+Triebwerksschubes oder der Triebwerkswellenleistung über den gesamten
+Betriebsbereich des Triebwerkes vom Beginn der Kraftstoffzumessung bis
 zum Absperren des Kraftstoffes erforderlich sind.
 
 1
@@ -2275,9 +2279,9 @@ Höhen-Flugsystemen, die in Höhen von 100 km und mehr operieren, erfüllen.
 
 Winkelpositionsabweichung (angular position deviation):
 die maximale Differenz zwischen der angezeigten Winkelposition und der
-richtigen Winkelposition, die mit Hilfe eines genauen Messverfahrens nach
-Drehung der Werkstückaufnahme eines Drehtisches aus einer Anfangsposition ermittelt wird (Bezug: VDI/VDE 2617, Blatt 4/Teil 4 «Drehtische
-auf Koordinatenmaschinen»).
+richtigen Winkelposition, die mit Hilfe eines genauen Messverfahrens
+nach Drehung der Werkstückaufnahme eines Drehtisches aus einer Anfangsposition ermittelt wird (Bezug: VDI/VDE 2617, Blatt 4/Teil 4
+«Drehtische auf Koordinatenmaschinen»).
 
 ATA
 
@@ -2286,7 +2290,6 @@ Wissenschaftliche Grundlagenforschung (basic scientific research):
 ATM
 
 Experimentelle oder theoretische Arbeiten zur Erlangung von neuen Erkenntnissen über grundlegende Prinzipien von Phänomenen oder Tatsachen, die nicht in erster Linie auf ein spezifisches praktisches Ziel oder einen spezifischen praktischen Zweck gerichtet sind.
-
 35
 
 946.202.1
@@ -2306,8 +2309,7 @@ Zivile Luftfahrzeuge (civil aircraft):
 9
 ML 10
 
-sind solche Luftfahrzeuge, die mit genauer Bezeichnung in veröffentlichten
-Zulassungsverzeichnissen der zivilen Luftfahrtbehörde für den zivilen
+sind solche Luftfahrzeuge, die mit genauer Bezeichnung in veröffentlichten Zulassungsverzeichnissen der zivilen Luftfahrtbehörde für den zivilen
 Verkehr auf Inlands- und Auslandsrouten oder für rechtmässige zivile Privat- oder Geschäftsflüge registriert sind (siehe auch Luftfahrzeug).
 
 3
@@ -2325,7 +2327,7 @@ Güterkontrollverordnung
 
 946.202.1
 
-Anhang 2 26
+Anhang 226
 
 Liste der zivil und militärisch verwendbaren Güter
 Inhaltsverzeichnis
@@ -2376,8 +2378,7 @@ Allgemeine Technologie- und Software-Anmerkung (ATA/ASA)
 1
 
 Werkstoffe, Chemikalien, Mikroorganismen und Toxine
-Verbundwerkstoffe, Metalllegierungen, Schmiermittel, Prepregs, Preforms,
-Faserwickel-, Bandlege-, Prepregmaschinen usw.
+Verbundwerkstoffe, Metalllegierungen, Schmiermittel, Prepregs, Preforms, Faserwickel-, Bandlege-, Prepregmaschinen usw.
 
 2
 
@@ -2388,7 +2389,9 @@ heissisostatische Pressen, Beschichtungstechniken usw.
 3
 
 Allgemeine Elektronik
-Integrierte Schaltungen, Mikrowellenbauteile, Atomfrequenznormale, Ausrüstung für die Herstellung oder Prüfung von Halbleiterbauelementen usw.
+Integrierte Schaltungen, Mikrowellenbauteile, Atomfrequenznormale,
+Ausrüstung für die Herstellung oder Prüfung von Halbleiterbauelementen
+usw.
 
 4
 
@@ -2397,8 +2400,8 @@ Elektronen-, Hybrid-, Digtialrechner, optische Rechner, neuronale Rechner, systo
 
 26
 
-Fassung gemäss Ziff. I der V des EVD vom 31. Aug. 1999, in Kraft seit 1. Jan. 2000
-(AS 1999 3148).
+Fassung gemäss Ziff. I der V des EVD vom 31. Aug. 1999 (AS 1999 3148), Bereinigt
+durch Ziff. II der V vom 20. Dez. 2000, in Kraft seit 1. Febr. 2001 (AS 2001 316).
 
 37
 
@@ -2412,8 +2415,7 @@ Güterbezeichnung
 
 5/Teil 1 Telekommunikation
 Übertragungseinrichtungen (Funkgeräte usw.), speicherprogrammierbare
-Vermittlungseinrichtungen, Lichtwellenleiter, Vorformen aus Glas
-(Preforms) zur Herstellung von Lichtwellenleitern usw.
+Vermittlungseinrichtungen, Lichtwellenleiter, Vorformen aus Glas (Preforms) zur Herstellung von Lichtwellenleitern usw.
 5/Teil 2 Informationssicherheit
 Kryptotechnik
 6
@@ -2437,8 +2439,7 @@ Schaumstoff usw.
 9
 
 Antriebssysteme, Raumfahrzeuge
-Raketen und Raketenantriebssysteme, Ausrüstung zur Herstellung von
-Gasturbinentriebwerken usw.
+Raketen und Raketenantriebssysteme, Ausrüstung zur Herstellung von Gasturbinentriebwerken usw.
 
 1.0Allgemeine Technologie-Anmerkung (ATA)
 (gültig im Zusammenhang mit Abschnitt E der Kategorien 1–9)
@@ -2551,8 +2552,8 @@ Materialien oder
 b. mit einer Metall- oder Kohlenstoff-Matrix und hergestellt aus einem der folgenden Materialien:
 1. faser- oder fadenförmige Materialien aus Kohlenstoff
 mit allen folgenden Eigenschaften:
-a. spezifischer Modul grösser als 10,15 × 10 6 m und
-b. spezifische Zugfestigkeit grösser als 17,7 × 10 4 m
+a. spezifischer Modul grösser als 10,15 × 106 m und
+b. spezifische Zugfestigkeit grösser als 17,7 × 104 m
 oder
 2. Werkstoffe, die von Unternummer 1C010c erfasst
 werden.
@@ -2610,8 +2611,7 @@ Güterbezeichnung
 
 Erleichterungen
 
-a. Gasmasken, Filter und Ausrüstung zur Dekontamination,
-konstruiert oder modifiziert zur Abwehr von biologischen Agenzien oder radioaktiven Stoffen für den
+a. Gasmasken, Filter und Ausrüstung zur Dekontamination, konstruiert oder modifiziert zur Abwehr von biologischen Agenzien oder radioaktiven Stoffen für den
 Kriegsgebrauch oder chemischen Kampfstoffen und
 besonders konstruierte Bestandteile hierfür;
 b. Schutzanzüge, Handschuhe und Schuhe, besonders konstruiert oder modifiziert zur Abwehr von biologischen
@@ -2682,14 +2682,14 @@ Güterbezeichnung
 a. einem Innendurchmesser zwischen 75 mm und 400 mm
 und
 b. hergestellt aus beliebigen faser- oder fadenförmigen
-Materialien gemäss Unternummer 1C010a, 1C010b oder
-1C210a oder aus Prepreg-Materialien aus Kohlenstoff
-gemäss Unternummer 1C210c.
+Materialien gemäss Unternummer 1C010a, 1C010b
+oder 1C210a oder aus Prepreg-Materialien aus Kohlenstoff gemäss Unternummer 1C210c.
 1A225
 (N)
 
 Platinierte Katalysatoren, besonders konstruiert oder
-hergerichtet zur Förderung der Wasserstoffaustauschreaktion zwischen Wasserstoff und Wasser zur Tritiumrückgewinnung aus Schwerem Wasser oder zur
+hergerichtet zur Förderung der Wasserstoffaustauschreaktion zwischen Wasserstoff und Wasser zur
+Tritiumrückgewinnung aus Schwerem Wasser oder zur
 Schwerwasserproduktion.
 
 A.4 OGB
@@ -2716,8 +2716,7 @@ allen folgenden Eigenschaften, sowie besonders konstruierte Rahmen hierfür:
 A.4 OGB
 T: 1000
 
-a. mit einer Fläche grösser als 0,09 m2 auf der
-«aktivitätsfreien Seite»,
+a. mit einer Fläche grösser als 0,09 m2 auf der «aktivitätsfreien Seite»,
 b. einer Dichte grösser als 3 g/cm3 und
 c. einer Dicke grösser/gleich 100 mm.
 Technische Anmerkung:
@@ -2758,8 +2757,7 @@ Erleichterungen
 ders konstruiert für die Fertigung von VerbundwerkstoffStrukturen oder Laminaten aus faser- oder fadenförmigen Materialien;
 (W, M) b. Bandlegemaschinen oder Kabelplazierungsmaschinen,
 deren Bewegungen zum Positionieren und Legen von
-Bändern, Kabeln oder Bahnen in zwei oder mehr Achsen
-koordiniert und programmiert sind, besonders konstruiert zur Fertigung von Luftfahrzeugzellen und
+Bändern, Kabeln oder Bahnen in zwei oder mehr Achsen koordiniert und programmiert sind, besonders konstruiert zur Fertigung von Luftfahrzeugzellen und
 «Flugkörper»-Strukturen aus Verbundwerkstoffen;
 
 A.4 OGB
@@ -2894,8 +2892,8 @@ Erleichterungen
 c. Ausrüstung, konstruiert oder geändert für die Herstellung
 von faser- oder fadenförmigen Materialien, wie folgt:
 1. Ausrüstung für die Umwandlung von Polymerfasern
-(z. B. Polyacrylnitril, Rayon oder Polycarbosilan) einschliesslich besonderer Einrichtungen zum Strecken
-der Faser während der Wärmebehandlung,
+(z. B. Polyacrylnitril, Rayon oder Polycarbosilan)
+einschliesslich besonderer Einrichtungen zum Strekken der Faser während der Wärmebehandlung,
 2. Ausrüstung für die Beschichtung aus der Gasphase
 (VD) mit Elementen oder Verbindungen auf erhitzte
 fadenförmige Substrate,
@@ -2913,7 +2911,7 @@ A.4 OGB
 T: 1000
 
 Anmerkung:
-Von Unternummer 1B101d erfasste Ausrüstung schliesst Rollen, Streckeinrichtungen, Beschichtungs- und Schneideinric htungen sowie Stanzformen (clicker dies) ein.
+Von Unternummer 1B101d erfasste Ausrüstung schliesst Rollen, Streckeinrichtungen, Beschichtungs- und Schneideinrichtungen sowie Stanzformen (clicker dies) ein.
 
 1B115
 (M)
@@ -2968,13 +2966,13 @@ Güterbezeichnung
 
 a. Faserwickelmaschinen mit allen folgenden Eigenschaften:
 1. Bewegungen zum Positionieren, Wickeln und Aufrollen von Fäden in zwei oder mehr Achsen koordiniert und programmiert;
-2. besonders konstruiert für die Fertigung von Verbundwerkstoff-Strukturen oder Laminaten aus faser- oder
-fadenförmigen Materialien;
+2. besonders konstruiert für die Fertigung von Verbundwerkstoff-Strukturen oder Laminaten aus faseroder fadenförmigen Materialien;
 3. geeignet zum Wickeln zylindrischer Rotoren mit
 Durchmessern zwischen 75 mm und 400 mm und
 Längen grösser/gleich 600 mm;
 b. Steuereinrichtungen zum Koordinieren und Programmieren von Faserwickelmaschinen, die von Unternummer 1B201a erfasst werden;
-c. Präzisionsdorne für Faserwickelmaschinen, die von Unternummer 1B201a erfasst werden.
+c. Präzisionsdorne für Faserwickelmaschinen, die von
+Unternummer 1B201a erfasst werden.
 1B225
 (N)
 
@@ -2988,8 +2986,7 @@ T: 1000
 1B226
 (N)
 
-Separatoren zur elektromagnetischen Isotopentrennung,
-konstruiert für den Betrieb mit einer oder mehreren
+Separatoren zur elektromagnetischen Isotopentrennung, konstruiert für den Betrieb mit einer oder mehreren
 Ionenquellen, die einen Gesamtstrahlstrom von
 grösser/gleich 50 mA liefern können, oder die mit
 solchen Ionenquellen ausgestattet sind.
@@ -3023,7 +3020,6 @@ T: 1000
 a. konstruiert zum Einsatz bei Betriebstemperaturen kleiner/gleich 35 K (–238 °C),
 b. konstruiert zum Einsatz bei Betriebsdrücken von 0,5 bis
 5 MPa,
-c. hergestellt aus:
 
 46
 
@@ -3038,6 +3034,7 @@ Güterbezeichnung
 
 Erleichterungen
 
+c. hergestellt aus:
 1. rostfreien Stählen der Serie 300 mit niedrigem
 Schwefelgehalt und mit einer austenitischen Korngrössenzahl nach ASTM (oder einer gleichwertigen
 Norm) von 5 oder darüber oder
@@ -3058,7 +3055,7 @@ allen folgenden Eigenschaften:
 2. hergestellt aus kohlenstoffarmem Stahl mit einer
 austenitischen Korngrössenzahl nach ASTM (oder einer gleichwertigen Norm) von 5 oder darüber und
 3. Durchmesser grösser/gleich 1,8 m,
-b. «Interne Kontraktoren» für Wasser-SchwefelwasserstoffAustauschkolonnen erfasst in Unternummer 1B229a.
+b. «Interne Kontraktoren» für WasserSchwefelwasserstoff-Austauschkolonnen erfasst in Unternummer 1B229a.
 Technische Anmerkung:
 «Interne Kontraktoren» der Kolonnen sind segmentierte Böden
 mit einem effektiven Verbunddurchmesser grösser/gleich
@@ -3069,8 +3066,7 @@ Ventilböden, Glockenböden oder Turbogridböden handeln.
 1B230
 (N)
 
-Umwälzpumpen für Kaliumamid-Katalysatoren
-(Kontaktmittel) in verdünnter oder konzentrierter
+Umwälzpumpen für Kaliumamid-Katalysatoren (Kontaktmittel) in verdünnter oder konzentrierter
 Lösung in flüssigem Ammoniak (KNH2/NH3) mit allen
 folgenden Eigenschaften:
 
@@ -3084,14 +3080,6 @@ c. mit einer der folgenden Eigenschaften:
 1 Prozent bei einem Arbeitsdruck von 1,5 bis 60 MPa
 oder
 2. für verdünnte Kaliumamidlösungen kleiner als 1 Prozent bei einem Arbeitsdruck von 20 bis 60 MPa.
-1B231
-(N)
-
-Tritium-Anlagen oder -Einrichtungen und Ausrüstung
-hierfür wie folgt:
-
-A.4 OGB
-T: 1000
 
 47
 
@@ -3102,12 +3090,20 @@ Aussenhandel
 Listen-Nr.
 (Regime)
 
-Erleichterungen
-
 Güterbezeichnung
 
-a. Anlagen oder Einrichtungen für die Herstellung, Rückgewinnung, Extraktion, Konzentration oder Handhabung
-von Tritium,
+Erleichterungen
+
+1B231
+(N)
+
+Tritium-Anlagen oder -Einrichtungen und Ausrüstung
+hierfür wie folgt:
+
+A.4 OGB
+T: 1000
+
+a. Anlagen oder Einrichtungen für die Herstellung, Rückgewinnung, Extraktion, Konzentration oder Handhabung von Tritium,
 b. Ausrüstung für Tritium-Anlagen oder -Einrichtungen
 wie folgt:
 1. Wasserstoff- oder Helium-Kälteaggregate, die auf
@@ -3129,8 +3125,10 @@ grösser/gleich 1000 kg/h.
 (N)
 
 Anlagen oder Einrichtungen für die LithiumIsotopentrennung und Ausrüstung hierfür, wie folgt:
-a. Anlagen oder Einrichtungen für die Trennung von Lithiumisotopen;
-b. Ausrüstung für die Trennung von Lithiumisotopen wie folgt:
+a. Anlagen oder Einrichtungen für die Trennung von
+Lithiumisotopen;
+b. Ausrüstung für die Trennung von Lithiumisotopen wie
+folgt:
 1. Flüssig-flüssig-Füllkörper-Extraktions-Kolonnen, besonders konstruiert für Lithiumamalgame,
 2. Quecksilber- und/oder Lithium-Amalgampumpen,
 3. Lithiumamalgam-Elektrolysezellen,
@@ -3148,9 +3146,7 @@ Rohformen:
 Anoden, Kugeln, Barren (einschliesslich Kerbbarren und Drahtbarren), Knüppel, Blöcke, Walzplatten, Briketts, Klumpen, Kathoden, Kristalle, Würfel, Kokillen, Körner, Granalien, Brammen,
 Kügelchen, Masseln, Pulver, Ronden, Schrot, Platten, Rohlinge,
 Schwamm, Stangen.
-Halbzeugformen (auch überzogen, plattiert, gebohrt oder gestanzt):
-a. Geformte oder bearbeitete Materialien, hergestellt durch Walzen, Ziehen, Strangpressen, Schmieden, Schlagstrangpressen,
-Pressen, Granulieren, Pulverisieren und Mahlen, wie folgt:
+Halbzeugformen (auch überzogen, plattiert, gebohrt oder ge-
 
 48
 
@@ -3168,14 +3164,16 @@ Güterbezeichnung
 
 Erleichterungen
 
+stanzt):
+a. Geformte oder bearbeitete Materialien, hergestellt durch Walzen, Ziehen, Strangpressen, Schmieden, Schlagstrangpressen,
+Pressen, Granulieren, Pulverisieren und Mahlen, wie folgt:
 Winkel, U-Profile, Ronden, Scheiben, Staub, Schuppen, Folien
 und Blattmetall, Schmiedestücke, Platten, Pulver, Press- und
 Stanzstücke, Bänder, Ringe, Stäbe (einschliesslich nicht umhüllter Schweissstäbe, Drahtstangen und Walzdraht), Profile
 aller Art, Formstücke, Bleche, Streifen, Rohre und Röhren
 (einschliesslich solcher mit runden, quadratischen oder sonstigen Querschnitten), gezogener oder stranggepresster Draht.
 b. Gussmaterialien, hergestellt durch Giessen in Sand, Kokillen,
-Formen aus Metall, Gips oder anderen Materialien, einschliesslich Druckguss, Sintererzeugnissen und pulvermetallurgischen
-Erzeugnissen.
+Formen aus Metall, Gips oder anderen Materialien, einschliesslich Druckguss, Sintererzeugnissen und pulvermetallurgischen Erzeugnissen.
 Der Kontrollzweck darf nicht unterlaufen werden durch die Ausfuhr von nicht gelisteten angeblich fertigen Formen, die in Wirklichkeit aber Roh- oder Halbzeugformen darstellen.
 
 1C001 Werkstoffe, besonders entwickelt zum Gebrauch als
@@ -3189,7 +3187,7 @@ Anmerkung:
 Siehe auch Nummer 1C101.
 
 a. Werkstoffe für die Absorption von Frequenzen grösser
-als 2 × 108 Hz und kleiner als 3 × 10 12 Hz;
+als 2 × 108 Hz und kleiner als 3 × 1012 Hz;
 Anmerkung:
 Unternummer 1C001a erfasst nicht:
 a. Absorptionsmittel (absorber) aus haarförmigen natürlichen
@@ -3211,9 +3209,6 @@ grösser als 800 K (527 °C) zu widerstehen,
 Technische Anmerkung:
 Probekörper für Absorptionstests gemäss Anmerkung 1c1
 zu Unternummer 1C001a sollten ein Quadrat der Seitenlänge von mindestens 5 Wellenlängen (der Mittenfrequenz) bilden und in das Fernfeld des abstrahlenden Teils
-gegeben werden.
-2. Zugfestigkeit kleiner als 7 × 106 N/m2 und
-3. Druckfestigkeit kleiner als 14 × 10 6 N/m2,
 
 49
 
@@ -3228,6 +3223,9 @@ Erleichterungen
 
 Güterbezeichnung
 
+gegeben werden.
+2. Zugfestigkeit kleiner als 7 × 106 N/m2 und
+3. Druckfestigkeit kleiner als 14 × 106 N/m2,
 d. ebene Absorptionsmittel aus gesintertem Ferrit mit allen folgenden Eigenschaften:
 1. spezifische Dichte grösser als 4,4, und
 2. maximale Betriebstemperatur 548 K (275 °C).
@@ -3236,7 +3234,7 @@ Für Absorptionszwecke benutzte magnetische Stoffe, die in
 Farben enthalten sind, bleiben von Unternummer 1C001a erfasst.
 
 b. Werkstoffe für die Absorption von Frequenzen grösser
-als 1,5 × 10 14 Hz und kleiner als 3,7 × 10 14 Hz und nicht
+als 1,5 × 1014 Hz und kleiner als 3,7 × 1014 Hz und nicht
 transparent für sichtbares Licht;
 c. eigenleitfähige polymere Werkstoffe mit einer elektrischen Volumenleitfähigkeit grösser als 10 000 S/m
 (Siemens pro m) oder einem Schicht-/Oberflächenwiderstand kleiner als 100 Ohm/Flächenquadrat, auf der
@@ -3271,7 +3269,6 @@ a. Nickelaluminide mit einem Gehalt grösser/gleich
 15 Gew.-% und kleiner/gleich 38 Gew.-% Aluminium und mindestens einem zusätzlichen Legierungselement,
 b. Titanaluminide mit einem Gehalt grösser/gleich 10
 Gew.-% Aluminium und mindestens einem zusätzlichen Legierungselement,
-2. aus von Unternummer 1C002b erfasstem Metalllegierungspulver oder feinen Materialpartikeln wie folgt:
 
 A.4 frei
 T:1000
@@ -3292,24 +3289,25 @@ Listen-Nr.
 
 Güterbezeichnung
 
+2. aus von Unternummer 1C002b erfasstem Metalllegierungspulver oder feinen Materialpartikeln wie folgt:
 a. Nickellegierungen mit:
 1. einem Zeitstandskennwert grösser/gleich 10 000
-Stunden bei 923 K (650 °C) und bei einer Belas tung von 676 MPa oder
+Stunden bei 923 K (650 °C) und bei einer Belastung von 676 MPa oder
 2. einer Ermüdung bei niedriger Lastspielzahl von
-10 000 Zyklen oder mehr bei 823 K (550 °C) mit
-einer maximalen Belastung von 1095 MPa,
+10 000 Zyklen oder mehr bei 823 K (550 °C)
+mit einer maximalen Belastung von 1095 MPa,
 b. Nioblegierungen mit:
 1. einem Zeitstandskennwert grösser/gleich 10 000
 Stunden bei 1073 K (800 °C) und bei einer Belastung von 400 MPa oder
 2. einer Ermüdung bei niedriger Lastspielzahl von
-10 000 Zyklen oder mehr bei 973 K (700 °C) mit
-einer maximalen Belastung von 700 MPa,
+10 000 Zyklen oder mehr bei 973 K (700 °C)
+mit einer maximalen Belastung von 700 MPa,
 c. Titanlegierungen mit:
 1. einem Zeitstandskennwert grösser/gleich 10 000
 Stunden bei 723 K (450 °C) und bei einer Belastung von 200 MPa oder
 2. einer Ermüdung bei niedriger Lastspielzahl von
-10 000 Zyklen oder mehr bei 723 K (450 °C) mit
-einer maximalen Belastung von 400 MPa,
+10 000 Zyklen oder mehr bei 723 K (450 °C)
+mit einer maximalen Belastung von 400 MPa,
 d. Aluminiumlegierungen mit einer Zugfestigkeit:
 1. grösser/gleich 240 MPa bei 473 K (200 °C) oder
 2. grösser/gleich 415 MPa bei 298 K (25 °C),
@@ -3343,20 +3341,15 @@ Metalls enthalten als von jedem anderen Element.
 2. Der Zeitstandskennwert wird gemäss ASTM-Standard E-139
 oder vergleichbaren nationalen Verfahren ermittelt.
 3. Die Ermüdung bei geringer Lastspielzahl wird gemäss ASTMStandard E-606 «Recommended Practice for ConstantAmplitude Low-Cycle Fatigue Testing» oder vergleichbaren
-nationalen Verfahren ermittelt. Die Prüfung sollte axial erfolgen
-mit einem durchschnittlichen Spannungsverhältnis gleich 1 und
-einem Formfaktor Kt gleich 1. Das durchschnittliche Spannungsverhältnis wird als (maximale Beanspruchung – minimale
-Beanspruchung)/maximale Beanspruchung definiert.
+nationalen Verfahren ermittelt. Die Prüfung sollte axial erfolgen mit einem durchschnittlichen Spannungsverhältnis gleich 1
+und einem Formfaktor Kt gleich 1. Das durchschnittliche
+Spannungsverhältnis wird als (maximale Beanspruchung – minimale Beanspruchung)/maximale Beanspruchung definiert.
 
 (W)
 
 b. Metalllegierungspulver oder feine Materialpartikel für
-die Herstellung der von Unternummer 1C002a erfassten
-Materialien wie folgt:
 
 A.4 frei
-T: 1000
-
 51
 
 946.202.1
@@ -3370,7 +3363,12 @@ Erleichterungen
 
 Güterbezeichnung
 
+die Herstellung der von Unternummer 1C002a erfassten
+Materialien wie folgt:
 1. hergestellt aus einem der folgenden Legierungs-Systeme:
+
+T: 1000
+
 Technische Anmerkung:
 X in den folgenden Formeln entspricht einem Legierungselement oder mehreren Legierungselementen.
 
@@ -3379,8 +3377,7 @@ Turbinenmotorteile oder Bauteile eignen, die auf
 109 Legierungspartikel weniger als 3 (während des
 Herstellprozesses eingeführte) nichtmetallische
 Partikel enthalten, die grösser als 100 µm sind,
-b. Nioblegierungen (Nb-Al-X oder Nb-X-Al, Nb-Si-X
-oder Nb-X-Si, Nb-Ti-X oder Nb-X-Ti),
+b. Nioblegierungen (Nb-Al-X oder Nb-X-Al, Nb-SiX oder Nb-X-Si, Nb-Ti-X oder Nb-X-Ti),
 c. Titanlegierungen (Ti-Al-X oder Ti-X-Al),
 d. Aluminiumlegierungen (Al-Mg-X oder Al-X-Mg,
 Al-Zn-X oder Al-X-Zn, Al-Fe-X oder Al-X-Fe)
@@ -3418,13 +3415,10 @@ T: 1000
 a. Anfangsrelativpermeabilität (initial relative permeability)
 grösser/gleich 120 000 und Dicke kleiner/gleich 0,05 mm,
 Technische Anmerkung:
-Die Messung der Anfangspermeabilität muss an den vorstehend
-spezifizierten Materialien vorgenommen werden, die vollständig geglüht sind.
+Die Messung der Anfangspermeabilität muss an den vorstehend spezifizierten Materialien vorgenommen werden, die vollständig geglüht sind.
 
 b. magnetostriktive Legierungen mit einer der folgenden
 Eigenschaften:
-1. Sättigungsmagnetostriktion grösser als 5 × 10 -4 oder
-
 52
 
 Güterkontrollverordnung
@@ -3438,8 +3432,9 @@ Güterbezeichnung
 
 Erleichterungen
 
-2. magnetomechanischer Kopplungsfaktor (k) grösser als
-0,8 oder
+1. Sättigungsmagnetostriktion grösser als 5 × 10-4 oder
+2. magnetomechanischer Kopplungsfaktor (k) grösser
+als 0,8 oder
 c. Streifen aus amorphen oder nanokristallinen Legierungen mit allen folgenden Eigenschaften:
 1. Legierungen, die mindestens 75 Gew.-% Eisen, Kobalt oder Nickel enthalten,
 2. eine magnetische Sättigungsinduktion (Bs)
@@ -3482,14 +3477,13 @@ conductors), die ein Niob-Titan-Filament oder mehrere
 Niob-Titan-Filamente enthalten:
 1. eingebettet in eine andere Matrix als eine Matrix aus
 Kupfer oder Kupferbasislegierungen oder
-2. mit einem Flächenquerschnitt kleiner als 0,28 × 10 –4
+2. mit einem Flächenquerschnitt kleiner als 0,28 × 10–4
 mm2 (d. h. 6 µm Durchmesser bei kreisrunden Filamenten);
 b. supraleitende Doppelleiter (composite conductors), die
 aus einem anderen supraleitenden Filament oder mehreren anderen supraleitenden Filamenten bestehen als aus
 Niob-Titan, mit allen folgenden Eigenschaften:
 1. kritische Temperatur bei einer magnetischen Induktion von Null grösser als 9,85 K (–263,31 °C) und
 kleiner als 24 K (–249,16 °C),
-
 53
 
 946.202.1
@@ -3503,7 +3497,7 @@ Erleichterungen
 
 Güterbezeichnung
 
-2. Flächenquerschnitt kleiner als 0,28 × 10 –4 mm2 und
+2. Flächenquerschnitt kleiner als 0,28 × 10–4 mm2 und
 3. die Filamente verbleiben im supraleitenden Zustand
 bei einer Temperatur von 4,2 K (–268,96 °C), wenn
 sie einem magnetischen Feld ausgesetzt werden, das
@@ -3522,8 +3516,8 @@ c. Viskositätsindex grösser/gleich 75 und
 d. Wärmebeständigkeit bei 616 K (343 °C) oder
 Anmerkung:
 Sila-Kohlenwasserstofföle im Sinne von Unternummer
-1C006a1 enthalten ausschliesslich Silizium, Wasserstoff und
-Kohlenstoff.
+1C006a1 enthalten ausschliesslich Silizium, Wasserstoff
+und Kohlenstoff.
 
 2. Fluorchlorkohlenstoffe mit allen folgenden Eigenschaften:
 a. kein Flammpunkt,
@@ -3543,8 +3537,7 @@ Mischungen, die mehr als zwei Ether- oder ThioetherFunktionen enthalten, oder Mi
 2. fluorierte flüssige Silikone mit einer kinematischen
 Viskosität kleiner als 5000 mm2/s (5000 Centistokes),
 gemessen bei 298 K (25 °C);
-c. Dämpfungs- oder Flotationsflüssigkeiten, die zu mindestens 85% aus einer oder mehreren der folgenden Verbindungen oder einem oder mehreren der folgenden
-Stoffe bestehen, eine Reinheit grösser als 99,8% aufwei-
+c. Dämpfungs- oder Flotationsflüssigkeiten, die zu mindestens 85% aus einer oder mehreren der folgenden Ver-
 
 54
 
@@ -3562,7 +3555,8 @@ Güterbezeichnung
 
 Erleichterungen
 
-sen und weniger als 25 Partikel grösser/gleich 200 µm
+bindungen oder einem oder mehreren der folgenden
+Stoffe bestehen, eine Reinheit grösser als 99,8% aufweisen und weniger als 25 Partikel grösser/gleich 200 µm
 pro 100 ml enthalten:
 1. Dibromtetrafluorethan,
 2. Polychlortrifluorethylen (nur öl- oder wachsartige
@@ -3590,14 +3584,11 @@ d. die Wärmebeständigkeit gemäss ASTM-Standard D-2160 (-85)
 oder nach folgendem Prüfverfahren oder vergleichbaren nationalen Verfahren ermittelt: 20 ml der zu prüfenden Flüssigkeit
 werden in ein 46 ml fassendes Gefäss aus rostfreiem USNormstahl 317 eingefüllt, das je eine Kugel mit einem Nenndurchmesser von 12,5 mm (0,5 Zoll) aus den US-Normstählen
 M10 (Werkzeugstahl) und SEA 52.100 (Chromstahl) sowie aus
-Schiffsbronze (60% Kupfer, 39% Zink und 0,75% Zinn) enthält. Das Gefäss wird mit Stickstoff gespült und bei atmosphärischem Druck dicht verschlossen. Danach wird die Temperatur
-auf 644 ± 6 K (371 ± 6 °C) erhöht und 6 Stunden lang konstant
-gehalten. Die Probe gilt als wärmebeständig, wenn nach dem
-oben beschriebenen Verfahren alle folgenden Bedingungen erfüllt sind:
+Schiffsbronze (60% Kupfer, 39% Zink und 0,75% Zinn) enthält. Das Gefäss wird mit Stickstoff gespült und bei atmosphärischem Druck dicht verschlossen. Danach wird die Temperatur auf 644 ± 6 K (371 ± 6 °C) erhöht und 6 Stunden lang konstant gehalten. Die Probe gilt als wärmebeständig, wenn nach
+dem oben beschriebenen Verfahren alle folgenden Bedingungen erfüllt sind:
 1. Gewichtsverlust jeder Kugel kleiner als 10 mg/mm2 der Kugeloberfläche,
 2. Änderung der Viskosität gegenüber der bei 311 K (38 °C)
 ermittelten Anfangsviskosität kleiner als 25% und
-3. Gesamtsäure- oder -basenzahl kleiner als 0,40,
 
 55
 
@@ -3612,6 +3603,7 @@ Erleichterungen
 
 Güterbezeichnung
 
+3. Gesamtsäure- oder -basenzahl kleiner als 0,40,
 e. die autogene Zündtemperatur nach der im ASTM-Standard E659 beschriebenen Methode oder vergleichbaren nationalen
 Verfahren ermittelt.
 
@@ -3624,8 +3616,8 @@ a. Ausgangsmaterialien aus einfachen oder komplexen Boriden des Elements Titan, 
 weniger als 5000 ppm beträgt, die durchschnittliche
 Partikelgrösse kleiner/gleich 5 µm misst und nicht mehr
 als 10% der Partikel grösser als 10 µm sind;
-b. keramische Nicht-Verbundwerkstoffe in Roh- oder Halbzeugformen aus Boriden des Elements Titan mit einer
-Dichte grösser/gleich 98% der theoretischen Dichte;
+b. keramische Nicht-Verbundwerkstoffe in Roh- oder
+Halbzeugformen aus Boriden des Elements Titan mit einer Dichte grösser/gleich 98% der theoretischen Dichte;
 Anmerkung:
 Unternummer 1C007b erfasst nicht Schleifmittel.
 
@@ -3636,7 +3628,7 @@ aus einem der folgenden Systeme:
 3. Si-Al-O-N oder
 4. Si-O-N,
 mit einer spezifischen Zugfestigkeit grösser als
-12,7 × 10 3 m;
+12,7 × 103 m;
 d. Keramik-Keramik-Verbundwerkstoffe mit einer kontinuierlichen metallischen Phase oder ohne diese, die fein
 dispergierte Partikel oder Phasen beliebiger Faser- oder
 Whiskermaterialien enthalten, wobei Carbide oder Nitride von Silizium, Zirkon oder Bor die Matrix bilden;
@@ -3645,7 +3637,6 @@ e. Vormaterialien (d. h. spezielle polymere oder metallorganische Verbindungen) 
 1. Polydiorganosilane (zur Herstellung von Siliziumcarbid),
 2. Polysilazane (zur Herstellung von Siliziumnitrid),
 3. Polycarbosilazane (zur Herstellung von Keramikprodukten, die Silizium, Kohlenstoff und Stickstoff enthalten);
-
 56
 
 A.4 OGB
@@ -3666,10 +3657,10 @@ f. Keramik-Keramik-Verbundwerkstoffe mit einer Oxidoder Glas-matrix und verstär
 1. Al2O3 oder
 2. Si-C-N.
 Anmerkung:
-Unternummer 1C007f erfasst nicht Verbundwerkstoffe, die Fasern dieser Systeme mit einer Zugfestigkeit kleiner als 700 MPa
-bei 1273 K (1000 °C) oder einer Dauerstandzugfestigkeit grösser als 1% Kriechdehnung bei einer Belastung von 100 MPa
-bei 1273 K (1000 °C) über eine Zeitdauer von 100 Stunden
-enthalten.
+Unternummer 1C007f erfasst nicht Verbundwerkstoffe, die Fasern dieser Systeme mit einer Zugfestigkeit kleiner als 700
+MPa bei 1273 K (1000 °C) oder einer Dauerstandzugfestigkeit
+grösser als 1% Kriechdehnung bei einer Belastung von 100
+MPa bei 1273 K (1000 °C) über eine Zeitdauer von 100 Stunden enthalten.
 
 1C008
 (W)
@@ -3747,9 +3738,10 @@ Matrix, Metall-Matrix oder Kohlenstoff-Matrix verwendet werden können, wie folg
 Anmerkung:
 Siehe auch Nummer 1C210.
 
-(W, N) a. organische faser- oder fadenförmige Materialien mit allen folgenden Eigenschaften:
-1. spezifischer Modul grösser als 12,7 × 10 6 m und
-2. spezifische Zugfestigkeit grösser als 23,5 × 10 4 m;
+(W, N) a. organische faser- oder fadenförmige Materialien mit
+allen folgenden Eigenschaften:
+1. spezifischer Modul grösser als 12,7 × 106 m und
+2. spezifische Zugfestigkeit grösser als 23,5 × 104 m;
 
 A.4 OGB
 T: 1000
@@ -3759,8 +3751,8 @@ Unternummer 1C010a erfasst nicht Polyethylen.
 
 (W, N) b. faser- oder fadenförmige Kohlenstoffmaterialien mit
 allen folgenden Eigenschaften:
-1. spezifischer Modul grösser als 12,7 × 10 6 m und
-2. spezifische Zugfestigkeit grösser als 23,5 × 10 4 m;
+1. spezifischer Modul grösser als 12,7 × 106 m und
+2. spezifische Zugfestigkeit grösser als 23,5 × 104 m;
 Technische Anmerkung:
 Die Eigenschaften der in Unternummer 1C010b beschriebenen
 Materialien sollten gemäss den von der SACMA empfohlenen
@@ -3793,7 +3785,7 @@ Erleichterungen
 
 c. anorganische faser- oder fadenförmige Materialien mit
 allen folgenden Eigenschaften:
-1. spezifischer Modul grösser als 2,54 × 10 6 m und
+1. spezifischer Modul grösser als 2,54 × 106 m und
 2. Schmelz-, Zersetzungs- oder Sublimationspunkt grösser als 1922 K (1649 °C) in einer inerten Umgebung;
 
 A.4 OGB
@@ -3818,12 +3810,10 @@ oder
 b. von Unternummer 1C008b bis 1C008f erfasste
 Materialien oder
 2. bestehend aus den von Unternummer 1C010d1a oder
-1C010d1b erfassten Stoffen, auch vermischt
-(commingled) mit anderen von Unternummer
-1C010a, 1C010b oder 1C010c erfassten Fasern;
+1C010d1b erfassten Stoffen, auch vermischt (commingled) mit anderen von Unternummer 1C010a,
+1C010b oder 1C010c erfassten Fasern;
 
-e. harzimprägnierte oder pechimprägnierte Fasern
-(Prepregs), metall- oder kohlenstoffbeschichtete Fasern
+e. harzimprägnierte oder pechimprägnierte Fasern (Prepregs), metall- oder kohlenstoffbeschichtete Fasern
 (Preforms) oder Kohlenstofffaser-Preforms wie folgt:
 (W, N)
 1. hergestellt aus von Unternummer 1C010a, 1C010b
@@ -3833,8 +3823,8 @@ Materialien,
 2. hergestellt aus faser- oder fadenförmigen Materialien
 aus organischen Stoffen oder Kohlenstoff mit allen
 folgenden Eigenschaften:
-a. spezifische Zugfestigkeit grösser als 17,7 × 10 4 m,
-b. spezifischer Modul grösser als 10,15 × 10 6 m,
+a. spezifische Zugfestigkeit grösser als 17,7 × 104 m,
+b. spezifischer Modul grösser als 10,15 × 106 m,
 c. nicht erfasst von Unternummer 1C010a oder
 1C010b und
 d. mit einer Glasübergangstemperatur (Tg) grösser als
@@ -3886,10 +3876,8 @@ T: 1000
 
 Siehe auch Anhang 3 und Nummer 1C111.
 
-a. Metalle mit Partikelgrössen kleiner als 60 µm
-(kugelförmig, staubförmig, kugelähnlich, flockenförmig
-oder gemahlen), die mindestens zu 99% aus Zirkonium,
-Magnesium oder Legierungen dieser Metalle bestehen;
+a. Metalle mit Partikelgrössen kleiner als 60 µm (kugelförmig, staubförmig, kugelähnlich, flockenförmig oder
+gemahlen), die mindestens zu 99% aus Zirkonium, Magnesium oder Legierungen dieser Metalle bestehen;
 Anmerkung:
 Die in Unternummer 1C011a aufgeführten Metalle und Legierungen werden auch dann erfasst, wenn sie in Aluminium, Magnesium, Zirkonium oder Beryllium eingekapselt sind.
 
@@ -3905,7 +3893,7 @@ c. Guanidinnitrat.
 (W)
 
 Materialien für nukleare Wärmequellen wie folgt:
-a. Plutonium in jeder Form, dessen Isotopenanteil an Pl utonium-238 grösser als 50 Gew.-% ist;
+a. Plutonium in jeder Form, dessen Isotopenanteil an Plutonium-238 grösser als 50 Gew.-% ist;
 Anmerkung:
 Unternummer 1C012a erfasst nicht:
 1. Lieferungen mit einem Gehalt an Plutonium von kleiner/gleich 1 Gramm,
@@ -3936,8 +3924,7 @@ Unternummer 1C012b erfasst nicht Lieferungen mit einem Gehalt an Neptunium-237 k
 1C101
 (M)
 
-Andere als die von Nummer 1C001 erfassten Werkstoffe
-und Geräte zur Verminderung von Messgrössen wie
+Andere als die von Nummer 1C001 erfassten Werkstoffe und Geräte zur Verminderung von Messgrössen wie
 Radarreflexion, UV-/IR- Rückstrahlung und Schallsignatur, geeignet für Flugkörper und FlugkörperSubsysteme.
 
 A.4 OGB
@@ -4019,12 +4006,9 @@ c. andere Additive und Agenzien wie folgt:
 Anmerkung:
 Treibstoffe und chemische Treibstoffzusätze, die nicht von Nummer 1C111 erfasst werden: Siehe Anhang 3, Nummer ML 8.
 
-1C116 Martensitaushärtender Stahl (maraging steel) (im All(M, N) gemeinen mit hohem Nickel- und sehr geringem Kohlenstoffgehalt sowie gekennzeichnet durch die Verwendung
-von Substitutionselementen zur Ausscheidungshärtung)
-mit einer erreichbaren Zugfestigkeit grösser/gleich 1500
-MPa, gemessen bei 293 K (20 °C), in Form von Blechen,
-Platten oder Rohren mit einer Wand-/Plattenstärke
-kleiner/gleich 5 mm.
+1C116 Martensitaushärtender Stahl (maraging steel) (im All(M, N) gemeinen mit hohem Nickel- und sehr geringem Kohlenstoffgehalt sowie gekennzeichnet durch die Verwendung von Substitutionselementen zur Ausscheidungshärtung) mit einer erreichbaren Zugfestigkeit grösser/gleich 1500 MPa, gemessen bei 293 K (20 °C), in
+Form von Blechen, Platten oder Rohren mit einer
+Wand-/Plattenstärke kleiner/gleich 5 mm.
 
 A.4 OGB
 T: 1000
@@ -4036,9 +4020,11 @@ Siehe auch Nummer 1C216.
 (M)
 
 Wolfram, Molybdän und Legierungen dieser Metalle in
-Form einheitlich kugelförmiger oder staubförmiger Partikel mit einer Partikelgrösse kleiner/gleich 500 µm und
-einer Reinheit von mindestens 97 Gew.-%, bestimmt für
-die Herstellung von Raketenmotorteilen, d. h. Hitzeschilden, Düsensubstraten, Düsenhälsen und Steuerflächen zur Schubvektorsteuerung.
+Form einheitlich kugelförmiger oder staubförmiger
+Partikel mit einer Partikelgrösse kleiner/gleich 500 µm
+und einer Reinheit von mindestens 97 Gew.-%, bestimmt für die Herstellung von Raketenmotorteilen,
+d. h. Hitzeschilden, Düsensubstraten, Düsenhälsen und
+Steuerflächen zur Schubvektorsteuerung.
 
 A.4 OGB
 T: 1000
@@ -4068,13 +4054,11 @@ Erleichterungen
 a. Aluminiumlegierungen mit allen folgenden Eigenschaften:
 1. erreichbare Zugfestigkeit grösser/gleich 460 Mpa bei
 293 K (20 °C) und
-2. als Rohre oder massive zylindrische Formen
-(einschliesslich Schmiedestücken) mit einem Aussendurchmesser grösser als 75 mm;
+2. als Rohre oder massive zylindrische Formen (einschliesslich Schmiedestücken) mit einem Aussendurchmesser grösser als 75 mm;
 b. Titanlegierungen mit allen folgenden Eigenschaften:
 1. erreichbare Zugfestigkeit grösser/gleich 900 Mpa bei
 293 K (20 °C) und
-2. als Rohre oder massive zylindrische Formen
-(einschliesslich Schmiedestücken) mit einem Aussendurchmesser grösser als 75 mm.
+2. als Rohre oder massive zylindrische Formen (einschliesslich Schmiedestücken) mit einem Aussendurchmesser grösser als 75 mm.
 Technische Anmerkung:
 Nummer 1C202 erfasst Legierungen vor und nach einer Wärmebehandlung.
 
@@ -4090,8 +4074,8 @@ T: 1000
 
 a. Faser- oder fadenförmige Materialien aus Kohlenstoff
 oder Aramid mit einer der folgenden Eigenschaften:
-1. spezifischer Modul grösser/gleich 12,7 × 10 6 m oder
-2. spezifische Zugfestigkeit grösser/gleich 235 × 10 3 m;
+1. spezifischer Modul grösser/gleich 12,7 × 106 m oder
+2. spezifische Zugfestigkeit grösser/gleich 235 × 103 m;
 Anmerkung:
 Unternummer 1C210a erfasst nicht faser- oder fadenförmige
 Materialien aus Aramid mit einem Anteil eines Faseroberflächen-Modifiziermittels auf Ester-Basis grösser/gleich
@@ -4099,8 +4083,8 @@ Materialien aus Aramid mit einem Anteil eines Faseroberflächen-Modifiziermittel
 
 b. Faser- oder fadenförmige Materialien aus Glas mit allen
 folgenden Eigenschaften:
-1. spezifischer Modul grösser/gleich 3,18 × 10 6 m und
-2. spezifische Zugfestigkeit grösser/gleich 76,2 × 10 3 m;
+1. spezifischer Modul grösser/gleich 3,18 × 106 m und
+2. spezifische Zugfestigkeit grösser/gleich 76,2 × 103 m;
 c. mit warmaushärtendem Harz imprägnierte endlose Garne, Faserbündel (rovings), Seile oder Bänder mit einer
 Breite kleiner/gleich 15 mm (Prepregs) aus faser- oder
 fadenförmigen Materialien aus Kohlenstoff oder Glas
@@ -4108,7 +4092,7 @@ gemäss Unternummer 1C210a oder 1C210b.
 Technische Anmerkung:
 Das Harz bildet die Matrix des Verbundwerkstoffs.
 Anmerkung:
-In Nummer 1C210 sind die faser- oder fadenförmigen Material ien begrenzt auf endlose Einzelfäden (monofilaments), Garne, Faserbündel (rovings), Seile oder Bänder.
+In Nummer 1C210 sind die faser- oder fadenförmigen Materialien begrenzt auf endlose Einzelfäden (monofilaments), Garne, Faserbündel (rovings), Seile oder Bänder.
 
 63
 
@@ -4127,8 +4111,8 @@ Erleichterungen
 (N)
 
 Martensitaushärtender Stahl (maraging steel), der nicht
-von Nummer 1C116 erfasst wird, mit einer erreichbaren
-Zugfestigkeit grösser/gleich 2050 MPa bei 293 K (20 °C).
+von Nummer 1C116 erfasst wird, mit einer erreichbaren Zugfestigkeit grösser/gleich 2050 MPa bei 293 K (20
+°C).
 
 A.4 OGB
 T: 1000
@@ -4167,46 +4151,39 @@ Wolframanteil von mehr als 90 Gew.-%, mit allen folgenden Eigenschaften:
 A.4 OGB
 T: 1000
 
-a. in Formen mit hohlzylindrischer Symmetrie
-(einschliesslich Zylindersegmente) mit einem Innendurchmesser zwischen 100 mm und 300 mm und
+a. in Formen mit hohlzylindrischer Symmetrie (einschliesslich Zylindersegmente) mit einem Innendurchmesser zwischen 100 mm und 300 mm und
 b. einer Masse über 20 kg.
 Anmerkung:
 Nummer 1C226 erfasst nicht Erzeugnisse, besonders konstruiert
-für die Verwendung als Gewichte oder Kollimatoren für
-Gammastrahlen.
+für die Verwendung als Gewichte oder Kollimatoren für Gammastrahlen.
 
 1C227
 (N)
 
 Calzium mit allen folgenden Eigenschaften:
-
-1C228
-(N)
-
-Magnesium mit allen folgenden Eigenschaften:
-
-1C229
-(N)
-
-Wismut mit allen folgenden Eigenschaften:
-
 a. weniger als 1000 ppm an Gewicht an metallischen Verunreinigungen ausser Magnesium und
 
 A.4 OGB
 T: 1000
 
 b. weniger als 10 ppm an Gewicht Bor.
+1C228
+(N)
+
+Magnesium mit allen folgenden Eigenschaften:
 a. weniger als 200 ppm an Gewicht an metallischen Verunreinigungen ausser Calzium und
 
 A.4 OGB
 T: 1000
 
 b. weniger als 10 ppm an Gewicht Bor.
+1C229
+(N)
 
 64
 
-a. Reinheit grösser (besser)/gleich 99,99% an Gewicht oder
-besser und
+Wismut mit allen folgenden Eigenschaften:
+a. Reinheit grösser (besser)/gleich 99,99% an Gewicht
 
 A.4 OGB
 T: 1000
@@ -4222,6 +4199,7 @@ Güterbezeichnung
 
 Erleichterungen
 
+oder besser und
 b. Silbergehalt kleiner als 10 ppm an Gewicht.
 1C230
 (N)
@@ -4261,8 +4239,7 @@ A.4 OGB
 T: 1000
 
 Anmerkung:
-Nummer 1C232 erfasst nicht Erzeugnisse oder Geräte, die weniger
-als 1 g Helium-3 enthalten.
+Nummer 1C232 erfasst nicht Erzeugnisse oder Geräte, die weniger als 1 g Helium-3 enthalten.
 
 1C233
 (N)
@@ -4312,9 +4289,8 @@ Erleichterungen
 (N)
 
 Tritium, Tritiumverbindungen, Mischungen mit einem
-Verhältnis der Anzahl der Tritiumatome zur Anzahl der
-Wasserstoffatome grösser als 1:1000 und Erzeugnisse
-oder Geräte, die eines der Vorgenannten enthalten.
+Verhältnis der Anzahl der Tritiumatome zur Anzahl
+der Wasserstoffatome grösser als 1:1000 und Erzeugnisse oder Geräte, die eines der Vorgenannten enthalten.
 
 A.4 OGB
 T: 1000
@@ -4391,7 +4367,6 @@ Siehe auch Anhang 3.
 
 Nickelpulver und poröses Nickelmetall, wie folgt:
 a. Nickelpulver mit allen folgenden Eigenschaften:
-1. Reinheitsgrad grösser/gleich 99,0 Gew.-% und
 
 A.4 OGB
 T: 1000
@@ -4407,6 +4382,7 @@ Güterbezeichnung
 
 Erleichterungen
 
+1. Reinheitsgrad grösser/gleich 99,0 Gew.-% und
 2. mittlere Partikelgrösse kleiner als 10 µm gemäss
 ASTM-Standard B-330;
 b. poröses Nickelmetall, hergestellt aus den von Unternummer 1C240a erfassten Materialien;
@@ -4428,11 +4404,19 @@ A.4 OGB
 T: keine
 
 Anmerkung:
-Ebenfalls erfasst werden Mischungen, bei denen mindestens eine
-der nachstehend aufgeführten Chemikalien 25 Gewichtsprozent
-übersteigt.
-Mischungen, die nachstehend aufgeführte Chemikalien als übliche
-Zutaten enthalten und in Detailverkaufspackungen für den persönlichen Gebrauch aufgemacht sind, werden nicht erfasst.
+Ebenfalls erfasst werden Mischungen:
+a.
+
+die Anteile der Chemikalien 4, 23 und 29 der nachstehenden Liste enthalten, ohne Rücksicht auf deren Konzentration;
+
+b.
+
+die mindestens 30 Gewichtsprozent einer der übrigen
+Chemikalien der nachstehenden Liste enthalten.
+Nicht erfasst werden Mischungen, welche die nachstehend aufgeführten Chemikalien – mit Ausnahme der drei in Buchstabe a genannten Chemikalien – als übliche Zutaten enthalten und in Detailverkaufspackungen für den persönlichen Gebrauch aufgemacht
+sind.
+Für den Transfer der nachstehend aufgeführten Chemikalien von
+und nach Nichtvertragsstaaten des Chemiewaffenübereinkommens vom 13. Januar 199327 gelten die Bestimmungen der Chemikalienkontrollverordnung vom 3. September 199728.
 Ergänzende Anmerkung:
 Siehe auch Anhang 3.
 
@@ -4442,18 +4426,11 @@ Siehe auch Anhang 3.
 (CAS-Nr. 756-79-6);
 4. Methylphosphonsäuredifluorid (CAS-Nr. 676-99-3)
 Anmerkung:
-Siehe auch Anhang 3, ML 7b;
+27
+28
 
-5. Methylphosphonsäuredichlorid (CAS-Nr. 676-97-1);
-6. Dimethylphosphit (CAS-Nr. 868-85-9);
-7. Phosphortrichlorid (CAS-Nr. 7719-12-2);
-8. Trimethylphosphit (CAS-Nr. 121-45-9);
-9. Thionylchlorid (CAS-Nr. 7719-09-7);
-10. 3-Hydroxy-1-methylpiperidin (CAS-Nr. 3554-74-3);
-11. N,N-Diisopropyl-2-aminochlorethan
-(CAS-Nr. 96-79-7);
-12. N,N-Diisopropyl-2-aminoethanthiol
-(CAS-Nr. 5842-07-9);
+SR 0.515.08
+SR 946.202.21
 
 67
 
@@ -4468,6 +4445,18 @@ Erleichterungen
 
 Güterbezeichnung
 
+Siehe auch Anhang 3, ML 7b;
+
+5. Methylphosphonsäuredichlorid (CAS-Nr. 676-97-1);
+6. Dimethylphosphit (CAS-Nr. 868-85-9);
+7. Phosphortrichlorid (CAS-Nr. 7719-12-2);
+8. Trimethylphosphit (CAS-Nr. 121-45-9);
+9. Thionylchlorid (CAS-Nr. 7719-09-7);
+10. 3-Hydroxy-1-methylpiperidin (CAS-Nr. 3554-74-3);
+11. N,N-Diisopropyl-2-aminochlorethan
+(CAS-Nr. 96-79-7);
+12. N,N-Diisopropyl-2-aminoethanthiol
+(CAS-Nr. 5842-07-9);
 13. 3-Chinuclidinol (CAS-Nr. 1619-34-7);
 14. Kaliumfluorid (CAS-Nr. 7789-23-3);
 15. 2-Chlorethanol (CAS-Nr. 107-07-3);
@@ -4492,17 +4481,7 @@ Siehe auch Anhang 3, ML 7b;
 
 30. Triethylphosphit (CAS-Nr. 122-52-1);
 31. Arsentrichlorid (CAS-Nr. 7784-34-1);
-32. Benzilsäure (CAS-Nr. 76-93-7);
-33. Methylphosphonigsäurediethylester
-(CAS-Nr. 15715-41-0);
-34. Ethylphosphonsäuredimethylester (CAS-Nr. 6163-75-3);
-35. Ethylphosphonigsäuredifluorid (CAS-Nr. 430-78-4);
-36. Methylphosphonigsäuredifluorid (CAS-Nr. 753-59-3);
-37. 3-Chinuclidon (CAS-Nr. 3731-38-2);
-38. Phosphorpentachlorid (CAS-Nr. 10026-13-8);
-39. Pinakolon (CAS-Nr. 75-97-8);
-40. Kaliumcyanid (CAS-Nr. 151-50-8);
-41. Kaliumhydrogendifluorid (CAS-Nr. 7789-29-9);
+
 68
 
 Güterkontrollverordnung
@@ -4516,6 +4495,17 @@ Güterbezeichnung
 
 Erleichterungen
 
+32. Benzilsäure (CAS-Nr. 76-93-7);
+33. Methylphosphonigsäurediethylester
+(CAS-Nr. 15715-41-0);
+34. Ethylphosphonsäuredimethylester (CAS-Nr. 6163-75-3);
+35. Ethylphosphonigsäuredifluorid (CAS-Nr. 430-78-4);
+36. Methylphosphonigsäuredifluorid (CAS-Nr. 753-59-3);
+37. 3-Chinuclidon (CAS-Nr. 3731-38-2);
+38. Phosphorpentachlorid (CAS-Nr. 10026-13-8);
+39. Pinakolon (CAS-Nr. 75-97-8);
+40. Kaliumcyanid (CAS-Nr. 151-50-8);
+41. Kaliumhydrogendifluorid (CAS-Nr. 7789-29-9);
 42. Ammoniumhydrogendifluorid (CAS-Nr. 1341-49-7);
 43. Natriumfluorid (CAS-Nr. 7681-49-4);
 44. Natriumhydrogendifluorid (CAS-Nr. 1333-83-1);
@@ -4543,21 +4533,6 @@ geimpft oder kontaminiert ist) wie folgt:
 3. Dengue-Fiebervirus,
 4. Eastern Equine Enzephalitis-Virus,
 5. Ebola-Virus,
-6. Hantaan-Virus,
-7. Junin-Virus,
-8. Lassa-Virus,
-9. Lymphozytäre Choriomeningitis-Virus,
-10. Machupo-Virus,
-11. Marburg-Virus,
-12. Affenpockenvirus,
-13. Rift Valley-Fieber-Virus,
-14. Zeckenenzephalitis-Virus (Virus der russischen
-Frühjahr/Sommerenzephalitis),
-15. Variola-Virus,
-16. Venezuelan Equine Enzephalitis-Virus,
-17. Western Equine Enzephalitis-Virus,
-18. Whitepox-Virus,
-19. Gelbfieber-Virus,
 
 A.4 OGB
 T: keine
@@ -4575,13 +4550,30 @@ Erleichterungen
 
 Güterbezeichnung
 
+6. Hantaan-Virus,
+7. Junin-Virus,
+8. Lassa-Virus,
+9. Lymphozytäre Choriomeningitis-Virus,
+10. Machupo-Virus,
+11. Marburg-Virus,
+12. Affenpockenvirus,
+13. Rift Valley-Fieber-Virus,
+14. Zeckenenzephalitis-Virus (Virus der russischen
+Frühjahr/Sommerenzephalitis),
+15. Variola-Virus,
+16. Venezuelan Equine Enzephalitis-Virus,
+17. Western Equine Enzephalitis-Virus,
+18. Whitepox-Virus,
+19. Gelbfieber-Virus,
 20. Japan-B-Enzephalitis-Virus;
-b. Rickettsiae (natürlich, adaptiert oder modifiziert, entweder in Form isolierter lebender Kulturen oder als Material mit lebendem Material, das gezielt mit solchen Kulturen geimpft oder kontaminiert ist) wie folgt:
+b. Rickettsiae (natürlich, adaptiert oder modifiziert, entweder in Form isolierter lebender Kulturen oder als Material mit lebendem Material, das gezielt mit solchen
+Kulturen geimpft oder kontaminiert ist) wie folgt:
 1. Coxiella burnetii,
 2. Bartonella quintana (Rochalimaea quintana, Rickettsia quintana),
 3. Rickettsia prowasecki,
 4. Rickettsia rickettsii;
-c. Bakterien (natürlich, adaptiert oder modifiziert, entweder in Form isolierter lebender Kulturen oder als Material mit lebendem Material, das gezielt mit solchen Kulturen geimpft oder kontaminiert ist) wie folgt:
+c. Bakterien (natürlich, adaptiert oder modifiziert, entweder in Form isolierter lebender Kulturen oder als Material mit lebendem Material, das gezielt mit solchen
+Kulturen geimpft oder kontaminiert ist) wie folgt:
 1. Bacillus anthracis,
 2. Brucella abortus,
 3. Brucella melitensis,
@@ -4596,6 +4588,19 @@ c. Bakterien (natürlich, adaptiert oder modifiziert, entweder in Form isolierte
 12. Vibrio cholerae,
 13. Yersinia pestis;
 d. Toxine wie folgt und deren Toxinuntereinheiten:
+70
+
+Güterkontrollverordnung
+
+Listen-Nr.
+(Regime)
+
+Güterbezeichnung
+
+946.202.1
+
+Erleichterungen
+
 1. Clostridium-botulinum-Toxine,
 2. Clostridium-perfringens-Toxine,
 3. Conotoxin,
@@ -4610,27 +4615,10 @@ d. Toxine wie folgt und deren Toxinuntereinheiten:
 Anmerkung:
 Nummer 1C351 erfasst keine Impfstoffe oder Immunotoxine.
 
-70
-
-Güterkontrollverordnung
-
-946.202.1
-
-Listen-Nr.
-(Regime)
-
-Güterbezeichnung
-
-Erleichterungen
-
 1C352
 (A)
 
 Tierpathogene Erreger wie folgt:
-
-A.4 OGB
-T: keine
-
 a. Viren (natürlich, adaptiert oder modifiziert, entweder in
 Form isolierter lebender Kulturen oder als Material mit
 lebendem Material, das gezielt mit solchen Kulturen
@@ -4657,21 +4645,6 @@ Aminosäuren aufweist,
 vesikulären Schweinekrankheit),
 12. Rinderpest-Virus,
 13. Schafpocken-Virus,
-14. Teschen-Virus (Teschen/Talfan-Virus),
-15. Vesikuläre Stomatitis-Virus;
-b. Mycoplasma mycoides (natürlich, adaptiert oder modifiziert, entweder in Form isolierter lebender Kulturen
-oder als Material mit lebendem Material, das gezielt mit
-solchen Mycoplasma mycoides geimpft oder kontaminiert ist).
-Anmerkung:
-Nummer 1C352 erfasst keine Impfstoffe.
-
-1C353
-(A)
-
-Genetisch modifizierte Mikroorganismen wie folgt:
-a. genetisch modifizierte Mikroorganismen oder genetische
-Elemente, die Nukleinsäuresequenzen enthalten, welche
-mit der Pathogenität der von Unternummer 1C351a bis
 
 A.4 OGB
 T: keine
@@ -4689,17 +4662,31 @@ Erleichterungen
 
 Güterbezeichnung
 
-1C351c, Nummer 1C352 oder 1C354 erfassten Organismen assoziiert sind;
-b. genetisch modifizierte Mikroorganismen oder genetische
-Elemente, die eine Nukleinsäuresequenz-Kodierung für
-eines der von Unternummer 1C351d erfassten Toxine
-oder deren Toxinuntereinheiten enthalten.
+14. Teschen-Virus (Teschen/Talfan-Virus),
+15. Vesikuläre Stomatitis-Virus;
+b. Mycoplasma mycoides (natürlich, adaptiert oder modifiziert, entweder in Form isolierter lebender Kulturen
+oder als Material mit lebendem Material, das gezielt mit
+solchen Mycoplasma mycoides geimpft oder kontaminiert ist).
+Anmerkung:
+Nummer 1C352 erfasst keine Impfstoffe.
+
+1C353
+(A)
+
+Genetisch modifizierte Mikroorganismen wie folgt:
+a. genetisch modifizierte Mikroorganismen oder genetische Elemente, die Nukleinsäuresequenzen enthalten,
+welche mit der Pathogenität der von Unternummer
+1C351a bis 1C351c, Nummer 1C352 oder 1C354 erfassten Organismen assoziiert sind;
+
+A.4 OGB
+T: keine
+
+b. genetisch modifizierte Mikroorganismen oder genetische Elemente, die eine NukleinsäuresequenzKodierung für eines der von Unternummer 1C351d erfassten Toxine oder deren Toxinuntereinheiten enthalten.
 1C354
 (A)
 
 Pflanzenpathogene Erreger wie folgt:
-a. Bakterien (natürlich, adaptiert oder modifiziert, entweder in Form isolierter lebender Kulturen oder als Material, das gezielt mit solchen Kulturen geimpft oder
-kontaminiert ist) wie folgt:
+a. Bakterien (natürlich, adaptiert oder modifiziert, entweder in Form isolierter lebender Kulturen oder als Material, das gezielt mit solchen Kulturen geimpft oder kontaminiert ist) wie folgt:
 1. Xanthomonas albilineans,
 2. Xanthomonas campestries pv. citri, einschliesslich
 darauf zurückzuführender Stämme, wie Xanthomonas
@@ -4707,20 +4694,32 @@ campestris pv. citri Typen A, B, C, D, E oder anders
 klassifizierte wie Xanthomonas citri, Xanthomonas
 campestris pv. aurantifolia oder Xanthomonas pv.
 campestris pv. citromelo;
-
-A.4 OGB
-T: keine
-
 b. Pilze (natürlich, adaptiert oder modifiziert, entweder in
 Form isolierter lebender Kulturen oder als Material, das
 gezielt mit solchen Kulturen geimpft oder kontaminiert
 ist) wie folgt:
-1. Colletotrichum coffeanum var. virulans
-(Colletotrichum kahawae),
+1. Colletotrichum coffeanum var. virulans (Colletotrichum kahawae),
 2. Cochliobolus miyabeanus (Helminthosporium oryzae),
 3. Micricyclus ulei (syn. Dothidella ulei),
 4. Puccinia graminis (syn. Puccinia graminis f. sp. tritici),
 5. Puccinia striiformis (syn. Puccinia glumarum),
+
+72
+
+A.4 OGB
+T: keine
+
+Güterkontrollverordnung
+
+Listen-Nr.
+(Regime)
+
+Güterbezeichnung
+
+946.202.1
+
+Erleichterungen
+
 6. Magnaporthe grisea (Pyricularia grisea/Pyricularia
 oryzae).
 1D
@@ -4751,19 +4750,6 @@ der von Nummer 1B101 erfassten Ausrüstung.
 
 A.4 OGB
 T: keine
-
-72
-
-Güterkontrollverordnung
-
-946.202.1
-
-Listen-Nr.
-(Regime)
-
-Güterbezeichnung
-
-Erleichterungen
 
 1D103
 (M)
@@ -4821,20 +4807,7 @@ a. eine der folgenden Zusammensetzungen:
 1. einfache oder komplexe Oxide des Elements
 Zirkonium und komplexe Oxide der Elemente
 Silizium oder Aluminium,
-2. einfache Nitride des Elements Bor (kubisch kristalline Formen),
-3. einfache oder komplexe Carbide der Elemente
-Silizium oder Bor oder
-4. einfache oder komplexe Nitride des Elements
-Silizium,
-b. Summe der metallischen Verunreinigungen, ohne
-beigemischte Zusätze, kleiner als:
-1. 1000 ppm für einfache Oxide oder Carbide oder
-2. 5000 ppm für komplexe Verbindungen oder
-einfache Nitride und
-c. mit einer der folgenden Eigenschaften:
-1. durchschnittliche Partikelgrösse kleiner/gleich
-5 µm und nicht mehr als 10% aller Partikel
-grösser als 10 µm oder
+2. einfache Nitride des Elements Bor (kubisch kri-
 
 A.4 frei
 T: keine
@@ -4852,6 +4825,20 @@ Erleichterungen
 
 Güterbezeichnung
 
+stalline Formen),
+3. einfache oder komplexe Carbide der Elemente
+Silizium oder Bor oder
+4. einfache oder komplexe Nitride des Elements
+Silizium,
+b. Summe der metallischen Verunreinigungen, ohne
+beigemischte Zusätze, kleiner als:
+1. 1000 ppm für einfache Oxide oder Carbide oder
+2. 5000 ppm für komplexe Verbindungen oder
+einfache Nitride und
+c. mit einer der folgenden Eigenschaften:
+1. durchschnittliche Partikelgrösse kleiner/gleich
+5 µm und nicht mehr als 10% aller Partikel
+grösser als 10 µm oder
 Anmerkung:
 Für Zirkoniumoxid betragen die entsprechenden
 Grenzwerte 1 µm und 5 µm.
@@ -4864,8 +4851,8 @@ Durchmesser grösser als 10 bei Durchmessern
 kleiner als 2 µm und
 c. kontinuierliche oder geschnittene Fasern mit
 einem Durchmesser kleiner als 10 µm,
-2. Keramikmaterialien, die keine Verbundwerkstoffe sind
-und die aus von Unternummer 1E002c1 erfassten
+2. Keramikmaterialien, die keine Verbundwerkstoffe
+sind und die aus von Unternummer 1E002c1 erfassten
 Materialien bestehen;
 Anmerkung:
 Unternummer 1E002c2 erfasst nicht Technologie für die
@@ -4876,8 +4863,7 @@ d. Technologie für die Herstellung aromatischer Polyamidfasern;
 A.4 frei
 T: keine
 
-e. Technologie für die Installation, Wartung oder Reparatur
-der von Nummer 1C001 erfassten Werkstoffe;
+e. Technologie für die Installation, Wartung oder Reparatur der von Nummer 1C001 erfassten Werkstoffe;
 
 A.4 OGB
 T: keine
@@ -4893,32 +4879,11 @@ Unternummer 1E002f erfasst nicht Technologie für die Reparatur von Strukturen z
 verwenden entsprechend den Handbüchern des Luftfahrzeugherstellers.
 
 1E101
-(M)
-
-Technologie entsprechend der Allgemeinen Technologie-Anmerkung für die Verwendung von Waren oder
-Software, erfasst von Nummer 1A102, 1B001, 1B101,
-1B115, 1B116, 1C001, 1C101, 1C107, 1C111 bis 1C117,
-1D101 oder 1D103.
-
-A.4 OGB
-T: keine
-
-1E102 Technologie entsprechend der Allgemeinen Technolo(M, N) gie-Anmerkung für die Entwicklung von Software, erfasst von Nummer 1D001, 1D101 oder 1D103.
-
-A.4 OGB
-T: keine
-
-1E103
-(M)
-
-A.4 OGB
-T: keine
-
 74
 
-Technologie zur Temperatur-, Druck- und Atomsphärenregelung in Autoklaven oder Hydroklaven für die
-Herstellung von Verbundwerkstoffen oder von teilweise
-verarbeiteten Verbundwerkstoffen.
+Technologie entsprechend der Allgemeinen Technolo-
+
+A.4 OGB
 
 Güterkontrollverordnung
 
@@ -4930,6 +4895,30 @@ Listen-Nr.
 Güterbezeichnung
 
 Erleichterungen
+
+(M)
+
+gie-Anmerkung für die Verwendung von Waren oder
+Software, erfasst von Nummer 1A102, 1B001, 1B101,
+1B115, 1B116, 1C001, 1C101, 1C107, 1C111 bis 1C117,
+1D101 oder 1D103.
+
+T: keine
+
+1E102 Technologie entsprechend der Allgemeinen Technolo(M, N) gie-Anmerkung für die Entwicklung von Software, erfasst von Nummer 1D001, 1D101 oder 1D103.
+
+A.4 OGB
+T: keine
+
+1E103
+(M)
+
+Technologie zur Temperatur-, Druck- und Atomsphärenregelung in Autoklaven oder Hydroklaven für die
+Herstellung von Verbundwerkstoffen oder von teilweise
+verarbeiteten Verbundwerkstoffen.
+
+A.4 OGB
+T: keine
 
 1E104
 (M)
@@ -4996,19 +4985,7 @@ A.4 frei
 T: 5000
 
 Anmerkung:
-Nummer 2A001 erfasst nicht Kugeln mit einer vom Hersteller
-spezifizierten Toleranz gemäss ISO 3290 Grad 5 oder schlechter.
 
-a. Kugellager und Rollenlager mit einer vom Hersteller
-spezifizierten Toleranz gemäss ABEC 7, ABEC 7P,
-ABEC 7T oder ISO-Norm Klasse 4 oder besser (oder
-vergleichbaren nationalen Normen) und mit Ringen,
-Kugeln oder Rollen aus Monel-Metall oder Beryllium;
-Anmerkung:
-Unternummer 2A001a erfasst nicht Kegelrollenlager.
-
-b. Andere Kugel- oder Rollenlager mit einer vom Hersteller spezifizierten Toleranz gemäss ABEC 9, ABEC 9P
-oder ISO-Norm Klasse 2 oder besser (oder vergleichbaren nationalen Normen);
 75
 
 946.202.1
@@ -5022,6 +4999,19 @@ Erleichterungen
 
 Güterbezeichnung
 
+Nummer 2A001 erfasst nicht Kugeln mit einer vom Hersteller
+spezifizierten Toleranz gemäss ISO 3290 Grad 5 oder schlechter.
+
+a. Kugellager und Rollenlager mit einer vom Hersteller
+spezifizierten Toleranz gemäss ABEC 7, ABEC 7P,
+ABEC 7T oder ISO-Norm Klasse 4 oder besser (oder
+vergleichbaren nationalen Normen) und mit Ringen,
+Kugeln oder Rollen aus Monel-Metall oder Beryllium;
+Anmerkung:
+Unternummer 2A001a erfasst nicht Kegelrollenlager.
+
+b. Andere Kugel- oder Rollenlager mit einer vom Hersteller spezifizierten Toleranz gemäss ABEC 9, ABEC 9P
+oder ISO-Norm Klasse 2 oder besser (oder vergleichbaren nationalen Normen);
 Anmerkung:
 Unternummer 2A001b erfasst nicht Kegelrollenlager.
 
@@ -5036,10 +5026,6 @@ und höher) Positionssensoren.
 
 Tiegel aus Materialien, die gegen flüssige, geschmolzene
 Aktiniden-Metalle resistent sind, wie folgt:
-
-A.4 OGB
-T: 1000
-
 a. Tiegel mit allen folgenden Eigenschaften:
 1. Fassungsvermögen von 150 cm3 bis 8000 cm3, und
 2. hergestellt aus oder ausgekleidet mit einem der
@@ -5054,20 +5040,8 @@ f. Magnesiumoxid (Mg O),
 g. nitridhaltige Niob-Titan-Wolfram-Legierungen
 (etwa 50% Nb, 30% Ti, 20% W),
 h. Yttriumoxid (Y2 O3) oder
-i. Zirkondioxid (Zr O 2);
+i. Zirkondioxid (Zr O2);
 b. Tiegel mit allen folgenden Eigenschaften:
-1. Fassungsvermögen von 50 cm3 bis 2000 cm3 und
-2. hergestellt aus oder ausgekleidet mit Tantal der Reinheit grösser/gleich 99,9 Gew.-%;
-c. Tiegel mit allen folgenden Eigenschaften:
-1. Fassungsvermögen von 50 cm3 bis 2000 cm3,
-2. hergestellt aus oder ausgekleidet mit Tantal der Reinheit grösser/gleich 98 Gew.-% und
-3. beschichtet mit Tantalkarbid, Tantalnitrid oder Tantalborid oder jeder Kombination hieraus.
-2A226
-(N)
-
-Ventile mit allen folgenden Eigenschaften:
-a. Nennweite grösser/gleich 5 mm,
-b. mit Federbalgabdichtung, und
 
 76
 
@@ -5085,6 +5059,22 @@ Güterbezeichnung
 
 Erleichterungen
 
+1. Fassungsvermögen von 50 cm3 bis 2000 cm3 und
+2. hergestellt aus oder ausgekleidet mit Tantal der Reinheit grösser/gleich 99,9 Gew.-%;
+c. Tiegel mit allen folgenden Eigenschaften:
+1. Fassungsvermögen von 50 cm3 bis 2000 cm3,
+2. hergestellt aus oder ausgekleidet mit Tantal der Reinheit grösser/gleich 98 Gew.-% und
+3. beschichtet mit Tantalkarbid, Tantalnitrid oder Tantalborid oder jeder Kombination hieraus.
+2A226
+(N)
+
+Ventile mit allen folgenden Eigenschaften:
+a. Nennweite grösser/gleich 5 mm,
+
+A.4 OGB
+T: 1000
+
+b. mit Federbalgabdichtung, und
 c. ganz aus Aluminium, Aluminiumlegierungen, Nickel
 oder Nickellegierungen mit mehr als 60 Gew.-% Nickel
 hergestellt oder damit ausgekleidet.
@@ -5103,7 +5093,7 @@ Rundtisch, dessen Mittelpunktslinie parallel zu der des ersten
 Rundtisches verläuft.
 Ergänzende Anmerkung:
 Als Rundachsen werden auch solche Achsen bezeichnet, die
-nicht 360° drehen können. Eine Rundachse kann von Linears ystemen angetrieben werden, z. B. einer Schraube oder einem
+nicht 360° drehen können. Eine Rundachse kann von Linearsystemen angetrieben werden, z. B. einer Schraube oder einem
 Zahnrad und einer Zahnstange.
 2. Die Achsenbezeichnungen entsprechen der Internationalen
 Norm ISO 841, «Numerisch gesteuerte Maschinen – Achsenund Bewegungsbezeichnungen».
@@ -5116,23 +5106,6 @@ Der amtliche Wert für die Positioniergenauigkeit bezeichnet
 den Genauigkeitswert, der von der zuständigen Bewilligungsstelle als repräsentativ für die Genauigkeit eines Maschinenmodells festgestellt wird.
 Bestimmung der amtlichen Werte:
 1. Auswahl von fünf Maschinen eines zu bewertenden Modells.
-2. Messung der Genauigkeiten entlang der Linearachse nach
-ISO 230/2 (1988) bzw. nach ISO 230/2 (1997).
-3. Bestimmung der A-Werte für jede Achse jeder Maschine.
-Das Verfahren für die Berechnung des A-Wertes ist in der
-ISO-Norm beschrieben.
-4. Bestimmung des Mittelwertes des A-Wertes für jede Achse.
-Dieser Mittelwert Â-Wert wird der amtliche Wert für jede
-Achse des Modells (Âx, Ây, ...).
-5. Da sich die Liste der Kategorie 2 auf jede Linearachse bezieht, gibt es für jede Linearachse einen entsprechenden
-amtlichen Wert.
-6. Hat eine Achse eines Maschinenmodells, das nicht von den
-Unternummern 2B001 bis 2B001c oder von Nummer 2B201
-erfasst wird, einen amtlichen Wert für die Genauigkeit Â
-von 0,0060 mm gemäss ISO 230/2 (1988) bzw. 0,005 mm
-gemäss ISO 230/2 (1997) bei Schleifmaschinen und 0,0080
-mm gemäss ISO 230/2 (1988) bzw. 0,0065 mm gemäss ISO
-230/2 (1997) bei Fräs- und Drehmaschinen oder bessere
 
 77
 
@@ -5147,8 +5120,22 @@ Erleichterungen
 
 Güterbezeichnung
 
-Werte, ist der Hersteller aufgefordert, den Genauigkeitswert
-alle 18 Monate zu bestätigen.
+2. Messung der Genauigkeiten entlang der Linearachse nach
+ISO 230/2 (1988) bzw. nach ISO 230/2 (1997).
+3. Bestimmung der A-Werte für jede Achse jeder Maschine.
+Das Verfahren für die Berechnung des A-Wertes ist in der
+ISO-Norm beschrieben.
+4. Bestimmung des Mittelwertes des A-Wertes für jede Achse.
+Dieser Mittelwert Â-Wert wird der amtliche Wert für jede
+Achse des Modells (Âx, Ây, ...).
+5. Da sich die Liste der Kategorie 2 auf jede Linearachse bezieht, gibt es für jede Linearachse einen entsprechenden
+amtlichen Wert.
+6. Hat eine Achse eines Maschinenmodells, das nicht von den
+Unternummern 2B001 bis 2B001c oder von Nummer
+2B201 erfasst wird, einen amtlichen Wert für die Genauigkeit Â von 0,0060 mm gemäss ISO 230/2 (1988) bzw. 0,005
+mm gemäss ISO 230/2 (1997) bei Schleifmaschinen und
+0,0080 mm gemäss ISO 230/2 (1988) bzw. 0,0065 mm gemäss ISO 230/2 (1997) bei Fräs- und Drehmaschinen oder
+bessere Werte, ist der Hersteller aufgefordert, den Genauigkeitswert alle 18 Monate zu bestätigen.
 
 2B001
 
@@ -5175,33 +5162,17 @@ konstruiert für die Bearbeitung von Kontaktlinsen.
 
 (W, N) b. Werkzeugmaschinen für Fräsbearbeitung mit einer der
 folgenden Eigenschaften:
-1. a. Positioniergenauigkeit mit allen verfügbaren Kompensationen von kleiner (besser) / gleich 6 µm nach
-ISO 230/2 (1988) bzw. 4,5 µm nach ISO 230/2
-(1997) entlang einer Linearachse und
+1. a. Positioniergenauigkeit mit allen verfügbaren Kompensationen von kleiner (besser) / gleich 6 µm
+nach ISO 230/2 (1988) bzw. 4,5 µm nach ISO
+230/2 (1997) entlang einer Linearachse und
 b. drei Achsen plus einer Rundachse zur simultanen
 Bahnsteuerung,
 2. fünf oder mehr Achsen zur simultanen Bahnsteuerung
 oder
-3. Positioniergenauigkeit für Lehrenbohrmaschinen, mit
-allen verfügbaren Kompensationen, von kleiner
-(besser) / gleich 4 µm nach ISO 230/2 (1988) bzw.
-3 µm nach ISO 230/2 (1997) entlang einer
-Linearachse;
-
-A.4 OGB
-T: 5000
-
-(W, N) c. Werkzeugmaschinen für Schleifbearbeitung mit einer
-der folgenden Eigenschaften:
-1. a. Positioniergenauigkeit mit allen verfügbaren Kompensationen von kleiner (besser) / gleich 4 µm nach
-ISO 230/2 (1988) bzw. 3 µm nach ISO 230/2
-(1997) entlang einer Linearachse und
-b. drei oder mehr Achsen zur simultanen Bahnsteuerung oder
-
-A.4 OGB
-T: 5000
-
 78
+
+A.4 OGB
+T: 5000
 
 Güterkontrollverordnung
 
@@ -5213,6 +5184,20 @@ Güterbezeichnung
 946.202.1
 
 Erleichterungen
+
+3. Positioniergenauigkeit für Lehrenbohrmaschinen, mit
+allen verfügbaren Kompensationen, von kleiner (besser) / gleich 4 µm nach ISO 230/2 (1988) bzw. 3 µm
+nach ISO 230/2 (1997) entlang einer
+Linearachse;
+(W, N) c. Werkzeugmaschinen für Schleifbearbeitung mit einer
+der folgenden Eigenschaften:
+1. a. Positioniergenauigkeit mit allen verfügbaren Kompensationen von kleiner (besser) / gleich 4 µm
+nach ISO 230/2 (1988) bzw. 3 µm nach ISO 230/2
+(1997) entlang einer Linearachse und
+b. drei oder mehr Achsen zur simultanen Bahnsteuerung oder
+
+A.4 OGB
+T: 5000
 
 2. fünf oder mehr Achsen zur simultanen Bahnsteuerung;
 Anmerkung:
@@ -5236,6 +5221,9 @@ T: 5000
 
 (W)
 
+A.4 frei
+T: 5000
+
 e. Werkzeugmaschinen zum Abtragen von Metallen, Keramiken oder Verbundwerkstoffen
 1. mittels
 a. Wasser oder anderen Flüssigkeitsstrahlen, einschliesslich solcher, die abrasive Zusätze enthalten,
@@ -5243,10 +5231,20 @@ b. Elektronenstrahlen oder
 c. Laserstrahlen und
 2. mit zwei oder mehr Drehachsen, welche
 a. für eine Bahnsteuerung simultan koordiniert werden können und
-b. eine Positioniergenauigkeit besser als 0,003° haben;
+b. eine Positioniergenauigkeit besser als 0,003° ha-
 
-A.4 frei
-T: 5000
+79
+
+946.202.1
+
+Aussenhandel
+
+Listen-Nr.
+(Regime)
+
+Güterbezeichnung
+
+Erleichterungen
 
 (W)
 
@@ -5263,25 +5261,14 @@ Schleifen oder Honen von gehärteten (Rc = 40 oder
 mehr) geradeverzahnten, schrägverzahnten und pfeilverzahnten Rädern mit einem Teilkreisdurchmesser
 grösser als 1250 mm und einer Zahnbreite von 15%
 oder mehr des Teilkreisdurchmessers, feinbearbeitet
+mit einer Qualität AGMA 14 oder besser (entsprechend
+ISO 1328 Klasse 3).
 
 A.4 OGB
 T: 5000
 
-79
+ben;
 
-946.202.1
-
-Aussenhandel
-
-Listen-Nr.
-(Regime)
-
-Erleichterungen
-
-Güterbezeichnung
-
-mit einer Qualität AGMA 14 oder besser (entsprechend
-ISO 1328 Klasse 3).
 2B004 Heiss-Isostatische Pressen mit allen folgenden Eigen(W, M) schaften und besonders konstruierte Bestandteile und
 (N)
 Zubehör hierfür:
@@ -5293,8 +5280,8 @@ Anmerkung:
 Siehe auch Nummern 2B104 und 2B204.
 
 a. mit geregelter thermischer Umgebung innerhalb des geschlossenen Kammerraums und Innendurchmesser
-(lichte Weite) des Kammerraums von 406 mm oder mehr
-und
+(lichte Weite) des Kammerraums von 406 mm oder
+mehr und
 b. mit einer der folgenden Eigenschaften:
 1. maximaler Arbeitsdruck grösser als 207 MPa,
 2. geregelter thermischer Umgebung grösser als 1773 K
@@ -5302,8 +5289,7 @@ b. mit einer der folgenden Eigenschaften:
 3. mit einer Einrichtung zum Imprägnieren mit Kohlenwasserstoffen und zur Entfernung entstehender gasförmiger Reaktionsprodukte.
 Technische Anmerkung:
 Die lichte Weite des Kammerraums bezieht sich auf die Kammer, in der sowohl die Arbeitstemperatur als auch der Arbeitsdruck erreicht werden, und schliesst Spannvorrichtungen nicht
-mit ein. Sie ist die Abmessung der kleineren Kammer, entweder
-die lichte Weite der Druckkammer oder die lichte Weite der
+mit ein. Sie ist die Abmessung der kleineren Kammer, entweder die lichte Weite der Druckkammer oder die lichte Weite der
 isolierten Ofenkammer, je nachdem, welche der beiden Kammern sich innerhalb der anderen befindet.
 Ergänzende Anmerkung:
 Für besonders konstruierte Formen, Gesenke und Werkzeuge
@@ -5311,20 +5297,10 @@ siehe Nummer 1B003, 9B009 und Anhang 3.
 
 2B005
 (W)
+80
 
 Ausrüstung, besonders konstruiert für die Abscheidung,
-Bearbeitung und Verfahrenskontrolle von anorganischen Auflageschichten, sonstigen Schichten und oberflächenverändernden Schichten, wie folgt, auf Substrate
-für nichtelektronische Anwendungen durch Verfahren,
-die in der nach Unternummer 2E003f aufgeführten Tabelle nebst zugehörigen Anmerkungen dargestellt sind,
-und besonders konstruierte Bauteile zur automatischen
-Handhabung, Positionierung, Bewegung und Regelung
-hierfür:
-a. speicherprogrammierbare Herstellungsausrüstung für
-die chemische Beschichtung aus der Gasphase (CVD =
-chemical vapour deposition) mit allen folgenden Eigenschaften:
-1. Verwendung eines für eine der folgenden Beschichtungsarten abgeänderten Verfahrens:
-
-80
+Bearbeitung und Verfahrenskontrolle von anorgani-
 
 A.4 frei
 T: 5000
@@ -5340,6 +5316,16 @@ Güterbezeichnung
 
 Erleichterungen
 
+schen Auflageschichten, sonstigen Schichten und oberflächenverändernden Schichten, wie folgt, auf Substrate
+für nichtelektronische Anwendungen durch Verfahren,
+die in der nach Unternummer 2E003f aufgeführten Tabelle nebst zugehörigen Anmerkungen dargestellt sind,
+und besonders konstruierte Bauteile zur automatischen
+Handhabung, Positionierung, Bewegung und Regelung
+hierfür:
+a. speicherprogrammierbare Herstellungsausrüstung für
+die chemische Beschichtung aus der Gasphase (CVD =
+chemical vapour deposition) mit allen folgenden Eigenschaften:
+1. Verwendung eines für eine der folgenden Beschichtungsarten abgeänderten Verfahrens:
 a. CVD-Beschichten bei pulsierendem Druck,
 b. thermische Beschichtung mit geregelter Keimbildung (CNTD = controlled nucleation thermal decomposition) oder
 c. plasmaverstärktes oder -unterstütztes CVDBeschichten und
@@ -5353,9 +5339,9 @@ c. speicherprogrammierbare Herstellungsausrüstung für
 die physikalische Beschichtung aus der Dampfphase
 (PVD = physical vapour deposition) mittels Elektronenstrahl (EB-PVD) mit einer Stromversorgungsanlage von
 mehr als 80 kW Nennleistung und mit einer der folgenden Eigenschaften:
-1. mit eingebautem Laser-Regelsystem für den Stand des
-Flüssigkeitsbads, das die Zufuhrgeschwindigkeit des
-Schichtwerkstoffs genau regelt, oder
+1. mit eingebautem Laser-Regelsystem für den Stand
+des Flüssigkeitsbads, das die Zufuhrgeschwindigkeit
+des Schichtwerkstoffs genau regelt, oder
 2. mit eingebautem Monitor zur rechnergesteuerten
 Überwachung der Abscheiderate bei einer Schicht aus
 zwei oder mehreren Elementen, wobei das Verfahren
@@ -5363,14 +5349,7 @@ auf dem Prinzip der Fotolumineszenz der inonisierten
 Atome im Dampfstrahl beruht;
 d. speicherprogrammierbare Herstellungsausrüstung für
 das Plasmaspritzen mit einer der folgenden Eigenschaften:
-1. Betrieb in geregelter Schutzgasatmosphäre bei verringertem Druck (kleiner/gleich 10 kPa, gemessen oberhalb des Spritzdüsenaustritts und innerhalb eines U mkreises von 300 mm um den Austritt) in einer Vakuumkammer, in welcher der Druck vor dem Spritzvorgang auf 0,01 Pa reduziert werden kann oder
-2. mit Schichtdickenüberwachung in der Anlage;
-e. speicherprogrammierbare Herstellungsausrüstung für
-die Kathodenzerstäubungs-(Sputter-)Beschichtung, geeignet für Stromdichten von 0,1 mA/mm2 oder höher bei
-einer Beschichtungsrate grösser/gleich 15 µm/h;
-f. speicherprogrammierbare Herstellungsausrüstung für
-die Bogenentladungs-KathodenzerstäubungsBeschichtung (cathodic arc deposition), die über ein
-81
+1. Betrieb in geregelter Schutzgasatmosphäre bei verrin81
 
 946.202.1
 
@@ -5383,6 +5362,14 @@ Erleichterungen
 
 Güterbezeichnung
 
+gertem Druck (kleiner/gleich 10 kPa, gemessen oberhalb des Spritzdüsenaustritts und innerhalb eines
+Umkreises von 300 mm um den Austritt) in einer Vakuumkammer, in welcher der Druck vor dem Spritzvorgang auf 0,01 Pa reduziert werden kann oder
+2. mit Schichtdickenüberwachung in der Anlage;
+e. speicherprogrammierbare Herstellungsausrüstung für
+die Kathodenzerstäubungs-(Sputter-)Beschichtung, geeignet für Stromdichten von 0,1 mA/mm2 oder höher bei
+einer Beschichtungsrate grösser/gleich 15 µm/h;
+f. speicherprogrammierbare Herstellungsausrüstung für
+die Bogenentladungs-KathodenzerstäubungsBeschichtung (cathodic arc deposition), die über ein
 Gitter aus Elektromagneten zur Steuerung des Auftreffpunkts des Lichtbogens auf der Kathode verfügt;
 g. speicherprogrammierbare Herstellungsausrüstung zur
 Ionenplattierung, die in der Anlage die Messung einer
@@ -5410,18 +5397,6 @@ Siehe auch Nummer 2B206.
 a. berührungslose Messsysteme mit einer Auflösung
 kleiner (besser)/gleich 0,2 µm in einem Messbereich bis 0,2 mm,
 b. Linearspannungs-Differenzialtransformatoren mit
-allen folgenden Eigenschaften:
-1. Linearität kleiner (besser)/gleich 0,1% innerhalb
-eines Messbereichs bis zu 5 mm und
-2. Drift kleiner (besser)/gleich 0,1% pro Tag bei
-Standardumgebungstemperatur im Prüfraum
-± 1 K oder
-c. Messsysteme mit allen folgenden Eigenschaften:
-1. sie enthalten einen Laser,
-2. sie behalten über mindestens 12 Stunden über
-einen Temperaturbereich von ±1 K um eine
-Standardtemperatur und bei einem Standarddruck alle folgenden Eigenschaften bei:
-
 82
 
 A.4 OGB
@@ -5438,6 +5413,17 @@ Güterbezeichnung
 
 Erleichterungen
 
+allen folgenden Eigenschaften:
+1. Linearität kleiner (besser)/gleich 0,1% innerhalb
+eines Messbereichs bis zu 5 mm und
+2. Drift kleiner (besser)/gleich 0,1% pro Tag bei
+Standardumgebungstemperatur im Prüfraum
+± 1 K oder
+c. Messsysteme mit allen folgenden Eigenschaften:
+1. sie enthalten einen Laser,
+2. sie behalten über mindestens 12 Stunden über
+einen Temperaturbereich von ±1 K um eine
+Standardtemperatur und bei einem Standarddruck alle folgenden Eigenschaften bei:
 a. Auflösung von ± 0,1 µm oder besser über den
 vollen Messbereich und
 b. Messunsicherheit kleiner (besser)/gleich (0,2
@@ -5457,8 +5443,8 @@ die Winkelverstellung eines Spiegels festzustellen.
 (W)
 
 c. Ausrüstung zur Messung von Oberflächenunebenheiten
-mittels optischer Streuung als eine Funktion des Winkels
-mit einer Empfindlichkeit kleiner (besser)/gleich 0,5 nm.
+mittels optischer Streuung als eine Funktion des Winkels mit einer Empfindlichkeit kleiner (besser)/gleich
+0,5 nm.
 
 A.4 frei
 T: 5000
@@ -5470,10 +5456,24 @@ wenn sie die Erfassungsschwelle innerhalb ihres Arbeitsbereiches überschreitet.
 
 2B007
 
-Roboter mit einer der folgenden Eigenschaften sowie besonders konstruierte Steuerungen und Endeffektoren
+Roboter mit einer der folgenden Eigenschaften sowie
+besonders konstruierte Steuerungen und Endeffektoren
 hierfür:
 Anmerkung:
 Siehe auch Nummer 2B207.
+
+83
+
+946.202.1
+
+Aussenhandel
+
+Listen-Nr.
+(Regime)
+
+Güterbezeichnung
+
+Erleichterungen
 
 (W)
 
@@ -5493,21 +5493,8 @@ Wahrnehmung von Tiefe und Struktur für die jeweils vorgesehenen Aufgaben ein (2
 A.4 OGB
 T: 1000
 
-83
-
-946.202.1
-
-Aussenhandel
-
-Listen-Nr.
-(Regime)
-
-Erleichterungen
-
-Güterbezeichnung
-
 (W, N) c. besonders konstruiert oder ausgelegt als strahlungsgehärtet, um ohne Funktionseinbusse einer Strahlendosis
-von 5 × 10 3 Gy (Si) standhalten zu können oder
+von 5 × 103 Gy (Si) standhalten zu können oder
 
 A.4 OGB
 T: 1000
@@ -5525,12 +5512,6 @@ d. besonders konstruiert für Betriebsfähigkeit in Höhen
 2B008 Baugruppen, Baueinheiten oder Einsätze, besonders
 (W, N) konstruiert für Werkzeugmaschinen oder von Nummer
 2B006 oder 2B007 erfasste Ausrüstung, wie folgt:
-
-A.4 frei
-T: 5000
-A.4 OGB
-T: 1000
-
 a. lineare Positions-Rückmeldeeinheiten (z. B. induktive
 Geber, Massskalen, Infrarot-Systeme oder LaserSysteme) mit einer Gesamtgenauigkeit besser als [800 +
 (600 × L × 10–3)] nm (L ist die nutzbare Länge in mm);
@@ -5547,22 +5528,13 @@ Laser-Systeme: Siehe auch Anmerkung zu Unternummer 2B006b1.
 c. Kombinierte Schwenk-Rundtische und Schwenkspindeln,
 die nach Spezifikation des Herstellers Werkzeugmaschinen auf oder über das in Nummer 2B angegebene Niveau
 verbessern können.
-2B009 Drück- und Fliessdrückmaschinen, die nach der techni(W, N) schen Beschreibung des Herstellers mit numerischen
-Steuerungen oder Rechnersteuerungen ausgerüstet
-werden können und mit allen folgenden Eigenschaften:
-Anmerkung:
-Siehe auch Nummern 2B109 und 2B209.
-
-a. mit zwei oder mehr Achsen, bei denen mindestens zwei
-simultan für die Bahnsteuerung koordiniert werden können und
-b. mit einer Supportkraft grösser als 60 kN.
-Technische Anmerkung:
-Maschinen mit kombinierter Drück- und Fliessdrückfunktion werden im Sinne von Nummer 2B009 als Fliessdrückmaschinen betrachtet.
 
 84
 
-A.4 OGB
+A.4 frei
 T: 5000
+A.4 OGB
+T: 1000
 
 Güterkontrollverordnung
 
@@ -5571,13 +5543,32 @@ Listen-Nr.
 
 Güterbezeichnung
 
-2B104 Ausrüstung und Prozesssteuerungen, konstruiert oder
-(M, N) geändert zur Verdichtung und Pyrolyse von StrukturVerbundwerkstoffen für Raketendüsen und Bugspitzen
-von Wiedereintrittskörpern.
+2B009 Drück- und Fliessdrückmaschinen, die nach der techni(W, N) schen Beschreibung des Herstellers mit numerischen
+Steuerungen oder Rechnersteuerungen ausgerüstet
+werden können und mit allen folgenden Eigenschaften:
 
 946.202.1
 
 Erleichterungen
+
+A.4 OGB
+T: 5000
+
+Anmerkung:
+Siehe auch Nummern 2B109 und 2B209.
+
+a. mit zwei oder mehr Achsen, bei denen mindestens zwei
+simultan für die Bahnsteuerung koordiniert werden
+können und
+b. mit einer Supportkraft grösser als 60 kN.
+Technische Anmerkung:
+Maschinen mit kombinierter Drück- und Fliessdrückfunktion
+werden im Sinne von Nummer 2B009 als Fliessdrückmaschinen
+betrachtet.
+
+2B104 Ausrüstung und Prozesssteuerungen, konstruiert oder
+(M, N) geändert zur Verdichtung und Pyrolyse von StrukturVerbundwerkstoffen für Raketendüsen und Bugspitzen
+von Wiedereintrittskörpern.
 
 A.4 OGB
 T: 1000
@@ -5608,6 +5599,19 @@ ausgerüstet werden können, auch wenn sie zum Zeitpunkt
 der Lieferung nicht damit ausgestattet sind und
 b. über mehr als zwei Achsen verfügen, die simultan für
 die Bahnsteuerung koordiniert werden können.
+85
+
+946.202.1
+
+Aussenhandel
+
+Listen-Nr.
+(Regime)
+
+Erleichterungen
+
+Güterbezeichnung
+
 Technische Anmerkungen:
 1. Maschinen mit kombinierter Fliessdrück- und Drückfunktion
 werden im Sinne von Nummer 2B109 als Fliessdrückmaschinen betrachtet.
@@ -5623,22 +5627,7 @@ A.4 OGB
 T: 1000
 
 a. Vibrationsprüfsysteme mit Rückkopplungs- oder
-Closed-Loop-Technik mit integrierter digitaler Steuerung, geeignet für Vibrationsbeanspruchungen des Prüf-
-
-85
-
-946.202.1
-
-Aussenhandel
-
-Listen-Nr.
-(Regime)
-
-Erleichterungen
-
-Güterbezeichnung
-
-lings mit grösser/gleich 10 g* rms im gesamten Frequenzbereich zwischen 20 Hz und 2000 Hz und bei
+Closed-Loop-Technik mit integrierter digitaler Steuerung, geeignet für Vibrationsbeanspruchungen des Prüflings mit grösser/gleich 10 g* rms im gesamten Frequenzbereich zwischen 20 Hz und 2000 Hz und bei
 Übertragungskräften grösser/gleich 50 kN, gemessen am
 «Prüftisch»;
 b. Digitale Steuerungen in Verbindung mit ausschliesslich
@@ -5646,43 +5635,30 @@ für Vibrationsprüfung entwickelter Software, mit einer
 Echtzeit-Bandbreite grösser/gleich 5 kHz und konstruiert zum Einsatz in den von Unternummer 2B116a erfassten Systemen;
 c. Schwingerreger (Shaker units) mit oder ohne zugehörige
 Verstärker, geeignet für Übertragungskräfte von grösser/
-gleich 50 kN, gemessen am «Prüftisch», und geeignet für
-die von Unternummer 2B116a erfassten Systeme;
+gleich 50 kN, gemessen am «Prüftisch», und geeignet
+für die von Unternummer 2B116a erfassten Systeme;
 d. Prüflingshaltevorrichtungen und Elektronikeinheiten,
 konstruiert um mehrere Schwingerreger zu einem
 Schwingerregersystem, das Übertragungskräfte grösser/
 gleich 50 kN, gemessen am «Prüftisch», erzeugen kann,
 zusammenzufassen, und geeignet für die von Unternummer 2B116a erfassten Systeme.
 Anmerkung:
-Ein «Prüftisch» im Sinne von Nummer 2B116 ist ein flacher Tisch
-oder eine flache Oberfläche ohne Aufnahmen oder Halterungen.
+Ein «Prüftisch» im Sinne von Nummer 2B116 ist ein flacher
+Tisch oder eine flache Oberfläche ohne Aufnahmen oder Halterungen.
 
 2B201
 (N)
-
-Werkzeugmaschinen, die nicht von Nummer 2B001 erfasst werden, wie folgt für das Abtragen oder Schneiden
-von Metallen, Keramiken oder Verbundwerkstoffen, die
-gemäss den technischen Spezifikationen des Herstellers
-mit elektronischen Geräten zur simultanen Bahnsteuerung in zwei oder mehr Achsen ausgerüstet werden
-können:
-a. Werkzeugmaschinen für Fräsbearbeitung mit einer der
-folgenden Eigenschaften:
-1. Positioniergenauigkeit mit allen verfügbaren Kompensationen von kleiner (besser)/gleich als 6 µm nach
-ISO 230/2 (1988) bzw. 4,5 µm nach ISO 230/2
-(1997) entlang einer Linearachse oder
-2. zwei oder mehr bahnsteuerfähigen Rundachsen;
-Anmerkung:
-Unternummer 2B201a erfasst keine Fräsmaschinen mit allen
-folgenden Eigenschaften:
-a. Verfahrweg der X-Achse grösser als 2000 mm und
-b. Gesamtpositioniergenauigkeit der X-Achse grösser
-(schlechter) als 30 µm.
 
 *
 
 86
 
-Erdbeschleunigung (9,81m/sec 2)
+Werkzeugmaschinen, die nicht von Nummer 2B001 erfasst werden, wie folgt für das Abtragen oder Schneiden
+von Metallen, Keramiken oder Verbundwerkstoffen, die
+gemäss den technischen Spezifikationen des Herstellers
+mit elektronischen Geräten zur simultanen Bahnsteuerung in zwei oder mehr Achsen ausgerüstet werden
+
+Erdbeschleunigung (9,81m/sec2)
 
 A.4 OGB
 T: 5000
@@ -5697,6 +5673,20 @@ Güterbezeichnung
 946.202.1
 
 Erleichterungen
+
+können:
+a. Werkzeugmaschinen für Fräsbearbeitung mit einer der
+folgenden Eigenschaften:
+1. Positioniergenauigkeit mit allen verfügbaren Kompensationen von kleiner (besser)/gleich als 6 µm nach
+ISO 230/2 (1988) bzw. 4,5 µm nach ISO 230/2
+(1997) entlang einer Linearachse oder
+2. zwei oder mehr bahnsteuerfähigen Rundachsen;
+Anmerkung:
+Unternummer 2B201a erfasst keine Fräsmaschinen mit allen
+folgenden Eigenschaften:
+a. Verfahrweg der X-Achse grösser als 2000 mm und
+b. Gesamtpositioniergenauigkeit der X-Achse grösser
+(schlechter) als 30 µm.
 
 b. Werkzeugmaschinen für Schleifbearbeitung mit einer
 der folgenden Eigenschaften:
@@ -5731,19 +5721,9 @@ A.4 OGB
 T: 1000
 
 a. Isostatische Pressen, mit allen folgendenden Eigenschaften:
-1. einem maximalen Arbeitsdruck grösser/gleich 69 MPa
-und
-2. einer Druckkammer mit einer lichten Weite
-(Innendurchmesser) grösser als 152 mm;
-b. besonders konstruierte Gesenke, Formen oder Steuerungen für isostatische Pressen, erfasst von 2B204a.
-Technische Anmerkung:
-In Nummer 2B204 bezieht sich die lichte Weite des Kammerraums auf die Kammer, in der sowohl die Arbeitstemperatur als
-auch der Arbeitsdruck erreicht werden, und schliesst Spannvorrichtungen nicht mit ein. Sie ist die Abmessung der kleineren
-Kammer, entweder die lichte Weite der Druckkammer oder die
-lichte Weite der isolierten Ofenkammer, je nachdem, welche der
-beiden Kammern sich innerhalb der anderen befindet.
-
-87
+1. einem maximalen Arbeitsdruck grösser/gleich 69
+MPa und
+2. einer Druckkammer mit einer lichten Weite (Innen87
 
 946.202.1
 
@@ -5752,9 +5732,18 @@ Aussenhandel
 Listen-Nr.
 (Regime)
 
+Erleichterungen
+
 Güterbezeichnung
 
-Erleichterungen
+durchmesser) grösser als 152 mm;
+b. besonders konstruierte Gesenke, Formen oder Steuerungen für isostatische Pressen, erfasst von 2B204a.
+Technische Anmerkung:
+In Nummer 2B204 bezieht sich die lichte Weite des Kammerraums auf die Kammer, in der sowohl die Arbeitstemperatur als
+auch der Arbeitsdruck erreicht werden, und schliesst Spannvorrichtungen nicht mit ein. Sie ist die Abmessung der kleineren
+Kammer, entweder die lichte Weite der Druckkammer oder die
+lichte Weite der isolierten Ofenkammer, je nachdem, welche der
+beiden Kammern sich innerhalb der anderen befindet.
 
 2B206
 (N)
@@ -5766,8 +5755,8 @@ a. Rechnergesteuerte oder numerisch gesteuerte Koordinatenmessmaschinen mit alle
 2. eine eindimensionale Längen-Messunsicherheit kleiner
 (besser)/gleich (1,25 + L/1000) µm, gemessen mit einem
 Prüfmittel mit einer Genauigkeit kleiner (besser) als 0,2
-µm (L ist die Länge in mm) (Ref. VDI/ VDE 2617 Teil 1
-und Teil 2);
+µm (L ist die Länge in mm) (Ref. VDI/ VDE 2617 Teil
+1 und Teil 2);
 b. Systeme zum simultanen Messen von Linear- und Winkelkoordinaten von Halbkugeln mit allen folgenden Eigenschaften:
 1. Messunsicherheit in jeder Achse kleiner (besser)/gleich
 3,5 µm auf 5 mm und
@@ -5792,27 +5781,15 @@ und negative Abweichungen zu, d.h. sie stellen nicht die gesamte Bandbreite dar.
 2B207
 (N)
 
+88
+
 Roboter, Endeffektoren und Steuerungen, die nicht von
 Nummer 2B007 erfasst werden, wie folgt:
 a. Roboter oder Endeffektoren, besonders konstruiert zur
-Einhaltung nationaler Sicherheitsnormen für die Handhabung hochexplosiver Stoffe (z. B. Einhaltung elektrischer Kenndaten bei hochexplosiven Stoffen),
-b. besonders konstruierte Steuerungen für einen der Roboter
-oder Endeffektoren, erfasst von Unternummer 2B207a.
+Einhaltung nationaler Sicherheitsnormen für die Hand-
 
 A.4 OGB
 T: 1000
-
-2B209
-(N)
-
-Fliessdrückmaschinen und Drückmaschinen mit Fliessdrückfunktion, die nicht von Nummer 2B009 oder
-2B109 erfasst werden, und Dorne, wie folgt:
-a. Maschinen, mit allen folgenden Eigenschaften:
-
-A.4 OGB
-T: 5000
-
-88
 
 Güterkontrollverordnung
 
@@ -5825,18 +5802,34 @@ Güterbezeichnung
 
 Erleichterungen
 
+habung hochexplosiver Stoffe (z. B. Einhaltung elektrischer Kenndaten bei hochexplosiven Stoffen),
+b. besonders konstruierte Steuerungen für einen der Roboter
+oder Endeffektoren, erfasst von Unternummer 2B207a.
+2B209
+(N)
+
+Fliessdrückmaschinen und Drückmaschinen mit
+Fliessdrückfunktion, die nicht von Nummer 2B009 oder
+2B109 erfasst werden, und Dorne, wie folgt:
+a. Maschinen, mit allen folgenden Eigenschaften:
+
+A.4 OGB
+T: 5000
+
 1. drei oder mehr Rollen (Drückrollen oder Führungsrollen)
 und
 2. nach der technischen Spezifikation des Herstellers mit numerischer Steuerung oder Rechnersteuerung ausgerüstet;
 b. Dorne zum Formen von zylindrischen Rotoren mit einem Innendurchmesser zwischen 75 mm und 400 mm.
 Anmerkung:
-Unternummer 2B209a schliesst Maschinen ein, die nur eine einzige Rolle zur Verformung des Metalls und zwei Hilfsrollen aufweisen, die den Dorn abstützen, am Verformungsprozess aber nicht
-direkt beteiligt sind.
+Unternummer 2B209a schliesst Maschinen ein, die nur eine einzige Rolle zur Verformung des Metalls und zwei Hilfsrollen aufweisen, die den Dorn abstützen, am Verformungsprozess aber
+nicht direkt beteiligt sind.
 
 2B225
 (N)
 
-Fernlenk-Manipulatoren, die für ferngesteuerte Tätigkeiten bei radiochemischen Trennprozessen oder in Heissen Zellen eingesetzt werden können, mit einer der folgenden Eigenschaften:
+Fernlenk-Manipulatoren, die für ferngesteuerte Tätigkeiten bei radiochemischen Trennprozessen oder in
+Heissen Zellen eingesetzt werden können, mit einer der
+folgenden Eigenschaften:
 
 A.4 OGB
 T:1000
@@ -5864,15 +5857,7 @@ Anmerkung: Siehe auch 3B.
 a. Öfen mit allen folgenden Eigenschaften:
 1. geeignet für Betriebstemperaturen grösser 1123 K
 (850° C),
-2. ausgerüstet mit Induktionsspulen mit einem Innendurchmesser kleiner/gleich 600 mm und
-3. konstruiert für Eingangsleistungen grösser/gleich 5 kW;
-b. Netzgeräte, besonders konstruiert für von Nummer
-2B226a erfasste Öfen, mit einer angegebenen Ausgangsleistung grösser/gleich 5 kW.
-Anmerkung:
-Unternummer 2B226a erfasst keine Öfen zur Bearbeitung von
-Halbleiterwafern.
-
-89
+2. ausgerüstet mit Induktionsspulen mit einem Innen89
 
 946.202.1
 
@@ -5881,9 +5866,17 @@ Aussenhandel
 Listen-Nr.
 (Regime)
 
+Erleichterungen
+
 Güterbezeichnung
 
-Erleichterungen
+durchmesser kleiner/gleich 600 mm und
+3. konstruiert für Eingangsleistungen grösser/gleich 5 kW;
+b. Netzgeräte, besonders konstruiert für von Nummer
+2B226a erfasste Öfen, mit einer angegebenen Ausgangsleistung grösser/gleich 5 kW.
+Anmerkung:
+Unternummer 2B226a erfasst keine Öfen zur Bearbeitung von
+Halbleiterwafern.
 
 2B227
 (N)
@@ -5896,7 +5889,7 @@ T: 1000
 a. Lichtbogenöfen (Schmelz-, Umschmelz- und Giessöfen)
 mit allen folgenden Eigenschaften:
 1. Abschmelzelektrodenvolumen zwischen 1000 cm3
-und 20 000 cm 3 und
+und 20 000 cm3 und
 2. geeignet für den Betrieb bei Schmelztemperaturen
 über 1973 K (1700 °C);
 b. Elektronenstrahlschmelzöfen und Plasma-Schmelz- oder
@@ -5925,14 +5918,6 @@ Im Sinne von Unternummer 2B228b besteht diese Ausrüstung
 betriebenen Backen zum Ausrichten der Teilrohre, steuert.
 
 c. Dorne zur Sickenformung und Gesenke zur Herstellung
-von Einfachsicken.
-Technische Anmerkung:
-Sicken gemäss Unternummer 2B228c besitzen alle folgenden
-Eigenschaften:
-1. Innendurchmesser zwischen 75 mm und 400 mm,
-2. Länge grösser/gleich 12,7 mm,
-3. Sickenhöhe grösser als 2 mm und
-4. hergestellt aus hochfesten Aluminiumlegierungen, martensitaushärtendem Stahl oder hochfesten faser- oder fadenförmigen Materialien.
 
 90
 
@@ -5941,14 +5926,23 @@ T: 1000
 
 Güterkontrollverordnung
 
-946.202.1
-
 Listen-Nr.
 (Regime)
 
 Güterbezeichnung
 
+946.202.1
+
 Erleichterungen
+
+von Einfachsicken.
+Technische Anmerkung:
+Sicken gemäss Unternummer 2B228c besitzen alle folgenden
+Eigenschaften:
+1. Innendurchmesser zwischen 75 mm und 400 mm,
+2. Länge grösser/gleich 12,7 mm,
+3. Sickenhöhe grösser als 2 mm und
+4. hergestellt aus hochfesten Aluminiumlegierungen, martensitaushärtendem Stahl oder hochfesten faser- oder fadenförmigen Materialien.
 
 2B229
 (N)
@@ -5989,20 +5983,7 @@ b. mit einer der folgenden Eigenschaften:
 kleiner (besser) als ± 1% vom Skalenendwert oder
 2. Messbereich grösser/gleich 13 kPa und Messgenauigkeit kleiner (besser) als ± 130 Pa.
 Technische Anmerkung:
-Messgenauigkeit im Sinne der Nummer 2B230 schliesst Nichtlinearität, Hysterese und Reproduzierbarkeit bei Umgebungstemperatur ein.
-
-2B231
-(N)
-
-Vakuumpumpen mit allen folgenden Eigenschaften:
-a. Ansaugdurchmesser grösser/gleich 380 mm,
-
-A.4 OGB
-T: 1000
-
-b. Saugvermögen grösser/gleich 15 m3/s und
-c. geeignet zur Erzeugung eines Endvakuumdrucks kleiner
-als 13 mPa.
+Messgenauigkeit im Sinne der Nummer 2B230 schliesst Nichtlinearität, Hysterese und Reproduzierbarkeit bei Umgebungs-
 
 91
 
@@ -6017,6 +5998,20 @@ Erleichterungen
 
 Güterbezeichnung
 
+temperatur ein.
+
+2B231
+(N)
+
+Vakuumpumpen mit allen folgenden Eigenschaften:
+a. Ansaugdurchmesser grösser/gleich 380 mm,
+
+A.4 OGB
+T: 1000
+
+b. Saugvermögen grösser/gleich 15 m3/s und
+c. geeignet zur Erzeugung eines Endvakuumdrucks kleiner
+als 13 mPa.
 Technische Anmerkungen:
 1. Das Saugvermögen wird am Messpunkt mit Stickstoffgas oder
 Luft bestimmt.
@@ -6045,7 +6040,7 @@ A.4 OGB
 T: 5000
 
 a. Reaktionsbehälter oder Reaktoren, mit oder ohne Rührer, mit einem inneren (geometrischen) Gesamtvolumen
-grösser als 0,1 m3 (100 l) und kleiner als 20 m 3
+grösser als 0,1 m3 (100 l) und kleiner als 20 m3
 (20 000 l), bei denen die medienberührenden Flächen
 ganz aus einem der folgenden Werkstoffe bestehen:
 1. Legierungen mit mehr als 25 Gew.-% Nickel und
@@ -6067,13 +6062,6 @@ ganz aus einem der folgenden Werkstoffe bestehen:
 4. Nickel oder Nickel-Legierungen mit mehr als
 40 Gew.-% Nickel,
 5. Tantal oder Tantal-Legierungen,
-6. Titan oder Titan-Legierungen oder
-7. Zirkonium oder Zirkonium-Legierungen;
-c. Lagertanks, Container oder Vorlagen mit einem inneren
-(geometrischen) Gesamtvolumen grösser als 0,1 m3
-(100 l), bei denen die medienberührenden Flächen ganz
-aus einem der folgenden Werkstoffe bestehen:
-
 92
 
 Güterkontrollverordnung
@@ -6087,7 +6075,13 @@ Güterbezeichnung
 
 Erleichterungen
 
-1. Legierungen mit mehr als 25 Gew.-% Nickel und
+6. Titan oder Titan-Legierungen oder
+7. Zirkonium oder Zirkonium-Legierungen;
+c. Lagertanks, Container oder Vorlagen mit einem inneren
+(geometrischen) Gesamtvolumen grösser als 0,1 m3
+(100 l), bei denen die medienberührenden Flächen ganz
+aus einem der folgenden Werkstoffe bestehen:.
+Legierungen mit mehr als 25 Gew.-% Nickel und
 20 Gew.-% Chrom,
 2. Fluorpolymere,
 3. Glas oder Email,
@@ -6120,13 +6114,7 @@ Werkstoffe bestehen:
 6. Tantal oder Tantal-Legierungen,
 7. Titan oder Titan-Legierungen oder
 8. Zirkonium oder Zirkonium-Legierungen;
-f. fernbedienbare Abfülleinrichtungen, bei denen die medienberührenden Flächen ganz aus einem der folgenden
-Werkstoffe bestehen:
-1. Legierungen mit mehr als 25 Gew.-% Nickel und
-20 Gew.-% Chrom oder
-2. Nickel oder Nickel-Legierungen mit mehr als
-40 Gew.-% Nickel;
-93
+f. fernbedienbare Abfülleinrichtungen, bei denen die me93
 
 946.202.1
 
@@ -6139,6 +6127,12 @@ Erleichterungen
 
 Güterbezeichnung
 
+dienberührenden Flächen ganz aus einem der folgenden
+Werkstoffe bestehen:
+1. Legierungen mit mehr als 25 Gew.-% Nickel und
+20 Gew.-% Chrom oder
+2. Nickel oder Nickel-Legierungen mit mehr als
+40 Gew.-% Nickel;
 g. Ventile mit Mehrfachdichtung und LeckdetektorAnschluss, Faltenbalgventile, Rückschlagventile oder
 Membranventile, bei denen die medienberührenden Flächen ganz aus einem der folgenden Werkstoffe bestehen:
 1. Legierungen mit mehr als 25 Gew.-% Nickel und
@@ -6173,13 +6167,6 @@ unter Standard-Bedingungen von 273 K [0 °C] und
 ganz aus einem der folgenden Werkstoffe bestehen:
 1. Legierungen mit mehr als 25 Gew.-% Nickel und
 20 Gew.-% Chrom,
-2. Keramik,
-3. Ferrosiliziumguss,
-4. Fluorpolymere,
-5. Glas oder Email,
-6. Grafit,
-7. Nickel oder Nickel-Legierungen mit mehr als
-40 Gew.-% Nickel,
 94
 
 Güterkontrollverordnung
@@ -6193,13 +6180,28 @@ Güterbezeichnung
 
 Erleichterungen
 
+2.
+3.
+4.
+5.
+6.
+7.
+
+Keramik,
+Ferrosiliziumguss,
+Fluorpolymere,
+Glas oder Email,
+Grafit,
+Nickel oder Nickel-Legierungen mit mehr als
+40 Gew.-% Nickel,
 8. Tantal oder Tantal-Legierungen,
 9. Titan oder Titan-Legierungen oder
 10. Zirkonium oder Zirkonium-Legierungen;
 j. Verbrennungseinrichtungen, entwickelt zur Vernichtung
 der in Nummer 1C350 genannten Substanzen, mit besonders entwickelten Abfall-Zuführungssystemen, speziellen Handhabungseinrichtungen und einer durchschnittlichen Brennraumtemperatur grösser als 1273 K
 (1000 °C), wobei die medienberührenden Flächen des
-Zuführungssystems ganz aus einem der folgenden Werkstoffe bestehen:
+Zuführungssystems ganz aus einem der folgenden
+Werkstoffe bestehen:
 1. Legierungen mit mehr als 25 Gew.-% Nickel und
 20 Gew.-% Chrom,
 2. Keramik oder
@@ -6215,7 +6217,7 @@ A.4 frei
 T: 5000
 
 a. entwickelt für den kontinuierlichen Betrieb und verwendbar für die Detektion von chemischen Kampfstoffen oder den in Nummer 1C350 genannten Substanzen
-unterhalb einer Konzentration von 0,3 mg/m 3 oder
+unterhalb einer Konzentration von 0,3 mg/m3 oder
 b. entwickelt für die Detektion cholinesterase-hemmender
 Wirkung.
 2B352
@@ -6232,15 +6234,8 @@ oder P4;
 Technische Anmerkung:
 Die Sicherheitsstufen P3 oder P4 (BL3, BL4, L3, L4) entsprechen der Definition im WHO-Handbuch «Laboratory Biosafety» (Genf, 1993, 2. Auflage).
 
-b. Fermenter, geeignet zur Kultivierung pathogener Mikroorganismen oder Viren oder geeignet zur Erzeugung von
-Toxinen, ohne Aerosolfreisetzung, mit einer Gesamtkapazität grösser/gleich 100 l;
-Technische Anmerkung:
-Fermenter schliessen Bioreaktoren, Chemostate und kontinuierliche Fermentationssysteme ein.
-
-c. Zentrifugalseparatoren, geeignet zur kontinuierlichen
-Trennung ohne Aerosolfreisetzung, mit allen folgenden
-Eigenschaften:
-95
+b. Fermenter, geeignet zur Kultivierung pathogener Mikroorganismen oder Viren oder geeignet zur Erzeugung
+von Toxinen, ohne Aerosolfreisetzung, mit einer Ge95
 
 946.202.1
 
@@ -6253,6 +6248,13 @@ Erleichterungen
 
 Güterbezeichnung
 
+samtkapazität grösser/gleich 100 l;
+Technische Anmerkung:
+Fermenter schliessen Bioreaktoren, Chemostate und kontinuierliche Fermentationssysteme ein.
+
+c. Zentrifugalseparatoren, geeignet zur kontinuierlichen
+Trennung ohne Aerosolfreisetzung, mit allen folgenden
+Eigenschaften:
 1. Durchflussrate grösser als 100 l/h,
 2. Bestandteile aus poliertem Edelstahl oder Titan,
 3. Doppel- oder Mehrfachdichtung im Dampfsterilisationsbereich und
@@ -6290,12 +6292,7 @@ Datenverarbeitungsprogramme (Software)
 
 2D001 Software, andere als von Nummer 2D002 erfasst, beson(W, N) ders entwickelt oder geändert für die Entwicklung, Her(M)
 stellung oder Verwendung von Ausrüstung, die von
-Nummer 2A001 oder 2B001 bis 2B009 erfasst wird.
-2D002
-
 96
-
-Software für elektronische Bauteile, auch wenn sie in einem elektronischen Bauteil oder System dauerhaft gespeichert ist, die solche Bauteile oder Systeme zu Funktionen einer numerischen Steuerung mit einer der folgenden Eigenschaften befähigt:
 
 A.4 OGB
 T: keine
@@ -6310,6 +6307,12 @@ Güterbezeichnung
 946.202.1
 
 Erleichterungen
+
+Nummer 2A001 oder 2B001 bis 2B009 erfasst wird.
+2D002
+
+Software für elektronische Bauteile, auch wenn sie in
+einem elektronischen Bauteil oder System dauerhaft gespeichert ist, die solche Bauteile oder Systeme zu Funktionen einer numerischen Steuerung mit einer der folgenden Eigenschaften befähigt:
 
 (W, N) a. mehr als vier interpolierende Achsen können simultan
 zur Bahnsteuerung koordiniert werden oder
@@ -6379,23 +6382,10 @@ Technologie
 A.4 OGB
 T: keine
 
-2E002 Technologie entsprechend der Allgemeinen Technologie(W, M) Anmerkung für die Herstellung von Ausrüstung, die von
-(N, A) Nummer 2A oder 2B erfasst wird.
+2E002 Technologie entsprechend der Allgemeinen Technologie(W, M) Anmerkung für die Herstellung von Ausrüstung, die
 
 A.4 OGB
 T: keine
-
-2E003
-(W)
-
-A.4 frei
-T: keine
-
-Technologie wie folgt:
-a. Technologie für die Entwicklung von interaktiver Grafik
-als integraler Bestandteil numerischer Steuerungen zur
-Vorbereitung oder Änderung von Teileprogrammen;
-
 97
 
 946.202.1
@@ -6405,10 +6395,21 @@ Aussenhandel
 Listen-Nr.
 (Regime)
 
-Erleichterungen
-
 Güterbezeichnung
 
+Erleichterungen
+
+(N, A)
+
+von Nummer 2A oder 2B erfasst wird.
+
+2E003
+(W)
+
+Technologie wie folgt:
+a. Technologie für die Entwicklung von interaktiver Grafik
+als integraler Bestandteil numerischer Steuerungen zur
+Vorbereitung oder Änderung von Teileprogrammen;
 b. Technologie für metallbearbeitende Fertigungsverfahren
 wie folgt:
 1. Technologie für den Entwurf von Werkzeugen, Gesenken oder Spannvorrichtungen, besonders entwickelt für eines der folgenden Verfahren:
@@ -6439,10 +6440,12 @@ hydraulischen Streckziehpressen und dazugehörigen
 Formwerkzeugen zur Fertigung von Bauelementen für
 Flugzeugzellen;
 d. Technologie für die Entwicklung von Generatoren für
-die Erstellung von Steuerbefehlen für Werkzeugmaschinen (z. B. Teileprogramme) aus Konstruktionsdaten innerhalb der numerischen Steuerungen;
-e. Technologie für die Entwicklung von IntegrationsSoftware zum Einfügen von Expertensystemen in numerische Steuerungen zur weitgehenden Unterstützung von
-Entscheidungen im maschinennahen Bereich;
+die Erstellung von Steuerbefehlen für Werkzeugmaschi-
+
 98
+
+A.4 frei
+T: keine
 
 946.202.1
 
@@ -6455,6 +6458,9 @@ Güterbezeichnung
 
 Erleichterungen
 
+nen (z. B. Teileprogramme) aus Konstruktionsdaten innerhalb der numerischen Steuerungen;
+e. Technologie für die Entwicklung von IntegrationsSoftware zum Einfügen von Expertensystemen in numerische Steuerungen zur weitgehenden Unterstützung von
+Entscheidungen im maschinennahen Bereich;
 f. Technologie für das Aufbringen von anorganischen
 Auflageschichten oder anorganischen oberflächenverändernden Schichten (gemäss Spalte 3 der nachstehenden
 Tabelle) auf Substrate für nichtelektronische Anwendungen (gemäss Spalte 2 der nachstehenden Tabelle)
@@ -6506,14 +6512,6 @@ Aluminide für Innenbetung aus der Gasphase
 schichtungen
 (CVD-Beschichten)
 Keramik (19) und Glas mit Silicide
-niedriger WärmeausCarbide
-dehnung (14)
-Dielektrische Schichten
-(15)
-Diamant
-Diamantartiger Kohlenstoff
-(17)
-
 99
 
 946.202.1
@@ -6526,6 +6524,14 @@ Aussenhandel
 
 3. Schichten
 
+niedriger Wärmeausdehnung (14)
+
+Carbide
+Dielektrische Schichten
+(15)
+Diamant
+Diamantartiger Kohlenstoff
+(17)
 Kohlenstoff-Kohlenstoff-, Silicide
 Keramik- und MetallCarbide
 Matrix-Verbundwerkstoffe Hochschmelzende Metalle
@@ -6539,8 +6545,8 @@ Gesintertes
 Carbide
 Wolframcarbid (16),
 Wolfram
-Silicium Carbid (18)
 Mischschichten daraus (4)
+Silicium Carbid (18)
 Dielektrische Schichten
 (15)
 Molybdän und
@@ -6569,18 +6575,13 @@ ten mittels
 Elektronenstrahl
 (EB-PVD)
 
+100
+
 Legierte Silicide
 Legierte Aluminide (2)
 MCrAlX (5)
 Modifiziertes Zirkoniumdioxid (12)
 Silicide
-Aluminide
-Mischschichten daraus (4)
-Keramik (19) und Glas mit Dielektrische Schichten
-niedriger Wärmeaus(15)
-dehnung (14)
-
-100
 
 946.202.1
 
@@ -6592,6 +6593,11 @@ Güterkontrollverordnung
 
 3. Schichten
 
+Aluminide
+Mischschichten daraus (4)
+Keramik (19) und Glas mit Dielektrische Schichten
+niedriger Wärmeaus(15)
+dehnung (14)
 Korrosionsbeständiger
 Stahl (7)
 
@@ -6600,16 +6606,16 @@ Modifiziertes Zirkoniumdioxid (12)
 Mischschichten daraus (4)
 Kohlenstoff-Kohlenstoff-, Silicide
 Keramik- und MetallCarbide
-Matrix-VerbundwerkHochschmelzende Metalle
+Hochschmelzende Metalle
+Matrix-VerbundwerkMischichten daraus (4)
 stoffe
-Mischichten daraus (4)
 Dielektrische Schichten
 (15)
 Bornitrid
 Gesintertes WolframCarbide
 carbid (16), SiliciumWolfram
-carbid (18)
 Mischschichten daraus (4)
+carbid (18)
 Dielektrische Schichten
 (15)
 Molybdän und
@@ -6630,10 +6636,10 @@ Boride
 Nitride
 B) 2. Ionenunterstütztes Keramik (19) und Glas mit Dielektrische Schichten
 PVD-Beschichten niedriger Wärmeausdeh- (15)
-mittels Widernung (14)
 Diamantartiger Kohlenstoff
-standsheizung (PVD)
+mittels Widernung (14)
 (17)
+standsheizung (PVD)
 (Ionenplattieren)
 Kohlenstoff-Kohlenstoff-, Dielektrische Schichten
 Keramik- und Metall(15)
@@ -6644,13 +6650,6 @@ Gesintertes Wolframcarbid Dielektrische Schichten
 Molybdän und Molybdän- Dielektrische Schichten
 legierungen
 (15)
-Beryllium und Beryllium- Dielektrische Schichten
-legierungen
-(15)
-Werkstoffe für Sensoren- Dielektrische Schichten
-fenster (9)
-(15)
-
 101
 
 946.202.1
@@ -6662,6 +6661,14 @@ Aussenhandel
 2. Substrat
 
 3. Schichten
+
+Beryllium und Berylliumlegierungen
+Werkstoffe für Sensorenfenster (9)
+
+Dielektrische Schichten
+(15)
+Dielektrische Schichten
+(15)
 
 B) 3. PVD-Beschichten: Keramik (19) und Glas mit Silicide
 Laser-Verdampfung niedriger Wärmeausdeh- Dielektrische Schichten
@@ -6703,10 +6710,6 @@ ohne direkten Pulverkontakt
 (out-of-pack) (10):
 Siehe oben unter A]
 
-Legierte Silicide
-Legierte Aluminide (2)
-MCrAlX (5)
-
 Boride
 Carbide
 Nitride
@@ -6719,14 +6722,14 @@ Matrix-Verbundwerkstoffe Mischschichten
 daraus (4)
 Titanlegierungen (13)
 
+102
+
+Legierte Silicide
+Legierte Aluminide (2)
+MCrAlX (5)
+
 Silicide
 Aluminide
-Legierte Aluminide (2)
-Hochschmelzende Metalle Silicide
-und Legierungen (8)
-Oxide
-
-102
 
 946.202.1
 
@@ -6738,25 +6741,20 @@ Güterkontrollverordnung
 
 3. Schichten
 
+Legierte Aluminide (2)
+Hochschmelzende Metalle Silicide
+und Legierungen (8)
+Oxide
 D) Plasmaspritzen
 
 Superlegierungen
-
-E) Schlickerbeschichten
-
-Hochschmelzende Metalle Aufgeschmolzene Silicide
-und Legierungen (8)
-Aufgeschmolzene Aluminide, ausgenommen für Widerstandsheizelemente
-Kohlenstoff-Kohlenstoff-, Silicide
-Keramik- und MetallCarbide
-Matrix-Verbundwerkstoffe Mischschichten daraus (4)
 
 MCrAlX (5)
 Modifiziertes Zirkoniumdioxid (12)
 Mischschichten daraus (4)
 Nickel-Grafit-Einlaufbeläge
 Ni-Cr-Al-haltige Einlaufbeläge
-Al-Si-Polyester-Einlaufbeläge
+Al-Si-PolyesterEinlaufbeläge
 Legierte Aluminide (2)
 Aluminiumlegierungen (6) MCrAlX (5)
 Modifiziertes Zirkoniumdioxid (12)
@@ -6777,20 +6775,21 @@ Aluminide
 Legierte Aluminide (2)
 Nickel-Grafit-Einlaufbeläge
 Ni-Cr-Al-haltige Einlaufbeläge
-Al-Si-Polyester-Einlaufbeläge
+Al-Si-PolyesterEinlaufbeläge
 Polyester
 
+E) Schlickerbeschichten
+
+Hochschmelzende Metalle Aufgeschmolzene Silicide
+Aufgeschmolzene Aluminiund Legierungen (8)
+de, ausgenommen für Widerstandsheizelemente
+Kohlenstoff-Kohlenstoff-, Silicide
+Keramik- und MetallCarbide
+Matrix-Verbundwerkstoffe Mischschichten daraus (4)
+
 F) Kathodenzerstäubungs- Superlegierungen
-beschichtung
-(Sputtern/Aufstäuben)
 
 Legierte Silicide
-Legierte Aluminide (2)
-Mit Edelmetallen modifizierte Aluminide (3)
-MCrAlX (5)
-Modifiziertes Zirkoniumdioxid (12)
-Platin
-Mischschichten daraus (4)
 
 103
 
@@ -6802,10 +6801,33 @@ Aussenhandel
 
 2. Substrat
 
-3. Schichten
+beschichtung (Sputtern/Aufstäuben)
 
+Legierte Aluminide (2)
+Mit Edelmetallen modifizierte Aluminide (3)
+MCrAlX (5)
+Modifiziertes Zirkoniumdioxid (12)
+Platin
+Mischschichten daraus (4)
 Keramik und Glas mit
 niedriger Wärmeausdehnung (14)
+
+Titanlegierungen (13)
+
+Kohlenstoff-Kohlenstoff-,
+Keramik- und MetallMatrix-Verbundwerkstoffe
+
+Gesintertes Wolframcarbid (16),
+Siliciumcarbid (18)
+Molybdän und Molybdänlegierungen
+Beryllium und Berylliumlegierungen
+Werkstoffe für Sensorenfenster (9)
+Hochschmelzende Metalle
+und Legierungen (8)
+
+104
+
+3. Schichten
 
 Silicide
 Platin
@@ -6813,7 +6835,6 @@ Mischschichten daraus (4)
 Dielektrische Schichten (15)
 Diamantartiger Kohenstoff
 (17)
-Titanlegierungen (13)
 Boride
 Nitride
 Oxide
@@ -6821,58 +6842,59 @@ Silicide
 Aluminide
 Legierte Aluminide (2)
 Carbide
-Kohlenstoff-Kohlenstoff-, Silicide
-Keramik- und MetallCarbide
-Matrix-Verbundwerkstoffe Hochschmelzende Metalle
+Silicide
+Carbide
+Hochschmelzende Metalle
 Mischschichten daraus (4)
 Dielektrische Schichten (15)
 Bornitrid
-Gesintertes WolframCarbide
-carbid (16),
+Carbide
 Wolfram
-Siliciumcarbid (18)
 Mischschichten daraus (4)
 Dielektrische Schichten (15)
 Bornitrid
-Molybdän und Molybdän- Dielektrische Schichten
-legierungen
+Dielektrische Schichten
 (15)
-Beryllium und Beryllium- Boride
-legierungen
+Boride
 Dielektrische Schichten (15)
 Beryllium
-Werkstoffe für SensorenDielektrische Schichten (15)
-fenster (9)
+Dielektrische Schichten (15)
 Diamantartiger Kohlenstoff
 (17)
-Hochschmelzende Metalle Aluminide
-und Legierungen (8)
+Aluminide
 Silicide
 Oxide
 Carbide
+
+946.202.1
+
+Güterkontrollverordnung
+
+1. Beschichtungsverfahren (1)
+
+2. Substrat
+
+3. Schichten
+
 G) Ionenimplantation
 
 Hochwarmfeste
 Lagerstähle
-Titanlegierungen (13)
 
 Zusatz von Chrom,
-Tantal oder Niob
-(Columbium)
+Tantal oder Niob (Columbium)
 Boride
 Nitride
 Boride
 
+Titanlegierungen (13)
 Beryllium und
 Berylliumlegierungen
-Gesintertes Wolframcarid Carbide
+Gesintertes Wolframcarid
 (16)
+
+Carbide
 Nitride
-104
-
-Güterkontrollverordnung
-
-946.202.1
 
 Anmerkungen zur Tabelle – Abscheidungsverfahren:
 1. Die «Beschichtungsverfahren» schliessen das Ausbessern und Erneuern von Schichten
@@ -6884,7 +6906,7 @@ durch ein anderes Beschichtungsverfahren aufgebracht wird/werden.
 4. Der Ausdruck «Mischungen hiervon» schliesst infiltrierten Werkstoff, abgestufte Zusammensetzungen, Simultanabscheidungen und Mehrschichten-Abscheidungen ein. Sie werden durch Anwendung eines oder mehrerer der in der Tabelle aufgeführten Beschichtungsverfahren hergestellt.
 5. «MCrAlX» bezieht sich auf eine Beschichtungslegierung, bei der «M» für Cobalt, Eisen,
 Nickel oder Kombinationen aus diesen Elementen und «X» für Hafnium, Yttrium, Silicium, Tantal in jeder gewünschten Menge oder für sonstige beabsichtigte Zusätze über
-0,01 Masseprozent in unterschiedlichen Verhältnissen und Mischungen steht, ausgeno mmen
+0,01 Masseprozent in unterschiedlichen Verhältnissen und Mischungen steht, ausgenommen
 a. CoCrAlY-Schichten, die weniger als 22 Masseprozent Chrom, weniger als 7 Masseprozent Aluminium und weniger als 2 Masseprozent Yttrium enthalten,
 b. CoCrAlY-Schichten, die 22 bis 24 Masseprozent Chrom, 10 bis 12 Masseprozent
 Aluminium und 0,5 bis 0,7 Masseprozent Yttrium enthalten, oder
@@ -6901,13 +6923,7 @@ Metallhalogenide: Werkstoffe für Sensorenfenster mit einem Durchmesser von mehr
 10. Kategorie 2 erfasst nicht die Technologie für das Pack-Beschichten im Einzelschrittverfahren von massiven Turbinenschaufelblättern.
 11. Polymere wie folgt: Polyimid, Polyester, Polysulfid, Polycarbonate und Polyurethane.
 12. «Modifiziertes Zirkoniumdioxid» bezieht sich auf Zirkoniumdioxid mit Zusätzen von anderen Metalloxiden (z. B. Calciumoxid, Magnesiumoxid, Yttriumoxid, Hafniumoxid,
-Seltenerdoxide) zur Stabilisierung bestimmter Kristallphasen und Phasenzusammensetzungen. Wärmedämmschichten aus Zirkoniumdioxid, das durch Mischung oder Verschmelzung mit Calciumoxid oder Magnesiumoxid modifiziert wurde, werden nicht erfasst.
-13. «Titanlegierungen» beziehen sich auf in der Luft- und Raumfahrt verwendete Legierungen, die über eine Zugfestigkeit von 900 MPa oder mehr verfügen, gemessen bei einer
-Temperatur von 293 K (20 °C).
-14. «Glas mit niedriger Wärmeausdehnung» bezieht sich auf Glas mit einem Wärmeausdehnungskoeffizienten von 1 × 10–7 K–1 oder weniger, gemessen bei einer Temperatur von
-293 K (20 °C).
-15. «Dielektrische Schichten» sind Mehrfachschichten aus Isolierstoffen, wobei die Interferenzeigenschaften eines Schichtsystems, das aus Werkstoffen mit unterschiedlichem Brechungsindex besteht, zur Reflexion, Transmission oder Absorption von Wellen verschiedener Längenbereiche verwendet werden. «Dielektrische Schichten» bestehen aus mehr
-als vier dielektrischen Lagen oder mehr als vier Dielektrikum/Metall-Verbundwerkstofflagen.
+Seltenerdoxide) zur Stabilisierung bestimmter Kristallphasen und Phasenzusammensetzungen. Wärmedämmschichten aus Zirkoniumdioxid, das durch Mischung oder Ver-
 
 105
 
@@ -6915,12 +6931,18 @@ als vier dielektrischen Lagen oder mehr als vier Dielektrikum/Metall-Verbundwerk
 
 Aussenhandel
 
+schmelzung mit Calciumoxid oder Magnesiumoxid modifiziert wurde, werden nicht erfasst.
+13. «Titanlegierungen» beziehen sich auf in der Luft- und Raumfahrt verwendete Legierungen, die über eine Zugfestigkeit von 900 MPa oder mehr verfügen, gemessen bei einer
+Temperatur von 293 K (20 °C).
+14. «Glas mit niedriger Wärmeausdehnung» bezieht sich auf Glas mit einem Wärmeausdehnungskoeffizienten von 1 × 10–7 K–1 oder weniger, gemessen bei einer Temperatur von
+293 K (20 °C).
+15. «Dielektrische Schichten» sind Mehrfachschichten aus Isolierstoffen, wobei die Interferenzeigenschaften eines Schichtsystems, das aus Werkstoffen mit unterschiedlichem Brechungsindex besteht, zur Reflexion, Transmission oder Absorption von Wellen verschiedener Längenbereiche verwendet werden. «Dielektrische Schichten» bestehen aus mehr
+als vier dielektrischen Lagen oder mehr als vier Dielektrikum/Metall-Verbundwerkstofflagen.
 16. «Gesintertes Wolframcarbid» bezieht sich nicht auf Werkstoffe für Schneid- und Formwerkzeuge aus Wolframcarbid/(Cobalt, Nickel), Titancarbid/(Cobalt, Nickel), Chromcarbid/Nickel-Chrom und Chromcarbid/Nickel.
 17. Technologie, besonders entwickelt zum Abscheiden von diamantartigem Kohlenstoff auf
 den folgenden Gegenständen unterliegt nicht der Ausfuhrgenehmigungspflicht:
-Festplatten und Festplattenköpfe, Polycarbonat-Brillengläser, Ausrüstung für die Herstellung von Einwegartikeln, Bäckereiausrüstung, Ventile für Wasserhähne, Lautsprechermembranen, Teile für Automobilmotoren, spangebende Werkzeuge, Stanz- und
-Presswerkzeuge, für Kameras und Teleskope entwickelte hochwertige Linsen, Ausrüstung
-für Büroautomation, Mikrophone oder medizinische Geräte.
+Festplatten und Festplattenköpfe, Polycarbonat-Brillengläser, Ausrüstung für die Herstellung von Einwegartikeln, Bäckereiausrüstung, Ventile für Wasserhähne, Lautsprechermembranen, Teile für Automobilmotoren, spangebende Werkzeuge, Stanz- und Presswerkzeuge, für Kameras und Teleskope entwickelte hochwertige Linsen, Ausrüstung für
+Büroautomation, Mikrophone oder medizinische Geräte.
 18. «Siliziumkarbid» schliesst nicht Materialien für spanende und umformende Werkzeuge
 ein.
 19. Keramiksubstrate, wie sie in dieser Position benutzt werden, beinhalten nicht Keramikmaterialien mit einem Anteil grösser/gleich 5 Gew.-% an Lehm oder Bindemittel als separater Bestandteil oder als Kombination.
@@ -6945,6 +6967,13 @@ wobei Wärmeenergie zum Verdampfen des Schichtwerkstoffes eingesetzt wird. Bei d
 Abscheidung auf entsprechend positionierten Substraten aufgebracht.
 Die Zufuhr von Gasen in die Vakuumkammer während des Beschichtungsvorgangs zum
 Zwecke der Synthese von zusammengesetzten Schichten ist eine übliche Variante dieses
+
+106
+
+Güterkontrollverordnung
+
+946.202.1
+
 Verfahrens.
 Die Verwendung von Ionen- oder Elektronenstrahlen oder von Plasma zur Einleitung oder
 Förderung des Abscheidungsvorgangs ist ebenfalls eine übliche Variante dieses Verfahrens. Der Einsatz von Monitoren zur Messung der optischen Eigenschaften und der
@@ -6956,26 +6985,18 @@ Spezifische TE-PVD-Verfahren sind folgende:
 aus verdampftem Beschichtungsmaterial erzeugt wird.
 3. Bei der Laser-Verdampfung werden zum Verdampfen des Beschichtungsmaterials Impulslaser oder Dauerstrich-Laser verwendet.
 
-106
-
-Güterkontrollverordnung
-
 c.
 
 d.
 
 e.
 
-f.
-
-946.202.1
-
 4. Bei der Kathodenzerstäubung durch Bogenentladung (Arc-Verdampfen) wird eine
 selbstverzehrende Kathode verwendet, die aus dem Beschichtungsmaterial besteht. Dabei wird durch den Momentkontakt einer geerdeten Zündelektrode auf der Kathodenoberfläche eine Lichbogenentladung ausgelöst. Durch die kontrollierte Bewegung
 des Lichtbogens wird die Kathodenoberfläche abgetragen, wobei ein hochionisiertes
 Plasma entsteht. Als Anode kann entweder ein am Rande der Kathode über einen Isolator angebrachter Kegel oder die Kammer selbst verwendet werden. Bei nicht geradliniger Abscheidung wird an das Substrat eine Vorspannung angelegt.
 Anmerkung:
-Diese Definition beinhaltet nicht die Kathodenzerstäubungsabscheidung mit unko ntrollierter Bogenentladung und Substraten ohne Vorspannung.
+Diese Definition beinhaltet nicht die Kathodenzerstäubungsabscheidung mit unkontrollierter Bogenentladung und Substraten ohne Vorspannung.
 5. Ionenplattieren ist eine spezielle Variante eines allgemeinen TE-PVD-Verfahrens, bei
 dem ein Plasma oder eine Ionenquelle zur Ionisierung des Beschichtungsmaterials verwendet und an das Substrat eine negative Vorspannung angelegt wird, um die Abscheidung des Beschichtungsmaterials aus dem Plasma zu fördern. Die Einbringung
 von reaktiven Stoffen, die Verdampfung von Feststoffen im Reaktionsbehälter und der
@@ -7001,23 +7022,26 @@ mehr als 750 m/s bei einer Temperatur von 293 K (20 °C) und einem Druck von 0,1
 Schlickerbeschichten (Aufbringen von Schichten durch Aufschlämmen) ist ein Verfahren
 zur Herstellung von oberflächenverändernden Schichten oder Auflageschichten, bei dem
 ein Metall- oder Keramikpulver zusammen mit einem organischen Binder in einer Flüssigkeit suspendiert und durch Aufspritzen, Tauchen oder Aufpinseln auf ein Substrat aufgebracht wird. Die gewünschte Schicht wird anschliessend durch Luft- oder Ofentrocknung und Wärmebehandlung gebildet.
-Kathodenzerstäubungsbeschichtung (Sputtern/Aufstäuben) ist ein Verfahren zur Herstellung von Auflageschichten, das auf dem Prinzip der Impulsübertragung beruht. Dabei
-werden positiv geladene Ionen mit Hilfe eines elektrischen Feldes auf die Oberfläche eines
-Targets (Beschichtungsmaterial) geschossen. Die Bewegungsenergie der auftreffenden Ionen reicht aus, um Atome aus der Oberfläche des Targets herauszulösen, die sich auf einem entsprechend angebrachten Substrat niederschlagen.
-Anmerkungen:
-1. Die Tabelle bezieht sich ausschliesslich auf das Abscheiden mittels Trioden- oder Magnetronanlagen oder reaktivem Aufstäuben, wodurch die Haftfestigkeit der Schicht und
-die Beschichtungsrate erhöht werden, sowie auf das beschleunigte Aufstäuben mittels
-einer am Target anliegenden HF-Spannung, wodurch nichtmetallische Schichtwerkstoffe zerstäubt werden können.
-2. Ionenstrahlen mit niedriger Energie (weniger als 5 keV) können verwendet werden, um
-die Abscheidung zu aktivieren.
 
 107
 
 946.202.1
 
-g.
-
 Aussenhandel
+
+f.
+
+Kathodenzerstäubungsbeschichtung (Sputtern/Aufstäuben) ist ein Verfahren zur Herstellung von Auflageschichten, das auf dem Prinzip der Impulsübertragung beruht. Dabei
+werden positiv geladene Ionen mit Hilfe eines elektrischen Feldes auf die Oberfläche eines
+Targets (Beschichtungsmaterial) geschossen. Die Bewegungsenergie der auftreffenden Ionen reicht aus, um Atome aus der Oberfläche des Targets herauszulösen, die sich auf einem entsprechend angebrachten Substrat niederschlagen.
+Anmerkungen:
+1. Die Tabelle bezieht sich ausschliesslich auf das Abscheiden mittels Trioden- oder Magnetronanlagen oder reaktivem Aufstäuben, wodurch die Haftfestigkeit der Schicht
+und die Beschichtungsrate erhöht werden, sowie auf das beschleunigte Aufstäuben
+mittels einer am Target anliegenden HF-Spannung, wodurch nichtmetallische Schichtwerkstoffe zerstäubt werden können.
+2. Ionenstrahlen mit niedriger Energie (weniger als 5 keV) können verwendet werden, um
+die Abscheidung zu aktivieren.
+
+g.
 
 Ionenimplantation ist ein oberflächenveränderndes Beschichtungsverfahren, bei dem das
 zu legierende Element ionisiert, durch ein Spannungsgefälle beschleunigt und in die Oberfläche des Substrats implantiert wird. Dies schliesst Verfahren ein, bei denen neben der
@@ -7036,28 +7060,24 @@ Allgemeine Elektronik
 3A
 
 Systeme, Ausrüstung und Bestandteile
-
-Erleichterungen
-
 Anmerkungen zu Nummer 3A:
 1. Die Erfassung der in den Nummern 3A001 oder 3A002 – ohne
 die Unternummern 3A001a3 bis 3A001a10 oder 3A001a12 –
 beschriebenen Ausrüstung, Baugruppen und Bauelemente, die
 besonders konstruiert sind oder dieselben Funktionsmerkmale
 wie andere Waren aufweisen, richtet sich nach deren Erfassungsstatus.
-2. Die Erfassung der in den Unternummern 3A001a3 bis 3A001a9
-oder 3A001a12 beschriebenen integrierten Schaltungen, die
-festprogrammiert sind oder für eine bestimmte Funktion entwickelt wurden, richtet sich nach dem Erfassungsstatus der
-Waren, in denen sie verwendet werden.
+2. Die Erfassung der in den Unternummern 3A001a3 bis
+3A001a9 oder 3A001a12 beschriebenen integrierten Schaltungen, die festprogrammiert sind oder für eine bestimmte Funktion entwickelt wurden, richtet sich nach dem Erfassungsstatus
+der Waren, in denen sie verwendet werden.
 Ergänzende Anmerkungen:
 1. Wenn der Hersteller oder Ausführer den Erfassungsstatus
 der anderen für die Endbenutzung vorgesehenen Ware nicht
 festlegen kann, richtet sich die Erfassung der integrierten
 Schaltungen nach den Unternummern 3A001a3 bis
 3A001a9 oder 3A001a12.
-2. Ist die integrierte Schaltung aus Silizium und ein Mikrocomputer oder Mikrocontroller gemäss Unternummer 3A001a3
-mit einer Datenwortlänge von kleiner/gleich 8 bit, gelten die
-Grenzwerte von Unternummer 3A001a3.
+2. Ist die integrierte Schaltung aus Silizium und ein Mikrocomputer oder Mikrocontroller gemäss Unternummer
+3A001a3 mit einer Datenwortlänge von kleiner/gleich 8 bit,
+gelten die Grenzwerte von Unternummer 3A001a3.
 
 3A001
 
@@ -7065,7 +7085,24 @@ Elektronische Bauelemente und Baugruppen wie folgt:
 a. integrierte Schaltungen für allgemeine Anwendungen
 wie folgt:
 Anmerkungen:
-1. Die Erfassung von (fertigen oder noch nicht fertigen) Wafern, deren Funktion festliegt, richtet sich nach den Parametern von Unternummer 3A001a.
+1. Die Erfassung von (fertigen oder noch nicht fertigen) Wa-
+
+108
+
+Erleichterungen
+
+Güterkontrollverordnung
+
+Listen-Nr.
+(Regime)
+
+Güterbezeichnung
+
+946.202.1
+
+Erleichterungen
+
+fern, deren Funktion festliegt, richtet sich nach den Parametern von Unternummer 3A001a.
 2. Zu den integrierten Schaltungen gehören:
 – monolithisch integrierte Schaltungen,
 – integrierte Hybrid-Schaltungen,
@@ -7076,25 +7113,12 @@ Schaltungen in SOS-Technologie,
 
 (W, N)
 
-108
+(W)
 
 1. integrierte Schaltungen, entwickelt oder ausgelegt für
 eine der folgenden Strahlungsfestigkeiten:
 a. Gesamtdosis grösser/gleich 5 × 103 Gy (Si) oder
 b. Dosisrate grösser/gleich 5 × 106 Gy (Si)/s,
-
-A.4 OGB
-T: 1000
-
-Güterkontrollverordnung
-
-Listen-Nr.
-(Regime)
-
-(W)
-
-Güterbezeichnung
-
 2. Mikroprozessoren, Mikrocomputer, Mikrocontroller,
 elektrisch löschbare programmierbare Festwertspeicher (EEPROMs), Flash-Speicher, statische Speicher
 (SRAMs), aus einem Verbindungshalbleiter hergestellte integrierte Speicherschaltungen, AnalogDigital-Wandler, Digital-Analog-Wandler, elektrooptische oder integrierte optische Schaltungen für die
@@ -7110,10 +7134,8 @@ b. ausgelegt für eine Betriebstemperatur unter 218 K
 c. ausgelegt für einen Bereich von 218 K (– 55 °C)
 bis 398 K (+125 °C),
 
-946.202.1
-
-Erleichterungen
-
+A.4 OGB
+T: 1000
 A.4 frei
 T: 1000
 
@@ -7131,25 +7153,9 @@ T: 1000
 Anmerkung:
 Unternummer 3A001a3 schliesst digitale SignalProzessoren, Vektorprozessoren und Coprozessoren ein.
 
-(W)
-(W, M)
-
 a. mit einer zusammengesetzten theoretischen Verarbeitungsrate CTP von grösser/gleich 3500 Mtops
 (Millionen theoretischer Operationen je Sekunde)
-und einer arithmetisch-logischen Einheit (ALU) mit
-einer Zugriffsbreite von grösser/gleich 32 bit,
-b. hergestellt aus einem Verbindungshalbleiter und
-mit einer Taktfrequenz grösser als 40 MHz oder
-c. entwickelt für Parallelrechner, mit mehr als einem
-Daten- oder Befehlsbus oder mehr als einer Kommunikationsschnittstelle mit einer Übertragungsrate
-grösser als 2,5 MByte/s,
-4. Speicherschaltungen aus einem Verbindungshalbleiter,
-5. Analog-Digital- und Digital-AnalogWandlerschaltungen wie folgt:
-
-A.4 frei
-T: 1000
-A.4 OGB
-T: 1000
+und einer arithmetisch-logischen Einheit (ALU)
 109
 
 946.202.1
@@ -7162,18 +7168,26 @@ Listen-Nr.
 Erleichterungen
 
 (W)
+(W, M)
 
 (W)
 
 (W)
 
 (W)
-(W)
 
+(W)
 110
 
 Güterbezeichnung
 
+mit einer Zugriffsbreite von grösser/gleich 32 bit,
+b. hergestellt aus einem Verbindungshalbleiter und
+mit einer Taktfrequenz grösser als 40 MHz oder
+c. entwickelt für Parallelrechner, mit mehr als einem
+Daten- oder Befehlsbus oder mehr als einer Kommunikationsschnittstelle mit einer Übertragungsrate grösser als 2,5 MByte/s,
+4. Speicherschaltungen aus einem Verbindungshalbleiter,
+5. Analog-Digital- und Digital-AnalogWandlerschaltungen wie folgt:
 a. Analog-Digital-Wandler mit einer der folgenden
 Eigenschaften:
 1. Auflösung grösser/gleich 8 bit, aber kleiner als
@@ -7204,14 +7218,11 @@ count) grösser als 30 000 (Gatter mit zwei Eingängen) oder
 b. Umschalt-Frequenz (toggle frequency) grösser als
 133 MHz,
 9. integrierte Schaltungen für neuronale Netze,
-10. kundenspezifische integrierte Schaltungen, deren
-Funktion unbekannt ist oder deren Erfassungsstatus
-in bezug auf die Endbenutzergeräte dem Hersteller
-nicht bekannt ist, mit einer der folgenden Eigenschaften:
-a. mehr als 208 Anschlüsse,
-b. typische Signallaufzeit des Grundgatters (basic gate
-propagation delay time) kleiner als 0,35 ns oder
-c. Betriebsfrequenz grösser als 3 GHz,
+
+A.4 frei
+T: 1000
+A.4 OGB
+T: 1000
 
 A.4 frei
 T: 1000
@@ -7223,22 +7234,27 @@ A.4 frei
 T: 1000
 
 A.4 frei
-T: 1000
-A.4 frei
-T: 1000
 
 Güterkontrollverordnung
 
 Listen-Nr.
 (Regime)
 
-(W)
-
-(W)
-
-(W)
-
 Güterbezeichnung
+
+(W)
+
+10. kundenspezifische integrierte Schaltungen, deren
+Funktion unbekannt ist oder deren Erfassungsstatus
+in bezug auf die Endbenutzergeräte dem Hersteller
+nicht bekannt ist, mit einer der folgenden Eigenschaften:
+a. mehr als 208 Anschlüsse,
+b. typische Signallaufzeit des Grundgatters (basic
+gate propagation delay time) kleiner als 0,35 ns
+oder
+c. Betriebsfrequenz grösser als 3 GHz,
+
+(W)
 
 11. andere als die in den Unternummern 3A001a3 bis
 3A001a10 oder 3A001a12 beschriebenen digitalen
@@ -7251,10 +7267,15 @@ b. Umschalt-Frequenz (toggle frequency) grösser als
 der folgenden Eigenschaften:
 a. ausgelegt für eine komplexe FFT mit 1024 Punkten in weniger als 1 ms,
 b. ausgelegt für eine komplexe FFT mit n Punkten
-(n ungleich 1024) in weniger als n × log 2n/10
+(n ungleich 1024) in weniger als n × log2n/10
 240 ms oder
 c. FFT-Butterfly-Berechnungsdurchsatz von mehr
 als 5,12 MHz;
+
+(W)
+
+(W)
+
 b. Mikro- oder Millimeterwellenbauelemente oder
 -baugruppen wie folgt:
 1. elektronische Vakuumröhren und Kathoden wie folgt:
@@ -7262,6 +7283,10 @@ b. Mikro- oder Millimeterwellenbauelemente oder
 946.202.1
 
 Erleichterungen
+
+T: 1000
+A.4 frei
+T: 1000
 
 A.4 frei
 T: 1000
@@ -7283,14 +7308,6 @@ a. Wanderfeldröhren für Impuls- oder Dauerstrichbetrieb wie folgt:
 2. mit einem Kathodenheizelement, das eine Einschaltzeit von weniger als 3 Sekunden bis zum
 Erreichen der HF-Nennleistung ermöglicht,
 3. hohlraumgekoppelte oder davon abgeleitete
-Röhren, mit einer Momentan-Bandbreite grösser
-als 7% der nominalen Betriebsfrequenz und einer Spitzenleistung grösser als 2,5 kW,
-4. Wendelröhren oder davon abgeleitete Röhren
-mit einer der folgenden Eigenschaften:
-a. Momentan-Bandbreite grösser als eine Oktave
-und Produkt der mittleren Leistung (in Kilowatt) und der Frequenz (in Gigahertz) grösser
-als 0,5,
-
 111
 
 946.202.1
@@ -7304,6 +7321,13 @@ Erleichterungen
 
 Güterbezeichnung
 
+Röhren, mit einer Momentan-Bandbreite grösser
+als 7% der nominalen Betriebsfrequenz und einer Spitzenleistung grösser als 2,5 kW,
+4. Wendelröhren oder davon abgeleitete Röhren
+mit einer der folgenden Eigenschaften:
+a. Momentan-Bandbreite grösser als eine Oktave
+und Produkt der mittleren Leistung (in Kilowatt) und der Frequenz (in Gigahertz) grösser
+als 0,5,
 b. Momentan-Bandbreite kleiner/gleich eine
 Oktave und Produkt der mittleren Leistung
 (in Kilowatt) und der Frequenz (in Gigahertz)
@@ -7313,8 +7337,8 @@ b. Cross-Field-Verstärkerröhren mit einem Verstärkungsfaktor grösser als 17 
 c. getränkte (impregnated) Kathoden, entwickelt für
 elektronische Röhren mit einer der folgenden Eigenschaften:
 1. Einschaltzeit bis zum Erreichen der Nennemission kleiner als drei Sekunden oder
-2. Erzeugung einer Stromdichte grösser als 5 A/cm2
-bei kontinuierlicher Emission und NennBetriebsbedingungen,
+2. Erzeugung einer Stromdichte grösser als 5
+A/cm2 bei kontinuierlicher Emission und NennBetriebsbedingungen,
 2. integrierte Mikrowellenschaltungen oder Module mit
 allen folgenden Eigenschaften:
 a. mit monolithisch integrierten Schaltungen; und
@@ -7329,16 +7353,9 @@ Frequenzen kleiner/gleich 31 GHz betrieben werden.
 a. Betriebsfrequenz grösser als 10,5 GHz und
 Momentan-Bandbreite grösser als eine halbe Oktave oder
 b. Betriebsfrequenz grösser als 31 GHz,
-5. elektronisch oder magnetisch abstimmbare Bandpassfilter oder Bandsperrfilter mit mehr als fünf abstimmbaren Resonatoren, die in weniger als 10 µs über einen Frequenzbereich im Verhältnis 1,5:1 (f max/fmin)
-abgestimmt werden können, mit einer der folgenden
-Eigenschaften:
-a. mit einer Durchlassbandbreite grösser als 0,5% der
-Mittenfrequenz oder
-b. mit einer Sperrbandbreite kleiner als 0,5% der
-Mittenfrequenz,
-6. Mikrowellenbaugruppen, die bei Frequenzen grösser
-als 31 GHz betrieben werden können,
-7. Mischer und Umsetzer, entwickelt um den Frequenzbereich von Ausrüstung gemäss Unternummer
+5. elektronisch oder magnetisch abstimmbare Bandpassfilter oder Bandsperrfilter mit mehr als fünf abstimmbaren Resonatoren, die in weniger als 10 µs
+über einen Frequenzbereich im Verhältnis 1,5:1
+(fmax/fmin) abgestimmt werden können, mit einer der
 112
 
 Güterkontrollverordnung
@@ -7352,6 +7369,14 @@ Güterbezeichnung
 
 Erleichterungen
 
+folgenden Eigenschaften:
+a. mit einer Durchlassbandbreite grösser als 0,5% der
+Mittenfrequenz oder
+b. mit einer Sperrbandbreite kleiner als 0,5% der
+Mittenfrequenz,
+6. Mikrowellenbaugruppen, die bei Frequenzen grösser
+als 31 GHz betrieben werden können,
+7. Mischer und Umsetzer, entwickelt um den Frequenzbereich von Ausrüstung gemäss Unternummer
 3A002c, 3A002e oder 3A002f über die dort genannten Grenzwerte hinaus zu erweitern,
 8. Mikrowellenleistungsverstärker mit von Unternummer 3A001b erfassten Röhren und allen folgenden
 Eigenschaften:
@@ -7360,8 +7385,8 @@ b. mittlere Ausgangsleistungsdichte grösser als
 80 W/kg und
 c. Volumen kleiner als 400 cm3;
 Anmerkung:
-Unternummer 3A001b8 erfasst nicht Ausrüstung, konstruiert
-oder ausgelegt für den Einsatz in den von ITU
+Unternummer 3A001b8 erfasst nicht Ausrüstung,
+konstruiert oder ausgelegt für den Einsatz in den von ITU
 standardisierten, internationalen Fernmeldebändern.
 
 (W)
@@ -7386,13 +7411,6 @@ oder
 c. Trägerfrequenz kleiner/gleich 1 GHz und mit einer
 der folgenden Eigenschaften:
 1. Produkt aus maximaler Verzögerungszeit (in
-Mikrosekunden) und Bandbreite (in Megahertz)
-grösser als 100,
-2. dispergierende Verzögerung grösser als 10 µs
-oder
-3. Frequenz-Nebenkeulendämpfung grösser als
-55 dB und Bandbreite grösser als 50 MHz,
-2. akustische Volumenwellenvorrichtungen, d. h. Signaldatenverarbeitungs-Vorrichtungen, die akustischmechanische Schwingungen verwenden, mit denen
 
 A.4 frei
 T: 5000
@@ -7410,11 +7428,21 @@ Erleichterungen
 
 Güterbezeichnung
 
+Mikrosekunden) und Bandbreite (in Megahertz)
+grösser als 100,
+2. dispergierende Verzögerung grösser als 10 µs
+oder
+3. Frequenz-Nebenkeulendämpfung grösser als
+55 dB und Bandbreite grösser als 50 MHz,
+2. akustische Volumenwellenvorrichtungen, d. h. Signaldatenverarbeitungs-Vorrichtungen, die akustischmechanische Schwingungen verwenden, mit denen
 die unmittelbare Aufbereitung von Signalen bei einer
 Frequenz grösser als 1 GHz möglich ist,
 3. akustisch-optische SignaldatenverarbeitungsVorrichtungen, die die Wechselwirkung zwischen
-Schallwellen (Volumen- oder Oberflächenwellen) und
-Lichtwellen ausnutzen und die eine unmittelbare Aufbereitung von Signalen oder Bildern ermöglichen einschliesslich Spektralanalyse, Korrelation oder Konvolution (Faltung);
+Schallwellen (Volumen- oder Oberflächenwellen)
+und Lichtwellen ausnutzen und die eine unmittelbare
+Aufbereitung von Signalen oder Bildern ermöglichen
+einschliesslich Spektralanalyse, Korrelation oder
+Konvolution (Faltung);
 (W)
 
 (W)
@@ -7432,23 +7460,13 @@ Watt) kleiner als 10–14 J oder
 3. Frequenzselektion bei allen Frequenzen mit Resonanzkreisen, die Güte-Faktoren von mehr als 10 000
 aufweisen;
 e. hochenergietechnische Geräte wie folgt:
-1. Batterien und fotovoltaische Generatoren
-(photovoltaic arrays) wie folgt:
+1. Batterien und fotovoltaische Generatoren (photovoltaic arrays) wie folgt:
 Anmerkung:
 Unternummer 3A001e1 erfasst nicht Batterien, deren Volumen kleiner/gleich 27 cm3 ist (wie z. B. C-Zellen, UM-2,
 R 14 oder sogenannte Babyzellen).
 
-a. Primärzellen und Batterien, die über eine
-«Energiedichte» grösser als 480 Wh/kg verfügen
-und für den Betrieb in einem Temperaturbereich
-von unter 243 K (–30 °C) bis über 343 K (70 °C)
-ausgelegt sind,
-b. wiederaufladbare Zellen und Batterien, die nach
-75 Ladungs-/Entladungszyklen bei einem Entladungsstrom gleich C/5 Stunden (wobei C die
-Nennkapazität in Ampèrestunden ist) in einem
-Temperaturbereich von unter 253 K (–20 °C) bis
-über 333 K (60 °C) über eine «Energiedichte»
-grösser als 150 Wh/kg verfügen,
+a. Primärzellen und Batterien, die über eine «Energiedichte» grösser als 480 Wh/kg verfügen und für
+den Betrieb in einem Temperaturbereich von unter
 114
 
 A.4 frei
@@ -7468,6 +7486,14 @@ Güterbezeichnung
 
 Erleichterungen
 
+243 K (–30 °C) bis über 343 K (70 °C) ausgelegt
+sind,
+b. wiederaufladbare Zellen und Batterien, die nach
+75 Ladungs-/Entladungszyklen bei einem Entladungsstrom gleich C/5 Stunden (wobei C die
+Nennkapazität in Ampèrestunden ist) in einem
+Temperaturbereich von unter 253 K (–20 °C) bis
+über 333 K (60 °C) über eine «Energiedichte»
+grösser als 150 Wh/kg verfügen,
 Technische Anmerkung:
 Die «Energiedichte» errechnet sich durch Multiplikation
 der Durchschnittsleistung in Watt (durchschnittliche
@@ -7508,14 +7534,7 @@ A.4 OGB
 T: 1000
 
 Anmerkung:
-Unternummer 3A001e3 erfasst nicht supraleitende Elektromagnete oder Zylinderspulen, besonders konstruiert für medizinische Gerätschaften für Magnetresonanzbilderzeugung
-(Magnetic Resonance Imaging).
-Ergänzende Anmerkung:
-Siehe auch Unternummer 3A201b.
-
-a. Energieabgabe während der ersten Sekunde der
-Entladung grösser als 10 kJ,
-b. innerer Durchmesser der stromführenden Windungen grösser als 250 mm und
+Unternummer 3A001e3 erfasst nicht supraleitende Elektromagnete oder Zylinderspulen, besonders konstruiert für me-
 
 115
 
@@ -7530,6 +7549,14 @@ Erleichterungen
 
 Güterbezeichnung
 
+dizinische Gerätschaften für Magnetresonanzbilderzeugung
+(Magnetic Resonance Imaging).
+Ergänzende Anmerkung:
+Siehe auch Unternummer 3A201b.
+
+a. Energieabgabe während der ersten Sekunde der
+Entladung grösser als 10 kJ,
+b. innerer Durchmesser der stromführenden Windungen grösser als 250 mm und
 c. spezifiziert für eine magnetische Induktion grösser
 als 8 Tesla oder eine Gesamtstromdichte (overall
 current density) in der Windung grösser als
@@ -7547,8 +7574,7 @@ Eigenschaften:
 Elektronische Ausrüstung für allgemeine Zwecke wie
 folgt:
 a. Aufzeichnungsgeräte wie folgt und besonders entwickelte Test-Magnetbänder hierfür:
-1. analoge Messmagnetbandgeräte einschliesslich solcher, welche die Aufnahme digitaler Signale gestatten,
-z. B. mit einem «high density digital recording
+1. analoge Messmagnetbandgeräte einschliesslich solcher, welche die Aufnahme digitaler Signale gestatten, z. B. mit einem «high density digital recording
 (HDDR) module», mit einer der folgenden Eigenschaften:
 a. Bandbreite grösser als 4 MHz je elektronischem
 Kanal oder je Spur,
@@ -7566,14 +7592,7 @@ Videoanwendungen, werden nicht als Messmagnetbandgeräte im Sinne von Unternumme
 Bit-Übertragungsrate (der digitalen Schnittstelle)
 grösser als 360 Mio bit/s,
 Anmerkung:
-Unternummer 3A002a2 erfasst nicht digitale Videomagnetbandgeräte, besonders konstruiert für Fernsehaufzeichnungen
-mit einem Signalformat, das ein komprimiertes Signalformat
-enthalten kann, genormt oder empfohlen von ITU, IEC,
-SMPTE, EBU oder IEEE für zivile Fernsehanwendungen.
-
-3. digitale Mess-/Datenaufzeichnungsmagnetbandgeräte
-mit Schrägschriftverfahren oder Festkopfverfahren
-mit einer der folgenden Eigenschaften:
+Unternummer 3A002a2 erfasst nicht digitale Videomagnet-
 
 116
 
@@ -7594,6 +7613,14 @@ Güterbezeichnung
 
 Erleichterungen
 
+bandgeräte, besonders konstruiert für Fernsehaufzeichnungen
+mit einem Signalformat, das ein komprimiertes Signalformat
+enthalten kann, genormt oder empfohlen von ITU, IEC,
+SMPTE, EBU oder IEEE für zivile Fernsehanwendungen.
+
+3. digitale Mess-/Datenaufzeichnungsmagnetbandgeräte
+mit Schrägschriftverfahren oder Festkopfverfahren
+mit einer der folgenden Eigenschaften:
 a. maximale Übertragungsrate über die digitale
 Schnittstelle grösser als 175 Mio bit/s oder
 b. weltraumgeeignet,
@@ -7601,9 +7628,8 @@ Anmerkung:
 Unternummer 3A002a3 erfasst nicht Analogmagnetbandgeräte, die mit einer Umsetzelektronik für digitale Aufzeichnungen hoher Dichte (HDDR) ausgestattet und so konfiguriert sind, dass sie nur digitale Daten aufzeichnen können.
 
 4. Einrichtungen mit einer maximalen Übertragungsrate
-über die digitale Schnittstelle grösser als 175 Mio bit/s,
-konstruiert, um digitale Videobandgeräte als digitale
-Messmagnetbandgeräte einsetzen zu können,
+über die digitale Schnittstelle grösser als 175 Mio
+bit/s, konstruiert, um digitale Videobandgeräte als digitale Messmagnetbandgeräte einsetzen zu können,
 5. Signal-Digitalisierer (waveform digitisers) und Transientenrekorder mit allen folgenden Eigenschaften:
 a. Digitalisierungsrate grösser/gleich 200 x 106 Abtastwerte (samples) pro Sekunde und einer Auflösung von 10 bit oder mehr und
 b. kontinuierlicher Datendurchlauf von 2 Gbit/s oder
@@ -7612,7 +7638,8 @@ Technische Anmerkung:
 Für solche Geräte mit einer parallelen Bus-Architektur ist
 der kontinuierliche Datendurchlauf die höchste Wortgeschwindigkeit (word rate) multipliziert mit der Anzahl der
 Bit pro Wort. Der kontinuierliche Datendurchlauf ist der
-schnellste Datenfluss (data rate), den das Gerät ohne Informationsverlust und bei gleichbleibender Abtastrate und A/DWandlung an den Massenspeicher ausgeben kann.
+schnellste Datenfluss (data rate), den das Gerät ohne Informationsverlust und bei gleichbleibender Abtastrate und
+A/D-Wandlung an den Massenspeicher ausgeben kann.
 
 b. Elektronische Frequenz-Synthesizer-Baugruppen mit einer Frequenzumschaltzeit für das Umschalten von einer
 gewählten Frequenz zu einer anderen kleiner als 1 ms;
@@ -7630,14 +7657,6 @@ T: 5000
 Anmerkung:
 Unternummer 3A002c2 erfasst nicht dynamische Signalanalysatoren, die nur konstante prozentuale Bandbreitenfilter verwenden (auch bekannt als Oktaven- oder Teiloktavenfilter).
 
-d. mit Frequenzsynthese arbeitende Signalgeneratoren, die
-Ausgangsfrequenzen erzeugen, deren Genauigkeit sowie
-Kurz- und Langzeitstabilität von der geräteeigenen
-Normalfrequenz gesteuert, abgeleitet oder geregelt werden, und die eine der folgenden Eigenschaften aufweisen:
-
-A.4 frei
-T: 5000
-
 117
 
 946.202.1
@@ -7647,18 +7666,26 @@ Aussenhandel
 Listen-Nr.
 (Regime)
 
-Erleichterungen
-
 Güterbezeichnung
 
+Erleichterungen
+
+d. mit Frequenzsynthese arbeitende Signalgeneratoren, die
+Ausgangsfrequenzen erzeugen, deren Genauigkeit sowie
+Kurz- und Langzeitstabilität von der geräteeigenen
+Normalfrequenz gesteuert, abgeleitet oder geregelt werden, und die eine der folgenden Eigenschaften aufweisen:
 1. grösste, durch Frequenzsynthese erzeugte Ausgangsfrequenz über 31 GHz,
 2. Frequenzumschaltzeit für das Umschalten von einer
 gewählten Frequenz zu einer anderen kleiner als 1 ms
 oder
 3. Phasenrauschen im Einseitenband (SSB) besser als
-–(126+20 log 10 F – 20 log 10f) in dBc/Hz, wobei F für
+–(126+20 log10 F – 20 log10f) in dBc/Hz, wobei F für
 den Abstand von der Betriebsfrequenz (in Hertz) und
 f für die Betriebsfrequenz (in Megahertz) steht;
+
+A.4 frei
+T: 5000
+
 Anmerkung:
 Unternummer 3A002d erfasst nicht Geräte, in denen die Ausgangsfrequenz entweder durch Addition oder Subtraktion von
 zwei oder mehreren quarzgesteuerten Oszillatorfrequenzen oder
@@ -7705,32 +7732,32 @@ T: 1000
 
 b. Beschleuniger, geeignet zur Erzeugung elektromagnetischer Strahlung, erzeugt durch Bremsstrahlung mit
 Elektronenenergien grösser/gleich 2 MeV, und Systeme,
-die solche Beschleuniger enthalten.
 
 A.4 OGB
 T: 1000
 
-Anmerkung:
-Unternummer 3A101b erfasst nicht Ausrüstung, besonders
-konstruiert für medizinische Zwecke.
-
-3A201
-
 118
 
-Elektronische Ausrüstung, die nicht von Nummer
-3A001 erfasst wird, wie folgt:
-
 Güterkontrollverordnung
-
-946.202.1
 
 Listen-Nr.
 (Regime)
 
 Güterbezeichnung
 
+946.202.1
+
 Erleichterungen
+
+die solche Beschleuniger enthalten.
+Anmerkung:
+Unternummer 3A101b erfasst nicht Ausrüstung, besonders
+konstruiert für medizinische Zwecke.
+
+3A201
+
+Elektronische Ausrüstung, die nicht von Nummer
+3A001 erfasst wird, wie folgt:
 
 (N)
 
@@ -7773,7 +7800,8 @@ Ausfuhr-Dokumenten jeder Einzellieferung eindeutig hervorgehen, dass es sich um 
 c. Röntgenblitzgeneratoren oder gepulste Elektronenbeschleuniger mit einer der folgenden Kombinationen von
 Eigenschaften:
 1. a. Spitzenelektronenenergie des Beschleunigers
-grösser/gleich 500 keV und kleiner als 25 MeV und
+grösser/gleich 500 keV und kleiner als 25 MeV
+und
 b. ein «Gütefaktor» K grösser/gleich 0,25; oder
 2. a. Spitzenelektronenenergie des Beschleunigers
 grösser/gleich 25 MeV und
@@ -7783,14 +7811,7 @@ A.4 OGB
 T: 1000
 
 Anmerkung:
-Unternummer 3A201c erfasst nicht Beschleuniger als Bestandteile von Geräten, die für die Anwendungsgebiete ausserhalb der Elektronen- oder Röntgenbestrahlung (z. B. Elektronenmikroskopie) oder für medizinische Zwecke entwickelt wurden.
-Technische Anmerkungen:
-1. Im Sinne von Unternummer 3A201c ist der «Gütefaktor» K
-definiert als:
-K = 1,7 × 103 × V2,65 x Q
-V = Spitzenelektronenenergie in MeV
-Bei einer Dauer des Strahlpulses kleiner/gleich 1 µs ist Q die
-gesamte beschleunigte Ladung in Coulomb. Falls die Dauer
+Unternummer 3A201c erfasst nicht Beschleuniger als Bestandteile von Geräten, die für die Anwendungsgebiete ausserhalb der Elektronen- oder Röntgenbestrahlung (z. B. Elektro-
 
 119
 
@@ -7805,10 +7826,19 @@ Erleichterungen
 
 Güterbezeichnung
 
-grösser ist als 1 µs, ist Q die maximale beschleunigte Ladung in 1 µs.
+nenmikroskopie) oder für medizinische Zwecke entwickelt
+wurden.
+Technische Anmerkungen:
+1. Im Sinne von Unternummer 3A201c ist der «Gütefaktor» K
+definiert als:
+K = 1,7 × 103 × V2,65 x Q
+V = Spitzenelektronenenergie in MeV
+Bei einer Dauer des Strahlpulses kleiner/gleich 1 µs ist Q
+die gesamte beschleunigte Ladung in Coulomb. Falls die
+Dauer grösser ist als 1 µs, ist Q die maximale beschleunigte
+Ladung in 1 µs.
 Q = Integral des Strahlstromes i in Ampere über der Dauer t
-in Sekunden bis zum kleineren Wert von 1 µs oder der Dauer
-des Strahlpulses.
+in Sekunden bis zum kleineren Wert von 1 µs oder der Dauer des Strahlpulses.
 2. «Spitzenleistung» = Produkt aus Spitzenpotenzial in Volt
 und Spitzenstrahlstrom in Ampere.
 3. Im Sinne von Unternummer 3A201c ist bei Beschleunigern,
@@ -7854,24 +7884,11 @@ b. Strom- oder Spannungsregelung kleiner (besser) als
 (N)
 
 Hochspannungs-Gleichstromversorgungsgeräte mit allen folgenden Eigenschaften:
-
-A.4 OGB
-T: 1000
-
 a. Erzeugung von 20 kV oder mehr im Dauerbetrieb über
 einen Zeitraum von 8 h mit einem Ausgangsstrom
 grösser/gleich 1 A und
-b. Strom- oder Spannungsregelung kleiner (besser) als
-0,1% über einen Zeitraum von 8 h.
-3A228
-(N)
 
 120
-
-Schaltelemente wie folgt:
-a. Kaltkathodenröhren mit oder ohne Gasfüllung, die wie
-Schaltfunkenstrecken funktionieren, mit allen folgenden
-Eigenschaften:
 
 A.4 OGB
 T: 1000
@@ -7887,12 +7904,25 @@ Güterbezeichnung
 
 Erleichterungen
 
+b. Strom- oder Spannungsregelung kleiner (besser) als
+0,1% über einen Zeitraum von 8 h.
+3A228
+(N)
+
+Schaltelemente wie folgt:
+a. Kaltkathodenröhren mit oder ohne Gasfüllung, die wie
+Schaltfunkenstrecken funktionieren, mit allen folgenden
+Eigenschaften:
 1. drei oder mehr Elektroden,
 2. spezifizierte Anodenspitzenspannung grösser/gleich
 2,5 kV,
 3. spezifizierter Anodenspitzenstrom grösser/gleich
 100 A und
 4. Zündverzögerungszeit kleiner/gleich 10 µs;
+
+A.4 OGB
+T: 1000
+
 Anmerkung:
 Nummer 3A228 schliesst gasgefüllte Krytrons und VakuumSprytrons ein.
 
@@ -7928,15 +7958,6 @@ mit allen folgenden Eigenschaften:
 5. «Anstiegszeit» kleiner als 10 µs bei Lasten kleiner als
 40 Ohm,
 6. keine Abmessung grösser als 25,4 cm,
-7. Gewicht kleiner als 25 kg und
-8. spezifiziert für einen erweiterten Temperaturbereich
-zwischen 223 K (–50 °C) und 373 K (100 °C) oder
-luftfahrttauglich.
-Anmerkung:
-Unternummer 3A229b schliesst Xenon-Blitzlampentreiber ein.
-Technische Anmerkung:
-Die «Anstiegszeit» ist definiert als das Zeitintervall von 10% bis
-90% der Stromamplitude beim Treiben einer ohmschen Last.
 
 121
 
@@ -7947,9 +7968,19 @@ Aussenhandel
 Listen-Nr.
 (Regime)
 
+Erleichterungen
+
 Güterbezeichnung
 
-Erleichterungen
+7. Gewicht kleiner als 25 kg und
+8. spezifiziert für einen erweiterten Temperaturbereich
+zwischen 223 K (–50 °C) und 373 K (100 °C) oder
+luftfahrttauglich.
+Anmerkung:
+Unternummer 3A229b schliesst Xenon-Blitzlampentreiber ein.
+Technische Anmerkung:
+Die «Anstiegszeit» ist definiert als das Zeitintervall von 10% bis
+90% der Stromamplitude beim Treiben einer ohmschen Last.
 
 3A230
 (N)
@@ -7974,8 +8005,7 @@ Neutronengeneratorsysteme einschliesslich Neutronengeneratorröhren mit allen fo
 A.4 OGB
 T: 1000
 
-a. konstruiert für den Betrieb ohne äusseres Vakuumsystem
-und
+a. konstruiert für den Betrieb ohne äusseres Vakuumsystem und
 b. mit elektrostatischer Beschleunigung zur Auslösung
 einer Tritium-Deuterium-Kernreaktion.
 3A232
@@ -7997,15 +8027,7 @@ ursprünglichen Zündsignal über der gesamten zu zündenden Oberfläche kleiner
 Anmerkung:
 Nummer 3A232 erfasst keine Detonatoren, die nur InitialSprengstoffe, wie z. B. Bleiazid, verwenden.
 Technische Anmerkung:
-Die von Nummer 3A232 erfassten Detonatoren basieren auf einem
-elektrischen Leiter (Brücke, Drahtbrücke, Folien), der explosionsartig verdampft, wenn ein schneller Hochstromimpuls angelegt
-wird. Ausser bei den Slapperzündern wird durch den explodierenden Leiter die chemische Detonation im Material, wie z. B. PETN
-(Pentaerythrittetranitrat), in Gang gesetzt. Bei den Slapperzündern
-wird durch den explodierenden Leiter ein Zündhammer getrieben,
-der bei Aufschlag auf eine Zündmasse die chemische Detonation
-startet. Bei einigen Ausführungen wird der Zündhammer magnetisch angetrieben. Der Begriff Folienzünder kann sich sowohl auf
-Brückenzünder als auch auf Slapperzünder beziehen. Der Begriff
-Detonator wird auch anstelle von Zünder verwendet.
+Die von Nummer 3A232 erfassten Detonatoren basieren auf einem elektrischen Leiter (Brücke, Drahtbrücke, Folien), der explo-
 
 122
 
@@ -8014,14 +8036,21 @@ T: 1000
 
 Güterkontrollverordnung
 
-946.202.1
-
 Listen-Nr.
 (Regime)
 
 Güterbezeichnung
 
+946.202.1
+
 Erleichterungen
+
+sionsartig verdampft, wenn ein schneller Hochstromimpuls angelegt wird. Ausser bei den Slapperzündern wird durch den explodierenden Leiter die chemische Detonation im Material, wie z. B.
+PETN (Pentaerythrittetranitrat), in Gang gesetzt. Bei den Slapperzündern wird durch den explodierenden Leiter ein Zündhammer
+getrieben, der bei Aufschlag auf eine Zündmasse die chemische
+Detonation startet. Bei einigen Ausführungen wird der Zündhammer magnetisch angetrieben. Der Begriff Folienzünder kann sich
+sowohl auf Brückenzünder als auch auf Slapperzünder beziehen.
+Der Begriff Detonator wird auch anstelle von Zünder verwendet.
 
 3A233
 (N)
@@ -8060,12 +8089,6 @@ a. Speicherprogrammierbare Epitaxieausrüstung wie folgt:
 1. Ausrüstung, geeignet zur Herstellung einer gleichmässigen Schichtdicke mit einer Abweichung von
 weniger als ± 2,5% auf einer Strecke grösser/gleich
 75 mm,
-2. MOCVD (Metal Organic Chemical Vapour Deposition)-Reaktoren, besonders konstruiert für das Kristallwachstum von Verbindungshalbleitern aus der
-chemischen Reaktion zwischen Substanzen
-(Materialien, Werkstoffen), die von Nummer 3C003
-oder 3C004 erfasst werden,
-3. Molekularstrahlepitaxie-Ausrüstung, die Gas- oder
-Feststoffquellen verwendet;
 
 A.4 frei
 T: 5000
@@ -8079,9 +8102,17 @@ Aussenhandel
 Listen-Nr.
 (Regime)
 
+Erleichterungen
+
 Güterbezeichnung
 
-Erleichterungen
+2. MOCVD (Metal Organic Chemical Vapour Deposition)-Reaktoren, besonders konstruiert für das Kristallwachstum von Verbindungshalbleitern aus der
+chemischen Reaktion zwischen Substanzen (Materialien, Werkstoffen), die von Nummer 3C003 oder
+3C004 erfasst werden,
+3. Molekularstrahlepitaxie-Ausrüstung, die Gas- oder
+Feststoffquellen verwendet;
+
+124
 
 b. Speicherprogrammierbare Ausrüstung, konstruiert für
 Ionenimplantation, mit einer der folgenden Eigenschaften:
@@ -8122,20 +8153,9 @@ b. Elektronenzyklotronresonanz (ECR);
 der folgenden Eigenschaften:
 a. magnetische Plasmafeldbegrenzung (magnetic
 confinement) oder
-b. Elektronenzyklotronresonanz (ECR);
 
 A.4 frei
 T: 5000
-
-e. Speicherprogrammierbare zentrale Waferhandlingsysteme für das automatische Beladen von Mehrkammersystemen mit allen folgenden Eigenschaften:
-1. Schnittstellen für Waferein- und -ausgabe, an die
-mehr als zwei Halbleiterprozessgeräte angeschlossen
-werden können und
-
-A.4 frei
-T: 5000
-
-124
 
 Güterkontrollverordnung
 
@@ -8148,8 +8168,17 @@ Güterbezeichnung
 
 Erleichterungen
 
+b. Elektronenzyklotronresonanz (ECR);
+e. Speicherprogrammierbare zentrale Waferhandlingsysteme für das automatische Beladen von Mehrkammersystemen mit allen folgenden Eigenschaften:
+1. Schnittstellen für Waferein- und -ausgabe, an die
+mehr als zwei Halbleiterprozessgeräte angeschlossen
+werden können und
 2. entwickelt, um ein integrales System zur sequentiellen
 multiplen Waferverarbeitung innerhalb einer geschlossenen Vakuumumgebung aufbauen zu können;
+
+A.4 frei
+T: 5000
+
 Anmerkung:
 Unternummer 3B001e erfasst nicht automatische Robotersysteme für das Waferhandling, die nicht für den Betrieb in einer Vakuumumgebung ausgelegt sind.
 
@@ -8166,8 +8195,7 @@ A.4 frei
 T: 5000
 
 Technische Anmerkung:
-Die «kleinste auflösbare Strukturbreite» KAS wird berechnet
-nach der Formel:
+Die «kleinste auflösbare Strukturbreite» KAS wird berechnet nach der Formel:
 KAS
 = Lambda × K
 NA
@@ -8191,12 +8219,6 @@ g. Masken oder Reticles, entwickelt für von Nummer
 A.4 frei
 T: 5000
 
-h. Multilayer-Masken mit einer phasenverschiebenden
-Schicht.
-
-A.4 frei
-T: 5000
-
 125
 
 946.202.1
@@ -8210,14 +8232,20 @@ Güterbezeichnung
 
 Erleichterungen
 
-3B002
-(W)
+h. Multilayer-Masken mit einer phasenverschiebenden
+Schicht.
+
+A.4 frei
+T: 5000
 
 Speicherprogrammierbare Prüfgeräte, besonders konstruiert für das Testen von fertigen oder unfertigen
 Halbleiterbauelementen wie folgt, sowie besonders konstruierte Bestandteile und besonders konstruiertes Zubehör hierfür:
 
 A.4 frei
 T: 5000
+
+3B002
+(W)
 
 a. zum Prüfen der S-Parameter von Transistoren bei Frequenzen grösser als 31 GHz;
 b. zum Prüfen von integrierten Schaltungen mit Wahrheitstabellen (truth tables) bei einer Testmusterrate grösser
@@ -8237,17 +8265,15 @@ von ITU standardisierten internationalen Fernmeldebändern bei
 Frequenzen kleiner/gleich 31 GHz betrieben werden.
 
 d. Elektronenstrahlsysteme, entwickelt für den Betrieb bei
-oder unter 3 keV, oder Laserstrahlsysteme zur berührungsfreien Prüfung von Halbleiterbauelementen im eingeschalteten Zustand mit allen folgenden Eigenschaften:
+oder unter 3 keV, oder Laserstrahlsysteme zur berührungsfreien Prüfung von Halbleiterbauelementen im
+eingeschalteten Zustand mit allen folgenden Eigenschaften:
 1. Stroboskopbetrieb entweder mittels Strahlaustastung
-(beam-blanking) oder Pulsbetrieb des Detektors
-(detector strobing) und
+(beam-blanking) oder Pulsbetrieb des Detektors (detector strobing) und
 2. Elektronenspektrometer zur Spannungsmessung mit
 einer Auflösung kleiner als 0,5 V.
 Anmerkung:
-Unternummer 3B002d erfasst nicht Rasterelektronenmikroskope,
-ausgenommen solche, die für die berührungsfreie Prüfung von
-Halbleiterbauelementen im eingeschalteten Zustand besonders
-ausgelegt und ausgerüstet sind.
+Unternummer 3B002d erfasst nicht Rasterelektronenmikroskope, ausgenommen solche, die für die berührungsfreie Prüfung
+von Halbleiterbauelementen im eingeschalteten Zustand besonders ausgelegt und ausgerüstet sind.
 
 126
 
@@ -8266,7 +8292,8 @@ Werkstoffe und Materialien
 (W)
 
 Hetero-epitaxiale Werkstoffe aus einem Substrat, das
-mehrere Epitaxieschichten aus einem der folgenden Materialien enthält:
+mehrere Epitaxieschichten aus einem der folgenden
+Materialien enthält:
 
 946.202.1
 
@@ -8280,8 +8307,8 @@ b. Germanium oder
 c. III/V-Verbindungen von Gallium oder Indium.
 Technische Anmerkung:
 III/V-Verbindungen sind polykristalline, binäre oder komplexe
-monokristalline Produkte, die aus den Elementen der Gruppen IIIA
-und VA des Mendelejeffschen Periodensystems (z. B. Galliumarsenid, Galliumaluminiumarsenid, Indiumphosphid) bestehen.
+monokristalline Produkte, die aus den Elementen der Gruppen
+IIIA und VA des Mendelejeffschen Periodensystems (z. B. Galliumarsenid, Galliumaluminiumarsenid, Indiumphosphid) bestehen.
 
 3C002
 (W)
@@ -8309,9 +8336,8 @@ Trockenentwicklung angewendet wird.
 (W)
 
 Organisch-anorganische Verbindungen wie folgt:
-a. Metallorganische Verbindungen aus Aluminium, Gallium
-oder Indium mit einer Reinheit (bezogen auf das Metall)
-grösser als 99,999%;
+a. Metallorganische Verbindungen aus Aluminium, Gallium oder Indium mit einer Reinheit (bezogen auf das
+Metall) grösser als 99,999%;
 
 A.4 frei
 T: 5000
@@ -8396,8 +8422,8 @@ topografischen Muster für die Leiterbahnen, dielektrischen
 Werkstoffe oder Halbleiterwerkstoffe umzusetzen.
 Anmerkung:
 Nummer 3D003 erfasst nicht Software, besonders entwickelt für
-die Schaltplaneingabe, die Logiksimulation, das Platzieren und die
-Anordnung der elektrischen Verbindungen, die Layout-Überprüfung oder die Erstellung des PG(Pattern Generation)-Bandes.
+die Schaltplaneingabe, die Logiksimulation, das Platzieren und
+die Anordnung der elektrischen Verbindungen, die Layout-Überprüfung oder die Erstellung des PG(Pattern Generation)-Bandes.
 Ergänzende Anmerkung:
 Die Bibliotheken, die Entwurfsattribute oder die zugehörigen Daten zum Entwurf von Halbleiterbauelementen oder integrierten
 Schaltungen gelten als Technologie.
@@ -8459,9 +8485,8 @@ T: keine
 
 a. mikroelektronischen Vakuumbauelementen;
 b. Halbleiterbauelementen mit heterogener Struktur, z. B.
-HEMTs (high electron mobility transistors), HBTs
-(hetero-bipolar transistors), «quantum well devices»
-oder «super lattice devices»;
+HEMTs (high electron mobility transistors), HBTs (hetero-bipolar transistors), «quantum well devices» oder
+«super lattice devices»;
 c. supraleitenden elektronischen Bauelementen;
 d. Substraten mit Diamantfilmen für elektronische Bauelemente,
 e. Substraten aus «silicon-on-insulator» (SOI) für integrierte Schaltungen, wobei der Isolator aus Siliziumdioxid besteht;
@@ -8511,8 +8536,8 @@ T: keine
 
 Rechner
 Anmerkungen zu Kategorie 4:
-1. Rechner, verwandte Geräte und Software für Telekommunikations- oder Local Area Network-Funktionen sind auch nach den
-Leistungsmerkmalen der Kategorie 5, Teil 1 – Telekommunikation, zu bewerten.
+1. Rechner, verwandte Geräte und Software für Telekommunikations- oder Local Area Network-Funktionen sind auch nach
+den Leistungsmerkmalen der Kategorie 5, Teil 1 – Telekommunikation, zu bewerten.
 Ergänzende Anmerkungen:
 1. Steuereinheiten, die Bussysteme oder Kanäle von Zentraleinheiten, Hauptspeicher oder Plattensteuerungen direkt
 verbinden, gelten nicht als Telekommunikationsgeräte im
@@ -8545,8 +8570,8 @@ Unternummer 4A001a1 gilt nicht für Rechner, besonders
 konstruiert zur Verwendung in zivilen Kraftfahrzeugen oder
 Eisenbahnzügen.
 
-2. unempfindlich gegen Strahlungsbelastungen
-(radiation-hardened), die höher sind als einer der folgenden Grenzwerte:
+2. unempfindlich gegen Strahlungsbelastungen (radiation-hardened), die höher sind als einer der folgenden
+Grenzwerte:
 a. Gesamtstrahlungsdosis 5 × 103 Gy (Si),
 b. kritische Strahlungsdosisleistung 5 × 106 Gy (Si)/s,
 oder
@@ -8617,7 +8642,7 @@ Ergänzende Anmerkungen:
 1. Die Erfassung von Geräten zur Signaldatenverarbeitung
 oder Bildverarbeitung, besonders konstruiert für andere
 Einrichtungen unter Einhaltung der Funktionsgrenzwerte
-dieser anderen Einrichtungen, wird durch den Erfassungsstatus der anderen Einrichtungen auch dann b estimmt, wenn das Kriterium des Hauptbestandteils nicht
+dieser anderen Einrichtungen, wird durch den Erfassungsstatus der anderen Einrichtungen auch dann bestimmt, wenn das Kriterium des Hauptbestandteils nicht
 mehr erfüllt ist.
 2. Die Erfassung von Digitalrechnern oder verwandten Geräten für Telekommunikationseinrichtungen richtet sich
 nach Kategorie 5, Teil 1 – Telekommunikation.
@@ -8684,8 +8709,7 @@ als von Unternummer 4A003d oder 4A003e erfasste verwandte Geräte beschränkt si
 2. Unternummer 4A003c erfasst keine elektronischen Baugruppen, besonders konstruiert für Produkte oder Produktfamilien, deren Maximalkonfiguration den Grenzwert der
 Unternummer 4A003b nicht überschreitet.
 
-d. Grafikbeschleuniger und Grafik-Coprozessoren mit einer
-dreidimensionalen (3-D) Vektorrate grösser als
+d. Grafikbeschleuniger und Grafik-Coprozessoren mit einer dreidimensionalen (3-D) Vektorrate grösser als
 3 000 000 Vektoren/s;
 132
 
@@ -8755,8 +8779,8 @@ A.4 OGB
 T: 5000
 
 Anmerkung:
-Nummer 4A102 erfasst nur Ausrüstung in Verbindung mit der von
-Nummer 7D103 oder 9D103 erfassten Software.
+Nummer 4A102 erfasst nur Ausrüstung in Verbindung mit der
+von Nummer 7D103 oder 9D103 erfassten Software.
 
 4B
 
@@ -8820,8 +8844,8 @@ entwickelt für Geräte zur Mehrfachdatenstromverarbeitung;
 b. Expertensysteme oder Software für Expertensysteme zur
 Wissensauswertung (inference engines) mit beiden folgenden Eigenschaften:
 1. zeitabhängige Regeln und
-2. Elementarfunktionen (primitives) zur Behandlung von
-Zeitcharakteristika der Regeln und Tatsachen;
+2. Elementarfunktionen (primitives) zur Behandlung
+von Zeitcharakteristika der Regeln und Tatsachen;
 c. Software mit Eigenschaften oder Funktionen, die die
 Grenzwerte der Kategorie 5, Teil 2 - Informationssicherheit, überschreiten;
 Anmerkung:
@@ -8848,8 +8872,7 @@ Güterkontrollverordnung
 
 946.202.1
 
-Technische Anmerkung zur zusammengesetzten theoretischen Verarbeitungsrate CTP
-(Composite Theoretical Performance)
+Technische Anmerkung zur zusammengesetzten theoretischen Verarbeitungsrate CTP (Composite Theoretical Performance)
 
 Abkürzungen:
 CE
@@ -8896,8 +8919,9 @@ durchzuführen:
 a. es ist die zusammengesetzte theoretische Verarbeitungsrate CTP der Zusammenschaltung (Gruppen) der Rechenelemente Ces mit gemeinsamem Speicher und dann
 b. die zusammengesetzte theoretische Verarbeitungsrate CTP der Gruppen unter Verwendung der Rechenvorschrift für mehrere parallel arbeitende Rechenelemente CEs, ohne
 einen gemeinsamen Speicher zu berechnen.
-2. Rechenelemente CEs, deren Funktion beschränkt ist auf Ein-/Ausgabe und periphere Funktionen (z. B. Festplatten-, Kommunikations- und Bildschirm-Steuereinheiten), sind nicht in
-die CTP-Berechnung mit einzubeziehen.
+2. Rechenelemente CEs, deren Funktion beschränkt ist auf Ein-/Ausgabe und periphere
+Funktionen (z. B. Festplatten-, Kommunikations- und Bildschirm-Steuereinheiten), sind
+nicht in die CTP-Berechnung mit einzubeziehen.
 
 Schritt 1:
 Berechnung der effektiven Verarbeitungsrate R verschiedener Rechenelemente CEs:
@@ -8984,15 +9008,19 @@ Die Normalisierung der effektiven Verarbeitungsrate R (oder R') ist nicht für s
 Die grösstmögliche theoretische Verarbeitungsrate TP ergibt sich aus:
 
 Rxp
+Rfp
+Rxp und
+Rfp
+R
+R
+
 = Rechenelement CE mit Festkommaarithmetik,
 = Rechenelement CE mit Gleitkommaarithmetik,
-Rfp
-Rxp und Rfp = Rechenelement CE mit Fest- und Gleitkommaarithmetik,
-R
+= Rechenelement CE mit Fest- und Gleitkommaarithmetik,
 = Rechenelement CE mit nur logischen Befehlen (keine arithmetischen
 Befehle) und
-R
 = Rechenelement CE ohne die spezifizierten arithmetischen oder logischen Befehle.
+
 Schritt 3:
 Berechnung der zusammengesetzten theoretischen Verarbeitungsrate CTP zusammengeschalteter Rechenelemente CEs, einschliesslich Rechenwerke CPUs:
 a. Für ein Rechenwerk mit nur einem Rechenelement CE gilt
@@ -9010,9 +9038,8 @@ Um die möglichen Kombinationen von gleichzeitig arbeitenden Rechenelementen CEs
 bestimmen, soll eine Befehlssequenz erstellt werden, die Operationen in mehreren Rechenelementen Ces in Gang setzt, beginnend mit dem «langsamsten» Rechenelement CE
 (das Rechenelement CE, das die grösste Anzahl von Instruktionszyklen für die Ausführung
 der Operation benötigt) und endend mit dem «schnellsten» Rechenelement CE.
-Während jedes Zyklus der Befehlssequenz ist jede Kombination von Rechenelementen CEs,
-die arbeitet, eine mögliche Kombination. Die Befehlssequenz muss alle hardware- und/oder
-architekturbedingten Einschränkungen für überlappende Operationen berücksichtigen.
+Während jedes Zyklus der Befehlssequenz ist jede Kombination von Rechenelementen
+CEs, die arbeitet, eine mögliche Kombination. Die Befehlssequenz muss alle hardwareund/oder architekturbedingten Einschränkungen für überlappende Operationen berücksichtigen.
 Anmerkung 2:
 Ein einzelner integrierter Schaltkreis oder eine Platine kann mehrere Rechenelemente CEs
 enthalten.
@@ -9021,8 +9048,6 @@ Es ist von simultan arbeitenden Rechenelementen Ces auszugehen, wenn der Herstel
 seinen Handbüchern oder Datenblättern die parallele oder simultane Verarbeitung von Befehlen angibt.
 Anmerkung 4:
 Eine Aggregation der CTP-Werte einzelner Rechenelemente Ces ist nicht vorzunehmen bei
-Kombinationen von Rechenelementen CEs, die verbunden oder vernetzt sind über: Lokal Area
-Networks (LANs), Weitverkehrsnetze (WANs), Systeme, die über gemeinsame I/O-Verbin-
 
 137
 
@@ -9030,7 +9055,8 @@ Networks (LANs), Weitverkehrsnetze (WANs), Systeme, die über gemeinsame I/O-Ver
 
 Aussenhandel
 
-dungen vernetzt sind, Systeme mit gemeinsamen I/O-Steuereinheiten und alle Systeme, bei denen die Kommunikationsverbindung ausschliesslich durch Software implementiert ist.
+Kombinationen von Rechenelementen CEs, die verbunden oder vernetzt sind über: Lokal Area
+Networks (LANs), Weitverkehrsnetze (WANs), Systeme, die über gemeinsame I/O-Verbindungen vernetzt sind, Systeme mit gemeinsamen I/O-Steuereinheiten und alle Systeme, bei denen die Kommunikationsverbindung ausschliesslich durch Software implementiert ist.
 Anmerkung 5:
 Eine Aggregation der CTP-Werte ist vorzunehmen bei mehreren Rechenelementen CEs,
 wenn diese besonders konstruiert sind, um die Rechenleistung durch Zusammenschaltung
@@ -9060,28 +9086,27 @@ ki = min(Si/Kr,1) und
 Kr = Normalisierungsfaktor auf 20 MByte/s.
 Si = Summe der höchsten Datenraten in MByte/s aller Datenkanäle, die mit
 dem i-ten Rechenelement CE oder Rechenwerk verbunden sind.
-Bei der Berechnung von Ci für ein Rechenwerk bestimmt die laufende Nummer
-des ersten Rechenelementes CE den richtigen Grenzwert für Ci.
+Bei der Berechnung von Ci für ein Rechenwerk bestimmt die laufende Nummer des ersten Rechenelementes CE den richtigen Grenzwert für Ci.
 Beispiel:
 In einer Zusammenschaltung von Rechenwerken, die jeweils aus 3 Rechenelementen CEs bestehen, enthält das 22. Rechenwerk die Rechenelemente CEs Nr.
-64, 65 und 66. Der richtige C i-Wert für dieses Rechenwerk ist 0,60.
+64, 65 und 66. Der richtige Ci-Wert für dieses Rechenwerk ist 0,60.
 Die Zusammenschaltung (von Rechenelementen CEs oder Rechenwerken)
 sollte in der Reihenfolge vom schnellsten zum langsamsten geschehen, d. h.
 TP1 ≥ TP2 ≥ TP3 ≥ ... TPn und im Falle von TPi = TPi+1 vom grössten zum
-kleinsten Ci, d. h. C i ≥ Ci+1.
+kleinsten Ci, d. h. Ci ≥ Ci+1.
 Anmerkung:
-Der ki-Faktor wird nicht auf die Rechenelemente CEs Nr. 2 bis Nr. 12 angewendet, wenn
-die TPi des Rechenelementes CE oder des Rechenwerks grösser als 50 Mtops ist, d. h. Ci
-für die Rechenelemente CEs 2 bis 12 ist dann 0,75.
+Der ki-Faktor wird nicht auf die Rechenelemente CEs Nr. 2 bis Nr. 12 angewendet,
+wenn die TP des Rechenelementes CE oder des Rechenwerks grösser als 50 Mtops ist,
+d. h. Ci für die Rechenelemente CEs 2 bis 12 ist dann 0,75.
 
 Anmerkung W:
-Für ein Rechenelement CE in Fliessbandtechnik (pipelined CE), das in einer seiner sequentiellen Funktionseinheiten bis zu einen Befehl pro Zyklus ausführen
 138
 
 Güterkontrollverordnung
 
 946.202.1
 
+Für ein Rechenelement CE in Fliessbandtechnik (pipelined CE), das in einer seiner sequentiellen Funktionseinheiten bis zu einen Befehl pro Zyklus ausführen
 kann, nachdem das Fliessband (pipeline) gefüllt ist, kann eine Verarbeitungsrate
 für Rechenelemente CEs in Fliessbandtechnik eingeführt werden. Die effektive
 Verarbeitungsrate R für ein derartiges Rechenelement CE ist die grössere der beiden Verarbeitungsraten für den Fliessband- (pipeline-) und den Nicht-FliessbandBetrieb des Rechenelementes CE.
@@ -9094,11 +9119,9 @@ t=
 Zykluszeit
 Anzahl der identischen Operationen je Zyklus
 
-Rechenelemente CEs, die verschiedenartige arithmetische oder logische Operationen in einem Maschinenzyklus ausführen, sind als mehrere selbstständige simultan arbeitende Rechenelemente CEs zu behandeln (z. B., führt ein Rechenelement
-CE in demselben Zyklus einen Additions- und einen Multiplikationsbefehl aus, so
-ist diese Operation als in zwei Rechenelementen CEs ausgeführt anzusehen. Das
-erste Rechenelement CE führt in einem Zyklus den Additionsbefehl und das
-zweite in einem Zyklus den Multiplikationsbefehl aus).
+Rechenelemente CEs, die verschiedenartige arithmetische oder logische Operationen in einem Maschinenzyklus ausführen, sind als mehrere selbstständige simultan arbeitende Rechenelemente CEs zu behandeln (z. B., führt ein Rechenelement CE in demselben Zyklus einen Additions- und einen Multiplikationsbefehl aus, so ist diese Operation als in zwei Rechenelementen CEs
+ausgeführt anzusehen. Das erste Rechenelement CE führt in einem Zyklus den
+Additionsbefehl und das zweite in einem Zyklus den Multiplikationsbefehl aus).
 Kann ein Rechenelement CE sowohl skalare Operationen als auch Vektoroperationen ausführen, so ist die kürzere Ausführungszeit zu verwenden.
 Anmerkung Y:
 Sind in einem Rechenelement CE keine Gleitkomma-Additions- oder Gleitkomma-Multiplikationsbefehle vorhanden, hingegen Divisionsbefehle, so gilt:
@@ -9120,7 +9143,6 @@ um ein oder mehrere Ergebnisse aus zwei oder mehreren Operanden zu erzeugen.
 Die Verarbeitungsraten sind für alle im System vorhandenen Operandenlängen zu
 ermitteln, und zwar unter Berücksichtigung der schnellsten Befehlsausführungszeit je Operandenlänge, sowohl für Operationen in Fliessbandtechnik (pipelined
 operations), wenn vorhanden, als auch für sequentielle Befehle, basierend auf:
-
 139
 
 946.202.1
@@ -9174,7 +9196,6 @@ Anmerkung:
 Unternummer 5A001a3 gilt nur für elektronische Geräte.
 Anmerkung:
 Unternummern 5A001a2 und 5A001a3 erfassen nicht Geräte,
-entwickelt oder geändert für den Einsatz in Satelliten.
 
 140
 
@@ -9187,6 +9208,12 @@ Listen-Nr.
 (Regime)
 
 Güterbezeichnung
+
+946.202.1
+
+Erleichterungen
+
+entwickelt oder geändert für den Einsatz in Satelliten.
 
 b. Telekommunikationsübertragungseinrichtungen und
 -systeme sowie besonders entwickelte Bestandteile und
@@ -9221,10 +9248,6 @@ a. anwenderprogrammierbare Spreizungs-Codes oder
 b. eine gesamte gesendete Bandbreite mit 100-facher
 oder mehr als 100-facher Bandbreite eines beliebigen einzelnen Informationskanals und mit mehr als
 50 kHz Bandbreite,
-
-946.202.1
-
-Erleichterungen
 
 A.4 frei
 T: 5000
@@ -9337,7 +9360,8 @@ A.4 OGB
 T: 1000
 
 Anmerkung:
-Nummer 5A101 erfasst nicht Geräte, die besonders für die Fernsteuerung von Modell-Flugzeugen, -Booten oder -Fahrzeugen konstruiert sind und eine elektrische Feldstärke kleiner/gleich
+Nummer 5A101 erfasst nicht Geräte, die besonders für die Fernsteuerung von Modell-Flugzeugen, -Booten oder -Fahrzeugen
+konstruiert sind und eine elektrische Feldstärke kleiner/gleich
 200 µV/m in einer Entfernung von 500 m erzeugen.
 
 5B1
@@ -9362,8 +9386,7 @@ b. Einrichtungen und besonders konstruierte Bestandteile
 sowie besonders konstruiertes Zubehör hierfür, besonders entwickelt für die Entwicklung von Telekommunikationsübertragungseinrichtungen oder speicherprogrammierbaren Vermittlungseinrichtungen wie folgt:
 1. Verwendung von digitalen Techniken, einschliesslich
 Asynchronous Transfer Mode (ATM)-Verfahren,
-entwickelt für eine gesamte digitale Übertragungsrate
-grösser als 1,5 Gbit/s,
+entwickelt für eine gesamte digitale Übertragungsrate grösser als 1,5 Gbit/s,
 2. Verwendung von Lasern mit einer der folgenden Eigenschaften:
 a. Übertragungswellenlänge grösser als 1750 nm,
 b. Einsatz optischer Verstärkung,
@@ -9392,8 +9415,8 @@ Erleichterungen
 Güterbezeichnung
 
 Anmerkung:
-Unternummer 5B001b4b erfasst keine Ausrüstung besonders entwickelt für die Entwicklung von Geräten, die für
-den Betrieb in von ITU festgelegten Frequenzbändern
+Unternummer 5B001b4b erfasst keine Ausrüstung besonders entwickelt für die Entwicklung von Geräten, die
+für den Betrieb in von ITU festgelegten Frequenzbändern
 entwickelt oder geändert sind.
 
 5. Signalisierung über zentralen Zeichengabekanal bei
@@ -9439,8 +9462,7 @@ d. Software besonders entwickelt oder geändert für die Entwicklung einer der f
 
 1. Verwendung von digitalen Techniken, einschliesslich
 Asynchronous Transfer Mode (ATM)-Verfahren,
-entwickelt für eine gesamte digitale Übertragungsrate
-grösser als 1,5 Gbit/s,
+entwickelt für eine gesamte digitale Übertragungsrate grösser als 1,5 Gbit/s,
 2. Verwendung von Lasern mit einer der folgenden Eigenschaften:
 a. Übertragungswellenlänge grösser als 1750 nm,
 oder
@@ -9492,8 +9514,8 @@ b. Technologie wie folgt:
 Herstellung von Telekommunikationseinrichtungen,
 besonders entwickelt zur Verwendung in Satelliten,
 2. Technologie für die Entwicklung oder Verwendung
-von Laser-Kommunikationstechniken mit der Fähigkeit, Signale automatisch zu erfassen und zu verfolgen
-und Kommunikationsverbindungen durch die Exoatmosphäre oder durch Wasser zu gewährleisten,
+von Laser-Kommunikationstechniken mit der Fähigkeit, Signale automatisch zu erfassen und zu verfolgen und Kommunikationsverbindungen durch die
+Exoatmosphäre oder durch Wasser zu gewährleisten,
 3. Technologie für die Entwicklung von digitalen, zellularen Mobilfunksystemen,
 4. Technologie für die Entwicklung von GespreiztesSpektrum-Verfahren oder Frequenzsprungverfahren.
 
@@ -9505,8 +9527,7 @@ von Telekommunikationsübertragungseinrichtungen
 oder speicherprogrammierbaren Vermittlungseinrichtungen mit einer der folgenden Funktionen oder Leistungsmerkmalen:
 1. Verwendung von digitalen Techniken, einschliesslich
 Asynchronous Transfer Mode (ATM)-Verfahren,
-entwickelt für eine gesamte digitale Übertragungsrate
-grösser als 1,5 Gbit/s,
+entwickelt für eine gesamte digitale Übertragungsrate grösser als 1,5 Gbit/s,
 
 145
 
@@ -9627,9 +9648,9 @@ Technische Anmerkungen:
 schliessen zugehörige Schlüsselmanagementfunktionen
 ein.
 2. Der Begriff der Authentisierung schliesst alle Elemente
-der Zugangskontrolle ein, welche nicht die Verschlüsselung von Dateien oder Texten ermöglichen, mit Ausnahme derer, die im direkten Zusammenhang mit dem Schutz
-von Passwörtern, persönlicher Identifikationsnummern
-(PINs) oder vergleichbarer Daten stehen und den unbefugten Zugriff verhindern.
+der Zugangskontrolle ein, welche nicht die Verschlüsselung von Dateien oder Texten ermöglichen, mit Ausnahme derer, die im direkten Zusammenhang mit dem
+Schutz von Passwörtern, persönlicher Identifikationsnummern (PINs) oder vergleichbarer Daten stehen und
+den unbefugten Zugriff verhindern.
 3. Der Begriff Kryptotechnik beinhaltet nicht feste Datenkompressions- oder Kodierungstechniken.
 
 147
@@ -9665,16 +9686,17 @@ mit grösserer Ordnung als 2112 (z. B. Diffie-Hellman-Verfahren über einer elli
 4. besonders entwickelt oder geändert, um kompromittierende Abstrahlung von Informationssignalen über
 das Mass hinaus zu unterdrücken, das aus Gründen
 des Gesundheitsschutzes, der Sicherheit oder der Einhaltung von Standards zur Elektromagnetischen Verträglichkeit (EMV) erforderlich ist,
-5. entwickelt oder geändert, um Kryptotechniken zur Erzeugung eines Spreizungscodes für Systeme mit Gespreiztem-Spektrum-Verfahren oder eines SprungCodes für Systeme mit Frequenzsprungverfahren zu
+5. entwickelt oder geändert, um Kryptotechniken zur
+Erzeugung eines Spreizungscodes für Systeme mit
+Gespreiztem-Spektrum-Verfahren oder eines SprungCodes für Systeme mit Frequenzsprungverfahren zu
 verwenden,
-6. entwickelt oder geändert, um eingestufte oder einstufbare mehrstufige Sicherheit oder Teilnehmerabgrenzungen auf einer höheren Ebene als Klasse B2 von
-TCSEC (Trusted Computer System Evaluation Criteria) oder einer vergleichbaren Norm zu ermöglichen,
+6. entwickelt oder geändert, um eingestufte oder einstufbare mehrstufige Sicherheit oder Teilnehmerabgrenzungen auf einer höheren Ebene als Klasse B2
+von TCSEC (Trusted Computer System Evaluation
+Criteria) oder einer vergleichbaren Norm zu ermöglichen,
 7. Kommunikations-Kabelsysteme, entwickelt oder geändert, um unter Einsatz von mechanischen, elektrischen oder elektronischen Mitteln heimliches Eindringen zu erkennen.
 Anmerkung:
 Unternummer 5A002a erfasst nicht:
 a. personenbezogene Mikroprozessor-Karten (personalized smart
-cards), deren kryptografische Funktionalität beschränkt ist auf
-die Verwendung in Geräten oder Systemen, die gemäss Anmer-
 
 148
 
@@ -9689,7 +9711,8 @@ Güterbezeichnung
 
 Erleichterungen
 
-kungen b. bis f. dieser Anmerkung von der Erfassung ausgenommen sind,
+cards), deren kryptografische Funktionalität beschränkt ist auf
+die Verwendung in Geräten oder Systemen, die gemäss Anmerkungen b. bis f. dieser Anmerkung von der Erfassung ausgenommen sind,
 Anmerkung:
 Falls eine personenbezogene Mikroprozessor-Karte über verschiedene Funktionen verfügt, ist jede einzelne Funktion hinsichtlich der Erfassung zu prüfen,
 b. Rundfunkempfänger, Pay-TV oder ähnliche eingeschränkte
@@ -9699,8 +9722,7 @@ werden,
 c. Einrichtungen, deren kryptografische Funktionalität nicht anwenderzugänglich ist und die für folgende Anwendungen sowohl besonders entwickelt als auch beschränkt sind:
 1. Ausführung kopiergeschützter Software,
 2. Zugriff auf:
-a. kopiergeschützte und nur mit Leseberechtigung versehene
-Medien (read-only media), oder
+a. kopiergeschützte und nur mit Leseberechtigung versehene Medien (read-only media), oder
 b. in verschlüsselter Form gespeicherte Informationen (z. B.
 in Verbindung mit dem Schutz von Urheberrechten),
 wenn die entsprechenden Medien in jeweils identischer
@@ -9774,8 +9796,7 @@ T: keine
 b. Software, besonders entwickelt oder geändert zur Unterstützung der von Nummer 5E002 erfassten Technologie;
 c. Software wie folgt:
 1. Software, die die Eigenschaften der von Nummer
-5A002 oder 5B002 erfassten Geräte besitzt oder deren
-Funktionen ausführt oder simuliert,
+5A002 oder 5B002 erfassten Geräte besitzt oder deren Funktionen ausführt oder simuliert,
 2. Software zur Zertifizierung der von Unternummer
 5D002c1 erfassten Software,
 Anmerkung:
@@ -9797,18 +9818,6 @@ Technologie entsprechend der Allgemeinen Technologie-Anmerkung für die Entwickl
 Verwendung von Einrichtungen oder Software, die von
 Nummer 5A002, 5B002 oder 5D002 erfasst werden.
 
-6
-
-Sensoren und Laser
-
-6A
-
-Systeme, Ausrüstung und Bestandteile
-
-6A001
-
-Akustik
-
 150
 
 A.4 OGB
@@ -9819,14 +9828,24 @@ Güterkontrollverordnung
 Listen-Nr.
 (Regime)
 
-(W)
-
 Güterbezeichnung
+
+6
+
+Sensoren und Laser
+
+6A
+
+Systeme, Ausrüstung und Bestandteile
+
+6A001
+(W)
 
 946.202.1
 
 Erleichterungen
 
+Akustik
 a. Marine-Akustiksysteme, -Ausrüstung und besonders
 konstruierte Bestandteile hierfür wie folgt:
 1. aktive (Sende- oder Sende-/Empfangs-) Systeme,
@@ -9836,8 +9855,8 @@ Anmerkung:
 Unternummer 6A001a1 erfasst nicht:
 a. akustische Tiefenmesser, die in vertikaler Richtung unter
 dem Geräteträger betrieben werden, keinen grösseren selektiven Abtastwinkel als ± 20° haben und begrenzt sind
-auf das Messen der Wassertiefe, der Entfernung von unter
-der Wasseroberfläche oder im Boden befindlichen Objekten oder auf die Fischortung,
+auf das Messen der Wassertiefe, der Entfernung von unter der Wasseroberfläche oder im Boden befindlichen
+Objekten oder auf die Fischortung,
 b. akustische Baken wie folgt:
 1. akustische Notfall-Baken,
 2. Pinger, besonders konstruiert für das Wiederauffinden
@@ -9850,23 +9869,21 @@ topografischer Meeresbodenkarten mit allen folgenden Eigenschaften:
 als 600 m unter der Wasseroberfläche und
 3. entwickelt zur Gewährleistung einer der folgenden Eigenschaften:
 a. Verwendung von mehrfachen Strahlkeulen,
-deren einzelne Keulenbreite kleiner als 1,9° ist
-oder
+deren einzelne Keulenbreite kleiner als 1,9°
+ist oder
 
 A.4 frei
 T: 5000
 
-b. Messgenauigkeit besser als 0,3% der Wassertiefe
-über den gesamten Messwinkel, gemittelt über
+b. Messgenauigkeit besser als 0,3% der Wassertiefe über den gesamten Messwinkel, gemittelt über
 die Einzelmessungen innerhalb des Messwinkels,
 
 b. Objekterfassungs- oder Lokalisierungssysteme mit
 einer der folgenden Eigenschaften:
 1. Sendefrequenz kleiner als 10 kHz,
 2. Schalldruckpegel grösser als 224 dB (bezogen
-auf 1 µPa in 1 m Entfernung) für Geräte mit Betriebsfrequenzen grösser/gleich 10 kHz und kleiner/gleich 24 kHz,
-3. Schalldruckpegel grösser als 235 dB (bezogen
-auf 1 µPa in 1 m Entfernung) für Geräte mit Betriebsfrequenzen grösser als 24 kHz und kleiner/gleich 30 kHz,
+auf 1 µPa in 1 m Entfernung) für Geräte mit Betriebsfrequenzen grösser/gleich 10 kHz und
+kleiner/gleich 24 kHz,
 
 A.4 OGB
 T: 5000
@@ -9884,6 +9901,8 @@ Erleichterungen
 
 Güterbezeichnung
 
+3. Schalldruckpegel grösser als 235 dB (bezogen
+auf 1 µPa in 1 m Entfernung) für Geräte mit Betriebsfrequenzen grösser als 24 kHz und kleiner/gleich 30 kHz,
 4. mit Strahlkeulen, deren Keulenbreite in jeder
 Achse kleiner als 1° ist, und mit einer Betriebsfrequenz kleiner als 100 kHz,
 5. konstruiert zum Betrieb mit einem eindeutigen
@@ -9893,12 +9912,10 @@ Drücken in Tiefen grösser als 1000 m standzuhalten, und mit Wandlern mit einer
 a. mit dynamischem Druckausgleich oder
 b. mit anderen Wandlungselementen als BleiZirkon-Titanat,
 c. Akustikprojektoren einschliesslich Wandlern mit
-piezoelektrischen, magnetostriktiven, elektrostriktiven, elektrodynamischen oder hydraulischen Bauteilen, die einzeln oder in einer konstruierten Zusammensetzung arbeiten und eine der folgenden
+piezoelektrischen, magnetostriktiven, elektrostriktiven, elektrodynamischen oder hydraulischen
+Bauteilen, die einzeln oder in einer konstruierten
+Zusammensetzung arbeiten und eine der folgenden
 Eigenschaften haben:
-
-A.4 frei
-T: 5000
-
 Anmerkungen:
 1. Die Erfassung von Akustikprojektoren einschliesslich
 Wandlern, besonders entwickelt für andere Geräte,
@@ -9909,8 +9926,7 @@ mit vertikaler Richtwirkung, mechanische (z. B. «air
 gun» oder «vapour-shock gun») oder chemische (z. B.
 Verwendung von Explosivstoffen) Geräuschquellen.
 
-1. momentan (pulsförmig) abgestrahlte
-«Schalleistungsdichte» grösser als
+1. momentan (pulsförmig) abgestrahlte «Schalleistungsdichte» grösser als
 0,01 mW/mm2 je Hz bei Geräten, die mit
 Frequenzen unter 10 kHz arbeiten,
 2. kontinuierlich (Dauerstrich) abgestrahlte
@@ -9918,14 +9934,13 @@ Frequenzen unter 10 kHz arbeiten,
 0,001 mW/mm2 je Hz bei Geräten, die mit
 Frequenzen unter 10 kHz arbeiten,
 Technische Anmerkung:
-«Schallleistungsdichte» wird wie folgt bestimmt: Schallausgangsleistung geteilt durch das Produkt aus der Grösse
-der Abstrahlfläche und der Arbeitsfrequenz.
+«Schallleistungsdichte» wird wie folgt bestimmt:
+Schallausgangsleistung geteilt durch das Produkt aus der
+Grösse der Abstrahlfläche und der Arbeitsfrequenz.
 
 3. konstruiert, um während des Normalbetriebs
 Drücken in Tiefen grösser als 1000 m standzuhalten oder
-4. Nebenkeulenunterdrückung grösser als 22 dB,
-d. Akustiksysteme, -ausrüstung und besonders konstruierte Bestandteile zur Ermittlung der Position
-von Überwasserschiffen oder Unterwasserfahrzeugen, mit einer der folgenden Eigenschaften:
+
 152
 
 A.4 frei
@@ -9938,9 +9953,16 @@ Listen-Nr.
 
 Güterbezeichnung
 
+4. Nebenkeulenunterdrückung grösser als 22 dB,
+d. Akustiksysteme, -ausrüstung und besonders konstruierte Bestandteile zur Ermittlung der Position
+von Überwasserschiffen oder Unterwasserfahrzeugen, mit einer der folgenden Eigenschaften:
+
 946.202.1
 
 Erleichterungen
+
+A.4 frei
+T: 5000
 
 Anmerkung:
 Unternummer 6A001a1d schliesst ein:
@@ -9954,13 +9976,13 @@ als 1000 m mit einer Positionsgenauigkeit besser
 2. konstruiert, um Drücken in Tiefen grösser als
 1000 m standzuhalten,
 2. passive Systeme oder Geräte (Empfangssysteme, unabhängig ob in der normalen Anwendung mit einer
-separaten aktiven Ausrüstung in Zusammenhang stehend oder nicht) und besonders konstruierte B estandteile hierfür wie folgt:
+separaten aktiven Ausrüstung in Zusammenhang stehend oder nicht) und besonders konstruierte Bestandteile hierfür wie folgt:
 a. Hydrophone (Wandler) mit einer der folgenden Eigenschaften:
-1. mit kontinuierlichen, flexiblen Sensoren oder mit
-Anordnungen diskreter Sensoren mit einem
-Durchmesser oder einer Länge kleiner als 20 mm
-und mit einem Abstand zwischen den Elementen
-kleiner als 20 mm,
+1. mit kontinuierlichen, flexiblen Sensoren oder
+mit Anordnungen diskreter Sensoren mit einem
+Durchmesser oder einer Länge kleiner als
+20 mm und mit einem Abstand zwischen den
+Elementen kleiner als 20 mm,
 2. mit einem der folgenden Sensor-Elemente:
 a. Lichtwellenleiter,
 b. piezoelektrische Polymere oder
@@ -9972,11 +9994,6 @@ mit Beschleunigungskompensation, wenn konstruiert für Normalbetrieb in Tiefen k
 5. «Hydrophonempfindlichkeit» besser als –192 dB
 mit Beschleunigungskompensation, wenn konstruiert für Normalbetrieb in Tiefen grösser als
 35 m,
-6. «Hydrophonempfindlichkeit» besser als –204 dB,
-wenn konstruiert für Normalbetrieb in Tiefen
-grösser als 100 m oder
-7. konstruiert für Betrieb in Tiefen grösser als
-1000 m,
 
 A.4 OGB
 T: 1000
@@ -9994,6 +10011,11 @@ Erleichterungen
 
 Güterbezeichnung
 
+6. «Hydrophonempfindlichkeit» besser als –204 dB,
+wenn konstruiert für Normalbetrieb in Tiefen
+grösser als 100 m oder
+7. konstruiert für Betrieb in Tiefen grösser als
+1000 m,
 Technische Anmerkung:
 Die «Hydrophonempfindlichkeit» eines Hydrophons wird
 definiert als 20 × log10 des Effektivwerts (rms) der Ausgangsspannung, bezogen auf 1 V, wenn sich der Hydrophonsensor ohne einen Vorverstärker in einem ebenen
@@ -10002,34 +10024,28 @@ Schallwellenfeld mit effektivem Schalldruck von
 Beispiel: Ein Hydrophon mit einer Empfindlichkeit von
 –160 dB (Bezugseinheit 1 V je Mikropascal) würde in
 einem solchen Feld eine Ausgangsspannung von 10–8 V
-abgeben, während ein Hydrophon mit einer Empfindlichkeit von –180 dB eine Ausgangsspannung von nur 10 –9
+abgeben, während ein Hydrophon mit einer Empfindlichkeit von –180 dB eine Ausgangsspannung von nur 10–9
 V abgeben würde. Somit ist -160 dB besser als
 –180 dB.
 
 b. akustische Schlepp-Hydrophonanordnungen mit
 einer der folgenden Eigenschaften:
 1. mit einem Abstand zwischen den einzelnen Hydrophongruppen kleiner als 12,5 m,
-2. mit einem Abstand zwischen den einzelnen Hydrophongruppen grösser/gleich 12,5 m und kleiner als 25 m und entwickelt oder
-«änderungsfähig» für Normalbetrieb in Tiefen
-grösser als 35 m,
+2. mit einem Abstand zwischen den einzelnen Hydrophongruppen grösser/gleich 12,5 m und kleiner als 25 m und entwickelt oder «änderungsfähig» für Normalbetrieb in Tiefen grösser als 35
+m,
 Technische Anmerkung:
 «Änderungsfähig» im Sinne von Unternummer
-6A001a2b2 bedeutet, dass Vorkehrungen bestehen, die
-eine Veränderung der Verdrahtung oder von Verbindungen ermöglichen, um den Abstand zwischen den
-einzelnen Hydrophongruppen oder die Begrenzung der
-Betriebstauchtiefe zu ändern. Diese Vorkehrungen
-sind: Zusatzverdrahtung von mehr als 10% der Anzahl
-der Kabeladern, Blöcke zur Einstellung des Abstands
-zwischen den einzelnen Hydrophongruppen oder interne Mittel zur Begrenzung der Betriebstauchtiefe, die
-einstellbar sind oder die mehr als eine Gruppe von Hydrophonen steuern.
+6A001a2b2 bedeutet, dass Vorkehrungen bestehen,
+die eine Veränderung der Verdrahtung oder von Verbindungen ermöglichen, um den Abstand zwischen
+den einzelnen Hydrophongruppen oder die Begrenzung der Betriebstauchtiefe zu ändern. Diese Vorkehrungen sind: Zusatzverdrahtung von mehr als 10% der
+Anzahl der Kabeladern, Blöcke zur Einstellung des
+Abstands zwischen den einzelnen Hydrophongruppen
+oder interne Mittel zur Begrenzung der Betriebstauchtiefe, die einstellbar sind oder die mehr als eine Gruppe von Hydrophonen steuern.
 
 3. mit einem Abstand zwischen den einzelnen Hydrophongruppen grösser/gleich 25 m und entwickelt für Normalbetrieb in Tiefen grösser als
 100 m,
 4. mit Steuerkurssensoren, erfasst von Unternummer 6A001a2d,
 5. mit Schlauchanordnungen mit Strukturverstärkung in Längsrichtung,
-6. mit einem Durchmesser der fertig montierten
-Schlauchanordnung kleiner als 40 mm,
-7. mit gebündelten (multiplexed) Signalen der Hydrophone einer Gruppe, entwickelt für den Betrieb in Tiefen grösser als 35 m oder mit einer
 
 154
 
@@ -10044,13 +10060,17 @@ Güterbezeichnung
 
 Erleichterungen
 
+6. mit einem Durchmesser der fertig montierten
+Schlauchanordnung kleiner als 40 mm,
+7. mit gebündelten (multiplexed) Signalen der Hydrophone einer Gruppe, entwickelt für den Betrieb in Tiefen grösser als 35 m oder mit einer
 einstellbaren oder entfernbaren Tiefenmesseinrichtung, um in Tiefen grösser als 35 m arbeiten
 zu können oder
 8. mit Hydrophoneigenschaften gemäss Unternummer 6A001a2a,
 c. Daten-Verarbeitungsausrüstung, besonders konstruiert für akustische SchleppHydrophonanordnungen, mit anwenderzugänglicher Programmierbarkeit und Verarbeitung und
 Korrelation im Zeit- oder Frequenzbereich einschliesslich Spektralanalyse, digitaler Filterung und
 Strahlformung unter Verwendung der schnellen
-Fourier-Transformation (FFT) oder anderer Transformationen oder Verfahren,
+Fourier-Transformation (FFT) oder anderer
+Transformationen oder Verfahren,
 d. Steuerkurssensoren mit allen folgenden Eigenschaften:
 1. Genauigkeit besser als ± 0,5° und
 2. mit einer der folgenden Eigenschaften:
@@ -10060,10 +10080,11 @@ grösser als 35 m oder mit einer einstellbaren
 oder entfernbaren Tiefenmesseinrichtung, um
 in Tiefen grösser als 35 m arbeiten zu können
 oder
-b. entwickelt, um ausserhalb der Schlauchanordnung angebracht werden zu können, und mit
-einer Sensoreinheit, die bei einem Rollwinkel
-von 360° in Tiefen grösser als 35 m betrieben
-werden kann,
+b. entwickelt, um ausserhalb der
+Schlauchanordnung angebracht werden zu
+können, und mit einer Sensoreinheit, die bei
+einem Rollwinkel von 360° in Tiefen grösser
+als 35 m betrieben werden kann,
 e. Flachwasser-Messkabelsysteme (bottom or bay
 cable systems) mit einer der folgenden Eigenschaften:
 1. mit eingebauten Hydrophonen, erfasst von Unternummer 6A001a2a,
@@ -10072,9 +10093,7 @@ der Hydrophone einer Gruppe, entwickelt für
 den Betrieb in Tiefen grösser als 35 m oder mit
 einer einstellbaren oder entfernbaren Tiefenmesseinrichtung, um in Tiefen grösser als 35 m
 arbeiten zu können;
-f. Daten-Verarbeitungsausrüstung, besonders konstruiert für Flachwasser-Messkabelsysteme, mit
-anwenderzugänglicher Programmierbarkeit und
-Verarbeitung und Korrelation im Zeit- oder Frequenzbereich einschliesslich Spektralanalyse, digi155
+155
 
 946.202.1
 
@@ -10087,7 +10106,9 @@ Erleichterungen
 
 Güterbezeichnung
 
-taler Filterung und Strahlformung unter Verwendung der schnellen Fourier-Transformation (FFT)
+f. Daten-Verarbeitungsausrüstung, besonders konstruiert für Flachwasser-Messkabelsysteme, mit
+anwenderzugänglicher Programmierbarkeit und
+Verarbeitung und Korrelation im Zeit- oder Frequenzbereich einschliesslich Spektralanalyse, digitaler Filterung und Strahlformung unter Verwendung der schnellen Fourier-Transformation (FFT)
 oder anderer Transformationen oder Verfahren;
 
 6A002
@@ -10126,10 +10147,9 @@ c. weltraumgeeignete Detektoren mit einer Spitzenempfindlichkeit innerhalb des W
 2. Bildverstärkerröhren und besonders konstruierte Bestandteile hierfür wie folgt:
 a. Bildverstärkerröhren mit allen folgenden Eigenschaften:
 1. Spitzenempfindlichkeit innerhalb des Wellenlängenbereichs von grösser als 400 nm und kleiner/gleich 1050 nm,
-2. Mikrokanalanode zur elektronischen Bildverstärkung mit einem Lochabstand (Lochmitte zu
-Lochmitte) kleiner/gleich 15 µm und
-
 156
+
+946.202.1
 
 Güterkontrollverordnung
 
@@ -10138,10 +10158,10 @@ Listen-Nr.
 
 Güterbezeichnung
 
-946.202.1
-
 Erleichterungen
 
+2. Mikrokanalanode zur elektronischen Bildverstärkung mit einem Lochabstand (Lochmitte zu
+Lochmitte) kleiner/gleich 15 µm und
 3. Fotokathoden wie folgt:
 a. S-20, S-25 oder multialkalische Fotokathode
 mit einer Lichtempfindlichkeit (luminous sensitivity) von mehr als 240 µA/lm,
@@ -10179,9 +10199,7 @@ g. Bleiselenid.
 
 a. nicht weltraumgeeignete Focal-plane-arrays mit
 allen folgenden Eigenschaften:
-1. bestehend aus Einzelelementen mit einer Spitzenempfindlichkeit innerhalb des Wellenlängenbereichs grösser als 900 nm und kleiner/gleich
-1050 nm und
-157
+1. bestehend aus Einzelelementen mit einer Spit157
 
 946.202.1
 
@@ -10194,6 +10212,8 @@ Erleichterungen
 
 Güterbezeichnung
 
+zenempfindlichkeit innerhalb des Wellenlängenbereichs grösser als 900 nm und kleiner/gleich
+1050 nm und
 2. Ansprechzeitkonstante kleiner als 0,5 ns,
 b. nicht weltraumgeeignete Focal-plane-arrays mit
 allen folgenden Eigenschaften:
@@ -10223,12 +10243,10 @@ Technische Anmerkung:
 «Direkte Bildwandlung» bezieht sich auf Bildausrüstung,
 die im sichtbaren oder Infrarotspektrum arbeitet und einem
 Beobachter ein sichtbares Bild ohne Umwandlung in ein
-elektronisches Signal für TV-Bildschirme liefert. Dabei kann
-das Bild nicht fotografisch, elektronisch oder durch andere
-Mittel aufgezeichnet oder gespeichert werden.
+elektronisches Signal für TV-Bildschirme liefert. Dabei
+kann das Bild nicht fotografisch, elektronisch oder durch
+andere Mittel aufgezeichnet oder gespeichert werden.
 Anmerkung:
-Unternummer 6A002c erfasst nicht folgende Ausrüstung,
-wenn sie andere als GaAs- oder GaInAs-Fotokathoden enthält:
 
 158
 
@@ -10243,6 +10261,8 @@ Güterbezeichnung
 
 Erleichterungen
 
+Unternummer 6A002c erfasst nicht folgende Ausrüstung,
+wenn sie andere als GaAs- oder GaInAs-Fotokathoden enthält:
 a. industrielle oder zivile Einbruch-Alarmanlagen, Bewegungsmelder und Zählsysteme für den Verkehr und für
 industrielle Anwendungen,
 b. medizinische Geräte,
@@ -10279,7 +10299,7 @@ a. Kameraausrüstung wie folgt:
 1. Hochgeschwindigkeitsfilmkameras für die Filmformate von 8 mm bis 16 mm, bei denen der Film während der Aufzeichnungsdauer kontinuierlich transportiert wird und die mehr als 13 150 Einzelbilder pro
 Sekunde aufnehmen können,
 Anmerkung:
-Unternummer 6A003a1 erfasst nicht Filmkameras, konstruiert für zivile Zwecke.
+Unternummer 6A003a1 erfasst nicht Filmkameras, konstru-
 
 159
 
@@ -10294,13 +10314,15 @@ Erleichterungen
 
 Güterbezeichnung
 
+iert für zivile Zwecke.
+
 2. mechanische Hochgeschwindigkeitskameras mit stillstehendem Film, die mehr als 1 Million Einzelbilder
 pro Sekunde mit der vollen Bildhöhe im 35-mmBildformat aufnehmen können oder proportional höhere Aufnahmegeschwindigkeiten für geringere Bildhöhen oder proportional niedrigere Aufnahmegeschwindigkeiten für grössere Bildhöhen ermöglichen,
 3. mechanische oder elektronische Streakkameras mit
 Aufzeichnungsgeschwindigkeiten grösser als
 10 mm/µs,
-4. elektronische Bildkameras mit einer Aufzeichnungsgeschwindigkeit grösser als 1 Million Einzelbilder pro
-Sekunde,
+4. elektronische Bildkameras mit einer Aufzeichnungsgeschwindigkeit grösser als 1 Million Einzelbilder
+pro Sekunde,
 5. elektronische Kameras mit allen folgenden Eigenschaften:
 a. elektronische Verschlussgeschwindigkeit (Ausblendfähigkeit) kleiner als 1 µs pro Vollbild und
 b. Ausgabezeit, die eine Bildgeschwindigkeit grösser
@@ -10313,7 +10335,8 @@ Unternummer 6A003b erfasst nicht Fernseh- oder Videokameras, besonders konstruie
 der folgenden Eigenschaften:
 a. mehr als 4 × 106 aktive Bildelemente (active pixels)
 je Halbleiter-Sensor-Anordnung für MonochromKameras (Schwarzweisskameras),
-b. mehr als 4 × 106 aktive Bildelemente je HalbleiterSensor-Anordnung für Farbkameras mit drei Halbleiter-Sensor-Anordnungen oder
+b. mehr als 4 × 106 aktive Bildelemente je HalbleiterSensor-Anordnung für Farbkameras mit drei
+Halbleiter-Sensor-Anordnungen oder
 c. mehr als 12 × 106 aktive Bildelemente für Halbleiter-Farbkameras mit einer Halbleiter-SensorAnordnung,
 2. Abtastkameras und Abtastkamerasysteme mit allen
 folgenden Eigenschaften:
@@ -10325,7 +10348,6 @@ b. mit mechanischer Abtastung in einer Richtung,
 Unternummer 6A002a2a erfasst werden,
 4. Bildkameras mit eingebauten Focal-plane-arrays, die
 von Unternummer 6A002a3 erfasst werden.
-
 160
 
 Güterkontrollverordnung
@@ -10390,7 +10412,6 @@ folgt:
 
 A.4 OGB
 T: 5000
-
 161
 
 946.202.1
@@ -10414,12 +10435,10 @@ Schutzfilmen,
 3. Segmente oder Baugruppen von Spiegeln, entwickelt
 für den Zusammenbau im Weltraum zu einem optischen System, dessen Sammelblendenöffnung der einer Einzeloptik mit einem Durchmesser grösser/gleich
 1 m entspricht,
-4. hergestellt aus Verbundwerkstoffen mit einem linearen
-thermischen Ausdehnungskoeffizienten kleiner/gleich
-5 × 10–6 in jeder Koordinatenrichtung;
+4. hergestellt aus Verbundwerkstoffen mit einem linearen thermischen Ausdehnungskoeffizienten kleiner/gleich 5 × 10–6 in jeder Koordinatenrichtung;
 d. Steuereinrichtungen für optische Elemente wie folgt:
-1. besonders entwickelt, um die Oberflächenform
-(surface figure) oder -ausrichtung der von Unternummer 6A004c1 oder 6A004c3 erfassten weltraumgeeigneten Bauteile beizubehalten,
+1. besonders entwickelt, um die Oberflächenform (surface figure) oder -ausrichtung der von Unternummer
+6A004c1 oder 6A004c3 erfassten weltraumgeeigneten Bauteile beizubehalten,
 2. mit Steuer-, Verfolgungs-, Stabilisierungs- oder Resonatoreinstellbandbreiten grösser/gleich 100 Hz und
 mit einer Genauigkeit von 10 µrad oder besser,
 3. kardanische Aufhängungen mit allen folgenden Eigenschaften:
@@ -10430,17 +10449,11 @@ d. mit einer der folgenden Eigenschaften:
 1. Hauptachsenlänge oder Durchmesser grösser als
 0,15 m und kleiner/gleich 1 m und Winkelbeschleunigungen grösser als 2 rad/s2 oder
 2. Hauptachsenlänge oder Durchmesser grösser als
-1 m und Winkelbeschleunigungen grösser als 0,5
-rad/s2,
+1 m und Winkelbeschleunigungen grösser als
+0,5 rad/s2,
 4. besonders entwickelt für die Beibehaltung der Justierung von Gruppenstrahler-Spiegelsystemen (auch mit
 Phasenkopplung zwischen Segmenten), die aus Spiegeln mit einem Segmentdurchmesser oder einer
 Hauptachsenlänge grösser/gleich 1 m bestehen.
-6A005
-
-Laser, Bauteile und optische Ausrüstung wie folgt:
-Anmerkungen:
-1. Gepulste Laser schliessen solche ein, die im Dauerstrichbetrieb
-mit überlagerten Pulsen arbeiten.
 
 162
 
@@ -10454,10 +10467,17 @@ Listen-Nr.
 
 Güterbezeichnung
 
+6A005
+
+Laser, Bauteile und optische Ausrüstung wie folgt:
+
 946.202.1
 
 Erleichterungen
 
+Anmerkungen:
+1. Gepulste Laser schliessen solche ein, die im Dauerstrichbetrieb
+mit überlagerten Pulsen arbeiten.
 2. Impulserregte Laser schliessen solche ein, die im kontinuierlich
 angeregten Betrieb mit überlagerten Erregungsimpulsen arbeiten.
 3. Der Erfassungsstatus von Raman-Lasern richtet sich nach den
@@ -10508,8 +10528,6 @@ Für Eximer-Laser, besonders konstruiert für Lithografie-Ausrüstung, siehe Num
 (W)
 (W)
 
-(W)
-
 2. Metalldampf-Laser wie folgt:
 a. Kupfer(Cu)-Laser mit einer mittleren oder CWAusgangsleistung grösser als 20 W,
 b. Gold(Au)-Laser mit einer mittleren oder CWAusgangsleistung grösser als 5 W,
@@ -10518,10 +10536,6 @@ grösser als 5 W,
 d. Barium(Ba)-Laser mit einer mittleren oder CWAusgangsleistung grösser als 2 W,
 3. CO-Laser mit einer der folgenden Eigenschaften:
 a. Ausgangsenergie grösser als 2 J je Puls und Spitzenleistung grösser als 5 kW oder
-b. mittlere oder CW-Ausgangsleistung grösser als
-5 kW,
-4. CO2-Laser mit einer der folgenden Eigenschaften:
-a. CW-Ausgangsleistung grösser als 15 kW,
 
 A.4 OGB
 T: 1000
@@ -10534,8 +10548,6 @@ T: 5000
 A.4 frei
 T: 5000
 
-A.4 frei
-T: 5000
 163
 
 946.202.1
@@ -10553,8 +10565,14 @@ Erleichterungen
 
 (W)
 
+(W)
+
 Güterbezeichnung
 
+b. mittlere oder CW-Ausgangsleistung grösser als
+5 kW,
+4. CO2-Laser mit einer der folgenden Eigenschaften:
+a. CW-Ausgangsleistung grösser als 15 kW,
 b. gepulste Ausgangsstrahlung mit einer Pulsdauer
 grösser als 10 µs und einer
 1. mittleren Ausgangsleistung grösser als 10 kW
@@ -10570,7 +10588,7 @@ a. Wasserstoff-Fluorid(HF)-Laser,
 b. Deuteriumfluorid(DF)-Laser,
 c. Transfer-Laser wie folgt:
 1. Sauerstoff-Jod(O2-J)-Laser,
-2. Deuteriumfluorid-Kohlendioxid (DF-CO 2)Laser,
+2. Deuteriumfluorid-Kohlendioxid (DF-CO2)Laser,
 6. Kryptonionen- oder Argonionen-Laser, mit einer der
 folgenden Eigenschaften:
 a. Ausgangsenergie grösser als 1,5 J je Puls und gepulste Spitzenleistung grösser als 50 W oder
@@ -10592,10 +10610,10 @@ gepulste Spitzenleistung grösser als 30 W oder
 c. Ausgangswellenlänge grösser als 800 nm und kleiner/gleich 1400 nm und
 1. Ausgangsenergie grösser als 0,25 J je Puls und
 gepulste Spitzenleistung grösser als 10 W oder
-2. mittlere oder CW-Ausgangsleistung grösser als
-10 W,
-
 164
+
+A.4 frei
+T: 5000
 
 A.4 frei
 T: 5000
@@ -10617,6 +10635,8 @@ Güterbezeichnung
 
 Erleichterungen
 
+2. mittlere oder CW-Ausgangsleistung grösser als
+10 W,
 d. Ausgangswellenlänge grösser als 1400 nm und
 mittlere oder CW-Ausgangsleistung grösser als
 1 W;
@@ -10626,7 +10646,8 @@ b. Halbleiter-Laser mit einer Wellenlänge kleiner als
 950 nm oder grösser als 2000 nm, wie folgt:
 1. Einzelne Halbleiter-Laser, die im «single-transversemode» arbeiten, mit einer mittleren oder CWAusgangsleistung grösser als 100 mW.
 2. Einzelne Halbleiter-Laser, die im «multi-transversemode» arbeiten, oder Arrays aus einzelnen HalbleiterLasern, mit einer der folgenden Eigenschaften:
-a. Ausgangsenergie grösser als 500µJ je Puls und e iner gepulsten Spitzenleistung grösser als 10 W oder
+a. Ausgangsenergie grösser als 500µJ je Puls und einer gepulsten Spitzenleistung grösser als 10 W
+oder
 b. mittlere oder CW-Ausgangsleistung grösser als
 10 W.
 
@@ -10638,7 +10659,7 @@ Halbleiter-Laser werden gewöhnlich als Laser-Dioden bezeichnet.
 Anmerkungen:
 1. Unternummer 6A005b schliesst Halbleiter-Laser mit faseroptischen Anschlussstücken (fibre optic pigtails) ein.
 2. Die Erfassung von Halbleiter-Lasern, besonders konstruiert
-für andere Einrichtungen, richtet sich nach dem Erfassung sstatus der anderen Einrichtungen.
+für andere Einrichtungen, richtet sich nach dem Erfassungsstatus der anderen Einrichtungen.
 
 c. Festkörper-Laser wie folgt:
 1. abstimmbare Laser mit einer der folgenden Eigenschaften:
@@ -10651,8 +10672,6 @@ Farbmitten (colour centre) Laser ein.
 
 (W, N)
 
-(W)
-
 a. Ausgangswellenlänge kleiner als 600 nm und
 1. Ausgangsenergie grösser als 50 mJ je Puls und
 gepulste Spitzenleistung grösser als 1 W oder
@@ -10663,17 +10682,11 @@ kleiner/gleich 1400 nm und
 1. Ausgangsenergie grösser als 1 J je Puls und gepulste Spitzenleistung grösser als 20 W oder
 2. mittlere oder CW-Ausgangsleistung grösser als
 20 W oder
-c. Ausgangswellenlänge grösser als 1400 nm und
-1. Ausgangsenergie grösser als 50 mJ je Puls und
-gepulste Spitzenleistung grösser als 1 W oder
 
 A.4 frei
 T: 5000
 
 A.4 OGB
-T: 5000
-
-A.4 frei
 T: 5000
 
 165
@@ -10687,11 +10700,20 @@ Listen-Nr.
 
 Erleichterungen
 
+(W)
+
 Güterbezeichnung
 
+c. Ausgangswellenlänge grösser als 1400 nm und
+1. Ausgangsenergie grösser als 50 mJ je Puls und
+gepulste Spitzenleistung grösser als 1 W oder
 2. mittlere oder CW-Ausgangsleistung grösser als
 1 W,
 2. nicht abstimmbare Laser wie folgt:
+
+A.4 frei
+T: 5000
+
 Anmerkung:
 Unternummer 6A005c2 schliesst nach dem Prinzip der
 Atomtransition arbeitende Festkörperlaser ein.
@@ -10775,7 +10797,8 @@ einer der folgenden Eigenschaften:
 b. Ausgangsstrahlung im transversalen MultiMode-Betrieb (multiple transverse mode) mit
 einer der folgenden Eigenschaften:
 1. Spitzenleistung grösser als 1 MW oder
-2. mittlere Ausgangsleistung grösser als 2 kW,
+2. mittlere Ausgangsleistung grösser als
+2 kW,
 4. kontinuierlich angeregte Laser mit einer der folgenden Eigenschaften:
 a. Ausgangsstrahlung im transversalen SingleMode-Betrieb (single transverse mode) mit
 einer der folgenden Eigenschaften:
@@ -10820,25 +10843,33 @@ Listen-Nr.
 
 Erleichterungen
 
+(W)
+(W, N )
+
+(W)
+
+(W)
+
+(W)
+
+168
+
 Güterbezeichnung
 
 2. Wellenlänge grösser/gleich 150 nm und kleiner/gleich 800 nm und mit einer der folgenden
 Eigenschaften:
 a. Ausgangsenergie grösser als 1,5 J je Puls und
-gepulste Spitzenleistung grösser als 30 W oder
+gepulste Spitzenleistung grösser als 30 W
+oder
 
 A.4 frei
 T: 5000
-
-(W, N )
 
 b. mittlere oder CW-Ausgangsleistung grösser als
 30 W,
 
 A.4 OGB
 T: 5000
-
-(W)
 
 3. Wellenlänge grösser als 800 nm und kleiner/gleich 1400 nm wie folgt:
 a. gütegeschaltete Laser mit einer der folgenden
@@ -10874,18 +10905,9 @@ b. mittlere oder CW-Ausgangsleistung grösser als
 1 W,
 2. Wellenlänge grösser/gleich 150 nm und kleiner/gleich
 800 nm und mit einer der folgenden Eigenschaften:
-a. Ausgangsenergie grösser als 1,5 J je Puls und gepulste Spitzenleistung grösser als 20 W,
 
 A.4 frei
 T: 5000
-
-(W)
-
-(W)
-
-(W)
-
-168
 
 A.4 frei
 T: 5000
@@ -10901,6 +10923,7 @@ Güterbezeichnung
 
 Erleichterungen
 
+a. Ausgangsenergie grösser als 1,5 J je Puls und gepulste Spitzenleistung grösser als 20 W,
 b. mittlere oder CW-Ausgangsleistung grösser als
 20 W oder
 c. gepulster Oszillator im longitudinalen SingleMode-Betrieb (single longitudinal mode) mit einer
@@ -10945,9 +10968,7 @@ T: 5000
 
 1. Ausrüstung zur Messung dynamischer Wellenfronten
 (Phasenlage), die in der Lage ist, mindestens 50 Positionen einer Wellenfront zu messen mit einer der folgenden Eigenschaften:
-a. Bildwechselfrequenz grösser/gleich 100 Hz und
-Phasendiskriminierung von mindestens 5 % der
-Wellenlänge des Signals oder
+
 169
 
 946.202.1
@@ -10961,6 +10982,9 @@ Erleichterungen
 
 Güterbezeichnung
 
+a. Bildwechselfrequenz grösser/gleich 100 Hz und
+Phasendiskriminierung von mindestens 5 % der
+Wellenlänge des Signals oder
 b. Bildwechselfrequenz grösser/gleich 1000 Hz und
 Phasendiskriminierung von mindestens 20 % der
 Wellenlänge des Signals,
@@ -10974,7 +10998,7 @@ Verwendung mit Super-High Power Lasern (SHPL).
 6A006
 (W)
 
-Magnetometer, Magnetfeldgradientenmesser, intrins ische Magnetfeldgradientenmesser und Kompensationssysteme sowie besonders konstruierte Bestandteile hierfür wie folgt:
+Magnetometer, Magnetfeldgradientenmesser, intrinsische Magnetfeldgradientenmesser und Kompensationssysteme sowie besonders konstruierte Bestandteile hierfür wie folgt:
 Anmerkung:
 Nummer 6A006 erfasst keine Ausrüstung, besonders konstruiert
 für biomagnetische Messungen im Rahmen medizinischer Diagnose.
@@ -10991,8 +11015,8 @@ T: 5000
 b. Induktionsspulen-Magnetometer mit einem Rauschpegel
 (Empfindlichkeit) kleiner (besser) als einer der folgenden Werte:
 1. 0,05 nTrms/√ Hz bei Frequenzen kleiner als 1 Hz,
-2. 1 pTrms/√ Hz bei Frequenzen grösser/gleich 1 Hz und
-kleiner/gleich 10 Hz oder
+2. 1 pTrms/√ Hz bei Frequenzen grösser/gleich 1 Hz
+und kleiner/gleich 10 Hz oder
 3. 0,1 pTrms/√ Hz bei Frequenzen grösser als 10 Hz;
 
 A.4 frei
@@ -11010,13 +11034,6 @@ d. Magnetfeldgradientenmesser mit mehreren Magnetometern, die von Unternummer 6A
 A.4 frei
 T: 5000
 
-e. intrinsische Magnetfeldgradientenmesser auf Lichtwellenleiterbasis mit einem Rauschpegel (Empfindlichkeit)
-des Magnetfeldgradienten kleiner (besser) als 0,3 nT/m
-rms/√ Hz;
-
-A.4 frei
-T: 5000
-
 Güterkontrollverordnung
 
 Listen-Nr.
@@ -11029,6 +11046,13 @@ Listen-Nr.
 Güterbezeichnung
 
 Erleichterungen
+
+e. intrinsische Magnetfeldgradientenmesser auf Lichtwellenleiterbasis mit einem Rauschpegel (Empfindlichkeit)
+des Magnetfeldgradienten kleiner (besser) als 0,3 nT/m
+rms/√ Hz;
+
+A.4 frei
+T: 5000
 
 f. intrinsische Magnetfeldgradientenmesser, die auf der
 Basis anderer als der Lichtwellenleitertechnik arbeiten,
@@ -11044,8 +11068,8 @@ T: 5000
 
 h. supraleitende elektromagnetische Sensoren, die Bauteile
 aus supraleitenden Materialien enthalten, mit allen folgenden Eigenschaften:
-1. konstruiert zum Betrieb mindestens eines ihrer supraleitenden Bestandteile bei Temperaturen unterhalb der
-kritischen Temperatur (einschliesslich JosephsonElementen und SQUIDs [super-conductive quantum
+1. konstruiert zum Betrieb mindestens eines ihrer supraleitenden Bestandteile bei Temperaturen unterhalb
+der kritischen Temperatur (einschliesslich JosephsonElementen und SQUIDs [super-conductive quantum
 interference devices]),
 2. konstruiert zum Erkennen von Änderungen des elektromagnetischen Felds bei Frequenzen kleiner/gleich
 1 kHz und
@@ -11055,8 +11079,7 @@ Ein- und Ausgangskopplungsschaltungen,
 b. konstruiert zum Betrieb mit einer Magnetfeldänderungsgeschwindigkeit von mehr als 1 × 106
 magnetischen Flussquanten pro Sekunde,
 c. konstruiert zum Betrieb ohne magnetische Abschirmung innerhalb des Erdmagnetfelds oder
-d. mit einem Temperaturkoeffizienten kleiner
-(weniger) als 0,1 magnetische Flussquanten/K.
+d. mit einem Temperaturkoeffizienten kleiner (weniger) als 0,1 magnetische Flussquanten/K.
 
 A.4 OGB
 T: 5000
@@ -11076,14 +11099,6 @@ T: 5000
 Anmerkung:
 Unternummer 6A007a erfasst nicht Landgravimeter mit Quarzelement (Worden-Prinzip).
 
-(W, M) b. Schwerkraftmesser, konstruiert für mobile Plattformen,
-mit allen folgenden Eigenschaften:
-1. statische Genauigkeit kleiner (besser) als 0,7 mgal
-und
-
-A.4 OGB
-T: 1000
-
 171
 
 946.202.1
@@ -11097,10 +11112,18 @@ Erleichterungen
 
 Güterbezeichnung
 
+(W, M) b. Schwerkraftmesser, konstruiert für mobile Plattformen,
+mit allen folgenden Eigenschaften:
+1. statische Genauigkeit kleiner (besser) als 0,7 mgal
+und
 2. Betriebsgenauigkeit kleiner (besser) als 0,7 mgal bei
 einer Zeit kleiner als 2 min bis zur Stabilisierung des
 Messwerts bei jeder Kombination von manuellen
 Kompensationsmassnahmen und dynamischen Einflüssen;
+
+A.4 OGB
+T: 1000
+
 (W, M) c. Schwerkraftgradientenmesser.
 
 A.4 OGB
@@ -11137,9 +11160,6 @@ Airborne Radar),
 e. mit elektronisch phasengesteuerten Antennengruppen
 (phased array antennae),
 f. Möglichkeit zur autonomen Zielhöhenmessung,
-Anmerkung:
-Unternummer 6A008f erfasst nicht PräzisionsanflugRadarsysteme (PAR, Precision Approach Radar) gemäss den
-ICAO-Normen.
 
 172
 
@@ -11153,6 +11173,10 @@ Güterbezeichnung
 946.202.1
 
 Erleichterungen
+
+Anmerkung:
+Unternummer 6A008f erfasst nicht PräzisionsanflugRadarsysteme (PAR, Precision Approach Radar) gemäss den
+ICAO-Normen.
 
 g. besonders entwickelt für Betrieb in Luftfahrzeugen
 (Montage in Ballons oder Flugzeugzellen) und mit Verarbeitung von Doppler-Signalen zur Bewegtzielerkennung,
@@ -11187,10 +11211,7 @@ Eigenschaften:
 2. Impulsbreite kleiner als 200 ns oder
 l. mit Subsystemen für die Datenverarbeitung mit einer der
 folgenden Eigenschaften:
-1. automatische Zielverfolgung, bei der während jeder
-Antennenumdrehung die wahrscheinliche Zielposition
-vor dem Zeitpunkt des nächsten Zieldurchgangs der
-Antennenkeule geliefert wird,
+
 173
 
 946.202.1
@@ -11204,13 +11225,14 @@ Erleichterungen
 
 Güterbezeichnung
 
+1. automatische Zielverfolgung, bei der während jeder
+Antennenumdrehung die wahrscheinliche Zielposition vor dem Zeitpunkt des nächsten Zieldurchgangs
+der Antennenkeule geliefert wird,
 Anmerkung:
 Unternummer 6A008l1 erfasst nicht die Kollisionswarnmöglichkeit in Flugsicherungssystemen, Marine- oder
 Hafenradar.
 
-2. Berechnung der Zielgeschwindigkeit aus den Signalen
-von Primärradarsystemen, die mit nichtperiodischer
-(variabler) Abtastung arbeiten,
+2. Berechnung der Zielgeschwindigkeit aus den Signalen von Primärradarsystemen, die mit nichtperiodischer (variabler) Abtastung arbeiten,
 3. Aufbereitung für automatische Mustererkennung
 (Gewinnung von Merkmalen) und Vergleich mit in
 Datenbanken gespeicherten Zielmerkmalen (Signaloder Bilddaten) zur Identifizierung oder Klassifizierung von Zielen oder
@@ -11228,8 +11250,8 @@ verwendet werden.
 Strahlungsfeste «Detektoren», die nicht von Nummer
 6A002 erfasst werden, zum Schutz gegen atomare Detonationswirkungen (z. B. elektromagnetischer Impuls
 [EMP], Röntgenstrahlung, kombinierte Druck- und
-Wärmewirkung) und geeignet für Flugkörper, konstruiert oder ausgelegt, um einer Gesamtstrahlungsdosis von
-grösser/gleich 5 × 105 Rad (Silizium) zu widerstehen.
+Wärmewirkung) und geeignet für Flugkörper, konstruiert oder ausgelegt, um einer Gesamtstrahlungsdosis
+von grösser/gleich 5 × 105 Rad (Silizium) zu widerstehen.
 
 A.4 OGB
 T: 1000
@@ -11243,14 +11265,10 @@ die automatisch identifiziert, aufzeichnet oder ein Signal registriert, wie z. B
 6A107
 (M)
 
+174
+
 Schwerkraftmesser (Gravimeter) und Bestandteile für
 Schwerkraftmesser und für Schwerkraftgradientenmesser (gravity gradiometers) wie folgt:
-a. Schwerkraftmesser, die nicht von Unternummer 6A007b
-erfasst werden, konstruiert oder geändert für die Verwendung in Luftfahrzeugen oder auf See, mit einer statischen Genauigkeit oder Betriebsgenauigkeit kleiner
-(besser)/gleich 0,7 mgal bei einer Zeit kleiner/gleich
-2 min bis zur Stabilisierung des Messwerts;
-
-174
 
 A.4 OGB
 T: 1000
@@ -11266,6 +11284,10 @@ Güterbezeichnung
 
 Erleichterungen
 
+a. Schwerkraftmesser, die nicht von Unternummer 6A007b
+erfasst werden, konstruiert oder geändert für die Verwendung in Luftfahrzeugen oder auf See, mit einer statischen Genauigkeit oder Betriebsgenauigkeit kleiner
+(besser)/gleich 0,7 mgal bei einer Zeit kleiner/gleich
+2 min bis zur Stabilisierung des Messwerts;
 b. ausschliesslich konstruierte Bestandteile für die von
 Unternummer 6A007b oder 6A107a erfassten Schwerkraftmesser oder die von Unternummer 6A007c erfassten Schwerkraftgradientenmesser.
 6A108
@@ -11321,13 +11343,6 @@ T: 1000
 a. mechanische Drehspiegelkameras wie folgt und besonders konstruierte Bestandteile hierfür:
 1. Bildkameras mit einer Aufnahmegeschwindigkeit
 grösser als 225 000 Einzelbilder/s;
-2. Streakkameras mit Aufzeichnungsgeschwindigkeiten
-grösser als 0,5 mm/µs;
-Anmerkung:
-Im Sinne von Unternummer 6A203a schliessen besonders
-konstruierte Bestandteile solcher Kameras deren Elektronikbaugruppen zur Synchronisation und Rotationsbaugruppen,
-bestehend aus Antriebsturbinen, Spiegeln und Lagern, ein.
-
 175
 
 946.202.1
@@ -11340,6 +11355,13 @@ Listen-Nr.
 Erleichterungen
 
 Güterbezeichnung
+
+2. Streakkameras mit Aufzeichnungsgeschwindigkeiten
+grösser als 0,5 mm/µs;
+Anmerkung:
+Im Sinne von Unternummer 6A203a schliessen besonders
+konstruierte Bestandteile solcher Kameras deren Elektronikbaugruppen zur Synchronisation und Rotationsbaugruppen,
+bestehend aus Antriebsturbinen, Spiegeln und Lagern, ein.
 
 b. elektronische Streakkameras, elektronische Bildkameras,
 Elektronenröhren und Vorrichtungen wie folgt:
@@ -11354,48 +11376,47 @@ Verwendung in Kameras, die von Unternummer
 a. Nahfokusbildverstärkerröhren mit kleiner Brennweite, die eine Fotokathode haben, die auf einem
 durchsichtigen leitfähigen Belag aufgebracht ist,
 zur Verkleinerung des FotokathodenFlächenwiderstands,
-b. Gate-SIT (silicon intensifier target)-VidiconRöhren, bei denen ein schnelles System das Steuern
-der Fotoelektronen von der Fotokathode ermöglicht, ehe sie auf die SIT-Platte auftreffen,
+b. Gate-SIT (silicon intensifier target)-VidiconRöhren, bei denen ein schnelles System das Steuern der Fotoelektronen von der Fotokathode ermöglicht, ehe sie auf die SIT-Platte auftreffen,
 c. elektrooptische Kerr- oder Pockels-ZellenVerschlüsse,
 d. andere Bildröhren und Halbleiter-Bildsensoren, die
 eine Schnellbild-Abtastzeit kleiner als 50 ns haben
 und besonders konstruiert sind für Kameras, die
 von Unternummer 6A203b3 erfasst werden;
 c. strahlungsfeste TV-Kameras oder Linsen hierfür, besonders konstruiert oder ausgelegt als unempfindlich gegen
-Strahlungsbelastungen grösser als 50 × 10 3 Gy
-(Silizium) (5 × 106 Rad (Silizium)) ohne betriebsbedingten Qualitätsverlust.
+Strahlungsbelastungen grösser als 50 × 103 Gy (Silizium) (5 × 106 Rad (Silizium)) ohne betriebsbedingten
+Qualitätsverlust.
 Technische Anmerkung:
 Der Ausdruck Gy (Silizium) bezieht sich auf die in Joules pro
 Kilogramm ausgedrückte Energie, die von einer ionisierender
 Strahlung ausgesetzten Probe von nicht abgeschirmtem Silizium absorbiert wird.
 
-6A205
-(N)
-
-Laser, Laserverstärker und Oszillatoren, die nicht von
-Nummer 6A005 erfasst werden, wie folgt:
-a. Argonionen-Laser mit allen folgenden Eigenschaften:
-1. einer Betriebswellenlänge grösser/gleich 400 nm und
-kleiner/gleich 515 nm
-2. einer mittleren Ausgangsleistung grösser als 40 W
-und;
-
 176
 
-A.4 OGB
-T: 1000
-
 Güterkontrollverordnung
+
+946.202.1
 
 Listen-Nr.
 (Regime)
 
 Güterbezeichnung
 
-946.202.1
-
 Erleichterungen
 
+6A205
+(N)
+
+Laser, Laserverstärker und Oszillatoren, die nicht von
+Nummer 6A005 erfasst werden, wie folgt:
+
+A.4 OGB
+T: 1000
+
+a. Argonionen-Laser mit allen folgenden Eigenschaften:
+1. einer Betriebswellenlänge grösser/gleich 400 nm und
+kleiner/gleich 515 nm
+2. einer mittleren Ausgangsleistung grösser als 40 W
+und;
 b. abstimmbare, gepulste Farbstoff-(Dye-)Oszillatoren für
 Single-Mode-Betrieb mit allen folgenden Eigenschaften:
 1. einer Wellenlänge grösser/gleich 300 nm und kleiner/gleich 800 nm,
@@ -11412,8 +11433,8 @@ Anmerkung:
 Unternummer 6A205c erfasst nicht Single-Mode-Oszillatoren
 
 d. gepulste CO2-Laser mit allen folgenden Eigenschaften:
-1. einer Betriebswellenlänge grösser/gleich 9000 nm und
-kleiner/gleich 11 000 nm,
+1. einer Betriebswellenlänge grösser/gleich 9000 nm
+und kleiner/gleich 11 000 nm,
 2. einer Pulsfrequenz grösser als 250 Hz,
 3. einer mittleren Ausgangsleistung grösser als 500 W
 und
@@ -11433,6 +11454,18 @@ grösser als 1 km/s in Zeitintervallen kleiner als 10 µs.
 
 A.4 OGB
 T: 1000
+177
+
+946.202.1
+
+Aussenhandel
+
+Listen-Nr.
+(Regime)
+
+Erleichterungen
+
+Güterbezeichnung
 
 Anmerkung:
 Nummer 6A225 schliesst Interferometer zum Messen von Geschwindigkeiten ein, wie z.B. VISAR’s (Velocity interferometer
@@ -11448,19 +11481,6 @@ a. Manganin-Sensorelemente für Drücke grösser als
 A.4 OGB
 T: 1000
 
-177
-
-946.202.1
-
-Aussenhandel
-
-Listen-Nr.
-(Regime)
-
-Erleichterungen
-
-Güterbezeichnung
-
 b. Quarz-Messwertaufnehmer für Drücke grösser als
 10 GPa.
 6B
@@ -11472,7 +11492,8 @@ Prüf-, Test- und Herstellungseinrichtungen
 
 Optik
 a. Ausrüstung zur Messung des absoluten Reflexionsgrads
-mit einer Genauigkeit von ± 0,1 % des tatsächlichen Reflexionsgrads;
+mit einer Genauigkeit von ± 0,1 % des tatsächlichen
+Reflexionsgrads;
 
 A.4 frei
 T: 5000
@@ -11506,25 +11527,20 @@ T: 1000
 6B108
 (M)
 
-Messsysteme, die nicht von Nummer 6B008 erfasst werden, ausschliesslich konstruiert zur Bestimmung von
+Messsysteme, die nicht von Nummer 6B008 erfasst
+werden, ausschliesslich konstruiert zur Bestimmung von
 Radarrückstrahlquerschnitten, geeignet für Flugkörper
 und Flugkörper-Subsysteme.
-
-Anmerkung: Siehe auch Nummer 6B108.
 
 6C
 
 Werkstoffe und Materialien
 
 6C002
-(W)
 
 Optische Sensormaterialien wie folgt:
-a. Tellur (Te) mit einem Reinheitsgrad von 99,9995% oder
-grösser;
-b. Einkristalle aus CdZnTe mit einem Gewichtsanteil an
-Zink von weniger als 6%, oder Einkristalle aus CdTe
-oder HgCdTe jeden Reinheitsgrades einschliesslich hieraus gefertigter epitaktischer Wafer.
+
+Anmerkung: Siehe auch Nummer 6B108.
 
 178
 
@@ -11532,33 +11548,43 @@ A.4 OGB
 T: 1000
 
 A.4 frei
-T: 5000
 
 Güterkontrollverordnung
-
-946.202.1
 
 Listen-Nr.
 (Regime)
 
+(W)
+
 Güterbezeichnung
+
+a. Tellur (Te) mit einem Reinheitsgrad von 99,9995% oder
+grösser;
+
+946.202.1
 
 Erleichterungen
 
+T: 5000
+
+b. Einkristalle aus CdZnTe mit einem Gewichtsanteil an
+Zink von weniger als 6%, oder Einkristalle aus CdTe
+oder HgCdTe jeden Reinheitsgrades einschliesslich
+hieraus gefertigter epitaktischer Wafer.
 6C004
 (W)
 
 Optische Materialien wie folgt:
-
-A.4 frei
-T: 5000
-
 a. Durch CVD-Verfahren mit Zinkselenid (ZnSe) oder
 Zinksulfid (ZnS) bedampfte monolithische Substrate mit
 einer der folgenden Eigenschaften:
 1. Volumen grösser als 100 cm3 oder
 2. Durchmesser grösser als 80 mm und mit einer Dicke
 grösser/gleich 20 mm;
+
+A.4 frei
+T: 5000
+
 b. birnenförmige Rohkristalle (boules) der folgenden
 elektrooptischen Materialien:
 1. Kaliumtitanarsenat (KTA),
@@ -11581,19 +11607,6 @@ f. synthetische Diamanten mit einer Absorption kleiner als
 10–5 cm–1 bei einer Wellenlänge grösser als 200 nm und
 kleiner/gleich 14 000 nm.
 
-6C005
-(W)
-
-Laser
-Synthetisches kristallines Grundmaterial für Laser in nicht
-einbaufertiger Form wie folgt:
-
-A.4 frei
-T: 5000
-
-a. titandotierte Saphire;
-b. Alexandrit.
-
 179
 
 946.202.1
@@ -11607,13 +11620,26 @@ Güterbezeichnung
 
 Erleichterungen
 
+6C005
+(W)
+
+Laser
+
+A.4 frei
+T: 5000
+
+Synthetisches kristallines Grundmaterial für Laser in nicht
+einbaufertiger Form wie folgt:
+a. titandotierte Saphire;
+b. Alexandrit.
+
 6D
 
 Datenverarbeitungsprogramme (Software)
 
-6D001 Software, besonders entwickelt für die Entwicklung oder
-(W, M) Herstellung der von Nummer 6A004, 6A005, 6A008
-oder 6B008 erfassten Ausrüstung.
+6D001 Software, besonders entwickelt für die Entwicklung
+(W, M) oder Herstellung der von Nummer 6A004, 6A005,
+6A008 oder 6B008 erfassten Ausrüstung.
 
 A.4 OGB
 T: keine
@@ -11664,25 +11690,21 @@ Software, besonders entwickelt zur Korrektur von Bewegungseinflüssen auf Schwer
 A.4 frei
 T: keine
 
-d. Radar
-1. Software (Anwendungsprogramme) für Flugsicherungszwecke, die auf Universalrechnern in Flugsicherungszentralen verwendet wird und über eine der folgenden Funktionen verfügt:
-a. Möglichkeit zur gleichzeitigen Verarbeitung und
-Darstellung von mehr als 150 Systemzieldaten oder
-
-A.4 frei
-T: keine
-
 Güterkontrollverordnung
 
 Listen-Nr.
 (Regime)
 
-Güterbezeichnung
-
 946.202.1
+
+Güterbezeichnung
 
 Erleichterungen
 
+d. Radar
+1. Software (Anwendungsprogramme) für Flugsicherungszwecke, die auf Universalrechnern in Flugsicherungszentralen verwendet wird und über eine der folgenden Funktionen verfügt:
+a. Möglichkeit zur gleichzeitigen Verarbeitung und
+Darstellung von mehr als 150 Systemzieldaten oder
 b. Möglichkeit zur Übernahme von Radarzieldaten
 von mehr als vier Primärradarsystemen,
 2. Software für die Konstruktion oder Herstellung von
@@ -11694,6 +11716,10 @@ und
 b. ein Antennen-Strahlungsdiagramm erzielen, bei
 dem der «mittlere Nebenkeulenpegel» mehr als
 40 dB unter dem Spitzenwert des Hauptkeulenpegels liegt.
+
+A.4 frei
+T: keine
+
 Technische Anmerkung:
 Der «mittlere Nebenkeulenpegel» in Unternummer
 6D003d2b wird über die gesamte Gruppe gemessen, wobei der Winkelbereich, der durch die Hauptkeule und die
@@ -11740,19 +11766,10 @@ A.4 OGB
 T: keine
 
 6E003
-(W)
 
 A.4 frei
-T: keine
 
 Technologie wie folgt:
-a. 1. Technologie für die optische Beschichtung und
-Oberflächenbehandlung, die erforderlich ist, um
-für optische Beschichtungen von Gegenständen mit einem Durchmesser oder einer Hauptachsenlänge
-grösser/gleich 500 mm eine Gleichförmigkeit
-besser/gleich 99,5% und einen Gesamtverlust
-(durch Absorption und Streuung) kleiner als 5 × 10 –3
-zu erreichen,
 
 181
 
@@ -11765,7 +11782,19 @@ Listen-Nr.
 
 Erleichterungen
 
+(W)
+
 Güterbezeichnung
+
+a. 1. Technologie für die optische Beschichtung und
+Oberflächenbehandlung, die erforderlich ist, um
+für optische Beschichtungen von Gegenständen mit einem Durchmesser oder einer Hauptachsenlänge
+grösser/gleich 500 mm eine Gleichförmigkeit
+besser/gleich 99,5% und einen Gesamtverlust
+(durch Absorption und Streuung) kleiner als 5 × 10–3
+zu erreichen,
+
+T: keine
 
 Anmerkung:
 Siehe auch Unternummer 2E003f.
@@ -11794,20 +11823,30 @@ Technologie entsprechend der Allgemeinen Technologie-Anmerkung für die Verwendu
 oder Software, die von Nummer 6A002, Unternummer
 6A007b, 6A007c, Nummer 6A008, 6A102, 6A107,
 6A108, 6B108, 6D102 oder 6D103 erfasst wird.
-
-A.4 OGB
-T: keine
-
 Anmerkung:
 Nummer 6E101 erfasst Technologie für Ausrüstung, die von
 Nummer 6A008 erfasst wird, nur sofern sie für Anwendungen in
 Luftfahrzeugen entwickelt wurde und in Flugkörpern verwendet
 werden kann.
 
+182
+
+A.4 OGB
+T: keine
+
+Güterkontrollverordnung
+
+946.202.1
+
+Listen-Nr.
+(Regime)
+
+Güterbezeichnung
+
+Erleichterungen
+
 6E201
 (N)
-
-182
 
 Technologie entsprechend der Allgemeinen Technologie-Anmerkung für die Verwendung von Ausrüstung,
 erfasst von Nummer 6A003, Unternummer 6A005a1c,
@@ -11817,13 +11856,6 @@ Nummer 6A202 bis 6A226.
 A.4 OGB
 T: keine
 
-Güterkontrollverordnung
-
-Listen-Nr.
-(Regime)
-
-Güterbezeichnung
-
 7
 
 Luftfahrzeuge, Luftfahrtelektronik und
@@ -11832,11 +11864,6 @@ Navigation
 7A
 
 Systeme, Ausrüstung und Bestandteile
-
-946.202.1
-
-Erleichterungen
-
 Anmerkungen:
 1. Autopiloten für Unterwasserfahrzeuge: Siehe Kategorie 8. Radargeräte: Siehe Kategorie 6.
 2. Trägheitsnavigationsgeräte für Schiffe oder Tauchfahrzeuge:
@@ -11865,28 +11892,18 @@ Anmerkung: Siehe auch Nummer 7A102.
 
 a. Stabilität der Driftrate, gemessen in einer 1 g*-Umgebung über einen Zeitraum von drei Monaten bezogen
 auf einen festen Kalibrierwert, von:
-1. kleiner (besser) als 0,1°/h, spezifiziert zum Betrieb bei
-linearen Beschleunigungspegeln kleiner als 10 g* oder
-2. kleiner (besser) als 0,5°/h, spezifiziert zum Betrieb bei
-linearen Beschleunigungspegeln im Bereich von 10 g*
-bis 100 g* oder
-b. spezifiziert zum Betrieb bei linearen Beschleunigungswerten grösser als 100 g*.
-
-*
-*
-*
+1. kleiner (besser) als 0,1°/h, spezifiziert zum Betrieb
+bei linearen Beschleunigungspegeln kleiner als 10 g*
+oder
 *
 *
 *
 *
 
-g = Erdbeschleunigung (9,81 m/sec 2)
-g = Erdbeschleunigung (9,81 m/sec 2)
-g = Erdbeschleunigung (9,81 m/sec 2)
-g = Erdbeschleunigung (9,81 m/sec 2)
-g = Erdbeschleunigung (9,81 m/sec 2)
-g = Erdbeschleunigung (9,81 m/sec 2)
-g = Erdbeschleunigung (9,81 m/sec 2)
+g = Erdbeschleunigung (9,81 m/sec2)
+g = Erdbeschleunigung (9,81 m/sec2)
+g = Erdbeschleunigung (9,81 m/sec2)
+g = Erdbeschleunigung (9,81 m/sec2)
 
 183
 
@@ -11901,12 +11918,14 @@ Erleichterungen
 
 Güterbezeichnung
 
-7A003 Trägheitsnavigationssysteme (kardanisch oder
-(W, M) «strapdown») und Trägheitsgeräte, konstruiert für Lageregelung, Lenkung oder Steuerung von Luftfahrzeugen, Land- oder Raumfahrzeugen, mit einer der folgenden Eigenschaften und besonders konstruierte Bestandteile hierfür:
-
-A.4 OGB
-T: 1000
-
+2. kleiner (besser) als 0,5°/h, spezifiziert zum Betrieb
+bei linearen Beschleunigungspegeln im Bereich von
+10 g* bis 100 g* oder
+b. spezifiziert zum Betrieb bei linearen Beschleunigungswerten grösser als 100 g*.
+7A003 Trägheitsnavigationssysteme (kardanisch oder «strap(W, M) down») und Trägheitsgeräte, konstruiert für Lageregelung, Lenkung oder Steuerung von Luftfahrzeugen,
+Land- oder Raumfahrzeugen, mit einer der folgenden
+Eigenschaften und besonders konstruierte Bestandteile
+hierfür:
 Anmerkung: Siehe auch Nummer 7A103.
 
 a. Navigationsfehler (trägheitsfrei) kleiner/gleich 0,8 nautische Meilen/h (CEP-Wert [Circular Error Probable] von
@@ -11920,35 +11939,28 @@ und einer Gesamttestzeit von 1,5 Stunden in allen drei Achsen mit folgenden Schw
 a. Konstante spektrale Leistungsdichte (power spectral density, PSD) von 0,04 g2/Hz im Frequenzbereich 15 Hz bis
 1000 Hz und
 b. Spektrale Leistungsdichte von 0,04 g2/Hz bei 1000 Hz
-auf 0,01 g 2/Hz bei 2000 Hz abfallend oder
+auf 0,01 g2/Hz bei 2000 Hz abfallend oder
 2. Roll- und Gierrate grösser/gleich 2,62 rad/s (150°/s) oder
 3. Nationale Prüfbedingungen equivalent den in 1. und 2. beschriebenen Bedingungen.
 
 b. spezifiziert zum Betrieb bei linearen Beschleunigungswerten grösser als 10 g*.
 Anmerkung:
-Nummer 7A003 erfasst keine Trägheitsnavigationssysteme, die für
-den Einsatz in zivilen Luftfahrzeugen von einer Zivilluftfahrtbehörde in einem Teilnehmerstaat zugelassen sind.
+Nummer 7A003 erfasst keine Trägheitsnavigationssysteme, die
+für den Einsatz in zivilen Luftfahrzeugen von einer Zivilluftfahrtbehörde in einem Teilnehmerstaat zugelassen sind.
 
-7A004 Astro-Kreiselkompasse und andere Vorrichtungen, die
-(W, M) Position oder Orientierung durch automatisches Verfolgen von Himmelskörpern oder Satelliten bestimmen, mit
-einer Azimutgenauigkeit kleiner (besser)/gleich 5 Bogensekunden.
-
-A.4 OGB
-T: 1000
-
-Anmerkung: Siehe auch Nummer 7A104.
-
-7A005 Empfangseinrichtungen für weltweite Satelliten(W, M) Navigationssysteme (GPS oder GLONASS), mit einer
-der folgenden Eigenschaften, und besonders konstruierte Bestandteile hierfür:
-Anmerkung: Siehe auch Nummer 7A105.
-
+*
+*
+*
 *
 *
 
 184
 
-g = Erdbeschleunigung (9,81 m/sec 2)
-g = Erdbeschleunigung (9,81 m/sec 2)
+g = Erdbeschleunigung (9,81 m/sec2)
+g = Erdbeschleunigung (9,81 m/sec2)
+g = Erdbeschleunigung (9,81 m/sec2)
+g = Erdbeschleunigung (9,81 m/sec2)
+g = Erdbeschleunigung (9,81 m/sec2)
 
 A.4 OGB
 T: 1000
@@ -11960,9 +11972,27 @@ Listen-Nr.
 
 Güterbezeichnung
 
+7A004 Astro-Kreiselkompasse und andere Vorrichtungen, die
+(W, M) Position oder Orientierung durch automatisches Verfolgen von Himmelskörpern oder Satelliten bestimmen,
+mit einer Azimutgenauigkeit kleiner (besser)/gleich 5
+Bogensekunden.
+
 946.202.1
 
 Erleichterungen
+
+A.4 OGB
+T: 1000
+
+Anmerkung: Siehe auch Nummer 7A104.
+
+7A005 Empfangseinrichtungen für weltweite Satelliten(W, M) Navigationssysteme (GPS oder GLONASS), mit einer
+der folgenden Eigenschaften, und besonders konstruierte Bestandteile hierfür:
+
+A.4 OGB
+T: 1000
+
+Anmerkung: Siehe auch Nummer 7A105.
 
 a. Verwendung von Entschlüsselungsverfahren oder
 b. Verwendung einer null-steuernden (null-steerable) Antenne.
@@ -12001,6 +12031,19 @@ Bestandteile hierfür.
 A.4 OGB
 T: 5000
 
+185
+
+946.202.1
+
+Aussenhandel
+
+Listen-Nr.
+(Regime)
+
+Güterbezeichnung
+
+Erleichterungen
+
 7A101
 (M)
 
@@ -12021,29 +12064,10 @@ Messung während des Bohrvorgangs.
 7A102
 (M)
 
-*
-*
-
 Jede Art von Kreiseln, die nicht von Nummer 7A002 erfasst werden, geeignet für Flugkörper mit einer NennStabilität der Driftrate kleiner (besser) als 0,5°/h (1 Sigma oder rms) in einer 1 g* Umgebung und ausschliesslich konstruierte Bestandteile hierfür.
 
 A.4 OGB
 T: 1000
-
-g = Erdbeschleunigung (9,81 m/sec 2)
-g = Erdbeschleunigung (9,81 m/sec 2)
-
-185
-
-946.202.1
-
-Aussenhandel
-
-Listen-Nr.
-(Regime)
-
-Güterbezeichnung
-
-Erleichterungen
 
 7A103
 (M)
@@ -12059,47 +12083,27 @@ a. Trägheits- oder sonstige Geräte, die von Nummer
 denen solche Geräte eingebaut sind;
 Anmerkung:
 Unternummer 7A103a erfasst keine Ausrüstung, die von
-Nummer 7A001 erfasste Beschleunigungsmesser enthält, sofern
-diese Beschleunigungsmesser für Arbeiten an Bohrlöchern bestimmt und als MWD (Measurement While Drilling)-Sensoren
-zur Messung während des Bohrvorgangs besonders konstruiert
-sind.
+Nummer 7A001 erfasste Beschleunigungsmesser enthält, sofern diese Beschleunigungsmesser für Arbeiten an Bohrlöchern
+bestimmt und als MWD (Measurement While Drilling)Sensoren zur Messung während des Bohrvorgangs besonders
+konstruiert sind.
 
 b. Integrierte Fluginstrumentensysteme, die Stabilisierungskreisel oder Autopiloten enthalten, konstruiert oder
 geändert zur Verwendung in von Nummer 9A004 erfassten Trägerraketen oder von Nummer 9A104 erfassten Höhenforschungsraketen.
 7A104
 (M)
 
+*
+*
+
+186
+
 Astro-Kreiselkompasse und andere Vorrichtungen, die
 nicht von Nummer 7A004 erfasst werden, die Position
 oder Orientierung durch automatisches Verfolgen von
 Himmelskörpern oder Satelliten bestimmen, sowie ausschliesslich konstruierte Bestandteile hierfür.
 
-A.4 OGB
-T: 1000
-
-7A105
-(M)
-
-GPS-Empfangseinrichtungen (GPS = Global Positioning System) oder ähnliche Satellitenempfangseinrichtungen, die nicht von Nummer 7A005 erfasst werden, konstruiert oder geändert zur Verwendung in von
-Nummer 9A004 erfassten Trägerraketen oder von
-Nummer 9A104 erfassten Höhenforschungsraketen, die
-Navigationsdaten unter allen folgenden Betriebsbedingungen ermitteln:
-
-A.4 OGB
-T: 1000
-
-a. bei Geschwindigkeiten über 515 m/s und
-b. in Höhen über 18 km.
-7A106
-(M)
-
-186
-
-Höhenmesser, die nicht von Nummer 7A006 erfasst
-werden, die nach dem Radar- oder Laser-Radarprinzip
-arbeiten, konstruiert oder geändert zur Verwendung in
-von Nummer 9A004 erfassten Trägerraketen oder von
-Nummer 9A104 erfassten Höhenforschungsraketen.
+g = Erdbeschleunigung (9,81 m/sec2)
+g = Erdbeschleunigung (9,81 m/sec2)
 
 A.4 OGB
 T: 1000
@@ -12114,6 +12118,32 @@ Listen-Nr.
 Güterbezeichnung
 
 Erleichterungen
+
+7A105
+(M)
+
+GPS-Empfangseinrichtungen (GPS = Global Positioning System) oder ähnliche Satellitenempfangseinrichtungen, die nicht von Nummer 7A005 erfasst werden,
+konstruiert oder geändert zur Verwendung in von
+Nummer 9A004 erfassten Trägerraketen oder von
+Nummer 9A104 erfassten Höhenforschungsraketen, die
+Navigationsdaten unter allen folgenden Betriebsbedingungen ermitteln:
+
+A.4 OGB
+T: 1000
+
+a. bei Geschwindigkeiten über 515 m/s und
+b. in Höhen über 18 km.
+7A106
+(M)
+
+Höhenmesser, die nicht von Nummer 7A006 erfasst
+werden, die nach dem Radar- oder Laser-Radarprinzip
+arbeiten, konstruiert oder geändert zur Verwendung in
+von Nummer 9A004 erfassten Trägerraketen oder von
+Nummer 9A104 erfassten Höhenforschungsraketen.
+
+A.4 OGB
+T: 1000
 
 7A115
 (M)
@@ -12141,7 +12171,8 @@ Höhenforschungsraketen:
 A.4 OGB
 T: 1000
 
-a. Hydraulische, mechanische, optronische oder elektromechanische Flugsteuerungssysteme einschliesslich «flyby-wire»-Systemen;
+a. Hydraulische, mechanische, optronische oder elektromechanische Flugsteuerungssysteme einschliesslich
+«fly-by-wire»-Systemen;
 b. Ausrüstung zur Fluglageregelung.
 7A117
 (M)
@@ -12151,15 +12182,28 @@ erreichbaren Systemgenauigkeit kleiner/gleich 3,33%
 der Reichweite (z. B. ein CEP-Wert kleiner/gleich 10 km
 bei einer Reichweite von 300 km).
 
+A.4 OGB
+T: 1000
+
+187
+
+946.202.1
+
+Aussenhandel
+
+Listen-Nr.
+(Regime)
+
+Güterbezeichnung
+
+Erleichterungen
+
 7B
 
 Prüf-, Test- und Herstellungseinrichtungen
 
 7B001 Prüf-, Kalibrier- oder Justiereinrichtungen, besonders
 (W, M) konstruiert für die von Nummer 7A erfasste Ausrüstung.
-
-A.4 OGB
-T: 1000
 
 A.4 OGB
 T: 1000
@@ -12173,30 +12217,15 @@ wird im Luftfahrzeug durch entsprechende Anzeigen an der
 Überwachungs- und Anzeigeeinheit oder durch Statusmeldungen vom entsprechenden Subsystem gemeldet. Anhand des
 Wartungshandbuchs kann die Ausfallursache bis auf die Ebene
 der defekten auswechselbaren Einheit (LRU) lokalisiert werden. Die defekte LRU wird dann vom Bedienpersonal ausgewechselt.
-
-187
-
-946.202.1
-
-Aussenhandel
-
-Listen-Nr.
-(Regime)
-
-Erleichterungen
-
-Güterbezeichnung
-
 2. Instandhaltungsstufe II:
 Die defekte LRU wird an die Reparaturwerkstatt (die des Herstellers oder die der für die Durchführung der Instandhaltungsstufe II zuständigen Stelle) geschickt. Dort wird die defekte
 LRU mit entsprechenden Hilfsmitteln geprüft, um die für den
 Ausfall verantwortliche wechselbare Baugruppe (SRA) zu lokalisieren. Die defekte SRA wird anschliessend durch eine
-funktionierende Einheit ersetzt. Die defekte SRA (oder auch die
-komplette LRU) wird dann zur Instandsetzung an den Hersteller eingesandt.
+funktionierende Einheit ersetzt. Die defekte SRA (oder auch
+die komplette LRU) wird dann zur Instandsetzung an den Hersteller eingesandt.
 Ergänzende Anmerkung:
 Wartung der Instandhaltungsstufe II schliesst nicht den Ausbau
-erfasster Beschleunigungsmesser oder Kreiselsensoren aus einer
-SRA ein.
+erfasster Beschleunigungsmesser oder Kreiselsensoren aus einer SRA ein.
 
 7B002 Ausrüstung wie folgt, besonders konstruiert für die
 (W, M) Charakterisierung von Spiegeln für Ringlaser-Kreisel:
@@ -12206,15 +12235,9 @@ T: 1000
 
 Anmerkung: Siehe auch Nummer 7B102.
 
-a. Streustrahlungsmesser mit einer Messgenauigkeit kleiner
-(besser)/gleich 10 ppm;
-b. Profilmesser mit einer Messgenauigkeit kleiner
-(besser)/gleich 0,5 nm.
+a. Streustrahlungsmesser mit einer Messgenauigkeit kleiner (besser)/gleich 10 ppm;
+b. Profilmesser mit einer Messgenauigkeit kleiner (besser)/gleich 0,5 nm.
 7B003 Einrichtungen, besonders konstruiert für die Herstel(W, M) lung der von Nummer 7A erfassten Ausrüstung.
-
-A.4 OGB
-T: 1000
-
 Anmerkung:
 Nummer 7B003 schliesst folgende Ausrüstung ein:
 a. Prüfstände für Kreiselabstimmung,
@@ -12222,13 +12245,29 @@ b. dynamische Auswuchtvorrichtungen für Kreisel,
 c. Kreisel-Einlaufprüfstände und -Motorprüfstände,
 d. Vorrichtungen zum Evakuieren und Füllen von Kreiseln,
 e. Zentrifugalvorrichtungen für Kreisellager,
+
+188
+
+A.4 OGB
+T: 1000
+
+Güterkontrollverordnung
+
+Listen-Nr.
+(Regime)
+
+Güterbezeichnung
+
+946.202.1
+
+Erleichterungen
+
 f. Einrichtungen für die Achsenjustierungen von Beschleunigungsmessern.
 
 7B102
 (M)
 
-Reflektometer, ausschliesslich konstruiert zur Charakterisierung von Spiegeln für Ringlaser-Kreisel, mit einer
-Messgenauigkeit kleiner (besser)/gleich 50 ppm.
+Reflektometer, ausschliesslich konstruiert zur Charakterisierung von Spiegeln für Ringlaser-Kreisel, mit einer Messgenauigkeit kleiner (besser)/gleich 50 ppm.
 
 A.4 OGB
 T: 1000
@@ -12255,25 +12294,12 @@ Datenverarbeitungsprogramme (Software)
 (W, M) Entwicklung oder Herstellung der von Nummer 7A oder
 7B erfassten Ausrüstung.
 
-188
-
 A.4 OGB
 T: keine
-
-Güterkontrollverordnung
-
-Listen-Nr.
-(Regime)
-
-Güterbezeichnung
 
 7D002 Software (nur Quellcode) für die Verwendung aller
 (W, M) Trägheitsnavigationssysteme, einschliesslich Trägheitsnavigationsgeräten, die von Nummer 7A003 oder 7A004
 nicht erfasst werden, sowie für Fluglage- und Steuerkursreferenzsysteme (AHRS-Systeme).
-
-946.202.1
-
-Erleichterungen
 
 A.4 OGB
 T: keine
@@ -12304,6 +12330,19 @@ oder deren Navigations-Genauigkeit auf den in Nummer
 A.4 OGB
 T: keine
 
+189
+
+946.202.1
+
+Aussenhandel
+
+Listen-Nr.
+(Regime)
+
+Güterbezeichnung
+
+Erleichterungen
+
 c. Software (nur Quellcode) für integrierte Luftfahrtelektronik- oder Flugkontrollsysteme, die Sensordaten
 kombinieren und wissensbasierte Expertensysteme verwenden;
 
@@ -12319,24 +12358,11 @@ Steuerung,
 Flugsteuerungssystemen,
 5. automatischen Luftfahrzeugpeilanlagen,
 6. Luftwertesystemen auf der Basis statischer Oberflächenwerte oder
+7. nach dem Rasterverfahren arbeitenden «Head-updisplays» oder dreidimensionalen Anzeigen;
 
 A.4 OGB
 T: keine
 
-189
-
-946.202.1
-
-Aussenhandel
-
-Listen-Nr.
-(Regime)
-
-Erleichterungen
-
-Güterbezeichnung
-
-7. nach dem Rasterverfahren arbeitenden «Head-updisplays» oder dreidimensionalen Anzeigen;
 e. Software für den computergestützten Entwurf (CAD),
 besonders entwickelt für die Entwicklung von aktiven
 Flugsteuerungssystemen, mehrachsigen drahtgebundenen («fly-by-wire») oder lichtleitergebundenen («fly-bylight») Hubschraubersteuerungen oder Drehmomentausgleichs- oder Richtungssteuerungssystemen mit regelbarer Zirkulation, deren Technologie von Unternummer
@@ -12350,7 +12376,8 @@ T: keine
 
 Software, ausschliesslich entwickelt für die Verwendung
 der von Nummer 7A001 bis 7A006, 7A101 bis 7A106,
-7A115, 7B002, 7B003, 7B102 oder 7B103 erfassten Au srüstung.
+7A115, 7B002, 7B003, 7B102 oder 7B103 erfassten
+Ausrüstung.
 
 A.4 OGB
 T: keine
@@ -12359,8 +12386,7 @@ T: keine
 (M)
 
 Software für die Integration der von Nummer 7A003
-oder 7A103 erfassten Ausrüstung
-(Integrationssoftware).
+oder 7A103 erfassten Ausrüstung (Integrationssoftware).
 
 A.4 OGB
 T: keine
@@ -12376,12 +12402,24 @@ T: keine
 
 Anmerkung:
 Von Nummer 7D103 erfasste Software bleibt erfasst, wenn sie mit
-der von Nummer 4A102 erfassten Hardwareausrüstung kombiniert
-wird.
+der von Nummer 4A102 erfassten Hardwareausrüstung kombiniert wird.
+
+190
+
+Güterkontrollverordnung
+
+Listen-Nr.
+(Regime)
+
+Güterbezeichnung
 
 7E
 
 Technologie
+
+946.202.1
+
+Erleichterungen
 
 7E001 Technologie entsprechend der Allgemeinen Technolo(W, M) gie-Anmerkung für die Entwicklung von Ausrüstung
 oder Software, die von Nummer 7A, 7B oder 7D erfasst
@@ -12402,19 +12440,6 @@ bis 7A004 sowie 7A099 erfasst wird.
 
 A.4 OGB
 T: keine
-
-190
-
-Güterkontrollverordnung
-
-Listen-Nr.
-(Regime)
-
-Güterbezeichnung
-
-946.202.1
-
-Erleichterungen
 
 Anmerkung:
 Nummer 7E003 erfasst nicht Wartungstechnologie, die in unmittelbarem Zusammenhang mit der Kalibrierung, dem Entfernen
@@ -12446,19 +12471,7 @@ Stellmotoren), besonders konstruiert zur Hauptsteuerung (primary flight control)
 (W)
 6. optischen Sensor-Arrays für Flugsteuerungszwecke
 (flight control optical sensor array), besonders konstruiert zur Realisierung von aktiven Flugsteuerungssystemen;
-
 (W)
-
-(W)
-
-(W)
-
-b. Technologie für die Entwicklung von aktiven Flugsteuerungssystemen (einschliesslich «fly-by-wire» oder «flyby-light») wie folgt:
-1. Konfigurationsentwurf für die Verknüpfung zwischen
-mehreren mikroelektronischen Datenverarbeitungselementen (Bordcomputern), um eine Echtzeitverarbeitung zur Durchführung der Flugregelung zu erreichen,
-2. Kompensation der Flugregelung hinsichtlich Einbauart der Sensoren und dynamischer Zellenbelastung,
-d. h. Kompensation von Schwingungen in der Umgebung der Sensoren oder von Veränderungen der Lage
-der Sensoren zum Flugzeugschwerpunkt,
 
 A.4 frei
 T: keine
@@ -12470,12 +12483,6 @@ A.4 OGB
 T: keine
 A.4 frei
 T: keine
-A.4 frei
-T: keine
-
-A.4 frei
-T: keine
-
 A.4 frei
 T: keine
 
@@ -12492,10 +12499,26 @@ Erleichterungen
 
 (W)
 
+(W)
+
+(W)
+
 Güterbezeichnung
 
-3. elektronische Überwachung von Datenredundanz oder
-Systemredundanz für Fehlererkennung, Fehlerbewertung, Fehlerlokalisierung oder Neukonfiguration,
+b. Technologie für die Entwicklung von aktiven Flugsteuerungssystemen (einschliesslich «fly-by-wire» oder «flyby-light») wie folgt:
+1. Konfigurationsentwurf für die Verknüpfung zwischen
+mehreren mikroelektronischen Datenverarbeitungselementen (Bordcomputern), um eine Echtzeitverarbeitung zur Durchführung der Flugregelung zu erreichen,
+2. Kompensation der Flugregelung hinsichtlich Einbauart der Sensoren und dynamischer Zellenbelastung,
+d. h. Kompensation von Schwingungen in der Umgebung der Sensoren oder von Veränderungen der Lage
+der Sensoren zum Flugzeugschwerpunkt,
+3. elektronische Überwachung von Datenredundanz
+oder Systemredundanz für Fehlererkennung, Fehlerbewertung, Fehlerlokalisierung oder Neukonfiguration,
+
+A.4 frei
+T: keine
+
+A.4 frei
+T: keine
 
 A.4 frei
 T: keine
@@ -12531,27 +12554,10 @@ integriert wurden.
 6. vollautomatische digitale Flugsteuerungssysteme oder
 mit mehreren Sensoren ausgerüstete vollautomatische
 Flugführungssysteme, die wissensgestützte Expertensysteme beinhalten;
-
-A.4 frei
-T: keine
-
 Anmerkung:
 Technologie für FADEC (full authority digital engine control): Siehe Unternummer 9E003a9.
 
-(W)
-
 192
-
-c. Technologie für die Entwicklung von Hubschraubersystemen wie folgt:
-1. mehrachsige «fly-by-wire»- oder «fly-by-light»Steuerungen für Hubschrauber, bei denen mindestens
-zwei der folgenden Funktionen in einem Steuerungselement zusammengefasst sind:
-a. kollektive Steuerung,
-b. zyklische Steuerung,
-c. Giersteuerung,
-2. Drehmomentausgleichs- oder Richtungssteuerungssysteme mit regelbarer Zirkulation,
-3. Rotorblätter mit verstellbarer Blattprofilgeometrie,
-die in Systemen mit individueller Blattansteuerung
-verwendet werden.
 
 A.4 frei
 T: keine
@@ -12567,6 +12573,22 @@ Güterbezeichnung
 
 Erleichterungen
 
+(W)
+
+c. Technologie für die Entwicklung von Hubschraubersystemen wie folgt:
+1. mehrachsige «fly-by-wire»- oder «fly-by-light»Steuerungen für Hubschrauber, bei denen mindestens
+zwei der folgenden Funktionen in einem Steuerungselement zusammengefasst sind:
+a. kollektive Steuerung,
+b. zyklische Steuerung,
+c. Giersteuerung,
+2. Drehmomentausgleichs- oder Richtungssteuerungssysteme mit regelbarer Zirkulation,
+3. Rotorblätter mit verstellbarer Blattprofilgeometrie,
+die in Systemen mit individueller Blattansteuerung
+verwendet werden.
+
+A.4 frei
+T: keine
+
 7E101
 (M)
 
@@ -12581,9 +12603,9 @@ T: keine
 7E102
 (M)
 
-Technologie zum Schutz flugelektronischer und elektrischer Bauteile gegen elektromagnetische Impulse (EMP)
-und elektromagnetische Störungen (EMI) durch externe
-Quellen wie folgt:
+Technologie zum Schutz flugelektronischer und elektrischer Bauteile gegen elektromagnetische Impulse
+(EMP) und elektromagnetische Störungen (EMI) durch
+externe Quellen wie folgt:
 
 A.4 OGB
 T: keine
@@ -12620,6 +12642,19 @@ Kategorie 5, Teil 2 – Informationssicherheit für verschlüsselte
 Nachrichtengeräte, Kategorie 6 für Sensoren, Kategorien 7 und 8
 für Navigationsausrüstung, Nummer 8A für Unterwasserausrüstung.
 
+193
+
+946.202.1
+
+Aussenhandel
+
+Listen-Nr.
+(Regime)
+
+Güterbezeichnung
+
+Erleichterungen
+
 a. bemannte, gefesselte Tauchfahrzeuge, konstruiert für
 Betriebstauchtiefen grösser als 1000 m;
 
@@ -12630,28 +12665,11 @@ b. bemannte, ungefesselte Tauchfahrzeuge mit einer der
 folgenden Eigenschaften:
 1. konstruiert für «autonomen Betrieb» und mit allen
 folgenden Eigenschaften:
-a. Hubkraft grösser/gleich 10% ihres Gewichts in Luft
-und
+a. Hubkraft grösser/gleich 10% ihres Gewichts in
+Luft und
 b. Hubkraft grösser/gleich 15 kN,
 2. konstruiert für den Betrieb in Wassertiefen grösser als
 1000 m oder
-
-A.4 OGB
-T: 1000
-
-193
-
-946.202.1
-
-Aussenhandel
-
-Listen-Nr.
-(Regime)
-
-Erleichterungen
-
-Güterbezeichnung
-
 3. mit allen folgenden Eigenschaften:
 a. konstruiert für eine Besatzung grösser/gleich vier
 Personen,
@@ -12660,6 +12678,10 @@ b. konstruiert für «autonomen Betrieb» grösser/gleich
 c. «Reichweite» grösser/gleich 25 Nautische Meilen
 und
 d. Länge kleiner/gleich 21 m;
+
+A.4 OGB
+T: 1000
+
 Technische Anmerkungen:
 1. Im Sinne von Unternummer 8A001b bedeutet «autonomer
 Betrieb» vollständig untergetaucht, ohne Schnorchel, alle
@@ -12690,19 +12712,9 @@ folgenden Eigenschaften:
 beliebigen geografischen Bezugspunkt ohne Echtzeitunterstützung durch eine Bedienperson,
 2. mit einer akustischen Daten- oder Steuerübertragung
 oder
-3. mit einem Lichtwellenleiter-Daten- oder Steuerungsübertragungskabel länger als 1000 m;
 
 A.4 OGB
 T: 1000
-
-e. Hochseebergungssysteme mit einer Hubkraft grösser als
-5 MN zur Bergung von Objekten aus Tiefen grösser als
-250 m und mit einer der folgenden Ausrüstungen:
-1. dynamische Positionierungssysteme, die es dem Fahrzeug ermöglichen, eine Position innerhalb von 20 m
-von einem Punkt zu halten, der vom Navigationssystem vorgegeben wird oder
-
-A.4 frei
-T: 5000
 
 Güterkontrollverordnung
 
@@ -12715,6 +12727,12 @@ Güterbezeichnung
 
 Erleichterungen
 
+3. mit einem Lichtwellenleiter-Daten- oder Steuerungsübertragungskabel länger als 1000 m;
+e. Hochseebergungssysteme mit einer Hubkraft grösser als
+5 MN zur Bergung von Objekten aus Tiefen grösser als
+250 m und mit einer der folgenden Ausrüstungen:
+1. dynamische Positionierungssysteme, die es dem Fahrzeug ermöglichen, eine Position innerhalb von 20 m
+von einem Punkt zu halten, der vom Navigationssystem vorgegeben wird oder
 2. Systeme für die Meeresbodennavigation und für die
 Integration von Navigationsdaten für Tiefen grösser
 als 1000 m mit einer Positionierungsgenauigkeit bis
@@ -12727,6 +12745,9 @@ grösser/gleich 1,25 m (Seegang 3),
 2. Luftkissendruck grösser als 3830 Pa und
 3. Verdrängungsverhältnis des leeren zum vollbeladenen
 Schiff kleiner als 0,7;
+
+A.4 frei
+T: 5000
 
 A.4 frei
 T: 5000
@@ -12757,19 +12778,6 @@ grösser/gleich 3,25 m (Seegang 5) oder
 A.4 frei
 T: 5000
 
-Technische Anmerkung:
-Ein «SWATH-Schiff» ist durch folgende Formel definiert:
-Wasserlinienfläche bei einem konzipierten Tiefgang kleiner
-als 2× (verdrängtes Volumen bei einem konzipierten Tiefgang)2/3.
-
-8A002
-(W)
-
-Systeme und Ausrüstung wie folgt:
-Anmerkung:
-Unterwasserkommunikationssysteme: Siehe Kategorie 5, Teil 1 –
-Telekommunikation.
-
 195
 
 946.202.1
@@ -12779,9 +12787,24 @@ Aussenhandel
 Listen-Nr.
 (Regime)
 
+Erleichterungen
+
 Güterbezeichnung
 
-Erleichterungen
+Technische Anmerkung:
+Ein «SWATH-Schiff» ist durch folgende Formel definiert:
+Wasserlinienfläche bei einem konzipierten Tiefgang kleiner
+als 2× (verdrängtes Volumen bei einem konzipierten Tiefgang)2/3.
+
+8A002
+(W)
+
+196
+
+Systeme und Ausrüstung wie folgt:
+Anmerkung:
+Unterwasserkommunikationssysteme: Siehe Kategorie 5, Teil 1 –
+Telekommunikation.
 
 a. Systeme oder Ausrüstung, besonders konstruiert oder
 geändert für Tauchfahrzeuge, die für den Einsatz in
@@ -12824,18 +12847,9 @@ Signalübertragungseinrichtungen enthalten) mit einer «Grenzauflösung» von me
 gemessen in Luft, und besonders konstruiert oder
 geändert für ferngesteuerte Operationen mit einem
 Tauchfahrzeug,
-b. Unterwasser-Fernsehkameras mit einer
-«Grenzauflösung» von mehr als 1100 Linien, gemessen in Luft,
-c. Restlichtverstärkende Fernsehkameras, besonders
-konstruiert oder geändert für den Unterwassereinsatz, mit allen folgenden Eigenschaften:
-1. mit von Unternummer 6A002a2a erfassten Bildverstärkerröhren und
-2. mit mehr als 150 000 aktiven Bildelementen pro
-Halbleitersensoranordnung,
 
 A.4 frei
 T: 5000
-
-196
 
 Güterkontrollverordnung
 
@@ -12848,6 +12862,13 @@ Güterbezeichnung
 
 Erleichterungen
 
+b. Unterwasser-Fernsehkameras mit einer
+«Grenzauflösung» von mehr als 1100 Linien, gemessen in Luft,
+c. Restlichtverstärkende Fernsehkameras, besonders
+konstruiert oder geändert für den Unterwassereinsatz, mit allen folgenden Eigenschaften:
+1. mit von Unternummer 6A002a2a erfassten Bildverstärkerröhren und
+2. mit mehr als 150 000 aktiven Bildelementen pro
+Halbleitersensoranordnung,
 Technische Anmerkung:
 «Grenzauflösung» bedeutet beim Fernsehen ein Mass für die
 horizontale Auflösung, die normalerweise ausgedrückt wird
@@ -12887,16 +12908,6 @@ für den Einsatz in Wassertiefen grösser als 1000 m;
 A.4 frei
 T: 5000
 
-h. Roboter, besonders konstruiert für den Unterwassereinsatz, die durch einen anwendungsspezifischen, speicherprogrammierbaren Rechner gesteuert werden, mit einer
-der folgenden Eigenschaften:
-1. Einsatz von Systemen, die den Roboter mit Informationen von Sensoren steuern, welche die auf ein externes Objekt ausgeübte Kraft oder das auf ein solches
-Objekt ausgeübte Drehmoment, die Entfernung von
-einem externen Objekt oder den Tastsinn zwischen
-dem Roboter und einem externen Objekt messen, oder
-
-A.4 OGB
-T: 5000
-
 197
 
 946.202.1
@@ -12906,13 +12917,21 @@ Aussenhandel
 Listen-Nr.
 (Regime)
 
-Erleichterungen
-
 Güterbezeichnung
 
+Erleichterungen
+
+h. Roboter, besonders konstruiert für den Unterwassereinsatz, die durch einen anwendungsspezifischen, speicherprogrammierbaren Rechner gesteuert werden, mit einer
+der folgenden Eigenschaften:
+1. Einsatz von Systemen, die den Roboter mit Informationen von Sensoren steuern, welche die auf ein externes Objekt ausgeübte Kraft oder das auf ein solches Objekt ausgeübte Drehmoment, die Entfernung
+von einem externen Objekt oder den Tastsinn zwischen dem Roboter und einem externen Objekt messen, oder
 2. fähig zur Ausübung einer Kraft grösser/gleich 250 N
 oder eines Drehmoments grösser/gleich 250 Nm und
 mit Bauteilen versehen, die Legierungen auf Titanbasis oder Verbundwerkstoffe aus faser- oder fadenförmigen Materialien enthalten;
+
+A.4 OGB
+T: 5000
+
 i. ferngesteuerte Gelenkmanipulatoren, besonders konstruiert oder geändert für den Einsatz mit Tauchfahrzeugen, mit einer der folgenden Eigenschaften:
 1. Einsatz von Systemen, die den Manipulator mit Informationen von Sensoren steuern, welche die auf ein
 externes Objekt ausgeübte Kraft oder das auf ein solches Objekt ausgeübte Drehmoment oder den Tastsinn zwischen dem Manipulator und einem externen
@@ -12932,18 +12951,9 @@ speicherprogrammierbaren Rechner verwenden.
 j. aussenluftunabhängige Energieversorgungsanlagen, besonders konstruiert für Unterwassereinsatz, wie folgt:
 1. Brayton- oder Rankine-Prozess-Motoren als aussenluftunabhängige Energieversorgungsanlagen mit einer
 der folgenden Eigenschaften:
-a. Einsatz von chemischen Reinigungs- oder Absorber-Systemen, besonders konstruiert zur Beseitigung von Kohlendioxid, Kohlenmonoxid und Pa rtikeln aus dem zurückgeführten Motorenabgas,
+a. Einsatz von chemischen Reinigungs- oder Absorber-Systemen, besonders konstruiert zur Beseitigung von Kohlendioxid, Kohlenmonoxid und Partikeln aus dem zurückgeführten Motorenabgas,
 b. Einsatz von Systemen, besonders konstruiert zur
 Verwendung von monoatomarem Gas,
-c. Einsatz von Einrichtungen oder Gehäusen, besonders konstruiert zur UnterwasserGeräuschminderung von Frequenzen kleiner als
-10 kHz, oder besonderem Befestigungszubehör zur
-Schockdämpfung oder
-d. Einsatz von Systemen, besonders konstruiert
-1. zur Verdichtung von Reaktionsstoffen oder zur
-Reformierung von Brennstoff,
-2. zum Speichern von Reaktionsstoffen und
-3. zum Abführen (discharge) der Reaktionsstoffe
-gegen einen Druck grösser/gleich 100 kPa,
 198
 
 A.4 OGB
@@ -12960,6 +12970,15 @@ Güterbezeichnung
 
 Erleichterungen
 
+c. Einsatz von Einrichtungen oder Gehäusen, besonders konstruiert zur UnterwasserGeräuschminderung von Frequenzen kleiner als
+10 kHz, oder besonderem Befestigungszubehör zur
+Schockdämpfung oder
+d. Einsatz von Systemen, besonders konstruiert
+1. zur Verdichtung von Reaktionsstoffen oder zur
+Reformierung von Brennstoff,
+2. zum Speichern von Reaktionsstoffen und
+3. zum Abführen (discharge) der Reaktionsstoffe
+gegen einen Druck grösser/gleich 100 kPa,
 2. Diesel-Motoren als aussenluftunabhängige Anlagen
 mit allen folgenden Eigenschaften:
 a. Einsatz von chemischen Reinigungs- oder Absorber-Subsystemen, besonders konstruiert zur Beseitigung von Kohlendioxid, Kohlenmonoxid und
@@ -12983,16 +13002,6 @@ Reformierung von Brennstoff,
 gegen einen Druck grösser/gleich 100 kPa,
 4. Stirling-Prozess-Motoren als aussenluftunabhängige
 Energieversorgungsanlagen mit allen folgenden Eigenschaften:
-a. Einsatz von Einrichtungen oder Gehäusen, besonders konstruiert zur UnterwasserGeräuschminderung von Frequenzen kleiner als
-10 kHz, oder besonderem Befestigungszubehör zur
-Schockdämpfung und
-b. Einsatz von besonders konstruierten Abgassystemen zum Abführen (discharge) von Verbrennungsprodukten gegen einen Druck grösser/gleich
-100 kPa;
-k. flexible Schürzen, Abdichtungen und Schürzenfinger
-mit einer der folgenden Eigenschaften:
-
-A.4 frei
-T: 5000
 
 199
 
@@ -13007,6 +13016,16 @@ Erleichterungen
 
 Güterbezeichnung
 
+a. Einsatz von Einrichtungen oder Gehäusen, besonders konstruiert zur UnterwasserGeräuschminderung von Frequenzen kleiner als
+10 kHz, oder besonderem Befestigungszubehör zur
+Schockdämpfung und
+b. Einsatz von besonders konstruierten Abgassystemen zum Abführen (discharge) von Verbrennungsprodukten gegen einen Druck grösser/gleich
+100 kPa;
+
+200
+
+k. flexible Schürzen, Abdichtungen und Schürzenfinger
+mit einer der folgenden Eigenschaften:
 1. konstruiert für Luftkissendrücke grösser/gleich
 3830 Pa, für den Einsatz bei signifikanten Wellenhöhen grösser/gleich 1,25 m (Seegang 3) und besonders konstruiert für Oberflächeneffektfahrzeuge
 (Fahrzeugvarianten, die voll mit Schürzen ausgerüstet
@@ -13016,6 +13035,10 @@ oder
 6224 Pa, für den Einsatz bei signifikanten Wellenhöhen grösser/gleich 3,25 m (Seegang 5) und besonders konstruiert für Oberflächeneffektfahrzeuge (mit
 festen Seitenwänden), die von Unternummer 8A001g
 erfasst werden;
+
+A.4 frei
+T: 5000
+
 l. Hubgebläse mit einer Leistung grösser als 400 kW, besonders konstruiert für Oberflächeneffektfahrzeuge, die
 von Unternummer 8A001f oder 8A001g erfasst werden;
 
@@ -13038,26 +13061,9 @@ T: 5000
 
 o. Propeller, Leistungsübertragungssysteme, Energieerzeugungssysteme und Geräuschminderungssysteme wie
 folgt:
-1. Wasserschraubenpropeller oder Leistungsübertragungssysteme wie folgt, besonders konstruiert für
-Oberflächeneffektfahrzeuge (sowohl mit Schürzen als
-auch mit festen Seitenwänden), Tragflügelboote oder
-SWATH-(Small Waterplane Area Twin-Hull)-Schiffe,
-die von Unternummer 8A001f, 8A001g, 8A001h oder
-8A001i erfasst werden:
-a. superkavitierende, superbelüftete, teilgetauchte
-oder die Oberfläche durchstossende Propeller mit
-einer Leistung grösser als 7,5 MW,
-b. gegenläufige Propellersysteme mit einer Leistung
-grösser als 15 MW,
 
 A.4 frei
 T: 5000
-
-c. Systeme mit Anwendung von Pre-Swirl- oder PostSwirl-Techniken zur Glättung der Propelleranströmung,
-d. Hochleistungsuntersetzungsgetriebe in Leichtbauweise
-(K-Faktor grösser als 300),
-
-200
 
 Güterkontrollverordnung
 
@@ -13065,6 +13071,23 @@ Listen-Nr.
 (Regime)
 
 Güterbezeichnung
+
+946.202.1
+
+Erleichterungen
+
+1. Wasserschraubenpropeller oder Leistungsübertragungssysteme wie folgt, besonders konstruiert für
+Oberflächeneffektfahrzeuge (sowohl mit Schürzen als
+auch mit festen Seitenwänden), Tragflügelboote oder
+SWATH-(Small Waterplane Area Twin-Hull)Schiffe, die von Unternummer 8A001f, 8A001g,
+8A001h oder 8A001i erfasst werden:
+a. superkavitierende, superbelüftete, teilgetauchte
+oder die Oberfläche durchstossende Propeller mit
+einer Leistung grösser als 7,5 MW,
+b. gegenläufige Propellersysteme mit einer Leistung
+grösser als 15 MW,
+c. Systeme mit Anwendung von Pre-Swirl- oder PostSwirl-Techniken zur Glättung der Propelleranströmung,
+d. Hochleistungsuntersetzungsgetriebe in Leichtbauweise (K-Faktor grösser als 300),
 
 e. Leistungsübertragungs-Wellensysteme für Übertragungsleistungen von mehr als 1 MW, die Bestandteile aus Verbundwerkstoff enthalten,
 2. Wasserschraubenpropeller, Energieerzeugungssysteme oder -übertragungssysteme, konstruiert für den
@@ -13084,28 +13107,12 @@ einer Leistung grösser als 2,5 MW,
 a. Geräuschminderungssysteme, die bei Frequenzen
 kleiner als 500 Hz dämpfend wirken und aus zusammengesetzten, schalldämpfenden Halterungen für die
 akustische Isolation von Dieselmotoren,
-Dieselgeneratorsets, Gasturbinen, GasturbinenGeneratorsets, Antriebsmotoren oder Antriebsuntersetzungsgetrieben bestehen, besonders konstruiert für die Isolierung gegen Schall oder Vibration,
-mit einer Zwischenmasse grösser als 30% der Masse der Ausrüstung, die darauf montiert werden soll,
-b. aktive Geräuschminderungs- oder -tilgungsSysteme oder Magnetlager, besonders konstruiert
-für Leistungübertragungssysteme, die elektronische
-Steuerungen enthalten, welche aktiv die Vibration
-der Ausrüstung durch die Erzeugung von AntiGeräusch- oder Anti-Vibrationssignalen direkt an
-der Entstehungsstelle verringern können;
-p. Wasserstrahlantriebssysteme mit einer Leistung grösser
-als 2,5 MW, die divergierende Düsen und strömungsbeeinflussende Leitschaufeln ausnutzen, um die Antriebswirkung zu verstärken oder die durch den Antrieb erzeugten, unter Wasser ausgestrahlten Geräusche zu vermindern;
-
-946.202.1
-
-Erleichterungen
 
 A.4 frei
 T: 5000
 
 A.4 OGB
 T: 1000
-
-A.4 OGB
-T: 5000
 
 201
 
@@ -13116,9 +13123,22 @@ Aussenhandel
 Listen-Nr.
 (Regime)
 
+Erleichterungen
+
 Güterbezeichnung
 
-Erleichterungen
+Dieselgeneratorsets, Gasturbinen, GasturbinenGeneratorsets, Antriebsmotoren oder Antriebsuntersetzungsgetrieben bestehen, besonders konstruiert für die Isolierung gegen Schall oder Vibration,
+mit einer Zwischenmasse grösser als 30% der Masse der Ausrüstung, die darauf montiert werden soll,
+b. aktive Geräuschminderungs- oder -tilgungsSysteme oder Magnetlager, besonders konstruiert
+für Leistungübertragungssysteme, die elektronische
+Steuerungen enthalten, welche aktiv die Vibration
+der Ausrüstung durch die Erzeugung von AntiGeräusch- oder Anti-Vibrationssignalen direkt an
+der Entstehungsstelle verringern können;
+p. Wasserstrahlantriebssysteme mit einer Leistung grösser
+als 2,5 MW, die divergierende Düsen und strömungsbeeinflussende Leitschaufeln ausnutzen, um die Antriebswirkung zu verstärken oder die durch den Antrieb erzeugten, unter Wasser ausgestrahlten Geräusche zu vermindern;
+
+A.4 OGB
+T: 5000
 
 q. Unabhängige Tauch- der Unterwasserschwimmgeräte
 mit geschlossener oder halbgeschlossener Atemlufterneuerung.
@@ -13147,18 +13167,30 @@ Werkstoffe und Materialien
 
 «Syntaktischer Schaum», konstruiert für den Einsatz
 unter Wasser, mit allen folgenden Eigenschaften:
-
-A.4 frei
-T: 5000
-
-A.4 frei
-T: 5000
-
 a. konstruiert für Wassertiefen grösser als 1000 m und
 b. mit einer Dichte kleiner als 561 kg/m3.
 Technische Anmerkung:
 «Syntaktischer Schaum» besteht aus Hohlkugeln aus Kunststoff
 oder Glas, die in eine Harzmatrix eingebettet sind.
+
+202
+
+A.4 frei
+T: 5000
+
+A.4 frei
+T: 5000
+
+Güterkontrollverordnung
+
+Listen-Nr.
+(Regime)
+
+Güterbezeichnung
+
+946.202.1
+
+Erleichterungen
 
 8D
 
@@ -13199,29 +13231,18 @@ von Ausrüstung oder Werkstoffen, die von Nummer 8A,
 8E002
 (W)
 
+9
+9A
+
+A.4 OGB
+T: keine
+
 Technologie wie folgt:
-
-202
-
 a. Technologie für die Entwicklung, Herstellung, Reparatur, Überholung oder Wiederaufarbeitung (remachining)
 von Propellern, besonders konstruiert für die Geräuschminderung unter Wasser;
 
 A.4 OGB
 T: keine
-
-A.4 OGB
-T: keine
-
-Güterkontrollverordnung
-
-Listen-Nr.
-(Regime)
-
-946.202.1
-
-Güterbezeichnung
-
-Erleichterungen
 
 b. Technologie für die Überholung oder Wiederaufarbeitung von Ausrüstung, die von Nummer 8A001, Unternummer 8A002b, 8A002j, 8A002o oder 8A002p erfasst
 wird.
@@ -13229,17 +13250,11 @@ wird.
 A.4 frei
 T: keine
 
-9
-
 Antriebssysteme, Raumfahrzeuge
 und zugehörige Ausrüstung
-
-9A
-
 Systeme, Ausrüstung und Bestandteile
 Anmerkung:
-Gegen Neutronenstrahlung oder kurzzeitige ionisierende Strahlung
-konstruierte oder ausgelegte Antriebssysteme: Siehe Anhang 3.
+Gegen Neutronenstrahlung oder kurzzeitige ionisierende Strahlung konstruierte oder ausgelegte Antriebssysteme: Siehe Anhang 3.
 
 9A001 Gasturbinenflugtriebwerke, die von Unternummer
 (W, M) 9E003a erfasste Technologien enthalten, wie folgt:
@@ -13251,8 +13266,21 @@ Anmerkung: Siehe auch Nummer 9A101.
 
 a. nicht zugelassen für die spezifischen Zivilluftfahrzeuge,
 für die sie bestimmt sind;
-b. zur zivilen Verwendung von keiner Zivilluftfahrtbehörde
-eines Teilnehmerstaates zugelassen;
+
+203
+
+946.202.1
+
+Aussenhandel
+
+Listen-Nr.
+(Regime)
+
+Erleichterungen
+
+Güterbezeichnung
+
+b. zur zivilen Verwendung von keiner Zivilluftfahrtbehörde eines Teilnehmerstaates zugelassen;
 c. entwickelt für Reisegeschwindigkeiten grösser als
 Mach 1,2 für mehr als 30 Minuten.
 9A002
@@ -13266,9 +13294,8 @@ A.4 frei
 T: 5000
 
 Anmerkung:
-Der Begriff «Schiffsgasturbinen» schliesst diejenigen Industriegasturbinen oder aus Flugtriebwerken abgeleiteten Gasturbinen
-ein, die für den Schiffsantrieb oder die Stromerzeugung an Bord
-angepasst wurden.
+Der Begriff «Schiffsgasturbinen» schliesst diejenigen Industriegasturbinen oder aus Flugtriebwerken abgeleiteten Gasturbinen ein,
+die für den Schiffsantrieb oder die Stromerzeugung an Bord angepasst wurden.
 
 9A003
 (W)
@@ -13287,18 +13314,6 @@ unbekannt.
 
 A.4 OGB
 T: 5000
-203
-
-946.202.1
-
-Aussenhandel
-
-Listen-Nr.
-(Regime)
-
-Erleichterungen
-
-Güterbezeichnung
 
 Anmerkung:
 1. Nummer 9A004 erfasst nicht Nutzlasten.
@@ -13328,8 +13343,23 @@ Wärmeleitrohre oder kryogene Systeme, besonders konstruiert zur Verwendung in T
 an kryogener Flüssigkeit auf weniger als 30% pro Jahr
 beschränken können;
 
+Anmerkung: Siehe auch Nummern 9A106 und 9A108.
+
+204
+
 A.4 frei
 T: 5000
+
+Güterkontrollverordnung
+
+946.202.1
+
+Listen-Nr.
+(Regime)
+
+Güterbezeichnung
+
+Erleichterungen
 
 (W)
 
@@ -13348,7 +13378,7 @@ c. Lager- oder Umfüllsysteme für pastenförmigen Wasserstoff (slush hydrogen);
 A.4 frei
 T: 5000
 
-(W, M) d. Hochdruckturbopumpen (über 17,5 MPa), Pumpenb estandteile oder zugehörige Gaserzeuger- oder Antriebssysteme der Entspannungsturbine;
+(W, M) d. Hochdruckturbopumpen (über 17,5 MPa), Pumpenbestandteile oder zugehörige Gaserzeuger- oder Antriebssysteme der Entspannungsturbine;
 
 A.4 OGB
 T: 5000
@@ -13368,7 +13398,7 @@ T: 5000
 (W)
 
 g. Einspritzdüsen für flüssige Treibstoffe mit einer Austrittsöffnung kleiner als 0,381 mm im Durchmesser
-(bzw. mit einer Fläche kleiner als 1,14 × 10 –3 cm2 für
+(bzw. mit einer Fläche kleiner als 1,14 × 10–3 cm2 für
 nicht kreisförmige Austrittsöffnungen), besonders konstruiert für Flüssigkeitsraketenantriebssysteme;
 
 A.4 frei
@@ -13382,23 +13412,8 @@ mit einer Dichte grösser als 1,4 g/cm3 und einer Zugfestigkeit grösser als 48 
 A.4 frei
 T: 5000
 
-Anmerkung: Siehe auch Nummern 9A106 und 9A108.
-
-204
-
-Güterkontrollverordnung
-
-Listen-Nr.
-(Regime)
-
-Güterbezeichnung
-
 9A007 Feststoffraketenantriebssysteme mit einer der folgenden
 (W, M) Eigenschaften:
-
-946.202.1
-
-Erleichterungen
 
 A.4 OGB
 T: 1000
@@ -13407,10 +13422,26 @@ Anmerkung: Siehe auch Nummer 9A119.
 
 a. Gesamtimpuls grösser als 1,1 MNs,
 b. massenspezifischer Impuls grösser/gleich 2,4 kNs/ kg
-bei auf atmosphärische Bedingungen in Meereshöhe entspannter Düsenströmung für einen auf 7 MPa korrigierten Brennkammerdruck,
+bei auf atmosphärische Bedingungen in Meereshöhe
+entspannter Düsenströmung für einen auf 7 MPa korrigierten Brennkammerdruck,
 c. Stufenmassenanteile grösser als 88% und Festtreibstoffanteile grösser als 86%,
 d. mit einem der von Nummer 9A008 erfassten Bestandteile oder
-e. Einsatz von Isolierungs- und Klebesystemen für Festtreibstoffe, die eine direkt mit dem Motor verklebte
+
+205
+
+946.202.1
+
+Aussenhandel
+
+Listen-Nr.
+(Regime)
+
+Erleichterungen
+
+Güterbezeichnung
+
+e. Einsatz von Isolierungs- und Klebesystemen für
+Festtreibstoffe, die eine direkt mit dem Motor verklebte
 Konstruktion verwenden, um eine «feste mechanische
 Verbindung» oder eine Sperrschicht gegen chemischen
 Austausch zwischen Festtreibstoff und GehäuseIsolationsmaterial zu gewährleisten.
@@ -13424,7 +13455,8 @@ Bestandteile wie folgt, besonders konstruiert für Feststoffraketenantriebssyste
 Anmerkung: Siehe auch Nummer 9A108.
 
 (W, M) a. Isolierungs- und Klebesysteme für Festtreibstoffe, die
-Zwischenlager (liner) verwenden, um eine «feste mechanische Verbindung» oder eine Sperrschicht gegen chemischen Austausch zwischen Festtreibstoff und Gehäuse-Isolationsmaterial zu gewährleisten;
+Zwischenlager (liner) verwenden, um eine «feste mechanische Verbindung» oder eine Sperrschicht gegen
+chemischen Austausch zwischen Festtreibstoff und Gehäuse-Isolationsmaterial zu gewährleisten;
 
 A.4 OGB
 T: 1000
@@ -13444,19 +13476,6 @@ Technische Anmerkung:
 Der «strukturelle Wirkungsgrad (PV/W)» ist gleich dem
 Berstdruck (P) mal dem Behältervolumen (V) geteilt durch das
 Gesamtgewicht (W) des Druckbehälters.
-
-205
-
-946.202.1
-
-Aussenhandel
-
-Listen-Nr.
-(Regime)
-
-Erleichterungen
-
-Güterbezeichnung
 
 (W, M) c. Schubdüsen für den Schubbereich grösser als 45 kN
 oder mit Düsenhalserosionsraten kleiner als 0,075 mm/s;
@@ -13482,8 +13501,26 @@ T: 1000
 a. einem Gesamtimpuls grösser als 1,1 MNs oder
 b. einem Schub grösser als 220 kN bei Entspannung gegen
 Vakuum.
+
+206
+
+Güterkontrollverordnung
+
+Listen-Nr.
+(Regime)
+
+Güterbezeichnung
+
 9A010 Besonders konstruierte Bestandteile, Systeme und
 (W, M) Strukturbauteile für Trägerraketen, Trägerraketenantriebssysteme oder Raumfahrzeuge wie folgt:
+
+946.202.1
+
+Erleichterungen
+
+A.4 OGB
+T: 1000
+
 Anmerkung: Siehe auch Nummern 1A002 und 9A110.
 
 a. Bestandteile und Strukturbauteile mit einem Gewicht
@@ -13501,23 +13538,6 @@ aus organischen Verbundwerkstoffen, aus Verbundwerkstoffen mit keramischer Matri
 verstärkten Werkstoffen hergestellt sind;
 c. Strukturbestandteile und einzelne Systeme, besonders
 konstruiert zur aktiven Kontrolle des dynamischen Verhaltens oder der Formänderungen von Raumfahrzeugstrukturen;
-
-206
-
-A.4 OGB
-T: 1000
-
-Güterkontrollverordnung
-
-Listen-Nr.
-(Regime)
-
-Güterbezeichnung
-
-946.202.1
-
-Erleichterungen
-
 d. Gepulste Flüssigraketentriebwerke mit einem Verhältnis
 von Schub zu Gewicht grösser/gleich 1 kN/kg und einer
 Ansprechzeit (Zeit, die erforderlich ist, um 90% des Gesamtschubs nach dem Start zu erreichen) kleiner als
@@ -13539,6 +13559,20 @@ A.4 OGB
 T: 1000
 
 a. Triebwerke mit allen folgenden Eigenschaften:
+
+207
+
+946.202.1
+
+Aussenhandel
+
+Listen-Nr.
+(Regime)
+
+Erleichterungen
+
+Güterbezeichnung
+
 1. Maximalschub grösser als 1000 N (erreicht in nicht
 eingebautem Zustand), ausser zivil zugelassene
 Triebwerke mit einem Maximalschub von grösser als
@@ -13575,30 +13609,12 @@ b. Flüssigkeitsraketentriebwerke, die nicht von Nummer
 einem Gesamtimpuls grösser/gleich 0,841 MNs, geeignet für vollständige Raketensysteme oder unbemannte
 Luftfahrzeuge mit einer Reichweite von mindestens
 300 km.
-
-207
-
-946.202.1
-
-Aussenhandel
-
-Listen-Nr.
-(Regime)
-
-Güterbezeichnung
-
-Erleichterungen
-
 9A106
 (M)
 
 Systeme oder Bestandteile, die nicht von Nummer
 9A006 erfasst werden, geeignet für Flugkörper, wie
 folgt, ausschliesslich konstruiert für Flüssigkeitsraketenantriebssysteme:
-
-A.4 OGB
-T: 1000
-
 a. Auskleidungen für Brennkammern;
 b. Raketendüsen;
 c. Schubvektorsteuerungs-Subsysteme;
@@ -13610,6 +13626,22 @@ Unternummer 9A106c schliesst Ausrüstung ein, die in folgenden Verfahren zur Sch
 4. Ablenkung des Abgasstroms (Strahlschaufeln oder Sonden)
 oder
 5. Verwendung von Schubklappen.
+
+208
+
+A.4 OGB
+T: 1000
+
+Güterkontrollverordnung
+
+Listen-Nr.
+(Regime)
+
+Güterbezeichnung
+
+946.202.1
+
+Erleichterungen
 
 d. Regelungssysteme für Flüssig- oder Suspensionstreibstoffe (einschliesslich Oxidatoren), konstruiert oder geändert für den Betrieb in Vibrationsumgebungen von
 mehr als 10 g* rms zwischen 20 Hz und 2000 Hz sowie
@@ -13642,29 +13674,12 @@ T: 1000
 
 Anmerkung: Siehe auch Nummer 9A119.
 
-a. Raketenmotorgehäuse, deren Innenbeschichtung und
-Isolierung;
-b. Raketendüsen;
-*
-
-208
-
-g = Erdbeschleunigung (9,81 m/sec 2)
-
 A.4 OGB
 T: 1000
 
-Güterkontrollverordnung
-
-Listen-Nr.
-(Regime)
-
-Güterbezeichnung
-
-946.202.1
-
-Erleichterungen
-
+a. Raketenmotorgehäuse, deren Innenbeschichtung und
+Isolierung;
+b. Raketendüsen;
 c. Schubvektorsteuerungs-Subsysteme.
 Technische Anmerkung:
 Unternummer 9A108c schliesst Ausrüstung ein, die in folgenden Verfahren zur Schubvektorsteuerung Verwendung findet:
@@ -13681,12 +13696,34 @@ oder
 Hybridraketenmotoren, die nicht von Nummer 9A009
 erfasst werden, geeignet für Flugkörper, sowie ausschliesslich konstruierte Bestandteile hierfür.
 
+A.4 OGB
+T: 1000
+
+Anmerkung: Siehe auch Nummer 9A119.
+
+*
+
+g = Erdbeschleunigung (9,81 m/sec2)
+
+209
+
+946.202.1
+
+Aussenhandel
+
+Listen-Nr.
+(Regime)
+
+Güterbezeichnung
+
+Erleichterungen
+
 9A110
 (M)
 
-Verbundwerkstoff-Strukturen, Laminate und Erzeugnisse hieraus, die nicht von Nummer 9A010 erfasst werden,
-ausschliesslich konstruiert zur Verwendung in von
-Nummer 9A004 erfassten Trägerraketen oder von
+Verbundwerkstoff-Strukturen, Laminate und Erzeugnisse hieraus, die nicht von Nummer 9A010 erfasst
+werden, ausschliesslich konstruiert zur Verwendung in
+von Nummer 9A004 erfassten Trägerraketen oder von
 Nummer 9A104 erfassten Höhenforschungsraketen,
 oder in Subsystemen, erfasst von Nummer 9A005,
 9A007, Unternummer 9A105a, Nummer 9A106 bis
@@ -13694,11 +13731,6 @@ oder in Subsystemen, erfasst von Nummer 9A005,
 hierfür, hergestellt aus organischer Matrix oder Metallmatrix unter Verwendung einer Faser- oder Fadenverstärkung mit einer spezifischen Zugfestigkeit grösser
 als 7,62 × 104 m und einem spezifischen Modul grösser
 als 3,18 × 106 m.
-
-A.4 OGB
-T: 1000
-
-Anmerkung: Siehe auch Nummer 9A119.
 
 A.4 OGB
 T: 1000
@@ -13716,11 +13748,6 @@ und 1C210.
 Pulsostrahltriebwerke, geeignet für Flugkörper, und
 ausschliesslich konstruierte Bestandteile hierfür.
 
-A.4 OGB
-T: 1000
-
-Anmerkung: Siehe auch Nummern 9A011 und 9A118.
-
 9A115
 (M)
 
@@ -13730,13 +13757,34 @@ Nummer 9A004 erfasste Trägerraketen oder von Nummer 9A104 erfasste Höhenforsch
 A.4 OGB
 T: 1000
 
+Anmerkung: Siehe auch Nummern 9A011 und 9A118.
+
+A.4 OGB
+T: 1000
+
 a. Geräte und Vorrichtungen für die Handhabung, Kontrolle, Aktivierung oder den Start;
 b. Fahrzeuge für Transport, Handhabung, Kontrolle, Aktivierung oder den Start.
-209
+9A116
+(M)
+
+Wiedereintrittsfahrzeuge, geeignet für Flugkörper, sowie dafür konstruierte oder abgeänderte Ausrüstung
+wie folgt:
+a. Wiedereintrittsfahrzeuge;
+b. Hitzeschilde und Bestandteile hierfür, hergestellt aus
+Keramik oder wärmeableitendem Material;
+c. Kühlkörper und Bestandteile hierfür, hergestellt aus
+leichtem Material mit hoher Wärmekapazität;
+d. Elektronische Ausrüstung, ausschliesslich konstruiert
+für Wiedereintrittsfahrzeuge.
+
+210
+
+A.4 OGB
+T: 1000
+
+Güterkontrollverordnung
 
 946.202.1
-
-Aussenhandel
 
 Listen-Nr.
 (Regime)
@@ -13745,22 +13793,6 @@ Güterbezeichnung
 
 Erleichterungen
 
-9A116
-(M)
-
-Wiedereintrittsfahrzeuge, geeignet für Flugkörper, sowie dafür konstruierte oder abgeänderte Ausrüstung
-wie folgt:
-
-A.4 OGB
-T: 1000
-
-a. Wiedereintrittsfahrzeuge;
-b. Hitzeschilde und Bestandteile hierfür, hergestellt aus
-Keramik oder wärmeableitendem Material;
-c. Kühlkörper und Bestandteile hierfür, hergestellt aus
-leichtem Material mit hoher Wärmekapazität;
-d. Elektronische Ausrüstung, ausschliesslich konstruiert für
-Wiedereintrittsfahrzeuge.
 9A117
 (M)
 
@@ -13781,7 +13813,7 @@ T: 1000
 (M)
 
 Einzelne Raketenstufen, die nicht von Nummer 9A005,
-9A007, 9A009, 9A105, 9A107 oder 9A109 erfasst we rden, geeignet für vollständige Raketensysteme oder unbemannte Luftfahrzeuge mit einer Reichweite von mindestens 300 km.
+9A007, 9A009, 9A105, 9A107 oder 9A109 erfasst werden, geeignet für vollständige Raketensysteme oder unbemannte Luftfahrzeuge mit einer Reichweite von mindestens 300 km.
 
 A.4 OGB
 T: 1000
@@ -13796,12 +13828,6 @@ Prüf-, Test- und Herstellungseinrichtungen
 Besonders konstruierte Ausrüstung, Werkzeuge und
 Vorrichtungen wie folgt für die Herstellung oder Vermessung von Gasturbinenlaufschaufeln, -leitschaufeln
 oder gegossenen Deckbändern (tip shroud castings):
-
-9B002
-(W)
-
-210
-
 a. Ausrüstung zum Giessen mit gerichteter Erstarrung oder
 mit monokristalliner Erstarrung;
 
@@ -13823,15 +13849,34 @@ d. Ausrüstung zum Herstellen von Wachsmodellen für Keramikschalen.
 A.4 frei
 T: 5000
 
+9B002
+(W)
+
 On-line (Echtzeit-)Überwachungssysteme, Instrumentierung (einschl. Sensoren) oder Ausrüstung für die automatische Datenerfassung und -verarbeitung, besonders konstruiert für die Entwicklung von Gasturbinentriebwerken, -baugruppen oder -bestandteilen, die von
 Unternummer 9E003a erfasste Technologien enthalten.
 
 A.4 frei
 T: 5000
 
-Güterkontrollverordnung
+9B003
+(W)
+
+Besonders konstruierte Ausrüstung für die Herstellung
+oder Prüfung von Gasturbinenbürstendichtungen, die
+für Schaufelspitzengeschwindigkeiten grösser als
+335 m/s und für Betriebstemperaturen grösser als 773
+K (500 °C) ausgelegt sind, und besonders konstruierte
+Bestandteile oder besonders konstruiertes Zubehör
+hierfür.
+
+A.4 frei
+T: 5000
+
+211
 
 946.202.1
+
+Aussenhandel
 
 Listen-Nr.
 (Regime)
@@ -13840,30 +13885,18 @@ Güterbezeichnung
 
 Erleichterungen
 
-9B003
-(W)
-
-Besonders konstruierte Ausrüstung für die Herstellung
-oder Prüfung von Gasturbinenbürstendichtungen, die
-für Schaufelspitzengeschwindigkeiten grösser als
-335 m/s und für Betriebstemperaturen grösser als 773 K
-(500 °C) ausgelegt sind, und besonders konstruierte Bestandteile oder besonders konstruiertes Zubehör hierfür.
-
-A.4 frei
-T: 5000
-
 9B004
 (W)
 
 Werkzeuge, Matrizen oder Vorrichtungen für das
-Fügen im festen Zustand (solid state joining) von
-Gasturbinenbauteilen, die in Unternummer 9E003a3
-oder 9E003a6 beschrieben werden, aus Superlegierungen, Titan oder intermetallischen Verbindungen.
+Fügen im festen Zustand (solid state joining) von Gasturbinenbauteilen, die in Unternummer 9E003a3 oder
+9E003a6 beschrieben werden, aus Superlegierungen, Titan oder intermetallischen Verbindungen.
 
 A.4 frei
 T: 5000
 
-9B005 On-line (Echtzeit-)-Überwachungssysteme, Instrumen(W, M) tierung (einschl. Sensoren) oder automatische Datenerfassungs- und -verarbeitungsgeräte, besonders konstruiert für die Verwendung an einem der folgenden Windkanäle oder einer der folgenden Einrichtungen:
+9B005 On-line (Echtzeit-)-Überwachungssysteme, Instrumen(W, M) tierung (einschl. Sensoren) oder automatische Datenerfassungs- und -verarbeitungsgeräte, besonders konstruiert für die Verwendung an einem der folgenden
+Windkanäle oder einer der folgenden Einrichtungen:
 
 A.4 OGB
 T: 1000
@@ -13882,30 +13915,27 @@ b. Einrichtungen zur Simulierung von Strömungsverhältnissen bei Geschwindigkei
 c. Windkanäle oder Einrichtungen, ausgenommen solche
 mit zweidimensionalen Querschnitten, mit denen Strömungsverhältnisse mit einer Reynoldszahl grösser als
 25 × 106 simuliert werden können.
-
-211
-
-946.202.1
-
-Aussenhandel
-
-Listen-Nr.
-(Regime)
-
-Erleichterungen
-
-Güterbezeichnung
-
-9B006 Besonders konstruierte akustische Schwingungs(W, M) prüfausrüstung, mit der Schalldruckpegel grösser/gleich
-160 dB (bezogen auf 20 µPa) mit einem Nennausgang
-grösser/gleich 4 kW bei einer Prüfzellentemperatur
+9B006 Besonders konstruierte akustische Schwingungs(W, M) prüfausrüstung, mit der Schalldruckpegel grösser/gleich 160 dB (bezogen auf 20 µPa) mit einem
+Nennausgang grösser/gleich 4 kW bei einer Prüfzellentemperatur
 grösser als 1273 K (1000 °C) erzeugt werden können,
 sowie besonders konstruierte Messwertgeber, Dehnungsmessstreifen, Beschleunigungsmesser, Thermoelemente oder Quarzheizelemente hierfür.
+Anmerkung: Siehe auch Nummer 9B106.
+
+212
 
 A.4 OGB
 T: 1000
 
-Anmerkung: Siehe auch Nummer 9B106.
+Güterkontrollverordnung
+
+946.202.1
+
+Listen-Nr.
+(Regime)
+
+Güterbezeichnung
+
+Erleichterungen
 
 9B007
 (W)
@@ -13928,9 +13958,9 @@ T: 5000
 9B009
 (W)
 
-Werkzeuge, besonders konstruiert für die Fertigung von
-pulvermetallurgischen Turbinenrotorkomponenten, die
-bei einem Spannungsniveau grösser/gleich 60% der
+Werkzeuge, besonders konstruiert für die Fertigung
+von pulvermetallurgischen Turbinenrotorkomponenten,
+die bei einem Spannungsniveau grösser/gleich 60% der
 Zugfestigkeit und Metalltemperaturen grösser/gleich
 873 K (600 °C) betrieben werden können.
 
@@ -13954,39 +13984,24 @@ Umweltprüfkammern und schalltote Räume wie folgt:
 Anmerkung: Siehe auch Nummer 9B005.
 
 a. Umweltprüfkammern für die Simulation folgender Flugbedingungen:
-1. Vibrationsumgebungen grösser/gleich 10 g * rms zwischen 20 Hz und 2000 Hz und bei Übertragungskräften grösser/gleich 5 kN und entweder
+1. Vibrationsumgebungen grösser/gleich 10 g* rms zwischen 20 Hz und 2000 Hz und bei Übertragungskräften grösser/gleich 5 kN und entweder
 2. Höhe grösser/gleich 15 000 m oder
 3. Temperaturbereich von mindestens 223 K (–50 °C)
 bis 398 K (+125 °C);
-b. schalltote Räume für die Simulation folgender Flugbedingungen:
-
-*
-
-212
-
-g = Erdbeschleunigung (9,81 m/sec 2)
 
 A.4 OGB
 T: 1000
 
-Güterkontrollverordnung
-
-Listen-Nr.
-(Regime)
-
-Güterbezeichnung
-
-946.202.1
-
-Erleichterungen
-
-1. akustische Umgebungsbedingungen mit einem Gesamt-Schalldruckpegel grösser/gleich 140 dB
-(bezogen auf 20 µPa) oder mit einer Nennausgangsleistung grösser/gleich 4 kW und entweder
+b. schalltote Räume für die Simulation folgender Flugbedingungen:
+1. akustische Umgebungsbedingungen mit einem Gesamt-Schalldruckpegel grösser/gleich 140 dB (bezogen auf 20 µPa) oder mit einer Nennausgangsleistung
+grösser/gleich 4 kW und entweder
 2. Höhe grösser/gleich 15 000 m oder
 3. Temperaturbereich von mindestens 223 K (–50 °C)
 bis 398 K (+125 °C).
 9B115
 (M)
+
+*
 
 Ausschliesslich konstruierte Herstellungsausrüstung für
 die von Nummer 9A005 bis 9A009, 9A011, 9A101,
@@ -13994,6 +14009,21 @@ die von Nummer 9A005 bis 9A009, 9A011, 9A101,
 
 A.4 OGB
 T: 1000
+
+g = Erdbeschleunigung (9,81 m/sec2)
+
+213
+
+946.202.1
+
+Aussenhandel
+
+Listen-Nr.
+(Regime)
+
+Güterbezeichnung
+
+Erleichterungen
 
 9B116
 (M)
@@ -14053,22 +14083,9 @@ Control) für Antriebssysteme, die von Nummer 9A erfasst werden, oder für Ausr�
 erfasst wird, wie folgt:
 a. Software in digitalen elektronischen Reglern für Antriebssysteme, Luft- und Raumfahrtprüfeinrichtungen
 oder Prüfeinrichtungen für luftatmende Flugtriebwerke;
-
-213
-
-946.202.1
-
-Aussenhandel
-
-Listen-Nr.
-(Regime)
-
-Erleichterungen
-
-Güterbezeichnung
-
 b. fehlertolerante Software, die in FADEC-Systemen für
 Antriebssysteme und zugehörige Prüfeinrichtungen verwendet wird.
+
 9D004
 
 Software wie folgt:
@@ -14078,8 +14095,21 @@ Software wie folgt:
 a. Software für zwei- oder dreidimensionale viskose Strömung, die für die gezielte Modellierung der Triebwerkströmung nötig und mit Windkanal- oder Flugprüfdaten
 validiert ist;
 
+214
+
 A.4 OGB
 T: keine
+
+Güterkontrollverordnung
+
+Listen-Nr.
+(Regime)
+
+Güterbezeichnung
+
+946.202.1
+
+Erleichterungen
 
 (W, M) b. Software für die Prüfung von Gasturbinenflugtriebwerken, -baugruppen oder -bestandteilen, die besonders
 entwickelt ist, Daten in Echtzeit zu erfassen, zu verarbeiten und zu analysieren mit während des Prüfvorgangs
@@ -14106,8 +14136,8 @@ A.4 frei
 T: keine
 
 Anmerkung:
-Unternummer 9D004d erfasst nicht Software, die in nicht erfasster
-Ausrüstung integriert ist oder die für Wartungstätigkeiten im Zusammenhang mit der Kalibrierung, Instandsetzung oder Aktualisierung des aktiven Spaltregelungssystems nötig ist.
+Unternummer 9D004d erfasst nicht Software, die in nicht erfasster Ausrüstung integriert ist oder die für Wartungstätigkeiten im
+Zusammenhang mit der Kalibrierung, Instandsetzung oder Aktualisierung des aktiven Spaltregelungssystems nötig ist.
 
 9D101
 (M)
@@ -14124,10 +14154,10 @@ T: keine
 
 Software, ausschliesslich entwickelt für die Modellbildung, Simulation oder Integrationsplanung der von
 Nummer 9A004 erfassten Trägerraketen oder von
-Nummer 9A104 erfassten Höhenforschungsraketen oder
-von Subsystemen, erfasst von Nummer 9A005, 9A007,
-Unternummer 9A105a, Nummer 9A106, 9A108, 9A116
-oder 9A119.
+Nummer 9A104 erfassten Höhenforschungsraketen
+oder von Subsystemen, erfasst von Nummer 9A005,
+9A007, Unternummer 9A105a, Nummer 9A106, 9A108,
+9A116 oder 9A119.
 
 A.4 OGB
 T: keine
@@ -14136,29 +14166,28 @@ Anmerkung:
 Die von Nummer 9D103 erfasste Software bleibt erfasst, auch
 wenn sie mit der von Nummer 4A102 erfassten Hardwareausrüstung kombiniert wird.
 
-214
-
-Güterkontrollverordnung
-
-Listen-Nr.
-(Regime)
-
-Güterbezeichnung
-
 9E
 
 Technologie
-
-946.202.1
-
-Erleichterungen
-
 Anmerkung:
 Von Nummer 9E001 bis 9E003 erfasste Entwicklungs- oder Herstellungs-Technologie für Gasturbinentriebwerke bleibt erfasst,
 wenn sie als Verwendungs-Technologie für Instandsetzung, Modernisierung und Überholung verwendet wird. Von der Erfassung
 ausgenommen sind: technische Daten, Zeichnungen oder Dokumentation für Wartungstätigkeiten, die unmittelbar mit der Kalibrierung, dem Ausbau oder Austausch von beschädigten oder nicht
 betriebsfähigen, am Einsatzstützpunkt ersetzbaren Teilen (LRUs)
 verbunden sind, einschliesslich des Austausches ganzer Triebwerke oder Triebwerkmodule.
+
+215
+
+946.202.1
+
+Aussenhandel
+
+Listen-Nr.
+(Regime)
+
+Erleichterungen
+
+Güterbezeichnung
 
 9E001 Technologie entsprechend der Allgemeinen Technolo(W, M) gie-Anmerkung für die Entwicklung von Ausrüstung
 oder Software, die von Unternummer 9A001c, Nummer
@@ -14180,6 +14209,8 @@ Technologie für die Instandsetzung von erfassten Strukturen, Laminaten oder Wer
 9E003
 (W)
 
+216
+
 Technologie wie folgt:
 a. Technologie, die unverzichtbar ist für die Entwicklung
 oder Herstellung von einem der folgenden Gasturbinentriebwerkbestandteile oder -systeme:
@@ -14192,26 +14223,6 @@ gelegt werden,
 2. Mehrfachdombrennkammern mit einer mittleren
 Brenneraustrittstemperatur grösser als 1813 K
 (1540 °C) oder Brennkammern mit thermisch entkoppelten Flammrohren (combustion liner), nichtmetallischen Flammrohren oder nichtmetallischen Ummantelungen,
-
-A.4 OGB
-T: keine
-
-A.4 OGB
-T: keine
-
-215
-
-946.202.1
-
-Aussenhandel
-
-Listen-Nr.
-(Regime)
-
-Erleichterungen
-
-Güterbezeichnung
-
 3. aus organischen Verbundwerkstoffen gefertigte Bestandteile für Betriebstemperaturen grösser als 588 K
 (315 °C), oder Bestandteile aus Verbundwerkstoffen
 mit Metall-Matrix, Werkstoffen mit Keramik-Matrix
@@ -14222,9 +14233,29 @@ erfasst werden,
 Deckbänder (tip shrouds) oder andere Bestandteile,
 die für den Betrieb bei Gastemperaturen im Schaufelkanal grösser/gleich 1323 K (1050 °C) ausgelegt
 sind,
+
+A.4 OGB
+T: keine
+
+A.4 OGB
+T: keine
+
+A.4 OGB
+T: keine
+
+A.4 OGB
+T: keine
+
+Güterkontrollverordnung
+
+Listen-Nr.
+(Regime)
+
+Güterbezeichnung
+
 5. gekühlte Turbinenschaufeln, -leitschaufeln oder
-Deckbänder (tip shrouds), andere als die in Unternummer 9E003a1 beschriebenen, die Gastemperaturen im Schaufelkanal grösser/gleich 1643 K (1370 °C)
-ausgesetzt sind,
+Deckbänder (tip shrouds), andere als die in Unternummer 9E003a1 beschriebenen, die Gastemperaturen im Schaufelkanal grösser/gleich 1643 K
+(1370 °C) ausgesetzt sind,
 6. durch Fügen im festen Zustand (solid state joining)
 verbundene Schaufelblatt/Scheiben-Kombinationen,
 7. Gasturbinentriebwerksbestandteile, bei denen von
@@ -14241,11 +14272,9 @@ a. Gasgeneratorturbinen,
 b. Fans oder Arbeitsturbinen,
 c. Schubdüsen,
 
-A.4 OGB
-T: keine
+946.202.1
 
-A.4 OGB
-T: keine
+Erleichterungen
 
 A.4 OGB
 T: keine
@@ -14270,22 +14299,6 @@ Herstellungs-Technologie für Strömungskanäle mit veränderlicher Geometrie f�
 
 11. Laufschaufelspitzen-Spaltregelsysteme mit aktiver
 Gehäuseausgleichs-Technologie, die auf Auslegungsund Entwicklungsdaten beschränkt ist oder
-216
-
-A.4 frei
-T: keine
-
-Güterkontrollverordnung
-
-Listen-Nr.
-(Regime)
-
-Güterbezeichnung
-
-946.202.1
-
-Erleichterungen
-
 12. hohle Fanlaufschaufeln grosser Profiltiefe ohne gegenseitige Abstützung der Schaufeln;
 
 A.4 frei
@@ -14297,13 +14310,31 @@ oder Herstellung von:
 den Luftstrom wirkenden Sensoren, die Daten von
 den Sensoren zum Datenerfassungssystem übertragen
 können, oder
-2. Propellerblättern und Propfanblättern aus Verbundwerkstoffen, die mehr als 2000 kW bei Fluggeschwindigkeiten grösser als Mach 0,55 aufnehmen können;
 
 A.4 frei
 T: keine
 
+A.4 frei
+T: keine
+
+217
+
+946.202.1
+
+Aussenhandel
+
+Listen-Nr.
+(Regime)
+
+Erleichterungen
+
+Güterbezeichnung
+
+2. Propellerblättern und Propfanblättern aus Verbundwerkstoffen, die mehr als 2000 kW bei Fluggeschwindigkeiten grösser als Mach 0,55 aufnehmen
+können;
 c. Technologie, die unverzichtbar ist für die Entwicklung
-oder Herstellung von Bestandteilen für Gasturbinentriebwerke unter Verwendung von Laser-, Wasserstrahl-, elektrochemischen oder funkenerosiven Bohrverfahren zur Herstellung von Löchern mit einer der folgenden Kombinationen von Eigenschaften:
+oder Herstellung von Bestandteilen für Gasturbinentriebwerke unter Verwendung von Laser-, Wasserstrahl-, elektrochemischen oder funkenerosiven Bohrverfahren zur Herstellung von Löchern mit einer der
+folgenden Kombinationen von Eigenschaften:
 1. Mit allen folgenden Eigenschaften:
 a. Tiefen grösser als das 4-fache ihres Durchmessers,
 b. Durchmesser kleiner als 0,76 mm und
@@ -14330,40 +14361,41 @@ A.4 frei
 T: keine
 
 e. 1. Technologie für die Entwicklung oder Herstellung
-von Dieselmotor-Antriebssystemen für Landfahrzeuge
-mit allen folgenden technischen Daten:
+von Dieselmotor-Antriebssystemen für Landfahrzeuge mit allen folgenden technischen Daten:
 a. «Boxvolumen» kleiner/gleich 1,2 m3,
 b. Gesamtleistung grösser als 750 kW, basierend auf
 80/1269/EEC, ISO 2534 oder gleichwertigen nationalen Normen und
+c. Leistungsdichte grösser als 700 kW/m3 «Boxvolumen»,
 
 A.4 frei
 T: keine
 
-217
-
-946.202.1
-
-Aussenhandel
-
-Listen-Nr.
-(Regime)
-
-Erleichterungen
-
-Güterbezeichnung
-
-c. Leistungsdichte grösser als 700 kW/m3
-«Boxvolumen»,
 Technische Anmerkung:
 Das «Boxvolumen» wird als das Produkt aus drei wie
 folgt gemessenen, aufeinander senkrecht stehenden Abmessungen definiert:
 Länge: die Länge der Kurbelwelle von der Motorstirnseite bis zur Flanschfläche des Schwungrads,
 Breite: die grösste der folgenden Abmessungen:
+
+218
+
+946.202.1
+
+Güterkontrollverordnung
+
+Listen-Nr.
+(Regime)
+
+Güterbezeichnung
+
+Höhe:
+
+Erleichterungen
+
 a. das Aussenmass zwischen den Ventildeckeln,
 b. das Mass zwischen den Aussenkanten der
 Zylinderköpfe oder
 c. der Durchmesser des Schwungradgehäuses,
-Höhe: die grössere der folgenden Abmessungen:
+die grössere der folgenden Abmessungen:
 a. das Mass zwischen der KurbelwellenMittellinie und der Oberkante des Ventildeckels (oder Zylinderkopfes) zuzüglich des
 doppelten Hubs oder
 b. der Durchmesser des Schwungradgehäuses.
@@ -14383,23 +14415,9 @@ b. Technologie, die unverzichtbar ist für die Herstellung
 von Turboladersystemen mit Einstufenkompressoren
 mit allen folgenden Eigenschaften:
 1. Betrieb bei Druckverhältnissen von 4:1 oder höher,
-2. Massendurchsatz im Bereich von 30 bis 130 kg/min
-und
+2. Massendurchsatz im Bereich von 30 bis 130
+kg/min und
 3. Veränderbarkeit des Strömungsquerschnitts innerhalb des Kompressor- oder Turbinenbereichs,
-
-218
-
-Güterkontrollverordnung
-
-Listen-Nr.
-(Regime)
-
-Güterbezeichnung
-
-946.202.1
-
-Erleichterungen
-
 c. Technologie, die unverzichtbar ist für die Herstellung
 von Kraftstoffeinspritzsystemen, die eine besonders
 konstruierte Eignung zur Verwendung verschiedener
@@ -14407,20 +14425,33 @@ Kraftstoffe (z. B. Diesel- oder Düsenkraftstoff) aufweisen, die den Viskosität
 (0,5 cSt bei 310,8 K (37,8 °C)) abdecken, mit allen
 folgenden Eigenschaften:
 1. Einspritzmenge grösser als 230 mm3 pro Einspritzung pro Zylinder und
+
+219
+
+946.202.1
+
+Aussenhandel
+
+Listen-Nr.
+(Regime)
+
+Erleichterungen
+
+Güterbezeichnung
+
 2. Einsatz von besonders konstruierten elektronischen
 Regeleinrichtungen zum automatischen Umschalten
 der Drehzahlreglercharakteristiken in Abhängigkeit
 von den Kraftstoffeigenschaften, um eine gleichbleibende Drehmomentcharakteristik mit Hilfe geeigneter Sensoren zu erzielen,
 
-3. Technologie, die unverzichtbar ist für die Entwicklung oder Herstellung von
-«Hochleistungsdieselmotoren» mit Fest-, Gasphasenoder Flüssigfilmschmierung (auch in Kombination)
-der Zylinderwand für den Betrieb bei Temperaturen
-grösser als 723 K (450 °C), die an der Zylinderwand
-an der oberen Grenze des Wegs des obersten Kolbenringes gemessen werden.
+3. Technologie, die unverzichtbar ist für die Entwicklung oder Herstellung von «Hochleistungsdieselmotoren» mit Fest-, Gasphasen- oder Flüssigfilmschmierung (auch in Kombination) der Zylinderwand für den
+Betrieb bei Temperaturen grösser als 723 K (450 °C),
+die an der Zylinderwand an der oberen Grenze des
+Wegs des obersten Kolbenringes gemessen werden.
 Technische Anmerkung:
 «Hochleistungsdieselmotoren» sind Dieselmotoren mit einem mittleren, spezifischen Effektivdruck grösser/gleich
-1,8 MPa bei einer Drehzahl von 2300 min –1, sofern die
-Nenndrehzahl mindestens 2300 min –1 beträgt.
+1,8 MPa bei einer Drehzahl von 2300 min–1, sofern die
+Nenndrehzahl mindestens 2300 min–1 beträgt.
 
 9E101
 (M)
@@ -14444,17 +14475,17 @@ Technologie entsprechend der Allgemeinen Technologie-Anmerkung für die Verwendu
 A.4 OGB
 T: keine
 
-219
+220
+
+Güterkontrollverordnung
 
 946.202.1
 
-Aussenhandel
-
-Anhang 3 27
+Anhang 329
 
 Liste der besonderen militärischen Güter
 Anmerkung:
-Von den in diesem Anhang aufgeführten Gütern fallen die folgenden unter den Geltungsbereich des Bundesgesetzes vom 13. Dezember 199628 über das Kriegsmaterial:
+Von den in diesem Anhang aufgeführten Gütern fallen die folgenden unter den Geltungsbereich des Bundesgesetzes vom 13. Dezember 199630 über das Kriegsmaterial:
 a. Waffen, Waffensysteme, Munition sowie militärische Sprengmittel;
 b. Ausrüstungsgegenstände, die spezifisch für den Kampfeinsatz oder für die Gefechtsführung konzipiert oder abgeändert worden sind und die in der Regel nicht auch für
 zivile Zwecke verwendbar sind.
@@ -14479,7 +14510,8 @@ Munition für die in ML 1, 2 oder 12 erfassten Waffen
 Bomben, Torpedos, Raketen, Flugkörper
 Feuerleitsysteme
 Fahrzeuge
-Toxische Wirkstoffe, Reizstoffe, zugehörige Ausrüstung, Substanzen, Materialien und Technologie
+Toxische Wirkstoffe, Reizstoffe, zugehörige Ausrüstung, Substanzen,
+Materialien und Technologie
 Spreng- und Treibstoffe für militärische Zwecke
 Kriegsschiffe, Spezialausrüstung für die Marine
 Bemannte und unbemannte Luftfahrzeuge, Bordausrüstung, Fallschirme,
@@ -14511,18 +14543,18 @@ ML 12
 ML 13
 ML 14
 
-27
-28
-
-220
+29
+30
 
 Fassung gemäss Ziff. I der V des EVD vom 31. Aug. 1999, in Kraft seit 1. Jan. 2000
 (AS 1999 3148).
 SR 514.51
 
+221
+
 946.202.1
 
-Güterkontrollverordnung
+Aussenhandel
 
 Listen-Nr.
 
@@ -14579,23 +14611,24 @@ Durch kursive Schrift gekennzeichnete Begriffe: Siehe Begriffsbestimmungen (Anha
 
 ML 1
 
+222
+
 Feuerwaffen und Zubehör wie folgt sowie besonders
 konstruierte Bestandteile hierfür:
 
 A.4 OGB
 T: keine
-221
 
-946.202.1
-
-Aussenhandel
+Güterkontrollverordnung
 
 Listen-Nr.
 (Regime)
 
-Erleichterungen
-
 Güterbezeichnung
+
+946.202.1
+
+Erleichterungen
 
 a. eindeutig erkennbare Jagd- und Sportwaffen, die in derselben Ausführung nicht auch Kampfwaffen sind;
 b. Einzellader und Vorderlader;
@@ -14633,42 +14666,38 @@ Unternummer ML 2b erfasst nicht Signalpistolen.
 c. Waffenzielgeräte, besonders konstruiert für die von Unternummer ML 2a erfassten Waffen.
 ML 3
 
-222
-
 Munition für die von Nummer ML 1, ML 2 oder ML 12
 erfassten Waffen sowie besonders konstruierte Bestandteile hierfür:
 
 A.4 OGB
 T: keine
 
-Güterkontrollverordnung
+223
+
+946.202.1
+
+Aussenhandel
 
 Listen-Nr.
 (Regime)
 
-Güterbezeichnung
-
-946.202.1
-
 Erleichterungen
+
+Güterbezeichnung
 
 Anmerkungen:
 1. Besonders konstruierte Bestandteile schliessen ein:
-a. Metall- oder Kunststoffbestandteile, z. B. Ambosse in Zündhütchen, Geschossmäntel, Patronengurtglieder, Führungsringe und andere Munitionsbestandteile aus Metall;
+a. Metall- oder Kunststoffbestandteile, z. B. Ambosse in
+Zündhütchen, Geschossmäntel, Patronengurtglieder, Führungsringe und andere Munitionsbestandteile aus Metall;
 b. Sicherungseinrichtungen, Zünder, Sensoren und Anzündvorrichtungen;
 c. Stromquellen für die einmalige Abgabe einer hohen Leistung;
 d. abbrennbare Hülsen für Treibladungen;
 e. Submunition einschliesslich Bomblets, Minelets und endphasengelenkter Geschosse.
-2. Nummer ML 3 erfasst nicht Munition ohne Geschoss
-(Manöver-, Signalmunition) und Exerziermunition mit gelochter Pulverkammer.
+2. Nummer ML 3 erfasst nicht Munition ohne Geschoss (Manöver-, Signalmunition) und Exerziermunition mit gelochter Pulverkammer.
 
 ML 4
 
 Bomben, Torpedos, Raketen, Flugkörper sowie zugehörige Ausrüstung und Zubehör wie folgt, besonders konstruiert für militärische Zwecke, und besonders konstruierte Bestandteile hierfür:
-
-A.4 OGB
-T: keine
-
 a. Bomben, Torpedos, Granaten, Rauch- und Nebelbüchsen, Raketen, Minen, Flugkörper, Wasserbomben,
 Sprengkörper-Ladungen, -Vorrichtungen und Zubehör,
 militärische Pyrotechnika, Leuchtpatronen und Darstellungsmunition (d. h. Ausrüstung, welche die Eigenschaften einer der von Unternummer ML 4a erfassten
@@ -14689,11 +14718,14 @@ Unternummer ML 4b schliesst ein:
 2. schwimmfähige elektrisch leitende Kabel zum Räumen
 magnetischer Minen.
 
-223
+224
+
+A.4 OGB
+T: keine
+
+Güterkontrollverordnung
 
 946.202.1
-
-Aussenhandel
 
 Listen-Nr.
 (Regime)
@@ -14753,18 +14785,18 @@ e. Mehrfarben-Tarnlackierung des Fahrzeuges.
 3. Nummer ML 6 erfasst keine zivilen Sonderschutzlimousinen
 und Werttransporter mit Schutzpanzerung.
 
-224
+225
 
-Güterkontrollverordnung
+946.202.1
+
+Aussenhandel
 
 Listen-Nr.
 (Regime)
 
-Güterbezeichnung
-
-946.202.1
-
 Erleichterungen
+
+Güterbezeichnung
 
 4. Nummer ML 6 erfasst nicht die folgenden militärischen Bestandteile:
 a. Beleuchtungseinrichtungen einschliesslich Tarnbeleuchtung,
@@ -14776,10 +14808,6 @@ e. Dachluken, rund, mit schwenk- oder klappbarem Deckel.
 ML 7
 
 Chemische oder biologische Agenzien, Reizstoffe, radioaktive Stoffe, zugehörige Ausrüstung, Bestandteile, Materialien und Technologie wie folgt:
-
-A.4 OGB
-T: keine
-
 Anmerkung:
 Die CAS-Nummern sind nur beispielhaft. Sie umfassen nicht alle
 Chemikalien und Mischungen, die von Nummer ML 7 erfasst
@@ -14790,7 +14818,7 @@ Kriegsgebrauch (zur Aussergefechtsetzung von Menschen oder Tieren, zur Funktions
 Geräten oder zur Vernichtung von Ernten oder der Umwelt) und chemische Kampfstoffe;
 Anmerkung:
 Die Ausfuhr der Güter unter ML 7a für den Kriegsgebrauch ist
-gemäss Art. 7 des Bundesgesetzes vom 13. Dezember 199629
+gemäss Art. 7 des Bundesgesetzes vom 13. Dezember 199631
 über das Kriegsmaterial verboten.
 
 b. Komponenten für Binärkampfstoffe und Schlüsselvorprodukte wie folgt:
@@ -14807,22 +14835,25 @@ c. Tränengase und andere Reizstoffe zur Bekämpfung von Unruhen einschliesslich
 1. CA: Brombenzylcyanid (CAS-Nr. 5798-79-8);
 2. CS: o-Chlorbenzylidenmalonsäuredinitril
 (CAS-Nr. 2698-41-1);
-29
+31
+
+226
 
 SR 514.51
 
-225
+A.4 OGB
+T: keine
 
-946.202.1
-
-Aussenhandel
+Güterkontrollverordnung
 
 Listen-Nr.
 (Regime)
 
-Erleichterungen
-
 Güterbezeichnung
+
+946.202.1
+
+Erleichterungen
 
 3. CN: ω-Chloracetophenon (CAS-Nr. 532-27-4);
 4. CR: Dibenz(b,f)-1,4-oxazepin
@@ -14833,7 +14864,7 @@ Stoffe oder Agenzien und besonders konstruierte Bestandteile hierfür;
 Anmerkung:
 Die Ausfuhr der Güter unter ML 7d für den Kriegsgebrauch ist
 gemäss Artikel 7 des Bundesgesetzes vom 13. Dezember
-199630 über das Kriegsmaterial verboten.
+199632 über das Kriegsmaterial verboten.
 
 e. Ausrüstung, besonders konstruiert zur Abwehr der von
 Unternummer ML 7a erfassten Materialien und besonders konstruierte Bestandteile hierfür;
@@ -14864,22 +14895,22 @@ ML 7a erfassten chemischen Kampfstoffe, die durch
 gezielte Laborauslese oder genetische Manipulation
 biologischer Systeme erzeugt werden;
 
-30
-
-226
+32
 
 SR 514.51
 
-Güterkontrollverordnung
+227
+
+946.202.1
+
+Aussenhandel
 
 Listen-Nr.
 (Regime)
 
-Güterbezeichnung
-
-946.202.1
-
 Erleichterungen
+
+Güterbezeichnung
 
 2. biologische Systeme wie folgt: Expressions-Vektoren,
 Viren oder Zellkulturen, die eine spezifische genetische Information zur Herstellung der von Unternummer ML 7h1 erfassten Biokatalysatoren enthalten;
@@ -14926,18 +14957,18 @@ Bis-1,4-(2-chlorethylthio)-n-butan
 Bis-1,5-(2-chlorethylthio)-n-pentan
 (CAS-Nr. 142868-94-8);
 
-227
+228
 
-946.202.1
-
-Aussenhandel
+Güterkontrollverordnung
 
 Listen-Nr.
 (Regime)
 
-Erleichterungen
-
 Güterbezeichnung
+
+946.202.1
+
+Erleichterungen
 
 Bis-(2-chlorethylthiomethyl)-ether
 CAS-Nr. 63918-90-1);
@@ -14989,18 +15020,18 @@ besonders konstruiert oder modifiziert für militärische Zwecke
 (d. h. die Ausrüstung erfüllt Mil-Standard).
 7. Siehe auch Anhang 2, Nummer 1A004
 
-228
+229
 
-Güterkontrollverordnung
+946.202.1
+
+Aussenhandel
 
 Listen-Nr.
 (Regime)
 
-Güterbezeichnung
-
-946.202.1
-
 Erleichterungen
+
+Güterbezeichnung
 
 8. Ausgangsstoffe für die Herstellung toxischer Wirkstoffe: Siehe
 Anhang 2, Nummer 1C350.
@@ -15012,10 +15043,6 @@ dem Begriff «für den Kriegsgebrauch» entsprechen.
 ML 8
 
 Militärische Explosivstoffe und Brennstoffe, einschliesslich Treibstoffe, und zugehörige Stoffe wie folgt:
-
-A.4 OGB
-T : keine
-
 a. Stoffe wie folgt und Mischungen daraus:
 1. kugelförmiges Aluminiumpulver
 (CAS-Nr. 7429-90-5) mit einer Partikelgrösse kleiner/gleich 60 µm, hergestellt aus Material mit einem
@@ -15026,8 +15053,9 @@ der folgenden Materialien besteht:
 a. Metalle und Mischungen daraus:
 
 1. Beryllium (CAS-Nr. 7440-41-7) mit einer Partikelgrösse kleiner als 60 µm;
-2. Eisenpulver (CAS-Nr. 7439-89-6) mit einer Partikelgrösse kleiner/gleich 3 µm, hergestellt durch
-Reduktion von Eisenoxid mit Wasserstoff;
+2. Eisenpulver (CAS-Nr. 7439-89-6) mit einer
+Partikelgrösse kleiner/gleich 3 µm, hergestellt
+durch Reduktion von Eisenoxid mit Wasserstoff;
 b. Mischungen, die einen der folgenden Stoffe enthalten:
 1. Zirkonium (CAS-Nr. 7440-67-7), Magnesium
 (CAS-Nr. 7439-95-4) und Legierungen dieser
@@ -15046,18 +15074,21 @@ sonstige Halogene, Sauerstoff, Stickstoff;
 8. Hexanitrostilben (HNS)
 (CAS-Nr. 20062-22-0);
 
-229
+230
 
-946.202.1
+A.4 OGB
+T : keine
 
-Aussenhandel
+Güterkontrollverordnung
 
 Listen-Nr.
 (Regime)
 
-Erleichterungen
-
 Güterbezeichnung
+
+946.202.1
+
+Erleichterungen
 
 9. Diaminotrinitrobenzol (DATB)
 (CAS-Nr. 1630-08-6);
@@ -15074,16 +15105,15 @@ Güterbezeichnung
 16. Picrylaminodinitropyridin (PYX)
 (CAS-Nr. 38082-89-2),
 17. 3-Nitro-1,2,4,-triazol-5-on (NTO oder ONTA) (CASNr. 932-64-9);
-18. Hydrazin (CAS-Nr. 302-01-2) mit einer Mindestkonzentration von 70 %, Hydrazinnitrat (CAS-Nr. 3783627-4), Hydrazinperchlorat (CAS-Nr. 27978-54-7), unsymmetrisches Dimethylhydrazin (CAS-Nr. 57-14-7),
-Monomethylhydrazin (CAS-Nr. 60-34-4) und symmetrisches Dimethylhydrazin (CAS-Nr. 540-73-8);
+18. Hydrazin (CAS-Nr. 302-01-2) mit einer Mindestkonzentration von 70 %, Hydrazinnitrat (CAS-Nr. 3783627-4), Hydrazinperchlorat (CAS-Nr. 27978-54-7),
+unsymmetrisches Dimethylhydrazin (CAS-Nr. 57-147), Monomethylhydrazin (CAS-Nr. 60-34-4) und
+symmetrisches Dimethylhydrazin (CAS-Nr. 540-738);
 19. Ammoniumperchlorat (CAS-Nr. 7790-98-9);
 20. Cyclotrimethylenetrinitramin (RDX) (CAS 121–82–
-4); Cyclonit; T4; Hexahydro-1,3,5-trinitro-1,3,5triazin; 1,3,5-trinitro-1,3,5-triaza-cyclohexan
-(Hexogen);
+4); Cyclonit; T4; Hexahydro-1,3,5-trinitro-1,3,5triazin; 1,3,5-trinitro-1,3,5-triaza-cyclohexan (Hexogen);
 21. Hydroxylammoniumnitrat (HAN) (CAS-Nr. 1346508-2), Hydroxylammoniumperchlorat (HAP)
 (CAS-Nr. 15588-62-2);
-22. 2-(5-Cyanotetrazolato) pentaaminkobalt(III)perchlorat
-(CP) (CAS-Nr. 70247-32-4);
+22. 2-(5-Cyanotetrazolato) pentaaminkobalt(III)perchlorat (CP) (CAS-Nr. 70247-32-4);
 23. Cis-bis (5-nitrotetrazolato) tetraaminkobalt(III)perchlorat (BNCP);
 24. 7-Amino-4,6-dinitrobenzofurazan-1-oxid (ADNBF)
 (CAS-Nr. 97096-78-1), Amino-dinitrobenzo-furoxan;
@@ -15093,22 +15123,20 @@ Monomethylhydrazin (CAS-Nr. 60-34-4) und symmetrisches Dimethylhydrazin (CAS-Nr.
 26. 2,4,6-Trinitro-2,4,6-triaza-cyclo-hexanon (K-6 oder
 Keto-RDX) (CAS-Nr. 115029-35-1);
 
-230
+231
 
-Güterkontrollverordnung
+946.202.1
+
+Aussenhandel
 
 Listen-Nr.
 (Regime)
 
-Güterbezeichnung
-
-946.202.1
-
 Erleichterungen
 
-27. 2,4,6,8-Tetranitro-2,4,6,8-tetraaza-bicyclo-3,3,0octanon-3 (CAS-Nr. 130256-72-3)
-(Tetranitrosemigly-couril, K55 oder keto-bicyclisches
-HMX);
+Güterbezeichnung
+
+27. 2,4,6,8-Tetranitro-2,4,6,8-tetraaza-bicyclo-3,3,0octanon-3 (CAS-Nr. 130256-72-3) (Tetranitrosemigly-couril, K55 oder keto-bicyclisches HMX);
 28. 1,1,3-Trinitroazetidin (TNAZ)
 (CAS-Nr. 97645-24-4);
 29. 1,4,5,8-Tetranitro-1,4,5,8-tetraazadecalin (TNAD)
@@ -15135,33 +15163,29 @@ mehr als 270 s bei aluminiumhaltigen Mischungen;
 mehr als 230 s bei halogenfreien, 250 s bei metallfreien und 266 s bei metallhaltigen Mischungen;
 5. andere in Nummer ML 8 nicht aufgeführte Schiesspulver mit einer Kraftkonstante grösser als
 1200 kJ/kg;
-6. andere in Nummer ML 8 nicht aufgeführte Explosivstoffe, Treibstoffe oder pyrotechnische Stoffe, die eine
-stabile gleichförmige Abbrandgeschwindigkeit von
+6. andere in Nummer ML 8 nicht aufgeführte Explosivstoffe, Treibstoffe oder pyrotechnische Stoffe, die eine stabile gleichförmige Abbrandgeschwindigkeit von
 mehr als 38 mm/s bei 6,89 MPa (68,9 bar) und 21 °C
 (294 K) aufweisen; oder
+7. elastomermodifizierte gegossene zweibasige Treibmittel (EMCDB), die bei –40 °C (233 K) eine Dehnungsfähigkeit von mehr als 5 % bei grösster Beanspruchung aufweisen;
+232
 
-231
-
-946.202.1
-
-Aussenhandel
+Güterkontrollverordnung
 
 Listen-Nr.
 (Regime)
 
-Erleichterungen
-
 Güterbezeichnung
 
-7. elastomermodifizierte gegossene zweibasige Treibmittel (EMCDB), die bei –40 °C (233 K) eine Dehnungsfähigkeit von mehr als 5 % bei grösster Beanspruchung aufweisen;
+946.202.1
+
+Erleichterungen
+
 c. militärische Pyrotechnika;
 d. andere Stoffe wie folgt:
 1. Luftfahrzeug-Treibstoffe, besonders konstruiert für
 militärische Zwecke;
 2. militärische Materialien, die für die Verwendung in
-Flammenwerfern oder Brandbomben besonders entwickelte Verdicker für Kohlenwasserstoff-Brennstoffe
-enthalten, wie Metallstearate oder Palmitate (Oktal)
-(CAS-Nr. 637-12-7) und M1,M2,M3-Verdicker;
+Flammenwerfern oder Brandbomben besonders entwickelte Verdicker für KohlenwasserstoffBrennstoffe enthalten, wie Metallstearate oder Palmitate (Oktal) (CAS-Nr. 637-12-7) und M1,M2,M3Verdicker;
 3. flüssige Oxidationsmittel, die aus inhibierter rauchender Salpetersäure (IRFNA) oder Sauerstoffdifluorid
 bestehen oder diese Stoffe enthalten;
 e. Additive und Vorprodukte wie folgt:
@@ -15188,33 +15212,33 @@ N-Butylferrocen (CAS-Nr. 319904-29-7), Butacen
 (CAS-Nr. 125856-62-4) und andere verwandte polymere
 Ferrocenderivate;
 12. Dinitroazetidin-t-butylsalz;
+13. energetisch wirksame Monomere, energetisch wirksame
+Plastifiziermittel und energetisch wirksame Polymere,
+die Nitro-, Azido-, Nitrat-, Nitraza- oder Difluoraminogruppen enthalten;
+14. FPF-1: Poly-2,2,3,3,4,4-Hexafluoropentan-1,5-diolformal;
 
-232
+233
 
-Güterkontrollverordnung
+946.202.1
+
+Aussenhandel
 
 Listen-Nr.
 (Regime)
 
-Güterbezeichnung
-
-946.202.1
-
 Erleichterungen
 
-13. energetisch wirksame Monomere, energetisch wirksame
-Plastifiziermittel und energetisch wirksame Polymere, die
-Nitro-, Azido-, Nitrat-, Nitraza- oder Difluoraminogruppen enthalten;
-14. FPF-1: Poly-2,2,3,3,4,4-Hexafluoropentan-1,5-diolformal;
+Güterbezeichnung
+
 15. FPF-3: Poly-2,4,4,5,5,6,6-heptafluoro-2-trifluoromethyl3-oxaheptan-1,7-diol-formal;
-16. Glycidylazidpolymer (GAP) (CAS-Nr. 143178-24-9) und
-dessen Derivate;
+16. Glycidylazidpolymer (GAP) (CAS-Nr. 143178-24-9)
+und dessen Derivate;
 17. Hexabenzylhexaazaisowurtzitan (HBIW)
 (CAS-Nr. 124782-15-6);
 18. hydroxylterminiertes Polybutadien (HTPB) mit einer
 Hydroxylfunktionalität grösser/gleich 2,2 und kleiner/gleich 2,4, einem Hydroxylwert kleiner als
 0,77 meq/g und einer Viskosität bei 30 °C (303 K) kleiner als 47 Poise (CAS-Nr. 69102-90-5);
-19. superfeines Eisenoxid (Fe2O3 Hämatit) mit einer spezifischen Oberfläche grösser als 250 m 2/g und einer durchschnittlichen Partikelgrösse kleiner/gleich 0,003 µm
+19. superfeines Eisenoxid (Fe2O3 Hämatit) mit einer spezifischen Oberfläche grösser als 250 m2/g und einer durchschnittlichen Partikelgrösse kleiner/gleich 0,003 µm
 (CAS-Nr. 1309-37-1);
 
 20. Blei-Beta-Resorcylat (CAS-Nr. 20936-32-7);
@@ -15236,27 +15260,27 @@ b. [(2-Propenolat-1)methyl-N-propenolatomethyl]
 butanolat-1-tris(dioctyl)-pyrophosphat (KR3538);
 c. [(2-Propenolat-1)methyl-N-propenolatomethyl] butanolat-1-tris(dioctyl)phosphat;
 27. Polycyanodifluoraminoethylenoxid (PCDE);
+28. polyfunktionelle Aziridinamide mit Isophthal-, Trimesin-,
+Butylenimintrimesamidisocyanur-(BITA) oder Trimethyladipin-Grundstrukturen und 2-Methyl- oder
+2-Ethylsubstituenten am Aziridinring;
+29. Polyglycidylnitrat oder Poly(Nitratomethyloxiran), (Poly-GLYN, PGN) (CAS-Nr. 27814-48-8);
+30. Polynitroorthocarbonate;
+31. Propylenimid, 2-Methylaziridin (CAS-Nr. 75-55-8);
+32. Tetraacetyldibenzylhexaazaisowurtzitan (TAIW);
 
-233
+234
 
-946.202.1
-
-Aussenhandel
+Güterkontrollverordnung
 
 Listen-Nr.
 (Regime)
 
-Erleichterungen
-
 Güterbezeichnung
 
-28. polyfunktionelle Aziridinamide mit Isophthal-, Trimesin-,
-Butylenimintrimesamidisocyanur-(BITA) oder Trimethyladipin-Grundstrukturen und 2-Methyl- oder
-2-Ethylsubstituenten am Aziridinring;
-29. Polyglycidylnitrat oder Poly(Nitratomethyloxiran), (PolyGLYN, PGN) (CAS-Nr. 27814-48-8);
-30. Polynitroorthocarbonate;
-31. Propylenimid, 2-Methylaziridin (CAS-Nr. 75-55-8);
-32. Tetraacetyldibenzylhexaazaisowurtzitan (TAIW);
+946.202.1
+
+Erleichterungen
+
 33. Tetraethylenpentaaminacrylnitril (TEPAN) (CASNr. 68412-45-3), cyanethyliertes Polyamin und seine Salze;
 34. Tetraethylenpentaaminacrylnitrilglycidol (TEPANOL)
 (CAS-Nr. 68412-46-4), cyanethylierte PolyaminAddukte mit Glycidol und seinen Salzen;
@@ -15281,27 +15305,12 @@ Zirkonium oder Beryllium eingekapselt sind. Siehe auch Anhang 2, Nummer 1C011.
 2. Nummer ML 8 erfasst nicht Bor und Borcarbid, das mit Bor-10
 angereichert ist (Bor-10-Gehalt grösser als 20 Gewichtsprozent
 des Gesamt-Borgehalts).
-3. Luftfahrzeug-Treibstoffe, die von Unternummer ML 8d1 erfasst
-werden, sind Fertigprodukte und nicht deren Einzelkomponenten.
+3. Luftfahrzeug-Treibstoffe, die von Unternummer ML 8d1 erfasst werden, sind Fertigprodukte und nicht deren Einzelkomponenten.
 4. Nummer ML 8 erfasst nicht Perforatoren, besonders konstruiert
 für die Erdölexploration.
 5. Nummer ML 8 erfasst die nachstehend aufgeführten Stoffe nur
 dann, wenn sie als Verbindungen oder Mischungen mit militärischen Explosivstoffen oder Metallpulvern vorliegen, d. h., sie
 werden nicht erfasst, wenn sie in reiner Form oder als Mischungen untereinander vorliegen:
-
-234
-
-Güterkontrollverordnung
-
-Listen-Nr.
-(Regime)
-
-Güterbezeichnung
-
-946.202.1
-
-Erleichterungen
-
 a. Ammoniumpikrat;
 b. Schwarzpulver;
 c. Hexanitrodiphenylamin;
@@ -15312,6 +15321,20 @@ g. Tetranitronaphthalin;
 h. Trinitroanisol;
 i. Trinitronaphthalin;
 j. Trinitroxylol;
+
+235
+
+946.202.1
+
+Aussenhandel
+
+Listen-Nr.
+(Regime)
+
+Erleichterungen
+
+Güterbezeichnung
+
 k. rauchende Salpetersäure, nicht inhibiert und nicht angereichert;
 l. Acetylen;
 m. Propan;
@@ -15348,23 +15371,6 @@ ML 9
 
 Kriegsschiffe, Marine-Spezialausrüstung und Zubehör
 wie folgt sowie Bestandteile hierfür, besonders konstruiert für militärische Zwecke:
-
-A.4 OGB
-T: keine
-
-235
-
-946.202.1
-
-Aussenhandel
-
-Listen-Nr.
-(Regime)
-
-Erleichterungen
-
-Güterbezeichnung
-
 a. Kampfschiffe oder Schiffe, besonders konstruiert oder
 besonders geändert für Angriffs- oder Verteidigungshandlungen (über oder unter Wasser), auch wenn für
 nichtmilitärische Zwecke umgebaut, und ungeachtet
@@ -15373,6 +15379,23 @@ Schiffskörpern für solche Schiffe;
 b. Motoren wie folgt:
 1. Dieselmotoren, besonders konstruiert für U-Boote,
 mit allen folgenden Eigenschaften:
+
+236
+
+A.4 OGB
+T: keine
+
+Güterkontrollverordnung
+
+Listen-Nr.
+(Regime)
+
+Güterbezeichnung
+
+946.202.1
+
+Erleichterungen
+
 a. Leistung grösser/gleich 1,12 MW und
 b. Drehzahl grösser/gleich 700 U/min;
 2. Elektromotoren, besonders konstruiert für U-Boote,
@@ -15397,19 +15420,6 @@ aussen und die geforderten Merkmale in Meerestiefen von
 mehr als 100 m beibehalten, sowie faseroptische Steckverbinder und optische Schiffskörperdurchführungen, besonders konstruiert für den Durchgang von Laserstrahlen, unabhängig von der Wassertiefe.
 2. Die Unternummer ML 9f umfasst nicht übliche Schiffskörperdurchführungen für Antriebswellen und Ruderschäfte.
 
-236
-
-Güterkontrollverordnung
-
-Listen-Nr.
-(Regime)
-
-Güterbezeichnung
-
-946.202.1
-
-Erleichterungen
-
 g. geräuscharme Lager, besonders konstruiert für militärische Zwecke, mit aerodynamischer/aerostatischer
 Schmierung oder magnetischer Aufhängung, aktiv kontrollierter Signatur- oder Schwingungsunterdrückung,
 und Ausrüstung, die solche Lager enthält.
@@ -15422,6 +15432,20 @@ A.4 OGB
 T: keine
 
 a. Kampfflugzeuge und -hubschrauber und besonders konstruierte Bestandteile hierfür;
+
+237
+
+946.202.1
+
+Aussenhandel
+
+Listen-Nr.
+(Regime)
+
+Erleichterungen
+
+Güterbezeichnung
+
 b. andere Luftfahrzeuge, besonders konstruiert oder geändert für militärische Zwecke, einschliesslich militärischer Aufklärung, militärischen Angriffs, militärischer
 Ausbildung, Beförderung und Luftlandung von Truppen
 oder militärischer Ausrüstung, logistische Unterstützung
@@ -15440,20 +15464,6 @@ e. Bordausrüstung einschliesslich der Einrichtungen für
 Luftbetankung, besonders konstruiert für die Verwendung in den von Unternummer ML 10a oder ML 10b
 erfassten Luftfahrzeugen oder in den von Unternummer
 ML 10c erfassten Triebwerken, und besonders konstruierte Bestandteile hierfür;
-
-237
-
-946.202.1
-
-Aussenhandel
-
-Listen-Nr.
-(Regime)
-
-Erleichterungen
-
-Güterbezeichnung
-
 f. Tankwagen und Ausrüstung zum Druckbetanken, besonders konstruierte Ausrüstung zur Erleichterung von
 Operationen in begrenzten Abschnitten und Bodengeräten, besonders entwickelt für die von Unternummer
 ML 10a oder ML 10b erfassten Luftfahrzeuge oder für
@@ -15462,9 +15472,24 @@ g. nach dem Überdruckprinzip arbeitende Atemgeräte und
 Überdruckanzüge für einzelne Körperteile zur Verwendung in Luftfahrzeugen, Anti-g-Anzüge, militärische
 Sturzhelme und Schutzmasken, Geräte zum Umwandeln
 von flüssigem in gasförmigen Sauerstoff für Luftfahrzeuge oder Flugkörper, katapult- und patronenbetätigte
-Einrichtungen zum Notausstieg der Besatzung aus Luftfahrzeugen;
+Einrichtungen zum Notausstieg der Besatzung aus
+Luftfahrzeugen;
 h. Fallschirme für Kampftruppen oder zum Absetzen von
 Lasten oder Bremsschirme für Luftfahrzeuge wie folgt:
+
+238
+
+Güterkontrollverordnung
+
+Listen-Nr.
+(Regime)
+
+Güterbezeichnung
+
+946.202.1
+
+Erleichterungen
+
 1. Fallschirme für
 a. Punktziel-Absprung von Einzelkämpfern;
 b. Absprung von Fallschirmjägern;
@@ -15484,33 +15509,15 @@ a. nicht für eine militärische Verwendung konfiguriert sind
 (mit höchstens zwei Aufhängevorrichtungen) und die nicht
 mit technischen Ausrüstungen oder Zusatzeinrichtungen
 versehen sind, die für militärische Zwecke besonders konstruiert oder geändert sind; und
-
-238
-
-Güterkontrollverordnung
-
-Listen-Nr.
-(Regime)
-
-Güterbezeichnung
-
-946.202.1
-
-Erleichterungen
-
 b. von einer Zivilluftfahrtbehörde eines Teilnehmerstaates für
 die zivile Verwendung zugelassen sind.
 2. Unternummer ML 10c erfasst nicht:
-a. Triebwerke, konstruiert oder geändert für militärische Zwecke,
-die von einer Zivilluftfahrtbehörde eines Teilnehmerstaates
-für die Verwendung in zivilen Luftfahrzeugen zugelassen
-sind, sowie deren besonders konstruierte Bestandteile,
+a. Triebwerke, konstruiert oder geändert für militärische Zwekke, die von einer Zivilluftfahrtbehörde eines Teilnehmerstaates für die Verwendung in zivilen Luftfahrzeugen zugelassen sind, sowie deren besonders konstruierte Bestandteile,
 b. Kolbentriebwerke oder deren besonders konstruierte Bestandteile.
 3. Die Erfassung in Unternummern ML 10b und ML 10c von besonders konstruierten Bestandteilen und zugehöriger Ausrüstung für nichtmilitärische Luftfahrzeuge oder Triebwerke, die
 für militärische Zwecke geändert sind, erstreckt sich nur auf
 solche militärischen Bestandteile und zugehörige militärische
-Ausrüstung, die für die Änderung für militärische Zwecke nötig
-sind.
+Ausrüstung, die für die Änderung für militärische Zwecke nötig sind.
 
 ML 11 Elektronische Ausrüstung, soweit nicht anderweitig von
 Anhang 3 erfasst, besonders konstruiert für militärische
@@ -15518,6 +15525,19 @@ Zwecke, und besonders konstruierte Bestandteile hierfür.
 
 A.4 OGB
 T: keine
+
+239
+
+946.202.1
+
+Aussenhandel
+
+Listen-Nr.
+(Regime)
+
+Erleichterungen
+
+Güterbezeichnung
 
 Anmerkung:
 Nummer ML 11 schliesst folgende Ausrüstung ein:
@@ -15543,23 +15563,6 @@ f. Identifizierungs-, Authentisierungs- und Kennungsladegeräte
 
 ML 12 Waffensysteme mit hoher kinetischer Energie (high velocity kinetic energy weapon systems) und zugehörige
 Ausrüstung wie folgt sowie besonders konstruierte Bestandteile hierfür:
-
-A.4 OGB
-T: keine
-
-239
-
-946.202.1
-
-Aussenhandel
-
-Listen-Nr.
-(Regime)
-
-Erleichterungen
-
-Güterbezeichnung
-
 a. Waffensysteme mit hoher kinetischer Energie (kinetic
 energy weapon systems), besonders konstruiert für die
 Vernichtung oder Abwehr (Unterbrechung des Einsatzes) eines gegnerischen Objekts;
@@ -15569,6 +15572,23 @@ Anmerkungen:
 1. Nummer ML 12 schliesst folgende Ausrüstung ein, sofern sie
 besonders konstruiert ist für Waffensysteme mit hoher kinetischer Energie:
 a. Startantriebssysteme, die Massen grösser als 0,1 g auf Geschwindigkeiten über 1,6 km/s in den Betriebsarten Einzelfeuer oder Schnellfeuer beschleunigen können;
+
+240
+
+A.4 OGB
+T: keine
+
+Güterkontrollverordnung
+
+Listen-Nr.
+(Regime)
+
+Güterbezeichnung
+
+946.202.1
+
+Erleichterungen
+
 b. Ausrüstung für die Erzeugung von Primärenergie, Elektroschutz (electric armour), Energiespeicherung, Kontrolle des
 Wärmehaushalts und Klimatisierung, Schaltvorrichtungen
 und Ausrüstung für die Handhabung von Treibstoffen, elektrische Schnittstellen zwischen Stromversorgung, Geschütz
@@ -15587,27 +15607,14 @@ chemischem Antrieb arbeiten, und Munition hierfür: Siehe
 Nummern ML 1, ML 2, ML 3 und ML 4.
 
 ML 13 Spezialpanzer- oder Schutzausrüstung und Konstruktionen sowie Bestandteile wie folgt:
-a. Panzerplatten wie folgt:
-1. hergestellt, um einen militärischen Standard oder eine
-militärische Spezifikation zu erfüllen; oder
-2. geeignet für militärische Zwecke;
-
-240
 
 A.4 OGB
 T: keine
 
-Güterkontrollverordnung
-
-Listen-Nr.
-(Regime)
-
-Güterbezeichnung
-
-946.202.1
-
-Erleichterungen
-
+a. Panzerplatten wie folgt:
+1. hergestellt, um einen militärischen Standard oder eine
+militärische Spezifikation zu erfüllen; oder
+2. geeignet für militärische Zwecke;
 b. Konstruktionen aus metallischen und nichtmetallischen
 Werkstoffen oder Kombinationen hieraus, besonders
 konstruiert, um militärische Systeme beschussfest zu
@@ -15618,10 +15625,25 @@ gemäss militärischen Standards bzw. Spezifikationen
 oder hierzu gleichwertigen Leistungsanforderungen hergestellt sind, und besonders konstruierte Bestandteile
 hierfür.
 Anmerkungen:
-1. Unternummer ML 13b schliesst Werkstoffe ein, besonders konstruiert zur Bildung einer explosionsreaktiven Panzerung oder
-zum Bau militärischer Unterstände (shelters);
+1. Unternummer ML 13b schliesst Werkstoffe ein, besonders
+konstruiert zur Bildung einer explosionsreaktiven Panzerung
+oder zum Bau militärischer Unterstände (shelters);
 2. Unternummer ML 13c erfasst nicht herkömmliche Stahlhelme,
 die weder mit Zusatzgeräten ausgerüstet noch für die Ausrüstung mit Zusatzgeräten geändert oder konstruiert sind;
+
+241
+
+946.202.1
+
+Aussenhandel
+
+Listen-Nr.
+(Regime)
+
+Erleichterungen
+
+Güterbezeichnung
+
 3. Unternummer ML 13d erfasst nicht einzelne Körperschutzwesten und Zubehör hierfür, wenn diese von ihren Benutzern
 zu deren eigenem persönlichen Schutz mitgeführt werden.
 Ergänzende Anmerkung:
@@ -15652,20 +15674,6 @@ Drohnen;
 Waffen-Übungsgeräte;
 Geräte für Übungen mit unbemannten Luftfahrzeugen;
 bewegliche Übungsgeräte.
-
-241
-
-946.202.1
-
-Aussenhandel
-
-Listen-Nr.
-(Regime)
-
-Erleichterungen
-
-Güterbezeichnung
-
 Anmerkung:
 Nummer ML 14 schliesst Systeme zur Bilderzeugung (image generating) oder zum Dialog mit der Umgebung für Simulatoren ein,
 sofern sie für militärische Zwecke besonders konstruiert oder besonders geändert sind.
@@ -15677,6 +15685,23 @@ b. Kameras, fotografische Ausrüstung und Filmverarbeitungsausrüstung;
 c. Bildverstärkerausrüstung;
 d. Infrarot- oder Wärmebild-Ausrüstung;
 e. Kartenbildradar-Sensorausrüstung;
+
+242
+
+A.4 OGB
+T: keine
+
+Güterkontrollverordnung
+
+Listen-Nr.
+(Regime)
+
+Güterbezeichnung
+
+946.202.1
+
+Erleichterungen
+
 f. Ausrüstung für Gegenmassnahmen (ECM) und zum
 Schutz vor Gegenmassnahmen (ECCM) für die von den
 Unternummern ML 15a bis ML 15e erfasste Ausrüstung.
@@ -15698,28 +15723,12 @@ einer Hochgeschwindigkeitskamera sind,
 i. faseroptische Bildinverter;
 j. Verbindungshalbleiter-Fotokathoden.
 2. Nummer ML 15 erfasst nicht Bildverstärkerröhren der ersten
-Generation oder Ausrüstung, besonders konstruiert für den Einsatz von Bildverstärkerröhren der ersten Generation.
+Generation oder Ausrüstung, besonders konstruiert für den
+Einsatz von Bildverstärkerröhren der ersten Generation.
 Ergänzende Anmerkung:
 Zur Erfassung von Waffenzielgeräten mit Bildverstärkerröhren
-der ersten Generation: Siehe Unternummern ML 1d, ML 2c und
-ML 5a.
-
-242
-
-A.4 OGB
-T: keine
-
-Güterkontrollverordnung
-
-Listen-Nr.
-(Regime)
-
-Güterbezeichnung
-
-946.202.1
-
-Erleichterungen
-
+der ersten Generation: Siehe Unternummern ML 1d, ML 2c
+und ML 5a.
 Ergänzende Anmerkung:
 Siehe auch Anhang 2, Unternummern 6A002a2 und 6A002b.
 
@@ -15741,6 +15750,20 @@ T: keine
 
 a. unabhängige Tauch- und Unterwasserschwimmgeräte
 wie folgt:
+
+243
+
+946.202.1
+
+Aussenhandel
+
+Listen-Nr.
+(Regime)
+
+Erleichterungen
+
+Güterbezeichnung
+
 1. Atemgeräte mit geschlossener und halbgeschlossener
 Atemlufterneuerung, besonders konstruiert für militärische Zwecke (z. B. besondere amagnetische Konstruktion);
 2. besonders konstruierte Bestandteile zur Umrüstung
@@ -15760,19 +15783,6 @@ von Hydraulikflüssigkeiten mit einem Flammpunkt
 über 839 K (566 °C) oder
 3. besonders konstruiert oder ausgelegt für einen Einsatz
 in einer EMP-Umgebung (EMP = elektromagnetischer Puls);
-243
-
-946.202.1
-
-Aussenhandel
-
-Listen-Nr.
-(Regime)
-
-Erleichterungen
-
-Güterbezeichnung
-
 f. Bibliotheken (parametrische technische Datenbanken),
 besonders entwickelt für militärische Zwecke in Verbindung mit Ausrüstung, die von Anhang 3 erfasst wird;
 g. Nukleare Energieerzeugungs- oder Antriebsausrüstung,
@@ -15782,6 +15792,20 @@ Zwecke konstruierte oder geänderte Bestandteile;
 h. Ausrüstung und Material, beschichtet oder behandelt für
 die Unterdrückung von Signaturen, besonders konstruiert für militärische Zwecke, soweit nicht anderweitig
 von Anhang 3 erfasst;
+
+244
+
+Güterkontrollverordnung
+
+Listen-Nr.
+(Regime)
+
+Güterbezeichnung
+
+946.202.1
+
+Erleichterungen
+
 Anmerkung:
 Unternummer ML 17h erfasst nicht einzelne Erzeugnisse aus
 vorgenanntem Material einschliesslich Bekleidung, wenn diese
@@ -15810,25 +15834,12 @@ militärischer Natur, deren Ausnutzung die Leistungsfähigkeit militärischer Au
 
 ML 18 Ausrüstung und Technologie für die Herstellung der in
 Anhang 3 genannten Waren wie folgt:
-a. besonders konstruierte oder besonders geänderte Ausrüstung für die Herstellung der von Anhang 3 erfassten
-Waren und besonders konstruierte Bestandteile hierfür;
-
-244
 
 A.4 OGB
 T: keine
 
-Güterkontrollverordnung
-
-Listen-Nr.
-(Regime)
-
-Güterbezeichnung
-
-946.202.1
-
-Erleichterungen
-
+a. besonders konstruierte oder besonders geänderte Ausrüstung für die Herstellung der von Anhang 3 erfassten
+Waren und besonders konstruierte Bestandteile hierfür;
 b. besonders konstruierte Umweltprüfeinrichtungen für die
 Zulassungs- und Eignungsprüfung der von Anhang 3
 erfassten Waren und besonders konstruierte Ausrüstung
@@ -15836,15 +15847,28 @@ hierfür;
 c. spezifische Technologie für die Herstellung der von Anhang 3 erfassten Waren, auch wenn die Ausrüstung, bei
 der diese Technologie angewendet wird, nicht erfasst
 wird;
-d. spezifische Technologie für Konstruktion, Bestandteilmontage, Betrieb, Wartung und Instandsetzung vollständiger Herstellungsanlagen, auch wenn die Bestandteile
-selbst nicht erfasst werden.
+d. spezifische Technologie für Konstruktion, Bestandteilmontage, Betrieb, Wartung und Instandsetzung vollständiger Herstellungsanlagen, auch wenn die Bestandteile selbst nicht erfasst werden.
 Anmerkungen:
+
+245
+
+946.202.1
+
+Aussenhandel
+
+Listen-Nr.
+(Regime)
+
+Erleichterungen
+
+Güterbezeichnung
+
 1. Unternummern ML 18a und ML 18b schliessen folgende Ausrüstung ein:
 a. kontinuierlich arbeitende Nitrieranlagen;
 b. Prüfzentrifugen mit einer der folgenden Eigenschaften:
 1. Antrieb durch einen oder mehrere Motoren mit einer Gesamtnennleistung grösser als 298 kW;
 2. Nutzlast grösser/gleich 113 kg; oder
-3. Ausübung einer Zentrifugalbeschleunigung von mindestens 8 g auf eine Nutzlast grösser/gleich 91 kg (g = Erdbeschleunigung [9,81 m/sec 2]);
+3. Ausübung einer Zentrifugalbeschleunigung von mindestens 8 g auf eine Nutzlast grösser/gleich 91 kg (g = Erdbeschleunigung [9,81 m/sec2]);
 c. Trockenpressen;
 d. Schneckenstrangpressen, besonders konstruiert oder geändert für militärische Treibstoffe;
 e. Schneidmaschinen zum Ablängen stranggepresster Treibstoffe;
@@ -15862,20 +15886,6 @@ aufgeführten Stoffe.
 spezifizierten Konzentrationen haben, wie folgt:
 a. Hydrazin (siehe Unternummer ML 8a18);
 b. militärische Explosivstoffe (siehe Nummer ML 8).
-
-245
-
-946.202.1
-
-Aussenhandel
-
-Listen-Nr.
-(Regime)
-
-Erleichterungen
-
-Güterbezeichnung
-
 2. supraleitende Werkstoffe, die gemäss Anhang 2, Nummer 1C005 von der Erfassung ausgenommen sind, supraleitende Elektromagnete, die gemäss Anhang 2, Unternummer 3A001e3 von der Erfassung ausgenommen
 sind, supraleitende elektrische Ausrüstung, die gemäss
 Unternummer ML 20b von der Erfassung ausgenommen
@@ -15893,6 +15903,20 @@ Arbeitsschutzmasken gegen bestimmte Gefahren im gewerblichen Bereich (siehe Unte
 (HNF2), rauchende Salpetersäure und Kaliumnitratpulver
 (siehe Anmerkung 5 zu Nummer ML 8);
 5. Flugtriebwerke, die gemäss Nummer ML 10 von der Erfassung ausgenommen sind;
+
+246
+
+Güterkontrollverordnung
+
+Listen-Nr.
+(Regime)
+
+Güterbezeichnung
+
+946.202.1
+
+Erleichterungen
+
 6. herkömmliche Stahlhelme, die weder mit Zusatzgeräten
 ausgerüstet noch für die Ausrüstung mit Zusatzgeräten
 geändert oder konstruiert sind (siehe Anmerkung 2 zu
@@ -15911,25 +15935,12 @@ Zwecke, z. B. für Landwirtschaft, Pharmazie, Medizin, Tierheilkunde, Umwelt und
 
 ML 19 Strahlenwaffen-Systeme, zugehörige Ausrüstung, Ausrüstung für Gegenmassnahmen oder Versuchsmodelle
 wie folgt und besonders konstruierte Bestandteile hierfür:
-a. Laser-Systeme, besonders konstruiert für die Vernichtung oder Abwehr (Unterbrechung des Einsatzes) eines
-gegnerischen Objekts;
-
-246
 
 A.4 OGB
 T: keine
 
-Güterkontrollverordnung
-
-Listen-Nr.
-(Regime)
-
-Güterbezeichnung
-
-946.202.1
-
-Erleichterungen
-
+a. Laser-Systeme, besonders konstruiert für die Vernichtung oder Abwehr (Unterbrechung des Einsatzes) eines
+gegnerischen Objekts;
 b. Teilchenstrahl-Systeme, geeignet für die Vernichtung
 oder Abwehr (Unterbrechung des Einsatzes) eines gegnerischen Objekts;
 c. energiereiche Hochfrequenzsysteme, geeignet für die
@@ -15940,10 +15951,25 @@ ML 19a, ML 19b oder 19c erfassten Systeme;
 e. physische Versuchsmodelle und zugehörige Dokumentation für die von Nummer ML 19 erfassten Systeme,
 Ausrüstung und Bestandteile.
 f. Dauerstrich- oder gepulste Laser-Systeme, besonders
-konstruiert, um eine dauerhafte Erblindung bei einer Beobachtung ohne vergrössernde Optik zu verursachen,
+konstruiert, um eine dauerhafte Erblindung bei einer
+Beobachtung ohne vergrössernde Optik zu verursachen,
 d.h. bei einer Beobachtung mit unbewaffnetem Auge
 oder mit korrigierender Sehhilfe.
 Anmerkungen:
+
+247
+
+946.202.1
+
+Aussenhandel
+
+Listen-Nr.
+(Regime)
+
+Erleichterungen
+
+Güterbezeichnung
+
 1. Von Nummer ML 19 erfasste Strahlenwaffen schliessen Systeme ein, deren Leistungsfähigkeit bestimmt wird durch den
 kontrollierten Einsatz von
 a. Lasern mit einer Dauerstrich- oder Impulsenergie, die eine
@@ -15965,29 +15991,11 @@ h. weltraumgeeignete Beschleuniger-Bestandteile (accelerator
 components);
 i. negative Ionenstrahl-Ausweitungs-Ausrüstung (negative ion
 beam funnelling equipment);
-
-247
-
-946.202.1
-
-Aussenhandel
-
-Listen-Nr.
-(Regime)
-
-Erleichterungen
-
-Güterbezeichnung
-
 j. Ausrüstung zur Steuerung und Schwenkung eines energiereichen Ionenstrahls;
 k. weltraumgeeignete Folien zur Neutralisierung von negativen
 Wasserstoffisotopenstrahlen.
 
 ML 20 Kryogenische (Tieftemperatur-) und supraleitende Ausrüstung wie folgt sowie besonders konstruierte Bestandteile und besonders konstruiertes Zubehör hierfür:
-
-A.4 OGB
-T: keine
-
 a. Ausrüstung, besonders konstruiert oder ausgelegt für
 den Einbau in ein militärisches Land-, See-, Luft- oder
 Raumfahrzeug, und fähig, während der Fahrt eine Temperatur kleiner als 103 K (–170 °C) zu erzeugen oder
@@ -15996,26 +16004,6 @@ Anmerkung:
 Unternummer ML 20a schliesst mobile Systeme ein, die Zubehör und Bestandteile enthalten oder verwenden, die aus nichtmetallischen oder nicht elektrisch leitenden Werkstoffen, z. B.
 aus Kunststoffen oder epoxidharzimprägnierten Werkstoffen,
 hergestellt sind.
-
-b. supraleitende elektrische Ausrüstung (rotierende Maschinen und Transformatoren), besonders konstruiert
-oder besonders ausgelegt für den Einbau in ein militärisches Land-, See-, Luft- oder Raumfahrzeug und betriebsfähig während der Fahrt.
-Anmerkung:
-Unternummer ML 20b erfasst nicht hybride, homopolare
-Gleichstromgeneratoren mit einem einpoligen, normal ausgelegten Metallanker, der in einem Magnetfeld rotiert, das mit
-Hilfe supraleitender Wicklungen erzeugt wird, vorausgesetzt,
-dass diese Wicklungen die einzige supraleitende Baugruppe im
-Generator sind.
-
-ML 21 Software wie folgt:
-a. Software, besonders entwickelt oder geändert für die
-Entwicklung, Herstellung oder Verwendung von Ausrüstung oder Werkstoffen, die von Anhang 3 erfasst
-werden;
-b. Software wie folgt:
-1. Software, besonders entwickelt für:
-a. Modellierung, Simulation oder Auswertung militärischer Waffensysteme;
-b. Entwicklung, Überwachung, Wartung oder Umrüstung (updating) von in militärischen Waffensystemen integrierter Software;
-c. Modellierung oder Simulation militärischer Operationsszenarien, sofern nicht von Nummer ML 14
-erfasst;
 
 248
 
@@ -16033,8 +16021,32 @@ Güterbezeichnung
 
 Erleichterungen
 
+b. supraleitende elektrische Ausrüstung (rotierende Maschinen und Transformatoren), besonders konstruiert
+oder besonders ausgelegt für den Einbau in ein militärisches Land-, See-, Luft- oder Raumfahrzeug und betriebsfähig während der Fahrt.
+Anmerkung:
+Unternummer ML 20b erfasst nicht hybride, homopolare
+Gleichstromgeneratoren mit einem einpoligen, normal ausgelegten Metallanker, der in einem Magnetfeld rotiert, das mit
+Hilfe supraleitender Wicklungen erzeugt wird, vorausgesetzt,
+dass diese Wicklungen die einzige supraleitende Baugruppe im
+Generator sind.
+
+ML 21 Software wie folgt:
+a. Software, besonders entwickelt oder geändert für die
+Entwicklung, Herstellung oder Verwendung von Ausrüstung oder Werkstoffen, die von Anhang 3 erfasst
+werden;
+
+A.4 OGB
+T: keine
+
+b. Software wie folgt:
+1. Software, besonders entwickelt für:
+a. Modellierung, Simulation oder Auswertung militärischer Waffensysteme;
+b. Entwicklung, Überwachung, Wartung oder Umrüstung (updating) von in militärischen Waffensystemen integrierter Software;
+c. Modellierung oder Simulation militärischer Operationsszenarien, sofern nicht von Nummer ML 14
+erfasst;
 d. Anwendungen im Rahmen von Führungs-, Informations- und Aufklärungssystemen (C3I);
-2. Software für die Ermittlung der Wirkung herkömmlicher, atomarer, chemischer oder biologischer Kampfmittel.
+2. Software für die Ermittlung der Wirkung herkömmlicher, atomarer, chemischer oder biologischer
+Kampfmittel.
 ML 22 Technologie, die nicht von Nummer ML 7 oder ML 18
 erfasst wird, entsprechend der Allgemeinen Technologie-Anmerkung für militärische Güter für die Entwicklung, Herstellung oder Verwendung von Gütern, die von
 Anhang 3 erfasst werden.
@@ -16052,7 +16064,7 @@ Weitergabe im Rahmen von Angebotsverfahren unbedingt erforderlich ist.
 
 Aussenhandel
 
-Anhang 4 31
+Anhang 433
 
 Liste der Länder nach Artikel 8 und 13:
 Argentinien
@@ -16081,7 +16093,7 @@ Tschechische Republik
 Ungarn
 Vereinigte Staaten von Amerika
 
-31
+33
 
 250
 
@@ -16163,7 +16175,6 @@ FFT
 Schnelle Fouriertransformation (Fast Fourier Transform)
 GLONASS
 Globales Satellitennavigationssystem (global navigation satellite
-system)
 251
 
 946.202.1
@@ -16201,11 +16212,12 @@ PIN
 ppm
 PSD
 QAM
-RF
+
 252
 
 Aussenhandel
 
+system)
 Globales Positionierungssystem (global positioning system)
 Hetero-Bipolartransistor (hetero-bipolar transistors)
 Digitale Aufzeichnung hoher Dichte (high density digital recording)
@@ -16232,26 +16244,25 @@ Datensicherungscode (message authentication code)
 Verhältnis der Geschwindigkeit eines Objektes zu der von Schall
 [nach Ernst Mach] (ratio of speed of an object to speed of sound
 [after Ernst Mach])
-Isotopentrennung nach dem molekularen Laserverfahren
-(Molecular Laser Isotope Separation)
+Isotopentrennung nach dem molekularen Laserverfahren (Molecular Laser Isotope Separation)
 Mikrowellenlandesystem (microwave landing systems)
 CVD-Verfahren auf der Basis metallorganischer Verbindungen
 (metal organic chemical vapour deposition)
 Magnetresonanzbilderzeugung (magnetic resonance imaging)
 Mittlere ausfallfreie Zeit (mean-time-between-failures)
-Millionen theoretischer Operationen pro Sekunde (million theor etical operations per second)
+Millionen theoretischer Operationen pro Sekunde (million theoretical operations per second)
 Mittlere Zeit bis zum beobachteten Fehler (mean-time-to-failure)
 ABC (Nuclear, Biological and Chemical)
 Zerstörungsfreier Test (non-destructive test)
 Präzisionsanflugradar (precision approach radar)
 Persönliche Identifikationsnummer (personal identification number)
-Entspricht 1 x 10 -6 (parts per million)
+Entspricht 1 x 10-6 (parts per million)
 Spektrale Leistungsdichte (power spectral density)
 Quadratur-Amplituden-Modulation (quadrature-amplitudemodulation)
-Hochfrequenz (radio frequency)
 
 Güterkontrollverordnung
 
+RF
 RPV
 SACMA
 SAR
@@ -16271,6 +16282,7 @@ YAG
 
 946.202.1
 
+Hochfrequenz (radio frequency)
 Ferngesteuerte Flugobjekte (remotely piloted air vehicles)
 Qualitätsnorm des Verbandes der amerikanischen Hersteller von
 modernen Verbundwerkstoffen (Suppliers of Advanced Composite
@@ -16882,8 +16894,7 @@ Stichwort
 
 Index
 
-Bis(2-methylaziridinyl)-methylaminophosphin-oxid
-(Methyl BAPO)
+Bis(2-methylaziridinyl)-methylaminophosphin-oxid (Methyl BAPO)
 Bis-(2,2-dinitropropyl)acetal
 Bis-(2,2-dinitropropyl)formal
 Bis(azidomethyl)oxethan und dessen Polymere
@@ -17096,7 +17107,6 @@ Compiler
 Computer (s.a. Digitalrechner)
 Conotoxin
 Container für Chemieanlagen
-Container für militärische Zwecke
 
 260
 
@@ -17120,7 +17130,6 @@ DEF
 4A101, 5
 1C351d
 2B350c
-ML 17l
 
 946.202.1
 
@@ -17130,6 +17139,7 @@ Stichwort
 
 Index
 
+Container für militärische Zwecke
 Copolymere, piezoelektrische
 Coprozessoren
 Coxiella burnetii
@@ -17137,6 +17147,7 @@ Cross-Field-Verstärkerröhren
 CTP, Berechnung
 CTP, Composite Theoretical Performance
 
+ML 17l
 1A001b
 3A001a
 1C351b
@@ -17193,7 +17204,6 @@ ML 7c
 9E003e
 ML 9b
 ML 9b
-1C350
 
 CVD-Beschichten, Ausrüstung
 CVD-Beschichten, Technologie
@@ -17239,7 +17249,6 @@ Dichtungen, GasturbinenbürstenDichtungen, MehrfachDiesel-Motoren
 Dieselmotor-Antriebssysteme, Technologie
 Dieselmotoren für U-Boote
 Dieselmotoren, nichtmagnetische
-Diethylaminoethanol
 
 261
 
@@ -17251,6 +17260,7 @@ Stichwort
 
 Index
 
+Diethylaminoethanol
 Diethylenglykoldinitrat
 Diethylphosphit
 Differentialanalysatoren
@@ -17263,6 +17273,7 @@ Digitale Signatur
 Digitale Übertragungsrate
 Digitalrechner
 
+1C350
 1C111c
 1C350
 4A101
@@ -17319,7 +17330,6 @@ DEF
 3A002c, DEF
 1C351a
 1C351a
-6A001a
 
 Diisopropylamin
 Dimethylamin
@@ -17362,7 +17372,6 @@ Dynamisch adaptive Leitweglenkung, Technologie für
 Dynamische Signalanalysatoren
 Eastern Equine Enzephalitis-Virus
 Ebola-Virus
-Echolotsyteme, Fächer-
 
 262
 
@@ -17374,12 +17383,13 @@ Stichwort
 
 Index
 
-Echtzeit-Bandbreite
+Echolotsyteme, FächerEchtzeit-Bandbreite
 Echtzeit-Betriebssysteme
 Echtzeit-Überwachungssysteme
 Echtzeit-Überwachungssysteme, Windkanäle
 Echtzeitverarbeitung
 
+6A001a
 3A002c, DEF
 4D003d
 9B002
@@ -17436,7 +17446,6 @@ ML 17e, 2B007, 2B207, DEF
 5A002a
 4A003f, DEF
 8A002j
-ML 17g
 
 Echtzeitverarbeitung, Software für
 EEPROMs
@@ -17485,7 +17494,6 @@ End-Effektoren
 End-zu-End-Verschlüsselung
 Endgeräte-Schnittstellen
 Energieerzeugung
-Energieerzeugungsausrüstung, nuklear
 
 263
 
@@ -17497,6 +17505,7 @@ Stichwort
 
 Index
 
+Energieerzeugungsausrüstung, nuklear
 Energieerzeugungssysteme
 Energiespeicher
 Energieübertragungssysteme
@@ -17506,6 +17515,7 @@ Entschlüsselung, digitale
 Entwicklungssoftware, militärische
 Entwicklungstechnologie
 
+ML 17g
 8A002o
 ML 19
 8A002o
@@ -17562,7 +17572,6 @@ ML 7h, DEF
 ML 6
 ML 6
 ML 10d
-ML 6
 
 Entwicklungstechnologie, militärisch
 Epitaktischer Wafer
@@ -17603,7 +17612,6 @@ Fahrzeug-Radarsysteme
 Fahrzeuge für militärische Zwecke
 Fahrzeuge, amphibisch
 Fahrzeuge, autonome
-Fahrzeuge, bewaffnet
 
 264
 
@@ -17615,6 +17623,7 @@ Stichwort
 
 Index
 
+Fahrzeuge, bewaffnet
 Fahrzeuge, gepanzert
 Fahrzeuge, tiefwatfähig
 Faksimile-Geräte
@@ -17630,6 +17639,7 @@ Farbstoff-(Dye-)-Laserverstärker
 Farbstoff-(Dye-)-Oszillatoren
 Faser- oder fadenförmige Materialien
 
+ML 6
 ML 6
 ML 6
 5A002a
@@ -17686,7 +17696,6 @@ ML 5
 ML 12
 3A001a
 1C005
-6A003a, 6A203
 
 Faser-Preforms
 Faser-Prepregs
@@ -17725,7 +17734,6 @@ Feuerleiteinrichtungen
 Feuerleitsysteme
 FFT-Prozessoren (Fast Fourier Transform)
 Filamente, supraleitende
-Filmkameras
 
 265
 
@@ -17737,6 +17745,7 @@ Stichwort
 
 Index
 
+Filmkameras
 Filmverarbeitungsausrüstung
 Filter, KreuzstromFlachwasser-Messkabelsysteme
 Flammenwächter
@@ -17751,6 +17760,7 @@ Fluginstrumentensysteme
 Flugkontrollsysteme, Software für
 Flugkörper
 
+6A003a, 6A203
 ML 15b
 2B352d
 6A001a, 6D003a
@@ -17806,8 +17816,6 @@ ML 18, 9A
 1C006
 6A005d
 9A006, 9A106
-9A005, 9A006, 9A010d,
-9A105
 
 Flugkörper
 Flugkörper, Herstellungsanlagen
@@ -17842,7 +17850,6 @@ Fluorwasserstoff
 Flüssigkeiten und Schmiermittel
 Flüssigkeits-Laser
 Flüssigkeitsraketenantriebssyst., Teile
-Flüssigkeitsraketenantriebssysteme
 
 266
 
@@ -17854,15 +17861,10 @@ Stichwort
 
 Index
 
-Flüssigkeitsraketentriebwerke
-Flüssigkristall-Copolymere
-Flüssigoxidatoren
-Fly Cutting Maschinen
-Fly-by-Light-Systeme, Technologie für
-Fly-by-Wire-Systeme
-Fly-by-Wire-Systeme, Technologie für
-Focal-plane-arrays
+Flüssigkeitsraketenantriebssysteme
 
+9A005, 9A006, 9A010d,
+9A105
 9A005, 9A105a, 9A106
 1C008b
 1C111a
@@ -17918,9 +17920,15 @@ ML 11, 5A001b
 9B001
 9E003a
 9B001
-9B002
-9E003a
 
+Flüssigkeitsraketentriebwerke
+Flüssigkristall-Copolymere
+Flüssigoxidatoren
+Fly Cutting Maschinen
+Fly-by-Light-Systeme, Technologie für
+Fly-by-Wire-Systeme
+Fly-by-Wire-Systeme, Technologie für
+Focal-plane-arrays
 Folienzünder
 Formen für Luft- und Raumfahrt
 Fotokathoden, multialkalische
@@ -17965,8 +17973,6 @@ Gasturbinenleitschaufeln, Ausrüstung für
 Gasturbinenschaufeln, Ausrüstung für
 Gasturbinenschaufeln, Technologie für
 Gasturbinenschaufeln, Werkzeuge für
-Gasturbinentriebwerke
-Gasturbinentriebwerke, Technologie für
 
 267
 
@@ -17978,6 +17984,8 @@ Stichwort
 
 Index
 
+Gasturbinentriebwerke
+Gasturbinentriebwerke, Technologie für
 Gasturbinentriebwerksteile, Technologie
 Gasverflüssigungsanlagen, fahrbare
 Gaswerfer
@@ -17988,6 +17996,8 @@ Gatter
 Gefriertrocknungsanlagen
 Gegenmassnahmen, Ausrüstung für
 
+9B002
+9E003a
 9E003c
 ML 4b
 ML 2b
@@ -18043,8 +18053,6 @@ ML 8e
 4A003d
 4A003d
 ML 4a
-1C107, 1C107a
-1C107
 
 Gegenstromextraktoren
 Gehäuse-Isolationsmaterial
@@ -18086,8 +18094,6 @@ GPS-Empfangseinrichtungen
 Grafik-Coprozessoren
 Grafikbeschleuniger
 Granaten
-Graphite
-Graphitmaterialien für Flugkörper
 
 268
 
@@ -18099,6 +18105,8 @@ Stichwort
 
 Index
 
+Graphite
+Graphitmaterialien für Flugkörper
 Gravimeter
 Gravimeter, Software für
 Gravimeter, Technologie für
@@ -18149,8 +18157,9 @@ Herstellungsausrüstung, militärische
 Herstellungseinrichtungen, chemische
 Herstellungseinrichtungen, Telekomm.
 Herstellungssoftware, militärische
-Herstellungstechnologie
 
+1C107, 1C107a
+1C107
 6A007, 6A107, 6B007
 6D003c
 6E001, 6E002
@@ -18201,15 +18210,6 @@ ML 18a
 2B350
 5B001
 ML 21a
-1E001, 1E002, 2E003,
-3E001, 3E002, 4E001,
-5E001, 5E002, 5E101,
-6E002, 6E003, 7E002,
-7E004, 8E001, 8E002a,
-9E002, 9E003, 9E101
-ML 18, ML 22
-
-Herstellungstechnologie, militärische
 
 269
 
@@ -18221,63 +18221,15 @@ Stichwort
 
 Index
 
-Hetero-epitaxiale Werkstoffe
-Heterodyne Techniken
-Hexabenzylhexaazaisowurtzitan (HBIW)
-Hexanitrohexaazaisowurtzitan (CL-20 oder HNIW)
-Hexanitrostilben (HNS)
-Hexogen
-Hitzeschilde für Flugkörper
-Hochdruckbrennkammern
-Hochdruckturbopumpen
-Hochenergie-Gleichstromversorgungsgeräte
-Hochenergie-Speicherkondensatoren
-Hochfrequenzsender, militärische
-Hochfrequenzsysteme, energiereiche
-Hochgeschwindigkeits-Impulsgeneratoren
-Hochgeschwindigkeitsbeschleunigungssysteme
-Hochgeschwindigkeitsfilmkameras
-Hochgeschwindigkeitskameras
-Hochgeschwindigkeitskameras, mechanische
-Hochgeschwindigkeitsplasmaspritzen
-Hochleistungsdieselmotoren, Technologie
-Hochseebergungssysteme
-Hochspannungs-Gleichstromversorgungsger.
-Hochstrom-Impulsgeneratoren
-Höhenforschungsraketen
-Höhenmesser, LuftfahrzeugHohlleiter
-Homodyne Techniken
-Hubgebläse für Oberflächeneffektfahrzeuge
-Hubschrauber, Technologie für
-Hubschraubersteuerungen, Software für
-Hubschraubersysteme, Technologie für
-Hülsen für Treibladungen
-Humanpathogene Erreger
-Hybrid-Schaltungen
-Hybridraketenantriebssysteme
-Hybridraketenmotoren
-Hybridrechner
-Hydraulische Flüssigkeiten
-Hydraulische Streckziehpressen, Technol.
-Hydrazin
-Hydrazinnitrat
-Hydrazinperchlorat
-Hydride
-Hydroklaven, Technologie
-Hydrophone
-Hydrophoneinheit
-Hydrostatisches Umformen, Technologie
-Hydroxyl-terminiertes Polybutadien (HTPB)
-Hydroxylammoniumnitrat (HAN)
-Hydroxylammoniumperchlorat (HAP)
-Identifikationsnummer (PIN)
-Identifizierungs-Vorrichtungen
-Identifizierungsgeräte
-Immunotoxin
-Impfstoff
-Impulsgeneratoren
-Impulskompression
+Herstellungstechnologie
 
+1E001, 1E002, 2E003,
+3E001, 3E002, 4E001,
+5E001, 5E002, 5E101,
+6E002, 6E003, 7E002,
+7E004, 8E001, 8E002a,
+9E002, 9E003, 9E101
+ML 18, ML 22
 3C001
 5B001b2
 ML 8e
@@ -18328,13 +18280,57 @@ ML 8a
 ML 8e,1C111b
 ML 8a
 ML 8a
-5A002a
-ML 5, ML 7f
-ML 11
-1C351, DEF
-1C351, 1C352, DEF
-3A229b, 3A230
-6A008k, DEF
+
+Herstellungstechnologie, militärische
+Hetero-epitaxiale Werkstoffe
+Heterodyne Techniken
+Hexabenzylhexaazaisowurtzitan (HBIW)
+Hexanitrohexaazaisowurtzitan (CL-20 oder HNIW)
+Hexanitrostilben (HNS)
+Hexogen
+Hitzeschilde für Flugkörper
+Hochdruckbrennkammern
+Hochdruckturbopumpen
+Hochenergie-Gleichstromversorgungsgeräte
+Hochenergie-Speicherkondensatoren
+Hochfrequenzsender, militärische
+Hochfrequenzsysteme, energiereiche
+Hochgeschwindigkeits-Impulsgeneratoren
+Hochgeschwindigkeitsbeschleunigungssysteme
+Hochgeschwindigkeitsfilmkameras
+Hochgeschwindigkeitskameras
+Hochgeschwindigkeitskameras, mechanische
+Hochgeschwindigkeitsplasmaspritzen
+Hochleistungsdieselmotoren, Technologie
+Hochseebergungssysteme
+Hochspannungs-Gleichstromversorgungsger.
+Hochstrom-Impulsgeneratoren
+Höhenforschungsraketen
+Höhenmesser, LuftfahrzeugHohlleiter
+Homodyne Techniken
+Hubgebläse für Oberflächeneffektfahrzeuge
+Hubschrauber, Technologie für
+Hubschraubersteuerungen, Software für
+Hubschraubersysteme, Technologie für
+Hülsen für Treibladungen
+Humanpathogene Erreger
+Hybrid-Schaltungen
+Hybridraketenantriebssysteme
+Hybridraketenmotoren
+Hybridrechner
+Hydraulische Flüssigkeiten
+Hydraulische Streckziehpressen, Technol.
+Hydrazin
+Hydrazinnitrat
+Hydrazinperchlorat
+Hydride
+Hydroklaven, Technologie
+Hydrophone
+Hydrophoneinheit
+Hydrostatisches Umformen, Technologie
+Hydroxyl-terminiertes Polybutadien (HTPB)
+Hydroxylammoniumnitrat (HAN)
+Hydroxylammoniumperchlorat (HAP)
 
 270
 
@@ -18346,6 +18342,13 @@ Stichwort
 
 Index
 
+Identifikationsnummer (PIN)
+Identifizierungs-Vorrichtungen
+Identifizierungsgeräte
+Immunotoxin
+Impfstoff
+Impulsgeneratoren
+Impulskompression
 Impulsradarsysteme, Messgeräte für
 Indium
 Induktionsöfen
@@ -18355,6 +18358,13 @@ Inertgase
 Informationskanal
 Informationssicherheit
 
+5A002a
+ML 5, ML 7f
+ML 11
+1C351, DEF
+1C351, 1C352, DEF
+3A229b, 3A230
+6A008k, DEF
 6B008, 6B108
 3C001c, 3C003a
 2B226
@@ -18405,13 +18415,6 @@ ML 15
 1C351, 1C352, 1C354
 8A002o
 9A008a
-2B004, 2B104, 2B204, DEF
-1B226
-ML 1
-1C351a
-6A006h
-6A002d
-1C351a
 
 Informationssicherheit, Ausrüstung für
 Informationssicherheit, Software für
@@ -18453,13 +18456,6 @@ ISDN, Technologie für
 Isolierte lebende Kulturen
 Isolierung
 Isolierungssysteme für Festtreibstoffe
-Isostatische Pressen
-Isotopentrennung, elektromagnetische
-Jagdwaffen
-Japan-B-Enzephalitis-Virus
-Josephson-Elemente
-Joule-Thomson-Miniaturkühler
-Junin-Virus
 
 271
 
@@ -18471,9 +18467,23 @@ Stichwort
 
 Index
 
+Isostatische Pressen
+Isotopentrennung, elektromagnetische
+Jagdwaffen
+Japan-B-Enzephalitis-Virus
+Josephson-Elemente
+Joule-Thomson-Miniaturkühler
+Junin-Virus
 Justiereinrichtungen für Luftfahrtelekt.
 Kabel, Lichtwellenleiter-
 
+2B004, 2B104, 2B204, DEF
+1B226
+ML 1
+1C351a
+6A006h
+6A002d
+1C351a
 7B001
 5A001d, 5B001, 5C001,
 5E001b
@@ -18524,13 +18534,6 @@ ML 11
 9B001b, 9B001d
 1C007, 1C107
 1C007
-1C107
-ML 17g, ML 17i, DEF
-6A203b
-3A001a
-9E003d
-9A007e, 9A008a
-9B106a
 
 Kabel, schwimmfähige
 Kabelplazierungsmaschinen
@@ -18576,13 +18579,6 @@ Keramikmaterialien, Technologie für
 Keramikschalen
 Keramische Ausgangsmaterialien
 Keramische Nicht-Verbundwerkstoffe
-Keramische Werkstoffe für Bugspitzen
-Kernreaktoren
-Kerr-Zellen-Verschlüsse
-Kfz-Elektronik
-Kippflügel-Luftfahrzeuge, Technologie
-Klebesysteme für Festtreibstoffe
-Klimakammern
 
 272
 
@@ -18594,6 +18590,13 @@ Stichwort
 
 Index
 
+Keramische Werkstoffe für Bugspitzen
+Kernreaktoren
+Kerr-Zellen-Verschlüsse
+Kfz-Elektronik
+Kippflügel-Luftfahrzeuge, Technologie
+Klebesysteme für Festtreibstoffe
+Klimakammern
 Kodierung, Einrichtungen mit
 Kodierungstechniken
 Kohlenmonoxyd
@@ -18630,6 +18633,13 @@ Körperschutzwesten
 Kraftstoffeinspritzsysteme, Technologie
 Kreisel
 
+1C107
+ML 17g, ML 17i, DEF
+6A203b
+3A001a
+9E003d
+9A007e, 9A008a
+9B106a
 5A002
 5A002a
 8A002j
@@ -18680,13 +18690,6 @@ DEF
 9A006a
 ML 20
 6A002d
-9A006a
-5A002, 5D002
-5A002a
-5A002, 5A002
-6A005a
-Anmerkung zu Kat. 5, Teil 2,
-5A002
 
 Kreisel für Flugkörper
 Kreisel-Einlaufprüfstände
@@ -18700,12 +18703,6 @@ Kryogene Systeme
 Kryogene Wärmeleitrohre
 Kryogenische Ausrüstung
 Kryogenische Kühler
-Kryogenkühler
-Krypto-Software
-Kryptoanalytische Funktionen
-Kryptoeinrichtungen
-Kryptonionen-Laser
-Kryptographische Funktionalität
 
 273
 
@@ -18717,29 +18714,20 @@ Stichwort
 
 Index
 
-Kryptotechnik
-Kryptotechnik, analoge
-Kryptotechnik, digitale
-Krytrons
-Kugel- oder Rollenlager, andere
-Kugelförmiges Aluminiumpulver
-Kugellager
-Kühler für Bildsysteme
-Kühler, kryogenische
-Kühlkörper für Wiedereintrittsfahrzeuge
-Kundenspezifische integrierte Schaltungen
-Kupfer(Cu)-Laser
-Kupfersalicylat, basisches
-Kupplungsreagentien, metallorganische
-Ladestreifen
-Lafetten
-Lager, geräuscharme
-Lagersysteme für Wasserstoff
-Lagersysteme
-Lagersysteme, Software für
-Lagertanks
-Laminate
+Kryogenkühler
+Krypto-Software
+Kryptoanalytische Funktionen
+Kryptoeinrichtungen
+Kryptonionen-Laser
+Kryptographische Funktionalität
 
+9A006a
+5A002, 5D002
+5A002a
+5A002, 5A002
+6A005a
+Anmerkung zu Kat. 5, Teil 2,
+5A002
 5A002, 5A002a, DEF
 5A002a
 5A002a
@@ -18790,14 +18778,29 @@ ML 19
 6D001
 6E001, 6E002, 6E003b,
 6E201
-3A001a, 6A005b
-5E001b
-7A106
-ML 19a
-2E003f
-6A008j, 6A108a
-3B002d
 
+Kryptotechnik
+Kryptotechnik, analoge
+Kryptotechnik, digitale
+Krytrons
+Kugel- oder Rollenlager, andere
+Kugelförmiges Aluminiumpulver
+Kugellager
+Kühler für Bildsysteme
+Kühler, kryogenische
+Kühlkörper für Wiedereintrittsfahrzeuge
+Kundenspezifische integrierte Schaltungen
+Kupfer(Cu)-Laser
+Kupfersalicylat, basisches
+Kupplungsreagentien, metallorganische
+Ladestreifen
+Lafetten
+Lager, geräuscharme
+Lagersysteme für Wasserstoff
+Lagersysteme
+Lagersysteme, Software für
+Lagertanks
+Laminate
 Laminate, Software für
 Landeanflugbremsschirme
 Landebremsschirme
@@ -18818,13 +18821,6 @@ Laser, nichtabstimmbare
 Laser, nichtgütegeschaltete
 Laser, Software für
 Laser, Technologie für
-Laser-Dioden
-Laser-Kommunikationstechniken, Technologie für
-Laser-Radar-Höhenmesser
-Laser-Systeme
-Laser-Verdampfung, Technologie
-Laserradar
-Laserstrahlsysteme
 
 274
 
@@ -18836,6 +18832,13 @@ Stichwort
 
 Index
 
+Laser-Dioden
+Laser-Kommunikationstechniken, Technologie für
+Laser-Radar-Höhenmesser
+Laser-Systeme
+Laser-Verdampfung, Technologie
+Laserradar
+Laserstrahlsysteme
 Laserverstärker
 Lassa-Virus
 Lastenfallschirme
@@ -18870,6 +18873,13 @@ Lichtbogenwindkanäle
 Lichtradar
 Lichtwellenleiter
 
+3A001a, 6A005b
+5E001b
+7A106
+ML 19a
+2E003f
+6A008j, 6A108a
+3B002d
 6A205
 1C351a
 ML 10h
@@ -18920,13 +18930,6 @@ ML 7
 1B233b
 1B233
 6A002a
-3B001f
-4, 4A003f, DEF
-3A001a
-4A003
-6A001a
-ML 10e
-7
 
 Lichtwellenleiter, Herstellungseinrichtungen für
 Lichtwellenleiter, Technologie für
@@ -18943,13 +18946,6 @@ Lithium-Amalgampumpen
 Lithiumamalgame
 Lithiumisotopen-Trennung, Ausrüstung
 Lithiumtantalat
-Lithographieanlagen
-Local Area Network
-Logic-Arrays
-Logikrechner
-Lokalisierungssysteme
-Luftbetankung
-Luftfahrtelektronik
 
 275
 
@@ -18961,6 +18957,13 @@ Stichwort
 
 Index
 
+Lithographieanlagen
+Local Area Network
+Logic-Arrays
+Logikrechner
+Lokalisierungssysteme
+Luftbetankung
+Luftfahrtelektronik
 Luftfahrtelektronik, Prüfeinrichtungen
 Luftfahrtelektronik, Reparaturtechnologie
 Luftfahrtelektronik, Software für
@@ -18974,6 +18977,13 @@ Luftfahrzeug-Strukturen
 Luftfahrzeug-Treibstoffe
 Luftfahrzeuge
 
+3B001f
+4, 4A003f, DEF
+3A001a
+4A003
+6A001a
+ML 10e
+7
 7B
 7E003
 7D
@@ -19024,13 +19034,6 @@ ML 8a, 1C002a, 1C002b
 6A226a
 2B225, 8A002i
 ML 3
-ML 8e
-1C351a
-6A001a
-ML 9
-1C116, 1C216
-2B109, 2B209
-ML 1
 
 Luftfahrzeughöhenmesser
 Luftfahrzeugpeilanlagen, Software für
@@ -19066,13 +19069,6 @@ Magnetostriktive Legierungen
 Mangan-Sensorelemente
 Manipulatoren
 Manövermunition
-MAPO-Derivate
-Marburg-Virus
-Marine-Akustiksysteme
-Marine-Spezialausrüstung
-Martensitaushärtender Stahl
-Maschinen mit Fliess- und Drückfunktion
-Maschinengewehre
 
 276
 
@@ -19084,6 +19080,13 @@ Stichwort
 
 Index
 
+MAPO-Derivate
+Marburg-Virus
+Marine-Akustiksysteme
+Marine-Spezialausrüstung
+Martensitaushärtender Stahl
+Maschinen mit Fliess- und Drückfunktion
+Maschinengewehre
 Maschinenpistolen
 Maschinenwaffen
 Masken für integrierte Schaltungen
@@ -19092,6 +19095,13 @@ Massenspektrometer
 Materialpartikel, feine
 Matrix
 
+ML 8e
+1C351a
+6A001a
+ML 9
+1C116, 1C216
+2B109, 2B209
+ML 1
 ML 1
 ML 1, ML 18
 3B001g
@@ -19142,13 +19152,6 @@ ML 11
 2B228b
 6B008, 6B108
 2B006b
-ML 12b
-9B008
-1C011
-1A002b, 1C010, 2E003f,
-9A010a, 9A010b, 9E003a
-2E003b
-9A110
 
 Matrix, organische
 Matrizen für Luft- und Raumfahrt
@@ -19186,12 +19189,6 @@ Messmaschinen
 Messsonden
 Messsysteme für Radarrückstrahlung
 Messsysteme, berührungslose
-Messvorrichtungen, militärische
-Messwertgeber
-Metall, Partikel
-Metall-Matrix
-Metallbearb. Fertigungsverfahren, Technol.
-Metallbeschichtete Faser-Preforms
 
 277
 
@@ -19203,10 +19200,18 @@ Stichwort
 
 Index
 
-Metalldampf-Laser
-Metalle, magnetische
-Metalllegierungen
+Messvorrichtungen, militärische
+Messwertgeber
+Metall, Partikel
+Metall-Matrix
 
+ML 12b
+9B008
+1C011
+1A002b, 1C010, 2E003f,
+9A010a, 9A010b, 9E003a
+2E003b
+9A110
 6A005a
 1C003
 1C002, 1C002, 1C003, 1C004,
@@ -19257,13 +19262,12 @@ ML 8
 ML 8, ML 8b, ML 18, DEF
 ML 4a, ML 8c, DEF
 ML 8, ML 8b, ML 18
-3A001b
-ML 3
-ML 4a, ML 4b
-ML 6
-3A001b
-DEF
-6A008l, DEF
+
+Metallbearb. Fertigungsverfahren, Technol.
+Metallbeschichtete Faser-Preforms
+Metalldampf-Laser
+Metalle, magnetische
+Metalllegierungen
 
 Metalllegierungen, Herstellungsausrüstung
 Metalllegierungen, Technologie
@@ -19308,13 +19312,6 @@ Militärische Brennstoffe
 Militärische Explosivstoffe
 Militärische Pyrotechnika
 Militärische Sprengstoffe
-Millimeterwellenbauteile
-Minelets
-Minen
-Minenlegen, Ausrüstung zum
-Mischer zur Frequenzbereichserweiterung
-Mit den Isotopen 235 oder 233 anger. Uran
-Miteinander verbundene Radarsensoren
 
 278
 
@@ -19326,6 +19323,13 @@ Stichwort
 
 Index
 
+Millimeterwellenbauteile
+Minelets
+Minen
+Minenlegen, Ausrüstung zum
+Mischer zur Frequenzbereichserweiterung
+Mit den Isotopen 235 oder 233 anger. Uran
+Miteinander verbundene Radarsensoren
 Mobile Funktelefone
 Mobilfunkeinrichtungen mit Kryptobetrieb
 Mobilfunkeinrichtungen, Software für
@@ -19339,6 +19343,13 @@ Molybdän
 Molybdänlegierungen
 Momentan-Bandbreite
 
+3A001b
+ML 3
+ML 4a, ML 4b
+ML 6
+3A001b
+DEF
+6A008l, DEF
 5A002a
 5A002
 5D001c
@@ -19389,13 +19400,6 @@ ML 8e
 1C008b
 6A005a
 1C350
-1C350
-1C350
-1C350
-7
-7B
-7D
-7E
 
 Monoklonale Antikörper
 Monolithisch integrierte Schaltung
@@ -19433,13 +19437,6 @@ Nanokristalline Legierungen
 Naphthalin
 Natrium(Na)-Laser
 Natriumcyanid
-Natriumfluorid
-Natriumhydrogendifluorid
-Natriumsulfid
-Navigation
-Navigation, Prüfeinrichtungen für
-Navigation, Software für
-Navigation, Technologie für
 
 279
 
@@ -19451,10 +19448,24 @@ Stichwort
 
 Index
 
+Natriumfluorid
+Natriumhydrogendifluorid
+Natriumsulfid
+Navigation
+Navigation, Prüfeinrichtungen für
+Navigation, Software für
+Navigation, Technologie für
 Navigation, Testeinrichtungen für
 Navigations-Übungsgeräte
 Navigationsausrüstung
 
+1C350
+1C350
+1C350
+7
+7B
+7D
+7E
 7B
 ML 14
 ML 9e, 7A003, 7A103,
@@ -19505,7 +19516,6 @@ ML 17g
 2B209, 2D002,2E003, DEF
 2B001, 2B201
 2D001, 2D002
-ML 7
 
 Navigationssysteme
 Navigationssysteme, Integrationssoftware
@@ -19550,16 +19560,8 @@ Nullpunkt (Beschleunigungsmesser)
 Numerische Steuerungen
 Numerische Steuerungen für Werkzeugmasch.
 Numerische Steuerungen, Software für
-o-Alkyl(≤ C10 einschliesslich Cycloalkyl)-alkyl-(Me, Et,
-n-Pr oder i-Pr)-phosphonofluoride
-o-Alkyl(≤ C10 einschliesslich Cycloalkyl)-N,N-dialkyl-(Me,
-Et, n-Pr oder i-Pr)-phosphoramido-cyanide
-o-Alkyl(H oder ≤ C10 einschliesslich Cycloalkyl)-S-2dialkyl (Me, Et, n-Pr oder i-Pr)-phosphonothiolate
 
 280
-
-ML 7
-ML 7
 
 946.202.1
 
@@ -19569,6 +19571,10 @@ Stichwort
 
 Index
 
+o-Alkyl(≤ C10 einschliesslich Cycloalkyl)-alkyl-(Me, Et,
+n-Pr oder i-Pr)-phosphonofluoride
+o-Alkyl(≤ C10 einschliesslich Cycloalkyl)-N,N-dialkyl(Me, Et, n-Pr oder i-Pr)-phosphoramido-cyanide
+o-Alkyl(H oder ≤ C10 einschliesslich Cycloalkyl)-S-2dialkyl (Me, Et, n-Pr oder i-Pr)-phosphonothiolate
 o-Alkyl(H oder ≤ C10 einschliesslich Cycloalkyl)-O-2dialkyl (Me, Et, n-Pr oder i-Pr)aminoethylalkyl-(Me, Et,
 n-Pr oder i-Pr)phosphonite
 o-Chlorbenzylidenmalonsäuredinitril
@@ -19581,7 +19587,7 @@ o-Pinakolylmethyl-phosphonochlorid
 o-Pinakolylmethylphosphonofluorid
 Oberflächeneffektfahrzeuge
 
-ML 7b
+ML 7
 
 Objektcode
 Objekterfassungssysteme
@@ -19618,13 +19624,10 @@ Ortungs-Vorrichtungen
 Oszillatoren
 Out-of-Pack-Verfahren, Technologie
 Oxidationsmittel
-Oxidationsmittel, flüssige
-Oxidatoren
-Oxidformteile
-Pack-Beschichten, Technologie
-Panzer
-Panzerabwehrwaffen
 
+ML 7
+ML 7
+ML 7b
 ML 7c
 1C350, ML 7b
 ML 7
@@ -19672,12 +19675,6 @@ ML 5b
 6A205, 6A205c
 2E003f
 ML 18
-ML 8d
-9A106d
-1C230b
-2E003f
-ML 6
-ML 2a
 
 281
 
@@ -19689,6 +19686,12 @@ Stichwort
 
 Index
 
+Oxidationsmittel, flüssige
+Oxidatoren
+Oxidformteile
+Pack-Beschichten, Technologie
+Panzer
+Panzerabwehrwaffen
 Panzeranzüge
 Panzerplatten
 Panzerung
@@ -19699,6 +19702,12 @@ Parallelprozessoren
 Passwörter
 Pathogene Erreger
 
+ML 8d
+9A106d
+1C230b
+2E003f
+ML 6
+ML 2a
 ML 13d
 ML 13a
 ML 13
@@ -19750,12 +19759,6 @@ ML 1, ML 18
 2B002a, 2B002b, DEF
 3A233a
 2B227b, 2D201
-2B227b, 2D201
-ML 12
-9B005b
-2B005d
-2E003f
-ML 8e
 
 Patronen
 Patronengurtglieder
@@ -19798,12 +19801,6 @@ Pistolen
 Planlaufabweichung
 Plasma-Massenspektrometer
 Plasma-Schmelz-Öfen
-Plasma-Zerstäubungsschmelzöfen
-Plasmaantrieb
-Plasmalichtbogenkanäle
-Plasmaspritzen, Herstellungsausrüstung
-Plasmaspritzen, Technologie
-Plastifiziermittel, energetisch wirksame
 
 282
 
@@ -19815,6 +19812,12 @@ Stichwort
 
 Index
 
+Plasma-Zerstäubungsschmelzöfen
+Plasmaantrieb
+Plasmalichtbogenkanäle
+Plasmaspritzen, Herstellungsausrüstung
+Plasmaspritzen, Technologie
+Plastifiziermittel, energetisch wirksame
 Platinierte Katalysatoren
 Plutonium
 Plutonium-238
@@ -19865,13 +19868,13 @@ Polymerfasern
 Poly(Nitratomethyloxiran)
 Polynitrocubane mit mehr als vier Nitrogruppen
 Polynitroorthocarbonate
-Polyphenylenvinylen
-Polypyrrol
-Polysilazane
-Polysulfide, aromatische
-Polythienylenvinylen
-Polythiophen
 
+2B227b, 2D201
+ML 12
+9B005b
+2B005d
+2E003f
+ML 8e
 1A225
 1C012a
 1C012a
@@ -19922,12 +19925,6 @@ ML 8e
 ML 8e
 ML 8a
 ML 8e
-1C001c
-1C001c
-1C007e
-1C008e
-1C001c
-1C001c
 
 283
 
@@ -19939,6 +19936,12 @@ Stichwort
 
 Index
 
+Polyphenylenvinylen
+Polypyrrol
+Polysilazane
+Polysulfide, aromatische
+Polythienylenvinylen
+Polythiophen
 Polyvinylidenfluorid
 Positions-Rückmeldeeinheiten, lineare
 Positionsbestimmung, Ausrüstung zur
@@ -19957,6 +19960,12 @@ Prepregs
 Prepregs, Herstellungsausrüstung
 Pressen
 
+1C001c
+1C001c
+1C007e
+1C008e
+1C001c
+1C001c
 6A002a
 2B008a
 7A005, 7A105
@@ -20008,12 +20017,6 @@ ML 7
 DEF
 9A111
 9A111
-1C002b, DEF
-6A005
-1B230, 1B233b, 2B231,
-2B350i, 9A006d, 9A106d
-2B350i
-9A106d
 
 Pressen, isostatische
 Primärzellen
@@ -20046,11 +20049,6 @@ Puccinia striiformis
 Pulsdauer
 Pulsostrahltriebwerke
 Pulsostrahltriebwerke, Bestandteile für
-Pulverisierung
-Pump-Laserquellen
-Pumpen
-Pumpen für Chemieanlagen
-Pumpen für Flüssigtreibstoff
 
 284
 
@@ -20062,26 +20060,16 @@ Stichwort
 
 Index
 
-Pumpen mit Mehrfachdichtung
-Pumpen, AmalgamPumpen, Faltbalg
-Pumpen, HochdruckturboPumpen, Lithium-Amalgam
-Pumpen, MagnetkupplungsPumpen, Membran
-Pumpen, Quecksilber-Amalgam
-Pumpen, Spaltrohrmotor
-Pumpen, VakuumPumpenbestandteile
-PVD-Beschichten, Technologie
-Pyrolyseausrüstung
-Pyrolyseausrüstung, Software für
-Pyrolysierte Kohlenstoff-Kohlenstoff-Werkstoffe
-Pyrolytisch erzeugte Materialien,Technol.
-Pyrotechnika, militärische
-QAM-Techniken, Entwicklungstechnologie
-Quadratur-Amplituden-Modulation (QAM)
-Quadratur-Amplituden-Modulation (QAM), Software für
-Quarz-Messwertaufnehmer
-Quecksilber-Amalgampumpen
-Quell-Programmiersprache
+Pulverisierung
+Pump-Laserquellen
+Pumpen
 
+1C002b, DEF
+6A005
+1B230, 1B233b, 2B231,
+2B350i, 9A006d, 9A106d
+2B350i
+9A106d
 2B350i
 1B233b
 2B350i
@@ -20133,13 +20121,28 @@ ML 2a, ML 4, ML 4a, 1A001,
 9A106, 9A107, 9A108,
 9A109, 9A119, 9B007, 9B117
 9A006, 9A008, 9A106, 9A108
-9A007, 9A107
-9A005, 9A006, 9A010d,
-9A105, 9A106
-9A009, 9A109
-1C107a, 2B104, 9A006e,
-9A008c, 9A106b, 9A108b
 
+Pumpen für Chemieanlagen
+Pumpen für Flüssigtreibstoff
+Pumpen mit Mehrfachdichtung
+Pumpen, AmalgamPumpen, Faltbalg
+Pumpen, HochdruckturboPumpen, Lithium-Amalgam
+Pumpen, MagnetkupplungsPumpen, Membran
+Pumpen, Quecksilber-Amalgam
+Pumpen, Spaltrohrmotor
+Pumpen, VakuumPumpenbestandteile
+PVD-Beschichten, Technologie
+Pyrolyseausrüstung
+Pyrolyseausrüstung, Software für
+Pyrolysierte Kohlenstoff-Kohlenstoff-Werkstoffe
+Pyrolytisch erzeugte Materialien,Technol.
+Pyrotechnika, militärische
+QAM-Techniken, Entwicklungstechnologie
+Quadratur-Amplituden-Modulation (QAM)
+Quadratur-Amplituden-Modulation (QAM), Software für
+Quarz-Messwertaufnehmer
+Quecksilber-Amalgampumpen
+Quell-Programmiersprache
 Quellcode
 Radar mit inverser künstlicher Apertur (ISAR)
 Radar mit künstlicher Apertur (SAR)
@@ -20157,7 +20160,6 @@ Radome, Software für
 Raketen
 
 Raketenantriebssysteme, Bestandteile
-Raketenantriebssysteme, FeststoffRaketenantriebssysteme, FlüssigkeitsRaketenantriebssysteme, HybridRaketendüsen
 
 285
 
@@ -20169,11 +20171,14 @@ Stichwort
 
 Index
 
-Raketenmotoren, Prüfausrüstung
-Raketenmotorgehäuse
-Raketenstartausrüstung
-Raketenstufen
+Raketenantriebssysteme, FeststoffRaketenantriebssysteme, Flüssigkeits-
 
+9A007, 9A107
+9A005, 9A006, 9A010d,
+9A105, 9A106
+9A009, 9A109
+1C107a, 2B104, 9A006e,
+9A008c, 9A106b, 9A108b
 9B007, 9B117
 9A108a
 9A115a
@@ -20225,13 +20230,12 @@ ML 10h
 ML 1, ML 18
 5A001b
 1C351d
-1C351b
-1C351b
-1C351b
-1C351b
-1C351a
-1C352a
 
+Raketenantriebssysteme, HybridRaketendüsen
+Raketenmotoren, Prüfausrüstung
+Raketenmotorgehäuse
+Raketenstartausrüstung
+Raketenstufen
 Raketensysteme, Werkstoffe
 Raketentriebwerke
 Raman-Laser
@@ -20273,12 +20277,6 @@ Rettungskapseln
 Revolver
 Richtfunkausrüstung
 Ricin
-Rickettsia prowasecki
-Rickettsia quintana
-Rickettsia rickettsii
-Rickettsiae
-Rift-Valley-Fieber-Virus
-Rinderpest-Virus
 
 286
 
@@ -20290,9 +20288,21 @@ Stichwort
 
 Index
 
+Rickettsia prowasecki
+Rickettsia quintana
+Rickettsia rickettsii
+Rickettsiae
+Rift-Valley-Fieber-Virus
+Rinderpest-Virus
 Ringlaser-Kreisel, Charakterisierung
 Roboter
 
+1C351b
+1C351b
+1C351b
+1C351b
+1C351a
+1C352a
 7B002, 7B102
 ML 17e, 2B007, 2B207,
 8A002h, DEF
@@ -20344,12 +20354,6 @@ ML 1d
 3A001b
 DEF
 9E003a
-9E003a
-8C001
-ML 8b
-ML 9a, ML 9f, 8A001, 8A002
-9A002
-ML 9a
 
 Roboter für Unterwassereinsatz
 Roboter, Software für
@@ -20399,12 +20403,6 @@ Schaltfunkenstrecken
 Schaltungen
 Schaltungselement
 Schaufelblatt/Scheiben, Technologie für
-Schaufelkanal
-Schaum, syntaktischer
-Schiesspulver
-Schiffe
-Schiffsgasturbinen
-Schiffskörper
 
 287
 
@@ -20416,6 +20414,12 @@ Stichwort
 
 Index
 
+Schaufelkanal
+Schaum, syntaktischer
+Schiesspulver
+Schiffe
+Schiffsgasturbinen
+Schiffskörper
 Schiffskörper-Durchführungen
 Schiffstechnik
 Schiffstechnik, Software für
@@ -20467,13 +20471,13 @@ Schweres Wasser, Trennanlagen
 Schwerkraftgradientenmesser
 Schwerkraftgradientenmesser, Software für
 Schwerkraftmesser
-Schwerkraftmesser, Bestandteile für
-Schwerkraftmesser, Herstellungsausrüstung für
-Schwerkraftmesser, Software für
-Schwermetallfluoride
-Schwerwasserproduktion, Katalysatoren
-Schwingerreger für Vibrationsprüfung
 
+9E003a
+8C001
+ML 8b
+ML 9a, ML 9f, 8A001, 8A002
+9A002
+ML 9a
 ML 9f, 5A001c, 8A002c
 8
 8D
@@ -20525,12 +20529,6 @@ ML 7
 6A007c, 6A107
 6D003c
 6A007
-6A107
-6B007
-6D003c
-6C004e
-1A225
-2B116c
 
 288
 
@@ -20542,6 +20540,12 @@ Stichwort
 
 Index
 
+Schwerkraftmesser, Bestandteile für
+Schwerkraftmesser, Herstellungsausrüstung für
+Schwerkraftmesser, Software für
+Schwermetallfluoride
+Schwerwasserproduktion, Katalysatoren
+Schwingerreger für Vibrationsprüfung
 Schwingungsprüfausrüstung, akustische
 Seitensicht-Luftfahrzeug-Bordradarsystem (SLAR)
 Sekundär-Überwachungsradarsysteme
@@ -20551,6 +20555,12 @@ Sensor-Elemente, Akustik
 Sensorausrüstung, passive
 Sensoren
 
+6A107
+6B007
+6D003c
+6C004e
+1A225
+2B116c
 9B006
 6A008d
 6A008
@@ -20602,12 +20612,6 @@ ML 17c, ML 17 h, 1C001,
 1B001d
 1C006b
 3C001a
-6C004d
-1B001d
-3C002d
-5D002c
-7D103
-ML 21b
 
 Sensoren, optische
 Sensoren, optische, Teile für
@@ -20649,12 +20653,6 @@ Siliciumcarbid
 Siliciumcarbidfasern
 Silikone
 Silizium
-Siliziumkarbid
-Siliziumkarbidfasern
-Silylierte Photoresists
-Simulationssoftware
-Simulationssoftware für Steuerungssysteme
-Simulationssoftware, militärische
 
 289
 
@@ -20666,6 +20664,12 @@ Stichwort
 
 Index
 
+Siliziumkarbid
+Siliziumkarbidfasern
+Silylierte Photoresists
+Simulationssoftware
+Simulationssoftware für Steuerungssysteme
+Simulationssoftware, militärische
 Simulatoren für militärische Kernreaktoren
 Single-Mode-Oszillatoren
 Skalierungsfaktor
@@ -20675,6 +20679,12 @@ SLAR, Side Looking Airborne Radar
 Smart cards
 Software
 
+6C004d
+1B001d
+3C002d
+5D002c
+7D103
+ML 21b
 ML 17i
 6A205c
 7A001b, DEF
@@ -20719,19 +20729,13 @@ ML 7
 1B003
 3A001a
 3A001e, 3A201a
-2B005, 3B001, 3B002, 3D002,
-DEF
+2B005, 3B001, 3B002,
+3D002, DEF
 5B001b
 3A001a
 1B231b
 ML 2a
 3A001c
-3B002d
-5A001b, 5A002a, 5E001b
-ML 6
-ML 13
-1A002b, 1C010, 1C210, DEF
-1A002b, 1C010, 1C210, DEF
 
 Software für Akustik
 Software für allgemeine Elektronik
@@ -20773,12 +20777,6 @@ Speicherschaltungen
 Speichersysteme für Wasserstoffisotopen
 Speichertanks für flüssige Treibladungen
 Spektralanalyse
-Spektrometer zur Halbleiterprüfung
-Spektrum, gespreiztes
-Spezial-Tankfahrzeuge
-Spezialpanzerausrüstung
-Spezifische Zugfestigkeit
-Spezifischer Modul
 
 290
 
@@ -20790,6 +20788,12 @@ Stichwort
 
 Index
 
+Spektrometer zur Halbleiterprüfung
+Spektrum, gespreiztes
+Spezial-Tankfahrzeuge
+Spezialpanzerausrüstung
+Spezifische Zugfestigkeit
+Spezifischer Modul
 Spiegel mit kardanischer Aufhängung
 Spiegel, gekühlte, Bauteile für
 Spiegel, optische (Reflektoren)
@@ -20816,6 +20820,12 @@ SSR, Secondary Surveillance Radar
 Stabilisierungskreisel
 Stabilität
 
+3B002d
+5A001b, 5A002a, 5E001b
+ML 6
+ML 13
+1A002b, 1C010, 1C210, DEF
+1A002b, 1C010, 1C210, DEF
 6A004d
 6A005e
 6A004a
@@ -20867,12 +20877,6 @@ ML 9c
 7D002
 6A001a
 ML 10h
-2B003, 2B004, 2B009, 2B109,
-2B116, 2B204
-2B007, 2B207
-2B116b
-ML 10d
-7A117, 7D103, DEF
 
 Stahl, martensitaushärtender
 Stahlhelme
@@ -20897,11 +20901,6 @@ Steuereinrichtungen f. Faserwickelmasch.
 Steuerkursreferenzsysteme
 Steuerkurssensoren
 Steuerschirme
-Steuerungen
-Steuerungen für Roboter
-Steuerungen, digit., f.Vibrationsprüfung
-Steuerungsausrüstung
-Steuerungssysteme für Flugkörper
 
 291
 
@@ -20913,62 +20912,14 @@ Stichwort
 
 Index
 
-Steuerungssysteme, Herstellungsanlagen
-Steuerungssysteme, Software für
-Stickstoffdioxid/Distickstofftetroxid
-Stickstofflaser
-Stickstoffloste
-Stirling-Prozess-Motor
-Störstrahlung
-Stosswellenkanäle
-Stosswellenrohre
-Strahlausbreitung
-Strahlausrichtung
-Strahlendosimeter
-Strahlenschutzfenster
-Strahlenwaffen
-Strahlenwaffen-Systeme
-Strahlführungselemente, optische
-Strahllenkende Spiegel
-Strahllenkung
-Strahlmühlen
-Strahlruder
-Strahlsteuerungstechniken
-Strahlungsbelastung
-Strahlungsdosisleistung, kritische
-Strahlungsfeste Detektoren
-Strahlungsfeste integrierte Schaltungen
-Strahlungsfeste Sensoren
-Strahlungsfeste TV-Kameras
-Strahlungsfestigkeit
-Strahlungsgehärtete Roboter
-Strangpressen
-Streak-Elektronenröhren
-Streakkameras
-Streckeinrichtungen
-Streckziehpressen, Technologie
-Streustrahlungsmesser
-Stroboskopleuchten
-Stromerzeugungsaggregate, mobile
-Strominjektoren
-Stromquellen für hohe Leistungen
-Stromschalter
-Strömungskanäle, Technologie für
-Strontiumbariumniobat
-Stufenverbindungen für Flugkörper
-Stufungsmechanismen für Flugkörper
-Sturzhelme
-Submunition
-Substrat
-Substrate mit Photoresists
-Substrate, monolithische
-Super-High-Power-Laser
-Superkavitierende Propeller
-Superkavitierende Tragflügel
-Superlegierungen
-Superplastisches Umformen, Ausrüstung
-Superplastisches Verformen, Technologie
+Steuerungen
 
+2B003, 2B004, 2B009, 2B109,
+2B116, 2B204
+2B007, 2B207
+2B116b
+ML 10d
+7A117, 7D103, DEF
 7B103
 7D103
 1C111a
@@ -21020,10 +20971,62 @@ ML 3
 6C004a, 6C004d
 6A005f, 6E003b, DEF
 8A002o
-8A002m
-2E003b, 2E003f, 9B004, DEF
-1B003, 2E003b
-2E003b
+
+Steuerungen für Roboter
+Steuerungen, digit., f.Vibrationsprüfung
+Steuerungsausrüstung
+Steuerungssysteme für Flugkörper
+Steuerungssysteme, Herstellungsanlagen
+Steuerungssysteme, Software für
+Stickstoffdioxid/Distickstofftetroxid
+Stickstofflaser
+Stickstoffloste
+Stirling-Prozess-Motor
+Störstrahlung
+Stosswellenkanäle
+Stosswellenrohre
+Strahlausbreitung
+Strahlausrichtung
+Strahlendosimeter
+Strahlenschutzfenster
+Strahlenwaffen
+Strahlenwaffen-Systeme
+Strahlführungselemente, optische
+Strahllenkende Spiegel
+Strahllenkung
+Strahlmühlen
+Strahlruder
+Strahlsteuerungstechniken
+Strahlungsbelastung
+Strahlungsdosisleistung, kritische
+Strahlungsfeste Detektoren
+Strahlungsfeste integrierte Schaltungen
+Strahlungsfeste Sensoren
+Strahlungsfeste TV-Kameras
+Strahlungsfestigkeit
+Strahlungsgehärtete Roboter
+Strangpressen
+Streak-Elektronenröhren
+Streakkameras
+Streckeinrichtungen
+Streckziehpressen, Technologie
+Streustrahlungsmesser
+Stroboskopleuchten
+Stromerzeugungsaggregate, mobile
+Strominjektoren
+Stromquellen für hohe Leistungen
+Stromschalter
+Strömungskanäle, Technologie für
+Strontiumbariumniobat
+Stufenverbindungen für Flugkörper
+Stufungsmechanismen für Flugkörper
+Sturzhelme
+Submunition
+Substrat
+Substrate mit Photoresists
+Substrate, monolithische
+Super-High-Power-Laser
+Superkavitierende Propeller
 
 292
 
@@ -21035,8 +21038,16 @@ Stichwort
 
 Index
 
+Superkavitierende Tragflügel
+Superlegierungen
+Superplastisches Umformen, Ausrüstung
+Superplastisches Verformen, Technologie
 Supraleitend
 
+8A002m
+2E003b, 2E003f, 9B004, DEF
+1B003, 2E003b
+2E003b
 ML 18, ML 20, 1C005,
 3A001d, 3A001e, 3A201b,
 3E002c, 6A006a, 6A006h,
@@ -21117,10 +21128,6 @@ Technologie für Navigation
 Technologie für Rechner
 Technologie für Schiffstechnik
 Technologie für Sensoren
-Technologie für Telekommunikationssyteme
-Technologie für toxische Wirkstoffe
-Technologie für Transportausrüstung
-Teilchenbeschleuniger
 
 2E003f
 siehe Abschnitt E in jeder
@@ -21140,10 +21147,6 @@ ML 7, ML 18, ML 22
 4E
 8E
 6E, 7E101
-5E001
-ML 7i
-9E
-ML 19
 
 293
 
@@ -21155,10 +21158,18 @@ Stichwort
 
 Index
 
+Technologie für Telekommunikationssyteme
+Technologie für toxische Wirkstoffe
+Technologie für Transportausrüstung
+Teilchenbeschleuniger
 Teilchenstrahl-Systeme
 Teilmantelgeschoss
 Teilnehmerstaat
 
+5E001
+ML 7i
+9E
+ML 19
 ML 19b
 ML 3
 ML 10b, ML 10c, 7A003,
@@ -21218,9 +21229,6 @@ Tierpathogene Erreger
 Titan-IV-Verbindungen
 Titan-Aluminide
 Titan-Saphir(Ti:Al2O3)-Laser
-Titanbasislegierungen
-Titanlegierungen
-Titansubhydrid
 
 294
 
@@ -21267,10 +21275,6 @@ ML 20
 ML 8e
 1C002a
 6A005c
-1C002a
-1C002a, 1C002b, 1C202b,
-2A225a
-ML 8a
 
 946.202.1
 
@@ -21280,10 +21284,13 @@ Stichwort
 
 Index
 
-Torpedonetze
-Torpedos
-Toxine
+Titanbasislegierungen
+Titanlegierungen
 
+1C002a
+1C002a, 1C002b, 1C202b,
+2A225a
+ML 8a
 ML 9d
 ML 4, ML 4a
 1C351, 1C351d, 1C353b,
@@ -21337,11 +21344,11 @@ ML 10, ML 10c, 9A001,
 1C350
 ML 8a
 1C008e
-ML 8e
-ML 8e
-ML 7
-ML 7
 
+Titansubhydrid
+Torpedonetze
+Torpedos
+Toxine
 Toxinuntereinheit
 Toxische Gase
 Toxische Gase, Ausrüstung für
@@ -21387,10 +21394,6 @@ Triglycinsulfat
 Trimethylphosphit
 Trinitrophenylmethylnitramin (Tetryl)
 Triphenylen
-Triphenylwismut (TPB)
-Tris-1-(2-methyl)aziridinylphosphinoxid (MAPO)
-Tris-(2-chlorethyl)-amin
-Tris(2-chlorvinyl)-arsin
 
 295
 
@@ -21402,6 +21405,10 @@ Stichwort
 
 Index
 
+Triphenylwismut (TPB)
+Tris-1-(2-methyl)aziridinylphosphinoxid (MAPO)
+Tris-(2-chlorethyl)-amin
+Tris(2-chlorvinyl)-arsin
 Tritium
 Tritium, Herstellungsausrüstung
 Tritium, Rückgewinnungsausrüstung
@@ -21455,11 +21462,11 @@ Vakuum-Destillationskolonnen
 Vakuum-Induktionsöfen
 Vakuum-Sprytrons
 Vakuum-Zerstäubung
-Vakuumbauelemente, Technologie für
-Vakuumöfen
-Vakuumpumpen
-Vakuumröhren
 
+ML 8e
+ML 8e
+ML 7
+ML 7
 1C235
 1B231a
 1B231a
@@ -21513,10 +21520,6 @@ ML 17a, 8A002q
 2B226
 3A228a
 1C002b, DEF
-3E002a
-2B226, 2B227, 2D201
-2B231, 2B350i
-3A001b, 3A228
 
 296
 
@@ -21528,6 +21531,10 @@ Stichwort
 
 Index
 
+Vakuumbauelemente, Technologie für
+Vakuumöfen
+Vakuumpumpen
+Vakuumröhren
 Vakuumzerstäubung
 Variola-Virus
 Vektorprozessoren
@@ -21551,6 +21558,10 @@ Verbrennungseinrichtungen für chem. Kampfstoffe
 Verbrennungsregelung für Triebwerke
 Verbundwerkstoff-Strukturen
 
+3E002a
+2B226, 2B227, 2D201
+2B231, 2B350i
+3A001b, 3A228
 1C002b, DEF
 1C351a
 3A001a
@@ -21576,14 +21587,14 @@ ML 15, 6A002a
 1B001c, 1B101, 1B201,
 1B901, 1C010, 6A004a
 9A110
-1A002, 1A202, 1B001, 1B101,
-1B201, 1B901, 1C007, 1C010,
-1C107b, 1C210, 1D002,
-1E002c, 1E103, 2B001,
-2B104, 2B201, 2E003f,
-6A004, 8A002h, 8A002o,
-9A008b, 9A010, 9A110,
-9E003, DEF
+1A002, 1A202, 1B001,
+1B101, 1B201, 1B901, 1C007,
+1C010, 1C107b, 1C210,
+1D002, 1E002c, 1E103,
+2B001, 2B104, 2B201,
+2E003f, 6A004, 8A002h,
+8A002o, 9A008b, 9A010,
+9A110, 9E003, DEF
 1C107b
 1A202
 1B001, 1B101, 1B201
@@ -21604,10 +21615,6 @@ Anmerkung zu Kat. 5, Teil 2
 1A001a, 1A001c
 ML 11, 5A002
 8A002a
-3A001b
-5A001b
-5B001b, 5E001c
-1B001d
 
 Verbundwerkstoff-Strukturen für Raumfahrzeuge
 Verbundwerkstoffe
@@ -21632,10 +21639,6 @@ Verkauf über elektronische Medien
 Verschlüsse für Luftfahrzeuge
 Verschlüsselungsverfahren
 Versorgungskabel für Tauchfahrzeuge
-Verstärker
-Verstärker, regenerative
-Verstärkung, optische
-Verstärkungsfasern, Herstellungsausrüst.
 
 297
 
@@ -21647,6 +21650,10 @@ Stichwort
 
 Index
 
+Verstärker
+Verstärker, regenerative
+Verstärkung, optische
+Verstärkungsfasern, Herstellungsausrüst.
 Verstellbare Blattprofilgeometrie
 Verstellpropeller
 Versuchsmodelle, physische
@@ -21700,11 +21707,11 @@ Wanderfeldröhren
 Wandler
 Wandlerschaltungen
 Wandlungselemente
-Wärmebild-Ausrüstung
-Wärmeleitrohre
-Wärmequellen, nukleare
-Wärmetauscher
 
+3A001b
+5A001b
+5B001b, 5E001c
+1B001d
 7E004c, DEF
 8A002o
 ML 19e
@@ -21758,10 +21765,6 @@ ML 5a
 6A001a
 3A001a
 6A001a
-ML 15d
-9A006a
-1C012
-2B350d
 
 298
 
@@ -21773,6 +21776,10 @@ Stichwort
 
 Index
 
+Wärmebild-Ausrüstung
+Wärmeleitrohre
+Wärmequellen, nukleare
+Wärmetauscher
 Wasser-Schwefelwasserstoff-Austauschkolonnen
 Wasserbomben
 Wasserschraubenpropeller
@@ -21788,6 +21795,10 @@ Webmaschinen
 Wellenlängen-Multiplex-Techniken
 Weltraumgeeignet
 
+ML 15d
+9A006a
+1C012
+2B350d
 1B229
 ML 4a
 8A002o
@@ -21841,10 +21852,6 @@ ML 7
 1C117, 1C226
 1C226
 1C004, 1C226, 2A225a
-1C354a
-1C354a
-1C354a
-3A229b
 
 Weltraumgeeignete Bauteile
 Weltraumgeeignete Detektoren
@@ -21884,10 +21891,6 @@ Wismut
 Wolfram
 Wolframcarbid
 Wolframlegierungen
-Xanthomonas albilineans
-Xanthomonas campestries
-Xanthomonas citri
-Xenon-Blitzlampentreiber
 
 299
 
@@ -21899,6 +21902,10 @@ Stichwort
 
 Index
 
+Xanthomonas albilineans
+Xanthomonas campestries
+Xanthomonas citri
+Xenon-Blitzlampentreiber
 Yersinia pestis
 Yttriumoxid
 Zeckenenzephalitis-Virus
@@ -21921,6 +21928,10 @@ Zielsuchsysteme
 Zielüberwachungssysteme
 Zielverfolgungssysteme
 
+1C354a
+1C354a
+1C354a
+3A229b
 1C351c
 2A225a
 1C351a
