@@ -3,13 +3,13 @@ jurisdiction: "AR"
 number: "211.1"
 title: "Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches"
 lang: "de"
-version: "1998-07-01"
-source: "https://www.lexfind.ch/tolv/186927/de"
+version: "2001-01-01"
+source: "https://www.lexfind.ch/tolv/186920/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2298"
 format: "pdf"
 ---
 
-674
+736
 
 Ausserrhodische Gesetzessammlung
 
@@ -17,20 +17,19 @@ Ausserrhodische Gesetzessammlung
 
 Gesetz
 über die Einführung
-des Schweizerischen Zivilgesetzbuches
-(EG zum ZGB)
-Änderung vom 27. April 1997
-Die Landsgemeinde des Kantons Appenzell A.Rh.
-beschliesst:
+des Schweizerischen Zivilgesetzbuches1)
+Änderung vom 21. Mai 2000
+Die Stimmberechtigten des Kantons Appenzell A.Rh.
+beschliessen:
 
 I.
-Das Gesetz vom 27. April 1969 über die Einführung des Schweizerischen Zivilgesetzbuches (EG zum ZGB) wird wie folgt geändert:
-Art. 249 Abs. 2, 2. Teilsatz: Aufgehoben
-Art. 276–278: Aufgehoben
-Art. 279 Abs. 1: Die weiteren zur Einführung des Grundbuches notwendigen
-Weisungen werden im Rahmen der Vorschriften des Bundes
-vom Regierungsrat erlassen.
-Abs. 2: Aufgehoben.
+Das Gesetz vom 27. April 1969 über die Einführung des Schweizerischen
+Zivilgesetzbuches (EG zum ZGB) wird wie folgt geändert:
+Art. 234 Abs. 2 wird aufgehoben.
 
 II.
-Die Änderung tritt am 1. Juli 1998 in Kraft.
+Die Änderung tritt am 1. Januar 2001 in Kraft.
+
+1)
+
+SR 210
