@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/154"
 title: "Verordnung vom 14. Dezember 1998 über das Immobilienmanagement und die Logistik des Bundes (VILB)"
 short: "VILB"
 lang: "de"
-version: "1999-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/154/19990101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-154-19990101-de-pdf-a.pdf"
+version: "2000-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/154/20000401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-154-20000401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ die Logistik des Bundes
 172.010.21
 
 (VILB)
-vom 14. Dezember 1998 (Stand am 23. März 1999)
+vom 14. Dezember 1998 (Stand am 16. Mai 1999)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 43 Absätze 2 und 3 sowie 47 Absatz 2 des Regierungs- und
@@ -54,8 +54,7 @@ Art. 3
 
 Zweck
 
-Mit seinem Immobilienmanagement und seiner Logistik will der Bund die langfristige
-Kosten-Nutzen-Optimierung in diesen Bereichen sicherstellen.
+Mit seinem Immobilienmanagement und seiner Logistik will der Bund die langfristige Kosten-Nutzen-Optimierung in diesen Bereichen sicherstellen.
 
 AS 1999 1167
 SR 172.010
@@ -86,29 +85,28 @@ des Bundes stehen.
 3 Als zivile Immobilien gelten alle Immobilien, die weder militärischen Zwecken
 
 dienen noch für die Aufgabenerfüllung im Bereich der Eidgenössischen Technischen
-Hochschulen (ETH-Bereich) bestimmt sind. Zu den zivilen Immobilien gehören auch
-die Immobilien, welche für die Aufgabenerfüllung der Eidgenössischen Gerichte und
-der ausserparlamentarischen Kommissionen nach Artikel 57 Absatz 2 RVOG
-bestimmt sind.
+Hochschulen (ETH-Bereich) bestimmt sind. Zu den zivilen Immobilien gehören
+auch die Immobilien, welche für die Aufgabenerfüllung der Eidgenössischen
+Gerichte und der ausserparlamentarischen Kommissionen nach Artikel 57 Absatz 2
+RVOG bestimmt sind.
 4 Als militärische Immobilien gelten alle Immobilien des Eidgenössischen Departe-
 
 mentes für Verteidigung, Bevölkerungsschutz und Sport (VBS), mit Ausnahme der
 Immobilien in folgenden Bereichen: Verwaltung des VBS in der Region Bern,
 Bevölkerungsschutz sowie Sport.
-5 Als Immobilien
+5 Als
 
-des ETH-Bereichs gelten alle Immobilien, die für die Aufgabenerfüllung des ETH-Bereichs bestimmt sind.
+Immobilien des ETH-Bereichs gelten alle Immobilien, die für die Aufgabenerfüllung des ETH-Bereichs bestimmt sind.
 Art. 5
 
 Begriffe
 
 1 Das Immobilienmanagement umfasst die Gesamtheit aller Massnahmen zur De-
 
-ckung des Raumbedarfs der Bundesverwaltung sowie zur Wahrung der Interessen des
-Bundes als Liegenschaftseigentümer und -besitzer sowie als Bauherr.
-2 Als Benutzerorganisationen werden die organisatorischen Einheiten bezeichnet, die
-
-eine Immobilie nutzen.
+ckung des Raumbedarfs der Bundesverwaltung sowie zur Wahrung der Interessen
+des Bundes als Liegenschaftseigentümer und -besitzer sowie als Bauherr.
+2 Als Benutzerorganisationen werden die organisatorischen Einheiten bezeichnet,
+die eine Immobilie nutzen.
 
 2. Abschnitt: Bau- und Liegenschaftsorgane
 Art. 6
@@ -130,23 +128,24 @@ b.
 der Rat der Eidgenössischen Technischen Hochschulen (ETH-Rat) für
 Immobilien des ETH-Bereichs; der ETH-Rat legt die entsprechenden Verantwortlichkeiten innerhalb des ETH-Bereichs im Einzelnen fest;
 
-Immobilienmanagement und die Logistik des Bundes
-
 c.
+
+Die Untergruppe Planung des Generalstabes zusammen mit dem Bundesamt
+für Armeematerial und Bauten der Gruppe Rüstung für militärische Immo-
+
+Immobilienmanagement und die Logistik des Bundes
 
 172.010.21
 
-Die Untergruppe Planung des Generalstabes zusammen mit dem Bundesamt
-für Armeematerial und Bauten der Gruppe Rüstung für militärische Immobilien sowie für die Führungsanlagen der Landesregierung. Das VBS legt die
+bilien sowie für die Führungsanlagen der Landesregierung. Das VBS legt die
 Verantwortlichkeiten der BLO sowie der Benutzerorganisationen im Einzelnen in Weisungen fest.
-
 2 Für Immobilien mit gemischter Zweckbestimmung bestimmt sich die Verantwort-
 
 lichkeit nach dem überwiegenden Teil der Zweckbestimmung.
 3 Besteht im Einzelfall Unklarheit über die Verantwortlichkeit und findet sich keine
 
-Einigung, ist die Frage zwischen den beteiligten Departementen zu regeln. Kann keine
-Lösung gefunden werden, entscheidet der Vorsteher des Eidgenössischen
+Einigung, ist die Frage zwischen den beteiligten Departementen zu regeln. Kann
+keine Lösung gefunden werden, entscheidet der Vorsteher des Eidgenössischen
 Finanzdepartementes (EFD).
 4 Die
 
@@ -156,10 +155,10 @@ Art. 7
 
 Hauptaufgaben
 
-1 Die BLO sind in ihrem Zuständigkeitsbereich verantwortlich für die strategische und
+1 Die BLO sind in ihrem Zuständigkeitsbereich verantwortlich für die strategische
 
-operative Steuerung des Immobilienmanagements. Sie erfüllen insbesondere folgende
-Aufgaben:
+und operative Steuerung des Immobilienmanagements. Sie erfüllen insbesondere
+folgende Aufgaben:
 a. Bedürfnisüberprüfung: Sie erarbeiten zu Handen der Benutzerorganisationen
 Vorgaben für die Formulierung der Bedürfnisse und überprüfen die angemeldeten Bedürfnisse auf Rechtmässigkeit, Zweckmässigkeit, Wirtschaftlichkeit und
 Finanzierbarkeit;
@@ -178,35 +177,33 @@ führen sie die Projekte für Bau, Rückbau, Umbau und Instandsetzung
 von Immobilien zu optimalen Bedingungen und entsprechend den
 Anforderungen des jeweiligen Pflichtenheftes;
 f. Objektmanagement:
-1. Objektbewirtschaftung: Sie gewährleisten eine in Bezug auf Kosten und
-Nutzen optimierte Bewirtschaftung der Objekte über deren Lebensdauer,
+1. Objektbewirtschaftung: Sie gewährleisten eine in Bezug auf Kosten
+und Nutzen optimierte Bewirtschaftung der Objekte über deren
+Lebensdauer,
 2. Belegungsplanung: Sie sind zuständig für die optimale Belegung der
 Immobilien,
-
+3. Objektbetrieb: Sie sichern den effizienten, störungsfreien und benutzerorientierten Betrieb der Objekte,
 3
 
 172.010.21
-3.
+
 4.
 
 Organisation der Bundesverwaltung
 
-Objektbetrieb: Sie sichern den effizienten, störungsfreien und benutzerorientierten Betrieb der Objekte,
 Objekt-«Kleinunterhalt»: Sie stellen durch Instandhaltungsmassnahmen
 die Gebrauchsfähigkeit der Objekte sicher.
 
-2 Im Rahmen einer rollenden Mehrjahresplanung erarbeiten sie strategische Ziele und
+2 Im Rahmen einer rollenden Mehrjahresplanung erarbeiten sie strategische Ziele
+und legen, auf diese abgestimmt, jedes Jahr die operativen Ziele fest.
 
-legen, auf diese abgestimmt, jedes Jahr die operativen Ziele fest.
 Art. 8
 
 Befugnisse
 
 1 Die BLO können im Rahmen der von den eidgenössischen Räten bewilligten Ver-
 
-pflichtungs- und Zahlungskredite sowie der Vorgaben des zuständigen Departementes
-in ihrem Zuständigkeitsbereich alle Geschäfte selbstständig erledigen. Insbesondere
-sind dies:
+pflichtungs- und Zahlungskredite sowie der Vorgaben des zuständigen Departementes in ihrem Zuständigkeitsbereich alle Geschäfte selbstständig erledigen. Insbesondere sind dies:
 a.
 
 Kauf und Verkauf von Immobilien sowie Begründung, Änderung, Ausübung
@@ -242,13 +239,12 @@ h.
 
 Beauftragung von Dritten.
 
-2 Sie können auf vertraglicher Basis und zu kostendeckenden Preisen auch Leistungen
+2 Sie können auf vertraglicher Basis und zu kostendeckenden Preisen auch Leistun-
 
-erbringen für:
+gen erbringen für:
 a.
 
-Einheiten der dezentralen Bundesverwaltung nach Anhang RVOV mit eigener
-Rechtspersönlichkeit und eigener Rechnung;
+Einheiten der dezentralen Bundesverwaltung nach Anhang RVOV mit eigener Rechtspersönlichkeit und eigener Rechnung;
 
 b.
 
@@ -262,18 +258,19 @@ ben übertragen.
 Art. 9
 1 Die Benutzerorganisationen formulieren ihre Bedürfnisse betreffend das Immobili-
 
-enmanagement und melden die Bedürfnisse, welche durch die vom zuständigen BLO
-bezeichnete Stelle genehmigt wurden, unter Beilage einer nachvollziehbaren
+enmanagement und melden die Bedürfnisse, welche durch die vom zuständigen
+BLO bezeichnete Stelle genehmigt wurden, unter Beilage einer nachvollziehbaren
 Begründung dem BLO.
+
 4
 
 Immobilienmanagement und die Logistik des Bundes
 
 172.010.21
 
-2 Sie wirken im Rahmen der Vorgaben der BLO bei der Erfüllung von Aufgaben nach
+2 Sie wirken im Rahmen der Vorgaben der BLO bei der Erfüllung von Aufgaben
 
-dieser Verordnung mit.
+nach dieser Verordnung mit.
 
 4. Abschnitt: Koordination und Zusammenarbeit
 Art. 10
@@ -327,12 +324,12 @@ effiziente Zusammenarbeit zwischen den BLO;
 
 b.
 
-Förderung des Erfahrungsaustausches zwischen den BLO und den Vertretern
-anderer Institutionen im Bau- und Liegenschaftsbereich;
+Förderung des Erfahrungsaustausches zwischen den BLO und den Vertretern anderer Institutionen im Bau- und Liegenschaftsbereich;
 
 c.
 
-einheitliche Vertretung der Bundesverwaltung gegenüber anderen öffentlichen Institutionen sowie gemeinsamer Auftritt der BLO gegenüber der Bauwirtschaft;
+einheitliche Vertretung der Bundesverwaltung gegenüber anderen öffentlichen Institutionen sowie gemeinsamer Auftritt der BLO gegenüber der
+Bauwirtschaft;
 
 d.
 
@@ -357,15 +354,14 @@ a.
 
 Technische Normen;
 
+b.
+
+Beschaffungs- und Vertragswesen;
 5
 
 172.010.21
 
 Organisation der Bundesverwaltung
-
-b.
-
-Beschaffungs- und Vertragswesen;
 
 c.
 
@@ -379,8 +375,7 @@ Bauten mit Schutz gegen Waffenwirkungen.
 
 a.
 
-gemeinsame Empfehlungen für die drei BLO und die Benutzerorganisationen
-erlassen;
+gemeinsame Empfehlungen für die drei BLO und die Benutzerorganisationen erlassen;
 
 b.
 
@@ -441,8 +436,7 @@ Aufgaben und Befugnisse der KBOB
 
 1 Die
 
-KBOB wahrt die Interessen ihrer Mitglieder als Bauherr sowie Liegenschaftseigentümer und -besitzer. Sie orientiert sich dabei an den Zielen und Aufgaben
-der DBLO nach Artikel 11 Absätze 1 und 2.
+KBOB wahrt die Interessen ihrer Mitglieder als Bauherr sowie Liegenschaftseigentümer und -besitzer. Sie orientiert sich dabei an den Zielen und Aufgaben der DBLO nach Artikel 11 Absätze 1 und 2.
 2 Sie kann im Rahmen des Immobilienmanagements:
 
 6
@@ -477,8 +471,7 @@ vorhaben seines BLO im Bereich Immobilienmanagement jährlich in einer Baubotsch
 Spezifikationsbereichen:
 a.
 
-ein Gesamtkredit für alle Vorhaben, die Ausgaben von mehr als 10 Millionen
-Franken im Einzelfall erfordern, mit Erläuterungen für jedes einzelne
+ein Gesamtkredit für alle Vorhaben, die Ausgaben von mehr als 10 Millionen Franken im Einzelfall erfordern, mit Erläuterungen für jedes einzelne
 Vorhaben;
 
 b.
@@ -516,17 +509,16 @@ Finanzielle Steuerung
 1 Die BLO erstellen für ihren jeweiligen Zuständigkeitsbereich jährlich rollend eine
 
 vierjährige sowie eine längerfristige Investitionsplanung für das Immobilienmanagement.
-2 Planungen mit grossen finanziellen Auswirkungen, insbesondere die vierjährige und
+2 Planungen mit grossen finanziellen Auswirkungen, insbesondere die vierjährige
 
-die längerfristige Investitionsplanung, Gesamtkonzepte sowie Ausgaben von mehr als
-10 Millionen Franken im Einzelfall, sind der Eidgenössischen Finanzverwaltung
-(EFV) rechtzeitig zur Stellungnahme zu unterbreiten.
+und die längerfristige Investitionsplanung, Gesamtkonzepte sowie Ausgaben von
+mehr als 10 Millionen Franken im Einzelfall, sind der Eidgenössischen Finanzverwaltung (EFV) rechtzeitig zur Stellungnahme zu unterbreiten.
 Art. 17
 
 Weitergehende Regelungen
 
-Die DBLO erarbeitet unter Beizug der EFV die nötigen Weisungen des EFD für eine
-einheitliche Kreditordnung der BLO.
+Die DBLO erarbeitet unter Beizug der EFV die nötigen Weisungen des EFD für
+eine einheitliche Kreditordnung der BLO.
 
 7
 
@@ -553,33 +545,34 @@ der Eidgenössischen Gerichte;
 
 c.
 
-der ausserparlamentarischen Kommissionen nach Artikel 57 Absatz 2 RVOG.
+der ausserparlamentarischen Kommissionen nach Artikel 57 Absatz 2
+RVOG.
 
 2 Es beschafft dabei Güter und güternahe Dienstleistungen in folgenden Bereichen:
-
-Mobiliar, Haushalt, Bürobedarf, Publikationen, Drucksachen, Bürotechnik sowie –
-soweit sie nicht dem Armeebedarf zuzurechnen sind – Informatik- und Telekommunikationsmittel.
+Mobiliar, Haushalt, Bürobedarf, Publikationen, Drucksachen und Bürotechnik. Für
+den Bereich der Informatik- und Telekommunikationsmittel beschafft es Güter
+sowie güternahe und generelle Dienstleistungen, soweit diese nicht dem Armeebedarf zuzurechnen sind.3
 3 Es erbringt zudem Dienstleistungen insbesondere in den Bereichen Kopierservice,
 
 Mikrofilm, Fotoservice, Leihmaterial, Massenversände, Spedition und Entsorgung
 der beschafften Güter sowie Transport- und Kurierwesen.
 4 Es ist im weiteren verantwortlich für den Verkauf und die Abgabe der durch die
-
 zuständigen Bundesstellen zur Veröffentlichung freigegebenen Publikationen und
 Drucksachen an andere Bundesstellen und die Öffentlichkeit.
+
 Art. 19
 
 Weitere Einzelaufgaben
 
-1 Das BBL trifft vorsorgliche Massnahmen, um die Bezüger nach Artikel 18 Absatz 1
+1 Das
 
-in Zeiten erschwerter Versorgung und in ausserordentlichen Lagen mit den
+BBL trifft vorsorgliche Massnahmen, um die Bezüger nach Artikel 18
+Absatz 1 in Zeiten erschwerter Versorgung und in ausserordentlichen Lagen mit den
 notwendigen Gütern versorgen zu können.
-2 Es
-
-besorgt den internationalen Schriftenaustausch nach der Übereinkunft vom
-15. März 18863 betreffend den internationalen Austausch der amtlichen Erlasse und
+2 Es besorgt den internationalen Schriftenaustausch nach der Übereinkunft vom
+15. März 18864 betreffend den internationalen Austausch der amtlichen Erlasse und
 anderer Publikationen.
+
 Art. 20
 
 Befugnisse
@@ -587,34 +580,33 @@ Befugnisse
 1 Das EFD beantragt für alle Vorhaben des BBL nach den Artikeln 18 und 19, mit
 
 Ausnahme des ETH-Bereichs, die erforderlichen Verpflichtungs- und Zahlungskredite.
-2 Das BBL kann, unter Vorbehalt der Verordnung vom 11. Dezember 19894 über das
-
-Bundesamt für Informatik und über die Koordination der Informatik in der Bundesverwaltung (VINFBV), alle Geschäfte nach den Artikeln 18 und 19 selbstständig
-erledigen. Insbesondere sind dies:
-Vergabe von Liefer- und Dienstleistungsaufträgen;
 
 3
 4
 
 8
 
+Fassung gemäss Anhang Ziff. II 3 der Bundesinformatikverordnung vom 23. Febr. 2000,
+in Kraft seit 1. April 2000 (SR 172.010.58).
 SR 0.434.1
-SR 172.010.58
 
 Immobilienmanagement und die Logistik des Bundes
 
 172.010.21
 
-Verwaltung der Verpflichtungs- und Zahlungskredite sowie deren betragsmässige
-Aufteilung auf die Bedarfsstellen.
+2 Das BBL kann, unter Vorbehalt der Bundesinformatikverordnung vom 23. Februar
+
+20005 (BInfV), alle Geschäfte nach den Artikeln 18 und 19 selbstständig erledigen.
+Insbesondere sind dies:6
+a. Vergabe von Liefer- und Dienstleistungsaufträgen;
+b. Verwaltung der Verpflichtungs- und Zahlungskredite sowie deren betragsmässige Aufteilung auf die Bedarfsstellen.
 3 Das BBL kann Bedarfsstellen im Rahmen von Vereinbarungen Aufgaben übertragen
 4 Das BBL kann in bestimmten Bereichen auf vertraglicher Basis und zu kosten-
 
 deckenden Preisen die Bedürfnisse folgender Stellen nach Gütern und Dienstleistungen nach Artikel 18 Absätze 2 und 3 decken:
 a.
 
-Einheiten der dezentralen Bundesverwaltung nach Anhang RVOV mit eigener
-Rechtspersönlichkeit und eigener Rechnung;
+Einheiten der dezentralen Bundesverwaltung nach Anhang RVOV mit eigener Rechtspersönlichkeit und eigener Rechnung;
 
 b.
 
@@ -656,18 +648,12 @@ Verkehrswertschätzungen und Rechtsberatung.
 
 Center SAP der Bundesverwaltung (CCSAP BV).
 
-5. Kapitel: Schlussbestimmungen
-Art. 22
+5
+6
 
-Vollzug
-
-1 Die BLO erlassen für ihren jeweiligen Zuständigkeitsbereich die zum Vollzug dieser
-
-Verordnung im Bereich des Immobilienmanagements notwendigen Weisungen. Die
-Artikel 6 und 14 bleiben vorbehalten.
-2 Das BBL erlässt darüber hinaus Weisungen für den Bereich Logistik. Vorbehalten
-
-bleibt die VINFBV.
+SR 172.010.58
+Fassung gemäss Anhang Ziff. II 3 der Bundesinformatikverordnung vom 23. Febr. 2000,
+in Kraft seit 1. April 2000 (SR 172.010.58).
 
 9
 
@@ -675,6 +661,18 @@ bleibt die VINFBV.
 
 Organisation der Bundesverwaltung
 
+5. Kapitel: Schlussbestimmungen
+Art. 22
+
+Vollzug
+
+1 Die BLO erlassen für ihren jeweiligen Zuständigkeitsbereich die zum Vollzug die-
+
+ser Verordnung im Bereich des Immobilienmanagements notwendigen Weisungen.
+Die Artikel 6 und 14 bleiben vorbehalten.
+2 Das BBL erlässt darüber hinaus Weisungen für den Bereich Logistik. Vorbehalten
+
+bleibt die BInfV.7
 3 Die
 
 DBLO und die KBOB legen die Detailorganisation für ihren jeweiligen
@@ -685,38 +683,43 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1999 in Kraft.
 
+7
+
 10
+
+Fassung des Satzes gemäss Anhang Ziff. II 3 der Bundesinformatikverordnung vom
+23. Febr. 2000, in Kraft seit 1. April 2000 (SR 172.010.58).
 
 Immobilienmanagement und die Logistik des Bundes
 
 172.010.21
+
 Anhang
 
 Aufhebung und Änderung bisherigen Rechts
 1. Es werden aufgehoben:
-a. die Bauverordnung vom 18. Dezember 19915;
-b. die Verordnung vom 21. Dezember 19946 über die Eidgenössische Drucksachenund Materialzentrale.
-2. Die Verordnung vom 11. Dezember 19957 über das öffentliche Beschaffungswesen
-wird wie folgt geändert:
+a. die Bauverordnung vom 18. Dezember 19918;
+b. die Verordnung vom 21. Dezember 19949 über die Eidgenössische Drucksachen- und Materialzentrale.
+2. Die Verordnung vom 11. Dezember 199510 über das öffentliche Beschaffungswesen wird wie folgt geändert:
 Art. 61 Abs. 3
 ...
 Art. 65
 ...
-3. Die Verordnung ETH-Bereich vom 13. Januar 19938 wird wie folgt geändert:
+3. Die Verordnung ETH-Bereich vom 13. Januar 199311 wird wie folgt geändert:
 Art. 1 Abs. 1 Bst. d, e und f und 2
 ...
 Art. 10 Abs. 2
 Aufgehoben
-4. Die Militärorganisationsverordnung vom 18. Oktober 19959 wird wie folgt geändert:
+4. Die Militärorganisationsverordnung vom 18. Oktober 199512 wird wie folgt geändert:
 Art. 13 Bst. b
 ...
 Art. 43 Bst. b
 ...
-5
-6
-7
 8
 9
+10
+11
+12
 
 [AS 1992 366, 1997 2779 Ziff. II 6]
 [AS 1995 165 4085, 1997 2779 Ziff. II 9]
@@ -730,11 +733,11 @@ SR 510.21. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
 
 Organisation der Bundesverwaltung
 
-5. Die Finanzhaushaltverordnung vom 11. Juni 199010 wird wie folgt geändert:
+5. Die Finanzhaushaltverordnung vom 11. Juni 199013 wird wie folgt geändert:
 Art. 30 Abs. 1 zweiter Satz
 ...
 
-10
+13
 
 12
 
