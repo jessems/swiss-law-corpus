@@ -4,8 +4,8 @@ sr: "784.106.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/514_514_514"
 title: "Ordinanza dell'Ufficio federale delle comunicazioni del 22 dicembre 1997 sulle tasse nel settore delle telecomunicazioni"
 lang: "it"
-version: "2001-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/514_514_514/20011201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-514_514_514-20011201-it-pdf-a.pdf"
+version: "2002-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/514_514_514/20020701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-514_514_514-20020701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sulle tasse nel settore delle telecomunicazioni
 
 784.106.11
 
-del 22 dicembre 1997 (Stato 28 dicembre 2001)
+del 22 dicembre 1997 (Stato 30 luglio 2002)
 
 L’Ufficio federale delle comunicazioni,
 visto l’articolo 29 dell’ordinanza del 6 ottobre 19971 sulle tasse nel settore delle telecomunicazioni (OTST);
@@ -29,8 +29,7 @@ Consultazione degli accordi e delle decisioni in materia
 di interconnessione
 
 Per la consultazione degli accordi e delle decisioni in materia di interconnessione
-viene riscossa una tassa amministrativa compresa tra 100 e 500 franchi, calcolata
-secondo il tempo impiegato in base a una tariffa oraria di 75 franchi.
+viene riscossa una tassa amministrativa compresa tra 100 e 500 franchi, calcolata secondo il tempo impiegato in base a una tariffa oraria di 75 franchi.
 Art. 1a3
 
 Consultazione degli accordi e delle decisioni in materia di diritto
@@ -95,22 +94,22 @@ del servizio radiotelefonico mobile marittimo
 La tassa di base ammonta a 30 franchi e la tassa per materia a 40 franchi.
 Art. 67
 
-Esame per l’ottenimento del certificato limitato per operatori
-delle radiocomunicazioni (Restricted Operators Certificate)
+Esame per l’ottenimento del certificato limitato per la navigazione da
+diporto (Short Range Certificate)8
 
 Le tasse ammontano a:
 a.
 
 tassa di base: 90 franchi;
 
-b.8 esame pratico: 75 franchi;
+b.9 esame pratico: 75 franchi;
 c.
 
 materia teorica «Regolamenti e disposizioni»: 40 franchi;
 
-d.9 materia teorica «Procedure GMDSS, stabilimento della comunicazione e
+d.10 materia teorica «Procedure GMDSS, stabilimento della comunicazione e
 svolgimento del traffico in radiotelefonia »: 35 franchi;
-e.10 materia teorica «Trasmissione e ricezione di messaggi GMDSS»: 35 franchi.
+e.11 materia teorica «Trasmissione e ricezione di messaggi GMDSS»: 35 franchi.
 
 5
 6
@@ -118,12 +117,14 @@ e.10 materia teorica «Trasmissione e ricezione di messaggi GMDSS»: 35 franchi.
 8
 9
 10
+11
 
 2
 
 RS 784.102.1
 RS 784.106.12
 Nuovo testo giusta il n. I dell’O dell’UFCOM del 4 dic. 2000 (RU 2000 3034).
+Nuovo testo giusta il n. I dell’O dell'UFCOM del 14 giu. 2002 (RU 2002 2128).
 Nuovo testo giusta il n. I dell’O dell’UFCOM del 7 nov. 2001 (RU 2001 3396).
 Nuovo testo giusta il n. I dell’O dell’UFCOM del 7 nov. 2001 (RU 2001 3396).
 Nuovo testo giusta il n. I dell’O dell’UFCOM del 7 nov. 2001 (RU 2001 3396).
@@ -135,7 +136,7 @@ Art. 7
 784.106.11
 
 Esame per l’ottenimento del certificato generale
-per la navigazione da diporto (Long Range Certificate)11
+per la navigazione da diporto (Long Range Certificate)12
 
 1 Le tasse per l’esame completo ammontano a:
 
@@ -151,9 +152,9 @@ c.
 
 materia teorica «Regolamenti e disposizioni»: 40 franchi;
 
-d.12 materia teorica «Procedure GMDSS, stabilimento della comunicazione e
+d.13 materia teorica «Procedure GMDSS, stabilimento della comunicazione e
 svolgimento del traffico in radiotelefonia»: 35 franchi;
-e.13 materia teorica «Trasmissione e ricezione di messaggi GMDSS»: 35 franchi.14
+e.14 materia teorica «Trasmissione e ricezione di messaggi GMDSS»: 35 franchi.15
 2 Le tasse per l’esame complementare ammontano a:
 
 a.
@@ -162,62 +163,82 @@ tassa di base: 30 franchi;
 
 b.
 
-esame pratico: 100 franchi.
+esame pratico: 100 franchi;
 
-Art. 8
+c.16 materia teorica «Procedura GMDSS, stabilimento della comunicazione e
+svolgimento del traffico in radiotelefonia»: 35 franchi.
+Art. 817
 
-Esame per l’ottenimento del certificato di radiotelefonista OUC
-per le radiocomunicazioni della navigazione interna
+Esame per l’ottenimento del certificato di radiotelefonista OUC per
+le radiocomunicazioni della navigazione interna
 
-La tassa globale ammonta a 50 franchi.
-Art. 915
+La tassa di base ammonta a 30 franchi e la tassa per l’esame teorico a 40 franchi.
+Art. 918
 
 Esame per l’ottenimento del certificato di radioamatore principiante,
 del certificato di radiotelefonista e del certificato di radiotelegrafista
-per radioamatori16
+per radioamatori19
 
 La tassa base ammonta a 75 franchi e la tassa per materia a 20 franchi.
-Art. 10
+Art. 9a20
 
-Copia del certificato
+Radioboa di emergenza
 
-Una tassa di 40 franchi è percepita per allestire la copia di un certificato di capacità
-ai sensi dell’articolo 12 capoverso 1 lettere a-f dell’ordinanza dell’Ufficio federale
-delle comunicazioni del 9 dicembre 199717 sulla gestione delle frequenze e sulle
-concessioni di radiocomunicazione.
-Art. 11
+È riscossa una tassa di registrazione unica di 50 franchi quando una radioboa di
+emergenza (EPIRB) è utilizzata come unico equipaggiamento di radiocomunicazione a bordo di un panfilo.
 
-Rilascio di documenti stampati
-
-La tassa amministrativa percepita copre i costi di produzione e di distribuzione dei
-documenti stampati che non possono essere ordinati presso l’Ufficio centrale federale degli stampati e del materiale.
-11
 12
 13
 14
 15
 16
 17
+18
+19
+20
 
 Nuovo testo giusta il n. I dell’O dell’UFCOM del 6 dic. 2000 (RU 2000 3034).
 Nuovo testo giusta il n. I dell’O dell’UFCOM del 7 nov. 2001 (RU 2001 3396).
 Nuovo testo giusta il n. I dell’O dell’UFCOM del 7 nov. 2001 (RU 2001 3396).
 Nuovo testo giusta il n. I dell’O dell’UFCOM del 6 dic. 2000 (RU 2000 3034).
+Introdotta dal n. I dell’O dell'UFCOM del 14 giu. 2002 (RU 2002 2128).
+Nuovo testo giusta il n. I dell’O dell'UFCOM del 14 giu. 2002 (RU 2002 2128).
 Nuovo testo giusta il n. I dell’O dell’UFCOM del 15 dic. 1998, in vigore dal 1° feb. 1999
 (RU 1999 385).
 Nuovo testo giusta il n. I dell’O dell’UFCOM del 6 dic. 2000 (RU 2000 3034).
-RS 784.102.11
+Introdotto dal n. I dell’O dell'UFCOM del 14 giu. 2002 (RU 2002 2128).
 
 3
 
 784.106.11
 
-Art. 12
+Art. 10
 
 Telecomunicazioni
+
+Copia del certificato
+
+Una tassa di 40 franchi è percepita per allestire la copia di un certificato di capacità
+ai sensi dell’articolo 12 capoverso 1 lettere a-f dell’ordinanza dell’Ufficio federale
+delle comunicazioni del 9 dicembre 199721 sulla gestione delle frequenze e sulle
+concessioni di radiocomunicazione.
+Art. 11
+
+Rilascio di documenti stampati
+
+La tassa amministrativa percepita copre i costi di produzione e di distribuzione dei
+documenti stampati che non possono essere ordinati presso l’Ufficio federale delle
+costruzioni e della logistica, Distribuzione pubblicazioni22.
+Art. 12
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1998.
 
+21
+22
+
 4
+
+RS 784.102.11
+Nuova denominazione secondo il DCF non pubblicato del 19 dic. 1997.
