@@ -5,36 +5,42 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/1498_1498_1498"
 title: "Loi fédérale du 24 mars 1995 sur l'égalité entre femmes et hommes (Loi sur l'égalité, LEg)"
 short: "LEg"
 lang: "fr"
-version: "1996-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1498_1498_1498/19960701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1498_1498_1498-19960701-fr-pdf-a.pdf"
+version: "2005-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1498_1498_1498/20050301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1498_1498_1498-20050301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 Loi fédérale
-sur l'égalité entre femmes et hommes
+sur l’égalité entre femmes et hommes
 
 151.1
 
-(Loi sur l'égalité, LEg)
-du 24 mars 1995 (Etat le 1er juillet 1996)
+(Loi sur l’égalité, LEg)
+du 24 mars 1995 (Etat le 22 février 2005)
 
-L'Assemblée fédérale de la Confédération suisse,
-vu les articles 4, 2e alinéa, 34ter, 1er alinéa, lettre a, 64 et 85, chiffre 3, de la constitution fédérale1;
+L’Assemblée fédérale de la Confédération suisse,
+vu les art. 4, al. 2, 34ter, al. 1, let. a, 64 et 85, ch. 3, de la constitution1,
 vu le message du Conseil fédéral du 24 février 19932,
 arrête:
 
-Section 1: But
+Section 1
+
+But
+
 Art. 1
-La présente loi a pour but de promouvoir dans les faits l'égalité entre femmes et
+La présente loi a pour but de promouvoir dans les faits l’égalité entre femmes et
 hommes.
 
-Section 2: Egalité dans les rapports de travail
+Section 2
+
+Egalité dans les rapports de travail
+
 Art. 2
 
 Principe
 
-Les dispositions de la présente section s'appliquent aux rapports de travail régis par le
-code des obligations3 et par le droit public fédéral, cantonal ou communal.
+Les dispositions de la présente section s’appliquent aux rapports de travail régis par
+le code des obligations3 et par le droit public fédéral, cantonal ou communal.
 Art. 3
 
 Interdiction de discriminer
@@ -42,19 +48,17 @@ Interdiction de discriminer
 1 Il est interdit de discriminer les travailleurs à raison du sexe, soit directement, soit
 
 indirectement, notamment en se fondant sur leur état civil ou leur situation familiale
-ou, s'agissant de femmes, leur grossesse.
-2 L'interdiction de toute discrimination s'applique notamment à l'embauche, à l'attri-
-
-bution des tâches, à l'aménagement des conditions de travail, à la rémunération, à la
-formation et au perfectionnement professionnels, à la promotion et à la résiliation des
-rapports de travail.
+ou, s’agissant de femmes, leur grossesse.
+2 L’interdiction de toute discrimination s’applique notamment à l’embauche, à
+l’attribution des tâches, à l’aménagement des conditions de travail, à la rémunération, à la formation et au perfectionnement professionnels, à la promotion et à la
+résiliation des rapports de travail.
 3 Ne constituent pas une discrimination les mesures appropriées visant à promouvoir
 
-dans les faits l'égalité entre femmes et hommes.
+dans les faits l’égalité entre femmes et hommes.
 
 RO 1996 1498
 1
-RS 101
+[RS 1 3; RO 1981 1243]
 2
 FF 1993 I 1163
 3
@@ -70,21 +74,21 @@ Art. 4
 
 Harcèlement sexuel; discrimination
 
-Par comportement discriminatoire, on entend tout comportement importun de caractère sexuel ou tout autre comportement fondé sur l'appartenance sexuelle, qui porte
+Par comportement discriminatoire, on entend tout comportement importun de caractère sexuel ou tout autre comportement fondé sur l’appartenance sexuelle, qui porte
 atteinte à la dignité de la personne sur son lieu de travail, en particulier le fait de
-proférer des menaces, de promettre des avantages, d'imposer des contraintes ou
-d'exercer des pressions de toute nature sur une personne en vue d'obtenir d'elle des
+proférer des menaces, de promettre des avantages, d’imposer des contraintes ou
+d’exercer des pressions de toute nature sur une personne en vue d’obtenir d’elle des
 faveurs de nature sexuelle.
 Art. 5
 
 Droits des travailleurs
 
-1 Quiconque subit ou risque de subir une discrimination au sens des articles 3 et 4 peut
+1 Quiconque subit ou risque de subir une discrimination au sens des art. 3 et 4 peut
 
-requérir le tribunal ou l'autorité administrative:
+requérir le tribunal ou l’autorité administrative:
 a.
 
-d'interdire la discrimination ou, d'y renoncer, si elle est imminente;
+d’interdire la discrimination ou, d’y renoncer, si elle est imminente;
 
 b.
 
@@ -92,36 +96,35 @@ de faire cesser la discrimination, si elle persiste;
 
 c.
 
-de constater l'existence de la discrimination, si le trouble qu'elle a créé subsiste;
+de constater l’existence de la discrimination, si le trouble qu’elle a créé subsiste;
 
 d.
 
-d'ordonner le paiement du salaire dû.
+d’ordonner le paiement du salaire dû.
 
-2 Lorsque la discrimination porte sur un refus d'embauche ou la résiliation de rapports
+2 Lorsque la discrimination porte sur un refus d’embauche ou la résiliation de rap-
 
-de travail régis par le code des obligations4, la personne lésée ne peut prétendre qu'au
-versement d'une indemnité par l'employeur. Celle-ci est fixée compte tenu de toutes
-les circonstances et calculée sur la base du salaire auquel la personne discriminée avait
-droit ou aurait vraisemblablement eu droit.
+ports de travail régis par le code des obligations4, la personne lésée ne peut prétendre
+qu’au versement d’une indemnité par l’employeur. Celle-ci est fixée compte tenu de
+toutes les circonstances et calculée sur la base du salaire auquel la personne discriminée avait droit ou aurait vraisemblablement eu droit.
 3 Lorsque la discrimination porte sur un cas de harcèlement sexuel, le tribunal ou
 
-l'autorité administrative peuvent également condamner l'employeur à verser au travailleur une indemnité, à moins que l'employeur ne prouve qu'il a pris les mesures que
-l'expérience commande, qui sont appropriées aux circonstances et que l'on peut
-équitablement exiger de lui pour prévenir ces actes ou y mettre fin. L'indemnité est
+l’autorité administrative peuvent également condamner l’employeur à verser au travailleur une indemnité, à moins que l’employeur ne prouve qu’il a pris les mesures
+que l’expérience commande, qui sont appropriées aux circonstances et que l’on peut
+équitablement exiger de lui pour prévenir ces actes ou y mettre fin. L’indemnité est
 fixée compte tenu de toutes les circonstances et calculée sur la base du salaire moyen
 suisse.
-4 En cas de discrimination portant sur un refus d'embauche, l'indemnité prévue au 2 e
+4 En cas de discrimination portant sur un refus d’embauche, l’indemnité prévue à
 
-alinéa n'excédera pas le montant correspondant à trois mois de salaire. Lorsque plusieurs personnes prétendent au versement d'une indemnité pour refus d'embauche à un
-même poste, la somme totale des indemnités versées n'excédera pas non plus ce
+l’al. 2 n’excédera pas le montant correspondant à trois mois de salaire. Lorsque plusieurs personnes prétendent au versement d’une indemnité pour refus d’embauche à
+un même poste, la somme totale des indemnités versées n’excédera pas non plus ce
 montant. Lorsque la discrimination porte sur la résiliation de rapports de travail régis
-par le code des obligations ou sur un cas de harcèlement sexuel, l'indemnité prévue
-aux 2e et 3e alinéas n'excédera pas le montant correspondant à six mois de salaire.
+par le code des obligations ou sur un cas de harcèlement sexuel, l’indemnité prévue
+aux al. 2 et 3 n’excédera pas le montant correspondant à six mois de salaire.
 5 Sont réservés les droits en dommages-intérêts et en réparation du tort moral, de
 
-même que les prétentions découlant de dispositions contractuelles plus favorables aux
-travailleurs.
+même que les prétentions découlant de dispositions contractuelles plus favorables
+aux travailleurs.
 
 4
 
@@ -137,57 +140,57 @@ Art. 6
 
 Allégement du fardeau de la preuve
 
-L'existence d'une discrimination est présumée pour autant que la personne qui s'en
-prévaut la rende vraisemblable; la présente disposition s'applique à l'attribution des
-tâches, à l'aménagement des conditions de travail, à la rémunération, à la formation et
-au perfectionnement professionnels, à la promotion et à la résiliation des rapports de
-travail.
+L’existence d’une discrimination est présumée pour autant que la personne qui s’en
+prévaut la rende vraisemblable; la présente disposition s’applique à l’attribution des
+tâches, à l’aménagement des conditions de travail, à la rémunération, à la formation
+et au perfectionnement professionnels, à la promotion et à la résiliation des rapports
+de travail.
 Art. 7
 
 Qualité pour agir des organisations
 
 1 Les organisations qui sont constituées depuis deux ans au moins et qui ont pour
 
-tâche, en vertu de leurs statuts, de promouvoir l'égalité entre femmes et hommes ou
+tâche, en vertu de leurs statuts, de promouvoir l’égalité entre femmes et hommes ou
 de défendre les intérêts des travailleurs ont qualité pour agir en leur propre nom en
-vue de faire constater une discrimination, lorsqu'il paraît vraisemblable que l'issue du
-procès affectera un nombre considérable de rapports de travail. Avant d'ouvrir la
-procédure de conciliation ou d'introduire action, ces organisations doivent donner à
-l'employeur concerné la possibilité de prendre position.
-2 Pour le surplus, les dispositions régissant les actions intentées à titre individuel sont
+vue de faire constater une discrimination, lorsqu’il paraît vraisemblable que l’issue
+du procès affectera un nombre considérable de rapports de travail. Avant d’ouvrir la
+procédure de conciliation ou d’introduire action, ces organisations doivent donner à
+l’employeur concerné la possibilité de prendre position.
+2 Pour le surplus, les dispositions régissant les actions intentées à titre individuel
 
-applicables par analogie.
+sont applicables par analogie.
 
-Section 3:
+Section 3
 Dispositions spéciales relatives aux rapports de travail régis par le code
 des obligations5
 Art. 8
 
-Procédure en cas de discrimination à l'embauche
+Procédure en cas de discrimination à l’embauche
 
-1 La personne qui n'est pas engagée et qui se prévaut d'une discrimination peut exiger
+1 La personne qui n’est pas engagée et qui se prévaut d’une discrimination peut exi-
 
-de l'employeur qu'il motive sa décision par écrit.
-2 La personne qui entend faire valoir son droit à une indemnité au sens de l'article 5,
+ger de l’employeur qu’il motive sa décision par écrit.
+2 La personne qui entend faire valoir son droit à une indemnité au sens de l’art. 5,
 
-2e alinéa, doit agir en justice dans les trois mois à compter du moment où le refus
-d'embauche lui a été communiqué, sous peine de péremption.
+al. 2, doit agir en justice dans les trois mois à compter du moment où le refus
+d’embauche lui a été communiqué, sous peine de péremption.
 Art. 9
 
 Procédure lors de discrimination dans la résiliation du contrat
 de travail
 
-Lors de discrimination dans la résiliation du contrat de travail, l'article 336b du code
+Lors de discrimination dans la résiliation du contrat de travail, l’art. 336b du code
 des obligations6 est applicable.
 Art. 10
 
 Protection contre le congé
 
-1 La résiliation du contrat de travail par l'employeur est annulable lorsqu'elle ne repose
+1 La résiliation du contrat de travail par l’employeur est annulable lorsqu’elle ne
 
-pas sur un motif justifié et qu'elle fait suite à une réclamation adressée à un supérieur
-ou à un autre organe compétent au sein de l'entreprise, à l'ouverture d'une procédure
-de conciliation ou à l'introduction d'une action en justice.
+repose pas sur un motif justifié et qu’elle fait suite à une réclamation adressée à un
+supérieur ou à un autre organe compétent au sein de l’entreprise, à l’ouverture d’une
+procédure de conciliation ou à l’introduction d’une action en justice.
 5
 6
 
@@ -200,23 +203,20 @@ RS 220
 
 Droits fondamentaux
 
-2 Le travailleur est protégé contre le congé durant toute la durée des démarches ef-
-
-fectuées au sein de l'entreprise, durant la procédure de conciliation et durant toute la
-durée du procès, de même que pendant le semestre qui suit la clôture des démarches
-ou de la procédure.
+2 Le travailleur est protégé contre le congé durant toute la durée des démarches
+effectuées au sein de l’entreprise, durant la procédure de conciliation et durant toute
+la durée du procès, de même que pendant le semestre qui suit la clôture des démarches ou de la procédure.
 3 Le travailleur qui entend contester la résiliation de son contrat de travail doit saisir
-
 le tribunal dans le délai du congé. Le juge peut ordonner le réengagement provisoire
-du travailleur pour la durée de la procédure lorsqu'il paraît vraisemblable que les
-conditions d'une annulation du congé sont remplies.
-4 Le travailleur peut renoncer, au cours du procès, à poursuivre les rapports de travail
+du travailleur pour la durée de la procédure lorsqu’il paraît vraisemblable que les
+conditions d’une annulation du congé sont remplies.
+4 Le travailleur peut renoncer, au cours du procès, à poursuivre les rapports de tra-
 
-et demander une indemnité au sens de l'article 336a du code des obligations7 en lieu
-et place de l'annulation du congé.
+vail et demander une indemnité au sens de l’art. 336a du code des obligations7 en
+lieu et place de l’annulation du congé.
 5 Le présent article est applicable par analogie lorsque le congé a été donné à la suite
 
-d'une action judiciaire intentée par une organisation au sens de l'article 7.
+d’une action judiciaire intentée par une organisation au sens de l’art. 7.
 Art. 11
 
 Procédure de conciliation
@@ -225,17 +225,16 @@ Procédure de conciliation
 
 seiller les parties et de les aider à trouver un accord.
 2 La procédure de conciliation est facultative. Les cantons peuvent toutefois faire de
-
-la procédure de conciliation une condition préalable à l'action judiciaire.
-3 Lorsque la loi fixe un délai pour agir en justice, les parties doivent saisir l'office de
+la procédure de conciliation une condition préalable à l’action judiciaire.
+3 Lorsque la loi fixe un délai pour agir en justice, les parties doivent saisir l’office de
 
 conciliation dans ce délai. Le cas échéant, elles doivent ouvrir action en justice dans
 les trois mois qui suivent la clôture de la procédure de conciliation.
 4 La procédure de conciliation est gratuite.
 5 La tâche de concilier les associations de travailleurs et les employeurs individuels
 
-peut être confiée, par convention collective, à des organes prévus par la convention en
-excluant le recours à des offices de conciliation publics.
+peut être confiée, par convention collective, à des organes prévus par la convention
+en excluant le recours à des offices de conciliation publics.
 Art. 12
 
 Procédure civile
@@ -244,8 +243,7 @@ Procédure civile
 
 travail, les cantons ne peuvent exclure ni le droit des parties de se faire représenter ni
 la procédure écrite.
-2 L'article 343 du code des obligations8 est applicable indépendamment de la valeur
-
+2 L’art. 343 du code des obligations8 est applicable indépendamment de la valeur
 litigieuse.
 
 7
@@ -258,75 +256,88 @@ RS 220
 
 Egalité entre femmes et hommes
 
+Section 4
+
 151.1
 
-Section 4: Voies de droit dans les rapports de travail de droit public
+Voies de droit dans les rapports de travail de droit public
+
 Art. 13
 1 Dans les rapports de travail de droit public, les voies de droit sont régies par les
 
-dispositions générales sur la procédure fédérale. L'article 58 du statut des fonctionnaires du 30 juin 19279 est applicable s'agissant des recours contre les décisions
+dispositions générales sur la procédure fédérale. L’art. 58 du statut des fonctionnaires du 30 juin 19279 est applicable s’agissant des recours contre les décisions
 portant sur les rapports de service du personnel fédéral.
-2 En
+2 En cas de discrimination lors de la création de rapports de travail, l’art. 5, al. 2, est
 
-cas de discrimination lors de la création de rapports de travail, l'article 5,
-2e alinéa, est applicable. En recourant directement contre la décision de refus d'embauche, les personnes dont la candidature n'a pas été retenue peuvent faire valoir leur
-droit à une indemnité.
-3 Sur requête du recourant, une commission spécialisée rend un avis sur les recours
+applicable. En recourant directement contre la décision de refus d’embauche, les
+personnes dont la candidature n’a pas été retenue peuvent faire valoir leur droit à une
+indemnité.
+3 Le personnel de la Confédération peut, dans le délai de recours prévu à l’art. 50 de
 
-dirigés contre les décisions de première instance portant sur les rapports de service du
-personnel fédéral.
-4 L'article 103, lettre b, de la loi fédérale d'organisation judiciaire du 16 décembre
+la loi du 20 décembre 1968 sur la procédure administrative10, s’adresser à une commission de conciliation. Cette dernière conseille les parties et tente de les amener à
+un accord.11
+4 L’article. 103, let. b, de la loi fédérale d’organisation judiciaire du 16 décembre
 
-194310 (Organisation judiciaire) n'est pas applicable aux décisions prises en dernière
+194312 (Organisation judiciaire) n’est pas applicable aux décisions prises en dernière
 instance par des autorités cantonales.
 5 La procédure est gratuite, sauf en cas de témérité.
 
-Section 5: Aides financières
+Section 5
+
+Aides financières
+
 Art. 14
 
-Programmes d'encouragement
+Programmes d’encouragement
 
-1 La Confédération peut allouer des aides financières à des organisations publiques ou
+1 La Confédération peut allouer des aides financières à des organisations publiques
 
-privées qui mettent sur pied des programmes visant à favoriser la réalisation de
-l'égalité entre femmes et hommes dans la vie professionnelle. Elle peut elle-même
+ou privées qui mettent sur pied des programmes visant à favoriser la réalisation de
+l’égalité entre femmes et hommes dans la vie professionnelle. Elle peut elle-même
 mettre sur pied de tels programmes.
 2 Les programmes peuvent porter notamment sur:
 
+9
+10
+11
+12
+
 a.
 
-la formation et le perfectionnement professionnels, en cours d'emploi ou non;
+la formation et le perfectionnement professionnels, en cours d’emploi ou
+non;
 
 b.
 
-une meilleure représentation des deux sexes dans les différentes activités professionnelles, à toutes les fonctions et à tous les niveaux;
-
-c.
-
-des mesures permettant de mieux concilier les activités professionnelles et les
-obligations familiales;
-
-d.
-
-la mise en place dans l'entreprise d'une forme d'organisation du travail ou
-d'une infrastructure favorisant l'égalité entre les sexes.
-
-3 Les aides financières sont accordées en priorité pour des programmes ayant un ca-
-
-ractère exemplaire ou novateur.
-
-9
-10
+une meilleure représentation des deux sexes dans les différentes activités
+professionnelles, à toutes les fonctions et à tous les niveaux;
 
 RS 172.221.10
+RS 172.021
+Nouvelle teneur selon le ch. I de la LF du 8 oct. 2004, en vigueur depuis le 1er mars 2005
+(RO 2005 1023 1024; FF 2003 7135).
 RS 173.110
 
 5
 
 151.1
-Art. 15
 
 Droits fondamentaux
+
+c.
+
+des mesures permettant de mieux concilier les activités professionnelles et
+les obligations familiales;
+
+d.
+
+la mise en place dans l’entreprise d’une forme d’organisation du travail ou
+d’une infrastructure favorisant l’égalité entre les sexes.
+
+3 Les aides financières sont accordées en priorité pour des programmes ayant un
+
+caractère exemplaire ou novateur.
+Art. 15
 
 Services de consultation
 
@@ -337,16 +348,21 @@ qui informent et conseillent les femmes dans la vie professionnelle;
 
 b.
 
-qui assistent, en matière de réinsertion professionnelle, les femmes et les hommes ayant interrompu leur activité lucrative pour se consacrer à des tâches
-familiales.
+qui assistent, en matière de réinsertion professionnelle, les femmes et les
+hommes ayant interrompu leur activité lucrative pour se consacrer à des tâches familiales.
 
-Section 6: Bureau fédéral de l'égalité entre femmes et hommes
+Section 6
+
+Bureau fédéral de l’égalité entre femmes et hommes
+
 Art. 16
-1 Le Bureau fédéral de l'égalité entre femmes et hommes encourage la réalisation de
+1 Le Bureau fédéral de l’égalité entre femmes et hommes encourage la réalisation de
 
-l'égalité entre les sexes dans tous les domaines et s'emploie à éliminer toute forme de
-discrimination directe ou indirecte.
+l’égalité entre les sexes dans tous les domaines et s’emploie à éliminer toute forme
+de discrimination directe ou indirecte.
 2 A cet effet, il assume notamment les tâches suivantes:
+
+6
 
 a.
 
@@ -358,47 +374,48 @@ conseiller les particuliers et les autorités;
 
 c.
 
-procéder à des études et émettre des recommandations à l'intention des autorités et des particuliers;
+procéder à des études et émettre des recommandations à l’intention des autorités et des particuliers;
 
 d.
 
-participer, le cas échéant, à des projets d'intérêt national;
+participer, le cas échéant, à des projets d’intérêt national;
 
 e.
 
-participer à l'élaboration des actes normatifs édictés par la Confédération, dans
-la mesure où ils sont pertinents pour la réalisation de l'égalité;
+participer à l’élaboration des actes normatifs édictés par la Confédération,
+dans la mesure où ils sont pertinents pour la réalisation de l’égalité;
 
 f.
 
-traiter les demandes d'aides financières visées aux articles 14 et 15 et contrôler
-la mise en œuvre des programmes d'encouragement.
+traiter les demandes d’aides financières visées aux art. 14 et 15 et contrôler
+la mise en œuvre des programmes d’encouragement.
 
-Section 7: Dispositions finales
+Egalité entre femmes et hommes
+
+Section 7
+
+Dispositions finales
+
 Art. 17
 
 Disposition transitoire
 
-L'exercice d'une prétention en paiement du salaire dû, en vertu de l'article 5, 1er alinéa,
-lettre d, est régie par le nouveau droit, lorsque l'action de droit civil a été introduite
-après l'entrée en vigueur de la présente loi, ou lorsqu'au moment de l'entrée en vigueur,
-l'autorité compétente de première instance n'a pas encore rendu sa décision.
+151.1
+
+L’exercice d’une prétention en paiement du salaire dû, en vertu de l’art. 5, al. 1,
+let. d, est régie par le nouveau droit, lorsque l’action de droit civil a été introduite
+après l’entrée en vigueur de la présente loi, ou lorsqu’au moment de l’entrée en
+vigueur, l’autorité compétente de première instance n’a pas encore rendu sa décision.
 Art. 18
 
 Référendum et entrée en vigueur
 
 1 La présente loi est sujette au référendum facultatif.
-2 Le Conseil fédéral fixe la date de l'entrée en vigueur.
+2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-6
+Date de l’entrée en vigueur: 1er juillet 199613
 
-Egalité entre femmes et hommes
-
-151.1
-
-Date de l'entrée en vigueur: 1er juillet 199611
-
-11
+13
 
 ACF du 25 oct. 1995 (RO 1996 1504)
 
@@ -411,26 +428,28 @@ Droits fondamentaux
 Annexe
 
 Modification de lois fédérales
-1. Loi sur l'organisation de l'administration12
-Art. 58, 1er al., let. C
-...
-2. Organisation judiciaire13
-Art. 100, 1er al., phrase introductive, et 2e al.
-...
-3. Code des obligations14
-Art. 328, 1er al., deuxième phrase, et 2e al.
+1. Loi sur l’organisation de l’administration14
+Art. 58, al. 1, let. C
 ...
 
-12
+2. Organisation judiciaire15
+Art. 100, al. 1, phrase introductive, et al. 2
+...
 
-13
+3. Code des obligations16
+Art. 328, al. 1, deuxième phrase, et al. 2
+...
+
 14
+
+15
+16
 
 8
 
 [RO 1979 114, 1983 170 931 art. 59 ch. 2, 1985 699, 1987 226 ch. II 2 808, 1989 2116,
 1990 3 art. 1er 1530 ch. II 1 1587 art. 1er, 1991 362, 1992 2 art. 1er 288 annexe ch. 2 510
-581 appendice ch. 2, 1993 1770, 1995 978 4093 annexe ch. 2 4362 art. 1er, 1995 5050
-annexe ch. 1, 1996 546 annexe ch. 1 1486. RO 1997 2022 art. 63]
+581 appendice ch. 2, 1993 1770, 1995 978 4093 annexe ch. 2 4362 art. 1er,
+1995 5050 annexe ch. 1, 1996 546 annexe ch. 1 1486. RO 1997 2022 art. 63]
 RS 173.110. La modification mentionnée ci-dessous est inséré dans ladite loi.
 RS 220. La modification mentionnée ci-dessous est inséré dans ledit code.
