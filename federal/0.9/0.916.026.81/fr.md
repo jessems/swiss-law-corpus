@@ -4,8 +4,8 @@ sr: "0.916.026.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/323"
 title: "Accord du 21 juin 1999 entre la Confédération suisse et la Communauté européenne relatif aux échanges de produits agricoles (avec annexes et acte final)"
 lang: "fr"
-version: "2004-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/323/20041001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-323-20041001-fr-pdf-a.pdf"
+version: "2004-12-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/323/20041209/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-323-20041209-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 8 octobre 19991
 Instrument de ratification déposé par la Suisse le 16 octobre 2000
 Entré en vigueur le 1er juin 2002
 
-(Etat le 11 avril 2006)
+(Etat le 21 février 2006)
 
 La Confédération suisse,
 ci-après dénommée «la Suisse», et
@@ -6407,15 +6407,14 @@ Echanges de produits agricoles - Ac. avec la CE
 
 0.916.026.81
 
-Appendice 135
+Appendice 1
 Liste des actes visés à l’art. 4 relatifs aux produits viti-vinicoles
 
 A. Actes applicables à l’importation et à la commercialisation en Suisse
 de produits viti-vinicoles originaires de la Communauté
-Actes auxquels il est fait référence36
+Actes auxquels il est fait référence35
 
 35
-36
 
 1.
 
@@ -6460,8 +6459,11 @@ no L 226 du 17.8.1978, p. 11), modifié par:
 – 380 R 0045: règlement (CEE) no 45/80 de la Commission, du 10 janvier
 1980 (JO no L 7 du 11.1.1980, p. 12).
 
-Mise à jour selon l'art. 1 de la D no 1/2005 du Comité mixte de l'agriculture du
-25 fév. 2005, en vigueur depuis le 1er oct. 2004 (RO 2006 1201).
+6.
+
+379 L 0700: directive 79/700/CEE de la Commission, du 24 juillet 1979,
+fixant des méthodes communautaires de prélèvement d’échantillons pour le
+
 Pour la législation communautaire, situation au 1er août 1998.
 Pour la législation suisse, situation au 1er janvier 1999.
 
@@ -6471,13 +6473,8 @@ Pour la législation suisse, situation au 1er janvier 1999.
 
 Agriculture
 
-6.
-
-379 L 0700: directive 79/700/CEE de la Commission, du 24 juillet 1979,
-fixant des méthodes communautaires de prélèvement d’échantillons pour le
 contrôle officiel des résidus de pesticides sur et dans les fruits et légumes
 (JO no L 207 du 15.8.1979, p. 26).
-
 7.
 
 384 R 2394: règlement (CEE) no 2394/84 de la Commission, du 20 août
@@ -6517,6 +6514,8 @@ dans des régions déterminées (JO no L 84 du 27.3.1987, p. 59), modifié en
 dernier lieu par:
 – 396 R 1426: règlement (CE) no 1426/96 du Conseil, du 26 juin 1996
 (JO no L 184 du 24.7.1996, p. 1).
+14. 388 R 3377: règlement (CEE) no 3377/88 de la Commission, du 28 octobre
+1988, autorisant le Royaume-Uni à permettre, sous certaines conditions, une
 
 106
 
@@ -6524,8 +6523,6 @@ Echanges de produits agricoles - Ac. avec la CE
 
 0.916.026.81
 
-14. 388 R 3377: règlement (CEE) no 3377/88 de la Commission, du 28 octobre
-1988, autorisant le Royaume-Uni à permettre, sous certaines conditions, une
 augmentation supplémentaire du titre alcoométrique de certains vins de table
 (JO no L 296 du 29.10.1988, p. 69).
 15. 388 R 4252: règlement (CEE) no 4252/88 du Conseil, du 21 décembre 1988,
@@ -6559,6 +6556,7 @@ concernant la fixation de teneurs maximales pour les résidus de pesticides
 sur ou dans certains produits d’origine végétale, y compris les fruits et légumes (JO no L 350 du 14.12.1990, p.71), modifiée en dernier lieu par:
 – 397 L 0071: directive no 97/71/CE de la Commission du 15 décembre
 1997 (JO L no 347 du 18.12.1997, p. 42).
+22. 390 R 2676: règlement (CEE) no 2676/90 de la Commission, du 17 septembre 1990, déterminant des méthodes d’analyse communautaires applicables
 
 107
 
@@ -6566,7 +6564,6 @@ sur ou dans certains produits d’origine végétale, y compris les fruits et l�
 
 Agriculture
 
-22. 390 R 2676: règlement (CEE) no 2676/90 de la Commission, du 17 septembre 1990, déterminant des méthodes d’analyse communautaires applicables
 dans le secteur du vin (JO no L 272 du 3.10.1990, p. 1), modifié en dernier
 lieu par:
 – 397 R 0822: règlement (CE) no 822/97 de la Commission, du 6 mai
@@ -6601,17 +6598,13 @@ déterminant les méthodes d’analyse communautaires de l’alcool neutre appli
 établissant les règles générales pour la désignation et la présentation des vins
 mousseux gazéifiés (JO no L 231 du 13.8.1992, p. 9), modifié en dernier lieu
 par:
-
+– 396 R 1429: règlement (CE) no 1429/96 du Conseil, du 26 juin 1996
+(JO no L 184 du 24.7.1996, p. 9).
 108
 
 Echanges de produits agricoles - Ac. avec la CE
 
-–
-
 0.916.026.81
-
-396 R 1429: règlement (CE) no 1429/96 du Conseil, du 26 juin 1996
-(JO no L 184 du 24.7.1996, p. 9).
 
 31. 392 R 3459: règlement (CEE) no 3459/92 de la Commission, du 30 novembre 1992, autorisant le Royaume-Uni à permettre une augmentation supplémentaire du titre alcoométrique des vins de table et des vins de qualité produits dans une région déterminée (JO no L 350 du 1.12.1992, p. 60).
 32. 393 R 0315: règlement (CEE) no 315/93 du Conseil, du 8 février 1993, portant établissement des procédures communautaires relatives aux contaminants dans les denrées alimentaires (JO no L 37 du 13.2.1993, p. 1).
@@ -6646,17 +6639,13 @@ chargement jusqu’au lieu de déchargement en Suisse et est
 remis au destinataire ou à son représentant,
 – une copie certifiée conforme de l’exemplaire no 2 est remise
 aux autorités compétentes suisses par le destinataire;
-
+c) en plus des indications prévues à l’art. 3, le document comporte une indication permettant d’identifier le lot auquel appartient le produit vitivinicole, conformément à la directive du Conseil 89/396/CEE, du
+14 juin 1989 (JO no L 186 du 30.6.1989, p. 21).
 109
 
 0.916.026.81
 
-c)
-
 Agriculture
-
-en plus des indications prévues à l’art. 3, le document comporte une indication permettant d’identifier le lot auquel appartient le produit vitivinicole, conformément à la directive du Conseil 89/396/CEE, du
-14 juin 1989 (JO no L 186 du 30.6.1989, p. 21).
 
 35. 393 R 3111: règlement (CE) no 3111/93 de la Commission, du 10 novembre
 1993, établissant les listes des vins de liqueur de qualité produits dans des
@@ -6692,16 +6681,16 @@ portant mesure transitoire en matière d’acidité totale des vins de table pro
 ces Etats membres pour l’année 1995 (JO no L 60 du 18.3.1995, p. 5).
 43. 395 R 0878: règlement (CE) no 878/95 de la Commission, du 21 avril 1995,
 dérogeant au règlement (CEE) no 822/87 en ce qui concerne l’acidification
-110
+des vins enrichis en 1994/1995 dans les provinces de Vérone et de Plaisance
+(Italie) (JO no L 91 du 22.4.1995, p. 1).
+44. 395 R 2729: règlement (CE) no 2729/95 de la Commission, du 27 novembre
+1995, relatif au titre alcoométrique volumique naturel du «Prosecco di Co110
 
 Echanges de produits agricoles - Ac. avec la CE
 
 0.916.026.81
 
-des vins enrichis en 1994/1995 dans les provinces de Vérone et de Plaisance
-(Italie) (JO no L 91 du 22.4.1995, p. 1).
-44. 395 R 2729: règlement (CE) no 2729/95 de la Commission, du 27 novembre
-1995, relatif au titre alcoométrique volumique naturel du «Prosecco di Conegliano Valdobbiadene» et du «Prosecco del Montello e dei Colli Asolani»
+negliano Valdobbiadene» et du «Prosecco del Montello e dei Colli Asolani»
 produits au cours de la campagne 1995/1996 ainsi qu’au titre alcoométrique
 volumique total minimal des cuvées destinées à leur élaboration (JO no L
 284 du 28.11.1995, p. 5).
@@ -6716,7 +6705,7 @@ Les Parties prennent acte de la teneur des actes suivants:
 
 B. Actes applicables à l’importation et à la commercialisation
 dans la Communauté de produits viti-vinicoles originaires de Suisse
-Actes auxquels il est fait référence37
+Actes auxquels il est fait référence36
 1.
 
 Loi fédérale sur l’agriculture du 29 avril 1998 (RO 1998 3033)
@@ -6745,8 +6734,12 @@ a) en application des art. 11 à 16, les pratiques et traitements œnologiques
 autorisés, sont les suivants:
 1) l’aération ou le barbotage à l’aide d’argon, d’azote ou d’oxygène;
 2) les traitements thermiques;
+3) l’utilisation dans les vins secs, et dans des quantités non supérieures à 5 %, de lies fraîches, saines et non diluées qui contiennent
+des levures provenant de la vinification récente de vins secs;
+4) la centrifugation et la filtration, avec ou sans adjuvant de filtration
+inerte, à condition que son emploi ne laisse pas de résidus indésirables dans le produit ainsi traité;
 
-37
+36
 
 Pour la législation communautaire, situation au 1er août 1998.
 Pour la législation suisse, situation au 1er janvier 1999.
@@ -6755,19 +6748,26 @@ Pour la législation suisse, situation au 1er janvier 1999.
 
 0.916.026.81
 
-3)
+5)
+6)
 
 Agriculture
 
-l’utilisation dans les vins secs, et dans des quantités non supérieures à 5 %, de lies fraîches, saines et non diluées qui contiennent
-des levures provenant de la vinification récente de vins secs;
-4) la centrifugation et la filtration, avec ou sans adjuvant de filtration
-inerte, à condition que son emploi ne laisse pas de résidus indésirables dans le produit ainsi traité;
-5) l’emploi de levures de vinification;
-6) l’emploi de préparations d’écorces de levures, dans la limite de
+l’emploi de levures de vinification;
+l’emploi de préparations d’écorces de levures, dans la limite de
 40 grammes par hectolitre;
 7) l’emploi de polyvinylpolypyrrolidone, dans la limite de 80 grammes par hectolitre;
 8) l’emploi de bactéries lactiques dans une suspension vineuse;
+9) l’addition d’une ou de plusieurs des substances suivantes, afin de
+favoriser le développement des levures:
+– addition de phosphate diammonique ou sulfate d’ammonium,
+dans la limite de 0,3 gramme par litre,
+– addition de sulfite d’ammonium ou bisulfite d’ammonium,
+dans la limite de 0,2 gramme par litre, ces produits peuvent
+aussi être employés ensemble dans la limite globale de
+0,3 gramme par litre, sans préjudice de la limite de 0,2 gramme par litre précitée,
+– addition de dichlorhydrate de thiamine dans la limite de
+0,6 milligramme par litre exprimée en thiamine;
 10) l’emploi d’anhydride carbonique, d’argon ou d’azote, soit seuls
 soit mélangés entre eux, à la seule fin de créer une atmosphère
 inerte et de manipuler le produit à l’abri de l’air;
@@ -6794,9 +6794,6 @@ par litre, exprimée en acide tartrique;
 quantités de sel double de calcium des acides L(+) tartrique et
 L(–) malique,
 – tartrate de calcium ou acide tartrique,
-– préparation homogène d’acide tartrique et de carbonate de
-calcium, dans des proportions équivalentes et finement pulvérisées;
-18) la clarification au moyen d’une ou de plusieurs des substances suivantes à usage œnologique:
 112
 
 Echanges de produits agricoles - Ac. avec la CE
@@ -6804,18 +6801,16 @@ Echanges de produits agricoles - Ac. avec la CE
 0.916.026.81
 
 –
-–
-–
-–
-–
-–
 
-gélatine alimentaire,
-colle de poisson,
-caséine et caséinate de potassium,
-albumine animale,
-bentonite,
-dioxyde de silicium sous forme de gel ou de solution colloïdale,
+préparation homogène d’acide tartrique et de carbonate de
+calcium, dans des proportions équivalentes et finement pulvérisées;
+18) la clarification au moyen d’une ou de plusieurs des substances suivantes à usage œnologique:
+– gélatine alimentaire,
+– colle de poisson,
+– caséine et caséinate de potassium,
+– albumine animale,
+– bentonite,
+– dioxyde de silicium sous forme de gel ou de solution colloïdale,
 – kaolin,
 – tanin,
 – enzymes pectolytiques,
@@ -6841,10 +6836,6 @@ d’odeur du vin, dans la limite de 1 gramme par hectolitre, à condition que la
 27) l’addition de bitartrate de potassium afin de favoriser la précipitation du tartre;
 28) l’addition de caramel pour renforcer la couleur des vins de liqueur;
 29) l’emploi de sulfate de calcium pour l’élaboration de vins de liqueur, à condition que la teneur en sulfate du vin ainsi traité ne soit
-pas supérieure à 2 grammes par litre exprimée en sulfate de potassium;
-30) le traitement par électrodialyse du vin pour assurer la stabilisation
-tartrique dans les conditions conformes aux règles admises par
-l’Office international de la vigne et du vin (OIV);
 113
 
 0.916.026.81
@@ -6857,6 +6848,10 @@ c)
 
 Agriculture
 
+pas supérieure à 2 grammes par litre exprimée en sulfate de potassium;
+30) le traitement par électrodialyse du vin pour assurer la stabilisation
+tartrique dans les conditions conformes aux règles admises par
+l’Office international de la vigne et du vin (OIV);
 31) l’emploi d’uréase pour diminuer le taux de l’urée dans le vin dans
 les conditions conformes aux règles admises par l’Office international de la vigne et du vin (OIV);
 32) l’addition de distillat de vin ou de raisin sec ou d’un alcool neutre
@@ -6886,14 +6881,14 @@ point c), du règlement peut être remplacée par celle du producteur, de l’en
 suisse;
 bb) par dérogation à l’art. 2, par. 3, point i), à l’art. 28, par. 1, et à
 l’art. 43, par. 1, point b) du règlement, le terme «vin de table», le cas échéant complété par la mention «vin de pays»,
-peut être utilisé pour des vins suisses avec indication de provenance (vins de la catégorie 2) dans les conditions fixées par
-la réglementation suisse;
-cc) par dérogation à l’art. 30, par. 1 point b), du règlement, l’indication d’une ou de plusieurs variétés de vigne est admise si le
 
 Echanges de produits agricoles - Ac. avec la CE
 
 0.916.026.81
 
+peut être utilisé pour des vins suisses avec indication de provenance (vins de la catégorie 2) dans les conditions fixées par
+la réglementation suisse;
+cc) par dérogation à l’art. 30, par. 1 point b), du règlement, l’indication d’une ou de plusieurs variétés de vigne est admise si le
 vin suisse est issu à 85 % au moins de ou des variétés mentionnées. Si plusieurs variétés sont indiquées, elles le seront
 dans l’ordre décroissant de proportion;
 dd) par dérogation à l’art. 31, par. 1, point a), du règlement, l’indication de l’année de récolte est admise pour un vin de la catégorie 1 ou 2 si celui-ci est issu à 85 % au moins de raisins
@@ -6928,21 +6923,19 @@ par dérogation à l’art. 2 premier alinéa du règlement, le titre alcoométr
 
 Ordonnance du 26 juin 1995 sur les additifs admis dans les denrées alimentaires, modifiée en dernier lieu le 30 janvier 1998 (RO 1998 530).
 
+115
+
+0.916.026.81
+
+Agriculture
+
 7.
 
 Ordonnance du 26 juin 1995 sur les substances étrangères et les composants
 dans les denrées alimentaires, modifiée en dernier lieu le 30 janvier 1998
 (RO 1998 273).
 
-115
-
-0.916.026.81
-
 8.
-
-116
-
-Agriculture
 
 375 L 0106: directive 75/106/CEE du Conseil, du 19 décembre 1974,
 concernant le rapprochement des législations des Etats membres relatives au
@@ -6951,18 +6944,33 @@ no L 42 du 15.2.1975, p. 1), modifiée en dernier lieu par:
 – 389 L 0676: directive 89/676/CEE du Conseil, du 21 décembre 1989
 (JO no L 398 du 30.12.1989, p. 18).
 
-Echanges de produits agricoles - Ac. avec la CE
+9.
 
-0.916.026.81
+393 R 2238: règlement (CEE) no 2238/93 de la Commission, du 26 juillet
+1993, relatif aux documents accompagnant les transports des produits vitivinicoles et aux registres à tenir dans le secteur viti-vinicole (JO no L 200 du
+10.8.1993, p. 10), rectifié par le JO no L 301 du 8.12.1993, p. 29.
+Aux fins de l’application de l’annexe, le règlement est adapté comme suit:
+a) toute importation de produits viti-vinicoles originaires de Suisse dans la
+Communauté est soumise à la présentation d’un document d’accompagnement établi conformément aux dispositions du règlement. Sans
+préjudice de l’art. 4, le document d’accompagnement doit être établi
+conformément au modèle figurant à l’annexe III du règlement.
+En plus des indications prévues à l’art. 3, le document comporte une indication permettant d’identifier le lot auquel appartient le produit vitivinicole;
+b) le document d’accompagnement visé au point a) remplace le document
+d’importation prévu au règlement (CEE) no 3590/85 de la Commission,
+du 18 décembre 1985, relatif à l’attestation et au bulletin d’analyse prévus à l’importation des vins, jus et moûts de raisins (JO no L 343 du
+20.12.1985, p. 20), modifié en dernier lieu par le règlement (CE)
+no 960/98 de la Commission, du 7 mai 1998 (JO no L 135 du 8.5.1998,
+p. 4);
+c) dans les cas où le règlement mentionne «Etat(s) membre(s)» ou «dispositions communautaires ou nationales», ces mentions sont réputées renvoyer à la Suisse ou à la législation suisse.
 
 Actes dont les parties prennent acte
 Les Parties prennent acte de la teneur des actes suivants:
 
-117
+116
+
+Echanges de produits agricoles - Ac. avec la CE
 
 0.916.026.81
-
-Agriculture
 
 Appendice 2
 Dénominations protégées visées à l’art. 6
@@ -6973,7 +6981,7 @@ I. Termes traditionnels spécifiques communautaires
 1.1
 
 Les termes ci-après, visés à l’art. 1er du règlement (CEE) no 823/87 du
-Conseil38, modifié en dernier lieu par le règlement (CE) no 1426/9639, établissant des dispositions particulières relatives aux vins de qualité produits
+Conseil37, modifié en dernier lieu par le règlement (CE) no 1426/9638, établissant des dispositions particulières relatives aux vins de qualité produits
 dans des régions déterminées:
 (i) les termes «vin de qualité produit dans une région déterminée», y compris l’abréviation «v.q.p.r.d.» et les termes et abréviations équivalents
 dans les autres langues de la Communauté;
@@ -6987,8 +6995,8 @@ dans les autres langues de la Communauté;
 
 1.2
 
-Les termes ci-après, visés dans le règlement (CEE) no 4252/88 du Conseil40,
-modifié en dernier lieu par le règlement (CE) no 1629/98 du Conseil41, relatif à l’élaboration et à la commercialisation des vins de liqueur produits dans
+Les termes ci-après, visés dans le règlement (CEE) no 4252/88 du Conseil39,
+modifié en dernier lieu par le règlement (CE) no 1629/98 du Conseil40, relatif à l’élaboration et à la commercialisation des vins de liqueur produits dans
 la Communauté:
 – «οινοϕ ϕυσικοϕ γλυκυϕ» («vin doux naturel»)
 – «vino generoso»
@@ -7003,21 +7011,21 @@ la Communauté:
 
 Le terme «Crémant»
 
+37
 38
 39
 40
-41
 
 JO L 84 du 27.03.1987, p. 59.
 JO L 184 du 24.07.1996, p. 1.
 JO L 373 du 31.12.1988, p. 59.
 JO L 210 du 28.07.1998, p. 11.
 
-118
-
-Echanges de produits agricoles - Ac. avec la CE
+117
 
 0.916.026.81
+
+Agriculture
 
 II. Indications géographiques et mentions traditionnelles
 par Etat membre
@@ -7094,11 +7102,11 @@ Bereich Walporzheim/Ahrtal
 (b) Grosslage:
 Klosterberg
 
-119
+118
 
 0.916.026.81
 
-Agriculture
+Echanges de produits agricoles - Ac. avec la CE
 
 (c) Einzellagen:
 Blume
@@ -7162,8 +7170,6 @@ Dietzenbach
 Erbach
 Gross-Umstadt
 
-120
-
 Maiberg
 Paulus
 Steingeröll
@@ -7178,11 +7184,13 @@ Rossdorf
 Seeheim
 Zwingenberg
 
+119
+
 0.916.026.81
 
-Echanges de produits agricoles - Ac. avec la CE
-
 1.2.3
+
+Agriculture
 
 Région déterminée Mittelrhein
 
@@ -7272,9 +7280,12 @@ Obernhof
 Oberheimbach
 Oberwesel
 Osterspai
-121
+
+120
 
 0.916.026.81
+
+Echanges de produits agricoles - Ac. avec la CE
 
 Patersberg
 Perscheid
@@ -7287,8 +7298,6 @@ Sankt-Goar
 Sankt-Goarshausen
 Schloss Fürstenberg
 1.2.4
-
-Agriculture
 
 Spay
 Steeg
@@ -7355,7 +7364,6 @@ Brüderberg
 Bruderschaft
 Burg Warsberg
 Burgberg
-122
 
 Burglay
 Burglay-Felsen
@@ -7373,10 +7381,9 @@ Euchariusberg
 Falkenberg
 Falklay
 Felsenkopf
+121
 
 0.916.026.81
-
-Echanges de produits agricoles - Ac. avec la CE
 
 Fettgarten
 Feuerberg
@@ -7425,6 +7432,9 @@ Königsberg
 Kreuzlay
 Krone
 Kupp
+122
+
+Agriculture
 
 Kurfürst
 Lambertuslay
@@ -7473,9 +7483,10 @@ Scheidterberg
 Schelm
 Schiesslay
 Schlagengraben
-123
 
 0.916.026.81
+
+Echanges de produits agricoles - Ac. avec la CE
 
 Schleidberg
 Schlemmertröpfchen
@@ -7524,9 +7535,6 @@ Eitelsbach
 Ellenz-Poltersdorf
 Eller
 Enkirch
-124
-
-Agriculture
 
 Stefanslay
 Steffensberg
@@ -7574,10 +7582,9 @@ Kattenes
 Kenn
 Kernscheid
 Kesten
+123
 
 0.916.026.81
-
-Echanges de produits agricoles - Ac. avec la CE
 
 Kinheim
 Kirf
@@ -7626,6 +7633,9 @@ Neumagen-Dhron
 Niederemmel
 Niederfell
 Niederleuken
+124
+
+Agriculture
 
 Niedermennig
 Nittel
@@ -7674,9 +7684,10 @@ Sommerau
 St. Aldegund
 Staadt
 Starkenburg
-125
 
 0.916.026.81
+
+Echanges de produits agricoles - Ac. avec la CE
 
 Tarforst
 Tawern
@@ -7693,8 +7704,6 @@ Veldenz
 Waldrach
 Wasserliesch
 1.2.5
-
-Agriculture
 
 Wawern
 Wehlen
@@ -7743,7 +7752,6 @@ Frühlingsplätzchen
 Galgenberg
 Graukatz
 Herrenzehntel
-126
 
 Rosengarten
 Schlosskapelle
@@ -7769,10 +7777,9 @@ Königsgarten
 Königsschloss
 Krone
 Kronenfels
+125
 
 0.916.026.81
-
-Echanges de produits agricoles - Ac. avec la CE
 
 Lauerweg
 Liebesbrunnen
@@ -7821,6 +7828,9 @@ Genheim
 Guldental
 Gutenberg
 Hargesheim
+126
+
+Agriculture
 
 Römerhelde
 Rosenberg
@@ -7868,9 +7878,10 @@ Norheim
 Nussbaum
 Oberhausen
 Obermoschel
-127
 
 0.916.026.81
+
+Echanges de produits agricoles - Ac. avec la CE
 
 Oberndorf
 Oberstreit
@@ -7890,8 +7901,6 @@ Sponheim
 St. Katharinen
 Staudernheim
 1.2.6
-
-Agriculture
 
 Steckweiler
 Steinhardt
@@ -7962,11 +7971,9 @@ St. Nikolaus
 Taubenberg
 Viktoriaberg
 
-128
+127
 
 0.916.026.81
-
-Echanges de produits agricoles - Ac. avec la CE
 
 (d) Communes ou parties de communes:
 Assmannshausen
@@ -7987,6 +7994,8 @@ Lorchhausen
 Mainz-Kostheim
 Martinsthal
 1.2.7
+
+Agriculture
 
 Massenheim
 Mittelheim
@@ -8056,9 +8065,12 @@ Bornpfad
 Bubenstück
 Bürgel
 Daubhaus
-129
+
+128
 
 0.916.026.81
+
+Echanges de produits agricoles - Ac. avec la CE
 
 Doktor
 Ebersberg
@@ -8107,9 +8119,6 @@ Hölle
 Höllenbrand
 Homberg
 Honigberg
-130
-
-Agriculture
 
 Horn
 Hornberg
@@ -8158,10 +8167,9 @@ Morstein
 Nonnengarten
 Nonnenwingert
 Ölberg
+129
 
 0.916.026.81
-
-Echanges de produits agricoles - Ac. avec la CE
 
 Osterberg
 Paterberg
@@ -8210,6 +8218,9 @@ Bermersheim
 Bermersheim vor der Höhe
 Biebelnheim
 Biebelsheim
+130
+
+Agriculture
 
 Schönberg
 Schützenhütte
@@ -8257,9 +8268,10 @@ Dienheim
 Dietersheim
 Dintesheim
 Dittelsheim-Hessloch
-131
 
 0.916.026.81
+
+Echanges de produits agricoles - Ac. avec la CE
 
 Dolgesheim
 Dorn-Dürkheim
@@ -8308,9 +8320,6 @@ Hahnheim
 Hangen-Weisheim
 Harxheim
 Hechtsheim
-132
-
-Agriculture
 
 Heidesheim
 Heimersheim
@@ -8359,10 +8368,9 @@ Offstein
 Oppenheim
 Osthofen
 Partenheim
+131
 
 0.916.026.81
-
-Echanges de produits agricoles - Ac. avec la CE
 
 Pfaffen-Schwabenheim
 Spiesheim
@@ -8382,6 +8390,8 @@ Wachenheim
 Wackernheim
 Wahlheim
 1.2.8
+
+Agriculture
 
 Wallertheim
 Weinheim
@@ -8455,9 +8465,12 @@ Eselshaut
 Forst
 Frauenländchen
 Frohnwingert
-133
+
+132
 
 0.916.026.81
+
+Echanges de produits agricoles - Ac. avec la CE
 
 Fronhof
 Frühmess
@@ -8506,9 +8519,6 @@ Königswingert
 Kreuz
 Kreuzberg
 Martinshöhe
-134
-
-Agriculture
 
 Michelsberg
 Münzberg
@@ -8557,7 +8567,9 @@ Wolfsberg
 Wonneberg
 Zchpeter
 
-Echanges de produits agricoles - Ac. avec la CE
+133
+
+0.916.026.81
 
 (d) Communes ou parties de communes:
 Albersweiler
@@ -8606,8 +8618,9 @@ Erpolzheim
 Eschbach
 Essingen
 Flemlingen
+134
 
-0.916.026.81
+Agriculture
 
 Forst
 Frankenthal
@@ -8655,9 +8668,10 @@ Immesheim
 Impflingen
 Ingenheim
 Insheim
-135
 
 0.916.026.81
+
+Echanges de produits agricoles - Ac. avec la CE
 
 Kallstadt
 Kandel
@@ -8705,10 +8719,6 @@ Niefernheim
 Nussdorf
 Oberhausen
 
-136
-
-Agriculture
-
 Oberhofen
 Oberotterbach
 Obersülzen
@@ -8754,11 +8764,13 @@ Zeiskam
 Zell
 Zellertal
 
+135
+
 0.916.026.81
 
-Echanges de produits agricoles - Ac. avec la CE
-
 1.2.9
+
+Agriculture
 
 Région déterminée Franken
 
@@ -8806,6 +8818,7 @@ Herrrenberg
 Herrschaftsberg
 Himmelberg
 Hofstück
+136
 
 Ölspiel
 Ravensburg
@@ -8844,9 +8857,10 @@ Mainleite
 Marsberg
 Maustal
 Paradies
-137
 
 0.916.026.81
+
+Echanges de produits agricoles - Ac. avec la CE
 
 Pfaffenberg
 Ratsherr
@@ -8895,9 +8909,6 @@ Dettelbach
 Dietersheim
 Dingolshausen
 Donnersdorf
-138
-
-Agriculture
 
 Stein/Harfe
 Steinbach
@@ -8945,10 +8956,9 @@ Fuchstadt
 Gädheim
 Gaibach
 Gambach
+137
 
 0.916.026.81
-
-Echanges de produits agricoles - Ac. avec la CE
 
 Gerbrunn
 Germünden
@@ -8997,6 +9007,9 @@ Kammerforst
 Karlburg
 Karlstadt
 Karsbach
+138
+
+Agriculture
 
 Kaubenheim
 Kemmern
@@ -9045,9 +9058,10 @@ Mühlbach
 Mutzenroth
 Neubrunn
 Neundorf
-139
 
 0.916.026.81
+
+Echanges de produits agricoles - Ac. avec la CE
 
 Neuses am Berg
 Neusetz
@@ -9096,9 +9110,6 @@ Scheinfeld
 Schmachtenberg
 Schnepfenbach
 Schonungen
-140
-
-Agriculture
 
 Schwanfeld
 Schwarzach
@@ -9147,10 +9158,9 @@ Waigolsheim
 Walddachsbach
 Wasserlos
 Wässerndorf
+139
 
 0.916.026.81
-
-Echanges de produits agricoles - Ac. avec la CE
 
 Weigenheim
 Weiher
@@ -9165,6 +9175,8 @@ Wiesenfeld
 Wiesentheid
 Willanzheim
 Winterhausen
+
+Agriculture
 
 Wipfeld
 Wirmsthal
@@ -9212,6 +9224,7 @@ Flatterberg
 Forstberg
 Goldberg
 Grafenberg
+140
 
 Schozachtal
 Sonnenbühl
@@ -9236,9 +9249,10 @@ Kaiserberg
 Katzenbeisser
 Katzenöhrle
 Kayberg
-141
 
 0.916.026.81
+
+Echanges de produits agricoles - Ac. avec la CE
 
 Kirchberg
 Klosterberg
@@ -9287,9 +9301,6 @@ Beuren
 Beutelsbach
 Bieringen
 Bietigheim
-142
-
-Agriculture
 
 Schanzreiter
 Schelmenklinge
@@ -9337,10 +9348,9 @@ Duttenberg
 Eberstadt
 Eibensbach
 Eichelberg
+141
 
 0.916.026.81
-
-Echanges de produits agricoles - Ac. avec la CE
 
 Ellhofen
 Elpersheim
@@ -9389,6 +9399,9 @@ Hausen an der Zaber
 Hebsack
 Hedelfingen
 Heilbronn
+142
+
+Agriculture
 
 Hertmannsweiler
 Hessigheim
@@ -9437,9 +9450,10 @@ Löchgau
 Löwenstein
 Ludwigsburg
 Maienfels
-143
 
 0.916.026.81
+
+Echanges de produits agricoles - Ac. avec la CE
 
 Marbach/Neckar
 Markelsheim
@@ -9488,9 +9502,6 @@ Offenau
 Pfaffenhofen
 Pfedelbach
 Poppenweiler
-144
-
-Agriculture
 
 Ravensburg
 Reinsbronn
@@ -9539,10 +9550,9 @@ Vaihingen
 Verrenberg
 Vorbachzimmern
 Waiblingen
+143
 
 0.916.026.81
-
-Echanges de produits agricoles - Ac. avec la CE
 
 Waldbach
 Walheim
@@ -9556,6 +9566,8 @@ Weinsberg
 Weinstadt
 Weissbach
 Wendelsheim
+
+Agriculture
 
 Wermutshausen
 Widdern
@@ -9603,6 +9615,7 @@ Burgwingert
 Castellberg
 Eckberg
 Eichberg
+144
 
 Bereich Kaiserstuhl
 Bereich Tuniberg
@@ -9634,9 +9647,10 @@ Herrenbuck
 Herrenstück
 Hex von Dasenstein
 Himmelreich
-145
 
 0.916.026.81
+
+Echanges de produits agricoles - Ac. avec la CE
 
 Hochberg
 Hummelberg
@@ -9685,9 +9699,6 @@ Bahnbrücken
 Ballrechten-Dottingen
 Bamlach
 Bauerbach
-146
-
-Agriculture
 
 Rosenberg
 Roter Berg
@@ -9735,10 +9746,9 @@ Bleichheim
 Bodmann
 Bollschweil
 Bombach
+145
 
 0.916.026.81
-
-Echanges de produits agricoles - Ac. avec la CE
 
 Bottenau
 Bötzingen
@@ -9787,6 +9797,9 @@ Eschbach
 Eschelbach
 Ettenheim
 Feldberg
+146
+
+Agriculture
 
 Fessenbach
 Feuerbach
@@ -9835,9 +9848,10 @@ Holzen
 Horrenberg
 Hügelheim
 Hugsweier
-147
 
 0.916.026.81
+
+Echanges de produits agricoles - Ac. avec la CE
 
 Huttingen
 Ihringen
@@ -9886,9 +9900,6 @@ Lipburg
 Lörrach
 Lottstetten
 Lützelsachsen
-148
-
-Agriculture
 
 Mahlberg
 Malsch
@@ -9937,10 +9948,9 @@ Oberöwisheim
 Oberrimsingen
 Oberrotweil
 Obersasbach
+147
 
 0.916.026.81
-
-Echanges de produits agricoles - Ac. avec la CE
 
 Oberschopfheim
 Oberschüpf
@@ -9989,6 +9999,9 @@ Schriesheim
 Seefelden
 Sexau
 Singen
+148
+
+Agriculture
 
 Sinsheim
 Sinzheim
@@ -10037,9 +10050,10 @@ Weisenbach
 Weisloch
 Welmlingen
 Werbach
-149
 
 0.916.026.81
+
+Echanges de produits agricoles - Ac. avec la CE
 
 Wertheim
 Wettelbrunn
@@ -10048,8 +10062,6 @@ Wintersweiler
 Wittnau
 Wolfenweiler
 Wollbach
-
-Agriculture
 
 Wöschbach
 Zaisenhausen
@@ -10096,7 +10108,6 @@ Karsdorf
 Kirchscheidungen
 Klosterhäseler
 Langenbogen
-150
 
 Laucha
 Löbaschütz
@@ -10118,10 +10129,11 @@ Weissenfels
 Werder/Havel
 Zeuchfeld
 Zscheiplitz
+149
 
 0.916.026.81
 
-Echanges de produits agricoles - Ac. avec la CE
+Agriculture
 
 1.2.13 Région déterminée Sachsen
 (a) Sous-régions:
@@ -10177,7 +10189,9 @@ Sächsischer Landwein
 Schwäbischer Landwein
 Starkenburger Landwein
 Südbadischer Landwein
-151
+150
+
+Echanges de produits agricoles - Ac. avec la CE
 
 0.916.026.81
 
@@ -10201,13 +10215,11 @@ Trockenbeerenauslese
 Weissherbst
 Winzersekt
 
-152
-
-Agriculture
+151
 
 0.916.026.81
 
-Echanges de produits agricoles - Ac. avec la CE
+Agriculture
 
 II. Vins originaires de la République française
 A. Indications géographiques
@@ -10290,13 +10302,13 @@ Champagne
 Coteaux Champenois
 Riceys
 
-153
+152
 
-0.916.026.81
+Echanges de produits agricoles - Ac. avec la CE
 
 1.1.3
 
-Agriculture
+0.916.026.81
 
 Région de la Bourgogne
 
@@ -10345,7 +10357,6 @@ commune d’origine:
 – Saint-Vérand
 – Salles
 – Vaux
-154
 
 – Vauxrenard
 – Villié Morgon
@@ -10391,8 +10402,9 @@ Chablis, suivie ou non du
 – Grenouilles
 – Preuses
 – Valmur
+153
 
-Echanges de produits agricoles - Ac. avec la CE
+0.916.026.81
 
 – Vaudésir
 Chablis, suivie ou non du «Climat
@@ -10441,8 +10453,9 @@ Chambertin
 Chambertin Clos de Bèze
 Chambolle-Musigny
 Chapelle-Chambertin
+154
 
-0.916.026.81
+Agriculture
 
 Charlemagne
 Charmes-Chambertin
@@ -10491,9 +10504,8 @@ d’origine:
 – Bussières
 – Chaintres
 – Chânes
-155
 
-0.916.026.81
+Echanges de produits agricoles - Ac. avec la CE
 
 – Chardonnay
 – Charnay-lès-Mâcon
@@ -10542,9 +10554,8 @@ des indications suivantes:
 Maranges Côte de Beaune
 Marsannay
 Mazis-Chambertin
-156
 
-Agriculture
+0.916.026.81
 
 Mazoyères-Chambertin
 Mercurey
@@ -10593,10 +10604,9 @@ Richebourg
 Romanée (La)
 Romanée Conti
 Romanée Saint-Vivant
+155
 
 0.916.026.81
-
-Echanges de produits agricoles - Ac. avec la CE
 
 Ruchottes-Chambertin
 Rully
@@ -10608,6 +10618,8 @@ Saint-Romain Côte de Beaune
 Saint-Véran
 Santenay
 Santenay Côte de Beaune
+
+Agriculture
 
 Savigny
 Savigny Côte de Beaune
@@ -10669,19 +10681,19 @@ Bugey, suivie du nom d’un «cru»:
 – Cerdon
 – Chanay
 
+156
+
 – Lagnieu
 – Machuraz
 – Manicle
 – Montagnieu
 – Virieu-le-Grand
 
-157
-
 0.916.026.81
 
-1.1.5
+Echanges de produits agricoles - Ac. avec la CE
 
-Agriculture
+1.1.5
 
 Région des Côtes du Rhône
 
@@ -10753,8 +10765,6 @@ Corse, suivie ou non de:
 – Coteaux du Cap-Corse
 – Figari
 
-158
-
 – Sartène
 – Porto Vecchio
 Coteaux d’Aix-en-Provence
@@ -10764,6 +10774,8 @@ Côtes de Provence
 Palette
 Patrimonio
 Provence
+
+157
 
 1.1.7
 
@@ -10856,9 +10868,11 @@ Côtes du Marmandais
 Côtes de Montravel
 Floc de Gascogne
 Gaillac
-159
+158
 
 0.916.026.81
+
+Echanges de produits agricoles - Ac. avec la CE
 
 Gaillac Premières Côtes
 Haut-Montravel
@@ -10866,8 +10880,6 @@ Irouléguy
 Jurançon
 Madiran
 Marcillac
-
-Agriculture
 
 Monbazillac
 Montravel
@@ -10922,7 +10934,6 @@ Montagne Saint-Emilion
 Moulis
 Moulis-en-Médoc
 Néac
-160
 
 Pauillac
 Pessac-Léognan
@@ -10956,8 +10967,9 @@ du nom de la commune d’origine:
 – Lormont
 – Monprimblanc
 – Omet
+159
 
-Echanges de produits agricoles - Ac. avec la CE
+0.916.026.81
 
 – Paillet
 – Quinsac
@@ -10971,7 +10983,7 @@ Echanges de produits agricoles - Ac. avec la CE
 – Verdelais
 1.1.10
 
-0.916.026.81
+Agriculture
 
 – Villenave de Rions
 – Yvrac
@@ -11019,6 +11031,8 @@ de la commune d’origine:
 – Menetou-Salon
 – Morogues
 
+160
+
 – Parassy
 – Pigny
 – Quantilly
@@ -11050,11 +11064,9 @@ Touraine Mesland
 Val de Loire
 Vouvray
 
-161
-
 0.916.026.81
 
-Agriculture
+Echanges de produits agricoles - Ac. avec la CE
 
 1.1.10.2 Vins délimités de qualité supérieure:
 Châteaumeillant
@@ -11115,7 +11127,6 @@ Vin de pays Catalans
 Vin de pays de Caux
 Vin de pays de Cessenon
 Vin de pays des Cévennes
-162
 
 Vin de pays des Cévennes «Mont
 Bouquet»
@@ -11143,7 +11154,9 @@ Vin de pays des coteaux de Glanes
 Vin de pays des coteaux de l’Ardèche
 Vin de pays des coteaux de l’Auxois
 
-Echanges de produits agricoles - Ac. avec la CE
+161
+
+0.916.026.81
 
 Vin de pays des coteaux de la
 Cabrerisse
@@ -11192,8 +11205,9 @@ Vin de pays du Duché d’Uzès
 Vin de pays de Franche Comté
 Vin de pays de Franche Comté
 «Coteaux de Champlitte»
+162
 
-0.916.026.81
+Agriculture
 
 Vin de pays du Gard
 Vin de pays du Gers
@@ -11242,9 +11256,8 @@ Vin de pays d’Oc
 Vin de pays du Périgord
 Vin de pays de la Petite Crau
 Vin de pays de Pézenas
-163
 
-0.916.026.81
+Echanges de produits agricoles - Ac. avec la CE
 
 Vin de pays de la principauté d’Orange
 Vin de pays du Puy de Dôme
@@ -11267,6 +11280,27 @@ Vin de pays des Terroirs landais
 «Côtes de l’Adour»
 Vin de pays des Terroirs landais
 «sables fauves»
+
+0.916.026.81
+
+Vin de pays des Terroirs landais
+«sables de l’océan»
+Vin de pays de Thézac-Perricard
+Vin de pays du Torgan
+Vin de pays d’Urfé
+Vin de pays du Val de Cesse
+Vin de pays du Val de Dagne
+Vin de pays du Val de Montferrand
+Vin de pays de la vallée du Paradis
+Vin de pays des vals d’Agly
+Vin de pays du Var
+Vin de pays du Vaucluse
+Vin de pays de la Vaunage
+Vin de pays de la Vendée
+Vin de pays de la Vicomté d’Aumelas
+Vin de pays de la Vienne
+Vin de pays de la Vistrenque
+Vin de pays de l’Yonne
 
 B. Mentions traditionnelles
 1er cru
@@ -11291,32 +11325,11 @@ Grand cru classé
 Schillerwein
 Sélection de grains nobles
 Vendange tardive
-164
-
-Agriculture
-
-Vin de pays des Terroirs landais
-«sables de l’océan»
-Vin de pays de Thézac-Perricard
-Vin de pays du Torgan
-Vin de pays d’Urfé
-Vin de pays du Val de Cesse
-Vin de pays du Val de Dagne
-Vin de pays du Val de Montferrand
-Vin de pays de la vallée du Paradis
-Vin de pays des vals d’Agly
-Vin de pays du Var
-Vin de pays du Vaucluse
-Vin de pays de la Vaunage
-Vin de pays de la Vendée
-Vin de pays de la Vicomté d’Aumelas
-Vin de pays de la Vienne
-Vin de pays de la Vistrenque
-Vin de pays de l’Yonne
-
-Echanges de produits agricoles - Ac. avec la CE
+163
 
 0.916.026.81
+
+Agriculture
 
 Vin de paille
 Vin de pays
@@ -11399,13 +11412,15 @@ Vilaflor
 Arona
 San Miguel de Abona
 
+164
+
 Granadilla de Abona
 Villa de Arico
 Fasnia
 
-165
-
 0.916.026.81
+
+Echanges de produits agricoles - Ac. avec la CE
 
 1.2.2
 
@@ -11421,8 +11436,6 @@ Roca del Vallès
 San Fost de Campcentelles
 Santa Maria de Martorelles
 1.2.3
-
-Agriculture
 
 Masnou
 Mongat
@@ -11498,14 +11511,15 @@ Almansa
 Bonete
 Chinchilla de Monte-Aragón
 Corral-Rubio
-166
 
 Higueruela
 Hoya Gonzalo
 Pétrola
 Villar de Chinchilla
 
-Echanges de produits agricoles - Ac. avec la CE
+165
+
+0.916.026.81
 
 1.2.5
 
@@ -11565,7 +11579,7 @@ Corullón
 Cubillos del Sil
 1.2.7
 
-0.916.026.81
+Agriculture
 
 Fresnedo
 Molinaseca
@@ -11594,18 +11608,18 @@ Bullas
 Calasparra
 Caravaca
 Cehegín
+166
 
 Moratalla
 Mula
 Lorca
 Ricote
-167
 
-0.916.026.81
+Echanges de produits agricoles - Ac. avec la CE
 
 1.2.9
 
-Agriculture
+0.916.026.81
 
 Région déterminée Calatayud
 
@@ -11679,8 +11693,6 @@ Alpartir
 Cariñena
 Cosuenda
 
-168
-
 Encinacorba
 Longares
 Muel
@@ -11689,9 +11701,11 @@ Paniza
 Tosos
 Villanueva de Huerva
 
-Echanges de produits agricoles - Ac. avec la CE
+167
 
 0.916.026.81
+
+Agriculture
 
 1.2.12 Région déterminée Cigales
 Cabezón de Pisuerga
@@ -11755,11 +11769,11 @@ Foradada
 Penelles
 Preixens
 
-169
+168
 
 0.916.026.81
 
-Agriculture
+Echanges de produits agricoles - Ac. avec la CE
 
 (c) Sous-région Valle del Rio Corb
 Belianes
@@ -11837,11 +11851,11 @@ Zarautz
 Frontera
 Valverde
 
-170
-
-Echanges de produits agricoles - Ac. avec la CE
+169
 
 0.916.026.81
+
+Agriculture
 
 1.2.19 Région déterminée Jerez-Xeres-Sherry y Manzanilla-Sancular
 de Barrameda
@@ -11903,6 +11917,7 @@ Competa
 Cuevas de San Marcos
 Cuevas Bajas
 Cutar
+170
 
 Estepona
 Frigiliana
@@ -11930,11 +11945,9 @@ Villanueva del Rosario
 Villanueva de Algaidas
 Viñuela
 
-171
+Echanges de produits agricoles - Ac. avec la CE
 
 0.916.026.81
-
-Agriculture
 
 1.2.23 Région déterminée La Mancha
 Acabrón
@@ -11982,7 +11995,6 @@ Castellar de Santiago
 Castillo de Garcimuñoz
 Cervera del Llano
 Chueca
-172
 
 Ciruelos
 Ciudad Real
@@ -12029,8 +12041,9 @@ Montalvos
 Montiel
 Mora
 Mota del Cuervo
+171
 
-Echanges de produits agricoles - Ac. avec la CE
+0.916.026.81
 
 Munera
 Nambroca
@@ -12079,8 +12092,9 @@ Tarazona de la Mancha
 Tembleque
 Terrinches
 Toboso
+172
 
-0.916.026.81
+Agriculture
 
 Tomelloso
 Torralba de Calatrava
@@ -12129,11 +12143,9 @@ Yebénes
 Yepes
 Zarza del Tajo
 
-173
-
 0.916.026.81
 
-Agriculture
+Echanges de produits agricoles - Ac. avec la CE
 
 1.2.24 Région déterminée Mentrida
 Albarreal de Tajo
@@ -12217,7 +12229,6 @@ Cascante
 Castejón
 Cintruénigo
 Corella
-174
 
 Fitero
 Monteagudo
@@ -12226,9 +12237,11 @@ Tudela
 Tulebras
 Valtierra
 
+173
+
 0.916.026.81
 
-Echanges de produits agricoles - Ac. avec la CE
+Agriculture
 
 (b) Sous-région Ribera Alta
 Artajona
@@ -12305,6 +12318,7 @@ Aibar
 Aoiz
 Cáseda
 Eslava
+174
 
 Mendigorria
 Muruzábal
@@ -12323,16 +12337,15 @@ Ezprogui
 Gallipienzo
 Javier
 Leache
-175
 
 0.916.026.81
+
+Echanges de produits agricoles - Ac. avec la CE
 
 Lerga
 Llédena
 Lumbier
 Sada
-
-Agriculture
 
 San Martin de Unx
 Sanguesa
@@ -12411,16 +12424,16 @@ Lloà
 Morera de Montsant
 Poboleda
 
-176
-
 Porrerá
 Torroja del Priorat
 Vilella Alta
 Vilella Baixa
 
+175
+
 0.916.026.81
 
-Echanges de produits agricoles - Ac. avec la CE
+Agriculture
 
 1.2.29 Région déterminée Rias Baixas
 (a) Sous-région Val do Salnés
@@ -12477,6 +12490,7 @@ Castrillo de la Vega
 Castrillo de Duero
 Cueva de Roa
 Curiel de Duero
+176
 
 Fompedraza
 Fresnilla de las Dueñas
@@ -12497,9 +12511,10 @@ Horra
 Hoyales de Roa
 Langa de Duero
 Mambrilla de Castrejón
-177
 
 0.916.026.81
+
+Echanges de produits agricoles - Ac. avec la CE
 
 Manzanillo
 Milagros
@@ -12526,8 +12541,6 @@ Rábano
 Roa de Duero
 Roturas
 San Esteban de Gormaz
-
-Agriculture
 
 San Juan del Monte
 San Martin de Rubiales
@@ -12596,12 +12609,9 @@ Briñas
 Briones
 Camprovín
 Canillas
-
-178
+177
 
 0.916.026.81
-
-Echanges de produits agricoles - Ac. avec la CE
 
 Cañas
 Cárdenas
@@ -12650,6 +12660,9 @@ Azagra
 Bargota
 Bergasa
 Bergasilla
+178
+
+Agriculture
 
 Manjarrés
 Matute
@@ -12697,9 +12710,10 @@ Murillo del Rio Leza
 Nalda
 Ocón
 Pradejón
-179
 
 0.916.026.81
+
+Echanges de produits agricoles - Ac. avec la CE
 
 Quel
 Redal
@@ -12707,8 +12721,6 @@ Ribafrecha
 Rincón de Soto
 San Adrián
 Santa Engracia de Jubera
-
-Agriculture
 
 Sartaguda
 Tudelilla
@@ -12755,8 +12767,6 @@ Moraleja de Coca
 Moraleja de las Panaderas
 Muriel
 
-180
-
 Nava del Rey
 Nava de La Asunción
 Nieva
@@ -12793,9 +12803,11 @@ Villanueva de Duero
 Villaverde de Medina
 Zarza
 
+179
+
 0.916.026.81
 
-Echanges de produits agricoles - Ac. avec la CE
+Agriculture
 
 1.2.34 Région déterminée Somontano
 Abiego
@@ -12869,6 +12881,7 @@ Botarell
 Bràfim
 Cabra del Camp
 Cambrils
+180
 
 Castellvell del Camp
 Catllar
@@ -12884,9 +12897,10 @@ Masó
 Masllorens
 Maspujols
 Milà
-181
 
 0.916.026.81
+
+Echanges de produits agricoles - Ac. avec la CE
 
 Miraver
 Montbrió del Camp
@@ -12914,8 +12928,6 @@ Cabassers
 Capçanes
 Figuera
 Guiamets, Els i Marçà
-
-Agriculture
 
 Ruidecols
 Ruidoms
@@ -12964,8 +12976,6 @@ Peleagonzalo
 Piñero
 San Román de Hornija
 
-182
-
 San Miguel de la Ribera
 Sanzoles
 Toro
@@ -12974,9 +12984,11 @@ Venialbo
 Villabuena del Puente
 Villafranca de Duero
 
+181
+
 0.916.026.81
 
-Echanges de produits agricoles - Ac. avec la CE
+Agriculture
 
 1.2.39 Région déterminée Utiel-Requena
 Camporrobles
@@ -13034,6 +13046,8 @@ Estivella
 Gestalgar
 Godelleta
 
+182
+
 Sinarcas
 Utiel
 Venta del Moro
@@ -13055,11 +13069,9 @@ Turís
 Villamarxant
 Villar del Arzobispo
 
-183
-
 0.916.026.81
 
-Agriculture
+Echanges de produits agricoles - Ac. avec la CE
 
 (c) Sous-région Moscatel de Valencia
 Catadau
@@ -13128,7 +13140,6 @@ Carabaña
 Chinchón
 Colmenar de Oreja
 Fuentidueña de Tajo
-184
 
 Getafe
 Loeches
@@ -13139,10 +13150,9 @@ Perales de Tajuña
 Pezuela de las Torres
 Pozuelo del Rey
 Tielmes
+183
 
 0.916.026.81
-
-Echanges de produits agricoles - Ac. avec la CE
 
 Titulcia
 Valdaracete
@@ -13159,6 +13169,8 @@ Griñón
 Humanes de Madrid
 Moraleja de Enmedio
 Móstoles
+
+Agriculture
 
 Villaconejos
 Villamanrique de Tajo
@@ -13215,6 +13227,7 @@ Gálvez
 La Gomera
 Gran Canaria-El Monte
 Manchuela
+184
 
 Matanegra
 Medina del Campo
@@ -13229,14 +13242,13 @@ Sierra de Alcaraz
 Tierra de Barros
 Tierra del Vino de Zamora
 Tierra Baja de Aragón
-185
 
-0.916.026.81
+Echanges de produits agricoles - Ac. avec la CE
 
 Valdejalón
 Valdevimbre-Los Oteros
 
-Agriculture
+0.916.026.81
 
 Valle del Cinca
 Valle del Miño-Ourense
@@ -13291,12 +13303,9 @@ Noms des régions déterminées
 Σαντορινη (Santorin)
 Δαϕνες (Dafnes)
 Ροδος (Rhodos)
-186
-
-Echanges de produits agricoles - Ac. avec la CE
+185
 
 0.916.026.81
-
 Ναουσα (Naoussa)
 Κεϕαλληνιας (Céphalonie)
 Ραψανη (Rapsani)
@@ -13351,11 +13360,13 @@ Vins de table
 Τοπικος οινος Πλαγιες Βερτισκου (vin de pays de côtes de Vertiskos)
 Ηρακλειωτικος τοπικος οινος (vin de pays de Heraklion)
 Λασιθιωτικος τοπικος οινος (vin de pays de Lassithie)
-187
-
-0.916.026.81
+186
 
 Agriculture
+
+Echanges de produits agricoles - Ac. avec la CE
+
+0.916.026.81
 
 Πελοποννησιακος τοπικος οινος (vin de pays de Peloponnèse)
 Μεσσηνιακος τοπικος οινος (vin de pays de Messina)
@@ -13404,11 +13415,11 @@ Agriculture
 Τοπικος οινος Θαψανων (Vin de pays de Thapsanon)
 Σιατιστινος τοπικος οινος (Vin de pays Siatistinon)
 Τοπικος οινος Ριτσωνας Αυλιδος (Vin de pays de Ritsona Avlidos)
-188
-
-Echanges de produits agricoles - Ac. avec la CE
+187
 
 0.916.026.81
+
+Agriculture
 
 Τοπικος οινος Λετρινων (Vin de pays de Letrina)
 Τοπικος οινος Τεγεας (Vin de pays de Tegeas)
@@ -13444,11 +13455,11 @@ Verdea de Zante)
 Αμπελωνες (Ampelones)
 Οινος φυσικως γλυκυς (vin naturellement doux)
 
-189
+188
+
+Echanges de produits agricoles - Ac. avec la CE
 
 0.916.026.81
-
-Agriculture
 
 V. Vins originaires de la République italienne
 A. Indications géographiques
@@ -13526,7 +13537,6 @@ Castagnole Monferrato
 Castelnuovo Don Bosco
 Chieri
 Colli tortonesi
-190
 
 Colline novaresi
 Colline saluzzesi
@@ -13545,12 +13555,42 @@ Ovada
 Piemonte
 Pinorelese
 Roero
+189
 
-Echanges de produits agricoles - Ac. avec la CE
+0.916.026.81
 
 Sizzano
 Valsusa
 1.2.2
+
+Meranese di collina
+Santa Maddalena
+Sorni
+St. Magdalener
+Südtirol
+Südtiroler
+Terlaner
+Terlano
+Teroldego Rotaliano
+Trentino
+Trento
+Val Venosta
+Valdadige
+Valle Isarco
+Vinschgau
+
+Région Vénétie
+
+Bagnoli di Sopra
+Bagnoli
+Bardolino
+Breganze
+Breganze Torcolato
+Colli Asolani
+Colli Berici
+Colli Berici Barbarano
+Colli di Conegliano
+190
 
 Oltrepò Pavese
 Riviera del Garda Bresciano
@@ -13607,35 +13647,7 @@ Enfer d’Arvier
 La Salle
 1.2.3
 
-0.916.026.81
-
-Meranese di collina
-Santa Maddalena
-Sorni
-St. Magdalener
-Südtirol
-Südtiroler
-Terlaner
-Terlano
-Teroldego Rotaliano
-Trentino
-Trento
-Val Venosta
-Valdadige
-Valle Isarco
-Vinschgau
-
-Région Vénétie
-
-Bagnoli di Sopra
-Bagnoli
-Bardolino
-Breganze
-Breganze Torcolato
-Colli Asolani
-Colli Berici
-Colli Berici Barbarano
-Colli di Conegliano
+Agriculture
 
 Colli di Conegliano Fregona
 Colli di Conegliano Refrontolo
@@ -13646,9 +13658,8 @@ Conegliano Valdobbiadene Cartizze
 Custoza
 Etschtaler
 Gambellara
-191
 
-0.916.026.81
+Echanges de produits agricoles - Ac. avec la CE
 
 Garda
 Lessini Durello
@@ -13657,29 +13668,6 @@ Lugana
 Montello
 Piave
 1.2.6
-
-Colli di Parma
-Colli di Rimini
-Colli di Scandiano e Canossa
-Colli Piacentini
-Colli Piacentini Monterosso
-Colli Piacentini Val d’Arda
-Colli Piacentini Val Nure
-Colli Piacentini Val Trebbia
-Reggiano
-Reno
-Romagna
-Santa Croce
-Sorbara
-
-Région Toscane
-
-Barco Reale di Carmignano
-Bolgheri
-Bolgheri Sassicaia
-Candia dei Colli Apuani
-Carmignano
-192
 
 Finale
 Finalese
@@ -13741,15 +13729,38 @@ Collio
 Collio Goriziano
 1.2.7
 
-Agriculture
+0.916.026.81
+
+Colli di Parma
+Colli di Rimini
+Colli di Scandiano e Canossa
+Colli Piacentini
+Colli Piacentini Monterosso
+Colli Piacentini Val d’Arda
+Colli Piacentini Val Nure
+Colli Piacentini Val Trebbia
+Reggiano
+Reno
+Romagna
+Santa Croce
+Sorbara
+
+Région Toscane
+
+Barco Reale di Carmignano
+Bolgheri
+Bolgheri Sassicaia
+Candia dei Colli Apuani
+Carmignano
 
 Chianti
 Chianti classico
 Colli Apuani
 Colli dell’Etruria Centrale
 Colli di Luni
+191
 
-Echanges de produits agricoles - Ac. avec la CE
+0.916.026.81
 
 Colline Lucchesi
 Costa dell’«Argentario»
@@ -13765,7 +13776,7 @@ Parrina
 Pisano di San Torpè
 Pitigliano
 
-0.916.026.81
+Agriculture
 
 Pomino
 San Gimignano
@@ -13826,6 +13837,8 @@ Colli etruschi viterbesi
 Cori
 Frascati
 
+192
+
 Genazzano
 Gradoli
 Marino
@@ -13839,11 +13852,9 @@ Velletri
 Vignanello
 Zagarolo
 
-193
+Echanges de produits agricoles - Ac. avec la CE
 
 0.916.026.81
-
-Agriculture
 
 1.2.13 Région des Abruzzes
 Abruzzo
@@ -13896,10 +13907,6 @@ Gravina
 Leverano
 Lizzano
 Locorotondo
-1.2.17 Région Basilicate
-Vulture
-
-194
 
 Lucera
 Manduria
@@ -13914,9 +13921,14 @@ San Severo
 Squinzano
 Trani
 
-Echanges de produits agricoles - Ac. avec la CE
+1.2.17 Région Basilicate
+Vulture
+
+193
 
 0.916.026.81
+
+Agriculture
 
 1.2.18 Région Calabre
 Bianco
@@ -13989,23 +14001,23 @@ Colli del sangro
 Colline Pescaresi
 2.2
 
+Basilicate
+
+Basilicata
+
+194
+
 Colline Frentane
 Histonium
 Terre di Chieti
 Valle Peligna
 Vastese
 
-Basilicate
-
-Basilicata
-
-195
-
-0.916.026.81
+Echanges de produits agricoles - Ac. avec la CE
 
 2.3
 
-Agriculture
+0.916.026.81
 
 Province Autonome Bolzano
 
@@ -14077,18 +14089,18 @@ Colli Cimini
 Frusinate
 2.9
 
+Dei Frusinate
+Lazio
+Nettuno
+
 Ligurie
 
 Colline Savonesi
 Val Polcevera
 
-196
+195
 
-Dei Frusinate
-Lazio
-Nettuno
-
-Echanges de produits agricoles - Ac. avec la CE
+0.916.026.81
 
 2.10
 
@@ -14102,7 +14114,7 @@ Montenetto di Brescia
 Mantova
 2.11
 
-0.916.026.81
+Agriculture
 
 Pavia
 Quistello
@@ -14153,14 +14165,6 @@ Fontanarossa di Cerda
 Salemi
 2.16
 
-Planargia
-Romangia
-Sibiola
-Tharros
-Trexenta
-Valle dei Tirso
-Valli di Porto Pino
-
 Salina
 Sicilia
 Valle Belice
@@ -14172,17 +14176,25 @@ Colli della Toscano centrale
 Maremma toscana
 Orcia
 
+196
+
+Planargia
+Romangia
+Sibiola
+Tharros
+Trexenta
+Valle dei Tirso
+Valli di Porto Pino
+
 Toscana
 Toscano
 Val di Magra
 
-197
-
-0.916.026.81
+Echanges de produits agricoles - Ac. avec la CE
 
 2.17
 
-Agriculture
+0.916.026.81
 
 Province Autonome Trento
 
@@ -14244,11 +14256,11 @@ Sangue di Guida
 Scelto
 Sciacchetrà
 Sforzato, Sfurzat
-198
-
-Echanges de produits agricoles - Ac. avec la CE
+197
 
 0.916.026.81
+
+Agriculture
 
 Torcolato
 Vendemmia Tardiva
@@ -14313,11 +14325,11 @@ Marque Nationale Appellation contrôlée/AC
 Premier cru
 Vin de pays
 
-199
+198
+
+Echanges de produits agricoles - Ac. avec la CE
 
 0.916.026.81
-
-Agriculture
 
 VII. Vins originaires de la République portugaise
 A. Indications géographiques
@@ -14369,15 +14381,6 @@ Castendo
 Serra da Estrela
 1.2.3
 
-Région déterminée Douro
-
-Alijó
-Lamego
-Meda
-Sabrosa
-Vila Real
-200
-
 Lagos
 Madeira/Madère/Madera
 Setúbal
@@ -14407,7 +14410,16 @@ Silgueiros
 Terras de Senhorim
 Terras de Azurara
 
-Echanges de produits agricoles - Ac. avec la CE
+Région déterminée Douro
+
+Alijó
+Lamego
+Meda
+Sabrosa
+Vila Real
+199
+
+0.916.026.81
 
 1.2.4
 
@@ -14417,7 +14429,7 @@ Sous-région de Favaios
 
 Région déterminée Varosa
 
-0.916.026.81
+Agriculture
 
 Tarouca
 1.2.6
@@ -14477,11 +14489,11 @@ Ruby
 Tawny
 Vintage
 
-201
+200
+
+Echanges de produits agricoles - Ac. avec la CE
 
 0.916.026.81
-
-Agriculture
 
 VIII. Vins originaires du Royaume-Uni
 A. Indications géographiques
@@ -14541,23 +14553,23 @@ Kamptal
 Kremstal
 1.2.3
 
-Région déterminée Steiermark
-
-Süd-Oststeiermark
-Südsteiermark
-Weststeiermark
-202
-
 Thermenregion
 Traisental
 Wachau
 Weinviertel
 
+Région déterminée Steiermark
+
+Süd-Oststeiermark
+Südsteiermark
+Weststeiermark
+201
+
 0.916.026.81
 
-Echanges de produits agricoles - Ac. avec la CE
-
 1.2.4
+
+Agriculture
 
 Région déterminée Wien
 
@@ -14610,6 +14622,8 @@ Jois
 Kittsee
 Mönchhof
 
+202
+
 Kurzbürg
 Ladisberg
 Lange Salzberg
@@ -14644,13 +14658,11 @@ Weiden am See
 Winden am See
 Zurndorf
 
-203
-
 0.916.026.81
 
-1.3.2
+Echanges de produits agricoles - Ac. avec la CE
 
-Agriculture
+1.3.2
 
 Région déterminée Neusiedlersee-Hügelland
 
@@ -14739,12 +14751,9 @@ Rohrbach
 Rust
 St. Georgen
 St. Margarethen
-
-204
+203
 
 0.916.026.81
-
-Echanges de produits agricoles - Ac. avec la CE
 
 Schattendorf
 Schützengebirge
@@ -14755,6 +14764,8 @@ Steinbrunn-Zillingtal
 Stöttera
 Stotzing
 1.3.3
+
+Agriculture
 
 Trausdorf/Wulka
 Walbersdorf
@@ -14797,6 +14808,8 @@ Kroatisch Gerersdorf
 Kroatisch Minihof
 Lackenbach
 
+204
+
 Kart
 Kirchholz
 Pakitsch
@@ -14824,13 +14837,11 @@ Unterfrauenheid
 Unterpetersdorf
 Unterpullendorf
 
-205
-
-0.916.026.81
+Echanges de produits agricoles - Ac. avec la CE
 
 1.3.4
 
-Agriculture
+0.916.026.81
 
 Région déterminée Südburgenland
 
@@ -14878,7 +14889,6 @@ Kirchfidisch
 Kleinmürbisch
 Kohfidisch
 Königsdorf
-206
 
 Kotezicken
 Kroatisch Tschantschendorf
@@ -14914,10 +14924,9 @@ Schallendorf
 St. Michael
 St. Nikolaus
 St. Kathrein
+205
 
 0.916.026.81
-
-Echanges de produits agricoles - Ac. avec la CE
 
 Stadtschlaining
 Steinfurt
@@ -14929,6 +14938,8 @@ Tschanigraben
 Tudersdorf
 Unterbildein
 1.3.5
+
+Agriculture
 
 Urbersdorf
 Weichselbaum
@@ -15011,9 +15022,12 @@ Katzelsdorf
 Kottingbrunn
 Landegg
 Lanzenkirchen
-207
+
+206
 
 0.916.026.81
+
+Echanges de produits agricoles - Ac. avec la CE
 
 Leesodrf
 Leobersdorf
@@ -15040,8 +15054,6 @@ Seibersdorf
 Siebenhaus
 Siegersdorf
 1.3.6
-
-Agriculture
 
 Sollenau
 Sooss
@@ -15091,7 +15103,6 @@ Kirchbühel
 Kogl
 Kremsleithen
 Pellingen
-208
 
 Pfaffenberg
 Pfennigberg
@@ -15110,9 +15121,9 @@ Tümelstein
 Weinzierlberg
 Zehetnerin
 
-0.916.026.81
+207
 
-Echanges de produits agricoles - Ac. avec la CE
+0.916.026.81
 
 (c) Communes ou parties de communes:
 Aigen
@@ -15136,6 +15147,8 @@ Landersdorf
 Meidling
 Neustift bei Schönberg
 1.3.7
+
+Agriculture
 
 Oberfucha
 Oberrohrendorf
@@ -15182,6 +15195,7 @@ Engabrunn
 Etsdorf am Kamp
 Etsdorf-Haitzendorf
 Fernitz
+208
 
 Loiser Berg
 Obritzberg
@@ -15202,9 +15216,10 @@ Haindorf
 Kammern am Kamp
 Kamp
 Langenlois
-209
 
 0.916.026.81
+
+Echanges de produits agricoles - Ac. avec la CE
 
 Lengenfeld
 Mittelberg
@@ -15217,8 +15232,6 @@ Rothgraben
 Schiltern
 Schönberg am Kamp
 1.3.8
-
-Agriculture
 
 Schönbergneustift
 Sittendorf
@@ -15266,7 +15279,6 @@ Baumgarten/Reidling
 Baumgarten/Wagram
 Baumgarten/Tullnerfeld
 Chorherrn
-210
 
 Kühgraben
 Leben
@@ -15296,10 +15308,9 @@ Fels/Wagram
 Feuersbrunn
 Freundorf
 Gerasdorf b.Wien
+209
 
 0.916.026.81
-
-Echanges de produits agricoles - Ac. avec la CE
 
 Gollarn
 Gösing
@@ -15334,6 +15345,8 @@ Mitterstockstall
 Mossbierbaum
 Neudegg
 1.3.9
+
+Agriculture
 
 Oberstockstall
 Ottenthal
@@ -15382,6 +15395,7 @@ Grillenbühel
 Halterberg
 Händlgraben
 Hausberg
+210
 
 In der Wiegn’n
 In der Leithen
@@ -15393,9 +15407,10 @@ Leithen
 Schullerberg
 Sonnleiten
 Spiegelberg
-211
 
 0.916.026.81
+
+Echanges de produits agricoles - Ac. avec la CE
 
 Tiegeln
 Valterl
@@ -15433,8 +15448,6 @@ Langmannersdorf
 Mitterndorf
 Neusiedl
 Neustift
-
-Agriculture
 
 Wiegen
 Zachling
@@ -15480,17 +15493,15 @@ Braunsberg
 Dorfbrunnenäcker
 Füllenbeutel
 Gabler
-212
 
 Golden
 Haidäcker
 Hausweinäcker
 Hausweingärten
 Hexenberg
+211
 
 0.916.026.81
-
-Echanges de produits agricoles - Ac. avec la CE
 
 Kirchbergen
 Lange Letten
@@ -15522,6 +15533,8 @@ Höflein
 Hollern
 Hundsheim
 Mannersdorf/Leithagebirge
+
+Agriculture
 
 Rosenberg
 Spitzerberg
@@ -15568,6 +15581,7 @@ Kellerweingärten
 Kiernberg
 Klein Gebirg
 Mitterweg
+212
 
 Neubergen
 Niederpoigen
@@ -15580,9 +15594,9 @@ Steiger
 Stellenleiten
 Tranthal
 
-213
-
 0.916.026.81
+
+Echanges de produits agricoles - Ac. avec la CE
 
 (c) Communes ou parties de communes:
 Aggsbach
@@ -15604,8 +15618,6 @@ Mautern
 Mauternbach
 Mitterarnsdorf
 Mühldorf
-
-Agriculture
 
 Oberarnsdorf
 Oberbergern
@@ -15652,7 +15664,6 @@ Bergen
 Bergfeld
 Birthaler
 Bogenrain
-214
 
 Bruch
 Bürsting
@@ -15672,8 +15683,9 @@ Geringen
 Goldberg
 Goldbergen
 Gollitschen
+213
 
-Echanges de produits agricoles - Ac. avec la CE
+0.916.026.81
 
 Grossbergen
 Grundern
@@ -15722,8 +15734,9 @@ Lamstetten
 Lange Ried
 Lange Vierteln
 Lange Weingärten
+214
 
-0.916.026.81
+Agriculture
 
 Leben
 Lehmfeld
@@ -15772,9 +15785,10 @@ Schmallissen
 Schmidatal
 Schwarzerder
 Sechterbergen
-215
 
 0.916.026.81
+
+Echanges de produits agricoles - Ac. avec la CE
 
 Silberberg
 Sommerleiten
@@ -15823,9 +15837,6 @@ Breiteneich
 Breitenwaida
 Bruderndorf
 Bullendorf
-216
-
-Agriculture
 
 Vogelsinger
 Vordere Bergen
@@ -15873,10 +15884,9 @@ Enzersdorf im Thale
 Enzersfeld
 Erdberg
 Erdpress
+215
 
 0.916.026.81
-
-Echanges de produits agricoles - Ac. avec la CE
 
 Ernstbrunn
 Etzmannsdorf
@@ -15925,6 +15935,9 @@ Grossmeiseldorf
 Grossmugl
 Grossnondorf
 Grossreipersdorf
+216
+
+Agriculture
 
 Grossrussbach
 Grossstelzendorf
@@ -15973,9 +15986,8 @@ Horn
 Hornsburg
 Hüttendorf
 Immendorf
-217
 
-0.916.026.81
+Echanges de produits agricoles - Ac. avec la CE
 
 Inkersdorf
 Jedenspeigen
@@ -16024,9 +16036,8 @@ Ladendorf
 Langenzersdorf
 Lanzendorf
 Leitzersdorf
-218
 
-Agriculture
+0.916.026.81
 
 Leobendorf
 Leodagger
@@ -16075,8 +16086,9 @@ Niederhollabrunn
 Niederkreuzstetten
 Niederleis
 Niederrussbach
+217
 
-Echanges de produits agricoles - Ac. avec la CE
+0.916.026.81
 
 Niederschleinz
 Niedersulz
@@ -16125,8 +16137,9 @@ Pernhofen
 Pettendorf
 Pfaffendorf
 Pfaffstetten
+218
 
-0.916.026.81
+Agriculture
 
 Pfösing
 Pillersdorf
@@ -16175,9 +16188,8 @@ Röschitz
 Röschitzklein
 Roseldorf
 Rückersdorf
-219
 
-0.916.026.81
+Echanges de produits agricoles - Ac. avec la CE
 
 Russbach
 Schalladorf
@@ -16226,9 +16238,8 @@ Streitdorf
 Stronsdorf
 Stützenhofen
 Sulz im Weinviertel
-220
 
-Agriculture
+0.916.026.81
 
 Suttenbrunn
 Tallesbrunn
@@ -16277,10 +16288,9 @@ Wolfpassing
 Wolfsbrunn
 Wolkersdorf/Weinviertel
 Wollmannsberg
+219
 
 0.916.026.81
-
-Echanges de produits agricoles - Ac. avec la CE
 
 Wullersdorf
 Wultendorf
@@ -16289,6 +16299,8 @@ Würnitz
 Zellerndorf
 Zemling
 Ziersdorf
+
+Agriculture
 
 Zissersdorf
 Zistersdorf
@@ -16335,6 +16347,7 @@ Einöd
 Empersdorf
 Ewitsch
 Flamberg
+220
 
 Nussberg
 Obegg
@@ -16368,9 +16381,8 @@ Grottenhof
 Grubtal
 Hainsdorf/Schwarzautal
 Hasendorf an der Mur
-221
 
-0.916.026.81
+Echanges de produits agricoles - Ac. avec la CE
 
 Heimschuh
 Höch
@@ -16409,18 +16421,8 @@ Pistorf
 Pössnitz
 Prarath
 Ratsch an der Weinstrasse
-1.3.14 Région déterminée Weststeiermark
-(a) Grosslagen:
-–
-(b) Rieden, Fluren, Einzellagen:
-Burgegg
-Dittenberg
-Guntschenberg
-Hochgrail
-St. Ulrich i. Gr.
-222
 
-Agriculture
+0.916.026.81
 
 Remschnigg
 Rettenbach
@@ -16460,9 +16462,18 @@ Wildon
 Wolfsberg/Schw.
 Zieregg
 
-0.916.026.81
+1.3.14 Région déterminée Weststeiermark
+(a) Grosslagen:
+–
+(b) Rieden, Fluren, Einzellagen:
+Burgegg
+Dittenberg
+Guntschenberg
+Hochgrail
+St. Ulrich i. Gr.
+221
 
-Echanges de produits agricoles - Ac. avec la CE
+0.916.026.81
 
 (c) Communes ou parties de communes:
 Aibl
@@ -16483,6 +16494,8 @@ Limberg
 Marhof
 Mooskirchen
 Pitschgau
+
+Agriculture
 
 Preding
 Schwanberg
@@ -16551,9 +16564,10 @@ Bad Gleichenberg
 Bairisch Kölldorf
 Baumgarten bei Gnas
 Bierbaum am Auersbach
-223
 
-0.916.026.81
+222
+
+Echanges de produits agricoles - Ac. avec la CE
 
 Bierbaum
 Breitenfeld/Rittschein
@@ -16602,9 +16616,8 @@ Goritz
 Gosdorf
 Gossendorf
 Grabersdorf
-224
 
-Agriculture
+0.916.026.81
 
 Grasdorf
 Greinbach
@@ -16653,8 +16666,9 @@ Kaibing
 Kainbach
 Lalch
 Kapfenstein
+223
 
-Echanges de produits agricoles - Ac. avec la CE
+0.916.026.81
 
 Karbach
 Kirchberg an der Raab
@@ -16703,8 +16717,9 @@ Nestelbach im Ilztal
 Neudau
 Neudorf
 Neusetz
+224
 
-0.916.026.81
+Agriculture
 
 Neustift
 Nitscha
@@ -16753,9 +16768,8 @@ Riegersburg
 Ring
 Risola
 Rittschein
-225
 
-0.916.026.81
+Echanges de produits agricoles - Ac. avec la CE
 
 Rohr an der Raab
 Rohr bei Hartberg
@@ -16799,9 +16813,7 @@ Straden
 Strass
 Stubenberg
 
-226
-
-Agriculture
+0.916.026.81
 
 Sulz bei Gleisdorf
 Sulzbach
@@ -16844,9 +16856,11 @@ Zelting
 Zerlach
 Ziegenberg
 
+225
+
 0.916.026.81
 
-Echanges de produits agricoles - Ac. avec la CE
+Agriculture
 
 1.3.16 Région déterminée Wien
 (a) Grosslagen:
@@ -16915,11 +16929,11 @@ Unter Sievering
 Bregenz
 Röthis
 
-227
+226
+
+Echanges de produits agricoles - Ac. avec la CE
 
 0.916.026.81
-
-Agriculture
 
 1.3.18 Région déterminée Tirol
 (a) Grosslagen:
@@ -16960,11 +16974,11 @@ Strohwein
 Sturm
 Trockenbeerenauslese
 
-228
-
-Echanges de produits agricoles - Ac. avec la CE
+227
 
 0.916.026.81
+
+Agriculture
 
 B. Dénominations protégées pour les produits viti-vinicoles originaires
 de Suisse
@@ -17018,6 +17032,8 @@ Küsnacht
 Kilchberg
 Männedorf
 
+228
+
 Meilen
 – Appenhalde
 – Chorherren
@@ -17031,13 +17047,11 @@ Uetikon am See
 Wädenswil
 Zollikon
 
-229
-
-0.916.026.81
+Echanges de produits agricoles - Ac. avec la CE
 
 1.1.2
 
-Agriculture
+0.916.026.81
 
 Limmattal
 
@@ -17063,6 +17077,20 @@ Hüntwangen
 Kloten
 Lufingen
 1.1.4
+
+Niederhasli
+Niederwenigen
+Nürensdorf
+Oberembrach
+Otelfingen
+Rafz
+Regensberg
+Regensdorf
+Steinmaur
+Wasterkingen
+Wil
+Winkel
+Weiach
 
 Weinland
 
@@ -17090,21 +17118,6 @@ Hettlingen
 Humlikon
 – Klosterberg
 
-230
-
-Niederhasli
-Niederwenigen
-Nürensdorf
-Oberembrach
-Otelfingen
-Rafz
-Regensberg
-Regensdorf
-Steinmaur
-Wasterkingen
-Wil
-Winkel
-Weiach
 Kleinandelfingen
 – Schiterberg
 Marthalen
@@ -17129,7 +17142,9 @@ Wiesendangen
 Wildensbuch
 Winterthur-Wülflingen
 
-Echanges de produits agricoles - Ac. avec la CE
+229
+
+0.916.026.81
 
 1.2
 
@@ -17165,7 +17180,7 @@ Gelfingen
 Heidegg
 1.4
 
-0.916.026.81
+Agriculture
 
 Hitzkirch
 Hohenrain
@@ -17206,14 +17221,14 @@ Vully
 – Praz
 – Sugiez
 
+230
+
 – Môtier
 – Mur
 Cheyres
 Font
 
-231
-
-0.916.026.81
+Echanges de produits agricoles - Ac. avec la CE
 
 1.9
 
@@ -17234,7 +17249,7 @@ Itingen
 Liestal
 1.10
 
-Agriculture
+0.916.026.81
 
 Maisprach
 Muttenz
@@ -17279,17 +17294,6 @@ Rüdlingen
 Schaffhausen
 1.13
 
-Appenzell Innerrhoden
-
-Oberegg
-1.14
-
-Appenzell Ausserrhoden
-
-Lutzenberg
-
-232
-
 Hofstetten
 Rodersdorf
 Witterswil
@@ -17307,7 +17311,18 @@ Thayngen
 Trasadingen
 Wilchingen
 
-Echanges de produits agricoles - Ac. avec la CE
+Appenzell Innerrhoden
+
+Oberegg
+1.14
+
+Appenzell Ausserrhoden
+
+Lutzenberg
+
+231
+
+0.916.026.81
 
 1.15
 
@@ -17334,6 +17349,32 @@ Heerbrugg
 Jona
 Marbach
 1.16
+
+Maienfeld
+– St. Luzisteig
+Malans
+Mesolcina
+Monticello
+Roveredo
+San Vittore
+Verdabbio
+Zizers
+
+Aargau
+
+Auenstein
+Baden
+Bergdietikon
+– Herrenberg
+Biberstein
+Birmenstorf
+Böttstein
+Bözen
+Bremgarten
+– Stadtreben
+Döttingen
+Effingen
+232
 
 Mels
 Oberriet
@@ -17370,32 +17411,7 @@ Jenins
 Leggia
 1.17
 
-0.916.026.81
-
-Maienfeld
-– St. Luzisteig
-Malans
-Mesolcina
-Monticello
-Roveredo
-San Vittore
-Verdabbio
-Zizers
-
-Aargau
-
-Auenstein
-Baden
-Bergdietikon
-– Herrenberg
-Biberstein
-Birmenstorf
-Böttstein
-Bözen
-Bremgarten
-– Stadtreben
-Döttingen
-Effingen
+Agriculture
 
 Egliswil
 Elfingen
@@ -17409,9 +17425,8 @@ Gebensdorf
 Gipf-Oberfrick
 Habsburg
 Herznach
-233
 
-0.916.026.81
+Echanges de produits agricoles - Ac. avec la CE
 
 Hornussen
 – Stiftshalde
@@ -17443,7 +17458,7 @@ Rüfnach
 – Rütiberg
 1.18
 
-Agriculture
+0.916.026.81
 
 Schaffisheim
 Schinznach
@@ -17492,8 +17507,6 @@ Niederneuenforn
 – Landvogt
 – Chrachenfels
 
-234
-
 Nussbaumen
 – St.Anna-Oelenberg
 – Chindsruet-Chardüsler
@@ -17510,9 +17523,11 @@ Uesslingen
 Warth
 – Karthause Ittingen
 
-Echanges de produits agricoles - Ac. avec la CE
+233
 
 0.916.026.81
+
+Agriculture
 
 1.18.2 Produktionszone II
 Amlikon
@@ -17563,16 +17578,6 @@ Gnosca
 Gorduno
 Gudo
 Lumino
-
-Medeglia
-Moleno
-Monte Carasso
-Pianezzo
-Preonzo
-Robasacco
-Sanantonino
-Sementina
-
 1.19.2 Blenio
 Corzoneso
 Dongio
@@ -17586,11 +17591,20 @@ Giornico
 Personico
 Pollegio
 
-235
+234
+
+Medeglia
+Moleno
+Monte Carasso
+Pianezzo
+Preonzo
+Robasacco
+Sanantonino
+Sementina
+
+Echanges de produits agricoles - Ac. avec la CE
 
 0.916.026.81
-
-Agriculture
 
 1.19.4 Locarno
 Ascona
@@ -17657,7 +17671,6 @@ Caslano
 Cimo
 Comano
 Croglio
-236
 
 Cureggia
 Cureglia
@@ -17686,8 +17699,9 @@ Muzzano
 Neggio
 Novaggio
 Origlio
+235
 
-Echanges de produits agricoles - Ac. avec la CE
+0.916.026.81
 
 Pambio-Noranco
 Paradiso
@@ -17702,7 +17716,7 @@ Rovio
 Sala Capriasca
 Savosa
 
-0.916.026.81
+Agriculture
 
 Sessa
 Sorengo
@@ -17775,14 +17789,14 @@ Aigle
 Belmont– sur-Lausanne
 Bex
 Blonay
+236
 
 Calamin
 Chardonne
 – Cure d’Attalens
 Chexbres
-237
 
-0.916.026.81
+Echanges de produits agricoles - Ac. avec la CE
 
 Corbeyrier
 Corseaux
@@ -17801,7 +17815,7 @@ Montreux
 Ollon
 Paudex
 
-Agriculture
+0.916.026.81
 
 Puidoux
 Pully
@@ -17850,7 +17864,6 @@ Denges
 Duillier
 Dully
 Echandens
-238
 
 Echichens
 Ecublens
@@ -17881,8 +17894,9 @@ Perroy
 Prangins
 Préverenges
 Prilly
+237
 
-Echanges de produits agricoles - Ac. avec la CE
+0.916.026.81
 
 Reverolle
 Rolle
@@ -17896,7 +17910,7 @@ Tannay
 Tartegnin
 Tolochenaz
 
-0.916.026.81
+Agriculture
 
 Trélex
 Vaux-sur-Morges
@@ -17977,9 +17991,10 @@ Chamoson
 – Ravanay
 – Saint-Pierre-de-Clage
 Charrat
-239
 
-0.916.026.81
+238
+
+Echanges de produits agricoles - Ac. avec la CE
 
 Chermignon
 – Ollon
@@ -18028,9 +18043,8 @@ Muzot
 Nax
 Nendaz
 Niedergesteln
-240
 
-Agriculture
+0.916.026.81
 
 Port-Valais
 – Les Evouettes
@@ -18079,8 +18093,9 @@ Troistorrents
 Turtmann/Tourtemagne
 Varen/Varone
 Venthône
+239
 
-Echanges de produits agricoles - Ac. avec la CE
+0.916.026.81
 
 – Anchette
 – Darnonaz
@@ -18091,32 +18106,6 @@ Vétroz
 – Magnot
 Veyras
 1.22
-
-– Bernune
-Vex
-Vionnaz
-Visp/Viège
-Visperterminen
-Vollèges
-Vouvry
-Zeneggen
-
-Neuchâtel
-
-Auvernier
-Bevaix
-Bôle
-Boudry
-Colombier
-Corcelles
-Cormondrèche
-Cornaux
-Cortaillod
-Cressier
-Fresens
-1.23
-
-0.916.026.81
 
 Gorgier
 Hauterive
@@ -18154,6 +18143,34 @@ Dardagny
 – Essertines
 Genthod
 
+240
+
+– Bernune
+Vex
+Vionnaz
+Visp/Viège
+Visperterminen
+Vollèges
+Vouvry
+Zeneggen
+
+Neuchâtel
+
+Auvernier
+Bevaix
+Bôle
+Boudry
+Colombier
+Corcelles
+Cormondrèche
+Cornaux
+Cortaillod
+Cressier
+Fresens
+1.23
+
+Agriculture
+
 Gy
 Hermance
 Jussy
@@ -18176,11 +18193,11 @@ Vandoeuvres
 Vernier
 Veyrier
 
-241
-
-0.916.026.81
+Echanges de produits agricoles - Ac. avec la CE
 
 1.24
+
+0.916.026.81
 
 Jura
 
@@ -18217,13 +18234,11 @@ Vinatura
 VITI
 Winzerwy
 
-242
-
-Agriculture
-
-Echanges de produits agricoles - Ac. avec la CE
+241
 
 0.916.026.81
+
+Agriculture
 
 Appendice 3
 
@@ -18324,11 +18339,11 @@ Vin doux naturel
 
 Weissherbst
 
-243
+242
+
+Echanges de produits agricoles - Ac. avec la CE
 
 0.916.026.81
-
-Agriculture
 
 Toutefois, conformément à l’annexe I du règlement (CEE) no 3201/90, les noms
 «Auslese», «Beerliwein» et «Spätlese» peuvent être utilisés pour la commercialisation dans la Communauté.
@@ -18361,11 +18376,11 @@ f)
 
 constituent la provision de bord des moyens de transport internationaux.
 
-244
-
-Echanges de produits agricoles - Ac. avec la CE
+243
 
 0.916.026.81
+
+Agriculture
 
 Annexe 8
 
@@ -18386,7 +18401,7 @@ d’Autriche, de la République de la Finlande et du Royaume de Suède,
 – pour la Suisse au chap. 39 de l’ordonnance sur les denrées alimentaires,
 modifiée en dernier lieu le 7 décembre 1998 (RO 1999 303)
 et relevant du code 2208 de la Convention internationale sur le système
-harmonisé de désignation et de codification des marchandises42;
+harmonisé de désignation et de codification des marchandises41;
 
 b)
 
@@ -18401,9 +18416,6 @@ système harmonisé de désignation et de codification des marchandises.
 
 Art. 3
 Aux fins de la présente annexe, on entend par:
-
-42
-
 a)
 
 «boisson spiritueuse originaire de», suivie du nom de l’une des Parties: une
@@ -18415,13 +18427,15 @@ b)
 une boisson aromatisée figurant dans les appendices 3 et 4 et élaborée sur le
 territoire de ladite Partie,
 
+41
+
+244
+
 RS 0.632.11
 
-245
+Echanges de produits agricoles - Ac. avec la CE
 
 0.916.026.81
-
-Agriculture
 
 c)
 
@@ -18485,21 +18499,21 @@ sont réservées exclusivement aux boissons spiritueuses et boissons aromatisée
 2. Dans la Communauté, les dénominations suisses protégées:
 –
 
-246
-
 ne peuvent pas être utilisées autrement que conformément aux conditions
 prévues par les lois et réglementations de la Suisse, et
 
-Echanges de produits agricoles - Ac. avec la CE
+245
+
+0.916.026.81
 
 –
 
-0.916.026.81
+Agriculture
 
 sont réservées exclusivement aux boissons spiritueuses et boissons aromatisées originaires de la Suisse auxquelles elles s’appliquent.
 
 3. Sans préjudice des art. 22 et 23 de l’accord sur les aspects des droits de propriété
-intellectuelle qui touchent au commerce, figurant à l’annexe 1C de l’Accord instituant l’Organisation mondiale du commerce43 (ci-après dénommé accord ADPIC),
+intellectuelle qui touchent au commerce, figurant à l’annexe 1C de l’Accord instituant l’Organisation mondiale du commerce42 (ci-après dénommé accord ADPIC),
 les Parties prennent toutes les mesures nécessaires, conformément à la présente
 annexe, pour assurer la protection réciproque des dénominations visées à l’art. 4 et
 utilisées pour désigner des boissons spiritueuses ou des boissons aromatisées originaires du territoire des Parties. Chaque Partie fournit aux Parties intéressées les
@@ -18525,15 +18539,15 @@ que possède toute personne d’utiliser à des fins commerciales son propre nom
 celui de son prédécesseur en affaire, à condition que ce nom ne soit pas utilisé de
 manière à induire le public en erreur.
 
-43
+42
+
+246
 
 RS 0.632.20
 
-247
+Echanges de produits agricoles - Ac. avec la CE
 
 0.916.026.81
-
-Agriculture
 
 Art. 9
 Aucune disposition de la présente annexe n’oblige une Partie à protéger une dénomination de l’autre Partie qui n’est pas protégée ou cesse de l’être dans son pays
@@ -18572,11 +18586,11 @@ ou en cas de succession;
 dd) sont importées à des fins d’expérimentation scientifique ou technique,
 en quantités maximales d’un hectolitre;
 
-248
-
-Echanges de produits agricoles - Ac. avec la CE
+247
 
 0.916.026.81
+
+Agriculture
 
 ee) sont destinées aux représentations diplomatiques, postes consulaires et
 organismes assimilés, importés au titre des franchises qui leur sont
@@ -18624,11 +18638,11 @@ d)
 
 la nature de l’infraction commise aux règles de production et de commercialisation.
 
-249
+248
+
+Echanges de produits agricoles - Ac. avec la CE
 
 0.916.026.81
-
-Agriculture
 
 Art. 16
 1. Les Parties se consultent lorsque l’une d’elles estime que l’autre a manqué à une
@@ -18667,11 +18681,11 @@ et des boissons aromatisées produites, désignées et présentées conformémen
 présent Accord, mais dont la désignation et la présentation perdent leur conformité
 par suite d’une modification dudit accord, peut se poursuivre jusqu’à épuisement des
 stocks.
-250
-
-Echanges de produits agricoles - Ac. avec la CE
+249
 
 0.916.026.81
+
+Agriculture
 
 Appendice 1
 
@@ -18715,7 +18729,9 @@ Cognac
 Fine Bordeaux
 Armagnac
 Bas-Armagnac
-251
+250
+
+Echanges de produits agricoles - Ac. avec la CE
 
 0.916.026.81
 
@@ -18764,11 +18780,7 @@ Marc d’Auvergne
 Eau-de-vie de marc originaire des Coteaux de la Loire
 Eau-de-vie de marc des Côtes du Rhône
 Eau-de-vie de marc originaire de Provence
-252
-
-Agriculture
-
-Echanges de produits agricoles - Ac. avec la CE
+251
 
 0.916.026.81
 
@@ -18818,7 +18830,11 @@ Marille/Aprikot dell’Alto Adige ou Marille dell’Alto Adige
 Südtiroler Kirsch/Kirsch dell’Alto Adige
 Südtiroler Zwetschgeler/Zwetschgeler dell’Alto Adige
 Südtiroler Obstler/Obstler dell’Alto Adige
-253
+252
+
+Agriculture
+
+Echanges de produits agricoles - Ac. avec la CE
 
 0.916.026.81
 
@@ -18865,11 +18881,7 @@ Pacharán navarro
 11. Boissons spiritueuses au genièvre
 Ostfriesischer Korngenever
 Genièvre Flandre Artois
-254
-
-Agriculture
-
-Echanges de produits agricoles - Ac. avec la CE
+253
 
 0.916.026.81
 
@@ -18917,7 +18929,11 @@ Steinfelder Magenbitter
 Wachauer Marüllenlikör
 Jâgertee, Jagertee, Jagatee
 
-255
+254
+
+Agriculture
+
+Echanges de produits agricoles - Ac. avec la CE
 
 0.916.026.81
 
@@ -18930,13 +18946,11 @@ Svensk Punsch/Swedish Punsch
 Svensk Vodka/Swedish Vodka
 Suomalainen Vodka/Finsk Vodka/Vodka of Finland
 
-256
-
-Agriculture
-
-Echanges de produits agricoles - Ac. avec la CE
+255
 
 0.916.026.81
+
+Agriculture
 
 Appendice 2
 
@@ -18982,7 +18996,9 @@ Kirsch suisse
 Luzerner Kirsch
 Luzerner Zwetschgenwasser
 Mirabelle d’Ajoie
-257
+256
+
+Echanges de produits agricoles - Ac. avec la CE
 
 0.916.026.81
 
@@ -19025,11 +19041,7 @@ Gotthard Kräuterbrand
 Luzerner Chrüter (Kräuterbrand)
 Walliser Chrüter (Kräuterbrand)
 
-258
-
-Agriculture
-
-Echanges de produits agricoles - Ac. avec la CE
+257
 
 0.916.026.81
 
@@ -19038,11 +19050,13 @@ Lie du Mandement
 Lie de Dôle du Valais
 Lie du Valais
 
-259
-
-0.916.026.81
+258
 
 Agriculture
+
+Echanges de produits agricoles - Ac. avec la CE
+
+0.916.026.81
 
 Appendice 3
 
@@ -19055,11 +19069,11 @@ Thüringer Glühwein
 Vermouth de Chambéry
 Vermouth de Torini
 
-260
-
-Echanges de produits agricoles - Ac. avec la CE
+259
 
 0.916.026.81
+
+Agriculture
 
 Appendice 4
 
@@ -19067,11 +19081,11 @@ Dénominations protégées pour les boissons aromatisées originaires
 de la Suisse
 Néant
 
-261
+260
+
+Echanges de produits agricoles - Ac. avec la CE
 
 0.916.026.81
-
-Agriculture
 
 Annexe 9
 
@@ -19117,13 +19131,13 @@ Les Parties contractantes prennent, selon leurs procédures internes prévues à
 égard, les mesures nécessaires permettant l’importation et la mise dans le commerce
 des produits visés à l’art. 2, satisfaisant aux dispositions législatives et réglementaires de l’autre Partie figurant à l’appendice 1.
 
-262
+261
 
-Echanges de produits agricoles - Ac. avec la CE
+0.916.026.81
 
 Art. 5
 
-0.916.026.81
+Agriculture
 
 Etiquetage
 
@@ -19181,11 +19195,11 @@ travail, institué selon l’art. 6, par. 7, de l’accord examine toute questio
 présente annexe et à sa mise en œuvre.
 2. Le Groupe de travail examine périodiquement l’évolution des dispositions législatives et réglementaires respectives des Parties dans les domaines couverts par la
 présente annexe. Il est en particulier responsable:
-263
+262
+
+Echanges de produits agricoles - Ac. avec la CE
 
 0.916.026.81
-
-Agriculture
 
 –
 
@@ -19215,11 +19229,11 @@ la Partie qui a sollicité les consultations ou arrêté les mesures visées au 
 prendre les mesures conservatoires appropriées de manière à permettre l’application
 de la présente annexe.
 
-264
-
-Echanges de produits agricoles - Ac. avec la CE
+263
 
 0.916.026.81
+
+Agriculture
 
 Appendice 1
 
@@ -19271,32 +19285,32 @@ Ordonnance du Département fédéral de l’économie du 22 septembre 1997
 sur l’agriculture biologique, modifiée en dernier lieu le 7 décembre 1998
 (RO 1999 292).
 
+264
+
+Echanges de produits agricoles - Ac. avec la CE
+
+0.916.026.81
+
+Exclusion du régime d’équivalence
+Produits suisses à base de composants produits dans le cadre de la conversion vers
+l’agriculture biologique.
+
 265
 
 0.916.026.81
 
 Agriculture
 
-Exclusion du régime d’équivalence
-Produits suisses à base de composants produits dans le cadre de la conversion vers
-l’agriculture biologique.
+Appendice 2
+
+Modalités d’application
+Néant
 
 266
 
 Echanges de produits agricoles - Ac. avec la CE
 
 0.916.026.81
-
-Appendice 2
-
-Modalités d’application
-Néant
-
-267
-
-0.916.026.81
-
-Agriculture
 
 Annexe 10
 
@@ -19354,13 +19368,13 @@ soit le formulaire prévu à l’annexe I du règlement (CEE) no 2251/92;
 
 soit le formulaire CEE/ONU, annexé au Protocole de Genève sur la normalisation des fruits et légumes frais et des fruits secs et séchés;
 
-268
+267
 
-Echanges de produits agricoles - Ac. avec la CE
+0.916.026.81
 
 –
 
-0.916.026.81
+Agriculture
 
 soit le formulaire OCDE, annexé à la décision du Conseil de l’OCDE
 concernant le «régime» de l’OCDE pour l’application des normes internationales aux fruits et légumes.
@@ -19407,13 +19421,13 @@ ne parviennent pas à un accord dans un délai de trois mois, la partie qui a so
 les consultations ou arrêté les mesures visées au par. 3 peut prendre les mesures
 conservatoires appropriées, pouvant aller jusqu’à la suspension partielle ou totale
 des dispositions de la présente annexe.
-269
+268
 
-0.916.026.81
+Echanges de produits agricoles - Ac. avec la CE
 
 Art. 6
 
-Agriculture
+0.916.026.81
 
 Groupe de travail «fruits et légumes»
 
@@ -19424,19 +19438,21 @@ internes des Parties dans les domaines couverts par la présente annexe.
 2. Il formule notamment des propositions qu’il soumet au Comité en vue d’adapter
 et de mettre à jour l’appendice de la présente annexe.
 
-270
-
-Echanges de produits agricoles - Ac. avec la CE
+269
 
 0.916.026.81
 
-Appendice44
+Agriculture
+
+Appendice43
 
 Organismes de contrôle suisses autorisés à délivrer le certificat
 de contrôle prévu à l’art. 3 de l’annexe 10
 1.
 
-44
+43
+
+270
 
 Qualiservice
 Kapellenstrasse 5
@@ -19445,11 +19461,9 @@ CH-3011 Berne
 Nouvelle teneur selon l’art. 1 de la D no 2/2004 du Comité du 18 mars 2004
 (RO 2004 5235).
 
-271
+Echanges de produits agricoles - Ac. avec la CE
 
 0.916.026.81
-
-Agriculture
 
 Annexe 11
 
@@ -19491,11 +19505,11 @@ de leurs sperme, ovules et embryons.
 L’application de ces législations est soumise aux modalités particulières prévues
 dans le même appendice.
 
-272
-
-Echanges de produits agricoles - Ac. avec la CE
+271
 
 0.916.026.81
+
+Agriculture
 
 Art. 5
 Les Parties conviennent en matière de zootechnie des dispositions figurant à
@@ -19519,7 +19533,7 @@ Obligations multilatérales
 
 Le présent titre ne restreint en aucune façon les droits ou obligations des Parties
 prévus par l’accord instituant l’Organisation mondiale du commerce et ses annexes,
-et en particulier l’accord sur l’application des mesures sanitaires et phytosanitaires45
+et en particulier l’accord sur l’application des mesures sanitaires et phytosanitaires44
 (SPS).
 Art. 9
 
@@ -19536,17 +19550,17 @@ d’emballage, aux substances chimiques non autorisées (additifs alimentaires n
 autorisés, auxiliaires de fabrication, médicaments vétérinaires interdits, etc.), à
 l’étiquetage des denrées alimentaires, des aliments et des prémélanges médicamenteux.
 
-45
+44
+
+272
 
 RS 0.632.20 annexe 1A.4
 
-273
-
-0.916.026.81
+Echanges de produits agricoles - Ac. avec la CE
 
 Art. 10
 
-Agriculture
+0.916.026.81
 
 Définitions
 
@@ -19597,13 +19611,13 @@ acquise.
 ou sous-secteurs des produits animaux, aux dispositions législatives, aux systèmes
 ou sous-systèmes d’inspection et de contrôle ou aux dispositions législatives spécifiques et exigences spécifiques en matière d’inspection et/ou d’hygiène.
 
-274
+273
 
-Echanges de produits agricoles - Ac. avec la CE
+0.916.026.81
 
 Art. 13
 
-0.916.026.81
+Agriculture
 
 Détermination d’équivalence
 
@@ -19658,11 +19672,9 @@ b)
 la partie B de l’appendice 10 pour les mesures qui ne sont pas reconnues
 comme équivalentes;
 
-275
+274
 
-0.916.026.81
-
-Agriculture
+Echanges de produits agricoles - Ac. avec la CE
 
 c)
 
@@ -19673,6 +19685,8 @@ d)
 la partie D de l’appendice 10 pour les redevances.
 
 Art. 16
+
+0.916.026.81
 
 Vérification
 
@@ -19732,11 +19746,11 @@ aussi rapidement que possible, les constatations épidémiologiques concernant l
 toute mesure supplémentaire dépassant le cadre des exigences fondamentales de leurs mesures sanitaires respectives, prises pour lutter contre ou éradiquer une maladie des animaux ou pour protéger la santé publique, et toute
 modification des règles de prévention, y compris des règles de vaccination.
 
-276
-
-Echanges de produits agricoles - Ac. avec la CE
+275
 
 0.916.026.81
+
+Agriculture
 
 3. Les notifications prévues au par. 2 sont faites par écrit aux points de contact
 établis à l’appendice 11.
@@ -19790,11 +19804,11 @@ Comité mixte vétérinaire
 Parties. Il examine toute question relative à la présente annexe et à sa mise en œuvre.
 Il assume en outre toutes les tâches prévues par la présente annexe.
 
-277
+276
+
+Echanges de produits agricoles - Ac. avec la CE
 
 0.916.026.81
-
-Agriculture
 
 2. Le Comité mixte vétérinaire dispose d’un pouvoir de décision dans les cas qui
 sont prévus par la présente annexe. L’exécution des décisions du Comité mixte
@@ -19839,13 +19853,13 @@ de la Commission et de la Suisse se tiendront dans les meilleurs délais en vue 
 rechercher les solutions appropriées. Le cas échéant, le Comité pourra être saisi à la
 requête de l’une des deux Parties.
 
-278
+277
 
 0.916.026.81
 
-Echanges de produits agricoles - Ac. avec la CE
+Agriculture
 
-Appendice 146
+Appendice 145
 
 Mesures de lutte/notification des maladies
 I. Fièvre aphteuse
@@ -19890,16 +19904,16 @@ enregistrement, contrôle et mise à
 disposition de vaccin contre la fièvre
 aphteuse)
 
-46
+45
+
+278
 
 Nouvelle teneur selon l’art. 1 de la D No 2/2004 du Comité mixte vétérinaire du
 9 déc. 2004 (RO 2006 675).
 
-279
-
 0.916.026.81
 
-Agriculture
+Echanges de produits agricoles - Ac. avec la CE
 
 B. Modalités particulières d’application
 1. En principe, la Commission et l’Office vétérinaire fédéral se notifient l’intention
@@ -19948,21 +19962,19 @@ contagieuses, buts de la lutte)
 et 57 (dispositions d’exécution de
 caractère technique, collaboration
 internationale)
-
-280
-
 2. Ordonnance sur les épizooties (OFE)
 du 27 juin 1995, modifiée en dernier
 lieu le 23 juin 2004 (RS 916.401), et
 en particulier ses art. 2 (épizooties
 hautement contagieuses), 40 à 47
 (élimination et valorisation des déchets), 49 (manipulation de microorganismes pathogènes pour l’animal), 73 et 74 (nettoyage et désinfection), 77 à 98 (dispositions communes concernant les épizooties hautement contagieuses), 116 à 121 (constatation de la peste porcine lors de
+279
 
 0.916.026.81
 
-Echanges de produits agricoles - Ac. avec la CE
-
 Communauté européenne
+
+Agriculture
 
 Suisse
 
@@ -20001,11 +20013,11 @@ technique en ce qui concerne le contrôle sérologique des porcs dans les zones 
 protection et de surveillance en conformité avec le chapitre IV de l’annexe de la
 décision 2002/106/CE (JO L 39 du 9.2.2002, p. 71).
 
-281
+280
 
 0.916.026.81
 
-Agriculture
+Echanges de produits agricoles - Ac. avec la CE
 
 7. Le laboratoire commun de référence pour la peste porcine classique est: Institut
 für Virologie der Tierärztlichen Hochschule Hannover, 15 Bünteweg 17, D-30559
@@ -20063,11 +20075,11 @@ dernier lieu le 5 décembre 2003
 (RS 172.216.1), et en particulier son
 art. 8 (laboratoire de référence)
 
-282
+281
 
 0.916.026.81
 
-Echanges de produits agricoles - Ac. avec la CE
+Agriculture
 
 B. Modalités particulières d’application
 1. Dans le cas où se développe en Suisse une épizootie présentant un caractère
@@ -20117,6 +20129,9 @@ en particulier ses art. 1, 1a et 9a
 et 57 (dispositions d’exécution de
 caractère technique, collaboration
 internationale)
+
+282
+
 2. Ordonnance sur les épizooties (OFE)
 du 27 juin 1995, modifiée en dernier
 lieu le 23 juin 2004 (RS 916.401), et
@@ -20126,13 +20141,12 @@ hautement contagieuses), 49 (manipulation de micro-organismes pathogènes pour l
 (dispositions communes concernant
 les épizooties hautement contagieuses), 122 à 125 (mesures spécifiques
 concernant l’influenza aviaire)
-283
 
 0.916.026.81
 
-Communauté européenne
+Echanges de produits agricoles - Ac. avec la CE
 
-Agriculture
+Communauté européenne
 
 Suisse
 
@@ -20183,19 +20197,14 @@ en particulier ses art. 1, 1a et 9a
 et 57 (dispositions d’exécution de
 caractère technique, collaboration
 internationale)
-
-284
-
 2. Ordonnance sur les épizooties (OFE)
 du 27 juin 1995, modifiée en dernier
 lieu le 23 juin 2004 (RS 916.401), et
 en particulier ses art. 2 (épizooties
 hautement contagieuses), 40 à 47
-(élimination et valorisation des dé-
+(élimination et valorisation des dé283
 
 0.916.026.81
-
-Echanges de produits agricoles - Ac. avec la CE
 
 Communauté européenne
 
@@ -20204,6 +20213,8 @@ visée à l’art. 20 de l’acte d’adhésion –
 6. Agriculture – B. Législation vétérinaire et phytosanitaire – I. Législation
 vétérinaire (JO L 236 du 23.09.2003,
 p. 381)
+
+Agriculture
 
 Suisse
 
@@ -20241,11 +20252,11 @@ Comité mixte vétérinaire.
 la base notamment de l’art. 22 de la directive 92/66/CEE et de l’art. 57 de la loi sur
 les épizooties.
 
-285
+284
 
 0.916.026.81
 
-Agriculture
+Echanges de produits agricoles - Ac. avec la CE
 
 VI. Maladies des poissons
 A. Législations
@@ -20299,11 +20310,11 @@ communautaire sur la base de l’art. 57 de la loi sur les épizooties.
 3. Dans les cas visés à l’art. 7 de la directive 93/53/CEE, l’information s’effectuera
 au sein du Comité mixte vétérinaire.
 
-286
+285
 
 0.916.026.81
 
-Echanges de produits agricoles - Ac. avec la CE
+Agriculture
 
 4. Le laboratoire commun de référence pour les maladies de poisson est: Statens
 Veterinære Serumlaboratorium, Landbrugsministeriet, Hangövej 2, DK-8200 Århus,
@@ -20358,13 +20369,13 @@ dernier lieu le 21 mars 2003
 art. 24 (Inspection et prélèvement
 d’échantillons), 40 (Contrôle des
 denrées alimentaires)
-287
+286
 
 0.916.026.81
 
-Communauté européenne
+Echanges de produits agricoles - Ac. avec la CE
 
-Agriculture
+Communauté européenne
 
 Suisse
 
@@ -20404,11 +20415,11 @@ de rente), l’annexe 1, partie 9 (Produits d’animaux terrestres), partie 10
 leurs produits et sous-produits), et
 l’annexe 4 (liste des substances interdites)
 
-288
-
-Echanges de produits agricoles - Ac. avec la CE
+287
 
 0.916.026.81
+
+Agriculture
 
 B. Modalités particulières d’application
 1. Le laboratoire commun de référence pour l’encéphalopathie spongiforme bovine
@@ -20450,11 +20461,11 @@ mettent en place un programme annuel de surveillance de l’E.S.B. Ce plan inclu
 test rapide E.S.B. sur tous les bovins âgés de plus de 24 mois abattus d’urgence,
 morts à la ferme ou trouvés malades lors de l’inspection ante mortem et sur tous les
 animaux de plus de 30 mois abattus pour la consommation humaine.
-289
+288
+
+Echanges de produits agricoles - Ac. avec la CE
 
 0.916.026.81
-
-Agriculture
 
 Les tests rapides E.S.B. utilisés par la Suisse sont listés dans l’annexe X, chap. C du
 règlement (CE) no 999/2001.
@@ -20492,11 +20503,11 @@ du 10.10.2002, p. 1) établit les règles sanitaires applicables aux sous-produi
 En application de l’art. 13 de l’Ordonnance concernant l’élimination des sousproduits animaux, la Suisse incinère les sous-produits animaux de catégorie 1, y
 compris les matériels à risques spécifiés et les animaux morts à la ferme.
 
-290
+289
 
 0.916.026.81
 
-Echanges de produits agricoles - Ac. avec la CE
+Agriculture
 
 VIII. Autres familles
 A. Législations
@@ -20558,11 +20569,11 @@ AFR Institute for Animal Health, Pirbright Laboratory, Ash Road, Pirbright, Woki
 lui sont imputables au titre des opérations découlant de cette désignation. La fonction et la tâche de ce laboratoire sont celles prévues à l’annexe III de la directive
 92/119/CEE.
 
-291
+290
 
 0.916.026.81
 
-Agriculture
+Echanges de produits agricoles - Ac. avec la CE
 
 3. En application de l’art. 97 de l’Ordonnance sur les épizooties, la Suisse dispose
 d’un plan d’urgence. Ce plan d’urgence fait l’objet d’une disposition d’exécution de
@@ -20609,13 +20620,13 @@ La Commission, en collaboration avec l’Office vétérinaire fédéral intègre
 au système de notification de maladies des animaux, tel que prévu par la directive
 82/894/CEE.
 
-292
+291
 
 0.916.026.81
 
-Echanges de produits agricoles - Ac. avec la CE
+Agriculture
 
-Appendice 247
+Appendice 246
 
 Santé animale: Echanges et mise sur le marché
 I. Bovins et porcins
@@ -20661,16 +20672,16 @@ vétérinaire fédéral procédera à l’agrément des centres de regroupement 
 sont définis à l’art. 2 de la directive 64/432/CEE. Aux fins de l’application de la
 présente annexe, conformément aux dispositions des art. 11, 12 et 13 de la directive
 
-47
+46
+
+292
 
 Nouvelle teneur selon l’art. 1 de la D No 2/2004 du Comité mixte vétérinaire du
 9 déc. 2004 (RO 2006 675).
 
-293
+Echanges de produits agricoles - Ac. avec la CE
 
 0.916.026.81
-
-Agriculture
 
 64/432/CEE, la Suisse dresse la liste de ses centres de regroupement agréés, des
 transporteurs et des négociants.
@@ -20727,11 +20738,11 @@ le statut officiellement indemne de tuberculose des cheptels d’origine et de
 transit des bovins suspects est suspendu et cette suspension est maintenue
 jusqu’à ce que les examens cliniques ou de laboratoire ou les tests à la tuberculine aient infirmé l’existence de la tuberculose bovine;
 
-294
-
-Echanges de produits agricoles - Ac. avec la CE
+293
 
 0.916.026.81
+
+Agriculture
 
 f)
 
@@ -20789,11 +20800,11 @@ présent paragraphe.
 6. Aux fins de l’application de la présente annexe, il est reconnu que la Suisse est
 officiellement indemne de rhinotrachéite infectieuse bovine. Aux fins du maintien de
 ce statut, la Suisse s’engage à remplir les conditions suivantes:
-295
+294
+
+Echanges de produits agricoles - Ac. avec la CE
 
 0.916.026.81
-
-Agriculture
 
 a)
 
@@ -20853,11 +20864,11 @@ En raison de la reconnaissance du statut de la Suisse, les dispositions de la d�
 2001/618/CE (JO L 215 du 9.8.2001, p. 48), modifiée en dernier lieu par la décision
 2004/320/CE (JO L 102 du 7.4.2004, p. 75), sont applicables mutatis mutandis.
 
-296
-
-Echanges de produits agricoles - Ac. avec la CE
+295
 
 0.916.026.81
+
+Agriculture
 
 L’Office vétérinaire fédéral informe immédiatement la Commission de toute modification des conditions ayant prévalu pour la reconnaissance du statut. La situation
 est examinée au sein du Comité mixte vétérinaire, afin de revoir les dispositions du
@@ -20900,19 +20911,20 @@ d’échanges entre les États membres de la Communauté et la Suisse doivent ê
 accompagnés de certificats sanitaires complémentaires portant les déclarations sanitaires suivantes:
 ‹–
 
+296
+
 Les bovins:
 – sont identifiés à l’aide d’un système d’identification permanente permettant de retrouver leur mère et leur troupeau d’origine et de constater
 qu’ils ne sont pas descendants directs de femelles suspectes ou atteintes
 d’encéphalopathie spongiforme bovine nées dans les deux années qui
 ont précédé le diagnostic;
-297
 
 0.916.026.81
 
-–
-–
+Echanges de produits agricoles - Ac. avec la CE
 
-Agriculture
+–
+–
 
 ne proviennent pas de cheptels où un cas suspect d’encéphalopathie
 spongiforme bovine est en cours d’investigation;
@@ -20964,11 +20976,11 @@ officiellement indemne de brucellose ovine et caprine. Aux fins du maintien de c
 statut, la Suisse s’engage à mettre en œuvre les mesures prévues à l’annexe A,
 chap. I, point II(2), de la directive 91/68/CEE.
 
-298
+297
 
 0.916.026.81
 
-Echanges de produits agricoles - Ac. avec la CE
+Agriculture
 
 En cas d’apparition ou de recrudescence de la brucellose ovine et caprine, la Suisse
 informe le Comité mixte vétérinaire, afin que les mesures nécessaires soient arrêtées
@@ -21018,11 +21030,11 @@ les épizooties.
 4. Les dispositions des annexes B et C de la directive 90/426/CEE sont applicables
 mutatis mutandis à la Suisse.
 
-299
+298
 
 0.916.026.81
 
-Agriculture
+Echanges de produits agricoles - Ac. avec la CE
 
 IV. Volailles et œufs à couver
 A. Législations
@@ -21073,11 +21085,11 @@ s’engagent à respecter les règles de marquage prévues au règlement (CEE)
 no 1868/77 de la Commission. Le sigle retenu pour la Suisse est ‹CH›.
 5. A l’art. 9 a) de la directive 90/539/CEE, la condition de séjour est applicable
 mutatis mutandis à la Suisse.
-300
+299
 
 0.916.026.81
 
-Echanges de produits agricoles - Ac. avec la CE
+Agriculture
 
 6. A l’art. 10 a) de la directive 90/539/CEE, la condition de séjour est applicable
 mutatis mutandis à la Suisse.
@@ -21124,6 +21136,9 @@ du 27 juin 1995, modifiée en dernier
 lieu le 23 juin 2004 (RS 916.401),
 et en particulier ses art. 275 à 290
 (maladies des poissons et des écrevisses) et 297 (agrément des établissements, des zones et des laboratoires)
+
+300
+
 2. Ordonnance du 20 avril 1988
 concernant l’importation, le transit et
 l’exportation d’animaux et de produits animaux (OITE), modifiée en
@@ -21131,11 +21146,9 @@ dernier lieu le 23 juin 2004
 (RS 916.443.11), et en particulier
 son art. 64a (agrément des établissements d’exportation)
 
-301
+Echanges de produits agricoles - Ac. avec la CE
 
 0.916.026.81
-
-Agriculture
 
 B. Modalités particulières d’application
 1. L’information prévue à l’art. 4 de la directive 91/67/CEE est effectuée au sein du
@@ -21184,11 +21197,11 @@ Lors de la mise sur le marché de poissons, mollusques ou crustacés sauvages
 vivants, leurs œufs ou leurs gamètes, le modèle de document de transport est
 fixé à l’annexe I de la décision 2003/390/CE de la Commission.
 
-302
+301
 
 0.916.026.81
 
-Echanges de produits agricoles - Ac. avec la CE
+Agriculture
 
 VI. Embryons bovins
 A. Législations
@@ -21238,11 +21251,11 @@ Aucune modalité particulière d’application relative à l’encéphalopathie
 spongiforme bovine ne doit être requise pour les embryons bovins faisant
 l’objet d’échanges entre les États membres de la Communauté et la Suisse.
 
-303
+302
 
 0.916.026.81
 
-Agriculture
+Echanges de produits agricoles - Ac. avec la CE
 
 VII. Sperme bovin
 A. Législations
@@ -21296,11 +21309,11 @@ Aucune modalité particulière d’application relative à l’encéphalopathie
 spongiforme bovine ne doit être requise pour le sperme bovin faisant l’objet
 d’échanges entre les Etats membres de la Communauté et la Suisse.
 
-304
+303
 
 0.916.026.81
 
-Echanges de produits agricoles - Ac. avec la CE
+Agriculture
 
 VIII. Sperme porcin
 A. Législations
@@ -21344,11 +21357,11 @@ la base notamment de l’art. 16 de la directive 90/429/CEE et de l’art. 57 de
 les épizooties.
 3. Le sperme porcin faisant l’objet d’échanges entre les Etats membres de la Communauté européenne et la Suisse doit être accompagné de certificats sanitaires conformes au modèle figurant à l’annexe D de la directive 90/429/CEE.
 
-305
+304
 
 0.916.026.81
 
-Agriculture
+Echanges de produits agricoles - Ac. avec la CE
 
 IX. Autres espèces
 A. Législations
@@ -21407,11 +21420,11 @@ figurant à la Première partie de l’annexe E de la directive 92/65/CEE.
 conformes au modèle figurant à la Première partie de l’annexe E de la directive
 92/65/CEE, éventuellement complétés par l’attestation figurant à l’art. 9, par. 2,
 al. 2, de la directive 92/65/CEE.
-306
-
-Echanges de produits agricoles - Ac. avec la CE
+305
 
 0.916.026.81
+
+Agriculture
 
 Cette attestation peut être adaptée par les autorités suisses afin de reprendre in extenso les exigences de l’art. 9 de la directive 92/65/CEE.
 5. L’information prévue à l’art. 9, par. 2, al. 4, de la directive 92/65/CEE est effectuée au sein du Comité mixte vétérinaire.
@@ -21463,13 +21476,13 @@ de l’annexe E de la directive 92/65/CEE sont applicables mutatis mutandis.
 de la Communauté et la Suisse, doivent être accompagnés de certificats sanitaires
 conformes aux modèles prévus à la directive 92/65/CEE.
 
-307
+306
+
+Echanges de produits agricoles - Ac. avec la CE
 
 0.916.026.81
 
-Agriculture
-
-Appendice 348
+Appendice 347
 
 Importation d’animaux vivants et de certains produits animaux
 des pays tiers
@@ -21503,16 +21516,16 @@ Directive 91/492/CEE du Conseil du 15 juillet 1991 fixant les règles régissant
 production et la mise sur le marché de mollusques bivalves vivants (JO L 268 du
 24.9.1991, p. 1), modifiée en dernier lieu par le règlement (CE) no 806/2003 du
 Conseil (JO L 122 du 16.5.2003 p. 1).
-48
-
-308
+47
 
 Nouvelle teneur selon l’art. 1 de la D No 2/2004 du Comité mixte vétérinaire du
 9 déc. 2004 (RO 2006 675).
 
-Echanges de produits agricoles - Ac. avec la CE
+307
 
 0.916.026.81
+
+Agriculture
 
 F. Embryons bovins
 Directive 89/556/CEE du Conseil du 25 septembre 1989 fixant les conditions de
@@ -21547,11 +21560,11 @@ Aux fins de l’application de la présente annexe, pour la Suisse, le zoo de Zu
 approuvé comme centre agréé conformément aux dispositions de l’annexe C de la
 directive 92/65/CEE.
 
-309
+308
+
+Echanges de produits agricoles - Ac. avec la CE
 
 0.916.026.81
-
-Agriculture
 
 III. Règles d’application
 En règle générale, l’Office vétérinaire fédéral appliquera les mêmes dispositions que
@@ -21564,13 +21577,13 @@ se tiendront au sein du Comité mixte vétérinaire en vue de rechercher des sol
 appropriées. Dans l’attente de ces solutions les autorités suisses ne mettent pas en
 œuvre les mesures envisagées.
 
-310
-
-Echanges de produits agricoles - Ac. avec la CE
+309
 
 0.916.026.81
 
-Appendice 449
+Agriculture
+
+Appendice 448
 
 Zootechnie, y compris importation des pays tiers
 I. Communauté européenne – Législation
@@ -21607,16 +21620,16 @@ Directive 94/28/CE du Conseil du 23 juin 1994 fixant les principes relatifs aux 
 des pays tiers d’animaux, de spermes, d’ovules et embryons et modifiant la directive
 77/504/CEE concernant les animaux de l’espèce bovine reproducteurs de race pure
 (JO L 178 du 12.7.1994, p. 66).
-49
+48
+
+310
 
 Nouvelle teneur selon l’art. 1 de la D No 2/2004 du Comité mixte vétérinaire du
 9 déc. 2004 (RO 2006 675).
 
-311
+Echanges de produits agricoles - Ac. avec la CE
 
 0.916.026.81
-
-Agriculture
 
 II. Suisse – Législation
 Ordonnance du 7 décembre 1998 sur l’élevage modifiée en dernier lieu le
@@ -21629,13 +21642,13 @@ appendices 5 et 6, les autorités suisses s’engagent à assurer que, pour ses 
 En cas de difficultés dans les échanges, le Comité mixte vétérinaire est saisi à la
 demande de l’une des Parties.
 
-312
+311
 
 0.916.026.81
 
-Echanges de produits agricoles - Ac. avec la CE
+Agriculture
 
-Appendice 550
+Appendice 549
 
 Contrôles et redevances
 Chapitre 1
@@ -21667,16 +21680,16 @@ aux échanges intracommunautaires d’animaux et de produits d’origine animale
 L 94 du 31.3.2004, p. 44).
 Si nécessaire, des mesures transitoires sont définies au sein du Comité mixte vétérinaire.
 
-50
+49
+
+312
 
 Nouvelle teneur selon l’art. 1 de la 2/2004 du Comité mixte vétérinaire du 9 déc. 2004
 (RO 2006 675).
 
-313
+Echanges de produits agricoles - Ac. avec la CE
 
 0.916.026.81
-
-Agriculture
 
 II. Règles pour les équidés
 Les contrôles relatifs aux échanges entre la Communauté européenne et la Suisse
@@ -21726,12 +21739,11 @@ Canton de Lucerne
 Canton d’Uri
 Canton de Schwyz
 Canton d’Obwald
-
-314
-
-Echanges de produits agricoles - Ac. avec la CE
+313
 
 0.916.026.81
+
+Agriculture
 
 Canton de Nidwald
 Canton de Glaris
@@ -21780,11 +21792,11 @@ délivre un certificat selon le modèle figurant au point 11.
 leur introduction dans le pays de destination pour examiner leur conformité avec les
 normes prévues par la présente annexe.
 
-315
+314
+
+Echanges de produits agricoles - Ac. avec la CE
 
 0.916.026.81
-
-Agriculture
 
 5. Pendant toute la durée du pacage, les animaux doivent rester sous contrôle douanier.
 6. Le détenteur des animaux doit:
@@ -21853,14 +21865,13 @@ la Suisse;
 e)
 
 les dispositions du point 7 ne s’appliquent pas;
+315
 
-316
-
-Echanges de produits agricoles - Ac. avec la CE
+0.916.026.81
 
 f)
 
-0.916.026.81
+Agriculture
 
 le détenteur des animaux s’engage à informer l’autorité vétérinaire compétente de la fin de la période de pacage.
 
@@ -21871,11 +21882,11 @@ la Suisse, les redevances prévues ne sont perçues qu’une fois par année cal
 des animaux des espèces bovines, et pour le retour du pacage frontalier des animaux
 des espèces bovines (retour normal ou anticipé):
 
-317
+316
 
 0.916.026.81
 
-Agriculture
+Echanges de produits agricoles - Ac. avec la CE
 
 COMMUNAUTÉ EUROPÉENNE
 
@@ -22049,6 +22060,17 @@ Aliments pour animaux
 Usage pharmaceutique
 
 I.26. Transit par un pays tiers
+
+Organisme agréé
+
+Usage technique
+
+Autres
+
+I.27. Transit par les Etats Membres
+
+Pays tiers
+
 ISO Code
 
 Point de sortie
@@ -22061,21 +22083,7 @@ N° du PIF
 
 I.28. Export
 
-318
-
 Etat membre
-
-Autres
-
-Pays tiers
-
-ISO Code
-
-Point de sortie
-
-Code
-
-Non
 
 ISO Code
 
@@ -22089,25 +22097,35 @@ ISO Code
 
 I.29. Temps estimé du transport
 
+Pays tiers
+
+ISO Code
+
+Point de sortie
+
+Code
+
 I.30. Plan de marche
 Oui
 
-Usage technique
-
-I.27. Transit par les Etats Membres
-
-Pays tiers
+Non
 
 I.31. Identification des animaux / des produits
 
-Organisme agréé
+317
 
 0.916.026.81
 
-Echanges de produits agricoles - Ac. avec la CE
+Agriculture
 
 Communauté Européenne
 II.
+
+Partie II: Certification
+
+A.*
+
+318
 
 Information sanitaire (1);(2)
 
@@ -22117,10 +22135,6 @@ du certificat
 
 II.b. N° de référence
 locale
-
-Partie II: Certification
-
-A.*
 
 Certificat sanitaire pour le pacage frontalier (3) ou le pacage
 journalier (3) (4) des animaux des espèces bovines
@@ -22165,9 +22179,7 @@ transportés sur le trajet prévu, conformément aux dispositions de la directiv
 A.9. Date d’arrivée au pâturage (6): ..........
 A.10. Date de départ du pâturage prévue: ..........
 
-319
-
-0.916.026.81
+Echanges de produits agricoles - Ac. avec la CE
 
 B.*
 
@@ -22175,7 +22187,7 @@ B.1.
 
 B.2.
 
-Agriculture
+0.916.026.81
 
 Certificat sanitaire pour le retour du pacage frontalier des animaux des
 espèces bovines (retour normal ou anticipé)
@@ -22217,19 +22229,19 @@ doit être validée par le vétérinaire officiel.
 (8) Le numéro du certificat sanitaire utilisé pour le mouvement d’entrée dans la zone
 de pacage est reporté en partie I.6 du présent certificat.
 Vétérinaire official ou inspecteur officiel
-Nom (en lettres capitales):......................... Qualification et titre:.................................
+Nom (en lettres capitales): ......................... Qualification et titre: .................................
 ...................................................................
-Unité Vétérinaire Locale (U.V.L.): ........... N° de l’U.V.L.: .........................................
+Unité Vétérinaire Locale (U.V.L.):............ N° de l’U.V.L.:..........................................
 ...................................................................
-Date: ..........................................................
+Date:...........................................................
 Signature: ..................................................
 Sceau
 
-320
+319
 
 0.916.026.81
 
-Echanges de produits agricoles - Ac. avec la CE
+Agriculture
 
 COMMUNAUTÉ EUROPÉENNE
 
@@ -22419,13 +22431,13 @@ Qualification et titre
 
 Date:
 
+320
+
 Signature:
 
-321
+Echanges de produits agricoles - Ac. avec la CE
 
 0.916.026.81
-
-Agriculture
 
 IV. Règles spécifiques
 A. Pour les animaux d’abattage destinés à l’abattoir de Bâle, seul un contrôle documentaire sera effectué à l’un des points d’entrée sur le territoire suisse. Cette règle
@@ -22456,11 +22468,11 @@ de la Communauté, les autorités communautaires effectuent un contrôle uniquem
 documentaire. En cas de soupçon, elles peuvent effectuer tous les contrôles nécessaires. Les autorités suisses garantissent que ces animaux sont accompagnés d’un
 certificat de non-refoulement délivré par les autorités du premier pays tiers destinataire.
 
-322
-
-Echanges de produits agricoles - Ac. avec la CE
+321
 
 0.916.026.81
+
+Agriculture
 
 VI. Règles générales
 Les présentes dispositions sont applicables dans les cas non couverts par les
@@ -22532,11 +22544,12 @@ route
 – Feldkirch-Buchs
 
 rail.
-323
+
+322
+
+Echanges de produits agricoles - Ac. avec la CE
 
 0.916.026.81
-
-Agriculture
 
 B. Pour la Suisse:
 Avec l’Allemagne:
@@ -22603,11 +22616,11 @@ Chypre, de la République de Lettonie, de la République de Lituanie, de la Rép
 République de Slovénie et de la République slovaque, et aux adaptations des traités
 sur lesquels est fondée l’Union européenne (JO L 236 du 23.9.2003, p. 381).
 
-324
+323
 
 0.916.026.81
 
-Echanges de produits agricoles - Ac. avec la CE
+Agriculture
 
 II. Modalités d’application
 A. Aux fins de l’application de l’art. 6 de la directive 91/496/CEE, les postes
@@ -22648,11 +22661,11 @@ B. Modalités particulières d’application
 L’application des art. 10, 11 et 16 de la directive 89/608/CEE relève du Comité
 mixte vétérinaire.
 
-325
+324
 
 0.916.026.81
 
-Agriculture
+Echanges de produits agricoles - Ac. avec la CE
 
 II. Identification des animaux
 A. Législations
@@ -22706,11 +22719,11 @@ d’adhésion – 6. Agriculture –
 B. Législation vétérinaire et phytosanitaire – I. Législation vétérinaire
 (JO L 236 du 23.9.2003, p. 381)
 
-326
+325
 
 0.916.026.81
 
-Echanges de produits agricoles - Ac. avec la CE
+Agriculture
 
 B. Modalités particulières d’application
 1. L’application de l’art. 3, par. 2, de l’art. 4, par. 1a, al. 5, et du par. 2 de la directive 92/102/CEE relève du Comité mixte vétérinaire.
@@ -22754,6 +22767,7 @@ no 1040/2003 du Conseil du 11 juin
 no 1255/97 en ce qui concerne
 l’utilisation des points d’arrêt
 (JO L 151 du 19.6.2003, p. 21)
+326
 
 2. Ordonnance du 20 avril 1988
 concernant l’importation, le transit et
@@ -22761,11 +22775,9 @@ l’exportation d’animaux et de produits animaux (OITE), modifiée en
 dernier lieu le 23 juin 2004
 (RS 916.443.11)
 
-327
+Echanges de produits agricoles - Ac. avec la CE
 
 0.916.026.81
-
-Agriculture
 
 B. Modalités particulières d’application
 1. Les autorités suisses s’engagent à respecter les dispositions relevant de la directive 91/628/CE pour les échanges entre la Suisse et la Communauté européenne et
@@ -22815,11 +22827,11 @@ un train dans un point du territoire de la CE pour être déchargés dans un aut
 
 pour les animaux vivants originaires de la Communauté qui traversent le territoire de la Suisse,
 
-328
-
-Echanges de produits agricoles - Ac. avec la CE
+327
 
 0.916.026.81
+
+Agriculture
 
 –
 
@@ -22842,9 +22854,9 @@ même type, couverts par le même certificat ou document sanitaire, convoyés pa
 même moyen de transport, expédiés par un seul expéditeur, provenant du même
 pays exportateur ou de la même région exportatrice et prévus pour une même destination.
 
-329
+328
 
-330
+329
 
 Ordonnance du 7 décembre 1998 concernant l’assurance et le
 contrôle de la qualité dans l’économie laitière (Ordonnance
@@ -22872,7 +22884,7 @@ oui
 
 Equivalence
 
-Appendice 651
+Appendice 650
 
 Agriculture
 
@@ -22899,7 +22911,7 @@ Nouvelle teneur selon l’art. 1 de la D No 2/2004 du Comité mixte vétérinair
 Santé
 publique
 
-51
+50
 
 64/432/CEE
 92/46/CEE
@@ -22923,7 +22935,7 @@ Produits animaux
 
 0.916.026.81
 
-331
+330
 
 0.916.026.81
 
@@ -22947,7 +22959,7 @@ Conditions spéciales
 
 Exportations de la Communauté européenne vers la Suisse et Exportations de la Suisse vers la Communauté européenne
 
-Echanges de produits agricoles - Ac. avec la CE
+Agriculture
 
 Ordonnance du 1er mars 1995 sur l’hygiène des
 viandes (OHyV) (RO 1995 1666), modifiée en
@@ -22982,7 +22994,7 @@ l’importation et le transit de certains produits
 en provenance de pays tiers (JO L 123 du
 27.4.2004, p. 64)
 
-332
+331
 
 Normes suisses
 
@@ -23025,7 +23037,7 @@ ses établissements correspondants
 
 Conditions spéciales
 
-Agriculture
+Echanges de produits agricoles - Ac. avec la CE
 
 Echanges de produits agricoles - Ac. avec la CE
 
@@ -23355,7 +23367,7 @@ Les dispositions du présent point seront réexaminées au sein du Comité mixte
 
 Agriculture
 
-Appendice 1152
+Appendice 1151
 
 Points de contact
 Pour la Communauté européenne
@@ -23393,7 +23405,7 @@ CH-3097 Liebefeld-Berne
 Téléphone: (41-31) 323 81 03
 Télécopieur: (41-31) 323 82 27
 
-52
+51
 
 340
 
@@ -23554,7 +23566,7 @@ Végétaux destinés à la plantation à l’exception des semences
 
 Beta vulgaris L.
 Humulus lupulus L.
-Prunus L.53
+Prunus L.52
 1.2
 
 Parties de végétaux autres que les fruits et les semences,
@@ -23582,7 +23594,7 @@ Végétaux, à l’exception des fruits et des semences
 
 Vitis L.
 
-53
+52
 
 Sous réserve des dispositions particulières envisagées à l’encontre du virus de la Sharka.
 
@@ -24450,9 +24462,9 @@ Ces comités se réunissent sans la présence des représentants de la Suisse lo
 votes.
 En ce qui concerne les autres comités traitant des domaines couverts par les présents
 accords et pour lesquels la Suisse, soit a repris l’acquis communautaire, soit l’applique par équivalence, la Commission consultera les experts de la Suisse selon la
-formule de l’art. 100 de l’accord EEE54.
+formule de l’art. 100 de l’accord EEE53.
 
-54
+53
 
 362
 
