@@ -4,8 +4,8 @@ sr: "910.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/1198_1198_1198"
 title: "Verordnung vom 28. Mai 1997 über den Schutz von Ursprungsbezeichnungen und geografischen Angaben für landwirtschaftliche Erzeugnisse, verarbeitete landwirtschaftliche Erzeugnisse, waldwirtschaftliche Erzeugnisse und verarbeitete waldwirtschaftliche Erzeugnisse (GUB/GGA-Verordnung)"
 lang: "de"
-version: "2001-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1198_1198_1198/20010201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1198_1198_1198-20010201-de-pdf-a.pdf"
+version: "2002-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1198_1198_1198/20020501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1198_1198_1198-20020501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Verordnung
 und geographischen Angaben für landwirtschaftliche Erzeugnisse
 und verarbeitete landwirtschaftliche Erzeugnisse
 (GUB/GGA-Verordnung)
-vom 28. Mai 1997 (Stand am 23. Januar 2001)
+vom 28. Mai 1997 (Stand am 30. April 2002)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 14 Absatz 1 Buchstabe d und 16 des
@@ -521,32 +521,28 @@ sprungsbezeichnungen und geographische Angaben ein.
 3 Sie berät die zuständige Behörde über Schutzmassnahmen der eingetragenen Be-
 
 zeichnungen.
-Art. 23
+Art. 2311
+Art. 24
 
-Aufhebung bisherigen Rechts
+Änderung bisherigen Rechts
 
-Die Verordnung des EDI vom 10. Dezember 198111 über die Bezeichnungen von
-Schweizer Käse wird auf den 1. Juli 2002 aufgehoben.
-
+Die Lebensmittelverordnung vom 1. März 199512 wird wie folgt geändert:
 9
 10
 11
+12
 
 SR 946.512
 SR 946.51
-SR 817.141
+Aufgehoben durch Ziff. III Abs. 2 Ziff. 2 der V vom 27. März 2002 (AS 2002 573).
+SR 817.02. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 
 7
 
 910.12
 
-Art. 24
-
 Landwirtschaft
 
-Änderung bisherigen Rechts
-
-Die Lebensmittelverordnung vom 1. März 199512 wird wie folgt geändert:
 Art. 75 Abs. 1 und 2
 1 Aufgehoben
 2 ...
@@ -561,25 +557,20 @@ Art. 428 Abs. 2 zweiter Satz
 ...
 Art. 2513
 ...
-Art. 26
+Art. 2614
 
 Inkrafttreten
 
-1 Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. Juli 1997 in Kraft.
-2 Die Aufhebung der Artikel 75 Absätze 1 und 2 Buchstaben a–e und Artikel 84 Ab-
+Diese Verordnung tritt am 1. Juli 1997 in Kraft.
 
-sätze 2 und 3 der Lebensmittelverordnung vom 1. März 199514 (Art. 24) tritt am
-1. Juli 2002 in Kraft.
-
-12
 13
 14
 
 8
 
-SR 817.02. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 Aufgehoben durch Ziff. I der V vom 12. Jan. 2000 (AS 2000 379).
-SR 817.02
+Fassung gemäss Ziff. III Abs. 2 Ziff. 2 der V vom 27. März 2002, in Kraft seit 1. Mai
+2002 (AS 2002 573).
 
 GUB/GGA-Verordnung
 

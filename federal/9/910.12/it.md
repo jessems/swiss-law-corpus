@@ -4,8 +4,8 @@ sr: "910.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/1198_1198_1198"
 title: "Ordinanza del 28 maggio 1997 sulla protezione delle denominazioni di origine e delle indicazioni geografiche dei prodotti agricoli, dei prodotti agricoli trasformati, dei prodotti silvicoli e dei prodotti silvicoli trasformati (Ordinanza DOP/IGP)"
 lang: "it"
-version: "2001-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1198_1198_1198/20010201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1198_1198_1198-20010201-it-pdf-a.pdf"
+version: "2002-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1198_1198_1198/20020501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1198_1198_1198-20020501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e dei prodotti agricoli trasformati
 910.12
 
 (Ordinanza DOP/IGP)
-del 28 maggio 1997 (Stato 23 gennaio 2001)
+del 28 maggio 1997 (Stato 30 aprile 2002)
 
 Il Consiglio federale svizzero,
 visti gli articoli 14 capoverso 1 lettera d e 16 della legge sull’agricoltura1,2
@@ -48,11 +48,11 @@ originario di tale regione o di tale luogo;
 
 b.
 
-le cui qualità o le cui caratteristiche sono dovute essenzialmente o esclusivamente all'ambiente geografico, comprensivo dei fattori naturali e umani;
+le cui qualità o le cui caratteristiche sono dovute essenzialmente o esclusivamente all’ambiente geografico, comprensivo dei fattori naturali e umani;
 
 c.
 
-che è prodotto, trasformato ed elaborato in un'area geografica determinata.
+che è prodotto, trasformato ed elaborato in un’area geografica determinata.
 
 2 Le denominazioni tradizionali dei prodotti agricoli che adempiono le condizioni di
 
@@ -85,11 +85,12 @@ originario di tale regione o di tale luogo;
 
 b.
 
-di cui una determinata qualità, la reputazione o un'altra caratteristica può essere attribuita a tale origine geografica; e
+di cui una determinata qualità, la reputazione o un’altra caratteristica può
+essere attribuita a tale origine geografica; e
 
 c.
 
-che è prodotto, trasformato o elaborato in un'area geografica determinata.
+che è prodotto, trasformato o elaborato in un’area geografica determinata.
 
 Art. 4
 
@@ -105,8 +106,8 @@ con il nome del luogo in cui tale prodotto è stato inizialmente ottenuto o comm
 
 a.
 
-dell'opinione dei produttori e dei consumatori, segnatamente della regione in
-cui il nome ha la sua origine;
+dell’opinione dei produttori e dei consumatori, segnatamente della regione
+in cui il nome ha la sua origine;
 
 b.
 
@@ -119,7 +120,7 @@ Diritto di presentare la domanda
 
 1 Ogni raggruppamento di produttori rappresentativo di un prodotto può presentare
 
-all'Ufficio federale dell'agricoltura (Ufficio) una domanda di registrazione.
+all’Ufficio federale dell’agricoltura (Ufficio) una domanda di registrazione.
 2 Per una denominazione di origine, il raggruppamento deve riunire i produttori di
 
 tutte le fasi di produzione, vale a dire, a seconda del prodotto:
@@ -141,7 +142,7 @@ Contenuto della domanda
 
 1 La domanda deve provare che le condizioni stabilite dalla presente ordinanza per
 
-ottenere la denominazione di origine o l'indicazione geografica sono soddisfatte.
+ottenere la denominazione di origine o l’indicazione geografica sono soddisfatte.
 2 Contiene in particolare:
 
 2
@@ -152,25 +153,27 @@ il nome del raggruppamento richiedente e la prova della sua rappresentatività;
 
 b.
 
-la denominazione di origine o l'indicazione geografica da registrare;
+la denominazione di origine o l’indicazione geografica da registrare;
 
 c.
 
 gli elementi che comprovano che la denominazione non è generica;
 
-Protezione delle denominazioni di origine e delle indicazioni geografiche
-
 910.12
+
+Protezione delle denominazioni di origine e delle indicazioni geografiche
 
 d.
 
-gli elementi che comprovano che il prodotto è originario di una zona geografica ai sensi dell'articolo 2 o 3 (possibilità di ricostituire l'evoluzione storica
+gli elementi che comprovano che il prodotto è originario di una zona geografica ai sensi dell’articolo 2 o 3 (possibilità di ricostituire l’evoluzione storica
 del prodotto);
 
 e.
 
-gli elementi che comprovano il legame con l'ambiente geografico o con l'origine geografica ai sensi dell'articolo 2 o 3 (derivazione delle peculiarità tipiche del prodotto da particolari fattori naturali e umani dovuti all'ambiente
-geografico );
+gli elementi che comprovano il legame con l’ambiente geografico o con
+l’origine geografica ai sensi dell’articolo 2 o 3 (derivazione delle peculiarità
+tipiche del prodotto da particolari fattori naturali e umani dovuti
+all’ambiente geografico );
 
 f.
 
@@ -182,15 +185,15 @@ Art. 7
 
 Elenco degli obblighi
 
-L'elenco degli obblighi comprende:
+L’elenco degli obblighi comprende:
 a.
 
-il nome del prodotto, inclusa la denominazione di origine o l'indicazione
+il nome del prodotto, inclusa la denominazione di origine o l’indicazione
 geografica;
 
 b.
 
-la delimitazione dell'area geografica;
+la delimitazione dell’area geografica;
 
 c.
 
@@ -203,15 +206,17 @@ la descrizione del metodo di ottenimento del prodotto;
 e.4 la designazione di uno o più organismi di certificazione;
 f.
 
-gli elementi specifici dell'etichettatura.
+gli elementi specifici dell’etichettatura.
 
 Art. 8
 
 Pareri
 
-1 L'Ufficio chiede il parere della Commissione delle denominazioni di origine e delle
+1 L’Ufficio chiede il parere della Commissione delle denominazioni
 
-indicazioni geografiche (Commissione, art. 22).
+di origine e
+
+delle indicazioni geografiche (Commissione, art. 22).
 2 Invita parimenti le autorità cantonali e federali interessate a esprimere il loro pare-
 
 re.
@@ -219,10 +224,10 @@ Art. 9
 
 Decisione e pubblicazione
 
-1 L'Ufficio decide sulla conformità della domanda alle esigenze degli articoli 2 a 7,
+1 L’Ufficio decide sulla conformità della domanda alle esigenze degli articoli 2 a 7,
 
 tenendo conto in particolare del parere della Commissione.
-2 Se accetta la domanda, questa viene pubblicata, con gli elementi principali dell'elenco degli obblighi, nel Foglio ufficiale svizzero di commercio.
+2 Se accetta la domanda, questa viene pubblicata, con gli elementi principali dell’elenco degli obblighi, nel Foglio ufficiale svizzero di commercio.
 
 Art. 10
 
@@ -273,8 +278,8 @@ Art. 11
 
 Decisione su opposizione
 
-1 L'Ufficio decide sull'opposizione dopo aver sentito la Commissione.
-2 Sente parimenti l'Istituto federale della proprietà intellettuale nel caso in cui l'opposizione si basa sul motivo menzionato all'articolo 10 capoverso 3 lettera d.
+1 L’Ufficio decide sull’opposizione dopo aver sentito la Commissione.
+2 Sente parimenti l’Istituto federale della proprietà intellettuale nel caso in cui l’opposizione si basa sul motivo menzionato all’articolo 10 capoverso 3 lettera d.
 
 Art. 12
 
@@ -297,14 +302,14 @@ Art. 13
 
 Registro
 
-1 L'Ufficio tiene il registro delle denominazioni di origine e delle indicazioni geo-
+1 L’Ufficio tiene il registro delle denominazioni di origine e delle indicazioni geo-
 
 grafiche.
 2 Il registro contiene:
 
 a.
 
-la denominazione, la menzione DOP (denominazione d'origine protetta) o
+la denominazione, la menzione DOP (denominazione d’origine protetta) o
 IGP (indicazione geografica protetta) e il suo numero;
 
 b.
@@ -313,7 +318,7 @@ il nome del raggruppamento;
 
 c.
 
-l'elenco degli obblighi;
+l’elenco degli obblighi;
 
 d.
 
@@ -326,11 +331,11 @@ la data della pubblicazione della registrazione.
 3 Ogni persona è autorizzata a consultare il registro e a chiederne gli estratti.
 
 Art. 14
-1 Le
+1 Le modifiche
 
-Modifica dell'elenco degli obblighi
+Modifica dell’elenco degli obblighi
 
-modifiche dell'elenco degli obblighi sono soggette alla stessa procedura di
+dell’elenco degli obblighi sono soggette alla stessa procedura di
 quella prevista per le registrazioni.
 
 4
@@ -351,19 +356,19 @@ Impiego della menzione DOP o IGP
 
 1 Soltanto una denominazione di origine registrata può recare la menzione denomi-
 
-nazione d'origine (DO) o denominazione di origine protetta (DOP) oppure denominazione di origine controllata (DOC).
-2 Soltanto un'indicazione geografica registrata può recare la menzione indicazione
+nazione d’origine (DO) o denominazione di origine protetta (DOP) oppure denominazione di origine controllata (DOC).
+2 Soltanto un’indicazione geografica registrata può recare la menzione indicazione
 
 geografica (IG) o indicazione geografica protetta (IGP).
 Art. 17
 
 Estensione della protezione
 
-1 L'impiego commerciale diretto o indiretto di una denominazione protetta è vietato:
+1 L’impiego commerciale diretto o indiretto di una denominazione protetta è vietato:
 
 a.
 
-per ogni prodotto comparabile non conforme all'elenco degli obblighi;
+per ogni prodotto comparabile non conforme all’elenco degli obblighi;
 
 b.
 
@@ -396,11 +401,12 @@ se la provenienza del prodotto è indicata.
 a.
 
 qualsiasi indicazione falsa o ingannevole relativa alla vera origine del prodotto, alla sua provenienza, al suo metodo di produzione, alla sua natura,
-alle sue qualità essenziali usate sulla confezione, sull'imballaggio, nella pubblicità o sui documenti concernenti il prodotto;
+alle sue qualità essenziali usate sulla confezione, sull’imballaggio, nella pubblicità o sui documenti concernenti il prodotto;
 
 b.
 
-qualsiasi impiego di un recipiente o di un imballaggio che può indurre in errore sull'origine del prodotto;
+qualsiasi impiego di un recipiente o di un imballaggio che può indurre in
+errore sull’origine del prodotto;
 
 c.
 
@@ -427,12 +433,12 @@ anni dopo la pubblicazione della registrazione.
 Sezione 4: Controllo
 Art. 18
 
-Denominazione dell'organismo di certificazione
+Denominazione dell’organismo di certificazione
 
-1 Chiunque utilizzi una denominazione di origine registrata o un'indicazione geogra-
+1 Chiunque utilizzi una denominazione di origine registrata o un’indicazione geogra-
 
-fica deve affidare a un organismo di certificazione definito nell'elenco degli obblighi
-il controllo della produzione, della trasformazione o dell'elaborazione del prodotto.
+fica deve affidare a un organismo di certificazione definito nell’elenco degli obblighi
+il controllo della produzione, della trasformazione o dell’elaborazione del prodotto.
 2 Il Dipartimento federale dell’economia stabilisce le esigenze minime relative al con-
 
 trollo.7
@@ -440,48 +446,46 @@ Art. 19
 
 Organismi di certificazione
 
-1 Gli organismi di certificazione devono essere accreditati conformemente all'ordi-
+1 Gli organismi di certificazione devono essere accreditati conformemente all’ordi-
 
-nanza del 17 giugno 19968 sull'accreditamento e sulla designazione.
-2 L'Ufficio riconosce, dopo aver udito il Servizio d'accreditamento svizzero, gli or-
+nanza del 17 giugno 19968 sull’accreditamento e sulla designazione.
+2 L’Ufficio riconosce, dopo aver udito il Servizio d’accreditamento svizzero, gli
+organismi esteri d’accreditamento che desiderano svolgere la loro attività sul territorio svizzero, se sono in grado di comprovare qualifiche equivalenti a quelle richieste
+in Svizzera. Essi dovranno in particolare dimostrare di essere a conoscenza della
+pertinente legislazione svizzera.
+3 È fatto salvo l’articolo 18 capoverso 3 della legge federale del 6 ottobre 19959
 
-ganismi esteri d'accreditamento che desiderano svolgere la loro attività sul territorio
-svizzero, se sono in grado di comprovare qualifiche equivalenti a quelle richieste in
-Svizzera. Essi dovranno in particolare dimostrare di essere a conoscenza della pertinente legislazione svizzera.
-3 È fatto salvo l'articolo 18 capoverso 3 della legge federale del 6 ottobre 19959 sugli
-ostacoli tecnici al commercio.
-
+sugli ostacoli tecnici al commercio.
 Art. 20
 
 Denuncia di irregolarità
 
-Gli organismi di certificazione segnalano all'Ufficio e ai chimici cantonali competenti le irregolarità constatate in occasione dei loro controlli.
-Art. 21
+Gli organismi di certificazione segnalano all’Ufficio e ai chimici cantonali competenti le irregolarità constatate in occasione dei loro controlli.
 
-Sorveglianza
-
-1 L'Ufficio sorveglia gli organismi di certificazione con riserva della sorveglianza
-
-prevista dall'ordinanza del 17 giugno 199610 sull'accreditamento e sulla designazione.
 6
 7
 8
 9
-10
 
 6
 
 Introdotto dal n. I dell’O del 12 gen. 2000 (RU 2000 379). Nuovo testo giusta il n. I
 dell’O del 10 gen. 2001 (RU 2001 143).
-Introdotto dal n. I 10 dell'O del 7 dic. 1998 (RU 1999 303).
+Introdotto dal n. I 10 dell’O del 7 dic. 1998 (RU 1999 303).
 RS 946.512
 RS 946.51
-RS 946.512
 
 Protezione delle denominazioni di origine e delle indicazioni geografiche
 
+Art. 21
+
 910.12
 
+Sorveglianza
+
+1 L’Ufficio sorveglia gli organismi di certificazione con riserva della sorveglianza
+
+prevista dall’ordinanza del 17 giugno 199610 sull’accreditamento e sulla designazione.
 2 I Cantoni sono incaricati del controllo dell’utilizzazione delle denominazioni protette nell’ambito delle competenze loro attribuite dalla legislazione sulle derrate alimentari.
 
 Sezione 5: Disposizioni finali
@@ -490,23 +494,17 @@ Art. 22
 Commissione delle denominazioni di origine e delle indicazioni
 geografiche
 
-1 Il Dipartimento federale dell’economia11 istituisce una Commissione delle denomi-
-
-nazioni di origine e delle indicazioni geografiche.
+1 Il Dipartimento federale dell’economia11 istituisce una Commissione delle denominazioni di origine e delle indicazioni geografiche.
 2 La Commissione consiglia l’Ufficio nell’esecuzione della presente ordinanza.
 3 Consiglia le autorità competenti in merito alle misure di protezione delle denomi-
 
 nazioni registrate.
-Art. 23
-
-Abrogazione del diritto previgente
-
-L'ordinanza del 10 dicembre 198112 concernente la designazione dei formaggi svizzeri è abrogata con effetto dal 1° luglio 2002.
+Art. 2312
 Art. 24
 
 Modifica del diritto previgente
 
-L'ordinanza del 1° marzo 199513 sulle derrate alimentari (ODerr) è modificata come
+L’ordinanza del 1° marzo 199513 sulle derrate alimentari (ODerr) è modificata come
 segue:
 Art. 75 cpv. 1 e 2
 ...
@@ -516,14 +514,15 @@ Art. 123 cpv. 4 terza frase
 ...
 Art. 204 cpv. 4 lett. b
 ...
-Art. 428 cpv. 2 seconda frase
-...
+
+10
 11
 12
 13
 
+RS 946.512
 Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
-[RU 1982 3, 1990 765, 1995 3463]
+Abrogata dal n. III cpv. 2 n. 1 dell’O del 27 mar. 2002 (RU 2002 573).
 RS 817.02. Le modificazioni qui appresso sono state inserite nel testo menzionato.
 
 7
@@ -532,16 +531,14 @@ RS 817.02. Le modificazioni qui appresso sono state inserite nel testo menzionat
 
 Agricoltura
 
+Art. 428 cpv. 2 seconda frase
+...
 Art. 2514
-Art. 26
+Art. 2615
 
 Entrata in vigore
 
-1 Fatto salvo il capoverso 2, la presente ordinanza entra in vigore il 1° luglio 1997.
-2 L'abrogazione degli articoli 75 capoversi 1 e 2 lettere a-e e 84 capoversi 2 e 3 del-
-
-l'ordinanza del 1° marzo 199515 sulle derrate alimentari (art. 24) entra in vigore il
-1° luglio 2002.
+La presente ordinanza entra in vigore il 1° luglio 1997.
 
 14
 15
@@ -549,7 +546,8 @@ l'ordinanza del 1° marzo 199515 sulle derrate alimentari (art. 24) entra in vig
 8
 
 Abrogato dal n. I dell’O del 12 gen. 2000 (RU 2000 379).
-RS 817.02
+Nuovo testo giusta il n. III cpv. 2 n. 1 dell’O del 27 mar. 2002, in vigore dal 1° mag.
+2002 (RU 2002 573).
 
 Protezione delle denominazioni di origine e delle indicazioni geografiche
 
