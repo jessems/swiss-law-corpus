@@ -4,8 +4,8 @@ sr: "632.411.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/1382_1382_1382"
 title: "Verordnung vom 28. Mai 1997 über die Ausstellung von Ursprungsnachweisen"
 lang: "de"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1382_1382_1382/20030101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1382_1382_1382-20030101-de-pdf-a.pdf"
+version: "2004-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1382_1382_1382/20040501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1382_1382_1382-20040501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,14 +14,13 @@ Verordnung
 
 632.411.3
 
-vom 28. Mai 1997 (Stand am 17. Juni 2003)
+vom 28. Mai 1997 (Stand am 4. Mai 2004)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 7 Absatz 2 des Zollgesetzes1
 sowie auf die Artikel 4 und 5 des Bundesgesetzes vom 25. Juni 19822
 über aussenwirtschaftliche Massnahmen,
 verordnet:
-
 Art. 1
 
 Grundsatz und Geltungsbereich
@@ -83,7 +82,6 @@ SR 946.39
 1
 
 632.411.3
-
 Art. 5
 
 Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
@@ -95,8 +93,8 @@ Vorprüfung
 EUR.1 der zuständigen Zollkreisdirektion, einem von der Oberzolldirektion bezeichneten Zollinspektorat, der zuständigen Handelskammer oder der liechtensteinischen Industrie- und Handelskammer zur Vorprüfung unterbreiten.
 2 Die betreffende Stelle überprüft die massgeblichen Tatsachen.
 3 Sie bringt auf dem Antragsformular ein Visum an, wenn die Voraussetzungen für
-die Erteilung der Warenverkehrsbescheinigung erfüllt sind.
 
+die Erteilung der Warenverkehrsbescheinigung erfüllt sind.
 Art. 6
 
 Nachprüfung
@@ -114,7 +112,8 @@ Erhebungen
 
 Soweit es die Abklärung der Ursprungsverhältnisse erfordert, hat die Zollverwaltung
 das Recht, bei Personen, die Ursprungsnachweise beantragen, in Auftrag geben oder
-ausstellen, sowie bei allen übrigen an der Ausfuhr Beteiligten mit Domizil im Inland, namentlich bei den Herstellern der Ware und den Lieferanten der bei der Herstellung verwendeten Erzeugnisse:
+ausstellen, sowie bei allen übrigen an der Ausfuhr Beteiligten mit Domizil im Inland, namentlich bei den Herstellern der Ware und den Lieferanten der bei der
+Herstellung verwendeten Erzeugnisse:
 a.
 
 Auskünfte einzuholen sowie Einsicht in Bücher, Geschäftspapiere, Urkunden und in die Herstellungsvorgänge zu nehmen;
@@ -129,28 +128,27 @@ Verantwortlichkeit und Pflichten der Handelskammern
 
 1 Die Organe, Angestellten und Beauftragten der Handelskammern unterstehen nach
 
-Artikel 4 Absatz 3 des Bundesgesetzes vom 25. Juni 19824 über aussenwirtschaftliche Massnahmen den Vorschriften über die straf- und vermögensrechtliche Verantwortung und die Schweigepflicht der Bundesbeamtinnen und -beamten.
-2 Die Handelskammern müssen Personen, die als ihre Organe, Angestellten oder Beauftragten vorsätzlich oder wiederholt fahrlässig eine strafbare Handlung begangen
+Artikel 4 Absatz 3 des Bundesgesetzes vom 25. Juni 1982 über aussenwirtschaftliche Massnahmen den Vorschriften über die straf- und vermögensrechtliche Verantwortung und die Schweigepflicht der Bundesbeamtinnen und -beamten.
+2 Die Handelskammern müssen Personen, die als ihre Organe, Angestellten oder Be-
+
+auftragten vorsätzlich oder wiederholt fahrlässig eine strafbare Handlung begangen
 haben, ihrer Funktionen entheben.
-3 Stellen die Handelskammern fest, dass eine Widerhandlung gegen diese Verordnung vorliegt, oder haben sie Gründe für einen entsprechenden Verdacht, so benachrichtigen sie unverzüglich die zuständige Zollkreisdirektion.
+3 Stellen die Handelskammern fest, dass eine Widerhandlung gegen diese Verord-
 
-4
-
-2
-
-SR 946.201
-
-Ausstellung von Ursprungsnachweisen
-
+nung vorliegt, oder haben sie Gründe für einen entsprechenden Verdacht, so benachrichtigen sie unverzüglich die zuständige Zollkreisdirektion.
 Art. 9
-
-632.411.3
 
 Aufgaben der Oberzolldirektion
 
 1 Die Oberzolldirektion erlässt Weisungen über die Vorprüfung, die Ausstellung und
 
 die Nachprüfung von Ursprungsnachweisen.
+2
+
+Ausstellung von Ursprungsnachweisen
+
+632.411.3
+
 2 Sie übt die unmittelbare Aufsicht über die Handelskammern aus in bezug auf die
 
 Tätigkeiten, die ihnen diese Verordnung zuweist.
@@ -163,11 +161,10 @@ Gebühren
 
 1 Die Zollverwaltung erhebt für Verrichtungen im Rahmen des Vollzugs dieser Ver-
 
-ordnung Gebühren nach der Verordnung vom 22. August 19845 über die Gebühren
+ordnung Gebühren nach der Verordnung vom 22. August 19844 über die Gebühren
 der Zollverwaltung.
-2 Die Handelskammern erheben für Leistungen
+2 Die Handelskammern erheben für Leistungen im Rahmen des Vollzugs dieser
 
-im Rahmen des Vollzugs dieser
 Verordnung Gebühren nach der Verordnung vom 22. August 1984 über die Gebühren der Zollverwaltung.
 Art. 11
 
@@ -208,11 +205,18 @@ anbringt oder im Nachprüfungsverfahren einen unrichtigen Befund abgibt.
 
 2 Widerhandlungen
 
-werden von der Zollverwaltung nach dem Verwaltungsstrafrechtsgesetz6 verfolgt und beurteilt.
-3 Die Verfolgungsverjährung richtet sich nach Artikel 11 Absatz 2 des Verwaltungsstrafrechtsgesetzes.
+werden von der Zollverwaltung nach dem Verwaltungsstrafrechtsgesetz vom 22. März 19745 verfolgt und beurteilt.
 
+3 Die Verfolgungsverjährung richtet sich nach Artikel 11 Absatz 2 des Verwaltungs-
+
+strafrechtsgesetzes vom 22. März 1974.
+Art. 12
+
+Vollzug
+
+Die Zollverwaltung ist mit dem Vollzug beauftragt.
+4
 5
-6
 
 SR 631.152.1
 SR 313.0
@@ -220,26 +224,20 @@ SR 313.0
 3
 
 632.411.3
-
-Art. 12
+Art. 13
 
 Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
 
-Vollzug
-
-Die Zollverwaltung ist mit dem Vollzug beauftragt.
-Art. 13
-
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 18. April 19737 über die Ausstellung von Ursprungsnachweisen wird aufgehoben.
+Die Verordnung vom 18. April 19736 über die Ausstellung von Ursprungsnachweisen wird aufgehoben.
 Art. 14
 
 Änderung bisherigen Rechts
 
-Der Anhang (Gebührentarif) zur Verordnung vom 22. August 19848 über die
+Der Anhang (Gebührentarif) zur Verordnung vom 22. August 19847 über die
 Gebühren der Zollverwaltung wird wie folgt geändert:
-Ziffern 103 und 104
+Ziff. 103 und 104
 ...
 Art. 15
 
@@ -247,9 +245,9 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 1997 in Kraft.
 
-7
+6
 
-8
+7
 
 4
 
@@ -261,93 +259,87 @@ SR 631.152.1. Die hiernach aufgeführten Änd. sind eingefügt in der genannten 
 Ausstellung von Ursprungsnachweisen
 
 632.411.3
-
-Anhang9
+Anhang8
 (Art. 1)
 
 Verzeichnis internationaler Abkommen
 
+8
 9
 10
 11
 12
 13
 14
-
 15
-
 16
 17
 18
 19
-20
 
 a.
 
-Übereinkommen vom 4. Januar 196010 zur Errichtung der Europäischen
-Freihandelsassoziation (EFTA); Anhang B zum Übereinkommen;
+Übereinkommen vom 4. Januar 19609 zur Errichtung der Europäischen Freihandelsassoziation (EFTA); Anhang B zum Übereinkommen;
 
 b.
 
-Abkommen vom 22. Juli 197211 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Wirtschaftsgemeinschaft; Protokoll Nr. 3
-zum Abkommen12;
+Abkommen vom 22. Juli 197210 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Wirtschaftsgemeinschaft; Protokoll Nr. 3
+zum Abkommen11;
 
 c.
 
-Abkommen vom 10. Dezember 199113 zwischen den EFTA-Ländern und
+Abkommen vom 10. Dezember 199112 zwischen den EFTA-Ländern und
 der Türkei; Protokoll B zum Abkommen;
 
 d.
 
-Abkommen vom 20. März 199214 zwischen den EFTA-Staaten und der Slowakischen Republik; Protokoll B zum Abkommen;
+Abkommen vom 17. September 199213 zwischen den EFTA-Staaten und
+Israel; Protokoll B zum Abkommen;
 
 e.
 
-Abkommen vom 20. März 199215 zwischen den EFTA-Staaten und der
-Tschechischen Republik; Protokoll B zum Abkommen;
+Abkommen vom 10. Dezember 199214 zwischen den EFTA-Staaten und
+Rumänien; Protokoll B zum Abkommen;
 
 f.
 
-Abkommen vom 17. September 199216 zwischen den EFTA-Staaten und
-Israel; Protokoll B zum Abkommen;
+Abkommen vom 29. März 199315 zwischen den EFTA-Staaten und der
+Republik Bulgarien; Protokoll B zum Abkommen;
 
 g.
 
-Abkommen vom 10. Dezember 199217 zwischen den EFTA-Staaten und
-Rumänien; Protokoll B zum Abkommen;
+Abkommen vom 12. Januar 199416 zwischen den Regierungen der Schweiz,
+Dänemarks und der Färöer-Inseln über den Freihandel zwischen der Schweiz
+und den Färöern; Protokoll Nr. 3 zum Abkommen;
 
 h.
 
-Abkommen vom 10. Dezember 199218 zwischen den EFTA-Staaten und der
-Republik Polen; Protokoll B zum Abkommen;
+Abkommen vom 19. Juni 199717 zwischen den EFTA-Staaten und dem
+Königreich Marokko; Protokoll B zum Abkommen;
 
 i.
 
-Abkommen vom 29. März 199319 zwischen den EFTA-Staaten und Ungarn;
-Protokoll B zum Abkommen;
+Vereinbarung in Form eines Briefwechsels vom 19. Juni 199718 zwischen
+der Schweizerischen Eidgenossenschaft und dem Königreich Marokko über
+Abmachungen im Agrarbereich; Anhang III zur Vereinbarung;
 
-k.
+j.
 
-Abkommen vom 29. März 199320 zwischen den EFTA-Staaten und der
-Republik Bulgarien; Protokoll B zum Abkommen;
+Interimsabkommen vom 30. November 199819 zwischen den EFTA-Staaten
+und der PLO, handelnd zu Gunsten der Palästinensischen Behörde; Protokoll B zum Abkommen;
 
-Fassung gemäss Ziff. I der V vom 29. Nov. 2002, in Kraft seit 1. Jan. 2003
-(AS 2003 1594).
+Fassung gemäss Ziff. I der V vom 28. April 2004 (AS 2004 2193).
 SR 0.632.31
 SR 0.632.401
 SR 0.632.401.3
 SR 0.632.317.631
-SR 0.632.317.411. Neue Fassung gemäss Prot. vom 19. April 1993 betreffend die
-Nachfolge der Slowakischen Republik im Abk. zwischen den EFTA-Staaten und der
-CSFR (SR 0.632.317.411.11).
-SR 0.632.317.411. Neue Fassung gemäss Prot. vom 19. April 1993 betreffend die
-Nachfolge der Tschechischen Republik im Abk. zwischen den EFTA-Staaten und der
-CSFR (SR 0.632.317.411.21).
 SR 0.632.314.491
 SR 0.632.316.631
-SR 0.632.316.491
-SR 0.632.314.181
 SR 0.632.312.141
+SR 0.632.313.141
+SR 0.632.315.491
+SR 0.632.315.491
+BBl 1999 1293
 
 5
 
@@ -355,15 +347,21 @@ SR 0.632.312.141
 
 Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
 
-Abkommen vom 12. Januar 199421 zwischen den Regierungen der Schweiz,
-Dänemarks und der Färöer-Inseln über den Freihandel zwischen der Schweiz
-und den Färöern; Protokoll Nr. 3 zum Abkommen;
+k.
+
+Vereinbarung in Form eines Briefwechsels vom 30. November 199820 zwischen der Schweizerischen Eidgenossenschaft und der Palästinensischen
+Behörde über Abmachungen im Agrarbereich; Anhang III zur Vereinbarung;
 
 l.
 
-m. Abkommen vom 13. Juni 199522 zwischen den EFTA-Staaten und der
-Republik Slowenien; Protokoll B zum Abkommen;
+Freihandelsabkommen vom 27. November 200021 zwischen den EFTAStaaten und den Vereinigten Mexikanischen Staaten; Anhang I zum
+Abkommen;
 
+m. Landwirtschaftsabkommen vom 27. November 200022 zwischen der
+Schweizerischen Eidgenossenschaft und den Vereinigten Mexikanischen
+Staaten; Anhang III zum Abkommen;
+
+20
 21
 22
 23
@@ -374,147 +372,60 @@ Republik Slowenien; Protokoll B zum Abkommen;
 28
 29
 30
-31
-32
 
 6
 
 n.
 
-Vereinbarung in Form eines Briefwechsels vom 13. Juni 199523 zwischen
-der Schweizerischen Eidgenossenschaft und der Republik Slowenien;
-Anhang II zur Vereinbarung;
+Abkommen vom 21. Juni 200123 zwischen den EFTA-Staaten und der
+Republik Kroatien; Annex III zum Abkommen;
 
 o.
 
-Abkommen vom 8. Dezember 199524 zwischen den EFTA-Staaten und der
-Republik Estland; Protokoll B zum Abkommen;
+Vereinbarung in Form eines Briefwechsels vom 21. Juni 200124 zwischen
+der Schweizerischen Eidgenossenschaft und der Republik Kroatien über
+Abmachungen im Agrarbereich; Anhang III zur Vereinbarung;
 
 p.
 
-Vereinbarung in Form eines Briefwechsels vom 10. Mai 199625 zwischen
-der Schweizerischen Eidgenossenschaft und der Republik Estland über
-Abmachungen im Agrarbereich; Anhang II zur Vereinbarung;
+Abkommen vom 21. Juni 200125 zwischen den EFTA-Staaten und dem
+Königreich Jordanien; Protokoll B zum Abkommen;
 
 q.
 
-Abkommen vom 8. Dezember 199526 zwischen den EFTA-Staaten und der
-Republik Lettland; Protokoll B zum Abkommen;
+Vereinbarung in Form eines Briefwechsels vom 21. Juni 200126 zwischen
+der Schweizerischen Eidgenossenschaft und dem Königreich Jordanien über
+Abmachungen im Agrarbereich; Anhang III zur Vereinbarung;
 
 r.
 
-Vereinbarung in Form eines Briefwechsels vom 10. Mai 199627 zwischen
-der Schweizerischen Eidgenossenschaft und der Republik Lettland über
-Abmachungen im Agrarbereich; Anhang II zur Vereinbarung;
+Abkommen vom 19. Juni 200027 zwischen den EFTA-Staaten und der
+Republik Mazedonien; Protokoll B zum Abkommen;
 
 s.
 
-Abkommen vom 7. Dezember 199528 zwischen den EFTA-Staaten und der
-Republik Litauen; Protokoll B zum Abkommen;
+Vereinbarung in Form eines Briefwechsels vom 19. Juni 200028 zwischen
+der Schweizerischen Eidgenossenschaft und der Republik Mazedonien über
+Abmachungen im Agrarbereich; Anhang III zur Vereinbarung;
 
 t.
 
-Vereinbarung in Form eines Briefwechsels vom 23. Mai 199629 zwischen
-der Schweizerischen Eidgenossenschaft und der Republik Litauen über
-Abmachungen im Agrarbereich; Anhang II zur Vereinbarung;
+Abkommen vom 26. Juni 200229 zwischen den EFTA-Staaten und der
+Republik Singapur; Anhang I zum Abkommen;
 
 u.
 
-Abkommen vom 19. Juni 199730 zwischen den EFTA-Staaten und dem
-Königreich Marokko; Protokoll B zum Abkommen;
-
-v.
-
-Vereinbarung in Form eines Briefwechsels vom 19. Juni 199731 zwischen
-der Schweizerischen Eidgenossenschaft und und dem Königreich Marokko
-über Abmachungen im Agrarbereich; Anhang III zur Vereinbarung;
-
-w.
-
-Interimsabkommen vom 30. November 199832 zwischen den EFTA-Staaten
-und der PLO, handelnd zu Gunsten der Palästinensischen Behörde; Protokoll B zum Abkommen;
-
-SR 0.632.313.141
-BBl 1996 I 837
-BBl 1996 I 855
-SR 0.632.313.341
-SR 0.632.313.341
-SR 0.632.314.871.2
-SR 0.632.314.871.2
-SR 0.632.315.162
-SR 0.632.315.162
-BBl 1998 979
-BBl 1998 999
-BBl 1999 1293
-
-Ausstellung von Ursprungsnachweisen
-
-632.411.3
-
-x.
-
-Vereinbarung in Form eines Briefwechsels vom 30. November 199833 zwischen der Schweizerischen Eidgenossenschaft und der Palästinensischen
-Behörde über Abmachungen im Agrarbereich; Anhang III zur Vereinbarung;
-
-y.
-
-Freihandelsabkommen vom 27. November 200034 zwischen den EFTAStaaten und den Vereinigten Mexikanischen Staaten; Anhang I zum
-Abkommen;
-
-z.
-
-Landwirtschaftsabkommen vom 27. November 200035 zwischen der
-Schweizerischen Eidgenossenschaft und den Vereinigten Mexikanischen
-Staaten; Anhang III zum Abkommen;
-
-aa. Abkommen vom 21. Juni 200136 zwischen den EFTA-Staaten und der
-Republik Kroatien; Annex III zum Abkommen;
-ab. Vereinbarung in Form eines Briefwechsels vom 21. Juni 200137 zwischen
-der Schweizerischen Eidgenossenschaft und der Republik Kroatien über
-Abmachungen im Agrarbereich; Anhang III zur Vereinbarung;
-ac. Abkommen vom 21. Juni 200138 zwischen den EFTA-Staaten und dem
-Königreich Jordanien; Protokoll B zum Abkommen;
-ad. Vereinbarung in Form eines Briefwechsels vom 21. Juni 200139 zwischen
-der Schweizerischen Eidgenossenschaft und dem Königreich Jordanien über
-Abmachungen im Agrarbereich; Anhang III zur Vereinbarung;
-ae. Abkommen vom 19. Juni 200040 zwischen den EFTA-Staaten und der
-Republik Mazedonien; Protokoll B zum Abkommen;
-af. Vereinbarung in Form eines Briefwechsels vom 19. Juni 200041 zwischen
-der Schweizerischen Eidgenossenschaft und der Reupblik Mazedonien über
-Abmachungen im Agrarbereich; Anhang III zur Vereinbarung.
-ag. Abkommen vom 26. Juni 200242 zwischen den EFTA-Staaten und der
-Republik Singapur; Anhang I zum Abkommen;
-ah. Landwirtschaftsabkommen vom 26. Juni 200243 zwischen der Schweizerischen Eidgenossenschaft und der Republik Singapur; Anhang III zum
+Landwirtschaftsabkommen vom 26. Juni 200230 zwischen der Schweizerischen Eidgenossenschaft und der Republik Singapur; Anhang III zum
 Abkommen.
 
-33
-34
-35
-36
-37
-38
-39
-40
-41
-42
-43
-
 BBl 1999 1331
-BBl 2001 1872
-BBl 2001 1938
+SR 0.632.315.631.1
+SR 0.632.315.631.11
 SR 0.632.312.911
 SR 0.632.312.911
-BBl 2002 1307
-BBl 2002 1344
-BBl 2001 977
-BBl 2001 1014
-BBl 2002 6725
-BBl 2002 6798
-
-7
-
-632.411.3
-
-8
-
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
+SR 0.632.314.671
+SR 0.632.314.671
+SR 0.632.315.201.1
+SR 0.632.315.201.1
+SR 0.632.316.891.1
+SR 0.632.316.891.11
