@@ -4,8 +4,8 @@ sr: "916.307"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/287"
 title: "Ordinanza del 26 maggio 1999 concernente la produzione e la messa in commercio degli alimenti per animali (Ordinanza sugli alimenti per animali)"
 lang: "it"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/287/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-287-20020101-it-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/287/20030101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-287-20030101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,15 +16,16 @@ degli alimenti per animali
 916.307
 
 (Ordinanza sugli alimenti per animali)
-del 26 maggio 1999 (Stato 28 dicembre 2001)
+del 26 maggio 1999 (Stato 17 dicembre 2002)
 
 Il Consiglio federale svizzero,
-visti gli articoli 160 capoversi 1–5, 161, 164 e 177 della legge sull’agricoltura1;
+visti gli articoli 158 capoverso 2, 160 capoversi 1–5, 161, 164 e 177 della legge del
+29 aprile 19981 sull’agricoltura;
 visto l’articolo 29 della legge del 7 ottobre 19832 sulla protezione dell’ambiente;
-visto l’articolo 9 capoverso 2 lettera c della legge del 24 gennaio 19913
-sulla protezione delle acque;
-in applicazione della legge federale del 6 ottobre 19954 sugli ostacoli tecnici
-al commercio,
+visto l’articolo 9 capoverso 2 lettera c della legge del 24 gennaio 19913 sulla
+protezione delle acque;
+in applicazione della legge federale del 6 ottobre 19954 sugli ostacoli tecnici al
+commercio,5
 ordina:
 
 Capitolo 1: Disposizioni generali
@@ -32,9 +33,9 @@ Art. 1
 
 Oggetto e campo di applicazione
 
-1 La presente ordinanza disciplina l’omologazione, la produzione e la messa in com-
+1 La presente ordinanza disciplina l’importazione, la messa in commercio e la pro-
 
-mercio degli alimenti per animali.
+duzione degli alimenti per animali da reddito e per gli animali da compagnia.6
 2 L’ordinanza non è applicabile:
 
 a.
@@ -46,21 +47,10 @@ b.
 
 agli alimenti per animali destinati esclusivamente all’esportazione verso i
 Paesi con i quali non vi è alcun riconoscimento reciproco delle prescrizioni
-sugli alimenti per animali o della valutazione della loro conformità.
+sugli alimenti per animali o della valutazione della loro conformità;
 
-3 È fatta salva la legislazione sulle epizoozie.
-
-Art. 2
-
-Messa in commercio
-
-1 Gli alimenti per animali possono essere messi in commercio soltanto se sono omo-
-
-logati.
-2 Gli alimenti per animali possono essere messi in commercio soltanto se sono sani,
-
-genuini e di qualità commerciale e sono caratterizzati conformemente alle prescrizioni.
-
+c.7 all’importazione, per uso privato, di alimenti destinati a animali da compagnia;
+d.8 all’importazione di alimenti per animali che non sono destinati all’elaborazione o alla trasformazione bensì alla riesportazione verso i Paesi con i quali
 RU 1999 1780
 1
 RS 910.1
@@ -70,6 +60,16 @@ RS 814.01
 RS 814.20
 4
 RS 946.51
+5
+Nuovo testo giusta il n. I dell’O del 16 ott. 2002, in vigore dal 1° gen. 2003
+(RU 2002 4065).
+6
+Nuovo testo giusta il n. I dell’O del 16 ott. 2002, in vigore dal 1° gen. 2003
+(RU 2002 4065).
+7
+Introdotta dal n. I dell’O del 16 ott. 2002, in vigore dal 1° gen. 2003 (RU 2002 4065).
+8
+Introdotta dal n. I dell’O del 16 ott. 2002, in vigore dal 1° gen. 2003 (RU 2002 4065).
 
 1
 
@@ -77,142 +77,153 @@ RS 946.51
 
 Agricoltura
 
-Art. 3
-1 Un alimento per animali può essere omologato per la produzione o la messa in
+non vi è alcun riconoscimento reciproco delle prescrizioni sugli alimenti per
+animali o della valutazione della loro conformità.
+3 È fatta salva la legislazione sulle epizoozie.
 
-commercio soltanto se:
-a.
-
-si presta sufficientemente all’uso previsto, e
-
-b.
-
-non produce importanti effetti secondari nocivi e non presenta rischi per
-l’uomo, gli animali o l’ambiente se è utilizzato conformemente alle prescrizioni.
-
-2 Gli alimenti per animali devono essere tali da:
-
-a.
-
-mantenere e migliorare il rendimento degli animali da reddito;
-
-b.
-
-non influire negativamente sulla qualità dei prodotti ricavati dagli animali da
-reddito;
-
-c.
-
-non mettere in pericolo la salute degli animali da reddito;
-
-d.
-
-non dare adito a confusione o errore.
-
-Art. 4
+Art. 29
 
 Definizioni
 
-1 Ai sensi della presente ordinanza, gli alimenti per animali sono materie e prodotti
+1 Gli alimenti per animali sono sostanze e prodotti utilizzati per l’alimentazione
 
-utilizzati per l’alimentazione degli animali da reddito o destinati alla fabbricazione
-di tali prodotti, indipendentemente dalla loro origine o dal loro modo di trasformazione; per tali s’intendono:
+degli animali da reddito agricoli o degli animali da compagnia o destinati alla
+fabbricazione di tali prodotti, indipendentemente dalla loro provenienza o dal loro
+modo di trasformazione; per tali s’intendono:
+
+9
 
 2
 
 a.
 
-materie prime: i diversi prodotti vegetali o animali allo stato naturale, freschi o conservati, i derivati della loro trasformazione industriale nonché le
-sostanze organiche o inorganiche, comprendenti o no additivi, destinati ad
-essere messi in commercio come alimenti semplici, per la preparazione di
-alimenti composti oppure come supporto delle premiscele;
+materie prime di alimenti per animali (materie prime): i diversi prodotti di
+origine vegetale o animale allo stato naturale, freschi o conservati, i derivati
+della loro trasformazione industriale nonché le sostanze organiche o inorganiche, comprendenti o no additivi, destinati ad essere messi in commercio
+come alimenti semplici, per la preparazione di alimenti composti oppure
+come supporto delle premiscele;
 
 b.
 
-alimenti semplici per animali: i diversi prodotti di origine vegetale o animale, allo stato naturale, freschi o conservati, i derivati della loro trasformazione industriale, nonché le sostanze organiche o inorganiche, comprendenti
-o no additivi, destinati come tali all’alimentazione degli animali;
+alimenti semplici per animali: i diversi prodotti di origine vegetale o
+animale allo stato naturale, freschi o conservati, i derivati della loro trasformazione industriale nonché le sostanze organiche o inorganiche, comprendenti o no additivi, destinati come tali all’alimentazione degli animali;
 
 c.
 
 alimenti composti per animali: le miscele composte di prodotti di origine
-vegetale o animale allo stato naturale, freschi o conservati, o di derivati della
-loro trasformazione industriale, o di sostanze organiche o inorganiche, comprendenti o no additivi, destinati all’alimentazione degli animali sotto forma
-di alimenti completi o di alimenti complementari;
+vegetale o animale allo stato naturale, freschi o conservati, i derivati della
+loro trasformazione industriale nonché le sostanze organiche o inorganiche,
+comprendenti o no additivi, destinati all’alimentazione degli animali sotto
+forma di alimenti completi o di alimenti complementari;
 
 d.
 
 additivi: le sostanze o i prodotti contenenti siffatte sostanze, che non sono
-premiscele di cui nella lettera e che, incorporati negli alimenti per gli animali, possono influire sulle caratteristiche di questi alimenti o sulla produzione animale;
+premiscele di cui nella lettera e che, incorporati negli alimenti per animali,
+possono influire sulle caratteristiche di questi alimenti o sulla produzione
+animale;
 
 e.
 
-premiscele: le miscele di additivi o le miscele di uno o più additivi con sostanze che costituiscono un supporto, destinate alla fabbricazione di alimenti
-per animali;
-
-Ordinanza sugli alimenti per animali
-
-916.307
+premiscele: le miscele di additivi o le miscele di uno o più additivi con
+sostanze che costituiscono un supporto, destinate alla fabbricazione di
+alimenti per animali;
 
 f.
 
 coadiuvanti per l’insilamento: le sostanze e gli organismi che facilitano la
-conservazione degli insilati;
+conservazione degli insilati; sono equiparati ai coadiuvanti per l’insilamento
+le sostanze per la conservazione del fieno umido;
 
 g.
 
-alimenti completi: le miscele di alimenti per animali che, data la loro composizione, bastano per assicurare una razione giornaliera;
+alimenti completi: le miscele di alimenti per animali che, data la loro
+composizione, bastano per assicurare una razione giornaliera;
 
 h.
 
 alimenti complementari: le miscele di alimenti per animali con un tenore
 elevato di determinate sostanze e che, data la loro composizione, bastano per
-la razione giornaliera soltanto se combinati con altri alimenti;
+la razione giornaliera soltanto se combinate con altri alimenti;
+
+Nuovo testo giusta il n. I dell’O del 16 ott. 2002, in vigore dal 1° gen. 2003
+(RU 2002 4065).
+
+Ordinanza sugli alimenti per animali
+
+916.307
 
 i.
 
 alimenti minerali: gli alimenti complementari per animali composti principalmente di minerali e che contengono almeno il 40 per cento di cenere
-grezza, riferito a un alimento con l’88 % di sostanza secca;
+grezza, riferito a un alimento con l’88 per cento di sostanza secca;
 
 j.
 
-alimenti per animali sostitutivi o succedanei del latte: le miscele, secche o
+alimenti per animali, sostitutivi o succedanei del latte: le miscele, secche o
 sciolte in una determinata quantità di liquido, destinate all’alimentazione di
 giovani animali, come completamento o succedaneo del latte materno post
 colostrale o all’ingrasso dei vitelli;
 
 k.
 
-alimenti melassati per animali: gli alimenti complementari prodotti mediante melassa e che contengono almeno il 14 per cento, calcolato in saccarosio, di zucchero complessivo;
+alimenti melassati per animali: gli alimenti complementari prodotti
+mediante melassa e che contengono almeno il 14 per cento, calcolato in
+saccarosio, di zucchero totale;
 
 l.
 
 alimenti per animali, per scopi nutrizionali speciali (alimenti dietetici): gli
 alimenti composti per animali che per la loro particolare composizione o le
 loro modalità di preparazione si distinguono chiaramente sia dai comuni
-alimenti, sia dagli alimenti medicinali, secondo le disposizioni dell’Ufficio
-intercantonale di controllo dei medicamenti (UICM) e sono destinati a soddisfare particolari bisogni di fisiologia della nutrizione.
+alimenti, sia dagli alimenti medicinali, secondo le disposizioni dell’Istituto
+svizzero per gli agenti terapeutici (Istituto) e sono destinati a soddisfare
+particolari bisogni nutrizionali.
 
 2 Ai sensi della presente ordinanza si intende per:
 
 a.
 
-produzione: la fabbricazione, la trasformazione e il reimballaggio;
+animali da reddito: gli animali di specie detenute o foraggiate direttamente o
+indirettamente al fine di produrre derrate alimentari;
 
 b.
 
-messa in commercio: qualsiasi cessione o trasferimento fatto a titolo oneroso
-o gratuito, nonché l’importazione; l’importazione di alimenti per animali destinati alla riesportazione non è considerata come messa in commercio;
+animali da compagnia: gli animali di specie detenute o foraggiate dall’uomo
+che non vengono consumate né direttamente né indirettamente quali derrate
+alimentari;
 
 c.
 
-razione giornaliera: il quantitativo totale di alimenti, calcolato con un tenore di sostanza secca dell’88 per cento, di cui un animale di una determinata specie, classe di età e produzione necessita in media per coprire il suo
-fabbisogno nutritivo globale;
+produzione: la fabbricazione, la trasformazione, il confezionamento e l’imballaggio;
 
 d.
 
-scopi nutrizionali speciali: scopi intesi a soddisfare bisogni nutrizionali specifici di determinate categorie di animali da reddito, il cui processo digestivo, di assorbimento o il cui metabolismo rischiano di essere perturbati
-temporaneamente o sono perturbati temporaneamente o in modo irreversibile
-e alle quali può pertanto essere di giovamento l’assunzione di alimenti adeguati al loro stato.
+messa in commercio: qualsiasi trasferimento o cessione a titolo oneroso o
+gratuito;
+
+e.
+
+razione giornaliera: il quantitativo totale di alimenti, calcolato con un tenore di sostanza secca dell’88 per cento, di cui un animale di una determinata
+specie, classe di età e produzione necessita in media per coprire il suo fabbisogno nutritivo globale;
+
+f.
+
+scopi nutrizionali speciali: scopi intesi a soddisfare bisogni nutrizionali
+specifici di determinate categorie di animali da reddito o da compagnia il cui
+processo digestivo o di assorbimento o il cui metabolismo rischiano di essere perturbati temporaneamente o sono perturbati temporaneamente o in
+modo irreversibile e alle quali può pertanto essere di giovamento l’assunzione di alimenti adeguati al loro stato;
+
+g.
+
+componenti: le sostanze contenute in un alimento per animali e che influiscono in modo considerevole sul suo valore nutritivo; non sono considerati
+componenti gli additivi e le sostanze indesiderabili;
+
+h.
+
+sostanze indesiderabili: le sostanze – ad eccezione degli agenti responsabili
+di epizoozie – presenti negli o sugli alimenti per animali e che possono
+influire negativamente sulla salute e sul rendimento degli animali o, in
 
 3
 
@@ -220,16 +231,84 @@ e alle quali può pertanto essere di giovamento l’assunzione di alimenti adegu
 
 Agricoltura
 
-Capitolo 2: Omologazione di alimenti per animali
-Sezione 1: Materie prime e alimenti semplici
+quanto residui, sulla qualità dei prodotti ottenuti dagli animali da reddito
+agricoli, soprattutto riguardo alla loro innocuità per la salute dell’uomo;
+i.
+
+partita: la quantità di alimenti per animali che costituisce un’unità che si
+presuppone possieda caratteristiche uniformi comuni.
+
+Capitolo 2:10 Omologazione di alimenti per animali
+Sezione 1: Materie prime e alimenti semplici11
+Art. 3
+
+Importazione e messa in commercio
+
+1 Gli alimenti per animali possono essere importati o messi in commercio soltanto se
+
+sono omologati.
+2 Al momento dell’importazione o della messa in commercio, gli alimenti per
+animali omologati devono essere sani, genuini e di qualità commerciale nonché
+caratterizzati conformemente alle prescrizioni.
+
+Art. 4
+
+Condizioni generali d’omologazione
+
+1 Un alimento per animali può essere omologato se:
+
+a.
+
+si presta sufficientemente all’uso previsto; e
+
+b.
+
+non produce effetti secondari inammissibili e non presenta rischi per l’uomo,
+gli animali o l’ambiente se è utilizzato conformemente alle prescrizioni.
+
+2 Gli alimenti per animali devono essere tali da:
+
+a.
+
+non mettere in pericolo la salute degli animali;
+
+b.
+
+non dare adito a confusione o errore.
+
+3 Inoltre, gli alimenti per animali da reddito agricoli devono essere tali da:
+
+10
+11
+
+4
+
+a.
+
+mantenere o migliorare il rendimento degli animali da reddito agricoli;
+
+b.
+
+non influire negativamente sulla qualità dei prodotti ottenuti dagli animali da
+reddito agricoli.
+
+Originario avanti l’art. 5.
+Introdotta dal n. I dell’O del 16 ott. 2002, in vigore dal 1° gen. 2003
+(RU 2002 4065).
+
+Ordinanza sugli alimenti per animali
+
+916.307
+
+Sezione 1a:12 Materie prime e alimenti semplici per animali
 Art. 5
 
 Lista degli alimenti per animali
 
-1 Le materie prime e gli alimenti semplici sono omologati per la messa in commercio
+1 Le materie prime e gli alimenti semplici sono omologati13 se figurano sulla lista
 
-se figurano sulla lista delle materie prime e degli alimenti semplici omologati per
-animali (lista degli alimenti per animali) e presentano le proprietà richieste.
+delle materie prime e degli alimenti semplici omologati per animali (lista degli
+alimenti per animali) e presentano le proprietà richieste.
 2 La lista stabilisce le proprietà richieste per ogni materia prima e alimento semplice,
 in particolare:
 
@@ -252,58 +331,63 @@ per animali. Di massima, accetta su domanda nuovi alimenti per animali.
 esigenze di cui all’articolo 3.
 5 Se risulta ulteriormente che, nonostante un’utilizzazione conforme alle prescrizioni, l’alimento ha importanti effetti secondari nocivi o presenta rischi per l’uomo,
 gli animali o l’ambiente, l’Ufficio federale può fissare temporaneamente esigenze
-supplementari per un alimento per animali che figura sulla lista o annullare l’omologazione per la messa in commercio.
-6 L’Ufficio federale può omologare materie prime e alimenti semplici che non figurano sulla lista degli alimenti per animali se sono messi in commercio in quantità
-limitata o in un raggio limitato.
+supplementari per un alimento per animali che figura sulla lista o annullare
+l’omologazione14.
+6 L’Ufficio
 
+federale può omologare materie prime e alimenti semplici che non
+figurano sulla lista degli alimenti per animali se sono messi in commercio in quantità
+limitata o in un raggio limitato.
 Art. 6
 
 Lista delle materie prime e degli alimenti semplici
 modificati geneticamente
 
 1 Le materie prime e gli alimenti semplici modificati geneticamente sono omologati
-per la messa in commercio se figurano sulla lista delle materie prime e degli alimenti
-semplici omologati, modificati geneticamente (lista degli alimenti OMG per animali)
-e se soddisfano le condizioni richieste. Queste condizioni si applicano anche agli
-alimenti che figurano già sulla lista in virtù dell’articolo 5.
+
+se figurano sulla lista delle materie prime e degli alimenti semplici omologati, modificati geneticamente (lista degli alimenti OMG per animali) e se soddisfano le
+condizioni richieste. Queste condizioni si applicano anche agli alimenti che figurano
+già sulla lista in virtù dell’articolo 5.
 2 Le materie prime e gli alimenti semplici modificati geneticamente sono ammessi
+
 sulla lista degli alimenti OMG per animali se:
 
-a.
+12
+13
+14
 
-soddisfano le esigenze di cui all’articolo 3;
+Originario sez. 2.
+Nuova espr. giusta il n. I dell’O del 16 ott. 2002, in vigore dal 1° gen. 2003
+(RU 2002 4065). Di tale modificazione è tenuto conto in tutto il presente testo.
+Nuova espr. giusta il n. I dell’O del 16 ott. 2002, in vigore dal 1° gen. 2003
+(RU 2002 4065). Di tale modificazione è tenuto conto in tutto il presente testo.
 
-b.5 soddisfano le esigenze poste dall’ordinanza del 25 agosto 19996 sull’emissione deliberata nell’ambiente, nel caso in cui le materie prime e gli alimenti
 5
-6
-
-4
-
-Nuovo testo giusta l’all. 5 n. 6 dell’O del 25 ago. 1999 sull’emissione deliberata
-nell’ambiente, in vigore dal 1° nov. 1999 (RS 814.911).
-RS 814.911
-
-Ordinanza sugli alimenti per animali
 
 916.307
 
+a.
+
+Agricoltura
+
+soddisfano le esigenze di cui all’articolo 3;
+
+b.15 soddisfano le esigenze poste dall’ordinanza del 25 agosto 199916 sull’emissione deliberata nell’ambiente, nel caso in cui le materie prime e gli alimenti
 semplici siano composti di o contengano organismi geneticamente modificati.
 3 L’Ufficio federale pubblica la lista degli alimenti OMG per animali. Accetta, su
 domanda, di includervi nuovi alimenti.
-4 Il Dipartimento stabilisce le esigenze per i documenti della domanda. Tali docu-
-
-menti devono inoltre comprendere le indicazioni dell’allegato dell’ordinanza del 19
-novembre 19967 concernente la procedura di autorizzazione per le derrate alimentari
-OMG, gli additivi OMG e le sostanze ausiliarie di lavorazione OMG nonché i dati
+4 Il Dipartimento stabilisce le esigenze per i documenti della domanda. Tali documenti devono inoltre comprendere le indicazioni dell’allegato dell’ordinanza del 19
+novembre 199617 concernente la procedura di autorizzazione per le derrate alimentari OMG, gli additivi OMG e le sostanze ausiliarie di lavorazione OMG nonché i dati
 giusta l’articolo 14 dell’ordinanza del 25 agosto 1999 sull’emissione deliberata
 nell’ambiente, quando le materie prime e gli alimenti semplici sono composti di o
-contengono organismi geneticamente modificati.8
+contengono organismi geneticamente modificati.18
 5 L’Ufficio federale può omologare con una procedura semplificata le materie prime
 e gli alimenti semplici già autorizzati all’estero, costituiti di organismi geneticamente modificati, incapaci di riprodursi, o che ne contengono.
 6 L’Ufficio federale può esigere dati supplementari dopo l’omologazione e in qual-
 
 siasi momento limitare o revocare l’omologazione se l’alimento ha importanti effetti
-secondari nocivi o se sono presunti o provati rischi per l’uomo, gli animali o l’ambiente.
+secondari nocivi o se sono presunti o provati rischi per l’uomo, gli animali o
+l’ambiente.
 
 Sezione 2: Additivi, coadiuvanti per l’insilamento e alimenti dietetici
 Art. 7
@@ -312,39 +396,50 @@ Lista degli additivi e degli alimenti dietetici omologati
 
 1 Gli additivi, eccettuati gli additivi secondo l’articolo 8 capoverso 1 e gli alimenti
 
-dietetici, sono omologati per la messa in commercio se figurano sulla lista degli additivi e degli alimenti dietetici omologati (lista degli additivi e degli alimenti dietetici) e se presentano le proprietà richieste.
-2 Il Dipartimento emana la lista degli additivi e degli alimenti dietetici. La lista sta-
+dietetici, sono omologati se figurano sulla lista degli additivi e degli alimenti dietetici omologati (lista degli additivi e degli alimenti dietetici) e se presentano le
+proprietà richieste.
+2 Il Dipartimento emana la lista degli additivi e degli alimenti dietetici. La lista stabilisce le proprietà richieste per ogni additivo e alimento dietetico e le prescrizioni
+d’utilizzazione. Di regola il Dipartimento iscrive i nuovi additivi e alimenti dietetici
+su richiesta.19
+3 Se risulta ulteriormente che un additivo o un alimento dietetico, nonostante un’utilizzazione conforme alle prescrizioni, ha importanti effetti secondari nocivi o
 
-bilisce le proprietà richieste per ogni additivo e alimento dietetico e le prescrizioni
-d’utilizzazione.
-3 Se risulta ulteriormente che un additivo o un alimento dietetico, nonostante un’utilizzazione conforme alle prescrizioni, ha importanti effetti secondari nocivi o presenta rischi per l’uomo, gli animali o l’ambiente, l’Ufficio federale può fissare temporaneamente le esigenze supplementari per un additivo o per un alimento dietetico
-omologato o ritirare l’omologazione per la messa in commercio.
-4 L’Ufficio federale può omologare provvisoriamente, per sei mesi al massimo, ad-
+15
+16
+17
+18
+19
 
-ditivi e alimenti dietetici se soddisfano le esigenze di cui agli articoli 3 e 12.
+6
 
-7
-8
-
+Nuovo testo giusta l’all. 5 n. 6 dell’O del 25 ago. 1999 sull’emissione deliberata
+nell’ambiente, in vigore dal 1° nov. 1999 (RS 814.911).
+RS 814.911
 RS 817.021.35
 Nuovo testo giusta l’all. 5 n. 6 dell’O del 25 ago. 1999 sull’emissione deliberata
 nell’ambiente, in vigore dal 1° nov. 1999 (RS 814.911).
+Nuovo testo giusta il n. I dell’O del 16 ott. 2002, in vigore dal 1° gen. 2003
+(RU 2002 4065).
 
-5
+Ordinanza sugli alimenti per animali
 
 916.307
 
-Art. 8
+presenta rischi per l’uomo, gli animali o l’ambiente, l’Ufficio federale può fissare
+temporaneamente le esigenze supplementari per un additivo o per un alimento
+dietetico omologato o ritirare l’omologazione.
+4 L’Ufficio
 
-Agricoltura
+federale può omologare provvisoriamente, per sei mesi al massimo,
+additivi e alimenti dietetici se soddisfano le esigenze di cui agli articoli 3 e 12.
+Art. 8
 
 Autorizzazione
 
 1 I coadiuvanti per l’insilamento e gli additivi dei gruppi di additivi destinati alla
 
 profilassi della coccidiosi e l’istomoniasi, i microorganismi e le loro preparazioni,
-nonché gli enzimi e le loro preparazioni sono omologati per la messa in commercio
-soltanto se sono autorizzati dall’Ufficio federale e soddisfano le esigenze richieste.
+nonché gli enzimi e le loro preparazioni sono omologati soltanto se sono autorizzati
+dall’Ufficio federale e soddisfano le esigenze richieste.
 2 L’autorizzazione è personale e inalienabile.
 3 L’Ufficio federale può limitare nel tempo la validità dell’autorizzazione, corredarla
 di oneri e condizioni e prescrivere caratterizzazioni particolari.
@@ -355,7 +450,7 @@ dal richiedente si deve prevedere che l’esame della domanda durerà a lungo,
 l’Ufficio federale può rilasciare un’autorizzazione provvisoria per una durata di cinque anni al massimo, a condizione che il prodotto risulti almeno adeguato e non presenti rischi per l’uomo, gli animali e l’ambiente.
 5 Nelle fasi commerciali successive, gli additivi e i coadiuvanti per l’insilamento che
 
-sono stati messi in commercio con un’autorizzazione non ne necessitano un’altra.
+sono stati importati o messi in commercio20 con un’autorizzazione non ne necessitano un’altra.
 6 Anche dopo il rilascio dell’autorizzazione, le nuove conoscenze concernenti il
 prodotto devono essere comunicate regolarmente e spontaneamente all’Ufficio federale.
 7 L’autorizzazione è valida unicamente finché il prodotto presenta le proprietà che
@@ -367,11 +462,27 @@ Art. 9
 
 Seconda autorizzazione
 
-1 Chiunque intende mettere in commercio un additivo o un coadiuvante per l’insila-
+1 Chiunque intende importare o mettere in commercio21 un additivo o un coadiu-
 
-mento già autorizzato, senza essere egli stesso titolare dell’autorizzazione, deve depositare una domanda conformemente all’articolo 17.
+vante per l’insilamento già autorizzato, senza essere egli stesso titolare
+dell’autorizzazione, deve depositare una domanda conformemente all’articolo 17.
 2 L’Ufficio federale può rinunciare alle indicazioni e ai mezzi di prova da parte del
-secondo richiedente e basarsi su quelli del primo titolare, nella misura in cui il secondo provi:
+secondo richiedente e basarsi su quelli del primo titolare, nella misura in cui il
+secondo provi:
+
+20
+21
+
+Nuova espr. giusta il n. I dell’O del 16 ott. 2002, in vigore dal 1° gen. 2003
+(RU 2002 4065). Di tale modificazione è tenuto conto in tutto il presente testo.
+Nuova espr. giusta il n. I dell’O del 16 ott. 2002, in vigore dal 1° gen. 2003
+(RU 2002 4065).
+
+7
+
+916.307
+
+Agricoltura
 
 a.
 
@@ -388,22 +499,16 @@ Pubblicazione
 
 Gli additivi e i coadiuvanti per l’insilamento autorizzati sono pubblicati dall’Ufficio
 federale.
-
-6
-
-Ordinanza sugli alimenti per animali
-
 Art. 11
-
-916.307
 
 Omologazione di additivi, di coadiuvanti per l’insilamento
 e di alimenti dietetici già omologati all’estero
 
-1 Se un alimento per animali è già omologato in un Paese le cui esigenze in materia
-sono riconosciute come equivalenti, i risultati degli esami effettuati sono presi in
-considerazione nella misura in cui, oltre ai documenti che accompagnano la domanda secondo l’articolo 17, siano presentati anche il certificato di omologazione di
-questo Paese e una copia dei documenti di omologazione.
+1 Se un additivo, un coadiuvante per l’insilamento o un alimento dietetico è già
+
+omologato in un Paese le cui esigenze in materia sono riconosciute come equivalenti, i risultati degli esami effettuati sono presi in considerazione nella misura in cui,
+oltre ai documenti che accompagnano la domanda secondo l’articolo 17, siano
+presentati anche il certificato di omologazione di questo Paese e una copia dei documenti di omologazione.22
 2 L’Ufficio pubblica una lista dei Paesi le cui esigenze in materia di omologazione
 sono riconosciute come equivalenti.
 
@@ -442,52 +547,53 @@ f.
 
 aumento del numero dei microorganismi utili.
 
-3 I coadiuvanti per l’insilamento non devono presentare modifiche e segnatamente
-
-non contenere agenti estranei che esercitino un’influenza negativa sulla qualità delle
-derrate di origine animale.
-4 I coadiuvanti per l’insilamento non devono sapere di muffa, essere rancidi, am-
-
-muffiti o infestati da parassiti, né contenere microorganismi nocivi alla salute, né
-essere modificati in modo da nuocere alla salute degli animali.
+3 e 4 ... 23
 5 Il Dipartimento disciplina le altre condizioni per l’omologazione di additivi e di
 
 alimenti dietetici
+
+22
+23
+
+8
+
+Nuovo testo giusta il n. I dell’O del 16 ott. 2002, in vigore dal 1° gen. 2003
+(RU 2002 4065).
+Abrogati dal n. I dell’O del 16 ott. 2002 (RU 2002 4065).
+
+Ordinanza sugli alimenti per animali
+
 Art. 13
+
+916.307
 
 Messa in commercio
 
 1 Gli additivi, i coadiuvanti per l’insilamento e gli alimenti dietetici possono essere
 
-reclamizzati o messi in commercio soltanto se sono omologati definitivamente o
-provvisoriamente.
+reclamizzati o importati o messi in commercio soltanto se sono omologati definitivamente o provvisoriamente.
 2 Gli additivi, i coadiuvanti per l’insilamento e gli alimenti dietetici possono essere
-messi in commercio soltanto per l’uso previsto e unicamente se presentano le proprietà menzionate nell’omologazione.
+importati o messi in commercio soltanto per l’uso previsto e unicamente se presentano le proprietà menzionate nell’omologazione.24
+3 Chiunque importa o mette in commercio25 additivi e alimenti dietetici omologati
 
-7
-
-916.307
-
-Agricoltura
-
-3 Chiunque mette in commercio additivi e alimenti dietetici omologati secondo
-l’articolo 7 deve notificarlo alla Stazione federale di ricerche per la produzione animale, a Posieux (Stazione federale di ricerche). Il Dipartimento disciplina le modalità della procedura di notifica.
+secondo l’articolo 7 deve notificarlo alla Stazione federale di ricerche per la produzione animale, a Posieux (Stazione federale di ricerche). Il Dipartimento disciplina
+le modalità della procedura di notifica.
 4 Il Dipartimento può limitare la consegna e l’utilizzazione di determinati additivi e
 
 di determinate premiscele.
 
 Sezione 3: Alimenti composti e premiscele
 Art. 14
-1 Gli alimenti composti e le premiscele sono omologati per la messa in commercio se
-sono composti esclusivamente di sostanze contenute nella lista degli alimenti per
-animali secondo l’articolo 5 o nella lista degli alimenti OMG per animali secondo
-l’articolo 6 o nella lista degli additivi e degli alimenti dietetici secondo l’articolo 7
-oppure se sono autorizzati secondo l’articolo 8.
+1 Gli alimenti composti e le premiscele sono omologati per l’importazione o la messa in commercio26 se sono composti esclusivamente di sostanze contenute nella lista
+degli alimenti per animali secondo l’articolo 5 o nella lista degli alimenti OMG per
+animali secondo l’articolo 6 o nella lista degli additivi e degli alimenti dietetici secondo l’articolo 7 oppure se sono autorizzati secondo l’articolo 8.
 2 Il Dipartimento disciplina le esigenze relative ai tenori degli alimenti composti e
+
 delle premiscele.
-3 Chiunque mette in commercio alimenti composti e premiscele deve notificarlo alla
-Stazione federale di ricerche. Il Dipartimento disciplina le modalità della procedura
-di notifica.
+3 Chiunque importa o mette in commercio premiscele deve notificarlo alla Stazione
+
+federale di ricerche. Il Dipartimento disciplina le modalità della procedura di
+notifica.27
 
 Sezione 4: Procedura d’omologazione
 Art. 15
@@ -497,6 +603,27 @@ Aventi diritto
 1 Le autorizzazioni sono rilasciate alle persone e alle ditte con domicilio o domicilio
 
 d’affari in Svizzera.
+
+24
+25
+26
+27
+
+Nuovo testo giusta il n. I dell’O del 16 ott. 2002, in vigore dal 1° gen. 2003
+(RU 2002 4065).
+Nuova espr. giusta il n. I dell’O del 16 ott. 2002, in vigore dal 1° gen. 2003
+(RU 2002 4065). Di tale modificazione è tenuto conto in tutto il presente testo.
+Nuova espr. giusta il n. I dell’O del 16 ott. 2002, in vigore dal 1° gen. 2003
+(RU 2002 4065).
+Nuovo testo giusta il n. I dell’O del 16 ott. 2002, in vigore dal 1° gen. 2003
+(RU 2002 4065).
+
+9
+
+916.307
+
+Agricoltura
+
 2 Le persone e le ditte il cui domicilio o domicilio d’affari si trova all’estero possono
 beneficiare di un’autorizzazione se questa possibilità è prevista da un accordo internazionale.
 
@@ -513,20 +640,13 @@ Procedura d’omologazione
 1 I documenti completi che accompagnano la domanda devono essere presentati alla
 
 Stazione federale di ricerche.
-
-8
-
-Ordinanza sugli alimenti per animali
-
-916.307
-
 2 La Stazione federale di ricerche sottopone la domanda di omologazione per parere
-
-ad altri servizi federali e all’Istituto svizzero per gli agenti terapeutici se il loro
-campo di attività è interessato.9
+ad altri servizi federali e alla Commissione speciale dell’Istituto se il loro campo di
+attività è interessato.28
 3 Gli alimenti per animali composti di o che contengono organismi geneticamente
-modificati possono essere omologati soltanto se, oltre alle esigenze poste dalla presente ordinanza, sono soddisfatte le esigenze dell’ordinanza del 25 agosto 199910
-sull’emissione deliberata nell’ambiente.11
+
+modificati possono essere omologati soltanto se, oltre alle esigenze poste dalla presente ordinanza, sono soddisfatte le esigenze dell’ordinanza del 25 agosto 199929
+sull’emissione deliberata nell’ambiente.30
 4 Il Dipartimento può disciplinare altri dettagli della procedura di omologazione, in
 
 particolare le esigenze relative ai documenti che accompagnano la domanda.
@@ -557,49 +677,46 @@ all’uso previsto;
 
 e.
 
-prova che l’alimento per animali, se è utilizzato conformemente alle prescrizioni, non produce importanti effetti secondari nocivi e non rischia di mettere in pericolo l’uomo, l’animale o l’ambiente.
+prova che l’alimento per animali, se è utilizzato conformemente alle prescrizioni, non produce importanti effetti secondari nocivi e non rischia di
+mettere in pericolo l’uomo, l’animale o l’ambiente.
 
 2 I documenti delle domande relative agli alimenti per animali composti di o che
+contengono organismi geneticamente modificati, devono soddisfare, oltre alle
 
-contengono organismi geneticamente modificati, devono soddisfare, oltre alle esigenze poste dalla presente ordinanza, quelle previste dall’articolo 14 dell’ordinanza
-del 25 agosto 199912 sull’emissione deliberata nell’ambiente.13
-3 Il richiedente è tenuto a menzionare nella sua domanda o ad allegare alla stessa i
-mezzi di prova come pubblicazioni scientifiche, verbali di esperimenti, perizie, comunicazioni ufficiali; queste indicazioni non sono richieste per le domande relative
-agli alimenti dietetici.
-4 Se la domanda non soddisfa le esigenze, la Stazione federale di ricerche impartisce
+28
+29
+30
 
-al richiedente un termine per completarla. Se le indicazioni richieste non sono fornite entro questo termine, la domanda non è esaminata.
-
-9
 10
-11
-12
-13
 
-Nuovo testo giusta il n. II 14 dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002 (RU 2001
-3294).
-RS 814.911
-Nuovo testo giusta l’all. 5 n. 6 dell’O del 25 ago. 1999 sull’emissione deliberata
-nell’ambiente, in vigore dal 1° nov. 1999 (RS 814.911).
+Nuovo testo giusta il n. I dell’O del 16 ott. 2002, in vigore dal 1° gen. 2003
+(RU 2002 4065).
 RS 814.911
 Nuovo testo giusta l’all. 5 n. 6 dell’O del 25 ago. 1999 sull’emissione deliberata
 nell’ambiente, in vigore dal 1° nov. 1999 (RS 814.911).
 
-9
+Ordinanza sugli alimenti per animali
 
 916.307
 
-Art. 19
+esigenze poste dalla presente ordinanza, quelle previste dall’articolo 14 dell’ordinanza del 25 agosto 199931 sull’emissione deliberata nell’ambiente.32
+3 Il richiedente è tenuto a menzionare nella sua domanda o ad allegare alla stessa i
+mezzi di prova come pubblicazioni scientifiche, verbali di esperimenti, perizie,
+comunicazioni ufficiali; queste indicazioni non sono richieste per le domande relative agli alimenti dietetici.
+4 Se la domanda non soddisfa le esigenze, la Stazione federale di ricerche impartisce
 
-Agricoltura
+al richiedente un termine per completarla. Se le indicazioni richieste non sono
+fornite entro questo termine, la domanda non è esaminata.
+Art. 19
 
 Esame della domanda
 
 1 La Stazione federale di ricerche non è tenuta a completare d’ufficio le indicazioni e
 
 i mezzi di prova del richiedente; essa si limita di massima al controllo dei documenti. A questo scopo può effettuare e far effettuare esperimenti o altre investigazioni.
-2 Rinuncia a questi esperimenti e a queste investigazioni e decide in merito alla domanda in base ai documenti disponibili se il richiedente:
+2 Rinuncia a questi esperimenti e a queste investigazioni e decide in merito alla do-
 
+manda in base ai documenti disponibili se il richiedente:
 a.
 
 non collabora agli esperimenti e alle investigazioni rifiutando per esempio di
@@ -615,78 +732,192 @@ di ricerche o di un terzo.
 
 mente noti concernenti l’alimento per animali.
 
-Capitolo 3: Produzione di alimenti per animali
+Capitolo 3:33
+Notifica, omologazione e registrazione di chi intende produrre
+e mettere in commercio alimenti per animali
 Art. 20
 
-Aziende di fabbricazione tenute all’omologazione
+Controllo autonomo
 
-1 Necessita di un’omologazione chiunque vuol fabbricare uno dei seguenti alimenti
+Chiunque produce, importa o mette in commercio alimenti per animali deve adottare, nel quadro della propria attività, provvedimenti adeguati affinché gli alimenti per
+animali adempiano le esigenze poste dalla legge e raggiungano una qualità ineccepibile, non pregiudicata da condizioni igieniche o imballaggi inadeguati. Il controllo
+ufficiale non esonera dall’obbligo del controllo autonomo.
+31
+32
+33
 
-per animali:
-a.
+RS 814.911
+Nuovo testo giusta l’all. 5 n. 6 dell’O del 25 ago. 1999 sull’emissione deliberata
+nell’ambiente, in vigore dal 1° nov. 1999 (RS 814.911).
+Nuovo testo giusta il n. I dell’O del 16 ott. 2002, in vigore dal 1° gen. 2003
+(RU 2002 4065).
 
-additivi per la profilassi della coccidiosi e dell’istomoniasi, carotenoidi e
-xantofille, vitamine, provitamine e sostanze con effetti analoghi, oligoelementi, microorganismi, enzimi, antiossidanti, altri additivi con un tenore
-massimo o con altre limitazioni, prodotti proteici derivanti da microorganismi, aminoacidi e loro sali, nonché prodotti analoghi;
-
-b.
-
-premiscele con additivi secondo la lettera a o con prodotti proteici derivanti
-da microorganismi o aminoacidi e loro sali, nonché prodotti analoghi;
-
-c.
-
-alimenti composti per animali comprendenti premiscele secondo la lettera b,
-nonché carotenoidi e xantofille, microorganismi, enzimi, antiossidanti, altri
-additivi con un tenore massimo o con altre limitazioni, prodotti proteici, derivanti da microorganismi, aminoacidi e loro sali, nonché prodotti analoghi.
-
-2 Necessita altresì di un’omologazione chiunque prepara miscele a cottimo, nonché
-
-gli esercenti di impianti mobili di miscelazione.
-3 Chiunque vuole mettere in commercio in Svizzera additivi e premiscele non pro-
-
-dotti in Svizzera deve presentare una conferma del produttore, secondo la quale, nel
-Paese di produzione, vengono poste alle aziende esigenze equivalenti a quelle elencate nel presente capitolo.
-4 Il Dipartimento disciplina la procedura di omologazione.
-
-10
-
-Ordinanza sugli alimenti per animali
-
-Art. 21
+11
 
 916.307
 
-Esigenze poste al produttore
+Art. 20a
 
-1 L’omologazione è rilasciata a chiunque dispone di personale competente, nonché
+Agricoltura
 
-di costruzioni e impianti che garantiscono una qualità soddisfacente a tutti i livelli
-della produzione.
-2 Il Dipartimento stabilisce le esigenze specifiche cui devono soddisfare le aziende
+Obbligo di notifica
 
-di produzione.
-3 I produttori secondo l’articolo 20 capoverso 1 devono tenere una contabilità. Il
-Dipartimento emana le disposizioni dettagliate di esecuzione.
+1 Chiunque vuole produrre alimenti per animali o metterli in commercio in Svizzera
+
+deve notificarlo alla Stazione federale di ricerche.
+2 È dispensato dall’obbligo di notifica chi fabbrica alimenti per il proprio effettivo di
+
+animali, a condizione che siano impiegati soltanto prodotti previsti per i consumatori
+finali, e chi mette in commercio alimenti semplici per animali nonché materie prime
+prodotti nella propria azienda agricola. Il Dipartimento stabilisce quali prodotti
+possono essere venduti ai consumatori finali.
+Art. 20b
+
+Obbligo di tenere un registro
+
+1 Il produttore assoggettato all’obbligo di notifica deve tenere un registro con le
+
+seguenti indicazioni:
+a.
+
+il nome e l’indirizzo dei fornitori di ogni singola componente utilizzata per
+la fabbricazione;
+
+b.
+
+la composizione e la data di produzione di ogni partita;
+
+c.
+
+il nome e l’indirizzo dell’acquirente di ogni partita.
+
+2 Chiunque importa o mette in commercio alimenti per animali da reddito ed è
+
+assoggettato all’obbligo di notifica deve tenere un registro dei nomi e degli indirizzi
+dei fornitori e di ogni acquirente di una partita.
+3 Le indicazioni di cui ai capoversi 1 e 2 vanno conservate per almeno due anni e
+
+presentate, su richiesta, alla Stazione federale di ricerche.
+Art. 21
+
+Omologazione e registrazione
+
+1 Necessita di un’omologazione chiunque vuole produrre uno dei seguenti alimenti
+
+per animali:
+
+12
+
+a.
+
+additivi:
+– coccidiostatici e istomonostatici
+– vitamine, provitamine e sostanze con effetti analoghi, chimicamente
+definite in modo inequivocabile
+– oligoelementi
+– enzimi
+– microorganismi
+– carotenoidi e xantofille
+– antiossidanti e altri additivi con un tenore massimo prestabilito o con
+altre restrizioni;
+
+b.
+
+determinati prodotti per l’alimentazione animale:
+– prodotti proteici derivanti da microorganismi
+– altri composti azotati non contenenti proteine
+– aminoacidi e loro sali
+– idrossiaminoacidi;
+
+Ordinanza sugli alimenti per animali
+
+916.307
+
+c.
+
+premiscele con i seguenti additivi:
+– coccidiostatici e istomonostatici
+– vitamine A e D
+– oligoelementi rame e selenio;
+
+d.
+
+alimenti composti per animali comprendenti premiscele contenenti i seguenti
+additivi:
+– coccidiostatici e istomonostatici;
+
+e.
+
+materie prime con un tenore di sostanze o prodotti indesiderabili superiore al
+tenore massimo, destinate alla detossificazione.
+
+2 Necessita di una registrazione chiunque vuole produrre (anche ad uso privato) uno
+
+dei seguenti alimenti per animali:
+a.
+
+additivi:
+tutti gli additivi con un tenore massimo prestabilito o altre restrizioni non
+menzionati al capoverso 1;
+
+b.
+
+premiscele con i seguenti additivi:
+– enzimi
+– microorganismi
+– tutte le vitamine, provitamine e sostanze con effetti analoghi, chimicamente definite in modo inequivocabile, escluse le vitamine A e D
+– tutti gli oligoelementi, esclusi rame e selenio
+– carotenoidi e xantofille
+– antiossidanti e altri additivi con un tenore massimo prestabilito;
+
+c.
+
+alimenti composti per animali comprendenti premiscele contenenti i seguenti
+additivi:
+– vitamine, provitamine e sostanze con effetti analoghi, chimicamente
+definite in modo inequivocabile
+– oligoelementi
+– enzimi
+– microorganismi
+– carotenoidi e xantofille
+– antiossidanti e altri additivi con un tenore massimo prestabilito.
+
+3 Il Dipartimento disciplina le esigenze poste ai produttori in materia di omologazio-
+
+ne e registrazione.
+4 Al momento dell’omologazione o della registrazione ai produttori viene rilasciato
+rispettivamente un numero d’omologazione o di registrazione.
+
+Art. 21a
+
+Importazione
+
+Chiunque vuole mettere in commercio in Svizzera alimenti per animali giusta
+l’articolo 21, non fabbricati in Svizzera, deve dimostrare che nel Paese di produzione vengono poste ai produttori esigenze equivalenti a quelle vigenti in Svizzera.
+
+13
+
+916.307
+
+Agricoltura
 
 Capitolo 4: Designazioni, caratterizzazione
 Art. 22
 
 Prescrizioni generali in materia di caratterizzazione
 
-1 Nella caratterizzazione e sull’imballaggio di alimenti per animali non devono es-
+1 Nella
 
-sere date indicazioni inesatte o incomplete o sottaciute particolarità del prodotto che
-possano ingannare l’acquirente circa la natura, il genere della composizione o l’utilizzabilità di un alimento per animali.
+caratterizzazione e sull’imballaggio di alimenti per animali non devono
+essere date indicazioni inesatte o incomplete o sottaciute particolarità del prodotto
+che possano ingannare l’acquirente circa la natura, il genere della composizione o
+l’utilizzabilità di un alimento per animali.
 2 Su tutti gli imballaggi o le relative etichette, sul bollettino di consegna in caso di
-
 forniture sciolte o sulla fattura in caso di materie prime e di alimenti semplici per
 animali devono figurare almeno le seguenti indicazioni:
-a.
 
-la categoria dell’alimento per animali secondo l’articolo 4 capoverso 1;
-quest’indicazione non è necessaria in caso di additivi e di materie prime;
-
+a.34 la designazione dell’alimento per animali giusta l’articolo 2 capoverso 1;
+questa indicazione non è necessaria in caso di additivi e di materie prime;
 b.
 
 il nome e l’indirizzo della ditta responsabile della messa in commercio;
@@ -700,36 +931,33 @@ d.
 le prescrizioni sull’utilizzabilità dell’alimento per animali e le condizioni di
 utilizzazione, salvo per gli alimenti semplici per animali e le materie prime.
 
-3 Le indicazioni devono essere ben leggibili, indelebili e redatte almeno in una lin-
+3 Le indicazioni devono essere ben leggibili, indelebili e redatte almeno in una
 
-gua ufficiale.
+lingua ufficiale.
 4 Il Dipartimento disciplina le indicazioni specifiche complementari per le singole
-
 categorie di alimenti per animali.
+
 Art. 23
 
 Dichiarazione relativa agli alimenti per animali
 geneticamente modificati
 
 1 Le materie prime e alimenti semplici per animali, gli additivi e i coadiuvanti per
-
 l’insilamento e gli alimenti dietetici modificati geneticamente devono essere caratterizzati come tali se contengono più del 3% di organismi modificati geneticamente o
 se sono fabbricati con più del 3% di organismi geneticamente modificati.
 2 Gli alimenti composti modificati geneticamente devono essere caratterizzati come
 
-tali se contengono più del 2% di organismi modificati geneticamente o se sono fabbricati con più del 2% di organismi modificati geneticamente.
-
-11
-
-916.307
-
-Agricoltura
-
+tali se contengono più del 2% di organismi modificati geneticamente o se sono
+fabbricati con più del 2% di organismi modificati geneticamente.
 3 Se una materia prima di un alimento composto secondo il capoverso 1 sottostà alla
 
 dichiarazione, tale componente deve essere caratterizzata in modo corrispondente.
 4 Per la caratterizzazione degli alimenti per animali modificati geneticamente deve
 essere utilizzata una delle seguenti indicazioni:
+
+34
+
+14
 
 a.
 
@@ -743,6 +971,13 @@ c.
 
 «X (OMG)».
 
+Nuovo testo giusta il n. I dell’O del 16 ott. 2002, in vigore dal 1° gen. 2003
+(RU 2002 4065).
+
+Ordinanza sugli alimenti per animali
+
+916.307
+
 Capitolo 5: Esecuzione
 Art. 24
 
@@ -752,27 +987,35 @@ Competenze del Dipartimento
 
 valore misurato (tolleranze).
 2 Può emanare prescrizioni sul prelievo di campioni e le analisi.
-3 Può fissare i tenori massimi di sostanze indesiderabili negli alimenti per animali
+3 Può fissare i tenori massimi e le soglie d’intervento al disotto dei tenori massimi di
+sostanze indesiderabili negli alimenti per animali nonché stabilire in quali mezzi di
+trasporto e contenitori è vietato trasportare alimenti per animali.35
 
-Art. 25
+Art. 2536
 
 Competenze dell’Ufficio federale
 
-1 Salvo disposizioni contrarie, il Dipartimento esegue la presente ordinanza e le pre-
+1 Salvo disposizioni contrarie, l’Ufficio federale esegue la presente ordinanza e le
 
-scrizioni che ne derivano; in particolare autorizza gli alimenti per animali, controlla
-il rispetto dell’obbligo di notifica, la produzione e il commercio degli alimenti per
+prescrizioni che ne derivano; in particolare autorizza gli alimenti per animali e controlla gli alimenti per animali, le aziende produttrici e il commercio di alimenti per
 animali.
-2 L’Ufficio federale può prelevare o esigere campioni e analizzarli o farli analizzare.
+2 Esso può prelevare o esigere campioni e analizzarli o farli analizzare.
 3 Su domanda, l’indennità per i campioni è pagata al prezzo corrente. Non hanno
 
-diritto all’indennità le ditte o le persone che producono, fabbricano, importano, forniscono in un nuovo imballaggio o trasformano professionalmente l’alimento per
+diritto all’indennità le ditte o le persone che producono, fabbricano, importano,
+forniscono in un nuovo imballaggio, trasformano o confezionano l’alimento per
 animali controllato.
-4 L’Ufficio è autorizzato ad analizzare o a far analizzare ogni anno un campione per
+4 L’Ufficio federale è autorizzato ad analizzare o a far analizzare ogni anno un cam-
 
-prodotto o, nella misura in cui il comportamento di una ditta o di una persona lo
-giustifichi, più campioni a spese della ditta o della persona che produce, fabbrica,
-importa, fornisce in un nuovo imballaggio o trasforma gli alimenti per animali.
+pione per prodotto o, nella misura in cui il comportamento di una ditta o di una
+persona lo giustifichi, più campioni a spese della ditta o della persona che produce,
+fabbrica, importa, fornisce in un nuovo imballaggio, trasforma o confeziona gli
+alimenti per animali.
+5 L’Ufficio federale pubblica annualmente una lista di tutti i produttori omologati e
+registrati.
+6 L’Ufficio federale può, dopo aver sentito gli Uffici interessati, stabilire tenori massimi provvisori di sostanze indesiderabili presenti negli alimenti per animali. In
+seguito sottopone la richiesta di modifica dell’allegato 10 al Dipartimento.
+
 Art. 26
 
 Collaborazione tra autorità
@@ -780,20 +1023,30 @@ Collaborazione tra autorità
 1 L’Ufficio può associare gli organi delle dogane alla sua attività di controllo.
 2 L’Ufficio dirige o coordina la procedura di omologazione di alimenti per animali
 costituiti di o contenenti organismi modificati geneticamente con la partecipazione
-dell’UFAFP e dell’Ufficio federale della sanità pubblica (UFSP).
+dell’Ufficio federale dell'ambiente, delle foreste e del paesaggio (UFAFP) e
+dell’Ufficio federale della sanità pubblica (UFSP).
 
-12
+35
+36
 
-Ordinanza sugli alimenti per animali
+Nuovo testo giusta il n. I dell’O del 16 ott. 2002, in vigore dal 1° gen. 2003
+(RU 2002 4065).
+Nuovo testo giusta il n. I dell’O del 16 ott. 2002, in vigore dal 1° gen. 2003
+(RU 2002 4065).
 
-Art. 27
+15
 
 916.307
 
-Consultazione dell’Istituto svizzero per gli agenti terapeutici14
+Agricoltura
 
-Nel settore degli additivi secondo l’articolo 4 capoverso 1 lettera d, segnatamente
-dei coccidiostatici, degli istomonostatici e dei probiotici, occorre sentire, come organo consultivo, l’Istituto svizzero per gli agenti terapeutici:15
+Consultazione dell’Istituto svizzero per gli agenti terapeutici37
+
+Art. 27
+
+Nel settore degli additivi giusta l’articolo 2 capoverso 1 lettera d, segnatamente dei
+coccidiostatici, degli istomonostatici e dei probiotici, occorre sentire, come organo
+consultivo, l’Istituto:38
 a.
 
 sulle questioni di principio concernenti le condizioni del rilascio e della revoca dell’autorizzazione, nella misura in cui debba decidere l’Ufficio federale;
@@ -803,45 +1056,69 @@ b.
 sulle questioni concernenti la delimitazione tra siffatti additivi e i medicinali
 per animali.
 
-Art. 28
+Art. 2839
 
 Statistica della cifra d’affari
 
-Su domanda dell’Ufficio federale, le ditte e le persone che fabbricano o mettono in
-commercio alimenti per animali sono tenute a fornire informazioni sullo loro cifra
-d’affari.
+Su domanda dell’Ufficio federale, le ditte e le persone che fabbricano e/o mettono in
+commercio o importano alimenti per animali sono tenute a fornire informazioni sui
+quantitativi da loro messi in commercio.
 
 Capitolo 6: Disposizioni finali
 Art. 29
 
 Diritto previgente: abrogazione
 
-L’ordinanza sugli alimenti per animali del 26 gennaio 199416 è abrogata.
-Art. 30
-
-Disposizione transitoria
-
-Gli alimenti per animali possono essere messi in commercio secondo il diritto previgente fino al 31 dicembre 1999.
+L’ordinanza sugli alimenti per animali del 26 gennaio 199440 è abrogata.
+Art. 3041
 Art. 31
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 1999.
 
-14
-15
+37
+38
+39
+40
+41
+
 16
 
-Nuovo testo giusta il n. II 14 dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002 (RU 2001
-3294).
-Nuovo testo giusta il n. II 14 dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002 (RU 2001
-3294).
+Nuovo testo giusta il n. II 14 dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002
+(RU 2001 3294).
+Nuovo testo giusta il n. I dell’O del 16 ott. 2002, in vigore dal 1° gen. 2003
+(RU 2002 4065).
+Nuovo testo giusta il n. I dell’O del 16 ott. 2002, in vigore dal 1° gen. 2003
+(RU 2002 4065).
 [RU 1994 708, 1999 303 n. I 18]
+Abrogato dal n. I dell’O del 16 ott. 2002 (RU 2002 4065).
 
-13
+Ordinanza sugli alimenti per animali
 
 916.307
 
-14
+Disposizioni finali della modifica del 16 ottobre 200242
+1 Gli alimenti per animali possono essere fabbricati e messi in commercio secondo il
+diritto previgente fino al 31 dicembre 2003.
+2 Chiunque non è omologato giusta l’articolo 20 del diritto previgente, ma necessita
+
+dell’omologazione o della registrazione giusta il nuovo articolo 21, deve presentare
+la relativa documentazione entro il 30 giugno 2003 alla Stazione federale di
+ricerche.
+3 Gli alimenti per animali che sono stati fabbricati secondo il diritto previgente entro
+
+la scadenza del termine transitorio, possono essere importati o messi in commercio
+fino allo spirare della data di scadenza.
+
+42
+
+RU 2002 4065
+
+17
+
+916.307
+
+18
 
 Agricoltura
