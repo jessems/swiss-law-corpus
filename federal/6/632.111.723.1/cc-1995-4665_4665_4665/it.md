@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665"
 title: "Ordinanza del 26 ottobre 1995 sulle aliquote dei contributi all'esportazione dei prodotti agricoli di base"
 lang: "it"
-version: "2001-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665/20011001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4665_4665_4665-20011001-it-pdf-a.pdf"
+version: "2001-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665/20011101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4665_4665_4665-20011101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ dei prodotti agricoli di base
 
 632.111.723.1
 
-del 26 ottobre 1995 (Stato 4 settembre 2001)
+del 26 ottobre 1995 (Stato 6 novembre 2001)
 
 Il Dipartimento federale delle finanze,
 visto l’articolo 3 dell’ordinanza del 18 ottobre 19951
@@ -43,8 +43,8 @@ ex
 2010/2090
 3020
 
-013.20
-029.80b
+0 13.20
+0 29.80b
 263.– b
 
 ex
@@ -74,15 +74,15 @@ ex
 ex
 9010/9090
 
-021.–
-031.50
-031.50
+1043.60
+0700.60b
+0722.–
 
 0408.1110/1190
 1910/1990
 
 215.15
-082.95d
+0 82.95d
 
 ex
 
@@ -137,8 +137,8 @@ RU 1995 4665
 1
 RS 632.111.723
 2
-Nuovo testo giusta il n. I dell’O del DFF del 22 ago. 2001, in vigore dal 1° ott. 2001
-(RU 2001 2128).
+Nuovo testo giusta il n. I dell’O del DFF del 22 ago. 2001 (RU 2001 2128). Aggiornato
+giusta il n. I dell’O del DFF del 19 ott. 2001 (RU 2001 2557).
 
 1
 
@@ -190,10 +190,6 @@ delle dogane
 053.55
 027.01
 
-Aliquota per 100 kg
-peso effettivo
-Fr.
-
 1702.6010
 6021
 6028
@@ -226,20 +222,25 @@ RS 632.10 allegato
 Per la fabbricazione di gelati commestibili:
 ex 0401.2010/2090
 ex 0401.3020
+ex 0405.1091/1099
 L’interessato rinuncia al suo diritto di importare
 Per la fabbricazione di maionese, salse per insalata e prodotti simili ai
-sensi degli art. 114-117 dell’ordinanza sulle derrate alimentari
+sensi degli art. 114 -117 dell’ordinanza sulle derrate alimentari
 Per le merci della voce 1904.10 di tariffa
-Per le altre merci dei capitoli 15-22
+Per le altre merci dei capitoli 15 -22
+Allo stato di sciroppo
+
+Art. 2
+
+Aliquota per 100 kg
+peso effettivo
+Fr.
 
 Aliquota
 –.–
 –.–
+530.60
 1.05
-
-Allo stato di sciroppo
-
-Art. 2
 
 Contributi all’esportazione dei prodotti aventi un altro contenuto
 in grasso di latte
