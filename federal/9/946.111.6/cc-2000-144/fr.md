@@ -4,8 +4,8 @@ sr: "946.111.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/144"
 title: "Ordonnance du DFE du 15 février 2000 concernant le classement de pays importateurs dans les catégories de pays établies en relation avec la garantie contre les risques à l'exportation"
 lang: "fr"
-version: "2001-05-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/144/20010508/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-144-20010508-fr-pdf-a.pdf"
+version: "2001-07-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/144/20010720/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-144-20010720-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ avec la garantie contre les risques à l’exportation
 
 946.111.6
 
-du 15 février 2000 (Etat le 19 juin 2001)
+du 15 février 2000 (Etat le 28 août 2001)
 
 Le Département fédéral de l’économie,
 Vu l’art. 16, al. 5, de l’ordonnance du 15 juin 1998 sur la garantie contre les risques
@@ -53,7 +53,6 @@ Catégorie de pays:
 
 Afghanistan
 Albanie
-a
 Afrique du Sud
 Algérie
 Allemagne
@@ -81,7 +80,6 @@ Bolivie
 Bosnie-Herzégovine
 Botswana
 Brésil
-a
 Brunei
 Bulgarie
 Burkina Faso
@@ -181,8 +179,8 @@ CY
 2
 
 Mise à jour selon le ch. I des O du DFE du 5 juillet 2000 (RO 2000 1887), du 30 août
-2000 (RO 2000 2313), du 30 nov. 2000 (RO 2001 22), du 6 mars 2001 (RO 2001 963) et
-du 15 mai 2001 (RO 2001 1522).
+2000 (RO 2000 2313), du 30 nov. 2000 (RO 2001 22), du 6 mars 2001 (RO 2001 963),
+du 15 mai 2001 (RO 2001 1522) et du 3 août 2001 (RO 2001 1976)..
 
 946.111.6
 
@@ -314,7 +312,7 @@ ID
 6
 7
 7
-6
+7
 1
 1
 6
@@ -359,7 +357,6 @@ Kirghizistan
 Kiribati
 Koweït
 Laos
-a
 Lesotho
 Lettonie
 Liban
@@ -370,7 +367,6 @@ Luxembourg
 Macao
 Macédonie
 Madagascar
-a
 Malaisie
 Malawi
 Maldives
@@ -440,7 +436,7 @@ NG
 NO
 NZ
 
-5
+4
 7
 1
 1
@@ -453,11 +449,11 @@ NZ
 6
 7
 7
-3
+2
 7
 6
 4
-5
+6
 7
 7
 5
@@ -480,7 +476,7 @@ NZ
 7
 7
 6
-6
+7
 7
 7
 7
@@ -543,7 +539,6 @@ Tadjikistan
 Taiwan
 Tanzanie
 Tchad
-a
 Thaïlande
 Togo
 
@@ -593,7 +588,7 @@ TD
 TH
 TG
 
-4
+3
 7
 7
 7
@@ -607,7 +602,7 @@ TG
 1
 2
 1
-4
+3
 7
 7
 5
@@ -663,7 +658,6 @@ Vietnam
 Yémen
 Yougoslavie
 Zambie
-a
 Zimbabwe
 
 TT
@@ -691,14 +685,9 @@ ZW
 6
 4
 6
+6
 7
 7
 7
-7
-
-a
 
 6
-
-Ces pays ont été classés dans une catégorie différente par rapport au classement
-du 2 août 1999.
