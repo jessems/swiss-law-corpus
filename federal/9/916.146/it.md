@@ -4,8 +4,8 @@ sr: "916.146"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/1182_1182_1182"
 title: "Ordinanza del 28 maggio 1997 sul controllo del commercio dei vini"
 lang: "it"
-version: "2003-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1182_1182_1182/20030701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1182_1182_1182-20030701-it-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1182_1182_1182/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1182_1182_1182-20050101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,23 +14,18 @@ sul controllo del commercio dei vini
 
 916.146
 
-del 28 maggio 1997 (Stato 24 giugno 2003)
+del 28 maggio 1997 (Stato 7 dicembre 2004)
 
 Il Consiglio federale svizzero,
-visti gli articoli 68 capoverso 3, 69, 177 capoverso 1 e 180 capoverso 3 della legge
-sull’agricoltura1,2
+visti gli articoli 68 capoverso 3, 69, 177 capoverso 1 e 180 capoverso 3 della legge del
+29 aprile 19981 sull’agricoltura (legge sull’agricoltura),2
 ordina:
 
 Sezione 1: Notifica dell’inizio dell’attività
 Art. 1
-1 Chiunque
-
-intenda esercitare il commercio dei vini è tenuto a notificarlo alla
-Direzione (art. 6 lett. b) 30 giorni prima dell’inizio della sua attività. La notifica
-dev’essere corredata di una copia autenticata dell’iscrizione nel registro di commercio.
-
+1 Chiunque intenda esercitare il commercio dei vini è tenuto a notificarlo alla Direzione (art. 6 lett. b) 30 giorni prima dell’inizio della sua attività. La notifica dev’essere
+corredata di una copia autenticata dell’iscrizione nel registro di commercio.
 2 La Direzione conferma per scritto la notifica.
-
 3 Per commercio dei vini si intendono le operazioni e per vino i prodotti vitivinicoli
 
 giusta l’articolo 67 capoverso 2 della legge sull’agricoltura3.4
@@ -40,17 +35,20 @@ Art. 2
 
 Contabilità delle cantine5
 
-1 Chiunque eserciti il commercio dei vini è tenuto a registrare tutte le sue operazioni
+1 Chiunque eserciti il commercio dei vini è tenuto a registrare tutte le sue operazioni in
 
-in un modulo autorizzato dalla Direzione.
-2 La
+un modulo autorizzato dalla Direzione.
+2 La contabilità dev’essere tenuta correntemente e senza ritardi. Contiene le regi-
 
-contabilità dev’essere tenuta correntemente e senza ritardi. Contiene le
-registrazioni delle entrate e delle uscite unitamente ai nomi dei fornitori e degli
-acquirenti attivi nel settore del commercio. Le registrazioni vengono effettuate secondo la quantità, l’annata, la varietà e la designazione specifica.
+strazioni delle entrate e delle uscite unitamente ai nomi dei fornitori e degli acquirenti
+attivi nel settore del commercio. Le registrazioni vengono effettuate secondo la
+quantità, l’annata, la varietà e la designazione specifica.
 3 La contabilità e i relativi documenti giustificativi devono permettere di accertare in
 
 ogni momento:
+a.
+
+la denominazione di origine, la denominazione di provenienza e la designazione specifica;
 
 RU 1997 1182
 1
@@ -69,11 +67,7 @@ Nuovo testo giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2
 
 916.146
 
-Polizia delle derrate alimentari e degli oggetti d’uso e consumo
-
-a.
-
-la denominazione di origine, la denominazione di provenienza e la designazione specifica;
+Polizia delle derrate alimentari e degli oggetti d'uso e consumo
 
 b.
 
@@ -101,9 +95,8 @@ Art. 3
 Obbligo di informare e di collaborare
 
 1 Su richiesta, la contabilità delle cantine dev’essere presentata alla Direzione.
-2 Alla
+2 Alla Direzione devono essere fornite l’assistenza e le informazioni necessarie.
 
-Direzione devono essere fornite l’assistenza e le informazioni necessarie.
 Vanno messi a sua disposizione i giustificativi del controllo come libri contabili,
 corrispondenza, fatture, certificati di origine, bollette di cauzione, lettere di vettura,
 documenti doganali e bollette di consegna.
@@ -114,16 +107,16 @@ Inventario
 1 Chiunque eserciti il commercio dei vini deve allestire un inventario delle scorte di
 
 prodotti disponibili, ripartite quantitativamente secondo le varietà e le designazioni
-specifiche nonché con l’indicazione dell’annata, qualora il prodotto venisse messo
-in vendita con tale indicazione.
-2 L’inventario delle scorte deve essere allestito ogni anno al 31 dicembre e inviato
-alla Direzione, debitamente firmato, entro il 15 gennaio.6
+specifiche nonché con l’indicazione dell’annata, qualora il prodotto venisse messo in
+vendita con tale indicazione.
+2 L’inventario delle scorte deve essere allestito ogni anno al 31 dicembre e inviato alla
+Direzione, debitamente firmato, entro il 31 gennaio.6
 
 Art. 57
 
 Eccezioni
 
-Gli articoli 1 - 4 non sono applicabili:
+Gli articoli 1–4 non sono applicabili:
 a.
 
 6
@@ -132,11 +125,12 @@ a.
 2
 
 alle aziende che in Svizzera comprano e rivendono esclusivamente prodotti
-imbottigliati, in bottiglie con etichette e tappi non riutilizzabili, non effettuano né importazioni né esportazioni di vino e hanno un giro d’affari annuo di
-1000 hl al massimo. La loro attività commerciale vinicola può essere
-controllata in qualunque momento, conformemente all’articolo 3 capoverso 2;
-Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003
-(RU 2003 1761).
+imbottigliati, in bottiglie con etichette e tappi non riutilizzabili, non effettuano
+né importazioni né esportazioni di vino e hanno un giro d’affari annuo di
+1000 hl al massimo. La loro attività commerciale vinicola può essere controllata in qualunque momento, conformemente all’articolo 3 capoverso 2;
+
+Nuovo testo giusta il n. I dell’O del 10 nov. 2004, in vigore dal 1° gen. 2005
+(RU 2004 4911).
 Nuovo testo giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2002
 (RU 2002 1382).
 
@@ -147,10 +141,8 @@ b.
 916.146
 
 ai produttori che trasformano e vendono i loro propri prodotti e acquistano,
-nella stessa regione di produzione, un quantitativo di 20 hl al massimo,
-purché soggetti a un controllo cantonale equivalente. L’Ufficio federale
-dell’agricoltura decide su domanda in merito all’equivalenza dei controlli
-cantonali.
+nella stessa regione di produzione, un quantitativo di 20 hl al massimo, purché
+soggetti a un controllo cantonale equivalente. L’Ufficio federale dell’agricoltura decide su domanda in merito all’equivalenza dei controlli cantonali.
 
 Sezione 2a8: Deroga all’iscrizione al registro di commercio
 Art. 5a
@@ -165,8 +157,7 @@ Commissione e Direzione
 Gli organi incaricati del controllo della contabilità e delle cantine sono:
 a.
 
-la Commissione federale per il controllo del commercio dei vini
-(Commissione);
+la Commissione federale per il controllo del commercio dei vini (Commissione);
 
 b.
 
@@ -178,15 +169,15 @@ Composizione della Commissione
 
 1 La Commissione si compone di dieci membri al massimo e di nove supplenti al
 
-massimo.9 Vengono nominati dal Dipartimento federale dell’economia10 (Dipartimento) per un periodo di quattro anni. Il Dipartimento designa il presidente.
+massimo. 9 Vengono nominati dal Dipartimento federale dell’economia 10 (Dipartimento) per un periodo di quattro anni. Il Dipartimento designa il presidente.
 2 Le organizzazioni dei consumatori sono rappresentate nella Commissione con due
 
 membri.11 Gli altri membri e relativi supplenti fanno parte delle cerchie interessate
 dell’economia vinicola. Il presidente non deve necessariamente appartenere a queste
 cerchie.
 3 Un rappresentante dell’Ufficio federale dell’agricoltura, uno dell’Ufficio federale
-della sanità pubblica e uno delle autorità cantonali di controllo delle derrate alimentari partecipano di diritto, a titolo consultivo, alle sedute della Commissione. La
-Commissione può invitare ulteriori esperti.
+della sanità pubblica e uno delle autorità cantonali di controllo delle derrate alimentari
+partecipano di diritto, a titolo consultivo, alle sedute della Commissione. La Commissione può invitare ulteriori esperti.
 
 8
 9
@@ -204,10 +195,9 @@ Nuovo testo giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2
 3
 
 916.146
-
 Art. 8
 
-Polizia delle derrate alimentari e degli oggetti d’uso e consumo
+Polizia delle derrate alimentari e degli oggetti d'uso e consumo
 
 Compiti della Commissione
 
@@ -229,8 +219,7 @@ d.
 
 vigila sulla Direzione in relazione all’esecuzione della presente ordinanza;
 
-e.12 presenta richieste in relazione alla tutela delle denominazioni ai sensi
-dell’articolo 67 capoverso 1 della legge del 29 aprile 199813 sull’agricoltura.
+e.12 presenta richieste in relazione alla tutela delle denominazioni ai sensi dell’articolo 67 capoverso 1 della legge del 29 aprile 199813 sull’agricoltura.
 2 Il Dipartimento può assegnare alla Commissione ulteriori compiti.
 
 Art. 9
@@ -248,11 +237,8 @@ b.
 
 esegue il controllo della contabilità e delle cantine;
 
-c.14
-
-sporge denuncia al Cantone competente in caso di delitto giusta l’articolo
-172 capoverso 1 della legge sull’agricoltura15;
-
+c.14 sporge denuncia al Cantone competente in caso di delitto giusta l’articolo 172
+capoverso 1 della legge sull’agricoltura15;
 d.
 
 presenta, ogni anno, all’Ufficio federale dell’agricoltura una ricapitolazione
@@ -263,16 +249,12 @@ f.
 
 stende il rapporto di gestione all’attenzione della Commissione;
 
-g.17
-
-sollecita per scritto e senza indugio le aziende notificate presso la Direzione,
-che non hanno presentato le notifiche del giro d’affari e dell’inventario entro
-i termini prestabiliti o che non hanno pagato gli emolumenti ed impone loro
-una tassa di ammonimento, il cui importo varia da 20 a 200 franchi;
-
-h.18 controlla i documenti d’accompagnamento per l’esportazione richiesti
-dall’Unione europea e notifica senza indugio all’Ufficio federale
-dell’agricoltura le possibili infrazioni.
+g.17 sollecita per scritto e senza indugio le aziende notificate presso la Direzione,
+che non hanno presentato le notifiche del giro d’affari e dell’inventario entro i
+termini prestabiliti o che non hanno pagato gli emolumenti ed impone loro una
+tassa di ammonimento, il cui importo varia da 20 a 200 franchi;
+h.18 controlla i documenti d’accompagnamento per l’esportazione richiesti dall’Unione europea e notifica senza indugio all’Ufficio federale dell’agricoltura
+le possibili infrazioni.
 
 12
 13
@@ -310,16 +292,15 @@ Art. 10
 
 Collaborazione con le autorità
 
-1 Nell’ambito delle attività loro affidate, la Commissione e la Direzione trasmettono
+1 Nell’ambito delle attività loro affidate, la Commissione e la Direzione trasmettono ai
 
-ai servizi della Confederazione e dei Cantoni, su richiesta, tutte le informazioni
-necessarie.
+servizi della Confederazione e dei Cantoni, su richiesta, tutte le informazioni necessarie.
 2 Nell’ambito delle attività loro affidate, notificano alle autorità competenti tutte le
+
 constatazioni riguardanti infrazioni alla legislazione sull’agricoltura e sulle derrate
 alimentari.
 3 L’Amministrazione federale delle dogane comunica alla Direzione i dati inerenti
 allo sdoganamento necessari per l’esecuzione della presente ordinanza.
-
 4 Su richiesta i servizi della Confederazione e dei Cantoni forniscono alla Commis-
 
 sione e alla Direzione tutte le informazioni necessarie per la loro attività.21
@@ -354,7 +335,7 @@ Abrogato dal n. I dell’O dell’8 mar. 2002 (RU 2002 1382).
 
 916.146
 
-Polizia delle derrate alimentari e degli oggetti d’uso e consumo
+Polizia delle derrate alimentari e degli oggetti d'uso e consumo
 
 Sezione 5: Disposizioni finali
 Art. 14
@@ -374,8 +355,7 @@ Art. 15
 
 Modifica del diritto previgente
 
-L’ordinanza del 23 dicembre 197125 concernente la viticoltura e lo smercio dei
-prodotti viticoli è modificata come segue:
+L’ordinanza del 23 dicembre 197125 concernente la viticoltura e lo smercio dei prodotti viticoli è modificata come segue:
 Art. 18 cpv. 1 e 2
 ...
 Art. 39 cpv. 2
@@ -384,18 +364,15 @@ Art. 16
 
 Disposizione transitoria
 
-Le aziende, che al momento dell’entrata in vigore della presente ordinanza sono
-titolari di un permesso per l’esercizio del commercio dei vini rilasciato in virtù del
-vecchio diritto e sono soggette all’obbligo di notifica giusta la presente ordinanza,
-vengono considerate notificate ai sensi dell’articolo 1. Ciò vale anche per le aziende
-con un permesso provvisorio.
+Le aziende, che al momento dell’entrata in vigore della presente ordinanza sono titolari di un permesso per l’esercizio del commercio dei vini rilasciato in virtù del vecchio diritto e sono soggette all’obbligo di notifica giusta la presente ordinanza, vengono considerate notificate ai sensi dell’articolo 1. Ciò vale anche per le aziende con
+un permesso provvisorio.
 Art. 16a26
 
 Disposizione transitoria inerente alla modifica dell’8 marzo 2002
 
 I produttori sottoposti al controllo in seguito alla modifica della presente ordinanza
-dell’8 marzo 2002 devono annunciarsi entro il 31 dicembre 2002 presso il servizio
-di controllo giusta articolo 6 oppure, nei casi di cui all’articolo 5 lettera b, presso il
+dell’8 marzo 2002 devono annunciarsi entro il 31 dicembre 2002 presso il servizio di
+controllo giusta articolo 6 oppure, nei casi di cui all’articolo 5 lettera b, presso il
 servizio cantonale di controllo.
 Art. 17
 
@@ -412,6 +389,6 @@ La presente ordinanza entra in vigore il 1° luglio 1997.
 
 [RU 1959 429, 1982 323, 1984 340, 1991 370 all. n. 9]
 [RU 1961 621, 1982 1236 2362]
-[RU 1972 56 220, 1976 2042, 1980 355 n. I 2, 1981 362, 1987 2497, 1993 1462, 1995
-2002, 1996 3087. RU 1999 295 art. 5 lett. a].
+[RU 1972 56 220, 1976 2042, 1980 355 n. I 2, 1981 362, 1987 2497, 1993 1462, 1995 2002,
+1996 3087. RU 1999 295 art. 5 lett. a].
 Introdotto dal n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2002 (RU 2002 1382).

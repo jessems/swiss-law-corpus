@@ -4,8 +4,8 @@ sr: "916.146"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/1182_1182_1182"
 title: "Verordnung vom 28. Mai 1997 über die Kontrolle des Handels mit Wein"
 lang: "de"
-version: "2003-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1182_1182_1182/20030701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1182_1182_1182-20030701-de-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1182_1182_1182/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1182_1182_1182-20050101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,11 +14,11 @@ Verordnung
 
 916.146
 
-vom 28. Mai 1997 (Stand am 24. Juni 2003)
+vom 28. Mai 1997 (Stand am 7. Dezember 2004)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 68 Absatz 3, 69, 177 Absatz 1 und 180 Absatz 3 des
-Landwirtschaftsgesetzes vom 29. April 19981,2
+gestützt auf die Artikel 68 Absatz 3, 69, 177 Absatz 1 und 180 Absatz 3
+des Landwirtschaftsgesetzes vom 29. April 19981 (Landwirtschaftsgesetz),2
 verordnet:
 
 1. Abschnitt: Meldung der Tätigkeitsaufnahme
@@ -28,9 +28,9 @@ Art. 1
 der Geschäftsstelle (Art. 6 Bst. b) melden. Der Meldung ist eine beglaubigte Kopie
 des Handelsregistereintrags beizulegen.
 2 Die Geschäftsstelle bestätigt die Meldung schriftlich.
-3 Als Handel gelten die Tätigkeiten und als Wein gelten die Weinwirtschaftspro-
+3 Als Handel gelten die Tätigkeiten und als Wein gelten die Weinwirtschaftsproduk-
 
-dukte nach Artikel 67 Absatz 2 des Landwirtschaftsgesetzes.3
+te nach Artikel 67 Absatz 2 des Landwirtschaftsgesetzes.3
 
 2. Abschnitt: Buchführung und Inventar
 Art. 2
@@ -44,8 +44,8 @@ Geschäftsstelle zugelassenen Formular Buch führen.
 
 und Ausgänge samt Namen der Lieferanten und der im Handel tätigen Käufer enthalten, mengenmässig aufgeteilt nach Jahrgängen, Sorten und Sachbezeichnungen.
 3 Aus der Buchführung und den dazugehörigen Belegen müssen jederzeit ersichtlich
-sein:
 
+sein:
 a.
 
 die Ursprungs-, Herkunfts- und Sachbezeichnungen;
@@ -54,29 +54,28 @@ b.
 
 die Rebsorten und die Jahrgänge;
 
-c.
-
-die Lagerbestände;
-
 AS 1997 1182
+1
 SR 910.1
+2
 Fassung gemäss Ziff. I 9 der V vom 7. Dez. 1998 (AS 1999 303).
+3
 Fassung gemäss Ziff. I 9 der V vom 7. Dez. 1998 (AS 1999 303).
+4
 Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002
 (AS 2002 1382).
-
-1
-2
-3
-4
 
 1
 
 916.146
 
-d.
-
 Landwirtschaft
+
+c.
+
+die Lagerbestände;
+
+d.
 
 die Verwendungsart.
 
@@ -85,13 +84,14 @@ die Verwendungsart.
 Weinwirtschaftsprodukte behandelt, so sind alle Veränderungen des
 Volumens zu verbuchen, mengenmässig aufgeteilt nach Jahrgängen, Sorten und
 Sachbezeichnungen.
+
 5 Für inländische Produkte ist als Nachweis für die Bezeichnung und den Jahrgang
 
 das Attest der offiziellen Lesekontrolle zusammen mit den Dokumenten der Ertragsbegrenzung beizubringen.
 6 Für ausländische Produkte ist ein Ursprungs- oder Herkunftszeugnis beizubringen,
+
 das von der zuständigen Stelle des Produktionslandes ausgestellt oder anerkannt
 worden ist.
-
 Art. 3
 
 Auskunfts- und Mitwirkungspflicht
@@ -109,9 +109,11 @@ Inventar
 
 wirtschaftsprodukten, mengenmässig aufgeteilt nach Sorten und Sachbezeichnungen
 sowie nach Jahrgang, sofern das Produkt mit Jahrgangsbezeichnung verkauft wird.
-2 Das Inventar ist jährlich auf den 31. Dezember aufzunehmen und bei der Ge-
+2 Das
 
-schäftsstelle bis spätestens am 15. Januar des Folgejahres unterzeichnet einzureichen.5
+Inventar ist jährlich auf den 31. Dezember aufzunehmen und bei der
+Geschäfsstelle bis spätestens am 31. Januar des Folgejahres unterzeichnet einzureichen.5
+
 Art. 56
 
 Ausnahmen
@@ -133,17 +135,19 @@ kann jederzeit kontrolliert werden; es gilt Artikel 3 Absatz 2.
 b.
 
 Produzenten, die ihre eigenen Produkte verarbeiten und verkaufen und jährlich höchstens 20 hl aus dem gleichen Produktionsgebiet zukaufen, sofern
-sie einer gleichwertigen kantonalen Kontrolle unterstellt sind. Das Bundesamt für Landwirtschaft entscheidet auf Gesuch hin über die Gleichwertigkeit
-der kantonalen Kontrollen.
+sie einer gleichwertigen kantonalen Kontrolle unterstellt sind. Das Bundes-
 
-Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003
-1761).
-Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
-1382).
+Fassung gemäss Ziff. I der V vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 4911).
+Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002
+(AS 2002 1382).
 
 Kontrolle des Handels mit Wein
 
 916.146
+
+amt für Landwirtschaft entscheidet auf Gesuch hin über die Gleichwertigkeit
+der kantonalen Kontrollen.
 
 Abschnitt 2a:7
 Ausnahme von der obligatorischen Handelsregistereintragung
@@ -170,9 +174,11 @@ Art. 7
 
 Zusammensetzung der Kommission
 
-1 Die Kommission besteht aus höchstens zehn Mitgliedern und höchstens neun Er-
+1 Die
 
-satzleuten.8 Sie werden vom Eidgenössischen Volkswirtschaftsdepartement (Departement) jeweils für eine Amtsdauer von vier Jahren gewählt. Das Departement bezeichnet die Präsidentin oder den Präsidenten.
+Kommission besteht aus höchstens zehn Mitgliedern und höchstens neun
+Ersatzleuten.8 Sie werden vom Eidgenössischen Volkswirtschaftsdepartement
+(Departement) jeweils für eine Amtsdauer von vier Jahren gewählt. Das Departement bezeichnet die Präsidentin oder den Präsidenten.
 2 Die Konsumentenorganisationen sind in der Kommission mit zwei Mitgliedern
 
 vertreten.9 Die übrigen Mitglieder sowie deren Ersatzleute gehören den interessierten Kreisen der Weinwirtschaft an. Die Präsidentin oder der Präsident braucht nicht
@@ -181,15 +187,28 @@ diesen Kreisen anzugehören.
 
 für Landwirtschaft, des Bundesamtes für Gesundheit und der kantonalen Lebensmittelkontrollbehörden beratend an den Kommissionssitzungen teil. Die Kommission
 kann weitere Fachleute beiziehen.
-Art. 8
-
-Aufgaben der Kommission
-
-1 Die Kommission hat insbesondere die Aufgabe:
 
 7
 8
 9
+
+Eingefügt durch Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003
+(AS 2003 1761).
+Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002
+(AS 2002 1382).
+Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002
+(AS 2002 1382).
+
+3
+
+916.146
+Art. 8
+
+Landwirtschaft
+
+Aufgaben der Kommission
+
+1 Die Kommission hat insbesondere die Aufgabe:
 
 a.
 
@@ -199,19 +218,6 @@ b.
 
 die Geschäftsführerin oder den Geschäftsführer sowie die Inspektorinnen
 oder Inspektoren der Geschäftsstelle zu wählen;
-
-Eingefügt durch Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003
-1761).
-Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
-1382).
-Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
-1382).
-
-3
-
-916.146
-
-Landwirtschaft
 
 c.
 
@@ -264,29 +270,25 @@ h.14 die von der Europäischen Union verlangten Begleitdokumente für die Ausfuh
 für Landwirtschaft zu melden.
 2 Die Geschäftsstelle kann die im Interesse der Weinbranche liegende Aufgaben, wie
 
-insbesondere statistische Erhebungen gegen Bezahlung der Kosten, übernehmen.
-Ein Mandat bedarf der Genehmigung durch die Kommission.15
-
+insbesondere statistische Erhebungen gegen Bezahlung der Kosten, übernehmen. Ein
+Mandat bedarf der Genehmigung durch die Kommission.15
 10
 11
 12
 13
 14
-15
 
 4
 
-Eingefügt durch Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
-1382).
+Eingefügt durch Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002
+(AS 2002 1382).
 Fassung gemäss Ziff. I 9 der V vom 7. Dez. 1998 (AS 1999 303).
-Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
-1382).
-Eingefügt durch Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
-1382).
-Eingefügt durch Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
-1382).
-Eingefügt durch Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
-1382).
+Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002
+(AS 2002 1382).
+Eingefügt durch Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002
+(AS 2002 1382).
+Eingefügt durch Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002
+(AS 2002 1382).
 
 Kontrolle des Handels mit Wein
 
@@ -309,9 +311,12 @@ Verlangen weiter.
 2 Sie melden im Rahmen ihrer Tätigkeit alle Beobachtungen über Verstösse gegen
 
 das Landwirtschafts- oder das Lebensmittelrecht den zuständigen Behörden.
-3 Die Eidgenössische Zollverwaltung teilt der Geschäftsstelle die Angaben im Zu-
+3 Die
 
-sammenhang mit der Zollabfertigung mit, die zum Vollzug dieser Verordnung erforderlich sind.
+Eidgenössische Zollverwaltung teilt der Geschäftsstelle die Angaben im
+Zusammenhang mit der Zollabfertigung mit, die zum Vollzug dieser Verordnung
+erforderlich sind.
+
 4 Auf Begehren erteilen die Amtsstellen des Bundes und der Kantone der Kommis-
 
 sion und der Geschäftsstelle die für ihre Tätigkeit sachdienlichen Informationen.17
@@ -331,14 +336,17 @@ Aufsicht
 Die Kommission untersteht der Aufsicht des Departements. Sie unterbreitet diesem
 jährlich den Geschäftsbericht und die Jahresrechnung zur Genehmigung.
 
+15
 16
 17
 18
 
+Eingefügt durch Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002
+(AS 2002 1382).
 Eingefügt durch Ziff. I 9 der V vom 7. Dez. 1998 (AS 1999 303). Fassung gemäss Ziff. I
 der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002 1382).
-Eingefügt durch Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
-1382).
+Eingefügt durch Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002
+(AS 2002 1382).
 Aufgehoben durch Ziff. I der V vom 8. März 2002 (AS 2002 1382).
 
 5
@@ -398,7 +406,7 @@ Diese Verordnung tritt am 1. Juli 1997 in Kraft.
 
 [AS 1959 435, 1982 323, 1984 340, 1991 370 Anhang Ziff. 9]
 [AS 1961 621, 1982 1236]
-[AS 1972 54, 1976 2042, 1980 355 Ziff. I 2, 1981 362, 1987 2498, 1993 1462, 1995
-2002, 1996 3087. AS 1999 295 Art. 5 Bst. a]
-Eingefügt durch Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
-1382).
+[AS 1972 54, 1976 2042, 1980 355 Ziff. I 2, 1981 362, 1987 2498, 1993 1462,
+1995 2002, 1996 3087. AS 1999 295 Art. 5 Bst. a]
+Eingefügt durch Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002
+(AS 2002 1382).
