@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/1078_1078_1078"
 title: "Ordonnance du 4 mars 1996 sur les amendes d'ordre (OAO)"
 short: "OAO"
 lang: "fr"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1078_1078_1078/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1078_1078_1078-20020101-fr-pdf-a.pdf"
+version: "2002-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1078_1078_1078/20020801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1078_1078_1078-20020801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les amendes d’ordre
 741.031
 
 (OAO)
-du 4 mars 1996 (Etat le 22 mai 2001)
+du 4 mars 1996 (Etat le 23 juillet 2002)
 
 Le Conseil fédéral suisse,
 vu les art. 3, 3a et 12 de la loi du 24 juin 19701 sur les amendes d’ordre (LAO),
@@ -105,12 +105,12 @@ le 1er janv. 1998 (RO 1998 1796).
 ch. II 3]
 RO 2001 1372
 
-741.031
-
 Amendes d’ordre
 
+741.031
+
 Annexe 17
-(art. 1er)
+(art. 1)
 
 Liste des amendes
 Fr.
@@ -152,7 +152,8 @@ Ne pas être porteur
 1.b. des autres disques d’enregistrement qu’il faut emporter (art. 14,
 al. 6, OTR 1); à forfait
 2.
-de disques d’enregistrement de remplacement ou de jeux de disques hebdomadaires neufs (art. 14, al. 7, OTR 1 et
+de disques d’enregistrement de remplacement ou de jeux de
+disques hebdomadaires neufs (art. 14, al. 7, OTR 1 et
 art. 16, al. 1, OTR 213)
 3.
 du disque d’enregistrement de la veille (art. 16, al. 1, OTR 2)
@@ -187,9 +188,9 @@ OTR 2)
 
 Mise à jour selon le ch. II 1 de l’O du 22 oct. 1997 (RO 1997 2404), le ch. III de l’O
 du 1er avril 1998 (RO 1998 1440), l’art. 1er, ch. 2 de l’O du 22 juin 1998
-(RO 1998 1796), le ch. I de l’O du 15 nov. 2000 (RO 2000 2880), les ch. 312.2 et 312.3
-entrent en vigueur le 1er janv. 2002 et le ch. II de l’O du 11 avril 2001, en vigueur depuis
-le 1er janv. 2002 (RO 2001 1372).
+(RO 1998 1796), le ch. I de l’O du 15 nov. 2000 (RO 2000 2880), le ch. II de l’O du
+11 avril 2001 (RO 2001 1372) et le ch. I de l’O du 15 mai 2002, en vigueur depuis le
+1er août 2002 (RO 2002 1928).
 LF du 19 déc. 1958 sur la circulation routière (RS 741.01).
 O du 27 oct. 1976 réglant l’admission des personnes et des véhicules à la circulation
 routière (RS 741.51).
@@ -297,8 +298,10 @@ c. de plus de quatre heures, mais pas plus de dix heures
 4
 
 Stationner une deuxième fois (art. 48 OSR)
-sur le même tronçon de route en zone bleue, sans avoir, auparavant, engagé de nouveau son véhicule dans la circulation
-sur le même tronçon de route en zone rouge, sans avoir, auparavant, engagé de nouveau son véhicule dans la circulation
+sur le même tronçon de route en zone bleue, sans avoir,
+auparavant, engagé de nouveau son véhicule dans la circulation
+sur le même tronçon de route en zone rouge, sans avoir,
+auparavant, engagé de nouveau son véhicule dans la circulation
 
 O du 17 avril 1985 relative au transport des marchandises dangereuses par route
 (RS 741.621).
@@ -337,11 +340,17 @@ sur la même place de parc en zone bleue, sans avoir, auparavant,
 engagé de nouveau son véhicule dans la circulation
 sur la même place de parc en zone rouge, sans avoir, auparavant,
 engagé de nouveau son véhicule dans la circulation
-sur le même tronçon de route, sur une aire de stationnement contre paiement, sans avoir, auparavant, engagé de nouveau son véhicule dans la circulation
-sur le même tronçon de route, sur une aire de stationnement à durée limitée, sans avoir, auparavant, engagé de nouveau son véhicule dans la circulation
+sur le même tronçon de route, sur une aire de stationnement
+contre paiement, sans avoir, auparavant, engagé de nouveau son
+véhicule dans la circulation
+sur le même tronçon de route, sur une aire de stationnement à
+durée limitée, sans avoir, auparavant, engagé de nouveau son
+véhicule dans la circulation
 sur la même place de parc d’une aire de stationnement contre
-paiement, sans avoir, auparavant, engagé de nouveau son véhicule dans la circulation
-sur la même place de parc d’une aire de stationnement à durée limitée, sans avoir, auparavant, engagé de nouveau son véhicule
+paiement, sans avoir, auparavant, engagé de nouveau son
+véhicule dans la circulation
+sur la même place de parc d’une aire de stationnement à durée
+limitée, sans avoir, auparavant, engagé de nouveau son véhicule
 dans la circulation
 Ne pas placer ou placer de manière peu visible
 le disque de stationnement sur le véhicule
@@ -435,10 +444,6 @@ Fr.
 2.
 215. 1.
 2.
-216.
-217. 1.
-
-6
 
 Stationner à côté d’une ligne de sécurité lorsqu’il ne reste pas un
 passage de 3 m de largeur au moins (art. 18, al. 2, let. c et
@@ -498,9 +503,32 @@ Stationner dans le prolongement d’un passage pour piétons
 60 minutes
 S’arrêter dans le prolongement d’un passage pour piétons
 (art. 18, al. 2, let. e, OCR)
-S’arrêter sur un passage à niveau (art. 18, al. 2, let. f, OCR)
 
 120
+
+80
+
+80
+
+80
+
+80
+
+80
+
+80
+
+80
+
+80
+
+216.
+
+S’arrêter sur un passage à niveau (art. 18, al. 2, let. f, OCR)
+
+80
+
+217. 1.
 
 Stationner à moins de 10 m avant un panneau indiquant un arrêt
 des transports publics (art. 18, al. 3 et art. 19, al. 2, let. a, OCR)
@@ -508,22 +536,7 @@ jusqu’à 60 minutes
 
 120
 
-80
-
-80
-
-80
-
-80
-
-80
-
-80
-
-80
-
-80
-80
+6
 
 Amendes d’ordre
 
@@ -684,8 +697,8 @@ n’est pour un arrêt de nécessité (art. 36, al. 3, OCR)
 
 Stationner sur la bande d’arrêt d’urgence d’une semi-autoroute
 (art. 36, al. 3, OCR) jusqu’à 60 minutes
-S’arrêter sur la bande d’arrêt d’urgence d’une semi-autoroute, si
-ce n’est pour un arrêt de nécessité (art. 36, al. 3, OCR)
+S’arrêter sur la bande d’arrêt d’urgence d’une semi-autoroute,
+si ce n’est pour un arrêt de nécessité (art. 36, al. 3, OCR)
 
 120
 
@@ -785,8 +798,8 @@ ligne interdisant l’arrêt (art. 77, al. 2, OSR)
 
 Stationner sur le trottoir avant un passage pour piétons, lorsqu’il
 n’y a pas de ligne interdisant l’arrêt, à moins de 5 m avant le
-passage (art. 18, al. 2, let. e et 19, al. 2, let. a, OCR) jusqu’à 60
-minutes
+passage (art. 18, al. 2, let. e et 19, al. 2, let. a, OCR) jusqu’à
+60 minutes
 S’arrêter sur le trottoir avant un passage pour piétons, lorsqu’il
 n’y a pas de ligne interdisant l’arrêt, à moins de 5 m avant le
 passage (art. 18, al. 2, let. e, OCR)
@@ -822,13 +835,6 @@ jusqu’à 60 minutes
 Stationner sur une ligne interdisant l’arrêt (art. 79, al. 6, OSR et
 art. 19, al. 2, let. a, OCR) jusqu’à 60 minutes
 S’arrêter sur une ligne interdisant l’arrêt (art. 79, al. 6, OSR)
-Stationner sur une route principale hors des localités
-(art. 19, al. 2, let. b, OCR)
-a. jusqu’à deux heures
-b. pendant plus de deux heures, mais pas plus de
-quatre heures
-c. pendant plus de quatre heures, mais pas plus de
-dix heures
 
 120
 
@@ -848,6 +854,14 @@ dix heures
 
 2.
 242.
+
+Stationner sur une route principale hors des localités
+(art. 19, al. 2, let. b, OCR)
+a. jusqu’à deux heures
+b. pendant plus de deux heures, mais pas plus de
+quatre heures
+c. pendant plus de quatre heures, mais pas plus de
+dix heures
 
 80
 
@@ -1267,11 +1281,6 @@ Fr.
 23.
 24
 
-305.
-306. 1.
-2.
-3.
-
 «Obliquer à droite» (2.37, 2.39, 2.40; art. 27, al. 1, LCR et
 art. 24, al. 2 et 3, OSR)
 «Obliquer à gauche» (2.38, 2.39, 2.41; art. 27, al. 1, LCR et
@@ -1295,33 +1304,46 @@ OSR)
 art. 27, al. 1. et art. 43, al. 2, LCR)
 «Circulation interdite aux remorques, semi-remorques et remorques à un essieu exceptées» (2.09.1; art. 27, al. 1, LCR et art. 19,
 al. 1, let. fbis , OSR)
+
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+
+305.
+
 Circuler sur un site propre réservé aux trams (art. 27, al. 1 et
 art. 43, al. 1, LCR)
+
+60
+
+306. 1.
+
 Enfreindre l’ordre de présélection en n’observant pas la flèche de
 direction marquée sur la chaussée (art. 27, al. 1, LCR et art. 74,
 al. 2, OSR)
 Enfreindre l’ordre de présélection en n’observant pas la flèche de
 la signalisation lumineuse (art. 27, al. 1, LCR et art. 68, al. 1,
 OSR)
-Ne pas poursuivre sa route dans la direction indiquée par la flèche( y compris en franchissant le cas échéant une ligne de sécurité
-délimitant deux voies de circulation destinées aux véhicules empruntant la même direction [6.01]; art. 27, al. 1, LCR, art. 73, al.
-6, let. a, et art. 74, al. 1 et 2, OSR)
+Ne pas poursuivre sa route dans la direction indiquée par la
+flèche( y compris en franchissant le cas échéant une ligne de
+sécurité délimitant deux voies de circulation destinées aux
+véhicules empruntant la même direction [6.01]; art. 27, al. 1,
+LCR, art. 73, al. 6, let. a, et art. 74, al. 1 et 2, OSR)
 
 100
-100
-100
-100
-100
-100
-100
-100
-100
-100
-100
-100
 
-60
-100
+2.
+3.
+
 100
 100
 
@@ -1381,7 +1403,8 @@ course (art. 3, al. 1, OCR)
 
 Conducteurs de voitures automobiles ne portant pas la ceinture de
 sécurité (art. 3a OCR)
-Transporter un enfant jusqu’à douze ans non attaché par un système de retenue (art. 3a, al. 3 et 4, OCR)
+Transporter un enfant jusqu’à douze ans non attaché par un
+système de retenue (art. 3a, al. 3 et 4, OCR)
 ...
 
 60
@@ -1446,7 +1469,8 @@ Utilisation abusive des feux clignotants sur le véhicule à l’arrêt
 (art. 23, al. 3, let. a, OCR)
 Utilisation abusive des feux clignotants sur le véhicule en marche
 (art. 23, al. 3, let. b, OCR)
-Ne pas placer de signal de panne à l’arrière d’un véhicule remorqué (art. 23, al. 6, OCR)
+Ne pas placer de signal de panne à l’arrière d’un véhicule
+remorqué (art. 23, al. 6, OCR)
 
 60
 40
@@ -1598,7 +1622,8 @@ lequel il n’est pas permis de rouler à plus de 80 km/h
 
 140
 
-Gêner la circulation des piétons en empruntant une bande longitudinale pour piétons (art. 41, al. 3, OCR)
+Gêner la circulation des piétons en empruntant une bande
+longitudinale pour piétons (art. 41, al. 3, OCR)
 
 60
 
@@ -1619,7 +1644,8 @@ Circuler avec des plaques de contrôle pas bien lisibles
 
 331.
 
-Transporter un nombre de personnes plus élevé que celui des places autorisées (art. 60, al. 2, OCR)
+Transporter un nombre de personnes plus élevé que celui des
+places autorisées (art. 60, al. 2, OCR)
 
 60
 
@@ -1666,7 +1692,8 @@ des engins de travail et objets similaires
 
 335.
 
-S’arrêter sur un passage pour piétons lors d’un arrêt de la circulation (art. 12, al. 3, OCR)
+S’arrêter sur un passage pour piétons lors d’un arrêt de la
+circulation (art. 12, al. 3, OCR)
 
 60
 
@@ -1815,9 +1842,11 @@ Mise en circulation d’une remorque avec un pneu défectueux
 
 100
 
-Ne pas apposer le disque indiquant la vitesse maximale en circulant avec un véhicule équipé de pneus à clous
+Ne pas apposer le disque indiquant la vitesse maximale en
+circulant avec un véhicule équipé de pneus à clous
 (art. 62, al. 2, OETV)
-Ne pas apposer conformément aux prescriptions le disque indiquant la vitesse maximale, en utilisant un véhicule équipé de
+Ne pas apposer conformément aux prescriptions le disque
+indiquant la vitesse maximale, en utilisant un véhicule équipé de
 pneus à clous (art. 62, al. 2, OETV)
 Ne pas enlever le disque indiquant la vitesse maximale, lorsque
 l’on n’utilise pas de pneus à clous (art. 62, al. 3, OETV)
@@ -1825,8 +1854,8 @@ l’on n’utilise pas de pneus à clous (art. 62, al. 3, OETV)
 20
 
 Ne pas apposer la(les) plaque(s) de contrôle prescrite(s), à moins
-qu’il s’agisse de plaques professionnelles (art. 10, al. 1, LCR, art.
-96, 124, al. 1, 136, al. 4, 162, al. 1, 167 et 185 OETV)
+qu’il s’agisse de plaques professionnelles (art. 10, al. 1, LCR,
+art. 96, 124, al. 1, 136, al. 4, 162, al. 1, 167 et 185 OETV)
 Ne pas apposer les plaques de contrôle conformément aux
 prescriptions (art. 45, al. 2, 96, 124, al. 1, 136, al. 4, 162, al. 1,
 167 et 185 OETV)
@@ -1871,7 +1900,8 @@ Cyclomotoriste ne portant pas le casque (art. 3b, al. 3, OCR)
 
 602.
 
-S’arrêter sur un passage pour piétons lorsque la circulation est arrêtée (art. 12, al. 3, OCR)
+S’arrêter sur un passage pour piétons lorsque la circulation est
+arrêtée (art. 12, al. 3, OCR)
 
 20
 
@@ -2137,7 +2167,8 @@ Omettre de faire un signe de la main avant de dépasser
 
 618.
 
-Empiéter sur une ligne de sécurité ou la franchir, dans une localité (art. 34, al. 2, LCR et art. 73, al. 6, let. a, OSR)
+Empiéter sur une ligne de sécurité ou la franchir, dans une
+localité (art. 34, al. 2, LCR et art. 73, al. 6, let. a, OSR)
 
 40
 
@@ -2222,9 +2253,10 @@ Fr.
 
 Utiliser un cyclomoteur dépourvu du permis de circulation requis
 (art. 90, al. 2, OAC)
-Utiliser un cyclomoteur dépourvu d’une plaque de contrôle valable ou d’un signe distinctif valable (art. 90, al. 2, et 94, al. 6,
-OAC; art. 175, al. 5, OETV et instructions du DFJP du 14 mars
-1977)
+Utiliser un cyclomoteur dépourvu d’une plaque de contrôle
+valable ou d’un signe distinctif valable (art. 90, al. 2, et 94, al. 6,
+OAC; art. 175, al. 5, OETV et instructions du DFJP du
+14 mars 1977)
 Permettre à un tiers – notamment à un enfant – de faire usage
 d’un cycle dépourvu d’un signe distinctif valable (art. 18, al. 1,
 et 99, ch. 4, LCR)
@@ -2236,7 +2268,8 @@ Permettre à un tiers de faire usage d’un cyclomoteur dépourvu du
 permis de circulation requis (art. 90, al. 2, OAC)
 Permettre à un tiers de faire usage d’un cyclomoteur dépourvu
 d’une plaque de contrôle valable ou d’un signe distinctif valable
-(art. 90, al. 2, et 94, al. 6, OAC; art. 175, al. 5, OETV et instructions du DFJP du 14 mars 1977)
+(art. 90, al. 2, et 94, al. 6, OAC; art. 175, al. 5, OETV et
+instructions du DFJP du 14 mars 1977)
 Circuler avec une plaque de contrôle pas bien lisible
 (art. 57, al. 2, OCR et art. 175, al. 5, OETV)
 
@@ -2312,7 +2345,7 @@ Fr.
 
 9.
 
-Piétons
+Piétons et utilisateurs d’engins assimilés à des véhicules
 
 900.
 
@@ -2328,34 +2361,54 @@ Ne pas emprunter le trottoir (art. 49, al. 1, LCR)
 903.
 1.
 2.
+
 904.
 1.
 2.
-905.
 
-Ne pas utiliser (art. 47, al. 1, OCR)
+Ne pas utiliser (art. 47, al. 1, et 50a, al. 1, OCR)
 un passage pour piétons se trouvant à une distance de moins
 de 50 m
 une passerelle se trouvant à une distance de moins de 50 m
-un passage souterrain se trouvant à une distance de moins
-de 50 m
+un passage souterrain se trouvant à une distance de moins de
+50 m
 Ne pas observer le signal
 «Accès interdit aux piétons» (2.15; art. 19, al. 3, OSR)
 «Chemin pour piétons» (2.61; art. 33, al. 2, OSR)
 Ne pas observer
-un signal lumineux (art. 27, al. 1, LCR, art. 47, al. 6, OCR et
-art. 68, OSR)
+un signal lumineux (art. 27, al. 1, LCR, 47, al. 6, et 50a, al. 1,
+OCR, et art. 68 OSR)
 un «Feu clignotant alternativement» (3.20) ou un «Feu clignotant
-simple» (3.21; art. 28, LCR, art. 68, al. 1, et 93, al. 2 et 3, OSR)
+simple» (3.21; art. 28 LCR, art. 68, al. 1, et 93, al. 2 et 3, OSR, et
+art. 50a, al. 1, OCR)
 S’engager sur
-une autoroute (art. 43, al. 3, LCR et art. 36, al. 3, OCR)
-une semi-autoroute (art. 43, al. 3, LCR et art. 36, al. 3, OCR)
+une autoroute (art. 43, al. 3, LCR, art. 36, al. 3, et 50a, al. 1,
+OCR)
+une semi-autoroute (art. 43, al. 3, LCR, art. 36, al. 3, et 50a, al. 1,
+OCR)
+
+10
+
+10
+10
+10
+
+20
+10
+
+20
+20
+20
+20
+
+905.
+
 Contourner, passer par-dessus ou par-dessous les barrières ou les
-semi-barrières (art. 24, al. 3, OCR)
+semi-barrières (art. 24, al. 3, et 50a, al. 1, OCR)
+
+20
 
 906.
-1.
-2.
 
 Piéton utilisant une piste cyclable
 lorsqu’il dispose d’un trottoir (art. 40, al. 2, OCR)
@@ -2363,20 +2416,33 @@ lorsqu’il dispose d’un chemin pour piétons (art. 40, al. 2, OCR)
 
 10
 10
-10
-10
+
+1.
+2.
+907. 1.
+2.
+3.
+4.
+5.
+6.
+
+Circuler sans feu (art. 50a, al. 4, OCR)
+Utiliser les aires de circulation destinées aux piétons de manière à
+gêner les autres usagers (art. 50, al. 2, OCR)
+Utiliser la chaussée des routes secondaires à faible circulation de
+manière à gêner les autres usagers (art. 50, al. 2, OCR)
+Ne pas observer le signal «Circulation interdite aux engins
+assimilés à des véhicules» (2.15.3; art. 19, al. 5, OSR)
+Utiliser des engins assimilés à des véhicules sur des aires
+de circulation qui leur sont interdites (art. 50, al. 1 et 2, OCR)
+Ne pas respecter la priorité des piétons (art. 50a, al. 2, OCR)
 
 20
-10
-20
-20
-
 20
 20
 20
-
-10
-10
+20
+30
 
 23
 
@@ -2437,5 +2503,5 @@ La formule concernant le délai de réflexion peut être utilisée comme fiche d
 contravention à placer sous l’essuie-glace, sans que les rubriques concernant
 l’identité du conducteur selon le ch. 1, let. a, soient remplies.
 
-Mise à jour par le ch. II de l’O du 11 avril 2001, en vigueur depuis le 1er janv. 2002 (RO
-2001 1372).
+Mise à jour par le ch. II de l’O du 11 avril 2001, en vigueur depuis le 1er janv. 2002
+(RO 2001 1372).
