@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/310"
 title: "Ordinanza del 28 giugno 2000 sulla pianificazione del territorio (OPT)"
 short: "OPT"
 lang: "it"
-version: "2003-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/310/20030701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-310-20030701-it-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/310/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-310-20040101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla pianificazione del territorio
 700.1
 
 (OPT)
-del 28 giugno 2000 (Stato 10 giugno 2003)
+del 28 giugno 2000 (Stato 22 dicembre 2003)
 
 Il Consiglio federale svizzero,
 vista la legge federale del 22 giugno 19791 sulla pianificazione del territorio (LPT),
@@ -69,11 +69,6 @@ b.
 
 quali alternative e varianti entrano in considerazione;
 
-c.
-
-se l’attività è compatibile con gli scopi e i principi della pianificazione del
-territorio;
-
 RU 2000 2047
 1
 RS 700
@@ -83,6 +78,11 @@ RS 700
 700.1
 
 Sistemazione nazionale, regionale e locale del territorio
+
+c.
+
+se l’attività è compatibile con gli scopi e i principi della pianificazione del
+territorio;
 
 d.
 
@@ -97,8 +97,8 @@ Cantoni, regioni e Comuni in merito all’utilizzazione del suolo, in particolar
 
 provvedono tempestivamente all’informazione reciproca.
 3 Esse coordinano le attività d’incidenza territoriale che si escludono, si intralciano,
-si condizionano o si completano a vicenda.
 
+si condizionano o si completano a vicenda.
 Art. 3
 
 Ponderazione degli interessi
@@ -132,6 +132,7 @@ Fondamenti
 e 3 LPT) e di grandi linee dello sviluppo territoriale auspicato (art. 6 cpv. 1 LPT); si
 occupano in particolare della separazione tra comprensorio insediativo e comprensorio non insediativo.
 2 Le pianificazioni sui singoli ambiti settoriali mostrano le situazioni effettive e
+
 giuridiche e i prevedibili conflitti d’utilizzazione; esse contengono una valutazione
 degli sviluppi possibili in un’ottica globale.
 3 Le grandi linee dello sviluppo territoriale auspicato abbozzano una visione globale
@@ -146,15 +147,13 @@ Contenuto e struttura
 
 della collaborazione con la Confederazione, i Cantoni vicini e i Paesi limitrofi in
 vista dello sviluppo territoriale auspicato; definisce l’indirizzo della pianificazione e
-collaborazione ulteriori, in particolare con indicazioni per l’attribuzione delle utiliz-
-
 2
 
 Pianificazione del territorio - O
 
 700.1
 
-zazioni del suolo e per la coordinazione dei singoli ambiti settoriali, e menziona i
+collaborazione ulteriori, in particolare con indicazioni per l’attribuzione delle utilizzazioni del suolo e per la coordinazione dei singoli ambiti settoriali, e menziona i
 passi necessari.
 2 Esso indica:
 
@@ -178,13 +177,14 @@ Forma
 1 Il piano direttore consta di rappresentazione grafica e testo collegati fra loro da rin-
 
 vii.
-2 La rappresentazione grafica indica globalmente i progetti del piano direttore di
+2 La rappresentazione grafica indica globalmente i progetti del piano direttore di tutti
 
-tutti gli ambiti settoriali nel loro contesto territoriale. La scala è di norma 1:50 000.
+gli ambiti settoriali nel loro contesto territoriale. La scala è di norma 1:50 000.
 3 Il
 
 testo contiene, suddivise per ambiti settoriali e progetti singoli, istruzioni
 sull’ulteriore modo di procedere in merito al territorio, al tempo e all’organizzazione, nonché indicazioni relative ai mezzi pianificatori e finanziari.
+
 4 Per la comprensibilità del piano direttore, rappresentazione grafica e testo infor-
 
 mano anche sui nessi territoriali e materiali (statu quo) segnatamente su:
@@ -223,7 +223,6 @@ Collaborazione
 1 Ogni quattro anni almeno, i Cantoni orientano l’Ufficio federale sullo stato della
 
 pianificazione direttrice e sulle modifiche importanti dei fondamenti.
-
 3
 
 700.1
@@ -231,8 +230,10 @@ pianificazione direttrice e sulle modifiche importanti dei fondamenti.
 Sistemazione nazionale, regionale e locale del territorio
 
 2 Se intendono adattare o rielaborare i loro piani direttori (art. 9 cpv. 2 e 3 LPT), i
+
 Cantoni lo comunicano all’Ufficio federale.
 3 L’Ufficio federale consiglia e assiste i Cantoni nell’allestimento e adattamento dei
+
 loro piani direttori; fornisce le informazioni necessarie e stabilisce i contatti tra i servizi federali e i Cantoni.
 4 Esso può concludere in nome della Confederazione convenzioni amministrative
 
@@ -268,9 +269,9 @@ Istanza d’adattamento
 
 sia dai Cantoni limitrofi, sia, per il tramite del Dipartimento, dai servizi federali.
 2 Se il Cantone accondiscende all’istanza, è attuata la procedura d’approvazione; se
-la respinge, il Dipartimento propone al Consiglio federale di ordinare la procedura
-di conciliazione (art. 12 LPT).
 
+la respinge, il Dipartimento propone al Consiglio federale di ordinare la procedura di
+conciliazione (art. 12 LPT).
 Art. 13
 
 Istanza di conciliazione
@@ -278,9 +279,13 @@ Istanza di conciliazione
 1 Il Cantone, i Cantoni limitrofi e i servizi federali possono ognora chiedere al
 
 Dipartimento di esperire la procedura di conciliazione (art. 7 cpv. 2 e art. 12 LPT).
-2 Il Dipartimento inoltra l’istanza al Consiglio federale indicando chi dovrebbe
+2 Il
+
+Dipartimento inoltra l’istanza al Consiglio federale indicando chi dovrebbe
 partecipare alla procedura e le modalità d’attuazione.
+
 3 Ove non si giunga a un’intesa, il Dipartimento sottopone al Consiglio federale una
+
 proposta di decisione (art. 12 cpv. 3 LPT).
 
 4
@@ -369,9 +374,9 @@ e partecipazione (art. 19).
 
 700.1
 
-Art. 17
-
 Sistemazione nazionale, regionale e locale del territorio
+
+Art. 17
 
 Elaborazione e adattamento
 
@@ -380,21 +385,25 @@ Elaborazione e adattamento
 guamenti e le basi necessarie in stretta collaborazione con l’Ufficio federale. A tal
 riguardo tiene conto della pianificazione direttrice dei Cantoni.
 2 L’Ufficio federale funge da mediatore in caso di conflitti territoriali fra servizi
+
 federali nonché fra Confederazione e Cantoni. Esso accerta, all’attenzione del
 dipartimento che sottopone la proposta, se sono soddisfatte le condizioni per approvare la pianificazione quale concezione o piano settoriale ai sensi dell’articolo 13
 LPT.
-3 Il servizio federale competente e l’Ufficio federale mettono a disposizione in comune e in base a una chiave di ripartizione da definire nel caso specifico il personale
-e i mezzi finanziari necessari per i lavori relativi alle concezioni e ai piani settoriali.
-4 In caso di mutate condizioni o di nuovi compiti o quando sia possibile una soluzione complessivamente migliore, le concezioni e i piani settoriali vanno riesaminati
-e, se del caso, rielaborati nel loro complesso o adattati.
+3 Il servizio federale competente e l’Ufficio federale mettono a disposizione in co-
 
+mune e in base a una chiave di ripartizione da definire nel caso specifico il personale
+e i mezzi finanziari necessari per i lavori relativi alle concezioni e ai piani settoriali.
+4 In caso di mutate condizioni o di nuovi compiti o quando sia possibile una solu-
+
+zione complessivamente migliore, le concezioni e i piani settoriali vanno riesaminati
+e, se del caso, rielaborati nel loro complesso o adattati.
 Art. 18
 
 Collaborazione
 
-1 Per riconoscere tempestivamente eventuali conflitti
+1 Per riconoscere tempestivamente eventuali conflitti nell’ambito della pianifica-
 
-nell’ambito della pianificazione ed eliminarli di comune intesa, il servizio federale competente garantisce un
+zione ed eliminarli di comune intesa, il servizio federale competente garantisce un
 coinvolgimento il più tempestivo possibile:
 a.
 
@@ -406,21 +415,24 @@ delle organizzazioni e delle persone interessate di diritto pubblico e privato
 che non appartengono all’amministrazione, sempreché siano affidati loro
 compiti pubblici.
 
-2 Se un piano direttore cantonale in vigore impedisce o ostacola in modo sproporzionato il perseguimento degli obiettivi di un piano settoriale, il Cantone e il servizio federale competente coordinano le procedure per il pertinente adeguamento del
-piano direttore e per l’elaborazione del piano settoriale.
+2 Se un piano direttore cantonale in vigore impedisce o ostacola in modo spropor-
 
+zionato il perseguimento degli obiettivi di un piano settoriale, il Cantone e il servizio
+federale competente coordinano le procedure per il pertinente adeguamento del
+piano direttore e per l’elaborazione del piano settoriale.
 Art. 19
 
 Audizione dei Cantoni e dei Comuni; informazione e partecipazione
 della popolazione
 
-1 Il servizio federale competente sottopone il progetto di concezione o di piano set-
-
-toriale ai Cantoni interessati. Esso comunica loro come devono essere pubblicate
+1 Il servizio federale competente sottopone il progetto di concezione o di piano settoriale ai Cantoni interessati. Esso comunica loro come devono essere pubblicate
 l’informazione e le possibilità di partecipazione della popolazione nei fogli ufficiali.
 2 L’ufficio cantonale per la pianificazione del territorio sente i servizi cantonali,
-regionali e comunali interessati e provvede a un’adeguata partecipazione della popolazione.
+
+regionali e comunali interessati e provvede a un’adeguata partecipazione della
+popolazione.
 3 Il servizio federale competente si assume le spese per gli annunci pubblicati nei
+
 fogli ufficiali.
 4 Il deposito pubblico del progetto di concezione o piano settoriale deve durare
 
@@ -443,10 +455,9 @@ pianificazione direttrice cantonale.
 2 Se non è possibile eliminare siffatte contraddizioni, può essere richiesta la proce-
 
 dura di conciliazione prima dell’approvazione della concezione o del piano settoriale.
-3 Le disposizioni relative alla procedura di conciliazione nell’ambito dei piani diret-
-
-tori cantonali (art. 7 cpv. 2 e 12 LPT nonché art. 13 della presente ordinanza) sono
+3 Le disposizioni relative alla procedura di conciliazione nell’ambito dei piani direttori cantonali (art. 7 cpv. 2 e 12 LPT nonché art. 13 della presente ordinanza) sono
 applicabili per analogia. La procedura va ultimata il più rapidamente possibile.
+
 Art. 21
 
 Adozione
@@ -454,8 +465,9 @@ Adozione
 1 Il Consiglio federale adotta le concezioni e i piani settoriali nonché i loro adatta-
 
 menti su proposta del dipartimento competente in materia.
-2 Nell’ambito del suo apprezzamento in materia di pianificazione, il Consiglio federale garantisce segnatamente che:
+2 Nell’ambito del suo apprezzamento in materia di pianificazione, il Consiglio fede-
 
+rale garantisce segnatamente che:
 a.
 
 la concezione e il piano settoriale corrispondano alle esigenze del diritto in
@@ -482,7 +494,8 @@ Obbligatorietà
 1 Le concezioni e i piani settoriali vincolano le autorità.
 2 Le concezioni e i piani settoriali vincolano inoltre organizzazioni e persone di
 
-diritto pubblico e privato che non appartengono all’amministrazione sempreché siano affidati loro compiti pubblici.
+diritto pubblico e privato che non appartengono all’amministrazione sempreché
+siano affidati loro compiti pubblici.
 3 Un dato acquisito vincola le autorità nella misura in cui sia possibile valutare le
 
 ripercussioni su territorio e ambiente sulla scorta dei documenti relativi ai piani
@@ -492,7 +505,6 @@ momento in cui l’avvenuta coordinazione è decisa.
 7
 
 700.1
-
 Art. 23
 
 Sistemazione nazionale, regionale e locale del territorio
@@ -501,8 +513,10 @@ Rapporto dei piani settoriali nei confronti
 dei piani direttori cantonali
 
 1 Le disposizioni adottate nel piano settoriale in riferimento alla realizzazione di
+
 progetti concreti vincolano il Cantone nella misura in cui la Confederazione dispone
-di pertinenti competenze nel rispettivo settore sancite dalla Costituzione e dalla legge.
+di pertinenti competenze nel rispettivo settore sancite dalla Costituzione e dalla
+legge.
 2 Nella misura in cui l’adattamento di un piano direttore cantonale si fonda su dispo-
 
 sizioni di un piano settoriale, la Confederazione ne prende atto come aggiornamento.
@@ -527,6 +541,7 @@ Coordinazione
 sioni per misure d’incidenza territoriale, i servizi federali esaminano se il compito di
 pianificazione è sufficientemente adempiuto in vista della decisione.
 2 Se un piano direttore dev’essere adattato, l’Ufficio federale coordina le procedure
+
 tra Confederazione e Cantone.
 
 Capitolo 4: Superfici per l’avvicendamento delle colture
@@ -534,17 +549,19 @@ Art. 26
 
 Principi
 
-1 Le superfici per l’avvicendamento delle colture sono
+1 Le superfici per l’avvicendamento delle colture sono parte dei territori idonei
 
-parte dei territori idonei
 all’agricoltura (art. 6 cpv. 2 lett. a LPT); esse sono costituite dalle superfici coltive
 idonee, comprendenti soprattutto i campi, i prati artificiali in rotazione, come pure i
 prati naturali confacenti alla campicoltura, e sono assicurate con provvedimenti della
 pianificazione del territorio.
-2 Esse sono designate in funzione delle condizioni climatiche (durata della vegetazione, precipitazioni), delle caratteristiche del suolo (coltivabilità, fertilità, equilibrio
+2 Esse sono designate in funzione delle condizioni climatiche (durata della vegeta-
+
+zione, precipitazioni), delle caratteristiche del suolo (coltivabilità, fertilità, equilibrio
 idrico) e della forma del terreno (pendenza, attitudine a una lavorazione con mezzi
 meccanici) come pure nel rispetto delle necessità dell’equilibrio ecologico.
 3 Un’estensione totale minima delle superfici per l’avvicendamento delle colture è
+
 necessaria onde assicurare, in periodi perturbati, una base sufficiente per l’approvvigionamento del Paese ai sensi del piano di alimentazione.
 
 8
@@ -561,8 +578,8 @@ Valori di massima fissati dalla Confederazione
 
 forma di valori di massima, l’estensione totale minima delle superfici per l’avvicendamento delle colture e la relativa ripartizione fra i Cantoni; la decisione è pubblicata nel Foglio federale.
 2 L’Ufficio federale dell’agricoltura informa i Cantoni in merito alle indagini e alle
-pianificazioni che servono da fondamento per i valori di massima.
 
+pianificazioni che servono da fondamento per i valori di massima.
 Art. 28
 
 Rilevamenti dei Cantoni
@@ -599,8 +616,10 @@ Nella misura in cui tale quota non possa essere garantita fuori delle zone edifi
 essi designano zone di pianificazione (art. 27 LPT) per territori non urbanizzati
 situati in zone edificabili.
 3 Onde garantire superfici per l’avvicendamento delle colture in zone edificabili, il
+
 Consiglio federale può fissare zone d’utilizzazione transitorie (art. 37 LPT).
 4 I Cantoni seguono le modifiche della situazione, dell’estensione e della qualità
+
 delle superfici per l’avvicendamento delle colture; essi comunicano le modifiche
 all’Ufficio federale almeno ogni quattro anni (art. 9 cpv. 1).
 
@@ -620,10 +639,13 @@ Compendio dello stato dell’urbanizzazione
 
 all’adempimento dei compiti d’urbanizzazione giusta il diritto federale e il diritto
 cantonale.
-2 Il compendio indica le parti della zona edificabile che, sulla base della pianificazione e urbanizzazione concluse, sono pronte all’edificazione o che, continuando in
+2 Il compendio indica le parti della zona edificabile che, sulla base della pianifica-
+
+zione e urbanizzazione concluse, sono pronte all’edificazione o che, continuando in
 modo mirato le prestazioni finora fornite, potranno presumibilmente essere pronte
 all’edificazione entro cinque anni.
 3 L’ente pubblico segue lo sviluppo edilizio, rileva le riserve d’utilizzazione nel
+
 comprensorio già edificato in larga misura e aggiorna il compendio.
 4 Il compendio può essere consultato da chiunque.
 
@@ -635,9 +657,9 @@ Misure dei Cantoni
 
 zazione.
 2 In particolare esamina se, nei casi in cui le zone edificabili non sono urbanizzate
-
 dall’ente pubblico entro il termine previsto dal programma di urbanizzazione, debbano essere adeguati i piani di utilizzazione.
 3 Sono fatti salvi i ricorsi e le pretese di risarcimento dei proprietari interessati per
+
 diniego di giustizia o ritardata giustizia.
 
 Sezione 2:
@@ -665,9 +687,9 @@ Conformità alla zona agricola di edifici ed impianti in generale
 700.1
 
 1 Sono conformi alla zona agricola gli edifici e gli impianti se sono necessari alla
-
 coltivazione dipendente dal suolo o all’ampliamento interno oppure – nei territori
 giusta l’articolo 16a capoverso 3 LPT – a una coltivazione che va al di là di un ampliamento interno, e se sono utilizzati per:
+
 a.
 
 la produzione di derrate che si prestano alla consumazione o alla trasformazione derivanti dalla coltivazione vegetale e dalla tenuta di animali da
@@ -720,35 +742,37 @@ Costruzioni di stalle in comune
 
 Gli edifici e gli impianti per la tenuta di animali, di proprietà esclusiva di una
 persona fisica, possono essere costruiti in comune per più aziende se:
-a.
-
-le aziende costituiscono una comunità aziendale o una comunità per la
-tenuta di animali riconosciuta dal servizio cantonale competente;
-
+a.2 le aziende costituiscono una comunità aziendale o una comunità aziendale
+settoriale riconosciuta dal servizio cantonale competente;
 b.
+
+2
 
 alla domanda è accluso il contratto che istituisce la comunità firmata da tutti
 i membri; e
+
+Nuovo testo giusta il n. III dell'O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003
+4873).
+
+11
+
+700.1
+
+Sistemazione nazionale, regionale e locale del territorio
 
 c.
 
 il contratto che istituisce la comunità al momento dell’autorizzazione a
 costruire è ancora valido per almeno dieci anni.
 
-11
-
-700.1
-
 Art. 36
-
-Sistemazione nazionale, regionale e locale del territorio
 
 Ampliamenti interni nell’ambito della tenuta di animali
 
-1 E’ considerata ampliamento interno (art. 16a cpv. 2 LPT) la costruzione di edifici
+1 E’ considerata ampliamento interno (art. 16a cpv. 2 LPT) la costruzione di edifici e
 
-e impianti per la tenuta di animali non dipendente dal suolo se l’esistenza a lungo
-termine dell’azienda è presumibilmente possibile soltanto con il reddito supplementare, e se:
+impianti per la tenuta di animali non dipendente dal suolo se l’esistenza a lungo termine dell’azienda è presumibilmente possibile soltanto con il reddito supplementare,
+e se:
 a.
 
 il contributo di copertura della produzione non dipendente dal suolo è inferiore a quello della produzione dipendente dal suolo;
@@ -759,21 +783,22 @@ il potenziale di sostanza secca derivante dalla coltivazione vegetale corrispond
 dell’effettivo di animali.
 
 2 La comparazione secondo il contributo di copertura e quella secondo la sostanza
+
 secca vanno effettuate in base a valori standard. Ove valori standard non fossero
 disponibili, occorre utilizzare dati per il calcolo comparabili.
 3 Se il criterio che si fonda sul contributo di copertura sfocia in un potenziale
+
 d’ampliamento interno più alto rispetto al criterio che si fonda sulla sostanza secca,
 va coperto in ogni caso almeno il 50 per cento del fabbisogno di sostanza secca
 dell’effettivo di animali.
-
 Art. 37
 
 Ampliamenti interni nell’ambito dell’orticoltura e del giardinaggio
 produttivo
 
-1 E’ considerata ampliamento interno (art. 16a cpv. 2 LPT) la costruzione di edifici
+1 E’ considerata ampliamento interno (art. 16a cpv. 2 LPT) la costruzione di edifici e
 
-e impianti per l’orticoltura e il giardinaggio non dipendenti dal suolo se:
+impianti per l’orticoltura e il giardinaggio non dipendenti dal suolo se:
 a.
 
 l’azienda può presumibilmente esistere a lungo termine soltanto con il reddito supplementare;
@@ -783,8 +808,9 @@ b.
 la superficie coltivata in modo indipendente dal suolo non supera il 35 per
 cento della superficie coltivata destinata all’orticoltura e al giardinaggio dell’azienda, ma in ogni caso non supera i 5000 m2.
 
-2 La produzione è considerata non dipendente dal suolo se non sussiste una relazione sufficientemente stretta con il suolo naturale.
+2 La produzione è considerata non dipendente dal suolo se non sussiste una relazione
 
+sufficientemente stretta con il suolo naturale.
 Art. 38
 
 Edifici e impianti che vanno al di là di un ampliamento interno
@@ -826,10 +852,9 @@ fabbro ferraio, negozi di commercio al dettaglio, locande); la parte riservata
 all’esercizio del commercio non deve occupare di norma più della metà
 dell’edificio o del complesso di edifici esistenti.
 
-2I
-
-Cantoni possono autorizzare, siccome d’ubicazione vincolata, la modifica
+2 I Cantoni possono autorizzare, siccome d’ubicazione vincolata, la modifica
 dell’utilizzazione di edifici esistenti, protetti perché elementi tipici del paesaggio, se:
+
 a.
 
 il paesaggio e gli edifici formano un’unità degna di protezione e sono stati
@@ -881,7 +906,6 @@ non vi si oppongono interessi preponderanti (art. 24 lett. b LPT).
 13
 
 700.1
-
 Art. 40
 
 Sistemazione nazionale, regionale e locale del territorio
@@ -891,7 +915,7 @@ Aziende accessorie non agricole (art. 24b LPT)
 1 La possibilità di installare un’azienda accessoria affine non agricola in edifici e
 
 impianti non più necessari per l’agricoltura è consentita solamente ad aziende agricole ai sensi della nozione del diritto federale giusta l’articolo 7 della legge federale
-del 4 ottobre 19912 sul diritto fondiario rurale. Esse devono, per poter continuare a
+del 4 ottobre 19913 sul diritto fondiario rurale. Esse devono, per poter continuare a
 esistere, dipendere dal reddito supplementare ricavato. Il richiedente deve comprovarlo mediante un concetto aziendale.
 2 Un’azienda accessoria non agricola è considerata affine se:
 
@@ -914,6 +938,7 @@ applicate alle aziende commerciali equivalenti situate nelle zone edificabili.
 
 possono essere assunte persone impiegate prevalentemente nell’azienda
 accessoria non agricola. Sono fatte salve le assunzioni per impieghi temporanei.
+
 5 L’autorizzazione viene a cadere se le condizioni d’autorizzazione non sono più
 
 adempiute. L’autorità competente lo stabilisce mediante decisione. Su richiesta,
@@ -932,31 +957,32 @@ Trasformazioni a edifici e impianti divenuti non conformi
 alla destinazione della zona
 
 1 Trasformazioni a edifici e impianti, a cui è applicabile l’articolo 24c LPT, sono
-
 ammesse, nella misura in cui l’identità dell’edificio o dell’impianto unitamente ai
 dintorni rimanga conservata nei tratti essenziali. Sono ammessi miglioramenti volti a
 cambiare l’aspetto esterno.
 2 Stato di riferimento determinante per la valutazione dell’identità è lo stato in cui si
+
 trovava l’edificio o l’impianto al momento della modifica legislativa o dei piani.
 3 Il quesito se l’identità dell’edificio o dell’impianto resti sostanzialmente immutata,
+
 va valutato tenendo conto di tutte le circostanze. Essa in ogni caso non è più garantita se:
 
-a.
-
-2
+3
 
 14
 
-la superficie utilizzata in modo non conforme alla destinazione della zona è
-ampliata per più del 30 per cento; gli ampliamenti all’interno del volume
-esistente dell’edificio sono computati soltanto per la metà; o
 RS 211.412.11
 
 Pianificazione del territorio - O
 
-b.
-
 700.1
+
+a.
+
+la superficie utilizzata in modo non conforme alla destinazione della zona è
+ampliata per più del 30 per cento; gli ampliamenti all’interno del volume esistente dell’edificio sono computati soltanto per la metà; o
+
+b.
 
 la superficie utilizzata in modo non conforme alla destinazione della zona
 dentro o fuori del volume esistente dell’edificio è ampliata in totale per più
@@ -965,9 +991,10 @@ di 100 m2.
 4 Un edificio o un impianto può essere ricostruito soltanto se al momento della
 
 distruzione o della demolizione era ancora utilizzabile secondo la destinazione ed
-era dato un interesse ininterrotto alla sua utilizzazione. Ove risulti indicato dal profilo oggettivo, l’ubicazione dell’edificio o dell’impianto sostitutivo può divergere in
-misura minima da quella dell’edificio o dell’impianto preesistente.
-Art. 42a3
+era dato un interesse ininterrotto alla sua utilizzazione. Ove risulti indicato dal
+profilo oggettivo, l’ubicazione dell’edificio o dell’impianto sostitutivo può divergere
+in misura minima da quella dell’edificio o dell’impianto preesistente.
+Art. 42a4
 
 Trasformazione di edifici abitativi agricoli in vista di
 un’utilizzazione a scopi abitativi extra-agricoli (art. 24d cpv. 1 LPT)
@@ -975,23 +1002,23 @@ un’utilizzazione a scopi abitativi extra-agricoli (art. 24d cpv. 1 LPT)
 1 Nel quadro dell’articolo 24d capoversi 1 e 3 LPT, sono ammessi gli ampliamenti
 
 indispensabili per un’utilizzazione a scopo abitativo al passo con i tempi.
-2 Per gli edifici abitativi agricoli costruiti legalmente, prima che il fondo in questio-
+2 Per gli edifici abitativi agricoli costruiti legalmente, prima che il fondo in questione
 
-ne diventasse parte della zona non edificabile ai sensi del diritto federale, possono
+diventasse parte della zona non edificabile ai sensi del diritto federale, possono
 essere ammessi ampliamenti all’interno del volume esistente dell’edificio, entro i
 limiti definiti nell’articolo 42 capoverso 3 lettere a e b.
 3 In entrambi i casi può essere ammessa la ricostruzione degli edifici distrutti per
-
 cause di forza maggiore.
+
 Art. 43
 
 Edifici e impianti aziendali divenuti non conformi alla destinazione
 della zona (art. 37a LPT)
 
 1 Cambiamenti di destinazione e ampliamenti di edifici e impianti usati a scopo
-
 commerciale divenuti non conformi alla destinazione della zona possono essere
 autorizzati se:
+
 a.
 
 l’edificio o l’impianto è stato legalmente costruito o modificato;
@@ -1022,12 +1049,7 @@ non vi si oppongono interessi importanti della pianificazione del territorio.
 
 essere ampliata del 30 per cento; gli ampliamenti all’interno del volume esistente
 dell’edificio sono computati soltanto per la metà.
-3 Se la superficie utilizzata in modo non conforme alla destinazione della zona deve
-
-essere ampliata fuori del volume esistente dell’edificio per più di 100 m2, tale
-ampliamento può essere autorizzato soltanto se necessario al proseguimento
-dell’azienda.
-3
+4
 
 Introdotto dal n. I dell’O del 21 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1489).
 
@@ -1036,6 +1058,12 @@ Introdotto dal n. I dell’O del 21 mag. 2003, in vigore dal 1° lug. 2003 (RU 2
 700.1
 
 Sistemazione nazionale, regionale e locale del territorio
+
+3 Se la superficie utilizzata in modo non conforme alla destinazione della zona deve
+
+essere ampliata fuori del volume esistente dell’edificio per più di 100 m2, tale
+ampliamento può essere autorizzato soltanto se necessario al proseguimento
+dell’azienda.
 
 Sezione 5:
 
@@ -1061,7 +1089,9 @@ gli obblighi di ripristinare lo stato legale.
 
 tamente restrizioni d’utilizzazione e della facoltà di disporre nonché condizioni e
 oneri.
-3 L’Ufficio del registro fondiario cancella d’ufficio la menzione se il terreno è inserito in una zona edificabile con decisione cresciuta in giudicato. Negli altri casi
+3 L’Ufficio del registro fondiario cancella d’ufficio la menzione se il terreno è inse-
+
+rito in una zona edificabile con decisione cresciuta in giudicato. Negli altri casi
 l’Ufficio del registro fondiario può cancellare la menzione soltanto se l’autorità
 competente ha deciso che le condizioni per la menzione sono scadute.
 
@@ -1093,18 +1123,18 @@ Informazione nei confronti dell’autorità cantonale preposta
 all’approvazione
 
 1 L’autorità che emana i piani di utilizzazione informa l’autorità cantonale preposta
-all’approvazione (art. 26 cpv. 1 LPT) su come i piani di utilizzazione tengono conto
-degli scopi e dei principi della pianificazione del territorio (art. 1 e 3 LPT), dei suggerimenti provenienti dalla popolazione (art. 4 cpv. 2 LPT), dei piani settoriali e
-delle concezioni della Confederazione (art. 13 LPT), del piano direttore (art. 8 LPT)
-e delle esigenze poste dall’ulteriore diritto federale, in particolare dalla legislazione
-sulla protezione dell’ambiente.
 
+all’approvazione (art. 26 cpv. 1 LPT) su come i piani di utilizzazione tengono conto
 16
 
 Pianificazione del territorio - O
 
 700.1
 
+degli scopi e dei principi della pianificazione del territorio (art. 1 e 3 LPT), dei suggerimenti provenienti dalla popolazione (art. 4 cpv. 2 LPT), dei piani settoriali e
+delle concezioni della Confederazione (art. 13 LPT), del piano direttore (art. 8 LPT)
+e delle esigenze poste dall’ulteriore diritto federale, in particolare dalla legislazione
+sulla protezione dell’ambiente.
 2 In particolare, indica le riserve di utilizzazione nel comprensorio ampiamente edi-
 
 ficato e come tali riserve dovranno essere utilizzate con misura.
@@ -1122,6 +1152,7 @@ razione.
 della Confederazione, per la collaborazione con i Cantoni e per il promovimento
 della pianificazione del territorio nei Cantoni.
 3 Esso dirige l’organo di coordinamento interno all’amministrazione istituito dal
+
 Consiglio federale.
 4 Esso può interporre ricorso di diritto amministrativo (art. 34 cpv. 1 LPT).
 
@@ -1132,29 +1163,27 @@ Coordinazione della procedura
 L’obbligo di coordinazione della procedura da parte dell’autorità cantonale a cui
 compete decidere sui progetti edilizi fuori della zona edificabile (art. 25 cpv. 2 LPT)
 si applica per analogia in conformità dell’articolo 4a dell’ordinanza del 4 ottobre
-19934 sul diritto fondiario rurale, se non è possibile escludere che sia necessaria
+19935 sul diritto fondiario rurale, se non è possibile escludere che sia necessaria
 l’autorizzazione di una eccezione ai divieti di divisione materiale e di frazionamento
-giusta l’articolo 60 della legge federale del 4 ottobre 19915 sul diritto fondiario
+giusta l’articolo 60 della legge federale del 4 ottobre 19916 sul diritto fondiario
 rurale o se occorre emanare una decisione d’accertamento secondo cui il fondo in
-questione non soggiace al campo d’applicazione della legge federale sul diritto fondiario rurale.
+questione non soggiace al campo d’applicazione della legge federale sul diritto
+fondiario rurale.
 Art. 50
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 2 ottobre 19896 sulla pianificazione del territorio è abrogata.
+L’ordinanza del 2 ottobre 19897 sulla pianificazione del territorio è abrogata.
 Art. 51
 
 Modifica del diritto vigente
 
-L’ordinanza del 4 ottobre 19937 sul diritto fondiario rurale è modificata come segue:
-Titolo prima dell’articolo 4a
-...
-Art. 4a
-...
-4
+L’ordinanza del 4 ottobre 19938 sul diritto fondiario rurale è modificata come segue:
+
 5
 6
 7
+8
 
 RS 211.412.110
 RS 211.412.11
@@ -1167,6 +1196,10 @@ RS 211.412.110. Le modificazioni qui appresso sono inserite nell’O menzionata.
 
 Sistemazione nazionale, regionale e locale del territorio
 
+Titolo prima dell’articolo 4a
+...
+Art. 4a
+...
 Titolo prima dell’articolo 5
 Abrogato
 Art. 5, titolo
@@ -1177,18 +1210,18 @@ Disposizioni transitorie
 
 1 Le procedure pendenti al momento dell’entrata in vigore della presente ordinanza e
 
-della modifica della LPT del 20 marzo 19988 sono giudicate secondo il nuovo
+della modifica della LPT del 20 marzo 19989 sono giudicate secondo il nuovo
 diritto.
-2 Procedure ricorsuali pendenti sono portate a termine secondo il diritto vigente
-nella misura in cui il nuovo diritto non sia più favorevole al richiedente.
+2 Procedure ricorsuali pendenti sono portate a termine secondo il diritto vigente nella
 
+misura in cui il nuovo diritto non sia più favorevole al richiedente.
 Art. 53
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° settembre 2000
 
-8
+9
 
 18
 
