@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/585"
 title: "Verordnung der Bundesversammlung vom 4. Oktober 2002 über die Organisation der Armee (Armeeorganisation, AO)"
 short: "AO"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/585/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-585-20040101-de-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/585/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-585-20050101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung der Bundesversammlung
 513.1
 
 (Armeeorganisation, AO)
-vom 4. Oktober 2002 (Stand am 18. November 2003)
+vom 4. Oktober 2002 (Stand am 28. Dezember 2004)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 93 und 149 des Militärgesetzes vom 3. Februar 19951 (MG),
@@ -113,6 +113,7 @@ f.
 
 die Logistikbasis der Armee;
 
+fbis.3 die Führungsunterstützungsbasis;
 g.
 
 vier Stäbe der Territorialregionen;
@@ -126,10 +127,12 @@ die Brigaden:
 4. eine Logistikbrigade,
 5. eine Führungsunterstützungsbrigade;
 
+hbis.4 die Militärische Sicherheit;
 i.
 
 die Truppenkörper:
-Bataillone, Abteilungen, Kommando Grenadiere, Flugplatzkommandos, Geschwader;
+Bataillone, Abteilungen, Kommando Grenadiere, Flugplatzkommandos,
+Geschwader;
 
 j.
 
@@ -149,7 +152,20 @@ Stäben der Territorialregionen zugewiesen werden.
 Truppenkörper und Truppeneinheiten den Stäben der Territorialregionen, dem
 Führungsstab der Armee oder den Einsatzstäben des Heeres und der Luftwaffe
 unterstellt.
+
+3
+4
+
+2
+
+Eingefügt durch Ziff. II 2 der V vom 10. Dez. 2004 (AS 2004 5257).
+Eingefügt durch Ziff. III der V vom 3. Dez. 2004 (AS 2004 5047).
+
+Armeeorganisation. V der BVers
+
 Art. 7
+
+513.1
 
 Truppengattungen, Berufsformationen und Dienstzweige
 
@@ -157,12 +173,6 @@ Truppengattungen, Berufsformationen und Dienstzweige
 
 sind Elemente der Armee, zu deren Ausbildung Rekrutenschulen durchgeführt werden. Für die Dienstzweige werden keine Rekrutenschulen
 durchgeführt.
-
-2
-
-Armeeorganisation. V der BVers
-
-513.1
 
 2 Die Armee besteht aus:
 
@@ -212,9 +222,6 @@ stützen. Diese Stäbe unterstehen nicht der Befehlsgewalt der Armee.
 2 Der Bundesrat regelt Aufgaben, Organisation, Ausbildung und Aufgebot seiner
 
 Stäbe.
-3 Die Angehörigen der Stäbe des Bundesrates haben die gleichen Rechte und Pflich-
-
-ten wie alle Angehörigen der Armee.
 
 3
 
@@ -222,6 +229,9 @@ ten wie alle Angehörigen der Armee.
 
 Organisation der Armee
 
+3 Die Angehörigen der Stäbe des Bundesrates haben die gleichen Rechte und Pflich-
+
+ten wie alle Angehörigen der Armee.
 Art. 9
 
 Zuständigkeiten
@@ -258,10 +268,12 @@ Art. 11
 
 Rekrutenschule
 
-1 Die Rekrutenschule dauert je nach Truppengattung 18 bis 21 Wochen. Die Ge-
+1 Die
 
-samtzahl der Tage Ausbildungsdienst wird dadurch nicht verändert. Der Bundesrat
-bezeichnet die Dauer für die Truppengattungen und für die Ausbildung von Spezialisten.
+Rekrutenschule dauert je nach Truppengattung 18 bis 21 Wochen. Die
+Gesamtzahl der Tage Ausbildungsdienst wird dadurch nicht verändert. Der Bundesrat bezeichnet die Dauer für die Truppengattungen und für die Ausbildung von
+Spezialisten.
+
 2 Die Rekrutenschule kann in zwei Teilen absolviert werden, wenn die dienstlichen
 
 Möglichkeiten es zulassen und eine Aufteilung wegen der zivilen Ausbildung oder
@@ -283,32 +295,33 @@ Ausführungsbestimmungen
 1 Der Bundesrat erlässt die Ausführungsbestimmungen und vollzieht diese Verord-
 
 nung. Er legt die Übergangsbestimmungen im Rahmen von Artikel 151 MG fest.
-2 Der Bundesrat unterbreitet der Bundesversammlung innert zwei Jahren nach In-
-
-krafttreten dieser Verordnung einen Bericht über die Führungsstrukturen der Armee
-und die Unterstellungsverhältnisse (Art. 6).
 
 4
 
 Armeeorganisation. V der BVers
 
-Art. 14
-
 513.1
+
+2 Der
+
+Bundesrat unterbreitet der Bundesversammlung innert zwei Jahren nach
+Inkrafttreten dieser Verordnung einen Bericht über die Führungsstrukturen der
+Armee und die Unterstellungsverhältnisse (Art. 6).
+Art. 14
 
 Aufhebung bisherigen Rechts
 
-Der Bundesbeschluss vom 3. Februar 19953 über die Organisation der Armee wird
+Der Bundesbeschluss vom 3. Februar 19955 über die Organisation der Armee wird
 aufgehoben.
 Art. 15
 
 Inkrafttreten
 
 Der Bundesrat bestimmt das Inkrafttreten.
-Datum des Inkrafttretens: 1. Januar 20044
+Datum des Inkrafttretens: 1. Januar 20046
 
-3
-4
+5
+6
 
 [AS 1995 5341, 1996 208 Art. 1 Bst. c]
 BB vom 22. Okt. 2003 (AS 2003 4031)

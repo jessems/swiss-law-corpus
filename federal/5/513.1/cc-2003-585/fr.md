@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/585"
 title: "Ordonnance de l'Assemblée fédérale du 4 octobre 2002 sur l'organisation de l'armée (Organisation de l'armée, OOrgA)"
 short: "OOrgA"
 lang: "fr"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/585/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-585-20040101-fr-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/585/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-585-20050101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’organisation de l’armée
 513.1
 
 (Organisation de l’armée, OOrgA)
-du 4 octobre 2002 (Etat le 18 novembre 2003)
+du 4 octobre 2002 (Etat le 28 décembre 2004)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 93 et 149 de la loi du 3 février 1995 sur l’armée (LAAM)1,
@@ -108,6 +108,7 @@ f.
 
 la base logistique de l’armée;
 
+fbis.4 la Base d’aide au commandement;
 g.
 
 quatre états-majors des régions territoriales;
@@ -121,6 +122,7 @@ les brigades:
 4. une brigade de la logistique,
 5. une brigade d’aide au commandement;
 
+hbis.5la sécurité militaire;
 i.
 
 les corps de troupe: les bataillons, les groupes, le commandement des grenadiers, les commandements des aérodromes, les escadres;
@@ -137,13 +139,17 @@ de l’appartenance régionale.
 
 les brigades d’infanterie de montagne et les brigades blindées. En service d’instruction, les corps de troupe peuvent être assignés aux états-majors des régions territoriales.
 4 Pour l’établissement de la disponibilité opérationnelle et lors de l’engagement, les
-brigades, les corps de troupe et les unités de troupe sont subordonnés aux états-majors des régions territoriales, à l’état-major de conduite de l’armée ou aux états-majors d’engagement des Forces terrestres et des Forces aériennes.
+brigades, les corps de troupe et les unités de troupe sont subordonnés aux étatsmajors des régions territoriales, à l’état-major de conduite de l’armée ou aux étatsmajors d’engagement des Forces terrestres et des Forces aériennes.
 
 3
+4
+5
 
 2
 
-Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58 al. 1 LParl - RS 171.10).
+Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58 al. 1 LParl – RS 171.10).
+Introduite par le ch. II 2 de l'O du 10 déc. 2004 (RO 2004 5257).
+Introduite par le ch. III de l’O du 3 déc. 2004 (RO 2004 5047).
 
 513.1
 
@@ -198,21 +204,24 @@ Art. 8
 
 Etats-majors du Conseil fédéral
 
-1 Le Conseil fédéral dispose d’états-majors qui l’aident dans l’exécution de ses tâ-
+1 Le Conseil fédéral dispose d’états-majors qui l’aident dans l’exécution de ses
 
-ches. Ces états-majors ne sont pas soumis à l’autorité de commandement de l’armée.
+tâches. Ces états-majors ne sont pas soumis à l’autorité de commandement de
+l’armée.
 2 Le Conseil fédéral règle les tâches, l’organisation, l’instruction et la mise sur pied
 
 de ses états-majors.
-3 Les membres des états-majors du Conseil fédéral ont les mêmes droits et devoirs
 
-que les autres militaires.
 3
 
 513.1
-Art. 9
 
 Organisation de l'armée
+
+3 Les membres des états-majors du Conseil fédéral ont les mêmes droits et devoirs
+
+que les autres militaires.
+Art. 9
 
 Compétences
 
@@ -265,38 +274,37 @@ Nombres, périodicité et durée des cours de répétition
 
 Conseil fédéral fixe les exceptions.
 Art. 13
+1 Le
 
 Dispositions d’exécution
-
-1 Le
 
 Conseil fédéral édicte les dispositions d’exécution; il est chargé de
 l’application. Il fixe les dispositions transitoires dans le cadre de l’art. 151 LAAM.
 
-2 Dans un délai de deux ans à compter de l’entrée en vigueur de la présente ordon-
-
-nance, le Conseil fédéral soumet à l’Assemblée fédérale un rapport sur les structures
-de conduite de l’armée et les rapports de subordination (art. 6).
 4
 
 513.1
 
 O de l'Ass. féd.
 
+2 Dans un délai de deux ans à compter de l’entrée en vigueur de la présente ordon-
+
+nance, le Conseil fédéral soumet à l’Assemblée fédérale un rapport sur les structures
+de conduite de l’armée et les rapports de subordination (art. 6).
 Art. 14
 
 Abrogation du droit en vigueur
 
-L’arrêté fédéral du 3 février 1995 sur l’organisation de l’armée4 est abrogé.
+L’arrêté fédéral du 3 février 1995 sur l’organisation de l’armée6 est abrogé.
 Art. 15
 
 Entrée en vigueur
 
 Le Conseil fédéral fixe la date de l’entrée en vigueur.
-Date de l'entrée en vigueur: 1er janvier 20045
+Date de l’entrée en vigueur: 1er janvier 20047
 
-4
-5
+6
+7
 
 [RO 1995 5341, 1996 208 art. 1 let. c]
 ACF du 22 oct. 2003 (RO 2003 4031)

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/585"
 title: "Ordinanza dell'Assemblea federale del 4 ottobre 2002 sull'organizzazione dell'esercito (Organizzazione dell'esercito, OEs)"
 short: "OEs"
 lang: "it"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/585/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-585-20040101-it-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/585/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-585-20050101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’organizzazione dell’esercito
 513.1
 
 (Organizzazione dell’esercito, OEs)
-del 4 ottobre 2002 (Stato 18 novembre 2003)
+del 4 ottobre 2002 (Stato 28 dicembre 2004)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 93 e 149 della legge militare del 3 febbraio 19951 (LM);
@@ -113,6 +113,7 @@ f.
 
 base logistica dell’esercito;
 
+fbis.3 base d’aiuto alla condotta;
 g.
 
 quattro stati maggiori delle regioni territoriali;
@@ -126,6 +127,7 @@ le brigate:
 4. una brigata logistica,
 5. una brigata d’aiuto alla condotta;
 
+hbis.4 la Sicurezza militare;
 i.
 
 i corpi di truppa: battaglioni, gruppi, comando dei granatieri, comandi
@@ -146,6 +148,17 @@ truppa possono essere assegnati agli stati maggiori delle regioni territoriali.
 4 Per l’allestimento della prontezza d’impiego e nell’impiego, le brigate, i corpi di
 truppa e le unità di truppa sono subordinati agli stati maggiori delle regioni territoriali oppure allo stato maggiore di condotta dell’esercito, agli stati maggiori
 d’impiego delle Forze terrestri e delle Forze aeree.
+3
+4
+
+2
+
+Introdotta dal n. II 2 dell’O del 10 dic. 2004 (RU 2004 5257).
+Introdotta dal n. III dell’O del 3 dic. 2004 (RU 2004 5047).
+
+513.1
+
+O dell'AF
 
 Art. 7
 
@@ -154,13 +167,6 @@ Armi, formazioni di professionisti e servizi ausiliari
 1 Le Armi sono elementi dell’esercito per la cui istruzione sono organizzate scuole
 
 reclute. Per i servizi ausiliari non sono organizzate scuole reclute.
-
-2
-
-513.1
-
-O dell'AF
-
 2 L’esercito comprende:
 
 a.
@@ -210,16 +216,16 @@ dell’esercito.
 2 Il Consiglio federale disciplina i compiti, l’organizzazione, l’istruzione e la chia-
 
 mata in servizio dei suoi stati maggiori.
-3 I membri degli stati maggiori del Consiglio federale hanno i medesimi diritti e ob-
-
-blighi di tutti gli altri militari.
-
 3
 
 513.1
-Art. 9
 
 Organizzazione dell'esercito
+
+3 I membri degli stati maggiori del Consiglio federale hanno i medesimi diritti e
+
+obblighi di tutti gli altri militari.
+Art. 9
 
 Competenze
 
@@ -245,24 +251,25 @@ costituiti, se possibile, di militari provenienti dalla medesima regione.
 2 Esso provvede affinché per le persone soggette all’obbligo di leva vi siano ade-
 
 guate possibilità di scelta tra le Armi e i servizi ausiliari.
-3 Esso provvede affinché le funzioni superiori di comando siano occupate da un nu-
+3 Esso provvede affinché le funzioni superiori di comando siano occupate da un
 
-mero adeguato di ufficiali di milizia e da rappresentanti di tutte le lingue nazionali.
-La maggioranza dei comandanti dei corpi di truppa e delle unità di truppa come pure
-degli ufficiali di stato maggiore deve di regola essere composta di ufficiali di milizia. Gli stati maggiori di tutti i livelli, ad eccezione del livello esercito, sono stati
+numero adeguato di ufficiali di milizia e da rappresentanti di tutte le lingue nazionali. La maggioranza dei comandanti dei corpi di truppa e delle unità di truppa come
+pure degli ufficiali di stato maggiore deve di regola essere composta di ufficiali di
+milizia. Gli stati maggiori di tutti i livelli, ad eccezione del livello esercito, sono stati
 maggiori di milizia, fatti salvi singoli titolari di funzioni con particolari obblighi di
 presenza o di conoscenze specifiche.
 Art. 11
 
 Scuola reclute
 
-1 La scuola reclute dura da 18 a 21 settimane a seconda dell’Arma. Questo non in-
+1 La scuola reclute dura da 18 a 21 settimane a seconda dell’Arma. Questo non
 
-cide sul numero totale dei giorni di servizio d’istruzione. Il Consiglio federale fissa
+incide sul numero totale dei giorni di servizio d’istruzione. Il Consiglio federale fissa
 la durata per le singole Armi e per l’istruzione degli specialisti.
 2 La scuola reclute può essere assolta in due parti se le esigenze del servizio lo con-
 
-sentono e se la formazione civile o ragioni professionali rendono l’interruzione indispensabile.
+sentono e se la formazione civile o ragioni professionali rendono l’interruzione
+indispensabile.
 Art. 12
 
 Numero, periodicità e durata dei corsi di ripetizione
@@ -279,9 +286,6 @@ Disposizioni d’esecuzione
 
 zione della presente ordinanza. Definisce le disposizioni transitorie entro i limiti
 dell’articolo 151 LM.
-2 Sottopone all’Assemblea federale entro due anni dall’entrata in vigore della pre-
-
-sente ordinanza un rapporto sulle strutture di condotta e sui rapporti di subordinazione (art. 6).
 
 4
 
@@ -289,20 +293,23 @@ sente ordinanza un rapporto sulle strutture di condotta e sui rapporti di subord
 
 O dell'AF
 
+2 Sottopone all’Assemblea federale entro due anni dall’entrata in vigore della pre-
+
+sente ordinanza un rapporto sulle strutture di condotta e sui rapporti di subordinazione (art. 6).
 Art. 14
 
 Diritto previgente: abrogazione
 
-Il decreto federale del 3 febbraio 19953 sull’organizzazione dell’esercito è abrogato.
+Il decreto federale del 3 febbraio 19955 sull’organizzazione dell’esercito è abrogato.
 Art. 15
 
 Entrata in vigore
 
 Il Consiglio federale determina l’entrata in vigore.
-Data dell'entrata in vigore: 1° gennaio 20044
+Data dell’entrata in vigore: 1° gennaio 20046
 
-3
-4
+5
+6
 
 [RU 1995 5341]
 DCF del 22 ott. 2003 (RU 2003 4031).
