@@ -4,8 +4,8 @@ sr: "632.13"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/2652_2652_2652"
 title: "Ordonnance du 4 novembre 1987 sur la tare"
 lang: "fr"
-version: "1999-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2652_2652_2652/19990701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-2652_2652_2652-19990701-fr-pdf-a.pdf"
+version: "2000-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2652_2652_2652/20000101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-2652_2652_2652-20000101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,11 +14,12 @@ sur la tare
 
 632.13
 
-du 4 novembre 1987 (Etat le 29 juin 1999)
+du 4 novembre 1987 (Etat le 28 décembre 1999)
 
 Le Conseil fédéral suisse,
-vu l'article 2, 2e alinéa, de la loi du 9 octobre 19861 sur le tarif des douanes,
+vu l’article 2, 2e alinéa, de la loi du 9 octobre 1986 1 sur le tarif des douanes,
 arrête:
+
 Art. 1
 
 Notions
@@ -46,9 +47,9 @@ mages consécutifs au transport sont dédouanées d'après le poids brut.
 
 suffisante contre les dommages consécutifs au transport, sont soumises à une tare
 additionnelle. Les taux pour le calcul de la tare additionnelle figurent dans l'annexe.
-3 Pour déterminer si un emballage est suffisant ou non pour protéger une marchandise
+3 Pour déterminer si un emballage est suffisant ou non pour protéger une marchan-
 
-contre les dommages consécutifs au transport, on se fonde sur les exigences
+dise contre les dommages consécutifs au transport, on se fonde sur les exigences
 auxquelles doit satisfaire l'emballage de la même marchandise transportée en chargements homogènes (wagons complets) dans le trafic ferroviaire international.
 Art. 3
 
@@ -74,13 +75,13 @@ Tarif douanier suisse
 
 b.
 
-Les marchandises transportées dans le trafic postal international et présentant
-un emballage usuel pour ce trafic;
+Les marchandises transportées dans le trafic postal international et
+présentant un emballage usuel pour ce trafic;
 
 c.
 
-Les marchandises importées en petites quantités dans les trafics des voyageurs
-et de frontière.
+Les marchandises importées en petites quantités dans les trafics des
+voyageurs et de frontière.
 
 2 Les envois suivants peuvent être dédouanés d'après le poids net ou le poids effectif,
 
@@ -92,8 +93,8 @@ une rigueur;
 
 b.
 
-Les envois pour lesquels les conditions d'admission en franchise de droits sont
-presque remplies;
+Les envois pour lesquels les conditions d'admission en franchise de droits
+sont presque remplies;
 
 c.
 
@@ -131,13 +132,11 @@ Les marchandises grevées d'un droit de douane de 100 francs au moins par
 2 Les marchandises déclarées à l'importation auprès de bureaux de douane frontière
 
 de route et de bureaux de douane autres que principaux sont exclues de cette réglementation. Elles doivent toujours être dédouanées sur la base du poids brut.
-3 Lorsque des marchandises pour lesquelles aucun taux de tare n'est fixé dans l'annexe
+3 Lorsque des marchandises pour lesquelles aucun taux de tare n'est fixé dans l'an-
 
-sont déclarées en vue du dédouanement d'après le poids net, ou sont dépouillées de
-leur emballage dans un port franc puis présentées non emballées aux fins de
-dédouanement, elles sont soumises à une tare additionnelle équivalant à 10 pour cent
-du poids net.
-
+nexe sont déclarées en vue du dédouanement d'après le poids net, ou sont dépouillées de leur emballage dans un port franc puis présentées non emballées aux
+fins de dédouanement, elles sont soumises à une tare additionnelle équivalant à 10
+pour cent du poids net.
 2
 
 2
@@ -154,9 +153,9 @@ Art. 6
 
 Taux de tare
 
-1 Les taux de tare additionnelle, exprimés en pour-cent du poids net, sont mentionnés
+1 Les taux de tare additionnelle, exprimés en pour-cent du poids net, sont mention-
 
-dans l'annexe.
+nés dans l'annexe.
 2 Le Département fédéral des finances peut modifier les taux de tare ou compléter
 
 l'annexe si des changements dans le mode d'emballage des marchandises le justifient
@@ -165,14 +164,14 @@ Art. 7
 
 Abrogation du droit en vigueur et entrée en vigueur
 
-1 L'ordonnance du 1er décembre 19593 sur la tare est abrogée.
-2 La présente ordonnance entre en vigueur le 1er janvier 1988.
+1 L'ordonnance du 1 er décembre 19593 sur la tare est abrogée.
+2 La présente ordonnance entre en vigueur le 1 er janvier 1988.
 
 3
 
-[RO 1959 1663, 1960 616, 1961 268 416, 1963 150, 1965 15, 1968 974, 1969 1281, 1972
-133 ch. Ib 1975 914, 1976 1121, 1977 2325 ch. I 11, 1981 335 ch. II 4 340 ch. II 4, 1985
-870 ch. I 3, 1986 2131 ch. II 3; RS 632.230 art. 2 ch. 1]
+[RO 1959 1663, 1960 616, 1961 268 416, 1963 150, 1965 15, 1968 974, 1969 1281,
+1972 133 ch. Ib 1975 914, 1976 1121, 1977 2325 ch. I 11, 1979 2634 art. 2 ch. 1, 1981
+335 ch. II 4 340 ch. II 4, 1985 870 ch. I 3, 1986 2131 ch. II 3]
 
 3
 
@@ -187,6 +186,6 @@ Annexe4
 4
 
 Cette annexe n'est pas publiée au RS. Pour sa teneur, voir RO 1995 2687 4932 art. 3 ch.
-12 5428, 1996 3368, 1998 1592 art. 6, 1999 314 art. 4 1514 art. 6 1718. Les taux qui y
-sont mentionnés figurent également dans le tarif des douanes suisses qui peut être obtenu
-auprès de la Direction générale des douanes, 3003 Berne.
+12 5428, 1996 3368, 1998 1592 art. 6, 1999 314 art. 4 1514 art. 6 1718 3582 art. 3. Les
+taux qui y sont mentionnés figurent également dans le tarif des douanes suisses qui peut
+être obtenu auprès de la Direction générale des douanes, 3003 Berne.
