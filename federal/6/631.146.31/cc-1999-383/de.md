@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Verordnung vom 20. September 1999 über die Zollbegünstigung nach Verwendungszweck (Zollbegünstigungsverordnung, ZBV)"
 short: "ZBV"
 lang: "de"
-version: "2000-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20000401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20000401-de-pdf-a.pdf"
+version: "2000-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20000601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20000601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Zollbegünstigung nach Verwendungszweck
 (Zollbegünstigungsverordnung)
-vom 20. September 1999 (Stand am 25. April 2000)
+vom 20. September 1999 (Stand am 13. Juni 2000)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf den Bundesratsbeschluss vom 21. Juli 19421 betreffend Ermächtigung
@@ -237,8 +237,8 @@ Die Zulassung zum ermässigten Ansatz setzt voraus, dass die Früchte einen Fa10
 
 Bereinigt gemäss Ziff. I der V des EFD vom 29. Sept. 1999 (AS 1999 2706), vom 30.
 Nov. 1999 (AS 1999 3550) , Ziff. II der V des EFD vom 10. Dez. 1999 (AS 2000 209),
-Ziff. I der V des EFD vom 19. Januar 2000 (AS 2000 321) und vom 30. März 2000 (AS
-2000 1016).
+Ziff. I der V des EFD vom 19. Januar 2000 (AS 2000 321), vom 30. März 2000 (AS
+2000 1016), vom 7. April 2000 (AS 2000 1133) und vom 24. Mai 2000 (AS 2000 1432).
 
 3
 
@@ -1027,10 +1027,12 @@ Andere ausschliesslich aus Oliven gewon- zu technischen Zwecken
 Mischungen dieser Öle oder Fraktionen mit
 Ölen oder Fraktionen der Nr. 1509
 1511.
-Palmöl und seine Fraktionen, halbraffizur Herstellung von
+Palmöl und seine Fraktionen,
+zur Herstellung von
 139.70
-90 98 niert, aber nicht chemisch modifiziert
+90 98 halbraffiniert, aber nicht chemisch
 Speiseölen und -fetten
+modifiziert
 
 *
 Tarif-Nr.
@@ -1070,32 +1072,38 @@ zur Herstellung von
 modifiziert, mit einem Schmelzpunkt, der Speiseölen und -fetten
 über demjenigen des Palmöls liegt
 *90 18 – halbraffiniert
-142.70
 *90 19 – raffiniert
-148.—
-zur Herstellung von
 1512.
-Sonnenblumenöl, Safloröl oder Baum139.70
-19 98 wollsamenöl und ihre Fraktionen, halbraf- Speiseölen und -fetten
-29 91 finiert, aber nicht chemisch modifiziert
-11 90 – auch raffiniert
-1.—
-zu technischen Zwecken
-19 18
+Sonnenblumenöl, Safloröl oder
+19 98 Baumwollsamenöl und ihre Fraktionen,
+29 91 halbraffiniert, aber nicht chemisch
+11 90 modifiziert
+19 18 – auch raffiniert
 19 19
 19 98
 19 99
 21 90
 29 91
 29 99
-Fraktionen von Sonnenblumenöl oder Saf- zur Herstellung von
-loröl, aber nicht chemisch modifiziert, mit Speiseölen und -fetten
-einem Schmelzpunkt, der über demjenigen
-des Sonnenblumen- oder Safloröls liegt
-*19 18 – halbraffiniert
+
+zur Herstellung von
+Speiseölen und -fetten
+zu technischen Zwecken
+
 142.70
-*19 19 – raffiniert
 148.—
+139.70
+1.—
+
+zur Herstellung von
+Fraktionen von Sonnenblumenöl oder Saf- Speiseölen und -fetten
+loröl, aber nicht chemisch modifiziert, mit
+einem Schmelzpunkt, der über demjenigen
+*19 18 des Sonnenblumen- oder Safloröls liegt
+142.70
+*19 19 – halbraffiniert
+148.—
+– raffiniert
 1513.
 Kokosöl (Kopraöl), Palmkernöl oder
 zu technischen Zwecken 1.—
@@ -1240,7 +1248,9 @@ Tierische oder pflanzliche Fette und Öle
 anders zubereitet
 1517.
 Flüssige, geniessbare Mischungen oder
-90 61/ Zubereitungen von tierischen oder pflanz90 99 lichen Fetten oder Ölen oder von Fraktionen verschiedener Fette oder Öle
+90 61/ Zubereitungen von tierischen oder
+90 99 pflanzlichen Fetten oder Ölen oder von
+Fraktionen verschiedener Fette oder Öle
 1518.
 Nicht geniessbare Mischungen
 00 19 pflanzlicher Öle
@@ -1255,23 +1265,15 @@ Kristallzucker, fest, unbearbeitet, ohne
 Glukose, fest, chemisch rein oder nicht
 30 29
 30 38
+1904.
+Getreidekörner, gebrochen und zubereitet
+*90 99
 2001.
 Cornichons, in Behältnissen von mehr
 1010 als 50 kg
 2001.
 Silberzwiebeln, in Behältnissen von
 2010 mehr als 50 kg
-2002.
-Tomatenpulpe, Tomatenpüree und
-90 10 Tomatenkonzentrat, in Behältnissen
-von mehr als 5 kg, mit einem Gehalt an
-Trockensubstanz von 25 Gewichtsprozent
-oder mehr, aus Tomaten und Wasser
-bestehend, auch mit Salz oder anderen
-Würzzusätzen
-2002.
-Tomatenpulpe, mit einem Trockengehalt
-90 10 von 7 bis 10%
 
 Verwendung
 
@@ -1309,22 +1311,16 @@ zu technischen Zwecken
 
 7.—
 
+zur Herstellung von Corn
+Flakes und dergleichen
 zur industriellen
 Weiterverarbeitung
 zur industriellen
 Weiterverarbeitung
-zur Weiterverarbeitung
-und zum Abfüllen in luftdicht verschlossene Behältnisse von nicht mehr
-als 5 kg sowie zur industriellen Herstellung von
-Tomatenpulver
-zur Herstellung von
-Fertigsaucen
 
+6.—
 3.—
 3.—
-frei
-
-frei
 
 *
 Tarif-Nr.
@@ -1336,73 +1332,61 @@ Bemerkungen
 10 99
 20 91
 20 99
+1904.
+9099
 
 Die Zollbegünstigung wird nur gewährt, wenn die Fraktionen durch Vermischen
 mit andern Rohstoffen und Materialien einen Fabrikationsprozess durchmachen.
 Das blosse Umschmelzen in kleinere Behältnisse oder in bestimmte Formen für
 den Einzelverkauf genügt nicht.
 
+6
+
+Waren aus der Europäischen Gemeinschaft, aus der Europäischen Freihandelsassoziation und aus begünstigten Ländern gemäss Verordnung vom 27. Juni 19956
+über die Zollansätze für Waren im Verkehr mit Staaten, mit denen Freihandelsabkommen bestehen: Fr. 4.80.
+
+SR 632.319
+
 13
 
 631.146.31
 
-Grundlagen der Zollerhebung
-
 Tarifnummer
+
+Grundlagen der Zollerhebung
 
 Warenbezeichnung
 
-Verwendung
-
+2002.
+Tomatenpulpe, Tomatenpüree und
+90 10 Tomatenkonzentrat, in Behältnissen
+von mehr als 5 kg, mit einem Gehalt an
+Trockensubstanz von 25 Gewichtsprozent
+oder mehr, aus Tomaten und Wasser
+bestehend, auch mit Salz oder anderen
+Würzzusätzen
+2002.
+Tomatenpulpe, mit einem Trockengehalt
+90 10 von 7 bis 10%
 2005.
-40 10
-51 10
+Hülsenfrüchte, ausgelöst, vorgekocht
+40 10 oder gedämpft, getrocknet,
+51 10 in Behältnissen von mehr als 5 kg
 90 11
 2008.
+Pulpen
 20 00
 30 10
 70 10
 70 90
 80 00
 2009.
-60 18
-
-Hülsenfrüchte, ausgelöst, vorgekocht
-oder gedämpft, getrocknet,
-in Behältnissen von mehr als 5 kg
-
-zur Herstellung von
-koch- oder tafelfertigen
-Suppen und Saucen
-
-4.50
-
-Pulpen
-
-zur Herstellung von
-Konfitüren, Marmeladen
-oder Fruchtgrundstoffen
-zur Weiterverarbeitung
-
-10.—
-
 Traubensaft, nicht eingedickt, nicht
-gegoren, ohne Zusatz von Alkohol, in
+60 18 gegoren, ohne Zusatz von Alkohol, in
 Behältnissen mit einem Fassungsvermögen von mehr als 3 l
-Hefesuspensionen «Metiozim»
-
-zur Herstellung von alkoholfreiem Traubensaft
-
-15.—
-
-zur Extraktion des pharmazeutischen Grundstoffes "S-adenosil-Lmetionina (SAMe)"
-zur Weiterverarbeitung
-
-1.—
-
 2102.
+Hefesuspensionen «Metiozim»
 10 99
-
 2103.
 Sojasauce
 10 00
@@ -1421,10 +1405,49 @@ Verarbeitungsweine, weisse oder rote
 Weizenkleie
 30 10
 30 10 Weizenmalzkleie, aromatisiert
-
-6
+2309.
+7
 
 14
+
+Tierfutterzubereitungen ohne Futterwert
+
+Verwendung
+
+zur Weiterverarbeitung
+und zum Abfüllen in luftdicht verschlossene Behältnisse von nicht mehr
+als 5 kg sowie zur industriellen Herstellung von
+Tomatenpulver
+zur Herstellung von
+Fertigsaucen
+zur Herstellung von
+koch- oder tafelfertigen
+Suppen und Saucen
+
+Zollansatz
+Fr. je 100 kg
+brutto
+
+frei
+
+frei
+4.50
+
+zur Herstellung von
+Konfitüren, Marmeladen
+oder Fruchtgrundstoffen
+zur Weiterverarbeitung
+
+10.—
+
+zur Herstellung von alkoholfreiem Traubensaft
+
+15.—
+
+zur Extraktion des pharmazeutischen Grundstoffes "S-adenosil-Lmetionina (SAMe)"
+zur Weiterverarbeitung
+
+1.—
 
 zur Herstellung von
 Mayonnaise, Salatsaucen
@@ -1442,21 +1465,19 @@ zu diätetischen Zwecken
 für die menschliche
 Ernährung
 zur Verwendung als Brotbackhilfsmittel
+zur Verwendung als
 
 2106.90 30 Waren aus der Europäischen Gemeinschaft Fr. 5.–.
 
-Zollansatz
-Fr. je 100 kg
-brutto
-
 10.—
 10.—
 
-20.—6
+20.—7
 4.—
 
 70.—
 70.—
+frei
 
 631.146.31
 
@@ -1466,8 +1487,6 @@ Tarifnummer
 
 Warenbezeichnung
 
-2309.
-Tierfutterzubereitungen ohne Futterwert
 *90 81
 *90 82
 *90 89
@@ -1513,7 +1532,6 @@ Nasse an- oder vorgegerbte Leder, mit
 
 Verwendung
 
-zur Verwendung als
 technischem Hilfsstoff
 für Tierfutter für Tiere der
 Rindvieh-, Schaf-,
@@ -1540,8 +1558,6 @@ zum Gerben
 Zollansatz
 Fr. je 100 kg
 brutto
-
-frei
 
 1.—
 1.50
@@ -1598,6 +1614,11 @@ Papier, glatt, unbedruckt, gebleicht, ohne
 12 00 mechanisch aufbereitete Fasern, einseitig
 mit Kaolin bestrichen, in Rollen oder
 Bogen
+4810.
+
+Kraftpappe, einseitig gestrichen
+39 00
+
 5007.
 10 00
 20 10
@@ -1613,8 +1634,8 @@ oder gefärbt
 
 Honan- und andere ähnliche ostasiatische
 Gewebe, ganz aus Wildseide, roh, abgekocht oder gebleicht
-Streichgarngewebe aus Wolle oder aus
 5111.
+Streichgarngewebe aus Wolle oder aus
 11 00 feinen Tierhaaren
 19 00
 90 00
@@ -1626,6 +1647,16 @@ Kammgarngewebe aus Wolle oder aus
 19 90
 90 10
 90 90
+5208.
+11 00/
+19 00
+5210.
+11 00/
+19 00
+5212.
+11 00
+
+16
 
 zur Herstellung von
 Papier und Pappe oder
@@ -1638,8 +1669,14 @@ geschäumten Polystyrolplatten zur Verwendung
 für den Displaymarkt
 oder als Standbaumaterial
 für Messen
+zur Herstellung von
+Verpackungen
 gewerbsmässige
 Stickerei
+
+Zollansatz
+Fr. je 100 kg
+brutto
 
 —.10
 —.35
@@ -1649,6 +1686,7 @@ Stickerei
 
 6.—
 
+frei
 150.—
 
 zum Färben oder
@@ -1667,21 +1705,9 @@ Stickerei
 25.—
 
 Batist-, Calicot-, Cambric-, Mousseline-, gewerbsmässige
-5208.
+Nansooc-, Percal- und Voilegewebe aus
 Stickerei
-11 00/ Nansooc-, Percal- und Voilegewebe aus
-19 00 Baumwolle, roh, mit einem Quadrat-metergewicht von nicht mehr als 60 g
-5210.
-11 00/
-19 00
-5212.
-11 00
-
-16
-
-Zollansatz
-Fr. je 100 kg
-brutto
+Baumwolle, roh, mit einem Quadrat-metergewicht von nicht mehr als 60 g
 
 50.—
 
@@ -1821,8 +1847,9 @@ Verwendung
 21 00
 31 00
 
-Gewebe aus synthetischen Filamentgarnen, roh, gebleicht, weiss mattiert
-oder gefärbt
+Gewebe aus synthetischen
+Filamentgarnen, roh, gebleicht, weiss
+mattiert oder gefärbt
 
 gewerbsmässige
 Stickerei
@@ -1935,17 +1962,12 @@ zur Herstellung von
 Teppichunterlagen
 Stück
 5911.
-Kardentücher, mit Kautschuk oder
-zur Herstellung von
-10 00 ähnlichen Massen als Zwischenlage oder Kratzengarnituren
-Auflage
+Kardentücher, mit Kautschuk oder ähnli- zur Herstellung von Krat10 00 chen Massen als Zwischenlage oder Auf- zengarnituren
+lage
 6309.
-Altwaren aus Spinnstoffen, mit
-zum Reissen oder zur
-00 00 beträchtlichen Gebrauchsspuren, lose oder Herstellung von
-in Ballen, Säcken oder ähnlichen
-Putzlappen
-Aufmachungen
+Altwaren aus Spinnstoffen, mit beträchtli- zum Reissen oder zur
+00 00 chen Gebrauchsspuren, lose oder in Ballen, Herstellung von PutzlapSäcken oder ähnlichen Aufmachungen
+pen
 6403.
 Schuhe
 zur Herstellung von
@@ -1991,7 +2013,6 @@ brutto
 38.—
 5.—
 –.03
-
 48.—
 27.—
 frei
