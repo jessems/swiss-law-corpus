@@ -3,174 +3,130 @@ jurisdiction: "LU"
 number: "788b"
 title: "Verordnung zum Gesetz über die Schiffssteuer"
 lang: "de"
-version: "1998-04-01"
-source: "https://www.lexfind.ch/tolv/59210/de"
+version: "2003-07-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/788b/versions/2505/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11207"
-format: "pdf"
+format: "lexwork"
 ---
 
-Verordnung
-zum Gesetz über die Schiffssteuer
-vom 10. März 1998*
+788b
+
+Verordnung<br>zum Gesetz über die Schiffssteuer
+
+vom 10.03.1998 (Stand 01.07.2003)
+
 Der Regierungsrat des Kantons Luzern,
-gestützt auf § 12 des Gesetzes über die Schiffssteuer vom 1. Dezember 199 7 1,
+
+gestützt auf § 12 des Gesetzes über die Schiffssteuer vom 1. Dezember 1997[^1],
+
 auf Antrag des Militär-, Polizei- und Umweltschutzdepartementes,
 
 beschliesst:
 
-I. Allgemeine Bestimmungen
-§1
+# 1 Allgemeine Bestimmungen
 
-Zuständigkeit
+###### § 1 Zuständigkeit
 
-Das Strassenverkehrsamt ist zuständig für den Vollzug des Gesetzes über die Schiffssteuer, soweit nicht ausdrücklich eine andere Behörde als
-zuständig erklärt wird.
+<sup>1</sup> Das Strassenverkehrsamt ist zuständig für den Vollzug des Gesetzes über die Schiffssteuer, soweit nicht ausdrücklich eine andere Behörde als zuständig erklärt wird.
 
-§2
+###### § 2 Automatisierte Verfügungen
 
-Automatisierte Verfügungen
+<sup>1</sup> Automatisierte Schiffssteuer- und Gebührenverfügungen erfordern keine Unterschrift.
 
-Automatisierte Schiffssteuer- und Gebührenverfügungen erfordern keine Unterschrift.
+# 2 Steuerveranlagung
 
-II. Steuerveranlagung
-§3
+###### § 3 Berechnung
 
-Berechnung
+<sup>1</sup> Massgebend für die Steuerberechnung sind die im Schiffsausweis eingetragenen Angaben über die Antriebsleistung der Verbrennungsmotoren in Kilowatt (kW), die Schiffslänge, die maximale Nutzlast und die Zahl der Sitzplätze.
 
-Massgebend für die Steuerberechnung sind die im Schiffsausweis eingetragenen Angaben über die
-Antriebsleistung der Verbrennungsmotoren in Kilowatt (kW), die Schiffslänge, die maximale Nutzlast und
-die Zahl der Sitzplätze.
-1
+<sup>2</sup> Die Steuerbeträge werden auf ganze Franken berechnet, wobei Bruchteile bis 49 Rappen abgerundet und Bruchteile ab 50 Rappen aufgerundet werden.
 
-Die Steuerbeträge werden auf ganze Franken berechnet, wobei Bruchteile bis 49 Rappen abgerundet und
-Bruchteile ab 50 Rappen aufgerundet werden.
-2
+###### § 4 Steueranpassung
 
-§4
+<sup>1</sup> Werden am Schiff meldepflichtige Veränderungen vorgenommen, die sich auf die Höhe der Steuer auswirken, wird die Steuer ab Monatsbeginn der Veränderung angepasst.
 
-Steueranpassung
+###### § 5 Verrechnung
 
-Werden am Schiff meldepflichtige Veränderungen vorgenommen, die sich auf die Höhe der Steuer auswirken, wird die Steuer ab
-Monatsbeginn der Veränderung angepasst.
+<sup>1</sup> Beim Wechsel des Schiffs werden die für den Rest der Steuerperiode bereits bezahlten Steuern angerechnet.
 
-§5
-1
+<sup>2</sup> Beim Halterwechsel werden bereits bezahlte Steuern nur mit schriftlicher Zustimmung der bisherigen den neuen Halterinnen und Haltern gutgeschrieben.
 
-Verrechnung
+###### § 6 Standortverlegung in einen andern Kanton
 
-Beim Wechsel des Schiffs werden die für den Rest der Steuerperiode bereits bezahlten Steuern angerechnet.
+<sup>1</sup> Wird der Standort eines Schiffs während der Steuerperiode in einen andern Kanton verlegt, wird die Schiffssteuer anteilsmässig zurückerstattet. Die Steuerpflicht endet in diesem Fall am letzten Tag des Monat vor dem Monat, in dem das Schiff verlegt wird.
 
-Beim Halterwechsel werden bereits bezahlte Steuern nur mit schriftlicher Zustimmung der bisherigen den
-neuen Halterinnen und Haltern gutgeschrieben.
-2
+###### § 7 Anspruch auf Steuerbefreiung
 
-§6
+<sup>1</sup> Halterinnen und Halter von Schiffen, die vorwiegend zur Ausübung der Berufsfischerei verwendet werden, und von Segeljollen, die von Clubs zur Jugendsportförderung eingesetzt werden, haben ihren Anspruch auf Steuerbefreiung beim Strassenverkehrsamt geltend zu machen.
 
-Standortverlegung in einen andern Kanton
+# 3 Steuerbezug
 
-Wird der Standort eines Schiffs während der Steuerperiode in einen andern Kanton verlegt, wird die Schiffssteuer anteilsmässig zurückerstattet.
-Die Steuerpflicht endet in diesem Fall am letzten Tag des Monat vor dem Monat, in dem das Schiff verlegt wird.
+###### § 8 Rechnungsstellung
 
-§7
+<sup>1</sup> Das Strassenverkehrsamt stellt Rechnung.
 
-Anspruch auf Steuerbefreiung
+<sup>2</sup> Steuerpflichtige, die mit der Steuerrechnung nicht einverstanden sind, können innert 30 Tagen seit Rechnungsstellung verlangen, dass die Steuer in einem beschwerdefähigen Entscheid veranlagt wird.
 
-Halterinnen und Halter von Schiffen, die vorwiegend zur Ausübung der Berufsfischerei verwendet werden, und von Segeljollen, die von Clubs
-zur Jugendsportförderung eingesetzt werden, haben ihren Anspruch auf Steuerbefreiung beim Strassenverkehrsamt geltend zu machen.
+###### § 9 Zahlungsfrist
 
-III. Steuerbezug
-§8
-1
+<sup>1</sup> Die Zahlungsfrist für Steuerrechnungen beträgt 30 Tage.
 
-Rechnungsstellung
+###### § 10 Zahlungsverzug
 
-Das Strassenverkehrsamt stellt Rechnung.
+<sup>1</sup> Steuerpflichtigen, welche die Steuerrechnung nicht innert 30 Tagen seit Fälligkeit begleichen, werden nach erfolgloser Mahnung der Schiffsausweis und die Kontrollschilder entzogen oder verweigert.
 
-Steuerpflichtige, die mit der Steuerrechnung nicht einverstanden sind, können innert 30 Tagen seit
-Rechnungsstellung verlangen, dass die Steuer in einem beschwerdefähigen Entscheid veranlagt wird.
-2
+###### § 11 Verjährung
 
-§9
+<sup>1</sup> Die Forderungen verjähren fünf Jahre nach Ablauf des Kalenderjahrs, in dem sie fällig wurden.
 
-Zahlungsfrist
+<sup>2</sup> Irrtümlich bezahlte Schiffssteuern können innert fünf Jahren zurückgefordert werden.
 
-Die Zahlungsfrist für Steuerrechnungen beträgt 30 Tage.
+###### § 12 Kleinbeträge
 
-§ 10
+<sup>1</sup> Forderungen von weniger als 5 Franken werden nicht in Rechnung gestellt. Steuerguthaben von weniger als 5 Franken (nach Abzug der Zustellspesen) werden nicht zurückerstattet.
 
-Zahlungsverzug
+# 4 Verwendung der zweckgebundenen Einnahmen
 
-Steuerpflichtigen, welche die Steuerrechnung nicht innert 30 Tagen seit Fälligkeit begleichen, werden nach erfolgloser Mahnung der
-Schiffsausweis und die Kontrollschilder entzogen oder verweigert.
+###### § 13 Grundsatz
 
-§ 11
+<sup>1</sup> Der Kanton leistet aus dem Fonds der zweckgebundenen Steuereinnahmen Beiträge an die Erstellung, die Sanierung und den Unterhalt von Anlagen und Einrichtungen, welche von allen Schiffsführerinnen und -führern unentgeltlich oder höchstens zu den Selbstkosten benützt werden dürfen.
 
-Verjährung
+###### § 14 Beitragshöhe
 
-1
+<sup>1</sup> Für die Höhe der Beiträge sind Lage, Bedeutung, Benützbarkeit, Grösse und Nutzen der Anlagen und Einrichtungen massgebend.
 
-Die Forderungen verjähren fünf Jahre nach Ablauf des Kalenderjahrs, in dem sie fällig wurden.
+###### § 15 Verfahren
 
-2
+<sup>1</sup> Beitragsgesuche sind zusammen mit den erforderlichen Bewilligungen und dem Kostenvoranschlag vor Ausführung des Projekts an das Justiz- und Sicherheitsdepartement[^2] zu richten. Dieses bestimmt die anrechenbaren Kosten.
 
-Irrtümlich bezahlte Schiffssteuern können innert fünf Jahren zurückgefordert werden.
+###### § 16 Zuständigkeit
 
-§ 12
+<sup>1</sup> Für die Zusicherung von Staatsbeiträgen bis zu 50 000 Franken ist das Justiz- und Sicherheitsdepartement zuständig. Über höhere Beiträge entscheidet der Regierungsrat.
 
-Kleinbeträge
+# 5 Schlussbestimmungen
 
-Forderungen von weniger als 5 Franken werden nicht in Rechnung gestellt. Steuerguthaben von weniger als 5 Franken (nach Abzug der
-Zustellspesen) werden nicht zurückerstattet.
+###### § 17 Aufhebung bisherigen Rechts
 
-IV. Verwendung der zweckgebundenen Einnahmen
-§ 13
+<sup>1</sup> Die Verordnung zum Gesetz über die Schiffssteuer vom 31. März 1987[^3] wird aufgehoben.
 
-Grundsatz
+###### § 18 Inkrafttreten
 
-Der Kanton leistet aus dem Fonds der zweckgebundenen Steuereinnahmen Beiträge an die Erstellung, die Sanierung und den Unterhalt von
-Anlagen und Einrichtungen, welche von allen Schiffsführerinnen und -führern unentgeltlich oder höchstens zu den Selbstkosten benützt werden
-dürfen.
+<sup>1</sup> Die Verordnung tritt am 1. April 1998 in Kraft. Sie ist zu veröffentlichen.
 
-§ 14
+G 1998 83
 
-Beitragshöhe
+# Änderungstabelle - nach Paragraf
 
-Für die Höhe der Beiträge sind Lage, Bedeutung, Benützbarkeit, Grösse und Nutzen der Anlagen und Einrichtungen massgebend.
+| Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| Erlass | 10.03.1998 | 01.04.1998 | Erstfassung | G 1998 83 |
 
-§ 15
+# Änderungstabelle - nach Beschlussdatum
 
-Verfahren
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 10.03.1998 | 01.04.1998 | Erlass | Erstfassung | G 1998 83 |
 
-Beitragsgesuche sind zusammen mit den erforderlichen Bewilligungen und dem Kostenvoranschlag vor Ausführung des Projekts an das
-Militär-, Polizei- und Umweltschutzdepartement zu richten. Dieses bestimmt die anrechenbaren Kosten.
-
-§ 16
-
-Zuständigkeit
-
-Für die Zusicherung von Staatsbeiträgen bis zu 50 000 Franken ist das Militär-, Polizei- und Umweltschutzdepartement zuständig. Über höhere
-Beiträge entscheidet der Regierungsrat.
-
-V. Schlussbestimmungen
-§ 17
-
-Aufhebung bisherigen Rechts
-2
-
-Die Verordnung zum Gesetz über die Schiffssteuer vom 31. März 198 7 2 wird aufgehoben.
-
-§ 18
-
-Inkrafttreten
-
-Die Verordnung tritt am 1. April 1998 in Kraft. Sie ist zu veröffentlichen.
-
-Luzern, 10. März 1998
-
-Im Namen des Regierungsrates
-Der Schultheiss: Paul Huber
-Der Staatsschreiber: Viktor Baumeler
-
-* G 1998 83
-1 SRL Nr. 788a. Auf dieses Gesetz wird im folgenden nicht mehr hingewiesen.
-2 G 1987 116 (SRL Nr. 788b)
+[^1]: SRL Nr. 788a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^2]: Departementsbezeichnung in den §§ 15 und 16 gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89).
+[^3]: G 1987 116 (SRL Nr. 788b)
