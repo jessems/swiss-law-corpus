@@ -4,8 +4,8 @@ sr: "173.111.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1979/46_46_46"
 title: "Règlement du Tribunal fédéral du 14 décembre 1978"
 lang: "fr"
-version: "2004-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/46_46_46/20040401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1979-46_46_46-20040401-fr-pdf-a.pdf"
+version: "2004-11-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/46_46_46/20041125/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1979-46_46_46-20041125-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ du Tribunal fédéral
 
 173.111.1
 
-du 14 décembre 1978 (Etat le 11 mai 2004)
+du 14 décembre 1978 (Etat le 1er février 2005)
 
 Le Tribunal fédéral,
 vu la loi fédérale d’organisation judiciaire du 16 décembre 19431 (OJ),
@@ -268,7 +268,8 @@ et travailleur sont régis par le droit public;
 
 des actions de droit administratif (sous réserve de la compétence de la première cour civile);
 
-4.13 des autres recours de droit administratif dans les domaines qui ne sont pas attribués à une autre section du Tribunal ni au Tribunal fédéral des assurances.
+4.13 des autres recours de droit administratif dans les domaines qui ne sont pas
+attribués à une autre section du Tribunal ni au Tribunal fédéral des assurances.
 5.
 
 ... 14
@@ -327,9 +328,9 @@ Nouvelle teneur selon le ch. I de l’O du TF du 23 mars 2004 (RO 2004 2343).
 Autorités judiciaires fédérales
 
 ainsi que des contestations suivantes:
-– les contestations de droit privé mentionnées à l’art. 69, 1er al., let. a, de
-la loi du 23 décembre 1953 sur la Banque nationale19, qui portent sur
-des matières régies par le droit civil fédéral,
+– les contestations de droit privé mentionnées à l’art. 69, al. 1, let. a, de la
+loi du 23 décembre 1953 sur la Banque nationale19, qui portent sur des
+matières régies par le droit civil fédéral,
 – les contestations déférées au Tribunal par les art. 26 et 44 de la loi fédérale du 25 septembre 1917 concernant la constitution de gages sur les
 entreprises de chemin de fer et de navigation et la liquidation forcée de
 ces entreprises20, en tant qu’elles portent sur les matières visées au
@@ -434,7 +435,7 @@ créanciers ou pour les annuler,
 
 –
 
-pour déclarer des concordats obligatoires en vertu de l’art. 3, 4e al., de la loi
+pour déclarer des concordats obligatoires en vertu de l’art. 3, al. 4, de la loi
 fédérale du 4 décembre 1947 réglant la poursuite pour dettes contre les
 communes et autres collectivités de droit public cantonal29.
 
@@ -442,7 +443,7 @@ RS 291
 Nouvelle teneur selon le ch. I de l’O du TF du 23 mars 2004 (RO 2004 2343).
 Nouvelle teneur selon le ch. I de l’O du TF du 23 mars 2004 (RO 2004 2343).
 RS 742.211
-RS 952.831
+[RS 10 383; RO 1971 1176, 1996 2929. RO 2004 3403]
 RS 282.11
 
 7
@@ -477,9 +478,9 @@ la surveillance du commissaire;
 c. la nomination, la direction et la surveillance du commissaire chargé de
 la vente, selon l’art. 48;
 
-4.34 connaît des recours au sens de l’art. 53, 2e al., du règlement d’exécution du
-30 août 1961 de la loi sur les banques et les caisses d’épargne35, sous réserve
-de la compétence de la deuxième Cour civile.
+4.34 connaît des recours au sens de l’art. 53, al. 2, du règlement d’exécution du 30
+août 1961 de la loi sur les banques et les caisses d’épargne35, sous réserve de
+la compétence de la deuxième Cour civile.
 2 Elle est chargée des affaires incombant au Tribunal fédéral comme autorité de
 
 haute surveillance en matière de poursuite pour dettes et de faillite.
@@ -509,7 +510,7 @@ Nouvelle teneur selon l’O du TF du 24 nov. 1992 (RO 1993 3165).
 RS 282.11
 RS 742.211
 Introduit par l’O du TF du 24 nov. 1992 (RO 1993 3165).
-RS 952.821
+[RO 1961 703, 1972 832. RO 2004 2779]
 Nouvelle teneur selon l’O du TF du 24 nov. 1992 (RO 1993 3165).
 Nouvelle teneur selon le ch. I de l’O du TF du 23 mars 2004 (RO 2004 2343).
 RS 312.0
@@ -693,15 +694,16 @@ les compétences suivantes:
 1.
 
 procéder aux nominations confiées au Tribunal fédéral par d’autres lois que
-la loi fédérale d’organisation judiciaire (art. 11, 1er al., let. a, OJ);
+la loi fédérale d’organisation judiciaire (art. 11, al. 1, let. a, OJ);
 
 2.
 
-adopter les ordonnances, règlements et circulaires destinés aux autorités cantonales (art. 11, 1er al., let. d, OJ);
+adopter les ordonnances, règlements et circulaires destinés aux autorités cantonales (art. 11, al. 1, let. d, OJ);
 
 3.
 
-édicter le règlement du Tribunal fédéral (art. 8, 14, 1er al., OJ) ainsi que le tarif des dépens (art. 160 OJ) et des émoluments de justice;
+édicter le règlement du Tribunal fédéral (art. 8, 14, al. 1, OJ) ainsi que le tarif
+des dépens (art. 160 OJ) et des émoluments de justice;
 
 4.
 
@@ -715,7 +717,7 @@ OJ);
 6.
 
 résoudre les problèmes juridiques intéressant l’ensemble du tribunal (art. 16,
-1er al., OJ);
+al. 1, OJ);
 
 Abrogés par l’O du TF du 24 nov. 1992 (RO 1993 3165).
 Introduit par l’O du TF du 6 sept. 1990, en vigueur depuis le 1er janv. 1991
@@ -743,7 +745,7 @@ approuver le rapport de gestion;
 9.
 
 décider du contenu des prises de position particulièrement importantes et statuer sur les questions administratives touchant chaque juge personnellement
-ainsi que des propositions à soumettre à l’Assemblée fédérale (art. 11, 1er al.,
+ainsi que des propositions à soumettre à l’Assemblée fédérale (art. 11, al. 1,
 let. b, OJ).
 
 2 Chaque membre peut demander qu’une autre affaire administrative soit traitée par
@@ -815,15 +817,28 @@ Conférence des présidents57
 
 Art. 2358
 
-Composition
+Composition et votes
 
-La conférence des présidents est composée des présidents des deux cours de droit
-public, des deux cours civiles et de la cour de cassation pénale.
+1 La Conférence des présidents est composée du président du Tribunal fédéral et des
+
+présidents des deux cours de droit public, des deux cours civiles et de la cour de
+cassation pénale.
+2 Lorsque le président du Tribunal fédéral n’assume pas la présidence d’une cour, les
+
+décisions se prennent comme suit: si le vote du président du Tribunal fédéral et celui
+du président de la cour à laquelle celui-ci appartient coïncident, leurs deux voix
+comptent pour une; si leurs votes diffèrent et qu’il y a égalité des voix, le vote du
+président du Tribunal fédéral est déterminant.
 Art. 2459
 
 Compétences
 
 La conférence des présidents a les compétences suivantes:
+
+57
+58
+59
+
 1.
 
 attribuer les juges suppléants aux sections;
@@ -843,7 +858,7 @@ entre les sections;
 
 5.
 
-accorder des congés aux membres du tribunal (art. 20, 2e al., OJ);
+accorder des congés aux membres du tribunal (art. 20, al. 2, OJ);
 
 6.
 
@@ -863,7 +878,18 @@ des associations internationales;
 
 adopter des directives pour l’accréditation des journalistes.
 
+Introduit par l’O du TF du 6 sept. 1990, en vigueur depuis le 1er janv. 1991
+(RO 1991 378).
+Nouvelle teneur selon l’O du TF du 25 nov. 2004 (RO 2005 483).
+Nouvelle teneur selon l’O du TF du 6 sept. 1990, en vigueur depuis le 1er janv. 1991
+(RO 1991 378).
+
+13
+
+173.111.1
 Art. 2560
+
+Autorités judiciaires fédérales
 
 Collaboration avec la commission administrative
 
@@ -871,27 +897,6 @@ Collaboration avec la commission administrative
 
 toute décision de principe touchant directement à la conduite de l’activité judiciaire
 du tribunal.
-
-57
-58
-59
-60
-
-Introduit par l’O du TF du 6 sept. 1990, en vigueur depuis le 1er janv. 1991
-(RO 1991 378).
-Nouvelle teneur selon l’O du TF du 6 sept. 1990, en vigueur depuis le 1er janv. 1991
-(RO 1991 378).
-Nouvelle teneur selon l’O du TF du 6 sept. 1990, en vigueur depuis le 1er janv. 1991
-(RO 1991 378).
-Nouvelle teneur selon l’O du TF du 6 sept. 1990, en vigueur depuis le 1er janv. 1991
-(RO 1991 378).
-
-13
-
-173.111.1
-
-Autorités judiciaires fédérales
-
 2 Avant de procéder à la répartition des greffiers, secrétaires et collaborateurs juristes
 
 entre les sections, la conférence des présidents sollicite l’accord de la commission
@@ -923,7 +928,9 @@ Art. 2765
 Attributions
 
 La commission administrative a les compétences suivantes:
+1.
 
+60
 61
 62
 63
@@ -933,16 +940,11 @@ La commission administrative a les compétences suivantes:
 
 14
 
-1.
-
 elle exerce la haute surveillance de l’administration pour autant qu’elle ne relève pas de la cour plénière ou de la conférence des présidents. Elle contrôle
 l’activité du secrétaire général;66
 
-2.
-
-elle planifie la maîtrise du volume des affaires et prend les mesures nécessaires à cet effet. Elle assure le recrutement, la formation et la promotion des
-collaborateurs juristes et veille à ce que les prestations des services scientifiques et administratifs répondent aux besoins du tribunal.
-
+Nouvelle teneur selon l’O du TF du 6 sept. 1990, en vigueur depuis le 1er janv. 1991
+(RO 1991 378).
 Nouvelle teneur selon l’O du TF du 8 déc. 1992 (RO 1993 3165).
 Introduit par l’O du TF du 6 sept. 1990, en vigueur depuis le 1er janv. 1991
 (RO 1991 378).
@@ -955,9 +957,14 @@ Nouvelle teneur de la phrase selon l’O du TF du 8 déc. 1992 (RO 1993 3165).
 
 Règlement du Tribunal fédéral
 
-Art. 2867
+2.
 
 173.111.1
+
+elle planifie la maîtrise du volume des affaires et prend les mesures nécessaires à cet effet. Elle assure le recrutement, la formation et la promotion des
+collaborateurs juristes et veille à ce que les prestations des services scientifiques et administratifs répondent aux besoins du tribunal.
+
+Art. 2867
 
 Compétences
 
@@ -971,7 +978,9 @@ l’Assemblée fédérale à leur sujet;
 
 ... 68
 
-3.69 de traiter toutes autres questions administratives non attribuées ou déléguées
+3.69
+
+de traiter toutes autres questions administratives non attribuées ou déléguées
 à d’autres organes, au secrétaire général ou à d’autres fonctionnaires.
 
 Chapitre 870 Chancellerie et services scientifiques
@@ -994,15 +1003,11 @@ de sécurité;
 
 la responsabilité des bâtiments (utilisation, construction, location);
 
-3.72
-
-l’adoption de directives et de règles communes pour l’établissement des dossiers;
-
+3.72 l’adoption de directives et de règles communes pour l’établissement des dossiers;
 4.73 la préparation du budget et des contrôles de l’administration des finances;
 5.74 les publications ainsi que les relations publiques et sociales;
 6.75 l’exécution des décisions de la cour plénière, de la conférence des présidents
 et de la commission administrative;
-
 67
 68
 69
@@ -1050,7 +1055,7 @@ ministratives.79
 –
 
 avec le président du tribunal dans les affaires qui relèvent de la compétence
-de l’ensemble du tribunal ou de la conférence des présidents ou encore lorsque le président représente le tribunal à l’extérieur (art. 22, 2e al.);
+de l’ensemble du tribunal ou de la conférence des présidents ou encore lorsque le président représente le tribunal à l’extérieur (art. 22, al. 2);
 
 –
 
@@ -1071,11 +1076,16 @@ sont destinés au sujet de procédures pendantes. Le tribunal fournit des presta
 service supplémentaires aux journalistes qui travaillent principalement dans le domaine de la justice fédérale.
 3 Les directives en matière d’accréditation règlent les modalités d’application.
 
+Chapitre 981 Surveillance
+Art. 32
+abrogé
+
 76
 77
 78
 79
 80
+81
 
 16
 
@@ -1087,14 +1097,14 @@ vigueur depuis le 1er janv. 2002 (RS 172.220.114).
 Nouvelle teneur selon l’O du TF du 8 déc. 1992 (RO 1993 3165).
 Nouvelle teneur selon le ch. I de l’O du TF du 14 janv. 1994, en vigueur depuis le
 1er mars 1994 (RO 1994 294).
+Introduit par l’O du TF du 6 sept. 1990 (RO 1991 378). Nouvelle teneur selon l’art. 88
+ch. 1 de l’O du 27 août 2001 sur le personnel du Tribunal fédéral, en vigueur depuis le
+1er janv. 2002 (RS 172.220.114).
 
 Règlement du Tribunal fédéral
 
 173.111.1
 
-Chapitre 981 Surveillance
-Art. 32
-abrogé
 Art. 33
 Les présidents des sections surveillent les greffiers et les autres collaborateurs affectés à leur section, pour autant que cette surveillance n’incombe pas au Secrétaire général ou aux cadres qui lui sont subordonnés.
 
@@ -1123,8 +1133,13 @@ La Commission de recours statue sur les contestations prévues par l’art. 16 d
 l’ordonnance du Tribunal fédéral du 27 septembre 1999 portant application de la loi
 fédérale sur l’archivage87, par l’art. 19 des directives du 24 août 1994 concernant la
 chronique de l’activité judiciaire du Tribunal fédéral88 et par l’art. 81 de l’ordonnance du 27 août 2001 sur le personnel du Tribunal fédéral89.
+Art. 36
 
-81
+Procédure
+
+La procédure de recours est réglée conformément aux dispositions de la loi fédérale
+du 20 décembre 1968 sur la procédure administrative90 (art. 1, al. 2, let. b et art. 44
+ss).
 
 82
 83
@@ -1134,10 +1149,8 @@ chronique de l’activité judiciaire du Tribunal fédéral88 et par l’art. 81
 87
 88
 89
+90
 
-Introduit par l’O du TF du 6 sept. 1990 (RO 1991 378). Nouvelle teneur selon l’art. 88
-ch. 1 de l’O du 27 août 2001 sur le personnel du Tribunal fédéral, en vigueur depuis le
-1er janv. 2002 (RS 172.220.114).
 Introduit par l’O du TF du 6 sept. 1990, en vigueur depuis le 1er janv. 1991
 (RO 1991 378).
 Nouvelle teneur selon l’art. 17 ch. 1 de l’O du TF du 27 sept. 1999 portant application de
@@ -1150,19 +1163,13 @@ fédéral, en vigueur depuis le 1er janv. 2002 (RS 172.220.114).
 RS 152.21
 RS 173.111.18
 RS 172.220.114
+RS 172.021
 
 17
 
 173.111.1
-Art. 36
 
 Autorités judiciaires fédérales
-
-Procédure
-
-La procédure de recours est réglée conformément aux dispositions de la loi fédérale
-du 20 décembre 1968 sur la procédure administrative90 (art. 1er, 2e al., let. b et art. 44
-et s.).
 
 Dispositions finales91
 Art. 3792
@@ -1181,7 +1188,6 @@ Dispositions finales de la modification du 6 septembre 199095
 du 6 juillet 1932 concernant la chancellerie du Tribunal fédéral97 sont abrogés.
 2 La présente modification entre en vigueur le 1er janvier 1991.
 
-90
 91
 92
 93
@@ -1192,7 +1198,6 @@ du 6 juillet 1932 concernant la chancellerie du Tribunal fédéral97 sont abrog�
 
 18
 
-RS 172.021
 Anciennement avant l’art. 26.
 Introduit par l’O du TF du 6 sept. 1990, en vigueur depuis le 1er janv. 1991
 (RO 1991 378).
