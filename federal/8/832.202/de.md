@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/38_38_38"
 title: "Verordnung vom 20. Dezember 1982 über die Unfallversicherung (UVV)"
 short: "UVV"
 lang: "de"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/38_38_38/20000101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-38_38_38-20000101-de-pdf-a.pdf"
+version: "2001-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/38_38_38/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-38_38_38-20010101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 832.202
 
 (UVV)
-vom 20. Dezember 1982 (Stand am 30. November 1999)
+vom 20. Dezember 1982 (Stand am 19. Dezember 2000)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Unfallversicherungsgesetz (Gesetz/UVG)1
@@ -101,15 +101,12 @@ schen Missionen in der Schweiz und der ständigen Missionen bei internationalen
 Organisationen in der Schweiz und die Berufskonsularbeamten in der Schweiz sowie die Familienglieder dieser Personen, die im gleichen Haushalt leben und nicht
 schweizerischer Herkunft sind.
 2 Übt eine solche Person in der Schweiz eine unselbständige Erwerbstätigkeit zur
-
 Erlangung eines persönlichen Verdienstes aus, so ist sie bei dieser Tätigkeit für Berufsunfälle und Unfälle auf dem Arbeitsweg versichert.
 3 Die Mitglieder des Verwaltungs- und des technischen Personals sowie des Dienst-
 
 personals der diplomatischen Missionen und der ständigen Missionen sowie die
 konsularischen Angestellten und die Mitglieder des Dienstpersonals der konsularischen Posten sind nur versichert, wenn die diplomatische oder ständige Mission
-oder der konsularische Posten dies beim Bundesamt für Sozialversicherung
-(Bundesamt) beantragt und sich bereit erklärt, die dem Arbeitgeber durch das Gesetz
-6
+oder der konsularische Posten dies beim Bundesamt für Sozialversicherung (Bundesamt) beantragt und sich bereit erklärt, die dem Arbeitgeber durch das Gesetz auf6
 7
 8
 9
@@ -136,15 +133,13 @@ Eingefügt durch Ziff. I der V vom 15. Dez. 1997 (AS 1998 151).
 
 Verordnung
 
-auferlegten Verpflichtungen zu erfüllen. Das Gesuch soll in all jenen Fällen gestellt
+erlegten Verpflichtungen zu erfüllen. Das Gesuch soll in all jenen Fällen gestellt
 werden, in denen diese Personen schweizerischer Herkunft sind oder ihren Wohnsitz
 in der Schweiz haben. Der Antrag kann auch durch ein Mitglied der diplomatischen
 oder ständigen Mission oder des konsularischen Postens für die Personen gestellt
 werden, die in seinem persönlichen Dienst stehen und nicht schon nach dem Gesetz
 versichert sind.
-4 Übt eine in Absatz 3 erwähnte Person in der Schweiz eine unselbständige Erwerbs-
-
-tätigkeit zur Erlangung eines persönlichen Verdienstes aus, so ist sie für diese Tätigkeit nach Gesetz versichert.
+4 Übt eine in Absatz 3 erwähnte Person in der Schweiz eine unselbständige Erwerbstätigkeit zur Erlangung eines persönlichen Verdienstes aus, so ist sie für diese Tätigkeit nach Gesetz versichert.
 5 Die Beamten der internationalen Organisationen des Völkerrechtes in der Schweiz
 
 sind nicht versichert. Versichert sind die Personen, die von einer solchen Organisation beschäftigt werden, ohne dass ihnen diese einen gleichwertigen Schutz gegen
@@ -155,7 +150,7 @@ Entsandte Arbeitnehmer
 
 Die Versicherung wird nicht unterbrochen, wenn ein Arbeitnehmer unmittelbar vor
 seiner Entsendung ins Ausland in der Schweiz obligatorisch versichert war und
-weiterhin zu einem Arbeitgeber mit Wohnsitz oder Sitz in der Schweiz in einem Arbeitsverhältnis bleibt und diesem gegenüber einen Lohnanspruch hat. Die Weiterdauer der Versicherung beträgt zwei Jahre. 15 Sie kann auf Gesuch hin vom Versicherer bis auf insgesamt sechs Jahre verlängert werden.
+weiterhin zu einem Arbeitgeber mit Wohnsitz oder Sitz in der Schweiz in einem Arbeitsverhältnis bleibt und diesem gegenüber einen Lohnanspruch hat. Die Weiterdauer der Versicherung beträgt zwei Jahre.15 Sie kann auf Gesuch hin vom Versicherer bis auf insgesamt sechs Jahre verlängert werden.
 Art. 5
 
 Transportbetriebe und öffentliche Verwaltungen
@@ -303,7 +298,7 @@ Trommelfellverletzungen.
 3 Keine Körperschädigung im Sinne von Absatz 2 stellen nicht unfallbedingte Schä-
 
 den an Sachen dar, welche infolge einer Krankheit eingesetzt wurden und einen
-Körperteil oder eine Körperfunktion ersetzen. 19
+Körperteil oder eine Körperfunktion ersetzen.19
 Art. 10
 
 Weitere Körperschädigungen
@@ -426,8 +421,8 @@ Verordnung
 
 199521 über die Krankenversicherung zugelassene Person oder Organisation durchgeführt wird.22
 2 Ausnahmsweise kann der Versicherer auch Beiträge an eine Hauspflege durch eine
-
 nicht zugelassene Person gewähren.
+
 Art. 19
 
 Hilfsmittel
@@ -523,10 +518,9 @@ Massgebender Lohn für das Taggeld in Sonderfällen
 1 Bezieht der Versicherte wegen Militärdienst, Zivildienst, Zivilschutzdienst, Unfall,
 
 Krankheit, Mutterschaft oder Kurzarbeit keinen oder einen verminderten Lohn, so
-wird der Verdienst berücksichtigt, den er ohne Militärdienst, Zivildienst, Zivilschutzdienst, Unfall, Krankheit, Mutterschaft oder Kurzarbeit erzielt hätte. 29
+wird der Verdienst berücksichtigt, den er ohne Militärdienst, Zivildienst, Zivilschutzdienst, Unfall, Krankheit, Mutterschaft oder Kurzarbeit erzielt hätte.29
 2 ...30
 3 Übt der Versicherte keine regelmässige Erwerbstätigkeit aus oder unterliegt sein
-
 Lohn starken Schwankungen, so wird auf einen angemessenen Durchschnittslohn
 pro Tag abgestellt.
 4 Für einen Versicherten, der während einer Saisonbeschäftigung einen Unfall erlei-
@@ -706,9 +700,7 @@ berufliche Ausbildung nicht aufnehmen oder eine begonnene Ausbildung nicht absch
 
 ausüben, ist der Invaliditätsgrad entsprechend der Behinderung in sämtlichen Tätigkeiten zu bestimmen. Übt der Versicherte neben der unselbständigen eine nicht nach
 dem Gesetz versicherte oder eine nicht entlöhnte Tätigkeit aus, so wird die Behinderung in diesen Tätigkeiten nicht berücksichtigt.
-3 War die Leistungsfähigkeit des Versicherten aufgrund einer nicht versicherten Ge-
-
-sundheitsschädigung vor dem Unfall dauernd herabgesetzt, so ist für die Bestimmung des Invaliditätsgrades der Lohn, den er aufgrund der vorbestehenden verminderten Leistungsfähigkeit zu erzielen imstande wäre, dem Einkommen gegenüber zu
+3 War die Leistungsfähigkeit des Versicherten aufgrund einer nicht versicherten Gesundheitsschädigung vor dem Unfall dauernd herabgesetzt, so ist für die Bestimmung des Invaliditätsgrades der Lohn, den er aufgrund der vorbestehenden verminderten Leistungsfähigkeit zu erzielen imstande wäre, dem Einkommen gegenüber zu
 stellen, das er trotz der Unfallfolgen und der vorbestehenden Beeinträchtigung erzielen könnte.40
 4 Nimmt ein Versicherter nach dem Unfall die Erwerbstätigkeit altershalber nicht
 
@@ -742,7 +734,6 @@ der IV über die berufliche Eingliederung erst später gefällt, so wird vom Abs
 der ärztlichen Behandlung an vorübergehend eine Rente ausgerichtet; diese wird
 aufgrund der in diesem Zeitpunkt bestehenden Erwerbsunfähigkeit festgesetzt. Der
 Anspruch erlischt:
-
 40
 41
 
@@ -880,9 +871,7 @@ hangs 3.
 
 ren Unfällen zusammen, so wird die Integritätsentschädigung nach der gesamten Beeinträchtigung festgesetzt. Die Gesamtentschädigung darf den Höchstbetrag des versicherten Jahresverdienstes nicht übersteigen. Bereits nach dem Gesetz bezogene
 Entschädigungen werden prozentual angerechnet.
-4 Voraussehbare
-
-Verschlimmerungen des Integritätsschadens werden angemessen
+4 Voraussehbare Verschlimmerungen des Integritätsschadens werden angemessen
 berücksichtigt. Revisionen sind nur im Ausnahmefall möglich, wenn die Verschlimmerung von grosser Tragweite ist und nicht voraussehbar war.45
 
 45
@@ -910,7 +899,6 @@ Höhe
 
 das Sechsfache, bei Hilflosigkeit mittleren Grades das Vierfache und bei Hilflosigkeit leichten Grades das Doppelte des Höchstbetrages des versicherten Tagesverdienstes.
 2 Die Hilflosigkeit gilt als schwer, wenn der Versicherte vollständig hilflos ist. Dies
-
 ist der Fall, wenn er in allen alltäglichen Lebensverrichtungen regelmässig in erheblicher Weise auf die Hilfe Dritter angewiesen ist und überdies der dauernden Pflege
 oder der persönlichen Überwachung bedarf.
 3 Die Hilflosigkeit gilt als mittelschwer, wenn der Versicherte trotz der Abgabe von
@@ -1005,7 +993,6 @@ Waisenrenten der AHV voll berücksichtigt.
 wird nur die Differenz zwischen der vor dem Unfall gewährten Rente und der neuen
 Leistung in die Komplementärrentenberechnung einbezogen.
 3 Bei der Berechnung der Komplementärrenten an Vollwaisen wird die Summe der
-
 versicherten Verdienste beider Elternteile bis zum Höchstbetrag des versicherten
 Verdienstes berücksichtigt.
 4 Wird infolge eines Unfalls eine Hinterlassenenrente der AHV oder eine Rente der
@@ -1023,9 +1010,7 @@ Unfallversicherung
 
 AHV abgelöst, so wird nur die Differenz zur früheren Rente bei der Berechnung der
 Komplementärrente berücksichtigt.
-5 Hat der Versicherte vor seinem Tod neben der unselbständigen noch eine selbstän-
-
-dige Erwerbstätigkeit ausgeübt, so wird für die Festsetzung der Grenze von
+5 Hat der Versicherte vor seinem Tod neben der unselbständigen noch eine selbständige Erwerbstätigkeit ausgeübt, so wird für die Festsetzung der Grenze von
 90 Prozent nach Artikel 20 Absatz 2 des Gesetzes neben dem versicherten Verdienst
 auch das Einkommen aus selbständiger Erwerbstätigkeit bis zum Höchstbetrag des
 versicherten Verdienstes berücksichtigt.
@@ -1287,9 +1272,7 @@ Autopsien und ähnliche Eingriffe
 
 verhalt durch eine Autopsie oder einen ähnlichen Eingriff an einem tödlich Verunfallten oder an einem an einer Berufskrankheit Verstorbenen besser abgeklärt werden kann, so kann der Versicherer die entsprechenden Vorkehren anordnen. Als
 ähnlicher Eingriff gilt namentlich die Muskelentnahme zur Bestimmung des Blutalkoholgehaltes.
-2 Eine Autopsie darf nicht vorgenommen werden, wenn eine Einsprache der näch-
-
-sten Angehörigen oder eine entsprechende Willenserklärung des Verstorbenen vorliegt. Als nächste Angehörige gelten bei Verheirateten der Ehegatte, bei Unverheirateten oder Verwitweten die Eltern oder volljährige Kinder. Der Zeitpunkt der Autopsie ist so zu wählen, dass den nächsten Angehörigen unter normalen Verhältnissen die Möglichkeit zur Einsprache gewahrt bleibt, ohne dass der Abklärungserfolg
+2 Eine Autopsie darf nicht vorgenommen werden, wenn eine Einsprache der nächsten Angehörigen oder eine entsprechende Willenserklärung des Verstorbenen vorliegt. Als nächste Angehörige gelten bei Verheirateten der Ehegatte, bei Unverheirateten oder Verwitweten die Eltern oder volljährige Kinder. Der Zeitpunkt der Autopsie ist so zu wählen, dass den nächsten Angehörigen unter normalen Verhältnissen die Möglichkeit zur Einsprache gewahrt bleibt, ohne dass der Abklärungserfolg
 in Frage gestellt wird.
 
 2. Abschnitt: Gewährung der Leistungen
@@ -1324,7 +1307,9 @@ am ersten Werktag des Monats erteilt, für den die Leistung geschuldet ist.49
 2 Kann die Höhe der Hinterlassenenrenten nicht innert eines Monats nach dem Tode
 
 des Versicherten bestimmt werden, so richtet der Versicherer wenn nötig provisorische Leistungen aus, die mit den definitiven Renten verrechnet werden.
-3 Die Versicherer können Lebenskontrollen vornehmen und die Auszahlung der Leistungen einstellen, falls vom Berechtigten keine Lebensbescheinigung erhältlich ist.
+3 Die Versicherer können Lebenskontrollen vornehmen und die Auszahlung der Leistun-
+
+gen einstellen, falls vom Berechtigten keine Lebensbescheinigung erhältlich ist.
 4 Ist der Bezüger einer Invalidenrente in hoher Todesgefahr verschwunden oder seit
 
 langem nachrichtlos abwesend und richtet die AHV keine Hinterlassenenrenten aus,
@@ -1443,6 +1428,26 @@ Die Artikel 44 und 46–54 der Verordnung vom 27. Juni 199551 über die Krankenv
 auf ärztliche Anordnung hin Leistungen erbringen und der Organisationen, die solche Personen beschäftigen (medizinische Hilfspersonen) sowie der Laboratorien in
 der Unfallversicherung.52 Das Departement kann weitere medizinische Hilfspersonen bezeichnen, die innerhalb der kantonalen Bewilligung für die Unfallversicherung tätig sein können.
 
+1a. Kapitel:53 Rechnungstellung
+Art. 69a
+1 Die Leistungserbringer haben in ihren Rechnungen folgende Angaben zu machen:
+
+a.
+
+Kalendarium der Behandlungen;
+
+b.
+
+erbrachte Leistungen im Detaillierungsgrad, den der massgebliche Tarif vorsieht;
+
+c.
+
+Diagnose.
+
+2 Die von der Unfallversicherung übernommenen Leistungen sind in der Rechnung
+
+von anderen Leistungen klar zu unterscheiden.
+
 2. Kapitel: Zusammenarbeit und Tarife
 Art. 70
 
@@ -1451,46 +1456,46 @@ Vereinbarungen
 1 Die Zusammenarbeits- und Tarifverträge zwischen den Versicherern und den Ärz-
 
 ten, Zahnärzten, Chiropraktoren und medizinischen Hilfspersonen müssen auf gesamtschweizerischer Ebene abgeschlossen werden.
-2 ...53
+2 ...54
 3 Die Frist zur Kündigung von Zusammenarbeits- und Tarifverträgen beträgt minde-
 
-stens sechs Jahr.54
-Art. 71
-
-Koordination der Tarife
-
-1 Die Tarife nach Artikel 70 Absatz 1 sind nach Grundsätzen auszugestalten, die
-
-auch für andere Sozialversicherungszweige Anwendung finden können. Das Departement kann Richtlinien aufstellen.
-2 Die Versicherer vergüten Arzneimittel, pharmazeutische Spezialitäten und Laboranalysen nach den Listen, die aufgrund von Artikel 52 Absatz 1 des Bundesgesetzes
-über die Krankenversicherung (KVG)55 aufgestellt sind.56
-3 Das Departement kann für die Vergütung der zur Heilung dienlichen Mittel und
-
-Gegenstände einen Tarif aufstellen.
-
+stens sechs Jahr.55
 50
 51
 52
 53
 54
 55
-56
 
 Fassung gemäss Anhang Ziff. 4 der V vom 27. Juni 1995 über die Krankenversicherung,
 in Kraft seit 1. Jan. 1996 (SR 832.102).
 SR 832.102
 Fassung gemäss Ziff. I der V vom 15. Dez. 1997 (AS 1998 151).
+Eingefügt durch Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000
+2913).
 Aufgehoben durch Ziff. I der V vom 15. Dez. 1997 (AS 1998 151).
 Fassung gemäss Ziff. I der V vom 15. Dez. 1997 (AS 1998 151).
-SR 832.10
-Fassung gemäss Anhang Ziff. 4 der V vom 27. Juni 1995 über die Krankenversicherung,
-in Kraft seit 1. Jan. 1996 (SR 832.102).
 
 23
 
 832.202
 
+Art. 71
+
 Unfallversicherung
+
+Koordination der Tarife
+
+1 Die Tarife nach Artikel 70 Absatz 1 sind nach Grundsätzen auszugestalten, die
+
+auch für andere Sozialversicherungszweige Anwendung finden können. Das Departement kann Richtlinien aufstellen.
+2 Die Versicherer vergüten Arzneimittel, pharmazeutische Spezialitäten und Labora-
+
+nalysen nach den Listen, die aufgrund von Artikel 52 Absatz 1 des Bundesgesetzes
+über die Krankenversicherung (KVG)56 aufgestellt sind.57
+3 Das Departement kann für die Vergütung der zur Heilung dienlichen Mittel und
+
+Gegenstände einen Tarif aufstellen.
 
 Fünfter Titel: Organisation
 1. Kapitel: Versicherer
@@ -1506,6 +1511,12 @@ Bau- und Installationsgewerbe, Leitungsbau
 
 Als Betriebe des Bau- und Installationsgewerbes sowie des Leitungsbaus im Sinne
 von Artikel 66 Absatz 1 Buchstabe b des Gesetzes gelten solche, die
+
+56
+57
+
+24
+
 a.
 
 in irgendeinem Zweig des Baugewerbes tätig sind oder Bestandteile für Bauten oder Bauwerke herstellen;
@@ -1530,6 +1541,14 @@ f.
 
 ober- und unterirdische Leitungen erstellen, abändern, reparieren oder unterhalten.
 
+SR 832.10
+Fassung gemäss Anhang Ziff. 4 der V vom 27. Juni 1995 über die Krankenversicherung,
+in Kraft seit 1. Jan. 1996 (SR 832.102).
+
+832.202
+
+Verordnung
+
 Art. 74
 
 Betriebe zur Gewinnung und Aufbereitung von Bestandteilen
@@ -1552,13 +1571,6 @@ landwirtschaftlichen Betriebes Forstarbeiten ausführen.
 2 Als Forstarbeiten gelten alle mit der Erschliessung, Pflege und Nutzung des öf-
 
 fentlichen und privaten Waldes verbundenen Arbeiten, insbesondere der Bau und
-
-24
-
-832.202
-
-Verordnung
-
 der Unterhalt von Waldstrassen, -wegen und -verbauungen, Bewässerungs- und
 Entwässerungsarbeiten sowie die Forstaufsicht.
 Art. 76
@@ -1606,6 +1618,11 @@ Betriebe, die Schweissanlagen oder kontrollpflichtige Druckbehälter zu industri
 f.
 
 Betriebe, die Motorfahrzeuge aufbewahren, reinigen, reparieren oder bereitstellen;
+25
+
+832.202
+
+Unfallversicherung
 
 g.
 
@@ -1636,12 +1653,6 @@ an das Transportgewerbe im Sinne von Artikel 66 Absatz 1 Buchstabe g des Gesetze
 a.
 
 Betriebe, die Transporte zu Land, zu Wasser oder in der Luft ausführen;
-
-25
-
-832.202
-
-Unfallversicherung
 
 b.
 
@@ -1691,10 +1702,15 @@ Schlachthäuser mit maschinellen Einrichtungen
 1 Als Schlachthäuser im Sinne von Artikel 66 Absatz 1 Buchstabe i des Gesetzes
 
 gelten öffentliche und private Schlachthausbetriebe und Schlächtereien ohne Verkaufsläden.
-2 Metzgereien mit Verkaufsladen und Schlächterei fallen nur dann in den Tätigkeits-
-
-bereich der SUVA, wenn wöchentlich an mehr als drei Tagen während insgesamt
+2 Metzgereien mit Verkaufsladen und Schlächterei fallen nur dann in den Tätigkeitsbereich der SUVA, wenn wöchentlich an mehr als drei Tagen während insgesamt
 mehr als 27 Stunden geschlachtet wird.
+
+26
+
+832.202
+
+Verordnung
+
 3 Das Schlachten umfasst das Töten der Tiere, die Blutentnahme, das Enthäuten und
 
 das Zerlegen in zwei Hälften. Als maschinelle Einrichtungen gelten insbesondere
@@ -1706,17 +1722,10 @@ Getränkefabrikation
 
 Als Betriebe der Getränkefabrikation im Sinne von Artikel 66 Absatz 1 Buchstabe k
 des Gesetzes gelten auch Getränkegrosshandelsbetriebe und Getränkedepots, mit denen Transportbetriebe verbunden sind.
-
-26
-
-832.202
-
-Verordnung
-
 Art. 82
 
-Elektrizitäts-, Gas- und Wasserversorgung, Kehrichtbeseitigung und
-Abwasserreinigung
+Elektrizitäts-, Gas- und Wasserversorgung, Kehrichtbeseitigung
+und Abwasserreinigung
 
 1 Zur Elektrizitätsversorgung gehören das Erzeugen, Umformen und Verteilen elek-
 
@@ -1760,7 +1769,14 @@ Betriebe für temporäre Arbeit
 
 Die Betriebe für temporäre Arbeit im Sinne von Artikel 66 Absatz 1 Buchstabe o des
 Gesetzes umfassen ihr eigenes sowie das von ihnen vermittelte Personal.
+
+27
+
+832.202
+
 Art. 86
+
+Unfallversicherung
 
 Bundesbetriebe und Bundesanstalten
 
@@ -1772,14 +1788,7 @@ Zweige öffentlicher Verwaltungen
 
 Als öffentliche Verwaltungen im Sinne von Artikel 66 Absatz 1 Buchstabe q des
 Gesetzes gelten auch die Verwaltungen der Bezirke und Kreise.
-
-27
-
-832.202
-
 Art. 88
-
-Unfallversicherung
 
 Hilfs- Neben- und gemischte Betriebe
 
@@ -1816,29 +1825,21 @@ nachsuchen.
 werden. Es sind beizulegen:
 a.
 
+28
+
 von den privaten Versicherungseinrichtungen: Unterlagen, aus denen die Ermächtigung zum Betrieb der Unfallversicherung hervorgeht;
+
+832.202
+
+Verordnung
 
 b.
 
 von den öffentlichen Unfallversicherungskassen: die gesetzlichen Erlasse
 und Reglemente unter Hinweis auf die für die Durchführung der Versicherung nach dem Gesetz vorgesehenen Änderungen;
 
-c.57 von den Krankenkassen im Sinne des KVG58: die die Unfallversicherung betreffenden Statuten- und Reglementsbestimmungen unter Hinweis auf die für
+c.58 von den Krankenkassen im Sinne des KVG59: die die Unfallversicherung betreffenden Statuten- und Reglementsbestimmungen unter Hinweis auf die für
 die Durchführung der Versicherung nach dem Gesetz vorgesehenen Änderungen sowie ein Original der Vereinbarung mit einem anderen Versicherer
-
-57
-58
-
-28
-
-Fassung gemäss Anhang Ziff. 4 der V vom 27. Juni 1995 über die Krankenversicherung,
-in Kraft seit 1. Jan. 1996 (SR 832.102).
-SR 832.10
-
-832.202
-
-Verordnung
-
 über die gegenseitige Zusammenarbeit im Sinne von Artikel 70 Absatz 2 des
 Gesetzes.
 3 Das Bundesamt prüft, ob die Voraussetzungen des Gesetzes erfüllt sind und der
@@ -1846,7 +1847,8 @@ Gesetzes.
 Gesuchsteller in der Lage ist, die Versicherung nach dem Gesetz ordnungsgemäss
 durchzuführen. Das Bundesamt eröffnet dem Gesuchsteller den Registereintrag oder
 die Ablehnung durch Verfügung.
-4 Das Bundesamt veröffentlicht die Liste der registrierten Versicherer.59 Versicherer,
+4 Das Bundesamt veröffentlicht die Liste der registrierten Versicherer.60 Versicherer,
+
 mit denen Krankenkassen die gegenseitige Zusammenarbeit vereinbart haben (Art.
 70 Abs. 2 UVG), werden ebenfalls in der Liste aufgeführt.
 5 Mit der Registrierung übernehmen die Versicherer die Verpflichtung, die gesetzli-
@@ -1874,9 +1876,24 @@ Typenvertrag
 
 trag auf, der die Bestimmungen enthält, die in jedem Fall in die Versicherungsverträge aufzunehmen sind. Sie unterbreiten den Typenvertrag dem Departement zur
 Genehmigung.
-2 Kommt kein genügender Typenvertrag zustande, so erlässt das Departement die
+2 Kommt kein genügender Typenvertrag zustande, so erlässt das Departement die er-
 
-erforderlichen Bestimmungen.
+forderlichen Bestimmungen.
+
+58
+59
+60
+
+Fassung gemäss Anhang Ziff. 4 der V vom 27. Juni 1995 über die Krankenversicherung,
+in Kraft seit 1. Jan. 1996 (SR 832.102).
+SR 832.10
+Fassung gemäss Ziff. I der V vom 15. Dez. 1997 (AS 1998 151).
+
+29
+
+832.202
+
+Unfallversicherung
 
 4. Abschnitt: Ersatzkasse
 Art. 94
@@ -1886,18 +1903,7 @@ Deckung der Aufwendungen
 Die Ersatzkasse ordnet im Reglement die Beitragspflicht der einzelnen Versicherer.
 Sie setzt die Höhe der Beiträge der Versicherer jährlich fest. Ist ein Versicherer mit
 den für ihn festgesetzten Beiträgen nicht einverstanden, so erlässt die Ersatzkasse eine Verfügung im Sinne von Artikel 99 des Gesetzes.
-
-59
-
-Fassung gemäss Ziff. I der V vom 15. Dez. 1997 (AS 1998 151).
-
-29
-
-832.202
-
 Art. 95
-
-Unfallversicherung
 
 Zuweisung zu Versicherern
 
@@ -1906,14 +1912,14 @@ Zuweisung zu Versicherern
 auf eine ausgewogene Risikoverteilung und trägt den Interessen der betroffenen Arbeitgeber und Arbeitnehmer angemessen Rechnung.
 2 Die Ersatzkasse teilt die Zuweisung den betroffenen Versicherern und Arbeitge-
 
-bern in der Form einer Verfügung im Sinne von Artikel 99 des Gesetzes mit. Artikel 105 Absätze 1 und 2 60 des Gesetzes sind anwendbar.
+bern in der Form einer Verfügung im Sinne von Artikel 99 des Gesetzes mit. Artikel 105 Absätze 1 und 261 des Gesetzes sind anwendbar.
 Art. 96
 
 Weitere Aufgaben und Berichterstattung
 
 1 Die Ersatzkasse teilt die durch die Leistungsaushilfe anfallenden Kosten nach Arti-
 
-kel 103a Absatz 2 unter den Versicherern nach Artikel 68 des Gesetzes auf.61
+kel 103a Absatz 2 unter den Versicherern nach Artikel 68 des Gesetzes auf.62
 2 Für die Berichterstattung gilt Artikel 91 sinngemäss.
 
 5. Abschnitt: Gemeinsame Vorschriften
@@ -1935,6 +1941,19 @@ cherers spätestens einen Monat vor der Aufnahme der Tätigkeit treffen. Den Ver
 3 Übt eine öffentliche Verwaltung das Wahlrecht nicht rechtzeitig aus, so sind ihre
 
 Arbeitnehmer bei der SUVA versichert.
+
+61
+62
+
+30
+
+Dieser Abs. ist heute aufgehoben.
+Fassung gemäss Ziff. I der V vom 15. Dez. 1997 (AS 1998 151).
+
+832.202
+
+Verordnung
+
 4 Die öffentlichen Verwaltungen üben ihr Wahlrecht aus, indem sie dem gewählten
 
 Versicherer einen schriftlichen Versicherungsantrag unter Angabe der davon betroffenen Verwaltungs- und Betriebseinheiten zustellen.
@@ -1947,25 +1966,12 @@ Leistungspflicht bei Versicherten mit mehreren Arbeitgebern
 rufsunfall, so ist der Versicherer jenes Arbeitgebers leistungspflichtig, in dessen
 Dienst der Versicherte verunfallt ist.
 Bei Nichtberufsunfällen ist der Versicherer jenes Arbeitgebers leistungspflichtig,
-bei dem der Versicherte vor dem Unfall zuletzt tätig und für Nichtberufsunfälle ver-
+bei dem der Versicherte vor dem Unfall zuletzt tätig und für Nichtberufsunfälle versichert war. Die anderen Versicherer müssen dem leistungspflichtigen Versicherer
+bei Unfällen, die zu einer Rentenleistung oder zu einer Integritätsentschädigung führen, einen Teil der Versicherungsleistungen zurückerstatten. Ihr Anteil richtet sich
+nach dem Verhältnis des bei ihnen versicherten Verdienstes zum gesamten versicherten Verdienst.63
 
 2
 
-60
-61
-
-30
-
-Dieser Abs. ist heute aufgehoben.
-Fassung gemäss Ziff. I der V vom 15. Dez. 1997 (AS 1998 151).
-
-832.202
-
-Verordnung
-
-sichert war. Die anderen Versicherer müssen dem leistungspflichtigen Versicherer
-bei Unfällen, die zu einer Rentenleistung oder zu einer Integritätsentschädigung führen, einen Teil der Versicherungsleistungen zurückerstatten. Ihr Anteil richtet sich
-nach dem Verhältnis des bei ihnen versicherten Verdienstes zum gesamten versicherten Verdienst.62
 Art. 100
 
 Leistungspflicht bei erneutem Unfall
@@ -1993,6 +1999,16 @@ Leistungspflicht beim Tod beider Elternteile
 
 Sterben Vater und Mutter an den Folgen versicherter Unfälle, so erhält die Vollwaise die nach Artikel 42 festgesetzte Rente von jenem Versicherer, der für den
 zweiten Todesfall oder, bei gleichzeitigem Tod, für den Todesfall des Vaters leistungspflichtig ist. Der die Rente ausrichtende Versicherer erhält vom anderen einen
+63
+
+Fassung gemäss Ziff. I der V vom 15. Dez. 1997 (AS 1998 151).
+
+31
+
+832.202
+
+Unfallversicherung
+
 Betrag, welcher dem Barwert der Rente, ohne Teuerungszulagen, für den Tod des
 anderen Elternteils entspricht. Damit ist die Leistungspflicht des anderen Versicherers abgegolten.
 Art. 102
@@ -2005,24 +2021,14 @@ ten Betrieben verursacht wurden, ist der Versicherer des Betriebes leistungspfli
 bei dem der Versicherte zur Zeit der letzten Gefährdung beschäftigt war.
 2 Bezieht sich die Leistungspflicht auf eine Staublunge oder auf eine Lärmschwerhö-
 
-rigkeit, so müssen die andern beteiligten Versicherer dem leistungspflichtigen Ver62
-
-Fassung gemäss Ziff. I der V vom 15. Dez. 1997 (AS 1998 151).
-
-31
-
-832.202
-
-Unfallversicherung
-
-sicherer einen Teil der Versicherungsleistungen zurückerstatten. Ihr Anteil richtet
+rigkeit, so müssen die andern beteiligten Versicherer dem leistungspflichtigen Versicherer einen Teil der Versicherungsleistungen zurückerstatten. Ihr Anteil richtet
 sich nach dem Verhältnis der Dauer der gefährdenden Arbeit bei den jeweiligen Arbeitgebern zur Gesamtdauer der Gefährdung.
 Art. 103
 
 Zusammenwirken der Versicherer
 
 Die Versicherer müssen sich auf Anfrage gegenseitig über Unfälle, Berufskrankheiten, Leistungen und Einstufung im Prämientarif unentgeltlich Auskunft geben, soweit es die Durchführung der Unfallversicherung erfordert.
-Art. 103a63
+Art. 103a64
 
 Erfüllung internationaler Verpflichtungen
 
@@ -2049,11 +2055,23 @@ Aufsichtsbehörden
 1 Das Bundesamt übt die Aufsicht über die einheitliche Anwendung des Gesetzes
 
 durch die Versicherer aus.
-2 Das Bundesamt übt überdies die Stiftungsaufsicht über die Ersatzkasse aus. ... 64
-3 Das Bundesamt für Privatversicherungswesen übt die Aufsicht über die Versi-
+2 Das Bundesamt übt überdies die Stiftungsaufsicht über die Ersatzkasse aus. ...65
+3 Das Bundesamt für Privatversicherungswesen übt die Aufsicht über die Versicherungseinrichtungen, die dem Versicherungsaufsichtsgesetz vom 23. Juni
 
-cherungseinrichtungen, die dem Versicherungsaufsichtsgesetz vom 23. Juni
-1978 65 unterstehen, nach Massgabe der Versicherungsaufsichtsgesetzgebung
+64
+65
+
+32
+
+Eingefügt durch Ziff. I der V vom 15. Dez. 1997 (AS 1998 151).
+Satz aufgehoben durch Anhang Ziff. 4 der V vom 27. Juni 1995 über die
+Krankenversicherung (SR 832.102).
+
+832.202
+
+Verordnung
+
+1978 66 unterstehen, nach Massgabe der Versicherungsaufsichtsgesetzgebung
 aus.
 4 Die beiden Bundesämter koordinieren ihre Aufsicht.
 
@@ -2063,25 +2081,7 @@ Einheitliche Statistiken
 
 1 Das Departement erlässt in Absprache mit den Versicherern Vorschriften über die
 
-Führung einheitlicher Statistiken nach Artikel 79 Absatz 1 des Gesetzes. 66
-
-63
-64
-65
-66
-
-32
-
-Eingefügt durch Ziff. I der V vom 15. Dez. 1997 (AS 1998 151).
-Satz aufgehoben durch Anhang Ziff. 4 der V vom 27. Juni 1995 über die
-Krankenversicherung (SR 832.102).
-SR 961.01
-Fassung gemäss Ziff. I der V vom 15. Dez. 1997 (AS 1998 151).
-
-832.202
-
-Verordnung
-
+Führung einheitlicher Statistiken nach Artikel 79 Absatz 1 des Gesetzes.67
 2 Zur Beschaffung versicherungstechnischer Grundlagen sind insbesondere Statisti-
 
 ken zu führen über:
@@ -2106,7 +2106,7 @@ auf Vollwaisenrenten.
 
 rer jährlich eine Risikostatistik nach Betrieben oder Betriebsarten, nach Klassen der
 Prämientarife und nach Versicherungszweigen im Sinne von Artikel 89 Absatz 2 des
-Gesetzes.67
+Gesetzes.68
 4 Zur
 
 Beschaffung von Unterlagen für die Verhütung von Unfällen und Berufskrankheiten sind Statistiken über die Ursachen von Berufsunfällen und Berufskrankheiten sowie von Nichtberufsunfällen zu führen.
@@ -2114,7 +2114,7 @@ Beschaffung von Unterlagen für die Verhütung von Unfällen und Berufskrankheit
 5 Die Versicherer stellen dem Bundesamt für Statistik für statistische Zwecke Anga-
 
 ben aus den Unfallakten über Löhne, Lohnformen, Arbeitszeit und weitere wichtige
-Merkmale der Verunfallten zur Verfügung.68
+Merkmale der Verunfallten zur Verfügung.69
 
 2. Abschnitt: Aufgaben der Kantone
 Art. 106
@@ -2129,16 +2129,13 @@ Art. 107
 
 1 Die Kantone überwachen die Einhaltung der Versicherungspflicht. Sie können die
 
-kantonalen AHV-Ausgleichskassen und mit deren Einverständnis auch die Verbandsausgleichskassen mit der Kontrolle betrauen. Die Kontrollen haben sich in
-dem für die Erfassung der Beitragspflichtigen in der AHV vorgesehenen Rahmen zu
-halten.
-2 Die Kantone oder die Ausgleichskassen melden der Ersatzkasse und der SUVA die
-
-Arbeitgeber, deren Arbeitnehmer noch von keinem Versicherer erfasst sind.
-
+kantonalen AHV-Ausgleichskassen und mit deren Einverständnis auch die Ver66
 67
 68
+69
 
+SR 961.01
+Fassung gemäss Ziff. I der V vom 15. Dez. 1997 (AS 1998 151).
 Fassung gemäss Ziff. I der V vom 15. Dez. 1997 (AS 1998 151).
 Fassung gemäss Ziff. I der V vom 15. Dez. 1997 (AS 1998 151).
 
@@ -2147,6 +2144,13 @@ Fassung gemäss Ziff. I der V vom 15. Dez. 1997 (AS 1998 151).
 832.202
 
 Unfallversicherung
+
+bandsausgleichskassen mit der Kontrolle betrauen. Die Kontrollen haben sich in
+dem für die Erfassung der Beitragspflichtigen in der AHV vorgesehenen Rahmen zu
+halten.
+2 Die Kantone oder die Ausgleichskassen melden der Ersatzkasse und der SUVA die
+
+Arbeitgeber, deren Arbeitnehmer noch von keinem Versicherer erfasst sind.
 
 Sechster Titel: Finanzierung
 1. Kapitel: Rechnungsgrundlagen und Finanzierungsverfahren
@@ -2204,13 +2208,7 @@ Reserven
 1 Jeder Versicherer muss für jeden Versicherungszweig durch jährliche Einlagen von
 
 mindestens 1 Prozent der Prämieneinnahmen eine Reserve äufnen, bis die Reserven
-insgesamt mindestens 30 Prozent der durchschnittlichen jährlichen Gesamtprämieneinnahmen der letzten fünf Jahre erreichen. Der Kapitalertrag der Reserven ist den
-Versicherungszweigen anteilmässig gutzuschreiben.
-2 Entnahmen aus der Reserve zur Deckung von Aufwandüberschüssen sind zu-
-
-rückzuerstatten. Muss ein Versicherungszweig auf die Reserve eines anderen
-Versicherungszweiges greifen, so ist diese Entnahme zum technischen Zinsfuss
-zu verzinsen.
+insgesamt mindestens 30 Prozent der durchschnittlichen jährlichen Gesamtprämien-
 
 34
 
@@ -2218,10 +2216,15 @@ zu verzinsen.
 
 Verordnung
 
+einnahmen der letzten fünf Jahre erreichen. Der Kapitalertrag der Reserven ist den
+Versicherungszweigen anteilmässig gutzuschreiben.
+2 Entnahmen aus der Reserve zur Deckung von Aufwandüberschüssen sind zurückzuerstatten. Muss ein Versicherungszweig auf die Reserve eines anderen
+Versicherungszweiges greifen, so ist diese Entnahme zum technischen Zinsfuss
+zu verzinsen.
 3 Der Versicherer kann überdies für jeden Versicherungszweig eine Ausgleichsre-
 
 serve errichten.
-Art. 11269
+Art. 11270
 
 Wechsel des Versicherers
 
@@ -2229,7 +2232,6 @@ Wechsel des Versicherers
 
 Für Unfälle, die sich vor dem Wechsel des Versicherers ereignet haben, bleibt der
 bisherige Versicherer zuständig.
-
 2
 
 Für Renten aus Unfällen, die sich vor dem Wechsel des Versicherers ereignet haben, hat der bisherige Versicherer gegenüber der Ersatzkasse oder der SUVA eine
@@ -2256,24 +2258,16 @@ höchsten Stufe der betreffenden Klasse entsprechend erhöht.
 und Stufen der Prämientarife aufgrund von Artikel 92 Absatz 5 des Gesetzes sind
 den betroffenen Betrieben bis spätestens zwei Monate vor Ende des laufenden
 Rechnungsjahres mitzuteilen. Anträge von Betriebsinhabern auf Änderung der Zuteilung für das nächste Rechnungsjahr müssen bis zum gleichen Termin eingereicht
-werden.70
+werden.71
 Art. 114
 
 Prämienzuschläge für Verwaltungskosten
 
 1 Der Zuschlag für die Verwaltungskosten dient der Deckung der ordentlichen Auf-
 
-wendungen, die den Versicherern aus der Durchführung der Unfallversicherung erwachsen, einschliesslich der nicht der Heilbehandlung dienenden Aufwendungen für
-Dienstleistungen Dritter wie Rechts-, Beratungs- und Begutachtungskosten.
-Die Zuschläge für die Verwaltungskosten der Versicherer nach Artikel 68 des Gesetzes decken die Aufwendungen nach Absatz 1 und dürfen höchstens 15 Prozentpunkte höher sein als jene der SUVA. 71
-
-2
-
-69
-70
+wendungen, die den Versicherern aus der Durchführung der Unfallversicherung er70
 71
 
-Fassung gemäss Ziff. I der V vom 15. Dez. 1997 (AS 1998 151).
 Fassung gemäss Ziff. I der V vom 15. Dez. 1997 (AS 1998 151).
 Fassung gemäss Ziff. I der V vom 15. Dez. 1997 (AS 1998 151).
 
@@ -2283,12 +2277,15 @@ Fassung gemäss Ziff. I der V vom 15. Dez. 1997 (AS 1998 151).
 
 Unfallversicherung
 
+wachsen, einschliesslich der nicht der Heilbehandlung dienenden Aufwendungen für
+Dienstleistungen Dritter wie Rechts-, Beratungs- und Begutachtungskosten.
+2 Die Zuschläge für die Verwaltungskosten der Versicherer nach Artikel 68 des Gesetzes decken die Aufwendungen nach Absatz 1 und dürfen höchstens 15 Prozentpunkte höher sein als jene der SUVA.72
 3 Das Bundesamt kann von den Versicherern Auskünfte über die Erhebung der Zu-
 
-schläge für die Verwaltungskosten verlangen.72
+schläge für die Verwaltungskosten verlangen.73
 Art. 115
 
-Prämienpflichtiger Verdienst73
+Prämienpflichtiger Verdienst74
 
 1 Die Prämien werden auf dem versicherten Verdienst im Sinne von Artikel 22 Ab-
 
@@ -2299,25 +2296,23 @@ auf Familienzulagen, die als Kinder-, Ausbildungs- oder Haushaltszulagen
 im orts- oder branchenüblichen Rahmen gewährt werden, ist keine Prämie
 zu entrichten:
 
-b.74 für Praktikanten, Volontäre und zur Abklärung der Berufswahl oder in Lehrwerkstätten tätige Personen sind die Prämien ab vollendetem 20. Altersjahr
+b.75 für Praktikanten, Volontäre und zur Abklärung der Berufswahl oder in Lehrwerkstätten tätige Personen sind die Prämien ab vollendetem 20. Altersjahr
 auf einem Betrag von mindestens 20 Prozent, vor vollendetem 20. Altersjahr
 von mindestens 10 Prozent des Höchstbetrages des versicherten Tagesverdienstes zu entrichten;
-c.75 für Personen, die in beruflichen Eingliederungsstätten sowie Werkstätten
+c.76 für Personen, die in beruflichen Eingliederungsstätten sowie Werkstätten
 für die Dauerbeschäftigung Behinderter tätig sind, sind die Prämien auf einem Betrag zu entrichten, der mindestens dem zwölffachen Betrag des
 höchstversicherten Tagesverdienstes entspricht;
-d.76 auf Taggeldern der Invalidenversicherung, Taggeldern der Militärversicherung und Entschädigungen der Erwerbsersatzordnung sind keine Prämien zu
+d.77 auf Taggeldern der Invalidenversicherung, Taggeldern der Militärversicherung und Entschädigungen der Erwerbsersatzordnung sind keine Prämien zu
 entrichten.
 2 Bei Mehrfachbeschäftigten wird der Lohn je Arbeitsverhältnis erfasst, insgesamt
 
-jedoch nur bis zum Höchstbetrag des versicherten Verdienstes. Übersteigt die Summe der Löhne diesen Höchstbetrag, so ist er entsprechend den prozentualen Verdienstanteilen auf die einzelnen Arbeitsverhältnisse aufzuteilen.77
+jedoch nur bis zum Höchstbetrag des versicherten Verdienstes. Übersteigt die Summe der Löhne diesen Höchstbetrag, so ist er entsprechend den prozentualen Verdienstanteilen auf die einzelnen Arbeitsverhältnisse aufzuteilen.78
 Bei einer Beschäftigungsdauer von weniger als einem Jahr wird der Höchstbetrag
-des versicherten Verdienstes anteilmässig berechnet.78
+des versicherten Verdienstes anteilmässig berechnet.79
 
 3
 
-4 Werden Kurzarbeits-, Schlechtwetterentschädigungen, Einarbeitungs- oder Ausbil-
-
-dungszuschüsse der Arbeitslosenversicherung ausgerichtet, ist der Arbeitgeber verpflichtet, die vollen Unfallversicherungsprämien entsprechend der normalen Arbeitszeit zu bezahlen.79
+4 Werden Kurzarbeits-, Schlechtwetterentschädigungen, Einarbeitungs- oder Ausbildungszuschüsse der Arbeitslosenversicherung ausgerichtet, ist der Arbeitgeber ver-
 
 72
 73
@@ -2330,6 +2325,7 @@ dungszuschüsse der Arbeitslosenversicherung ausgerichtet, ist der Arbeitgeber v
 
 36
 
+Fassung gemäss Ziff. I der V vom 15. Dez. 1997 (AS 1998 151).
 Eingefügt durch Ziff. I der V vom 15. Dez. 1997 (AS 1998 151).
 Fassung gemäss Ziff. I der V vom 21. Okt. 1987, in Kraft seit 1. Jan. 1988
 (AS 1987 1498).
@@ -2339,12 +2335,12 @@ der V vom 15. Dez. 1997 (AS 1998 151).
 Eingefügt durch Ziff. I der V vom 15. Dez. 1997 (AS 1998 151).
 Fassung gemäss Ziff. I der V vom 15. Dez. 1997 (AS 1998 151).
 Eingefügt durch Ziff. I der V vom 15. Dez. 1997 (AS 1998 151).
-Eingefügt durch Ziff. I der V vom 15. Dez. 1997 (AS 1998 151).
 
 832.202
 
 Verordnung
 
+pflichtet, die vollen Unfallversicherungsprämien entsprechend der normalen Arbeitszeit zu bezahlen.80
 Art. 116
 
 Lohnaufzeichnungen und Abrechnungen
@@ -2366,10 +2362,10 @@ Zuschlag für ratenweise Prämienzahlung und Verzugszinsen
 1 Der Zuschlag für ratenweise Prämienzahlung beträgt bei halbjährlicher Prämien-
 
 zahlung 1,250 Prozent und bei vierteljährlicher Prämienzahlung 1,875 Prozent der
-Jahresprämie. Der Versicherer kann pro Rate einen Mindestzuschlag von 10 Franken erheben.80
+Jahresprämie. Der Versicherer kann pro Rate einen Mindestzuschlag von 10 Franken erheben.81
 2 Die Zahlungsfrist für Prämien beträgt einen Monat nach Fälligkeit. Nach dieser
 
-Frist ist pro Monat 0,5 Prozent Verzugszins zu erheben. 81
+Frist ist pro Monat 0,5 Prozent Verzugszins zu erheben. 82
 3 Zuschlag und Verzugszinsen dürfen dem Arbeitnehmer nicht vom Lohn abgezogen
 
 werden.
@@ -2387,18 +2383,14 @@ nicht erhoben.
 
 beitgebern und den Versicherern verabreden, gegen angemessene Vergütung die
 Prämien zusammen mit den Beträgen der AHV zu erheben. Für Verbandsausgleichskassen gelten die Artikel 131 und 132 der Verordnung vom 31. Oktober
-194782 über die AHV.
-Art. 119
-
-Pauschale Jahresprämie
-
-Für Arbeitgeber, die nur gelegentlich oder regelmässig nur für kurze Zeit Arbeitnehmer beschäftigen, können die Versicherer eine pauschale Jahresprämie vorsehen.
-Sie legen die Einzelheiten in den Tarifen fest.
+194783 über die AHV.
 
 80
 81
 82
+83
 
+Eingefügt durch Ziff. I der V vom 15. Dez. 1997 (AS 1998 151).
 Fassung gemäss Ziff. I der V vom 15. Dez. 1997 (AS 1998 151).
 Fassung gemäss Ziff. I der V vom 15. Dez. 1997 (AS 1998 151).
 SR 831.101
@@ -2407,9 +2399,15 @@ SR 831.101
 
 832.202
 
-Art. 120
+Art. 119
 
 Unfallversicherung
+
+Pauschale Jahresprämie
+
+Für Arbeitgeber, die nur gelegentlich oder regelmässig nur für kurze Zeit Arbeitnehmer beschäftigen, können die Versicherer eine pauschale Jahresprämie vorsehen.
+Sie legen die Einzelheiten in den Tarifen fest.
+Art. 120
 
 Festsetzung der Prämien
 
@@ -2432,30 +2430,7 @@ Ist als Ersatzprämie der einfache Prämienbetrag zu entrichten, so wird ein Ver
 
 Siebenter Titel: Verschiedene Bestimmungen
 1. Kapitel: Verfahren
-Art. 122
-
-Akteneinsicht
-
-In den Schranken von Artikel 98 des Gesetzes steht die Akteneinsicht zu:
-a.
-
-dem Versicherten oder seinen Hinterlassenen, dem Arbeitgeber sowie dem
-gesetzlichen oder bevollmächtigten Vertreter dieser Personen für Akten, die
-Grundlage für eine sie unmittelbar betreffende Verfügung bilden;
-
-b.
-
-dem behandelnden Arzt und dem ärztlichen Gutachter im Rahmen ihres Auftrages;
-
-c.
-
-dem Haftpflichtigen und seinem Versicherer für Akten, die der Abklärung
-des Haftpflichtanspruches und des Schadens dienen;
-
-d.
-
-den Sozialversicherungsgerichten.
-
+Art. 12284
 Art. 123
 
 Verfahren bei der Akteneinsicht
@@ -2468,18 +2443,25 @@ Vertretung, die den Fall behandelt, eingesehen werden.
 haltes oder die medizinische Abklärung erheblich behindert würde.
 3 Die Akteneinsicht ist kostenlos.
 
-38
-
-832.202
-
-Verordnung
-
-Art. 123a83
+Art. 123a85
 
 Auskunftsrecht
 
 Das Auskunftsrecht der versicherten Person richtet sich nach der Gesetzgebung über
 den Datenschutz.
+
+84
+85
+
+38
+
+Aufgehoben durch Ziff. I der V vom 22. Nov. 2000 (AS 2000 2913).
+Eingefügt durch Ziff. I der V vom 15. Dez. 1997 (AS 1998 151).
+
+832.202
+
+Verordnung
+
 Art. 124
 
 Verfügungen
@@ -2511,78 +2493,23 @@ f.
 
 die Festsetzung der Prämien, wenn der Arbeitgeber die erforderlichen Angaben nicht gemacht hat.
 
-Art. 125
+Art. 12586
 
-Ausnahmen von der Schweigepflicht
+Kosten der Bekanntgabe und Publikation von Daten
 
-1 Unter Vorbehalt wesentlicher privater Interessen des Verunfallten und seiner An-
+1 In den Fällen nach Artikel 102a Absatz 7 des Gesetzes wird eine Gebühr erhoben,
 
-gehörigen sowie des Arbeitgebers entfällt die Schweigepflicht gegenüber:
-a.
+wenn die Datenbekanntgabe zahlreiche Kopien oder andere Vervielfältigungen oder
+besondere Nachforschungen erfordert. Die Höhe dieser Gebühr entspricht den in den
+Artikeln 14 und 16 der Verordnung vom 10. September 196987 über Kosten und
+Entschädigungen im Verwaltungsverfahren festgesetzten Beträgen.
+2 Für Publikationen nach Artikel 102a Absatz 5 des Gesetzes wird eine kosten-
 
-den zur Akteneinsicht Berechtigten;
+deckende Gebühr erhoben.
+3
 
-b.84 den Organen der Eidgenössischen Alters-, Hinterlassenen- und Invalidenversicherung für Auskünfte nach Artikel 93 AHVG85;
-
-83
-84
-85
-86
-
-c.
-
-den Zivilgerichten in familien- und erbrechtlichen Streitigkeiten hinsichtlich
-der Höhe von Versicherungsleistungen;
-
-d.
-
-der Eidgenössischen Steuerverwaltung für die Meldung von steuerbaren
-Versicherungsleistungen nach Artikel 19 des Bundesgesetzes vom 13. Oktober 1965 86 über die Verrechnungssteuer;
-
-e.
-
-dem Ehegatten und den Kindern hinsichtlich des Anspruchs auf Versicherungsleistungen und deren Höhe;
-
-f.
-
-den Durchführungsorganen der Unfallverhütung nach Artikel 85 Absatz 1
-des Gesetzes sowie den unmittelbar von einer Verfügung dieser Organe betroffenen Arbeitgebern und Arbeitnehmern für Auskünfte, die sie für Massnahmen zur Verhütung von Berufsunfällen und Berufskrankheiten benötigen;
-
-Eingefügt durch Ziff. I der V vom 15. Dez. 1997 (AS 1998 151).
-Fassung gemäss Ziff. I der V vom 21. Jan. 1987, in Kraft seit 1. Juli 1987 (AS 1987 464).
-SR 831.10
-SR 642.21
-
-39
-
-832.202
-
-Unfallversicherung
-
-g.
-
-den Strafgerichten und Strafuntersuchungsbehörden, sofern sie die Akten zur
-Abklärung eines Verbrechens oder Vergehens benötigen;
-
-h.
-
-den Vollzugsorganen des Bundesgesetzes vom 19. März 197687 über die Sicherheit von technischen Einrichtungen und Geräten für Auskünfte, die sie
-für die Überwachung der Einhaltung der Sicherheitsanforderungen benötigen;
-
-i. 88 den in Buchstabe b nicht genannten Sozialversicherungen, einschliesslich
-der Einrichtungen der beruflichen Vorsorge, sowie den Amtsstellen des
-Bundes, der Kantone und Gemeinden, sofern sie die Auskünfte und Unterlagen zur Beurteilung von Begehren um Versicherungs- oder Sozialleistungen
-oder zur Geltendmachung eines gesetzlichen Rückgriffsrechtes benötigen;
-k.89 den Durchführungsorganen des Wehrpflichtersatzes, soweit die Angaben zur
-Wahrnehmung ihrer Aufgabe erforderlich sind;
-l.90 der Beratungsstelle für Unfallverhütung, soweit die Angaben zur Wahrnehmung ihrer Aufgabe erforderlich sind;
-m.91 den Betreibungs- und Konkursbehörden, soweit die Angaben zur Wahrnehmung ihrer Aufgabe erforderlich sind.
-2 Die Schweigepflicht entfällt gegenüber weiteren Personen und Stellen, wenn der
-
-Betroffene oder sein gesetzlicher Vertreter schriftlich eingewilligt hat, sowie ausnahmsweise gegenüber anderen Personen, sofern sie nachweisen, dass sie im Interesse des Versicherten oder seiner Hinterlassenen handeln und die schriftliche Einwilligung nicht eingeholt werden kann.
-3 Die Schweigepflicht entfällt ausnahmsweise dann, wenn ein höheres Interesse die
-
-Bekanntgabe von Wahrnehmungen gebietet, namentlich zur Abwendung einer Gefahr für Leben, Gesundheit oder Eigentum oder zur Abwendung einer Straftat.
+Die Gebühr kann wegen Bedrüftigkeit der gebührenpflichtigen Person oder aus
+anderen wichtigen Gründen ermässigt oder erlassen werden.
 
 2. Kapitel: Verhältnis zu anderen Sozialversicherungszweigen
 Art. 126
@@ -2592,49 +2519,38 @@ Verhältnis zur Militärversicherung
 1 Unmittelbar leistungspflichtig nach Artikel 103 Absatz 1 des Gesetzes ist der Ver-
 
 sicherer, der für die aktuelle Verschlimmerung der Gesundheitsschädigung Leistungen zu erbringen hat.
-2 Solange der Versicherer für die aktuelle Verschlimmerung der Gesundheitsschädi-
-
-gung leistungspflichtig ist, erbringt er auch die Leistungen für Spätfolgen und Rückfälle aus einem früheren Unfall. Nachher werden die Leistungen von jenem Versicherer erbracht, der für den früheren Unfall leistungspflichtig war.
-
-87
-88
-89
-90
-91
-
-40
-
-SR 819.1
-Eingefügt gemäss Ziff. I der V vom 21. Jan. 1987 (AS 1987 464). Fassung gemäss Ziff. I
-der V vom 15. Dez. 1997 (AS 1998 151).
-Eingefügt durch Ziff. I der V vom 15. Dez. 1997 (AS 1998 151).
-Eingefügt durch Ziff. I der V vom 15. Dez. 1997 (AS 1998 151).
-Eingefügt durch Ziff. I der V vom 15. Dez. 1997 (AS 1998 151).
-
-832.202
-
-Verordnung
-
+2 Solange der Versicherer für die aktuelle Verschlimmerung der Gesundheitsschädigung leistungspflichtig ist, erbringt er auch die Leistungen für Spätfolgen und Rückfälle aus einem früheren Unfall. Nachher werden die Leistungen von jenem Versicherer erbracht, der für den früheren Unfall leistungspflichtig war.
 3 Verunfallt ein aus einem früheren Unfall Rentenberechtigter erneut und führt der
 
 neue Unfall zu einer Änderung des Invaliditätsgrades, so muss der für den ersten
+86
+87
+
+Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000
+2913).
+SR 172.041.0
+
+39
+
+832.202
+
+Unfallversicherung
+
 Unfall leistungspflichtige Versicherer die frühere Rente weiterhin erbringen. Der
 zweite Versicherer muss eine Rente entrichten, die der Differenz zwischen der Gesamtinvalidität und der vor dem zweiten Unfall bestehenden Invalidität entspricht.
 Richtet die Militärversicherung nach Artikel 4 Absatz 3 MVG die volle Rente für
 die Schädigung des zweiten paarigen Organs aus, so überweist ihr der Unfallversicherer, der für die zweite Schädigung eine Rente zu erbringen hätte, den Barwert
-dieser Rente ohne Teuerungszulage, bemessen nach den für ihn geltenden gesetzlichen Bestimmungen.92
-4 Steht ein Unfall im Zusammenhang mit einer vorbestandenen Gesundheitsschädi-
-
-gung, so ist der Versicherer, unter dessen Versicherungsschutz sich der neue Unfall
+dieser Rente ohne Teuerungszulage, bemessen nach den für ihn geltenden gesetzlichen Bestimmungen.88
+4 Steht ein Unfall im Zusammenhang mit einer vorbestandenen Gesundheitsschädigung, so ist der Versicherer, unter dessen Versicherungsschutz sich der neue Unfall
 ereignete, nur für die Folgen dieses Unfalles leistungspflichtig.
 5 Besteht ein Rentenanspruch sowohl gegen die Unfallversicherung wie auch gegen
 
 die Militärversicherung, so meldet der Unfallversicherer seine Rente oder Komplementärrente der Militärversicherung. Beide Versicherer berechnen ihre Rente nach
 den für sie geltenden gesetzlichen Bestimmungen.
 6 Die gegenseitige Rechtshilfe, die Rückerstattung von zu Unrecht erbrachten
+
 Leistungen sowie das Meldewesen und die gegenseitige Information zwischen
 Unfallversicherung und Militärversicherung werden durch das Departement geregelt.
-
 Art. 127
 
 Verhältnis zur AHV und IV
@@ -2651,23 +2567,26 @@ versicherer für die Dauer der stationären Behandlung der Unfallfolgen die Pfle
 ist im Ausmass der Leistungen des Krankenversicherers von der Leistungspflicht
 befreit.
 
-92
-
-Fassung gemäss Ziff. I der V vom 15. Dez. 1997 (AS 1998 151).
-
-41
-
-832.202
-
-Art. 12993
-
-Unfallversicherung
+Art. 12989
 
 Beschwerderecht der Versicherer
 
 1 Erlässt ein Versicherer oder eine andere Sozialversicherung eine Verfügung, wel-
 
 che die Leistungspflicht des anderen Versicherers berührt, so ist die Verfügung auch
+88
+89
+
+40
+
+Fassung gemäss Ziff. I der V vom 15. Dez. 1997 (AS 1998 151).
+Fassung gemäss Anhang Ziff. 4 der V vom 27. Juni 1995 über die Krankenversicherung,
+in Kraft seit 1. Jan. 1996 (SR 832.102).
+
+832.202
+
+Verordnung
+
 dem anderen Versicherer zu eröffnen. Der andere Versicherer kann die gleichen
 Rechtsmittel ergreifen wie die versicherte Person.
 2 Erhebt eine andere Sozialversicherung gegen eine Verfügung Einsprache oder Be-
@@ -2685,11 +2604,10 @@ Einsprachen
 persönlicher Vorsprache mündlich erhoben werden und sind zu begründen. Der
 Versicherer hält mündliche Einsprachen in einem Protokoll fest, das der Einsprecher
 unterzeichnen muss.
-2 Das Einspracheverfahren ist kostenlos. Es wird keine Parteientschädigung ausge-
+2 Das Einspracheverfahren ist kostenlos. Es wird keine Parteientschädigung ausgerichtet.
 
-richtet.
-Art. 13194
-Art. 13295
+Art. 13190
+Art. 13291
 
 Verwaltungsgerichtsbeschwerde durch das Bundesamt
 
@@ -2699,26 +2617,23 @@ sicherungsgerichte nach Artikel 106 des Gesetzes und die eidgenössische Rekursk
 2 Das Bundesamt kann die Entscheide der kantonalen Schiedsgerichte, der kantona-
 
 len Versicherungsgerichte und der eidgenössischen Rekurskommission für die Unfallversicherung durch Verwaltungsgerichtsbeschwerde an das Eidgenössische Versicherungsgericht weiterziehen.
-Art. 13396
+Art. 13392
 
-93
-94
-95
-96
+90
+91
+92
 
-42
-
-Fassung gemäss Anhang Ziff. 4 der V vom 27. Juni 1995 über die Krankenversicherung,
-in Kraft seit 1. Jan. 1996 (SR 832.102).
 Aufgehoben durch Ziff. I der V vom 15. Dez. 1997 (AS 1998 151).
 Fassung gemäss Ziff. I der V vom 26. Okt. 1994, in Kraft seit 1. Jan. 1995
 (AS 1994 2483).
 Aufgehoben durch Anhang 3 Ziff. 17 der V vom 3. Febr. 1993 über Organisation und
 Verfahren eidgenössischer Rekurs- und Schiedskommissionen (SR 173.31).
 
+41
+
 832.202
 
-Verordnung
+Unfallversicherung
 
 Neunter Titel: Freiwillige Versicherung
 Art. 134
@@ -2731,7 +2646,7 @@ nehmer tätig ist.
 2 Personen, die ins AHV-Alter eintreten, haben nur dann ein Anrecht, eine freiwil-
 
 lige Versicherung neu zu begründen, wenn sie unmittelbar zuvor während eines Jahres obligatorisch versichert waren.
-Der Versicherer kann in begründeten Fällen, namentlich bei bestehenden erheblichen und dauernden Gesundheitsschädigungen sowie bei Vorliegen einer besonderen Gefährdung im Sinne von Artikel 78 Absatz 2 der Verordnung vom 19. Dezember 1983 97 über die Unfallverhütung, den Abschluss der Versicherung ablehnen.98
+Der Versicherer kann in begründeten Fällen, namentlich bei bestehenden erheblichen und dauernden Gesundheitsschädigungen sowie bei Vorliegen einer besonderen Gefährdung im Sinne von Artikel 78 Absatz 2 der Verordnung vom 19. Dezember 198393 über die Unfallverhütung, den Abschluss der Versicherung ablehnen.94
 
 3
 
@@ -2775,26 +2690,26 @@ infolge Kündigung oder Ausschluss.
 
 keit bis zu drei Monaten fortbesteht.
 
-97
-98
+93
+94
+
+42
 
 SR 832.30
 Eingefügt durch Ziff. I der V vom 15. Dez. 1997 (AS 1998 151).
 
-43
-
 832.202
 
-Unfallversicherung
+Verordnung
 
 3 Der Versicherte kann die Versicherung nach Ablauf der Mindestdauer mit einer im
 
 Vertrag festzusetzenden Kündigungsfrist von höchstens drei Monaten jeweils auf
 das Ende eines Versicherungsjahres kündigen. Die gleiche Möglichkeit steht dem
-Versicherer zu. In diesem Fall ist die Kündigung schriftlich zu begründen.99
+Versicherer zu. In diesem Fall ist die Kündigung schriftlich zu begründen.95
 4 Der Versicherer kann den Versicherten, der trotz schriftlicher Mahnung die Prämie
-
 nicht bezahlt oder bei Abschluss des Vertrages oder über einen Unfall unwahre Angaben macht, von der Versicherung ausschliessen.
+
 Art. 138
 
 Grundlage für die Bemessung der Prämien und Geldleistungen
@@ -2825,49 +2740,49 @@ Zehnter Titel: Schlussbestimmungen
 Art. 141
 Es werden aufgehoben:
 
-99
-100
-101
-102
-
-44
+95
+96
+97
+98
 
 a.
 
-die Verordnung I vom 25. März 1916 100 über die Unfallversicherung;
+die Verordnung I vom 25. März 191696 über die Unfallversicherung;
 
 b.
 
-die Verordnung II vom 3. Dezember 1917101 über die Unfallversicherung;
+die Verordnung II vom 3. Dezember 191797 über die Unfallversicherung;
 
 c.
 
-die Verordnung vom 17. Dezember 1973 102 über Berufskrankheiten;
+die Verordnung vom 17. Dezember 197398 über Berufskrankheiten;
 
 Fassung gemäss Ziff. I der V vom 15. Dez. 1997 (AS 1998 151).
 [BS 8 352; AS 1952 900 Art. 3, 1953 1314, 1957 999, 1960 1660; Art. 29 Abs. 1]
 [BS 8 367; AS 1972 615 Art. 36 Abs. 2, 1974 273, 1975 1456]
 [AS 1974 47]
 
+43
+
 832.202
 
-Verordnung
+Unfallversicherung
 
 d.
 
-die Verordnung vom 9. März 1954103 über die Versicherung der Betriebsunfälle und die Unfallverhütung in der Landwirtschaft;
+die Verordnung vom 9. März 195499 über die Versicherung der Betriebsunfälle und die Unfallverhütung in der Landwirtschaft;
 
 e.
 
-die Verordnung vom 23. Dezember 1966104 über die Aufhebung von Beschränkungen der Vertragsfreiheit bei kantonalen obligatorischen Unfallversicherungen.
+die Verordnung vom 23. Dezember 1966100 über die Aufhebung von Beschränkungen der Vertragsfreiheit bei kantonalen obligatorischen Unfallversicherungen.
 
 2. Kapitel: Änderung von Verordnungen
-Art. 142105
+Art. 142101
 Art. 143
 
 Verordnung über die Alters- und Hinterlassenenversicherung
 
-Die Verordnung vom 31. Oktober 1947106 über die Alters- und Hinterlassenenversicherung wird wie folgt geändert:
+Die Verordnung vom 31. Oktober 1947102 über die Alters- und Hinterlassenenversicherung wird wie folgt geändert:
 Art. 6 Abs. 2 Bst. f
 ...
 Art. 49 Abs. 1–3
@@ -2882,34 +2797,34 @@ Art. 68 Abs. 3 Bst. C
 Art. 79quater Abs. 2 erster Satz
 ...
 
-103
-104
-105
+99
+100
+101
 
 [AS 1954 464, 1970 338]
 [AS 1966 1682]
 Aufgehoben durch Anhang Ziff. 4 der V vom 27. Juni 1995 über die
 Krankenversicherung (SR 832.102).
-106 SR 831.101. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+102 SR 831.101. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 
-45
+44
 
 832.202
 
-Art. 144
+Verordnung
 
-Unfallversicherung
+Art. 144
 
 Verordnung über die Invalidenversicherung
 
-Die Verordnung vom 17. Januar 1961107 über die Invalidenversicherung wird wie
+Die Verordnung vom 17. Januar 1961103 über die Invalidenversicherung wird wie
 folgt geändert:
 F. Das Verhältnis zur Unfallversicherung und zur Militärversicherung
 Art. 39bis
 ...
-Art. 66108
+Art. 66104
 ...
-Art. 76 Abs. 1 Bst. e 109
+Art. 76 Abs. 1 Bst. e105
 ...
 
 3. Kapitel: Übergangsbestimmungen
@@ -2918,7 +2833,7 @@ Art. 145
 Versicherungsleistungen für Berufskrankheiten
 
 Für die in Anhang 1 aufgeführten Krankheiten, die nach der Verordnung vom 17.
-Dezember 1973110 über Berufskrankheiten keinen Anspruch begründeten, werden
+Dezember 1973106 über Berufskrankheiten keinen Anspruch begründeten, werden
 Versicherungsleistungen ab dem Inkrafttreten dieser Verordnung ausgerichtet.
 Art. 146
 
@@ -2939,28 +2854,28 @@ Arbeitgebern für ihre Arbeitnehmer oder von Organisationen oder Gruppen von Arb
 der obligatorischen Unfallversicherung gedeckt werden, fallen mit dem Inkrafttreten
 des Gesetzes dahin, sofern auf diesen Zeitpunkt oder innerhalb von sechs Monaten
 danach schriftlich der Rücktritt vom Vertrag erklärt wird. Vorausbezahlte Prämien
-107
-108
-109
-110
-
-46
+103
+104
+105
+106
 
 SR 831.201. Die hiernach aufgeührten Änd. sind eingefügt im genannten Erlass.
 Dieser Art. hat heute eine neue Fassung.
 Dieser Art. hat heute eine neue Fassung.
 [AS 1974 47]
 
+45
+
 832.202
 
-Verordnung
+Unfallversicherung
 
 werden zurückerstattet. Die Versicherer haben die Versicherten in geeigneter Weise
 auf das Rücktrittsrecht aufmerksam zu machen.
-3 Bei Versicherungsverträgen, die neben andern Risiken auch das Unfallrisiko dek-
+3 Bei Versicherungsverträgen, die neben andern Risiken auch das Unfallrisiko dec-
 
 ken, kann der Rücktritt gemäss Absatz 2 mit Bezug auf das Unfallrisiko erklärt werden, sofern es sich nicht um Lebensversicherungen handelt.
-Art. 147a111
+Art. 147a107
 
 Übergangsbestimmung zur Änderung vom 15. Dezember 1997
 
@@ -2971,30 +2886,30 @@ werden nach bisherigem Recht gewährt.
 Art. 148
 Diese Verordnung tritt am 1. Januar 1984 in Kraft.
 
-Schlussbestimmungen der Änderung vom 9. Dezember 1996112
+Schlussbestimmungen der Änderung vom 9. Dezember 1996108
 1 Für Komplementärrenten im Sinne der Artikel 20 Absatz 2 und 31 Absatz 4 des
 Gesetzes, die vor Inkrafttreten der vorliegenden Änderung festgesetzt wurden, gilt
 das bisherige Recht.
 2 Werden laufende Renten der AHV oder der IV nach den Übergangsbestimmungen
 
-der 10. AHV-Revision113 durch Altersrenten oder Invalidenrenten nach neuem
+der 10. AHV-Revision109 durch Altersrenten oder Invalidenrenten nach neuem
 Recht ersetzt, so erfolgt keine Neuberechnung der Komplementärrenten.
 
-111
-112
-113
+107
+108
+109
+
+46
 
 Eingefügt durch Ziff. I der V vom 15. Dez. 1997 (AS 1998 151).
 AS 1996 3456
 SR 831.10
 
-47
-
 832.202
 
-Unfallversicherung
+Verordnung
 
-Anhang 1 114
+Anhang 1110
 (Art. 14 und 77 Bst. b)
 
 Berufskrankheiten
@@ -3037,12 +2952,10 @@ Carbamate und ihre Verbindungen
 Chlor
 Chlorkalk
 Chlorschwefel
+110
+
 Chlorsulfonsäure
 Chromverbindungen
-114
-
-48
-
 Cyan und seine Verbindungen
 Diazomethan
 Dimethylformamid
@@ -3077,17 +2990,17 @@ Mineralöladditive
 Mineralöle
 Naphtalin und seine Verbindungen
 Natriumchlorat
+
+Fassung gemäss Ziff. II der V vom 15. Dez. 1997 (AS 1998 151).
+
+47
+
+832.202
+
 Natriumhydroxid
 Nickel Schwefelnatrium
 Nickelcarbonyl
 Nitroglycerin
-
-Fassung gemäss Ziff. II der V vom 15. Dez. 1997 (AS 1998 151).
-
-832.202
-
-Verordnung
-
 Nitroglykole
 Nitrose Gase
 Nitroverbindungen, organische
@@ -3111,8 +3024,10 @@ Ester
 Salzsäure
 Schwefeldioxid
 Schwefelkohlenstoff
-Schwefelnatrium
 
+Unfallversicherung
+
+Schwefelnatrium
 Schwefelsäure, ihre Salze (Sulfate) und
 Ester
 Schwefelsäureanhydrid
@@ -3130,8 +3045,7 @@ Thalliumverbindungen
 Thiocyanate (Sulfocyanate)
 Thionylchlorid
 Toluol
-2,4,6-Trichlor-l,3,5-triazin
-(Cyanursäurechlorid)
+2,4,6-Trichlor-l,3,5-triazin (Cyanursäurechlorid)
 Trimellithsäureanhydrid
 Vanadium und seine Verbindungen
 Xylole
@@ -3149,8 +3063,7 @@ Hautblasen, -risse, -schrunden, -schürfungen,
 Chronische Erkrankungen der Schleimbeutel
 durch ständigen Druck
 Drucklähmung der Nerven
-Sogenannte Sehnenscheidenentzündung
-(Peritendinitis crepitans )
+Sogenannte Sehnenscheidenentzündung (Peritendinitis crepitans)
 Erhebliche Schädigungen des Gehörs
 Erkrankungen durch Arbeit in Druckluft
 Erfrierungen, ausgenommen Frostbeulen
@@ -3160,7 +3073,8 @@ Erkrankungen durch Vibrationen (nur radiologisch nachweisbare Einwirkungen auf K
 und Gelenke, Einwirkungen auf den peripheren
 Kreislauf)
 Erkrankungen durch ionisierende Strahlen
-Erkrankungen durch nicht ionisierende Strahlen
+
+48
 
 Arbeiten
 
@@ -3176,19 +3090,20 @@ Alle Arbeiten
 Alle Arbeiten
 
 Alle Arbeiten
-Alle Arbeiten
-
-49
 
 832.202
 
-Erkrankungen
+Verordnung
 
-Unfallversicherung
+Erkrankungen
 
 Arbeiten
 
+Erkrankungen durch nicht ionisierende Strahlen
 (Laser, Mikrowellen, Ultraviolett, Infrarot usw.)
+
+Alle Arbeiten
+
 b. Andere Erkrankungen:
 Staublungen
 Erkrankungen der Atmungsorgane
@@ -3200,12 +3115,9 @@ Durch Kontakt mit Tieren verursachte Krankheiten
 Amöbiasis, Gelbfieber, Hepatitis A, Hepatitis E,
 Malaria
 Ankylostomiasis, Cholera, Clonorchiasis,
-Filariasis, Hämorrhagische Fieber, Leishmaniasis,
-Lepra, Onchozerciasis, Salmonellosen,
+Filariasis, Hämorrhagische Fieber, Leishmaniasis, Lepra, Onchozerciasis, Salmonellosen,
 Shigellosen, Schistosomiasis, Strongyloidiasis,
 Trachom, Trypanosomiasis
-
-50
 
 Arbeiten in Stäuben von Aluminium,
 Silikaten, Graphit, Kieselsäure,
@@ -3231,11 +3143,13 @@ ausserhalb Europas
 Beruflich bedingter Aufenthalt in
 tropischen/subtropischen Gebieten
 
+49
+
 832.202
 
-Verordnung
+Unfallversicherung
 
-Anhang 2 115
+Anhang 2111
 (Art. 25 Abs. 1)
 
 Taggeld-Berechnung
@@ -3344,17 +3258,17 @@ Fr.
 Anzahl Tage: 22
 Total: 22 × 111.–
 
-115
+111
+
+50
 
 Fassung gemäss Ziff. II der V vom 15. Dez. 1997 (AS 1998 151).
 
-51
-
 832.202
 
-Unfallversicherung
+Verordnung
 
-Anhang 3 116
+Anhang 3112
 (Art. 36 Abs. 2)
 
 Bemessung der Integritätsentschädigung
@@ -3382,6 +3296,8 @@ Verlust von mindestens zwei Gliedern eines Langfingers oder eines
 Gliedes des Daumens
 Verlust eines Daumens
 
+Prozent
+
 5
 
 Verlust eines Beines im Kniegelenk
@@ -3397,6 +3313,10 @@ Verlust der Nase
 
 50
 
+30
+50
+25
+
 Verlust einer Hand
 Verlust eines Arms im Ellbogen oder
 oberhalb desselben
@@ -3404,8 +3324,9 @@ Verlust einer Grosszehe
 Verlust eines Fusses
 Verlust einer Niere
 
-40
-50
+5
+30
+20
 
 Verlust der Milz
 
@@ -3415,22 +3336,6 @@ Verlust der Geschlechtsorgane oder
 der Fortpflanzungsfähigkeit
 Verlust des Geruchs- oder Geschmacksinnes
 Verlust des Gehörs auf einem Ohr
-
-116
-
-52
-
-Prozent
-
-5
-30
-20
-
-10
-30
-30
-50
-25
 
 40
 
@@ -3453,14 +3358,24 @@ Lungenfunktion
 
 80
 
-Fassung gemäss Ziff. II der V vom 15. Dez. 1997 (AS 1998 151).
+112
+
+40
+50
+
+10
+30
 
 50
 90
 
+Fassung gemäss Ziff. II der V vom 15. Dez. 1997 (AS 1998 151).
+
+51
+
 832.202
 
-Verordnung
+Unfallversicherung
 
 Prozent
 
@@ -3468,7 +3383,6 @@ Verlust des Sehvermögens auf einer
 Seite
 Vollständige Taubheit
 
-30
 85
 
 Vollständige Blindheit
@@ -3478,6 +3392,10 @@ Vollständige Blindheit
 Habituelle Schulterluxation
 
 10
+
+52
+
+30
 
 Prozent
 
@@ -3495,11 +3413,3 @@ oder psychoorganisches Syndrom
 20
 30
 80
-
-53
-
-832.202
-
-54
-
-Unfallversicherung
