@@ -4,8 +4,8 @@ sr: "916.511"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/794"
 title: "Verordnung des BLW vom 2. Dezember 2003 über die von der Deklarationspflicht befreiten Länder nach landwirtschaftlicher Deklarationsverordnung (LDV-Länderliste)"
 lang: "de"
-version: "2004-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/794/20040701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-794-20040701-de-pdf-a.pdf"
+version: "2004-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/794/20040801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-794-20040801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des BLW
 über die von der Deklarationspflicht befreiten Länder
 nach landwirtschaftlicher Deklarationsverordnung
 (LDV-Länderliste)
-vom 2. Dezember 2003 (Stand am 27. Juli 2004)
+vom 2. Dezember 2003 (Stand am 10. August 2004)
 
 Das Bundesamt für Landwirtschaft,
 gestützt auf Artikel 7 Absatz 1 der landwirtschaftlichen Deklarationsverordnung
@@ -84,18 +84,29 @@ Verbot für
 Belgien
 Dänemark
 Deutschland
+Estland
 Finnland
 Frankreich
 Griechenland
 Grossbritannien
 Irland
 Italien
+Lettland
+Litauen
 Luxemburg
+Malta
 Niederlande
 Österreich
+Polen
 Portugal
 Schweden
+Slowakei
+Slowenien
 Spanien
+Tschechische
+Repulik
+Ungarn
+Zypern
 
 Richtlinie 70/524/EWG des
 Rates vom 23. November 1970
@@ -167,7 +178,7 @@ Zucht-Schalenwild
 
 Hormone
 
-Botswana
+Botsuana
 
 2
 
@@ -184,8 +195,8 @@ Richtlinien 81/602/EWG,
 Statutory Instrument
 No. 103 of 1987
 
-Bereinigt gemäss Ziff. I der V des BLW vom 1. Juni 2004 (AS 2004 2977) und vom
-1. Juli 2004 (AS 2004 3533).
+Bereinigt gemäss Ziff. I der V des BLW vom 1. Juni 2004 (AS 2004 2977), 1. Juli 2004
+(AS 2004 3533) und 29. Juli 2004 (AS 2004 3647).
 
 916.511
 
@@ -349,8 +360,6 @@ Schwein, Hausgeflügel, Hauskaninchen, Ziegen
 
 Hormone
 
-Hormone
-
 Paraguay
 
 Decree No 19.268/06/66
@@ -361,27 +370,7 @@ Hausgeflügel,
 Hauskaninchen,
 Zucht-Schalenwild
 
-Polen
-
-Anhang zur Bekanntmachung
-vom 30. Dezember 2000 zum
-in der Tierfütterung zugelassene
-pharmazeutische Mittel und
-medizinische Materialien in
-Polen
-
-Pferd, Ziege,
 Hormone
-Perlhuhn, Gans, Ente, und AML
-Taube, Zucht-Wachtel,
-Zucht-Schalenwild
-
-Artikel 4 des Tierfuttergesetzes
-vom 23. August 2001
-
-Rind, Schaf, Schwein, Hormone
-Mast- und Truthühner,
-Hauskaninchen
 
 Rumänien
 
@@ -415,6 +404,8 @@ Hauskaninchen
 
 Hormone
 
+Thailand
+
 Notification of the
 Ministry of Agriculture 2539
 (A.D. 1996)
@@ -428,69 +419,7 @@ Zucht-Schalenwild
 
 AML
 
-Thailand
-
-4
-
-916.511
-
-Deklarationspflicht befreiter Länder
-
-Land
-
-Gesetzesgrundlage
-
-Tierkategorie
-
-Tschechische
-Republik
-
-Annex No. 14 to Decree
-No. 451/2000 Coll.
-(Part B1 + Part C1)
-Veterinary Act No. 287/1999
-Coll. (Section 3, Paragraph 2)
-
-Pferd, Schaf, Ziege,
-Hormone
-Perlhuhn, Gans, Ente, und AML
-Taube, Zucht-Wachtel,
-Zucht-Schalenwild
-
-Act No. 242 from 29 July 2000
-
-Rind, Schwein,
-Mast- und Truthühnern aus biologischer Produktion
-
-Hormone
-und AML
-
-Anlage 1 zur Verordnung des
-Ministeriums für Landwirtschaft
-Nr. 41/1997 (28.V.);
-Gesetz Nr. 1995/XC II über
-Herstellung und Vertrieb von
-Futterstoffen und Verordnung
-zur Durchführung
-
-Pferd, Ziege, ZuchtSchalenwild
-
-Hormone
-und AML
-
-Common decree of the Minister
-of Agriculture and Rural Development and the Minister of
-Environmental Protection and
-Water No: 82/2002. (IX. 4.)
-FVM-KvVM
-
-Rind, Schaf, Schwein
-und Hausgeflügel
-aus biologischer
-Produktion
-
-Hormone
-und AML
+Uruguay
 
 Decree 915/988
 Decree 328/93
@@ -507,24 +436,11 @@ Hormone
 Schwein, Hausgeflügel,
 Hauskaninchen, ZuchtSchalenwild
 
-Ungarn
-
-Uruguay
-
 USA
 
 Zimbabwe
 
-Gleichwertiges
-Verbot für
-
-Rind, Schwein,
-Hormone
-Mast- und Truthühner,
-Hauskaninchen
-
-Rind, Schaf, Schwein, Hormone
-Hausgeflügel, Hauskaninchen
+4
 
 Center for Veterinary Medicine, Ziegen, Pferd,
 FDA «Green Book»;
@@ -548,17 +464,17 @@ Hormone
 
 Hormone
 
-5
-
 916.511
 
-Landwirtschaft
+Deklarationspflicht befreiter Länder
 
 Anhang 2
 (Art. 3)
 Land
 
 Gesetzesgrundlage
+
+Tierkategorie
 
 Belgien
 Dänemark
@@ -586,11 +502,15 @@ die entsprechende Kennzeichnung
 der landwirtschaftlichen
 Erzeugnisse und Lebensmittel
 
-6
-
-Tierkategorie
-
 Gleichwertiges
 Verbot für
 
 Käfighaltung
+
+5
+
+916.511
+
+6
+
+Landwirtschaft
