@@ -4,8 +4,8 @@ sr: "784.101.113"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/480_480_480"
 title: "Ordinanza dell'UFCOM del 9 dicembre 1997 sui servizi di telecomunicazione e gli elementi d'indirizzo"
 lang: "it"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20010101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20010101-it-pdf-a.pdf"
+version: "2001-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20010401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20010401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 dell’Ufficio federale delle comunicazioni sui servizi
 di telecomunicazione e gli elementi d’indirizzo
-del 9 dicembre 1997 (Stato 28 dicembre 2000)
+del 9 dicembre 1997 (Stato 17 aprile 2001)
 
 L’Ufficio federale delle comunicazioni,
 visto l’articolo 28 della legge del 30 aprile 19971 sulle telecomunicazioni;
@@ -49,7 +49,8 @@ Telecomunicazioni
 Allegato 15
 (art. 1)
 
-Prescrizioni tecniche e amministrative relative ai servizi di telecomunicazione6
+Prescrizioni tecniche e amministrative relative ai servizi di
+telecomunicazione6
 1.
 
 2.
@@ -75,7 +76,7 @@ Prescrizioni tecniche e amministrative relative al giustificativo delle tasse
 
 Aggiornato dal n. I dell’O dell’UFCOM del 15 dic. 1998 (RU 1999 600), del 17 apr.
 2000 (RU 2000 1056), dal n. II dell’O dell’UFCOM del 22 mag. 2000 (RU 2000 1486),
-del 4 set. 2000 (RU 2000 2229) e dal n. I dell'O dell'UFCOM del 27 nov. 2000, in vigore
+del 4 set. 2000 (RU 2000 2229) e dal n. I dell’O dell’UFCOM del 27 nov. 2000, in vigore
 dal 1° gen. 2001 (RU 2000 3009).
 Il testo delle prescrizioni tecniche e amministrative non è pubblicato nella RU.
 Può essere ottenuto presso l’UFCOM, Rue de l’Avenir 44, casella postale, 2501 Bienne.
@@ -109,12 +110,12 @@ Kurznummern ohne formelle Zuteilung / Prescriptions techniques et administrative
 7. Prescrizioni relative alla gestione dei parametri di comunicazione
 (3a edizione)
 8. Prescrizioni tecniche e amministrative concernente la ripartizione dei numeri
-E.164 (4a edizione)
+E.164 (5a edizione)
 9. Prescrizioni tecniche e amministrative relative all’utilizzazione di numeri di
 chiamata senza attribuzione formale
 10. Prescrizioni tecniche e amministrative per l’attribuzione individuale di
-numeri. 13
-11. Prescrizioni tecniche e amministrative relative all'introduzione del piano di
+numeri.13
+11. Prescrizioni tecniche e amministrative relative all’introduzione del piano di
 numerazione E.164/2002.
 
 7
@@ -129,9 +130,9 @@ numerazione E.164/2002.
 
 Aggiornato dal n. I dell’O dell’UFCOM del 15 dic. 1998 (RU 1999 600), del 1° sett.
 1999 (RU 1999 2470), del 5 nov. 1999 (RU 1999 3589), del 17 apr. 2000 (RU 2000
-1056), del 4 ago. 2000 (RU 2000 2066), dal n. II dell’O dell’UFCOM del 4 set. 2000 (RU
-2000 2229) e dal n. I dell'O dell'UFCOM del 27 nov. 2000, in vigore dal 1° gen. 2001
-(RU 2000 3009).
+1056), del 4 ago. 2000 (RU 2000 2066), dal n. II dell’O dell’UFCOM del 4 set. 2000
+(RU 2000 2229), dal n. I dell’O dell’UFCOM del 27 nov. 2000 (RU 2000 3009) e dal n. I
+dell’O dell’UFCOM del 27 feb. 2001, in vigore dal 1° apr. 2001 (RU 2001 1024).
 Il testo dei piani nazionali di numerazione e delle prescrizioni tecniche e amministrative
 non è pubblicato nella RU e nella RS. Può essere ottenuto presso l’UFCOM, Rue de
 l’Avenir 44, casella postale, 2501 Bienne.
@@ -139,7 +140,7 @@ Approvato dalla Commissione federale delle comunicazioni il 25 ottobre 1999.
 Approvato dalla Commissione federale delle comunicazioni il 20 giugno 2000.
 Approvato dalla Commissione federale delle comunicazioni il 9 dic. 1997.
 Approvato dalla Commissione federale delle comunicazioni il 9 dic. 1997.
-Entra in vigore il 1° set. 2001 (RU 2000 2229 n. III cpv. 2).
+Entra in vigore il 1° set. 2001 (RU 2001 1024 n. II cpv. 2).
 
 3
 
