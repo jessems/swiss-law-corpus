@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665"
 title: "Ordonnance du 26 octobre 1995 sur les taux des contributions à l'exportation de produits agricoles de base"
 lang: "fr"
-version: "2001-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665/20011001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4665_4665_4665-20011001-fr-pdf-a.pdf"
+version: "2001-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665/20011101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4665_4665_4665-20011101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ de produits agricoles de base
 
 632.111.723.1
 
-du 26 octobre 1995 (Etat le 4 septembre 2001)
+du 26 octobre 1995 (Etat le 6 novembre 2001)
 
 Le Département fédéral des finances,
 vu l’art. 3 de l’ordonnance du 18 octobre 19951
@@ -74,9 +74,9 @@ ex
 ex
 9010/9090
 
-21.—
-31.50
-31.50
+1043.60—
+700.60b
+722.—
 
 0408.1110/1190
 1910/1990
@@ -137,8 +137,8 @@ RO 1995 4665
 1
 RS 632.111.723
 2
-Nouvelle teneur selon le ch. I de l’O du DFF du 22 août 2001, en vigueur depuis le
-1er oct. 2001 (RO 2001 2128).
+Nouvelle teneur selon le ch. I de l’O du DFF du 22 août 2001 (RO 2001 2128). Mis à
+jour selon le ch. I de l'O du DFF du 19 oct. 2001 (RO 2001 2557).
 
 1
 
@@ -223,6 +223,7 @@ RS 632.10 annexe
 Pour fabriquer des glaces comestibles:
 ex 0401.2010/2090
 ex 0401.3020
+ex 0405.1091/1099
 L’intéressé renonce à son droit d’importer
 Fabrication de mayonnaise, sauces à salade ou produits similaires au sens
 des art. 114 à 117 de l’ordonnance sur les denrées alimentaires
@@ -239,6 +240,7 @@ Fr.
 Taux
 –.—
 –.—
+530.60
 1.05
 
 Contributions à l’exportation des produits présentant

@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665"
 title: "Verordnung vom 26. Oktober 1995 über die Ausfuhrbeitragsansätze für landwirtschaftliche Grundstoffe"
 lang: "de"
-version: "2001-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665/20011001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4665_4665_4665-20011001-de-pdf-a.pdf"
+version: "2001-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665/20011101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4665_4665_4665-20011101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ für landwirtschaftliche Grundstoffe
 
 632.111.723.1
 
-vom 26. Oktober 1995 (Stand am 4. September 2001)
+vom 26. Oktober 1995 (Stand am 6. November 2001)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf Artikel 3 der Verordnung vom 18. Oktober 19951
@@ -67,9 +67,9 @@ ex
 ex
 9010/9090
 
-21.—
-31.50
-31.50
+1 043.60
+700.60b
+722.—
 
 0408.1110/1190
 1910/1990
@@ -135,7 +135,8 @@ AS 1995 4665
 SR 632.111.723
 2
 Fassung gemäss Ziff. I der V des EFD vom 22. Aug. 2001, in Kraft seit 1. Okt. 2001
-(AS 2001 2128).
+(AS 2001 2128). Bereinigt gemäss Ziff. I der V des EFD vom 19. Okt. 2001
+(AS 2001 2557).
 
 1
 
@@ -218,6 +219,7 @@ SR 632.10 Anhang
 Zur Herstellung von Speiseeis:
 ex 0401.2010/2090
 ex 0401.3020
+ex 0405.1091/1099
 Bei Importverzicht
 Zur Herstellung von Mayonnaise, Salatsaucen oder ähnlichen Produkten
 im Sinne der Art. 114–117 der Lebensmittelverordnung (SR 817.02)
@@ -234,6 +236,7 @@ Fr.
 Ansatz
 –.—
 –.—
+530.60
 1.05
 
 Beitragsansätze bei unterschiedlichem Milchfettgehalt
