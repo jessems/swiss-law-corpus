@@ -4,24 +4,23 @@ sr: "0.351.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1967/831_871_866"
 title: "Convention européenne d'entraide judiciaire en matière pénale du 20 avril 1959"
 lang: "fr"
-version: "2002-09-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/831_871_866/20020912/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1967-831_871_866-20020912-fr-pdf-a.pdf"
+version: "2005-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/831_871_866/20050201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1967-831_871_866-20050201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 Texte original
 
-Convention européenne
-d’entraide judiciaire en matière pénale
-
 0.351.1
 
+Convention européenne
+d’entraide judiciaire en matière pénale
 Conclue à Strasbourg le 20 avril 1959
 Approuvée par l’Assemblée fédérale le 27 septembre 19661
 Instrument de ratification déposé par la Suisse le 20 décembre 1966
 Entrée en vigueur pour la Suisse le 20 mars 1967
 
-(Etat le 8 avril 2003)
+(Etat le 25 janvier 2005)
 
 Préambule
 Les Gouvernements signataires, Membres du Conseil de l’Europe,
@@ -34,7 +33,7 @@ Sont convenus de ce qui suit:
 
 Titre I
 Dispositions générales
-Art. 1
+Art. 13
 1. Les Parties Contractantes s’engagent à s’accorder mutuellement, selon les dispositions de la présente Convention, l’aide judiciaire la plus large possible dans toute
 procédure visant des infractions dont la répression est, au moment où l’entraide est
 demandée, de la compétence des autorités judiciaires de la Partie requérante.
@@ -53,18 +52,17 @@ RO 1967 871; FF 1966 I 465
 RO 1967 845
 2
 RS 0.353.1
+3
+Voir toutefois l'art. 1 du deuxième prot. add. du 8 nov. 2001 (RS 0.351.12).
 
 1
 
 0.351.1
-
 b.
 
 Entraide judiciaire
 
-Si la Partie requise estime que l’exécution de la demande est de nature à
-porter atteinte à la souveraineté, à la sécurité, à l’ordre public ou à d’autres
-intérêts essentiels de son pays.
+Si la Partie requise estime que l’exécution de la demande est de nature à porter atteinte à la souveraineté, à la sécurité, à l’ordre public ou à d’autres intérêts essentiels de son pays.
 
 Titre II
 Commissions rogatoires
@@ -79,7 +77,7 @@ loi de son pays ne s’y oppose pas.
 conformes des dossiers ou documents demandés. Toutefois, si la Partie requérante
 demande expressément la communication des originaux, il sera donné suite à cette
 demande dans toute la mesure du possible.
-Art. 4
+Art. 44
 Si la Partie requérante le demande expressément, la Partie requise l’informera de la
 date et du lieu d’exécution de la commission rogatoire. Les autorités et personnes en
 cause pourront assister à cette exécution si la Partie requise y consent.
@@ -87,6 +85,11 @@ Art. 5
 1. Toute Partie Contractante pourra, au moment de la signature de la présente Convention ou du dépôt de son instrument de ratification ou d’adhésion, par déclaration
 adressée au Secrétaire Général du Conseil de l’Europe, se réserver la faculté de soumettre l’exécution des commissions rogatoires aux fins de perquisition ou saisie
 d’objets à une ou plusieurs des conditions suivantes:
+
+4
+
+2
+
 a.
 
 L’infraction motivant la commission rogatoire doit être punissable selon la
@@ -101,14 +104,13 @@ c.
 L’exécution de la commission rogatoire doit être compatible avec la loi de la
 Partie requise.
 
-2. Lorsqu’une Partie Contractante aura fait une déclaration conformément au paragraphe 1er du présent article, toute autre Partie pourra appliquer la règle de la réciprocité.
-
-2
+Voir toutefois l'art. 2 du deuxième prot. add. du 8 nov. 2001 (RS 0.351.12).
 
 Convention européenne
 
 0.351.1
 
+2. Lorsqu’une Partie Contractante aura fait une déclaration conformément au paragraphe 1er du présent article, toute autre Partie pourra appliquer la règle de la réciprocité.
 Art. 6
 1. La Partie requise pourra surseoir à la remise des objets, dossiers ou documents
 dont la communication est demandée, s’ils lui sont nécessaires pour une procédure
@@ -135,10 +137,6 @@ comparaître destinée à une personne poursuivie se trouvant sur son territoire
 transmise à ses autorités dans un certain délai avant la date fixée pour la comparution. Ce délai sera précisé dans ladite déclaration et ne pourra pas excéder 50 jours.
 Il sera tenu compte de ce délai en vue de la fixation de la date de comparution et lors
 de la transmission de la citation.
-Art. 8
-Le témoin ou l’expert qui n’aura pas déféré à une citation à comparaître dont la remise a été demandée ne pourra être soumis, alors même que cette citation contiendrait des injonctions, à aucune sanction ou mesure de contrainte, à moins qu’il ne se
-rende par la suite de son plein gré sur le territoire de la Partie requérante et qu’il n’y
-soit régulièrement cité à nouveau.
 
 3
 
@@ -146,27 +144,35 @@ soit régulièrement cité à nouveau.
 
 Entraide judiciaire
 
+Art. 8
+Le témoin ou l’expert qui n’aura pas déféré à une citation à comparaître dont la remise a été demandée ne pourra être soumis, alors même que cette citation contiendrait des injonctions, à aucune sanction ou mesure de contrainte, à moins qu’il ne se
+rende par la suite de son plein gré sur le territoire de la Partie requérante et qu’il n’y
+soit régulièrement cité à nouveau.
 Art. 9
 Les indemnités à verser, ainsi que les frais de voyage et de séjour à rembourser au
 témoin ou à l’expert par la Partie requérante seront calculés depuis le lieu de leur
 résidence et lui seront accordés selon des taux au moins égaux à ceux prévus par les
 tarifs et règlements en vigueur dans le pays où l’audition doit avoir lieu.
 Art. 10
-1. Si la Partie requérante estime que la comparution personnelle d’un témoin ou
-d’un expert devant ses autorités judiciaires est particulièrement nécessaire, elle en
-fera mention dans la demande de remise de la citation et la Partie requise invitera ce
-témoin ou cet expert à comparaître.
+1. Si la Partie requérante estime que la comparution personnelle d’un témoin ou d’un
+expert devant ses autorités judiciaires est particulièrement nécessaire, elle en fera
+mention dans la demande de remise de la citation et la Partie requise invitera ce témoin ou cet expert à comparaître.
 La Partie requise fera connaître la réponse du témoin ou de l’expert à la Partie requérante.
 2. Dans le cas prévu au paragraphe 1er du présent article, la demande ou la citation
 devra mentionner le montant approximatif des indemnités à verser, ainsi que des
 frais de voyage et de séjour à rembourser.
 3. Si une demande lui est présentée à cette fin, la Partie requise pourra consentir une
 avance au témoin ou à l’expert. Celle-ci sera mentionnée sur la citation et remboursée par la Partie requérante.
-Art. 11
+Art. 115
 1. Toute personne détenue dont la comparution personnelle en qualité de témoin ou
 aux fins de confrontation est demandée par la Partie requérante sera transférée temporairement sur le territoire où l’audition doit avoir lieu, sous condition de son renvoi dans le délai indiqué par la Partie requise et sous réserve des dispositions de
 l’article 12 dans la mesure où celles-ci peuvent s’appliquer.
 Le transfèrement pourra être refusé;
+
+5
+
+4
+
 a.
 
 Si la personne détenue n’y consent pas;
@@ -184,19 +190,18 @@ d.
 Si d’autres considérations impérieuses s’opposent à son transfèrement sur le
 territoire de la Partie requérante.
 
+Voir toutefois l'art. 3 du deuxième prot. add. du 8 nov. 2001 (RS 0.351.12).
+
+Convention européenne
+
+0.351.1
+
 2. Dans le cas prévu au paragraphe précédent et sous réserve des dispositions de
 l’article 2, le transit de la personne détenue par un territoire d’un Etat tiers, Partie à
 la présente Convention, sera accordé sur demande accompagnée de tous documents
 utiles et adressée par le Ministère de la Justice de la Partie requérante au Ministère
 de la Justice de la Partie requise du transit.
 Toute Partie Contractante pourra refuser d’accorder le transit de ses ressortissants.
-
-4
-
-Convention européenne
-
-0.351.1
-
 3. La personne transférée devra rester en détention sur le territoire de la Partie requérante et, le cas échéant, sur le territoire de la Partie requise du transit, à moins que la
 Partie requise du transfèrement ne demande sa mise en liberté.
 Art. 12
@@ -208,25 +213,21 @@ judiciaires de la Partie requérante afin d’y répondre de faits pour lesquels
 l’objet de poursuites, ne pourra y être ni poursuivie, ni détenue, ni soumise à aucune
 autre restriction de sa liberté individuelle pour des faits ou condamnations antérieurs
 à son départ du territoire de la Partie requise et non visés par la citation.
-3. L’immunité prévue au présent article cessera lorsque le témoin, l’expert ou la personne poursuivie, ayant eu la possibilité de quitter le territoire de la Partie requérante pendant quinze jours consécutifs, après que sa présence n’était plus requise par
-les autorités judiciaires, sera néanmoins demeurée sur ce territoire ou y sera retournée après l’avoir quitté.
+3. L’immunité prévue au présent article cessera lorsque le témoin, l’expert ou la personne poursuivie, ayant eu la possibilité de quitter le territoire de la Partie requérante
+pendant quinze jours consécutifs, après que sa présence n’était plus requise par les
+autorités judiciaires, sera néanmoins demeurée sur ce territoire ou y sera retournée
+après l’avoir quitté.
 
 Titre IV
 Casier judiciaire
-Art. 133
+Art. 136
 1. La Partie requise communiquera, dans la mesure où ses autorités judiciaires pourraient elles-mêmes les obtenir en pareil cas, les extraits du casier judiciaire et tous
 renseignements relatifs à ce dernier qui lui seront demandés par les autorités judiciaires d’une Partie Contractante pour les besoins d’une affaire pénale.
 2. Dans les cas autres que ceux prévus au paragraphe 1er du présent article, il sera
 donné suite à pareille demande dans les conditions prévues par la législation, les règlements ou la pratique de la Partie requise.
 
-Titre V
-Procédure
-Art. 14
-1. Les demandes d’entraide devront contenir les indications suivantes:
-a.
-3
+6
 
-L’autorité dont émane la demande;
 Voir les art. 3 et 4 de l’O du 21 déc. 1973 sur le casier judiciaire (RS 331).
 
 5
@@ -234,6 +235,14 @@ Voir les art. 3 et 4 de l’O du 21 déc. 1973 sur le casier judiciaire (RS 331)
 0.351.1
 
 Entraide judiciaire
+
+Titre V
+Procédure
+Art. 14
+1. Les demandes d’entraide devront contenir les indications suivantes:
+a.
+
+L’autorité dont émane la demande;
 
 b.
 
@@ -250,7 +259,7 @@ Le nom et l’adresse du destinataire s’il y a lieu.
 
 2. Les commissions rogatoires prévues aux articles 3, 4 et 5 mentionneront en outre
 l’inculpation et contiendront un exposé sommaire des faits.
-Art. 15
+Art. 157
 1. Les commissions rogatoires prévues aux articles 3, 4 et 5 ainsi que les demandes
 prévues à l’article 11 seront adressées par le Ministère de la Justice de la Partie requérante au Ministère de la Justice de la Partie requise et renvoyées par la même
 voie.
@@ -265,22 +274,27 @@ la Partie requérante au Ministère de la Justice de la Partie requise.
 5. Dans les cas où la transmission directe est admise par la présente Convention, elle
 pourra s’effectuer par l’intermédiaire de l’Organisation internationale de Police criminelle (Interpol).
 6. Toute Partie Contractante pourra, au moment de la signature de la présente Convention ou du dépôt de son instrument de ratification ou d’adhésion, par déclaration
-adressée au Secrétaire Général du Conseil de l’Europe, soit faire savoir que toutes
-ou certaines demandes d’entraide judiciaire doivent lui être adressées par une voie
-autre que celle prévue au présent article, soit demander que, dans le cas prévu au
-paragraphe 2 de cet article, une copie de la commission rogatoire soit communiquée
-en même temps à son Ministère de la Justice.
-7. Le présent article ne portera pas atteinte aux dispositions des accords ou arrangements bilatéraux en vigueur entre Parties Contractantes, selon lesquelles la transmission directe des demandes d’entraide judiciaire entre les autorités des Parties est prévue.
-Art. 16
-1. Sous réserve des dispositions du paragraphe 2 du présent article, la traduction des
-demandes et des pièces annexes ne sera pas exigée.
+adressée au Secrétaire Général du Conseil de l’Europe, soit faire savoir que toutes ou
+certaines demandes d’entraide judiciaire doivent lui être adressées par une voie autre
+que celle prévue au présent article, soit demander que, dans le cas prévu au paragra-
+
+7
 
 6
+
+Voir toutefois l'art. 4 du deuxième prot. add. du 8 nov. 2001 et la déclaration de la Suisse,
+à la fin dudit protocole (RS 0.351.12).
 
 Convention européenne
 
 0.351.1
 
+phe 2 de cet article, une copie de la commission rogatoire soit communiquée en
+même temps à son Ministère de la Justice.
+7. Le présent article ne portera pas atteinte aux dispositions des accords ou arrangements bilatéraux en vigueur entre Parties Contractantes, selon lesquelles la transmission directe des demandes d’entraide judiciaire entre les autorités des Parties est prévue.
+Art. 16
+1. Sous réserve des dispositions du paragraphe 2 du présent article, la traduction des
+demandes et des pièces annexes ne sera pas exigée.
 2. Toute Partie Contractante pourra, au moment de la signature ou du dépôt de son
 instrument de ratification ou d’adhésion, par déclaration adressée au Secrétaire Général du Conseil de l’Europe, se réserver la faculté d’exiger que les demandes et pièces annexes lui soient adressées accompagnées, soit d’une traduction dans sa propre
 langue, soit d’une traduction dans l’une quelconque des langues officielles du Conseil de l’Europe ou dans celle de ces langues qu’elle indiquera. Les autres Parties
@@ -297,10 +311,21 @@ le cas où la demande a été adressée par la voie directe, elle en informera p
 voie la Partie requérante.
 Art. 19
 Tout refus d’entraide judiciaire sera motivé.
-Art. 20
-Sous réserve des dispositions de l’article 104, l’exécution des demandes d’entraide
+Art. 208
+Sous réserve des dispositions de l’article 109, l’exécution des demandes d’entraide
 ne donnera lieu au remboursement d’aucuns frais, à l’exception de ceux occasionnés
 par l’intervention d’experts sur le territoire de la Partie requise et par le transfèrement de personnes détenues effectué en application de l’article 11.
+8
+9
+
+Voir toutefois l'art. 5 du deuxième prot. add. du 8 nov. 2001 (RS 0.351.12).
+RO 1970 132
+
+7
+
+0.351.1
+
+Entraide judiciaire
 
 Titre VI
 Dénonciation aux fins de poursuites
@@ -310,16 +335,6 @@ de la Justice. Cependant les Parties Contractantes pourront user de la faculté 
 au paragraphe 6 de l’article 15.
 2. La Partie requise fera connaître la suite donnée à cette dénonciation et transmettra
 s’il y a lieu copie de la décision intervenue.
-4
-
-RO 1970 132
-
-7
-
-0.351.1
-
-Entraide judiciaire
-
 3. Les dispositions de l’article 16 s’appliqueront aux dénonciations prévues au paragraphe 1er du présent article.
 
 Titre VII
@@ -341,16 +356,9 @@ réserve au sujet d’une ou de plusieurs dispositions déterminées de la Conve
 2. Toute Partie Contractante qui aura formulé une réserve la retirera aussitôt que les
 circonstances le permettront. Le retrait des réserves sera fait par notification adressée
 au Secrétaire Général du Conseil de l’Europe.
-3. Une Partie Contractante qui aura formulé une réserve au sujet d’une disposition
-de la Convention ne pourra prétendre à l’application de cette disposition par une
-autre Partie que dans la mesure où elle l’aura elle-même acceptée.
-Art. 24
-Toute Partie Contractante pourra, au moment de la signature de la présente Convention ou du dépôt de son instrument de ratification ou d’adhésion, par déclaration
-adressée au Secrétaire Général du Conseil de l’Europe, indiquer quelles autorités
-elle considérera comme des autorités judiciaires aux fins de la présente Convention.
-Art. 25
-1. La présente Convention s’appliquera aux territoires métropolitains des Parties
-Contractantes.
+3. Une Partie Contractante qui aura formulé une réserve au sujet d’une disposition de
+la Convention ne pourra prétendre à l’application de cette disposition par une autre
+Partie que dans la mesure où elle l’aura elle-même acceptée.
 
 8
 
@@ -358,7 +366,14 @@ Convention européenne
 
 0.351.1
 
-2. Elle s’appliquera également, en ce qui concerne la France, à l’Algérie5 et aux départements d’outre-mer, et, en ce qui concerne l’Italie, au territoire de la Somalie
+Art. 2410
+Toute Partie Contractante pourra, au moment de la signature de la présente Convention ou du dépôt de son instrument de ratification ou d’adhésion, par déclaration
+adressée au Secrétaire Général du Conseil de l’Europe, indiquer quelles autorités elle
+considérera comme des autorités judiciaires aux fins de la présente Convention.
+Art. 25
+1. La présente Convention s’appliquera aux territoires métropolitains des Parties
+Contractantes.
+2. Elle s’appliquera également, en ce qui concerne la France, à l’Algérie11 et aux départements d’outre-mer, et, en ce qui concerne l’Italie, au territoire de la Somalie
 sous administration italienne.
 3. La République Fédérale d’Allemagne pourra étendre l’application de la présente
 Convention au Land Berlin par une déclaration adressée au Secrétaire Général du
@@ -366,27 +381,25 @@ Conseil de l’Europe.
 4. En ce qui concerne le Royaume des Pays-Bas, la présente Convention s’appliquera à son territoire européen. Le Royaume pourra étendre l’application de la Convention aux Antilles néerlandaises, au Surinam et à la Nouvelle-Guinée néerlandaise
 par une déclaration adressée au Secrétaire Général du Conseil de l’Europe.
 5. Par arrangement direct entre deux ou plusieurs Parties Contractantes, le champ
-d’application de la présente Convention pourra être étendu, aux conditions qui seront stipulées dans cet arrangement, à tout territoire d’une de ces Parties autre que
-ceux visés aux paragraphes 1, 2, 3 et 4 du présent article et dont une des Parties assure les relations internationales.
+d’application de la présente Convention pourra être étendu, aux conditions qui seront
+stipulées dans cet arrangement, à tout territoire d’une de ces Parties autre que ceux
+visés aux paragraphes 1, 2, 3 et 4 du présent article et dont une des Parties assure les
+relations internationales.
 Art. 26
-1. Sous réserve des dispositions du paragraphe 7 de l’article 15 et du paragraphe 3
-de l’article 16, la présente Convention abroge, en ce qui concerne les territoires auxquels elle s’applique, celles des dispositions des traités, conventions ou accords bilatéraux qui, entre deux Parties Contractantes, régissent l’entraide judiciaire en matière pénale.
+1. Sous réserve des dispositions du paragraphe 7 de l’article 15 et du paragraphe 3 de
+l’article 16, la présente Convention abroge, en ce qui concerne les territoires auxquels elle s’applique, celles des dispositions des traités, conventions ou accords bilatéraux qui, entre deux Parties Contractantes, régissent l’entraide judiciaire en matière pénale.
 2. Toutefois la présente Convention n’affectera pas les obligations contenues dans
 les dispositions de toute autre convention internationale de caractère bilatéral ou
-multilatéral, dont certaines clauses régissent ou régiront, dans un domaine déterminé, l’entraide judiciaire sur des points particuliers.
+multilatéral, dont certaines clauses régissent ou régiront, dans un domaine déterminé,
+l’entraide judiciaire sur des points particuliers.
 3. Les Parties Contractantes ne pourront conclure entre elles des accords bilatéraux
 ou multilatéraux relatifs à l’entraide judiciaire en matière pénale que pour compléter
 les dispositions de la présente Convention ou pour faciliter l’application des principes contenus dans celle-ci.
-4. Lorsque, entre deux ou plusieurs Parties Contractantes, l’entraide judiciaire en
-matière pénale se pratique sur la base d’une législation uniforme ou d’un régime
-particulier prévoyant l’application réciproque de mesures d’entraide judiciaire sur
-leurs territoires respectifs, ces Parties auront la faculté de régler leurs rapports mutuels en ce domaine en se fondant exclusivement sur ces systèmes nonobstant les
-dispositions de la présente Convention. Les Parties Contractantes qui excluent ou
-viendraient à exclure de leurs rapports mutuels l’application de la présente Convention, conformément aux dispositions du présent paragraphe, devront adresser une
-notification à cet effet au Secrétaire Général du Conseil de l’Europe.
+10
+11
 
-5
-
+Voir toutefois l'art. 6 du deuxième prot. add. du 8 nov. 2001 et la déclaration de la Suisse,
+à la fin dudit protocole (RS 0.351.12).
 La présente convention n’est pas applicable à l’Algérie, ce pays ayant accédé à
 l’indépendance (voir la déclaration de la France, à la fin de la présente convention).
 
@@ -396,9 +409,15 @@ l’indépendance (voir la déclaration de la France, à la fin de la présente 
 
 Entraide judiciaire
 
+4. Lorsque, entre deux ou plusieurs Parties Contractantes, l’entraide judiciaire en
+matière pénale se pratique sur la base d’une législation uniforme ou d’un régime particulier prévoyant l’application réciproque de mesures d’entraide judiciaire sur leurs
+territoires respectifs, ces Parties auront la faculté de régler leurs rapports mutuels en
+ce domaine en se fondant exclusivement sur ces systèmes nonobstant les dispositions de la présente Convention. Les Parties Contractantes qui excluent ou viendraient à exclure de leurs rapports mutuels l’application de la présente Convention,
+conformément aux dispositions du présent paragraphe, devront adresser une notification à cet effet au Secrétaire Général du Conseil de l’Europe.
 Art. 27
-1. La présente Convention demeurera ouverte à la signature des Membres du Conseil de l’Europe. Elle sera ratifiée et les instruments de ratification seront déposés
-auprès du Secrétaire Général du Conseil.
+1. La présente Convention demeurera ouverte à la signature des Membres du Conseil
+de l’Europe. Elle sera ratifiée et les instruments de ratification seront déposés auprès
+du Secrétaire Général du Conseil.
 2. La Convention entrera en vigueur 90 jours après la date du dépôt du troisième
 instrument de ratification.
 3. Elle entrera en vigueur à l’égard de tout signataire qui la ratifiera ultérieurement
@@ -431,9 +450,13 @@ c.
 
 Toute notification reçue en application des dispositions du paragraphe 1 de
 l’article 5, du paragraphe 3 de l’article 7, du paragraphe 6, de l’article 15, du
+
+Convention européenne
+
+0.351.1
+
 paragraphe 2 de l’article 16, de l’article 24, des paragraphes 3 et 4 de
 l’article 25 et du paragraphe 4 de l’article 26;
-
 d.
 
 Toute réserve formulée en application des dispositions du paragraphe 1 de
@@ -447,10 +470,6 @@ f.
 
 Toute notification de dénonciation reçue en application des dispositions de
 l’article 29 et la date à laquelle celle-ci prendra effet.
-
-Convention européenne
-
-0.351.1
 
 En foi de quoi, les soussignés, dûment autorisés à cet effet, ont signé la présente
 Convention.
@@ -720,8 +739,8 @@ Réserves et déclarations
 Albanie
 L’exécution des commissions rogatoires aux fins de perquisition ou saisie d’objets
 est soumise aux conditions stipulées à l’art. 5, par. 1, let. « a » et « c ».
-Conformément à l’art. 15, par. 6, l’Albanie déclare qu’une copie de toutes les
-demandes d’entraide judiciaire qui sont communiquées directement entre les autorités judiciaires, ainsi que les actes les accompagnant, doivent être transmis en même
+Conformément à l’art. 15, par. 6, l’Albanie déclare qu’une copie de toutes les demandes d’entraide judiciaire qui sont communiquées directement entre les autorités
+judiciaires, ainsi que les actes les accompagnant, doivent être transmis en même
 temps au Ministère de la Justice.
 Conformément à l’art. 16, par. 2, l’Albanie déclare que les demandes et pièces annexes doivent être accompagnée d’une traduction dans l’une des langues officielles
 du Conseil de l’Europe, sauf dans le cas d’accords conclus sur la base de la réciprocité.
@@ -739,8 +758,6 @@ Article 16. Si la demande d’entraide judiciaire et les pièces annexées ne so
 langue allemande, elles devront être accompagnées d’une traduction de la demande
 et des pièces à l’appui en langue allemande ou dans l’une des langues officielles du
 Conseil de l’Europe.
-Article 24. Au sens de la présente convention, les autorités judiciaires sont:
-der Bundesminister der Justiz (le Ministre fédéral de la Justice), Bonn-Bad Godesberg;
 
 13
 
@@ -748,6 +765,8 @@ der Bundesminister der Justiz (le Ministre fédéral de la Justice), Bonn-Bad Go
 
 Entraide judiciaire
 
+Article 24. Au sens de la présente convention, les autorités judiciaires sont:
+der Bundesminister der Justiz (le Ministre fédéral de la Justice), Bonn-Bad Godesberg;
 der Bundesgerichtshof (la Cour fédérale de Justice), Karlsruhe;
 der Generalbundesanwalt bei dem Bundesgerichtshof (le Procureur Général fédéral
 auprès de la Cour de Justice), Karlsruhe;
@@ -778,15 +797,14 @@ la Cour suprême bavaroise), München;
 die Staatsanwaltschaften bei den Oberlandesgerichten (les Parquets près les tribunaux régionaux supérieurs);
 die Staatsanwaltschaften bei den Landgerichten (les Parquets près les tribunaux régionaux);
 die Zentrale Stelle der Landesjustizverwaltungen zur Aufklärung nationalsozialistischer Verbrechen (le Bureau central des autorités de justice des Länder pour la recherche des crimes nationaux-socialistes), Ludwigsburg.
-Das Ministerium der Justiz des Landes Brandenburg, Potsdam (le Ministère de la
-Justice de Brandebourg),
-
 14
 
 Convention européenne
 
 0.351.1
 
+Das Ministerium der Justiz des Landes Brandenburg, Potsdam (le Ministère de la
+Justice de Brandebourg),
 der Minister für Justiz, Bundes- und Europaangelegenheiten des Landes Mecklenburg-Vorpommern, Schwerin (le Ministre de la Justice et des Affaires fédérales et
 européennes de Mecklembourg-Poméranie occidentale),
 das Sächsische Staatsministerium der Justiz, Dresden (le Ministère d’Etat de la Justice de Saxe),
@@ -819,18 +837,16 @@ de l’exécution d’une commission rogatoire pour l’obtention de témoignage
 en considération l’art. 4 de sa Constitution qui dispose qu’une personne ne peut être
 contrainte à témoigner contre elle-même, contre son époux ou épouse ou contre un
 parent.
-3. Conformément à l’art. 5 de la convention, la République d’Arménie se réserve la
-faculté de soumettre l’exécution des commissions rogatoires aux fins de perquisition
-ou saisie d’objets aux conditions prévues aux alinéas a, b, c, par. 1, de l’art. 5 de la
-convention.
+3. Conformément à l’art. 5 de la convention, la République d’Arménie se réserve
+la faculté de soumettre l’exécution des commissions rogatoires aux fins de perquisition ou saisie d’objets aux conditions prévues aux alinéas a, b, c, par. 1, de l’art. 5 de
+la convention.
 Déclarations
 1. Conformément à l’art. 7 de la convention, la République d’Arménie déclare que
 la citation à comparaître devra être transmise dans un délai qui n’excédera pas
 50 jours avant la date fixée pour la comparution.
-2. Conformément à l’art. 15, par. 6, de la convention, une copie de toutes les
-demandes d’entraide judiciaire qui sont communiquées entre autorités judiciaires
-dans les cas prévus dans le par. 2 du même article devra être transmise simultanément au Ministre de la Justice de la République d’Arménie.
-3. Conformément à l’art. 16, par. 2, de la convention, la République d’Arménie déclare que les demandes et pièces annexes devront être adressées accompagnées
+2. Conformément à l’art. 15, par. 6, de la convention, une copie de toutes les demandes d’entraide judiciaire qui sont communiquées entre autorités judiciaires dans
+les cas prévus dans le par. 2 du même article devra être transmise simultanément au
+Ministre de la Justice de la République d’Arménie.
 
 15
 
@@ -838,6 +854,7 @@ dans les cas prévus dans le par. 2 du même article devra être transmise simul
 
 Entraide judiciaire
 
+3. Conformément à l’art. 16, par. 2, de la convention, la République d’Arménie déclare que les demandes et pièces annexes devront être adressées accompagnées
 d’une traduction certifiée en arménien ou d’une traduction dans l’une des langues
 officielles du Conseil de l’Europe.
 4. Conformément à l’art. 24 de la convention et aux fins qu’elle poursuit, les autorités judiciaires de la République d’Arménie seront:
@@ -917,8 +934,6 @@ Article 7, paragraphe 3. L’Autriche ne signifiera la citation destinée à une
 poursuivie se trouvant sur le territoire autrichien que dans le cas où la citation sera
 transmise à l’autorité judiciaire autrichienne compétente au moins 30 jours avant la
 date fixée pour la comparution.
-Article 11. Dans les cas visés aux alinéas a, b et c du paragraphe 1 de l’article 11, le
-transfèrement d’une personne détenue en qualité de témoin ou aux fins de confrontation ne sera pas autorisé.
 
 16
 
@@ -926,6 +941,8 @@ Convention européenne
 
 0.351.1
 
+Article 11. Dans les cas visés aux alinéas a, b et c du paragraphe 1 de l’article 11, le
+transfèrement d’une personne détenue en qualité de témoin ou aux fins de confrontation ne sera pas autorisé.
 Article 16, paragraphe 2. Sous réserve des dispositions du paragraphe 3 de l’article
 16, les demandes et les pièces annexes, si elles ne sont pas rédigées en langue allemande, française ou anglaise, doivent être accompagnées d’une traduction dans
 l’une de ces langues. La traduction des dénonciations visées au paragraphe 1 de
@@ -946,12 +963,12 @@ dans la mesure où elle se rapporte à une poursuite ou à une procédure incomp
 
 c.
 
-dans la mesure où elle se rapporte à une enquête sur des faits pour lesquels
-le prévenu est poursuivi en Belgique.
+dans la mesure où elle se rapporte à une enquête sur des faits pour lesquels le
+prévenu est poursuivi en Belgique.
 
 Article 5. Le Gouvernement du Royaume de Belgique déclare que les commissions
 rogatoires aux fins de perquisition ou de saisie en Belgique ne seront exécutées que
-pour autant qu’elles se rapportent à des faits qui, en vertu de la convention européenne d’extradition6, peuvent donner lieu à extradition et à condition que le juge
+pour autant qu’elles se rapportent à des faits qui, en vertu de la convention européenne d’extradition12, peuvent donner lieu à extradition et à condition que le juge
 belge en ait accordé l’exécution conformément à sa loi nationale,
 Aussi longtemps que la Convention européenne d’extradition n’aura pas été ratifiée
 par la Belgique, les commissions rogatoires seront seulement exécutées si elles ont
@@ -964,8 +981,7 @@ judiciaire le permet.
 Article 24. Le Gouvernement du Royaume de Belgique déclare qu’en ce qui concerne la Belgique, il faut entendre par autorités judiciaires au sens de la Convention,
 les membres du pouvoir judiciaire chargés de dire le droit, les juges d’instruction et
 les membres du Ministère public.
-Article 26. En raison du régime particulier entre les pays du Benelux, le Gouvernement du Royaume de Belgique n’adhère pas à l’article 26, premier et troisième alinéas en ce qui concerne ses rapports avec les Pays-Bas et le Luxembourg.
-6
+12
 
 RS 0.353.1
 
@@ -975,6 +991,7 @@ RS 0.353.1
 
 Entraide judiciaire
 
+Article 26. En raison du régime particulier entre les pays du Benelux, le Gouvernement du Royaume de Belgique n’adhère pas à l’article 26, premier et troisième alinéas en ce qui concerne ses rapports avec les Pays-Bas et le Luxembourg.
 Le Gouvernement du Royaume de Belgique se réserve la possibilité de déroger à ces
 dispositions en ce qui concerne ses rapports avec les autres pays membres de la
 Communauté Economique Européenne.
@@ -1001,15 +1018,15 @@ commissions rogatoires doivent être adressées au Ministère de la Justice.
 Déclaration relative à l’article 16, paragraphe 2:
 La République de Bulgarie déclare qu’elle exigera que les demandes d’entraide judiciaire et les pièces annexes soient accompagnées d’une traduction dans l’une des
 langues officielles du Conseil de l’Europe.
-Déclaration relative à l’article 24:
-La République de Bulgarie déclare considérer comme des autorités judiciaires aux
-fins de la convention les tribunaux, le Parquet et le Ministère de la Justice.
 18
 
 Convention européenne
 
 0.351.1
 
+Déclaration relative à l’article 24:
+La République de Bulgarie déclare considérer comme des autorités judiciaires aux
+fins de la convention les tribunaux, le Parquet et le Ministère de la Justice.
 Chypre
 Réserves
 Article 2
@@ -1018,8 +1035,8 @@ République de Chypre pour un délit résultant du même fait que celui qui a mo
 procédure engagée dans l’Etat requérant à l’égard de cette personne.
 Article 5
 Le Gouvernement de la République de Chypre se réserve la faculté de soumettre
-l’exécution des commissions rogatoires aux fins de perquisition et saisie d’objets
-aux conditions stipulées à l’art. 5, par. 1 a et c.
+l’exécution des commissions rogatoires aux fins de perquisition et saisie d’objets aux
+conditions stipulées à l’art. 5, par. 1 a et c.
 Article 11
 Aux fins de l’art. 11, par. 1, le Gouvernement de la République de Chypre se réserve
 le droit de refuser le transfèrement d’une personne détenue dans tous les cas énumérés au par. 1 de l’art. 11, al. 2.
@@ -1027,8 +1044,8 @@ Aux fins de l’art. 11, par. 2, le Gouvernement de la République de Chypre se 
 le droit de refuser le transit de ses propres ressortissants.
 Déclarations
 Article 7
-Aux fins de l’art. 7, par. 3, le Gouvernement de la République de Chypre déclare
-que la citation à comparaître destinée à une personne poursuivie se trouvant sur son
+Aux fins de l’art. 7, par. 3, le Gouvernement de la République de Chypre déclare que
+la citation à comparaître destinée à une personne poursuivie se trouvant sur son
 territoire devra être transmise à ses autorités 40 jours au plus tard avant la date fixée
 pour la comparution de cette personne.
 Article 15, paragraphe 6
@@ -1044,6 +1061,11 @@ Aux fins d’application de la convention, le Gouvernement de la République de 
 
 toutes les juridictions de la République de Chypre compétentes dans le
 domaine pénal;
+19
+
+0.351.1
+
+Entraide judiciaire
 
 –
 
@@ -1053,17 +1075,9 @@ tous les procureurs du Bureau législatif de la République (Bureau du Procureur
 
 le Ministère de la Justice et de l’Ordre public;
 
-19
-
-0.351.1
-
 –
 
-Entraide judiciaire
-
-les autorités ou personnes habilités par la loi nationale à enquêter sur des
-affaires pénales, comprenant la Police, le Département des douanes et des
-accises et le Département du Fisc.
+les autorités ou personnes habilités par la loi nationale à enquêter sur des affaires pénales, comprenant la Police, le Département des douanes et des accises et le Département du Fisc.
 
 Croatie
 Article 5, paragraphe 1
@@ -1074,7 +1088,8 @@ La République de Croatie déclare que la citation à comparaître destinée à 
 croates compétentes au moins 30 jours avant la date fixée pour la comparution.
 Article 15
 La République de Croatie déclare que les commissions rogatoires doivent être adressées au Ministère de la Justice de la République de Croatie. En cas d’urgence, les
-commissions rogatoires peuvent être adressées au Ministère de la Justice de la République de Croatie par le biais de l’Organisation Internationale de Police Criminelle (INTERPOL).
+commissions rogatoires peuvent être adressées au Ministère de la Justice de la République de Croatie par le biais de l’Organisation Internationale de Police Criminelle
+(INTERPOL).
 Article 16, paragraphe 2
 La République de Croatie déclare que les commissions rogatoires et pièces annexes
 doivent être accompagnées par une traduction en langue croate ou, si cela n’est pas
@@ -1091,15 +1106,14 @@ autorités ont décidé de ne pas engager de poursuite ou de mettre fin à la po
 ce qui concerne la même infraction.
 Article 3, paragraphe 2. Une demande visant à faire déposer un témoin ou un expert
 sous prestation de serment pourra être rejetée si le tribunal danois compétent ne considère pas la prestation de serment comme nécessaire.
-Article 5, paragraphe 1. Une demande de perquisition ou de saisie pourra être refusée si les conditions énoncées aux alinéas a et c du paragraphe 1 de l’article 5 ne
-sont pas remplies.
-
 20
 
 Convention européenne
 
 0.351.1
 
+Article 5, paragraphe 1. Une demande de perquisition ou de saisie pourra être refusée si les conditions énoncées aux alinéas a et c du paragraphe 1 de l’article 5 ne sont
+pas remplies.
 Article 7, paragraphe 1. Une demande de signification autre que la simple transmission de l’acte au destinataire peut être refusée.
 Article 7, paragraphe 3. Une citation destinée à être signifiée à un prévenu se trouvant sur le territoire danois, doit être transmise à l’autorité danoise compétente au
 moins 30 jours avant la date fixée pour la comparution de la personne dont il s’agit.
@@ -1121,8 +1135,8 @@ des commissions rogatoires qui ont pour fin une perquisition ou une saisie d’o
 aux conditions suivantes:
 a.
 
-l’infraction motivant la commission rogatoire doit être punissable selon la
-loi espagnole;
+l’infraction motivant la commission rogatoire doit être punissable selon la loi
+espagnole;
 
 b.
 
@@ -1135,18 +1149,16 @@ l’exécution de la commission rogatoire doit être compatible avec la loi espa
 
 Article 16, paragraphe 2. L’Espagne se réserve la faculté d’exiger que les demandes
 d’entraide judiciaire et pièces annexes lui soient adressées accompagnées d’une traduction en langue espagnole dûment authentifiée.
-Article 22. L’Espagne se réserve le droit de ne pas donner avis à d’autres parties intéressées des antécédents pénaux rayés dans le cas de ressortissants espagnols.
-
 21
 
 0.351.1
 
 Entraide judiciaire
 
+Article 22. L’Espagne se réserve le droit de ne pas donner avis à d’autres parties intéressées des antécédents pénaux rayés dans le cas de ressortissants espagnols.
 Déclarations
-Article 7, paragraphe 3. L’Espagne déclare qu’aux fins de ce qui est prévu dans
-l’article 7, paragraphe 3, de la convention, le délai mentionné dans cette disposition
-sera au moins de trente jours.
+Article 7, paragraphe 3. L’Espagne déclare qu’aux fins de ce qui est prévu dans l’article 7, paragraphe 3, de la convention, le délai mentionné dans cette disposition sera
+au moins de trente jours.
 Article 15, paragraphe 6. L’Espagne déclare que, lorsque en cas d’urgence les autorités judiciaires de la partie requérante adressent une commission rogatoire directement à ses autorités judiciaires, elles devront également adresser une copie de la
 commission rogatoire au Ministère de la Justice espagnol.
 Article 24. L’Espagne déclare qu’aux fins de la présente convention doivent être
@@ -1249,12 +1261,12 @@ des autorités judiciaires en Finlande:
 – les tribunaux de première instance (käräjäoikeus/tingsrätt), les cours d’appel (hovioikeus/hovrätt) et la Cour suprême (korkein oikeus/högsta domstolen),
 – les procureurs,
 – les autorités de police, les autorités douanières ainsi que les membres de la police
-des frontières en leur qualité d’autorités habilitées à conduire une instruction pénale préliminaire conformément à la loi sur l’instruction pénale préliminaire du
-30 avril 1987 (449/87).
+des frontières en leur qualité d’autorités habilitées à conduire une instruction pénale préliminaire conformément à la loi sur l’instruction pénale préliminaire du 30
+avril 1987 (449/87).
 France
 Article 7, paragraphe 3. Les citations à comparaître destinées à des personnes poursuivies se trouvant sur le territoire français devront être envoyées aux autorités françaises au moins 30 jours avant la date fixée pour la comparution de ces personnes.
-Article 15, paragraphe 2. En cas d’urgence, lorsque les commissions rogatoires prévues aux articles 3, 4 et 5 seront adressées directement par les autorités judiciaires
-de la Partie requérante aux autorités judiciaires de la Partie requise, une copie de ces
+Article 15, paragraphe 2. En cas d’urgence, lorsque les commissions rogatoires prévues aux articles 3, 4 et 5 seront adressées directement par les autorités judiciaires de
+la Partie requérante aux autorités judiciaires de la Partie requise, une copie de ces
 commissions rogatoires devra être communiquée en même temps au Ministère de la
 Justice de la Partie requise,
 Article 15, paragraphe 4. Les demandes d’entraide judiciaire autres que celles prévues à l’article 15, paragraphes 1 et 3, et notamment les demandes d’enquête préliminaire à la poursuite, devront être adressées par le Ministère de la Justice de la
@@ -1264,8 +1276,9 @@ Le Gouvernement français déclare que, en raison de l’organisation interne et
 fonctionnement du casier judiciaire en France, les autorités qui en sont chargées se
 trouvent dans l’impossibilité matérielle de donner automatiquement avis aux Parties
 Contractantes à la présente convention, conformément à l’article 22, des mesures
-intervenues postérieurement à la condamnation de leurs ressortissants – telles que
-les mesures de grâce, de réhabilitation ou d’amnistie – qui font l’objet d’une inscription au casier judiciaire.
+intervenues postérieurement à la condamnation de leurs ressortissants – telles que les
+mesures de grâce, de réhabilitation ou d’amnistie – qui font l’objet d’une inscription
+au casier judiciaire.
 Il donne cependant l’assurance que ces autorités, lorsqu’elles en seront requises à
 propos de cas particuliers, préciseront dans la mesure du possible auxdites Parties
 Contractantes la situation pénale de leurs ressortissants.
@@ -1362,7 +1375,8 @@ pas rédigées dans l’une de ces langues.
 Article 22
 La Hongrie déclare qu’elle ne donnera pas automatiquement aux autres Parties contractantes avis des sentences pénales et des mesures postérieures visées dans cet article.
 Article 24
-Aux fins de la convention, seront considérés comme autorités judiciaires en Hongrie: les tribunaux, les parquets, le ministère de la Justice et le Cabinet du Procureur
+Aux fins de la convention, seront considérés comme autorités judiciaires en Hongrie:
+les tribunaux, les parquets, le ministère de la Justice et le Cabinet du Procureur
 général.
 
 26
@@ -1444,13 +1458,13 @@ procédures visant des infractions également punissables selon le Droit islanda
 L’entraide judiciaire pourra être refusée:
 a.
 
-si les autorités judiciaires de l’Islande ou d’un Etat tiers ont intenté une
-poursuite judiciaire contre l’inculpé pour l’infraction ayant motivé la poursuite dans l’Etat requérant; ou
+si les autorités judiciaires de l’Islande ou d’un Etat tiers ont intenté une poursuite judiciaire contre l’inculpé pour l’infraction ayant motivé la poursuite
+dans l’Etat requérant; ou
 
 b.
 
-si l’inculpé a été condamné ou acquitté par jugement définitif par les autorités judiciaires de l’Islande ou d’un Etat tiers pour l’infraction ayant motivé
-la poursuite dans l’Etat requérant; ou
+si l’inculpé a été condamné ou acquitté par jugement définitif par les autorités judiciaires de l’Islande ou d’un Etat tiers pour l’infraction ayant motivé la
+poursuite dans l’Etat requérant; ou
 
 c.
 
@@ -1481,7 +1495,7 @@ compris les chefs de police.
 Israël
 Article 7, paragraphe 3. La citation à comparaître destinée à une personne poursuivie se trouvant sur le territoire d’Israël devra être transmise à ses autorités au plus
 tard 40 jours avant la date fixée pour la comparution.
-Articles 15, paragraphe 6. Toutes demandes et autres communications à Israël au
+Article 15, paragraphe 6. Toutes demandes et autres communications à Israël au
 titre de la convention devront être transmises à l’adresse suivante: «Ministry of Justice, Directorate of Courts, Department of Legal Assistance to Foreign Countries,
 P.O. Box 34142 – 91340 Jerusalem».
 Article 16. Israël exigera que les demandes et pièces annexes lui soient adressées
@@ -1520,6 +1534,7 @@ comme autorités judiciaires italiennes, les autorités suivantes:
 Entraide judiciaire
 
 – les Procureurs Généraux de la République;
+– les Procureurs de la République;13
 – les Cours et les Tribunaux ordinaires;
 – les Tribunaux militaires;
 – les Bureaux des Ministères publics auprès des Tribunaux militaires;
@@ -1528,8 +1543,7 @@ Entraide judiciaire
 – les Préteurs;
 – tenant compte des dispositions des articles 16 et 21, paragraphe 3, l’Italie exigera,
 sous condition de réciprocité, que les demandes d’entraide judiciaire et les pièces
-qui y seront annexées, ainsi que les dénonciations prévues à l’article 21 de la
-Convention, soient accompagnées d’une traduction en langue française ou anglaise.
+qui y seront annexées, ainsi que les dénonciations prévues à l’article 21 de la Convention, soient accompagnées d’une traduction en langue française ou anglaise.
 Le Gouvernement italien demande que:
 – compte tenu des dispositions de l’article 15, paragraphe 6, de la Convention, en
 cas de demande d’entraide judiciaire adressée directement aux autorités judiciaires italiennes, une copie des commissions rogatoires y relatives soit communiquée
@@ -1563,20 +1577,26 @@ Tél.:
 371.7.282607
 En application du paragraphe 2 de l’article 16 de la convention, la République de
 Lettonie requiert que les demandes et documents annexes soient adressés accompagnés d’une traduction en anglais.
-En application de l’article 24 de la convention, la République de Lettonie précise
-que, pour les besoins de la convention, les tribunaux, le bureau du Procureur Général et la Police sont considérés comme autorités judiciaires.
+13
+
 30
+
+RO 2003 2372
 
 Convention européenne
 
 0.351.1
 
+En application de l’article 24 de la convention, la République de Lettonie précise
+que, pour les besoins de la convention, les tribunaux, le bureau du Procureur Général
+et la Police sont considérés comme autorités judiciaires.
 Liechtenstein
 Article 5, paragraphe 1. Le Gouvernement de la Principauté de Liechtenstein déclare que la Principauté de Liechtenstein soumettra l’exécution d’une commission
 rogatoire qui comporte l’application d’une mesure coercitive quelconque, à la condition mentionnée à l’article 5, paragraphe 1, alinéa a, de la Convention.
-Article 16, paragraphe 2. La Principauté de Liechtenstein exige que les commissions rogatoires adressées aux autorités liechtensteinoises ainsi que leurs annexes
-qui sont rédigées dans une langue autre que l’allemand – à l’exception de la requête
-de notification d’une assignation – soient munies d’une traduction en cette langue.
+Article 16, paragraphe 2. La Principauté de Liechtenstein exige que les commissions
+rogatoires adressées aux autorités liechtensteinoises ainsi que leurs annexes qui sont
+rédigées dans une langue autre que l’allemand – à l’exception de la requête de
+notification d’une assignation – soient munies d’une traduction en cette langue.
 Lituanie
 En ce qui concerne l’article 2 de la convention, la République de Lituanie se réserve
 le droit de ne pas accéder à une demande dans la mesure où elle concerne:
@@ -1587,13 +1607,14 @@ par la législation lituanienne;
 
 b.
 
-une infraction au titre de laquelle des procédures pénales ont été instituées
-en République de Lituanie ou dans un Etat tiers;
+une infraction au titre de laquelle des procédures pénales ont été instituées en
+République de Lituanie ou dans un Etat tiers;
 
 c.
 
-une infraction au titre de laquelle les autorités judiciaires de la République
-de Lituanie soit ont refusé d’être engagées, soit ont interrompu les procédures pénales.
+une infraction au titre de laquelle les autorités judiciaires de la République de
+Lituanie soit ont refusé d’être engagées, soit ont interrompu les procédures
+pénales.
 
 En ce qui concerne l’article 13 de la convention, la République de Lituanie déclare
 que les extraits et informations concernant les fichiers judiciaires ne seront communiqués que dans la mesure où ces fichiers portent sur une personne contre laquelle
@@ -1608,11 +1629,6 @@ Conformément au paragraphe 2 de l’article 16 de la convention, la République
 Lituanie déclare se réserver la faculté d’exiger que les demandes et pièces annexes
 lui soient adressées en lituanien ou accompagnées d’une traduction dans l’une des
 langues officielles du Conseil de l’Europe, et que, à défaut, elle réclamera un dédommagement pour toute dépense engagée dans la traduction.
-Conformément à l’article 24 de la convention, la République de Lituanie déclare que
-les autorités suivantes sont considérées comme autorités judiciaires aux fins de la
-convention: le Ministère de la Justice de la République de Lituanie, le Bureau du
-Procureur Général de la République de Lituanie, et les Cours de Lituanie à
-l’exception de la Cour Constitutionnelle.
 
 31
 
@@ -1620,13 +1636,17 @@ l’exception de la Cour Constitutionnelle.
 
 Entraide judiciaire
 
+Conformément à l’article 24 de la convention, la République de Lituanie déclare que
+les autorités suivantes sont considérées comme autorités judiciaires aux fins de la
+convention: le Ministère de la Justice de la République de Lituanie, le Bureau du
+Procureur Général de la République de Lituanie, et les Cours de Lituanie à
+l’exception de la Cour Constitutionnelle.
 Luxembourg
 Article 2. Le procureur général d’Etat du Grand-Duché de Luxembourg se réserve la
 faculté de ne pas donner suite à une demande d’entraide judiciaire:
 a.
 
-dans la mesure où elle se rapporte à une poursuite ou à une procédure
-incompatible avec le principe «ne bis in idem».
+dans la mesure où elle se rapporte à une poursuite ou à une procédure incompatible avec le principe «ne bis in idem».
 
 b.
 
@@ -1634,14 +1654,14 @@ dans la mesure où elle se rapporte à une requête sur des faits pour lesquels 
 prévenu est poursuivi au Grand-Duché de Luxembourg.
 
 Article 5. Le Gouvernement du Grand-Duché de Luxembourg déclare que les commissions rogatoires aux fins de perquisition ou de saisie au Grand-Duché de Luxembourg ne seront exécutées que pour autant qu’elles se rapportent à des faits qui, en
-vertu de la Convention européenne d’extradition7, peuvent donner lieu à extradition
+vertu de la Convention européenne d’extradition14, peuvent donner lieu à extradition
 et à condition que le juge luxembourgeois en ait accordé l’exécution conformément
 à sa loi nationale.
 Article 11. Le Gouvernement du Grand-Duché de Luxembourg n’accordera le transfèrement temporaire, prévu par l’article 11, que s’il s’agit d’une personne qui subit
 une peine sur son territoire et si des considérations spéciales ne s’y opposent pas.
 Article 16. Le Gouvernement du Grand-Duché de Luxembourg exigera que les demandes d’entraide judiciaire et pièces annexes qui lui sont adressées soient accompagnées d’une traduction soit en français, soit en allemand, soit en anglais,
-Article 22. Le Gouvernement du Grand-Duché de Luxembourg ne communiquera
-les mesures postérieures visées à l’article 22 que dans la mesure où l’organisation du
+Article 22. Le Gouvernement du Grand-Duché de Luxembourg ne communiquera les
+mesures postérieures visées à l’article 22 que dans la mesure où l’organisation du
 casier judiciaire le permet.
 Article 24. Le Gouvernement du Grand-Duché de Luxembourg déclare qu’en ce qui
 concerne le Grand-Duché de Luxembourg, il faut entendre par autorités judiciaires
@@ -1649,14 +1669,8 @@ au sens de la Convention, les membres du pouvoir judiciaire chargés de dire le 
 les juges d’instruction et les membres du Ministère public.
 Article 26. En raison du régime particulier entre les pays du Benelux, le Gouvernement du Grand-Duché de Luxembourg n’adhère pas à l’article 26, premier et troisième alinéas en ce qui concerne ses rapports avec les Pays-Bas et la Belgique.
 Le Gouvernement du Grand-Duché de Luxembourg se réserve la possibilité de déroger à ces dispositions en ce qui concerne ses rapports avec les autres pays membres de la Communauté Economique Européenne.
-Malte
-Article 2
-Le Gouvernement de Malte se réserve le droit de refuser l’entraide si la personne qui
-fait l’objet d’une demande d’entraide a été condamnée ou acquittée à Malte pour un
-délit résultant du même fait que celui qui a motivé la procédure engagée dans l’Etat
-requérant à l’égard de cette personne.
 
-7
+14
 
 32
 
@@ -1666,6 +1680,12 @@ Convention européenne
 
 0.351.1
 
+Malte
+Article 2
+Le Gouvernement de Malte se réserve le droit de refuser l’entraide si la personne qui
+fait l’objet d’une demande d’entraide a été condamnée ou acquittée à Malte pour un
+délit résultant du même fait que celui qui a motivé la procédure engagée dans l’Etat
+requérant à l’égard de cette personne.
 Article 3
 Le Gouvernement de Malte se réserve le droit de ne pas faire déposer de témoins ou
 de ne pas demander la communication de dossiers ou d’autres documents dans les
@@ -1693,13 +1713,6 @@ Article 16, paragraphe 2
 Le Gouvernement de Malte déclare que les demandes et les documents annexés doivent lui être adressés accompagnés de leur traduction en anglais.
 Article 21
 Le Gouvernement de Malte se réserve le droit de ne pas appliquer l’article 21.
-Article 24
-Conformément à l’article 24, le Gouvernement de Malte considère comme «autorités
-judiciaires» aux fins de la présente convention les personnes ou organes suivants:
-– les tribunaux de première instance («Magistrates Courts»), le tribunal pour enfants («Juvenile Court»), la cour d’assises («Criminal Court») et la Cour d’appel
-en matière pénale («Court of Criminal Appeal»);
-– le Procureur général («Attorney General»), le Procureur général adjoint («Deputy
-Attorney General»), l’adjoint au Procureur général («Assistant to the Attorney
 
 33
 
@@ -1707,6 +1720,13 @@ Attorney General»), l’adjoint au Procureur général («Assistant to the Atto
 
 Entraide judiciaire
 
+Article 24
+Conformément à l’article 24, le Gouvernement de Malte considère comme «autorités
+judiciaires» aux fins de la présente convention les personnes ou organes suivants:
+– les tribunaux de première instance («Magistrates Courts»), le tribunal pour enfants
+(«Juvenile Court»), la cour d’assises («Criminal Court») et la Cour d’appel en matière pénale («Court of Criminal Appeal»);
+– le Procureur général («Attorney General»), le Procureur général adjoint («Deputy
+Attorney General»), l’adjoint au Procureur général («Assistant to the Attorney
 General») et le Conseil principal de la République («Senior Counsel for the Republic»);
 – les juges de première instance («Magistrates»).
 Moldova
@@ -1727,18 +1747,18 @@ d’entraide judiciaire prévues à l’article 13, paragraphe 2, de la conventi
 4. En vertu de l’article 15, paragraphe 6, de la convention, la République de Moldova déclare que les demandes d’entraide judiciaire doivent être adressées au Ministère de la Justice ou au Bureau du Procureur Général.
 5. En vertu de l’article 16, paragraphe 2, de la convention, la République de Moldova déclare que les demandes d’entraide judiciaire et les pièces annexées soient
 rédigées soit dans la langue moldave, soit dans une des langues officielles du Conseil de l’Europe ou traduites dans une de ces langues.
-6. En vertu de l’article 24 de la convention, la République de Moldova déclare considérer, au sens de la Convention européenne d’entraide judiciaire en matière pénale,
-les cours de première instance (judecatoriile), les tribunaux (tribunalele), la Cour
-d’Appel (Curtea de Apel), la Cour Suprême de Justice (Curtea Suprema de Justitie),
-le Ministère de la Justice (Ministerul Justitie), le Bureau du Procureur Général (Procuratura Generala) et les organes du Procureur Général de la République de Moldova (organele procuraturii Republicii Moldova), comme autorités judiciaires pour
-la République de Moldova.
-
+6. En vertu de l’article 24 de la convention, la République de Moldova déclare
+considérer, au sens de la Convention européenne d’entraide judiciaire en matière
+pénale, les cours de première instance (judecatoriile), les tribunaux (tribunalele), la
+Cour d’Appel (Curtea de Apel), la Cour Suprême de Justice (Curtea Suprema de
 34
 
 Convention européenne
 
 0.351.1
 
+Justitie), le Ministère de la Justice (Ministerul Justitie), le Bureau du Procureur Général (Procuratura Generala) et les organes du Procureur Général de la République
+de Moldova (organele procuraturii Republicii Moldova), comme autorités judiciaires pour la République de Moldova.
 Norvège
 Article 2. L’entraide judiciaire pourra être refusée:
 a.
@@ -1761,8 +1781,8 @@ que la simple transmission au destinataire du document en question peut toujours
 Article 7, paragraphe 3. Toute citation à comparaître destinée à une personne poursuivie se trouvant sur le territoire norvégien doit être transmise à l’autorité norvégienne compétente 30 jours au moins avant la date fixée pour la comparution de ladite personne devant le tribunal.
 Article 11, paragraphe 2. Le Gouvernement norvégien formule des réserves sur
 l’ensemble de cette clause.
-Article 16, paragraphe 2. Les demandes et pièces annexes qui ne sont pas établies
-en norvégien, en danois, en anglais ou en suédois doivent être accompagnées d’une
+Article 16, paragraphe 2. Les demandes et pièces annexes qui ne sont pas établies en
+norvégien, en danois, en anglais ou en suédois doivent être accompagnées d’une
 traduction en norvégien. Sinon, le droit est réservé de les faire traduire en norvégien,
 aux frais de l’Etat requérant.
 Article 24. Aux fins de la présente Convention, le terme «autorités judiciaires» désigne, en Norvège, les tribunaux et le Ministère public, y compris les chefs de Police.
@@ -1774,38 +1794,39 @@ pas donner suite à une demande d’entraide judiciaire:
 a.
 
 s’il y a des raisons sérieuses de croire qu’elle se rapporte à une enquête instituée en vue de poursuivre, de punir ou de toucher d’une autre manière le
-prévenu en raison de ses convictions religieuses ou politiques, sa nationalité,
-sa race ou du groupe de population auquel il appartient;
-
-b.
-
-dans la mesure où elle se rapporte à une poursuite ou à une procédure incompatible avec le principe «non bis in idem»;
 
 35
 
 0.351.1
 
-c.
-
 Entraide judiciaire
 
-dans la mesure où elle se rapporte à une enquête sur des faits pour lesquels
-le prévenu est poursuivi aux Pays-Bas.
+prévenu en raison de ses convictions religieuses ou politiques, sa nationalité,
+sa race ou du groupe de population auquel il appartient;
+b.
+
+dans la mesure où elle se rapporte à une poursuite ou à une procédure incompatible avec le principe «non bis in idem»;
+
+c.
+
+dans la mesure où elle se rapporte à une enquête sur des faits pour lesquels le
+prévenu est poursuivi aux Pays-Bas.
 
 Article 5. Le Gouvernement du Royaume des Pays-Bas déclare que les commissions
 rogatoires aux fins de perquisition ou de saisie aux Pays-Bas ne seront exécutées que
-pour autant qu’elles se rapportent à des faits qui, en vertu de la Convention européenne d’extradition8, peuvent donner lieu à extradition et à condition que le juge
+pour autant qu’elles se rapportent à des faits qui, en vertu de la Convention européenne d’extradition15, peuvent donner lieu à extradition et à condition que le juge
 néerlandais en ait accordé l’exécution conformément à sa loi nationale.
 Article 11. Le Gouvernement du Royaume des Pays-Bas n’accordera le transfert
 temporaire, prévu par l’article 11, que s’il s’agit d’une personne qui subit une peine
 sur son territoire et si des considérations spéciales ne s’y opposent pas.
-Article 22. Le Gouvernement du Royaume des Pays-Bas ne communiquera les mesures postérieures visées à l’article 22 que dans la mesure où l’organisation du casier
-judiciaire le permet.
+Article 22. Le Gouvernement du Royaume des Pays-Bas ne communiquera les
+mesures postérieures visées à l’article 22 que dans la mesure où l’organisation du
+casier judiciaire le permet.
 Article 24. Le Gouvernement du Royaume des Pays-Bas déclare qu’en ce qui concerne les Pays-Bas, il faut entendre par autorités judiciaires au sens de la Convention, les membres du pouvoir judiciaire chargés de dire le droit, les juges d’instruction et les membres du Ministère public.
 Article 25, paragraphe 4. Au cas où le Gouvernement du Royaume des Pays-Bas
 ferait une déclaration par laquelle l’application de la Convention serait étendue au
-Surinam et (ou) aux Antilles néerlandaises, il peut assortir cette déclaration de conditions relatives aux nécessités locales et notamment déclarer que la Convention
-peut être dénoncée séparément pour ces pays.
+Surinam et (ou) aux Antilles néerlandaises, il peut assortir cette déclaration de conditions relatives aux nécessités locales et notamment déclarer que la Convention peut
+être dénoncée séparément pour ces pays.
 La Mission Permanente du Royaume des Pays-Bas déclare que le Gouvernement de
 son pays, conformément à l’article 25, paragraphe 4, de la Convention européenne
 d’entraide judiciaire en matière pénale du 20 avril 1959, étend l’application de la
@@ -1819,11 +1840,7 @@ la convention peut être dénoncée séparément en ce qui concerne les Antilles
 Article 26. En raison du régime particulier entre les pays du Benelux, le Gouvernement du Royaume des Pays-Bas n’accepte pas les paragraphes 1 et 3 de l’article 26
 en ce qui concerne ses rapports avec le Royaume de Belgique et le Grand-Duché de
 Luxembourg.
-Le Gouvernement du Royaume des Pays-Bas se réserve la possibilité de déroger à
-ces dispositions en ce qui concerne ses rapports avec les autres Etats membres de la
-Communauté Economique Européenne.
-
-8
+15
 
 36
 
@@ -1833,6 +1850,9 @@ Convention européenne
 
 0.351.1
 
+Le Gouvernement du Royaume des Pays-Bas se réserve la possibilité de déroger à
+ces dispositions en ce qui concerne ses rapports avec les autres Etats membres de la
+Communauté Economique Européenne.
 Pologne
 Article 5, paragraphe 1
 La République de Pologne se réserve le droit de conditionner l’exécution des commissions rogatoires aux fins de perquisition ou de saisie d’objets aux conditions
@@ -1869,18 +1889,18 @@ b.
 Le Portugal déclare que les demandes et pièces annexes qui lui sont adressées doivent être accompagnées d’une traduction en langue portugaise ou
 française.
 
+37
+
+0.351.1
+
+Entraide judiciaire
+
 c.
 
 Conformément à l’article 7, paragraphe 3, le Portugal déclare que la citation
 à comparaître destinée à une personne poursuivie se trouvant sur son territoire doit être transmise à ses autorités dans un délai de 50 jours.
 
-37
-
-0.351.1
-
 d.
-
-Entraide judiciaire
 
 Aux termes de l’article 24, le Portugal déclare que, aux fins de la présente
 convention, le Ministère Public doit être considéré comme autorité judiciaire.
@@ -1934,14 +1954,14 @@ Au sens de la présente Convention, par autorités judiciaires roumaines on comp
 les instances judiciaires, les parquets auprès de celles-ci, le Ministère de la Justice et
 le Parquet auprès de la Cour Suprême de Justice et, pour les demandes d’entraide
 judiciaire auxquelles se réfère l’art. 15, par. 3, le Ministère de l’Intérieur.
-Article 23
-Les frais occasionnés par l’accomplissement des demandes d’entraide judiciaire seront couverts par les autorités judiciaires requérantes.
 38
 
 Convention européenne
 
 0.351.1
 
+Article 23
+Les frais occasionnés par l’accomplissement des demandes d’entraide judiciaire seront couverts par les autorités judiciaires requérantes.
 Royaume-Uni
 Réserves
 1. Article 2
@@ -1956,11 +1976,12 @@ de privilège, non-obligation ou pour une autre cause.
 3. Article 5 (1)
 En ce qui concerne l’article 5, paragraphe 1, le Gouvernement du Royaume-Uni de
 Grande-Bretagne et d’Irlande du Nord se réserve le droit de soumettre l’exécution
-des commissions rogatoires aux fins de perquisition ou saisie d’objets aux conditions suivantes:
+des commissions rogatoires aux fins de perquisition ou saisie d’objets aux conditions
+suivantes:
 a.
 
-l’infraction motivant la commission rogatoire doit être punissable selon la
-loi de la Partie requérante et du Royaume-Uni;
+l’infraction motivant la commission rogatoire doit être punissable selon la loi
+de la Partie requérante et du Royaume-Uni;
 
 b.
 
@@ -1980,7 +2001,6 @@ public.
 6. Article 21
 Le Gouvernement du Royaume-Uni se réserve le droit de ne pas appliquer l’article
 21.
-
 39
 
 0.351.1
@@ -1990,8 +2010,8 @@ Entraide judiciaire
 Déclarations
 Article 15 (1)
 En ce qui concerne le Gouvernement du Royaume-Uni de Grande-Bretagne et d’Irlande du Nord, les références au «Ministère de la Justice» aux fins de l’article 11,
-paragraphe 2, l’article 15, paragraphes 1, 3 et 6, l’article 21, paragraphe 1, et
-l’article 22 concernent le Ministère de l’intérieur («Home Office»).
+paragraphe 2, l’article 15, paragraphes 1, 3 et 6, l’article 21, paragraphe 1, et l’article
+22 concernent le Ministère de l’intérieur («Home Office»).
 Article 16 (2)
 Conformément à l’article 16, paragraphe 2, le Gouvernement du Royaume-Uni se
 réserve le droit d’exiger que les demandes et les documents annexés lui soient adressés accompagnés de leur traduction en anglais.
@@ -2012,16 +2032,13 @@ and Excise;
 – the Director of Public Prosecutions in Northern Ireland.
 Russie
 Réserves
-1. Conformément à l’art. 23, par. 1, de la convention, la Fédération de Russie
-déclare que, outre les cas prévus à l’art. 2 de la convention, l’entraide pourra être
-refusée dans les cas suivants:
+1. Conformément à l’art. 23, par. 1, de la convention, la Fédération de Russie déclare que, outre les cas prévus à l’art. 2 de la convention, l’entraide pourra être refusée dans les cas suivants:
 
 40
 
 a.
 
-si la personne qui est suspectée ou accusée d’une infraction dans l’Etat
-requérant est en instance de jugement ou a été condamnée ou acquittée pour
+si la personne qui est suspectée ou accusée d’une infraction dans l’Etat requérant est en instance de jugement ou a été condamnée ou acquittée pour
 cette infraction dans la Fédération de Russie ou dans un autre Etat ou lorsqu’une décision de justice rendue par la Fédération de Russie ou un autre
 Etat a ordonné l’abandon des poursuites ou le classement de l’affaire pour
 laquelle la demande d’entraide a été formulée;
@@ -2043,8 +2060,8 @@ accordé par les lois de la Fédération de Russie de ne fournir aucune preuve o
 3. Conformément à l’art. 5 de la convention, la Fédération de Russie se réserve le
 droit de soumettre l’exécution de commissions rogatoires aux fins de perquisition ou
 de saisie d’objets aux seules conditions prévues aux al. a, b et c, du par. 1 dudit article.
-4. Conformément à l’art. 7 de la convention, la Fédération de Russie déclare que les
-commissions rogatoires ayant pour objet une citation à comparaître devront être
+4. Conformément à l’art. 7 de la convention, la Fédération de Russie déclare que
+les commissions rogatoires ayant pour objet une citation à comparaître devront être
 transmises cinquante jours au moins avant la date fixée pour la comparution.
 5. Conformément à l’art. 11 de la convention, la Fédération de Russie déclare que
 les demandes de transfèrement temporaire d’une personne détenue en vue de sa
@@ -2079,10 +2096,10 @@ compétence de cette dernière et avec le ministère de la Justice pour les affa
 
 –
 
-le ministère de l’Intérieur de la Fédération de Russie pour ce qui est des
-commissions rogatoires pour lesquelles une décision d’un juge ou d’un procureur n’est pas nécessaire et qui sont liées à la conduite d’une enquête et
-d’une enquête préliminaire dans des affaires relevant de la compétence
-d’organes du ministère de l’Intérieur de la Fédération de Russie;
+le ministère de l’Intérieur de la Fédération de Russie pour ce qui est des commissions rogatoires pour lesquelles une décision d’un juge ou d’un procureur
+n’est pas nécessaire et qui sont liées à la conduite d’une enquête et d’une
+enquête préliminaire dans des affaires relevant de la compétence d’organes
+du ministère de l’Intérieur de la Fédération de Russie;
 
 –
 
@@ -2106,8 +2123,7 @@ de l’Inspection fiscale fédérale;
 
 –
 
-le Bureau du Procureur général de la Fédération de Russie dans tous les
-autres cas d’enquête et d’enquête préliminaire.
+le Bureau du Procureur général de la Fédération de Russie dans tous les autres cas d’enquête et d’enquête préliminaire.
 
 En cas d’urgence, les demandes d’entraide pourront être adressées directement par
 les autorités judiciaires de l’Etat requérant aux autorités judiciaires de la Fédération
@@ -2117,8 +2133,8 @@ centrale compétente appropriée.
 Dans les cas prévus à l’art. 13, par. 2, de la convention, les demandes seront adressées au ministère de la Justice de la Fédération de Russie ou au Bureau du Procureur
 général de la Fédération de Russie.
 Pour l’exécution des commissions rogatoires, la Cour suprême de la Fédération de
-Russie et le Bureau du Procureur général de la Fédération de Russie considéreront,
-si les autorités qui ont émis ces commissions en vue d’obtenir une entraide judiciaire
+Russie et le Bureau du Procureur général de la Fédération de Russie considéreront, si
+les autorités qui ont émis ces commissions en vue d’obtenir une entraide judiciaire
 en font la demande, envisager la possibilité d’appliquer les lois procédurales de
 l’Etat requérant, dans la mesure où celles-ci sont compatibles avec les lois de la Fédération de Russie.
 8. Conformément à l’art. 16, par. 2, de la convention, la Fédération de Russie déclare que les demandes d’entraide judiciaire et les pièces annexes qui lui sont adressées devront être accompagnées d’une traduction en russe.
@@ -2140,69 +2156,62 @@ une infraction politique»:
 
 Convention européenne
 
-9
-10
-11
-12
-13
-14
-15
 16
 17
 18
 19
 20
 21
+22
+23
+24
+25
+26
+27
+28
 
 0.351.1
 
 a.
 
 les crimes contre l’humanité au sens des art. II et III de la convention pour la
-prévention et la répression du crime de génocide9 (1948), des art. II et III de
+prévention et la répression du crime de génocide16 (1948), des art. II et III de
 la convention sur l’élimination et la répression du crime d’apartheid (1973)
 et des art. 1 et 4 de la convention contre la torture et autres peines ou traitements cruels, inhumains ou dégradants (1948);
 
 b.
 
 les crimes prévus à l’art. 50 de la convention de Genève pour l’amélioration
-du sort des blessés et des malades dans les forces armées en campagne10
+du sort des blessés et des malades dans les forces armées en campagne17
 (1949), à l’art. 51 de la convention de Genève pour l’amélioration du sort
-des blessés, des malades et des naufragés des forces armées sur mer11
+des blessés, des malades et des naufragés des forces armées sur mer18
 (1949), à l’art. 130 de la convention de Genève relative au traitement des
-prisonniers de guerre12 (1949), à l’art. 147 de la convention de Genève relative à la protection des personnes civiles en temps de guerre13 (1949), à l’art.
+prisonniers de guerre19 (1949), à l’art. 147 de la convention de Genève relative à la protection des personnes civiles en temps de guerre20 (1949), à l’art.
 85 du premier protocole additionnel aux conventions de Genève du 12 août
-1949, relatif à la protection des victimes des conflits armés internationaux14
+1949, relatif à la protection des victimes des conflits armés internationaux21
 (1977) et aux articles 1 et 4 du deuxième protocole additionnel aux conventions de Genève du 12 août 1949, relatif à la protection des victimes des
-conflits armés non internationaux15 (1977);
+conflits armés non internationaux22 (1977);
 
 c.
 
-les infractions prévues dans la convention pour la répression de la capture
-illicite d’aéronefs16 (1970), ainsi que dans la convention pour la répression
-d’actes illicites dirigés contre la sécurité de l’aviation civile17 (1971) et dans
-le Protocole additionnel à cette convention relatif à la répression des actes
-illicites de violence dans les aéroports servant à l’aviation civile internationale18;
+les infractions prévues dans la convention pour la répression de la capture illicite d’aéronefs23 (1970), ainsi que dans la convention pour la répression
+d’actes illicites dirigés contre la sécurité de l’aviation civile24 (1971) et dans
+le Protocole additionnel à cette convention relatif à la répression des actes illicites de violence dans les aéroports servant à l’aviation civile internationale25;
 
 d.
 
 les infractions prévues dans la convention sur la prévention et la répression
-des infractions contre les personnes jouissant d’une protection internationale, y compris les agents diplomatiques19 (1973);
+des infractions contre les personnes jouissant d’une protection internationale,
+y compris les agents diplomatiques26 (1973);
 
 e.
 
 les infractions prévues par la convention internationale contre la prise
-d’otages20 (1979);
+d’otages27 (1979);
 
 f.
 
-les infractions prévues dans la convention sur la protection physique des
-matières nucléaires21 (1980);
-
-g.
-
-les infractions prévues dans la convention des Nations Unies contre le trafic
-illicite de stupéfiants et de substances psychotropes (1988);
+les infractions prévues dans la convention sur la protection physique des matières nucléaires28 (1980);
 
 RS 0.311.11
 RS 0.518.12
@@ -2222,9 +2231,14 @@ RS 0.732.031
 
 0.351.1
 
-h.
-
 Entraide judiciaire
+
+g.
+
+les infractions prévues dans la convention des Nations Unies contre le trafic
+illicite de stupéfiants et de substances psychotropes (1988);
+
+h.
 
 les autres infractions comparables prévues par les accords internationaux
 multilatéraux auxquels la Fédération de Russie est partie.
@@ -2248,8 +2262,8 @@ Conformément à l’art. 5, la République de Slovénie se réserve la faculté
 aux conditions suivantes:
 a.
 
-l’infraction motivant la commission rogatoire doit être punissable selon la
-loi de la partie requérante et la loi de la République de Slovénie;
+l’infraction motivant la commission rogatoire doit être punissable selon la loi
+de la partie requérante et la loi de la République de Slovénie;
 
 b.
 
@@ -2278,30 +2292,30 @@ jours avant la date fixée pour la comparution.
 Article 11. Une personne en Suède qui a été privée de liberté peut être transférée
 vers un autre Etat si l’interrogatoire ou la confrontation porte sur d’autres questions
 que la responsabilité pénale de la personne privée de liberté.
-Article 13, paragraphe 1. Des extraits du casier judiciaire ou des indications figurant au casier judiciaire ne pourront être obtenus qu’au sujet d’un individu inculpé
-ou traduit en justice.
+Article 13, paragraphe 1. Des extraits du casier judiciaire ou des indications figurant
+au casier judiciaire ne pourront être obtenus qu’au sujet d’un individu inculpé ou
+traduit en justice.
 Article 16. La demande et les pièces annexes doivent être traduites en suédois, danois ou en norvégien, à moins que l’autorité en charge de la demande ne donne des
 indications contraires selon le cas.
 Article 22. Les avis sur les mesures postérieures seront donnés dans la mesure du
 possible, conformément à la réglementation suédoise
 Article 24. La Suède considère comme autorités judiciaires, aux fins de la convention, les tribunaux et les membres du ministère public.
 Article 26, paragraphe 4. L'accord du 26 avril 1974 entre la Suède, le Danemark, la
-Finlande, l’Islande et la Norvège relatif à l’entraide judiciaire par la remise et la
-collecte de preuves s’applique.
-Suisse22
+Finlande, l’Islande et la Norvège relatif à l’entraide judiciaire par la remise et la collecte de preuves s’applique.
+Suisse29
 Article premier. Le Conseil fédéral suisse déclare que les autorités suivantes doivent
 être considérées comme autorités judiciaires suisses aux fins de la convention:
 – les tribunaux, leurs cours, chambres ou sections;
 – le Ministère public de la Confédération;
-– l’Office fédéral de la justice23;
+– l’Office fédéral de la justice30;
 – les autorités habilitées par le droit cantonal ou fédéral à instruire des affaires pénales, à décerner des mandats de répression et à prendre des décisions dans une
 procédure liée à une cause pénale. En raison des différences qui existent quant
 aux dénominations de fonction de ces autorités, l’autorité compétente confirmera
 expressément chaque fois qu’il le faudra, au moment de transmettre une demande
 d’entraide judiciaire, qu’elle est une autorité judiciaire au sens de la convention.
 
-22
-23
+29
+30
 
 Art. 3 des AF du 27 sept. 1966 (RO 1967 845), du 4 juin 1984 (RO 1986 322) et art. 1 de
 l’AF du 21 mars 1996 (RO 1999 1351).
@@ -2315,7 +2329,9 @@ La désignation de l’unité administrative a été adaptée selon l’art. 4a 
 Entraide judiciaire
 
 Article 2
-a. La Suisse se réserve le droit de refuser également l’entraide judiciaire lorsque l’acte motivant la demande est l’objet, en Suisse, d’une procédure pénale dirigée contre la même personne ou qu’une décision pénale y a été rendue, au fond, sur cet acte et sur la culpabilité de l’intéressé;
+a. La Suisse se réserve le droit de refuser également l’entraide judiciaire lorsque l’acte motivant la demande est l’objet, en Suisse, d’une procédure pénale
+dirigée contre la même personne ou qu’une décision pénale y a été rendue,
+au fond, sur cet acte et sur la culpabilité de l’intéressé;
 b.
 
 La Suisse se réserve en outre le droit de n’accorder l’entraide judiciaire en
@@ -2336,28 +2352,25 @@ Article 7, paragraphe 3. La Suisse demande que toute requête tendant à la remi
 d’une citation à comparaître à un prévenu se trouvant en Suisse parvienne à
 l’autorité suisse compétente selon l’article 15, paragraphe 4, au plus tard 30 jours
 avant la date fixée pour la comparution.
-Article 11, paragraphe 3; article 13, paragraphe 1, et article 15, paragraphes 1 et
-3. Le Conseil fédéral suisse déclare qu’au sens de ces dispositions, les autorités
+Article 11, paragraphe 3; article 13, paragraphe 1, et article 15, paragraphes 1 et 3.
+Le Conseil fédéral suisse déclare qu’au sens de ces dispositions, les autorités
 compétentes en Suisse sont les suivantes:
 1. L’Office fédéral de la justice du Département fédéral de justice et police, à Berne,
 a.
 
-pour décerner le mandat d’arrêt contre les personnes détenues qui sont
-remises aux autorités suisses en vertu de l’article 11, paragraphes 1 et 2, de
-la Convention;
+pour décerner le mandat d’arrêt contre les personnes détenues qui sont remises aux autorités suisses en vertu de l’article 11, paragraphes 1 et 2, de la
+Convention;
 
 b.
 
-pour recevoir ou transmettre toutes les demandes d’entraide judiciaire,
-émanant respectivement de l’étranger ou de la Suisse, dont la Convention
-prévoit à l’article 15 la transmission par le ministère de la justice de la partie
-requérante à celui de la partie requise;
+pour recevoir ou transmettre toutes les demandes d’entraide judiciaire, émanant respectivement de l’étranger ou de la Suisse, dont la Convention prévoit
+à l’article 15 la transmission par le ministère de la justice de la partie requérante à celui de la partie requise;
 
-2. L’Office fédéral de la justice24, à Berne, pour présenter et recevoir les demandes
-tendant à la délivrance d’extraits du casier judiciaire, selon l’article 15, paragraphe
-3, 1re phrase.
+2. L’Office fédéral de la justice31, à Berne, pour présenter et recevoir les demandes
+tendant à la délivrance d’extraits du casier judiciaire, selon l’article 15, paragraphe 3,
+1re phrase.
 
-24
+31
 
 46
 
@@ -2370,12 +2383,14 @@ Convention européenne
 
 Article 12, paragraphe 3. Le Conseil fédéral suisse déclare que, de l’avis des autorités suisses, la condition prescrite par l’article 12, paragraphe 3, de la Convention
 pour faire cesser l’immunité n’est réalisée – contrairement à celle de l’article 14 de
-la Convention européenne d’extradition25 – que si le témoin, l’expert ou le prévenu
-se trouvant en liberté n’est empêché par aucun obstacle juridique ou pratique de
-quitter librement le territoire de l’Etat requérant.
+la Convention européenne d’extradition32 – que si le témoin, l’expert ou le prévenu
+se trouvant en liberté n’est empêché par aucun obstacle juridique ou pratique de quitter librement le territoire de l’Etat requérant.
 Article 13, paragraphe 2. Attendu que toute personne peut se faire délivrer des extraits de son propre casier judiciaire, la Suisse se réserve le droit de ne déferrer aux
 requêtes présentées en vertu de l’article 13, paragraphe 2, que si la nécessité d’obtenir un tel extrait par la voie officielle y est pertinemment démontrée.
-Article 15, paragraphe 2. La Suisse souhaite, par ailleurs, ajouter une phase introductive, de nature informative, à la déclaration relative à l’art. 15, par. 2, de la convention, dont la teneur est la suivante: «La liste des autorités centrales suisses compétentes à raison du lieu auxquelles une requête peut être adressée, peut être consultée en ligne à l’adresse suivante: http://www.elorge.admin.ch».
+Article 15, paragraphe 2. La Suisse souhaite, par ailleurs, ajouter une phase introductive, de nature informative, à la déclaration relative à l’art. 15, par. 2, de la
+convention, dont la teneur est la suivante: «La liste des autorités centrales suisses
+compétentes à raison du lieu auxquelles une requête peut être adressée, peut être
+consultée en ligne à l’adresse suivante: http://www.elorge.admin.ch».
 Article 16, paragraphe 2. La Suisse demande que toutes les requêtes d’entraide judiciaire adressées à ses autorités ainsi que leurs annexes, à l’exception des demandes
 visant la remise de citations à comparaître, soient accompagnées d’une traduction en
 langue allemande, française ou italienne, si elles ne sont pas rédigées dans l’une de
@@ -2393,12 +2408,10 @@ confrontation.
 Conformément à l’article 24 de la Convention européenne d’entraide judiciaire en
 matière pénale et à l’article 8 de son Protocole additionnel, les autorités suivantes
 doivent être considérées comme autorités judiciaires: le Bureau du Procureur Suprême de la République tchèque, les Bureaux régionaux et locaux des Procureurs, le
-Bureau du Procureur de la Ville à Prague, le Ministère de la Justice de la République tchèque, les Tribunaux régionaux et locaux et le Tribunal de la Ville à Prague.
-Turquie
-Article 5. L’exécution des commissions rogatoires aux fins de perquisition ou saisie
-d’objets sera soumise aux conditions prévues aux alinéas a, b et c du paragraphe 1.
-Article 7, paragraphe 3. Les citations à comparaître destinées à des personnes poursuivies se trouvant sur le territoire de la République turque devront être transmises
-25
+Bureau du Procureur de la Ville à Prague, le Ministère de la Justice de la République
+tchèque, les Tribunaux régionaux et locaux et le Tribunal de la Ville à Prague.
+
+32
 
 RS 0.353.1
 
@@ -2408,6 +2421,10 @@ RS 0.353.1
 
 Entraide judiciaire
 
+Turquie
+Article 5. L’exécution des commissions rogatoires aux fins de perquisition ou saisie
+d’objets sera soumise aux conditions prévues aux alinéas a, b et c du paragraphe 1.
+Article 7, paragraphe 3. Les citations à comparaître destinées à des personnes poursuivies se trouvant sur le territoire de la République turque devront être transmises
 aux autorités turques intéressées dans un délai minimum de 40 jours avant la date
 fixée pour la comparution.
 Ukraine
@@ -2447,5 +2464,4 @@ Article 24
 Aux fins d’applications de la convention, les «autorités judiciaires» de l’Ukraine
 sont les tribunaux de juridictions générales, les procureurs à tous les niveaux et les
 organes chargés de procéder aux enquêtes préliminaire.
-
 48
