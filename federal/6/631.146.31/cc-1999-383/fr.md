@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Ordonnance du 20 septembre 1999 sur l'allégement douanier selon l'emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OAD"
 lang: "fr"
-version: "2005-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20050301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20050301-fr-pdf-a.pdf"
+version: "2005-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20050401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20050401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’allégement douanier selon l’emploi
 631.146.31
 
 (Ordonnance sur les allégements douaniers, OADou1)
-du 20 septembre 1999 (Etat le 15 mars 2005)
+du 20 septembre 1999 (Etat le 26 avril 2005)
 
 Le Département fédéral des finances,
 vu l’arrêté du Conseil fédéral du 21 juillet 1942
@@ -233,8 +233,8 @@ selon le ch. I des O du DFF du 14 janv. 2004 (RO 2004 453), du 31 mars 2004
 (RO 2004 1841), du 30 avril 2004 (RO 2004 2351), du 28 mai 2004 (RO 2004 2965),
 du 30 juin 2004 (RO 2004 3381), du 30 août 2004 (RO 2004 4127), du 30 sept. 2004
 (RO 2004 4349), du 28 oct. 2004 (RO 2004 4563), du 30 nov. 2004 (RO 2004 4969), du
-20 janv. 2005 (RO 2005 501), du 28 janv. 2005 (RO 2005 727) et du 28 fév. 2005
-(RO 2005 1247).
+20 janv. 2005 (RO 2005 501), du 28 janv. 2005 (RO 2005 727), du 28 fév. 2005
+(RO 2005 1247) et du 6 avril 2005 (RO 2005 1827).
 
 3
 
@@ -475,7 +475,7 @@ Froment (blé) tendre
 
 20.—
 
-26.––
+24.––
 2.—
 
 5
@@ -581,7 +581,7 @@ pour la fabrication de
 succédanés de café
 pour usages techniques
 
-26.––
+24.––
 
 pour l’alimentation des
 animaux dans des exploitations biologiques
@@ -621,7 +621,7 @@ exempt
 28.––
 1.85
 —.50
-8.50
+7.50
 
 —.60
 
@@ -699,7 +699,7 @@ pour usages techniques
 pour l’alimentation des
 animaux dans des exploitations biologiques
 
-28.––
+26.––
 
 pour usages techniques
 pour usages techniques
@@ -1100,9 +1100,9 @@ brut
 
 1.50
 10.—
-7.95
+6.90
 
-9.—
+7.95
 
 1.85
 
