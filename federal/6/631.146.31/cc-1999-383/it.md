@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Ordinanza del 20 settembre 1999 sull'agevolazione doganale secondo l'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OAD"
 lang: "it"
-version: "2004-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20041201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20041201-it-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20050101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -55,8 +55,7 @@ d’ingrasso.
 
 a.
 
-per i volatili da ingrasso, secondo il peso vivo; per la produzione di un
-chilogrammo di volatili ci si fonda sui seguenti consumi di alimenti: polli
+per i volatili da ingrasso, secondo il peso vivo; per la produzione di un chilogrammo di volatili ci si fonda sui seguenti consumi di alimenti: polli
 2,0 kg, tacchini e tutte le altre specie di volatili 2,7 kg;
 
 b.
@@ -223,8 +222,9 @@ peso lordo
 Nuovo testo giusta il n. I dell’O del DFF del 22 dic. 2003 (RU 2004 81). Aggiornato dal
 n. I delle O del DFF del 14 gen. 2004 (RU 2004 453), del 31 mar. 2004 (RU 2004 1841),
 del 30 apr. 2004 (RU 2004 2351), del 28 mag. 2004 (RU 2004 2965), del 30 giu. 2004
-(RU 2004 3381) del 30 ago. 2004 (RU 2004 4127), del 30 set. 2004 (RU 2004 4349) e del
-30 nov. 2004 (RU 2004 4969).
+(RU 2004 3381), del 30 ago. 2004 (RU 2004 4127), del 30 set. 2004 (RU 2004 4349), del
+30 nov. 2004 (RU 2004 4969) e del 28 ott. 2004, in vigore dal 1° gen. 2005 (RU 2004
+4563).
 
 3
 
@@ -826,8 +826,6 @@ umana, senza residui
 per il foraggiamento
 per usi tecnici
 
-4.50
-4.50
 10.—
 
 per usi tecnici
@@ -840,10 +838,6 @@ per l’alimentazione
 umana, senza residui
 per il foraggiamento
 per usi tecnici
-
-10.—
-
-10.—
 
 10.—
 
@@ -875,11 +869,16 @@ prodotti finiti di avena
 per l’alimentazione
 umana
 
+4.50
+4.50
+10.—
+
+10.—
+
+10.—
+10.—
+
 10.00
-
-10.—
-10.—
-
 18.60
 
 —.60
@@ -1200,9 +1199,12 @@ Olio di soia e sue frazioni, anche
 
 Impiego
 
-per la filatura, fabbricazione di carta, preparazione di materie esplosive, cotone-collodio,
-celluloide, acetato di
-cellulosa e viscosa
+per la filatura,
+fabbricazione di carta,
+preparazione di materie
+esplosive, cotonecollodio, celluloide,
+acetato di cellulosa e
+viscosa
 per la fabbricazione di
 grassi commestibili
 
@@ -1271,7 +1273,8 @@ di grassi ed oli commestibili
 più delle seguenti fasi
 della raffinazione :
 desacidificazione,
-decolorazione, deodorizzazione)
+decolorazione,
+deodorizzazione)
 1507.
 Frazioni dell’olio di soia, anche raffinati, per raffinazione succes90 18 non modificate chimicamente, aventi un siva e poi fabbricazione
 90 19 punto di fusione più elevato di quello
@@ -1281,7 +1284,8 @@ mestibili
 più delle seguenti fasi
 della raffinazione :
 desacidificazione,
-decolorazione, deodorizzazione)
+decolorazione,
+deodorizzazione)
 1507.
 Frazioni dell’olio di soia, non modificate per la fabbricazione
 90 18 chimicamente, aventi un punto di fusione di grassi o di oli
@@ -1364,14 +1368,16 @@ di grassi ed oli commestibili
 più delle seguenti fasi
 della raffinazione :
 desacidificazione,
-decolorazione, deodorizzazione)
+decolorazione,
+deodorizzazione)
 per raffinazione successiva e poi fabbricazione
 di grassi ed oli commestibili
 (La raffinazione successiva comprende una o
 più delle seguenti fasi
 della raffinazione :
 desacidificazione,
-decolorazione, deodorizzazione)
+decolorazione,
+deodorizzazione)
 per la fabbricazione di
 grassi o di oli
 commestibili
@@ -1455,7 +1461,8 @@ di grassi ed oli commestibili
 più delle seguenti fasi
 della raffinazione :
 desacidificazione,
-decolorazione, deodorizzazione)
+decolorazione,
+deodorizzazione)
 per la fabbricazione di
 grassi o di oli
 commestibili
@@ -1482,7 +1489,8 @@ di grassi ed oli commestibili
 più delle seguenti fasi
 della raffinazione :
 desacidificazione,
-decolorazione, deodorizzazione)
+decolorazione,
+deodorizzazione)
 1512.
 Oli di girasole, di cartamo o di cotone e per usi tecnici
 11 90 loro frazioni, anche raffinati, ma non
@@ -1525,7 +1533,8 @@ di grassi ed oli commestibili
 più delle seguenti fasi
 della raffinazione :
 desacidificazione,
-decolorazione, deodorizzazione)
+decolorazione,
+deodorizzazione)
 Frazioni dell’olio di girasole o di cartaper raffinazione succesmo, anche raffinati, non modificate
 siva e poi fabbricazione
 chimicamente, aventi un punto di fusione di grassi ed oli compiù elevato di quello dell’olio di girasole mestibili
@@ -1534,7 +1543,8 @@ o di cartamo
 più delle seguenti fasi
 della raffinazione :
 desacidificazione,
-decolorazione, deodorizzazione)
+decolorazione,
+deodorizzazione)
 Frazioni dell’olio di girasole o di
 per la fabbricazione di
 cartamo, non modificate chimicamente, grassi o di oli
@@ -1616,7 +1626,8 @@ di grassi ed oli commestibili
 più delle seguenti fasi
 della raffinazione :
 desacidificazione,
-decolorazione, deodorizzazione)
+decolorazione,
+deodorizzazione)
 1513.
 Frazioni dell’olio di babassù, anche
 per raffinazione succes29 18 raffinati, non modificate chimicamente, siva e poi fabbricazione
@@ -1626,7 +1637,8 @@ mestibili
 o più delle seguenti fasi
 della raffinazione :
 desacidificazione,
-decolorazione, deodorizzazione)
+decolorazione,
+deodorizzazione)
 1513.
 Frazioni dell’olio di babassù, non
 per la fabbricazione
@@ -1700,7 +1712,8 @@ di grassi ed oli commestibili
 più delle seguenti fasi
 della raffinazione :
 desacidificazione,
-decolorazione, deodorizzazione)
+decolorazione,
+deodorizzazione)
 per usi tecnici
 
 139.70
@@ -1713,7 +1726,8 @@ di grassi ed oli commestibili
 più delle seguenti fasi
 della raffinazione :
 desacidificazione,
-decolorazione, deodorizzazione)
+decolorazione,
+deodorizzazione)
 per usi technici
 
 Altri grassi e oli vegetali (compreso
@@ -1790,7 +1804,8 @@ di grassi ed oli commestibili
 o più delle seguenti fasi
 della raffinazione :
 desacidificazione,
-decolorazione, deodorizzazione)
+decolorazione,
+deodorizzazione)
 per la fabbricazione
 di grassi o di oli
 commestibili
@@ -1934,13 +1949,8 @@ Polpe
 2008
 Aloe vera
 99 99
-2009.
 
 7
-
-Succhi d’uva, non concentrati, non
-61 11 fermentati, senza aggiunta di alcole,
-in recipienti di capacità eccedente 3 l
 
 Impiego
 
@@ -1985,9 +1995,6 @@ per ulteriore lavorazione
 per la fabbricazione di
 sostanze di base per
 l’ulteriore lavorazione
-per la fabbricazione
-di succhi d’uva
-analcolici
 
 3.—
 3.—
@@ -2000,7 +2007,6 @@ esenti
 10.—
 
 10.––
-15.—
 
 RS 632.319
 
@@ -2008,42 +2014,28 @@ RS 632.319
 
 631.146.31
 
-Fondamenti per la riscossione del dazio
-
 Voce di tariffa
+
+2009.
+
+2102.
+
+2102.
+
+2103.
+2103.
+
+Fondamenti per la riscossione del dazio
 
 Designazione della merce
 
-Impiego
-
-2102.
-
-Sospensioni di lievito «Metiozim»
-
-per l’estrazione della
-materia farmaceutica
-di base «S-adenosil-Lmetionina (SAMe)»
-per l’ulteriore lavorazione per l’ottenimento
-diestratti, polvere e
-fiocchi per l’industria
-delle derrate alimentari
-per l’ulteriore
-lavorazione
-per la fabbricazione di
-prodotti della voce di
-tariffa 2103.9000
-per l’ulteriore
-lavorazione
-(preparazione di
-condimenti
-perminestrone ecc.)
-
-2102.
-
-2103.
-2103.
+Succhi d’uva, non concentrati, non
+61 11 fermentati, senza aggiunta di alcole,
+in recipienti di capacità eccedente 3 l
 
 10 99
+
+Sospensioni di lievito «Metiozim»
 
 Lieviti della cantina di fermentazione,
 10 99 con un tenore in estratto secco
@@ -2095,6 +2087,39 @@ Crusche di frumento
 Crusche di malto di frumento
 30 10 aromatizzate
 
+Impiego
+
+Dazio di
+favore
+Fr. / 100 kg
+peso lordo
+
+per la fabbricazione
+di succhi d’uva
+analcolici o miscele
+analcoliche di succo
+d’uva con altri succhi
+di frutta
+per l’estrazione della
+materia farmaceutica
+di base «S-adenosil-Lmetionina (SAMe)»
+per l’ulteriore lavorazione per l’ottenimento
+diestratti, polvere e
+fiocchi per l’industria
+delle derrate alimentari
+per l’ulteriore
+lavorazione
+per la fabbricazione di
+prodotti della voce di
+tariffa 2103.9000
+per l’ulteriore
+lavorazione
+(preparazione di
+condimenti
+perminestrone ecc.)
+
+15.—
+
 per l’ulteriore
 lavorazione, diversi
 dalla fabbricazione di
@@ -2117,10 +2142,7 @@ per usi come prodotto
 ausiliario per la
 preparazione del pane
 
-Dazio di
-favore
-Fr. / 100 kg
-peso lordo
+4.—
 
 1.—
 
@@ -2129,8 +2151,6 @@ peso lordo
 10.—
 10.—
 20.—
-
-4.—
 
 18.—
 
