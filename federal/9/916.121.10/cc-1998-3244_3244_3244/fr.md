@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244"
 title: "Ordonnance du 7 décembre 1998 sur l'importation et l'exportation de légumes, de fruits et de plantes horticoles (OIELFP)"
 short: "OIELFP"
 lang: "fr"
-version: "2001-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244/20010301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3244_3244_3244-20010301-fr-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3244_3244_3244-20020101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,11 +17,11 @@ de fruits et de plantes horticoles
 916.121.10
 
 (OIELFP)
-du 7 décembre 1998 (Etat le 20 février 2001)
+du 7 décembre 1998 (Etat le 4 septembre 2001)
 
 Le Conseil fédéral suisse,
-vu les art. 10, 21, al. 2 et 4, art. 177, 180, al. 3, art. 181, al. 3, et 185, al. 3, de la loi
-du 29 avril 1998 sur l’agriculture1,
+vu les art. 10, 21, al. 2 et 4, art. 177, 180, al. 3, art. 181, al. 3, et 185, al. 3,
+de la loi du 29 avril 1998 sur l’agriculture1,
 arrête:
 
 Chapitre 1: Dispositions générales
@@ -84,10 +84,11 @@ Art. 5
 
 Autorisations à l’importation des parties de contingents tarifaires
 
-1 L’office autorise à l’importation des parties de contingents tarifaires dans la mesure
+1 L’office autorise à l’importation des parties de contingents tarifaires dans la me-
 
-de la demande à satisfaire lorsque l’offre d’une marchandise suisse du même genre
-et de qualité marchande ne suffit pas à satisfaire les besoins hebdomadaires présumés.
+sure de la demande à satisfaire lorsque l’offre d’une marchandise suisse du même
+genre et de qualité marchande ne suffit pas à satisfaire les besoins hebdomadaires
+présumés.
 2 Il n’autorise pas à l’importation des parties de contingents tarifaires lorsque l’offre
 d’une marchandise suisse du même genre et de qualité marchande suffit à couvrir les
 besoins hebdomadaires présumés. S’applique durant cette période le THC réduit fixé
@@ -165,7 +166,7 @@ Charges
 
 1 Le titulaire d’un PGI doit organiser ses importations de manière à éviter que des
 
-stocks de marchandise importée ne soient encore disponibles :
+stocks de marchandise importée ne soient encore disponibles:
 a.
 
 au début de la période administrée,
@@ -177,7 +178,6 @@ le jour suivant la date fixée selon l’art. 4, al. 1, let. b, ou
 c.7 le jour suivant la fin de la période, de durée limitée, durant laquelle l’importation de la partie de contingent tarifaire est autorisée sans attribution (annexe 2 de l’O du 12 janv. 2000 sur l’autorisation des importations relative à
 l’OIELFP8).
 2 On entend par quantités de marchandises disponibles celles qui sont dans le circuit
-
 de commercialisation à la date considérée; ne sont pas prises en compte les quantités
 de marchandises qui se trouvent dans les locaux de vente pour la consommation finale des commerces de détail ainsi que les réserves qui couvrent le besoin de deux
 jours au maximum. Ces réserves doivent toutefois être épuisées en deux jours. Le
@@ -190,7 +190,7 @@ au plus précédant la date considérée.
 
 Nouvelle teneur selon le ch. I de l’O du 12 janv. 2000, en vigueur depuis le 1er mars 2000
 (RO 2000 392).
-Nouvelle teneur selon le ch. I de l'O du 10 janv. 2001, en vigueur depuis le 1er mars 2001
+Nouvelle teneur selon le ch. I de l’O du 10 janv. 2001, en vigueur depuis le 1er mars 2001
 (RO 2001 330).
 RS 916.121.100
 
@@ -216,6 +216,7 @@ Contrôle de la qualité à l’exportation
 aux normes de la Commission économique des Nations Unies pour l’Europe
 (CEE/ONU) citées dans ladite annexe.
 2 L’office adapte les indications figurant dans l’annexe 2 au dernier état des normes
+
 CEE/ONU.
 
 Section 2:
@@ -248,11 +249,11 @@ Attribution des parts de contingent tarifaire
 L’office attribue les parts de contingent tarifaire en fonction des critères suivants:
 a.
 
-35% selon les importations effectuées au THC et au TC les trois années précédentes;
+35 % selon les importations effectuées au THC et au TC les trois années précédentes;
 
 b.
 
-65% selon les quantités de légumes frais suisses destinés à la transformation
+65 % selon les quantités de légumes frais suisses destinés à la transformation
 qui ont été prises en charge les trois années précédentes conformément à une
 pièce justificative ou à un mandat de transformation.
 
@@ -266,6 +267,7 @@ Contingent tarifaire
 
 1 La période contingentaire court du 1er mai au 25 octobre.
 2 Les fleurs coupées fraîches peuvent être importées au TC si l’office autorise à
+
 l’importation des parties du contingent tarifaire.
 
 4
@@ -296,6 +298,7 @@ le poids total des parts d’un ayant droit est inférieur à 3000 kg bruts, les
 3 L’office attribue une part de 450 kg bruts à l’ayant droit qui entend importer pour
 la première fois des marchandises pendant la période allant du 1er mai au 25 octobre.
 4 Les quantités supplémentaires prévues à l’art. 12, al. 3, sont réparties selon la
+
 prestation en faveur de la production suisse. L’office fixe un barème d’attribution
 des parts de contingent tarifaire pour la période durant laquelle l’augmentation du
 contingent tarifaire a été autorisée à l’importation et pour les contrats d’achat de
@@ -314,9 +317,9 @@ Augmentation des contingents tarifaires
 
 21 en cas d’insuffisance de l’approvisionnement du marché intérieur.
 2 L’office autorise à l’importation les quantités supplémentaires en tenant compte
+
 des besoins du marché.
-3 Les quantités supplémentaires sont réparties selon les critères appliqués pour la
-répartition des contingents tarifaires.
+3 Les quantités supplémentaires sont réparties selon les critères appliqués pour la répartition des contingents tarifaires.
 
 Art. 16
 
@@ -339,7 +342,6 @@ Agriculture
 Attribution des parts des contingents tarifaires nos 29 et 31
 
 1 L’office attribue les parts du contingent tarifaire no 29 selon l’ordre de réception
-
 des demandes, jusqu’à concurrence de 5 tonnes par ayant droit et demande. Le titulaire d’une part peut déposer une deuxième demande dès qu’il a importé la première
 part et ainsi de suite. Les parts ou le solde des parts non utilisés dans le délai imparti
 sont périmés et peuvent être attribués une nouvelle fois.
@@ -389,6 +391,7 @@ Importation et exportation de légumes, de fruits et de plantes horticoles
 916.121.10
 
 4 L’organisation est autorisée à percevoir un émolument pour couvrir les frais de
+
 contrôle de conformité qui sont à sa charge. Le montant de l’émolument est égal
 pour tous les assujettis.
 5 L’office surveille l’organisation chargée de l’exécution du contrôle de conformité.
@@ -411,9 +414,9 @@ Services de coordination
 
 l’art. 21 et d’effectuer d’autres tâches.
 2 Il peut charger les services de coordination de relever les données prévues à l’art.
-
 28 de l’ordonnance du 7 décembre 1998 sur les importations agricoles11.
 3 Le mandat de prestation est attribué par contrat, pour une période maximum de
+
 quatre ans. Il n’existe aucun droit à la conclusion d’un mandat de prestation.
 4 L’office peut verser des indemnités à cet effet.
 5 Il surveille les services mentionnés à l’al. 1.
@@ -461,16 +464,25 @@ Agriculture
 Dispositions transitoires
 
 Pour l’année 1999, l’office:
-a. répartit les parties du contingent tarifaire pour les tomates et les concombres
+a.
+
+répartit les parties du contingent tarifaire pour les tomates et les concombres
 pour la salade en fonction du critère prévu à l’art. 6, al. 1, let. c;
-b. répartit les parties du contingent tarifaire pour les pommes en fonction des
+
+b.
+
+répartit les parties du contingent tarifaire pour les pommes en fonction des
 importations au TC et au THC effectuées les trois années précédentes par les
 ayants droit;
-c. attribue les parts du contingent tarifaire no 13 aux ayants droit en fonction
+
+c.
+
+attribue les parts du contingent tarifaire no 13 aux ayants droit en fonction
 des critères suivants:
-1. 80% selon les importations de l’année précédente;
-2. 20% selon la prestation en faveur de la production suisse de l’année
+1. 80 % selon les importations de l’année précédente;
+2. 20 % selon la prestation en faveur de la production suisse de l’année
 précédente.
+
 Art. 26
 
 Entrée en vigueur
@@ -493,10 +505,9 @@ Désignation de la marchandise
 
 Plants d’arbres fruitiers
 0602.
-Autres plantes vivantes (y compris leurs racines), boutures et
-greffons:
-– arbres, arbustes, arbrisseaux et buissons, à fruits
-comestibles, greffés ou non:
+Autres plantes vivantes (y compris leurs racines), boutures et greffons:
+– arbres, arbustes, arbrisseaux et buissons, à fruits comestibles, greffés
+ou non:
 – – plants (issus de semis ou de multiplication végétative):
 – – – porte-greffe de fruits à pépins:
 – – – – greffé:
@@ -531,24 +542,41 @@ comestibles, greffés ou non:
 – – – – de fruits à pépins
 0602.2082
 – – – – de fruits à noyau
-Fleurs coupées
 0603.
-
+Fleurs et boutons de fleurs, coupés, pour bouquets ou pour ornements,
+frais, séchés, blanchis, teints, imprégnés ou autrement préparés:
+– frais:
+– – du 1er mai au 25 octobre:
 0603.1031/1039
+– – – oeillets
 0603.1041/1049
+– – – roses
+– – – autres:
+– – – – dans les limites du contingent tarifaire (c. no 13):
+0603.1051
+– – – – – ligneux
+0603.1059
+– – – – – autres
+– – – – autres:
+0603.1061
+– – – – – ligneux
+0603.1069
+– – – – – autres
+0702.
+Tomates, à l’état frais ou réfrigéré:
+0702.0010/0019
+– tomates cerises (cherry)
+0702.0020/0029
+– tomates Peretti (forme allongée)
+0702.0030/0039
+– autres tomates d’un diamètre de 80 mm ou plus (tomates charnues)
+0702.0090/0099
+– autres tomates
 
 12
 
-Fleurs et boutons de fleurs, coupés, pour bouquets ou pour
-ornements, frais, séchés, blanchis, teints, imprégnés ou autrement préparés:
-– frais:
-– – du 1er mai au 25 octobre:
-– – – oeillets
-– – – roses
-– – – autres:
-
-Mise à jour selon le ch. II de l'O du 10 janv. 2001, en vigueur depuis le 1er mars 2001
-(RO 2001 330).
+Mise à jour selon le ch. II de l’O du 10 janv. 2001 (RO 2001 330) et le ch. 16 de l’annexe
+à l’O du 3 juillet 2001, en vigueur depuis le 1er janv. 2002 (RO 2001 2091).
 
 9
 
@@ -558,92 +586,23 @@ Organisation de
 marché
 No du tarif
 
-0603.1051
-0603.1059
-0603.1061
-0603.1069
-
-Agriculture
-
-Désignation de la marchandise
-
-– – – – dans les limites du contingent tarifaire (c. no 13):
-– – – – – ligneux
-– – – – – autres
-– – – – autres:
-– – – – – ligneux
-– – – – – autres
-
-Légumes frais et fruits frais
-0702.
-Tomates, à l’état frais ou réfrigéré:
-0702.0010/0019
-– tomates cerises (cherry)
-0702.0020/0029
-– tomates Peretti (forme allongée)
-0702.0030/0039
-– autres tomates d’un diamètre de 80 mm ou plus (tomates
-charnues)
-0702.0090/0099
-– autres tomates
 0703.
-Oignons, poireaux et autres légumes alliacés, à l’état frais ou
-réfrigéré:
-– oignons:
 0703.1011/1019
-– – petits oignons à planter
-– – autres oignons:
 0703.1020/1029
-– – – oignons blancs, avec tige verte (cipollotte)
 0703.1030/1039
-– – – oignons comestibles blancs, plats, d’un diamètre
-n’excédant pas 35 mm
 0703.1040/1049
-– – – oignons sauvages (lampagioni)
 0703.1050/1059
-– – – oignons d’un diamètre de 70 mm ou plus
 0703.1060/1069
-– – – oignons comestibles d’un diamètre inférieur à 70 mm,
-variétés rouges et blanches, autres que ceux des
-nos 0703.1030/1039
 0703.1070/1079
-– – – autres (sans les échalotes du no 0703.1080)
-– poireaux et autres légumes alliacés:
 0703.9010/9019
-– – poireaux à hautes tiges (verts sur le 1/6 de la longueur de
-la tige au maximum; si coupés, seulement blancs)
-destinés à être emballés en barquettes
 0703.9020/9029
-– – autres poireaux
 0704.
-Choux, choux-fleurs, choux frisés, choux-raves et produits
-comestibles similaires du genre Brassica, à l’état frais ou réfrigéré:
-– choux-fleurs, y compris choux-fleurs brocolis:
 0704.1010/1019
-– – cimone
 0704.1020/1029
-– – romanesco
 0704.1090/1099
-– – autres
 0704.2010/2019
-– choux de Bruxelles
-– autres:
 0704.9011/9019
-– – choux rouges
 0704.9020/9029
-– – choux blancs
-10
-
-Importation et exportation de légumes, de fruits et de plantes horticoles
-
-916.121.10
-
-Organisation de
-marché
-No du tarif
-
-Désignation de la marchandise
-
 0704.9030/9039
 0704.9040/9049
 0704.9050/9059
@@ -653,6 +612,51 @@ Désignation de la marchandise
 0704.9080/9089
 0705.
 
+0705.1111/1119
+0705.1120/1129
+0705.1191/1199
+0705.1910/1919
+0705.1920/1929
+0705.1930/1939
+0705.1940/1949
+0705.1950/1959
+0705.1990/1999
+0705.2110/2119
+0705.2910/2919
+
+10
+
+Agriculture
+
+Désignation de la marchandise
+
+Oignons, poireaux et autres légumes alliacés, à l’état frais ou réfrigéré:
+– oignons:
+– – petits oignons à planter
+– – autres oignons:
+– – – oignons blancs, avec tige verte (cipollotte)
+– – – oignons comestibles blancs, plats, d’un diamètre n’excédant pas
+35 mm
+– – – oignons sauvages (lampagioni)
+– – – oignons d’un diamètre de 70 mm ou plus
+– – – oignons comestibles d’un diamètre inférieur à 70 mm, variétés
+rouges et blanches, autres que ceux des nos 0703.1030/1039
+– – – autres (sans les échalotes du no 0703.1080)
+– poireaux et autres légumes alliacés:
+– – poireaux à hautes tiges (verts sur le 1/6 de la longueur de la tige
+au maximum; si coupés, seulement blancs) destinés à être emballés
+en barquettes
+– – autres poireaux
+Choux, choux-fleurs, choux frisés, choux-raves et produits comestibles
+similaires du genre Brassica, à l’état frais ou réfrigéré:
+– choux-fleurs, y compris choux-fleurs brocolis:
+– – cimone
+– – romanesco
+– – autres
+– choux de Bruxelles
+– autres:
+– – choux rouges
+– – choux blancs
 – – choux pointus
 – – choux de Milan (frisés)
 – – choux-brocolis
@@ -660,8 +664,8 @@ Désignation de la marchandise
 – – pak-choï
 – – choux-raves
 – – choux frisés non pommés
-Laitues (Lactuca sativa) et chicorées (Cichorium spp.), à
-l’état frais ou réfrigéré:
+Laitues (Lactuca sativa) et chicorées (Cichorium spp.), à l’état frais
+ou réfrigéré:
 – laitues:
 – – pommées:
 – – – salades «iceberg» sans feuille externe
@@ -679,35 +683,13 @@ l’état frais ou réfrigéré:
 – – witloof (Cichorium intybus var. foliosum)
 – – autres:
 – – – chicorée scarole
-– – – chicorée frisée
-– – – cicorino rouge (chicorée rouge):
-– – – – chicorée de Trévise
-– – – – autre
-– – – cicorino vert (chicorée verte)
-– – – chicorée à tondre
-– – – chicorée pain de sucre
-Carottes, navets, betteraves à salade, salsifis, céleris-raves,
-radis et racines comestibles similaires, à l’état frais ou réfrigéré:
-– carottes et navets:
-– – carottes
-– – navets
-– autres:
-– – betteraves à salade (betteraves rouges):
-– – salsifis (scorsonères)
-– – céleris-raves:
-– – – céleri-soupe (avec feuillage, diamètre de la pomme
 
-0705.1111/1119
-0705.1120/1129
-0705.1191/1199
-0705.1910/1919
-0705.1920/1929
-0705.1930/1939
-0705.1940/1949
-0705.1950/1959
-0705.1990/1999
-0705.2110/2119
-0705.2910/2919
+Importation et exportation de légumes, de fruits et de plantes horticoles
+
+Organisation de
+marché
+No du tarif
+
 0705.2920/2929
 0705.2930/2939
 0705.2940/2949
@@ -715,21 +697,11 @@ radis et racines comestibles similaires, à l’état frais ou réfrigéré:
 0705.2960/2969
 0705.2970/2979
 0706.
-
 0706.1010/1029
 0706.1030/1039
 0706.9011/9019
 0706.9021/9029
 0706.9030/9039
-
-11
-
-916.121.10
-
-Organisation de
-marché
-No du tarif
-
 0706.9040/9049
 0706.9050/9059
 0706.9060/9069
@@ -758,18 +730,29 @@ No du tarif
 0709.9020/9029
 0709.9030/9039
 0709.9040/9049
-0709.9050/9059
-0709.9060/9069
-0709.9070/9079
-0808.
-0808.1021/1029
-12
 
-Agriculture
+916.121.10
 
 Désignation de la marchandise
 
-inférieur à 7 cm)
+– – – chicorée frisée
+– – – cicorino rouge (chicorée rouge):
+– – – – chicorée de Trévise
+– – – – autre
+– – – cicorino vert (chicorée verte)
+– – – chicorée à tondre
+– – – chicorée pain de sucre
+Carottes, navets, betteraves à salade, salsifis, céleris-raves, radis et
+racines comestibles similaires, à l’état frais ou réfrigéré:
+– carottes et navets:
+– – carottes
+– – navets
+– autres:
+– – betteraves à salade (betteraves rouges):
+– – salsifis (scorsonères)
+– – céleris-raves:
+– – – céleri-soupe (avec feuillage, diamètre de la pomme inférieur
+à 7 cm)
 – – – autres
 – – radis (autres que le raifort)
 – – petits radis
@@ -777,8 +760,8 @@ Concombres et cornichons, à l’état frais ou réfrigéré:
 – concombres:
 – – concombres pour la salade
 – – concombres Nostrani ou Slicer
-– – concombres pour la conserve, d’une longueur excédant
-6 cm mais n’excédant pas 12 cm
+– – concombres pour la conserve, d’une longueur excédant 6 cm
+mais n’excédant pas 12 cm
 – – autres concombres
 Légumes à cosse, écossés ou non, à l’état frais ou réfrigéré:
 – pois (Pisum sativum):
@@ -806,14 +789,8 @@ Autres légumes, à l’état frais ou réfrigéré:
 – – fenouil
 – – rhubarbe
 – – persil
-– – courgettes (y compris les fleurs de courgettes)
-– – bettes (côtes de bettes et bettes à tondre)
-– – mâche (rampon et doucette)
-Pommes, poires et coings, frais:
-– – autres pommes:
-– – – à découvert
 
-Importation et exportation de légumes, de fruits et de plantes horticoles
+11
 
 916.121.10
 
@@ -821,176 +798,112 @@ Organisation de
 marché
 No du tarif
 
-Désignation de la marchandise
-
-0808.1031/1039
-
-– – – autrement emballées
-– – autres poires et coings:
-– – – à découvert
-– – – autrement emballés
-Abricots, cerises, pêches (y compris les brugnons et nectarines) et prunes (pruneaux inclus), frais, à l’exclusion des fruits
-broyés ou de ceux qui se sont écrasés durant le transports:
-– abricots:
-– – à découvert
-– – autrement emballés
-– cerises
-– prunes (y compris pruneaux):
-– – à découvert:
-– – – prunes (y compris pruneaux):
-– – autrement emballées:
-– – – prunes (y compris pruneaux):
-Autres fruits, frais, à l’exclusion des fruits broyés ou de ceux
-qui se sont écrasés durant le transport:
-– fraises
-– framboises
-– mûres de ronce
-– groseilles à grappes, y compris le cassis
-
-0808.2021/2029
-0808.2031/2039
-0809.
-
-0809.1011/1019
-0809.1091/1099
-0809.2010/2019
-0809.4012/4014
-0809.4092/4094
-0810.
-0810.1010/1019
-0810.2010/2019
-0810.2020/2029
-0810.3010/3019
-Légumes congelés
-0710.
-0710.2110/2190
-0710.2291/2299
-0710.3011/3019
-0710.8011/8019
-
-0710.9011/9019
-
-Légumes, non cuits ou cuits à l’eau ou à la vapeur, congelés:
-– légumes à cosse, écossés ou non:
-– – pois (Pisum sativum)
-– – haricots (Vigna spp., Phaseolus spp.)
-– épinards, tétragones (épinards de Nouvelle-Zélande)
-– autres légumes:
-– – carottes, choux-fleurs, choux de Bruxelles, chouxbrocolis, choux-raves, salsifis (scorsonères), bettes,
-laitues romaines, poireaux, rhubarbe, céleri, oignons
-comestibles et courgettes:
-– mélanges de légumes:
-– – contenant en poids 10% et plus de pois, haricots,
-épinards, tétragones (épinards de Nouvelle-Zélande),
-carottes, choux-fleurs, choux de Bruxelles, chouxbrocolis, choux-raves, salsifis (scorsonères), bettes,
-laitues romaines, poireaux, rhubarbe, céleri, oignons
-comestibles et courgettes, même contenant de la pomme
-de terre
-
-13
-
-916.121.10
-
-Organisation de
-marché
-No du tarif
+0709.9050/9059
+0709.9060/9069
+0709.9070/9079
+0808.
 
 Agriculture
 
 Désignation de la marchandise
 
-Fruits à cidre et produits de fruits
+– – courgettes (y compris les fleurs de courgettes)
+– – bettes (côtes de bettes et bettes à tondre)
+– – mâche (rampon et doucette)
+Pommes, poires et coings, frais:
+– – autres pommes:
+0808.1021/1029
+– – – à découvert
+0808.1031/1039
+– – – autrement emballées
+– – autres poires et coings:
+0808.2021/2029
+– – – à découvert
+0808.2031/2039
+– – – autrement emballés
+0809.
+Abricots, cerises, pêches (y compris les brugnons et nectarines) et
+prunes (pruneaux inclus), frais, à l’exclusion des fruits broyés ou de
+ceux qui se sont écrasés durant le transports:
+– abricots:
+0809.1011/1019
+– – à découvert
+0809.1091/1099
+– – autrement emballés
+0809.2010/2019
+– cerises
+– prunes (y compris pruneaux):
+– – à découvert:
+0809.4012/4014
+– – – prunes (y compris pruneaux):
+– – autrement emballées:
+0809.4092/4094
+– – – prunes (y compris pruneaux):
+0810.
+Autres fruits, frais, à l’exclusion des fruits broyés ou de ceux qui se sont
+écrasés durant le transport:
+0810.1010/1019
+– fraises
+0810.2010/2019
+– framboises
+0810.2020/2029
+– mûres de ronce
+0810.3010/3019
+– groseilles à grappes, y compris le cassis
+0710.
+Légumes, non cuits ou cuits à l’eau ou à la vapeur, congelés:
+– légumes à cosse, écossés ou non:
+0710.2110/2190
+– – pois (Pisum sativum)
+0710.2291/2299
+– – haricots (Vigna spp., Phaseolus spp.)
+0710.3011/3019
+– épinards, tétragones (épinards de Nouvelle-Zélande)
+– autres légumes:
+0710.8011/8019
+– – carottes, choux-fleurs, choux de Bruxelles, choux-brocolis,
+choux-raves, salsifis (scorsonères), bettes, laitues romaines,
+poireaux, rhubarbe, céleri, oignons comestibles et courgettes:
+– mélanges de légumes:
+0710.9011/9019
+– – contenant en poids 10 % et plus de pois, haricots, épinards,
+tétragones (épinards de Nouvelle-Zélande), carottes, choux-fleurs,
+choux de Bruxelles, choux-brocolis, choux-raves, salsifis
+(scorsonères), bettes, laitues romaines, poireaux, rhubarbe, céleri,
+oignons comestibles et courgettes, même contenant
+de la pomme de terre
 0808.
 Pommes, poires et coings, frais:
 – pommes:
 0808.1011/1019
 – – pour la cidrerie et pour la distillation
 – poires:
-ex 0808.2011/
-– – pour la cidrerie et pour la distillation
-2019
-1302.
-Sucs et extraits végétaux; matières pectiques, pectinates et
-pectates: agar-agar et autres mucilages et épaississants dérivés des végétaux, même modifiés:
-– matières pectiques, pectinates et pectates:
-– – pectine solide:
-– – – destinée à être amidifiée, hydrolysée, saponifiée,
-standardisée
-1302.2019
-– – – autre
-– – pectine liquide:
-– – – destinée à être amidifiée, hydrolysée, saponifiée,
-standardisée
-1302.2029
-– – – autre
-2009.
-Jus de fruits (y compris les moûts de raisin) ou de légumes,
-non fermentés, sans addition d’alcool, avec ou sans addition
-de sucre ou d’autres édulcorants:
-– jus de pomme:
-2009.7018/7019
-– – non concentrés, en récipients d’une contenance excédant
-3l
-2009.7021/7029
-– – non concentrés, en récipients d’une contenance
-n’excédant pas 3 l
-2009.7031/7039
-– – concentrés
-– jus de poire:
-2009.8028/8029
-– – non concentrés, en récipients d’une contenance excédant
-3l
-– – non concentrés, en récipients d’une contenance n’excédant
-2009.8031/8039
-pas 3 l
-2009.8041/8049
-– – concentrés
-– mélanges de jus:
-– – jus de légumes:
-2009.9011/9019
-– – – contenant du jus de fruits à pépins
-– – autres:
-2009.9031/9039
-– – – à base de jus de fruits à pépins, concentrés:
-– – – autres, non additionnés de sucre ou d’autres
-édulcorants:
-2009.9041/9049
-– – – – contenant du jus de fruits à pépins, concentrés
-14
+ex 0808.2011/2019 – – pour la cidrerie et pour la distillation
+
+12
 
 Importation et exportation de légumes, de fruits et de plantes horticoles
-
-916.121.10
 
 Organisation de
 marché
 No du tarif
 
-Désignation de la marchandise
+1302.
 
+1302.2019
+1302.2029
+2009.
+
+2009.7111/7119
+2009.7121/7129
+2009.7910/7990
+2009.8028/8029
+2009.8031/8039
+2009.8041/8049
+2009.9011/9019
+2009.9031/9039
+2009.9041/9049
 2009.9051/9059
-
-– – – – contenant du jus de fruits à pépins, non concentrés
-– – – autres, additionnés de sucre ou d’autres édulcorants:
-– – – – contenant du jus de fruits à pépins, concentrés
-– – – – contenant du jus de fruits à pépins, non concentrés
-Eau, y compris les eaux minérales et les eaux gazéifiées, additionnées de sucre ou d’autres édulcorants ou aromatisées,
-et autres boissons non alcooliques, à l’exclusion des jus de
-fruits ou de légumes du no 2009:
-– autres:
-– – jus de fruits ou de légumes, dilués avec de l’eau ou
-gazéifiés:
-– – – jus de fruits à pépins, en récipients d’une contenance
-n’excédant pas 2 l
-– – – autres, à l’exclusion des jus de légumes:
-– – – – non additionnés de sucre ou d’autres édulcorants:
-– – – – – jus de fruits à pépins et mélanges contenant du jus
-de fruits à pépins
-– – – jus de légumes:
-– – – – mélanges contenant du jus de fruits à pépins
-Autres boissons fermentées (cidre, poiré, hydromel, par exemple); mélanges de boissons fermentées et mélanges de boissons fermentées et de boissons non alcooliques, non dénommés ni compris ailleurs:
-– cidre et poiré
-
 2009.9071/9079
 2009.9081/9089
 2202.
@@ -1000,10 +913,64 @@ Autres boissons fermentées (cidre, poiré, hydromel, par exemple); mélanges de
 2202.9051/9059
 2202.9071/9079
 2206.
-
 2206.0011/0019
 
-15
+916.121.10
+
+Désignation de la marchandise
+
+Sucs et extraits végétaux; matières pectiques, pectinates et pectates:
+agar-agar et autres mucilages et épaississants dérivés des végétaux,
+même modifiés:
+– matières pectiques, pectinates et pectates:
+– – pectine solide:
+– – – destinée à être amidifiée, hydrolysée, saponifiée, standardisée
+– – – autre
+– – pectine liquide:
+– – – destinée à être amidifiée, hydrolysée, saponifiée, standardisée
+– – – autre
+Jus de fruits (y compris les moûts de raisin) ou de légumes,
+non fermentés, sans addition d’alcool, avec ou sans addition de sucre ou
+d’autres édulcorants:
+– jus de pomme:
+– – non concentrés, en récipients d’une contenance excédant 3 l
+– – non concentrés, en récipients d’une contenance n’excédant pas 3 l
+– – concentrés
+– jus de poire:
+– – non concentrés, en récipients d’une contenance
+excédant 3 l
+– – non concentrés, en récipients d’une contenance n’excédant pas 3 l
+– – concentrés
+– mélanges de jus:
+– – jus de légumes:
+– – – contenant du jus de fruits à pépins
+– – autres:
+– – – à base de jus de fruits à pépins, concentrés:
+– – – autres, non additionnés de sucre ou d’autres édulcorants:
+– – – – contenant du jus de fruits à pépins, concentrés
+– – – – contenant du jus de fruits à pépins, non concentrés
+– – – autres, additionnés de sucre ou d’autres édulcorants:
+– – – – contenant du jus de fruits à pépins, concentrés
+– – – – contenant du jus de fruits à pépins, non concentrés
+Eau, y compris les eaux minérales et les eaux gazéifiées, additionnées
+de sucre ou d’autres édulcorants ou aromatisées, et autres boissons non
+alcooliques, à l’exclusion des jus de fruits ou de légumes du no 2009:
+– autres:
+– – jus de fruits ou de légumes, dilués avec de l’eau ou gazéifiés:
+– – – jus de fruits à pépins, en récipients d’une contenance n’excédant
+pas 2 l
+– – – autres, à l’exclusion des jus de légumes:
+– – – – non additionnés de sucre ou d’autres édulcorants:
+– – – – – jus de fruits à pépins et mélanges contenant du jus de fruits
+à pépins
+– – – jus de légumes:
+– – – – mélanges contenant du jus de fruits à pépins
+Autres boissons fermentées (cidre, poiré, hydromel, par exemple);
+mélanges de boissons fermentées et mélanges de boissons fermentées et
+de boissons non alcooliques, non dénommés ni compris ailleurs:
+– cidre et poiré
+
+13
 
 916.121.10
 
@@ -1016,6 +983,72 @@ No du tarif
 
 Normes CEE/ONU concernant les fruits et légumes frais
 Marchandise
+
+Légumes frais et fruits frais
+0702.0010/0099
+tomates
+0703.1020/1079
+oignons
+0703.9010/9029
+poireaux
+0704.1010/1099
+choux-fleurs
+0704.2010/2019
+choux de Bruxelles
+0704.9011/9049
+choux pommés
+0704.9050/9059
+choux-brocolis
+0704.9060/9062
+choux chinois
+0705.1111/1999 et
+0705.2910/2929
+laitues, chicorées frisées et scaroles
+0705.2110/2119
+witloof (Cichorium intybus var. foliosum)
+0706.1010/1029
+carottes
+0706.9021/9029
+salsifis (scorsonères)
+0706.9050/9069
+radis
+0707.0010/0049
+concombres
+0708.1010/1029
+pois à écosser
+0708.2021/2099
+haricots
+0709.2010/2090
+asperges
+0709.3010/3019
+aubergines
+0709.4010/4099
+céleris à côtes
+0709.7010/7019
+épinards
+0709.9020/9029
+fenouils
+0709.9030/9039
+rhubarbe
+0709.9050/9059
+courgettes
+0808.1021/1039 et
+0808.2021/2039
+pommes et poires
+0809.1011/1099
+abricots
+0809.2010/2019
+cerises
+0809.4012/4094
+prunes
+0810.1010/1019
+fraises
+0810.2010/2019
+framboises
+
+13
+
+14
 
 No de la
 norme
@@ -1041,34 +1074,20 @@ FFV-44
 1999
 1991
 
-laitues, chicorées frisées et scaroles
 FFV-22
-witloof (Cichorium intybus var. foliosum) FFV-38
-carottes
+FFV-38
 FFV-10
-salsifis (scorsonères)
 FFV-33
-radis
 FFV-43
-concombres
 FFV-15
-pois à écosser
 FFV-27
-haricots
 FFV-06
-asperges
 FFV-04
-aubergines
 FFV-05
-céleris à côtes
 FFV-12
-épinards
 FFV-34
-fenouils
 FFV-16
-rhubarbe
 FFV-40
-courgettes
 FFV-41
 
 1991
@@ -1087,12 +1106,12 @@ FFV-41
 1996
 2000
 
-pommes et poires
-abricots
-cerises
-prunes
-fraises
-framboises
+FFV-01
+FFV-02
+FFV-13
+FFV-29
+FFV-35
+FFV-32
 
 2000
 1992
@@ -1101,58 +1120,5 @@ framboises
 1992
 1988
 
-Légumes frais et fruits frais
-0702.0010/0099
-0703.1020/1079
-0703.9010/9029
-0704.1010/1099
-0704.2010/2019
-0704.9011/9049
-0704.9050/9059
-0704.9060/9062
-0705.1111/1999 et
-0705.2910/2929
-0705.2110/2119
-0706.1010/1029
-0706.9021/9029
-0706.9050/9069
-0707.0010/0049
-0708.1010/1029
-0708.2021/2099
-0709.2010/2090
-0709.3010/3019
-0709.4010/4099
-0709.7010/7019
-0709.9020/9029
-0709.9030/9039
-0709.9050/9059
-0808.1021/1039 et
-0808.2021/2039
-0809.1011/1099
-0809.2010/2019
-0809.4012/4094
-0810.1010/1019
-0810.2010/2019
-
-13
-
-16
-
-tomates
-oignons
-poireaux
-choux-fleurs
-choux de Bruxelles
-choux pommés
-choux-brocolis
-choux chinois
-
-FFV-01
-FFV-02
-FFV-13
-FFV-29
-FFV-35
-FFV-32
-
-Nouvelle teneur selon le ch. I de l’O de l’OFAG du 24 nov. 2000, en vigueur depuis le 1er
-janv. 2001 (RO 2000 2928).
+Nouvelle teneur selon le ch. I de l’O de l’OFAG du 24 nov. 2000, en vigueur depuis
+le 1er janv. 2001 (RO 2000 2928).
