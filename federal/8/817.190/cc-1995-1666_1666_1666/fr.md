@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/1666_1666_1666"
 title: "Ordonnance du 1<sup>er</sup> mars 1995 sur l'hygiène des viandes (OHyV)"
 short: "OHyV"
 lang: "fr"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1666_1666_1666/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1666_1666_1666-20040101-fr-pdf-a.pdf"
+version: "2004-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1666_1666_1666/20040701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1666_1666_1666-20040701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’hygiène des viandes
 817.190
 
 (OHyV)
-du 1er mars 1995 (Etat le 22 décembre 2003)
+du 1er mars 1995 (Etat le 29 juin 2004)
 
 Le Conseil fédéral suisse,
 vu les art. 37 et 46 de la loi du 9 octobre 1992 sur les denrées alimentaires1;
@@ -57,13 +57,13 @@ le pesage des animaux abattus.
 
 2 A moins que la présente ordonnance n’en dispose autrement, la manutention des
 
-viandes est réglée par l’ordonnance du 1er mars 19954 sur les denrées alimentaires et
+viandes est réglée par l’ordonnance du 1er mars 1995 sur les denrées alimentaires4 et
 par les ordonnances du département édictées sur cette base.
 Art. 2
 
 Prescriptions particulières pour les entreprises d’exportation
 
-Les dispositions de l’ordonnance du 20 avril 19885 concernant l’importation, le transit et l’exportation d’animaux et de produits animaux sont en outre applicables lorsqu’un pays de destination pose des exigences particulières pour l’exportation de
+Les dispositions de l’ordonnance du 20 avril 1988 concernant l’importation, le transit et l’exportation d’animaux et de produits animaux5 sont en outre applicables lorsqu’un pays de destination pose des exigences particulières pour l’exportation de
 viandes et exige des entreprises d’exportation un agrément.
 
 RO 1995 1666
@@ -72,8 +72,8 @@ RS 817.0
 2
 RS 910.1
 3
-Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 15 mars 1999, en vigueur depuis le 1er
-juillet 1999 (RO 1999 1523).
+Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 15 mars 1999, en vigueur depuis le
+1er juillet 1999 (RO 1999 1523).
 4
 RS 817.02
 5
@@ -97,7 +97,7 @@ Définitions
 Art. 4
 1 Par animaux au sens de la présente ordonnance on entend les espèces animales
 
-admises selon l’article 121 de l’ordonnance du 1er mars 19956 sur les denrées alimentaires, soit:
+admises selon l’art. 121 de l’ordonnance du 1er mars 1995 sur les denrées alimentaires6, soit:
 a.
 
 les animaux domestiques des familles zoologiques des Bovidae (bovidés),
@@ -165,9 +165,9 @@ Hygiène des viandes
 817.190
 
 4 Par petits établissements on entend les établissements dont l’infrastructure et les
-
 installations sont prévues pour un petit nombre d’abattages par jour et où les opérations d’abattage sont effectuées à un seul ou à un petit nombre de postes de travail.
 5 Par grands établissements on entend les établissements dont l’infrastructure et les
+
 installations sont prévues pour un grand nombre d’abattages par jour et où les opérations d’abattage se répartissent en règle générale sur plusieurs postes de travail.
 6 Par parties de la carcasse on entend:
 
@@ -175,18 +175,15 @@ a.
 
 les abats;
 
-b.
+b.7
 
-les déchets animaux au sens de l’article 3, 1er alinéa, de l’ordonnance du
-3 février 19937 concernant l’élimination des déchets animaux.
+les sous-produits animaux au sens de l’art. 3, al. 1, de l’ordonnance du
+23 juin 2004 concernant l’élimination des sous-produits animaux8.
 
 7 Par abats on entend les parties enlevées de la carcasse et destinées à être utilisées
-
 comme denrées alimentaires, notamment aussi la tête et les organes.
 8 Par vétérinaire dirigeant on entend la personne (notamment le vétérinaire cantonal)
-
-désignée par le canton selon l’article 40, 5e alinéa, de la loi du 9 octobre 1992 sur les
-denrées alimentaires.
+désignée par le canton selon l’art. 40, al. 5, de la loi du 9 octobre 1992 sur les denrées alimentaires.
 
 Chapitre 2
 Section 1
@@ -218,7 +215,10 @@ Les postes de contrôle des animaux avant et après l’abattage doivent être a
 pour que les contrôles puissent s’effectuer selon les prescriptions et de façon rationnelle.
 
 7
+8
 
+Nouvelle teneur selon l'art. 43 al. 2 ch. 1 de l'O du 23 juin 2004 concernant l'élimination
+des sous-produits animaux (RS 916.441.22).
 RS 916.441.22
 
 3
@@ -252,6 +252,8 @@ Documents accompagnant la demande
 La demande d’approbation des plans doit comprendre les indications et documents
 suivants:
 
+9
+
 4
 
 a.
@@ -279,7 +281,7 @@ e.
 
 les plans selon la lettre b (en réduction sur format A4 ou A3) avec un dessin
 des mouvements du personnel, des véhicules, des animaux, des carcasses et
-des abats ainsi que des déchets animaux;
+des abats ainsi que des sous-produits animaux9;
 
 f.
 
@@ -291,6 +293,14 @@ la description des installations techniques servant à livrer, amener, héberger
 étourdir les animaux, et à saigner, dépouiller, épiler ou plumer, éviscérer,
 fendre, peser, déplacer les carcasses; en outre celle des installations qui servent à traiter et à déplacer les parties de carcasses;
 
+Nouvelle expression selon l'art. 43 al. 2 ch. 1 de l'O du 23 juin 2004 concernant
+l'élimination des sous-produits animaux (RS 916.441.22). Il a été tenu compte de
+cette modification dans tout le présent texte.
+
+Hygiène des viandes
+
+817.190
+
 h.
 
 les espèces animales auxquelles l’abattoir est destiné;
@@ -299,11 +309,7 @@ i.
 
 les cadences d’abattage maximales par heure pour chaque espèce animale.
 
-Hygiène des viandes
-
 Art. 10
-
-817.190
 
 Approbation des plans
 
@@ -407,7 +413,7 @@ livrés à l’abattage sans souillures manifestes.
 
 2 Lorsque des animaux sont malades ou qu’ils ont subi un traitement médicamen-
 
-teux, l’annonce obligatoire prévue par l’article 18 est applicable.
+teux, l’annonce obligatoire prévue par l’art. 18 est applicable.
 3 Des mesures adéquates pour empêcher que les animaux ne se salissent lors du
 
 transport ou durant le séjour à l’abattoir doivent être prises.
@@ -457,13 +463,11 @@ Art. 15
 
 Volaille domestique et lapins domestiques
 
-1 La volaille domestique et les
+1 La volaille domestique et les lapins domestiques doivent être abattus dans des
 
 abattoirs autorisés.
 
 6
-
-lapins domestiques doivent être abattus dans des
 
 Hygiène des viandes
 
@@ -533,21 +537,21 @@ dans la viande.
 
 2 Lorsqu’un document d’accompagnement est prescrit par l’art. 12 de l’ordonnance
 
-du 27 juin 1995 sur les épizooties8, ce document doit contenir soit une annonce
+du 27 juin 1995 sur les épizooties10, ce document doit contenir soit une annonce
 conformément à l’al. 1 soit une confirmation que l’animal est sain et qu’il n’a pas
-reçu de médicaments dont le délai d’attente n’est pas encore échu.9
+reçu de médicaments dont le délai d’attente n’est pas encore échu.11
 
-8
-9
+10
+11
 
 RS 916.401
-Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 15 mars 1999, en vigueur depuis le 1er
-juillet 1999 (RO 1999 1523).
+Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 15 mars 1999, en vigueur depuis le
+1er juillet 1999 (RO 1999 1523).
 
 7
 
 817.190
-Art. 18a10
+Art. 18a12
 
 Police des denrées alimentaires et de divers objets usuels
 
@@ -562,8 +566,7 @@ délai d’attente.
 biotiques inscrivent:
 a.
 
-la date de l’administration; en cas d’administration répétée, la date de la
-première et de la dernière administration;
+la date de l’administration; en cas d’administration répétée, la date de la première et de la dernière administration;
 
 b.
 
@@ -580,8 +583,7 @@ le délai d’attente en jours;
 
 e.
 
-l’identification de l’animal traité (art. 10 de l’ordonnance du 27 juin 1995
-sur les épizooties11).
+l’identification de l’animal traité (art. 10 de l’O du 27 juin 1995 sur les épizooties13).
 
 3 Lorsqu’une identification individuelle de l’animal ou qu’aucune identification en
 
@@ -590,7 +592,15 @@ concerné (box, enclos ou autres). En ce cas, on considère que l’ensemble du 
 d’animaux a été traité avec des antibiotiques.
 4 Lorsque des antibiotiques ont été administrés à un animal qui est retiré du troupeau,
 
-il faut mentionner l’administration des antibiotiques sur le document d’accompagnement si le délai d’attente n’est pas échu.
+il faut mentionner l’administration des antibiotiques
+d’accompagnement si le délai d’attente n’est pas échu.
+
+sur
+
+le
+
+document
+
 5 Les inscriptions doivent être conservées pendant trois ans. Les organes d’exécution
 
 de la législation sur les épizooties, sur l’agriculture et sur les denrées alimentaires
@@ -615,13 +625,13 @@ qu’ils ont désignés (locaux destinés à des abattages d’urgence).
 toir doit être saigné immédiatement. Les carcasses et les abats de ce bétail doivent
 être transportés aussi rapidement que possible dans un abattoir.
 
-10
-11
+12
+13
 
 8
 
-Introduit par le ch. 1 de l’annexe à l’O du 15 mars 1999, en vigueur depuis le 1er juillet
-1999 (RO 1999 1523).
+Introduit par le ch. 1 de l’annexe à l’O du 15 mars 1999, en vigueur depuis le
+1er juillet 1999 (RO 1999 1523).
 RS 916.401
 
 Hygiène des viandes
@@ -668,7 +678,8 @@ Mesures d’hygiène lors de l’abattage
 
 1 Lors de l’abattage, les parties souillées doivent être enlevées de manière à ne pas
 
-contaminer la carcasse ni les abats.
+contaminer la carcasse ni les abats. Les sous-produits animaux doivent être éliminés
+conformément à l’ordonnance du 23 juin 2004 concernant l’élimination des sousproduits animaux14.15
 2 Les mesures d’hygiène dans les abattoirs figurent aux annexes 2.1 à 2.3.
 
 Art. 25
@@ -677,7 +688,20 @@ Réfrigération
 
 Après l’abattage, les carcasses et les abats doivent être transportés dans un local de
 réfrigération à moins qu’ils ne soient destinés à la découpe à chaud ou à l’armée.
+
+14
+15
+
+RS 916.441.22
+Nouvelle teneur selon l'art. 43 al. 2 ch. 1 de l'O du 23 juin 2004 concernant l'élimination
+des sous-produits animaux (RS 916.441.22).
+
+9
+
+817.190
 Art. 26
+
+Police des denrées alimentaires et de divers objets usuels
 
 Traitements chimiques et physiques
 
@@ -692,16 +716,11 @@ b.
 
 l’électro-stimulation des carcasses;
 
-9
-
-817.190
 c.
 
-Police des denrées alimentaires et de divers objets usuels
-
-les auxiliaires technologiques figurant à l’article 16 de l’ordonnance du
-1er mars 199512 sur les denrées alimentaires et utilisés pour l’échaudage des
-porcs et la plumaison de la volaille.
+les auxiliaires technologiques figurant à l’art. 16 de l’ordonnance du 1er mars
+1995 sur les denrées alimentaires16 et utilisés pour l’échaudage des porcs et
+la plumaison de la volaille.
 
 Section 5
 
@@ -717,12 +736,12 @@ d’animaux livrés corresponde aux capacités d’abattage ou d’hébergement.
 2 L’établissement désigne une personne responsable de la réception des animaux.
 3 Cette personne a les tâches suivantes:
 
-a.13 elle contrôle l’identité des animaux de boucherie avec les indications du document d’accompagnement;
+a.17 elle contrôle l’identité des animaux de boucherie avec les indications du document d’accompagnement;
 b.
 
 elle annonce sans délai au contrôleur des viandes les maladies ou lésions visibles des animaux, pour autant qu’un contrôle des viandes soit prescrit;
 
-c.14 elle transmet au contrôleur des viandes les annonces prescrites à l’article 18
+c.18 elle transmet au contrôleur des viandes les annonces prescrites à l’art. 18
 ainsi que les documents d’accompagnement.
 Art. 28
 
@@ -746,29 +765,12 @@ les sangliers, les ours et les ragondins.
 
 abattages pour usage personnel effectués dans l’exploitation du détenteur
 d’animaux ne sont pas soumis au contrôle des viandes.
-Art. 29
 
-Collaboration au contrôle des viandes
-
-1 En prévision du contrôle des viandes, quiconque pratique l’abattage d’animaux
-
-doit:
-
-12
-13
-14
+16
+17
+18
 
 10
-
-a.
-
-communiquer périodiquement au contrôleur des viandes le programme avec
-les heures d’abattage prévues et le nombre d’animaux attendus;
-
-b.
-
-communiquer les changements de programme importants au plus tard la
-veille de l’abattage;
 
 RS 817.02
 Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 15 mars 1999, en vigueur depuis le 1er
@@ -778,7 +780,24 @@ juillet 1999 (RO 1999 1523).
 
 Hygiène des viandes
 
+Art. 29
+
 817.190
+
+Collaboration au contrôle des viandes
+
+1 En prévision du contrôle des viandes, quiconque pratique l’abattage d’animaux
+
+doit:
+a.
+
+communiquer périodiquement au contrôleur des viandes le programme avec
+les heures d’abattage prévues et le nombre d’animaux attendus;
+
+b.
+
+communiquer les changements de programme importants au plus tard la
+veille de l’abattage;
 
 c.
 
@@ -817,9 +836,9 @@ b.
 veiller à ce que les carcasses et les parties contestées soient mises à part et
 conservées dans les règles.
 
-3 Le Département fédéral de l’économie15 détermine sous quelle forme les carcasses
-et les parties qui leur correspondent doivent être présentées au contrôle des viandes.
+3 Le Département fédéral de l’économie19 détermine sous quelle forme les carcasses
 
+et les parties qui leur correspondent doivent être présentées au contrôle des viandes.
 Art. 30
 
 Autocontrôle dans l’établissement
@@ -827,10 +846,13 @@ Autocontrôle dans l’établissement
 1 Les carcasses et les abats non soumis au contrôle des viandes systématique doivent
 
 être contrôlés par l’établissement. Lorsque des écarts par rapport à l’état normal sont
-constatés, ils doivent être éliminés comme déchets animaux.
+constatés, ils doivent être éliminés comme sous-produits animaux.
 2 L’établissement doit surveiller lui-même l’hygiène de l’abattage de façon systéma-
 
 tique. Cette surveillance comprend notamment:
+
+19
+
 a.
 
 des contrôles d’hygiène journaliers, complétés par des analyses microbiologiques périodiques;
@@ -840,13 +862,6 @@ b.
 l’enregistrement ininterrompu de la température dans les locaux de plus de
 200 m3 où sont entreposées des viandes réfrigérées ou surgelées.
 
-3 L’établissement doit consigner par écrit le résultat des contrôles d’hygiène, conser-
-
-ver pendant une année les documents visés au 2e alinéa et les présenter sur demande
-aux organes de contrôle officiels.
-
-15
-
 Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié). Il a été tenu compte de
 cette modification dans tout le présent texte.
 
@@ -855,6 +870,11 @@ cette modification dans tout le présent texte.
 817.190
 
 Police des denrées alimentaires et de divers objets usuels
+
+3 L’établissement doit consigner par écrit le résultat des contrôles d’hygiène, conser-
+
+ver pendant une année les documents visés à l’al. 2 et les présenter sur demande aux
+organes de contrôle officiels.
 
 Chapitre 4
 Section 1
@@ -869,7 +889,7 @@ Objet du contrôle
 1 Les bovins, âgés de plus de six mois, ainsi que les moutons et les chèvres âgés de
 
 plus de douze mois doivent être contrôlés avant l’abattage. Tout autre bétail de boucherie, de même que la volaille domestique et les lapins domestiques doivent être
-contrôlés par sondage.16
+contrôlés par sondage.20
 2 Le gibier peut être contrôlé par sondage dans les enclos, les poissons dans les eaux
 
 sans exutoire.
@@ -902,6 +922,11 @@ Mesures résultant du contrôle des animaux avant l’abattage
 1 Suite au contrôle des animaux avant l’abattage, le contrôleur des viandes peut or-
 
 donner qu’un animal:
+
+20
+
+12
+
 a.
 
 soit identifié en vue d’un examen plus approfondi lors du contrôle des viandes;
@@ -928,22 +953,20 @@ f.
 ne soit provisoirement pas abattu pour raison d’épizootie ou de suspicion
 d’épizootie;
 
-g.
-
-soit tué et éliminé comme un déchet animal.
-
-2 Dans des cas particuliers, et avec l’autorisation du vétérinaire cantonal, il peut or-
-
-donner le refoulement d’un animal vers l’exploitation d’origine.
-
-16
-
-12
-
 Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 8 juin 1998, en vigueur depuis le 1er
 janv. 1999 (RO 1998 1575).
 
 Hygiène des viandes
+
+g.
+
+817.190
+
+soit tué et éliminé comme un sous-produit animal.
+
+2 Dans des cas particuliers, et avec l’autorisation du vétérinaire cantonal, il peut or-
+
+donner le refoulement d’un animal vers l’exploitation d’origine.
 
 Section 2
 
@@ -952,8 +975,6 @@ Contrôle des viandes
 Art. 34
 
 Objet du contrôle
-
-817.190
 
 1 Sont soumis au contrôle:
 
@@ -984,15 +1005,15 @@ la volaille domestique, les lapins domestiques, le gibier et les poissons destin
 
 3 Les cantons peuvent prescrire qu’un contrôle des viandes soit effectué régulière-
 
-ment dans les établissements pratiquant l’abattage et le traitement de la volaille domestique, des lapins domestiques, du gibier autre que le gibier mentionné au
-1er alinéa, lettres a et b, ou des poissons en grandes quantités.
+ment dans les établissements pratiquant l’abattage et le traitement de la volaille domestique, des lapins domestiques, du gibier autre que le gibier mentionné à l’al. 1,
+let. a et b, ou des poissons en grandes quantités.
 Art. 35
 
 Contrôle
 
-1 Lors du contrôle des viandes, les carcasses et les parties dont le contrôle est prescrit
+1 Lors du contrôle des viandes, les carcasses et les parties dont le contrôle est pres-
 
-doivent être examinées afin de détecter:
+crit doivent être examinées afin de détecter:
 a.
 
 les altérations qui pourraient mettre en danger la santé humaine ou qui sont
@@ -1026,8 +1047,12 @@ b.
 
 lorsque la présence de substances interdites ou de substances dépassant les
 valeurs limites et les valeurs de tolérance est suspectée;
+13
 
+817.190
 c.
+
+Police des denrées alimentaires et de divers objets usuels
 
 dans le cadre des contrôles généraux par sondage.
 
@@ -1036,12 +1061,7 @@ dans le cadre des contrôles généraux par sondage.
 de recherche des trichinelles chez les sangliers, les ours et les ragondins.
 4 Le Département fédéral de l’économie règle l’exécution du contrôle des viandes.
 
-13
-
-817.190
 Art. 36
-
-Police des denrées alimentaires et de divers objets usuels
 
 Déclaration «propre à la consommation»
 
@@ -1073,8 +1093,8 @@ Décision
 
 1 Les contestations portant sur les carcasses et sur les abats sont régies par l’ordon-
 
-nance du Département fédéral de l’économie du 3 mars 199517 sur le contrôle des
-viandes.
+nance du Département fédéral de l’économie du 3 mars 1995 sur le contrôle des
+viandes21.
 2 A partir des constatations qu’il a effectuées lors du contrôle des viandes, le contrô-
 
 leur des viandes décide:
@@ -1090,22 +1110,15 @@ congélation, avant de pouvoir être déclarés propres à la consommation;
 c.
 
 si la carcasse ou des parties de celle-ci sont impropres à la consommation et
-doivent être éliminées comme déchets animaux.
+doivent être éliminées comme sous-produits animaux.
 
-3 Le traitement (2e al., let. b) ou la coupe de parties impropres à la consommation (2e
-al., let. c) doivent être effectués à l’abattoir.
+3 Le traitement (al. 2, let. b) ou la coupe de parties impropres à la consommation (al.
+2, let. c) doivent être effectués à l’abattoir.
 4 Le contrôleur des viandes peut, sur demande, autoriser que le traitement ou la
 
 coupe de parties soient effectués dans un autre établissement; il doit alors informer
-les organes de contrôle officiels de cet établissement. Ceux-ci décident si la carcasse
-et les parties sont propres à la consommation et apposent les estampilles nécessaires.
-5 Si le sang ou d’autres abats de plusieurs animaux ont été recueillis dans un même
 
-récipient collecteur avant la fin du contrôle des viandes et que la carcasse d’un de
-ces animaux ait été contestée, le contenu total du récipient doit être déclaré impropre
-à la consommation.
-
-17
+21
 
 14
 
@@ -1113,9 +1126,16 @@ RS 817.190.1
 
 Hygiène des viandes
 
-Art. 39
-
 817.190
+
+les organes de contrôle officiels de cet établissement. Ceux-ci décident si la carcasse
+et les parties sont propres à la consommation et apposent les estampilles nécessaires.
+5 Si le sang ou d’autres abats de plusieurs animaux ont été recueillis dans un même
+
+récipient collecteur avant la fin du contrôle des viandes et que la carcasse d’un de
+ces animaux ait été contestée, le contenu total du récipient doit être déclaré impropre
+à la consommation.
+Art. 39
 
 Notification de la décision
 
@@ -1132,7 +1152,7 @@ Art. 40
 Renonciation au droit d’opposition
 
 Si le propriétaire accepte d’emblée la décision, la carcasse et les abats impropres à la
-consommation doivent être éliminés comme déchets animaux.
+consommation doivent être éliminés comme sous-produits animaux.
 Art. 41
 
 Opposition
@@ -1166,18 +1186,17 @@ Compétences
 
 Le canton règle les compétences du vétérinaire dirigeant, des inspecteurs des viandes
 et des contrôleurs des viandes.
+15
+
+817.190
 Art. 44
+
+Police des denrées alimentaires et de divers objets usuels
 
 Récusation de l’activité officielle
 
 Les organes de contrôle doivent se récuser selon les dispositions du droit administratif cantonal au cas où il pourrait y avoir un conflit d’intérêts.
-
-15
-
-817.190
 Art. 45
-
-Police des denrées alimentaires et de divers objets usuels
 
 Rémunération des organes de contrôle
 
@@ -1194,12 +1213,12 @@ Mesures opérées dans l’exploitation d’origine
 
 1 Le vétérinaire dirigeant ordonne les enquêtes nécessaires dans l’exploitation d’ori-
 
-gine des animaux sur les défauts qui lui ont été annoncés conformément à l’article
-56. En cas de besoin, il peut ordonner:
+gine des animaux sur les défauts qui lui ont été annoncés conformément à l’art. 56.
+En cas de besoin, il peut ordonner:
 a.
 
 que le détenteur ne soit plus autorisé à livrer des animaux jusqu’à ce que ces
-défauts ait été éliminés;
+défauts aient été éliminés;
 
 b.
 
@@ -1214,7 +1233,7 @@ dans la viande.
 
 2 L’inscription des antibiotiques administrés selon l’art. 18a doit être contrôlée par
 
-les vétérinaires officiels. L’office fédéral émet des directives techniques à ce sujet.18
+les vétérinaires officiels. L’office fédéral émet des directives techniques à ce sujet.22
 
 Section 2
 
@@ -1222,8 +1241,8 @@ Tâches des inspecteurs des viandes
 
 Art. 48
 1 Le canton engage un nombre suffisant d’inspecteurs des viandes et de suppléants
-
 pour garantir l’exécution de la présente ordonnance; ils sont chargés:
+
 a.
 
 de conseiller les contrôleurs des viandes et de surveiller leur activité;
@@ -1241,9 +1260,13 @@ de coordonner le contrôle des exploitations d’origine des animaux.
 
 établissements:
 
-18
+22
 
 16
+
+Introduit par le ch. 2 de l’annexe à l’O du 28 mars 2001 (RO 2001 1337).
+
+Hygiène des viandes
 
 a.
 
@@ -1256,10 +1279,6 @@ entretiennent parfaitement les locaux et les installations;
 c.
 
 n’ont pas entrepris de transformations non approuvées.
-
-Introduit par le ch. 2 de l’annexe à l’O du 28 mars 2001 (RO 2001 1337).
-
-Hygiène des viandes
 
 817.190
 
@@ -1328,13 +1347,12 @@ b.
 
 ne présentent que des lésions, des altérations ou des symptômes morbides localisés et bénins n’influençant pas leur état général, tels que:
 1. des tumeurs, kystes et abcès localisés,
-2. des adhérences des tissus conjonctifs, sans suppuration ni exsudations,
-3. des parasites inoffensifs pour le consommateur (tels que les douves ou
-les vers pulmonaires),
 
 17
 
 817.190
+2.
+3.
 4.
 
 5.
@@ -1343,6 +1361,9 @@ les vers pulmonaires),
 
 Police des denrées alimentaires et de divers objets usuels
 
+des adhérences des tissus conjonctifs, sans suppuration ni exsudations,
+des parasites inoffensifs pour le consommateur (tels que les douves ou
+les vers pulmonaires),
 des reins à macules blanches, des indurations hépatiques, des foyers délimités chroniques de pneumonie et de pleurésie, des foyers atélectasiques du poumon ou des poumons souillés par l’eau d’échaudage ou par
 du fourrage aspiré,
 une actinomycose localisée,
@@ -1392,7 +1413,11 @@ c.
 
 d’assumer des tâches relevant de l’exécution de la législation sur la protection des animaux et sur les épizooties.
 
-2 Dans des cas d’espèce, le vétérinaire dirigeant peut charger le contrôleur des viandes:
+2 Dans des cas d’espèce, le vétérinaire dirigeant peut charger le contrôleur des vian-
+
+des:
+
+18
 
 a.
 
@@ -1402,17 +1427,18 @@ b.
 
 d’effectuer des contrôles dans l’exploitation d’origine;
 
+Hygiène des viandes
+
 c.
+
+817.190
 
 de faire des enquêtes en application de la législation sur la protection des
 animaux et sur les épizooties.
 
-3 Les tâches visées au 1er et au 2e alinéas ne doivent pas gêner le contrôle des ani-
+3 Les tâches visées aux al. 1 et 2 ne doivent pas gêner le contrôle des animaux avant
 
-maux avant et après l’abattage.
-18
-
-Hygiène des viandes
+et après l’abattage.
 
 Section 4
 
@@ -1422,15 +1448,16 @@ Art. 55
 
 Rapport sur les contrôles effectués
 
-817.190
-
 1 Le contrôleur des viandes doit consigner par écrit chaque jour les résultats des
 
 contrôles qu’il a effectués sur les animaux avant et après l’abattage ainsi que les résultats des autres contrôles, en faire une statistique, et établir un rapport d’activité
 général destiné au vétérinaire dirigeant.
-2 Les pièces mentionnées au 1er alinéa de même que les doubles des décisions doivent être conservés durant trois années civiles.
-3 Le Département fédéral de l’économie arrête le libellé des formulaires et des estampilles.
+2 Les pièces mentionnées à l’al. 1 de même que les doubles des décisions doivent
 
+être conservés durant trois années civiles.
+3 Le Département fédéral de l’économie arrête le libellé des formulaires et des es-
+
+tampilles.
 Art. 56
 
 Annonces à l’autorité cantonale
@@ -1465,13 +1492,23 @@ vétérinaire dirigeant transmet à l’Office vétérinaire fédéral au plus t
 transmis mensuellement pour les grands établissements et quatre fois par an pour les
 autres établissements, par voie électronique, à l’Office vétérinaire fédéral avec le
 numéro de contrôle de l’établissement. L’office édicte des instructions techniques
-sur les données requises et le mode de transmission.19
-2 Le vétérinaire dirigeant annonce à l’Office vétérinaire fédéral toute utilisation de
+sur les données requises et le mode de transmission.23
 
-substances interdites et tout dépassement des valeurs limites constatés lors du contrôle des viandes:
+23
+
+Introduit par l’art. 5 de l’O du 26 nov. 2003 concernant l’allocation de contributions pour
+payer les frais d’élimination des déchets animaux en 2004, en vigueur depuis le
+1er janv. 2004 (RS 916.406).
 
 19
 
+817.190
+
+Police des denrées alimentaires et de divers objets usuels
+
+2 Le vétérinaire dirigeant annonce à l’Office vétérinaire fédéral toute utilisation de
+
+substances interdites et tout dépassement des valeurs limites constatés lors du contrôle des viandes:
 a.
 
 s’il existe un danger aigu pour la santé;
@@ -1480,16 +1517,6 @@ b.
 
 si la viande a été remise à un nombre indéterminé de consommateurs et que
 la santé de la population de plusieurs cantons est mise en danger.
-
-Introduit par l'art. 5 de l'O du 26 nov. 2003 concernant l'allocation de contributions pour
-payer les frais d'élimination des déchets animaux en 2004, en vigueur depuis le
-1er janv. 2004 (RS 916.406).
-
-19
-
-817.190
-
-Police des denrées alimentaires et de divers objets usuels
 
 3 Le vétérinaire dirigeant met à la disposition de l’Office vétérinaire fédéral, sur de-
 
@@ -1500,7 +1527,7 @@ les rapports des organes de contrôle (art. 55 et 56);
 
 b.
 
-les résultats des analyses de laboratoire (art. 35, 2e al.);
+les résultats des analyses de laboratoire (art. 35, al. 2);
 
 c.
 
@@ -1517,97 +1544,72 @@ Emoluments
 
 Art. 58
 
-Emoluments pour le contrôle des animaux avant et après l’abattage20
+Emoluments pour le contrôle des animaux avant et après l’abattage24
 
 1 Les cantons fixent le montant des émoluments pour le contrôle des animaux avant
 
-et après l’abattage. Ceux-ci sont calculés en fonction du travail nécessaire au contrôle.21
+et après l’abattage. Ceux-ci sont calculés en fonction du travail nécessaire au contrôle.25
 2 Par animal de boucherie, les émoluments sont au plus les suivants:
-
 Francs
 
 a
-
-Bovin
-
-12.––
-
 b
-
-Veau
-
-8.––
-
 c.
-
-Mouton
-
-8.––
-
 d.
 e.
-
-Chèvre
-
-8.––
-
-Porc
-
-8.––
-
 f.
-
-Cheval
-
-12.––
-
 g.
-
-Autre bétail de boucherie
-
-8.––
-
 h.
-
-Gibier d’élevage à onglons
-
-8.––
-
 i.
 
+24
+25
+
+20
+
+Bovin
+Veau
+Mouton
+Chèvre
+Porc
+Cheval
+Autre bétail de boucherie
+Gibier d’élevage à onglons
 Gibier (recherche
 de trichinelles)
 
+12.––
+8.––
+8.––
+8.––
+8.––
+12.––
+8.––
+8.––
 50.––
 
-3 Les cantons peuvent fixer en outre un émolument de base de 20 francs au plus pour
-la visite de l’établissement.22
-4 Aucun émolument ne peut être perçu pour les activités du contrôleur des viandes
-
-prescrites aux articles 52 à 54 ni pour les analyses de laboratoire. L’article 45, 2e alinéa, de la loi sur les denrées alimentaires est réservé.
-
-20
-21
-22
-
-20
-
-Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 8 juin 1998 (RO 1998 1575).
 Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 8 juin 1998 (RO 1998 1575).
 Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 8 juin 1998 (RO 1998 1575).
 
 Hygiène des viandes
 
-Art. 59
-
 817.190
+
+3 Les cantons peuvent fixer en outre un émolument de base de 20 francs au plus pour
+
+la visite de l’établissement.26
+4 Aucun émolument ne peut être perçu pour les activités du contrôleur des viandes
+
+prescrites aux art. 52 à 54 ni pour les analyses de laboratoire. L’art. 45, al. 2, de la
+loi sur les denrées alimentaires est réservé.
+Art. 59
 
 Autres émoluments
 
-1 Les émoluments pour les contrôles, les prestations et les autorisations visés à l’ar-
+1 Les émoluments pour les contrôles, les prestations et les autorisations visés à l’art.
 
-ticle 45, 2e alinéa, lettres b à d, de la loi sur les denrées alimentaires sont fixés en
-fonction du temps consacré. Les débours sont facturés à part.
+45, al. 2, let. b à d, de la loi sur les denrées alimentaires sont fixés en fonction du
+temps consacré. Les débours sont facturés à part.
 2 Les cantons fixent le tarif horaire.
 
 Chapitre 8
@@ -1618,28 +1620,37 @@ Art. 60
 
 Dispositions transitoires
 
-1 Les
+1 Les abattoirs existant le 1er juillet 1995 bénéficient d’un délai allant jusqu’au
 
-abattoirs existant le 1er juillet 1995 bénéficient d’un délai allant jusqu’au
-30 juin 2005 pour adapter les locaux et les installations aux prescriptions des articles
-5 à 7 et à celles de l’annexe 1, à moins qu’ils n’entreprennent des transformations
-importantes.
+30 juin 2005 pour adapter les locaux et les installations aux prescriptions des art. 5 à
+7 et à celles de l’annexe 1, à moins qu’ils n’entreprennent des transformations importantes.
 2 Tous
 
 les abattoirs existants doivent remettre à l’autorité cantonale d’ici au
-31 décembre 1996 les documents nécessaires à l’approbation des plans visée à l’article 10, avec le calendrier de la réalisation des modifications requises.
+31 décembre 1996 les documents nécessaires à l’approbation des plans visée à l’art.
+10, avec le calendrier de la réalisation des modifications requises.
 
 3 L’autorité compétente examine les plans d’ici au 30 juin 1998, décide du calendrier
 
 et délivre l’approbation des plans lorsque les conditions sont remplies.
 4 L’autorité cantonale décide d’ici au 30 juin 1998 de l’autorisation d’exploitation
 
-visée à l’article 11.
+visée à l’art. 11.
 Art. 61
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er juillet 1995.
+
+Disposition finale de la modification du 23 juin 200427
+Les abattoirs existants doivent s’adapter aux réglementations en matière d’élimination des eaux résiduaires dans les six mois qui suivent l’entrée en vigueur de la
+modification de l’ordonnance (annexe 1.1, ch. 10).
+
+26
+27
+
+Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 8 juin 1998 (RO 1998 1575).
+RO 2004 3079
 
 21
 
@@ -1657,7 +1668,7 @@ Exigences auxquelles doivent satisfaire les abattoirs
 Hygiène des viandes
 
 817.190
-Annexe 1.1
+Annexe 1.128
 
 Exigences générales auxquelles doivent satisfaire tous les abattoirs
 1
@@ -1693,17 +1704,30 @@ d’égouts, siphonnés de manière à éviter les odeurs, et qui seront:
 2. directement reliés aux installations produisant des eaux résiduaires.
 
 2 Les sols, les murs et les plafonds doivent être faciles à nettoyer et à désinfecter.
-3 Les exigences du 1er alinéa s’appliquent par analogie aux couloirs servant au dé-
+3 Les exigences de l’al. 1 s’appliquent par analogie aux couloirs servant au déplace-
 
-placement des carcasses et des abats non emballés. Les couloirs ne doivent pas être
-utilisés comme emplacements d’entreposage.
-4 Les éventuels matériaux d’isolation du bâtiment doivent être imputrescibles et inodores. Ils doivent être protégés de façon à ne pouvoir être endommagés lors des
+ment des carcasses et des abats non emballés. Les couloirs ne doivent pas être utilisés comme emplacements d’entreposage.
+4 Les éventuels matériaux d’isolation du bâtiment doivent être imputrescibles et ino-
+
+dores. Ils doivent être protégés de façon à ne pouvoir être endommagés lors des
 nettoyages.
 5 Les portes, les rebords de fenêtre, les conduites et autres éléments de construction
 
 doivent être également enduits d’un revêtement lavable et clair, lisse, résistant et imperméable. Ils doivent être construits de façon à ce que les dépôts de poussière et de
 saleté soient les plus faibles possibles.
+
+28
+
+Mise à jour selon l'art. 43 al. 2 ch. 1 de l'O du 23 juin 2004 concernant l'élimination des
+sous-produits animaux (RS 916.441.22). Voir aussi la disp. fin. de cette modification, à la
+fin du présent texte.
+
+23
+
+817.190
 2
+
+Police des denrées alimentaires et de divers objets usuels
 
 Eau
 
@@ -1714,12 +1738,6 @@ carcasses et des abats.
 2 L’eau non potable peut être utilisée uniquement là où elle ne risque pas d’entrer en
 
 contact avec les carcasses et les abats (p. ex. pour la production de vapeur à des fins
-23
-
-817.190
-
-Police des denrées alimentaires et de divers objets usuels
-
 techniques, la lutte contre les incendies ou le refroidissement des agrégats de réfrigération). Les conduites d’eau non potable doivent être spécialement désignées
 comme telles.
 3
@@ -1731,33 +1749,24 @@ artificielle. L’intensité lumineuse minimale doit être la suivante:
 Lux
 
 a.
-
-dans les locaux de travail
-
 b.
-
-dans les locaux de réfrigération et de surgélation
-
-110
-
 c.
 d.
-
-dans les locaux de stabulation
-aux postes où s’effectue le contrôle des viandes
-
-110
-540
-
 e.
 
+dans les locaux de travail
+dans les locaux de réfrigération et de surgélation
+dans les locaux de stabulation
+aux postes où s’effectue le contrôle des viandes
 dans le local de stabulation sanitaire, dans le local
 de réfrigération sanitaire ou dans les secteurs correspondants
 
-220
-
 4
 
+220
+110
+110
+540
 220
 
 Ventilation
@@ -1798,17 +1807,17 @@ b.
 
 de distributeurs de savon et de désinfectant;
 
+Hygiène des viandes
+
 c.
+
+817.190
 
 d’un système hygiénique de séchage des mains; les essuie-mains jetables
 doivent être empilés dans un distributeur; les essuie-mains utilisés doivent
 être jetés dans un récipient adéquat.
 
-Hygiène des viandes
-
 7
-
-817.190
 
 Nettoyage et désinfection des outils
 
@@ -1827,46 +1836,69 @@ abats.
 
 abats n’entrent pas en contact ni avec le sol et les murs ni avec les portes ou les éléments de construction.
 3 Les surfaces galvanisées ne sont admises que si les carcasses et les abats n’entrent
+
 pas en contact avec elles.
 4 Le bois ne peut être utilisé que dans des locaux où les carcasses et les abats sont
 
 emballés.
 9
 
-Elimination des déchets
+Elimination des sous-produits animaux
 
 1 Chaque abattoir doit disposer d’installations parfaitement hygiéniques servant à
 
-éliminer les déchets solides et liquides.
-2 Les locaux, les récipients, les conduits ainsi que les systèmes d’évacuation doivent
+éliminer les sous-produits animaux solides et liquides.
+2 Les locaux, les récipients, les conduites ainsi que les systèmes d’évacuation doi-
 
-être disposés de sorte que les déchets ne souillent pas les carcasses ni les abats.
-3 Pour collecter les déchets animaux, on disposera:
+vent être disposés de sorte que les sous-produits animaux ne souillent ni les carcasses ni les abats.
+3 Pour collecter les sous-produits animaux, on disposera:
 
 a.
 
-de récipients étanches en matière résistant à la corrosion, faciles à nettoyer;
+de récipients étanches en matière résistant à la corrosion, faciles à nettoyer,
 ou
 
 b.
 
-d’un local réfrigéré spécial lorsque l’abondance des déchets l’exige ou qu’ils
-ne sont pas évacués à la fin de chaque journée de travail.
+d’un local spécial pour les grandes quantités ou l’entreposage.
 
-4 Les récipients et les locaux destinés à recevoir des déchets animaux doivent pou-
+4 Les récipients et les locaux destinés à recevoir des sous-produits animaux doivent
 
-voir être fermés à clé afin d’empêcher les personnes non autorisées d’y accéder. Une
-inscription doit indiquer que des déchets s’y trouvent.
+pouvoir être fermés à clé afin d’empêcher les personnes non autorisées d’y accéder.
+Une inscription doit indiquer que des sous-produits animaux s’y trouvent. Ces derniers doivent être réfrigérés s’ils ne sont pas évacués chaque jour.
 5 Un emplacement clos se trouvant dans l’enceinte de l’abattoir servira à entreposer
 
 les déchets du métabolisme (fumier, contenu de la panse, de l’estomac, des intestins)
-lorsque ceux-ci ne sont pas évacués chaque jour. Cet emplacement devra être aménagé de sorte que les carcasses et les abats n’en subissent pas d’effets dommageables. Il devra être drainé et protégé contre les oiseaux et autres animaux indésirables.
+lorsque ceux-ci ne sont pas évacués chaque jour. Cet emplacement devra être aménagé de sorte que les carcasses et les abats n’en subissent pas d’effets dommageables. Il devra être drainé et protégé contre les oiseaux et les animaux indésirables.
 
 25
 
 817.190
+10
 
 Police des denrées alimentaires et de divers objets usuels
+
+Eaux résiduaires
+
+1 Pour séparer les matières solides des eaux résiduaires, les abattoirs doivent dispo-
+
+ser soit d’un équipement permettant une pré-épuration des eaux résiduaires (système
+de flottaison ou de filtrage) soit d’orifices d’écoulement au sol munis de grilles dont
+les ouvertures ne dépassent pas 1 cm2.
+2 Les
+
+matières solides doivent être éliminées conformément à l’ordonnance du
+23 juin 2004 concernant l’élimination des sous-produits animaux29.
+
+29
+
+26
+
+RS 916.441.22
+
+817.190
+
+Hygiène des viandes
 
 Annexe 1.2
 
@@ -1908,8 +1940,6 @@ Infrastructure de base
 
 1 Dans un grand établissement, des locaux distincts sont exigés pour:
 
-3
-
 a.
 
 l’hébergement des animaux (local d’attente et local de stabulation);
@@ -1949,22 +1979,24 @@ le personnel (vestiaires, toilettes);
 
 k.
 
-l’élimination des déchets animaux;
+l’élimination des sous-produits animaux;
 
 l.
 
 le contrôle et les mesures officiels.
+
+27
+
+817.190
+3
+
+Police des denrées alimentaires et de divers objets usuels
+
 Installations pour le personnel
 
 1 Le personnel doit disposer de vestiaires, de dispositifs de nettoyage des mains, de
 
 douches et de toilettes.
-26
-
-Hygiène des viandes
-
-817.190
-
 2 Les locaux doivent être équipés:
 
 a.
@@ -1989,12 +2021,11 @@ avec les entrepôts.
 
 pour le nettoyage des tabliers et des bottes.
 
-27
+28
+
+Hygiène des viandes
 
 817.190
-
-Police des denrées alimentaires et de divers objets usuels
-
 Annexe 1.3
 
 Exigences générales auxquelles doivent satisfaire les petits établissements
@@ -2022,18 +2053,21 @@ un vestiaire et des toilettes sans communication directe avec le local d’abatt
 
 e.
 
-des récipients d’élimination des déchets animaux.
+des récipients d’élimination des sous-produits animaux.
 
-2 Les locaux mentionnés au 1er alinéa, lettres b, c et d, peuvent aussi être situés à
+2 Les locaux mentionnés à l’al. 1, let. b, c et d, peuvent aussi être situés à l’extérieur
 
-l’extérieur de l’abattoir.
-3 La surface au sol du local d’abattage doit être de 25 m2 au moins lors de toute nouvelle construction. La distance entre les murs doit être de 3,5 m au moins.
+de l’abattoir.
+3 La surface au sol du local d’abattage doit être de 25 m2 au moins lors de toute nou-
 
-28
+velle construction. La distance entre les murs doit être de 3,5 m au moins.
 
-Hygiène des viandes
+29
 
 817.190
+
+Police des denrées alimentaires et de divers objets usuels
+
 Annexe 1.4
 
 Exigences particulières pour le bétail de boucherie et le gibier
@@ -2102,6 +2136,9 @@ Locaux et installations pour les contrôles et mesures officiels
 1 Les locaux et les installations suivants permettront d’exécuter le contrôle et les me-
 
 sures officiels:
+
+30
+
 a.
 
 pour isoler les animaux malades ou suspects: un local de stabulation sanitaire que l’on peut fermer à clef ou un emplacement à part dans le local de
@@ -2111,11 +2148,9 @@ b.
 
 un emplacement abrité pour le contrôle des animaux avant l’abattage;
 
-29
+Hygiène des viandes
 
 817.190
-
-Police des denrées alimentaires et de divers objets usuels
 
 c.
 
@@ -2167,9 +2202,6 @@ estomacs et des intestins.
 Installations supplémentaires
 
 Sont nécessaires les installations suivantes:
-
-30
-
 a.
 
 un dispositif pour nettoyer les véhicules de transport;
@@ -2183,9 +2215,12 @@ c.
 un aménagement dans le local de réfrigération pour conserver séparément les
 carcasses et les parties séquestrées.
 
-Hygiène des viandes
+31
 
 817.190
+
+Police des denrées alimentaires et de divers objets usuels
+
 Annexe 1.5
 
 Exigences particulières pour la volaille domestique
@@ -2212,25 +2247,23 @@ l’autre, pour les étourdir, les saigner et les déplumer.
 
 passage d’un local à l’autre et leur arrivée dans le local d’abattage. Les autres passages entre ces locaux doivent être dotés de portes à fermeture automatique.
 3 Les personnes s’occupant de la volaille vivante ou de la plumaison doivent avoir
-
 un vestiaire et des toilettes distincts de ceux des autres employés.
 
-31
+32
+
+Hygiène des viandes
 
 817.190
-
-Police des denrées alimentaires et de divers objets usuels
-
 Annexe 2
 (art. 24)
 
 Mesures d’hygiène dans les abattoirs
 
-32
+33
 
 817.190
 
-Hygiène des viandes
+Police des denrées alimentaires et de divers objets usuels
 
 Annexe 2.1
 
@@ -2292,11 +2325,11 @@ ou par des matières potentiellement pathogènes.
 
 pas souiller les carcasses, les abats ou d’autres denrées alimentaires.
 
-33
+34
 
 817.190
 
-Police des denrées alimentaires et de divers objets usuels
+Hygiène des viandes
 
 Annexe 2.2
 
@@ -2348,11 +2381,9 @@ c.
 sont à enlever éventuellement, en application des dispositions sur le pesage
 des animaux abattus.
 
-2 Aux termes de l’article 122 de l’ordonnance du 1er mars 199523 sur les denrées alimentaires, ne sont pas admis comme denrées alimentaires:
+2 Aux termes de l’art. 122 de l’ordonnance du 1er mars 1995 sur les denrées alimentaires30, ne sont pas admis comme denrées alimentaires:
 
-23
-
-34
+30
 
 a.
 
@@ -2380,11 +2411,12 @@ les tissus cornés et les poils.
 
 RS 817.02
 
-Hygiène des viandes
-
-3
+35
 
 817.190
+3
+
+Police des denrées alimentaires et de divers objets usuels
 
 Mesures d’hygiène
 
@@ -2419,12 +2451,11 @@ immergés dans de l’eau stagnante avant le contrôle des viandes.
 néanmoins autorisé d’échauder les porcs et de les doucher immédiatement après
 l’échaudage.
 
-35
+36
+
+Hygiène des viandes
 
 817.190
-
-Police des denrées alimentaires et de divers objets usuels
-
 Annexe 2.3
 
 Prescriptions d’hygiène particulières pour la volaille domestique
@@ -2441,39 +2472,42 @@ Gibier
 
 Le gibier doit être éviscéré et réfrigéré aussi rapidement que possible.
 
-36
-
-Hygiène des viandes
+37
 
 817.190
+
+Police des denrées alimentaires et de divers objets usuels
+
 Annexe 3
 
 Abrogation et modification du droit en vigueur
-1. L’ordonnance fédérale du 11 octobre 195724 sur le contrôle des viandes est abrogée, exception faite des articles 35, 1er alinéa, 35a, 35b, première et deuxième phrases, et de l’article 113a.
-2. L’arrêté du Conseil fédéral du 10 janvier 196425 concernant les réfugiés reconnus
-comme tels et en possession du diplôme fédéral de médecine vétérinaire est abrogé.
-3. L’ordonnance du 22 mars 198926 sur le bétail de boucherie est modifiée comme il
+1. L’ordonnance fédérale du 11 octobre 1957 sur le contrôle des viandes31 est abrogée, exception faite des art. 35, al. 1, 35a, 35b, première et deuxième phrases, et de
+l’art. 113a.
+2. L’arrêté du Conseil fédéral du 10 janvier 1964 concernant les réfugiés reconnus
+comme tels et en possession du diplôme fédéral de médecine vétérinaire32 est abrogé.
+3. L’ordonnance du 22 mars 1989 sur le bétail de boucherie33 est modifiée comme il
 suit:
-Préambule, 2e alinéa
+Préambule, al. 2
 ...
 Art. 94, al. 2bis
 ...
-4. L’ordonnance du 20 avril 198827 concernant l’importation, le transit et l’exportation d’animaux et de produits animaux est modifiée comme il suit:
-Préambule, 2e alinéa28
+4. L’ordonnance du 20 avril 1988 concernant l’importation, le transit et l’exportation d’animaux et de produits animaux34 est modifiée comme il suit:
+Préambule, al. 235
 ...
-5. L’ordonnance du 30 octobre 198529 concernant les émoluments perçus par l’Office vétérinaire fédéral est modifiée comme il suit:
-Préambule, 2e alinéa
-...
-Art. 1er, 1er al., let. b
+5. L’ordonnance du 30 octobre 1985 concernant les émoluments perçus par l’Office
+vétérinaire fédéral36 est modifiée comme il suit:
+Préambule, al. 2
 ...
 
-24
+31
 
-25
-26
-27
-28
-29
+32
+33
+34
+35
+36
+
+38
 
 [RO 1957 929, 1964 59, 1970 160, 1985 43, 1987 820 ch. II 2, 1988 800 art. 89 ch. 3,
 1991 370 annexe ch. 8, 1993 920 art. 29 ch. 2 3373 ch. II al. 2, 1995 1666 annexe 3
@@ -2482,21 +2516,28 @@ ch. 1. RO 1997 1121 ch. III 1]
 [RO 1989 588, 1993 901 annexe ch. 27, 1995 2050 5641, 1998 1537]
 RS 916.443.11
 Cet al. a actuellement une nouvelle teneur.
-RS 916.472. Les modifications mentionnées ci-dessous sont insérées dans ladite ordonnance.
+RS 916.472. Les modifications mentionnées ci-dessous sont insérées dans ladite
+ordonnance.
 
-37
+Hygiène des viandes
 
 817.190
 
-Police des denrées alimentaires et de divers objets usuels
-
-Nouvelle section après l’article 20
+Art. 1, al. 1, let. b
+...
+Nouvelle section après l’art. 20
 ...
 Art. 20a
 ...
-Nouvelle section après l’article 24
+Nouvelle section après l’art. 24
 ...
 Art. 24a
 ...
 
-38
+39
+
+817.190
+
+40
+
+Police des denrées alimentaires et de divers objets usuels

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/1666_1666_1666"
 title: "Ordinanza del 1° marzo 1995 sull'igiene delle carni (OIgC)"
 short: "OIgC"
 lang: "it"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1666_1666_1666/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1666_1666_1666-20040101-it-pdf-a.pdf"
+version: "2004-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1666_1666_1666/20040701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1666_1666_1666-20040701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,11 @@ sull’igiene delle carni
 817.190
 
 (OIgC)
-del 1° marzo 1995 (Stato 22 dicembre 2003)
+del 1° marzo 1995 (Stato 29 giugno 2004)
 
 Il Consiglio federale svizzero,
-visti gli articoli 37 e 46 della legge sulle derrate alimentari1;
-visto l’articolo 160 capoverso 8 della legge sull’agricoltura2,3
+visti gli articoli 37 e 46 della legge sulle derrate alimentari del 9 ottobre 19921;
+visto l’articolo 160 capoverso 8 della legge sull’agricoltura del 29 aprile 19982,3
 ordina:
 
 Capitolo 1: Campo d’applicazione e definizioni
@@ -53,8 +53,8 @@ la determinazione del peso di macellazione.
 
 2 Nella misura in cui la presente ordinanza non contiene regolamentazioni specifi-
 
-che, il trattamento delle carni è disciplinato conformemente all’ordinanza del 1°
-marzo 19954 sulle derrate alimentari e alle relative ordinanze dipartimentali.
+che, il trattamento delle carni è disciplinato conformemente all’ordinanza del
+1° marzo 19954 sulle derrate alimentari e alle relative ordinanze dipartimentali.
 Art. 2
 
 Disposizioni particolari concernenti le aziende esportatrici
@@ -93,7 +93,8 @@ Sezione 2: Definizioni
 Art. 4
 1 Per animali ai sensi della presente ordinanza si intendono le specie animali am-
 
-messe conformemente all’articolo 121 dell’ordinanza del 1° marzo 19956 sulle derrate alimentari:
+messe conformemente all’articolo 121 dell’ordinanza del 1° marzo 19956 sulle
+derrate alimentari:
 a.
 
 gli animali domestici della famiglia zoologica dei Bovidae (bovidi), Cervidae (cervidi), Camelidae (camelidi), Suidae (suidi) ed Equidae (equidi);
@@ -168,16 +169,13 @@ a.
 
 i prodotti della macellazione;
 
-b.
-
-i rifiuti di origine animale conformemente all’articolo 3 capoverso 1 dell’ordinanza del 3 febbraio 19937 concernente l’eliminazione dei rifiuti di origine
-animale.
-
+b.7 i sottoprodotti di origine animale conformemente all’articolo 3 capoverso 1
+dell’ordinanza del 23 giugno 20048 concernente l’eliminazione dei sottoprodotti di origine animale.
 7 Per prodotti della macellazione s’intendono le parti, in particolare anche organi e
 teste, asportate dalle carcasse e destinati ad essere utilizzati come derrate alimentari.
 8 Il veterinario dirigente (in particolare il veterinario cantonale) è la persona desi-
 
-gnata dal Cantone conformemente all’articolo 40 capoverso 5 della legge del 9 ottobre 19928 sulle derrate alimentari.
+gnata dal Cantone conformemente all’articolo 40 capoverso 5 della legge del 9 ottobre 19929 sulle derrate alimentari.
 
 Capitolo 2: Macelli
 Sezione 1: Requisiti dei macelli
@@ -205,7 +203,10 @@ Le postazioni riservate al controllo degli animali da macello e delle carni devo
 
 7
 8
+9
 
+Nuova testo giusta il n. 1 dell'art. 43 cpv. 2 dell'O del 23 giu. 2004 concernente
+l’eliminazione dei sottoprodotti di origine animale (RS 916.441.22).
 RS 916.441.22
 RS 817.0
 
@@ -240,6 +241,8 @@ Documenti da allegare alla domanda
 
 zioni seguenti:
 
+10
+
 4
 
 a.
@@ -265,7 +268,7 @@ vedute esterne;
 e.
 
 planimetrie secondo la lettera b (su formato A4 o A3 ridotto) con indicazione dei movimenti di personale, veicoli, animali, carcasse e prodotti della
-macellazione, come pure dei rifiuti di origine animale;
+macellazione, come pure dei sottoprodotti di origine animale 10;
 
 f.
 
@@ -283,6 +286,9 @@ specie animali cui è destinato il macello;
 i.
 
 frequenza massima di macellazione oraria per ogni specie animale.
+Nuova espr. giusta il n. 1 dell'art. 43 cpv. 2 dell'O del 23 giu. 2004 concernente
+l’eliminazione dei sottoprodotti di origine animale (RS 916.441.22). Di detta modifica é
+stato tenuto conto in tutto il presente testo.
 
 817.190
 
@@ -506,12 +512,12 @@ c.
 
 2 Se è prescritto un certificato d’accompagnamento secondo l’articolo 12 dell’ordi-
 
-nanza del 27 giugno 19959 sulle epizoozie, esso deve contenere una notifica giusta il
-capoverso 1 o una conferma che l’animale è sano e non ha ricevuto medicamenti per
-i quali il periodo d’attesa non è ancora scaduto.10
+nanza del 27 giugno 199511 sulle epizoozie, esso deve contenere una notifica giusta
+il capoverso 1 o una conferma che l’animale è sano e non ha ricevuto medicamenti
+per i quali il periodo d’attesa non è ancora scaduto.12
 
-9
-10
+11
+12
 
 RS 916.401
 Nuovo testo giusta il n. 1 dell’all. dell’O del 15 mar. 1999, in vigore dal 1° lug. 1999
@@ -520,7 +526,7 @@ Nuovo testo giusta il n. 1 dell’all. dell’O del 15 mar. 1999, in vigore dal 
 7
 
 817.190
-Art. 18a11
+Art. 18a13
 
 Polizia delle derrate alimentari e degli oggetti d'uso e consumo
 
@@ -551,8 +557,8 @@ il periodo d’attesa in giorni;
 
 e.
 
-l’identificazione dell’animale trattato (art. 10 dell’ordinanza del 27 giugno
-199512 sulle epizoozie).
+l’identificazione dell’animale trattato (art. 10 dell’O del 27 giu. 199514 sulle
+epizoozie).
 
 3 Se non è prescritta un’identificazione individuale dell’animale o alcuna identifica-
 
@@ -584,8 +590,8 @@ macelli da essi designati (macelli d’urgenza).
 guati immediatamente. Le carcasse e i prodotti della macellazione devono essere
 trasportati il più presto possibile in un macello.
 
-11
-12
+13
+14
 
 8
 
@@ -634,7 +640,9 @@ Provvedimenti d’igiene durante la macellazione
 
 1 Durante la macellazione, le parti sudice devono essere allontanate in modo da non
 
-contaminare la carcassa e i prodotti della macellazione.
+contaminare la carcassa e i prodotti della macellazione. I sottoprodotti di origine
+animale devono essere eliminati conformemente all’ordinanza del 23 giugno 200415
+concernente l’eliminazione dei sottoprodotti di origine animale.16
 2 I provvedimenti d’igiene nei macelli si basano sulle disposizioni degli allegati 2.1-
 
 2.3.
@@ -649,6 +657,19 @@ Art. 26
 Trattamenti chimici e fisici
 
 Gli animali, le carcasse e i prodotti della macellazione non devono subire un trattamento chimico o fisico prima del controllo delle carni. Sono tuttavia ammessi:
+15
+16
+
+RS 916.441.22
+Nuova testo giusta il n. 1 dell'art. 43 cpv. 2 dell'O del 23 giu. 2004 concernente
+l’eliminazione dei sottoprodotti di origine animale (RS 916.441.22).
+
+9
+
+817.190
+
+Polizia delle derrate alimentari e degli oggetti d'uso e consumo
+
 a.
 
 i metodi di stordimento conformemente alla legislazione sulla protezione
@@ -658,15 +679,10 @@ b.
 
 l’elettrostimolazione delle carcasse;
 
-9
-
-817.190
 c.
 
-Polizia delle derrate alimentari e degli oggetti d'uso e consumo
-
 le sostanze coadiuvanti tecnologiche in virtù dell’articolo 16 dell’ordinanza
-del 1° marzo 199513 sulle derrate alimentari per la scottatura dei suini e la
+del 1° marzo 199517 sulle derrate alimentari per la scottatura dei suini e la
 spiumatura dei volatili.
 
 Sezione 5: Obblighi di controllo e di notifica
@@ -682,12 +698,12 @@ ammettere più di quanti possono essere macellati o depositati.
 animali.
 3 La persona responsabile ha i seguenti compiti:
 
-a.14 controlla l’identità degli animali da macello con i dati che figurano sul certificato di accompagnamento;
+a.18 controlla l’identità degli animali da macello con i dati che figurano sul certificato di accompagnamento;
 b.
 
 segnala senza indugio al controllore delle carni le malattie o le ferite riscontrate sugli animali, se è prescritto un controllo delle carni;
 
-c.15 consegna al controllore delle carni le notifiche conformemente all’articolo
+c.19 consegna al controllore delle carni le notifiche conformemente all’articolo
 18 e i certificati di accompagnamento.
 Art. 28
 
@@ -718,20 +734,11 @@ Collaborazione nel controllo delle carni
 
 ve:
 
-13
-14
-15
+17
+18
+19
 
 10
-
-a.
-
-comunicare periodicamente il programma al controllore delle carni indicando gli orari di macellazione previsti e il numero di animali attesi;
-
-b.
-
-comunicare importanti cambiamenti di programma al più tardi alla vigilia
-della macellazione,
 
 RS 817.02
 Nuovo testo giusta il n. 1 dell’all. dell’O del 15 mar. 1999, in vigore dal 1° lug. 1999
@@ -742,6 +749,15 @@ Nuovo testo giusta il n. 1 dell’all. dell’O del 15 mar. 1999, in vigore dal 
 817.190
 
 Igiene delle carni
+
+a.
+
+comunicare periodicamente il programma al controllore delle carni indicando gli orari di macellazione previsti e il numero di animali attesi;
+
+b.
+
+comunicare importanti cambiamenti di programma al più tardi alla vigilia
+della macellazione,
 
 c.
 
@@ -779,7 +795,7 @@ b.
 occuparsi dell’eliminazione e della conservazione adeguata delle carcasse e
 delle parti contestate.
 
-3 Il Dipartimento federale dell’economia16 stabilisce in che forma devono essere presentate le carcasse e le parti annesse per il controllo delle carni.
+3 Il Dipartimento federale dell’economia20 stabilisce in che forma devono essere presentate le carcasse e le parti annesse per il controllo delle carni.
 
 Art. 30
 
@@ -788,10 +804,14 @@ Autocontrollo nel macello
 1 Le carcasse e i prodotti della macellazione che non sottostanno a un controllo si-
 
 stematico delle carni devono essere controllati dal personale del macello sotto la responsabilità della direzione. Qualora fossero constatate irregolarità, le carcasse e i
-prodotti della macellazione devono essere eliminati come rifiuti di origine animale.
+prodotti della macellazione devono essere eliminati come sottoprodotti di origine
+animale.
 2 La direzione del macello deve assicurare una sorveglianza sistematica dell’igiene
 
 di macellazione. La sorveglianza comprende segnatamente:
+
+20
+
 a.
 
 controlli igienici effettuati giornalmente, completati da controlli microbiologici periodici;
@@ -800,12 +820,6 @@ b.
 
 la rilevazione ininterrotta della temperatura nei locali con un volume superiore a 200 m3 nei quali è conservata la carne refrigerata o congelata.
 
-3 La direzione del macello deve annotare i risultati dei controlli d’igiene, nonché
-
-conservare la documentazione di cui al capoverso 2 per un anno e presentarla su richiesta agli organi ufficiali di controllo.
-
-16
-
 Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997. Di detta modificazione è stato tenuto conto in tutto il presente testo.
 
 11
@@ -813,6 +827,10 @@ Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997. Di detta modi
 817.190
 
 Polizia delle derrate alimentari e degli oggetti d'uso e consumo
+
+3 La direzione del macello deve annotare i risultati dei controlli d’igiene, nonché
+
+conservare la documentazione di cui al capoverso 2 per un anno e presentarla su richiesta agli organi ufficiali di controllo.
 
 Capitolo 4: Controllo degli animali da macello e delle carni
 Sezione 1: Controllo degli animali da macello
@@ -824,7 +842,7 @@ Oggetto del controllo
 
 dodici mesi devono essere controllati prima della macellazione. L’altro bestiame da
 macello nonché i volatili da cortile e i conigli domestici devono essere controllati
-per campionatura.17
+per campionatura.21
 2 La selvaggina e i pesci possono essere controllati per campionatura nei recinti e
 
 negli allevamenti.
@@ -856,6 +874,11 @@ Misure conseguenti al controllo degli animali da macello
 1 Sulla base del controllo degli animali da macello, il controllore delle carni dispone
 
 che l’animale:
+
+21
+
+12
+
 a.
 
 sia contrassegnato ai fini di un esame più approfondito al momento
@@ -881,19 +904,11 @@ possa essere macellato soltanto in seguito a un adeguato periodo di riposo;
 f.
 
 non possa essere temporaneamente macellato perché affetto da epizoozia o
-sospetto di esserlo.
+sospetto di esserlo;
 
 g.
 
-sia abbattuto ed eliminato come rifiuto di origine animale
-
-2 In casi particolari, può essere disposto, con l’autorizzazione del veterinario canto-
-
-nale, che un animale sia ricondotto nell’effettivo di provenienza.
-
-17
-
-12
+sia abbattuto ed eliminato come sottoprodotto di origine animale.
 
 Nuovo testo giusta il n. 1 dell’all. dell’O dell’8 giu. 1998, in vigore dal 1° gen. 1999
 (RU 1998 1575).
@@ -901,6 +916,10 @@ Nuovo testo giusta il n. 1 dell’all. dell’O dell’8 giu. 1998, in vigore da
 817.190
 
 Igiene delle carni
+
+2 In casi particolari, può essere disposto, con l’autorizzazione del veterinario canto-
+
+nale, che un animale sia ricondotto nell’effettivo di provenienza.
 
 Sezione 2: Controllo delle carni
 Art. 34
@@ -919,7 +938,8 @@ tutte le carcasse di cinghiali, orsi e nutrie;
 
 c.
 
-per campionatura, volatili da cortile, conigli domestici, altra selvaggina e pesci.
+per campionatura, volatili da cortile, conigli domestici, altra selvaggina e
+pesci.
 
 2 Non sono controllati:
 
@@ -981,17 +1001,17 @@ nell’ambito di controlli generali per campionatura.
 3 Occorre in ogni caso prelevare o far prelevare campioni ai fini del controllo della
 
 trichinellosi su cinghiali, orsi e nutrie.
+13
+
+817.190
+
+Polizia delle derrate alimentari e degli oggetti d'uso e consumo
+
 4 Il
 
 Dipartimento federale dell’economia disciplina lo svolgimento del controllo
 delle carni.
-
-13
-
-817.190
 Art. 36
-
-Polizia delle derrate alimentari e degli oggetti d'uso e consumo
 
 Decisione sulla commestibilità
 
@@ -1020,7 +1040,7 @@ Decisione
 
 1 Le contestazioni riguardanti carcasse e prodotti della macellazione si basano sulle
 
-prescrizioni del Dipartimento federale dell’economia del 3 marzo 199518 relative al
+prescrizioni del Dipartimento federale dell’economia del 3 marzo 199522 relative al
 controllo delle carni.
 2 Sulla base delle constatazioni effettuate durante il controllo delle carni, il control-
 
@@ -1037,7 +1057,7 @@ commestibili;
 c.
 
 se la carcassa o parti di essa non sono commestibili e devono quindi essere
-eliminate come rifiuti di origine animale.
+eliminate come sottoprodotti di origine animale.
 
 3 Il trattamento (cpv. 2 lett. b) o il taglio delle parti non commestibili (cpv. 2 lett. c)
 
@@ -1048,10 +1068,7 @@ parti non commestibili in un’altra azienda, informando contemporaneamente gli 
 5 Se il sangue o altri prodotti della macellazione di più animali sono raccolti nello
 
 stesso recipiente prima che sia terminato il controllo delle carni, tutto il contenuto
-del recipiente dev’essere dichiarato non commestibile, qualora la carcassa di uno di
-questi animali sia stata contestata.
-
-18
+22
 
 14
 
@@ -1061,6 +1078,8 @@ RS 817.190.1
 
 Igiene delle carni
 
+del recipiente dev’essere dichiarato non commestibile, qualora la carcassa di uno di
+questi animali sia stata contestata.
 Art. 39
 
 Comunicazione della decisione
@@ -1078,8 +1097,7 @@ Art. 40
 Rinuncia all’opposizione
 
 Se il proprietario accetta immediatamente la decisione, le parti non commestibili
-della carcassa e dei prodotti della macellazione devono essere eliminati come rifiuti
-di origine animale.
+della carcassa e dei prodotti della macellazione devono essere eliminati come sottoprodotti di origine animale.
 Art. 41
 
 Opposizione
@@ -1103,19 +1121,19 @@ Competenze
 
 Il Cantone disciplina le competenze del veterinario dirigente, degli ispettori e dei
 controllori delle carni.
+
+15
+
+817.190
 Art. 44
+
+Polizia delle derrate alimentari e degli oggetti d'uso e consumo
 
 Ricusa dell’ufficio
 
 Gli organi di controllo si ricusano secondo le disposizioni del diritto amministrativo
 cantonale se può sussistere un’incompatibilità d’interessi.
-
-15
-
-817.190
 Art. 45
-
-Polizia delle derrate alimentari e degli oggetti d'uso e consumo
 
 Rimunerazione degli organi di controllo
 
@@ -1149,7 +1167,7 @@ nell’effettivo di provenienza siano prelevati campioni di animali e prodotti
 che potrebbero lasciare residui nella carne.
 
 2 I veterinari ufficiali controllano l’iscrizione degli antibiotici somministrati secondo
-l’articolo 18a. L’Ufficio federale emana le pertinenti prescrizioni tecniche.19
+l’articolo 18a. L’Ufficio federale emana le pertinenti prescrizioni tecniche.23
 
 Sezione 2: Compiti degli ispettori delle carni
 Art. 48
@@ -1172,6 +1190,11 @@ il coordinamento dei controlli negli effettivi di provenienza degli animali.
 2 Essi controllano di regola almeno un volta all’anno se le piccole e le grandi azien-
 
 de:
+
+23
+
+16
+
 a.
 
 si attengono alle condizioni dell’autorizzazione d’esercizio;
@@ -1180,6 +1203,12 @@ b.
 
 mantengono gli impianti e le attrezzature in modo ineccepibile;
 
+Introdotto dal n. 2 dell’all. all’O del 28 mar. 2001 (RU 2001 1337).
+
+817.190
+
+Igiene delle carni
+
 c.
 
 non hanno intrapreso lavori di trasformazione non autorizzati.
@@ -1187,15 +1216,6 @@ non hanno intrapreso lavori di trasformazione non autorizzati.
 3 Essi stilano un rapporto concernente ogni azienda indirizzato al veterinario diri-
 
 gente.
-19
-
-16
-
-Introdotto dal n. 2 dell’all. all’O del 28 mar. 2001 (RU 2001 1337).
-
-817.190
-
-Igiene delle carni
 
 Sezione 3: Compiti dei controllori delle carni
 Art. 49
@@ -1260,14 +1280,16 @@ sul loro stato generale, come:
 4. reni a macule bianche, indurazioni epatiche, focolai delimitati cronici di
 polmonite o pleurite, focolai di atelettasia polmonare, polmoni contaminati dall’acqua per la scottatura o da mangime aspirato,
 5. actinomicosi localizzata,
-6. malformazioni senza alterazione della carne,
-7. ferite muscolari fresche e fratture recenti.
-
 17
 
 817.190
+6.
+7.
 
 Polizia delle derrate alimentari e degli oggetti d'uso e consumo
+
+malformazioni senza alterazione della carne,
+ferite muscolari fresche e fratture recenti.
 
 2 Le decisioni sulla commestibilità delle carcasse e dei prodotti della macellazione
 
@@ -1328,6 +1350,12 @@ animali o a quella sulle epizoozie.
 
 mansioni di cui ai capoversi 1 e 2.
 
+18
+
+817.190
+
+Igiene delle carni
+
 Sezione 4: Notifiche
 Art. 55
 
@@ -1338,12 +1366,6 @@ Rapporto sui controlli eseguiti
 gli animali da macello e delle carni nonché degli ulteriori controlli, riassumere questi
 dati in una statistica annuale e allestire un rapporto generale relativo all’attività
 indirizzato al veterinario dirigente.
-18
-
-817.190
-
-Igiene delle carni
-
 2 La documentazione di cui al capoverso 1 e le copie di decisioni devono essere conservate per tre anni civili.
 3 Il Dipartimento federale dell’economia stabilisce l’allestimento dei moduli e dei
 
@@ -1380,7 +1402,7 @@ braio di ogni anno, un sunto dei rapporti degli organi di controllo sull’attiv
 all’Ufficio federale di veterinaria in forma elettronica con indicazione del numero di
 controllo dell’azienda, mensilmente per le grandi aziende e una volta per trimestre
 per le altre aziende. L’Ufficio federale emana una direttiva tecnica concernente i dati
-richiesti e la forma della trasmissione.20
+richiesti e la forma della trasmissione.24
 2 Il veterinario dirigente comunica all’Ufficio federale di veterinaria le applicazioni
 
 di sostanze vietate e il superamento di valori limite constatati durante il controllo
@@ -1396,8 +1418,17 @@ la carne sia stata fornita a un numero indeterminato di consumatori e la popolaz
 3 Su richiesta, il veterinario dirigente mette a disposizione dell’Ufficio federale di
 
 veterinaria:
+24
 
-20
+Introdotto dall’art. 5 dell’O del 26 nov. 2003 concernente l’assegnazione di contributi ai
+costi per l’eliminazione dei rifiuti di origine animale nel 2004, in vigore dal 1° gen. 2004
+(RS 916.406).
+
+19
+
+817.190
+
+Polizia delle derrate alimentari e degli oggetti d'uso e consumo
 
 a.
 
@@ -1416,24 +1447,14 @@ d.
 
 le approvazioni e autorizzazioni per le piccole aziende (art. 10 e 11).
 
-Introdotto dall'art. 5 dell'O del 26 nov. 2003 concernente l’assegnazione di contributi ai
-costi per l’eliminazione dei rifiuti di origine animale nel 2004, in vigore dal 1° gen. 2004
-(RS 916.406).
-
-19
-
-817.190
-
-Polizia delle derrate alimentari e degli oggetti d'uso e consumo
-
 Capitolo 7: Emolumenti
 Art. 58
 
-Emolumenti per il controllo degli animali da macello e delle carni21
+Emolumenti per il controllo degli animali da macello e delle carni25
 
 1 I Cantoni stabiliscono gli emolumenti per il controllo degli animali da macello e
 
-delle carni. Questi si basano sulle spese per il controllo.22
+delle carni. Questi si basano sulle spese per il controllo.26
 2 Per animale da macello l’emolumento ammonta al massimo a:
 
 Fr.
@@ -1504,22 +1525,12 @@ Altri emolumenti
 
 1 Gli emolumenti per i controlli, le prestazioni e le autorizzazioni giusta l’articolo 45
 
-capoverso 2 lettere b-d della legge sulle derrate alimentari23 sono calcolati in funzione del tempo impiegato. I disborsi vengono fatturati separatamente.
+capoverso 2 lettere b-d della legge sulle derrate alimentari27 sono calcolati in funzione del tempo impiegato. I disborsi vengono fatturati separatamente.
 2 I Cantoni stabiliscono la tariffa oraria.
 
-Capitolo 8: Disposizioni finali
-Art. 60
-
-Disposizioni transitorie
-
-1 Per i macelli esistenti al 1° luglio 1995 è accordato un termine transitorio fino al 30
-
-giugno 2005 per l’adattamento dei locali e delle installazioni alle prescrizioni giusta
-gli articoli 5-7 e secondo l’allegato 1, qualora non siano eseguiti sostanziali lavori di
-ristrutturazione.
-21
-22
-23
+25
+26
+27
 
 20
 
@@ -1531,6 +1542,16 @@ RS 817.0
 
 Igiene delle carni
 
+Capitolo 8: Disposizioni finali
+Art. 60
+
+Disposizioni transitorie
+
+1 Per i macelli esistenti al 1° luglio 1995 è accordato un termine transitorio fino al 30
+
+giugno 2005 per l’adattamento dei locali e delle installazioni alle prescrizioni giusta
+gli articoli 5-7 e secondo l’allegato 1, qualora non siano eseguiti sostanziali lavori di
+ristrutturazione.
 2 Tutti i macelli esistenti devono inviare all’autorità cantonale entro il 31 dicembre
 
 1996 i documenti per l’approvazione dei progetti giusta l’articolo 10, con indicazione delle date previste per la realizzazione delle necessarie modifiche.
@@ -1546,6 +1567,15 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 1995.
 
+Disposizioni finali della modifica del 23 giugno 200428
+I macelli esistenti devono adeguarsi alle prescrizioni concernenti l’eliminazione
+delle acque reflue entro i sei mesi successivi all’entrata in vigore della modifica
+dell’ordinanza (allegato 1.1 cifra 10).
+
+28
+
+RU 2004 3079
+
 21
 
 817.190
@@ -1556,7 +1586,7 @@ Allegato 1
 (art. 5)
 
 Requisiti dei macelli
-Allegato 1.1
+Allegato 1.129
 
 Requisiti generali di tutti i macelli
 1
@@ -1576,7 +1606,8 @@ pareti con una superficie chiara, dura, lavabile, liscia e impermeabile:
 1. fino all’altezza massima di lavoro nei locali di macellazione, comunque
 almeno fino a un’altezza di 3 metri;
 2. fino all’altezza massima di immagazzinamento nei locali frigoriferi;
-3. fino all’altezza massima di lavoro negli ulteriori locali, comunque almeno fino a un’altezza di 2 metri;
+3. fino all’altezza massima di lavoro negli ulteriori locali, comunque
+almeno fino a un’altezza di 2 metri;
 
 c.
 
@@ -1601,6 +1632,18 @@ vono essere protetti affinché non vengano danneggiati durante la pulizia.
 5 Le porte, i davanzali, le condotte e altri elementi di costruzione devono anch’essi
 
 avere una superficie lavabile e chiara, liscia, resistente e impermeabile. Devono essere costruiti in modo da evitare il più possibile il deposito di polvere e sporcizia.
+
+29
+
+22
+
+Aggiornato dal n. 1 dell'art. 43 cpv. 2 dell'O del 23 giu. 2004 concernente l’eliminazione
+dei sottoprodotti di origine animale (RS 916.441.22). Vedi anche la disp. fin. della modificazione del 23 giu. 2004 alla fine del presente testo
+
+817.190
+
+Igiene delle carni
+
 2
 
 Acqua
@@ -1611,12 +1654,6 @@ nibili laddove si lavorano le carcasse e i prodotti della macellazione.
 2 L’acqua non potabile può essere utilizzata se non entra in contatto con le carcasse e
 
 i prodotti della macellazione (p.es. per la produzione di vapore a scopi tecnici, per la
-22
-
-817.190
-
-Igiene delle carni
-
 lotta antincendio e per il raffreddamento delle macchine frigorifere). Le condotte
 dell’acqua non potabile devono essere contrassegnate in modo particolare.
 3
@@ -1682,8 +1719,6 @@ Dispositivi per lavarsi le mani
 1 Vicino a ogni postazione di lavoro deve essere installato un lavandino.
 2 I lavandini devono essere provvisti di:
 
-7
-
 a.
 
 rubinetti:
@@ -1698,19 +1733,19 @@ c.
 
 apparecchi igienici per asciugarsi le mani; gli asciugamani da usare una sola
 volta devono essere impilati in un distributore; deve essere disponibile un recipiente per gli asciugamani usati.
+23
+
+817.190
+7
+
+Polizia delle derrate alimentari e degli oggetti d'uso e consumo
 
 Lavaggio e disinfezione degli utensili
 
 Per il lavaggio e la disinfezione degli utensili che entrano in contatto con le carcasse
 e i prodotti della macellazione, in particolare per i coltelli e le seghe, devono essere
 disponibili dispositivi adeguati vicino alle postazioni di lavoro.
-
-23
-
-817.190
 8
-
-Polizia delle derrate alimentari e degli oggetti d'uso e consumo
 
 Attrezzature ed utensili
 
@@ -1730,15 +1765,16 @@ carcasse e i prodotti della macellazione.
 carcasse e prodotti della macellazione imballati.
 9
 
-Eliminazione dei rifiuti
+Eliminazione dei sottoprodotti di origine animale
 
 1 Ogni macello deve disporre di installazioni ineccepibili dal profilo igienico per
 
-l’eliminazione di rifiuti solidi e liquidi.
+l’eliminazione dei sottoprodotti di origine animale solidi e liquidi.
 2 I locali, i recipienti, le condotte e i pozzi di scarico devono essere concepiti in
 
-modo che i rifiuti non contaminino le carcasse e i prodotti della macellazione.
-3 Per la raccolta dei rifiuti di origine animale devono essere disponibili:
+modo che i sottoprodotti di origine animale non contaminino le carcasse e i prodotti
+della macellazione.
+3 Per la raccolta dei sottoprodotti di origine animale devono essere disponibili:
 
 a.
 
@@ -1746,22 +1782,45 @@ recipienti a tenuta stagna, resistenti e facili da pulire; o
 
 b.
 
-un locale apposito, refrigerato, per grandi quantità o per il deposito temporaneo dei rifiuti che non vengono rimossi giornalmente.
+un locale apposito per grandi quantità o per il deposito temporaneo.
 
-4 I recipienti e i locali per collocare rifiuti di origine animale devono essere chiusi a
-chiave per evitare qualsiasi prelevamento non autorizzato. Un’iscrizione deve indicare che all’interno si trovano rifiuti.
+4 I recipienti e i locali per collocare sottoprodotti di origine animale devono poter
+
+essere chiusi a chiave per evitare qualsiasi prelevamento non autorizzato.
+Un’iscrizione deve indicare che all’interno si trovano sottoprodotti di origine animale. Questi ultimi devono essere refrigerati se non vengono rimossi giornalmente.
 5 Nell’area del macello deve essere disponibile un luogo recintato per il deposito dei
 
 prodotti del metabolismo (letame, contenuti del rumine, dello stomaco e dell’intestino), se essi non sono evacuati giornalmente. Questo luogo deve essere concepito
 in modo tale che le carcasse e i prodotti della macellazione non subiscano influssi
 dannosi. Esso deve essere provvisto di una protezione contro gli uccelli e gli animali
 indesiderabili e di un drenaggio.
+10
 
+Acque reflue
+
+1 Allo scopo di separare le sostanze solide dalle acque reflue, i macelli devono essere
+
+dotati di un impianto per la pre-depurazione delle acque reflue (impianto di flottazione o di filtrazione) oppure di scarichi nel pavimento coperti da griglie con una
+grandezza massima delle maglie di 1 cm2.
 24
+
+Igiene delle carni
 
 817.190
 
-Igiene delle carni
+2 Le sostanze solide ritenute devono essere eliminate conformemente all’ordinanza
+
+del 23 giugno 200430 concernente l’eliminazione dei sottoprodotti di origine animale.
+
+30
+
+RS 916.441.22
+
+25
+
+817.190
+
+Polizia delle derrate alimentari e degli oggetti d'uso e consumo
 
 Allegato 1.2
 
@@ -1800,6 +1859,8 @@ alla consegna delle carni, che consenta di evitare alterazioni dovute alla polve
 Dotazione di base
 
 1 Le grandi aziende devono disporre di locali separati per:
+
+26
 
 a.
 
@@ -1840,18 +1901,17 @@ il personale (spogliatoi, servizi);
 
 k.
 
-l’eliminazione dei rifiuti di origine animale;
+l’eliminazione dei sottoprodotti di origine animale;
 
 l.
 
 i controlli e i provvedimenti ufficiali.
 
-25
+Igiene delle carni
 
-817.190
 3
 
-Polizia delle derrate alimentari e degli oggetti d'uso e consumo
+817.190
 
 Infrastrutture per il personale
 
@@ -1878,11 +1938,11 @@ lavandini equipaggiati conformemente all’allegato 1.1 numero 6; sono ammessi d
 
 apposito nel macello.
 
-26
+27
 
 817.190
 
-Igiene delle carni
+Polizia delle derrate alimentari e degli oggetti d'uso e consumo
 
 Allegato 1.3
 
@@ -1910,7 +1970,7 @@ uno spogliatoio e servizi che non abbiano accesso diretto al macello;
 
 e.
 
-recipienti per l’eliminazione dei rifiuti di origine animale.
+recipienti per l’eliminazione dei sottoprodotti di origine animale.
 
 2 I locali di cui al capoverso 1 lettere b, c e d possono trovarsi anche fuori dal ma-
 
@@ -1919,11 +1979,11 @@ cello.
 
 La distanza tra le pareti opposte deve essere di almeno 3,5 m.
 
-27
+28
 
 817.190
 
-Polizia delle derrate alimentari e degli oggetti d'uso e consumo
+Igiene delle carni
 
 Allegato 1.4
 
@@ -1995,9 +2055,6 @@ Locali e dispositivi per i controlli e i provvedimenti ufficiali
 1 Per l’esecuzione dei controlli e dei provvedimenti ufficiali, devono essere a dispo-
 
 sizione i locali e i dispositivi seguenti:
-
-28
-
 a.
 
 un locale sanitario di stabulazione chiudibile a chiave o un settore separabile
@@ -2012,10 +2069,11 @@ c.
 nelle aziende dotate di guidovie ad avanzamento automatico, un binario che
 inizi alla postazione di controllo per la deviazione delle carcasse sulle quali
 devono essere svolti ulteriori controlli;
-
-Igiene delle carni
+29
 
 817.190
+
+Polizia delle derrate alimentari e degli oggetti d'uso e consumo
 
 d.
 
@@ -2059,6 +2117,9 @@ Per svuotare gli stomaci e gli intestini è necessario un locale o un settore sp
 Ulteriori dispositivi
 
 Sono necessari i seguenti dispositivi:
+
+30
+
 a.
 
 un dispositivo per pulire i mezzi di trasporto degli animali;
@@ -2071,12 +2132,9 @@ c.
 
 nel locale frigorifero, un dispositivo per la conservazione separata di carcasse e parti confiscate.
 
-29
+Igiene delle carni
 
 817.190
-
-Polizia delle derrate alimentari e degli oggetti d'uso e consumo
-
 Allegato 1.5
 
 Requisiti particolari: volatili da cortile
@@ -2106,11 +2164,12 @@ avere porte a chiusura automatica.
 
 spogliatoio e servizi separati.
 
-30
-
-Igiene delle carni
+31
 
 817.190
+
+Polizia delle derrate alimentari e degli oggetti d'uso e consumo
+
 Allegato 2
 (art. 24)
 
@@ -2140,7 +2199,8 @@ c.
 lavarsi accuratamente le mani:
 1. prima di iniziare e di riprendere il lavoro;
 2. ogni volta che si sono insudiciate;
-3. dopo essere entrati in contatto con animali malati, carcasse o parti di animali malati macellati.
+3. dopo essere entrati in contatto con animali malati, carcasse o parti di
+animali malati macellati.
 
 2 Nei luoghi di lavoro è vietato mangiare, bere o fumare.
 3 Queste prescrizioni si applicano per analogia ai visitatori del macello.
@@ -2169,21 +2229,21 @@ segnatamente i coltelli e le seghe, ogniqualvolta sono stati insudiciati.
 di un animale o se si sono accumulati materiali che possono essere portatori di agenti
 patogeni, il posto di lavoro deve essere pulito accuratamente e, se del caso, disinfettato prima di riprendere il lavoro.
 
-31
+32
+
+Igiene delle carni
 
 817.190
-
-Polizia delle derrate alimentari e degli oggetti d'uso e consumo
 
 3 Durante la pulizia di attrezzature, utensili e grembiuli occorre assicurarsi che le
 
 carcasse e i prodotti della macellazione o altre derrate alimentari non siano insudiciati.
 
-32
+33
 
 817.190
 
-Igiene delle carni
+Polizia delle derrate alimentari e degli oggetti d'uso e consumo
 
 Allegato 2.2
 
@@ -2232,8 +2292,7 @@ c.
 
 devono essere asportate, se del caso, conformemente alle disposizioni relative al modo di calcolo del peso di macellazione.
 
-2 Conformemente all’articolo 122 dell’ordinanza del 1° marzo 199524 sulle derrate
-
+2 Conformemente all’articolo 122 dell’ordinanza del 1° marzo 199531 sulle derrate
 alimentari non sono ammessi come derrate alimentari:
 
 3
@@ -2267,15 +2326,15 @@ Misure d’igiene
 1 Gli animali devono essere dissanguati.
 2 Le carcasse devono essere scuoiate o depilate e in seguito eviscerate.
 
-24
+31
+
+34
 
 RS 817.02
 
-33
+Igiene delle carni
 
 817.190
-
-Polizia delle derrate alimentari e degli oggetti d'uso e consumo
 
 3 Si può rinunciare a scuoiare teste e zampe, qualora siano adottati provvedimenti
 
@@ -2308,11 +2367,12 @@ prima del controllo delle carni.
 
 È invece consentito scottare i suini e spruzzarli immediatamente dopo la scottatura.
 
-34
-
-Igiene delle carni
+35
 
 817.190
+
+Polizia delle derrate alimentari e degli oggetti d'uso e consumo
+
 Allegato 2.3
 
 Prescrizioni d’igiene particolari: volatili da cortile e selvaggina
@@ -2328,29 +2388,28 @@ Selvaggina
 
 La selvaggina deve essere eviscerata il più presto possibile e refrigerata.
 
-35
+36
+
+Igiene delle carni
 
 817.190
-
-Polizia delle derrate alimentari e degli oggetti d'uso e consumo
-
 Allegato 3
 
 Diritto vigente: abrogazione e modificazione
-1. L’ordinanza federale dell’11 ottobre 195725 concernente l’ispezione delle carni è
+1. L’ordinanza federale dell’11 ottobre 195732 concernente l’ispezione delle carni è
 abrogata, esclusi gli articoli 35 capoverso 1, 35a, 35b primo e secondo periodo e
 113a.
-2. Il decreto del Consiglio federale del 10 gennaio 196426 concernente i rifugiati titolari del diploma federale di veterinaria è abrogato.
-3. L’ordinanza del 22 marzo 198927 concernente il mercato del bestiame da macello
+2. Il decreto del Consiglio federale del 10 gennaio 196433 concernente i rifugiati titolari del diploma federale di veterinaria è abrogato.
+3. L’ordinanza del 22 marzo 198934 concernente il mercato del bestiame da macello
 e l’approvvigionamento con carne è modificata come segue:
 Ingresso, secondo alinea
 ...
 Art. 94 cpv. 2bis
 ...
-4. L’ordinanza del 20 aprile 198828 concernente l’importazione, il transito e l’esportazione di animali e prodotti animali è modificata come segue:
+4. L’ordinanza del 20 aprile 198835 concernente l’importazione, il transito e l’esportazione di animali e prodotti animali è modificata come segue:
 Ingresso, secondo alinea
 ...
-5. L’ordinanza del 30 ottobre 198529 sulle tasse dell’Ufficio federale di veterinaria è
+5. L’ordinanza del 30 ottobre 198536 sulle tasse dell’Ufficio federale di veterinaria è
 modificata come segue:
 Ingresso, secondo alinea
 ...
@@ -2360,12 +2419,10 @@ Nuova sezione dopo l’articolo 20
 ...
 Nuova sezione dopo l’articolo 24
 ...
-25
-26
-27
-28
-29
-
+32
+33
+34
+35
 36
 
 [RU 1957 953, 1964 59, 1970 159, 1971 776, 1985 43, 1987 820 n. II 2, 1988 800 art. 89
@@ -2374,3 +2431,11 @@ n. 3, 1991 370 all. n. 8, 1993 920 art. 29 n. 2 3373 n. 2 all. 2. RU 1997 1121 n
 [RU 1989 588, 1993 901 all. n. 27, 1995 2050 5641, 1998 1537]
 RS 916.443.11. Le modificazioni qui appresso sono state inserite nel testo menzionato.
 RS 916. 472. Le modificazioni qui appresso sono state inserite nel testo menzionato.
+
+37
+
+817.190
+
+38
+
+Polizia delle derrate alimentari e degli oggetti d'uso e consumo
