@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998 (RVOV)"
 short: "RVOV"
 lang: "de"
-version: "2002-05-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20020515/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20020515-de-pdf-a.pdf"
+version: "2002-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20020601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20020601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verwaltungsorganisationsverordnung
 172.010.1
 
 (RVOV)
-vom 25. November 1998 (Stand am 25. Juni 2002)
+vom 25. November 1998 (Stand am 4. Juni 2002)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 24, 43 und 47 des Regierungs- und
@@ -817,8 +817,8 @@ vom 28. Juni 2000 (SR 172.212.1), Art. 13 der V über die Pflege des schweizeris
 Erscheinungsbildes im Ausland vom 25. Okt. 2000 (SR 194.11), Art. 12 Abs. 2 der
 Nachrichtendienstverordnung vom 4. Dez. 2000 (SR 510.291), Ziff. II der V vom 4. Dez.
 2000 (AS 2001 265), Art. 33 Ziff. 1 der Organisationsverordnung für das Eidgenössische
-Finanzdepartement vom 11. Dez. 2000 (SR 172.215.1), Art. 13 Ziff. 1 der Organisationsverordnung für das Schweizerische Heilmittelinstitut vom 28. Sept. 2001 (SR 812.216),
-Ziff. II der V vom 10. April 2002 (AS 2002 1155) und 1. Mai 2002 (AS 2002 1453).
+Finanzdepartement vom 11. Dez. 2000 (SR 172.215.1), Art. 13 Ziff. 1 der Organisationsverordnung für das Schweizerische Heilmittelinstitut vom 28. Sept. 2001 (SR 812.216)
+und Ziff. II der V vom 10. April 2002, in Kraft seit 1. Juni 2002 (AS 2002 1155).
 
 Regierungs- und Verwaltungsorganisationsverordnung
 
@@ -1047,10 +1047,10 @@ Generalsekretariat
 Secrétariat général
 Segreteria generale
 Secretariat general
-Direktion für Sicherheitspolitik
-Direction de la politique de sécurité
-Direzione della politica di sicurezza
-Direcziun da la politica da securezza
+Bundesamt für Landestopographie
+Office fédéral de la topographie
+Ufficio federale di topografia
+Uffizi federal da topografia
 Oberauditorat
 Office de l’auditeur en chef
 Ufficio dell’uditore in capo
@@ -1197,10 +1197,6 @@ Bundesamt für Armeematerial und Bauten
 Office fédéral du matériel d’armée et des constructions
 Ufficio federale del materiale dell’esercito e delle costruzioni
 Uffizi federal per material d’armada ed edifizis
-Bundesamt für Landestopographie
-Office fédéral de la topographie
-Ufficio federale di topografia
-Uffizi federal da topografia
 2. Verwaltungseinheiten der dezentralen Bundesverwaltung:
 Keine
 
