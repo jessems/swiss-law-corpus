@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/510"
 title: "Loi fédérale du 6 octobre 2000 sur la partie générale du droit des assurances sociales (LPGA)"
 short: "LPGA"
 lang: "fr"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/510/20030101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-510-20030101-fr-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/510/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-510-20040101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
