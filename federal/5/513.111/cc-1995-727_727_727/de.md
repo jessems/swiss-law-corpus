@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/727_727_727"
 title: "Verordnung des VBS vom 19. Dezember 1994 über die Organisation der Armee (VOA-VBS)"
 short: "VOA-VBS"
 lang: "de"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/727_727_727/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-727_727_727-20010101-de-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/727_727_727/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-727_727_727-20020101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ des VBS1 über die Organisation der Armee
 513.111
 
 (VOA-VBS)
-vom 19. Dezember 1994 (Stand am 19. Dezember 2000)
+vom 19. Dezember 1994 (Stand am 28. Dezember 2001)
 
 Das Departement für Verteidigung, Bevölkerungsschutz und Sport,
 gestützt auf die Artikel 4 Absatz 2, 5 Absatz 3, 9 Absatz 2, 12 Absatz 2, 16, 18
@@ -76,8 +76,7 @@ die Formation nicht Teil eines Truppenkörpers ist;
 
 b.
 
-aus räumlichen Gründen eine Abkommandierung für den Einsatz nicht
-sichergestellt ist.
+aus räumlichen Gründen eine Abkommandierung für den Einsatz nicht sichergestellt ist.
 
 3 Fahrzeuge für die Versorgung und ihr Personal sowie Material im allgemeinen sind
 
@@ -201,10 +200,9 @@ Grenzen der Mobilmachungsplätze
 
 festgelegt.
 
-2 Der
+2 Der Generalstabschef kann die Grenzziehung im Umfang einzelner Gemeinden än-
 
-Generalstabschef kann die Grenzziehung im Umfang einzelner Gemeinden
-ändern.
+dern.
 
 3
 4
@@ -649,4 +647,4 @@ Anhänge30
 10
 
 Die Anhänge 1–6 und ihre Änd. werden in der AS nicht veröffentlicht (siehe AS 1995
-727, 1996 248, 1997 150 719 2830, 1999 886, 2000 92 2861).
+727, 1996 248, 1997 150 719 2830, 1999 886, 2000 92 2861, 2001 3334).

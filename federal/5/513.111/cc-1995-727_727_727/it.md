@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/727_727_727"
 title: "Ordinanza del DDPS del 19 dicembre 1994 sull'organizzazione dell'esercito (OOE-DDPS)"
 short: "OOE-DDPS"
 lang: "it"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/727_727_727/20010101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-727_727_727-20010101-it-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/727_727_727/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-727_727_727-20020101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’organizzazione dell’esercito
 513.111
 
 (OOE-DDPS)
-del 19 dicembre 1994 (Stato 19 dicembre 2000)
+del 19 dicembre 1994 (Stato 28 dicembre 2001)
 
 Il Dipartimento federale della difesa, della protezione della popolazione e dello
 sport,2
@@ -444,7 +444,8 @@ Non pubblicata nella RU.
 
 Organizzazione dell’esercito
 
-Sezione 6: Gestione dell’effettivo del personale dell’esercito e della riserva di personale18
+Sezione 6: Gestione dell’effettivo del personale dell’esercito e della
+riserva di personale18
 Art. 24
 
 Necessità di sostituzione
@@ -637,7 +638,7 @@ Appendici31
 31
 
 Le appendici 1 a 6 e le loro modificazioni non sono pubblicate nella RS (vedi RU 1995
-727, 1996 248, 1997 150 719 2830, 1999 886, 2000 92 2861).
+727, 1996 248, 1997 150 719 2830, 1999 886, 2000 92 2861, 2001 3334).
 
 11
 

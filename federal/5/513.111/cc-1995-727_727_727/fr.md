@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/727_727_727"
 title: "Ordonnance du DDPS du 19 décembre 1994 sur l'organisation de l'armée (OOA-DDPS)"
 short: "OOA-DDPS"
 lang: "fr"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/727_727_727/20010101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-727_727_727-20010101-fr-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/727_727_727/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-727_727_727-20020101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,17 +16,21 @@ sur l’organisation de l’armée
 513.111
 
 (OOA- DDPS)
-du 19 décembre 1994 (Etat le 19 décembre 2000)
+du 19 décembre 1994 (Etat le 28 décembre 2001)
 
 Le Département fédéral de la défense, de la protection de la population et des
 sports,
-vu les articles 4, 2e alinéa, 5, 3e alinéa, 9, 2e alinéa, 12, 2e alinéa, 16, 18, 2e alinéa,
-22, 1er alinéa, 34, 51, 1er alinéa, et 54, 3e alinéa, de l’ordonnance du Conseil fédéral
-du 16 novembre 19942 sur l’organisation de l’armée (OOA),
+vu les art. 4, al. 2, 5, al. 3, 9, al. 2, 12, al. 2, 16, 18, al. 2, 22, al. 1, 34, 51, al. 1, et
+54, al. 3, de l’ordonnance du Conseil fédéral du 16 novembre 19942 sur
+l’organisation de l’armée (OOA),
 arrête:
 
-Chapitre premier: Dispositions générales
-Section 1: Principe
+Chapitre 1
+Section 1
+
+Dispositions générales
+Principe
+
 Art. 1
 
 Collaboration
@@ -34,7 +38,7 @@ Collaboration
 Tous les services des cantons et de la Confédération collaborent à la planification, à
 la préparation et à l’application de mesures relevant de l’organisation de l’armée.
 
-Section 2:
+Section 2
 
 Principes d’organisation
 
@@ -172,7 +176,7 @@ l’insertion dans l’organisation du commandement.
 
 3 L’importance de la fonction peut être prise en considération à titre complémentaire
 
-par rapport aux critères prévus au 2e alinéa.
+par rapport aux critères prévus à l’al. 2.
 4 A titre exceptionnel, les officiers et les sous-officiers peuvent se voir confier une
 
 fonction pour laquelle le grade prévu dans les tableaux d’effectif réglementaire est
@@ -185,8 +189,12 @@ En cas de modification de l’organisation de l’armée, en cas d’attribution
 en cas de compensation des effectifs, on veillera à ce que chaque canton conserve
 son contingent de troupes propres.
 
-Chapitre 2: Dispositions particulières
-Section 1: Prescriptions d’organisation
+Chapitre 2
+Section 1
+
+Dispositions particulières
+Prescriptions d’organisation
+
 Art. 12
 
 Rapports de subordination particuliers de certaines formations
@@ -250,7 +258,7 @@ formations fédérales.
 
 2 L’organisation des corps de troupe et des formations (OCTF) est réglée à l’appendice 46 (tableaux d’effectif réglementaire).
 
-Section 2:
+Section 2
 
 Incorporations
 
@@ -376,7 +384,7 @@ au service territorial.
 3 Les divergences sur l’appartenance de tels spécialistes ou de tels aides de commandement à une arme ou à un service auxiliaire sont réglées par le Groupe du personnel de l’armée de l’Etat-major général. Avant de prendre sa décision, il consulte les
 organes militaires intéressés.11
 
-Section 3:
+Section 3
 
 Réserve de mobilisation
 
@@ -384,8 +392,8 @@ Art. 19
 
 Effectif de la réserve de mobilisation
 
-La réserve de mobilisation prévue à l’article 18, 2e alinéa, OOA, est fixée dans les
-tableaux d’effectif réglementaire de l’armée (appendice 4).
+La réserve de mobilisation prévue à l’art. 18, al. 2, OOA, est fixée dans les tableaux
+d’effectif réglementaire de l’armée (appendice 4).
 Art. 20
 
 Engagement de la réserve de mobilisation et des recrues en cas de
@@ -403,7 +411,7 @@ cours techniques.
 4 L’engagement et les rapports de subordination des écoles de recrues sont réglés de
 manière spéciale.
 
-Section 4:
+Section 4
 
 Militaires féminins
 
@@ -431,10 +439,10 @@ O du DDPS
 
 l’armée, et qu’il soit désigné pour s’occuper, dans le cadre d’une double fonction,
 des intérêts des femmes incorporées.13
-3 A titre exceptionnel et après consultation préalable du chef des femmes dans l’armée, la double fonction prévue au 2e alinéa peut être exercée par le militaire féminin
-qui occupe le rang le plus élevé au sein d’une Grande Unité.14
+3 A titre exceptionnel et après consultation préalable du chef des femmes dans l’armée, la double fonction prévue à l’al. 2 peut être exercée par le militaire féminin qui
+occupe le rang le plus élevé au sein d’une Grande Unité.14
 
-Section 5:
+Section 5
 
 Réserve de personnel
 
@@ -452,7 +460,7 @@ Responsabilité de la troupe
 La troupe n’est pas déchargée de sa responsabilité en ce qui concerne sa propre protection, le maintien de l’état de préparation, l’approvisionnement et les autres tâches
 de ce genre.
 
-Section 6:
+Section 6
 
 Gestion de l’effectif de l’armée et de la réserve
 de personnel17
@@ -542,13 +550,7 @@ e.21 l’ensemble des mesures de compensation et de mutation concernant la rése
 2 Les mesures de compensation et de mutation sont en principe planifiées chaque
 
 année. Elles prennent effet au 1er janvier de l’année suivante.
-3 Les militaires ci-après ne sont pas incorporés et transférés selon le 1er alinéa, lettre d:
-
-19
-20
-21
-
-8
+3 Les militaires ci-après ne sont pas incorporés et transférés selon l’al. 1, let. d:
 
 a.
 
@@ -566,6 +568,16 @@ c.
 les autres spécialistes déjà incorporés dont les connaissances particulières ne
 justifient pas une réincorporation ou un transfert.
 
+4 Le fait d’avoir des connaissances particulières ne donne pas aux militaires le droit
+d’être réincorporés ou transférés; les besoins des formations de la Confédération et
+des cantons sont le seul élément déterminant en la matière.
+
+19
+20
+21
+
+8
+
 Nouvelle teneur selon le ch. I de l’O de DMF du 5 déc. 1995 (RO 1996 248).
 Nouvelle teneur selon le ch. I de l’O de DMF du 5 déc. 1995 (RO 1996 248).
 Introduite par le ch. I de l’O de DMF du 5 déc. 1995 (RO 1996 248).
@@ -574,11 +586,10 @@ Introduite par le ch. I de l’O de DMF du 5 déc. 1995 (RO 1996 248).
 
 O du DDPS
 
-4 Le fait d’avoir des connaissances particulières ne donne pas aux militaires le droit
-d’être réincorporés ou transférés; les besoins des formations de la Confédération et
-des cantons sont le seul élément déterminant en la matière.
+Chapitre 3
 
-Chapitre 3: Dispositions finales
+Dispositions finales
+
 Art. 26
 
 Abrogation du droit en vigueur
@@ -618,10 +629,11 @@ Art. 28
 
 Entrée en vigueur
 
-1 La présente ordonnance entre en vigueur, à l’exclusion de l’article 14, le 1er janvier
+1 La présente ordonnance entre en vigueur, à l’exclusion de l’art. 14, le 1er janvier
 
 1995.
-2 L’article 14 entre en vigueur conjointement avec la nouvelle organisation des troupes de mobilisation le 1er janvier 1997.
+2 L’art. 14 entre en vigueur conjointement avec la nouvelle organisation des troupes
+de mobilisation le 1er janvier 1997.
 
 22
 23
@@ -654,4 +666,4 @@ Appendices30
 10
 
 Les appendices 1 à 6 et leurs modifications ne sont pas publiés au RO (voir RO 1995
-727, 1996 248, 1997 150 719 2830, 1999 886, 2000 92 2861).
+727, 1996 248, 1997 150 719 2830, 1999 886, 2000 92 2861, 2001 3334).
