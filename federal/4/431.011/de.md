@@ -4,8 +4,8 @@ sr: "431.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2093_2093_2093"
 title: "Verordnung vom 30. Juni 1993 über die Organisation der Bundesstatistik"
 lang: "de"
-version: "2000-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2093_2093_2093/20000401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2093_2093_2093-20000401-de-pdf-a.pdf"
+version: "2003-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2093_2093_2093/20031001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2093_2093_2093-20031001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 431.011
 
-vom 30. Juni 1993 (Stand am 16. Mai 2000)
+vom 30. Juni 1993 (Stand am 21. Oktober 2003)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 25 Absatz 1 des Bundesstatistikgesetzes vom 9. Oktober 19921
@@ -133,8 +133,7 @@ und Terminologien;
 
 d.
 
-die Auswertung zu statistischen Zwecken von administrativen Daten,
-Registern und von Daten aus Beobachtungs- und Messnetzen;
+die Auswertung zu statistischen Zwecken von administrativen Daten, Registern und von Daten aus Beobachtungs- und Messnetzen;
 
 e.
 
@@ -165,8 +164,9 @@ Mehrjahresprogramm
 
 1 Das Mehrjahresprogramm enthält die Ziele und Prioritäten der Statistikpolitik des
 
-Bundes während der Legislaturperiode. Es umfasst auch Angaben über Massnahmen, welche die Belastung der an Erhebungen mitwirkenden Kreise begrenzen, über
-die benötigten finanziellen und personellen Mittel und über die internationale Zusammenarbeit.
+Bundes während der Legislaturperiode. Es umfasst auch Angaben über Massnahmen,
+welche die Belastung der an Erhebungen mitwirkenden Kreise begrenzen, über die
+benötigten finanziellen und personellen Mittel und über die internationale Zusammenarbeit.
 
 2
 
@@ -175,8 +175,8 @@ die benötigten finanziellen und personellen Mittel und über die internationale
 [AS 1979 114, 1983 170, 1985 699, 1987 226 Ziff. II 2 808, 1989 2116, 1990 3 Art. 1
 1530 Ziff. II 1 1587 Art. 1, 1991 362 Ziff. I, 1992 288 Anhang Ziff. 2 510 581 Anhang
 Ziff. 2, 1993 1770, 1995 978 4362 Art. 1, 1996 1486; SR 151.1 Anhang Ziff. 1,
-172.010.18 Art. 1, 172.010.31 Anhang Ziff. 1, 251 Anhang Ziff. 1, 510.10 Anhang Ziff.
-2, 531 Art. 59 Ziff. 2. SR 172.010 Art. 63]
+172.010.18 Art. 1, 172.010.31 Anhang Ziff. 1, 251 Anhang Ziff. 1, 510.10 Anhang Ziff. 2,
+531 Art. 59 Ziff. 2. SR 172.010 Art. 63]
 
 Organisation der Bundesstatistik
 
@@ -191,7 +191,6 @@ sicherzustellen.
 möglich die Informationsbedürfnisse der Kantone, der Gemeinden, der Wissenschaft,
 der Privatwirtschaft, der Sozialpartner und der internationalen Organisationen.
 4 Die Statistikproduzenten des Bundes liefern dem Bundesamt Informationen über
-
 Ziel, Inhalt und Art der geplanten statistischen Arbeiten sowie eine Aufstellung der
 vorgesehenen Ressourcen.
 5 Wird eine neue statistische Arbeit, eine grundlegende Änderung oder die Aufhe-
@@ -236,8 +235,7 @@ Mehrjahresprogramms und die Situation und Entwicklung der amtlichen Statistik de
 Schweiz zuhanden des Bundesrates.
 4 Sie kann für die Behandlung von spezifischen Geschäften Subkommissionen bilden
 
-und Experten beiziehen. Rechtsstellung, Amtsdauer und Entschädigung der
-Mitglieder der Kommission richten sich nach den Vorschriften über die ausserparlamentarischen Kommissionen.
+und Experten beiziehen. Rechtsstellung, Amtsdauer und Entschädigung der Mitglieder der Kommission richten sich nach den Vorschriften über die ausserparlamentarischen Kommissionen.
 5 Die Kommission besteht aus höchstens 25 Mitgliedern und tritt in der Regel zwei-
 
 mal im Jahr zusammen. Das Sekretariat der Kommission wird vom Bundesamt geführt.
@@ -294,9 +292,8 @@ Koordination
 
 grundlegenden Änderungen und vor der Aufhebung von statistischen Arbeiten nach
 Artikel 3 Absatz 2 Buchstaben a–c zu konsultieren. Das Bundesamt muss ebenfalls
-vor der Schaffung, vor grundlegenden Änderungen und vor der Aufhebung von
-administrativen Datensammlungen und Registern des Bundes, welche für die
-Zwecke der Bundesstatistik geeignet sind, konsultiert werden.
+vor der Schaffung, vor grundlegenden Änderungen und vor der Aufhebung von administrativen Datensammlungen und Registern des Bundes, welche für die Zwecke
+der Bundesstatistik geeignet sind, konsultiert werden.
 2 Das Bundesamt berät die Statistikproduzenten des Bundes sowie die regionalen
 statistischen Ämter in statistischen Angelegenheiten. Es bietet ihnen eine entsprechende statistische Aus- und Weiterbildung an.
 3 Das Bundesamt kann zwecks Koordination und Harmonisierung der Bundesstati-
@@ -323,19 +320,19 @@ Organisation der Bundesstatistik
 5 Das Bundesamt koordiniert die Beziehungen des Bundes zu internationalen Orga-
 
 nisationen im Bereich der Statistik. Es stellt zudem den Datenaustausch der Bundesstatistik mit den zuständigen internationalen Organisationen sicher, sofern er nicht
-durch andere Statistikproduzenten des Bundes gewährleistet wird. Der Datenaustausch über Netzwerke geschieht in Zusammenarbeit mit dem Bundesamt für Informatik.
+durch andere Statistikproduzenten des Bundes gewährleistet wird. Der Datenaustausch über Netzwerke geschieht in Zusammenarbeit mit dem Bundesamt für Informatik und Telekommunikation4.
 Art. 10
 
 Datenschutz und Datensicherheit
 
 1 Für die Gewährleistung des Datenschutzes gelten neben den Bestimmungen des
 
-Gesetzes und der Verordnung vom 30. Juni 19934 über die Durchführung von statistischen Erhebungen des Bundes auch die Bestimmungen des Datenschutzgesetzes
-vom 19. Juni 19925 und der Datenschutzverordnung vom 14. Juni 19936.
+Gesetzes und der Verordnung vom 30. Juni 19935 über die Durchführung von statistischen Erhebungen des Bundes auch die Bestimmungen des Datenschutzgesetzes
+vom 19. Juni 19926 und der Datenschutzverordnung vom 14. Juni 19937.
 2 Für die Gewährleistung der Datensicherheit gelten neben den Bestimmungen des
+Gesetzes auch die der Bundesinformatikverordnung vom 26. September 20038 und
+der Datenschutzverordnung zum Bundesgesetz über den Datenschutz.9
 
-Gesetzes auch die des Abschnitts über die Informatiksicherheit in der Bundesinformatikverordnung vom 23. Februar 20007 sowie die der Verordnung vom
-14. Juni 19938 zum Bundesgesetz über den Datenschutz.9
 Art. 11
 
 Diffusion
@@ -343,8 +340,7 @@ Diffusion
 1 Die Statistikproduzenten des Bundes veröffentlichen die wichtigsten statistischen
 
 Ergebnisse und Grundlagen durch geeignete Medien wie Pressemitteilungen, Publikationen, maschinell lesbare Datenträger und Datenbanken. Sie unterhalten nach
-Möglichkeit einen Auskunftsdienst. Zusätzliche Dienstleistungen können gegen
-Entgelt erbracht werden.
+Möglichkeit einen Auskunftsdienst. Zusätzliche Dienstleistungen können gegen Entgelt erbracht werden.
 2 Das Bundesamt stellt nach vorgängiger Vereinbarung seine für die Diffusion not-
 
 wendigen Einrichtungen auch den Statistikproduzenten des Bundes zur Verfügung.
@@ -368,13 +364,13 @@ Diese Verordnung tritt am 1. August 1993 in Kraft.
 8
 9
 
+Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
 SR 431.012.1
 SR 235.1
 SR 235.11
 SR 172.010.58
-SR 235.11
-Fassung gemäss Anhang Ziff. II 8 der Bundesinformatikverordnung vom 23. Febr. 2000,
-in Kraft seit 1. April 2000 (SR 172.010.58).
+Fassung gemäss Anhang Ziff. II 2 der Bundesinformatikverordnung vom 26. Sept. 2003
+(SR 172.010.58).
 
 5
 
