@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1949/228_232_233"
 title: "Vollziehungsverordnung vom 1. März 1949 zum Bundesgesetz über Aufenthalt und Niederlassung der Ausländer (ANAV)"
 short: "ANAV"
 lang: "de"
-version: "2002-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1949/228_232_233/20020601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1949-228_232_233-20020601-de-pdf-a.pdf"
+version: "2004-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1949/228_232_233/20040601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1949-228_232_233-20040601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,40 +17,41 @@ Niederlassung der Ausländer
 142.201
 
 (ANAV)1
-vom 1. März 1949 (Stand am 16. Juli 2002)
+vom 1. März 1949 (Stand am 30. März 2004)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 25 des Bundesgesetzes vom 26. März 19312 über Aufenthalt und
 Niederlassung der Ausländer (im folgenden Gesetz genannt),
 beschliesst:
-
 Art. 1
 Anwesenheit bis
 zum Entscheid
-über die Bewilligung
+über die
+Bewilligung
 
 1 Der rechtmässig eingereiste Ausländer darf sich während der für ihn
 
 geltenden Anmeldefrist ohne besondere behördliche Bewilligung in
 der Schweiz aufhalten, ebenso nach richtig erfolgter Anmeldung bis
 zum Entscheid über das mit ihr einzureichende Gesuch um Bewilligung von Aufenthalt oder Niederlassung ...3. Vorbehalten bleiben im
-Einzelfall getroffene abweichende Verfügungen der zuständigen Behörden.
+Einzelfall getroffene abweichende Verfügungen der zuständigen
+Behörden.
 2 Rechtmässig ist die Einreise, wenn die Vorschriften über den Besitz
 
 von Ausweisschriften, das Visum, die Grenzkontrolle usw., beobachtet
 worden sind und der Einreise nicht ein persönliches Verbot, wie Ausweisung, Einreisesperre, Einreisebeschränkung, entgegenstand.
 Art. 2
-An- und Abmeldung
+An- und
+Abmeldung
 
-1 Der Ausländer unterliegt der Anmeldepflicht (Art. 2 Abs. 1 des Ge-
+1 Der
 
-setzes), der Gastgeber der Meldepflicht (Art. 2 Abs. 2 des Gesetzes);
-die Erfüllung der einen befreit nicht von der andern. Gastgeber ist, wer
-einer Person, die nicht in seinem Dienst steht (Art. 3 Abs. 2 dieser
-Verordnung), Unterkunft gewährt. Wer dies gegen Entgelt tut, ist zur
-Meldung aller Ausländer verpflichtet, wer es ohne Entgelt tut, braucht
-die in der Schweiz niedergelassenen Ausländer nicht zu melden, sofern
-nicht strengere kantonale Vorschriften bestehen. Der Ausländer ist
+Ausländer unterliegt der Anmeldepflicht (Art. 2 Abs. 1 des
+Gesetzes), der Gastgeber der Meldepflicht (Art. 2 Abs. 2 des Gesetzes); die Erfüllung der einen befreit nicht von der andern. Gastgeber
+ist, wer einer Person, die nicht in seinem Dienst steht (Art. 3 Abs. 2
+dieser Verordnung), Unterkunft gewährt. Wer dies gegen Entgelt tut,
+ist zur Meldung aller Ausländer verpflichtet, wer es ohne Entgelt tut,
+braucht die in der Schweiz niedergelassenen Ausländer nicht zu melden, sofern nicht strengere kantonale Vorschriften bestehen. Der Aus-
 
 AS 1949 I 228
 1
@@ -60,7 +61,7 @@ von Entscheidungsbefugnissen in der Bundesverwaltung, in Kraft seit 1. Aug. 1996
 2
 SR 142.20
 3
-Ausdruck aufgehoben durch Art. 57 Abs.2 der V vom 6. Okt. 1986 über die Begrenzung
+Ausdruck aufgehoben durch Art. 57 Abs. 2 der V vom 6. Okt. 1986 über die Begrenzung
 der Zahl der Ausländer (BVO – SR 823.21). Diese Änderung ist im ganzen Erlass
 berücksichtigt.
 
@@ -70,10 +71,12 @@ berücksichtigt.
 
 Bürgerrecht. Niederlassung. Aufenthalt
 
-verpflichtet, dem Gastgeber zuhanden der Behörde die für die Meldung erforderlichen Angaben wahrheitsgetreu zu machen.
+länder ist verpflichtet, dem Gastgeber zuhanden der Behörde die für
+die Meldung erforderlichen Angaben wahrheitsgetreu zu machen.
 2 Die Anmelde- und die Meldepflicht sind, nach der Einreise, auch
 
-dann zu erfüllen, wenn der Ausländer vom Ausland her eine Aufenthalts- oder Niederlassungsbewilligung ... nachgesucht hat und ihm eine solche zugesichert worden ist.
+dann zu erfüllen, wenn der Ausländer vom Ausland her eine Aufenthalts- oder Niederlassungsbewilligung ... nachgesucht hat und ihm
+eine solche zugesichert worden ist.
 3 Verhältnismässig
 
 kurze Abwesenheit im Ausland unterbricht die
@@ -86,12 +89,18 @@ Schweiz anmeldepflichtig, ausser wenn die acht Tage Anwesenheit
 sich auf einen Zeitraum von mehr als 90 Tagen verteilen (Art. 22
 Abs. 1 dieser Verordnung).
 5 Journalisten, die nicht zur Übersiedlung eingereist sind, jedoch als
-Korrespondenten von Zeitungen, Zeitschriften, Presse- und Informationsagenturen mit Sitz im Ausland vorübergehend in der Schweiz tätig
-sind, unterstehen der Anmeldefrist von drei Monaten.
-6 Ausländer, die der dreimonatigen Anmeldepflicht unterstehen, werden, sofern sie eine Erwerbstätigkeit ausüben, die der achttägigen Anmeldepflicht unterliegt, erst anmeldepflichtig, wenn diese Tätigkeit im
-Zeitraum von 90 Tagen länger als acht Tage dauert. Ausländer, die im
-Bereich des Bauhaupt- und des Baunebengewerbes erwerbstätig sind,
-haben sich in jedem Fall vor Aufnahme der Erwerbstätigkeit anzumelden.4
+
+Korrespondenten von Zeitungen, Zeitschriften, Presse- und Informationsagenturen mit Sitz im Ausland vorübergehend in der Schweiz
+tätig sind, unterstehen der Anmeldefrist von drei Monaten.
+6 Ausländer, die der dreimonatigen Anmeldepflicht unterstehen, wer-
+
+den, sofern sie eine Erwerbstätigkeit ausüben, die der achttägigen
+Anmeldepflicht unterliegt, erst anmeldepflichtig, wenn sie diese Tätigkeit innerhalb eines Kalenderjahres länger als acht Tage ausüben.
+Ausländer, die im Bereich des Bauhaupt- und Baunebengewerbes, des
+Gastgewerbes, des Reinigungsgewerbes in Betrieben und Haushalten
+sowie des Überwachungs- und Sicherheitsdienstes erwerbstätig sind,
+haben sich in jedem Fall vor Aufnahme der Erwerbstätigkeit anzumelden. Auf Verlangen des Ausländers hat die Behörde den Eingang der
+Meldung zu bestätigen.4
 7 Wiederholt einreisende, der dreimonatigen Anmeldepflicht unterste-
 
 hende Ausländer haben sich, sofern ihre jeweiligen Aufenthalte drei
@@ -102,25 +111,27 @@ von acht Tagen. Grosshandelsreisende solcher Firmen (Art. 3 Abs. 1
 des BG vom 4. Okt. 19305 über die Handelsreisenden), die ausschliesslich in Gasthöfen oder Pensionen wohnen und nicht zur Übersiedlung eingereist sind, unterstehen jedoch der Anmeldefrist von drei
 Monaten, sofern zwischen der Schweiz und ihrem Heimatstaat ein
 Handelsvertrag besteht.
-9 Für Ausländer ohne anerkannte und gültige heimatliche Ausweispa-
 
-piere gilt stets die Anmeldefrist von acht Tagen.
-10 Wenn der Ausländer, der in einem Kanton eine Bewilligung besitzt,
-
-seinen Wohn- oder Aufenthaltsort in einen anderen Kanton verlegt, hat
 4
 5
 
 2
 
-Zweiter Satz eingefügt durch Art. 35 Ziff. 2 der V vom 22. Mai 2002 über die Einführung
-des freien Personenverkehrs (SR 142.203).
-SR 943.1
+Fassung gemäss Ziff. II 1 der V vom 18. Febr. 2004, in Kraft seit 1. Juni 2004
+(AS 2004 1569).
+[BS 10 219; AS 2000 2355 Anhang Ziff. 26. AS 2002 3080 Art. 20].Siehe heute das BG
+vom 23. März 2001 über das Gewerbe der Reisenden (SR 943.1).
 
 Aufenthalt und Niederlassung der Ausländer – VV
 
 142.201
 
+9 Für Ausländer ohne anerkannte und gültige heimatliche Ausweis-
+
+papiere gilt stets die Anmeldefrist von acht Tagen.
+10 Wenn der Ausländer, der in einem Kanton eine Bewilligung besitzt,
+
+seinen Wohn- oder Aufenthaltsort in einen anderen Kanton verlegt, hat
 er sich binnen acht Tagen am neuen Aufenthaltsort anzumelden (Art. 8
 Abs. 3 des Gesetzes).
 11 Bei Orts- oder Wohnungswechsel innerhalb des Kantons oder der
@@ -128,40 +139,39 @@ Gemeinde gelten die kantonalen oder Gemeindevorschriften über Anund Abmeldung.
 12 Der Ausländer, der eine Bewilligung besitzt oder besitzen sollte, ist
 verpflichtet, sich abzumelden, wenn er seinen Wohn- oder Aufenthaltsort in einen anderen Kanton verlegt oder wenn er aus der Schweiz
 wegzieht. Ausgenommen sind vorübergehend anwesende Ausländer,
-deren Tätigkeit sich ihrer Natur nach auf verschiedene Kantone erstreckt und eines festen Mittelpunktes entbehrt.
+deren Tätigkeit sich ihrer Natur nach auf verschiedene Kantone
+erstreckt und eines festen Mittelpunktes entbehrt.
 
 Art. 3
-Erwerbstätigkeit,
+Erwerbstätigkeit, 1 und 2 ...6
 insbesondere Stellensantritt
-
-1 und 2 ...6
 3 Bei unerlaubter Erwerbstätigkeit ist der Ausländer in der Regel zur
+
 Wiederausreise aus der Schweiz zu verhalten (Art. 17 Abs. 2 dieser
 Verordnung).
-4 Das Bundesamt für Ausländerfragen kann Weisungen erlassen in
-welchen Fällen Stellenantritt für ganz kurze Frist, wie z. B. ein Gastspiel, gleich der Ausübung von Erwerbstätigkeit ohne Stellenantritt zu
-behandeln ist.7
-5 ...8
+4 Das Bundesamt für Zuwanderung, Integration und Auswanderung7
+kann Weisungen erlassen in welchen Fällen Stellenantritt für ganz
+kurze Frist, wie z. B. ein Gastspiel, gleich der Ausübung von Erwerbstätigkeit ohne Stellenantritt zu behandeln ist.8
+5 ...9
 6 Der Ausländer, der eine andere als die ihm bewilligte Tätigkeit aus-
 
 üben will, z.B. als Bauhandlanger statt Maurer, als Bauschreiner statt
-Möbelschreiner, als Serviertochter statt Hausangestellte, als Flachmaler statt Dekorationsmaler usw., bedarf einer neuen Bewilligung, ebenso wenn er ohne den Beruf zu wechseln mit einer gewissen Regelmässigkeit eine Nebenbeschäftigung anderer Art aufnehmen will,
-zum Beispiel wenn eine Hausangestellte in der Wirtschaft beim Servieren aushilft, ein Schreiner sich auch mit Malerarbeiten befasst, ein
-Damencoiffeur auch als Herrencoiffeur tätig ist. Eine neue Bewilligung hat sich auch der im Anstellungsverhältnis arbeitende Ausländer
-zu beschaffen, wenn er zu einer Erwerbstätigkeit ohne Anstellung
-übergehen, also «sich selbständig machen» will.
-7 Dienstpersonal
-
-(auch Chauffeure, Krankenwärter usw.) mit anerkannten und gültigen heimatlichen Ausweispapieren, welches den
-Dienstherrn nur zu vorübergehendem Aufenthalt in die Schweiz be-
-
-6
+Möbelschreiner, als Serviertochter statt Hausangestellte, als Flachmaler statt Dekorationsmaler usw., bedarf einer neuen Bewilligung,
+ebenso wenn er ohne den Beruf zu wechseln mit einer gewissen
+Regelmässigkeit eine Nebenbeschäftigung anderer Art aufnehmen
+will, zum Beispiel wenn eine Hausangestellte in der Wirtschaft beim
+Servieren aushilft, ein Schreiner sich auch mit Malerarbeiten befasst,
+ein Damencoiffeur auch als Herrencoiffeur tätig ist. Eine neue Bewil6
 7
 
 8
 
+9
+
 Aufgehoben durch Art. 57 Abs. 2 der V vom 6. Okt. 1986 über die Begrenzung der Zahl
 der Ausländer, im ursprünglichen Wortlaut (AS 1986 1791).
+Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 4a der Publikationsverordnung vom 15. Juni 1998 (SR 170.512.1) angepasst. Die Anpassung wurde im
+ganzen Erlass vorgenommen.
 Fassung gemäss Ziff. I 31 der V vom 26. Juni 1996 über die Neuzuordnung von
 Entscheidungsbefugnissen in der Bundesverwaltung, in Kraft seit 1. Aug. 1996
 (AS 1996 2243).
@@ -174,26 +184,42 @@ der Ausländer, im ursprünglichen Wortlaut (AS 1986 1791).
 
 Bürgerrecht. Niederlassung. Aufenthalt
 
-gleitet, untersteht den für diesen geltenden Anmeldevorschriften. Es
-bedarf der Bewilligung zur Ausübung seiner Diensttätigkeit erst mit
-Ablauf der Anmeldefrist. Ist der Dienstherr Schweizer Bürger, so geniesst sein ausländisches Dienstpersonal die gleiche Behandlung, wie
-wenn er Ausländer wäre.
-8 Der ohne Stellenantritt erwerbstätige Ausländer bedarf nur während
-der Anmeldefrist keiner Bewilligung. Auch die Bewilligung der Erwerbstätigkeit ohne Stellenantritt gilt nur für die bewilligte Art der
-Tätigkeit.
-9 Die mit der Aufenthaltsbewilligung... verbundene Erlaubnis zur Aus-
+ligung hat sich auch der im Anstellungsverhältnis arbeitende Ausländer zu beschaffen, wenn er zu einer Erwerbstätigkeit ohne Anstellung
+übergehen, also «sich selbständig machen» will.
+7 Dienstpersonal
 
-übung einer Erwerbstätigkeit fällt unter Artikel 15 Absatz 2 des Gesetzes.
+(auch Chauffeure, Krankenwärter usw.) mit anerkannten und gültigen heimatlichen Ausweispapieren, welches den
+Dienstherrn nur zu vorübergehendem Aufenthalt in die Schweiz
+begleitet, untersteht den für diesen geltenden Anmeldevorschriften. Es
+bedarf der Bewilligung zur Ausübung seiner Diensttätigkeit erst mit
+Ablauf der Anmeldefrist. Ist der Dienstherr Schweizer Bürger, so
+geniesst sein ausländisches Dienstpersonal die gleiche Behandlung,
+wie wenn er Ausländer wäre.
+
+8 Der ohne Stellenantritt erwerbstätige Ausländer bedarf nur während
+
+der Anmeldefrist keiner Bewilligung. Auch die Bewilligung der
+Erwerbstätigkeit ohne Stellenantritt gilt nur für die bewilligte Art der
+Tätigkeit.
+9 Die
+
+mit der Aufenthaltsbewilligung ... verbundene Erlaubnis zur
+Ausübung einer Erwerbstätigkeit fällt unter Artikel 15 Absatz 2 des
+Gesetzes.
+
 10 Die Erwerbstätigkeit des Ausländers mit Niederlassungsbewilligung
 ist keinen fremdenpolizeilichen Beschränkungen unterworfen.
 
 Art. 4
 Gewerbe- und
-gesundheitspolizeiliche Bewilligung
+gesundheitspolizeiliche
+Bewilligung
 
 1 Die fremdenpolizeiliche Bewilligung zur Anwesenheit mit Erwerbs-
 
-tätigkeit kann nicht durch die Bewilligung einer anderen Behörde ersetzt werden. Deshalb sind gewerbe- und gesundheitspolizeiliche Bewilligungen und ähnliche Ermächtigungen zur Berufsausübung an
+tätigkeit kann nicht durch die Bewilligung einer anderen Behörde
+ersetzt werden. Deshalb sind gewerbe- und gesundheitspolizeiliche
+Bewilligungen und ähnliche Ermächtigungen zur Berufsausübung an
 Ausländer nur zu erteilen, wenn eine entsprechende fremdenpolizeiliche Bewilligung vorliegt, oder aber nur unter dem ausdrücklichen
 Vorbehalt der fremdenpolizeilichen Bewilligung.
 2 Berufliche
@@ -203,6 +229,8 @@ Art. 5
 
 Heimatliche
 Ausweispapiere
+
+4
 
 1 Als heimatliche Ausweispapiere werden anerkannt:
 
@@ -217,30 +245,28 @@ sofern sie die Identität des Trägers und seine Zugehörigkeit
 zum ausstellenden Staate dartun und der Träger damit jederzeit
 in diesen Staat einreisen kann;
 
-c.
-
-andere Ausweise, die Gewähr dafür bieten, dass der Träger jederzeit ein zur Einreise in den ausstellenden Staat genügendes
-Ausweispapier erhalten kann.
-
-2 Zur Hinterlegung bei den Behörden genügt ein Ausweis nach Absatz
-
-1 Buchstabe c.
-3 Das heimatliche Ausweispapier wird vor Ablauf der darin genannten
-
-Frist im Sinne des Gesetzes ungültig, wenn feststeht oder angenom-
-
-4
-
 Aufenthalt und Niederlassung der Ausländer – VV
+
+c.
 
 142.201
 
-men werden muss, dass der ausstellende Staat den Träger nicht mehr
+andere Ausweise, die Gewähr dafür bieten, dass der Träger
+jederzeit ein zur Einreise in den ausstellenden Staat genügendes Ausweispapier erhalten kann.
+
+2 Zur
+
+Hinterlegung bei den Behörden genügt ein Ausweis nach
+Absatz 1 Buchstabe c.
+
+3 Das heimatliche Ausweispapier wird vor Ablauf der darin genannten
+
+Frist im Sinne des Gesetzes ungültig, wenn feststeht oder angenommen werden muss, dass der ausstellende Staat den Träger nicht mehr
 als Staatsangehörigen anerkennt, oder dass mit der Erneuerung nicht
 mehr gerechnet werden kann.
 4 Der nicht staatenlose Ausländer hat sich, soweit ihm dies zumutbar
-
-ist, um Besitz oder Erhalt eines heimatlichen Ausweispapieres zu bemühen.
+ist, um Besitz oder Erhalt eines heimatlichen Ausweispapieres zu
+bemühen.
 5 Der Ausländer hat den Polizeibehörden sein Ausweispapier auf Ver-
 
 langen jederzeit vorzuweisen oder abzugeben.
@@ -252,7 +278,9 @@ Aufenthaltsverhältnisses
 
 folgen; sie besteht im Entscheid, ob dem Ausländer eine Bewilligung
 erteilt wird und welcher Art diese sein soll. Der Ausländer hat, sofern
-dies nicht schon geschehen ist, ein Bewilligungsgesuch zu stellen. Dabei sind vor allem sofort die wirklichen Absichten des Ausländers hinsichtlich des Zweckes und der Dauer seines Aufenthaltes festzustellen.
+dies nicht schon geschehen ist, ein Bewilligungsgesuch zu stellen.
+Dabei sind vor allem sofort die wirklichen Absichten des Ausländers
+hinsichtlich des Zweckes und der Dauer seines Aufenthaltes festzustellen.
 2 Der Ausländer kann vom Ausland aus ein Gesuch um Zusicherung
 
 der Bewilligung einreichen. Auch der Arbeitgeber in der Schweiz oder
@@ -267,26 +295,29 @@ erteilen.
 Bewilligung zum Stellenantritt erteilt ist, hat sich vor Antritt der Stelle
 anzumelden. Sofern nicht anders verfügt ist, kann er die Stelle sofort
 antreten.
-5 Das Bundesamt für Ausländerfragen9 erlässt die erforderlichen Wei-
+5 Das Bundesamt für Zuwanderung, Integration und Auswanderung
 
-sungen, damit:
-
-9
-
+erlässt die erforderlichen Weisungen, damit:
 a.
 
 alle Ausländer rechtzeitig zur Anmeldung und zur Regelung
 des Aufenthaltsverhältnisses verhalten werden;
 
+5
+
+142.201
+
+Bürgerrecht. Niederlassung. Aufenthalt
+
 b.
 
-alle für das weitere Verfahren bedeutsamen Verhältnisse unverzüglich festgestellt werden, unter schriftlicher Festlegung
+alle für das weitere Verfahren bedeutsamen Verhältnisse
+unverzüglich festgestellt werden, unter schriftlicher Festlegung
 der Erklärungen und Angaben des Gesuchstellers;
 
 c.
 
-die erforderlichen vorläufigen Anordnungen getroffen und
-provisorische Bewilligungen erteilt werden;
+die erforderlichen vorläufigen Anordnungen getroffen und provisorische Bewilligungen erteilt werden;
 
 d.
 
@@ -296,36 +327,24 @@ e.
 
 die nötige Zusammenarbeit der Behörden erreicht wird.
 
-Ausdruck gemäss Ziff. I 31 der V vom 26. Juni 1996 über die Neuzuordnung von
-Entscheidungsbefugnissen in der Bundesverwaltung, in Kraft seit 1. Aug. 1996
-(AS 1996 2243). Diese Änd. ist im ganzen Erlass berücksichtigt.
+6 Das Bundesamt für Zuwanderung, Integration und Auswanderung
 
-5
-
-142.201
-
-Bürgerrecht. Niederlassung. Aufenthalt
-
-6 Das Bundesamt für Ausländerfragen erlässt Weisungen über die Ein-
-
-holung des Strafregisterauszuges.
+erlässt Weisungen über die Einholung des Strafregisterauszuges.
 Art. 7
 Zusammenarbeit
-von Fremdenpolizei und Arbeitsamt
+von Fremdenpolizei und
+Arbeitsamt
 
-1 Die Fremdenpolizeibehörden
+1 Die Fremdenpolizeibehörden und die Arbeitsmarktbehörden haben
 
-und die Arbeitsmarktbehörden haben
 eng zusammenzuarbeiten. Sie unterstützen sich gegenseitig in ihren
 Bestrebungen.
-
-2-7 ...10
+2–7 ...10
 
 Art. 8
-Der Bewilliguns- 1 Bei der Beurteilung von Bewilligungsgesuchen sind
+Der Bewilliguns- 1 Bei der Beurteilung von Bewilligungsgesuchen sind die geistigen
 entscheid
 
-die geistigen
 und wirtschaftlichen Interessen des Landes, der Grad der Überfremdung und die Lage des Arbeitsmarktes zu berücksichtigen.
 
 2 Das freie Ermessen der Behörden im Entscheid über Aufenthalt und
@@ -336,68 +355,81 @@ Dienstvertrages, Geschäftsgründung oder -beteiligung usw. (vgl. auch
 Art. 4 dieser Verordnung).
 3 Die Befugnis, nach dem ersten Satz von Artikel 25 Absatz 1 Buch-
 
-stabe e des Gesetzes zur Ermächtigung oder Weisung an die Fremdenpolizeibehörden, Aufenthaltsbewilligungen an Saisonarbeiter und -angestellte auf Widerruf zu erteilen, wird dem Eidgenössischen Justizund Polizeidepartement übertragen.
-4 Ein Bewilligungsverfahren ist auch in den Fällen von Artikel 17 Ab-
+stabe e des Gesetzes zur Ermächtigung oder Weisung an die Fremdenpolizeibehörden, Aufenthaltsbewilligungen an Saisonarbeiter und
+-angestellte auf Widerruf zu erteilen, wird dem Eidgenössischen
+Justiz- und Polizeidepartement übertragen.
+4 Ein Bewilligungsverfahren ist auch in den Fällen von Artikel 17
 
-satz 2 des Gesetzes erforderlich (vgl. Art. 18 Abs. 8 dieser Verordnung). Die Bewilligung muss aber erteilt werden, wenn der gesetzliche
+Absatz 2 des Gesetzes erforderlich (vgl. Art. 18 Abs. 8 dieser Verordnung). Die Bewilligung muss aber erteilt werden, wenn der gesetzliche
 Anspruch auf Zulassung besteht. Der Anspruch besteht nicht, wenn
 der Ausländer das Vorhandensein eines Familiengliedes im Bewilligungsverfahren verschwiegen hat. Familienglieder, die aus der
 Schweiz ausgewiesen sind oder unter Einreisesperre stehen, und solche, für die die Voraussetzungen zu einer dieser Massnahmen gegeben
 sind, haben nicht Anspruch auf Bewilligung.
-5 Die Ehefrau11 und die Kinder, die nach Artikel 17 Absatz 2 des Ge-
-
-setzes in die Bewilligung des Ausländers einbezogen werden, haben
-nicht Anspruch auf Bewilligung einer Erwerbstätigkeit, solange der
-Ausländer nicht eine Niederlassungsbewilligung besitzt.
-Art. 9
-Familienbewilligung
 
 10
-11
 
 6
 
-1 In eine auf das Familienhaupt (Ehemann, Mutter) ausgestellte Fami-
-
-lienbewilligung sind zusammenzufassen die in Haushaltungsgemein-
-
 Aufgehoben durch Art. 57 Abs. 2 der V vom 6. Okt. 1986 über die Begrenzung der Zahl
 der Ausländer, im ursprünglichen Wortlaut (AS 1986 1791).
-Heute: der Ehegatte.
 
 Aufenthalt und Niederlassung der Ausländer – VV
 
 142.201
 
-schaft lebenden Glieder einer engeren Familie, d. h. Eheleute und deren Kinder, gegebenenfalls die Mutter und das uneheliche Kind, sofern
-sie alle die gleiche Staatsangehörigkeit besitzen oder schriftenlos sind
-und alle die gleiche Art von Bewilligung, d. h. eine solche des Aufenthalts oder der Niederlassung ... haben oder erhalten.
-2 Die
+5 Die Ehefrau11 und die Kinder, die nach Artikel 17 Absatz 2 des
+Gesetzes in die Bewilligung des Ausländers einbezogen werden, haben
+nicht Anspruch auf Bewilligung einer Erwerbstätigkeit, solange der
+Ausländer nicht eine Niederlassungsbewilligung besitzt.
 
-mit einer Familienbewilligung des Aufenthalts... verbundene
-Bewilligung der Erwerbstätigkeit gilt nur für das Familienhaupt, sofern nicht anders verfügt wird. Die Gültigkeitsdauer der Familienbewilligung, auch die Probefrist, gilt für alle Familienglieder.
+Art. 9
+Familienbewilligung
 
+1 In eine auf das Familienhaupt (Ehemann, Mutter) ausgestellte Fami-
+
+lienbewilligung sind zusammenzufassen die in Haushaltungsgemeinschaft lebenden Glieder einer engeren Familie, d. h. Eheleute und
+deren Kinder, gegebenenfalls die Mutter und das uneheliche Kind,
+sofern sie alle die gleiche Staatsangehörigkeit besitzen oder schriftenlos sind und alle die gleiche Art von Bewilligung, d. h. eine solche des
+Aufenthalts oder der Niederlassung ... haben oder erhalten.
+2 Die mit einer Familienbewilligung des Aufenthalts ... verbundene
+
+Bewilligung der Erwerbstätigkeit gilt nur für das Familienhaupt,
+sofern nicht anders verfügt wird. Die Gültigkeitsdauer der Familienbewilligung, auch die Probefrist, gilt für alle Familienglieder.
 3 Das Kind eines die Familienbewilligung besitzenden Ehepaares wird
 
 mit der Geburt ohne weiteres in die Familienbewilligung aufgenommen, sofern deren Voraussetzungen bei ihm erfüllt sind.
 4 Besitzen die Eltern keine Familienbewilligung, so erhält das Kind
-mit der Geburt die gleiche Bewilligung wie die Mutter.
 
+mit der Geburt die gleiche Bewilligung wie die Mutter.
 Art. 10
 Aufenthalt
 
 1 Dem Ausländer ist, auch wenn er voraussichtlich dauernd im Lande
 
-bleiben wird, in der Regel zunächst nur Aufenthalt zu bewilligen. Ohne vorherige Aufenthaltsbewilligung kann insbesondere jener Ausländer die Niederlassungsbewilligung erhalten, der sie früher schon während Jahren besessen hat und trotz seiner Abwesenheit mit der
+bleiben wird, in der Regel zunächst nur Aufenthalt zu bewilligen.
+Ohne vorherige Aufenthaltsbewilligung kann insbesondere jener Ausländer die Niederlassungsbewilligung erhalten, der sie früher schon
+während Jahren besessen hat und trotz seiner Abwesenheit mit der
 Schweiz eng verbunden geblieben ist. Die ehemalige Schweizer Bürgerin, die auch nach der Heirat mit einem Ausländer in der Schweiz
-bleibt, erhält ohne Rücksicht auf das Anwesenheitsverhältnis des
-Ehemannes die Niederlassungsbewilligung.
+bleibt, erhält ohne Rücksicht auf das Anwesenheitsverhältnis des Ehemannes die Niederlassungsbewilligung.
 2 Die Dauer der Bewilligung ist nach dem Zweck des Aufenthalts und
 
 der Lage des Arbeitsmarktes zu bestimmen, bei der Verlängerung auch
 nach dem bisherigen Verhalten des Ausländers. Sie soll im allgemeinen nicht länger sein als die Gültigkeitsfrist des heimatlichen Ausweispapieres.
-3 Die vom Ausländer im Bewilligungsverfahren übernommene Verpflichtungen und abgegebenen Erklärungen, besonders übe den Zweck
+3 Die vom Ausländer im Bewilligungsverfahren übernommene Ver-
+
+pflichtungen und abgegebenen Erklärungen, besonders übe den Zweck
 des Aufenthaltes, gelten als ihm auferlegte Bedingungen.
+
+11
+
+Heute: der Ehegatte.
+
+7
+
+142.201
+
+Bürgerrecht. Niederlassung. Aufenthalt
+
 4 Der Ausländer hat seinen Aufenthalt tatsächlich aufgegeben (Art. 9
 
 Abs. 1 Bst. c des Gesetzes), wenn er den Mittelpunkt seine Lebensverhältnisse ins Ausland verlegt hat.12
@@ -406,18 +438,6 @@ Abs. 1 Bst. c des Gesetzes), wenn er den Mittelpunkt seine Lebensverhältnisse i
 Gesetzes zu leistenden Sicherheit. Wird Barkaution verlangt, so soll
 namentlich dem minderbemittelten Ausländer die ratenweise Leistung
 ermöglicht werden.
-
-12
-
-Fassung gemäss Art. 57 Abs. 2 der V vom 6. Okt. 1986 über die Begrenzung der Zahl der
-Ausländer, im ursprünglichen Wortlaut (AS 1986 1791).
-
-7
-
-142.201
-
-Bürgerrecht. Niederlassung. Aufenthalt
-
 Art. 11
 Niederlassung
 
@@ -429,12 +449,12 @@ halten des Ausländers nochmals eingehend zu prüfen.
 so darf erst nach ihrem Ablauf die Niederlassungsbewilligung erteilt
 werden; der Ausländer hat darauf jedoch auch dann keinen Anspruch,
 sofern dieser nicht aus einer besonderen zwischenstaatlichen Vereinbarung abgeleitet werden kann.
-3 Der Ausländerausweis für Niedergelassene wird zur Kontrolle für ei-
+3 Der Ausländerausweis für Niedergelassene wird zur Kontrolle für
 
-ne Laufzeit von höchstens drei Jahren ausgestellt. Der Niedergelassene
-muss seinen Ausländerausweis zwei Wochen vor Ende der Laufzeit
-der zuständigen Behörde zur Verlängerung vorlegen.13
-4 Der Ausländer, dessen Bewilligung nach Artikel 9 Absatz 3 Buchstabe d des Gesetzes erlischt, soll als Schriftenloser eine neue Niederlassungsbewilligung erhalten (Art. 6 Abs. 2 des Gesetzes), wenn nicht
+eine Laufzeit von höchstens drei Jahren ausgestellt. Der Niedergelassene muss seinen Ausländerausweis zwei Wochen vor Ende der Laufzeit der zuständigen Behörde zur Verlängerung vorlegen.13
+4 Der Ausländer, dessen Bewilligung nach Artikel 9 Absatz 3 Buch-
+
+stabe d des Gesetzes erlischt, soll als Schriftenloser eine neue Niederlassungsbewilligung erhalten (Art. 6 Abs. 2 des Gesetzes), wenn nicht
 ein Ausweisungsgrund vorliegt oder sein Verhalten sonst erheblich
 beanstandet werden muss und er die Schriftenlosigkeit nicht selber aus
 nicht entschuldbaren Gründen verursacht hat.
@@ -442,45 +462,51 @@ nicht entschuldbaren Gründen verursacht hat.
 
 kann die Niederlassungsbewilligung in der Regel nur erteilt werden,
 wenn sie seit mindestens zehn Jahren ununterbrochen und rechtmässig
-in der Schweiz weilen und ihr bisheriges Verhalten es rechtfertigt. Eine Ausnahme von der Mindestfrist von zehn Jahren kann insbesondere
-gemacht werden für Ausländer, denen als früheren Emigranten oder
-Flüchtlingen nach Artikel 1 des aufgehobenen Bundesratsbeschlusses
-vom 7. März 194714 über Änderungen der fremdenpolizeilichen Regelung das dauernde Verbleiben in der Schweiz gestattet worden ist.
+in der Schweiz weilen und ihr bisheriges Verhalten es rechtfertigt.
+Eine Ausnahme von der Mindestfrist von zehn Jahren kann insbesondere gemacht werden für Ausländer, denen als früheren Emigranten
+oder Flüchtlingen nach Artikel 1 des aufgehobenen Bundesratsbeschlusses vom 7. März 194714 über Änderungen der fremdenpolizeilichen Regelung das dauernde Verbleiben in der Schweiz gestattet
+worden ist.
 6 Die Behörde bestimmt Art und Höhe der nach Artikel 6 Absatz 2 des
 
 Gesetzes zu leistenden Sicherheit. Wird Barkaution verlangt, so soll
+
+12
+13
+14
+
+8
+
+Fassung gemäss Art. 57 Abs. 2 der V vom 6. Okt. 1986 über die Begrenzung der Zahl der
+Ausländer, im ursprünglichen Wortlaut (AS 1986 1791).
+Fassung gemäss Ziff. I der V vom 20. April 1983, in Kraft seit 1. Juli 1983
+(AS 1983 534).
+[AS 63 142. AS 1949 I 221 Art. 3]
+
+Aufenthalt und Niederlassung der Ausländer – VV
+
+142.201
+
 namentlich dem minderbemittelten Ausländer die ratenweise Leistung
 ermöglicht werden.
 Art. 1215
 Art. 13
 Ausländerausweis
 
-13
-14
-15
-
-8
-
 1 Der Ausländer erhält über die ihm erteilte Bewilligung einen Auslän-
 
-derausweis (Art. 25 Abs. 1 Bst. b des Gesetzes). Dieser muss über seine fremdenpolizeiliche Rechtslage erschöpfend Auskunft geben. Er ist
-verschieden gestaltet für ... Aufenthalt und Niederlassung.
+derausweis (Art. 25 Abs. 1 Bst. b des Gesetzes). Dieser muss über
+seine fremdenpolizeiliche Rechtslage erschöpfend Auskunft geben. Er
+ist verschieden gestaltet für ... Aufenthalt und Niederlassung.
+2 Das Bundesamt für Zuwanderung, Integration und Auswanderung
 
-Fassung gemäss Ziff. I der V vom 20. April 1983, in Kraft seit 1. Juli 1983
-(AS 1983 534).
-[AS 63 142. AS 1949 I 221 Art. 3]
-Aufgehoben durch Art. 57 Abs.2 BVO (SR 823.21).
+erlässt die erforderlichen Weisungen, insbesondere über die Ausgestaltung der Ausländerausweise und über die Einträge in diese und in die
+Ausweispapiere der Ausländer.
+3 Jeder
 
-Aufenthalt und Niederlassung der Ausländer – VV
-
-142.201
-
-2 Das Bundesamt für Ausländerfragen erlässt die erforderlichen Wei-
-
-sungen, insbesondere über die Ausgestaltung der Ausländerausweise
-und über die Einträge in diese und in die Ausweispapiere der Ausländer.
-3 Jeder Ausländer ist verpflichtet, seinen Ausländerausweis den Behörden auf Verlangen vorzuweisen. Sofern er keinen Ausländerausweis vorlegt, ist bis zum Nachweis des Gegenteils davon auszugehen,
+Ausländer ist verpflichtet, seinen Ausländerausweis den
+Behörden auf Verlangen vorzuweisen. Sofern er keinen Ausländerausweis vorlegt, ist bis zum Nachweis des Gegenteils davon auszugehen,
 dass er keine Bewilligung besitze.
+
 4 Bei der Bewerbung um eine Stelle hat der Ausländer seinen Auslän-
 
 derausweis vorzulegen, und der Arbeitgeber hat sich zu vergewissern,
@@ -498,28 +524,20 @@ halts- oder Niederlassungsbewilligung ... besitzen.
 ausgestellt hat. Sie gelten aber für dessen ganzes Gebiet, sofern nicht
 im Einzelfall anders verfügt worden ist; dies soll bei Aufenthalt nur
 ausnahmsweise geschehen und ist bei Niederlassung nicht zulässig.
-Das Eidgenössische Justiz- und Polizeidepartement kann bei Vorliegen besonderer Verhältnisse die Kantone ermächtigen, die Aufenthaltsbewilligungen ... allgemein oder für bestimmte Berufe als nicht
-für das ganze Kantonsgebiet geltend zu erklären.
-3 Bei Wechsel des Kantons (Verlegung des Mittelpunktes seiner Le-
+Das Eidgenössische Justiz- und Polizeidepartement kann bei Vorliegen
+besonderer Verhältnisse die Kantone ermächtigen, die Aufenthaltsbewilligungen ... allgemein oder für bestimmte Berufe als nicht für das
+ganze Kantonsgebiet geltend zu erklären.
+3 Bei
 
-bensverhältnisse von einem Kanton in den andern) bedarf der Ausländer einer neuen Bewilligung (vgl. Art. 8 Abs. 3 des Gesetzes). Das gilt
-auch bei längerem Aufenthalt zur Schulung, zum Studium, zur Berufslehre und dergleichen (vgl. Art. 2 Abs. 10 dieser Verordnung).
-4 Dem Ausländer mit Niederlassung, der heimatliche Ausweispapiere
+Wechsel des Kantons (Verlegung des Mittelpunktes seiner
+Lebensverhältnisse von einem Kanton in den andern) bedarf der Ausländer einer neuen Bewilligung (vgl. Art. 8 Abs. 3 des Gesetzes). Das
+gilt auch bei längerem Aufenthalt zur Schulung, zum Studium, zur
+Berufslehre und dergleichen (vgl. Art. 2 Abs. 10 dieser Verordnung).
 
-eines Staates besitzt, mit dem ein Niederlassungsvertrag besteht, kann
-bei Wechsel des Kantons die neue Bewilligung nur aus den Gründen
-von Artikel 9 Absatz 3 oder 4 des Gesetzes verweigert werden. Das
-Bundesamt für Ausländerfragen teilt den Kantonen mit, für welche
-Staaten dies zutrifft.
-5 Der Ausländer mit Aufenthalt..., der, ohne Wechsel des Kantons, in
-
-einem anderen Kanton länger als acht Tage (selbständig oder unselbständig) arbeiten oder länger als drei Monate ohne Erwerbstätigkeit
-verweilen will, muss dessen Einverständnis einholen. Er muss das
-Einverständnis binnen acht Tagen, auf jeden Fall jedoch vor Antritt
-einer Stelle im andern Kanton nachsuchen.
-
+15
 16
 
+Aufgehoben durch Art. 57 Abs. 2 BVO (SR 823.21).
 Aufgehoben durch Art. 57 Abs. 2 der V vom 6. Okt. 1986 über die Begrenzung der Zahl
 der Ausländer, im ursprünglichen Wortlaut (AS 1986 1791). Fassung gemäss Art. 57
 Abs. 2 BVO (SR 823.21).
@@ -530,12 +548,27 @@ Abs. 2 BVO (SR 823.21).
 
 Bürgerrecht. Niederlassung. Aufenthalt
 
+4 Dem Ausländer mit Niederlassung, der heimatliche Ausweispapiere
+
+eines Staates besitzt, mit dem ein Niederlassungsvertrag besteht, kann
+bei Wechsel des Kantons die neue Bewilligung nur aus den Gründen
+von Artikel 9 Absatz 3 oder 4 des Gesetzes verweigert werden. Das
+Bundesamt für Zuwanderung, Integration und Auswanderung teilt den
+Kantonen mit, für welche Staaten dies zutrifft.
+5 Der Ausländer mit Aufenthalt ..., der, ohne Wechsel des Kantons, in
+
+einem anderen Kanton länger als acht Tage (selbständig oder unselbständig) arbeiten oder länger als drei Monate ohne Erwerbstätigkeit
+verweilen will, muss dessen Einverständnis einholen. Er muss das
+Einverständnis binnen acht Tagen, auf jeden Fall jedoch vor Antritt
+einer Stelle im andern Kanton nachsuchen.
 6 Das Einverständnis ist bei der kantonalen Fremdenpolizei einzuholen
 
 oder allenfalls bei einer andern nach Artikel 15 Absatz 2 des Gesetzes
 zum Entscheid über Aufenthalt ermächtigten Behörde. Das Einverständnis fällt spätestens dahin mit dem Erlöschen der Bewilligung im
 Wohnkanton.
-7 Hält sich der Ausländer als Patient in einem Krankenhaus oder Sanatorium (besonders für Tuberkulose) ausserhalb seines Bewilligungskantons auf, so gilt dies auch bei längerer Dauer nicht als Wechsel des
+7 Hält sich der Ausländer als Patient in einem Krankenhaus oder Sana-
+
+torium (besonders für Tuberkulose) ausserhalb seines Bewilligungskantons auf, so gilt dies auch bei längerer Dauer nicht als Wechsel des
 Kantons; die Absätze 5 und 6 dieses Artikels sind anwendbar. Abweichende Vereinbarungen zwischen den interessierten Kantonen bleiben
 vorbehalten.
 8 Wird
@@ -550,39 +583,32 @@ Ausländers nach der Entlassung neu zu ordnen. Ausweisungs- und
 Heimschaffungsverfügungen bleiben vorbehalten, werden aber frühestens mit der Entlassung wirksam.
 Art. 15
 
-Behördliche Anzeigepflicht
+Behördliche
+Anzeigepflicht
+
+10
 
 Die Polizei- und Gerichtsbehörden sind verpflichtet, der kantonalen
 Fremdenpolizei Mitteilung zu machen von Tatsachen, nach denen die
 Anwesenheit eines Ausländers als unerwünscht oder den fremdenpolizeilichen Vorschriften zuwiderlaufend erscheinen kann. Die kantonale
 Fremdenpolizei gibt solche Mitteilungen gegebenenfalls an die Fremdenpolizei des Bewilligungskantons weiter. Diese meldet sie dem
-Bundesamt für Ausländerfragen17, wenn dessen Zustimmung zur Bewilligung nötig war oder ist.
-
-Ausweisung
-
-1 Zuständig
-
-Art. 16
-zur Ausweisung ist der Bewilligungskanton, ferner der
-Kanton, auf dessen Gebiet ein Ausweisungsgrund verwirklicht ist. Die
-durch Aufnahme des Ausweisungsverfahrens begründete Zuständigkeit dauert fort bis zu dessen Beendigung.
-
-2 Die Ausweisung kann nach Artikel 10 Absatz 1 Buchstabe b des Ge-
-
-setzes namentlich als begründet erscheinen bei
-
-17
-
-10
-
-Bezeichnung gemäss Art. 1 des nicht veröffentlichten BRB vom 23. April 1980 über die
-Anpassung von bundesrechtlichen Erlassen an die neuen Bezeichnungen der
-Departemente und Ämter. Diese Änderung ist im ganzen Erlass berücksichtigt.
+Bundesamt für Zuwanderung, Integration und Auswanderung, wenn
+dessen Zustimmung zur Bewilligung nötig war oder ist.
 
 Aufenthalt und Niederlassung der Ausländer – VV
 
 142.201
 
+Art. 16
+Ausweisung
+
+1 Zuständig zur Ausweisung ist der Bewilligungskanton, ferner der
+
+Kanton, auf dessen Gebiet ein Ausweisungsgrund verwirklicht ist. Die
+durch Aufnahme des Ausweisungsverfahrens begründete Zuständigkeit dauert fort bis zu dessen Beendigung.
+2 Die Ausweisung kann nach Artikel 10 Absatz 1 Buchstabe b des
+
+Gesetzes namentlich als begründet erscheinen bei
 schweren oder wiederholten Verstössen gegen gesetzliche Vorschriften oder behördliche Verfügungen;
 grober Verletzung allgemeiner Gebote der Sittlichkeit;
 fortgesetzter böswilliger oder liederlicher Nichterfüllung der öffentlichrechtlichen oder privatrechtlichen Verpflichtungen;
@@ -594,14 +620,13 @@ seiner Familie drohenden Nachteile. Erscheint eine Ausweisung zwar
 als nach Artikel 10 Absatz 1 Buchstabe a oder b rechtlich begründet,
 aber nach den Umständen nicht angemessen, dann soll sie angedroht
 werden. Die Ausweisungsandrohung ist als schriftliche, begründete
-Verfügung zu erlassen und soll klar darlegen, was vom Ausländer erwartet wird.
-4 Ausländer,
+Verfügung zu erlassen und soll klar darlegen, was vom Ausländer
+erwartet wird.
+4 Ausländer, denen als früheren Emigranten oder Flüchtlingen nach
 
-denen als früheren Emigranten oder Flüchtlingen nach
 Artikel 1 des aufgehobenen Bundesratsbeschlusses vom 7. März
-194718 über Änderungen der fremdenpolizeilichen Regelung das dauernde Verbleiben in der Schweiz gestattet worden ist, dürfen nicht gestützt auf Artikel 10 Absatz 1 Buchstabe d des Gesetzes ausgewiesen
-werden.
-
+194717 über Änderungen der fremdenpolizeilichen Regelung das dauernde Verbleiben in der Schweiz gestattet worden ist, dürfen nicht
+gestützt auf Artikel 10 Absatz 1 Buchstabe d des Gesetzes ausgewiesen werden.
 5 Die Ausweisung bloss aus einem Kanton (Art. 10 Abs. 3 des Geset-
 
 zes) darf nur verfügt werden, wenn ein anderer Kanton bestätigt, dass
@@ -610,7 +635,7 @@ Bewilligung belassen oder erteilen werde.
 6 Als ausgewiesen gilt nur, wer in der Verfügung mit Name, Vorname
 
 und Geburtsdatum ausdrücklich als ausgewiesen erwähnt ist (Art. 11
-Abs. 2 des Gesetzes19. Die Verfügung über Kinder unter 18 Jahren soll
+Abs. 2 des Gesetzes18. Die Verfügung über Kinder unter 18 Jahren soll
 deren Wohl so weit als möglich Rechnung tragen. In diesem Sinne und
 unter Vorbehalt abweichender Bestimmungen oder Entscheide über
 die elterliche Gewalt mag als Regel gelten, dass die Kinder zur Mutter
@@ -618,21 +643,11 @@ gehören; verlässt diese die Schweiz, so sollen auch die Kinder ausreisen, blei
 7 Der Vollzug der Ausweisung ist Sache der Kantone. Jeder Kanton
 
 hat, soweit nötig, mitzuwirken.
-8 Wenn sich nicht ausnahmsweise die sofortige Entfernung aufdrängt,
-
-gewährt der ausweisende Kanton dem Ausländer eine nach den Umständen angemessene Frist.
-9 Eine
-
-Abschrift des Ausweisungsbeschlusses (und des eventuellen
-Rekursentscheides) ist dem Bundesamt für Polizei20 des Eidgenössi-
-
+17
 18
-19
-20
 
 [AS 63 142. AS 1949 I 221 Art. 3]
 Dieser Abs. ist heute aufgehoben.
-Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 4a der Publikationsverordnung vom 15. Juni 1998 (SR 170.512.1) angepasst.
 
 11
 
@@ -640,13 +655,22 @@ Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 4a der Publikationsver
 
 Bürgerrecht. Niederlassung. Aufenthalt
 
-schen Justiz- und Polizeidepartements zuzustellen. Ferner ist die Ausweisung im «Schweizerischen Polizeianzeiger» ausschreiben zu lassen,
-sobald sie vollzogen wird oder der Ausländer den ausweisenden Kanton verlassen hat.
+8 Wenn sich nicht ausnahmsweise die sofortige Entfernung aufdrängt,
+
+gewährt der ausweisende Kanton dem Ausländer eine nach den
+Umständen angemessene Frist.
+9 Eine
+
+Abschrift des Ausweisungsbeschlusses (und des eventuellen
+Rekursentscheides) ist dem Bundesamt für Polizei19 des Eidgenössischen Justiz- und Polizeidepartements zuzustellen. Ferner ist die
+Ausweisung im «Schweizerischen Polizeianzeiger» ausschreiben zu
+lassen, sobald sie vollzogen wird oder der Ausländer den ausweisenden Kanton verlassen hat.
 10 Die Ausweisung kann nur dann zur Anwesenheit in einem andern
 Kanton eingestellt werden, wenn dessen Einverständnis vorliegt.
 
 Art. 17
-Andere Entfernungsmassnahmen; Internierung
+Andere Entfernungsmassnahmen;
+Internierung
 
 1 Der
 
@@ -655,21 +679,37 @@ Art. 1 Abs. 1 dieser Verordnung), kann jederzeit und ohne besonderes
 Verfahren zur Ausreise aus der Schweiz verhalten oder nötigenfalls
 ausgeschafft werden. Die Polizeibehörden und Grenzkontrollorgane
 weisen Ausländer, die aus persönlichen Gründen offensichtlich keine
-Aussicht haben, eine Bewilligung zu erhalten ...21 wenn immer möglich schon an der Grenze zurück.
+Aussicht haben, eine Bewilligung zu erhalten ...20 wenn immer möglich schon an der Grenze zurück.
 
 2 Die Kantone teilen Verfügungen, durch die einem Ausländer eine
 
-Ausreisefrist angesetzt wird (Wegweisung), immer dann dem Bundesamt für Ausländerfragen mit, wenn eine Bewilligung seine Zustimmung benötigt hätte, oder wenn der Ausländer unerwünscht ist oder
-gegen gesetzliche Bestimmungen oder behördliche Verfügungen verstossen hat (Art. 13 Abs. 1 des Gesetzes), oder wenn eine Einreisebeschränkung (Art. 13 Abs. 2 des Gesetzes) angezeigt erscheint. Beim
-Vorliegen besonderer Gründe können die Kantone, unter Angabe dieser Gründe, auch andere Wegweisungsverfügungen dem Bundesamt
-für Ausländerfragen unterbreiten. Das Bundesamt für Ausländerfragen
-verfügt in der Regel die Ausdehnung der Wegweisung auf die ganze
-Schweiz, wenn nicht aus besonderen Gründen dem Ausländer Gelegenheit geboten werden soll, in einem anderen Kanton eine Bewilligung nachzusuchen.
-3 Das Bundesamt für Ausländerfragen kann seine Zustimmung zu einer
+Ausreisefrist angesetzt wird (Wegweisung), immer dann dem Bundesamt für Zuwanderung, Integration und Auswanderung mit, wenn eine
+Bewilligung seine Zustimmung benötigt hätte, oder wenn der Ausländer unerwünscht ist oder gegen gesetzliche Bestimmungen oder
+behördliche Verfügungen verstossen hat (Art. 13 Abs. 1 des Gesetzes),
+oder wenn eine Einreisebeschränkung (Art. 13 Abs. 2 des Gesetzes)
+angezeigt erscheint. Beim Vorliegen besonderer Gründe können die
+Kantone, unter Angabe dieser Gründe, auch andere Wegweisungsverfügungen dem Bundesamt für Zuwanderung, Integration und Auswanderung unterbreiten. Das Bundesamt für Zuwanderung, Integration
+und Auswanderung verfügt in der Regel die Ausdehnung der Wegweisung auf die ganze Schweiz, wenn nicht aus besonderen Gründen dem
+Ausländer Gelegenheit geboten werden soll, in einem anderen Kanton
+eine Bewilligung nachzusuchen.
+3 Das Bundesamt für Zuwanderung, Integration und Auswanderung
 
-kantonalen Bewilligung, auch während der Dauer der Probefrist, nach
-Artikel 17 des Gesetzes aus den Gründen von Artikel 9 Absatz 2
-Buchstaben a und b des Gesetzes widerrufen.
+kann seine Zustimmung zu einer kantonalen Bewilligung, auch während der Dauer der Probefrist, nach Artikel 17 des Gesetzes aus den
+Gründen von Artikel 9 Absatz 2 Buchstaben a und b des Gesetzes
+widerrufen.
+19
+20
+
+12
+
+Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 4a der Publikationsverordnung vom 15. Juni 1998 (SR 170.512.1) angepasst.
+Ausdruck gestrichen durch Art. 16 der Asylverordnung vom 12. Nov. 1980
+[AS 1980 1730].
+
+Aufenthalt und Niederlassung der Ausländer – VV
+
+142.201
+
 4 Unter «andern gesetzlichen Bestimmungen» im Sinne von Artikel 13
 
 Absatz 1 des Gesetzes sind insbesondere gewerbepolizeiliche, sanitätspolizeiliche und sittenpolizeiliche Vorschriften zu verstehen sowie
@@ -679,26 +719,17 @@ gelten alle Verfügungen, die die zuständige Behörde auf Grund einer
 gesetzlichen Bestimmung allgemeinverbindlich (Vollzugsvorschriften)
 oder im Einzelfall (Verfügungen gegen einen bestimmten Ausländer)
 erlassen hat.
-21
-
-12
-
-Ausdruck gestrichen durch Art. 16 der Asylverordnung vom 12. Nov. 1980
-[AS 1980 1730].
-
-Aufenthalt und Niederlassung der Ausländer – VV
-
-142.201
-
-5 ...22
+5 ...21
 
 Art. 18
-Zuständigkeit der 1 Die kantonalen Behörden haben schon beim ersten Gesuch des Auskantonalen und
-eidgenössischen länders zu Prüfen, ob nach den Umständen und den Absichten des
-Behörden
-Ausländers die Zustimmung des Bundesamtes für Ausländerfragen zur
+Zuständigkeit
+der kantonalen
+und eidgenössischen Behörden
 
-Bewilligung einzuholen ist.
+1 Die kantonalen Behörden haben schon beim ersten Gesuch des Aus-
+
+länders zu Prüfen, ob nach den Umständen und den Absichten des
+Ausländers die Zustimmung des Bundesamtes für Zuwanderung, Integration und Auswanderung zur Bewilligung einzuholen ist.
 2 Als Schüler oder Studenten gelten nur die als solche eine Lehranstalt
 
 besuchenden Ausländer. Bei Studenten sind die Kantone nur für die zu
@@ -709,35 +740,24 @@ verhalten werden, sobald der Aufenthaltszweck erfüllt ist. Die weitere
 Anwesenheit kann nur bei Vorliegen besonderer Gründe bewilligt
 werden.
 4 Als Hausangestellte im Sinne von Artikel 18 Absatz 2 Buchstabe b
-
 des Gesetzes gelten nur weibliche Angestellte in Privaten Haushaltungen zu Stadt und Land, wie Köchinnen, Zimmermädchen, Kindermädchen, Mädchen für alles. Nicht dazu gehören: Haushälterinnen (in
 frauenlosem Haushalt), Erzieherinnen, Gouvernanten, Kindergärtnerinnen, Kinder-, Säuglings- und Krankenpflegerinnen mit besonderer
 Berufsausbildung, ferner Angestellte in Hotels, Pensionen und Restaurants. Als Angestellte in der Landwirtschaft gelten männliche und
 weibliche Hilfskräfte.
-5 und 6...23
-7 ...24
-8 Auch in den Fällen von Artikel 17 Absatz 2 des Gesetzes ist die Zustimmung des Bundesamtes für Ausländerfragen nötig (Art. 8 Abs. 4
-dieser Verordnung).
-9 Das Bundesamt für Ausländerfragen kann in Weisungen weitere
-Gruppen von Ausländern dem Artikel 18 Absatz 2 Buchstaben b und c
-des Gesetzes unterstellen und bestimmen, in welchen Fällen sonst auf
-die Zustimmung des Bundesamtes für Ausländerfragen verzichtet werden kann.25
-10 Vorbehalten bleiben abweichende Bestimmungen, die der Bundesrat
-gestützt auf Artikel 18 Absatz 4 des Gesetzes erlässt.
+5 und 6...22
+7 ...23
+8 Auch in den Fällen von Artikel 17 Absatz 2 des Gesetzes ist die
 
+Zustimmung des Bundesamtes für Zuwanderung, Integration und Auswanderung nötig (Art. 8 Abs. 4 dieser Verordnung).
+21
 22
 23
-24
-25
 
 Aufgehoben durch Art. 13 Ziff. 2 der V vom 25. Nov. 1987 über die vorläufige Aufnahme
 von Ausländern [AS 1987 1669].
 Aufgehoben durch Art. 57 Abs. 2 der V vom 6. Okt. 1986 über die Begrenzung der Zahl
 der Ausländer, im ursprünglichen Wortlaut (AS 1986 1791).
 Aufgehoben durch Art. 57 Abs. 2 BVO (SR 823.21).
-Fassung gemäss Ziff. I 31 der V vom 26. Juni 1996 über die Neuzuordnung von
-Entscheidungsbefugnissen in der Bundesverwaltung, in Kraft seit 1. Aug. 1996
-(AS 1996 2243).
 
 13
 
@@ -745,61 +765,82 @@ Entscheidungsbefugnissen in der Bundesverwaltung, in Kraft seit 1. Aug. 1996
 
 Bürgerrecht. Niederlassung. Aufenthalt
 
+9 Das Bundesamt für Zuwanderung, Integration und Auswanderung
+
+kann in Weisungen weitere Gruppen von Ausländern dem Artikel 18
+Absatz 2 Buchstaben b und c des Gesetzes unterstellen und bestimmen, in welchen Fällen sonst auf die Zustimmung des Bundesamtes
+für Zuwanderung, Integration und Auswanderung verzichtet werden
+kann.24
+10 Vorbehalten bleiben abweichende Bestimmungen, die der Bundesrat
+gestützt auf Artikel 18 Absatz 4 des Gesetzes erlässt.
+
 Art. 19
 Zustimmungsverfahren
 
-1 Das Gesuch des Ausländers ist dem Bundesamt für Ausländerfragen
+1 Das Gesuch des Ausländers ist dem Bundesamt für Zuwanderung,
 
-mit dem kantonalen Entscheid, den Ausweispapieren, einem allenfalls
-schon vorhandenen fremdenpolizeilichen Ausweis und allen übrigen
-Akten, wenn möglich auch dem Strafregisterauszug, vorzulegen; es
-kann deren Ergänzung verlangen.
-2 Das Bundesamt für Ausländerfragen kann die Zustimmung verweigern, den kantonalen Entscheid einschränken oder den Kanton zu einer anderen oder zu einer über diesen Entscheid hinausgehenden Bewilligung ermächtigen. Sofern es nicht ausdrücklich anders verfügt,
-kann im Rahmen seiner Zustimmung jeder Kanton Bewilligungen erteilen; zur Überschreitung dieses Rahmens ist jedoch erneute Zustimmung des Bundesamtes für Ausländerfragen erforderlich. Dem Ausländer erwächst aus der Zustimmung kein Anspruch auf eine Bewilligung.
-3 Wenn das Bundesamt für Ausländerfragen mit dauerndem Bleiben
+Integration und Auswanderung mit dem kantonalen Entscheid, den
+Ausweispapieren, einem allenfalls schon vorhandenen fremdenpolizeilichen Ausweis und allen übrigen Akten, wenn möglich auch dem
+Strafregisterauszug, vorzulegen; es kann deren Ergänzung verlangen.
+2 Das Bundesamt für Zuwanderung, Integration und Auswanderung
 
-des Ausländers einverstanden ist, setzt es in seiner Zustimmungsverfügung den Tag fest, bis zu dem die Kantone nur befristete Bewilligung
-erteilen dürfen (Probefrist) und von dem an weitere Bewilligungen,
-auch die Niederlassung, ohne erneute Einholung seiner Zustimmung
-erteilt werden können (Entlassung aus der eidgenössischen Kontrolle).
-4 Das Bundesamt für Ausländerfragen kann die Probefrist verlängern,
+kann die Zustimmung verweigern, den kantonalen Entscheid einschränken oder den Kanton zu einer anderen oder zu einer über diesen
+Entscheid hinausgehenden Bewilligung ermächtigen. Sofern es nicht
+ausdrücklich anders verfügt, kann im Rahmen seiner Zustimmung
+jeder Kanton Bewilligungen erteilen; zur Überschreitung dieses Rahmens ist jedoch erneute Zustimmung des Bundesamtes für Zuwanderung, Integration und Auswanderung erforderlich. Dem Ausländer
+erwächst aus der Zustimmung kein Anspruch auf eine Bewilligung.
+3 Wenn das Bundesamt für Zuwanderung, Integration und Auswande-
 
-wenn wichtige, bei deren Ansetzung noch nicht bekannte Gründe vorliegen, die die Erteilung der Niederlassungsbewilligung als verfrüht
-erscheinen lassen.
-5 Die kantonale Bewilligung darf erst ausgestellt werden, wenn die Zu-
+rung mit dauerndem Bleiben des Ausländers einverstanden ist, setzt es
+in seiner Zustimmungsverfügung den Tag fest, bis zu dem die Kantone
+nur befristete Bewilligung erteilen dürfen (Probefrist) und von dem an
+weitere Bewilligungen, auch die Niederlassung, ohne erneute Einholung seiner Zustimmung erteilt werden können (Entlassung aus der
+eidgenössischen Kontrolle).
+4 Das Bundesamt für Zuwanderung, Integration und Auswanderung
 
-stimmung des Bundesamtes für Ausländerfragen vorliegt. Ohne diese
-erteilte zustimmungsbedürftige Bewilligungen sind ungültig.
+kann die Probefrist verlängern, wenn wichtige, bei deren Ansetzung
+noch nicht bekannte Gründe vorliegen, die die Erteilung der Niederlassungsbewilligung als verfrüht erscheinen lassen.
+5 Die kantonale Bewilligung darf erst ausgestellt werden, wenn die
+
+Zustimmung des Bundesamtes für Zuwanderung, Integration und Auswanderung vorliegt. Ohne diese erteilte zustimmungsbedürftige Bewilligungen sind ungültig.
+
+24
+
+14
+
+Fassung gemäss Ziff. I 31 der V vom 26. Juni 1996 über die Neuzuordnung von
+Entscheidungsbefugnissen in der Bundesverwaltung, in Kraft seit 1. Aug. 1996
+(AS 1996 2243).
+
+Aufenthalt und Niederlassung der Ausländer – VV
+
+142.201
+
 Art. 20
-Formvorschriften 1 Ausweisungsverfügungen nach Artikel 10, Entzugsverfügungen nach
+Formvorschriften
+
+1 Ausweisungsverfügungen nach Artikel 10, Entzugsverfügungen nach
 
 Artikel 8 Absatz 2 und Widerrufsverfügungen nach Artikel 9 Absatz 2
-Buchstaben a und b und Absatz 4 des Gesetzes sind einlässlich zu begründen.
+Buchstaben a und b und Absatz 4 des Gesetzes sind einlässlich zu
+begründen.
 2 Rekurse an das Eidgenössische Justiz- und Polizeidepartement sind
 
 im Doppel einzureichen.
 3 Die Bundesbehörden erlassen ihre Verfügungen in der Sprache der
 
 kantonalen Vorinstanz.
-
-14
-
-Aufenthalt und Niederlassung der Ausländer – VV
-
-142.201
-
-Art. 2126
+Art. 2125
 Art. 22
 Fristenberechnung
 
 1 Bei Berechnung der im Gesetz und dieser Verordnung vorgesehenen
 
-Fristen wird der Tag, von welchem an die Frist zu laufen beginnt,
-nicht mitgezählt. Bei der Berechnung der Fristen von Artikel 2 dieser
-Verordnung; werden jedoch die Tage der jeweiligen Einreise mitgezählt.
+Fristen wird der Tag, von welchem an die Frist zu laufen beginnt, nicht
+mitgezählt. Bei der Berechnung der Fristen von Artikel 2 dieser Verordnung; werden jedoch die Tage der jeweiligen Einreise mitgezählt.
 2 Ist der letzte Tag einer Frist ein Sonntag oder ein staatlich anerkann-
 
-ter Feiertag, so endigt sie am nächstfolgenden Werktag.27 Dies gilt
+ter Feiertag, so endigt sie am nächstfolgenden Werktag.26 Dies gilt
 nicht für die von einer Behörde angesetzten Fristen; bei solchen soll,
 wenn möglich, der Schlusstag angegeben werden.
 3 Schriftliche Eingaben müssen spätestens am letzten Tag der Frist der
@@ -810,30 +851,19 @@ Aufsicht
 
 1 Das Eidgenössische Justiz- und Polizeidepartement übt die Aufsicht
 
-über Vollzug von Gesetz und Vollziehungsverordnung aus.28
-1bis Das Bundesamt für Ausländerfragen erlässt die erforderlichen Weisungen sowie solche über die von den Kantonen zu liefernden statistischen Angaben.29
-2 Das
+über Vollzug von Gesetz und Vollziehungsverordnung aus.27
+1bis Das Bundesamt für Zuwanderung, Integration und Auswanderung
+erlässt die erforderlichen Weisungen sowie solche über die von den
+Kantonen zu liefernden statistischen Angaben.28
+2 Das Eidgenössische Justiz- und Polizeidepartement bestimmt im Ein-
 
-Eidgenössische Justiz- und Polizeidepartement bestimmt im
-Einvernehmen mit dem Eidgenössischen Departement für auswärtige
-Angelegenheiten die fremdenpolizeiliche Ordnung für Vertreter fremder Staaten, andere ausländische Beamte mit Dienstort in der Schweiz
-sowie Mitarbeiter internationaler Organisationen.30
-
-Art. 24
-Übergangsbestimmungen
-
+vernehmen mit dem Eidgenössischen Departement für auswärtige
+Angelegenheiten die fremdenpolizeiliche Ordnung für Vertreter frem25
 26
+
 27
 
 28
-
-29
-
-30
-
-31
-
-1 und 2 ...31
 
 Aufgehoben durch Art. 16 der Asylverordnung vom 12. Nov. 1980 [AS 1980 1730].
 Siehe jedoch im Bundesverfahren Art. 20 Abs. 3 Verwaltungsverfahrensgesetz
@@ -845,10 +875,6 @@ Entscheidungsbefugnissen in der Bundesverwaltung, in Kraft seit 1. Aug. 1996
 Eingefügt durch Ziff. I 31 der V vom 26. Juni 1996 über die Neuzuordnung von
 Entscheidungsbefugnissen in der Bundesverwaltung, in Kraft seit 1. Aug. 1996
 (AS 1996 2243).
-Fassung gemäss Ziff. I 31 der V vom 26. Juni 1996 über die Neuzuordnung von
-Entscheidungsbefugnissen in der Bundesverwaltung, in Kraft seit 1. Aug. 1996
-(AS 1996 2243).
-Aufgehoben durch Art. 57 Abs. 2 BVO (SR 823.21).
 
 15
 
@@ -856,45 +882,56 @@ Aufgehoben durch Art. 57 Abs. 2 BVO (SR 823.21).
 
 Bürgerrecht. Niederlassung. Aufenthalt
 
+der Staaten, andere ausländische Beamte mit Dienstort in der Schweiz
+sowie Mitarbeiter internationaler Organisationen.29
+Art. 24
+Übergangsbestimmungen
+
+1 und 2 ...30
 3 Gesuche um Verfügungen im Sinne des Artikels 1 des aufgehobenen
 
-Bundesratsbeschlusses vom 7. März 194732 über Änderungen der
+Bundesratsbeschlusses vom 7. März 194731 über Änderungen der
 fremdenpolizeilichen Regelung sind spätestens bis zum 30. Juni 1949
 bei einer kantonalen oder eidgenössischen Behörde einzureichen.
-4 Ausweisungen, die auf Grund des Artikels 10 des Gesetzes33 in der
-
+4 Ausweisungen, die auf Grund des Artikels 10 des Gesetzes32 in der
 Fassung des Artikels 5 des Bundesratsbeschlusses vom 17. Oktober
-193934 über Änderungen der fremdenpolizeilichen Regelung bzw. des
+193933 über Änderungen der fremdenpolizeilichen Regelung bzw. des
 Artikels 7 des Bundesratsbeschlusses vom 7. März 1947 über Änderungen der fremdenpolizeilichen Regelung verfügt worden sind, bleiben als Ausweisungen nach Artikel 10 des revidierten Gesetzes in
 Kraft.
 5 Mit dem Inkrafttreten dieser Verordnung werden die Vollziehungs-
 
-verordnung vom 5. Mai 193335 zum Bundesgesetz über Aufenthalt
-und Niederlassung der Ausländer, der Bundesratsbeschluss vom 17.
-Oktober 194736 über die Ergänzung dieser Vollziehungsverordnung,
-der Bundesratsbeschluss vom 7. April 193337 über die Behandlung der
+verordnung vom 5. Mai 193334 zum Bundesgesetz über Aufenthalt und
+Niederlassung der Ausländer, der Bundesratsbeschluss vom 17. Oktober 194735 über die Ergänzung dieser Vollziehungsverordnung, der
+Bundesratsbeschluss vom 7. April 193336 über die Behandlung der
 politischen Flüchtlinge und der Bundesratsbeschluss vom 20. Januar
-194838 über die Zusammenarbeit der Fremdenpolizei mit den Behörden des Arbeitsnachweises aufgehoben.
+194837 über die Zusammenarbeit der Fremdenpolizei mit den Behörden des Arbeitsnachweises aufgehoben.
 6 Diese Verordnung tritt mit dem revidierten Bundesgesetz über Auf-
 
 enthalt und Niederlassung der Ausländer (Bundesgesetz vom 8. Oktober 1948 über Abänderung und Ergänzung des Bundesgesetzes über
 Aufenthalt und Niederlassung der Ausländer) am 21. März 1949 in
 Kraft.
 
+29
+
+30
+31
 32
 33
 34
 35
 36
 37
-38
 
 16
 
+Fassung gemäss Ziff. I 31 der V vom 26. Juni 1996 über die Neuzuordnung von
+Entscheidungsbefugnissen in der Bundesverwaltung, in Kraft seit 1. Aug. 1996
+(AS 1996 2243).
+Aufgehoben durch Art. 57 Abs. 2 BVO (SR 823.21).
 [AS 63 142. AS 1949 I 221 Art. 3]
 [BS 1 119]
 [AS 55 1135, AS 63 142 Art. 11 Bst. a]
-[AS 49 289, 63 1121; BS 1 139 Art. 14 Abs.2 Bst. a]
+[AS 49 289, 63 1121; BS 1 139 Art. 14 Abs. 2 Bst. a]
 [AS 63 1121]
 [AS 49 207]
 [AS 1948 36]
