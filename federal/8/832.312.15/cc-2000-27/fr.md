@@ -4,8 +4,8 @@ sr: "832.312.15"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/27"
 title: "Ordonnance du 27 septembre 1999 sur les conditions de sécurité régissant l'utilisation des grues (Ordonnance sur les grues)"
 lang: "fr"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/27/20000101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-27-20000101-fr-pdf-a.pdf"
+version: "2001-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/27/20010101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-27-20010101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
