@@ -4,8 +4,8 @@ sr: "747.224.131.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/3937_3937_3937"
 title: "Regolamento per l'ispezione dei battelli del Reno"
 lang: "it"
-version: "2001-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3937_3937_3937/20011001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3937_3937_3937-20011001-it-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3937_3937_3937/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3937_3937_3937-20020101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ per l’ispezione dei battelli del Reno1
 747.224.131.2
 
 Prescrizioni temporanee
-(Stato 25 settembre 2001)
+(Stato 28 dicembre 2001)
 
 L’Ufficio federale delle acque e della geologia,
 ordina:2
@@ -26,8 +26,8 @@ RS 747.224.131
 2
 Non essendo pubblicate né nella RU, né nella RS, le prescrizioni temporanee e le loro
 modificazioni non figurano nella presente Raccolta (vedi RU 1996 652, 1997 1669,
-1998 2007 2041, 1999 1189 1312 2167, 2000 673 2150, 2001 450 2311-2313).
-Copie possono essere ottenute presso l’EDMZ, 3003 Berna.
+1998 2007 2041, 1999 1189 1312 2167, 2000 673 2150, 2001 450 2311-2313 3390
+3391).Copie possono essere ottenute presso l’EDMZ, 3003 Berna.
 
 1
 
