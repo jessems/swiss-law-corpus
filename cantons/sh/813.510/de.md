@@ -1,0 +1,139 @@
+---
+jurisdiction: "SH"
+number: "813.510"
+title: "Dekret über die Ausrichtung von Beiträgen an Alters- und Pflegeheime"
+lang: "de"
+version: "2004-01-01"
+source: "https://www.lexfind.ch/tolv/71075/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/14077"
+format: "pdf"
+---
+
+Dekret
+über die Ausrichtung von Beiträgen
+an Alters- und Pflegeheime
+vom 21. August 1995
+
+Der Grosse Rat des Kantons Schaffhausen,
+gestützt auf Art. 7-10 des Altersbetreuungs- und Pflegegesetzes vom 21. August 1995 1),
+beschliesst als Dekret:
+
+I.
+
+Baubeiträge des Kantons
+
+§ 1 6)
+1 An den Bau, den Umbau und die Einrichtung von kommunalen Alters- und Pflegeheimen leistet der Kanton Beiträge in der Höhe von 20
+
+Prozent der anrechenbaren Kosten.
+2 Bei privaten Heimen leistet der Kanton Beiträge im Ausmass der von den Gemeinden unverzinslich und nicht rückzahlbar geleisteten Beiträge
+
+bis maximal 20 Prozent der anrechenbaren Kosten.
+§ 2
+1 Anrechenbar sind die Kosten von Bauten, Umbauten und Einrichtungen, die für die angemessene Unterbringung und Versorgung von
+
+betreuungsbedürftigen Kantonseinwohnerinnen und –einwohnern benötigt werden.
+2 Nicht anrechenbar sind insbesondere Aufwendungen für folgende Zwecke:
+
+a) Wohnungen für Personal und nicht betreuungsbedürftige Personen;
+b) andere Teile von Heimbauten, die nicht primär den Bedürfnissen von betreuungsbedürftigen Heimbewohnerinnen und –bewohnern dienen;
+c) Teile von Heimbauten, die zur kommerziellen Vermietung an Dritte bestimmt sind;
+d) Mehrkosten für Investitionen, welche über dem in kommunalen Heimen üblichen Komfortstandard liegen;
+e) ordentlicher Unterhalt bestehender Bauten sowie Ersatz und Unterhalt von Einrichtungen.
+3 Werden im Zusammenhang mit einem subventionsberechtigten Neu- oder Umbauprojekt bestehende Räumlichkeiten eines Heimes für andere
+Zwecke frei, so reduzieren sich die anrechenbaren Kosten um den Verkehrswert der freiwerdenden Räume.
+4 Das Departement des Innern erlässt Richtlinien, welche die Einzelheiten regeln.
+
+§ 3
+1 Beitragsgesuche sind vor Einleitung des baurechtlichen Bewilligungsverfahrens mit allen für die Beurteilung nötigen Angaben an das
+
+Departement des Innern zu richten.
+2 Der Regierungsrat entscheidet auf Antrag des Departementes des Innern über die Beitragsgesuche.
+
+§ 4
+Kantonsbeiträge sind anteilsmässig zurückzuerstatten, wenn vom Kanton mitfinanzierte Gebäude oder Teile davon vor Ablauf von 25 Jahren
+einem anderen Zweck zugeführt werden.
+
+II.
+
+Betriebsbeiträge des Kantons
+
+§ 5 5)
+1 Die Betriebsbeiträge des Kantons gemäss Art. 8 und Art. 9 Abs. 1 des Gesetzes werden auf Grund der Beanspruchung der Heime durch
+pflegebedürftige Kantonseinwohnerinnen und -einwohner im Vorjahr festgelegt.
+2 Die Bestimmung des Ausmasses der Pflegebedürftigkeit erfolgt nach dem im schweizerischen Heimwesen üblichen BESA-System. Die Tarif-
+
+struktur der Heime ist auf dieses System abzustimmen.
+§ 6 6)
+1 Bei kommunalen Heimen zahlt der Kanton die folgenden Betriebsbeiträge:
+
+a) BESA-Stufe 4:
+
+Fr. 18.- pro Pflegetag;
+
+b) BESA-Stufe 3:
+
+Fr. 9.- pro Pflegetag.
+
+2 Bei privaten Heimen zahlt der Kanton unter dem Vorbehalt entsprechender Gemeindebeiträge die gleichen Beiträge wie bei kommunalen
+
+Heimen.
+§ 7 7)
+
+§ 8
+1 Über allfällige Beitragskürzungen aufgrund von Art. 8 Abs. 2 des Gesetzes entscheidet der Regierungsrat. Dabei sind insbesondere das
+
+Betriebsergebnis und die Taxen der einzelnen Heime im Vergleich zu den übrigen subventionierten Heimen angemessen zu berücksichtigen.
+2 Die ausgewiesenen Aufwendungen zur Verzinsung und Amortisation des Anlagekapitals sind für die Ermittlung des Betriebsergebnisses
+
+anrechenbar. Zweckgebundene Rückstellungen für kurzfristig anstehende Investitionen bzw. zur Bildung einer angemessenen Ausgleichsreserve
+können bis zu 1'000 Franken pro Heimplatz und Jahr angerechnet werden. 5)
+3 Aufwendungen und Erträge, die sich aus nicht im Dienste von stationären Heimbewohnerinnen und -heimbewohnern erbrachten Leistungen
+
+ergeben, sind nicht anrechenbar.
+§ 9
+Die Träger der beitragsberechtigten Heime melden dem Departement des Innern nach dessen Weisungen die zur Ermittlung der Beitragssummen
+benötigten Angaben.
+2 Das Departement des Innern prüft die eingereichten Unterlagen, ermittelt die den Heimen zustehenden Beitragssummen und zahlt diese aus.
+
+§ 10
+Über Betriebsbeiträge an Heime gemäss Art. 9 Abs. 2 des Gesetzes entscheidet der Regierungsrat.
+
+III. Betriebsbeiträge der Gemeinden
+§ 11
+1 Die Gemeinden beteiligen sich an den Betreuungskosten von betagten Gemeindeeinwohnerinnen und -einwohnern im kantonalen
+
+Pflegezentrum ab dem 61. Aufenthaltstag.
+2 Keine Beiträge werden erhoben für Pflegebedürftige vor Vollendung des 70. Altersjahres.
+3 Das kantonale Pflegezentrum meldet den Gemeinden periodisch die Namen und die angefallenen Pflegetage der Personen, für die eine
+
+Beitragspflicht der Gemeinden besteht.
+4 Die Gemeinden vergüten dem kantonalen Pflegezentrum im 2. Quartal jedes Jahres einen Betreuungskostenanteil von Fr. 15.-- pro
+
+beitragspflichtigen Pflegetag des Vorjahres.
+§ 12
+Verbleibt eine Person auf eigenen Wunsch im kantonalen Pflegezentrum, obwohl ihr ein geeigneter Pflegeplatz in einem kommunalen Heim
+angeboten wurde, so ist die Gemeinde berechtigt, den Gemeindebeitrag von der betroffenen Person zurückzufordern.
+
+IV. Schlussbestimmungen
+§ 13
+1 Im ersten Jahr nach Inkrafttreten dieses Dekretes werden die Betriebsbeiträge des Kantons an kommunale Heime wie folgt festgelegt: 50
+
+Prozent der Beiträge gemäss § 5 ff. dieses Dekretes zuzüglich 50 Prozent der im Vorjahr auf altrechlicher Basis ausbezahlten Beiträge.
+§ 14
+1 Dieses Dekret tritt zusammen mit dem Altersbetreuungs- und Pflegegesetz vom 21. August 1995 in Kraft 3).
+2 Es ist im Amtsblatt zu veröffentlichen 4) und in die kantonale Gesetzessammlung aufzunehmen.
+
+Fussnoten:
+Amtsblatt 1995, S. 1615; Rechtsbuch 1964, Nr. 178a
+1) SHR 813.500.
+2) Geändert gemäss GRB vom 29. Juni 1998, in Kraft getreten am 1. Juli 1998
+(Amtsblatt 1998, S. 920).
+3) In Kraft getreten am 1. Januar 1996 (Amtsblatt 1995, S. 1620).
+4) Amtsblatt 1995, S. 1615.
+5) Fassung gemäss GRB vom 13. Dezember 1999, in Kraft getreten am 1. Januar
+2000 (Amtsblatt 1999, S. 1819).
+6) Fassung gemäss KRB vom 12. Januar 2004, in Kraft getreten am 1. Januar
+2004 (Amtsblatt 2004, S. 56).
+7) Aufgehoben durch KRB vom 12. Januar 2004, in Kraft getreten am 1. Januar
+2004 (Amtsblatt 2004, S. 56).
