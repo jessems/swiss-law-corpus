@@ -4,8 +4,8 @@ sr: "916.350.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/162"
 title: "Verordnung vom 7. Dezember 1998 für den Übergang zur neuen Milchmarktordnung (Übergangsverordnung Milch)"
 lang: "de"
-version: "2002-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/162/20021001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-162-20021001-de-pdf-a.pdf"
+version: "2002-12-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/162/20021220/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-162-20021220-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ für den Übergang zur neuen Milchmarktordnung
 916.350.3
 
 (Übergangsverordnung Milch)
-vom 7. Dezember 1998 (Stand am 19. November 2002)
+vom 7. Dezember 1998 (Stand am 21. Januar 2003)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 177 und 187 Absätze 2, 3, 5, und 14
@@ -225,7 +225,6 @@ Einzug der Konsummilch- und Konsumrahmabgabe und die Entschädigung nach der
 5
 6
 7
-
 8
 
 [AS 1983 1424, 1993 2892, 1995 1222, 1996 783, 1997 1226, 1998 2311.
@@ -712,27 +711,29 @@ Einnahmen und Ausgaben des Bundes ab 1. November 1998, die gestützt auf bisheri
 Kapitel 6a:25
 Massnahme im Zusammenhang mit der Swiss Dairy Food AG
 Art. 25a
-1 Den Vertragslieferanten mit Dauerschuldverhältnissen (Produzenten, Sammelstel-
+1 Den
 
-len, Käser und Händler) von Milch, Rahm und Frischkäse werden gegen Abtretung
-der reinen Milchgeldforderungen vom 1. August 2002 bis zum 22. September 2002
-gegenüber der Swiss Dairy Food AG 85 Prozent des Forderungsbetrages bezahlt.
-Die Auszahlung erfolgt nur, wenn die ganze Forderung gegenüber der Swiss Dairy
-Food AG dem Bund abgetreten wird.
-2 Das Bundesamt prüft die Abtretung der Forderungen und zahlt die Beträge bis zum
+Vertragslieferanten mit Dauerschuldverhältnissen (Produzenten, Sammelstellen, Käser und Händler) von Milch, Rahm und Käse wird gegen Abtretung der
+reinen Milchgeldforderungen vom 1. August 2002 bis zum 22. September 2002 gegenüber der Swiss Dairy Food AG 85 Prozent des Forderungsbetrages bezahlt.26 Die
+Auszahlung erfolgt nur, wenn die ganze Forderung gegenüber der Swiss Dairy Food
+AG dem Bund abgetreten wird.
 
-31. Dezember 2002 aus. In Ausnahmefällen erfolgt die Auszahlung nach diesem
-Zeitpunkt.
 25
+26
 
 10
 
 Eingefügt durch Ziff. I der V vom 30. Sept. 2002 (AS 2002 3575).
+Fassung gemäss Ziff. I der V vom 18. Dez. 2002 (AS 2003 155).
 
 Übergangsverordnung Milch
 
 916.350.3
 
+2 Das Bundesamt prüft die Abtretung der Forderungen und zahlt die Beträge bis zum
+
+31. Dezember 2002 aus. In Ausnahmefällen erfolgt die Auszahlung nach diesem
+Zeitpunkt.
 3 Die Swiss Dairy Food AG stellt dem Bundesamt die notwendigen Unterlagen zur
 
 Verfügung.
@@ -747,7 +748,7 @@ Art. 27
 
 Administration der Beihilfen, Zulagen und Kostenbeiträge
 
-Soweit nichts anderes vermerkt, richtet sich die Administration der Beihilfen, Zulagen und Kostenbeiträge nach Abschnitt 5 der MSV26.
+Soweit nichts anderes vermerkt, richtet sich die Administration der Beihilfen, Zulagen und Kostenbeiträge nach Abschnitt 5 der MSV27.
 Art. 28
 
 Inkrafttreten und Geltungsdauer
@@ -755,7 +756,7 @@ Inkrafttreten und Geltungsdauer
 1 Diese Verordnung tritt am 1. Mai 1999 in Kraft.
 2 Sie gilt bis zum 30. April 2004.
 
-26
+27
 
 SR 916.350.2
 

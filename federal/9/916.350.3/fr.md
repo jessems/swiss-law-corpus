@@ -4,8 +4,8 @@ sr: "916.350.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/162"
 title: "Ordonnance du 7 décembre 1998 concernant la réorganisation du marché laitier (Ordonnance de transition dans le domaine du lait)"
 lang: "fr"
-version: "2002-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/162/20021001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-162-20021001-fr-pdf-a.pdf"
+version: "2002-12-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/162/20021220/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-162-20021220-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ concernant la réorganisation du marché laitier
 
 916.350.3
 
-du 7 décembre 1998 (Etat le 19 novembre 2002)
+du 7 décembre 1998 (Etat le 21 janvier 2003)
 
 Le Conseil fédéral suisse,
 vu les art. 177 et 187, al. 2, 3, 5 et 14, de la loi du 29 avril 1998 sur l’agriculture1,
@@ -703,20 +703,21 @@ Mesure en relation avec Swiss Dairy Food SA
 
 Art. 25a
 1 85 % du montant de la créance contre Swiss Dairy Food SA seront versés aux
-fournisseurs de lait, de crème et de fromage frais, avec contrat à durée indéterminée
-(producteurs, centres collecteurs, fromagers et commerçants) contre la cession de
-ladite créance, exigible uniquement au titre de la paie du lait due pour la période du
-1er août 2002 au 22 septembre 2002. Le versement est subordonné à la cession de
+fournisseurs de lait, de crème et de fromage, avec contrat à durée indéterminée (producteurs, centres collecteurs, fromagers et commerçants) contre la cession de ladite
+créance, exigible uniquement au titre de la paie du lait due pour la période du
+1er août 2002 au 22 septembre 2002.26 Le versement est subordonné à la cession de
 l’intégralité de la créance contre Swiss Dairy Food SA à la Confédération.
 2 L’office examine la cession des créances et verse les montants dus d’ici au
 31 décembre 2002. Exceptionnellement, il procède au versement après cette date.
 3 Swiss Dairy Food SA met à la disposition de l’office les documents nécessaires.
 
 25
+26
 
 10
 
 Introduit par le ch. I de l’O du 30 sept. 2002 (RO 2002 3575).
+Nouvelle teneur selon le ch. I de l'O du 18 déc. 2002 (RO 2003 155).
 
 Réorganisation du marché laitier
 
@@ -733,7 +734,7 @@ Art. 27
 Administration des aides, des suppléments et des contributions
 aux frais
 
-Sauf dispositions contraires, l’administration des aides, des suppléments et des contributions aux frais est régie par la section 5 OSL26.
+Sauf dispositions contraires, l’administration des aides, des suppléments et des contributions aux frais est régie par la section 5 OSL27.
 Art. 28
 
 Entrée en vigueur et durée de validité
@@ -741,7 +742,7 @@ Entrée en vigueur et durée de validité
 1 La présente ordonnance entre en vigueur le 1er mai 1999.
 2 Elle a effet jusqu’au 30 avril 2004.
 
-26
+27
 
 RS 916.350.2
 
