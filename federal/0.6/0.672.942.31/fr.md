@@ -1,0 +1,1325 @@
+---
+jurisdiction: "CH"
+sr: "0.672.942.31"
+eli: "https://fedlex.data.admin.ch/eli/cc/1995/845_845_845"
+title: "Convention du 2 novembre 1994 entre la Confédération suisse et la République de l'Inde en vue d'éviter les doubles impositions en matière d'impôts sur le revenu (avec prot. et ac. amiable)"
+lang: "fr"
+version: "2000-12-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/845_845_845/20001220/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-845_845_845-20001220-fr-pdf-a.pdf"
+format: "pdf"
+---
+
+Traduction1
+
+0.672.942.31
+Convention
+entre la Confédération suisse et la République de l’Inde
+en vue d’éviter les doubles impositions en matière
+d’impôts sur le revenu
+Conclue le 2 novembre 1994
+Approuvée par l’Assemblée fédérale le 15 décembre 19942
+Entrée en vigueur par échange de notes le 29 décembre 1994
+
+(Etat le 5 juin 2001)
+
+Le Conseil fédéral suisse
+et
+le Gouvernement de la République de l’Inde,
+désireux de conclure une convention en vue d’éviter les doubles impositions en matière d’impôts sur le revenu,
+sont convenus des dispositions suivantes:
+
+Art. 1
+
+Personnes visées
+
+La présente convention s’applique aux personnes qui sont des résidents d’un Etat
+contractant ou des deux Etats contractants.
+Art. 2
+
+Impôts visés
+
+1. Les impôts auxquels s’applique la présente convention sont:
+a)
+
+en ce qui concerne l’Inde:
+l’impôt sur le revenu y compris toute surcharge;
+
+b)
+
+en ce qui concerne la Suisse:
+les impôts fédéraux, cantonaux et communaux sur le revenu (revenu total,
+produit du travail, rendement de la fortune, bénéfices industriels et commerciaux, gains en capital et autres revenus).
+
+2. La convention s’applique aussi aux impôts de nature identique ou analogue qui
+seraient établis par l’un ou l’autre Etat contractant après la date de signature de la
+présente convention et qui s’ajouteraient aux impôts mentionnés au par. 1 du présent
+article ou qui les remplaceraient.
+3. Dans la présente convention, l’expression «impôts indiens» désigne les impôts
+établis par l’Inde auxquels la présente convention s’applique; l’expression «impôts
+suisses» désigne les impôts établis par la Suisse auxquels la présente convention
+s’applique; le terme «impôts» désigne les impôts indiens ou suisses, selon le contexte; toutefois les impôts mentionnés dans les dispositions des paragraphes précéRS 1995 845; FF 1994 V 221
+1
+Le texte original est publié, sous le même chiffre, dans l’édition allemande du présent
+recueil.
+2
+RO 1995 844
+
+1
+
+0.672.942.31
+
+Double imposition
+
+dents du présent article ne comprennent pas les pénalisations ou intérêts établis
+conformément à la législation en vigueur dans l’un ou l’autre Etat contractant sur
+des impôts auxquels la présente convention s’applique.
+4. Les autorités compétentes des Etats contractants se communiquent les modifications importantes apportées à leurs législations fiscales respectives.
+Art. 3
+
+Définitions générales
+
+1. Au sens de la présente convention, à moins que le contexte n’exige une interprétation différente:
+a)3 le terme «Inde» désigne le territoire de l’Inde et comprend la mer territoriale
+et l’espace aérien se trouvant au-dessus, ainsi que toute autre zone maritime
+sur laquelle l’Inde exerce ses droits souverains et autres droits y relatifs selon la législation indienne et conformément au droit international, y compris
+à la Convention des Nations Unies sur le droit de la mer;
+
+3
+
+2
+
+b)
+
+le terme «Suisse» désigne la Confédération suisse;
+
+c)
+
+les expressions «un Etat contractant» et «l’autre Etat contractant» désignent
+suivant le contexte l’Inde ou la Suisse;
+
+d)
+
+le terme «personne» comprend les personnes physiques, les sociétés, les
+groupements de personnes ou toutes autres entités imposables en vertu de la
+législation en vigueur dans l’un ou l’autre Etat contractant;
+
+e)
+
+le terme «société» désigne toute personne morale ou toute entité qui est considérée comme une société aux fins d’imposition en vertu de la législation
+fiscale de chaque Etat contractant;
+
+f)
+
+les expressions «entreprise d’un Etat contractant» et «entreprise de l’autre
+Etat contractant» désignent respectivement une entreprise exploitée par un
+résident d’un Etat contractant et une entreprise exploitée par un résident de
+l’autre Etat contractant;
+
+g)
+
+l’expression «autorité compétente» désigne en ce qui concerne l’Inde, le
+«Central Government in the Department of Revenue» ou son représentant
+autorisé, et en ce qui concerne la Suisse, le Directeur de l’Administration fédérale des contributions ou son représentant autorisé;
+
+h)
+
+le terme «nationaux» désigne toutes les personnes physiques qui possèdent
+la nationalité d’un Etat contractant et toutes les personnes morales, sociétés
+de personnes ou groupements de personnes constitués conformément à la législation en vigueur dans un Etat contractant;
+
+i)
+
+l’expression «trafic international» désigne tout transport effectué par un aéronef exploité par une entreprise d’un Etat contractant, sauf lorsque
+l’aéronef n’est exploité qu’entre des points situés dans l’autre Etat contractant;
+
+Nouvelle teneur selon l’art. 1 du Prot. du 16 fév. 2000, approuvé par l’Ass. féd. le 11 déc.
+2000 et en vigueur depuis le 20 déc. 2000 (RO 2001 1477 1476; FF 2000 5107).
+
+Impôts sur le revenu – Conv. avec l’Inde
+
+0.672.942.31
+
+j)
+
+l’expression «exploitation d’aéronef» désigne toute activité commerciale de
+transport aérien de passagers, courrier, bétail ou marchandises effectuée par
+les propriétaires, les locataires ou affréteurs d’un aéronef, y compris la vente
+de billets pour ces transports pour le compte d’autres entreprises, la location
+accessoire d’aéronefs et toute autre activité directement liée à ces transports;
+
+k)
+
+l’expression «année fiscale» désigne:
+(i) en ce qui concerne l’Inde, l’année précédente («previous year») telle
+que définie par la loi indienne concernant l’impôt sur le revenu;
+(ii) en ce qui concerne la Suisse, l’année civile.
+
+2. Pour l’application des dispositions de la présente convention par un Etat contractant, toute expression qui n’y est pas définie a le sens que lui attribue le droit en
+vigueur de cet Etat concernant les impôts auxquels s’applique la présente convention, à moins que le contexte n’exige une interprétation différente.
+Art. 4
+
+Domicile fiscal
+
+1. Au sens de la présente convention, l’expression «résident d’un Etat contractant»
+désigne toute personne qui, en vertu de la législation de cet Etat, est assujettie à
+l’impôt dans cet Etat, en raison de son domicile, de sa résidence, de son lieu de
+constitution, de son siège de direction ou de tout autre critère de nature analogue.
+2. Lorsque, selon les dispositions du paragraphe 1, une personne physique est un
+résident des deux Etats contractants, sa situation de résident au sens de la présente
+convention est réglée de la manière suivante:
+a)
+
+la personne est considérée comme un résident de l’Etat contractant où elle
+dispose d’un foyer d’habitation permanent. Si elle dispose d’un foyer
+d’habitation permanent dans les deux Etats contractants, elle est considérée
+comme un résident de l’Etat contractant avec lequel ses liens personnels et
+économiques sont les plus étroits (désignés ci-après «centre des intérêts vitaux»);
+
+b)
+
+si l’Etat contractant où la personne a le centre de ses intérêts vitaux ne peut
+pas être déterminé, ou si elle ne dispose d’un foyer d’habitation permanent
+dans aucun des Etats contractants, elle est considérée comme un résident de
+l’Etat contractant où elle séjourne de façon habituelle;
+
+c)
+
+si la personne séjourne de façon habituelle dans les deux Etats contractants
+ou si elle ne séjourne de façon habituelle dans aucun d’eux, elle est considérée comme un résident de l’Etat contractant dont elle possède la nationalité;
+
+d)
+
+si la personne possède la nationalité des deux Etats contractants ou si elle ne
+possède la nationalité d’aucun d’eux, les autorités compétentes des Etats
+contractants tranchent la question d’un commun accord.
+
+3. Lorsque, selon les dispositions du par. 1, une personne autre qu’une personne
+physique est un résident des deux Etats contractants, elle est considérée comme un
+résident de l’Etat contractant où son siège de direction effective est situé.
+
+3
+
+0.672.942.31
+
+Art. 5
+
+Double imposition
+
+Etablissement stable
+
+1. Au sens de la présente convention, l’expression «établissement stable» désigne
+une installation fixe d’affaires par l’intermédiaire de laquelle l’entreprise exerce tout
+ou partie de son activité.
+2. L’expression «établissement stable» comprend notamment:
+a)
+
+un siège de direction,
+
+b)
+
+une succursale,
+
+c)
+
+un bureau,
+
+d)
+
+un magasin ou d’autres locaux de vente,
+
+e)
+
+une usine,
+
+f)
+
+un atelier,
+
+g)
+
+un entrepôt en relation à une personne qui fournit des facilités d’entreposage
+pour des tiers,
+
+h)
+
+une exposition permanente de ventes,
+
+i)
+
+une mine, une carrière, un puits de pétrole ou de gaz ou tout autre lieu
+d’extraction de ressources naturelles,
+
+j)
+
+un chantier de construction ou de montage ou des activités de surveillance y
+relatives lorsque le chantier ou les activités de surveillance s’étendent sur
+une période supérieure à six mois,
+
+k)
+
+une installation ou une construction utilisée pendant plus de 90 jours à des
+fins de recherches ou de préparation à l’exploitation de ressources naturelles,
+et
+
+l)
+
+la fourniture de prestations de services techniques, autres que les prestations
+de services définies à l’art. 12, dans un Etat contractant par des employés ou
+tout autre personnel d’une entreprise, mais seulement si:4
+(i) ces activités soient exercées dans cet Etat pendant une période ou des
+périodes dont la durée totale excède 90 jours au cours d’une période de
+douze mois; ou
+(ii) les services soient fournis dans cet Etat pour le compte d’une entreprise
+apparentée (au sens du par. 1 de l’art. 9) pendant une période ou des périodes dont la durée totale excède 30 jours au cours d’une période de
+douze mois.
+
+3. On considère qu’il n’y a pas «établissement stable» si:
+
+4
+
+4
+
+a)
+
+il est fait usage d’installations aux seules fins de stockage ou d’exposition de
+marchandises appartenant à l’entreprise;
+
+b)
+
+des marchandises appartenant à l’entreprise sont entreposées aux seules fins
+de stockage ou d’exposition;
+
+Nouvelle teneur selon l’art. 2 ch. 1 du Prot. du 16 fév. 2000, approuvé par l’Ass. féd. le
+11 déc. 2000 et en vigueur depuis le 20 déc. 2000 (RO 2001 1477 1476; FF 2000 5107).
+
+Impôts sur le revenu – Conv. avec l’Inde
+
+0.672.942.31
+
+c)
+
+des marchandises appartenant à l’entreprise sont entreposées aux seules fins
+de transformation par une autre entreprise;
+
+d)
+
+une installation fixe d’affaires est utilisée aux seules fins d’acheter des marchandises ou de réunir des informations, pour l’entreprise;
+
+e)
+
+une installation fixe d’affaires est utilisée aux seules fins de publicité, de
+fourniture d’informations, de recherches scientifiques, et si ces activités sont
+de caractère préparatoire ou auxiliaire par rapport à l’activité industrielle ou
+commerciale de l’entreprise.
+
+f)5 une installation fixe d’affaires est utilisée aux seules fins de l’exercice cumulé d’activités mentionnées aux sous-par. a) à e), à condition que l’activité
+d’ensemble de l’installation fixe d’affaires résultant de ce cumul garde un
+caractère préparatoire ou auxiliaire.
+4. Nonobstant les dispositions précédentes du présent article, une entreprise
+d’assurance d’un Etat contractant est considérée comme ayant un établissement stable dans l’autre Etat contractant, à l’exception de ses activités de réassurance, si elle
+encaisse des primes sur le territoire de cet autre Etat ou y assure des risques locaux
+par l’intermédiaire d’une personne autre qu’un agent jouissant d’un statut indépendant auquel s’applique le par. 6. 6
+5. Une personne – autre qu’un agent jouissant d’un statut indépendant auquel
+s’applique le du par. 67 – agissant pour une entreprise de l’autre Etat contractant est
+considérée comme étant un établissement stable de cette entreprise dans le premier
+Etat mentionné si:
+(i)
+
+elle dispose dans cet Etat de pouvoirs qu’elle y exerce habituellement lui
+permettant de négocier et de conclure des contrats pour l’entreprise, à moins
+que ses activités ne soient limitées à l’achat de marchandises pour
+l’entreprise; ou
+
+(ii) elle entretient habituellement dans le premier Etat contractant mentionné un
+stock de marchandises depuis lequel elle livre régulièrement ces marchandises pour l’entreprise; ou
+(iii) en agissant ainsi, elle produit ou transforme dans cet Etat pour l’entreprise
+des marchandises appartenant à celle-ci, la présente disposition ne
+s’appliquant qu’aux marchandises ainsi produites ou transformées.8
+6. Une entreprise d’un Etat contractant n’est pas considérée comme ayant un établissement stable dans l’autre Etat contractant du seul fait qu’elle exerce son activité
+dans cet autre Etat par l’entremise d’un courtier, d’un commissionnaire général ou
+de tout autre agent jouissant d’un statut indépendant, à condition que ces personnes
+agissent dans le cadre ordinaire de leur activité. Toutefois, si les activités de cet
+5
+6
+7
+8
+
+Introduite par l’art. 2 ch. 2 du Prot. du 16 fév. 2000, approuvé par l’Ass. féd. le 11 déc.
+2000 et en vigueur depuis le 20 déc. 2000 (RO 2001 1477 1476; FF 2000 5107).
+Introduit par l’art. 2 ch. 3 du Prot. du 16 fév. 2000, approuvé par l’Ass. féd. le 11 déc.
+2000 et en vigueur depuis le 20 déc. 2000 (RO 2001 1477 1476; FF 2000 5107).
+Nouvelle teneur selon l’art. 2 ch. 5 du Prot. du 16 fév. 2000, approuvé par l’Ass. féd. le
+11 déc. 2000 et en vigueur depuis le 20 déc. 2000 (RO 2001 1477 1476; FF 2000 5107).
+Anciennement par. 4.
+
+5
+
+0.672.942.31
+
+Double imposition
+
+agent sont exercées totalement ou presque totalement pour le compte de cette entreprise et d’autres entreprises qu’elle contrôle ou dans lesquelles elle dispose d’un
+pouvoir de contrôle, il ne sera pas considéré comme un agent jouissant d’un statut
+indépendant au sens des dispositions du présent paragraphe.9
+7. Le fait qu’une société qui est un résident d’un Etat contractant contrôle ou est
+contrôlée par une société qui est un résident de l’autre Etat contractant ou qui exerce
+son activité dans cet autre Etat contractant (que ce soit par l’intermédiaire d’un établissement stable ou non) ne suffit pas, en lui-même, à faire de l’une quelconque de
+ces sociétés un établissement stable de l’autre.10
+Art. 6
+
+Revenus immobiliers
+
+1. Les revenus provenant de biens immobiliers sont également imposables dans
+l’Etat contractant où ces biens sont situés.11
+2. L’expression «biens immobiliers» est définie conformément au droit de l’Etat
+contractant où les biens sont situés. L’expression comprend en tout cas les accessoires, le cheptel mort ou vif des exploitations agricoles et forestières, les droits auxquels s’appliquent les dispositions du droit privé concernant la propriété foncière,
+l’usufruit des biens immobiliers et les droits à des paiements variables ou fixes pour
+l’exploitation ou la concession de l’exploitation de gisements minéraux, puits de
+pétrole, carrières et autres lieux d’extraction de ressources naturelles. Les navires et
+aéronefs ne sont pas considérés comme des biens immobiliers.
+3. Les dispositions du par. 1 s’appliquent aux revenus provenant de l’exploitation
+directe, de la location ou de l’affermage, ainsi que de toute autre forme
+d’exploitation de biens immobiliers.
+4. Les dispositions des par. 1 et 3 s’appliquent également aux revenus provenant
+des biens immobiliers d’une entreprise ainsi qu’aux revenus des biens immobiliers
+servant à l’exercice d’une profession libérale.
+Art. 7
+
+Bénéfices des entreprises
+
+1. Les bénéfices d’une entreprise d’un Etat contractant, autres que les bénéfices
+provenant de l’exploitation en trafic international de navires, ne sont imposables que
+dans cet Etat, à moins que l’entreprise n’exerce son activité dans l’autre Etat contractant par l’intermédiaire d’un établissement stable qui y est situé. Si l’entreprise
+exerce son activité d’une telle façon, les bénéfices de l’entreprise sont imposables
+dans l’autre Etat mais uniquement dans la mesure où ils sont directement ou indirectement imputables à cet établissement stable.
+2. Lorsqu’une entreprise d’un Etat contractant exerce son activité dans l’autre Etat
+contractant par l’intermédiaire d’un établissement stable qui y est situé, il est imputé,
+dans chaque Etat contractant, à cet établissement stable les bénéfices qu’il aurait pu
+réaliser s’il avait constitué une entreprise distincte exerçant des activités identiques
+9
+10
+11
+
+6
+
+Anciennement par. 5
+Anciennement par. 6
+Nouvelle teneur selon l’art. 3 du Prot. du 16 fév. 2000, approuvé par l’Ass. féd. le 11 déc.
+2000 et en vigueur depuis le 20 déc. 2000 (RO 2001 1477 1476; FF 2000 5107).
+
+Impôts sur le revenu – Conv. avec l’Inde
+
+0.672.942.31
+
+ou analogues dans des conditions identiques ou analogues et traitant en toute indépendance avec l’entreprise dont il constitue un établissement stable.
+3. Dans le calcul des bénéfices d’un établissement stable, sont admises en déduction
+les dépenses exposées aux fins poursuivies par cet établissement stable soit dans
+l’Etat où est situé cet établissement stable, soit ailleurs. Les dépenses de direction et
+les frais généraux d’administration sont admis en déduction conformément à la législation fiscale de cet Etat. Toutefois, le présent paragraphe n’autorise pas la déduction de dépenses ou frais qui ne seraient pas déductibles si l’établissement stable
+était une entreprise séparée.
+4. S’il est d’usage, dans un Etat contractant, de déterminer les bénéfices imputables
+à un établissement stable sur la base d’une répartition des bénéfices totaux de
+l’entreprise entre ses diverses parties, aucune disposition du par. 2 n’empêche cet
+Etat contractant de déterminer les bénéfices imposables selon la répartition en usage;
+la méthode de répartition adoptée doit cependant être telle que le résultat obtenu soit
+conforme aux principes exposés dans le présent article.
+5. Aucun bénéfice n’est imputé à un établissement stable du fait qu’il a simplement
+acheté des marchandises pour l’entreprise.
+6. Lorsque les bénéfices comprennent des éléments de revenu traités séparément
+dans d’autres articles de la présente convention, les dispositions de ces articles ne
+sont pas affectées par les dispositions du présent article.
+Art. 8
+
+Navigation aérienne
+
+1. Les bénéfices qu’une entreprise d’un Etat contractant tire de l’exploitation en trafic international d’aéronefs ne sont imposables que dans cet Etat. 12
+2. Les dispositions du paragraphe 1 s’appliquent aussi aux bénéfices provenant de
+la participation à un pool, une exploitation en commun ou un organisme international d’exploitation.
+Art. 9
+
+Entreprises associées
+
+1. Lorsque
+a)
+
+une entreprise d’un Etat contractant participe directement ou indirectement à
+la direction, au contrôle ou au capital d’une entreprise de l’autre Etat contractant, ou que
+
+b)
+
+les mêmes personnes participent directement ou indirectement à la direction,
+au contrôle ou au capital d’une entreprise d’un Etat contractant et d’une entreprise de l’autre Etat contractant,
+
+et que, dans l’un et l’autre cas, les deux entreprises sont, dans leurs relations commerciales ou financières, liées par des conditions, convenues ou imposées, qui diffèrent de celles qui seraient convenues entre des entreprises indépendantes, les bénéfices qui, sans ces conditions, auraient été réalisés par l’une des entreprises mais n’ont
+12
+
+Nouvelle teneur selon l’art. 4 du Prot. du 16 fév. 2000, approuvé par l’Ass. féd. le 11 déc.
+2000 et en vigueur depuis le 20 déc. 2000 (RO 2001 1477 1476; FF 2000 5107).
+
+7
+
+0.672.942.31
+
+Double imposition
+
+pu l’être en fait à cause de ces conditions, peuvent être inclus dans les bénéfices de
+cette entreprise et imposés en conséquence.
+2. Lorsqu’un Etat contractant inclut dans les bénéfices d’une entreprise de cet Etat –
+et impose en conséquence – des bénéfices sur lesquels une entreprise de l’autre Etat
+contractant a été imposée dans cet autre Etat, et que les bénéfices ainsi inclus sont
+des bénéfices qui auraient été réalisés par l’entreprise du premier Etat si les conditions convenues entre les deux entreprises avaient été celles qui auraient été convenues entre des entreprises indépendantes, l’autre Etat procède à un ajustement approprié du montant de l’impôt qui y a été perçu sur ces bénéfices. Pour déterminer
+cet ajustement, il est tenu compte des autres dispositions de la présente Convention,
+et, si c’est nécessaire, les autorités compétentes des Etats contractants se consultent.13
+Art. 10
+
+Dividendes
+
+1. Les dividendes payés par une société qui est un résident d’un Etat contractant à
+un résident de l’autre Etat contractant sont imposables dans cet autre Etat.
+2. Toutefois, ces dividendes sont aussi imposables dans l’Etat contractant dont la
+société qui paie les dividendes est un résident, et selon la législation de cet Etat,
+mais si le bénéficiaire effectif des dividendes est un résident de l’autre Etat contractant, l’impôt ainsi établi ne peut excéder 10 pour cent du montant brut des dividendes.14
+Le présent paragraphe n’affecte pas l’imposition de la société au titre des bénéfices
+qui servent au paiement des dividendes.
+3. Le terme «dividendes» employé dans le présent article désigne les revenus provenant d’actions, actions ou bons de jouissance, parts de mine, parts de fondateur ou
+autres parts bénéficiaires à l’exception des créances, ainsi que les revenus d’autres
+parts sociales soumis au même régime fiscal que les revenus d’actions par la législation fiscale de l’Etat dont la société distributrice est un résident.
+4. Les dispositions des par. 1 et 2 ne s’appliquent pas lorsque le bénéficiaire effectif
+des dividendes, résident d’un Etat contractant, exerce dans l’autre Etat contractant
+dont la société qui paie les dividendes est un résident, soit une activité industrielle
+ou commerciale par l’intermédiaire d’un établissement stable qui y est situé, soit une
+profession indépendante au moyen d’une base fixe qui y est située, et que la participation génératrice des dividendes s’y rattache effectivement. Dans ce cas, les dispositions de l’art. 7 ou de l’art. 14, suivant les cas, sont applicables. 15
+5. Lorsqu’une société qui est un résident d’un Etat contractant tire des bénéfices ou
+des revenus de l’autre Etat contractant, cet autre Etat ne peut percevoir aucun impôt
+sur les dividendes payés par la société, sauf dans la mesure où ces dividendes sont
+13
+14
+15
+
+8
+
+Introduit par l’art. 5 ch. 2 du Prot. du 16 fév. 2000, approuvé par l’Ass. féd. le 11 déc.
+2000 et en vigueur depuis le 20 déc. 2000 (RO 2001 1477 1476; FF 2000 5107).
+Nouvelle teneur selon l’art. 6 ch. 1 du Prot. du 16 fév. 2000, approuvé par l’Ass. féd. le
+11 déc. 2000 et en vigueur depuis le 20 déc. 2000 (RO 2001 1477 1476; FF 2000 5107).
+Nouvelle teneur selon l’art. 6 ch. 2 du Prot. du 16 fév. 2000, approuvé par l’Ass. féd. le
+11 déc. 2000 et en vigueur depuis le 20 déc. 2000 (RO 2001 1477 1476; FF 2000 5107).
+
+Impôts sur le revenu – Conv. avec l’Inde
+
+0.672.942.31
+
+payés à un résident de cet autre Etat ou dans la mesure où la participation génératrice des dividendes se rattache effectivement à un établissement stable ou à une
+base fixe situés16 dans cet autre Etat, ni prélever aucun impôt, au titre de
+l’imposition des bénéfices non distribués, sur les bénéfices non distribués de la société, même si les dividendes payés ou les bénéfices non distribués consistent en tout
+ou en partie en bénéfices ou revenus provenant de cet autre Etat.
+Art. 11
+
+Intérêts
+
+1. Les intérêts provenant d’un Etat contractant et payés à un résident de l’autre Etat
+contractant sont imposables dans cet autre Etat.
+2. Toutefois, ces intérêts sont aussi imposables dans l’Etat contractant d’où ils proviennent et selon la législation de cet Etat, mais si le bénéficiaire effectif des intérêts
+est un résident de l’autre Etat contractant, l’impôt ainsi établi ne peut excéder 10 %
+du montant brut des intérêts. 17
+...18
+3. Nonobstant les dispositions du par. 2,19
+a)20 les intérêts provenant de Suisse et payés à un résident de l’Inde ne sont imposables qu’en Inde s’ils sont payés à raison d’un prêt accordé, garanti ou
+assuré, ou d’un crédit approuvé, garanti ou assuré par le gouvernement de
+l’Inde, une de ses subdivisions politiques ou collectivités locales, par un de
+ses organismes de droit public, par l’Export-Import Bank of India, la Reserve Bank of India, l’Industrial Finance Corporation of India, l’Industrial
+Development Bank of India, la National Housing Bank, la Small Industries
+Development Bank of India ou toute institution spécifiée et convenue par
+échange de lettres entre les autorités compétentes des Etats contractants;
+
+16
+
+17
+18
+19
+20
+
+b)
+
+les intérêts provenant de l’Inde et payés à un résident de Suisse ne sont imposables qu’en Suisse s’ils sont payés à raison d’un prêt accordé, garanti ou
+assuré, ou par un crédit approuvé, garanti ou assuré conformément aux dispositions suisses réglant la garantie des risques à l’exportation ou aux investissements ou par toute institution spécifiée et convenue par échange de lettres entre les autorités compétentes des Etats contractants;
+
+c)
+
+les intérêts provenant d’un Etat contractant et payés à un résident de l’autre
+Etat contractant qui exploite des aéronefs en trafic international ne sont im-
+
+Nouvelle teneur du membre de phrase selon l’art. 6 ch. 3 du Prot. du 16 fév. 2000,
+approuvé par l’Ass. féd. le 11 déc. 2000 et en vigueur depuis le 20 déc. 2000 (RO 2001
+1477 1476; FF 2000 5107).
+Nouvelle teneur selon l’art. 7 ch. 1 du Prot. du 16 fév. 2000, approuvé par l’Ass. féd. le
+11 déc. 2000 et en vigueur depuis le 20 déc. 2000 (RO 2001 1477 1476; FF 2000 5107).
+Par. abrogé par l’art. 7 ch. 2 du Prot. du 16 fév. 2000, approuvé par l’Ass. féd. le 11 déc.
+2000 (RO 2001 1477 1476; FF 2000 5107).
+Nouvelle teneur selon l’art. 7 ch. 4 du Prot. du 16 fév. 2000, approuvé par l’Ass. féd. le
+11 déc. 2000 et en vigueur depuis le 20 déc. 2000 (RO 2001 1477 1476; FF 2000 5107).
+Nouvelle teneur selon l’art. 7 ch. 4 du Prot. du 16 fév. 2000, approuvé par l’Ass. féd. le
+11 déc. 2000 et en vigueur depuis le 20 déc. 2000 (RO 2001 1477 1476; FF 2000 5107).
+
+9
+
+0.672.942.31
+
+Double imposition
+
+posables que dans cet autre Etat dans la mesure où ces intérêts sont payés sur
+des fonds liés à une telle activité;
+d)
+
+les intérêts provenant de l’Inde et payés à un résident de Suisse sont exonérés de l’impôt indien si le prêt ou autre endettement pour lequel les intérêts
+sont payés est un prêt approuvé. L’expression «prêt approuvé» désigne tout
+prêt ou autre dette approuvé par le Gouvernement de l’Inde dans ce contexte. 21
+
+4. Le terme «intérêts» employé dans le présent article désigne les revenus des créances de toute nature, assorties ou non de garanties hypothécaires ou d’une clause de
+participation aux bénéfices du débiteur, et notamment les revenus des fonds publics
+et des obligations d’emprunts, y compris les primes et lots attachés à ces titres. Les
+pénalisations pour paiement tardif ne sont pas considérées comme des intérêts au
+sens du présent article. 22
+5. Les dispositions des par. 1 et 2 ne s’appliquent pas lorsque le bénéficiaire effectif des intérêts, résident d’un Etat contractant, exerce dans l’autre Etat contractant
+d’où proviennent les intérêts, soit une activité industrielle ou commerciale par
+l’intermédiaire d’un établissement stable qui y est situé, soit une profession indépendante au moyen d’une base fixe qui y est située, et que la créance génératrice des
+intérêts s’y rattache effectivement. Dans ce cas, les dispositions de l’art. 7 ou de
+l’art. 14, suivant les cas, sont applicables. 23
+6. Les intérêts sont considérés comme provenant d’un Etat contractant lorsque le
+débiteur est cet Etat lui-même, une subdivision politique, une collectivité locale ou
+un résident de cet Etat. Toutefois, lorsque le débiteur des intérêts, qu’il soit ou non
+un résident d’un Etat contractant, a dans un Etat contractant un établissement stable,
+ou une base fixe, pour lequel la dette donnant lieu au paiement des intérêts a été
+contractée et qui supporte la charge de ces intérêts, ceux-ci sont considérés comme
+provenant de l’Etat où l’établissement stable, ou la base fixe, est situé. 24
+7. Si, par suite de relations spéciales existant entre le débiteur et le bénéficiaire effectif ou que l’un et l’autre entretiennent avec de tierces personnes, le montant des
+intérêts payés, compte tenu de la créance pour laquelle ils sont payés, excède celui
+dont seraient convenus le débiteur et le bénéficiaire effectif en l’absence de pareilles
+relations, les dispositions du présent article ne s’appliquent qu’à ce dernier montant.
+Dans ce cas, la partie excédentaire des paiements reste imposable selon la législation
+de chaque Etat contractant et compte tenu des autres dispositions de la présente convention. 25
+
+21
+22
+23
+
+24
+
+25
+
+10
+
+Anciennement par. 4.
+Anciennement par. 5.
+Anciennement par. 6. Nouvelle teneur selon l’art. 7 ch. 6 du Prot. du 16 fév. 2000,
+approuvé par l’Ass. féd. le 11 déc. 2000 et en vigueur depuis le 20 déc. 2000 (RO 2001
+1477 1476; FF 2000 5107).
+Anciennement par. 7. Nouvelle teneur selon l’art. 7 ch. 6 du Prot. du 16 fév. 2000,
+approuvé par l’Ass. féd. le 11 déc. 2000 et en vigueur depuis le 20 déc. 2000 (RO 2001
+1477 1476; FF 2000 5107).
+Anciennement par. 8.
+
+Impôts sur le revenu – Conv. avec l’Inde
+
+Art. 1226
+
+0.672.942.31
+
+Redevances et rémunérations pour prestations de services techniques
+
+1. Les redevances et rémunérations pour prestations de services techniques provenant d’un Etat contractant et payées à un résident de l’autre Etat contractant sont
+imposables dans cet autre Etat.
+2. Toutefois, ces redevances et rémunérations pour prestations de services techniques sont aussi imposables dans l’Etat contractant d’où elles proviennent et selon la
+législation de cet Etat, mais si le bénéficiaire effectif des redevances ou rémunérations pour prestations de services techniques est un résident de l’autre Etat contractant, l’impôt ainsi établi ne peut excéder 10 % du montant brut de ces redevances ou
+rémunérations pour prestations de services techniques.
+3. Le terme «redevances» employé dans le présent article désigne les rémunérations
+de toute nature payées pour l’usage, ou la concession de l’usage, d’un droit d’auteur
+sur une œuvre littéraire, artistique ou scientifique, y compris les films cinématographiques ou travaux sur film, bandes magnétoscopiques ou autres moyens de reproduction utilisés pour la radiodiffusion ou télévision, d’un brevet, d’une marque de
+fabrique ou de commerce, d’un dessin ou d’un modèle, d’un plan, d’une formule ou
+d’un procédé secrets, ainsi que pour l’usage ou la concession de l’usage d’un équipement industriel, commercial ou scientifique ou pour des informations ayant trait à
+une expérience acquise dans le domaine industriel, commercial ou scientifique.
+4. Au sens du présent article, l’expression «rémunérations pour prestations de services techniques» désigne les rémunérations de toute nature payées à une personne
+pour la fourniture de prestations de services de direction («managerial»), de services
+techniques ou de conseils, y compris les prestations fournies par du personnel technique ou autre.
+5. Nonobstant les dispositions du par. 4, les «rémunérations pour prestations de services techniques» ne comprennent pas les montants payés:
+a)
+
+au titre de l’enseignement dans une institution d’éducation ou par une telle
+institution;
+
+b)
+
+au titre des prestations de services tombant sous le coup des dispositions de
+l’art. 14 ou de l’art. 15, suivant les cas.
+
+6. Les dispositions des par. 1 et 2 ne s’appliquent pas lorsque le bénéficiaire effectif
+des redevances ou rémunérations pour prestations de services techniques, résident
+d’un Etat contractant, exerce dans l’autre Etat contractant d’où proviennent les redevances ou rémunérations pour prestations de services techniques, soit une activité
+industrielle ou commerciale par l’intermédiaire d’un établissement stable qui y est
+situé, soit une profession indépendante au moyen d’une base fixe qui y est située, et
+que le contrat en raison duquel les redevances ou rémunérations pour prestations de
+services techniques sont payées s’y rattache effectivement. Dans ce cas, les dispositions de l’art. 7 ou de l’art. 14, suivant les cas, sont applicables.
+
+26
+
+Nouvelle teneur selon l’art. 8 ch. 1 et 2 du Prot. du 16 fév. 2000, approuvé par l’Ass. féd.
+le 11 déc. 2000 et en vigueur depuis le 20 déc. 2000 (RO 2001 1477 1476; FF 2000
+5107).
+
+11
+
+0.672.942.31
+
+Double imposition
+
+7. Les redevances et rémunérations pour prestations de services techniques sont considérées comme provenant d’un Etat contractant lorsque le débiteur est cet Etat luimême, une subdivision politique, une collectivité locale ou un résident de cet Etat.
+Toutefois, lorsque le débiteur des redevances ou des rémunérations pour prestations
+de services techniques, qu’il soit ou non un résident d’un Etat contractant, a dans un
+Etat contractant un établissement stable, ou une base fixe, pour lequel l’obligation
+de payer les redevances ou les rémunérations pour prestations de services techniques
+a été contractée et qui supporte la charge de ces redevances ou de ces rémunérations
+pour prestations de services techniques, ces redevances ou ces rémunérations pour
+prestations de services techniques sont considérées comme provenant de l’Etat où
+l’établissement stable, ou la base fixe, est situé.
+8. Lorsque, en raison de relations spéciales existant entre le débiteur et le bénéficiaire effectif ou que l’un et l’autre entretiennent avec de tierces personnes, le montant payé des redevances ou des rémunérations de prestations de services techniques,
+excède celui qui aurait été payé en l’absence de pareilles relations, les dispositions
+du présent article ne s’appliquent qu’à ce dernier montant. Dans ce cas, la partie excédentaire des paiements reste imposable selon la législation de chaque Etat contractant et compte tenu des autres dispositions de la présente convention.
+Art. 13
+
+Gains en capital
+
+1. Les gains qu’un résident d’un Etat contractant tire de l’aliénation de biens immobiliers visés à l’art. 6, et situés dans l’autre Etat contractant, sont imposables dans
+cet autre Etat.
+2. Les gains provenant de l’aliénation de biens mobiliers qui font partie de l’actif
+d’un établissement stable qu’une entreprise d’un Etat contractant a dans l’autre Etat
+contractant, ou de biens mobiliers qui appartiennent à une base fixe dont un résident
+d’un Etat contractant dispose dans l’autre Etat contractant pour l’exercice d’une
+profession indépendante, y compris de tels gains provenant de l’aliénation de cet
+établissement stable (seul ou avec l’ensemble de l’entreprise) ou de cette base fixe,
+sont imposables dans cet autre Etat. 27
+3. Les gains provenant de l’aliénation de navires ou aéronefs exploités en trafic international ou de biens mobiliers affectés à l’exploitation de ces navires ou aéronefs,
+ne sont imposables que dans l’Etat contractant où le siège de direction effective de
+l’entreprise est situé.
+4. Les gains provenant de l’aliénation d’actions d’une société dont les biens sont
+constitués principalement de biens immobiliers situés dans un Etat contractant, sont
+imposables dans cet Etat.
+5. Les gains provenant de l’aliénation d’actions (à l’exception des actions mentionnées au par. 4) d’une société qui est un résident d’un Etat contractant:
+
+27
+
+12
+
+Nouvelle teneur selon l’art. 9 ch. 1 du Prot. du 16 fév. 2000, approuvé par l’Ass. féd. le
+11 déc. 2000 et en vigueur depuis le 20 déc. 2000 (RO 2001 1477 1476; FF 2000 5107).
+
+Impôts sur le revenu – Conv. avec l’Inde
+
+0.672.942.31
+
+a)
+
+ne sont imposables que dans l’Etat contractant dont le cédant est un résident;
+
+b)
+
+nonobstant les dispositions du sous-par. a), l’Inde peut imposer les gains
+réalisés lors de l’aliénation d’actions d’une société qui est un résident de
+l’Inde.
+Dans ce cas, les dispositions du sous-par. b) du par. 1 de l’art. 23 s’appliquent. 28
+
+6. Les gains provenant de l’aliénation de tous biens autres que ceux visés aux par.
+1, 2, 3, 4 et 5 ne sont imposables que dans l’Etat contractant dont le cédant est un
+résident.
+Art. 1429
+
+Professions indépendantes
+
+1. Les revenus qu’un résident d’un Etat contractant tire d’une profession libérale ou
+d’autres activités de caractère indépendant ne sont imposables que dans cet Etat,
+sauf dans les circonstances suivantes, où ils sont également imposables dans l’autre
+Etat contractant:
+a)
+
+si ce résident dispose de façon habituelle dans l’autre Etat contractant d’une
+base fixe pour l’exercice de ses activités; dans un tel cas, seule la part des
+revenus imputable à cette base fixe est imposable dans l’autre Etat contractant, ou
+
+b)
+
+s’il séjourne dans l’autre Etat contractant pour une période ou des périodes
+égales ou supérieures à 183 jours durant toute période de douze mois commençant ou se terminant durant l’année fiscale considérée; dans un tel cas,
+seule la part des revenus attribuable à l’activité exercée dans cet autre Etat y
+est imposable.
+
+2. L’expression «profession libérale» comprend notamment les activités indépendantes d’ordre scientifique, littéraire, artistique, éducatif ou pédagogique, ainsi que
+les activités indépendantes des médecins, avocats, ingénieurs, architectes, chirurgiens, dentistes et comptables.
+Art. 1530
+
+Professions dépendantes
+
+1. Sous réserve des dispositions des art. 16, 18, 19, 20 et 21, les salaires, traitements
+et autres rémunérations similaires qu’un résident d’un Etat contractant reçoit au titre
+d’un emploi salarié ne sont imposables que dans cet Etat, à moins que l’emploi ne
+soit exercé dans l’autre Etat contractant. Si l’emploi y est exercé, les rémunérations
+reçues à ce titre sont imposables dans cet autre Etat.
+
+28
+
+29
+30
+
+Nouvelle teneur selon l’art. 9 ch. 2 du Prot. du 16 fév. 2000, approuvé par l’Ass. féd. le
+11 déc. 2000 et en vigueur depuis le 20 déc. 2000 (RO 2001 1477 1476; FF 2000 5107).
+Voir toutefois le ch. 5 du prot., ci-après.
+Introduit par l’art. 10 ch. 1 du Prot. du 16 fév. 2000, approuvé par l’Ass. féd. le 11 déc.
+2000 et en vigueur depuis le 20 déc. 2000 (RO 2001 1477 1476; FF 2000 5107).
+Anciennement art. 14. Nouvelle teneur selon l’art. 10 ch. 2 du Prot. du 16 fév. 2000,
+approuvé par l’Ass. féd. le 11 déc. 2000 et en vigueur depuis le 20 déc. 2000 (RO 2001
+1477 1476; FF 2000 5107).
+
+13
+
+0.672.942.31
+
+Double imposition
+
+2. Nonobstant les dispositions du par. 1, les rémunérations qu’un résident d’un Etat
+contractant reçoit au titre d’un emploi salarié exercé dans l’autre Etat contractant ne
+sont imposables que dans le premier Etat si:
+a)
+
+le bénéficiaire séjourne dans l’autre Etat pendant une période ou des périodes n’excédant pas au total 183 jours durant toute période de douze mois
+commençant ou se terminant durant l’année fiscale considérée, et
+
+b)
+
+les rémunérations sont payées par un employeur ou pour le compte d’un employeur qui n’est pas un résident de l’autre Etat, et
+
+c)
+
+la charge des rémunérations n’est pas supportée par un établissement stable
+ou une base fixe que l’employeur a dans l’autre Etat.
+
+3. Nonobstant les dispositions précédentes du présent article, les rémunérations reçues au titre d’un emploi salarié exercé à bord d’un navire ou d’un aéronef exploité
+en trafic international par une entreprise d’un Etat contractant sont imposables dans
+cet Etat contractant.
+Art. 1631
+
+Tantièmes
+
+Les tantièmes, jetons de présence et autres rétributions similaires qu’un résident
+d’un Etat contractant reçoit en sa qualité de membre du conseil d’administration ou
+de surveillance d’une société qui est un résident de l’autre Etat contractant ne sont
+imposables que dans cet autre Etat contractant.
+Art. 1732
+
+Artistes et sportifs
+
+1. Nonobstant les dispositions des art. 7 et 14, les revenus que les artistes du spectacle (tels que les artistes de théâtre, de cinéma, de la radio et de la télévision et les
+musiciens) ou les sportifs tirent de leurs activités personnelles en cette qualité, ne
+sont imposables que dans l’Etat contractant où ces activités sont exercées.
+2. Lorsque les revenus résultant d’activités personnelles exercées en cette qualité
+dans un Etat contractant par un artiste ou un sportif sont attribués non pas à l’artiste
+ou au sportif lui-même mais à une autre personne, ces revenus sont imposables, nonobstant les dispositions des art. 7 et 14, dans cet Etat contractant.
+3. Les dispositions des par. 1 et 2 ne s’appliquent pas lorsque la visite de l’artiste ou
+du sportif dans un Etat contractant est soutenue directement ou indirectement, totalement ou dans une large mesure, par des allocations provenant de fonds publics de
+cet autre Etat contractant, y compris d’une subdivision politique, d’une collectivité
+locale ou d’un établissement de droit public de cet autre Etat.
+
+31
+32
+
+14
+
+Anciennement art. 15.
+Anciennement art. 16.
+
+Impôts sur le revenu – Conv. avec l’Inde
+
+Art. 1833
+
+0.672.942.31
+
+Pensions et rentes
+
+1. Toute pension (autre qu’une pension mentionnée à l’art. 18) ou toute rente perçue par un résident d’un Etat contractant n’est imposable que dans cet Etat.
+2. Le terme «pension» désigne un paiement périodique effectué au titre d’un emploi
+antérieur ou au titre de la compensation de dommages corporels subis dans
+l’exercice de cette activité.
+3. Le terme «rentes» désigne une somme déterminée, payable périodiquement à
+termes fixes pendant la vie entière ou pendant une période déterminée ou déterminable, au titre de contrepartie d’une prestation adéquate et entière en argent ou appréciable en argent.
+Art. 1934
+
+Rémunérations et pensions de la fonction publique
+
+1. Les rémunérations autres que les pensions, payées par les autorités d’un Etat
+contractant à une personne physique qui possède la nationalité de cet Etat, dans
+l’exercice d’une fonction publique, ne sont imposables que dans ce premier Etat.
+2. Les pensions payées par les autorités d’un Etat contractant à une personne physique au titre de services rendus ne sont imposables que dans cet Etat contractant.
+3. Les dispositions des par. 1 et 2 du présent article ne s’appliquent pas aux paiements effectués au titre de services rendus dans le cadre d’une activité industrielle
+ou commerciale exercée par les autorités d’un Etat contractant dans le but de réaliser
+des bénéfices.
+4. Au sens du présent article, le terme «autorités» comprend les autorités des Etats
+fédérés, des cantons ou des collectivités locales et des personnes morales de droit
+public d’un Etat contractant, en particulier la «Reserve Bank» de l’Inde et la Banque
+nationale suisse.
+Art. 2035
+
+Etudiants et stagiaires
+
+1. Les sommes qu’un étudiant ou un stagiaire qui est, ou qui était immédiatement
+avant de se rendre dans un Etat contractant, un résident de l’autre Etat contractant et
+qui séjourne dans le premier Etat à seule fin d’y poursuivre ses études ou sa formation, reçoit pour couvrir ses frais d’entretien, d’études ou de formation ne sont pas
+imposables dans le premier Etat, à condition qu’elles proviennent de sources situées
+en dehors de cet Etat.
+2. En ce qui concerne les bourses et les rémunérations d’un emploi salarié auxquelles ne s’appliquent pas les dispositions du par. 1, un étudiant ou un stagiaire au sens
+du par. 1 a en outre, pendant la durée de ses études ou de sa formation, le droit de
+bénéficier des mêmes exonérations, dégrèvements ou réductions d’impôts qu’un résident de l’Etat dans lequel il séjourne.
+
+33
+34
+35
+
+Anciennement art. 17.
+Anciennement art. 18.
+Anciennement art. 19.
+
+15
+
+0.672.942.31
+
+Art. 2136
+
+Double imposition
+
+Professeurs, enseignants et chercheurs
+
+1. Une personne physique qui est, ou qui était un résident d’un Etat contractant et
+qui séjourne dans l’autre Etat contractant durant une période n’excédant pas 24 mois
+dans le but premier d’enseigner et/ou de faire de la recherche dans une université ou
+une autre institution d’éducation reconnue est exonérée de l’impôt dans cet autre
+Etat contractant sur les revenus qu’elle tire de son activité d’enseignement ou de recherche.
+2. Les dispositions du présent article ne s’appliquent pas aux revenus provenant de
+la recherche si cette recherche est entreprise en premier lieu pour le bénéfice privé
+d’une personne ou de personnes spécifiques.
+Art. 2237
+
+Autres revenus
+
+1. Les éléments du revenu d’un résident d’un Etat contractant, d’où qu’ils proviennent, qui ne sont pas traités dans les articles précédents de la présente Convention ne
+sont imposables que dans cet Etat.
+2. Les dispositions du par. 1 ne s’appliquent pas aux revenus autres que les revenus
+provenant de biens immobiliers tels qu’ils sont définis au par. 2 de l’art. 6, lorsque
+le bénéficiaire de tels revenus, résident d’un Etat contractant, exerce dans l’autre
+Etat contractant, soit une activité industrielle ou commerciale par l’intermédiaire
+d’un établissement stable qui y est situé, soit une profession indépendante au moyen
+d’une base fixe qui y est située, et que le droit ou le bien générateur des revenus s’y
+rattache effectivement. Dans ce cas, les dispositions de l’art. 7 ou de l’art. 14, suivant les cas, sont applicables.
+3. Nonobstant les dispositions du par. 1, si un résident d’un Etat contractant tire des
+revenus provenant de sources de l’autre Etat contractant, telles que des loteries, mots
+croisés, courses, y compris les courses de chevaux, jeux de cartes, ainsi que tous autres jeux de hasard ou paris de quelconque nature, ces revenus sont imposables dans
+l’autre Etat.
+Art. 2338
+1. a)
+
+36
+37
+38
+
+16
+
+Elimination des doubles impositions
+
+Sous réserve des dispositions de la législation de l’Inde relatives au dégrèvement des impôts payés dans un pays étranger et en vigueur le cas échéant,
+lorsqu’un résident de l’Inde reçoit des revenus qui, conformément aux dispositions de la présente convention, sont imposables en Suisse, l’Inde impute sur l’impôt sur le revenu de ce résident un montant égal à l’impôt sur le
+revenu payé en Suisse soit directement soit par imputation. Cette imputation
+ne peut toutefois excéder la fraction de l’impôt sur le revenu (calculé avant
+l’imputation) qui est attribuable au revenu imposable en Suisse.
+
+Anciennement art. 20.
+Introduit par l’art. 11 du Prot. du 16 fév. 2000, approuvé par l’Ass. féd. le 11 déc. 2000 et
+en vigueur depuis le 20 déc. 2000 (RO 2001 1477 1476; FF 2000 5107).
+Anciennement art. 21.
+
+Impôts sur le revenu – Conv. avec l’Inde
+
+0.672.942.31
+
+b)
+
+Lorsqu’un résident de Suisse reçoit des gains provenant de l’aliénation
+d’actions qui sont imposables en Inde conformément aux dispositions du
+sous-par. b) du par. 5 de l’art. 13, l’Inde impute sur l’impôt à percevoir sur
+ces revenus un montant égal à l’impôt sur le revenu payé en Suisse sur ces
+gains en capital. Toutefois, l’imputation ne peut excéder la part de l’impôt
+indien sur le revenu qui est établi sur ces gains en capital.
+
+2. a)
+
+Lorsqu’un résident de Suisse reçoit des revenus qui sont imposables en Inde
+conformément aux dispositions de la présente convention, la Suisse exempte
+de l’impôt ces revenus, sous réserve des dispositions des sous-par. b), c) et
+...39, mais peut, pour calculer le montant de l’impôt sur le reste des revenus
+de ce résident, appliquer le même taux que si les revenus n’avaient pas été
+exemptés. Toutefois, cette exemption ne s’applique aux gains visés au par. 4
+de l’art. 13 qu’après justification de la taxation effective de ces gains en
+Inde.
+
+b)
+
+Lorsqu’un résident de Suisse reçoit des dividendes, intérêts, redevances de
+licence ou rémunérations de prestations de services techniques40 qui, conformément aux dispositions des art. 10, 11 et 12 sont imposables en Inde, la
+Suisse accorde un dégrèvement à ce résident à sa demande. Ce dégrèvement
+consiste:
+(i) en l’imputation de l’impôt payé en Inde conformément aux dispositions
+des art. 10, 11 et 12 sur l’impôt suisse qui frappe les revenus de ce résident; la somme ainsi imputée ne peut toutefois excéder la fraction de
+l’impôt suisse, calculé avant l’imputation, correspondant aux revenus
+imposables en Inde; ou
+(ii) en une réduction forfaitaire de l’impôt suisse; ou
+(iii) en une exemption partielle des dividendes, intérêts, redevances ou rémunérations de prestations de services liées en question de l’impôt
+suisse, mais au moins en une déduction de l’impôt payé en Inde du
+montant brut des dividendes, intérêts, redevances ou rémunérations de
+prestations de services techniques.
+La Suisse déterminera le genre de dégrèvement applicable et réglera la procédure selon les prescriptions suisses concernant l’exécution des conventions internationales conclues par la Confédération suisse en vue d’éviter les
+doubles impositions.
+...41
+
+39
+40
+
+41
+
+Référence supprimée par l’art. 12 ch. 2 du Prot. du 16 fév. 2000, approuvé par l’Ass. féd.
+le 11 déc. 2000 (RO 2001 1477 1476; FF 2000 5107).
+Nouvelle expression selon l’art. 12 ch. 3 du Prot. du 16 fév. 2000, approuvé par l’Ass.
+féd. le 11 déc. 2000 et en vigueur depuis le 20 déc. 2000 (RO 2001 1477 1476; FF 2000
+5107).
+Let. abrogée par l’art. 12 ch. 4 du Prot. du 16 fév. 2000, approuvé par l’Ass. féd. le 11
+déc. 2000 (RO 2001 1477 1476; FF 2000 5107).
+
+17
+
+0.672.942.31
+
+Double imposition
+
+c)42 Lorsqu’un résident de Suisse reçoit des intérêts visés par la section 10 (4),
+10 (4B), 10 (15) (iv) et 80L de l’Indian Income Tax Act de 1961 (43 de
+1961) et mentionnés à l’art. 11, par. 3, sous-par. d), la Suisse accorde un
+dégrèvement à ce résident, à sa demande, d’un montant égal à 10 % du
+montant brut des intérêts.
+Art. 2443
+
+Non-discrimination
+
+1. Les nationaux d’un Etat contractant ne sont soumis dans l’autre Etat contractant à
+aucune imposition ou obligation y relative qui est autre ou plus lourde que celles
+auxquelles sont ou pourront être assujettis les nationaux de cet autre Etat qui se
+trouvent dans la même situation et dans les mêmes conditions. La présente disposition s’applique aussi, nonobstant les dispositions de l’art. 1, aux personnes qui ne
+sont pas des résidents d’un Etat contractant ou des deux Etats contractants. 44
+2. Le présent article ne peut être interprété comme obligeant un Etat contractant à
+accorder aux personnes qui ne sont pas des résidents de cet Etat les déductions personnelles, abattements et réductions d’impôt qui sont prévus par sa législation uniquement en faveur de ses résidents.
+3. A moins que les dispositions de l’art. 9, du par. 7 de l’art. 11 ou du par. 8 de
+l’art. 12 ne soient applicables, les intérêts, redevances et autres dépenses payés par
+une entreprise d’un Etat contractant à un résident de l’autre Etat contractant sont déductibles, pour la détermination des bénéfices imposables de cette entreprise, dans
+les mêmes conditions que s’ils avaient été payés à un résident du premier Etat. 45
+4. Les entreprises d’un Etat contractant, dont le capital est en totalité ou en partie,
+directement ou indirectement, détenu ou contrôlé par un ou plusieurs résidents de
+l’autre Etat contractant, ne sont soumises dans le premier Etat contractant à aucune
+imposition ou obligation y relative qui est autre ou plus lourde que celles auxquelles
+sont ou pourront être assujetties les autres entreprises de même nature de ce premier
+Etat se trouvant dans la même situation et dans les mêmes conditions. 46
+5. Le terme «imposition» désigne, dans le présent article, les impôts de toute nature
+visés dans la présente convention. 47
+
+42
+
+43
+44
+45
+46
+47
+
+18
+
+Anciennement let. d. Nouvelle teneur selon l’art. 12 ch. 5 du Prot. du 16 fév. 2000,
+approuvé par l’Ass. féd. le 11 déc. 2000 et en vigueur depuis le 20 déc. 2000 (RO 2001
+1477 1476; FF 2000 5107).
+Anciennement art. 22.
+Nouvelle teneur selon l’art. 13 ch. 2 du Prot. du 16 fév. 2000, approuvé par l’Ass. féd. le
+11 déc. 2000 et en vigueur depuis le 20 déc. 2000 (RO 2001 1477 1476; FF 2000 5107).
+Introduit par l’art. 13 ch. 3 du Prot. du 16 fév. 2000, approuvé par l’Ass. féd. le 11 déc.
+2000 et en vigueur depuis le 20 déc. 2000 (RO 2001 1477 1476; FF 2000 5107).
+Anciennement par. 3.
+Anciennement par. 4.
+
+Impôts sur le revenu – Conv. avec l’Inde
+
+Art. 2548
+
+0.672.942.31
+
+Procédure amiable
+
+1. Lorsqu’un résident d’un Etat contractant estime que les mesures prises par un
+Etat contractant ou par les deux Etats contractants entraînent ou entraîneront pour
+lui une imposition non conforme à la présente convention, il peut, indépendamment
+des recours prévus par la législation nationale de ces Etats, soumettre son cas à
+l’autorité compétente de l’Etat contractant dont il est un résident. Le cas doit être
+soumis dans les trois ans qui suivent la première notification de la mesure qui entraîne une imposition non conforme à la convention.
+2. L’autorité compétente s’efforce, si la réclamation lui paraît fondée et si elle n’est
+pas elle-même en mesure d’y apporter une solution appropriée, de résoudre le cas
+par voie d’accord amiable avec l’autorité compétente de l’autre Etat contractant, en
+vue d’éviter une imposition non conforme à la convention.
+3. Les autorités compétentes des Etats contractants s’efforcent, par voie d’accord
+amiable, de résoudre les difficultés ou de dissiper les doutes auxquels peuvent donner lieu l’interprétation ou l’application de la convention. Elles peuvent aussi se
+concerter en vue d’éliminer la double imposition dans les cas non prévus par la convention.
+4. Les autorités compétentes des Etats contractants règlent les modalités des limitations prévues aux art. 10, 11 et 12.
+5. Les autorités compétentes des Etats contractants peuvent communiquer directement entre elles en vue de parvenir à un accord comme il est indiqué aux paragraphes précédents. Si des échanges de vues oraux semblent devoir faciliter cet accord,
+ces échanges de vues peuvent avoir lieu au sein d’une commission composée de représentants des autorités compétentes des Etats contractants.
+Art. 2649
+
+Echange de renseignements
+
+1. Les autorités compétentes des Etats contractants échangent les renseignements
+(que les législations fiscales des Etats contractants permettent d’obtenir dans le cadre de la pratique administrative normale) nécessaires pour appliquer les dispositions de la présente convention portant sur les impôts auxquels s’applique la présente convention. Tout renseignement échangé de cette manière doit être tenu secret
+et ne peut être révélé qu’aux personnes qui s’occupent de la fixation ou de la perception des impôts auxquels s’applique la présente convention. Il ne pourra pas être
+échangé de renseignements qui dévoileraient un secret commercial, d’affaires, industriel ou professionnel ou un procédé commercial.
+2. Les dispositions du présent article ne peuvent en aucun cas être interprétées
+comme imposant à l’un des Etats contractants l’obligation de prendre des mesures
+administratives dérogeant à sa propre réglementation ou à sa pratique administrative,
+ou contraires à sa souveraineté, à sa sécurité ou à l’ordre public, ou de transmettre
+des indications qui ne peuvent être obtenues sur la base de sa propre législation ou
+de celle de l’Etat qui les demande.
+
+48
+49
+
+Anciennement art. 23.
+Anciennement art. 24
+
+19
+
+0.672.942.31
+
+Art. 2750
+
+Double imposition
+
+Agents diplomatiques et fonctionnaires consulaires
+
+La présente convention ne porte pas atteinte aux privilèges fiscaux dont bénéficient
+les agents diplomatiques ou les fonctionnaires consulaires en vertu soit des règles
+générales du droit des gens, soit des dispositions d’accords particuliers.
+Art. 2851
+
+Entrée en vigueur
+
+1. La présente convention entrera en vigueur lorsque les Etats contractants se seront
+notifié par la voie diplomatique que toutes les conditions et procédures légales nécessaires pour rendre effective cette convention ont été accomplies.
+2. La présente convention entrera en vigueur à la date de cette notification et ses
+dispositions seront applicables:
+a)
+
+en Inde, en ce qui concerne les revenus réalisés au cours des années fiscales
+commençant le premier avril, ou après cette date, qui suit l’année civile au
+cours de laquelle la convention est entrée en vigueur; et
+
+b)
+
+en Suisse, en ce qui concerne les revenus réalisés au cours des années fiscales commençant le premier janvier, ou après cette date, qui suit l’année civile
+au cours de laquelle la convention est entrée en vigueur.
+
+3. L’accord entre le Conseil fédéral suisse et le Gouvernement de l’Inde concernant
+l’imposition des entreprises de navigation aérienne signé à New Delhi le 28 août
+195852 (désigné dans le présent article par «l’accord de 1958») cessera ses effets en
+ce qui concerne les impôts auxquels la convention s’applique lorsque les dispositions de la présente convention entreront en vigueur conformément au par. 2.
+4. L’accord de 1958 sera abrogé à l’expiration du dernier jour où il est applicable
+conformément aux dispositions précédentes du présent article.
+Art. 2953
+
+Dénonciation
+
+La présente convention demeurera en vigueur sans limitation de temps mais chacun
+des Etats contractants pourra, le 30 juin, ou avant cette date, de toute année civile,
+adresser à l’autre Etat contractant une notification de dénonciation; dans ce cas, la
+présente convention cessera de produire effet:
+
+50
+51
+52
+53
+
+20
+
+a)
+
+en Inde, en ce qui concerne les revenus réalisés au cours des années fiscales
+commençant le premier avril, ou après cette date, qui suit l’année civile au
+cours de laquelle cette notification aura été adressée; et
+
+b)
+
+en Suisse, en ce qui concerne les revenus réalisés au cours des années fiscales commençant le premier janvier, ou après cette date, qui suit l’année civile
+au cours de laquelle la notification de dénonciation aura été adressée.
+
+Anciennement art. 25.
+Anciennement art. 26.
+[RO 1958 795]
+Anciennement art. 27.
+
+0.672.942.31
+
+Impôts sur le revenu – Conv. avec l’Inde
+
+En foi de quoi, les soussignés, dûment autorisés, ont signé la présente convention.
+Fait en deux exemplaires à New Delhi, le 2 novembre 1994, en langues allemande,
+hindi et anglaise, chaque texte faisant également foi; en cas de doute, le texte anglais
+prévaut.
+
+Pour le
+Conseil fédéral suisse:
+
+Pour le Gouvernement
+de la République de l’Inde:
+
+Jean-Pierre Zehnder
+
+T. S. Srinivasan
+
+21
+
+0.672.942.31
+
+Double imposition
+
+Protocole
+Lors de la signature de la Convention conclue ce jour entre le Conseil fédéral suisse
+et le Gouvernement de la République de l’Inde en vue d’éviter les doubles impositions en matière d’impôts sur le revenu, les soussignés sont convenus des dispositions additionnelles suivantes, qui font partie intégrante de ladite convention.
+1. Ad art. 5
+Il est entendu que les rémunérations provenant de la fourniture de services couverts
+par les dispositions du sous-par. 1) du par. 2 sont imposables conformément aux
+dispositions de l’art. 7, ou, sur demande de l’entreprise, conformément aux taux
+prévus au par. 2, de l’art. 1254.
+Eu égard aux dispositions du paragraphe 3 de l’art. 5, il est entendu que le maintien
+d’un stock de marchandises aux fins de livraison, ou d’installations utilisées pour la
+livraison de marchandises ne constitue pas un établissement stable tant que les conditions des par. 2 et 4 du même article ne sont pas remplies.
+Eu égard aux dispositions du par. 5 de l’art. 555, il est entendu qu’une personne qui
+prend habituellement des commandes dans un Etat contractant, totalement ou presque totalement pour cette entreprise, n’est considérée être un établissement stable de
+cette entreprise que si cette personne indique à des personnes qui offrent d’acheter
+des marchandises que son acceptation d’un ordre constitue l’accord de l’entreprise
+de fournir des marchandises aux termes et conditions spécifiés dans la commande.
+2. Ad art. 7
+Eu égard aux dispositions du par. 1 de l’art. 7, il est entendu que les mots «directement ou indirectement» signifient, au sens du présent article, que lorsqu’un établissement stable prend une part active dans la négociation, la conclusion ou la réalisation de contrats conclus par l’entreprise, alors nonobstant le fait que d’autres parties
+de l’entreprise y ont aussi participé, la fraction des bénéfices de cette entreprise provenant de ces contrats est attribuée à l’établissement stable dans la relation existant
+entre les transactions effectuées par l’établissement stable et celles effectuées par
+l’entreprise dans sa totalité. Il est entendu également que des bénéfices sont considérés comme imputables à un établissement stable dans la mesure ci-dessus mentionnée, même si les contrats en question sont établis directement avec le siège de
+l’entreprise plutôt qu’avec l’établissement stable.
+Dans le cas des contrats de surveillance, de fourniture, d’installation ou de construction d’équipements ou de locaux industriels, commerciaux ou scientifiques, ou de
+travaux publics, qui sont exécutés par une entreprise qui entretient un établissement
+stable dans un Etat contractant, les bénéfices industriels et commerciaux de cet éta54
+
+55
+
+22
+
+Nouvelle référence selon l’art. 15 let. A du Prot. du 16 fév. 2000, approuvé par l’Ass. féd.
+le 11 déc. 2000 et en vigueur depuis le 20 déc. 2000 (RO 2001 1477 1476; FF 2000
+5107).
+Nouvelle référence selon l’art. 15 let. B du Prot. du 16 fév. 2000, approuvé par l’Ass. féd.
+le 11 déc. 2000 et en vigueur depuis le 20 déc. 2000 (RO 2001 1477 1476; FF 2000
+5107).
+
+Impôts sur le revenu – Conv. avec l’Inde
+
+0.672.942.31
+
+blissement stable ne sont pas déterminés sur la base du montant total du contrat,
+mais seulement sur la base de la part du contrat qui est effectivement exécutée par
+l’établissement stable dans l’Etat où cet établissement stable est situé; les bénéfices
+relatifs à la part du contrat qui est exécutée en dehors de cet Etat contractant par le
+siège de l’entreprise sont imposables uniquement dans l’Etat dont l’entreprise est un
+résident à condition que le montant dû ne tombe pas sous le coup de l’art. 12.
+3.56 Ad art. 9, par. 2
+Il est entendu que la Suisse ne procédera à un ajustement approprié qu’après s’être
+consultée avec l’autorité compétente de l’Inde et après avoir conclu un accord sur
+les ajustements des bénéfices dans les deux Etats contractants.
+4.57 Ad art. 10, 11 et 12
+Si, après la signature du Protocole du 16 février 2000, l’Inde devait limiter, dans
+quelque convention, traité ou protocole entre l’Inde et un Etat tiers qui est membre
+de l’OCDE, l’imposition à la source des dividendes, intérêts, redevances ou rémunérations pour prestations de services techniques à un taux plus bas ou à une portée
+plus restreinte que le taux ou la portée prévus dans la présente Convention en ce qui
+concerne lesdits éléments de revenu, alors la Suisse et l’Inde entameront des négociations sans retard en vue de prévoir le même traitement en faveur de la Suisse que
+celui prévu en faveur de cet Etat tiers.
+5.58 Ad art. 13, par. 5, sous-par. b)
+Il est entendu que si la Suisse devait introduire ultérieurement un impôt sur les gains
+en capital réalisés lors de l’aliénation d’actions d’une société suisse autres que les
+actions d’une société mentionnées au par. 4, le par. 5 de l’art. 13 serait remplacé par
+ce qui suit:
+«5. Les gains provenant de l’aliénation d’actions, autres que celles mentionnées au
+par. 4, d’une société qui est un résident d’un Etat contractant sont imposables dans
+cet Etat.
+Dans ce cas, le sous-par. b) du par. 1 de l’art. 23 de la Convention est abrogé.»
+6.59 Ad art. 12
+Il est entendu que les gains réalisés lors de l’aliénation d’un droit ou d’un bien mentionné au par. 3 de l’art. 12 sont imposables conformément à l’art. 7 ou à l’art. 13.
+Toutefois, des gains réalisés lors de l’aliénation de ce droit ou de ce bien afférent
+aux bénéfices, au rendement ou à l’usage de ceux-ci sont imposables conformément
+à l’art. 12.
+
+56
+57
+
+58
+59
+
+Introduit par l’art. 15 let. C du Prot. du 16 fév. 2000, approuvé par l’Ass. féd. le 11 déc.
+2000 et en vigueur depuis le 20 déc. 2000 (RO 2001 1477 1476; FF 2000 5107).
+Anciennement ch. 3. Nouvelle teneur selon l’art. 15 let. D du Prot. du 16 fév. 2000,
+approuvé par l’Ass. féd. le 11 déc. 2000 et en vigueur depuis le 20 déc. 2000 (RO 2001
+1477 1476; FF 2000 5107).
+Introduit par l’art. 15 let. E du Prot. du 16 fév. 2000, approuvé par l’Ass. féd. le 11 déc.
+2000 et en vigueur depuis le 20 déc. 2000 (RO 2001 1477 1476; FF 2000 5107).
+Anciennement ch. 4.
+
+23
+
+0.672.942.31
+
+Double imposition
+
+7.60 Ad art. 24, par. 4
+Il est entendu que cette disposition ne peut être interprétée comme empêchant un
+Etat contractant d’imposer les bénéfices d’un établissement stable qu’une entreprise
+de l’autre Etat contractant a dans ce premier Etat à un taux qui est plus élevé que
+celui applicable à une société similaire de ce premier Etat contractant, ni comme entrant en conflit avec les dispositions du par. 3 de l’art. 7 de la Convention.
+8.61 Ad art. 2562
+Eu égard aux dispositions du par. 2, il est entendu que si la procédure amiable a été
+introduite au cours des cinq années qui suivent la date où la taxation est entrée en
+force, alors tout accord réalisé sera appliqué nonobstant les délais de prescription du
+droit interne des Etats contractants.
+En foi de quoi, les soussignés, dûment autorisés, ont signé le présent Protocole.
+Fait en deux exemplaires à New Delhi, le 2 novembre 1994, en langues allemande,
+hindi et anglaise, chaque texte faisant également foi; en cas de doute, le texte anglais
+prévaut.
+
+Pour le
+Conseil fédéral suisse:
+
+Pour le Gouvernement
+de la République de l’Inde:
+
+Jean-Pierre Zehnder
+
+T. S. Srinivasan
+
+60
+61
+62
+
+24
+
+Introduit par l’art. 15 let. G du Prot. du 16 fév. 2000, approuvé par l’Ass. féd. le 11 déc.
+2000 et en vigueur depuis le 20 déc. 2000 (RO 2001 1477 1476; FF 2000 5107).
+Anciennement ch. 5.
+Nouvelle teneur selon l’art. 15 let. H du Prot. du 16 fév. 2000, approuvé par l’Ass. féd. le
+11 déc. 2000 et en vigueur depuis le 20 déc. 2000 (RO 2001 1477 1476; FF 2000 5107).
