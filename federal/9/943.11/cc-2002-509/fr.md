@@ -1,0 +1,1009 @@
+---
+jurisdiction: "CH"
+sr: "943.11"
+eli: "https://fedlex.data.admin.ch/eli/cc/2002/509"
+title: "Ordonnance du 4 septembre 2002 sur le commerce itinérant (OCi)"
+lang: "fr"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/509/20030101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-509-20030101-fr-pdf-a.pdf"
+format: "pdf"
+---
+
+Ordonnance
+sur le commerce itinérant
+
+943.11
+
+du 4 septembre 2002 (Etat le 29 octobre 2002)
+
+Le Conseil fédéral suisse,
+vu la loi fédérale du 23 mars 2001 sur le commerce itinérant1 (loi),
+vu la loi fédérale du 19 mars 1976 sur la sécurité d’installations et d’appareils
+techniques2,
+vu la loi fédérale du 6 octobre 1995 sur les entraves techniques au commerce3,
+arrête:
+
+Section 1
+
+Dispositions générales
+
+Art. 1
+
+Objet
+
+La présente ordonnance règle l’octroi, le renouvellement, le refus et le retrait de
+l’autorisation qui est nécessaire aux commerçants itinérants, aux forains et aux
+exploitants de cirque pour pratiquer leur activité sur l’ensemble du territoire national.
+Art. 2
+
+Définitions
+
+Au sens de la présente ordonnance, on entend par:
+a.
+
+commerçants itinérants les personnes physiques qui proposent des marchandises ou des services au sens de l’art. 2, al. 1, let. a ou b, de la loi;
+
+b.
+
+déballage temporaire l’offre limitée dans le temps de marchandises en
+dehors de locaux commerciaux permanents;
+
+c.
+
+forains les personnes physiques ou morales qui, à titre lucratif et en changeant fréquemment de lieu, divertissent le public en mettant à sa disposition
+des installations;
+
+d.
+
+exploitants de cirque les personnes physiques ou morales qui, à titre lucratif
+et en changeant fréquemment de lieu, divertissent le public en l’invitant à
+assister, dans ou sur leurs installations, à des spectacles;
+
+e.
+
+installations les machines ou structures mobiles qui sont destinées à être
+montées et démontées régulièrement dans le cadre des activités définies aux
+let. c et d;
+
+RO 2002 3355
+1
+RS 943.1
+2
+RS 819.1
+3
+RS 946.51
+
+1
+
+943.11
+
+Commerce
+
+f.
+
+registre de consignation le livret dans lequel sont recueillies toutes les
+informations nécessaires relatives à l’historique et au fonctionnement d’une
+installation, tels les plans de construction, les attestations de fabrication, les
+calculs, les documents techniques, la procédure de réception par un organisme d’inspection et l’autorisation valable;
+
+g.
+
+registre d’inspection la documentation technique établie par un organisme
+d’inspection (art. 22) à la demande du forain ou de l’exploitant de cirque,
+sur la base d’un contrôle visuel, pour les installations qui ne disposent pas
+d’un registre de consignation.
+
+Section 2
+
+Autorisation pour les commerçants itinérants
+
+Art. 3
+
+Marchandises exclues du commerce itinérant
+
+Les marchandises dont le commerce itinérant est restreint ou interdit figurent à
+l’annexe 1.
+Art. 4
+
+Exceptions au régime de l’autorisation
+
+1 Est dispensée de demander une autorisation toute personne qui:
+
+a.
+
+pratique le déballage temporaire en plein air de journaux et de revues, de
+denrées alimentaires destinées à la consommation immédiate ou de produits
+agricoles provenant directement de sa terre et récoltés par lui-même, à
+l’exception des fleurs coupées;
+
+b.
+
+exerce l’activité d’artiste ou de musicien de rue;
+
+c.
+
+en dehors des locaux commerciaux permanents, offre ou prend commande
+de marchandises ou de services dans le cadre d’une vente publique limitée
+dans le temps et dans l’espace et fixée par l’autorité compétente (marché,
+kermesse, foire, fête de ville, de village ou de quartier, etc.);
+
+d.
+
+offre ou prend commande de marchandises ou de services dans un lieu circonscrit par l’organisateur avec l’autorisation de l’autorité compétente
+(exposition ou foire).
+
+2 Les législations cantonales, notamment sur l’usage accru du domaine public et sur
+les établissements publics, sont réservées.
+
+Art. 5
+
+Canton compétent pour le dépôt de la demande
+
+Les demandes d’autorisation doivent être déposées:
+
+2
+
+a.
+
+dans le canton où le commerçant itinérant ou l’entreprise pour laquelle il
+travaille est inscrit au registre du commerce;
+
+b.
+
+dans le canton de domicile, si le commerçant itinérant ou l’entreprise pour
+laquelle il travaille n’est pas inscrit au registre du commerce;
+
+Commerce itinérant - O
+
+c.
+
+Art. 6
+
+943.11
+
+dans le canton où commence l’activité de commerce itinérant pour les personnes séjournant à l’étranger ou y ayant leur domicile.
+Demande d’octroi ou de renouvellement de l’autorisation
+
+1 La demande doit être déposée sur un formulaire officiel auprès de l’autorité canto-
+
+nale compétente ou de l’entreprise ou de l’association économique habilitée au sens
+de la section 3.
+2 Les demandes adressées à l’autorité cantonale compétente doivent être déposées au
+
+moins vingt jours avant le début envisagé de l’activité ou l’expiration de l’autorisation. Dans des cas de rigueur, l’autorité cantonale compétente peut accorder un
+délai plus court.
+Art. 7
+
+Documents accompagnant la demande
+
+1 Les documents exigés à l’art. 4, al. 2, de la loi doivent répondre aux exigences sui-
+
+vantes:
+a.
+
+l’extrait du registre du commerce doit avoir été établi dans les trois derniers
+mois;
+
+b.
+
+la pièce d’identité peut être présentée sous la forme d’un passeport, d’un
+permis de conduire ou d’une carte d’identité valable; dans une procédure
+écrite, une photocopie de ces documents est suffisante;
+
+c.
+
+l’extrait du casier judiciaire doit avoir été établi au cours du dernier mois;
+
+d.
+
+l’attestation de domicile doit avoir été établie dans les douze derniers mois.
+
+2 Toute demande doit être accompagnée de deux photos d’identité récentes du com-
+
+merçant itinérant.
+3 Les extraits du registre du commerce et du casier judiciaire ainsi que les pièces
+d’identité et les attestations de domicile établis à l’étranger doivent être équivalents
+aux documents suisses correspondants.
+
+Art. 8
+
+Examen de la demande
+
+1 Si la demande n’est pas correctement remplie ou si elle est incomplète, l’autorité
+
+cantonale compétente ou l’entreprise ou l’association économique au sens de la section 3 peut la retourner afin qu’elle soit rectifiée ou complétée.
+2 L’autorité cantonale compétente demande un préavis au Secrétariat d’Etat à
+l’économie (seco) lorsqu’elle estime qu’il y a lieu de refuser l’autorisation en vertu
+de l’art. 4, al. 1, de la loi sur la base de l’examen de l’extrait du casier judiciaire.
+Elle lui transmet sans retard la demande du requérant ainsi que l’extrait du casier
+judiciaire et lui indique la date à laquelle le requérant souhaite commencer son activité.
+3 Avant de rendre son préavis, le seco peut consulter le dossier du requérant auprès
+
+des autorités judiciaires compétentes. Il communique immédiatement son préavis
+motivé à l’autorité cantonale.
+
+3
+
+943.11
+
+Art. 9
+
+Commerce
+
+Octroi et renouvellement de l’autorisation
+
+1 L’autorité cantonale compétente octroie ou renouvelle l’autorisation si les condi-
+
+tions énoncées à l’art. 4 de la loi sont réunies.
+2 Elle adresse au commerçant itinérant l’autorisation accompagnée de la carte de
+
+légitimation.
+3 Pour les ressortissants étrangers qui séjournent à l’étranger ou y ont leur domicile,
+
+elle peut adapter la durée de validité de l’autorisation en fonction de la législation
+sur les étrangers applicable.
+Art. 10
+
+Refus et retrait de l’autorisation
+
+Si les conditions d’octroi ne sont pas (art. 4 de la loi) ou plus (art. 10 de la loi)
+réunies, l’autorité cantonale compétente refuse ou retire l’autorisation en exigeant la
+restitution de la carte de légitimation.
+Art. 11
+
+Contenu et forme de la carte de légitimation
+
+1 Sur la carte de légitimation figurent l’identité des commerçants itinérants, la ou les
+
+entreprises qu’ils représentent, l’organe qui la leur a délivrée ainsi que sa durée de
+validité.
+2 La carte de légitimation mentionne que le droit des étrangers est réservé.
+3 Le seco est compétent pour l’uniformité de la carte de légitimation.
+
+Art. 12
+
+Obligations des commerçants itinérants
+
+1 Les commerçants itinérants doivent porter la carte de légitimation sur eux durant
+
+l’exercice de leur activité. Sur demande, ils doivent la présenter à la clientèle et aux
+organes chargés du contrôle.
+2 Ils doivent annoncer immédiatement à l’autorité cantonale compétente les modifi-
+
+cations essentielles survenues dans les documents mentionnés à l’art. 4 de la loi.
+
+Section 3
+Habilitation des entreprises et des associations économiques
+à remettre la carte de légitimation
+Art. 13
+
+Demande d’habilitation
+
+1 Les entreprises ou les associations économiques suisses qui veulent remettre la
+
+carte de légitimation pour commerçants itinérants à leurs employés, à leurs membres
+ou aux personnes travaillant pour ces membres peuvent demander une habilitation
+au canton de leur siège statutaire.
+
+4
+
+Commerce itinérant - O
+
+943.11
+
+2 Elles joignent à leur demande:
+
+a.
+
+un extrait du registre du commerce établi dans les trois derniers mois;
+
+b.
+
+une copie des statuts pour les associations économiques qui ne sont pas inscrites au registre du commerce;
+
+c.
+
+une description de l’activité des commerçants itinérants auxquels la carte de
+légitimation doit être remise;
+
+d.
+
+une attestation, dûment signée par le ou les représentants légaux, qui confirme que la carte de légitimation ne sera remise qu’à leurs employés, à leurs
+membres ou aux personnes travaillant pour ces membres qui répondent aux
+conditions légales.
+
+Art. 14
+
+Octroi de l’habilitation
+
+L’autorité cantonale compétente octroie l’habilitation à remettre la carte de légitimation si les conditions de l’art. 8 de la loi sont réunies.
+Art. 15
+
+Droits et obligations des entreprises et des associations économiques
+habilitées
+
+1 Les entreprises et les associations habilitées:
+
+a.
+
+remettent la carte de légitimation directement à leurs employés, à leurs
+membres ou aux personnes qui travaillent pour ces membres;
+
+b.
+
+renouvellent la carte de légitimation.
+
+2 Si les entreprises et les associations économiques habilitées envisagent de refuser
+
+la carte de légitimation conformément à l’art. 4, al. 1, de la loi, elles transmettent à
+l’autorité cantonale compétente le formulaire de demande et l’extrait du casier judiciaire de la personne concernée. L’autorité cantonale compétente les transmet au
+seco.
+3 Elles établissent les cartes de légitimation conformément aux exigences définies à
+
+l’art. 11.
+4 Elles communiquent à l’autorité cantonale compétente, dans les sept jours à
+compter de la date d’établissement ou de renouvellement de la carte de légitimation:
+
+a.
+
+une copie du formulaire de demande du commerçant itinérant;
+
+b.
+
+une copie de l’extrait du casier judiciaire du commerçant itinérant;
+
+c.
+
+une copie de la carte remise ou renouvelée.
+
+Art. 16
+
+Retrait de la carte de légitimation par les entreprises ou
+les associations économiques habilitées
+
+1 Les entreprises et les associations économiques habilitées retirent aux commer-
+
+çants itinérants la carte de légitimation qu’elles ont établie lorsque les conditions de
+l’art. 10, al. 1, de la loi sont remplies. Elles communiquent le retrait à l’autorité
+cantonale compétente en en indiquant les motifs. Elles y joignent la carte retirée.
+
+5
+
+943.11
+
+Commerce
+
+2 Si elles doutent que les conditions de l’art. 10, al. 1, de la loi soient remplies, elles
+
+en informent immédiatement l’autorité cantonale compétente. Celle-ci prend les
+mesures appropriées, au besoin avec l’aide du seco, et, si les conditions de l’art. 10,
+al. 1, de la loi sont remplies, elle ordonne aux entreprises et aux associations économiques habilitées de retirer la carte de légitimation.
+Art. 17
+
+Tâches de l’autorité cantonale compétente
+
+1 L’autorité cantonale compétente procède à des contrôles par sondage pour vérifier
+
+si les entreprises et les associations économiques habilitées répondent aux conditions légales. A cet effet, elle examine périodiquement les copies des extraits du
+casier judiciaire et des cartes de légitimation.
+2 Elle peut retirer directement la carte de légitimation aux commerçants itinérants
+
+lorsque les conditions de l’art. 10, al. 1, de la loi sont remplies.
+Art. 18
+
+Retrait de l’habilitation à remettre la carte de légitimation
+
+1 Si l’autorité cantonale compétente constate qu’une entreprise ou une association
+
+économique habilitée à remettre les cartes de légitimation ne garantit plus le respect
+des conditions légales, elle lui retire l’habilitation. Elle peut lui fixer un délai pour
+retirer les cartes de légitimation à ses employés, à ses membres ou aux personnes qui
+travaillent pour ces membres.
+2 L’habilitation est également retirée à toute entreprise ou association économique
+qui cesse d’exister ou dont les activités deviennent sans rapport avec le commerce
+itinérant.
+
+Section 4
+
+Autorisation pour les forains et les exploitants de cirque
+
+Art. 19
+
+Canton compétent pour le dépôt de la demande
+
+Les demandes d’autorisation doivent être déposées:
+a.
+
+dans le canton où le forain ou l’exploitant de cirque est inscrit au registre du
+commerce;
+
+b.
+
+dans le canton de domicile, si le forain ou l’exploitant de cirque n’est pas
+inscrit au registre du commerce;
+
+c.
+
+dans le canton où l’installation est érigée pour la première fois pour les personnes séjournant à l’étranger ou y ayant leur domicile ou leur siège.
+
+Art. 20
+
+Demande d’octroi ou de renouvellement de l’autorisation
+
+1 La demande doit être déposée avant le début de l’activité auprès de l’autorité can-
+
+tonale compétente conformément aux prescriptions de l’art. 6.
+2 Les documents exigés à l’art. 5, al. 2, de la loi doivent répondre aux exigences suivantes:
+
+6
+
+Commerce itinérant - O
+
+943.11
+
+a.
+
+l’extrait du registre du commerce doit avoir été établi dans les trois derniers
+mois;
+
+b.
+
+la pièce d’identité peut être présentée sous la forme d’un passeport, d’un
+permis de conduire ou d’une carte d’identité valable; dans une procédure
+écrite, une photocopie de ces documents est suffisante.
+
+3 L’autorisation en cours doit être jointe à la demande de renouvellement.
+4 Les extraits du registre du commerce et les pièces d’identité établis à l’étranger
+doivent être équivalents aux documents suisses correspondants.
+
+Art. 21
+
+Attestation de sécurité
+
+1 Le requérant doit attester à l’autorité cantonale compétente que la sécurité des ins-
+
+tallations exploitées a été examinée par un organisme d’inspection.
+2 L’attestation de sécurité doit être renouvelée périodiquement selon l’annexe 2. Elle
+doit être également renouvelée lorsque des modifications essentielles ont été apportées à l’installation.
+3 Sont dispensés de l’attestation de sécurité:
+
+a.
+
+toutes les installations d’une hauteur de 5 m au plus auxquelles le public n’a
+pas accès, tels les tire-pipes et les stands de jeux d’adresse;
+
+b.
+
+les appareils mesurant la force;
+
+c.
+
+les tentes ayant une surface au sol de 75 m2 au maximum;
+
+d.
+
+les scènes ayant une surface au sol inférieure à 100 m2;
+
+e.
+
+les planchers d’une hauteur inférieure à 1 m;
+
+f.
+
+les toits d’une hauteur inférieure à 5 m.
+
+Art. 22
+
+Exigences auxquelles doit satisfaire l’organisme d’inspection
+
+1 L’organisme d’inspection doit:
+
+a.
+
+être accrédité par le Service d’accréditation suisse (SAS) conformément à
+l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation4;
+
+b.
+
+être reconnu par la Suisse dans le cadre d’un accord international, ou
+
+c.
+
+être habilité ou reconnu à un autre titre par le droit fédéral.
+
+2 Le seco, en accord avec le SAS, reconnaît un organisme d’inspection étranger qui
+
+ne remplit aucune des conditions de l’al. 1 s’il peut être établi de manière vraisemblable que:
+
+4
+
+a.
+
+les procédures d’examen appliquées satisfont aux exigences suisses, et que
+
+b.
+
+l’organisme étranger dispose de qualifications qui sont équivalentes à celles
+exigées en Suisse.
+
+RS 946.512
+
+7
+
+943.11
+
+Commerce
+
+Art. 23
+
+Tâches de l’organisme d’inspection
+
+1 L’organisme d’inspection examine la sécurité des installations conformément aux
+
+règles de la technique reconnues, notamment selon les normes techniques désignées
+par le seco; le seco désigne dans la mesure du possible des normes internationales
+harmonisées. Les normes techniques désignées sont publiées dans la Feuille fédérale
+avec la mention de leur titre et de leur référence.
+2 Le contrôle de la sécurité est visuel et s’appuie sur le registre de consignation ou, à
+défaut, sur le registre d’inspection.
+3 L’organisme d’inspection inscrit dans le registre de consignation ou d’inspection
+les indications suivantes:
+
+a.
+
+désignation de l’installation;
+
+b.
+
+numéro de fabrication ou d’identification de l’installation;
+
+c.
+
+date du contrôle de sécurité;
+
+d.
+
+nom et adresse de l’organisme d’inspection;
+
+e.
+
+nom et adresse de l’organisme qui a accrédité l’organisme d’inspection ou
+d’un autre organe qui l’a reconnu ou habilité à un autre titre et date de
+l’accréditation, de la reconnaissance ou de l’habilitation;
+
+f.
+
+date à laquelle l’attestation de sécurité doit être renouvelée;
+
+g.
+
+dispositions accessoires (telles que conditions ou exceptions).
+
+Art. 24
+
+Attestation d’une assurance responsabilité civile suffisante
+
+1 Le requérant doit joindre à sa demande une attestation qui établit qu’il a conclu,
+
+auprès d’une société d’assurance autorisée à pratiquer en Suisse, une assurance qui:
+a.
+
+couvre suffisamment sa responsabilité civile;
+
+b.
+
+couvre l’activité commerciale pour laquelle le requérant demande une autorisation, et
+
+c.
+
+est valable pour toute la durée de validité de l’autorisation demandée.
+
+2 Le montant minimal que doit couvrir l’assurance est indiqué par type d’installation
+
+à l’annexe 3.
+3 Dans
+
+des cas exceptionnels, un requérant qui a son siège ou son domicile à
+l’étranger peut aussi être assuré auprès d’une société d’assurance qui n’est pas autorisée à pratiquer en Suisse si les conditions de l’al. 1, let. a à c, et de l’al. 2 sont
+remplies.
+Art. 25
+
+Autorisation
+
+1 Si la demande n’est pas correctement remplie ou si elle est incomplète, l’autorité
+
+cantonale compétente peut la retourner afin qu’elle soit rectifiée ou complétée.
+2 L’autorité cantonale compétente octroie l’autorisation si les conditions énoncées
+aux art. 20, 21 et 24 sont réunies. Une seule autorisation est octroyée à l’entreprise
+qui exploite plusieurs installations.
+
+8
+
+Commerce itinérant - O
+
+943.11
+
+3 L’autorisation, ou une copie si l’autorisation concerne plusieurs installations, est
+jointe au registre de consignation ou d’inspection.
+4 L’autorisation doit être adaptée en cas de modifications essentielles de l’installation ou en cas de changement de propriétaire. Les forains et les exploitants de cirque
+doivent annoncer immédiatement à l’autorité cantonale compétente de telles modifications et les modifications essentielles survenues dans les documents mentionnés à
+l’art. 5 de la loi.
+
+Section 5
+
+Surveillance et émoluments
+
+Art. 26
+
+Surveillance et exécution
+
+1 Les cantons sont compétents pour surveiller sur leur territoire l’activité des com-
+
+merçants itinérants, des forains et des exploitants de cirque.
+2 Ils désignent les services compétents pour l’octroi, le renouvellement, le refus et le
+
+retrait de l’autorisation.
+3 Ils veillent à ce que les requérants soient informés sur toutes les autres exigences
+
+administratives à observer pour l’exercice de leur activité.
+4 Toutes les personnes chargées d’appliquer la présente ordonnance communiquent
+
+à l’autorité cantonale compétente toute information susceptible d’entraîner un retrait
+de l’autorisation ou de l’habilitation.
+5 Le seco surveille l’exécution de la loi et de la présente ordonnance. Il est habilité à
+prendre des directives à l’égard des cantons pour assurer une exécution uniforme et
+à exiger d’eux des informations et des documents. Il met à la charge des cantons le
+matériel qui leur est livré pour pouvoir remettre la carte de légitimation.
+
+Art. 27
+
+Extraits du casier judiciaire des commerçants itinérants
+
+L’autorité cantonale compétente peut exiger d’une personne qu’elle remette un
+extrait actuel de son casier judiciaire lorsqu’il existe des indices qu’elle ne répond
+plus aux conditions légales.
+Art. 28
+
+Emoluments
+
+1 Concernant l’octroi, le renouvellement, le refus ou le retrait de l’autorisation aux
+
+commerçants itinérants, aux forains et aux exploitants de cirque, l’émolument suivant est perçu:
+a.
+
+200 francs pour l’examen de la demande et la décision;
+
+b.
+
+50 francs pour l’établissement de la carte de légitimation pour commerçants
+itinérants.
+
+2 Les cantons réduisent de manière appropriée l’émolument pour les décisions dont
+
+la durée de validité est plus courte que celle prévue par la loi.
+
+9
+
+943.11
+
+Commerce
+
+3 Concernant l’octroi, le refus ou le retrait de l’habilitation aux entreprises et aux
+
+associations économiques de remettre la carte de légitimation, l’émolument suivant
+est perçu:
+a.
+
+1000 francs pour l’examen de la demande et la décision;
+
+b.
+
+30 francs par carte de légitimation remise aux commerçants itinérants.
+
+4 L’examen
+
+de documents étrangers qui exige un travail plus important que
+l’examen correspondant de documents suisses ainsi que la demande d’un préavis
+sont comptabilisés à raison de 100 francs par heure. La demi-heure entamée vaut
+une demi-heure entière.
+5 Les débours, notamment les frais d’expertise, sont facturés à part, en sus du montant des émoluments.
+
+Section 6
+
+Protection des données
+
+Art. 29
+1 Le seco, les autorités cantonales compétentes ainsi que les entreprises et les asso-
+
+ciations économiques habilitées sont responsables de la sécurité des données personnelles qu’ils traitent. Ils prennent, chacun dans leur secteur, les mesures organisationnelles et techniques propres à assurer la sécurité des données.
+2 Les données doivent être détruites au plus tard dix ans après leur enregistrement.
+
+Les dispositions de la loi fédérale du 26 juin 1998 sur l’archivage5 et des lois cantonales sur l’archivage sont réservées.
+
+Section 7
+
+Dispositions finales
+
+Art. 30
+
+Carte internationale de légitimation industrielle pour voyageur de
+commerce en gros
+
+1 Les entreprises inscrites au registre suisse du commerce qui souhaitent, pour leurs
+voyageurs de commerce en gros, une carte internationale de légitimation industrielle
+au sens de la Convention internationale du 3 novembre 1923 pour la simplification
+des formalités douanières6 peuvent l’obtenir en adressant une demande écrite au
+seco.
+2 Est considéré comme voyageur de commerce en gros celui qui recherche des com-
+
+mandes de marchandises auprès de commerçants, d’entreprises privées ou publiques
+ou d’administrations revendant les marchandises offertes ou les utilisant dans
+l’exercice de leur activité.
+
+5
+6
+
+10
+
+RS 152.1
+RS 0.631.121.1
+
+Commerce itinérant - O
+
+943.11
+
+3 La demande doit être accompagnée d’un extrait
+
+du registre du commerce, du
+signalement du voyageur de commerce en gros et de sa photo. Le seco établit la
+carte de légitimation conformément aux exigences de la convention susmentionnée.
+
+4 Le seco perçoit un émolument de 60 francs pour l’établissement de la carte internationale de légitimation industrielle. L’émolument à payer pour le renouvellement
+de la carte s’élève à 30 francs.
+
+Art. 31
+
+Dispositions transitoires
+
+1 Dès l’entrée en vigueur de la loi et de la présente ordonnance, les commerçants iti-
+
+nérants, les forains et les exploitants de cirque ont besoin, pour exercer leur activité,
+d’une autorisation conforme aux exigences de la loi et de la présente ordonnance;
+concernant l’attestation de sécurité des installations, la réglementation transitoire
+suivante s’applique.
+2 L’attestation de sécurité des installations du forain et de l’exploitant de cirque au
+sens de l’art. 21 doit être fournie pour la première fois au plus tard une année après
+l’entrée en vigueur de la loi et de la présente ordonnance. Jusqu’au moment du
+dépôt de ce document, l’attestation de sécurité résulte des dispositions cantonales en
+vigueur.
+3 Pour les installations qui, au moment de l’entrée en vigueur de la loi et de la présente ordonnance, ne disposent pas d’un registre de consignation ou d’un registre
+d’inspection remplissant les conditions de l’art. 23, al. 3, un registre d’inspection
+doit être établi par un organisme d’inspection (art. 22) dans les délais suivants:
+
+a.
+
+dans les deux ans à compter de l’entrée en vigueur de la loi et de la présente
+ordonnance pour les installations classées dans les catégories 1 et 2 de
+l’annexe 2;
+
+b.
+
+dans les cinq ans à compter de l’entrée en vigueur de la loi et de la présente
+ordonnance pour les installations classées dans la catégorie 3 de l’annexe 2;
+
+c.
+
+dans les huit ans à compter de l’entrée en vigueur de la loi et de la présente
+ordonnance pour les installations classées dans la catégorie 4 de l’annexe 2.
+
+4 Jusqu’à l’établissement du registre d’inspection conformément à l’al. 3, la sécurité
+des installations est examinée annuellement par un organisme d’inspection sur la
+seule base d’un contrôle visuel. L’attestation de sécurité est établie dans un document qui doit contenir les indications énumérées à l’art. 23 , al. 3.
+
+Art. 32
+
+Abrogation du droit en vigueur
+
+Le règlement d’exécution du 5 juin 1931 de la loi fédérale du 4 octobre 1930 sur les
+voyageurs de commerce7 est abrogé.
+Art. 33
+
+Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 1er janvier 2003.
+7
+
+[RS 10 219; RO 1956 1230 art. 2, 1982 701 ch. II, 1997 1311, 2000 187 art. 22 al. 1
+ch. 26]
+
+11
+
+943.11
+
+Commerce
+
+Annexe 1
+(art. 3)
+
+Liste des marchandises dont le commerce itinérant est restreint
+ou interdit
+1. Les marchandises suivantes ne peuvent pas faire l’objet du
+commerce itinérant:
+a.
+
+appareils médicaux dont l’utilisation constitue un risque pour la santé;
+
+b.
+
+dispositifs médicaux de diagnostic in vitro au sens de l’ordonnance du
+17 octobre 2001 sur les dispositifs médicaux8;
+
+c.
+
+armes, éléments essentiels d’armes, munitions et éléments de munitions;
+objets qui, en raison de leur apparence, peuvent être confondus avec de
+véritables armes, comme les armes à air comprimé, armes au CO2, imitations
+d’armes, armes d’alarme et soft air guns;
+
+d.
+
+boissons alcoolisées; sont cependant autorisées la prise de commande de
+boissons fermentées ainsi que la prise de commande et la vente de boissons
+fermentées dans un marché.
+
+2. Le commerce itinérant des marchandises suivantes est restreint ou
+interdit conformément à des dispositions spéciales du droit fédéral:
+
+8
+9
+10
+11
+12
+13
+
+12
+
+a.
+
+ouvrages en métaux précieux, ouvrages multimétaux, ouvrages plaqués et
+similis selon l’art. 23 de la loi du 20 juin 1933 sur le contrôle des métaux
+précieux9;
+
+b.
+
+billets de loterie selon les art. 9 et 40 de la loi du 8 juin 1923 sur les loteries
+et les paris professionnels10;
+
+c.
+
+explosifs et engins pyrotechniques selon l’art. 15 de la loi du 25 mars 1977
+sur les explosifs11;
+
+d.
+
+toxiques selon l’art. 13, al. 1, de la loi du 21 mars 1969 sur les toxiques12;
+
+e.
+
+médicaments des catégories de remise A, B, C, D selon l’art. 23 de la loi du
+15 décembre 2000 sur les produits thérapeutiques13;
+
+RS 812.213
+RS 941.31
+RS 935.51
+RS 941.41
+RS 813.0
+RS 812.21
+
+Commerce itinérant - O
+
+14
+15
+16
+17
+
+943.11
+
+f.
+
+œufs de consommation selon l’art. 5 de l’ordonnance du 7 décembre 1998
+sur les œufs14, viande et œufs de consommation selon l’art. 2 de l'ordonnance agricole du 3 novembre 1999 sur la déclaration15 et autres produits
+agricoles soumis à l’obligation de déclaration selon l’art. 18 de la loi du
+29 avril 1998 sur l’agriculture16;
+
+g.
+
+animaux des espèces équine, bovine, ovine, caprine et porcine, volaille et
+lapins selon l’art. 21 de la loi du 1er juillet 1966 sur les épizooties17.
+
+RS 916.371
+RS 916.51
+RS 910.1
+RS 916.40
+
+13
+
+943.11
+
+Commerce
+
+Annexe 2
+(art. 21)
+
+Périodicité du renouvellement de l’attestation de sécurité
+Type d’installation
+
+Délai de renouvellement
+
+Catégorie 1
+Grande tente, chapiteau
+
+5 ans
+
+Catégorie 2
+Manège spécial à mouvements horizontaux et verticaux,
+grand huit, roue géante.
+
+2 ans
+
+Catégorie 3
+Manège à mouvements horizontaux, engin sur rail
+(montagnes russes), manège spécial
+
+3 ans
+
+Catégorie 4
+Piste de scooters, train-fantôme, carrousel pour enfants,
+piste de course, petit carrousel, toboggan,
+autres installations simples
+
+14
+
+4 ans
+
+943.11
+
+Commerce itinérant - O
+
+Annexe 3
+(art. 24, al. 2)
+
+Liste des montants de couverture des assurances responsabilité
+civile des forains et des exploitants de cirque en fonction
+du danger potentiel des installations
+Type d’installation
+
+Montant minimal à couvrir
+(en millions de francs)
+
+Catégorie 1
+Grande tente, chapiteau
+
+20
+
+Catégorie 2
+Manège spécial à mouvements horizontaux et verticaux,
+grand huit, roue géante
+
+15
+
+Catégorie 3
+Manège à mouvements horizontaux, engin sur rail
+(montagnes russes), manège spécial
+
+5
+
+Catégorie 4
+Piste de scooters, train-fantôme, carrousel pour enfants,
+piste de course, petit carrousel, toboggan,
+autres installations simples
+
+2
+
+15
+
+943.11
+
+16
+
+Commerce
