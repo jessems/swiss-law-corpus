@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1959/679_705_685"
 title: "Legge federale del 19 dicembre 1958 sulla circolazione stradale (LCStr)"
 short: "LCStr"
 lang: "it"
-version: "2003-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/679_705_685/20030201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1959-679_705_685-20030201-it-pdf-a.pdf"
+version: "2003-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/679_705_685/20030401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1959-679_705_685-20030401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -137,7 +137,8 @@ Legge federale
 4 Altre limitazioni o prescrizioni possono essere emanate in quanto lo
 
 esigano la protezione degli abitanti o di altri ugualmente toccati dall’inquinamento fonico od atmosferico, la sicurezza, l’alleviamento o la
-disciplina del traffico, la protezione della strada od altre condizioni locali. Per tali motivi, soprattutto nei quartieri d’abitazione può essere
+disciplina del traffico, la protezione della strada od altre condizioni
+locali. Per tali motivi, soprattutto nei quartieri d’abitazione può essere
 limitato il traffico e regolato specialmente il posteggio. La decisione
 cantonale di ultima istanza concernente tali misure può essere impugnata mediante ricorso di diritto amministrativo al Tribunale federale.8
 I Comuni sono legittimati a ricorrere se sul loro territorio sono ordinate misure in materia di circolazione stradale.9 10
@@ -147,8 +148,7 @@ e gli altri utenti della strada, in quanto non siano richieste per disciplinare 
 
 costanze, in particolare limitare o deviare temporaneamente la circolazione.
 Art. 4
-Ostacoli alla
-circolazione
+Ostacoli alla circolazione
 
 1 È vietato intralciare la circolazione mediante ostacoli, salvo per
 motivi impellenti; gli ostacoli devono essere indicati in modo sufficiente e soppressi il più presto possibile.
@@ -264,9 +264,14 @@ rimorchi di linea e per i veicoli che, dato il loro uso speciale, devono
 necessariamente avere dimensioni o peso superiori. Esso stabilisce le
 condizioni alle quali altri veicoli di dimensioni o peso superiori possano essere autorizzati, in singoli casi, a compiere viaggi imposti dalle
 circostanze.
-4 Rimane salva ogni
+3bis Su
 
-limitazione, indicata da un segnale, della larghezza, dell’altezza, del peso e del carico per asse dei veicoli.
+domanda del detentore del veicolo, il peso totale massimo
+ammesso di un veicolo a motore o di un rimorchio può essere modificato al massimo una volta all’anno oppure in occasione di un cambio
+di detentore. Le garanzie di peso fornite dal costruttore non devono
+essere superate.13
+4 Rimane salva ogni limitazione, indicata da un segnale, della larghezza, dell’altezza, del peso e del carico per asse dei veicoli.
+
 Art. 10
 Licenze
 
@@ -297,8 +302,10 @@ stata stipulata la prescritta assicurazione per la responsabilità civile.
 2 La licenza di circolazione può essere rifiutata se il detentore non ha
 
 corrisposto l’imposta o la tassa di circolazione dovuta per il veicolo.
-La licenza può essere rilasciata solo se è comprovato che il veicolo è
-stato:
+13
+
+Introdotto dal n. I della LF del 14 dic. 2001, in vigore dal 1° apr. 2003
+(RU 2002 2767 2781; FF 1999 3837).
 
 5
 
@@ -306,6 +313,8 @@ stato:
 
 Circolazione stradale
 
+La licenza può essere rilasciata solo se è comprovato che il veicolo è
+stato:
 a.
 
 sdoganato o esonerato dello sdoganamento, e
@@ -313,7 +322,7 @@ sdoganato o esonerato dello sdoganamento, e
 b.
 
 assoggettato all’imposta o esentato dall’imposta secondo la
-legge del 21 giugno 199613 sull’imposizione degli autoveicoli.14
+legge del 21 giugno 199614 sull’imposizione degli autoveicoli.15
 
 3 Se un veicolo è trasferito di stanza in un altro Cantone o passa a un
 altro detentore, deve essere chiesta una nuova licenza di circolazione.
@@ -348,7 +357,7 @@ dell’esame, stabilisce la procedura e determina le tasse.
 Consiglio federale può decidere di far misurare, in occasione
 dell’esame del tipo dei veicoli a motore, oltre al rumore e ai gas di scarico anche il consumo di carburante. Può prescrivere che i risultati
 delle misurazioni siano pubblicati e marcati sui veicoli. Le autorità
-federali e cantonali forniscono questi dati anche su domanda.15
+federali e cantonali forniscono questi dati anche su domanda.16
 
 Art. 13
 Esame dei
@@ -360,14 +369,10 @@ sottoposto a un esame ufficiale.
 2 Il Consiglio federale può prevedere la dispensa dall’esame singolo
 
 per i veicoli dei quali sia già stato esaminato il tipo.
-3 Il veicolo può essere controllato in ogni tempo; esso deve essere
 
-sottoposto a un nuovo esame se ha subìto modificazioni essenziali
-oppure se è dubbio che esso dia ancora tutte le garanzie di sicurezza.
-4 Il Consiglio federale prescrive l’esame periodico dei veicoli.
-13
 14
 15
+16
 
 6
 
@@ -380,6 +385,12 @@ FF 1986 III 185).
 741.01
 
 Legge federale
+
+3 Il veicolo può essere controllato in ogni tempo; esso deve essere
+
+sottoposto a un nuovo esame se ha subìto modificazioni essenziali
+oppure se è dubbio che esso dia ancora tutte le garanzie di sicurezza.
+4 Il Consiglio federale prescrive l’esame periodico dei veicoli.
 
 Art. 14
 1 La licenza di condurre è rilasciata solo se dall’esame ufficiale è risulLicenza per
@@ -418,26 +429,20 @@ da esistono dubbi.
 
 nonché all’autorità competente per il rilascio e la revoca della licenza
 di condurre le persone che non sono idonee a condurre con sicurezza
-un veicolo a motore a cagione di malattie o infermità fisiche o psichiche oppure a causa di tossicomania.16
-Art. 1517
+un veicolo a motore a cagione di malattie o infermità fisiche o psichiche oppure a causa di tossicomania.17
+Art. 1518
 Formazione dei
 conducenti di
 veicoli a motore
 
+17
+18
+19
+
 1 L’allievo conducente può circolare con autoveicoli per esercitarsi
 
 alla guida solo se è accompagnato da una persona che abbia compiuto
-i 23 anni e che possieda da almeno 3 anni una licenza di condurre corrispondente alla categoria del veicolo usato.18
-2 L’accompagnatore provvede affinché l’esercizio si svolga con sicurezza e l’allievo non contravvenga alle prescrizioni sulla circolazione.
-3 Chi, professionalmente, dà lezioni di guida deve essere in possesso
-
-della licenza per maestro conducente.
-4 Il Consiglio federale può emanare prescrizioni sulla formazione dei
-
-conducenti di veicoli a motore. Può segnatamente prescrivere che una
-16
-17
-18
+i 23 anni e che possieda da almeno 3 anni una licenza di condurre corrispondente alla categoria del veicolo usato.19
 
 Introdotto dal n. I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975 (RU 1975 1257;
 RS 741.011 art. 1; FF 1973 II 1053).
@@ -452,8 +457,15 @@ Nuovo testo giusta il n. I della LF del 6 ott. 1989, in vigore dal 1° feb. 1991
 
 Circolazione stradale
 
+2 L’accompagnatore provvede affinché l’esercizio si svolga con sicurezza e l’allievo non contravvenga alle prescrizioni sulla circolazione.
+3 Chi, professionalmente, dà lezioni di guida deve essere in possesso
+
+della licenza per maestro conducente.
+4 Il Consiglio federale può emanare prescrizioni sulla formazione dei
+
+conducenti di veicoli a motore. Può segnatamente prescrivere che una
 parte della formazione venga impartita da un titolare della licenza per
-maestro conducente.19 I Cantoni possono fissare la tariffa massima per
+maestro conducente.20 I Cantoni possono fissare la tariffa massima per
 le lezioni di guida obbligatorie.
 5 Il
 
@@ -500,16 +512,9 @@ e.
 non si dà cura o non è capace di condurre senza mettere in
 pericolo o disturbare terzi;
 
-f.20 ha utilizzato un veicolo a motore per commettere un crimine o,
+f.21 ha utilizzato un veicolo a motore per commettere un crimine o,
 ripetutamente, delitti intenzionali;
-g.21 si è intenzionalmente opposto o sottratto alla prova del sangue,
-che era stata ordinata o che egli doveva presumere che lo fosse, o a un esame sanitario completivo oppure ne ha eluso lo
-scopo.
-4 La licenza di circolazione può essere revocata per una durata ade-
 
-guata, se vi è stato abuso della licenza o delle targhe di controllo o finche le imposte o tasse di circolazione siano pagate.
-
-19
 20
 21
 
@@ -519,12 +524,24 @@ Nuovo testo dei per. 1 e 2 giusta il n. I della LF del 6 ott. 1989, in vigore da
 (RU 1991 71 77; FF 1986 III 185).
 Introdotta dal n. I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975 (RU 1975 1257;
 RS 741.011 art. 1; FF 1973 II 1053).
-Introdotta dal n. I della LF del 6 ott. 1989, in vigore dal 1° feb. 1991 (RU 1991 71 77;
-FF 1986 III 185).
 
 741.01
 
 Legge federale
+
+g.22 si è intenzionalmente opposto o sottratto alla prova del sangue,
+che era stata ordinata o che egli doveva presumere che lo fosse, o a un esame sanitario completivo oppure ne ha eluso lo
+scopo.
+4 La licenza di circolazione può essere revocata per una durata ade-
+
+guata se:
+a.
+
+vi è stato abuso della licenza o delle targhe di controllo;
+
+b.
+
+finché non sono state pagate le imposte o le tasse di circolazione per veicoli del medesimo detentore.23
 
 Art. 17
 Durata della
@@ -545,29 +562,20 @@ b.
 di almeno due mesi, se il conducente ha guidato in stato di
 ebrietà;
 
-c.22 di almeno sei mesi, se il conducente, nonostante la revoca della
+c.24 di almeno sei mesi, se il conducente, nonostante la revoca della
 licenza, ha guidato un veicolo a motore o se la licenza gli deve
 essere revocata a causa di un’infrazione commessa entro due
 anni dalla scadenza dell’ultima revoca;
-d.23 di almeno un anno se, entro cinque anni dalla scadenza di una
+d.25 di almeno un anno se, entro cinque anni dalla scadenza di una
 revoca della licenza per aver guidato in stato di ebrietà, il conducente ha di nuovo guidato in tale stato.
 1bis La licenza di condurre o la licenza per allievo conducente è revo-
 
 cata per una durata indeterminata se il conducente non è idoneo a guidare un veicolo a motore a causa d’alcolismo o altra forma di tossicomania oppure per motivi caratteriali o altri motivi. La revoca comporta
 un periodo di prova di almeno un anno. Nel caso di revoca per motivi
-medici non vi è periodo di prova.24
+medici non vi è periodo di prova.26
 2 La licenza di condurre deve essere revocata durevolmente al condu-
 
 cente incorreggibile.
-3 La licenza che è stata revocata per un tempo maggiore può essere
-
-nuovamente rilasciata dopo almeno sei mesi condizionatamente, se
-può essere ammesso che il provvedimento ha conseguito il suo scopo.
-La durata minima legale della revoca (cpv. 1 lett. d) e il periodo di
-prova connesso con la revoca di sicurezza (cpv. 1bis) non possono
-essere ridotti.25 Qualora il conducente non adempia le condizioni
-impostegli o venga meno in altro modo alla fiducia in lui riposta, la
-licenza deve essere nuovamente revocata.26
 
 22
 23
@@ -575,22 +583,32 @@ licenza deve essere nuovamente revocata.26
 25
 26
 
+Introdotta dal n. I della LF del 6 ott. 1989, in vigore dal 1° feb. 1991 (RU 1991 71 77;
+FF 1986 III 185).
+Nuovo testo giusta il n. I della LF del 14 dic. 2001, in vigore dal 1° apr. 2003
+(RU 2002 2767 2781; FF 1999 3837).
 Nuovo testo giusta il n. I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975
 (RU 1975 1257; RS 741.011 art. 1; FF 1973 II 1053).
 Nuovo testo giusta il n. I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975
 (RU 1975 1257; RS 741.011 art. 1; FF 1973 II 1053).
 Introdotto dal n. I della LF del 6 ott. 1989. in vigore dal 1° feb. 1991 (RU 1991 71 77;
 FF 1986 III 185).
-Per. 2 introdotto dal a. I della LF del 6 ott. 1989, in vigore dal 1° feb. 1991
-(RU 1991 71 77; FF 1986 III 185).
-Originario per. 2. Nuovo testo dell’ultimo per. giusta il n. I della LF del 6 ott. 1989,
-in vigore dal 1° feb. 1991 (RU 1991 71 77; FF 1986 III 185).
 
 9
 
 741.01
 
 Circolazione stradale
+
+3 La licenza che è stata revocata per un tempo maggiore può essere
+
+nuovamente rilasciata dopo almeno sei mesi condizionatamente, se
+può essere ammesso che il provvedimento ha conseguito il suo scopo.
+La durata minima legale della revoca (cpv. 1 lett. d) e il periodo di
+prova connesso con la revoca di sicurezza (cpv. 1bis) non possono
+essere ridotti.27 Qualora il conducente non adempia le condizioni
+impostegli o venga meno in altro modo alla fiducia in lui riposta, la
+licenza deve essere nuovamente revocata.28
 
 Capo secondo: Veicoli senza motore e loro conducenti
 Art. 18
@@ -599,11 +617,11 @@ Velocipedi
 1 I velocipedi devono essere conformi alle prescrizioni e provvisti di
 
 un contrassegno. Il contrassegno è rilasciato se è stata stipulata la prescritta assicurazione per la responsabilità civile. Esso è valido per tutta
-la Svizzera.27
+la Svizzera.29
 2 Il Consiglio federale emana prescrizioni su la costruzione e l’equi-
 
 paggiamento, il contrassegno e l’assicurazione dei velocipedi e dei
-loro rimorchi.28
+loro rimorchi.30
 3 I Cantoni possono ordinare esami dei velocipedi.
 
 Art. 19
@@ -618,16 +636,42 @@ possono parimente circolare in velocipede le persone che,
 essendo affette da malattie o infermità fisiche o psichiche oppure da
 alcolismo o da altre forme di tossicomania, non ne sono idonee. Se
 necessario, l’autorità vieta la circolazione in velocipede comminando
-la pena prevista nell’articolo 292 del Codice penale svizzero29.
+la pena prevista nell’articolo 292 del Codice penale svizzero31.
 
 3 Nello stesso modo, il Cantone di domicilio può vietare la circola-
 
 zione al ciclista, che l’ha messa in pericolo gravemente o più volte o
-che ha circolato in stato di ebrietà. Il divieto è di un mese al minimo.30
+che ha circolato in stato di ebrietà. Il divieto è di un mese al minimo.32
+
+27
+28
+29
+30
+31
+32
+
+10
+
+Per. 2 introdotto dal n. I della LF del 6 ott. 1989, in vigore dal 1° feb. 1991
+(RU 1991 71 77; FF 1986 III 185).
+Originario per. 2. Nuovo testo dell’ultimo per. giusta il n. I della LF del 6 ott. 1989,
+in vigore dal 1° feb. 1991 (RU 1991 71 77; FF 1986 III 185).
+Nuovo testo giusta il n. I della LF del 6 ott. 1989, in vigore dal 1° feb. 1991
+(RU 1991 71 77; FF 1986 III 185).
+Nuovo testo giusta il n. I della LF del 6 ott. 1989, in vigore dal 1° feb. 1991
+(RU 1991 71 77; FF 1986 III 185).
+RS 311.0
+Nuovo testo giusta il n. I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975
+(RU 1975 1257; RS 741.011 art. 1; FF 1973 II 1053).
+
+741.01
+
+Legge federale
+
 4 I ciclisti, sulla cui idoneità alla circolazione esistono dubbi, possono
 
 essere sottoposti a un esame.
-Art. 2031
+Art. 2033
 Altri veicoli
 
 Il Consiglio federale stabilisce le dimensioni degli altri veicoli, considerando in particolare le esigenze dell’agricoltura e della selvicoltura.
@@ -637,36 +681,13 @@ Conducenti di
 veicoli a trazione
 animale
 
-27
-28
-29
-30
-31
-
-10
-
 Non possono condurre veicoli a trazione animale, sulle strade aperte
 alla circolazione dei veicoli a motore, le persone che, essendo affette
 da malattie o infermità fisiche o psichiche o da alcolismo, non ne sono
-
-Nuovo testo giusta il n. I della LF del 6 ott. 1989, in vigore dal 1° feb. 1991
-(RU 1991 71 77; FF 1986 III 185).
-Nuovo testo giusta il n. I della LF del 6 ott. 1989, in vigore dal 1° feb. 1991
-(RU 1991 71 77; FF 1986 III 185).
-RS 311.0
-Nuovo testo giusta il n. I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975
-(RU 1975 1257; RS 741.011 art. 1; FF 1973 II 1053).
-Nuovo testo giusta il n. I della LF del 19 dic. 1997, in vigore dal 15 mag. 1998
-(RU 1998 1438 1439; FF 1997 IV 982).
-
-741.01
-
-Legge federale
-
 idonee, come anche i fanciulli non ancora assoggettati all’obbligo
 scolastico. Se necessario, l’autorità vieta la guida di veicoli a trazione
 animale comminando la pena prevista nell’articolo 292 del Codice
-penale svizzero32.
+penale svizzero34.
 
 Capo terzo: Disposizioni comuni
 Art. 22
@@ -676,11 +697,9 @@ competente
 1 Le licenze sono rilasciate e revocate dall’autorità amministrativa. La
 
 competenza spetta al Cantone di stanza per i veicoli e al Cantone di
-domicilio per i conducenti.33 La Confederazione può prevedere licenze
-federali per i suoi veicoli e i loro conducenti.34
-2 Le stesse norme sono applicabili all’esame dei veicoli e dei condu-
-
-centi, come anche agli altri provvedimenti previsti nel presente titolo.
+domicilio per i conducenti. Il Consiglio federale può rinunciare alla
+permuta della licenza di condurre in caso di cambiamento di domicilio.35 La Confederazione può prevedere licenze federali per i suoi veicoli e i loro conducenti.36
+2 Le stesse norme sono applicabili all’esame dei veicoli e dei conducenti, come anche agli altri provvedimenti previsti nel presente titolo.
 3 Per il veicolo che non ha un luogo di stanza fisso e per il conducente
 
 che non ha domicilio in Svizzera, la competenza è determinata dal
@@ -691,10 +710,30 @@ Provvedimenti
 amministrativi:
 procedura e
 durata
+33
+34
+35
+36
 
 1 Il rifiuto e la revoca d’una licenza di circolazione o d’una licenza di
 
-condurre, come anche il divieto di circolare in velocipede o di condurre un veicolo a trazione animale devono essere notificati per iscritto
+condurre, come anche il divieto di circolare in velocipede o di condur-
+
+Nuovo testo giusta il n. I della LF del 19 dic. 1997, in vigore dal 15 mag. 1998
+(RU 1998 1438 1439; FF 1997 IV 982).
+RS 311.0
+Per. introdotto dal n. I della LF del 14 dic. 2001, in vigore dal 1° apr. 2003
+(RU 2002 2767 2781; FF 1999 3837).
+Per. introdotto dal n. I della LF del 6 ott. 1989, in vigore dal 1° feb. 1991
+(RU 1991 71 77; FF 1986 III 185).
+
+11
+
+741.01
+
+Circolazione stradale
+
+re un veicolo a trazione animale devono essere notificati per iscritto
 all’interessato, con indicazione dei motivi. Di regola, prima della
 revoca della licenza di condurre e prima dell’assoggettamento a un
 divieto di circolare in velocipede o di condurre un veicolo a trazione
@@ -709,35 +748,19 @@ prende una nuova decisione, in quanto l’interessato renda attendibile
 che i presupposti del provvedimento non esistono più. Se l’interessato
 ha cambiato domicilio, il Cantone che ha preso il provvedimento da
 revocare deve essere consultato.
-
-32
-33
-34
-
-RS 311.0
-Nuovo testo del per. 2 giusta il n. I della LF del 6 ott. 1989, in vigore dal 1° feb. 1991
-(RU 1991 71 77; FF 1986 III 185).
-Ultimo per. introdotto dal n. I della LF del 6 ott. 1989, in vigore dal 1° feb. 1991
-(RU 1991 71 77; FF 1986 III 185).
-
-11
-
-741.01
-
-Circolazione stradale
-
-Art. 2435
+Art. 2437
 Ricorsi
 
 1 I Cantoni istituiscono un’istanza di ricorso contro le decisioni fondate sul titolo secondo della presente legge.
-2 Contro le decisioni cantonali di ultima istanza è ammissibile il ricor-
+2 Contro
 
-so di diritto amministrativo al Tribunale federale; nella misura in cui
-questo ricorso non è ammissibile secondo gli articoli 99 lettere e e f
-100 letterale 101 della legge federale del 16 dicembre 194336
+le decisioni cantonali di ultima istanza è ammissibile il
+ricorso di diritto amministrativo al Tribunale federale; nella misura in
+cui questo ricorso non è ammissibile secondo gli articoli 99 lettere e e
+f 100 lettera l e 101 della legge federale del 16 dicembre 194338
 sull’organizzazione giudiziaria, le decisioni sono oggetto di ricorso al
 Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle
-comunicazioni37.
+comunicazioni39.
 3 I ricorsi contro le decisioni di prima istanza concernenti la classifica-
 
 zione di un veicolo in una data categoria e contro contestazioni della
@@ -751,30 +774,6 @@ delle comunicazioni decide definitivamente.
 diritto di ricorso spetta alle persone e organizzazioni toccate dalla
 decisione impugnata e aventi un interesse degno di protezione all’annullamento o alla modificazione della stessa, nonché alle autorità
 seguenti:
-a.
-
-l’autorità che decide in prima istanza, se l’istanza cantonale di
-ricorso è indipendente dall’amministrazione;
-
-b.
-
-l’autorità competente del Cantone che ha proposto a un altro
-Cantone di prendere una decisione;
-
-c.
-
-l’Ufficio federale delle strade38 nel caso di ricorso di diritto
-amministrativo al Tribunale federale.
-
-6 Nella procedura davanti alle autorità federali, il termine di ricorso è
-
-di 30 giorni; nel caso di decisione incidentale, di 10 giorni. Del rimanente, la procedura è disciplinata secondo la legge del 16 dicembre
-1943 sull’organizzazione giudiziaria e quella del 20 dicembre 196839
-sulla procedura amministrativa.
-
-35
-
-36
 37
 
 38
@@ -790,14 +789,31 @@ RS 173.110
 La designazione dell’unità amministrativa è stata adattata giusta l’art. 4a dell’O del
 15 giu. 1998 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta modificazione è stato
 tenuto conto in tutto il presente testo
-La designazione dell’unità amministrativa è stata adattata giusta l’art. 4a dell’O del
-15 giu. 1998 sulle pubblicazioni ufficiali (RS 170.512.1).
-RS 172.021
 
 741.01
 
 Legge federale
 
+a.
+
+l’autorità che decide in prima istanza, se l’istanza cantonale di
+ricorso è indipendente dall’amministrazione;
+
+b.
+
+l’autorità competente del Cantone che ha proposto a un altro
+Cantone di prendere una decisione;
+
+c.
+
+l’Ufficio federale delle strade40 nel caso di ricorso di diritto
+amministrativo al Tribunale federale.
+
+6 Nella procedura davanti alle autorità federali, il termine di ricorso è
+
+di 30 giorni; nel caso di decisione incidentale, di 10 giorni. Del rimanente, la procedura è disciplinata secondo la legge del 16 dicembre
+1943 sull’organizzazione giudiziaria e quella del 20 dicembre 196841
+sulla procedura amministrativa.
 Art. 25
 Prescrizioni
 completive di
@@ -837,7 +853,12 @@ i veicoli a motore e i velocipedi stranieri e i loro conducenti,
 come anche le licenze di circolazione e le licenze di condurre
 internazionali;
 
-c.40 i maestri conducenti e i loro veicoli;
+c.42 i maestri conducenti e i loro veicoli;
+
+40
+41
+42
+
 d.
 
 le licenze e le targhe di controllo, comprese quelle temporanee
@@ -848,12 +869,21 @@ e.
 
 il modo di contrassegnare i veicoli speciali;
 
-f.41
+La designazione dell’unità amministrativa è stata adattata giusta l’art. 4a dell’O del
+15 giu. 1998 sulle pubblicazioni ufficiali (RS 170.512.1).
+RS 172.021
+Nuovo testo giusta il n. I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975
+(RU 1975 1257; RS 741.011 art. 1; FF 1973 II 1053).
 
-i segnalatori dei veicoli del servizio antincendio, del servizio
+13
+
+741.01
+
+Circolazione stradale
+
+f.43 i segnalatori dei veicoli del servizio antincendio, del servizio
 sanitario e della polizia, come anche dei veicoli della Posta
 svizzera sulle strade postali di montagna;
-
 g.
 
 la pubblicità per mezzo di veicoli a motore;
@@ -871,9 +901,6 @@ conducenti professionali e, se necessario, per i veicoli di persone punite a cag
 
 a.
 
-40
-41
-
 i requisiti minimi, fisici e psichici, per i conducenti di veicoli a
 motore;
 
@@ -884,17 +911,6 @@ l’esecuzione dell’esame dei veicoli e dei conducenti;
 c.
 
 i requisiti minimi per i periti incaricati degli esami;
-
-Nuovo testo giusta il n. I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975
-(RU 1975 1257; RS 741.011 art. 1; FF 1973 II 1053).
-Nuovo testo giusta il n. 15 dell’all. alla LF del 30 apr. 1997 sull’organizzazione delle
-poste, in vigore dal 1° gen. 1998 (RS 783.1).
-
-13
-
-741.01
-
-Circolazione stradale
 
 d.
 
@@ -907,8 +923,8 @@ veicoli a motore e ai ciclisti che hanno ripetutamente contravvenuto a dette nor
 
 3bis Il Consiglio federale, consultati i Cantoni, può prescrivere una for-
 
-mazione complementare per i nuovi conducenti che hanno contravvenuto a una norma della circolazione stradale in modo tale da compromettere la circolazione.42
-4 ...43
+mazione complementare per i nuovi conducenti che hanno contravvenuto a una norma della circolazione stradale in modo tale da compromettere la circolazione.44
+4 ...45
 
 Titolo terzo: Norme della circolazione
 Art. 26
@@ -921,6 +937,23 @@ re di ostacolo ne di pericolo per coloro che usano la strada conformemente alle 
 
 vecchi e parimente quando vi siano indizi per ritenere che un utente
 della strada non si comporti correttamente.
+
+43
+44
+45
+
+14
+
+Nuovo testo giusta il n. 15 dell’all. alla LF del 30 apr. 1997 sull’organizzazione delle
+poste, in vigore dal 1° gen. 1998 (RS 783.1).
+Introdotto dal n. I della LF del 6 ott. 1989, in vigore dal 1° feb. 1991 (RU 1991 71 77;
+FF 1986 III 185).
+Abrogato dal n. I 23 della LF del 9 ott. 1992 concernente la riduzione di aiuti finanziari e
+di indennità (RU 1993 325).
+
+741.01
+
+Legge federale
 
 Capo primo: Norme per tutti gli utenti della strada
 Art. 27
@@ -939,26 +972,11 @@ antincendio, del servizio sanitario e della polizia, la carreggiata deve
 essere lasciata libera immediatamente. Se necessario, i conducenti
 devono fermare i loro veicoli.
 Art. 28
-
 Passaggi a
 livello
 
-42
-43
-
-14
-
 Gli utenti della strada devono fermarsi davanti ai passaggi a livello se
 le barriere si chiudono o se i segnalatori prescrivono l’arresto e, mancando detti dispositivi, se si avvicinano dei treni.
-
-Introdotto dal n. I della LF del 6 ott. 1989, in vigore dal 1° feb. 1991 (RU 1991 71 77;
-FF 1986 III 185).
-Abrogato dal n. I 23 della LF del 9 ott. 1992 concernente la riduzione di aiuti finanziari e
-di indennità (RU 1993 325).
-
-741.01
-
-Legge federale
 
 Capo secondo: Norme per i veicoli
 I. Norme generali
@@ -977,7 +995,7 @@ carico, rimorchi
 1 Sui veicoli a motore e velocipedi il conducente può trasportare pas-
 
 seggeri soltanto sugli appositi posti. Il Consiglio federale può prevedere eccezioni; esso emana prescrizioni sul trasporto di persone
-mediante rimorchi.44
+mediante rimorchi.46
 2 I veicoli non devono essere sovraccaricati. Il carico deve essere col-
 
 locato in modo che non sia di pericolo ne di ostacolo ad alcuno e che
@@ -987,6 +1005,17 @@ e di notte, in modo ben visibile.
 
 altri veicoli solo se la forza di trazione e i freni sono sufficienti e se il
 dispositivo di agganciamento è sicuro.
+46
+
+Nuovo testo giusta il n. I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975
+(RU 1975 1257; RS 741.011 art. 1; FF 1973 II 1053).
+
+15
+
+741.01
+
+Circolazione stradale
+
 4 Nei limiti delle competenze della Confederazione, il Consiglio fede-
 
 rale emana prescrizioni sul trasporto degli animali e di materie e
@@ -1003,50 +1032,63 @@ da potersi conformare ai suoi doveri di prudenza.
 altri motivi, non deve condurre un veicolo.
 3 Il conducente deve provvedere affinché non sia ostacolato nella gui-
 
-da né dal carico né in altro modo.45 I passeggeri non devono ostacolarlo ne disturbarlo.
+da né dal carico né in altro modo.47 I passeggeri non devono ostacolarlo ne disturbarlo.
 Art. 32
 Velocità
 
 1 La velocità deve sempre essere adattata alle circostanze, in partico-
 
-lare alle peculiarità del veicolo e del carico, come anche alle condi44
-45
-
-Nuovo testo giusta il n. I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975
-(RU 1975 1257; RS 741.011 art. 1; FF 1973 II 1053).
-Nuovo testo giusta il n. I della LF del 6 ott. 1989, in vigore dal 1° feb. 1991
-(RU 1991 71 77; FF 1986 III 185).
-
-15
-
-741.01
-
-Circolazione stradale
-
-zioni della strada, della circolazione e della visibilità. Nei punti in cui
-il veicolo potrebbe intralciare la circolazione, il conducente deve circolare lentamente e, se necessario, fermarsi, in particolare dove la visibilità non è buona, alle intersezioni con scarsa visuale e ai passaggi a
-livello.
+lare alle peculiarità del veicolo e del carico, come anche alle condizioni della strada, della circolazione e della visibilità. Nei punti in cui
+il veicolo potrebbe intralciare la circolazione, il conducente deve circolare lentamente e, se necessario, fermarsi, in particolare dove la
+visibilità non è buona, alle intersezioni con scarsa visuale e ai passaggi
+a livello.
 2 Il Consiglio federale limita la velocità dei veicoli a motore su tutte le
 
-strade.46
+strade.48
 3 La
 
 velocità massima stabilita dal Consiglio federale può essere
-ridotta o aumentata, per determinati tratti di strada, dall’autorità competente soltanto in virtù di una perizia. Il Consiglio federale può prevedere eccezioni.47
-4 ...48
-5 ...49
+ridotta o aumentata, per determinati tratti di strada, dall’autorità competente soltanto in virtù di una perizia. Il Consiglio federale può prevedere eccezioni.49
+4 ...50
+5 ...51
 
 Art. 33
 Doveri verso i
 pedoni
 
+47
+48
+49
+50
+51
+52
+
+16
+
 1 Il conducente deve agevolare ai pedoni l’attraversamento della car-
 
-reggiata.50
+reggiata.52
+
+Nuovo testo giusta il n. I della LF del 6 ott. 1989, in vigore dal 1° feb. 1991
+(RU 1991 71 77; FF 1986 III 185).
+Nuovo testo giusta il n. I della LF del 20 mar. 1975, in vigore dal 1° gen. 1977
+(RU 1975 1257, 1976 2810 n. II cpv. 2; FF 1973 II 1053).
+Nuovo testo giusta il n. I della LF del 14 dic. 2001, in vigore dal 1° gen. 2003
+(RU 2002 2767 2781; FF 1999 3837).
+Abrogato dal n. I della LF del 14 dic. 2001 (RU 2002 2767; FF 1999 3837).
+Abrogato dal n. I della LF del 20 mar. 1975 (RU 1975 1257, 1976 2810 n. II cpv. 2;
+FF 1973 II 1053).
+Nuovo testo giusta il n. I della LF del 13 giu. 1961, in vigore dal 1° gen. 1963
+(RU 1962 1417; RS 741.11 art. 99 cpv. 2).
+
+741.01
+
+Legge federale
+
 2 Avvicinandosi ai passaggi pedonali, il conducente deve circolare con
 
 particolare prudenza e, se necessario, fermarsi, dando la precedenza ai
-pedoni che vi transitano o che stanno accedendovi.51
+pedoni che vi transitano o che stanno accedendovi.53
 3 Alle fermate dei servizi di trasporto pubblici, il conducente deve
 
 badare alle persone che salgono e scendono.
@@ -1063,32 +1105,6 @@ strada, soprattutto se procedono lentamente e sui tratti senza visuale.
 2 Sulle strade dove sono tracciate le linee di sicurezza, i veicoli devono
 
 sempre circolare alla destra di queste linee.
-
-46
-47
-48
-49
-50
-51
-
-16
-
-Nuovo testo giusta il n. I della LF del 20 mar. 1975, in vigore dal 1° gen. 1977
-(RU 1975 1257, 1976 2810 n. II cpv. 2; FF 1973 II 1053).
-Nuovo testo giusta il n. I della LF del 14 dic. 2001, in vigore dal 1° gen. 2003
-(RU 2002 2767 2781; FF 1999 3837).
-Abrogato dal n. I della LF del 14 dic. 2001 (RU 2002 2767; FF 1999 3837).
-Abrogato dal n. I della LF del 20 mar. 1975 (RU 1975 1257, 1976 2810 n. II cpv. 2;
-FF 1973 II 1053).
-Nuovo testo giusta il n. I della LF del 13 giu. 1961, in vigore dal 1° gen. 1963
-(RU 1962 1417; RS 741.11 art. 99 cpv. 2).
-Nuovo testo giusta il n. I della LF del 13 giu. 1961, in vigore dal 1° gen. 1963
-(RU 1962 1417; RS 741.11 art. 99 cpv. 2).
-
-741.01
-
-Legge federale
-
 3 Il conducente che vuole cambiare la direzione di marcia, ad esempio
 
 per voltare, sorpassare, mettersi in preselezione, passare da una corsia
@@ -1097,7 +1113,7 @@ quelli che seguono.
 4 Il conducente deve tenersi a una distanza sufficiente da tutti gli utenti
 
 della strada, in particolare nell’incrociare, sorpassare e circolare
-affiancato o dietro un altro.52
+affiancato o dietro un altro.54
 Art. 35
 Incrocio e
 sorpasso
@@ -1116,6 +1132,21 @@ sprovvisti di barriere e immediatamente prima di essi e prima di un
 dosso; alle intersezioni, il sorpasso è permesso solo se la visuale è
 libera e se il diritto di precedenza degli altri utenti della strada non
 viene ostacolato.
+
+53
+54
+
+Nuovo testo giusta il n. I della LF del 13 giu. 1961, in vigore dal 1° gen. 1963
+(RU 1962 1417; RS 741.11 art. 99 cpv. 2).
+Nuovo testo giusta il n. I della LF del 6 ott. 1989, in vigore dal 1° feb. 1991
+(RU 1991 71 77; FF 1986 III 185).
+
+17
+
+741.01
+
+Circolazione stradale
+
 5 È vietato sorpassare un veicolo, quando il conducente indica l’intenzione di voltare a sinistra o si ferma davanti a un passaggio pedonale
 allo scopo di permettere ai pedoni l’attraversamento della strada.
 6 I veicoli che si mettono in preselezione per voltare a sinistra devono
@@ -1132,23 +1163,11 @@ precedenza
 1 Chi vuole voltare a destra deve tenersi sul margine destro della car-
 
 reggiata, chi vuole voltare a sinistra deve tenersi verso l’asse della carreggiata.
-2 Alle
+2 Alle intersezioni, la precedenza spetta al veicolo che giunge da de-
 
-intersezioni, la precedenza spetta al veicolo che giunge da
-destra. I veicoli che circolano sulle strade designate principali hanno la
+stra. I veicoli che circolano sulle strade designate principali hanno la
 precedenza anche se giungono da sinistra. È riservato qualsiasi altro
 disciplinamento mediante segnali od ordini della polizia.
-52
-
-Nuovo testo giusta il n. I della LF del 6 ott. 1989, in vigore dal 1° feb. 1991
-(RU 1991 71 77; FF 1986 III 185).
-
-17
-
-741.01
-
-Circolazione stradale
-
 3 Prima di voltare a sinistra, la precedenza deve essere data ai veicoli
 
 che giungono in senso inverso.
@@ -1187,6 +1206,13 @@ Se ciò non è possibile, possono essere sorpassate a sinistra.
 
 sorpassate solo lentamente. Esse devono essere sorpassate a destra, se
 vi è una banchina; altrimenti solo a sinistra.
+
+18
+
+741.01
+
+Legge federale
+
 4 Il conducente che è impedito di circolare a destra da una tranvia o da
 
 una ferrovia su strada, proveniente in senso inverso, deve spostarsi a
@@ -1217,12 +1243,6 @@ strada.
 2 La segnalazione non svincola il conducente dall’obbligo di usare la
 necessaria prudenza.
 
-18
-
-741.01
-
-Legge federale
-
 Art. 40
 Uso degli
 avvisatori
@@ -1242,19 +1262,27 @@ mediante catarifrangenti.
 
 parcheggi o in luoghi sufficientemente rischiarati dall’illuminazione
 stradale.
-3 Nessun veicolo può essere provvisto di luci o catarifrangenti di colo-
+3 Nessun
 
-re rosso, nella parte anteriore, o di colore bianco, in quella posteriore.
-Il Consiglio federale può permettere eccezioni.
+veicolo può essere provvisto di luci o catarifrangenti di
+colore rosso, nella parte anteriore, o di colore bianco, in quella posteriore. Il Consiglio federale può permettere eccezioni.
+
 4 Le luci devono essere usate in modo che nessuno sia abbagliato inu-
 
 tilmente.
-Art. 42
+
+19
+
+741.01
+
+Circolazione stradale
+
 Divieto di
 molestie
 
 1 Il conducente deve astenersi dal cagionare agli utenti della strada e ai
 
+Art. 42
 vicini qualsiasi molestia evitabile, in particolare con rumore, polvere,
 fumo o puzzo e deve evitare, il più possibile, di spaventare gli animali.
 2 L’uso di altoparlanti su veicoli a motore è vietato, salvo per informare i passeggeri. L’autorità competente secondo il diritto cantonale
@@ -1277,12 +1305,6 @@ sti. Il Consiglio federale può prevedere eccezioni.
 sono circolare sulle strade riservate ai veicoli a motore. L’accesso dei
 pedoni è vietato; l’accesso dei veicoli a motore è permesso solo nei
 posti appositamente previsti. Il Consiglio federale può emanare prescrizioni d’uso e norme speciali di circolazione per tali strade.
-19
-
-741.01
-
-Circolazione stradale
-
 Art. 44
 Corsie, circolazione in colonna
 
@@ -1307,6 +1329,12 @@ l’altro non sia manifestamente più vicino a uno spiazzo d’incrocio.
 
 zioni completive e prevedere eccezioni alle norme della circolazione.
 
+20
+
+741.01
+
+Legge federale
+
 V. Categorie speciali di veicoli
 Art. 46
 Norme per i
@@ -1315,8 +1343,8 @@ ciclisti
 1 I ciclisti devono circolare sulle ciclopiste e sulle corsie loro riservate.
 2 I ciclisti non devono circolare affiancati. Il Consiglio federale può
 
-prevedere eccezioni.53
-3 ...54
+prevedere eccezioni.55
+3 ...56
 4 I ciclisti non devono farsi trainare da veicoli né da animali.
 
 Art. 47
@@ -1335,22 +1363,7 @@ Norme per le
 tranvie e le
 ferrovie su strada
 
-53
-54
-
-20
-
 Le norme della circolazione previste nella presente legge sono parimente applicabili alle tranvie e alle ferrovie su strada, per quanto sia
-
-Nuovo testo giusta il n. I della LF del 20 mar. 1975, in vigore dal 1° gen. 1977
-(RU 1975 1257, 1976 2810 n. II cpv. 2; FF 1973 II 1053).
-Abrogato dal n. I della LF del 20 mar. 1975 (RU 1975 1257, 1976 2810 n. II cpv. 2;
-FF 1973 II 1053).
-
-741.01
-
-Legge federale
-
 consentito dalle particolarità di detti veicoli, del loro esercizio e degli
 impianti.
 
@@ -1365,7 +1378,25 @@ speciali condizioni, essi devono tenersi sul margine sinistro della strada, sopr
 2 Essi devono attraversare la carreggiata con cautela e per la via più
 
 breve, usando se possibile i passaggi pedonali. Su di questi godono
-della precedenza, ma non devono accedervi all’improvviso.55
+della precedenza, ma non devono accedervi all’improvviso.57
+
+55
+56
+57
+
+Nuovo testo giusta il n. I della LF del 20 mar. 1975, in vigore dal 1° gen. 1977
+(RU 1975 1257, 1976 2810 n. II cpv. 2; FF 1973 II 1053).
+Abrogato dal n. I della LF del 20 mar. 1975 (RU 1975 1257, 1976 2810 n. II cpv. 2;
+FF 1973 II 1053).
+Nuovo testo giusta il n. I della LF del 23 giu. 1961, in vigore dal 1° gen. 1963
+(RU 1962 1417; RS 741.11 art. 99 cpv. 2).
+
+21
+
+741.01
+
+Circolazione stradale
+
 Art. 50
 Cavalli montati,
 animali
@@ -1396,17 +1427,6 @@ provvedere, per quanto possibile, alla sicurezza della circolazione.
 
 prestare loro soccorso; le persone non coinvolte devono collaborare
 nella misura che si può esigere da esse. Le persone coinvolte
-55
-
-Nuovo testo giusta il n. I della LF del 23 giu. 1961, in vigore dal 1° gen. 1963
-(RU 1962 1417; RS 741.11 art. 99 cpv. 2).
-
-21
-
-741.01
-
-Circolazione stradale
-
 nell’infortunio, per primi i conducenti dei veicoli, devono avvertire la
 polizia. Queste persone, compresi i passeggeri, devono collaborare
 all’accertamento dei fatti. Esse non possono abbandonare il luogo dell’infortunio senza il permesso della polizia, salvo che abbiano bisogno
@@ -1426,10 +1446,17 @@ Art. 52
 Manifestazioni
 sportive
 
+22
+
 1 Le gare di velocità con veicoli a motore effettuate su circuito alla
 
 presenza di pubblico sono vietate. Il Consiglio federale può permettere
 singole eccezioni o estendere il divieto ad altre gare con veicoli a
+
+741.01
+
+Legge federale
+
 motore; decidendo, esso considera soprattutto le esigenze della sicurezza e dell’educazione stradali.
 2 Le altre manifestazioni sportive con veicoli a motore e quelle con
 
@@ -1459,17 +1486,12 @@ lazione, se sono state prese sufficienti misure di sicurezza.
 Art. 53
 Prova di veicoli
 
-22
-
-Per le corse di prova, nelle quali non possono essere osservate le norme della circolazione o le prescrizioni concernenti i veicoli, è necessario il permesso dei Cantoni sul cui territorio la prova si svolge; detti
-Cantoni ordinano le necessarie misure di sicurezza.
-
-741.01
-
-Legge federale
+Per le corse di prova, nelle quali non possono essere osservate le norme della circolazione o le prescrizioni concernenti i veicoli, è
+necessario il permesso dei Cantoni sul cui territorio la prova si svolge;
+detti Cantoni ordinano le necessarie misure di sicurezza.
 
 Capo sesto: Disposizioni esecutive
-Art. 53a56
+Art. 53a58
 Garanzia di un
 traffico di
 transito scorrevole e sicuro
@@ -1486,9 +1508,25 @@ b.
 
 emanare raccomandazioni riguardo alla gestione del traffico
 motorizzato per garantire la fluidità e la sicurezza del traffico e
-realizzare gli obiettivi della legge dell’8 ottobre 199957 sul trasferimento del traffico.
+realizzare gli obiettivi della legge dell’8 ottobre 199959 sul trasferimento del traffico.
 
 2 Può delegare a terzi l’esecuzione dei provvedimenti e delle raccomandazioni.
+
+58
+
+59
+
+Introdotto dall’art. 6 n. 2 della LF dell’8 ott. 1999 sul trasferimento del traffico
+(RS 740.1). Nuovo testo giusta il n. I della LF del 14 dic. 2001, in vigore dal 1° gen. 2003
+(RU 2002 2767 2781; FF 1999 3837).
+RS 740.1
+
+23
+
+741.01
+
+Circolazione stradale
+
 3I
 
 Cantoni effettuano i controlli stradali degli autoveicoli pesanti
@@ -1503,7 +1541,7 @@ viaggio. Essa può sequestrare la licenza di circolazione e, se necessario, il v
 1bis La polizia è autorizzata a fermare gli autoveicoli pesanti adibiti al
 
 trasporto di merci che non raggiungono la velocità minima prescritta e
-obbligarli a invertire la loro marcia.58
+obbligarli a invertire la loro marcia.60
 2 Se il conducente di un veicolo si trova in uno stato che lo fa inetto a
 
 una guida sicura o non è autorizzato a condurre per un altro motivo
@@ -1515,27 +1553,9 @@ della circolazione o ha cagionato intenzionalmente un rumore evitabile, la poliz
 4 Le licenze sequestrate dalla polizia devono essere trasmesse subito
 
 all’autorità incaricata di revocarle, che prenderà immediatamente una
-56
-
-57
-58
-
-Introdotto dall’art. 6 n. 2 della LF dell’8 ott. 1999 sul trasferimento del traffico
-(RS 740.1). Nuovo testo giusta il n. I della LF del 14 dic. 2001, in vigore dal 1° gen. 2003
-(RU 2002 2767 2781; FF 1999 3837).
-RS 740.1
-Introdotto dall’art. 6 n. 2 della LF dell’8 ott. 1999 sul trasferimento del traffico, in vigore
-dal 1° gen. 2001 (RS 740.1).
-
-23
-
-741.01
-
-Circolazione stradale
-
 decisione. Fino al momento della decisione, il sequestro da parte della
 polizia ha effetto di revoca.
-Art. 5559
+Art. 5561
 Stato di ebrietà
 
 1 Il Consiglio federale fissa il tasso alcolemico a contare dal quale si
@@ -1550,12 +1570,27 @@ appropriati esami se palesano indizi di ebrietà. Può essere ordinata la
 prova del sangue.
 
 3 Il diritto cantonale determina la competenza a ordinare dette misure.
+
+60
+61
+
+24
+
+Introdotto dall’art. 6 n. 2 della LF dell’8 ott. 1999 sul trasferimento del traffico, in vigore
+dal 1° gen. 2001 (RS 740.1).
+Nuovo testo giusta il n. I della LF del 20 mar. 1975, in vigore dal 1° gen. 1980
+(RU 1975 1257, 1979 1583 n. II cpv. 2; FF 1973 II 1053).
+
+741.01
+
+Legge federale
+
 4 Il Consiglio federale emana le prescrizioni sulla procedura di prelie-
 
 vo del sangue e sulla valutazione tecnica della prova del sangue, come
 anche sull’esame sanitario completivo delle persone indiziate di
 ebrietà.
-Art. 5660
+Art. 5662
 Durata del lavoro 1 Il Consiglio federale disciplina la durata del lavoro e della presenza
 e del riposo dei
 dei conducenti professionali di veicoli a motore. Esso garantisce loro
@@ -1581,39 +1616,25 @@ ai conducenti professionali che circolano in Svizzera con autoveicoli immatricol
 3 Il Consiglio federale può vietare che il salario dei conducenti profes-
 
 sionali di autoveicoli sia calcolato in funzione del tragitto percorso,
-della quantità di merci trasportate o di prestazioni analoghe.61
-
-59
-60
-61
-
-24
-
-Nuovo testo giusta il n. I della LF del 20 mar. 1975, in vigore dal 1° gen. 1980
-(RU 1975 1257, 1979 1583 n. II cpv. 2; FF 1973 II 1053).
-Nuovo testo giusta il n. I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975
-(RU 1975 1257; RS 741.011 art. 1; FF 1973 II 1053).
-Introdotto dal n. I della LF del 6 ott. 1989, in vigore dal 1° feb. 1991 (RU 1991 71 77;
-FF 1986 III 185).
-
-Legge federale
-
-741.01
-
+della quantità di merci trasportate o di prestazioni analoghe.63
+Art. 57
 Norme
 completive della
 circolazione
 
 1 Il Consiglio federale può emanare norme completive della circola-
 
-Art. 57
 zione e, se è richiesto da circostanze speciali, prevedere eccezioni alle
 norme della circolazione, in particolare per i bisogni dell’esercito e
-della protezione civile, nonché per le strade a senso unico.62
+della protezione civile, nonché per le strade a senso unico.64
 2 Consultati i Cantoni, esso designa le strade principali con diritto di
 
 precedenza.
 3 Esso emana disposizioni concernenti:
+
+62
+63
+64
 
 a.
 
@@ -1632,6 +1653,19 @@ d.
 
 il disciplinamento della circolazione da parte dei militari e
 
+Nuovo testo giusta il n. I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975
+(RU 1975 1257; RS 741.011 art. 1; FF 1973 II 1053).
+Introdotto dal n. I della LF del 6 ott. 1989, in vigore dal 1° feb. 1991 (RU 1991 71 77;
+FF 1986 III 185).
+Nuovo testo giusta il n. I della LF del 6 ott. 1989, in vigore dal 1° feb. 1991
+(RU 1991 71 77; FF 1986 III 185).
+
+25
+
+741.01
+
+Circolazione stradale
+
 e.
 
 l’accertamento dei fatti in caso d’infortuni, in cui sono coinvolti veicoli a motore militari.
@@ -1647,10 +1681,11 @@ trattenuta (cinture di sicurezza e simili);
 b.
 
 i conducenti e i passeggeri di veicoli a motore a due ruote
-abbiano a portare il casco di protezione.63
+abbiano a portare il casco di protezione.65
 
-Art. 57a64
-Polizia sulle autostrade
+Art. 57a66
+Polizia sulle
+autostrade
 
 1 Sulle strade riservate alla circolazione dei veicoli a motore (auto-
 
@@ -1663,25 +1698,7 @@ motivi impellenti, permettere eccezioni.
 tener conto dei confini cantonali, al servizio d’ordine e di sicurezza e
 alle investigazioni di polizia, come anche, nel caso di reati d’ogni
 natura, ai provvedimenti urgenti sull’area autostradale. Nei casi penali,
-essa invita senza indugio gli organi del Cantone competente per territorio a prendere gli ulteriori provvedimenti.
-
-62
-63
-64
-
-Nuovo testo giusta il n. I della LF del 6 ott. 1989, in vigore dal 1° feb. 1991
-(RU 1991 71 77; FF 1986 III 185).
-Introdotto dal n. I della LF del 21 mar. 1980, in vigore dal 1° lug. 1981
-(RU 1981 505 506; FF 1979 I 209).
-Originario art. 57bis. Introdotto dal n. I della LF del 16 mar. 1967, in vigore dal
-1° set. 1967 (RU 1967 1147 1148; FF 1966 II 261).
-
-25
-
-741.01
-
-Circolazione stradale
-
+essa invita senza indugio gli organi del Cantone competente pei territorio a prendere gli ulteriori provvedimenti.
 3 La giurisdizione del Cantone competente per territorio e l’applica-
 
 zione del suo diritto sono riservate.
@@ -1690,13 +1707,31 @@ zione del suo diritto sono riservate.
 risultanti dall’attività di polizia di un Cantone sul territorio dell’altro.
 Se, mancando l’accordo, il servizio di polizia non è garantito, il Consiglio federale prende disposizioni provvisionali.
 
-Capo settimo:65
+Capo settimo:67
 Perturbazione dei controlli della circolazione stradale
 Art. 57b
 1 Gli apparecchi e i dispositivi che ostacolano, perturbano o vanificano
 
 i controlli ufficiali della circolazione stradale (ad es. i rivelatori di
 radar) non possono essere messi in commercio o acquistati, né montati
+
+65
+66
+67
+
+26
+
+Introdotto dal n. I della LF del 21 mar. 1980, in vigore dal 1° lug. 1981
+(RU 1981 505 506; FF 1979 I 209).
+Originario art. 57bis. Introdotto dal n. I della LF del 16 mar. 1967, in vigore dal
+1° set. 1967 (RU 1967 1147 1148; FF 1966 II 261).
+Introdotto dal n. I della LF del 6 ott. 1989, in vigore dal 1° feb. 1991 (RU 1991 71 77;
+FF 1986 III 185).
+
+741.01
+
+Legge federale
+
 o trasportati nei veicoli, né fissati su quest’ultimi e neppure usati in
 alcun modo.
 2 Per «mettere in commercio» s’intende la fabbricazione, l’importazione, la pubblicità, la cessione, la vendita nonché la consegna o la
@@ -1705,7 +1740,7 @@ messa a disposizione in qualsiasi altro modo.
 
 giudice ne ordina la confisca e la distruzione.
 
-Capo ottavo:66
+Capo ottavo:68
 Informazioni sul traffico
 Art. 57c
 1 I Cantoni informano gli utenti della strada in merito a situazioni
@@ -1720,20 +1755,6 @@ informare gli utenti della strada.
 
 nica e nel coordinamento dell’informazione sul traffico di interesse
 nazionale e internazionale.
-
-65
-66
-
-26
-
-Introdotto dal n. I della LF del 6 ott. 1989, in vigore dal 1° feb. 1991 (RU 1991 71 77;
-FF 1986 III 185).
-Introdotto dal n. I della LF del 14 dic. 2001, in vigore dal 1° gen. 2003
-(RU 2002 2767 2781; FF 1999 3837).
-
-741.01
-
-Legge federale
 
 Titolo quarto: Responsabilità civile e assicurazione
 Capo primo: Responsabilità civile
@@ -1755,8 +1776,21 @@ commesso una colpa o che un difetto del veicolo ha contribuito a
 cagionare l’infortunio.
 3 Il detentore è civilmente responsabile, secondo l’apprezzamento del
 
-giudice, anche dei danni conseguenti all’assistenza prestata per infortuni in cui il suo veicolo a motore è coinvolto, per quanto egli sia civilmente responsabile dell’infortunio o l’assistenza sia stata prestata a
-lui stesso o ai passeggeri del suo veicolo.
+giudice, anche dei danni conseguenti all’assistenza prestata per infortuni in cui il suo veicolo a motore è coinvolto, per quanto egli sia
+
+68
+
+Introdotto dal n. I della LF del 14 dic. 2001, in vigore dal 1° gen. 2003
+(RU 2002 2767 2781; FF 1999 3837).
+
+27
+
+741.01
+
+Circolazione stradale
+
+civilmente responsabile dell’infortunio o l’assistenza sia stata prestata
+a lui stesso o ai passeggeri del suo veicolo.
 4 Il detentore è civilmente responsabile, come se si trattasse di colpa
 
 propria, per la colpa del conducente e delle persone che coadiuvano
@@ -1775,34 +1809,19 @@ motore abbia contribuito a cagionare l’infortunio.
 2 Se il detentore, che non può liberarsi dalla responsabilità civile in
 
 virtù del capoverso 1, prova che una colpa della parte lesa ha contribuito a cagionare l’infortunio, il giudice determina il risarcimento considerando tutte le circostanze.
-3 ...67
-4 È determinata secondo il Codice delle obbligazioni68:
+3 ...69
+4 È determinata secondo il Codice delle obbligazioni70:
 
 a.
 
 la responsabilità civile nei rapporti fra il detentore e il proprietario di un veicolo a motore per i danni subìti da questo
 veicolo;
 
-b.69 la responsabilità civile del detentore per i danni subiti dalle
+b.71 la responsabilità civile del detentore per i danni subiti dalle
 cose trasportate nel suo veicolo, eccettuate quelle che la parte
-67
-68
-69
-
-Abrogato dal n. I della LF del 20 mar. 1975 (RU 1975 1257 1857 n. III; FF 1973 II 1053).
-RS 220
-Nuovo testo giusta l’art. 54 n. 2 della LF del 4 ott. 1985 sul trasporto pubblico, in vigore
-dal 1° gen. 1987 (RS 742.40).
-
-27
-
-741.01
-
-Circolazione stradale
-
 lesa portava con sé, in particolare bagagli e simili; è fatta salva
-la legge federale del 4 ottobre 198570 sul trasporto pubblico.
-Art. 6071
+la legge federale del 4 ottobre 198572 sul trasporto pubblico.
+Art. 6073
 Concorso nel
 danneggiamento
 
@@ -1816,17 +1835,38 @@ l’apprezzamento, di tutte le circostanze. Trattandosi di più detentori di
 veicoli a motore, il concorso al risarcimento avviene in proporzione
 alla loro colpa, salvo che circostanze speciali, segnatamente il rischio
 d’esercizio dei veicoli, giustifichino un altro modo di ripartizione.
-Art. 61
+
+69
+70
+71
+72
+73
+
+28
+
+Abrogato dal n. I della LF del 20 mar. 1975 (RU 1975 1257 1857 n. III; FF 1973 II 1053).
+RS 220
+Nuovo testo giusta l’art. 54 n. 2 della LF del 4 ott. 1985 sul trasporto pubblico, in vigore
+dal 1° gen. 1987 (RS 742.40).
+RS 742.40
+Nuovo testo giusta il n. I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975
+(RU 1975 1257; RS 741.011 art. 1; FF 1973 II 1053).
+
+Legge federale
+
+741.01
+
 Risarcimento fra
 detentori di
 veicoli a motore
 
 1 Se un detentore è vittima di lesioni corporali in un infortunio, nel
 
+Art. 61
 quale sono coinvolti più veicoli a motore, i detentori di tutti i veicoli a
 motore coinvolti rispondono del danno in proporzione alla loro colpa,
 salvo che circostanze speciali, segnatamente il rischio d’esercizio dei
-veicoli, giustifichino un altro modo di ripartizione.72
+veicoli, giustifichino un altro modo di ripartizione.74
 2 Un detentore risponde verso un altro dei danni materiali, solo se la
 
 parte lesa prova che il danno è stato cagionato dalla colpa o dalla temporanea incapacità di discernimento del detentore convenuto o di una
@@ -1834,38 +1874,16 @@ persona per la quale questi è responsabile o da un difetto del veicolo
 del convenuto.
 3 Più detentori responsabili rispondono in solido del danno subìto da
 
-un altro detentore.73
+un altro detentore.75
 Art. 62
 Risarcimento e
 riparazione
 
-1 Il modo e la misura del risarcimento e l’attribuzione di una riparazione sono determinati secondo i principi del Codice delle obbligazioni74 concernenti gli atti illeciti.
+1 Il modo e la misura del risarcimento e l’attribuzione di una riparazione sono determinati secondo i principi del Codice delle obbligazioni76 concernenti gli atti illeciti.
 2 Se la persona uccisa o ferita aveva un reddito eccezionalmente eleva-
 
 to, il giudice può ridurre adeguatamente il risarcimento considerando
 tutte le circostanze.
-
-70
-71
-72
-73
-74
-
-28
-
-RS 742.40
-Nuovo testo giusta il n. I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975
-(RU 1975 1257; RS 741.011 art. 1; FF 1973 II 1053).
-Nuovo testo giusta il n. I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975
-(RU 1975 1257; RS 741.011 art. 1; FF 1973 II 1053).
-Introdotto dal n. I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975 (RU 1975 1257;
-RS 741.011 art. 1; FF 1973 II 1053).
-RS 220
-
-741.01
-
-Legge federale
-
 3 Le prestazioni effettuate alla parte lesa da un’assicurazione privata, i
 
 cui premi sono stati pagati in tutto o in parte dal detentore, sono
@@ -1883,13 +1901,30 @@ obbligatoria
 de pubbliche, se non è stata stipulata un’assicurazione per la responsabilità civile conforme alle disposizioni che seguono.
 2 L’assicurazione deve sopperire alla responsabilità civile del detentore
 e delle persone per le quali egli è responsabile secondo la presente
+
+74
+75
+76
+
+Nuovo testo giusta il n. I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975
+(RU 1975 1257; RS 741.011 art. 1; FF 1973 II 1053).
+Introdotto dal n. I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975 (RU 1975 1257;
+RS 741.011 art. 1; FF 1973 II 1053).
+RS 220
+
+29
+
+741.01
+
+Circolazione stradale
+
 legge, almeno in tutti gli Stati nei quali la targa svizzera vale come
-attestato di assicurazione.75
+attestato di assicurazione.77
 3 Possono essere escluse dall’assicurazione:
 
-a.76 77 le pretese del detentore per danni materiali causati da persone
+a.78 79 le pretese del detentore per danni materiali causati da persone
 per le quali egli è responsabile secondo la presente legge;
-b.78 le pretese per danni materiali del coniuge e dei parenti in linea
+b.80 le pretese per danni materiali del coniuge e dei parenti in linea
 retta del detentore, come anche dei suoi fratelli e sorelle che
 vivono in comunione domestica con lui;
 c.
@@ -1901,19 +1936,39 @@ d.
 le pretese per infortuni avvenuti durante manifestazioni sportive per le quali è stata stipulata l’assicurazione prescritta
 nell’articolo 72.
 
-Art. 6479
+Art. 6481
 Minimi
 d’assicurazione
-
-75
-76
-77
-78
-79
 
 Il Consiglio federale fissa gli importi fino a concorrenza dei quali
 l’assicurazione sulla responsabilità civile deve soddisfare le pretese
 della parte lesa in caso di lesione corporale e di danni materiali.
+Art. 65
+
+Azione diretta
+contro
+l’assicuratore.
+Eccezioni
+
+1 La parte lesa può agire direttamente contro l’assicuratore nei limiti
+della copertura stipulata nel contratto d’assicurazione.
+2 Le eccezioni derivanti dal contratto d’assicurazione o dalla legge
+
+federale del 2 aprile 190882 sul contratto d’assicurazione non possono
+essere opposte alla parte lesa.
+3 L’assicuratore ha diritto di regresso contro lo stipulante o contro
+l’assicurato, nella misura in cui avrebbe avuto diritto di negare o ridurre le sue prestazioni secondo il contratto di assicurazione la legge
+federale del 2 aprile 190883 sul contratto d’assicurazione.
+
+77
+78
+79
+80
+81
+82
+83
+
+30
 
 Nuovo testo giusta il n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996
 (RU 1995 5462 5464; FF 1995 I 29).
@@ -1924,28 +1979,12 @@ Nuovo testo giusta il n. I della LF del 20 mar. 1975, in vigore dal 1° gen. 197
 (RU 1975 1257 1857 n. III; FF 1973 II 1053).
 Nuovo testo giusta il n. I della LF del 20 mar. 1975, in vigore dal 1° gen. 1976
 (RU 1975 1257 1857 n. III; FF 1973 II 1053).
-
-29
+RS 221.229.1
+RS 221.229.1
 
 741.01
 
-Circolazione stradale
-
-Art. 65
-Azione diretta
-contro
-l’assicuratore.
-Eccezioni
-
-1 La parte lesa può agire direttamente contro l’assicuratore nei limiti
-
-della copertura stipulata nel contratto d’assicurazione.
-2 Le eccezioni derivanti dal contratto d’assicurazione o dalla legge
-
-federale del 2 aprile 190880 sul contratto d’assicurazione non possono
-essere opposte alla parte lesa.
-3 L’assicuratore ha diritto di regresso contro lo stipulante o contro
-l’assicurato, nella misura in cui avrebbe avuto diritto di negare o ridurre le sue prestazioni secondo il contratto di assicurazione la legge federale del 2 aprile 190881 sul contratto d’assicurazione.
+Legge federale
 
 Art. 66
 Pluralità di parti
@@ -1989,19 +2028,6 @@ cambiato.
 3 Se il detentore, servendosi delle targhe di controllo del veicolo a
 
 motore assicurato, adopera, invece di questo, un veicolo di riserva
-
-80
-81
-
-30
-
-RS 221.229.1
-RS 221.229.1
-
-741.01
-
-Legge federale
-
 della stessa categoria, l’assicurazione vale esclusivamente per questo
 ultimo.
 4 Un veicolo di riserva può essere adoperato soltanto con il permesso
@@ -2023,15 +2049,21 @@ l’autorità che rilascia la licenza di circolazione.
 zione dell’assicurazione, le quali diventano efficaci verso le parti lese
 solo con la restituzione della licenza di circolazione e delle targhe di
 controllo, ma in ogni caso sessanta giorni dopo il ricevimento della
-notificazione dell’assicuratore, salvo che l’assicurazione sia stata precedentemente sostituita con un’altra. Non appena ricevuta la notificazione, l’autorità revoca la licenza di circolazione e ritira le targhe di
+notificazione dell’assicuratore, salvo che l’assicurazione sia stata pre31
+
+741.01
+
+Circolazione stradale
+
+cedentemente sostituita con un’altra. Non appena ricevuta la notificazione, l’autorità revoca la licenza di circolazione e ritira le targhe di
 controllo.
 3 Quando le targhe di controllo sono depositate presso l’autorità com-
 
 petente, gli effetti dell’assicurazione sono sospesi. L’autorità ne
-avverte l’assicuratore.82
+avverte l’assicuratore.84
 
 Capo terzo: Casi speciali
-Art. 6983
+Art. 6985
 Rimorchi di
 veicoli a motore;
 veicoli
@@ -2044,9 +2076,6 @@ veicoli a motore si applicano per analogia. Se il veicolo rimorchiato è
 guidato da un conducente, il suo detentore e quello del veicolo trainante sono solidalmente responsabili.
 2 L’assicurazione del veicolo a motore trainante sopperisce anche alla
 responsabilità civile per i danni cagionati:
-
-82
-83
 
 a.
 
@@ -2061,17 +2090,6 @@ c.
 dal veicolo a motore rimorchiato guidato da un conducente, se
 detto veicolo non è assicurato.
 
-Nuovo testo giusta il n. I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975
-(RU 1975 1257; RS 741.011 art. 1; FF 1973 II 1053).
-Nuovo testo giusta il n. I della LF del 6 ott. 1989, in vigore dal 1° feb. 1991
-(RU 1991 71 77; FF 1986 III 185).
-
-31
-
-741.01
-
-Circolazione stradale
-
 3 I rimorchi destinati al trasporto di persone possono essere messi in
 
 circolazione solo se è stata stipulata un’assicurazione completiva per il
@@ -2080,13 +2098,30 @@ rimorchio che garantisca i minimi d’assicurazione per tutto il convoglio fissa
 
 lesioni personali subìte dai passeggeri di rimorchi, nonché la responsabilità civile per i danni cagionati tra il veicolo trainante e il veicolo a
 motore rimorchiato sono disciplinate dalla presente legge. Per i danni
-materiali al rimorchio è civilmente responsabile il detentore del veicolo trainante giusta il Codice delle obbligazioni84.
+materiali al rimorchio è civilmente responsabile il detentore del veicolo trainante giusta il Codice delle obbligazioni86.
+
+84
+85
+86
+
+32
+
+Nuovo testo giusta il n. I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975
+(RU 1975 1257; RS 741.011 art. 1; FF 1973 II 1053).
+Nuovo testo giusta il n. I della LF del 6 ott. 1989, in vigore dal 1° feb. 1991
+(RU 1991 71 77; FF 1986 III 185).
+RS 220
+
+741.01
+
+Legge federale
+
 Art. 70
 Velocipedi
 
 1 La responsabilità civile dei ciclisti è disciplinata dal Codice delle
 
-obbligazioni85.
+obbligazioni87.
 2 Il contrassegno per i velocipedi può essere rilasciato solo se è stata
 
 stipulata un’assicurazione per la responsabilità civile della persona che
@@ -2096,10 +2131,10 @@ famiglia.
 3 Il Consiglio federale fissa gli importi fino a concorrenza dei quali
 
 l’assicurazione sulla responsabilità civile deve soddisfare le pretese
-della parte lesa in caso di lesione corporale e di danni materiali.86
+della parte lesa in caso di lesione corporale e di danni materiali.88
 4 Possono essere escluse dall’assicurazione:
 
-a.87 le pretese per danni materiali del coniuge e dei parenti in linea
+a.89 le pretese per danni materiali del coniuge e dei parenti in linea
 retta del ciclista, come anche dei suoi fratelli e sorelle che
 vivono in comunione domestica con lui;
 b.
@@ -2117,37 +2152,41 @@ le pretese derivanti da infortuni avvenuti durante manifestazioni sportive per l
 5 L’assicurazione non può essere sospesa ne cessare fintanto che il
 
 contrassegno è valido.
-
-84
-85
-86
-87
-
-32
-
-RS 220
-RS 220
-Nuovo testo giusta il n. I della LF del 20 mar. 1975, in vigore dal 1° gen. 1976
-(RU 1975 1257 1857 n. III; FF 1973 II 1053).
-Nuovo testo giusta il n. I della LF del 20 mar. 1975, in vigore dal 1° gen. 1976
-(RU 1975 1257 1857 n. III; FF 1973 II 1053).
-
-741.01
-
-Legge federale
-
 6 L’assicuratore ha diritto di regresso verso la persona che ha usato
+
 illecitamente il velocipede o il contrassegno.
 7 Gli articoli 65 e 66 sono applicabili per analogia.
 
-Art. 7188
+Art. 7190
 Aziende
 dell’industria dei
 veicoli a motore
 
-1 Il gerente di un’azienda dell’industria dei veicoli a motore è civilmente responsabile, come un detentore, dei danni cagionati da un veicolo a motore consegnatogli per custodia, riparazione, manutenzione,
+87
+88
+89
+90
+
+1 Il gerente di un’azienda dell’industria dei veicoli a motore è civil-
+
+mente responsabile, come un detentore, dei danni cagionati da un veicolo a motore consegnatogli per custodia, riparazione, manutenzione,
 trasformazione o per altri scopi simili. Il detentore e il suo assicuratore
 non sono civilmente responsabili.
+
+RS 220
+Nuovo testo giusta il n. I della LF del 20 mar. 1975, in vigore dal 1° gen. 1976
+(RU 1975 1257 1857 n. III; FF 1973 II 1053).
+Nuovo testo giusta il n. I della LF del 20 mar. 1975, in vigore dal 1° gen. 1976
+(RU 1975 1257 1857 n. III; FF 1973 II 1053).
+Nuovo testo giusta il n. I della LF del 20 mar. 1975, in vigore dal 1° gen. 1976
+(RU 1975 1257 1857 n. III; FF 1973 II 1053).
+
+33
+
+741.01
+
+Circolazione stradale
+
 2 Il
 
 gerente designato nel capoverso 1 e il gerente di aziende che
@@ -2184,18 +2223,6 @@ applicabili per analogia.
 
 durante una manifestazione organizzata
 senza permesso deve essere sopperito dall’assicurazione ordinaria del
-
-88
-
-Nuovo testo giusta il n. I della LF del 20 mar. 1975, in vigore dal 1° gen. 1976
-(RU 1975 1257 1857 n. III; FF 1973 II 1053).
-
-33
-
-741.01
-
-Circolazione stradale
-
 veicolo a motore o del velocipede che l’ha cagionato, l’assicuratore ha
 diritto di regresso verso le persone civilmente responsabili che sapevano o avrebbero dovuto sapere, prestando tutta la dovuta attenzione,
 che un’assicurazione speciale non era stata stipulata per la manifestazione.
@@ -2206,6 +2233,8 @@ della
 Confederazione
 e dei Cantoni
 
+34
+
 1 La Confederazione e i Cantoni, quali detentori di veicoli a motore,
 
 sono assoggettati alle disposizioni della presente legge concernenti la
@@ -2213,6 +2242,11 @@ responsabilità civile, ma non a quelle sull’obbligo dell’assicurazione.
 Non sono inoltre assoggettati all’obbligo dell’assicurazione i veicoli a
 motore per i quali la Confederazione garantisce come un assicuratore il
 risarcimento dei danni da essi cagionati.
+
+741.01
+
+Legge federale
+
 2 I velocipedi della Confederazione e dei Cantoni non sono assogget-
 
 tati all’obbligo dell’assicurazione. La Confederazione e i Cantoni, in
@@ -2221,9 +2255,10 @@ altre leggi, garantiscono però come un assicuratore il risarcimento dei
 danni cagionati da detti velocipedi.
 3 La Confederazione e i Cantoni liquidano conformemente alle dispo-
 
-sizioni valide per le assicurazioni di responsabilità civile i sinistri causati dai veicoli a motore, dai rimorchi e dai velocipedi di cui sono civilmente responsabili. Comunicano al centro d’informazione (art. 79a)
-i servizi competenti per la liquidazione.89
-Art. 7490
+sizioni valide per le assicurazioni di responsabilità civile i sinistri causati dai veicoli a motore, dai rimorchi e dai velocipedi di cui sono
+civilmente responsabili. Comunicano al centro d’informazione
+(art. 79a) i servizi competenti per la liquidazione.91
+Art. 7492
 Ufficio nazionale 1 Gli istituti d’assicurazione ammessi in Svizzera a esercitare un’assidi assicurazione
 
 curazione di responsabilità civile per i veicoli a motore costituiscono e
@@ -2231,11 +2266,6 @@ gestiscono in comune l’Ufficio nazionale di assicurazione che è dotato
 di personalità giuridica propria.
 
 2 L’Ufficio nazionale di assicurazione ha i seguenti compiti:
-
-89
-90
-
-34
 
 a.
 
@@ -2252,15 +2282,6 @@ c.
 coordina la conclusione di assicurazioni di confine per i veicoli a motore che entrano in Svizzera e non dispongono della
 dovuta copertura assicurativa.
 
-Introdotto dal n.I della LF del 4 ott. 2002, in vigore dal 1°feb. 2003 (RU 2003 222 228;
-FF 2002 4093).
-Nuovo testo giusta il n. I della LF del 4 ott. 2002, in vigore dal 1° feb. 2003
-(RU 2003 222 228, FF 2002 4093).
-
-741.01
-
-Legge federale
-
 3 Il Consiglio federale disciplina:
 
 a.
@@ -2276,14 +2297,32 @@ con quelle dell’Ufficio nazionale di assicurazione.
 
 pretese di risarcimento di danni causati da veicoli a motore o rimorchi
 esteri.
-Art. 7591
+Art. 7593
 Veicoli a motore
 usati
 illecitamente
 
+91
+92
+93
+
 1 Chi sottrae un veicolo a motore per farne uso è civilmente responsa-
 
 bile come un detentore. Il conducente risponde in solido con lui se
+
+Introdotto dal n.I della LF del 4 ott. 2002, in vigore dal 1 feb. 2003 (RU 2003 222 228;
+FF 2002 4093).
+Nuovo testo giusta il n. I della LF del 4 ott. 2002, in vigore dal 1 feb. 2003
+(RU 2003 222 228; FF 2002 4093).
+Nuovo testo giusta il n. I della LF del 20 mar. 1975, in vigore dal 1° gen. 1976
+(RU 1975 1257 1857 n. III; FF 1973 II 1053).
+
+35
+
+741.01
+
+Circolazione stradale
+
 all’inizio del viaggio sapeva o poteva sapere, prestando l’attenzione
 dovuta, che il veicolo era stato sottratto. Il detentore è civilmente corresponsabile, eccetto nei confronti degli utenti del veicolo, i quali
 dall’inizio del viaggio sapevano o potevano sapere, prestando l’attenzione dovuta, che il veicolo era stato sottratto.
@@ -2294,7 +2333,7 @@ verso il conducente che dall’inizio del viaggio sapeva o poteva sapere,
 prestando l’attenzione dovuta, che il veicolo era stato sottratto.
 3 L’assicuratore non può addossare nessun onere finanziario al detentore cui non è imputabile colpa alcuna per la sottrazione del veicolo.
 
-Art. 7692
+Art. 7694
 Fondo nazionale
 di garanzia
 
@@ -2305,9 +2344,6 @@ gestiscono in comune il Fondo nazionale di garanzia che è dotato di
 personalità giuridica propria.
 2 Il Fondo nazionale di garanzia ha i seguenti compiti:
 
-91
-92
-
 a.
 
 copre la responsabilità per i danni causati in Svizzera da veicoli a motore, rimorchi e velocipedi non identificati o non
@@ -2317,18 +2353,9 @@ di concludere un’assicurazione in base alla presente legge;
 b.
 
 copre la responsabilità per i danni causati da veicoli a motore e
-rimorchi immatricolati in Svizzera nel caso in cui sia stato dichiarato il fallimento dell’assicuratore della responsabilità civile tenuto a versare prestazioni;
-
-Nuovo testo giusta il n. I della LF del 20 mar. 1975, in vigore dal 1° gen. 1976
-(RU 1975 1257 1857 n. III; FF 1973 II 1053).
-Nuovo testo giusta il n. I della LF del 4 ott. 2002, in vigore dal 1 feb. 2003
-(RU 2003 222 228; FF 2002 4093).
-
-35
-
-741.01
-
-Circolazione stradale
+rimorchi immatricolati in Svizzera nel caso in cui sia stato
+dichiarato il fallimento dell’assicuratore della responsabilità
+civile tenuto a versare prestazioni;
 
 c.
 
@@ -2355,6 +2382,18 @@ con quelle del Fondo nazionale di garanzia
 Fondo nazionale di garanzia si riducono in proporzione equivalente
 alle prestazioni che la parte lesa può pretendere da un’assicurazione
 contro i danni o un’assicurazione sociale.
+
+94
+
+36
+
+Nuovo testo giusta il n. I della LF del 4 ott. 2002, in vigore dal 1 feb. 2003
+(RU 2003 222 228; FF 2002 4093).
+
+741.01
+
+Legge federale
+
 5 Il Consiglio federale può, nei casi previsti dal capoverso 2 lettera a:
 
 a.
@@ -2372,48 +2411,28 @@ applicano la reciprocità.
 
 nale di garanzia subentra a quest’ultima nei diritti relativi ai danni di
 natura analoga a quelli per i quali esso risponde.
-Art. 76a93
+Art. 76a95
 Finanziamento
 ed esecuzione
 
 1 Il detentore di un veicolo a motore paga annualmente un contributo
 
-secondo il tipo di rischio assicurato per la copertura dell’esborso giusta gli articoli 74, 76, 79a e 79d.94
+secondo il tipo di rischio assicurato per la copertura dell’esborso giusta gli articoli 74, 76, 79a e 79d.96
 2 L’Ufficio nazionale di assicurazione e il Fondo nazionale di garanzia
 stabiliscono questi contributi, che devono essere approvati dall’Ufficio
-federale delle assicurazioni private.95
+federale delle assicurazioni private.97
 3 Gli assicuratori di responsabilità civile degli autoveicoli riscuotono i
 
-contributi con i premi.96
+contributi con i premi.98
 4 La Confederazione, le sue aziende e i suoi istituti sono esonerati
 
 dall’obbligo di contribuire. I Cantoni detentori di veicoli a motore, che
-non soggiacciono all’obbligo d’assicurazione sulla responsabilità civi93
-94
-95
-96
-
-36
-
-Introdotto dal n. I della LF del 20 giu. 1980, in vigore dal 1° gen. 1981 (RU 1980 1509;
-FF 1980 I 469). Vedi anche l’art. 108, qui di seguito.
-Nuovo testo giusta il n. I della LF del 4 ott. 2002, in vigore dal 1 feb. 2003
-(RU 2003 222 228).
-Nuovo testo giusta il n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996
-(RU 1995 5462 5464; FF 1995 I 29).
-Nuovo testo giusta il n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996
-(RU 1995 5462 5464; FF 1995 I 29).
-
-741.01
-
-Legge federale
-
-le (art. 73 cpv. 1), sono tenuti a pagare il contributo nella misura in cui
+non soggiacciono all’obbligo d’assicurazione sulla responsabilità civile (art. 73 cpv. 1), sono tenuti a pagare il contributo nella misura in cui
 i loro veicoli sono assicurati.
 5 Il Consiglio federale disciplina i particolari; stabilisce segnatamente
 
 le basi di calcolo del contributo e la procedura d’approvazione.
-Art. 76b97
+Art. 76b99
 1 La parte lesa ha un diritto di azione diretta nei confronti dell’Ufficio
 Disposizioni
 comuni per
@@ -2423,9 +2442,31 @@ nazionale di
 assicurazione e il 2 L’Ufficio nazionale di assicurazione e il Fondo nazionale di garanzia
 Fondo nazionale sono sottoposti alla sorveglianza dell’Ufficio federale delle strade.
 di garanzia
-3 Le persone che assumono mansioni dell’Ufficio nazionale di assicu-
 
-razione e del Fondo nazionale di garanzia o che ne sorvegliano l’esecuzione sono tenute al segreto nei confronti di terzi. Nell’adempimento dei compiti loro affidati sono autorizzate a trattare o a fare trattare i dati personali necessari, compresi i dati degni di particolare protezione e i profili della personalità.
+95
+96
+97
+98
+99
+
+Introdotto dal n. I della LF del 20 giu. 1980, in vigore dal 1° gen. 1981 (RU 1980 1509;
+FF 1980 I 469). Vedi anche l’art. 108, qui di seguito.
+Nuovo testo giusta il n. I della LF del 4 ott. 2002, in vigore dal 1 feb. 2003
+(RU 2003 222 228).
+Nuovo testo giusta il n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996
+(RU 1995 5462 5464; FF 1995 I 29).
+Nuovo testo giusta il n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996
+(RU 1995 5462 5464; FF 1995 I 29).
+Introdotto dal n.I della LF del 4 ott. 2002, in vigore dal 1 feb. 2003 (RU 2003 222 228;
+FF 2002 4093).
+
+37
+
+741.01
+
+Circolazione stradale
+
+3 Le persone che assumono mansioni dell’Ufficio nazionale di assicurazione e del Fondo nazionale di garanzia o che ne sorvegliano l’esecuzione sono tenute al segreto nei confronti di terzi. Nell’adempimento dei compiti loro affidati sono autorizzate a trattare o a fare trattare i dati personali necessari, compresi i dati degni di particolare protezione e i profili della personalità.
 4 L’Ufficio nazionale di assicurazione e il Fondo nazionale di garanzia
 possono:
 
@@ -2450,13 +2491,14 @@ a.
 la copertura dei danni in Svizzera e all’estero;
 
 b.
+
 la promozione e lo sviluppo della protezione assicurativa e
-della protezione delle vittime della circolazione nel traffico transfrontaliero.
+della protezione delle vittime della circolazione nel traffico
+transfrontaliero.
+
 Art. 77
 Veicoli non
 assicurati
-
-97
 
 1 Se i Cantoni rilasciano licenze di circolazione e targhe di controllo
 
@@ -2464,75 +2506,57 @@ per veicoli a motore o contrassegni per velocipedi senza che sia stata
 stipulata l’assicurazione prescritta, essi sono civilmente responsabili,
 nei limiti dei minimi d’assicurazione previsti nella presente legge, dei
 danni per i quali sono tenuti i detentori di veicoli a motore o i ciclisti. I
-
-Introdotto dal n.I della LF del 4 ott. 2002, in vigore dal 1 feb. 2003 (RU 2003 222 228; FF
-2002 4097).
-
-37
-
-741.01
-
-Circolazione stradale
-
 Cantoni sono civilmente responsabili, nella stessa misura, se omettono
 di revocare la licenza di circolazione e di ritirare le targhe di controllo
 entro sessanta giorni dalla notificazione fatta dall’assicuratore conformemente all’articolo 68 oppure dopo che il detentore abbia informato
-di aver ritirato definitivamente il veicolo dalla circolazione.98
+di aver ritirato definitivamente il veicolo dalla circolazione.100
 2 Il Cantone o il suo assicuratore ha diritto di regresso verso il detentore che non poteva, in buona fede, ritenere di essere coperto
 dall’assicurazione prescritta.
 3 Le presenti disposizioni sono applicabili per analogia al rilascio di
 
 licenze di circolazione e di targhe di controllo o di contrassegni per
 velocipedi da parte della Confederazione.
-Art. 7899
-Art. 79100
-Art. 79a101
+
+100
+
+38
+
+Nuovo testo del per. 2 giusta il n. I della LF del 6 ott. 1989, in vigore dal 1° feb. 1991
+(RU 1991 71 77; FF 1986 III 185).
+
+741.01
+
+Legge federale
+
+Art. 78101
+Art. 79102
+Art. 79a103
 Centro
 d’informazione
 
 1 Il centro d’informazione fornisce alle parti lese e alle assicurazioni
-
-sociali le informazioni necessarie per far valere le loro pretese
-d’indennizzo.
+sociali le informazioni necessarie per far valere le loro pretese d’indennizzo.
 2 Il Consiglio federale stabilisce quali informazioni vanno fornite.
 3 Esso può obbligare le autorità e i privati a fornire al centro d’informazione i dati necessari.
 
-Art. 79b102
+Art. 79b104
 Mandatari per la
 liquidazione dei
 sinistri
 
 1 Gli istituti d’assicurazione ammessi in Svizzera ad esercitare un’assi-
 
-curazione di responsabilità civile per i veicoli a motore devono designare un mandatario per la liquidazione dei sinistri in ogni Paese appartenente allo Spazio economico europeo. Ne comunicano il nome e
-l’indirizzo ai centri d’informazione di questi Paesi e al centro d’informazione di cui all’articolo 79a.
+curazione di responsabilità civile per i veicoli a motore devono designare un mandatario per la liquidazione dei sinistri in ogni Paese
+appartenente allo Spazio economico europeo. Ne comunicano il nome
+e l’indirizzo ai centri d’informazione di questi Paesi e al centro
+d’informazione di cui all’articolo 79a.
 2 Il Consiglio federale può obbligare gli istituti d’assicurazione di cui
 
 al capoverso 1 a designare mandatari per la liquidazione dei sinistri in
 altri Paesi.
+3 I mandatari per la liquidazione dei sinistri sono persone fisiche o giu-
 
-98
-
-Nuovo testo del per. 2 giusta il n. I della LF del 6 ott. 1989, in vigore dal 1° feb. 1991
-(RU 1991 71 77; FF 1986 III 185).
-99
-Abrogato dal n. 7 dell’all. alla LF del 20 mar. 1981 sull’assicurazione contro gli infortuni
-(RS 832.20).
-100 Abrogato n.I della LF del 4 ott. 2002 (RU 2003 222 228; FF 2002 4093).
-101 Introdotto dal n.I della LF del 4 ott. 2002, in vigore dal 1 feb. 2003 (RU 2003 222 228; FF
-2002 4093).
-102 Introdotto dal n.I della LF del 4 ott. 2002, in vigore dal 1 feb. 2003 (RU 2003 222 228; FF
-2002 4093).
-
-38
-
-741.01
-
-Legge federale
-
-3 I mandatari per la liquidazione dei sinistri sono persone fisiche o
-
-giuridiche che rappresentano, nel proprio Paese d’attività, gli istituti
+ridiche che rappresentano, nel proprio Paese d’attività, gli istituti
 d’assicurazione con sede in altri Paesi. Essi provvedono conformemente all’articolo 79c al trattamento e alla liquidazione delle richieste
 d’indennizzo presentate dalle parti lese residenti nel loro Paese d’attività nei confronti degli istituti d’assicurazione da loro rappresentati.
 4 Essi devono:
@@ -2549,10 +2573,26 @@ c.
 
 essere in grado di trattare i casi nella lingua ufficiale rispettivamente nelle lingue ufficiali del loro Paese d’attività.
 
+101
+
+Abrogato dal n. 7 dell’all. alla LF del 20 mar. 1981 sull’assicurazione contro gli infortuni
+(RS 832.20).
+102 Abrogato n.I della LF del 4 ott. 2002 (RU 2003 222 228; FF 2002 4093).).
+103 Introdotto dal n.I della LF del 4 ott. 2002, in vigore dal 1 feb. 2003 (RU 2003 222 228;
+FF 2002 4093).
+104 Introdotto dal n.I della LF del 4 ott. 2002, in vigore dal 1 feb. 2003 (RU 2003 222 228;
+FF 2002 4093).
+
+39
+
+741.01
+
+Circolazione stradale
+
 5 Essi possono esercitare la loro attività per conto di uno o più istituti
 d’assicurazione.
 
-Art. 79c103
+Art. 79c105
 Liquidazione
 dei sinistri
 
@@ -2561,7 +2601,8 @@ dei sinistri
 curazione di responsabilità civile per i veicoli a motore, i mandatari
 incaricati in Svizzera della liquidazione dei sinistri, la Confederazione
 e i Cantoni, nella misura in cui i loro veicoli non sono assicurati, come
-pure l’Ufficio nazionale di assicurazione e il Fondo nazionale di garanzia devono rispondere entro tre mesi alle richieste d’indennizzo
+pure l’Ufficio nazionale di assicurazione e il Fondo nazionale di
+garanzia devono rispondere entro tre mesi alle richieste d’indennizzo
 avanzate dalle parti lese:
 a.
 
@@ -2579,19 +2620,7 @@ parte lesa.
 3 Dopo la scadenza del termine di tre mesi vanno corrisposti gli inte-
 
 ressi di mora. Sono fatte salve ulteriori pretese della parte lesa.
-
-103
-
-Introdotto dal n.I della LF del 4 ott. 2002, in vigore dal 1 feb. 2003 (RU 2003 222 228; FF
-2002 4093).
-
-39
-
-741.01
-
-Circolazione stradale
-
-Art. 79d104
+Art. 79d106
 Organismo
 d’indennizzo
 
@@ -2615,8 +2644,20 @@ il danno, verificatosi in un Paese il cui ufficio nazionale di
 assicurazione ha aderito al sistema della carta verde, è stato
 provocato da un veicolo a motore non identificabile o il cui assicuratore non possa essere identificato entro due mesi.
 
-2
-Non sussiste nessuna pretesa nei confronti dell’organismo d’indennizzo se la parte lesa:
+2 Non sussiste nessuna pretesa nei confronti dell’organismo d’indennizzo se la parte lesa:
+
+105
+
+Introdotto dal n.I della LF del 4 ott. 2002, in vigore dal 1 feb. 2003 (RU 2003 222 228;
+FF 2002 4093).
+106 Introdotto dal n.I della LF del 4 ott. 2002, in vigore dal 1 feb. 2003 (RU 2003 222 228;
+FF 2002 4093).
+
+40
+
+741.01
+
+Legge federale
 
 a.
 
@@ -2628,7 +2669,7 @@ b.
 ha inoltrato una richiesta d’indennizzo direttamente all’assicuratore estero ed esso ha fornito entro tre mesi una risposta
 motivata.
 
-Art. 79e105
+Art. 79e107
 Reciprocità
 
 1 Gli articoli 79a–79d sono applicabili a un altro Paese soltanto se esso
@@ -2639,83 +2680,47 @@ accorda alla Svizzera la reciprocità.
 Paesi che accordano la reciprocità.
 
 Capo quarto: Rapporti con altre assicurazioni
-Art. 80106
+Art. 80108
 Assicurazione
 obbligatoria
 contro gli
 infortuni
 
-104
+La parte lesa, assicurata conformemente alla legge federale del
+20 marzo 1981109 sull’assicurazione contro gli infortuni, conserva i
+diritti che le spettano in virtù della presente legge, con riserva dell’articolo 44 della legge sull’assicurazione contro gli infortuni.
+Art. 81110
 
-La parte lesa, assicurata conformemente alle legge del 20 marzo
-1981107 sull’assicurazione contro gli infortuni, conserva i diritti che le
-spettano in virtù della presente legge.
-
-Introdotto dal n.I della LF del 4 ott. 2002, in vigore dal 1 feb. 2003 (RU 2003 222 228; FF
-2002 4093).
-105 Introdotto dal n.I della LF del 4 ott. 2002, in vigore dal 1 feb. 2003 (RU 2003 222 228; FF
-2002 4093).
-106 Nuovo testo giusta il n. 4 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
-delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
-107 RS 832.20
-
-40
-
-741.01
-
-Legge federale
-
-Art. 81108
 Assicurazione
 militare
 
 Se una persona assoggettata all’assicurazione militare è uccisa o ferita
-da un veicolo militare, la Confederazione risarcisce i danni esclusivamente secondo la legge federale del 19 giugno 1992109 su l’assicurazione militare.
+da un veicolo militare, la Confederazione risarcisce i danni esclusivamente secondo la legge federale del 19 giugno 1992111 su l’assicurazione militare.
 
 Capo quinto: Disposizioni comuni
-Art. 82110
+Art. 82112
 Assicuratore
 
-Le assicurazioni prescritte nella presente legge devono essere stipulate
-con un istituto d’assicurazione ammesso a esercitare in Svizzera. È
-fatto salvo il riconoscimento di assicurazioni stipulate all’estero per
-veicoli esteri.
-Art. 83
-
-Prescrizione
-
-1 L’azione di risarcimento o di riparazione derivante da infortuni
-cagionati da veicoli a motore o da velocipedi si prescrive in due anni
-dal giorno in cui la parte lesa conobbe il danno e la persona responsabile, ma in ogni caso nel termine di dieci anni dal giorno dell’infortunio. Se l’azione deriva da un reato per il quale la legislazione
-penale stabilisce una prescrizione più lunga, questa è applicabile anche
-all’azione civile.
-2 L’interruzione della prescrizione verso la persona civilmente responsabile vale anche verso l’assicuratore, e viceversa.
-3 Il diritto di regresso fra le persone civilmente responsabili di un
-
-infortunio cagionato da veicoli a motore o da velocipedi, come anche
-gli altri diritti di regresso previsti nella presente legge si prescrivono in
-due anni dal giorno in cui la prestazione fu effettuata integralmente e il
-responsabile fu noto.
-4 Per il rimanente, è applicabile il Codice delle obbligazioni111.
-
-Art. 84112
-Art. 85113
+107
 108
 109
 110
 111
 112
-113
 
-Nuovo testo giusta il n. 4 dell’all. alla LF del 19 giu. 1992 sull’assicurazione militare,
-in vigore dal 1° gen. 1994 (RS 833.1).
+Le assicurazioni prescritte nella presente legge devono essere stipulate
+con un istituto d’assicurazione ammesso a esercitare in Svizzera. È
+
+Introdotto dal n.I della LF del 4 ott. 2002, in vigore dal 1 feb. 2003 (RU 2003 222 228;
+FF 2002 4093).
+Nuovo testo giusta il n. 7 dell’all. alla LF del 20 mar. 1981 sull’assicurazione contro gli
+infortuni, in vigore dal 1° gen. 1984 (RS 832.20, 832.201 art. 1 cpv. 1).
+RS 832.20
+Nuovo testo giusta il n. 4 dell’all. alla LF del 19 giu. 1992 sull’assicurazione militare, in
+vigore dal 1° gen. 1994 (RS 833.1).
 RS 833.1
 Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° apr. 1994
 (RU 1993 3330, 1994 815; FF 1993 I 609).
-RS 220
-Abrogato dal n. 17 dell’all. alla L del 24 mar. 2000 sul foro (RS 272).
-Abrogato dal n. I lett. d dell’all. alla LF del 18 dic. 1987 sul diritto privato internazionale
-(RS 291).
 
 41
 
@@ -2723,6 +2728,29 @@ Abrogato dal n. I lett. d dell’all. alla LF del 18 dic. 1987 sul diritto priva
 
 Circolazione stradale
 
+fatto salvo il riconoscimento di assicurazioni stipulate all’estero per
+veicoli esteri.
+Art. 83
+Prescrizione
+
+1 L’azione di risarcimento o di riparazione derivante da infortuni ca-
+
+gionati da veicoli a motore o da velocipedi si prescrive in due anni dal
+giorno in cui la parte lesa conobbe il danno e la persona responsabile,
+ma in ogni caso nel termine di dieci anni dal giorno dell’infortunio. Se
+l’azione deriva da un reato per il quale la legislazione penale stabilisce
+una prescrizione più lunga, questa è applicabile anche all’azione civile.
+2 L’interruzione della prescrizione verso la persona civilmente responsabile vale anche verso l’assicuratore, e viceversa.
+3 Il diritto di regresso fra le persone civilmente responsabili di un
+
+infortunio cagionato da veicoli a motore o da velocipedi, come anche
+gli altri diritti di regresso previsti nella presente legge si prescrivono in
+due anni dal giorno in cui la prestazione fu effettuata integralmente e il
+responsabile fu noto.
+4 Per il rimanente, è applicabile il Codice delle obbligazioni113.
+
+Art. 84114
+Art. 85115
 Art. 86
 Apprezzamento
 delle prove
@@ -2731,19 +2759,34 @@ Nelle vertenze relative alle pretese derivanti da infortuni cagionati da
 veicoli a motore o da velocipedi, il giudice apprezza i fatti senza essere
 vincolato dalle disposizioni della procedura cantonale concernenti le
 prove.
+Art. 87
 
 Convenzione
 
 1 Ogni convenzione, che esclude o limita la responsabilità civile sta-
 
-Art. 87
 bilita nella presente legge, è nulla.
 2 Ogni
 
 convenzione che stabilisce un risarcimento manifestamente
 insufficiente è impugnabile entro un anno dalla sua conclusione.
-Art. 88
 
+113
+114
+115
+
+42
+
+RS 220
+Abrogato dal n. 17 dell’all. alla L del 24 mar. 2000 sul foro (RS 272).
+Abrogato dal n. I lett. d dell’all. alla LF del 18 dic. 1987 sul diritto privato internazionale
+(RS 291).
+
+741.01
+
+Legge federale
+
+Art. 88
 Condizioni per il
 regresso
 
@@ -2770,20 +2813,7 @@ i veicoli provvisti di targhe professionali o trasferibili e in casi simili.
 
 un veicolo, di un’azienda dell’industria dei veicoli a motore o di una
 manifestazione sportiva alle disposizioni della presente legge concernenti la responsabilità civile e l’obbligo d’assicurazione è dato ricorso,
-entro trenta giorni, al Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni, che decide definitivamente114.
-
-114
-
-42
-
-Ora, contro la decisione del DATEC è ammissibile il ricorso di diritto amministrativo al
-TF (art. 97 e segg. OG, nel testo del 20 dic. 1968 - RS 173.110). Attualmente:
-Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni
-(RU 1998 1794 art. 1 cpv. 2).
-
-741.01
-
-Legge federale
+entro trenta giorni, al Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni, che decide definitivamente116.
 
 Titolo quinto: Disposizioni penali
 Art. 90
@@ -2794,55 +2824,23 @@ circolazione
 1. Chiunque contravviene alle norme della circolazione contenute
 nella presente legge o nelle prescrizioni di esecuzione del Consiglio
 federale, è punito con l’arresto o con la multa.
-2.115 Chiunque, violando gravemente le norme della circolazione,
+2.117 Chiunque, violando gravemente le norme della circolazione,
 cagiona un serio pericolo per la sicurezza altrui o assume il rischio di
 detto pericolo, è punito con la detenzione o con la multa.
-3.116 L’articolo 237 numero 2 del Codice penale svizzero117 non è
+3.118 L’articolo 237 numero 2 del Codice penale svizzero119 non è
 applicabile in questi casi.
-Art. 91
 
-Conducenti ebbri
-
-1. Chiunque, in stato di ebrietà, conduce un veicolo a motore, è punito
-con la detenzione o con la multa.118
-2. Chiunque, in stato di ebrietà conduce un veicolo senza motore, è
-punito con l’arresto o con la multa.
-3. La stessa pena è comminata a chiunque, intenzionalmente, si oppone o si sottrae alla prova del sangue, che è stata ordinata o che egli
-deve presumere che lo sia, o a un esame sanitario completivo oppure
-ne elude lo scopo.119
-Art. 92
-
-Inosservanza dei
-doveri in caso
-d’infortunio
-
-1. Chiunque, in caso d’infortunio, non osserva i doveri impostigli dalla
-presente legge, è punito con l’arresto o con la multa.
-2. Il conducente, che, dopo avere ucciso o ferito una persona in un
-infortunio della circolazione, si dà alla fuga, è punito con la detenzione.
-Art. 93
-
-Stato difettoso
-del veicolo
-
-115
 116
-117
-118
-119
 
-1. Chiunque, intenzionalmente, compromette la sicurezza di un veicolo, in modo che ne risulti pericolo d’infortunio, è punito con la
-detenzione o con la multa.
-
-Nuovo testo giusta il n. I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975
+Ora, contro la decisione del DATEC è ammissibile il ricorso di diritto amministrativo al
+TF (art. 97 e segg. OG, nel testo del 20 dic. 1968 - RS 173.110). Attualmente:
+Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni
+(RU 1998 1794 art. 1 cpv. 2).
+117 Nuovo testo giusta il n. I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975
 (RU 1975 1257; RS 741.01 art. 1; FF 1953 II 1053).
-Nuovo testo giusta il n. I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975
+118 Nuovo testo giusta il n. I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975
 (RU 1975 1257; RS 741.01 art. 1; FF 1953 II 1053).
-RS 311.0
-Nuovo testo giusta il n. I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975
-(RU 1975 1257; RS 741.01 art. 1; FF 1953 II 1053).
-Nuovo testo giusta il n. I della LF del 6 ott. 1989, in vigore dal 1° feb. 1991
-(RU 1991 71 77; FF 1986 III 185).
+119 RS 311.0
 
 43
 
@@ -2850,34 +2848,78 @@ Nuovo testo giusta il n. I della LF del 6 ott. 1989, in vigore dal 1° feb. 1991
 
 Circolazione stradale
 
+Art. 91
+Conducenti ebbri 1 Chiunque, in stato di ebrietà, conduce un veicolo a motore, è punito
+con la detenzione o con la multa.120
+2 Chiunque, in stato di ebrietà conduce un veicolo senza motore, è
+
+punito con l’arresto o con la multa.
+3 La stessa pena è comminata a chiunque, intenzionalmente, si oppone
+
+o si sottrae alla prova del sangue, che è stata ordinata o che egli deve
+presumere che lo sia, o a un esame sanitario completivo oppure ne
+elude lo scopo.121
+Art. 92
+Inosservanza dei
+doveri in caso
+d’infortunio
+
+1 Chiunque, in caso d’infortunio, non osserva i doveri impostigli dalla
+
+presente legge, è punito con l’arresto o con la multa.
+2 Il conducente, che, dopo avere ucciso
+
+o ferito una persona in un
+infortunio della circolazione, si dà alla fuga, è punito con la detenzione.
+Art. 93
+
+Stato difettoso
+del veicolo
+
+1. Chiunque, intenzionalmente, compromette la sicurezza di un veicolo, in modo che ne risulti pericolo d’infortunio, è punito con la
+detenzione o con la multa.
 Se l’autore ha agito per negligenza, la pena è dell’arresto o della multa.
 2. Chiunque conduce un veicolo, di cui sa o dovrebbe sapere, prestando tutta l’attenzione richiesta dalle circostanze, che non è conforme alle prescrizioni, è punito con l’arresto o con la multa.
 La stessa pena è comminata al detentore o a colui che è responsabile
 come un detentore dello stato di sicurezza del veicolo, se tollera intenzionalmente o per negligenza l’uso di un veicolo che non è conforme
 alle prescrizioni.
 Art. 94
+
 Furto d’uso
+
+120
 
 1. Chiunque sottrae un veicolo a motore per farne uso e chiunque circola, come conducente o passeggero, con questo veicolo, sapendo sin
 dall’inizio che è stato sottratto, è punito con la detenzione o con la
 multa.
-Se uno degli autori è un congiunto o un membro della comunione domestica del detentore e se il conducente è titolare della licenza di condurre richiesta, il perseguimento penale è promosso solo a querela di
-parte; la pena è dell’arresto o della multa.
+Se uno degli autori è un congiunto o un membro della comunione
+domestica del detentore e se il conducente è titolare della licenza di
+
+Nuovo testo giusta il n. I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975
+(RU 1975 1257; RS 741.01 art. 1; FF 1953 II 1053).
+121 Nuovo testo giusta il n. I della LF del 6 ott. 1989, in vigore dal 1° feb. 1991
+(RU 1991 71 77; FF 1986 III 185).
+
+44
+
+741.01
+
+Legge federale
+
+condurre richiesta, il perseguimento penale è promosso solo a querela
+di parte; la pena è dell’arresto o della multa.
 2. Chiunque per un viaggio cui evidentemente non è autorizzato, usa
 un veicolo a motore affidatogli, è punito, a querela di parte, con l’arresto o con la multa.
 3. Chiunque sottrae un velocipede senza averne diritto è punito con
-l’arresto o con la multa.120 Se l’autore è un congiunto o un membro
+l’arresto o con la multa.122 Se l’autore è un congiunto o un membro
 della comunione domestica del possessore, il perseguimento penale è
 promosso solo a querela di parte.
-4. L’articolo 143 del Codice penale svizzero121 non è applicabile in
+4. L’articolo 143 del Codice penale svizzero123 non è applicabile in
 questi casi.
 Art. 95
-
 Conducenti
 senza licenza di
 condurre
-
-120
 
 1. Chiunque conduce un veicolo a motore senza essere titolare della
 licenza di condurre richiesta,
@@ -2889,17 +2931,6 @@ dalle circostanze, che non è titolare della licenza richiesta,
 chiunque si esercita alla guida senza essere titolare della licenza per
 allievo conducente o senza essere accompagnato conformemente alle
 prescrizioni,
-
-Nuovo testo giusta il n. I della LF del 6 ott. 1989, in vigore dal 1° feb. 1991
-(RU 1991 71 77; FF 1986 III 185).
-121 RS 311.0. Ora: l’art. 141 del Codice penale.
-
-44
-
-741.01
-
-Legge federale
-
 chiunque, in un esercizio di guida, assume il compito di accompagnare
 un allievo senza adempire le condizioni richieste,
 chiunque, senza essere titolare di una licenza per maestro conducente,
@@ -2907,6 +2938,7 @@ dà professionalmente lezioni di guida,
 è punito con l’arresto o con la multa.
 2. Chiunque conduce un veicolo a motore, sebbene la licenza di condurre o la licenza per allievo conducente gli sia stata rifiutata o revocata, è punito con l’arresto non inferiore a dieci giorni e con la multa.
 Art. 96
+
 Veicoli a motore
 senza licenza di
 circolazione
@@ -2916,22 +2948,34 @@ trainato da un veicolo a motore, senza la licenza di circolazione o le
 targhe di controllo richieste,
 chiunque, senza permesso, effettua viaggi subordinati dalla presente
 legge a un permesso speciale,
+
+122
+
+Nuovo testo giusta il n. I della LF del 6 ott. 1989, in vigore dal 1° feb. 1991
+(RU 1991 71 77; FF 1986 III 185).
+123 RS 311.0. Ora: l’art. 141 del Codice penale.
+
+45
+
+741.01
+
+Circolazione stradale
+
 chiunque non osserva le limitazioni o le altre condizioni, in particolare
-circa il peso totale ammesso del veicolo, cui una licenza di circolazione o un permesso è subordinato in virtù della presente legge o nel
-singolo caso,
+circa il peso totale ammesso del veicolo, cui una licenza di circolazione o un permesso è subordinato in virtù della presente legge o nel singolo caso,
 è punito con l’arresto o con la multa
-2. Chiunque conduce un veicolo a motore, sebbene sappia o dovesse sapere, prestando l’attenzione dovuta, che non sussiste la prescritta assicurazione di responsabilità civile, è punito con la detenzione e la multa.
-Nei casi di lieve gravità, il colpevole è punito con la multa.122
+2. Chiunque conduce un veicolo a motore, sebbene sappia o dovesse
+sapere, prestando l’attenzione dovuta, che non sussiste la prescritta
+assicurazione di responsabilità civile, è punito con la detenzione e la
+multa.
+Nei casi di lieve gravità, il colpevole è punito con la multa.124
 3. Le stesse pene sono comminate al detentore o a chi, in sua vece,
 dispone del veicolo, se conosce o, prestando tutta l’attenzione richiesta
 dalle circostanze, dovrebbe conoscere l’infrazione.
 Art. 97
-
 Abuso della
 licenza e delle
 targhe
-
-122
 
 1. Chiunque usa licenze o targhe di controllo che non sono state rilasciate per lui ne per il suo veicolo,
 chiunque, nonostante un avvertimento dell’autorità, non restituisce le
@@ -2943,59 +2987,27 @@ chiunque, dando informazioni non esatte, dissimulando fatti importanti
 o presentando certificati falsi, ottiene fraudolentemente una licenza o
 un permesso,
 chiunque, per farne uso, altera o contraffà targhe di controllo o contrassegni per velocipedi,
-
-Nuovo testo giusta il n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996
-(RU 1995 5462 5464; FF 1995 I 29).
-
-45
-
-741.01
-
-Circolazione stradale
-
 chiunque usa targhe di controllo o contrassegni per velocipedi, alterati
 o contraffatti,
 chiunque, intenzionalmente, si appropria illecitamente di targhe di
 controllo di contrassegni per velocipedi allo scopo di usarli egli stesso
 o di cederne l’uso a terzi,
 è punito con la detenzione o con la multa.
-2. Le disposizioni speciali del Codice penale svizzero123 non sono
+2. Le disposizioni speciali del Codice penale svizzero125 non sono
 applicabili a questi casi.
 Art. 98
+
 Segnali e
 demarcazioni
 
-Chiunque, intenzionalmente, sposta o danneggia un segnale e chiunque, intenzionalmente, toglie, rende illeggibile o modifica un segnale o
-una demarcazione,
-chiunque non avverte la polizia di avere involontariamente danneggiato un segnale,
-chiunque pone un segnale o traccia una demarcazione senza il consenso dell’autorità,
-è punito con l’arresto o con la multa.
-Art. 99
-
-Altre infrazioni
-
-1. Chiunque mette in commercio veicoli, parti staccate o accessori
-sottoposti all’esame del tipo, che non sono conformi a un modello
-approvato, è punito con la multa.
-2. Il detentore che, dopo avere ripreso un veicolo a motore o il rimorchio di un veicolo a motore da un altro detentore o dopo avere trasferito il luogo di stanza da un Cantone a un altro, non richiede la nuova
-licenza nel termine stabilito, è punito con una multa sino a 100 franchi.
-3.124 Il conducente di un veicolo che non porta con sè le licenze o i
-permessi necessari è punito con la multa .
-3.bis125 Chiunque su domanda si rifiuta di presentare agli organi di
-controllo le licenze o i permessi necessari è punito con la multa.
-4. Chiunque circola con un velocipede sprovvisto di contrassegno
-valido,
-chiunque lascia usare ad altri, segnatamente a un fanciullo, un velocipede sprovvisto di contrassegno valido,
-è punito con la multa.
-
-123
 124
 
-RS 311.0
-Nuovo testo giusta il n. II della LF del 6 ott. 1995, in vigore dal 1° set. 1996
-(RU 1996 1075 1977; FF 1993 III 581).
-125 Introdotto dal n. I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975 (RU 1975 1257;
-RS 741.011 art. 1; FF 1973 II 1053).
+Chiunque, intenzionalmente, sposta o danneggia un segnale e chiunque, intenzionalmente, toglie, rende illeggibile o modifica un segnale o
+una demarcazione,
+
+Nuovo testo giusta il n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996
+(RU 1995 5462 5464; FF 1995 I 29).
+125 RS 311.0
 
 46
 
@@ -3003,6 +3015,25 @@ RS 741.011 art. 1; FF 1973 II 1053).
 
 Legge federale
 
+chiunque non avverte la polizia di avere involontariamente danneggiato un segnale,
+chiunque pone un segnale o traccia una demarcazione senza il consenso dell’autorità,
+è punito con l’arresto o con la multa.
+Art. 99
+Altre infrazioni
+
+1. Chiunque mette in commercio veicoli, parti staccate o accessori
+sottoposti all’esame del tipo, che non sono conformi a un modello
+approvato, è punito con la multa.
+2. Il detentore che, dopo avere ripreso un veicolo a motore o il rimorchio di un veicolo a motore da un altro detentore o dopo avere trasferito il luogo di stanza da un Cantone a un altro, non richiede la nuova
+licenza nel termine stabilito, è punito con una multa sino a 100 franchi.
+3.126 Il conducente di un veicolo che non porta con sè le licenze o i
+permessi necessari è punito con la multa .
+3.bis127 Chiunque su domanda si rifiuta di presentare agli organi di
+controllo le licenze o i permessi necessari è punito con la multa.
+4. Chiunque circola con un velocipede sprovvisto di contrassegno
+valido,
+chiunque lascia usare ad altri, segnatamente a un fanciullo, un velocipede sprovvisto di contrassegno valido,
+è punito con la multa.
 5. Chiunque imita gli effetti degli speciali segnalatori dei veicoli del
 servizio antincendio, del servizio sanitario e della polizia o di quelli
 dei veicoli postali di montagna,
@@ -3013,11 +3044,25 @@ punito con l’arresto o con la multa.
 7. Chiunque organizza illecitamente manifestazioni sportive con veicoli a motore o velocipedi o effettua corse di prova, o non prende, per
 tali manifestazioni o corse autorizzate, le misure di sicurezza richieste,
 è punito con l’arresto o con la multa.
-8.126 Chiunque mette in commercio apparecchi o dispositivi che ostacolano, perturbano o vanificano i controlli ufficiali della circolazione
+
+126
+
+Nuovo testo giusta il n. II della LF del 6 ott. 1995, in vigore dal 1° set. 1996
+(RU 1996 1075 1977; FF 1993 III 581).
+127 Introdotto dal n. I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975
+(RU 1975 1257; RS 741.011 art. 1; FF 1973 II 1053).
+
+47
+
+741.01
+
+Circolazione stradale
+
+8.128 Chiunque mette in commercio apparecchi o dispositivi che ostacolano, perturbano o vanificano i controlli ufficiali della circolazione
 stradale, li acquista, li monta o li trasporta nei veicoli, li fissa su
 quest’ultimi o li usa in qualsiasi modo,
-chiunque contribuisce a far pubblicità a tali apparecchi o dispositivi,
-è punito con l’arresto o con la multa.
+chiunque contribuisce a far pubblicità a tali apparecchi o dispositivi, è
+punito con l’arresto o con la multa.
 Art. 100
 Punibilità
 
@@ -3027,7 +3072,7 @@ Nei casi particolarmente lievi, il prevenuto può essere esentato da
 qualsiasi pena.
 2. La stessa pena del conducente è comminata al datore di lavoro o al
 superiore che induce il conducente di un veicolo a motore a commettere un reato secondo la presente legge oppure che non lo impedisce
-secondo le sue possibilità.127
+secondo le sue possibilità.129
 Se per l’atto commesso è comminato solo l’arresto o la multa, il giudice può attenuare la pena del conducente o esentare questo da ogni
 pena, qualora sia giustificato dalle circostanze.
 3. La persona che accompagna un allievo conducente è responsabile
@@ -3037,19 +3082,7 @@ L’allievo conducente è responsabile delle infrazioni che avrebbe dovuto evita
 4. Nei viaggi ufficiali urgenti, il conducente di un veicolo del servizio
 antincendio, del servizio sanitario o della polizia che ha usato gli speciali segnalatori prescritti e la prudenza imposta dalle particolari circostanze non è punibile per avere violato le norme e le misure speciali
 concernenti la circolazione.
-
-126
-
-Introdotto dal n. I della LF del 6 ott. 1989, in vigore dal 1° feb. 1991 (RU 1991 71 77;
-FF 1986 III 185).
-127 Nuovo testo giusta il n. I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975
-(RU 1975 1257; RS 741.011 art. 1; FF 1973 II 1053).
-
-47
-
-741.01
-
-Circolazione stradale
+Art. 101
 
 Infrazioni
 commesse
@@ -3057,7 +3090,6 @@ all’estero
 
 1 Chiunque, all’estero, commette un’infrazione alle norme della circo-
 
-Art. 101
 lazione o un’altra infrazione connessa alla circolazione, per la quale il
 diritto federale commina una pena privativa della libertà, ed è punibile
 secondo il diritto straniero, è perseguito nella Svizzera, a istanza delle
@@ -3067,19 +3099,32 @@ e non accetti la giurisdizione penale straniera.
 
 vative della libertà, se il diritto del luogo dove l’infrazione è stata
 commessa non ne commina.
-Art. 102128
-Rapporti con altre leggi penali
+128
 
-1 Sono applicabili le disposizioni generali del Codice penale svizze-
+Introdotto dal n. I della LF del 6 ott. 1989, in vigore dal 1° feb. 1991
+(RU 1991 71 77; FF 1986 III 185).
+129 Nuovo testo giusta il n. I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975
+(RU 1975 1257; RS 741.011 art. 1; FF 1973 II 1053).
 
-ro129 salvo disposizione contraria della presente legge.
-2 Sono riservate le disposizioni speciali del Codice penale svizzero e la
+48
 
-legislazione sulla polizia ferroviaria.
+741.01
+
+Legge federale
+
+Art. 102130
+Rapporti con
+altre leggi penali
+
+1. Sono applicabili le disposizioni generali del Codice penale svizzero131 salvo disposizione contraria della presente legge.
+2. Sono riservate le disposizioni speciali del Codice penale svizzero e
+la legislazione sulla polizia ferroviaria.
 Art. 103
+
 Disposizioni
 penali
-completive, perseguimento
+completive,
+perseguimento
 penale, controllo
 penale
 
@@ -3097,40 +3142,47 @@ Avvisi
 
 1 La polizia e le autorità penali devono informare le competenti autori-
 
-tà di qualsiasi infrazione che può giustificare un provvedimento amministrativo previsto nella presente legge.
+tà di qualsiasi infrazione che può giustificare un provvedimento
+amministrativo previsto nella presente legge.
 2 Le autorità cantonali
 
 inviano alla Confederazione le notificazioni
-contenenti i dati necessari per il controllo a posteriori dello sdoganamento e dell’assoggettamento all’imposta secondo la legge del 21 giugno 1996130 sull’imposizione degli autoveicoli, per la requisizione
-
-128
-
-Nuovo testo giusta il n. I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975
-(RU 1975 1257; RS 741.011 art. 1; FF 1973 II 1053).
-129 RS 311.0
-130 RS 641.51
-
-48
-
-741.01
-
-Legge federale
-
+contenenti i dati necessari per il controllo a posteriori dello sdoganamento e dell’assoggettamento all’imposta secondo la legge del 21 giugno 1996132 sull’imposizione degli autoveicoli, per la requisizione
 degli autoveicoli e dei rimorchi da parte dell’esercito nonché per la
-statistica dei veicoli e degli infortuni.131
-3 ...132
-4 ...133
+statistica dei veicoli e degli infortuni.133
+3 ...134
+4 ...135
 5 I Cantoni devono comunicare il nome dei detentori di veicoli e dei
 loro assicuratori, se il richiedente rende verosimile un sufficiente interesse. L’elenco dei detentori di veicoli può essere pubblicato.
 
-Art. 104a134
-Art. 104b135
+130
+131
+132
+133
+134
+135
+
+Nuovo testo giusta il n. I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975
+(RU 1975 1257; RS 741.011 art. 1; FF 1973 II 1053).
+RS 311.0
+RS 641.51
+Nuovo testo giusta il n. 2 dell’all. alla LF del 21 giu. 1996 sull’imposizione degli
+autoveicoli, in vigore dal 1° gen. 1997 (RS 641.51; RU 2000 3111).
+Abrogato dal n. I della LF del 18 giu. 1999 (RU 2000 2795; FF 1997 IV 1029).
+Abrogato dal n. I della LF del 20 mar. 1975 (RU 1975 1257; FF 1973 II 1053).
+
+49
+
+741.01
+
+Circolazione stradale
+
+Art. 104a136
+Art. 104b137
 Registro delle
 misure amministrative
 
-1 L’ufficio
-
-federale competente in materia di circolazione stradale
+1 L’ufficio federale competente in materia di circolazione stradale
 gestisce in collaborazione con i Cantoni un registro informatizzato
 delle misure amministrative (ADMAS).
 2 Il
@@ -3155,13 +3207,6 @@ allestimento della statistica delle misure amministrative.
 
 da autorità svizzere, come anche da autorità straniere contro persone
 domiciliate in Svizzera:
-
-131
-132
-133
-134
-135
-
 a.
 
 rifiuto e revoca di licenze e permessi;
@@ -3195,20 +3240,6 @@ h.
 
 nuovo esame di conducente;
 
-Nuovo testo giusta il n. 2 dell’all. alla LF del 21 giu. 1996 sull’imposizione degli
-autoveicoli, in vigore dal 1° gen. 1997 (RS 641.51; RU 2000 3111).
-Abrogato dal n. I della LF del 18 giu. 1999 (RU 2000 2795; FF 1997 IV 1029).
-Abrogato dal n. I della LF del 20 mar. 1975 (RU 1975 1257; FF 1973 II 1053).
-RU 2000 3111
-Introdotto dal n. I della LF del 18 giu. 1999, in vigore dal 1° gen. 2001
-(RU 2000 2795 2798; FF 1997 IV 1029).
-
-49
-
-741.01
-
-Circolazione stradale
-
 i.
 
 partecipazione a corsi d’educazione stradale come formazione
@@ -3218,13 +3249,27 @@ j.
 
 revoca o modifica delle misure ai sensi delle lettere a–i.
 
-4 Oltre all’ufficio federale competente in materia di circolazione stradale, le
+4 Oltre all’ufficio federale competente in materia di circolazione stra-
 
-autorità federali e cantonali competenti per il rilascio e la revoca delle licenze trattano dati personali contenuti nel registro ADMAS.
+dale, le autorità federali e cantonali competenti per il rilascio e la revoca delle licenze trattano dati personali contenuti nel registro ADMAS.
 5 Nell’ambito di procedure per il giudizio delle infrazioni in materia di
 
 circolazione stradale, le autorità preposte al perseguimento penale e
 quelle giudiziarie possono consultare il registro ADMAS mediante procedura di richiamo.
+
+136
+137
+
+50
+
+RU 2000 3111
+Introdotto dal n. I della LF del 18 giu. 1999, in vigore dal 1° gen. 2001
+(RU 2000 2795 2798; FF 1997 IV 1029).
+
+741.01
+
+Legge federale
+
 6 Il Consiglio federale fissa le modalità, segnatamente:
 
 a.
@@ -3264,6 +3309,115 @@ la sicurezza dei dati.
 
 Liechtenstein che svolgono i compiti enumerati nei capoversi 4 e 5 a
 partecipare alla gestione e all’utilizzazione del registro.
+Art. 104c138
+Registro delle
+autorizzazioni a
+condurre
+
+1 L’Ufficio federale delle strade gestisce in collaborazione con i Cantoni
+
+un registro automatizzato delle autorizzazioni a condurre (FABER).
+2 Il registro serve all’adempimento dei compiti legali seguenti:
+
+a.
+
+rilascio di licenze per allievo conducente, licenze di condurre e
+licenze per maestri conducenti;
+
+b.
+
+controlli delle autorizzazioni a condurre civili e militari;
+
+c.
+
+allestimento della statistica delle autorizzazioni a condurre.
+
+3 Il registro contiene:
+
+a.
+
+le autorizzazioni a condurre rilasciate da autorità svizzere o da
+autorità straniere per persone residenti in Svizzera;
+
+b.
+
+le attuali revoche di licenze di condurre, gli attuali rifiuti, i non
+riconoscimenti e i divieti di circolazione decisi da autorità
+svizzere;
+
+c.
+
+le attuali revoche di licenze di condurre, gli attuali rifiuti, i non
+riconoscimenti e i divieti di circolare decisi da autorità straniere contro persone residenti in Svizzera o titolari di una licenza
+per allievo conducente o una licenza di condurre svizzera.
+
+4 Oltre all’Ufficio federale delle strade, trattano dati personali contenuti nel registro le autorità della Confederazione e dei Cantoni competenti per il rilascio e la revoca delle licenze di condurre.
+
+138
+
+Introdotto dal n. I della LF del 14 dic. 2001, in vigore dal 1° apr. 2003
+(RU 2002 2767 2781; FF 1999 3837).
+
+51
+
+741.01
+
+Circolazione stradale
+
+5 I servizi
+
+seguenti possono accedere ai dati contenuti nel registro
+mediante procedura di richiamo:
+a.
+
+la polizia stradale e le autorità doganali, per quanto attiene ai
+dati richiesti al fine di controllare l’autorizzazione a condurre;
+
+b.
+
+le autorità incaricate del perseguimento penale e le autorità
+giudiziarie per quanto attiene a tutti i dati nel quadro delle procedure in cui devono giudicare le infrazioni al diritto della circolazione stradale.
+
+6 Il Consiglio federale disciplina i particolari, segnatamente per quanto
+
+concerne:
+a.
+
+la responsabilità del trattamento dei dati;
+
+b.
+
+il catalogo dei dati da rilevare e il loro periodo di conservazione;
+
+c.
+
+la procedura di notificazione;
+
+d.
+
+la rettifica dei dati;
+
+e.
+
+l’organizzazione e la gestione del sistema automatizzato di
+trattamento dei dati;
+
+f.
+
+la collaborazione con le autorità interessate;
+
+g.
+
+le autorità cui i dati possono essere di caso in caso comunicati;
+
+h.
+
+la sicurezza dei dati.
+
+7 Il Consiglio federale può autorizzare le autorità del Principato del
+
+Liechtenstein, che adempiono i compiti di cui ai capoversi 4 e 5, a
+partecipare alla gestione e all’esercizio del registro.
 Art. 105
 Imposte e tasse
 
@@ -3285,7 +3439,7 @@ sono esenti da qualsiasi imposta e tassa.
 alla Confederazione. Il Consiglio federale decide dell’introduzione di
 dette tasse.
 
-50
+52
 
 741.01
 
@@ -3302,9 +3456,7 @@ legge
 1 Il Consiglio federale emana le necessarie prescrizioni esecutive della
 
 presente legge e designa le autorità federali competenti per eseguirla.
-Esso può autorizzare i Dipartimenti a disciplinare i particolari tecnici,
-segnatamente in materia di segnaletica stradale, nonché di costruzione
-e di equipaggiamento dei veicoli stradali.136
+Può autorizzare l’Ufficio federale delle strade a disciplinare i particolari.139
 2 Per il rimanente, i Cantoni sono incaricati di eseguire la presente legge. Essi prendono le misure necessarie a tale scopo e designano le
 autorità cantonali competenti.
 3 I Cantoni rimangono competenti a emanare prescrizioni completive
@@ -3312,10 +3464,7 @@ autorità cantonali competenti.
 sulla circolazione stradale, in quanto non concernano i veicoli a motore, i velocipedi e i veicoli ferrotranviari.
 4 Il Consiglio federale può sottoporre a periti o a commissioni speciali
 
-problemi concernenti l’esecuzione della presente legge. Esso istituisce
-una Commissione permanente della circolazione stradale avente ufficio di consulenza su problemi generali concernenti la circolazione
-stradale e l’esecuzione della presente legge. In detta Commissione, le
-autorità e le cerchie della popolazione interessate devono essere equamente rappresentate.
+problemi concernenti l’esecuzione della presente legge. ...140
 5 Il Consiglio federale è autorizzato a prendere provvisoriamente, fin-
 
 che la materia sia disciplinata per legge, tutte le misure imposte dai
@@ -3329,36 +3478,41 @@ dagli usi internazionali.
 
 concernenti il traffico dei veicoli a motore attraverso i confini. Nell’ambito di queste convenzioni, esso può concedere eccezionalmente
 autorizzazioni per viaggi di veicoli svizzeri o esteri con pesi superiori
-a quelli stabiliti nell’articolo 9, per quanto sia consentito dagli interessi della sicurezza della circolazione e della protezione ecologica.137
-8 Il Consiglio federale può vietare, contingentare, sottomettere ad auto-
+a quelli stabiliti nell’articolo 9, per quanto sia consentito dagli interessi della sicurezza della circolazione e della protezione ecologica.141
+8 Il
 
-rizzazione o ad altre restrizioni i viaggi di veicoli stranieri, se uno
-136
+Consiglio federale può vietare, contingentare, sottomettere ad
+autorizzazione o ad altre restrizioni i viaggi di veicoli stranieri, se uno
+Stato estero ordina tali provvedimenti nei confronti dei veicoli svizzeri
+e dei loro conducenti, oppure applica loro prescrizioni di circolazione
 
-Nuovo testo del per. giusta il n. I della LF del 6 ott. 1989, in vigore dal 1° feb. 1991
-(RU 1991 71 77; FF 1986 III 185).
-137 Nuovo testo giusta il n. I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975
+139
+
+Nuovo testo del per. giusta il n. I della LF del 14 dic. 2001, in vigore dal 1° apr. 2003
+(RU 2002 2767 2781; FF 1999 3837).
+140 Sec. e terzo per. abrogati dal n. I della LF del 14 dic. 2001(RU 2002 2767 2781;
+FF 1999 3837).
+141 Nuovo testo giusta il n. I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975
 (RU 1975 1257; RS 741.011 art. 1; FF 1973 II 1053).
 
-51
+53
 
 741.01
 
 Circolazione stradale
 
-Stato estero ordina tali provvedimenti nei confronti dei veicoli svizzeri
-e dei loro conducenti, oppure applica loro prescrizioni di circolazione
-più severe rispetto a quelle applicate ai propri veicoli e loro conducenti.138
+più severe rispetto a quelle applicate ai propri veicoli e loro conducenti.142
 9 Il Consiglio federale può concludere accordi internazionali concer-
 
 nenti la costruzione e l’equipaggiamento dei veicoli, l’equipaggiamento degli utenti dei veicoli e il riconoscimento reciproco delle perizie relative. Il Dipartimento federale dell’ambiente, dei trasporti,
 dell’energia e delle comunicazioni può aderire agli emendamenti dei
 regolamenti tecnici relativi a questi accordi ove non sia necessario
-adattare il diritto svizzero.139
+adattare il diritto svizzero. Può anche riprendere le modifiche degli
+allegati dell’Accordo europeo del 30 settembre 1957143 relativo al trasporto internazionale su strada delle merci pericolose.144 145
 10 Il Consiglio federale può sottoporre ad autorizzazione determinati
 
 lavori ai veicoli, nella misura in cui lo esigano la sicurezza della circolazione o la protezione dell’ambiente. Esso fissa le esigenze poste al
-rilascio dell’autorizzazione e disciplina la sorveglianza.140
+rilascio dell’autorizzazione e disciplina la sorveglianza.146
 Art. 107
 Disposizioni
 finali
@@ -3371,63 +3525,67 @@ sente legge.
 adeguare alla presente legge i contratti di assicurazione per la responsabilità civile esistenti.
 3 Sono abrogate tutte le disposizioni contrarie alla presente legge, in
 
-particolare la legge federale del 15 marzo 1932141 sulla circolazione
+particolare la legge federale del 15 marzo 1932147 sulla circolazione
 degli autoveicoli e dei velocipedi.
-Art. 108142
-Disposizione
-transitoria della
-revisione del
-1980
 
-138
-
-I nuovi articoli 76 e 76a s’applicano, dalla loro entrata in vigore, anche
-ai sinistri accaduti prima e non ancora liquidati. Il Consiglio federale
-disciplina i particolari.
+142
 
 Introdotto dal n. I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975 (RU 1975 1257;
 RS 741.011 art. 1; FF 1973 II 1053).
-Introdotto dal n. I della LF del 6 ott. 1989, in vigore dal 1° feb. 1991 (RU 1991 71 77;
+RS 0.741.621
+Per. introdotto dal n. I della LF del 14 dic. 2001, in vigore dal 1° apr. 2003
+(RU 2002 2767 2781; FF 1999 3837).
+145 Introdotto dal n. I della LF del 6 ott. 1989, in vigore dal 1° feb. 1991 (RU 1991 71 77;
 FF 1986 III 185).
-140 Introdotto dal n. I della LF del 18 giu. 1993, in vigore dal 1° apr. 1994
-(RU 1993 3330,1994 815; FF 1993 I 609).
-141 [CS 7 535 555; RU 1948 478, 1949 II 1525 art. 4, 1960 1205 art. 28 cpv. 1 n. 1, 1365
+146 Introdotto dal n. I della LF del 18 giu. 1993, in vigore dal 1° apr. 1994 (RU 1993
+3330,1994 815; FF 1993 I 609).
+147 [CS 7 535 555; RU 1948 478, 1949 II 1525 art. 4, 1960 1205 art. 28 cpv. 1 n. 1, 1365
 art. 4 cpv. 6, 1962 art. 99 cpv. 3]
-142 Introdotto dal n. I della LF del 20 giu. 1980, in vigore dal 1° gen. 1981 (RU 1980 1509;
-FF 1980 I 469).
-139
+143
+144
 
-52
+54
 
 741.01
 
 Legge federale
 
+Art. 108148
+Disposizione
+transitoria della
+revisione del
+1980
+
+I nuovi articoli 76 e 76a s’applicano, dalla loro entrata in vigore, anche
+ai sinistri accaduti prima e non ancora liquidati. Il Consiglio federale
+disciplina i particolari.
 Data dell’entrata in vigore:
-art. 10 cpv. 3, 104 a 107: 1° ottobre 1959143
-art. 58 a 75, 77 a 89144, 96, 97, 99 n. 4: 1° gennaio 1960145
-art. 8, 9, 93, 100, 101, 103: 1° novembre 1960146
-art. 10 cpv. 1, 2, 4, art. 95, 99 n. 3: 1° dicembre 1960147
-le rimanenti disposizioni, salvo l’art. 12: 1° gennaio 1963148
-art. 12: 1° marzo 1967149
+art. 10 cpv. 3, 104 a 107: 1° ottobre 1959149
+art. 58 a 75, 77 a 89150, 96, 97, 99 n. 4: 1° gennaio 1960151
+art. 8, 9, 93, 100, 101, 103: 1° novembre 1960152
+art. 10 cpv. 1, 2, 4, art. 95, 99 n. 3: 1° dicembre 1960153
+le rimanenti disposizioni, salvo l’art. 12: 1° gennaio 1963154
+art. 12: 1° marzo 1967155
 
-Disposizione finale della modificazione del 23 giugno 1995150
+Disposizione finale della modificazione del 23 giugno 1995156
 1 L’articolo 63 capoverso 3 lettera a modificato è applicabile a tutti i
-
 sinistri che si verificano dopo l’entrata in vigore della presente modificazione. Sono inefficaci le disposizioni del contratto d’assicurazione
 aventi tenore diverso.
 2 I contratti di assicurazione devono essere adeguati all’articolo 63
 capoverso 3 lettera a modificato, entro la fine dell’anno di assicurazione.
 
-143
-144
-145
-146
-147
 148
 149
 150
+151
+152
+153
+154
+155
+156
 
+Introdotto dal n. I della LF del 20 giu. 1980, in vigore dal 1° gen. 1981 (RU 1980 1509;
+FF 1980 I 469).
 N. 4 del DCF del 25 ago. 1959 (RU 1959 725).
 Gli art. 78 e 85 sono abrogati.
 Art. 61 cpv. 1 dell’O del 20 nov. 1959 (RS 741.31). Vedi nondimeno gli art. 71 cpv. 1 e
@@ -3438,10 +3596,10 @@ Art. 99 cpv. 2 dell’O del 13 nov. 1962 (RS 741.11).
 Art. 14 cpv. 1 del DCF del 22 nov. 1966 [RU 1966 1531]
 RU 1995 5462; FF 1995 I 29
 
-53
+55
 
 741.01
 
-54
+56
 
 Circolazione stradale
