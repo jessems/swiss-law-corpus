@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4093_4093_4093"
 title: "Bundesgesetz vom 3. Februar 1995 über die Armee und die Militärverwaltung (Militärgesetz, MG)"
 short: "MG"
 lang: "de"
-version: "2001-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4093_4093_4093/20010901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4093_4093_4093-20010901-de-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4093_4093_4093/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4093_4093_4093-20040101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 510.10
 
 (Militärgesetz, MG)
-vom 3. Februar 1995 (Stand am 18. September 2001)
+vom 3. Februar 1995 (Stand am 11. November 2003)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 18–22, 45bis und 69 der Bundesverfassung1,2
@@ -30,19 +30,19 @@ Art. 1
 
 bei.
 2 Sie verteidigt die Schweiz und ihre Bevölkerung und trägt zu deren Schutz bei.
-3 Im Rahmen ihres Auftrages hat die Armee zudem:
+
+3 Sie unterstützt die zivilen Behörden, wenn deren Mittel nicht mehr ausreichen:
 
 a.
 
-die zivilen Behörden zu unterstützen, wenn deren Mittel nicht mehr ausreichen bei der Abwehr von schwerwiegenden Bedrohungen der inneren Sicherheit;
+bei der Abwehr von schwer wiegenden Bedrohungen der inneren Sicherheit;
 
 b.
 
-die zivilen Behörden zu unterstützen, wenn deren Mittel nicht mehr ausreichen bei der Bewältigung von anderen ausserordentlichen Lagen, insbesondere im Falle von Katastrophen im In- und Ausland;
+bei der Bewältigung von anderen ausserordentlichen Lagen, insbesondere im
+Falle von Katastrophen im In- und Ausland.4
 
-c.
-
-friedensfördernde Beiträge im internationalen Rahmen zu leisten.
+4 Sie leistet Beiträge zur Friedensförderung im internationalen Rahmen.5
 
 Zweiter Titel: Wehrpflicht
 1. Kapitel: Allgemeine Bestimmungen
@@ -54,14 +54,19 @@ Grundsatz
 
 AS 1995 4093
 1
-[BS 1 3; AS 1958 362, 1966 1672, 1992 1578]. Den erwähnten Bestimmungen
-entsprechen heute die Art. 40 Abs. 2, 58–60 und 118 der BV vom 18. April 1999
-(SR 101).
+[BS 1 3; AS 1958 362, 1966 1672, 1992 1578]. Diesen Bestimmungen entsprechen die
+Art. 40 Abs. 2, 58 und 60 der BV vom 18. April 1999 (SR 101).
 2
-Fassung gemäss Ziff. I des BG vom 6. Okt. 2000, in Kraft seit 1. Sept. 2001
-(AS 2001 2264 2265; BBl 2000 477).
+Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004
+(AS 2003 3957 3969; BBl 2002 858).
 3
 BBl 1993 IV 1
+4
+Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004
+(AS 2003 3957 3969; BBl 2002 858).
+5
+Eingefügt durch Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004
+(AS 2003 3957 3969; BBl 2002 858).
 
 1
 
@@ -96,10 +101,10 @@ Art. 3
 Militärdienst der Schweizerin
 
 1 Die Schweizerin kann sich freiwillig zum Militärdienst anmelden.
-2 Wird ihre Anmeldung angenommen, so muss sie an der Aushebung teilnehmen. Ist
+2 Wird ihre Anmeldung angenommen, so muss sie an der Rekrutierung6 teilnehmen.
 
-sie diensttauglich und bereit, die für sie vorgesehene Funktion zu übernehmen, wird
-sie militärdienstpflichtig.
+Ist sie diensttauglich und bereit, die für sie vorgesehene Funktion zu übernehmen,
+wird sie militärdienstpflichtig.
 3 Sie hat die gleichen Rechte und Pflichten wie die militärdienstpflichtigen Schwei-
 
 zer. Der Bundesrat kann Ausnahmen vorsehen, insbesondere in bezug auf die Entlassung aus der Militärdienstpflicht, die Dauer der Dienste, die Verwendung und die
@@ -108,14 +113,13 @@ Art. 4
 
 Auslandschweizer
 
-1 Die Auslandschweizer sind in Friedenszeiten von der Aushebung und der Militär-
+1 Die Auslandschweizer sind in Friedenszeiten von der Rekrutierung und der Mili-
 
-dienstpflicht befreit. Der Bundesrat kann Ausnahmen vorsehen, insbesondere für
+tärdienstpflicht befreit. Der Bundesrat kann Ausnahmen vorsehen, insbesondere für
 Auslandschweizer in den Nachbarstaaten.
-2 Die
+2 Die Auslandschweizer können freiwillig die Rekrutierung bestehen und Ausbil-
 
-Auslandschweizer können freiwillig die Aushebung bestehen und Ausbildungsdienste leisten.
-
+dungsdienste leisten.
 3 Sie rücken in der Regel nur zum Landesverteidigungsdienst (Art. 76) ein.
 4 Wer sich länger als sechs Jahre ununterbrochen im Ausland aufgehalten hat und
 
@@ -140,16 +144,21 @@ Doppelbürger
 schen Pflichten erfüllt oder Ersatzleistungen erbracht haben, sind in der Schweiz
 nicht militärdienstpflichtig. Der Bundesrat kann Ausnahmen vorsehen.
 2 Vorbehalten bleiben die Meldepflicht und die Ersatzpflicht.
-3 Der Bundesrat regelt die Einzelheiten. Er kann mit andern Staaten Vereinbarungen
 
-über die gegenseitige Anerkennung der Erfüllung der Wehrpflicht von Doppelbürgern abschliessen.
+6
 
 2
+
+Ausdruck gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004
+(AS 2003 3957 3969; BBl 2002 858). Diese Änd. ist im ganzen Erlass berücksichtigt.
 
 510.10
 
 Militärgesetz
 
+3 Der Bundesrat regelt die Einzelheiten. Er kann mit andern Staaten Vereinbarungen
+
+über die gegenseitige Anerkennung der Erfüllung der Wehrpflicht von Doppelbürgern abschliessen.
 Art. 6
 
 Zuteilung und Zuweisung weiterer Personen
@@ -171,35 +180,52 @@ und Pflichten wie die übrigen Angehörigen der Armee. Der Bundesrat kann Ausnah
 
 2. Kapitel: Inhalt der Wehrpflicht
 1. Abschnitt: Stellungspflicht
-Art. 7
+Art. 77
 
 Meldung zur Aufnahme in die Militärkontrolle
 
 1 Der Wehrpflichtige muss sich bei den zuständigen Militärbehörden zur Aufnahme
 
-in die Militärkontrolle melden. Das Dienstbüchlein wird ihm zugestellt. Auslandschweizer melden sich bei der zuständigen schweizerischen Vertretung.
+in die Militärkontrolle melden. Auslandschweizer melden sich bei der zuständigen
+schweizerischen Vertretung.
 2 Die Pflicht zur Meldung beginnt am Anfang des Jahres, in dem der Wehrpflichtige
 
-das 19. Altersjahr vollendet, und erlischt am Ende des Jahres, in dem er das
-41. Altersjahr vollendet.
+das 18. Altersjahr vollendet, und erlischt am Ende des Jahres, in dem er das
+29. Altersjahr vollendet.
+3 Der Wehrpflichtige muss an einer Orientierungsveranstaltung teilnehmen. Diese
+
+wird nicht an die Ausbildungsdienstpflicht (Art. 42) angerechnet. Frauen können an
+der Orientierungsveranstaltung teilnehmen.
 Art. 8
 
-Pflicht zur Teilnahme an der Aushebung
+Pflicht zur Teilnahme an der Rekrutierung
 
-1 Der Wehrpflichtige muss an der Aushebung teilnehmen. Der Bundesrat kann Aus-
+1 Der Wehrpflichtige muss an der Rekrutierung teilnehmen. Der Bundesrat kann
 
-nahmen vorsehen.
-2 Die Pflicht zur Teilnahme an der Aushebung beginnt am Anfang des Jahres, in
+Ausnahmen vorsehen.
+2 Die Pflicht zur Teilnahme an der Rekrutierung beginnt am Anfang des Jahres, in
 
 dem der Wehrpflichtige das 19. Altersjahr vollendet, und erlischt am Ende des Jahres, in dem er das 25. Altersjahr vollendet. Der Bundesrat kann Ausnahmen vorsehen.
-3 Die Aushebung ist in der Regel im 19. Altersjahr zu bestehen.
-4 Wer nicht ausgehoben worden ist, ist nicht militärdienstpflichtig.
+3 Die Rekrutierung ist in der Regel im 19. Altersjahr zu bestehen.
+
+7
+
+Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004
+(AS 2003 3957 3969; BBl 2002 858).
+
+3
+
+510.10
+
+Organisation und Verwaltung
+
+4 Wer nicht rekrutiert8 worden ist, ist nicht militärdienstpflichtig.
 
 Art. 9
 
-Aushebung
+Rekrutierung
 
-1 Im Rahmen der Aushebung werden die Stellungspflichtigen insbesondere:
+1 Im Rahmen der Rekrutierung werden die Stellungspflichtigen insbesondere:
 
 a.
 
@@ -217,20 +243,15 @@ d.
 
 zu ihren persönlichen Interessen befragt;
 
-3
-
-510.10
-
 e.
-
-Organisation und Verwaltung
 
 für eine militärische Funktion einer Truppengattung oder einem Dienstzweig
 zugeteilt.
 
-2 Der Bundesrat regelt die Aushebung für Stellungspflichtige, welche die Zulassung
+1bis Die Rekrutierungstage werden an die Ausbildungsdienstpflicht (Art. 42) angerechnet.9
+2 Der Bundesrat regelt die Rekrutierung für Stellungspflichtige, welche die Zulas-
 
-zum Zivildienst beantragen.
+sung zum Zivildienst beantragen.
 Art. 10
 
 Dienstbüchlein
@@ -253,34 +274,49 @@ b.
 
 Sie geben das Dienstbüchlein ab.
 
-c.
-
-Sie informieren die Stellungspflichtigen über die Aushebung.
-
+c.10 Sie führen die Orientierungsveranstaltung durch.
 d.
 
-Sie wirken bei der Aushebung mit.
+Sie wirken bei der Rekrutierung mit.
 
-3 Der Bund führt die Aushebung durch. Er unterstützt die Kantone bei der Erfassung
+e.11
 
-der stellungspflichtigen Auslandschweizer.
-4 Die Kantone tragen die Kosten der Aushebung. Der Bund übernimmt die Kosten
+Sie laden die Frauen zur Orientierungsveranstaltung ein.
 
-für:
-a.
+3 Der Bund führt die Rekrutierung durch. Er unterstützt die Kantone bei der Erfas-
 
-die Beschaffung des Dienstbüchleins;
+sung der stellungspflichtigen Auslandschweizer.
 
-b.
+8
+9
+10
+11
 
-seine Bediensteten und Beauftragten, die bei der Aushebung mitwirken.
+4
+
+Ausdruck gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004
+(AS 2003 3957 3969; BBl 2002 858). Diese Änd. ist im ganzen Erlass berücksichtigt.
+Eingefügt durch Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004
+(AS 2003 3957 3969; BBl 2002 858).
+Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004
+(AS 2003 3957 3969; BBl 2002 858).
+Eingefügt durch Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004
+(AS 2003 3957 3969; BBl 2002 858).
+
+510.10
+
+Militärgesetz
+
+4 Der Bund trägt die Kosten für die Rekrutierung. Die Kantone tragen die Kosten für
+
+die Orientierungsveranstaltung.12
 
 2. Abschnitt: Militärdienstpflicht
 Art. 12
 
 Grundsatz
 
-1 Wer ausgehoben ist, wird militärdienstpflichtig.
+1 Wer rekrutiert ist, wird militärdienstpflichtig.
 2 Die Militärdienstpflicht umfasst:
 
 a.
@@ -303,69 +339,76 @@ e.
 
 den Aktivdienst (Art. 76–91).
 
-Art. 13
+Art. 1313
 
-Dauer der Militärdienstpflicht
+Altersgrenzen für die Militärdienstpflicht
 
-1 Die Militärdienstpflicht beginnt am Anfang des Jahres, in dem die Pflichtigen das
+1 Die Militärdienstpflicht beginnt am Anfang des Jahres, in dem der Pflichtige das
 
-20. Altersjahr vollenden. Vorbehalten bleibt Artikel 82.
-4
-
-510.10
-
-Militärgesetz
-
+20. Altersjahr vollendet.
 2 Sie dauert:
+
+12
+13
 
 a.
 
-für Subalternoffiziere, Unteroffiziere, Gefreite und Soldaten bis zum Ende
-des Jahres, in dem sie das 42. Altersjahr vollenden;
+für Angehörige der Mannschaft und Unteroffiziere, mit Ausnahme der höheren Unteroffiziere (Art. 102): bis zum Ende des Jahres, in dem sie das
+30. Altersjahr vollenden, oder, wenn sie ihre Ausbildungsdienstpflicht
+(Art. 42) bis dahin nicht vollständig erfüllt haben, längstens bis zum Ende
+des Jahres, in dem sie das 34. Altersjahr vollenden;
 
 b.
 
-für Hauptleute bis zum Ende des Jahres, in dem sie das 42. Altersjahr vollenden, bei Bedarf bis zum Ende des Jahres, in dem sie das 52. Altersjahr vollenden;
+für höhere Unteroffiziere: längstens bis zum Ende des Jahres, in dem sie das
+36. Altersjahr vollenden;
 
 c.
 
-für Stabsoffiziere bis zum Ende des Jahres, in dem sie das 52. Altersjahr
-vollenden;
+für Subalternoffiziere: längstens bis zum Ende des Jahres, in dem sie das
+36. Altersjahr vollenden, bei Bedarf längstens bis zum Ende des Jahres, in
+dem sie das 40. Altersjahr vollenden;
 
 d.
 
-für höhere Stabsoffiziere bis zum Ende des Jahres, in dem sie das
-52. Altersjahr vollenden, bei Bedarf bis zum Ende des Jahres, in dem sie das
-62. Altersjahr vollenden.
+für höhere Unteroffiziere, die in Stäben eingeteilt sind, und für Hauptleute:
+längstens bis zum Ende des Jahres, in dem sie das 42. Altersjahr vollenden;
 
-3 Wer durch seine berufliche Tätigkeit oder wegen besonderer Kenntnisse für die
-Armee oder für andere Bereiche der Gesamtverteidigung unentbehrliche Leistungen
-erbringt und militärisch entsprechend eingeteilt ist, ist bis zum Ende des Jahres militärdienstpflichtig, in dem er das 52. Altersjahr vollendet. Der Bundesrat bezeichnet
-die betreffenden Tätigkeiten.
-4 Die Bundesversammlung kann die oberen Altersgrenzen der Absätze 2 und 3 hin-
+e.
 
-aufsetzen (Art. 149).
-5 Der Bundesrat kann:
+für Stabsoffiziere und höhere Stabsoffiziere: längstens bis zum Ende des
+Jahres, in dem sie das 50. Altersjahr vollenden.
 
-a.
+Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004
+(AS 2003 3957 3969; BBl 2002 858).
+Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004
+(AS 2003 3957 3969; BBl 2002 858).
 
-für die höheren Stabsoffiziere und die Stabsoffiziere Ausnahmen bezüglich
-der oberen Altersgrenzen vorsehen;
+5
 
-b.
+510.10
 
-die oberen Altersgrenzen der Absätze 2–4 im Rahmen der Höchstgrenzen
-anders festlegen.
+Organisation und Verwaltung
 
-6 Die Entlassung aus der Militärdienstpflicht ist endgültig.
+3 Angehörige der Armee, die als Spezialisten durch ihre berufliche Tätigkeit oder
 
-Art. 14
+wegen besonderer Kenntnisse für die Armee oder für andere Bereiche der nationalen
+Sicherheitskooperation (Art. 119) unentbehrliche Leistungen erbringen und militärisch entsprechend eingeteilt sind, sind im Rahmen der Höchstgrenzen der Ausbildungsdienstpflicht ihres Grades (Art. 42) bis zum Ende des Jahres militärdienstpflichtig, in dem sie das 50. Altersjahr vollenden.
+4 Als Spezialisten im Sinne von Absatz 3 gelten Angehörige der Armee mit besonde-
 
-Weiterverwendung
+ren Kenntnissen vor allem in den Bereichen Sicherheit und Technik oder mit einer
+besonderen, lange dauernden Ausbildung. Der Bundesrat bezeichnet die betreffenden Tätigkeiten im Einzelnen in einer Verordnung.
+5 Die Altersgrenze für die Militärdienstpflicht kann für Spezialisten gemäss Ab-
 
-Angehörige der Armee können nach Erfüllung der Militärdienstpflicht längstens bis
-zum Ende des Jahres, in dem sie das 65. Altersjahr vollenden, weiterverwendet werden, wenn sie für die Armee oder andere Bereiche der Gesamtverteidigung wichtige
-Leistungen erbringen und ihr schriftliches Einverständnis dazu geben.
+satz 3, höhere Unteroffiziere und Offiziere bei Bedarf und mit ihrem Einverständnis
+zusätzlich verlängert werden.
+6 Die Bundesversammlung kann die Altersgrenzen der Absätze 2–5 hinauf- oder
+
+herabsetzen (Art. 149).
+7 Der Bundesrat bestimmt die Altersgrenze für die Militärdienstpflicht für das militä-
+
+rische Personal (Art. 47).
+Art. 1414
 Art. 15
 
 Verpflichtung zum Grad und zur Funktion
@@ -374,13 +417,6 @@ Die Angehörigen der Armee können verpflichtet werden, einen bestimmten Grad zu
 bekleiden und ein Kommando oder eine Funktion zu übernehmen. Sie haben den
 entsprechenden Dienst zu leisten und die damit verbundenen ausserdienstlichen
 Aufgaben zu erfüllen.
-
-5
-
-510.10
-
-Organisation und Verwaltung
-
 Art. 16
 
 Waffenloser Militärdienst
@@ -388,11 +424,11 @@ Waffenloser Militärdienst
 1 Militärdienstpflichtige,
 
 die den bewaffneten Militärdienst mit ihrem Gewissen
-nicht vereinbaren können, leisten waffenlosen Militärdienst.4
+nicht vereinbaren können, leisten waffenlosen Militärdienst.15
 
 2 Über Gesuche um Zulassung zum waffenlosen Militärdienst entscheiden besondere
-Bewilligungsinstanzen. Der Bundesrat regelt deren Zuständigkeit und Organisation.
 
+Bewilligungsinstanzen. Der Bundesrat regelt deren Zuständigkeit und Organisation.
 Art. 17
 
 Dienstbefreiung der Parlamentarier und Parlamentarierinnen
@@ -404,6 +440,20 @@ Ausbildungsdienst und vom Assistenzdienst befreit.
 2 Sie müssen nur Ausbildungsdienst für einen höheren Grad oder eine neue Funktion
 
 nachholen.
+14
+15
+
+6
+
+Aufgehoben durch Ziff. I des BG vom 4. Okt. 2002, mit Wirkung seit 1. Jan. 2004
+(AS 2003 3957 3969; BBl 2002 858).
+Fassung gemäss Anhang Ziff. 6 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit
+1. Okt. 1996 (SR 824.0).
+
+510.10
+
+Militärgesetz
+
 Art. 18
 
 Dienstbefreiung für unentbehrliche Tätigkeiten
@@ -442,13 +492,8 @@ g.
 
 Angehörige des Grenzwachtkorps;
 
-h.
-
-Beamte, Beamtinnen und Angestellte der Postdienste, der staatlichen und
-vom Bund konzessionierten Transportunternehmen sowie der Verwaltung,
-die in ausserordentlichen Lagen für die Gesamtverteidigung unentbehrlich
-sind;
-
+h.16 das Personal der Postdienste, der staatlichen und der vom Bund konzessionierten Transportunternehmen sowie der Verwaltung, das in ausserordentlichen Lagen für die nationale Sicherheitskooperation unentbehrlich
+ist;
 i.
 
 hauptberufliche Angehörige von staatlich anerkannten Feuerwehren und
@@ -457,26 +502,10 @@ Wehrdiensten.
 2 Das
 
 Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und
-Sport5 kann in begründeten Ausnahmefällen weitere hauptberufliche Angehörige
+Sport17 kann in begründeten Ausnahmefällen weitere hauptberufliche Angehörige
+von öffentlichen und privaten Institutionen und Diensten, die lebensnotwendige oder
+für die Nothilfe oder die Bewältigung von Katastrophen unentbehrliche Dienstleistungen erbringen, befreien, soweit sie für die entsprechenden Aufgaben in der Armee nicht zwingend benötigt werden.
 
-4
-5
-
-6
-
-Fassung gemäss Anhang Ziff. 6 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit
-1. Okt. 1996 (SR 824.0).
-Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997. Diese Änd. ist im
-ganzen Erlass berücksichtigt.
-
-510.10
-
-Militärgesetz
-
-von öffentlichen und privaten Institutionen und Diensten, die lebensnotwendige
-oder für die Nothilfe oder die Bewältigung von Katastrophen unentbehrliche
-Dienstleistungen erbringen, befreien, soweit sie für die entsprechenden Aufgaben in
-der Armee nicht zwingend benötigt werden.
 3 Die Mitglieder des Bundesrates, der Bundeskanzler und die Vizekanzler werden
 
 von Amtes wegen befreit, die andern Personen auf Gesuch hin. Das Gesuch wird
@@ -488,13 +517,27 @@ Tätigkeiten sowie die Zuständigkeit für den Entscheid.
 5 Militärdienstpflichtige nach Absatz 1 Buchstaben c–i werden erst befreit, wenn sie
 
 die Rekrutenschule bestanden haben.
-Art. 19
+
+16
+17
+
+Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004
+(AS 2003 3957 3969; BBl 2002 858).
+Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997. Diese Änd. ist im
+ganzen Erlass berücksichtigt.
+
+7
+
+510.10
+Art. 1918
+
+Organisation und Verwaltung
 
 Wiedereinteilung
 
-Wer mehr als sechs Jahre ununterbrochen nach Artikel 18 vom Militärdienst befreit
-war und von der Armee nicht benötigt wird, wird beim Wegfall des Grundes für die
-Dienstbefreiung nur noch auf sein Gesuch hin in die Armee eingeteilt.
+Wer nach Artikel 18 vom Militärdienst befreit war, wird beim Wegfall des Grundes
+für die Dienstbefreiung wieder in die Armee eingeteilt, wenn er von der Armee noch
+benötigt wird.
 Art. 20
 
 Neubeurteilung der Tauglichkeit; Neueinteilung
@@ -529,12 +572,6 @@ tärdienstleistung ausgeschlossen.
 2 Wird die Vormundschaft aufgehoben, so kann die ausgeschlossene Person auf Ge-
 
 such hin wieder zur Militärdienstleistung zugelassen werden.
-7
-
-510.10
-
-Organisation und Verwaltung
-
 3 Der Bundesrat regelt die Zuständigkeit für den Entscheid über den Ausschluss und
 
 die Wiederzulassung.
@@ -542,12 +579,25 @@ Art. 23
 
 Ausschluss wegen Konkurs und Pfändung
 
-1 Offiziere und Unteroffiziere, die in Konkurs fallen oder fruchtlos gepfändet wer-
+1 Offiziere und Unteroffiziere, die durch leichtsinniges oder betrügerisches Verhal-
 
-den, werden von der Militärdienstleistung ausgeschlossen.
-2 Der Ausschluss kann unterbleiben, wenn die Zahlungsunfähigkeit nicht auf leicht-
+ten in Konkurs fallen oder fruchtlos gepfändet werden, werden von der Militärdienstleistung ausgeschlossen.19
 
-sinniges oder betrügerisches Verhalten des Offiziers oder Unteroffiziers zurückzuführen ist.
+18
+19
+
+8
+
+Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004
+(AS 2003 3957 3969; BBl 2002 858).
+Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004
+(AS 2003 3957 3969; BBl 2002 858).
+
+510.10
+
+Militärgesetz
+
+2 ...20
 3 Fällt der Grund für den Ausschluss weg, so kann die ausgeschlossene Person wie-
 
 der zur Militärdienstleistung zugelassen werden.
@@ -600,11 +650,16 @@ satzpflicht.
 
 gelt.
 
-8
+20
+
+Aufgehoben durch Ziff. I des BG vom 4. Okt. 2002, mit Wirkung seit 1. Jan. 2004
+(AS 2003 3957 3969; BBl 2002 858).
+
+9
 
 510.10
 
-Militärgesetz
+Organisation und Verwaltung
 
 4. Abschnitt: Meldepflicht
 Art. 27
@@ -623,9 +678,9 @@ c.
 
 den Beruf und dessen Änderung.
 
-2 Der Bundesrat regelt die Meldepflicht der Auslandschweizer, der Personen, die ei-
+2 Der Bundesrat regelt die Meldepflicht der Auslandschweizer, der Personen, die
 
-nen Zivildienst leisten und der Personen, die Auslandurlaub haben.
+einen Zivildienst leisten und der Personen, die Auslandurlaub haben.
 
 Dritter Titel: Rechte und Pflichten der Angehörigen der Armee
 1. Kapitel: Allgemeine Rechte
@@ -638,11 +693,12 @@ Verfassungsmässige und gesetzliche Rechte
 Angehörigen der Armee stehen die verfassungsmässigen und gesetzlichen
 Rechte auch im Militärdienst zu.
 
-2 Einschränkungen sind nur zulässig, soweit es der Ausbildungsdienst oder der jeweilige Einsatz erfordert.
-3 Der Bundesrat oder, bei kantonalen Aufgeboten für den Ordnungsdienst, der Kan-
+2 Einschränkungen sind nur zulässig, soweit es der Ausbildungsdienst oder der je-
 
-ton erlassen die erforderlichen Bestimmungen über die Rechte und Pflichten der
-Angehörigen der Armee.6
+weilige Einsatz erfordert.
+3 Der Bundesrat erlässt Bestimmungen über die Rechte und Pflichten der Angehöri-
+
+gen der Armee.21
 Art. 29
 
 Versorgung
@@ -650,9 +706,10 @@ Versorgung
 1 Die Angehörigen der Armee erhalten im Militärdienst vom Staat Sold und Ver-
 
 pflegung. Der Staat sorgt für ihre Unterkunft und kommt für ihre Dienstreisen auf.
-2 Die Bundesversammlung erlässt die Bestimmungen über Sold, Verpflegung, Un-
+2 Die
 
-terkunft und Dienstreisen (Art. 149).
+Bundesversammlung erlässt die Bestimmungen über Sold, Verpflegung,
+Unterkunft und Dienstreisen (Art. 149).
 Art. 30
 
 Ersatz des Erwerbsausfalls
@@ -662,17 +719,18 @@ Ersatz des Erwerbsausfalls
 ausfall.
 2 Der Erwerbsersatz wird durch ein besonderes Bundesgesetz geregelt.
 
-6
+21
 
-Berichtigt von der Redaktionskommission der BVers (Art. 33 GVG - SR 171.11).
+10
 
-9
+Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004
+(AS 2003 3957 3969; BBl 2002 858).
 
 510.10
 
-Art. 31
+Militärgesetz
 
-Organisation und Verwaltung
+Art. 31
 
 Beratung und Betreuung
 
@@ -689,9 +747,9 @@ Art. 32
 
 Befehl und Gehorsam
 
-1 Die Vorgesetzten
+1 Die
 
-und die von ihnen ermächtigten Führungsgehilfen haben das
+Vorgesetzten und die von ihnen ermächtigten Führungsgehilfen haben das
 Recht, den Unterstellten in Dienstsachen Befehle zu erteilen.
 
 2 Die Angehörigen der Armee sind den Vorgesetzten gegenüber in Dienstsachen zu
@@ -711,12 +769,12 @@ diese Angelegenheiten aufgrund ihrer Bedeutung oder besonderer Vorschriften gehe
 2 Die Verschwiegenheitspflicht gilt auch nach dem Ausscheiden aus der Armee.
 
 3. Kapitel: Krankheit und Unfall
-Art. 34
+Art. 3422
 
-Militärversicherung
+Versicherung
 
 Die Versicherung der Stellungspflichtigen und der Angehörigen der Armee gegen
-Krankheit und Unfall wird durch ein besonderes Bundesgesetz geregelt.
+Krankheit und Unfall wird durch ein besonderes Bundesgesetz geregelt. Für Personenschäden richtet sich die Haftung des Bundes ausschliesslich nach diesem besonderen Gesetz.
 Art. 35
 
 Bekämpfung übertragbarer oder schwerer Krankheiten
@@ -724,11 +782,16 @@ Bekämpfung übertragbarer oder schwerer Krankheiten
 Der Bundesrat kann zur Bekämpfung übertragbarer oder schwerer Krankheiten für
 die Angehörigen der Armee obligatorische medizinische Massnahmen anordnen.
 
-10
+22
+
+Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004
+(AS 2003 3957 3969; BBl 2002 858).
+
+11
 
 510.10
 
-Militärgesetz
+Organisation und Verwaltung
 
 4. Kapitel: Rechtsschutz in nicht vermögensrechtlichen Angelegenheiten des Militärdienstes
 Art. 36
@@ -759,7 +822,7 @@ Kommandosachen
 
 1 Kommandosachen
 
-im Sinne von Artikel 3 Buchstabe d des Verwaltungsverfahrensgesetzes7 sind alle Anordnungen der militärischen Vorgesetzten. Der Bundesrat
+im Sinne von Artikel 3 Buchstabe d des Verwaltungsverfahrensgesetzes23 sind alle Anordnungen der militärischen Vorgesetzten. Der Bundesrat
 bestimmt, welche Anordnungen der eidgenössischen und der kantonalen Militärbehörden über die militärische Verwendung als Angehörige der Armee ebenfalls
 Kommandosachen sind.
 2 Die Dienstbeschwerde ist auch in Kommandosachen zulässig.
@@ -778,15 +841,15 @@ Beschwerde gegen die Beurteilung der Militärdiensttauglichkeit
 Gegen Entscheide der medizinischen Untersuchungskommissionen über die Beurteilung der Militärdiensttauglichkeit können die Angehörigen der Armee Beschwerde
 bei einer andern medizinischen Untersuchungskommission erheben. Deren Entscheid kann nicht angefochten werden.
 
-7
+23
+
+12
 
 SR 172.021
 
-11
-
 510.10
 
-Organisation und Verwaltung
+Militärgesetz
 
 Art. 40
 
@@ -794,15 +857,16 @@ Rechtsschutz in andern nicht vermögensrechtlichen Angelegenheiten
 
 1 Der Rechtsschutz in andern nicht vermögensrechtlichen Angelegenheiten, insbe-
 
-sondere bei Entscheiden nach den Artikeln 21–24 und ähnlichen verwaltungsrechtlichen Sanktionen, richtet sich nach dem Verwaltungsverfahrensgesetz vom 20. Dezember 19688 und vor kantonalen Behörden nach dem entsprechenden kantonalen
-Recht.
+sondere bei Entscheiden nach den Artikeln 21–24 und ähnlichen verwaltungsrechtlichen Sanktionen, richtet sich nach dem Verwaltungsverfahrensgesetz vom
+20. Dezember 196824 und vor kantonalen Behörden nach dem entsprechenden
+kantonalen Recht.
 2 Gegen
 
 Entscheide der Bewilligungsinstanzen für den waffenlosen Militärdienst
 (Art. 16 Abs. 2) kann beim Eidgenössischen Departement für Verteidigung, Bevölkerungsschutz und Sport und gegen dessen Entscheid beim Bundesrat Beschwerde
 erhoben werden.
 
-5. Kapitel:9 Titel und Orden ausländischer Behörden
+5. Kapitel:25 Titel und Orden ausländischer Behörden
 Art. 40a
 1 Angehörigen der Armee ist die Annahme von Titeln und Orden ausländischer Be-
 
@@ -811,6 +875,34 @@ hörden verboten.
 
 Armee Titel oder Orden besitzen, dürfen bis zu ihrer Entlassung aus der Militärdienstpflicht weder im Inland noch im Ausland die verliehenen Titel führen oder die
 Orden tragen.
+
+6. Kapitel:26 Urheberrechte
+Art. 40b
+1 Schafft ein Angehöriger der Armee in Ausübung seiner dienstlichen Tätigkeit ein
+
+Werk im Sinne des Urheberrechtsgesetzes vom 9. Oktober 199227, so stehen dem
+Bund allein die Verwendungsbefugnisse zu.
+2 Ist das Werk von grossem Nutzen für den Bund, so kann dem Angehörigen der
+
+Armee eine angemessene Entschädigung ausgerichtet werden.
+
+24
+25
+26
+27
+
+SR 172.021
+Eingefügt durch Ziff. I 5 des BG vom 23. Juni 2000 über Titel und Orden ausländischer
+Behörden, in Kraft seit 1. Febr. 2001 (AS 2001 114 117; BBl 1999 7922).
+Eingefügt durch Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004
+(AS 2003 3957 3969; BBl 2002 858).
+SR 231.1
+
+13
+
+510.10
+
+Organisation und Verwaltung
 
 Vierter Titel: Ausbildung der Armee
 1. Kapitel: Allgemeine Bestimmungen
@@ -825,29 +917,17 @@ in der Regel vor Ausbildungsdiensten zu Kadervorkursen aufgeboten.
 3 Der Bundesrat legt die Ausbildungsdienste sowie deren Dauer und Unterstellung
 
 fest; er bestimmt, wer daran teilnimmt.
-4 Bei der Aushebung und im Verlauf der Ausbildung können Befragungen zu wis-
+4 Bei der Rekrutierung und im Verlauf der Ausbildung können Befragungen zu wis-
 
 senschaftlichen Zwecken durchgeführt werden. Der Persönlichkeits- und der Datenschutz sind dabei zu wahren.
 Art. 42
 
-Dienstleistungspflicht
+Ausbildungsdienstpflicht28
 
-1 Gefreite und Soldaten leisten insgesamt höchstens 330 Tage Ausbildungsdienst.
+1 Angehörige der Mannschaft leisten insgesamt höchstens 330 Tage Ausbildungs-
 
-8
-9
-
-12
-
-SR 172.021
-Eingefügt durch Ziff. I 5 des BG vom 23. Juni 2000 über Titel und Orden ausländischer
-Behörden, in Kraft seit 1. Febr. 2001 (AS 2001 114 117; BBl 1999 7922).
-
-510.10
-
-Militärgesetz
-
-2 Der Bundesrat bestimmt die Dienstleistungen:
+dienst.29
+2 Der Bundesrat bestimmt die Ausbildungsdienste:30
 
 a.
 
@@ -857,23 +937,48 @@ b.
 
 der Angehörigen des militärischen Flugdienstes;
 
-c.
-
-der Angehörigen der Armee nach den Artikeln 13 Absatz 3 und 14;
-
+c.31 der Angehörigen der Armee nach Artikel 13 Absätze 3 und 5;
 d.
 
 der Neubürger.
 
 3 Nicht geleisteter oder nicht bestandener Dienst ist in der Regel nachzuholen.
 
-Art. 43
+Art. 4332
 
-Zusätzliche Ausbildungsdienste
+Anrechnung von Ausbildungsdiensten
 
-Der Bundesrat kann bei einer Umorganisation oder Neuausrüstung einer Formation
-zusätzliche Ausbildungsdienste anordnen und deren Dauer festsetzen. Er regelt die
-Anrechnung dieser Dienste an die Dienstleistungspflicht.
+1 Die Ausbildung und die Vorbereitungsdienste für Einsätze im In- und Ausland
+
+werden besoldet und an die Ausbildungsdienstpflicht angerechnet.
+2 Ausbildungsdienste,
+
+die im Rahmen eines vertraglichen Arbeitsverhältnisses
+geleistet und entschädigt werden, werden nicht besoldet und nicht angerechnet.
+
+28
+29
+30
+31
+32
+
+14
+
+Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004
+(AS 2003 3957 3969; BBl 2002 858).
+Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004
+(AS 2003 3957 3969; BBl 2002 858).
+Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004
+(AS 2003 3957 3969; BBl 2002 858).
+Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004
+(AS 2003 3957 3969; BBl 2002 858).
+Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004
+(AS 2003 3957 3969; BBl 2002 858).
+
+510.10
+
+Militärgesetz
+
 Art. 44
 
 Freiwillige Dienstleistungen
@@ -883,14 +988,13 @@ Freiwillige Dienstleistungen
 den, wenn dafür ein militärisches Bedürfnis besteht. Dieser Dienst gilt als Ausbildungsdienst.
 2 Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport
 
-regelt die Anrechnung an die Dienstleistungspflicht.
-Art. 45
+regelt die Anrechnung an die Ausbildungsdienstpflicht33.
+Art. 4534
 
-Anrechnung von Dienstleistungen im Ausland
+Zusätzliche Ausbildungsdienste
 
-Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport
-kann den Einsatz und die Ausbildung von Angehörigen der Armee im Ausland sowie entsprechende Vorbereitungsdienste teilweise oder ausnahmsweise ganz an die
-Dienstleistungspflicht anrechnen.
+Der Bundesrat kann bei der Umorganisation oder Neuausrüstung einer Formation
+zusätzliche Ausbildungsdienste anordnen und deren Dauer festlegen.
 Art. 46
 
 Ausbildungsziele und Ausbildungsführung
@@ -900,57 +1004,53 @@ Ausbildungsziele und Ausbildungsführung
 
 legt die Ausbildungsziele und die Ausbildungsführung für den Einsatz der Armee
 fest.
-Art. 47
+Art. 4735
 
-Lehrpersonal
+Militärisches Personal
 
-1 Das Lehrpersonal umfasst:
+1 Das militärische Personal umfasst Berufs- und Zeitmilitärs.
+2 Berufsmilitärs sind Berufsoffiziere, Berufsunteroffiziere und Berufssoldaten. In der
 
-a.
+Regel sind sie in einem unbefristeten vertraglichen Arbeitsverhältnis nach der Bundespersonalgesetzgebung angestellt.
+3 Zeitmilitärs sind Zeitoffiziere, Zeitunteroffiziere und Zeitsoldaten. Sie sind in
+einem befristeten vertraglichen Arbeitsverhältnis nach der Bundespersonalgesetzgebung angestellt.
+4 Das militärische Personal wird in den Bereichen Ausbildung, Führung und Einsatz
 
-Instruktoren und Instruktorinnen;
+der Armee verwendet. Es kann im In- oder Ausland eingesetzt werden. Wer zum
+militärischen Personal gehört, gilt als Angehöriger der Armee.
+5 Das
 
-b.
+militärische Personal wird für seine Tätigkeit besonders ausgebildet. Die
+Ausbildung kann in Zusammenarbeit mit Hochschulen und Fachhochschulen, mit
+Spezialisten sowie mit ausländischen Streitkräften erfolgen.
 
-haupt- und nebenamtliche Fachlehrer und Fachlehrerinnen;
+33
+34
+35
 
-c.
+Ausdruck gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004
+(AS 2003 3957 3969; BBl 2002 858).
+Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004
+(AS 2003 3957 3969; BBl 2002 858).
+Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004
+(AS 2003 3957 3969; BBl 2002 858).
 
-Fachleute, Referenten und Referentinnen.
-
-2 Instruktoren und Instruktorinnen sind Berufsoffiziere oder -unteroffiziere. Sie sind
-
-mit der Grund- und Kaderausbildung in Schulen und Kursen betraut. Sie können
-zudem für besondere Aufgaben eingesetzt werden. Sie sind Bedienstete des Bundes.
-13
+15
 
 510.10
 
 Organisation und Verwaltung
 
-3 Fachlehrer und Fachlehrerinnen erfüllen fachlich begrenzte Ausbildungsaufgaben;
+Art. 4836
 
-sie sind Bedienstete des Bundes oder Privatpersonen, die sich vertraglich verpflichtet haben.
-4 Fachleute, Referenten und Referentinnen erfüllen aufgrund ihrer Fachkenntnisse
+Ausbildung und Einsatz der Truppen
 
-entsprechende Ausbildungsaufgaben im Rahmen ihrer Dienstleistungspflicht.
-5 Das Lehrpersonal muss für den entsprechenden Einsatz ausgebildet sein. Der Un-
+1 Die Truppenkommandanten sind für die Ausbildung und den Einsatz der ihnen
 
-terricht in den technischen und wissenschaftlichen Bereichen kann den Eidgenössischen Technischen Hochschulen übertragen werden.
-6 Der Ausbildungschef führt das Lehrpersonal.
+unterstellten Truppen verantwortlich.
+2 Der Bundesrat regelt die Organisation der Ausbildung der Truppen.
 
-Art. 48
-
-Ausbildung und Einsatzbereitschaft der Truppen
-
-1 Die Truppenkommandanten sind für die Ausbildung und die Einsatzbereitschaft
-
-der ihnen unterstellten Truppen verantwortlich.
-2 Die Truppen, welche direkt dem Armeekommando unterstehen (Armeetruppen),
-
-werden in der Regel zur Ausbildung einem Grossen Verband oder einem Bundesamt
-zugewiesen.
-Art. 48a10
+Art. 48a37
 
 Ausbildung im Ausland oder zusammen mit ausländischen Truppen
 
@@ -982,24 +1082,13 @@ Rekrutenschule
 1 Militärdienstpflichtige bestehen die Rekrutenschule in der Regel im Jahr, in dem
 
 sie das 20. Altersjahr vollenden.
-2 Ausgehobene,
+2 Rekrutierte,
 
 welche die Rekrutenschule am Ende des Jahres, in dem sie das
-27. Altersjahr vollenden, nicht bestanden haben, sind nicht mehr militärdienstpflichtig. Der Bundesrat kann vorsehen, dass die Rekrutenschule später absolviert
-werden kann. Die Betroffenen müssen der späteren Absolvierung zustimmen.
+26. Altersjahr vollenden, nicht bestanden haben, sind nicht mehr militärdienstpflichtig. Der Bundesrat kann vorsehen, dass die Rekrutenschule später absolviert werden
+kann. Die Betroffenen müssen der späteren Absolvierung zustimmen.38
 
-3 Der Bundesrat legt die Dauer der Rekrutenschule fest.
-
-10
-
-14
-
-Eingefügt durch Ziff. I des BG vom 6. Okt. 2000, in Kraft seit 1. Sept. 2001
-(AS 2001 2264 2265; BBl 2000 477).
-
-510.10
-
-Militärgesetz
+3 Die Bundesversammlung legt die Dauer der Rekrutenschule fest (Art. 149).39
 
 Art. 50
 
@@ -1008,24 +1097,40 @@ Fachkurse
 Spezialisten und Spezialistinnen können nach der Rekrutenschule in Fachkursen
 weiter ausgebildet werden.
 
+36
+37
+38
+39
+
+16
+
+Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004
+(AS 2003 3957 3969; BBl 2002 858).
+Eingefügt durch Ziff. I des BG vom 6. Okt. 2000, in Kraft seit 1. Sept. 2001
+(AS 2001 2264 2265; BBl 2000 477).
+Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004
+(AS 2003 3957 3969; BBl 2002 858).
+Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004
+(AS 2003 3957 3969; BBl 2002 858).
+
+510.10
+
+Militärgesetz
+
 3. Kapitel: Ausbildungsdienste der Formationen
 Art. 51
 
 Wiederholungskurse
 
-1 Die Militärdienstpflichtigen leisten Wiederholungskurse. Diese werden in der Re-
+1 Die
 
-gel in den Formationen geleistet, in denen die Pflichtigen eingeteilt sind.
-2 Der Bundesrat legt Dauer und Turnus fest. Er berücksichtigt dabei insbesondere
+Militärdienstpflichtigen leisten Wiederholungskurse. Diese werden in der
+Regel in den Formationen geleistet, in denen die Pflichtigen eingeteilt sind.
 
-die Ausbildungsbedürfnisse und die Einsatzbereitschaft.
-Art. 52
+2 Die Bundesversammlung legt Dauer und Turnus fest (Art. 149). Sie berücksichtigt
 
-Besondere Kurse
-
-1 Offiziere bestehen in der Regel alle zwei Jahre einen besonderen Kurs.
-2 Bei Bedarf können auch Unteroffiziere zu besonderen Kursen aufgeboten werden.
-
+dabei insbesondere die Ausbildungsbedürfnisse und die Einsatzbereitschaft.40
+Art. 5241
 Art. 53
 
 Vorbereitungs- und Entlassungsarbeiten
@@ -1041,6 +1146,41 @@ Dienst ausserhalb der Formation
 
 Der Bundesrat kann für Angehörige der Armee mit bestimmten Funktionen besondere Ausbildungsdienste ausserhalb der Formation anordnen.
 
+3a. Kapitel:42 Erfüllung der Ausbildungsdienstpflicht ohne
+Unterbrechung
+Art. 54a
+1 Der
+
+Militärdienstpflichtige kann seine Ausbildungsdienstpflicht freiwillig ohne
+Unterbrechung erfüllen. Die Anzahl der berücksichtigten Dienstpflichtigen richtet
+sich nach dem Bedarf der Armee.
+
+2 Wer
+
+seine Ausbildungsdienstpflicht ohne Unterbrechung leistet, absolviert die
+Rekrutenschule und leistet unmittelbar danach die restlichen Diensttage ohne Unterbruch.
+
+3 Der Anteil eines Rekrutenjahrganges, der seinen Ausbildungsdienst ohne Unter-
+
+bruch leistet, darf 15 Prozent nicht überschreiten.
+
+40
+41
+42
+
+Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004
+(AS 2003 3957 3969; BBl 2002 858).
+Aufgehoben durch Ziff. I des BG vom 4. Okt. 2002, mit Wirkung seit 1. Jan. 2004
+(AS 2003 3957 3969; BBl 2002 858).
+Eingefügt durch Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004
+(AS 2003 3957 3969; BBl 2002 858).
+
+17
+
+510.10
+
+Organisation und Verwaltung
+
 4. Kapitel: Ausbildung der Unteroffiziere und der Offiziere
 Art. 55
 
@@ -1049,7 +1189,7 @@ Ausbildung zum Korporal
 1 Angehende Korporale bestehen eine Unteroffiziersschule.
 2 Die neuernannten Korporale bestehen einen Ausbildungsdienst; sie leisten ihn in
 
-der Regel in einer Rekrutenschule ihrer Truppengattung.
+der Regel in einer Rekrutenschule ihrer Truppengattung. Sie tragen die Ausbildungsund Führungsverantwortung auf ihrer Stufe.43
 3 Der Bundesrat legt die Dauer der Ausbildungsdienste fest.
 
 Art. 56
@@ -1059,14 +1199,7 @@ Ausbildung zum Leutnant
 1 Angehende Leutnants bestehen eine Offiziersschule.
 2 Die neuernannten Leutnants bestehen einen Ausbildungsdienst; sie leisten ihn in
 
-der Regel in einer Rekrutenschule ihrer Truppengattung.
-
-15
-
-510.10
-
-Organisation und Verwaltung
-
+der Regel in einer Rekrutenschule ihrer Truppengattung. Sie tragen die Ausbildungsund Führungsverantwortung auf ihrer Stufe.44
 3 Der Bundesrat legt die Dauer der Ausbildungsdienste fest.
 
 Art. 57
@@ -1080,8 +1213,8 @@ Art. 58
 Besondere Dienstleistungen
 
 Der Bundesrat regelt, welche besonderen Dienstleistungen Offiziere und Unteroffiziere zu bestehen haben; darunter fallen namentlich Kurse und Übungen im Rahmen
-der Gesamtverteidigung, Stabsarbeiten, Schiedsrichterdienste bei Übungen sowie
-Dienstleistungen zur Kontrolle von Anlagen.
+der nationalen Sicherheitskooperation45, Stabsarbeiten, Schiedsrichterdienste bei
+Übungen sowie Dienstleistungen zur Kontrolle von Anlagen.
 
 5. Kapitel: Dienst in Schulen und Kursen sowie in der
 Militärverwaltung
@@ -1092,6 +1225,23 @@ rung von Schulen und Kursen aufbieten.
 2 Sie können bei zwingendem Bedarf Angehörige der Armee zum Dienst in der Mi-
 
 litärverwaltung und deren Betrieben aufbieten.
+43
+44
+45
+
+18
+
+Zweiter Satz eingefügt durch Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004
+(AS 2003 3957 3969; BBl 2002 858).
+Zweiter Satz eingefügt durch Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004
+(AS 2003 3957 3969; BBl 2002 858).
+Ausdruck gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004
+(AS 2003 3957 3969; BBl 2002 858). Diese Änd. ist im ganzen Erlass berücksichtigt.
+
+510.10
+
+Militärgesetz
+
 3 Ein zwingender Bedarf liegt vor, wenn:
 
 a.
@@ -1105,35 +1255,29 @@ Arbeiten ein besonderes Fachwissen verlangen.
 6. Kapitel: Verwendung ausserhalb der Truppe
 Art. 60
 
-Personalreserve
+Nicht eingeteilte Angehörige der Armee46
 
-1 Angehörige der Armee, die nicht in Formationen eingeteilt worden sind, werden
+1 Angehörige der Armee mit Ausnahme der Rekruten, die nicht in Formationen
 
-der Personalreserve zugewiesen und stehen den Bundesämtern zur Verfügung. Dies
-gilt in der Regel auch für die Angehörigen der Armee, die vom Assistenz- oder vom
-Aktivdienst dispensiert sind.
+eingeteilt worden sind, stehen dem Eidgenössischen Departement für Verteidigung,
+Bevölkerungsschutz und Sport zur Verfügung.47 Dies gilt in der Regel auch für die
+Angehörigen der Armee, die vom Assistenz- oder vom Aktivdienst dispensiert sind.
 2 Sie können zu Dienstleistungen in Schulen, Kursen und in der Militärverwaltung
 
 aufgeboten werden; ausgenommen sind die Auslandschweizer.
 3 Der Bundesrat bezeichnet die Angehörigen der Armee, die nicht in eine Formation
 
 eingeteilt werden.
-
-16
-
-510.10
-
-Militärgesetz
-
 Art. 61
 
 Verwendung im Zivilschutz oder in anderen Bereichen der
-Gesamtverteidigung
+nationalen Sicherheitskooperation
 
 1 Angehörige der Armee können bei Bedarf dem Zivilschutz, den zivilen Führungs-
 
-organen der Gesamtverteidigung oder den Stützpunkt-Feuerwehren als Vorgesetzte,
-Spezialisten oder Spezialistinnen zur Verfügung gestellt werden, soweit die Bedürfnisse der Armee dies zulassen.
+organen der nationalen Sicherheitskooperation oder den Stützpunkt-Feuerwehren als
+Vorgesetzte, Spezialisten oder Spezialistinnen zur Verfügung gestellt werden, soweit
+die Bedürfnisse der Armee dies zulassen.
 2 Während der Dauer dieser Verwendung leisten sie keinen Militärdienst.
 
 7. Kapitel: Ausserdienstliche Tätigkeiten
@@ -1150,6 +1294,21 @@ Vorschriften durchgeführt werden.
 
 mit Ordonnanzmunition durchgeführten Schiessübungen.
 3 Der Bundesrat bezeichnet weitere Tätigkeiten, die der Bund unterstützt.
+
+46
+47
+
+Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004
+(AS 2003 3957 3969; BBl 2002 858).
+Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004
+(AS 2003 3957 3969; BBl 2002 858).
+
+19
+
+510.10
+
+Organisation und Verwaltung
+
 4 Der Bund führt Ausbildungskurse durch.
 
 Art. 63
@@ -1187,12 +1346,6 @@ besoldeten Schiesskurs absolvieren.
 
 und die Durchführung der Bundesübungen.
 
-17
-
-510.10
-
-Organisation und Verwaltung
-
 8. Kapitel: Vordienstliche Ausbildung
 Art. 64
 1 Der Bund unterstützt im Rahmen der bewilligten Kredite Verbände und Vereine
@@ -1203,28 +1356,75 @@ bei der Durchführung der vordienstlichen Ausbildung.
 kann vordienstliche Ausbildungskurse durchführen oder andere Organisationen damit beauftragen. Diese Kurse sind freiwillig. Das Bestehen eines solchen Kurses
 kann für die Einteilung in Truppengattungen oder für die Übertragung von bestimmten Funktionen vorausgesetzt werden.
 
+20
+
+510.10
+
+Militärgesetz
+
 Fünfter Titel: Einsatz der Armee; Polizeibefugnisse
-1. Kapitel: Einsatzarten
+1. Kapitel: Allgemeine Bestimmungen48
 Art. 65
+
+Einsatzarten49
+
 Die Armee wird für Friedensförderungsdienst, Assistenzdienst und Aktivdienst eingesetzt.
+Art. 65a50
+
+Anrechnung von Friedensförderungs- und Assistenzdienst
+an die Ausbildungsdienstpflicht
+
+1 Einsätze im Friedensförderungsdienst und im Assistenzdienst werden besoldet und
+
+an die Ausbildungsdienstpflicht angerechnet.
+2 Einsätze, die im Rahmen eines vertraglichen Arbeitsverhältnisses geleistet und
+
+entschädigt werden, werden nicht besoldet und nicht angerechnet.
+3 Bei einem grösseren Truppenaufgebot oder bei länger dauernden Einsätzen kann
+
+der Bundesrat anordnen, dass der Assistenzdienst nicht oder nur teilweise an die
+Ausbildungsdienstpflicht angerechnet wird.
 
 2. Kapitel: Friedensförderungsdienst
-Art. 6611
+Art. 6651
 
 Voraussetzungen
 
-1 Einsätze
+1 Einsätze zur Friedensförderung können auf der Grundlage eines UNO- oder OSZE-
 
-zur Friedensförderung können auf der Grundlage eines UNO- oder
-OSZE-Mandates angeordnet werden. Sie müssen den Grundsätzen der schweizerischen Aussen- und Sicherheitspolitik entsprechen.
-
+Mandates angeordnet werden. Sie müssen den Grundsätzen der schweizerischen
+Aussen- und Sicherheitspolitik entsprechen.
 2 Friedensförderungsdienst wird von schweizerischen Personen oder Truppen geleis-
 
 tet, die eigens dafür ausgebildet sind.
-3 Die Anmeldung für die Teilnahme an einer friedensunterstützenden Operation ist
+3 Die Anmeldung für die Teilnahme an einem Einsatz für Friedensförderung ist
 
-freiwillig.
-Art. 66a12
+freiwillig.52
+
+48
+49
+50
+51
+52
+
+Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004
+(AS 2003 3957 3969; BBl 2002 858).
+Eingefügt durch Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004
+(AS 2003 3957 3969; BBl 2002 858).
+Eingefügt durch Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004
+(AS 2003 3957 3969; BBl 2002 858).
+Fassung gemäss Ziff. I des BG vom 6. Okt. 2000, in Kraft seit 1. Sept. 2001
+(AS 2001 2266 2267; BBl 2000 477).
+Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004
+(AS 2003 3957 3969; BBl 2002 858).
+
+21
+
+510.10
+
+Organisation und Verwaltung
+
+Art. 66a53
 
 Bewaffnung, Einsatz
 
@@ -1234,35 +1434,22 @@ durch die Schweiz eingesetzten Personen und Truppen sowie für die Erfüllung ih
 Auftrages erforderlich ist.
 2 Die Teilnahme an Kampfhandlungen zur Friedenserzwingung ist ausgeschlossen.
 
-11
-12
-
-18
-
-Fassung gemäss Ziff. I des BG vom 6. Okt. 2000, in Kraft seit 1. Sept. 2001
-(AS 2001 2266 2267; BBl 2000 477).
-Eingefügt durch Ziff. I des BG vom 6. Okt. 2000, in Kraft seit 1. Sept. 2001
-(AS 2001 2266 2267; BBl 2000 477).
-
-510.10
-
-Militärgesetz
-
-Art. 66b13
+Art. 66b54
 
 Zuständigkeiten
 
 1 Zuständig für die Anordnung eines Einsatzes ist der Bundesrat.
-2 Der Bundesrat kann die für die Durchführung des Einsatzes notwendigen interna-
+2 Der Bundesrat kann die für die Durchführung des Einsatzes notwendigen internati-
 
-tionalen Abkommen abschliessen.
+onalen Abkommen abschliessen.
 3 Soll der Einsatz bewaffnet erfolgen, so konsultiert der Bundesrat vorgängig die
 
 Aussenpolitischen und die Sicherheitspolitischen Kommissionen beider Räte.
 4 Werden für einen bewaffneten Einsatz mehr als 100 Angehörige der Armee einge-
 
 setzt oder dauert dieser länger als drei Wochen, so muss die Bundesversammlung
-den Einsatz genehmigen. In dringenden Fällen kann der Bundesrat die Genehmigung der Bundesversammlung nachträglich einholen.
+den Einsatz genehmigen. In dringenden Fällen kann der Bundesrat die Genehmigung
+der Bundesversammlung nachträglich einholen.
 
 3. Kapitel: Assistenzdienst
 Art. 67
@@ -1304,28 +1491,39 @@ Assistenzdienst zur Erhöhung der Bereitschaft der Armee
 
 Zur Erhöhung der Bereitschaft der Armee können militärische Führungsstäbe oder
 Truppen aufgeboten werden.
-Art. 69
+53
+54
 
-Assistenzdienst zur Katastrophenhilfe im Ausland
-
-1 Bei Katastrophen im Ausland können auf Ersuchen einzelner Staaten oder interna-
-
-tionaler Organisationen Truppen zur Hilfeleistung entsandt sowie Material und Versorgungsgüter zur Verfügung gestellt werden.
-2 Assistenzdienst zur Katastrophenhilfe im Ausland ist grundsätzlich freiwillig. Für
-
-den grenznahen Raum kann er obligatorisch erklärt werden.
-13
+22
 
 Eingefügt durch Ziff. I des BG vom 6. Okt. 2000, in Kraft seit 1. Sept. 2001
 (AS 2001 2266 2267; BBl 2000 477).
-
-19
+Eingefügt durch Ziff. I des BG vom 6. Okt. 2000, in Kraft seit 1. Sept. 2001
+(AS 2001 2266 2267; BBl 2000 477).
 
 510.10
 
-Art. 70
+Militärgesetz
 
-Organisation und Verwaltung
+Art. 6955
+
+Assistenzdienst im Ausland
+
+1 Zur
+
+Unterstützung humanitärer Hilfeleistungen können auf Ersuchen einzelner
+Staaten oder internationaler Organisationen Truppen entsandt sowie Material und
+Versorgungsgüter der Armee zur Verfügung gestellt werden.
+
+2 Soweit schweizerische Interessen zu wahren sind, können Truppen zum Schutz
+
+von Personen und besonders schutzwürdigen Sachen im Ausland eingesetzt werden.
+Der Bundesrat bestimmt die Art der Bewaffnung.
+3 Der
+
+Assistenzdienst im Ausland ist freiwillig. Zur Unterstützung humanitärer
+Hilfeleistungen im grenznahen Raum kann er obligatorisch erklärt werden.
+Art. 70
 
 Aufgebot und Zuweisung
 
@@ -1369,10 +1567,22 @@ Personals
 1 Die Angehörigen der Armee haben im Assistenzdienst grundsätzlich die gleichen
 
 Rechte und Pflichten wie im Ausbildungsdienst.
-2 Der Assistenzdienst wird in der Regel an die Dienstleistungspflicht angerechnet.
+2 ...56
 
-Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport
-regelt die Ausnahmen.
+55
+56
+
+Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004
+(AS 2003 3957 3969; BBl 2002 858).
+Aufgehoben durch Ziff. I des BG vom 4. Okt. 2002, mit Wirkung seit 1. Jan. 2004
+(AS 2003 3957 3969; BBl 2002 858).
+
+23
+
+510.10
+
+Organisation und Verwaltung
+
 3 Der Beizug des erforderlichen Personals des Bundes wird aufgrund des Dienst-
 
 rechts, jener des Personals von Institutionen ausserhalb der Bundesverwaltung vertraglich geregelt.
@@ -1389,13 +1599,6 @@ Besondere Bestimmungen
 1 Für den Assistenzdienst werden soweit möglich Truppen eingesetzt, die sich im
 
 Dienst befinden.
-
-20
-
-510.10
-
-Militärgesetz
-
 2 Angehörige der Armee können zu Vorbereitungs- und Entlassungsarbeiten aufge-
 
 boten werden.
@@ -1431,45 +1634,46 @@ die Schweiz und ihre Bevölkerung zu verteidigen (Landesverteidigungsdienst);
 b.
 
 die zivilen Behörden bei der Abwehr von schwerwiegenden Bedrohungen
-der inneren Sicherheit zu unterstützen (Ordnungsdienst).
+der inneren Sicherheit zu unterstützen (Ordnungsdienst);
 
+c.57 bei steigender Bedrohung den Ausbildungsstand der Armee zu erhöhen.
 2 Während des Aktivdienstes können Truppen auch Aufgaben des Assistenzdienstes
 
 und des Friedensförderungsdienstes wahrnehmen.
+
+57
+
+24
+
+Eingefügt durch Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004
+(AS 2003 3957 3969; BBl 2002 858).
+
+510.10
+
+Militärgesetz
+
 Art. 77
 
 Zuständigkeit
 
 1 Die Bundesversammlung ordnet den Aktivdienst an und bietet die Armee oder
 
-Teile davon auf (Mobilmachung).
+Teile davon auf.58
 2 Sie kann den Bundesrat ermächtigen, im Rahmen einer festgelegten Höchstgrenze
 
 zusätzliche Truppen aufzubieten und Wiederaufgebote anzuordnen.
 3 Sind die Räte nicht versammelt, so kann der Bundesrat in dringlichen Fällen den
 
-Aktivdienst und die Mobilmachung der Armee anordnen. Bietet er mehr als 2000
-Angehörige der Armee auf oder dauert der Einsatz länger als drei Wochen, so beruft
-er unverzüglich die Bundesversammlung ein; diese entscheidet über die Aufrechterhaltung der Massnahme.
+Aktivdienst anordnen. Bietet er mehr als 4000 Angehörige der Armee auf oder
+dauert der Einsatz voraussichtlich länger als drei Wochen, so verlangt er die unverzügliche Einberufung der Bundesversammlung; diese entscheidet über die Aufrechterhaltung der Massnahme.59
 4 Der Bundesrat kann die Pikettstellung von Truppen anordnen. Bei angeordneter
 
 Pikettstellung haben sich die betroffenen Angehörigen der Armee für die Erfüllung
-der Aufgaben bereitzuhalten, die ihnen für den Fall der Mobilmachung zugewiesen
-sind.
+der Aufgaben bereitzuhalten, die ihnen zugewiesen sind.60
 5 Der Bundesrat entscheidet über die Entlassung von Truppen.
-6 Vorbehalten
-
-bleibt die Zuständigkeit der Kantone für den Ordnungsdienst
-
-(Art. 83).
-
-21
-
-510.10
+6 ...61
 
 Art. 78
-
-Organisation und Verwaltung
 
 Vereidigung
 
@@ -1480,9 +1684,9 @@ Art. 79
 
 Pflichten der Kantone, Gemeinden und Privatpersonen
 
-1 Der Bundesrat regelt die Pflichten der Kantone, Gemeinden und Privatpersonen
+1 Der Bundesrat regelt die Pflichten der Kantone, Gemeinden und Privatpersonen bei
 
-bei Pikettstellung und Mobilmachung.
+Pikettstellung und Mobilmachung.
 2 Er kann in einer schwerwiegenden Notlage als letztes Mittel alle Schweizer ver-
 
 pflichten, sich dem Land zur Verfügung zu stellen und, soweit es in ihren Kräften
@@ -1495,6 +1699,27 @@ Requisition und Unbrauchbarmachung
 
 Erfüllung der militärischen Aufträge sein bewegliches und unbewegliches Eigentum
 den Militärbehörden und der Truppe zur Verfügung zu stellen. Diese Pflicht gilt bereits für die notwendigen Vorbereitungen in Friedenszeiten.
+
+58
+59
+60
+61
+
+Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004
+(AS 2003 3957 3969; BBl 2002 858).
+Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004
+(AS 2003 3957 3969; BBl 2002 858).
+Fassung des zweiten Satzes gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan.
+2004 (AS 2003 3957 3969; BBl 2002 858).
+Aufgehoben durch Ziff. I des BG vom 4. Okt. 2002, mit Wirkung seit 1. Jan. 2004
+(AS 2003 3957 3969; BBl 2002 858).
+
+25
+
+510.10
+
+Organisation und Verwaltung
+
 2 Militärbehörden und Truppe dürfen von der Requisition nur soweit Gebrauch ma-
 
 chen, als es ihre Aufträge unbedingt erfordern und sie diese nicht mit eigenen Mitteln erfüllen können.
@@ -1524,8 +1749,7 @@ die militärischen Anstalten und Betriebe.
 
 2 Im militärischen Betrieb verfügen die Militärbehörden über das Personal und das
 
-Material der Unternehmen; sie tragen den Bedürfnissen der Gesamtverteidigung
-Rechnung.
+Material der Unternehmen; sie tragen den Bedürfnissen der nationalen Sicherheitskooperation Rechnung.
 3 Die Militärbehörden können anordnen, dass neue Einrichtungen erstellt oder be-
 
 stehende zerstört werden.
@@ -1533,21 +1757,16 @@ stehende zerstört werden.
 
 sonal, das nicht militärdienstpflichtig ist, darf seinen Dienst nicht verlassen. Der
 Bundesrat kann Bestimmungen über das Dienstverhältnis dieses Personals erlassen.
+5 Der Bund leistet den Unternehmen für den Schaden, der ihnen aus dem militäri-
 
-22
-
-510.10
-
-Militärgesetz
-
-5 Der Bund leistet den Unternehmen für den Schaden, der ihnen aus dem militärischen Betrieb entsteht, angemessene Entschädigung.
-
-Art. 8214
+schen Betrieb entsteht, angemessene Entschädigung.
+Art. 8262
 
 Dauer der Militärdienstpflicht
 
 Im Landesverteidigungsdienst kann der Bundesrat das Alter für die Entlassung aus
-der Militärdienstpflicht verschieben. Er trägt dabei den Bedürfnissen der Gesamtverteidigung Rechnung.
+der Militärdienstpflicht verschieben. Er trägt dabei den Bedürfnissen der nationalen
+Sicherheitskooperation Rechnung.
 Art. 83
 
 Ordnungsdienst
@@ -1556,24 +1775,26 @@ Ordnungsdienst
 
 zivilen Behörden zur Abwehr schwerwiegender Bedrohungen der inneren Sicherheit
 nicht mehr ausreichen.
-2 Der Ordnungsdienst wird angeordnet:
 
-a.
+62
 
-von der Bundesversammlung oder in dringlichen Fällen vom Bundesrat nach
-Artikel 77 Absatz 3;
+26
 
-b.
+Fassung gemäss Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Mai 2001
+(AS 2001 1079 1080; BBl 2000 330).
 
-von den Kantonen für den Einsatz ihrer Truppen auf eigenem Hoheitsgebiet.
+510.10
 
+Militärgesetz
+
+2 Der Ordnungsdienst wird von der Bundesversammlung oder in dringlichen Fällen
+
+vom Bundesrat nach Artikel 77 Absatz 3 angeordnet.63
 3 Die zivile Behörde bestimmt den Auftrag für den Einsatz nach Rücksprache mit
 
 dem Eidgenössischen Departement für Verteidigung, Bevölkerungsschutz und Sport
-oder dem Oberbefehlshaber der Armee, bei kantonalen Aufgeboten nach Rücksprache mit der kantonalen Militärdirektion.
-4 Erlässt der Kanton das Aufgebot, so trägt er die Kosten des Einsatzes. Der Bundes-
-
-rat entscheidet über eine Kostenbeteiligung des Bundes.
+oder dem Oberbefehlshaber der Armee.64
+4 ...65
 5 Die Kantone können beantragen, dass der Bund Truppen zum Ordnungsdienst auf-
 
 bietet.
@@ -1596,18 +1817,6 @@ Wahl; Stellvertretung
 
 vorgesehen oder erlassen ist. Sie entscheidet über seine Verabschiedung.
 2 Bis zur Wahl des Generals regelt der Bundesrat den Oberbefehl.
-
-14
-
-Fassung gemäss Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Mai 2001
-(AS 2001 1079 1080; BBl 2000 330).
-
-23
-
-510.10
-
-Organisation und Verwaltung
-
 3 Der Bundesrat bestimmt auf Antrag des Generals dessen Stellvertreter und ernennt
 
 den Generalstabschef.
@@ -1626,13 +1835,30 @@ Mitwirkung
 
 Der Bundesrat hört den General zu Entscheiden an, welche die Landesverteidigung
 betreffen; dieser kann dem Bundesrat Antrag stellen.
+
+63
+64
+65
+
+Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004
+(AS 2003 3957 3969; BBl 2002 858).
+Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004
+(AS 2003 3957 3969; BBl 2002 858).
+Aufgehoben durch Ziff. I des BG vom 4. Okt. 2002, mit Wirkung seit 1. Jan. 2004
+(AS 2003 3957 3969; BBl 2002 858).
+
+27
+
+510.10
 Art. 88
+
+Organisation und Verwaltung
 
 Gliederung der Armee
 
-1 Der General kann die Gliederung der Armee nach den Erfordernissen der Lage än-
+1 Der General kann die Gliederung der Armee nach den Erfordernissen der Lage
 
-dern.
+ändern.
 2 Die Bildung und Auflösung von Grossen Verbänden bedürfen der Genehmigung
 
 des Bundesrates.
@@ -1641,9 +1867,10 @@ Art. 89
 Übertragung und Entzug von Kommandos
 
 1 Der General kann Kommandos übertragen und entziehen.
-2 Der Bundesrat regelt die beamtenrechtliche Stellung der Betroffenen. Er ist dabei,
 
-unter Vorbehalt der vermögensrechtlichen Ansprüche, nicht an die personalrechtlichen Bestimmungen gebunden.
+2 Der Bundesrat regelt die personalrechtliche Stellung der Betroffenen.66 Er ist
+dabei, unter Vorbehalt der vermögensrechtlichen Ansprüche, nicht an die personalrechtlichen Bestimmungen gebunden.
+
 Art. 90
 
 Unterstellung von Verwaltungseinheiten
@@ -1664,12 +1891,6 @@ Art. 92
 die zur Erfüllung ihrer Aufgaben erforderlich sind.
 2 Die Truppe darf im Rahmen ihrer Polizeibefugnisse:
 
-24
-
-510.10
-
-Militärgesetz
-
 a.
 
 Personen anhalten und ihre Identität feststellen, von bestimmten Orten wegweisen oder fernhalten, befragen, durchsuchen und bis zum Eintreffen der
@@ -1681,14 +1902,24 @@ Sachen kontrollieren und wenn nötig beschlagnahmen;
 
 c.
 
-in einer den Umständen angemessenen Weise unmittelbaren Zwang ausüben,
-wo weniger schwerwiegende Mittel nicht ausreichen.
+in einer den Umständen angemessenen Weise unmittelbaren Zwang ausüben, wo weniger schwerwiegende Mittel nicht ausreichen.
 
 3 Sie darf im Rahmen ihrer Polizeibefugnisse die Waffe einsetzen:
 
 a.
 
+66
+
+28
+
 in Notwehr und im Notstand;
+
+Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004
+(AS 2003 3957 3969; BBl 2002 858).
+
+510.10
+
+Militärgesetz
 
 b.
 
@@ -1699,121 +1930,23 @@ als letztes Mittel zur Erfüllung eines Schutz- oder Bewachungsauftrags, soweit 
 für den Ausbildungsdienst und für den Einsatz der Armee im einzelnen. Er berücksichtigt dabei die Art des Auftrags und den Ausbildungsstand der Truppe.
 
 Sechster Titel: Organisation der Armee
-1. Kapitel: Elemente und Gliederung der Armee
+1. Kapitel:67 Zuständigkeiten
 Art. 93
+1 Die Bundesversammlung erlässt die Grundsätze über die Organisation der Armee,
 
-Elemente
+legt die Gliederung der Armee fest und bestimmt die Truppengattungen, Berufsformationen und Dienstzweige (Art. 149).
+2 Sie kann ihre Befugnisse dem Bundesrat und dem Eidgenössischen Departement
 
-1 Die Armee umfasst Truppengattungen und Dienstzweige.
-2 Die Generalstabsoffiziere bilden das Korps der Generalstabsoffiziere.
+für Verteidigung, Bevölkerungsschutz und Sport übertragen.
+3 Die Unterstellung von Teilen der Armee unter andere Departemente als das Eidge-
 
-Art. 94
+nössische Departement für Verteidigung, Bevölkerungsschutz und Sport bedarf der
+Zustimmung der Bundesversammlung (Art. 149).
+Art. 94–95
+Aufgehoben
 
-Gliederung
-
-Die Armee gliedert sich in:
-a.
-
-den Armeestab;
-
-b.
-
-die Grossen Verbände (Korps, Divisionen, Brigaden);
-
-c.
-
-die Truppenkörper (Regimenter, Mobilmachungsplätze, Bataillone, Abteilungen, Geschwader, Flieger- und Fliegerabwehrpark, Betriebsgruppen);
-
-d.
-
-die Truppeneinheiten (Armeestabsteile, Kompanien, Batterien, Kolonnen,
-Staffeln).
-
-Art. 95
-
-Zuständigkeiten
-
-1 Die Bundesversammlung legt fest (Art. 149):
-
-a.
-
-die Truppengattungen und Dienstzweige;
-
-b.
-
-die Zahl der Grossen Verbände;
-
-c.
-
-die Grundsätze über die Organisation der Armee.
-
-25
-
-510.10
-
-Organisation und Verwaltung
-
-2 Die
-
-Bundesversammlung kann ihre Befugnisse dem Bundesrat übertragen
-(Art. 149).
-
-3 Der Bundesrat legt fest:
-
-a.
-
-die Gliederung der Grossen Verbände;
-
-b.
-
-die Zahl der eidgenössischen Truppenkörper;
-
-c.
-
-die Zahl der Formationen (Stäbe oder Truppeneinheiten);
-
-d.
-
-im Einvernehmen mit den Kantonen die von ihnen zu stellenden und zu verwaltenden Truppenkörper und Formationen.
-
-4 Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport
-
-regelt die Gliederung der Truppenkörper und der Formationen.
-5 Die Gruppe für Generalstabsdienste gleicht die Bestände in der ganzen Armee aus;
-
-bei kantonalen Truppen besorgt sie den Ausgleich im Einvernehmen mit den betreffenden Kantonen.
-
-2. Kapitel: Stäbe
-Art. 96
-
-Stäbe des Bundesrates
-
-1 Der Bundesrat verfügt über Stäbe, die ihn bei der Erfüllung seiner Aufgaben unter-
-
-stützen. Diese Stäbe unterstehen nicht der Befehlsgewalt der Armee.
-2 Der Bundesrat regelt Aufgaben,
-
-Organisation, Ausbildung und Aufgebot seiner
-
-Stäbe.
-3 Die
-
-Angehörigen der Stäbe des Bundesrates haben die gleichen Rechte und
-Pflichten wie alle Angehörigen der Armee.
-Art. 97
-
-Armeestab
-
-1 Der Armeestab ist dem General unterstellt.
-2 Solange kein General gewählt ist, leitet der Generalstabschef den Armeestab.
-3 Der Bundesrat regelt Aufgaben, Organisation und Aufgebot des Armeestabs.
-
-Art. 98
-
-Stäbe der Grossen Verbände und der Truppenkörper
-
-Den Kommandanten der Grossen Verbände und der Truppenkörper ist je ein Stab
-unterstellt.
+2. Kapitel:68 ...
+Art. 96–98
 
 3. Kapitel: Nachrichtendienst; Dienst für militärische Sicherheit
 Art. 99
@@ -1823,35 +1956,46 @@ Nachrichtendienst
 1 Der Nachrichtendienst hat zur Aufgabe, sicherheitspolitisch bedeutsame Informa-
 
 tionen über das Ausland zu beschaffen, auszuwerten und zu verbreiten.
-26
-
-510.10
-
-Militärgesetz
-
 2 Er ist befugt, Personendaten, mit Einschluss von besonders schützenswerten Per-
 
 sonendaten und von Persönlichkeitsprofilen, zu bearbeiten, gegebenenfalls ohne
 Wissen der betroffenen Personen, soweit und solange es seine Aufgaben erfordern.
+67
+68
+
+Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004
+(AS 2003 3957 3969; BBl 2002 858).
+Aufgehoben durch Ziff. I des BG vom 4. Okt. 2002, mit Wirkung seit 1. Jan. 2004
+(AS 2003 3957 3969; BBl 2002 858).
+
+29
+
+510.10
+
+Organisation und Verwaltung
+
 Er kann im Einzelfall Personendaten in Abweichung von den datenschutzrechtlichen
 Bestimmungen ins Ausland weitergeben.
+2bis Er kann Informationen über Personen in der Schweiz, die bei Gelegenheit seiner
+Tätigkeit nach Absatz 1 anfallen und für die innere Sicherheit oder die Strafverfolgung von Bedeutung sein können, dem Bundesamt für Polizei weiterleiten.69
 3 Der Bundesrat regelt:
 
 a.
 
 die Aufgaben des Nachrichtendienstes im einzelnen, dessen Organisation sowie den Datenschutz;
 
-b.
-
-die Tätigkeit des Nachrichtendienstes im Assistenz- und im Aktivdienst;
-
-c.
-
-die Zusammenarbeit des Nachrichtendienstes mit ausländischen Diensten;
-
+b.70 die Tätigkeit des Nachrichtendienstes im Friedensförderungs-, Assistenzund Aktivdienst;
+c.71 die Zusammenarbeit des Nachrichtendienstes mit interessierten Stellen von
+Bund und Kantonen sowie mit ausländischen Diensten;
 d.
 
 die Ausnahmen von den Vorschriften über die Registrierung von Datensammlungen, wenn diese die Informationsbeschaffung gefährden würde.
+
+4 Der Quellenschutz muss in jedem Fall gewährleistet werden.72
+5 Der
+
+Nachrichtendienst untersteht unmittelbar dem Chef des Departements für
+Verteidigung, Bevölkerungsschutz und Sport.73
 
 Art. 100
 
@@ -1863,21 +2007,49 @@ a.
 
 Er beurteilt die militärische Sicherheitslage.
 
-b.
+b.74 Er sorgt für den Schutz von militärischen Informationen und Objekten sowie
+die Informatiksicherheit.
 
-Er schützt militärische Informationen und Objekte.
+69
+70
+71
+72
+73
+74
+75
+
+30
 
 c.
 
 Er erfüllt kriminal- und sicherheitspolizeiliche Aufgaben im Armeebereich.
 
-d.
+d.75
 
-Er trifft Massnahmen zur präventiven Sicherung der Armee vor Spionage,
-Sabotage und andern rechtswidrigen Handlungen und beschafft Nachrichten,
-wenn seine Angehörigen zu Assistenz- oder zu Aktivdienst aufgeboten sind.
+Soweit die Armee zu Friedensförderungs-, Assistenz- oder Aktivdienst aufgeboten ist, trifft er zu deren Schutz vor Spionage, Sabotage und weiteren
+rechtswidrigen Handlungen präventive Massnahmen und beschafft die dafür
+erforderlichen Nachrichten.
+
+Eingefügt durch Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004
+(AS 2003 3957 3969; BBl 2002 858).
+Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004
+(AS 2003 3957 3969; BBl 2002 858).
+Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004
+(AS 2003 3957 3969; BBl 2002 858).
+Eingefügt durch Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004
+(AS 2003 3957 3969; BBl 2002 858).
+Eingefügt durch Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004
+(AS 2003 3957 3969; BBl 2002 858).
+Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004
+(AS 2003 3957 3969; BBl 2002 858).
+Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004
+(AS 2003 3957 3969; BBl 2002 858).
+
+Militärgesetz
 
 e.
+
+510.10
 
 Er schützt die Mitglieder des Bundesrates, den Bundeskanzler und weitere
 Personen, wenn seine Angehörigen zu Assistenz- oder zu Aktivdienst aufgeboten sind.
@@ -1908,33 +2080,54 @@ d.
 für den Fall des Assistenz- oder des Aktivdienstes die Ausnahmen von den
 Vorschriften über die Registrierung der Datensammlungen, wenn diese die
 Informationsbeschaffung gefährden würde;
-27
-
-510.10
 
 e.
 
-Organisation und Verwaltung
-
-die Personensicherheitsprüfungen bis zum Inkrafttreten eines Gesetzes in
-diesem Bereich.
+...76
 
 4. Kapitel: Berufsformationen
-Art. 101
-1 Das Überwachungsgeschwader und das Festungswachtkorps sind Berufsformatio-
+Art. 10177
+1 Berufsformationen können zur Erfüllung der folgenden Aufgaben gebildet werden,
 
-nen der Armee. Die Angehörigen dieser Formationen sind Bedienstete des Bundes.
-2 Das Überwachungsgeschwader wirkt insbesondere mit bei der Wahrung der Luft-
+wenn die Bildung von Milizformationen zur Erfüllung dieser Aufträge nicht möglich
+ist:
 
-hoheit (Luftpolizei), bei der Ausbildung der Militärpiloten sowie bei der Durchführung des militärischen Luftrettungsdienstes.
-3 Dem Festungswachtkorps obliegt insbesondere die Überwachung,
+76
+77
 
-der Unterhalt
+a.
 
-und die Verwaltung militärischer Anlagen.
-4 Der Bundesrat regelt die Aufgaben und die Organisation dieser Formationen sowie
+Wahrung der Lufthoheit sowie Durchführung von Transporten und Rettungen mit militärischen Luftfahrzeugen;
 
-die Rechtsstellung ihrer Angehörigen im einzelnen.
+b.
+
+Sicherstellung der Betriebsbereitschaft von zivilen Führungsanlagen und von
+militärischen Anlagen;
+
+c.
+
+kriminal- und sicherheitspolizeiliche Aufgaben im Armeebereich;
+
+d.
+
+Rettungs-, Aufklärungs-, Kampf- und Schutzaufträge, für die eine sofortige
+Verfügbarkeit oder eine spezielle Ausbildung erforderlich ist.
+
+Aufgehoben durch Ziff. I des BG vom 4. Okt. 2002, mit Wirkung seit 1. Jan. 2004
+(AS 2003 3957 3969; BBl 2002 858).
+Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004
+(AS 2003 3957 3969; BBl 2002 858).
+
+31
+
+510.10
+
+Organisation und Verwaltung
+
+2 Die Angehörigen der betreffenden Formationen können auch im Bereich der Aus-
+
+bildung eingesetzt werden.
+3 Sie werden als militärisches Personal angestellt.
 
 5. Kapitel: Vorgesetzte
 Art. 102
@@ -1943,10 +2136,10 @@ Grade
 
 1 In der Armee gibt es folgende Grade:
 
-a.
-
-Gefreiter;
-
+a.78 Mannschaft:
+1. Rekrut,
+2. Soldat,
+3. Gefreiter;
 b.
 
 Unteroffiziere:
@@ -1964,6 +2157,8 @@ Offiziere:
 Brigadier, Divisionär, Korpskommandant,
 5. Oberbefehlshaber der Armee: General.
 
+1bis Der Bundesrat kann weitere Grade für die Mannschaft und die Unteroffiziere
+einführen.79
 2 Wer einen Grad bekleidet hat, behält ihn, auch wenn er die Funktion nicht mehr
 
 innehat.
@@ -1974,21 +2169,27 @@ Beförderungen und Ernennungen
 1 Beförderungen und Ernennungen werden nach Bedarf und Eignung vorgenommen.
 
 Der Bundesrat legt die Voraussetzungen und die Zuständigkeiten fest.
+2 ...80
+3 Die Militärbehörden sind ermächtigt, für die Abklärung der Eignung eines Anwär-
 
-28
+ters oder einer Anwärterin bei Bedarf polizeiliche Führungsberichte einzuholen.
+78
+79
+80
+
+32
+
+Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004
+(AS 2003 3957 3969; BBl 2002 858).
+Eingefügt durch Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004
+(AS 2003 3957 3969; BBl 2002 858).
+Aufgehoben durch Ziff. I des BG vom 4. Okt. 2002, mit Wirkung seit 1. Jan. 2004
+(AS 2003 3957 3969; BBl 2002 858).
 
 510.10
 
 Militärgesetz
 
-2 Die
-
-Kantone befördern und ernennen die Kommandanten und Offiziere ihrer
-Truppen.
-
-3 Die Militärbehörden sind ermächtigt, für die Abklärung der Eignung eines Anwär-
-
-ters oder einer Anwärterin bei Bedarf polizeiliche Führungsberichte einzuholen.
 4 Beförderungen und Ernennungen, die diesem Gesetz oder seinen Ausführungsbe-
 
 stimmungen widersprechen, können für ungültig erklärt werden.
@@ -2006,10 +2207,9 @@ wie die Offiziere in gleicher Funktion.
 3 Der Bundesrat bestimmt die Funktionen, die übertragen werden können, und regelt
 
 die Voraussetzungen für die Ernennung.
-4 Wird
+4 Wird die Offiziersfunktion nicht mehr ausgeübt, so wird die Ernennung zum Fach-
 
-die Offiziersfunktion nicht mehr ausgeübt, so wird die Ernennung zum
-Fachoffizier in der Regel belassen. Der Bundesrat legt die Ausnahmen fest.
+offizier in der Regel belassen. Der Bundesrat legt die Ausnahmen fest.
 
 Siebter Titel: Ausrüstung der Armee
 1. Kapitel: Allgemeine Bestimmungen
@@ -2039,29 +2239,34 @@ Beschaffung des Materials
 Korps- und das übrige Armeematerial. Der Bundesrat kann im Einvernehmen mit
 den Kantonen weitere Gegenstände der persönlichen Ausrüstung bezeichnen, die
 vom Bund zu beschaffen sind.
-2 Die Kantone beschaffen die übrigen Gegenstände der persönlichen Ausrüstung der
+2 Die Kantone beschaffen die übrigen Gegenstände der persönlichen Ausrüstung und
 
-kantonalen und eidgenössischen Truppen und liefern sie dem Bund ab. Der Bundesrat erlässt dafür Vorschriften.
+liefern sie dem Bund ab.81 Der Bundesrat erlässt dafür Vorschriften.
 3 Der Bundesrat bestimmt die Entschädigung, die der Bund den Kantonen für die
 
 Beschaffung der persönlichen Ausrüstung leistet.
 
-29
+81
+
+Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004
+(AS 2003 3957 3969; BBl 2002 858).
+
+33
 
 510.10
-
 Art. 107
 
 Organisation und Verwaltung
 
 Verfügungsberechtigung
 
-1 Der Bund verfügt über die persönliche Ausrüstung, das Korps- und das übrige Ar-
+1 Der
 
-meematerial.
-2 Die Kantone verfügen darüber, wenn sie Truppen aufbieten; vorbehalten bleiben
+Bund verfügt über die persönliche Ausrüstung, das Korps- und das übrige
+Armeematerial.
 
-die Rechte des Bundes.
+2 ...82
+
 Art. 108
 
 Vorrat
@@ -2088,7 +2293,9 @@ Grundsätze
 1 Die Angehörigen der Armee werden vom Bund unentgeltlich ausgerüstet.
 2 Die Kantone sorgen für Unterhalt und Ersatz der persönlichen Ausrüstung. Das
 
-Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport erlässt dafür Vorschriften. Der Bund vergütet den Kantonen die entsprechenden Kosten.
+Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport
+erlässt dafür Vorschriften. Der Bund vergütet den Kantonen die entsprechenden
+Kosten.
 3 Der Bundesrat regelt Instandstellung, Ersatz und Hinterlegung der persönlichen
 
 Ausrüstung. Er bestimmt, wie weit sich die Angehörigen der Armee an den Kosten
@@ -2110,15 +2317,20 @@ Aufbewahrung und Unterhalt
 
 haltung der persönlichen Ausrüstung sowie für den Ersatz unbrauchbar gewordener
 Gegenstände.
-2 Verletzen Angehörige der Armee diese Pflichten oder missbrauchen sie die Ausrü-
+82
 
-stung, so kann ihnen diese abgenommen werden.
-30
+34
+
+Aufgehoben durch Ziff. I des BG vom 4. Okt. 2002, mit Wirkung seit 1. Jan. 2004
+(AS 2003 3957 3969; BBl 2002 858).
 
 510.10
 
 Militärgesetz
 
+2 Verletzen Angehörige der Armee diese Pflichten oder missbrauchen sie die Ausrü-
+
+stung, so kann ihnen diese abgenommen werden.
 Art. 113
 
 Inspektionspflicht
@@ -2131,9 +2343,7 @@ Eigentum und Verwendung
 1 Die persönliche Ausrüstung bleibt Eigentum des Bundes. Sie darf von den Ange-
 
 hörigen der Armee nicht veräussert oder verpfändet werden.
-2 Der Bundesrat bezeichnet die Gegenstände der persönlichen Ausrüstung, die im
-
-Zivilschutz weiterzuverwenden sind.
+2 ...83
 3 Er bezeichnet die Gegenstände der persönlichen Ausrüstung, die den Angehörigen
 
 der Armee zu Eigentum überlassen werden.
@@ -2148,67 +2358,68 @@ Art. 115
 materials und des übrigen Armeematerials sowie die Vergütung des Bundes an die
 Kosten der Kantone.
 2 Das Korpsmaterial ist so zu lagern, dass es von der Truppe leicht behändigt werden
-kann. Der Generalstabschef bestimmt die Einzelheiten.
+
+kann. Die Armeeführung bestimmt die Einzelheiten.84
 
 Achter Titel: Armeeleitung und Militärverwaltung
 1. Kapitel: Leitung des Militärwesens
-Art. 116
+Art. 11685
 
 Oberste Leitung
 
-1 Der Bundesrat hat die oberste Leitung des Militärwesens.
-2 Er lässt sie vom Eidgenössischen Departement für Verteidigung, Bevölkerungs-
+1 Der Bundesrat hat die oberste Leitung des Militärwesens. Soweit er sie nicht selber
 
-schutz und Sport besorgen.
-3 Dieses stellt die Mitsprache der obersten Truppenkommandanten in allen grundle-
+wahrnimmt, wird sie vom Eidgenössischen Departement für Verteidigung, Bevölkerungsschutz und Sport ausgeübt.
 
-genden Fragen der Landesverteidigung sicher.
-4 Der Bundesrat regelt die Einzelheiten.
+83
+84
+85
 
-Art. 117
+Aufgehoben durch Ziff. I des BG vom 4. Okt. 2002, mit Wirkung seit 1. Jan. 2004
+(AS 2003 3957 3969; BBl 2002 858).
+Fassung des zweiten Satzes gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan.
+2004 (AS 2003 3957 3969; BBl 2002 858).
+Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004
+(AS 2003 3957 3969; BBl 2002 858).
 
-Höhere Stabsoffiziere und Rüstungschef
-
-Der Bundesrat regelt die dienst- und personalrechtliche Stellung der höheren Stabsoffiziere und des Rüstungschefs.
-
-31
+35
 
 510.10
 
 Organisation und Verwaltung
 
+2 Der Bundesrat bestimmt die Armeeführung und legt deren Aufgaben fest. Vorbe-
+
+halten bleiben die Artikel 84–91.
+Art. 11786
+
 2. Kapitel: Bund und Kantone
-Art. 118
+Art. 11887
 
 Oberaufsicht
 
-Das Militärwesen ist Sache der Kantone, soweit es ihnen übertragen ist. Der Bund
-hat die Oberaufsicht.
-Art. 119
+Das Militärwesen ist Sache des Bundes sowie der Kantone, soweit es ihnen übertragen ist. Der Bund hat die Oberaufsicht.
+Art. 11988
 
-Kantonale und eidgenössische Formationen
+Nationale Sicherheitskooperation
 
-1 Die Kantone stellen in der Regel Truppeneinheiten und Stäbe der Füsilierbataillo-
+1 Der Bundesrat sorgt für eine umfassende und flexible Kooperation zwischen der
 
-ne.
-2 Wo die Bestände einzelner Kantone zur Bildung ganzer Bataillone oder Formatio-
+Armee und den Zivilbehörden, die für die Sicherheit im Inland zuständig sind.
+2 Er koordiniert die zivilen und militärischen Massnahmen für die Prävention und
 
-nen nicht ausreichen, bestimmt der Bundesrat im Einvernehmen mit den betroffenen
-Kantonen deren Zusammensetzung.
-3 Der Bund teilt den Kantonen die Militärdienstpflichtigen zu, die sie für ihre For-
+Bekämpfung von Bedrohungen strategischer Bedeutung sowie für die Bewältigung
+von Katastrophen und anderen Notlagen grossen Ausmasses.
+3 Er stellt die Ausbildung und Information sowie die laufende Überprüfung der
 
-mationen benötigen.
-4 Er bildet alle nicht von den Kantonen gestellten Truppeneinheiten, Truppenkörper
+Wirksamkeit der Massnahmen in Zusammenarbeit mit den Kooperationspartnern
+sicher.
+Art. 12089
 
-und Stäbe.
-Art. 120
+Rekrutierungsorganisation
 
-Aushebungszonen und -kreise
-
-1 Der Bundesrat teilt das Gebiet der Eidgenossenschaft in Aushebungszonen und
-
-diese in Aushebungskreise ein.
-2 Vor der Festlegung der Aushebungskreise sind die Kantone anzuhören.
+1 Der Bundesrat regelt die Organisation der Rekrutierung.
+2 Er hört vorgängig die Kantone an.
 
 Art. 121
 
@@ -2225,23 +2436,31 @@ Art. 122
 Entlassungsinspektion
 
 Die Kantone führen die Entlassungsinspektionen durch.
-Art. 122a15
+86
+87
+88
+89
 
-Tätigkeiten der Landesverteidigung
+36
 
-Für Tätigkeiten, die der Landesverteidigung dienen, sind keine kantonalen Bewilligungen und kantonalen Pläne erforderlich.
-
-15
-
-32
-
-Eingefügt durch Ziff. I 4 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124; BBl 1998
-2591).
+Aufgehoben durch Ziff. I des BG vom 4. Okt. 2002, mit Wirkung seit 1. Jan. 2004
+(AS 2003 3957 3969; BBl 2002 858).
+Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004
+(AS 2003 3957 3969; BBl 2002 858).
+Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004
+(AS 2003 3957 3969; BBl 2002 858).
+Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004
+(AS 2003 3957 3969; BBl 2002 858).
 
 510.10
 
 Militärgesetz
 
+Art. 122a90
+
+Tätigkeiten der Landesverteidigung
+
+Für Tätigkeiten, die der Landesverteidigung dienen, sind keine kantonalen Bewilligungen und kantonalen Pläne erforderlich.
 Art. 123
 
 Befreiung von Abgaben
@@ -2258,8 +2477,8 @@ Fahrzeugen, soweit sie zu militärischen Zwecken verwendet werden.
 
 2 Sie erheben keine Steuern auf:
 
-a.16 Militäranstalten oder Militärwerkstätten mit Ausnahme der Unternehmen des
-privaten Rechts der Gruppe Rüstung;
+a.91 Militäranstalten oder Militärwerkstätten mit Ausnahme der Unternehmen
+des privaten Rechts der Gruppe Rüstung;
 b.
 
 zu militärischen Zwecken bestimmtem Eigentum des Bundes.
@@ -2287,7 +2506,23 @@ Schiessvereine.
 sen ausser Dienst und weisen Schiessvereine den Anlagen zu. Sie achten auf umweltverträgliche Schiessanlagen und fördern Gemeinschafts- oder Regionalanlagen.
 3 Der Bundesrat regelt den Zuständigkeitsbereich und die Pflichten der Kantone.
 
-3. Kapitel:17 Militärische Bauten und Anlagen
+90
+
+91
+
+Eingefügt durch Ziff. I 4 des BG vom 18. Juni 1999 über die Koordination und
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
+BBl 1998 2591).
+Fassung gemäss Art. 7 Ziff. 2 des BG vom 10. Okt. 1997 über die Rüstungsunternehmen
+des Bundes, in Kraft seit 1. Mai 1998 (SR 934.21).
+
+37
+
+510.10
+
+Organisation und Verwaltung
+
+3. Kapitel:92 Militärische Bauten und Anlagen
 1. Abschnitt: Allgemeine Bestimmungen
 Art. 126
 
@@ -2296,23 +2531,8 @@ Grundsatz
 1
 
 Bauten und Anlagen, die der Landesverteidigung dienen, dürfen nur mit einer
-Plangenehmigung des Eidgenössischen Departements für Verteidigung, Bevölke-
+Plangenehmigung des Eidgenössischen Departements für Verteidigung, Bevölkerungsschutz und Sport (Genehmigungsbehörde) errichtet, geändert oder einem andern militärischen Zweck zugeführt werden.
 
-16
-17
-
-Fassung gemäss Art. 7 Ziff. 2 des BG vom 10. Okt. 1997 über die Rüstungsunternehmen
-des Bundes, in Kraft seit 1. Mai 1998 (SR 934.21).
-Fassung gemäss Ziff. I 3 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124; BBl 1998
-2591).
-
-33
-
-510.10
-
-Organisation und Verwaltung
-
-rungsschutz und Sport (Genehmigungsbehörde) errichtet, geändert oder einem andern militärischen Zweck zugeführt werden.
 2
 
 Mit der Plangenehmigung werden sämtliche nach Bundesrecht erforderlichen Bewilligungen erteilt.
@@ -2327,14 +2547,14 @@ nicht unverhältnismässig einschränkt.
 
 Die Plangenehmigung für Vorhaben, die sich erheblich auf Raum und Umwelt
 auswirken, setzt grundsätzlich einen Sachplan nach dem Bundesgesetz über die
-Raumplanung vom 22. Juni 197918 voraus.
+Raumplanung vom 22. Juni 197993 voraus.
 
 Art. 126a
 
 Anwendbares Recht
 
 Das Plangenehmigungsverfahren richtet sich nach diesem Gesetz und subsidiär nach
-dem Bundesgesetz über die Enteignung vom 20. Juni 193019 (EntG).
+dem Bundesgesetz über die Enteignung vom 20. Juni 193094 (EntG).
 
 2. Abschnitt: Plangenehmigungsverfahren
 Art. 126b
@@ -2356,30 +2576,35 @@ Vor der öffentlichen Auflage des Gesuchs muss der Gesuchsteller die Veränderun
 Aus wichtigen Gründen kann die Genehmigungsbehörde ganz oder teilweise von
 der Pflicht nach Absatz 1 befreien.
 
-3
+92
 
-Einwände gegen die Aussteckung oder die Aufstellung von Profilen sind sofort,
-jedenfalls aber vor Ablauf der Auflagefrist bei der Genehmigungsbehörde vorzubringen.
-Art. 126d
+93
+94
 
-1
+38
 
-Anhörung, Publikation und Auflage
-
-Die Genehmigungsbehörde übermittelt das Gesuch den betroffenen Kantonen und
-Gemeinden zur Stellungnahme. Das gesamte Anhörungsverfahren dauert drei Monate. In begründeten Fällen kann diese Frist ausnahmsweise verlängert werden.
-
-18
-19
-
-34
-
+Fassung gemäss Ziff. I 3 des BG vom 18. Juni 1999 über die Koordination und
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
+BBl 1998 2591).
 SR 700
 SR 711
 
 510.10
 
 Militärgesetz
+
+3
+
+Einwände gegen die Aussteckung oder die Aufstellung von Profilen sind sofort,
+jedenfalls aber vor Ablauf der Auflagefrist bei der Genehmigungsbehörde vorzubringen.
+Art. 126d
+
+Anhörung, Publikation und Auflage
+
+1
+
+Die Genehmigungsbehörde übermittelt das Gesuch den betroffenen Kantonen und
+Gemeinden zur Stellungnahme. Das gesamte Anhörungsverfahren dauert drei Monate. In begründeten Fällen kann diese Frist ausnahmsweise verlängert werden.
 
 2
 
@@ -2389,14 +2614,14 @@ aufzulegen.
 
 3
 
-Die öffentliche Auflage hat den Enteignungsbann nach den Artikeln 42–44 EntG20
+Die öffentliche Auflage hat den Enteignungsbann nach den Artikeln 42–44 EntG95
 zur Folge.
 Art. 126e
 
 Persönliche Anzeige
 
 Spätestens mit der öffentlichen Auflage des Gesuchs muss der Gesuchsteller den
-Entschädigungsberechtigten nach Artikel 31 EntG21 eine persönliche Anzeige über
+Entschädigungsberechtigten nach Artikel 31 EntG96 eine persönliche Anzeige über
 die zu enteignenden Rechte zustellen.
 Art. 126f
 
@@ -2404,7 +2629,7 @@ Einsprache
 
 1
 
-Wer nach den Vorschriften des Verwaltungsverfahrensgesetzes22 oder des EntG23
+Wer nach den Vorschriften des Verwaltungsverfahrensgesetzes97 oder des EntG98
 Partei ist, kann während der Auflagefrist Einsprache erheben. Wer keine Einsprache
 erhebt, ist vom weiteren Verfahren ausgeschlossen.
 2
@@ -2421,7 +2646,7 @@ Art. 126g
 Bereinigung in der Bundesverwaltung
 
 Das Bereinigungsverfahren in der Bundesverwaltung richtet sich nach Artikel 62b
-des Regierungs- und Verwaltungsorganisationsgesetzes24.
+des Regierungs- und Verwaltungsorganisationsgesetzes99.
 Art. 127
 
 Plangenehmigung; Geltungsdauer
@@ -2430,6 +2655,24 @@ Plangenehmigung; Geltungsdauer
 
 Mit der Plangenehmigung entscheidet die Genehmigungsbehörde gleichzeitig auch
 über die enteignungsrechtlichen Einsprachen.
+
+95
+96
+97
+98
+99
+
+SR 711
+SR 711
+SR 172.021
+SR 711
+SR 172.010
+
+39
+
+510.10
+
+Organisation und Verwaltung
 
 2
 
@@ -2440,26 +2683,8 @@ Die Plangenehmigung erlischt, wenn fünf Jahre nach ihrer rechtskräftigen Ertei
 Die Genehmigungsbehörde kann die Geltungsdauer der Plangenehmigung aus
 wichtigen Gründen um höchstens drei Jahre verlängern. Die Verlängerung ist ausgeschlossen, wenn sich die massgebenden tatsächlichen oder rechtlichen Verhältnisse
 seit der rechtskräftigen Erteilung der Plangenehmigung wesentlich verändert haben.
-
-20
-21
-22
-23
-24
-
-SR 711
-SR 711
-SR 172.021
-SR 711
-SR 172.010
-
-35
-
-510.10
-
-Organisation und Verwaltung
-
 Art. 128
+
 1
 
 Vereinfachtes Plangenehmigungsverfahren
@@ -2471,8 +2696,7 @@ a.
 
 b.
 
-Bauten und Anlagen, deren Änderung oder Umnutzung das äussere Erscheinungsbild nicht wesentlich verändert, keine schutzwürdigen Interessen
-Dritter berührt und sich nur unerheblich auf Raum und Umwelt auswirkt;
+Bauten und Anlagen, deren Änderung oder Umnutzung das äussere Erscheinungsbild nicht wesentlich verändert, keine schutzwürdigen Interessen Dritter berührt und sich nur unerheblich auf Raum und Umwelt auswirkt;
 
 c.
 
@@ -2497,9 +2721,8 @@ Schutz militärischer Anlagen
 
 1
 
-Für Bauten und Anlagen, welche dem Bundesgesetz vom 23. Juni 195025 über den
+Für Bauten und Anlagen, welche dem Bundesgesetz vom 23. Juni 1950100 über den
 Schutz militärischer Anlagen unterstehen, ist keine Plangenehmigung erforderlich.
-
 2
 
 Das vereinfachte Plangenehmigungsverfahren ist sinngemäss anwendbar. Dem Geheimhaltungsinteresse ist dabei Rechnung zu tragen.
@@ -2509,8 +2732,19 @@ Art. 129
 1
 
 Nach Abschluss des Plangenehmigungsverfahrens wird, soweit erforderlich, das
-Schätzungsverfahren vor der Eidgenössischen Schätzungskommission (Schätzungskommission) nach den Bestimmungen des EntG26 durchgeführt. Es werden nur angemeldete Forderungen behandelt.
+Schätzungsverfahren vor der Eidgenössischen Schätzungskommission (Schätzungs-
 
+100
+
+40
+
+SR 510.518
+
+510.10
+
+Militärgesetz
+
+kommission) nach den Bestimmungen des EntG101 durchgeführt. Es werden nur angemeldete Forderungen behandelt.
 2
 
 Die Genehmigungsbehörde übermittelt dem Präsidenten der Schätzungskommission die genehmigten Pläne, den Enteignungsplan, die Grunderwerbstabelle und die
@@ -2520,19 +2754,6 @@ angemeldeten Forderungen.
 
 Der Präsident der Schätzungskommission kann gestützt auf einen vollstreckbaren
 Plangenehmigungsentscheid die vorzeitige Besitzeinweisung bewilligen. Dabei wird
-
-25
-26
-
-36
-
-SR 510.518
-SR 711
-
-510.10
-
-Militärgesetz
-
 vermutet, dass dem Enteigner ohne die vorzeitige Besitzeinweisung bedeutende
 Nachteile entstünden. Im übrigen gilt Artikel 76 EntG.
 
@@ -2566,9 +2787,10 @@ Art. 132
 Lokale; Anschlagstellen
 
 Die Gemeinden stellen unentgeltlich zur Verfügung:
-a.
+a.102 die Lokale und Anlagen für die Orientierungsveranstaltungen vor der Rekrutierung und die Entlassungsinspektion;
 
-die Lokale und Anlagen für die Aushebung, die medizinischen Untersuchungskommissionen und die Inspektionen der persönlichen Ausrüstung;
+101
+102
 
 b.
 
@@ -2584,7 +2806,17 @@ die Besammlungs- und Parkplätze für die Truppe;
 
 e.
 
-die Anschlagstellen für Aufgebotsplakate und andere Mitteilungen der Militärbehörden.
+die Anschlagstellen für Aufgebotsplakate und andere Mitteilungen der
+Militärbehörden.
+SR 711
+Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004
+(AS 2003 3957 3969; BBl 2002 858).
+
+41
+
+510.10
+
+Organisation und Verwaltung
 
 Art. 133
 
@@ -2597,14 +2829,7 @@ sind der Truppe gegen Entschädigung für Schiessübungen zur Verfügung zu stel
 2 Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport
 
 kann den Gemeinden für die Errichtung von Schiessanlagen das Enteignungsrecht
-
-37
-
-510.10
-
-Organisation und Verwaltung
-
-nach dem Enteignungsgesetz27 erteilen, sofern ihnen diese Möglichkeit nicht aufgrund des kantonalen Rechts zusteht.
+nach dem Enteignungsgesetz103 erteilen, sofern ihnen diese Möglichkeit nicht aufgrund des kantonalen Rechts zusteht.
 3 Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport
 
 erlässt Vorschriften über Lage, Bau und Betrieb von Schiessanlagen für das
@@ -2619,8 +2844,7 @@ Benützung von Privatgrund
 Übungen zu gestatten.
 2 Für den dadurch entstehenden Schaden leistet der Bund Ersatz nach Massgabe der
 
-Artikel 135–143. Die Bundesversammlung ordnet Zuständigkeit und Verfahren
-(Art. 149).
+Artikel 135–143. ...104
 
 5. Kapitel: Haftung für Schäden
 Art. 135
@@ -2647,6 +2871,20 @@ Haftung des Bundes nach diesen Bestimmungen.
 4 Gegenüber den Angehörigen der Armee, die den Schaden verursacht haben, steht
 
 den Geschädigten kein Anspruch zu.
+
+103
+104
+
+42
+
+SR 711
+Zweiter Satz aufgehoben durch Ziff. I des BG vom 4. Okt. 2002, mit Wirkung seit 1. Jan.
+2004 (AS 2003 3957 3969; BBl 2002 858).
+
+510.10
+
+Militärgesetz
+
 Art. 136
 
 Schaden infolge ausserdienstlicher Tätigkeit
@@ -2660,17 +2898,6 @@ Eigentum der Angehörigen der Armee
 1 Die Angehörigen der Armee müssen für Verlust und Beschädigung ihres Eigen-
 
 tums selbst aufkommen. Der Bund richtet ihnen eine angemessene Entschädigung
-
-27
-
-38
-
-SR 711
-
-510.10
-
-Militärgesetz
-
 aus, wenn der Schaden durch einen dienstlichen Unfall oder unmittelbar durch die
 Ausführung eines Befehls entstanden ist.
 2 Bei Selbstverschulden kann die Entschädigung angemessen herabgesetzt werden.
@@ -2705,42 +2932,52 @@ Haftung der Formationen
 
 1 Die Formationen sind für das ihnen übergebene Material, insbesondere Korps-
 
-und Instruktionsmaterial, Munition und Sprengstoff, Verpflegungsmittel sowie Verbrauchsmaterial, verantwortlich. Sie haften für Verlust und Beschädigung, wenn die
+und
+Instruktionsmaterial, Munition und Sprengstoff, Verpflegungsmittel sowie Verbrauchsmaterial, verantwortlich. Sie haften für Verlust und Beschädigung, wenn die
 Verantwortlichen nicht festgestellt werden können. Dagegen haften sie nicht, wenn
 sie nachweisen, dass kein schuldhaftes Verhalten ihrer Angehörigen vorliegt.
+
 2 Zur Deckung des Schadens kann ein Soldabzug vorgenommen werden.
 
+43
+
+510.10
 Art. 141
+
+Organisation und Verwaltung
 
 Haftungsgrundsätze
 
 1 Die Artikel 42, 43 Absatz 1, 44 Absatz 1, 45–47, 49, 50 Absatz 1 und 51–53 des
 
-Obligationenrechts28 gelten sinngemäss.
+Obligationenrechts105 gelten sinngemäss.
 2 Bei der Festsetzung der Entschädigungen, welche die Angehörigen der Armee lei-
 
 sten müssen, werden ausserdem die Art des Dienstes sowie die militärische Führung
 und die finanziellen Verhältnisse der Haftenden angemessen berücksichtigt.
-
-28
-
-SR 220
-
-39
-
-510.10
-
-Organisation und Verwaltung
-
 3 Bei der Festsetzung der Entschädigung, die Formationen leisten müssen, werden
 
 ausserdem die Art des Dienstes und die besonderen Umstände angemessen berücksichtigt.
-Art. 142
+Art. 142106
 
 Verfahrensbestimmungen
 
-Die Bundesversammlung ordnet Zuständigkeit und Verfahren für Ansprüche des
-Bundes oder gegenüber dem Bund (Art. 149).
+1 Das Verfahren richtet sich nach dem Bundesgesetz vom 20. Dezember 1968107
+
+über das Verwaltungsverfahren. Die Kosten des erstinstanzlichen Verfahrens werden
+vom Bund getragen; Barauslagen können jedoch der unterliegenden Partei auferlegt
+werden.
+2 Über die Haftung der Formationen (Art. 140) wird in einem vereinfachten Verfah-
+
+ren entschieden.
+3 Der Bundesrat bezeichnet die Behörden, die für die erstinstanzliche Beurteilung
+
+streitiger verwaltungs- und vermögensrechtlicher Ansprüche des Bundes oder gegen
+den Bund nach diesem Gesetz zuständig sind.
+4 Die Entscheide dieser Behörden können mit Beschwerde an die Rekurskommission
+
+des Eidgenössischen Departements für Verteidigung, Bevölkerungsschutz und Sport
+weitergezogen werden.
 Art. 143
 
 Verjährung
@@ -2756,9 +2993,23 @@ Person Kenntnis erhalten hat, auf alle Fälle fünf Jahre nach dem Tag der schä
 3 Werden die Ansprüche aus einem strafbaren Verhalten hergeleitet, für welches das
 
 Strafrecht eine längere Verjährung vorsieht, so gilt diese auch für sie.
+
+SR 220
+Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004
+(AS 2003 3957 3969; BBl 2002 858).
+107 SR 172.021
+105
+106
+
+44
+
+510.10
+
+Militärgesetz
+
 4 Für die Unterbrechung und die Geltendmachung der Verjährung gelten die Artikel
 
-135–138 und 142 des Obligationenrechts29 sinngemäss. Als Klage im Sinne dieser
+135–138 und 142 des Obligationenrechts108 sinngemäss. Als Klage im Sinne dieser
 Bestimmungen gilt auch die schriftliche Geltendmachung des Schadenersatzanspruchs beim Eidgenössischen Departement für Verteidigung, Bevölkerungsschutz
 und Sport.
 
@@ -2770,68 +3021,59 @@ Aufgebote und Verschiebungen
 1 Der Bundesrat erlässt Vorschriften über das Aufgebot und über die Verschiebung
 
 von Ausbildungsdiensten.
-2 Über Gesuche um Verschiebung von Ausbildungsdiensten entscheiden bei Ange-
+2 Er bezeichnet nach Anhörung der Kantone die Verwaltungseinheiten des Bundes
 
-hörigen kantonaler Formationen die kantonalen Militärbehörden und bei Angehörigen eidgenössischer Formationen die eidgenössischen Militärbehörden; für Kader,
-Kaderanwärter und -anwärterinnen kann der Bundesrat die Zuständigkeiten anders
-regeln.
-3 Über Gesuche um Verschiebung der Rekrutenschule entscheiden die kantonalen
-Militärbehörden, denen der Rekrut zur Einberufung in die Rekrutenschule zugewiesen worden ist. Die Bundesämter erlassen entsprechende Richtlinien.
-
-29
-
-40
-
-SR 220
-
-510.10
-
-Militärgesetz
+und der Kantone, die über Gesuche um Verschiebung der Rekrutenschule und von
+Ausbildungsdiensten entscheiden.109
+3 ...110
 
 Art. 145
 
 Dispensationen
 
-Für die Erfüllung wichtiger Aufgaben in den zivilen Bereichen der Gesamtverteidigung können Militärdienstpflichtige vom Assistenz- und vom Aktivdienst dispensiert oder beurlaubt werden. Der Bundesrat regelt die Einzelheiten.
+Für die Erfüllung wichtiger Aufgaben in den zivilen Bereichen der nationalen
+Sicherheitskooperation können Militärdienstpflichtige vom Assistenz- und vom
+Aktivdienst dispensiert oder beurlaubt werden. Der Bundesrat regelt die Einzelheiten.
+
+SR 220
+Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004
+(AS 2003 3957 3969; BBl 2002 858).
+110 Aufgehoben durch Ziff. I des BG vom 4. Okt. 2002, mit Wirkung seit 1. Jan. 2004
+(AS 2003 3957 3969; BBl 2002 858).
+108
+109
+
+45
+
+510.10
+
+Organisation und Verwaltung
 
 7. Kapitel:
-Militärisches Kontrollwesen, Bearbeitung von Personendaten 30
-1. Abschnitt: Kontrolldaten31
+Militärisches Kontrollwesen, Bearbeitung von Personendaten 111
+1. Abschnitt: Kontrolldaten112
 Art. 146
 
-Datenbearbeitung32
+Datenbearbeitung113
 
-1 Die Kantone erfassen die Daten der Stellungspflichtigen, die für die Militärkon-
+1 Die
 
-trolle benötigt werden. Sie beschaffen sich diese von den Einwohnerkontrollen und
-den Familienregistern sowie von den Stellungspflichtigen.
-2 Die nach diesem Gesetz, dem Verwaltungsorganisationsgesetz33 sowie der Armee-
+Kantone erfassen die Daten der Stellungspflichtigen, die für die Militärkontrolle benötigt werden, sowie jene der Frauen, die an die Orientierungsveranstaltung einzuladen sind.114 Sie beschaffen sich diese von den Einwohnerkontrollen und den Familienregistern sowie von den Stellungspflichtigen.
+2 Die zuständigen Kommandostellen sowie die Verwaltungseinheiten des Bundes
 
-organisation vom 3. Februar 199534 zuständigen Verwaltungseinheiten des Bundes
-und der Kantone bearbeiten die Daten der Wehrpflichtigen und der weiblichen Angehörigen der Armee; die Kommandanten bearbeiten die Daten der Angehörigen ihrer Formationen.
+und der Kantone bearbeiten die Daten der Wehrpflichtigen und der weiblichen
+Angehörigen der Armee.115
 3 Der Bund führt die Kontrolle über die Erfüllung der Wehrpflicht und den freiwilli-
 
-gen Einsatz in der Armee. Er betreibt zu diesem Zweck ein Informationssystem35
+gen Einsatz in der Armee. Er betreibt zu diesem Zweck ein Informationssystem116
 (Personal-Informations-System der Armee). Es enthält Daten:
-
-30
-
-31
-
-32
-
-33
-
-34
-35
-
 a.
 
 über die Person, soweit sie für die Kontrolle notwendig sind;
 
 b.
 
-über die Aushebung, die Ausbildung und den Einsatz in der Armee;
+über die Rekrutierung, die Ausbildung und den Einsatz in der Armee;
 
 c.
 
@@ -2842,34 +3084,45 @@ d.
 
 für den Verstorbenen- und Vermisstendienst.
 
-Fassung gemäss Ziff. V 3 des BG vom 24. März 2000 über die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit 1.
-Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005).
-Titel eingefügt durch Ziff. V 3 des BG vom 24. März 2000 über die Schaffung und die
-Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit
-1. Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005).
-Fassung gemäss Ziff. V 3 des BG vom 24. März 2000 über die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit 1.
-Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005).
-[AS 1979 114, 1983 170 931 Art. 59 Ziff. 2, 1985 699, 1987 226 Ziff. II 2 808, 1989
-2116, 1990 3 Art. 1 1530 Ziff. II 1 1587 Art. 1, 1991 362 Ziff. I, 1992 2 Art. 1 288 Anhang Ziff. 2 510 581 Anhang Ziff. 2, 1993 1770, 1995 978 4362 Art. 1 5050 Anhang
-Ziff. 1, 1996 546 Anhang Ziff. 1 1486 1498 Anhang Ziff. 1. AS 1979 114 Art. 63]. Siehe
-heute das Regierungs- und Verwaltungsorganisationsgesetz (SR 172.010).
-SR 513.1
-Bezeichnung gemäss Ziff. V 3 des BG vom 24. März 2000 über die Schaffung und die
-Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit
-1. Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005. Diese Änd. ist im ganzen Erlass berücksichtigt.
-
-41
-
-510.10
-
-Organisation und Verwaltung
-
 4 Die Verwaltungseinheiten des Bundes und der Kantone sowie die Kommandanten,
 
 welche Daten von Wehrpflichtigen und weiblichen Angehörigen der Armee bearbeiten müssen, können an das Informationssystem angeschlossen werden. Der Bundesrat regelt die Einzelheiten.
 5 Daten über Urteile ziviler und militärischer Strafgerichte dürfen erfasst werden,
 
 soweit sie für den Ausschluss von der Militärdienstleistung, für die Eignung zur Beförderung oder für die Personensicherheitsprüfung im militärischen Bereich erforderlich sind.
+111
+
+112
+
+113
+114
+115
+116
+
+46
+
+Fassung gemäss Ziff. V 3 des BG vom 24. März 2000 über die Schaffung und die
+Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit
+1. Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005).
+Titel eingefügt durch Ziff. V 3 des BG vom 24. März 2000 über die Schaffung und die
+Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit
+1. Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005).
+Fassung gemäss Ziff. V 3 des BG vom 24. März 2000 über die Schaffung und die
+Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit
+1. Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005).
+Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004
+(AS 2003 3957 3969; BBl 2002 858).
+Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004
+(AS 2003 3957 3969; BBl 2002 858).
+Bezeichnung gemäss Ziff. V 3 des BG vom 24. März 2000 über die Schaffung und die
+Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit
+1. Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005. Diese Änd. ist im ganzen Erlass
+berücksichtigt.
+
+510.10
+
+Militärgesetz
+
 Art. 147
 
 Weitergabe von Daten
@@ -2900,31 +3153,14 @@ Zivilschutzstelle der Gemeinde zur Verfügung gestellt.
 der Armee zum Zwecke der Mitglieder- und Abonnentenwerbung sowie für die ausserdienstliche Tätigkeit bekanntgegeben werden. Die Angehörigen der Armee können verlangen, dass Daten, die ihre Person betreffen, nicht weitergegeben werden.
 Der Bundesrat regelt die Einzelheiten.
 
-2. Abschnitt: Sanitätsdienstliche Daten36
-Art. 148 37
+2. Abschnitt: Sanitätsdienstliche Daten117
+Art. 148 118
 
 Bearbeitung der sanitätsdienstlichen Daten
 
 1 Der Bund betreibt das Medizinische Informationssystem der Armee, das die sani-
 
 tätsdienstlichen Daten enthält, welche für die medizinische Beurteilung der Diensttauglichkeit der Stellungs- und der Militärdienstpflichtigen notwendig sind.
-
-36
-
-37
-
-42
-
-Titel eingefügt durch Ziff. V 3 des BG vom 24. März 2000 über die Schaffung und die
-Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit
-1. Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005).
-Fassung gemäss Ziff. V 3 des BG vom 24. März 2000 über die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit 1.
-Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005).
-
-510.10
-
-Militärgesetz
-
 2 Sanitätsdienstliche Daten sind:
 
 a.
@@ -2935,7 +3171,23 @@ b.
 
 andere personenbezogene Daten, die sich auf den körperlichen oder geistigen Gesundheitszustand der zu beurteilenden Personen beziehen.
 
-3 Die nach diesem Gesetz zuständigen Verwaltungseinheiten von Bund und Kantonen sowie die von diesen beauftragten Ärzte beschaffen die erforderlichen sanitätsdienstlichen Daten bei:
+3 Die nach diesem Gesetz zuständigen Verwaltungseinheiten von Bund und Kanto-
+
+nen sowie die von diesen beauftragten Ärzte beschaffen die erforderlichen sanitätsdienstlichen Daten bei:
+
+Titel eingefügt durch Ziff. V 3 des BG vom 24. März 2000 über die Schaffung und die
+Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit
+1. Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005).
+118 Fassung gemäss Ziff. V 3 des BG vom 24. März 2000 über die Schaffung und die
+Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit
+1. Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005).
+117
+
+47
+
+510.10
+
+Organisation und Verwaltung
 
 a.
 
@@ -2949,7 +3201,7 @@ c.
 
 den zivilen und militärischen Strafgerichten sowie den Verwaltungsrechtspflegebehörden.
 
-Art. 148a38
+Art. 148a119
 
 Bearbeitung medizinischer Daten von Zivilpersonen
 
@@ -2962,7 +3214,7 @@ den sie betreuenden Ärzten beschafft.
 3 Sie dürfen nicht im Medizinischen Informationssystem der Armee bearbeitet wer-
 
 den und sind nach Abschluss der Betreuung zu vernichten.
-Art. 148b39
+Art. 148b120
 
 Bekanntgabe der sanitätsdienstlichen Daten
 
@@ -2989,11 +3241,6 @@ oder von der betroffenen Person beauftragt worden ist.
 
 hörden so weit bekannt gegeben werden, als dies zur Erfüllung ihrer gesetzlichen
 Aufgaben notwendig ist:
-
-38
-
-39
-
 a.
 
 dem Bundesamt für Militärversicherung;
@@ -3001,17 +3248,6 @@ dem Bundesamt für Militärversicherung;
 b.
 
 den Behörden für den Zivildienst;
-
-Eingefügt durch Ziff. V 3 des BG vom 24. März 2000 über die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit 1.
-Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005).
-Eingefügt durch Ziff. V 3 des BG vom 24. März 2000 über die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit 1.
-Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005).
-
-43
-
-510.10
-
-Organisation und Verwaltung
 
 c.
 
@@ -3032,7 +3268,21 @@ zivilen und militärischen Gerichten sowie Rechtspflegebehörden im Rahmen
 von Gerichts- und Verwaltungsverfahren, soweit nach dem Verfahrensrecht
 für den Einzelfall eine Auskunftspflicht für Ärzte besteht.
 
-3. Abschnitt: 40 Flugmedizinische Personendaten
+Eingefügt durch Ziff. V 3 des BG vom 24. März 2000 über die Schaffung und die
+Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit
+1. Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005).
+120 Eingefügt durch Ziff. V 3 des BG vom 24. März 2000 über die Schaffung und die
+Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit
+1. Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005).
+119
+
+48
+
+510.10
+
+Militärgesetz
+
+3. Abschnitt: 121 Flugmedizinische Personendaten
 Art. 148c
 
 Datenbearbeitung
@@ -3071,37 +3321,37 @@ Dienst des Bundesamtes für Militärversicherung dürfen die Daten in Anwesenhei
 von Ärzten oder Psychologen der zuständigen Verwaltungsstelle einsehen.
 3 In Beschwerdefällen kann auch der Oberfeldarzt in die Daten Einsicht nehmen.
 
-4. Abschnitt: 41 Daten von Medizinalpersonen
+4. Abschnitt: 122 Daten von Medizinalpersonen
 Art. 148e
 
 Datenbearbeitung
 
 1 Der Bund betreibt ein Informationssystem, das Daten von Medizinalpersonen ent-
 
-hält, die für die Sicherstellung des medizinischen und technischen Betriebes von sa40
+hält, die für die Sicherstellung des medizinischen und technischen Betriebes von sanitäts- und veterinärdienstlichen Einrichtungen sowie der Rettungs- und Blutspendedienste des Gesundheitswesens unentbehrlich sind (Medizinalpersonendaten); die
+Daten werden so weit erhoben, als sie für die Zuweisung der Medizinalpersonen
+notwendig sind.
 
-41
+Eingefügt durch Ziff. V 3 des BG vom 24. März 2000 über die Schaffung und die
+Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit
+1. Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005).
+122 Eingefügt durch Ziff. V 3 des BG vom 24. März 2000 über die Schaffung und die
+Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit
+1. Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005).
+121
 
-44
-
-Eingefügt durch Ziff. V 3 des BG vom 24. März 2000 über die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit 1.
-Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005).
-Eingefügt durch Ziff. V 3 des BG vom 24. März 2000 über die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit 1.
-Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005).
+49
 
 510.10
 
-Militärgesetz
+Organisation und Verwaltung
 
-nitäts- und veterinärdienstlichen Einrichtungen sowie der Rettungs- und Blutspendedienste des Gesundheitswesens unentbehrlich sind (Medizinalpersonendaten); die
-Daten werden so weit erhoben, als sie für die Zuweisung der Medizinalpersonen
-notwendig sind.
 2 Er beschafft die Medizinalpersonendaten bei:
 
 a.
 
-den nach diesem Gesetz, dem Bundesgesetz vom 27. Juni 196942 über die
-Leitungsorganisation und den Rat für Gesamtverteidigung sowie dem Bundesgesetz vom 19. Dezember 187743 betreffend die Freizügigkeit des Medizinalpersonals in der Schweizerischen Eidgenossenschaft zuständigen Verwaltungseinheiten des Bundes und der Kantone;
+den nach diesem Gesetz, dem Bundesgesetz vom 27. Juni 1969123 über die
+Leitungsorganisation und den Rat für Gesamtverteidigung sowie dem Bundesgesetz vom 19. Dezember 1877124 betreffend die Freizügigkeit des Medizinalpersonals in der Schweizerischen Eidgenossenschaft zuständigen Verwaltungseinheiten des Bundes und der Kantone;
 
 b.
 
@@ -3120,9 +3370,11 @@ Datenweitergabe
 
 Die Medizinalpersonendaten können an die für die Zuweisung von Medizinalpersonen zuständigen Verwaltungseinheiten von Bund und Kantonen weitergegeben werden.
 
-5. Abschnitt: 44 Personendaten für die Kaderentwicklung
+5. Abschnitt: 125 Personendaten für die Kaderentwicklung
 Art. 148g
-1 Die nach diesem Gesetz zuständigen Verwaltungseinheiten von Bund und Kantonen können mit schriftlicher Zustimmung der betroffenen Person die für die Kaderentwicklung in der Armee notwendigen Personendaten und Persönlichkeitsprofile
+1 Die nach diesem Gesetz zuständigen Verwaltungseinheiten von Bund und Kanto-
+
+nen können mit schriftlicher Zustimmung der betroffenen Person die für die Kaderentwicklung in der Armee notwendigen Personendaten und Persönlichkeitsprofile
 bearbeiten. Der Bund betreibt zu diesem Zweck ein Informationssystem.
 2 Die Verwaltungseinheiten nach Absatz 1 beschaffen die Daten bei den betroffenen
 
@@ -3132,22 +3384,23 @@ genannten Referenzpersonen.
 
 Funktion zuständigen Stellen von Bund und Kantonen weitergegeben werden.
 
-42
-43
-44
+123
+124
+125
 
-SR 501
+50
+
+[AS 1970 345. AS 2003 187 Anhang Ziff. I 27]
 SR 811.11
-Eingefügt durch Ziff. V 3 des BG vom 24. März 2000 über die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit
+Eingefügt durch Ziff. V 3 des BG vom 24. März 2000 über die Schaffung und die
+Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit
 1. Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005).
-
-45
 
 510.10
 
-Organisation und Verwaltung
+Militärgesetz
 
-6. Abschnitt: 45 Weitere Bestimmungen
+6. Abschnitt: 126 Weitere Bestimmungen
 Art. 148h
 Der Bundesrat regelt insbesondere:
 a.
@@ -3168,20 +3421,51 @@ den Auslandurlaub und die Kontrolle über die Erfüllung der Wehrpflicht der
 Auslandschweizer.
 
 Neunter Titel: Schlussbestimmungen
-Art. 149
+Art. 149127
 
-Beschlüsse des Parlaments
+Verordnungen der Bundesversammlung
 
-Beschlüsse der Bundesversammlung nach den Artikeln 13 Absatz 4, 29 Absatz 2, 95
-Absätze 1 und 2, 134 Absatz 2 und 142 sowie ergänzende Bestimmungen über das
-Militärverwaltungsverfahren unterliegen nicht dem Referendum.
-Art. 149a46
+Die Bundesversammlung erlässt die Bestimmungen nach den Artikeln 13 Absatz 6,
+29 Absatz 2, 49 Absatz 3, 51 Absatz 2 und 93 Absätze 1 und 3 sowie ergänzende
+Bestimmungen über das Militärverwaltungsverfahren in der Form der Verordnung
+der Bundesversammlung.
+Art. 149a128
 
 Massnahmen zur Friedensförderung
 
 Der Bundesrat kann Einrichtungen und Ausrüstung der Armee für Massnahmen der
 internationalen Friedensförderung zur Verfügung stellen. Er kann für solche Massnahmen juristische Personen des privaten Rechts unterstützen, gründen oder sich an
 solchen beteiligen.
+Art. 149b129
+
+Politisches Controlling
+
+1 Der Bundesrat überprüft periodisch, ob die der Armee gesetzten Ziele erreicht
+
+werden; er erstattet der Bundesversammlung Bericht. Die zuständigen parlamentarischen Kommissionen bestimmen Form und Gegenstand der Berichterstattung.
+2 Der
+
+Bundesrat konsultiert die zuständigen parlamentarischen Kommissionen,
+bevor er grundlegende Änderungen in den Bereichen der Ausbildung, des Einsatzes
+oder der Organisation der Armee einführt.
+
+Eingefügt durch Ziff. V 3 des BG vom 24. März 2000 über die Schaffung und die
+Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit
+1. Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005).
+127 Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004
+(AS 2003 3957 3969; BBl 2002 858).
+128 Eingefügt durch Ziff. I des BG vom 20. März 1998, in Kraft seit 1. März 1999
+(AS 1999 1153; BBl 1998 679).
+129 Eingefügt durch Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004
+(AS 2003 3957 3969; BBl 2002 858).
+126
+
+51
+
+510.10
+
+Organisation und Verwaltung
+
 Art. 150
 
 Ausführungsbestimmungen
@@ -3194,23 +3478,10 @@ Pflichten der Angehörigen der Armee.
 
 und Sport ermächtigen, zur Wahrung der militärischen Geheimhaltung Vorschriften
 zu erlassen.
+4 Er kann mit andern Staaten Vereinbarungen zur Wahrung der militärischen Ge-
 
-45
-
-46
-
-46
-
-Eingefügt durch Ziff. V 3 des BG vom 24. März 2000 über die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit 1.
-Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005).
-Eingefügt durch Ziff. I des BG vom 20. März 1998, in Kraft seit 1. März 1999 (AS 1999
-1153; BBl 1998 679).
-
-510.10
-
-Militärgesetz
-
-Art. 150a47
+heimhaltung abschliessen.130
+Art. 150a131
 
 Abkommen über den Status von Angehörigen der Armee
 
@@ -3233,21 +3504,25 @@ c.
 die Ein- und Ausfuhr von Material und Ausrüstungsgegenständen sowie
 Heiz- und Treibstoffen ausländischer Truppen.
 
-Art. 151
+Art. 151132
 
-Übergangsbestimmungen
+Übergangsbestimmungen zur Neuordnung der Armee
 
-1 Der Bundesrat führt nach Inkrafttreten dieses Gesetzes die Neuordnung der Armee
+1 Der
 
-schrittweise ein. Er regelt für eine Übergangsperiode von längstens fünf Jahren insbesondere:
+Bundesrat führt nach Inkrafttreten der Änderung vom 4. Oktober 2002133
+dieses Gesetzes die Neuordnung der Armee schrittweise ein. Er regelt für eine
+Übergangsperiode von längstens fünf Jahren insbesondere:
+
+130
+
 a.
 
-die Erfüllung der Dienstpflicht;
+die Erfüllung der Ausbildungsdienstpflicht;
 
 b.
 
-die Entlassung der Angehörigen aus der Wehrpflicht beziehungsweise deren
-Weiterverwendung nach Erfüllung der Dienstpflicht;
+die Entlassung der Angehörigen der Armee aus der Militärdienstpflicht beziehungsweise deren Weiterverwendung nach Erfüllung der Ausbildungsdienstpflicht;
 
 c.
 
@@ -3261,98 +3536,86 @@ e.
 
 die Überführung der einzelnen Truppenverbände in die neue Armeeorganisation;
 
+Eingefügt durch Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004
+(AS 2003 3957 3969; BBl 2002 858).
+131 Eingefügt durch Ziff. I des BG vom 6. Okt. 2000, in Kraft seit 1. Sept. 2001
+(AS 2001 2264 2265; BBl 2000 477).
+132 Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004
+(AS 2003 3957 3969; BBl 2002 858).
+133 AS 2003 3957
+
+52
+
+510.10
+
+Militärgesetz
+
 f.
 
 die im Zusammenhang mit der Überführung notwendigen Umteilungen und
 Neueinteilungen.
 
-2 Aus
+2 Aus zwingenden Gründen kann der Bundesrat in den Bereichen von Absatz 1
 
-zwingenden Gründen kann der Bundesrat in den Bereichen von Absatz 1
-Buchstaben a–f durch Verordnung vom Gesetz abweichen.
-
-3 Für militärische Bauvorhaben, die beim Inkrafttreten dieses Gesetzes von der Bundesversammlung bewilligt sind, muss die Bewilligung nach Artikel 126 nicht eingeholt werden.
-4
-
-Gesuche, die im Zeitpunkt des Inkrafttretens der Änderung vom 18. Juni 1999 dieses Gesetzes hängig sind, werden nach neuem Verfahrensrecht beurteilt. Auf hängige Beschwerden ist das alte Verfahrensrecht anwendbar.48
-
-47
-48
-
-Eingefügt durch Ziff. I des BG vom 6. Okt. 2000, in Kraft seit 1. Sept. 2001
-(AS 2001 2264 2265; BBl 2000 477).
-Eingefügt durch Ziff. I 4 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124; BBl 1998
-2591).
-
-47
-
-510.10
-
+durch Verordnung vom Gesetz abweichen.
 Art. 152
-
-Organisation und Verwaltung
 
 Referendum und Inkrafttreten
 
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens:49
+Datum des Inkrafttretens:134
 Anhang Ziffer 3: 1. Juli 1995
 alle übrigen Bestimmungen: 1. Januar 1996
 
-49
-
-48
+134
 
 BRB vom 19. Juni 1995 (AS 1995 4128)
 
-Militärgesetz
-
-510.10
-
-Anhang
-
-Änderung und Aufhebung bisherigen Rechts
-1. Verwaltungsverfahrensgesetz50
-Art. 3 Bst. d
-...
-2. Verwaltungsorganisationsgesetz51
-Art. 58 Abs. 1 Bst. F
-...
-3. Bundesbeschluss vom 9. Oktober 199252 über die Einsicht in Akten
-der Bundesanwaltschaft
-Art. 9 Abs. 2
-...
-4. Bundesrechtspflegegesetz53
-Art. 99 Abs. 1 Bst. d sowie Abs. 2
-...
-Art. 100 Abs. 2
-...
-5. Militärstrafgesetz54
-Art. 2 Ziff. 10
-...
-
-50
-51
-
-52
 53
-54
-
-SR 172.021. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
-[AS 1979 114, 1983 170 931 Art. 59 Ziff. 2, 1985 699, 1987 226 Ziff. II 2 808, 1989
-2116, 1990 3 Art. 1 1530 Ziff. II 1 1587 Art. 1, 1991 362 Ziff. I, 1992 2 Art. 1 288 Anhang Ziff. 2 510 581 Anhang Ziff. 2, 1993 1770, 1995 978 4362 Art. 1 5050 Anhang
-Ziff. 1, 1996 546 Anhang Ziff. 1 1486 1498 Anhang Ziff. 1. AS 1979 114 Art. 63]
-SR 172.213.54. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
-SR 173.110. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-SR 321.0. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-
-49
 
 510.10
 
 Organisation und Verwaltung
+
+Anhang
+
+Änderung und Aufhebung bisherigen Rechts
+1. Verwaltungsverfahrensgesetz135
+Art. 3 Bst. d
+...
+2. Verwaltungsorganisationsgesetz136
+Art. 58 Abs. 1 Bst. F
+...
+3. Bundesbeschluss vom 9. Oktober 1992137 über die Einsicht in Akten
+der Bundesanwaltschaft
+Art. 9 Abs. 2
+...
+4. Bundesrechtspflegegesetz138
+Art. 99 Abs. 1 Bst. d sowie Abs. 2
+...
+Art. 100 Abs. 2
+...
+5. Militärstrafgesetz139
+Art. 2 Ziff. 10
+...
+SR 172.021. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
+[AS 1979 114, 1983 170 931 Art. 59 Ziff. 2, 1985 699, 1987 226 Ziff. II 2 808, 1989
+2116, 1990 3 Art. 1 1530 Ziff. II 1 1587 Art. 1, 1991 362 Ziff. I, 1992 2 Art. 1 288
+Anhang Ziff. 2 510 581 Anhang Ziff. 2, 1993 1770, 1995 978 4362 Art. 1 5050 Anhang
+Ziff. 1, 1996 546 Anhang Ziff. 1 1486 1498 Anhang Ziff. 1. AS 1979 114 Art. 63]
+137 [AS 1993 375, 1995 4093. AS 2001 189 Art. 1]
+138 SR 173.110. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
+139 SR 321.0. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
+135
+136
+
+54
+
+Militärgesetz
+
+510.10
 
 Art. 3 Ziff. 5
 Streichen «der Eisenbahnen und der andern öffentlichen Verkehrsanstalten,»
@@ -3360,40 +3623,33 @@ Art. 18
 ...
 Art. 191b
 ...
-6. Bundesgesetz vom 1. Juli 196655 über den Natur- und Heimatschutz
+6. Bundesgesetz vom 1. Juli 1966140 über den Natur- und Heimatschutz
 Art. 11 erster Satz
 ...
 Art. 22 Abs. 3
 ...
-7. Militärorganisation56
+7. Militärorganisation141
 Aufgehoben
-8. Bundesbeschluss vom 30. März 194957 über die Verwaltung der Armee
+8. Bundesbeschluss vom 30. März 1949142 über die Verwaltung der Armee
 Art. 3 Abs. 1
 ...
 Art. 3 Abs. 2, 4 Abs. 2 und 9 Abs. 4
 Ersetzen «Kriegskommissäre» durch «...»
 Art. 11 Abs. 3
 ...
-
-55
-56
-
-57
-
-50
-
 SR 451. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
 [BS 5 3; AS 1948 425, 1949 1491 Art. 1-3, 5 Bst. a-d, 1952 331 338 Art. 2, 1959 2035
 Art. 48 Abs. 2 Bst. d, 1961 231, 1968 73 Ziff. I, III, 1970 43, 1972 897 Art. 15 Ziff. 3,
-1975 11, 1979 114 Art. 72 Bst. e, 1984 1324, 1990 1882, 1991 857 Anhang Ziff. 10
-1412, 1992 288 Anhang Ziff. 20 2521 Art. 55 Ziff. 3 2392 Ziff. I 2, 1993 901 Anhang
-Ziff. 5 3043 Anhang Ziff. 2, 1994 1622 Art. 22 Abs. 2]
-SR 510.30. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
+1975 11, 1979 114 Art. 72 Bst. e, 1984 1324, 1990 1882, 1991 857 Anhang Ziff. 10 1412,
+1992 288 Anhang Ziff. 20 2521 Art. 55 Ziff. 3 2392 Ziff. I 2, 1993 901 Anhang Ziff. 5
+3043 Anhang Ziff. 2, 1994 1622 Art. 22 Abs. 2]
+142 SR 510.30. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
+140
+141
 
-Militärgesetz
+55
 
 510.10
-
 Art. 16
 Aufgehoben
 Art. 17 Abs. 1
@@ -3418,14 +3674,15 @@ Art. 33 Abs. 1 und 2
 
 Art. 37 Abs. 2
 ...
-
 Art. 38 Abs. 1–3
 ...
-51
-
-510.10
+56
 
 Organisation und Verwaltung
+
+Militärgesetz
+
+510.10
 
 Art. 40 Abs. 4
 Ersetzen «Artikel 31 der Militärorganisation» durch «... ».
@@ -3445,49 +3702,51 @@ Art. 109 Abs. 1
 Ersetzen «aktiven Dienst» durch «... ».
 Art. 125 Abs. 1
 Ersetzen «die Militärorganisation» durch «... ».
-9. Beschluss der Bundesversammlung vom 12. Juni 194658 betreffend
+9. Beschluss der Bundesversammlung vom 12. Juni 1946143 betreffend
 Festsetzung der an die Kantone für den Unterhalt und die Instandstellung der
 Bekleidung und persönlichen Ausrüstung zu leistenden Entschädigung
 Aufgehoben
 
-58
-
-52
+143
 
 [BS 5 291]
 
-Militärgesetz
+57
 
 510.10
 
-10. Beschluss der Bundesversammlung vom 28. Juni 194659 über die
+Organisation und Verwaltung
+
+10. Beschluss der Bundesversammlung vom 28. Juni 1946144 über die
 Ausrüstung des Heeres mit Schuhwerk
 Aufgehoben
-11. Bundesgesetz vom 24. Juni 190460 betreffend die Überwachung
+11. Bundesgesetz vom 24. Juni 1904145 betreffend die Überwachung
 der Einführung und der Verwendung von Brieftauben
 Aufgehoben
-12. Bundesbeschluss vom 8. Dezember 196161 über den Militärdienst
+12. Bundesbeschluss vom 8. Dezember 1961146 über den Militärdienst
 der Auslandschweizer und der Doppelbürger
 Aufgehoben
-13. Bundesgesetz vom 4. Oktober 198562 über den Transport
+13. Bundesgesetz vom 4. Oktober 1985147 über den Transport
 im öffentlichen Verkehr
 Art. 8a
 ...
-14. Bundesgesetz vom 19. Juni 199263 über die Militärversicherung
+14. Bundesgesetz vom 19. Juni 1992148 über die Militärversicherung
 Art. 1 Abs. 1 Bst. e
 ...
-15. Obligationenrecht64
-Art. 336 Abs. 1 Bst. e65
+15. Obligationenrecht149
+Art. 336 Abs. 1 Bst. e150
 ...
 Art. 336c Abs. 1 Bst. a
 ...
-59
-60
-61
-62
-63
-64
-65
+144
+145
+146
+147
+148
+149
+150
+
+58
 
 [BS 5 299]
 [BS 5 377; AS 1949 43]
@@ -3495,13 +3754,5 @@ Art. 336c Abs. 1 Bst. a
 SR 742.40. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
 SR 833.1. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
 SR 220. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-Ergänzt von der Redaktionskommission der BVers (Art. 33 GVG - SR 171.11).
+Ergänzt von der Redaktionskommission der BVers [Art. 33 GVG – AS 1974 1051].
 Anpassung an die Änderung von Art. 336c Abs. 1 Bst. a OR (SR 220).
-
-53
-
-510.10
-
-54
-
-Organisation und Verwaltung
