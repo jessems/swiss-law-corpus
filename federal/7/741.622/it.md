@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/268"
 title: "Ordinanza del 15 giugno 2001 sugli addetti alla sicurezza per il trasporto di merci pericolose su strada, per ferrovia e per via navigabile (Ordinanza sugli addetti alla sicurezza, OSAS)"
 short: "OSAS"
 lang: "it"
-version: "2001-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/268/20010701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-268-20010701-it-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/268/20030101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-268-20030101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza
 sugli addetti alla sicurezza per il trasporto di merci
 pericolose su strada, per ferrovia e per via navigabile
 (Ordinanza sugli addetti alla sicurezza, OSAS)
-del 15 giugno 2001 (Stato 24 luglio 2001)
+del 15 giugno 2001 (Stato 24 dicembre 2002)
 
 Il Consiglio federale svizzero,
 visti gli articoli 30 capoverso 4, 103 capoverso 1 e 106 capoverso 1 della legge federale del 19 dicembre 19581 sulla circolazione stradale;
@@ -50,18 +50,11 @@ a.
 impresa: ogni persona fisica o giuridica, ogni associazione di persone senza
 personalità giuridica e ogni istituzione statale con o senza personalità giuridica propria;
 
-b.
-
-merci pericolose: sostanze od oggetti designati come tali nell’ordinanza del
-17 aprile 19853 concernente il trasporto di merci pericolose su strada e
-
 RU 2001 1712
 1
 RS 741.01
 2
 RS 742.40
-3
-RS 741.621
 
 1
 
@@ -69,7 +62,9 @@ RS 741.621
 
 Circolazione stradale
 
-nell’ordinanza del 3 dicembre 19964 concernente il trasporto di merci pericolose per ferrovia.
+b.3 merci pericolose: sostanze od oggetti designati come tali nell’ordinanza del
+29 novembre 20024 concernente il trasporto di merci pericolose su strada e
+nell’ordinanza del 3 dicembre 19965 concernente il trasporto di merci pericolose per ferrovia.
 
 Sezione 2: Doveri dell’impresa
 Art. 4
@@ -111,7 +106,23 @@ Notificazione alle autorità
 Le imprese devono comunicare all’autorità esecutiva, spontaneamente ed entro 30
 giorni dalla designazione, i nomi degli addetti alla sicurezza e i settori specificati nel
 documento comprovante l’istruzione.
+
+3
+4
+5
+
+2
+
+Nuovo testo giusta l’art. 29 cpv. 2 n. 6 dell’O del 29 nov. 2002 concernente il trasporto di
+merci su strada, in vigore dal 1° gen. 2003 (RS 741.621).
+RS 741.621
+RS 742.401.6
+
+Addetti alla sicurezza per il trasporto di merci pericolose
+
 Art. 8
+
+741.622
 
 Statuto degli addetti alla sicurezza nell’azienda
 
@@ -121,17 +132,6 @@ adempiere i loro compiti.
 2 Devono accordare agli addetti alla sicurezza l’autonomia necessaria e assicurarsi
 
 che non derivi loro nessuno svantaggio dall’adempimento dei compiti.
-
-4
-
-2
-
-RS 742.401.6
-
-Addetti alla sicurezza per il trasporto di merci pericolose
-
-741.622
-
 3 Devono garantire agli addetti alla sicurezza il contatto diretto con il personale che
 
 si occupa delle operazioni di imballaggio, riempimento, spedizione, carico, trasporto
@@ -194,6 +194,11 @@ d.
 
 se i lavoratori dell’impresa interessati sono istruiti a sufficienza e se ciò è
 indicato nella documentazione relativa al personale;
+3
+
+741.622
+
+Circolazione stradale
 
 e.
 
@@ -204,13 +209,8 @@ pericolose;
 
 f.
 
-se vengono eseguite indagini e, sempreché sia necessario, se vengono allestiti rapporti su incidenti, eventi particolari o infrazioni gravi constatati du3
+se vengono eseguite indagini e, sempreché sia necessario, se vengono allestiti rapporti su incidenti, eventi particolari o infrazioni gravi constatati durante le operazioni di imballaggio, riempimento, spedizione, carico, trasporto o scarico di merci pericolose;
 
-741.622
-
-Circolazione stradale
-
-rante le operazioni di imballaggio, riempimento, spedizione, carico, trasporto o scarico di merci pericolose;
 g.
 
 se sono introdotte misure appropriate per evitare il ripetersi di incidenti,
@@ -265,6 +265,12 @@ oltre 24 ore.
 le misure che sono state adottate al fine di evitare altri incidenti analoghi.
 3 Le imprese devono consegnare il rapporto alle autorità esecutive.
 
+4
+
+Addetti alla sicurezza per il trasporto di merci pericolose
+
+741.622
+
 Sezione 4: Formazione ed esame degli addetti alla sicurezza
 Art. 13
 
@@ -272,14 +278,7 @@ Principio
 
 Gli addetti alla sicurezza devono possedere una formazione e aver superato i relativi
 esami.
-
-4
-
-Addetti alla sicurezza per il trasporto di merci pericolose
-
 Art. 14
-
-741.622
 
 Estensione della formazione
 
@@ -289,9 +288,9 @@ merci pericolose e sulle attività connesse, sulle prescrizioni vigenti a tale p
 sui compiti di cui agli articoli 11 e 12.
 2 Essa può limitarsi a uno o due mezzi di trasporto e a uno o più dei seguenti settori,
 
-composti delle classi definite nell’Accordo europeo del 30 settembre 19575 relativo
+composti delle classi definite nell’Accordo europeo del 30 settembre 19576 relativo
 al trasporto internazionale su strada delle merci pericolose (ADR) e nel Regolamento concernente il trasporto internazionale per ferrovia delle merci pericolose
-(RID)6, come segue:
+(RID)7, come segue:
 a.
 
 classe 1;
@@ -333,26 +332,8 @@ comprende 24 unità didattiche.
 2 Per ogni ulteriore mezzo di trasporto essa comprende 4 unità didattiche.
 3 Un’unità didattica dura almeno 45 minuti.
 
-Art. 17
-
-Attestato di formazione
-
-1 L’organizzatore della formazione rilascia un attestato di formazione se il parteci-
-
-pante ha seguito le unità didattiche prescritte per ottenerlo.
-2 L’attestato di formazione è valido un anno a partire dalla conclusione della formazione.
-3 L’attestato di formazione contiene le seguenti indicazioni:
-
-5
 6
-
-a.
-
-organizzatore della formazione;
-
-b.
-
-cognome, nome e indirizzo del partecipante;
+7
 
 RS 0.741.621
 Il RID (Allegato I al CIM; RS 0.742.403.1) non è pubblicato né nella RU né nella RS. Lo
@@ -362,7 +343,25 @@ stampato è ottenibile presso l’EDMZ, 3003 Berna.
 
 741.622
 
+Art. 17
+
 Circolazione stradale
+
+Attestato di formazione
+
+1 L’organizzatore della formazione rilascia un attestato di formazione se il parteci-
+
+pante ha seguito le unità didattiche prescritte per ottenerlo.
+2 L’attestato di formazione è valido un anno a partire dalla conclusione della formazione.
+3 L’attestato di formazione contiene le seguenti indicazioni:
+
+a.
+
+organizzatore della formazione;
+
+b.
+
+cognome, nome e indirizzo del partecipante;
 
 c.
 
@@ -385,10 +384,10 @@ Art. 18
 Presupposti per l’esame
 
 1 Chi dispone di un attestato di formazione valido può sostenere un esame.
-2 Un permesso secondo gli articoli 51 e 52 dell’ordinanza del 27 novembre 20007
+2 Un permesso secondo gli articoli 51 e 52 dell’ordinanza del 27 novembre 20008
 
 sugli esplosivi vale quale attestato di formazione per la classe 1 (art. 14 cpv. 2).
-3 Un certificato della categoria professionale 11.2 della tabella 3 B di cui all’allegato 3 dell’ordinanza del 15 settembre 19988 concernente le formazioni e le attività
+3 Un certificato della categoria professionale 11.2 della tabella 3 B di cui all’allegato 3 dell’ordinanza del 15 settembre 19989 concernente le formazioni e le attività
 permesse in materia di radioprotezione vale quale attestato di formazione per la classe 7 (art. 14 cpv. 2).
 4 Per sostenere l’esame volto a prolungare il documento comprovante l’istruzione
 non è necessario un attestato di formazione.
@@ -398,16 +397,31 @@ Art. 19
 Esame
 
 1 L’esame può riguardare soltanto i campi menzionati nella formazione.
-2 Al momento dell’esame i candidati devono provare di possedere le conoscenze
-necessarie in merito alle misure generali concernenti la prevenzione dei rischi e alle
+2 Al momento dell’esame i candidati devono provare di possedere le conoscenze necessarie in merito alle misure generali concernenti la prevenzione dei rischi e alle
 misure di sicurezza, nonché alle disposizioni concernenti i mezzi di trasporto contenute in atti normativi nazionali e internazionali.
-3 Le materie d’esame sono definite conformemente al numero 1.8.3.11 ADR9 e al
-
-numero 1.8.3.11 RID10.
+3 Le materie d’esame sono definite conformemente al numero 1.8.3.11 ADR10 e al
+numero 1.8.3.11 RID11.
 4 All’inizio di ogni anno, gli organi preposti agli esami comunicano alle autorità
 d’esecuzione le date degli stessi.
 
+8
+9
+10
+11
+
+6
+
+RS 941.411
+RS 814.501.261
+RS 0.741.621
+Il RID (Allegato I al CIM; RS 0.742.403.1) non è pubblicato né nella RU né nella RS. Lo
+stampato è ottenibile presso l’UCFSM, 3003 Berna.
+
+Addetti alla sicurezza per il trasporto di merci pericolose
+
 Art. 20
+
+741.622
 
 Organi preposti agli esami
 
@@ -415,13 +429,6 @@ Organi preposti agli esami
 
 cazioni riconosce gli organi autorizzati a eseguire gli esami.
 2 Un organo preposto agli esami deve:
-
-7
-8
-9
-10
-
-6
 
 a.
 
@@ -434,16 +441,6 @@ essere indipendente dalle imprese che impiegano addetti alla sicurezza;
 c.
 
 garantire l’obiettività degli esami;
-
-RS 941.411
-RS 814.501.261
-RS 0.741.621
-Il RID (Allegato I al CIM; RS 0.742.403.1) non è pubblicato né nella RU né nella RS. Lo
-stampato è ottenibile presso l’UCFSM, 3003 Berna.
-
-Addetti alla sicurezza per il trasporto di merci pericolose
-
-741.622
 
 d.
 
@@ -470,7 +467,7 @@ un documento comprovante l’istruzione.
 sua scadenza, il titolare supera nuovamente l’esame.
 4 Contenuto e forma del documento comprovante l’istruzione devono corrispondere
 
-al modello di cui al numero 1.8.3.11 ADR11 oppure al numero 1.8.3.11 RID12; nel
+al modello di cui al numero 1.8.3.11 ADR12 oppure al numero 1.8.3.11 RID13; nel
 documento comprovante l’istruzione dev’essere inoltre indicato il settore di validità
 secondo l’articolo 14 capoverso 2.
 5 Gli
@@ -481,30 +478,15 @@ Art. 22
 
 Documenti esteri comprovanti l’istruzione
 
-Sono riconosciuti come equivalenti i documenti esteri comprovanti l’istruzione rilasciati in applicazione della direttiva 96/35/CE del Consiglio, del 3 giugno 199613,
-relativa alla designazione e alla qualificazione professionale dei consulenti per la
-sicurezza dei trasporti su strada, per ferrovia o per via navigabile di merci pericolose, del numero 1.8.3 ADR14 o del numero 1.8.3 RID15.
+Sono riconosciuti come equivalenti i documenti esteri comprovanti l’istruzione rilasciati in applicazione della direttiva 96/35/CE del Consiglio, del 3 giugno 199614,
+relativa alla designazione e alla qualificazione professionale dei consulenti per la sicurezza dei trasporti su strada, per ferrovia o per via navigabile di merci pericolose,
+del numero 1.8.3 ADR15 o del numero 1.8.3 RID16.
 
-Sezione 5: Disposizioni penali per il settore delle strade
-Art. 23
-
-Dirigenti di imprese
-
-È punito con l’arresto o con la multa chi, in qualità di dirigente di impresa:
-
-11
 12
 13
 14
 15
-
-a.
-
-non designa alcun addetto alla sicurezza;
-
-b.
-
-non comunica nei termini previsti il nome degli addetti alla sicurezza designati;
+16
 
 RS 0.741.621
 Il RID (Allegato I al CIM; RS 0.742.403.1) non è pubblicato né nella RU né nella RS. Lo
@@ -519,6 +501,20 @@ stampato è ottenibile presso l’UCFSM, 3003 Berna.
 741.622
 
 Circolazione stradale
+
+Sezione 5: Disposizioni penali per il settore delle strade
+Art. 23
+
+Dirigenti di imprese
+
+È punito con l’arresto o con la multa chi, in qualità di dirigente di impresa:
+a.
+
+non designa alcun addetto alla sicurezza;
+
+b.
+
+non comunica nei termini previsti il nome degli addetti alla sicurezza designati;
 
 c.
 
@@ -567,17 +563,18 @@ Art. 26
 Disposizioni transitorie
 
 1 Gli addetti alla sicurezza devono essere designati entro il 31 dicembre 2002.
-2 La prova di un esame, equivalente a quello di cui all’articolo 19, superato nei tre
-anni precedenti l’entrata in vigore della presente ordinanza, vale quale documento
-comprovante l’istruzione per cinque anni dopo il superamento dell’esame.
 
 8
 
 Addetti alla sicurezza per il trasporto di merci pericolose
 
-Art. 27
-
 741.622
+
+2 La prova di un esame, equivalente a quello di cui all’articolo 19, superato nei tre
+anni precedenti l’entrata in vigore della presente ordinanza, vale quale documento
+comprovante l’istruzione per cinque anni dopo il superamento dell’esame.
+
+Art. 27
 
 Entrata in vigore
 
@@ -597,7 +594,7 @@ veicolo o battello
 Categoria
 di trasporto
 
-Sostanze od oggetti delle singole classi del RID16 e dell’ADR17
+Sostanze od oggetti delle singole classi del RID17 e dell’ADR18
 
 Quantità totale
 massima ammessa per unità
@@ -664,13 +661,13 @@ e 2900
 Classe 9:
 n. ONU 3245
 
-16
+17
 
 Il RID (Allegato I al CIM; RS 0.742.403.1) non è pubblicato né nella RU né nella RS.
 Lo stampato è ottenibile presso l’EDMZ, 3003 Berna.
 RS 0.741.621
 
-17
+18
 
 10
 
@@ -681,7 +678,7 @@ Addetti alla sicurezza per il trasporto di merci pericolose
 Categoria
 di trasporto
 
-Sostanze od oggetti delle singole classi del RID e dell’ADR
+Sostanze od oggetti delle singole classi del RID17 e dell’ADR18
 
 3
 
