@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/1098_1098_1098"
 title: "Règlement des fonctionnaires 2 du 15 mars 1993 (RF 2)"
 short: "RF 2"
 lang: "fr"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1098_1098_1098/20000101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1098_1098_1098-20000101-fr-pdf-a.pdf"
+version: "2000-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1098_1098_1098/20000401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1098_1098_1098-20000401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,11 +14,11 @@ Règlement des fonctionnaires 2 (RF 21)
 
 172.221.102.1
 
-du 15 mars 1993 (Etat le 8 février 2000)
+du 15 mars 1993 (Etat le 18 avril 2000)
 
 Le Conseil fédéral suisse,
-vu le statut des fonctionnaires (StF) 2;
-vu les articles 42, 2e alinéa, et 59 de la loi sur l’organisation de l’administration 3,
+vu le statut des fonctionnaires (StF)2;
+vu les articles 42, 2e alinéa, et 59 de la loi sur l’organisation de l’administration3,
 arrête:
 
 Chapitre premier: Dispositions générales
@@ -51,27 +51,26 @@ l’énergie et de la communication7;
 
 RO 1993 1098
 1
-Abréviation introduite par le ch. I de l'O du 18 oct. 1995, en vigueur depuis le 1 er janv.
+Abréviation introduite par le ch. I de l'O du 18 oct. 1995, en vigueur depuis le 1er janv.
 1996 (RO 1995 5079).
 2
 RS 172.221.10
 3
 [RO 1979 114, 1983 170 931 art. 59 ch. 2, 1985 699, 1987 226 ch. II 2 808, 1989 2116,
-1990 3 art. 1 er 1530 ch. II 1 1587 art. 1 er, 1991 362, 1992 2 art. 1 er 288 annexe ch. 2 510
-581 appendice ch. 2, 1993 1770, 1995 978 4093 annexe ch. 2 4362 art. 1 er 5050 annexe
+1990 3 art. 1er 1530 ch. II 1 1587 art. 1er, 1991 362, 1992 2 art. 1er 288 annexe ch. 2 510
+581 appendice ch. 2, 1993 1770, 1995 978 4093 annexe ch. 2 4362 art. 1er 5050 annexe
 ch. 1, 1996 546 annexe ch. 1 1486 1498 annexe ch. 1. RO 1997 2022 art. 63]. Voir
 actuellement la LF du 21 mars 1997 sur l'organisation du gouvernement et de
 l'administration (RS 172.010).
 4
 RS 837.0
 5
-Nouveau (x) terme (s) selon le ch. I de l'O du 18 oct. 1995, en vigueur depuis le 1er janv.
+Nouvelle abréviation selon le ch. I de l'O du 18 oct. 1995, en vigueur depuis le 1er janv.
 1996 (RO 1995 5079). Il a été tenu compte de cette modification dans tout le présent
 texte.
 6
-Nouveau (x) terme (s) selon le ch. I de l'O du 18 oct. 1995, en vigueur depuis le 1er janv.
-1996 (RO 1995 5079). Il a été tenu compte de cette modification dans tout le présent
-texte.
+Nouveaux termes selon le ch. I de l'O du 18 oct. 1995, en vigueur depuis le 1er janv. 1996
+(RO 1995 5079). Il a été tenu compte de cette modification dans tout le présent texte.
 7
 Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
 
@@ -92,10 +91,10 @@ StF
 Agents fédéraux
 
 le Département fédéral des finances;
-la Direction générale de la Poste et celle des CFF; 8
+la Direction générale de la Poste et celle des CFF;8
 la loi fédérale sur l’assurance-accidents9;
-la loi du 8 octobre 1971 10 sur la durée du travail;
-la loi fédérale d’organisation judiciaire 11;
+la loi du 8 octobre 197110 sur la durée du travail;
+la loi fédérale d’organisation judiciaire11;
 la loi fédérale sur la procédure administrative12;
 la Poste Suisse;13
 le règlement des fonctionnaires;
@@ -112,28 +111,18 @@ Compétence
 
 dispositions d’exécution appartient aux entreprises.
 2 Les entreprises sont représentées par leur direction générale.
-3 Elles
-
-peuvent, dans les limites des dispositions d’exécution, déléguer certaines
+3 Elles peuvent, dans les limites des dispositions d’exécution, déléguer certaines
 tâches et attributions à des services subordonnés.
-Art. 3
 
-Mise au concours public
-(art. 3)15
+Art. 2a15
 
-1 Toute mise au
+Convention collective de travail
 
-concours dans des organes publiés par la Confédération ou par
-les entreprises et accessibles au public est considérée comme mise au concours public.
-
-2 Les conditions particulières auxquelles doivent satisfaire les candidats sont indi-
-
-quées dans la mise au concours. Un délai d’inscription suffisant doit être accordé aux
-candidats.
-3 En principe, toute fonction à repourvoir doit faire l’objet d’une mise au concours.
-
-Les entreprises règlent les modalités de la mise au concours ainsi que les dérogations
-à l'obligation de mettre une fonction au concours. 16
+Conformément à l’art. 15, al. 2 de la loi du 20 mars 1998 sur les chemins de fer fédéraux16, ceux-ci sont autorisés à conclure une convention collective de travail avec
+leurs associations du personnel. Dans le cadre de ladite convention, il leur est permis
+de modifier ou de compléter les dispositions en vigueur relatives aux rapports de
+service du personnel fédéral. La convention collective de travail entrera en vigueur
+au plus tôt le 1er janvier 2001.
 
 8
 9
@@ -155,15 +144,33 @@ RS 172.021
 Nouvelle teneur selon le ch. I de l’O du 4 nov. 1998 (RO 1999 2).
 Nouveau terme selon le ch. I de l’O du 4 nov. 1998 (RO 1999 2). Il a été tenu compte de
 cette modification dans tout le présent texte.
-Les articles mentionnés entre parenthèses se réfèrent aux articles correspondants du StF.
-Nouvelle teneur selon le ch. I de l'O du 18 oct. 1995, en vigueur depuis le 1er janv. 1996
-(RO 1995 5079).
+Introduit par le ch. I de l'O du 16 fév. 2000, en vigueur depuis le 1er avril 2000 (RO 2000
+947).
+RS 742.31
 
 Règlement des fonctionnaires 2
 
-Art. 4
+Art. 3
 
 172.221.102.1
+
+Mise au concours public
+(art. 3)17
+
+1 Toute mise au
+
+concours dans des organes publiés par la Confédération ou par
+les entreprises et accessibles au public est considérée comme mise au concours public.
+
+2 Les conditions particulières auxquelles doivent satisfaire les candidats sont indi-
+
+quées dans la mise au concours. Un délai d’inscription suffisant doit être accordé aux
+candidats.
+3 En principe, toute fonction à repourvoir doit faire l’objet d’une mise au concours.
+Les entreprises règlent les modalités de la mise au concours ainsi que les dérogations
+à l'obligation de mettre une fonction au concours.18
+
+Art. 4
 
 Conditions régissant les nominations
 (art. 4)
@@ -171,24 +178,48 @@ Conditions régissant les nominations
 Les entreprises fixent les conditions régissant les nominations aux différentes fonctions de leur ressort. Sont applicables au surplus les dispositions mentionnées à l’article 14, 2e alinéa.
 Art. 5
 
-Nomination17
+Nomination19
 (art. 5)
 
 1 La
 
 nomination est communiquée au fonctionnaire par écrit. Elle mentionne la
-fonction, le lieu de service, la date d'entrée en fonction, la classe de salaire, la rétribution, le degré d'occupation du fonctionnaire ainsi que les obligations et arrangements spéciaux.18
+fonction, le lieu de service, la date d'entrée en fonction, la classe de salaire, la rétribution, le degré d'occupation du fonctionnaire ainsi que les obligations et arrangements spéciaux.20
 
-2 A sa première nomination, le fonctionnaire reçoit un exemplaire du statut des fonc-
-
-tionnaires et du présent règlement ainsi qu'un exemplaire de l'ordonnance du 24 août
-199419 régissant la CFP (statuts de la CFP) ou des statuts de la CPS du 18 août
-199420 (statuts CPS). 21
+2 A sa première nomination, le fonctionnaire reçoit un exemplaire du statut des fonctionnaires et du présent règlement ainsi qu'un exemplaire de l'ordonnance du 24 août
+199421 régissant la CFP (statuts de la CFP) ou des statuts de la CPS du 18 août
+199422 (statuts CPS).23
 3 La réélection visée par l’article 57 du StF a lieu par décision de portée générale. La
-
 réélection avec réserve ou la non-réélection est notifiée au fonctionnaire sous forme
 de décision.
+
+17
+18
+19
+20
+21
+22
+23
+
+Les articles mentionnés entre parenthèses se réfèrent aux articles correspondants du StF.
+Nouvelle teneur selon le ch. I de l'O du 18 oct. 1995, en vigueur depuis le 1er janv. 1996
+(RO 1995 5079).
+Nouvelle teneur selon le ch. I de l'O du 18 oct. 1995, en vigueur depuis le 1er janv. 1996
+(RO 1995 5079).
+Nouvelle teneur selon le ch. I de l'O du 18 oct. 1995, en vigueur depuis le 1er janv. 1996
+(RO 1995 5079).
+RS 172.222.1
+RS 172.222.2
+Nouvelle teneur selon le ch. I de l'O du 18 oct. 1995, en vigueur depuis le 1er janv. 1996
+(RO 1995 5079).
+
+3
+
+172.221.102.1
+
 Art. 6
+
+Agents fédéraux
 
 Incompatibilité
 (art. 7)
@@ -203,45 +234,24 @@ l’administration
 (art. 8)
 
 1 Est réputé lieu de service le lieu que l’autorité qui nomme assigne au fonctionnaire.
-2 Sous réserve du 3e alinéa, l’autorisation d’habiter hors du lieu de service est considérée comme accordée pour tout le territoire suisse.
+2 Sous réserve du 3e alinéa, l’autorisation d’habiter hors du lieu de service est consi-
+
+dérée comme accordée pour tout le territoire suisse.
 3 Lorsque le service l’exige, l’autorité qui nomme peut imposer des conditions au
 
 fonctionnaire qui veut habiter hors du lieu de service ou prescrire à un fonctionnaire
 d’élire domicile au lieu de service ou dans ses environs.
-17
-18
-19
-20
-21
-
-Nouvelle teneur selon le ch. I de l’O du 18 oct. 1995, en vigueur depuis le 1er janv. 1996
-(RO 1995 5079).
-Nouvelle teneur selon le ch. I de l’O du 18 oct. 1995, en vigueur depuis le 1er janv. 1996
-(RO 1995 5079).
-RS 172.222.1
-RS 172.222.2
-Nouvelle teneur selon le ch. I de l’O du 18 oct. 1995, en vigueur depuis le 1er janv. 1996
-(RO 1995 5079).
-
-3
-
-172.221.102.1
-
-Agents fédéraux
-
 4 Le fonctionnaire est tenu d’indiquer au service dont il dépend son état civil, son
-
 adresse, tous les faits déterminants pour le calcul de sa rétribution ainsi que son incorporation dans l’armée, le service civil ou la protection civile. Il doit signaler sans
-retard tout changement.22
+retard tout changement.24
+
 Art. 8
 
 Déplacement, attribution d’une autre occupation
 (art. 9)
 
-1 Le déplacement ou l’attribution d’une autre occupation doit être annoncé suffi-
-
-samment tôt au fonctionnaire et faire l'objet d'une décision si aucune entente n'est
-trouvée.23
+1 Le déplacement ou l’attribution d’une autre occupation doit être annoncé suffisamment tôt au fonctionnaire et faire l'objet d'une décision si aucune entente n'est
+trouvée.25
 2 L’autorité qui nomme peut aussi, avec l’accord du fonctionnaire, attribuer à celui-ci
 une autre occupation pour des raisons tenant à la formation et au perfectionnement
 professionnels ou à la formation professionnelle des cadres.
@@ -253,6 +263,12 @@ Durée du travail
 
 1 La semaine de travail est en moyenne:
 
+24
+25
+26
+
+4
+
 a.
 
 De 41 heures (durée normative) pour les fonctionnaires occupés à plein
@@ -260,7 +276,17 @@ temps;
 
 b.
 
-De moins de 41 heures, mais au minimum de 201/2 heures pour les fonctionnaires occupés à temps partiel.24
+De moins de 41 heures, mais au minimum de 201/2 heures pour les fonctionnaires occupés à temps partiel.26
+
+Nouvelle teneur selon le ch. I de l'O du 9 déc. 1996 (RO 1997 232).
+Nouvelle teneur selon le ch. I de l'O du 18 oct. 1995, en vigueur depuis le 1er janv. 1996
+(RO 1995 5079).
+Nouvelle teneur selon le ch. I de l'O du 21 déc. 1994, en vigueur depuis le 1er juin 1995
+(RO 1995 5).
+
+Règlement des fonctionnaires 2
+
+172.221.102.1
 
 2 Lorsque des circonstances particulière nécessitent une durée du travail plus longue,
 
@@ -283,36 +309,21 @@ place de travail à une autre est compté comme temps de travail. Les entreprise
 les limites pour la compensation du temps lors de voyages de service en Suisse ainsi
 que la mesure dans laquelle il est tenu compte du temps consacré aux voyages de
 service à l’étranger.
-5 Une majoration de temps de 10 pour cent est accordée au fonctionnaire pour le service accompli entre 20 heures et minuit.
+5 Une majoration de temps de 10 pour cent est accordée au fonctionnaire pour le ser-
 
-22
-23
-24
+vice accompli entre 20 heures et minuit.
+6 Une majoration de temps de 30 pour cent est accordée au fonctionnaire pour le ser-
 
-4
-
-Nouvelle teneur selon le ch. I de l'O du 9 déc. 1996 (RO 1997 232).
-Nouvelle teneur selon le ch. I de l'O du 18 oct. 1995, en vigueur depuis le 1er janv. 1996
-(RO 1995 5079).
-Nouvelle teneur selon le ch. I de l'O du 21 déc. 1994, en vigueur depuis le 1er juin 1995
-(RO 1995 5).
-
-Règlement des fonctionnaires 2
-
-172.221.102.1
-
-6 Une majoration de temps de 30 pour cent est accordée au fonctionnaire pour le service de nuit accompli entre minuit et 4 heures. Cette majoration est également accordée entre 4 heures et 5 heures lorsque le fonctionnaire prend son service avant 4
+vice de nuit accompli entre minuit et 4 heures. Cette majoration est également accordée entre 4 heures et 5 heures lorsque le fonctionnaire prend son service avant 4
 heures. La majoration de temps est portée de 30 à 40 pour cent dès le début de l’année civile dans laquelle le fonctionnaire a 55 ans.
 7 Les majorations de temps selon les 5e et 6e alinéas ne s’appliquent pas aux fonc-
 
-tionnaires qui ont droit au supplément versé selon l’article 61, 4 e alinéa.
-8 Des allégements particuliers de l’horaire de travail peuvent être accordés aux fonc-
-
-tionnaires exécutant d’autres travaux dans des conditions difficiles. Les entreprises
+tionnaires qui ont droit au supplément versé selon l’article 61, 4e alinéa.
+8 Des allégements particuliers de l’horaire de travail peuvent être accordés aux fonctionnaires exécutant d’autres travaux dans des conditions difficiles. Les entreprises
 règlent les modalités de détail.
 9 Pour les fonctionnaires assujettis à la LDT, les dispositions de cette loi et de l’or-
 
-donnance25 y relative du Conseil fédéral sont réservées en ce qui concerne les
+donnance27 y relative du Conseil fédéral sont réservées en ce qui concerne les
 2e à 4e alinéas ci-dessus.
 Art. 10
 
@@ -324,15 +335,24 @@ Fixation de l’horaire de travail
 semaine.
 2 L’horaire de travail mobile est instauré lorsque la marche du service le permet.
 3 Si les heures de travail sont accomplies selon un horaire qui diffère de l’horaire
-
 hebdomadaire ordinaire, les entreprises veilleront à ce qu’elles soient compensées en
 principe dans le délai d’un an.
 4 Les pauses de courte durée accordées par les entreprises comptent comme temps de
-
 travail.
+
+27
+
+RS 822.211
+
+5
+
+172.221.102.1
+
+Agents fédéraux
+
 5 Pour les fonctionnaires assujettis à la LDT, les dispositions de cette loi et de l’or-
 
-donnance26 y relative du Conseil fédéral sont applicables.
+donnance28 y relative du Conseil fédéral sont applicables.
 6 La compétence de fixer l’horaire de travail selon les 1er à 5e alinéas appartient aux
 
 entreprises; celles-ci sont tenues de consulter le personnel.
@@ -348,50 +368,58 @@ tionnaire dépend peut lui ordonner de faire des heures d’appoint ou des heure
 
 doit accomplir occasionnellement au-delà de la durée ordinaire du travail convenue
 avec lui et jusqu’à la durée ordinaire du travail de 8,4 heures par jour ou de
-42 heures par semaine (la Poste), ou de 8,2 heures par jour ou de 41 heures par se-
-
-25
-26
-
-RS 822.211
-RS 822.211
-
-5
-
-172.221.102.1
-
-Agents fédéraux
-
-maine (CFF). Les heures de travail ordonnées en plus de cette durée ordinaire de travail sont considérées comme heures supplémentaires.27
+42 heures par semaine (la Poste), ou de 8,2 heures par jour ou de 41 heures par semaine (CFF). Les heures de travail ordonnées en plus de cette durée ordinaire de travail sont considérées comme heures supplémentaires.29
 3 Par heures supplémentaires, on entend celles que le fonctionnaire doit accomplir
 
 au-delà de la journée de 8,4 heures ou de la semaine de 42 heures (la Poste) ou de la
-journée de 8,2 heures par jour ou de la semaine de 41 heures (CFF), ou encore pendant un jour chômé. 28
+journée de 8,2 heures par jour ou de la semaine de 41 heures (CFF), ou encore pendant un jour chômé.30
 4 Les heures de travail, les heures d’appoint et les heures supplémentaires ne doivent
-
 pas dépasser en tout et par jour 10,4 heures (la Poste) ou 10,2 heures (CFF), sauf
-dans des cas exceptionnels.29
+dans des cas exceptionnels.31
 5 En règle générale, les heures d'appoint et les heures supplémentaires doivent être
 
 compensées par un congé de même durée. Lorsque la compensation n'est pas possible dans un délai convenable, le fonctionnaire est indemnisé en espèces. L'indemnité
 versée pour les heures d'appoint s'élève à 100 pour cent de la rétribution calculée à
 l'heure. L'indemnité versée pour les heures supplémentaires est fixée conformément à
-l'article 63. Le moment de la compensation ou le versement de l'indemnité en espèces sera convenu avec le fonctionnaire.30
-6 ...31
+l'article 63. Le moment de la compensation ou le versement de l'indemnité en espèces sera convenu avec le fonctionnaire.32
+6 ...33
 7 Pour les fonctionnaires assujettis à la LDT, les dispositions de cette loi et de l’or-
 
-donnance32 y relative du Conseil fédéral sont applicables.
+donnance34 y relative du Conseil fédéral sont applicables.
+
+28
+29
+30
+31
+32
+33
+34
+
+6
+
+RS 822.211
+Nouvelle teneur selon le ch. I de l'O du 9 déc. 1996 (RO 1997 232).
+Nouvelle teneur selon le ch. I de l'O du 9 déc. 1996 (RO 1997 232).
+Nouvelle teneur selon le ch. I de l'O du 9 déc. 1996 (RO 1997 232).
+Nouvelle teneur selon le ch. I de l'O du 18 oct. 1995, en vigueur depuis le 1er janv. 1996
+(RO 1995 5079).
+Abrogé par le ch. I de l'O du 18 oct. 1995 (RO 1995 5079).
+RS 822.211
+
+Règlement des fonctionnaires 2
+
 Art. 12
+
+172.221.102.1
 
 Jours de repos
 (art. 10)
 
-1 Le fonctionnaire a droit à 63 jours de repos par année civile. 33
+1 Le fonctionnaire a droit à 63 jours de repos par année civile.35
 2 Sont réputés jours de repos les dimanches, le jour de l'an, l'Ascension, le jour de la
-
 fête nationale, Noël et les autres jours fériés au lieu de service qui coïncident avec un
-jour de travail.34
-2bis Lorsque le total selon le 2 e alinéa:
+jour de travail.36
+2bis Lorsque le total selon le 2e alinéa:
 
 a.
 
@@ -400,43 +428,15 @@ manquent. Ceux-ci peuvent en général être pris librement;
 
 b.
 
-Est supérieur à 63 jours, les entreprises décident de leur compensation. 35
+Est supérieur à 63 jours, les entreprises décident de leur compensation.37
 
 3 L’après-midi des veilles des jours fériés entiers visés au 2e alinéa, la durée ordinaire
 
 du travail est réduite d’une heure.
-
-27
-28
-29
-30
-31
-32
-33
-34
-35
-
-6
-
-Nouvelle teneur selon le ch. I de l'O du 9 déc. 1996 (RO 1997 232).
-Nouvelle teneur selon le ch. I de l'O du 9 déc. 1996 (RO 1997 232).
-Nouvelle teneur selon le ch. I de l'O du 9 déc. 1996 (RO 1997 232).
-Nouvelle teneur selon le ch. I de l'O du 18 oct. 1995, en vigueur depuis le 1er janv. 1996
-(RO 1995 5079).
-Abrogé par le ch. I de l'O du 18 oct. 1995 (RO 1995 5079).
-RS 822.211
-Nouvelle teneur selon le ch. I de l'O du 21 déc. 1994 (RO 1995 5).
-Nouvelle teneur selon le ch. I de l'O du 21 déc. 1994 (RO 1995 5).
-Introduit par le ch. I de l'O du 21 déc. 1994 (RO 1995 5).
-
-Règlement des fonctionnaires 2
-
-172.221.102.1
-
 4 Lorsqu’il prend ses fonctions ou les quitte dans le courant de l’année, le fonction-
 
 naire a droit au nombre de jours de repos pouvant être pris librement qui correspondent à la durée de son activité, mais au moins aux jours de repos tombant dans sa
-période d’activité.36
+période d’activité.38
 5 Les entreprises règlent:
 
 a.
@@ -458,22 +458,40 @@ la fermeture de services immédiatement avant ou après un jour férié, les heu
 
 6 Pour les fonctionnaires assujettis à la LDT, les dispositions de cette loi et de l’or-
 
-donnance37 y relative du Conseil fédéral sont applicables.38
+donnance39 y relative du Conseil fédéral sont applicables.40
 Art. 13
 
 Formation professionnelle
 (art. 11)
 
 1 Les entreprises règlent la formation pour leur ressort.
-2 Les entreprises veillent à ce que le personnel bénéficie d’une formation et d’un per-
-
-fectionnement professionnels servant les intérêts du service, tout en tenant compte en
+2 Les entreprises veillent à ce que le personnel bénéficie d’une formation et d’un perfectionnement professionnels servant les intérêts du service, tout en tenant compte en
 particulier de la planification de la relève et de son développement ainsi que de la
-fidélisation du personnel. Elles favorisent également le perfectionnement des connaissances personnelles.
-3 Le fonctionnaire auquel l’entreprise dispense une formation ou un perfectionne-
 
-ment professionnels occasionnant des frais élevés peut être tenu de rembourser ceuxci dans une mesure équitable, s’il quitte le service dans les cinq ans qui suivent la fin
+35
+36
+37
+38
+39
+40
+
+Nouvelle teneur selon le ch. I de l'O du 21 déc. 1994 (RO 1995 5).
+Nouvelle teneur selon le ch. I de l'O du 21 déc. 1994 (RO 1995 5).
+Introduit par le ch. I de l'O du 21 déc. 1994 (RO 1995 5).
+Nouvelle teneur selon le ch. I de l'O du 21 déc. 1994 (RO 1995 5).
+RS 822.211
+Nouvelle teneur selon le ch. I de l'O du 21 déc. 1994 (RO 1995 5).
+
+7
+
+172.221.102.1
+
+Agents fédéraux
+
+fidélisation du personnel. Elles favorisent également le perfectionnement des connaissances personnelles.
+3 Le fonctionnaire auquel l’entreprise dispense une formation ou un perfectionnement professionnels occasionnant des frais élevés peut être tenu de rembourser ceuxci dans une mesure équitable, s’il quitte le service dans les cinq ans qui suivent la fin
 de la formation et du perfectionnement professionnels.
+
 Art. 14
 
 Avancement
@@ -482,28 +500,10 @@ Avancement
 1 Toute promotion suppose que le fonctionnaire doit occuper une fonction plus éle-
 
 vée ou qu’il soit en permanence chargé de travaux correspondant à une fonction supérieure à celle qu’il remplit.
-2 Les prescriptions qui concernent les conditions régissant les nominations et pro-
-
-motions, établies par les entreprises en vertu de l’ordonnance du 15 décembre 198839
+2 Les prescriptions qui concernent les conditions régissant les nominations et promotions, établies par les entreprises en vertu de l’ordonnance du 15 décembre 198841
 concernant la classification des fonctions, sont déterminantes.
 
-36
-37
-38
-39
-
-Nouvelle teneur selon le ch. I de l'O du 21 déc. 1994 (RO 1995 5).
-RS 822.211
-Nouvelle teneur selon le ch. I de l'O du 21 déc. 1994 (RO 1995 5).
-RS 172.221.111.1
-
-7
-
-172.221.102.1
-
 Art. 15
-
-Agents fédéraux
 
 Exercice de charges publiques
 (art. 14)
@@ -512,14 +512,13 @@ Exercice de charges publiques
 2 L’autorisation n’est pas nécessaire lorsque le fonctionnaire est tenu d’accepter une
 charge publique en vertu d’une disposition du droit fédéral ou s’il est nommé membre d’un bureau électoral ou d’un bureau de dépouillement.
 3 L’autorisation précise les conditions auxquelles elle est accordée. En cas de refus,
-
 de limitation ou de retrait de l’autorisation, les raisons qui ont motivé la mesure sont
 communiquées au fonctionnaire.
 4 Le fonctionnaire obligé d’interrompre son service pour exercer une charge publi-
 
 que est tenu de demander congé en temps utile. Dans la mesure où le service le permet, le congé doit être accordé. Lorsque le fonctionnaire est mis à contribution plus
 de quinze jours par année, les entreprises décident si et dans quelle mesure il y a lieu
-de réduire son salaire40, ses jours de repos ou ses vacances.
+de réduire son salaire42, ses jours de repos ou ses vacances.
 Art. 16
 
 Activités accessoires
@@ -531,8 +530,21 @@ incompatibles avec l’exercice d’une fonction, au sens de l’article 15,
 1er alinéa, du StF, les activités accessoires qui:
 a.
 
+41
+42
+
+8
+
 compromettent l’observation du secret professionnel ou menacent les intérêts
 de la Confédération;
+
+RS 172.221.111.1
+Nouveau terme selon le ch. I de l’O du 18 oct. 1995, en vigueur depuis le 1er janv. 1996
+(RO 1995 5079). Il a été tenu compte de cette modification dans tout le présent texte.
+
+Règlement des fonctionnaires 2
+
+172.221.102.1
 
 b.
 
@@ -565,10 +577,6 @@ des avantages économiques à ses membres d’après le principe d’entraide.
 
 3 L’autorisation peut être accordée:
 
-40
-
-8
-
 a.
 
 lorsqu’il n’y a pas d’incompatibilité et que tout conflit est exclu entre les intérêts du service et ceux qui sont liés à l’activité accessoire;
@@ -576,37 +584,26 @@ lorsqu’il n’y a pas d’incompatibilité et que tout conflit est exclu entre
 b.
 
 pour la direction d’une société à but lucratif, lorsque:
-
-Nouveau terme selon le ch. I de l’O du 18 oct. 1995, en vigueur depuis le 1er janv. 1996
-(RO 1995 5079). Il a été tenu compte de cette modification dans tout le présent texte.
-
-Règlement des fonctionnaires 2
-
-1.
-
-2.
-c.
-
-Art. 17
-
-172.221.102.1
-
-le fonctionnaire est de surcroît lié d’une manière particulièrement
+1. le fonctionnaire est de surcroît lié d’une manière particulièrement
 étroite à la société à but lucratif par des rapports autres que financiers et
 que
-la situation sur le plan du personnel de la société à but lucratif semble
+2. la situation sur le plan du personnel de la société à but lucratif semble
 exiger la collaboration du fonctionnaire à la direction de celle-ci;
+
+c.
 
 pour toute activité accessoire à but lucratif, lorsque, sous réserve de la lettre
 a, l’entreprise n’est pas en mesure d’offrir un emploi à plein temps au fonctionnaire qu’elle occupe à temps partiel.
+
+Art. 17
+
 Obligation de verser le revenu
-(art. 15, 4 e al.)
+(art. 15, 4e al.)
 
 1 Le fonctionnaire exerçant une activité accessoire liée à sa fonction administrative
 
 ou aux tâches qui sont les siennes doit fournir au service dont il relève toutes les indications voulues sur le revenu qu’il en retire.
 2 Si le revenu total que lui procurent cette activité et son salaire fixé à l’article 36 du
-
 StF est supérieur à 110 pour cent du montant maximum de sa classe de
 salaire, le fonctionnaire doit verser l’excédent à l’entreprise. Celle-ci règle
 les modalités concernant le revenu déterminant et le versement d’une fraction de celui-ci.
@@ -614,7 +611,14 @@ les modalités concernant le revenu déterminant et le versement d’une fractio
 
 prises ou de la Confédération, le fonctionnaire peut être dispensé entièrement ou
 partiellement de l’obligation de verser une fraction de son revenu.
+
+9
+
+172.221.102.1
+
 Art. 18
+
+Agents fédéraux
 
 Inventions faites par le fonctionnaire
 (art. 16)
@@ -630,24 +634,14 @@ Logements de service
 sons de service. Le fonctionnaire ne peut pas prétendre à l’attribution d’un logement
 de service ou, si cette attribution lui est retirée, à un dédommagement.
 2 Pour fixer le montant de l’indemnité à payer par le fonctionnaire pour l’usage du
-
 logement de service, les entreprises tiendront compte du prix des loyers dans la
 localité, ainsi que des avantages et des inconvénients que présente le logement.
-3 Outre l’indemnité prévue au 2e alinéa, le fonctionnaire doit payer les charges loca-
-
-tives. Celles-ci sont déterminées en détail par les entreprises.
+3 Outre l’indemnité prévue au 2e alinéa, le fonctionnaire doit payer les charges locatives. Celles-ci sont déterminées en détail par les entreprises.
 4 Lorsque le fonctionnaire disposant d’un logement de service ou des membres de sa
 
 famille doivent fournir des services particuliers sortant du cadre des tâches qui sont
 les leurs, ils doivent être équitablement dédommagés.
-
-9
-
-172.221.102.1
-
 Art. 20
-
-Agents fédéraux
 
 Logements locatifs
 (art. 17)
@@ -677,13 +671,25 @@ extraordinaire.
 2 Dans les cas prévus au 1er alinéa, lettres b et c, le versement d’une indemnité peut
 remplacer la remise d’un uniforme, si les circonstances l’exigent.
 
-Art. 2241
+Art. 2243
 
 Avantages liés à l’entreprise
 (art. 19)
 
 Les entreprises règlent, chacune dans son ressort, l'octroi d'avantages liés à l'entreprise, tels que facilités de transport ou autres privilèges.
-Art. 2342
+
+43
+
+10
+
+Nouvelle teneur selon le ch. I de l’O du 18 oct. 1995, en vigueur depuis le 1er janv. 1996
+(RO 1995 5079).
+
+Règlement des fonctionnaires 2
+
+Art. 2344
+
+172.221.102.1
 
 Fonctionnaires dont le lieu de service est situé à l’étranger
 (art. 20a)
@@ -691,7 +697,7 @@ Fonctionnaires dont le lieu de service est situé à l’étranger
 Les entreprises règlent les particularités des rapports de service des fonctionnaires
 dont le lieu de service est situé à l’étranger (sauf dans la zone limitrophe). Lorsque
 cela paraît indiqué, les principes du règlement des fonctionnaires (3), du
-29 décembre 196443 peuvent être appliqués.
+29 décembre 196445 peuvent être appliqués.
 Art. 24
 
 Interdiction d’accepter des dons
@@ -706,22 +712,6 @@ il n’a normalement pas droit.
 2 Les gratifications modiques ayant le caractère de pourboires usuels et d’attentions
 
 ne sont pas visées par le 1er alinéa. Lorsque la nature du service ou l’indépendance
-41
-42
-43
-
-10
-
-Nouvelle teneur selon le ch. I de l’O du 18 oct. 1995, en vigueur depuis le 1er janv. 1996
-(RO 1995 5079).
-Nouvelle teneur selon le ch. I de l’O du 18 oct. 1995, en vigueur depuis le 1er janv. 1996
-(RO 1995 5079).
-RS 172.221.103
-
-Règlement des fonctionnaires 2
-
-172.221.102.1
-
 du fonctionnaire l’exige, les entreprises peuvent également interdire l’acceptation
 des gratifications de ce genre.
 Art. 25
@@ -735,9 +725,7 @@ ser en justice, prévue par l’article 28 du StF.
 2 Au besoin, le service compétent se fait désigner par l’autorité judiciaire les points
 
 sur lesquels doit porter la déposition du fonctionnaire. L’autorisation peut être générale ou limitée à certains points.
-3 La compétence d’accorder l’autorisation de déposer en justice appartient aux en-
-
-treprises.
+3 La compétence d’accorder l’autorisation de déposer en justice appartient aux entreprises.
 4 L’article 28 du StF et les 1er à 3e alinéas ci-dessus sont applicables par analogie en
 
 ce qui concerne les demandes de communication de pièces.
@@ -747,7 +735,22 @@ Responsabilité du fonctionnaire pour dommage causé
 
 La responsabilité du fonctionnaire qui a causé un dommage à une entreprise, à la
 Confédération ou à un tiers et la procédure tendant à fixer ce dommage sont réglées
-conformément à la loi sur la responsabilité44.
+conformément à la loi sur la responsabilité46.
+
+44
+45
+46
+
+Nouvelle teneur selon le ch. I de l’O du 18 oct. 1995, en vigueur depuis le 1er janv. 1996
+(RO 1995 5079).
+RS 172.221.103
+RS 170.32
+
+11
+
+172.221.102.1
+
+Agents fédéraux
 
 Chapitre 2: Dispositions disciplinaires
 Art. 27
@@ -759,7 +762,6 @@ Nature et degré de la mesure; prescription
 
 quels le fonctionnaire a obéi, de ses antécédents, de son grade et de ses responsabilités, ainsi que de l’atteinte portée aux intérêts du service.
 2 En cas de violation légère des devoirs de service, il ne sera pas prononcé de mesure
-
 disciplinaire si une admonestation, un rappel à l’ordre ou un avertissement sont suffisants.
 3 Le retrait des facilités de transport sera notamment décidé en cas d’emploi abusif
 
@@ -770,21 +772,8 @@ couverte de l’acte disciplinairement répréhensible et en tout cas trois ans 
 dernière violation des devoirs de service. La prescription est suspendue pendant la
 durée de la procédure pénale engagée en raison du même fait ou jusqu’à droit connu
 sur les recours exercés dans la procédure disciplinaire (art. 22, 2e et 3e al., de la loi
-sur la responsabilité45.
-
-44
-45
-
-RS 170.32
-RS 170.32
-
-11
-
-172.221.102.1
-
+sur la responsabilité47.
 Art. 28
-
-Agents fédéraux
 
 Application de mesures disciplinaires
 (art. 31)
@@ -797,23 +786,32 @@ mum prévu pour la fonction dans laquelle l’intéressé a été transféré.
 soit définitivement, soit pour la période administrative ou pour un temps plus court.
 Au terme fixé, le fonctionnaire a de nouveau droit au salaire antérieur.
 3 La réduction ou la suppression de l’augmentation ordinaire ne peut être prononcée
-
 qu’à l’égard de la prochaine augmentation ordinaire. La décision disciplinaire mentionnera si et, le cas échéant, quand renaît le droit à l’augmentation.
 4 Le produit des amendes est versé à la caisse d’une institution de bienfaisance de
-
 l’entreprise, s’il y en a une, sinon à la CFP ou à la CPS.
+
 Art. 29
 
 Mise au provisoire
-(art. 31, 5 e al.)
+(art. 31, 5e al.)
 
 1 La mise au provisoire est prononcée notamment lorsque la faute commise justifie-
 
 rait la révocation, mais que des circonstances méritant considération militent en faveur du maintien en service, à titre provisoire, du fonctionnaire fautif. Cette mesure
 sera réexaminée au plus tard après deux ans.
 2 La mise au provisoire a pour effet d’enlever au fonctionnaire la garantie tant de son
-
 maintien en fonction pendant la période administrative que du salaire légal. Quiconque est mis au provisoire ne doit pas recevoir les augmentations ordinaires et réelles
+
+47
+
+12
+
+RS 170.32
+
+Règlement des fonctionnaires 2
+
+172.221.102.1
+
 de salaire aussi longtemps que dure cette situation provisoire. En tant que l’autorité
 qui nomme n’en a pas expressément décidé autrement, les dispositions régissant les
 rapports de service des fonctionnaires sont, quant au reste, applicables par analogie
@@ -823,33 +821,19 @@ aux rapports de service provisoires.
 avertissement donné par écrit 30 jours à l’avance, ou même sans avertissement s’il y
 a de justes motifs. Elle fait savoir par écrit à l’intéressé si cette mesure est considérée
 ou non comme un licenciement dû à sa propre faute au sens des statuts de la CFP ou
-de la CPS46.
+de la CPS48.
 Art. 30
 
 Enquête disciplinaire
 (art. 32)
 
 1 L’ouverture d’une enquête disciplinaire doit être communiquée à l’inculpé, avec
-
 indication de l’infraction aux devoirs de service qui lui est reprochée. Le fonctionnaire doit être entendu et avoir l’occasion d’invoquer tous les faits à sa décharge.
 2 L’audition de l’inculpé, ainsi que les dépositions de témoins et d’experts, feront
-
 l’objet d’un procès-verbal. Cette formalité ne peut être supprimée que pour les infractions légères.
-
-46
-
-12
-
-RS 172.222.1/.2
-
-Règlement des fonctionnaires 2
-
-172.221.102.1
-
-3 Les
-
-entreprises désignent l’organe qui ouvre et instruit l’enquête disciplinaire.
+3 Les entreprises désignent l’organe qui ouvre et instruit l’enquête disciplinaire.
 Celle-ci peut aussi être confiée à des personnes ne faisant pas partie de l’entreprise.
+
 Art. 31
 
 Défense de l’inculpé
@@ -861,12 +845,11 @@ nique le résultat à l’inculpé. En même temps, elle lui indique le lieu où
 son mandataire pourra consulter les pièces sur lesquelles doit se fonder la décision
 disciplinaire. Le délai imparti à cet effet doit être suffisant.
 2 Dans le délai fixé, l’inculpé peut s’expliquer sur les faits qui lui sont reprochés
-
 ainsi que sur la question de sa culpabilité et demander un complément d’enquête.
 L’autorité disciplinaire statue sur cette demande.
 3 Le résultat du complément d’enquête est porté à la connaissance de l’inculpé ou, le
-
 cas échéant, de son mandataire, pour qu’il se prononce.
+
 Art. 32
 
 Décision disciplinaire
@@ -878,15 +861,24 @@ disciplinaire et les voies de droit.
 2 L’indication des voies de droit mentionne aussi le lieu où l’inculpé ou son manda-
 
 taire pourra consulter le dossier jusqu’à l’expiration du délai de recours.
-3 L’autorité disciplinaire peut prévoir qu’un éventuel recours formé contre une me-
+3 L’autorité disciplinaire peut prévoir qu’un éventuel recours formé contre une mesure disciplinaire autre que l’amende n’aura pas d’effet suspensif (art. 55, 2e al., PA).
 
-sure disciplinaire autre que l’amende n’aura pas d’effet suspensif (art. 55, 2e al., PA).
+48
+
+RS 172.222.1/.2
+
+13
+
+172.221.102.1
+
 Art. 33
+
+Agents fédéraux
 
 Autres prescriptions pour la procédure de première instance
 
 La procédure disciplinaire de première instance est réglée au surplus par les prescriptions générales sur la procédure administrative (art. 7 et ss, PA).
-Art. 3447
+Art. 3449
 
 Autorités disciplinaires de première instance
 (art. 33)
@@ -895,38 +887,23 @@ Autorités disciplinaires de première instance
 2 Les mesures disciplinaires contre les directeurs généraux de la Poste et des CFF
 
 sont prononcées par le DETEC.
-Art. 3548
+Art. 3550
 
 Procédure de recours
 (art. 33)
 
 La procédure de recours est régie part l'article 91.
-
-47
-48
-
-Nouvelle teneur selon le ch. I de l’O du 26 janv. 1994 (RO 1994 273).
-Nouvelle teneur selon le ch. I de l’O du 26 janv. 1994 (RO 1994 273).
-
-13
-
-172.221.102.1
-
-Agents fédéraux
-
-Art. 36 et 3749
+Art. 36 et 3751
 Art. 38
 
-Dispositions complémentaires concernant la procédure de recours 50
+Dispositions complémentaires concernant la procédure de recours52
 
-1 L’autorité de recours porte les observations de l’autorité inférieure à la connais-
-
-sance du recourant en lui donnant l’occasion de se prononcer à leur sujet. Le cas
-échéant, elle lui signale qu’il a le droit de solliciter l’avis de la commission disciplinaire sur le recours. (art. 60, 1 er al., StF).51
+1 L’autorité de recours porte les observations de l’autorité inférieure à la connaissance du recourant en lui donnant l’occasion de se prononcer à leur sujet. Le cas
+échéant, elle lui signale qu’il a le droit de solliciter l’avis de la commission disciplinaire sur le recours. (art. 60, 1er al., StF).53
 2 Au besoin, l’autorité de recours fait compléter l’enquête. L’article 31, 3e alinéa, est
 
 applicable.
-3 Lorsqu’elle ne statue pas définitivement, l’article 32, 2 e alinéa, est applicable. 52
+3 Lorsqu’elle ne statue pas définitivement, l’article 32, 2e alinéa, est applicable.54
 
 Art. 39
 
@@ -935,32 +912,8 @@ Responsabilité pénale
 1 Lorsque la violation des devoirs de service constitue en même temps une infraction
 
 aux lois pénales fédérales ou cantonales, le service compétent désigné par les entreprises transmet le dossier de l’enquête et les procès-verbaux d’interrogatoire au Ministère public de la Confédération.
-2 Lorsque les conditions requises à l’article 52 du StF sont remplies, le service com-
-
-pétent désigné par l’entreprise peut prononcer, par mesure préventive, la suspension
+2 Lorsque les conditions requises à l’article 52 du StF sont remplies, le service compétent désigné par l’entreprise peut prononcer, par mesure préventive, la suspension
 immédiate du fonctionnaire.
-3 Si le Ministère public de la Confédération estime que le fonctionnaire doit être
-
-poursuivi pénalement, il en fait la proposition au Département fédéral de justice et
-police. La procédure est réglée conformément à la loi sur la responsabilité53.
-
-Chapitre 3: Rétribution
-Art. 40
-
-Dépassement du montant maximum des salaires
-(art. 36, 3 e et 4e al)54
-
-1 Le
-
-montant maximum du salaire peut être dépassé lorsqu’il s’agit d’engager
-ou de retenir au service de la Confédération une personne tout particulièrement qualifiée.
-
-2 La
-
-compétence d’accorder un dépassement du montant maximum du salaire
-appartient au Conseil fédéral et au Conseil d’administration de la Poste ou à celui
-des CFF, s’ils sont l’autorité qui nomme, à la DG de la Poste ou à celle des CFF
-dans les autres cas.
 
 49
 50
@@ -971,19 +924,38 @@ dans les autres cas.
 
 14
 
+Nouvelle teneur selon le ch. I de l’O du 26 janv. 1994 (RO 1994 273).
+Nouvelle teneur selon le ch. I de l’O du 26 janv. 1994 (RO 1994 273).
 Abrogés part le ch. I de l'O du 26 janv. 1994 (RO 1994 273).
 Nouvelle teneur selon le ch. I de l'O du 26 janv. 1994 (RO 1994 273).
 Nouvelle teneur selon le ch. I de l'O du 26 janv. 1994 (RO 1994 273).
 Nouvelle teneur selon le ch. I de l'O du 26 janv. 1994 (RO 1994 273).
-RS 170.32
-Nouvelle teneur de la parenthèse selon le ch. I de l'O du 18 oct. 1995, en vigueur depuis le
-1er janv. 1996 (RO 1995 5079).
 
 Règlement des fonctionnaires 2
 
 172.221.102.1
 
-3 ...55
+3 Si le Ministère public de la Confédération estime que le fonctionnaire doit être
+
+poursuivi pénalement, il en fait la proposition au Département fédéral de justice et
+police. La procédure est réglée conformément à la loi sur la responsabilité55.
+
+Chapitre 3: Rétribution
+Art. 40
+
+Dépassement du montant maximum des salaires
+(art. 36, 3e et 4e al)56
+
+1 Le montant maximum du salaire peut être dépassé lorsqu’il s’agit d’engager
+ou de retenir au service de la Confédération une personne tout particulièrement qualifiée.
+2 La
+
+compétence d’accorder un dépassement du montant maximum du salaire
+appartient au Conseil fédéral et au Conseil d’administration de la Poste ou à celui
+des CFF, s’ils sont l’autorité qui nomme, à la DG de la Poste ou à celle des CFF
+dans les autres cas.
+
+3 ...57
 
 Art. 41
 
@@ -991,18 +963,16 @@ Indemnité de résidence
 (art. 37)
 
 1 L’indemnité de résidence s’élève au maximum à 4100 francs par an (indice de
-
 119,0 points).
 2 Le DFF classe les lieux de service qui donnent droit à une indemnité de résidence
-
 en treize zones, d’après les critères mentionnés à l’article 37, 1er alinéa, du StF. Les
-montants prévus pour la Poste figurent dans l’appendice du règlement des fonctionnaires (1) du 10 novembre 195956 (RF 1). Les CFF établissent un barème particulier.
-Les entreprises publient les montants de manière appropriée pour leur ressort. 57
+montants prévus pour la Poste figurent dans l’appendice du règlement des fonctionnaires (1) du 10 novembre 195958 (RF 1). Les CFF établissent un barème particulier.
+Les entreprises publient les montants de manière appropriée pour leur ressort.59
 3 Le fonctionnaire touche en principe l’indemnité de résidence prévue pour le lieu de
-
 service. Si l’indemnité de résidence valable pour le lieu de domicile est plus élevée
 que celle qui est prévue pour le lieu de service, le fonctionnaire a droit à l’indemnité
 de résidence fixée pour le lieu de domicile.
+
 Art. 42
 
 Allocation complémentaire
@@ -1011,10 +981,30 @@ Allocation complémentaire
 1 L’allocation complémentaire s’élève au maximum à 2500 francs par an (indice de
 
 119,0 points).
+
+55
+56
+57
+58
+59
+
+RS 170.32
+Nouvelle teneur de la parenthèse selon le ch. I de l'O du 18 oct. 1995, en vigueur depuis le
+1er janv. 1996 (RO 1995 5079).
+Abrogé par le ch. I de l'O du 18 oct. 1995 (RO 1995 5079).
+RS 172.221.101 Cet appendice n'est pas publié au RO.
+Nouvelle teneur selon le ch. I de l'O du 18 déc. 1996 (RO 1997 301).
+
+15
+
+172.221.102.1
+
+Agents fédéraux
+
 2 Les entreprises peuvent verser au fonctionnaire une allocation complémentaire dans
 
-le cadre de l’article 37, 2 e alinéa, du StF. 58
-Art. 4359
+le cadre de l’article 37, 2e alinéa, du StF.60
+Art. 4361
 
 Salaire initial
 (art. 39)
@@ -1026,7 +1016,7 @@ marché de l'emploi. Le salaire initial peut être inférieur au montant minimum
 classe de salaire déterminante.
 2 Les entreprises édictent des instructions.
 
-Art. 4460
+Art. 4462
 
 Augmentation ordinaire de salaire
 (art. 40)
@@ -1034,36 +1024,11 @@ Augmentation ordinaire de salaire
 1 L'augmentation ordinaire de salaire n'est octroyée au fonctionnaire que si les pres-
 
 tations qu'il fournit sont suffisantes. Le montant en est fixé compte tenu desdites
-55
-56
-57
-58
-59
-60
-
-Abrogé par le ch. I de l'O du 18 oct. 1995 (RO 1995 5079).
-RS 172.221.101 Cet appendice n'est pas publié au RO.
-Nouvelle teneur selon le ch. I de l'O du 18 déc. 1996 (RO 1997 301).
-Nouvelle teneur selon le ch. I de l'O du 18 oct. 1995, en vigueur depuis le 1er janv. 1996
-(RO 1995 5079).
-Nouvelle teneur selon le ch. I de l'O du 18 oct. 1995, en vigueur depuis le 1er janv. 1996
-(RO 1995 5079).
-Nouvelle teneur selon le ch. I de l'O du 18 oct. 1995, en vigueur depuis le 1er janv. 1996
-(RO 1995 5079).
-
-15
-
-172.221.102.1
-
-Agents fédéraux
-
 prestations; il correspond en règle générale à un huitième de la différence entre le
 minimum et le maximum de la classe de salaire dans laquelle le fonctionnaire est
 rangé à la fin de l'année civile. Il peut être réduit à un douzième ou passer à un
 sixième de cette différence. Les entreprises édictent des instructions.
-2 Si le fonctionnaire n'est pas en service depuis une année civile entière ou s'il a ob-
-
-tenu un congé non payé excédant 30 jours ou un mois, l'augmentation ordinaire de
+2 Si le fonctionnaire n'est pas en service depuis une année civile entière ou s'il a obtenu un congé non payé excédant 30 jours ou un mois, l'augmentation ordinaire de
 salaire qu'il reçoit est réduite proportionnellement à la période manquante ou à la
 durée de l'absence.
 3 Le fonctionnaire promu le 1er janvier n'a droit à l'augmentation ordinaire de salaire
@@ -1071,7 +1036,7 @@ que si le maximum de la classe de salaire dans laquelle il était rangé avant d
 promu n'est pas dépassé.
 4 Les entreprises règlent les détails.
 
-Art. 4561
+Art. 4563
 
 Augmentation extraordinaire de salaire
 
@@ -1079,17 +1044,35 @@ Augmentation extraordinaire de salaire
 
 dinaire de salaire équivaut, sous réserve du maximum de la nouvelle classe, en règle
 générale à un sixième de la différence entre le minimum et le maximum de la nouvelle classe de salaire.
-2 Les montants fixés au 1er alinéa peuvent être dépassés lorsqu'un salaire manifeste-
-
-ment trop bas résulterait de leur application ou lorsqu'il s'agit de retenir une personne
+2 Les montants fixés au 1er alinéa peuvent être dépassés lorsqu'un salaire manifestement trop bas résulterait de leur application ou lorsqu'il s'agit de retenir une personne
 particulièrement qualifiée.
+
+60
+61
+62
+63
+
+16
+
+Nouvelle teneur selon le ch. I de l’O du 18 oct. 1995, en vigueur depuis le 1er janv. 1996
+(RO 1995 5079).
+Nouvelle teneur selon le ch. I de l’O du 18 oct. 1995, en vigueur depuis le 1er janv. 1996
+(RO 1995 5079).
+Nouvelle teneur selon le ch. I de l’O du 18 oct. 1995, en vigueur depuis le 1er janv. 1996
+(RO 1995 5079).
+Nouvelle teneur selon le ch. I de l’O du 18 oct. 1995, en vigueur depuis le 1er janv. 1996,
+à l'exception de l'al. 1 qui entre en vigueur le 1er janv. 1997 (RO 1995 5079).
+
+Règlement des fonctionnaires 2
+
+172.221.102.1
+
 3 Le fonctionnaire qui a plus de 60 ans bénéficie en règle générale, en lieu et place
 
 d'une promotion, du versement d'une allocation non assurée, adaptée au renchérissement.
-4 Une
-
-augmentation extraordinaire de salaire peut être allouée indépendamment
+4 Une augmentation extraordinaire de salaire peut être allouée indépendamment
 d'une promotion et jusqu'au maximum de la classe de salaire déterminante:
+
 a.
 
 Si le salaire versé jusqu'alors a été fixé manifestement trop bas;
@@ -1109,20 +1092,8 @@ Allocation de séjour à l’étranger
 
 droit à une allocation de séjour à l’étranger. Celle-ci est déterminée d’après l’article
 37 du StF et l’article 41 du présent règlement; elle doit en outre tenir compte des dépenses particulières qu’implique le séjour à l’étranger du fonctionnaire et de sa famille.
-2 Le DFF règle le droit à l’allocation selon le 1 er alinéa.
-
-61
-
-16
-
-Nouvelle teneur selon le ch. I de l’O du 18 oct. 1995, en vigueur depuis le 1er janv. 1996,
-à l'exception de l'al. 1 qui entre en vigueur le 1er janv. 1997 (RO 1995 5079).
-
-Règlement des fonctionnaires 2
-
-172.221.102.1
-
-3 Les entreprises fixent les autres allocations de séjour à l’étranger.62
+2 Le DFF règle le droit à l’allocation selon le 1er alinéa.
+3 Les entreprises fixent les autres allocations de séjour à l’étranger.64
 
 Art. 47
 
@@ -1134,10 +1105,9 @@ droit aux allocations sociales prévues aux articles 43 et 43a du StF.
 Art. 48
 
 Allocation de mariage et allocation de naissance
-(art. 43, 1 er et 2e al.)
+(art. 43, 1er et 2e al.)
 
 1 Le droit à l’allocation unique de mariage prend naissance au moment du mariage
-
 civil.
 2 En cas de résiliation volontaire des rapports de service ou de licenciement dû à la
 
@@ -1146,61 +1116,48 @@ l’allocation de mariage à rembourser correspond à un cinquième pour chaque 
 de service manquante; les fractions d’une année sont réputées année de service non
 accomplie.
 3 Le droit à l’allocation de mariage ou de naissance dépend du degré d’occupation du
-
 fonctionnaire au moment où l’événement se produit. Si le degré d’occupation est réduit pendant le mois où le fonctionnaire se marie, l’allocation de mariage est versée,
 sous réserve du 2e alinéa, proportionnellement au degré d’occupation fixé avant la
 réduction. Si celui-ci est réduit pendant la grossesse, l’allocation de naissance est
 versée proportionnellement au degré d’occupation fixé avant la réduction.
-Art. 49
 
-Allocation familiale
-(art. 43, 3 e à 4e al.)63
-
-1 Si les parents vivant en ménage commun remplissent tous deux les conditions don-
-
-nant droit à l'allocation familiale définie à l'article 43, 3e alinéa, du StF, celle-ci n'est
-versée qu'une seule fois. Les ayants droit s'entendent pour déterminer le bénéficiaire.64
-2 Le fonctionnaire a droit également à l’allocation familiale lorsque, en vertu de l’in-
-
-terdiction de cumuler les allocations, il ne reçoit aucune allocation pour enfants qu’il
-pourrait cependant prétendre.
-3 L'allocation familiale n'est pas réduite si le droit à l'allocation pour enfants est ré-
-
-duit de moitié en vertu de l'article 50, 3e alinéa, ou de l'article 54, 1er alinéa. Elle est
-également versée en entier si le droit à l'allocation pour enfants est supprimé provi-
-
-62
-63
 64
 
 Nouvelle teneur selon le ch. I de l’O du 18 oct. 1995, en vigueur depuis le 1er janv. 1996
-(RO 1995 5079).
-Nouvelle teneur de la parenthèse selon le ch. I de l'O du 18 oct. 1995, en vigueur depuis le
-1er janv. 1996 (RO 1995 5079).
-Nouvelle teneur selon le ch. I de l'O du 18 oct. 1995, en vigueur depuis le 1er janv. 1996
 (RO 1995 5079).
 
 17
 
 172.221.102.1
 
+Art. 49
+
 Agents fédéraux
 
-soirement pour cause d’interruption de la formation au sens de l’article 51, 2e alinéa.65
-4 L’état d’invalidité (art. 43, 3e al., let. b, StF) est réputé établi lorsqu’existe un droit
+Allocation familiale
+(art. 43, 3e à 4e al.)65
 
+1 Si les parents vivant en ménage commun remplissent tous deux les conditions donnant droit à l'allocation familiale définie à l'article 43, 3e alinéa, du StF, celle-ci n'est
+versée qu'une seule fois. Les ayants droit s'entendent pour déterminer le bénéficiaire.66
+2 Le fonctionnaire a droit également à l’allocation familiale lorsque, en vertu de l’interdiction de cumuler les allocations, il ne reçoit aucune allocation pour enfants qu’il
+pourrait cependant prétendre.
+3 L'allocation familiale n'est pas réduite si le droit à l'allocation pour enfants est ré-
+
+duit de moitié en vertu de l'article 50, 3e alinéa, ou de l'article 54, 1er alinéa. Elle est
+également versée en entier si le droit à l'allocation pour enfants est supprimé provisoirement pour cause d'interruption de la formation au sens de l'article 51, 2e alinéa.67
+4 L’état d’invalidité (art. 43, 3e al., let. b, StF) est réputé établi lorsqu’existe un droit
 à une rente entière d’invalidité.
 5 Si le droit à l'allocation pour enfants s'éteint en raison du décès de l'enfant, l'allo-
 
 cation familiale est encore versée durant six mois, en vertu de l'article 43, 4e alinéa,
-du StF, même si le fonctionnaire n'y a en principe plus droit. 66
+du StF, même si le fonctionnaire n'y a en principe plus droit.68
 6 A un devoir d’assistance (art. 43, 3e al., let. c, StF) le fonctionnaire qui est tenu, en
 vertu de la loi, de fournir des prestations d’assistance et de verser régulièrement des
 contributions à des parents en ligne ascendante ou descendante ou à des frères et
 sœurs tombés dans le besoin. La nécessité de l’assistance doit être confirmée par une
 autorité compétente.
-7 ...67
-8 ...68
+7 ...69
+8 ...70
 
 Art. 50
 
@@ -1208,6 +1165,15 @@ Droit à l’allocation pour enfants; principes
 (art. 43a et 43b, 2e al., let. a)
 
 1 Le fonctionnaire a droit à une allocation pour les enfants ci-après dont il a la garde:
+
+65
+66
+67
+68
+69
+70
+
+18
 
 a.
 
@@ -1218,15 +1184,30 @@ b.
 les enfants du conjoint, les enfants recueillis et les enfants de membres de sa
 famille, qu’il a recueillis durablement en vue de leur entretien et de leur éducation.
 
+Nouvelle teneur de la parenthèse selon le ch. I de l'O du 18 oct. 1995, en vigueur depuis le
+1er janv. 1996 (RO 1995 5079).
+Nouvelle teneur selon le ch. I de l'O du 18 oct. 1995, en vigueur depuis le 1er janv. 1996
+(RO 1995 5079).
+Nouvelle teneur selon le ch. I de l'O du 18 oct. 1995, en vigueur depuis le 1er janv. 1996
+(RO 1995 5079).
+Nouvelle teneur selon le ch. I de l'O du 18 oct. 1995, en vigueur depuis le 1er janv. 1996
+(RO 1995 5079).
+Abrogé par le ch. I de l'O du 18 déc. 1996 (RO 1997 301).
+Abrogé par le ch. I de l'O du 18 oct. 1995 (RO 1995 5079).
+
+Règlement des fonctionnaires 2
+
+172.221.102.1
+
 2 Pour les enfants de 18 à 25 ans révolus qui sont incapables de gagner leur vie ou
 
 qui font un apprentissage ou des études, le fonctionnaire touche l’allocation même
 s’ils ne sont pas placés sous sa garde.
 3 Le fonctionnaire a en outre droit à l’allocation lorsque, en vertu d’une obligation
-
 légale d’entretien ou d’assistance, il verse à un enfant des contributions atteignant au
 moins le double du montant de l’allocation pour enfants déterminante. Si ses contributions sont inférieures, mais atteignent au moins le montant simple de l’allocation,
 il a droit à la moitié de l’allocation.
+
 Art. 51
 
 Droit à l’allocation pour enfants pendant la formation
@@ -1236,24 +1217,8 @@ Droit à l’allocation pour enfants pendant la formation
 
 future activité lucrative et durant au moins un mois. Elle comprend notamment:
 a.
-65
-66
-67
-68
-
-18
 
 les apprentissages et le perfectionnement professionnel;
-Nouvelle teneur selon le ch. I de l’O du 18 oct. 1995, en vigueur depuis le 1er janv. 1996
-(RO 1995 5079).
-Nouvelle teneur selon le ch. I de l’O du 18 oct. 1995, en vigueur depuis le 1er janv. 1996
-(RO 1995 5079).
-Abrogé par le ch. I de l'O du 18 déc. 1996 (RO 1997 301).
-Abrogé par le ch. I de l'O du 18 oct. 1995 (RO 1995 5079).
-
-Règlement des fonctionnaires 2
-
-172.221.102.1
 
 b.
 
@@ -1265,20 +1230,19 @@ c.
 les stages que requièrent la formation professionnelle ou les études ou qui en
 font partie intégrante.
 
-2 La formation est considérée comme interrompue et le droit à l’allocation est sup-
+2 La formation est considérée comme interrompue et le droit à l’allocation est supprimé:
 
-primé:
 a.
 
 lorsque, après avoir terminé une étape de formation, l’enfant ne se présente
 pas à la première occasion à l’étape suivante, bien qu’il remplisse les conditions pour y être admis; s’il ne peut se présenter à l’étape suivante dans les
 six mois, le droit à l’allocation est supprimé à partir du septième mois;
 
-b.69 pendant l’école de recrues, les services d’avancement et le service civil. Si le
+b.71 pendant l’école de recrues, les services d’avancement et le service civil. Si le
 droit à l’allocation pour enfants existe immédiatement avant et après lesdits
 services, on supprimera une allocation mensuelle pour chaque tranche de 30
 jours de service soldés par année civile, conformément à la loi fédérale du 25
-septembre 195270 sur le régime des allocations pour perte de gain en faveur
+septembre 195272 sur le régime des allocations pour perte de gain en faveur
 des personnes servant dans l'armée ou dans la protection civile. Les fractions
 de 30 jours seront négligées;
 c.
@@ -1286,17 +1250,28 @@ c.
 dès le treizième mois, si la formation a été interrompue pour cause de maladie ou d’accident.
 
 3 Lorsque l’enfant de plus de 18 ans touche un revenu pendant sa formation, le droit
-
 à l’allocation peut être réduit ou supprimé. Le revenu déterminant est fixé conformément à l’article 54. Les revenus obtenus pendant les vacances usuelles ne sont pas
 pris en considération. En cas d’interruption considérée comme temps de formation,
 le revenu mensuel moyen sera calculé pour cette période.
+
+71
+72
+
+Nouvelle teneur selon le ch. I de l'O du 9 déc. 1996 (RO 1997 232).
+RS 834.1
+
+19
+
+172.221.102.1
+
 Art. 52
+
+Agents fédéraux
 
 Concours des droits à l’allocation pour enfants
 (art. 43b, 2e al.)
 
 1 Lorsque plusieurs fonctionnaires prétendent des allocations pour le même enfant,
-
 on leur versera tout au plus le montant de l’allocation entière. Les fonctionnaires
 ayant droit à l’allocation s’entendront pour en déterminer les bénéficiaires et le
 montant dû à chacun d’eux. S’ils ne parviennent pas à une entente, le service compétent désigné par l’entreprise tranche.
@@ -1313,18 +1288,6 @@ Droit à l’allocation pour enfants en cas d’incapacité de gain
 1 Est réputé incapable de gagner sa vie l’enfant que la commission de l’AI a déclaré
 
 totalement incapable de travailler.
-69
-70
-
-Nouvelle teneur selon le ch. I de l'O du 9 déc. 1996 (RO 1997 232).
-RS 834.1
-
-19
-
-172.221.102.1
-
-Agents fédéraux
-
 2 Lorsque le revenu de l’enfant dépasse les limites fixées à l’article 54, 1er alinéa, le
 
 droit à l’allocation est réduit ou supprimé.
@@ -1341,6 +1304,8 @@ déterminante, le droit à l’allocation est supprimé. Si ce revenu dépasse l
 dix allocations mensuelles, mais n’excède pas le montant annuel de l’allocation, le
 droit à l’allocation est réduit de moitié.
 2 Le revenu mensuel se calcule de la manière suivante:
+
+20
 
 a.
 
@@ -1365,11 +1330,20 @@ le supplément de réadaptation.
 b.
 
 sont déduits:
-1. l’écolage, les taxes d’inscription aux cours ou le denier d’apprentissage
+
+Règlement des fonctionnaires 2
+
+1.
+
+2.
+
+172.221.102.1
+
+l’écolage, les taxes d’inscription aux cours ou le denier d’apprentissage
 fixés dans le contrat, sans les frais d’examen, le montant étant réparti
 sur la période de formation ou d’apprentissage pour laquelle ils doivent
 être acquittés;
-2. un montant forfaitaire de 480 francs par mois pour le logement et la
+un montant forfaitaire de 480 francs par mois pour le logement et la
 nourriture, si l’enfant ne loge pas à la maison.
 
 3 Si le revenu varie, on en déterminera la moyenne pour la durée de l’activité lucra-
@@ -1384,12 +1358,6 @@ partiel
 Sont réputés cas spéciaux permettant au fonctionnaire occupé à temps partiel de toucher l’allocation entière, ceux où l’intéressé prouve qu’il ne peut pas prétendre
 l’allocation à un autre titre et qu’il a durablement la garde d’un enfant qu’il éduque
 seul:
-20
-
-172.221.102.1
-
-Règlement des fonctionnaires 2
-
 a.
 
 à l’entretien duquel il subvient et
@@ -1416,27 +1384,33 @@ conditions donnant droit à l’allocation pour enfants.
 Art. 58
 
 Indemnité pour frais de déplacement
-(art. 44, 1 er al., let. a)
+(art. 44, 1er al., let. a)
 
 1 Le fonctionnaire qui effectue un déplacement hors de son lieu de service et de do-
 
 micile a droit au remboursement des frais supplémentaires qui en découlent.
-2 Sous réserve du 9 e alinéa, l’indemnité s’élève à
+2 Sous réserve du 9e alinéa, l’indemnité s’élève à
+
+21
+
+172.221.102.1
 
 Fonctionnaire
+
+Agents fédéraux
 
 Petit déjeuner
 
 Repas principal
-Fr.
 
 Nuit et
 petit déjeuner
 Fr.
 
+Dépenses accessoires
+
 Fr.
 
-Dépenses accessoires
 Fr.
 
 Tous
@@ -1474,13 +1448,14 @@ fonctionnaire n’a pas
 droit à une indemnité
 pour repas principal
 – 11 heures et que le
-fonctionnaire ne touche
-qu’une indemnité pour
-repas principal
+fonctionnaire ne touche qu’une indemnité
+pour repas principal
 – 15 heures et que le
 fonctionnaire n’a pas
 droit à une indemnité
 pour la nuit
+
+Fr.
 
 3 Si les indemnités prévues au 2e alinéa ne couvrent pas les dépenses supplémentai-
 
@@ -1489,20 +1464,13 @@ dans les cas dûment motivés et sur présentation de la facture.
 4 La durée de l’absence donnant droit à l’indemnité pour dépenses accessoires est
 
 calculée à partir de 6 h. 30 le jour du retour.
-
-21
-
-172.221.102.1
-
-Agents fédéraux
-
 5 Le fonctionnaire dont l’horaire de travail n’est pas fixé selon un tableau de service
+
 (p. ex. horaire de travail mobile) touche l’indemnité pour repas principal lorsque les
 heures de départ ou d’arrivée y donnent droit et que, pendant son absence, il note
 une pause de 45 minutes au moins pour prendre un repas. Le fonctionnaire qui renonce de son propre chef à ladite pause et, partant, à l’indemnité pour repas principal
 ne peut faire valoir aucun droit à l’indemnité pour dépenses accessoires.
 6 Lorsqu’une entreprise, la Confédération ou, en raison de la situation administrative
-
 du fonctionnaire, un tiers prend à sa charge les frais d’un repas ou pour la nuit, le
 fonctionnaire n’a pas droit à l’indemnité pour le repas; à la place de l’indemnité pour
 la nuit, le fonctionnaire a droit à une indemnité pour dépenses accessoires. Au surplus, le droit à l’indemnité pour dépenses accessoires est déterminé par la durée de
@@ -1510,14 +1478,19 @@ l’absence ainsi que par les indemnités effectivement versées pour les repas 
 nuit. La prise en charge des frais par une entreprise, la Confédération ou par un tiers
 est considérée comme indemnité effectivement versée.
 7 Lorsque le fonctionnaire supporte à son lieu de service ou de domicile des frais
-
 supplémentaires de repas, par suite de mise à contribution extraordinaire, de participation à des entretiens, à des séances, etc., il a droit à l’indemnité allouée conformément au 2e alinéa.
 8 Les entreprises fixent les conditions régissant l’utilisation de véhicules privés pour
-
 des raisons de service.
+
+22
+
+Règlement des fonctionnaires 2
+
+172.221.102.1
+
 9 Les entreprises règlent le droit à l’indemnité dans les cas justifiant le versement
 
-d’indemnités différentes de celles qui sont prévues au 2 e alinéa, notamment:71
+d’indemnités différentes de celles qui sont prévues au 2e alinéa, notamment:73
 a.
 
 pour les déplacements de longue durée, au même endroit, hors du lieu de service ou de domicile;
@@ -1547,40 +1520,28 @@ pour les absences dues à des stages d’instruction pratique ou à des affectat
 Art. 59
 
 Remboursement de frais de déménagement
-(art. 44, 1 er al., let. c)
+(art. 44, 1er al., let. c)
 
 1 Le fonctionnaire auquel un autre lieu de service est assigné a droit, sous réserve de
 
 l’article 31, 1er alinéa, chiffre 5, du StF, au remboursement de frais de déménagement.
-
-71
-
-22
-
-Nouvelle teneur selon le ch. I de l’O du 18 oct. 1995, en vigueur depuis le 1er janv. 1996
-(RO 1995 5079).
-
-Règlement des fonctionnaires 2
-
-172.221.102.1
-
 2 Il n’a pas droit au remboursement si le changement de lieu de service a surtout pour
 
 but de satisfaire à des considérations d’ordre personnel; dans ce cas, les frais de déménagement peuvent néanmoins être intégralement ou partiellement remboursés.
 3 Lorsque le fonctionnaire est tenu, pour des motifs dignes d’intérêt, de conserver
-
 temporairement son ancien lieu de domicile, il peut lui être alloué pour un temps limité une contribution équitable en rapport avec ses dépenses supplémentaires.
-4 Les entreprises règlent, chacune dans leur ressort, le droit, son étendue et la compé-
-
-tence en la matière. Elles édictent des instructions fixant les conditions et la mesure
+4 Les entreprises règlent, chacune dans leur ressort, le droit, son étendue et la compétence en la matière. Elles édictent des instructions fixant les conditions et la mesure
 dans lesquelles certains frais de déménagement seront remboursés lors de l’entrée du
 fonctionnaire au service de l’entreprise.
+
 Art. 60
 
 Indemnité pour horaire de travail irrégulier
-(art. 44, 1 er al., let. b)
+(art. 44, 1er al., let. b)
 
 1 Une indemnité pour horaire de travail irrégulier est versée lorsque:
+
+73
 
 a.
 
@@ -1596,11 +1557,20 @@ c.
 la pause de midi ou du soir dure moins d’une heure et tombe entièrement ou
 partiellement dans les heures mentionnées à la lettre b.
 
+Nouvelle teneur selon le ch. I de l’O du 18 oct. 1995, en vigueur depuis le 1er janv. 1996
+(RO 1995 5079).
+
+23
+
+172.221.102.1
+
+Agents fédéraux
+
 L’indemnité s’élève chaque fois à 4 fr. 50.
 2 Les entreprises délimitent le cercle des fonctionnaires ayant droit à l’indemnité et
 
 règlent les cas particuliers.
-3 Le fonctionnaire n’a pas droit à l’indemnité au sens du 1 er alinéa:
+3 Le fonctionnaire n’a pas droit à l’indemnité au sens du 1er alinéa:
 
 a.
 
@@ -1614,12 +1584,12 @@ s’il a droit, le samedi, à une indemnité pour service de nuit entre 18 heure
 c.
 
 s’il habite un immeuble de service et peut prendre ses repas avec sa famille
-aux heures indiquées au 1 er alinéa.
+aux heures indiquées au 1er alinéa.
 
 Art. 61
 
 Indemnité pour service du dimanche et pour service de nuit
-(art. 44, 1 er al., let. d)
+(art. 44, 1er al., let. d)
 
 1 L’indemnité pour service du dimanche est versée pour le travail accompli le diman-
 
@@ -1629,20 +1599,8 @@ l’indemnité s’élève, sous réserve du 4e alinéa, au tiers du montant max
 de la classe de salaire dans laquelle le fonctionnaire est rangé, mais au moins de la
 4e classe. Pour calculer les heures donnant droit à l’indemnité, on additionnera les
 heures de travail par tour de service et on arrondira le total à l’heure entière qui
-suit.72
-72
-
-Nouvelle teneur selon le ch. I de l’O du 18 oct. 1995, en vigueur depuis le 1er janv. 1996
-(RO 1995 5079).
-
-23
-
-172.221.102.1
-
-Agents fédéraux
-
+suit.74
 2 L’indemnité pour service de nuit est versée pour le temps compris entre 20 heures
-
 et 6 heures, le samedi à partir de 18 heures. Elle s’élève, sous réserve du 4e alinéa, à
 5 fr. 80 par heure. Pour calculer les heures donnant droit à l’indemnité, on additionnera par tour de service les heures de travail et les pauses comprises entre 20 heures
 et 6 heures, le samedi à partir de 18 heures, et on arrondira le total à l’heure entière
@@ -1652,21 +1610,34 @@ temps.
 
 port publics, avec leur véhicule privé ou comme passagers dans un véhicule de service sans accomplir de travail n’ont en règle générale pas droit à l’indemnité. Cette
 disposition ne s’applique pas aux fonctionnaires assujettis à la LDT.
-4 ...73
+4 ...75
 5 Les entreprises délimitent le cercle des fonctionnaires ayant droit aux indemnités et
-
 règlent les cas particuliers.
+
 Art. 62
 
 Indemnité pour emploi simultané dans plusieurs services
-(art. 44, 1 er al., let. e)
+(art. 44, 1er al., let. e)
 
 Lorsqu’un fonctionnaire est occupé simultanément dans plusieurs services de l’administration fédérale et qu’il en résulte pour lui une augmentation notable de travail
+74
+75
+
+24
+
+Nouvelle teneur selon le ch. I de l’O du 18 oct. 1995, en vigueur depuis le 1er janv. 1996
+(RO 1995 5079).
+Abrogé par le ch. I de l'O du 4 nov. 1998 (RO 1999 2).
+
+Règlement des fonctionnaires 2
+
+172.221.102.1
+
 et de responsabilité, il a droit à une indemnité dont le montant est fixé en considération des exigences du service. L’indemnité ne doit pas dépasser le quart du salaire.
 Art. 63
 
 Indemnité pour heures supplémentaires
-(art. 44, 1 er al., let. f)
+(art. 44, 1er al., let. f)
 
 L’indemnité pour les heures supplémentaires ordonnées (art. 11) s’élève, par heure, à
 125 pour cent du salaire converti à l’heure. Les fonctionnaires rangés au-dessus de la
@@ -1675,42 +1646,28 @@ temps libre.
 Art. 64
 
 Indemnité pour exigences extraordinaires
-(art. 44, 1 er al., let. f)
+(art. 44, 1er al., let. f)
 
-Les entreprises fixent les indemnités pour exigences extraordinaires. ...74
+Les entreprises fixent les indemnités pour exigences extraordinaires. ...76
 Art. 65
 
 Indemnité pour remplacement dans une fonction plus élevée
-(art. 44, 1 er al., let. g)
+(art. 44, 1er al., let. g)
 
 1 Le fonctionnaire qui est occupé dans une fonction supérieure à la sienne a droit à
-
 une indemnité. L’indemnité n’est pas due si son emploi dans une telle fonction rentre dans le cadre de ses obligations de service, si les exigences qu’il implique ne sont
 pas notablement plus grandes que celles de sa fonction ordinaire ou s’il s’agit d’une
 mise au courant.
-
-73
-74
-
-24
-
-Abrogé par le ch. I de l'O du 4 nov. 1998 (RO 1999 2).
-Phrase abrogée par le ch. I de l'O du 18 oct. 1995 (RO 1995 5079).
-
-Règlement des fonctionnaires 2
-
-172.221.102.1
-
-2 Les entreprises règlent les détails.75
+2 Les entreprises règlent les détails.77
 
 Art. 66
 
 Primes
-(art. 44, 2 e al.)
+(art. 44, 2e al.)
 
 1 Des primes et des récompenses peuvent être accordées au fonctionnaire qui, no-
 
-tamment:76
+tamment:78
 a.
 
 propose des mesures pratiques pour l’amélioration technique ou économique
@@ -1726,46 +1683,18 @@ découvre des abus commis au détriment d’exploitations ou d’établissements
 fédéraux.
 
 2 Des primes de rendement peuvent être accordées au fonctionnaire pour les travaux
+
 à exécuter dans certaines conditions portant sur le temps ou la qualité. Le fonctionnaire continuera toutefois d’avoir droit au moins au salaire correspondant à sa fonction; l’indemnité de résidence, l’allocation complémentaire et les autres allocations
 sont versées en sus. La prime est aussi allouée pendant les vacances, mais pas en cas
-d’absence du service pour d’autres motifs ou d’emploi temporaire à des travaux pour
-lesquels aucune prime n’est prévue.
 
-Art. 6777
-
-Récompenses versées pour des prestations personnelles d'une valeur
-exceptionnelle
-(art. 44, al. 1 bis)
-
-Les entreprises règlent la récompense des prestations personnelles d'une valeur exceptionnelle, fournies en service.
-Art. 68
-
-Suppression de l’augmentation réelle et de l’augmentation ordinaire
-de salaire
-(art. 45, al. 2 bis)
-
-1 Le relèvement réel des montants fixés à l’article 36 du StF ainsi que l’augmentation
-
-ordinaire de salaire selon l’article 40 du StF ne sont pas accordés au fonctionnaire
-dont les prestations sont insuffisantes.
-2 La décision relève de l’autorité qui nomme; si l’autorité qui nomme est le Conseil
-
-fédéral, le DETEC décide à sa place.
-3 Le service compétent engage la procédure conformément à la PA et notifie la déci-
-
-sion au fonctionnaire par écrit en indiquant les motifs et les voies de droit.
-4 La décision a pour objet la suppression intégrale de l’augmentation réelle ou de
-
-l’augmentation ordinaire de salaire.
-75
 76
 77
+78
 
-Nouvelle teneur selon le ch. I de l’O du 18 oct. 1995, en vigueur depuis le 1er janv. 1996
+Phrase abrogée par le ch. I de l'O du 18 oct. 1995 (RO 1995 5079).
+Nouvelle teneur selon le ch. I de l'O du 18 oct. 1995, en vigueur depuis le 1er janv. 1996
 (RO 1995 5079).
-Nouvelle teneur selon le ch. I de l’O du 18 oct. 1995, en vigueur depuis le 1er janv. 1996
-(RO 1995 5079).
-Nouvelle teneur selon le ch. I de l’O du 18 oct. 1995, en vigueur depuis le 1er janv. 1996
+Nouvelle teneur selon le ch. I de l'O du 18 oct. 1995, en vigueur depuis le 1er janv. 1996
 (RO 1995 5079).
 
 25
@@ -1774,6 +1703,33 @@ Nouvelle teneur selon le ch. I de l’O du 18 oct. 1995, en vigueur depuis le 1e
 
 Agents fédéraux
 
+d’absence du service pour d’autres motifs ou d’emploi temporaire à des travaux pour
+lesquels aucune prime n’est prévue.
+Art. 6779
+
+Récompenses versées pour des prestations personnelles d'une valeur
+exceptionnelle
+(art. 44, al. 1bis)
+
+Les entreprises règlent la récompense des prestations personnelles d'une valeur exceptionnelle, fournies en service.
+Art. 68
+
+Suppression de l’augmentation réelle et de l’augmentation ordinaire
+de salaire
+(art. 45, al. 2bis)
+
+1 Le relèvement réel des montants fixés à l’article 36 du StF ainsi que l’augmentation
+
+ordinaire de salaire selon l’article 40 du StF ne sont pas accordés au fonctionnaire
+dont les prestations sont insuffisantes.
+2 La décision relève de l’autorité qui nomme; si l’autorité qui nomme est le Conseil
+fédéral, le DETEC décide à sa place.
+3 Le service compétent engage la procédure conformément à la PA et notifie la déci-
+
+sion au fonctionnaire par écrit en indiquant les motifs et les voies de droit.
+4 La décision a pour objet la suppression intégrale de l’augmentation réelle ou de
+
+l’augmentation ordinaire de salaire.
 5 La décision
 
 règle la suppression d’une augmentation ordinaire de salaire selon
@@ -1782,7 +1738,7 @@ Toute suppression subséquente doit faire l’objet d’une nouvelle décision.
 Art. 69
 
 Paiement du treizième mois de salaire
-(art. 45, 3 e al.)
+(art. 45, 3e al.)
 
 1 La treizième partie du salaire est payée comme il suit:
 
@@ -1796,11 +1752,24 @@ en décembre, au fonctionnaire qui y a droit pour le mois de décembre.
 
 S’il quitte l’entreprise avant le mois de novembre, le fonctionnaire touche le treizième mois en même temps que le dernier salaire mensuel, au prorata de sa durée
 d’activité.
-1bis Des dérogations au 1 er alinéa sont admises si les circonstances le justifient.78
+1bis Des dérogations au 1er alinéa sont admises si les circonstances le justifient.80
 2 Pour déterminer ce droit, il y a lieu de prendre en considération l’entrée en service
 
 et le départ du service, ainsi que les augmentations et réductions de salaire de
 l’année en cours.
+79
+80
+
+26
+
+Nouvelle teneur selon le ch. I de l’O du 18 oct. 1995, en vigueur depuis le 1er janv. 1996
+(RO 1995 5079).
+Introduit par le ch. I de l’O du 19 déc. 1997 (RO 1998 728).
+
+Règlement des fonctionnaires 2
+
+172.221.102.1
+
 3 Si le salaire est réduit par suite d’absence pour cause de maladie ou d’accident, le
 droit est déterminé sur la base du salaire non réduit. Cependant, en cas de réduction
 ou de suppression du salaire selon l’article 73, 5e alinéa, la rétribution réduite est
@@ -1809,14 +1778,14 @@ déterminante.
 Art. 70
 
 Paiement de la rétribution
-(art. 45, 3 e al.)
+(art. 45, 3e al.)
 
 La rétribution est versée à un compte du fonctionnaire ou, à la demande de celui-ci,
 payée sous une autre forme excluant l’emploi de numéraire.
-Art. 7179
+Art. 7181
 
 Publication du montant de la rétribution
-(art. 45, al. 3 bis)
+(art. 45, al. 3bis)
 
 La compensation du renchérissement est incorporée chaque année dans la rétribution. Les entreprises publient de manière appropriée les montants en vigueur dans
 leur ressort (y compris la compensation du renchérissement).
@@ -1824,44 +1793,46 @@ Art. 72
 
 Droit à l’indemnité de résidence, à l’allocation complémentaire ainsi
 qu’aux autres allocations en cas d’invalidité partielle
-(art. 45, 4 e al.)
+(art. 45, 4e al.)
 
 Le fonctionnaire dont le salaire est fixé selon l’article 45, 4e alinéa, du StF, touche
 intégralement l’indemnité de résidence et l’allocation complémentaire, y compris
-
-78
-79
-
-26
-
-Introduit par le ch. I de l’O du 19 déc. 1997 (RO 1998 728).
-Nouvelle teneur selon le ch. I de l'O du 18 oct. 1995, en vigueur depuis le 1er janv. 1996
-(RO 1995 5079).
-
-Règlement des fonctionnaires 2
-
-172.221.102.1
-
 l’allocation versée dans la zone limitrophe de l’étranger, ainsi que les allocations sociales.
 Art. 73
 
 Droit au salaire en cas d’absence pour cause de maladie
-ou d’accident80
-(art. 45, 5 e al., let. a et b)
+ou d’accident82
+(art. 45, 5e al., let. a et b)
 
 1 En cas d’absence pour cause de maladie ou d’accident, le fonctionnaire a droit,
 
 sous réserve des 2e à 7e alinéas, au salaire, à l’indemnité de résidence, à l’allocation
 complémentaire, à l’allocation de séjour à l’étranger, à l’allocation familiale et à l’allocation pour enfants. Si, après un avertissement, il ne produit pas les certificats médicaux prescrits en cas d’absence du service, le salaire peut être réduit ou supprimé.
 2 Lorsque l’absence dépasse une année, le salaire est réduit de moitié; la somme du
-
 salaire réduit et de l’intégralité de l’indemnité de résidence, de l’allocation complémentaire, de l’allocation de séjour à l’étranger, et des allocations familiale et pour
 enfants ne doit pas être inférieure aux prestations de l’assurance-accidents obligatoire ou à celles auxquelles le fonctionnaire aurait droit conformément aux articles
-39 à 41 des statuts de la CFP ou de la CPS81. Une reprise du travail à raison de 50
-pour cent au moins pendant trois mois au minimum interrompt l’absence; une prestation de service inférieure n’interrompt l’absence que si la nouvelle absence n’est
-pas attribuée à la même cause par un certificat médical.82
-3 La réduction selon le 2e alinéa n’est pas opérée lorsque le fonctionnaire est absent
+39 à 41 des statuts de la CFP ou de la CPS83. Une reprise du travail à raison de 50
+pour cent au moins pendant trois mois au minimum interrompt l’absence; une pres-
 
+81
+82
+83
+
+Nouvelle teneur selon le ch. I de l’O du 18 oct. 1995, en vigueur depuis le 1er janv. 1996
+(RO 1995 5079).
+Nouvelle teneur selon le ch. I de l’O du 18 oct. 1995, en vigueur depuis le 1er janv. 1996
+(RO 1995 5079).
+RS 172.222.1/.2
+
+27
+
+172.221.102.1
+
+Agents fédéraux
+
+tation de service inférieure n’interrompt l’absence que si la nouvelle absence n’est
+pas attribuée à la même cause par un certificat médical.84
+3 La réduction selon le 2e alinéa n’est pas opérée lorsque le fonctionnaire est absent
 par suite d’un accident professionnel (art. 7, 1er al., LAA ) ou d’une maladie professionnelle assimilable à un tel accident (art. 9 LAA). Elle peut ne pas l’être pour
 d’autres motifs méritant considération. Les entreprises décident s’il existe de tels
 motifs.
@@ -1873,52 +1844,50 @@ aucun travail n’est fourni est réduite conformément au 2e alinéa.
 
 maladie ou l’accident intentionnellement ou par négligence grave ou si, consciemment, il s’est exposé à un danger extraordinaire ou s’est livré à une entreprise téméraire. Il peut être réduit ou refusé si le fonctionnaire a commis un crime ou un délit.
 Les principes énumérés aux articles 37 et 39 de la LAA et à l’article 65 de la loi du
-19 juin 1992 83 sur l’assurance militaire sont applicables.
+19 juin 199285 sur l’assurance militaire sont applicables.
 6 Les indemnités journalières versées par l’assurance militaire, la CNA ou une autre
 
 assurance-accidents obligatoire sont imputées sur le montant auquel les 1er et
 2e alinéas donnent droit. Les rentes et indemnités journalières versées par l’AI (y
 compris le supplément de réadaptation) seront imputées dans la mesure où, ajoutées
 au salaire comprenant les prestations dues par l’assurance militaire, la CNA ou une
-80
-81
-82
-83
-
-Nouvelle teneur selon le ch. I de l’O du 18 oct. 1995, en vigueur depuis le 1er janv. 1996
-(RO 1995 5079).
-RS 172.222.1/.2
-Nouvelle teneur selon le ch. I de l’O du 18 oct. 1995, en vigueur depuis le 1er janv. 1996
-(RO 1995 5079).
-RS 833.1
-
-27
-
-172.221.102.1
-
-Agents fédéraux
-
 autre assurance-accidents obligatoire ainsi que les prestations d’assistance indiquées
 à l’article 77, elles dépassent le montant non réduit auquel donne droit le 1er alinéa.
 Lorsqu’une rente AI pour couple est allouée, seul le droit du fonctionnaire, mais au
 maximum la moitié de la rente pour couple, est imputé.
 7 Le droit doit être réduit selon les principes de l’institution d’assurance lorsque le
-
 fonctionnaire séjourne dans un établissement hospitalier aux frais de l’assurance militaire, de la CNA ou d’une autre assurance-accidents obligatoire ou encore de l’AI.
 Lorsque le séjour hospitalier est aux frais de l’entreprise, l’article 17, 2e alinéa, de la
 LAA est applicable. Le droit sera en outre réduit à raison du montant des cotisations
 que le fonctionnaire n’est pas tenu de verser à l’AVS/AI/APG/AC et à la CNA, vu
-les prestations qu’il touche de l’assurance militaire, de la CNA ou d’une autre assurance-accidents obligatoire ou encore de l’AI. 84
+les prestations qu’il touche de l’assurance militaire, de la CNA ou d’une autre assurance-accidents obligatoire ou encore de l’AI.86
+
+84
+85
+86
+
+28
+
+Nouvelle teneur selon le ch. I de l’O du 18 oct. 1995, en vigueur depuis le 1er janv. 1996
+(RO 1995 5079).
+RS 833.1
+Nouvelle teneur selon le ch. I de l’O du 18 oct. 1995, en vigueur depuis le 1er janv. 1996
+(RO 1995 5079).
+
+Règlement des fonctionnaires 2
+
 Art. 74
 
+172.221.102.1
+
 Droit au salaire en cas d’absence pour cause
-de service obligatoire85
-(art. 45, 5 e al., let. a)
+de service obligatoire87
+(art. 45, 5e al., let. a)
 
 1 En cas d’absence pour cause de service obligatoire dans l’armée, le service civil ou
 
 la protection civile suisses, le fonctionnaire a droit, sous réserve des 2e et 3e alinéas,
-à une rétribution complète. 86
+à une rétribution complète.88
 2 Le fonctionnaire qui résilie volontairement ses rapports de service, ou dont les rap-
 
 ports de service sont résiliés par l’entreprise pour une faute qui lui est imputable,
@@ -1927,54 +1896,59 @@ complémentaire et de l’allocation de séjour à l’étranger qu’il a touch
 ans au service de l’entreprise ou de la Confédération. Pour chaque année entière de
 service, on renoncera à un cinquième de la restitution. Les prestations versées en
 vertu du 1er alinéa durant les cours de répétition ou les cours de protection civile ne
-doivent pas être remboursées.87
+doivent pas être remboursées.89
 3 Le droit au traitement peut être réduit ou supprimé si le fonctionnaire accomplit un
-service volontaire, s’il doit subir en dehors du service une peine d’arrêt infligée dans
-le cadre du service obligatoire ou volontaire ou si l’entreprise devait être mise abusivement à contribution en payant le traitement entier.88
-4 En cas de maladie ou d’accident survenu lors d’un service obligatoire, le droit est
 
+service volontaire, s’il doit subir en dehors du service une peine d’arrêt infligée dans
+le cadre du service obligatoire ou volontaire ou si l’entreprise devait être mise abusivement à contribution en payant le traitement entier.90
+4 En cas de maladie ou d’accident survenu lors d’un service obligatoire, le droit est
 réglé d’après l’article 73.
 
-84
-85
-86
+Art. 75
+
+Imputation sur le salaire des prestations de l’assurance militaire, de
+la CNA, de l'AI et des prestations d’assistance des entreprises ou de
+la Confédération en cas d’accident professionnel91
+(art. 45, 5e al., let. b)
+
+1 Si le fonctionnaire a droit à des prestations de l’assurance militaire, à des rentes
+
+d’invalidité de la CNA ou d’une autre assurance-accidents obligatoire, à des prestations de l'AI ou encore à des prestations d’assistance selon l’article 77, ces prestations ou rentes doivent être imputées sur son salaire conformément aux 2e à
+6e alinéas.92
+2 Les prestations visées au 1er alinéa ne doivent pas être imputées sur le salaire du
+fonctionnaire lorsque celui-ci est encore en mesure d’exercer intégralement ses anciennes fonctions ou d’autres fonctions équivalentes et lorsque son degré d’invalidité
+n’excède pas 15 pour cent. Si celui-ci est supérieur à 15 pour cent, les prestations
+afférentes aux premiers 15 pour cent d’invalidité ne sont pas imputées sur le salaire;
+
 87
 88
+89
+90
+91
+92
 
-28
-
-Nouvelle teneur selon le ch. I de l’O du 18 oct. 1995, en vigueur depuis le 1er janv. 1996
-(RO 1995 5079).
 Nouvelle teneur selon le ch. I de l’O du 18 oct. 1995, en vigueur depuis le 1er janv. 1996
 (RO 1995 5079).
 Nouvelle teneur selon le ch. I de l'O du 9 déc. 1996 (RO 1997 232).
 Nouvelle teneur selon le ch. I de l'O du 18 oct. 1995, en vigueur depuis le 1er janv. 1996
 (RO 1995 5079).
 Nouvelle teneur selon le ch. I de l'O du 9 déc. 1996 (RO 1997 232).
+Nouvelle teneur selon le ch. I de l'O du 18 oct. 1995, en vigueur depuis le 1er janv. 1996
+(RO 1995 5079).
+Nouvelle teneur selon le ch. I de l'O du 18 oct. 1995, en vigueur depuis le 1er janv. 1996
+(RO 1995 5079).
 
-Règlement des fonctionnaires 2
-
-Art. 75
+29
 
 172.221.102.1
 
-Imputation sur le salaire des prestations de l’assurance militaire, de
-la CNA, de l'AI et des prestations d’assistance des entreprises ou de
-la Confédération en cas d’accident professionnel89
-(art. 45, 5 e al., let. b)
+Agents fédéraux
 
-1 Si le fonctionnaire a droit à des prestations de l’assurance militaire, à des rentes
-
-d’invalidité de la CNA ou d’une autre assurance-accidents obligatoire, à des prestations de l'AI ou encore à des prestations d’assistance selon l’article 77, ces prestations ou rentes doivent être imputées sur son salaire conformément aux 2e à
-6e alinéas.90
-2 Les prestations visées au 1er alinéa ne doivent pas être imputées sur le salaire du
-fonctionnaire lorsque celui-ci est encore en mesure d’exercer intégralement ses anciennes fonctions ou d’autres fonctions équivalentes et lorsque son degré d’invalidité
-n’excède pas 15 pour cent. Si celui-ci est supérieur à 15 pour cent, les prestations
-afférentes aux premiers 15 pour cent d’invalidité ne sont pas imputées sur le salaire;
 seules les prestations découlant de la part qui dépasse 15 pour cent seront imputées à
 raison de la moitié. L’imputation peut être exceptionnellement réduite ou augmentée
 si des circonstances particulières le justifient.
 3 Les prestations visées au 1er alinéa ne doivent pas être imputées sur le salaire du
+
 fonctionnaire lorsque celui-ci ne peut plus exercer qu’avec certaines restrictions ses
 anciennes fonctions ou les nouvelles fonctions qui lui sont attribuées. L’imputation
 sera déterminée d’après le taux de réduction des prestations de service. On renoncera
@@ -1986,65 +1960,56 @@ dommage cause au fonctionnaire des inconvénients personnels ou des frais suppl�
 
 sées au 1er alinéa, lorsque ce droit a pris naissance avant l’entrée au service de la
 Confédération, sauf s’il s’agit d’indemnités forfaitaires déjà touchées.
-6 Les prestations d’assistance des entreprises ou de la Confédération indiquées à l’ar-
-
-ticle 77 ne doivent pas dépasser, salaire compris, le gain considéré visé à l’article 77,
+6 Les prestations d’assistance des entreprises ou de la Confédération indiquées à l’article 77 ne doivent pas dépasser, salaire compris, le gain considéré visé à l’article 77,
 5e alinéa.
 7 Les entreprises statuent sur l’imputation prévue au 2e alinéa, dernière phrase, et aux
 
 3e à 6e alinéas.
+Art. 76
 
-89
-90
+Jouissance du salaire93
+(art. 47)
+
+1 Sont considérés comme survivants, au sens de l’article 47 du StF, le conjoint,
+les parents en ligne directe ascendante ou descendante, les frères et sœurs, les adoptants et les adoptés, les enfants d’un autre lit et, par rapport à ces derniers, les beauxpères et les belles-mères, ainsi que d’autres personnes dont le fonctionnaire assumait
+l’entretien ou dont il a reçu des soins. Les entreprises désignent les bénéficiaires.
+2 Si le fonctionnaire ou ses survivants reçoivent d’une des caisses de pensions de la
+Confédération ou de l’AVS une indemnité en lieu et place de la rente, l’article 47, 3e
+alinéa, du StF est applicable par analogie.94
+3 Les demandes tendant à obtenir la jouissance du salaire d’après l’article 47,
+2e alinéa, du StF doivent être adressées au service où le fonctionnaire était employé
+en dernier lieu.
+
+93
+94
+
+30
 
 Nouvelle teneur selon le ch. I de l’O du 18 oct. 1995, en vigueur depuis le 1er janv. 1996
 (RO 1995 5079).
 Nouvelle teneur selon le ch. I de l’O du 18 oct. 1995, en vigueur depuis le 1er janv. 1996
 (RO 1995 5079).
 
-29
+Règlement des fonctionnaires 2
+
+Art. 77
 
 172.221.102.1
 
-Art. 76
-
-Agents fédéraux
-
-Jouissance du salaire91
-(art. 47)
-
-1 Sont considérés comme survivants,
-
-au sens de l’article 47 du StF, le conjoint,
-les parents en ligne directe ascendante ou descendante, les frères et sœurs, les adoptants et les adoptés, les enfants d’un autre lit et, par rapport à ces derniers, les beauxpères et les belles-mères, ainsi que d’autres personnes dont le fonctionnaire assumait
-l’entretien ou dont il a reçu des soins. Les entreprises désignent les bénéficiaires.
-
-2 Si le fonctionnaire ou ses survivants reçoivent d’une des caisses de pensions de la
-
-Confédération ou de l’AVS une indemnité en lieu et place de la rente, l’article 47, 3e
-alinéa, du StF est applicable par analogie. 92
-3 Les
-
-demandes tendant à obtenir la jouissance du salaire d’après l’article 47,
-2e alinéa, du StF doivent être adressées au service où le fonctionnaire était employé
-en dernier lieu.
-Art. 77
-
 Assistance en cas d’accident professionnel
-(art. 48, 6 e al.)
+(art. 48, 6e al.)
 
-1 En cas d’accident professionnel (art. 7, 1er al., LAA) entraînant des lésions corpo-
+1 En cas d’accident professionnel (art. 7, 1er al., LAA) entraînant des lésions corporelles, l’invalidité ou le décès, ou en cas d’atteinte à la santé due à une maladie professionnelle (art. 9 LAA) assimilable à un accident professionnel, le droit aux prestations suivantes prend naissance:
 
-relles, l’invalidité ou le décès, ou en cas d’atteinte à la santé due à une maladie professionnelle (art. 9 LAA) assimilable à un accident professionnel, le droit aux prestations suivantes prend naissance:
 a.
 
 pour l’invalide:
 1. si l’incapacité de travail est complète jusqu’au décès, 100 pour cent du
-gain considéré selon le 5 e alinéa;
+gain considéré selon le 5e alinéa;
 2. si l’incapacité de travail est partielle, la part qui correspond au degré
 d’invalidité selon la LAA;
 
-b.93 pour le conjoint survivant et les orphelins, une rente calculée d’après les articles 35 à 37 des statuts de la CFP ou de la CPS94 et le gain considéré; les
+b.95 pour le conjoint survivant et les orphelins, une rente calculée d’après les articles 35 à 37 des statuts de la CFP ou de la CPS96 et le gain considéré; les
 rentes d’orphelins de père et mère s’élèvent toutefois à 35 pour cent du gain
 considéré pour un enfant, et à 50 pour cent de ce gain pour deux enfants. En
 cas de remariage, le conjoint survivant peut demander l’indemnité prévue à
@@ -2057,27 +2022,8 @@ pour les frais funéraires: 2500 francs.
 
 a.
 
-91
-92
-93
-94
-
-30
-
 les rentes et indemnités journalières versées par l’assurance militaire, la CNA
 ou une autre assurance-accidents obligatoire sont imputées sur les droits prévus au 1er alinéa;
-
-Nouvelle teneur selon le ch. I de l’O du 18 oct. 1995, en vigueur depuis le 1er janv. 1996
-(RO 1995 5079).
-Nouvelle teneur selon le ch. I de l’O du 18 oct. 1995, en vigueur depuis le 1er janv. 1996
-(RO 1995 5079).
-Nouvelle teneur selon le ch. I de l’O du 18 oct. 1995, en vigueur depuis le 1er janv. 1996
-(RO 1995 5079).
-RS 172.222.1/.2
-
-Règlement des fonctionnaires 2
-
-172.221.102.1
 
 b.
 
@@ -2095,11 +2041,26 @@ droits fixés au 1er alinéa, elles dépassent le gain annuel considéré. La pa
 rentes d’orphelin qui dépasse le montant de l’allocation pour enfants n’est
 pas imputée;
 
-d.95 les revenus touchés par le fonctionnaire qui a recouvré totalement ou partiellement sa capacité de travail seront imputés par analogie, conformément à
+d.97 les revenus touchés par le fonctionnaire qui a recouvré totalement ou partiellement sa capacité de travail seront imputés par analogie, conformément à
 l’article 20, 1er alinéa, lettre c, des statuts de la CFP ou de la CPS.
-3 Si la victime ou ses survivants ont causé l’accident intentionnellement, ils sont dé-
+3 Si la victime ou ses survivants ont causé l’accident intentionnellement, ils sont déchus du droit aux prestations prévues au présent article. S’ils ont causé l’accident par
 
-chus du droit aux prestations prévues au présent article. S’ils ont causé l’accident par
+95
+96
+97
+
+Nouvelle teneur selon le ch. I de l’O du 18 oct. 1995, en vigueur depuis le 1er janv. 1996
+(RO 1995 5079).
+RS 172.222.1/.2
+Nouvelle teneur selon le ch. I de l’O du 18 oct. 1995, en vigueur depuis le 1er janv. 1996
+(RO 1995 5079).
+
+31
+
+172.221.102.1
+
+Agents fédéraux
+
 négligence grave, ces prestations sont réduites proportionnellement au degré de la
 faute.
 4 Toute cession ou mise en gage de prestations versées par les entreprises conformé-
@@ -2109,7 +2070,7 @@ ment au présent article est nulle.
 
 mable dont le fonctionnaire est privé et elles fixent les prestations dans les limites
 des 1er à 3e alinéas.
-Art. 7896
+Art. 7898
 
 Assistance en cas d'accident non professionnel
 
@@ -2124,37 +2085,17 @@ Gratification pour ancienneté de service
 service comprend tout le temps que le fonctionnaire a passé au service de la Confédération, d’un établissement ou d’une entreprise repris par la Confédération ou pendant lequel il a été lié par des rapports de service placés sous la surveillance de la
 Confédération. Le DFF édicte des instructions à ce sujet.
 2 La gratification est octroyée sous la forme d’un montant en espèces, d’un congé
-
 payé ou d’une combinaison des deux possibilités, après que le fonctionnaire a été
 entendu.
-95
-96
-
-Nouvelle teneur selon le ch. I de l’O du 18 oct. 1995, en vigueur depuis le 1er janv. 1996
-(RO 1995 5079).
-Abrogé par le ch. 9 de l'annexe à l'O du 27 juin 1995 sur l'assurance-maladie (RS
-832.102). Nouvelle teneur selon le ch. I de l'O du 18 déc. 1996 (RO 1997 301).
-
-31
-
-172.221.102.1
-
-Agents fédéraux
-
-3 L’indemnité
-
-de résidence, l’allocation complémentaire, l’allocation de séjour à
+3 L’indemnité de résidence, l’allocation complémentaire, l’allocation de séjour à
 l’étranger, l’allocation familiale et l’allocation pour enfants n’entrent pas en ligne de
 compte pour le calcul de la gratification.
-
 4 La gratification est octroyée le jour de son échéance ou payée en même temps que
 
 le salaire versé pour le mois au cours duquel le fonctionnaire a terminé la période
 d’activité considérée.
 5 Le cercle des survivants est défini par l’article 76, 1er alinéa.
-6 Lorsque l’autorité qui nomme le fonctionnaire refuse de lui accorder la gratifica-
-
-tion, elle l’en informe par écrit, sous forme de décision, avec indication des motifs.
+6 Lorsque l’autorité qui nomme le fonctionnaire refuse de lui accorder la gratification, elle l’en informe par écrit, sous forme de décision, avec indication des motifs.
 Si l’autorité qui nomme est le Conseil fédéral, la décision incombe au DETEC.
 
 Chapitre 4: Vacances et congés
@@ -2165,10 +2106,21 @@ Vacances
 
 1 Le fonctionnaire a droit, chaque année civile, aux vacances suivantes:
 
+98
+
+32
+
+Abrogé par le ch. 9 de l'annexe à l'O du 27 juin 1995 sur l'assurance-maladie (RS
+832.102). Nouvelle teneur selon le ch. I de l'O du 18 déc. 1996 (RO 1997 301).
+
+Règlement des fonctionnaires 2
+
 a.
 b.
 c.
 d.
+
+172.221.102.1
 
 jusqu’à la fin de l’année civile dans laquelle il a 20 ans révolus
 5 semaines
@@ -2183,9 +2135,7 @@ et que le fonctionnaire ait la possibilité de se délasser.
 
 férent prend naissance.
 4 Les vacances ne peuvent être payées en espèces que dans des cas spéciaux.
-5 Lorsque le fonctionnaire prend ses fonctions ou les quitte dans le courant de l’an-
-
-née, les vacances sont proportionnées à sa période d’activité.
+5 Lorsque le fonctionnaire prend ses fonctions ou les quitte dans le courant de l’année, les vacances sont proportionnées à sa période d’activité.
 6 Les vacances sont réduites proportionnellement à la durée des absences lorsque,
 
 par année civile, le fonctionnaire a manqué le service:
@@ -2200,8 +2150,6 @@ plus de 30 jours ou d’un mois civil, pour cause de congé non payé (art. 81,
 4e al.).
 
 7 Les entreprises édictent les dispositions de détail, notamment en ce qui concerne:
-
-32
 
 a.
 
@@ -2218,10 +2166,6 @@ l’interruption des vacances;
 d.
 
 l’expiration du droit aux vacances;
-
-Règlement des fonctionnaires 2
-
-172.221.102.1
 
 e.
 
@@ -2244,7 +2188,7 @@ l’imputation sur le salaire des jours de vacances pris en trop.
 Art. 81
 
 Congés
-(art. 45, 5 e al., et 50, 2 e al.)
+(art. 45, 5e al., et 50, 2e al.)
 
 1 Le fonctionnaire obligé d’interrompre son travail pour une cause autre que la ma-
 
@@ -2252,8 +2196,14 @@ ladie, un accident ou le service obligatoire prévu à l’article 74, 1er et 3e
 tenu de demander en temps utile un congé payé, partiellement payé ou non payé.
 Dans la mesure où le service le permet, un congé de durée appropriée sera accordé
 compte tenu du motif invoqué.
-2 Un congé entièrement ou partiellement payé supérieur à 30 jours, ouvrables ou
 
+33
+
+172.221.102.1
+
+Agents fédéraux
+
+2 Un congé entièrement ou partiellement payé supérieur à 30 jours, ouvrables ou
 non, ou à un mois civil par année n’est accordé que s’il sert des intérêts importants
 de l’entreprise.
 3 La fonctionnaire a droit à un congé de maternité payé
@@ -2268,7 +2218,6 @@ de deux mois dans tous les autres cas.
 
 Si elle le demande, la fonctionnaire peut prendre, au plus, un mois de son congé immédiatement avant l’accouchement.
 4 Un congé non payé dépassant 30 jours ou un mois civils par année civile n’est pas
-
 considéré comme temps de service; il peut toutefois l’être exceptionnellement s’il
 sert manifestement les intérêts de l’entreprise.
 5 Les entreprises fixent les dispositions de détail régissant l’octroi de congés.
@@ -2289,11 +2238,6 @@ b.
 
 elle a lieu en règle générale annuellement, mais au moins une fois en l’espace
 de deux ans;
-33
-
-172.221.102.1
-
-Agents fédéraux
 
 c.
 
@@ -2302,11 +2246,20 @@ l’intéressé peut demander que l’appréciation soit revue par le supérieur
 d.
 
 les entreprises peuvent aménager le système d’appréciation à leur gré (y
-compris les dérogations à la let. b). 97
+compris les dérogations à la let. b).99
 
-3 Les entreprises désignent les services compétents pour établir les certificats de ser-
+3 Les entreprises désignent les services compétents pour établir les certificats de service.
 
-vice.
+99
+
+34
+
+Nouvelle teneur selon le ch. I de l’O du 18 oct. 1995, en vigueur depuis le 1er janv. 1996
+(RO 1995 5079).
+
+Règlement des fonctionnaires 2
+
+172.221.102.1
 
 Chapitre 6: Modification et résiliation des rapports de service
 Art. 83
@@ -2323,7 +2276,7 @@ Passage dans un autre service de la Confédération
 
 Lorsqu’un fonctionnaire désire passer d’une entreprise à l’autre ou dans l’administration générale de la Confédération, il est tenu de demander en bonne et due
 forme à être licencié.
-Art. 8598
+Art. 85100
 
 Résiliation des rapports de service pour cause de suppression
 de la fonction
@@ -2338,25 +2291,8 @@ motifs
 
 Si l’autorité qui nomme veut, avant l’expiration de la période administrative, modifier ou résilier pour de justes motifs les rapports de service d’un fonctionnaire, elle
 doit lui fournir l’occasion de s’expliquer sur les faits et, le cas échéant, sur la question de culpabilité. En cas de licenciement, elle lui fera savoir par écrit si la résiliation est considérée ou non comme un licenciement consécutif à sa faute, au sens des
-statuts de la CFP ou de la CPS 99.
-
-97
-98
-99
-
-34
-
-Nouvelle teneur selon le ch. I de l’O du 18 oct. 1995, en vigueur depuis le 1er janv. 1996
-(RO 1995 5079).
-Nouvelle teneur selon le ch. I de l’O du 18 oct. 1995, en vigueur depuis le 1er janv. 1996
-(RO 1995 5079).
-RS 172.222.1/.2
-
-Règlement des fonctionnaires 2
-
+statuts de la CFP ou de la CPS101.
 Art. 87
-
-172.221.102.1
 
 Prestations volontaires aux fonctionnaires non réélus ou licenciés
 par leur faute
@@ -2364,15 +2300,28 @@ par leur faute
 
 Les entreprises fixent les prestations et décident également si une prestation périodique doit être modifiée ou supprimée à la suite de l’évolution des circonstances. Elles
 déterminent la procédure.
+
+100
+
+Nouvelle teneur selon le ch. I de l’O du 18 oct. 1995, en vigueur depuis le 1er janv. 1996
+(RO 1995 5079).
+101 RS 172.222.1/.2
+
+35
+
+172.221.102.1
+
 Art. 88
+
+Agents fédéraux
 
 Non-réélection
 (art. 57)
 
 Lorsqu’elle renonce à renouveler les rapports de service, l’autorité qui nomme fait
-savoir par écrit au fonctionnaire si la mesure est considérée ou non comme une nonréélection consécutive à sa faute, au sens des statuts de la CFP ou de la CPS 100 .
+savoir par écrit au fonctionnaire si la mesure est considérée ou non comme une nonréélection consécutive à sa faute, au sens des statuts de la CFP ou de la CPS102 .
 
-Chapitre 7:101 Protection juridique
+Chapitre 7:103 Protection juridique
 Art. 89
 
 Autorités compétentes en première instance
@@ -2391,7 +2340,7 @@ comme compétente.
 au lieu de service en Suisse du fonctionnaire, connaît en première instance des litiges
 mettant en cause une caisse de pensions et portant sur des prestations, des cotisations
 ou d'autres prétentions découlant de la prévoyance professionnelle (art. 73
-LPP102).103
+LPP104).105
 Art. 90
 
 Procédure de première instance
@@ -2404,25 +2353,7 @@ de la procédure administrative (art. 7 à 43 PA).
 instance, en particulier la procédure disciplinaire, la procédure de réélection et la
 procédure pour les décisions fondées sur une évaluation des fonctions ou sur une
 expertise médicale administrative.
-
-100
-101
-102
-103
-
-RS 172.222.1/.2
-Nouvelle teneur selon le ch. I de l’O du 26 janv. 1994 (RO 1994 273).
-RS 831.40
-Nouvelle teneur selon le ch. I de l’O du 18 oct. 1995, en vigueur depuis le 1er janv. 1996
-(RO 1995 5079).
-
-35
-
-172.221.102.1
-
 Art. 91
-
-Agents fédéraux
 
 Procédure de recours
 
@@ -2433,12 +2364,30 @@ positions générales de la procédure fédérale.
 
 de première instance rendues par la Direction générale de la Poste ou des CFF peuvent
 faire l'objet d'un recours auprès du DETEC. Celui-ci décide définitivement.
+
+102
+103
+104
+105
+
+36
+
+RS 172.222.1/.2
+Nouvelle teneur selon le ch. I de l’O du 26 janv. 1994 (RO 1994 273).
+RS 831.40
+Nouvelle teneur selon le ch. I de l’O du 18 oct. 1995, en vigueur depuis le 1er janv. 1996
+(RO 1995 5079).
+
+Règlement des fonctionnaires 2
+
+172.221.102.1
+
 3 Les décisions sur recours rendues par la Direction générale de la Poste ou des CFF
 
 et qui ne sont pas susceptibles de recours de droit administratif au Tribunal fédéral
 sont définitives. Les entreprises peuvent prévoir deux instances de recours pour ces
 cas.
-Art. 91a104
+Art. 91a106
 
 Instance de recours prioritaire
 (art. 61)
@@ -2464,25 +2413,25 @@ dernier prévaut.
 3 Pour les prétentions découlant de la responsabilité pour dommages, la prescription
 
 se détermine d'après le droit fédéral sur la responsabilité (art. 20, 21 et 23 de la loi
-sur la responsabilité105) et, pour les prétentions découlant de la prévoyance sociale
-du personnel, d'après le droit fédéral de la prévoyance professionnelle vieillesse, survivants et invalidité (art. 41 LPP 106).
+sur la responsabilité107) et, pour les prétentions découlant de la prévoyance sociale
+du personnel, d'après le droit fédéral de la prévoyance professionnelle vieillesse, survivants et invalidité (art. 41 LPP108).
 
-104
+106
 
 Introduit par le ch. I de l’O du 18 oct. 1995, en vigueur depuis le 1er janv. 1996 (RO 1995
 5079).
-105 RS 170.32
-106 RS 831.40
+107 RS 170.32
+108 RS 831.40
 
-36
-
-Règlement des fonctionnaires 2
+37
 
 172.221.102.1
 
+Agents fédéraux
+
 Chapitre 8:
 Rapports de service du personnel n’ayant pas le statut
-de fonctionnaire107
+de fonctionnaire109
 Art. 93
 (art. 62)
 
@@ -2497,15 +2446,11 @@ Art. 94
 Compétence de l’Office fédéral du personnel
 (art. 63)
 
-1 L’Office fédéral du personnel est l’organe de coordination. Il traite toutes les affai-
-
-res que le présent règlement place dans les attributions du DFF.
-2 A cette fin, il convie régulièrement les entreprises à des conférences de coordina-
-
-tion.
+1 L’Office fédéral du personnel est l’organe de coordination. Il traite toutes les affaires que le présent règlement place dans les attributions du DFF.
+2 A cette fin, il convie régulièrement les entreprises à des conférences de coordination.
 3 Les entreprises et l’Office fédéral du personnel s’informent réciproquement et à
-
 temps de leurs projets qui requièrent une coordination.
+
 Art. 95
 
 Commission paritaire
@@ -2529,23 +2474,23 @@ Service médical
 du Conseil fédéral.
 2 Les entreprises règlent les détails en accord avec le Service médical.
 
-107
+109
+
+38
 
 Nouvelle teneur selon le ch. I de l’O du 18 oct. 1995, en vigueur depuis le 1er janv. 1996
 (RO 1995 5079).
 
-37
+Règlement des fonctionnaires 2
 
 172.221.102.1
-
-Agents fédéraux
 
 Chapitre 10: Dispositions finales
 Art. 98
 
 Abrogation du droit en vigueur
 
-Le règlement des fonctionnaires (2), du 10 novembre 1959 108 est abrogé.
+Le règlement des fonctionnaires (2), du 10 novembre 1959110 est abrogé.
 Art. 99
 
 Dispositions transitoires
@@ -2559,7 +2504,7 @@ Entrée en vigueur
 
 Le présent règlement entre en vigueur le 1er avril 1993.
 
-Dispositions finales du 20 décembre 1999 109
+Dispositions finales du 20 décembre 1999111
 Dérogations valables pour 2000 dans le domaine des salaires
 1
 
@@ -2572,11 +2517,17 @@ avec les associations du personnel, le temps de travail et les mesures salariale
 2000. Les montants de l’indemnité pour service du dimanche en vigueur avant le
 1er juin 2000 demeurent inchangés.
 
-108
+110
 
 [RO 1959 1187, 1962 290 1274, 1964 600, 1968 120 1707, 1971 86 1104, 1973 141,
 1974 3, 1980 24, 1982 941, 1984 398 1286, 1986 195 2093, 1987 952, 1988 16, 1989 15
 1219, 1990 103, 1991 1079 1082 1146 1385 1642, 1992 4].
-109 RO 2000 259
+111 RO 2000 259
 
-38
+39
+
+172.221.102.1
+
+40
+
+Agents fédéraux

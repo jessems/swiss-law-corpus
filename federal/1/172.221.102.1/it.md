@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/1098_1098_1098"
 title: "Regolamento dei funzionari 2 del 15 marzo 1993 (RF 2)"
 short: "RF 2"
 lang: "it"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1098_1098_1098/20000101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1098_1098_1098-20000101-it-pdf-a.pdf"
+version: "2000-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1098_1098_1098/20000401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1098_1098_1098-20000401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Regolamento dei funzionari 2
 172.221.102.1
 
 (RF 2)1
-del 15 marzo 1993 (Stato 8 febbraio 2000)
+del 15 marzo 1993 (Stato 18 aprile 2000)
 
 Il Consiglio federale svizzero,
 visto l’ordinamento dei funzionari2 (OF);
@@ -57,20 +57,20 @@ le Ferrovie federali svizzere;
 l'Istituto nazionale svizzero di assicurazione contro gli infortuni;
 l'ordinamento sull'indennità per perdita di guadagno;
 la legge federale sull'assicurazione contro gli infortuni7;
-la legge dell'8 ottobre 1971 8 sulla durata del lavoro;
+la legge dell'8 ottobre 19718 sulla durata del lavoro;
 l'ordinamento dei funzionari;
 
 RU 1993 1098
-1 Abbreviazione introdotta dal n. I dell'O del 18 ott. 1995, in vigore dal 1° gen. 1996 (RU
+1 Abbreviazione introdotta dal n. I dell’O del 18 ott. 1995, in vigore dal 1° gen. 1996 (RU
 1995 5079).
 2
 RS 172.221.10
 3
-[RU 1979 114, 1983 170, 1985 699, 1987 226 n. II 2 808, 1989 2116, 1990 3 art. 1 1530
-n. II 1 1587 art. 1, 1991 362 n. I, 1992 288 all. n. 2, 510, 581 all. n. 2, 1993 1770, 1995
-978 4362 art. 1, 1996 1486 ; RS 151 all. n. 1, 172.010.18 art. 1, 172.010.31 all. n. 1, 251
-all. n. 1, 510.10 all. n. 2, 531 art. 59 n. 2. RS 172.010 art. 63]. Vedi ora la LF del 21 mar.
-1997 sull’organizzazione del Governo e dell’Amministrazione (RS 172.010).
+[RU 1979 114, 1983 170 931 art. 59 n. 2, 1985 699, 1987 226 n. II 2 808, 1989 2116,
+1990 3 art. 1 1530 n. II 1 1587 art. 1, 1991 362 n. I, 1992 2 art. 1 288 all. n. 2, 510, 581
+all. n. 2, 1993 1770, 1995 978 4362 art. 1 4093 all. n. 2 5050 all. n. 1, 1996 546 all. n. 1
+1486 1498 all. n. 1. RU 1997 2022 art. 63]. Vedi ora la LF del 21 mar. 1997
+sull’organizzazione del Governo e dell’Amministrazione (RS 172.010).
 4
 Nuova denominazione giusta il n. I dell'O del 18 ott. 1995, in vigore dal 1° gen. 1996 (RU
 1995 5079). Di tale modificazione è tenuto conto in tutto il presente testo.
@@ -113,26 +113,29 @@ zioni esecutive sono competenti le aziende.
 3 Le aziende possono, nell'ambito delle prescrizioni esecutive, delegare alcuni com-
 
 piti e competenze a servizi subordinati.
+Art. 2a
+
+Contratto collettivo di lavoro13
+
+Conformemente all’articolo 15 capoverso 2 della legge federale del 20 marzo 199814
+sulle Ferrovie federali svizzere, queste ultime sono autorizzate a stipulare un
+contratto collettivo di lavoro con le loro associazioni del personale. In tale contratto,
+le FFS possono modificare o completare le disposizioni concernenti i rapporti di
+servizio del personale federale. Il contratto collettivo di lavoro entrerà in vigore al
+più presto il 1° gennaio 2001.
 Art. 3
 
 Pubblico concorso
-(art. 3)13
+(art. 3)15
 
 1 È considerato pubblico concorso ogni bando di concorso pubblicato negli organi
-
 della Confederazione o delle aziende e accessibili al pubblico.
 2 Nel bando di concorso sono indicati i requisiti particolari per la nomina. Deve es-
 
 sere accordato un termine sufficiente per concorrere.
 3 Per principio, ogni posto vacante deve essere messo a concorso. Le aziende disci-
 
-plinano la messa a concorso nonché le deroghe all'obbligo di mettere un posto a concorso.14
-Art. 4
-
-Requisiti per la nomina
-(art. 4)
-
-Le aziende determinano i requisiti per la nomina alle singole funzioni nel loro ambito. Sono inoltre applicabili le prescrizioni menzionate nell'articolo 14 capoverso 2.
+plinano la messa a concorso nonché le deroghe all'obbligo di mettere un posto a concorso.16
 
 9
 10
@@ -140,6 +143,8 @@ Le aziende determinano i requisiti per la nomina alle singole funzioni nel loro 
 12
 13
 14
+15
+16
 
 2
 
@@ -147,28 +152,36 @@ RS 173.110
 RS 172.021
 Nuovo testo giusta il n. I dell’O del 4 nov. 1998 (RU 1999 2).
 Nuova espressione giusta il n. I dell’O del 4 nov. 1998 (RU 1999 2). Di detta modificazione è stato tenuto conto in tutto il presente testo.
+Introdotto dal n. I dell'O del 16 feb. 2000, in vigore dal 1° apr. 2000 (RU 2000 947).
+RS 742.31
 Gli articoli menzionati fra parentesi si riferiscono ai relativi articoli dell'OF.
 Nuovo testo giusta il n. I dell'O del 18 ott. 1995, in vigore dal 1° gen. 1996 (RU 1995
 5079).
 
 Regolamento dei funzionari (2)
 
-Art. 5
+Art. 4
 
 172.221.102.1
 
-Nomina15
+Requisiti per la nomina
+(art. 4)
+
+Le aziende determinano i requisiti per la nomina alle singole funzioni nel loro ambito. Sono inoltre applicabili le prescrizioni menzionate nell’articolo 14 capoverso 2.
+Art. 5
+
+Nomina17
 (art. 5)
 
 1 La nomina è comunicata al funzionario per scritto. Devono esservi indicati la fun-
 
-zione, il luogo di servizio, la data di entrata in servizio, la classe di salario, la retribuzione, il grado di occupazione nonché gli obblighi e gli accordi particolari. 16
+zione, il luogo di servizio, la data di entrata in servizio, la classe di salario, la retribuzione, il grado di occupazione nonché gli obblighi e gli accordi particolari.18
 2 All'atto della prima nomina, il funzionario riceve l'ordinamento dei funzionari, il
 
-regolamento dei funzionari (2) e l'ordinanza del 24 agosto 1994 17 concernente la
+regolamento dei funzionari (2) e l'ordinanza del 24 agosto 199419 concernente la
 Cassa pensioni della Confederazione (Statuti della CPC) o gli statuti del 18 agosto
-199418 della Cassa pensioni e di soccorso delle Ferrovie federali svizzere (Statuti
-della CPS). 19
+199420 della Cassa pensioni e di soccorso delle Ferrovie federali svizzere (Statuti
+della CPS).21
 3 La riconferma secondo l'articolo 57 OF avviene con una decisione generale. La ri-
 
 conferma con riserva o la non riconferma deve essere notificata al funzionario con
@@ -188,22 +201,15 @@ Luogo di servizio, domicilio, stato civile; obbligo di informare l'amministrazio
 
 1 Il luogo di servizio è quello assegnato al funzionario dall'autorità eleggente.
 2 Fatto salvo il capoverso 3, l'autorizzazione di abitare fuori dal luogo di servizio è
-
 considerata concessa per tutto il territorio svizzero.
-3 Se il servizio lo esige, l'autorità eleggente può imporre delle condizioni al funzio-
-
-nario che vuole abitare fuori dal luogo di servizio o prescrivergli di prendere domicilio nel luogo di servizio o nelle sue vicinanze.
+3 Se il servizio lo esige, l'autorità eleggente può imporre delle condizioni al funzionario che vuole abitare fuori dal luogo di servizio o prescrivergli di prendere domicilio nel luogo di servizio o nelle sue vicinanze.
 4 Il funzionario deve indicare al servizio da cui dipende il proprio stato civile e il
 
-proprio indirizzo, tutti i fatti determinanti per la retribuzione, nonché la sua incorporazione nell'esercito, nel servizio civile o nella protezione civile. È parimenti tenuto a
-notificare senza indugio ogni ulteriore cambiamento.20
-
-15
-16
-17
+proprio indirizzo, tutti i fatti determinanti per la retribuzione, nonché la sua incorpo17
 18
 19
 20
+21
 
 Nuovo testo giusta il n. I dell'O del 18 ott. 1995, in vigore dal 1° gen. 1996 (RU 1995
 5079).
@@ -213,23 +219,24 @@ RS 172.222.1
 RS 172.222.2
 Nuovo testo giusta il n. I dell'O del 18 ott. 1995, in vigore dal 1° gen. 1996 (RU 1995
 5079).
-Nuovo testo giusta il n. I dell'O del 9 dic. 1996 (RU 1997 232).
 
 3
 
 172.221.102.1
 
-Art. 8
-
 Personale federale
 
-Trasferimento, assegnazione di un’altra occupazione
+razione nell'esercito, nel servizio civile o nella protezione civile. È parimenti tenuto a
+notificare senza indugio ogni ulteriore cambiamento.22
+Art. 8
+
+Trasferimento, assegnazione di un'altra occupazione
 (art. 9)
 
-1 Il trasferimento o l’assegnazione di un’altra occupazione deve essere annunciato al
+1 Il trasferimento o l'assegnazione di un'altra occupazione deve essere annunciato al
 
-funzionario con sufficiente anticipo e dev’essere oggetto di una decisione qualora
-non sia raggiunta un’intesa.21
+funzionario con sufficiente anticipo e dev'essere oggetto di una decisione qualora
+non sia raggiunta un'intesa.23
 2 L'autorità eleggente può anche attribuire al funzionario, con il suo accordo, un'altra
 
 occupazione per ragioni legate alla formazione e al perfezionamento professionali o
@@ -247,7 +254,7 @@ a.
 
 b.
 
-meno di 41 ore, ma almeno di 20½ ore per i funzionari occupati a tempo parziale.22
+meno di 41 ore, ma almeno di 20½ ore per i funzionari occupati a tempo parziale.24
 
 2 Se situazioni particolari lo esigono, le aziende possono aumentare la durata setti-
 
@@ -268,26 +275,20 @@ lettera a.
 luogo di lavoro esterno e il ritorno nonché da un posto di lavoro all'altro, sono considerati tempo di lavoro. Le aziende disciplinano le limitazioni della compensazione
 del tempo nel caso di viaggi di servizio in Svizzera e il computo del tempo nel caso
 di viaggi di servizio all'estero.
-5 Al funzionario è assegnato, per il servizio svolto fra le ore 20 e le 24, un supple-
-
-mento del 10 per cento.
+5 Al funzionario è assegnato, per il servizio svolto fra le ore 20 e le 24, un supplemento del 10 per cento.
 6 Al funzionario è assegnato, per il servizio notturno svolto fra le 24 e le 4, un sup-
 
 plemento del 30 per cento. Tale supplemento è concesso anche tra le 4 e le 5, se il
 funzionario ha preso servizio prima delle 4. Il supplemento è portato dal 30 al 40 per
 cento a decorrere dall'inizio dell'anno civile in cui il funzionario compie 55 anni.
-7 I supplementi giusta i capoversi 5 e 6 non sono accordati ai funzionari che hanno
 
-diritto al supplemento giusta l'articolo 61 capoverso 4.
-8 Ai funzionari che svolgono altri lavori in condizioni difficili possono essere accor-
-
-dati speciali sgravi dell'orario di lavoro. Le aziende disciplinano i particolari.
-
-21
 22
+23
+24
 
 4
 
+Nuovo testo giusta il n. I dell’O del 9 dic. 1996 (RU 1997 232).
 Nuovo testo giusta il n. I dell'O del 18 ott. 1995, in vigore dal 1° gen. 1996 (RU 1995
 5079).
 Nuovo testo giusta il n. I dell'O del 21 dic. 1994, in vigore dal 1° giu. 1995 (RU 1995 5).
@@ -296,9 +297,15 @@ Regolamento dei funzionari (2)
 
 172.221.102.1
 
-9 Per i funzionari assoggettati alla LDL23 valgono, per quanto riguarda i capoversi 2–
-4, le disposizioni di detta legge e della relativa ordinanza del Consiglio federale.
+7 I supplementi giusta i capoversi 5 e 6 non sono accordati ai funzionari che hanno
 
+diritto al supplemento giusta l’articolo 61 capoverso 4.
+8 Ai funzionari che svolgono altri lavori in condizioni difficili possono essere accor-
+
+dati speciali sgravi dell’orario di lavoro. Le aziende disciplinano i particolari.
+9 Per i funzionari assoggettati alla LDL25 valgono, per quanto riguarda i capoversi 2–
+
+4, le disposizioni di detta legge e della relativa ordinanza del Consiglio federale.
 Art. 10
 
 Determinazione dell'orario di lavoro
@@ -313,7 +320,7 @@ timana.
 timanale normale, le aziende provvedono, per principio, alla compensazione entro un
 anno.
 4 Le pause di breve durata accordate dalle aziende sono considerate tempo di lavoro.
-5 Per i funzionari assoggettati alla LDL24 sono applicabili le disposizioni di detta
+5 Per i funzionari assoggettati alla LDL26 sono applicabili le disposizioni di detta
 legge e della relativa ordinanza del Consiglio federale.
 6 Le aziende sono competenti per la determinazione dell'orario di lavoro giusta i ca-
 
@@ -330,28 +337,18 @@ aggiuntivo superiore a due ore al giorno deve essere convenuto con il funzionari
 occupato a tempo parziale.
 2 Il lavoro aggiuntivo è dato quando un funzionario a tempo parziale deve lavorare
 
-occasionalmente più della durata di lavoro convenuta nell'ambito della durata normale di lavoro di 8,4 ore al giorno o di 42 ore alla settimana (La Posta), rispettivamente più di 8,2 ore al giorno o di 41 ore alla settimana (FFS). Le ore di lavoro ordinate oltre la durata normale sono considerate lavoro supplementare. 25
+occasionalmente più della durata di lavoro convenuta nell'ambito della durata normale di lavoro di 8,4 ore al giorno o di 42 ore alla settimana (La Posta), rispettivamente più di 8,2 ore al giorno o di 41 ore alla settimana (FFS). Le ore di lavoro ordinate oltre la durata normale sono considerate lavoro supplementare.27
 3 Il lavoro supplementare è dato quando il funzionario deve lavorare più di 8,4 ore al
-
 giorno o più di 42 ore alla settimana (La Posta), rispettivamente più di 8,2 ore al
-giorno o più di 41 ore alla settimana (FFS) oppure in un giorno di congedo. 26
-4 La durata del lavoro, il lavoro aggiuntivo e il lavoro supplementare non devono
+giorno o più di 41 ore alla settimana (FFS) oppure in un giorno di congedo.28
 
-superare complessivamente 10,4 ore al giorno (La Posta), rispettivamente 10,2 ore al
-giorno (FFS), salvo in casi isolati. 27
-5 Il lavoro aggiuntivo e il lavoro supplementare devono, di regola, essere compensati
-
-con un periodo di tempo libero della stessa durata. Se la compensazione non può
-avvenire entro un congruo termine, al funzionario deve essere versata un'indennità in
-23
-24
 25
 26
 27
+28
 
 RS 822.21
 RS 822.21
-Nuovo testo giusta il n. I dell’O del 9 dic. 1996 (RU 1997 232).
 Nuovo testo giusta il n. I dell’O del 9 dic. 1996 (RU 1997 232).
 Nuovo testo giusta il n. I dell’O del 9 dic. 1996 (RU 1997 232).
 
@@ -361,12 +358,20 @@ Nuovo testo giusta il n. I dell’O del 9 dic. 1996 (RU 1997 232).
 
 Personale federale
 
+4 La durata del lavoro, il lavoro aggiuntivo e il lavoro supplementare non devono
+
+superare complessivamente 10,4 ore al giorno (La Posta), rispettivamente 10,2 ore al
+giorno (FFS), salvo in casi isolati.29
+5 Il lavoro aggiuntivo e il lavoro supplementare devono, di regola, essere compensati
+
+con un periodo di tempo libero della stessa durata. Se la compensazione non può
+avvenire entro un congruo termine, al funzionario deve essere versata un'indennità in
 contanti. Per il lavoro aggiuntivo essa ammonta al 100 per cento della retribuzione
 oraria. Per il lavoro supplementare l'indennità in contanti è stabilita giusta l'articolo
 63. Il periodo della compensazione o il versamento dell'indennità in contanti deve
-essere convenuto con il funzionario. 28
-6 ...29
-7 Per i funzionari assoggettati alla LDL30 sono applicabili le disposizioni di detta
+essere convenuto con il funzionario.30
+6 ...31
+7 Per i funzionari assoggettati alla LDL32 sono applicabili le disposizioni di detta
 legge e della relativa ordinanza del Consiglio federale.
 
 Art. 12
@@ -374,11 +379,11 @@ Art. 12
 Giorni di riposo
 (art. 10)
 
-1 Il funzionario ha diritto a 63 giorni di riposo per anno civile. 31
+1 Il funzionario ha diritto a 63 giorni di riposo per anno civile.33
 2 Sono considerati giorni di riposo le domeniche, Capodanno, l'Ascensione, il giorno
 
 della festa nazionale, Natale e le altre feste del luogo di servizio che cadono in un
-giorno di lavoro. 32
+giorno di lavoro.34
 2bis Se il totale dei giorni di riposo giusta il capoverso 2:
 
 a.
@@ -387,7 +392,7 @@ a.
 
 b.
 
-è superiore a 63 giorni, le aziende decidono in merito alla loro compensazione.33
+è superiore a 63 giorni, le aziende decidono in merito alla loro compensazione.35
 
 3 Nel pomeriggio precedente le feste intere indicate nel capoverso 2, la durata nor-
 
@@ -395,23 +400,38 @@ male del lavoro è ridotta di un'ora.
 4 Il funzionario che ha assunto o ha lasciato il servizio nel corso dell'anno ha diritto
 
 al numero di giorni di riposo, che possono essere presi liberamente, corrispondente
-alla durata del servizio.34
+alla durata del servizio.36
 5 Le aziende disciplinano:
 
-28
+a.
+
 29
 30
 31
 32
 33
 34
+35
+36
 
 6
 
-a.
-
 la compensazione dei giorni di riposo, se per motivi di servizio il lavoro di
 domenica o nei giorni festivi non può essere sospeso;
+
+Nuovo testo giusta il n. I dell’O del 9 dic. 1996 (RU 1997 232).
+Nuovo testo giusta il n. I dell'O del 18 ott. 1995, in vigore dal 1° gen. 1996 (RU 1995
+5079).
+Abrogato dal n. I dell'O del 18 ott. 1995 (RU 1995 5079).
+RS 822.21
+Nuovo testo giusta il n. I dell'O del 21 dic. 1994 (RU 1995 5).
+Nuovo testo giusta il n. I dell'O del 21 dic. 1994 (RU 1995 5).
+Introdotto dal n. I dell'O del 21 dic. 1994 (RU 1995 5).
+Nuovo testo giusta il n. I dell'O del 21 dic. 1994 (RU 1995 5).
+
+Regolamento dei funzionari (2)
+
+172.221.102.1
 
 b.
 
@@ -427,22 +447,9 @@ d.
 la chiusura di uffici e di servizi immediatamente prima o dopo giorni festivi
 purché si effettui il compenso integrale delle ore di lavoro così soppresse.
 
-Nuovo testo giusta il n. I dell'O del 18 ott. 1995, in vigore dal 1° gen. 1996 (RU 1995
-5079).
-Abrogato dal n. I dell'O del 18 ott. 1995 (RU 1995 5079).
-RS 822.21
-Nuovo testo giusta il n. I dell'O del 21 dic. 1994 (RU 1995 5).
-Nuovo testo giusta il n. I dell'O del 21 dic. 1994 (RU 1995 5).
-Introdotto dal n. I dell'O del 21 dic. 1994 (RU 1995 5).
-Nuovo testo giusta il n. I dell'O del 21 dic. 1994 (RU 1995 5).
+6 Per i funzionari assoggettati alla LDL37, per quanto riguarda i capoversi 2-5, sono
 
-Regolamento dei funzionari (2)
-
-172.221.102.1
-
-6 Per i funzionari assoggettati alla LDL35, per quanto riguarda i capoversi 2-5, sono
-
-applicabili le disposizioni di detta legge e della relativa ordinanza OLDL36 del Consiglio federale.37
+applicabili le disposizioni di detta legge e della relativa ordinanza OLDL38 del Consiglio federale.39
 Art. 13
 
 Formazione professionale
@@ -451,7 +458,7 @@ Formazione professionale
 1 Le aziende disciplinano la formazione nel loro ambito.
 2 Le aziende si occupano della formazione e del perfezionamento professionali del
 
-personale nell’interesse del servizio, tenendo conto, in particolare, della pianificazione e dello sviluppo delle nuove leve nonché del consolidamento del personale già
+personale nell'interesse del servizio, tenendo conto, in particolare, della pianificazione e dello sviluppo delle nuove leve nonché del consolidamento del personale già
 impiegato nell'azienda. Esse favoriscono parimenti il perfezionamento delle conoscenze personali.
 3 Il funzionario, cui l'azienda assicura una formazione o un perfezionamento profes-
 
@@ -467,7 +474,7 @@ Promozione
 re o un determinato funzionario abbia permanentemente da compiere un lavoro corrispondente a una funzione superiore a quella da lui tenuta.
 2 Sono determinanti le prescrizioni riguardanti le condizioni di nomina e di promo-
 
-zione stabilite dalle aziende in applicazione dell'ordinanza del 15 dicembre 198838
+zione stabilite dalle aziende in applicazione dell'ordinanza del 15 dicembre 198840
 sulla classificazione delle funzioni.
 Art. 15
 
@@ -479,19 +486,10 @@ Esercizio di cariche pubbliche
 
 zione del diritto federale ad assumere la carica pubblica affidatagli o sia scelto a far
 parte di un ufficio elettorale o di scrutinio.
-3 Nel permesso sono indicate le condizioni alle quali esso è concesso. In caso di ri-
-
-fiuto, limitazione o revoca del permesso, i motivi di siffatto provvedimento sono
-comunicati al funzionario.
-4 Il funzionario che è costretto ad assentarsi dal servizio per l'esercizio di una carica
-
-pubblica, deve chiedere un congedo in tempo utile. Questo va concesso se e per
-quanto il servizio permetta l'assenza. Se l'assenza supera quindici giorni all'anno, le
-
-35
-36
 37
 38
+39
+40
 
 RS 822.21
 RS 822.211
@@ -504,23 +502,31 @@ RS 172.221.111.1
 
 Personale federale
 
-aziende stabiliscono se e in quale misura debbano essere ridotti il salario39, i giorni
+3 Nel permesso sono indicate le condizioni alle quali esso è concesso. In caso di ri-
+
+fiuto, limitazione o revoca del permesso, i motivi di siffatto provvedimento sono
+comunicati al funzionario.
+4 Il funzionario che è costretto ad assentarsi dal servizio per l'esercizio di una carica
+
+pubblica, deve chiedere un congedo in tempo utile. Questo va concesso se e per
+quanto il servizio permetta l'assenza. Se l'assenza supera quindici giorni all'anno, le
+aziende stabiliscono se e in quale misura debbano essere ridotti il salario41, i giorni
 di riposo o le vacanze.
 Art. 16
 
 Occupazioni accessorie
 (art. 15)
 
-1 Sono incompatibili con la funzione secondo l’articolo 15 capoverso 1 OF le occu-
+1 Sono incompatibili con la funzione secondo l'articolo 15 capoverso 1 OF le occu-
 
 pazioni accessorie che:
 a.
 
-compromettono la tutela del segreto d’ufficio o gli interessi della Confederazione;
+compromettono la tutela del segreto d'ufficio o gli interessi della Confederazione;
 
 b.
 
-anche se non ricadono nell’ambito dell’articolo 15 capoverso 2 OF, sono cagione di concorrenza sleale all’artigianato, all’industria, al commercio o a
+anche se non ricadono nell'ambito dell'articolo 15 capoverso 2 OF, sono cagione di concorrenza sleale all'artigianato, all'industria, al commercio o a
 qualsiasi altra attività economica;
 
 c.
@@ -549,7 +555,7 @@ prefigge, secondo il principio della mutualità, di procurare vantaggi economici
 
 3 L'autorizzazione può essere concessa:
 
-39
+41
 
 8
 
@@ -565,21 +571,20 @@ per la direzione di una società che persegue uno scopo lucrativo, se:
 scopo lucrativo anche da rapporti diversi da quelli finanziari e
 2. la situazione di tale società sul piano del personale fa apparire necessaria la collaborazione del funzionario alla sua direzione;
 
-c.
-
-per qualsiasi occupazione accessoria a scopo lucrativo, qualora, con riserva
-della lettera a, l'azienda non sia in grado di offrire un'occupazione a tempo
-pieno al funzionario occupato a tempo parziale.
-
 Nuova denominazione giusta il n. I dell'O del 18 ott. 1995, in vigore dal 1° gen. 1996 (RU
 1995 5079). Di tale modificazione è tenuto conto in tutto il presente testo.
 
 Regolamento dei funzionari (2)
 
+c.
+
 Art. 17
 
 172.221.102.1
 
+per qualsiasi occupazione accessoria a scopo lucrativo, qualora, con riserva
+della lettera a, l’azienda non sia in grado di offrire un’occupazione a tempo
+pieno al funzionario occupato a tempo parziale.
 Obbligo di cessione
 (art. 15 cpv. 4)
 
@@ -606,7 +611,6 @@ Alloggi di servizio
 (art. 17)
 
 1 L'alloggio di servizio è quello assegnato al funzionario per ragioni di servizio. Il
-
 funzionario non può esigere l'assegnazione di un alloggio di servizio né, se tale assegnazione gli è revocata, un risarcimento.
 2 Il compenso da pagare per l'alloggio di servizio è stabilito dall'azienda, conside-
 
@@ -623,12 +627,19 @@ Alloggi dati in affitto dall'amministrazione
 (art. 17)
 
 Quando le aziende forniscono a un funzionario un alloggio non considerato di servizio, la locazione è regolata con un contratto di diritto privato.
+
+9
+
+172.221.102.1
+
 Art. 21
+
+Personale federale
 
 Uniforme
 (art. 18)
 
-1 Il funzionario riceve un'uniforme:
+1 Il funzionario riceve un’uniforme:
 
 a.
 
@@ -637,13 +648,8 @@ se deve essere reso riconoscibile nelle relazioni con il pubblico;
 b.
 
 se è particolarmente esposto alle intemperie;
-9
-
-172.221.102.1
 
 c.
-
-Personale federale
 
 se il servizio è tale da insudiciare, logorare o danneggiare in misura speciale
 gli abiti.
@@ -652,21 +658,21 @@ gli abiti.
 
 verso 1 lettere b e c siano adempite, il pagamento di un'indennità può sostituire la
 consegna dell'uniforme.
-Art. 2240
+Art. 2242
 
 Agevolazioni
 (art. 19)
 
 Le aziende disciplinano, ognuna nel proprio settore, la concessione di agevolazioni
 come facilitazioni di viaggio e altri privilegi.
-Art. 2341
+Art. 2343
 
 Funzionari con luogo di servizio all'estero
 (art. 20a)
 
 Le aziende disciplinano le particolarità del rapporto di servizio dei funzionari il cui
 luogo di servizio è situato all'estero (salvo nella zona di confine). Se necessario, possono essere applicati i principi del regolamento dei funzionari (3) del 29 dicembre
-196442.
+196444.
 Art. 24
 
 Divieto di accettare regali
@@ -680,23 +686,10 @@ servizi di valore pecuniario e le altre prestazioni destinati a procurare o tali
 2 Il capoverso 1 non concerne le gratificazioni modeste aventi carattere di mancia
 
 usuale e di cortesia. Qualora sia richiesto dalla natura del servizio o dall'indipendenza del funzionario, le aziende possono parimenti vietare l'accettazione di tali prestazioni.
-Art. 25
 
-Obbligo di testimoniare
-(art. 28)
-
-1 Il funzionario è tenuto a chiedere, per la via di servizio, il permesso di deporre in
-
-giudizio, previsto nell'articolo 28 OF.
-2 Se necessario, il servizio competente si fa indicare dall'autorità giudiziaria gli ar-
-
-gomenti sui quali il funzionario sarà interrogato. Il permesso può essere concesso in
-generale o solo per taluni argomenti.
-3 Le aziende sono competenti per concedere il permesso di deporre in giudizio.
-
-40
-41
 42
+43
+44
 
 10
 
@@ -708,8 +701,18 @@ RS 172.221.102
 
 Regolamento dei funzionari (2)
 
+Art. 25
+
 172.221.102.1
 
+Obbligo di testimoniare
+(art. 28)
+
+1 Il funzionario è tenuto a chiedere, per la via di servizio, il permesso di deporre in
+giudizio, previsto nell'articolo 28 OF.
+2 Se necessario, il servizio competente si fa indicare dall'autorità giudiziaria gli argomenti sui quali il funzionario sarà interrogato. Il permesso può essere concesso in
+generale o solo per taluni argomenti.
+3 Le aziende sono competenti per concedere il permesso di deporre in giudizio.
 4 L'articolo 28 OF e i capoversi 1–3 qui sopra sono applicabili, per analogia, alla
 
 comunicazione degli atti.
@@ -719,7 +722,7 @@ Responsabilità del funzionario per danni cagionati
 
 La responsabilità del funzionario che ha cagionato un danno ad un'azienda, alla
 Confederazione o a un terzo e la procedura intesa a far valere questo danno sono
-determinate giusta la legge sulla responsabilità43.
+determinate giusta la legge sulla responsabilità45.
 
 Capitolo 2: Disposizioni disciplinari
 Art. 27
@@ -727,9 +730,7 @@ Art. 27
 Genere e grado della misura; prescrizione
 (art. 31)
 
-1 Nello stabilire il genere e il grado della misura, è tenuto conto della colpa, dei mo-
-
-tivi, della condotta precedente, del grado e della responsabilità del funzionario, come
+1 Nello stabilire il genere e il grado della misura, è tenuto conto della colpa, dei motivi, della condotta precedente, del grado e della responsabilità del funzionario, come
 anche dell'estensione e importanza degli interessi di servizio lesi o compromessi.
 2 Per lievi mancanze ai doveri di servizio non si infligge una misura disciplinare
 
@@ -742,7 +743,7 @@ delle stesse.
 dell'atto reprensibile e, in ogni caso, in tre anni dall'ultima violazione dei doveri di
 servizio. La prescrizione è sospesa finché duri il procedimento penale promosso per
 il medesimo fatto oppure non si sia pronunciato su rimedi giuridici esercitati in un
-procedimento disciplinare (art. 22 cpv. 2 e 3 della legge sulla responsabilità 44 ).
+procedimento disciplinare (art. 22 cpv. 2 e 3 della legge sulla responsabilità46 ).
 Art. 28
 
 Inflizione di misure disciplinari
@@ -751,19 +752,9 @@ Inflizione di misure disciplinari
 1 In caso di retrocessione, lo salario è ridotto almeno di quanto esso superi il mas-
 
 simo della funzione, in cui il funzionario è retrocesso.
-2 Il salario può essere ridotto durevolmente, per il periodo amministrativo o per un
 
-tempo più breve, nei limiti delle somme previste per la funzione. Trascorso il termine
-stabilito, il funzionario ha di nuovo diritto al salario precedente.
-3 La riduzione o la soppressione dell'aumento ordinario del salario può essere dispo-
-
-sta solo per il successivo aumento ordinario. Nella decisione disciplinare, deve essere specificato se e quando il funzionario riacquisterà il diritto di cui viene pri vato.
-4 Le multe sono devolute alla cassa di un istituto di beneficenza dell'azienda o, a di-
-
-fetto, alla CPC o alla CPS.
-
-43
-44
+45
+46
 
 RS 170.32
 RS 170.32
@@ -772,9 +763,19 @@ RS 170.32
 
 172.221.102.1
 
-Art. 29
-
 Personale federale
+
+2 Il salario può essere ridotto durevolmente, per il periodo amministrativo o per un
+
+tempo più breve, nei limiti delle somme previste per la funzione. Trascorso il termine
+stabilito, il funzionario ha di nuovo diritto al salario precedente.
+3 La riduzione o la soppressione dell'aumento ordinario del salario può essere dispo-
+
+sta solo per il successivo aumento ordinario. Nella decisione disciplinare, deve essere specificato se e quando il funzionario riacquisterà il diritto di cui viene privato.
+4 Le multe sono devolute alla cassa di un istituto di beneficenza dell'azienda o, a di-
+
+fetto, alla CPC o alla CPS.
+Art. 29
 
 Collocamento in posizione provvisoria
 (art. 31 cpv. 5)
@@ -793,7 +794,7 @@ analogia, le prescrizioni sul rapporto di servizio dei funzionari, salvo espress
 
 scritto di 30 giorni o, per motivi gravi, farlo cessare immediatamente. In ogni caso,
 va comunicato per scritto all'interessato se questo provvedimento debba essere considerato un licenziamento per propria colpa, nel senso degli statuti della CPC o della
-CPS45.
+CPS47.
 Art. 30
 
 Inchiesta disciplinare
@@ -816,16 +817,7 @@ Difesa dell'incolpato
 1 Quando l'istanza disciplinare competente ritiene chiusa l'inchiesta, ne comunica il
 
 risultato all'incolpato. Contemporaneamente, essa gli fa sapere dove egli o, se è il
-caso, il suo mandatario può consultare gli atti, sui quali la decisione disciplinare sarà
-fondata. Per la consultazione degli atti, deve essere assegnato un termine sufficiente.
-2 L'incolpato può, entro il termine assegnato, spiegarsi sui fatti e sulla questione della
-
-colpa e chiedere un complemento d'inchiesta. Su tale domanda, decide l'istanza disciplinare competente.
-3 Se viene ordinata un'inchiesta completiva, il risultato è comunicato all'incolpato o,
-
-se è il caso, al suo mandatario perché si pronunci in merito.
-
-45
+47
 
 12
 
@@ -833,29 +825,37 @@ RS 172.222.1/.2
 
 Regolamento dei funzionari (2)
 
-Art. 32
-
 172.221.102.1
+
+caso, il suo mandatario può consultare gli atti, sui quali la decisione disciplinare sarà
+fondata. Per la consultazione degli atti, deve essere assegnato un termine sufficiente.
+2 L'incolpato può, entro il termine assegnato, spiegarsi sui fatti e sulla questione della
+
+colpa e chiedere un complemento d'inchiesta. Su tale domanda, decide l'istanza disciplinare competente.
+3 Se viene ordinata un'inchiesta completiva, il risultato è comunicato all'incolpato o,
+se è il caso, al suo mandatario perché si pronunci in merito.
+
+Art. 32
 
 Decisione disciplinare
 (art. 32)
 
-1 La decisione disciplinare contiene l’esposizione dei fatti, i considerandi di diritto, la
+1 La decisione disciplinare contiene l'esposizione dei fatti, i considerandi di diritto, la
 
-misura disciplinare e l’indicazione dei rimedi giuridici.
-2 Nell’indicazione dei rimedi giuridici si menziona pure il luogo in cui l’incolpato o il
+misura disciplinare e l'indicazione dei rimedi giuridici.
+2 Nell'indicazione dei rimedi giuridici si menziona pure il luogo in cui l'incolpato o il
 
 suo mandatario può consultare gli atti entro il termine di ricorso.
 3 L'istanza disciplinare può togliere l'effetto sospensivo a un eventuale ricorso inter-
 
-posto contro una misura disciplinare che non sia la multa (art. 55 cpv. 2 PA 46.
+posto contro una misura disciplinare che non sia la multa (art. 55 cpv. 2 PA48.
 Art. 33
 
 Altre prescrizioni per la procedura di prima istanza
 
 La procedura disciplinare di prima istanza è, del rimanente, disciplinata secondo le
-regole generali di procedura amministrativa (art. 7 segg. PA47 ).
-Art. 3448
+regole generali di procedura amministrativa (art. 7 segg. PA49 ).
+Art. 3450
 
 Autorità disciplinari di prima istanza
 (art. 33)
@@ -864,30 +864,19 @@ Autorità disciplinari di prima istanza
 2 Le misure disciplinari contro i direttori generali della Posta e delle FFS sono pro-
 
 nunciate dal DATEC.
-Art. 3549
+Art. 3551
 
 Procedura di ricorso
 (art. 33)
 
 La procedura di ricorso è disciplinata dall'articolo 91
-Art. 36 e 3750
+Art. 36 e 3752
 Art. 38
 
-Disposizioni complementari per la procedura di ricorso 51
+Disposizioni complementari per la procedura di ricorso53
 
-1 L'istanza di ricorso notifica al ricorrente le osservazioni dell'autorità inferiore of-
+1 L'istanza di ricorso notifica al ricorrente le osservazioni dell'autorità inferiore offrendogli la possibilità di pronunciarsi in merito. Ove occorra, avverte il ricorrente
 
-frendogli la possibilità di pronunciarsi in merito. Ove occorra, avverte il ricorrente
-sul suo diritto di chiedere alla commissione disciplinare il parere sul ricorso (art. 60
-cpv. 1 OF).52
-2 L'istanza di ricorso fa completare, se necessario, l'inchiesta. È applicabile l'articolo
-
-31 capoverso 3.
-3 Qualora l'istanza di ricorso non decida definitivamente, si applica l'articolo 32 ca-
-
-poverso 2.53
-46
-47
 48
 49
 50
@@ -901,16 +890,21 @@ Nuovo testo giusta il n. I dell’O del 26 gen. 1994 (RU 1994 273).
 Nuovo testo giusta il n. I dell’O del 26 gen. 1994 (RU 1994 273).
 Abrogati dal n. I dell’O del 26 gen. 1994 (RU 1994 273).
 Nuovo testo giusta il n. I dell’O del 26 gen. 1994 (RU 1994 273).
-Nuovo testo giusta il n. I dell’O del 26 gen. 1994 (RU 1994 273).
-Nuovo testo giusta il n. I dell’O del 26 gen. 1994 (RU 1994 273).
 
 13
 
 172.221.102.1
 
-Art. 39
-
 Personale federale
+
+sul suo diritto di chiedere alla commissione disciplinare il parere sul ricorso (art. 60
+cpv. 1 OF).54
+2 L’istanza di ricorso fa completare, se necessario, l'inchiesta. È applicabile l'articolo
+31 capoverso 3.
+3 Qualora l'istanza di ricorso non decida definitivamente, si applica l'articolo 32 ca-
+
+poverso 2.55
+Art. 39
 
 Responsabilità penale
 
@@ -925,13 +919,13 @@ provvedimento preventivo.
 3 Se il Ministero pubblico della Confederazione reputa che si debba iniziare il pro-
 
 cedimento penale, ne fa proposta al Dipartimento federale di giustizia e polizia.
-L'ulteriore procedura è disciplinata dalla legge sulla responsabilità 54.
+L'ulteriore procedura è disciplinata dalla legge sulla responsabilità56.
 
 Capitolo 3: Retribuzione
 Art. 40
 
 Superamento dell'importo massimo degli stipendi
-(art. 36 cpv. 3 e 4) 55
+(art. 36 cpv. 3 e 4)57
 
 1 L'importo massimo del salario può essere superato, segnatamente se si intende as-
 
@@ -943,9 +937,9 @@ spetta al Consiglio federale e al Consiglio di amministrazione della Posta o a q
 delle FFS se sono l'autorità eleggente, alla DG della Posta o a quella delle FFS negli
 altri casi.
 
-3 ...56
+3 ...58
 
-Art. 4157
+Art. 4159
 
 Indennità di residenza
 (art. 37)
@@ -953,16 +947,6 @@ Indennità di residenza
 1 L'indennità di residenza ammonta a un massimo di 4100 franchi all'anno (indice
 
 119,0 punti).
-2 Il DFF suddivide in 13 zone i luoghi di servizio che danno diritto a un'indennità di
-
-residenza secondo i criteri menzionati nell'articolo 37 capoverso 1 OF. Gli importi
-previsti per La Posta figurano in allegato al regolamento dei funzionari (1) del 10
-novembre 195958 (RF 1). Le FFS redigono un proprio allegato. Le aziende pubblicano gli importi determinanti in modo appropriato per il loro ambito. 59
-3 Il
-
-funzionario percepisce, per principio, l'indennità di residenza prevista per il
-luogo di servizio. Se l'indennità di residenza fissata per il luogo di domicilio è più
-
 54
 55
 56
@@ -972,18 +956,26 @@ luogo di servizio. Se l'indennità di residenza fissata per il luogo di domicili
 
 14
 
+Nuovo testo giusta il n. I dell’O del 26 gen. 1994 (RU 1994 273).
+Nuovo testo giusta il n. I dell’O del 26 gen. 1994 (RU 1994 273).
 RS 170.32
 Nuovo testo giusta il n. I dell'O del 18 ott. 1995, in vigore dal 1° gen. 1996 (RU 1995
 5079).
 Abrogato dal n. I dell'O del 18 ott. 1995 (RU 1995 5079).
 Vedi anche le disp. fin. del 14 dic. 1998 alla fine del presente testo.
-RS 172.221.101. Detto allegato non è pubblicato nella RU.
-Nuovo testo giusta il n. I dell'O del 18 dic. 1996 (RU 1997 301).
 
 Regolamento dei funzionari (2)
 
 172.221.102.1
 
+2 Il DFF suddivide in 13 zone i luoghi di servizio che danno diritto a un'indennità di
+residenza secondo i criteri menzionati nell'articolo 37 capoverso 1 OF. Gli importi
+previsti per La Posta figurano in allegato al regolamento dei funzionari (1) del 10
+novembre 195960 (RF 1). Le FFS redigono un proprio allegato. Le aziende pubblicano gli importi determinanti in modo appropriato per il loro ambito.61
+3 Il
+
+funzionario percepisce, per principio, l'indennità di residenza prevista per il
+luogo di servizio. Se l'indennità di residenza fissata per il luogo di domicilio è più
 elevata di quella prevista per il luogo di servizio, al funzionario spetta l'indennità di
 residenza fissata per il luogo di domicilio.
 Art. 42
@@ -991,13 +983,11 @@ Art. 42
 Indennità complementare
 (art. 37)
 
-1 L'indennità complementare ammonta ad un massimo di 2500 franchi all'anno (in-
-
-dice 119,0 punti).
+1 L'indennità complementare ammonta ad un massimo di 2500 franchi all'anno (indice 119,0 punti).
 2 Le aziende possono versare un'indennità complementare giusta l'articolo 37 capo-
 
-verso 2 OF.60
-Art. 4361
+verso 2 OF.62
+Art. 4363
 
 Salario iniziale
 (art. 39)
@@ -1007,7 +997,7 @@ Salario iniziale
 preparazione, l'esperienza, le capacità, l'età nonché la situazione del mercato del lavoro. Il salario può essere inferiore all'importo minimo della classe determinante.
 2 Le aziende emanano direttive.
 
-Art. 4462 63
+Art. 4464 65
 
 Aumento ordinario del salario
 (art. 40)
@@ -1018,20 +1008,18 @@ sufficienti. L'aumento ordinario del salario dev'essere stabilito in funzione de
 termine dell'anno civile. Può essere ridotto a un dodicesimo o aumentato a un sesto
 di tale differenza. Le aziende emanano direttive in materia.
 2 L'aumento ordinario del salario è ridotto proporzionalmente se il funzionario non è
-
 in servizio da un anno civile intero o se ha avuto un congedo non pagato di durata
 superiore a 30 giorni o a un mese.
-3 Il funzionario promosso con effetto al 1° gennaio ha diritto all'aumento ordinario
-
-del salario soltanto se il massimo della classe di salario alla quale era assegnato
-prima della promozione non è superato.
-4 Le aziende disciplinano i particolari.
 
 60
 61
 62
 63
+64
+65
 
+RS 172.221.101. Detto allegato non è pubblicato nella RU.
+Nuovo testo giusta il n. I dell'O del 18 dic. 1996 (RU 1997 301).
 Nuovo testo giusta il n. I dell'O del 18 ott. 1995, in vigore dal 1° gen. 1996 (RU 1995
 5079).
 Nuovo testo giusta il n. I dell'O del 18 ott. 1995, in vigore dal 1° gen. 1996 (RU 1995
@@ -1044,16 +1032,22 @@ Vedi anche le disp. fin. del 14 dic. 1998 alla fine del presente testo.
 
 172.221.102.1
 
-Art. 4564
-
 Personale federale
+
+3 Il funzionario promosso con effetto al 1° gennaio ha diritto all'aumento ordinario
+
+del salario soltanto se il massimo della classe di salario alla quale era assegnato
+prima della promozione non è superato.
+4 Le aziende disciplinano i particolari.
+
+Art. 4566
 
 Aumento straordinario del salario
 
-1 L’aumento straordinario del salario, nel caso di promozione a una classe di salario
+1 L'aumento straordinario del salario, nel caso di promozione a una classe di salario
 
 superiore, corrisponde, fatto salvo il limite massimo della nuova classe, a un sesto
-della differenza tra l’importo minimo e l’importo massimo della nuova classe.65 66
+della differenza tra l'importo minimo e l'importo massimo della nuova classe.67 68
 2 Gli importi giusta il capoverso 1 possono essere superati qualora ne derivasse un
 
 salario evidentemente troppo basso o qualora si tratti di conservare una persona di
@@ -1080,11 +1074,10 @@ Indennità di soggiorno all'estero
 (art. 42)
 
 1 Il funzionario, il cui luogo di servizio è nella zona di confine estera, ha diritto a
-
 un'indennità di soggiorno all'estero. Essa è stabilita conformemente all'articolo 37
 OF e all'articolo 41 del presente regolamento, tenuto conto anche delle spese particolari cagionate dal soggiorno all'estero del funzionario e della sua famiglia.
 2 Il DFF disciplina il diritto del funzionario secondo il capoverso 1.
-3 Le aziende stabiliscono le altre indennità di soggiorno all'estero. 67
+3 Le aziende stabiliscono le altre indennità di soggiorno all'estero.69
 
 Art. 47
 
@@ -1092,21 +1085,11 @@ Assegni sociali
 (art. 43, 43a)
 
 Il funzionario deve far valere e provare, per la via di servizio, il suo diritto agli assegni sociali, stabilito negli articoli 43 e 43a OF.
-Art. 48
 
-Assegni per matrimonio e per nascita
-(art. 43 cpv. 1 e 2)
-
-1 Il diritto all'assegno unico per matrimonio nasce con la celebrazione del matrimo-
-
-nio civile.
-2 In caso di scioglimento volontario dei rapporti di servizio o di licenziamento do-
-
-vuto a colpa del funzionario, prima che questi sia al servizio della Confederazione da
-64
-65
 66
 67
+68
+69
 
 16
 
@@ -1119,8 +1102,19 @@ Nuovo testo giusta il n. I dell'O del 18 ott. 1995, in vigore dal 1° gen. 1996 
 
 Regolamento dei funzionari (2)
 
+Art. 48
+
 172.221.102.1
 
+Assegni per matrimonio e per nascita
+(art. 43 cpv. 1 e 2)
+
+1 Il diritto all’assegno unico per matrimonio nasce con la celebrazione del matrimo-
+
+nio civile.
+2 In caso di scioglimento volontario dei rapporti di servizio o di licenziamento do-
+
+vuto a colpa del funzionario, prima che questi sia al servizio della Confederazione da
 almeno cinque anni, l’assegno deve essere rimborsato in ragione di un quinto per
 ogni anno di servizio mancante; le frazioni di un anno sono considerate come anno
 di servizio mancante.
@@ -1133,11 +1127,11 @@ nascita è versato proporzionalmente al grado di occupazione prima della riduzio
 Art. 49
 
 Assegno familiare
-(art. 43 cpv. 3 e 4) 68
+(art. 43 cpv. 3 e 4)70
 
 1 Se entrambi i genitori appartenenti alla stessa economia domestica adempiono le
 
-premesse per il diritto giusta l'articolo 43 capoverso 3 OF, l'assegno familiare è versato una sola volta. Gli aventi diritto designano di comune intesa il beneficiario. 69
+premesse per il diritto giusta l'articolo 43 capoverso 3 OF, l'assegno familiare è versato una sola volta. Gli aventi diritto designano di comune intesa il beneficiario.71
 2 Il funzionario ha diritto all'assegno familiare anche se in virtù del divieto del cu-
 
 mulo degli assegni non riceve un assegno per i figli, pur avendovi diritto.
@@ -1145,22 +1139,17 @@ mulo degli assegni non riceve un assegno per i figli, pur avendovi diritto.
 
 poverso 1, il diritto all'assegno per i figli è dimezzato. Viene parimenti versato senza
 riduzione, se il diritto all'assegno per i figli è temporaneamente soppresso durante
-un'interruzione della formazione secondo l'articolo 51 capoverso 2. 70
+un'interruzione della formazione secondo l'articolo 51 capoverso 2.72
 4 L'invalidità è presunta (art. 43 cpv. 3 lett. b OF) se sussiste il diritto a una rendita
 
 intera di invalidità.
 5 Se il diritto all'assegno per i figli è soppresso in seguito alla morte del figlio, l'asse-
 
 gno familiare giusta l'articolo 43 capoverso 4 OF è versato per altri sei mesi, anche
-se per principio il funzionario non vi avrebbe più diritto. 71
+se per principio il funzionario non vi avrebbe più diritto.73
 6 Ha un obbligo di assistenza (art. 43 cpv. 3 lett. c OF) chiunque è tenuto per legge
 
 ad assistere parenti in linea ascendente o discendente o fratelli e sorelle che si trovino in stato di indigenza e versa loro contributi periodici. La necessità dell'assistenza deve essere attestata da un servizio ufficiale competente.
-7 ...72
-8 ...73
-
-68
-69
 70
 71
 72
@@ -1174,16 +1163,17 @@ Nuovo testo giusta il n. I dell'O del 18 ott. 1995, in vigore dal 1° gen. 1996 
 5079).
 Nuovo testo giusta il n. I dell'O del 18 ott. 1995, in vigore dal 1° gen. 1996 (RU 1995
 5079).
-Abrogato dal n. I dell'O del 18 dic. 1996 (RU 1997 301).
-Abrogato dal n. I dell'O del 18 ott. 1995 (RU 1995 5079).
 
 17
 
 172.221.102.1
 
-Art. 50
-
 Personale federale
+
+7 ...74
+8 ...75
+
+Art. 50
 
 Diritto all’assegno per i figli; principi
 (art. 43a e 43b cpv. 2 lett. a)
@@ -1233,33 +1223,37 @@ a.
 se, dopo il compimento di una fase di formazione, il figlio, ancorché adempia le condizioni di ammissione, non si presenta alla prima occasione per la
 fase seguente; se non può incominciare la fase seguente entro sei mesi, il diritto all'assegno decade a decorrere dal settimo mese;
 
-b.74 durante la scuola reclute, i servizi di avanzamento e il servizio civile. Se immediatamente prima e dopo dette assenze di servizio vi è un diritto all'assegno, per ogni 30 giorni di indennità conformemente alla legge federale del
-25 settembre 195275 sulle indennità di perdita di guadagno in caso di servizio militare o di protezione civile durante un anno civile è soppresso un assegno mensile. Non è tenuto conto delle frazioni di 30 giorni;
-c.
-
-dall'inizio del tredicesimo mese di una sua interruzione per malattia o infortunio.
-
-3 Se il figlio che ha più di 18 anni percepisce un reddito durante la formazione, il
-
-diritto all'assegno può essere ridotto o soppresso. Il reddito determinante è stabilito
-giusta l'articolo 54. Non è tenuto conto dei redditi conseguiti durante le vacanze
+b.76 durante la scuola reclute, i servizi di avanzamento e il servizio civile. Se immediatamente prima e dopo dette assenze di servizio vi è un diritto all'assegno, per ogni 30 giorni di indennità conformemente alla legge federale del
+25 settembre 195277 sulle indennità di perdita di guadagno in caso di servizio militare o di protezione civile durante un anno civile è soppresso un assegno mensile. Non è tenuto conto delle frazioni di 30 giorni;
 74
 75
+76
+77
 
 18
 
+Abrogato dal n. I dell’O del 18 dic. 1996 (RU 1997 301).
+Abrogato dal n. I dell’O del 18 ott. 1995 (RU 1995 5079).
 Nuovo testo giusta il n. I dell’O del 9 dic. 1996 (RU 1997 232).
 RS 834.1
 
 Regolamento dei funzionari (2)
 
+c.
+
 172.221.102.1
 
-usuali. Nel caso in cui l’interruzione sia considerata formazione, va calcolato, per
+dall’inizio del tredicesimo mese di una sua interruzione per malattia o infortunio.
+
+3 Se il figlio che ha più di 18 anni percepisce un reddito durante la formazione, il
+
+diritto all'assegno può essere ridotto o soppresso. Il reddito determinante è stabilito
+giusta l'articolo 54. Non è tenuto conto dei redditi conseguiti durante le vacanze
+usuali. Nel caso in cui l'interruzione sia considerata formazione, va calcolato, per
 questo periodo, il reddito mensile medio.
 Art. 52
 
-Concorso di diritti all’assegno per i figli
+Concorso di diritti all'assegno per i figli
 (art. 43b cpv. 2)
 
 1 Se più funzionari fanno valere il diritto all'assegno per lo stesso figlio, è pagato al
@@ -1276,9 +1270,7 @@ Art. 53
 Diritto all'assegno per i figli nel caso d'incapacità di guadagno
 (art. 43a cpv. 3 lett. a)
 
-1 È considerato incapace di guadagno il figlio che la commissione dell'AI ha dichia-
-
-rato completamente incapace di guadagno.
+1 È considerato incapace di guadagno il figlio che la commissione dell'AI ha dichiarato completamente incapace di guadagno.
 2 Il diritto all'assegno è ridotto o soppresso, se il reddito del figlio supera i limiti sta-
 
 biliti nell'articolo 54 capoverso 1.
@@ -1301,29 +1293,34 @@ prestazioni in natura, le mance, ecc.;
 2. i contributi del datore di lavoro per il vitto e l'alloggio;
 3. il vitto e l'alloggio forniti gratuitamente dal datore di lavoro, calcolati
 come segue:
+
+19
+
+172.221.102.1
+
+4.
+5.
+6.
+b.
+
+Personale federale
+
 – prima colazione
 2 franchi,
 – pasti principali
 5 franchi ciascuno,
 – pernottamento
 4 franchi,
-4. le prestazioni dell'AD;
-5. il salario e le indennità versate in caso di malattia;
-6. le rendite di invalidità e le indennità giornaliere dell'AI, compreso il
+le prestazioni dell'AD;
+il salario e le indennità versate in caso di malattia;
+le rendite di invalidità e le indennità giornaliere dell'AI, compreso il
 supplemento di integrazione.
-19
-
-172.221.102.1
-
-b.
-
-Personale federale
 
 Sono dedotti:
 1. le tasse per la frequentazione di scuole, corsi o apprendistati stabilite nel
-contratto, escluse le tasse d’esame, ripartite sui periodi di formazione
+contratto, escluse le tasse d'esame, ripartite sui periodi di formazione
 per i quali sono esigibili;
-2. un importo globale di 480 franchi al mese per il vitto e l’alloggio, se il
+2. un importo globale di 480 franchi al mese per il vitto e l'alloggio, se il
 figlio abita fuori casa.
 
 3 Se il reddito varia, è determinata la media per la durata dell'attività lucrativa eser-
@@ -1345,7 +1342,7 @@ al cui mantenimento sopperisce;
 
 b.
 
-per il quale non ha diritto a una rendita semplice o doppia di orfano dell'AVS/AI o secondo la LAINF76.
+per il quale non ha diritto a una rendita semplice o doppia di orfano dell'AVS/AI o secondo la LAINF78.
 
 Art. 56
 
@@ -1361,16 +1358,8 @@ Obbligo di annuncio
 
 Il funzionario deve annunciare per scritto al servizio competente ogni mutazione dei
 presupposti del diritto all'assegno per i figli.
-Art. 58
 
-Indennità spese per assenza di servizio
-(art. 44 cpv. 1 lett. a)
-
-1 In caso di impiego fuori del luogo di servizio o di domicilio, il funzionario ha di-
-
-ritto al rimborso delle spese suppletive che ne derivano.
-
-76
+78
 
 20
 
@@ -1380,6 +1369,14 @@ RS 832.20
 
 Regolamento dei funzionari (2)
 
+Art. 58
+
+Indennità spese per assenza di servizio
+(art. 44 cpv. 1 lett. a)
+
+1 In caso di impiego fuori del luogo di servizio o di domicilio, il funzionario ha di-
+
+ritto al rimborso delle spese suppletive che ne derivano.
 2 Fatto salvo il capoverso 9, l'indennità ammonta a:
 
 Per
@@ -1461,22 +1458,22 @@ il diritto all'indennità per spese accessorie è determinato dalla durata dell'
 dalle indennità effettivamente versate per i pasti e i pernottamenti. L'assunzione delle
 spese da parte di un'azienda, della Confederazione o di un terzo è considerata come
 indennità effettivamente versata.
-7 Il funzionario cui l'adempimento di compiti straordinari nel luogo di servizio o di
 
-domicilio, come la partecipazione a colloqui o a sedute, impone spese suppletive per
-i pasti ha diritto alla corrispondente indennità secondo il capoverso 2.
-8 Le aziende stabiliscono le condizioni che disciplinano l'impiego di veicoli privati
-
-per motivi di servizio.
 21
 
 172.221.102.1
 
 Personale federale
 
+7 Il funzionario cui l’adempimento di compiti straordinari nel luogo di servizio o di
+domicilio, come la partecipazione a colloqui o a sedute, impone spese suppletive per
+i pasti ha diritto alla corrispondente indennità secondo il capoverso 2.
+8 Le aziende stabiliscono le condizioni che disciplinano l'impiego di veicoli privati
+
+per motivi di servizio.
 9 Le aziende disciplinano il diritto all'indennità nei casi in cui è giustificata un'ali-
 
-quota in deroga al capoverso 2, segnatamente:77
+quota in deroga al capoverso 2, segnatamente:79
 a.
 
 per gli impieghi di lunga durata nello stesso luogo fuori del luogo di servizio
@@ -1533,22 +1530,11 @@ Indennità per orario di lavoro irregolare
 
 a.
 
-il funzionario entra in servizio tra le ore 6 e le 6.30 (comprese);
-
-b.
-
-il funzionario presta servizio ininterrottamente tra le ore 12 e le 13, o tra le
-18.30 e le 19.30;
-
-c.
-
-la pausa meridiana o serale dura meno di un'ora e cade interamente o parzialmente nelle ore indicate alla lettera b.
-
-L'indennità ammonta ogni volta a franchi 4.50.
-
-77
+79
 
 22
+
+il funzionario entra in servizio tra le ore 6 e le 6.30 (comprese);
 
 Nuovo testo giusta il n. I dell'O del 18 ott. 1995, in vigore dal 1° gen. 1996 (RU 1995
 5079).
@@ -1557,9 +1543,17 @@ Regolamento dei funzionari (2)
 
 172.221.102.1
 
-2 Le aziende delimitano la cerchia dei funzionari aventi diritto all'indennità e disci-
+b.
 
-plinano i casi speciali.
+il funzionario presta servizio ininterrottamente tra le ore 12 e le 13, o tra le
+18.30 e le 19.30;
+
+c.
+
+la pausa meridiana o serale dura meno di un’ora e cade interamente o parzialmente nelle ore indicate alla lettera b.
+
+L'indennità ammonta ogni volta a franchi 4.50.
+2 Le aziende delimitano la cerchia dei funzionari aventi diritto all'indennità e disciplinano i casi speciali.
 3 Il diritto all'indennità, ai sensi del capoverso 1, non esiste qualora il funzionario:
 
 a.
@@ -1589,7 +1583,7 @@ altri cinque giorni festivi designati dal Dipartimento federale delle finanze. F
 salvo il capoverso 4, essa ammonta, per ogni ora di lavoro, a un terzo del salario orario massimo della classe di salario cui appartiene il funzionario, ma almeno della
 quarta classe. Per la determinazione delle ore che danno diritto all'indennità, occorre
 addizionare i tempi di lavoro per ogni turno di servizio e arrotondarli all'ora intera
-superiore.78
+superiore.80
 
 2 L'indennità per servizio notturno è pagata per l'intervallo dalle ore 20 alle 6, il sa-
 
@@ -1602,23 +1596,15 @@ tre ore se la pausa supera tale durata.
 
 un veicolo privato o come passeggeri in un veicolo di servizio senza compiere un
 lavoro non hanno, in linea di massima, diritto a un'indennità. Questa disposizione
-non si applica ai funzionari assoggettati alla LDL79.
-4 ... 80
+non si applica ai funzionari assoggettati alla LDL81.
+4 ... 82
 5 Le aziende delimitano la cerchia dei funzionari aventi diritto alle indennità e disci-
 
 plinano i casi speciali.
-Art. 62
 
-Indennità per impiego simultaneo in diversi servizi
-(art. 44 cpv. 1 lett. e)
-
-Se il funzionario è occupato simultaneamente in diversi servizi dell'amministrazione
-federale e ciò gli causa un aumento notevole di lavoro e di responsabilità, ha diritto a
-un'indennità stabilita secondo le esigenze del lavoro. L'indennità non può superare
-un quarto del salario.
-78
-79
 80
+81
+82
 
 Nuovo testo giusta il n. I dell'O del 18 ott. 1995, in vigore dal 1° gen. 1996 (RU 1995
 5079).
@@ -1629,9 +1615,18 @@ Abrogato dal n. I dell'O del 4 nov. 1998 (RU 1999 2).
 
 172.221.102.1
 
-Art. 63
+Art. 62
 
 Personale federale
+
+Indennità per impiego simultaneo in diversi servizi
+(art. 44 cpv. 1 lett. e)
+
+Se il funzionario è occupato simultaneamente in diversi servizi dell'amministrazione
+federale e ciò gli causa un aumento notevole di lavoro e di responsabilità, ha diritto a
+un'indennità stabilita secondo le esigenze del lavoro. L'indennità non può superare
+un quarto del salario.
+Art. 63
 
 Indennità per lavoro supplementare
 (art. 44 cpv. 1 lett. f)
@@ -1644,7 +1639,7 @@ Art. 64
 Indennità per esigenze straordinarie
 (art. 44 cpv. 1 lett. f)
 
-Le aziende stabiliscono le indennità per esigenze straordinarie. ... 81
+Le aziende stabiliscono le indennità per esigenze straordinarie. ...83
 Art. 65
 
 Indennità per la supplenza in una funzione assegnata a una classe
@@ -1656,14 +1651,14 @@ superiore
 sua, ha diritto a un'indennità. Non ha diritto all'indennità, se tale occupazione rientra
 nei suoi doveri di servizio, non implica esigenze notevolmente maggiori di quelle
 della sua funzione ordinaria o ha come fine l'istruzione del funzionario.
-2 Le aziende disciplinano i particolari. 82
+2 Le aziende disciplinano i particolari.84
 
 Art. 66
 
 Premi
 (art. 44 cpv. 2)
 
-1 Premi e ricompense possono essere attribuiti segnatamente:83
+1 Premi e ricompense possono essere attribuiti segnatamente:85
 
 a.
 
@@ -1681,12 +1676,9 @@ per scoperta di abusi commessi a danno di aziende e stabilimenti federali.
 
 terminate condizioni. Il funzionario ha però diritto almeno al salario corrispondente
 alla sua funzione; l'indennità di residenza, l'indennità complementare e gli assegni
-sono pagati in più. Il premio è pure pagato durante le vacanze, ma non in caso di assenza dal servizio per altri motivi o di impiego temporaneo in lavori che non danno
-diritto a siffatta ricompensa.
-
-81
-82
-83
+sono pagati in più. Il premio è pure pagato durante le vacanze, ma non in caso di as83
+84
+85
 
 24
 
@@ -1698,9 +1690,11 @@ Nuovo testo giusta il n. I dell'O del 18 ott. 1995, in vigore dal 1° gen. 1996 
 
 Regolamento dei funzionari (2)
 
-Art. 6784
-
 172.221.102.1
+
+senza dal servizio per altri motivi o di impiego temporaneo in lavori che non danno
+diritto a siffatta ricompensa.
+Art. 6786
 
 Ricompensa accordata per prestazioni personali eccezionali
 (art. 44 cpv. 1bis)
@@ -1718,7 +1712,7 @@ di salario secondo l'articolo 40 OF non sono accordati al funzionario le cui pre
 2 L'autorità eleggente è competente; se il Consiglio federale è l'autorità eleggente, in
 
 sua vece decide il DATEC.
-3 Il servizio competente svolge la procedura conformemente alla PA85 e notifica per
+3 Il servizio competente svolge la procedura conformemente alla PA87 e notifica per
 
 scritto la decisione al funzionario, indicando i motivi e i rimedi giuridici.
 4 La decisione comporta, per il funzionario, la soppressione integrale dell'aumento
@@ -1744,17 +1738,14 @@ in dicembre, la parte cui il funzionario ha diritto per il mese di dicembre.
 
 Al funzionario che lascia il servizio dell'azienda prima del mese di novembre la tredicesima mensilità è pagata con l'ultimo salario mensile, proporzionatamente alla
 durata di attività.
-1bis In casi motivati è possibile derogare al disciplinamento di cui al capoverso 1. 86
+1bis In casi motivati è possibile derogare al disciplinamento di cui al capoverso 1.88
 2 Per stabilire il diritto alla tredicesima parte del salario si tiene conto dell'entrata in
 
 servizio e del recesso dal medesimo, nonché degli aumenti e delle riduzioni di salario intervenute nel corso dell'anno.
-3 Se il salario è ridotto in seguito ad assenza per malattia o infortunio, la tredicesima
 
-parte è calcolata in base al salario non ridotto. Tuttavia, se il salario è ridotto o soppresso ai sensi dell'articolo 73 capoverso 5, è determinante il salario ridotto.
-
-84
-85
 86
+87
+88
 
 Nuovo testo giusta il n. I dell'O del 18 ott. 1995, in vigore dal 1° gen. 1996 (RU 1995
 5079).
@@ -1765,15 +1756,18 @@ Introdotto dal n. I dell’O del 19 dic. 1997 (RU 1998 728).
 
 172.221.102.1
 
-Art. 70
-
 Personale federale
+
+3 Se il salario è ridotto in seguito ad assenza per malattia o infortunio, la tredicesima
+
+parte è calcolata in base al salario non ridotto. Tuttavia, se il salario è ridotto o soppresso ai sensi dell'articolo 73 capoverso 5, è determinante il salario ridotto.
+Art. 70
 
 Pagamento della retribuzione
 (art. 45 cpv. 3)
 
 La retribuzione è versata su un conto del funzionario oppure, a richiesta del medesimo, in un'altra forma di moneta scritturale.
-Art. 7187
+Art. 7189
 
 Comunicazione della retribuzione
 (art. 45 cpv. 3bis)
@@ -1791,7 +1785,7 @@ Il funzionario il cui salario è fissato in base all'articolo 45 capoverso 4 OF 
 l'intero ammontare dell'indennità di residenza e dell'indennità complementare, compresa l'indennità versata nella zona di confine estera, come pure gli interi assegni sociali.
 Art. 73
 
-Diritto al salario in caso di assenza per malattia o infortunio 88
+Diritto al salario in caso di assenza per malattia o infortunio90
 (art. 45 cpv. 5 lett. a e b)
 
 1 In caso di assenza dal servizio per malattia o per infortunio, il funzionario ha di-
@@ -1804,15 +1798,12 @@ soppresso.
 
 del salario ridotto e dell'indennità di residenza, dell'indennità complementare, dell'indennità di soggiorno all'estero come pure dell'assegno familiare e di quello per i
 figli non ridotti non può essere inferiore alle prestazioni dell'assicurazione obbligatoria contro gli infortuni oppure alle prestazioni cui il funzionario avrebbe diritto in
-caso di invalidità secondo gli articoli 39-41 degli statuti della CPC e della CPS89.
+caso di invalidità secondo gli articoli 39-41 degli statuti della CPC e della CPS91.
 Una ripresa del lavoro, in ragione di almeno il 50 per cento e non inferiore a tre
-mesi, interrompe l'assenza; una ripresa inferiore interrompe l'assenza soltanto se il
-certificato medico non attribuisce la nuova assenza alle stesse cause.90
 
-87
-88
 89
 90
+91
 
 26
 
@@ -1821,29 +1812,28 @@ Nuovo testo giusta il n. I dell'O del 18 ott. 1995, in vigore dal 1° gen. 1996 
 Nuovo testo giusta il n. I dell'O del 18 ott. 1995, in vigore dal 1° gen. 1996 (RU 1995
 5079).
 RS 172.222.1/.2
-Nuovo testo giusta il n. I dell'O del 18 ott. 1995, in vigore dal 1° gen. 1996 (RU 1995
-5079).
 
 Regolamento dei funzionari (2)
 
 172.221.102.1
 
+mesi, interrompe l’assenza; una ripresa inferiore interrompe l’assenza soltanto se il
+certificato medico non attribuisce la nuova assenza alle stesse cause.92
 3 Il salario non subisce la riduzione di cui al capoverso 2 se l’assenza dal servizio del
 
-funzionario è dovuta a un infortunio professionale (art. 7 cpv. 1 LAINF 91) o a una
+funzionario è dovuta a un infortunio professionale (art. 7 cpv. 1 LAINF93) o a una
 malattia professionale ad esso parificabile (art. 9 LAINF). La riduzione può essere
 tralasciata anche per altri motivi degni di riguardo. Le aziende stabiliscono quando
 siano dati tali motivi.
 4 Al funzionario che riprende il lavoro in ragione di almeno il 50 per cento, è pagato
-
 il salario intero; negli altri casi la frazione di salario, per la quale non è fornita una
 prestazione di servizio, è ridotta conformemente al capoverso 2.
 5 Il diritto va ridotto o soppresso, se il funzionario ha cagionato la malattia o l'infor-
 
 tunio intenzionalmente o per grave negligenza, si è consapevolmente esposto a un
 pericolo straordinario o ha compiuto un'azione temeraria. Può essere ridotto o rifiutato se il funzionario ha commesso un crimine o un delitto.
-Sono applicabili i principi enunciati negli articoli 37 e 39 LAINF92 e nell'articolo 65
-della legge federale del 19 giugno 1992 93 sull'assicurazione militare.
+Sono applicabili i principi enunciati negli articoli 37 e 39 LAINF94 e nell'articolo 65
+della legge federale del 19 giugno 199295 sull'assicurazione militare.
 6 Le
 
 indennità giornaliere corrisposte dall'assicurazione militare, dall'INSAI o da
@@ -1857,70 +1847,90 @@ giusta il capoverso 1. Se è versata una rendita per coniugi dell'AI, è computa
 il diritto del funzionario, al massimo tuttavia la metà della rendita per coniugi.
 
 7 Il diritto è ridotto, secondo i principi dell'istituto assicurativo, se il funzionario
-
 soggiorna in uno stabilimento di cura a spese dell'assicurazione militare, dell'INSAI,
 di un'altra assicurazione obbligatoria contro gli infortuni o dell'AI. Qualora il soggiorno ospedaliero avvenga a spese dell'azienda, è applicabile l'articolo 17 capoverso
 2 LAINF. Il diritto è inoltre ridotto della somma dei contributi che il funzionario, a
-cagione delle prestazioni dell'assicurazione militare, dell'INSAI, di un'altra assicurazione obbligatoria contro gli infortuni o dell'AI, non è tenuto a pagare all'AVS/AI/IPG/AD e all'INSAI.94
-Art. 74
+cagione delle prestazioni dell'assicurazione militare, dell'INSAI, di un'altra assicurazione obbligatoria contro gli infortuni o dell'AI, non è tenuto a pagare all'AVS/AI/IPG/AD e all'INSAI.96
 
-Diritto al salario in caso di assenza per servizio obbligatorio 95
-(art. 45 cpv. 5 lett. a)
-
-1 In caso di assenze dovute a servizio militare, servizio civile o protezione civile ob-
-
-bligatori in Svizzera, il funzionario ha diritto, fatti salvi i capoversi 2 e 3, alla retribuzione completa.96
-91
 92
 93
 94
 95
 96
 
+Nuovo testo giusta il n. I dell'O del 18 ott. 1995, in vigore dal 1° gen. 1996 (RU 1995
+5079).
 RS 832.20
 RS 832.20
 FF 1992 III 880
 Nuovo testo giusta il n. I dell'O del 18 ott. 1995, in vigore dal 1° gen. 1996 (RU 1995
 5079).
-Nuovo testo giusta il n. I dell'O del 18 ott. 1995, in vigore dal 1° gen. 1996 (RU 1995
-5079).
-Nuovo testo giusta il n. I dell'O del 9 dic. 1996 (RU 1997 232).
 
 27
 
 172.221.102.1
 
+Art. 74
+
 Personale federale
 
+Diritto al salario in caso di assenza per servizio obbligatorio97
+(art. 45 cpv. 5 lett. a)
+
+1 In caso di assenze dovute a servizio militare, servizio civile o protezione civile ob-
+
+bligatori in Svizzera, il funzionario ha diritto, fatti salvi i capoversi 2 e 3, alla retribuzione completa.98
 2 Il funzionario che scioglie volontariamente il rapporto di servizio o il cui rapporto
 
 di servizio è sciolto dall'azienda per una colpa a lui imputabile deve rimborsare un
 quarto del salario, dell'indennità di residenza, dell'indennità complementare e dell'indennità di soggiorno all'estero che ha ricevuto conformemente al capoverso 1 nei
 dodici mesi precedenti la sua partenza, se non è stato cinque anni al servizio dell'azienda o della Confederazione. Per ogni anno completo di servizio si rinuncia a un
 quinto della restituzione. Le prestazioni ricevute giusta il capoverso 1 durante i corsi
-di ripetizione o di protezione civile non devono essere rimborsate. 97
+di ripetizione o di protezione civile non devono essere rimborsate.99
 3 Se il funzionario presta servizio volontario o deve scontare fuori del servizio una
 
 pena d'arresto in relazione con il servizio obbligatorio o volontario oppure, ricevendo l'intero stipendio, approfitterebbe abusivamente dell'Amministrazione federale, il
-diritto allo stipendio può essere ridotto o soppresso. 98
+diritto allo stipendio può essere ridotto o soppresso.100
 4 In caso di malattia o di infortunio durante il servizio obbligatorio, il diritto alle pre-
 
 stazioni è disciplinato giusta l'articolo 73.
 Art. 75
 
 Computo sul salario di prestazioni dell'assicurazione militare, dell'INSAI, dell'AI e di prestazioni di previdenza delle aziende o della
-Confederazione in caso di infortunio professionale 99
+Confederazione in caso di infortunio professionale101
 (art. 45 cpv. 5 lett. b)
 
 1 Se il funzionario ha diritto a prestazioni dell'assicurazione militare, a rendite di in-
 
 validità dell'INSAI oppure di un'altra assicurazione obbligatoria contro gli infortuni,
-a prestazioni dell'AI o a prestazioni di previdenza secondo l'articolo 77, queste prestazioni o rendite sono computate nel suo salario secondo i capoversi 2-6. 100
+a prestazioni dell'AI o a prestazioni di previdenza secondo l'articolo 77, queste prestazioni o rendite sono computate nel suo salario secondo i capoversi 2-6.102
 2 Le prestazioni di cui al capoverso 1 non devono essere computate sul salario del
 
 funzionario se quest'ultimo è ancora in grado di svolgere integralmente la sua funzione o altre funzioni equivalenti e se la sua invalidità non supera il 15 per cento. In
 caso di invalidità superiore al 15 per cento, le prestazioni inerenti ai primi 15 per
 cento di invalidità non sono computate sul salario; soltanto le prestazioni che superano il 15 per cento sono computate in ragione della metà. Il computo può essere eccezionalmente ridotto o aumentato, se giustificato da circostanze particolari.
+
+97
+
+Nuovo testo giusta il n. I dell'O del 18 ott. 1995, in vigore dal 1° gen. 1996 (RU 1995
+5079).
+98
+Nuovo testo giusta il n. I dell'O del 9 dic. 1996 (RU 1997 232).
+99
+Nuovo testo giusta il n. I dell'O del 18 ott. 1995, in vigore dal 1° gen. 1996 (RU 1995
+5079).
+100 Nuovo testo giusta il n. I dell'O del 9 dic. 1996 (RU 1997 232).
+101 Nuovo testo giusta il n. I dell'O del 18 ott. 1995, in vigore dal 1° gen. 1996 (RU 1995
+5079).
+102 Nuovo testo giusta il n. I dell'O del 18 ott. 1995, in vigore dal 1° gen. 1996 (RU 1995
+5079).
+
+28
+
+Regolamento dei funzionari (2)
+
+172.221.102.1
+
 3 Le prestazioni di cui al capoverso 1 devono essere computate sul salario qualora il
 
 funzionario sia in grado di svolgere solo limitatamente le sue funzioni o le nuove
@@ -1931,27 +1941,9 @@ sono stati pagati aumenti di salario che sembravano certi.
 
 sciato se il danno cagiona al funzionario inconvenienti personali o spese suppletive
 non compensate dalla cessione di una parte delle prestazioni di cui al capoverso 1.
-97
-
-Nuovo testo giusta il n. I dell'O del 18 ott. 1995, in vigore dal 1° gen. 1996 (RU 1995
-5079).
-98
-Nuovo testo giusta il n. I dell'O del 9 dic. 1996 (RU 1997 232).
-99
-Nuovo testo giusta il n. I dell'O del 18 ott. 1995, in vigore dal 1° gen. 1996 (RU 1995
-5079).
-100 Nuovo testo giusta il n. I dell'O del 18 ott. 1995, in vigore dal 1° gen. 1996 (RU 1995
-5079).
-
-28
-
-Regolamento dei funzionari (2)
-
-172.221.102.1
-
 5 I capoversi 2 a 4 valgono, per analogia, anche per il diritto alle rendite di cui al ca-
 
-poverso 1, che sia sorto prima dell’entrata al servizio della Confederazione, salvo che
+poverso 1, che sia sorto prima dell'entrata al servizio della Confederazione, salvo che
 si tratti di indennità globali già ricevute.
 6 Le prestazioni di previdenza delle aziende o della Confederazione di cui all'articolo
 
@@ -1962,7 +1954,7 @@ si tratti di indennità globali già ricevute.
 6.
 Art. 76
 
-Godimento ulteriore del salario101
+Godimento ulteriore del salario103
 (art. 47)
 
 1 Sono considerati superstiti nel senso dell'articolo 47 OF il coniuge, i parenti con-
@@ -1971,7 +1963,7 @@ sanguinei in linea diretta, i fratelli e le sorelle, gli adottanti e gli adottat
 il patrigno e la matrigna, come anche le altre persone di cui il funzionario si assumeva il mantenimento o da cui riceveva delle cure. Le aziende designano i beneficiari.
 2 Se il funzionario o i suoi superstiti ricevono dalla Cassa pensioni della Confedera-
 
-zione o dall'AVS un'indennità, invece della rendita, è applicabile, per analogia, l'articolo 47 capoverso 3 OF. 102
+zione o dall'AVS un'indennità, invece della rendita, è applicabile, per analogia, l'articolo 47 capoverso 3 OF.104
 3 Le domande intese a ottenere il godimento ulteriore del salario giusta l'articolo 47
 
 capoverso 2 OF, devono essere presentate all'ultimo servizio presso il quale il funzionario ha lavorato.
@@ -1980,38 +1972,31 @@ Art. 77
 Previdenza in caso di infortunio professionale
 (art. 48 cpv. 6)
 
-1 In caso di infortunio professionale (art. 7 cpv. 1 LAINF103) che cagioni lesioni corporali, invalidità o morte, o di pregiudizio alla salute conseguente a malattia professionale parificabile a un infortunio professionale (art. 9 LAINF), sorge il diritto alle
+1 In caso di infortunio professionale (art. 7 cpv. 1 LAINF105) che cagioni lesioni corporali, invalidità o morte, o di pregiudizio alla salute conseguente a malattia professionale parificabile a un infortunio professionale (art. 9 LAINF), sorge il diritto alle
 seguenti prestazioni:
 
-a.
-
-per l'invalido:
-1. in caso di incapacità totale al lavoro fino alla morte, il 100 per cento del
-guadagno determinante ai sensi del capoverso 5;
-2. in caso di incapacità parziale, la quota corrispondente al grado di invalidità secondo la LAINF;
-
-b.104 per il coniuge superstite e gli orfani una rendita calcolata in base alle disposizioni degli articoli 35-37 degli statuti105 della CPC o della CPS e al guadagno determinante; le rendite degli orfani di padre e di madre ammontano
-101
-102
 103
-104
-105
 
 Nuovo testo giusta il n. I dell'O del 18 ott. 1995, in vigore dal 1° gen. 1996 (RU 1995
 5079).
-Nuovo testo giusta il n. I dell'O del 18 ott. 1995, in vigore dal 1° gen. 1996 (RU 1995
+104 Nuovo testo giusta il n. I dell'O del 18 ott. 1995, in vigore dal 1° gen. 1996 (RU 1995
 5079).
-RS 832.20
-Nuovo testo giusta il n. I dell'O del 18 ott. 1995, in vigore dal 1° gen. 1996 (RU 1995
-5079).
-RS 172.222.1/.2
+105 RS 832.20
 
 29
 
 172.221.102.1
 
+a.
+
 Personale federale
 
+per l’invalido:
+1. in caso di incapacità totale al lavoro fino alla morte, il 100 per cento del
+guadagno determinante ai sensi del capoverso 5;
+2. in caso di incapacità parziale, la quota corrispondente al grado di invalidità secondo la LAINF;
+
+b.106 per il coniuge superstite e gli orfani una rendita calcolata in base alle disposizioni degli articoli 35-37 degli statuti107 della CPC o della CPS e al guadagno determinante; le rendite degli orfani di padre e di madre ammontano
 nondimeno, per un figlio, al 35 per cento del guadagno determinante e, per
 due figli, al 50 per cento di questo guadagno.
 In caso di nuove nozze, il coniuge superstite può chiedere l'indennità prevista nell'articolo 34 capoverso 4 degli statuti della CPC o della CPS;
@@ -2039,41 +2024,40 @@ le rendite dell'AVS sono computate nelle prestazioni previste nel capoverso
 annuo determinante. La parte della rendita per orfani che supera l'ammontare
 dell'assegno per i figli non è computata;
 
-d.106 i redditi riscossi dal funzionario che ha ripreso parzialmente o totalmente la
+d.108 i redditi riscossi dal funzionario che ha ripreso parzialmente o totalmente la
 propria attività sono computati, per analogia, giusta l'articolo 20 capoverso 1
 lettera c degli statuti della CPC o della CPS.
 3 Non vi è diritto alle prestazioni previste nel presente articolo, quando l'infortunio
-
 sia stato cagionato intenzionalmente dall'infortunato o dai suoi superstiti. Se l'infortunio è dovuto a negligenza grave dell'infortunato o dei suoi superstiti, le prestazioni
 previste nel presente articolo sono ridotte proporzionatamente al grado della colpa.
 4 È nulla qualsiasi cessione o costituzione in pegno delle prestazioni versate dalle
-
 aziende conformemente a questo articolo.
-5 Le aziende definiscono il guadagno determinante e il guadagno annuo presumibile
-
-del quale il funzionario viene privato e stabiliscono le prestazioni nei limiti dei capoversi 1 a 3.
-Art. 78107
-
-Previdenza in caso d'infortunio non professionale
-
-Le aziende assicurano i loro funzionari presso l'INSAI contro le conseguenze degli
-infortuni non professionali (INP). Disciplinano la ripartizione dei premi INP tra
-l'azienda e i funzionari.
 
 106
 
 Nuovo testo giusta il n. I dell'O del 18 ott. 1995, in vigore dal 1° gen. 1996 (RU 1995
 5079).
-107 Abrogato dal n. 9 dell'all. all'O del 27 giu. 1995 sull'assicurazione malattie (RS 832.102).
-Nuovo testo giusta il n. I dell'O del 18 dic. 1996 (RU 1997 301).
+107 RS 172.222.1/.2
+108 Nuovo testo giusta il n. I dell'O del 18 ott. 1995, in vigore dal 1° gen. 1996 (RU 1995
+5079).
 
 30
 
 Regolamento dei funzionari (2)
 
-Art. 79
-
 172.221.102.1
+
+5 Le aziende definiscono il guadagno determinante e il guadagno annuo presumibile
+
+del quale il funzionario viene privato e stabiliscono le prestazioni nei limiti dei capoversi 1 a 3.
+Art. 78109
+
+Previdenza in caso d’infortunio non professionale
+
+Le aziende assicurano i loro funzionari presso l’INSAI contro le conseguenze degli
+infortuni non professionali (INP). Disciplinano la ripartizione dei premi INP tra
+l’azienda e i funzionari.
+Art. 79
 
 Gratificazioni per anzianità di servizio
 (art. 49)
@@ -2091,11 +2075,9 @@ funzionario.
 
 dell'indennità complementare, dell'indennità di soggiorno all'estero, dell'assegno familiare e di quelli per i figli.
 4 La gratificazione è pagata alla scadenza o unitamente al salario del mese in cui il
-
 funzionario compie il periodo di servizio determinante.
 5 La cerchia dei superstiti è definita secondo l'articolo 76 capoverso 1.
 6 Se l'autorità eleggente nega la gratificazione, ne informa il funzionario mediante
-
 decisione scritta, indicandone i motivi. Se l'autorità eleggente è il Consiglio federale,
 la decisione incombe al DATEC.
 
@@ -2106,6 +2088,8 @@ Vacanze
 (art. 50)
 
 1 Il funzionario ha diritto, ogni anno civile, alle vacanze seguenti:
+
+109
 
 a.
 
@@ -2123,19 +2107,8 @@ d.
 
 a contare dall'inizio dell'anno civile in cui compie 60 anni: 6 settimane.
 
-2 Le vacanze devono essere stabilite in modo da non pregiudicare l'andamento del
-
-servizio e da adempiere il loro scopo ricreativo.
-3 Le vacanze devono, per principio, essere prese nell'anno civile in cui sorge il perti-
-
-nente diritto.
-4 Le vacanze possono essere pagate in contanti soltanto in casi eccezionali.
-5 Se il funzionario inizia o lascia il servizio nel corso dell'anno civile, le vacanze so-
-
-no calcolate in proporzione al periodo di servizio.
-6 Le vacanze sono ridotte in proporzione alla durata dell'assenza dal servizio, se du-
-
-rante un anno civile il funzionario è assente dal servizio per un periodo superiore a:
+Abrogato dal n. 9 dell’all. all’O del 27 giu. 1995 sull’assicurazione malattie (RS 832.102).
+Nuovo testo giusta il n. I dell’O del 18 dic. 1996 (RU 1997 301).
 
 31
 
@@ -2143,9 +2116,16 @@ rante un anno civile il funzionario è assente dal servizio per un periodo super
 
 Personale federale
 
+2 Le vacanze devono essere stabilite in modo da non pregiudicare l’andamento del
+servizio e da adempiere il loro scopo ricreativo.
+3 Le vacanze devono, per principio, essere prese nell’anno civile in cui sorge il pertinente diritto.
+4 Le vacanze possono essere pagate in contanti soltanto in casi eccezionali.
+5 Se il funzionario inizia o lascia il servizio nel corso dell’anno civile, le vacanze sono calcolate in proporzione al periodo di servizio.
+6 Le vacanze sono ridotte in proporzione alla durata dell’assenza dal servizio, se durante un anno civile il funzionario è assente dal servizio per un periodo superiore a:
+
 a.
 
-90 giorni per malattia, infortunio o servizio obbligatorio secondo l’articolo
+90 giorni per malattia, infortunio o servizio obbligatorio secondo l'articolo
 74 capoversi 1 e 3; per il calcolo della riduzione delle vacanze non è tenuto
 conto dei primi 90 giorni di assenza;
 
@@ -2203,6 +2183,8 @@ cui il servizio lo consente.
 mese civile per anno, è concesso soltanto se giova a un interesse essenziale dell'azienda.
 3 La funzionaria ha diritto a un congedo maternità pagato:
 
+32
+
 a.
 
 di quattro mesi se il giorno del parto ha maturato il suo secondo anno di servizio;
@@ -2211,6 +2193,10 @@ b.
 
 di due mesi in tutti gli altri casi.
 
+Regolamento dei funzionari (2)
+
+172.221.102.1
+
 Se lo desidera, la funzionaria può prendere al massimo un mese del suo congedo
 immediatamente prima del parto.
 4 Un congedo non pagato che supera 30 giorni civili o un mese civile nello spazio di
@@ -2218,12 +2204,6 @@ immediatamente prima del parto.
 un anno civile non è considerato tempo di servizio. Sono ammissibili deroghe se il
 congedo giova manifestamente all'interesse dell'azienda.
 5 Le aziende disciplinano i presupposti particolari per la concessione del congedo.
-
-32
-
-Regolamento dei funzionari (2)
-
-172.221.102.1
 
 Capitolo 5: Valutazione del personale
 Art. 82
@@ -2249,7 +2229,7 @@ l'interessato può chiedere che la valutazione sia verificata dal prossimo super
 d.
 
 le aziende possono organizzare liberamente il sistema di valutazione (incluse
-le deroghe alla lett. b).108
+le deroghe alla lett. b).110
 
 3 Le aziende designano i servizi competenti a compilare gli attestati di servizio.
 
@@ -2262,35 +2242,33 @@ Esonero provvisorio dal servizio
 
 Le aziende designano i servizi competenti a pronunciare l'esonero provvisorio del
 funzionario, come anche la privazione totale o parziale del diritto al salario, all'indennità di residenza, all'indennità complementare e agli assegni.
-Art. 84
 
-Passaggio in un altro servizio della Confederazione
-(art. 53)
-
-Se un funzionario desidera passare da un'azienda all'altra o nell'amministrazione generale della Confederazione, deve chiedere debitamente lo scioglimento del rapporto
-di servizio.
-Art. 85109
-
-Scioglimento del rapporto di servizio per soppressione della funzione
-(art. 54)
-
-Le aziende determinano, per il loro settore, le condizioni quadro dello scioglimento e
-stabiliscono le indennità.
-
-108
+110
 
 Nuovo testo giusta il n. I dell'O del 18 ott. 1995, in vigore dal 1° gen. 1996 (RU 1995
-5079).
-109 Nuovo testo giusta il n. I dell'O del 18 ott. 1995, in vigore dal 1° gen. 1996 (RU 1995
 5079).
 
 33
 
 172.221.102.1
 
-Art. 86
+Art. 84
 
 Personale federale
+
+Passaggio in un altro servizio della Confederazione
+(art. 53)
+
+Se un funzionario desidera passare da un’azienda all’altra o nell’amministrazione generale della Confederazione, deve chiedere debitamente lo scioglimento del rapporto
+di servizio.
+Art. 85111
+
+Scioglimento del rapporto di servizio per soppressione della funzione
+(art. 54)
+
+Le aziende determinano, per il loro settore, le condizioni quadro dello scioglimento e
+stabiliscono le indennità.
+Art. 86
 
 Modificazione o scioglimento del rapporto di servizio per motivi
 gravi
@@ -2300,7 +2278,7 @@ L'autorità eleggente che intende modificare o sciogliere per un motivo grave il
 deve dargli la possibilità di spiegarsi sui fatti e, se è il caso, sulla questione della
 colpa. In caso di licenziamento, è tenuta a comunicargli per scritto se lo scioglimento
 del rapporto di servizio valga come licenziamento per propria colpa, giusta gli statuti
-della CPC o della CPS 110.
+della CPC o della CPS112.
 Art. 87
 
 Prestazioni volontarie ai funzionari non rieletti o licenziati per loro
@@ -2317,9 +2295,23 @@ Mancata riconferma
 
 Quando l'autorità eleggente non intende rinnovare il rapporto di servizio comunica
 per scritto al funzionario se il provvedimento valga come mancata riconferma per
-propria colpa, giusta gli statuti della CPC o della CPS 111.
+propria colpa, giusta gli statuti della CPC o della CPS113.
 
-Capitolo 7: 112 Protezione giuridica
+111
+
+Nuovo testo giusta il n. I dell'O del 18 ott. 1995, in vigore dal 1° gen. 1996 (RU 1995
+5079).
+112 [RU 1987 1253. RS 172.222.2 art. 66 cpv. 1]. Ora gli Statuti del 18 ago. 1994 (RS
+172.222.2).
+113 RS 172.222.1/.2
+
+34
+
+Regolamento dei funzionari (2)
+
+172.221.102.1
+
+Capitolo 7:114 Protezione giuridica
 Art. 89
 
 Autorità competenti di prima istanza
@@ -2335,28 +2327,8 @@ tori di circondario delle FFS sono emanate in prima istanza dal DATEC, nella mis
 
 parte convenuta o nel luogo di servizio in Svizzera del funzionario decide in prima
 istanza delle controversie con la Cassa pensioni relative a prestazioni, contributi o
-altre pretese in materia di previdenza professionale (art. 73 LPP 113).114
-110
-111
-112
-113
-114
-
-34
-
-[RU 1987 1253. RS 172.222.2 art. 66 cpv. 1]. Ora gli Statuti del 18 ago. 1994 (RS
-172.222.2).
-RS 172.222.1/.2
-Nuovo testo giusta il n. I dell’O del 26 gen. 1994 (RU 1994 273).
-RS 831.40
-Nuovo testo giusta il n. I dell'O del 18 ott. 1995, in vigore dal 1° gen. 1996 (RU 1995
-5079).
-
-Regolamento dei funzionari (2)
-
+altre pretese in materia di previdenza professionale (art. 73 LPP115).116
 Art. 90
-
-172.221.102.1
 
 Procedura di prima istanza
 
@@ -2385,12 +2357,28 @@ definitivamente.
 
 per le quali non è ammissibile il ricorso di diritto amministrativo al Tribunale federale sono definitive. Le aziende possono prevedere due istanze di ricorso per tali
 casi.
-Art. 91a115
+
+114
+115
+116
+
+Nuovo testo giusta il n. I dell’O del 26 gen. 1994 (RU 1994 273).
+RS 831.40
+Nuovo testo giusta il n. I dell'O del 18 ott. 1995, in vigore dal 1° gen. 1996 (RU 1995
+5079).
+
+35
+
+172.221.102.1
+
+Art. 91a117
+
+Personale federale
 
 Istanza paritetica di ricorso
 (art. 61)
 
-Il Consiglio federale disciplina mediante un'ordinanza particolare la costituzione, la
+Il Consiglio federale disciplina mediante un’ordinanza particolare la costituzione, la
 composizione, le attività e i compiti dell'istanza paritetica di ricorso.
 Art. 92
 
@@ -2407,37 +2395,41 @@ rapporto di servizio si prescrivono se l'autorità competente non ha preso una d
 più tardi entro cinque anni da quello in cui è sorto il diritto; se la pretesa deriva da
 un reato, per il quale il diritto penale prevede una prescrizione più lunga, vale quest'ultima.
 3 La prescrizione è determinata secondo il diritto federale sulla responsabilità (art.
-
-20, 21 e 23 della legge sulla responsabilità116) per pretese derivanti dalla responsabilità per danni e secondo il diritto federale in materia di previdenza professionale
-115
-116
-
-Introdotto dal n. I dell'O del 18 ott. 1995, in vigore dal 1° gen. 1996 (RU 1995 5079).
-RS 170.32
-
-35
-
-172.221.102.1
-
-Personale federale
-
-per la vecchiaia, i superstiti e l'invalidità (art. 41 LPP117) per pretese derivanti dalla
+20, 21 e 23 della legge sulla responsabilità118) per pretese derivanti dalla responsabilità per danni e secondo il diritto federale in materia di previdenza professionale
+per la vecchiaia, i superstiti e l'invalidità (art. 41 LPP119) per pretese derivanti dalla
 previdenza professionale.
 
 Capitolo 8:
-Rapporto di servizio del personale che non ha lo statuto di funziona rio118
+Rapporto di servizio del personale che non ha lo statuto di funzionario120
 Art. 93
 (art. 62)
 
 Le aziende emanano, d'intesa con il DFF, le prescrizioni che disciplinano i rapporti
 di servizio del personale non assoggettato all'OF. Il DFF designa i rapporti di servizio per i quali le prescrizioni possono essere emanate senza la sua approvazione.
 
+117
+118
+119
+120
+
+36
+
+Introdotto dal n. I dell'O del 18 ott. 1995, in vigore dal 1° gen. 1996 (RU 1995 5079).
+RS 170.32
+RS 831.40
+Nuovo testo giusta il n. I dell'O del 18 ott. 1995, in vigore dal 1° gen. 1996 (RU 1995
+5079).
+
+Regolamento dei funzionari (2)
+
+172.221.102.1
+
 Capitolo 9:
 Ufficio federale del personale, Commissione paritetica, Commissioni
 del personale, Servizio medico
 Art. 94
 
-Competenza dell'Ufficio federale del personale
+Competenza dell’Ufficio federale del personale
 (art. 63)
 
 1 L'Ufficio federale del personale è l'organo di coordinamento. Esso tratta tutti gli
@@ -2461,21 +2453,7 @@ Commissioni del personale
 
 Le aziende emanano prescrizioni più particolareggiate concernenti l'istituzione di
 Commissioni del personale per il loro ambito.
-
-117
-118
-
-36
-
-RS 831.40
-Nuovo testo giusta il n. I dell'O del 18 ott. 1995, in vigore dal 1° gen. 1996 (RU 1995
-5079).
-
-Regolamento dei funzionari (2)
-
 Art. 97
-
-172.221.102.1
 
 Servizio medico
 (art. 68)
@@ -2483,20 +2461,32 @@ Servizio medico
 1 I principi che regolano il Servizio medico sono disciplinati in una speciale ordi-
 
 nanza del Consiglio federale.
-2 Le aziende disciplinano i particolari d’intesa con il Servizio medico.
+2 Le aziende disciplinano i particolari d'intesa con il Servizio medico.
 
 Capitolo 10: Disposizioni finali
 Art. 98
 
 Abrogazione del diritto previgente
 
-Il regolamento dei funzionari (2) del 10 novembre 1959 119 è abrogato.
+Il regolamento dei funzionari (2) del 10 novembre 1959121 è abrogato.
 Art. 99
 
 Disposizioni transitorie
 
 Le prestazioni accordate dalle aziende o dalla Confederazione per gli infortuni professionali e non professionali, accaduti prima del 1° gennaio 1984, o per le malattie
-professionali manifestatesi prima di tale data, sono stabilite secondo il diritto previgente. I diritti che il funzionario ha acquisito in materia sono garantiti anche dopo il
+professionali manifestatesi prima di tale data, sono stabilite secondo il diritto previ121
+
+[RU 1959 1183, 1962 294 1286, 1964 607, 1968 124 496 1626, 1971 86, 1104,1973
+141, 1974 3, 1980 24, 1982 308 941, 1984 398 1286, 1986 195 2093, 1987 952, 1988
+16, 1989 15 1219, 1990 103, 1991 1079 1082 1146 1385 1642. RU 1992 4]
+
+37
+
+172.221.102.1
+
+Personale federale
+
+gente. I diritti che il funzionario ha acquisito in materia sono garantiti anche dopo il
 1° gennaio 1984.
 Art 100
 
@@ -2504,9 +2494,10 @@ Entrata in vigore
 
 Il presente regolamento entra in vigore il 1° aprile 1993.
 
-Disposizioni finali del 20 dicembre 1999 120
+Disposizioni finali del 20 dicembre 1999122
 Deroghe al disciplinamento nel settore dei salari per il 2000
 1 La Posta è autorizzata, nel suo settore, a stabilire essa stessa l’indennità di rincaro,
+
 la riduzione degli aumenti ordinari e straordinari del salario nonché l’entità del sacrificio salariale dei quadri.
 2 Le FFS sono autorizzate, sino alla fine del 2000, a disciplinare esse stesse la durata
 
@@ -2514,17 +2505,8 @@ del lavoro e le misure salariali in base al risultato dei negoziati con le assoc
 del personale. Le aliquote in vigore prima del 1° giugno 2000 per l’indennità per
 servizio domenicale rimangono invariate.
 
-119
-
-[RU 1959 1183, 1962 294 1286, 1964 607, 1968 124 496 1626, 1971 86, 1104,1973
-141, 1974 3, 1980 24, 1982 308 941, 1984 398 1286, 1986 195 2093, 1987 952, 1988
-16, 1989 15 1219, 1990 103, 1991 1079 1082 1146 1385 1642. 1992 4]
-120 RU 2000 259
-
-37
-
-172.221.102.1
+122
 
 38
 
-Personale federale
+RU 2000 259
