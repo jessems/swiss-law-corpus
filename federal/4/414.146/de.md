@@ -1,0 +1,154 @@
+---
+jurisdiction: "CH"
+sr: "414.146"
+eli: "https://fedlex.data.admin.ch/eli/cc/2003/675"
+title: "Verordnung vom 19. November 2003 betreffend die Überführung der Ruhegehaltsordnung der vor 1995 gewählten ETH-Professorinnen und -Professoren in die Pensionskasse des Bundes Publica"
+lang: "de"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/675/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-675-20040101-de-pdf-a.pdf"
+format: "pdf"
+---
+
+414.146
+Verordnung
+betreffend die Überführung der Ruhegehaltsordnung
+der vor 1995 gewählten ETH-Professorinnen und
+-Professoren in die Pensionskasse des Bundes Publica
+vom 19. November 2003 (Stand am 22. Dezember 2003)
+
+Der Schweizerische Bundesrat,
+gestützt auf Artikel 40b Absatz 4 des ETH-Gesetzes vom 4. Oktober 19911,
+verordnet:
+Art. 1
+
+Aktive ETH-Professorinnen und -Professoren
+
+1 Die vor dem 1. Januar 1995 gewählten aktiven ordentlichen und ausserordentlichen
+
+ETH-Professorinnen und -Professoren, welche am 1. Januar 2004 das 65. Altersjahr
+noch nicht erreicht haben, sind ab dem 1. Januar 2004 obligatorisch in der Pensionskasse des Bundes Publica versichert. Die Austrittsleistung aus der Ruhegehaltsordnung gemäss ETH-Dozentenverordnung vom 16. November 19832 entspricht der
+Summe der Einkaufssummen gemäss den Absätzen 2 und 3, abzüglich der Beträge
+gemäss den Absätzen 4 und 5.
+2 Im Kernplan wird per 1. Januar 2004 für jede Professorin und jeden Professor eine
+
+Einkaufssumme einbezahlt. Mit dieser Einkaufssumme werden jeder Professorin
+und jedem Professor so viele Versicherungsjahre gutgeschrieben, dass der Altersrentensatz beim Altersrücktritt am ersten Tag des ersten Monats nach vollendetem
+65. Altersjahr dem Altersrentensatz vor dem Übertritt in die Publica entspricht.
+Massgebend für die Einkaufssumme ist der versicherte Verdienst per 1. Januar 2004,
+berechnet nach den Bestimmungen der Publica.
+3 Im Ergänzungsplan wird per 1. Januar 2004 jeder Professorin und jedem Professor
+
+als Einkaufssumme ein Altersguthaben gutgeschrieben. Dieses wird so festgesetzt,
+dass modellmässig die Summe der Altersrenten aus dem Kernplan und dem Ergänzungsplan beim Altersrücktritt am ersten Tag des ersten Monats nach vollendetem
+65. Altersjahr der Altersrente nach altrechtlicher Ruhegehaltsordnung entspricht.
+Dieser Berechnung per 1. Januar 2004 werden die folgenden Modellannahmen zu
+Grunde gelegt:
+a.
+
+Die versicherte Besoldung bzw. der versicherte Verdienst, berechnet nach
+den Bestimmungen der Publica, nimmt nach dem 1. Januar 2004 jährlich um
+2 Prozent zu, wobei die Erhöhung erstmals per 1. Januar 2005 und letztmals
+per 1. Januar des Kalenderjahres erfolgt, in dem das 65. Altersjahr vollendet
+wird.
+
+AS 2003 4587
+1
+SR 414.110
+2
+[AS 1983 1641, 1989 238, 1993 837, 1994 295, 1995 586 3865, 2003 1119]
+
+1
+
+414.146
+
+Hochschule
+
+b.
+
+Das Altersguthaben wird ab dem 1. Januar 2005 zu jährlich 4 Prozent verzinst, wobei für das Jahr 2004 der effektiv für die Altersguthaben gültige
+Zins im Ergänzungsplan massgebend ist.
+
+c.
+
+Der Umwandlungssatz für die Gutschrift beträgt 6,88 Prozent.
+
+4 Beträge, die nach dem 1. Januar 1995 zur Finanzierung von Wohneigentum bezo-
+
+gen oder im Zusammenhang mit einer Ehescheidung überwiesen wurden, werden
+bei der Festsetzung des Rentensatzes für die Berechnungen nach den Absätzen 2 und
+3 nicht berücksichtigt. Die bezogenen und überwiesenen Beträge werden samt einem
+jährlichen Zins von 4 Prozent bis zum 31. Dezember 2003 aufgezinst und per
+1. Januar 2004 nach den Bestimmungen der Pensionskasse des Bundes Publica in
+eine Leistungskürzung umgerechnet.
+5 Die am 1. Januar 2004 noch nach altem Recht geschuldeten Einkaufssummen
+
+werden ab dem 1. Januar 2004 nach den Bestimmungen der Publica behandelt.
+Art. 2
+
+Professorinnen und Professoren im Ruhestand
+und ihre Hinterlassenen
+
+1 Die vor dem 1. Januar 1995 gewählten ordentlichen und ausserordentlichen Profes-
+
+sorinnen und Professoren, welche vor dem 1. Januar 2004 das 65. Altersjahr erreicht
+haben oder in den Ruhestand übergetreten sind, werden ab dem 1. Januar 2004 als
+Rentnerinnen und Rentner in die Publica aufgenommen. Die laufenden Ruhegehälter
+werden in gleicher Höhe weitergeführt. Für die Anpassungen an die Teuerung gelten
+die Bestimmungen der Publica.
+2 Die Hinterlassenen der nach dem 1. Januar 1989 verstorbenen Professorinnen und
+
+Professoren, die Anspruch auf eine Rente des Bundes haben, werden ab dem
+1. Januar 2004 als Rentnerinnen und Rentner in die Publica aufgenommen. Die
+laufenden Hinterlassenenrenten werden in gleicher Höhe weitergeführt. Für die
+Beendigung des Anspruchs, für die nach dem 31. Dezember 2003 entstehenden
+Hinterlassenenrenten und für die Anpassungen an die Teuerung gelten die Bestimmungen der Publica.
+3 Die Hinterlassenen der vor dem 1. Januar 1989 verstorbenen Professorinnen und
+
+Professoren, die Anspruch auf eine Rente des Bundes haben, werden ab dem
+1. Januar 2004 in den Rentnerbestand der Publica aufgenommen. Die laufenden
+Hinterlassenenrenten werden in gleicher Höhe weitergeführt. Für die Beendigung
+des Anspruchs auf die Rente gelten weiterhin die Statuten der Witwen- und Waisenkasse der Professoren der Eidgenössischen Technischen Hochschulen vom 16. Juni
+1971. Die Anpassungen an die Teuerung richten sich nach den für die Publica geltenden Bestimmungen.
+4 Der Experte oder die Expertin für berufliche Vorsorge von Publica berechnet die
+notwendigen Deckungskapitalien auf der Basis EVK 2000, 4 Prozent, erhöht um den
+für Publica geltenden Zuschlag für die Langlebigkeit.
+
+2
+
+Überführung der Ruhegehaltsordnung der vor 1995 gewählten ETH-Professorinnen
+und -Professoren in die Pensionskasse des Bundes Publica
+
+Art. 3
+
+414.146
+
+Hypothekardarlehen
+
+Die von der Witwen- und Waisenkasse der Professoren der Eidgenössischen Technischen Hochschulen vom 16. Juni 1971 an Professorinnen und Professoren gewährten
+laufenden Hypothekardarlehen werden durch die Eidgenössische Finanzverwaltung
+bis zur vollständigen Rückzahlung weitergeführt und verwaltet. Eine Verlängerung
+der Laufzeit dieser Darlehen ist ausgeschlossen. Bezüglich der Rückzahlung gilt das
+Hypothekar-Reglement vom 30. Mai 1973 für die Witwen- und Waisenkasse der
+Professoren der Eidgenössischen Technischen Hochschulen.
+Art. 4
+
+Aufhebung bisherigen Rechts
+
+Die ETH-Dozentenverordnung vom 16. November 19833 wird aufgehoben.
+Art. 5
+
+Inkrafttreten
+
+Diese Verordnung tritt am 1. Januar 2004 in Kraft.
+
+3
+
+[AS 1983 1641, 1989 238, 1993 837, 1994 295, 1995 586 3865, 2003 1119]
+
+3
+
+414.146
+
+4
+
+Hochschule
