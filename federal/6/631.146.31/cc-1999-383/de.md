@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Verordnung vom 20. September 1999 über die Zollbegünstigung nach Verwendungszweck (Zollbegünstigungsverordnung, ZBV)"
 short: "ZBV"
 lang: "de"
-version: "2004-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20040701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20040701-de-pdf-a.pdf"
+version: "2004-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20040901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20040901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Zollbegünstigung nach Verwendungszweck
 (Zollbegünstigungsverordnung, ZBV1)
-vom 20. September 1999 (Stand am 13. Juli 2004)
+vom 20. September 1999 (Stand am 14. September 2004)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf den Bundesratsbeschluss vom 21. Juli 19422 betreffend Ermächtigung
@@ -79,6 +79,7 @@ Fassung gemäss Ziff. I der V des EFD vom 10. Dez. 1999 (AS 2000 209).
 Zollordnung im allgemeinen
 
 4 Anspruch auf Rückerstattung haben inländische bäuerliche Geflügelmäster, die im
+
 eigenen Betrieb mit eingeführten Futtermitteln jährlich mindestens 500 kg Gefügel
 (Lebendgewicht) erzeugen.
 5 Die Rückerstattungsgesuche sind dem Bundesamt für Landwirtschaft einzureichen.
@@ -218,8 +219,8 @@ brutto
 
 Fassung gemäss Ziff. I der V des EFD vom 22. Dez. 2003 (AS 2004 81). Bereinigt durch
 Ziff. I der V des EFD vom 14. Jan. 2004 (AS 2004 453), vom 31. März 2004 (AS 2004
-1841), vom 30. April 2004 (AS 2004 2351), vom 28. Mai 2004 (AS 2004 2965) und vom
-30. Juni 2004 (AS 2004 3381).
+1841), vom 30. April 2004 (AS 2004 2351), vom 28. Mai 2004 (AS 2004 2965), vom
+30. Juni 2004 (AS 2004 3381) und vom 30. Aug. 2004 (AS 2004 4127).
 
 3
 
@@ -452,7 +453,7 @@ Stärke
 
 20.—
 
-24.––
+26.––
 2.—
 –.10
 
@@ -464,7 +465,7 @@ zu Futterzwecken in
 Biobetrieben
 zu Grünschnittzwecken
 
-24.––
+26.––
 
 zur Herstellung von
 Kaffeesurrogaten
@@ -596,7 +597,7 @@ Zollansatz
 Fr. je 100 kg
 brutto
 
-24.––
+26.––
 1.85
 —.50
 8.—
@@ -604,13 +605,13 @@ brutto
 6.—
 1.50
 8.—
-13.––
-27.––
+14.––
+29.––
 12.50
 —.60
 
 40.—
-26.––
+28.––
 
 10.—
 40.—
@@ -661,27 +662,30 @@ Triticale
 
 Verwendung
 
+zur menschlichen
+Ernährung ohne
+Futtermittelanfall
+zu technischen Zwecken
+zur menschlichen
+Ernährung ohne
+Futtermittelanfall
+zu technischen Zwecken
+
 Zollansatz
 Fr. je 100 kg
 brutto
 
-zur menschlichen
-Ernährung ohne
-Futtermittelanfall
-zu technischen Zwecken
-zur menschlichen
-Ernährung ohne
-Futtermittelanfall
-zu technischen Zwecken
-
 20.—
+40.—
+20.—
+19.50
 
 zu Futterzwecken in
 Biobetrieben
 zu Futterzwecken in
 Biobetrieben
 
-26.––
+30.––
 
 zur Teigwarenfabrikation
 zu technischen Zwecken
@@ -721,11 +725,7 @@ zu technischen Zwecken
 
 40.—
 
-40.—
-20.—
-19.50
-
-30.––
+32.––
 
 4.50
 40.—
@@ -836,6 +836,9 @@ Cornflakes
 10.—
 
 zu technischen Zwecken
+
+1.—
+
 zur menschlichen
 Ernährung
 
@@ -849,7 +852,7 @@ Ernährung
 
 10.—
 4.50
-1.—
+
 110.—
 
 631.146.31
@@ -959,8 +962,8 @@ Futtermittelanfall
 
 1.50
 10.—
-5.85
-6.90
+7.95
+9. —
 
 9
 
@@ -1250,6 +1253,27 @@ Zwecken
 
 1.—
 
+zur Nachraffination und
+anschliessenden Herstellung von Speiseölen und
+–fetten
+(Die Nachraffination
+umfasst eine oder
+mehrere der folgenden
+Stufen der Raffination:
+Entsäuern, Entfärben,
+Desodorieren)
+zur Nachraffination und
+anschliessenden Herstellung von Speiseölen und
+–fetten
+(Die Nachraffination
+umfasst eine oder
+mehrere der folgenden
+Stufen der Raffination:
+Entsäuern, Entfärben,
+Desodorieren)
+
+139.70
+
 Bemerkung:
 
 1507/
@@ -1285,28 +1309,7 @@ Fraktionen von Erdnussöl, auch raffi90 18 niert, nicht chemisch modifiziert,
 90 19 mit einem Schmelzpunkt, der über
 demjenigen des Erdnussöls liegt
 
-zur Nachraffination und
-anschliessenden Herstellung von Speiseölen und
-–fetten
-(Die Nachraffination
-umfasst eine oder
-mehrere der folgenden
-Stufen der Raffination:
-Entsäuern, Entfärben,
-Desodorieren)
-zur Nachraffination und
-anschliessenden Herstellung von Speiseölen und
-–fetten
-(Die Nachraffination
-umfasst eine oder
-mehrere der folgenden
-Stufen der Raffination:
-Entsäuern, Entfärben,
-Desodorieren)
-
 1.—
-
-139.70
 
 142.70
 
@@ -1431,6 +1434,8 @@ Palmöl und seine Fraktionen,
 90 98 auch raffiniert, aber nicht chemisch
 modifiziert
 
+1512.
+
 Sonnenblumenöl, Safloröl oder
 11 90 Baumwollsamenöl und ihre Fraktionen,
 19 18 auch raffiniert, aber nicht chemisch
@@ -1445,8 +1450,6 @@ Sonnenblumenöl, Safloröl oder
 19 98 Baumwollsamenöl und ihre Fraktionen,
 29 91 auch raffiniert, aber nicht chemisch
 modifiziert
-
-1512.
 
 1512.
 
@@ -1530,6 +1533,36 @@ Tarifnummer
 
 Warenbezeichnung
 
+Verwendung
+
+1513.
+
+zu technischen
+Zwecken
+
+1513
+
+zur Nachraffination und
+anschliessenden Herstellung von Speiseölen und
+–fetten
+(Die Nachraffination
+umfasst eine oder
+mehrere der folgenden
+Stufen der Raffination:
+Entsäuern, Entfärben,
+Desodorieren)
+zur Nachraffination und
+anschliessenden Herstellung von Speiseölen und
+–fetten
+(Die Nachraffination
+umfasst eine oder
+mehrere der folgenden
+Stufen der Raffination:
+Entsäuern, Entfärben,
+Desodorieren)
+zur Herstellung von
+Speiseölen und -fetten
+
 Kokosöl (Kopraöl), Palmkernöl oder
 11 90 Babassuöl und ihre Fraktionen, auch
 19 18 raffiniert, aber nicht chemisch
@@ -1546,9 +1579,6 @@ Kokosöl (Kopraöl), Palmkernöl oder
 19 98 Babassuöl und ihre Fraktionen, auch
 29 98 raffiniert, aber nicht chemisch
 modifiziert
-1513.
-
-1513
 
 1513
 
@@ -1577,32 +1607,6 @@ Rapsöl, Rüböl oder Senföl und ihre
 91 90
 99 91
 99 99
-
-Verwendung
-
-zu technischen
-Zwecken
-
-zur Nachraffination und
-anschliessenden Herstellung von Speiseölen und
-–fetten
-(Die Nachraffination
-umfasst eine oder
-mehrere der folgenden
-Stufen der Raffination:
-Entsäuern, Entfärben,
-Desodorieren)
-zur Nachraffination und
-anschliessenden Herstellung von Speiseölen und
-–fetten
-(Die Nachraffination
-umfasst eine oder
-mehrere der folgenden
-Stufen der Raffination:
-Entsäuern, Entfärben,
-Desodorieren)
-zur Herstellung von
-Speiseölen und -fetten
 
 zu technischen
 Zwecken
@@ -1797,8 +1801,8 @@ Kristallzucker, fest, unbearbeitet, ohne
 11 00 Zusatz von Aroma- oder Farbstoffen
 12 00
 99 99
-1701.
 Rohzucker, fest, unbearbeitet, ohne
+1701.
 11 00 Zusatz von Aroma- oder Farbstoffen
 12 00
 1702.
@@ -1947,6 +1951,9 @@ zur industriellen
 Weiterverarbeitung
 zur Herstellung von
 Konfitüren, Marmeladen oder Fruchtgrundstoffen zur Weiterverarbeitung
+
+3.—
+
 zur Herstellung von
 Grundstoffen zur
 Weiterverarbeitung
@@ -1961,7 +1968,6 @@ frei
 frei
 4.50
 
-3.—
 10.—
 
 10.––
@@ -2056,12 +2062,21 @@ Zollansatz
 Fr. je 100 kg
 brutto
 
+1.—
+
+1.—
+
+10.—
+
 zur Herstellung von
 Produkten der
 Tarifnummer 2103.9000
 zur Weiterverarbeitung
 (Herstellung von
 Suppenwürzen usw.)
+
+10.—
+
 zur Weiterverarbeitung,
 andere als Herstellung
 von alkoholhaltigen
@@ -2088,15 +2103,9 @@ Ziegen-, Schweineund Pferdegattung
 sowie für Kaninchen
 und Hausgeflügel
 
-1.—
-
-1.—
-
-10.—
-10.—
-20.—
-
 4.—
+
+20.—
 
 18.—
 
@@ -2497,6 +2506,8 @@ Bändern und Gurten
 gewerbsmässige
 Stickerei
 
+5407.
+
 90 00
 
 Gewebe aus synthetischen
@@ -2554,7 +2565,6 @@ Andere Gewebe aus synthetischen
 12 20
 13 10
 13 20
-5407.
 
 Zollansatz
 Fr. je 100 kg
