@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/123"
 title: "Loi du 24 mars 2000 sur le personnel de la Confédération (LPers)"
 short: "LPers"
 lang: "fr"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/123/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-123-20020101-fr-pdf-a.pdf"
+version: "2003-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/123/20030801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-123-20030801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Loi sur le personnel de la Confédération
 172.220.1
 
 (LPers)
-du 24 mars 2000 (Etat le 28 décembre 2001)
+du 24 mars 2000 (Etat le 22 juillet 2003)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 173, al. 2, de la Constitution1,
@@ -62,14 +62,10 @@ e.
 des unités administratives décentralisées visées à l’art. 2, al. 3, LOGA, si les
 lois spéciales n’en disposent pas autrement;
 
-f.
+f.7
 
-des commissions fédérales de recours et d’arbitrage visées aux art. 71a à 71c
-de la loi fédérale du 20 décembre 1968 sur la procédure administrative7;
-
-g.
-
-du Tribunal fédéral au sens de la loi fédérale du 16 décembre 1943 d’organisation judiciaire8.
+du Tribunal pénal fédéral, pour autant que la loi fédérale du 4 octobre 2002
+sur le Tribunal pénal fédéral8 n’en dispose pas autrement, et à celui des
 
 RO 2001 894
 1
@@ -85,15 +81,22 @@ RS 783.1
 6
 RS 742.31
 7
-RS 172.021
+Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal pénal
+fédéral, en vigueur depuis le 1er août 2003 (RS 173.71).
 8
-RS 173.110
+RS 173.71
 
 1
 
 172.220.1
 
-Agents fédéraux
+Personnel fédéral
+
+commissions fédérales de recours et d’arbitrage visées aux art. 71a à 71c de
+la loi fédérale du 20 décembre 1968 sur la procédure administrative9;
+g.
+
+du Tribunal fédéral au sens de la loi fédérale du 16 décembre 1943 d’organisation judiciaire10.
 
 2 Elle ne s’applique pas:
 
@@ -104,7 +107,7 @@ Constitution;
 
 b.
 
-aux apprentis soumis à la loi fédérale du 19 avril 1978 sur la formation professionnelle9.
+aux apprentis soumis à la loi fédérale du 19 avril 1978 sur la formation professionnelle11.
 
 Art. 3
 
@@ -134,8 +137,10 @@ le Tribunal fédéral.
 
 2 Les commissions fédérales de recours et d’arbitrage, les départements, la Chancel-
 
-lerie fédérale, les groupements, les offices ainsi que les unités administratives décentralisées sont considérés comme employeurs dans la mesure où le Conseil fédéral
-leur délègue les compétences nécessaires à cet effet.
+lerie fédérale, les groupements, les offices ainsi que les unités administratives
+décentralisées sont considérés comme employeurs dans la mesure où le Conseil fédéral leur délègue les compétences nécessaires à cet effet.
+3 Le Tribunal pénal fédéral est considéré comme employeur lorsque la loi ou le Conseil fédéral lui délègue les compétences nécessaires à cet effet.12
+
 Art. 4
 
 Politique du personnel
@@ -147,6 +152,9 @@ les mesures et les décisions sont conçus de manière à ce qu’ils contribuen
 sur le plan social; il met en œuvre les mesures propres à assurer:
 
 9
+10
+11
+12
 
 2
 
@@ -157,6 +165,16 @@ le recrutement et la fidélisation de personnel adéquat;
 b.
 
 le développement personnel et professionnel des employés, leur perfectionnement, leur motivation et leur polyvalence;
+
+RS 172.021
+RS 173.110
+RS 412.10
+Introduit par le ch. 5 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal pénal fédéral,
+en vigueur depuis le 1er août 2003 (RS 173.71).
+
+Loi sur le personnel de la Confédération
+
+172.220.1
 
 c.
 
@@ -180,12 +198,6 @@ g.
 
 la protection de la personnalité et de la santé ainsi que la sécurité au travail
 de son personnel;
-
-RS 412.10
-
-Loi sur le personnel de la Confédération
-
-172.220.1
 
 h.
 
@@ -219,7 +231,7 @@ commissions parlementaires de contrôle de la forme et du contenu du rapport.
 2 Il veille à ce que l’employeur opère un controlling approprié.
 3 Le Conseil fédéral peut confier à un service spécialisé la coordination des ques-
 
-tions relatives au personnel des organisations et des tiers chargés de tâches administratives en vertu de l’art. 2, al. 4, LOGA10.
+tions relatives au personnel des organisations et des tiers chargés de tâches administratives en vertu de l’art. 2, al. 4, LOGA13.
 4 Il désigne les services compétents.
 
 Art. 6
@@ -231,8 +243,21 @@ Droit applicable
 législation.
 2 Si la présente loi et d’autres lois fédérales n’en disposent pas autrement, les dispo-
 
-sitions pertinentes du code des obligations (CO)11 s’appliquent par analogie aux
+sitions pertinentes du code des obligations (CO)14 s’appliquent par analogie aux
 rapports de travail.
+
+13
+14
+
+RS 172.010
+RS 220
+
+3
+
+172.220.1
+
+Personnel fédéral
+
 3 Les dispositions d’exécution (art. 37), en particulier la convention collective de
 travail (art. 38) et le contrat de travail (art. 8), réglementent en détail les rapports de
 travail dans les limites de l’al. 2.
@@ -243,22 +268,11 @@ favorable à l’employé est applicable.
 
 cette mesure se justifie, notamment le personnel auxiliaire et les stagiaires, ainsi que
 le personnel recruté et engagé à l’étranger. Il peut édicter des prescriptions minimales pour ces rapports de travail.
+6 Dans
 
-10
-11
+des cas particuliers dûment justifiés, l’employeur peut soumettre des
+employés au CO.
 
-RS 172.010
-RS 220
-
-3
-
-172.220.1
-
-Agents fédéraux
-
-6 Dans des cas particuliers dûment justifiés, l’employeur peut soumettre des em-
-
-ployés au CO.
 7 En cas de litige découlant des rapports de travail du personnel soumis au CO, les
 
 tribunaux civils sont compétents.
@@ -308,9 +322,16 @@ ans, les rapports de travail sont réputés de durée indéterminée. Les contra
 déterminée qui se succèdent sans interruption sont réputés de durée indéterminée
 lorsqu’ils ont duré cinq ans. Le Conseil fédéral peut prévoir des exceptions pour
 certaines catégories de professions.
+
+4
+
+Loi sur le personnel de la Confédération
+
+172.220.1
+
 3 Les membres des commissions fédérales de recours et d’arbitrage sont nommés
 pour la durée de fonction visée à l’art. 71c, al. 4, de la loi fédérale du 20 décembre
-1968 sur la procédure administrative12.
+1968 sur la procédure administrative15.
 4 L’Assemblée fédérale et le Tribunal fédéral peuvent déterminer, dans leur domaine
 
 respectif, quel personnel doit être nommé pour une durée de fonction.
@@ -318,16 +339,6 @@ respectif, quel personnel doit être nommé pour une durée de fonction.
 
 tenues d’être indépendantes de l’organe chargé de l’engagement sont nommées pour
 une durée de fonction.
-12
-
-4
-
-RS 172.021
-
-Loi sur le personnel de la Confédération
-
-172.220.1
-
 6 L’autorité de nomination peut, pour de justes motifs, modifier ou résilier les rapports de service des personnes nommées en application des al. 3 à 5 avant la fin de
 la durée de fonction.
 
@@ -343,7 +354,7 @@ ports de travail.
 a.
 
 à l’âge limite fixé à l’art. 21 de la loi fédérale du 20 décembre 1946 sur
-l’assurance-vieillesse et survivants (LAVS)13;
+l’assurance-vieillesse et survivants (LAVS)16;
 
 b.
 
@@ -356,7 +367,8 @@ c.
 3 Le Conseil fédéral peut arrêter, pour des catégories de personnel déterminées, un
 
 âge limite moins élevé que celui fixé à l’art. 21 LAVS. Dans des cas particuliers,
-l’employeur peut prévoir une occupation allant au-delà de l’âge ordinaire de la retraite.
+l’employeur peut prévoir une occupation allant au-delà de l’âge ordinaire de la
+retraite.
 Art. 11
 
 Résiliation du contrat de durée déterminée
@@ -370,6 +382,9 @@ Résiliation du contrat de durée indéterminée
 1 Le contrat de durée indéterminée peut être résilié par chacune des parties.
 2 Pendant le temps d’essai, le contrat peut être résilié:
 
+15
+16
+
 a.
 
 pour la fin de la semaine qui suit celle où le congé a été notifié, pendant les
@@ -378,6 +393,15 @@ deux premiers mois d’essai;
 b.
 
 pour la fin du mois qui suit celui où le congé a été notifié, à partir du troisième mois d’essai.
+
+RS 172.021
+RS 831.10
+
+5
+
+172.220.1
+
+Personnel fédéral
 
 3 Après le temps d’essai, le contrat peut être résilié pour la fin du mois; le délai de
 
@@ -399,17 +423,6 @@ six mois à partir de la onzième année de service.
 ceux fixés aux al. 2 et 3.
 5 Dans des cas particuliers, l’employeur peut accorder à l’employé un délai de congé
 plus court si aucun intérêt majeur ne s’y oppose.
-
-13
-
-RS 831.10
-
-5
-
-172.220.1
-
-Agents fédéraux
-
 6 Après le temps d’essai, il y a motif de résiliation ordinaire par l’employeur dans les
 
 cas suivants:
@@ -463,6 +476,12 @@ Violation des dispositions sur la résiliation
 1 L’employeur propose à l’employé de le réintégrer dans l’emploi qu’il occupait jus-
 
 qu’alors ou, en cas d’impossibilité, lui propose un autre travail pouvant raisonnablement être exigé de lui, si l’employé, dans les 30 jours après avoir eu connaissance
+6
+
+Loi sur le personnel de la Confédération
+
+172.220.1
+
 d’une possible cause de nullité, indique à l’employeur par écrit et de manière plausible que la résiliation concernée est nulle parce qu’elle:
 a.
 
@@ -474,20 +493,12 @@ est infondée en vertu de l’art. 12, al. 6 et 7; ou
 
 c.
 
-a eu lieu en temps inopportun en vertu de l’art. 336c CO14.
+a eu lieu en temps inopportun en vertu de l’art. 336c CO17.
 
 2 Si, dans les 30 jours à compter de la réception de la lettre par laquelle l’employé
-fait valoir que la résiliation est nulle, l’employeur ne demande pas à l’autorité de recours de vérifier la validité de ladite résiliation, celle-ci est nulle, et l’employé est
-14
 
-6
-
-RS 220
-
-Loi sur le personnel de la Confédération
-
-172.220.1
-
+fait valoir que la résiliation est nulle, l’employeur ne demande pas à l’autorité de
+recours de vérifier la validité de ladite résiliation, celle-ci est nulle, et l’employé est
 réintégré dans l’emploi qu’il occupait jusqu’alors ou, en cas d’impossibilité, il lui
 est proposé un autre travail pouvant raisonnablement être exigé de lui.
 3 L’employeur réintègre l’employé dans l’emploi qu’il occupait jusqu’alors ou, en
@@ -501,7 +512,7 @@ a.
 b.
 
 était discriminatoire en vertu des art. 3 ou 4 de la loi du 24 mars 1995 sur
-l’égalité15.
+l’égalité18.
 
 4 La résiliation en temps inopportun par l’employé est régie par l’art. 336d CO.
 5 L’indemnité visée à l’art. 19 de la présente loi est réservée.
@@ -529,7 +540,19 @@ de la branche.
 5 Elles peuvent prévoir l’adaptation au pouvoir d’achat de certaines composantes du
 salaire du personnel affecté à l’étranger.
 
+17
+18
+
+RS 220
+RS 151.1
+
+7
+
+172.220.1
+
 Art. 16
+
+Personnel fédéral
 
 Compensation du renchérissement
 
@@ -542,17 +565,6 @@ renchérissement.
 3 Lorsque les rapports de travail sont régis par une convention collective de travail
 
 en vertu de l’art. 38, cette dernière réglemente la compensation du renchérissement.
-
-15
-
-RS 151.1
-
-7
-
-172.220.1
-
-Agents fédéraux
-
 Si les parties ne parviennent pas à s’entendre sur l’ampleur de cette compensation,
 elle est fixée par le tribunal arbitral (art. 38, al. 3).
 Art. 17
@@ -603,13 +615,18 @@ et que cette impossibilité ne lui est pas imputable.
 4 Si la résiliation est annulée en vertu de l’art. 14, al. 3, let. b, l’employé reçoit une
 indemnité lorsque l’employeur ne peut le réintégrer dans l’emploi qu’il occupait
 jusqu’alors.
+
+8
+
+Loi sur le personnel de la Confédération
+
+172.220.1
+
 5 Le Conseil fédéral peut disposer, par voie d’ordonnance, que d’autres employés
 
 reçoivent une indemnité. Il définit les conditions de versement des indemnités de
 départ éventuellement accordées en cas de résiliation d’un commun accord des rapports de travail (art. 10, al. 1).
 6 Les dispositions d’exécution:
-
-8
 
 a.
 
@@ -619,10 +636,6 @@ b.
 
 réglementent la restitution de l’indemnité si l’employé licencié dans les conditions définies aux al. 2, 3 ou 5 a été réengagé par un des employeurs visés
 à l’art. 3.
-
-Loi sur le personnel de la Confédération
-
-172.220.1
 
 7 Pour les cas visés aux al. 2, 3 et 5, les dispositions d’exécution peuvent aussi
 réglementer la déduction des prestations légales dues au titre des assurances obligatoires.
@@ -667,7 +680,14 @@ avantages pour lui-même ou pour d’autres personnes dans l’exercice d’acti
 4 Il est interdit au personnel d’exercer une fonction officielle pour un Etat étranger ainsi
 
 que d’accepter des titres ou des décorations octroyés par des autorités étrangères.
+
+9
+
+172.220.1
+
 Art. 22
+
+Personnel fédéral
 
 Secret professionnel, secret d’affaires et secret de fonction
 
@@ -683,14 +703,7 @@ Activité accessoire
 Les dispositions d’exécution peuvent subordonner à une autorisation l’exercice
 d’activités et de charges publiques déterminées dans la mesure où elles risquent de
 compromettre l’exécution des tâches.
-
-9
-
-172.220.1
-
 Art. 24
-
-Agents fédéraux
 
 Restriction des droits du personnel
 
@@ -713,11 +726,9 @@ Art. 25
 
 Manquements aux obligations professionnelles
 
-1 Les
+1 Les dispositions d’exécution définissent les mesures destinées à rétablir l’exé-
 
-dispositions d’exécution définissent les mesures destinées à rétablir
-l’exécution correcte des tâches lorsque des manquements aux obligations professionnelles sont constatés.
-
+cution correcte des tâches lorsque des manquements aux obligations professionnelles sont constatés.
 2 Si l’employé a agi par négligence, les dispositions d’exécution peuvent prévoir
 l’avertissement, le blâme ou un changement du domaine d’activité.
 3 Si l’employé a commis une négligence grave ou a agi intentionnellement, les dispositions d’exécution peuvent en outre imposer une réduction de salaire, une
@@ -737,7 +748,13 @@ affectés par les mesures provisionnelles.
 3 Si une mesure provisionnelle s’avère injustifiée, l’employé est rétabli dans ses
 droits. Les montants retenus sur son salaire et sur les autres prestations lui sont restitués.
 
+10
+
+Loi sur le personnel de la Confédération
+
 Art. 27
+
+172.220.1
 
 Traitement des données
 
@@ -747,20 +764,11 @@ du personnel et à la gestion des salaires.
 2 Les
 
 dispositions d’exécution réglementent conformément à la loi fédérale du
-19 juin 1992 sur la protection des données16:
+19 juin 1992 sur la protection des données19:
 a.
-
-16
-
-10
 
 les conditions du traitement des données sensibles relatives aux mesures
 d’aide sociale ainsi qu’aux poursuites et aux mesures pénales ou administratives, et les compétences y relatives;
-RS 235.1
-
-Loi sur le personnel de la Confédération
-
-172.220.1
 
 b.
 
@@ -794,6 +802,8 @@ ou, à défaut, avec l’autorisation du service désigné dans les dispositions
 
 a.
 
+19
+
 la personne concernée a un intérêt prépondérant au maintien du secret;
 
 b.
@@ -803,6 +813,14 @@ elle entraverait fortement l’employeur dans l’exécution de ses tâches, ou 
 c.
 
 l’intérêt public le requiert.
+
+RS 235.1
+
+11
+
+172.220.1
+
+Personnel fédéral
 
 Section 4
 
@@ -821,20 +839,14 @@ l’employé.
 3 Elles réglementent en outre la déduction des prestations versées en vertu des régimes d’assurance sociale obligatoire suisses ou étrangers du salaire et des autres
 prestations.
 
-11
-
-172.220.1
-
 Art. 30
-
-Agents fédéraux
 
 Subrogation
 
 1 L’employeur au moment où l’événement survient est subrogé, jusqu’à concurrence
 
-du montant des prestations qu’il verse, dans les droits de l’assuré ou de ses survivants à l’égard du tiers responsable de la maladie, de l’accident, de l’invalidité ou du
-décès de l’employé.
+du montant des prestations qu’il verse, dans les droits de l’assuré ou de ses survivants à l’égard du tiers responsable de la maladie, de l’accident, de l’invalidité ou
+du décès de l’employé.
 2 L’employeur ne peut faire valoir de prétentions récursoires contre le conjoint de
 l’employé, contre ses parents en ligne ascendante ou en ligne descendante ou contre
 la personne vivant en communauté avec lui que s’ils ont provoqué l’empêchement
@@ -859,6 +871,13 @@ l’employé.
 économiques ou de mesures d’exploitation, l’employeur met en place un plan social.
 Lorsque les rapports de travail sont régis par une convention collective de travail en
 vertu de l’art. 38, cette dernière réglemente le plan social. Si les parties ne parviennent pas à s’entendre, le plan social est établi par le tribunal arbitral (art. 38, al. 3).
+
+12
+
+Loi sur le personnel de la Confédération
+
+172.220.1
+
 5 Les dispositions d’exécution peuvent instituer d’autres prestations et d’autres
 mesures de protection sociale, en particulier des mesures d’aide à la réorientation
 professionnelle ou des prestations en cas de retraite anticipée.
@@ -868,9 +887,6 @@ Art. 32
 Autres mesures et prestations
 
 Les dispositions d’exécution peuvent également prévoir:
-
-12
-
 a.
 
 des mesures et des prestations destinées à recruter, à fidéliser ou à récompenser le personnel;
@@ -881,16 +897,13 @@ des primes de fidélité;
 
 c.
 
-des mesures et des prestations destinées à promouvoir les inventions ou à récompenser des projets d’amélioration;
+des mesures et des prestations destinées à promouvoir les inventions ou à
+récompenser des projets d’amélioration;
 
 d.
 
 des mesures et des prestations destinées à favoriser les comportements écophiles et les comportements de nature à promouvoir la santé et la sécurité sur
 le lieu de travail;
-
-Loi sur le personnel de la Confédération
-
-172.220.1
 
 e.
 
@@ -935,9 +948,20 @@ avant de transférer à un tiers des domaines de l’administration, une entrepr
 e.
 
 sur les questions relatives à la sécurité au travail et aux mesures d’hygiène
-visées à l’art. 6, al. 3, de la loi du 13 mars 1964 sur le travail17.
+visées à l’art. 6, al. 3, de la loi du 13 mars 1964 sur le travail20.
 
 3 Il mène des négociations avec les associations du personnel.
+
+20
+
+RS 822.11
+
+13
+
+172.220.1
+
+Personnel fédéral
+
 4 Les dispositions d’exécution réglementent la participation du personnel et de ses
 associations. Elles peuvent prévoir des organes de consultation, d’arbitrage et de
 décision dont la composition peut être paritaire.
@@ -958,18 +982,7 @@ l’employeur rend une décision.
 2 La procédure de première instance et la procédure de recours visées aux art. 35 et
 
 36 sont gratuites, sauf s’il y a recours téméraire.
-
-17
-
-RS 822.11
-
-13
-
-172.220.1
-
 Art. 35
-
-Agents fédéraux
 
 Recours interne
 
@@ -999,6 +1012,10 @@ travail au sein du Tribunal fédéral.
 
 l’objet d’un recours devant la Commission fédérale de recours en matière de personnel.
 
+14
+
+Loi sur le personnel de la Confédération
+
 Section 7
 
 Dispositions d’exécution
@@ -1006,6 +1023,8 @@ Dispositions d’exécution
 Art. 37
 
 Dispositions d’exécution
+
+172.220.1
 
 1 Le Conseil fédéral édicte les dispositions d’exécution. Il veille à ce qu’elles ne
 
@@ -1018,14 +1037,7 @@ aux employeurs ou, si des raisons objectives l’exigent, à des services spéci
 4 Si des raisons objectives l’exigent, les dispositions d’exécution peuvent fixer des
 
 réglementations différentes pour le personnel de certains employeurs ou pour certaines catégories de personnel.
-
-14
-
-Loi sur le personnel de la Confédération
-
 Art. 38
-
-172.220.1
 
 Convention collective de travail
 
@@ -1056,6 +1068,12 @@ que des cotisations sont perçues pour l’application de la CCT.
 
 mettent les questions litigieuses à une commission de conciliation. Cette commission leur propose des solutions.
 
+15
+
+172.220.1
+
+Personnel fédéral
+
 Section 8
 
 Dispositions finales
@@ -1064,7 +1082,7 @@ Art. 39
 
 Abrogation du droit en vigueur
 
-1 Le statut des fonctionnaires du 30 juin 192718 est abrogé.
+1 Le statut des fonctionnaires du 30 juin 192721 est abrogé.
 2 L’art. 48, al. 1 à 5ter, du statut des fonctionnaires du 30 juin 1927 reste en vigueur.
 3 Le Conseil fédéral peut prévoir que d’autres dispositions du statut des fonctionnai-
 
@@ -1073,41 +1091,46 @@ Art. 40
 
 Modification du droit en vigueur
 
-1. La loi fédérale du 20 décembre 1968 sur la procédure administrative19 est modifiée comme suit:
+1. La loi fédérale du 20 décembre 1968 sur la procédure administrative22 est modifiée comme suit:
 Préambule
 ...
 Art. 71c, al. 4
 ...
-18
-19
-
-RS 172.221.10
-RS 172.021. Les dispositions mentionnées ci-dessous sont insérées dans ladite loi.
-
-15
-
-172.220.1
-
-Agents fédéraux
-
 2. La loi fédérale du 6 octobre 1989 concernant les traitements et la prévoyance
-professionnelle des magistrats20 est modifiée comme suit:
+professionnelle des magistrats23 est modifiée comme suit:
 Préambule
 ...
 Art. 1, al. 1 et 4
 1...
 4 Abrogé
 
-3. La loi fédérale du 16 décembre 1943 d’organisation judiciaire21 est modifiée
+3. La loi fédérale du 16 décembre 1943 d’organisation judiciaire24 est modifiée
 comme suit:
 Préambule
 ...
+
+21
+22
+23
+24
+
+16
+
+RS 172.221.10
+RS 172.021. Les dispositions mentionnées ci-dessous sont insérées dans ladite loi.
+RS 172.121. Les dispositions mentionnées ci-dessous sont insérées dans ladite loi.
+RS 173.110. Les dispositions mentionnées ci-dessous sont insérées dans ladite loi.
+
+Loi sur le personnel de la Confédération
+
+172.220.1
+
 Art. 100, al. 1, let. e
 ...
 Art. 104, let. c, ch. 2
 Abrogé
 4. La loi fédérale du 4 octobre 1974 instituant des mesures destinées à améliorer les
-finances fédérales22 est modifiée comme suit:
+finances fédérales25 est modifiée comme suit:
 Préambule
 ...
 Art. 2 et 2a
@@ -1120,40 +1143,50 @@ Dispositions transitoires
 
 édictées en vertu de l’art. 37 ou de la convention collective de travail visée à
 l’art. 38, les rapports de travail seront régis par:
-
-20
-21
-22
-
-16
-
-RS 172.121. Les dispositions mentionnées ci-dessous sont insérées dans ladite loi.
-RS 173.110. Les dispositions mentionnées ci-dessous sont insérées dans ladite loi.
-RS 611.010. Les dispositions mentionnées ci-dessous sont insérées dans ladite loi.
-
-Loi sur le personnel de la Confédération
-
-172.220.1
-
 a.
 
-le règlement des employés du 10 novembre 195923, dans les départements, à
+le règlement des employés du 10 novembre 195926, dans les départements, à
 la Chancellerie fédérale, dans les commissions fédérales de recours et
 d’arbitrage, dans le tribunal fédéral et dans les services du Parlement;
 
 b.
 
-le règlement des employés CFF du 2 juillet 199324, aux Chemins de fer fédéraux;
+le règlement des employés CFF du 2 juillet 199327, aux Chemins de fer fédéraux;
 
 c.
 
-le règlement des employés PTT25, au sein de la Poste Suisse.
+le règlement des employés PTT28, au sein de la Poste Suisse.
 
 2 Le Conseil fédéral peut maintenir en application, pour une durée limitée, d’autres
-
-actes législatifs se fondant sur le statut des fonctionnaires du 30 juin 192726.
+actes législatifs se fondant sur le statut des fonctionnaires du 30 juin 192729.
 3 Si un litige relatif à des prétentions découlant des rapports de travail a donné lieu à
-une décision rendue avant l’entrée en vigueur de la présente loi, la procédure de recours est régie par l’ancien droit.
+une décision rendue avant l’entrée en vigueur de la présente loi, la procédure de
+recours est régie par l’ancien droit.
+
+25
+26
+
+27
+28
+29
+
+RS 611.010. Les dispositions mentionnées ci-dessous sont insérées dans ladite loi.
+[RO 1959 1221, 1962 295 1276, 1968 133 1720, 1971 105, 1972 196, 1973 157,
+1974 7, 1976 2713, 1977 1421, 1979 1290, 1982 49 945 1111, 1984 406 743,
+1986 197 2097, 1987 974, 1988 31, 1989 30 1223 1498, 1990 105, 1991 1087 1090
+1148 1397 1642, 1992 6, 1993 820 annexe ch. 2 1565 art. 13 al. 3 2819 2936,
+1994 6 279 366, 1995 9 3867 annexe ch. 10 5099, 1997 237 305 804, 1998 732,
+2000 457 annexe 2958. RO 2001 2197 annexe ch. I 4]
+RS 742.389.21
+RS 781.611/.637
+RS 172.221.10
+
+17
+
+172.220.1
+
+Personnel fédéral
+
 4 Les rapports de travail établis avant l’entrée en vigueur de la présente loi en vertu
 
 du statut des fonctionnaires du 30 juin 1927 sont automatiquement maintenus conformément au nouveau droit à moins d’avoir été dissous par une résiliation ordinaire
@@ -1167,38 +1200,18 @@ Entrée en vigueur
 vigueur par étapes ou échelonner sa mise en application par catégories de personnel.
 
 Date de l’entrée en vigueur
-pour les CFF: 1er janvier 200127
+pour les CFF: 1er janvier 200130
 pour l’administration fédérale, les unités administratives décentralisées, les commissions
 fédérales de recours et d’arbitrage, le Tribunal fédéral et les Services du Parlement:
-1er janvier 200228
-Pour la Poste: 1er janvier 200229
+1er janvier 200231
+Pour la Poste: 1er janvier 200232
 
-23
-
-24
-25
-26
-27
-28
-29
-
-[RO 1959 1221, 1962 295 1276, 1968 133 1720, 1971 105, 1972 196, 1973 157,
-1974 7, 1976 2713, 1977 1421, 1979 1290, 1982 49 945 1111, 1984 406 743, 1986 197
-2097, 1987 974, 1988 31, 1989 30 1223 1498, 1990 105, 1991 1087 1090 1148 1397
-1642, 1992 6, 1993 820 annexe ch. 2 1565 art. 13 al. 3 2819 2936, 1994 6 279 366,
-1995 9 3867 annexe ch. 10 5099, 1997 237 305 804, 1998 732, 2000 457 annexe 2958.
-RO 2001 2197 annexe ch. I 4]
-RS 742.389.21
-RS 781.611/.637
-RS 172.221.10
-Art. 1 al. 1 de l’O du 20 déc. 2000 (RS 172.220.112).
-Art. 1 al. 1 de l’O du 3 juillet 2001 (RS 172.220.111.2)
-Art. 1 al. 1 de l’O du 21 nov. 2001 (RS 172.220.116)
-
-17
-
-172.220.1
+30
+31
+32
 
 18
 
-Agents fédéraux
+Art. 1 al. 1 de l’O du 20 déc. 2000 (RS 172.220.112).
+Art. 1 al. 1 de l’O du 3 juillet 2001 (RS 172.220.111.2)
+Art. 1 al. 1 de l’O du 21 nov. 2001 (RS 172.220.116)
