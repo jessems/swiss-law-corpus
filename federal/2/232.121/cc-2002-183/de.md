@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/183"
 title: "Verordnung vom 8. März 2002 über den Schutz von Design (Designverordnung, DesV)"
 short: "DesV"
 lang: "de"
-version: "2002-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/183/20020701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-183-20020701-de-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/183/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-183-20050101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 232.121
 
 (Designverordnung, DesV)
-vom 8. März 2002 (Stand am 28. Mai 2002)
+vom 8. März 2002 (Stand am 21. Dezember 2004)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 20 Absatz 2, 23 Absatz 2, 24 Absätze 2 und 4, 27 Absätze 2
@@ -66,7 +66,6 @@ SR 172.010.31
 1
 
 232.121
-
 Art. 4
 
 Gewerblicher Rechtsschutz
@@ -75,11 +74,12 @@ Vertretung bei mehreren Hinterlegerinnen oder Inhaberinnen
 eines Designs
 
 1 Sind mehrere Personen Hinterlegerinnen eines Designs oder Inhaberinnen eines
+
 Designrechts (Rechtsinhaberinnen), so fordert das Institut sie auf, eine gemeinsame
 Vertretung zu bestellen.
-2 Solange keine Vertretung bestimmt wurde, haben die Hinterlegerinnen oder
-Rechtsinhaberinnen gegenüber dem Institut gemeinschaftlich zu handeln.
+2 Solange keine Vertretung bestimmt wurde, haben die Hinterlegerinnen oder Recht-
 
+sinhaberinnen gegenüber dem Institut gemeinschaftlich zu handeln.
 Art. 5
 
 Vertretungsvollmacht
@@ -97,18 +97,14 @@ Einreichungsdatum anerkannt, wenn eine inhaltlich identische und unterzeichnete
 Eingabe innerhalb eines Monats nach Aufforderung durch das Institut nachgereicht
 wird.
 3 Das Eintragungsgesuch muss nicht unterzeichnet sein. Das Institut kann weitere
+
 Dokumente bestimmen, für welche die Unterschrift nicht nötig ist.
+Art. 73
 
-Art. 7
+Elektronische Kommunikation
 
-Elektronischer Verkehr mit den Behörden
-
-1 Das Institut kann im Rahmen der allgemeinen Bestimmungen der Bundesrechts-
-
-pflege die elektronische Kommunikation zulassen.
-2 Es kann seine Datenbestände im elektronischen Abrufverfahren Dritten zugänglich
-
-machen; es kann dafür ein Entgelt verlangen.
+1 Das Institut kann die elektronische Kommunikation zulassen.
+2 Es legt die technischen Einzelheiten fest und veröffentlicht sie in geeigneter Weise.
 
 2. Kapitel: Hinterlegung und Eintragung
 1. Abschnitt: Eintragungsverfahren
@@ -119,7 +115,11 @@ Hinterlegung
 Für die Hinterlegung muss das amtliche oder ein vom Institut zugelassenes privates
 Formular verwendet werden.
 
+3
+
 2
+
+Fassung gemäss Ziff. I der V vom 3. Dez. 2004 (AS 2004 5023).
 
 Designverordnung
 
@@ -204,10 +204,10 @@ Prioritätserklärung und Prioritätsbeleg
 1 Die
 
 Erklärung für die Priorität nach der Pariser Verbandsübereinkunft vom
-20. März 18833 zum Schutz des gewerblichen Eigentums (Prioritätserklärung)
+20. März 18834 zum Schutz des gewerblichen Eigentums (Prioritätserklärung)
 umfasst folgende Angaben:
 
-3
+4
 
 SR 0.232.01/.04
 
@@ -261,8 +261,8 @@ Hinterlegungs- und Einreichungsdatum
 
 Designgesetz genannten Unterlagen eingereicht sind.
 2 Als Einreichungsdatum gilt bei Postsendungen der Zeitpunkt, an welchem eine
-Sendung der Schweizerischen Post zuhanden des Instituts übergeben wird.
 
+Sendung der Schweizerischen Post zuhanden des Instituts übergeben wird.
 Art. 15
 
 Formalprüfung
@@ -272,8 +272,8 @@ Formalprüfung
 der Artikel 19 Absatz 1 und 20 Designgesetz sowie der Artikel 9 und 10 dieser Verordnung, so setzt das Institut der Hinterlegerin eine Frist zur Vervollständigung oder
 Verbesserung.
 2 Behebt die Hinterlegerin den Mangel nicht fristgerecht, so tritt das Institut auf das
-Eintragungsgesuch ganz oder teilweise nicht ein.
 
+Eintragungsgesuch ganz oder teilweise nicht ein.
 Art. 16
 
 Materielle Prüfung
@@ -282,6 +282,7 @@ Materielle Prüfung
 
 so setzt das Institut der Hinterlegerin eine Frist zur Behebung des Mangels.
 2 Behebt die Hinterlegerin den Mangel nicht fristgerecht, so weist das Institut das
+
 Eintragungsgesuch ganz oder teilweise ab.
 
 4
@@ -320,8 +321,8 @@ gegebenenfalls der Gebühr für den Aufschub der Veröffentlichung.
 Stelle der Veröffentlichungsgebühr nach Absatz 2 Buchstabe b die Aufschubsgebühr
 nach Absatz 2 Buchstabe d.
 4 Soll die Eintragung nach dem Ablauf des Aufschubs veröffentlicht werden, so ist
-vor der Veröffentlichung zusätzlich die Veröffentlichungsgebühr zu bezahlen.
 
+vor der Veröffentlichung zusätzlich die Veröffentlichungsgebühr zu bezahlen.
 Art. 18
 
 Eintragung und Veröffentlichung
@@ -402,21 +403,26 @@ die Fabrikations- oder Geschäftsgeheimnisse offenbaren oder
 andere Angaben enthalten, an deren Geheimhaltung die Hinterlegerin ein schützenswertes Interesse hat, werden auf Antrag oder von Amtes wegen ausgesondert. Die
 Aussonderung wird im Aktenheft vermerkt.
 
-3 Das Aktenheft kann in elektronischer Form geführt werden.
-
-6
-
-Designverordnung
+3 ...5
 
 Art. 23
-
-232.121
 
 Akteneinsicht
 
 1 Vor der Eintragung des Designs in das Register und während der Dauer des Auf-
 
 schubs der Veröffentlichung dürfen in das Aktenheft Einsicht nehmen:
+
+5
+
+6
+
+Aufgehoben durch Ziff. I der V vom 3. Dez. 2004 (AS 2004 5023).
+
+Designverordnung
+
+232.121
+
 a.
 
 die Hinterlegerin und ihre Vertretung;
@@ -431,9 +437,9 @@ c.
 andere Personen mit der ausdrücklichen Zustimmung der Hinterlegerin oder
 ihrer Vertretung.
 
-2 Die in Absatz 1 genannten Personen dürfen auch in die Akten von Eintragungsge-
+2 Die in Absatz 1 genannten Personen dürfen auch in die Akten von Eintragungs-
 
-suchen Einsicht nehmen, die zurückgezogen oder abgewiesen wurden oder auf die
+gesuchen Einsicht nehmen, die zurückgezogen oder abgewiesen wurden oder auf die
 das Institut nicht eingetreten ist.
 3 Nach der Eintragung des Designs in das Register kann unter Vorbehalt der aufge-
 
@@ -447,17 +453,15 @@ Art. 24
 
 Aktenaufbewahrung
 
-1 Das Institut bewahrt die Akten
+1 Das Institut bewahrt die Akten vollständig gelöschter Registereintragungen im
 
-vollständig gelöschter Registereintragungen im
 Original oder in Kopie während fünf Jahren nach der Löschung auf.
-
 2 Es bewahrt die Akten von Eintragungsgesuchen, die zurückgezogen oder abgewie-
 
 sen wurden oder auf die das Institut nicht eingetreten ist, im Original oder in Kopie
 während fünf Jahren nach der Zurückziehung, Abweisung oder dem Nichteintreten
 auf.
-3 Die Aktenaufbewahrung kann in elektronischer Form erfolgen.
+3 ...6
 4 Auf Antrag und gegen Bezahlung einer Gebühr gibt das Institut die eingereichten
 
 Abbildungen und Exemplare der Designs nach Ablauf der Aufbewahrungsfrist der
@@ -470,6 +474,8 @@ Registerinhalt
 
 1 Die Eintragung des Designs im Register enthält:
 
+6
+
 a.
 
 die Hinterlegungsnummer;
@@ -481,15 +487,18 @@ das Datum der Hinterlegung;
 c.
 
 den Namen und Vornamen oder die Firma sowie die Adresse der Rechtsinhaberin;
+
+d.
+
+den Namen und die Adresse einer allfälligen Vertretung;
+
+Aufgehoben durch Ziff. I der V vom 3. Dez. 2004 (AS 2004 5023).
+
 7
 
 232.121
 
 Gewerblicher Rechtsschutz
-
-d.
-
-den Namen und die Adresse einer allfälligen Vertretung;
 
 e.
 
@@ -566,7 +575,7 @@ g.
 Änderungen, die eingetragene Angaben betreffen.
 
 4 Das Institut kann weitere Angaben von öffentlichem Interesse eintragen.
-5 Das Register kann in elektronischer Form geführt werden.
+5 ...7
 
 Art. 26
 
@@ -581,8 +590,11 @@ Auszüge aus dem Register.
 3 Es kann für die Registereinsicht, für Auskünfte und für Auszüge Gebühren erhe-
 
 ben.
+7
 
 8
+
+Aufgehoben durch Ziff. I der V vom 3. Dez. 2004 (AS 2004 5023).
 
 Designverordnung
 
@@ -600,9 +612,8 @@ oder von der Person zu stellen, welche das Designrecht erwirbt (Erwerberin).
 
 a.
 
-eine ausdrückliche Erklärung der bisherigen Rechtsinhaberin oder eine
-andere genügende Urkunde, nach der das Designrecht ganz oder teilweise
-auf die Erwerberin übergegangen ist;
+eine ausdrückliche Erklärung der bisherigen Rechtsinhaberin oder eine andere genügende Urkunde, nach der das Designrecht ganz oder teilweise auf die
+Erwerberin übergegangen ist;
 
 b.
 
@@ -662,7 +673,6 @@ c.
 9
 
 232.121
-
 Art. 30
 
 Gewerblicher Rechtsschutz
@@ -677,17 +687,17 @@ Art. 31
 Berichtigungen
 
 1 Fehlerhafte Eintragungen werden auf Antrag berichtigt.
-2 Beruht der Fehler auf einem Versehen des Instituts, so erfolgt die Berichtigung
-von Amtes wegen.
+2 Beruht der Fehler auf einem Versehen des Instituts, so erfolgt die Berichtigung von
+Amtes wegen.
 
 Art. 32
 
 Antrag und Gebühren
 
-1 Der Antrag auf Änderung oder Berichtigung der Registereintragung ist schriftlich
+1 ...8
+2 Der Antrag auf Änderung oder Berichtigung der Registereintragung ist gebühren-
 
-zu stellen.
-2 Er ist gebührenpflichtig.
+pflichtig.9
 3 Wird für dasselbe Design gleichzeitig die Eintragung mehrerer Änderungen bean-
 
 tragt, so ist nur eine einfache Gebühr zu entrichten.
@@ -717,12 +727,28 @@ Berichtigungen von Fehlern, die auf einem Versehen des Instituts beruhen.
 
 4. Abschnitt: Löschung des Designs
 Art. 34
-1 Der Antrag auf Löschung des Designs ist schriftlich zu stellen.
-2 Stützt sich der Antrag auf ein richterliches Urteil, so ist eine Kopie des Urteils mit
-Bescheinigung der Rechtskraft beizufügen.
-3 Das Institut löscht von sich aus ein Design, wenn:
+1 ...10
+2 Stützt sich der Antrag auf Löschung des Designs auf ein richterliches Urteil, so ist
+
+eine Kopie des Urteils mit Bescheinigung der Rechtskraft beizufügen.11
+
+8
+9
+10
+11
 
 10
+
+Aufgehoben durch Ziff. I der V vom 3. Dez. 2004 (AS 2004 5023).
+Fassung gemäss Ziff. I der V vom 3. Dez. 2004 (AS 2004 5023).
+Aufgehoben durch Ziff. I der V vom 3. Dez. 2004 (AS 2004 5023).
+Fassung gemäss Ziff. I der V vom 3. Dez. 2004 (AS 2004 5023).
+
+Designverordnung
+
+232.121
+
+3 Das Institut löscht von sich aus ein Design, wenn:
 
 a.
 
@@ -733,11 +759,7 @@ b.
 die für die Eintragung oder die Schutzverlängerung vorgesehenen Gebühren
 nicht bezahlt werden;
 
-Designverordnung
-
 c.
-
-232.121
 
 bei der aufgeschobenen Veröffentlichung keine Abbildungen eingereicht
 werden.
@@ -761,14 +783,14 @@ b.
 Angaben nach Artikel 25 Absätze 3 und 4, soweit deren Veröffentlichung
 zweckmässig erscheint.
 
-Art. 36
+Art. 3612
 
-Publikationsorgan, Publikationsform und massgebliche
-Veröffentlichung
+Publikationsorgan
 
 1 Das Institut bestimmt das Publikationsorgan.
-2 Die Veröffentlichung kann auch in elektronischer Form erfolgen.
-3 Die elektronische Veröffentlichung ist nur dann massgebend, wenn die Daten ausschliesslich elektronisch veröffentlicht werden.
+2 Auf Antrag und gegen Kostenersatz erstellt es Papierkopien von ausschliesslich
+
+elektronisch veröffentlichten Daten.
 
 5. Kapitel: Hilfeleistung der Zollverwaltung
 Art. 37
@@ -790,21 +812,26 @@ Antrag auf Hilfeleistung
 
 1 Die Rechtsinhaberin oder Lizenznehmerin (Antragstellerin) muss den Antrag auf
 
-Hilfeleistung bei der Oberzolldirektion stellen. In dringenden Fällen kann der
-Antrag unmittelbar beim Zollamt gestellt werden, bei dem die widerrechtlich hergestellten Gegenstände ein-, aus- oder durchgeführt werden sollen.
+Hilfeleistung bei der Oberzolldirektion stellen. In dringenden Fällen kann der Antrag
+unmittelbar beim Zollamt gestellt werden, bei dem die widerrechtlich hergestellten
+Gegenstände ein-, aus- oder durchgeführt werden sollen.
+12
+
+Fassung gemäss Ziff. I der V vom 3. Dez. 2004 (AS 2004 5023).
+
+11
+
+232.121
+
+Gewerblicher Rechtsschutz
+
 2 Die Antragstellerin muss ihre Berechtigung mittels Registerauszug belegen und ihr
 
 Rechtsschutzinteresse darlegen.
 3 Der Antrag gilt während zwei Jahren, wenn er nicht für eine kürzere Geltungsdauer
 
 gestellt wird. Er kann erneuert werden.
-11
-
-232.121
-
 Art. 39
-
-Gewerblicher Rechtsschutz
 
 Zurückbehaltung der Gegenstände
 
@@ -815,22 +842,23 @@ oder gibt sie auf Kosten der Antragstellerin einer Drittperson in Verwahrung.
 
 gen. Die zur Verfügung über die Gegenstände berechtigte Person kann an der
 Besichtigung teilnehmen.
-3 Steht schon vor Ablauf der Frist nach Artikel 48 Absatz 2 oder 3 Designgesetz
-fest, dass die Antragstellerin keine vorsorgliche Massnahme erwirken kann, so werden die Gegenstände unverzüglich freigegeben.
+3 Steht schon vor Ablauf der Frist nach Artikel 48 Absatz 2 oder 3 Designgesetz fest,
 
+dass die Antragstellerin keine vorsorgliche Massnahme erwirken kann, so werden
+die Gegenstände unverzüglich freigegeben.
 Art. 40
 
 Gebühren
 
 Die Gebühren für die Behandlung des Antrages auf Hilfeleistung sowie für die Verwahrung zurückbehaltener Waren richten sich nach der Verordnung vom 22. August
-19844 über die Gebühren der Zollverwaltung.
+198413 über die Gebühren der Zollverwaltung.
 
 6. Kapitel: Schlussbestimmungen
 Art. 41
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 27. Juli 19005 über die gewerblichen Muster und Modelle
+Die Verordnung vom 27. Juli 190014 über die gewerblichen Muster und Modelle
 wird aufgehoben.
 Art. 42
 
@@ -849,8 +877,8 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 2002 in Kraft.
 
-4
-5
+13
+14
 
 12
 
@@ -861,21 +889,20 @@ SR 631.152.1
 Designverordnung
 
 232.121
-
 Anhang
 (Art. 42)
 
 Änderung bisherigen Rechts
 Die nachfolgenden Erlasse werden wie folgt geändert:
 
-1. Verordnung vom 26. April 19936 über den Schutz von Topographien
+1. Verordnung vom 26. April 199315 über den Schutz von Topographien
 von Halbleitererzeugnissen (Topographienverordnung, ToV)
 Art. 7 Bst. g
 ...
 Art. 11
 ...
 
-2. Verordnung vom 19. Oktober 19777 über die Erfindungspatente
+2. Verordnung vom 19. Oktober 197716 über die Erfindungspatente
 (Patentverordnung, PatV)
 Art. 6
 ...
@@ -886,8 +913,8 @@ Art. 109 Abs. 1 zweiter Satz
 Art. 121 Abs. 2 zweiter Satz
 ...
 
-6
-7
+15
+16
 
 SR 231.21. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
 SR 232.141. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
@@ -898,11 +925,11 @@ SR 232.141. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
 
 Gewerblicher Rechtsschutz
 
-3. Sortenschutzverordnung vom 11. Mai 19778
+3. Sortenschutzverordnung vom 11. Mai 197717
 Art. 40 Abs. 1 Einleitungssatz sowie Abs. 2 und 3
 ...
 
-8
+17
 
 14
 
