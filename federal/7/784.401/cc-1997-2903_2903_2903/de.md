@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2903_2903_2903"
 title: "Radio- und Fernsehverordnung vom 6. Oktober 1997 (RTVV)"
 short: "RTVV"
 lang: "de"
-version: "2001-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2903_2903_2903/20010801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2903_2903_2903-20010801-de-pdf-a.pdf"
+version: "2002-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2903_2903_2903/20020801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2903_2903_2903-20020801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Radio- und Fernsehverordnung
 784.401
 
 (RTVV)
-vom 6. Oktober 1997 (Stand am 17. Juli 2001)
+vom 6. Oktober 1997 (Stand am 23. Juli 2002)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 74 Absatz 1 des Bundesgesetzes vom 21. Juni 19911
@@ -70,7 +70,8 @@ SR 784.40
 
 Fernmeldeverkehr
 
-schweizerisch beherrschten juristischen Personen in ähnlichem Umfang Gegenrecht gewährt.
+schweizerisch beherrschten juristischen Personen in ähnlichem Umfang
+Gegenrecht gewährt.
 2 Die Verwaltungstätigkeit muss zur Hauptsache in der Schweiz erfolgen. Die Ent-
 
 scheidungen bezüglich des Programms müssen in der Schweiz getroffen werden.
@@ -124,6 +125,7 @@ Grundsatz; Instruierende Behörde
 
 währt, werden Konzessionen auf Gesuch hin erteilt.
 2 Konzessionen für die Veranstaltung und drahtlose terrestrische Verbreitung von
+
 lokalen, regionalen, sprachregionalen und nationalen Radioprogrammen werden
 aufgrund einer öffentlichen Ausschreibung erteilt. Ausgenommen sind die Veranstaltungen von kurzer Dauer und die Versuche mit neuen Technologien.
 3 Das Bundesamt besorgt die Instruktion der Konzessionierungsverfahren; es führt
@@ -156,25 +158,29 @@ Konzessionsgesuch; Bewerbung
 
 Bewerbung erforderlichen Angaben machen. Er muss namentlich nachweisen, dass
 er die Voraussetzungen nach Artikel 2 erfüllt.
-2 Eine juristische Person im Sinne von Artikel 2 Absatz 1 Buchstabe a muss na-
+2 Eine
 
-mentlich nachweisen, dass:
+juristische Person im Sinne von Artikel 2 Absatz 1 Buchstabe a muss
+namentlich nachweisen, dass:
 a.
 
-mehr als die Hälfte des Aktien-, Stamm- oder Gesellschaftskapitals im Eigentum von schweizerischen natürlichen oder juristischen Personen steht;
+mehr als die Hälfte des Aktien-, Stamm- oder Gesellschaftskapitals im
+Eigentum von schweizerischen natürlichen oder juristischen Personen steht;
 
 b.
 
 diese Personen über mehr als die Hälfte der Stimmen in der General- oder
 Gesellschaftsversammlung verfügen.
 
-3 Eine juristische Person im Sinne von Artikel 2 Absatz 1 Buchstabe b muss na-
+3 Eine
 
-mentlich nachweisen, dass:
+juristische Person im Sinne von Artikel 2 Absatz 1 Buchstabe b muss
+namentlich nachweisen, dass:
 a.
 
-mehr als die Hälfte des Aktien-, Stamm- oder Gesellschaftskapitals im Eigentum von natürlichen oder juristischen Personen steht, die Wohnsitz oder
-Sitz in Staaten haben, die Schweizer Bürgern oder schweizerisch beherrschten juristischen Personen in ähnlichem Umfang Gegenrecht gewähren;
+mehr als die Hälfte des Aktien-, Stamm- oder Gesellschaftskapitals im
+Eigentum von natürlichen oder juristischen Personen steht, die Wohnsitz
+oder Sitz in Staaten haben, die Schweizer Bürgern oder schweizerisch beherrschten juristischen Personen in ähnlichem Umfang Gegenrecht gewähren;
 
 b.
 
@@ -211,7 +217,8 @@ oder des Gesuchstellers weiter. Dieser kann ein überwiegendes privates Interess
 geltend machen und verlangen, dass bestimmte Angaben von der Anhörung ausgenommen werden.
 4 Die Bewerber und Gesuchsteller erhalten im Anschluss an das Anhörungsverfah-
 
-ren Gelegenheit, ihre Bewerbungen und Gesuche zu ändern. Das Bundesamt bestimmt die entsprechende Frist.
+ren Gelegenheit, ihre Bewerbungen und Gesuche zu ändern. Das Bundesamt
+bestimmt die entsprechende Frist.
 
 4. Abschnitt: Meldepflichtige Beteiligungsveränderungen
 Art. 9
@@ -228,9 +235,12 @@ Art. 10
 tern um Gebührenanteile.
 2 Gebührenanteile können an einen lokalen oder regionalen Veranstalter im Umfang
 
-von höchstens einem Viertel der Betriebskosten ausgerichtet werden; wird das Programm ohne Werbung finanziert, kann der Gebührenanteil bis zur Hälfte der Betriebskosten angehoben werden. Die Beiträge werden jeweils für die Dauer eines
+von höchstens einem Viertel der Betriebskosten ausgerichtet werden; wird das Programm ohne Werbung finanziert, kann der Gebührenanteil bis zur Hälfte der
+Betriebskosten angehoben werden. Die Beiträge werden jeweils für die Dauer eines
 Jahres gesprochen und können erneuert werden.
-3 Die Finanzierung wird in der Regel als ausreichend erachtet, wenn das Versorgungsgebiet für ein Radioprogramm mindestens 150 000, für ein Fernsehprogramm
+3 Die Finanzierung wird in der Regel als ausreichend erachtet, wenn das Versor-
+
+gungsgebiet für ein Radioprogramm mindestens 150 000, für ein Fernsehprogramm
 mindestens 250 000 Einwohner ab 15 Jahren umfasst.
 4 Ein besonderes öffentliches Interesse am Programm eines lokalen oder regionalen
 
@@ -278,7 +288,10 @@ Kennzeichnung und Einfügung der Werbung
 
 1 Werbung muss durch ein besonderes akustisches oder optisches Erkennungssignal
 
-von den anderen Programmteilen getrennt sein; Beginn und Ende müssen klar gekennzeichnet sein. In sich geschlossene Werbesendungen im Fernsehen, welche länger als 60 Sekunden dauern, müssen durchgehend als Werbung gekennzeichnet sein.
+von den anderen Programmteilen getrennt sein; Beginn und Ende müssen klar
+gekennzeichnet sein. In sich geschlossene Werbesendungen im Fernsehen, welche
+länger als 60 Sekunden dauern, müssen durchgehend als Werbung gekennzeichnet
+sein.
 2 Bei der Übertragung von Anlässen, die Pausen enthalten, ist Werbung in den Pausen erlaubt.
 3 In der Werbung lokaler oder regionaler Radioveranstalter, deren Versorgungsge-
 
@@ -300,7 +313,7 @@ täglichen Sendezeit nicht überschreiten. Die Dauer der ausgestrahlten Verkaufs
 b.
 
 In den Programmen der anderen Veranstalter von Radio- und Fernsehprogrammen darf die Werbedauer 15 Prozent der täglichen Sendezeit nicht
-überschreiten. Wird Werbung in der Form von Verkaufssendungen betrieben, darf dieser Prozentsatz auf 20 Prozent angehoben werden; in keinem
+überschreiten. Wird Werbung in der Form von Verkaufssendungen betrie-
 
 Eingefügt durch Ziff. I der V vom 27. Juni 2001, in Kraft seit 1. Aug. 2001
 (AS 2001 1680).
@@ -311,6 +324,7 @@ Eingefügt durch Ziff. I der V vom 27. Juni 2001, in Kraft seit 1. Aug. 2001
 
 Fernmeldeverkehr
 
+ben, darf dieser Prozentsatz auf 20 Prozent angehoben werden; in keinem
 Fall darf aber die Dauer der Spotwerbung 15 Prozent und die Dauer der
 Verkaufssendungen eine Stunde am Tag überschreiten.
 c.
@@ -318,6 +332,7 @@ c.
 Innerhalb einer Stunde dürfen höchstens zwölf Minuten Spotwerbung ausgestrahlt werden.
 
 2 In Darbietungen und Informationen, die in vergleichbarer Weise wie Radio- und
+
 Fernsehprogramme aufbereitet sind, darf der Anteil der Werbung am ausgestrahlten
 Gesamtangebot, beziehungsweise an der Sendezeit, täglich höchstens 15 Prozent
 betragen.
@@ -370,23 +385,29 @@ verboten.
 Art. 16
 1 Als Sponsern gilt die Beteiligung einer natürlichen oder juristischen Person, die an
 
-der Veranstaltung von Radio- oder Fernsehprogrammen oder an der Produktion audiovisueller Werke nicht beteiligt ist, an der direkten oder indirekten Finanzierung
-einer Sendung, um den Namen, die Marke oder das Erscheinungsbild der Person zu
-fördern.
+der Veranstaltung von Radio- oder Fernsehprogrammen oder an der Produktion
+audiovisueller Werke nicht beteiligt ist, an der direkten oder indirekten Finanzierung
+
 6
 
 Radio und Fernsehen – V
 
 784.401
 
+einer Sendung, um den Namen, die Marke oder das Erscheinungsbild der Person zu
+fördern.
 2 Für Inhalte und zeitliche Ansetzung von gesponserten Sendungen trägt der Veranstalter die alleinige Verantwortung.
 
 4. Abschnitt: Finanzhilfen
 Art. 17
-1 Das Bundesamt entscheidet über Gesuche um Finanzhilfe. Die Gesuche sind jeweils bis Ende März einzureichen.
+1 Das
+
+Bundesamt entscheidet über Gesuche um Finanzhilfe. Die Gesuche sind
+jeweils bis Ende März einzureichen.
 2 Finanzhilfen können für die Herstellung und Verbreitung von Programmen oder
 
-Sendungen auf internationaler Ebene sowie für die Mitwirkung eines nach dem Gesetz konzessionierten Veranstalters an internationalen Gemeinschaftsprogrammen
+Sendungen auf internationaler Ebene sowie für die Mitwirkung eines nach dem
+Gesetz konzessionierten Veranstalters an internationalen Gemeinschaftsprogrammen
 gewährt werden.
 3 Ein besonderes öffentliches Interesse an der Veranstaltung solcher Programme
 
@@ -433,33 +454,38 @@ Bekanntgabe des Endes der Gefahr.
 
 a.
 
-die nach Bundesrecht für die Alarmierung der Bevölkerung zuständigen Behörden und Dienststellen, namentlich die Informationszentrale der Bundeskanzlei und die Nationale Alarmzentrale (NAZ);
-
-b.
-
-die Kommandos der kantonalen Polizeikorps, Krisen- und Katastrophenstäbe.
+die nach Bundesrecht für die Alarmierung der Bevölkerung zuständigen
+Behörden und Dienststellen, namentlich die Informationszentrale der Bundeskanzlei und die Nationale Alarmzentrale (NAZ);
 
 7
 
 784.401
 
+b.
+
 Fernmeldeverkehr
 
+die Kommandos der kantonalen Polizeikorps, Krisen- und Katastrophenstäbe.
+
 3 Sämtliche Veranstalter, deren Versorgungsgebiet von der Gefahr bedroht oder vom
+
 Schadenereignis betroffen ist, sind während ihrer Sendezeit verpflichtet, Alarmmeldungen zu verbreiten. Ausgenommen sind die Veranstalter internationaler Radiound Fernsehprogramme. Die alarmierende Behörde oder Dienststelle sorgt dafür,
 dass alle verbreitungspflichtigen Veranstalter rechtzeitig und vollständig orientiert
 werden.
 4 Die Veranstalter sind verpflichtet, auf Probealarme hinzuweisen und Fehlalarme zu
+
 berichtigen. Die zuständige Behörde übermittelt den Veranstaltern die vollständigen
 Informationen rechtzeitig.
-
 Art. 19
 
 Dringliche polizeiliche Bekanntmachungen
 
-1 Als dringlich gelten polizeiliche Bekanntmachungen, deren Verbreitung durch Ra-
+1 Als
 
-dio und Fernsehen für die Aufrechterhaltung der öffentlichen Ordnung und Sicherheit oder für die Sicherheit von Personen unumgänglich ist.
+dringlich gelten polizeiliche Bekanntmachungen, deren Verbreitung durch
+Radio und Fernsehen für die Aufrechterhaltung der öffentlichen Ordnung und
+Sicherheit oder für die Sicherheit von Personen unumgänglich ist.
+
 2 Die Verbreitung dringlicher polizeilicher Bekanntmachungen können anordnen:
 
 a.
@@ -487,29 +513,35 @@ chen Ereignissen in ihren Programmen abgeschlossen haben, müssen anderen Verans
 notwendig ist, um die wichtigsten Elemente des Ereignisses zu vermitteln. Die
 Kurzberichterstattung soll in der Regel höchstens drei Minuten dauern.
 3 Erstreckt sich ein öffentliches Ereignis, das aus mehreren Teilen oder gleichartigen
+
 Veranstaltungen besteht, über höchstens 24 Stunden, so bezieht sich der Anspruch
 auf die Kurzberichterstattung nicht auf jeden Teil des Ereignisses, sondern nur auf
-seine Gesamtheit. Erstreckt sich das öffentliche Ereignis über mehr als
-24 Stunden, so bezieht sich der Anspruch auf Kurzberichterstattung auf die tägliche
-Anfertigung und Verbreitung eines Kurzberichts.
-4 Der Veranstalter, der das Recht auf die exklusive Wiedergabe von öffentlichen Ereignissen in seinen Programmen besitzt, kann von den anderen Veranstaltern eine
-Entschädigung in der Höhe der ihm aus der Überlassung seiner Aufzeichnungen erwachsenen zusätzlichen Kosten fordern.
+seine Gesamtheit. Erstreckt sich das öffentliche Ereignis über mehr als 24 Stunden,
+so bezieht sich der Anspruch auf Kurzberichterstattung auf die tägliche Anfertigung
+und Verbreitung eines Kurzberichts.
 
 8
 
 Radio und Fernsehen – V
 
-Art. 20a3
-
 784.401
+
+4 Der Veranstalter, der das Recht auf die exklusive Wiedergabe von öffentlichen
+
+Ereignissen in seinen Programmen besitzt, kann von den anderen Veranstaltern eine
+Entschädigung in der Höhe der ihm aus der Überlassung seiner Aufzeichnungen
+erwachsenen zusätzlichen Kosten fordern.
+Art. 20a3
 
 Ereignisse von erheblicher gesellschaftlicher Bedeutung
 
 1 Fernsehveranstalter, die zur Übertragung eines Ereignisses von erheblicher gesell-
 
-schaftlicher Bedeutung einen Exklusivvertrag abgeschlossen haben und dadurch einem wesentlichen Teil der Allgemeinheit die Möglichkeit nehmen, das Ereignis im
+schaftlicher Bedeutung einen Exklusivvertrag abgeschlossen haben und dadurch
+einem wesentlichen Teil der Allgemeinheit die Möglichkeit nehmen, das Ereignis im
 frei zugänglichen Fernsehen als direkte Teil- oder Gesamtberichterstattung oder,
-sofern im öffentlichen Interesse erforderlich und angemessen, als zeitversetzte Teiloder Gesamtberichterstattung zu empfangen, müssen das Übertragungssignal zu angemessenen Bedingungen einem oder mehreren Veranstaltern überlassen, welche
+sofern im öffentlichen Interesse erforderlich und angemessen, als zeitversetzte Teiloder Gesamtberichterstattung zu empfangen, müssen das Übertragungssignal zu
+angemessenen Bedingungen einem oder mehreren Veranstaltern überlassen, welche
 das Ereignis unter den genannten Voraussetzungen der Allgemeinheit zugänglich
 machen.
 2 Das Departement führt im Anhang zu dieser Verordnung eine Liste internationaler
@@ -524,26 +556,26 @@ den interessierten Kreisen durch.
 von den Vertragsstaaten des Europäischen Übereinkommens vom 5. Mai
 19894 über das grenzüberschreitende Fernsehen geführten Listen sind für die
 schweizerischen Veranstalter hinsichtlich des Empfangs im betreffenden Staat verbindlich. Die Listen können beim Bundesamt bezogen werden.
-Art. 215
+Art. 20b5
 
-2. Titel: Weiterverbreitung
-1. Kapitel: Allgemeine Bestimmungen
-Art. 22
+Filmförderung
 
-Konzessionsgesuch und Zuständigkeit
-
-1 Das Bundesamt erteilt die Weiterverbreitungskonzessionen.
-2 Wer eine Konzession erwerben will, muss beim Bundesamt ein schriftliches Ge-
-
-such einreichen und alle Angaben machen, die für die Prüfung des Gesuches erforderlich sind.
+Verpflichtet die Konzession einen Veranstalter zu einer Filmförderungsabgabe nach
+Artikel 31 Absatz 2 Buchstabe e des Gesetzes, so ist diese dem Bundesamt für Kultur zu entrichten. Die Verwendung der Abgabe richtet sich nach Artikel 15 Absätze 2 und 3 des Filmgesetzes vom 14. Dezember 20016.
+Art. 217
 
 3
 4
 5
+6
+7
 
 Eingefügt durch Ziff. I der V vom 23. Juni 1999, in Kraft seit 1. Aug. 1999
 (AS 1999 1845).
 SR 0.784.405
+Eingefügt durch Art. 20 der Filmverordnung vom 3. Juli 2002, in Kraft seit 1. Aug. 2002
+(SR 443.11).
+SR 443.1
 Aufgehoben durch Ziff. I der V vom 23. Juni 1999 (AS 1999 1845).
 
 9
@@ -552,16 +584,29 @@ Aufgehoben durch Ziff. I der V vom 23. Juni 1999 (AS 1999 1845).
 
 Fernmeldeverkehr
 
-Art. 236
+2. Titel: Weiterverbreitung
+1. Kapitel: Allgemeine Bestimmungen
+Art. 22
+
+Konzessionsgesuch und Zuständigkeit
+
+1 Das Bundesamt erteilt die Weiterverbreitungskonzessionen.
+2 Wer
+
+eine Konzession erwerben will, muss beim Bundesamt ein schriftliches
+Gesuch einreichen und alle Angaben machen, die für die Prüfung des Gesuches
+erforderlich sind.
+Art. 238
+
 Art. 24
 
 Verbreitungs- und Weiterverbreitungspflicht, Unterbrechung
-von Programmen und Einschränkungen der Weiterverbreitung7
+von Programmen und Einschränkungen der Weiterverbreitung9
 
 Das Bundesamt erlässt die Verfügungen betreffend die Verbreitungspflicht und die
-Unterbrechung von Programmen im Sinne von Artikel 47 des Gesetzes sowie betreffend die Ausnahmen von der Weiterverbreitungspflicht im Sinne von Artikel 42
-Absatz 3 des Gesetzes. Es trifft die Massnahmen im Sinne von Artikel 48 Absatz 2
-des Gesetzes.8
+Unterbrechung von Programmen im Sinne von Artikel 47 des Gesetzes sowie
+betreffend die Ausnahmen von der Weiterverbreitungspflicht im Sinne von Artikel 42 Absatz 3 des Gesetzes. Es trifft die Massnahmen im Sinne von Artikel 48
+Absatz 2 des Gesetzes.10
 
 2. Kapitel: Weiterverbreitung über Leitungen
 Art. 25
@@ -577,6 +622,12 @@ stischer Tragweite verbreiten, sofern sich diese auf die reine Wiedergabe von Da
 (Bezeichnungen, Messdaten, Orte, Zeiten) beschränken und er für deren Verbreitung
 kein Entgelt entgegennimmt.
 3 Als Informationen von geringer publizistischer Tragweite gelten:
+
+8
+9
+10
+
+10
 
 a.
 
@@ -597,6 +648,13 @@ Notfallnummern;
 e.
 
 Hinweise auf Dienstleistungen der öffentlichen Verwaltung;
+Aufgehoben durch Ziff. I der V vom 23. Juni 1999 (AS 1999 1845).
+Fassung gemäss Ziff. I der V vom 23. Juni 1999, in Kraft seit 1. Aug. 1999
+(AS 1999 1845).
+Satz eingefügt durch Ziff. I der V vom 23. Juni 1999, in Kraft seit 1. Aug. 1999
+(AS 1999 1845).
+
+Radio und Fernsehen – V
 
 f.
 
@@ -606,28 +664,13 @@ g.
 
 Fahrzeiten der öffentlichen Verkehrsmittel.
 
+784.401
+
 4 Steuert ein Konzessionär die Kanalbelegung in den Empfangsgeräten, so verbreitet
 
 er die Programme nach Artikel 42 Absatz 2 des Gesetzes innerhalb der ersten zwanzig Programmplätze weiter. Die sprachregionalen Programme der SRG verbreitet er
 auf den ersten Programmplätzen weiter.
-
-6
-7
-8
-
-10
-
-Aufgehoben durch Ziff. I der V vom 23. Juni 1999 (AS 1999 1845).
-Fassung gemäss Ziff. I der V vom 23. Juni 1999, in Kraft seit 1. Aug. 1999
-(AS 1999 1845).
-Satz eingefügt durch Ziff. I der V vom 23. Juni 1999, in Kraft seit 1. Aug. 1999
-(AS 1999 1845).
-
-Radio und Fernsehen – V
-
-Art. 25a9
-
-784.401
+Art. 25a11
 
 Dauer der Konzession
 
@@ -636,7 +679,8 @@ Art. 26
 
 Anschluss
 
-Als ein Anschluss (Teilnehmeranschluss) im Sinne von Artikel 39 Absatz 2 des Gesetzes zählen:
+Als ein Anschluss (Teilnehmeranschluss) im Sinne von Artikel 39 Absatz 2 des
+Gesetzes zählen:
 a.
 
 alle Anschlüsse in einer Wohnung oder einem Studio;
@@ -652,23 +696,20 @@ von Spitälern, Anstalten, Heimen sowie auf Campingplätzen.
 
 Art. 27
 
-Mindestangebot an Programmen10
+Mindestangebot an Programmen12
 
-1 Soweit Artikel 42 Absatz 2 des Gesetzes die Weiterverbreitung von Radioprogram-
-
-men betrifft, erstreckt sich die Weiterverbreitungspflicht allein auf die im UKWFrequenzbereich verbreiteten Radioprogramme.
+1 Soweit Artikel 42 Absatz 2 des Gesetzes die Weiterverbreitung von Radioprogrammen betrifft, erstreckt sich die Weiterverbreitungspflicht allein auf die im UKWFrequenzbereich verbreiteten Radioprogramme.
 2 Die Weiterverbreitungspflicht nach Artikel 42 Absatz 2 des Gesetzes erstreckt sich
 
-nicht auf Programme, welche hauptsächlich aus Teilen anderer Programme bestehen, die ihrerseits dieser Pflicht unterstehen.11
+nicht auf Programme, welche hauptsächlich aus Teilen anderer Programme bestehen, die ihrerseits dieser Pflicht unterstehen.13
 
 3. Kapitel: Drahtlose terrestrische Weiterverbreitung
 Art. 28
 Die Konzession legt fest:
 
-9
-10
 11
 12
+13
 
 a.
 
@@ -679,10 +720,20 @@ b.
 
 die Höhe des Antennenschwerpunktes über Boden;
 
-c.12
+Eingefügt durch Ziff. I der V vom 23. Juni 1999, in Kraft seit 1. Aug. 1999
+(AS 1999 1845).
+Fassung gemäss Ziff. I der V vom 27. Juni 2001, in Kraft seit 1. Aug. 2001
+(AS 2001 1680).
+Eingefügt durch Ziff. I der V vom 27. Juni 2001, in Kraft seit 1. Aug. 2001
+(AS 2001 1680).
 
-die nominellen Sendefrequenzen oder die Sendekanäle;
+11
 
+784.401
+
+Fernmeldeverkehr
+
+c.14 die nominellen Sendefrequenzen oder die Sendekanäle;
 d.
 
 die Senderausgangsleistung;
@@ -690,21 +741,6 @@ die Senderausgangsleistung;
 e.
 
 die Marke und die Typenbezeichnung der Übertragungseinrichtung;
-
-Eingefügt durch Ziff. I der V vom 23. Juni 199-9, in Kraft seit 1. Aug. 1999
-(AS 1999 1845).
-Fassung gemäss Ziff. I der V vom 27. Juni 2001, in Kraft seit 1. Aug. 2001
-(AS 2001 1680).
-Eingefügt durch Ziff. I der V vom 27. Juni 2001, in Kraft seit 1. Aug. 2001
-(AS 2001 1680).
-Fassung gemäss Ziff. I der V vom 23. Juni 1999, in Kraft seit 1. Aug. 1999
-(AS 1999 1845).
-
-11
-
-784.401
-
-Fernmeldeverkehr
 
 f.
 
@@ -718,7 +754,7 @@ h.
 
 weitere betriebliche Auflagen.
 
-Art. 28a13
+Art. 28a15
 
 Dauer der Konzession
 
@@ -738,7 +774,8 @@ genehmigt.
 Bundesamt für das Erstellen und das Nachführen des Katasters kostenlos Auskunft
 zu erteilen und folgende Informationen und Unterlagen beizubringen:
 
-13
+14
+15
 
 12
 
@@ -766,6 +803,13 @@ f.
 
 Anzahl der Kanäle, die für die analoge Übertragung von Fernsehprogrammen vorgesehen sind;
 
+Fassung gemäss Ziff. I der V vom 23. Juni 1999, in Kraft seit 1. Aug. 1999
+(AS 1999 1845).
+Eingefügt durch Ziff. I der V vom 23. Juni 1999, in Kraft seit 1. Aug. 1999
+(AS 1999 1845).
+
+Radio und Fernsehen – V
+
 g.
 
 Kapazität, welche für die digitale Übertragung zur Verfügung steht;
@@ -774,36 +818,34 @@ h.
 
 Liste der analog erstverbreiteten Radio- und Fernsehprogramme;
 
+784.401
+
 i.
 
 Liste der analog weiterverbreiteten Radio- und Fernsehprogramme;
 
 k.
 
-Liste der digital erstverbreiteten Radio- und Fernsehprogramme unter Angabe der jeweiligen Übertragungsrate.
-
-Eingefügt durch Ziff. I der V vom 23. Juni 1999, in Kraft seit 1. Aug. 1999
-(AS 1999 1845).
-
-Radio und Fernsehen – V
+Liste der digital erstverbreiteten Radio- und Fernsehprogramme unter
+Angabe der jeweiligen Übertragungsrate.
 
 l.
 
-784.401
+Liste der digital weiterverbreiteten Radio- und Fernsehprogramme unter
+Angabe der jeweiligen Übertragungsrate;
 
-Liste der digital weiterverbreiteten Radio- und Fernsehprogramme unter Angabe der jeweiligen Übertragungsrate;
-
-m.14 bezüglich sämtlicher Programme: die jeweilige Bezugsquelle;
-n.15 bezüglich derjenigen Programme, welche über interregionale Verbindungsleitungen zugeführt werden: Angabe des Betreibers der Verbindungsleitung,
+m.16 bezüglich sämtlicher Programme: die jeweilige Bezugsquelle;
+n.17 bezüglich derjenigen Programme, welche über interregionale Verbindungsleitungen zugeführt werden: Angabe des Betreibers der Verbindungsleitung,
 der Signallieferanten und der Signalbezugsorte;
-o.16 Bandbreite, welche für die Rückwärtsübertragung reserviert ist;
-p.17 die Modalitäten der Zugangsberechtigung zu verschlüsselten Programmen;
-q.18 Vorkehren, welche geeignet sind, die Programmplatzierung (Art. 42 Abs. 6
+o.18 Bandbreite, welche für die Rückwärtsübertragung reserviert ist;
+p.19 die Modalitäten der Zugangsberechtigung zu verschlüsselten Programmen;
+q.20 Vorkehren, welche geeignet sind, die Programmplatzierung (Art. 42 Abs. 6
 des Gesetzes) oder die Programmauswahl (Art. 42 Abs. 7 des Gesetzes) zu
 beeinflussen.
-5 Das Departement kann die Aufnahme weiterer Informationen in den Kataster an-
+5 Das
 
-ordnen, wenn die technische Entwicklung dies erfordert.
+Departement kann die Aufnahme weiterer Informationen in den Kataster
+anordnen, wenn die technische Entwicklung dies erfordert.
 
 2. Kapitel: Konzessionsabgaben
 Art. 30
@@ -812,7 +854,8 @@ Veranstalter
 
 1 Die Konzessionsabgabe der Veranstalter beträgt pro Kalenderjahr ein halbes Pro-
 
-zent der 500 000 Franken übersteigenden Brutto-Werbeeinnahmen. Wird die Abgabe lediglich für einen Teil des Jahres geschuldet, wird der Freibetrag verhältnismässig gekürzt.
+zent der 500 000 Franken übersteigenden Brutto-Werbeeinnahmen. Wird die
+Abgabe lediglich für einen Teil des Jahres geschuldet, wird der Freibetrag verhältnismässig gekürzt.
 2 Die Abgabe wird aufgrund der im vorangegangenen Kalenderjahr erzielten Brutto-
 
 Werbeeinnahmen erhoben.
@@ -821,17 +864,11 @@ Werbeeinnahmen erhoben.
 anschlag budgetierten Butto-Werbeeinnahmen. Erweist sich der Betrag der Abgabe
 nach Prüfung der Jahresrechnung als zu hoch oder zu niedrig, wird eine allfällige
 Rückvergütung oder ein Nachbezug verfügt.
-4 Erlischt die Konzession, wird die Konzessionsabgabe für das Jahr der Einstellung
-
-des Sendebetriebes und das vorangegangene Kalenderjahr aufgrund der in diesen
-Jahren erzielten Brutto-Werbeeinnahmen berechnet. Erweist sich der bis zur Einstellung des Sendebetriebs erhobene Betrag als zu hoch oder zu niedrig, wird eine
-Rückvergütung beziehungsweise ein Nachbezug verfügt.
-
-14
-15
 16
 17
 18
+19
+20
 
 Eingefügt durch Ziff. I der V vom 23. Juni 1999, in Kraft seit 1. Aug. 1999
 (AS 1999 1845).
@@ -850,7 +887,14 @@ Eingefügt durch Ziff. I der V vom 23. Juni 1999, in Kraft seit 1. Aug. 1999
 
 Fernmeldeverkehr
 
-5 Als absetzbare Rabatte im Sinne von Artikel 50 Absatz 2 des Gesetzes gelten einzig die Mengenrabatte, die der Veranstalter den Werbekunden nach Massgabe seiner
+4 Erlischt die Konzession, wird die Konzessionsabgabe für das Jahr der Einstellung
+
+des Sendebetriebes und das vorangegangene Kalenderjahr aufgrund der in diesen
+Jahren erzielten Brutto-Werbeeinnahmen berechnet. Erweist sich der bis zur Einstellung des Sendebetriebs erhobene Betrag als zu hoch oder zu niedrig, wird eine
+Rückvergütung beziehungsweise ein Nachbezug verfügt.
+5 Als absetzbare Rabatte im Sinne von Artikel 50 Absatz 2 des Gesetzes gelten ein-
+
+zig die Mengenrabatte, die der Veranstalter den Werbekunden nach Massgabe seiner
 Werbetarife gewährt.
 6 Das Bundesamt erlässt die Abgabeverfügung.
 
@@ -861,10 +905,12 @@ Inhaber einer Konzession für die Weiterverbreitung über Leitungen
 1 Inhaber
 
 einer Konzession für die Weiterverbreitung über Leitungen entrichten
-jährlich eine Konzessionsabgabe von 1 Franken pro Anschluss. Stichtag für die Berechnung ist jeweils der 1. Januar des Rechnungsjahres oder der Tag der Betriebsaufnahme.
-2 Für das Jahr, in welchem die Konzession erlischt, wird eine Berichtigung pro rata
-verfügt.
+jährlich eine Konzessionsabgabe von 1 Franken pro Anschluss. Stichtag für die
+Berechnung ist jeweils der 1. Januar des Rechnungsjahres oder der Tag der Betriebsaufnahme.
 
+2 Für das Jahr, in welchem die Konzession erlischt, wird eine Berichtigung pro rata
+
+verfügt.
 Art. 32
 
 Inhaber einer Konzession für die drahtlos-terrestrische
@@ -874,27 +920,35 @@ Weiterverbreitung
 
 ten jährlich eine Konzessionsabgabe von einem halben Prozent ihrer Einnahmen aus
 der Weiterverbreitung.
-2 Die Abgabe wird aufgrund der im vorangegangenen Kalenderjahr erzielten Einnahmen aus der Weiterverbreitung erhoben.
+2 Die Abgabe wird aufgrund der im vorangegangenen Kalenderjahr erzielten Ein-
+
+nahmen aus der Weiterverbreitung erhoben.
 3 Im ersten Betriebsjahr des Weiterverbreiters wird die Abgabe aufgrund der im
+
 Voranschlag budgetierten Einnahmen aus der Weiterverbreitung erhoben. Erweist
-sich der erhobene Betrag als zu hoch oder zu niedrig, wird eine Rückvergütung beziehungsweise ein Nachbezug verfügt.
+sich der erhobene Betrag als zu hoch oder zu niedrig, wird eine Rückvergütung
+beziehungsweise ein Nachbezug verfügt.
 4 Erlischt die Konzession, wird die Abgabe für das Jahr der Einstellung des Betrie-
 
 bes und das vorangegangene Kalenderjahr aufgrund der in diesen Jahren erzielten
-Einnahmen aus der Weiterverbreitung berechnet. Erweist sich der bis zur Einstellung des Betriebes für diese Periode erhobene Betrag als zu hoch oder als zu niedrig, wird eine Rückvergütung beziehungsweise ein Nachbezug verfügt.
+Einnahmen aus der Weiterverbreitung berechnet. Erweist sich der bis zur Einstellung des Betriebes für diese Periode erhobene Betrag als zu hoch oder als zu niedrig,
+wird eine Rückvergütung beziehungsweise ein Nachbezug verfügt.
 Art. 33
 
 Befreiung von der Konzessionsabgabe
 
 Von der Abgabepflicht befreit sind Inhaber von Weiterverbreitungskonzessionen in
 Regionen mit einer Bevölkerungsdichte von weniger als 100 Einwohnern pro Quadratkilometer, wenn:
+a.
 
 14
 
-a.
-
 sie nicht mehr als 200 Teilnehmeranschlüsse im Sinne von Artikel 26 über
 Leitungen bedienen;
+
+784.401
+
+Radio und Fernsehen – V
 
 b.
 
@@ -905,10 +959,6 @@ c.
 
 im Bedienungsgebiet, das sie ohne öffentlichen Versorgungsauftrag drahtlos-terrestrisch bedienen, nicht mehr als 200 Anmeldungen für den Empfang
 von Radio- und Fernsehprogrammen erfolgt sind.
-
-784.401
-
-Radio und Fernsehen – V
 
 Art. 34
 
@@ -931,27 +981,29 @@ Gesuchen um Konzessionsänderung, für die Einschränkung, die Suspendierung, de
 Widerruf oder den Entzug der Konzession sowie für die Behandlung von Gesuchen
 um Erteilung von Genehmigungen in den Fällen, die durch das Gesetz, diese Verordnung oder die Konzessionen vorgeschrieben sind, beträgt bei:
 a.
-b.
-c.
 
 Dauerveranstaltungen und Versuche mit neuen
 Technologien
 
 500–10 000 Franken
 
+b.
+
 Veranstaltungen von kurzer Dauer und
 Weiterverbreitungskonzessionen
 
 200– 5 000 Franken
+
+c.
 
 Verfügungen in den Bereichen Verbreitung,
 Weiterverbreitung und Aufsicht
 
 200– 5 000 Franken
 
-2 Bei der Festsetzung der Gebühr berücksichtigt die Behörde die Bedeutung des Ge-
+2 Bei der Festsetzung der Gebühr berücksichtigt die Behörde die Bedeutung des
 
-schäfts und den Aufwand für dessen Erledigung.
+Geschäfts und den Aufwand für dessen Erledigung.
 Art. 36
 
 Gebühren für die Weiterverbreitung über Leitungen
@@ -964,13 +1016,21 @@ eine monatliche Gebühr von 10 Franken je versorgte Gemeinde;
 
 b.
 
-eine monatliche Gebühr von 8 Franken je 500 Teilnehmeranschlüsse oder einen Bruchteil davon.
+eine monatliche Gebühr von 8 Franken je 500 Teilnehmeranschlüsse oder
+einen Bruchteil davon.
 
 2 Die
 
 Gebührenpflicht beginnt am ersten Tag des Monats, der auf die Konzessionserteilung folgt, und endet am letzten Tag des Monats, in dem die Konzession
 erlischt.
+
+15
+
+784.401
+
 Art. 37
+
+Fernmeldeverkehr
 
 Gebühren für Auskünfte und Nachforschungen
 
@@ -981,13 +1041,6 @@ oder sonstige der Öffentlichkeit zugängliche Akten beträgt 20 Franken.
 
 weiteren Datenbanken des Bundesamtes beträgt je nach Aufwand und Datenträger
 20–200 Franken.
-
-15
-
-784.401
-
-Fernmeldeverkehr
-
 3 Die Gebühr für die Erteilung umfangreicher Auskünfte sowie für Nachforschungen
 
 in Akten und Datenbanken des Bundesamtes beträgt 35 Franken je halbe Stunde und
@@ -1018,14 +1071,21 @@ Art. 40
 
 Verjährung
 
-1 Die Verjährungsfrist für Abgabeforderungen und
+1 Die
 
-Rückerstattungsansprüche beträgt fünf Jahre. Sie beginnt mit der Fälligkeit der Abgabeforderung oder mit dem
+Verjährungsfrist für Abgabeforderungen und Rückerstattungsansprüche
+beträgt fünf Jahre. Sie beginnt mit der Fälligkeit der Abgabeforderung oder mit dem
 Entstehen des Rückerstattungsanspruchs.
 
 2 Die Verjährung wird durch jede Verwaltungshandlung unterbrochen, mit der die
 
 Abgaben- oder Gebührenforderung beim Pflichtigen geltend gemacht wird.
+
+16
+
+Radio und Fernsehen – V
+
+784.401
 
 4. Titel: Empfang von Radio und Fernsehprogrammen
 1. Kapitel: Meldepflicht
@@ -1038,20 +1098,9 @@ Inhalt
 muss dies der Inkassostelle melden. Als Empfangsgeräte gelten alle Geräte, die zum
 privaten oder gewerblichen Empfang von Radio- und Fernsehprogrammen oder in
 vergleichbarer Weise aufbereiteten Darbietungen und Informationen geeignet sind.
-2 Änderungen der meldepflichtigen Sachverhalte sind schriftlich zu melden.19
-
-19
-
-16
-
-Fassung gemäss Ziff. I der V vom 27. Juni 2001, in Kraft seit 1. Aug. 2001
-(AS 2001 1680).
-
-Radio und Fernsehen – V
+2 Änderungen der meldepflichtigen Sachverhalte sind schriftlich zu melden.21
 
 Art. 42
-
-784.401
 
 Privater und gewerblicher Empfang
 
@@ -1073,32 +1122,30 @@ a.
 Personen mit Wohnsitz im Ausland, die sich höchstens drei Monate in der
 Schweiz aufhalten;
 
-b.20 Bewohner und Bewohnerinnen von Pflegeheimen, die in einem Grad pflegebedürftig sind, welcher der dritten und vierten Pflegebedarfsstufe nach den
-Artikeln 9 Absatz 4 und 9a Absatz 2 der Krankenpflege-Leistungsverordnung vom 29. September 199521 entspricht;
-c.–d. ... 22
+b.22 Bewohner und Bewohnerinnen von Pflegeheimen, die in einem Grad pflegebedürftig sind, welcher der dritten und vierten Pflegebedarfsstufe nach den
+Artikeln 9 Absatz 4 und 9a Absatz 2 der Krankenpflege-Leistungsverordnung vom 29. September 199523 entspricht;
+c.–d. ... 24
 e.
 
 Bundesbehörden für den Empfang von Radio- und Fernsehprogrammen in
 Dienst- und Aufenthaltsräumen;
 
-f.23 diplomatische Vertretungen, ständige Missionen und konsularische Posten
+f.25 diplomatische Vertretungen, ständige Missionen und konsularische Posten
 sowie internationale Organisationen, welche mit dem Bund ein Sitzabkommen abgeschlossen haben;
-g.24 das diplomatische, administrative und technische Personal der diplomatischen Vertretungen, ständigen Missionen und konsularischen Posten, das
-die schweizerische Staatsangehörigkeit nicht besitzt.
 
-20
 21
 22
 23
 24
+25
 
+Fassung gemäss Ziff. I der V vom 27. Juni 2001, in Kraft seit 1. Aug. 2001
+(AS 2001 1680).
 Fassung gemäss Ziff. I der V vom 27. Juni 2001, in Kraft seit 1. Aug. 2001
 (AS 2001 1680).
 SR 832.112.31
 Aufgehoben durch Ziff. I der V vom 27. Juni 2001 (AS 2001 1680).
 Fassung gemäss Ziff. I der V vom 23. Juni 1999, in Kraft seit 1. Aug. 1999
-(AS 1999 1845).
-Eingefügt durch Ziff. I der V vom 23. Juni 1999, in Kraft seit 1. Aug. 1999
 (AS 1999 1845).
 
 17
@@ -1106,6 +1153,9 @@ Eingefügt durch Ziff. I der V vom 23. Juni 1999, in Kraft seit 1. Aug. 1999
 784.401
 
 Fernmeldeverkehr
+
+g.26 das diplomatische, administrative und technische Personal der diplomatischen Vertretungen, ständigen Missionen und konsularischen Posten, das
+die schweizerische Staatsangehörigkeit nicht besitzt.
 
 2. Kapitel: Gebührenpflicht
 Art. 44
@@ -1128,15 +1178,15 @@ für den gewerblichen Fernsehempfang
 13.20
 17.45
 22.—
-29.10.25
+29.10.27
 
 2 Die Gebührenpflicht beginnt am ersten Tag des Monats nach der Vorbereitung
 
 oder der Inbetriebnahme des Empfangsgerätes. Sie endet am letzten Tag des Monates, in dem die Einstellung des Betriebes mitgeteilt wird.
-3 ... 26
+3 ... 28
 4 Für
 
-jede erfolglose Mahnung kann die Inkassostelle von säumigen Gebührenpflichtigen eine kostendeckende pauschale Entschädigung fordern.27
+jede erfolglose Mahnung kann die Inkassostelle von säumigen Gebührenpflichtigen eine kostendeckende pauschale Entschädigung fordern.29
 
 Art. 45
 
@@ -1146,25 +1196,24 @@ Gebührenbefreiung
 
 bühr.
 2 Auf schriftliches Gesuch hin werden AHV- oder IV-Berechtigte, die Leistungen
-nach dem Bundesgesetz vom 19. März 196528 über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung erhalten, von der Gebührenpflicht
-befreit.29
-3 Wird das Gesuch gutgeheissen, endet die Gebührenpflicht am letzten Tag des Mo-
 
-nats, in dem das Gesuch um Gebührenbefreiung eingereicht worden ist.30
-4 Der Gesuchsteller hat der Inkassostelle einen rechtskräftigen Entscheid über den
+nach dem Bundesgesetz vom 19. März 196530 über Ergänzungsleistungen zur
+Alters-, Hinterlassenen- und Invalidenversicherung erhalten, von der Gebührenpflicht befreit.31
+3 Wird das Gesuch gutgeheissen, endet die Gebührenpflicht am letzten Tag des
+Monats, in dem das Gesuch um Gebührenbefreiung eingereicht worden ist.32
 
-Anspruch auf Ergänzungsleistung beizubringen.31
-
-25
 26
 27
 28
 29
 30
 31
+32
 
 18
 
+Eingefügt durch Ziff. I der V vom 23. Juni 1999, in Kraft seit 1. Aug. 1999
+(AS 1999 1845).
 Fassung gemäss Ziff. I der V vom 28. April 1999, in Kraft seit 1. Jan. 2000
 (AS 1999 2035).
 Aufgehoben durch Ziff. I der V vom 27. Juni 2001 (AS 2001 1680).
@@ -1175,26 +1224,27 @@ Fassung gemäss Ziff. I der V vom 27. Juni 2001, in Kraft seit 1. Aug. 2001
 (AS 2001 1680).
 Eingefügt durch Ziff. I der V vom 27. Juni 2001, in Kraft seit 1. Aug. 2001
 (AS 2001 1680).
-Eingefügt durch Ziff. I der V vom 27. Juni 2001, in Kraft seit 1. Aug. 2001
-(AS 2001 1680).
 
 Radio und Fernsehen – V
 
 784.401
 
-Art. 4632
+4 Der Gesuchsteller hat der Inkassostelle einen rechtskräftigen Entscheid über den
+
+Anspruch auf Ergänzungsleistung beizubringen.33
+Art. 4634
 Art. 47
 
 Nachforderung, Rückerstattung und Verjährung
 
 1 Hat die Inkassostelle die Empfangsgebühren nicht oder zu Unrecht in Rechnung
 
-gestellt oder hat sie diese falsch berechnet, fordert sie den Fehlbetrag nach oder erstattet ihn zurück.
-2 ...33
-
+gestellt oder hat sie diese falsch berechnet, fordert sie den Fehlbetrag nach oder
+erstattet ihn zurück.
+2 ...35
 3 Die Verjährungsfrist für Empfangsgebühren beginnt mit der Fälligkeit der Gebühr
 
-und beträgt fünf Jahre.34
+und beträgt fünf Jahre.36
 
 3. Kapitel: Erhebung der Empfangsgebühren
 Art. 48
@@ -1210,29 +1260,30 @@ a.
 
 die Bearbeitung der Meldungen;
 
-b.35 die Meldung von möglichen Verstössen gegen die Meldepflicht an das Bundesamt;
+b.37 die Meldung von möglichen Verstössen gegen die Meldepflicht an das Bundesamt;
 c.
 
 Verfügungen zur Erhebung von Empfangsgebühren;
 
-d.36 die Betreibung säumiger Melde- und Gebührenpflichtiger;
+d.38 die Betreibung säumiger Melde- und Gebührenpflichtiger;
 e.
 
 das Überweisen der Gebührenerträge an die SRG und an das Bundesamt.
 
 3 Die Einzelheiten des Leistungsauftrages und die Entschädigung der Stelle werden
 
-in einem Vertrag festgelegt, den das Departement mit der Inkassostelle schliesst.37
-4 Die Inkassostelle ist ermächtigt, Urheberrechtsentschädigungen im Auftrag der zu-
+in einem Vertrag festgelegt, den das Departement mit der Inkassostelle schliesst.39
 
-gelassenen Verwertungsgesellschaften einzuziehen. Die Einzelheiten werden in einem Vertrag zwischen der Inkassostelle und den Verwertungsgesellschaften festgelegt.
-32
 33
 34
 35
 36
 37
+38
+39
 
+Eingefügt durch Ziff. I der V vom 27. Juni 2001, in Kraft seit 1. Aug. 2001
+(AS 2001 1680).
 Aufgehoben durch Ziff. I der V vom 27. Juni 2001 (AS 2001 1680).
 Aufgehoben durch Ziff. I der V vom 27. Juni 2001 (AS 2001 1680).
 Eingefügt durch Ziff. I der V vom 23. Juni 1999, in Kraft seit 1. Aug. 1999
@@ -1248,19 +1299,29 @@ Fassung gemäss Ziff. I der V vom 27. Juni 2001, in Kraft seit 1. Aug. 2001
 
 784.401
 
-Art. 49
-
 Fernmeldeverkehr
+
+4 Die Inkassostelle ist
+
+ermächtigt, Urheberrechtsentschädigungen im Auftrag der
+zugelassenen Verwertungsgesellschaften einzuziehen. Die Einzelheiten werden in
+einem Vertrag zwischen der Inkassostelle und den Verwertungsgesellschaften festgelegt.
+Art. 49
 
 Zugriff auf Daten
 
 1 Die Datenbearbeitung der Inkassostelle und die Aufsicht über sie richtet sich nach
 
-den für Bundesorgane geltenden Bestimmungen des Bundesgesetzes über den Datenschutz38.
+den für Bundesorgane geltenden Bestimmungen des Bundesgesetzes über den
+Datenschutz40.
 2 Für punktuelle Kontrollen über die Einhaltung der Meldepflicht erteilen die kom-
 
-munalen und kantonalen Behörden dem Bundesamt oder der Inkassostelle auf Anfrage Auskunft über Namen und Wohnsitz oder Sitz von bei ihnen registrierten Personen.39
-3 Die Inkassostelle kann zum Zwecke des Einzugs von Urheberrechtsentschädigungen und von Gebühren für die drahtlose terrestrische Weiterverbreitung diejenigen
+munalen und kantonalen Behörden dem Bundesamt oder der Inkassostelle auf
+Anfrage Auskunft über Namen und Wohnsitz oder Sitz von bei ihnen registrierten
+Personen.41
+3 Die Inkassostelle kann zum Zwecke des Einzugs von Urheberrechtsentschädigun-
+
+gen und von Gebühren für die drahtlose terrestrische Weiterverbreitung diejenigen
 Daten, die sie im Rahmen ihrer Tätigkeiten nach Artikel 48 Absatz 2 bearbeitet, den
 zugelassenen Verwertungsgesellschaften bekannt geben.
 4 Die Inkassostelle muss einer allfälligen Nachfolgerin die für den Gebührenbezug
@@ -1288,12 +1349,21 @@ Zuständigkeit
 1 Das Bundesamt übt die Aufsicht nach Artikel 56 Absatz 1 des Gesetzes über die
 
 Veranstalter und die Weiterverbreitungskonzessionäre aus; es trifft die administrativen Massnahmen nach Artikel 67 Absatz 1 des Gesetzes.
-2 Die Finanzaufsicht nach Artikel 56 Absätze 2–4 des Gesetzes üben aus:
 
-38
-39
+40
+41
 
 20
+
+SR 235.1
+Fassung gemäss Ziff. I der V vom 23. Juni 1999, in Kraft seit 1. Aug. 1999
+(AS 1999 1845).
+
+Radio und Fernsehen – V
+
+784.401
+
+2 Die Finanzaufsicht nach Artikel 56 Absätze 2–4 des Gesetzes üben aus:
 
 a.
 
@@ -1304,15 +1374,7 @@ b.
 das Bundesamt über die Veranstalter, die Gebührenanteile und Finanzhilfen
 erhalten;
 
-SR 235.1
-Fassung gemäss Ziff. I der V vom 23. Juni 1999, in Kraft seit 1. Aug. 1999
-(AS 1999 1845).
-
-Radio und Fernsehen – V
-
 c.
-
-784.401
 
 das Bundesamt über die SRG bezüglich der internationalen Programmtätigkeit.
 
@@ -1367,20 +1429,12 @@ den Programminhalt.
 sofern daran ein öffentliches Interesse besteht. Unter denselben Voraussetzungen
 können das Departement über konzessionsrechtlich wichtige Verfügungen wie über
 Entstehung, Änderung, Einschränkung, Suspendierung, Widerruf oder Entzug der
-Konzession und die Aufsichtsbehörde über ihre Entscheide orientieren.40
+Konzession und die Aufsichtsbehörde über ihre Entscheide orientieren.42
 3 Das Departement kann das Erheben und die Bekanntgabe von Informationen nach
-Absatz 1 dem Bundesamt übertragen.41
+Absatz 1 dem Bundesamt übertragen.43
 
-2. Kapitel: Programmaufsicht; Unabhängige Beschwerdeinstanz
-Art. 53
-
-Zusammensetzung
-
-Der Bundesrat sorgt dafür, dass beide Geschlechter sowie alle Sprachregionen in der
-Beschwerdeinstanz angemessen vertreten sind.
-
-40
-41
+42
+43
 
 Fassung gemäss Ziff. I der V vom 23. Juni 1999, in Kraft seit 1. Aug. 1999
 (AS 1999 1845).
@@ -1391,20 +1445,27 @@ Fassung gemäss Ziff. I der V vom 23. Juni 1999, in Kraft seit 1. Aug. 1999
 
 784.401
 
-Art. 54
-
 Fernmeldeverkehr
+
+2. Kapitel: Programmaufsicht; Unabhängige Beschwerdeinstanz
+Art. 53
+
+Zusammensetzung
+
+Der Bundesrat sorgt dafür, dass beide Geschlechter sowie alle Sprachregionen in der
+Beschwerdeinstanz angemessen vertreten sind.
+Art. 54
 
 Entschädigung der Mitglieder
 
-Die Mitglieder der Beschwerdeinstanz werden für ihre Tätigkeit nach den Bestimmungen der Verordnung vom 12. Dezember 199642 über die Taggelder und Vergütungen der Mitglieder ausserparlamentarischer Kommissionen entschädigt.
+Die Mitglieder der Beschwerdeinstanz werden für ihre Tätigkeit nach den Bestimmungen der Verordnung vom 12. Dezember 199644 über die Taggelder und Vergütungen der Mitglieder ausserparlamentarischer Kommissionen entschädigt.
 Art. 55
 
 Entschädigungen an Dritte
 
 Der Bund übernimmt die Entschädigung von Dritten, die im Rahmen des Verfahrens
 vor der Beschwerdeinstanz angehört oder mit der Erstellung von Gutachten beauftragt worden sind. Der Präsident oder das mit der Instruktion beauftragte Mitglied
-der Beschwerdeinstanz setzen den Betrag der Entschädigung sinngemäss nach Artikel 147 des Bundesrechtspflegegesetzes43 fest.
+der Beschwerdeinstanz setzen den Betrag der Entschädigung sinngemäss nach Artikel 147 des Bundesrechtspflegegesetzes45 fest.
 
 6. Titel: Schlussbestimmungen
 Art. 56
@@ -1415,13 +1476,14 @@ Vollzug
 
 Departement vollzieht diese Verordnung und erlässt die Ausführungsvorschriften.
 
-2 Im Geltungsbereich dieser Verordnung kann das Departement internationale Verträge technischen und administrativen Inhalts schliessen, nachdem die davon betroffenen Departemente konsultiert worden sind.
+2 Im Geltungsbereich dieser Verordnung kann das Departement internationale Ver-
 
+träge technischen und administrativen Inhalts schliessen, nachdem die davon betroffenen Departemente konsultiert worden sind.
 Art. 57
 
 Aufhebung des bisherigen Rechts
 
-Die Radio- und Fernsehverordnung vom 16. März 199244 wird aufgehoben.
+Die Radio- und Fernsehverordnung vom 16. März 199246 wird aufgehoben.
 Art. 58
 
 Übergangsbestimmungen
@@ -1429,19 +1491,12 @@ Art. 58
 1 Der Kabelnetzkonzessionär nach Artikel 39 des Gesetzes
 
 in der Fassung vom
-21. Juni 199145 steht ab Inkrafttreten dieser Verordnung in den Rechten und Pflichten eines Weiterverbreiters über Leitungen.
-2 Der Umsetzerkonzessionär nach Artikel 43 des Gesetzes in der Fassung vom
-21. Juni 1991 steht ab Inkrafttreten dieser Verordnung in den Rechten und Pflichten
-eines Inhabers einer Konzession für die drahtlose terrestrische Weiterverbreitung.
-3 Der Inhaber einer Empfangsbewilligung nach den Artikeln 79 ff. der Radio- und
-Fernsehverordnung vom 16. März 199246 gilt ab Inkrafttreten dieser Verordnung im
-Sinne von Artikel 41 als gemeldet.
+21. Juni 199147 steht ab Inkrafttreten dieser Verordnung in den Rechten und Pflichten eines Weiterverbreiters über Leitungen.
 
-42
-43
 44
 45
 46
+47
 
 22
 
@@ -1449,12 +1504,18 @@ SR 172.311
 SR 173.110
 [AS 1992 680 2516, 1993 3357, 1994 3083, 1995 1406, 1996 2243 Ziff. I 67, 1997 152]
 AS 1992 601
-[AS 1992 680 2516, 1993 3357, 1994 3083, 1995 1406, 1996 2243 Ziff. I 67, 1997 152]
 
 Radio und Fernsehen – V
 
 784.401
 
+2 Der Umsetzerkonzessionär nach Artikel 43 des Gesetzes in der Fassung vom
+21. Juni 1991 steht ab Inkrafttreten dieser Verordnung in den Rechten und Pflichten
+eines Inhabers einer Konzession für die drahtlose terrestrische Weiterverbreitung.
+3 Der Inhaber einer Empfangsbewilligung nach den Artikeln 79 ff. der Radio- und
+
+Fernsehverordnung vom 16. März 199248 gilt ab Inkrafttreten dieser Verordnung im
+Sinne von Artikel 41 als gemeldet.
 4 Die Inkassostelle im Sinne von Artikel 48 wird bis spätestens am 31. Dezember
 
 2002 durch die Swisscom oder eine von ihr beherrschte Tochtergesellschaft betrieben.
@@ -1466,6 +1527,10 @@ Art. 59
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1998 in Kraft.
+
+48
+
+[AS 1992 680 2516, 1993 3357, 1994 3083, 1995 1406, 1996 2243 Ziff. I 67, 1997 152]
 
 23
 
