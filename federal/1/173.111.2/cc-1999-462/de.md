@@ -4,8 +4,8 @@ sr: "173.111.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/462"
 title: "Reglement vom 16. November 1999 für das Eidgenössische Versicherungsgericht (Sozialversicherungsabteilung des Bundesgerichts)"
 lang: "de"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/462/20000101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-462-20000101-de-pdf-a.pdf"
+version: "2001-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/462/20010401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-462-20010401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ für das Eidgenössische Versicherungsgericht
 173.111.2
 
 (Sozialversicherungsabteilung des Bundesgerichts)
-vom 16. November 1999 (Stand am 14. Dezember 1999)
+vom 16. November 1999 (Stand am 3. April 2001)
 
 Das Eidgenössische Versicherungsgericht,
 gestützt auf Artikel 122 ff. des Bundesrechtspflegegesetz1 (OG)
@@ -30,30 +30,23 @@ Gliederung, Leitung und Vertretung
 1 Das Gesamtgericht umfasst alle Mitglieder.
 2 Das Gericht gliedert sich in vier Kammern.
 3 Das Gesamtgericht wird vom Präsidenten* geleitet, im Falle der Verhinderung vom
-
 Vizepräsidenten, im Weiteren vom Vorsitzenden der vierten Kammer und sonst vom
 amtsältesten Mitglied.
+
 Art. 2
 
 Zuständigkeit
 
-1 Das Gesamtgericht ist zuständig für den Beschluss über grundsätzliche Rechtsfra-
+1 Das Gesamtgericht ist zuständig, wenn:2
 
-gen, wenn:
 a.
 
 eine Kammer eine Rechtsfrage abweichend von einem früheren Entscheid
 beurteilen will;
 
-b.
-
-der Präsident es anordnet;
-
-c.
-
-ein Mitglied es verlangt.
-
-2 Ein Beschluss nach Absatz 1 bindet die Kammern. Vorbehalten bleibt Artikel 127
+b.3 ihm die erste Kammer eine grundsätzliche Rechtsfrage zum Entscheid vorlegt.
+c.4 ...
+2 Ein Entscheid nach Absatz 1 bindet die Kammern.5 Vorbehalten bleibt Artikel 127
 
 Absatz 2 OG.
 
@@ -61,7 +54,14 @@ AS 1999 3019
 SR 173.110
 Alle im vorliegenden Reglement verwendeten männlichen Funktionsbezeichnungen
 gelten für Frau und Mann in gleicher Weise.
-
+2
+Fassung gemäss Ziff. I der V des EVG vom 13. März 2001 (AS 2001 965).
+3
+Fassung gemäss Ziff. I der V des EVG vom 13. März 2001 (AS 2001 965).
+4
+Aufgehoben durch Ziff. I der V des EVG vom 13. März 2001 (AS 2001 965).
+5
+Fassung gemäss Ziff. I der V des EVG vom 13. März 2001 (AS 2001 965).
 1
 *
 
@@ -77,12 +77,10 @@ Art. 3
 Erste Kammer
 
 1 Die erste Kammer besteht aus fünf Richtern.
-2 Ihr gehören von Amtes wegen an der Präsident, der Vizepräsident
+2 Ihr gehören von Amtes wegen an der Präsident, der Vizepräsident sowie der In-
 
-sowie der
-Instruktionsrichter. Stammt dieser aus der vierten Kammer, nimmt auch deren Vorsitzender Einsitz. Die übrigen Kammermitglieder bezeichnet der Präsident von Fall
-zu Fall; dabei achtet er auf eine gleichmässige Belastung.
-
+struktionsrichter. Stammt dieser aus der vierten Kammer, nimmt auch deren Vorsitzender Einsitz. Die übrigen Kammermitglieder bezeichnet der Präsident von Fall zu
+Fall; dabei achtet er auf eine gleichmässige Belastung.
 3 Die erste Kammer wird vom Präsidenten geleitet.
 4 Die erste Kammer entscheidet über Streitsachen, die Rechtsfragen von grundsätz-
 
@@ -91,10 +89,9 @@ Art. 4
 
 Zweite, dritte und vierte Kammer
 
-1 Die zweite, die dritte und die vierte Kammer bestehen aus je drei Mitgliedern. Sie
+1 Die zweite, die dritte und die vierte Kammer bestehen aus je drei bis vier Mit-
 
-werden vom Gesamtgericht für die Dauer von zwei Jahren bestellt. Es führen den
-Vorsitz:
+gliedern:6
 a.
 
 in der zweiten Kammer der Präsident;
@@ -109,7 +106,6 @@ in der vierten Kammer ein vom Gesamtgericht bezeichnetes Mitglied.
 
 2 Bei der Bestellung der Kammern ist auf die Amtssprachen Rücksicht zu nehmen.
 3 Die zweite, die dritte und die vierte Kammer entscheiden über Streitsachen, die
-
 nicht in die Zuständigkeit der ersten Kammer fallen.
 
 3. Abschnitt: Vorsitzende, Instruktionsrichter
@@ -122,15 +118,17 @@ Vorsitzende
 ben die Disziplin (Art. 13 Abs. 5 OG).
 2 Der Präsident, der Vizepräsident und der Vorsitzende der vierten Kammer können
 
-aus der Mitte der Gerichtsschreiber je einen Präsidial-, einen Vizepräsidial- und
-einen Kammersekretär bezeichnen.
+aus der Mitte der Gerichtsschreiber je einen Präsidial-, einen Vizepräsidial- und einen Kammersekretär bezeichnen.
 3 Die Vorsitzenden der Kammern ordnen, wenn ein Mitglied verhindert ist, dessen
-
 Stellvertretung. Sie ziehen, wenn ein Entscheid keinen Aufschub erträgt, ein Mitglied einer anderen Kammer oder nötigenfalls einen nebenamtlichen Richter bei; sie
 achten auf eine gleichmässige Belastung.
 4 Für die Vertretung der Vorsitzenden gilt Artikel 6 Absatz 3 OG sinngemäss.
 
+6
+
 2
+
+Fassung gemäss Ziff. I der V des EVG vom 13. März 2001 (AS 2001 965).
 
 Sozialversicherungsabteilung
 
@@ -140,11 +138,9 @@ Art. 6
 
 Instruktionsrichter
 
-1 Die Instruktionsrichter sind zuständig für die Prozessinstruktion.
+1 Die Instruktionsrichter sind zuständig für die Prozessinstruktion. Sie schlagen ge-
 
-Sie schlagen
-gegebenenfalls die Beurteilung der Sache durch die erste Kammer vor und stellen
-zuhanden der zuständigen Kammer Antrag.
+gebenenfalls die Beurteilung der Sache durch die erste Kammer vor und stellen zuhanden der zuständigen Kammer Antrag.
 2 Sie führen die Prozessinstruktion in der Regel selbstständig durch. Vorfragen und
 
 Fragen der Instruktion können sie jederzeit der zuständigen Kammer zum Entscheid
@@ -152,10 +148,9 @@ unterbreiten.
 
 4. Abschnitt: Gerichtsschreiber
 Art. 7
-1
+1 Die Gerichtsschreiber (Art. 126 OG) verfassen die Entscheidungen (Urteile, Be-
 
-Die Gerichtsschreiber (Art. 126 OG) verfassen die Entscheidungen (Urteile,
-Beschlüsse, Verfügungen) und führen die Protokolle der Sitzungen.
+schlüsse, Verfügungen) und führen die Protokolle der Sitzungen.
 2 Die Gerichtsschreiber erarbeiten, mit oder ohne Anweisungen der Instruktions-
 
 richter, die Urteilsentwürfe.
@@ -198,8 +193,7 @@ Eidgenössische richterliche Behörden
 Einladung
 
 Die Richter werden zu den Sitzungen schriftlich eingeladen. Die Einladung ist in der
-Regel mindestens sechs Tage vor dem Sitzungstag zuzustellen und enthält die
-Traktanden; die Akten stehen den Richtern zur Verfügung.
+Regel mindestens sechs Tage vor dem Sitzungstag zuzustellen und enthält die Traktanden; die Akten stehen den Richtern zur Verfügung.
 Art. 11
 
 Kleidung
@@ -215,7 +209,6 @@ Beratung, Abstimmung, Eröffnung
 richter, dann dem Richter, der einen Gegenantrag stellt, hierauf den übrigen Richtern
 in der Reihenfolge ihres Amtsalters und zuletzt dem Gerichtsschreiber. Die Vorsitzenden können das Wort jederzeit ergreifen; sie haben das Schlusswort.
 2 Wenn die Beurteilung nicht vertagt wird, stellen die Vorsitzenden fest, was die
-
 Kammer einstimmig oder mehrheitlich beschliesst.
 3 Im Anschluss an Beratung und Abstimmung eröffnen die Vorsitzenden den Par-
 
@@ -232,8 +225,8 @@ Sprache des angefochtenen Entscheides.
 Schriftenwechsel durchgeführt wurde; falls kein Schriftenwechsel stattfand, ist in
 der Regel die Sprache des angefochtenen Entscheides massgebend.
 3 In Streitsachen, die das Gericht als einzige Instanz beurteilt, wird der Entscheid in
-
 der Amtssprache verfasst, die den Parteien gemeinsam ist. Gehören diese verschiedenen Sprachgebieten an, so ist in der Regel die Sprache der beklagten Partei massgebend.
+
 Art. 14
 
 Urteilsentwürfe
@@ -244,9 +237,7 @@ Urteilsentwürfe
 2 Wird ein Abänderungsantrag gestellt, so legen die Vorsitzenden den Entwurf der
 
 Kammer nochmals vor und nehmen dazu Stellung.
-3 Über Änderungen von bloss redaktioneller Bedeutung entscheiden die Vorsitzen-
-
-den in der Regel selbstständig.
+3 Über Änderungen von bloss redaktioneller Bedeutung entscheiden die Vorsitzenden in der Regel selbstständig.
 
 4
 
@@ -281,7 +272,7 @@ die Erstattung des Geschäftsberichtes (Art. 21 Abs. 2 OG);
 
 e.
 
-die Verabschiedung von Rechnung, Budget und Finanz plan;
+die Verabschiedung von Rechnung, Budget und Finanzplan;
 
 f.
 
@@ -289,28 +280,23 @@ die Beschlussfassung betreffend das Verhältnis zwischen dem Eidgenössischen Ve
 
 g.
 
-die Erteilung von Urlaub (Art. 20 Abs. 2 OG) und die Bewilligung von
-Nebenbeschäftigungen an die Mitglieder des Gerichts sowie die Personen
-nach Buchstabe b;
+die Erteilung von Urlaub (Art. 20 Abs. 2 OG) und die Bewilligung von Nebenbeschäftigungen an die Mitglieder des Gerichts sowie die Personen nach
+Buchstabe b;
 
 h.
 
 den Erlass von Kreisschreiben an kantonale Behörden und Amtsstellen;
 
-i.
+i.7
 
 die Ausübung der Disziplinarbefugnisse (Art. 33 des Beamtengesetzes vom
-30. Juni 1927 2);
+30. Juni 19278) beim in Buchstabe b erwähnten Personal;
 
-j.
-
-den Erlass von Weisungen und einheitlichen Regeln für die Gestaltung der
-Urteile;
-
-k.
+j.9
 
 die Entscheidung wichtiger Angelegenheiten, welche ihm von der Gerichtsleitung vorgelegt werden.
 
+k.10 ...
 2 Das Gesamtgericht fasst seine Beschlüsse in der Regel auf dem Zirkulationsweg.
 
 Jedes Mitglied kann eine mündliche Behandlung verlangen.
@@ -325,10 +311,15 @@ Art. 16
 Zusammensetzung
 
 Der Gerichtsleitung gehören die Vorsitzenden der Kammern an.
+7
+8
+9
+10
 
-2
-
+Fassung gemäss Ziff. I der V des EVG vom 13. März 2001 (AS 2001 965).
 SR 172.221.10
+Fassung gemäss Ziff. I der V des EVG vom 13. März 2001 (AS 2001 965).
+Aufgehoben durch Ziff. I der V des EVG vom 13. März 2001 (AS 2001 965).
 
 5
 
@@ -340,17 +331,13 @@ Eidgenössische richterliche Behörden
 
 Zuständigkeit
 
-1 Die Gerichtsleitung trägt die Verantwortung für die Gerichtsverwaltung und erle-
+1 Die Gerichtsleitung trägt die Verantwortung für die Gerichtsverwaltung und er-
 
-digt sämtliche Geschäfte, die nicht gemäss Artikel 15 in die Zuständigkeit des
-Gesamtgerichts oder gemäss Artikel 19 in die Zuständigkeit des Präsidiums fallen.
+ledigt sämtliche Geschäfte, die nicht gemäss Artikel 15 in die Zuständigkeit des Gesamtgerichts oder gemäss Artikel 19 in die Zuständigkeit des Präsidiums oder gemäss Artikel 20 in jene des Generalsekretärs fallen.11
 2 Die Gerichtsleitung ist insbesondere zuständig für:
 
-a.
-
-die Wahlen und die Beförderungen der Angestellten (Art. 126 OG), für welche nicht nach Artikel 15 Absatz 1 Buchstabe b das Gesamtgericht zuständig
-ist;
-
+a.12 die Wahlen und die Beförderungen der Angestellten (Art. 126 OG), für welche nicht nach Artikel 15 Absatz 1 Buchstabe b das Gesamtgericht oder nach
+Artikel 20 Absatz 2 Buchstabe g der Generalsekretär zuständig ist;
 b.
 
 die Planung der Bewältigung der Geschäftslast;
@@ -385,10 +372,12 @@ h.
 
 die Vertretung des Gerichts gegenüber dem Bundesgericht in Verwaltungsund Informatikangelegenheiten;
 
-i.
-
-die Rekrutierung, Weiterbildung und Planung der Laufbahn des Personals.
-
+i.13 die Rekrutierung, Weiterbildung und Planung der Laufbahn des Personals,
+soweit nicht der Generalsekretär dafür zuständig ist;
+j.14 die Ausübung der Disziplinarbefugnisse über die Leiter und die Angestellten
+der Dienste, soweit nicht nach Artikel 15 Absatz 1 Buchstabe i das Gesamtgericht zuständig ist;
+k.15 den Erlass von Weisungen und einheitlichen Regeln für die Gestaltung der
+Urteile.
 Art. 18
 
 Verfahren und Information
@@ -396,24 +385,34 @@ Verfahren und Information
 1 Die Gerichtsleitung sorgt, in Zusammenarbeit mit dem Generalsekretariat, für eine
 
 frühzeitige, wirksame und nachhaltige Information im Gericht.
-2 Sie trifft die Vorbereitungen, erarbeitet die Grundlagen und legt rechtzeitig ihre
-
-Anträge zu denjenigen Geschäften vor, welche vom Gesamtgericht zu beschliessen
-sind (Art. 15 Abs. 1).
-3 Sie orientiert das Gesamtgericht laufend über die in ihre Zuständigkeit fallenden
-
-Geschäfte.
-4 Jedes Mitglied hat das Recht, in Angelegenheiten der Gerichtsverwaltung von der
-
-Gerichtsleitung angehört zu werden und ihr dazu Antrag zu stellen; nötigenfalls wird
-es eingeladen, an der Sitzung der Gerichtsleitung mit beratender Stimme teilzunehmen.
+11
+12
+13
+14
+15
 
 6
+
+Fassung gemäss Ziff. I der V des EVG vom 13. März 2001 (AS 2001 965).
+Fassung gemäss Ziff. I der V des EVG vom 13. März 2001 (AS 2001 965).
+Fassung gemäss Ziff. I der V des EVG vom 13. März 2001 (AS 2001 965).
+Eingefügt durch Ziff. I der V des EVG vom 13. März 2001 (AS 2001 965).
+Eingefügt durch Ziff. I der V des EVG vom 13. März 2001 (AS 2001 965).
 
 Sozialversicherungsabteilung
 
 173.111.2
 
+2 Sie trifft die Vorbereitungen, erarbeitet die Grundlagen und legt rechtzeitig ihre
+
+Anträge zu denjenigen Geschäften vor, welche vom Gesamtgericht zu beschliessen
+sind (Art. 15 Abs. 1).
+3 Sie orientiert das Gesamtgericht laufend über die in ihre Zuständigkeit fallenden
+Geschäfte.
+4 Jedes Mitglied hat das Recht, in Angelegenheiten der Gerichtsverwaltung von der
+
+Gerichtsleitung angehört zu werden und ihr dazu Antrag zu stellen; nötigenfalls wird
+es eingeladen, an der Sitzung der Gerichtsleitung mit beratender Stimme teilzunehmen.
 5 Die Gerichtsleitung zieht zu ihren Sitzungen mit beratender Stimme eine Abord-
 
 nung der Gerichtsschreiber, den Kanzleidirektor oder eine Vertretung des weiteren
@@ -444,8 +443,7 @@ im Bereich von Artikel 15 zuhanden des Gesamtgerichts, vor;
 d.
 
 es vertritt in Angelegenheiten des Gesamtgerichts sowie im Einvernehmen
-mit der Gerichtsleitung auch in wichtigen Verwaltungsgeschäften das
-Gericht gegenüber Bundesversammlung und Bundesrat oder Departementsvorstehern und anderen hochgestellten Behörden.
+mit der Gerichtsleitung auch in wichtigen Verwaltungsgeschäften das Gericht gegenüber Bundesversammlung und Bundesrat oder Departementsvorstehern und anderen hochgestellten Behörden.
 
 2 Im Falle der Verhinderung des Präsidenten gilt Artikel 1 Absatz 3 sinngemäss.
 
@@ -459,6 +457,12 @@ Stellung und Aufgaben
 schaftlichen und technischen Dienste vor; es nimmt die Aufgabe eines Personalchefs
 für alle Angestellten wahr.
 2 Es ist insbesondere zuständig für:
+
+7
+
+173.111.2
+
+Eidgenössische richterliche Behörden
 
 a.
 
@@ -474,28 +478,20 @@ c.
 die Aufstellung von Rechnung, Budget, Finanzplan und die Kontrolle des
 Finanzwesens;
 
-d.
-
-die Informations- und Öffentlichkeitsarbeit;
-
+d.16 die Informations- und Öffentlichkeitsarbeit einschliesslich der Akkreditierung der Journalisten;
 e.
 
-die Vorbereitung und Ausführung der von der Gerichtsleitung und vom
-Gesamtgericht gefassten Beschlüsse;
+die Vorbereitung und Ausführung der von der Gerichtsleitung und vom Gesamtgericht gefassten Beschlüsse;
 
 f.
 
-das Sekretariat des Präsidiums, der Gerichtsleitung und des Gesamtgerichts.
-7
+das Sekretariat des Präsidiums, der Gerichtsleitung und des Gesamtgerichts;
 
-173.111.2
-
-Eidgenössische richterliche Behörden
-
-3 Es nimmt an den Sitzungen der Gerichtsleitung und des Gesamtgerichts mit bera-
-
-tender Stimme teil.
-4 Der Generalsekretär wird durch den Präsidialsekretär vertreten.
+g.17 Anstellung und Beförderung der Angestellten der Dienste mit Ausnahme der
+Leiter sowie die Rekrutierung, Weiterbildung und Planung der Laufbahn
+dieses Personals.
+3 Es nimmt an den Sitzungen der Gerichtsleitung und des Gesamtgerichts mit beratender Stimme teil.
+4 Die Gerichtsleitung regelt die Stellvertretung.18
 
 Art. 21
 
@@ -515,43 +511,43 @@ Informatik
 1 Das Eidgenössische Versicherungsgericht arbeitet im Bereich der Informatik mit
 
 dem Bundesgericht zusammen.
-2 Der Informatikdienst sorgt für die Benutzbarkeit
-
-der am Gericht verwendeten
+2 Der Informatikdienst sorgt für die Benutzbarkeit der am Gericht verwendeten
 EDV-Systeme (insbesondere Bürokommunikation, BRADO-Applikationen).
-
 3 Die Interessen des Eidgenössischen Versicherungsgerichts sind im Informatik-
 
 dienst der beiden Gerichte angemessen zu vertreten.
 
+16
+17
+18
+
+8
+
+Fassung gemäss Ziff. I der V des EVG vom 13. März 2001 (AS 2001 965).
+Eingefügt durch Ziff. I der V des EVG vom 13. März 2001 (AS 2001 965).
+Fassung gemäss Ziff. I der V des EVG vom 13. März 2001 (AS 2001 965).
+
+Sozialversicherungsabteilung
+
+173.111.2
+
 5. Abschnitt: Gerichtskanzlei
 Art. 23
-1
-
-Die Gerichtskanzlei gewährleistet die administrativen Abläufe, welche für die
-Instruktion bis zur Spruchreife, die Erstellung der Urteilsanträge und -entwürfe mitsamt ihrer Zirkulation in den Kammern sowie die Ausfertigung der Urteile erforderlich sind.
-
+1 Die Gerichtskanzlei gewährleistet die administrativen Abläufe, welche für die Instruktion bis zur Spruchreife, die Erstellung der Urteilsanträge und -entwürfe mitsamt ihrer Zirkulation in den Kammern sowie die Ausfertigung der Urteile erforderlich sind.
 2 Die Gerichtskanzlei erfüllt im Bereich der Rechtspflege und der Gerichtsverwal-
 
 tung im Weiteren die Aufgaben, welche ihr von der Gerichtsleitung, dem Präsidium
 oder vom Generalsekretariat zugeteilt werden.
 3 Der Kanzlei steht ein Kanzleidirektor vor. Er untersteht für die Aufgaben nach den
-
-Absätzen 1 und 2 der Fachaufsicht durch das Präsidium und, wo nötig, der Fachaufsicht durch die Gerichtsleitung. Der Kanzleidirektor schlägt, im Einverständnis mit
-dem Generalsekretariat, die Wahl und die Beförderung der Mitarbeiter vor.
-
-8
-
-Sozialversicherungsabteilung
-
-173.111.2
+Absätzen 1 und 2 der Fachaufsicht durch das Präsidium und, wo nötig, der Fachaufsicht durch die Gerichtsleitung. Der Kanzleidirektor schlägt dem Generalsekretär die
+Wahl und die Beförderung der Mitarbeiter vor.19
 
 3. Kapitel: Schlussbestimmungen
 Art. 24
 
 Aufhebung bisherigen Rechts
 
-Das Reglement für das Eidgenössische Versicherungsgericht vom 1. Oktober 19693
+Das Reglement für das Eidgenössische Versicherungsgericht vom 1. Oktober 196920
 wird aufgehoben.
 Art. 25
 
@@ -566,8 +562,10 @@ Inkrafttreten
 
 Dieses Reglement tritt auf den 1. Januar 2000 in Kraft.
 
-3
+19
+20
 
+Fassung des Satzes gemäss Ziff. I der V des EVG vom 13. März 2001 (AS 2001 965).
 [AS 1969 958, 1977 311, 1992 448]
 
 9

@@ -4,8 +4,8 @@ sr: "173.111.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/462"
 title: "Règlement du 16 novembre 1999 du Tribunal fédéral des assurances (Cour des assurances sociales du Tribunal fédéral suisse)"
 lang: "fr"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/462/20000101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-462-20000101-fr-pdf-a.pdf"
+version: "2001-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/462/20010401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-462-20010401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ du Tribunal fédéral des assurances
 173.111.2
 
 (Cour des assurances sociales du Tribunal fédéral)
-du 16 novembre 1999 (Etat le 21 décembre 1999)
+du 16 novembre 1999 (Etat le 3 avril 2001)
 
 Le Tribunal fédéral des assurances,
 vu les art. 122 ss de la loi fédérale d’organisation judiciaire du 16 décembre 1943
@@ -50,13 +50,10 @@ a.
 
 une chambre entend s’écarter, sur une question de droit, d’un arrêt précédent;
 
-b.
-
-le président du tribunal l’ordonne;
-
+b.3 la première chambre lui soumet une question de principe;
 c.
 
-un membre le demande.
+...4
 
 2 Une décision rendue en application de l’al. 1 lie les chambres. L’art. 127, al. 2, OJ,
 
@@ -68,6 +65,10 @@ RS 173.110
 2
 Toutes les fonctions désignées dans le présent règlement au masculin s’entendent aussi
 bien pour une femme que pour un homme.
+3
+Nouvelle teneur selon le ch. I de l'O du TFA du 13 mars 2001 (RO 2001 965).
+4
+Abrogée par le ch. I de l'O du TFA du 13 mars 2001 (RO 2001 965).
 
 1
 
@@ -85,6 +86,7 @@ Première chambre
 
 1 La première chambre se compose de cinq juges.
 2 En font partie d’office le président du tribunal, le vice-président et le juge délégué.
+
 Si ce dernier siège dans la quatrième chambre, le juge présidant celle-ci y prend
 également part. Le président du tribunal désigne les autres membres de cas en cas,
 en veillant à assurer une égale répartition de la charge de travail.
@@ -96,10 +98,10 @@ Art. 4
 
 Deuxième, troisième et quatrième chambre
 
-1 La deuxième, la troisième et la quatrième chambre se composent chacune de trois
+1 La deuxième, la troisième et la quatrième chambre se composent chacune de trois à
 
-juges. Ils sont nommés par la cour plénière pour une période de deux ans. Les
-deuxième, troisième et quatrième chambre sont présidées respectivement:
+quatre juges.5 Ils sont nommés par la cour plénière pour une période de deux ans.
+Les deuxième, troisième et quatrième chambre sont présidées respectivement:
 a.
 
 par le président du tribunal;
@@ -116,6 +118,7 @@ par le juge désigné par la cour plénière.
 
 bres.
 3 La deuxième, la troisième et la quatrième chambre statuent sur les litiges qui ne
+
 ressortissent pas à la première chambre.
 
 Section 3
@@ -129,14 +132,19 @@ Présidents de chambre
 1 Les présidents de chambre fixent les audiences, dirigent les débats et veillent au
 
 maintien de la discipline (art. 13, al. 5, OJ).
-2 Le président du tribunal et le vice-président, ainsi que le juge présidant la quatrième chambre peuvent désigner respectivement un secrétaire présidentiel, un secrétaire vice-présidentiel et un secrétaire de chambre parmi les greffiers.
+2 Le président du tribunal et le vice-président, ainsi que le juge présidant la qua-
+
+trième chambre peuvent désigner respectivement un secrétaire présidentiel, un secrétaire vice-présidentiel et un secrétaire de chambre parmi les greffiers.
 3 Lorsqu’un membre de sa chambre est empêché d’exercer ses fonctions, le président
 de chambre désigne un remplaçant. Si le jugement ne souffre aucun délai, il a recours à un membre d’une autre chambre ou, si nécessaire, à un juge suppléant; il
 veille à assurer une égale répartition de la charge de travail.
 4 L’art. 6, al. 3, OJ s’applique par analogie au remplacement des présidents de
 chambre.
+5
 
 2
+
+Nouvelle teneur selon le ch. I de l’O du TFA du 13 mars 2001 (RO 2001 965).
 
 Règlement du Tribunal fédéral des assurances
 
@@ -150,6 +158,7 @@ Juges délégués
 
 chambre compétente. Ils proposent le cas échéant la saisine de la première chambre.
 2 En règle générale, ils mènent l’instruction de manière indépendante. Cependant, ils
+
 peuvent en tout temps soumettre à la décision de la chambre compétente des questions préjudicielles ou qui concernent l’instruction.
 
 Section 4
@@ -173,8 +182,8 @@ Principes
 
 1 La procédure doit être menée rapidement.
 2 Les délais fixés par le juge ne seront prolongés que pour des motifs pertinents
-(art. 33, al. 2, OJ) et l’on n’accordera qu’exceptionnellement plus d’une prolongation.
 
+(art. 33, al. 2, OJ) et l’on n’accordera qu’exceptionnellement plus d’une prolongation.
 Art. 9
 
 Publicité, débats
@@ -217,8 +226,8 @@ la parole en tout temps; il s’exprime en dernier.
 2 S’il n’est pas sursis au jugement, le président constate ce que la chambre a décidé,
 à l’unanimité ou à la majorité.
 3 Au terme de la délibération et de la votation, le président de la chambre donne
-connaissance du dispositif de l’arrêt aux parties.
 
+connaissance du dispositif de l’arrêt aux parties.
 Art. 13
 
 Langue
@@ -243,6 +252,7 @@ bres de la chambre, en règle générale, par voie de circulation.
 2 Si l’un d’entre eux propose une modification, le président soumet de nouveau le
 projet à la chambre et lui fait connaître sa position.
 3 En règle générale, le président décide seul des modifications qui ont une portée
+
 purement rédactionnelle.
 
 4
@@ -263,7 +273,7 @@ Art. 15
 a.
 
 la constitution des chambres et la désignation du président de la quatrième
-chambre (art. 4, al. 1, 2 e phrase, et let. c);
+chambre (art. 4, al. 1, 2e phrase, et let. c);
 
 b.
 
@@ -271,11 +281,8 @@ les nominations et les promotions des greffiers (art. 126 OJ), du secrétaire
 général et du directeur de la chancellerie; la cour peut édicter des directives à
 cette fin;
 
-c.
-
-l’élaboration de règlements et tarifs conformément aux art. 8, 14, al. 1, et
-160 OJ, ainsi que l’accréditation des journalistes;
-
+c.6 l’élaboration de règlements et tarifs conformément aux art. 8, 14, al. 1, et
+160 OJ, ainsi que l'adoption de directives pour l’accréditation des journalistes;
 d.
 
 l’établissement du rapport de gestion (art. 21, al. 2, OJ);
@@ -299,24 +306,41 @@ h.
 l’élaboration de circulaires à l’intention d’autorités cantonales et d’offices
 administratifs;
 
-i.
+i.7
 
 l’exercice du pouvoir disciplinaire (art. 33 du statut des fonctionnaires du 30
-juin 1927 3);
+juin 19278) sur les personnes mentionnées à la lit. b;
 
-j.
-
-l’élaboration de directives et de règles uniformes pour la rédaction des arrêts;
-
+j. 9 les décisions touchant des affaires d’importance qui lui sont soumises par la
+direction du tribunal;
 k.
 
-les décisions touchant des affaires d’importance qui lui sont soumises par la
-direction du tribunal.
+...10
 
 2 En règle générale, la cour plénière prend ses décisions par voie de circulation.
+
 Chaque juge peut cependant demander une délibération orale.
 3 A la requête d’un juge, la cour plénière, en séance, vote sur des questions d’ordre
+
 administratif (y compris les nominations et les promotions) au bulletin secret.
+
+6
+7
+8
+9
+10
+
+Nouvelle teneur selon le ch. I de l’O du TFA du 13 mars 2001 (RO 2001 965).
+Nouvelle teneur selon le ch. I de l’O du TFA du 13 mars 2001 (RO 2001 965).
+RS 172.221.10
+Nouvelle teneur selon le ch. I de l’O du TFA du 13 mars 2001 (RO 2001 965).
+Abrogée par le ch. I de l'O du TFA du 13 mars 2001 (RO 2001 965).
+
+5
+
+173.111.2
+
+Autorités judiciaires fédérales
 
 Section 2
 
@@ -327,32 +351,18 @@ Art. 16
 Composition
 
 La direction du tribunal se compose des trois présidents de chambre.
-
-3
-
-RS 172.221.10
-
-5
-
-173.111.2
-
 Art. 17
-
-Autorités judiciaires fédérales
 
 Compétence
 
 1 La direction du tribunal est responsable de l’administration du tribunal et traite des
 
 affaires qui ne relèvent ni de la cour plénière en vertu de l’art. 15, ni du président en
-vertu de l’art. 19.
+vertu de l’art. 19 ni du secrétaire général en vertu de l'art. 20.11
 2 Elle a notamment les attributions suivantes:
 
-a.
-
-nommer et promouvoir les personnes (art. 126 OJ) qui ne relèvent pas de la
-compétence de la cour plénière en vertu de l’art. 15, al. 1, let. b;
-
+a.12 nommer et promouvoir les personnes (art. 126 OJ) qui ne relèvent pas de la
+compétence de la cour plénière en vertu de l’art. 15, al. 1, let. b, ou du secrétaire général en vertu de l'art. 20, al. 2, let. g;
 b.
 
 planifier la maîtrise du volume des affaires;
@@ -386,11 +396,31 @@ h.
 
 représenter le tribunal auprès du Tribunal fédéral au sujet des questions relatives à l’administration et à l’informatique;
 
-i.
+i.13 assurer le recrutement, la formation et la promotion du personnel pour autant
+que cela ne relève pas des compétences du secrétaire général;
+j.14 exercer le pouvoir disciplinaire sur les chefs et les employés des services
+pour autant que ce pouvoir ne ressortisse pas à la cour plénière;
+k.15 élaborer des directives et des règles uniformes pour la rédaction des arrêts.
 
-assurer le recrutement, la formation et la promotion du personnel.
+11
+12
+13
+14
+15
+
+6
+
+Nouvelle teneur selon le ch. I de l’O du TFA du 13 mars 2001 (RO 2001 965).
+Nouvelle teneur selon le ch. I de l’O du TFA du 13 mars 2001 (RO 2001 965).
+Nouvelle teneur selon le ch. I de l’O du TFA du 13 mars 2001 (RO 2001 965).
+Introduite par le ch. I de l’O du TFA du 13 mars 2001 (RO 2001 965).
+Introduite par le ch. I de l’O du TFA du 13 mars 2001 (RO 2001 965).
+
+Règlement du Tribunal fédéral des assurances
 
 Art. 18
+
+173.111.2
 
 Procédure et information
 
@@ -398,23 +428,20 @@ Procédure et information
 
 information rapide, continue et efficace au sein du tribunal.
 2 Elle prépare et élabore à temps ses propositions sur les affaires relevant de la cour
+
 plénière (art. 15, al. 1).
 3 Elle informe régulièrement la cour plénière des affaires courantes qui ressortissent
+
 à sa compétence.
 4 Chaque juge a le droit d’être entendu par la direction du tribunal et de formuler des
+
 propositions sur les affaires qui concernent l’administration; au besoin, il est invité à
 participer à la séance de la direction avec voix consultative.
 5 Lorsque les circonstances le justifient, notamment dans les affaires relatives aux
 rapports de service en général ou à l’organisation du tribunal, la direction invite à
 participer à ses séances, avec voix consultative, une délégation des greffiers, le directeur de la chancellerie ou d’autres représentants du personnel.
 
-6
-
-Règlement du Tribunal fédéral des assurances
-
 Section 3
-
-173.111.2
 
 Présidence
 
@@ -457,24 +484,24 @@ Fonction et attributions
 
 vices scientifiques et techniques; il assume la fonction de chef de personnel pour
 l’ensemble des employés.
+7
+
+173.111.2
+
+Autorités judiciaires fédérales
+
 2 Ses compétences sont notamment les suivantes :
 
 a.
 
 contrôler l’administration, les services de sécurité et la conciergerie;
 
-b.
-
-gérer la patrimoine immobilier (construction, utilisation, location, entretien);
-
+b.16 gérer le patrimoine immobilier (construction, utilisation, location, entretien);
 c.
 
 établir les comptes, le budget et la planification financière, contrôler les finances;
 
-d.
-
-s’occuper des relations publiques et de la communication;
-
+d.17 s’occuper des relations publiques et de la communication, y compris l'accréditation des journalistes;
 e.
 
 préparer et exécuter les décisions de la direction du tribunal et de la cour
@@ -483,19 +510,15 @@ plénière;
 f.
 
 assurer le secrétariat de la présidence, de la direction du tribunal ainsi que de
-la cour plénière.
+la cour plénière;
 
+g.18 nommer et promouvoir les employés des services autres que les chefs de
+ceux-ci et assurer le recrutement, la formation et la promotion de ce personnel.
 3 Il assiste aux séances de la cour plénière et de la direction du tribunal avec voix
 consultative.
-4 Le secrétaire présidentiel est le suppléant du secrétaire général.
-
-7
-
-173.111.2
+4 La direction règle la suppléance.19
 
 Art. 21
-
-Autorités judiciaires fédérales
 
 Service de documentation et bibliothèque
 
@@ -514,10 +537,29 @@ Service informatique
 
 bunal fédéral.
 2 Le service informatique veille au bon fonctionnement des systèmes informatiques
+
 (en particulier de la messagerie interne et des applications BRADOC).
-3 Les intérêts du Tribunal fédéral des assurances sont représentés de manière adéquate auprès du service informatique des deux tribunaux.
+3 Les intérêts du Tribunal fédéral des assurances sont représentés de manière adé-
+
+quate auprès du service informatique des deux tribunaux.
+
+16
+17
+18
+19
+
+8
+
+Nouvelle teneur selon le ch. I de l’O du TFA du 13 mars 2001 (RO 2001 965).
+Nouvelle teneur selon le ch. I de l’O du TFA du 13 mars 2001 (RO 2001 965).
+Introduite par le ch. I de l’O du TFA du 13 mars 2001 (RO 2001 965).
+Nouvelle teneur selon le ch. I de l’O du TFA du 13 mars 2001 (RO 2001 965).
+
+Règlement du Tribunal fédéral des assurances
 
 Section 5
+
+173.111.2
 
 Chancellerie
 
@@ -526,9 +568,10 @@ Art. 23
 causes, à l’élaboration des propositions et des projets d’arrêts, y compris leur circulation dans les chambres, ainsi qu’à l’expédition des arrêts.
 2 Il lui incombe également d’exécuter les autres tâches relatives à l’activité juridictionnelle et à l’administration du tribunal qui lui sont confiées par la direction du
 tribunal, la présidence ou le secrétariat général.
-3 La chancellerie est dirigée par un directeur. Ce dernier est placé sous la surveillance du président pour les tâches visées aux al. 1 et 2 et, s’il y a lieu, sous celle
-de la direction du tribunal. Le directeur de la chancellerie propose, d’entente avec le
-secrétaire général, la nomination et la promotion de ses collaborateurs.
+3 La chancellerie est dirigée par un directeur. Ce dernier est placé sous la sur-
+
+veillance du président pour les tâches visées aux al. 1 et 2 et, s’il y a lieu, sous celle
+de la direction du tribunal. Le directeur de la chancellerie propose au secrétaire général la nomination et la promotion de ses collaborateurs.20
 
 Chapitre 3
 
@@ -538,34 +581,27 @@ Art. 24
 
 Abrogation du droit en vigueur
 
-Le règlement du 1er octobre 1969 du Tribunal fédéral des assurances 4 est abrogé.
-
-4
-
-8
-
-[RO 1969 982, 1977 311, 1992 448]
-
-Règlement du Tribunal fédéral des assurances
-
-Art. 255
-
-173.111.2
+Le règlement du 1er octobre 1969 du Tribunal fédéral des assurances21 est abrogé.
+Art. 2522
 
 Disposition transitoire
 
-Le présent règlement est applicable aux litiges qui n’ont pas encore été
-définitivement jugés au moment de son entrée en vigueur (art. 38 OJ), ainsi qu’à
-toutes les affaires administratives qui ne sont pas encore définitivement réglées le
-1er janvier 2000.
+Le présent règlement est applicable aux litiges qui n’ont pas encore été définitivement jugés au moment de son entrée en vigueur (art. 38 OJ), ainsi qu’à toutes les
+affaires administratives qui ne sont pas encore définitivement réglées le 1er janvier
+2000.
 Art. 26
 
 Entrée en vigueur
 
 Le présent règlement entre en vigueur le 1er janvier 2000.
 
-5
+20
+21
+22
 
+Nouvelle teneur de la phrase selon le ch. I de l’O du TFA du 13 mars 2001 (RO 2001
+965).
+[RO 1969 982, 1977 311, 1992 448]
 RO 1999 3460
 
 9
