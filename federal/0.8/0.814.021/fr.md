@@ -4,8 +4,8 @@ sr: "0.814.021"
 eli: "https://fedlex.data.admin.ch/eli/cc/1989/477_477_477"
 title: "Protocole de Montréal du 16 septembre 1987 relatif à des substances qui appauvrissent la couche d'ozone (avec annexe)"
 lang: "fr"
-version: "1997-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/477_477_477/19970101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1989-477_477_477-19970101-fr-pdf-a.pdf"
+version: "1998-06-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/477_477_477/19980605/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1989-477_477_477-19980605-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -661,15 +661,16 @@ de production de ladite substance n’excède pas, annuellement, son niveau calc
 production de 1991. Toutefois, pour répondre aux besoins intérieurs fondamentaux
 des Parties visées au par. 1 de l’art. 5, son niveau calculé de production peut excéder
 cette limite d’un maximum de 10 % de son niveau calculé de production de 1991.
-2. Pendant la période de douze mois commençant le 1er janvier 2001, et ensuite,
+2.37 Pendant la période de douze mois commençant le 1er janvier 1999, et ensuite,
 pendant chaque période de douze mois, chaque Partie veille à ce que son niveau
-calculé de consommation de la substance réglementée de l’Annexe E n’excède pas,
+calculé de consommation de la substance réglementée de l’annexe E n’excède pas,
 annuellement, 75 % de son niveau calculé de consommation de 1991. Chaque Partie
 produisant cette substance veille à ce que, pendant ces mêmes périodes, son niveau
-calculé de production de ladite substance n’excède pas, annuellement, 75 % de son
 35
 
 36
+
+37
 
 12
 
@@ -679,36 +680,67 @@ FF 1996 I 493).
 Introduit par l’art. 1, let. I de l’Am. du 25 nov. 1992, approuvé par l’Ass. féd. le
 11 juin 1996 (RO 2002 2793 2792; FF 1996 I 493). Nouvelle teneur selon les ajustements
 du 7 déc. 1995, en vigueur pour la Suisse depuis le 5 août 1996 (RO 2013 1275).
+Nouvelle teneur selon les ajustements du 17 sept. 1997, en vigueur pour la Suisse depuis
+le 5 juin 1998 (RO 2013 1279).
 
 Substances qui appauvrissent la couche d’ozone. Prot. de Montréal
 
 0.814.021
 
+calculé de production de ladite substance n’excède pas, annuellement, 75 % de son
 niveau calculé de production de 1991. Toutefois, pour répondre aux besoins intérieurs fondamentaux des Parties visées au par. 1 de l’art. 5, son niveau calculé de
 production peut excéder cette limite d’un maximum de 10 % de son niveau calculé
 de production de 1991.
-3. Pendant la période de douze mois commençant le 1er janvier 2005, et ensuite,
+3.38 Pendant la période de douze mois commençant le 1er janvier 2001, et ensuite,
 pendant chaque période de douze mois, chaque Partie veille à ce que son niveau
-calculé de consommation de la substance réglementée de l’Annexe E n’excède pas,
-annuellement, cinquante pour cent de son niveau calculé de consommation de 1991.
-Chaque Partie produisant cette substance veille à ce que, pendant ces mêmes périodes, son niveau calculé de production de ladite substance n’excède pas, annuellement, cinquante pour cent de son niveau calculé de production de 1991. Toutefois,
-pour répondre aux besoins intérieurs fondamentaux des Parties visées au par. 1 de
-l’art. 5, son niveau calculé de production peut excéder cette limite d’un maximum de
-10 % de son niveau calculé de production de 1991.
-4. Pendant la période de douze mois commençant le 1er janvier 2010 et ensuite,
+calculé de consommation de la substance réglementée de l’annexe E n’excède pas,
+annuellement, 50 % de son niveau calculé de consommation de 1991. Chaque Partie
+produisant cette substance veille à ce que, pendant ces mêmes périodes, son niveau
+calculé de production de ladite substance n’excède pas, annuellement, 50 % de son
+niveau calculé de production de 1991. Toutefois, pour répondre aux besoins intérieurs fondamentaux des Parties visées au par. 1 de l’art. 5, son niveau calculé de
+production peut excéder cette limite d’un maximum de 10 % de son niveau calculé
+de production de 1991.
+4.39 Pendant la période de douze mois commençant le 1er janvier 2003, et ensuite,
 pendant chaque période de douze mois, chaque Partie veille à ce que son niveau
-calculé de consommation de la substance réglementée de l’Annexe E n’excède pas
+calculé de consommation de la substance réglementée de l’annexe E n’excède pas,
+annuellement, 30 % de son niveau calculé de consommation de 1991. Chaque Partie
+produisant cette substance veille à ce que, pendant ces mêmes périodes, son niveau
+calculé de production de ladite substance n’excède pas, annuellement, 30 % de son
+niveau calculé de production de 1991. Toutefois, pour répondre aux besoins intérieurs fondamentaux des Parties visées au par. 1 de l’art. 5, son niveau calculé de
+production peut excéder cette limite d’un maximum de 10 % de son niveau calculé
+de production de 1991.
+5.40 Pendant la période de douze mois commençant le 1er janvier 2005, et ensuite,
+pendant chaque période de douze mois, chaque Partie veille à ce que son niveau
+calculé de consommation de la substance réglementée de l’annexe E n’excède pas
 zéro. Chaque Partie produisant cette substance veille à ce que, pendant ces mêmes
 périodes, son niveau calculé de production de ladite substance n’excède pas zéro.
 Toutefois, pour répondre aux besoins intérieurs fondamentaux des Parties visées au
 par. 1 de l’art. 5, son niveau calculé de production peut excéder cette limite d’un
 maximum de 15 % de son niveau calculé de production de 1991. Le présent paragraphe s’applique sauf dans le cas où les Parties décident d’autoriser le niveau de
 production ou de consommation qui est nécessaire à la satisfaction des utilisations
-qu’elles jugent essentielles pour l’agriculture.
-5. Les niveaux de consommation et de production calculés au titre du présent article
-ne tiennent pas compte des quantités utilisées par la Partie considérée à des fins
-sanitaires et pour les traitements préalables à l’expédition.
-Art. 2I37
+qu’elles jugent essentielles pour l’agriculture.»
+
+38
+39
+40
+
+Nouvelle teneur selon les ajustements du 17 sept. 1997, en vigueur pour la Suisse depuis
+le 5 juin 1998 (RO 2013 1279).
+Nouvelle teneur selon les ajustements du 17 sept. 1997, en vigueur pour la Suisse depuis
+le 5 juin 1998 (RO 2013 1279).
+Introduit par les ajustements du 17 sept. 1997, en vigueur pour la Suisse depuis le 5 juin
+1998 (RO 2013 1279).
+
+13
+
+0.814.021
+
+Protection de l’équilibre écologique
+
+6.41 Les niveaux de consommation et de production calculés au titre du présent
+article ne tiennent pas compte des quantités utilisées par la Partie considérée à des
+fins sanitaires et pour les traitements préalables à l’expédition.
+Art. 2I42
 
 Bromochlorométhane
 
@@ -716,28 +748,26 @@ Pendant la période de douze mois commençant le 1er janvier 2002 et, ensuite pe
 de l’annexe C soient égaux à zéro. Ce paragraphe s’appliquera, sauf si les Parties
 décident d’autoriser le niveau de production ou de consommation qui est nécessaire
 pour répondre aux utilisations dont elles conviennent qu’elles sont essentielles.
-
-37
-
-Introduit par l’art. 1, let. D de l’Am. du 3 déc. 1999, approuvé par l’Ass. féd. le
-6 juin 2002, en vigueur pour la Suisse depuis le 26 nov. 2002 (RO 2003 3294 3287;
-FF 2002 906).
-
-13
-
-0.814.021
 Art. 3
-
-Protection de l’équilibre écologique
 
 Calcul des niveaux des substances réglementées
 
 Aux fins des art. 2, 2A à 2I et 5, chacune des Parties détermine, pour chaque groupe
-de substances de l’annexe A, annexe B, annexe C ou annexe E, les niveaux calculés:38
+de substances de l’annexe A, annexe B, annexe C ou annexe E, les niveaux calculés:43
+
+41
+42
+
+43
+
+44
+
+14
+
 a)
 
 de sa production:
-i)39 en multipliant la quantité annuelle de chacune des substances réglementées qu’elle produit par le potentiel d’appauvrissement de la couche
+i)44 en multipliant la quantité annuelle de chacune des substances réglementées qu’elle produit par le potentiel d’appauvrissement de la couche
 d’ozone spécifié à l’annexe A, annexe B, annexe C ou annexe E pour
 cette substance;
 ii) en additionnant les résultats pour chacun de ces groupes;
@@ -753,27 +783,10 @@ et de ses importations et en soustrayant le niveau calculé de ses exportations,
 déterminé conformément aux par. a) et b). Toutefois, à compter du 1er janvier 1993, aucune exportation de substances réglementées vers des Etats qui
 ne sont pas Parties ne sera soustraite dans le calcul du niveau de consommation de la Partie exportatrice.
 
-Art. 4
-
-Réglementation des échanges commerciaux avec les Etats
-non parties au Protocole
-
-1.40 A compter du 1er janvier 1990, chaque Partie interdit l’importation des substances réglementées de l’annexe A en provenance de tout Etat non Partie au présent
-Protocole.
-1bis.41 Dans un délai d’un an à compter de la date d’entrée en vigueur du présent
-paragraphe, chaque Partie interdit l’importation des substances réglementées de
-l’annexe B en provenance de tout Etat non Partie au présent Protocole.
-
-38
-
-39
-
-40
-
-41
-
-14
-
+Anciennement par. 5.
+Introduit par l’art. 1, let. D de l’Am. du 3 déc. 1999, approuvé par l’Ass. féd. le
+6 juin 2002, en vigueur pour la Suisse depuis le 26 nov. 2002 (RO 2003 3294 3287;
+FF 2002 906).
 Mise à jour selon l’art. 1, let. J de l’Am. du 25 nov. 1992, approuvé par l’Ass. féd. le
 11 juin 1996, en vigueur pour la Suisse depuis le 15 déc. 1996 (RO 2002 2793 2792;
 FF 1996 I 493) et selon l’art. 1, let. E de l’Am. du 3 déc. 1999, approuvé par l’Ass. féd. le
@@ -782,44 +795,35 @@ FF 2002 906).
 Mis à jour selon l’art. 1, let. J de l’Am. du 25 nov. 1992, approuvé par l’Ass. féd. le
 11 juin 1996, en vigueur pour la Suisse depuis le 15 déc. 1996 (RO 2002 2793 2792;
 FF 1996 I 493).
-Nouvelle teneur selon l’art. 1, let. O de l’Am. du 29 juin 1990, approuvé par l’Ass. féd. le
-3 juin 1992, en vigueur pour la Suisse depuis le 15 déc. 1992 (RO 1993 1078, 1992 2227;
-FF 1991 IV 221).
-Introduit par l’art. 1, let. O de l’Am. du 29 juin 1990, approuvé par l’Ass. féd. le
-3 juin 1992, en vigueur pour la Suisse depuis le 15 déc. 1992 (RO 1993 1078, 1992 2227;
-FF 1991 IV 221).
 
 Substances qui appauvrissent la couche d’ozone. Prot. de Montréal
 
+Art. 4
+
 0.814.021
 
-1ter.42 Dans un délai d’un an à compter de la date d’entrée en vigueur du présent paragraphe, chacune des Parties interdit l’importation des substances réglementées du
+Réglementation des échanges commerciaux avec les Etats
+non parties au Protocole
+
+1.45 A compter du 1er janvier 1990, chaque Partie interdit l’importation des substances réglementées de l’annexe A en provenance de tout Etat non Partie au présent
+Protocole.
+1bis.46 Dans un délai d’un an à compter de la date d’entrée en vigueur du présent
+paragraphe, chaque Partie interdit l’importation des substances réglementées de
+l’annexe B en provenance de tout Etat non Partie au présent Protocole.
+1ter.47 Dans un délai d’un an à compter de la date d’entrée en vigueur du présent paragraphe, chacune des Parties interdit l’importation des substances réglementées du
 Groupe II de l’annexe C en provenance de tout Etat non Partie au présent Protocole.
-1quater.43 Dans un délai de un an à compter de la date d’entrée en vigueur du présent
+1quater.48 Dans un délai de un an à compter de la date d’entrée en vigueur du présent
 paragraphe, chacune des Parties interdit l’importation de la substance réglementée
 de l’annexe E en provenance de tout Etat non Partie au présent Protocole.
-1quinquies.44 A compter du 1er janvier 2004, chaque Partie interdit l’importation des
+1quinquies.49 A compter du 1er janvier 2004, chaque Partie interdit l’importation des
 substances réglementées du Groupe I de l’annexe C à partir de tout Etat non-Partie
 au présent Protocole.
-1sexies.45 Dans un délai d’un an à compter de la date d’entrée en vigueur du présent
+1sexies.50 Dans un délai d’un an à compter de la date d’entrée en vigueur du présent
 paragraphe, chaque Partie interdit l’importation des substances réglementées du
 Groupe III de l’Annexe C à partir de tout Etat qui n’est pas Partie au présent Protocole.
-2.46 A compter du 1er janvier 1993, chaque Partie interdit l’exportation de l’une
+2.51 A compter du 1er janvier 1993, chaque Partie interdit l’exportation de l’une
 quelconque des substances réglementées de l’annexe A vers un Etat non Partie au
 présent Protocole.
-2bis.47 A partir d’une année après l’entrée en vigueur du présent paragraphe, chaque
-Partie interdit l’exportation de l’une quelconque des substances réglementées de
-l’annexe B vers un Etat non Partie au présent Protocole.
-2ter.48 A partir d’un an après l’entrée en vigueur du présent paragraphe, chaque
-Partie interdit l’exportation de l’une quelconque des substances réglementées du
-Groupe II de l’annexe C vers un Etat non Partie au présent Protocole.
-
-42
-
-43
-
-44
-
 45
 
 46
@@ -828,6 +832,18 @@ Groupe II de l’annexe C vers un Etat non Partie au présent Protocole.
 
 48
 
+49
+
+50
+
+51
+
+Nouvelle teneur selon l’art. 1, let. O de l’Am. du 29 juin 1990, approuvé par l’Ass. féd. le
+3 juin 1992, en vigueur pour la Suisse depuis le 15 déc. 1992 (RO 1993 1078, 1992 2227;
+FF 1991 IV 221).
+Introduit par l’art. 1, let. O de l’Am. du 29 juin 1990, approuvé par l’Ass. féd. le
+3 juin 1992, en vigueur pour la Suisse depuis le 15 déc. 1992 (RO 1993 1078, 1992 2227;
+FF 1991 IV 221).
 Introduit par l’art. 1, let. K de l’Am. du 25 nov. 1992, approuvé par l’Ass. féd. le
 11 juin 1996, en vigueur pour la Suisse depuis le 15 déc. 1996 (RO 2002 2793 2792;
 FF 1996 I 493).
@@ -843,12 +859,6 @@ FF 2002 906).
 Nouvelle teneur selon l’art. 1, let. O de l’Am. du 29 juin 1990, approuvé par l’Ass. féd. le
 3 juin 1992, en vigueur pour la Suisse depuis le 15 déc. 1992 (RO 1993 1078, 1992 2227;
 FF 1991 IV 221).
-Introduit par l’art. 1, let. O de l’Am. du 29 juin 1990, approuvé par l’Ass. féd. le
-3 juin 1992, en vigueur pour la Suisse depuis le 15 déc. 1992 (RO 1993 1078, 1992 2227;
-FF 1991 IV 221).
-Introduit par l’art. 1, let. L de l’Am. du 25 nov. 1992, approuvé par l’Ass. féd. le
-11 juin 1996, en vigueur pour la Suisse depuis le 15 déc. 1996 (RO 2002 2793 2792; FF
-1996 I 493).
 
 15
 
@@ -856,37 +866,30 @@ Introduit par l’art. 1, let. L de l’Am. du 25 nov. 1992, approuvé par l’A
 
 Protection de l’équilibre écologique
 
-2quater.49 Un an après la date d’entrée en vigueur du présent paragraphe, chacune des
+2bis.52 A partir d’une année après l’entrée en vigueur du présent paragraphe, chaque
+Partie interdit l’exportation de l’une quelconque des substances réglementées de
+l’annexe B vers un Etat non Partie au présent Protocole.
+2ter.53 A partir d’un an après l’entrée en vigueur du présent paragraphe, chaque
+Partie interdit l’exportation de l’une quelconque des substances réglementées du
+Groupe II de l’annexe C vers un Etat non Partie au présent Protocole.
+2quater.54 Un an après la date d’entrée en vigueur du présent paragraphe, chacune des
 Parties interdit l’exportation de la substance réglementée de l’annexe E vers un Etat
 non Partie au présent Protocole.
-2quinquies.50 A compter du 1er janvier 2004, chaque Partie interdit l’exportation des
+2quinquies.55 A compter du 1er janvier 2004, chaque Partie interdit l’exportation des
 substances réglementées du Groupe I de l’annexe C à destination de tout Etat nonPartie au présent Protocole.
-2sexies.51 Dans un délai d’un an à compter de la date d’entrée en vigueur du présent
+2sexies.56 Dans un délai d’un an à compter de la date d’entrée en vigueur du présent
 paragraphe, chaque Partie interdit l’exportation des substances réglementées du
 Groupe III de l’Annexe C à destination de tout Etat qui n’est pas Partie au présent
 Protocole.
-3.52 Au 1er janvier 1992, les Parties auront établi sous forme d’annexe une liste des
+3.57 Au 1er janvier 1992, les Parties auront établi sous forme d’annexe une liste des
 produits contenant des substances réglementées de l’annexe A, conformément aux
 procédures spécifiées à l’art. 10 de la Convention. Les Parties qui ne s’y sont pas
 opposées, conformément à ces procédures, interdisent, dans un délai d’un an à
 compter de la date d’entrée en vigueur de l’annexe, l’importation de ces produits en
 provenance de tout Etat non Partie au présent Protocole.
-3bis.53 Dans un délai de trois ans à compter de la date d’entrée en vigueur du présent
+3bis.58 Dans un délai de trois ans à compter de la date d’entrée en vigueur du présent
 paragraphe, les Parties établissent, sous forme d’annexe, une liste des produits
 contenant des substances réglementées de l’annexe B, conformément aux procédures
-spécifiées à l’art. 10 de la Convention. Les Parties qui ne s’y sont pas opposées,
-conformément à ces procédures, interdisent, dans un délai d’un an à compter de la
-date d’entrée en vigueur de l’annexe, l’importation de ces produits en provenance de
-tout Etat non Partie au présent protocole.
-3ter.54 Dans un délai de trois ans à compter de la date d’entrée en vigueur du présent
-paragraphe, les Parties établissent, sous forme d’annexé, une liste des produits contenant des substances réglementées du Groupe II de l’annexe C, conformément aux
-procédures spécifiées à l’art. 10 de la Convention55. Les Parties qui ne s’y sont pas
-49
-
-50
-
-51
-
 52
 
 53
@@ -895,8 +898,20 @@ procédures spécifiées à l’art. 10 de la Convention55. Les Parties qui ne s
 
 55
 
+56
+
+57
+
+58
+
 16
 
+Introduit par l’art. 1, let. O de l’Am. du 29 juin 1990, approuvé par l’Ass. féd. le
+3 juin 1992, en vigueur pour la Suisse depuis le 15 déc. 1992 (RO 1993 1078, 1992 2227;
+FF 1991 IV 221).
+Introduit par l’art. 1, let. L de l’Am. du 25 nov. 1992, approuvé par l’Ass. féd. le
+11 juin 1996, en vigueur pour la Suisse depuis le 15 déc. 1996 (RO 2002 2793 2792; FF
+1996 I 493).
 Introduit par l’art. 1, let. B de l’Am. du 17 sept. 1997, approuvé par l’Ass. féd. le
 6 juin 2002, en vigueur pour la Suisse depuis le 26 nov. 2002 (RO 2003 3288 3287; FF
 2002 906).
@@ -912,17 +927,20 @@ FF 1991 IV 221).
 Introduit par l’art. 1, let. O de l’Am. du 29 juin 1990, approuvé par l’Ass. féd. le
 3 juin 1992, en vigueur pour la Suisse depuis le 15 déc. 1992 (RO 1993 1078, 1992 2227;
 FF 1991 IV 221).
-Introduit par l’art. 1, let. M de l’Am. du 25 nov. 1992, approuvé par l’Ass. féd. le
-11 juin 1996, en vigueur pour la Suisse depuis le 15 déc. 1996 (RO 2002 2793 2792;
-FF 1996 I 493).
-RS 0.814.02
 
 Substances qui appauvrissent la couche d’ozone. Prot. de Montréal
 
 0.814.021
 
+spécifiées à l’art. 10 de la Convention. Les Parties qui ne s’y sont pas opposées,
+conformément à ces procédures, interdisent, dans un délai d’un an à compter de la
+date d’entrée en vigueur de l’annexe, l’importation de ces produits en provenance de
+tout Etat non Partie au présent protocole.
+3ter.59 Dans un délai de trois ans à compter de la date d’entrée en vigueur du présent
+paragraphe, les Parties établissent, sous forme d’annexé, une liste des produits contenant des substances réglementées du Groupe II de l’annexe C, conformément aux
+procédures spécifiées à l’art. 10 de la Convention60. Les Parties qui ne s’y sont pas
 opposées conformément à ces procédures interdisent, dans un délai d’un an à compter de la date d’entrée en vigueur de l’annexe, l’importation de ces produits en provenance de tout Etat non Partie au présent Protocole.
-4.56 Au 1er janvier 1994, les Parties auront décidé de la possibilité d’interdire ou de
+4.61 Au 1er janvier 1994, les Parties auront décidé de la possibilité d’interdire ou de
 limiter les importations, à partir de tout Etat non Partie au présent Protocole, de
 produits fabriqués à l’aide des substances réglementées de l’annexe A mais qui ne
 les contiennent pas. Si cette possibilité est reconnue, les Parties établissent, sous
@@ -931,28 +949,27 @@ l’art. 10 de la Convention. Les Parties qui ne s’y sont pas opposées, confo
 ces procédures, interdisent ou limitent, dans un délai d’un an à compter de la date
 d’entrée en vigueur de l’annexe, l’importation de ces produits en provenance de tout
 Etat non Partie au présent Protocole.
-4bis.57 Dans un délai de cinq ans à compter de la date d’entrée en vigueur du présent
+4bis.62 Dans un délai de cinq ans à compter de la date d’entrée en vigueur du présent
 paragraphe, les Parties décident de la possibilité d’interdire ou de limiter les importations, à partir de tout Etat non Partie au présent Protocole, de produits fabriqués à
 l’aide de substances réglementées de l’annexe B mais qui ne les contiennent pas. Si
 cette possibilité est reconnue, les Parties établissent, sous forme d’annexe, une liste
 desdits produits conformément aux procédures spécifiées à l’art. 10 de la Convention. Les Parties qui ne se sont pas opposées à l’annexe, conformément à ces procédures, interdisent ou limitent, dans un délai d’un an à compter de la date d’entrée en
 vigueur de l’annexe, l’importation de ces produits en provenance de tout Etat non
 Partie au présent Protocole.
-4ter.58 Dans un délai de cinq ans à compter de la date d’entrée en vigueur du présent
-paragraphe, les Parties décident de la possibilité d’interdire ou de limiter les importations, à partir de tout Etat non Partie au présent Protocole, de produits fabriqués à
-l’aide de substances réglementées du Groupe II de l’annexe C mais qu’il ne les contiennent pas. Si cette possibilité est reconnue, les Parties établissent, sous forme
-d’annexe, une liste desdits produits conformément aux procédures spécifiées à
-l’art. 10 de la Convention. Les Parties qui ne s’y sont pas opposées conformément à
-ces procédures interdisent ou limitent, dans un délai d’un an à compter de la date
-d’entrée en vigueur de l’annexe, l’importation de ces produits en provenance de tout
-Etat non Partie au présent Protocole.
+4ter.63 Dans un délai de cinq ans à compter de la date d’entrée en vigueur du présent
+paragraphe, les Parties décident de la possibilité d’interdire ou de limiter les impor59
 
-56
+60
+61
 
-57
+62
 
-58
+63
 
+Introduit par l’art. 1, let. M de l’Am. du 25 nov. 1992, approuvé par l’Ass. féd. le
+11 juin 1996, en vigueur pour la Suisse depuis le 15 déc. 1996 (RO 2002 2793 2792;
+FF 1996 I 493).
+RS 0.814.02
 Nouvelle teneur selon l’art. 1, let. O de l’Am. du 29 juin 1990, approuvé par l’Ass. féd. le
 3 juin 1992, en vigueur pour la Suisse depuis le 15 déc. 1992 (RO 1993 1078, 1992 2227;
 FF 1991 IV 221).
@@ -969,35 +986,35 @@ FF 1996 I 493).
 
 Protection de l’équilibre écologique
 
-5.59 Chacune des Parties entreprend, dans toute la mesure du possible, de décourager les exportations des techniques de production ou d’utilisation des substances
+tations, à partir de tout Etat non Partie au présent Protocole, de produits fabriqués à
+l’aide de substances réglementées du Groupe II de l’annexe C mais qu’il ne les contiennent pas. Si cette possibilité est reconnue, les Parties établissent, sous forme
+d’annexe, une liste desdits produits conformément aux procédures spécifiées à
+l’art. 10 de la Convention. Les Parties qui ne s’y sont pas opposées conformément à
+ces procédures interdisent ou limitent, dans un délai d’un an à compter de la date
+d’entrée en vigueur de l’annexe, l’importation de ces produits en provenance de tout
+Etat non Partie au présent Protocole.
+5.64 Chacune des Parties entreprend, dans toute la mesure du possible, de décourager les exportations des techniques de production ou d’utilisation des substances
 réglementées figurant aux annexes A, B, C et E vers tout Etat non Partie au Protocole.
-6.60 Chacune des Parties s’abstient de fournir subventions, aide, crédits, garanties ou
+6.65 Chacune des Parties s’abstient de fournir subventions, aide, crédits, garanties ou
 programmes d’assurance supplémentaires pour l’exportation, vers les Etats non Parties au présent Protocole, de produits, d’équipements, d’installations ou de techniques de nature à faciliter la production de substances réglementées figurant aux
 annexes A, B, C et E.
-7.61 Les dispositions des par. 5 et 6 ne s’appliquent pas aux produits, équipements,
+7.66 Les dispositions des par. 5 et 6 ne s’appliquent pas aux produits, équipements,
 installations ou techniques qui servent à améliorer le confinement, la récupération, le
 recyclage ou la destruction des substances réglementées figurant aux annexes A et B
 et dans le Groupe II de l’annexe C, à promouvoir la production de substances de
 substitution, ou à contribuer par d’autres moyens à la réduction des émissions de
 substances réglementées figurant aux annexes A, B, C et E.
-8.62 Nonobstant les dispositions du présent article, les importations et les exportations mentionnées aux par. 1 à 4ter du présent article peuvent être autorisées à partir
+8.67 Nonobstant les dispositions du présent article, les importations et les exportations mentionnées aux par. 1 à 4ter du présent article peuvent être autorisées à partir
 ou à destination d’un Etat non Partie au présent Protocole, à condition qu’une réunion des Parties ait conclu que ledit Etat observe scrupuleusement les dispositions
 des art. 2A à 2I et du présent article et qu’il a communiqué des données à cet effet
 comme cela est précisé à l’art. 7.
-9.63 Aux fins du présent article, l’expression «Etat non Partie au présent Protocole»
-désigne, en ce qui concerne toute substance réglementée, un Etat ou une organisation
-régionale d’intégration économique qui n’a pas accepté d’être lié par les mesures de
-réglementation en vigueur pour cette substance.
+64
 
-59
+65
 
-60
+66
 
-61
-
-62
-
-63
+67
 
 18
 
@@ -1017,19 +1034,20 @@ de l’Am. du 25 nov. 1992, approuvé par l’Ass. féd. le 11 juin 1996 (RO 200
 FF 1996 I 493) et selon l’art. 1, let. I de l’Am. du 3 déc. 1999, approuvé par l’Ass. féd. le
 6 juin 2002, en vigueur pour la Suisse depuis le 26 nov. 2002 (RO 2003 3294 3287;
 FF 2002 906).
-Introduit par l’art. 1, let. O de l’Am. du 29 juin 1990, approuvé par l’Ass. féd. le
-3 juin 1992, en vigueur pour la Suisse depuis le 15 déc. 1992 (RO 1993 1078, 1992 2227;
-FF 1991 IV 221).
 
 Substances qui appauvrissent la couche d’ozone. Prot. de Montréal
 
 0.814.021
 
-10.64 Le 1er janvier 1996 au plus tard, les Parties auront décidé s’il convient de
+9.68 Aux fins du présent article, l’expression «Etat non Partie au présent Protocole»
+désigne, en ce qui concerne toute substance réglementée, un Etat ou une organisation
+régionale d’intégration économique qui n’a pas accepté d’être lié par les mesures de
+réglementation en vigueur pour cette substance.
+10.69 Le 1er janvier 1996 au plus tard, les Parties auront décidé s’il convient de
 modifier le présent Protocole afin d’étendre les mesures prévues par le présent
 article aux échanges des substances réglementées du Groupe I de l’annexe C et de
 l’annexe E avec les Etats qui ne sont pas Parties au Protocole.
-Art. 4A65
+Art. 4A70
 
 Réglementation des échanges commerciaux avec les Parties
 
@@ -1041,7 +1059,7 @@ recyclées et régénérées de ladite substance lorsque ces quantités sont des
 d’autres fins que la destruction.
 2. Le par. 1 du présent article s’applique sous réserve de l’application de l’art. 11 de
 la Convention et de la procédure de non respect élaborée au titre de l’art. 8 du Protocole.
-Art. 4B66
+Art. 4B71
 
 Autorisation
 
@@ -1052,18 +1070,17 @@ des importations et des exportations de substances réglementées nouvelles, uti
 recyclées et régénérées des annexes A à E.
 2. Nonobstant les dispositions du par. 1 du présent article, chaque Partie visée au
 par. 1 de l’art. 5 qui décide qu’elle n’est pas en mesure de mettre en place et en œuvre un système d’autorisation des importations et des exportations des substances
-réglementées des annexes C et E peut reporter au 1er janvier 2005 et au 1er janvier
-2002, respectivement, l’adoption de ces mesures.
-3. Chaque Partie, dans un délai de trois mois à compter de la date d’entrée en
-vigueur du système d’autorisation, fait rapport au Secrétariat sur la mise en place et
-le fonctionnement dudit système.
+68
 
-64
+69
 
-65
+70
 
-66
+71
 
+Introduit par l’art. 1, let. O de l’Am. du 29 juin 1990, approuvé par l’Ass. féd. le
+3 juin 1992, en vigueur pour la Suisse depuis le 15 déc. 1992 (RO 1993 1078, 1992 2227;
+FF 1991 IV 221).
 Introduit par l’art. 1, let. Q de l’Am. du 25 nov. 1992, approuvé par l’Ass. féd. le
 11 juin 1996, en vigueur pour la Suisse depuis le 15 déc. 1996 (RO 2002 2793 2792;
 FF 1996 I 493).
@@ -1080,16 +1097,19 @@ FF 2002 906).
 
 Protection de l’équilibre écologique
 
+réglementées des annexes C et E peut reporter au 1er janvier 2005 et au 1er janvier
+2002, respectivement, l’adoption de ces mesures.
+3. Chaque Partie, dans un délai de trois mois à compter de la date d’entrée en
+vigueur du système d’autorisation, fait rapport au Secrétariat sur la mise en place et
+le fonctionnement dudit système.
 4. Le Secrétariat établit et diffuse périodiquement à toutes les Parties la liste des
 Parties ayant fait rapport sur leur système d’autorisation et communique cette information au Comité d’application aux fins d’examen de recommandations appropriées
 aux Parties.
-Art. 567
+Art. 572
 
 Situation particulière des pays en développement
 
-1.68
-
-Toute Partie qui est un pays en développement et dont le niveau calculé annuel
+1.73 Toute Partie qui est un pays en développement et dont le niveau calculé annuel
 de consommation des substances réglementées de l’annexe A est inférieur à 0,3 kg
 par habitant à la date d’entrée en vigueur du Protocole à son égard ou à tout moment
 par la suite jusqu’au 1er janvier 1999 est autorisée, pour satisfaire ses besoins intérieurs fondamentaux, à surseoir pendant dix ans à l’observation des mesures de
@@ -1097,10 +1117,18 @@ réglementation indiquées aux art. 2A à 2E, sous réserve que tout amendement 
 Parties à Londres le 29 juin 1990 s’applique aux Parties visées au présent paragraphe
 après que l’examen prévu au par. 8 du présent article ait été effectué, et qu’il soit
 tenu compte des conclusions de cet examen.
-
-1bis.69 Compte tenu de l’examen visé au par. 8 du présent article, des estimations
+1bis.74 Compte tenu de l’examen visé au par. 8 du présent article, des estimations
 faites en application de l’art. 6 et de tous autres renseignements pertinents, les Parties décident le 1er janvier 1996 au plus tard, conformément à la procédure énoncée
 au par. 9 de l’art. 2:
+
+72
+
+73
+
+74
+
+20
+
 a)
 
 en ce qui concerne les par. 1 à 6 de l’art. 2F, de l’année de référence, des niveaux initiaux, des calendriers de réglementation et de la date d’élimination
@@ -1114,23 +1142,6 @@ en ce qui concerne l’art. 2G, de la date correspondant à la production et à 
 consommation des substances réglementées du Groupe II de l’annexe C qui
 est applicable aux Parties visées au présent par. 1 du présent article;
 
-c)
-
-en ce qui concerne l’art. 2H, de l’année de référence, des niveaux initiaux et
-des calendriers de réglementation de la consommation et de la production de
-la substance réglementée de l’annexe E qui sont applicables aux Parties
-visées au par. 1 du présent article.
-
-2. Toutefois, toute Partie visée au par. 1 du présent article ne doit pas dépasser un
-niveau calculé annuel de consommation des substances réglementées à l’annexe A
-67
-
-68
-
-69
-
-20
-
 Nouvelle teneur selon l’art. 1, let. P de l’Am. du 29 juin 1990, approuvé par l’Ass. féd. le
 3 juin 1992, en vigueur pour la Suisse depuis le 15 déc. 1992 (RO 1993 1078, 1992 2227;
 FF 1991 IV 221).
@@ -1143,62 +1154,58 @@ FF 1996 I 493).
 
 Substances qui appauvrissent la couche d’ozone. Prot. de Montréal
 
+c)
+
 0.814.021
 
+en ce qui concerne l’art. 2H, de l’année de référence, des niveaux initiaux et
+des calendriers de réglementation de la consommation et de la production de
+la substance réglementée de l’annexe E qui sont applicables aux Parties
+visées au par. 1 du présent article.
+
+2. Toutefois, toute Partie visée au par. 1 du présent article ne doit pas dépasser un
+niveau calculé annuel de consommation des substances réglementées à l’annexe A
 de 0,3 kg par habitant ni un niveau calculé annuel de consommation des substances
 réglementées à l’annexe B de 0,2 kg par habitant.
 3. Lorsqu’elle applique une mesure de réglementation énoncée aux art. 2A à 2E,
 toute Partie visée au par. 1 du présent article est autorisée à utiliser:
-a)
-
-s’il s’agit des substances réglementées figurant à l’annexe A, soit la moyenne de son niveau calculé de consommation annuelle pour la période allant de
+a)75 s’il s’agit des substances réglementées figurant à l’annexe A, soit la moyenne de son niveau calculé de consommation annuelle pour la période allant de
 1995 à 1997 inclus, soit le niveau calculé de consommation de 0,3 kg par
 habitant, le chiffre le plus bas étant retenu, pour déterminer si elle observe
-les mesures de réglementation;
-
-b)
-
-s’il s’agit des substances réglementées figurant à l’annexe B, soit la moyenne de son niveau calculé de consommation annuelle pour la période allant de
+les mesures de réglementation en ce qui concerne la consommation;
+b)76 s’il s’agit des substances réglementées figurant à l’annexe B, soit la moyenne de son niveau calculé de consommation annuelle pour la période allant de
 1998 à 2000 inclus, soit le niveau calculé de consommation de 0,2 kg par
 habitant, le chiffre le plus bas étant retenu, pour déterminer si elle observe
-les mesures de réglementation.
-
-4.70 Toute Partie visée au par. 1 du présent article qui, à tout moment avant d’être
+les mesures de réglementation en ce qui concerne la consommation;
+c)77 S’il s’agit des substances réglementées de l’annexe A, soit la moyenne de
+son niveau calculé de production annuelle pour la période allant de 1995 à
+1997 inclus, soit le niveau calculé de production de 0,3 kg par habitant, le
+chiffre le plus bas étant retenu, pour déterminer si elle observe les mesures
+de réglementation en ce qui concerne la production;
+d)78 S’il s’agit de substances réglementées figurant à l’annexe B, soit la moyenne
+de son niveau calculé de production annuelle pour la période allant de 1998 à
+2000 inclus, soit le niveau calculé de production de 0,2 kg par habitant, le
+chiffre le plus bas étant retenu, pour déterminer si elle observe les mesures
+de réglementation en ce qui concerne la production.
+4.79 Toute Partie visée au par. 1 du présent article qui, à tout moment avant d’être
 assujettie aux obligations énoncées aux art. art. 2A à 2I découlant des mesures de
-réglementation, se trouve dans l’incapacité d’obtenir des quantités suffisantes de
-substances réglementées, peut notifier cette situation au Secrétariat. Le Secrétariat
-communique aussitôt un exemplaire de cette notification aux autres Parties, qui
-examinent le problème à leur réunion suivante et décident des mesures appropriées à
-prendre.
-5.71 Le développement des moyens permettant aux Parties visées au par. 1 de l’art.
-5 de s’acquitter de l’obligation de se conformer aux mesures de réglementation
-énoncées aux art. 2A à 2E et art. 2I et toute mesure de réglementation prévue aux
-art. 2F à 2H décidée en application du par. 1bis du présent article et de les appliquer
-dépendra de la mise en œuvre effective de la coopération financière prévue à l’art.
-10 et au transfert de technologie prévu à l’art. 10 A.
-6.72 Toute Partie visée au par. 1 de l’art. 5 peut, à tout moment, faire savoir par écrit
-au Secrétariat que, ayant pris toutes les mesures en son pouvoir, elle n’est pas en
-mesure d’appliquer une ou plusieurs des mesures de réglementation stipulées par les
-art. Art. 2A à 2E et art. 2I ou toutes obligations prévues aux art. 2F à 2H décidées en
-application du par. 1bis du présent article, du fait que les dispositions des art. 10 et
-10 A n’ont pas été suffisamment observées. Le Secrétariat transmet immédiatement
-70
+75
+76
+77
+78
+79
 
-71
-
-72
-
+Mise à jour selon les ajustements du 17 sept. 1997, en vigueur pour la Suisse depuis le
+5 juin 1998 (RO 2013 1279).
+Mise à jour selon les ajustements du 17 sept. 1997, en vigueur pour la Suisse depuis le
+5 juin 1998 (RO 2013 1279).
+Introduite par les ajustements du 17 sept. 1997, en vigueur pour la Suisse depuis le
+5 juin 1998 (RO 2013 1279).
+Introduite par les ajustements du 17 sept. 1997, en vigueur pour la Suisse depuis le
+5 juin 1998 (RO 2013 1279).
 Mis à jour selon l’art. 1, let. J de l’Am. du 3 déc. 1999, approuvé par l’Ass. féd. le
 6 juin 2002, en vigueur pour la Suisse depuis le 26 nov. 2002 (RO 2003 3294 3287;
 FF 2002 906).
-Mis à jour selon l’art. 1, let. U de l’Am. du 25 nov. 1992, approuvé par l’Ass. féd. le
-11 juin 1996 (RO 2002 2793 2792; FF 1996 I 493) et selon l’art. 1, let. K de l’Am. du
-3 déc. 1999, approuvé par l’Ass. féd. le 6 juin 2002, en vigueur pour la Suisse depuis le
-26 nov. 2002 (RO 2003 3294 3287; FF 2002 906).
-Mis à jour selon l’art. 1, let. V de l’Am. du 25 nov. 1992, approuvé par l’Ass. féd. le
-11 juin 1996 (RO 2002 2793 2792; FF 1996 I 493) et l’art. 1, let. K de l’Am. du
-3 déc. 1999, approuvé par l’Ass. féd. le 6 juin 2002, en vigueur pour la Suisse depuis le
-26 nov. 2002 (RO 2003 3294 3287; FF 2002 906).
 
 21
 
@@ -1206,6 +1213,23 @@ Mis à jour selon l’art. 1, let. V de l’Am. du 25 nov. 1992, approuvé par l
 
 Protection de l’équilibre écologique
 
+réglementation, se trouve dans l’incapacité d’obtenir des quantités suffisantes de
+substances réglementées, peut notifier cette situation au Secrétariat. Le Secrétariat
+communique aussitôt un exemplaire de cette notification aux autres Parties, qui
+examinent le problème à leur réunion suivante et décident des mesures appropriées à
+prendre.
+5.80 Le développement des moyens permettant aux Parties visées au par. 1 de l’art.
+5 de s’acquitter de l’obligation de se conformer aux mesures de réglementation
+énoncées aux art. 2A à 2E et art. 2I et toute mesure de réglementation prévue aux
+art. 2F à 2H décidée en application du par. 1bis du présent article et de les appliquer
+dépendra de la mise en œuvre effective de la coopération financière prévue à l’art.
+10 et au transfert de technologie prévu à l’art. 10 A.
+6.81 Toute Partie visée au par. 1 de l’art. 5 peut, à tout moment, faire savoir par écrit
+au Secrétariat que, ayant pris toutes les mesures en son pouvoir, elle n’est pas en
+mesure d’appliquer une ou plusieurs des mesures de réglementation stipulées par les
+art. Art. 2A à 2E et art. 2I ou toutes obligations prévues aux art. 2F à 2H décidées en
+application du par. 1bis du présent article, du fait que les dispositions des art. 10 et
+10 A n’ont pas été suffisamment observées. Le Secrétariat transmet immédiatement
 un exemplaire de cette notification aux Parties qui examinent la question à leur
 réunion suivante compte dûment tenu du par. 5 du présent article, et décident des
 mesures appropriées.
@@ -1218,15 +1242,38 @@ visées au paragraphe 1 du présent article, notamment en ce qui concerne la mis
 œuvre effective de la coopération financière et le transfert des techniques prévus à
 leur intention et adopte les modifications qu’il pourrait être nécessaire d’apporter
 aux mesures de réglementation qui s’appliquent à ces Parties.
-8bis.73 Sur la base des conclusions de l’examen visé au par. 8 plus haut:
+8bis.82 Sur la base des conclusions de l’examen visé au par. 8 plus haut:
 a)
+
+80
+
+81
+
+82
+
+22
 
 S’agissant de substances réglementées de l’annexe A, une Partie visée au
 par. 1 du présent article est autorisée, pour satisfaire ses besoins intérieurs
+
+Mis à jour selon l’art. 1, let. U de l’Am. du 25 nov. 1992, approuvé par l’Ass. féd. le
+11 juin 1996 (RO 2002 2793 2792; FF 1996 I 493) et selon l’art. 1, let. K de l’Am. du
+3 déc. 1999, approuvé par l’Ass. féd. le 6 juin 2002, en vigueur pour la Suisse depuis le
+26 nov. 2002 (RO 2003 3294 3287; FF 2002 906).
+Mis à jour selon l’art. 1, let. V de l’Am. du 25 nov. 1992, approuvé par l’Ass. féd. le
+11 juin 1996 (RO 2002 2793 2792; FF 1996 I 493) et l’art. 1, let. K de l’Am. du
+3 déc. 1999, approuvé par l’Ass. féd. le 6 juin 2002, en vigueur pour la Suisse depuis le
+26 nov. 2002 (RO 2003 3294 3287; FF 2002 906).
+Introduit par les ajustements du 7 déc. 1995, en vigueur pour la Suisse depuis le 5 août
+1996 (RO 2013 1275).
+
+Substances qui appauvrissent la couche d’ozone. Prot. de Montréal
+
+0.814.021
+
 fondamentaux, à surseoir pendant dix ans au respect des mesures de réglementation adoptées par la deuxième Réunion des Parties à Londres, le
 29 juin 1990; il conviendra en conséquence de lire toute référence dans le
 Protocole aux art. 2A et 2B en tenant compte de ce qui précède.
-
 b)
 
 S’agissant des substances réglementées inscrites à l’annexe B, une Partie
@@ -1236,34 +1283,21 @@ de réglementation adoptées par la deuxième Réunion des Parties à Londres,
 le 29 juin 1990; il conviendra en conséquence de lire toute référence dans le
 Protocole aux art. 2C à 2E en tenant compte de ce qui précède.
 
-8ter.74 Conformément au par. 1bis ci-dessus:
-a)75 chaque Partie visée au par. 1 du présent article veille à ce qu’au cours de la
+8ter.83 Conformément au par. 1bis ci-dessus:
+a)84 chaque Partie visée au par. 1 du présent article veille à ce qu’au cours de la
 période de douze mois débutant le 1er janvier 2016, et par la suite au cours
 de chaque période de douze mois, son niveau calculé de consommation annuelle de substances réglementées du groupe I de l’annexe C n’excède pas
 son niveau calculé de consommation de 2015. A compter du 1er janvier
 2016, chaque Partie visée au par. I du présent article observe les mesures de
 réglementation stipulées au par. 8 de l’art. 2F, et pour déterminer si elle se
-
-73
-74
-75
-
-22
-
-Introduit par les ajustements du 7 déc. 1995, en vigueur pour la Suisse depuis le 5 août
-1996 (RO 2013 1275).
-Introduit par les ajustements du 7 déc. 1995, en vigueur pour la Suisse depuis le 5 août
-1996 (RO 2013 1275).
-Mise à jour selon l’art. 1, let. L de l’Am. du 3 déc. 1999, approuvé par l’Ass. féd. le
-6 juin 2002, en vigueur pour la Suisse depuis le 26 nov. 2002 (RO 2003 3294 3287;
-FF 2002 906).
-
-Substances qui appauvrissent la couche d’ozone. Prot. de Montréal
-
-0.814.021
-
 conforme à ces mesures de réglementation, elle recourt à la moyenne de ses
 niveaux calculés de production et de consommation en 2015.
+
+83
+84
+
+85
+
 b)
 
 chaque Partie visée au par. 1 du présent article veille à ce qu’au cours de la
@@ -1284,15 +1318,42 @@ article se conforme aux mesures de réglementation énoncées au par. 1
 de l’art. 2H et, pour déterminer si elle se conforme à ces mesures de
 réglementation, elle recourt à la moyenne de son niveau calculé de
 consommation et de production annuelle, respectivement, pour la
-période allant de 1995 à 1998 inclus;
-ii) les niveaux de consommation et de production calculés au titre du présent alinéa ne tiennent pas compte des quantités utilisées par la Partie
+période allant de 1995 à 1998 inclus,
+ii)85 chaque Partie visée au par. 1 du présent article veille à ce qu’au cours
+de la période de douze mois débutant le 1er janvier 2005, et par la suite
+
+Introduit par les ajustements du 7 déc. 1995, en vigueur pour la Suisse depuis le 5 août
+1996 (RO 2013 1275).
+Mise à jour selon l’art. 1, let. L de l’Am. du 3 déc. 1999, approuvé par l’Ass. féd. le
+6 juin 2002, en vigueur pour la Suisse depuis le 26 nov. 2002 (RO 2003 3294 3287;
+FF 2002 906).
+Introduit les ajustements du 17 sept. 1997, en vigueur pour la Suisse depuis le 5 juin 1998
+(RO 2013 1279).
+
+23
+
+0.814.021
+
+Protection de l’équilibre écologique
+
+au cours de chaque période de douze mois, ses niveaux calculés de
+consommation et de production de la substance réglementée de
+l’annexe E n’excède pas, annuellement, 80 % de la moyenne de ses niveaux calculés de consommation et de production annuelles, respectivement, pour la période allant de 1995 à 1998 inclus,
+iii)86 chaque Partie visée au par. 1 du présent article veille à ce qu’au cours
+de la période de douze mois débutant le 1er janvier 2015, et par la suite
+au cours de chaque période de douze mois, ses niveaux calculés de
+consommation et de production de la substance réglementée de
+l’annexe E soient nuls. Le présent paragraphe s’applique sauf dans le
+cas où les Parties décident d’autoriser le niveau de production et de
+consommation qui est nécessaire à la satisfaction des utilisations
+qu’elles jugent essentielles,
+iv)87 les niveaux de consommation et de production calculés au titre du présent alinéa ne tiennent pas compte des quantités utilisées par la Partie
 considérée à des fins sanitaires et pour les traitements préalables à
 l’expédition.
-
-e) à g) …76
+e) à g) …88
 9. Les décisions des Parties visées aux par. 4, 6 et 7 du présent article sont prises
 selon la même procédure que celle qui est prévue à l’art. 10.
-Art. 677
+Art. 689
 
 Evaluation et examen des mesures de réglementation
 
@@ -1303,21 +1364,27 @@ Parties réunissent les groupes nécessaires d’experts qualifiés dans les dom
 mentionnés, dont elles déterminent la composition et le mandat. Dans un délai d’un
 an à compter de la date de leur création, lesdits groupes communiquent leurs conclusions aux Parties, par l’intermédiaire du secrétariat.
 
-76
-77
+86
+87
+88
+89
 
+24
+
+Introduit par les ajustements du 17 sept. 1997, en vigueur pour la Suisse depuis le 5 juin
+1998 (RO 2013 1279).
+Anciennement ch. ii).
 Pas encore publié au RO.
 Mis à jour selon l’art. 1, let. W de l’Am. du 25 nov. 1992, approuvé par l’Ass. féd. le
 11 juin 1996 (RO 2002 2793 2792; FF 1996 I 493) et l’art. 1, let. M de l’Am. du
 3 déc. 1999, approuvé par l’Ass. féd. le 6 juin 2002, en vigueur pour la Suisse depuis le
 26 nov. 2002 (RO 2003 3294 3287; FF 2002 906).
 
-23
+Substances qui appauvrissent la couche d’ozone. Prot. de Montréal
+
+Art. 790
 
 0.814.021
-Art. 778
-
-Protection de l’équilibre écologique
 
 Communication des données
 
@@ -1325,7 +1392,7 @@ Communication des données
 compter de la date à laquelle elle est devenue Partie au Protocole, des données
 statistiques sur sa production, ses importations et ses exportations de chacune des
 substances réglementées de l’annexe A pour l’année 1986, ou les meilleures estimations possibles lorsque les données proprement dites font défaut.
-2.79 Chaque Partie communique au Secrétariat des données statistiques sur sa production, ses importations et ses exportations de chacune des substances réglementées
+2.91 Chaque Partie communique au Secrétariat des données statistiques sur sa production, ses importations et ses exportations de chacune des substances réglementées
 figurant:
 –
 
@@ -1339,7 +1406,7 @@ ou les meilleures estimations possibles lorsque les données proprement dites fo
 défaut dans un délai de trois mois à compter de la date à laquelle les dispositions
 énoncées dans le Protocole pour ces substances sont entrées en vigueur à l’égard de
 cette Partie en ce qui concerne les substances visées aux annexes B, C et E respectivement.
-3.80 Chacune des Parties communique au Secrétariat des données statistiques sur sa
+3.92 Chacune des Parties communique au Secrétariat des données statistiques sur sa
 production annuelle (telle que définie au par. 5 de l’art. 1) de chacune des substances
 réglementées énumérées aux annexes A, B, C et E et, séparément, pour chaque
 substance
@@ -1361,13 +1428,11 @@ un délai maximal de neuf mois après la fin de l’année à laquelle elles se 
 Chaque Partie communique au Secrétariat des données statistiques sur la quantité de
 la substance réglementée inscrite à l’Annexe E utilisée annuellement aux fins de
 quarantaine et des traitements préalables à l’expédition.
-78
+90
 
-79
+91
 
-80
-
-24
+92
 
 Nouvelle teneur selon l’art. 1, let. R de l’Am. du 29 juin 1990, approuvé par l’Ass. féd. le
 3 juin 1992, en vigueur pour la Suisse depuis le 15 déc. 1992 (RO 1993 1078, 1992 2227;
@@ -1381,13 +1446,15 @@ Nouvelle teneur selon l’art. 1, let. X de l’Am. du 25 nov. 1992, approuvé p
 l’Am. du 3 déc. 1999, approuvé par l’Ass. féd. le 6 juin 2002, en vigueur pour la Suisse
 depuis le 26 nov. 2002 (RO 2003 3294 3287; FF 2002 906).
 
-Substances qui appauvrissent la couche d’ozone. Prot. de Montréal
+25
 
 0.814.021
 
-3bis.81 Chacune des Parties fournit au Secrétariat des données statistiques distinctes
+Protection de l’équilibre écologique
+
+3bis.93 Chacune des Parties fournit au Secrétariat des données statistiques distinctes
 sur ses importations et exportations annuelles de chacune des substances réglementées du Groupe II de l’annexe A et du Groupe I de l’annexe C qui ont été recyclées.
-4.82 Les Parties régies par les dispositions du par. 8 a) de l’art. 2 auront satisfait aux
+4.94 Les Parties régies par les dispositions du par. 8 a) de l’art. 2 auront satisfait aux
 obligations prévues aux par. 1, 2, 3 et 3bis du présent article relatives à la communication de données statistiques sur les importations et les exportations si
 l’organisation régionale d’intégration économique compétente fournit des données
 sur les importations et exportations entre l’organisation et les Etats qui n’en sont pas
@@ -1408,7 +1475,7 @@ de renseignements
 pratiques et compte tenu en particulier des besoins des pays en développement, pour
 promouvoir, directement et par l’intermédiaire des organismes internationaux compétents, des activités de recherche-développement et l’échange de renseignements
 sur:
-a)83 les techniques les plus propres à améliorer le confinement, la récupération, le
+a)95 les techniques les plus propres à améliorer le confinement, la récupération, le
 recyclage ou la destruction des substances réglementées ou à réduire par
 d’autres moyens les émissions de ces substances;
 b)
@@ -1423,11 +1490,13 @@ les coûts et avantages des stratégies de réglementation pertinentes.
 
 2. Les Parties, individuellement, conjointement, ou par l’intermédiaire des organismes internationaux compétents, collaborent afin de favoriser la sensibilisation du
 
-81
+93
 
-82
+94
 
-83
+95
+
+26
 
 Introduit par l’art. 1, let. Y de l’Am. du 25 nov. 1992, approuvé par l’Ass. féd. le
 11 juin 1996, en vigueur pour la Suisse depuis le 15 déc. 1996 (RO 2002 2793 2792;
@@ -1440,21 +1509,19 @@ Nouvelle teneur selon l’art. 1, let. S de l’Am. du 29 juin 1990, approuvé p
 AA de l’Am. du 25 nov. 1992, approuvé par l’Ass. féd. le 11 juin 1996, en vigueur pour
 la Suisse depuis le 15 déc. 1996 (RO 2002 2793 2792; FF 1996 I 493).
 
-25
+Substances qui appauvrissent la couche d’ozone. Prot. de Montréal
 
 0.814.021
-
-Protection de l’équilibre écologique
 
 public aux effets sur l’environnement des émissions de substances réglementées et
 d’autres substances qui appauvrissent la couche d’ozone.
 3. Dans un délai de deux ans à compter de l’entrée en vigueur du présent Protocole,
 et ensuite tous les deux ans, chaque Partie remet au secrétariat un résumé des activités qu’elle a menées en application du présent article.
-Art. 1084
+Art. 1096
 
 Mécanisme de financement
 
-1.85 Les Parties établissent un mécanisme de financement pour assurer aux Parties
+1.97 Les Parties établissent un mécanisme de financement pour assurer aux Parties
 visées au par. 1 de l’art. 5 du présent Protocole une coopération financière et technique, notamment pour le transfert de techniques, afin de leur permettre de respecter
 les mesures de réglementation prévues aux art. 2A à 2E et art. 2I et toutes mesures
 de réglementation prévues aux art. 2F à 2H décidées conformément au par. 1bis de
@@ -1468,11 +1535,9 @@ multilatéral. Il peut aussi comprendre d’autres moyens de financement multila
 régional et de coopération bilatérale.
 3. Le Fonds multilatéral:
 
-84
+96
 
-85
-
-26
+97
 
 a)
 
@@ -1495,9 +1560,11 @@ Mis à jour selon l’art. 1, let. BB de l’Am. du 25 nov. 1992, approuvé par 
 3 déc. 1999, approuvé par l’Ass. féd. le 6 juin 2002, en vigueur pour la Suisse depuis le
 26 nov. 2002 (RO 2003 3294 3287; FF 2002 906).
 
-Substances qui appauvrissent la couche d’ozone. Prot. de Montréal
+27
 
 0.814.021
+
+Protection de l’équilibre écologique
 
 iv) facilite et suit les autres éléments de coopération bilatérale, régionale et
 multilatérale à la disposition des Parties qui sont des pays en développement;
@@ -1549,15 +1616,15 @@ vote, majorité qui représente la majorité des voix des Parties visées au par
 5 présentes et participant au vote et la majorité des voix des Parties qui ne sont pas
 visées par cet article présentes et participant au vote.
 
-27
+28
+
+Substances qui appauvrissent la couche d’ozone. Prot. de Montréal
 
 0.814.021
 
-Protection de l’équilibre écologique
-
 10. Le mécanisme financier exposé dans le présent article ne préjuge pas des arrangements futurs qui pourraient être mis en place touchant d’autres problèmes
 d’environnement.
-Art. 10A86
+Art. 10A98
 
 Transfert de technologies
 
@@ -1612,17 +1679,17 @@ l’art. 10.
 
 4. Les réunions des Parties ont pour objet les fonctions suivantes:
 
-86
-
-28
+98
 
 Introduit par l’art. 1, let. U de l’Am. du 29 juin 1990, approuvé par l’Ass. féd. le
 3 juin 1992, en vigueur pour la Suisse depuis le 15 déc. 1992 (RO 1993 1078, 1992 2227;
 FF 1991 IV 221).
 
-Substances qui appauvrissent la couche d’ozone. Prot. de Montréal
+29
 
 0.814.021
+
+Protection de l’équilibre écologique
 
 a)
 
@@ -1654,7 +1721,7 @@ f)
 examiner les rapports établis par le secrétariat en application de l’al. c) de
 l’art. 12;
 
-g)87 évaluer, en application de l’art. 6, les mesures de réglementation;
+g)99 évaluer, en application de l’art. 6, les mesures de réglementation;
 h)
 
 examiner et adopter, selon les besoins, des propositions d’amendement du
@@ -1686,7 +1753,9 @@ Secrétariat
 Aux fins du présent Protocole, le secrétariat:
 a)
 
-87
+99
+
+30
 
 organise les réunions des Parties visées à l’art. 11 et en assure le service;
 
@@ -1695,11 +1764,9 @@ Nouvelle teneur selon l’art. 1, let. V de l’Am. du 29 juin 1990, approuvé p
 CC de l’Am. du 25 nov. 1992, approuvé par l’Ass. féd. le 11 juin 1996, en vigueur pour la
 Suisse depuis le 15 déc. 1996 (RO 2002 2793 2792; FF 1996 I 493).
 
-29
+Substances qui appauvrissent la couche d’ozone. Prot. de Montréal
 
 0.814.021
-
-Protection de l’équilibre écologique
 
 b)
 
@@ -1761,11 +1828,11 @@ régionales d’intégration économique dont la consommation de substances rég
 Protocole entre en vigueur le quatre-vingt-dixième jour suivant la date à laquelle ces
 conditions ont été respectées.
 
-30
-
-Substances qui appauvrissent la couche d’ozone. Prot. de Montréal
+31
 
 0.814.021
+
+Protection de l’équilibre écologique
 
 2. Aux fins du par. 1, aucun des instruments déposés par une organisation régionale
 d’intégration économique ne doit être considéré comme un instrument venant
@@ -1774,7 +1841,7 @@ s’ajouter aux instruments déjà déposés par les Etats membres de ladite org
 organisation régionale d’intégration économique devient Partie au présent Protocole
 le quatre-vingt-dixième jour à compter de la date du dépôt de son instrument de
 ratification, d’acceptation, d’approbation ou d’adhésion.
-Art. 1788
+Art. 17100
 
 Parties adhérant après l’entrée en vigueur
 
@@ -1787,7 +1854,7 @@ Art. 18
 Réserves
 
 Le présent Protocole ne peut faire l’objet de réserves.
-Art. 1989
+Art. 19101
 
 Dénonciation
 
@@ -1804,32 +1871,30 @@ espagnole, française et russe font également foi, est déposé auprès du Secr
 général de l’Organisation des Nations Unies.
 En foi de quoi, les soussignés, à ce dûment autorisés, ont signé le présent Protocole.
 Fait à Montréal, le seize septembre mil neuf cent quatre-vingt-sept.
-88
-
-89
+100
 
 Mis à jour selon l’art. 1, let. Q de l’Am. du 3 déc. 1999, approuvé par l’Ass. féd. le
 6 juin 2002, en vigueur pour la Suisse depuis le 26 nov. 2002 (RO 2003 3294 3287;
 FF 2002 906).
-Nouvelle teneur selon l’art. 1, let. X de l’Am. du 29 juin 1990, approuvé par l’Ass. féd. le
+101 Nouvelle teneur selon l’art. 1, let. X de l’Am. du 29 juin 1990, approuvé par l’Ass. féd. le
 3 juin 1992, en vigueur pour la Suisse depuis le 15 déc. 1992 (RO 1993 1078, 1992 2227;
 FF 1991 IV 221).
 
-31
+32
+
+Substances qui appauvrissent la couche d’ozone. Prot. de Montréal
 
 0.814.021
 
 (Suivent les signatures)
 
-32
-
-Protection de l’équilibre écologique
+33
 
 0.814.021
 
-Substances qui appauvrissent la couche d’ozone. Prot. de Montréal
+Protection de l’équilibre écologique
 
-Annexe A90
+Annexe A102
 
 Substances réglementées
 Groupe
@@ -1873,17 +1938,16 @@ Ces valeurs du potentiel d’appauvrissement de la couche d’ozone sont des val
 estimées fondées sur les connaissances actuelles. Elles seront examinées et révisées
 périodiquement.
 
-90
+102
 
 Mise à jour en vigueur depuis le 5 mai 1989 (RO 1989 2131).
 
-33
+34
+
+Substances qui appauvrissent la couche d’ozone. Prot. de Montréal
 
 0.814.021
-
-Protection de l’équilibre écologique
-
-Annexe B91
+Annexe B103
 
 Substances réglementées
 Groupe
@@ -1946,18 +2010,19 @@ C2H3Cl3*
 
 La formule ne se rapporte pas au 1,1,2-trichloroéthane.
 
-91
+103
 
 Introduite par l’art. 1, let. Y de l’Am. du 29 juin 1990, approuvé par l’Ass. féd. le
 3 juin 1992, en vigueur pour la Suisse depuis le 15 déc. 1992 (RO 1993 1078, 1992 2227;
 FF 1991 IV 221).
 
-34
-
-Substances qui appauvrissent la couche d’ozone. Prot. de Montréal
+35
 
 0.814.021
-Annexe C92
+
+Protection de l’équilibre écologique
+
+Annexe C104
 
 Substances réglementées
 Groupe
@@ -2094,7 +2159,9 @@ C3H2F2Cl4
 C3H2F3Cl3
 C3H2F4Cl2
 C3H2F5Cl
-92
+104
+
+36
 
 Introduite par l’art. 1, let. Y de l’Am. du 29 juin 1990, approuvé par l’Ass. féd. le
 3 juin 1992 (RO 1993 1078, 1992 2227; FF 1991 IV 221). Nouvelle teneur selon l’art. 1,
@@ -2103,11 +2170,9 @@ let. EE de l’Am. du 25 nov. 1992, approuvé par l’Ass. féd. le 11 juin 1996
 par l’Ass. féd. le 6 juin 2002, en vigueur pour la Suisse depuis le 26 nov. 2002
 (RO 2003 3294 3287; FF 2002 906).
 
-35
+Substances qui appauvrissent la couche d’ozone. Prot. de Montréal
 
 0.814.021
-
-Protection de l’équilibre écologique
 
 Groupe
 
@@ -2262,18 +2327,19 @@ C3H4FBr3
 C3H4F2Br2
 C3H4F3Br
 C3H5FBr2
-36
 
 (HBFC-22B1)
 
-0.814.021
+37
 
-Substances qui appauvrissent la couche d’ozone. Prot. de Montréal
+0.814.021
 
 Groupe
 
 C3H5F2Br
 C3H6FBr
+
+Protection de l’équilibre écologique
 
 Substances
 
@@ -2295,6 +2361,8 @@ CH2BrCl
 
 **
 
+38
+
 Bromochlorométhane 1
 
 0,12
@@ -2310,25 +2378,14 @@ inférieure à l’estimation du potentiel de l’isomère au potentiel le plus 
 Désigne les substances les plus viables commercialement dont les valeurs indiquées pour
 le potentiel de destruction de l’ozone doivent être utilisées aux fins du Protocole.
 
-37
+Substances qui appauvrissent la couche d’ozone. Prot. de Montréal
 
 0.814.021
+Annexe D105
 
-Protection de l’équilibre écologique
-
-Annexe D93
-
-Liste des produits94 contenant des substances réglementées
+Liste des produits106 contenant des substances réglementées
 figurant à l’Annexe A
 Produits
-
-93
-94
-
-95
-
-38
-
 1.
 
 Appareils de climatisation des voitures automobiles et des camions (que
@@ -2336,7 +2393,7 @@ l’équipement soit ou non incorporé au véhicule).
 
 2.
 
-Appareils de réfrigération et climatiseurs/pompes à chaleur à usage domestique et commercial95:
+Appareils de réfrigération et climatiseurs/pompes à chaleur à usage domestique et commercial107:
 Réfrigérateurs
 Congélateurs
 Déshumidificateurs
@@ -2360,18 +2417,23 @@ Panneaux d’isolation et revêtements de canalisations.
 
 Prépolymères.
 
+105
+
 Introduite le 21 juin 1991, en vigueur pour la Suisse depuis le 27 mai 1993
 (RO 1993 1736).
-Sauf lorsque ces produits sont transportés en tant qu’effets personnels ou dans toute
+106 Sauf lorsque ces produits sont transportés en tant qu’effets personnels ou dans toute
 situation analogue non commerciale où ils sont normalement exemptés des formalités
 douanières.
-Lorsque ces appareils contiennent des substances réglementées visées à l’annexe A
+107 Lorsque ces appareils contiennent des substances réglementées visées à l’annexe A
 comme réfrigérant et/ou isolant du produit.
 
-Substances qui appauvrissent la couche d’ozone. Prot. de Montréal
+39
 
 0.814.021
-Annexe E96
+
+Protection de l’équilibre écologique
+
+Annexe E108
 
 Substances réglementées
 Groupe
@@ -2389,19 +2451,19 @@ Bromure de méthyle
 Groupe I
 CH3Br
 
-96
+108
+
+40
 
 Introduite par l’art. 1, let. EE de l’Am. du 25 nov. 1992, approuvé par l’Ass. féd. le
 11 juin 1996 (RO 2002 2793 2792; FF 1996 I 493). Mise à jour selon les ajustements du
 7 déc. 1995, en vigueur pour la Suisse depuis le 1er janv. 1997 (RO 2013 1275).
 
-39
+Substances qui appauvrissent la couche d’ozone. Prot. de Montréal
 
 0.814.021
 
-Protection de l’équilibre écologique
-
-Champ d’application le 1er mars 201297
+Champ d’application le 1er mars 2012109
 Etats parties
 
 Ratification
@@ -2481,9 +2543,7 @@ Cap-Vert
 30 juin
 31 juillet
 
-97
-
-40
+109
 
 Entrée en vigueur
 
@@ -2600,7 +2660,11 @@ RO 1989 490, 1991 38, 1992 668, 1993 3016, 2002 2654, 2004 3791, 2007 4473,
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
-Substances qui appauvrissent la couche d’ozone. Prot. de Montréal
+41
+
+0.814.021
+
+Protection de l’équilibre écologique
 
 Etats parties
 
@@ -2699,7 +2763,7 @@ Hongrie
 14 octobre
 20 avril
 
-0.814.021
+42
 
 Entrée en vigueur
 
@@ -2837,11 +2901,8 @@ Entrée en vigueur
 2000
 1994
 1989
-41
 
-0.814.021
-
-Protection de l’équilibre écologique
+Substances qui appauvrissent la couche d’ozone. Prot. de Montréal
 
 Etats parties
 
@@ -2940,7 +3001,7 @@ Mozambique
 23 octobre
 9 septembre
 
-42
+0.814.021
 
 Entrée en vigueur
 
@@ -3078,10 +3139,11 @@ Entrée en vigueur
 1996
 2006
 1994
+43
 
 0.814.021
 
-Substances qui appauvrissent la couche d’ozone. Prot. de Montréal
+Protection de l’équilibre écologique
 
 Etats parties
 
@@ -3089,8 +3151,6 @@ Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
-
-Entrée en vigueur
 
 Myanmar
 Namibie
@@ -3312,13 +3372,15 @@ Iles Falkland
 1989
 1989
 
-43
+44
+
+Entrée en vigueur
 
 0.814.021
 
-Etats parties
+Substances qui appauvrissent la couche d’ozone. Prot. de Montréal
 
-Protection de l’équilibre écologique
+Etats parties
 
 Ratification
 Adhésion (A)
@@ -3408,7 +3470,6 @@ Togo
 25 février
 Tonga
 29 juillet
-44
 
 Entrée en vigueur
 
@@ -3543,8 +3604,11 @@ Entrée en vigueur
 2009
 1991
 1998
+45
 
-Substances qui appauvrissent la couche d’ozone. Prot. de Montréal
+0.814.021
+
+Protection de l’équilibre écologique
 
 Etats parties
 
@@ -3592,7 +3656,7 @@ b
 c
 d
 
-0.814.021
+46
 
 Entrée en vigueur
 
@@ -3658,11 +3722,3 @@ République populaire de Chine. En vertu de la déclaration chinoise du 19 octob
 Protocole est également applicable à la RAS Macao à partir du 20 décembre 1999.
 Le Protocole ne s'applique pas aux Iles Cook et à Nioué.
 Pour le Royaume en Europe.
-
-45
-
-0.814.021
-
-46
-
-Protection de l’équilibre écologique
