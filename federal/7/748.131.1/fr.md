@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/3050_3050_3050"
 title: "Ordonnance du 23 novembre 1994 sur l'infrastructure aéronautique (OSIA)"
 short: "OSIA"
 lang: "fr"
-version: "2000-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/3050_3050_3050/20000501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-3050_3050_3050-20000501-fr-pdf-a.pdf"
+version: "2002-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/3050_3050_3050/20020601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-3050_3050_3050-20020601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,14 +16,17 @@ sur l’infrastructure aéronautique
 748.131.1
 
 (OSIA)
-du 23 novembre 1994 (Etat le 6 juin 2000)
+du 23 novembre 1994 (Etat le 4 juin 2002)
 
 Le Conseil fédéral suisse,
-vu les articles 3, 6a, 8, 12, 36, 40, 41, 42 et 111 de la loi fédérale
+vu les art. 3, 6a, 8, 12, 36, 40, 41, 42 et 111 de la loi fédérale
 du 21 décembre 19481 sur l’aviation (LA),
 arrête:
 
-Titre premier: Dispositions générales
+Titre 1
+
+Dispositions générales
+
 Art. 1
 
 Objet
@@ -98,9 +101,9 @@ aux obstacles et à la construction d’installations de navigation aérienne. L
 2
 
 RS 700
-Définition introduite par le ch. II 6 de l'O du 2 fév. 2000 relative à la loi fédérale sur la
+Définition introduite par le ch. II 6 de l’O du 2 fév. 2000 relative à la loi fédérale sur la
 coordination et la simplification des procédures de décision (RO 2000 703).
-Introduit par le ch. II 6 de l'O du 2 fév. 2000 relative à la loi fédérale sur la coordination
+Introduit par le ch. II 6 de l’O du 2 fév. 2000 relative à la loi fédérale sur la coordination
 et la simplification des procédures de décision (RO 2000 703).
 Anciennement al. 1
 RS 0.748.0
@@ -130,10 +133,11 @@ Plan sectoriel de l’infrastructure aéronautique
 
 gnante pour les autorités les objectifs et exigences relatifs à l’infrastructure de
 l’aviation civile suisse.
-2 Il définit en particulier, pour chaque installation aéronautique servant à
-l’exploitation civile d’aéronefs, le but, le périmètre requis, les grandes lignes de
-l’affectation, l’équipement ainsi que les conditions opérationnelles générales. Il décrit en outre les effets sur l’aménagement du territoire et l’environnement.
+2 Il définit en particulier, pour chaque installation aéronautique servant à l’exploita-
 
+tion civile d’aéronefs, le but, le périmètre requis, les grandes lignes de l’affectation,
+l’équipement ainsi que les conditions opérationnelles générales. Il décrit en outre les
+effets sur l’aménagement du territoire et l’environnement.
 Art. 3b10
 
 Surveillance par l’office
@@ -158,9 +162,9 @@ Ces documents peuvent être commandés ou acquis par abonnement auprès des libr
 ou de l’OACI.
 Ce document est édité par l’office (service central AIS) et peut être acquis par
 abonnement.
-Introduit par le ch. II 6 de l'O du 2 fév. 2000 relative à la loi fédérale sur la coordination
+Introduit par le ch. II 6 de l’O du 2 fév. 2000 relative à la loi fédérale sur la coordination
 et la simplification des procédures de décision (RO 2000 703).
-Introduit par le ch. II 6 de l'O du 2 fév. 2000 relative à la loi fédérale sur la coordination
+Introduit par le ch. II 6 de l’O du 2 fév. 2000 relative à la loi fédérale sur la coordination
 et la simplification des procédures de décision (RO 2000 703).
 RS 748.112.11
 
@@ -170,9 +174,11 @@ RS 748.112.11
 
 Aviation
 
-Titre deuxième: Aérodromes
-Chapitre premier:12 Exploitation et construction
-Section 1: Dispositions communes
+Titre 2
+Aérodromes
+Chapitre 112 Exploitation et construction
+Section 1
+Dispositions communes
 Art. 4
 
 Publication de la demande et coordination
@@ -226,7 +232,7 @@ des charges sur l’aérodrome considéré.
 
 4
 
-Nouvelle teneur selon le ch. II 6 de l'O du 2 fév. 2000 relative à la loi fédérale sur la
+Nouvelle teneur selon le ch. II 6 de l’O du 2 fév. 2000 relative à la loi fédérale sur la
 coordination et la simplification des procédures de décision (RO 2000 703).
 
 Infrastructure aéronautique
@@ -351,9 +357,8 @@ Transfert et renouvellement
 
 concession.
 2 Lorsque la concession est transférée ou renouvelée, le règlement d’exploitation
-doit être réexaminé et au besoin amendé si des modifications essentielles de
-l’exploitation sont programmées ou escomptées. Les modifications du règlement
-visées à l’art. 26 sont réservées.
+doit être réexaminé et au besoin amendé si des modifications essentielles de l’exploitation sont programmées ou escomptées. Les modifications du règlement visées
+à l’art. 26 sont réservées.
 
 Art. 15
 
@@ -399,7 +404,7 @@ violé ces dernières de façon grave et répétée.
 
 2 Lorsque la concession est retirée, le département ordonne les mesures nécessaires à
 
-la poursuite de l'exploitation de l'aéroport.
+la poursuite de l’exploitation de l’aéroport.
 
 Section 3
 
@@ -421,8 +426,7 @@ b.
 l’obligation, pour l’exploitant, de créer les conditions d’une utilisation correcte du champ d’aviation et de l’exploiter conformément aux dispositions
 légales et au règlement d’exploitation.
 
-2 L’organisation de l’exploitation et de l’infrastructure ne fait pas l’objet de
-l’autorisation d’exploitation.
+2 L’organisation de l’exploitation et de l’infrastructure ne fait pas l’objet de l’autorisation d’exploitation.
 
 Art. 18
 
@@ -544,20 +548,26 @@ les procédures d’approche et de décollage;
 d.
 
 l’utilisation des installations de l’aérodrome par les passagers, les aéronefs et
-les véhicules terrestres ainsi que par les autres usagers.
+les véhicules terrestres ainsi que par les autres usagers;
+
+e.13 les services d'assistance en escale.
+13
+
+8
+
+Introduite par le ch. I de l’O du 30 janv. 2002, en vigueur depuis le 1er juin 2002
+(RO 2002 1186).
+
+Infrastructure aéronautique
 
 Art. 24
+
+748.131.1
 
 Demande
 
 La demande d’approbation initiale ou de modification du règlement d’exploitation
 doit comprendre:
-8
-
-Infrastructure aéronautique
-
-748.131.1
-
 a.
 
 le projet de règlement ou de modification du règlement, motifs et commentaire y compris;
@@ -595,8 +605,8 @@ d’exploitation et de l’approbation des plans sont remplies;
 
 c.
 
-les exigences spécifiques à l’aviation ainsi que les exigences de
-l’aménagement du territoire, de la protection de l’environnement, de la nature et du paysage sont respectées;
+les exigences spécifiques à l’aviation ainsi que les exigences de l’aménagement du territoire, de la protection de l’environnement, de la nature et du
+paysage sont respectées;
 
 d.
 
@@ -624,7 +634,6 @@ Dérogations temporaires au règlement
 Le service du contrôle de la circulation aérienne ou le chef de l’aérodrome peut ordonner des dérogations temporaires aux procédures opérationnelles publiées lorsque
 des circonstances particulières, telles que la situation du trafic ou la sécurité de
 l’aviation, l’exigent.
-
 9
 
 748.131.1
@@ -685,17 +694,11 @@ le terrain.
 
 de terrains et de droits réels, sur les possibilités de les acquérir et sur la nécessité de
 procéder à des expropriations. Doivent être joints à la demande:
-
-13
-
-10
-
 a.
 
 une liste des terrains à acquérir qui indique l’emplacement de ces terrains,
 leur surface, leurs caractéristiques, leurs propriétaires et les autres ayants
-droit, ainsi que les plans de situation à l’échelle 1 : 1000 et les extraits du
-registre foncier;
+droit, ainsi que les plans de situation à l’échelle 1:1000 et les extraits du registre foncier;
 
 b.
 
@@ -709,18 +712,21 @@ les propositions éventuelles concernant les procédures de remembrement;
 d.
 
 un plan d’expropriation au sens de l’art. 27, al. 2, de la loi fédérale du
-20 juin 1930 sur l’expropriation13.
+20 juin 1930 sur l’expropriation14.
+
+3 Les demandes doivent être déposées par l’exploitant de l’aérodrome ou par celui de
+l’installation de navigation aérienne concernée.
+14
+
+10
 
 RS 711
 
 Infrastructure aéronautique
 
-748.131.1
-
-3 Les demandes doivent être déposées par l’exploitant de l’aérodrome ou par celui de
-l’installation de navigation aérienne concernée.
-
 Art 27b
+
+748.131.1
 
 Marquage sur le terrain
 
@@ -751,8 +757,8 @@ est conforme aux objectifs et aux exigences du PSIA;
 
 b.
 
-satisfait aux exigences du droit fédéral, notamment aux exigences spécifiques à l’aviation, aux exigences techniques, ainsi qu’à celles de
-l’aménagement du territoire, de la protection de l’environnement, de la nature et du paysage.
+satisfait aux exigences du droit fédéral, notamment aux exigences spécifiques à l’aviation, aux exigences techniques, ainsi qu’à celles de l’aménagement du territoire, de la protection de l’environnement, de la nature et du
+paysage.
 
 2 Les propositions fondées sur le droit cantonal sont prises en considération pour
 autant qu’elles n’entravent pas de manière excessive la construction ni l’exploitation
@@ -790,13 +796,7 @@ f.
 
 les obligations relatives au début des travaux, aux contrôles des constructions et à la mise en service de celles-ci.
 
-11
-
-748.131.1
-
 Art. 27f
-
-Aviation
 
 Début des travaux et prolongation de la durée de validité
 
@@ -804,6 +804,12 @@ Début des travaux et prolongation de la durée de validité
 
 projet de construction est réputé avoir débuté dès la réception du gabarit
 d’implantation ou, si celle-ci n’a pas lieu, dès le commencement des travaux ou dès
+11
+
+748.131.1
+
+Aviation
+
 la mise en oeuvre d’autres mesures qui présupposent à elles seules une approbation
 des plans.
 2 La durée de validité de la décision d’approbation doit être prolongée lorsqu’un
@@ -855,15 +861,11 @@ Projets de construction
 
 1 Ne sont pas soumis à la procédure d’approbation des plans:
 
-a.
-
 12
 
+a.
+
 les baraques, ateliers et entrepôts servant aux besoins d’un chantier et qui seront enlevés à l’issue des travaux;
-
-Infrastructure aéronautique
-
-748.131.1
 
 b.
 
@@ -871,6 +873,10 @@ les transformations de moindre importance apportées à des ouvrages tels que
 les installations de courant électrique, les conduites et les dispositifs de
 chauffage et de refroidissement qui sont sans rapport avec des constructions
 soumises à approbation;
+
+Infrastructure aéronautique
+
+748.131.1
 
 c.
 
@@ -918,27 +924,60 @@ ou d’une installation annexe, soumet le projet à un examen spécifique aux ex
 de l’aviation et communique le résultat de l’examen à l’autorité cantonale dans un
 délai de dix jours ouvrables à compter de la réception du dossier.
 
-Chapitre 2:14 Utilisation civile d'aérodromes militaires
-Art. 30
+Section 715
 
-Co-utilisation d'un aérodrome militaire
+Services d’assistance en escale
 
-1 L’utilisation fréquente d’un aérodrome militaire à des fins civiles requiert un ar-
+Art. 29a
 
-rangement spécial entre la Confédération, représentée par l’Office fédéral des exploitations des forces aériennes (OFEFA), et l’exploitant civil.
+Dispositions applicables
 
-14
+En vertu de l’accord du 21 juin 1999 entre la Communauté européenne et la Confédération suisse sur le transport aérien16, l’organisation et l’exploitation des services
+d’assistance en escale sont régies par la directive européenne 96/67/CE du Conseil
+du 15 octobre 1996 relative à l’accès au marché de l’assistance en escale dans les
+aéroports de la Communauté17. Les amendements ultérieurs éventuels de la directive
+approuvés par le comité mixte compétent pour la gestion de l’accord selon l’art. 23
+de celui-ci sont également applicables.
 
-Anciennement avant l'art. 29. Nouvelle teneur selon le ch. II 6 de l'O du 2 fév. 2000
-relative à la loi fédérale sur la coordination et la simplification des procédures de décision
-(RO 2000 703).
+15
+16
+17
+
+Introduite par le ch. I de l’O du 30 janv. 2002, en vigueur depuis le 1er juin 2002
+(RO 2002 1186).
+RS 0.748.127.192.68
+JO L 272 du 25 octobre 1996, p. 36; la directive peut également être obtenue auprès de
+l’Office fédéral de l’aviation civile.
 
 13
 
 748.131.1
 
+Art. 29b
+
 Aviation
 
+Réglementation de l’accès au marché
+
+1 L’exploitant d’un aéroport réglemente l’accès au marché des services d’assistance
+
+en escale dans le règlement d’exploitation en conformité avec la directive 96/67/CE
+du Conseil du 15 octobre 1996 ainsi qu’avec l’annexe à la présente ordonnance
+concernant lesdits services.
+2 Il communique à l’office les noms des prestataires de services et des usagers pratiquant l’auto-assistance, en précisant quelles catégories d’assistance ils pratiquent.
+Toute modification doit également être communiquée.
+3 Le département peut faire dépendre l’activité d’un prestataire de services ou d’un
+usager pratiquant l’auto-assistance de l’obtention d’un agrément au sens de l’art. 14
+de la directive 96/67/CE du Conseil du 15 octobre 1996.
+
+Chapitre 218 Utilisation civile d’aérodromes militaires
+Art. 30
+
+Co-utilisation d’un aérodrome militaire
+
+1 L’utilisation fréquente d’un aérodrome militaire à des fins civiles requiert un ar-
+
+rangement spécial entre la Confédération, représentée par l’Office fédéral des exploitations des forces aériennes (OFEFA), et l’exploitant civil.
 2 L’exploitant civil est tenu d’établir un règlement d’exploitation pour l’utilisation
 civile de l’aérodrome selon l’al. 1. Le règlement et toute modification ultérieure doivent être approuvés par l’office et par l’OFEFA. Les dispositions du règlement
 d’exploitation des aérodromes civils s’appliquent par analogie aux opérations civiles.
@@ -959,10 +998,25 @@ changement d’affectation des constructions sont soumis à la procédure d’ap
 et des sports (DDPS) confirme qu’il n’y a aucun conflit d’intérêts entre la défense
 nationale et l’exploitation civile de l’aérodrome.
 
-Chapitre 3: Tarifs d’aéroport
+18
+
+14
+
+Anciennement avant l’art. 29. Nouvelle teneur selon le ch. II 6 de l’O du 2 fév. 2000
+relative à la loi fédérale sur la coordination et la simplification des procédures de décision
+(RO 2000 703).
+
+Infrastructure aéronautique
+
+Chapitre 3
+
+Tarifs d’aéroport
+
 Art. 32
 
 Exigences
+
+748.131.1
 
 1 L’exploitant de l’aéroport tient une comptabilité séparée pour les différents élé-
 
@@ -979,27 +1033,17 @@ Surveillance
 
 1 L’office surveille l’établissement et l’application des tarifs. Ce faisant, il applique
 
-par analogie les dispositions de la loi fédérale du 20 décembre 198515 concernant la
+par analogie les dispositions de la loi fédérale du 20 décembre 198519 concernant la
 surveillance des prix.
 2 L’exploitant de l’aéroport soutient l’office et lui accorde en tout temps le droit de
 consulter les comptes d’exploitation.
 
-15
-
-14
-
-RS 942.20
-
-Infrastructure aéronautique
-
 Art. 34
-
-748.131.1
 
 Publication
 
 L’exploitant de l’aéroport fait publier dans l’AIP les tarifs et les taxes qui les composent.
-Art. 3516
+Art. 3520
 
 Modification
 
@@ -1012,8 +1056,25 @@ mois.
 2 Lorsque l’exploitant arrête les modifications tarifaires à l’issue du délai de consultation, il en informe les usagers de l’aéroport et l’office. Elles entrent en vigueur au
 plus tôt deux mois après la date de la notification.
 
-Chapitre 4: Lutte contre le bruit
-Section 1: Dispositions générales
+19
+20
+
+RS 942.20
+Nouvelle teneur selon le ch. II 6 de l’O du 2 fév. 2000 relative à la loi fédérale sur la
+coordination et la simplification des procédures de décision (RO 2000 703).
+
+15
+
+748.131.1
+
+Aviation
+
+Chapitre 4
+Section 1
+
+Lutte contre le bruit
+Dispositions générales
+
 Art. 36
 
 Niveaux de vol
@@ -1039,19 +1100,11 @@ plaisance.
 
 proximité de l’aérodrome. Elles doivent être empruntées alternativement.
 
-16
+Section 2
 
-Nouvelle teneur selon le ch. II 6 de l'O du 2 fév. 2000 relative à la loi fédérale sur la
-coordination et la simplification des procédures de décision (RO 2000 703).
+Réglementation applicable aux vols de nuit
 
-15
-
-748.131.1
-
-Aviation
-
-Section 2: Réglementation applicable aux vols de nuit
-Art. 3917
+Art. 3921
 
 Principes
 
@@ -1069,15 +1122,24 @@ L’exploitant de l’aérodrome peut accorder des dérogations aux prescription
 al. 1 et 2 en cas d’événements exceptionnels imprévus. Il signale ces dérogations à
 l’office.
 4 Les atterrissages de détresse ainsi que les décollages et les atterrissages liés à des
-vols de recherche et de sauvetage, des vols d’ambulance et de police, des vols de
-secours en cas de catastrophe, des vols d’avions militaires suisses et des vols
+vols de recherche et de sauvetage, des vols d’ambulance et de police, des vols de secours en cas de catastrophe, des vols d’avions militaires suisses et des vols
 d’aéronefs d’Etat autorisés par l’office ne sont soumis à aucune restriction.
 5 Le nombre des décollages et des atterrissages effectués entre 22 heures et 6 heures
 ainsi que les types d’avions utilisés doivent figurer dans la statistique des aérodromes.
 6 Les entreprises de transport aérien planifient avec une grande retenue les vols entre
 
 22 heures et 6 heures.
-Art. 39a18
+21
+
+16
+
+Nouvelle teneur selon le ch. 2 de l’appendice à l’O du 12 avril 2000 (RO 2000 1388).
+
+Infrastructure aéronautique
+
+Art. 39a22
+
+748.131.1
 
 Restrictions pour des vols commerciaux sur les aéroports nationaux
 de Genève et Zurich
@@ -1087,7 +1149,7 @@ de Genève et Zurich
 a.
 
 autorisés entre 22 heures et 24 heures:
-1.19 pour les vols commerciaux d’une distance de plus de 5000 km sans escale avec des avions dont les émissions ne dépassent pas l’indice de
+1.23 pour les vols commerciaux d’une distance de plus de 5000 km sans escale avec des avions dont les émissions ne dépassent pas l’indice de
 bruit 98;
 2. pour les autres vols commerciaux avec des avions dont les émissions ne
 dépassent pas l’indice de bruit 96;
@@ -1110,22 +1172,7 @@ interdits entre 24 heures et 5 heures.
 3 Les avions qui ont un retard sur l’horaire sont autorisés à décoller ou à atterrir jus-
 
 qu’à 0 heure 30 au plus tard.
-
-17
-18
-19
-
-16
-
-Nouvelle teneur selon le ch. 2 de l'appendice à l'O du 12 avril 2000 (RO 2000 1388).
-Introduit par le ch. 2 de l'appendice à l'O du 12 avril 2000 (RO 2000 1388).
-Voir aussi la disp. fin. de la modification du 12 avril 2000 à la fin du présent texte.
-
-Infrastructure aéronautique
-
-Art. 39b20
-
-748.131.1
+Art. 39b24
 
 Restrictions pour les vols commerciaux sur les autres aérodromes
 
@@ -1144,21 +1191,43 @@ interdits entre 23 heures et 6 heures.
 2 Les décollages et les atterrissages de vols commerciaux sur les champs d’aviation
 
 sont interdits entre 22 heures et 6 heures.
-Art. 39c21
+Art. 39c25
 
 Indice de bruit déterminant
 
 L’indice de bruit déterminant est la moyenne arithmétique des deux valeurs de certification acoustique d’un type d’avion, mesurées latéralement et au survol, calculée
-selon la norme de l’Organisation de l’aviation civile internationale, annexe 16, volume 1, chapitre 322.
+selon la norme de l’Organisation de l’aviation civile internationale, annexe 16, volume 1, chapitre 326.
 
-Section 323 ...
+22
+23
+24
+25
+26
+
+Introduit par le ch. 2 de l’appendice à l’O du 12 avril 2000 (RO 2000 1388).
+Voir aussi la disp. fin. de la modification du 12 avril 2000 à la fin du présent texte.
+Introduit par le ch. 2 de l’appendice à l’O du 12 avril 2000 (RO 2000 1388).
+Introduit par le ch. 2 de l’appendice à l’O du 12 avril 2000 (RO 2000 1388).
+Ce document peut être obtenu auprès de l’Office fédéral de l’aviation civile, 3003 Berne
+
+17
+
+748.131.1
+
+Aviation
+
+Section 327 ...
 Art. 40 à 47
 
-Titre troisième: 24 ...
+Titre 328 ...
 Art. 48 et 49
 
-Titre quatrième: Atterrissages en campagne
-Chapitre premier: Dispositions générales
+Titre 4
+Chapitre 1
+
+Atterrissages en campagne
+Dispositions générales
+
 Art. 50
 
 Autorisation d’atterrissage en campagne
@@ -1169,26 +1238,6 @@ tent une autorisation, qui est accordée dans chaque cas particulier ou pour une
 déterminée. L’autorisation est délivrée par l’office.
 2 L’autorisation d’atterrissage en campagne à des fins d’instruction n’est accordée
 que dans chaque cas particulier. Elle est délivrée par l’instructeur de vol.
-
-20
-21
-22
-23
-24
-
-Introduit par le ch. 2 de l'appendice à l'O du 12 avril 2000 (RO 2000 1388).
-Introduit par le ch. 2 de l'appendice à l'O du 12 avril 2000 (RO 2000 1388).
-Ce document peut être obtenu auprès de l'Office fédéral de l’aviation civile, 3003 Berne
-Abrogée par le ch. 2 de l'appendice à l'O du 12 avril 2000 (RO 2000 1388).
-Abrogé par le ch. II 6 de l'O du 2 fév. 2000 relative à la loi fédérale sur la coordination et
-la simplification des procédures de décision (RO 2000 703).
-
-17
-
-748.131.1
-
-Aviation
-
 3 L’office n’est pas tenu de s’assurer que les places prévues pour les atterrissages en
 campagne sont utilisables. L’autorisation de manifestations publiques d’aviation en
 dehors des aérodromes est réservée.
@@ -1213,7 +1262,21 @@ L’autorisation est assortie d’instructions destinées à garantir la sécuri
 et à protéger les zones d’habitation. Les trajectoires et les hauteurs de vol sont fixées
 de telle sorte qu’aucune perturbation disproportionnée grave n’en résulte pour les
 zones d’habitation, les hôpitaux, les écoles et les établissements analogues.
+
+27
+28
+
+18
+
+Abrogée par le ch. 2 de l’appendice à l’O du 12 avril 2000 (RO 2000 1388).
+Abrogé par le ch. II 6 de l’O du 2 fév. 2000 relative à la loi fédérale sur la coordination et
+la simplification des procédures de décision (RO 2000 703).
+
+Infrastructure aéronautique
+
 Art. 53
+
+748.131.1
 
 Prise en compte de la protection de la nature
 
@@ -1222,9 +1285,12 @@ Prise en compte de la protection de la nature
 ploitation facultative applicables à certaines catégories d’aéronefs, afin de protéger
 la nature.
 2 Dans l’intérêt de la protection de la nature, le département peut décréter pour certaines catégories d’aéronefs des restrictions d’atterrissage, de décollage et de survol
-dans des zones déterminées avec précision.25
+dans des zones déterminées avec précision.29
 
-Chapitre 2: Places d’atterrissage en montagne
+Chapitre 2
+
+Places d’atterrissage en montagne
+
 Art. 54
 
 Désignation
@@ -1232,24 +1298,9 @@ Désignation
 1 Les places d’atterrissage situées au-dessus de 1100 m d’altitude et utilisées à des
 
 fins d’instruction, d’exercice et de sport, ou pour le transport de personnes à des fins
-touristiques, sont désignées comme places d’atterrissage en montagne par le département, en accord avec le DDPS et les autorités cantonales compétentes.26
+touristiques, sont désignées comme places d’atterrissage en montagne par le département, en accord avec le DDPS et les autorités cantonales compétentes.30
 2 Avant de désigner les places, il y a lieu d’entendre la Commission fédérale pour la
 protection de la nature et du paysage, le Club alpin suisse et les sociétés de développement intéressées.
-
-25
-26
-
-18
-
-Nouvelle teneur selon le ch. II 6 de l'O du 2 fév. 2000 relative à la loi fédérale sur la
-coordination et la simplification des procédures de décision (RO 2000 703).
-Nouvelle teneur selon le ch. II 6 de l'O du 2 fév. 2000 relative à la loi fédérale sur la
-coordination et la simplification des procédures de décision (RO 2000 703).
-
-Infrastructure aéronautique
-
-748.131.1
-
 3 Le nombre maximal des places d’atterrissage en montagne est fixé à 48. Les futurs
 aérodromes autorisés au-dessus de 1100 m d’altitude après l’entrée en vigueur de la
 présente ordonnance sont compris dans ce chiffre pour autant qu’ils ne servent pas
@@ -1272,12 +1323,33 @@ b.
 
 2 De tels atterrissages ne peuvent être effectués que par les élèves-pilotes remplissant
 
-les conditions fixées par le département dans le règlement du 25 mars 197527 concernant les licences du personnel navigant de l’aéronautique (RPN). Il n’est pas
+les conditions fixées par le département dans le règlement du 25 mars 197531 concernant les licences du personnel navigant de l’aéronautique (RPN). Il n’est pas
 permis d’emmener des passagers contre rémunération.
 3 Pour perfectionner l’instruction des personnes au service d’organisations de sauvetage, l’office peut autoriser des atterrissages en dehors des places d’atterrissage en
-montagne pour une période déterminée. Lors de ces vols, seules peuvent être emmenées les personnes qui sont formées de manière à pouvoir collaborer à des opérations de secours.
+montagne pour une période déterminée. Lors de ces vols, seules peuvent être em-
 
-Chapitre 3: Exceptions et droits réservés
+29
+30
+31
+
+Nouvelle teneur selon le ch. II 6 de l’O du 2 fév. 2000 relative à la loi fédérale sur la
+coordination et la simplification des procédures de décision (RO 2000 703).
+Nouvelle teneur selon le ch. II 6 de l’O du 2 fév. 2000 relative à la loi fédérale sur la
+coordination et la simplification des procédures de décision (RO 2000 703).
+RS 748.222.1
+
+19
+
+748.131.1
+
+Aviation
+
+menées les personnes qui sont formées de manière à pouvoir collaborer à des opérations de secours.
+
+Chapitre 3
+
+Exceptions et droits réservés
+
 Art. 56
 
 Opérations de secours
@@ -1294,9 +1366,6 @@ Art. 57
 Exceptions pour certains aéronefs
 
 Ne sont pas soumis à autorisation:
-
-27
-
 a.
 
 les atterrissages de planeurs;
@@ -1305,27 +1374,24 @@ b.
 
 les ascensions et atterrissages de ballons libres et de dirigeables avec occupants;
 
-RS 748.222.1
-
-19
-
-748.131.1
-
 c.
+
+les décollages et atterrissages de planeurs de pente ainsi que les sauts en parachute.
 
 Art. 58
 
-Aviation
-
-les décollages et atterrissages de planeurs de pente ainsi que les sauts en parachute.
 Droits privés réservés
 
 Sont réservés les droits qu’ont les personnes qui ont des droits sur un bien-fonds de
 se défendre contre les atteintes à leur possession et de demander réparation des
 dommages.
 
-Titre cinquième: Obstacles
-Chapitre premier: Dispositions générales
+Titre 5
+Chapitre 1
+
+Obstacles
+Dispositions générales
+
 Art. 59
 
 Service cantonal
@@ -1339,7 +1405,13 @@ Liste
 2 Les autorités cantonales et communales ainsi que les propriétaires d’obstacles ap-
 
 portent leur appui à l’office et mettent à sa disposition tous les documents et renseignements requis.
+20
+
+Infrastructure aéronautique
+
 Art. 61
+
+748.131.1
 
 Publication
 
@@ -1372,13 +1444,10 @@ et évaluer les obstacles.
 
 nent compte dans leur règlement d’affectation et désignent les installations qui doivent être annoncées.
 
-20
+Chapitre 2
 
-Infrastructure aéronautique
+Obligation d’annoncer
 
-748.131.1
-
-Chapitre 2: Obligation d’annoncer
 Art. 63
 
 Construction et modification d’obstacles
@@ -1416,10 +1485,19 @@ Aliénation ou suppression d’obstacles
 1 Le propriétaire d’un obstacle doit informer directement l’office de l’aliénation ou
 
 de la suppression de cet obstacle.
+21
+
+748.131.1
+
+Aviation
+
 2 Les obstacles mis en place pour une période déterminée doivent être enlevés dans
 les délais impartis et leur démontage annoncé.
 
-Chapitre 3: Traitement
+Chapitre 3
+
+Traitement
+
 Art. 66
 
 Examen et décision
@@ -1444,14 +1522,7 @@ l’intention du propriétaire.
 3 Les travaux de mise en place d’obstacles ne doivent pas commencer avant que
 
 l’office ait rendu sa décision.
-
-21
-
-748.131.1
-
 Art. 67
-
-Aviation
 
 Adaptation d’installations
 
@@ -1478,10 +1549,19 @@ Frais
 Les frais de marquage, de balisage et d’entretien des obstacles ainsi que les frais de
 démontage des installations désaffectées sont à la charge du propriétaire.
 
-Chapitre 4: Zones de sécurité
+22
+
+Infrastructure aéronautique
+
+Chapitre 4
+
+Zones de sécurité
+
 Art. 71
 
 Etablissement
+
+748.131.1
 
 1 Une zone de sécurité doit être établie pour chaque aéroport. Pour les installations
 
@@ -1512,12 +1592,6 @@ Procédure
 1 Le plan de la zone de sécurité est mis à l’enquête dans les communes avec un délai
 
 d’opposition de 30 jours:
-22
-
-Infrastructure aéronautique
-
-748.131.1
-
 a.
 
 pour un aéroport, par son exploitant;
@@ -1538,15 +1612,28 @@ l’aéroport ou par l’office.
 
 dans les organes officiels cantonaux.
 
-Titre sixième: Dispositions finales
+Titre 6
+
+Dispositions finales
+
 Art. 74
 
 Modification du droit en vigueur
 
-L’ordonnance du 19 octobre 198828 relative à l’étude de l’impact sur l’environnement (OEIE) est modifiée comme il suit:
+L’ordonnance du 19 octobre 198832 relative à l’étude de l’impact sur l’environnement (OEIE) est modifiée comme il suit:
+32
+
+RS 814.011. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
+
+23
+
+748.131.1
+
+Aviation
+
 Annexe
 ...
-Art. 74a29
+Art. 74a33
 
 Dispositions transitoires
 
@@ -1564,26 +1651,95 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1995.
 
-28
-29
-
-RS 814.011. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
-Introduit par le ch. II 6 de l'O du 2 fév. 2000 relative à la loi fédérale sur la coordination
-et la simplification des procédures de décision (RO 2000 703).
-
-23
-
-748.131.1
-
-Aviation
-
-Disposition finale de la modification du 12 avril 200030
+Disposition finale de la modification du 12 avril 200034
 Jusqu’au 31 mars 2002, les décollages de vols commerciaux au sens de l’art. 39a,
 al. 1, let. a, ch. 1, sont aussi autorisés avec des avions dont les émissions dépassent
 l’indice de bruit 98.
 
-30
+33
+34
 
 24
 
+Introduit par le ch. II 6 de l’O du 2 fév. 2000 relative à la loi fédérale sur la coordination
+et la simplification des procédures de décision (RO 2000 703).
 RO 2000 1388
+
+Infrastructure aéronautique
+
+748.131.1
+
+Annexe35
+(art. 29b)
+
+Services d’assistance en escale
+Les articles auxquels il est fait référence dans la présente annexe sont ceux de la
+directive 96/67/CE
+1.
+
+L’entité gestionnaire au sens de l’art. 2, let. c, est l’exploitant de l’aéroport.
+
+2.
+
+L’exploitant de l’aéroport doit proposer un vérificateur indépendant au sens
+de l’art. 4, al. 2, à l’office, qui décide si ce mandat peut lui être attribué.
+
+3.
+
+Chaque exploitant d’un aéroport visé par la directive veille à l’établissement
+d’un comité des usagers au sens de l’art. 5.
+
+4.
+
+L’exploitant de l’aéroport peut prévoir dans le règlement d’exploitation une
+restriction du nombre des prestataires de services conformément à l’art. 6,
+al. 2.
+
+5.
+
+L’exploitant de l’aéroport peut prévoir dans le règlement d’exploitation une
+restriction du nombre des usagers autorisés à pratiquer l’auto-assistance
+conformément à l’art. 7, al. 2.
+
+6.
+
+Si l’exploitant de l’aéroport décide d’en réserver la gestion à une seule entité
+conformément à l’art. 8, il doit inclure la liste des infrastructures centralisées
+et en réglementer la gestion dans le règlement d’exploitation.
+
+7.
+
+L’exploitant de l’aéroport peut prévoir dans le règlement d’exploitation des
+dérogations au sens de l’art. 9. Leur notification à la Commission européenne et leur publication en Suisse au sens de l’art. 9, par. 3, incombe à
+l’office.
+
+8.
+
+Lorsque le nombre des prestataires de services est limité, l’exploitant de
+l’aéroport doit prévoir dans le règlement d’exploitation une procédure de
+sélection conformément à l’art. 11.
+
+9.
+
+Sur proposition de l’exploitant de l’aéroport, l’office peut, conformément à
+l’art. 15, interdire à un prestataire de services ou à un usager de se livrer à sa
+prestation ou à l’auto-assistance, ou imposer certaines obligations de service
+public.
+
+10. L’exploitant de l’aéroport doit assurer l’accès aux installations aéroportuaires conformément à l’art. 16.
+11. Les décisions de l’exploitant de l’aéroport selon les art. 7, par. 2, 11 et 16
+peuvent, conformément à l’art. 21, être soumises à l’office, qui rend une
+décision formelle.
+
+35
+
+Introduite par le ch. II de l’O du 30 janv. 2002, en vigueur depuis le 1er juin 2002
+(RO 2002 1186).
+
+25
+
+748.131.1
+
+26
+
+Aviation
