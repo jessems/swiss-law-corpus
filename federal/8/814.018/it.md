@@ -1,0 +1,1660 @@
+---
+jurisdiction: "CH"
+sr: "814.018"
+eli: "https://fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972"
+title: "Ordinanza del 12 novembre 1997 relativa alla tassa d'incentivazione sui composti organici volatili (OCOV)"
+short: "OCOV"
+lang: "it"
+version: "2001-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972/20010101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2972_2972_2972-20010101-it-pdf-a.pdf"
+format: "pdf"
+---
+
+Ordinanza
+relativa alla tassa d’incentivazione sui composti
+organici volatili
+
+814.018
+
+(OCOV)
+del 12 novembre 1997 (Stato 28 dicembre 2000)
+
+Il Consiglio federale svizzero,
+visti gli articoli 35a e 35c della legge federale del 7 ottobre 19831 sulla protezione
+dell’ambiente (LPAmb),
+ordina:
+
+Sezione 1: Disposizioni generali
+Art. 1
+
+Definizione
+
+Sono considerati composti organici volatili (COV) ai sensi della presente ordinanza
+i composti organici con una pressione di vapore di almeno 0,1 mbar a 20°C oppure
+con un punto di ebollizione di 240°C al massimo a 1013,25 mbar.
+Art. 2
+
+Oggetto della tassa
+
+Sottostanno alla tassa:
+a.
+
+i COV che figurano nell’elenco delle sostanze (allegato 1);
+
+b.
+
+i COV secondo la lettera a importati in miscele e oggetti che figurano nell’elenco dei prodotti (allegato 2).
+
+Art. 3
+
+Applicazione della legislazione doganale
+
+La legislazione doganale è applicabile per analogia alla riscossione e alla restituzione della tassa nonché alla procedura, nella misura in cui si tratti di importazione o
+di esportazione.
+
+Sezione 2: Esecuzione
+Art. 4
+
+Autorità esecutive
+
+1 L’Amministrazione federale delle dogane esegue la presente ordinanza, fatta ecce-
+
+zione delle disposizioni sulla distribuzione del prodotto della tassa. Per l’esecuzione
+
+RU 1997 2972
+1
+RS 814.01
+
+1
+
+814.018
+
+Protezione dell’equilibrio ecologico
+
+si avvale dell’aiuto dei Cantoni, salvo quando l’obbligo di pagare la tassa incombe
+alla Confederazione. I Cantoni verificano in particolare i bilanci dei COV (art. 10).
+2 L’Ufficio federale dell’ambiente, delle foreste e del paesaggio (Ufficio federale)
+esegue le disposizioni sulla distribuzione del prodotto della tassa. Esamina l’effetto
+della tassa sulla qualità dell’aria e pubblica a intervalli regolari i risultati. L’Amministrazione federale delle dogane mette a disposizione dell’Ufficio federale i dati
+necessari a tale scopo, in particolare i bilanci dei COV.
+3 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni (DATEC) emana, d’intesa con il Dipartimento federale delle finanze (DFF),
+prescrizioni sull’indennità da versare ai Cantoni per il loro aiuto nell’ambito
+dell’esecuzione.
+
+Art. 5
+
+Commissione per la tassa d’incentivazione sui COV
+
+1 Il DATEC, d’intesa con il DFF, nomina una commissione d’esperti nella quale
+
+sono rappresentati la Confederazione, i Cantoni e le cerchie interessate. Detta commissione è costituita al massimo di dodici membri.2
+2 La Commissione consiglia la Confederazione e i Cantoni nelle questioni relative
+alla tassa d’incentivazione sui COV, in particolare nell’adattamento degli allegati e
+nell’esecuzione dell’articolo 9.
+3 Il DATEC disciplina l’organizzazione e i compiti della Commissione.
+
+Art. 6
+
+Controlli
+
+1 Le autorità esecutive possono eseguire controlli senza preavviso, segnatamente
+
+presso le persone soggette al pagamento della tassa, quelle che devono redigere un
+bilancio dei COV e quelle che presentano una domanda di restituzione della tassa.
+2 Su richiesta, devono essere fornite alle autorità esecutive tutte le informazioni non-
+
+ché presentati tutti i documenti necessari all’esecuzione della presente ordinanza.
+
+Sezione 3: 3 Aliquota della tassa
+Art. 7
+L’aliquota della tassa è fissata a franchi 3 per ogni chilogrammo di COV. Viene introdotta progressivamente nel modo seguente:
+a. dal 1° gennaio 2000 al 31 dicembre 2002:
+2 franchi;
+b. dal 1° gennaio 2003:
+3 franchi.
+
+2
+3
+
+2
+
+Nuovo testo giusta il n. I dell’O del 4 dic. 2000 (RU 2000 3049).
+Nuovo testo giusta il n. I dell’O del 14 dic. 1998 (RU 1999 604).
+
+Tassa d’incentivazione sui composti organici volatili
+
+814.018
+
+Sezione 4: Esenzione dalla tassa e bilancio dei COV
+Art. 8
+
+Esenzione dalla tassa per piccole quantità
+
+1 Sono esenti dalla tassa i COV presenti nelle seguenti miscele o oggetti:
+
+a.
+
+in miscele o oggetti, nei quali il tenore di COV è al massimo del 3 per cento
+(% massa);
+
+b.
+
+in miscele o oggetti prodotti nel territorio svizzero, che non figurano
+nell’elenco dei prodotti.
+
+2 Se le miscele e gli oggetti ai sensi del capoverso 1 lettera a vengono importati, la
+
+tassa non è riscossa.
+3 Se le miscele e gli oggetti ai sensi del capoverso 1 lettere a e b vengono prodotti in
+
+Svizzera, su domanda del fabbricante, i COV in essi presenti sono esenti dalla tassa.
+Art. 9
+
+Esenzione dalla tassa grazie a provvedimenti per ridurre le emissioni
+
+1 I COV impiegati in impianti stazionari ai sensi dell’articolo 2 capoverso 1 e del-
+
+l’allegato 1 cifra 32 dell’ordinanza del 16 dicembre 19854 contro l’inquinamento
+atmosferico (OIAt) sono esenti dalla tassa:
+a.
+
+fino al 31 dicembre 2003 se, grazie a provvedimenti, la quantità delle emissioni annue di COV di detti impianti è stata ridotta di almeno il 30 per cento
+rispetto alla quantità di COV che sarebbe stata emessa all’anno per la medesima produzione rispettando la quantità massima ammessa conformemente
+alla limitazione preventiva delle emissioni secondo gli articoli 3 e 4
+dell’OIAt;
+
+b.
+
+fino al 31 dicembre 2008 se, grazie a provvedimenti, la quantità delle emissioni annue di COV di detti impianti è stata ridotta di almeno il 50 per cento
+rispetto alla quantità di COV che sarebbe stata emessa all’anno per la medesima produzione rispettando la quantità massima ammessa conformemente
+alla limitazione preventiva delle emissioni secondo gli articoli 3 e 4
+dell’OIAt.
+
+2 I COV sono esenti dalla tassa soltanto se le emissioni sono captate ed evacuate
+
+conformemente alle esigenze dell’articolo 6 OIAt.
+Art. 10
+
+Bilancio dei COV
+
+1 Chi rivendica l’esenzione dalla tassa ai sensi dell’articolo 35a capoverso 3 lettera c
+
+o capoverso 4 LPAmb oppure un’autorizzazione per l’acquisto di COV temporaneamente non gravati dalla tassa (art. 21) deve tenere una contabilità dei COV e un
+bilancio dei COV.5
+2 Nel bilancio dei COV devono figurare:
+
+a.
+4
+5
+
+le entrate, le scorte e le uscite;
+RS 814.318.142.1
+Nuovo testo giusta il n. I dell’O del 14 dic. 1998 (RU 1999 604).
+
+3
+
+814.018
+
+Protezione dell’equilibrio ecologico
+
+b.
+
+le quantità lavorate in miscele o oggetti;
+
+c.
+
+le quantità recuperate;
+
+d.
+
+le quantità eliminate o trasformate nella propria azienda o in aziende esterne;
+
+e.
+
+le emissioni residue.
+
+3 La Direzione generale delle dogane può esigere ulteriori indicazioni.
+4 Il bilancio dei COV deve essere redatto su modulo ufficiale. La Direzione generale
+delle dogane può autorizzare altre forme.
+5 Se l’onere necessario all’allestimento del bilancio dei COV è sproporzionato, la
+Direzione generale delle dogane può derogare ai capoversi 1 e 2.
+
+Sezione 5: Riscossione della tassa sul territorio nazionale
+Art. 11
+
+Annuncio
+
+Le persone che fabbricano COV devono annunciarsi presso la Direzione generale
+delle dogane. Quest’ultima tiene un registro.
+Art. 12
+
+Nascita del credito fiscale
+
+Il credito fiscale sorge:
+a.
+
+per i COV prodotti nel territorio nazionale, al momento in cui lasciano
+l’azienda di produzione o al momento in cui vengono impiegati nell’azienda
+di produzione;
+
+b.
+
+per i COV sui quali la tassa deve essere pagata posticipatamente secondo
+l’articolo 22 capoverso 2, al momento in cui la persona beneficiaria impiega
+essa stessa i COV o li fornisce a terzi.
+
+Art. 13
+
+Dichiarazione della tassa
+
+1 I fabbricanti che mettono in commercio i COV o che li impiegano essi stessi, non-
+
+ché le persone che esercitano un commercio all’ingrosso di COV e possiedono
+un’autorizzazione per l’acquisto di COV temporaneamente non gravati dalla tassa
+(art. 21 cpv. 2) devono inoltrare la dichiarazione della tassa alla Direzione generale
+delle dogane entro il quindici del mese che segue il sorgere del credito fiscale.6
+2 Le persone tenute a pagare posticipatamente la tassa secondo l’articolo 22 capo-
+
+verso 2 devono inoltrare la dichiarazione della tassa alle autorità cantonali entro sei
+mesi dalla chiusura dell’anno d’esercizio.
+3 La dichiarazione della tassa fornisce indicazioni sul genere e la quantità di COV
+
+messi in commercio o impiegati. Va presentata su modulo ufficiale. La Direzione
+generale delle dogane delle dogane può autorizzare altre forme.
+
+6
+
+4
+
+Nuovo testo giusta il n. I dell’O del 14 dic. 1998 (RU 1999 604).
+
+Tassa d’incentivazione sui composti organici volatili
+
+814.018
+
+4 La dichiarazione della tassa serve da base per fissare la tassa. Resta salva una veri-
+
+fica ufficiale.
+5 Chi inoltra una dichiarazione incompleta o non la inoltra entro il termine deve pa-
+
+gare un interesse di mora sulla tassa dovuta.7
+Art. 14
+
+Calcolo della tassa
+
+Determinante per il calcolo della tassa è la quantità di COV al momento in cui sorge
+il credito fiscale.
+Art. 15
+
+Tassazione e termine di pagamento
+
+1 La Direzione generale delle dogane stabilisce, mediante decisione, l’ammontare
+
+della tassa.
+2 Il termine di pagamento è di 30 giorni.
+3 In caso di ritardo nel pagamento, è riscosso un interesse di mora.
+
+Art. 16
+
+Riscossione posticipata della tassa
+
+Se, per errore, ha omesso di chiedere una tassa dovuta o ha chiesto un importo insufficiente o ha rimborsato un importo troppo alto, la Direzione generale delle dogane esige il pagamento dell’importo entro un anno dalla comunicazione della decisione.
+Art. 17
+
+Prescrizione del credito fiscale
+
+1 Il credito fiscale si prescrive in dieci anni, a contare dalla fine dell’anno civile in
+
+cui è sorto.
+2 Il termine di prescrizione si interrompe:
+
+a.
+
+se la persona soggetta al pagamento della tassa riconosce il credito fiscale;
+
+b.
+
+ad ogni azione ufficiale con la quale si fa valere il credito fiscale presso la
+persona soggetta al pagamento.
+
+3 Dopo ogni interruzione, il termine di prescrizione decorre da capo.
+4 Il credito fiscale si prescrive definitivamente in quindici anni dalla fine dell’anno
+civile in cui è sorto.
+
+Sezione 6: Restituzione della tassa
+Art. 18
+
+Premesse per la restituzione
+
+1 La tassa viene restituita soltanto se l’avente diritto dimostra che ha impiegato i
+
+COV in modo tale che siano esenti dalla tassa.
+7
+
+Introdotto dal n. I dell’O del 14 dic. 1998 (RU 1999 604).
+
+5
+
+814.018
+
+Protezione dell’equilibrio ecologico
+
+2 L’avente diritto deve conservare i documenti rilevanti per motivare la restituzione
+per cinque anni dall’inoltro della domanda.
+3 Gli importi inferiori a 3000 franchi non vengono restituiti. Fanno eccezione gli
+importi di almeno 300 franchi in relazione con l’esportazione di COV.
+4 L’importo restituito è calcolato in base all’aliquota della tassa con la quale i COV
+sono stati gravati. L’avente diritto deve documentare tale aliquota.
+5 Le domande di restituzione, ad eccezione di quelle che riguardano l’esportazione,
+
+possono essere presentate soltanto dopo la chiusura dell’anno d’esercizio.
+Art. 19
+
+Decadenza del diritto alla restituzione
+
+1 Il diritto alla restituzione, salvo che non sia in relazione con l’esportazione, decade
+
+se la relativa domanda non viene presentata entro sei mesi dalla fine dell’anno
+d’esercizio.
+2 Il diritto alla restituzione decade in ogni caso dopo due anni a contare dal momento in cui è sorto il motivo della restituzione.
+
+Art. 20
+
+Domanda di restituzione
+
+1 La domanda di restituzione della tassa va effettuata su modulo ufficiale e inoltrata:
+
+a.
+
+alle autorità cantonali;
+
+b.
+
+alla Direzione generale delle dogane, se concerne COV esportati.
+
+2 Nella domanda riguardante COV esportati devono figurare:
+
+a.
+
+le quantità di COV dichiarate sui documenti di esportazione, che sono state
+esportate durante un periodo massimo di 12 mesi;
+
+b.
+
+i rapporti di fabbricazione, campioni nell’imballaggio originale o altri documenti necessari per stabilire le quantità di COV esportati;
+
+c.
+
+su richiesta della Direzione generale delle dogane, altre indicazioni necessarie per il calcolo dell’importo da restituire.
+
+Sezione 7:
+Acquisto di COV temporaneamente non gravati dalla tassa
+(procedura di impegno volontario) 8
+Art. 219
+
+Autorizzazione
+
+1 La Direzione generale delle dogane può accordare un’autorizzazione per l’acquisto
+
+di COV temporaneamente non gravati dalla tassa alle persone che si impegnano:
+a.
+
+8
+9
+
+6
+
+a impiegare o trattare in modo che non possano pervenire nell’ambiente
+complessivamente almeno 200 t di COV all’anno, oppure
+Nuovo testo giusta il n. I dell’O del 14 dic. 1998 (RU 1999 604).
+Nuovo testo giusta il n. I dell’O del 14 dic. 1998 (RU 1999 604).
+
+Tassa d’incentivazione sui composti organici volatili
+
+b.
+
+814.018
+
+ad esportare complessivamente almeno 200 t di COV all’anno.
+
+1a Essa può concedere detta autorizzazione anche alle persone che utilizzano princi-
+
+palmente soltanto:
+a.
+
+stirene, se esse provano di utilizzare annualmente almeno una tonnellata di
+tale sostanza; oppure
+
+b.
+
+un’altra sostanza secondo l’allegato 1 della presente ordinanza, se esse provano di utilizzare annualmente almeno una tonnellata di tale sostanza e che,
+attraverso la trasformazione chimica indotta dalla procedura di utilizzazione,
+l’emissione di tale sostanza nell’ambiente raggiunge in media il 2 per cento
+al massimo.10
+
+2 L’autorizzazione può essere accordata anche a persone che esercitano un commer-
+
+cio all’ingrosso di COV e provano di avere in media almeno 200 t di COV quali
+scorte di magazzino.
+3 La dichiarazione di impegno volontario o la prova relativa alle scorte devono es-
+
+sere depositate presso la Direzione generale delle dogane.
+Art. 22
+
+Conteggio
+
+1 Chi beneficia di un’autorizzazione secondo l’articolo 21 deve presentare il bilancio
+
+dei COV alle autorità cantonali entro sei mesi dalla chiusura dell’anno d’esercizio.
+2 La tassa sui COV impiegati in modo che non siano esenti deve essere pagata posti-
+
+cipatamente.
+3 Chi inoltra un bilancio dei COV incompleto o non lo inoltra entro il termine deve
+
+pagare posticipatamente la tassa, compresi gli interessi di mora, su tutti i COV temporaneamente esenti dalla tassa.
+4 I documenti relativi alla procedura per l’acquisto di COV temporaneamente non
+gravati dalla tassa devono essere conservati per cinque anni a contare dall’inoltro del
+bilancio dei COV.11
+
+Sezione 8: Distribuzione del prodotto della tassa
+Art. 23
+1 Gli assicuratori dell’assicurazione obbligatoria contro le malattie secondo la legge
+federale sull’assicurazione malattie12 distribuiscono, su incarico e sotto la vigilanza
+dell’Ufficio federale, il prodotto della tassa alla popolazione. Per il loro lavoro vengono indennizzati. La distribuzione del prodotto di un anno, costituito dall'ammontare delle entrate al 31 dicembre compresi gli interessi, avviene l'anno successivo,
+per la prima volta nel 2002.13
+
+10
+11
+12
+13
+
+Nuovo testo giusta il n. I dell’O del 4 dic. 2000 (RU 2000 3049).
+Nuovo testo giusta il n. I dell’O del 14 dic. 1998 (RU 1999 604).
+RS 832.10
+Nuovo testo giusta il n. I dell’O del 14 dic. 1998 (RU 1999 604).
+
+7
+
+814.018
+
+Protezione dell’equilibrio ecologico
+
+2 Gli assicuratori versano gli importi ai destinatari al più tardi entro il 31 dicembre
+
+dell’anno del versamento e li informano dell’importo accreditato. La distribuzione
+del prodotto della tassa avviene in parti uguali a tutti gli assicurati che il 1° gennaio
+dell’anno del versamento erano assoggettati all’assicurazione obbligatoria contro le
+malattie ed erano domiciliati in Svizzera.
+3 Gli assicuratori informano, entro il 30 marzo di ogni anno, l’Ufficio federale sul
+numero dei destinatari.
+
+Sezione 9: Disposizioni finali
+Art. 24
+
+Disposizione transitoria
+
+Le persone che fabbricano COV devono annunciarsi alla Direzione generale delle
+dogane entro tre mesi dall’entrata in vigore della presente ordinanza.
+Art. 25
+
+Entrata in vigore e prima riscossione della tassa d’incentivazione
+
+1 La presente ordinanza entra in vigore il 1° gennaio 1998.
+2 La tassa d’incentivazione sui composti organici volatili viene riscossa per la prima
+volta il 1° gennaio 2000.14
+
+14
+
+8
+
+Nuovo testo giusta il n. I dell’O del 14 dic. 1998 (RU 1999 604).
+
+Tassa d’incentivazione sui composti organici volatili
+
+814.018
+
+Allegato 115
+(art. 2 lett. a)
+
+Elenco delle sostanze (composti organici volatili, COV,
+che sono soggetti alla tassa)
+N. di tariffa16
+
+ex 2915.3990
+ex 2915.3990
+ex 2915.3990
+2915.3100
+2915.3400
+ex 2915.3990
+ex 2915.3990
+2915.3300
+ex 2915.3990
+2914.1100
+2915.2100
+2915.2400
+2707.1090 + 2902.2090
+2710.0021
+2905.1300
+ex 2905.1490
+2711.1390 + ex 2901.1019
+2914.1200
+ex 2932.2900
+ex 2909.4390
+ex 2909.4390
+ex 2909.4999
+ex 2909.4999
+ex 2909.4999
+2902.1190
+ex 2902.9099 + ex 3805.9000
+2902.7090
+2903.1200
+ex 2909.1999
+ex 2909.1999
+15
+16
+
+COV
+
+N.-CAS
+
+acetato di 2-n-butossietile
+112-07-2
+acetato di 1-metossi-2-propile
+108-65-6
+acetato di 2-metossietile
+110-49-6
+acetato di etile
+141-78-6
+acetato di isobutile
+110-19-0
+acetato di isopropile
+108-21-4
+acetato di metile
+79-20-9
+acetato di n-butile
+123-86-4
+acetato di n-propile
+109-60-4
+acetone
+67-64-1
+acido acetico
+64-19-7
+anidride acetica
+108-24-7
+benzene
+71-43-2
+benzina e sue frazioni (miscele d’idrocarburi
+diversi
+principalmente non aromatici)
+butan-1-olo (alcole butilico)
+71-36-3
+butan-2-olo (alcole sec-butilico)
+78-92-2
+n-butano
+106-97-8
+butanone (etilmetilchetone, metiletilchetone)
+78-93-3
+4-butirrolattone (tetrahydro-2-furanon)
+96-48-0
+2-n-butossietanolo
+111-76-2
+2-(2-n-butossietossi) etanolo (etere monobuti112-34-5
+lico di dietilenglicole)
+1-n-butossipropan-2-olo
+5131-66-8
+1-tert-butossipropan-2-olo
+57018-52-7
+butossipropanolo (miscele di isomeri)
+diversi
+cicloesano
+110-82-7
+p-cimene
+99-87-6
+cumene (isopropilbenzene)
+98-82-8
+diclorometano (dicloruro di metilene,
+75-09-2
+cloruro di metilene)
+1,2-dietossietano (etere dietilico
+629-14-1
+di etilenglicole)
+1,2-dimetossietano
+110-71-4
+
+Nuovo testo giusta il n. II dell'O del 4 dic. 2000 (RU 2000 3049).
+RS 632.10 allegato
+
+9
+
+814.018
+
+N. di tariffa
+
+ex 2932.9990
+ex 2901.1099
+ex 2901.1099
+ex 2905.1990
+
+2902.6090
+ex 2909.4490
+ex 2909.4999
+2912.1100
+ex 2915.1300
+ex 2915.1300
+ex 2902.1999 + ex 3805.9000
+ex 2902.1999 + ex 3805.9000
+ex 2902.1999 + ex 3805.9000
+2905.1190
+ex 2901.1099
+ex 2902.1999
+2914.1300
+ex 2933.7900
+ex 2901.1099
+2711.1390 + ex 2901.1019
+ex 2905.1490
+ex 2909.4290
+ex 2909.4999
+2707.5090
+2909.1100
+ex 2909.1999
+ex 2909.1999
+ex 2909.1999
+ex 2909.1999
+ex 2909.1999
+*
+
+10
+
+Frazioni sino a 240 °C.
+
+Protezione dell’equilibrio ecologico
+
+COV
+
+N.-CAS
+
+1,4-diossano (diossido di dietilene)
+123-91-1
+eptano
+142-82-5
+esano
+110-54-3
+esan-1-olo
+111-27-3
+etanolo, se si tratta di alcool impropri al
+64-17-5
+consumo come bevande o generi voluttuari
+(art. 31, legge sull’alcool)
+etilbenzene
+100-41-4
+2-etossietanolo (etere monoetilico
+110-80-5
+di etilenglicole, glicole etilico)
+1-etossipropan-2-olo
+1569-02-4
+(etere 1-etilico di alfa-propilenglicole)
+formaldeide (metanale)
+50-00-0
+formiato di etile
+109-94-4
+formiato di metile
+107-31-3
+D-limonene ((R)-p-menta-1,8-dien,
+5989-27-5
+oli essenziali terpenati di arancio)
+DL-limonene ((RS)-p-menta-1,8-dien,
+138-86-3
+dipentene)
+L-limonene ((S)-p-menta-1,8-dien)
+5989-54-8
+metanolo (alcole metilico)
+67-56-1
+2-metilbutano (isopentano)
+78-78-4
+metilcicloesano
+108-87-2
+4-metilpentan-2-one
+108-10-1
+(metilisobutilchetone)
+1-metil-2-pirrolidone (1-metil-2-pirrolidinona) 872-50-4
+2-metilpentano (isoesano)
+107-83-5
+2-metilpropan (isobutano)
+75-28-5
+metilpropan-1-olo
+78-83-1
+(alcole isobutilico, isobutanolo)
+2-metossietanolo
+109-86-4
+(glicole metilico, metilossitolo)
+1-metossipropan-2-olo
+107-98-2
+(etere 1-metilico di alfa-propilenglicole)
+miscele d’idrocarburi aromatici
+diversi
+(tra cui solvente nafta)*
+ossido di dietile (etere, etere etilico,
+60-29-7
+etere dietilico)
+ossido di diisopropile
+108-20-3
+ossido di dimetile
+115-10-6
+ossido di di-n-propile
+111-43-3
+ossido di bis(2-etossietile)
+112-36-7
+ossido di bis(2-metossietile)
+111-96-6
+
+Tassa d’incentivazione sui composti organici volatili
+
+N. di tariffa
+
+ex 2905.1590
+ex 2905.1590
+ex 2901.1099
+ex 2905.1590
+2710.0023
+ex 2905.1290
+ex 2905.1290
+2711.1290 + ex 2711.2990
+ex 2909.4490
+2902.5000
+2903.2300
+2932.1100
+2707.2090 + 2902.3090
+2903.2200
+ex 2902.9099
+2710.0022
+2902.4190
+2902.4290
+2902.4390
+2707.3090 + 2902.4490
+
+*
+
+COV
+
+pentan-1-olo (alcole pentilico)
+pentan-2-olo (metilpropilcarbinolo)
+pentano
+pentanolo (miscele d’isomeri)
+petrolio (principalmente miscele d’idrocarburi
+non-aromatici)*
+propan-1-olo (alcole propilico,
+n-propanolo)
+propan-2-olo (alcole isopropilico)
+propano
+2-propossietanolo
+stirene
+tetracloroetilene (percloroetilene)
+tetraidrofurano (ossolano)
+toluene
+tricloroetilene
+trimetilbenzene (1,2,3-,1,2,4- e
+1,3,5-trimetilbenzene)
+white spirits (principalmente miscele
+d’idrocarburi non aromatici)*
+o-xilene
+m-xilene
+p-xilene
+xilene (miscele d’isomeri)
+
+814.018
+
+N.-CAS
+
+71-41-0
+6032-29-7
+109-66-0
+diversi
+diversi
+71-23-8
+67-63-0
+74-98-6
+2807-30-9
+100-42-5
+127-18-4
+109-99-9
+108-88-3
+79-01-6
+526-73-8
+95-63-6
+108-67-8
+diversi
+95-47-6
+108-38-3
+106-42-3
+diversi
+
+Frazioni sino a 240 °C.
+
+11
+
+814.018
+
+Protezione dell’equilibrio ecologico
+
+Allegato 217
+(art. 2 lett. b)
+
+Elenco dei prodotti (miscele o oggetti importati contenenti COV
+soggetti alla tassa)
+N. di tariffa
+
+Prodotto(i)/Gruppo(i) di prodotti
+
+ex 2207.
+
+Alcole etilico non denaturato con titolo alcolometrico volumico di 80% vol
+o più; alcole etilico e acquaviti, denaturati, di qualsiasi titolo; non atti al
+consumo come bevande o generi voluttuari
+– alcole etilico non denaturato con titolo alcolometrico volumico di 80% vol
+o più
+– alcole etilico e acquaviti, denaturati, di qualsiasi titolo
+Alcole etilico, non denaturato con titolo alcolometrico vomulico inferiore a
+80%; acquaviti, liquori ed altre bevande contenenti alcole di distillazione:
+non atti al consumo come bevande o generi voluttuari
+– altri:
+– – alcole etilico non denaturato, con titolo alcolometrico volumico
+inferiore
+a 80% vol
+Oli di petrolio o di minerali bituminosi, diversi dagli oli greggi; preparazioni non nominate né comprese altrove, contenenti in peso 70% o più di oli
+di petrolio o di minerali bituminosi e delle quali questi oli costituiscono
+l’elemento base:
+– destinati a altri usi:
+– – distillati di oli minerali di cui meno del 20% in volume distilla prima di
+300 °C, miscelati
+– – altri distillati e prodotti
+Gas di petrolio e altri idrocarburi gassosi:
+– liquefatti:
+– – altri
+– – – altri
+Estratti per concia di origine vegetale; tannini e loro sali, eteri, esteri e altri
+derivati:
+– estratto di quebracho
+– estratto di mimosa
+– altri
+Prodotti per concia organici sintetici; prodotti per concia inorganici; preparazioni per concia, anche contenenti prodotti per concia naturali; preparazioni enzimatiche per preconcia:
+– prodotti per concia organici sintetici
+– altri
+Sostanze coloranti di origine vegetale o animale (compresi gli estratti per
+tinta ma esclusi i neri di origine animale), anche di costituzione chimica
+definita; preparazioni a base di sostanze coloranti di origine vegetale o animale previste nella nota 3 di questo capitolo:
+– – prodotti delle liste contenuti nella parte 1b
+– – altri
+
+10 00
+20 00
+ex 2208.
+
+90 10
+2710.
+
+00 26
+00 29
+2711.
+
+1990
+3201.
+10 00
+20 00
+90 00
+3202.
+10 00
+90 00
+3203.
+
+00 10
+00 90
+
+17
+
+12
+
+Aggiornato giusta il n. II dell'O del 14 dic. 1998 (RU 1999 604), dell'O del 6 dic. 1999
+(RU 1999 3543) e dell'O del 4 dic. 2000 (RU 2000 3049).
+
+Tassa d’incentivazione sui composti organici volatili
+
+N. di tariffa
+
+814.018
+
+Prodotto(i)/Gruppo(i) di prodotti
+
+3204.
+
+11 00
+12 10
+12 90
+13 10
+13 90
+14 00
+15 00
+16 00
+17 00
+19 10
+19 90
+20 00
+90 10
+90 90
+3205. 00 00
+3206.
+
+11 00
+19 00
+20 00
+30 00
+41 00
+42 00
+43 00
+49 00
+50 00
+3207.
+
+10 00
+20 00
+30 00
+40 00
+
+Sostanze coloranti organiche sintetiche, anche di costituzione chimica definita; preparazioni a base di sostanze coloranti organiche sintetiche previste
+nella nota 3 di questo capitolo; prodotti organici sintetici dei tipi utilizzati
+come «agenti fluorescenti di avvivaggio» o come «sostanze luminescenti»,
+anche di costituzione chimica definita:
+– sostanze coloranti organiche sintetiche e preparazioni a base di tali
+sostanze coloranti, previste nella nota 3 di questo capitolo:
+– – coloranti in dispersione e preparazioni a base di tali coloranti
+– – coloranti acidi, anche metallizzati, e preparazioni a base di tali
+coloranti;
+coloranti a mordente e preparazioni a base di tali coloranti:
+– – – prodotti delle liste contenuti nella parte 1b
+– – – altri
+– – coloranti basici e preparazioni a base di tali coloranti:
+– – – prodotti delle liste contenuti nella parte 1b
+– – – altri
+– – coloranti diretti e preparazioni a base di tali coloranti
+– – coloranti al tino (compresi quelli utilizzabili in tale stato come coloranti
+pigmentari) e preparazioni a base di tali coloranti
+– – coloranti reattivi e preparazioni a base di tali coloranti
+– – coloranti pigmentari e preparazioni a base di tali coloranti
+– – altri, comprese le miscele di sostanze coloranti di diverse voci da
+3204.11 a 3204.19:
+– – prodotti delle liste contenuti nella parte 1b
+– – altri
+– prodotti organici sintetici dei tipi utilizzati come «agenti fluorescenti di
+avvivaggio»
+– altri:
+– – prodotti delle liste contenuti nella parte 1b
+– – altri
+Lacche coloranti; preparazioni a base di lacche coloranti, previste nella nota
+3 di questo capitolo
+Altre sostanze coloranti; preparazioni previste nella nota 3 di questo capitolo, diverse da quelle delle voci 3203, 3204 o 3205; prodotti inorganici dei tipi utilizzati
+come «sostanze luminescenti», anche di costituzione chimica definita:
+– pigmenti e preparazioni a base di diossido di titanio:
+– – contenenti, in peso, 80% o più di diossido di titanio calcolato sulla
+materia secca
+– – altri
+– pigmenti e preparazioni a base di composti del cromo
+– pigmenti e preparazioni a base di composti del cadmio
+– altre sostanze coloranti e altre preparazioni:
+– – oltremare e sue preparazioni
+– – litopone, altri pigmenti e preparazioni a base di solfuro di zinco
+– – pigmenti e preparazioni a base di esacianoferrati (ferrocianuri o
+ferricianuri)
+– – altri
+– prodotti inorganici dei tipi utilizzati come «sostanze luminescenti»
+Pigmenti, opacizzanti e colori preparati, preparazioni vetrificabili, ingobbi,
+lustri liquidi e preparazioni simili, dei tipi utilizzati per la ceramica, la
+smalteria o la vetreria; fritte di vetro e altri vetri, in forma di polvere, di granuli, di lamelle o di fiocchi:
+– pigmenti, opacizzanti e colori preparati, e preparazioni simili
+– preparazioni vetrificabili, ingobbi e preparazioni simili
+– lustri liquidi e preparazioni simili
+– fritte di vetro e altri vetri, in forma di polvere, di granuli, di lamelle o di fiocchi
+
+13
+
+814.018
+
+Protezione dell’equilibrio ecologico
+
+N. di tariffa
+
+Prodotto(i)/Gruppo(i) di prodotti
+
+3208.
+10 00
+20 00
+90 00
+3209.
+10 00
+90 00
+3210. 00 00
+3211. 00 00
+3212.
+
+10 00
+90 00
+3213.
+10 00
+90 00
+3214.
+10 00
+90 00
+3215.
+11 00
+19 00
+90 00
+3301.
+
+9090
+3302.
+
+90 00
+3303. 00 00
+3304.
+
+14
+
+Pitture e vernici a base di polimeri sintetici o di polimeri naturali modificati, dispersi o disciolti in un veicolo non acquoso; soluzioni previste nella
+nota 4 di questo capitolo:
+– a base di poliesteri
+– a base di polimeri acrilici o vinilici
+– altre
+Pitture e vernici a base di polimeri sintetici o di polimeri naturali
+modificati, dispersi o disciolti in un veicolo acquoso:
+– a base di polimeri acrilici o vinilici
+– altre
+Altre pitture e vernici; pigmenti all’acqua preparati die tipi utilizzati per la
+rifinitura del cuoio.
+Siccativi preparati
+Pigmenti (compresi le polveri e i fiocchi metallici) dispersi in veicoli non acquosi, sotto forma di liquido o di pasta, die tipi utilizzati per la preparazione di
+pitture; fogli per l’impressione a caldo (carta pastello); tinture e altre sostanze
+coloranti presentate in forme o imballaggi per la vendita al minuto:
+– fogli per l’impressione a caldo (carta pastello)
+– altri
+Colori per la pittura artistica, l’insegnamento, la pittura di insegne, la modifica delle gradazioni di tinta, il divertimento e colori simili, in pastiglie, tubetti, barattoli, flaconi, scodellini o confezioni simili:
+– colori in assortimenti
+– altri
+Mastice da vetraio, cementi di resina e altri mastici; stucchi utilizzati nella
+pittura; intonaci (stucchi) non refrattari die tipi utilizzati nella muratura:
+– mastice da vetraio, cementi di resina ed altri mastici; stucchi utilizzati
+nella pittura
+– altri
+Inchiostri da stampa, inchiostri per scrivere o da disegno e altri inchiostri,
+anche concentrati o in forme solide:
+– inchiostri da stampa:
+– – neri
+– – altri
+– altri
+Oli essenziali (deterpenati o no), compresi quelli detti «concreti» o
+«assoluti»; resinoidi; oleoresine d’estrazione; soluzioni concentrate di oli
+essenziali nei grassi, negli oli fissi, nelle cere o nei prodotti analoghi, ottenute per «enfleurage» o macerazione; sottoprodotti terpenici residuali della
+deterpenazione degli oli essenziali; acque distillate aromatiche e soluzioni
+acquose di oli essenziali:
+– altri
+– – altri
+Miscugli di sostanze odorifere e miscugli (comprese le soluzioni alcoliche)
+a base di una o più di tali sostanze, die tipi utilizzati come materie prime
+per l’industria: altre preparazioni a base di sostanze odorifere, die tipi
+utilizzati nell’industria delle bevande:
+– altri
+Profumi e acque da toeletta
+Prodotti di bellezza o per il trucco preparati e preparazioni per la conservazione o la cura della pelle, diversi dai medicamenti, comprese le preparazioni antisolari e le preparazioni per abbronzature; preparazione per mani-
+
+Tassa d’incentivazione sui composti organici volatili
+
+N. di tariffa
+
+Prodotto(i)/Gruppo(i) di prodotti
+
+10 00
+20 00
+30 00
+91 00
+99 00
+3305.
+10 00
+20 00
+30 00
+90 00
+3306.
+10 00
+20 00
+90 10
+90 90
+3307.
+
+90 90
+ex 3402.
+
+11 10
+11 90
+12 10
+12 90
+13 10
+13 90
+19 00
+20 00
+90 00
+3403.
+
+11 00
+.
+
+814.018
+
+19 00
+
+cure o pedicure:
+– prodotti per il trucco delle labbra
+– prodotti per il trucco degli occhi
+– preparazioni per manicure o pedicure
+– altri:
+– – ciprie, comprese quelle compatte
+– – altri
+Preparazioni per capelli:
+– sciampo
+– preparazioni per l’ondulazione o la stiratura, permanenti
+– lacche per capelli
+– altre
+Preparazioni per l’igiene della bocca o dei denti, comprese le polveri e
+creme per facilitare l’adesione delle dentiere; fili utilizzati per pulire gli
+spazi fra i denti, imballati per la vendita al minuto (fili dentari):
+– dentifrici
+– fili utilizzati per pulire gli spazi fra i denti (fili dentari)
+– altri:
+– – prodotti per facilitare l’adesione delle dentiere
+– altri
+Preparazioni prebarba, da barba o dopobarba, deodoranti per la persona,
+preparazioni per il bagno, prodotti depilatori, altri prodotti per profumeria o
+per toeletta preparati e altre preparazioni cosmetiche, non nominati né compresi altrove; deodoranti per locali, preparati, anche non profumati, aventi o
+no proprietà disinfettanti:
+– altri
+Agenti organici di superficie (diversi dai saponi); preparazioni tensioattive,
+preparazioni per liscivie (comprese le preparazioni ausiliarie per lavare) e
+preparazioni per pulire, anche contenenti sapone, diverse da quelle della
+voce 3401; tranne i detersivi per tessili pronti all’uso delle voci di tariffa
+3202.2000/9000.
+– agenti organici di superficie, anche condizionati per la vendita al minuto:
+– – anionici:
+– – – solfoleati
+– – – altri
+– – cationici:
+– – – prodotti delle liste contenuti nella parte 1b
+– – – altri
+– – non ionici:
+– – – prodotti delle liste contenuti nella parte 1b
+– – – altri
+– – altri
+– preparazioni condizionate per la vendita al minuto
+– altri
+Preparazioni lubrificanti (compresi gli oli da taglio, le preparazioni per eliminare il grippaggio dei dadi, le preparazioni antiruggine o anticorrosione e
+le preparazioni per la sformatura, a base di lubrificanti) e preparazioni dei
+tipi utilizzati per l'ensimaggio delle materie tessili, per oliare o ingrassare il
+cuoio, le pelli o altre materie, escluse quelle contenenti come costituenti di
+base 70% o più, in peso, di oli di petrolio o di minerali bituminosi:
+– contenenti oli di petrolio o di minerali bituminosi:
+– – preparazioni per il trattamento delle materie tessili, del cuoio, delle pelli
+o di altre materie
+– – altre
+
+15
+
+814.018
+
+Protezione dell’equilibrio ecologico
+
+N. di tariffa
+
+Prodotto(i)/Gruppo(i) di prodotti
+
+91 00
+99 00
+3405.
+
+10 00
+20 00
+30 00
+40 00
+90 00
+3506.
+10 00
+
+91 10
+91 20
+91 90
+99 10
+99 90
+3707.
+
+10 00
+90 00
+3805.
+
+10 00
+20 00
+90 00
+3808.
+
+10 10
+10 90
+20 10
+20 90
+30 10
+
+16
+
+– altre:
+– – preparazioni per il trattamento delle materie tessili, del cuoio, delle pelli
+o di altre materie
+– – altre
+Lucidi e creme per calzature, encaustici, lucidi per carrozzerie, per vetro o
+metalli, paste e polveri per pulire e lucidare e preparazioni simili (anche in
+forma di carta, ovatte, feltri, stoffe non tessute, materia plastica o gomma
+alveolari, impregnati, spalmati o ricoperti di tali preparazioni), escluse le
+cere della voce 3404:
+– lucidi, creme e preparazioni simili per calzature o per cuoio
+– encaustici e preparazioni simili per la manutenzione dei mobili di legno,
+dei pavimenti o di altri rivestimenti di legno
+– lucidi e preparazioni simili per carrozzerie, diversi dai lucidi per metalli
+– paste, polveri e altre preparazioni per pulire e lucidare
+– altri
+Colle e altri adesivi preparati, non nominati né compresi altrove; prodotti di
+ogni specie da usare come colle o adesivi, condizionati per la vendita al minuto come colle o adesivi, di peso netto non eccedente 1 kg:
+– prodotti di ogni specie da usare come colle o adesivi, condizionati per la
+vendita al minuto come colle o adesivi, di peso netto non eccedente 1 kg
+– – altri:
+– – adesivi a base di gomma o di materie plastiche (comprese le resine
+artificiali):
+– – – in solventi organici
+– – – in acqua
+– – – altri
+– – altri:
+– – – per l’alimentazione di animali
+– – – altri
+Preparazioni chimiche per usi fotografici, diverse dalle vernici, dalle colle,
+dagli adesivi e dalle preparazioni simili; prodotti non miscelati, presentati in
+dosi per usi fotografici oppure condizionati per la vendita al minuto per gli
+stessi usi e pronti per l’impiego:
+– emulsioni per sensibilizzare le superfici
+– altri
+Essenze di trementina, di legno di pino o di cellulosa al solfato e altre essenze terpeniche provenienti dalla distillazione o da altri trattamenti del legno di conifere; dipentene greggio; essenza di cellulosa al bisolfito e altri
+paracimeni greggi; olio di pino contenente, come componente principale,
+alfa-terpineolo:
+– essenze di trementina, di legno di pino o di cellulosa al solfato
+– olio di pino
+– altri
+Insetticidi, rodenticidi, fungicidi, erbicidi, inibitori di germinazione e regolatori di crescita per piante, disinfettanti e prodotti simili presentati in forme
+o imballaggi per la vendita al minuto oppure allo stato di preparazioni o in
+forma di oggetti quali nastri, stoppini e candele solforati e carte moschicide:
+– insetticidi:
+– – a base di zolfo o di composto cuprici
+– – altri
+– fungicidi:
+– – a base di zolfo o di composto cuprici
+– – altri
+– diserbanti, inibitori di germinazione e regolatori di crescita per piante:
+– – a base di zolfo o di composto cuprici
+
+Tassa d’incentivazione sui composti organici volatili
+
+N. di tariffa
+
+814.018
+
+Prodotto(i)/Gruppo(i) di prodotti
+
+30 90
+40 10
+40 90
+90 00
+3809.
+
+10 10
+10 90
+91 00
+92 00
+93 00
+3810.
+
+10 00
+90 00
+3814.
+00 90
+3817.
+10 90
+20 90
+3820. 00 00
+3824.
+
+10 10
+10 90
+20 00
+30 00
+40 00
+50 00
+60 00
+71 00
+79 00
+
+– – altri
+– disinfettanti:
+– – prodotti delle liste contenuti nella parte 1b
+– – altri
+– altri
+Agenti di apprettatura o di finitura, acceleratori di tintura o di fissaggio di
+materie coloranti e altri prodotti e preparazioni (p. es., bozzime preparate e
+preparazioni per la mordenzatura), dei tipi utilizzati nelle industrie tessili,
+della carta, del cuoio o in industrie simili, non nominati né compresi
+altrove:
+– a base di sostanze amilacee:
+– – per l’alimentazione di animali
+– – altri
+– altri:
+– – dei tipi utilizzati nell’industria tessile o nelle industrie simili
+– – dei tipi utilizzati nell’industria della carta o nelle industrie simili
+– – dei tipi utilizzati nell’industria del cuoio o nelle industrie simili
+Preparazioni per il decapaggio dei metalli; preparazioni disossidanti per
+saldare o brasare e altre preparazioni ausiliarie per la saldatura o la brasatura dei metalli; paste e polveri per saldare o brasare, composte di metallo e
+di altri prodotti; preparazioni dei tipi utilizzati per il rivestimento o il
+riempimento di elettrodi o di bacchette per saldatura:
+– preparazioni per il decapaggio dei metalli; paste e polveri per saldare o
+brasare, composte di metallo e di altri prodotti
+– altre
+Solventi e diluenti organici compositi, non nominati né compresi altrove;
+preparazioni per togliere pitture e vernici:
+– altri
+Alchilbenzeni in miscele e alchilnaftaleni in miscele, diversi da quelli delle
+voci 2707 o 2902:
+– alchilbenzeni in miscele:
+– – altri
+– alchilnaftalene in miscele:
+– – altri
+Preparazioni anticongelanti e liquidi preparati per lo sbrinamento
+Leganti preparati per forme o per anime da fonderia; prodotti chimici e
+preparazioni delle industrie chimiche o delle industrie connesse (comprese
+quelle costituite da miscele naturali), non nominati né compresi altrove;
+prodotti residuali delle industrie chimiche o delle industrie connesse, non
+nominati né compresi altrove:
+– leganti preparati per forme o per anime da fonderia:
+– – per l’alimentazione di animali
+– – altri
+– acidi naftenici, loro sali insolubili in acqua e loro esteri
+– carburi metallici non agglomerati, miscelati tra loro o con leganti metallici
+– additivi preparati per cementi, malte o calcestruzzo
+– malte e calcestruzzo, non refrattari
+– sorbitolo diverso da quello della voce 2905.44
+– miscugli contenenti derivati peralogenati di idrocarburi aciclici
+contenenti almeno due diversi alogeni:
+– – contenenti idrocarburi aciclici peralogenati unicamente con fluoro e cloro
+– – altri
+– altri:
+– – preparazioni per usi farmaceutici, preparazioni per le industrie
+alimentari:
+
+17
+
+814.018
+
+Protezione dell’equilibrio ecologico
+
+N. di tariffa
+
+Prodotto(i)/Gruppo(i) di prodotti
+
+90 11
+90 19
+
+90 21
+90 29
+90 91
+90 99
+3901.
+10 00
+20 00
+30 00
+90 10
+90 90
+3902.
+10 00
+20 00
+30 00
+90 10
+90 90
+3903.
+11 00
+19 00
+20 00
+30 00
+90 00
+3904.
+10 00
+21 00
+22 00
+30 00
+40 00
+50 00
+61 00
+69 00
+90 00
+3905.
+12 00
+19 00
+21 00
+29 00
+30 00
+91 00
+
+18
+
+– – – prodotti delle liste contenuti nella parte 1b
+– – – altri
+– – prodotti residuali delle industrie chimiche o delle industrie connesse,
+non nominati né compresi altrove; massa per la depurazione del gas,
+anche esaurita, acque ammoniacali:
+– – – per l’alimentazione di animali
+– – – altri; esclusi rifiuti speciali contenenti COV (con bolletta di scorta per
+rifiuti speciali)
+– – altri:
+– – – per l’alimentazione di animali
+– – – altri
+Polimeri di etilene, in forme primarie:
+– polietilene di densità inferiore a 0,94
+– polietilene di densità uguale o superiore a 0,94
+– copolimeri di etilene e di acetato di vinile
+– altri:
+– – prodotti delle liste contenuti nella parte 1b
+– – altri
+Polimeri di propilene o di altre olefine, in forme primarie:
+– polipropilene
+– poliisobutilene
+– copolimeri di propilene
+– altri:
+– – prodotti delle liste contenuti nella parte 1b
+– – altri
+Polimeri di stirene, in forme primarie:
+– polistirene (polistirolo):
+– – espansibile
+– – altri
+– copolimeri di stirene-acrilonitrile (SAN)
+– copolimeri di acrilonitrile-butadiene-stirene (ABS)
+– altri
+Polimeri di cloruro di vinile o di altre olefine alogenate, in forme primarie:
+– policloruro di vinile, non miscelato con altre sostanze
+– altri policloruro di vinile:
+– – non plastificato
+– – plastificato
+– copolimeri di cloruro di vinile e di acetato di vinile
+– altri copolimeri di cloruro di vinile
+– polimeri di cloruro di vinilidene
+– polimeri fluorurati:
+– – politetrafluoroetilene:
+– – altri
+– altri
+Polimeri di acetato di vinile o di altri esteri di vinile, in forme primarie; altri
+polimeri di vinile, in forme primarie:
+– acetato di polivinile:
+– – in dispersione acquosa
+– – altri
+– copolimeri di acetato di vinile:
+– – in dispersione acquosa
+– – altri
+– alcole polivinilico, anche contenente gruppi di acetato non idrolizzato
+– altri:
+– – copolimeri
+
+Tassa d’incentivazione sui composti organici volatili
+
+N. di tariffa
+
+Prodotto(i)/Gruppo(i) di prodotti
+
+99 10
+99 90
+3906.
+10 00
+90 10
+90 90
+3907.
+10 10
+10 90
+20 00
+2010
+2090
+30 10
+30 90
+40 00
+50 00
+60 00
+91 00
+99 10
+99 90
+3908.
+10 00
+90 00
+3909.
+10 10
+10 90
+20 00
+30 00
+40 10
+40 90
+50 00
+3910. 00 00
+3911.
+
+10 10
+10 90
+90 10
+90 90
+3912.
+
+814.018
+
+– – altri:
+– – – prodotti delle liste contenuti nella parte 1b
+– – – altri
+Polimeri acrilici in forme primarie:
+– polimetacrilato di metile
+– altri:
+– – prodotti delle liste contenuti nella parte 1b
+– – altri
+Poliacetali, altri polieteri e resine epossidiche, in forme primarie; policarbonati, resine alchidiche, poliesteri allilici e altri poliesteri, in forme primarie:
+– poliacetali:
+– – prodotti delle liste contenuti nella parte 1b
+– – altri
+– altri polieteri:
+– resine epossidiche:
+– – prodotti delle liste contenuti nella parte 1b
+– – altri
+– – prodotti delle liste contenuti nella parte 1b
+– – altri
+– policarbonati
+– resine alchidiche
+– tereftalato di polietilene
+– altri poliesteri:
+– – non saturi
+– – altri:
+– – – prodotti delle liste contenuti nella parte 1b
+– – – altri
+Poliammidi in forme primarie:
+– poliammidi -6, -11, -12, -6,6, -6,9, -6,10 o -6, 12:
+– – altri
+Resine amminiche, resine fenoliche e poliuretani, in forme primarie:
+– resine ureiche; resine di tiourato:
+– – prodotti delle liste contenuti nella parte 1b
+– – altri
+– resine melamminiche
+– altre resine amminiche
+– resine fenoliche:
+– – prodotti delle liste contenuti nella parte 1b
+– – altri
+– poliuretani
+Siliconi in forme primarie:
+Resine di petrolio, resine di cumarone-indene, politerpeni, polisolfuri, polisolfoni e altri prodotti nominati nella nota 3 di questo capitolo, non nominati né compresi altrove, in forme primarie:
+– resine di petrolio, resine cumaroniche, resine indeniche, resine di
+cumarone-indene e politerpeni:
+– – dispersi o disciolti in veicoli non acquosi
+– – altri
+– altri:
+– – prodotti delle liste contenuti nella parte 1b
+– altri
+Cellulosa e suoi derivati chimici, non nominati né compresi altrove, in
+forme primarie:
+– acetati di cellulosa:
+
+19
+
+814.018
+
+Protezione dell’equilibrio ecologico
+
+N. di tariffa
+
+Prodotto(i)/Gruppo(i) di prodotti
+
+11 00
+12 00
+20 00
+31 10
+31 90
+39 10
+39 90
+90 10
+90 90
+3913.
+10 00
+90 10
+90 90
+3914.
+00 10
+00 90
+
+20
+
+– – non plastificati
+– – plastificati
+– nitrati di cellulosa (compresi i collodi)
+– eteri di cellulosa:
+– – carbossimetilcellulosa e suoi sali:
+– – – prodotti delle liste contenuti nella parte 1b
+– – – altri
+– – altri:
+– – – prodotti delle liste contenuti nella parte 1b
+– – – altri
+– altri:
+– – prodotti delle liste contenuti nella parte 1b
+– – altri
+Polimeri naturali (p. es., acido alginico) e polimeri naturali modificati (p.
+es., proteine indurite, derivati chimici della gomma naturale), non nominati
+né compresi altrove, in forme primarie:
+– acido alginico, suoi sali e suoi esteri
+– altri:
+– – prodotti delle liste contenuti nella parte 1b
+– – altri
+Scambiatori di ioni a base di polimeri delle voci da 3901 a 3913, in forme
+primarie:
+– prodotti delle liste contenuti nella parte 1b
+– altri
