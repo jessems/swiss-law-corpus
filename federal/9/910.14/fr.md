@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/179"
 title: "Ordonnance du 4 avril 2001 sur la promotion régionale de la qualité et de la mise en réseau des surfaces de compensation écologique dans l'agriculture (Ordonnance sur la qualité écologique, OQE)"
 short: "OQE"
 lang: "fr"
-version: "2001-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/179/20010501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-179-20010501-fr-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/179/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-179-20040101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,12 +18,12 @@ de la mise en réseau des surfaces de compensation
 910.14
 
 (Ordonnance sur la qualité écologique, OQE)
-du 4 avril 2001 (Etat le 15 mai 2001)
+du 4 avril 2001 (Etat le 22 décembre 2003)
 
 Le Conseil fédéral suisse,
-vu les art. 76, al. 2, et 177 de la loi du 29 avril 1998 sur l’agriculture1,
-vu l’art. 26 de la loi fédérale du 1er juillet 1966 sur la protection de la nature et
-du paysage (LPN)2,
+vu les art. 76, al. 3, et 177 de la loi du 29 avril 1998 sur l’agriculture (LAgr)1,
+vu l’art. 26 de la loi fédérale du 1er juillet 1966 sur la protection de la nature
+et du paysage (LPN)2,3
 arrête:
 
 Section 1
@@ -31,14 +31,16 @@ Section 1
 Principe
 
 Art. 1
-1 Afin de conserver et d’encourager la richesse naturelle des espèces, la Confédération alloue des aides financières pour les surfaces de compensation écologique
+1 Afin de conserver et d’encourager la richesse naturelle des espèces, la Confédéra-
+
+tion alloue des aides financières pour les surfaces de compensation écologique
 (SCE) d’une qualité biologique particulière et pour la mise en réseau de SCE, sur la
 surface agricole utile.
 2 Elle alloue les aides financières aux cantons qui, dans le cadre des dispositions des
 
 sections 2 et 4, versent des contributions (contributions à la qualité écologique) aux
-exploitants pour les SCE d’une qualité biologique particulière et la mise en réseau
-de SCE.
+exploitants pour les SCE d’une qualité biologique particulière et la mise en réseau de
+SCE.
 
 Section 2
 Conditions liées à l’octroi des contributions à la qualité écologique
@@ -47,7 +49,7 @@ Art. 2
 Bénéficiaires
 
 Ont droit aux contributions les exploitants qui bénéficient de paiements directs selon
-l’ordonnance du 7 décembre 1998 sur les paiements directs (OPD)3.
+l’ordonnance du 7 décembre 1998 sur les paiements directs (OPD)4.
 
 RO 2001 1310
 1
@@ -55,6 +57,9 @@ RS 910.1
 2
 RS 451
 3
+Nouvelle teneur selon le ch. I de l'O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4871).
+4
 RS 910.13
 
 1
@@ -69,7 +74,7 @@ Qualité biologique
 
 1 Donnent droit aux contributions à la qualité biologique les SCE suivantes, visées à
 
-l’art. 40 OPD4, qui répondent aux exigences du canton en matière de qualité biologique:
+l’art. 40 OPD5, qui répondent aux exigences du canton en matière de qualité biologique:
 a.
 
 prairies extensives;
@@ -99,13 +104,14 @@ Mise en réseau
 
 1 Donnent droit aux contributions pour la mise en réseau les SCE visées à l’annexe,
 
-ch. 3.1, OPD5, qui sont considérées comme surface agricole utile et répondent aux
+ch. 3.1, OPD6, qui sont considérées comme surface agricole utile et répondent aux
 exigences du canton en matière de mise en réseau.
 2 Ces contributions ne sont accordées que si les surfaces sont aménagées et exploi-
 
 tées selon les directives d’un projet régional de mise en réseau approuvé par le canton.
-3 Les exigences du canton en matière de mise en réseau des SCE doivent être équivalentes aux exigences minimales définies dans l’annexe 2.
+3 Les exigences du canton en matière de mise en réseau des SCE doivent être équi-
 
+valentes aux exigences minimales définies dans l’annexe 2.
 Art. 5
 Cumul des contributions
 Une même surface de compensation écologique peut donner droit aux contributions
@@ -118,10 +124,11 @@ Durée d’utilisation obligatoire
 
 dès lors que le canton a accepté de les accorder, à exploiter les surfaces conformément aux exigences des art. 3 et 4 pendant six ans au moins.
 2 Au terme de la durée d’utilisation obligatoire, les surfaces pour lesquelles des
+
 contributions sont versées en vertu de la présente ordonnance peuvent, dans les limites des autres prescriptions légales, retrouver leur affectation antérieure.
 
-4
 5
+6
 
 2
 
@@ -139,8 +146,8 @@ Montant des aides financières de la Confédération
 Art. 7
 1 Dans les limites des crédits approuvés, les aides financières allouées par la Confé-
 
-dération pour le versement de contributions à la qualité écologique par les cantons
-se montent à:
+dération pour le versement de contributions à la qualité écologique par les cantons se
+montent à:
 a.
 
 70 % au plus des contributions imputables pour les cantons à forte capacité
@@ -155,10 +162,9 @@ c.
 90 % au plus des contributions imputables pour les cantons à faible capacité
 financière.
 
-2 Est
+2 Est en l’occurrence déterminante la répartition des cantons en groupes selon l’art. 4
 
-en l’occurrence déterminante la répartition des cantons en groupes selon
-l’art. 4 de l’ordonnance du 21 décembre 1973 réglant l’échelonnement des subventions fédérales d’après la capacité financière des cantons6.
+de l’ordonnance du 21 décembre 1973 réglant l’échelonnement des subventions fédérales d’après la capacité financière des cantons7.
 3 Sont imputables les contributions versées aux exploitants, à concurrence de:
 
 a.
@@ -192,11 +198,13 @@ Examen du droit aux contributions
 1 Le canton vérifie le droit des requérants aux contributions ainsi que la qualité bio-
 
 logique ou la mise en réseau des différentes surfaces; il fixe le montant des contributions en fonction de la situation au jour de référence.
-2 Le jour de référence est la date de relevé selon l’art. 5 de l’ordonnance du
-7 décembre 1998 sur les données agricoles7.
+2 Le
 
-6
+jour de référence est la date de relevé selon l’art. 5 de l’ordonnance du
+7 décembre 1998 sur les données agricoles8.
+
 7
+8
 
 RS 613.12
 RS 919.117.71
@@ -228,9 +236,9 @@ Art. 13
 
 Recours à des organisations
 
-1 Pour l’attestation de la qualité et pour l’exécution des contrôles, le canton peut
+1 Pour l’attestation de la qualité et pour l’exécution des contrôles, le canton peut as-
 
-associer des organisations présentant toutes garanties de compétence et d’indépendance.
+socier des organisations présentant toutes garanties de compétence et d’indépendance.
 2 Il vérifie par sondage l’activité desdites organisations.
 
 Section 5
@@ -260,8 +268,8 @@ d’autres qui leur ont été imposées en vertu de celle-ci;
 e.
 
 ne respectent pas les dispositions applicables à l’agriculture de la loi du
-24 janvier 1991 sur la protection des eaux8, de la loi du 7 octobre 1983 sur
-la protection de l’environnement9, ou de la LPN.
+24 janvier 1991 sur la protection des eaux9, de la loi du 7 octobre 1983 sur la
+protection de l’environnement10, ou de la LPN.
 
 2 La violation des prescriptions visées à l’al. 1, let. e, doit être constatée par la voie
 
@@ -270,8 +278,8 @@ d’une décision de force exécutoire.
 
 refuser le versement des contributions pendant cinq ans au maximum.
 
-8
 9
+10
 
 4
 
@@ -291,9 +299,8 @@ Dépôt de la demande par le canton
 1 Le canton transmet sa demande d’aides financières à l’Office fédéral de l’agricul-
 
 ture (OFAG).
-2
+2 Cette demande doit contenir les renseignements minimaux suivants:
 
-Cette demande doit contenir les renseignements minimaux suivants:
 a.
 
 montant des contributions qu’il est prévu de verser aux exploitants;
@@ -312,6 +319,7 @@ Examen de la demande
 
 1 L’OFAG examine la demande du canton.
 2 Il associe l’Office fédéral de l’environnement, des forêts et du paysage (OFEFP) à
+
 cet examen.
 3 Pour ce faire, il peut aussi avoir recours à des experts externes.
 
@@ -343,6 +351,7 @@ Notification de décisions, rapports
 
 l’octroi de contributions sont communiquées sur demande uniquement.
 2 Il établit, selon les instructions de l’OFAG et de l’OFEFP, un rapport périodique
+
 sur l’exécution des mesures.
 
 5
@@ -386,12 +395,12 @@ Art. 22
 Modification du droit en vigueur
 
 Le droit en vigueur est modifié comme suit:
-1. Ordonnance du 7 décembre 1998 sur les paiements directs10
+1. Ordonnance du 7 décembre 1998 sur les paiements directs11
 Art. 41, al. 1
 ...
 Art. 45, al. 2, introduction et 3bis
 ...
-2. Ordonnance du 16 janvier 1991 sur la protection de la nature et du paysage11
+2. Ordonnance du 16 janvier 1991 sur la protection de la nature et du paysage12
 Art. 19
 ...
 Art. 23
@@ -400,8 +409,8 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er mai 2001.
 
-10
 11
+12
 
 6
 
@@ -412,19 +421,18 @@ RS 451.1. La modification mentionnée ci-dessus est insérée dans ladite ordonn
 O sur la qualité écologique
 
 910.14
-
-Annexe 1
+Annexe 113
 (art. 3)
 
 Qualité biologique: exigences minimales en matière de qualité,
 d’appréciation de la qualité et d’exploitation
 1
-1.1
 
 Prairies extensives, prairies peu intensives et surfaces
 à litière
 Exigences minimales en matière de qualité
 
+1.1
 a.
 
 Pour atteindre la qualité minimale requise, la parcelle doit abriter les espèces
@@ -449,8 +457,7 @@ de l’exploitant.
 
 b.
 
-Sauf dans le cas de parcelles très étroites, l’appréciation des surfaces doit
-exclure une bordure de 5 m de large.
+Sauf dans le cas de parcelles très étroites, l’appréciation des surfaces doit exclure une bordure de 5 m de large.
 
 c.
 
@@ -475,6 +482,11 @@ part de la parcelle couverte d’une végétation de bonne qualité.
 Prescriptions d’exploitation
 
 Sur les prairies peu intensives, les épandages de purin et de lisier exigent une autorisation du service cantonal de protection de la nature.
+
+13
+
+Mise à jour selon le ch. II de l'O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4871).
 
 7
 
@@ -513,17 +525,20 @@ Prescriptions d’exploitation
 
 a.
 
-20 à 40 % des buissons doivent, tous les 5 à 8 ans et par tronçon, faire
-l’objet de tailles et de soins sélectifs ou être rabattus jusqu’à la souche pour
-les espèces à croissance rapide.
+20 à 40 % des buissons doivent, tous les 5 à 8 ans et par tronçon, faire l’objet
+de tailles et de soins sélectifs ou être rabattus jusqu’à la souche pour les espèces à croissance rapide.
 
 b.
 
-La moitié de la bande herbeuse doit rester sans fauche ni pâture pendant
-toute une année.
+La bande herbeuse peut être exploitée une fois par année au maximum. La
+première moitié de cette bande herbeuse peut être exploitée au plus tôt aux
+dates indiquées à l’art. 45, al. 2 ou 3bis, OPD14. La seconde moitié peut être
+exploitée au plus tôt 6 semaines après l’exploitation de la première moitié.
 
 3
 3.1
+
+14
 
 8
 
@@ -547,12 +562,8 @@ Le verger haute-tige doit être combiné avec une SCE située soit au pied des
 arbres, soit à une distance appropriée, en termes d’écologie, d’une autre SCE
 (surface corrélée). Sauf dispositions contraires convenues avec le service
 cantonal de protection de la nature, sont considérées comme surfaces corrélées au verger les:
-– prairies extensives;
-–
-prairies peu intensives qui sont mises au bénéfice de contributions à la
-qualité biologique selon l’art. 3;
-– surfaces à litière;
-– jachères florales;
+
+RS 910.13
 
 910.14
 
@@ -560,8 +571,17 @@ O sur la qualité écologique
 
 –
 –
+–
+–
+–
+–
 d.
 
+prairies extensives;
+prairies peu intensives qui sont mises au bénéfice de contributions à la
+qualité biologique selon l’art. 3;
+surfaces à litière;
+jachères florales;
 jachères tournantes;
 haies, bosquets champêtres et berges boisées.
 
@@ -617,7 +637,8 @@ Il convient d’utiliser les synergies avec des projets de protection des ressou
 Marche à suivre
 a.
 
-Un périmètre est délimité et reporté sur un plan. Celui-ci indique l’état initial des différents éléments du paysage.
+Un périmètre est délimité et reporté sur un plan. Celui-ci indique l’état initial
+des différents éléments du paysage.
 
 b.
 

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/179"
 title: "Ordinanza del 4 aprile 2001 sul promovimento regionale della qualità e dell'interconnessione delle superfici di compensazione ecologica nell'agricoltura (Ordinanza sulla qualità ecologica, OQE)"
 short: "OQE"
 lang: "it"
-version: "2001-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/179/20010501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-179-20010501-it-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/179/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-179-20040101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,13 @@ sul promovimento regionale della qualità
 e dell’interconnessione delle superfici di compensazione
 ecologica nell’agricoltura
 (Ordinanza sulla qualità ecologica, OQE)
-del 4 aprile 2001 (Stato 15 maggio 2001)
+del 4 aprile 2001 (Stato 22 dicembre 2003)
 
 Il Consiglio federale svizzero,
-visti gli articoli 76 capoverso 2 e 177 della legge federale del 29 aprile 19981 sull’agricoltura;
-visto l’articolo 26 della legge federale del 1° luglio 19662 sulla protezione della natura e del paesaggio (LPN),
+visti gli articoli 76 capoverso 3 e 177 della legge del 29 aprile 19981 sull’agricoltura
+(LAgr);
+visto l’articolo 26 della legge federale del 1° luglio 19662 sulla protezione della
+natura e del paesaggio (LPN),3
 ordina:
 
 Sezione 1: Principio
@@ -43,14 +45,17 @@ Art. 2
 
 Destinatari dei contributi
 
-Ottengono i contributi i gestori che hanno diritto ai pagamenti diretti conformemente all’ordinanza del 7 dicembre 19983 sui pagamenti diretti (OPD).
-
+Ottengono i contributi i gestori che hanno diritto ai pagamenti diretti conformemente
+all’ordinanza del 7 dicembre 19984 sui pagamenti diretti (OPD).
 RU 2001 1310
 1
 RS 910.1
 2
 RS 451
 3
+Nuovo testo giusta il n. I dell'O del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4871).
+4
 RS 910.13
 
 1
@@ -65,7 +70,7 @@ Qualità biologica
 
 1 Sono versati contributi per le seguenti superfici di compensazione ecologica che,
 
-conformemente all’articolo 40 OPD4, rispondono alle esigenze del Cantone in materia di qualità biologica:
+conformemente all’articolo 40 OPD5, rispondono alle esigenze del Cantone in materia di qualità biologica:
 a.
 
 prati sfruttati in modo estensivo;
@@ -96,10 +101,13 @@ Interconnessione
 
 1 Sono versati contributi per le superfici di compensazione ecologica di cui al nu-
 
-mero 3.1 dell’allegato OPD5 considerate superficie agricola utile e che corrispondono alle esigenze del Cantone in materia di interconnessione.
-2 Sono versati contributi per l’interconnessione di superfici di compensazione ecologica soltanto se le superfici sono disposte e gestite conformemente alle disposizioni di un progetto di interconnessione regionale approvato dal Cantone.
-3 Le esigenze del Cantone in materia di interconnessione di superfici di compensazione ecologica devono corrispondere alle esigenze minime secondo l’allegato 2.
+mero 3.1 dell’allegato OPD6 considerate superficie agricola utile e che corrispondono alle esigenze del Cantone in materia di interconnessione.
+2 Sono versati contributi per l’interconnessione di superfici di compensazione eco-
 
+logica soltanto se le superfici sono disposte e gestite conformemente alle disposizioni di un progetto di interconnessione regionale approvato dal Cantone.
+3 Le esigenze del Cantone in materia di interconnessione di superfici di compensa-
+
+zione ecologica devono corrispondere alle esigenze minime secondo l’allegato 2.
 Art. 5
 
 Cumulo
@@ -114,11 +122,12 @@ Periodo obbligatorio
 riodo di almeno sei anni dopo l’approvazione dei contributi da parte del Cantone, a
 gestire le superfici in modo conforme alle esigenze di cui agli articoli 3 e 4.
 2 Una volta scaduto il periodo obbligatorio, le superfici al beneficio dei contributi di
+
 cui nella presente ordinanza possono continuare ad essere gestite come prima della
 concessione dei contributi, conformemente alle ulteriori prescrizioni legali.
 
-4
 5
+6
 
 2
 
@@ -132,8 +141,8 @@ O sulla qualità ecologica
 Sezione 3: Entità degli aiuti finanziari della Confederazione
 Art. 7
 1 L’entità degli aiuti finanziari della Confederazione destinati ai contributi per la
-qualità ecologica versati dai Cantoni ammonta, nell’ambito dei crediti approvati:
 
+qualità ecologica versati dai Cantoni ammonta, nell’ambito dei crediti approvati:
 a.
 
 al 70 per cento al massimo dei contributi computabili per i Cantoni finanziariamente forti;
@@ -146,7 +155,9 @@ c.
 
 al 90 per cento al massimo dei contributi computabili per i Cantoni finanziariamente deboli.
 
-2 È determinante la suddivisione dei Cantoni in gruppi secondo l’articolo 4 dell’ordinanza del 21 dicembre 19736 che disciplina la graduazione dei contributi federali secondo la capacità finanziaria dei Cantoni.
+2 È determinante la suddivisione dei Cantoni in gruppi secondo l’articolo 4 del-
+
+l’ordinanza del 21 dicembre 19737 che disciplina la graduazione dei contributi federali secondo la capacità finanziaria dei Cantoni.
 3 Sono computabili i contributi versati ai gestori fino a:
 
 a.
@@ -185,7 +196,7 @@ Esame del diritto ai contributi
 
 l’interconnessione delle singole superfici e determina il contributo in base alle condizioni nel giorno di riferimento.
 
-6
+7
 
 RS 613.12
 
@@ -196,7 +207,7 @@ RS 613.12
 Agricoltura
 
 2 Il giorno di riferimento è la data della rilevazione conformemente all’articolo 5
-dell’ordinanza del 7 dicembre 19987 sui dati agricoli.
+dell’ordinanza del 7 dicembre 19988 sui dati agricoli.
 
 Art. 10
 
@@ -229,9 +240,9 @@ Sezione 5: Riduzione e diniego dei contributi
 Art. 14
 1 I Cantoni riducono o negano i contributi se il richiedente:
 
-7
 8
 9
+10
 
 4
 
@@ -255,9 +266,7 @@ o che gli sono stati imposti sulla base della presente ordinanza;
 
 e.
 
-non ha osservato le prescrizioni rilevanti per l’agricoltura previste dalla
-legge del 24 gennaio 19918 sulla protezione delle acque, dalla legge del 7
-ottobre 19839 sulla protezione dell’ambiente o dalla LPN.
+non ha osservato le prescrizioni rilevanti per l’agricoltura previste dalla legge del 24 gennaio 19919 sulla protezione delle acque, dalla legge del 7 ottobre 198310 sulla protezione dell’ambiente o dalla LPN.
 
 RS 919.117.71
 RS 814.20
@@ -268,6 +277,7 @@ O sulla qualità ecologica
 910.14
 
 2 L’inosservanza di prescrizioni giusta il capoverso 1 lettera e dev’essere constatata
+
 con una decisione cresciuta in giudicato.
 3 In caso di violazione intenzionale o ripetuta di prescrizioni, i Cantoni possono ne-
 
@@ -280,9 +290,9 @@ Art. 15
 
 Presentazione della domanda
 
-1 Il Cantone inoltra la domanda per l’ottenimento di aiuti federali all’Ufficio fede-
+1 Il Cantone inoltra la domanda per l’ottenimento di aiuti federali all’Ufficio federale
 
-rale dell’agricoltura (UFAG).
+dell’agricoltura (UFAG).
 2 La domanda deve contenere almeno le seguenti informazioni:
 
 a.
@@ -302,9 +312,11 @@ Art. 16
 Esame della domanda
 
 1 L’UFAG esamina la domanda del Cantone.
-2 Collabora con l’Ufficio federale dell’ambiente, delle foreste e del paesaggio (UFAFP)
+2 Collabora
 
-nell’esame delle domande.
+con l’Ufficio federale dell’ambiente, delle foreste e del paesaggio
+(UFAFP) nell’esame delle domande.
+
 3 Per esaminare le domande può ricorrere a periti esterni.
 
 Art. 17
@@ -326,13 +338,6 @@ anni agli aventi diritto.
 
 conteggio principale unitamente alla lista riassuntiva ed entro il 1° marzo dell’anno
 seguente il conteggio finale.
-Art. 19
-
-Notificazione di decisioni, rapporto
-
-1 Il Cantone notifica all’UFAG le proprie decisioni su ricorso; le decisioni relative ai
-
-contributi sono trasmesse solo su richiesta.
 
 5
 
@@ -340,6 +345,13 @@ contributi sono trasmesse solo su richiesta.
 
 Agricoltura
 
+Art. 19
+
+Notificazione di decisioni, rapporto
+
+1 Il Cantone notifica all’UFAG le proprie decisioni su ricorso; le decisioni relative ai
+
+contributi sono trasmesse solo su richiesta.
 2 Esso riferisce periodicamente in merito all’esecuzione secondo le disposizioni del-
 
 l’UFAG e dell’UFAFP.
@@ -376,12 +388,23 @@ Art. 22
 Modifica del diritto vigente
 
 I seguenti atti legislativi sono modificati come segue:
-1. Ordinanza del 7 dicembre 1998 10 sui pagamenti diretti
+1. Ordinanza del 7 dicembre 1998 11 sui pagamenti diretti
 Art. 41 cpv. 1
 ...
 Art. 45 cpv. 2 frasi introduttive e 3bis
 ...
-2. Ordinanza del 16 gennaio 1991 11 sulla protezione della natura e del paesaggio
+
+11
+
+6
+
+RS 910.13. Le modificazioni qui appresso sono inserite nell’O menzionata.
+
+O sulla qualità ecologica
+
+910.14
+
+2. Ordinanza del 16 gennaio 1991 12 sulla protezione della natura e del paesaggio
 Art. 19
 ...
 Art. 23
@@ -389,30 +412,29 @@ Art. 23
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° maggio 2001.
-10
-11
 
-6
+12
 
-RS 910.13. Le modificazioni qui appresso sono inserite nell’O menzionata.
 RS 451.1. La modificazione qui appresso è inserita nell’O menzionata.
+
+7
 
 910.14
 
-O sulla qualità ecologica
+Agricoltura
 
-Allegato 1
+Allegato 113
 (art. 3)
 
 Qualità biologica: Esigenze minime in materia di qualità,
 valutazione della qualità e gestione
 1
-1.1
 
 Prati sfruttati in modo estensivo, prati sfruttati in modo poco
 intensivo e terreni da strame
 Esigenze minime in materia di qualità
 
+1.1
 a.
 
 Sulla particella sono presenti le piante indicatrici necessarie per il raggiungimento della qualità minima.
@@ -450,10 +472,9 @@ contributi per il promovimento della qualità.
 
 e.
 
-Le parti di superfici che adempiono le esigenze minime per la qualità e
-quelle che non le adempiono sono determinate in un piano corografico
-1:5 000 o 1:10 000. Per ogni superficie di prova si deve tenere un protocollo delle specie testimone. Dev’essere stimata la percentuale di superficie
-della particella con una vegetazione che soddisfa le condizioni di qualità.
+Le parti di superfici che adempiono le esigenze minime per la qualità e quelle che non le adempiono sono determinate in un piano corografico 1:5 000 o
+1:10 000. Per ogni superficie di prova si deve tenere un protocollo delle
+specie testimone. Dev’essere stimata la percentuale di superficie della particella con una vegetazione che soddisfa le condizioni di qualità.
 
 1.3
 
@@ -461,6 +482,14 @@ Prescrizioni relative alla gestione
 
 Sui prati sfruttati in modo poco intensivo può essere sparso liquame soltanto con
 l’autorizzazione del servizio cantonale per la protezione della natura.
+
+13
+
+8
+
+Aggiornato dal n. II dell'O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4871).
+
+O sulla qualità ecologica
 
 2
 2.1
@@ -477,12 +506,6 @@ b.
 
 Le siepi o i boschetti campestri o rivieraschi presentano solo alberi e arbusti
 indigeni.
-
-7
-
-910.14
-
-Agricoltura
 
 c.
 
@@ -506,10 +529,16 @@ Ogni 5-8 anni, il 20-40 per cento degli arbusti vengono curati in modo selettivo
 
 b.
 
-Per un anno, la metà della fascia inerbita non può essere falciata e pascolata.
+La fascia inerbita può essere utilizzata al massimo una volta all’anno. La
+prima metà di tale fascia può essere utilizzata al più presto alle date stabilite
+nell’articolo 45 capoversi 2 o 3bis OPD14. La seconda metà può essere utilizzata al più presto 6 settimane dopo l’utilizzazione della prima metà.
 
 3
 3.1
+
+14
+
+910.14
 
 Alberi da frutto ad alto fusto nei campi
 Esigenze minime in materia di qualità
@@ -529,22 +558,34 @@ c.
 
 Il frutteto ad alto fusto dev’essere combinato localmente con un’altra superficie di compensazione ecologica (superficie computabile) situata nell’area
 sottostante oppure ad una distanza ecologicamente ragionevole. Per quanto
-non sia stato concordato altrimenti con il servizio cantonale per la protezione della natura, sono considerate superfici computabili per i frutteti:
+non sia stato concordato altrimenti con il servizio cantonale per la protezione
+della natura, sono considerate superfici computabili per i frutteti:
 – i prati sfruttati in modo estensivo;
 – i prati sfruttati in modo poco intensivo che beneficiano dei contributi
 per la qualità secondo l’articolo 3;
 – i terreni da strame;
-– i maggesi fioriti;
-– i maggesi da rotazione;
-– le siepi, i boschetti campestri e quelli rivieraschi.
 
+RS 910.13
+
+9
+
+910.14
+
+Agricoltura
+
+–
+–
+–
 d.
-
-Rispetto alla superficie del frutteto, la superficie computabile è calcolata
-come segue:
 
 3.2
 
+i maggesi fioriti;
+i maggesi da rotazione;
+le siepi, i boschetti campestri e quelli rivieraschi.
+
+Rispetto alla superficie del frutteto, la superficie computabile è calcolata
+come segue:
 Numero di alberi
 
 Dimensione della superficie computabile secondo la lettera c
@@ -559,12 +600,11 @@ Prescrizioni relative alla gestione
 
 Devono essere eseguite potature adeguate.
 
-8
+10
 
 O sulla qualità ecologica
 
 910.14
-
 Allegato 2
 (art. 4)
 
@@ -613,10 +653,10 @@ Devono essere illustrati in un progetto d’attuazione:
 
 Procedura
 
-9
+11
 
 910.14
 
-10
+12
 
 Agricoltura

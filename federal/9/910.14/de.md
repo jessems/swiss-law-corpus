@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/179"
 title: "Verordnung vom 4. April 2001 über die regionale Förderung der Qualität und der Vernetzung von ökologischen Ausgleichsflächen in der Landwirtschaft (Öko-Qualitätsverordnung, ÖQV)"
 short: "ÖQV"
 lang: "de"
-version: "2001-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/179/20010501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-179-20010501-de-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/179/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-179-20040101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,13 +18,13 @@ in der Landwirtschaft
 910.14
 
 (Öko-Qualitätsverordnung, ÖQV)
-vom 4. April 2001 (Stand am 15. Mai 2001)
+vom 4. April 2001 (Stand am 22. Dezember 2003)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 76 Absatz 2 und 177 des Landwirtschaftsgesetzes
-vom 29. April 19981
+gestützt auf die Artikel 76 Absatz 3 und 177 des Landwirtschaftsgesetzes
+vom 29. April 19981 (LwG)
 und auf Artikel 26 des Bundesgesetzes vom 1. Juli 19662 über den Natur- und
-Heimatschutz (NHG),
+Heimatschutz (NHG),3
 verordnet:
 
 1. Abschnitt: Grundsatz
@@ -35,16 +35,9 @@ auf der landwirtschaftlichen Nutzfläche ökologische Ausgleichsflächen von bes
 mit Finanzhilfen.
 2 Er gewährt die Finanzhilfen den Kantonen für finanzielle Beiträge, die diese an
 
-Bewirtschafter und Bewirtschafterinnen für ökologische Ausgleichsflächen von besonderer biologischer Qualität und für die Vernetzung von ökologischen Ausgleichsflächen im Rahmen der Bedingungen des 2. und 4. Abschnitts ausrichten
+Bewirtschafter und Bewirtschafterinnen für ökologische Ausgleichsflächen von
+besonderer biologischer Qualität und für die Vernetzung von ökologischen Ausgleichsflächen im Rahmen der Bedingungen des 2. und 4. Abschnitts ausrichten
 (Öko-Qualitätsbeiträge).
-
-2. Abschnitt:
-Voraussetzungen für die Ausrichtung von Öko-Qualitätsbeiträgen
-Art. 2
-
-Beitragsempfänger und -empfängerinnen
-
-Beiträge erhalten Bewirtschafter oder Bewirtschafterinnen, die Anspruch auf Direktzahlungen nach der Direktzahlungsverordnung vom 7. Dezember 19983 (DZV) haben.
 
 AS 2001 1310
 1
@@ -52,7 +45,8 @@ SR 910.1
 2
 SR 451
 3
-SR 910.13
+Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4871).
 
 1
 
@@ -60,14 +54,22 @@ SR 910.13
 
 Landwirtschaft
 
+2. Abschnitt:
+Voraussetzungen für die Ausrichtung von Öko-Qualitätsbeiträgen
+Art. 2
+
+Beitragsempfänger und -empfängerinnen
+
+Beiträge erhalten Bewirtschafter oder Bewirtschafterinnen, die Anspruch auf Direktzahlungen nach der Direktzahlungsverordnung vom 7. Dezember 19984 (DZV)
+haben.
 Art. 3
 
 Biologische Qualität
 
-1 Beiträge werden ausgerichtet an folgende ökologische Ausgleichsflächen nach Ar-
+1 Beiträge
 
-tikel 40 DZV4, welche die Anforderungen des Kantons an die biologische Qualität
-erfüllen:
+werden ausgerichtet an folgende ökologische Ausgleichsflächen nach
+Artikel 40 DZV5, welche die Anforderungen des Kantons an die biologische Qualität erfüllen:
 a.
 
 extensiv genutzte Wiesen;
@@ -97,12 +99,16 @@ Vernetzung
 
 1 Beiträge werden ausgerichtet an ökologische Ausgleichsflächen nach dem Anhang
 
-Ziffer 3.1 DZV5, die als landwirtschaftliche Nutzfläche gelten und die Anforderungen des Kantons an die Vernetzung erfüllen.
-2 Beiträge für die Vernetzung von ökologischen Ausgleichsflächen werden nur ge-
+Ziffer 3.1 DZV6, die als landwirtschaftliche Nutzfläche gelten und die Anforderungen des Kantons an die Vernetzung erfüllen.
+2 Beiträge
 
-währt, wenn die Flächen nach den Vorgaben eines vom Kanton genehmigten regionalen Vernetzungsprojektes angelegt und bewirtschaftet werden.
-3 Die Anforderungen des Kantons an die Vernetzung von ökologischen Ausgleichsflächen müssen den Mindestanforderungen nach Anhang 2 entsprechen.
+für die Vernetzung von ökologischen Ausgleichsflächen werden nur
+gewährt, wenn die Flächen nach den Vorgaben eines vom Kanton genehmigten
+regionalen Vernetzungsprojektes angelegt und bewirtschaftet werden.
 
+3 Die Anforderungen des Kantons an die Vernetzung von ökologischen Ausgleichs-
+
+flächen müssen den Mindestanforderungen nach Anhang 2 entsprechen.
 Art. 5
 
 Kumulierung
@@ -110,7 +116,22 @@ Kumulierung
 Für die gleiche ökologische Ausgleichsfläche können gleichzeitig Beiträge für die
 biologische Qualität (Art. 3) und Beiträge für die Vernetzung (Art. 4) ausgerichtet
 werden.
+
+4
+5
+6
+
+2
+
+SR 910.13
+SR 910.13
+SR 910.13
+
+Öko-Qualitätsverordnung
+
 Art. 6
+
+910.14
 
 Verpflichtungsdauer
 
@@ -119,20 +140,9 @@ Verpflichtungsdauer
 Genehmigung der Beiträge durch den Kanton während mindestens sechs Jahren so
 zu bewirtschaften, dass sie die Anforderungen nach den Artikeln 3 und 4 erfüllen.
 2 Flächen, für die Beiträge nach dieser Verordnung ausgerichtet werden, können im
+
 Rahmen der übrigen gesetzlichen Vorschriften nach Ablauf der Verpflichtungsdauer
 wieder wie vor der Beitragsgewährung bewirtschaftet werden.
-
-4
-5
-
-2
-
-SR 910.13
-SR 910.13
-
-Öko-Qualitätsverordnung
-
-910.14
 
 3. Abschnitt: Höhe der Finanzhilfen des Bundes
 Art. 7
@@ -153,7 +163,8 @@ für finanzschwache Kantone höchstens 90 Prozent der anrechenbaren Beiträge.
 
 2 Massgebend ist die Einteilung der Kantone in Gruppen nach Artikel 4 der Verord-
 
-nung vom 21. Dezember 19736 über die Abstufung der Bundesbeiträge nach der Finanzkraft der Kantone.
+nung vom 21. Dezember 19737 über die Abstufung der Bundesbeiträge nach der
+Finanzkraft der Kantone.
 3 Anrechenbar sind die an die Bewirtschafter oder Bewirtschafterinnen ausgerichte-
 
 ten Beiträge bis zu:
@@ -178,25 +189,10 @@ Gesuchseinreichung
 1 Gesuche für Öko-Qualitätsbeiträge sind von dem Bewirtschafter oder der Bewirt-
 
 schafterin dem Kanton zwischen dem 15. April und dem 15. Mai schriftlich einzureichen.
-2 Der Kanton legt die Anforderungen an den Nachweis der biologischen Qualität
-und der Vernetzung der Flächen fest.
 
-Art. 9
-
-Prüfung der Beitragsberechtigung
-
-1 Der Kanton prüft die Beitragsberechtigung des Gesuchstellers oder der Gesuch-
-
-stellerin und die biologische Qualität oder die Vernetzung der einzelnen Flächen
-und setzt den Beitrag auf Grund der Verhältnisse am Stichtag fest.
-2 Der Stichtag ist das Erhebungsdatum nach Artikel 5 der Landwirtschaftlichen Da-
-
-tenverordnung vom 7. Dezember 19987.
-6
 7
 
 SR 613.12
-SR 919.117.71
 
 3
 
@@ -204,6 +200,21 @@ SR 919.117.71
 
 Landwirtschaft
 
+2 Der Kanton legt die Anforderungen an den Nachweis der biologischen Qualität
+
+und der Vernetzung der Flächen fest.
+Art. 9
+
+Prüfung der Beitragsberechtigung
+
+1 Der Kanton prüft die Beitragsberechtigung des Gesuchstellers oder der Gesuch-
+
+stellerin und die biologische Qualität oder die Vernetzung der einzelnen Flächen und
+setzt den Beitrag auf Grund der Verhältnisse am Stichtag fest.
+2 Der
+
+Stichtag ist das Erhebungsdatum nach Artikel 5 der Landwirtschaftlichen
+Datenverordnung vom 7. Dezember 19988.
 Art. 10
 
 Rückzug des Gesuchs
@@ -220,7 +231,8 @@ Art. 12
 
 Kontrollen
 
-Der Kanton führt während der Verpflichtungsdauer innerhalb von sechs Jahren mindestens eine Kontrolle durch.
+Der Kanton führt während der Verpflichtungsdauer innerhalb von sechs Jahren
+mindestens eine Kontrolle durch.
 Art. 13
 
 Beizug von Organisationen
@@ -229,6 +241,7 @@ Beizug von Organisationen
 
 nen beiziehen, die für eine sachgemässe und unabhängige Kontrolle Gewähr bieten.
 2 Die Tätigkeit beigezogener Organisationen wird vom Kanton stichprobenweise
+
 überprüft.
 
 5. Abschnitt: Kürzung und Verweigerung der Beiträge
@@ -236,6 +249,11 @@ Art. 14
 1 Die Kantone kürzen oder verweigern die Beiträge, wenn der Gesuchsteller oder die
 
 Gesuchstellerin:
+
+8
+
+4
+
 a.
 
 vorsätzlich oder fahrlässig falsche Angaben macht;
@@ -243,6 +261,12 @@ vorsätzlich oder fahrlässig falsche Angaben macht;
 b.
 
 Kontrollen erschwert;
+
+SR 919.117.71
+
+Öko-Qualitätsverordnung
+
+910.14
 
 c.
 
@@ -256,25 +280,15 @@ oder die ihm oder ihr gestützt auf diese Verordnung auferlegt worden sind;
 e.
 
 landwirtschaftsrelevante Vorschriften des Gewässerschutzgesetzes vom
-24. Januar 19918, des Umweltschutzgesetzes vom 7. Oktober 19839 oder des
-NHG nicht einhält.
+24. Januar 19919, des Umweltschutzgesetzes vom 7. Oktober 198310 oder
+des NHG nicht einhält.
 
 2 Die Nichteinhaltung von Vorschriften nach Absatz 1 Buchstabe e muss mit einem
+
 rechtskräftigen Entscheid festgestellt werden.
 3 Bei vorsätzlicher oder wiederholter Verletzung von Vorschriften können die Kan-
 
 tone die Gewährung von Beiträgen bis höchstens fünf Jahre verweigern.
-8
-9
-
-4
-
-SR 814.20
-SR 814.01
-
-Öko-Qualitätsverordnung
-
-910.14
 
 6. Abschnitt:
 Verfahren für die globale Ausrichtung der Finanzhilfen durch
@@ -316,6 +330,19 @@ Art. 17
 Bewilligung des Gesuchs und Festsetzung der Finanzhilfe
 
 Das BLW bewilligt das Gesuch und setzt die Höhe der Finanzhilfe fest.
+
+9
+10
+
+SR 814.20
+SR 814.01
+
+5
+
+910.14
+
+Landwirtschaft
+
 Art. 18
 
 Überweisung der Finanzhilfe und Einreichung der Abrechnungen
@@ -324,6 +351,7 @@ Art. 18
 
 gesamthaft an den Kanton.
 2 Der Kanton muss Beiträge, die nicht innert fünf Jahren den Berechtigten zugestellt
+
 werden können, zurückerstatten.
 3 Der
 
@@ -340,12 +368,6 @@ sind nur auf Verlangen zuzustellen.
 2 Er erstattet nach Vorgabe des BLW und des Buwal periodisch Bericht über den
 
 Vollzug.
-
-5
-
-910.14
-
-Landwirtschaft
 
 7. Abschnitt: Schlussbestimmungen
 Art. 20
@@ -377,12 +399,23 @@ Art. 22
 Änderung bisherigen Rechts
 
 Die nachstehenden Erlasse werden wie folgt geändert:
-1. Direktzahlungsverordnung vom 7. Dezember 199810
+1. Direktzahlungsverordnung vom 7. Dezember 199811
 Art. 41 Abs. 1
 ...
+
+11
+
+6
+
+SR 910.13. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+
+Öko-Qualitätsverordnung
+
+910.14
+
 Art. 45 Abs. 2 Einleitung und 3bis
 ...
-2. Verordnung vom 16. Januar 199111 über den Natur- und Heimatschutz
+2. Verordnung vom 16. Januar 199112 über den Natur- und Heimatschutz
 Art. 19
 ...
 Art. 23
@@ -391,30 +424,28 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Mai 2001 in Kraft.
 
-10
-11
+12
 
-6
-
-SR 910.13. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 SR 451.1. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+
+7
 
 910.14
 
-Öko-Qualitätsverordnung
+Landwirtschaft
 
-Anhang 1
+Anhang 113
 (Art. 3)
 
 Biologische Qualität: Mindestanforderungen an die Qualität, an
 die Qualitätsbeurteilung und an die Bewirtschaftung
 1
-1.1
 
 Extensiv genutzte Wiesen, wenig intensiv genutzte Wiesen
 und Streueflächen
 Mindestanforderungen an die Qualität
 
+1.1
 a.
 
 Die Parzelle weist die zur Erreichung der Mindestqualität notwendigen Indikator-Pflanzenarten auf.
@@ -463,9 +494,14 @@ Bewirtschaftungsvorschriften
 
 Wenig intensiv genutzte Wiesen dürfen nur mit Bewilligung der kantonalen Fachstelle für Naturschutz gegüllt werden.
 
-7
+13
 
-910.14
+8
+
+Bereinigt gemäss Ziff. II der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4871).
+
+Öko-Qualitätsverordnung
 
 2
 2.1
@@ -504,15 +540,16 @@ Stock gesetzt.
 
 b.
 
-Die Hälfte des Krautsaums darf während eines Jahres nicht geschnitten und
-nicht beweidet werden.
+Der Krautsaum darf jährlich maximal einmal genutzt werden. Die erste Hälfte des Krautsaums darf frühestens gemäss den in Artikel 45 Absatz 2 bzw.
+Absatz 3bis DZV14 bestimmten Terminen genutzt werden. Die zweite Hälfte
+darf frühestens 6 Wochen nach der ersten Hälfte genutzt werden.
 
 3
 3.1
 
-8
+14
 
-Landwirtschaft
+910.14
 
 Hochstamm-Feldobstbäume
 Mindestanforderungen an die Qualität
@@ -535,16 +572,24 @@ Fachstelle für Naturschutz vereinbart, gelten als Zurechnungsfläche zum
 Obstgarten:
 – extensiv genutzte Wiesen;
 – wenig intensiv genutzte Wiesen mit Qualitätsbeiträgen gemäss Artikel 3;
-– Streueflächen;
-– Buntbrache;
-– Rotationsbrachen;
-– Hecken, Feld- und Ufergehölze.
+SR 910.13
+
+9
 
 910.14
 
-Öko-Qualitätsverordnung
+Landwirtschaft
 
+–
+–
+–
+–
 d.
+
+Streueflächen;
+Buntbrache;
+Rotationsbrachen;
+Hecken, Feld- und Ufergehölze.
 
 Die Zurechnungsfläche bemisst sich im Verhältnis zur Obstgartenfläche wie
 folgt:
@@ -562,12 +607,11 @@ Bewirtschaftungsvorschriften
 
 Es sind sachgerechte Baumschnitte durchzuführen.
 
-9
+10
+
+Öko-Qualitätsverordnung
 
 910.14
-
-Landwirtschaft
-
 Anhang 2
 (Art. 4)
 
@@ -594,8 +638,6 @@ Synergien mit Projekten in den Bereichen Ressourcenschutz und Landschaftsgestalt
 
 2
 
-10
-
 Vorgehen
 a.
 
@@ -611,3 +653,11 @@ In einem Umsetzungskonzept sind aufzuzeigen:
 1. die Umsetzungsziele;
 2. die Zwischenschritte bis zur Erreichung der Umsetzungsziele;
 3. die Massnahmen zur Erreichung der Umsetzungsziele.
+
+11
+
+910.14
+
+12
+
+Landwirtschaft
