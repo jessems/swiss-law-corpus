@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665"
 title: "Ordonnance du 26 octobre 1995 sur les taux des contributions à l'exportation de produits agricoles de base"
 lang: "fr"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665/20030101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4665_4665_4665-20030101-fr-pdf-a.pdf"
+version: "2003-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665/20030701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4665_4665_4665-20030701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ de produits agricoles de base
 
 632.111.723.1
 
-du 26 octobre 1995 (Etat le 12 novembre 2002)
+du 26 octobre 1995 (Etat le 8 juillet 2003)
 
 Le Département fédéral des finances,
 vu l’art. 3 de l’ordonnance du 18 octobre 19951
@@ -43,9 +43,9 @@ ex
 2010/2090
 3020
 
-21.30
-31.60b
-279.90b
+18.50
+27.50b
+241.90b
 
 ex
 
@@ -61,12 +61,12 @@ ex
 ex
 9110/9910
 
-376.90
-438.—
-440.30c
-777.60
-151.60
-152.40c
+355.90
+410.30
+398.80c
+664.50
+142.—
+138.—c
 
 ex 0405.1011/1019
 ex
@@ -137,8 +137,7 @@ RO 1995 4665
 1
 RS 632.111.723
 2
-Nouvelle teneur selon le ch. I de l’O du DFF du 25 oct. 2002, en vigueur depuis le
-1er janv. 2003 (RO 2002 3480).
+Nouvelle teneur selon le ch. I de l’O du DFF du 19 juin 2003 (RO 2003 1880).
 
 1
 
@@ -166,6 +165,7 @@ Fr.
 4021
 4029
 6010
+
 a
 b
 
@@ -182,13 +182,13 @@ h
 —.—
 
 15.40g
-47.47g
+61.61g
 18.89g
-32.29g
+42.90g
 11.—g
-47.47g
+61.61g
 53.55g
-32.29g
+42.90g
 18.89g
 
 Numéro du tarif
@@ -201,41 +201,50 @@ Fr.
 1702.6021
 6028
 9019
-9029
+9022
+9023
+9028
 9031
 9032
-9039
+9033
+9034
+9038
 
 53.55g
 11.—g
 47.47g
 25.96g
+18.89g
+18.89g
 53.55g
 32.29g
 16.28g
+11.—g
+11.—g
 
 1703.1010
 1090
 9010
 9099
 
-53.55g
-10.50g
-53.55g
-10.50g
+53.557
+10.507
+53.557
+10.507
 
 RS 632.10 annexe
 Pour fabriquer des glaces comestibles:
 Taux
 ex 0401.2010/2090
-7.70
+3.60
 ex 0401.3020
-59.90
+21.90
 L’intéressé renonce à son droit d’importer
 Fabrication de mayonnaise, sauces à salade ou produits similaires au sens
 1.05
 des art. 114 à 117 de l’ordonnance sur les denrées alimentaires (RS 817.02)
-Pour les marchandises du no 1904.10 du tarif.
+o
+Pour les marchandises du n 1904.10 du tarif.
 Pour les autres marchandises relevant des chap. 15 à 22
 Pour les marchandises importées à un taux de droit réduit, c’est le taux réduit qui est
 applicable
@@ -249,7 +258,15 @@ une autre teneur en graisse du lait
 Lorsque la crème fraîche, le lait entier en poudre, la crème en poudre, le lait condensé ou le beurre utilisés présentent une teneur en graisse du lait qui déroge de plus
 d’un pour cent aux teneurs indiquées à l’article premier, les contributions à l’exportation sont ajustées proportionnellement à cet écart, compte tenu des prix suisses et
 étrangers.
+
+2
+
+Exportation de produits agricoles de base.
+Taux des contributions
+
 Art. 3
+
+632.111.723.1
 
 Abrogation du droit antérieur
 
@@ -260,8 +277,15 @@ Art. 4
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er novembre 1995.
+
 3
 
-2
-
 [RO 1976 1169, 1989 1489, 1995 4257]
+
+3
+
+632.111.723.1
+
+4
+
+Tarif douanier suisse
