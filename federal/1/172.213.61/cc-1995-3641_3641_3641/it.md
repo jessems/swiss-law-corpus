@@ -4,8 +4,8 @@ sr: "172.213.61"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/3641_3641_3641"
 title: "Ordinanza del 19 giugno 1995 sul sistema informatizzato di ricerca (Ordinanza RIPOL)"
 lang: "it"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3641_3641_3641/20010101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3641_3641_3641-20010101-it-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3641_3641_3641/20030101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3641_3641_3641-20030101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sul sistema informatizzato di ricerca
 172.213.61
 
 (Ordinanza RIPOL)
-del 19 giugno 1995 (Stato 28 dicembre 2000)
+del 19 giugno 1995 (Stato 15 ottobre 2002)
 
 Il Consiglio federale svizzero,
 visto l’articolo 351bis capoverso 4 del Codice penale svizzero1,
@@ -26,9 +26,11 @@ Art. 1
 
 Oggetto
 
-1 L’Ufficio federale di polizia (Ufficio federale) gestisce in collaborazione con di-
+1 L’Ufficio
 
-verse autorità federali e con i Cantoni un sistema informatizzato per la ricerca di persone e oggetti (RIPOL).
+federale di polizia (Ufficio federale) gestisce in collaborazione con
+diverse autorità federali e con i Cantoni un sistema informatizzato per la ricerca di
+persone e oggetti (RIPOL).
 2 Il RIPOL serve alle autorità della Confederazione e dei Cantoni per l’adempimento
 
 dei compiti legali giusta l’articolo 2, favorendo la razionalizzazione delle operazioni,
@@ -52,7 +54,8 @@ Scopo
 Il sistema serve agli scopi seguenti:
 a.
 
-arresto di persone o ricerca della loro dimora nell’ambito di un’inchiesta penale o dell’esecuzione di una pena o di una misura;
+arresto di persone o ricerca della loro dimora nell’ambito di un’inchiesta
+penale o dell’esecuzione di una pena o di una misura;
 
 b.
 
@@ -100,9 +103,8 @@ Art. 3
 
 Autorità partecipanti
 
-1 Le autorità seguenti
+1 Le autorità seguenti possono notificare all’Ufficio federale segnalazioni per gli
 
-possono notificare all’Ufficio federale segnalazioni per gli
 scopi di cui all’articolo 2 per inserirle nel RIPOL:
 a.
 
@@ -152,8 +154,7 @@ la lotta ai rapimenti internazionali di minori;
 
 d.
 
-l’Ufficio federale degli stranieri in relazione agli scopi dell’articolo 2 lettera
-d;
+l’Ufficio federale degli stranieri in relazione agli scopi dell’articolo 2 lettera d;
 
 e.
 
@@ -176,12 +177,13 @@ Sistema informatizzato di ricerca
 172.213.61
 
 3 Per lo svolgimento dei loro compiti legali, le autorità seguenti possono consultare
-direttamente (on-line) le rispettive banche dati:
 
+direttamente (on-line) le rispettive banche dati:
 a.
 
 l’Ufficio federale di polizia, il Ministero pubblico della Confederazione,
-l’Amministrazione federale delle dogane e i posti di frontiera nonché le autorità di polizia dei Cantoni per persone, veicoli e reati irrisolti, compresa la ricerca di oggetti;
+l’Amministrazione federale delle dogane e i posti di frontiera nonché le autorità di polizia dei Cantoni per persone, veicoli e reati irrisolti, compresa la
+ricerca di oggetti;
 
 b.
 
@@ -196,7 +198,7 @@ l’Ufficio federale degli stranieri e l’Ufficio federale dei rifugiati;
 
 e.
 
-il Segretariato di Stato d'economia10 nonché le autorità cantonali e comunali
+il Segretariato di Stato d’economia10 nonché le autorità cantonali e comunali
 preposte alla polizia degli stranieri e al mercato del lavoro allo scopo di
 accertare se uno straniero è segnalato nel RIPOL;
 
@@ -209,7 +211,10 @@ g.
 i servizi stranieri di Interpol per veicoli e oggetti scomparsi, ad eccezione dei
 dati relativi alle persone;
 
-h.11 le autorità federali competenti dell’esecuzione dei controlli di sicurezza relativi alle persone ai sensi dell’articolo 2 capoverso 4 lettera c della legge federale del 21 marzo 199712 sulle misure per la salvaguardia della sicurezza interna.
+h.11 le autorità federali competenti dell’esecuzione dei controlli di sicurezza relativi alle persone ai sensi dell’articolo 2 capoverso 4 lettera c della legge federale del 21 marzo 199712 sulle misure per la salvaguardia della sicurezza
+interna;
+i.13 le autorità di rilascio giusta la legge del 22 giugno 200114 sui documenti
+d’identità per verificare eventuali motivi di rifiuto.
 Art. 4
 
 Responsabilità
@@ -219,31 +224,38 @@ Responsabilità
 autorità partecipanti al RIPOL. Rilascia all’utente le necessarie autorizzazioni per
 l’uso del sistema e vigila sul rispetto della presente ordinanza e delle relative istruzioni.
 2 Le autorità partecipanti sono responsabili nel proprio settore del trattamento dei
-dati nel RIPOL. Sono segnatamente responsabili dell’esattezza dei dati da loro introdotti o notificati.
 
-Art. 5
-
-Obbligo d’informazione degli uffici dello stato civile
-
-Gli uffici dello stato civile sono tenuti a fornire informazioni all’Ufficio federale e
-alle autorità richiedenti allo scopo d’accertare le generalità della persona da segnalare. Essi non possono prelevare emolumenti a tale titolo.
+dati nel RIPOL. Sono segnatamente responsabili dell’esattezza dei dati da loro
+introdotti o notificati.
 
 9
 10
 11
 12
+13
+14
 
 Nuovo testo giusta il n. I dell’O del 4 dic. 2000 (RU 2000 2951).
 Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997. Di detta
 modificazione è stato tenuto conto in tutto il presente testo.
 Introdotto dal n. I dell’O del 4 dic. 2000 (RU 2000 2951).
 RS 120
+Introdotta dall’art. 60 n. 3 dell’O del 20 set. 2002 sui documenti d’identità, in vigore dal
+1° gen. 2003 (RS 143.11).
+RS 143.1
 
 3
 
 172.213.61
 
+Art. 5
+
 Cancelleria federale e Dipartimenti federali
+
+Obbligo d’informazione degli uffici dello stato civile
+
+Gli uffici dello stato civile sono tenuti a fornire informazioni all’Ufficio federale e
+alle autorità richiedenti allo scopo d’accertare le generalità della persona da segnalare. Essi non possono prelevare emolumenti a tale titolo.
 
 Sezione 2: Dati
 Art. 6
@@ -312,6 +324,8 @@ data di registrazione persona;
 m. statuto persona;
 n.
 
+4
+
 revoca persona (soltanto generalità supplementari);
 
 o.
@@ -326,9 +340,11 @@ q.
 
 indizio d’identificazione.
 
-2 Schema dei dati di ricerca e di pubblicazione:
+Sistema informatizzato di ricerca
 
-4
+172.213.61
+
+2 Schema dei dati di ricerca e di pubblicazione:
 
 a.
 
@@ -348,9 +364,8 @@ ordine di ricerca, motivi della ricerca e della pubblicazione;
 
 e.
 
-data di controllo, di scadenza stampa, di decisione e di registrazione di ricerca;
-
-Sistema informatizzato di ricerca
+data di controllo, di scadenza stampa, di decisione e di registrazione di
+ricerca;
 
 f.
 
@@ -375,8 +390,6 @@ statuto ricerca;
 l.
 
 data di revoca di ricerca, motivo della revoca;
-
-172.213.61
 
 m. pena;
 n.
@@ -457,6 +470,11 @@ m. data d’evasione;
 n.
 
 data di revoca;
+5
+
+172.213.61
+
+Cancelleria federale e Dipartimenti federali
 
 o.
 
@@ -479,12 +497,6 @@ diffusione;
 c.
 
 priorità;
-
-5
-
-172.213.61
-
-Cancelleria federale e Dipartimenti federali
 
 d.
 
@@ -553,6 +565,9 @@ l.
 data di revoca;
 
 m. autori (solamente numero);
+
+6
+
 n.
 
 data di registrazione;
@@ -585,9 +600,11 @@ u.
 
 indizi cantonali.
 
-2 Schema dei dati della targa:
+Sistema informatizzato di ricerca
 
-6
+172.213.61
+
+2 Schema dei dati della targa:
 
 a.
 
@@ -617,8 +634,6 @@ g.
 
 data di registrazione;
 
-Sistema informatizzato di ricerca
-
 h.
 
 statuto;
@@ -636,8 +651,6 @@ l.
 indizi di ricerca.
 
 Art. 9
-
-172.213.61
 
 Banca dei dati ai reati e ricerca di oggetti non chiariti
 
@@ -704,8 +717,9 @@ q.
 
 collegamento e motivo collegamento (collegamenti ad altri avvenimenti).
 
-2 Entità principale danneggiato, testimone, rappresentante legale, detentore, trovatore:
+2 Entità principale danneggiato, testimone, rappresentante legale, detentore, trova-
 
+tore:
 a.
 
 numero del danneggiato (numero del sistema continuo);
@@ -713,6 +727,11 @@ numero del danneggiato (numero del sistema continuo);
 b.
 
 operatore, data e ora di registrazione;
+7
+
+172.213.61
+
+Cancelleria federale e Dipartimenti federali
 
 c.
 
@@ -745,13 +764,8 @@ indirizzo (in Svizzera o all’estero);
 k.
 
 telefono, assicurazione;
-7
-
-172.213.61
 
 l.
-
-Cancelleria federale e Dipartimenti federali
 
 data e motivo della revoca.
 
@@ -816,6 +830,8 @@ luogo e data di ritrovamento.
 
 4 Entità principale oggetto:
 
+8
+
 a.
 
 numero d’oggetto (numero del sistema continuo);
@@ -848,6 +864,8 @@ h.
 
 provenienza (nazione, Cantone);
 
+Sistema informatizzato di ricerca
+
 i.
 
 marca, tipo, numero d’identificazione, genere del numero;
@@ -860,10 +878,9 @@ l.
 
 grandezza, calibro, materiale, colore dell’oggetto;
 
+172.213.61
+
 m. contanti (valuta e importo);
-
-8
-
 n.
 
 descrizione, opera di, valore, foto;
@@ -879,10 +896,6 @@ data e motivo della revoca;
 q.
 
 luogo e ora di ritrovamento.
-
-Sistema informatizzato di ricerca
-
-172.213.61
 
 5 Entità principale tracce:
 
@@ -980,47 +993,37 @@ data e motivo della revoca;
 l.
 
 luogo e data di ritrovamento.
-
-Art. 10
-
-Allarmi e indicazioni
-
-1 Gli allarmi seguenti sono applicabili a tutte le segnalazioni (art. 7-9):
-
-a.
-
-T
-
-per terrorista;
-
-b.
-
-W
-
-per armato;
-
-c.
-
-G
-
-per violento;
-
-d.
-
-M
-
-per sostanza pericolosa;
-
-e.
-
-B
-
-per trafficante di stupefacenti;
 9
 
 172.213.61
 
+Art. 10
+
 Cancelleria federale e Dipartimenti federali
+
+Allarmi e indicazioni
+
+1 Gli allarmi seguenti sono applicabili a tutte le segnalazioni (art. 7–9):
+
+a.
+
+T per terrorista;
+
+b.
+
+W per armato;
+
+c.
+
+G per violento;
+
+d.
+
+M per sostanza pericolosa;
+
+e.
+
+B per trafficante di stupefacenti;
 
 f.
 
@@ -1036,61 +1039,43 @@ per rischio di suicidio;
 
 h.
 
-L
-
-per malattie con pericolo di morte.
+L per malattie con pericolo di morte.
 
 2 Le indicazioni seguenti sono applicabili alle segnalazioni di persone (art. 7):
 
 a.
 
-E
-
-per incarcerazioni in vista d’estradizione;
+E per incarcerazioni in vista d’estradizione;
 
 b.
 
-Ü
-
-per controllare con discrezione;
+Ü per controllare con discrezione;
 
 c.
 
-A
-
-per richiedente l’asilo respinto;
+A per richiedente l’asilo respinto;
 
 d.
 
-X
-
-per decisione non notificata;
+X per decisione non notificata;
 
 e.
 
-V
-
-per copertura assicurativa;
+V per copertura assicurativa;
 
 f.
 
-Y
-
-per arresto commutato o multa;
+Y per arresto commutato o multa;
 
 g.
 
-Q
-
-per delitto perseguibile su querela;
+Q per delitto perseguibile su querela;
 
 h.
 
-Z
-
-per persone scomparse, malate, sotto tutela, tossicomani,
-trascurate e ricercate «per via amministrativa» (sulla base di fatti
-che concernono la vita civile);
+Z per persone scomparse, malate, sotto tutela, tossicomani, trascurate e
+ricercate «per via amministrativa» (sulla base di fatti che concernono la
+vita civile);
 
 i.
 
@@ -1110,22 +1095,11 @@ l’importanza, diffuse a livello nazionale oppure soltanto in una delle regioni
 dall’Ufficio federale d’intesa con le autorità cantonali competenti (diffusione regionale). Il Dipartimento federale di giustizia e polizia (Dipartimento) disciplina nelle
 istruzioni le premesse della diffusione nazionale.
 2 La segnalazione per scopi secondo l’articolo 2 lettere d-g sono diffuse in tutta la
-
 Svizzera (ricerca nazionale).
 3 La segnalazione nazionale è inserita nel RIPOL a cura dell’autorità richiedente. Le
 
 segnalazioni nazionali di persone note per nome sono diffuse soltanto dopo esame da
 parte dell’Ufficio federale.
-4 Dopo essere state inserite nel RIPOL dall’autorità richiedente, le segnalazioni na-
-
-zionali che concernono reati non chiariti e ricerca di oggetti nonché segnalazioni regionali sono immediatamente diffuse nel RIPOL. L’Ufficio federale esamina le segnalazioni per campionatura.
-Art. 12
-
-Diffusione attiva della ricerca
-
-1 Le segnalazioni urgenti possono essere inserite nel RIPOL con la menzione «diffu-
-
-sione attiva della ricerca». Tali diffusioni sono confermate ulteriormente per telescrivente o in altra forma adeguata agli organi di polizia dei Cantoni e ai posti di con-
 
 10
 
@@ -1133,7 +1107,19 @@ Sistema informatizzato di ricerca
 
 172.213.61
 
-fine. L’Ufficio federale disciplina nelle istruzioni le premesse della diffusione attiva
+4 Dopo
+
+essere state inserite nel RIPOL dall’autorità richiedente, le segnalazioni
+nazionali che concernono reati non chiariti e ricerca di oggetti nonché segnalazioni
+regionali sono immediatamente diffuse nel RIPOL. L’Ufficio federale esamina le
+segnalazioni per campionatura.
+Art. 12
+
+Diffusione attiva della ricerca
+
+1 Le segnalazioni urgenti possono essere inserite nel RIPOL con la menzione «diffu-
+
+sione attiva della ricerca». Tali diffusioni sono confermate ulteriormente per telescrivente o in altra forma adeguata agli organi di polizia dei Cantoni e ai posti di confine. L’Ufficio federale disciplina nelle istruzioni le premesse della diffusione attiva
 della ricerca.
 2 Nel caso di diffusione attiva della ricerca, le segnalazioni nazionali, regionali e
 
@@ -1149,19 +1135,24 @@ Segnalazioni per la ricerca di veicoli
 
 1 Le segnalazioni per la ricerca di veicoli sono diffuse dal RIPOL immediatamente
 
-dopo essere state inserite a cura delle autorità di polizia dei Cantoni. L’autorità richiedente può, durante un mese, modificare una segnalazione. Dopo due mesi la segnalazione per la ricerca di un veicolo è radiata qualora l’autorità richiedente non la
-confermi esplicitamente. La segnalazione confermata è esaminata dall’Ufficio federale, che la avalla come ricerca definitiva nel RIPOL.
+dopo essere state inserite a cura delle autorità di polizia dei Cantoni. L’autorità
+richiedente può, durante un mese, modificare una segnalazione. Dopo due mesi la
+segnalazione per la ricerca di un veicolo è radiata qualora l’autorità richiedente non
+la confermi esplicitamente. La segnalazione confermata è esaminata dall’Ufficio
+federale, che la avalla come ricerca definitiva nel RIPOL.
 2 L’Ufficio federale contrassegna nel sistema d’informazione sui veicoli a motore
-(MOFIS) dell’Ufficio federale delle truppe della logistica13 segnalati nel RIPOL.
+(MOFIS) dell’Ufficio federale delle truppe della logistica15 segnalati nel RIPOL.
 
 Art. 14
 
 Reati non chiariti e ricerca di oggetti
 
-1 Le segnalazioni nella banca dati relativa ai reati non chiariti e alla ricerca di og-
+1 Le segnalazioni nella banca dati relativa ai reati non chiariti e alla ricerca di ogget-
 
-getti, inserite a cura dell’autorità richiedente, sono immediatamente diffuse nel RIPOL.
+ti, inserite a cura dell’autorità richiedente, sono immediatamente diffuse nel RIPOL.
 2 I dati possono essere consultati secondo i criteri seguenti:
+
+15
 
 a.
 
@@ -1179,6 +1170,14 @@ d.
 
 Cantone scelto.
 
+Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
+
+11
+
+172.213.61
+
+Cancelleria federale e Dipartimenti federali
+
 Sezione 4: Comunicazione dei dati
 Art. 15
 
@@ -1189,16 +1188,6 @@ Comunicazione dei dati del RIPOL
 svizzero dei segnalamenti nonché del Foglio di ricerca RIPOL. Tali dati possono
 essere comunicati alle autorità seguenti, allo scopo di svolgere i loro compiti legali
 giusta l’articolo 351bis del Codice penale svizzero o di ottemperare a obblighi internazionali:
-13
-
-Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
-
-11
-
-172.213.61
-
-Cancelleria federale e Dipartimenti federali
-
 a.
 
 autorità di polizia;
@@ -1225,8 +1214,9 @@ altre autorità giudiziarie e amministrative che svolgono compiti secondo
 l’articolo 2.
 
 2 L’Ufficio federale, la Direzione generale delle dogane e le autorità di polizia dei
-Cantoni possono, in singoli casi, comunicare per scritto o verbalmente dati del RIPOL alle seguenti autorità, nella misura in cui tali dati servano allo svolgimento dei
-loro compiti legali:
+Cantoni possono, in singoli casi, comunicare per scritto o verbalmente dati del
+RIPOL alle seguenti autorità, nella misura in cui tali dati servano allo svolgimento
+dei loro compiti legali:
 
 a.
 
@@ -1238,7 +1228,9 @@ alle altre autorità giudiziarie e amministrative che svolgono compiti secondo
 l’articolo 2.
 
 3 La comunicazione dei dati dev’essere munita di un’indicazione dalla quale risulti
-che l’informazione ha carattere confidenziale e non può essere trasmessa ad altri interessati.
+
+che l’informazione ha carattere confidenziale e non può essere trasmessa ad altri
+interessati.
 
 Sezione 5: Protezione e sicurezza dei dati
 Art. 16
@@ -1248,14 +1240,23 @@ Diritti degli interessati
 1 I diritti degli interessati, segnatamente per quanto riguarda il diritto di informa-
 
 zione, rettificazione e radiazione, sono retti dalle disposizioni concernenti la legge
-federale del 19 giugno 199214 sulla protezione dei dati.
+federale del 19 giugno 199216 sulla protezione dei dati.
 2 La persona interessata che volesse far valere i propri diritti deve comprovare la sua
-
 identità e presentare una domanda scritta all’Ufficio federale o a un’autorità cantonale di polizia.
 3 Le autorità federali e cantonali decidono d’intesa con l’autorità richiedente e notificano la decisione con atto impugnabile. Esse informano l’Ufficio federale della loro
 decisione.
 
+16
+
+12
+
+RS 235.1
+
+Sistema informatizzato di ricerca
+
 Art. 17
+
+172.213.61
 
 Sicurezza dei dati
 
@@ -1266,17 +1267,6 @@ solari e ai servizi esteri INTERPOL avviene in forma cifrata.
 
 dine organizzativo e tecnico giusta le disposizioni del diritto sulla protezione dei
 dati.
-
-14
-
-12
-
-RS 235.1
-
-Sistema informatizzato di ricerca
-
-172.213.61
-
 3 L’accesso al RIPOL è assicurato mediante profili individuali degli utenti e parole
 chiave.
 4 Le autorità con raccordi diretti al RIPOL disciplinano il diritto d’accesso alle stazioni dei dati e prendono efficaci misure di sicurezza onde impedire che persone non
@@ -1291,9 +1281,9 @@ Verbale d’aggiornamento
 1 Gli utenti che trattano o mutano dati sono registrati costantemente nel RIPOL. Il
 
 verbale d’aggiornamento è conservato per un anno.
-2 L’Ufficio federale e le altre autorità competenti possono ordinare registrazioni pe-
+2 L’Ufficio federale e le altre autorità competenti possono ordinare registrazioni
+periodiche di consultazioni.
 
-riodiche di consultazioni.
 Art. 19
 
 Durata di conservazione dei dati
@@ -1334,24 +1324,29 @@ Le segnalazioni possono essere consultate finché:
 1. gli autori del reato siano stati accertati o,
 2. l’oggetto cercato sia stato ritrovato e non si effettui una ricerca degli
 autori o,
-3. gli autori siano stati individuati e l’oggetto cercato sia stato ritrovato o,
-4. il reato sia caduto in prescrizione assoluta.
-
-b.
-
-I dati possono essere consultati ancora per un anno, secondo la diffusione,
-qualora si fosse verificata una delle premesse indicate alla lettera a numeri 13. Durante questo periodo i dati possono essere mutati dall’autorità richiedente giusta le istruzioni del Dipartimento (soppressione, modificazione,
-
 13
 
 172.213.61
 
+3.
+4.
+
 Cancelleria federale e Dipartimenti federali
 
+gli autori siano stati individuati e l’oggetto cercato sia stato ritrovato o,
+il reato sia caduto in prescrizione assoluta.
+
+b.
+
+I dati possono essere consultati ancora per un anno, secondo la diffusione,
+qualora si fosse verificata una delle premesse indicate alla lettera a numeri 1–
+3. Durante questo periodo i dati possono essere mutati dall’autorità richiedente giusta le istruzioni del Dipartimento (soppressione, modificazione,
 complemento, ecc.). Dopo la scadenza del termine, i dati non sono più mutabili e possono essere consultati soltanto dall’autorità cantonale richiedente.
 Per i reati ai quali è comminata una pena fino a cinque anni di detenzione i
 dati rimangono quindi ancora nel sistema per cinque anni al massimo e, per i
-reati ai quali è comminata una pena di cinque anni e oltre di detenzione o reclusione, ancora per dieci anni al massimo.
+reati ai quali è comminata una pena di cinque anni e oltre di detenzione o
+reclusione, ancora per dieci anni al massimo.
+
 c.
 
 Le contravvenzioni sono radiate dopo la scadenza di un anno giusta la lettera
@@ -1362,15 +1357,16 @@ Art. 20
 
 Principio
 
-1 Il trattamento di dati personali per scopi statistici o pianificatori, rilevati nel RI-
+1 Il
 
-POL, è retto dalle disposizioni concernenti la protezione dei dati.
+trattamento di dati personali per scopi statistici o pianificatori, rilevati nel
+RIPOL, è retto dalle disposizioni concernenti la protezione dei dati.
 2 Per controlli e pianificazione di gestione interni possono essere trattati soltanto dati
 
 anonimizzati. Questi devono essere distrutti una volta usati.
 3 I dati utilizzati e pubblicati per scopi statistici devono essere trattati in modo tale
-
 che non sia possibile individuare la persona interessata.
+
 Art. 21
 
 Comunicazione dei dati per l’allestimento di statistiche
@@ -1389,980 +1385,89 @@ d’acquisto e gestione dei loro apparecchi. La Confederazione finanzia
 l’allacciamento e la gestione delle linee di trasmissione dei dati fino a un raccordo
 centrale (distributore principale) situato nella capitale cantonale. I Cantoni assumono
 le spese d’installazione e gestione delle linee secondarie necessarie sul loro territorio.
-2 Le stazioni dei dati previste per l’utilizzazione esterna all’Amministrazione federale devono corrispondere alle prescrizioni d’ordine tecnico relative agli impianti informatici della Confederazione. Il Dipartimento fissa i dettagli.
 
 14
 
 Sistema informatizzato di ricerca
 
-Art. 23
-
 172.213.61
+
+2 Le stazioni dei dati previste per l’utilizzazione esterna all’Amministrazione federale devono corrispondere alle prescrizioni d’ordine tecnico relative agli impianti
+informatici della Confederazione. Il Dipartimento fissa i dettagli.
+
+Art. 23
 
 Abrogazione del diritto previgente ed entrata in vigore
 
-1 L’ordinanza RIPOL del 27 giugno 199015 è abrogata.
+1 L’ordinanza RIPOL del 27 giugno 199017 è abrogata.
 2 La presente ordinanza entra in vigore il 1° agosto 1995.
 
-15
+17
 
 [RU 1990 1070 1591 I n. 4, 1993 1962 art. 36 n. 6 3293]
 
 15
 
-16
+M
 
-a) Schema dei dati personali
-Cognome, Nome:
+M
+
 Luogo, paese e data di nascita:
-Sesso:
-Nazionalità, luogo d’origine:
-Stato civile:
-Genitori:
-Coniuge:
-Genere di cognome:
-Dati di:
-Atti:
 
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-
-UFP
-
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-
-MP
-
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-
-UFG
-
-B = controllo se registrato o no
-
-1. BANCA DEI DATI PERSONALI
-
-Nome del campo dei dati
-
-A = visualizzatore
-
-(Ordinanza RIPOL)
-
-Sistema informatizzato di ricerca
-
-Sistema informatizzato di ricerca
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-UFDS
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
+16
 
 UFR
 
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
 SR
-
-A
-A
-A
-A
-A
-A
--
-
-B
 
 DGD Seco
 
-CONFEDERAZIONE
+GM
 
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
+M
 
 M
 M
-M
-M
-M
-M
-M
-M
-M
-M
 
-GM POLC
+M
+A
 
-C = visualizzazione solo degli stranieri registrati
+A
+A
 
-C
-C
-C
-C
-C
-C
-C
-C
-C
-C
+A
 
-POLS
+A
 
-UCS
+A
 
-CANTONI
+A
+
+A
 
 B
 
-UIAML
+A
 
-M = mutazione
+A
 
 M
-M
-M
-M
-M
-M
-M
-M
-M
+
 M
 
-PLCi
+POLC
 
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
+UFG
 
-PLCo
+Cantoni
 
-C
-C
-C
-C
-C
-C
-C
-C
-C
-C
-
-PLS
-
-COMUNI
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-RE
-
-IP
-
-ESTERO
+MP
 
 Allegato
 (art. 6 cpv. 1)
 
 172.213.61
 
-M
-M
-
-Allarme:
-Indizio d’identificazione
-
-17
-
-b) Schema dei dati di ricerca e di
-pubblicazione
-Indizio:
-Diffusione:
-Data d’evasione:
-Ordine di ricerca, motivo della ricerca
-e della pubblicazione:
-Data di controllo, di scadenza stampa,
-di scadenza, di decisione e di
-registrazione di ricerca:
-Pubblicazione:
-Autorità, numero d’incarto:
-Targa e categoria:
-Codice errore:
-Statuto ricerca:
-Data di revoca di ricerca, motivo della
-revoca:
-Pena:
-Indizio alla ricerca e alla revoca:
-Indirizzo:
-Professione:
-
-A
-
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-M
-M
-M
-M
-
-M
-
-M
-M
-M
-M
-M
-M
-
-M
-M
-M
-M
-
-M
-M
-
-A
-A
--
-
-A
-M
-M
-
-MP
-
-Data di registrazione persona:
-Statuto persona:
-Revoca persona (soltanto generalità
-supplementari):
-Detentore dei dati:
-
-UFP
-
-A
-A
-A
-A
-
-A
-A
-A
-A
--
-
-A
-
-A
-A
-A
-A
-
-M
-
-A
-
-A
-A
--
-
-UFG
-
-A
-A
-A
-A
-
-A
-A
-A
-A
--
-
-A
-
-A
-A
-A
-A
-
-A
-
-A
-
-A
-A
--
-
-UFDS
-
-A
-A
-A
-A
-
-A
-A
-A
-A
--
-
-A
-
-A
-A
-A
-A
-
-A
-
-A
-
-A
-A
--
-
-UFR
-
-A
-A
-A
-A
-
-A
-A
-A
-A
--
-
-A
-
-A
-A
-A
-A
-
-A
-
-A
-
-A
-A
--
-
-SR
-
-A
-A
--
-
-A
-A
-A
--
-
--
-
-A
-A
-A
-
-A
-A
-
--
-
--
-
-DGD Seco
-
-A
-A
-A
-A
-
-A
-A
-A
-A
--
-
-A
-
-A
-A
-A
-A
-
-A
-
-A
-
-A
-A
--
-
-M
-M
-M
-M
-
-M
-M
-M
-M
-M
-M
-
-M
-
-M
-M
-M
-M
-
-M
-M
-
-A
-
-A
-M
-M
-
-GM POLC
-
-C
-C
-C
-C
-
-C
-C
-C
-C
--
-
-C
-
-C
-C
-C
-C
-
-C
-C
-
-C
-
-C
-C
--
-
-POLS
-
-UCS
-
-UIAML
-
-A
-A
-A
-A
-
-A
-A
-A
-A
--
-
-A
-
-A
-A
-A
-A
-
-M
-M
-
-A
-
-A
-A
--
-
-PLCi
-
-A
-A
-A
-A
-
-A
-A
-A
-A
--
-
-A
-
-A
-A
-A
-A
-
-A
-A
-
-A
-
-A
-A
--
-
-PLCo
-
-C
-C
-C
-C
-
-C
-C
-C
-C
--
-
-C
-
-C
-C
-C
-C
-
-C
-C
-
-C
-
-C
-C
--
-
-PLS
-
-COMUNI
-
-A
-A
-A
-A
-
-A
-A
-A
-A
--
-
-A
-
-A
-A
-A
-A
-
-A
-
-A
-
-A
-A
--
-
-RE
-
-IP
-
-ESTERO
-
-CANTONI
-
-Nome del campo dei dati
-CONFEDERAZIONE
-
-172.213.61
-
-Sistema informatizzato di ricerca
-
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-
-M
-
-Diffusione:
-Priorità:
-Ordine di ricerca:
-Indizio:
-Numero d’incarto:
-Statuto:
-Connotati:
-Motivo della ricerca:
-Indicazioni in relazione con la ricerca:
-Genere di ricerca:
-Data d’evasione:
-Data di revoca:
-Luoghi di riferimento:
-Indizi di revoca:
-
-d) Diffusione attiva della ricerca
-altri messaggi:
-Numero di referenza:
-
-18
-
-M
-
-c) Diffusione attiva della ricerca
-secondo persone conosciute
-nominale
-Numero di referenza:
-
-Autorità richiedenti, referenza, ordine, M
-d’arresto/decisione:
-Luogo e data del reato:
-M
-Tribunale, data di sentenza:
-M
-Indizio in relazione all’ordine della
-M
-pubblicazione:
-
-UFP
-
-M
-
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-
-M
-
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-
-M
-
-A
-A
-A
-
-A
-A
-A
-
-M
-
-A
-
-UFG
-
-A
-
-MP
-
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-
-A
-A
-A
-
-A
-
-UFDS
-
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-
-A
-A
-A
-
-A
-
-UFR
-
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-
-A
-A
-A
-
-A
-
-SR
-
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-
--
-
--
-
-DGD Seco
-
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-
-A
-A
-A
-
-A
-
-M
-
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-
-M
-
-M
-M
-M
-
-M
-
-GM POLC
-
-C
-C
-C
-C
-C
-C
-C
-C
-C
-C
-C
-C
-
-C
-
-C
-C
 C
 
 C
@@ -2371,55 +1476,18 @@ POLS
 
 UCS
 
+B
+
 UIAML
 
 M
 
 M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-
-M
-
-A
-A
-A
-
-A
 
 PLCi
 
-A
+Comuni
 
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-
-A
-A
 A
 
 A
@@ -2427,1567 +1495,35 @@ A
 PLCo
 
 C
-C
-C
-C
-C
-C
-C
-C
-C
-C
-C
-C
-
-C
-
-C
-C
-C
 
 C
 
 PLS
 
-COMUNI
-
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-
-A
-A
 A
 
 A
 
 RE
 
-IP
-
-ESTERO
-
-CANTONI
-
-Nome del campo dei dati
-CONFEDERAZIONE
-
-172.213.61
-
-Sistema informatizzato di ricerca
-
-19
-
-a) Schema dei dati di veicoli:
-Genere, gruppo veicolo:
-Marca, tipo:
-Numero di telaio (prefisso, numero
-progressivo, cifra terminale):
-Numero di matricola:
-Colore:
-Motivo della ricerca:
-Data e luogo del reato:
-Autorità:
-Numero d’incarto:
-Data di scadenza:
-Data di revoca:
-Autori (solamente numero):
-Data di registrazione:
-Statuto:
-Indizi di ricerca:
-Proprietario:
-Assicurazione:
-
-2. BANCA DEI DATI DI VEICOLI
-
-Diffusione:
-Priorità:
-Numero d’incarto:
-Statuto:
-Data di revoca:
-Messaggio:
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-M
-M
-M
-M
-A
-M
-M
-M
-M
-M
-M
-M
-M
-M
-
-M
-M
-M
-M
-M
-M
-
-MP
-
-M
-M
-M
-
-M
-M
-M
-M
-M
-M
-
-UFP
-
-M
-M
-M
-M
-M
-M
-
-UFG
-
-A
-A
-A
-A
-A
-
-UFDS
-
-A
-A
-A
-A
-A
-
-UFR
-
-A
-A
-A
-A
-A
-
-SR
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-A
-A
-
-DGD Seco
-
-A
-A
-A
-A
-A
-
-M
-M
-M
-M
-A
-M
-M
-M
-M
-M
-M
-M
-M
-M
-
-M
-M
-M
-
-M
-M
-M
-M
-M
-M
-
-GM POLC
-
-POLS
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-
-UCS
-
-UIAML
-
-M
-M
-M
-M
-A
-M
-M
-M
-M
-M
-M
-M
-M
-M
-
-M
-M
-M
-
-M
-M
-M
-M
-M
-M
-
-PLCi
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-A
-A
-
-PLCo
-
-PLS
-
-COMUNI
-
-A
-A
-A
-A
-A
-
-RE
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
+Estero
 
 IP
 
-ESTERO
-
-CANTONI
-
-Nome del campo dei dati
-CONFEDERAZIONE
-
-172.213.61
-
-Sistema informatizzato di ricerca
-
-A
-M
-M
-M
-
-M
-M
-M
-
-Autorità:
-Numero d’incarto:
-Data di registrazione:
-Statuto:
-
-Data di revoca:
-Allarme:
-Indizi di ricerca:
-
-20
-
-a) Entità principale avvenimento
-Numero d’avvenimento:
-Operatore, data e ora di registrazione:
-Detentore originale e attivo:
-Responsabile mutazione, data e ora di
-mutazione:
-
-A
-A
-M
-A
-
-M
-M
-M
-M
-
-b) Schema dei dati della targa
-Genere, categoria (testo), gruppo:
-Numero e nazionalità:
-Data di scadenza:
-Motivo della ricerca:
-
-3. BD REATI E RICERCA DI
-OGGETTI NON CHIARITE
-
-A
-A
-
-M
-M
-
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-
-M
-
-MP
-
-Luogo, strada, data e autorità di
-ritrovamento:
-Allarme:
-Indizi cantonale:
+polizia cantonale
+polizia di stranieri
+uffici di circolazione stradale
+uffici cantonali dell’industria, delle arti e mestieri e del lavoro
+polizia città
+polizia comunale
+polizia degli stranieri
+Rappresentanza all’estero
+Servizi Interpol
 
 UFP
 
-UFG
-
 UFDS
 
-UFR
-
-SR
-
-A
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-
-A
-
-DGD Seco
-
-A
-A
-M
-A
-
-M
-M
-M
-
-A
-M
-M
-M
-
-M
-M
-M
-M
-
-M
-M
-
-M
-
-GM POLC
-
-POLS
-
-A
-
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-
-A
-
-UCS
-
-UIAML
-
-A
-A
-M
-A
-
-M
-M
-M
-
-A
-M
-M
-A
-
-M
-M
-M
-M
-
-M
-M
-
-M
-
-PLCi
-
-A
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-
-A
-
-PLCo
-
-PLS
-
-COMUNI
-
-A
-A
-A
-A
-
-RE
-
-A
-
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-IP
-
-ESTERO
-
-CANTONI
-
-Nome del campo dei dati
-CONFEDERAZIONE
-
-172.213.61
-
-Sistema informatizzato di ricerca
-
-21
-
-b) Entità principale danneggiato,
-testimoni, rappresentante legale,
-detentore, trovatore
-Numero del danneggiato (numero del
-sistema continuo):
-Operatore, data e ora di registrazione:
-Detentore originale e attivo:
-Responsabile mutazione, data e ora di
-mutazione:
-Genere d’identità:
-Cognome, nome, nome della ditta:
-Data di nascita, nazionalità, luogo
-d’origine:
-
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-M
-M
-M
-
-A
-A
-A
-
-A
-
-M
-M
-
-GM POLC
-
-A
-A
-
-DGD Seco
-
-A
-A
-A
-
-SR
-
-M
-M
-M
-
-UFR
-
-A
-A
-A
-
-UFDS
-
-A
-A
-A
-
-UFG
-
-A
-
-MP
-
-A
-
-Data denuncia:
-M
-Diffusione (nazionale o regionale),
-M
-trattamento, pubblicazione:
-Responsabile e data del rapporto:
-M
-Servizio, documenti federali e
-M
-cantonali,
-numero cantonale:
-Autorità richiedente:
-M
-Luogo e data del delitto, strada, posto: M
-Allarme:
-M
-Articolo legge, prescrizione, modo di M
-operare, mezzo ausiliario utilizzato:
-Refurtiva, importo delitto, danni, nota: M
-data e motivo della revoca:
-M
-Data e indizio chiarimento, nota
-M
-Collegamento e motivo collegamento M
-(collegamenti a altri avvenimenti)
-
-UFP
-
-POLS
-
-UCS
-
-UIAML
-
-M
-M
-M
-
-A
-A
-A
-
-A
-
-M
-M
-M
-M
-
-M
-M
-M
-M
-
-M
-M
-
-M
-M
-
-PLCi
-
-A
-A
-A
-
-A
-A
-A
-
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-
-A
-A
-
-PLCo
-
-PLS
-
-COMUNI
-
-A
-A
-A
-
-A
-A
-A
-
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-
-A
-A
-
-RE
-
-IP
-
-ESTERO
-
-CANTONI
-
-Nome del campo dei dati
-CONFEDERAZIONE
-
-172.213.61
-
-Sistema informatizzato di ricerca
-
-M
-M
-M
-M
-
-22
-
-d) Entità principale oggetti
-Numero d’oggetto (numero del sistema A
-continuo):
-Operatore, data e ora di registrazione: A
-
-c) Entità principale connotati
-Numero di persona e dei connotati
-A
-(numero del sistema continuo):
-Operatore, data e ora di registrazione: A
-Detentore originale e attivo:
-A
-Responsabile mutazione, data e ora di A
-mutazione:
-Trattamento:
-M
-Genere di connotati:
-M
-Altezza, statura, età, sesso, tipo, colore M
-pelle:
-Foto, faccia, barba:
-M
-Colore, lunghezza, tono e pettinatura M
-dei capelli:
-Colore occhi, occhiali:
-M
-Lingua, parole parlate:
-M
-Altri particolari:
-M
-Segni del corpo, parte del corpo,
-M
-posizione e descrizione:
-Data e motivo della revoca:
-M
-Luogo e data di ritrovamento:
-M
-
-Sesso:
-Indirizzo (in y Svizzera e all’estero):
-Telefono, assicurazione:
-Data e motivo della revoca:
-
-UFP
-
-MP
-
-UFG
-
-UFDS
-
-UFR
-
-SR
-
-M
-M
-M
-M
-M
-M
-
-A
-A
-A
-A
-A
-A
-
-A
-
-M
-M
-
-A
-A
-
-A
-
-M
-M
-M
-
-A
-A
-A
-
-A
-
-A
-A
-A
-
-A
-A
-A
-
-A
-
-A
-
-M
-M
-M
-M
-
-GM POLC
-
-A
-
-A
-A
-A
-A
-
-DGD Seco
-
-POLS
-
-UCS
-
-UIAML
-
-A
-
-A
-
-M
-M
-
-M
-M
-M
-M
-
-M
-M
-
-M
-M
-M
-
-A
-A
-A
-
-A
-
-M
-M
-M
-M
-
-PLCi
-
-A
-
-A
-
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-
-A
-
-A
-A
-A
-A
-
-PLCo
-
-PLS
-
-COMUNI
-
-A
-
-A
-
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-
-A
-
-A
-A
-A
-A
-A
-
-RE
-
-A
-
-A
-
-IP
-
-ESTERO
-
-CANTONI
-
-Nome del campo dei dati
-CONFEDERAZIONE
-
-172.213.61
-
-Sistema informatizzato di ricerca
-
-23
-
-e) Entità principale tracce
-Numero della traccia (numero del
-sistema continuo):
-Operatore, data e ora di registrazione:
-Detentore originale e attivo:
-Responsabile mutazione, data e ora di
-mutazione:
-Trattemento:
-Codice traccia:
-Genere traccia, quantità:
-Genere e luogo di preservazione :
-
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-M
-M
-M
-M
-
-A
-A
-A
-
-A
-
-A
-A
-
-GM POLC
-
-A
-A
-
-DGD Seco
-
-A
-A
-A
-A
-
-SR
-
-M
-M
-M
-M
-
-UFR
-
-A
-A
-A
-
-UFDS
-
-A
-A
-A
-
-UFG
-
-A
-
-MP
-
-A
-
-Detentore originale e attivo:
-A
-Responsabile mutazione, data e ora di A
-mutazione:
-Trattamento:
-M
-Codice oggetti, data di scadenza:
-M
-Quantità, indicazione d’oggetto:
-M
-Provenienza (nazione, cantone):
-M
-Marca, tipo, numero d’identificazione, M
-genere del numero:
-Incisione/iscrizione:
-M
-Grandezza, calibro, materiale, colore M
-dell’oggetto:
-Contanti (valuta e importo):
-M
-Descrizione, opera di, valore, foto:
-M
-Numero, genere e colore delle pietre: M
-Data e motivo della revoca:
-M
-Luogo e ora di ritrovamento:
-M
-
-UFP
-
-POLS
-
-UCS
-
-UIAML
-
-M
-M
-M
-M
-
-A
-A
-A
-
-A
-
-M
-M
-M
-M
-M
-
-M
-M
-
-M
-M
-M
-M
-M
-
-A
-A
-
-PLCi
-
-A
-A
-A
-A
-
-A
-A
-A
-
-A
-
-A
-A
-A
-A
-A
-
-A
-A
-
-A
-A
-A
-A
-A
-
-A
-A
-
-PLCo
-
-PLS
-
-COMUNI
-
-A
-A
-A
-A
-
-A
-A
-A
-
-A
-
-A
-A
-A
-A
-A
-
-A
-A
-
-A
-A
-A
-A
-A
-
-A
-A
-
-RE
-
-A
-A
-A
-A
-A
-
-A
-A
-
-A
-A
-A
-A
-A
-
-A
-A
-
-IP
-
-ESTERO
-
-CANTONI
-
-Nome del campo dei dati
-CONFEDERAZIONE
-
-172.213.61
-
-Sistema informatizzato di ricerca
-
-24
-
-f) Entità principale dati di vettura
-relativa a l’autore/il danneggiato
-Numero del veicolo (numero del
-sistema continuo):
-Operatore, data e ora di registrazione:
-Detentore originale e attivo:
-Responsabile mutazione, data e ora di
-mutazione:
-Trattamento:
-Codice vettura:
-Genere della vettura, marca, tipo,
-colore:
-Targa:
-Nota:
-Data e motivo della revoca:
-Luogo e data di ritrovamento:
-
-Archiviazione, risultato, riferimento
-suola, AFIS (esistente nel AFIS si o
-no):
-Grandezza, calibro:
-Colore, disegno, foto:
-Altra descrizione:
-Data e motivo della revoca
-
-UFR
-
-SR
-
-DGD Seco
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-
-A
-A
-A
-
-M
-M
-M
-
-M
-M
-M
-M
-
-A
-A
-A
-A
-
-UFDS
-
-M
-M
-M
-M
-
-UFG
-
-A
-
-MP
-
-M
-
-UFP
-
-M
-M
-M
-M
-
-M
-M
-M
-
-A
-A
-A
-
-A
-
-M
-M
-M
-M
-
-M
-
-GM POLC
-
-POLS
-
-UCS
-
-UIAML
-
-M
-M
-M
-M
-
-M
-M
-M
-
-A
-A
-A
-
-A
-
-M
-M
-M
-M
-
-M
-
-PLCi
-
-A
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-
-A
-
-A
-A
-A
-A
-
-A
-
-PLCo
-
-PLS
-
-COMUNI
-
-A
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-
-A
-
-A
-A
-A
-A
-
-A
-
-RE
-
-IP
-
-ESTERO
-
-CANTONI
-
-Nome del campo dei dati
-CONFEDERAZIONE
-
-172.213.61
-
-Sistema informatizzato di ricerca
-
-Sistema informatizzato di ricerca
-
-172.213.61
-
-Abbreviazioni
-UFP
-MPC
-UFG
-UFDS
-UFR
-SR
-DGD
-Seco
-GM
 POLC
 POLS
 UCS
@@ -3998,29 +1534,4061 @@ PLS
 RE
 IP
 
-= Ufficio federale di polizia
-= Ministero pubblico della Confederazione
-= Ufficio federale di giustizia
-= Ufficio federale degli stranieri
-= Ufficio federale dei rifugiati
-= Servizio dei ricorsi del DFLP
-= Direzione generale delle dogane
-= Segretariato di Stato d’economia
-= Autorità di giustizia militari
-= polizia cantonale
-= polizia di stranieri
-= uffici di circolazione stradale
-= uffici cantonali dell’industria, delle arti e mestieri e del lavoro
-= polizia città
-= polizia comunale
-= polizia degli stranieri
-= Rappresentanza all’estero
-= Servizi Interpol
+Confederazione
 
-25
+a) Schema dei dati personali
+Cognome, Nome:
+
+1. Banca dei dati personali
+
+Nome del campo dei dati
+
+Abbreviazioni
+UFP
+Ufficio federale di polizia
+MPC
+Ministero pubblico della Confederazione
+UFDS
+Ufficio federale di giustizia
+OFE
+Ufficio federale degli stranieri
+UFR
+Ufficio federale dei rifugiati
+SR
+Servizio dei ricorsi del DFLP
+DGD
+Direzione generale delle dogane
+Seco
+Segretariato di Stato d’economia
+GM
+Autorità di giustizia militari
+
+A = visualizzatore
+B = controllo se registrato o no
+C = visualizzazione solo degli stranieri registrati
+M = mutazione
+
+(Ordinanza RIPOL)
+
+Sistema informatizzato di ricerca
+
+Sistema informatizzato di ricerca
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+A
+
+M
+
+M
+
+A
+
+M
+
+M
+
+Nazionalità, luogo d’origine:
+
+Stato civile:
+
+Genitori:
+
+Coniuge:
+
+Genere di cognome:
+
+Dati di:
+
+Atti:
+
+Data di registrazione persona:
+
+Statuto persona:
+
+Revoca persona (soltanto generalità
+supplementari):
+
+Detentore dei dati:
+
+Allarme:
+
+Indizio d’identificazione
+
+17
+
+UFR
+
+SR
+
+DGD Seco
+
+GM
+
+M
+
+M
+
+A
+
+–
+
+A
+
+A
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+A
+
+–
+
+A
+
+A
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+A
+
+A
+
+–
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+–
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+–
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+A
+
+–
+
+A
+
+–
+
+A
+
+A
+
+A
+
+A
+
+–
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+M
+
+M
+
+A
+
+M
+
+M
+
+A
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+POLC
+
+UFDS
+
+Cantoni
+
+UFG
+
+UFP
+
+MP
+
+Confederazione
+
+Sesso:
+
+Nome del campo dei dati
+
+Sistema informatizzato di ricerca
+
+C
+
+C
+
+C
+
+–
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+POLS
+
+UCS
+
+UIAML
+
+M
+
+M
+
+A
+
+–
+
+A
+
+A
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+PLCi
+
+Comuni
+
+A
+
+A
+
+A
+
+–
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+PLCo
+
+C
+
+C
+
+C
+
+–
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+PLS
+
+A
+
+A
+
+–
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+RE
+
+Estero
+
+IP
 
 172.213.61
 
+A
+A
+
+A
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+Ordine di ricerca, motivo della ricerca
+e della pubblicazione:
+
+Data di controllo, di scadenza stampa, di M
+scadenza, di decisione e di registrazione
+di ricerca:
+
+M
+
+Data d’evasione:
+
+Pubblicazione:
+
+Autorità, numero d’incarto:
+
+Targa e categoria:
+
+Codice errore:
+
+Statuto ricerca:
+
+Data di revoca di ricerca, motivo della
+revoca:
+
+Pena:
+
+Indizio alla ricerca e alla revoca:
+
+A
+
+A
+
+–
+
+A
+
+–
+
+A
+
+A
+
+A
+
+A
+
+M
+
+Diffusione:
+
+A
+
+M
+
+18
+
+UFR
+
+SR
+
+DGD Seco
+
+GM
+
+A
+
+A
+
+–
+
+A
+
+–
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+–
+
+A
+
+–
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+–
+
+A
+
+–
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+–
+
+A
+
+–
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+–
+
+–
+
+–
+
+A
+
+A
+
+A
+
+–
+
+A
+
+–
+
+A
+
+A
+
+A
+
+A
+
+–
+
+A
+
+–
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+POLC
+
+UFDS
+
+Cantoni
+
+UFG
+
+UFP
+
+MP
+
+Confederazione
+
+b) Schema dei dati di ricerca e di
+pubblicazione
+Indizio:
+
+Nome del campo dei dati
+
+Sistema informatizzato di ricerca
+
+C
+
+C
+
+–
+
+C
+
+–
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+POLS
+
+UCS
+
+UIAML
+
+A
+
+A
+
+–
+
+A
+
+–
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+PLCi
+
+Comuni
+
+A
+
+A
+
+–
+
+A
+
+–
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+PLCo
+
+C
+
+C
+
+–
+
+C
+
+–
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+PLS
+
+A
+
+A
+
+–
+
+A
+
+–
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+RE
+
+Estero
+
+IP
+
+172.213.61
+
+A
+A
+
+M
+
+M
+
+M
+
+Autorità richiedenti, referenza, ordine,
+d’arresto/decisione:
+
+Luogo e data del reato:
+
+Tribunale, data di sentenza:
+
+Indizio in relazione all’ordine della pub- M
+blicazione:
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+Diffusione:
+
+Priorità:
+
+Ordine di ricerca:
+
+Indizio:
+
+Numero d’incarto:
+
+Statuto:
+
+Connotati:
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+c) Diffusione attiva della ricerca secondo persone conosciute nominale
+Numero di referenza:
+M
+
+A
+
+A
+
+A
+
+M
+
+Professione:
+
+A
+
+M
+
+19
+
+UFR
+
+SR
+
+DGD Seco
+
+GM
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+–
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+–
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+–
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+–
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+A
+
+–
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+POLC
+
+UFDS
+
+Cantoni
+
+UFG
+
+UFP
+
+MP
+
+Confederazione
+
+Indirizzo:
+
+Nome del campo dei dati
+
+Sistema informatizzato di ricerca
+
+C
+
+–
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+POLS
+
+UCS
+
+UIAML
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+PLCi
+
+Comuni
+
+A
+
+–
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+PLCo
+
+C
+
+–
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+PLS
+
+A
+
+–
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+RE
+
+Estero
+
+IP
+
+172.213.61
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+Indicazioni in relazione con la ricerca:
+
+Genere di ricerca:
+
+Data d’evasione:
+
+Data di revoca:
+
+Luoghi di riferimento:
+
+Indizi di revoca:
+
+d) Diffusione attiva della ricerca altri
+messaggi:
+Numero di referenza:
+
+Diffusione:
+
+Priorità:
+
+Numero d’incarto:
+
+Statuto:
+
+Data di revoca:
+
+Messaggio:
+
+20
+
+UFR
+
+SR
+
+DGD Seco
+
+GM
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+A
+
+A
+
+–
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+–
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+–
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+–
+
+A
+
+A
+
+A
+
+A
+
+A
+
+–
+
+A
+
+–
+
+–
+
+A
+
+A
+
+A
+
+A
+
+–
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+POLC
+
+UFDS
+
+Cantoni
+
+UFG
+
+UFP
+
+MP
+
+Confederazione
+
+Motivo della ricerca:
+
+Nome del campo dei dati
+
+Sistema informatizzato di ricerca
+
+C
+
+C
+
+–
+
+C
+
+C
+
+C
+
+C
+
+POLS
+
+UCS
+
+UIAML
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+PLCi
+
+Comuni
+
+A
+
+A
+
+–
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+PLCo
+
+C
+
+C
+
+–
+
+C
+
+C
+
+C
+
+C
+
+PLS
+
+A
+
+A
+
+–
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+RE
+
+Estero
+
+IP
+
+172.213.61
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+A
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+Marca, tipo:
+
+Numero di telaio (prefisso, numero
+progressivo, cifra terminale):
+
+Numero di matricola:
+
+Colore:
+
+Motivo della ricerca:
+
+Data e luogo del reato:
+
+Autorità:
+
+Numero d’incarto:
+
+Data di scadenza:
+
+Data di revoca:
+
+Autori (solamente numero):
+
+Data di registrazione:
+
+Statuto:
+
+21
+
+UFR
+
+SR
+
+DGD Seco
+
+GM
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+A
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+POLC
+
+UFDS
+
+Cantoni
+
+UFG
+
+UFP
+
+MP
+
+Confederazione
+
+a) Schema dei dati di veicoli:
+Genere, gruppo veicolo:
+
+2. Banca dei dati di veicoli
+
+Nome del campo dei dati
+
+Sistema informatizzato di ricerca
+
+POLS
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+UCS
+
+UIAML
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+A
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+PLCi
+
+Comuni
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+PLCo
+
+PLS
+
+RE
+
+Estero
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+IP
+
+172.213.61
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+A
+
+M
+
+M
+
+M
+
+M
+
+Proprietario:
+
+Assicurazione:
+
+Luogo, strada, data e autorità di ritrovamento:
+
+Allarme:
+
+Indizi cantonale:
+
+b) Schema dei dati della targa
+Genere, categoria (testo), gruppo:
+
+Numero e nazionalità:
+
+Data di scadenza:
+
+Motivo della ricerca:
+
+Autorità:
+
+Numero d’incarto:
+
+Data di registrazione:
+
+Statuto:
+
+Data di revoca:
+
+22
+
+UFR
+
+SR
+
+DGD Seco
+
+GM
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+M
+
+M
+
+M
+
+M
+
+A
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+POLC
+
+UFDS
+
+Cantoni
+
+UFG
+
+UFP
+
+MP
+
+Confederazione
+
+Indizi di ricerca:
+
+Nome del campo dei dati
+
+Sistema informatizzato di ricerca
+
+POLS
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+UCS
+
+UIAML
+
+M
+
+A
+
+M
+
+M
+
+A
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+PLCi
+
+Comuni
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+PLCo
+
+PLS
+
+RE
+
+Estero
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+IP
+
+172.213.61
+
+M
+
+M
+
+Indizi di ricerca:
+
+SR
+
+DGD Seco
+
+A
+A
+
+A
+
+M
+
+M
+
+M
+
+M
+
+Data denuncia:
+
+Diffusione (nazionale o regionale),
+trattamento, pubblicazione:
+
+Responsabile e data del rapporto:
+
+Servizio, documenti federali e cantonali, M
+numero cantonale:
+
+M
+
+Responsabile mutazione, data e ora di
+mutazione:
+
+Autorità richiedente:
+
+Luogo e data del delitto, strada, posto:
+
+23
+
+A
+
+M
+
+Detentore originale e attivo:
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+Operatore, data e ora di registrazione:
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+a) Entità principale avvenimento
+Numero d’avvenimento:
+
+3. BD reati e ricerca di oggetti non
+chiarite
+
+UFR
+
+GM
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+A
+
+M
+
+A
+
+A
+
+M
+
+M
+
+POLC
+
+UFDS
+
+Cantoni
+
+UFG
+
+UFP
+
+MP
+
+Confederazione
+
+Allarme:
+
+Nome del campo dei dati
+
+Sistema informatizzato di ricerca
+
+POLS
+
+A
+
+UCS
+
+UIAML
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+A
+
+M
+
+A
+
+A
+
+M
+
+M
+
+PLCi
+
+Comuni
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+PLCo
+
+PLS
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+RE
+
+Estero
+
+A
+
+IP
+
+172.213.61
+
+M
+
+M
+
+M
+
+M
+
+M
+
+Articolo legge, prescrizione, modo di
+operare, mezzo ausiliario utilizzato:
+
+Refurtiva, importo delitto, danni, nota:
+
+data e motivo della revoca:
+
+Data e indizio chiarimento, nota
+
+Collegamento e motivo collegamento
+(collegamenti a altri avvenimenti)
+
+A
+
+A
+
+M
+
+M
+
+Detentore originale e attivo:
+
+Responsabile mutazione, data e ora di
+mutazione:
+
+Genere d’identità:
+
+Cognome, nome, nome della ditta:
+
+24
+
+A
+
+Operatore, data e ora di registrazione:
+
+A
+
+M
+
+b) Entità principale danneggiato,
+testimoni, rappresentante legale
+detentore, trovatore
+Numero del danneggiato (numero del
+sistema continuo):
+
+UFR
+
+SR
+
+DGD Seco
+
+GM
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+M
+
+M
+
+A
+
+A
+
+A
+
+A
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+POLC
+
+UFDS
+
+Cantoni
+
+UFG
+
+UFP
+
+MP
+
+Confederazione
+
+Allarme:
+
+Nome del campo dei dati
+
+Sistema informatizzato di ricerca
+
+POLS
+
+UCS
+
+UIAML
+
+M
+
+M
+
+A
+
+A
+
+A
+
+A
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+PLCi
+
+Comuni
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+PLCo
+
+PLS
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+RE
+
+Estero
+
+IP
+
+172.213.61
+
+M
+
+M
+
+M
+
+M
+
+M
+
+A
+
+A
+
+A
+
+A
+
+M
+
+M
+
+M
+
+M
+
+Sesso:
+
+Indirizzo (in y Svizzera e all’estero):
+
+Telefono, assicurazione:
+
+Data e motivo della revoca:
+
+c) Entità principale connotati
+Numero di persona e dei connotati (numero del sistema continuo):
+
+Operatore, data e ora di registrazione:
+
+Detentore originale e attivo:
+
+Responsabile mutazione, data e ora di
+mutazione:
+
+Trattamento:
+
+Genere di connotati:
+
+Altezza, statura, età, sesso, tipo, colore
+pelle:
+
+Foto, faccia, barba:
+
+25
+
+UFR
+
+SR
+
+DGD Seco
+
+GM
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+M
+
+M
+
+M
+
+M
+
+A
+
+A
+
+A
+
+A
+
+M
+
+M
+
+M
+
+M
+
+M
+
+POLC
+
+UFDS
+
+Cantoni
+
+UFG
+
+UFP
+
+MP
+
+Confederazione
+
+Data di nascita, nazionalità, luogo
+d’origine:
+
+Nome del campo dei dati
+
+Sistema informatizzato di ricerca
+
+POLS
+
+UCS
+
+UIAML
+
+M
+
+M
+
+M
+
+M
+
+A
+
+A
+
+A
+
+A
+
+M
+
+M
+
+M
+
+M
+
+M
+
+PLCi
+
+Comuni
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+PLCo
+
+PLS
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+RE
+
+Estero
+
+IP
+
+172.213.61
+
+UFR
+
+SR
+
+DGD Seco
+
+A
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+A
+
+A
+
+A
+
+A
+
+M
+
+M
+
+Colore occhi, occhiali:
+
+Lingua, parole parlate:
+
+Altri particolari:
+
+Segni del corpo, parte del corpo,
+posizione e descrizione:
+
+Data e motivo della revoca:
+
+Luogo e data di ritrovamento:
+
+d) Entità principale oggetti
+Numero d’oggetto (numero del sistema
+continuo):
+
+Operatore, data e ora di registrazione:
+
+Detentore originale e attivo:
+
+Responsabile mutazione, data e ora di
+mutazione:
+
+Trattamento:
+
+Codice oggetti, data di scadenza:
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
 26
+
+GM
+
+M
+
+M
+
+A
+
+A
+
+A
+
+A
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+POLC
+
+UFDS
+
+Cantoni
+
+UFG
+
+UFP
+
+MP
+
+Confederazione
+
+Colore, lunghezza, tono e pettinatura dei M
+capelli:
+
+Nome del campo dei dati
+
+Sistema informatizzato di ricerca
+
+POLS
+
+UCS
+
+UIAML
+
+M
+
+M
+
+A
+
+A
+
+A
+
+A
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+PLCi
+
+Comuni
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+PLCo
+
+PLS
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+RE
+
+Estero
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+IP
+
+172.213.61
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+A
+
+A
+
+A
+
+Provenienza (nazione, cantone):
+
+Marca, tipo, numero d’identificazione,
+genere del numero:
+
+Incisione/iscrizione:
+
+Grandezza, calibro, materiale, colore
+dell’oggetto:
+
+Contanti (valuta e importo):
+
+Descrizione, opera di, valore, foto:
+
+Numero, genere e colore delle pietre:
+
+Data e motivo della revoca:
+
+Luogo e ora di ritrovamento:
+
+e) Entità principale tracce
+Numero della traccia (numero del
+sistema continuo):
+
+Operatore, data e ora di registrazione:
+
+Detentore originale e attivo:
+
+27
+
+UFR
+
+SR
+
+DGD Seco
+
+GM
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+POLC
+
+UFDS
+
+Cantoni
+
+UFG
+
+UFP
+
+MP
+
+Confederazione
+
+Quantità, indicazione d’oggetto:
+
+Nome del campo dei dati
+
+Sistema informatizzato di ricerca
+
+POLS
+
+UCS
+
+UIAML
+
+A
+
+A
+
+A
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+PLCi
+
+Comuni
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+PLCo
+
+PLS
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+RE
+
+Estero
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+IP
+
+172.213.61
+
+UFR
+
+SR
+
+DGD Seco
+
+A
+
+A
+A
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+A
+
+Genere traccia, quantità:
+
+Genere e luogo di preservazione :
+
+Archiviazione, risultato, riferimento
+suola, AFIS (esistente nel AFIS si o no):
+
+Grandezza, calibro:
+
+Colore, disegno, foto:
+
+Altra descrizione:
+
+Data e motivo della revoca
+
+f) Entità principale dati di vettura
+relativa a l’autore/il danneggiato
+Numero del veicolo (numero del sistema A
+continuo):
+
+A
+
+Codice traccia:
+
+Operatore, data e ora di registrazione:
+
+Detentore originale e attivo:
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+M
+
+Trattemento:
+
+A
+
+A
+
+28
+
+GM
+
+A
+
+A
+
+A
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+A
+
+POLC
+
+UFDS
+
+Cantoni
+
+UFG
+
+UFP
+
+MP
+
+Confederazione
+
+Responsabile mutazione, data e ora di
+mutazione:
+
+Nome del campo dei dati
+
+Sistema informatizzato di ricerca
+
+POLS
+
+UCS
+
+UIAML
+
+A
+
+A
+
+A
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+A
+
+PLCi
+
+Comuni
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+PLCo
+
+PLS
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+RE
+
+Estero
+
+IP
+
+172.213.61
+
+UFR
+
+SR
+
+DGD Seco
+
+A
+A
+A
+
+M
+
+Genere della vettura, marca, tipo, colore: M
+
+M
+
+M
+
+M
+
+M
+
+Codice vettura:
+
+Targa:
+
+Nota:
+
+Data e motivo della revoca:
+
+Luogo e data di ritrovamento:
+
+A
+
+A
+
+A
+
+A
+
+M
+
+Trattamento:
+
+A
+
+A
+
+29
+
+GM
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+A
+
+POLC
+
+UFDS
+
+Cantoni
+
+UFG
+
+UFP
+
+MP
+
+Confederazione
+
+Responsabile mutazione, data e ora di
+mutazione:
+
+Nome del campo dei dati
+
+Sistema informatizzato di ricerca
+
+POLS
+
+UCS
+
+UIAML
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+A
+
+PLCi
+
+Comuni
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+PLCo
+
+PLS
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+RE
+
+Estero
+
+IP
+
+172.213.61
+
+172.213.61
+
+30
 
 Autorità federali
