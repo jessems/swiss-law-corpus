@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Ordinanza del 25 novembre 1998 sull'organizzazione del Governo e dell'Amministrazione (OLOGA)"
 short: "OLOGA"
 lang: "it"
-version: "2000-11-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20001115/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20001115-it-pdf-a.pdf"
+version: "2001-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20010101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20010101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e dell’Amministrazione
 172.010.1
 
 (OLOGA)
-del 25 novembre 1998 (Stato 14 novembre 2000)
+del 25 novembre 1998 (Stato 13 febbraio 2001)
 
 Il Consiglio federale svizzero,
 visti gli articoli 24, 43 e 47 della legge sull’organizzazione del Governo e dell’Amministrazione1 (LOGA),
@@ -824,15 +824,18 @@ Servetschs da parlament
 14
 
 Aggiornato giusta l’art. 17 cpv. 4 dell’O del 14 giu. 1999 (RS 172.216.1), il n. 2 dell’all.
-all'O del 6 dic. 1999 sull’organizzazione del Dipartimento federale dell’ambiente, dei
-trasporti, dell’energia e delle comunicazioni (RS 172.217.1), il n. II 5 dell'all. all'O del
-17 nov. 1999 sull'organizzazione del Dipartimento federale di giustizia e polizia
-(RS 172.213.1), l'art. 18 cpv. 3 dell'O del 13 dic. 1999 sull'organizzazione del DDPS
-(RS 172.214.1), l'art. 19 dell'O del 23 feb. 2000 sulla meteorologia e la climatologia
-(RS 429.11), il n. II dell'O del 28 giu. 2000 (RU 2000 1849), l'art. 19 n. 3 dell'O del
-28 giu. 2000 sull'organizzazione del Dipartimento federale dell'interno (RS 172.212.1) e
-l'art. 13 dell'O del 25 ott. 2000 concernente la promozione dell'immagine della Svizzera
-all'estero (RS 194.11).
+all’O del 6 dic. 1999 sull’organizzazione del Dipartimento federale dell’ambiente, dei
+trasporti, dell’energia e delle comunicazioni (RS 172.217.1), il n. II 5 dell’all. all’O del
+17 nov. 1999 sull’organizzazione del Dipartimento federale di giustizia e polizia
+(RS 172.213.1), l’art. 18 cpv. 3 dell’O del 13 dic. 1999 sull’organizzazione del DDPS
+(RS 172.214.1), l’art. 19 dell’O del 23 feb. 2000 sulla meteorologia e la climatologia
+(RS 429.11), il n. II dell’O del 28 giu. 2000 (RU 2000 1849), l’art. 19 n. 3 dell’O del
+28 giu. 2000 sull’organizzazione del Dipartimento federale dell’interno (RS 172.212.1),
+l’art. 13 dell’O del 25 ott. 2000 concernente la promozione dell’immagine della Svizzera
+all’estero (RS 194.11), l’art. 12 cpv. 2 dell’O del 4 dic. 2000 sul servizio informazioni
+(RS 510.291), il n. II dell’O del 4 dic. 2000 (RU 2001 265) e l’art. 33 n. 1 dell’O dell’11
+dic. 2000 sull’organizzazione del Dipartimento federale delle finanze, in vigore dal 1°
+feb. 2001 (RS 172.215.1).
 
 Organizzazione del Governo e dell’Amministrazione - O
 
@@ -891,7 +894,7 @@ Secretariat general
 Ufficio federale per l’uguaglianza fra donna e uomo
 Eidgenössisches Büro für die Gleichstellung von Frau und Mann
 Bureau fédéral de l’égalité entre femmes et hommes
-Uffizi federal per l'egualitad tranter dunna ed um
+Uffizi federal per l’egualitad tranter dunna ed um
 Ufficio federale della cultura
 Bundesamt für Kultur
 Office fédéral de la culture
@@ -998,10 +1001,10 @@ Ufficio federale delle assicurazioni private
 Bundesamt für Privatversicherungen
 Office fédéral des assurances privées
 Uffizi federal d’assicuranzas privatas
-Ufficio federale di metrologia
-Eidgenössisches Amt für Messwesen
-Office fédéral de métrologie
-Uffizi federal da metrologia
+Ufficio federale di metrologia e d’accreditamento
+Bundesamt für Metrologie und Akkreditierung
+Office fédéral de métrologie et d’accréditation
+Uffizi federal da metrologia e d’accreditaziun
 Ufficio federale dei rifugiati
 Bundesamt für Flüchtlinge
 Office fédéral des réfugiés
@@ -1067,15 +1070,15 @@ Stab general
 Gruppo del personale dell’esercito di stato maggiore generale
 Untergruppe Personelles der Armee des Generalstabes
 Groupe du personnel de l’armée de l’état-major général
-Gruppa dal persunal da l'armada dal stab general
-Gruppo servizio informazioni di Stato maggiore generale
-Untergruppe Nachrichtendienst des Generalstabes
-Groupe des renseignements de l’état-major général
-Gruppa d'infurmaziun dal stab general
+Gruppa dal persunal da l’armada dal stab general
+Servizio informazioni militare di Stato maggiore generale
+Militärischer Nachrichtendienst des Generalstabes
+Renseignement militaire de l’état-major général
+Servetsch d’infurmaziun militar dal stab general
 Gruppo operazioni di Stato maggiore generale
 Untergruppe Operationen des Generalstabes
 Groupe des opérations de l’état-major général
-Gruppa d'operaziuns dal stab general
+Gruppa d’operaziuns dal stab general
 
 20
 
@@ -1094,7 +1097,7 @@ Gruppa da planisaziun dal stab general
 Gruppo dell’aiuto alla condotta di Stato maggiore generale
 Untergruppe Führungsunterstützung des Generalstabes
 Groupe de l’aide au commandement de l’état-major général
-Gruppa d'agid al commando dal stab general
+Gruppa d’agid al commando dal stab general
 Gruppo della sanità di Stato maggiore generale
 Untergruppe Sanität des Generalstabes
 Groupe des affaires sanitaires de l’état-major général
@@ -1102,7 +1105,7 @@ Gruppa da sanitad dal stab general
 Gruppo della dottrina e dell’istruzione operativa
 Untergruppe Doktrin und Operative Schulung
 Groupe de la doctrine et de l’instruction opérative
-Gruppa da doctrina e d'instrucziun operativa
+Gruppa da doctrina e d’instrucziun operativa
 Gruppo promovimento della pace e cooperazione per la sicurezza
 Untergruppe Friedensförderung und Sicherheitskooperation des
 Generalstabes
@@ -1117,7 +1120,7 @@ Truppas terrestras
 Gruppo della condotta dell’istruzione delle Forze terrestri
 Untergruppe Ausbildungsführung des Heeres
 Groupe de la direction de l’instruction des Forces terrestres
-Gruppa da direcziun da l'instrucziun da truppas terrestras
+Gruppa da direcziun da l’instrucziun da truppas terrestras
 Ufficio federale delle intendenze delle Forze terrestri
 Bundesamt für Betriebe des Heeres
 Office fédéral des exploitations des Forces terrestres
@@ -1140,7 +1143,7 @@ Gruppa dal persunal d’instrucziun da truppas terrestras
 Comando del Centro d’istruzione dell’esercito di Lucerna
 Kommando Armee-Ausbildungszentrum Luzern
 Commandement du Centre d’instruction de l’armée à Lucerne
-Commando dal center d'instrucziun da l'armada a Lucerna
+Commando dal center d’instrucziun da l’armada a Lucerna
 Ufficio federale delle truppe da combattimento
 Bundesamt für Kampftruppen
 Office fédéral des armes de combat
@@ -1164,7 +1167,7 @@ Gruppa d’operaziuns d’aviatica militara
 Ufficio federale dell’istruzione delle Forze aeree
 Bundesamt für Ausbildung der Luftwaffe
 Office fédéral de l’instruction des Forces aériennes
-Uffizi federal per l'instrucziun d’aviatica militara
+Uffizi federal per l’instrucziun d’aviatica militara
 Ufficio federale degli esercizi delle Forze aeree
 Bundesamt für Betriebe der Luftwaffe
 Office fédéral des exploitations des Forces aériennes
@@ -1172,11 +1175,11 @@ Uffizi federal per manaschis d’aviatica militara
 Aggruppamento dell’armamento
 Gruppe Rüstung
 Groupement de l’armement
-Gruppa d'armament
+Gruppa d’armament
 Amministrazione centrale dell’aggruppamento dell’armamento
 Zentralverwaltung der Gruppe Rüstung
 Administration centrale du groupement de l’armement
-Administraziun centrala da la gruppa d'armament
+Administraziun centrala da la gruppa d’armament
 
 22
 
@@ -1192,11 +1195,11 @@ Uffizi federal per sistems d’aviatica militara e da commando
 Ufficio federale dei sistemi d’arma e delle munizioni
 Bundesamt für Waffensysteme und Munition
 Office fédéral des systèmes d’armes et des munitions
-Uffizi federal per sistems d'armas e muniziun
+Uffizi federal per sistems d’armas e muniziun
 Ufficio federale del materiale dell’esercito e delle costruzioni
 Bundesamt für Armeematerial und Bauten
 Office fédéral du matériel d’armée et des constructions
-Uffizi federal per material d'armada ed edifizis
+Uffizi federal per material d’armada ed edifizis
 2. Unità dell’Amministrazione federale decentralizzata:
 Nessuna
 
@@ -1206,11 +1209,11 @@ Nessuna
 
 Organizzazione dell’Amministrazione federale
 
-Dipartimento federale delle finanze
 Eidgenössisches Finanzdepartement
 Département fédéral des finances
+Dipartimento federale delle finanze
 Departament federal da finanzas
-1. Unità dell’Amministrazione federale centrale:
+1. Unità amministrative dell’Amministrazione federale centrale:
 Segreteria generale
 Generalsekretariat
 Secrétariat général
@@ -1235,18 +1238,18 @@ Amministrazione federale delle dogane
 Eidgenössische Zollverwaltung
 Administration fédérale des douanes
 Administraziun federala da duana
-Ufficio federale dell’informatica
-Bundesamt für Informatik
-Office fédéral de l’informatique
-Uffizi federal da l'informatica
+Ufficio federale dell’informatica e della telecomunicazione
+Bundesamt für Informatik und Telekommunikation
+Office fédéral de l’informatique et de la télécommunication
+Uffizi federal da l’informatica e dalla telecommunicaziun
 Ufficio federale delle costruzioni e della logistica
 Bundesamt für Bauten und Logistik
 Office fédéral des constructions et de la logistique
 Uffizi federal per edifizis e logistica
-2. Unità dell’Amministrazione federale decentralizzata:
-Regia federale degli alcool
-Eidgenössische Alkoholverwaltung
+2. Unità amministrative dell’Amministrazione federale decentralizzata:
+Regìa federale degli alcool
 Régie fédérale des alcools
+Eidgenössische Alkoholverwaltung
 Administraziun federala d’alcohol
 
 24
@@ -1256,20 +1259,12 @@ Organizzazione del Governo e dell’Amministrazione - O
 172.010.1
 
 Controllo federale delle finanze
-Eidgenössische Finanzkontrolle
 Contrôle fédéral des finances
+Eidgenössische Finanzkontrolle
 Controlla federala da finanzas
-Segreteria delle commissioni delle finanze e della delegazione delle finanze
-delle Camere federali
-Sekretariat der Finanzkommissionen und der Finanzdelegation
-der eidgenössischen Räte
-Secrétariat des commissions des finances et de la délégation des finances
-des Chambres fédérales
-Secretariat da las cumissiuns da finanzas e da la delegaziun da finanzas
-da las chombras federalas
 Commissione federale delle banche
-Eidgenössische Bankenkommission
 Commission fédérale des banques
+Eidgenössische Bankenkommission
 Cumissiun federala da bancas
 
 25
@@ -1281,7 +1276,7 @@ Organizzazione dell’Amministrazione federale
 Dipartimento federale dell’economia
 Eidgenössisches Volkswirtschaftsdepartement
 Département fédéral de l’économie
-Departament federal d'economia
+Departament federal d’economia
 1. Unità dell’Amministrazione federale centrale:
 Segreteria generale
 Generalsekretariat
@@ -1294,7 +1289,7 @@ Surveglianza da pretschs
 Segretariato di Stato dell’economia
 Staatssekretariat für Wirtschaft
 Secrétariat d’Etat à l’économie
-Secretariat da stadi per l'economia
+Secretariat da stadi per l’economia
 Ufficio federale della formazione professionale e della tecnologia
 Bundesamt für Berufsbildung und Technologie
 Office fédéral de la formation professionnelle et de la technologie
@@ -1385,7 +1380,7 @@ Büro für Flugunfalluntersuchungen und Büro für
 Eisenbahnunfalluntersuchungen
 Bureau d’enquête sur les accidents d’aviation et Bureau d’enquête sur les
 accidents ferroviaires
-Biro per examinar accidents d'aviun e biro per examinar accidents da viafier
+Biro per examinar accidents d’aviun e biro per examinar accidents da viafier
 Autorità indipendente di ricorso in materia radiotelevisiva
 Unabhängige Beschwerdeinstanz für Radio und Fernsehen
 Autorité indépendante d’examen des plaintes en matière de radio-télévison
@@ -1393,7 +1388,7 @@ Autoritad independenta da recurs en dumondas da radio e televisiun
 Commissione federale sugli infortuni aeronautici
 Eidgenössische Flugunfallkommission
 Commission fédérale sur les accidents d’aviation
-Cumissiun federala davart accidents d'aviun
+Cumissiun federala davart accidents d’aviun
 Commissione federale delle comunicazioni
 Eidgenössische Kommunikationskommission
 Commission fédérale de la communication
