@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/517_517_517"
 title: "Verordnung vom 29. Februar 1988 über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Jagdverordnung, JSV)"
 short: "JSV"
 lang: "de"
-version: "2000-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/517_517_517/20000501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-517_517_517-20000501-de-pdf-a.pdf"
+version: "2001-04-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/517_517_517/20010415/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-517_517_517-20010415-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ wildlebender Säugetiere und Vögel
 922.01
 
 (Jagdverordnung, JSV)
-vom 29. Februar 1988 (Stand am 25. April 2000)
+vom 29. Februar 1988 (Stand am 10. April 2001)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 24 des Bundesgesetzes vom 20. Juni 19861
@@ -68,7 +68,7 @@ AS 1988 517
 1
 SR 922.0
 2
-[AS 1973 107. AS 1998 794 art. 44]. Siehe heute das BG vom 13. Dez. 1996
+[AS 1973 107. AS 1998 794 Art. 44]. Siehe heute das BG vom 13. Dez. 1996
 (SR 514.51).
 
 1
@@ -165,9 +165,10 @@ Art. 4
 
 Regulierung von Beständen geschützter Arten
 
-1 Mit Bewilligung des Bundesamtes können die Kantone befristete Massnahmen zur
+1 Mit vorheriger Zustimmung des Bundesamtes können die Kantone befristete Mass-
 
-Regulierung geschützter Tierarten treffen, wenn Tiere einer bestimmten Art:
+nahmen zur Regulierung geschützter Tierarten treffen, wenn Tiere einer bestimmten
+Art:6
 a.
 
 ihren Lebensraum beeinträchtigen;
@@ -188,7 +189,7 @@ e.
 
 Tierseuchen verbreiten.
 
-2 Die Kantone geben dem Bundesamt im Gesuch an:
+2 Die Kantone geben dem Bundesamt in ihrem Antrag an:7
 
 a.
 
@@ -223,6 +224,10 @@ ren lassen.
 3 Wer ein Tier der folgenden geschützten Arten präparieren will, muss dies der Jagd-
 
 verwaltung des Kantons melden, aus dem das Tier stammt:
+
+6
+7
+
 a.
 
 alle geschützten Säugetiere;
@@ -247,6 +252,15 @@ f.
 
 alle Taggreifvögel;
 
+Fassung gemäss Ziff. I der V vom 28. März 2001 (AS 2001 1005).
+Fassung gemäss Ziff. I der V vom 28. März 2001 (AS 2001 1005).
+
+3
+
+922.01
+
+Jagd
+
 g.
 
 Wachtelkönig, Grosser Brachvogel, Bekassine;
@@ -259,13 +273,7 @@ i.
 
 Ziegenmelker, Eisvogel, Wiedehopf;
 
-3
-
-922.01
-
 k.
-
-Jagd
 
 Seidenschwanz, Blaumerle, Mauerläufer, Raubwürger, Rotkopfwürger.
 
@@ -303,7 +311,7 @@ Handel mit geschützten Tieren
 
 Ausgenommen sind Tiere, die in Gefangenschaft geboren wurden und für die eine
 Zuchtbestätigung vorliegt, oder die entsprechend gekennzeichnet sind, sowie Steinböcke, die gemäss Artikel 4 Absatz 4 gefangen wurden.
-2 Die Bestimmungen der Artenschutzverordnung vom 19. August 19816 über Ein-,
+2 Die Bestimmungen der Artenschutzverordnung vom 19. August 19818 über Ein-,
 Durch- und Ausfuhr bleiben vorbehalten.
 
 Art. 8
@@ -322,24 +330,14 @@ Sylvilagus spec.
 Tamias sibiricus
 Ondatra zibethicus
 Myocastor coypus
-Nyctereutes procyonoides
-Procyon loto
-Cervus dama
-Cervus nippon
-Odocoileus virginianus
 
 Wildkaninchen
 nordamerikanisches Baumwollschwanzkaninchen
 Streifenhörnchen
 Bisamratte
 Nutria
-Marderhund
-Waschbär
-Damhirsch
-Sikahirsch
-Weisswedelhirsch
 
-6
+8
 
 4
 
@@ -353,10 +351,20 @@ Lateinisch
 
 Deutsch
 
+Nyctereutes procyonoides
+Procyon lotor
+Cervus dama
+Cervus nippon
+Odocoileus virginianus
 Ovis ammon musimon
 Alectoris chukar
 Alectoris rufa
 
+Marderhund
+Waschbär
+Damhirsch
+Sikahirsch
+Weisswedelhirsch
 Mufflon
 Chukar-Steinhuhn
 Rothuhn
@@ -398,21 +406,17 @@ und Haussperlinge, Stare, Wacholderdrosseln und Amseln.
 2 Die Kantone bezeichnen die zulässigen Hilfsmittel und legen fest, wer in welchem
 
 Gebiet und in welchem Zeitraum Selbsthilfemassnahmen ergreifen darf.
-Art. 10
+Art. 109
 
 Entschädigung und Schadenverhütung
 
-1 Der Bund leistet den Kantonen 80 Prozent an die Entschädigungskosten von Schä-
+1 Der Bund leistet den Kantonen an die Entschädigung von Wildschäden die folgen-
 
-den, die von Luchsen, Bibern, Fischottern, Adlern, Bären und Wölfen verursacht
-werden.7
-2 Die Kantone ermitteln Höhe und Verursacher des Schadens.
-3 Der Bund leistet die Abgeltung nur, wenn der Kanton die Restkosten übernimmt.
+den Abgeltungen:
 
-7
+9
 
-Fassung gemäss Art. 20 Ziff. 1 der Sömmerungsbeitragsverordnung vom 29. März 2000,
-in Kraft seit 1. Mai 2000 (SR 910.133).
+Fassung gemäss Ziff. I der V vom 28. März 2001 (AS 2001 1005).
 
 5
 
@@ -420,13 +424,26 @@ in Kraft seit 1. Mai 2000 (SR 910.133).
 
 Jagd
 
-3bis Der Bund kann Verhütungsmassnahmen wie den Einsatz von Hirten oder Schutzhunden in Regionen mit Grossraubtieren finanziell unterstützen.8
-4 Das Bundesamt kann bewilligen, dass Luchse, Biber, Fischotter, Adler, Bären und
-Wölfe, die untragbare Schäden verursachen, ausnahmsweise abgeschossen oder eingefangen werden.9
-5 Das Bundesamt erstellt Konzepte für die Tierarten nach Absatz 1. Sie enthalten
+a.
 
-namentlich Grundsätze über den Schutz, den Abschuss oder Fang, die Verhütung
-und Ermittlung von Schäden sowie die Entschädigung von Verhütungsmassnahmen.10
+80 Prozent der Kosten von Schäden, die von Luchsen, Bären und Wölfen
+verursacht werden;
+
+b.
+
+50 Prozent der Kosten von Schäden, die von Bibern, Fischottern und Adlern
+verursacht werden.
+
+2 Die Kantone ermitteln die Höhe und die Verursacher des Wildschadens.
+3 Der Bund leistet die Abgeltung nur, wenn der Kanton die Restkosten übernimmt.
+4 Der Bund kann Massnahmen fördern, die in regionalen Projekten getroffen werden,
+
+um Wildschäden durch Luchse, Bären oder Wölfe zu verhüten.
+5 Das Bundesamt kann bewilligen, dass Luchse, Biber, Fischotter, Adler, Bären und
+
+Wölfe, die untragbare Schäden verursachen, ausnahmsweise abgeschossen oder eingefangen werden. Vorbehalten ist Artikel 21 Absatz 3.
+6 Das Bundesamt erstellt Konzepte für die Tierarten nach Absatz 1. Sie enthalten namentlich Grundsätze über den Schutz, den Abschuss oder Fang, die Verhütung und
+Ermittlung von Schäden sowie die Entschädigung von Verhütungsmassnahmen.
 
 4. Abschnitt: Forschung
 Art. 11
@@ -465,18 +482,7 @@ bewilligen, sofern sie wissenschaftlichen Zwecken, der Jagdplanung oder der Erha
 nach Anhören der Kantone bewilligen, sofern sie wissenschaftlichen Zwecken oder
 der Erhaltung der Artenvielfalt dienen.
 
-8
-9
-10
-
 6
-
-Eingefügt durch Art. 20 Ziff. 1 der Sömmerungsbeitragsverordnung vom 29. März 2000,
-in Kraft seit 1. Mai 2000 (SR 910.133).
-Fassung gemäss Ziff. I der V vom 26. Juni 1996, in Kraft seit 1. Aug. 1996
-(AS 1996 2153).
-Eingefügt durch Ziff. I der V vom 26. Juni 1996, in Kraft seit 1. Aug. 1996
-(AS 1996 2153).
 
 922.01
 
@@ -501,13 +507,13 @@ Art. 15
 Vollzug des Gesetzes durch die Kantone
 
 Die Kantone erlassen die Ausführungsbestimmungen innert fünf Jahren nach Inkrafttreten des Gesetzes.
-Art. 15a11
+Art. 15a10
 
 Vollzug des Gesetzes durch den Bund
 
 Wenden Bundesbehörden andere Bundesgesetze oder völkerrechtliche Vereinbarungen oder Beschlüsse an, die Gegenstände dieser Verordnung betreffen, so vollziehen
 sie dabei auch diese Verordnung. Sie hören vor ihrem Entscheid die Kantone an. Für
-die Mitwirkung des Bundesamtes gelten die Artikel 62a und 62b des Regierungsund Verwaltungsorganisationsgesetzes vom 21. März 199712.
+die Mitwirkung des Bundesamtes gelten die Artikel 62a und 62b des Regierungsund Verwaltungsorganisationsgesetzes vom 21. März 199711.
 Art. 16
 
 Eidgenössische Jagdstatistik
@@ -521,8 +527,8 @@ Mittel.
 
 Art stark zu- oder abnimmt, von den Kantonen weitere statistische Unterlagen verlangen und Richtlinien über die Erhebung der Bestände erlassen. Es hört die Kantone vorher an.
 
+10
 11
-12
 
 Eingefügt durch Ziff. II 19 der V vom 2. Feb. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
 SR 172.010
@@ -541,25 +547,25 @@ Das Bundesamt stellt den Kantonen jährlich eine Liste der Personen zu, denen di
 Jagdberechtigung nach Artikel 20 Absatz 1 des Gesetzes entzogen worden ist.
 Art. 18
 
-Bundesamt13
+Bundesamt12
 
 1 Das Bundesamt hat die Aufsicht über den Vollzug des Gesetzes.
 2 Es erlässt die Verfügungen nach den Artikeln 10 Absätze 1 und 3 sowie 11 Ab-
 
-satz 1.14
+satz 1.13
 
 7. Abschnitt: Schlussbestimmungen
 Art. 19
 
 Aufhebung bisherigen Rechts
 
-Die Vollziehungsverordnung vom 7. Juni 197115 zum Bundesgesetz über Jagd und
+Die Vollziehungsverordnung vom 7. Juni 197114 zum Bundesgesetz über Jagd und
 Vogelschutz wird aufgehoben.
 Art. 20
 
 Änderung bisherigen Rechts
 
-1. Die Artenschutzverordnung vom 19. August 198116 wird wie folgt geändert:
+1. Die Artenschutzverordnung vom 19. August 198115 wird wie folgt geändert:
 Ingress, dritte Zeile
 ...
 Art. 1 Abs. 1 Einleitung und Bst. c. sowie Abs. 2
@@ -571,10 +577,10 @@ Art. 7
 Art. 7a
 ...
 
+12
 13
 14
 15
-16
 
 8
 
@@ -587,8 +593,8 @@ SR 453. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 
 Verordnung
 
-2. ...17
-3. Die Verordnung vom 19. August 198118 über die eidgenössischen Jagdbanngebiete wird wie folgt geändert:
+2. ...16
+3. Die Verordnung vom 19. August 198117 über die eidgenössischen Jagdbanngebiete wird wie folgt geändert:
 Art. 1 Abs. 2
 ...
 Art. 21
@@ -614,7 +620,12 @@ d.
 
 die eidgenössischen Grenzwächter, soweit die Mitwirkung ohne Beeinträchtigung ihrer übrigen dienstlichen Aufgaben möglich ist.
 
-2 Das Rebhuhn darf bis zum 1. April 2008 nicht gejagt werden.19
+2 Das Rebhuhn darf bis zum 1. April 2008 nicht gejagt werden.18
+
+3 Bis zum Inkrafttreten der entsprechenden Anpassung des Jagdgesetzes vom
+20. Juni 198619, längstens aber bis zum 31. Dezember 2003, können versuchsweise
+die Kantone die Massnahmen nach Artikel 10 Absatz 5 für Luchse, Bären und Wölfe
+bewilligen; sie teilen die Bewilligungen dem Bundesamt mit und führen in Zusammenarbeit mit diesem eine Erfolgskontrolle durch.20
 
 Art. 22
 
@@ -622,15 +633,19 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. April 1988 in Kraft.
 
+16
 17
 18
 19
+20
 
 Aufgehoben durch Art. 6 Abs. 2 der V vom 1. Nov. 1989 über die Mitteilung kantonaler
 Strafentscheide [AS 1989 2328].
 [AS 1981 1452, 1986 1440. AS 1991 2304 Art. 18]
 Eingefügt durch Ziff. I der V vom 15. Dez. 1997, in Kraft seit 1. April 1998
 (AS 1998 708).
+SR 922.0
+Eingefügt durch Ziff. I der V vom 28. März 2001 (AS 2001 1005).
 
 9
 
