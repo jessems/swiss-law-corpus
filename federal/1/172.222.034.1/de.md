@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/340"
 title: "Verordnung vom 25. April 2001 über die Versicherung im Kernplan der Pensionskasse des Bundes (PKBV 1)"
 short: "PKBV 1"
 lang: "de"
-version: "2003-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/340/20030601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-340-20030601-de-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/340/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-340-20050101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ der Pensionskasse des Bundes
 172.222.034.1
 
 (PKBV 1)
-vom 25. April 2001 (Stand am 3. Juni 2003)
+vom 25. April 2001 (Stand am 21. Dezember 2004)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 20 des Bundesgesetzes vom 23. Juni 20001
@@ -46,8 +46,8 @@ Hinterlassenen- und Invalidenvorsorge;
 EFD
 Eidgenössisches Finanzdepartement;
 FZG
-Bundesgesetz vom 17. Dezember 19935 über die Freizügigkeit in
-der beruflichen Alters-, Hinterlassenen- und Invalidenvorsorge;
+Bundesgesetz vom 17. Dezember 19935 über die Freizügigkeit in der
+beruflichen Alters-, Hinterlassenen- und Invalidenvorsorge;
 FZV
 Verordnung vom 3. Oktober 19946 über die Freizügigkeit in der
 beruflichen Alters-, Hinterlassenen- und Invalidenvorsorge;
@@ -129,10 +129,33 @@ Datenschutz und Datensicherheit
 1 Zum Schutz und zur Sicherheit der Personendaten, die PUBLICA für die Durch-
 
 führung der beruflichen Vorsorge bearbeitet, gelten die Bestimmungen des Bundesgesetzes vom 19. Juni 199213 über den Datenschutz.
-2 PUBLICA meldet ihre Datensammlungen beim Eidgenössischen Datenschutzbe-
+2 PUBLICA
 
-auftragten zur Registrierung an.
+meldet ihre Datensammlungen beim Eidgenössischen Datenschutzbeauftragten zur Registrierung an.
+
+9
+10
+11
+12
+
+13
+
+2
+
+SR 832.20
+SR 831.411
+SR 210
+[AS 1983 1641, 1989 238, 1993 837, 1994 295, 1995 586 3865, 2003 1119.
+AS 2003 4587 Art. 4]. Siehe heute: die V vom 19. Nov. 2003 betreffend die Überführung
+der Ruhegehaltsordnung der vor 1995 gewählten ETH-Professorinnen und -Professoren in
+die Pensionskasse des Bundes Publica (SR 414.146).
+SR 235.1
+
+Versicherung im Kernplan der Pensionskasse
+
 Art. 6
+
+172.222.034.1
 
 Vorsorgepläne
 
@@ -140,36 +163,19 @@ Vorsorgepläne
 
 a.
 
-9
-10
-11
-12
-13
-
-2
-
-den Kernplan, der die obligatorische Versicherung gemäss BVG und die
-versicherten Verdienste bis zum Zweifachen des oberen Grenzbetrages von
-
-SR 832.20
-SR 831.411
-SR 210
-SR 414.142
-SR 235.1
-
-Versicherung im Kernplan der Pensionskasse
-
-172.222.034.1
-
+den Kernplan, der die obligatorische Versicherung gemäss BVG und die versicherten Verdienste bis zum Zweifachen des oberen Grenzbetrages von
 Artikel 8 Absatz 1 BVG umfasst. Der Kernplan wird im Leistungsprimat
 geführt;
+
 b.
 
 den Ergänzungsplan, in den angestellte Personen aufgenommen werden, die
-die Voraussetzungen der Versicherung für den Kernplan nicht erfüllen, sowie die vom Arbeitgeber definierten variablen Lohnbestandteile und diejenigen Teile der versicherten Verdienste, die das Zweifache des oberen
+die Voraussetzungen der Versicherung für den Kernplan nicht erfüllen,
+sowie die vom Arbeitgeber definierten variablen Lohnbestandteile und diejenigen Teile der versicherten Verdienste, die das Zweifache des oberen
 Grenzbetrages von Artikel 8 Absatz 1 BVG übersteigen. Der Ergänzungsplan wird im Beitragsprimat geführt.
 
 2 Die Zuteilung der zu versichernden angestellten Personen zu den Vorsorgeplänen
+
 erfolgt durch die Arbeitgeber aufgrund der in den Plänen definierten Kriterien für
 die Voraussetzungen der Versicherung.
 3 Die nachfolgenden Bestimmungen gelten für den Kernplan.
@@ -208,6 +214,12 @@ a.
 
 für die ein befristetes Arbeitsverhältnis von höchstens drei Monaten begründet wurde; wird der Arbeitsvertrag verlängert, so beginnt die Versicherungspflicht in dem Zeitpunkt, in dem die Verlängerung vereinbart wurde.
 
+3
+
+172.222.034.1
+
+Bundespersonal
+
 b.
 
 die nebenberuflich tätig sind und bereits für eine hauptberufliche Erwerbstätigkeit obligatorisch versichert sind oder im Hauptberuf eine selbständige
@@ -217,16 +229,10 @@ c.
 
 die im Sinne des IVG zu mindestens zwei Dritteln invalid sind;
 
-3
-
-172.222.034.1
-
-Bundespersonal
-
 d.
 
-die als Lokalpersonal im Ausland als nicht versetzbares Personal des Eidgenössischen Departementes für auswärtige Angelegenheiten (EDA) tätig sind
-und für die das EDA gegenüber der AHV nicht beitragspflichtig ist;
+die als Lokalpersonal im Ausland als nicht versetzbares Personal des Eidgenössischen Departementes für auswärtige Angelegenheiten (EDA) tätig
+sind und für die das EDA gegenüber der AHV nicht beitragspflichtig ist;
 
 e.
 
@@ -239,30 +245,15 @@ Beginn und Ende der Versicherung bei PUBLICA
 1 Die Versicherung beginnt mit dem Antritt des Arbeitsverhältnisses, jedoch frühes-
 
 tens am 1. Januar nach Vollendung des 17. Altersjahres.
-2 Die Versicherung endet mit der Auflösung des Arbeitsverhältnisses, sofern zu die-
+2 Die Versicherung endet mit der Auflösung des Arbeitsverhältnisses, sofern zu
 
-sem Zeitpunkt kein Anspruch auf Alters-, Invaliden- oder Hinterlassenenleistungen
-fällig wird.
+diesem Zeitpunkt kein Anspruch auf Alters-, Invaliden- oder Hinterlassenenleistungen fällig wird.
 3 Für die Risiken Tod und Invalidität bleibt die versicherte Person während eines
 
 Monats nach Auflösung des Arbeitsverhältnisses bei PUBLICA versichert. Wird
 vorher ein neues Vorsorgeverhältnis begründet, so ist die neue Vorsorgeeinrichtung
 zuständig.
-Art. 10
-
-Freiwillige Versicherung
-
-1 Eine versicherte Person, die während mindestens 15 Jahren ununterbrochen bei
-
-PUBLICA beitragspflichtig war und über 50 Jahre alt ist, kann bei der Auflösung
-des Arbeitsverhältnisses die Versicherung im Kernplan mit unverändertem versicherten Verdienst beibehalten.
-2 Die Beiträge richten sich nach Artikel 17 Absatz 3.
-3 Kommt die freiwillig versicherte Person vor dem vollendeten 60. Altersjahr mit
-drei Monatsbeiträgen (Art. 17) in Rückstand, so erfolgt ein Ausschluss mit der Abgeltung der Austrittsleistung gemäss dieser Verordnung. Kommt die freiwillig versicherte Person nach dem vollendeten 60. Altersjahr mit drei Monatsbeiträgen in
-Rückstand, so erhält sie eine Altersrente auf der Basis der erworbenen Rente. Allfällig noch ausstehende Beiträge werden verrechnet.
-4 Die freiwillig versicherten Personen bilden für die Berechnung der Verwaltungs-
-
-kosten ein eigenes Vorsorgewerk. Die Statuten bestimmen das Nähere.
+Art. 1014
 
 3. Kapitel: Bemessungsgrundlagen
 Art. 11
@@ -272,20 +263,27 @@ Massgebender Jahreslohn
 1 Die Arbeitgeber teilen PUBLICA die für die Versicherung massgebenden Jahres-
 
 löhne der versicherten Personen mit.
-2 Die für die Ermittlung des massgebenden Jahreslohnes ausschlaggebenden Kriterien sind für jede Kategorie von versicherten Personen nach einheitlichen Grundsätzen unter Beachtung der Bestimmungen des BVG und seiner Ausführungsbestimmungen festzulegen.
+2 Die für die Ermittlung des massgebenden Jahreslohnes ausschlaggebenden Krite-
 
-4
-
-Versicherung im Kernplan der Pensionskasse
-
-172.222.034.1
-
+rien sind für jede Kategorie von versicherten Personen nach einheitlichen Grundsätzen unter Beachtung der Bestimmungen des BVG und seiner Ausführungsbestimmungen festzulegen.
 3 Bei Sozialplänen kann der Jahreslohn zwecks Aufrechterhaltung des Vorsorge-
 
 schutzes in der ursprünglichen Höhe beibehalten werden. Der Arbeitgeber ist für die
 korrekte Festlegung des beibehaltenen Jahreslohnes und die Meldung an PUBLICA
 verantwortlich.
+
+14
+
+4
+
+Aufgehoben durch Ziff. I der V vom 24. Nov. 2004, mit Wirkung seit 1. Jan. 2005
+(AS 2004 5011).
+
+Versicherung im Kernplan der Pensionskasse
+
 Art. 12
+
+172.222.034.1
 
 Meldepflichten des Arbeitgebers
 
@@ -303,20 +301,25 @@ Art. 13
 
 Versicherter Verdienst
 
-1 Der versicherte Verdienst entspricht dem massgebenden Jahreslohn abzüglich dem
+1 Der versicherte Verdienst entspricht dem massgebenden Jahreslohn, vermindert
 
-unteren Grenzbetrag nach Artikel 8 Absatz 1 BVG (Koordinationsbetrag).
+um den Koordinationsbetrag. Dieser beträgt 25 320 Franken. Der Koordinationsbetrag entspricht dem unteren Grenzbetrag nach Artikel 8 Absatz 1 BVG, wenn dieser
+den Betrag von 25 320 Franken übersteigt.15
+1bis AHV-pflichtige Lohnbestandteile, die dem Zweck des gesamten oder teilweisen
+Teuerungsausgleiches dienen, aber nur als einmalige Zulage und nur gelegentlich
+ausgerichtet werden, werden nicht dem massgebenden Jahreslohn zugerechnet.16
 2 Der versicherte Verdienst entspricht höchstens dem Zweifachen des oberen Grenz-
 
 betrages, mindestens aber einem Achtel des unteren Grenzbetrages von Artikel 8
 Absatz 1 BVG.
 3 Sinkt der Jahresverdienst, wird in dem Ausmass, in welchem der Beschäftigungs-
 
-grad gleich bleibt, wie im Freizügigkeitsfall verfahren.14 Auf diese Weise frei werdende Austrittsleistungen werden dem Sondersparkonto gutgeschrieben.
+grad gleich bleibt, wie im Freizügigkeitsfall verfahren.17 Auf diese Weise frei werdende Austrittsleistungen werden dem Sondersparkonto gutgeschrieben.
 4 Der versicherte Verdienst wird nicht herabgesetzt, wenn er nur auf Grund einer
 
 Erhöhung des Koordinationsbetrages reduziert werden müsste. Der entsprechende
-Betrag wird jedoch bei einer späteren Erhöhung des versicherten Verdienstes kompensiert.
+Betrag wird jedoch bei einer späteren Erhöhung des versicherten Verdienstes
+kompensiert.
 Art. 14
 
 Teilzeitbeschäftigung; durchschnittlicher Beschäftigungsgrad
@@ -327,11 +330,14 @@ dem jährlichen massgebenden Jahreslohn berechnet, der bei einem Beschäftigungs
 2 Die Beiträge bestimmen sich nach dem versicherten Verdienst nach Absatz 1 und
 
 werden entsprechend dem aktuellen Beschäftigungsgrad festgelegt.
-3 Die versicherten Leistungen bestimmen sich nach dem versicherten Verdienst nach
+15
+16
+17
 
-Absatz 1 und werden entsprechend dem durchschnittlichen Beschäftigungsgrad festgelegt.
-14
-
+Fassung gemäss Ziff. I der V vom 24. Nov. 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 5011).
+Eingefügt durch Ziff. I der V vom 24. Nov. 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 5011).
 Fassung gemäss Ziff. I der V vom 14. Mai 2003 (AS 2003 1290).
 
 5
@@ -340,14 +346,25 @@ Fassung gemäss Ziff. I der V vom 14. Mai 2003 (AS 2003 1290).
 
 Bundespersonal
 
-4 Der durchschnittliche Beschäftigungsgrad bestimmt sich, indem der jeweilige Beschäftigungsgrad im Verhältnis seiner Geltungsdauer zu den geleisteten Versicherungsjahren angerechnet wird. Die versicherte Person kann durch Leistung einer
+3 Die versicherten Leistungen bestimmen sich nach dem versicherten Verdienst nach
+
+Absatz 1 und werden entsprechend dem durchschnittlichen Beschäftigungsgrad
+festgelegt.
+4 Der
+
+durchschnittliche Beschäftigungsgrad bestimmt sich, indem der jeweilige
+Beschäftigungsgrad im Verhältnis seiner Geltungsdauer zu den geleisteten Versicherungsjahren angerechnet wird. Die versicherte Person kann durch Leistung einer
 Einkaufssumme nach Artikel 20 Absatz 6 den durchschnittlichen Beschäftigungsgrad bis zur Höhe des aktuellen Beschäftigungsgrades im Zeitpunkt des Einkaufs
 anheben.
-5 Für die Berechnung der im Leistungsausweis aufgeführten anwartschaftlichen Lei-
 
-stungen ist der projizierte Beschäftigungsgrad massgebend. Dieser wird für die geleisteten Versicherungsjahre aus dem durchschnittlichen und für die künftigen aus
+5 Für
+
+die Berechnung der im Leistungsausweis aufgeführten anwartschaftlichen
+Leistungen ist der projizierte Beschäftigungsgrad massgebend. Dieser wird für die
+geleisteten Versicherungsjahre aus dem durchschnittlichen und für die künftigen aus
 dem aktuellen Beschäftigungsgrad ermittelt. Für die künftigen Versicherungsjahre
-werden die für die volle Versicherungsdauer von 40 Jahren noch fehlenden, höchstens aber die bis zum 65. Altersjahr noch möglichen Versicherungsjahre berücksichtigt.15
+werden die für die volle Versicherungsdauer von 40 Jahren noch fehlenden, höchstens aber die bis zum 65. Altersjahr noch möglichen Versicherungsjahre berücksichtigt.18
+
 Art. 15
 
 Versicherungsjahre
@@ -361,6 +378,7 @@ Versicherungsjahre. Teile der Austrittsleistung, die zwecks Wohneigentumsförder
 
 Todesfall und bei Invalidität gilt als Versicherungszeit auch die bis zum
 65. Altersjahr aufgerechnete Zeit.
+
 3 Angebrochene Monate werden aufgerundet.
 
 Art. 16
@@ -371,16 +389,13 @@ Urlaub
 
 rung ohne gegenteilige Mitteilung des Arbeitgebers, mindestens aber während zwei
 Monaten unverändert.
-2 Sofern der Urlaub gemeldet wird, entrichtet die versicherte Person nebst ihren Beiträgen auch jene des Arbeitgebers. Falls der Arbeitnehmer keine Beitragszahlungen
+2 Sofern der Urlaub gemeldet wird, entrichtet die versicherte Person nebst ihren Bei-
+
+trägen auch jene des Arbeitgebers. Falls der Arbeitnehmer keine Beitragszahlungen
 vornehmen will, wird eine Austrittsabrechnung erstellt. Der so berechnete Betrag
 wird bis zum Ende des Urlaubes dem Sondersparkonto gutgeschrieben und verzinst.
-3 Die versicherte Person kann die Versicherung während des Urlaubes nur für die
 
-Risiken Tod und Invalidität weiterführen. Die darauf entfallende Risikoprämie ist
-am Ende des Urlaubes von der versicherten Person zu bezahlen.
-4 Angebrochene Monate werden aufgerundet.
-
-15
+18
 
 6
 
@@ -390,6 +405,11 @@ Fassung gemäss Ziff. I der V vom 26. Juni 2002, in Kraft seit 1. Aug. 2002
 Versicherung im Kernplan der Pensionskasse
 
 172.222.034.1
+
+3 Die versicherte Person kann die Versicherung während des Urlaubes nur für die
+Risiken Tod und Invalidität weiterführen. Die darauf entfallende Risikoprämie ist
+am Ende des Urlaubes von der versicherten Person zu bezahlen.
+4 Angebrochene Monate werden aufgerundet.
 
 4. Kapitel: Beiträge und Einkauf
 Art. 17
@@ -401,6 +421,7 @@ Wiederkehrende Beiträge
 wiederkehrende Beitrag wird ab dem Monatsersten nach vollendetem 22.
 Altersjahr erhoben. Er wird je zur Hälfte von den versicherten Personen und vom
 Arbeitgeber getragen und ist nach Alter gestaffelt. Die Änderung in der Beitragsklasse erfolgt jeweils am Monatsersten nach Erreichen des entsprechenden Alters.
+
 Altersklassen
 
 Beitrag in Prozenten des versicherten Verdienstes
@@ -416,21 +437,21 @@ Beitrag in Prozenten des versicherten Verdienstes
 18,0
 
 2 Für versicherte Personen ab dem 17. Altersjahr gemäss Artikel 7 Absatz 1 beträgt
+
 der wiederkehrende Risikobeitrag bis zum vollendeten 22. Altersjahr 1 Prozent des
 versicherten Verdienstes. Er wird je zur Hälfte von der versicherten Person und vom
 Arbeitgeber übernommen.
-3 Versicherte Personen, die nach Auflösung ihres Arbeitsverhältnisses die Versiche-
+3 ...19
 
-rung nach Artikel 10 freiwillig weiterführen, entrichten neben ihren Beiträgen auch
-die des Arbeitgebers.
 Art. 18
 
 Verdiensterhöhungsbeiträge
 
-1 Die versicherten Personen entrichten bei jeder Erhöhung des versicherten Verdien-
+1 Die versicherten Personen entrichten bei jeder Erhöhung des versicherten Ver-
 
-stes, welche ab dem Monatsersten nach vollendetem 22. Altersjahr erfolgt, in dem
-Ausmass, in welchem der Beschäftigungsgrad gleich bleibt, einen einmaligen Verdiensterhöhungsbeitrag.16 Dieser Betrag entspricht folgendem, altersabhängigen
+dienstes, welche ab dem Monatsersten nach vollendetem 22. Altersjahr erfolgt, in
+dem Ausmass, in welchem der Beschäftigungsgrad gleich bleibt, einen einmaligen
+Verdiensterhöhungsbeitrag.20 Dieser Betrag entspricht folgendem, altersabhängigen
 Prozentsatz der Erhöhung des versicherten Verdienstes:
 Alter der versicherten Person
 im Zeitpunkt der Erhöhung
@@ -448,14 +469,11 @@ des versicherten Verdienstes
 70
 85
 
-2 Die Änderung in der Beitragsklasse erfolgt jeweils am Monatsersten nach Errei-
+19
+20
 
-chen des entsprechenden Alters.
-3 Bei Erhöhung des versicherten Verdienstes übernimmt der Arbeitgeber die Diffe-
-
-renz zwischen der erforderlichen Erhöhung des Deckungskapitals und dem Verdiensterhöhungsbeitrag der versicherten Person, soweit diese nicht durch dafür zur
-16
-
+Aufgehoben durch Ziff. I der V vom 24. Nov. 2004, mit Wirkung seit 1. Jan. 2005
+(AS 2004 5011).
 Fassung gemäss Ziff. I der V vom 14. Mai 2003 (AS 2003 1290).
 
 7
@@ -464,6 +482,12 @@ Fassung gemäss Ziff. I der V vom 14. Mai 2003 (AS 2003 1290).
 
 Bundespersonal
 
+2 Die Änderung in der Beitragsklasse erfolgt jeweils am Monatsersten nach Errei-
+
+chen des entsprechenden Alters.
+3 Bei Erhöhung des versicherten Verdienstes übernimmt der Arbeitgeber die Diffe-
+
+renz zwischen der erforderlichen Erhöhung des Deckungskapitals und dem Verdiensterhöhungsbeitrag der versicherten Person, soweit diese nicht durch dafür zur
 Verfügung stehende Mittel finanziert werden kann. Der Beitrag des Arbeitgebers
 muss mindestens so hoch sein wie die gesamten Beiträge aller seiner versicherten
 Personen.
@@ -475,8 +499,10 @@ Beitragszahlung
 
 Sie werden monatlich überwiesen.
 2 Den versicherten Personen werden deren Beiträge auf zwölf Monate verteilt und
+
 durch den Arbeitgeber vom Lohn abgezogen.
 3 Erfolgt der Eintritt der versicherten Person vor dem 15. des Monats, so wird der
+
 ganze Monatsbeitrag fakturiert. Erfolgt der Eintritt der versicherten Person am
 15. des Monats oder später, so sind die Beiträge ab dem Folgemonat geschuldet. Für
 den Austritt gilt die Regelung sinngemäss.
@@ -493,6 +519,7 @@ Einkauf in die Pensionskasse
 werden. Sie werden für den Einkauf von Versicherungsjahren verwendet. PUBLICA
 unterbreitet der versicherten Person beim Eintritt eine Einkaufsofferte.
 2 Die Einkaufssumme wird aufgrund des versicherten Verdienstes und des Alters bei
+
 Überweisung des Betrages definitiv festgesetzt. Sie beträgt pro Versicherungsjahr
 1,5 Prozent des beim Eintritt versicherten Verdienstes, multipliziert mit demjenigen
 Faktor im Anhang 1, welcher dem Alter der versicherten Person im Zeitpunkt der
@@ -503,28 +530,31 @@ vollendeten 62. Altersjahr höchstens 40 Versicherungsjahre erreicht werden.
 über die Anzahl der Versicherungsjahre, die mit der überwiesenen Austrittsleistung
 eingekauft werden können, sowie die maximal mögliche Einkaufssumme.
 4 Übersteigt die von der früheren Vorsorgeeinrichtung überwiesene Austrittsleistung
+
 die Kosten des Einkaufs sämtlicher Versicherungsleistungen, so wird der überschiessende Teil auf einem Sondersparkonto von PUBLICA gutgeschrieben oder auf
 Antrag der versicherten Person in einer anderen zulässigen Form zur Erhaltung des
 Vorsorgeschutzes gemäss Freizügigkeitsgesetz verwendet. Sowohl Austrittsleistung
 als auch persönliche Einlagen werden zwingend zuerst für den Einkauf gemäss
 Kernplan verwendet.
-5 Wird keine Austrittsleistung an PUBLICA überwiesen oder ist der von der früheren Vorsorgeeinrichtung überwiesene Betrag ungenügend für den Einkauf sämtlicher Versicherungsjahre nach Absatz 2, so können die versicherten Personen auf
-eigene Kosten einen Teil oder alle fehlenden Versicherungsjahre durch Einmaleinlagen oder in Raten einkaufen.
-
 8
 
 Versicherung im Kernplan der Pensionskasse
 
 172.222.034.1
 
+5 Wird keine Austrittsleistung an PUBLICA überwiesen oder ist der von der frühe-
+
+ren Vorsorgeeinrichtung überwiesene Betrag ungenügend für den Einkauf sämtlicher Versicherungsjahre nach Absatz 2, so können die versicherten Personen auf
+eigene Kosten einen Teil oder alle fehlenden Versicherungsjahre durch Einmaleinlagen oder in Raten einkaufen.
 6 Die Zahlung einer fehlenden Einkaufssumme ist auch zu einem späteren Zeitpunkt
 
 möglich. Die Kosten der Einkaufssumme werden im Sinne von Absatz 2 berechnet,
 wobei das Alter und der versicherte Verdienst im Zeitpunkt des Einkaufs massgebend sind.
-7 Entscheidet sich die versicherte Person im Falle von Absatz 5 oder 6 für die Be-
+7 Entscheidet sich die versicherte Person im Falle von Absatz 5 oder 6 für die
 
-zahlung von Raten, so werden die Einzelheiten der Abzahlung in einer Vereinbarung zwischen PUBLICA und der versicherten Person festgehalten. Die Raten sind
-auf eine Laufzeit bis höchstens zum vollendeten 60. Altersjahr der versicherten Person ausgerichtet.
+Bezahlung von Raten, so werden die Einzelheiten der Abzahlung in einer Vereinbarung zwischen PUBLICA und der versicherten Person festgehalten. Die Raten sind
+auf eine Laufzeit bis höchstens zum vollendeten 60. Altersjahr der versicherten
+Person ausgerichtet.
 8 Die versicherte Person kann jederzeit die Änderung oder den Abbruch der Raten-
 
 zahlungen verlangen oder eine Einmaleinlage leisten. In diesem Fall erstellt
@@ -540,8 +570,8 @@ Sondersparkonto
 
 1 Das Sondersparkontoguthaben besteht aus versicherungstechnisch nicht benötigten
 
-Beträgen der versicherten Person, die bei Einkauf, Übertritt oder Reduktion des versicherten Verdienstes ohne Beschäftigungsgradreduktion entstehen. Das Sondersparkontoguthaben kann zur Milderung der Kürzung im Falle vorzeitiger Pensionierung, zur Finanzierung der Überbrückungsrente oder zur Finanzierung der
-Erhöhungsbeiträge der versicherten Person verwendet werden. Werden Leistungen
+Beträgen der versicherten Person, die bei Einkauf, Übertritt oder Reduktion des
+versicherten Verdienstes ohne Beschäftigungsgradreduktion entstehen. Das Sondersparkontoguthaben kann zur Milderung der Kürzung im Falle vorzeitiger Pensionierung, zur Finanzierung der Überbrückungsrente oder zur Finanzierung der Erhöhungsbeiträge der versicherten Person verwendet werden. Werden Leistungen
 infolge von Alter, Tod, Invalidität oder Auflösung des Arbeitsverhältnisses fällig, so
 wird ein in diesem Zeitpunkt vorhandenes Guthaben aus dem Sondersparkonto in
 Form eines zusätzlichen Kapitals ausgerichtet.
@@ -556,44 +586,39 @@ Form der Versicherungsleistungen
 
 Alters-, Hinterlassenen- und Invalidenleistungen werden als Rente ausgerichtet.
 Vorbehalten bleiben die Bestimmungen über die Kapitalabfindung nach den Artikeln 35, 42 und 51.
+9
+
+172.222.034.1
 Art. 24
+
+Bundespersonal
 
 Ausrichtung der Leistungen von PUBLICA
 
 1 Die Leistungen von PUBLICA werden an das von dem oder der Anspruchsberech-
 
 tigten genannte Bank- oder Postkonto in der Schweiz ausbezahlt. PUBLICA kann
-die Auszahlung von einer Lebensbescheinigung abhängig machen. Anspruchs9
-
-172.222.034.1
-
-Bundespersonal
-
-berechtigte, die Wohnsitz im Ausland haben, müssen PUBLICA unaufgefordert
-jährlich eine Lebensbescheinigung zustellen. Voraussetzung für die Auszahlung ist
-die rechtzeitige Einreichung der von PUBLICA verlangten Bescheinigung über die
+die Auszahlung von einer Lebensbescheinigung abhängig machen. Anspruchsberechtigte, die Wohnsitz im Ausland haben, müssen PUBLICA unaufgefordert jährlich eine Lebensbescheinigung zustellen. Voraussetzung für die Auszahlung ist die
+rechtzeitige Einreichung der von PUBLICA verlangten Bescheinigung über die
 Anspruchsberechtigung.
 2 Die wiederkehrenden Leistungen von PUBLICA werden jeweils in den ersten zehn
+
 Tagen des Monats überwiesen. Für den Monat, in dem der Anspruch entsteht oder
 erlischt, wird die Leistung voll ausgerichtet.
-
 Art. 25
 
 Anpassung an die Teuerung
 
-1 Die laufenden
+1 Die laufenden Renten werden im Rahmen der finanziellen Möglichkeiten von
 
-Renten werden im Rahmen der finanziellen Möglichkeiten von
 PUBLICA der Teuerung angepasst. Artikel 36 Absatz 1 BVG bleibt vorbehalten.
-
 2 Die Arbeitgeber können ihren Rentnerinnen und Rentnern die Anpassung ganz
 
 oder teilweise garantieren. Die Arbeitgeber nach Artikel 3 Buchstaben a–c des PKBGesetzes garantieren ihrem Personal den Teuerungsausgleich zu 50 Prozent.
 PUBLICA reserviert aus den Zinsüberschüssen die diesem Zweck zugewiesenen
 Mittel. Soweit die Reserven nicht ausreichen, geht die Differenz zu Lasten des
 Arbeitgebers.
-3 Für freiwillig versicherte Personen im Sinne von Artikel 10 wird der Teuerungsausgleich auf den Renten nur unter der Voraussetzung gewährt, dass dafür Reserven
-aus Zinsüberschüssen zur Verfügung stehen.17
+3 ...21
 
 Art. 26
 
@@ -614,16 +639,19 @@ Kürzung der Leistungen von PUBLICA
 1 PUBLICA kürzt die Leistungen im entsprechenden Umfang, wenn die AHV/IV
 
 eine Leistung kürzt, entzieht oder verweigert, weil der Anspruchsberechtigte den
-Tod oder die Invalidität durch schweres Verschulden herbeigeführt hat oder sich einer Eingliederungsmassnahme der IV widersetzt.
-2 In besonders begründeten Fällen kann die Kürzung der Leistungen ganz oder teil-
+Tod oder die Invalidität durch schweres Verschulden herbeigeführt hat oder sich
+einer Eingliederungsmassnahme der IV widersetzt.
+2 In
 
-weise unterbleiben; die Kassenkommission entscheidet.
+besonders begründeten Fällen kann die Kürzung der Leistungen ganz oder
+teilweise unterbleiben; die Kassenkommission entscheidet.
 
-17
+21
 
 10
 
-Eingefügt durch Ziff. I der V vom 14. Mai 2003 (AS 2003 1290).
+Eingefügt durch Ziff. I der V vom 14. Mai 2003 (AS 2003 1290). Aufgehoben durch
+Ziff. I der V vom 24. Nov. 2004, mit Wirkung seit 1. Jan. 2005 (AS 2004 5011).
 
 Versicherung im Kernplan der Pensionskasse
 
@@ -635,14 +663,15 @@ Art. 29
 
 1 Die Leistungen von PUBLICA werden bei Überentschädigung gekürzt. Eine Über-
 
-entschädigung liegt vor, wenn Invaliden- und Hinterlassenenleistungen von
-PUBLICA mit Leistungen der Militärversicherung, Leistungen nach UVG oder Leistungen von in- und ausländischen Sozialversicherungen oder Vorsorgeeinrichtungen zusammentreffen und insgesamt 100 Prozent des mutmasslich entgangenen
-Verdiensteinkommens überschreiten. Bezügerinnen und Bezügern von Invalidenleistungen wird überdies das weiterhin erzielte Erwerbseinkommen angerechnet. Die
+entschädigung liegt vor, wenn Invaliden- und Hinterlassenenleistungen von PUBLICA mit Leistungen der Militärversicherung, Leistungen nach UVG oder Leistungen von in- und ausländischen Sozialversicherungen oder Vorsorgeeinrichtungen
+zusammentreffen und insgesamt 100 Prozent des mutmasslich entgangenen Verdiensteinkommens überschreiten. Bezügerinnen und Bezügern von Invalidenleistungen wird überdies das weiterhin erzielte Erwerbseinkommen angerechnet. Die
 Kürzung der Hinterlassenenrenten wird gesamthaft ermittelt und proportional zu den
 betreffenden Renten aufgeteilt.
 2 Bei der Koordination werden Leistungen aus privaten Versicherungen, für die die
+
 versicherte Person die Prämien selber bezahlt hat, Hilflosenentschädigungen, Abfindungen, Genugtuungssummen und ähnliche Leistungen nicht angerechnet.
 3 Die Einkünfte der Witwe bzw. des Witwers und der Waisen im Sinne von Absatz 1
+
 werden zusammengerechnet. Allfällige einmalige Kapitalleistungen werden dabei in
 versicherungstechnisch gleichwertige Renten umgerechnet.
 4 Verweigert oder kürzt die Unfallversicherung oder die Militärversicherung die
@@ -650,11 +679,14 @@ versicherungstechnisch gleichwertige Renten umgerechnet.
 Leistungen, weil der Versicherungsfall durch den Anspruchsberechtigten verschuldet wurde, so werden für die Berechnung der Überentschädigung die vollen Versicherungsleistungen berücksichtigt.
 5 Falls Teile der Austrittsleistung im Rahmen der Wohneigentumsförderung vorbe-
 
-zogen wurden, so sind diejenigen Leistungen massgebend, die die versicherte Person erhalten hätte, wenn kein Vorbezug vorgenommen worden wäre.
+zogen wurden, so sind diejenigen Leistungen massgebend, die die versicherte Person
+erhalten hätte, wenn kein Vorbezug vorgenommen worden wäre.
 6 Zahlt eine der in Absatz 1 erwähnten Institutionen ein Kapital aus, so wird dieses
+
 zwecks Ermittlung einer allfälligen Überentschädigung gemäss den technischen
 Grundlagen der Kasse in Renten umgerechnet.
 7 Zahlt die Unfallversicherung oder die Militärversicherung eine Invalidenrente über
+
 das ordentliche Rücktrittsalter heraus, so wird die ab diesem Datum zahlbare Altersrente der Kasse zwecks Anwendung dieses Artikels wie eine Invalidenrente behandelt.
 8 Der gegebenenfalls nicht ausbezahlte Teil der versicherten Leistungen verfällt der
 
@@ -672,7 +704,6 @@ die Ausrichtung einer Leistung gewähren, die nach dieser Verordnung nicht vorge
 11
 
 172.222.034.1
-
 Art. 31
 
 Bundespersonal
@@ -696,14 +727,21 @@ Art. 33
 
 Altersrente; Anspruch und Höhe
 
-1 Der Anspruch auf eine Altersrente beginnt frühestens am Monatsersten nach voll-
+1 Der
 
-endetem 60. Altersjahr der versicherten Person und spätestens am Monatsersten
+Anspruch auf eine Altersrente beginnt frühestens am Monatsersten nach
+vollendetem 60. Altersjahr der versicherten Person und spätestens am Monatsersten
 nach vollendetem 65. Altersjahr. Er erlischt am Ende des Monats, in dessen Verlauf
 die versicherte Person stirbt.
-2 Die versicherte Person kann nach dem vollendeten 60. Altersjahr einmal eine Teilaltersrente verlangen. Diese berechnet sich nach den Absätzen 3–5.
-3 Der Betrag der jährlichen Altersrente entspricht dem Betrag der erworbenen
+
+2 Die versicherte Person kann nach dem vollendeten 60. Altersjahr einmal eine Teil-
+
+altersrente verlangen. Diese berechnet sich nach den Absätzen 3–5.
+3 Der
+
+Betrag der jährlichen Altersrente entspricht dem Betrag der erworbenen
 Altersrente im Zeitpunkt der Pensionierung. Vorbehalten bleibt Absatz 4.
+
 4 Bei Pensionierung vor dem vollendeten 62. Altersjahr wird die gemäss Absatz 3
 
 berechnete Altersrente um 0,2 Prozent pro Monat vor Alter 62 gekürzt.
@@ -712,8 +750,10 @@ berechnete Altersrente um 0,2 Prozent pro Monat vor Alter 62 gekürzt.
 die Möglichkeit, die Kürzung nach Absatz 4 mit Einmaleinlagen ganz oder teilweise
 auszukaufen.
 6 Arbeitet die versicherte Person nach dem 65. Altersjahr beim gleichen Arbeitgeber
-weiter, so kann die Altersrente auf schriftlichen Antrag der versicherten Person aufgeschoben werden. Die aufgeschobenen Rentenraten werden beim späteren Ausscheiden der versicherten Person in einem Betrag samt Zins ausbezahlt.
 
+weiter, so kann die Altersrente auf schriftlichen Antrag der versicherten Person
+aufgeschoben werden. Die aufgeschobenen Rentenraten werden beim späteren
+Ausscheiden der versicherten Person in einem Betrag samt Zins ausbezahlt.
 Art. 34
 
 Kinderrente
@@ -737,14 +777,14 @@ Kapitalabfindung
 1 PUBLICA richtet höchstens die Hälfte der Altersrente als Kapitalabfindung aus,
 
 sofern die versicherte Person ein entsprechendes schriftliches Gesuch bis spätestens
-drei Monate vor dem festgelegten Rentenbeginn stellt. Verheiratete versicherte Personen bedürfen der schriftlichen Zustimmung ihres Ehegatten. Hat die versicherte
-Person die allfälligen früheren Vorbezüge im Rahmen der Wohneigentumsförderung
-oder den bei der Scheidung übertragenen Teil der Austrittsleistung nicht zurückbezahlt, so reduziert sich die Kapitalabfindung im Ausmass der fehlenden Rückzahlung.
+drei Monate vor dem festgelegten Rentenbeginn stellt. Verheiratete versicherte
+Personen bedürfen der schriftlichen Zustimmung ihres Ehegatten. Hat die versicherte Person die allfälligen früheren Vorbezüge im Rahmen der Wohneigentumsförderung oder den bei der Scheidung übertragenen Teil der Austrittsleistung nicht zurückbezahlt, so reduziert sich die Kapitalabfindung im Ausmass der fehlenden
+Rückzahlung.
 2 PUBLICA kann anstelle von Renten eine Kapitalabfindung ausrichten, wenn die
 
 Altersrente weniger als 10 Prozent oder wenn die Kinderrente weniger als 2 Prozent
-des Mindestbetrages der Altersrente nach Artikel 34 AHVG beträgt. Der Betrag wird
-anhand der versicherungstechnischen Grundlagen der Pensionskasse ermittelt.
+des Mindestbetrages der Altersrente nach Artikel 34 AHVG beträgt. Der Betrag
+wird anhand der versicherungstechnischen Grundlagen der Pensionskasse ermittelt.
 Art. 36
 
 Überbrückungsrente
@@ -756,10 +796,12 @@ um den durchschnittlichen Beschäftigungsgrad. Sie wird bis zum ordentlichen
 AHV-Rücktrittsalter ausgerichtet. Die versicherte Person teilt PUBLICA in ihrem
 Gesuch mit, ob sie eine Überbrückungsrente entsprechend einer vollen oder einer
 halben AHV-Rente verlangt.
-2 Die Überbrückungsrente wird gekürzt, wenn die versicherte Person bis zum voll-
+2 Die Überbrückungsrente wird gekürzt, wenn die versicherte Person bis zum vollen-
 
-endeten 65. Altersjahr 40 Versicherungsjahre nicht erreicht hätte. Die Kürzung beträgt einen Vierzigstel je fehlendes Versicherungsjahr.
+deten 65. Altersjahr 40 Versicherungsjahre nicht erreicht hätte. Die Kürzung beträgt
+einen Vierzigstel je fehlendes Versicherungsjahr.
 3 Die Hälfte der Kosten der Überbrückungsrente wird der versicherten Person ab
+
 Eintritt ins AHV-Alter in Form einer lebenslänglichen Kürzung der Altersrente und
 der damit verbundenen Leistungen gemäss der Tabelle im Anhang 3 belastet.
 4 Der Arbeitgeber kann die Finanzierung der Überbrückungsrente durch eine Ein-
@@ -768,6 +810,40 @@ maleinlage ganz oder teilweise übernehmen.
 5 Die Überbrückungsrente kann nur einmal beansprucht werden, auch wenn für eine
 
 versicherte Person mehrere Versicherungspläne vorgesehen sind.
+Art. 36a22
+
+Wiederbeschäftigung
+
+1 Werden Bezügerinnen und Bezüger von Altersrenten wieder bei einem Arbeitgeber
+
+gemäss Artikel 3 Buchstabe a, c oder d des PKB-Gesetzes beschäftigt, so werden sie
+erneut bei PUBLICA versichert, wenn sie die Voraussetzungen nach Artikel 7
+Absatz 1 erfüllen. In diesem Falle hört ihr Rentenanspruch auf.
+2 Das im Zeitpunkt der Wiederanstellung noch vorhandene Deckungskapital wird
+
+nach versicherungstechnischen Grundsätzen als Eintrittsleistung im Sinne von
+Artikel 20 Absatz 1 gutgeschrieben.
+22
+
+Eingefügt durch Ziff. I der V vom 24. Nov. 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 5011).
+
+13
+
+172.222.034.1
+
+Bundespersonal
+
+3 Ist der neue versicherte Verdienst niedriger als der frühere, so erhält die wieder-
+
+beschäftigte Person eine Teilaltersrente nach Artikel 33 Absatz 2.
+4 Eine wiederbeschäftigte Person kann keine zusätzlichen Versicherungsjahre ein-
+
+kaufen.
+5 Ist der neue versicherte Verdienst höher, müssen die wiederbeschäftigte Person
+
+und der Arbeitgeber für die Differenz den Beitrag nach Artikel 18 Absatz 1 und
+Absatz 3 entrichten.
 
 3. Abschnitt: Hinterlassenenleistungen
 Art. 37
@@ -789,11 +865,6 @@ c.
 
 eine ganze Rente nach IVG bezieht oder innert zweier Jahre seit dem Tod
 des Ehepartners Anspruch auf eine solche Rente bekommt.
-13
-
-172.222.034.1
-
-Bundespersonal
 
 2 Erfüllt der überlebende Ehegatte keine dieser Voraussetzungen, so hat er Anspruch
 
@@ -801,6 +872,7 @@ auf eine einmalige Abfindung in der Höhe von drei Jahresehegattenrenten. Entste
 ein Anspruch auf Ehegattenrente, nachdem der überlebende Ehegatte die Abfindung
 erhalten hat, so wird diese auf die Ehegattenrente angerechnet.
 3 Der Anspruch auf die Ehegattenrente beginnt mit dem Tod der versicherten Person
+
 oder nach dem Tag, an dem der Anspruch der verstorbenen versicherten Person auf
 Lohn, Alters- oder Invalidenrente aufhört.
 4 Heiratet der überlebende Ehegatte, so wird ihm eine Kapitalabfindung im Betrag
@@ -817,6 +889,8 @@ Höhe der Ehegattenrente
 
 1 Die jährliche Ehegattenrente beträgt:
 
+14
+
 a.
 
 beim Tod einer aktiven versicherten Person:
@@ -826,14 +900,20 @@ dem letzten versicherten Lohn im Arbeitsverhältnis gestanden hätte
 
 b.
 
-beim Tod einer versicherten Person, die eine Alters- oder Invalidenrente bezieht:
+beim Tod einer versicherten Person, die eine Alters- oder Invalidenrente
+bezieht:
+
+Versicherung im Kernplan der Pensionskasse
+
+172.222.034.1
+
 zwei Drittel der vom verstorbenen Ehegatten zuletzt bezogenen jährlichen
 Invaliden- oder Altersrente.
+2 Die Ehegattenrente nach Artikel 37 Absatz 5 wird nach den Regeln des BVG
 
-2 Die Ehegattenrente nach Artikel 37 Absatz 5 wird nach den Regeln des BVG berechnet. Die Leistung der Pensionskasse wird jedoch um den Betrag gekürzt, um den
-sie zusammen mit den Leistungen der übrigen Versicherungen, insbesondere nach
-dem AHVG und dem IVG, den Anspruch aus dem Scheidungsurteil übersteigt.
-
+berechnet. Die Leistung der Pensionskasse wird jedoch um den Betrag gekürzt, um
+den sie zusammen mit den Leistungen der übrigen Versicherungen, insbesondere
+nach dem AHVG und dem IVG, den Anspruch aus dem Scheidungsurteil übersteigt.
 Art. 39
 
 Lebenspartnerrente
@@ -843,12 +923,7 @@ Lebenspartnerrente
 Lebenspartnerschaft im Sinne dieser Bestimmung ist eine eheähnliche
 Lebensgemeinschaft von Personen – auch gleichen Geschlechts – die miteinander
 nicht verwandt sind. Im Todesfall der versicherten Person begründet diese Lebenspartnerschaft Anspruch auf Lebenspartnerrente für den überlebenden Lebenspartner
-oder die überlebende Lebenspartnerin, wenn:18
-
-18
-
-14
-
+oder die überlebende Lebenspartnerin, wenn:23
 a.
 
 er oder sie mit der versicherten Person nachweisbar ununterbrochen mindestens während den letzten fünf Jahren bis zum Tod in einem gemeinsamen
@@ -858,12 +933,6 @@ b.
 
 er oder sie von der versicherten Person mindestens während den letzten fünf
 Jahren bis zum Zeitpunkt des Todes massgeblich unterstützt worden ist;
-
-Fassung gemäss Ziff. I der V vom 14. Mai 2003 (AS 2003 1290).
-
-Versicherung im Kernplan der Pensionskasse
-
-172.222.034.1
 
 c.
 
@@ -893,17 +962,26 @@ den Anspruchsvoraussetzungen von Artikel 37 Absatz 1 Buchstabe b für die Ehegat
 6 Dauer und Höhe der Lebenspatnerrente richten sich nach den Bestimmungen über
 
 die Ehegattenrente.
+
+23
+
+Fassung gemäss Ziff. I der V vom 14. Mai 2003 (AS 2003 1290).
+
+15
+
+172.222.034.1
 Art. 40
+
+Bundespersonal
 
 Waisenrenten; Dauer des Anspruchs
 
-1 Die
+1 Die Kinder einer verstorbenen versicherten Person haben Anspruch auf eine Wai-
 
-Kinder einer verstorbenen versicherten Person haben Anspruch auf eine
-Waisenrente.
-2 Anspruch auf eine Waisenrente haben auch Pflege- und Stiefkinder, für deren Un-
+senrente.
+2 Anspruch auf eine Waisenrente haben auch Pflege- und Stiefkinder, für deren
 
-terhalt die versicherte Person vorwiegend aufgekommen ist.
+Unterhalt die versicherte Person vorwiegend aufgekommen ist.
 3 Der Anspruch auf eine Waisenrente beginnt nach dem Tage, an dem der Anspruch
 
 der verstorbenen versicherten Person auf Lohn, Alters- oder Invalidenrente aufhört.
@@ -926,18 +1004,13 @@ dahin mit ihrem letzten versicherten Verdienst im Arbeitsverhältnis gestanden h
 
 b.
 
-beim Tod einer versicherten Person, die eine Alters- oder Invalidenrente bezieht:
+beim Tod einer versicherten Person, die eine Alters- oder Invalidenrente
+bezieht:
 einen Sechstel ihrer laufenden Alters- oder Invalidenrente.
 
-15
-
-172.222.034.1
-
-Bundespersonal
-
 2 Vollwaisen sowie Waisen, deren überlebender Elternteil keinen Anspruch auf eine
-Ehegattenrente oder Lebenspartnerrente hat, erhalten die doppelte Waisenrente.
 
+Ehegattenrente oder Lebenspartnerrente hat, erhalten die doppelte Waisenrente.
 Art. 42
 
 Kapitalabfindung
@@ -945,6 +1018,7 @@ Kapitalabfindung
 PUBLICA kann anstelle von Renten eine Kapitalabfindung ausrichten, wenn die
 Ehegattenrente weniger als 6 Prozent oder wenn die Waisenrente weniger als 2 Prozent des Mindestbetrages der Altersrente nach Artikel 34 AHVG beträgt. Der Betrag
 wird anhand der versicherungstechnischen Grundlagen der Pensionskasse ermittelt.
+
 Art. 43
 
 Todesfallkapital; Anspruch
@@ -956,9 +1030,12 @@ aus.
 2 Anspruchsberechtigte im Sinne von Absatz 1 sind, unabhängig vom Erbrecht, nach
 
 folgender Ordnung:
+
+16
+
 a.
 
-Personen, wlche von der verstorbenen versicherten Person im Zeitpunkt
+Personen, welche von der verstorbenen versicherten Person im Zeitpunkt
 ihres Todes massgeblich unterstützt worden sind; bei deren Fehlen
 
 b.
@@ -969,10 +1046,16 @@ c.
 
 die Eltern.
 
+Versicherung im Kernplan der Pensionskasse
+
+172.222.034.1
+
 3 Innerhalb einer Begünstigtengruppe steht das Todesfallkapital allen Begünstigten
 
 zu gleichen Teilen zu. Die Reihenfolge der Begünstigung sowie die vorgesehene
-Aufteilung innerhalb der einzelnen Gruppen können von der versicherten Person jederzeit durch entsprechende schriftliche Mitteilung an PUBLICA abgeändert werden.
+Aufteilung innerhalb der einzelnen Gruppen können von der versicherten Person
+jederzeit durch entsprechende schriftliche Mitteilung an PUBLICA abgeändert
+werden.
 4 Sind
 
 keine Anspruchsberechtigten vorhanden, verfällt das Todeskapital an
@@ -993,13 +1076,6 @@ Invalidenrente; Anspruch und Dauer
 
 auf eine Invalidenrente von PUBLICA, falls sie beim Eintritt der Arbeitsunfähigkeit,
 deren Ursache zur Invalidität geführt hat, bei PUBLICA versichert war.
-
-16
-
-Versicherung im Kernplan der Pensionskasse
-
-172.222.034.1
-
 2 Der Entscheid der IV über Beginn der Invalidität und Invaliditätsgrad sind für
 
 PUBLICA verbindlich.
@@ -1020,14 +1096,19 @@ von PUBLICA, so wird eine Austrittsleistung aufgrund des Alters der versicherten
 Person im Zeitpunkt des Wegfalls der Invalidenrente und aufgrund des versicherten
 Verdienstes im Zeitpunkt des Beginns der Invalidenrente berechnet. Der versicherte
 Verdienst wird zu diesem Zweck den zwischenzeitlich erfolgten Teuerungsanpassungen der Invalidenrente angeglichen. Die Regelung gilt bei Teilinvalidität sinngemäss. Berufsinvalidität nach Artikel 48 bleibt vorbehalten.
+
+17
+
+172.222.034.1
 Art. 47
+
+Bundespersonal
 
 Höhe der Invalidenrente
 
 1 Die jährliche, ganze Invalidenrente von PUBLICA entspricht dem Jahresbetrag der
 
-Altersrente, die die versicherte Person am Monatsersten nach vollendetem 65.
-Altersjahr erhalten hätte, wenn sie bis dahin mit ihrem letzten versicherten Verdienst
+Altersrente, die die versicherte Person am Monatsersten nach vollendetem 65. Altersjahr erhalten hätte, wenn sie bis dahin mit ihrem letzten versicherten Verdienst
 im Arbeitsverhältnis gestanden hätte.
 2 Die versicherte Person hat Anspruch:
 
@@ -1044,8 +1125,8 @@ c.
 auf einen Viertel der ganzen Rente bei einem Invaliditätsgrad von mindestens 40 Prozent.
 
 3 Sofern die IV einen Härtefall feststellt, hat die versicherte Person bereits bei einem
-Invaliditätsgrad von mindestens 40 Prozent Anspruch auf eine halbe Rente.
 
+Invaliditätsgrad von mindestens 40 Prozent Anspruch auf eine halbe Rente.
 Art. 48
 
 Berufsinvalidität; IV-Ersatzrente
@@ -1056,32 +1137,40 @@ Artikel 45 gegen Berufsinvalidität zu versichern ist. Diese Erklärung bildet G
 des PKB-Gesetzes versichert sein Personal gegen Berufsinvalidität. Das Vorliegen
 einer Berufsinvalidität wird auf Antrag des Arbeitgebers durch den AeD festgestellt.
 Der Arbeitgeber hat die entsprechenden Unterlagen beizubringen.
-
-17
-
-172.222.034.1
-
-Bundespersonal
-
 2 Berufsinvalidität
 
 liegt vor, wenn eine versicherte Person aus gesundheitlichen
 Gründen für ihre bisherige oder für eine andere ihr zumutbare Beschäftigung nicht
 mehr tauglich ist.
-3 Eine teilweise Berufsinvalidität liegt vor, wenn die versicherte Person aus gesundheitlichen Gründen in ihrer bisherigen oder in einer anderen Beschäftigung ihren
+
+3 Eine teilweise Berufsinvalidität liegt vor, wenn die versicherte Person aus gesund-
+
+heitlichen Gründen in ihrer bisherigen oder in einer anderen Beschäftigung ihren
 Beschäftigungsgrad reduzieren muss oder wenn die versicherte Person aus gesundheitlichen Gründen ihre bisherige Leistung nicht mehr erbringen kann und ihr deswegen der Lohn herabgesetzt wird.
 4 Stellt der AeD eine Berufsinvalidität fest, erhalten versicherte Personen, die das
 50. Altersjahr zurückgelegt und die keinen Anspruch auf eine Rente der IV oder nur
-Anspruch auf eine Teilrente der IV haben, eine Berufsinvalidenrente von
-PUBLICA. In besonderen Fällen kann PUBLICA auf Antrag des Arbeitgebers auch
-jüngeren versicherten Personen Leistungen zusprechen. Beim Arbeitgeber nach
-Artikel 3 Buchstabe a des PKB-Gesetzes ist dafür das Einverständnis des Eidgenössischen Finanzdepartementes notwendig.
-5 Sofern PUBLICA eine Invalidenrente nach diesem Artikel ausrichtet, wird den Bezügerinnen und Bezügern längstens bis zur Entstehung des Anspruchs auf eine ganze Rente der IV oder auf eine AHV-Altersrente eine IV-Ersatzrente ausgerichtet.
+Anspruch auf eine Teilrente der IV haben, eine Berufsinvalidenrente von PUBLICA.
+In besonderen Fällen kann PUBLICA auf Antrag des Arbeitgebers auch jüngeren
+versicherten Personen Leistungen zusprechen. Beim Arbeitgeber nach Artikel 3
+Buchstabe a des PKB-Gesetzes ist dafür das Einverständnis des EFD notwendig.
+5 Sofern PUBLICA eine Invalidenrente nach diesem Artikel ausrichtet, wird den
+
+Bezügerinnen und Bezügern längstens bis zur Entstehung des Anspruchs auf eine
+ganze Rente der IV oder auf eine AHV-Altersrente eine IV-Ersatzrente ausgerichtet.
 Diese muss von den versicherten Personen nicht zurückbezahlt werden. Artikel 36
 wird auf die IV-Ersatzrente nicht angewendet.
+
+18
+
+Versicherung im Kernplan der Pensionskasse
+
+172.222.034.1
+
 6 Der Anspruch auf eine Berufsinvalidenrente und auf eine IV-Ersatzrente erlischt,
+
 sobald die versicherte Person Anspruch auf eine ganze Rente der IV oder auf eine
-AHV-Altersrente hat oder aufgrund der Feststellungen des AeD keine Berufsinvalidität mehr vorliegt. Sofern die IV ihre Renten rückwirkend ausrichtet, sind die zuviel bezahlten IV-Ersatzrenten an PUBLICA zurückzuerstatten.
+AHV-Altersrente hat oder aufgrund der Feststellungen des AeD keine Berufsinvalidität mehr vorliegt. Sofern die IV ihre Renten rückwirkend ausrichtet, sind die
+zuviel bezahlten IV-Ersatzrenten an PUBLICA zurückzuerstatten.
 7 Die Kosten der Leistungen bei Berufsinvalidität sind PUBLICA vom Arbeitgeber
 
 durch Überweisung des entsprechenden Deckungskapitals zu vergüten.
@@ -1098,24 +1187,21 @@ denrente von PUBLICA nach Artikel 47.
 versicherte Person Anspruch auf eine Teilrente sowie auf eine teilweise IV-Ersatzrente. Die Teilrente sowie die teilweise IV-Ersatzrente entsprechen einem Anteil
 der jährlichen ganzen Berufsinvalidenrente und der IV-Ersatzrente nach den Absätzen 1 und 2 im Umfange des vom AeD festgestellten Berufsinvaliditätsgrades.
 4 Bei einer teilweisen Berufsinvalidität mit herabgesetztem Lohn hat die versicherte
-Person Anspruch auf eine Teilrente sowie eine teilweise IV-Ersatzrente. Die Teilrente sowie die teilweise IV-Ersatzrente berechnen sich nach Absatz 3, wobei der Berufsinvaliditätsgrad der prozentualen Verdiensteinbusse entspricht.
 
-18
+Person Anspruch auf eine Teilrente sowie eine teilweise IV-Ersatzrente. Die Teilrente sowie die teilweise IV-Ersatzrente berechnen sich nach Absatz 3, wobei der
+Berufsinvaliditätsgrad der prozentualen Verdiensteinbusse entspricht.
+5 Bei
 
-Versicherung im Kernplan der Pensionskasse
+einer teilweisen Berufsinvalidität mit reduziertem Beschäftigungsgrad und
+herabgesetztem Lohn berechnen sich die Teilrente sowie die teilweise IV-Ersatzrente gemäss Absatz 3, wobei für die Berechnung der Berufsinvalidenrente der
+bisherige versicherte Verdienst massgebend ist.
 
-172.222.034.1
-
-5 Bei einer teilweisen Berufsinvalidität mit reduziertem Beschäftigungsgrad und her-
-
-abgesetztem Lohn berechnen sich die Teilrente sowie die teilweise IV-Ersatzrente
-gemäss Absatz 3, wobei für die Berechnung der Berufsinvalidenrente der bisherige
-versicherte Verdienst massgebend ist.
 6 Die
 
 Berufsinvalidenrente darf zusammen mit einer Teilinvalidenrente von
-PUBLICA gemäss Artikel 47 nicht mehr als eine ganze Rente im Sinne von Absatz 1 betragen. Die IV-Ersatzrente darf zusammen mit einer Teilrente der IV nicht
-mehr als die volle maximale Altersrente der AHV betragen.
+PUBLICA gemäss Artikel 47 nicht mehr als eine ganze Rente im Sinne von
+Absatz 1 betragen. Die IV-Ersatzrente darf zusammen mit einer Teilrente der IV
+nicht mehr als die volle maximale Altersrente der AHV betragen.
 Art. 50
 
 Kinderrente
@@ -1132,12 +1218,19 @@ Berufsinvalidenrente, ohne IV-Ersatzrente.
 
 Invalidenrente oder Berufsinvalidenrente. Er erlischt mit dem Wegfall der Invalidenrente oder der Berufsinvalidenrente oder wenn die Voraussetzungen im Sinne von
 Artikel 40 Absatz 4 nicht mehr erfüllt sind.
+
+19
+
+172.222.034.1
 Art. 51
+
+Bundespersonal
 
 Kapitalabfindung
 
-PUBLICA kann anstelle von Renten eine Kapitalabfindung ausrichten, wenn die Invalidenrente oder Berufsinvalidenrente weniger als 10 Prozent oder wenn die Kinderrente weniger als 2 Prozent des Mindestbetrages der Altersrente nach Artikel 34 AHVG beträgt. Der Betrag wird anhand der versicherungstechnischen
-Grundlagen der Pensionskasse ermittelt.
+PUBLICA kann anstelle von Renten eine Kapitalabfindung ausrichten, wenn die
+Invalidenrente oder Berufsinvalidenrente weniger als 10 Prozent oder wenn die
+Kinderrente weniger als 2 Prozent des Mindestbetrages der Altersrente nach Artikel 34 AHVG beträgt. Der Betrag wird anhand der versicherungstechnischen Grundlagen der Pensionskasse ermittelt.
 
 6. Kapitel: Austrittsleistung
 Art. 52
@@ -1148,24 +1241,19 @@ Leistungsanspruch
 
 Person Anspruch auf eine Austrittsleistung, wenn sie keinen Anspruch auf Versicherungsleistungen hat und die Versicherung nicht weiterführt.
 2 PUBLICA überweist die Austrittsleistung an die Vorsorgeeinrichtung des neuen
+
 Arbeitgebers oder erfüllt den Anspruch durch Überweisung auf eine Freizügigkeitspolice, auf ein Freizügigkeitskonto oder an die Auffangeinrichtung.
 3 Die versicherte Person kann die Barauszahlung der Austrittsleistung verlangen,
 
 wenn:
-
-19
-
-172.222.034.1
-
-Bundespersonal
-
 a.
 
 sie die Schweiz endgültig verlässt;
 
 b.
 
-sie eine selbständige Erwerbstätigkeit aufnimmt und der obligatorischen beruflichen Vorsorge nicht mehr untersteht; oder
+sie eine selbständige Erwerbstätigkeit aufnimmt und der obligatorischen
+beruflichen Vorsorge nicht mehr untersteht; oder
 
 c.
 
@@ -1178,20 +1266,36 @@ Art. 53
 
 Höhe der Austrittsleistung
 
-1 Der Barwert der erworbenen Leistung wird ermittelt, indem der Betrag der bei Be-
+1 Der Barwert der erworbenen Leistung wird ermittelt, indem der Betrag der bei
 
-endigung des Arbeitsverhältnisses erworbenen Altersrente mit demjenigen Barwertfaktor im Anhang 1 multipliziert wird, der dem Alter der versicherten Person entspricht. Die Austrittsleistung entspricht dem Barwert der erworbenen Leistung,
+Beendigung des Arbeitsverhältnisses erworbenen Altersrente mit demjenigen Barwertfaktor im Anhang 1 multipliziert wird, der dem Alter der versicherten Person
+entspricht. Die Austrittsleistung entspricht dem Barwert der erworbenen Leistung,
 gegebenenfalls erhöht um einen allfälligen Saldo des Sondersparkontos.
-2 Die versicherte Person hat in jedem Falle mindestens Anspruch auf die eingebrachten Eintrittsleistungen samt Zinsen sowie auf die von ihr während der Beitragsdauer geleisteten Beiträge samt einem Zuschlag von 4 Prozent pro Altersjahr ab
-dem 20. Altersjahr, höchstens aber von 100 Prozent.19 Die vor Erreichen des
-22. Altersjahres geleisteten Risikobeiträge der versicherten Person werden nicht berücksichtigt.
+2 Die versicherte Person hat in jedem Falle mindestens Anspruch auf die eingebrach-
+
+ten Eintrittsleistungen samt Zinsen sowie auf die von ihr während der Beitragsdauer
+geleisteten Beiträge samt einem Zuschlag von 4 Prozent pro Altersjahr ab dem
+20. Altersjahr, höchstens aber von 100 Prozent.24 Die vor Erreichen des 22. Altersjahres geleisteten Risikobeiträge der versicherten Person werden nicht berücksichtigt.
+
+24
+
+20
+
+Fassung gemäss Ziff. I der V vom 14. Mai 2003 (AS 2003 1290).
+
+Versicherung im Kernplan der Pensionskasse
+
+172.222.034.1
+
 2bis Im Falle eines Vorbezuges gemäss Artikel 56 oder nach der Überweisung eines
 Teils der Austrittsleistung infolge Scheidung gemäss Artikel 60 wird von der gemäss
-Absatz 2 berechneten Austrittsleistung der vorbezogene beziehungsweise überwiesene Betrag samt Zins abgezogen.20
+Absatz 2 berechneten Austrittsleistung der vorbezogene beziehungsweise überwiesene Betrag samt Zins abgezogen.25
 3 Hat die versicherte Person einen Teil der Einkaufssumme noch nicht beglichen, so
+
 wird der Barwert der ausstehenden Raten von der Austrittsleistung nach Absatz 1
 abgezogen.
 4 Hat sich der Arbeitgeber an der Einkaufssumme nach Artikel 21 beteiligt, so wird
+
 der entsprechende Betrag von der Austrittsleistung nach Absatz 1 abgezogen. Der
 Abzug vermindert sich mit jedem zurückgelegten vollen Beitragsjahr um einen
 Zehntel des vom Arbeitgeber übernommenen Betrages, wobei der Abzug pro Monat
@@ -1206,19 +1310,6 @@ Vorbezug und Verpfändung
 
 4 der WEFV können die versicherten Personen Leistungen von PUBLICA vor deren
 Fälligkeit vorbeziehen oder den Anspruch auf Leistungen verpfänden.
-
-19
-20
-
-20
-
-Fassung gemäss Ziff. I der V vom 14. Mai 2003 (AS 2003 1290).
-Eingefügt durch Ziff. I der V vom 14. Mai 2003 (AS 2003 1290).
-
-Versicherung im Kernplan der Pensionskasse
-
-172.222.034.1
-
 2 Für
 
 Vorbezug und Verpfändung zur Finanzierung von Wohneigentum kann
@@ -1231,27 +1322,43 @@ Vorbezug
 1 Die Gesuche für Vorbezüge zur Finanzierung von Wohneigentum zum eigenen
 
 Bedarf werden in der Reihenfolge ihres Eingangs behandelt.
-2 Der Mindestbetrag für den Vorbezug beträgt 20 000 Franken. Dieser Mindestbe-
+2 Der
 
-trag gilt nicht für den Erwerb von Anteilscheinen an Wohnbaugenossenschaften und
-von ähnlichen Beteiligungen.
+Mindestbetrag für den Vorbezug beträgt 20 000 Franken. Dieser Mindestbetrag gilt nicht für den Erwerb von Anteilscheinen an Wohnbaugenossenschaften
+und von ähnlichen Beteiligungen.
+
 3 Ein Vorbezug kann alle fünf Jahre geltend gemacht werden, letztmals drei Jahre
 
 vor Entstehung des frühestmöglichen Anspruchs auf Altersleistungen (Art. 33
 Abs. 1).
 4 Versicherte Personen dürfen bis zum 50. Altersjahr einen Betrag bis zur Höhe der
 
-Austrittsleistung beziehen. Versicherte Personen, die das 50. Altersjahr überschritten haben, dürfen höchstens die Austrittsleistung, auf die sie im 50. Altersjahr Anspruch gehabt hätten, oder die Hälfte der Austrittsleistung im Zeitpunkt des Bezuges
-in Anspruch nehmen.
-5 Macht eine versicherte Person von einem Vorbezug oder einer Verpfändung Ge-
+Austrittsleistung beziehen. Versicherte Personen, die das 50. Altersjahr überschritten
+haben, dürfen höchstens die Austrittsleistung, auf die sie im 50. Altersjahr Anspruch
+gehabt hätten, oder die Hälfte der Austrittsleistung im Zeitpunkt des Bezuges in
+Anspruch nehmen.
+5 Macht
 
-brauch, so hat sie die Vertragsdokumente über Erwerb, Erstellung von Wohneigentum oder Amortisation von Hypothekardarlehen, das Reglement bzw. den Mietoder Darlehensvertrag beim Erwerb von Anteilscheinen mit dem Wohnbauträger
+eine versicherte Person von einem Vorbezug oder einer Verpfändung
+Gebrauch, so hat sie die Vertragsdokumente über Erwerb, Erstellung von Wohneigentum oder Amortisation von Hypothekardarlehen, das Reglement bzw. den Miet-
+
+25
+
+Eingefügt durch Ziff. I der V vom 14. Mai 2003 (AS 2003 1290).
+
+21
+
+172.222.034.1
+
+Bundespersonal
+
+oder Darlehensvertrag beim Erwerb von Anteilscheinen mit dem Wohnbauträger
 und die entsprechenden Urkunden bei ähnlichen Beteiligungen einzureichen. Bei
 verheirateten versicherten Personen ist zusätzlich die schriftliche Zustimmung des
 Ehegatten erforderlich.
-6 Im Übrigen gelten die entsprechenden gesetzlichen Bestimmungen über die Woh-
+6 Im Übrigen gelten die entsprechenden gesetzlichen Bestimmungen über die Wohn-
 
-neigentumsförderung mit Mitteln der beruflichen Vorsorge.
+eigentumsförderung mit Mitteln der beruflichen Vorsorge.
 Art. 56
 
 Berechnung des verbleibenden Leistungsanspruchs
@@ -1260,34 +1367,26 @@ Berechnung des verbleibenden Leistungsanspruchs
 
 hältnis des vorbezogenen Betrages zum Barwert der erworbenen Leistungen vor der
 Überweisung gekürzt.
-2 ...21
+2 ...26
 3 Um eine Einbusse des Vorsorgeschutzes durch eine Leistungskürzung bei Tod
+
 oder Invalidität zu vermeiden, informiert PUBLICA die versicherte Person über die
 Möglichkeiten einer Risikoversicherung.
-
 Art. 57
 
 Rückzahlung und Einkauf von Versicherungsjahren
 
-1 Falls die versicherte Person den Vorbezug wieder zurückbezahlt, werden die da-
+1 Falls
 
-durch eingekauften Versicherungsjahre nach den Regeln von Artikel 20 Absatz 2
-21
-
-Aufgehoben durch Ziff. I der V vom 14. Mai 2003 (AS 2003 1290).
-
-21
-
-172.222.034.1
-
-Bundespersonal
-
+die versicherte Person den Vorbezug wieder zurückbezahlt, werden die
+dadurch eingekauften Versicherungsjahre nach den Regeln von Artikel 20 Absatz 2
 berechnet, wobei das Alter und der versicherte Verdienst im Zeitpunkt der Rückzahlung massgebend sind. Der Mindestbetrag für die Rückzahlung beträgt 20 000
 Franken. Die Rückzahlung in Form von Raten im Sinne von Artikel 20 Absatz 7 ist
 ausgeschlossen.
-2 Einkäufe von Versicherungsjahren sind nur möglich, soweit sich unter Berück-
 
-sichtigung der Vorbezüge nicht mehr als vierzig Versicherungsjahre ergeben.
+2 Einkäufe von Versicherungsjahren sind nur möglich, soweit sich unter Berücksich-
+
+tigung der Vorbezüge nicht mehr als vierzig Versicherungsjahre ergeben.
 Art. 58
 
 Verpfändung
@@ -1301,23 +1400,12 @@ Art. 59
 
 Übertragung eines Teils der Austrittsleistung bei Ehescheidung
 
-Bei Ehescheidung führt die gerichtlich bestimmte Übertragung eines Teils der Austrittsleistung an die Vorsorgeeinrichtung des geschiedenen Ehegatten zu einer Reduktion der versicherten Leistungen. Es gelten die entsprechenden Bestimmungen
+Bei Ehescheidung führt die gerichtlich bestimmte Übertragung eines Teils der
+Austrittsleistung an die Vorsorgeeinrichtung des geschiedenen Ehegatten zu einer
+Reduktion der versicherten Leistungen. Es gelten die entsprechenden Bestimmungen
 des ZGB, BVG und FZG.
-Art. 60
 
-Berechnung des verbleibenden Leistungsanspruchs, Wiedereinkauf
-
-1 Der Leistungsanspruch wird unter Abzug der an den geschiedenen Ehegatten der
-
-versicherten Person übertragenen Austrittsleistung neu berechnet. Die Versicherungsjahre werden so herabgesetzt, dass der Barwert der Leistungen um die übertragene Austrittsleistung reduziert wird.
-2 ...22
-3 Die versicherte Person kann die nach den Absätzen 1 und 2 reduzierten Leistungen
-ganz oder teilweise, mittels Einmaleinlage oder mit Raten wieder einkaufen. Artikel 20 Absatz 7 ist sinngemäss anwendbar. Der Wiedereinkauf berechnet sich nach
-Artikel 20 Absatz 6.
-4 Beträge, welche zugunsten der versicherten Person infolge Scheidung übertragen
-werden, werden gemäss Artikel 20 verwendet.
-
-22
+26
 
 22
 
@@ -1325,26 +1413,39 @@ Aufgehoben durch Ziff. I der V vom 14. Mai 2003 (AS 2003 1290).
 
 Versicherung im Kernplan der Pensionskasse
 
+Art. 60
+
 172.222.034.1
+
+Berechnung des verbleibenden Leistungsanspruchs, Wiedereinkauf
+
+1 Der Leistungsanspruch wird unter Abzug der an den geschiedenen Ehegatten der
+
+versicherten Person übertragenen Austrittsleistung neu berechnet. Die Versicherungsjahre werden so herabgesetzt, dass der Barwert der Leistungen um die übertragene Austrittsleistung reduziert wird.
+2 ...27
+3 Die versicherte Person kann die nach den Absätzen 1 und 2 reduzierten Leistungen
+
+ganz oder teilweise, mittels Einmaleinlage oder mit Raten wieder einkaufen. Artikel 20 Absatz 7 ist sinngemäss anwendbar. Der Wiedereinkauf berechnet sich nach
+Artikel 20 Absatz 6.
+4 Beträge, welche zugunsten der versicherten Person infolge Scheidung übertragen
+
+werden, werden gemäss Artikel 20 verwendet.
 
 9. Kapitel: Gemeinsame Bestimmungen; Rechtspflege
 Art. 61
 
 Auskunfts- und Meldepflicht der versicherten Person
 
-1 Neu
+1 Neu zu versichernde angestellte Personen sowie versicherte Personen sind ver-
 
-zu versichernde angestellte Personen sowie versicherte Personen sind
-verpflichtet, PUBLICA über alle Tatsachen, welche die Beziehung zu PUBLICA
+pflichtet, PUBLICA über alle Tatsachen, welche die Beziehung zu PUBLICA
 betreffen, wahrheitsgetreu Auskunft zu erteilen und alle erforderlichen Unterlagen
 einzureichen. Bezügerinnen und Bezüger von Invalidenleistungen von PUBLICA
 haben ihr anderweitiges Renten- und Erwerbseinkommen sowie die Änderung des
 Invaliditätsgrades PUBLICA zu melden.
-2 Versicherte
+2 Versicherte Personen, die Leistungen von PUBLICA beanspruchen, sind verpflich-
 
-Personen, die Leistungen von PUBLICA beanspruchen, sind ver-
-
-pflichtet:
+tet:
 a.
 
 dem AeD die notwendigen Auskünfte zu erteilen;
@@ -1366,11 +1467,21 @@ Pflichten erwachsen, hat der oder die Fehlbare PUBLICA zu ersetzen.
 4 Für die dem AeD erteilten Auskünfte gelten die Vorschriften über den Datenschutz
 
 in der Bundesverwaltung und die Bestimmungen über den AeD der Bundespersonalgesetzgebung.
-5 Ansprüche
+5 Ansprüche gegenüber anderen Versicherungen oder Haftpflichtigen sind PUBLI-
 
-gegenüber anderen Versicherungen oder Haftpflichtigen sind
-PUBLICA unaufgefordert zu melden. PUBLICA kann im Weigerungsfall die Bezahlung von Leistungen kürzen oder aussetzen.
+CA unaufgefordert zu melden. PUBLICA kann im Weigerungsfall die Bezahlung
+von Leistungen kürzen oder aussetzen.
+
+27
+
+Aufgehoben durch Ziff. I der V vom 14. Mai 2003 (AS 2003 1290).
+
+23
+
+172.222.034.1
 Art. 62
+
+Bundespersonal
 
 Abtretungs- und Verpfändungsverbot
 
@@ -1380,45 +1491,49 @@ Art. 63
 
 Verrechnung und Anrechnung
 
-Hat PUBLICA eine Austrittsleistung erbracht, so muss diese in dem Umfang zurückerstattet oder verrechnet werden, in dem PUBLICA in einem späteren Zeitpunkt
-Invaliden- oder Hinterlassenenleistungen auszurichten hat.
+Hat PUBLICA eine Austrittsleistung erbracht, so muss diese in dem Umfang
+zurückerstattet oder verrechnet werden, in dem PUBLICA in einem späteren Zeitpunkt Invaliden- oder Hinterlassenenleistungen auszurichten hat.
 Art. 64
 
 Berichtigung von Leistungen der Pensionskasse, Rückforderung,
 Verjährung
 
 1 Stellt sich nachträglich heraus, dass eine Leistung unrichtig festgesetzt worden ist,
-
 so berichtigt PUBLICA diese für künftige Auszahlungen. Geschuldete Leistungen
 werden mit Zinsen nachbezahlt.
+2 Wer eine Leistung von PUBLICA, auf die er keinen Anspruch hat, entgegen-
 
-23
-
-172.222.034.1
-
-Bundespersonal
-
-2 Wer eine Leistung von PUBLICA, auf die er keinen Anspruch hat, entgegennimmt, muss sie zurückerstatten. Die Rückerstattung erfolgt in der Regel mit Zins.
-In Härtefällen oder aus verwaltungsökonomischen Gründen kann auf die Rückforderung von Leistungen von PUBLICA ganz oder teilweise verzichtet werden; die Statuten regeln das Nähere.
+nimmt, muss sie zurückerstatten. Die Rückerstattung erfolgt in der Regel mit Zins.
+In Härtefällen oder aus verwaltungsökonomischen Gründen kann auf die Rückforderung von Leistungen von PUBLICA ganz oder teilweise verzichtet werden; die
+Statuten regeln das Nähere.
 3 Der Zins auf verspätet ausbezahlten Austrittsleistungen richtet sich nach Artikel 7
 
 FZV; auf den übrigen Kassenleistungen entspricht er dem technischen Zinssatz.
-4 Forderungen auf wiederkehrende Beiträge und Leistungen verjähren nach fünf Jah-
+4 Forderungen auf wiederkehrende Beiträge und Leistungen verjähren nach fünf
 
-ren, Forderungen auf einmalige Beiträge und Leistungen nach zehn Jahren.
+Jahren, Forderungen auf einmalige Beiträge und Leistungen nach zehn Jahren.
 Art. 65
 
 Rechtspflege
 
-1 Für Klagen wegen Streitigkeiten zwischen PUBLICA und den Arbeitgebern, versi-
+1 Für
 
-cherten Personen oder Rentnerinnen und Rentnern sind die von den Kantonen nach
-Artikel 73 BVG bezeichneten Behörden zuständig.
+Klagen wegen Streitigkeiten zwischen PUBLICA und den Arbeitgebern,
+versicherten Personen oder Rentnerinnen und Rentnern sind die von den Kantonen
+nach Artikel 73 BVG bezeichneten Behörden zuständig.
+
 2 Gerichtsstand ist der schweizerische Sitz oder Wohnsitz des oder der Beklagten
+
 oder der Ort des Betriebes, bei dem die versicherte Person angestellt worden ist.
 3 Letztinstanzliche Entscheide der kantonalen Behörden können mit Verwaltungs-
 
 gerichtsbeschwerde beim Eidgenössischen Versicherungsgericht angefochten werden.
+
+24
+
+Versicherung im Kernplan der Pensionskasse
+
+172.222.034.1
 
 10. Kapitel: Schlussbestimmungen
 1. Abschnitt: Übergangsbestimmungen
@@ -1431,7 +1546,8 @@ Zeitlicher Geltungsbereich des Kernplanes
 übertretenden versicherten Personen ab Übertrittsdatum.
 2 Liegt der Beginn der Arbeitsunfähigkeit, die zu einer späteren Invalidität nach
 
-Übertritt zu PUBLICA führt, in einem Zeitraum vor Übertritt zu PUBLICA, so gelangen die Bestimmungen dieser Verordnung zur Anwendung, falls der Anspruch
+Übertritt zu PUBLICA führt, in einem Zeitraum vor Übertritt zu PUBLICA, so
+gelangen die Bestimmungen dieser Verordnung zur Anwendung, falls der Anspruch
 auf Invaliditätsleistungen nach Inkrafttreten dieser Verordnung entsteht.
 Art. 67
 
@@ -1441,19 +1557,13 @@ Art. 67
 
 der Barwert ihrer bereits erworbenen Leistungen gutgeschrieben.
 2 Der Anteil des Barwertes, der dem versicherten Verdienst bis zum Zweifachen des
+
 oberen Grenzbetrages gemäss Artikel 8 BVG entspricht, wird im Kernplan auf
 Grund der bisherigen Versicherungsjahre gutgeschrieben. Der Anteil, der den darüber liegenden Lohnanteilen entspricht, wird der versicherten Person im Rahmen
 des Ergänzungsplanes gutgeschrieben. Hat der Arbeitgeber der versicherten Person
 keinen Ergänzungsplan, so wird dieser Anteil dem Sondersparkonto im Kernplan
 gutgeschrieben. Vorbehalten bleiben die Bestimmungen von Artikel 71.
-
-24
-
-Versicherung im Kernplan der Pensionskasse
-
 Art. 68
-
-172.222.034.1
 
 Unbezahlter Urlaub zum Zeitpunkt des Übertritts
 
@@ -1480,7 +1590,13 @@ Monate vor diesem Zeitpunkt kündigen.
 2 Die Bestimmungen von Artikel 66 in Verbindung mit Artikel 10 gelten analog für
 
 die in PUBLICA übergetretenen freiwillig versicherten Personen.
-Art. 7123
+
+25
+
+172.222.034.1
+Art. 7128
+
+Bundespersonal
 
 Bisheriger versicherter Verdienst
 
@@ -1490,7 +1606,7 @@ Absatz 1 PKB-Gesetz beibehalten, sind mit dem gesamten versicherten Verdienst im
 bisherigen Umfang im Kernplan versichert.
 2 Versicherte Personen, die nach Artikel 25 Absätze 2 und 3 der Verordnung vom
 
-24. August 199424 über die Pensionskasse des Bundes (PKB-Statuten) ihren bisherigen höheren versicherten Verdienst beibehalten haben, werden mit Übertritt zu
+24. August 199429 über die Pensionskasse des Bundes (PKB-Statuten) ihren bisherigen höheren versicherten Verdienst beibehalten haben, werden mit Übertritt zu
 PUBLICA im Kernplan nur noch mit dem aktuellen versicherten Verdienst berücksichtigt.
 3 Im Umfang des wegfallenden versicherten Verdienstes wird die versicherte Person
 
@@ -1502,30 +1618,16 @@ sie nach Massgabe des wegfallenden versicherten Verdienstes ein Sondersparkonto.
 für die Beitragszahlung:
 a.
 
-23
-24
-25
-
-Wenn die versicherte Person vor dem Übertritt zu PUBLICA nach Artikel 25 Absatz 2 der PKB-Statuten auch die Beiträge des Arbeitgebers übernommen hatte, so entrichtet sie neben ihren eigenen Beiträgen auch diejenigen des Arbeitgebers nach Anhang 1 der Verordnung vom 25. April 200125
-Fassung gemäss Ziff. I der V vom 26. Juni 2002, in Kraft seit 1. Aug. 2002
-(AS 2002 2667).
-SR 172.222.1
-SR 172.222.034.2
-
-25
-
-172.222.034.1
-
-Bundespersonal
-
+Wenn die versicherte Person vor dem Übertritt zu PUBLICA nach Artikel 25 Absatz 2 der PKB-Statuten auch die Beiträge des Arbeitgebers übernommen hatte, so entrichtet sie neben ihren eigenen Beiträgen auch diejenigen des Arbeitgebers nach Anhang 1 der Verordnung vom 25. April 200130
 über die Versicherung im Ergänzungsplan der Pensionskasse des Bundes
 (PKBV 2).
+
 b.
 
 Wenn sich vor dem Übertritt der versicherten Person zu PUBLICA der
-Arbeitgeber nach Artikel 25 Absatz 3 der PKB-Statuten an den Kosten beteiligt hatte, so werden die Beiträge gemäss Anhang 1 der PKBV 2 aufgeteilt. Die Umsetzung der vor der Überführung in PUBLICA zwischen der
-versicherten Person und dem Arbeitgeber vereinbarten Abweichungen über
-die Beitragspflicht ist Sache des Arbeitgebers.
+Arbeitgeber nach Artikel 25 Absatz 3 der PKB-Statuten an den Kosten beteiligt hatte, so werden die Beiträge gemäss Anhang 1 der PKBV 2 aufgeteilt.
+Die Umsetzung der vor der Überführung in PUBLICA zwischen der versicherten Person und dem Arbeitgeber vereinbarten Abweichungen über die
+Beitragspflicht ist Sache des Arbeitgebers.
 
 Art. 72
 
@@ -1537,28 +1639,39 @@ Versicherungsjahren werden mit dem Übertritt in PUBLICA in versicherungstechnis
 sind in dem zu übertragenden Barwert gemäss Artikel 67 berücksichtigt.
 2 Die Versicherungsjahre unter dem 22. Altersjahr gemäss Artikel 27 Absatz 2 der
 
-PKB-Statuten26 sind mit dem gutgeschriebenen Barwert nach Artikel 67 Absatz 1
+PKB-Statuten31 sind mit dem gutgeschriebenen Barwert nach Artikel 67 Absatz 1
 abgegolten. Für die Berechnung der Mindestaustrittsleistung nach Artikel 53 Absatz
 2 werden die ab dem 20. und vor dem 22. Altersjahr geleisteten Beiträge der versicherten Person mitberücksichtigt.
+28
+29
+30
+31
+
+26
+
+Fassung gemäss Ziff. I der V vom 26. Juni 2002, in Kraft seit 1. Aug. 2002
+(AS 2002 2667).
+[AS 1995 533 3705, 1999 2451. AS 2004 301 Art. 1]
+SR 172.222.034.2
+[AS 1995 533 3705, 1999 2451. AS 2004 301 Art. 1]
+
+Versicherung im Kernplan der Pensionskasse
+
+172.222.034.1
+
 3 Im Zeitpunkt des Übertritts zu PUBLICA pendente Einkaufsofferten werden nach
 
 Massgabe dieser Verordnung behandelt. Die Frist zur Annahme der Offerte beträgt
 längstens sechs Monate.
-Art. 7327
+Art. 7332
 
 Renten nach bisherigem Recht
 
 1 Unter bisherigem Recht entstandene Altersrenten und Renten infolge administrati-
 
-ver Auflösung des Dienstverhältnisses im Sinne von Artikel 43 der PKB-Statuten28
+ver Auflösung des Dienstverhältnisses im Sinne von Artikel 43 der PKB-Statuten33
 werden betragsmässig in PUBLICA überführt.
 2 Die Vorschriften dieser Verordnung finden Anwendung:
-
-26
-27
-28
-
-26
 
 a.
 
@@ -1579,88 +1692,119 @@ Rentnerin, oder
 3. bei der Neuberechnung des Leistungsanspruches durch die Militär-,
 Unfall- oder eine andere Sozialversicherung.
 
-SR 172.222.1
-Fassung gemäss Ziff. I der V vom 14. Mai 2003 (AS 2003 1290).
-SR 172.222.1
-
-Versicherung im Kernplan der Pensionskasse
-
-172.222.034.1
-
 3 Zusätzlich zu den in Absatz 2 Buchstaben b und c genannten Fällen finden die
 
 Vorschriften dieser Verordnung auch Anwendung bei Scheidung der Ehe des Rentners oder der Rentnerin, sofern er oder sie einen Zuschlag gemäss Artikel 40 Absatz 1 Buchstabe b Ziffer 3 der PKB-Statuten bezieht.
-4 Für Kinder- und Waisenrenten finden die Vorschriften dieser Verordnung nur un-
+4 Für Kinder- und Waisenrenten finden die Vorschriften dieser Verordnung nur
 
-ter der Voraussetzung Anwendung, dass der Hauptrentenanspruch nach den neuen
+unter der Voraussetzung Anwendung, dass der Hauptrentenanspruch nach den neuen
 Vorschriften gestützt auf Absatz 2 Buchstaben b und c berechnet wurde. Ansonsten
 bleiben die Kinder- und Waisenrentenansprüche mit Ausnahme der Anpassung an
 die Teuerung unverändert.
 5 Ein Rentenanspruch, der gestützt auf Artikel 34 Absatz 4 der PKB-Statuten infolge
+
 Wiederverheiratung des überlebenden Ehegatten oder der überlebenden Ehegattin
 ruht, erlischt am Tag des Übertritts. Ist die Frist von einem Jahr gemäss Artikel 34
-Absatz 4 der PKB-Statuten noch nicht abgelaufen, so kann der überlebende Ehegatte oder die überlebende Ehegattin das Begehren um Auskauf des Rentenanspruches stellen.
+Absatz 4 der PKB-Statuten noch nicht abgelaufen, so kann der überlebende Ehegatte
+oder die überlebende Ehegattin das Begehren um Auskauf des Rentenanspruches
+stellen.
 6 Für Renten nach Artikel 43 der PKB-Statuten gilt Artikel 29 Absatz 7 dieser Ver-
 
 ordnung sinngemäss.
 7 Invalidenrenten, die unter bisherigem Recht entstanden sind, werden betragsmässig
 
 in eine Berufsinvalidenrente überführt.
-8 Nach dem Übertritt erstmals zugesprochene Invalidenrenten nach IVG mit Rentenbeginn nach dem Übertritt beeinflussen den überführten Rentenbetragnicht.
-9 Verfügt die Invalidenversicherung über
 
-den Rentenanspruch und setzt sie den
-Invaliditätsgrad ab einem vor dem Übertritt liegenden Zeitpunkt neu fest, so wird
-der Anspruch für die vor dem Übertritt liegende Zeit gestützt auf die PKB-Statuten
-neu festgelegt und per Übertrittsdatum betragsmässig in eine Berufsinvalidenrente
-überführt.
+32
+33
 
-10 Verfügt die Invalidenversicherung nach dem Übertritt revisionsweise über den
-
-Rentenanspruch und setzt sie den Invaliditätsgrad ab einem nach dem Übertritt liegenden Zeitpunkt neu fest, so wird der Anspruch auf Grund der vorliegenden Verordnung festgesetzt.
-11 Nach dem Übertritt rückwirkend auf einen Zeitpunkt vor dem Übertritt zugespro-
-
-chene Berufsinvalidenrenten sind den im Zeitpunkt des Übertritts nach bisherigem
-Recht laufenden Invalidenrenten gleichgestellt. Der Arbeitgeber erstattet PUBLICA
-das fehlende Deckungskapital.
+Fassung gemäss Ziff. I der V vom 14. Mai 2003 (AS 2003 1290).
+[AS 1995 533 3705, 1999 2451. AS 2004 301 Art. 1]
 
 27
 
 172.222.034.1
 
-Art. 74
-
 Bundespersonal
+
+8 Nach dem Übertritt erstmals zugesprochene Invalidenrenten nach IVG mit Renten-
+
+beginn nach dem Übertritt beeinflussen den überführten Rentenbetrag nicht.
+9 Verfügt die IV über den Rentenanspruch und setzt sie den Invaliditätsgrad ab
+
+einem vor dem Übertritt liegenden Zeitpunkt neu fest, so wird der Anspruch für die
+vor dem Übertritt liegende Zeit gestützt auf die PKB-Statuten neu festgelegt und per
+Übertrittsdatum betragsmässig in eine Berufsinvalidenrente überführt.
+10 Verfügt die IV nach dem Übertritt revisionsweise über den Rentenanspruch und
+setzt sie den Invaliditätsgrad ab einem nach dem Übertritt liegenden Zeitpunkt neu
+fest, so wird der Anspruch auf Grund der vorliegenden Verordnung festgesetzt.
+11 Nach dem Übertritt rückwirkend auf einen Zeitpunkt vor dem Übertritt zugesprochene Berufsinvalidenrenten sind den im Zeitpunkt des Übertritts nach bisherigem
+Recht laufenden Invalidenrenten gleichgestellt. Der Arbeitgeber erstattet PUBLICA
+das fehlende Deckungskapital.
+
+Art. 74
 
 Übergangsgenerationen nach bisherigem Recht
 
 Die Rechte der Angehörigen der weiblichen Eintrittsgeneration gemäss Artikel 71
-Absatz 1 der PKB-Statuten29 werden gewährleistet. An Stelle des festen Zuschlages
-tritt die nach dieser Verordnung berechnete Überbrückungsrente, welche nicht rückzahlbar ist. Das für die Finanzierung dieser Leistungen im Zeitpunkt der tatsächlichen Pensionierung fehlende Deckungskapital ist PUBLICA vom Arbeitgeber und
-bei den freiwillig Versicherten vom Bund zu vergüten. Sie können dafür Arbeitgeberreserven verwenden.30
+Absatz 1 der PKB-Statuten34 werden gewährleistet. An Stelle des festen Zuschlages
+tritt die nach dieser Verordnung berechnete Überbrückungsrente, welche nicht
+rückzahlbar ist. Das für die Finanzierung dieser Leistungen im Zeitpunkt der tatsächlichen Pensionierung fehlende Deckungskapital ist PUBLICA vom Arbeitgeber
+und bei den freiwillig Versicherten vom Bund zu vergüten. Sie können dafür
+Arbeitgeberreserven verwenden.35
+Art. 74a36
+
+Übergangsbestimmungen zur Änderung vom 24. November 2004
+
+1 Die am 31. Dezember 2004 bei PUBLICA freiwillig versicherten Personen behal-
+
+ten ihren Status als freiwillig Versicherte bis am 31. Dezember 2005 bei.
+2 Sie entrichten neben ihren Beiträgen auch die des Arbeitgebers.
+3 Kommt die freiwillig versicherte Person vor dem vollendeten 60. Altersjahr mit
+
+drei Monatsbeiträgen (Art. 17) in Rückstand, so erfolgt ein Ausschluss mit der
+Abgeltung der Austrittsleistung gemäss dieser Verordnung. Kommt die freiwillig
+versicherte Person nach dem vollendeten 60. Altersjahr mit drei Monatsbeiträgen in
+Rückstand, so erhält sie eine Altersrente auf der Basis der erworbenen Rente. Allfällig noch ausstehende Beiträge werden verrechnet.
+4 Auf am 31. Dezember 2004 laufenden Renten, die auf Grund einer freiwilligen
+
+Versicherung nach Artikel 10 des bisherigen Rechts ausgerichtet werden, wird der
+Teuerungsausgleich nur unter der Voraussetzung gewährt, dass dafür Reserven aus
+Zinsüberschüssen zur Verfügung stehen.
+5 Die freiwillig versicherten Personen bilden für die Berechnung der Verwaltungs-
+
+kosten ein eigenes Vorsorgewerk. Die Statuten bestimmen das Nähere.
+34
+35
+36
+
+28
+
+[AS 1995 533 3705, 1999 2451. AS 2004 301 Art. 1]
+3. und 4. Satz eingefügt durch Ziff. I der V vom 14. Mai 2003 (AS 2003 1290).
+Eingefügt durch Ziff. I der V vom 24. Nov. 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 5011).
+
+Versicherung im Kernplan der Pensionskasse
+
+172.222.034.1
 
 2. Abschnitt: Inkrafttreten
 Art. 75
 Diese Verordnung tritt am 1. Januar 2002 in Kraft.
 
 29
-30
-
-28
-
-SR 172.222.1
-3. und 4. Satz eingefügt durch Ziff. I der V vom 14. Mai 2003 (AS 2003 1290).
 
 172.222.034.1
 
-Versicherung im Kernplan der Pensionskasse
+Bundespersonal
 
 Anhang 1
 (Art. 20 Abs. 2)
 
 Tarif für die Berechnung der Kosten für den Einkauf
 von Versicherungsjahren, bzw. des Barwertes der Altersrente
-und der damit verbundenen Leistungen31
+und der damit verbundenen Leistungen37
 Alter
 
 Faktor
@@ -1761,15 +1905,15 @@ Faktor
 14.425
 14.558
 
-31
-
-Die Tabellenwerte sind nach den Grundlagen EVK 2000 berechnet.
-
-29
+37
 
 30
 
-32
+Die Tabellenwerte sind nach den Grundlagen EVK 2000 berechnet.
+
+31
+
+38
 
 22
 23
@@ -1901,9 +2045,9 @@ Die Tabellenwerte sind nach den Grundlagen EVK 2000 berechnet.
 
 Monate
 
-Amortisationen bis zum Alter 6032
+Amortisationen bis zum Alter 6038
 
-Bundespersonal
+Versicherung im Kernplan der Pensionskasse
 
 5
 
@@ -2057,7 +2201,7 @@ Anhang 2
 
 172.222.034.1
 
-31
+32
 
 40
 41
@@ -2081,6 +2225,8 @@ Anhang 2
 59
 
 Jahre
+
+Bundespersonal
 
 0.6277
 0.6500
@@ -2152,8 +2298,6 @@ Monate
 10.3199
 
 2
-
-Versicherung im Kernplan der Pensionskasse
 
 0.6332
 0.6560
@@ -2366,12 +2510,12 @@ Versicherung im Kernplan der Pensionskasse
 
 172.222.034.1
 
-Bundespersonal
+Versicherung im Kernplan der Pensionskasse
 
 Anhang 3
 (Art. 36 Abs. 3)
 
-Tarif für die Rückzahlung der Überbrückungsrente33
+Tarif für die Rückzahlung der Überbrückungsrente39
 Monatliche Kürzung der Altersrente infolge Bezuges einer Überbrückungsrente von
 1000 Franken
 Alter zu Beginn der Auszahlung
@@ -2405,8 +2549,14 @@ Monatliche Altersrente: 3000 Franken
 Überbrückungsrente: 1200 Franken, ausgerichtet von 62–65 Jahren
 Monatliche Kürzung der Altersrente ab Alter 65: Fr. 134.30 = 1 200/1000 x 111.90
 
-33
-
-32
+39
 
 Die Tabellenwerte sind nach der Grundlage EVK 2000 berechnet.
+
+33
+
+172.222.034.1
+
+34
+
+Bundespersonal
