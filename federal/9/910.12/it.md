@@ -4,8 +4,8 @@ sr: "910.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/1198_1198_1198"
 title: "Ordinanza del 28 maggio 1997 sulla protezione delle denominazioni di origine e delle indicazioni geografiche dei prodotti agricoli, dei prodotti agricoli trasformati, dei prodotti silvicoli e dei prodotti silvicoli trasformati (Ordinanza DOP/IGP)"
 lang: "it"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1198_1198_1198/20000101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1198_1198_1198-20000101-it-pdf-a.pdf"
+version: "2001-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1198_1198_1198/20010201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1198_1198_1198-20010201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e dei prodotti agricoli trasformati
 910.12
 
 (Ordinanza DOP/IGP)
-del 28 maggio 1997 (Stato 22 febbraio 2000)
+del 28 maggio 1997 (Stato 23 gennaio 2001)
 
 Il Consiglio federale svizzero,
 visti gli articoli 14 capoverso 1 lettera d e 16 della legge sull’agricoltura1,2
@@ -32,7 +32,7 @@ Principio
 
 prodotti agricoli trasformati che sono iscritti nel registro federale sono protette.
 2 Possono essere utilizzate soltanto alle condizioni stabilite dalla presente ordinanza.
-3 Le denominazioni dei vini sono rette dal decreto federale del 19 giugno 1992 3 sulla
+3 Le denominazioni dei vini sono rette dal decreto federale del 19 giugno 19923 sulla
 
 viticoltura.
 Art. 2
@@ -222,9 +222,8 @@ Decisione e pubblicazione
 1 L'Ufficio decide sulla conformità della domanda alle esigenze degli articoli 2 a 7,
 
 tenendo conto in particolare del parere della Commissione.
-2 Se accetta la domanda, questa viene pubblicata, con gli elementi principali del-
+2 Se accetta la domanda, questa viene pubblicata, con gli elementi principali dell'elenco degli obblighi, nel Foglio ufficiale svizzero di commercio.
 
-l'elenco degli obblighi, nel Foglio ufficiale svizzero di commercio.
 Art. 10
 
 Opposizione
@@ -250,7 +249,6 @@ Nuovo testo giusta il n. I 10 dell’O del 7 dic. 1998 (RU 1999 303).
 Agricoltura
 
 2 L’opposizione deve essere inoltrata per scritto all’Ufficio entro tre mesi dalla data
-
 di pubblicazione della domanda di registrazione.
 3 Possono essere addotti in particolare i seguenti motivi di opposizione:
 
@@ -276,9 +274,8 @@ Art. 11
 Decisione su opposizione
 
 1 L'Ufficio decide sull'opposizione dopo aver sentito la Commissione.
-2 Sente parimenti l'Istituto federale della proprietà intellettuale nel caso in cui l'op-
+2 Sente parimenti l'Istituto federale della proprietà intellettuale nel caso in cui l'opposizione si basa sul motivo menzionato all'articolo 10 capoverso 3 lettera d.
 
-posizione si basa sul motivo menzionato all'articolo 10 capoverso 3 lettera d.
 Art. 12
 
 Registrazione e pubblicazione
@@ -356,8 +353,8 @@ Impiego della menzione DOP o IGP
 
 nazione d'origine (DO) o denominazione di origine protetta (DOP) oppure denominazione di origine controllata (DOC).
 2 Soltanto un'indicazione geografica registrata può recare la menzione indicazione
-geografica (IG) o indicazione geografica protetta (IGP).
 
+geografica (IG) o indicazione geografica protetta (IGP).
 Art. 17
 
 Estensione della protezione
@@ -423,9 +420,9 @@ Prodotti che non adempiono il capitolato d’oneri
 
 I prodotti agricoli e i prodotti agricoli trasformati che non adempiono le condizioni
 per l’impiego di una denominazione d’origine o indicazione geografica registrata,
-ma che prima della pubblicazione della domanda d’iscrizione sono stati immessi legalmente in commercio sotto questa denominazione per almeno cinque anni, possono ancora essere fabbricati, confezionati e immessi in commercio per altri cinque
-anni dopo la pubblicazione della registrazione sempreché dall’etichettatura risulti
-chiaramente che le condizioni per l’impiego della denominazione non sono adempite.
+ma che prima della pubblicazione delle domanda di registrazione sono stati immessi
+legalmente in commercio sotto questa denominazione per almeno cinque anni, possono ancora essere fabbricati, confezionati e immessi in commercio per altri cinque
+anni dopo la pubblicazione della registrazione.
 
 Sezione 4: Controllo
 Art. 18
@@ -445,47 +442,47 @@ Organismi di certificazione
 
 1 Gli organismi di certificazione devono essere accreditati conformemente all'ordi-
 
-nanza del 17 giugno 1996 8 sull'accreditamento e sulla designazione.
+nanza del 17 giugno 19968 sull'accreditamento e sulla designazione.
 2 L'Ufficio riconosce, dopo aver udito il Servizio d'accreditamento svizzero, gli or-
 
 ganismi esteri d'accreditamento che desiderano svolgere la loro attività sul territorio
 svizzero, se sono in grado di comprovare qualifiche equivalenti a quelle richieste in
 Svizzera. Essi dovranno in particolare dimostrare di essere a conoscenza della pertinente legislazione svizzera.
 3 È fatto salvo l'articolo 18 capoverso 3 della legge federale del 6 ottobre 19959 sugli
-
 ostacoli tecnici al commercio.
+
 Art. 20
 
 Denuncia di irregolarità
 
 Gli organismi di certificazione segnalano all'Ufficio e ai chimici cantonali competenti le irregolarità constatate in occasione dei loro controlli.
+Art. 21
 
+Sorveglianza
+
+1 L'Ufficio sorveglia gli organismi di certificazione con riserva della sorveglianza
+
+prevista dall'ordinanza del 17 giugno 199610 sull'accreditamento e sulla designazione.
 6
 7
 8
 9
+10
 
 6
 
-Introdotto dal n. I dell’O del 12 gen. 2000 (RU 2000 379).
-Introdotto dal n. I 10 dell’O del 7 dic. 1998 (RU 1999 303).
+Introdotto dal n. I dell’O del 12 gen. 2000 (RU 2000 379). Nuovo testo giusta il n. I
+dell’O del 10 gen. 2001 (RU 2001 143).
+Introdotto dal n. I 10 dell'O del 7 dic. 1998 (RU 1999 303).
 RS 946.512
 RS 946.51
+RS 946.512
 
 Protezione delle denominazioni di origine e delle indicazioni geografiche
 
-Art. 21
-
 910.12
 
-Sorveglianza
-
-1 L’Ufficio sorveglia gli organismi di certificazione con riserva della sorveglianza
-
-prevista dall’ordinanza del 17 giugno 199610 sull’accreditamento e sulla designazione.
-2 I Cantoni sono incaricati del controllo dell’utilizzazione delle denominazioni pro-
-
-tette nell’ambito delle competenze loro attribuite dalla legislazione sulle derrate alimentari.
+2 I Cantoni sono incaricati del controllo dell’utilizzazione delle denominazioni protette nell’ambito delle competenze loro attribuite dalla legislazione sulle derrate alimentari.
 
 Sezione 5: Disposizioni finali
 Art. 22
@@ -517,13 +514,14 @@ Art. 84 cpv. 2 e 3
 Abrogati
 Art. 123 cpv. 4 terza frase
 ...
-
-10
+Art. 204 cpv. 4 lett. b
+...
+Art. 428 cpv. 2 seconda frase
+...
 11
 12
 13
 
-RS 946.512
 Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
 [RU 1982 3, 1990 765, 1995 3463]
 RS 817.02. Le modificazioni qui appresso sono state inserite nel testo menzionato.
@@ -534,10 +532,6 @@ RS 817.02. Le modificazioni qui appresso sono state inserite nel testo menzionat
 
 Agricoltura
 
-Art. 204 cpv. 4 lett. b
-...
-Art. 428 cpv. 2 seconda frase
-...
 Art. 2514
 Art. 26
 
@@ -546,8 +540,8 @@ Entrata in vigore
 1 Fatto salvo il capoverso 2, la presente ordinanza entra in vigore il 1° luglio 1997.
 2 L'abrogazione degli articoli 75 capoversi 1 e 2 lettere a-e e 84 capoversi 2 e 3 del-
 
-l'ordinanza del 1° marzo 199515 sulle derrate alimentari (art. 24) entra in vigore il 1°
-luglio 2002.
+l'ordinanza del 1° marzo 199515 sulle derrate alimentari (art. 24) entra in vigore il
+1° luglio 2002.
 
 14
 15
