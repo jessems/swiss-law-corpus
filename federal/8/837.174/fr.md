@@ -4,8 +4,8 @@ sr: "837.174"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/1101_1101_1101"
 title: "Ordonnance du 3 mars 1997 sur la prévoyance professionnelle obligatoire des chômeurs"
 lang: "fr"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1101_1101_1101/20010101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1101_1101_1101-20010101-fr-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1101_1101_1101/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1101_1101_1101-20020101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,10 +15,11 @@ des chômeurs
 
 837.174
 
-du 3 mars 1997 (Etat le 23 janvier 2001)
+du 3 mars 1997 (Etat le 29 janvier 2002)
 
 Le Conseil fédéral suisse,
-vu l’article 22a, 3e alinéa, de la loi sur l’assurance-chômage1 (LACI);
+vu l’article 22a, 3e alinéa, de la loi du 25 juin 1982 sur l’assurance-chômage1
+(LACI);
 vu l’article 97, 1er alinéa, de la loi fédérale du 25 juin 19822 sur la prévoyance professionnelle vieillesse, survivants et invalidité (LPP),
 arrête:
 
@@ -121,10 +122,10 @@ et d’invalidité
 1 Les prestations versées en cas de décès ou d’invalidité se calculent sur la base du
 salaire coordonné de la période de contrôle au cours de laquelle l’événement assuré
 s’est produit. Si l’assuré ne peut se conformer aux prescriptions de contrôle, en raison de l’événement, les jours de chaque période de contrôle antérieurs à la survenance de l’événement sont considérés comme contrôlés.
-2 Le montant des rentes se calcule sur la base de la somme des bonifications de
 
-vieillesse afférentes aux années manquantes depuis le début de l’assurance jusqu’à
-l’âge ouvrant le droit à la retraite, sans intérêts.
+2 Le montant des rentes se calcule sur la base de l’avoir de vieillesse acquis par
+
+l’assuré avant le début de l’assurance et de la somme des bonifications de vieillesse
 
 4
 5
@@ -144,9 +145,11 @@ Nouvelle teneur selon le ch. I de l’O du 15 sept. 1999, en vigueur depuis le 1
 
 Prévoyance professionnelle obligatoire des chômeurs
 
-Art. 7
-
 837.174
+
+afférentes aux années manquantes depuis le début de l’assurance jusqu’à l’âge
+ouvrant le droit à la retraite, sans intérêts.8
+Art. 7
 
 Cessation de l’affiliation des chômeurs à l’assurance obligatoire
 
@@ -166,25 +169,16 @@ Art. 8
 
 Fixation du taux de cotisation
 
-1 Pour les risques de décès et d’invalidité, le taux de cotisation des femmes et des
+1 Pour les risques de décès et d’invalidité, le taux de cotisation des assurés se monte
 
-hommes se monte à:
-a.
-
-2,20 % du salaire journalier coordonné jusqu’à l’âge de 54 ans;
-
-b.
-
-1,10 % du salaire journalier coordonné dès 55 ans.8
-
+à 2,2 % du salaire journalier coordonné.9
 2 L’institution supplétive contrôle régulièrement si le taux de cotisation couvre les
-
 frais et fait rapport à l’organe de compensation de l’assurance-chômage, au moins
 une fois par an. Si le taux de cotisation doit être adapté en raison de l’évolution du
-risque, l’institution supplétive présente à l’organe de compensation de l’assurancechômage une proposition d’adaptation à transmettre au Conseil fédéral.9
+risque, l’institution supplétive présente à l’organe de compensation de l’assurancechômage une proposition d’adaptation à transmettre au Conseil fédéral.10
 3 La proposition d’adaptation du taux de cotisation doit être transmise à l’organe de
 compensation de l’assurance-chômage au plus tard trois mois avant la date effective
-de l’adaptation.10
+de l’adaptation.11
 4 L’institution supplétive établit une statistique des risques de décès et d’invalidité
 des chômeurs.
 
@@ -206,8 +200,10 @@ l’assurance-chômage sont déductibles des revenus soumis aux impôts directs 
 8
 9
 10
+11
 
-Nouvelle teneur selon le ch. I de l’O du 20 déc. 2000 (RO 2001 142).
+Nouvelle teneur selon le ch. I de l'O du 19 déc. 2001 (RO 2002 202).
+Nouvelle teneur selon le ch. I de l'O du 19 déc. 2001 (RO 2002 202).
 Nouvelle teneur selon le ch. I de l’O du 15 sept. 1999, en vigueur depuis le 1er janv. 2000
 (RO 1999 2551).
 Nouvelle teneur selon le ch. I de l’O du 15 sept. 1999, en vigueur depuis le 1er janv. 2000
