@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998 (RVOV)"
 short: "RVOV"
 lang: "de"
-version: "2000-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20000801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20000801-de-pdf-a.pdf"
+version: "2000-11-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20001115/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20001115-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verwaltungsorganisationsverordnung
 172.010.1
 
 (RVOV)
-vom 25. November 1998 (Stand am 25. Juli 2000)
+vom 25. November 1998 (Stand am 14. November 2000)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 24, 43 und 47 des Regierungs- und
@@ -806,14 +806,13 @@ Servetschs dal parlament
 14
 
 Bereinigt gemäss Art. 17 Abs. 4 der Organisationsverordnung für das Eidgenössische
-Volkswirtschaftsdepartement vom 14. Juni 1999 (SR 172.216.1), Anhang Ziff. 2 der
-Organisationsverordnung vom 6. Dez. 1999 für das Eidgenössische Departement für
-Umwelt, Verkehr, Energie und Kommunikation (SR 172.217.1), Anhang Ziff. II 5 der
+Volkswirtschaftsdepartement vom 14. Juni 1999 (SR 172.216.1), Anhang Ziff. 2 der Organisationsverordnung vom 6. Dez. 1999 für das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation (SR 172.217.1), Anhang Ziff. II 5 der
 Organisationsverordnung EJPD vom 17. Nov. 1999 (SR 172.213.1), Art. 18 Abs. 3 der
 Organisationsverordnung VBS vom 13. Dez. 1999 (SR 172.214.1), Art. 19 der V vom
 23. Febr. 2000 über die Meteorologie und Klimatologie (SR 429.11), Ziff II der V vom
-28. Juni 2000 (AS 2000 1849) und Art. 19 Ziff. 3 der Organisationsverordnung für das
-EDI vom 28. Juni 2000 (SR 172.212.1).
+28. Juni 2000 (AS 2000 1849), Art. 19 Ziff. 3 der Organisationsverordnung für das EDI
+vom 28. Juni 2000 (SR 172.212.1) und Art. 13 der V über die Pflege des schweizerischen
+Erscheinungsbildes im Ausland vom 25. Okt. 2000 (SR 194.11).
 
 Regierungs- und Verwaltungsorganisationsverordnung
 
@@ -850,7 +849,10 @@ Direction du développement et de la coopération
 Direzione dello sviluppo e della cooperazione
 Direcziun per svilup e cooperaziun
 2. Verwaltungseinheiten der dezentralen Bundesverwaltung:
-Keine
+Präsenz Schweiz
+Présence Suisse
+Presenza Svizzera
+Preschientscha Svizra
 
 15
 
@@ -1084,11 +1086,9 @@ Gruppo della dottrina e dell’istruzione operativa
 Gruppa da doctrina e d'instrucziun operativa
 Untergruppe Friedensförderung und Sicherheitskooperation des
 Generalstabes
-Groupe de la promotion de la paix et de la coopération en matière de
-sécurité
+Groupe de la promotion de la paix et de la coopération en matière de sécurité
 Gruppo promovimento della pace e cooperazione per la sicurezza
-Gruppa da promoziun da la pasch e cooperaziun da segirezza dal stab
-general
+Gruppa da promoziun da la pasch e cooperaziun da segirezza dal stab general
 Heer
 Forces terrestres
 Forze terrestri

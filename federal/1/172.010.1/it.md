@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Ordinanza del 25 novembre 1998 sull'organizzazione del Governo e dell'Amministrazione (OLOGA)"
 short: "OLOGA"
 lang: "it"
-version: "2000-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20000801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20000801-it-pdf-a.pdf"
+version: "2000-11-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20001115/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20001115-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e dell’Amministrazione
 172.010.1
 
 (OLOGA)
-del 25 novembre 1998 (Stato 25 luglio 2000)
+del 25 novembre 1998 (Stato 14 novembre 2000)
 
 Il Consiglio federale svizzero,
 visti gli articoli 24, 43 e 47 della legge sull’organizzazione del Governo e dell’Amministrazione1 (LOGA),
@@ -62,6 +62,7 @@ RS 172.010
 1
 
 172.010.1
+
 Art. 3
 
 Organizzazione dell’Amministrazione federale
@@ -187,6 +188,7 @@ RS 173.31
 3
 
 172.010.1
+
 Art. 8
 
 Organizzazione dell’Amministrazione federale
@@ -317,6 +319,7 @@ dei loro compiti legali.
 5
 
 172.010.1
+
 Art. 15
 
 Organizzazione dell’Amministrazione federale
@@ -826,9 +829,10 @@ trasporti, dell’energia e delle comunicazioni (RS 172.217.1), il n. II 5 dell'
 17 nov. 1999 sull'organizzazione del Dipartimento federale di giustizia e polizia
 (RS 172.213.1), l'art. 18 cpv. 3 dell'O del 13 dic. 1999 sull'organizzazione del DDPS
 (RS 172.214.1), l'art. 19 dell'O del 23 feb. 2000 sulla meteorologia e la climatologia
-(RS 429.11), il n. II dell'O del 28 giu. 2000 (RU 2000 1849) e l'art. 19 n. 3 dell'O del
-28 giu. 2000 sull'organizzazione del Dipartimento federale dell'interno, in vigore dal
-1° ago. 2000 (RS 172.212.1).
+(RS 429.11), il n. II dell'O del 28 giu. 2000 (RU 2000 1849), l'art. 19 n. 3 dell'O del
+28 giu. 2000 sull'organizzazione del Dipartimento federale dell'interno (RS 172.212.1) e
+l'art. 13 dell'O del 25 ott. 2000 concernente la promozione dell'immagine della Svizzera
+all'estero (RS 194.11).
 
 Organizzazione del Governo e dell’Amministrazione - O
 
@@ -864,7 +868,10 @@ Direktion für Entwicklung und Zusammenarbeit
 Direction du développement et de la coopération
 Direcziun per svilup e cooperaziun
 2. Unità dell’Amministrazione federale decentralizzata:
-Nessuna
+Presenza Svizzera
+Präsenz Schweiz
+Présence Suisse
+Preschientscha Svizra
 
 15
 
