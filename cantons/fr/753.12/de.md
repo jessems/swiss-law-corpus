@@ -1,0 +1,88 @@
+---
+jurisdiction: "FR"
+number: "753.12"
+title: "Beschluss über die Benützung der Seeufer durch Privatpersonen"
+lang: "de"
+version: "2003-01-01"
+source: "https://www.lexfind.ch/tolv/24723/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/5522"
+format: "pdf"
+---
+
+753.12
+Beschluss
+vom 20. Februar 1973
+
+über die Benützung der Seeufer durch Privatpersonen
+
+Der Staatsrat des Kantons Freiburg
+gestützt auf das Gesetz vom 4. Februar 1972 über die öffentlichen Sachen;
+gestützt auf das Baugesetz vom 15. Mai 1962;
+gestützt auf die Artikel 64 und folgende des interkantonalen Reglementes
+vom 16. Mai 1960 über die Schifffahrtspolizei;
+gestützt auf den Beschluss vom 8. Juni 1962 über die Schifffahrtspolizei
+auf den Gewässern des Kantons Freiburg;
+gestützt auf den Beschluss vom 31. Dezember 1963 über die Benützung der
+öffentlichen oder privaten Sachen des Staates hinsichtlich dem Bau von
+Ferienhäusern,
+in Erwägung:
+Die immer stärkere Benützung der Seeufer durch Privatpersonen
+beschäftigt die Gemeinde- und Kantonsbehörden wie auch die
+interessierten Kreise des Natur- und Landschaftsschutzes. Diese Benützung
+macht sich besonders an den Ufern des Murtensees bemerkbar.
+Mit der steten Zunahme der Anzahl Schiffe gelangt man zu einer
+Vermehrung der privaten Ankerplätze und Schiffsstege längs der Ufer.
+Gewisse Anlagen sind auf Zusehen hin bewilligt worden, wobei jedoch
+eine stattliche Zahl ohne jegliche Bewilligung erstellt worden ist. Der Bau
+dieser Anlagen führt oft zu Zerstörung des Schilfgürtels, dies verstösst
+gegen Artikel 21 des Bundesgesetzes vom 1. Juli 1966 über den Natur- und
+Landschaftsschutz. Zudem werden dadurch die Ufer versperrt. Dies ist mit
+den Erfordernissen des Naturschutzes unvereinbar und schadet den
+Interessen der Fischerei, ja selbst der Sicherheit der Schifffahrt.
+Eine Regelung in dieser Sache kann nur in Zusammenarbeit zwischen dem
+Staat und den interessierten Gemeinden erreicht werden, damit in Zukunft
+die Verankerungspunkte in einem gemeinsamen Hafen zusammengezogen
+werden.
+Im Hinblick auf die Schaffung solcher Häfen empfiehlt es sich, keine neuen
+Bewilligungen zum Bau von privaten Stegen oder anderen Schiffstegen
+1
+
+Benützung der Seeufer durch Privatpersonen – B
+
+753.12
+
+mehr zu erteilen. Die Tatsache, dass eine grosse Zahl Anlagen, bewilligt
+oder nicht, bereits vorhanden ist, kann nicht rechtfertigen, dass man einen
+Weg weitergeht, der offensichtlich im Gegensatz zum öffentlichen
+Interesse steht.
+Auf den Antrag der Baudirektion,
+
+beschliesst:
+Art. 1
+Das Tiefbauamt, das Bau- und Raumplanungsamt, das Amt für
+Strassenverkehr und Schifffahrt, die kantonale Kommission für Natur- und
+Landschaftsschutz und der Gemeinderat der Ufergemeinden sind
+beauftragt, gemeinsam alle Massnahmen zur Beseitigung der mit oder ohne
+Bewilligung auf öffentlichem Grund stehenden privaten Brücken- und
+Schiffsstege zu studieren, und sie durch Kleinschiffhäfen zu ersetzen.
+Art. 2
+Es werden keine neuen Bewilligungen zum Bau von privaten Brückenoder anderen Schiffsstegen auf öffentlichem Grund erteilt.
+Art. 3
+Die ohne Bewilligung erstellten privaten Brücken- und Schiffsstege werden
+auf Weisung der Raumplanungs-, Umwelt- und Baudirektion abgebrochen.
+Gegebenenfalls wird der Abbruch auf Kosten des Eigentümers ausgeführt.
+Art. 4
+1 Die Raumplanungs-, Umwelt- und Baudirektion wird den Abbruch
+privater Stege, die auf Zusehen hin bewilligt worden sind, durch eine sechs
+Monate zuvor gegebene Aufforderung, verlangen.
+2 Diese Anlagen müssen spätestens innert Jahresfrist nach der Erstellung
+der gemeinsamen Ersatzhäfen abgebrochen sein.
+Art. 5
+1 Die Raumplanungs-, Umwelt- und Baudirektion ist mit der Ausführung
+
+dieses Beschlusses beauftragt, der sofort in Kraft tritt.
+2 Dieser Beschluss ist im Amtsblatt zu veröffentlichen, in die Amtliche
+
+Gesetzessammlung aufzunehmen und im Sonderdruck herauszugeben.
+
+2
