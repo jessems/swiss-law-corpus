@@ -4,8 +4,8 @@ sr: "946.231.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/710"
 title: "Ordinanza del 29 novembre 2002 sul commercio internazionale di diamanti grezzi (Ordinanza sui diamanti)"
 lang: "it"
-version: "2003-11-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20031130/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-710-20031130-it-pdf-a.pdf"
+version: "2004-05-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20040515/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-710-20040515-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sul commercio internazionale di diamanti grezzi
 946.231.11
 
 (Ordinanza sui diamanti)
-del 29 novembre 2002 (Stato 25 novembre 2003)
+del 29 novembre 2002 (Stato 11 maggio 2004)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi;
@@ -248,9 +248,8 @@ India
 Israele
 Laos
 Lesotho
-Libano
-
 Malaysia
+
 Mauritius
 Namibia
 Polonia
@@ -260,6 +259,7 @@ Repubblica di Corea
 Romania
 Russia
 Sierra Leone
+Singapore
 Slovenia
 Sri Lanka
 Stati Uniti d’America
@@ -281,5 +281,6 @@ Il commercio di diamanti grezzi è anche permesso con il Taipei cinese.
 4
 
 Nuovo testo giusta il n. 1 dell’O del DFE del 20 mag. 2003 (RU 2003 1200). Aggiornato
-dal n. I dell’O del DFE del 28 ago. 2003 (RU 2003 3260), del 22 set. 2003 (RU 2003
-3493), del 20 ott. 2003 (RU 2003 3771) e del 13 nov. 2003 (RU 2003 4075).
+dal n. I delle O del DFE del 28 ago. 2003 (RU 2003 3260), del 22 set. 2003 (RU 2003
+3493), del 20 ott. 2003 (RU 2003 3771), del 13 nov. 2003 (RU 2003 4075) e del
+4 mag. 2004 (RU 2004 2415).
