@@ -4,8 +4,8 @@ sr: "0.814.021"
 eli: "https://fedlex.data.admin.ch/eli/cc/1989/477_477_477"
 title: "Protocollo di Montreal del 16 settembre 1987 sulle sostanze che impoveriscono lo strato di ozono (con all.)"
 lang: "it"
-version: "1998-06-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/477_477_477/19980605/it/pdf-a/fedlex-data-admin-ch-eli-cc-1989-477_477_477-19980605-it-pdf-a.pdf"
+version: "2000-07-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/477_477_477/20000728/it/pdf-a/fedlex-data-admin-ch-eli-cc-1989-477_477_477-20000728-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -53,9 +53,9 @@ RU 1989 476
 4
 RS.0.814.02
 5
-Nuovo testo giusta l’art. 1 lett. A dell’em. del 29 giu. 1990, approvato dall’AF il 3 giu. 1992
-ed entrato in vigore per la Svizzera il 15 dic. 1992 (RU 1993 1078, 1992 2227;
-FF 1991 IV 205).
+Nuovo testo giusta l’art. 1 lett. A dell’em. del 29 giu. 1990, approvato dall’AF il 3 giu.
+1992, in vigore per la Svizzera dal 15 dic. 1992 (RU 1993 1078, 1992 2227; FF 1991 IV
+205).
 
 1
 
@@ -104,20 +104,20 @@ del consumo, si intendono i livelli determinati in conformità con l’articolo 
 
 2
 
-Nuovo testo giusta l’art. 1 lett. A dell’em. del 29 giu. 1990, approvato dall’AF il 3 giu. 1992
-ed entrato in vigore per la Svizzera il 15 dic. 1992 (RU 1993 1078, 1992 2227;
-FF 1991 IV 205).
-Nuovo testo giusta l’art. 1 lett. A dell’em. del 29 giu. 1990, approvato dall’AF il 3 giu. 1992
-ed entrato in vigore per la Svizzera il 15 dic. 1992 (RU 1993 1078, 1992 2227;
-FF 1991 IV 205).
+Nuovo testo giusta l’art. 1 lett. A dell’em. del 29 giu. 1990, approvato dall’AF il 3 giu.
+1992, in vigore per la Svizzera dal 15 dic. 1992 (RU 1993 1078, 1992 2227; FF 1991 IV
+205).
+Nuovo testo giusta l’art. 1 lett. A dell’em. del 29 giu. 1990, approvato dall’AF il 3 giu.
+1992, in vigore per la Svizzera dal 15 dic. 1992 (RU 1993 1078, 1992 2227; FF 1991 IV
+205).
 RS 0.814.02
 Nuovo testo giusta l’art. 1 lett. B dell’em. del 29 giu. 1990, approvato dall’AF il 3 giu. 1992
 (RU 1993 1078, 1992 2227; FF 1991 IV 205). Aggiornato dall’art. 1 lett. A dell’em. del 25
-nov. 1992, approvato dall’AF l’11 giu. 1996 ed entrato in vigore per la Svizzera il 15 dic.
-1996 (RU 2002 2793 2792; FF 1996 I 469).
-Nuovo testo giusta l’art. 1 lett. B dell’em. del 29 giu. 1990, approvato dall’AF il 3 giu. 1992
-ed entrato in vigore per la Svizzera il 15 dic. 1992 (RU 1993 1078, 1992 2227;
-FF 1991 IV 205).
+nov. 1992, approvato dall’AF l’11 giu. 1996, in vigore per la Svizzera dal 15 dic. 1996
+(RU 2002 2793 2792; FF 1996 I 469).
+Nuovo testo giusta l’art. 1 lett. B dell’em. del 29 giu. 1990, approvato dall’AF il 3 giu.
+1992, in vigore per la Svizzera dal 15 dic. 1992 (RU 1993 1078, 1992 2227; FF 1991 IV
+205).
 
 Sostanze che impoveriscono lo strato d’ozono. Prot. di Montreal
 
@@ -155,6 +155,7 @@ all’Allegato A o all’Allegato B, o che ha stipulato contratti in tal senso a
 al 16 settembre 1987, e che abbia incluso le relative previsioni nella legislazione
 nazionale anteriormente al 1o gennaio 1987 può aggiungere la produzione prodotta da
 tali impianti alla sua produzione di tali sostanze per il 1986, al fine di determinare il
+suo livello calcolato di produzione per il 1986, a condizione che la costruzione di tali
 11
 
 12
@@ -165,20 +166,19 @@ tali impianti alla sua produzione di tali sostanze per il 1986, al fine di deter
 
 Introdotto dall’art. 1 lett. B dell’em. del 29 giu. 1990, approvato dall’AF il 3 giu. 1992
 (RU 1993 1078, 1992 2227; FF 1991 IV 205). Abrogato dall’art. 1 lett. B dell’em. del 25
-nov. 1992, approvato dall’AF l’11 giu. 1996 e con effetto per la Svizzera dal 15 dic. 1996
+nov. 1992, approvato dall’AF l’11 giu. 1996, con effetto per la Svizzera dal 15 dic. 1996
 (RU 2002 2793 2792; FF 1996 I 469).
-Abrogati dall’em. del 29 giu. 1990, approvato dall’AF il 3 giu. 1992 e con effetto per la
+Abrogati dall’em. del 29 giu. 1990, approvato dall’AF il 3 giu. 1992, con effetto per la
 Svizzera dal 7 mar. 1991 (RU 1992 2228 2227; FF 1991 IV 205).
 Nuovo testo giusta l’art. 1 lett. C dell’em. del 29 giu. 1990, approvato dall’AF il 3 giu. 1992
 (RU 1993 1078, 1992 2227; FF 1991 IV 205). Aggiornato dall’art. 1 lett. C dell’em. del 25
 nov. 1992, approvato dall’AF l’11 giu. 1996 (RU 2002 2793 2792; FF 1996 I 469) e
-dall’art. 1 lett. A dell’em. del 3 dic. 1999, approvato dall’AF il 6 giu. 2002 ed entrato in
-vigore per la Svizzera il 26 nov. 2002 (RU 2003 3294 3287; FF 2002 906).
-Introdotto dall’art. 1 lett. D dell’em. del 25 nov. 1992, approvato dall’AF l’11 giu. 1996 ed
-entrato in vigore per la Svizzera il 15 dic. 1996 (RU 2002 2793 2792; FF 1996 I 469).
-Aggiornato giusta l’art. 1 lett. D dell’em. del 29 giu. 1990, approvato dall’AF il 3 giu. 1992
-ed entrato in vigore per la Svizzera il 15 dic. 1992 (RU 1993 1078, 1992 2227; FF 1991 IV
-205).
+dall’art. 1 lett. A dell’em. del 3 dic. 1999, approvato dall’AF il 6 giu. 2002, in vigore per la
+Svizzera dal 26 nov. 2002 (RU 2003 3294 3287; FF 2002 906).
+Introdotto dall’art. 1 lett. D dell’em. del 25 nov. 1992, approvato dall’AF l’11 giu. 1996, in
+vigore per la Svizzera dal 15 dic. 1996 (RU 2002 2793 2792; FF 1996 I 469).
+Aggiornato giusta l’art. 1 lett. D dell’em. del 29 giu. 1990, approvato dall’AF il 3 giu. 1992,
+in vigore per la Svizzera dal 15 dic. 1992 (RU 1993 1078, 1992 2227; FF 1991 IV 205).
 
 3
 
@@ -186,7 +186,6 @@ ed entrato in vigore per la Svizzera il 15 dic. 1992 (RU 1993 1078, 1992 2227; F
 
 Protezione dell’equilibrio ecologico
 
-suo livello calcolato di produzione per il 1986, a condizione che la costruzione di tali
 impianti sia completata entro il 31 dicembre 1990 e che tale produzione non incrementi il livello calcolato annuo di consumo delle sostanze regolamentate di quella
 Parte oltre 0,5 kg pro capite.
 7. Qualsiasi trasferimento di produzione ai sensi del paragrafo 5 od ogni aggiunta di
@@ -224,31 +223,28 @@ Le proposte relative a tali rettifiche saranno comunicate alle Parti dal Segreta
 saranno sottoposte per approvazione.
 
 c)19 Nel prendere tali decisioni le Parti dovranno fare ogni sforzo per raggiungere
-un accordo per consenso. Qualora si siano esauriti tutti gli sforzi volti ad ottenere tale consenso senza raggiungere un accordo, le decisioni suddette sa16
+un accordo per consenso. Qualora si siano esauriti tutti gli sforzi volti ad ottenere tale consenso senza raggiungere un accordo, le decisioni suddette saranno adottate, in ultima istanza, da un voto a maggioranza dei due terzi delle
+Parti presenti e votanti, che rappresentino la maggioranza delle Parti contraenti di cui all’articolo 5 paragrafo 1 presenti e votanti, nonché la maggioranza
+16
 17
 18
-
 19
 
 4
 
-Aggiornato dall’art. 1 lett. B dell’em. del 3 dic. 1999, approvato dall’AF il 6 giu. 2002 ed
-entrato in vigore per la Svizzera il 26 nov. 2002 (RU 2003 3294 3287; FF 2002 906).
-Aggiornato dall’art. 1 lett. F dell’em. del 25 nov. 1992, approvato dall’AF l’11 giu. 1996 ed
-entrato in vigore per la Svizzera il 15 dic. 1996 (RU 2002 2793 2792; FF 1996 I 469).
-Aggiornato giusta l’art. 1 lett. G dell’em. del 29 giu. 1990, approvato dall’AF il 3 giu. 1992
-ed entrato in vigore per la Svizzera il 15 dic. 1992 (RU 1993 1078, 1992 2227; FF 1991 IV
-205).
-Aggiornato giusta l’art. 1 lett. H dell’em. del 29 giu. 1990, approvato dall’AF il 3 giu. 1992
-ed entrato in vigore per la Svizzera il 15 dic. 1992 (RU 1993 1078, 1992 2227; FF 1991 IV
-205).
+Aggiornato dall’art. 1 lett. B dell’em. del 3 dic. 1999, approvato dall’AF il 6 giu. 2002, in
+vigore per la Svizzera dal 26 nov. 2002 (RU 2003 3294 3287; FF 2002 906).
+Aggiornato dall’art. 1 lett. F dell’em. del 25 nov. 1992, approvato dall’AF l’11 giu. 1996, in
+vigore per la Svizzera dal 15 dic. 1996 (RU 2002 2793 2792; FF 1996 I 469).
+Aggiornato giusta l’art. 1 lett. G dell’em. del 29 giu. 1990, approvato dall’AF il 3 giu. 1992,
+in vigore per la Svizzera dal 15 dic. 1992 (RU 1993 1078, 1992 2227; FF 1991 IV 205).
+Aggiornato giusta l’art. 1 lett. H dell’em. del 29 giu. 1990, approvato dall’AF il 3 giu. 1992,
+in vigore per la Svizzera dal 15 dic. 1992 (RU 1993 1078, 1992 2227; FF 1991 IV 205).
 
 Sostanze che impoveriscono lo strato d’ozono. Prot. di Montreal
 
 0.814.021
 
-ranno adottate, in ultima istanza, da un voto a maggioranza dei due terzi delle
-Parti presenti e votanti, che rappresentino la maggioranza delle Parti contraenti di cui all’articolo 5 paragrafo 1 presenti e votanti, nonché la maggioranza
 delle Parti contraenti non contemplate in detto articolo 5 paragrafo 1, presenti
 e votanti.
 d)
@@ -290,18 +286,19 @@ fini di una razionalizzazione industriale tra le Parti.
 provvede affinché il suo livello calcolato di consumo e di produzione di sostanze
 controllate del gruppo I dell’Allegato A non ecceda 150 per cento del suo livello
 calcolato di produzione e di consumo di tali sostanze nel l986. A decorrere dal
-20
+1o gennaio 1993 il periodo di disciplinamento di 12 mesi per tali sostanze sarà dal
+1o gennaio al 31 dicembre di ogni anno.
 
+20
 21
 22
 
-Aggiornato giusta l’art. 1 lett. I dell’em. del 29 giu. 1990, approvato dall’AF il 3 giu. 1992
-ed entrato in vigore per la Svizzera il 15 dic. 1992 (RU 1993 1078, 1992 2227; FF 1991 IV
-205).
-Aggiornato dall’art. 1 lett. B dell’em. del 3 dic. 1999, approvato dall’AF il 6 giu. 2002 ed
-entrato in vigore per la Svizzera il 26 nov. 2002 (RU 2003 3294 3287; FF 2002 906).
-Introdotto dalla lett. A dell’em. del 29 giu. 1990, approvato dall’AF il 3 giu. 1992 ed entrato
-in vigore per la Svizzera il 7 mar. 1991 (RU 1992 2228 2227; FF 1991 IV 205).
+Aggiornato giusta l’art. 1 lett. I dell’em. del 29 giu. 1990, approvato dall’AF il 3 giu. 1992,
+in vigore per la Svizzera dal 15 dic. 1992 (RU 1993 1078, 1992 2227; FF 1991 IV 205).
+Aggiornato dall’art. 1 lett. B dell’em. del 3 dic. 1999, approvato dall’AF il 6 giu. 2002, in
+vigore per la Svizzera dal 26 nov. 2002 (RU 2003 3294 3287; FF 2002 906).
+Introdotto dalla lett. A dell’em. del 29 giu. 1990, approvato dall’AF il 3 giu. 1992, in vigore
+per la Svizzera dal 7 mar. 1991 (RU 1992 2228 2227; FF 1991 IV 205).
 
 5
 
@@ -309,8 +306,6 @@ in vigore per la Svizzera il 7 mar. 1991 (RU 1992 2228 2227; FF 1991 IV 205).
 
 Protezione dell’equilibrio ecologico
 
-1o gennaio 1993 il periodo di disciplinamento di 12 mesi per tali sostanze sarà dal
-1o gennaio al 31 dicembre di ogni anno.
 3.23 Durante il periodo di 12 mesi avente inizio il 1° gennaio 1994 e, successivamente
 durante ciascun periodo di 12 mesi, ciascuna delle Parti si accerta che il suo livello
 calcolato di consumo delle sostanze regolamentate della categoria I dell’Allegato A
@@ -327,14 +322,55 @@ durante ciascun periodo di 12 mesi, ciascuna delle Parti si accerta che il suo l
 calcolato di consumo delle sostanze regolamentate della categoria I dell’Allegato A
 sia ridotto a zero. Ciascuna Parte che produce una o più di queste sostanze si accerta
 che durante gli stessi periodi il suo livello calcolato di produzione di queste sostanze
-sia ridotto a zero. Tuttavia, per rispondere ai fabbisogni interni essenziali delle Parti
-di cui al paragrafo 1 dell’articolo 5, il suo livello calcolato di produzione può superare
-questo limite per un massimo del quindici per cento del suo livello calcolato di
-produzione per il 1986. Il presente paragrafo si applicherà salvo se le Parti decidono di
-autorizzare il livello di produzione o di consumo necessario per corrispondere ai loro
-fabbisogni in utilizzazioni essenziali.
-5. e 6.25
-Art. 2B26
+sia ridotto a zero. Tuttavia per corrispondere ai fabbisogni interni essenziali delle Parti
+di cui al paragrafo 1 dell’articolo 5, il livello calcolato della sua produzione può
+superare questo limite di una quantità pari alla media annuale della propria produzione di sostanze controllate del gruppo I dell’Allegato A per fabbisogni interni
+essenziali durante il periodo 1995–1997 incluso. Il presente paragrafo si applicherà
+salvo se le Parti decidono di autorizzare il livello di produzione o di consumo necessario per corrispondere ai loro fabbisogni in utilizzazioni essenziali.
+5.25 Ogni Parte si accerta che, durante il periodo di 12 mesi a partire dal 1° gennaio
+2003, e per ogni periodo successivo di 12 mesi, il proprio livello calcolato di produzione delle sostanze controllate del gruppo I dell’Allegato A per fabbisogni interni
+essenziali delle Parti di cui al paragrafo 1 dell’articolo 5 non superi l’80 per cento
+della media annuale della propria produzione di tali sostanze per fabbisogni interni
+essenziali durante il periodo 1995–1997 incluso.
+6.26 Ogni Parte si accerta che, durante il periodo di 12 mesi a partire dal 1° gennaio
+2005, e per ogni periodo successivo di 12 mesi, il proprio livello calcolato di produzione delle sostanze controllate del gruppo I dell’Allegato A per fabbisogni interni
+essenziali delle Parti di cui al paragrafo 1 dell’articolo 5 non superi il 50 per cento
+della media annuale della propria produzione di tali sostanze per fabbisogni interni
+essenziali durante il periodo 1995–1997 incluso.
+
+23
+24
+
+25
+26
+
+6
+
+Nuovo testo giusta il n. I degli aggiustamenti del 25 nov. 1992, in vigore per la Svizzera dal
+22 set. 1993 (RU 1994 797).
+Nuovo testo giusta il n. I degli aggiustamenti del 25 nov. 1992 (RU 1994 797). Aggiornato
+giusta gli aggiustamenti adottati il 3 dic. 1999, in vigore per la Svizzera dal 28 lug. 2000
+(RU 2013 1283).
+Nuovo testo giusta gli aggiustamenti adottati il 3 dic. 1999, in vigore per la Svizzera dal
+28 lug. 2000 (RU 2013 1283).
+Nuovo testo giusta gli aggiustamenti adottati il 3 dic. 1999, in vigore per la Svizzera dal
+28 lug. 2000 (RU 2013 1283).
+
+Sostanze che impoveriscono lo strato d’ozono. Prot. di Montreal
+
+0.814.021
+
+7.27 Ogni Parte si accerta che, durante il periodo di 12 mesi a partire dal 1° gennaio
+2007, e per ogni periodo successivo di 12 mesi, il proprio livello calcolato di produzione delle sostanze controllate del gruppo I dell’Allegato A per fabbisogni interni
+essenziali delle Parti di cui al paragrafo 1 dell’articolo 5 non superi il 15 per cento
+della media annuale della propria produzione di tali sostanze per fabbisogni interni
+essenziali durante il periodo 1995–1997 incluso.
+8.28 Ogni Parte si accerta che, durante il periodo di 12 mesi a partire dal 1° gennaio
+2010, e per ogni periodo successivo di 12 mesi, il proprio livello calcolato di produzione delle sostanze controllate del gruppo I dell’Allegato A per fabbisogni interni
+essenziali delle Parti di cui al paragrafo 1 dell’articolo 5 sia uguale a zero.
+9.29 Per determinare i fabbisogni interni essenziali ai sensi dei paragrafi 4–8 del
+presente articolo, il calcolo della media annuale della produzione di una Parte comprende anche i diritti di produzione che questa ha trasferito conformemente al paragrafo 5 dell’articolo 2 ed esclude i diritti di produzione acquisiti dalla stessa conformemente al paragrafo 5 dell’articolo 2.
+Art. 2B30
 
 Aloni
 
@@ -347,40 +383,52 @@ calcolato di produzione di dette sostanze non ecceda il suo livello di produzion
 1986. Tuttavia, onde soddisfare le esigenze interne fondamentali delle Parti di cui al
 paragrafo 1 dell’articolo 5, il suo livello di produzione può superare questo limite al
 massimo del 10 per cento del suo livello calcolato di produzione del 1986.
-
-23
-24
-25
-26
-
-6
-
-Nuovo testo giusta il n. I lett. A degli aggiustamenti del 25 nov. 1992, entrati in vigore per
-la Svizzera il 22 set. 1993 (RU 1994 797).
-Nuovo testo giusta il n. I lett. A degli aggiustamenti del 25 nov. 1992, entrati in vigore per
-la Svizzera il 22 set. 1993 (RU 1994 797).
-Abrogati dal n. I lett. A degli aggiustamenti del 25 nov. 1992, con effetto per la Svizzera dal
-22 set. 1993 (RU 1994 797).
-Introdotto dalla lett. B dall’em. del 29 giu. 1990, approvato dall’AF il 3 giu. 1992 ed entrato
-in vigore per la Svizzera il 7 mar. 1991 (RU 1992 2228 2227; FF 1991 IV 205).
-
-Sostanze che impoveriscono lo strato d’ozono. Prot. di Montreal
-
-0.814.021
-
-2.27 Durante il periodo di 12 mesi avente inizio il 1° gennaio 1994 e, successivamente
+2.31 Durante il periodo di 12 mesi avente inizio il 1° gennaio 1994 e, successivamente
 durante ciascun periodo di 12 mesi, ciascuna delle Parti si accerta che il suo livello
 calcolato di consumo delle sostanze regolamentate della categoria II dell’Allegato A
 sia ridotto a zero. Ciascuna Parte che produce una o più di queste sostanze si accerta
 che durante gli stessi periodi il suo livello calcolato di produzione di queste sostanze
 sia ridotto a zero. Tuttavia, per rispondere ai fabbisogni interni essenziali delle Parti di
-cui al paragrafo 1 dell’articolo 5, il suo livello calcolato di produzione può superare
-questo limite per un massimo del quindici per cento del suo livello calcolato di
-produzione per il 1986. Il presente paragrafo si applicherà salvo se le Parti decidono di
-autorizzare il livello di produzione o di consumo necessario per corrispondere ai loro
-fabbisogni in utilizzazioni essenziali.
-3. e 4.28
-Art. 2C29
+cui al paragrafo 1 dell’articolo 5, il livello calcolato della sua produzione può, fino al
+1° gennaio 2002, superare questo limite per un massimo del 15 per cento del suo
+livello calcolato di produzione per il 1986. In seguito, tale livello calcolato potrà
+27
+28
+29
+30
+31
+
+Introdotto dagli aggiustamenti adottati il 3 dic. 1999, in vigore per la Svizzera dal 28 lug.
+2000 (RU 2013 1283).
+Introdotto dagli aggiustamenti adottati il 3 dic. 1999, in vigore per la Svizzera dal 28 lug.
+2000 (RU 2013 1283).
+Introdotto dagli aggiustamenti adottati il 3 dic. 1999, in vigore per la Svizzera dal 28 lug.
+2000 (RU 2013 1283).
+Introdotto dalla lett. B dall’em. del 29 giu. 1990, approvato dall’AF il 3 giu. 1992, in vigore
+per la Svizzera dal 7 mar. 1991 (RU 1992 2228 2227; FF 1991 IV 205).
+Nuovo testo giusta gli aggiustamenti del 25 nov. 1992 (RU 1994 797). Aggiornato giusta
+gli aggiustamenti adottati il 3 dic. 1999, in vigore per la Svizzera dal 28 lug. 2000
+(RU 2013 1283).
+
+7
+
+0.814.021
+
+Protezione dell’equilibrio ecologico
+
+superare questo limite di una quantità pari alla media annuale della propria produzione di sostanze controllate del gruppo II dell’Allegato A per fabbisogni interni
+essenziali durante il periodo 1995–1997 incluso. Il presente paragrafo si applicherà
+salvo se le Parti decidono di autorizzare il livello di produzione o di consumo necessario per corrispondere ai loro fabbisogni in utilizzazioni essenziali.
+3.32 Durante il periodo di 12 mesi avente inizio il 1° gennaio 2005 e, successivamente, durante ciascun periodo di 12 mesi, ciascuna delle Parti si accerta che il suo
+livello calcolato di produzione delle sostanze controllate del gruppo II dell’Allegato A
+per fabbisogni interni essenziali delle Parti di cui al paragrafo 1 dell’articolo 5 non
+superi il 50 per cento della media annuale della propria produzione di tali sostanze per
+fabbisogni interni essenziali durante il periodo 1995–1997 incluso.
+4.33 Durante il periodo di 12 mesi avente inizio il 1° gennaio 2010 e, successivamente, durante ciascun periodo di 12 mesi, ciascuna delle Parti si accerta che il suo
+livello calcolato di produzione delle sostanze controllate del gruppo II dell’Allegato A
+per fabbisogni interni essenziali delle Parti di cui al paragrafo 1 dell’articolo 5 sia
+uguale a zero.
+Art. 2C34
 
 Altri CFC interamente alogenati
 
@@ -405,36 +453,48 @@ annualmente il venticinque per cento del suo livello calcolato di produzione per
 paragrafo 1 dell’articolo 5, il suo livello calcolato di produzione può superare questo
 limite nella misura di un massimo del dieci per cento del suo livello calcolato di
 produzione per il 1989.
-3. Durante il periodo di 12 mesi avente inizio il 1° gennaio 1996 e, successivamente
-durante ciascun periodo di 12 mesi, ciascuna delle Parti si accerta che il suo livello
-calcolato di consumo delle sostanze regolamentate della categoria I dell’Allegato B
-27
-28
-29
+32
+33
+34
 
-Nuovo testo giusta il n. I lett. B degli aggiustamenti del 25 nov. 1992, entrati in vigore per la
-Svizzera il 22 set. 1993 (RU 1994 797).
-Abrogati dal n. I lett. A degli aggiustamenti del 25 nov. 1992, con effetto per la Svizzera dal
-22 set. 1993 (RU 1994 797).
+8
+
+Nuovo testo giusta gli aggiustamenti adottati il 3 dic. 1999, in vigore per la Svizzera dal
+28 lug. 2000 (RU 2013 1283).
+Nuovo testo giusta gli aggiustamenti adottati il 3 dic. 1999, in vigore per la Svizzera dal
+28 lug. 2000 (RU 2013 1283).
 Introdotto dall’art. 1 lett. K dell’em. del 29 giu. 1990, approvato dall’AF il 3 giu. 1992
-(RU 1993 1078, 1992 2227; FF 1991 IV 205). Nuovo testo giusta il n. II lett. A degli aggiustamenti del 25 nov. 1992, entrati in vigore per la Svizzera il 22 set. 1993 (RU 1994
-797).
+(RU 1993 1078, 1992 2227; FF 1991 IV 205). Nuovo testo giusta gli aggiustamenti del
+25 nov. 1992, in vigore per la Svizzera il 22 set. 1993 (RU 1994 797).
 
-7
+Sostanze che impoveriscono lo strato d’ozono. Prot. di Montreal
 
 0.814.021
 
-Protezione dell’equilibrio ecologico
-
+3.35 Durante il periodo di 12 mesi avente inizio il 1° gennaio 1996 e, successivamente
+durante ciascun periodo di 12 mesi, ciascuna delle Parti si accerta che il suo livello
+calcolato di consumo delle sostanze regolamentate della categoria I dell’Allegato B
 sia ridotto a zero. Ciascuna Parte che produce una o più di queste sostanze si accerta
 che durante gli stessi periodi il suo livello calcolato di produzione di queste sostanze
-sia ridotto a zero. Tuttavia, per rispondere ai fabbisogni interni essenziali delle Parti di
-cui al paragrafo 1 dell’articolo 5, il suo livello calcolato di produzione può superare
-questo limite per un massimo del quindici per cento del suo livello calcolato di
-produzione per il 1989. Il presente paragrafo si applicherà salvo se le Parti decidono di
-autorizzare il livello di produzione o di consumo necessario per corrispondere ai loro
-fabbisogni in utilizzazioni essenziali.
-Art. 2D30
+sia ridotto a zero. Tuttavia, per corrispondere ai fabbisogni interni essenziali delle
+Parti di cui al paragrafo 1 dell’articolo 5, il livello calcolato della sua produzione può,
+fino al 1° gennaio 2003, superare questo limite per un massimo del 15 per cento del
+suo livello calcolato di produzione per il 1989. In seguito, tale livello calcolato potrà
+superare questo limite di una quantità pari all’80 per cento della media annuale della
+propria produzione di sostanze controllate del gruppo I dell’Allegato B per fabbisogni
+interni essenziali durante il periodo 1998–2000 incluso. Il presente paragrafo si
+applicherà salvo se le Parti decidono di autorizzare il livello di produzione o di
+consumo necessario per corrispondere ai loro fabbisogni in utilizzazioni essenziali.
+4.36 Durante il periodo di 12 mesi avente inizio il 1° gennaio 2007 e, successivamente, durante ciascun periodo di 12 mesi, ciascuna delle Parti si accerta che il suo
+livello calcolato di produzione delle sostanze controllate del gruppo I dell’Allegato B
+per fabbisogni interni essenziali delle Parti di cui al paragrafo 1 dell’articolo 5 non
+superi il 15 per cento della media annuale della propria produzione di tali sostanze per
+fabbisogni interni essenziali durante il periodo 1998–2000 incluso.
+5.37 Durante il periodo di 12 mesi avente inizio il 1° gennaio 2010 e, successivamente, durante ciascun periodo di 12 mesi, ciascuna delle Parti si accerta che il suo
+livello calcolato di produzione delle sostanze controllate del gruppo I dell’Allegato B
+per fabbisogni interni essenziali delle Parti di cui al paragrafo 1 dell’articolo 5 sia
+uguale a zero.
+Art. 2D38
 
 Tetracloruro di carbonio
 
@@ -447,6 +507,27 @@ di queste sostanze non superi annualmente il quindici per cento del suo livello 
 essenziali delle Parti di cui al paragrafo 1 dell’articolo 5, il suo livello calcolato di
 produzione può superare questo limite nella misura di un massimo del dieci per cento
 del suo livello calcolato di produzione per il 1989.
+35
+36
+37
+38
+
+Aggiornato giusta gli aggiustamenti adottati il 3 dic. 1999, in vigore per la Svizzera dal
+28 lug. 2000 (RU 2013 1283).
+Introdotto dagli aggiustamenti adottati il 3 dic. 1999, in vigore per la Svizzera dal 28 lug.
+2000 (RU 2013 1283).
+Introdotto dagli aggiustamenti adottati il 3 dic. 1999, in vigore per la Svizzera dal 28 lug.
+2000 (RU 2013 1283).
+Introdotto dall’art. 1 lett. L dell’em. del 29 giu. 1990, approvato dall’AF il 3 giu. 1992
+(RU 1993 1078, 1992 2227; FF 1991 IV 205). Nuovo testo giusta gli aggiustamenti del
+25 nov. 1992, in vigore per la Svizzera dal 22 set. 1993 (RU 1994 797).
+
+9
+
+0.814.021
+
+Protezione dell’equilibrio ecologico
+
 2. Durante il periodo di 12 mesi avente inizio il 1° gennaio 1996 e,
 successivamente durante ciascun periodo di 12 mesi, ciascuna delle Parti si accerta
 che il suo livello calcolato di consumo delle sostanze regolamentate della categoria II
@@ -458,7 +539,7 @@ produzione può superare questo limite per un massimo del quindici per cento del
 livello calcolato di produzione per il 1989. Il presente paragrafo si applicherà salvo se
 le Parti decidono di autorizzare il livello di produzione o di consumo necessario per
 corrispondere ai loro fabbisogni in utilizzazioni essenziali.
-Art. 2E31
+Art. 2E39
 
 1,1,1-Tricloroetano (metilcloroformio)
 
@@ -467,23 +548,6 @@ si accerta che il suo livello calcolato di consumo delle sostanze regolamentate 
 categoria III dell’Allegato B non superi annualmente il livello calcolato di consumo
 del 1989. Ogni Parte che produce questa sostanza si accerta durante lo stesso periodo
 che il suo livello calcolato di produzione di queste sostanze non superi annualmente il
-30
-
-31
-
-8
-
-Introdotto dall’art. 1 lett. L dell’em. del 29 giu. 1990, approvato dall’AF il 3 giu. 1992
-(RU 1993 1078, 1992 2227; FF 1991 IV 205). Nuovo testo giusta il n. II lett. B degli aggiustamenti del 25 nov. 1992, entrati in vigore per la Svizzera il 22 set. 1993 (RU 1994
-797).
-Introdotto dall’art. 1 lett. M dell’em. del 29 giu. 1990, approvato dall’AF il 3 giu. 1992
-(RU 1993 1078, 1992 2227; FF 1991 IV 205). Nuovo testo giusta il n. II lett. C degli aggiustamenti del 25 nov. 1992, entrati in vigore per la Svizzera il 22 set. 1993 (RU 1994
-797).
-
-Sostanze che impoveriscono lo strato d’ozono. Prot. di Montreal
-
-0.814.021
-
 livello calcolato di produzione per il 1989. Tuttavia per corrispondere ai fabbisogni
 interni essenziali delle Parti di cui al paragrafo 1 dell’articolo 5, il suo livello calcolato
 di produzione può superare questo limite nella misura di un massimo del dieci per
@@ -507,9 +571,21 @@ sia ridotto a zero. Tuttavia, per corrispondere ai fabbisogni interni essenziali
 Parti di cui al paragrafo 1 dell’articolo 5, il suo livello calcolato di produzione può
 superare questo limite per un massimo del quindici per cento del suo livello calcolato
 di produzione per il 1989. Il presente paragrafo si applicherà salvo se le Parti decidono
+39
+
+10
+
+Introdotto dall’art. 1 lett. M dell’em. del 29 giu. 1990, approvato dall’AF il 3 giu. 1992
+(RU 1993 1078, 1992 2227; FF 1991 IV 205). Nuovo testo giusta gli aggiustamenti del
+25 nov. 1992, in vigore per la Svizzera dal 22 set. 1993 (RU 1994 797).
+
+Sostanze che impoveriscono lo strato d’ozono. Prot. di Montreal
+
+0.814.021
+
 di autorizzare il livello di produzione o di consumo necessario per corrispondere ai
 loro fabbisogni in utilizzazioni essenziali.
-Art. 2F32
+Art. 2F40
 
 Idroclorofluorocarburi
 
@@ -517,7 +593,7 @@ Idroclorofluorocarburi
 1o gennaio 1996, e per ogni periodo successivo di 12 mesi, il proprio livello calcolato
 di consumo delle sostanze controllate del gruppo I dell’Allegato C non superi,
 annualmente, la somma di:
-a)33 2,8 per cento del proprio livello calcolato di consumo del 1989 delle sostanze
+a)41 2,8 per cento del proprio livello calcolato di consumo del 1989 delle sostanze
 controllate del gruppo I dell’Allegato A; e
 b)
 
@@ -528,20 +604,6 @@ gruppo I dell’Allegato C.
 1o gennaio 2004, e per ogni periodo successivo di 12 mesi, il proprio livello calcolato
 di consumo delle sostanze controllate del gruppo I dell’Allegato C non superi,
 annualmente, 65 per cento della somma di cui al paragrafo 1 del presente articolo.
-32
-33
-
-Introdotto dall’art. 1 lett. G dell’em. del 25 nov. 1992, approvato dall’AF l’11 giu. 1996 ed
-entrato in vigore per la Svizzera il 15 dic. 1996 (RU 2002 2793 2792; FF 1996 I 469).
-Aggiornata giusta gli aggiustamenti adottati il 7 dic. 1995 ed in vigore per la Svizzera dal
-5 ago. 1996 (RU 2013 1275).
-
-9
-
-0.814.021
-
-Protezione dell’equilibrio ecologico
-
 3. Ciascuna Parte contraente fa sì che durante il periodo di 12 mesi a partire dal
 1o gennaio 2010, e per ogni periodo successivo di 12 mesi, il proprio livello calcolato
 di consumo delle sostanze controllate del gruppo I dell’Allegato C non superi,
@@ -550,7 +612,7 @@ annualmente, 35 per cento della somma di cui al paragrafo 1 del presente articol
 1o gennaio 2015, e per ogni periodo successivo di 12 mesi, il proprio livello calcolato
 di consumo delle sostanze controllate del gruppo I dell’Allegato C non superi,
 annualmente, 10 per cento della somma di cui al paragrafo 1 del presente articolo.
-5.34 Ciascuna Parte contraente fa sì che durante il periodo di 12 mesi a partire dal
+5.42 Ciascuna Parte contraente fa sì che durante il periodo di 12 mesi a partire dal
 1o gennaio 2020, e per ogni periodo successivo di 12 mesi, il proprio livello calcolato
 di consumo delle sostanze controllate del gruppo I dell’Allegato C non superi,
 annualmente, 0,5 per cento della somma di cui al paragrafo 1 del presente articolo.
@@ -561,6 +623,24 @@ refrigerazione e di climatizzazione in funzione in quella data.
 di consumo delle sostanze controllate del gruppo I dell’Allegato C non superi il valore
 zero.
 7. Dal 1o gennaio 1996 ciascuna Parte cercherà di far sì che:
+
+40
+41
+42
+
+Introdotto dall’art. 1 lett. G dell’em. del 25 nov. 1992, approvato dall’AF l’11 giu. 1996, in
+vigore per la Svizzera dal 15 dic. 1996 (RU 2002 2793 2792; FF 1996 I 469).
+Aggiornata giusta gli aggiustamenti adottati il 7 dic. 1995, in vigore per la Svizzera dal
+5 ago. 1996 (RU 2013 1275).
+Aggiornato giusta gli aggiustamenti adottati il 7 dic. 1995, in vigore per la Svizzera dal
+5 ago. 1996 (RU 2013 1275).
+
+11
+
+0.814.021
+
+Protezione dell’equilibrio ecologico
+
 a)
 
 l’uso di sostanze controllate del gruppo I dell’Allegato C sia limitato alle
@@ -580,16 +660,10 @@ le sostanze controllate del gruppo I dell’Allegato C siano selezionate per usi
 che riducono al minimo la distruzione dell’ozono, oltre a tenere conto di altre
 considerazioni ambientali, di sicurezza ed economiche.
 
-8.35 Ogni Parte che produce una o più di queste sostanze garantisce che, per il periodo
+8.43 Ogni Parte che produce una o più di queste sostanze garantisce che, per il periodo
 di 12 mesi a partire dal 1° gennaio 2004 e per ogni successivo periodo di 12 mesi, il
 proprio livello calcolato di produzione delle sostanze controllate appartenenti al
 gruppo I dell’Allegato C non superi, annualmente, un valore medio tra:
-
-34
-35
-
-10
-
 –
 
 il livello calcolato di consumo nel 1989 delle sostanze controllate appartenenti
@@ -599,22 +673,14 @@ dell’Allegato A;
 
 –
 
-il livello calcolato di produzione nel 1989 delle sostanze controllate appartenenti al gruppo I dell’Allegato C, sommato al 2,8 per cento del livello calAggiornato giusta gli aggiustamenti adottati il 7 dic. 1995 ed in vigore per la Svizzera dal
-5 ago. 1996 (RU 2013 1275).
-Introdotto dall’art. 1 lett. C dell’em. del 3 dic. 1999, approvato dall’AF il 6 giu. 2002 ed
-entrato in vigore per la Svizzera il 26 nov. 2002 (RU 2003 3294 3287; FF 2002 906).
-
-Sostanze che impoveriscono lo strato d’ozono. Prot. di Montreal
-
-0.814.021
-
-colato di produzione nel 1989 delle sostanze controllate appartenenti al
+il livello calcolato di produzione nel 1989 delle sostanze controllate appartenenti al gruppo I dell’Allegato C, sommato al 2,8 per cento del livello calcolato di produzione nel 1989 delle sostanze controllate appartenenti al
 gruppo I dell’Allegato A.
+
 Tuttavia, onde soddisfare il fabbisogno nazionale di base delle Parti operanti ai sensi
 del paragrafo 1 dell’articolo 5, il livello calcolato di produzione di una Parte può
 superare fino ad un massimo del 15 per cento il suo livello calcolato di produzione
 delle sostanze controllate appartenenti al gruppo I dell’Allegato C di cui più sopra.
-Art. 2G36
+Art. 2G44
 
 Idrobromofluorocarburi
 
@@ -626,7 +692,22 @@ suo livello calcolato di produzione delle sostanze non superi il valore zero. Il
 paragrafo si applica tranne nel caso in cui le Parti decidano di permettere il livello di
 produzione o di consumo necessario agli usi che esse abbiano convenuto di ritenere
 essenziali.
-Art. 2H37
+
+43
+44
+
+12
+
+Introdotto dall’art. 1 lett. C dell’em. del 3 dic. 1999, approvato dall’AF il 6 giu. 2002, in
+vigore per la Svizzera dal 26 nov. 2002 (RU 2003 3294 3287; FF 2002 906).
+Introdotto dall’art. 1 lett. H dell’em. del 25 nov. 1992, approvato dall’AF l’11 giu. 1996, in
+vigore per la Svizzera dal 15 dic. 1996 (RU 2002 2793 2792; FF 1996 I 469).
+
+Sostanze che impoveriscono lo strato d’ozono. Prot. di Montreal
+
+Art. 2H45
+
+0.814.021
 
 Bromuro di metile
 
@@ -638,7 +719,7 @@ stessi periodi, il proprio livello calcolato di produzione di tale sostanza non 
 annualmente, il proprio livello calcolato di produzione del 1991. Tuttavia per corrispondere ai fabbisogni interni essenziali delle Parti di cui al paragrafo 1 dell’articolo
 5, il suo livello calcolato di produzione può superare questo limite per un massimo del
 10 per cento del suo livello calcolato di produzione del 1991.
-2.38 Ogni Parte fa sì che, durante il periodo di 12 mesi a partire dal 1° gennaio 1999, e
+2.46 Ogni Parte fa sì che, durante il periodo di 12 mesi a partire dal 1° gennaio 1999, e
 per ogni periodo successivo di 12 mesi, il proprio livello calcolato di consumo della
 sostanza controllata dell’Allegato E non superi, annualmente, il 75 per cento del suo
 livello calcolato di consumo del 1991. Ciascuna Parte che produce tale sostanza fa sì
@@ -646,27 +727,7 @@ che, durante gli stessi periodi, il proprio livello calcolato di produzione di t
 Parti di cui al paragrafo 1 dell’articolo 5, il suo livello calcolato di produzione può
 superare questo limite per un massimo del 10 per cento del suo livello calcolato di
 produzione del 1991.
-
-36
-37
-
-38
-
-Introdotto dall’art. 1 lett. H dell’em. del 25 nov. 1992, approvato dall’AF l’11 giu. 1996 ed
-entrato in vigore per la Svizzera il 15 dic. 1996 (RU 2002 2793 2792; FF 1996 I 469).
-Introdotto dall’art. 1 lett. I dell’em. del 25 nov. 1992, approvato dall’AF l’11 giu. 1996
-(RU 2002 2793 2792; FF 1996 I 469). Nuovo testo giusta gli aggiustamenti adottati il 7 dic.
-1995 ed in vigore per la Svizzera dal 5 ago. 1996 (RU 2013 1275).
-Nuovo testo giusta gli aggiustamenti del 17 set. 1997, in vigore per la Svizzera dal
-5 giu. 1998 (RU 2013 1279).
-
-11
-
-0.814.021
-
-Protezione dell’equilibrio ecologico
-
-3.39 Ogni Parte fa sì che, durante il periodo di 12 mesi a partire dal 1° gennaio 2001, e
+3.47 Ogni Parte fa sì che, durante il periodo di 12 mesi a partire dal 1° gennaio 2001, e
 per ogni periodo successivo di 12 mesi, il proprio livello calcolato di consumo della
 sostanza controllata dell’Allegato E non superi, annualmente, il 50 per cento del suo
 livello calcolato di consumo del 1991. Ciascuna Parte che produce tale sostanza fa sì
@@ -676,68 +737,98 @@ produzione del 1991. Tuttavia per corrispondere ai fabbisogni interni essenziali
 Parti di cui al paragrafo 1 dell’articolo 5, il suo livello calcolato di produzione può
 superare questo limite per un massimo del 10 per cento del suo livello calcolato di
 produzione del 1991.
-4.40 Ogni Parte fa sì che, durante il periodo di 12 mesi a partire dal 1° gennaio 2003, e
+4.48 Ogni Parte fa sì che, durante il periodo di 12 mesi a partire dal 1° gennaio 2003, e
 per ogni periodo successivo di 12 mesi, il proprio livello calcolato di consumo della
 sostanza controllata dell’Allegato E non superi, annualmente, il 30 per cento del suo
 livello calcolato di consumo del 1991. Ciascuna Parte che produce tale sostanza fa sì
 che, durante gli stessi periodi, il proprio livello calcolato di produzione di tale
 sostanza non superi, annualmente, il 30 per cento del proprio livello calcolato di
 produzione del 1991. Tuttavia per corrispondere ai fabbisogni interni essenziali delle
+45
+
+46
+47
+48
+
+Introdotto dall’art. 1 lett. I dell’em. del 25 nov. 1992, approvato dall’AF l’11 giu. 1996
+(RU 2002 2793 2792; FF 1996 I 469). Nuovo testo giusta gli aggiustamenti adottati il 7 dic.
+1995, in vigore per la Svizzera dal 5 ago. 1996 (RU 2013 1275).
+Nuovo testo giusta gli aggiustamenti del 17 set. 1997, in vigore per la Svizzera dal
+5 giu. 1998 (RU 2013 1279).
+Nuovo testo giusta gli aggiustamenti del 17 set. 1997, in vigore per la Svizzera dal
+5 giu. 1998 (RU 2013 1279).
+Nuovo testo giusta gli aggiustamenti del 17 set. 1997, in vigore per la Svizzera dal
+5 giu. 1998 (RU 2013 1279).
+
+13
+
+0.814.021
+
+Protezione dell’equilibrio ecologico
+
 Parti di cui al paragrafo 1 dell’articolo 5, il suo livello calcolato di produzione può
 superare questo limite per un massimo del 10 per cento del suo livello calcolato di
 produzione del 1991.
-5.41 Ogni Parte fa sì che, durante il periodo di 12 mesi a partire dal 1° gennaio 2005, e
-per ogni periodo successivo di 12 mesi, il proprio livello calcolato di consumo della
-sostanza controllata dell’Allegato E non superi lo zero. Ciascuna Parte che produce
-tale sostanza fa sì che, durante gli stessi periodi, il proprio livello calcolato di produzione di tale sostanza non superi lo zero. Tuttavia per corrispondere ai fabbisogni
-interni essenziali delle Parti di cui al paragrafo 1 dell’articolo 5, il suo livello calcolato
-di produzione può superare questo limite per un massimo del 15 per cento del suo
-livello calcolato di produzione del 1991. Il presente paragrafo si applica salvo il caso
-in cui le Parti decidano di consentire un livello di produzione o di consumo per usi che
-esse convengono di considerare essenziali.
-6.42 I livelli calcolati di consumo e di produzione previsti nel presente articolo non
+5. 49 Tuttavia, per rispondere ai fabbisogni interni essenziali delle Parti di cui al
+paragrafo 1 dell’articolo 5, il livello calcolato della sua produzione può, fino al 1° gennaio 2002, superare questo limite per un massimo del 15 per cento del suo livello
+calcolato di produzione per il 1991. In seguito, tale livello calcolato potrà superare
+questo limite di una quantità pari alla media annuale della propria produzione di
+sostanze controllate dell’Allegato E per fabbisogni interni essenziali durante il
+periodo 1995–1998 incluso.
+5bis.50 Durante il periodo di 12 mesi avente inizio il 1° gennaio 2005 e, successivamente, durante ciascun periodo di 12 mesi, ciascuna delle Parti fa sì che il suo livello
+calcolato di produzione delle sostanze controllate dell’Allegato E per fabbisogni
+interni essenziali delle Parti di cui al paragrafo 1 dell’articolo 5 non superi l’80 per
+cento della media annuale della propria produzione di tali sostanze per fabbisogni
+interni essenziali durante il periodo 1995–1998 incluso.
+5ter.51 Durante il periodo di 12 mesi avente inizio il 1° gennaio 2015 e, successivamente, durante ciascun periodo di 12 mesi, ciascuna delle Parti fa sì che il suo livello
+calcolato di produzione delle sostanze controllate dell’Allegato E per fabbisogni
+interni essenziali delle Parti di cui al paragrafo 1 dell’articolo 5 sia uguale a zero.
+6.52 I livelli calcolati di consumo e di produzione previsti nel presente articolo non
 includono le quantità usate dalla Parte a fini sanitari e nelle operazioni di pre-imbarco.
-Art. 2I43
+Art. 2I53
 
 Bromoclorometano
 
 Ciascuna Parte garantisce che, durante il periodo di 12 mesi a partire dal 1° gennaio
 2002 e per ogni successivo periodo di 12 mesi, il suo livello calcolato di consumo e di
 produzione delle sostanze controllate appartenenti al gruppo III dell’Allegato C non
-39
-40
-41
-42
-43
+superi il valore zero. Il presente paragrafo si applica salvo il caso in cui le Parti
+decidano di consentire un livello di produzione o di consumo per usi che esse convengono di considerare essenziali.
 
-12
+49
 
-Nuovo testo giusta gli aggiustamenti del 17 set. 1997, in vigore per la Svizzera dal
-5 giu. 1998 (RU 2013 1279).
-Nuovo testo giusta gli aggiustamenti del 17 set. 1997, in vigore per la Svizzera dal
-5 giu. 1998 (RU 2013 1279).
-Introdotto dagli aggiustamenti del 17 set. 1997, in vigore per la Svizzera dal 5 giu. 1998
-(RU 2013 1279).
+50
+51
+52
+53
+
+14
+
+Introdotto dagli aggiustamenti del 17 set. 1997 (RU 2013 1279). Aggiornato giusta gli
+aggiustamenti adottati il 3 dic. 1999, in vigore per la Svizzera dal 28 lug. 2000
+(RU 2013 1283).
+Introdotto dagli aggiustamenti adottati il 3 dic. 1999, in vigore per la Svizzera dal 28 lug.
+2000 (RU 2013 1283).
+Introdotto dagli aggiustamenti adottati il 3 dic. 1999, in vigore per la Svizzera dal 28 lug.
+2000 (RU 2013 1283).
 Originario par. 5.
-Introdotto dall’art. 1 lett. D dell’em. del 3 dic. 1999, approvato dall’AF il 6 giu. 2002 ed
-entrato in vigore per la Svizzera il 26 nov. 2002 (RU 2003 3294 3287; FF 2002 906).
+Introdotto dall’art. 1 lett. D dell’em. del 3 dic. 1999, approvato dall’AF il 6 giu. 2002, in
+vigore per la Svizzera dal 26 nov. 2002 (RU 2003 3294 3287; FF 2002 906).
 
 Sostanze che impoveriscono lo strato d’ozono. Prot. di Montreal
 
-0.814.021
-
-superi il valore zero. Il presente paragrafo si applica salvo il caso in cui le Parti
-decidano di consentire un livello di produzione o di consumo per usi che esse convengono di considerare essenziali.
 Art. 3
+
+0.814.021
 
 Calcolo dei livelli delle sostanze controllate
 
 Ai fini degli articoli 2, 2A a 2I e 5, ciascuna Parte determina, per ogni categoria di
-sostanze dell’Allegato A, Allegato B, Allegato C o Allegato E, i livelli calcolati:44
+sostanze dell’Allegato A, Allegato B, Allegato C o Allegato E, i livelli calcolati:54
 a)
 
 della sua produzione:
-i)45 moltiplicando la propria produzione annua di ciascuna sostanza regolamentata per il potenziale di impoverimento dell’ozonosfera relativo a
+i)55 moltiplicando la propria produzione annua di ciascuna sostanza regolamentata per il potenziale di impoverimento dell’ozonosfera relativo a
 tale sostanza, specificato all’Allegato A, Allegato B, Allegato C o Allegato E.
 ii) addizionando i risultati, per ogni categoria;
 
@@ -758,161 +849,44 @@ della Parte esportatrice.
 Art. 4
 
 Controllo degli scambi commerciali con Stati che non siano Parti
-contraenti al Protocollo46
+contraenti al Protocollo56
 
-1.47 Ogni Parte contraente vieta, a partire dal 1° gennaio 1990, l’importazione delle
+1.57 Ogni Parte contraente vieta, a partire dal 1° gennaio 1990, l’importazione delle
 sostanze controllate dell’Allegato A provenienti da qualsiasi Stato che non sia Parte
 contraente al presente Protocollo.
-1bis.48 Ogni Parte contraente vieta, entro un anno dall’entrata in vigore del presente
+1bis.58 Ogni Parte contraente vieta, entro un anno dall’entrata in vigore del presente
 paragrafo, l’importazione delle sostanze controllate dell’Allegato B provenienti da
 qualsiasi Stato che non sia Parte contraente al presente Protocollo.
-44
-
-45
-46
-
-47
-
-48
-
-Aggiornato dall’art. 1 lett. J dell’em. del 25 nov. 1992, approvato dall’AF l’11 giu. 1996
-(RU 2002 2793 2792; FF 1996 I 469) e dall’art. 1 lett. E dell’em. del 3 dic. 1999, approvato
-dall’AF il 6 giu. 2002 ed entrato in vigore per la Svizzera il 26 nov. 2002 (RU 2003 3294
-3287; FF 2002 906).
-Aggiornato dall’art. 1 lett. J dell’em. del 25 nov. 1992, approvato dall’AF l’11 giu. 1996 ed
-entrato in vigore per la Svizzera il 15 dic. 1996 (RU 2002 2793 2792; FF 1996 I 469)
-Nuovo testo giusta l’art. 1 lett. O dell’em. del 29 giu. 1990, approvato dall’AF il 3 giu. 1992
-ed entrato in vigore per la Svizzera il 15 dic. 1992 (RU 1993 1078, 1992 2227;
-FF 1991 IV 205).
-Nuovo testo giusta l’art. 1 lett. O dell’em. del 29 giu. 1990, approvato dall’AF il 3 giu. 1992
-ed entrato in vigore per la Svizzera il 15 dic. 1992 (RU 1993 1078, 1992 2227;
-FF 1991 IV 205).
-Introdotto dall’art. 1 lett. O dell’em. del 29 giu. 1990, approvato dall’AF il 3 giu. 1992 ed
-entrato in vigore per la Svizzera il 15 dic. 1992 (RU 1993 1078, 1992 2227; FF 1991 IV
-205).
-
-13
-
-0.814.021
-
-Protezione dell’equilibrio ecologico
-
-1ter.49 Entro un anno dalla data di entrata in vigore del presente paragrafo, ciascuna
+1ter.59 Entro un anno dalla data di entrata in vigore del presente paragrafo, ciascuna
 Parte vieta l’importazione di sostanze controllate del gruppo II dell’Allegato C da
 qualsiasi Stato che non sia Parte contraente del presente Protocollo.
-1quater.50 Entro un anno dalla data di entrata in vigore del presente paragrafo, ogni
-Parte interdirà l’importazione della sostanza controllata di cui in Allegato E da tutti gli
-Stati che non sono Parte al presente Protocollo.
-1quinquies.51 A partire dal 1° gennaio 2004, ciascuna Parte vieta l’importazione delle
-sostanze controllate appartenenti al gruppo I dell’Allegato C dagli Stati che non sono
-Parte al Protocollo.
-1sexies.52 Entro un anno dalla data di entrata in vigore del presente paragrafo, ciascuna
-Parte vieta l’importazione delle sostanze controllate appartenenti al gruppo III
-dell’Allegato C dagli Stati che non sono Parte al Protocollo.
-2.53 Ogni Parte contraente vieta, a partire dal 1° gennaio 1993, l’esportazione delle
-sostanze controllate dell’Allegato A verso qualsiasi Stato che non sia Parte contraente
-al presente Protocollo.
-2bis.54 Ogni Parte contraente vieta, a partire da un anno dopo l’entrata in vigore del
-presente paragrafo, l’esportazione delle sostanze controllate dell’Allegato B verso
-qualsiasi Stato che non sia Parte contraente al presente Protocollo.
-2ter.55 Ciascuna Parte contraente vieta, a partire da un anno dopo l’entrata in vigore del
-presente paragrafo, l’esportazione delle sostanze controllate del gruppo II
-dell’Allegato C verso qualsiasi Stato che non sia Parte contraente del presente Protocollo.
-2quater.56 Dopo un anno dalla data di entrata in vigore del presente paragrafo, ogni
-Parte interdirà l’esportazione della sostanza controllata di cui in Allegato E verso tutti
-gli Stati che non sono Parte al presente Protocollo.
-
-49
-50
-51
-52
-53
 
 54
 
 55
 56
 
-14
-
-Introdotto dall’art. 1 lett. K dell’em. del 25 nov. 1992, approvato dall’AF l’11 giu. 1996 ed
-entrato in vigore per la Svizzera il 15 dic. 1996 (RU 2002 2793 2792; FF 1996 I 469).
-Introdotto dall’art. 1 lett. A dell’em. del 17 set. 1997, approvato dall’AF il 6 giu. 2002 ed
-entrato in vigore per la Svizzera il 26 nov. 2002 (RU 2003 3288 3287; FF 2002 906).
-Introdotto dall’art. 1 lett. F dell’em. del 3 dic. 1999, approvato dall’AF il 6 giu. 2002 ed
-entrato in vigore per la Svizzera il 26 nov. 2002 (RU 2003 3294 3287; FF 2002 906).
-Introdotto dall’art. 1 lett. F dell’em. del 3 dic. 1999, approvato dall’AF il 6 giu. 2002 ed
-entrato in vigore per la Svizzera il 26 nov. 2002 (RU 2003 3294 3287; FF 2002 906).
-Nuovo testo giusta l’art. 1 lett. O dell’em. del 29 giu. 1990, approvato dall’AF il 3 giu. 1992
-ed entrato in vigore per la Svizzera il 15 dic. 1992 (RU 1993 1078, 1992 2227;
-FF 1991 IV 205).
-Introdotto dall’art. 1 lett. O dell’em. del 29 giu. 1990, approvato dall’AF il 3 giu. 1992 ed
-entrato in vigore per la Svizzera il 15 dic. 1992 (RU 1993 1078, 1992 2227;
-FF 1991 IV 205).
-Introdotto dall’art. 1 lett. L dell’em. del 25 nov. 1992, approvato dall’AF l’11 giu. 1996 ed
-entrato in vigore per la Svizzera il 15 dic. 1996 (RU 2002 2793 2792; FF 1996 I 469).
-Introdotto dall’art. 1 lett. B dell’em. del 17 set. 1997, approvato dall’AF il 6 giu. 2002 ed
-entrato in vigore per la Svizzera il 26 nov. 2002 (RU 2003 3288 3287; FF 2002 906).
-
-Sostanze che impoveriscono lo strato d’ozono. Prot. di Montreal
-
-0.814.021
-
-2quinquies.57 A partire dal 1° gennaio 2004, ciascuna Parte vieta l’esportazione delle
-sostanze controllate appartenenti al gruppo I dell’Allegato C verso gli Stati non
-aderenti al Protocollo.
-2sexies.58 Entro un anno dalla data di entrata in vigore del presente paragrafo, ciascuna
-Parte vieta l’esportazione delle sostanze controllate appartenenti al gruppo III
-dell’Allegato C verso gli Stati che non sono Parte al Protocollo.
-3.59 Entro il 1° gennaio 1992, le Parti contraenti redigono in un Allegato un elenco di
-prodotti che contengono sostanze controllate dell’Allegato A, nel rispetto delle
-procedure di cui all’articolo 10 della Convenzione. Le Parti contraenti che non si sono
-opposte all’Allegato conformemente a tali procedure vietano, entro un anno
-dall’entrata in vigore dell’Allegato, l’importazione di questi prodotti provenienti da
-qualsiasi Stato che non sia Parte contraente al presente Protocollo.
-3bis.60 Entro tre anni dall’entrata in vigore di questo paragrafo, le Parti contraenti
-redigono in un Allegato un elenco di prodotti che contengono sostanze controllate
-dell’Allegato B, nel rispetto delle procedure di cui all’articolo 10 della Convenzione.
-Le Parti contraenti che non si sono opposte all’Allegato conformemente a tali procedure vietano, entro un anno dall’entrata in vigore dell’Allegato, l’importazione di
-questi prodotti provenienti da qualsiasi Stato che non sia Parte contraente al presente
-Protocollo.
-3ter.61 Entro tre anni dalla data di entrata in vigore del presente paragrafo e secondo le
-procedure di cui all’articolo 10 della Convenzione62, le Parti contraenti redigono in un
-Allegato un elenco di prodotti che contengono sostanze controllate del gruppo II
-dell’Allegato C. Le Parti contraenti che non si sono opposte all’Allegato in base alle
-suddette procedure vietano, entro un anno dall’entrata in vigore dell’Allegato, l’importazione di questi prodotti in provenienza da qualsiasi Stato che non sia Parte
-contraente del presente Protocollo.
-4.63 Entro il 1° gennaio 1994, le Parti contraenti decidono della possibilità di vietare o
-di limitare le importazioni, provenienti da Stati che non siano Parti contraenti al
-presente Protocollo, di prodotti fabbricati con sostanze controllate dell’Allegato A,
-ma che non le contengono. Se tale possibilità è accertata, le Parti contraenti redigono
-in un Allegato un elenco di questi prodotti, come previsto dalle procedure di cui
 57
+
 58
 59
 
-60
-
-61
-62
-63
-
-Introdotto dall’art. 1 lett. G dell’em. del 3 dic. 1999, approvato dall’AF il 6 giu. 2002 ed
-entrato in vigore per la Svizzera il 26 nov. 2002 (RU 2003 3294 3287; FF 2002 906).
-Introdotto dall’art. 1 lett. G dell’em. del 3 dic. 1999, approvato dall’AF il 6 giu. 2002 ed
-entrato in vigore per la Svizzera il 26 nov. 2002 (RU 2003 3294 3287; FF 2002 906).
-Nuovo testo giusta l’art. 1 lett. O dell’em. del 29 giu. 1990, approvato dall’AF il 3 giu. 1992
-ed entrato in vigore per la Svizzera il 15 dic. 1992 (RU 1993 1078, 1992 2227;
-FF 1991 IV 205).
-Introdotto dall’art. 1 lett. O dell’em. del 29 giu. 1990, approvato dall’AF il 3 giu. 1992 ed
-entrato in vigore per la Svizzera il 15 dic. 1992 (RU 1993 1078, 1992 2227;
-FF 1991 IV 205).
-Introdotto dall’art. 1 lett. M dell’em. del 25 nov. 1992, approvato dall’AF l’11 giu. 1996 ed
-entrato in vigore per la Svizzera il 15 dic. 1996 (RU 2002 2793 2792; FF 1996 I 469).
-RS 0.814.02
-Nuovo testo giusta l’art. 1 lett. O dell’em. del 29 giu. 1990, approvato dall’AF il 3 giu. 1992
-ed entrato in vigore per la Svizzera il 15 dic. 1992 (RU 1993 1078, 1992 2227;
-FF 1991 IV 205).
+Aggiornato dall’art. 1 lett. J dell’em. del 25 nov. 1992, approvato dall’AF l’11 giu. 1996
+(RU 2002 2793 2792; FF 1996 I 469) e dall’art. 1 lett. E dell’em. del 3 dic. 1999, approvato
+dall’AF il 6 giu. 2002, in vigore per la Svizzera dal 26 nov. 2002 (RU 2003 3294 3287; FF
+2002 906).
+Aggiornato dall’art. 1 lett. J dell’em. del 25 nov. 1992, approvato dall’AF l’11 giu. 1996, in
+vigore per la Svizzera dal 15 dic. 1996 (RU 2002 2793 2792; FF 1996 I 469)
+Nuovo testo giusta l’art. 1 lett. O dell’em. del 29 giu. 1990, approvato dall’AF il 3 giu.
+1992, in vigore per la Svizzera dal 15 dic. 1992 (RU 1993 1078, 1992 2227; FF 1991 IV
+205).
+Nuovo testo giusta l’art. 1 lett. O dell’em. del 29 giu. 1990, approvato dall’AF il 3 giu.
+1992, in vigore per la Svizzera dal 15 dic. 1992 (RU 1993 1078, 1992 2227; FF 1991 IV
+205).
+Introdotto dall’art. 1 lett. O dell’em. del 29 giu. 1990, approvato dall’AF il 3 giu. 1992, in
+vigore per la Svizzera dal 15 dic. 1992 (RU 1993 1078, 1992 2227; FF 1991 IV 205).
+Introdotto dall’art. 1 lett. K dell’em. del 25 nov. 1992, approvato dall’AF l’11 giu. 1996, in
+vigore per la Svizzera dal 15 dic. 1996 (RU 2002 2793 2792; FF 1996 I 469).
 
 15
 
@@ -920,20 +894,136 @@ FF 1991 IV 205).
 
 Protezione dell’equilibrio ecologico
 
+1quater.60 Entro un anno dalla data di entrata in vigore del presente paragrafo, ogni
+Parte interdirà l’importazione della sostanza controllata di cui in Allegato E da tutti gli
+Stati che non sono Parte al presente Protocollo.
+1quinquies.61 A partire dal 1° gennaio 2004, ciascuna Parte vieta l’importazione delle
+sostanze controllate appartenenti al gruppo I dell’Allegato C dagli Stati che non sono
+Parte al Protocollo.
+1sexies.62 Entro un anno dalla data di entrata in vigore del presente paragrafo, ciascuna
+Parte vieta l’importazione delle sostanze controllate appartenenti al gruppo III
+dell’Allegato C dagli Stati che non sono Parte al Protocollo.
+2.63 Ogni Parte contraente vieta, a partire dal 1° gennaio 1993, l’esportazione delle
+sostanze controllate dell’Allegato A verso qualsiasi Stato che non sia Parte contraente
+al presente Protocollo.
+2bis.64 Ogni Parte contraente vieta, a partire da un anno dopo l’entrata in vigore del
+presente paragrafo, l’esportazione delle sostanze controllate dell’Allegato B verso
+qualsiasi Stato che non sia Parte contraente al presente Protocollo.
+2ter.65 Ciascuna Parte contraente vieta, a partire da un anno dopo l’entrata in vigore del
+presente paragrafo, l’esportazione delle sostanze controllate del gruppo II
+dell’Allegato C verso qualsiasi Stato che non sia Parte contraente del presente Protocollo.
+2quater.66 Dopo un anno dalla data di entrata in vigore del presente paragrafo, ogni
+Parte interdirà l’esportazione della sostanza controllata di cui in Allegato E verso tutti
+gli Stati che non sono Parte al presente Protocollo.
+2quinquies.67 A partire dal 1° gennaio 2004, ciascuna Parte vieta l’esportazione delle
+sostanze controllate appartenenti al gruppo I dell’Allegato C verso gli Stati non
+aderenti al Protocollo.
+2sexies.68 Entro un anno dalla data di entrata in vigore del presente paragrafo, ciascuna
+Parte vieta l’esportazione delle sostanze controllate appartenenti al gruppo III
+dell’Allegato C verso gli Stati che non sono Parte al Protocollo.
+60
+61
+62
+63
+
+64
+65
+66
+67
+68
+
+16
+
+Introdotto dall’art. 1 lett. A dell’em. del 17 set. 1997, approvato dall’AF il 6 giu. 2002, in
+vigore per la Svizzera dal 26 nov. 2002 (RU 2003 3288 3287; FF 2002 906).
+Introdotto dall’art. 1 lett. F dell’em. del 3 dic. 1999, approvato dall’AF il 6 giu. 2002, in
+vigore per la Svizzera dal 26 nov. 2002 (RU 2003 3294 3287; FF 2002 906).
+Introdotto dall’art. 1 lett. F dell’em. del 3 dic. 1999, approvato dall’AF il 6 giu. 2002, in
+vigore per la Svizzera dal 26 nov. 2002 (RU 2003 3294 3287; FF 2002 906).
+Nuovo testo giusta l’art. 1 lett. O dell’em. del 29 giu. 1990, approvato dall’AF il 3 giu.
+1992, in vigore per la Svizzera dal 15 dic. 1992 (RU 1993 1078, 1992 2227; FF 1991 IV
+205).
+Introdotto dall’art. 1 lett. O dell’em. del 29 giu. 1990, approvato dall’AF il 3 giu. 1992, in
+vigore per la Svizzera dal 15 dic. 1992 (RU 1993 1078, 1992 2227; FF 1991 IV 205).
+Introdotto dall’art. 1 lett. L dell’em. del 25 nov. 1992, approvato dall’AF l’11 giu. 1996, in
+vigore per la Svizzera dal 15 dic. 1996 (RU 2002 2793 2792; FF 1996 I 469).
+Introdotto dall’art. 1 lett. B dell’em. del 17 set. 1997, approvato dall’AF il 6 giu. 2002, in
+vigore per la Svizzera dal 26 nov. 2002 (RU 2003 3288 3287; FF 2002 906).
+Introdotto dall’art. 1 lett. G dell’em. del 3 dic. 1999, approvato dall’AF il 6 giu. 2002, in
+vigore per la Svizzera dal 26 nov. 2002 (RU 2003 3294 3287; FF 2002 906).
+Introdotto dall’art. 1 lett. G dell’em. del 3 dic. 1999, approvato dall’AF il 6 giu. 2002, in
+vigore per la Svizzera dal 26 nov. 2002 (RU 2003 3294 3287; FF 2002 906).
+
+Sostanze che impoveriscono lo strato d’ozono. Prot. di Montreal
+
+0.814.021
+
+3.69 Entro il 1° gennaio 1992, le Parti contraenti redigono in un Allegato un elenco di
+prodotti che contengono sostanze controllate dell’Allegato A, nel rispetto delle
+procedure di cui all’articolo 10 della Convenzione. Le Parti contraenti che non si sono
+opposte all’Allegato conformemente a tali procedure vietano, entro un anno
+dall’entrata in vigore dell’Allegato, l’importazione di questi prodotti provenienti da
+qualsiasi Stato che non sia Parte contraente al presente Protocollo.
+3bis.70 Entro tre anni dall’entrata in vigore di questo paragrafo, le Parti contraenti
+redigono in un Allegato un elenco di prodotti che contengono sostanze controllate
+dell’Allegato B, nel rispetto delle procedure di cui all’articolo 10 della Convenzione.
+Le Parti contraenti che non si sono opposte all’Allegato conformemente a tali procedure vietano, entro un anno dall’entrata in vigore dell’Allegato, l’importazione di
+questi prodotti provenienti da qualsiasi Stato che non sia Parte contraente al presente
+Protocollo.
+3ter.71 Entro tre anni dalla data di entrata in vigore del presente paragrafo e secondo le
+procedure di cui all’articolo 10 della Convenzione72, le Parti contraenti redigono in un
+Allegato un elenco di prodotti che contengono sostanze controllate del gruppo II
+dell’Allegato C. Le Parti contraenti che non si sono opposte all’Allegato in base alle
+suddette procedure vietano, entro un anno dall’entrata in vigore dell’Allegato, l’importazione di questi prodotti in provenienza da qualsiasi Stato che non sia Parte
+contraente del presente Protocollo.
+4.73 Entro il 1° gennaio 1994, le Parti contraenti decidono della possibilità di vietare o
+di limitare le importazioni, provenienti da Stati che non siano Parti contraenti al
+presente Protocollo, di prodotti fabbricati con sostanze controllate dell’Allegato A,
+ma che non le contengono. Se tale possibilità è accertata, le Parti contraenti redigono
+in un Allegato un elenco di questi prodotti, come previsto dalle procedure di cui
 all’articolo 10 della Convenzione. Le Parti contraenti che non si sono opposte
 all’Allegato conformemente a tali procedure vietano, entro un anno dall’entrata in
 vigore dell’Allegato, l’importazione di questi prodotti provenienti da qualsiasi Stato
 che non sia Parte contraente al presente Protocollo.
-4bis.64 Entro cinque anni dall’entrata in vigore di questo paragrafo, le Parti contraenti
+4bis.74 Entro cinque anni dall’entrata in vigore di questo paragrafo, le Parti contraenti
 decidono della possibilità di vietare o di limitare le importazioni, provenienti da Stati
 che non siano Parti contraenti al presente Protocollo, di prodotti fabbricati con
 sostanze controllate dell’Allegato B, ma che non le contengono. Se tale possibilità è
 accertata, le Parti contraenti redigono in un Allegato un elenco di questi prodotti,
+69
+
+70
+71
+72
+73
+
+74
+
+Nuovo testo giusta l’art. 1 lett. O dell’em. del 29 giu. 1990, approvato dall’AF il 3 giu.
+1992, in vigore per la Svizzera dal 15 dic. 1992 (RU 1993 1078, 1992 2227; FF 1991 IV
+205).
+Introdotto dall’art. 1 lett. O dell’em. del 29 giu. 1990, approvato dall’AF il 3 giu. 1992, in
+vigore per la Svizzera dal 15 dic. 1992 (RU 1993 1078, 1992 2227; FF 1991 IV 205).
+Introdotto dall’art. 1 lett. M dell’em. del 25 nov. 1992, approvato dall’AF l’11 giu. 1996, in
+vigore per la Svizzera dal 15 dic. 1996 (RU 2002 2793 2792; FF 1996 I 469).
+RS 0.814.02
+Nuovo testo giusta l’art. 1 lett. O dell’em. del 29 giu. 1990, approvato dall’AF il 3 giu.
+1992, in vigore per la Svizzera dal 15 dic. 1992 (RU 1993 1078, 1992 2227; FF 1991 IV
+205).
+Introdotto dall’art. 1 lett. O dell’em. del 29 giu. 1990, approvato dall’AF il 3 giu. 1992, in
+vigore per la Svizzera dal 15 dic. 1992 (RU 1993 1078, 1992 2227; FF 1991 IV 205).
+
+17
+
+0.814.021
+
+Protezione dell’equilibrio ecologico
+
 come previsto dalle procedure di cui all’articolo 10 della Convenzione. Le parti
 contraenti che non si sono opposte all’Allegato conformemente a tali procedure
 vietano, entro un anno dall’entrata in vigore dell’Allegato, l’importazione di questi
 prodotti provenienti da qualsiasi Stato che non sia Parte contraente al presente Protocollo.
-4ter.65 Entro cinque anni dalla data di entrata in vigore del presente paragrafo, le Parti
+4ter.75 Entro cinque anni dalla data di entrata in vigore del presente paragrafo, le Parti
 contraenti decidono della possibilità di vietare o di limitare le importazioni, provenienti da Stati che non siano Parti contraenti del presente Protocollo, di prodotti
 fabbricati con sostanze controllate del gruppo II dell’Allegato C, ma che non contengono tali sostanze. Se tale possibilità è accertata le Parti contraenti redigono in un
 Allegato un elenco di questi prodotti, come previsto dalle procedure di cui all’articolo
@@ -941,59 +1031,60 @@ Allegato un elenco di questi prodotti, come previsto dalle procedure di cui all�
 conformemente a tali procedure vietano o limitano, entro un anno dall’entrata in
 vigore dell’Allegato, l’importazione di questi prodotti provenienti da qualsiasi Stato
 che non sia Parte contraente del presente Protocollo.
-5.66 Ogni Parte contraente si impegna a fare il massimo possibile per scoraggiare le
+5.76 Ogni Parte contraente si impegna a fare il massimo possibile per scoraggiare le
 esportazioni, verso qualsiasi Stato che non sia Parte contraente al presente Protocollo,
 di tecnologie atte alla produzione o all’utilizzazione di sostanze controllate degli
 Allegati A, B, C, ed E.
-6.67 Ciascuna Parte dovrà astenersi dal fornire sussidi, aiuti, crediti, fideiussioni o
+6.77 Ciascuna Parte dovrà astenersi dal fornire sussidi, aiuti, crediti, fideiussioni o
 schemi assicurativi supplementari per l’esportazione, in Stati che non sono Parti al
 presente Protocollo, di prodotti, attrezzature, impianti o tecniche tali da agevolare la
 produzione di sostanze controllate degli Allegati A, B, C, ed E.
-7.68 Il disposto dei paragrafi 5 e 6 non si applica ai prodotti, attrezzature, impianti o
-tecnologie atti a migliorare la messa al bando, il ricupero, il riciclaggio o la distru64
+7.78 Il disposto dei paragrafi 5 e 6 non si applica ai prodotti, attrezzature, impianti o
+tecnologie atti a migliorare la messa al bando, il ricupero, il riciclaggio o la distruzione delle sostanze controllate degli Allegati A, B, C, ed E, a promuovere la produzione di sostanze sostitutive o a contribuire con altri mezzi alla riduzione delle
+emissioni di sostanze controllate degli Allegati A, B, C, ed E.
+8.79 Nonostante le disposizioni del presente articolo, le importazioni e le esportazioni
+di cui ai paragrafi da 1 a 4ter del presente articolo, possono essere autorizzate da, o
+verso, qualsiasi Stato che non sia Parte contraente al presente Protocollo, purché una
+riunione delle Parti contraenti abbia stabilito che tale Stato rispetta in toto l’articolo 2,
+75
+76
 
-65
-66
+77
+78
+79
 
-67
-68
+18
 
-16
-
-Introdotto dall’art. 1 lett. O dell’em. del 29 giu. 1990, approvato dall’AF il 3 giu. 1992 ed
-entrato in vigore per la Svizzera il 15 dic. 1992 (RU 1993 1078, 1992 2227;
-FF 1991 IV 205).
-Introdotto dall’art. 1 lett. N dell’em. del 25 nov. 1992, approvato dall’AF l’11 giu. 1996 ed
-entrato in vigore per la Svizzera il 15 dic. 1996 (RU 2002 2793 2792; FF 1996 I 469).
+Introdotto dall’art. 1 lett. N dell’em. del 25 nov. 1992, approvato dall’AF l’11 giu. 1996, in
+vigore per la Svizzera dal 15 dic. 1996 (RU 2002 2793 2792; FF 1996 I 469).
 Nuovo testo giusta l’art. 1 lett. O dell’em. del 29 giu. 1990, approvato dall’AF il 3 giu. 1992
 (RU 1993 1078, 1992 2227; FF 1991 IV 205). Aggiornato giusta l’art. 1 lett. H dell’em. del
-3 dic. 1999, approvato dall’AF il 6 giu. 2002 ed entrato in vigore per la Svizzera il 26 nov.
-2002 (RU 2003 3294 3287; FF 2002 906).
-Aggiornato giusta l’art. 1 lett. H dell’em. del 3 dic. 1999, approvato dall’AF il 6 giu. 2002
-ed entrato in vigore per la Svizzera il 26 nov. 2002 (RU 2003 3294 3287; FF 2002 906).
-Aggiornato giusta l’art. 1 lett. H dell’em. del 3 dic. 1999, approvato dall’AF il 6 giu. 2002
-ed entrato in vigore per la Svizzera il 26 nov. 2002 (RU 2003 3294 3287; FF 2002 906).
+3 dic. 1999, approvato dall’AF il 6 giu. 2002, in vigore per la Svizzera dal 26 nov. 2002
+(RU 2003 3294 3287; FF 2002 906).
+Aggiornato giusta l’art. 1 lett. H dell’em. del 3 dic. 1999, approvato dall’AF il 6 giu. 2002,
+in vigore per la Svizzera dal 26 nov. 2002 (RU 2003 3294 3287; FF 2002 906).
+Aggiornato giusta l’art. 1 lett. H dell’em. del 3 dic. 1999, approvato dall’AF il 6 giu. 2002,
+in vigore per la Svizzera dal 26 nov. 2002 (RU 2003 3294 3287; FF 2002 906).
+Nuovo testo giusta l’art. 1 lett. O dell’em. del 29 giu. 1990, approvato dall’AF il 3 giu. 1992
+(RU 1993 1078, 1992 2227; FF 1991 IV 205). Aggiornato giusta l’art. 1 lett. P dell’em. del
+25 nov. 1992, approvato dall’AF l’11 giu. 1996 (RU 2002 2793 2792; FF 1996 I 469) e
+l’art. 1 lett. I dell’em. del 3 dic. 1999, approvato dall’AF il 6 giu. 2002, in vigore per la
+Svizzera dal 26 nov. 2002 (RU 2003 3294 3287; FF 2002 906).
 
 Sostanze che impoveriscono lo strato d’ozono. Prot. di Montreal
 
 0.814.021
 
-zione delle sostanze controllate degli Allegati A, B, C, ed E, a promuovere la produzione di sostanze sostitutive o a contribuire con altri mezzi alla riduzione delle
-emissioni di sostanze controllate degli Allegati A, B, C, ed E.
-8.69 Nonostante le disposizioni del presente articolo, le importazioni e le esportazioni
-di cui ai paragrafi da 1 a 4ter del presente articolo, possono essere autorizzate da, o
-verso, qualsiasi Stato che non sia Parte contraente al presente Protocollo, purché una
-riunione delle Parti contraenti abbia stabilito che tale Stato rispetta in toto l’articolo 2,
 gli articoli che vanno da 2A a 2I e questo medesimo articolo e che ha fornito dei dati
 a questo scopo, come indicato all’articolo 7.
-9.70 Ai fini del presente articolo, l’espressione «Stato che non sia Parte contraente al
+9.80 Ai fini del presente articolo, l’espressione «Stato che non sia Parte contraente al
 presente Protocollo» comprende, per quanto riguarda una data sostanza controllata,
 uno Stato o un’organizzazione regionale d’integrazione economica che non abbia
 accettato di essere vincolato dalle misure di controllo in vigore per tale sostanza.
-10.71 Entro il 1o gennaio 1996 le Parti contraenti decidono della possibilità di modificare il presente Protocollo al fine di estendere le misure del presente articolo agli
+10.81 Entro il 1o gennaio 1996 le Parti contraenti decidono della possibilità di modificare il presente Protocollo al fine di estendere le misure del presente articolo agli
 scambi di sostanze controllate del gruppo I dell’Allegato C e dell’Allegato E con Stati
 che non sono Parte contraente del presente Protocollo.
-Art. 4A72
+Art. 4A82
 
 Controllo del commercio con le Parti
 
@@ -1005,41 +1096,12 @@ recuperate di quella sostanza, per scopi diversi dalla distruzione.
 2. Il paragrafo 1 del presente articolo si applica senza pregiudicare il contenuto
 dell’articolo 11 della Convenzione e la procedura di non ottemperanza messa a punto
 ai sensi dell’articolo 8 del Protocollo.
-Art. 4B73
+Art. 4B83
 
 Autorizzazioni
 
 1. Ogni Parte, entro il 1° gennaio 2000 o entro tre mesi dalla data di entrata in vigore
 del presente articolo per essa a seconda della data posteriore, creerà ed attuerà un
-69
-
-70
-
-71
-72
-73
-
-Nuovo testo giusta l’art. 1 lett. O dell’em. del 29 giu. 1990, approvato dall’AF il 3 giu. 1992
-(RU 1993 1078, 1992 2227; FF 1991 IV 205). Aggiornato giusta l’art. 1 lett. P dell’em. del
-25 nov. 1992, approvato dall’AF l’11 giu. 1996 (RU 2002 2793 2792; FF 1996 I 469) e
-l’art. 1 lett. I dell’em. del 3 dic. 1999, approvato dall’AF il 6 giu. 2002 ed entrato in vigore
-per la Svizzera il 26 nov. 2002 (RU 2003 3294 3287; FF 2002 906).
-Introdotto dall’art. 1 lett. O dell’em. del 29 giu. 1990, approvato dall’AF il 3 giu. 1992 ed
-entrato in vigore per la Svizzera il 15 dic. 1992 (RU 1993 1078, 1992 2227; FF 1991 IV
-205).
-Introdotto dall’art. 1 lett. Q dell’em. del 25 nov. 1992, approvato dall’AF l’11 giu. 1996 ed
-entrato in vigore per la Svizzera il 15 dic. 1996 (RU 2002 2793 2792; FF 1996 I 469).
-Introdotto dall’art. 1 lett. E dell’em. del 17 set. 1997, approvato dall’AF il 6 giu. 2002 ed
-entrato in vigore per la Svizzera il 26 nov. 2002 (RU 2003 3288 3287; FF 2002 906).
-Introdotto dall’art. 1 lett. F dell’em. del 17 set. 1997, approvato dall’AF il 6 giu. 2002 ed
-entrato in vigore per la Svizzera il 26 nov. 2002 (RU 2003 3288 3287; FF 2002 906).
-
-17
-
-0.814.021
-
-Protezione dell’equilibrio ecologico
-
 sistema per autorizzare le importazioni e le esportazioni di sostanze controllate nuove,
 usate, riciclate e recuperate di cui agli Allegati A a E.
 2. Fermo restando il paragrafo 1 del presente articolo, ogni Parte che agisce ai sensi
@@ -1050,13 +1112,33 @@ rispettivamente fino al 1° gennaio 2002.
 3. Ogni Parte, entro tre mesi dalla data in cui ha adottato il suo sistema di autorizzazione, riferisce al Segretariato circa la creazione ed il funzionamento di tale sistema.
 4. Il Segretariato preparerà e distribuirà periodicamente a tutte le Parti un elenco delle
 Parti che hanno ad esso inviato la relazione sui loro sistemi di autorizzazione ed
+80
+81
+82
+83
+
+Introdotto dall’art. 1 lett. O dell’em. del 29 giu. 1990, approvato dall’AF il 3 giu. 1992, in
+vigore per la Svizzera dal 15 dic. 1992 (RU 1993 1078, 1992 2227; FF 1991 IV 205).
+Introdotto dall’art. 1 lett. Q dell’em. del 25 nov. 1992, approvato dall’AF l’11 giu. 1996, in
+vigore per la Svizzera dal 15 dic. 1996 (RU 2002 2793 2792; FF 1996 I 469).
+Introdotto dall’art. 1 lett. E dell’em. del 17 set. 1997, approvato dall’AF il 6 giu. 2002, in
+vigore per la Svizzera dal 26 nov. 2002 (RU 2003 3288 3287; FF 2002 906).
+Introdotto dall’art. 1 lett. F dell’em. del 17 set. 1997, approvato dall’AF il 6 giu. 2002, in
+vigore per la Svizzera dal 26 nov. 2002 (RU 2003 3288 3287; FF 2002 906).
+
+19
+
+0.814.021
+
+Protezione dell’equilibrio ecologico
+
 inoltrerà tali informazioni al Comitato Esecutivo, che li esaminerà ed elaborerà le
 adeguate raccomandazioni alle Parti.
-Art. 574
+Art. 584
 
 Situazione speciale dei Paesi in via di sviluppo
 
-1.75 Ogni Parte contraente che è un Paese in via di sviluppo e il cui livello calcolato
+1.85 Ogni Parte contraente che è un Paese in via di sviluppo e il cui livello calcolato
 annuale di consumo delle sostanze controllate dell’Allegato A è inferiore a 0,3 kg pro
 capite alla data dell’entrata in vigore del Protocollo per detta Parte contraente, o in
 qualsiasi momento in seguito fino al 1° gennaio 1999 è autorizzata, al fine di soddisfare le proprie necessità fondamentali interne, a ritardare per dieci anni la propria
@@ -1066,19 +1148,10 @@ seconda riunione delle Parti, tenuta a Londra il 29 giugno 1990, si applichino a
 che operano ai sensi del presente paragrafo dopo che abbia avuto luogo l’esame
 disposto dal paragrafo 8 del presente articolo e purché le suddette modifiche si basino
 sulle conclusioni di tale esame.
-1bis.76 Le Parti, sulla base dell’esame di cui al paragrafo 8 del presente articolo nonché
+1bis.86 Le Parti, sulla base dell’esame di cui al paragrafo 8 del presente articolo nonché
 delle valutazioni effettuate in conformità dell’articolo 6 e sulla base di altre eventuali
 informazioni pertinenti, decidono entro il 1o gennaio 1996, secondo la procedura di
 cui al paragrafo 9 dell’articolo 2:
-
-74
-
-75
-
-76
-
-18
-
 a)
 
 in relazione ai paragrafi da 1 a 6 dell’articolo 2F: quale anno di base, quali
@@ -1090,20 +1163,7 @@ b)
 in relazione all’articolo 2G: quale data di esclusione definitiva per la produzione ed il consumo delle sostanze controllate del gruppo II dell’Allegato C si
 applichi alle Parti che operano ai sensi del paragrafo 1 del presente articolo;
 
-Nuovo testo giusta l’art. 1 lett. P dell’em. del 29 giu. 1990, approvato dall’AF il 3 giu. 1992
-ed entrato in vigore per la Svizzera il 15 dic. 1992 (RU 1993 1078, 1992 2227; FF 1991 IV
-205).
-Aggiornato giusta l’art. 1 lett. R dell’em. del 25 nov. 1992, approvato dall’AF l’11 giu.
-1996 ed entrato in vigore per la Svizzera il 15 dic. 1996 (RU 2002 2793 2792; FF 1996 I
-469).
-Introdotto dall’art. 1 lett. S dell’em. del 25 nov. 1992, approvato dall’AF l’11 giu. 1996 ed
-entrato in vigore per la Svizzera il 15 dic. 1996 (RU 2002 2793 2792; FF 1996 I 469).
-
-Sostanze che impoveriscono lo strato d’ozono. Prot. di Montreal
-
 c)
-
-0.814.021
 
 in relazione all’articolo 2H: quale anno di base, quali livelli iniziali e quali
 programmi di controllo per il consumo e la produzione della sostanza controllata dell’Allegato E si applichino alle Parti che operano ai sensi del paragrafo 1 del presente articolo.
@@ -1115,32 +1175,60 @@ sostanze controllate dell’Allegato B di 0,2 kg pro capite.
 3. Nell’applicazione delle misure di controllo indicate negli articoli che vanno da 2A a
 2E, ogni parte contraente cui ci si riferisce al paragrafo 1 di questo
 articolo, è autorizzata ad utilizzare:
-a)77 Per le sostanze controllate dell’Allegato A, sia la media del proprio livello
+
+84
+85
+86
+
+20
+
+Nuovo testo giusta l’art. 1 lett. P dell’em. del 29 giu. 1990, approvato dall’AF il 3 giu. 1992,
+in vigore per la Svizzera dal 15 dic. 1992 (RU 1993 1078, 1992 2227; FF 1991 IV 205).
+Aggiornato giusta l’art. 1 lett. R dell’em. del 25 nov. 1992, approvato dall’AF l’11 giu.
+1996, in vigore per la Svizzera dal 15 dic. 1996 (RU 2002 2793 2792; FF 1996 I 469).
+Introdotto dall’art. 1 lett. S dell’em. del 25 nov. 1992, approvato dall’AF l’11 giu. 1996, in
+vigore per la Svizzera dal 15 dic. 1996 (RU 2002 2793 2792; FF 1996 I 469).
+
+Sostanze che impoveriscono lo strato d’ozono. Prot. di Montreal
+
+0.814.021
+
+a)87 Per le sostanze controllate dell’Allegato A, sia la media del proprio livello
 annuale calcolato di consumo per il periodo che va dal 1995 al 1997 incluso,
 sia un livello calcolato di consumo di 0,3 kg pro capite, prendendo in considerazione solo il più basso dei due valori, come base per stabilire la propria
 osservanza delle misure di controllo relativamente al consumo;
-b)78 Per le sostanze controllate dell’Allegato B, o la media del proprio livello
+b)88 Per le sostanze controllate dell’Allegato B, o la media del proprio livello
 annuale calcolato di consumo per il periodo che va dal 1998 al 2000 incluso, o
 un livello calcolato di consumo di 0,2 kg pro capite, prendendo in considerazione solo il più basso dei due valori, come base per stabilire la propria osservanza delle misure di controllo relativamente al consumo;
-c)79 Per le sostanze controllate dell’Allegato A, o la media del proprio livello
+c)89 Per le sostanze controllate dell’Allegato A, o la media del proprio livello
 annuale calcolato di produzione per il periodo 1995–1997 incluso, o un livello
 calcolato di produzione pari a 0,3 kg pro capite, prendendo in considerazione
 solo il più basso dei due valori, come base per stabilire la propria osservanza
 delle misure di controllo relativamente alla produzione;
-d)80 Per le sostanze controllate dell’Allegato B, o la media del proprio livello
+d)90 Per le sostanze controllate dell’Allegato B, o la media del proprio livello
 annuale calcolato di produzione per il periodo 1998–2000 incluso, o un livello
 calcolato di produzione pari a 0,2 kg pro capite, prendendo in considerazione
 solo il più basso dei due valori, come base per stabilire la propria osservanza
 delle misure di controllo relativamente alla produzione.
-4.81 Nel caso in cui una Parte contraente indicata al paragrafo 1 di questo articolo si
+4.91 Nel caso in cui una Parte contraente indicata al paragrafo 1 di questo articolo si
 trovi nell’incapacità di ottenere delle quantità sufficienti di sostanze controllate, in
 qualsiasi momento prima di essere sottoposta agli obblighi contemplati dalle misure
 di controllo di cui agli articoli che vanno da 2A a 2I, essa può notificare tale situazione
-77
-78
-79
-80
-81
+al Segretariato. Il Segretariato invia immediatamente copia di tale notifica alle altre
+Parti contraenti, le quali esaminano la questione alla loro riunione successiva e
+decidono delle misure appropriate da prendere.
+5.92 Lo sviluppo della capacità delle Parti contraenti indicate al paragrafo 1 di questo
+articolo di ottemperare agli obblighi contemplati nelle misure di controllo di cui agli
+articoli che vanno da 2A a 2E e articolo 2I e in eventuali misure di controllo di cui agli
+articoli da 2F a 2H decise conformemente al paragrafo 1bis del presente articolo,
+nonché alla loro applicazione, dipenderà dalla effettiva realizzazione della coopera-
+
+87
+88
+89
+90
+91
+92
 
 Aggiornata dagli aggiustamenti del 17 set. 1997, in vigore per la Svizzera dal 5 giu. 1998
 (RU 2013 1279).
@@ -1150,25 +1238,22 @@ Introdotta dagli aggiustamenti del 17 set. 1997, in vigore per la Svizzera dal 5
 (RU 2013 1279).
 Introdotta dagli aggiustamenti del 17 set. 1997, in vigore per la Svizzera dal 5 giu. 1998
 (RU 2013 1279).
-Aggiornato giusta l’art. 1 lett. J dell’em. del 3 dic. 1999, approvato dall’AF il 6 giu. 2002 ed
-entrato in vigore per la Svizzera il 26 nov. 2002 (RU 2003 3294 3287; FF 2002 906).
+Aggiornato giusta l’art. 1 lett. J dell’em. del 3 dic. 1999, approvato dall’AF il 6 giu. 2002, in
+vigore per la Svizzera dal 26 nov. 2002 (RU 2003 3294 3287; FF 2002 906).
+Aggiornato giusta l’art. 1 lett. U dell’em. del 25 nov. 1992, approvato dall’AF l’11 giu.
+1996 (RU 2002 2793 2792; FF 1996 I 469) e giusta l’art. 1 lett. K dell’em. del 3 dic. 1999,
+approvato dall’AF il 6 giu. 2002, in vigore per la Svizzera dal 26 nov. 2002 (RU 2003 3294
+3287; FF 2002 906).
 
-19
+21
 
 0.814.021
 
 Protezione dell’equilibrio ecologico
 
-al Segretariato. Il Segretariato invia immediatamente copia di tale notifica alle altre
-Parti contraenti, le quali esaminano la questione alla loro riunione successiva e
-decidono delle misure appropriate da prendere.
-5.82 Lo sviluppo della capacità delle Parti contraenti indicate al paragrafo 1 di questo
-articolo di ottemperare agli obblighi contemplati nelle misure di controllo di cui agli
-articoli che vanno da 2A a 2E e articolo 2I e in eventuali misure di controllo di cui agli
-articoli da 2F a 2H decise conformemente al paragrafo 1bis del presente articolo,
-nonché alla loro applicazione, dipenderà dalla effettiva realizzazione della cooperazione finanziaria di cui all’articolo 10 e dal trasferimento di tecnologia di cui
+zione finanziaria di cui all’articolo 10 e dal trasferimento di tecnologia di cui
 all’articolo 10A.
-6.83 Ogni Parte contraente indicata al paragrafo 1 di questo articolo può, in qualsiasi
+6.93 Ogni Parte contraente indicata al paragrafo 1 di questo articolo può, in qualsiasi
 momento, notificare al Segretariato per iscritto che, pur avendo preso ogni possibile
 misura, essa non è in grado di applicare uno o la totalità degli obblighi di cui agli
 articoli che vanno da 2A a 2E e articolo 2I, o uno o la totalità degli obblighi di cui agli
@@ -1185,38 +1270,15 @@ contraente che ha effettuato la notifica.
 Parti contraenti indicate al paragrafo 1 di questo articolo, compresa l’effettiva realizzazione della cooperazione finanziaria e del trasferimento di tecnologia nei loro
 confronti, e adotta le modifiche che potrebbero rendersi necessarie al programma
 delle misure di controllo applicabili ad esse.
-8bis.84 Sulla base delle conclusioni dell’esame di cui al paragrafo 8:
+8bis.94 Sulla base delle conclusioni dell’esame di cui al paragrafo 8:
 a)
-
-82
-
-83
-
-84
-
-20
 
 per le sostanze controllate dell’Allegato A, una Parte di cui al paragrafo 1 del
 presente articolo, al fine di corrispondere ai propri fabbisogni interni essenziali, è autorizzata a ritardare per dieci anni l’osservanza delle misure di
 controllo adottate nella seconda riunione delle Parti tenuta a Londra il
 29 giugno 1990; occorrerà di conseguenza leggere ogni riferimento nel Protocollo agli articoli 2A e 2B tenendo conto di quanto precede.
 
-Aggiornato giusta l’art. 1 lett. U dell’em. del 25 nov. 1992, approvato dall’AF l’11 giu.
-1996 (RU 2002 2793 2792; FF 1996 I 469) e giusta l’art. 1 lett. K dell’em. del 3 dic. 1999,
-approvato dall’AF il 6 giu. 2002 ed entrato in vigore per la Svizzera il 26 nov. 2002 (RU
-2003 3294 3287; FF 2002 906).
-Aggiornato giusta l’art. 1 lett. V dell’em. del 25 nov. 1992, approvato dall’AF l’11 giu.
-1996 (RU 2002 2793 2792; FF 1996 I 469) e giusta l’art. 1 lett. K dell’em. del 3 dic. 1999,
-approvato dall’AF il 6 giu. 2002 ed entrato in vigore per la Svizzera il 26 nov. 2002 (RU
-2003 3294 3287; FF 2002 906).
-Introdotto dagli aggiustamenti adottati il 7 dic. 1995 ed in vigore per la Svizzera dal 5 ago.
-1996 (RU 2013 1275).
-
-Sostanze che impoveriscono lo strato d’ozono. Prot. di Montreal
-
 b)
-
-0.814.021
 
 per le sostanze controllate dell’Allegato B, una Parte di cui al paragrafo 1 del
 presente articolo, al fine di corrispondere ai propri fabbisogni interni
@@ -1224,18 +1286,39 @@ essenziali, è autorizzata a ritardare per dieci anni l’osservanza delle misur
 controllo adottate nella seconda riunione delle Parti tenuta a Londra il
 29 giugno 1990; occorrerà di conseguenza leggere ogni riferimento nel Protocollo agli articoli 2C–2E tenendo conto di quanto precede.
 
-8ter.85 In conformità con il paragrafo 1bis:
-a)86 ogni Parte di cui al paragrafo 1 del presente articolo fa sì che, durante il
+8ter.95 In conformità con il paragrafo 1bis:
+
+93
+
+94
+95
+
+22
+
+Aggiornato giusta l’art. 1 lett. V dell’em. del 25 nov. 1992, approvato dall’AF l’11 giu.
+1996 (RU 2002 2793 2792; FF 1996 I 469) e giusta l’art. 1 lett. K dell’em. del 3 dic. 1999,
+approvato dall’AF il 6 giu. 2002, in vigore per la Svizzera dal 26 nov. 2002 (RU 2003 3294
+3287; FF 2002 906).
+Introdotto dagli aggiustamenti adottati il 7 dic. 1995, in vigore per la Svizzera dal 5 ago.
+1996 (RU 2013 1275).
+Introdotto dagli aggiustamenti adottati il 7 dic. 1995, in vigore per la Svizzera dal 5 ago.
+1996 (RU 2013 1275).
+
+Sostanze che impoveriscono lo strato d’ozono. Prot. di Montreal
+
+0.814.021
+
+a)96 ogni Parte di cui al paragrafo 1 del presente articolo fa sì che, durante il
 periodo di 12 mesi a partire dal 1° gennaio 2016, e per ogni periodo successivo di 12 mesi, il proprio livello calcolato di consumo annuale delle sostanze
 controllate del gruppo I dell’Allegato C non superi il suo livello calcolato di
 consumo del 2015. Dal 1° gennaio 2016, ogni Parte operante ai sensi del paragrafo 1 del presente articolo è tenuta a conformarsi con le disposizioni di cui
 al paragrafo 8 dell’articolo 2F e, a titolo di riferimento dell’ottemperanza alle
 disposizioni citate, utilizza il valore medio dei suoi livelli calcolati di produzione e di consumo nel 2015.
 
-85
-86
-87
-88
+96
+97
+98
+99
 
 b)
 
@@ -1255,37 +1338,35 @@ articolo si conforma alle misure di controllo di cui al paragrafo 1
 dell’articolo 2H e, per determinare la sua conformità a tali misure di
 controllo, si basa sulla media del suo livello calcolato di consumo e di
 produzione annuali per il periodo 1995–1998 incluso,
-ii)87 ogni Parte di cui al paragrafo 1 del presente articolo fa sì che, durante il
+ii)97 ogni Parte di cui al paragrafo 1 del presente articolo fa sì che, durante il
 periodo di 12 mesi a partire dal 1° gennaio 2005, e per ogni periodo
 successivo di 12 mesi, i propri livelli calcolati di consumo e di produzione della sostanza controllata dell’Allegato E non superino, annualmente, l’80 per cento della media dei rispettivi livelli calcolati di consumo e di produzione per il periodo 1995–1998 incluso,
-iii)88 ogni Parte di cui al paragrafo 1 del presente articolo fa sì che, durante il
+iii)98 ogni Parte di cui al paragrafo 1 del presente articolo fa sì che, durante il
 periodo di 12 mesi a partire dal 1° gennaio 2015, e per ogni periodo
-successivo di 12 mesi, i propri livelli calcolati di consumo e di produ-
+successivo di 12 mesi, i propri livelli calcolati di consumo e di produzione della sostanza controllata dell’Allegato E siano pari a zero. Il
+presente paragrafo si applica salvo il caso in cui le Parti decidano di
+consentire un livello di produzione o di consumo per usi che esse convengono di considerare essenziali;
+iv)99 i livelli calcolati di consumo e di produzione previsti nel presente articolo non includono le quantità usate dalla Parte a fini sanitari e nelle
+operazioni di pre-imbarco;
 
-Introdotto dagli aggiustamenti adottati il 7 dic. 1995 ed in vigore per la Svizzera dal 5 ago.
-1996 (RU 2013 1275).
-Aggiornata giusta l’art. 1 lett. L dell’em. del 3 dic. 1999, approvato dall’AF il 6 giu. 2002
-ed entrato in vigore per la Svizzera il 26 nov. 2002 (RU 2003 3294 3287; FF 2002 906).
+Aggiornata giusta l’art. 1 lett. L dell’em. del 3 dic. 1999, approvato dall’AF il 6 giu. 2002,
+in vigore per la Svizzera dal 26 nov. 2002 (RU 2003 3294 3287; FF 2002 906).
 Introdotto dagli aggiustamenti del 17 set. 1997, in vigore per la Svizzera dal 5 giu. 1998
 (RU 2013 1279).
 Introdotto dagli aggiustamenti del 17 set. 1997, in vigore per la Svizzera dal 5 giu. 1998
 (RU 2013 1279).
+Originario ii).
 
-21
+23
 
 0.814.021
 
 Protezione dell’equilibrio ecologico
 
-zione della sostanza controllata dell’Allegato E siano pari a zero. Il
-presente paragrafo si applica salvo il caso in cui le Parti decidano di
-consentire un livello di produzione o di consumo per usi che esse convengono di considerare essenziali;
-iv)89 i livelli calcolati di consumo e di produzione previsti nel presente articolo
-non includono le quantità usate dalla Parte a fini sanitari e nelle operazioni di pre-imbarco;
-e) a g) 90 ...
+e) a g) 100 ...
 9. Le decisioni delle parti contraenti di cui ai paragrafi 4, 6 e 7 di questo articolo,
 vengono prese rispettando la stessa procedura decisionale di cui all’articolo 10.
-Art. 691
+Art. 6101
 
 Valutazione ed esame delle misure di controllo
 
@@ -1297,7 +1378,7 @@ appositi gruppi di lavoro di esperti qualificati nei predetti settori determinan
 composizione ed il mandato di ciascuno di tali gruppi. Entro un anno a decorrere dalla
 loro convocazione, i gruppi comunicheranno le loro conclusioni alle Parti, per il
 tramite del Segretariato.
-Art. 792
+Art. 7102
 
 Comunicazione dei dati
 
@@ -1305,19 +1386,8 @@ Comunicazione dei dati
 esportazioni, per il 1986, di ognuna delle sostanze controllate dell’Allegato A, o la
 migliore stima possibile dei suddetti dati nel caso in cui i dati effettivi non siano
 disponibili.
-2.93 Ciascuna Parte contraente comunica al segretariato dati statistici sulla propria
+2.103 Ciascuna Parte contraente comunica al segretariato dati statistici sulla propria
 produzione, le proprie importazioni ed esportazioni di ciascuna delle sostanze controllate:
-
-89
-90
-91
-
-92
-
-93
-
-22
-
 –
 
 dell’Allegato B e dei gruppi I e II dell’Allegato C, per l’anno 1989,
@@ -1325,30 +1395,36 @@ dell’Allegato B e dei gruppi I e II dell’Allegato C, per l’anno 1989,
 –
 
 dell’Allegato E, per l’anno 1991,
-Originario ii).
-Non ancora pubblicato nella RU.
-Aggiornato giusta l’art. 1 lett. W dell’em. del 25 nov. 1992, approvato dall’AF l’11 giu.
-1996 (RU 2002 2793 2792; FF 1996 I 469) e l’art. 1 lett. M dell’em. del 3 dic. 1999,
-approvato dall’AF il 6 giu. 2002 ed entrato in vigore per la Svizzera il 26 nov. 2002
-(RU 2003 3294 3287; FF 2002 906).
-Nuovo testo giusta l’art. 1 lett. R dell’em. del 29 giu. 1990, approvato dall’AF il 3 giu. 1992
-ed entrato in vigore per la Svizzera il 15 dic. 1992 (RU 1993 1078, 1992 2227;
-FF 1991 IV 205).
-Nuovo testo giusta l’art. 1 lett. X dell’em. del 25 nov. 1992, approvato dall’AF l’11 giu.
-1996 (RU 2002 2793 2792; FF 1996 I 469). Aggiornato giusta l’art. 1 lett. N dell’em. del 3
-dic. 1999, approvato dall’AF il 6 giu. 2002 ed entrato in vigore per la Svizzera il 26 nov.
-2002 (RU 2003 3294 3287; FF 2002 906).
-
-Sostanze che impoveriscono lo strato d’ozono. Prot. di Montreal
-
-0.814.021
 
 o la migliore stima possibile dei suddetti dati effettivi qualora non siano disponibili
 dati aggiornati, entro un termine di tre mesi dalla data alla quale le disposizioni
 enunciate nel Protocollo sono entrate in vigore per tale Parte contraente, per quanto
 riguarda le sostanze degli Allegati B, C ed E rispettivamente.
-3.94 Ciascuna Parte contraente comunica al segretariato dati statistici sulla sua produzione annuale (come definito all’art. 1 par. 5) di ciascuna delle sostanze controllate
-elencate negli Allegati A, B, C ed E e, separatamente, per ciascuna sostanza:
+
+100
+101
+
+Non ancora pubblicato nella RU.
+Aggiornato giusta l’art. 1 lett. W dell’em. del 25 nov. 1992, approvato dall’AF l’11 giu.
+1996 (RU 2002 2793 2792; FF 1996 I 469) e l’art. 1 lett. M dell’em. del 3 dic. 1999,
+approvato dall’AF il 6 giu. 2002, in vigore per la Svizzera dal 26 nov. 2002 (RU 2003 3294
+3287; FF 2002 906).
+102 Nuovo testo giusta l’art. 1 lett. R dell’em. del 29 giu. 1990, approvato dall’AF il 3 giu.
+1992, in vigore per la Svizzera dal 15 dic. 1992 (RU 1993 1078, 1992 2227; FF 1991 IV
+205).
+103 Nuovo testo giusta l’art. 1 lett. X dell’em. del 25 nov. 1992, approvato dall’AF l’11 giu.
+1996 (RU 2002 2793 2792; FF 1996 I 469). Aggiornato giusta l’art. 1 lett. N dell’em. del
+3 dic. 1999, approvato dall’AF il 6 giu. 2002, in vigore per la Svizzera dal 26 nov. 2002
+(RU 2003 3294 3287; FF 2002 906).
+
+24
+
+Sostanze che impoveriscono lo strato d’ozono. Prot. di Montreal
+
+0.814.021
+
+3. 104 Ciascuna Parte contraente comunica al segretariato dati statistici sulla sua
+produzione annuale (come definito all’art. 1 par. 5) di ciascuna delle sostanze controllate elencate negli Allegati A, B, C ed E e, separatamente, per ciascuna sostanza:
 –
 
 sulle quantità utilizzate come materie prime,
@@ -1367,9 +1443,10 @@ anni seguenti. I dati vengono comunicati entro un termine massimo di nove mesi d
 fine dell’anno a cui si riferiscono. Ogni Parte fornisce al Segretariato le statistiche dei
 quantitativi annui delle sostanze controllate di cui all’Allegato E utilizzate a fini di
 quarantena e nelle operazioni di pre-imbarco.
-3bis.95 Ciascuna Parte comunica al segretariato dati statistici separati delle sue importazioni ed esportazioni annuali di ciascuna delle sostanze controllate elencate nel
-gruppo II dell’Allegato A e nel gruppo I dell’Allegato C che sono state riciclate.
-4. 96 Quanto alle Parti contraenti a cui si applicano le disposizioni dell’articolo 2
+3bis. 105 Ciascuna Parte comunica al segretariato dati statistici separati delle sue
+importazioni ed esportazioni annuali di ciascuna delle sostanze controllate elencate
+nel gruppo II dell’Allegato A e nel gruppo I dell’Allegato C che sono state riciclate.
+4.106 Quanto alle Parti contraenti a cui si applicano le disposizioni dell’articolo 2
 paragrafo 8 a), esse ottemperano agli obblighi di cui ai paragrafi 1, 2, 3 e 3bis questo
 articolo sulla comunicazione di dati statistici relativi alle importazioni e alle esportazioni, se l’organizzazione regionale di integrazione economica di cui fanno parte
 fornisce i dati sulle importazioni ed esportazioni fra l’organizzazione e gli Stati che
@@ -1382,37 +1459,36 @@ Nel corso della loro prima riunione, le Parti prendono in considerazione ed appr
 le procedure e le modalità istituzionali al fine di determinare la non–conformità con le
 disposizioni del presente Protocollo, nonché le disposizioni da prendere nei confronti
 delle parti inadempienti.
-
-94
-
-95
-96
-
-Nuovo testo giusta l’art. 1 lett. X dell’em. del 25 nov. 1992, approvato dall’AF l’11 giu.
-1996 (RU 2002 2793 2792; FF 1996 I 469). Aggiornato giusta l’art. 1 lett. O dell’em. del 3
-dic. 1999, approvato dall’AF il 6 giu. 2002 ed entrato in vigore per la Svizzera il 26 nov.
-2002 (RU 2003 3294 3287; FF 2002 906).
-Introdotto dall’art. 1 lett. Y dell’em. del 25 nov. 1992, approvato dall’AF l’11 giu. 1996 ed
-entrato in vigore per la Svizzera il 15 dic. 1996 (RU 2002 2793 2792; FF 1996 I 469).
-Aggiornato giusta l’art. 1 lett. Z dell’em. del 25 nov. 1992, approvato dall’AF l’11 giu.
-1996 ed entrato in vigore per la Svizzera il 15 dic. 1996 (RU 2002 2793 2792; FF 1996 I
-469).
-
-23
-
-0.814.021
 Art. 9
 
-Protezione dell’equilibrio ecologico
-
 Ricerca, sviluppo, sensibilizzazione della popolazione e scambio
-di informazioni97
+di informazioni107
 
 1. Le Parti dovranno cooperare, in conformità con le loro legislazioni nazionali,
 regolamenti e prassi, e tenendo in particolar conto i fabbisogni dei Paesi in via di
+
+104
+
+Nuovo testo giusta l’art. 1 lett. X dell’em. del 25 nov. 1992, approvato dall’AF l’11 giu.
+1996 (RU 2002 2793 2792; FF 1996 I 469). Aggiornato giusta l’art. 1 lett. O dell’em. del 3
+dic. 1999, approvato dall’AF il 6 giu. 2002, in vigore per la Svizzera dal 26 nov. 2002 (RU
+2003 3294 3287; FF 2002 906).
+105 Introdotto dall’art. 1 lett. Y dell’em. del 25 nov. 1992, approvato dall’AF l’11 giu. 1996, in
+vigore per la Svizzera dal 15 dic. 1996 (RU 2002 2793 2792; FF 1996 I 469).
+106 Aggiornato giusta l’art. 1 lett. Z dell’em. del 25 nov. 1992, approvato dall’AF l’11 giu.
+1996, in vigore per la Svizzera dal 15 dic. 1996 (RU 2002 2793 2792; FF 1996 I 469).
+107 Nuovo testo giusta l’art. 1 lett. S dell’em. del 29 giu. 1990, approvato dall’AF il 3 giu. 1992,
+in vigore per la Svizzera dal 15 dic. 1992 (RU 1993 1078, 1992 2227; FF 1991 IV 205).
+
+25
+
+0.814.021
+
+Protezione dell’equilibrio ecologico
+
 sviluppo, per promuovere direttamente o attraverso organi internazionali competenti,
 la ricerca, lo sviluppo e lo scambio di informazioni concernenti:
-a)98 Le migliori tecnologie atte a perfezionare il contenimento, il recupero, il riciclaggio, la distruzione delle sostanze controllate o a ridurre con altri mezzi
+a)108 Le migliori tecnologie atte a perfezionare il contenimento, il recupero, il riciclaggio, la distruzione delle sostanze controllate o a ridurre con altri mezzi
 le loro emissioni;
 b)
 
@@ -1429,11 +1505,11 @@ altre sostanze che impoveriscono l’ozonosfera.
 3. Entro due anni dalla data di entrata in vigore del presente Protocollo e ad ogni
 biennio successivo ciascuna Parte sottoporrà al Segretario un resoconto delle attività
 che ha svolto in attuazione del presente articolo.
-Art. 1099
+Art. 10109
 
 Meccanismo di finanziamento
 
-1.100 Le Parti contraenti istituiscono un meccanismo avente l’obiettivo di fornire una
+1.110 Le Parti contraenti istituiscono un meccanismo avente l’obiettivo di fornire una
 cooperazione finanziaria e tecnica, incluso il trasferimento di tecnologie, alle Parti
 contraenti cui si applicano le disposizioni dell’articolo 5 paragrafo 1 del presente
 Protocollo, per permetter loro di rispettare le misure di controllo di cui agli articoli che
@@ -1444,34 +1520,30 @@ le Parti contraenti indicate al suddetto paragrafo, farà fronte a tutti gli aum
 convenuti di dette Parti contraenti affinché esse possano ottemperare alle misure di
 controllo del Protocollo. Un elenco indicativo delle categorie di aumento di costi verrà
 stilato dalla riunione delle Parti contraenti.
-97
+2. Il meccanismo istituito col paragrafo che precede, comprende un Fondo multilaterale. Esso può anche comprendere altri strumenti di cooperazione multilaterale,
+regionale e bilaterale.
+3. Il Fondo multilaterale:
 
-Nuovo testo giusta l’art. 1 lett. S dell’em. del 29 giu. 1990, approvato dall’AF il 3 giu. 1992
-ed entrato in vigore per la Svizzera il 15 dic. 1992 (RU 1993 1078, 1992 2227;
-FF 1991 IV 205).
-98
+108
+
 Nuovo testo giusta l’art. 1 lett. S dell’em. del 29 giu. 1990, approvato dall’AF il 3 giu. 1992
 (RU 1993 1078, 1992 2227; FF 1991 IV 205). Aggiornato giusta l’art. 1 lett. AA dell’em.
-del 25 nov. 1992, approvato dall’AF l’11 giu. 1996 ed entrato in vigore per la Svizzera il 15
-dic. 1996 (RU 2002 2793 2792; FF 1996 I 469).
-99
-Nuovo testo giusta l’art. 1 lett. T dell’em. del 29 giu. 1990, approvato dall’AF il 3 giu. 1992
-ed entrato in vigore per la Svizzera il 15 dic. 1992 (RU 1993 1078, 1992 2227;
-FF 1991 IV 205).
-100 Aggiornato giusta l’art. 1 lett. BB dell’em. del 25 nov. 1992, approvato dall’AF l’11 giu.
+del 25 nov. 1992, approvato dall’AF l’11 giu. 1996, in vigore per la Svizzera dal 15 dic.
+1996 (RU 2002 2793 2792; FF 1996 I 469).
+109 Nuovo testo giusta l’art. 1 lett. T dell’em. del 29 giu. 1990, approvato dall’AF il 3 giu.
+1992, in vigore per la Svizzera dal 15 dic. 1992 (RU 1993 1078, 1992 2227; FF 1991 IV
+205).
+110 Aggiornato giusta l’art. 1 lett. BB dell’em. del 25 nov. 1992, approvato dall’AF l’11 giu.
 1996 (RU 2002 2793 2792; FF 1996 I 469) e giusta l’art. 1 lett. P dell’em. del 3 dic. 1999,
-approvato dall’AF il 6 giu. 2002 ed entrato in vigore per la Svizzera il 26 nov. 2002 (RU
-2003 3294 3287; FF 2002 906).
+approvato dall’AF il 6 giu. 2002, in vigore per la Svizzera dal 26 nov. 2002 (RU 2003 3294
+3287; FF 2002 906).
 
-24
+26
 
 Sostanze che impoveriscono lo strato d’ozono. Prot. di Montreal
 
 0.814.021
 
-2. Il meccanismo istituito col paragrafo che precede, comprende un Fondo multilaterale. Esso può anche comprendere altri strumenti di cooperazione multilaterale,
-regionale e bilaterale.
-3. Il Fondo multilaterale:
 a)
 
 fa fronte, gratuitamente o tramite prestiti secondo il caso, e in funzione di
@@ -1511,13 +1583,6 @@ moneta nazionale, sulla base della tabella dei contributi delle Nazioni Unite. V
 anche sollecitati contributi da parte di altre Parti contraenti. La cooperazione bilaterale
 e, in casi specifici identificati dalle Parti contraenti, la cooperazione regionale possono, fino ad una certa percentuale e compatibilmente coi criteri che verranno specificati da una decisione delle Parti contraenti, essere considerate come contributi al
 Fondo multilaterale, purché tale cooperazione come minimo:
-
-25
-
-0.814.021
-
-Protezione dell’equilibrio ecologico
-
 a)
 
 osservi scrupolosamente le disposizioni del presente Protocollo;
@@ -1529,6 +1594,12 @@ apporti risorse aggiuntive; e
 c)
 
 faccia fronte ad aumenti di costi convenuti.
+
+27
+
+0.814.021
+
+Protezione dell’equilibrio ecologico
 
 7. Le Parti contraenti fissano le previsioni di bilancio del fondo multilaterale per ogni
 esercizio finanziario, nonché la quota contributiva delle singole Parti contraenti.
@@ -1542,7 +1613,7 @@ contraenti presenti e votanti, purché tale maggioranza rappresenti la maggioran
 delle Parti contraenti cui si applicano le disposizioni dell’articolo 5 paragrafo 1,
 presenti e votanti, e la maggioranza delle altre Parti contraenti presenti e votanti.
 10. Il meccanismo finanziario esposto in questo articolo non pregiudica le disposizioni che potrebbero venir elaborate in futuro per altri problemi ambientali.
-Art. 10A101
+Art. 10A111
 
 Trasferimento di tecnologia
 
@@ -1560,7 +1631,7 @@ più possibile vantaggiose.
 
 Art. 11
 
-Riunioni delle Parti contraenti102
+Riunioni delle Parti contraenti112
 
 1. Le Parti dovranno tenere riunioni ad intervalli regolari. Il Segretariato convocherà
 la prima riunione delle Parti un anno al più tardi dopo la data dell’entrata in vigore del
@@ -1570,25 +1641,25 @@ alla Convenzione, qualora una riunione della Conferenza sia prevista per quel pe
 non decidano diversamente, in concomitanza con le riunioni della Conferenza delle
 Parti alla Convenzione. Riunioni straordinarie delle Parti potranno aver luogo in
 qualsiasi altro momento se una riunione delle Parti lo ritiene necessario o su richiesta
-101
+scritta di una qualsiasi delle Parti, a condizione che questa domanda sia appoggiata da
+almeno un terzo delle Parti nei sei mesi seguenti la data di comunicazione di detta
+richiesta alle Parti ad opera del Segretariato.
+3. Durante la loro prima riunione, le Parti dovranno:
 
-Introdotto dall’art. 1 lett. U dell’em. del 29 giu. 1990, approvato dall’AF il 3 giu. 1992 ed
-entrato in vigore per la Svizzera il 15 dic. 1992 (RU 1993 1078, 1992 2227; FF 1991 IV
+111
+
+Introdotto dall’art. 1 lett. U dell’em. del 29 giu. 1990, approvato dall’AF il 3 giu. 1992, in
+vigore per la Svizzera dal 15 dic. 1992 (RU 1993 1078, 1992 2227; FF 1991 IV 205).
+112 Nuovo testo giusta l’art. 1 lett. V dell’em. del 29 giu. 1990, approvato dall’AF il 3 giu.
+1992, in vigore per la Svizzera dal 15 dic. 1992 (RU 1993 1078, 1992 2227; FF 1991 IV
 205).
-102 Nuovo testo giusta l’art. 1 lett. V dell’em. del 29 giu. 1990, approvato dall’AF il 3 giu. 1992
-ed entrato in vigore per la Svizzera il 15 dic. 1992 (RU 1993 1078, 1992 2227;
-FF 1991 IV 205).
 
-26
+28
 
 Sostanze che impoveriscono lo strato d’ozono. Prot. di Montreal
 
 0.814.021
 
-scritta di una qualsiasi delle Parti, a condizione che questa domanda sia appoggiata da
-almeno un terzo delle Parti nei sei mesi seguenti la data di comunicazione di detta
-richiesta alle Parti ad opera del Segretariato.
-3. Durante la loro prima riunione, le Parti dovranno:
 a)
 
 adottare per consenso, il regolamento di procedura per le loro riunioni;
@@ -1634,7 +1705,7 @@ e)
 esaminare le richieste di assistenza tecnica presentate in conformità con il
 capoverso c) dell’articolo 12;
 
-g)103 valutare, in applicazione dell’articolo 6, le misure di controllo;
+g)113 valutare, in applicazione dell’articolo 6, le misure di controllo;
 h)
 
 esaminare ed adottare, a seconda delle necessità, le proposte di emendamento
@@ -1654,24 +1725,24 @@ essere necessario al fine del conseguimento degli scopi del presente Protocollo.
 5. L’organizzazione delle nazioni Unite, le sue istituzioni specializzate e l’Agenzia
 internazionale per l’Energia Atomica, nonché ogni Stato che non è Parte al presente
 Protocollo, possono farsi rappresentare da osservatori alle riunioni delle Parti. Ogni
-organo o organismo nazionale o internazionale governativo o non governativo qualificato nei settori connessi alla protezione dell’ozonosfera che ha informato il Se103
-
-Nuovo testo giusta l’art. 1 lett. V dell’em. del 29 giu. 1990, approvato dall’AF il 3 giu. 1992
-(RU 1993 1078, 1992 2227; FF 1991 IV 205). Aggiornato giusta l’art. 1 lett. CC dell’em.
-del 25 nov. 1992, approvato dall’AF l’11 giu. 1996 ed entrato in vigore per la Svizzera il 15
-dic. 1996 (RU 2002 2793 2792; FF 1996 I 469).
-
-27
-
-0.814.021
-
-Protezione dell’equilibrio ecologico
-
-gretariato del proprio desiderio di farsi rappresentare ad una riunione delle Parti in
+organo o organismo nazionale o internazionale governativo o non governativo qualificato nei settori connessi alla protezione dell’ozonosfera che ha informato il Segretariato del proprio desiderio di farsi rappresentare ad una riunione delle Parti in
 qualità di osservatore, può essere ammesso a prendervi parte, a meno che un terzo
 almeno delle parti presenti non vi si opponga. L’ammissione e la partecipazione degli
 osservatori sono soggette al rispetto del regolamento di procedura adottato dalle Parti.
+
+113
+
+Nuovo testo giusta l’art. 1 lett. V dell’em. del 29 giu. 1990, approvato dall’AF il 3 giu. 1992
+(RU 1993 1078, 1992 2227; FF 1991 IV 205). Aggiornato giusta l’art. 1 lett. CC dell’em.
+del 25 nov. 1992, approvato dall’AF l’11 giu. 1996, in vigore per la Svizzera dal 15 dic.
+1996 (RU 2002 2793 2792; FF 1996 I 469).
+
+29
+
+0.814.021
 Art. 12
+
+Protezione dell’equilibrio ecologico
 
 Segretariato
 
@@ -1731,20 +1802,19 @@ Il presente Protocollo è aperto alla firma degli Stati e delle Organizzazioni r
 integrazione economica a Montreal il 16 settembre 1987, ad Ottawa dal 17 settembre
 1987 al 16 gennaio 1988, e presso la sede dell’Organizzazione delle Nazioni Unite a
 New York dal 17 gennaio 1988 al 15 settembre 1988.
-
-28
-
-Sostanze che impoveriscono lo strato d’ozono. Prot. di Montreal
-
 Art. 16
-
-0.814.021
 
 Entrata in vigore
 
 1. Il presente Protocollo entrerà in vigore il 1o gennaio 1989, a condizione che
 almeno undici strumenti di ratifica, accettazione, approvazione o adesione al Protocollo, siano stati depositati a tale data da Stati o da organizzazioni regionali di integrazione economica il cui consumo di sostanze regolamentate rappresenti almeno i
 due terzi del consumo mondiale stimato di sostanze regolamentate nel 1986, ed a
+30
+
+Sostanze che impoveriscono lo strato d’ozono. Prot. di Montreal
+
+0.814.021
+
 condizione che siano state osservate le disposizioni del paragrafo 1 dell’articolo 17
 della Convenzione. Se queste condizioni non sono state soddisfatte per quella data, il
 Protocollo entrerà in vigore il novantesimo giorno successivo alla data alla quale
@@ -1756,7 +1826,7 @@ Organizzazione.
 3. Dopo l’entrata in vigore del presente Protocollo, ogni Stato od Organizzazione
 regionale di integrazione economica diviene Parte al presente Protocollo il novantesimo giorno successivo alla data di deposito del proprio strumento di ratifica,
 accettazione, approvazione o adesione.
-Art. 17104
+Art. 17114
 
 Parti contraenti che aderiscono dopo l’entrata in vigore
 
@@ -1771,7 +1841,7 @@ Art. 18
 Riserve
 
 Nessuna riserva può essere fatta al presente Protocollo.
-Art. 19105
+Art. 19115
 
 Denuncia
 
@@ -1781,38 +1851,39 @@ gli obblighi di cui all’articolo 2A paragrafo 1. Qualsiasi denuncia di questo 
 prende effetto allo scadere di un anno dalla data in cui essa è stata ricevuta dal
 Depositario, o a una eventuale data successiva che può essere specificata nella notifica
 della denuncia.
-
-104
-
-Aggiornato giusta l’art. 1 lett. Q dell’em. del 3 dic. 1999, approvato dall’AF il 6 giu. 2002
-ed entrato in vigore per la Svizzera il 26 nov. 2002 (RU 2003 3294 3287; FF 2002 906).
-105 Nuovo testo giusta l’art. 1 lett. X dell’em. del 29 giu. 1990, approvato dall’AF il 3 giu. 1992
-ed entrato in vigore per la Svizzera il 15 dic. 1992 (RU 1993 1078, 1992 2227;
-FF 1991 IV 205).
-
-29
-
-0.814.021
 Art. 20
-
-Protezione dell’equilibrio ecologico
 
 Testi autentici
 
 L’originale del presente Protocollo, i cui testi in lingua araba, cinese, inglese, francese, russa e spagnola sono ugualmente autentici sarà depositato presso il Segretario
 Generale delle Nazioni Unite.
+
+114
+
+Aggiornato giusta l’art. 1 lett. Q dell’em. del 3 dic. 1999, approvato dall’AF il 6 giu. 2002,
+in vigore per la Svizzera dal 26 nov. 2002 (RU 2003 3294 3287; FF 2002 906).
+115 Nuovo testo giusta l’art. 1 lett. X dell’em. del 29 giu. 1990, approvato dall’AF il 3 giu.
+1992, in vigore per la Svizzera dal 15 dic. 1992 (RU 1993 1078, 1992 2227; FF 1991 IV
+205).
+
+31
+
+0.814.021
+
+Protezione dell’equilibrio ecologico
+
 In fede di che i sottoscritti, debitamente autorizzati a questo fine, hanno firmato il
 presente Protocollo.
 Fatto a Montreal, il sedici settembre millenovecentottantasette.
 (Seguono le firme)
 
-30
+32
 
 0.814.021
 
 Sostanze che impoveriscono lo strato d’ozono. Prot. di Montreal
 
-Allegato A106
+Allegato A116
 
 Sostanze regolamentate
 Categoria
@@ -1860,17 +1931,17 @@ dello strato d’ozono*
 I suddetti potenziali di impoverimento dello strato d’ozono sono stati valutati in base alle
 informazioni esistenti e saranno periodicamente riesaminati e sottoposti a revisione.
 
-106
+116
 
 Aggiornato giusta il complemento del 5 mag. 1989 (RU 1989 2131).
 
-31
+33
 
 0.814.021
 
 Protezione dell’equilibrio ecologico
 
-Allegato B107
+Allegato B117
 
 Sostanze controllate
 Gruppo
@@ -1931,18 +2002,17 @@ C2H3Cl3*
 
 La formula non si riferisce al tricloroetano 1, 1, 2.
 
-107
+117
 
-Introdotto dall’art. 1 lett. Y dell’em. del 29 giu. 1990, approvato dall’AF il 3 giu. 1992 ed
-entrato in vigore per la Svizzera il 15 dic. 1992 (RU 1993 1078, 1992 2227;
-FF 1991 IV 205).
+Introdotto dall’art. 1 lett. Y dell’em. del 29 giu. 1990, approvato dall’AF il 3 giu. 1992, in
+vigore per la Svizzera dal 15 dic. 1992 (RU 1993 1078, 1992 2227; FF 1991 IV 205).
 
-32
+34
 
 Sostanze che impoveriscono lo strato d’ozono. Prot. di Montreal
 
 0.814.021
-Allegato C108
+Allegato C118
 
 Sostanze controllate
 Gruppo
@@ -2055,7 +2125,7 @@ CF3CF2CHCI2
 
 **
 
-108
+118
 
 Quando viene indicata una forcella per il PRO (potenziale di riduzione dell’ozono), deve
 essere usato, ai fini del presente prot., il valore più alto della forcella. I PRO elencati come
@@ -2070,10 +2140,10 @@ che debbono essere utilizzati ai fini del presente Protocollo.
 Introdotto dall’art. 1 lett. Y dell’em. del 29 giu. 1990, approvato dall’AF il 3 giu. 1992
 (RU 1993 1078, 1992 2227; FF 1991 IV 205). Nuovo testo giusta l’art. 1 lett. EE dell’em.
 del 25 nov. 1992, approvato dall’AF l’11 giu. 1996 (RU 2002 2793 2792; FF 1996 I 469).
-Aggiornato giusta l’art. 1 lett. R dell’em. del 3 dic. 1999, approvato dall’AF il 6 giu. 2002
-ed entrato in vigore per la Svizzera il 26 nov. 2002 (RU 2003 3294 3287; FF 2002 906).
+Aggiornato giusta l’art. 1 lett. R dell’em. del 3 dic. 1999, approvato dall’AF il 6 giu. 2002,
+in vigore per la Svizzera dal 26 nov. 2002 (RU 2003 3294 3287; FF 2002 906).
 
-33
+35
 
 0.814.021
 
@@ -2223,7 +2293,7 @@ C3HF5Br2
 C3HF6Br
 *
 
-34
+36
 
 (HBFC-22BI)
 
@@ -2313,15 +2383,15 @@ Quelli elencati come forcella sono basati su rame e sono meno sicuri. La forcell
 ad un gruppo isomerico. II valore superiore è la stima del PRO dell’isomero con il PRO più
 alto e il valore più basso o la stima del PRO dell’isomero con il PRO più basso.
 
-35
+37
 
 0.814.021
 
 Protezione dell’equilibrio ecologico
 
-Allegato D109
+Allegato D119
 
-Elenco dei prodotti110 che contengono sostanze regolamentate
+Elenco dei prodotti120 che contengono sostanze regolamentate
 figuranti nell’Allegato A
 Prodotti
 1.
@@ -2331,7 +2401,7 @@ meno nel veicolo)
 
 2.
 
-Frigoriferi e climatizzatori/pompe a calore ad uso domestico e commerciale:111
+Frigoriferi e climatizzatori/pompe a calore ad uso domestico e commerciale:121
 Frigoriferi
 Congelatori
 Disumidificatori
@@ -2339,7 +2409,7 @@ Raffreddatori ad acqua
 Macchine per la fabbricazione del ghiaccio
 Dispositivi di climatizzazione e pompe a calore
 
-109
+119
 
 3.
 
@@ -2357,19 +2427,19 @@ Pannelli isolanti e rivestimenti di canalizzazioni
 
 Prepolimeri.
 
-Introdotto dalla mod. del 21 giu. 1991, in vigore per la dalla Svizzera dal 27 mag. 1993
+Introdotto dalla mod. del 21 giu. 1991, in vigore per la Svizzera dal 27 mag. 1993
 (RU 1993 1736).
-110 Salvo se i prodotti sono trasportati come effetti personali o in situazioni analoghe non
+120 Salvo se i prodotti sono trasportati come effetti personali o in situazioni analoghe non
 commerciali o se sono normalmente esentati da formalità doganali.
-111 Qualora contengano sostanze regolamentate di cui all’Allegato A in quanto refrigeranti e/o
+121 Qualora contengano sostanze regolamentate di cui all’Allegato A in quanto refrigeranti e/o
 isolanti del prodotto.
 
-36
+38
 
 Sostanze che impoveriscono lo strato d’ozono. Prot. di Montreal
 
 0.814.021
-Allegato E112
+Allegato E122
 
 Sostanze controllate
 Gruppo
@@ -2386,19 +2456,19 @@ Bromuro di metile
 Gruppo I
 CH3Br
 
-112
+122
 
 Introdotto dall’art. 1 lett. EE dell’em. del 25 nov. 1992, approvato dall’AF l’11 giu. 1996
 (RU 2002 2793 2792; FF 1996 I 469). Aggiornato dagli aggiustamenti adottati il 7 dic.
-1995 ed in vigore per la Svizzera dal 1° gen. 1997 (RU 2013 1275).
+1995, in vigore per la Svizzera dal 1° gen. 1997 (RU 2013 1275).
 
-37
+39
 
 0.814.021
 
 Protezione dell’equilibrio ecologico
 
-Campo d’applicazione il 1° marzo 2012113
+Campo d’applicazione il 1° marzo 2012123
 Stati partecipanti
 
 Ratifica
@@ -2442,6 +2512,9 @@ Capo Verde
 Ceca, Repubblica
 Ciad
 Cile
+Cina
+Hong Konga *
+Macaob *
 
 17 giugno
 8 ottobre
@@ -2479,10 +2552,13 @@ Cile
 30 settembre
 7 giugno
 26 marzo
+14 giugno
+6 giugno
+19 ottobre
 
-113
+123
 
-38
+40
 
 Entrata in vigore
 
@@ -2522,6 +2598,9 @@ Entrata in vigore
 1993 S
 1994 A
 1990
+1991 A
+1997
+1999
 
 15 settembre
 6 gennaio
@@ -2559,10 +2638,12 @@ Entrata in vigore
 1° gennaio
 5 settembre
 24 giugno
+12 settembre
+1° luglio
+20 dicembre
 
 RU 1989 490, 1991 38, 1992 668, 1993 3016, 2002 2654, 2004 3791, 2007 4473,
 2009 2555, 2012 1277.
-Una versione aggiornata del campo d’applicazione
 
 2004
 2000
@@ -2600,6 +2681,9 @@ Una versione aggiornata del campo d’applicazione
 1993
 1994
 1990
+1991
+1997
+1999
 
 Sostanze che impoveriscono lo strato d’ozono. Prot. di Montreal
 
@@ -2610,9 +2694,6 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Cina
-Hong Konga *
-Macaob *
 Cipro
 Colombia
 Comore
@@ -2652,10 +2733,12 @@ Grenada
 Guatemala
 Guinea
 Guinea equatoriale
+Guinea-Bissau
+Guyana
+Haiti
+Honduras
+India
 
-14 giugno
-6 giugno
-19 ottobre
 28 maggio
 6 dicembre
 31 ottobre
@@ -2695,14 +2778,16 @@ Guinea equatoriale
 7 novembre
 25 giugno
 6 settembre
+12 novembre
+12 agosto
+29 marzo
+14 ottobre
+19 giugno
 
 0.814.021
 
 Entrata in vigore
 
-1991 A
-1997
-1999
 1992 A
 1993 A
 1994 A
@@ -2742,10 +2827,12 @@ Entrata in vigore
 1989 A
 1992 A
 2006 A
+2002 A
+1993 A
+2000 A
+1993 A
+1992 A
 
-12 settembre
-1° luglio
-20 dicembre
 26 agosto
 6 marzo
 29 gennaio
@@ -2785,10 +2872,12 @@ Entrata in vigore
 5 febbraio
 23 settembre
 5 dicembre
+10 febbraio
+10 novembre
+27 giugno
+12 gennaio
+17 settembre
 
-1991
-1997
-1999
 1992
 1994
 1995
@@ -2828,8 +2917,12 @@ Entrata in vigore
 1990
 1992
 2006
-
-39
+2003
+1993
+2000
+1994
+1992
+41
 
 0.814.021
 
@@ -2842,11 +2935,6 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Guinea-Bissau
-Guyana
-Haiti
-Honduras
-India
 Indonesia
 Iran
 Iraq
@@ -2884,12 +2972,14 @@ Messico
 Micronesia
 Moldova
 Monaco
+Mongolia
+Montenegro
+Mozambico
+Myanmar
+Namibia
+Nauru
+Nepal
 
-12 novembre
-12 agosto
-29 marzo
-14 ottobre
-19 giugno
 26 giugno
 3 ottobre
 25 giugno
@@ -2927,16 +3017,18 @@ Monaco
 6 settembre
 24 ottobre
 12 marzo
+7 marzo
+23 ottobre
+9 settembre
+24 novembre
+20 settembre
+12 novembre
+6 luglio
 
-40
+42
 
 Entrata in vigore
 
-2002 A
-1993 A
-2000 A
-1993 A
-1992 A
 1992
 1990 A
 2008 A
@@ -2974,12 +3066,14 @@ Entrata in vigore
 1995 A
 1996 A
 1993 A
+1996 A
+2006 S
+1994 A
+1993 A
+1993 A
+2001 A
+1994 A
 
-10 febbraio
-10 novembre
-27 giugno
-12 gennaio
-17 settembre
 24 settembre
 1° gennaio
 23 settembre
@@ -3017,12 +3111,14 @@ Entrata in vigore
 5 dicembre
 22 gennaio
 10 giugno
+5 giugno
+3 giugno
+8 dicembre
+22 febbraio
+19 dicembre
+10 febbraio
+4 ottobre
 
-2003
-1993
-2000
-1994
-1992
 1992
 1991
 2008
@@ -3060,6 +3156,13 @@ Entrata in vigore
 1995
 1997
 1993
+1996
+2006
+1994
+1994
+1993
+2002
+1994
 
 Sostanze che impoveriscono lo strato d’ozono. Prot. di Montreal
 
@@ -3070,20 +3173,6 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Mongolia
-7 marzo
-Montenegro
-23 ottobre
-Mozambico
-9 settembre
-Myanmar
-24 novembre
-Namibia
-20 settembre
-Nauru
-12 novembre
-Nepal
-6 luglio
 Nicaragua
 5 marzo
 Niger
@@ -3150,18 +3239,26 @@ Isole Falkland
 16 dicembre
 Isole Turche e Caicos
 16 dicembre
+Isole Vergini britanniche
+16 dicembre
+Jersey
+16 dicembre
+Montserrat
+16 dicembre
+Sant'Elena e dipendenze
+(Ascension e Tristan da Cunha) 16 dicembre
+Terra antartica britannica
+16 dicembre
+Territorio britannico
+dell'Oceano Indiano
+16 dicembre
+Rep. Centrafricana
+29 marzo
 
 0.814.021
 
 Entrata in vigore
 
-1996 A
-2006 S
-1994 A
-1993 A
-1993 A
-2001 A
-1994 A
 1993 A
 1992 A
 1988 A
@@ -3173,13 +3270,6 @@ Entrata in vigore
 1988
 1988
 
-5 giugno
-3 giugno
-8 dicembre
-22 febbraio
-19 dicembre
-10 febbraio
-4 ottobre
 3 giugno
 7 gennaio
 29 gennaio
@@ -3191,13 +3281,6 @@ Entrata in vigore
 1° gennaio
 1° gennaio
 
-1996
-2006
-1994
-1994
-1993
-2002
-1994
 1993
 1993
 1989
@@ -3269,9 +3352,15 @@ Entrata in vigore
 1988
 1988
 1988
+1988
+1988
+1988
 
 1° gennaio
 30 agosto
+1° gennaio
+1° gennaio
+1° gennaio
 1° gennaio
 1° gennaio
 1° gennaio
@@ -3283,8 +3372,28 @@ Entrata in vigore
 1989
 1989
 1989
+1989
+1989
+1989
 
-41
+1988
+1988
+
+1° gennaio
+1° gennaio
+
+1989
+1989
+
+1988
+1993 A
+
+1° gennaio
+27 giugno
+
+1989
+1993
+43
 
 0.814.021
 
@@ -3297,15 +3406,6 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Isole Vergini britanniche
-Jersey
-Montserrat
-Sant'Elena e dipendenze
-(Ascension e Tristan da Cunha)
-Terra antartica britannica
-Territorio britannico
-dell'Oceano Indiano
-Rep. Centrafricana
 Romania
 Ruanda
 Russia
@@ -3339,37 +3439,18 @@ Swaziland
 Tagikistan
 Tanzania
 Thailandia
+Timor Est
+Togo
+Tonga
+Trinidad e Tobago
+Tunisia
+Turchia
+Turkmenistan
+Tuvalu
+Ucraina
+Uganda
+Ungheria
 
-16 dicembre
-16 dicembre
-16 dicembre
-
-1988
-1988
-1988
-
-1° gennaio
-1° gennaio
-1° gennaio
-
-1989
-1989
-1989
-
-16 dicembre
-16 dicembre
-
-1988
-1988
-
-1° gennaio
-1° gennaio
-
-1989
-1989
-
-16 dicembre
-29 marzo
 27 gennaio
 11 ottobre
 10 novembre
@@ -3403,9 +3484,22 @@ Thailandia
 7 gennaio
 16 aprile
 7 luglio
+16 settembre
+25 febbraio
+29 luglio
+28 agosto
+25 settembre
+20 settembre
+18 novembre
+15 luglio
+20 settembre
+15 settembre
+20 aprile
 
-1988
-1993 A
+44
+
+Entrata in vigore
+
 1993 A
 2001 A
 1988
@@ -3439,9 +3533,18 @@ Thailandia
 1998 A
 1993 A
 1989
+2009 A
+1991
+1998 A
+1989 A
+1989 A
+1991 A
+1993 A
+1993 A
+1988
+1988
+1989 A
 
-1° gennaio
-27 giugno
 27 aprile
 9 gennaio
 1° gennaio
@@ -3475,9 +3578,18 @@ Thailandia
 7 aprile
 15 luglio
 5 ottobre
+15 dicembre
+26 maggio
+27 ottobre
+26 novembre
+24 dicembre
+19 dicembre
+16 febbraio
+13 ottobre
+1° gennaio
+1° gennaio
+19 luglio
 
-1989
-1993
 1993
 2002
 1989
@@ -3511,10 +3623,17 @@ Thailandia
 1998
 1993
 1989
-
-42
-
-Entrata in vigore
+2009
+1991
+1998
+1989
+1989
+1991
+1994
+1993
+1989
+1989
+1989
 
 Sostanze che impoveriscono lo strato d’ozono. Prot. di Montreal
 
@@ -3525,17 +3644,6 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Timor Est
-Togo
-Tonga
-Trinidad e Tobago
-Tunisia
-Turchia
-Turkmenistan
-Tuvalu
-Ucraina
-Uganda
-Ungheria
 Unione europea*
 Uruguay
 Uzbekistan
@@ -3546,17 +3654,6 @@ Yemen
 Zambia
 Zimbabwe
 
-16 settembre
-25 febbraio
-29 luglio
-28 agosto
-25 settembre
-20 settembre
-18 novembre
-15 luglio
-20 settembre
-15 settembre
-20 aprile
 16 dicembre
 8 gennaio
 18 maggio
@@ -3580,17 +3677,6 @@ d
 
 Entrata in vigore
 
-2009 A
-1991
-1998 A
-1989 A
-1989 A
-1991 A
-1993 A
-1993 A
-1988
-1988
-1989 A
 1988
 1991 A
 1993 A
@@ -3601,17 +3687,6 @@ Entrata in vigore
 1990 A
 1992 A
 
-15 dicembre
-26 maggio
-27 ottobre
-26 novembre
-24 dicembre
-19 dicembre
-16 febbraio
-13 ottobre
-1° gennaio
-1° gennaio
-19 luglio
 16 marzo
 8 aprile
 16 agosto
@@ -3622,17 +3697,6 @@ Entrata in vigore
 24 aprile
 1° febbraio
 
-2009
-1991
-1998
-1989
-1989
-1991
-1994
-1993
-1989
-1989
-1989
 1989
 1991
 1993
@@ -3661,10 +3725,10 @@ della dichiarazione cinese del 19 ott. 1999, il Prot. è applicabile anche alla 
 Il Prot. non s'applica alle Iles Cook et à Nioué.
 Al Regno in Europa.
 
-43
+45
 
 0.814.021
 
-44
+46
 
 Protezione dell’equilibrio ecologico
