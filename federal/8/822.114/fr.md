@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/2564_2564_2564"
 title: "Ordonnance 4 du 18 août 1993 relative à la loi sur le travail (OLT 4) (Entreprises industrielles, approbation des plans et autorisation d'exploiter)"
 short: "OLT 4"
 lang: "fr"
-version: "2000-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2564_2564_2564/20000801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2564_2564_2564-20000801-fr-pdf-a.pdf"
+version: "2002-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2564_2564_2564/20020601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2564_2564_2564-20020601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,11 +18,11 @@ relative à la loi sur le travail
 (OLT4)
 (Entreprises industrielles, approbation des plans
 et autorisation d’exploiter)1
-du 18 août 1993 (Etat le 27 juin 2000)
+du 18 août 1993 (Etat le 4 juin 2002)
 
 Le Conseil fédéral suisse,
 vu les articles 8 et 40 de la loi du 13 mars 1964 sur le travail2 (loi);
-vu l'article 83 de la loi fédérale du 20 mars 1981 sur l'assurance-accidents3 (LAA),
+vu l’article 83 de la loi fédérale du 20 mars 1981 sur l’assurance-accidents3 (LAA),
 arrête:
 
 Chapitre 1
@@ -50,9 +50,9 @@ c.
 
 la procédure d’approbation des plans et d’autorisation d’exploiter.6
 
-2 La procédure d'approbation des plans s'applique, outre aux entreprises industrielles,
+2 La procédure d’approbation des plans s’applique, outre aux entreprises industriel-
 
-aux catégories suivantes d'entreprises non industrielles:
+les, aux catégories suivantes d’entreprises non industrielles:
 a.
 
 scieries;
@@ -82,12 +82,12 @@ RS 822.11
 3
 RS 832.20
 4
-Nouvelle teneur selon le ch. I de l'O du 10 mai 2000, en vigueur depuis le 1er août 2000
+Nouvelle teneur selon le ch. I de l’O du 10 mai 2000, en vigueur depuis le 1er août 2000
 (RO 2000 1636).
 5
-Abrogé par le ch. I de l'O du 10 mai 2000 (RO 2000 1636).
+Abrogé par le ch. I de l’O du 10 mai 2000 (RO 2000 1636).
 6
-Nouvelle teneur selon le ch. I de l'O du 10 mai 2000, en vigueur depuis le 1er août 2000
+Nouvelle teneur selon le ch. I de l’O du 10 mai 2000, en vigueur depuis le 1er août 2000
 (RO 2000 1636).
 
 1
@@ -98,7 +98,7 @@ Protection des travailleurs
 
 f.
 
-fonderies de fer, d'acier et d'autres métaux;
+fonderies de fer, d’acier et d’autres métaux;
 
 g.
 
@@ -114,18 +114,16 @@ zingueries;
 
 k.
 
-entreprises d'imprégnation du bois;
+entreprises d’imprégnation du bois;
 
 l.
 
 grands dépôts de produits chimiques et de carburants liquides et gazeux;
 
 m.7 entreprises qui utilisent des microorganismes des groupes 3 ou 4 au sens de
-l'art. 3, al. 2, de l’ordonnance du 25 août 1999 sur la protection des travailleurs contre les risques liés aux microorganismes8.
-3 La procédure d'approbation des plans et d'autorisation d'exploiter s'étend aux parties d'entreprises et aux installations présentant un caractère industriel ou appartenant
-aux catégories d'entreprises décrites au 2e alinéa, ainsi qu'aux parties d'entreprises et
-aux installations s'y rattachant directement sur le plan de la construction ou sur le
-plan matériel.
+l’art. 3, al. 2, de l’ordonnance du 25 août 1999 sur la protection des travailleurs contre les risques liés aux microorganismes8.
+3 La procédure d’approbation des plans et d’autorisation d’exploiter s’étend aux parties d’entreprises et aux installations présentant un caractère industriel ou appartenant aux catégories d’entreprises décrites au 2e alinéa, ainsi qu’aux parties
+d’entreprises et aux installations s’y rattachant directement sur le plan de la construction ou sur le plan matériel.
 
 Chapitre 2
 Construction et aménagement des entreprises soumises à la procédure
@@ -136,14 +134,13 @@ Art. 2
 
 Mandats confiés à des tiers
 
-Lorsque l'employeur donne mandat à un tiers de concevoir, de construire, de modifier ou de remettre en état des installations pour son entreprise, il doit attirer expressément son attention sur les exigences en matière d'approbation des plans.
+Lorsque l’employeur donne mandat à un tiers de concevoir, de construire, de modifier ou de remettre en état des installations pour son entreprise, il doit attirer expressément son attention sur les exigences en matière d’approbation des plans.
 Art. 3
 
 Expertise technique
 
-Les autorités peuvent demander à l'employeur de présenter un rapport d'expertise
-technique lorsqu'il existe de sérieux motifs de douter que l'installation projetée résiste aux charges et aux contraintes auxquelles elle sera soumise lors d'une utilisation
-conforme aux prescriptions.
+Les autorités peuvent demander à l’employeur de présenter un rapport d’expertise
+technique lorsqu’il existe de sérieux motifs de douter que l’installation projetée résiste aux charges et aux contraintes auxquelles elle sera soumise lors d’une utilisation conforme aux prescriptions.
 
 7
 
@@ -153,16 +150,16 @@ conforme aux prescriptions.
 
 2
 
-Introduite par l'art. 18 de l'O du 25 août 1999 sur la protection des travailleurs contre les
-risques liés aux microorganismes (RS 832.321). Nouvelle teneur selon le ch. I de l'O du
+Introduite par l’art. 18 de l’O du 25 août 1999 sur la protection des travailleurs contre les
+risques liés aux microorganismes (RS 832.321). Nouvelle teneur selon le ch. I de l’O du
 10 mai 2000, en vigueur depuis le 1er août 2000 (RO 2000 1636).
 RS 832.321
-Anciennement avant l'art. 4. Nouvelle teneur selon le ch. I de l'O du 10 mai 2000, en
-vigueur depuis le 1er août 2000 (RO 2000 1636).
-Introduit par le ch. I de l'O du 10 mai 2000, en vigueur depuis le 1er août 2000 (RO 2000
-1636).
+Anciennement avant l’art. 4. Nouvelle teneur selon le ch. I de l’O du 10 mai 2000,
+en vigueur depuis le 1er août 2000 (RO 2000 1636).
+Introduit par le ch. I de l’O du 10 mai 2000, en vigueur depuis le 1er août 2000
+(RO 2000 1636).
 
-Entreprises soumises à la procédure d'approbation des plans – OLT 4
+Entreprises industrielles, approbation des plans et autorisation d’exploiter
 
 Section 2
 
@@ -174,13 +171,13 @@ Locaux de travail souterrains ou sans fenêtres
 
 822.114
 
-L'aménagement de postes de travail permanents dans des locaux situés au-dessous du
-niveau du sol ou démunis de fenêtres ne peut être autorisé que dans des cas d'exception dûment motivés.
+L’aménagement de postes de travail permanents dans des locaux situés au-dessous
+du niveau du sol ou démunis de fenêtres ne peut être autorisé que dans des cas d’exception dûment motivés.
 Art. 5
 
 Hauteur des locaux
 
-1 La hauteur libre des locaux de travail sera d'au moins:
+1 La hauteur libre des locaux de travail sera d’au moins:
 
 a.
 
@@ -200,7 +197,7 @@ d.
 
 2 Par surface de sol, on entend la surface délimitée par des parois construites pour
 
-des raisons de statique, de sécurité, d'hygiène, de protection contre l'incendie ou de
+des raisons de statique, de sécurité, d’hygiène, de protection contre l’incendie ou de
 technique de production.
 3 Les autorités peuvent autoriser des hauteurs inférieures lorsque:
 
@@ -211,16 +208,16 @@ est relativement faible;
 
 b.
 
-le local est ventilé artificiellement et l'air introduit par un plafond suspendu;
+le local est ventilé artificiellement et l’air introduit par un plafond suspendu;
 
 c.
 
 le travail prévu dans le local est essentiellement effectué en position assise et
-ne demande que peu d'efforts physiques, et que le procédé de travail n'altère
-pas, ou que de façon insignifiante, l'air et le climat du local.
+ne demande que peu d’efforts physiques, et que le procédé de travail n’altère
+pas, ou que de façon insignifiante, l’air et le climat du local.
 
-4 Les autorités prescrivent de plus grandes hauteurs de locaux lorsque l'hygiène ou la
-sécurité au travail l'exigent; elles peuvent le faire lorsque des dérogations sont accordées en vertu de l'article 17, 3e alinéa.
+4 Les autorités prescrivent de plus grandes hauteurs de locaux lorsque l’hygiène ou la
+sécurité au travail l’exigent; elles peuvent le faire lorsque des dérogations sont accordées en vertu de l’article 17, 3e alinéa.
 
 Section 3
 
@@ -230,16 +227,16 @@ Art. 6
 
 Largeur
 
-Les passages principaux à l'intérieur des bâtiments doivent avoir une largeur d'au
+Les passages principaux à l’intérieur des bâtiments doivent avoir une largeur d’au
 moins 1,20 m.
 
 11
 12
 
-Introduit par le ch. I de l’O du 10 mai 2000, en vigueur depuis le 1er août 2000 (RO 2000
-1636).
-Introduit par le ch. I de l'O du 10 mai 2000, en vigueur depuis le 1er août 2000 (RO 2000
-1636).
+Introduit par le ch. I de l’O du 10 mai 2000, en vigueur depuis le 1er août 2000
+(RO 2000 1636).
+Introduit par le ch. I de l’O du 10 mai 2000, en vigueur depuis le 1er août 2000
+(RO 2000 1636).
 
 3
 
@@ -251,62 +248,59 @@ Protection des travailleurs
 
 Cages d’escaliers et sorties
 
-1 Les cages d'escaliers doivent aboutir à des sorties donnant directement sur l'exté-
+1 Les cages d’escaliers doivent aboutir à des sorties donnant directement sur l’exté-
 
 rieur.
-2 Les voies d'évacuation suivantes doivent être à disposition:
+2 Les voies d’évacuation suivantes doivent être à disposition:
 
 a.
 
-au moins une cage d'escalier ou une sortie donnant directement sur l'extérieur
-pour un étage d'une surface de 600 m2 au maximum;
+au moins une cage d’escalier ou une sortie donnant directement sur
+l’extérieur pour un étage d’une surface de 600 m2 au maximum;
 
 b.
 
-au moins deux cages d'escaliers pour un étage d'une surface de 1800 m2 au
-maximum et ensuite une cage d'escaliers supplémentaire par tranche de
+au moins deux cages d’escaliers pour un étage d’une surface de 1800 m2 au
+maximum et ensuite une cage d’escaliers supplémentaire par tranche de
 900 m2 entamée;
 
 c.
 
 dans les bâtiments ayant plus de 8 étages complets ou mesurant plus de 25 m
-de hauteur, au moins une cage d'escaliers pour un étage d'une surface de
-600 m2 au maximum et ensuite une cage d'escaliers supplémentaire par tranche de 600 m2 entamée.
+de hauteur, au moins une cage d’escaliers pour un étage d’une surface de
+600 m2 au maximum et ensuite une cage d’escaliers supplémentaire par tranche de 600 m2 entamée.
 
-3 S'il n'y a qu'un étage en sous-sol, il doit y avoir au moins une cage d'escaliers et, en
-outre, une sortie de secours praticable en toute sécurité, qui doivent être accessibles
-depuis chaque local. S'il y a plusieurs étages en sous-sol, il doit y avoir au moins
-deux cages d'escaliers.
-4 Lorsqu'au moins deux sorties ou cages d'escaliers sont prescrites, elles ne doivent
-
+3 S’il n’y a qu’un étage en sous-sol, il doit y avoir au moins une cage d’escaliers et,
+en outre, une sortie de secours praticable en toute sécurité, qui doivent être accessibles depuis chaque local. S’il y a plusieurs étages en sous-sol, il doit y avoir au
+moins deux cages d’escaliers.
+4 Lorsqu’au moins deux sorties ou cages d’escaliers sont prescrites, elles ne doivent
 pas se trouver à plus de 15 m des extrémités du bâtiment.
 5 Dans les bâtiments ayant plus de huit étages complets ou mesurant plus de 25 m de
+hauteur, les cages d’escaliers nécessaires doivent être conçues comme cages d’escaliers de sécurité.
 
-hauteur, les cages d'escaliers nécessaires doivent être conçues comme cages d'escaliers de sécurité.
 Art. 8
 
-Voies d'évacuation
+Voies d’évacuation
 
 1 Dans un bâtiment, la distance entre chaque emplacement où peuvent se trouver des
 
-personnes et la plus proche cage d'escaliers ou sortie donnant sur l'extérieur (voie
-d'évacuation) ne dépassera pas 35 m. Si les voies d'évacuation aboutissent à au
-moins deux cages d'escaliers ou sorties, éloignées l'une de l'autre et donnant sur
-l'extérieur, leur longueur sera au maximum de 50 m.
-2 La longueur d'une voie d'évacuation se mesure en ligne droite dans les locaux, et le
-
-long du trajet dans les couloirs. Le trajet dans les cages d'escaliers et jusqu'à l'extérieur n'est pas compris dans cette mesure.
-3 Lorsqu'un local ne comporte qu'une seule sortie, aucun point de ce local ne doit se
-
+personnes et la plus proche cage d’escaliers ou sortie donnant sur l’extérieur (voie
+d’évacuation) ne dépassera pas 35 m. Si les voies d’évacuation aboutissent à au
+moins deux cages d’escaliers ou sorties, éloignées l’une de l’autre et donnant sur
+l’extérieur, leur longueur sera au maximum de 50 m.
+2 La longueur d’une voie d’évacuation se mesure en ligne droite dans les locaux, et
+le long du trajet dans les couloirs. Le trajet dans les cages d’escaliers et jusqu’à l’extérieur n’est pas compris dans cette mesure.
+3 Lorsqu’un local ne comporte qu’une seule sortie, aucun point de ce local ne doit se
 trouver à plus de 20 m de celle-ci. La distance autorisée est portée à 35 m lorsque le
-local comporte deux sorties ou plus. Lorsque les sorties du local ne donnent pas directement sur l'extérieur ou sur une cage d'escaliers, un couloir devra servir de liaison. Dans ce cas, la longueur totale de la voie d'évacuation sera au maximum de
+local comporte deux sorties ou plus. Lorsque les sorties du local ne donnent pas directement sur l’extérieur ou sur une cage d’escaliers, un couloir devra servir de liaison. Dans ce cas, la longueur totale de la voie d’évacuation sera au maximum de
 50 m.
-4 Les cours intérieures dans lesquelles débouche une cage d'escaliers ou une autre
-voie d'évacuation doivent avoir au moins une sortie praticable en toute sécurité.
+4 Les cours intérieures dans lesquelles débouche une cage d’escaliers ou une autre
+
+voie d’évacuation doivent avoir au moins une sortie praticable en toute sécurité.
 
 4
 
-Entreprises soumises à la procédure d'approbation des plans – OLT 4
+Entreprises industrielles, approbation des plans et autorisation d’exploiter
 
 Art. 9
 
@@ -318,49 +312,45 @@ Construction des cages d’escaliers et des couloirs
 
 peuvent prescrire une plus grande largeur pour les escaliers et les couloirs utilisés
 par un grand nombre de personnes.
-2 La largeur
+2 La largeur utile des escaliers et des passerelles donnant accès aux installations
 
-utile des escaliers et des passerelles donnant accès aux installations
-techniques sera d'au moins 80 cm.
-
-3 Les cages d'escaliers seront, en règle générale, à volées droites. La hauteur et la lar-
-
-geur des marches doivent permettre une foulée aisée et sûre. Lorsque la distance entre les étages est grande, il y a lieu d'aménager des paliers intermédiaires.
+techniques sera d’au moins 80 cm.
+3 Les cages d’escaliers seront, en règle générale, à volées droites. La hauteur et la largeur des marches doivent permettre une foulée aisée et sûre. Lorsque la distance entre les étages est grande, il y a lieu d’aménager des paliers intermédiaires.
 4 Les escaliers, les passerelles et les paliers non entourés de parois seront pourvus
 
-d'une balustrade de chaque côté. Les escaliers placés entre des parois seront pourvus
-d'une main courante des deux côtés. Si l'escalier est d'une largeur inférieure à 1,5 m,
+d’une balustrade de chaque côté. Les escaliers placés entre des parois seront pourvus
+d’une main courante des deux côtés. Si l’escalier est d’une largeur inférieure à 1,5 m,
 une main courante suffit.
-5 Les cages d'escaliers sur lesquelles les voies d'évacuation débouchent (art. 7) doi-
+5 Les cages d’escaliers sur lesquelles les voies d’évacuation débouchent (art. 7) doi-
 
 vent être isolées par des parois résistantes au feu.
-6 Les couloirs servant de voies d'évacuation doivent être construits, côté bâtiment, de
+6 Les couloirs servant de voies d’évacuation doivent être construits, côté bâtiment,
 
-façon à résister au feu.
-7 Les portes conduisant aux couloirs ou aux cages d'escaliers doivent être du type
+de façon à résister au feu.
+7 Les portes conduisant aux couloirs ou aux cages d’escaliers doivent être du type
 
 coupe-feu.
 Art. 10
 
 Portes
 
-1 Les portes donnant accès à l'extérieur ou celles qui, à l'intérieur des bâtiments,
+1 Les portes donnant accès à l’extérieur ou celles qui, à l’intérieur des bâtiments,
 
-donnent sur une voie d'évacuation ou une cage d'escaliers doivent s'ouvrir en direction de la sortie. Les portes à battant s'ouvrant vers l'intérieur ou d'autres portes, telles que les portes basculantes, à guillotine, à rouleau ou coulissantes, ne sont en
+donnent sur une voie d’évacuation ou une cage d’escaliers doivent s’ouvrir en direction de la sortie. Les portes à battant s’ouvrant vers l’intérieur ou d’autres portes, telles que les portes basculantes, à guillotine, à rouleau ou coulissantes, ne sont en
 principe autorisées que dans les locaux pourvus de portes supplémentaires disposées
 judicieusement et ouvrant en direction de la sortie. Font exception les portes de petits locaux ou de locaux faiblement occupés ne présentant pas de dangers particuliers.
-2 S'il y a un risque qu'une épaisse fumée ou des gaz se répandent, les autorités peu-
+2 S’il y a un risque qu’une épaisse fumée ou des gaz se répandent, les autorités peu-
 
-vent prescrire l'installation de portes pourvues d'un dispositif de fermeture automatique.
-3 La largeur utile des portes à un battant sera d'au moins 90 cm et celle des sorties de
+vent prescrire l’installation de portes pourvues d’un dispositif de fermeture automatique.
+3 La largeur utile des portes à un battant sera d’au moins 90 cm et celle des sorties de
 
-secours d'au moins 80 cm. Pour les portes à deux battants qui ne s'ouvrent que dans
-un sens, l'un des battants aura une largeur utile d'au moins 90 cm. Chaque battant des
-portes va-et-vient à deux battants aura une largeur utile d'au moins 65 cm. Les autorités peuvent exiger qu'il y ait plus de sorties et que leur largeur soit plus grande si
-elles sont utilisées par un grand nombre de personnes.
-4 La largeur des portes, des couloirs et des escaliers servant de voies d'évacuation ne
-
-doit être ramenée au-dessous des dimensions minimales prescrites ni par des constructions ultérieures ni par d'autres aménagements.
+secours d’au moins 80 cm. Pour les portes à deux battants qui ne s’ouvrent que dans
+un sens, l’un des battants aura une largeur utile d’au moins 90 cm. Chaque battant
+des portes va-et-vient à deux battants aura une largeur utile d’au moins 65 cm. Les
+autorités peuvent exiger qu’il y ait plus de sorties et que leur largeur soit plus grande
+si elles sont utilisées par un grand nombre de personnes.
+4 La largeur des portes, des couloirs et des escaliers servant de voies d’évacuation ne
+doit être ramenée au-dessous des dimensions minimales prescrites ni par des constructions ultérieures ni par d’autres aménagements.
 
 5
 
@@ -372,68 +362,65 @@ Protection des travailleurs
 
 Echelles fixes
 
-1 Les échelles fixes d'une hauteur de chute de plus de 5 m et dépourvues d'une glis-
+1 Les échelles fixes d’une hauteur de chute de plus de 5 m et dépourvues d’une glis-
 
-sière de sécurité seront munies d'une protection dorsale à partir de 3 m du sol. Des
-paliers seront aménagés à des intervalles de 10 m au plus. Cette prescription n'est pas
-applicable aux échelles destinées aux pompiers.
-2 Les montants
-
-des échelles fixes dépasseront le niveau du palier supérieur d'au
+sière de sécurité seront munies d’une protection dorsale à partir de 3 m du sol. Des
+paliers seront aménagés à des intervalles de 10 m au plus. Cette prescription n’est
+pas applicable aux échelles destinées aux pompiers.
+2 Les montants des échelles fixes dépasseront le niveau du palier supérieur d’au
 moins 1 m pour servir de mains courantes.
-
-3 Les échelles fixes placées à l'extérieur seront en matériaux résistant aux intempéries.
+3 Les échelles fixes placées à l’extérieur seront en matériaux résistant aux intempéries.
 
 Art. 12
 
 Garde-corps, balustrades
 
 Les garde-corps et les balustrades doivent mesurer au moins 1 m de hauteur et être
-munis d'une filière intermédiaire. Au besoin, ils seront pourvus d'une plinthe.
+munis d’une filière intermédiaire. Au besoin, ils seront pourvus d’une plinthe.
 Art. 13
 
 Voies ferrées
 
 1 Les rails des voies industrielles seront placés de façon à laisser un espace de sécu-
 
-rité entre le gabarit de chargement des véhicules et les bâtiments ou obstacles, à l'exception des quais de chargement. Cet espace de sécurité mesurera au minimum:
+rité entre le gabarit de chargement des véhicules et les bâtiments ou obstacles, à l’exception des quais de chargement. Cet espace de sécurité mesurera au minimum:
 a.
 
-60 cm dans les secteurs où se tiennent exclusivement des travailleurs s'occupant du trafic ferroviaire;
+60 cm dans les secteurs où se tiennent exclusivement des travailleurs s’occupant du trafic ferroviaire;
 
 b.
 
 1 m dans les zones de trafic général.
 
-2 Les plaques tournantes seront munies de dispositifs d'arrêt noyés jusqu'au niveau
+2 Les plaques tournantes seront munies de dispositifs d’arrêt noyés jusqu’au niveau
 
 du sol.
 Art. 14
 
 Quai de chargement
 
-On aménagera un espace de sécurité d'au moins 80 cm de haut et 80 cm de profondeur sous toute la longueur des quais de chargement pour wagons de chemins de fer
-lorsqu'ils dépassent 10 m de long et que leur hauteur, calculée depuis l'arête supérieure des rails, excède 80 cm.
+On aménagera un espace de sécurité d’au moins 80 cm de haut et 80 cm de profondeur sous toute la longueur des quais de chargement pour wagons de chemins de fer
+lorsqu’ils dépassent 10 m de long et que leur hauteur, calculée depuis l’arête supérieure des rails, excède 80 cm.
 Art. 15
 
 Installations de transport
 
-A l'intérieur de l'entreprise, le transport de matières ou d'objets dangereux s'effectuera grâce à des installations et des conteneurs adéquats.
+A l’intérieur de l’entreprise, le transport de matières ou d’objets dangereux s’effectuera grâce à des installations et des conteneurs adéquats.
 Art. 16
 
 Rampes
 
 La pente des rampes sera adaptée au type de véhicules utilisés et à la nature des
-charges. Elle n'excédera pas 10 pour cent, ou 5 pour cent s'il s'agit de véhicules mus
+charges. Elle n’excédera pas 10 pour cent, ou 5 pour cent s’il s’agit de véhicules mus
 à la main. Le revêtement des rampes doit être antidérapant.
 
 6
 
-Entreprises soumises à la procédure d'approbation des plans – OLT 4
+Entreprises industrielles, approbation des plans et autorisation d’exploiter
 
 Section 4
 
-Eclairage et qualité de l'air dans les locaux13
+Eclairage et qualité de l’air dans les locaux13
 
 Art. 17
 
@@ -441,24 +428,20 @@ Fenêtres
 
 822.114
 
-1 En cas d'utilisation de verre normalement transparent, la surface totale des fenêtres
+1 En cas d’utilisation de verre normalement transparent, la surface totale des fenêtres
 
 en façade et des jours zénithaux doit représenter au moins un huitième de la surface
 du sol.
 2 La moitié au moins des surfaces vitrées prescrites au premier alinéa doit être réali-
 
 sée sous forme de fenêtres en façade munies de vitrages transparents. La disposition
-des fenêtres en façade doit être telle que les travailleurs aient vue sur l'extérieur depuis leur poste de travail, dans la mesure où les installations d'exploitation et la technique de production le permettent.
+des fenêtres en façade doit être telle que les travailleurs aient vue sur l’extérieur depuis leur poste de travail, dans la mesure où les installations d’exploitation et la technique de production le permettent.
 3 Les autorités peuvent autoriser une plus petite surface de fenêtres, en particulier
-
-lorsque la sécurité ou la technique de production l'exigent; l'autorisation peut être
+lorsque la sécurité ou la technique de production l’exigent; l’autorisation peut être
 subordonnée à des conditions particulières pour assurer la protection des travailleurs.
-4 La hauteur de l'allège des fenêtres doit être adaptée à la nature du travail et ne doit
-
+4 La hauteur de l’allège des fenêtres doit être adaptée à la nature du travail et ne doit
 pas dépasser 1,2 m.
-5 Il y a lieu d'éviter tout éblouissement et tout rayonnement calorifique incommo-
-
-dant.
+5 Il y a lieu d’éviter tout éblouissement et tout rayonnement calorifique incommodant.
 6 En cas de ventilation naturelle, la surface des parties ouvrantes des fenêtres en fa-
 
 çade et des jours zénithaux doit correspondre, en règle générale, à 3 m2 au moins par
@@ -469,24 +452,22 @@ Installations de ventilation
 
 1 Les installations de ventilation doivent être construites en matériaux adéquats. En
 
-particulier, les installations d'évacuation de gaz, de vapeurs, de brouillards et de matières solides combustibles doivent être construites en matériaux incombustibles ou,
-en cas de circonstances particulières, au moins en matériaux difficilement combustibles; elles ne doivent pas donner lieu à la formation d'étincelles.
-2 Les orifices d'évacuation seront disposés de façon à écarter tout risque d'inflamma-
+particulier, les installations d’évacuation de gaz, de vapeurs, de brouillards et de matières solides combustibles doivent être construites en matériaux incombustibles ou,
+en cas de circonstances particulières, au moins en matériaux difficilement combustibles; elles ne doivent pas donner lieu à la formation d’étincelles.
+2 Les orifices d’évacuation seront disposés de façon à écarter tout risque d’inflamma-
 
 tion dû à des influences extérieures.
 3 Les séparateurs à sec de matières solides combustibles doivent être placés à une
 
-distance suffisante des sources d'inflammation. Ils doivent être conçus de façon que
-les ondes de choc d'une éventuelle explosion ne provoquent pas d'effets dommageables.
-4 Les canaux de ventilation doivent être munis d'ouvertures de contrôle et de net-
-
-toyage facilement accessibles ainsi que, le cas échéant, de raccords d'amenée et
-d'évacuation d'eau de rinçage.
+distance suffisante des sources d’inflammation. Ils doivent être conçus de façon que
+les ondes de choc d’une éventuelle explosion ne provoquent pas d’effets dommageables.
+4 Les canaux de ventilation doivent être munis d’ouvertures de contrôle et de nettoyage facilement accessibles ainsi que, le cas échéant, de raccords d’amenée et
+d’évacuation d’eau de rinçage.
 
 13
 
-Introduit par le ch. I de l’O du 10 mai 2000, en vigueur depuis le 1er août 2000 (RO 2000
-1636).
+Introduit par le ch. I de l’O du 10 mai 2000, en vigueur depuis le 1er août 2000
+(RO 2000 1636).
 
 7
 
@@ -500,28 +481,28 @@ Entreprises présentant des dangers particuliers14
 
 Art. 19
 
-Entreprises présentant un danger particulier d'incendie
-a. Champ d'application15
+Entreprises présentant un danger particulier d’incendie
+a. Champ d’application15
 
-1 Les dispositions de la présente section s'appliquent aux entreprises ou aux parties
+1 Les dispositions de la présente section s’appliquent aux entreprises ou aux parties
 
-d'entreprise dans lesquelles des matières présentant un risque particulier d'incendie
+d’entreprise dans lesquelles des matières présentant un risque particulier d’incendie
 sont produites, transformées, manipulées ou entreposées de manière dangereuse ou
 en quantités dangereuses.
-2 Sont considérées comme présentant un risque particulier d'incendie les matières
-suivantes:
+2 Sont considérées comme présentant un risque particulier d’incendie les matières
 
+suivantes:
 a.
 
 les matières hautement inflammables, facilement inflammables et à combustion rapide;
 
 b.
 
-les matières dont l'échauffement libère de grandes quantités de gaz combustibles ou toxiques;
+les matières dont l’échauffement libère de grandes quantités de gaz combustibles ou toxiques;
 
 c.
 
-les matières comburantes, comme l'oxygène, les composés oxygénés instables et autres oxydants.
+les matières comburantes, comme l’oxygène, les composés oxygénés instables et autres oxydants.
 
 Art. 20
 
@@ -532,63 +513,63 @@ b. Mode de construction16
 résistant au feu. Les bâtiments isolés, à un étage, peuvent être exécutés en construction légère, au moyen de matériaux incombustibles, lorsque la sécurité des travailleurs et du voisinage est garantie.
 2 Pour garantir la protection des travailleurs, les autorités peuvent prescrire, selon la
 
-nature et la quantité de matières présentant un risque particulier d'incendie et selon
+nature et la quantité de matières présentant un risque particulier d’incendie et selon
 les procédés de travail utilisés:
 a.
 
-de diviser les bâtiments ou les locaux en compartiments d'incendie, ou de
+de diviser les bâtiments ou les locaux en compartiments d’incendie, ou de
 construire des bâtiments isolés ou à un étage;
 
 b.
 
-d'observer des distances de sécurité suffisantes;
+d’observer des distances de sécurité suffisantes;
 
 c.
 
-de procéder à la production, à la transformation, à la manipulation et à l'entreposage de matières présentant un risque particulier d'incendie exclusivement à des étages, dans des locaux, ou dans d'autres endroits déterminés;
+de procéder à la production, à la transformation, à la manipulation et à l’entreposage de matières présentant un risque particulier d’incendie exclusivement à des étages, dans des locaux, ou dans d’autres endroits déterminés;
 
 d.
 
-d'aménager les voies d'évacuation entre chaque poste de travail et les sorties
-de façon à ce qu'elles ne dépassent pas une certaine longueur compte tenu du
+d’aménager les voies d’évacuation entre chaque poste de travail et les sorties
+de façon à ce qu’elles ne dépassent pas une certaine longueur compte tenu du
 danger potentiel.
 
-3 La production, la transformation, la manipulation et l'entreposage de matières pré-
+3 La production, la transformation, la manipulation et l’entreposage de matières pré-
 
-sentant un risque particulier d'incendie peuvent être autorisés, à titre exceptionnel,
+sentant un risque particulier d’incendie peuvent être autorisés, à titre exceptionnel,
 14
 15
 16
 
 8
 
-Introduit par le ch. I de l’O du 10 mai 2000, en vigueur depuis le 1er août 2000 (RO 2000
-1636).
-Nouvelle teneur selon le ch. I de l'O du 10 mai 2000, en vigueur depuis le 1er août 2000
+Introduit par le ch. I de l’O du 10 mai 2000, en vigueur depuis le 1er août 2000
 (RO 2000 1636).
-Nouvelle teneur selon le ch. I de l'O du 10 mai 2000, en vigueur depuis le 1er août 2000
+Nouvelle teneur selon le ch. I de l’O du 10 mai 2000, en vigueur depuis le 1er août 2000
+(RO 2000 1636).
+Nouvelle teneur selon le ch. I de l’O du 10 mai 2000, en vigueur depuis le 1er août 2000
 (RO 2000 1636).
 
-Entreprises soumises à la procédure d'approbation des plans – OLT 4
+Entreprises industrielles, approbation des plans et autorisation d’exploiter
 
 822.114
 
 dans des locaux situés sous le niveau du sol, pour autant que la sécurité reste garantie.
 Art. 21
 
-c. Nombre maximum de travailleurs, installations d'exploitation
+c. Nombre maximum de travailleurs, installations d’exploitation
 et quantité de matières17
 
 Pour garantir la protection des travailleurs, les autorités déterminent pour certains
 secteurs, selon la nature et la quantité de matières présentant un risque particulier
-d'incendie et selon les procédés de travail:
+d’incendie et selon les procédés de travail:
 a.
 
 le nombre admissible de travailleurs qui y sont occupés;
 
 b.
 
-les installations d'exploitation admissibles et leur conception;
+les installations d’exploitation admissibles et leur conception;
 
 c.
 
@@ -597,20 +578,20 @@ manipulées ou entreposées;
 
 d.
 
-les mesures d'organisation nécessaires.
+les mesures d’organisation nécessaires.
 
 ...18
 Art. 22
 
-Entreprises présentant un danger d'explosion
-a. Champ d'application19
+Entreprises présentant un danger d’explosion
+a. Champ d’application19
 
-Les dispositions de la présente section s'appliquent aux entreprises ou aux parties
-d'entreprise dans lesquelles:
+Les dispositions de la présente section s’appliquent aux entreprises ou aux parties
+d’entreprise dans lesquelles:
 a.
 
-des mélanges explosibles peuvent se former avec l'air lors de la production,
-de la transformation, de la manipulation ou de l'entreposage de matières
+des mélanges explosibles peuvent se former avec l’air lors de la production,
+de la transformation, de la manipulation ou de l’entreposage de matières
 combustibles;
 
 b.
@@ -625,11 +606,11 @@ Art. 23
 
 b. Mode de construction20
 
-1 Les locaux de fabrication devront, si nécessaire, être munis d'éléments de construc-
+1 Les locaux de fabrication devront, si nécessaire, être munis d’éléments de construc-
 
-tion légers pour réduire autant que possible le risque encouru, en cas d'explosion, par
-les travailleurs se trouvant dans les bâtiments, dans les locaux, sur les passages ou
-dans le voisinage de l'entreprise.
+tion légers pour réduire autant que possible le risque encouru, en cas d’explosion,
+par les travailleurs se trouvant dans les bâtiments, dans les locaux, sur les passages
+ou dans le voisinage de l’entreprise.
 
 17
 18
@@ -638,10 +619,10 @@ dans le voisinage de l'entreprise.
 
 Nouvelle teneur selon le ch. I de l’O du 10 mai 2000, en vigueur depuis le 1er août 2000
 (RO 2000 1636).
-Titre abrogé par le ch. I de l'O du 10 mai 2000 (RO 2000 1636).
-Nouvelle teneur selon le ch. I de l'O du 10 mai 2000, en vigueur depuis le 1er août 2000
+Titre abrogé par le ch. I de l’O du 10 mai 2000 (RO 2000 1636).
+Nouvelle teneur selon le ch. I de l’O du 10 mai 2000, en vigueur depuis le 1er août 2000
 (RO 2000 1636).
-Nouvelle teneur selon le ch. I de l'O du 10 mai 2000, en vigueur depuis le 1er août 2000
+Nouvelle teneur selon le ch. I de l’O du 10 mai 2000, en vigueur depuis le 1er août 2000
 (RO 2000 1636).
 
 9
@@ -652,12 +633,12 @@ Protection des travailleurs
 
 2 Pour protéger les passages et le voisinage, on construira, si nécessaire, des remblais
 
-ou des murs de protection entre les bâtiments ou on prendra d'autres mesures appropriées.
-3 Le revêtement des sols sera de nature à empêcher la formation d'étincelles.
+ou des murs de protection entre les bâtiments ou on prendra d’autres mesures appropriées.
+3 Le revêtement des sols sera de nature à empêcher la formation d’étincelles.
 
 Art. 24
 
-c. Nombre maximum de travailleurs, installations d'exploitation
+c. Nombre maximum de travailleurs, installations d’exploitation
 et quantité de matières21
 
 Pour garantir la protection des travailleurs, les autorités déterminent pour certains
@@ -669,7 +650,7 @@ le nombre admissible de travailleurs qui y sont occupés;
 
 b.
 
-les installations d'exploitation admissibles et leur conception;
+les installations d’exploitation admissibles et leur conception;
 
 c.
 
@@ -678,30 +659,28 @@ manipulées ou entreposées;
 
 d.
 
-les mesures d'organisation nécessaires.
+les mesures d’organisation nécessaires.
 
 Art. 25
 
 d. Dispositions supplémentaires pour les entreprises traitant
 des matières explosives22
 
-1 Les entreprises ou les parties d'entreprises qui produisent, transforment, manipulent
-
-ou entreposent des matières explosives doivent être divisées en secteurs avec risque
-d'explosion et en secteurs sans risque d'explosion.
+1 Les entreprises ou les parties d’entreprises qui produisent, transforment, manipulent ou entreposent des matières explosives doivent être divisées en secteurs avec
+risque d’explosion et en secteurs sans risque d’explosion.
 2 Des mesures techniques ou organisationnelles doivent permettre de réduire au mi-
 
 nimum ou de supprimer toute présence de travailleurs dans les endroits particulièrement dangereux.
-3 Tout local comportant des postes de travail permanents doit être pourvu d'au moins
+3 Tout local comportant des postes de travail permanents doit être pourvu d’au moins
 
-une sortie praticable en tout temps, donnant directement sur l'extérieur ou dans une
+une sortie praticable en tout temps, donnant directement sur l’extérieur ou dans une
 zone de sécurité.
 4 Les passages extérieurs et les accès aux bâtiments doivent être aménagés de ma-
 
-nière que les personnes entrant dans les locaux n'en salissent pas le sol.
-5 Le périmètre de l'entreprise doit être entouré d'une clôture empêchant les personnes
+nière que les personnes entrant dans les locaux n’en salissent pas le sol.
+5 Le périmètre de l’entreprise doit être entouré d’une clôture empêchant les person-
 
-non autorisées d'y pénétrer. Des avis bien visibles placés aux entrées leur en interdiront l'accès.
+nes non autorisées d’y pénétrer. Des avis bien visibles placés aux entrées leur en interdiront l’accès.
 
 21
 22
@@ -710,10 +689,10 @@ non autorisées d'y pénétrer. Des avis bien visibles placés aux entrées leur
 
 Nouvelle teneur selon le ch. I de l’O du 10 mai 2000, en vigueur depuis le 1er août 2000
 (RO 2000 1636).
-Nouvelle teneur selon le ch. I de l'O du 10 mai 2000, en vigueur depuis le 1er août 2000
+Nouvelle teneur selon le ch. I de l’O du 10 mai 2000, en vigueur depuis le 1er août 2000
 (RO 2000 1636).
 
-Entreprises soumises à la procédure d'approbation des plans – OLT 4
+Entreprises industrielles, approbation des plans et autorisation d’exploiter
 
 822.114
 
@@ -725,21 +704,21 @@ Art. 26
 
 Directives
 
-1 Le Secrétariat d'Etat à l'économie (office fédéral) peut élaborer des directives con-
+1 Le Secrétariat d’Etat à l’économie (office fédéral) peut élaborer des directives con-
 
 cernant les exigences décrites dans la présente ordonnance relatives à la construction
-et à l'aménagement d'entreprises dans le cadre de l'approbation des plans.24
-2 Avant d'édicter des directives, il consultera la Commission fédérale du travail, les
+et à l’aménagement d’entreprises dans le cadre de l’approbation des plans.24
+2 Avant d’édicter des directives, il consultera la Commission fédérale du travail, les
 
-autorités cantonales, la Commission fédérale de coordination pour la sécurité au travail, la Caisse nationale suisse d'assurance en cas d'accidents (CNA) ainsi que d'autres organisations intéressées.
-3 S'il se conforme aux directives, l'employeur est présumé avoir satisfait à ses obligations en matière de construction et d'aménagement d'entreprises. Il peut toutefois y
-satisfaire d'une autre manière s'il prouve que les mesures qu'il a prises sont équivalentes.
+autorités cantonales, la Commission fédérale de coordination pour la sécurité au travail, la Caisse nationale suisse d’assurance en cas d’accidents (CNA) ainsi que d’autres organisations intéressées.
+3 S’il se conforme aux directives, l’employeur est présumé avoir satisfait à ses obligations en matière de construction et d’aménagement d’entreprises. Il peut toutefois
+y satisfaire d’une autre manière s’il prouve que les mesures qu’il a prises sont équivalentes.
 
 Art. 27
 
 Autorisations de déroger aux prescriptions
 
-1 Les autorités peuvent, à la demande du requérant, autoriser, dans chaque cas d'es-
+1 Les autorités peuvent, à la demande du requérant, autoriser, dans chaque cas d’es-
 
 pèce, des dérogations aux prescriptions de la présente ordonnance lorsque:
 a.
@@ -748,19 +727,36 @@ une autre mesure aussi efficace est prévue, ou
 
 b.
 
-l'application de la prescription conduirait à une rigueur excessive et que la
+l’application de la prescription conduirait à une rigueur excessive et que la
 dérogation ne compromet pas la protection des travailleurs.25
 
-2 Avant de présenter
+2 Avant de présenter sa demande, l’employeur doit donner la possibilité aux tra-
 
-sa demande, l'employeur doit donner la possibilité aux travailleurs concernés ou à leurs représentants au sein de l'entreprise de s'exprimer sur
-ce sujet. Il doit communiquer le résultat de cette consultation à l'autorité.
+vailleurs concernés ou à leurs représentants au sein de l’entreprise de s’exprimer sur
+ce sujet. Il doit communiquer le résultat de cette consultation à l’autorité.
+3 Avant d’autoriser des dérogations, l’autorité cantonale prend l’avis de l’office fédéral. Celui-ci prend l’avis de la CNA, si nécessaire.26
 
-3 Avant d'autoriser des dérogations, l'autorité cantonale prend l'avis de l'Inspection
+23
+24
+25
+26
 
-fédérale du travail. Celle-ci prend l'avis de la CNA, si nécessaire.
+Introduit par le ch. I de l’O du 10 mai 2000, en vigueur depuis le 1er août 2000
+(RO 2000 1636).
+Nouvelle teneur selon le ch. I de l’O du 10 mai 2000, en vigueur depuis le 1er août 2000
+(RO 2000 1636).
+Nouvelle teneur selon le ch. I de l’O du 10 mai 2000, en vigueur depuis le 1er août 2000
+(RO 2000 1636).
+Nouvelle teneur selon le ch. II 1 de l'O du 24 avril 2002, en vigueur depuis le
+1er juin 2002 (RO 2002 1347).
 
-Chapitre 326 Entreprises industrielles27
+11
+
+822.114
+
+Protection des travailleurs
+
+Chapitre 327 Entreprises industrielles28
 Section 1
 Dispositions générales
 Art. 28
@@ -771,29 +767,6 @@ Définitions
 
 entreprises qui incinèrent ou transforment des ordures, les entreprises
 d’approvisionnement en eau et les stations d’épuration des eaux comptent également
-
-23
-24
-25
-26
-27
-
-Introduit par le ch. I de l’O du 10 mai 2000, en vigueur depuis le 1er août 2000 (RO 2000
-1636).
-Nouvelle teneur selon le ch. I de l'O du 10 mai 2000, en vigueur depuis le 1er août 2000
-(RO 2000 1636).
-Nouvelle teneur selon le ch. I de l'O du 10 mai 2000, en vigueur depuis le 1er août 2000
-(RO 2000 1636).
-Nouvelle teneur selon le ch. I de l'O du 10 mai 2000, en vigueur depuis le 1er août 2000
-(RO 2000 1636).
-Anciennement avant l'art. 6.
-
-11
-
-822.114
-
-Protection des travailleurs
-
 parmi les entreprises qui produisent, transforment ou traitent des biens au sens de
 l’art. 5, al. 2, de la loi.
 2 Sont notamment entreprises produisant, transformant ou transportant de l’énergie
@@ -805,11 +778,11 @@ Art. 29
 
 Nombre minimum de travailleurs
 
-1 Pour le calcul de l’effectif minimum, il sera tenu compte de tous les travailleurs
+1 Pour le calcul de l’effectif minimum, il sera tenu compte de tous les travailleurs oc-
 
-occupés dans les parties industrielles de l’entreprise, même si les divers éléments de
+cupés dans les parties industrielles de l’entreprise, même si les divers éléments de
 l’entreprise se trouvent dans des communes différentes, mais voisines.
-2 N’entrent pas en compte pour le calcul de l’effectif minimum selon l'alinéa 1:
+2 N’entrent pas en compte pour le calcul de l’effectif minimum selon l’alinéa 1:
 
 a.
 
@@ -839,19 +812,26 @@ Entreprises présentant des dangers particuliers
 
 Sont notamment entreprises dans lesquelles la vie ou la santé des travailleurs sont
 exposées à des dangers particuliers (art. 5, al. 2, let. c, de la loi):
+a.
+
+27
+28
 
 12
 
-a.
-
 les entreprises dans lesquelles des matières explosibles, particulièrement inflammables ou particulièrement nocives sont transformées ou entreposées;
+Nouvelle teneur selon le ch. I de l’O du 10 mai 2000, en vigueur depuis le 1er août 2000
+(RO 2000 1636).
+Anciennement avant l’art. 6.
+
+Entreprises industrielles, approbation des plans et autorisation d’exploiter
 
 b.
 
+822.114
+
 d’autres entreprises où l’expérience montre que les travailleurs sont exposés
 à des risques particulièrement grands d’accidents, de maladie ou de surmenage.
-
-Entreprises soumises à la procédure d'approbation des plans – OLT 4
 
 Section 2
 
@@ -861,13 +841,10 @@ Art. 32
 
 Proposition d’assujettissement
 
-822.114
+1 L’autorité cantonale recherche les entreprises et parties d’entreprises qui répondent
 
-1 L’autorité cantonale ou l’inspection fédérale du travail recherchent les entreprises
-
-et parties d’entreprises qui répondent à la définition de l’entreprise industrielle et
-proposent à l’office fédéral, par écrit et avec motifs à l’appui, de les assujettir aux
-prescriptions spéciales concernant les entreprises industrielles.
+à la définition de l’entreprise industrielle et propose à l’office fédéral, par écrit et
+avec motifs à l’appui, de les assujettir aux prescriptions spéciales concernant les entreprises industrielles.29
 2 La Caisse nationale suisse d’assurance en cas d’accidents (CNA) est également habilitée à proposer l’assujettissement.
 3 L’employeur doit remplir, à l’intention de l’autorité proposante, un questionnaire
 renseignant sur les faits déterminants pour l’assujettissement; il peut, à cette occasion, s’exprimer sur la question de l’assujettissement. Le questionnaire rempli sera
@@ -877,11 +854,7 @@ Art. 33
 
 Décision d’assujettissement
 
-1 Avant
-
-de prononcer l’assujettissement, l’office fédéral demande un rapport à
-l’autorité cantonale et à l’inspection fédérale du travail. Le rapport de l’autorité
-cantonale n’est pas demandé pour les entreprises de la Confédération.
+1 ...30
 2 La décision d’assujettissement reste en vigueur aussi longtemps qu’elle n’a pas été
 abrogée. Lorsqu’une entreprise industrielle est transférée à un autre employeur,
 l’assujettissement subsiste et la décision doit être modifiée en conséquence.
@@ -904,29 +877,34 @@ Communication de la décision
 1 L’office fédéral notifiera par écrit à l’employeur, en la motivant, la décision con-
 
 cernant soit l’assujettissement d’une entreprise ou partie d’entreprise aux prescriptions spéciales concernant les entreprises industrielles, soit la suppression de cet assujettissement.
-2 Un double sera communiqué à l’autorité cantonale, à l’inspection fédérale du tra-
 
-vail et à la CNA.
+29
+30
+
+Nouvelle teneur selon le ch. II 1 de l’O du 24 avril 2002, en vigueur depuis le
+1er juin 2002 (RO 2002 1347).
+Abrogé selon le ch. II 1 de l'O du 24 avril 2002 (RO 2002 1347).
 
 13
 
 822.114
 
-Art. 36
-
 Protection des travailleurs
+
+2 Un double sera communiqué à l’autorité cantonale et à la CNA.31
+
+Art. 3632
 
 Communication des modifications
 
-1 L’autorité cantonale et l’inspection fédérale du travail doivent signaler à l’office
+1 L’autorité cantonale doit signaler à l’office fédéral tous les faits qui parviennent à
 
-fédéral tous les faits qui parviennent à leur connaissance et peuvent entraîner une
-modification de la décision d’assujettissement.
-2 L’office fédéral notifie à l’employeur et communique à l’autorité cantonale, à
-l’inspection fédérale du travail ainsi qu’à la CNA toute modification apportée à la
-décision d’assujettissement.
+sa connaissance et peuvent entraîner une modification de la décision d’assujettissement.
+2 L’office fédéral notifie à l’employeur et communique à l’autorité cantonale ainsi
 
-Chapitre 428 Approbation des plans et autorisation d’exploiter29
+qu’à la CNA toute modification apportée à la décision d’assujettissement.
+
+Chapitre 433 Approbation des plans et autorisation d’exploiter34
 Section 1
 Procédure d’approbation des plans
 Art. 37
@@ -941,12 +919,20 @@ coordonnée), la demande est à présenter à l’instance fédérale compétent
 unique).
 3 Pour les installations et constructions de la Confédération qui ne sont pas visées par
 
-la procédure fédérale coordonnée, la demande d’approbation des plans est à présenter à l’inspection fédérale du travail compétente.
+la procédure fédérale coordonnée, la demande d’approbation des plans est à présenter à l’office fédéral.35
 Art. 38
 
 Plans
 
 1 Les plans suivants seront joints à la demande en deux exemplaires:
+
+31
+32
+33
+34
+35
+
+14
 
 a.
 
@@ -967,7 +953,21 @@ d.
 
 les coupes longitudinales et transversales nécessaires à l’examen de la construction, dont une de chaque espèce pour les cages d’escaliers;
 
+Nouvelle teneur selon le ch. II 1 de l’O du 24 avril 2002, en vigueur depuis le
+1er juin 2002 (RO 2002 1347).
+Nouvelle teneur selon le ch. II 1 de l’O du 24 avril 2002, en vigueur depuis le
+1er juin 2002 (RO 2002 1347).
+Nouvelle teneur selon le ch. I de l’O du 10 mai 2000, en vigueur depuis le 1er août 2000
+(RO 2000 1636).
+Anciennement avant l’art. 17.
+Nouvelle teneur selon le ch. II 1 de l'O du 24 avril 2002, en vigueur depuis le
+1er juin 2002 (RO 2002 1347).
+
+Entreprises industrielles, approbation des plans et autorisation d’exploiter
+
 e.
+
+822.114
 
 s’il s’agit d’une transformation, les plans de l’ancienne installation lorsque
 celle-ci n’apparaît pas sur les nouveaux plans.
@@ -975,22 +975,9 @@ celle-ci n’apparaît pas sur les nouveaux plans.
 2 Les plans mentionnés sous let. b à d, de l’al. 1, doivent être cotés et dressés à une
 
 échelle de 1 : 50, 1 : 100 ou 1 : 200.
+3 Les plans indiqueront clairement, en particulier, l’emplacement des postes de tra-
 
-28
-29
-
-14
-
-Nouvelle teneur selon le ch. I de l’O du 10 mai 2000, en vigueur depuis le 1er août 2000
-(RO 2000 1636).
-Anciennement avant l'art. 17.
-
-Entreprises soumises à la procédure d'approbation des plans – OLT 4
-
-822.114
-
-3 Les plans indiqueront clairement, en particulier, l’emplacement des postes de travail, des machines et des installations techniques suivantes:
-
+vail, des machines et des installations techniques suivantes:
 a.
 
 chaudières à vapeur, récipients de vapeur et récipients sous pression;
@@ -1071,18 +1058,17 @@ le mode d’emballage et de transport des matières particulièrement inflammabl
 être fournies ou ne peuvent l’être complètement, elles seront données ultérieurement,
 mais au plus tard avant la mise en place des installations qu’elles concernent.
 
-Art. 40
-
-Approbation des plans
-
-1 L’autorité compétente statue sur la demande d’approbation des plans.
-
 15
 
 822.114
 
+Art. 40
+
 Protection des travailleurs
 
+Approbation des plans
+
+1 L’autorité compétente statue sur la demande d’approbation des plans.
 2 Si la demande est acceptée, l’autorité compétente notifie sa décision au requérant
 avec un exemplaire des plans approuvés et de l’état descriptif. Le second exemplaire
 de chacune de ces pièces doit être conservé par l’autorité compétente pendant au
@@ -1097,12 +1083,11 @@ Approbation des plans dans la procédure fédérale coordonnée
 
 1 La compétence de décider de la nécessité d’une approbation des plans conformé-
 
-ment aux art. 7 et 8 de la loi revient aux inspections fédérales du travail, en tant
-qu’autorité concernée au sens de la procédure fédérale coordonnée selon les art. 62a
-à 62c de la loi du 21 mars 1997 sur l’organisation du gouvernement et de
-l’administration (LOGA)30.
-2 L’autorité unique consulte l’inspection fédérale compétente dans chaque procédure
-ordinaire d’approbation des plans selon l’art. 62a LOGA; de plus, elle la fait collaborer si:
+ment aux art. 7 et 8 de la loi revient à l'office fédéral, en tant qu’autorité concernée
+au sens de la procédure fédérale coordonnée selon les art. 62a à 62c de la loi du 21
+mars 1997 sur l’organisation du gouvernement et de l’administration (LOGA)36.37
+2 L’autorité unique consulte l’office fédéral dans chaque procédure ordinaire
+d’approbation des plans selon l’art. 62a LOGA; de plus, elle le fait collaborer si:38
 
 a.
 
@@ -1119,13 +1104,28 @@ c.
 
 après la fin de la procédure fédérale coordonnée, des travailleurs sont occupés dans ou sur ces constructions et installations.
 
-3 L’inspection fédérale du travail compétente prend, en tant qu’autorité concernée et
-
-à l’intention de l’autorité unique, position au sujet de la demande d’approbation des
-plans. Elle est invitée à participer aux discussions de plans dans la mesure où il s’agit
-de questions de protection des travailleurs.
+3 L’office fédéral prend, en tant qu’autorité concernée et à l’intention de l’autorité
+unique, position au sujet de la demande d’approbation des plans. Il est invité à participer aux discussions de plans dans la mesure où il s’agit de questions de protection
+des travailleurs.39
 4 Les autres dispositions sur l’approbation des plans de la loi sur le travail et de cette
 ordonnance s’appliquent à l’approbation des plans dans le cadre de la procédure fédérale coordonnée.
+
+36
+37
+38
+39
+
+16
+
+RS 172.010
+Nouvelle teneur selon le ch. II 1 de l’O du 24 avril 2002, en vigueur depuis le
+1er juin 2002 (RO 2002 1347).
+Nouvelle teneur selon le ch. II 1 de l’O du 24 avril 2002, en vigueur depuis le
+1er juin 2002 (RO 2002 1347).
+Nouvelle teneur selon le ch. II 1 de l’O du 24 avril 2002, en vigueur depuis le
+1er juin 2002 (RO 2002 1347).
+
+Entreprises industrielles, approbation des plans et autorisation d’exploiter
 
 Section 2
 
@@ -1135,20 +1135,10 @@ Art. 42
 
 Demande d’autorisation d’exploiter
 
-Avant de commencer l’exploitation, l’employeur doit demander, par écrit et à
-l’autorité compétente selon l’art. 37, l’octroi de l’autorisation d’exploiter.
-
-30
-
-16
-
-RS 172.010
-
-Entreprises soumises à la procédure d'approbation des plans – OLT 4
-
-Art. 43
-
 822.114
+
+Avant de commencer l’exploitation, l’employeur doit demander, par écrit et à l’autorité compétente selon l’art. 37, l’octroi de l’autorisation d’exploiter.
+Art. 43
 
 Autorisation d’exploiter
 
@@ -1172,7 +1162,7 @@ Autorisation d’exploiter dans la procédure fédérale coordonnée
 1 Pour autant que cet article ne prévoit pas d’autres dispositions pour cette procé-
 
 dure, l’art. 41 est applicable.
-2 L’autorité unique fait toujours collaborer l’inspection fédérale compétente:
+2 L’autorité unique fait toujours collaborer l’office fédéral: 40
 
 a.
 
@@ -1185,9 +1175,22 @@ l’autorisation d’exploiter.
 
 3 Si le contrôle en vue de l’octroi de l’autorisation d’exploiter révèle des défauts,
 
-l’autorité unique procède selon l’art. 43, al. 2. Elle consulte l’inspection fédérale du
-travail compétente pour déterminer les conditions nécessaires dans l’autorisation
-d’exploiter afin de protéger la vie et la santé des travailleurs.
+l’autorité unique procède selon l’art. 43, al. 2. Elle consulte l’office fédéral pour déterminer les conditions nécessaires dans l’autorisation d’exploiter afin de protéger la
+vie et la santé des travailleurs.41
+
+40
+41
+
+Nouvelle teneur selon le ch. II 1 de l’O du 24 avril 2002, en vigueur depuis le
+1er juin 2002 (RO 2002 1347).
+Nouvelle teneur selon le ch. II 1 de l’O du 24 avril 2002, en vigueur depuis le
+1er juin 2002 (RO 2002 1347).
+
+17
+
+822.114
+
+Protection des travailleurs
 
 Section 3
 
@@ -1197,7 +1200,7 @@ Art. 45
 
 Transformation des installations intérieures
 
-L’employeur doit aussi demander l’approbation des plans et l’autorisation d’exploiter, selon les art. 7 ou 8 de la loi, pour la transformation d'installations intérieures de
+L’employeur doit aussi demander l’approbation des plans et l’autorisation d’exploiter, selon les art. 7 ou 8 de la loi, pour la transformation d’installations intérieures de
 l’entreprise, notamment techniques, la réaffectation de locaux, le réaménagement de
 postes de travail, s’ils entraînent une modification essentielle ou laissent prévoir une
 aggravation des risques pour la vie ou la santé des travailleurs.
@@ -1211,16 +1214,9 @@ tous points aux prescriptions fédérales, les autorités d’exécution et de s
 signalent à l’employeur et lui impartissent un délai pour rendre l’état conforme aux
 prescriptions.
 2 Si l’employeur n’obtempère pas, la procédure des art. 51 et 52 de la loi s’applique.
-
-17
-
-822.114
-
-Protection des travailleurs
-
 3 Lorsque la sommation concerne la prévention d’accidents ou de maladies professionnelles, l’autorité en remet un double à la CNA.
 
-Chapitre 531 Dispositions finales32
+Chapitre 542 Dispositions finales43
 Art. 47
 
 Dispositions transitoires
@@ -1244,11 +1240,11 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er octobre 1993.
 
-31
-32
+42
+43
 
 18
 
 Nouvelle teneur selon le ch. I de l’O du 10 mai 2000, en vigueur depuis le 1er août 2000
 (RO 2000 1636). Anciennement, les disp. fin. se trouvaient dans un chap. 6.
-Anciennement avant l'art. 19.
+Anciennement avant l’art. 19.
