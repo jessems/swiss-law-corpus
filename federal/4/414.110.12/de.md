@@ -1,0 +1,51 @@
+---
+jurisdiction: "CH"
+sr: "414.110.12"
+eli: "https://fedlex.data.admin.ch/eli/cc/25/759_813_752"
+title: "Übereinkunft vom 1./31. März 1909 zwischen dem Schweizerischen Bundesrat und dem zürcherischen Regierungsrat betreffend die Ausscheidung der gemeinsamen paläontologischen Sammlungsobjekte"
+lang: "de"
+version: "1909-03-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/25/759_813_752/19090331/de/xml/fedlex-data-admin-ch-eli-cc-25-759_813_752-19090331-de-xml-8.xml"
+format: "akn"
+---
+
+414.110.12
+
+Übereinkunft<br>zwischen dem Schweizerischen Bundesrat <br>und dem Zürcherischen Regierungsrat <br>betreffend die Ausscheidung der gemeinsamen <br>paläontologischen Sammlungsobjekte
+
+(Aussonderungsvertrag vom 28. Dezember 1905, Art. 6 Ziff. III und IV)
+
+vom 1./31. März 1909 (Stand am 31. März 1909)
+
+Der Schweizerische Bundesrat <br>und <br>der Zürcherische Regierungsrat
+
+sind übereingekommen, die Ausscheidung der paläontologischen Objekte der gemeinsamen Sammlungen des Polytechnikums und der Hochschule in Zürich, statt durch den Spruch eines Schiedsgerichtes gemäss Artikel 6 Ziffer III des Aussonderungsvertrages vom 28. Dezember 1905[^1], durch nachfolgende vertragliche Übereinkunft zu ordnen.
+
+###### Art. 1
+
+<sup>1</sup>
+
+Von den genannten Sammlungen sollen der Hochschule Zürich zufallen:
+
+- a. die unter Glas im Saal 19 *d* des Polytechnikums aufgestellten Fossilien;
+- b. aus der stratigraphischen Hauptsammlung und der zoologisch geordneten Schubladensammlung im Saale 29 *c* eine durch den Professor der Geologie zu treffende Auswahl von Dubletten behufs Erzielung einer wesentlichen Ergänzung der unter Buchstabe *a* genannten Objekte;
+- c. die fossilen Wirbeltiere, nämlich die Rothsche Sammlung, die Mammutfunde von Niederweningen, Dinotherium, Höhlenbär und die Wirbeltiergruppen im Saale 30 *c*.
+
+<sup>2</sup> Dubletten sind so viel als möglich der geologischen Sammlung zu belassen nach Auswahl durch den Professor der Zoologie oder Paläozoologie.
+
+###### Art. 2
+
+Alle übrigen Objekte der gemeinsamen paläontologischen Sammlungen gehen in das Eigentum des Polytechnikums über.
+
+###### Art. 3
+
+Die geologische Sammlung hat das Recht, vor Abgabe der Objekte an die zoologische Sammlung davon Gipsabgüsse zu nehmen, soweit dies wünschenswert erscheint und ohne Schaden geschehen kann.
+
+###### Art. 4[^2]
+
+###### Art. 5
+
+Solange gemeinsame Professuren für naturgeschichtliche Disziplinen bestehen, soll bei Neuanschaffungen und Zuwendungen der in diesem Vertrage festgesetzte Teilungsgesichtspunkt eingehalten werden.
+
+[^1]: SR 414.110.1
+[^2]: Gegenstandslos infolge Zeitablaufs.
