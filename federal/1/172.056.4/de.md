@@ -4,17 +4,17 @@ sr: "172.056.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/1438_1438_1438"
 title: "Interkantonale Vereinbarung vom 25. November 1994 über das öffentliche Beschaffungswesen"
 lang: "de"
-version: "2000-04-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1438_1438_1438/20000425/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1438_1438_1438-20000425-de-pdf-a.pdf"
+version: "2003-01-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1438_1438_1438/20030128/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1438_1438_1438-20030128-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 Interkantonale Vereinbarung
-über das öffentliche Beschaffungswesen
+über das öffentliche Beschaffungswesen1
 
 172.056.4
 
-vom 25. November 1994 (Stand am 25. April 2000)
+vom 25. November 1994 (Stand am 28. Januar 2003)
 Vom Eidgenössischen Volkswirtschaftsdepartement genehmigt am 14. März 1996
 
 1. Abschnitt: Allgemeine Bestimmungen
@@ -69,6 +69,10 @@ Die zuständigen Behörden jedes Kantons erlassen Ausführungsbestimmungen, die
 mit der Vereinbarung übereinstimmen müssen.
 
 AS 1996 1438
+Diese Fassung gilt nur noch im Verhältnis zu den Kantonen, welche die geänderten Bestimmungen vom 15. März 2001 nicht übernommen haben (siehe SR 172.056.5 Art. 21
+Abs. 3).
+
+1
 
 1
 
@@ -97,7 +101,7 @@ den Erlass von Vergaberichtlinien;
 c.
 
 die periodische Anpassung der Schwellenwerte gemäss den Vorgaben des
-GATT-Übereinkommens1;
+GATT-Übereinkommens2;
 
 d.
 
@@ -138,7 +142,7 @@ Auftragsarten
 
 1 Diese Vereinbarung findet Anwendung auf die Vergabe von:
 
-1
+2
 
 2
 
@@ -152,12 +156,11 @@ a.
 
 Bauaufträgen, das heisst Verträgen zwischen Auftraggeberin oder Auftraggeber und Anbieterin oder Anbieter über die Durchführung von Hoch- und
 Tiefbauarbeiten im Sinne von Ziffer 51 der zentralen Produkteklassifikation
-(CPC-Liste) nach Anhang I Annex 5 des GATT-Übereinkommens2 ;
+(CPC-Liste) nach Anhang I Annex 5 des GATT-Übereinkommens3 ;
 
 b.
 
-Lieferaufträgen, das heisst Verträgen zwischen Auftraggeberin oder Auftraggeber und Anbieterin oder Anbieter über die Beschaffung beweglicher
-Güter, namentlich durch Kauf, Leasing, Miete, Pacht oder Mietkauf;
+Lieferaufträgen, das heisst Verträgen zwischen Auftraggeberin oder Auftraggeber und Anbieterin oder Anbieter über die Beschaffung beweglicher Güter, namentlich durch Kauf, Leasing, Miete, Pacht oder Mietkauf;
 
 c.
 
@@ -201,8 +204,8 @@ Auftraggeberin und Auftraggeber
 
 1 Dieser Vereinbarung unterstehen als Auftraggeberin und Auftraggeber:
 
-2
 3
+4
 
 a.
 
@@ -212,7 +215,7 @@ die öffentlichrechtlichen Körperschaften, an denen er beteiligt ist;
 b.
 
 die Gemeinden, die Gemeindeverbände und die anderen öffentlichrechtlichen Körperschaften gegenüber denjenigen Kantonen und Vertragsstaaten
-des GATT-Übereinkommens3, die Gegenrecht gewähren;
+des GATT-Übereinkommens4, die Gegenrecht gewähren;
 
 c.
 
@@ -250,7 +253,7 @@ in einem beteiligten Kanton;
 
 b.
 
-in einem Vertragsstaat des GATT-Übereinkommens4 über das öffentliche
+in einem Vertragsstaat des GATT-Übereinkommens5 über das öffentliche
 Beschaffungswesen, soweit diese Staaten Gegenrecht gewähren;
 
 c.
@@ -275,7 +278,7 @@ werden;
 
 c.
 
-Aufträge, die aufgrund eines völkerrechtlichen Vertrages zwischen den Vertragsstaaten des GATT-Übereinkommens5 oder der Schweiz und anderen
+Aufträge, die aufgrund eines völkerrechtlichen Vertrages zwischen den Vertragsstaaten des GATT-Übereinkommens6 oder der Schweiz und anderen
 Staaten über ein gemeinsam zu verwirklichendes und zu tragendes Objekt
 vergeben werden;
 
@@ -294,8 +297,8 @@ Gesamtverteidigung und Armee.
 
 Bestimmungen dieser Vereinbarung zu vergeben, wenn:
 
-4
 5
+6
 
 4
 
@@ -308,8 +311,7 @@ SR 0.632.231.422
 
 a.
 
-die Sittlichkeit, die öffentliche Ordnung oder die öffentliche Sicherheit
-gefährdet ist;
+die Sittlichkeit, die öffentliche Ordnung oder die öffentliche Sicherheit gefährdet ist;
 
 b.
 
@@ -371,10 +373,9 @@ das selektive Verfahren, bei dem die Auftraggeberin oder der Auftraggeber
 den
 geplanten Auftrag öffentlich ausschreibt;
 Alle Anbieterinnen und Anbieter können einen Antrag auf Teilnahme einreichen. Die Auftraggeberin oder der Auftraggeber bestimmt aufgrund von Eignungskriterien die Anbieterinnen und Anbieter, die ein Angebot einreichen
-dürfen. Die Auftraggeberin oder der Auftraggeber kann die Zahl der zur
-Angebotsabgabe eingeladenen Anbieterinnen und Anbieter beschränken,
-wenn sonst die Auftragsvergabe nicht effizient abgewickelt werden kann.
-Dabei muss ein wirksamer Wettbewerb gewährleistet sein.
+dürfen. Die Auftraggeberin oder der Auftraggeber kann die Zahl der zur Angebotsabgabe eingeladenen Anbieterinnen und Anbieter beschränken, wenn
+sonst die Auftragsvergabe nicht effizient abgewickelt werden kann. Dabei
+muss ein wirksamer Wettbewerb gewährleistet sein.
 
 c.
 
@@ -382,9 +383,9 @@ das freihändige Verfahren, bei dem die Auftraggeberin oder der Auftraggeber ein
 
 2 Die Kantone regeln in den Ausführungsbestimmungen die Voraussetzungen nach
 
-GATT-Übereinkommen6, unter denen die Verfahrensarten entsprechend gewählt
+GATT-Übereinkommen7, unter denen die Verfahrensarten entsprechend gewählt
 werden dürfen.
-6
+7
 
 SR 0.632.231.422
 
@@ -419,8 +420,7 @@ nach objektiven und überprüfbaren Kriterien;
 
 e.
 
-die gegenseitige Anerkennung der Qualifikation der Anbieterinnen und
-Anbieter, die in ständigen Listen der beteiligten Kantone eingetragen sind;
+die gegenseitige Anerkennung der Qualifikation der Anbieterinnen und Anbieter, die in ständigen Listen der beteiligten Kantone eingetragen sind;
 
 f.
 
@@ -575,14 +575,7 @@ Kanton
 
 Beitritt
 
-Zürich7
-Bern8
-Luzern9
-Uri10
-Schwyz11
-Obwalden
-Nidwalden12
-Glarus13
+Zürich8
 
 8. Oktober
 13. Mai
@@ -592,24 +585,18 @@ Glarus13
 1. Mai
 28. April
 4. Mai
+3. September
 
-7
+Bern9
+Luzern10
+Uri11
+Schwyz12
+Obwalden
+Nidwalden13
+Glarus14
+Zug15
+
 8
-9
-10
-11
-12
-13
-
-8
-
-AS 1997 2398
-AS 1998 1560
-AS 1997 1474
-AS 1997 924
-AS 1996 2504
-AS 1996 2504
-AS 1997 1474
 
 Inkrafttreten
 
@@ -621,6 +608,7 @@ Inkrafttreten
 1996
 1996
 1997
+1996
 
 7. Oktober
 01. Juli
@@ -630,6 +618,7 @@ Inkrafttreten
 21. Mai
 3. September
 1. Juli
+1. Oktober
 
 1997
 1998
@@ -639,6 +628,7 @@ Inkrafttreten
 1996
 1996
 1997
+1996
 
 172.056.4
 
@@ -648,26 +638,24 @@ Kanton
 
 Beitritt
 
-Zug14
 Freiburg
-Solothurn15
-Basel-Stadt16
-Basel-Landschaft17
-Appenzell A. Rh.18
-Appenzell I. Rh.19
-St. Gallen20
+Solothurn16
+Basel-Stadt17
+Basel-Landschaft18
+Appenzell A. Rh.19
+Appenzell I. Rh.20
+St. Gallen21
 Schaffhausen
-Graubünden21
-Aargau22
-Thurgau23
+Graubünden22
+Aargau23
+Thurgau24
 Tessin
-Waadt24
-Wallis25
-Neuenburg26
-Genf27
-Jura28
+Waadt25
+Wallis26
+Neuenburg27
+Genf28
+Jura29
 
-3. September
 1. Januar
 3. Dezember
 26. März
@@ -686,6 +674,12 @@ Jura28
 30. Juli
 3. November
 
+8
+9
+10
+11
+12
+13
 14
 15
 16
@@ -701,12 +695,12 @@ Jura28
 26
 27
 28
+29
 
 Inkrafttreten
 
 1996
 1996
-1996
 1997
 2000
 1997
@@ -723,7 +717,6 @@ Inkrafttreten
 1997
 1998
 
-1. Oktober
 21. Mai
 24. Dezember
 3. Juni
@@ -744,7 +737,6 @@ Inkrafttreten
 
 1996
 1996
-1996
 1997
 2000
 1997
@@ -761,6 +753,13 @@ Inkrafttreten
 1997
 1999
 
+AS 1997 2398
+AS 1998 1560
+AS 1997 1474
+AS 1997 924
+AS 1996 2504
+AS 1996 2504
+AS 1997 1474
 AS 1996 2552
 AS 1996 3258
 AS 1997 1120
