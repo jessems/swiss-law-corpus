@@ -1,0 +1,89 @@
+---
+jurisdiction: "GE"
+number: "G 3 02.02"
+title: "Règlement d'application de la loi fédérale sur l'approvisionnement économique du pays"
+lang: "fr"
+version: "2004-11-25"
+source: "https://www.lexfind.ch/tolv/177808/fr"
+lexfind: "https://www.lexfind.ch/fe/de/tol/31642"
+format: "pdf"
+---
+
+Règlement d'application de la loi fédérale sur
+l'approvisionnement économique du pays
+
+G 3 02.02
+
+Tableau historique
+du 17 novembre 2004
+(Entrée en vigueur : 25 novembre 2004)
+
+Le CONSEIL D'ETAT de la République et canton de Genève,
+vu la loi fédérale sur l'approvisionnement économique du pays, du 8 octobre 1982 (LAP - RS 531);
+vu l'ordonnance du Conseil fédéral sur l'organisation et les tâches de l'approvisionnement du pays, du 6 juillet 1983 (ordonnance d'organisation de l'approvisionnement du pays - RS
+531.11),
+arrête :
+
+Chapitre I Dispositions générales
+Art. 1 Objet
+Le présent règlement a pour but d'appliquer dans le canton de Genève les mesures décidées par le Conseil fédéral en matière d'approvisionnement économique du pays.
+
+Chapitre II Office cantonal
+Art. 2 Organisation
+1 Il est institué un office cantonal pour l'approvisionnement économique du pays (ci-après l'office cantonal) qui dépend du département de l'économie, de l'emploi et des affaires
+extérieures.
+2 L'office cantonal est dirigé par le délégué cantonal à l'approvisionnement économique du pays (ci-après le délégué cantonal), à défaut par son remplaçant, qui dépendent du chef du
+département de l'économie, de l'emploi et des affaires extérieures.
+3 Le délégué cantonal dirige l'organisation de l'approvisionnement économique du pays, en collaboration avec les services de l'administration cantonale ainsi que les communes qui
+sont engagés dans les processus de réglementation et de rationnement, en particulier :
+a) le service des automobiles et de la navigation;
+b) l'office cantonal de l'inspection du commerce;
+c) le service cantonal de l'énergie;
+d) les offices communaux d'approvisionnement économique du pays.
+4 En cas de besoin, le délégué cantonal requiert le concours d'autres services de l'administration cantonale.
+Art. 3 Compétences
+1 Les compétences de l'office cantonal sont notamment les suivantes :
+a) appliquer, à l'échelon cantonal, les mesures fédérales en matière d'approvisionnement économique du pays;
+b) coordonner et superviser l'activité des services de l'administration cantonale et des communes concernées par l'approvisionnement économique du pays;
+c) apporter son assistance aux responsables des offices communaux d'approvisionnement économique du pays;
+d) proposer au Conseil d'Etat les mesures propres à améliorer les conditions d'application des dispositions fédérales;
+e) renseigner les autorités et la population sur les mesures cantonales d'application en matière de réglementation et de rationnement.
+2 L'office cantonal participe aussi au dispositif prévu par le règlement sur l'organisation de l'intervention dans des situations exceptionnelles (dispositif Osiris), du 22 janvier 2003.
+
+Chapitre III Offices communaux d'approvisionnement économique du pays
+Art. 4 Organisation
+1 Les communes instituent un office communal pour l'approvisionnement économique du pays (ci-après : office communal).
+2 Elles désignent le responsable de l'office communal et son remplaçant.
+Art. 5 Compétences
+Les offices communaux appliquent à l'échelon communal les mesures fédérales en matière d'approvisionnement économique du pays, en particulier dans les domaines suivants :
+a) rationnement des denrées alimentaires;
+b) rationnement des huiles de chauffage.
+Art. 6 Charges de fonctionnement
+Les communes prévoient à leur budget annuel les charges de fonctionnement de leur office communal.
+
+Chapitre IV Dispositions particulières
+Art. 7 Renfort en personnel
+En cas de mise en œuvre des mesures de rationnement décrétées par l'autorité fédérale, les services concernés de l'administration cantonale ainsi que les communes donnent la
+priorité aux travaux qui en résultent. Le cas échéant, les effectifs en personnel sont renforcés.
+
+Chapitre V Dispositions finales et transitoires
+Art. 8 Entrée en vigueur
+Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d'avis officielle.
+
+RSG
+
+Intitulé
+
+G 3 02.02
+
+R d'application de la loi fédérale sur l'approvisionnement économique du pays
+
+Modification : néant
+
+Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+
+Date d'adoption
+17.11.2004
+
+Entrée en vigueur
+25.11.2004
