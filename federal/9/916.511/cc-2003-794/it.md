@@ -4,8 +4,8 @@ sr: "916.511"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/794"
 title: "Ordinanza dell'UFAG del 2 dicembre 2003 concernente i Paesi esentati dall'obbligo di dichiarazione in virtù dell'ordinanza sulle dichiarazioni agricole (Elenco dei Paesi ODAgr)"
 lang: "it"
-version: "2004-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/794/20040801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-794-20040801-it-pdf-a.pdf"
+version: "2004-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/794/20041101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-794-20041101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza dell’UFAG
 concernente i Paesi esentati dall’obbligo di dichiarazione
 in virtù dell’ordinanza sulle dichiarazioni agricole
 (Elenco dei Paesi ODAgr)
-del 2 dicembre 2003 (Stato 10 agosto 2004)
+del 2 dicembre 2003 (Stato 9 novembre 2004)
 
 L’Ufficio federale dell’agricoltura,
 visto l’articolo 7 capoverso 1 dell’ordinanza del 26 novembre 20031 sulle
@@ -181,7 +181,8 @@ selvaggina da allevamento biungulata
 Ormoni
 
 Aggiornato giusta il n. I delle O dell’UFAG del 1° giu. 2004 (RU 2004 2977), del 1° lug.
-2004 (RU 2004 3533) e del 29 lug. 2004 (RU 2004 3647).
+2004 (RU 2004 3533), del 29 lug. 2004 (RU 2004 3647) e del 29 ott. 2004 (RU 2004
+4547).
 
 916.511
 
@@ -309,6 +310,19 @@ Categoria di animali
 Divieto
 equiparabile per
 
+Islanda
+
+Regulations:
+539/2000;
+340/2001;
+509/2004
+
+Bovini, equini, ovini, Ormoni e ASAM
+caprini, suini, pollame
+domestico, conigli
+domestici, selvaggina da
+allevamento biungulata
+
 Namibia
 
 Regulations No. 219 an 220
@@ -381,6 +395,8 @@ Ormoni
 
 Thailandia
 
+4
+
 Notification of the Ministry of
 Agriculture 2539 (A.D. 1996)
 
@@ -393,27 +409,6 @@ conigli domestici,
 selvaggina da
 allevamento biungulata
 
-Uruguay
-
-Decree 915/988
-Decree 328/93
-
-Equini
-
-Decree 915/988
-
-Bovini, ovini, caprini, Ormoni
-suini, pollame
-domestico, conigli
-domestici, selvaggina da
-allevamento
-biungulata
-
-4
-
-Ormoni e
-ASAM
-
 916.511
 
 Paesi esentati dall’obbligo di dichiarazione
@@ -424,7 +419,27 @@ Base legale
 
 Categoria di animali
 
-USA
+Divieto
+equiparabile per
+
+Uruguay
+
+Decree 915/988
+Decree 328/93
+
+Equini
+
+Ormoni e
+ASAM
+
+Decree 915/988
+
+Bovini, ovini, caprini, Ormoni
+suini, pollame
+domestico, conigli
+domestici, selvaggina da
+allevamento
+biungulata
 
 Center for Veterinary Medicine,
 FDA «Green Book»;
@@ -437,9 +452,11 @@ conigli domestici,
 ASAM
 selvaggina da
 allevamento biungulata
+
+USA
+
 Suini,
 pollame domestico
-
 Zimbabwe
 
 Control of Goods (Livestock
@@ -447,9 +464,6 @@ Bovini, ovini, caprini,
 Hormones) Regulations 1988
 pollame domestico
 [Statutory instrument 24 of 1988]
-
-Divieto
-equiparabile per
 
 Ormoni
 Ormoni
@@ -460,44 +474,57 @@ Ormoni
 
 Agricoltura
 
-Allegato 2
+Allegato 23
 (art. 3)
 Paese
 
 Base legale
 
+Categoria di animali
+
+Divieto
+equiparabile per
+
 Austria
+Regolamento (CEE) 2092/91
+Galline domestiche
+Allevamento
 Belgio
+del Consiglio, del 24 giugno
+(Gallus domesticus) di in batteria
+Cipro
+1991 relativo al metodo di
+produzione biologica
 Danimarca
+produzione biologico di prodotti
+Estonia
+agricoli e all’indicazione
 Finlandia
+di tale metodo sui prodotti
 Francia
+agricoli e sulle derrate
 Germania
+alimentari
 Gran Bretagna
 Grecia
 Irlanda
 Italia
+Lettonia
+Lituania
 Lussemburgo
+Malta
 Paesi Bassi
+Polonia
 Portogallo
+Repubblica Ceca
+Slovacchia
+Slovenia
 Spagna
 Svezia
+Ungheria
 
-Regolamento (CEE) 2092/91
-Galline domestiche
-Allevamento
-del Consiglio, del 24 giugno
-(Gallus domesticus) di in batteria
-1991 relativo al metodo di
-produzione biologica
-produzione biologico di prodotti
-agricoli e all’indicazione
-di tale metodo sui prodotti
-agricoli e sulle derrate
-alimentari
+3
 
 6
 
-Categoria di animali
-
-Divieto equiparabile
-per
+Nuovo testo giusta il n. I dell'O dell'UFAG del 29 ott. 2004 (RU 2004 4547).
