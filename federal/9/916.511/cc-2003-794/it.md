@@ -4,8 +4,8 @@ sr: "916.511"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/794"
 title: "Ordinanza dell'UFAG del 2 dicembre 2003 concernente i Paesi esentati dall'obbligo di dichiarazione in virtù dell'ordinanza sulle dichiarazioni agricole (Elenco dei Paesi ODAgr)"
 lang: "it"
-version: "2004-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/794/20040601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-794-20040601-it-pdf-a.pdf"
+version: "2004-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/794/20040701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-794-20040701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza dell’UFAG
 concernente i Paesi esentati dall’obbligo di dichiarazione
 in virtù dell’ordinanza sulle dichiarazioni agricole
 (Elenco dei Paesi ODAgr)
-del 2 dicembre 2003 (Stato 22 giugno 2004)
+del 2 dicembre 2003 (Stato 27 luglio 2004)
 
 L’Ufficio federale dell’agricoltura,
 visto l’articolo 7 capoverso 1 dell’ordinanza del 26 novembre 20031 sulle
@@ -31,7 +31,8 @@ ASAM: antibiotici e altre sostanze antimicrobiche per aumentare le prestazioni d
 
 b.
 
-pollame domestico: polli da ingrasso, tacchini, faraone, oche, anatre, piccioni e quaglie da allevamento;
+pollame domestico: polli da ingrasso, tacchini, faraone, oche, anatre,
+piccioni e quaglie da allevamento;
 
 c.
 
@@ -102,14 +103,6 @@ faraone, oche, anatre,
 piccioni e quaglie da
 allevamento
 
-Australia
-
-Botswana
-
-2
-
-2
-
 Direttiva 96/22/CE del
 Consiglio, del 29 aprile 1996
 concernente il divieto
@@ -153,6 +146,18 @@ produzione biologica
 
 Ormoni e ASAM
 
+Argentina
+
+Risoluzione N. 447/2004
+
+Bovini, equini, ovini, Ormoni
+caprini, suini, pollame
+domestico, conigli
+domestici, selvaggina da
+allevamento biungulata
+
+Australia
+
 National Registration
 Authority (NRA)
 
@@ -160,23 +165,16 @@ Equini, ovini, caprini, Ormoni e ASAM
 conigli domestici,
 selvaggina da
 allevamento biungulata
-
-Statutory Instrument
-No. 103 of 1987
-
 Pollame domestico
 
-Ormoni
+2
 
-Bovini, equini,
-ovini, caprini, suini,
-pollame domestico,
-conigli domestici,
-selvaggina da allevamento biungulata
+2
 
 Ormoni
 
-Aggiormato giusta il n. I dell'O dell'UFAG del 1° giu. 2004 (RU 2004 2977).
+Aggiornato giusta il n. I delle O dell’UFAG del 1° giu. 2004 (RU 2004 2977) e del
+1° lug. 2004 (RU 2004 3533).
 
 916.511
 
@@ -190,6 +188,19 @@ Categoria di animali
 
 Divieto
 equiparabile per
+
+Botswana
+
+Statutory Instrument
+No. 103 of 1987
+
+Bovini, equini,
+ovini, caprini, suini,
+pollame domestico,
+conigli domestici,
+selvaggina da allevamento biungulata
+
+Ormoni
 
 Brasile
 
@@ -278,17 +289,6 @@ domestico, conigli
 domestici, selvaggina da
 allevamento biungulata
 
-Israele
-
-Control of goods and services
-order (Poultry treated with
-hormones or fed chemical
-substances), 5920–1959
-
-Pollame domestico
-
-Ormoni
-
 3
 
 916.511
@@ -303,6 +303,17 @@ Categoria di animali
 
 Divieto
 equiparabile per
+
+Israele
+
+Control of goods and services
+order (Poultry treated with
+hormones or fed chemical
+substances), 5920–1959
+
+Pollame domestico
+
+Ormoni
 
 Namibia
 
@@ -334,32 +345,19 @@ Paraguay
 
 Decree No 19.268/06/66
 
-Bovini, equini, ovini, Ormoni
-caprini, suini, pollame
-domestico, conigli
-domestici, selvaggina
-da allevamento
-biungulata
-
 Polonia
 
-Allegato alla pubblicazione
-del 30 dicembre 2000
-concernente i prodotti
-farmaceutici ed i materiali
-medici autorizzati per il
-foraggiamento degli animali
-in Polonia
+Allegato alla pubblicazione del Equini, caprini, faraone, Ormoni e ASAM
+30 dicembre 2000 concernente
+oche, anatre, piccioni,
+i prodotti farmaceutici ed i
+quaglie da allevamento,
+materiali medici autorizzati per selvaggina da
+il foraggiamento degli animali in allevamento biungulata
+Polonia
 
-Equini, caprini,
-faraone, oche, anatre,
-piccioni, quaglie
-da allevamento,
-selvaggina da
-allevamento
-biungulata
-
-Ormoni e ASAM
+Repubblica
+Ceca
 
 Art. 4 della legge sugli
 alimenti per gli animali
@@ -369,8 +367,6 @@ Bovini, ovini, suini,
 polli da ingrasso,
 tacchini da ingrasso,
 conigli domestici
-
-Ormoni
 
 Annex No. 14 to Decree
 No. 451/2000 Coll.
@@ -385,12 +381,18 @@ allevamento, selvaggina
 da allevamento
 biungulata
 
-Repubblica
-Ceca
-
 Act No. 242 from 29. July 2000
 
 4
+
+Bovini, equini, ovini, Ormoni
+caprini, suini, pollame
+domestico, conigli
+domestici, selvaggina
+da allevamento
+biungulata
+
+Ormoni
 
 Bovini, suini, polli
 da ingrasso, tacchini
