@@ -1,510 +1,416 @@
 ---
 jurisdiction: "VD"
 number: "915.91"
-title: "CONCORDAT concernant l'Ecole suisse d'ingénieurs en agriculture"
+title: "CONCORDAT concernant la Haute école suisse d'agronomie"
 lang: "fr"
-version: "1993-03-16"
-source: "https://www.lexfind.ch/tolv/93423/fr"
+version: "2001-10-29"
+source: "https://www.lexfind.ch/tolv/93428/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18578"
 format: "pdf"
 ---
 
-Adopté le 01.09.1964, entrée en vigueur le 24.09.1964 - Etat au 01.04.2004 (en vigueur)
+Adopté le 30.06.1964, entrée en vigueur le 24.09.1964 - Etat au 01.04.2004 (en vigueur)
 
 CONCORDAT
-concernant l'Ecole suisse d'ingénieurs en agriculture
-(C-ESIA)
+3
+concernant la Haute école suisse d'agronomie
+(C-HESA)
 
 915.91
 
-du 1 septembre 1964
+du 30 juin 1964
 
-Aux fins d'entretenir une Ecole suisse d'ingénieurs en agriculture (dénommée ci-après "Ecole d'ingénieurs en agriculture")
-destinée à former des cadres de l'agriculture du niveau tertiaire et à perfectionner leurs connaissances, les cantons concluent
-le concordat suivant :
-décrète
+Afin de gérer la Haute école suisse d'agronomie (dénommée ci-après : Haute école) comme Haute école spécialisée selon la
+loi fédérale sur les Hautes écoles spécialisées du 6 octobre 1995, les cantons et la Principauté de Liechtenstein concluent le
+concordat suivant :
 
 Art. 1
-Engagement des cantons
 1
-Les cantons s'engagent à créer et à entretenir un Technicum agricole pour une période indéterminée.
-2
 
-Le Technicum agricole a son siège à Zollikofen/Berne.
+Engagement des signataires
 
-Art. 2
-Buts et principes généraux 1, 2
-1
-L'Ecole d'ingénieurs en agriculture a pour but d'assurer:
-a. la formation d'ingénieurs capables d'assumer en agriculture et en économie laitière des fonctions supérieures
-n'exigeant pas d'études universitaires, cela sur le plan national et international;
-b. la formation continue des cadres;
-c. la collaboration à des projets de la recherche appliquée en agriculture et en économie laitière, au
-développement et au transfert de technologie pour autant que ces projets contribuent de manière essentielle à la
-réalisation des buts selon les lettres a et b.
-2
-
-Le Technicum agricole est bilingue (allemand-français) pour la partie générale et, dans la mesure du possible, si la
-fréquentation est suffisante, également pour la partie spécialisée.
 3
 
-Les études sont facilitées financièrement dans toute la mesure du possible, notamment par l'internat facultatif.
+Les cantons et la Principauté de Liechtenstein s'engagent à gérer la Haute école pour une période indéterminée.
+
+2
+
+La Haute école est une institution indépendante et autonome de droit public, disposant de sa propre personnalité juridique.
+Elle a son siège à Zollikofen/Berne.
+3
+
+La Haute école est affiliée à la Haute école spécialisée bernoise. Un contrat d'affiliation conclu avec le Conseil d'Etat du
+canton de Berne stipule les droits et les devoirs mutuels.
+Art. 2
+1
+
+Buts et principes généraux
+
+1, 2, 3
+
+Les buts de la Haute école sont les suivants :
+
+
+
+
+
+
+par des études orientées vers la pratique et conduisant à un diplôme, elle offre une formation pour des activités
+professionnelles dans la production primaire et dans l'économie alimentaire, activités exigeant la mise en œuvre
+de connaissances et de méthodes scientifiques ;
+elle complète les études conduisant au diplôme par une offre en manifestations de formation continue ;
+dans son rayon d'activité, elle procède à des travaux de recherche appliquée et de développement et fournit des
+prestations de service pour des tiers ;
+elle fournit des contributions notables à des réseaux de compétence nationaux et internationaux ;
+elle collabore avec d'autres institutions de formation et de recherche en Suisse et à l'étranger.
+
+2
+
+La Haute école est une institution plurilingue. Pendant la première année d'études, l'enseignement est en général donné
+aussi bien en allemand qu'en français, dans les semestres supérieurs en allemand, français ou anglais.
+3
+
+Les études sont facilitées financièrement dans toute la mesure du possible, notamment par un internat facultatif.
 
 4
 
-Les places du Technicum agricole sont réparties entre les cantons selon une clé de répartition (annexe I) tenant compte de
-la population rurale et de la surface agricole utile, abstraction faite des forêts et des pâturages. Les chiffres de la clé de
-répartition sont révisés tous les dix ans d'après les résultats des recensements les plus récents.
-5
-
-Le nombre des élèves étrangers ne doit normalement pas dépasser les 10 pour cent des places disponibles.
-
-6
-
-La réussite des examens finals donne le droit de porter le titre d'ingénieur ETS, agriculture ou économie laitière (ou un
-autre titre désigné par le Département fédéral de l'économie publique).
+Toute personne ayant fourni les prestations exigées par le règlement des examens est autorisée à porter un titre protégé
+selon l'article 5 de l'ordonnance du 11 septembre 1996 sur les Hautes écoles spécialisées.
 Art. 3
-Engagement particulier du canton de siège
-1
-Le canton de Berne, siège du Technicum agricole sous réserve de l'acceptation par le peuple, s'engage à:
-a. fournir une contribution de base aux frais de construction et d'installation de 2,5 millions de francs;
-b. mettre gratuitement à la disposition du Technicum agricole une parcelle de terrain d'une contenance de 400 a.
-au lieu-dit «Meielen», commune de Zollikofen, pour y construire le Technicum agricole et ses dépendances.
-Ladite parcelle, qui reste propriété du canton de Berne, sera grevée d'un droit de superficie de 99 ans en faveur
-du Technicum agricole;
-c. mettre gratuitement à la disposition du Technicum agricole, pour 99 ans, une parcelle de terrain de 83 a., au
-lieu-dit «Pistolenacker», commune de Zollikofen, comme place d'exercice pour le machinisme agricole;
-d. mettre gratuitement à la disposition du Technicum agricole, durant 99 ans, une superficie de terrain agricole de
-400 a. au plus sur le domaine de l'Ecole d'agriculture de la Rütti, commune de Zollikofen, pour y installer des
-essais culturaux conformes à une alternance rationnelle des cultures. Une fois les essais mis en valeur, les
-récoltes appartiennent à l'Ecole d'agriculture de la Rütti;
-e. mettre à la disposition du Technicum agricole, contre rétribution, le bétail, les machines, laboratoires et autres
-locaux des écoles de la Rütti (laiterie et agriculture), pour autant que leur enseignement ne soit pas gêné et
-d'entente avec les directeurs desdites écoles;
-f. aménager des voies d'accès carrossables et goudronnées jusqu'à la limite du territoire du Technicum agricole,
-pourvoir jusqu'à ladite limite à l'amenée de l'eau, de l'électricité, du téléphone, ainsi que, à partir de cette limite,
-à l'évacuation des eaux usées;
-g. exempter le Technicum agricole des impôts cantonaux et communaux.
-2
 
-En contrepartie, l'Ecole d'agriculture de la Rütti disposera gratuitement et selon entente avec le directeur de l'institution,
-des récoltes provenant des parcelles mentionnées sous lettres b et c ou de la partie des terrains non utilisés par le
-Technicum agricole.
+Conduite administrative
+
 3
 
-Le canton de Berne assume les fonctions et responsabilités de maître de l'oeuvre pour le compte de l'institution
-concordataire, en collaboration avec l'administration mentionnée à l'article 10.
+1
+
+La conduite de la Haute école s'oriente d'après les besoins de sa clientèle, et selon les principes de performance et
+d'efficience.
+2
+
+La Haute école est conduite au moyen d'un mandat de prestations du Conseil de concordat adressé au Conseil
+d'administration à l'attention de la Direction. Le Conseil de concordat est habilité à donner des mandats de prestations
+portant sur plusieurs années.
+3
+
+Le mandat de prestations structure les activités de l'école en sept secteurs partiels au plus, pour lesquels le Conseil de
+concordat définit séparément des directives concernant les prestations, l'efficience et le financement.
+Art. 4
+
+Conduite financière
+
+3
+
+1
+
+La Haute école est conduite selon des principes de l'économie d'entreprise. Elle dispose des instruments nécessaires à cette
+fin : une comptabilité d'entreprise accompagne la comptabilité financière usuelle et ses livres accessoires.
+2
+3
+
+La Haute école travaille avec un budget global, coordonné au mandat de prestations.
+
+La Direction établit, pour le Conseil d'administration et à l'adresse du Conseil de concordat, un budget annuel et un plan
+continu de développement et de financement.
 
 915.91
 
 C-Ecole suisse d'ingénieurs en agriculture
 
-Art. 4
-Frais de création et couverture financière
-1
-Les frais de création: construction, aménagement et équipement du Technicum agricole, d'un montant de 8,5 millions de
-francs, sont répartis ainsi qu'il suit:
-Francs
-- la Confédération suisse
-3 millions
-- le canton de Berne (contribution de base)
-2,5 millions
-- les cantons selon clé de répartition
-3 millions
-Total
-8,5 millions
-2
-
-La clé de répartition, annexée au présent concordat (annexe II), est fonction de :
-a. la population rurale en 1950;
-b. la surface agricole utilisée en 1955, sans les forêts ni les alpages;
-c. l'indice exprimant la capacité financière des cantons an 1961.
-
-3
-
-Une éventuelle augmentation des frais de création sera imputée aux cantons sur la base de la clé de répartition (2e al.). Un
-éventuel boni sera versé au compte des réserves immobilières (art. 6, 1er al., let. a).
 4
 
-La part d'un canton ne participant pas au présent concordat sera empruntée auprès d'une banque et garantie par une
-hypothèque grevant les biens-fonds du Technicum agricole. Ce prêt sera remboursé au fur et à mesure de l'adhésion des
-cantons et selon les modalités prévues à l'article 17, 1er alinéa.
-Art. 4bis
-Extension de l'école pour l'«Agriculture internationale» 2
-1
-Une nouvelle section «Agriculture internationale» est introduite. Les frais y relatifs pour les constructions et les
-installations, s'élevant à 7,98 millions de francs (indice du coût de construction août 1990), sont couverts comme il suit:
-– Confédération: au moins 35 pour cent des frais imputables;
-– Cantons: solde, selon clé de répartition (annexe III).
-Les frais d'exploitation sont couverts selon l'article 5.
-2
-
-La clef de répartition mentionnée au 1er alinéa tient compte de:
-– la population résidente 1988 avec poids double;
-– la surface agricole utile 1985 (sans forêts ni alpages) avec poids simple;
-– l'indice de la capacité financière 1990.
-
-3
-
-Une augmentation des frais d'investissement due au renchérissement, après déduction de la contribution fédérale, sera
-imputée aux cantons sur la base de la clé de répartition (1er al.).
-Art. 5
-Frais annuels et couverture financière
-1
-Les frais annuels englobent: les dépenses pour assurer la marche du Technicum agricole, ainsi que les contributions aux
-réserves mentionnées à l'article 6.
-2
-
-Les frais annuels sont couverts ainsi qu'il suit:
-a. Ecolage et pension;
-b. Subventions de la Confédération et participations des cantons;
-c. Contributions perçues lors de cours spéciaux, conférences et manifestations diverses;
-d. Solde actif de l'exercice précédent;
-e. Autres ressources éventuelles.
-
-3
-
-Pour couvrir partiellement les frais annuels du Technicum agricole, les cantons s'engagent à verser une contribution de
-1500 francs par an et par place. Cette quote-part est due quelle que soit la fréquentation des cours.
-4
-
-Les frais annuels nets, c'est-à-dire les frais, déduction faite des recettes mentionnées plus haut, sont répartis entre les
-cantons au prorata du nombre d'élèves domiciliés dans le canton (art. 26 CC). La quote-part est calculée sur le nombre de
-journées d'élèves participant à des cours d'une durée supérieure à six jours.
+La Haute école tient compte de la dépréciation continuelle des objets constituant la fortune immobilière et mobilière en
+procédant à des amortissements.
 5
 
-Les élèves étrangers payent une contribution supplémentaire.
+Un centième du chiffre d'affaires annuel est attribué aux réserves jusqu'à ce qu'elles atteignent 10% d'un chiffre d'affaires
+annuel. Le Conseil de concordat peut décider la constitution de réserves supplémentaires.
+6
 
-Art. 6
-Réserves et fonds 2
+Le Conseil d'administration peut mettre en réserve des boni provenant de la formation continue, de la recherche et des
+services, afin de financer des activités déficitaires ou de nouvelles activités de ces secteurs.
+Art. 4bis
+Art. 5
 1
-Dès l'entrée en vigueur du concordat, les réserves ci-après sont créées en un seul fonds:
-a. Réserve immobilière
-b. Cette réserve est affectée à l'entretien des immeubles. Elle est alimentée par une contribution annuelle de 1 pour
-cent de la valeur initiale des investissements en constructions, cette contribution faisant partie des frais annuels
-imputés selon l'article 5, ainsi que par d'autres ressources éventuelles.
-c. Réserve pour l'équipement
-d. Cette réserve est affectée au renouvellement de l'équipement scolaire, notamment du parc des machines et à
-l'amélioration des installations. Elle est alimentée ainsi qu'il suit:
-– par une contribution annuelle de 7 pour cent de la valeur initiale des investissements en machines et
-matériel scolaire, partie des frais annuels imputés selon l'article 5;
-– par des dons, legs et autres contributions de soutien, non attribués à des buts précis;
-– par d'autres ressources éventuelles.
+
+3
+
+…
+Engagement particulier du canton siège
+
+3
+
+L'engagement particulier du canton de Berne, siège de la Haute école, est constitué par :
+
+
+
+
+
+
+
+
+un montant de base de 2,5 millions de francs en contribution aux frais de construction et d'installation ;
+la mise à disposition gratuite d'une parcelle de terrain d’une superficie de 400 ares, au lieu dit "Meielen",
+commune de Zollikofen, pour y construire la Haute école et ses dépendances. Ladite parcelle, qui reste
+propriété du canton de Berne, est grevée d'un droit de superficie de 99 ans en faveur de la Haute école ;
+la mise à disposition gratuite, pour 99 ans, d'une parcelle de terrain de 83 ares, au lieu dit "Pistolenacker",
+commune de Zollikofen, comme place d'exercice pour la Haute école ;
+l'obligation de mettre gratuitement à la disposition de la Haute école, durant 99 ans, une superficie de terrain
+agricole de 400 ares au plus sur le domaine de l'Informa Rütti, commune de Zollikofen, pour y installer des
+essais culturaux dans le cadre de l'assolement normal. Une fois les essais mis en valeur, les récoltes
+appartiennent au domaine de l'Informa Rütti ;
+l'obligation de mettre à la disposition de la Haute école, contre rétribution, le bétail, les machines, laboratoires
+et autres locaux du Centre laitier et alimentaire Rütti et de l'Inforama Rütti, pour autant que leur enseignement
+ne soit pas gêné, et d'entente avec les directions desdites écoles ;
+l'exemption de la Haute école des impôts cantonaux et communaux.
+
 2
 
-Le Conseil de concordat peut créer d'autres réserves et fonds.
+En contrepartie, le domaine de l'Inforama Rütti dispose gratuitement, selon entente avec la Direction de la Haute école,
+des récoltes provenant des parcelles mentionnées sous les lettres b et c ou des surfaces non utilisées par la Haute école.
+Art. 6
+
+Investissements en bâtiments et couverture financière
+
+2, 3
+
+1
+
+Les frais nets d'éventuels investissements en bâtiments sont imputés aux cantons et à la Principauté de Liechtenstein sur la
+base du nombre moyen d'étudiants pendant les dix années précédant la décision d'investissement.
+Art. 7
+
+Frais d'exploitation et couverture financière
+
+3
+
+1
+
+Les cantons concordataires et la Principauté de Liechtenstein couvrent les frais d'exploitation, y compris les frais
+immobiliers et les frais courants d'investissement, au moyen d'un montant forfaitaire de prestations fixé à l'avance.
+2
+
+Le montant forfaitaire de prestations comprend un supplément de couverture des risques, de manière que puisse être
+constitué un capital propre servant à la compensation des déficits.
+3
+
+Le montant forfaitaire de prestations est fixé par le Conseil de concordat au moment où celui-ci statue sur le budget. Il
+tient compte du plan de développement et de financement de la Haute école ainsi que du renchérissement.
+4
+
+Le montant forfaitaire de prestations est imputé aux cantons et à la Principauté de Liechtenstein une fois par année selon
+le nombre d'étudiants (exprimé en jours de cours durant plus de six jours). Est déterminant le canton de domicile des
+étudiants tel qu'il est réglé dans l'article 5 de l'Accord intercantonal sur les HES du 4 juin 1998. Le montant forfaitaire peut
+être recouvré par des paiements partiels.
+Art. 8
+
+Cas particuliers
+
+3
+
+1
+
+Si un canton ou la Principauté de Liechtenstein se retirent du concordat, les étudiants qui y sont domiciliés paient, en plus
+des écolages et des émoluments usuels, le montant forfaitaire de prestations.
+2
+
+Si un canton ou la Principauté de Liechtenstein ne sont pas affiliés au concordat, ils sont invités à prendre à leur charge le
+montant forfaitaire de prestations dont les étudiants domiciliés sur leur territoire doivent s'acquitter, conformément à
+l'alinéa 1.
+Art. 9
+1
+
+Organes
+
+1, 2, 3
+
+Les organes du concordat sont :
+
+915.91
 
 Conventions (formation et recherche agricoles)
 
-915.91
+
+
+
 
-3
+le Conseil de concordat ;
+le Conseil d'administration ;
+la Commission de gestion.
 
-Les contributions annuelles, mentionnées au 1er alinéa, lettres a et b, sont calculées en fonction du coût des constructions
-et des machines, sur la base de l'indice de l'année 1961.
-4
-
-Les capitaux seront placés en valeurs pupillaires suisses. Leur produit sera ajouté aux réserves.
-
-5
-
-Le Conseil de concordat est autorisé à modifier les taux ci-dessus.
-
-Art. 7
-Cas particuliers
-1
-Les élèves domiciliés dans un canton qui ne participe pas au concordat ont à payer:
-a. leur part des frais annuels nets mentionnés au 4e alinéa de l'article 5;
-b. une contribution de base dont le montant est fixé par un règlement intérieur.
 2
 
-Les cantons, non parties au concordat, seront invités à prendre à leur charge la quote-part des frais imputés, selon le 1er
-alinéa, aux élèves domiciliés sur leur territoire.
-Art. 8
-Organes
-1
-Les organes du concordat sont:
-a. le Conseil de concordat;
-b. l'Administration;
-c. la Commission de gestion.
-2
-
-Les nominations sont faites pour quatre ans. Les membres sont rééligibles pour autant qu'ils n'ont pas atteint l'âge de 68
-ans au moment de la nomination.
-Art. 9
-Le Conseil de concordat 1, 2
-1
-Le Conseil se compose comme il suit:
-a. Cantons concordataires, chacun 1 membre
-b. Confédération: 2 membres
-c. EPF de Zurich, Division de l'agriculture: 1 membre
-d. Association suisse des ingénieurs agronomes et des ingénieurs en technologie alimentaire: 2 membres
-e. Association suisse des agro-ingénieurs ETS: 2 membres
-Un suppléant est désigné pour chaque membre. Les membres et leurs suppléants sont nommés par les organismes qui les
-délèguent.
-2
-
-Les attributions du Conseil sont les suivantes:
-– nommer le président, le vice-président et le secrétaire du Conseil,
-– nommer les membres de l'Administration,
-– nommer tous les deux ans un membre de la Commission de gestion et un suppléant représentant les cantons,
-– approuver les plans d'études, ainsi que le programme d'activité et le budget du Technicum agricole,
-– approuver le rapport d'activité du Technicum agricole et les comptes,
-– édicter les règlements intérieurs et fixer l'échelle des salaires,
-– délibérer sur tout autre objet inscrit valablement à l'ordre du jour.
-
-3
-
-Le Conseil se réunit en session ordinaire une fois l'an et en session extraordinaire à la demande du quart de ses membres
-ou à la requête de l'Administration. Les décisions sont prises à la majorité simple des membres présents.
-4
-
-Les convocations sont faites au moins trois semaines d'avance. Le Conseil ne peut prendre de décision que sur les objets
-portés à l'ordre du jour lors de la convocation.
+Les nominations des membres sont faites pour quatre ans. Les membres sont rééligibles, pour autant qu'ils n'aient pas
+atteint l'âge de 68 ans au moment de la nomination.
 Art. 10
-L'Administration de l'Ecole d'ingénieurs en agriculture 1, 2
 1
-L'Administration se compose comme il suit:
-a) Confédération
-1 membre
-b) Canton de domicile
-1 membre
-c) Autres cantons (dont un canton romand ou le Tessin)
-2 membres
-d) Association suisse des ingénieurs agronomes et des ingénieurs 1 membre
-en technologie alimentaire
-e) Association suisse des agro-ingénieurs ETS
-1 membre
-Les membres de l'Administration peuvent être choisis en dehors du Conseil de concordat. L'Administration se constitue
-elle-même.
-En règle générale, le directeur prend part aux séances de l'Administration avec voix consultative et avec le droit de faire
-des propositions.
-Un représentant de la Conférence des professeurs peut être invité à assister aux séances avec voix consultative.
+
+Le Conseil de concordat
+
+1, 2, 3
+
+Le Conseil de concordat se compose comme il suit :
+
+
+
+
+
+
+cantons concordataires et Principauté de Liechtenstein (chacun 1 membre) ;
+Confédération (2 membres) ;
+EPF de Zurich, Département d'agronomie et de technologie alimentaire (1 membre) ;
+Association suisse des ingénieurs agronomes et des ingénieurs en technologie alimentaire (2 membres) ;
+Association suisse des agro-ingénieurs ETS (2 membres).
+
+Un suppléant est désigné pour chaque membre. Les membres et leurs suppléants sont nommés par les instances et
+organismes qui les délèguent.
+2
+
+Les tâches du Conseil de concordat sont les suivantes :
+nommer le président ou la présidente, le vice-président ou la vice-présidente et le ou la secrétaire du Conseil de
+concordat ;
+nommer les membres du Conseil d'administration ;
+nommer tous les deux ans un membre de la Commission de gestion et un suppléant ou une suppléante
+représentant les cantons et la Principauté de Liechtenstein ;
+approuver le mandat de prestations, le budget global et le plan financier de la Haute école ;
+déterminer le montant forfaitaire de prestations ;
+statuer sur les investissements extra-budgétaires dépassant 100 000 francs ;
+approuver le rapport d'activité de la Haute école et les comptes ;
+édicter un règlement concernant l'engagement de personnel et les rémunérations ;
+décider l'introduction et l'abandon de filières d'études ;
+délibérer sur tout autre objet inscrit valablement à l'ordre du jour.
+
+3
+
+Le Conseil de concordat se réunit en session ordinaire une fois l'an et en session extraordinaire à la demande du quart de
+ses membres, ou à la requête du Conseil d'administration. Les décisions sont prises à la majorité simple des membres
+présents.
+4
+
+Les convocations sont envoyées au moins trois semaines à l'avance. Le Conseil de concordat ne peut prendre de décision
+que sur des objets portés à l'ordre du jour lors de la convocation.
+Art. 11
+1
+
+Le Conseil d'administration
+
+3
+
+Le Conseil d'administration se compose comme il suit :
+
+
+
+
+
+
+Confédération (1 membre) ;
+canton siège (1 membre) ;
+autres cantons et Principauté de Liechtenstein (un membre doit provenir d'un canton latin) (2 membres) ;
+représentation de l'économie (2 membres) ;
+Association suisse des agro-ingénieurs ETS (1 membre).
+
+Les membres du Conseil d'administration peuvent être choisis en dehors du Conseil de concordat. Le Conseil
+d'administration se constitue lui-même.
+2
+
+Les tâches du Conseil d'administration sont les suivantes :
+nommer le directeur ou la directrice, les vice-directeurs ou vice-directrices et les professeurs ;
+fixer les salaires dans le cadre des règlements en vigueur ;
+représenter la Haute école face à des tiers ;
+statuer sur la gestion financière selon l'article 4 alinéas 3 et 6 ;
+statuer sur les investissements extra-budgétaires jusqu'à 100 000 francs ;
+fixer le montant des paiements partiels ainsi que les dates auxquelles ils doivent être effectués, conformément
+aux articles 7 (alinéa 4) et 13 ;
+effectuer le controlling ;
+organiser et surveiller l'assurance de qualité ;
+préparer les séances du Conseil de concordat ;
 
 915.91
-2
 
 C-Ecole suisse d'ingénieurs en agriculture
 
-Les attributions de l'Administration sont notamment de:
-– nommer le directeur, le sous-directeur, les professeurs, les assistants et le personnel de l'Ecole d'ingénieurs en
-agriculture, établir les cahiers de charges et fixer les salaires dans le cadre des règlements en vigueur;
-– représenter l'école vis-à-vis de tiers;
-– gérer les fonds spéciaux;- statuer sur les dépenses budgétaires dépassant 10 000 francs;
-– statuer sur les dépenses extra-budgétaires jusqu'à 4 000 francs sous réserve de leur couverture financière;
-exercer la surveillance du fonctionnement de l'institution;
-– préparer les séances du Conseil de concordat;
-– se prononcer, en dernier ressort, sur les différends qui pourraient naître entre les membres du personnel de
-l'Ecole d'ingénieurs en agriculture;
-– s'acquitter des autres tâches fixées par les règlements internes.
-
-Art. 11
-La Commission de gestion
-1
-La Commission a pour attributions:
-– de vérifier les comptes,
-– d'examiner si la gestion du Technicum agricole est conforme aux décisions du Conseil ou de l'Administration,
-– de faire rapport au Conseil.
-2
-
-La Commission de gestion est composée ainsi qu'il suit:
-– Confédération: 1 membre,
-– Cantons: 2 membres et 2 suppléants.
-
-3
-
-Tous les deux ans, le plus ancien des membres représentant les cantons se retire et fait place au plus ancien suppléant. Les
-cantons représentés dans l'Administration ne peuvent faire partie de la Commission de gestion.
+édicter les règlements internes ;
+approuver les plans d'études ;
+s'acquitter des autres tâches fixées par le concordat et les règlements internes.
 Art. 12
-Relations de diverses institutions avec le Technicum agricole
 1
-Les relations entre le Technicum agricole et les institutions, cours et conférences qu'il peut être appelé à recevoir dans ses
-murs, font l'objet de règlements approuvés par l'Administration et par les organes compétents desdites institutions.
-2
 
-Les prestations du Technicum agricole doivent être rétribuées à des conditions fixées à l'avance. En principe, le
-Technicum agricole doit être dédommagé pour ses prestations.
+La Commission de gestion
+
 3
 
-L'Administration décide si des cours, réunions et manifestations diverses peuvent avoir lieu au Technicum agricole et en
-fixe les conditions.
-Art. 13
-Centrale intercantonale du matériel de l'enseignement agricole
-1
-La Centrale est logée gratuitement par le Technicum agricole. Elle est gérée par l'Association suisse des ingénieurs
-agronomes.
-Art. 14 2
+La Commission de gestion est composé comme il suit :
+Confédération (1 membre) ;
+cantons et Principauté de Liechtenstein (2 membres et 2 suppléants).
 
-…
+2
+
+Tous les deux ans, le plus ancien des membres représentant les cantons et la Principauté de Liechtenstein se retire et laisse
+sa place au suppléant le plus ancien. La représentation simultanée d'un canton ou de la Principauté de Liechtenstein dans le
+Conseil d'administration et dans la Commission de gestion est exclue.
+3
+
+Les tâches de la commission sont les suivantes :
+vérifier les comptes le Conseil d'administration peut conférer cette tâche entièrement ou partiellement à une
+institution externe ;
+examiner la gestion de sa propre initiative ou à la demande du Conseil de concordat ou du Conseil
+d'administration ;
+faire rapport au Conseil de concordat.
+
+Art. 13
+
+Centrale intercantonale des moyens d'enseignement agricole
+
+3
+
+1
+
+Le concordat met gratuitement à la disposition de la Centrale des moyens d'enseignement agricole les locaux nécessaires,
+dans les bâtiments de la Haute école. La centrale est gérée par l'Association suisse des ingénieurs agronomes et des
+ingénieurs en technologie alimentaire.
+2
+
+Les frais immobiliers occasionnés par la Centrale des moyens d'enseignement sont comptabilisés et imputés aux cantons
+séparément et selon la même clé de répartition que celle qui est appliquée pour le montant forfaitaire de prestations.
+Art. 14
+
+Adhésion et résiliation
+
+2, 3
+
+1
+
+Les cantons affiliés au concordat et la Principauté de Liechtenstein ont le droit de résilier leur affiliation pour la fin d'une
+année scolaire, en respectant un délai de résiliation de trois ans. Le capital versé n'est pas restitué.
+2
+
+Les demandes d'admission et de résiliation doivent être adressées au Conseil de concordat.
 
 Art. 15
-Cours internationaux
-1
-Le Technicum agricole peut être mis à contribution pour des cours internationaux organisés par la Confédération suisse ou
-sous ses auspices.
 Art. 16
-Versement des contributions cantonales 2
-1
-Les cantons participant au concordat s'engagent à verser:
-a. leur part aux frais de création (art. 4): après la validation légale de leur adhésion;
-b. le montant dû pour les places qui leur sont réservées (art. 5, 3e al.): au début de chaque année;
-c. leur part de frais annuels (art. 5, 4e al.): 40 pour cent au mois d'août de l'année précédente, 50 pour cent en
-janvier de l'année en cours et le solde lors de la présentation du décompte.
 Art. 17
-Adhésion et dénonciation 2
-1
-Les cantons qui entendent adhérer au concordat après son entrée en vigueur doivent verser leur part selon la clé de
-répartition, déduction faite de la moitié de leurs versements au titre de contribution aux frais de création selon l'article 7, 2e
-alinéa.
-2
+Art. 18
 
-Les cantons ayant adhéré au concordat ont le droit de s'en départir pour la fin d'une année scolaire, moyennant observation
-d'un délai de trois ans. Ils n'ont pas droit au remboursement du capital versé.
 3
 
-Les adhésions et les dénonciations seront notifiées au Conseil fédéral, à l'intention de la Conférence des directeurs
-cantonaux de l'agriculture, du Conseil de concordat et des cantons concordataires.
-Art. 18
-Entrée en vigueur 2
+2, 3
+
+2, 3
+
+…
+…
+…
+Entrée en vigueur
+
+2
+
 1
+
 Après approbation par le Conseil fédéral, le concordat entrera en vigueur dès sa publication dans le Recueil officiel des
 lois et ordonnances de la Confédération. Il sera valable aussitôt que les participations financières des cantons aux frais de
 création auront atteint la somme de 4 millions de francs.
-
-Tous les cantons sont parties au concordat:
-depuis le
-24 sept. 1964
-24 sept. 1964
-24 sept. 1964
-12 nov. 1966
-24 sept. 1964
-24 sept. 1964
-11 janv. 19731
-22 nov. 1967
-24 sept. 1964
-24 sept. 1964
-24 sept. 1964
-24 sept. 1964
-24 sept. 1964
-17 déc. 1965
-2 déc. 19712
-13 février 19813
-24 sept. 1964
-24 sept. 1964
-24 sept. 1964
-2 juillet 1965
-2 juillet 1965
-24 sept. 1964
-2 juillet 1965
-24 sept. 1964
-2 juillet 1965
-1er janvier 19804
-
-Zurich
-Berne
-Lucerne
-Uri
-Schwyz
-Unterwald-le-Haut
-Unterwald-le-Bas
-Glaris
-Zoug
-Fribourg
-Soleure
-Bâle-Ville
-Bâle-Campagne
-Schaffhouse
-Appenzell Rh.-Ext.
-Appenzell Rh.-Int.
-Saint-Gall
-Grisons
-Argovie
-Thurgovie
-Tessin
-Vaud
-Valais
-Neuchâtel
-Genève
-Jura
-2
-
-La Principauté de Liechtenstein peut adhérer au concordat avec les mêmes
-droits et devoirs que les cantons.
-
-1
-
-Ont adhéré à la version révisée du concordat1:
-Canton
-
-Date d'adhésion
-
-Canton
-
-Date d'adhésion
-
-ZH
-
-26.6.1991
-
-AR
-
-28.10.1991
-
-BE
-LU
-UR
-SZ
-OW
-NW
-GL
-ZG
-FR
-SO
-BS
-BL
-SH
-
-6.3.1991
-22.10.1991
-13.2.1991
-25.6.1991
-9.7.1991
-17.4.1991
-17.6.1991
-29.8.1991
-21.2.1991
-7.4.1992
-8.1.1992
-22.4.1991
-12 8.1991
-
-AI
-SG
-GR
-AG
-TG
-TI
-VD
-VS
-NE
-GE
-JU
-FL
-
-23.10.1990
-8.5.1991
-29.5.1991
-18.6.1991
-23.10.1991
-29.4.1992
-7.6.1991
-20.3.1991
-4.2.1991
-15.10.1992
-17.6.1992
-15.1.1991
-
-2
+Entrée en vigueur : 24.09.1964. Révision totale du concordat le 22 juin 2001 suite à la décision du Conseil fédéral
+d'accorder à l'Ecole suisse d'ingénieurs en agriculture le statut de Haute école spécialisée (HES).
 
 Annexe I2
 Clé de répartition pour les places réservées
@@ -671,7 +577,7 @@ Total
 1 500
 181 500
 
-3
+1
 
 Annexe II
 Clé de répartition (en 1 000 francs) des frais de construction et d'installation
@@ -735,7 +641,7 @@ GE
 70
 8 499
 
-4
+2
 
 Annexe III2
 Clé de répartition pour les frais d'investissement de la section «Agriculture
@@ -901,16 +807,16 @@ Total
 
 *Moyenne pondérée
 
-5
+3
 
-Tableau des modifications ( C-ESIA )
+Tableau des modifications ( C-HESA )
 
 915.91
 
 en vigueur
 Etat au 01.04.2004
 
-Concordat concernant l'Ecole suisse d'ingénieurs en agriculture (CESIA)
+Concordat concernant la Haute école suisse d'agronomie (C-HESA)
 EMPL :
 11.11.1963 pm 73
 
@@ -997,6 +903,9 @@ Annexe
 18
 
 Alinéa(s)
+
+En vigueur le
+
 1,3
 6
 
@@ -1006,7 +915,7 @@ Alinéa(s)
 2
 2
 
-En vigueur le
+915.91-03
 
 Etat
 Modification
@@ -1033,151 +942,94 @@ historique
 historique
 historique
 
+ev le 29.10.2001
+
+modif. en
+bloc le 22.06.2001
+
+Actes liés
+Art.
+Titre
+Préambule
+1
+2
+3
+4
+4bis
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+
+Alinéa(s)
+
+En vigueur le
+
+Etat
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Abrogation
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Abrogation
+Abrogation
+
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+
+17
+
+Abrogation
+
+historique
+
 915.91
 
-Tableau des commentaires (C-ESIA)
-
-en vigueur
+Tableau des commentaires (C-HESA)
 
 lien vers acte en vigueur
 
-Concordat concernant l'Ecole suisse d'ingénieurs en agriculture (C-ESIA)
-du 01.09.1964
+Concordat concernant la Haute école suisse d'agronomie (C-HESA)
+du 30.06.1964
 
-Tous les cantons sont parties au concordat:
-depuis le
-24 sept. 1964
-24 sept. 1964
-24 sept. 1964
-12 nov. 1966
-24 sept. 1964
-24 sept. 1964
-11 janv. 19731
-22 nov. 1967
-24 sept. 1964
-24 sept. 1964
-24 sept. 1964
-24 sept. 1964
-24 sept. 1964
-17 déc. 1965
-2 déc. 19712
-13 février 19813
-24 sept. 1964
-24 sept. 1964
-24 sept. 1964
-2 juillet 1965
-2 juillet 1965
-24 sept. 1964
-2 juillet 1965
-24 sept. 1964
-2 juillet 1965
-1er janvier 19804
-
-Zurich
-Berne
-Lucerne
-Uri
-Schwyz
-Unterwald-le-Haut
-Unterwald-le-Bas
-Glaris
-Zoug
-Fribourg
-Soleure
-Bâle-Ville
-Bâle-Campagne
-Schaffhouse
-Appenzell Rh.-Ext.
-Appenzell Rh.-Int.
-Saint-Gall
-Grisons
-Argovie
-Thurgovie
-Tessin
-Vaud
-Valais
-Neuchâtel
-Genève
-Jura
-2
-
-La Principauté de Liechtenstein peut adhérer au concordat avec les mêmes
-droits et devoirs que les cantons.
-
-1
-
-Ont adhéré à la version révisée du concordat1:
-Canton
-
-Date d'adhésion
-
-Canton
-
-Date d'adhésion
-
-ZH
-
-26.6.1991
-
-AR
-
-28.10.1991
-
-BE
-LU
-UR
-SZ
-OW
-NW
-GL
-ZG
-FR
-SO
-BS
-BL
-SH
-
-6.3.1991
-22.10.1991
-13.2.1991
-25.6.1991
-9.7.1991
-17.4.1991
-17.6.1991
-29.8.1991
-21.2.1991
-7.4.1992
-8.1.1992
-22.4.1991
-12 8.1991
-
-AI
-SG
-GR
-AG
-TG
-TI
-VD
-VS
-NE
-GE
-JU
-FL
-
-23.10.1990
-8.5.1991
-29.5.1991
-18.6.1991
-23.10.1991
-29.4.1992
-7.6.1991
-20.3.1991
-4.2.1991
-15.10.1992
-17.6.1992
-15.1.1991
-
-2
+en vigueur
 
 Annexe I2
 Clé de répartition pour les places réservées
@@ -1344,7 +1196,7 @@ Total
 1 500
 181 500
 
-3
+1
 
 Annexe II
 Clé de répartition (en 1 000 francs) des frais de construction et d'installation
@@ -1408,7 +1260,7 @@ GE
 70
 8 499
 
-4
+2
 
 Annexe III2
 Clé de répartition pour les frais d'investissement de la section «Agriculture
@@ -1574,4 +1426,4 @@ Total
 
 *Moyenne pondérée
 
-5
+3
