@@ -5,20 +5,19 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Ordinanza del 25 novembre 1998 sull'organizzazione del Governo e dell'Amministrazione (OLOGA)"
 short: "OLOGA"
 lang: "it"
-version: "1999-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/19990701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-19990701-it-pdf-a.pdf"
+version: "2000-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20000101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20000101-it-pdf-a.pdf"
 format: "pdf"
 ---
-
-172.010.1
-
-¶
 
 Ordinanza
 sull’organizzazione del Governo
 e dell’Amministrazione
+
+172.010.1
+
 (OLOGA)
-del 25 novembre 1998 (Stato 7 settembre 1999)
+del 25 novembre 1998 (Stato 22 febbraio 2000)
 
 Il Consiglio federale svizzero,
 visti gli articoli 24, 43 e 47 della legge sull’organizzazione del Governo e dell’Amministrazione1 (LOGA),
@@ -31,18 +30,17 @@ Dibattiti
 (art. 13, 16 cpv. 1 e 4, 17 LOGA)
 
 1 Le sedute del Consiglio federale si svolgono di massima una volta la settimana.
-2 Gli affari preponderanti o di rilevanza politica sono discussi e decisi singolarmente.
+2 Gli affari preponderanti o di rilevanza politica sono discussi e decisi singolar-
 
-Le questioni di ampia importanza possono essere trattate in sedute speciali.
-3 Se sono incontestati, gli altri affari possono essere evasi globalmente, senza dibattito
+mente. Le questioni di ampia importanza possono essere trattate in sedute speciali.
+3 Se sono incontestati, gli altri affari possono essere evasi globalmente, senza dibat-
 
-singolo, o sbrigati in procedura scritta. Sono fatte salve le decisioni presidenziali
+tito singolo, o sbrigati in procedura scritta. Sono fatte salve le decisioni presidenziali
 secondo l’articolo 26 capoverso 4 LOGA.
 4 Se le circostanze lo esigono e non vi è tempo per una seduta, il Consiglio federale
 
-può anche dibattere singoli affari secondo il capoverso 2 per scritto o con altri mezzi.
-Queste decisioni sono parificate a quelle delle sedute. Sono fatte salve le decisioni
-presidenziali secondo l’articolo 26 capoversi 1-3 LOGA.
+può anche dibattere singoli affari secondo il capoverso 2 per scritto o con altri
+mezzi. Queste decisioni sono parificate a quelle delle sedute. Sono fatte salve le decisioni presidenziali secondo l’articolo 26 capoversi 1-3 LOGA.
 5 Le decisioni vengono messe per scritto separatamente per ogni affare.
 
 Art. 2
@@ -94,15 +92,14 @@ Consultazione degli uffici
 1 Nella preparazione di proposte, l’ufficio responsabile invita le unità amministrative
 
 cointeressate a esprimere un parere entro un termine adeguato. In casi eccezionali
-debitamente motivati, si può rinunciare alla consultazione degli uffici o limitarla a una
-stretta cerchia di destinatari.
+debitamente motivati, si può rinunciare alla consultazione degli uffici o limitarla a
+una stretta cerchia di destinatari.
 2 Le divergenze vengono appianate nella misura del possibile nella consultazione
 
 degli uffici; il dipartimento responsabile riferisce in merito al Consiglio federale.
 3 Sono considerate cointeressate le unità amministrative che hanno un rapporto con
 
-l’affare dal profilo materiale o sono competenti per la valutazione di aspetti finanziari,
-giuridici o formali.
+l’affare dal profilo materiale o sono competenti per la valutazione di aspetti finanziari, giuridici o formali.
 Art. 5
 
 Procedura di corapporto
@@ -118,7 +115,7 @@ proposta definitiva per la procedura di corapporto.
 
 2
 
-Organizzazione del Governo e dell’Amministrazione – O
+Organizzazione del Governo e dell’Amministrazione - O
 
 172.010.1
 
@@ -149,10 +146,9 @@ gli uffici, nonché le loro ulteriori suddivisioni;
 
 e.
 
-le commissioni di autorità (senza le commissioni di ricorso secondo gli articoli
-71a-71d della legge federale sulla procedura amministrativa2, rispettivamente
-l’ordinanza del 3 febbraio 19933 concernente l’organizzazione e la procedura
-delle commissioni federali di ricorso e d’arbitrato), nonché altre unità amministrativamente aggregate;
+le commissioni di autorità (senza le commissioni di ricorso secondo gli articoli 71a-71d della legge federale sulla procedura amministrativa2, rispettivamente l’ordinanza del 3 febbraio 19933 concernente l’organizzazione e la
+procedura delle commissioni federali di ricorso e d’arbitrato), nonché altre
+unità amministrativamente aggregate;
 
 f.
 
@@ -202,14 +198,14 @@ L’Amministrazione federale decentralizzata
 
 1 Le unità amministrative dell’Amministrazione federale decentralizzata sono aggre-
 
-gate alla Cancelleria federale o al dipartimento che ha il più stretto legame con il loro
-campo di attività.
+gate alla Cancelleria federale o al dipartimento che ha il più stretto legame con il
+loro campo di attività.
 2 Di massima, le unità aggregate amministrativamente sono equiparate, per quanto
 
 concerne la gestione delle risorse, all’Amministrazione federale centrale; non sottostanno a istruzioni nell’adempimento dei loro compiti.
-3 Di massima, gli istituti e le aziende autonomi hanno una propria personalità giuridica
+3 Di massima, gli istituti e le aziende autonomi hanno una propria personalità giuri-
 
-e propri organi e costituiscono un’entità contabile distinta.
+dica e propri organi e costituiscono un’entità contabile distinta.
 
 Sezione 2: Partecipazione di terzi a compiti amministrativi
 (art. 2 cpv. 4 LOGA)
@@ -256,7 +252,7 @@ c.
 fornisce le sue prestazioni tenendo conto delle aspettative dei cittadini, in
 modo sostenibile, efficace e economico.
 
-Organizzazione del Governo e dell’Amministrazione – O
+Organizzazione del Governo e dell’Amministrazione - O
 
 Art. 12
 
@@ -282,8 +278,8 @@ adeguano tempestivamente le procedure e l’organizzazione ai nuovi bisogni;
 
 d.
 
-utilizzano il margine di manovra di cui dispongono, esercitano le loro competenze decisionali e permettono ai loro collaboratori di fare altrettanto nel loro
-campo;
+utilizzano il margine di manovra di cui dispongono, esercitano le loro competenze decisionali e permettono ai loro collaboratori di fare altrettanto nel
+loro campo;
 
 e.
 
@@ -293,9 +289,9 @@ f.
 
 garantiscono un’attività imperniata sui risultati e interdisciplinare.
 
-2 Per il resto, sono applicabili segnatamente la legislazione concernente il personale e
+2 Per il resto, sono applicabili segnatamente la legislazione concernente il personale
 
-il Concetto direttivo del Consiglio federale in materia di politica del personale.
+e il Concetto direttivo del Consiglio federale in materia di politica del personale.
 Art. 13
 
 Attribuzione di competenze ai vari livelli dell’Amministrazione
@@ -305,9 +301,9 @@ federale centrale
 1 La competenza decisionale secondo l’articolo 47 capoverso 1 LOGA è attribuita in
 
 funzione dell’importanza dell’affare.
-2 Di massima, l’attribuzione è effettuata all’unità presso cui è concentrata la necessaria
+2 Di massima, l’attribuzione è effettuata all’unità presso cui è concentrata la necessa-
 
-competenza politica e materiale. L’attribuzione a unità al di sotto del livello dell’ufficio è effettuata soltanto in casi eccezionali, debitamente motivati.
+ria competenza politica e materiale. L’attribuzione a unità al di sotto del livello dell’ufficio è effettuata soltanto in casi eccezionali, debitamente motivati.
 3 Eccezionalmente, un affare viene sottoposto all’unità superiore per decisione o per
 
 ottenere istruzioni se la sua importanza o la sua complessità particolare lo richiede.
@@ -357,9 +353,9 @@ Conferenza dei segretari generali
 
 tribuisce a un’attività amministrativa previdente, efficace e coerente. Può far capo a
 terzi o ad altri servizi.
-2 Coopera alla pianificazione, alla preparazione e al disbrigo degli affari del Consiglio
+2 Coopera alla pianificazione, alla preparazione e al disbrigo degli affari del Consi-
 
-federale, nonché all’appianamento delle divergenze.
+glio federale, nonché all’appianamento delle divergenze.
 
 Sezione 3: Pianificazione e supervisione
 Art. 17
@@ -367,14 +363,16 @@ Art. 17
 Pianificazione
 (art. 6 cpv. 1, 25 cpv. 2 lett. a, 32 lett. a, 36 cpv. 1, 51, 52 LOGA)
 
-1 Il Consiglio federale stabilisce le priorità, gli obiettivi e i mezzi delle pianificazioni.
+1 Il Consiglio federale stabilisce le priorità, gli obiettivi e i mezzi delle pianifica-
+
+zioni.
 2 Le pianificazioni del Consiglio federale constano di:
 
 a.
 
 pianificazioni globali che comprendono tutti gli ambiti della politica della
-Confederazione; ne fanno parte le linee direttive della politica di governo secondo l’articolo 18 e gli obiettivi annui del Consiglio federale secondo l’articolo 19 come pianificazioni materiali, nonché le pianificazioni finanziarie previste dalla legge federale sulle finanze della Confederazione4 e dalla relativa
-ordinanza dell’11 giugno 19905;
+Confederazione; ne fanno parte le linee direttive della politica di governo secondo l’articolo 18 e gli obiettivi annui del Consiglio federale secondo l’articolo 19 come pianificazioni materiali, nonché le pianificazioni finanziarie
+previste dalla legge federale sulle finanze della Confederazione4 e dalla relativa ordinanza dell’11 giugno 1990 5;
 
 b.
 
@@ -384,9 +382,9 @@ c.
 
 se necessario, ulteriori pianificazioni.
 
-3 Le pianificazioni materiali e le pianificazioni finanziarie vengono armonizzate nella
+3 Le pianificazioni materiali e le pianificazioni finanziarie vengono armonizzate nel-
 
-misura del possibile dal punto di vista temporale e materiale. Le singole sfere di
+la misura del possibile dal punto di vista temporale e materiale. Le singole sfere di
 competenza sono raggruppate in ambiti politici.
 
 4
@@ -397,14 +395,13 @@ competenza sono raggruppate in ambiti politici.
 RS 611.0
 RS 611.01
 
-Organizzazione del Governo e dell’Amministrazione – O
+Organizzazione del Governo e dell’Amministrazione - O
 
 172.010.1
 
 4 La Cancelleria federale prepara i piani materiali secondo il capoverso 2 lettera a.
 
-L’Amministrazione federale delle finanze prepara il preventivo e il piano finanziario.
-A tal fine, collaborano con i dipartimenti.
+L’Amministrazione federale delle finanze prepara il preventivo e il piano finanziario. A tal fine, collaborano con i dipartimenti.
 5 Per le unità amministrative subordinate sono vincolanti le pianificazioni del Con-
 
 siglio federale, rispettivamente dei Dipartimenti.
@@ -414,7 +411,6 @@ Linee direttive della politica di Governo
 (art. 45bis LRC6)
 
 1 Le linee direttive della politica di Governo danno un orientamento politico globale
-
 per l’attività governativa nella legislatura.
 2 Fanno un bilancio della legislatura trascorsa.
 3 Stabiliscono gli obiettivi, i risultati perseguiti, nonché i provvedimenti prioritari e
@@ -428,13 +424,12 @@ Obiettivi annui del Consiglio federale
 
 1 Gli obiettivi annui del Consiglio federale definiscono le linee fondamentali dell’at-
 
-tività governativa per l’anno successivo, determinano gli obiettivi e i provvedimenti e
-designano gli affari da licenziare a destinazione delle Camere federali.
-2 Gli obiettivi annui costituiscono la base per la pianificazione degli affari del Con-
-
-siglio federale secondo l’articolo 2, per la supervisione secondo l’articolo 21, per la
+tività governativa per l’anno successivo, determinano gli obiettivi e i provvedimenti
+e designano gli affari da licenziare a destinazione delle Camere federali.
+2 Gli obiettivi annui costituiscono la base per la pianificazione degli affari del Consiglio federale secondo l’articolo 2, per la supervisione secondo l’articolo 21, per la
 vigilanza secondo la sezione 5, nonché per la presentazione del rapporto annuo di
-gestione secondo l’articolo 45 della legge sui rapporti fra i Consigli7 (LRC).
+gestione secondo l’articolo 45 della legge sui rapporti fra i Consigli 7 (LRC).
+
 Art. 20
 
 Obiettivi annui dei dipartimenti e della Cancelleria federale
@@ -445,7 +440,7 @@ Obiettivi annui dei dipartimenti e della Cancelleria federale
 pianificazioni del Consiglio federale e glieli sottopongono per conoscenza.
 2 Riferiscono sulla loro attività nel quadro della presentazione del rapporto annuo di
 
-gestione del Consiglio federale in virtù dell’articolo 45 LRC8.
+gestione del Consiglio federale in virtù dell’articolo 45 LRC 8.
 Art. 21
 
 Supervisione
@@ -455,8 +450,8 @@ Supervisione
 continuativamente sui processi di conseguimento degli obiettivi a tutti i livelli.
 2 Nella sua attività di supervisione, il Consiglio federale è assistito dalla Cancelleria
 
-federale e dal Dipartimento federale delle finanze. A tal fine, la Cancelleria federale e
-il Dipartimento federale delle finanze collaborano con i dipartimenti.
+federale e dal Dipartimento federale delle finanze. A tal fine, la Cancelleria federale
+e il Dipartimento federale delle finanze collaborano con i dipartimenti.
 
 6
 7
@@ -500,17 +495,16 @@ Art. 23
 l’informazione dell’Assemblea federale, dei Cantoni e del pubblico su decisioni, intenzioni e provvedimenti del Consiglio federale. Provvede alla necessaria pianificazione ed elabora i principi per una politica di comunicazione del Consiglio federale.
 2 I dipartimenti e la Cancelleria federale sono responsabili dell’informazione e della
 
-comunicazione interna ed esterna relativa ai loro affari. Vi provvedono tenendo conto
-del contesto globale della politica di comunicazione del Consiglio federale. Regolano
-i compiti d’informazione delle unità loro subordinate.
-3 La Cancelleria federale è competente per il coordinamento dell’informazione e della
+comunicazione interna ed esterna relativa ai loro affari. Vi provvedono tenendo
+conto del contesto globale della politica di comunicazione del Consiglio federale.
+Regolano i compiti d’informazione delle unità loro subordinate.
+3 La Cancelleria federale è competente per il coordinamento dell’informazione e
 
-comunicazione in collaborazione con la Conferenza dei servizi d’informazione della
-Confederazione e a questo scopo può emanare istruzioni.
+della comunicazione in collaborazione con la Conferenza dei servizi d’informazione
+della Confederazione e a questo scopo può emanare istruzioni.
 4 In caso di necessità, il Consiglio federale può centralizzare l’informazione e la co-
 
-municazione presso il presidente della Confederazione, presso la Cancelleria federale,
-presso un dipartimento o presso un altro ente designato. L’ente designato ha
+municazione presso il presidente della Confederazione, presso la Cancelleria federale, presso un dipartimento o presso un altro ente designato. L’ente designato ha
 corrispondenti competenze di emanare istruzioni.
 
 Sezione 5: Vigilanza
@@ -525,18 +519,16 @@ garantiscono l’adempimento dei compiti costituzionali e legali.
 
 8
 
-Organizzazione del Governo e dell’Amministrazione – O
+Organizzazione del Governo e dell’Amministrazione - O
 
 172.010.1
 
-2 La vigilanza sull’Amministrazione federale centrale è globale. È retta dai principi di
+2 La vigilanza sull’Amministrazione federale centrale è globale. È retta dai principi
 
-cui negli articoli 11 e 12.
+di cui negli articoli 11 e 12.
 3 La vigilanza sull’Amministrazione federale decentralizzata, nonché sull’organizza-
 
-zione e sulle persone conformemente all’articolo 2 capoverso 4 LOGA è disciplinata,
-quanto all’oggetto, all’estensione e ai principi, dalla legislazione speciale e rispetta il
-corrispondente grado di autonomia.
+zione e sulle persone conformemente all’articolo 2 capoverso 4 LOGA è disciplinata, quanto all’oggetto, all’estensione e ai principi, dalla legislazione speciale e rispetta il corrispondente grado di autonomia.
 Art. 25
 
 Controllo
@@ -560,9 +552,9 @@ Art. 26
 Controllo da parte del Consiglio federale
 (art. 8 cpv. 3 e 4, 25 cpv. 2 lett. c e d, 32 lett. e LOGA)
 
-1 Nell’esercizio dei compiti legali di controllo, il Consiglio federale, il presidente della
+1 Nell’esercizio dei compiti legali di controllo, il Consiglio federale, il presidente
 
-Confederazione e il cancelliere della Confederazione sono assistiti, soprattutto
+della Confederazione e il cancelliere della Confederazione sono assistiti, soprattutto
 nell’ambito interdipartimentale, dal Servizio di controllo amministrativo del Consiglio federale (CCF).
 2 I mandati al CCF di procedere a inchieste vengono conferiti dal Consiglio federale
 
@@ -582,8 +574,7 @@ necessità e della conformità ai principi degli articoli 11 e 12; provvedono af
 vengano prese le corrispondenti misure di adeguamento e di rinuncia.
 2 Per il controllo dei compiti essenziali della Confederazione, la Cancelleria federale
 
-sottopone un programma per approvazione al Consiglio federale in base alle proposte
-dei dipartimenti. Sui risultati del controllo fa un rapporto riassuntivo al Consiglio
+sottopone un programma per approvazione al Consiglio federale in base alle proposte dei dipartimenti. Sui risultati del controllo fa un rapporto riassuntivo al Consiglio
 federale.
 3 Il CCF sviluppa la procedura per il controllo dei compiti della Confederazione e
 
@@ -598,8 +589,8 @@ Organizzazione dell’Amministrazione federale
 
 4 Il CCF procede a controlli di compiti federali interdipartimentali, in collaborazione
 
-con le unità amministrative, sempreché, a norma di legge, non sia competente un altro
-servizio.
+con le unità amministrative, sempreché, a norma di legge, non sia competente un
+altro servizio.
 
 Capitolo 4: Disposizioni finali
 Sezione 1: Altre disposizioni d’esecuzione
@@ -613,8 +604,7 @@ Il Consiglio federale emana un’ordinanza sull’organizzazione di ogni diparti
 della Cancelleria federale. Vi disciplina in particolare:
 a.
 
-gli obiettivi, i principi e le competenze dei dipartimenti, rispettivamente della
-Cancelleria federale;
+gli obiettivi, i principi e le competenze dei dipartimenti, rispettivamente della Cancelleria federale;
 
 b.
 
@@ -622,9 +612,8 @@ gli obiettivi, i compiti e le competenze dei gruppi e degli uffici;
 
 c.
 
-l’attribuzione delle unità dell’Amministrazione decentralizzata, nonché, nella
-misura in cui non siano disciplinati in altro modo, i loro obiettivi, compiti e
-competenze.
+l’attribuzione delle unità dell’Amministrazione decentralizzata, nonché, nella misura in cui non siano disciplinati in altro modo, i loro obiettivi, compiti
+e competenze.
 
 Art. 29
 
@@ -640,8 +629,7 @@ i principi di direzione del dipartimento, rispettivamente della Cancelleria fede
 
 b.
 
-i principi d’organizzazione del dipartimento, rispettivamente della Cancelleria
-federale, nella misura in cui non siano disciplinati da altre prescrizioni;
+i principi d’organizzazione del dipartimento, rispettivamente della Cancelleria federale, nella misura in cui non siano disciplinati da altre prescrizioni;
 
 c.
 
@@ -663,21 +651,21 @@ timenti o la Cancelleria federale provvedono con istruzioni e documenti ausiliar
 buon funzionamento dell’Amministrazione.
 2 Le istruzioni e i documenti ausiliari disciplinano segnatamente:
 
-a.
-
 10
 
+a.
+
 la preparazione degli affari del Consiglio federale;
-
-Organizzazione del Governo e dell’Amministrazione – O
-
-172.010.1
 
 b.
 
 il regolamento interno della Conferenza dei segretari generali;
 
+Organizzazione del Governo e dell’Amministrazione - O
+
 c.
+
+172.010.1
 
 la struttura di messaggi e rapporti del Consiglio federale alle Camere federali;
 
@@ -692,7 +680,7 @@ i principi dell’attribuzione delle competenze al livello adeguato;
 f.
 
 la procedura legislativa preliminare, nella misura in cui non sia disciplinata
-nell’ordinanza del 17 giugno 19919 sulla procedura di consultazione;
+nell’ordinanza del 17 giugno 1991 9 sulla procedura di consultazione;
 
 g.
 
@@ -724,7 +712,7 @@ le abilitazioni del presidente della Confederazione in applicazione dell’artic
 m. il coordinamento dell’informazione e della comunicazione.
 
 Sezione 2:
-Autorizzazioni secondo l’articolo 271 numero 1 del Codice penale10
+Autorizzazioni secondo l’articolo 271 numero 1 del Codice penale 10
 Art. 31
 1 Nel loro ambito, i dipartimenti e la Cancelleria federale decidono in merito alle au-
 
@@ -733,9 +721,9 @@ conto di uno Stato estero.
 2 Casi di importanza fondamentale, politica o di altro genere vanno sottoposti al
 
 Consiglio federale.
-3 Tutte le decisioni vanno comunicate alla Cancelleria federale, al Ministero pubblico
+3 Tutte le decisioni vanno comunicate alla Cancelleria federale, al Ministero pub-
 
-della Confederazione e ai dipartimenti cointeressati.
+blico della Confederazione e ai dipartimenti cointeressati.
 
 9
 10
@@ -779,9 +767,9 @@ c.
 le unità GEMAP tengono un conto dei costi e delle prestazioni, definiscono
 prodotti e gruppi di prodotti nonché indicatori delle prestazioni.
 
-2 Il Consiglio federale determina nel mandato di prestazioni se le prestazioni a favore
+2 Il Consiglio federale determina nel mandato di prestazioni se le prestazioni a fa-
 
-di altre unità amministrative sono conteggiate pro forma o effettivamente.
+vore di altre unità amministrative sono conteggiate pro forma o effettivamente.
 3 Le unità GEMAP possono concludere speciali accordi tra di loro o con altre unità
 
 amministrative. Le controversie risultanti da questi accordi vengono appianate dal
@@ -802,7 +790,7 @@ alla Cancelleria federale di accordare l’autorizzazione prevista dall’artico
 FF 1984 I 1136
 [RU 1971 1053]
 
-Organizzazione del Governo e dell’Amministrazione – O
+Organizzazione del Governo e dell’Amministrazione - O
 
 172.010.1
 
@@ -852,9 +840,14 @@ Servetschs da parlament
 
 14
 
-Aggiornato giusta l'art. 17 cpv. 4 dell'O del 14 giu. 1999 (RS 172.216.1).
+Aggiornato giusta l’art. 17 cpv. 4 dell’O del 14 giu. 1999 (RS 172.216.1), il n. 2 dell’all.
+all'O del 6 dic. 1999 sull’organizzazione del Dipartimento federale dell’ambiente, dei
+trasporti, dell’energia e delle comunicazioni (RS 172.217.1), il n. II 5 dell'all. all'O del 17
+nov. 1999 sull'organizzazione del Dipartimento federale di giustizia e polizia, in vigore
+dal 1° gen. 2000 (RS 172.213.1) e l'art. 18 cpv. 3 dell'O del 13 dic. 1999
+sull'organizzaizone del DDPS (RS 172.214.1).
 
-Organizzazione del Governo e dell’Amministrazione – O
+Organizzazione del Governo e dell’Amministrazione - O
 
 172.010.1
 
@@ -940,7 +933,7 @@ Uffizi federal d’assicuranza militara
 
 16
 
-Organizzazione del Governo e dell’Amministrazione – O
+Organizzazione del Governo e dell’Amministrazione - O
 
 172.010.1
 
@@ -1000,19 +993,15 @@ Bundesamt für Justiz
 Office fédéral de la justice
 Uffizi federal da guistia
 Ufficio federale di polizia
-Bundesamt für Polizeiwesen
+Bundesamt für Polizei
 Office fédéral de la police
 Uffizi federal da polizia
 Ufficio federale degli stranieri
 Bundesamt für Ausländerfragen
 Office fédéral des étrangers
 Uffizi federal per esters
-Ministero pubblico della Confederazione
-Bundesanwaltschaft
-Ministère public de la Confédération
-Procura publica federala
 Ufficio federale delle assicurazioni private
-Bundesamt für Privatversicherungswesen
+Bundesamt für Privatversicherungen
 Office fédéral des assurances privées
 Uffizi federal d’assicuranzas privatas
 Ufficio federale della pianificazione del territorio
@@ -1028,13 +1017,17 @@ Bundesamt für Flüchtlinge
 Office fédéral des réfugiés
 Uffizi federal per fugitivs
 
+2. Unità dell’Amministrazione federale decentralizzata:
+Ministero pubblico della Confederazione
+Bundesanwaltschaft
+Ministère public de la Confédération
 18
 
-Organizzazione del Governo e dell’Amministrazione – O
+Organizzazione del Governo e dell’Amministrazione - O
 
 172.010.1
 
-2. Unità dell’Amministrazione federale decentralizzata:
+Procura publica federala
 Istituto svizzero di diritto comparato
 Schweizerisches Institut für Rechtsvergleichung
 Institut suisse de droit comparé
@@ -1096,7 +1089,7 @@ Gruppa d'operaziuns dal stab general
 
 20
 
-Organizzazione del Governo e dell’Amministrazione – O
+Organizzazione del Governo e dell’Amministrazione - O
 
 172.010.1
 
@@ -1116,14 +1109,17 @@ Gruppo della sanità di Stato maggiore generale
 Untergruppe Sanität des Generalstabes
 Groupe des affaires sanitaires de l’état-major général
 Gruppa da sanitad dal stab general
-Stato maggiore dell’istruzione operativa
-Stab Operative Schulung
-Etat-major de l’instruction opérative
-Stab d’instrucziun operativa
+Gruppo della dottrina e dell’istruzione operativa
+Untergruppe Doktrin und Operative Schulung
+Groupe de la doctrine et de l’instruction opérative
+Gruppa da doctrina e d'instrucziun operativa
 Gruppo promovimento della pace e cooperazione per la sicurezza
-Untergruppe Friedensförderung und Sicherheitskooperation des Generalstabes
-Groupe de la promotion de la paix et de la coopération en matière de sécurité
-Gruppa da promoziun da la pasch e cooperaziun da segirezza dal stab general
+Untergruppe Friedensförderung und Sicherheitskooperation des
+Generalstabes
+Groupe de la promotion de la paix et de la coopération en matière de
+sécurité
+Gruppa da promoziun da la pasch e cooperaziun da segirezza dal stab
+general
 Forze terrestri
 Heer
 Forces terrestres
@@ -1150,11 +1146,11 @@ Organizzazione dell’Amministrazione federale
 Gruppo del personale insegnante delle Forze terrestri
 Untergruppe Lehrpersonal des Heeres
 Groupe du personnel enseignant des Forces terrestres
-Gruppa dal persunal d'instrucziun da truppas terrestras
-Comando delle scuole di stato maggiore e per comandanti
-Kommando der Stabs-und Kommandantenschulen
-Commandement des écoles d’état-major et de commandants
-Commando da las scolas da stab e per cumandants
+Gruppa dal persunal d’instrucziun da truppas terrestras
+Comando del Centro d’istruzione dell’esercito di Lucerna
+Kommando Armee-Ausbildungszentrum Luzern
+Commandement du Centre d’instruction de l’armée à Lucerne
+Commando dal center d'instrucziun da l'armada a Lucerna
 Ufficio federale delle truppe da combattimento
 Bundesamt für Kampftruppen
 Office fédéral des armes de combat
@@ -1189,14 +1185,15 @@ Groupement de l’armement
 Gruppa d'armament
 Amministrazione centrale dell’aggruppamento dell’armamento
 Zentralverwaltung der Gruppe Rüstung
+Administration centrale du groupement de l’armement
+Administraziun centrala da la gruppa d'armament
+
 22
 
-Organizzazione del Governo e dell’Amministrazione – O
+Organizzazione del Governo e dell’Amministrazione - O
 
 172.010.1
 
-Administration centrale du groupement de l’armement
-Administraziun centrala da la gruppa d'armament
 Ufficio federale dell’aeronautica militare e dei sistemi di condotta
 Bundesamt für Luftwaffen- und Führungssysteme
 Office fédéral des systèmes d’armes des Forces aériennes et des systèmes de
@@ -1264,7 +1261,7 @@ Administraziun federala d’alcohol
 
 24
 
-Organizzazione del Governo e dell’Amministrazione – O
+Organizzazione del Governo e dell’Amministrazione - O
 
 172.010.1
 
@@ -1304,14 +1301,10 @@ Sorveglianza dei prezzi
 Preisüberwachung
 Surveillance des prix
 Surveglianza da pretschs
-Ufficio federale dell’economia esterna
-Bundesamt für Aussenwirtschaft
-Office fédéral des affaires économiques extérieures
-Uffizi federal d’economia exteriura
-Ufficio federale dello sviluppo economico e del lavoro
-Bundesamt für Wirtschaft und Arbeit
-Office fédéral du développement économique et de l’emploi
-Uffizi federal dal svilup economic e da la lavur
+Segretariato di Stato dell’economia
+Staatssekretariat für Wirtschaft
+Secrétariat d’Etat à l’économie
+Secretariat da stadi per l'economia
 Ufficio federale della formazione professionale e della tecnologia
 Bundesamt für Berufsbildung und Technologie
 Office fédéral de la formation professionnelle et de la technologie
@@ -1333,23 +1326,16 @@ Bundesamt für Wohnungswesen
 Office fédéral du logement
 Uffizi federal d’abitaziuns
 
-26
-
-Organizzazione del Governo e dell’Amministrazione – O
-
-172.010.1
-
 2. Unità dell’Amministrazione federale decentralizzata:
 Commissione della concorrenza
 Wettbewerbskommission
 Commission de la concurrence
 Cummissiun da concurrenza
+26
 
-27
+Organizzazione del Governo e dell’Amministrazione - O
 
 172.010.1
-
-Organizzazione dell’Amministrazione federale
 
 Dipartimento federale dell’ambiente, dei trasporti, dell’energia
 e delle comunicazioni
@@ -1371,10 +1357,10 @@ Ufficio federale dell’aviazione civile
 Bundesamt für Zivilluftfahrt
 Office fédéral de l’aviation civile
 Uffizi federal d’aviatica civila
-Ufficio federale dell’economia delle acque
-Bundesamt für Wasserwirtschaft
-Office fédéral de l’économie des eaux
-Uffizi federal d’economia d’aua
+Ufficio federale delle acque e della geologia
+Bundesamt für Wasser und Geologie
+Office fédéral des eaux et de la géologie
+Uffizi federal per aua e geologia
 Ufficio federale dell’energia
 Bundesamt für Energie
 Office fédéral de l’énergie
@@ -1392,22 +1378,35 @@ Bundesamt für Umwelt, Wald und Landschaft
 Office fédéral de l’environnement, des forêts et du paysage
 Uffizi federal d’ambient, guaud e cuntrada
 
-28
-
-Organizzazione del Governo e dell’Amministrazione – O
+27
 
 172.010.1
 
+Organizzazione dell’Amministrazione federale
+
 2. Unità dell’Amministrazione federale decentralizzata:
+Ufficio d’inchiesta sugli infortuni aeronautici e Ufficio d’inchiesta sugli
+infortuni ferroviari
+Büro für Flugunfalluntersuchungen und Büro für
+Eisenbahnunfalluntersuchungen
+Bureau d’enquête sur les accidents d’aviation et Bureau d’enquête sur les
+accidents ferroviaires
+Biro per examinar accidents d'aviun e biro per examinar accidents da viafier
+Autorità indipendente di ricorso in materia radiotelevisiva
+Unabhängige Beschwerdeinstanz für Radio und Fernsehen
+Autorité indépendante d’examen des plaintes en matière de radio-télévison
+Autoritad independenta da recurs en dumondas da radio e televisiun
+Commissione federale sugli infortuni aeronautici
+Eidgenössische Flugunfallkommission
+Commission fédérale sur les accidents d’aviation
+Cumissiun federala davart accidents d'aviun
 Commissione federale delle comunicazioni
 Eidgenössische Kommunikationskommission
 Commission fédérale de la communication
 Cumissiun federala da communicaziun
+Commissione d’arbitrato in materia ferroviaria
+Schiedskommission im Eisenbahnverkehr
+Commission d’arbitrage dans le domaine des chemins de fer
+Commissiun da cumpromiss per il traffic da viafer
 
-29
-
-172.010.1
-
-30
-
-Organizzazione dell’Amministrazione federale
+28
