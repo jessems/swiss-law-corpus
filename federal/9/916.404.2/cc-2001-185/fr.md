@@ -4,15 +4,15 @@ sr: "916.404.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/185"
 title: "Ordonnance du 28 mars 2001 concernant les émoluments liés au trafic des animaux"
 lang: "fr"
-version: "2001-04-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/185/20010415/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-185-20010415-fr-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/185/20030101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-185-20030101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 916.404.2
 Ordonnance
 concernant les émoluments liés au trafic des animaux
-du 28 mars 2001 (Etat le 15 mai 2001)
+du 28 mars 2001 (Etat le 24 décembre 2002)
 
 Le Conseil fédéral suisse,
 vu l’art. 15b de la loi du 1er juillet 1966 sur les épizooties1,
@@ -21,48 +21,69 @@ Art. 1
 
 Objet
 
-La présente ordonnance régit les émoluments perçus auprès des détenteurs
+1 La
+
+présente ordonnance régit les émoluments perçus auprès des détenteurs
 d’animaux pour l’identification et l’enregistrement des animaux à onglons et pour
 l’enregistrement du trafic des animaux dans la banque de données centrale.
-Art. 2
+2 Elle n’est pas applicable aux prestations de la banque de données centrale par les-
+
+quelles des résultats sont confiés à des tiers pour une exploitation commerciale. De
+telles prestations font l’objet d’une rétribution convenue selon le principe de la couverture totale des coûts et aux conditions du marché.2
+Art. 23
 
 Perception des émoluments
 
-1 Les émoluments sont perçus sur les marques auriculaires selon les tarifs figurant en
+1 Les émoluments sont perçus sur les marques auriculaires et en outre, pour les ani-
 
-annexe.
-2 Les frais d’expédition sont facturés séparément.
-3 L’exploitant de la banque de données sur le trafic des animaux (exploitant) au sens
-de l’art. 4 de l’ordonnance du 18 août 1999 concernant la banque de données sur le
-trafic des animaux2 est chargé par l’Office vétérinaire fédéral de facturer les émoluments aux détenteurs d’animaux.
+maux de l’espèce bovine, sur la base des annonces d’abattages, selon les tarifs figurant en annexe.
+2 Un émolument de traitement est perçu pour:
 
-Art. 3
+a.
 
-Voies de droit
+les annonces manquantes, faites en retard ou lacunaires;
 
-1 Quiconque conteste la facture peut exiger dans les 30 jours que l’Office vétérinaire
+b.
 
-fédéral rende une décision d’émolument.
-2 La décision d’émolument peut être déférée dans les 30 jours à la Commission de
+les rappels des factures non payées.
 
-recours du Département fédéral de l’économie.
-3 Pour le reste, les dispositions de la procédure administrative fédérale sont applica-
-
-bles.
+3 Les frais d’expédition des marques auriculaires sont facturés séparément.
+4 L’exploitant de la banque de données centrale (exploitant) au sens de l’art. 4 de
+l’ordonnance du 18 août 1999 concernant la banque de données sur le trafic des
+animaux4 facture les émoluments aux détenteurs d’animaux sur mandat de l’Office
+fédéral de l’agriculture.
 
 RO 2001 1349
 1
 RS 916.40
 2
+Introduit par le ch. I de l’O du 20 nov. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 4323).
+3
+Nouvelle teneur selon le ch. I de l’O du 20 nov. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 4323).
+4
 RS 916.404
 
 1
 
 916.404.2
 
-Art. 4
+Art. 3
 
 Agriculture
+
+Voies de droit
+
+1 Quiconque conteste la facture peut, dans un délai de 30 jours, demander à l’Office
+
+fédéral de l’agriculture de rendre une décision d’émolument.5
+2 La décision d’émolument peut être déférée dans les 30 jours à la Commission de
+recours du Département fédéral de l’économie.
+3 Pour le reste, les dispositions de la procédure administrative fédérale sont applica-
+
+bles.
+Art. 4
 
 Echéance de l’émolument
 
@@ -97,12 +118,27 @@ Art. 7
 Modification du droit en vigueur
 
 L’ordonnance du 18 août 1999 concernant la banque de données sur le trafic des
-animaux3 est modifiée comme suit:
+animaux6 est modifiée comme suit:
 Art. 2, al. 1, let. m, et al. 3, let. b
 ...
 Art. 7
 ...
+
+5
+6
+
+2
+
+Nouvelle teneur selon le ch. I de l’O du 20 nov. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 4323).
+RS 916.404. Les dispositions mentionnées ci-dessous sont insérées dans ladite
+ordonnance.
+
+Trafic des animaux. Emoluments
+
 Art. 8
+
+916.404.2
 
 Entrée en vigueur
 
@@ -110,16 +146,11 @@ La présente ordonnance entre en vigueur le 15 avril 2001.
 
 3
 
-2
-
-RS 916.404. Les dispositions mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-
 916.404.2
 
-Trafic des animaux. Emoluments
+Agriculture
 
-Annexe
+Annexe7
 (art. 2)
 
 Emoluments liés au trafic des animaux
@@ -130,7 +161,7 @@ a.
 
 pour les animaux de l’espèce bovine y compris les buffles
 
-3.––*
+5.––*
 
 b.
 
@@ -159,6 +190,8 @@ a.
 
 3 semaines
 
+2.50
+
 b.
 
 3 jours
@@ -173,30 +206,36 @@ c.
 
 3. Remplacement de marques auriculaires
 perdues, par pièce
+
+2.50
+
+3bis. Emolument par bovin abattu
+
+2.–
+
+3ter. Emolument de traitement prévu à l’art. 2, al. 2
+
 4. Forfait pour la facturation,
 frais de port en sus selon le tarif postal
 5. Emoluments pour les renseignements visés
 à l’art. 7 de l’ordonnance du 18 août 1999
-concernant la banque de données sur le trafic des
-animaux4
+concernant la banque de données sur le trafic
+des animaux8
 
-2.50
-
-2.50
+selon le temps consacré,
+à un tarif de 75 francs
+l’heure au maximum
 1.50
 
 selon le temps consacré
 
 * Double marque auriculaire
 
+7
+8
+
 4
 
+Mise à jour selon le ch. II de l'O du 20 nov. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 4323).
 RS 916.404
-
-3
-
-916.404.2
-
-4
-
-Agriculture
