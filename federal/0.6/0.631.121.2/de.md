@@ -1,0 +1,1709 @@
+---
+jurisdiction: "CH"
+sr: "0.631.121.2"
+eli: "https://fedlex.data.admin.ch/eli/cc/1953/42_42_42"
+title: "Konvention vom 15. Dezember 1950 betreffend die Gründung eines Rates für die Zusammenarbeit auf dem Gebiete des Zollwesens (mit Anhang und Prot.)"
+lang: "de"
+version: "2003-10-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1953/42_42_42/20031002/de/pdf-a/fedlex-data-admin-ch-eli-cc-1953-42_42_42-20031002-de-pdf-a.pdf"
+format: "pdf"
+---
+
+Übersetzung1
+
+0.631.121.2
+
+Konvention
+betreffend die Gründung eines Rates
+für die Zusammenarbeit auf dem Gebiete des Zollwesens
+Abgeschlossen in Brüssel am 15. Dezember 1950
+Von der Bundesversammlung genehmigt am 18. Juni 19522
+Schweizerische Beitrittsurkunde hinterlegt am 19. Dezember 1952
+In Kraft getreten für die Schweiz am 19. Dezember 1952
+
+(Stand am 10. Februar 2004)
+
+Die Signatarstaaten vorliegender Konvention,
+in Erwägung, dass es zweckmässig sei, in ihren Zollsystemen eine höchstmögliche
+Übereinstimmung und Einheitlichkeit herbeizuführen und insbesondere die mit der
+Entwicklung und Verbesserung der Zolltechnik im Zusammenhang stehenden Fragen und die diesbezügliche Gesetzgebung zu untersuchen,
+in der Überzeugung, dass es im Interesse des internationalen Handels liegt, die
+zwischenstaatliche Zusammenarbeit auf diesem Gebiet sowohl in Bezug auf die
+wirtschaftlichen Faktoren als auch auf das damit verbundene Zollverfahren zu fördern,
+haben beschlossen:
+Art. I
+Es wird ein Rat für die Zusammenarbeit auf dem Gebiete des Zollwesens, in der
+Folge «Zollrat» genannt, geschaffen.
+Art. II
+a. –
+
+Mitglieder des Zollrates sind:
+(i) die Vertragsparteien der vorliegenden Konvention;
+(ii) die Regierung jedes in seinen Aussenhandelsbeziehungen autonomen
+Zollgebietes, wenn sie durch die Vertragspartei vorgeschlagen wird, die
+für das betreffende Gebiet hinsichtlich seiner diplomatischen Beziehungen verantwortlich ist, und sofern ihre Zulassung als selbständiges Mitglied vom Zollrat genehmigt worden ist.
+
+b. –
+
+Die Regierung eines Zollgebietes, die gemäss Paragraph a (ii) selbständiges
+Mitglied des Zollrates ist, verliert ihre Mitgliedschaft im Zollrat, wenn ihr
+der Rücktritt durch die Vertragspartei mitgeteilt wird, welche für dieses Gebiet hinsichtlich seiner diplomatischen Beziehungen verantwortlich ist.
+
+AS 1953 42; BBl 1952 I 525
+Der französische Originaltext findet sich unter der gleichen Nummer in der französischen
+Ausgabe dieser Sammlung.
+2
+AS 1953 41
+1
+
+1
+
+0.631.121.2
+
+Zollordnung im allgemeinen
+
+c. –
+
+Jedes Mitglied des Zollrates ernennt einen Delegierten und einen oder mehrere Suppleanten, die seine Vertretung im Zollrat übernehmen. Diesem Delegierten können Berater beigegeben werden.
+
+d. –
+
+Der Zollrat kann Vertreter von Nicht-Mitgliedstaaten oder internationalen
+Körperschaften als Beobachter zulassen.
+
+Art. III
+Dem Zollrat sind folgende Aufgaben übertragen:
+a. –
+
+alle Fragen der Zusammenarbeit auf dem Gebiete des Zollwesens zu untersuchen, die die Vertragsparteien gemäss den allgemeinen Zielen vorliegender Konvention zu fördern übereingekommen sind;
+
+b.–
+
+die technischen Belange der Zollsysteme, sowie die sich darauf beziehenden wirtschaftlichen Fragen zu prüfen, mit dem Zwecke, den Mitgliedern
+praktische Vorschläge zu machen und so die höchstmögliche Übereinstimmung und Einheitlichkeit zu erreichen;
+
+c. –
+
+Vertragsentwürfe und Zusatzanträge zu Übereinkommen auszuarbeiten,
+sowie deren Annahme den in Betracht kommenden Regierungen zu empfehlen;
+
+d. –
+
+Empfehlungen zu unterbreiten, um eine einheitliche Auslegung und Anwendung der Abkommen sicherzustellen, die als Ergebnis seiner Arbeiten abgeschlossen werden, sowie den durch die Studiengruppe für die Europäische
+Zollunion ausgearbeiteten Konventionen über das Zolltarifschema für die
+Einreihung der Waren in die Zolltarife3 und über den Zollwert4; zu diesem
+Zwecke nimmt er die Aufgaben wahr, die ihm durch die Bestimmungen der
+erwähnten Konventionen ausdrücklich übertragen werden;
+
+e. –
+
+in seiner Eigenschaft als Vermittlungsorgan Empfehlungen zu unterbreiten
+zwecks Beilegung etwaiger Meinungsverschiedenheiten, die bei Auslegung
+und Anwendung der in Paragraph d erwähnten Konventionen auftreten
+könnten, entsprechend den Bestimmungen dieser Konventionen; die beteiligten Parteien können im voraus vereinbaren, dass sie Empfehlungen des Zollrates als verbindlich anerkennen;
+
+f. –
+
+die Bekanntgabe von Auskünften über die Zollgesetzgebung und das Zollverfahren sicherzustellen;
+
+g. –
+
+den beteiligten Regierungen von Amtes wegen oder auf Antrag hin Auskünfte oder Gutachten über jene Zollfragen zu übermitteln, die sich innerhalb des
+Rahmens der allgemeinen Zweckbestimmungen der vorliegenden Konvention bewegen, und diesbezügliche Empfehlungen zu unterbreiten;
+
+h. –
+
+mit den andern zwischenstaatlichen Organisationen in Fragen zusammenzuarbeiten, die in seine Zuständigkeit fallen.
+
+3
+
+4
+
+2
+
+AS 1960 295. Die Schweiz hat dieses Abk. mit Wirkung per 31. Dez. 1988 gekündigt (AS
+1988 1299). Siehe heute das Internationale Übereink. vom 14. Juni 1983 über das Harmonisierte System zur Bezeichnung und Codierung der Waren (SR 0.632.11).
+Die Schweiz ist dieser Vereinbarung nicht beigetreten.
+
+Gründung eines Rates für die Zusammenarbeit
+auf dem Gebiet des Zollwesens
+
+0.631.121.2
+
+Art. IV
+Die Mitglieder des Zollrates sind gehalten, diesem auf Verlangen hin alle Auskünfte
+und Unterlagen zur Verfügung zu halten, welche zur Erledigung seiner Aufgabe
+notwendig sind; kein Mitglied des Zollrates ist jedoch zu vertraulichen Mitteilungen
+verpflichtet, deren Bekanntgabe der Anwendung des Gesetzes hinderlich wäre, mit
+dem öffentlichen Interesse nicht in Einklang stände oder den berechtigten Handelsinteressen der öffentlichen oder privaten Unternehmen abträglich sein würde.
+Art. V
+Der Zollrat wird von einem ständigen Technischen Komitee und einem Generalsekretär unterstützt.
+Art. VI
+a. –
+
+Der Zollrat wählt alljährlich aus seiner Mitte seinen Präsidenten und wenigstens zwei Vizepräsidenten;
+
+b. –
+
+er erstellt ein Geschäftsreglement, für dessen Annahmen das Zweidrittelsmehr seiner Mitglieder erforderlich ist;
+
+c. –
+
+er bestellt entsprechend der «Konvention über das Zolltarifschema für die
+Einreihung der Waren in die Zolltarife»5 ein «Komitee für die Nomenklatur», sowie gemäss der «Konvention über den Zollwert»6 ein «Komitee für
+den Zollwert». Er kann überdies beliebig weitere Komitees bestellen, die er
+zur praktischen Verwirklichung der in Artikel II d genannten Konventionen,
+oder für jede andere in seine Zuständigkeit fallende Sachfrage, zu errichten
+als notwendig erachtet;
+
+d. –
+
+er umschreibt den Aufgabenkreis des ständigen Technischen Komitees und
+die Vollmachten, die er ihm abtritt;
+
+e. –
+
+er genehmigt das jährliche Budget, überwacht die Ausgaben und gibt dem
+Generalsekretariat die nötigen Weisungen hinsichtlich seines Finanzgebarens.
+
+Art. VII
+a. –
+
+Als Sitz des Zollrates wird Brüssel bestimmt;
+
+b.–
+
+der Zollrat, das Ständige Technische Komitee und die durch den Zollrat
+bestellten Komitees können auch an einem andern Orte als dem Sitz des
+Zollrates tagen, sofern der Zollrat dies bestimmt;
+
+5
+
+6
+
+AS 1960 295. Die Schweiz hat dieses Abk. mit Wirkung per 31. Dez. 1988 gekündigt (AS
+1988 1299). Siehe heute das Internationale Übereink. vom 14. Juni 1983 über das Harmonisierte System zur Bezeichnung und Codierung der Waren (SR 0.632.11).
+Die Schweiz ist dieser Vereinbarung nicht beigetreten.
+
+3
+
+0.631.121.2
+c. –
+
+Zollordnung im allgemeinen
+
+der Zollrat tritt mindestens zweimal jährlich zusammen; seine erste Zusammenkunft hat spätestens drei Monate nach Inkrafttreten der vorliegenden
+Konvention stattzufinden.
+
+Art. VIII
+a. –
+
+Jedes Mitglied des Zollrates verfügt über eine Stimme; kein Mitglied kann
+jedoch an Abstimmungen über Fragen teilnehmen, welche die Auslegung
+und die Anwendung der geltenden, in Artikel III d erwähnten Konventionen
+betreffen, sofern diese in Hinsicht auf es selbst nicht anwendbar sind, sowie
+auch nicht über Zusatzanträge, welche diese Konventionen betreffen;
+
+b. –
+
+unter Vorbehalt von Artikel VI b werden die Beschlüsse des Zollrates mit
+dem Zweidrittelsmehr der anwesenden stimmberechtigten Mitglieder gefasst. Der Zollrat kann rechtsgültig eine Frage nur entscheiden, wenn mehr
+als die Hälfte der Mitglieder vertreten sind, die in dieser Frage das Stimmrecht besitzen.
+
+Art. IX
+a. –
+
+Der Zollrat stellt mit den Vereinten Nationen, mit ihren Haupt- und Hilfsorganen und ihren Sonderinstitutionen sowie mit allen andern zwischenstaatlichen Organen alle Beziehungen her, welche geeignet sind, eine Zusammenarbeit in der Verfolgung ihrer besonderen Aufgaben zu gewährleisten;
+
+b. –
+
+der Zollrat kann Abkommen abschliessen, die geeignet sind, die Beratungen
+und die Zusammenarbeit mit jenen nichtstaatlichen Organisationen zu erleichtern, die an Fragen, welche in seine Zuständigkeit fallen, interessiert
+sind.
+
+Art. X
+a. –
+
+Das Ständige Technische Komitee besteht aus Vertretern der Mitgliedstaaten
+des Rates. Jeder Mitgliedstaat des Zollrates kann einen Delegierten und einen oder mehrere Suppleanten zu seiner Vertretung im Zollrat ernennen.
+Die Vertreter sollen in zolltechnischen Fragen spezialisierte Beamte sein. Sie
+können durch Experten assistiert sein;
+
+b. –
+
+das Ständige Technische Komitee tritt mindestens viermal jährlich zusammen.
+
+Art. XI
+a. –
+
+Der Zollrat ernennt einen Generalsekretär und einen Adjunkten des Generalsekretärs und bestimmt deren Befugnisse, Pflichten, Anstellungsbedingungen und die Dauer ihrer Amtstätigkeit;
+
+b. –
+
+der Generalsekretär ernennt das Verwaltungspersonal des Generalsekretariates. Die Personalbestände und das Beamtenstatut bedürfen der Genehmigung
+des Zollrates.
+
+4
+
+Gründung eines Rates für die Zusammenarbeit
+auf dem Gebiet des Zollwesens
+
+0.631.121.2
+
+Art. XII
+a. –
+
+Jeder Mitgliedstaat des Zollrates übernimmt die Auslagen seiner eigenen
+Vertretung im Zollrat, im Ständigen Technischen Komitee und in den durch
+den Zollrat bestellten Komitees;
+
+b. –
+
+die Auslagen des Zollrates gehen zu Lasten von seinen Mitgliedstaaten und
+werden gemäss einem vom Zollrat festgelegten Schlüssel auf sie verteilt;
+
+c. –
+
+der Zollrat kann das Stimmrecht jedem Mitgliedstaat entziehen, der seine
+finanziellen Verpflichtungen innerhalb einer Frist von drei Monaten, nachdem ihm die Höhe seines Beitrages mitgeteilt worden ist, nicht erfüllt hat;
+
+d. –
+
+jeder Mitgliedstaat des Zollrates ist verpflichtet, den vollen Jahresanteil an
+den Ausgaben des Rechnungsjahres zu bezahlen, in dessen Verlauf er Mitglied des Zollrates wurde, wie auch für das Jahr, in dessen Verlauf sein
+Rücktritt wirksam wird.
+
+Art. XIII
+a. –
+
+Der Zollrat steht auf dem Territorium aller seiner Mitgliedstaaten im Genusse der für die Ausübung seiner Amtsgeschäfte notwendigen Rechtsfähigkeit,
+gemäss der im Anhang der vorliegenden Konvention enthaltenen Umschreibung;
+
+b. –
+
+der Zollrat, die Vertreter seiner Mitgliedstaaten, die Berater und Experten,
+welche zu deren Unterstützung bestimmt sind und die Beamten des Zollrates
+geniessen die im besagten Anhang festgelegten Privilegien und Immunitäten;
+
+c. –
+
+der Anhang bildet einen integrierenden Bestandteil der vorliegenden Konvention und jeder Hinweis auf die Konvention findet auch auf ihn Anwendung.
+
+Art. XIV
+Die Vertragsparteien anerkennen die Bestimmungen des Protokolls über die Studiengruppe für die Europäische Zollunion, das gleichen Datums wie die vorliegende
+Konvention zur Unterzeichnung in Brüssel aufliegt. Bei der Festlegung des in Artikel XII b erwähnten Schlüssels für die Beiträge wird der Zollrat die Mitwirkung
+seiner Mitglieder in der Studiengruppe berücksichtigen.
+Art. XV
+Die vorliegende Konvention liegt bis zum 31. März 1951 zur Unterzeichnung auf.
+Art. XVI
+a. –
+
+Die vorliegende Konvention bedarf der Ratifizierung;
+
+5
+
+0.631.121.2
+b. –
+
+Zollordnung im allgemeinen
+
+die Ratifikationsurkunden sind beim Belgischen Ministerium für auswärtige
+Angelegenheiten zu hinterlegen, welches die Deponierung allen Signatarund Beitrittsstaaten, sowie dem Generalsekretär zur Kenntnis bringen wird.
+
+Art. XVII
+a. –
+
+Die vorliegende Konvention tritt in Kraft, sobald sieben Signatarstaaten ihre
+Ratifikationsurkunden hinterlegt haben werden;
+
+b. –
+
+für jeden Signatarstaat, der seine Ratifikationsurkunde später hinterlegt, tritt
+die Konvention mit dem Datum der Hinterlegung dieser Ratifikationsurkunde in Kraft.
+
+Art. XVIII
+a. –
+
+Die Regierung jedes Nicht-Signatarstaates der vorliegenden Konvention
+kann dieser ab 1. April 1951 beitreten;
+
+b. –
+
+die Beitrittsurkunden sind beim Belgischen Ministerium für auswärtige
+Angelegenheiten zu hinterlegen, welches die Deponierung allen Signatarund Beitrittsstaaten sowie dein Generalsekretär zur Kenntnis bringen wird;
+
+c. –
+
+die vorliegende Konvention tritt für jeden Beitrittsstaat mit Datum der Hinterlegung der Beitrittsurkunden in Kraft, jedoch nicht vor ihrem Inkrafttreten
+(der Konvention selbst) gemäss der Bestimmung in Artikel XVII a.
+
+Art. XIX
+Die vorliegende Konvention ist auf unbeschränkte Dauer abgeschlossen, aber jede
+Vertragspartei kann sie fünf Jahre nach dem in Artikel XVII a festgelegten Inkrafttreten jederzeit kündigen. Die Kündigung wird wirksam mit Ablauf eines Jahres
+nach dem Eingang der Mitteilung der Kündigung an das Belgische Ministerium für
+auswärtige Angelegenheiten; dieses wird alle Signatar- und Beitrittsstaaten sowie
+den Generalsekretär von dem Eingang der Kündigungsanzeige in Kenntnis setzen.
+Art. XX
+a. –
+
+Der Zollrat kann den Vertragsparteien Änderungen der vorliegenden Konvention empfehlen;
+
+b. –
+
+jede Vertragspartei, die einer Änderung zustimmt, wird deren Annahme
+schriftlich dem Belgischen Ministerium für auswärtige Angelegenheiten mitteilen; dieses wird den Empfang dieser Annahmeanzeige allen Signatar- und
+Beitrittsstaaten sowie dem Generalsekretär zur Kenntnis bringen;
+
+c. –
+
+eine Änderung tritt drei Monate nach Eingang der Zustimmungserklärungen
+aller Vertragsparteien beim Belgischen Ministerium für auswärtige Angelegenheiten in Kraft. Sobald alle Vertragsparteien einer Änderung zugestimmt
+haben, wird das Belgische Ministerium für auswärtige Angelegenheiten alle
+Signatar- und Beitrittsstaaten sowie den Generalsekretär hiervon in Kenntnis
+
+6
+
+Gründung eines Rates für die Zusammenarbeit
+auf dem Gebiet des Zollwesens
+
+0.631.121.2
+
+setzen, indem es ihnen gleichzeitig das Datum des Inkrafttretens der Änderung bekannt gibt;
+d. –
+
+nach Inkrafttreten einer Änderung kann keine Regierung die vorliegende
+Konvention ratifizieren, ohne auch die Änderung anzuerkennen.
+
+Zu Urkund dessen haben die Nachgenannten, von ihren Regierungen ordnungsgemäss bevollmächtigt, die vorliegende Konvention unterzeichnet.
+Ausgefertigt in Brüssel, am 15. Dezember 1950, in einem einzigen Exemplar in
+französischer und englischer Sprache, wobei die beiden Texte gleicherweise rechtsverbindlich sind und das in den Archiven der Belgischen Regierung hinterlegt wird,
+welche beglaubigte Abschriften an alle Signatar- und Beitrittsstaaten übermittelt.
+(Es folgen die Unterschriften)
+
+7
+
+0.631.121.2
+
+Zollordnung im allgemeinen
+
+Anhang
+
+Rechtsstellung, Privilegien und Immunitäten des Zollrates
+Art. I
+
+Begriffsbestimmungen
+
+Abschnitt 1
+Betreffend Anwendung dieses Anhanges:
+(i)
+
+Dem Sinn des Artikels III entsprechend beziehen sich die Ausdrücke «Vermögen und Guthaben» auch auf die Vermögenswerte, die der Zollrat in Ausübung seiner rechtmässigen Befugnisse verwaltet;
+
+(ii) dem Sinn des Artikels V entsprechend sollen unter dem Ausdruck «Vertreter
+der Mitgliedstaaten» alle Vertreter, Suppleanten, Berater, technischen Experten und Delegationssekretäre verstanden werden.
+Art. II
+
+Juristische Persönlichkeit
+
+Abschnitt 2
+Der Zollrat ist eine juristische Person. Er kann:
+a.
+
+Verträge abschliessen,
+
+b.
+
+unbewegliche und bewegliche Güter kaufen und darüber frei verfügen,
+
+c.
+
+vor Gericht auftreten.
+
+In diesen Rechtsgebieten wird der Zollrat durch den Generalsekretär vertreten.
+Art. III
+
+Vermögen
+
+Abschnitt 3
+Der Zollrat sowie seine Vermögen und Guthaben geniessen die Befreiung von der
+Gerichtsbarkeit unbeachtet des Aufenthaltsortes oder des Inhabers, es sei denn, er
+habe in einem besonderen Falle ausdrücklich darauf verzichtet. Es versteht sich
+jedoch, dass der Verzicht nicht auf Zwangsvollstreckungsmassnahmen ausgedehnt
+werden kann.
+Abschnitt 4
+Die Amtsräume des Zollrates sind unverletzlich.
+Sein Vermögen und seine Guthaben, unbeachtet ihres Aufenthaltsortes oder ihres
+Inhabers, sind von Hausdurchsuchung, Requisition, Beschlagnahme, Enteignung
+oder von jeder andern Form von exekutiver, administrativer, richterlicher oder
+legislativer Zwangsvollstreckung befreit.
+
+8
+
+Gründung eines Rates für die Zusammenarbeit
+auf dem Gebiet des Zollwesens
+
+0.631.121.2
+
+Abschnitt 5
+Die Archive des Zollrates und ganz allgemein alle Dokumente, die sein Eigentum
+sind oder die er verwahrt, sind unverletzlich, wo sie sich auch immer befinden
+mögen.
+Abschnitt 6
+Ohne irgendeiner Kontrolle, Reglementierung oder einem Moratorium zu unterliegen, kann der Zollrat:
+a.
+
+Zahlungsmittel aller Art besitzen und Geldkonten jeder Währung führen;
+
+b.
+
+ungehindert seine Kapitalien von Land zu Land oder innerhalb eines Landes
+transferieren und eigene Zahlungsmittel in jede beliebige Währung umtauschen.
+
+Abschnitt 7
+Der Zollrat wird in der Ausübung der ihm kraft obigen Abschnittes 6 überbundenen
+Rechte allen Vorstellungen, die ihm möglicherweise durch eines seiner Mitglieder
+gemacht werden, insoweit Rechnung tragen als er glaubt, dies ohne Schädigung
+seiner eigenen Interessen tun zu können.
+Abschnitt 8
+Der Zollrat, seine Guthaben, Einkünfte und andern Vermögenswerte sind:
+a.
+
+befreit von jeder direkten Steuer. Jedoch wird der Zollrat keine Befreiung
+von solchen Steuern verlangen, die eine blosse Entschädigung für öffentliche
+Dienstleistungen darstellen;
+
+b.
+
+von allen Zöllen und von allen Ein- und Ausfuhrverboten und
+-beschränkungen hinsichtlich der Gegenstände, die der Zollrat für seinen
+amtlichen Gebrauch ein- und ausführt, befreit. Die gestützt auf diese Befreiung eingeführten Artikel dürfen im Gebiete des Landes, in das sie eingeführt
+wurden, nicht verkauft werden, es sei denn zu Bedingungen, die von der Regierung dieses Landes anerkannt wurden;
+
+c.
+
+von allen Zöllen und allen Verboten und Beschränkungen in Bezug auf seine
+Veröffentlichungen befreit.
+
+Abschnitt 9
+Vorn Zollrat wird im Allgemeinen die Befreiung von Verbrauchssteuern und Verkaufsabgaben, die im Preise der beweglichen und unbeweglichen Güter eingeschlossen sind, nicht beansprucht. Indessen ergreifen die Mitglieder des Zollrates, falls
+dieser zu amtlichem Gebrauche wichtige Einkäufe macht, in deren Preis Gebühren
+und Abgaben dieser Art enthalten sind, jedes Mal, wenn es ihnen möglich ist, diejenigen administrativen Massnahmen, die für den Erlass oder die Rückzahlung dieser
+Gebühren- oder Abgabenbeträge notwendig sind.
+
+9
+
+0.631.121.2
+Art. IV
+
+Zollordnung im allgemeinen
+
+Erleichterungen im Nachrichtenwesen
+
+Abschnitt 10
+Der Zollrat geniesst für seine amtlichen Nachrichtenmittel auf dem Gebiete jedes
+Mitgliedstaates eine nicht weniger günstige Behandlung als sie von Seiten dieses
+Staates jeder andern Regierung, einschliesslich deren diplomatischen Mission,
+gewährt wird, und zwar in Bezug auf Prioritäten, Tarife und Taxen für Briefpost,
+Kabeltelegramme, Telegramme, Radiotelegramme, Bildfunksendungen, Telefongespräche und andere Mitteilungen, sowie auch in Bezug auf Pressetarife für Mitteilungen an die Presse und an das Radio.
+Abschnitt 11
+Die amtliche Korrespondenz und die andern amtlichen Mitteilungen des Zollrates
+dürfen nicht der Zensur unterworfen werden.
+Dieser Abschnitt darf in keiner Weise so ausgelegt werden, als ob er die Zulassung
+von zweckdienlichen Sicherheitsmassnahmen verbiete, welche im Einvernehmen
+zwischen Zollrat und jedem seiner Mitglieder zu bestimmen sind.
+Art. V
+
+Vertreter der Mitgliedstaaten
+
+Abschnitt 12
+An den Tagungen des Zollrates, des Ständigen Technischen Komitees und der
+Komitees des Zollrates geniessen die Vertreter seiner Mitgliedstaaten während der
+Ausübung ihrer Amtsgeschäfte und während der Hin- und Rückreise zum bzw. vom
+Tagungsort folgende Privilegien und Immunitäten:
+
+10
+
+a.
+
+Schutz gegen Festnahme oder Haft und gegen Beschlagnahme ihres persönlichen Gepäcks, und, soweit es die von ihnen in ihrer amtlichen Eigenschaft
+vorgenommenen Handlungen betrifft (einschliesslich ihrer Äusserungen und
+Schriftstücke) Befreiung von jeder staatlichen Gerichtsbarkeit;
+
+b.
+
+Unverletzlichkeit aller Drucksachen und Dokumente;
+
+c.
+
+das Recht, Telegrafenschlüssel zu verwenden und vermittelst versiegelter
+Postsendungen oder Koffer Dokumente oder Korrespondenzen zu erhalten;
+
+d.
+
+Befreiung ihrer selbst und ihres Ehegatten von allen einschränkenden Massnahmen, die sich auf die Einwanderung und alle Massnahmen für Ausländer
+beziehen, und zwar in den Ländern, die sie in Ausübung ihrer Amtsgeschäfte
+aufsuchen oder durchreisen;
+
+e.
+
+was die Einschränkungen in Bezug auf Gelder und Devisen betrifft, dieselben Erleichterungen, wie sie den Vertretern fremder Regierungen in vorübergehender amtlicher Mission zugebilligt werden;
+
+f.
+
+was ihr persönliches Gepäck betrifft, dieselben Immunitäten und Erleichterungen, wie sie ranggleichen Mitgliedern diplomatischer Missionen zugebilligt werden.
+
+Gründung eines Rates für die Zusammenarbeit
+auf dem Gebiet des Zollwesens
+
+0.631.121.2
+
+Abschnitt 13
+Damit den Vertretern der Mitgliedstaaten des Zollrates bei Tagungen des Zollrates,
+des Ständigen Technischen Komitees und der Komitees des Zollrates volle Redefreiheit und volle Unabhängigkeit in der Ausübung ihrer Amtsgeschäfte gewährleistet werden kann, wird ihnen die Befreiung von der staatlichen Gerichtsbarkeit in
+Bezug auf die Äusserungen, die Schriftstücke oder die Handlungen, die auf die
+Ausübung ihrer Amtsgeschäfte zurückzuführen sind, selbst nach Beendigung ihres
+Auftrages weiterhin zugebilligt.
+Abschnitt 14
+Die Privilegien und Immunitäten werden den Vertretern der Mitgliedstaaten nicht zu
+ihrem persönlichen Vorteil zugebilligt, sondern in der Absicht, eine absolut unabhängige Ausübung ihrer Amtsgeschäfte, die den Zollrat betreffen, zu gewährleisten.
+Infolgedessen hat ein Mitgliedstaat nicht nur das Recht, sondern die Pflicht, seinem
+Vertreter in allen jenen Fällen die Immunität zu entziehen, wo nach seiner Auffassung die Immunität die Rechtsprechung verhindern würde und wo die Immunität
+entzogen werden kann, ohne dass dies dem Zweck schadet, für den sie gewährt wird.
+Abschnitt 15
+Die Bestimmungen der Abschnitte 12 und 13 sind gegenüber den Behörden des
+Staates nicht anwendbar, dem die betreffende Person angehört oder dessen Vertreter
+sie ist oder war.
+Art. VI
+
+Die Beamten des Zollrates
+
+Abschnitt 16
+Der Zollrat bestimmt die Beamtenkategorien, auf die die Bestimmungen dieses
+Artikels anwendbar sind.
+Der Generalsekretär teilt den Mitgliedern des Zollrates die Namen der Beamten mit,
+die in diesen Kategorien eingereiht sind.
+Abschnitt 17
+Die Beamten des Zollrates:
+a.
+
+geniessen die Befreiung von der staatlichen Gerichtsbarkeit für jene Handlungen (einschliesslich ihrer Äusserungen und Schriftstücke), die sie in Ausübung ihrer Amtsgeschäfte und innerhalb der Grenzen ihrer Befugnisse vorgenommen haben;
+
+b.
+
+sind von allen Steuern auf den Besoldungen und Entschädigungen, die ihnen
+durch den Zollrat überwiesen werden, befreit;
+
+c.
+
+unterliegen, wie auch ihre Ehegatten und die Familienmitglieder, für die sie
+aufkommen, weder den Einreisebeschränkungen noch den Meldevorschriften für Ausländer;
+
+11
+
+0.631.121.2
+
+Zollordnung im allgemeinen
+
+d.
+
+geniessen in Devisen-Angelegenheiten die nämlichen Vorrechte wie die
+ranggleichen Mitglieder der diplomatischen Vertretungen;
+
+e.
+
+geniessen in Zeiten internationaler Krisen die nämlichen Heimschaffungserleichterungen wie die ranggleichen Mitglieder diplomatischer Vertretungen;
+dies gilt auch für ihre Ehegatten und die Familienangehörigen, die von ihnen
+unterhalten werden;
+
+f.
+
+geniessen das Recht zur zollfreien Einfuhr ihres Mobiliars und ihrer Effekten
+bei Anlass ihres ersten Amtsantrittes im betreffenden Land, sowie das Recht
+der zollfreien Rückführung derselben nach ihrem Wohnsitzstaat bei Beendigung ihres Amtes.
+
+Abschnitt 18
+Ausser den in Abschnitt 17 vorgesehenen Privilegien und Immunitäten geniesst der
+Generalsekretär des Zollrates, soweit es ihn, seinen Ehegatten und seine minderjährigen Kinder betrifft, die Privilegien, Immunitäten, Befreiungen und Erleichterungen, die gemäss dem internationalen Recht den Leitern der diplomatischen Missionen zugestanden werden.
+Der Adjunkt des Generalsekretärs geniesst die Privilegien, Immunitäten, Befreiungen und Erleichterungen, die den ranggleichen diplomatischen Vertretern zugestanden werden.
+Abschnitt 19
+Die Privilegien und Immunitäten werden den Beamten ausschliesslich im Interesse
+des Zollrates und nicht zu ihrem persönlichen Vorteil zugestanden. Der Generalsekretär hat das Recht und die Pflicht, die einem Beamten zugebilligte Immunität in
+allen jenen Fällen aufzuheben, wo diese Immunität nach seiner Auffassung die
+Rechtsprechung unterbinden würde, oder wo die Immunität entzogen werden kann,
+ohne dass dadurch den Interessen des Zollrates geschadet wird. Der Zollrat allein hat
+das Recht, dem Generalsekretär die Immunität zu entziehen.
+Art. VII
+
+Experten als Beauftragte des Zollrates
+
+Abschnitt 20
+Die Experten (andere als die in Artikel VI erwähnten Beamten) geniessen, wenn sie
+Aufträge für den Zollrat erfüllen, während der Dauer dieses Auftrages, einschliesslich der Reisezeit, die Privilegien, Immunitäten und Erleichterungen, die für die
+ungehinderte Ausübung ihrer Amtsgeschäfte notwendig sind, insbesondere:
+
+12
+
+a.
+
+Schutz gegen Festnahme oder Haft und gegen Beschlagnahme ihres Gepäckes;
+
+b.
+
+Befreiung von der staatlichen Gerichtsbarkeit in Bezug auf die Handlungen,
+die sie in Ausübung ihrer Aufträge und innerhalb der Grenzen ihrer Befugnisse vorgenommen haben, einschliesslich ihrer Äusserungen und Schriftstücke;
+
+c.
+
+Unverletzlichkeit aller Drucksachen und Schriftstücke.
+
+Gründung eines Rates für die Zusammenarbeit
+auf dem Gebiet des Zollwesens
+
+0.631.121.2
+
+Abschnitt 21
+Die Privilegien, Immunitäten und Erleichterungen werden den Experten im Interesse
+des Zollrates und nicht zu ihrem persönlichen Vorteil zugestanden. Der Generalsekretär hat das Recht und die Pflicht, die einem Experten zugebilligte Immunität in
+allen jenen Fällen aufzuheben, wo diese Immunität nach seiner Auffassung die
+Rechtsprechung unterbinden würde und wo sie entzogen werden kann, ohne dass
+dadurch den Interessen des Zollrates geschadet wird.
+Art. VIII
+
+Missbrauch der Privilegien
+
+Abschnitt 22
+Die Vertreter der Mitgliedstaaten, sowie die in den Abschnitten 16 und 20 erwähnten Beamten, können bei Anlass von Tagungen des Zollrates, des Ständigen Technischen Komitees und der Komitees des Zollrates während der Ausübung ihrer Amtsgeschäfte und während ihrer Hin- und Rückreise zum bzw. vom Tagungsort durch
+die örtlichen Behörden nicht gezwungen werden, das Land zu verlassen, in welchem
+sie ihre Amtsgeschäfte auf Grund der in ihrer offiziellen Eigenschaft ausgeübten
+Tätigkeit vollziehen. Sollte jedoch eine solche Person das Gastrecht dadurch
+missbrauchen, dass sie in diesem Lande eine Tätigkeit ausübt, die mit ihren
+amtlichen Aufgaben in keinem Zusammenhang steht, so kann sie durch die
+Regierung dieses Landes gezwungen werden, das Land zu verlassen, wobei folgende
+Bestimmungen vorbehalten bleiben:
+i.
+
+Die Vertreter der Mitgliedstaaten des Zollrates oder die Personen, welche die
+diplomatische Immunität entsprechend den Bestimmungen in Abschnitt 18
+geniessen, dürfen nicht gezwungen werden, das Land zu verlassen, sofern
+dies nicht gemäss dem diplomatischen Verfahren geschieht, das für die in
+diesem Land akkreditierten diplomatischen Vertreter angewandt wird.
+
+ii.
+
+Falls für einen Beamten der Abschnitt 18 keine Anwendung findet, darf ohne Genehmigung durch das Ministerium für auswärtige Angelegenheiten des
+betreffenden Landes kein Ausweisungsbeschluss gefasst werden; und falls
+ein Ausweisungsverfahren gegen einen Beamten eingeleitet ist, hat der Generalsekretär das Recht, in das Verfahren zugunsten der Person, gegen die es
+angestrengt wurde, einzugreifen.
+
+Abschnitt 23
+Der Generalsekretär wird jederzeit mit den zuständigen Dienststellen der Mitgliedstaaten des Zollrates zusammenarbeiten, um eine einwandfreie Rechtspflege zu
+erleichtern, die Innehaltung der Polizeiverordnungen zu gewährleisten und jeden
+Missbrauch zu verhüten, zu welchem die in diesem Anhang aufgezählten Privilegien, Immunitäten und Erleichterungen Anlass geben könnten.
+
+13
+
+0.631.121.2
+Art. IX
+
+Zollordnung im allgemeinen
+
+Beilegung von Streitigkeiten
+
+Abschnitt 24
+Der Zollrat soll geeignete Verfahren zur Beilegung folgender Streitfälle vorsehen:
+a.
+
+Streitfälle in Vertragsangelegenheiten und anderen privatrechtlichen
+Streitigkeiten, in welchen der Zollrat Partei sein könnte;
+
+b.
+
+Streitigkeiten, in welche ein Beamter des Zollrates verwickelt wäre, der gestützt auf seine offizielle Stellung die Immunität geniesst, sofern diese Immunität gemäss den Bestimmungen der Abschnitte 19 und 21 nicht aufgehoben wurde.
+
+Art. X
+
+Ergänzungsverträge
+
+Abschnitt 25
+Der Zollrat kann mit einer oder mehreren Vertragsparteien Ergänzungsverträge
+abschliessen, welche in Bezug auf die Vertragspartei oder die Vertragsparteien die
+Bestimmungen des vorliegenden Anhanges ergänzen.
+
+14
+
+Gründung eines Rates für die Zusammenarbeit
+auf dem Gebiet des Zollwesens
+
+0.631.121.2
+
+Protokoll
+betreffend die Studiengruppe für die Europäische Zollunion
+Die Signatarstaaten des vorliegenden Protokolls:
+In Erwägung der Aufgabe der Studiengruppe für die Europäische Zollunion – in der
+Folge Studiengruppe genannt – wie sie in der Erklärung festgelegt ist, die am 12.
+September 1947 durch gewisse Regierungen dem Komitee für Europäische Wirtschaftszusammenarbeit abgegeben wurde,
+Im Wunsche, die Belgische Regierung von den mit der Studiengruppe zusammenhängenden Ausgaben zu entlasten,
+Unter Berücksichtigung der Konvention über die Gründung eines Rates für die
+Zusammenarbeit auf dem Gebiete des Zollwesens - in der Folge Konvention genannt
+-, die ab heutigem Datum in Brüssel zur Unterzeichnung aufliegt,
+haben beschlossen:
+1. Unter Vorbehalt der im nachstehenden Paragraphen 2 festgelegten Bestimmungen werden die Ausgaben der Studiengruppe ab 1. Januar 1951 in das Budget des
+auf Grund der Konvention errichteten Zollrates übertragen.
+Der Zollrat ergreift die nötigen Vorkehrungen, um diese Ausgaben unter seine
+Mitglieder und, sofern er dies als wünschenswert erachtet, unter alle andern interessierten Regierungen zu verteilen.
+2. Sofern die Konvention am 1. Januar 1952 nicht in Kraft getreten ist, verpflichten
+sich die Signatarstaaten, unverzüglich und gemeinsam die notwendigen Vorkehrungen zu treffen, um die Ausgaben der Studiengruppe sicherzustellen, die ab 1. Januar
+1951 bis zum Inkrafttreten der Konvention anfallen.
+3. Das auf Grund von Artikel V der Konvention errichtete Generalsekretariat und
+das Ständige Technische Komitee werden zur Verfügung der Studiengruppe gestellt.
+4. Das vorliegende Protokoll bleibt zur Unterzeichnung aufgelegt. Es tritt mit Bezug
+auf die Signatarstaaten mit dem Tag der Unterzeichnung in Kraft, mit Ausnahme
+derjenigen, welche es unter Ratifikationsvorbehalt unterzeichnen. In Bezug auf die
+Regierungen, welche das Protokoll unter Ratifikationsvorbehalt unterzeichnen, tritt
+es am Tage der Niederlegung der Ratifikationsurkunde beim Belgischen Ministerium für Auswärtige Angelegenheiten in Kraft.
+5. Das vorliegende Protokoll wird hinfällig, sofern die Studiengruppe oder der
+Zollrat aufgelöst würden oder wenn die Rechtsstellung der Studiengruppe entweder
+durch Verschmelzung mit einer andern Organisation oder auf jede andere Art geändert würde.
+
+15
+
+0.631.121.2
+
+Zollordnung im allgemeinen
+
+Zu Urkund dessen haben die Nachgenannten, von ihren Regierungen ordnungsgemäss ermächtigt, das vorliegende Protokoll unterzeichnet.
+Ausgefertigt in Brüssel, am 15. Dezember 1950, in einem einzigen Exemplar in
+französischer und englischer Sprache, wobei die beiden Texte in gleicher Weise
+rechtsverbindlich sind, und das in den Archiven der Belgischen Regierung hinterlegt
+wird, welche davon beglaubigte Abschriften an alle Signatar- und Beitrittsstaaten
+übermittelt.
+(Es folgen die Unterschriften)
+
+16
+
+0.631.121.2
+
+Gründung eines Rates für die Zusammenarbeit
+auf dem Gebiet des Zollwesens
+
+Geltungsbereich der Konvention am 2. Oktober 2003
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Ägypten
+Albanien
+Algerien
+Andorra
+Angola
+Argentinien
+Armenien
+Aserbaidschan
+Äthiopien
+Australien*
+Bahamas
+Bahrain
+Bangladesch
+Barbados
+Belarus
+Belgien
+Benin
+Bermudaa
+Bhutan
+Bolivien
+Botsuana
+Brasilien
+Brunei
+Bulgarien
+Burkina Faso
+Burundi
+Chile
+China
+Hongkonga b
+Macaua c
+Costa Rica
+Côte d'Ivoire
+Dänemark
+Deutschland
+Ecuador
+Eritrea
+Estland
+Fidschi
+Finnland
+Frankreich
+Gabun
+Gambia
+
+26. Oktober
+31. August
+19. Dezember
+3. September
+26. September
+1. Juli
+30. Juni
+17. Juni
+6. August
+5. Januar
+16. August
+18. April
+1. Juli
+7. Januar
+16. Dezember
+11. Dezember
+9. November
+13. Juli
+12. Februar
+14. August
+25. August
+19. Januar
+1. Juli
+1. August
+16. September
+20. Oktober
+1. Juli
+18. Juli
+1. Juli
+7. Juli
+29. August
+2. September
+19. Oktober
+4. November
+16. Dezember
+8. August
+18. Juni
+1. Juli
+27. Januar
+6. Oktober
+18. Februar
+14. Oktober
+
+In-Kraft-Treten
+
+1956 B
+1992 B
+1966 B
+1998 B
+1990 B
+1968 B
+1992 B
+1992 B
+1973 B
+1961 B
+1974 B
+2001 B
+1978 B
+1999 B
+1993 B
+1952
+1998 B
+1990
+2002 B
+1997 B
+1978 B
+1981 B
+1996 B
+1973 B
+1966 B
+1964 B
+1966 B
+1983 B
+1987
+1993
+2001 B
+1963 B
+1951
+1952
+1997 B
+1995 B
+1992 B
+1997 B
+1961 B
+1952
+1965 B
+1987 B
+
+26. Oktober
+31. August
+19. Dezember
+3. September
+26. September
+1. Juli
+30. Juni
+17. Juni
+6. August
+5. Januar
+16. August
+18. April
+1. Juli
+7. Januar
+16. Dezember
+11. Dezember
+9. November
+13. Juli
+12. Februar
+14. August
+25. August
+19. Januar
+1. Juli
+1. August
+16. September
+20. Oktober
+1. Juli
+18. Juli
+1. Juli
+7. Juli
+29. August
+2. September
+4. November
+4. November
+16. Dezember
+8. August
+18. Juni
+1. Juli
+27. Januar
+4. November
+18. Februar
+14. Oktober
+
+1956
+1992
+1966
+1998
+1990
+1968
+1992
+1992
+1973
+1961
+1974
+2001
+1978
+1999
+1993
+1952
+1998
+1990
+2002
+1997
+1978
+1981
+1996
+1973
+1966
+1964
+1966
+1983
+1987
+1993
+2001
+1963
+1952
+1952
+1997
+1995
+1992
+1997
+1961
+1952
+1965
+1987
+17
+
+0.631.121.2
+
+Zollordnung im allgemeinen
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Georgien
+Ghana
+Griechenland
+Guatemala
+Guinea
+Guyana
+Haiti
+Indien
+Indonesien
+Irak
+Iran
+Irland
+Island
+Israel
+Italien
+Jamaika
+Japan
+Jemen
+Jordanien
+Kambodscha
+Kamerun
+Kanada
+Kap Verde
+Kasachstan
+Katar
+Kenia
+Kirgisistan
+Kolumbien
+Komoren
+Kongo (Brazzaville)
+Kongo (Kinshasa)
+Korea (Süd-)
+Kroatien
+Kuba
+Kuwait
+Lesotho
+Lettland
+Libanon
+Liberia
+Libyen
+Litauen
+Luxemburg
+Madagaskar
+Malawi
+Malaysia
+
+26. Oktober
+1. August
+10. Dezember
+22. Februar
+30. Oktober
+29. Juli
+31. Januar
+15. Februar
+30. April
+6. Juni
+16. Oktober
+23. September
+15. Februar
+23. Mai
+20. November
+29. März
+15. Juni
+1. Juli
+1. Januar
+3. April
+9. April
+12. Oktober
+1. Juli
+30. Juni
+4. Mai
+24. Mai
+10. Februar
+1. Juli
+1. Juli
+2. September
+26. Juli
+2. Juli
+1. Juli
+11. Juli
+4. Oktober
+2. August
+22. Juni
+20. Mai
+7. Januar
+11. Januar
+18. Juni
+23. Januar
+18. Februar
+6. Juni
+30. Juni
+
+18
+
+In-Kraft-Treten
+
+1993 B
+1968 B
+1951
+1985 B
+1991 B
+1976 B
+1958 B
+1971 B
+1957 B
+1990 B
+1959 B
+1952 B
+1971
+1958 B
+1952
+1963 B
+1964 B
+1993 B
+1964 B
+2001 B
+1965 B
+1971 B
+1992 B
+1992 B
+1992 B
+1965 B
+2000 B
+1993 B
+1993 B
+1975 B
+1972 B
+1968 B
+1993 B
+1988 B
+1993 B
+1978 B
+1992 B
+1960 B
+1975 B
+1983 B
+1992 B
+1953
+1964 B
+1966 B
+1964 B
+
+26. Oktober
+1. August
+4. November
+22. Februar
+30. Oktober
+29. Juli
+31. Januar
+15. Februar
+30. April
+6. Juni
+16. Oktober
+4. November
+15. Februar
+23. Mai
+20. November
+29. März
+15. Juni
+1. Juli
+1. Januar
+3. April
+9. April
+12. Oktober
+1. Juli
+30. Juni
+4. Mai
+24. Mai
+10. Februar
+1. Juli
+1. Juli
+2. September
+26. Juli
+2. Juli
+1. Juli
+11. Juli
+4. Oktober
+2. August
+22. Juni
+20. Mai
+7. Januar
+11. Januar
+18. Juni
+23. Januar
+18. Februar
+6. Juni
+30. Juni
+
+1993
+1968
+1952
+1985
+1991
+1976
+1958
+1971
+1957
+1990
+1959
+1952
+1971
+1958
+1952
+1963
+1964
+1993
+1964
+2001
+1965
+1971
+1992
+1992
+1992
+1965
+2000
+1993
+1993
+1975
+1972
+1968
+1993
+1988
+1993
+1978
+1992
+1960
+1975
+1983
+1992
+1953
+1964
+1966
+1964
+
+0.631.121.2
+
+Gründung eines Rates für die Zusammenarbeit
+auf dem Gebiet des Zollwesens
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Malediven
+Mali
+Malta
+Marokko
+Mauretanien
+Mauritius
+Mazedonien
+Mexiko
+Moldau
+Mongolei
+Mosambik
+Myanmar
+Namibia
+Nepal
+Neuseeland
+Nicaragua
+Niederlande
+Niederländische Antillen
+Niger
+Nigeria
+Norwegen
+Oman
+Österreich
+Pakistan
+Panama
+Papua-Neuguinea
+Paraguay
+Peru
+Philippinen
+Polen
+Portugal
+Ruanda
+Rumänien
+Russland
+Sambia
+Samoa
+Saudi-Arabien
+Schweden
+Schweiz
+Senegal
+Serbien und Montenegro
+Seychellen
+Sierra Leone
+Simbabwe
+
+8. September
+7. August
+6. Juli
+1. Juli
+2. Oktober
+29. März
+1. Juli
+8. Februar
+28. Oktober
+17. September
+1. Juli
+25. März
+30. Juni
+22. Juli
+16. Mai
+24. September
+23. Januar
+1. Juli
+1. Juli
+21. August
+6. August
+11. September
+21. Januar
+16. November
+8. März
+18. März
+3. Oktober
+27. Januar
+1. Oktober
+17. Juli
+26. Januar
+3. März
+15. Januar
+8. Juli
+27. September
+1. Oktober
+8. Mai
+17. Oktober
+19. Dezember
+10. März
+27. März
+25. Juli
+6. November
+19. März
+
+In-Kraft-Treten
+
+1995 B
+1987 B
+1968 B
+1968 B
+1979 B
+1973 B
+1994 B
+1988 B
+1994 B
+1991 B
+1987 B
+1991 B
+1992 B
+1985 B
+1963 B
+1998 B
+1953
+2001
+1981 B
+1963 B
+1951
+2000 B
+1953 B
+1955 B
+1996 B
+2002 B
+1969 B
+1970 B
+1980 B
+1974 B
+1953
+1964 B
+1969 B
+1991 B
+1978 B
+2001 B
+1973 B
+1952
+1952 B
+1976 B
+2001 B
+2000 B
+1975 B
+1981 B
+
+8. September
+7. August
+6. Juli
+1. Juli
+2. Oktober
+29. März
+1. Juli
+8. Februar
+28. Oktober
+17. September
+1. Juli
+25. März
+30. Juni
+22. Juli
+16. Mai
+24. September
+23. Januar
+1. Juli
+1. Juli
+21. August
+4. November
+11. September
+21. Januar
+16. November
+8. März
+18. März
+3. Oktober
+27. Januar
+1. Oktober
+17. Juli
+26. Januar
+3. März
+15. Januar
+8. Juli
+27. September
+1. Oktober
+8. Mai
+4. November
+19. Dezember
+10. März
+27. März
+25. Juli
+6. November
+19. März
+
+1995
+1987
+1968
+1968
+1979
+1973
+1994
+1988
+1994
+1991
+1987
+1991
+1992
+1985
+1963
+1998
+1953
+2001
+1981
+1963
+1952
+2000
+1953
+1955
+1996
+2002
+1969
+1970
+1980
+1974
+1953
+1964
+1969
+1991
+1978
+2001
+1973
+1952
+1952
+1976
+2001
+2000
+1975
+1981
+19
+
+0.631.121.2
+
+Zollordnung im allgemeinen
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Singapur
+Slowakei
+Slowenien
+Spanien
+Sri Lanka
+Südafrika
+Sudan
+Swasiland
+Syrien
+Tadschikistan
+Tansania
+Thailand
+Togo
+Trinidad und Tobago
+Tschechische Republik
+Tunesien
+Türkei
+Turkmenistan
+Uganda
+Ukraine
+Ungarn
+Uruguay
+Usbekistan
+Venezuela
+Vereinigte Arabische Emirate
+Vereinigte Staaten*
+Vereinigtes Königreich
+Vietnam
+Zentralafrikanische Republik
+Zypern
+
+9. Juli
+1. Januar
+7. September
+13. Juli
+29. Mai
+24. März
+8. Juni
+15. Mai
+3. November
+1. Juli
+17. November
+4. Februar
+12. Februar
+15. Oktober
+1. Januar
+20. Juli
+6. Juni
+17. Mai
+3. November
+26. Juni
+16. September
+16. September
+28. Juli
+1. Juli
+7. Februar
+5. November
+12. September
+1. Juli
+28. Juli
+31. August
+
+*
+
+In-Kraft-Treten
+
+1975 B
+1993 B
+1992 B
+1952 B
+1967 B
+1964 B
+1960 B
+1981 B
+1959 B
+1997 B
+1964 B
+1972 B
+1990 B
+1973 B
+1993 B
+1966 B
+1951 B
+1993 B
+1964 B
+1992 B
+1968 B
+1977 B
+1992 B
+1996 B
+1979 B
+1970 B
+1952
+1993 B
+1986 B
+1967 B
+
+9. Juli
+1. Januar
+7. September
+4. November
+29. Mai
+24. März
+8. Juni
+15. Mai
+3. November
+1. Juli
+17. November
+4. Februar
+12. Februar
+15. Oktober
+1. Januar
+20. Juli
+4. November
+17. Mai
+3. November
+26. Juni
+16. September
+16. September
+28. Juli
+1. Juli
+7. Februar
+5. November
+4. November
+1. Juli
+28. Juli
+31. August
+
+1975
+1993
+1992
+1952
+1967
+1964
+1960
+1981
+1959
+1997
+1964
+1972
+1990
+1973
+1993
+1966
+1952
+1993
+1964
+1992
+1968
+1977
+1992
+1996
+1979
+1970
+1952
+1993
+1986
+1967
+
+Vorbehalte und Erklärungen siehe hiernach.
+Zulassung gemäss Art. II a) ii) der Konv.
+b Vom 13. Juli 1987 bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem 1. Juli
+1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China.
+Auf Grund der chinesischen.
+c Vom 7. Juli 1993 bis zum 19. Dezember 1999 war das Übereinkommen auf Grund einer
+Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dezember 1999 bildet
+Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China.
+
+a
+
+20
+
+Gründung eines Rates für die Zusammenarbeit
+auf dem Gebiet des Zollwesens
+
+0.631.121.2
+
+Vorbehalte und Erklärungen
+Australien
+Australien hat erklärt:
+a.
+
+bezüglich Artikel VI Abschnitt 17b der Anlage zu der Konvention ist die
+Regierung des Commonwealth von Australien in Übereinstimmung mit ihrer
+Praxis nicht in der Lage, die Beamten des Rates, die Aufenthalter (residents)
+Australiens im Sinne der australischen Einkommensteuergesetzgebung sind,
+von den australischen Steuern auf Gehältern und sonstigen Bezügen, die ihnen vom Rat ausbezahlt werden, zu befreien;
+
+b.
+
+die Regierung des Commonwealth von Australien ist bei der gegenwärtigen
+Rechtslage in Australien nicht in der Lage, eine Reihe von Bestimmungen
+der Artikel III, V, VI und VII der Anlage zu der Konvention, insbesondere
+diejenigen betreffend die Befreiung von der Gerichtsbarkeit, anzuwenden.
+
+Vereinigte Staaten von Amerika
+Die Vereinigten Staaten von Amerika nehmen die Verpflichtungen von Artikel XIII
+der Konvention und der Anlage zur Konvention nur in dem Umfang an, wie die
+Vereinigten Staaten Vorrechte und Immunitäten bestimmten öffentlichen internationalen Organisationen nach ihrem Recht im Allgemeinen gewähren.
+
+21
+
+0.631.121.2
+
+22
+
+Zollordnung im allgemeinen
