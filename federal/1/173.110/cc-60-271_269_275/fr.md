@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/60/271_269_275"
 title: "Loi fédérale du 16 décembre 1943 d'organisation judiciaire (Organisation judiciaire, OJ)"
 short: "OJ"
 lang: "fr"
-version: "2002-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/60/271_269_275/20020601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-60-271_269_275-20020601-fr-pdf-a.pdf"
+version: "2002-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/60/271_269_275/20020801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-60-271_269_275-20020801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’organisation judiciaire
 173.110
 
 (Organisation judiciaire [OJ])1
-du 16 décembre 1943 (Etat le 7 mai 2002)
+du 16 décembre 1943 (Etat le 23 juillet 2002)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 103 et 106 à 114bis de la constitution2;3
@@ -172,9 +172,9 @@ personnels12
 1 L’Assemblée fédérale fixe, parallèlement au budget, le nombre des
 
 greffiers, des secrétaires ainsi que des autres collaborateurs scientifiques, y compris les collaborateurs personnels des juges.13
-2 Les greffiers et les secrétaires sont nommés par le tribunal après cha-
+2 Les greffiers et les secrétaires sont nommés par le tribunal après
 
-que renouvellement intégral pour une période de six ans ou, dans
+chaque renouvellement intégral pour une période de six ans ou, dans
 l’entre-temps, pour le reste de la période.
 Art. 8
 Tâches du
@@ -269,7 +269,8 @@ b.
 
 4
 
-Deux cours civiles, connaissant des affaires civiles et des autres affaires qui leur sont attribuées par le règlement du tribunal;
+Deux cours civiles, connaissant des affaires civiles et des
+autres affaires qui leur sont attribuées par le règlement du tribunal;
 
 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 15 fév. 1992
 (RO 1992 288; RS 173.110.0 art. 1er al 1; FF 1991 II 461).
@@ -1014,7 +1015,8 @@ La décision attaquée a constaté à tort que le contenu du droit
 
 2 Dans les contestations civiles portant sur un droit de nature non
 
-pécuniaire, on peut également faire valoir que la décision attaquée applique de manière erronée le droit étranger.
+pécuniaire, on peut également faire valoir que la décision attaquée
+applique de manière erronée le droit étranger.
 
 53
 54
@@ -1059,7 +1061,8 @@ refus de l’adoption (art. 265c, ch. 2, et art. 268, al. 1, CC);
 d.63 Réglementation du droit des parents d’entretenir des relations
 personnelles avec l’enfant (art. 273, al. 3, 274, al. 2, 274a et
 275, al. 1 et 2 CC), institution ou suppression d’une curatelle,
-retrait ou rétablissement du droit de garde ou de l’autorité parentale (art. 298a, 308 à 313, 314a, 315, 315a et 325 CC);
+retrait ou rétablissement du droit de garde ou de l’autorité
+parentale (art. 298a, 308 à 313, 314a, 315, 315a et 325 CC);
 e.64 Interdiction et institution d’une curatelle (art. 369 à 372 et 392
 à 395 CC) et suppression de cette mesure;
 f.65 Privation de liberté à des fins d’assistance (art. 397a à 397f,
@@ -1135,7 +1138,8 @@ litigieuse
 
 Dans les contestations civiles portant sur d’autres droits de nature
 pécuniaire, le recours n’est recevable que si, d’après les conclusions
-des parties, les droits contestés dans la dernière instance cantonale atteignent une valeur d’au moins 8000 francs.
+des parties, les droits contestés dans la dernière instance cantonale
+atteignent une valeur d’au moins 8000 francs.
 Art. 47
 
 c. Calcul de la
@@ -1653,8 +1657,7 @@ Cas de recours
 91
 
 1 Dans les affaires civiles qui ne peuvent être l’objet de recours en
-réforme en vertu des art. 44 à 46, le recours en nullité contre les
-décisions de la dernière juridiction cantonale est recevable:
+réforme en vertu des art. 44 à 46, le recours en nullité contre les décisions de la dernière juridiction cantonale est recevable:
 
 a.
 
@@ -2574,9 +2577,13 @@ Organisation judiciaire
 p.150 En matière de droits politiques:
 Les décisions touchant les votations et les élections;
 q.151 En matière d’encouragement des activités culturelles:
-Les décisions portant sur des demandes de subsides adressées
-à la fondation Pro Helvetia;
+1.
+2.
 r.
+
+Les décisions concernant les demandes de subventions
+adressées à la fondation Pro Helvetia;
+Les décisions concernant l’encouragement du cinéma.
 
 ...
 
@@ -2598,6 +2605,7 @@ y.158 Les décisions concernant la promotion des exportations.
 
 150
 151
+
 152
 153
 
@@ -2610,7 +2618,8 @@ y.158 Les décisions concernant la promotion des exportations.
 Introduite par l’art. 88 ch. 3 de la LF du 17 déc. 1976 sur les droits politiques, en vigueur
 depuis le 1er juillet 1978 (RS 161.1).
 Introduite pur le ch. II de la LF du 10 oct. 1980 modifiant la LF concernant la fondation
-Pro Helvetia, en vigueur depuis le 1er juillet 1981 (RO 1981 821 822; FF 1980 II 109).
+Pro Helvetia (RO 1981 821; FF 1980 II 109). Nouvelle teneur selon l'art. 36 ch. 1 de la loi
+du 14 déc. 2001 sur le cinéma, en vigueur depuis le 1er août 2002 (RS 443.1).
 Introduite par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 15 fév. 1992
 (RO 1992 288; RS 173.110.0 art. 1er al. 1; FF 1991 II 461).
 Introduite par le ch. I de la LF du 4 oct. 1991 (RO 1992 288; RS 173.110.0 art. 1er al. 1;
@@ -2620,12 +2629,12 @@ Introduite par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 15 fév. 1
 (RO 1992 288; RS 173.110.0 art. 1er al. 1; FF 1991 II 461).
 Introduite par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 15 fév. 1992
 (RO 1992 288; RS 173.110.0 art. 1er al. 1; FF 1991 II 461).
-Introduite par l’art. 75 ch. 1 de la loi du 28 août 1992 sur la protection des marques, en
-vigueur depuis le 1er avril 1993 (RS 232.11).
+Introduite par l’art. 75 ch. 1 de la loi du 28 août 1992 sur la protection des marques,
+en vigueur depuis le 1er avril 1993 (RS 232.11).
 Introduite par l’art. 36 de la LF du 16 déc. 1994 sur les marchés publics, en vigueur
 depuis le 1er janv. 1996 (RS 172.056.1).
-Introduite par l’art. 11 al. 2 de la LF du 6 oct. 2000 sur la promotion des exportations, en
-vigueur depuis le 1er mars 2001 (RS 946.14).
+Introduite par l’art. 11 al. 2 de la LF du 6 oct. 2000 sur la promotion des exportations,
+en vigueur depuis le 1er mars 2001 (RS 946.14).
 
 39
 
@@ -2669,9 +2678,8 @@ c.
 Les mesures relatives à l’exécution de décisions;
 
 d.161 Les décisions sur la révocation totale ou partielle de décisions
-contre lesquelles le recours de droit administratif n’est pas
-ouvert, sauf les décisions sur la révocation de décisions attributives d’avantages, visées à l’art. 99, let. c à f et h, et à
-l’art. 100, let. b, ch. 3, let. c et e, ch. 1, let. k, ch. 1, let. 1 et v.
+contre lesquelles le recours de droit administratif n’est pas ouvert, sauf les décisions sur la révocation de décisions attributives d’avantages, visées à l’art. 99, let. c à f et h, et à l’art. 100,
+let. b, ch. 3, let. c et e, ch. 1, let. k, ch. 1, let. 1 et v.
 Art. 102
 4. Subsidiarité
 du recours
@@ -3334,8 +3342,7 @@ a.
 Lorsqu’une procédure pénale établit que l’arrêt a été influencé
 au préjudice du requérant par un crime ou délit, même si
 aucune condamnation n’est intervenue. Si l’action pénale n’est
-pas possible, la preuve peut être administrée d’une autre
-manière;
+pas possible, la preuve peut être administrée d’une autre manière;
 
 b.
 
@@ -3679,8 +3686,7 @@ recours.
 la partie qui a succombé pouvait de bonne foi se croire fondée à poursuivre le procès, les frais peuvent être répartis proportionnellement
 entre elles.
 4 ...213
-5 Lorsque, en matière disciplinaire, le recours est retiré ou que la
-décision attaquée est reconnue justifiée, les frais judiciaires sont mis
+5 Lorsque, en matière disciplinaire, le recours est retiré ou que la décision attaquée est reconnue justifiée, les frais judiciaires sont mis
 totalement ou partiellement à la charge du recourant. Pour le surplus,
 ils sont supportés par la caisse du tribunal.
 6 Les frais inutiles sont supportés par celui qui les a occasionnés.
@@ -3872,8 +3878,8 @@ L’art. 110, al. 2, de la loi fédérale du 20 juin 1930233 sur l’expropriati
 
 58
 
-RS 312.0. Les modifications mentionnées ci-dessous sont insérées dans ladite loi. Les
-art.1 al.2, 245, 268, 271 al. 2 et 4, 275bis, 276 al. 1 et 3 et 278 ont actuellement une
+RS 312.0. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
+Les art.1 al.2, 245, 268, 271 al. 2 et 4, 275bis, 276 al. 1 et 3 et 278 ont actuellement une
 nouvelle teneur.
 [RO 28 113 402, 37 718, 43 459 art. 80 al. 2, 44 765; RS 1 141 art. 16 let. c in fine, disp.
 fin. mod. 20 juin 1947, 3 295 art. 342 al. 2 ch. 4]
@@ -3925,7 +3931,8 @@ sont modifiées ou abrogées:
 1.
 
 Arrêté fédéral du 28 mars 1917236 concernant l’organisation
-du Tribunal fédéral des assurances et la procédure à suivre devant ce tribunal, et ordonnances complémentaires:
+du Tribunal fédéral des assurances et la procédure à suivre
+devant ce tribunal, et ordonnances complémentaires:
 Abrogés
 
 2.
@@ -3996,6 +4003,7 @@ et l’art. 67, al. 3, dernière phrase, sont abrogés.
 239
 240
 241
+
 242
 243
 244
@@ -4007,8 +4015,9 @@ et l’art. 67, al. 3, dernière phrase, sont abrogés.
 RS 172.221.10. Cet article est abrogé.
 RS 142.20. La modification mentionnée ci-dessous est insérée dans ladite loi. L’art. 20
 al. 1 a actuellement une nouvelle teneur.
-RS 443.1. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-Les art. 17 al. 2 et 20 al. 2 ont actuellement une nouvelle teneur.
+[RO 1962 1764, 1969 787 ch. II al. 1 ch. 6, 1970 509, 1974 1857 annexe ch. 4,
+1975 1801, 1987 1579, 1991 857 appendice ch. 7, 1992 288 annexe ch. 18.
+RO 2002 1904 art. 35]
 [RO 1961 209, 1965 1252, 1970 1195, 1974 83, 1977 1689 ch. II, 1982 1914.
 RO 1984 1148 art. 37 al. 1]
 RS 680
