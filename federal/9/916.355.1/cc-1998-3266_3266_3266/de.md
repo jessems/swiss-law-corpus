@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3266_3266_3266"
 title: "Verordnung vom 7. Dezember 1998 über die Einfuhr von Milch und Milchprodukten, Speiseöl und Speisefetten sowie von Kaseinen und Kaseinaten (Milch- und Speiseöleinfuhrverordnung, VEMSK)"
 short: "VEMSK"
 lang: "de"
-version: "2003-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3266_3266_3266/20030801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3266_3266_3266-20030801-de-pdf-a.pdf"
+version: "2004-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3266_3266_3266/20040501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3266_3266_3266-20040501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,12 +18,11 @@ und Kaseinaten
 916.355.1
 
 (Milch- und Speiseöleinfuhrverordnung, VEMSK)
-vom 7. Dezember 1998 (Stand am 22. Juli 2003)
+vom 7. Dezember 1998 (Stand am 27. Januar 2004)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 177 des Landwirtschaftsgesetzes1,
+gestützt auf Artikel 177 des Landwirtschaftsgesetzes vom 29. April 19981,
 verordnet:
-
 Art. 1
 
 Gegenstand
@@ -82,7 +81,6 @@ Fassung gemäss Anhang Ziff. 10 der V vom 2. Juli 2003 über die Vorbereitungsma
 1
 
 916.355.1
-
 Art. 3
 
 Landwirtschaft
@@ -106,11 +104,10 @@ Zollkontingentanteilsberechtigten5 zugeteilt.
 von Inlandware zugeteilt. Die Übernahme kann in einem Verhältnis von höchstens
 vier Teilen Inland- zu einem Teil Importware angeordnet werden. Das Eidgenössische Volkswirtschaftsdepartement (EVD) bestimmt das Übernahmeverhältnis und
 erlässt die Ausführungsbestimmungen.
-3 Anteile am T-K Nr. 7.3 werden entsprechend der Reihenfolge der bei der Bewilligungsstelle eingegangenen Gesuche zugeteilt. Der oder die einzelne Zollkontingentanteilsberechtigte erhält einen Anteil von höchstens 25 Prozent am gesamten
-Teilzollkontingent. Am Tag der Ausschöpfung wird die noch zu verteilende Teilzollkontingentsmenge proportional auf die an diesem Tag bei der Bewilligungsstelle
-eingegangenen Gesuche verteilt.
-4 Anteile am T-K Nr. 7.5 werden durch Versteigerung zugeteilt. Der oder die einzelne Zollkontingentanteilsberechtigte erhält einen Anteil von höchstens 25 Prozent am
-gesamten Teilzollkontingent.
+3 Anteile am T-K Nr. 7.3 werden entsprechend der Reihenfolge der bei der Bewilli-
+
+gungsstelle eingegangenen Gesuche zugeteilt.6
+4 Anteile am T-K Nr. 7.5 werden durch Versteigerung zugeteilt.7
 5 Beim T-K Nr. 7.6 wird auf eine Regelung zur Verteilung verzichtet.
 
 Art. 5
@@ -123,19 +120,29 @@ Käseeinfuhren
 Vorlage einer Ausfuhrbescheinigung der ermässigte Zollansatz angewendet. Die
 Ausfuhrbescheinigung muss bestätigen, dass die Vereinbarungen über die Preisbildung eingehalten sind und dass der Käse unmittelbar aus dem Ursprungsland nach
 der Schweiz versandt worden ist.
-2 Bei der Einfuhr von Schmelzkäse der Tarifnummer 0406.3010 ist ein Zeugnis vorzulegen, worin bestätigt wird, dass alle zur Fabrikation verwendeten Milchprodukte
+2 Bei der Einfuhr von Schmelzkäse der Tarifnummer 0406.3010 ist ein Zeugnis vor-
+
+zulegen, worin bestätigt wird, dass alle zur Fabrikation verwendeten Milchprodukte
 im Ursprungsland erzeugt worden sind und dass der Käse unmittelbar aus dem
 Ursprungsland nach der Schweiz versandt worden ist.
-3 ...6
+3 ...8
+4 Das EVD bestimmt den Inhalt der in den Absätzen 1 und 2 erwähnten Bescheini-
 
+gungen und Zeugnisse und anerkennt die zur Ausgabe dieser Dokumente zuständigen Stellen.9
 4
 5
 6
+7
+8
 
 2
 
 SR 916.01
 SR 0.631.256.934.953
+Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Mai 2004
+(AS 2004 569).
+Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Mai 2004
+(AS 2004 569).
 Aufgehoben durch Art. 6 Abs. 2 der V vom 8. März 2002 über den Käsehandel mit der
 EG (SR 632.110.411).
 
@@ -143,10 +150,7 @@ Milch- und Speiseöleinfuhrverordnung
 
 916.355.1
 
-4 Das EVD bestimmt den Inhalt der in den Absätzen 1 und 2 erwähnten Bescheini-
-
-gungen und Zeugnisse und anerkennt die zur Ausgabe dieser Dokumente zuständigen Stellen.7
-5–6 ... 8
+5–6 ... 10
 
 Art. 6
 
@@ -155,16 +159,16 @@ sowie Kaseinleimen
 
 Beim Zollkontingent für Kaseine im Anhang 2 des Generaltarifes (K-Nr. 8) wird auf
 eine Regelung zur Verteilung verzichtet.
-Art. 79
+Art. 711
 Art. 8
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1999 in Kraft.
 
-7
-8
 9
+10
+11
 
 Fassung gemäss Art. 6 Abs. 2 der V vom 8. März 2002 über den Käsehandel mit der EG,
 in Kraft vom 1. Juni 2002 bis zum 31. Mai 2007 (SR 632.110.411).
@@ -179,9 +183,9 @@ EG (SR 632.110.411).
 
 Landwirtschaft
 
-Anhang10
+Anhang12
 
-10
+12
 
 4
 
