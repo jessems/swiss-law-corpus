@@ -1,0 +1,42 @@
+---
+jurisdiction: "TG"
+number: "811.192"
+title: "Gegenrechtserklärung gegenüber dem Kanton Graubünden über die Anerkennung von Naturheilpraktikerprüfungen"
+lang: "de"
+version: "2003-04-01"
+source: "https://www.lexfind.ch/tolv/87082/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/17680"
+format: "pdf"
+---
+
+811.192
+
+Gegenrechtserklärung gegenüber dem Kanton
+Graubünden über die Anerkennung von
+Naturheilpraktikerprüfungen
+vom 26. März 2003
+
+Das Departement für Finanzen und Soziales des Kantons Thurgau
+erlässt
+in Anwendung von § 46 der Verordnung über Berufe des Gesundheitswesens 1) aufgrund einer Gegenrechtserklärung des Kantons Graubünden
+vom 5. März 2003
+als Gegenrechtserklärung:
+§ 1
+Die vom Kanton Graubünden ausgestellten Prüfungsausweise für Naturheilpraktiker und Naturheilpraktikerinnen gelten nur, sofern der Kandidat
+oder die Kandidatin die thurgauischen Prüfungsvoraussetzungen erfüllt
+hat und solange der Kanton Graubünden Gegenrecht hält.
+§ 2
+Das Departement für Finanzen und Soziales des Kantons Thurgau behält
+sich vor, von dieser Gegenrechtserklärung unter Einhaltung einer Kündigungsfrist von sechs Monaten zurückzutreten.
+§ 3
+Die Gegenrechtserklärung gegenüber dem Kanton Graubünden über die
+Anerkennung von Naturheilpraktikerprüfungen vom 25. August 1997
+wird aufgehoben.
+§ 4
+Diese Gegenrechtserklärung tritt am 1. April 2003 in Kraft.
+
+1) 811.121
+
+2/2006
+
+1
