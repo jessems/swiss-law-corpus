@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1987/338_338_338"
 title: "Ordonnance du 15 décembre 1986 sur la protection contre le bruit (OPB)"
 short: "OPB"
 lang: "fr"
-version: "2001-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/338_338_338/20010601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-338_338_338-20010601-fr-pdf-a.pdf"
+version: "2004-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/338_338_338/20041001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-338_338_338-20041001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,11 @@ sur la protection contre le bruit
 814.41
 
 (OPB)
-du 15 décembre 1986 (Etat le 3 juillet 2001)
+du 15 décembre 1986 (Etat le 21 septembre 2004)
 
 Le Conseil fédéral suisse,
 vu les art. 5, 12, al. 2, 13, al. 1, 16, al. 2, 19, 21, al. 2, 23, 39, al. 1, 40 et 45 de la loi
-du 7 octobre 19831 sur la protection de l’environnement (loi),
+du 7 octobre 1983 sur la protection de l’environnement (loi)1,
 arrête:
 
 Chapitre 1
@@ -38,43 +38,44 @@ modant.
 
 a.
 
-La limitation des émissions de bruit extérieur produites par l’exploitation
-d’installations nouvelles ou existantes au sens de l’article 7 de la loi;
+la limitation des émissions de bruit extérieur produites par l’exploitation
+d’installations nouvelles ou existantes au sens de l’art. 7 de la loi;
 
 b.
 
-La délimitation et l’équipement de zones à bâtir dans des secteurs exposés
-au bruit;
+la délimitation et l’équipement de zones à bâtir dans des secteurs exposés au
+bruit;
 
 c.
 
-L’attribution du permis de construire pour les bâtiments disposant de locaux
-à usage sensible au bruit et situés dans des secteurs exposés au bruit;
+l’attribution du permis de construire pour les bâtiments disposant de locaux à
+usage sensible au bruit et situés dans des secteurs exposés au bruit;
 
 d.
 
-L’isolation contre le bruit extérieur et intérieur des nouveaux bâtiments disposant de locaux à usage sensible au bruit;
+l’isolation contre le bruit extérieur et intérieur des nouveaux bâtiments disposant de locaux à usage sensible au bruit;
 
 e.
 
-L’isolation contre le bruit extérieur des bâtiments existants disposant de locaux à usage sensible au bruit;
+l’isolation contre le bruit extérieur des bâtiments existants disposant de
+locaux à usage sensible au bruit;
 
 f.
 
-La détermination des immissions de bruit extérieur et leur évaluation à partir
+la détermination des immissions de bruit extérieur et leur évaluation à partir
 de valeurs limites d’exposition.
 
 3 Elle ne régit pas:
 
 a.
 
-La protection contre le bruit produit sur l’aire d’une exploitation, dans la
+la protection contre le bruit produit sur l’aire d’une exploitation, dans la
 mesure où il affecte les bâtiments d’exploitation et les appartements qui s’y
 trouvent;
 
 b.
 
-La protection contre les infrasons et les ultrasons.
+la protection contre les infrasons et les ultrasons.
 
 4 ...2
 
@@ -100,24 +101,28 @@ les équipements des bâtiments et les autres installations non mobiles dont l�
 ferroviaires, les aérodromes, les installations de l’industrie, des arts et métiers et de
 l’agriculture, les installations de tir ainsi que les places permanentes de tir et d’exercice militaires.
 2 Sont également considérées comme nouvelles installations fixes les installations
-
 fixes et les constructions dont l’affectation est entièrement modifiée.
-3 Les limitations d’émissions sont des mesures techniques, de construction, d’exploitation, ainsi que d’orientation, de répartition, de restriction ou de modération du trafic, appliquées aux installations, ou des mesures de construction prises sur le chemin
+3 Les limitations d’émissions sont des mesures techniques, de construction, d’exploi-
+
+tation, ainsi que d’orientation, de répartition, de restriction ou de modération du trafic, appliquées aux installations, ou des mesures de construction prises sur le chemin
 de propagation des émissions. Elles sont destinées à empêcher ou à réduire la formation ou la propagation du bruit extérieur.
-4 L’assainissement est une limitation d’émissions pour les installations fixes existantes.
+4 L’assainissement est une limitation d’émissions pour les installations fixes existan-
+
+tes.
 5 Les valeurs limites d’exposition sont des valeurs limites d’immission, des valeurs
+
 de planification et des valeurs d’alarme. Elles sont fixées en fonction du genre de
 bruit, de la période de la journée, de l’affectation du bâtiment et du secteur à protéger.
 6 Les locaux dont l’usage est sensible au bruit sont:
 
 a.
 
-Les pièces des habitations, à l’exclusion des cuisines sans partie habitable,
+les pièces des habitations, à l’exclusion des cuisines sans partie habitable,
 des locaux sanitaires et des réduits;
 
 b.
 
-Les locaux d’exploitations, dans lesquels des personnes séjournent régulièrement durant une période prolongée; en sont exclus les locaux destinés à la
+les locaux d’exploitations, dans lesquels des personnes séjournent régulièrement durant une période prolongée; en sont exclus les locaux destinés à la
 garde d’animaux de rente et les locaux où le bruit inhérent à l’exploitation
 est considérable.
 
@@ -133,6 +138,7 @@ Art. 3
 ferroviaires doivent être limitées dans la mesure où cela est réalisable sur le plan de
 la technique et de l’exploitation, et économiquement supportable.
 2 Pour la limitation des émissions, on appliquera les législations sur la circulation
+
 routière, l’aviation civile, la navigation intérieure et les chemins de fer, lorsqu’un
 véhicule est soumis à l’une de ces législations.
 3 Pour la limitation des émissions des autres véhicules, on appliquera les prescrip-
@@ -156,16 +162,18 @@ Principe
 les seront limitées:
 a.
 
-Dans la mesure où cela est réalisable sur le plan de la technique et de l’exploitation et économiquement supportable, et
+dans la mesure où cela est réalisable sur le plan de la technique et de l’exploitation et économiquement supportable, et
 
 b.
 
-De telle façon que la population touchée ne soit pas sensiblement gênée dans
+de telle façon que la population touchée ne soit pas sensiblement gênée dans
 son bien-être.
 
 2 L’autorité d’exécution ordonne des mesures qui relèvent de l’exploitation ou de la
+
 construction, ou des mesures assurant un entretien dans les règles de l’art.
 3 Lorsque le fonctionnement ou l’utilisation d’armes, d’appareils ou de machines
+
 militaires ne permettent pas d’éviter des immissions de bruit importantes et gênantes, l’autorité d’exécution accorde des allégements.
 4 Les émissions produites par les appareils et machines qui servent au fonctionne-
 
@@ -176,41 +184,44 @@ Art. 5
 Expertise-type et marquage des tondeuses à gazon
 et machines de chantier
 
-1 Les tondeuses à gazon et les machines de chantier entraînées par un moteur ne se-
-
-ront mises dans le commerce qu’après avoir passé avec succès l’expertise-type et
+1 Les tondeuses à gazon et les machines de chantier entraînées par un moteur ne
+seront mises dans le commerce qu’après avoir passé avec succès l’expertise-type et
 avoir été marquées.
-2 Le Département fédéral de l’intérieur définit:
+2 Le Département fédéral de l’environnement, des transports, de l’énergie et de la
+
+communication3 définit:
+
+3
 
 a.
 
-Les tondeuses à gazon et les machines de chantier entraînées par un moteur
+les tondeuses à gazon et les machines de chantier entraînées par un moteur
 qui sont soumises à l’expertise-type et à l’obligation de marquage;
 
 b.
 
-Les exigences en matière de limitation préventive des émissions et en matière de marquage, compte tenu des normes internationales reconnues;
+les exigences en matière de limitation préventive des émissions et en matière
+de marquage, compte tenu des normes internationales reconnues;
 
 c.
 
-Les documents que doit présenter le requérant pour l’expertise-type;
+les documents que doit présenter le requérant pour l’expertise-type;
 
 d.
 
-Les procédés d’expertise, de mesure et de calcul à utiliser;
+les procédés d’expertise, de mesure et de calcul à utiliser;
 
 e.
 
-Les tâches de contrôle des autorités fédérales et cantonales;
+les tâches de contrôle des autorités fédérales et cantonales;
 
 f.
 
-La reconnaissance des expertises et marquages étrangers.
+la reconnaissance des expertises et marquages étrangers.
 
-3 Le Laboratoire fédéral d’essai des matériaux et Institut de recherches pour l’indus-
-
-trie, le génie civil et les arts et métiers à Dübendorf (EMPA/LFEM) est le service
-chargé des expertises.
+La désignation de l’unité administrative a été adaptée selon l’art. 4a de l’O du
+15 juin 1998 sur les publications officielles (RS 170.512.1). Il a été tenu compte de cette
+modification dans tout le présent texte.
 
 3
 
@@ -218,7 +229,12 @@ chargé des expertises.
 
 Protection de l'équilibre écologique
 
-4 L’Office fédéral de l’environnement, des forêts et du paysage3 est le service qui délivre les autorisations.
+3 Le Laboratoire fédéral d’essai des matériaux et Institut de recherches pour l’indus-
+
+trie, le génie civil et les arts et métiers à Dübendorf (EMPA/LFEM) est le service
+chargé des expertises.
+4 L’Office fédéral de l’environnement, des forêts et du paysage4 est le service qui
+délivre les autorisations.
 
 Art. 6
 
@@ -241,18 +257,18 @@ Limitation des émissions de nouvelles installations fixes
 ment aux dispositions de l’autorité d’exécution:
 a.
 
-Dans la mesure où cela est réalisable sur le plan de la technique et de l’exploitation et économiquement supportable, et
+dans la mesure où cela est réalisable sur le plan de la technique et de l’exploitation et économiquement supportable, et
 
 b.
 
-De telle façon que les immissions de bruit dues exclusivement à
-l’installation en cause ne dépassent pas les valeurs de planification.
+de telle façon que les immissions de bruit dues exclusivement à l’installation
+en cause ne dépassent pas les valeurs de planification.
 
 2 L’autorité d’exécution accorde des allégements dans la mesure où le respect des
 
 valeurs de planification constituerait une charge disproportionnée pour l’installation
 et que cette dernière présente un intérêt public prépondérant, notamment sur le plan
-de l’aménagement du territoire. Les valeurs limites d’immission ne doivent cependant pas être dépassées.4
+de l’aménagement du territoire. Les valeurs limites d’immission ne doivent cependant pas être dépassées.5
 Art. 8
 
 Limitation des émissions d’installations fixes modifiées
@@ -262,16 +278,15 @@ Limitation des émissions d’installations fixes modifiées
 présente ordonnance est modifiée, les émissions de bruit des éléments d’installation
 nouveaux ou modifiés devront, conformément aux dispositions de l’autorité d’exécution, être limitées dans la mesure où cela est réalisable sur le plan de la technique
 et de l’exploitation, et économiquement supportable.
-2 Lorsque l’installation est notablement modifiée, les émissions de bruit de l’ensemble de l’installation devront au moins être limitées de façon à ne pas dépasser les
+2 Lorsque l’installation est notablement modifiée, les émissions de bruit de l’ensem-
+
+ble de l’installation devront au moins être limitées de façon à ne pas dépasser les
 valeurs limites d’immission.
 3 Les transformations, agrandissements et modifications d’exploitation provoqués
+
 par le détenteur de l’installation sont considérés comme des modifications notables
-d’une installation fixe lorsqu’il y a lieu de s’attendre à ce que l’installation même ou
-l’utilisation accrue des voies de communication existantes entraînera la perception
-d’immissions de bruit plus élevées. La reconstruction d’installations est considérée
-dans tous les cas comme modification notable.
-3
 4
+5
 
 4
 
@@ -284,7 +299,11 @@ Protection contre le bruit
 
 814.41
 
-4 Lorsqu’une nouvelle installation fixe est modifiée, l’article 7 est applicable.5
+d’une installation fixe lorsqu’il y a lieu de s’attendre à ce que l’installation même ou
+l’utilisation accrue des voies de communication existantes entraînera la perception
+d’immissions de bruit plus élevées. La reconstruction d’installations est considérée
+dans tous les cas comme modification notable.
+4 Lorsqu’une nouvelle installation fixe est modifiée, l’art. 7 est applicable.6
 
 Art. 9
 
@@ -294,11 +313,12 @@ L’exploitation d’installations fixes nouvelles ou notablement modifiées ne 
 entraîner:
 a.
 
-Un dépassement des valeurs limites d’immission consécutif à l’utilisation accrue d’une voie de communication ou
+un dépassement des valeurs limites d’immission consécutif à l’utilisation
+accrue d’une voie de communication ou
 
 b.
 
-La perception d’immissions de bruit plus élevées en raison de l’utilisation
+la perception d’immissions de bruit plus élevées en raison de l’utilisation
 accrue d’une voie de communication nécessitant un assainissement.
 
 Art. 10
@@ -307,8 +327,10 @@ Isolation acoustique des bâtiments existants
 
 1 Lorsque pour les installations fixes nouvelles ou notablement modifiées, publiques
 
-ou concessionnaires, il n’est pas possible de respecter les exigences requises aux articles 7, 2e alinéa, et 8, 2e alinéa, ou à l’article 9, l’autorité d’exécution oblige les
-propriétaires des bâtiments existants exposés au bruit à insonoriser, au sens de l’annexe 1, les fenêtres des locaux à usage sensible au bruit.
+ou concessionnaires, il n’est pas possible de respecter les exigences requises aux
+art. 7, al. 2, et 8, al. 2, ou à l’art. 9, l’autorité d’exécution oblige les propriétaires des
+bâtiments existants exposés au bruit à insonoriser, au sens de l’annexe 1, les fenêtres
+des locaux à usage sensible au bruit.
 2 Les propriétaires des bâtiments peuvent, avec l’assentiment de l’autorité d’exécu-
 
 tion, appliquer à leurs bâtiments d’autres mesures d’isolation acoustique, si ces dernières réduisent le bruit à l’intérieur des locaux dans la même proportion.
@@ -316,16 +338,16 @@ tion, appliquer à leurs bâtiments d’autres mesures d’isolation acoustique,
 
 a.
 
-L’on peut présumer qu’elles n’apporteront pas une réduction perceptible du
+l’on peut présumer qu’elles n’apporteront pas une réduction perceptible du
 bruit dans le bâtiment;
 
 b.
 
-Des intérêts prépondérants de la protection des sites ou des monuments historiques s’y opposent;
+des intérêts prépondérants de la protection des sites ou des monuments historiques s’y opposent;
 
 c.
 
-Le bâtiment sera vraisemblablement démoli dans les trois ans qui suivent la
+le bâtiment sera vraisemblablement démoli dans les trois ans qui suivent la
 mise en service de l’installation nouvelle ou modifiée ou que, dans ce délai,
 les locaux concernés seront affectés à un usage insensible au bruit.
 
@@ -336,19 +358,11 @@ Coût
 1 Le détenteur de l’installation nouvelle ou notablement modifiée supporte les frais
 
 de la limitation des émissions que provoque son installation.
-2 Lorsque le propriétaire d’un bâtiment doit prendre des mesures d’isolation acoustique au sens de l’article 10, 1er alinéa, le détenteur de l’installation prend en outre à
-sa charge les frais usuels locaux, dûment justifiés, pour:
+2 Lorsque le propriétaire d’un bâtiment doit prendre des mesures d’isolation acousti-
 
-5
-
-a.
-
-L’établissement du projet et la direction des travaux;
-
-b.
-
-L’insonorisation nécessaire des fenêtres au sens de l’annexe 1 et les travaux
-d’adaptation indispensables qui en découlent;
+que au sens de l’art. 10, al. 1, le détenteur de l’installation prend en outre à sa charge
+les frais usuels locaux, dûment justifiés, pour:
+6
 
 Nouvelle teneur selon le ch. I de l’O du 16 juin 1997, en vigueur depuis le 1er août 1997
 (RO 1997 1588).
@@ -359,20 +373,30 @@ Nouvelle teneur selon le ch. I de l’O du 16 juin 1997, en vigueur depuis le 1e
 
 Protection de l'équilibre écologique
 
+a.
+
+l’établissement du projet et la direction des travaux;
+
+b.
+
+l’insonorisation nécessaire des fenêtres au sens de l’annexe 1 et les travaux
+d’adaptation indispensables qui en découlent;
+
 c.
 
-Le financement si, malgré la demande d’avance de frais faite par le propriétaire du bâtiment, le détenteur de l’installation n’a versé aucun acompte;
+le financement si, malgré la demande d’avance de frais faite par le propriétaire du bâtiment, le détenteur de l’installation n’a versé aucun acompte;
 
 d.
 
-Les taxes éventuelles.
+les taxes éventuelles.
 
-3 Lorsque le propriétaire du bâtiment doit prendre des mesures d’isolation acousti-
+3 Lorsque le propriétaire du bâtiment doit prendre des mesures d’isolation acoustique
 
-que au sens de l’article 10, 2e alinéa, le détenteur de l’installation supporte les frais
-usuels locaux, dûment justifiés, pour autant qu’ils n’excèdent pas ceux du 2e alinéa.
-Les autres frais sont à la charge du propriétaire du bâtiment.
+au sens de l’art. 10, al. 2, le détenteur de l’installation supporte les frais usuels
+locaux, dûment justifiés, pour autant qu’ils n’excèdent pas ceux de l’al. 2. Les autres
+frais sont à la charge du propriétaire du bâtiment.
 4 Lorsque des limitations d’émissions ou des mesures d’isolation acoustique doivent
+
 être prises en raison du bruit produit par plusieurs installations, les frais qui en résultent seront répartis proportionnellement aux immissions de bruit de chacune des
 installations concernées.
 5 Les frais d’entretien et de renouvellement des mesures d’isolation acoustique sont
@@ -404,35 +428,36 @@ valeurs limites d’immission, l’autorité d’exécution ordonne l’assainis
 
 a.
 
-Dans la mesure où cela est réalisable sur le plan de la technique et de l’exploitation et économiquement supportable, et
+dans la mesure où cela est réalisable sur le plan de la technique et de l’exploitation et économiquement supportable, et
 
 b.
 
-De telle façon que les valeurs limites d’immission ne soient plus dépassées.
+de telle façon que les valeurs limites d’immission ne soient plus dépassées.
 
 3 Lorsqu’aucun intérêt prépondérant ne s’y oppose, l’autorité d’exécution accorde la
 
 priorité aux mesures qui empêchent ou réduisent la formation de bruit plutôt qu’à
 celles qui empêchent ou réduisent uniquement sa propagation.
-4 L’assainissement ne doit pas être entrepris lorsque:
 
 6
-
-a.
-
-Le dépassement des valeurs limites d’immission touche uniquement des zones à bâtir qui ne sont pas encore équipées;
-
-b.
-
-Sur la base du droit cantonal en matière de construction et d’aménagement
-du territoire, des mesures de planification, d’aménagement ou de construction sont prises sur le lieu des immissions de bruit, qui permettent de res-
 
 Protection contre le bruit
 
 814.41
 
-pecter les valeurs limites d’immission jusqu’à l’échéance des délais fixés
+4 L’assainissement ne doit pas être entrepris lorsque:
+
+a.
+
+le dépassement des valeurs limites d’immission touche uniquement des
+zones à bâtir qui ne sont pas encore équipées;
+
+b.
+
+sur la base du droit cantonal en matière de construction et d’aménagement
+du territoire, des mesures de planification, d’aménagement ou de construction sont prises sur le lieu des immissions de bruit, qui permettent de respecter les valeurs limites d’immission jusqu’à l’échéance des délais fixés
 (art. 17).
+
 Art. 14
 
 Allégements en cas d’assainissement
@@ -441,11 +466,11 @@ Allégements en cas d’assainissement
 
 a.
 
-L’assainissement entraverait de manière excessive l’exploitation ou entraînerait des frais disproportionnés;
+l’assainissement entraverait de manière excessive l’exploitation ou entraînerait des frais disproportionnés;
 
 b.
 
-Des intérêts prépondérants, notamment dans les domaines de la protection
+des intérêts prépondérants, notamment dans les domaines de la protection
 des sites, de la nature et du paysage, de la sécurité de la circulation et de
 l’exploitation ainsi que de la défense générale s’opposent à l’assainissement.
 
@@ -467,40 +492,37 @@ tion, appliquer à leurs bâtiments d’autres mesures d’isolation acoustique,
 
 a.
 
-L’on peut présumer qu’elles n’apporteront pas une réduction perceptible du
+l’on peut présumer qu’elles n’apporteront pas une réduction perceptible du
 bruit dans le bâtiment;
 
 b.
 
-Des intérêts prépondérants de la protection des sites ou des monuments historiques s’y opposent;
+des intérêts prépondérants de la protection des sites ou des monuments historiques s’y opposent;
 
 c.
 
-Le bâtiment sera vraisemblablement démoli dans les trois ans qui suivent
+le bâtiment sera vraisemblablement démoli dans les trois ans qui suivent
 l’ordre de prendre des mesures d’isolation acoustique ou que, dans ce délai,
 les locaux concernés seront affectés à un usage insensible au bruit.
-
-Art. 16
-
-Coût
-
-1 Le détenteur de l’installation supporte les frais d’assainissement de son installa-
-
-tion.
-2 Le détenteur d’une installation publique ou concessionnaire supporte en outre, se-
-
-lon l’article 11, les frais des mesures d’isolation acoustique appliquées à des bâtiments existants, lorsqu’il ne lui a pas été possible, au sens de l’article 20, 2e alinéa,
-de la loi, de se libérer de cette obligation.
-3 Lorsqu’il y a lieu de procéder à un assainissement ou de prendre des mesures
-d’isolation acoustique en raison du bruit produit par plusieurs installations, les frais
-qui en résultent seront répartis proportionnellement aux immissions de bruit de chacune des installations concernées.
 
 7
 
 814.41
+Art. 16
 
 Protection de l'équilibre écologique
 
+Coût
+
+1 Le détenteur de l’installation supporte les frais d’assainissement de son installation.
+2 Le détenteur d’une installation publique ou concessionnaire supporte en outre,
+
+selon l’art. 11, les frais des mesures d’isolation acoustique appliquées à des bâtiments existants, lorsqu’il ne lui a pas été possible, au sens de l’art. 20, al. 2, de la loi,
+de se libérer de cette obligation.
+3 Lorsqu’il y a lieu de procéder à un assainissement ou de prendre des mesures
+
+d’isolation acoustique en raison du bruit produit par plusieurs installations, les frais
+qui en résultent seront répartis proportionnellement aux immissions de bruit de chacune des installations concernées.
 4 Les frais d’entretien et de renouvellement des mesures d’isolation acoustique sont
 
 à la charge du propriétaire du bâtiment.
@@ -515,95 +537,109 @@ tion acoustique en fonction de l’urgence de chaque cas.
 
 a.
 
-L’importance du dépassement des valeurs limites d’immission;
+l’importance du dépassement des valeurs limites d’immission;
 
 b.
 
-Le nombre des personnes touchées par le bruit;
+le nombre des personnes touchées par le bruit;
 
 c.
 
-Le rapport coût-utilité.
+le rapport coût-utilité.
 
 3 L’assainissement et les mesures d’isolation acoustique devront être exécutés au
 
 plus tard dans les quinze ans qui suivent l’entrée en vigueur de la présente ordonnance.
+4 Le délai pour réaliser les assainissements et les mesures d’isolation acoustique sur
+
+les routes (al. 3) est prolongé:
+a.
+
+pour les routes nationales: jusqu’au 31 mars 2015 au plus tard;
+
+b.
+
+pour les routes principales selon l’art. 12 de la loi fédérale du 22 mars 1985
+concernant l’utilisation de l’impôt sur les huiles minérales à affectation obligatoire (LUMin)7 et pour les autres routes: jusqu’au 31 mars 2018 au plus
+tard.8
+
+5 Pour la réalisation des assainissements et des mesures d’isolation acoustique con-
+
+cernant les installations ferroviaires, les délais sont fixés dans la loi fédérale du
+24 mars 2000 sur la réduction du bruit émis par les chemins de fer9.10
+
+7
+8
+9
+10
+
+8
+
+RS 725.116.2
+Introduit par le ch. I de l’O du 1er sept. 2004, en vigueur depuis le 1er oct. 2004
+(RO 2004 4167).
+RS 742.144
+Introduit par le ch. I de l’O du 1er sept. 2004, en vigueur depuis le 1er oct. 2004
+(RO 2004 4167).
+
+Protection contre le bruit
+
 Art. 18
+
+814.41
 
 Contrôles
 
 L’autorité d’exécution s’assurera, au plus tard un an après l’exécution de l’assainissement et des mesures d’isolation acoustique, s’ils correspondent aux mesures qui
 ont été ordonnées. En cas de doute, elle examine l’efficacité des mesures.
-Art. 19
+Art. 1911
+Art. 2012
 
-Programmes d’assainissement des routes
+Enquêtes périodiques
 
-1 Se fondant sur le cadastre de bruit (art. 37), les cantons établissent des programmes
+1 L’Office fédéral de l’environnement, des forêts et du paysage enquête périodique-
 
-sur l’assainissement et les mesures d’isolation acoustique prévus à court et à moyen
-terme pour les routes.
-2 Les programmes d’assainissement comprennent des données sur:
-
-6
-
-8
+ment auprès des autorités d’exécution pour connaître l’état des assainissements et
+des mesures d’isolation acoustique concernant notamment les routes, les installations
+ferroviaires, les aérodromes et les installations de tir, ainsi que sur les places de tir et
+d’exercice militaires.
+2 Il demande tous les deux ans aux cantons:
 
 a.
 
-L’exposition au bruit selon le cadastre;
+un aperçu:
+1. des routes et des tronçons routiers situés sur le territoire cantonal qui
+nécessitent un assainissement,
+2. des délais dans lesquels ces routes et ces tronçons routiers seront assainis,
+3. du coût total des assainissements et des mesures d’isolation acoustique,
+et
+4. du nombre de personnes concernées par des immissions de bruit supérieures aux valeurs limites d’immission et aux valeurs d’alarme;
 
 b.
 
-Les routes ayant besoin d’être assainies;
+un rapport sur:
+1. les assainissements de routes ou de tronçons routiers et les mesures
+d’isolation acoustique réalisés au cours des deux années précédentes, et
+sur
+2. l’efficacité et le coût de ces assainissements et de ces mesures
+d’isolation acoustique.
 
-c.
+3 Il évalue ces informations en particulier du point de vue de l’avancement des tra-
 
-L’assainissement et les mesures d’isolation acoustique prévus;
+vaux d’assainissement ainsi que du coût et de l’efficacité des mesures. Il communique les résultats aux autorités d’exécution et les publie.
 
-d.
+11
+12
 
-Les mesures prévues en lieu et place de l’assainissement au sens du droit
-cantonal en matière de construction et d’aménagement du territoire (art. 13,
-4e al., let. b);
+Abrogé par le ch. I de l’O du 1er sept. 2004, avec effet au 1er oct. 2004 (RO 2004 4167).
+Nouvelle teneur selon le ch. I de l’O du 1er sept. 2004, en vigueur depuis le 1er oct. 2004
+(RO 2004 4167).
 
-e.
-
-L’efficacité de l’assainissement;
-
-f.
-
-Les allégements prévus pour l’assainissement;
-
-g.
-
-Le programme de réalisation des mesures;
-
-h.
-
-Le coût approximatif des mesures;
-
-i.
-
-La coordination des mesures avec le plan directeur selon l’article 8 de la loi
-fédérale du 22 juin 1979 sur l’aménagement du territoire6.
-
-RS 700
-
-Protection contre le bruit
+9
 
 814.41
 
-3 Les cantons déposent les programmes à l’Office fédéral de l’environnement, des
-
-forêts et du paysage. Celui-ci examine avec l’Office fédéral des routes si les programmes, en particulier les allégements prévus pour l’assainissement, correspondent
-aux prescriptions de la présente ordonnance. Lorsque les exigences ne sont pas satisfaites, l’Office fédéral de l’environnement, des forêts et du paysage retourne les
-programmes aux cantons pour mise au point.
-Art. 20
-
-Devoir d’informer l’Office fédéral de l’environnement, des forêts et
-du paysage
-
-Les autorités d’exécution informent tous les deux ans l’Office fédéral de l’environnement, des forêts et du paysage sur l’état de l’assainissement et des mesures d’isolation acoustique inhérents aux installations ferroviaires, aérodromes civils et militaires, installations de tir, ainsi qu’aux places de tir et d’exercice militaires.
+Protection de l'équilibre écologique
 
 Section 2
 Subventions fédérales à l’assainissement et aux mesures d’isolation
@@ -616,47 +652,39 @@ Droit aux subventions
 
 l’assainissement et des mesures d’isolation acoustique appliqués à des bâtiments
 existants.
-2 Elle n’en accorde qu’aux mesures indiquées dans le programme d’assainissement
-des routes examiné et pour lesquelles le propriétaire de la route est tenu de prendre
-les frais à sa charge.
+2 Elle n’en accorde que pour les mesures d’assainissement et d’isolation acoustique:
 
-Art. 22
-
-Taux de subvention
-
-1 Les taux de subvention pour l’assainissement et les mesures d’isolation acoustique
-
-sont déterminés:
 a.
 
-Pour les routes nationales, selon les articles 7 et 10 de la loi fédérale du 22
-mars 19857 concernant l’utilisation du produit des droits d’entrée sur les carburants;
+prévues dans les projets d’assainissement déjà examinés (art. 24a), et
 
 b.
 
-Pour les routes principales, selon l’article 13 de la loi fédérale concernant
-l’utilisation du produit des droits d’entrée sur les carburants.
+pour lesquelles le propriétaire de la route est tenu de prendre les frais à sa
+charge.13
 
-2 Les taux de contribution pour l’assainissement et les mesures d’isolation acoustique concernant le reste du réseau routier s’échelonnent, en fonction de la capacité financière des cantons, entre 40 et 60 pour cent des frais pouvant être portés en
-compte.8 Si les mesures prises constituent une charge financière particulièrement
+Art. 2214
 
-7
-8
+Taux de subvention
 
-RS 725.116.2. Actuellement «LF concernant l'utilisation de l'impôt sur les huiles
-minérales à affectation obligatoire».
-Nouvelle teneur selon le ch. I de l’O du 16 juin 1997, en vigueur depuis le 1er août 1997
-(RO 1997 1588).
+1 Les taux de subvention pour les assainissements et les mesures d’isolation acousti-
 
-9
+que sont déterminés:
+a.
 
-814.41
+pour les routes nationales: selon les art. 7 et 10 LUMin15;
 
-Protection de l'équilibre écologique
+b.
 
-élevée pour le propriétaire de la route, le taux de subvention déterminé peut, en
-fonction de cette charge, être augmenté au plus de 10 pour cent à valoir sur les frais
-pouvant être portés en compte.
+pour les routes principales: selon l’art. 13 LUMin.
+
+2 Les taux de subvention pour les assainissements et les mesures d’isolation acousti-
+
+que concernant les autres routes s’échelonnent, en fonction de la capacité financière
+des cantons, entre 20 et 30 % des frais pouvant être portés en compte. Si les mesures
+prises constituent une charge financière particulièrement élevée pour le propriétaire
+de la route, le taux de subvention déterminé peut, en fonction de cette charge, être
+augmenté au plus de 5 % à valoir sur les frais pouvant être portés en compte.
 Art. 23
 
 Coût pouvant être porté en compte
@@ -665,83 +693,218 @@ Coût pouvant être porté en compte
 
 une relation directe avec les travaux, y compris ceux qui résultent de la détermination des immissions de bruit.
 2 Les indemnités versées aux autorités et aux commissions ainsi que les frais relatifs
+
 à l’obtention des crédits de construction et au paiement de leurs intérêts ne peuvent
 pas être portés en compte lors d’un assainissement. Les frais d’entretien, tant en ce
 qui concerne la construction que l’exploitation et le renouvellement de l’assainissement ne peuvent être portés en compte que pour les routes nationales.
 3 En cas de mesures d’isolation acoustique, les frais portés en compte sont ceux que
-le propriétaire de la route doit prendre à sa charge au sens de l’article 16, 2e et 3e alinéas.
 
-Art. 24
+le propriétaire de la route doit prendre à sa charge au sens de l’art. 16, al. 2 et 3.
+13
+14
+15
 
-Plans pluriannuels
-
-1 Sur la base des programmes d’assainissement de routes qui ont été examinés, les
-
-cantons établissent chaque année un plan des mesures qu’il est prévu de réaliser au
-cours des années suivantes (plan pluriannuel).
-2 Les plans pluriannuels comprennent pour chaque tronçon de route:
-
-a.
-
-L’assainissement et les mesures d’isolation acoustique prévus;
-
-b.
-
-Les devis pour les frais portés en compte;
-
-c.
-
-Les subventions fédérales qui en résultent.
-
-3 Les cantons transmettent régulièrement les plans pluriannuels jusqu’à fin septem-
-
-bre à l’Office fédéral des routes.
-Art. 25
-
-Attribution des crédits
-
-1 L’Office fédéral des routes fixe pour chaque canton, avec l’assentiment de l’Office
-
-fédéral de l’environnement, des forêts et du paysage les crédits de paiement qui peuvent être portés pour l’assainissement et les mesures d’isolation acoustique sur l’année faisant l’objet du devis et sur les années suivantes comprises dans le plan pluriannuel. Sont déterminants les demandes des cantons ainsi que les moyens à disposition sur la base du devis et du plan financier de la Confédération.
-2 Les cantons mettent leurs plans pluriannuels à jour sur la base des crédits qui leurs
-sont alloués, et ils les envoient à l’Office fédéral des routes.
-
-Art. 26
-
-Crédit d’engagement
-
-1 L’Office fédéral des routes ne garantit les crédits que pour les projets contenus
-
-dans les plans pluriannuels mis à jour.
 10
+
+Nouvelle teneur selon le ch. I de l’O du 1er sept. 2004, en vigueur depuis le 1er oct. 2004
+(RO 2004 4167).
+Nouvelle teneur selon le ch. I de l’O du 1er sept. 2004, en vigueur depuis le 1er oct. 2004
+et, pour l'al. 2, depuis le 1er janv. 2004 (RO 2004 4167).
+RS 725.116.2
 
 Protection contre le bruit
 
+Art. 2416
+
 814.41
 
-2 La garantie du crédit cesse lorsque, dans les trois ans qui suivent son attribution, la
+Plans pluriannuels
 
-mise en oeuvre du projet n’est pas commencée. Le canton peut réintroduire le projet
-dans le plan pluriannuel.
-3 Pour des projets importants, qui vont au-delà du plan pluriannuel, la subvention
+1 Sur la base des cadastres de bruit (art. 37), les cantons établissent chaque année un
 
-fédérale est garantie par des crédits partiels.
+plan des mesures qu’il est prévu de réaliser au cours des années suivantes pour les
+routes nationales, pour les routes principales selon l’art. 12 LUMin17 et pour les
+autres routes (plan pluriannuel). Ce plan comprend:
+a.
+
+la spécification des routes ou des tronçons routiers qui nécessitent un assainissement;
+
+b.
+
+les mesures d’assainissement et d’isolation acoustique prévues pour ces routes;
+
+c.
+
+une estimation des coûts pour ces mesures et le montant des subventions
+fédérales qui en résultent;
+
+d.
+
+la date prévue de dépôt des projets d’assainissement (art. 24a), et
+
+e.
+
+le cas échéant, des indications sur les possibilités d’intégrer des installations
+photovoltaïques dans les parois antibruit.
+
+2 Les cantons remettent leurs plans pluriannuels à l’Office fédéral des routes à la
+
+demande de celui-ci; les plans sont remis en deux exemplaires.
+Art. 24a18
+
+Projets d’assainissement
+
+1 Sur la base des plans pluriannuels, les cantons élaborent des projets d’assainisse-
+
+ment.
+2 Les projets d’assainissement comprennent:
+
+16
+17
+18
+
+a.
+
+la spécification des routes ou des tronçons routiers qui nécessitent un assainissement;
+
+b.
+
+des indications sur l’exposition au bruit selon le cadastre (art. 37, al. 2);
+
+c.
+
+les exigences requises en matière d’aménagement du territoire pour le développement des zones concernées;
+
+d.
+
+des indications sur les mesures d’assainissement et d’isolation acoustique
+prévues;
+
+e.
+
+des indications sur l’efficacité des assainissements;
+
+f.
+
+les motifs des demandes d’allégement pour les assainissements;
+
+g.
+
+le calendrier prévu pour la réalisation des mesures;
+
+h.
+
+les devis pour les frais pouvant être portés en compte.
+
+Nouvelle teneur selon le ch. I de l’O du 1er sept. 2004, en vigueur depuis le 1er oct. 2004
+(RO 2004 4167).
+RS 725.116.2
+Introduit par le ch. I de l’O du 1er sept. 2004, en vigueur depuis le 1er oct. 2004
+(RO 2004 4167).
+
+11
+
+814.41
+
+Protection de l'équilibre écologique
+
+Art. 24b19
+
+Examen des projets d’assainissement
+
+1 Pour les routes selon l’art. 17, al. 4, let. b, les cantons remettent, avant d’entamer la
+
+procédure cantonale d’autorisation, les projets d’assainissement en deux exemplaires
+à l’Office fédéral de l’environnement, des forêts et du paysage. Celui-ci examine ces
+projets avec les organes fédéraux concernés, dont notamment l’Office fédéral des
+routes et l’Office fédéral de la culture.
+2 L’Office fédéral de l’environnement, des forêts et du paysage signale aux cantons,
+
+dans un délai de trois mois, quelles parties des projets peuvent être financées par la
+Confédération. Il leur renvoie les projets pour révision si les prescriptions de la présente ordonnance ne sont pas respectées.
+3 Dans le cas des routes nationales, la procédure prévue pour les projets définitifs à
+
+l’art. 13 de l’ordonnance du 18 décembre 1995 sur les routes nationales20 s’applique.
+Art. 2521
+
+Attribution des moyens financiers
+
+L’Office fédéral des routes fixe, avec l’assentiment de l’Office fédéral de l’environnement, des forêts et du paysage, le montant des subventions fédérales que les différents cantons peuvent affecter aux mesures d’assainissement et d’isolation acoustique. Sont déterminants les frais des mesures prévues dans les projets d’assainissement examinés ainsi que les moyens à disposition sur la base du budget et du plan
+financier de la Confédération.
+Art. 2622
+
+Garantie du crédit
+
+1 L’Office fédéral des routes ne garantit les crédits pour les autres routes que si les
+
+projets d’assainissement:
+a.
+
+figurent dans les plans pluriannuels;
+
+b.
+
+bénéficient d’un permis de construire cantonal valable, et
+
+c.
+
+font l’objet d’un arrêté par lequel l’autorité compétente a ouvert le crédit
+nécessaire.
+
+2 La garantie du crédit expire pour les projets ou parties de projets qui n’ont pas été
+
+réalisés dans les quatre ans qui suivent son attribution. Le canton peut soumettre à
+nouveau à l’Office fédéral des routes le projet ou les parties de projet non encore
+réalisés.
+3 La garantie du crédit pour les routes principales est régie par l’ordonnance du
+8 avril 1987 sur les routes principales23.
+
+19
+20
+21
+22
+23
+
+12
+
+Introduit par le ch. I de l’O du 1er sept. 2004, en vigueur depuis le 1er oct. 2004
+(RO 2004 4167).
+RS 725.111
+Nouvelle teneur selon le ch. I de l’O du 1er sept. 2004, en vigueur depuis le 1er oct. 2004
+(RO 2004 4167).
+Nouvelle teneur selon le ch. I de l’O du 1er sept. 2004, en vigueur depuis le 1er oct. 2004
+(RO 2004 4167).
+RS 725.116.23
+
+Protection contre le bruit
+
 Art. 27
+
+814.41
 
 Dépassement de devis
 
-Les cantons annoncent immédiatement à l’Office fédéral des routes les dépassements
-de devis prévisibles en les justifiant. Faute de quoi, les frais supplémentaires ne seront pas subventionnés.
+Les cantons annoncent immédiatement à l’Office fédéral des routes les dépassements de devis prévisibles en les justifiant. Faute de quoi, les frais supplémentaires
+ne seront pas subventionnés.
 Art. 28
 
 Compte final et paiement des contributions
 
 1 Les cantons envoient les comptes finaux à l’Office fédéral des routes. Celui-ci con-
 
-trôle les documents et verse les subventions aux cantons. Dans des cas dûment fondés, des acomptes peuvent être accordés jusqu’à 80 pour cent du coût des travaux
-réalisés.
-2 Seuls les projets figurant dans le plan pluriannuel mis à jour pour l’année faisant
-l’objet du devis peuvent prétendre à un compte final et au paiement des contributions.
+trôle les documents et verse les subventions aux cantons. Dans des cas dûment fondés, des acomptes peuvent être accordés jusqu’à 80 % du coût des travaux réalisés.
+2 Les contributions sont payées pour des projets ou parties de projets réalisés dans
+
+les limites du délai fixé pour l’assainissement. Elles sont également payées si:
+a.
+
+le projet d’assainissement a fait l’objet d’une décision cantonale de première
+instance le 30 septembre 2016 au plus tard, et si
+
+b.
+
+l’assainissement n’a pas pu être réalisé dans les délais prévus à l’art. 17,
+al. 4, let. b, en raison d’une procédure de recours.24
 
 Chapitre 5
 Exigences posées aux zones à bâtir et permis de construire
@@ -752,11 +915,12 @@ Délimitation de nouvelles zones à bâtir et de nouvelles zones
 requérant une protection accrue contre le bruit
 
 1 Les nouvelles zones à bâtir destinées à des bâtiments comprenant des locaux à
+
 usage sensible au bruit, et les nouvelles zones non constructibles qui requièrent une
 protection accrue contre le bruit, ne peuvent être délimitées qu’en des secteurs où les
 immissions de bruit ne dépassent pas les valeurs de planification ou en des secteurs
 dans lesquels des mesures de planification, d’aménagement ou de construction permettent de respecter ces valeurs.
-2 ...9
+2 ...25
 
 Art. 30
 
@@ -765,18 +929,21 @@ Equipement des zones à bâtir
 Les zones à bâtir destinées à des bâtiments comprenant des locaux à usage sensible
 au bruit, qui ne sont pas encore équipées au moment de la mise en vigueur de la présente ordonnance, ne pourront être équipées que dans la mesure où les valeurs de
 planification sont respectées ou peuvent l’être par un changement du mode d’affectation ou par des mesures de planification, d’aménagement ou de construction.
-9
+L’autorité d’exécution peut accorder des exceptions pour de petites parties de zones
+à bâtir.
+24
+25
 
+Nouvelle teneur selon le ch. I de l’O du 1er sept. 2004, en vigueur depuis le 1er oct. 2004
+(RO 2004 4167).
 Abrogé par le ch. I de l’O du 16 juin 1997 (RO 1997 1588).
 
-11
+13
 
 814.41
 
 Protection de l'équilibre écologique
 
-L’autorité d’exécution peut accorder des exceptions pour de petites parties de zones
-à bâtir.
 Art. 31
 
 Permis de construire dans des secteurs exposés au bruit
@@ -793,10 +960,9 @@ opposé au bruit; ou.
 b.
 
 des mesures de construction ou d’aménagement susceptibles de protéger le
-bâtiment contre le bruit.10
+bâtiment contre le bruit.26
 
-2 Si les mesures fixées au 1er alinéa ne permettent pas de respecter les valeurs limites
-
+2 Si les mesures fixées à l’al. 1 ne permettent pas de respecter les valeurs limites
 d’immission, le permis de construire ne sera délivré qu’avec l’assentiment de l’autorité cantonale et pour autant que l’édification du bâtiment présente un intérêt prépondérant.
 3 Le coût des mesures est à la charge des propriétaires du terrain.
 
@@ -813,29 +979,18 @@ Exigences
 tique des éléments extérieurs et des éléments de séparation des locaux à usage sensible au bruit, ainsi que des escaliers et des équipements, satisfont aux règles reconnues de la construction. Sont notamment applicables, contre le bruit des aérodromes
 civils où circulent de grands avions, les exigences renforcées, et contre le bruit des
 autres installations stationnaires, les exigences minimales selon la norme SIA 181 de
-l’Association suisse des ingénieurs et architectes.11
+l’Association suisse des ingénieurs et architectes.27
 2 Lorsque les valeurs limites d’immission sont dépassées et que les conditions fixées
-à l’article 31, 2e alinéa, pour l’attribution du permis de construire sont remplies,
-l’autorité d’exécution renforce dans une mesure appropriée les exigences posées en
-matière d’insonorisation des éléments extérieurs.
-3 Les exigences s’appliquent également aux éléments extérieurs, aux éléments de sé-
 
-paration, aux escaliers et aux équipements qui sont transformés, remplacés ou montés à neuf. Sur requête, l’autorité d’exécution accorde des allégements lorsque le respect des exigences est disproportionné.
+à l’art. 31, al. 2, pour l’attribution du permis de construire sont remplies, l’autorité
+d’exécution renforce dans une mesure appropriée les exigences posées en matière
+d’insonorisation des éléments extérieurs.
+3 Les exigences s’appliquent également aux éléments extérieurs, aux éléments de
 
-10
-11
-
-12
-
-Nouvelle teneur selon le ch. I de l’O du 16 juin 1997, en vigueur depuis le 1er août 1997
-(RO 1997 1588).
-Nouvelle teneur de la phrase selon le ch. I de l’O du 12 avril 2000 (RO 2000 1388).
-
-Protection contre le bruit
-
+séparation, aux escaliers et aux équipements qui sont transformés, remplacés ou
+montés à neuf. Sur requête, l’autorité d’exécution accorde des allégements lorsque le
+respect des exigences est disproportionné.
 Art. 33
-
-814.41
 
 Eléments extérieurs et éléments de séparation, équipements
 du bâtiment
@@ -843,6 +998,20 @@ du bâtiment
 1 Les éléments extérieurs délimitent un local vers le dehors du bâtiment (p. ex. fenê-
 
 tres, portes et murs extérieurs, toits).
+
+26
+27
+
+14
+
+Nouvelle teneur selon le ch. I de l’O du 16 juin 1997, en vigueur depuis le 1er août 1997
+(RO 1997 1588).
+Nouvelle teneur de la phrase selon le ch. I de l’O du 12 avril 2000 (RO 2000 1388).
+
+Protection contre le bruit
+
+814.41
+
 2 Les éléments de séparation délimitent entre eux les locaux de différentes unités
 
 d’affectation, telles que des appartements (p. ex. parois intérieures, plafonds, portes).
@@ -858,15 +1027,16 @@ Demande de permis de construire
 
 a.
 
-Le bruit extérieur, dans la mesure où les valeurs limites d’immission sont dépassées;
+le bruit extérieur, dans la mesure où les valeurs limites d’immission sont
+dépassées;
 
 b.
 
-L’affectation des locaux;
+l’affectation des locaux;
 
 c.
 
-Les éléments extérieurs et les éléments de séparation des locaux à usage sensible au bruit.
+les éléments extérieurs et les éléments de séparation des locaux à usage sensible au bruit.
 
 2 Pour les projets de construction en des secteurs où les valeurs limites d’immission
 
@@ -880,121 +1050,141 @@ pointages, si les mesures d’isolation acoustique satisfont aux exigences. En c
 doute, elle procède à un examen plus approfondi.
 
 Chapitre 7
-Détermination et évaluation des immissions de bruit extérieur
-des installations fixes
+Détermination, évaluation et contrôle des immissions de bruit extérieur
+dues aux installations fixes28
 Section 1
 Détermination
-Art. 36
+Art. 3629
 
 Détermination obligatoire
 
-1 L’autorité d’exécution détermine les immissions de bruit extérieur des installations
+1 L’autorité d’exécution détermine les immissions de bruit extérieur dues aux instal-
 
-fixes ou ordonne leur détermination si elle présume que les valeurs limites d’exposition y relatives sont dépassées ou qu’elles pourraient l’être.
-2 On tiendra compte de l’évolution future des immissions de bruit. On prendra en
-considération, notamment, l’évolution prévisible des immissions due à la construction de nouvelles installations ou à la modification ou à l’assainissement
+lations fixes ou ordonne leur détermination si elle a des raisons de supposer que les
+valeurs limites d’exposition en vigueur sont déjà ou vont être dépassées.
+2 Elle tient compte des augmentations ou des diminutions des immissions de bruit
 
-13
+auxquelles on peut s’attendre en raison de:
+a.
+
+28
+29
+
+la construction, la modification ou l’assainissement d’installations fixes,
+notamment si les projets concernés sont déjà autorisés ou mis à l’enquête
+publique au moment de la détermination;
+Nouvelle teneur selon le ch. I de l’O du 1er sept. 2004, en vigueur depuis le 1er oct. 2004
+(RO 2004 4167).
+Nouvelle teneur selon le ch. I de l’O du 1er sept. 2004, en vigueur depuis le 1er oct. 2004
+(RO 2004 4167).
+
+15
 
 814.41
+b.
 
 Protection de l'équilibre écologique
 
-d'installations existantes, si les projets concernés sont déjà mis à l’enquête publique
-au moment de la détermination.12
-Art. 37
+la construction, la modification ou la démolition d’autres ouvrages, si les
+projets sont déjà mis à l’enquête publique au moment de la détermination.
+
+3 Pour la détermination des immissions de bruit dues aux installations ferroviaires,
+
+qui sont régies par la loi fédérale du 24 mars 2000 sur la réduction du bruit émis par
+les chemins de fer30, l’autorité tient également compte du répertoire des émissions
+établi conformément à cette loi.
+Art. 3731
 
 Cadastres de bruit
 
-1 Pour
+1 Pour les routes, les installations ferroviaires et les aérodromes, l’autorité d’exécu-
 
-les routes, les installations ferroviaires et les aérodromes, l’autorité
-d’exécution consigne dans un cadastre (cadastre de bruit) les immissions de bruit
-autorisées sur la base des décisions concernant la construction, la modification ou
-l’assainissement de ces installations.13
-
-2 Les cadastres de bruit indiqueront:
+tion consigne dans un cadastre (cadastre de bruit) les immissions de bruit déterminées selon l’art. 36.
+2 Les cadastres de bruit indiquent:
 
 a.
 
-L’exposition au bruit calculée ou mesurée;
+l’exposition au bruit déterminée;
 
 b.
 
-Les modèles de calcul utilisés;
+les modèles de calcul utilisés;
 
 c.
 
-Les données d’entrée pour le calcul du bruit;
+les données d’entrée pour le calcul du bruit;
 
 d.
 
-L’affectation des secteurs exposés au bruit;
+l’affectation des territoires exposés au bruit selon le plan d’affectation;
 
 e.
 
-Les degrés de sensibilité attribués;
+les degrés de sensibilité attribués;
 
 f.
 
-Les installations et leurs propriétaires.
+les installations et leurs propriétaires;
 
-3 Les immissions de bruit arrêtées dans le cadastre de bruit sont déterminantes pour
+g.
 
-la délimitation et l’équipement de zones à bâtir, pour l’octroi de permis de construire
-et pour les mesures d’isolation acoustique des bâtiments existants.14
-4 Les autorités d’exécution transmettent les cadastres de bruit à l’Office fédéral de
-l’environnement, des forêts et du paysage. L’Office fédéral de l’aviation civile est
-responsable de la détermination des immissions de bruit provoquées par l’aéroport
-de Bâle-Mulhouse sur le territoire suisse.15
-5 Le cadastre de bruit peut être consulté par tout un chacun, pour autant que le secret
+le nombre de personnes concernées par des immissions de bruit supérieures
+aux valeurs limites d’exposition en vigueur.
 
-de fabrication et d’affaires soit assuré et qu’aucun autre intérêt prépondérant ne s’y
-oppose.
-Art. 37a16
+3 L’autorité d’exécution veille à ce que les cadastres soient contrôlés et rectifiés.
+4 Elle remet les cadastres à l’Office fédéral de l’environnement, des forêts et du
 
-Contrôle
+paysage à sa demande. L’office peut édicter des recommandations afin que les données soient saisies et présentées de manière comparable.
+5 L’Office fédéral de l’aviation civile est responsable de la détermination des immis-
 
-1 Pour
+sions de bruit provoquées par l’aéroport de Bâle-Mulhouse sur le territoire suisse.
+6 Toute personne peut consulter les cadastres de bruit dans la mesure où ni le secret
 
-les routes, les installations ferroviaires et les aérodromes, les autorités
-d’exécution déterminent périodiquement les immissions de bruit et les communiquent à l’Office fédéral de l’environnement, des forêts et du paysage.
-2 S’il est établi ou s’il faut s’attendre à ce que les immissions de bruit diffèrent notablement et durablement de celles consignées dans le cadastre de bruit, l’autorité
-d’exécution prend les mesures nécessaires pour l’exécution de la présente ordonnance.
+d’affaires et de fabrication ni d’autres intérêts prépondérants ne s’y opposent.
+Art. 37a32
 
-12
-13
-14
-15
+Fixation des immissions de bruit et contrôle
+
+1 Dans sa décision concernant la construction, la modification ou l’assainissement
+
+d’une installation, l’autorité d’exécution consigne les immissions de bruit admissibles.
+
+30
+31
+32
+
 16
 
-14
-
-Nouvelle teneur selon le ch. I de l’O du 12 avril 2000 (RO 2000 1388).
-Nouvelle teneur selon le ch. I de l’O du 12 avril 2000 (RO 2000 1388).
-Nouvelle teneur selon le ch. I de l’O du 12 avril 2000 (RO 2000 1388).
-Nouvelle teneur selon le ch. I de l’O du 12 avril 2000 (RO 2000 1388).
-Introduit par le ch. I de l’O du 12 avril 2000 (RO 2000 1388).
+RS 742.144
+Nouvelle teneur selon le ch. I de l’O du 1er sept. 2004, en vigueur depuis le 1er oct. 2004
+(RO 2004 4167).
+Introduit par le ch. I de l’O du 12 avril 2000 (RO 2000 1388). Nouvelle teneur selon le
+ch. I de l’O du 1er sept. 2004, en vigueur depuis le 1er oct. 2004 (RO 2004 4167).
 
 Protection contre le bruit
 
-Art. 38
-
 814.41
+
+2 S’il est établi ou à craindre que les immissions de bruit dues à l’installation diffèrent notablement et durablement des immissions consignées dans la décision,
+l’autorité d’exécution prend les mesures nécessaires.
+3 L’Office fédéral de l’environnement, des forêts et du paysage peut édicter des
+
+recommandations afin que les immissions de bruit consignées dans ces décisions
+soient saisies et présentées de manière comparable.
+Art. 38
 
 Méthodes de détermination
 
-1 Les immissions de bruit sont déterminées sous forme du niveau d’évaluation Lr
+1 Les immissions de bruit sont déterminées sous forme de niveau d’évaluation Lr ou
 
-(annexes 3 à 7, ch. 3) ou L max (annexe 5, ch. 4) sur la base de calculs ou de mesures.
+de niveau maximum Lmax sur la base de calculs ou de mesures.33
 2 Les immissions de bruit des avions sont en principe déterminées par calcul. Les
 
 calculs doivent être effectués conformément à l’état admis de la technique. L’Office
 fédéral de l’environnement, des forêts et du paysage recommande des méthodes de
-calcul appropriées.17
-3 18 Les exigences en matière de modèles de calcul et d’appareils de mesure seront
+calcul appropriées.34
+3 Les exigences en matière de modèles de calcul et d’appareils de mesure seront conformes à l’annexe 2.35
 
-conformes à l’annexe 2.
 Art. 39
 
 Lieu de la détermination
@@ -1006,7 +1196,9 @@ peuvent aussi être déterminées à proximité des bâtiments.
 2 Sur le secteur non construit de zones qui requièrent une protection accrue contre le
 
 bruit, les immissions de bruit seront déterminées à 1,5 m du sol.
-3 Dans les zones à bâtir non encore construites, les immissions de bruit seront déterminées là où, conformément au droit sur l’aménagement du territoire et des constructions, pourront être érigés des bâtiments comprenant des locaux à usage sensible
+3 Dans les zones à bâtir non encore construites, les immissions de bruit seront déter-
+
+minées là où, conformément au droit sur l’aménagement du territoire et des constructions, pourront être érigés des bâtiments comprenant des locaux à usage sensible
 au bruit.
 
 Section 2
@@ -1021,24 +1213,29 @@ Valeurs limites d’exposition
 
 installations fixes sur la base des valeurs limites d’exposition selon les annexes 3 et
 suivantes.
-2 Les valeurs limites d’exposition sont aussi dépassées lorsque la somme des immissions de bruit de même genre, provenant de plusieurs installations, leur est supérieure. Ce principe n’est pas valable pour les valeurs de planification de nouvelles
-installations fixes (art. 7, 1er al.).
-3 Lorsque les valeurs limites d’exposition font défaut, l’autorité d’exécution évalue
 
-les immissions de bruit au sens de l’article 15 de la loi. Elle tient compte également
-des articles 19 et 23 de la loi.
+33
+34
+35
 
-17
-18
-
+Nouvelle teneur selon le ch. I de l’O du 1er sept. 2004, en vigueur depuis le 1er oct. 2004
+(RO 2004 4167).
 Introduit par le ch. I de l’O du 12 avril 2000 (RO 2000 1388).
 Anciennement al. 2.
 
-15
+17
 
 814.41
 
 Protection de l'équilibre écologique
+
+2 Les valeurs limites d’exposition sont aussi dépassées lorsque la somme des immis-
+
+sions de bruit de même genre, provenant de plusieurs installations, leur est supérieure. Ce principe n’est pas valable pour les valeurs de planification de nouvelles
+installations fixes (art. 7, al. 1).
+3 Lorsque les valeurs limites d’exposition font défaut, l’autorité d’exécution évalue
+les immissions de bruit au sens de l’art. 15 de la loi. Elle tient compte également des
+art. 19 et 23 de la loi.
 
 Art. 41
 
@@ -1051,71 +1248,73 @@ locaux à usage sensible au bruit.
 
 a.
 
-Dans les zones à bâtir non encore construites où, conformément au droit sur
-l’aménagement du territoire et des constructions, pourront être érigés des bâtiments comprenant des locaux à usage sensible au bruit;
+dans les zones à bâtir non encore construites où, conformément au droit sur
+l’aménagement du territoire et des constructions, pourront être érigés des
+bâtiments comprenant des locaux à usage sensible au bruit;
 
 b.
 
-Sur le secteur non construit de zones qui requièrent une protection accrue
+sur le secteur non construit de zones qui requièrent une protection accrue
 contre le bruit.
 
-3 Pour les secteurs et bâtiments dans lesquels des personnes ne séjournent généralement que de jour ou de nuit, aucune valeur limite d’exposition ne s’appliquera pour
-la nuit ou le jour respectivement.
+3 Pour les secteurs et bâtiments dans lesquels des personnes ne séjournent générale-
 
+ment que de jour ou de nuit, aucune valeur limite d’exposition ne s’appliquera pour
+la nuit ou le jour respectivement.
 Art. 42
 
 Valeurs limites d’exposition particulières aux locaux d’exploitations
 
-1 Pour les locaux d’exploitations (art. 2, 6e al., let. b) qui se situent en des secteurs
+1 Pour les locaux d’exploitations (art. 2, al. 6, let. b) qui se situent en des secteurs où
 
-où l’on a attribué les degrés de sensibilité I, II ou III, les valeurs de planification et
-les valeurs limites d’immission sont de 5 dB (A) plus élevées.
-2 Le 1er alinéa n’est pas applicable aux locaux dans les écoles, les établissements et
-les homes. Pour les locaux de restaurants et hôtels, il ne s’applique que dans la mesure où ces locaux sont suffisamment aérés, même lorsque les fenêtres sont fermées.
+l’on a attribué les degrés de sensibilité I, II ou III, les valeurs de planification et les
+valeurs limites d’immission sont de 5 dB (A) plus élevées.
+2 L’al. 1 n’est pas applicable aux locaux dans les écoles, les établissements et les
 
+homes. Pour les locaux de restaurants et hôtels, il ne s’applique que dans la mesure
+où ces locaux sont suffisamment aérés, même lorsque les fenêtres sont fermées.
 Art. 43
 
 Degrés de sensibilité
 
-1 Dans les zones d’affectation selon les articles 14 et suivants de la loi fédérale du 22
+1 Dans les zones d’affectation selon les art. 14 et suivants de la loi fédérale du
 
-juin 1979 sur l’aménagement du territoire19, les degrés de sensibilité suivants sont à
-appliquer:
+22 juin 1979 sur l’aménagement du territoire36, les degrés de sensibilité suivants
+sont à appliquer:
+
+36
+
+18
+
 a.
 
-Le degré de sensibilité I dans les zones qui requièrent une protection accrue
+le degré de sensibilité I dans les zones qui requièrent une protection accrue
 contre le bruit, notamment dans les zones de détente;
 
 b.
 
-Le degré de sensibilité II dans les zones où aucune entreprise gênante n’est
+le degré de sensibilité II dans les zones où aucune entreprise gênante n’est
 autorisée, notamment dans les zones d’habitation ainsi que dans celles réservées à des constructions et installations publiques;
-
-c.
-
-Le degré de sensibilité III dans les zones où sont admises des entreprises
-moyennement gênantes, notamment dans les zones d’habitation et artisanales
-(zones mixtes) ainsi que dans les zones agricoles;
-
-d.
-
-Le degré de sensibilité IV dans les zones où sont admises des entreprises fortement gênantes, notamment dans les zones industrielles.
-
-2 On peut déclasser d’un degré les parties de zones d’affectation du degré de sensi-
-
-bilité I ou II, lorsqu’elles sont déjà exposées au bruit.
-
-19
-
-16
 
 RS 700
 
 Protection contre le bruit
 
-Art. 44
-
 814.41
+
+c.
+
+le degré de sensibilité III dans les zones où sont admises des entreprises
+moyennement gênantes, notamment dans les zones d’habitation et artisanales (zones mixtes) ainsi que dans les zones agricoles;
+
+d.
+
+le degré de sensibilité IV dans les zones où sont admises des entreprises fortement gênantes, notamment dans les zones industrielles.
+
+2 On peut déclasser d’un degré les parties de zones d’affectation du degré de sensi-
+
+bilité I ou II, lorsqu’elles sont déjà exposées au bruit.
+Art. 44
 
 Procédure
 
@@ -1127,9 +1326,9 @@ d’affectation dans les règlements de construction ou les plans d’affectatio
 tion des zones d’affectation ou lors de la modification des règlements de construction, mais au plus tard dans les dix ans qui suivent la mise en vigueur de la présente
 ordonnance.
 3 Avant l’attribution, les degrés de sensibilité seront déterminés cas par cas par les
-cantons au sens de l’article 43.
 
-4 ...20
+cantons au sens de l’art. 43.
+4 ...37
 
 Chapitre 8
 Section 1
@@ -1137,7 +1336,7 @@ Section 1
 Dispositions finales
 Exécution
 
-Art. 4521
+Art. 4538
 1 Les cantons exécutent la présente ordonnance, à moins que celle-ci ne confie
 l’exécution à la Confédération.
 2 Lorsque les autorités fédérales appliquent d’autres lois fédérales, des accords inter-
@@ -1146,12 +1345,24 @@ nationaux ou des décisions internationales qui touchent des objets relevant de 
 est régie par l’art. 41, al. 2 et 4, de la loi; les dispositions légales sur l’obligation de
 garder le secret sont réservées.
 3 Est tenu de veiller à l’exécution des prescriptions sur la limitation des émissions
+
 (art. 4, 7 à 9 et 12), sur l’assainissement (art. 13, 14, 16 à 18 et 20) ainsi que sur la
 détermination et l’évaluation des immissions de bruit (art. 36, 37 et 40):
-
 a.
 
+37
+38
+
 l’Office fédéral des transports, dans la mesure où les prescriptions concernent les installations ferroviaires;
+Abrogé par le ch. I de l’O du 27 juin 1995 (RO 1995 3694).
+Nouvelle teneur selon le ch. II 14 de l’O du 2 fév. 2000 relative à la loi fédérale sur
+la coordination et la simplification des procédures de décision (RO 2000 703).
+
+19
+
+814.41
+
+Protection de l'équilibre écologique
 
 b.
 
@@ -1163,23 +1374,11 @@ le Département fédéral de la défense, de la protection de la population et d
 sports, dans la mesure où les prescriptions concernent les installations de la
 défense nationale.
 
-4 Lorsqu’une autorité fédérale est compétente pour ordonner la limitation des émissions et l’assainissement, et que les autorités cantonales prescrivent les mesures
+4 Lorsqu’une autorité fédérale est compétente pour ordonner la limitation des émis-
+
+sions et l’assainissement, et que les autorités cantonales prescrivent les mesures
 d’isolation acoustique, les deux autorités coordonnent leurs mesures.
-
-20
-21
-
-Abrogé par le ch. I de l’O du 27 juin 1995 (RO 1995 3694).
-Nouvelle teneur selon le ch. II 14 de l’O du 2 fév. 2000 relative à la loi fédérale sur la
-coordination et la simplification des procédures de décision (RO 2000 703).
-
-17
-
-814.41
-
-Protection de l'équilibre écologique
-
-Art. 4622
+Art. 4639
 
 Section 2
 
@@ -1193,35 +1392,65 @@ Installations fixes et bâtiments
 
 en vigueur de la présente ordonnance, la décision qui autorise le début des travaux
 n’est pas encore entrée en force.
-2 Pour les installations fixes qui doivent être modifiées, les articles 8 à 12 s’appliquent uniquement si, au moment de l’entrée en vigueur de la présente ordonnance, la
-décision qui autorise la modification n’est pas encore entrée en force.
-3 Les bâtiments sont considérés comme nouveaux si, au moment de l’entrée en vigueur de la présente ordonnance, le permis de construire n’est pas encore entré en
-force.
-4 Pour les bâtiments qui doivent être modifiés, les articles 31 et 32, 3e alinéa, sont
-valables uniquement si, au moment de l’entrée en vigueur de la présente ordonnance, le permis de construire n’est pas encore entré en force.
+2 Pour les installations fixes qui doivent être modifiées, les art. 8 à 12 s’appliquent
 
+uniquement si, au moment de l’entrée en vigueur de la présente ordonnance, la décision qui autorise la modification n’est pas encore entrée en force.
+3 Les bâtiments sont considérés comme nouveaux si, au moment de l’entrée en
+
+vigueur de la présente ordonnance, le permis de construire n’est pas encore entré en
+force.
+4 Pour les bâtiments qui doivent être modifiés, les art. 31 et 32, al. 3, sont valables
+
+uniquement si, au moment de l’entrée en vigueur de la présente ordonnance, le permis de construire n’est pas encore entré en force.
 Art. 48
 
 Délais
 
-Les délais suivants ne commencent à courir qu’à l’entrée en vigueur des valeurs limites d’exposition au bruit correspondantes:
+Les délais suivants ne commencent à courir qu’à l’entrée en vigueur des valeurs
+limites d’exposition au bruit correspondantes:
+
+39
+
+20
+
 a.
 
-Délais pour réaliser l’assainissement et les mesures d’isolation acoustique
+délais pour réaliser l’assainissement et les mesures d’isolation acoustique
 (art. 17) contre le bruit des aéroports nationaux, des aérodromes militaires
 ainsi que celui des places de tir et d’exercice militaires;
 
 b.
 
-Délais pour informer l’Office fédéral de l’environnement, des forêts et du
+délais pour informer l’Office fédéral de l’environnement, des forêts et du
 paysage (art. 20) sur l’état de l’assainissement et des mesures d’isolation
 acoustique touchant les aéroports nationaux, les aérodromes militaires ainsi
 que les places de tir et d’exercice militaires;
 
 c.
 
-...23
+...40
+Abrogé par le ch. II 14 de l’O du 2 fév. 2000 relative à la loi fédérale sur la coordination
+et la simplification des procédures de décision (RO 2000 703).
 
+Protection contre le bruit
+
+Art. 48a41
+
+814.41
+
+Assainissement et mesures d’isolation acoustique concernant
+les routes
+
+1 Les programmes d’assainissement des routes et les plans pluriannuels qui auront
+
+été déposés à l’Office fédéral de l’environnement, des forêts et du paysage et à
+l’Office fédéral des routes avant l’entrée en vigueur de la modification du 1er septembre 2004 seront évalués selon les anciennes dispositions.
+2 Dans le cas de projets pour lesquels une demande de crédit d’engagement a été
+
+déposée le 31 décembre 2003 au plus tard, les taux de subvention pour les assainissements et les mesures d’isolation acoustique concernant les routes autres que nationales et principales s’échelonnent, en fonction de la capacité financière des cantons,
+entre 40 et 60 % des frais pouvant être portés en compte. Si les mesures prises constituent une charge financière particulièrement élevée pour le propriétaire de la route,
+le taux de subvention déterminé peut, en fonction de cette charge, être augmenté au
+plus de 10 % à valoir sur les frais pouvant être portés en compte.
 Art. 49
 
 Expertise-type et marquage des tondeuses à gazon
@@ -1229,30 +1458,23 @@ et machines de chantier
 
 Les tondeuses à gazon et les machines de chantier entraînées par un moteur peuvent
 être mises dans le commerce sans expertise-type ni marquage, au sens de la présente
-ordonnance, jusqu’à ce que les prescriptions du Département fédéral de l’intérieur
-(art. 5) soient édictées.
-
-22
-23
-
-18
-
-Abrogé par le ch. II 14 de l’O du 2 fév. 2000 relative à la loi fédérale sur la coordination
-et la simplification des procédures de décision (RO 2000 703).
-Abrogée par le ch. I de l’O du 12 avril 2000 (RO 2000 1388).
-
-Protection contre le bruit
+ordonnance, jusqu’à ce que les prescriptions du Département fédéral de l’environnement, des transports, de l’énergie et de la communication (art. 5) soient édictées.
 
 Section 3
-
-814.41
 
 Entrée eu vigueur
 
 Art. 50
 La présente ordonnance entre en vigueur le 1er avril 1987.
 
-19
+40
+41
+
+Abrogée par le ch. I de l’O du 12 avril 2000 (RO 2000 1388).
+Introduit par le ch. I de l’O du 1er sept. 2004, en vigueur depuis le 1er oct. 2004
+(RO 2004 4167).
+
+21
 
 814.41
 
@@ -1287,43 +1509,46 @@ plus de 70
 
 2 Pour des fenêtres particulièrement grandes, l’autorité d’exécution rend les exigen-
 
-ces du 1er alinéa plus sévères.
-3 L’indice d’affaiblissement apparent pondéré R’w sera évalué à partir des règles re-
+ces de l’al. 1 plus sévères.
+3 L’indice d’affaiblissement apparent pondéré R’w sera évalué à partir des règles
 
-connues, notamment des normes ISO 140 et 717 de l’Organisation internationale de
-normalisation.
+reconnues, notamment des normes ISO 140 et 717 de l’Organisation internationale
+de normalisation.
 
-20
+22
 
 Protection contre le bruit
 
 814.41
-
-Annexe 224
-(art. 38, al. 2)
+Annexe 242
+(art. 38, al. 243)
 
 Exigences relatives aux méthodes de calcul
 et aux instruments de mesure
-1 Méthodes de calcul
+1
+
+Méthodes de calcul
+
 1 Les méthodes utilisées pour calculer les immissions de bruit doivent prendre en
 
 considération:
 a.
 
-Les émissions des sources de bruit de l’installation;
+les émissions des sources de bruit de l’installation;
 
 b.
 
-Les distances entre le lieu d’immission et les sources de bruit de
-l’installation ou entre le lieu d’immission et les trajectoires de vol (atténuation due à la distance et à l’air);
+les distances entre le lieu d’immission et les sources de bruit de l’installation
+ou entre le lieu d’immission et les trajectoires de vol (atténuation due à la
+distance et à l’air);
 
 c.
 
-Les effets du sol sur la propagation du son;
+les effets du sol sur la propagation du son;
 
 d.
 
-Les effets des constructions et des obstacles naturels sur la propagation du
+les effets des constructions et des obstacles naturels sur la propagation du
 son (atténuation et réflexions dues aux obstacles).
 
 2 Pour calculer le bruit du trafic routier, on admettra que la source de bruit se trouve
@@ -1335,73 +1560,82 @@ trouve à 50 cm au-dessus de l’arête supérieure des rails.
 4 Pour calculer le bruit du tir, on prendra en considération la détonation à la bouche
 
 et celle causée par le projectile.
-2 Instruments de mesure
+
+2
+
+Instruments de mesure
+
 1 Pour mesurer les immissions de bruit (art. 36 et s.), on fera usage d’instruments de
 
-mesure et d’étalonnage attestés par l’Office fédéral de métrologie et
-d’accréditation25 au sens des articles 21 et 23 de l’ordonnance du 17 décembre
-198426 sur la qualification des instruments de mesure.
+mesure et d’étalonnage attestés par l’Office fédéral de métrologie et d’accréditation44 au sens des art. 21 et 23 de l’ordonnance du 17 décembre 1984 sur la
+qualification des instruments de mesure45.
 2 Les instruments de mesure sont attestés lorsqu’ils:
 
-24
-25
+42
+43
+44
 
-26
+45
 
 a
 
-Permettent de mesurer le niveau acoustique pondéré A, LA;
+permettent de mesurer le niveau acoustique pondéré A, LA;
 
 b.
 
-Permettent de déterminer directement ou indirectement le niveau moyen
+permettent de déterminer directement ou indirectement le niveau moyen
 Leq;
 
-Mise à jour par le ch. I de l’O du 27 juin 1995, en vigueur depuis le 1er août 1995 (RO
-1995 3694).
-La désignation de l’unité administrative a été adaptée selon l’art. 4a de l’O du 15 juin
-1998 sur les publications officielles (RS 170.512.1). Il a été tenu compte de cette
+Mise à jour par le ch. I de l’O du 27 juin 1995 (RO 1995 3694) le ch. II de l’O du
+1er sept. 2004, en vigueur depuis le 1er oct. 2004 (RO 2004 4167).
+Actuellement "al. 3".
+La désignation de l’unité administrative a été adaptée selon l’art. 4a de l’O du
+15 juin 1998 sur les publications officielles (RS 170.512.1). Il a été tenu compte de cette
 modification dans tout le présent texte.
 RS 941.210
 
-21
+23
 
 814.41
-
 c.
 
 Protection de l'équilibre écologique
 
-Répondent aux règles reconnues de la technique; sont notamment considérées comme telles les recommandations de la Commission Electrotechnique
-Internationale (CEI)27 pour les appareils des classes 1 et 2.
+répondent aux règles reconnues de la technique; sont notamment considérées
+comme telles les recommandations de la Commission Electrotechnique
+Internationale (CEI)46 pour les appareils des classes 1 et 2.
 
-3 Les instruments d’étalonnage sont attestés lorsqu’ils répondent aux règles reconnues de la technique; sont notamment considérées comme telles les recommandations CEI.
+3 Les instruments d’étalonnage sont attestés lorsqu’ils répondent aux règles recon-
+
+nues de la technique; sont notamment considérées comme telles les recommandations CEI.
 4 Les instruments de mesure et les instruments d’étalonnage doivent:
 
 a.
 
-Avant leur mise en service et par la suite tous les quatre ans au moins, être
+avant leur mise en service et par la suite tous les quatre ans au moins, être
 vérifiés par l’Office fédéral de métrologie et d’accréditation
 
 b.
 
-Tous les deux ans, être soumis à un examen de bon fonctionnement par l’Office fédéral de métrologie et d’accréditation ou par un service agréé par cet
+tous les deux ans, être soumis à un examen de bon fonctionnement par l’Office fédéral de métrologie et d’accréditation ou par un service agréé par cet
 office.
 
 5 Avant chaque série de mesures, les instruments seront étalonnés.
 
-27
+46
 
-22
+24
 
-Norme CEI N° 651 pour les sonomètres
-Norme CEI N° 804 pour les sonomètres intégrateurs
-Norme CEI N° 225 pour les filtres de bandes d’octave et de tiers d’octave
-Norme CEI No 942 pour les calibrateurs de sonomètre
+Norme CEI no 651 pour les sonomètres
+Norme CEI no 804 pour les sonomètres intégrateurs
+Norme CEI no 225 pour les filtres de bandes d’octave et de tiers d’octave
+Norme CEI no 942 pour les calibrateurs de sonomètre
 Source:
-Association suisse de normalisation, Kirchenweg 4, 8032 Zurich.
+Association suisse de normalisation (SNV)
+Bürglistrasse 29, 8400 Winterthour
 ou
-Association suisse des électriciens, case postale, 8034 Zurich.
+Association suisse des électriciens (ASE)
+Luppmenstrasse 1, 8320 Fehraltdorf.
 
 814.41
 
@@ -1411,10 +1645,17 @@ Annexe 3
 (art. 40, al. 1)
 
 Valeurs limites d’exposition au bruit du trafic routier
-1 Champ d’application
-Les valeurs limites d’exposition selon le chiffre 2 s’appliquent au bruit du trafic routier. En fait partie le bruit produit sur la route par les véhicules à moteur (bruit des
-véhicules à moteur) et par les trains (bruit des chemins de fer).
-2 Valeurs limites d’exposition au bruit
+1
+
+Champ d’application
+
+Les valeurs limites d’exposition selon le ch. 2 s’appliquent au bruit du trafic routier.
+En fait partie le bruit produit sur la route par les véhicules à moteur (bruit des véhicules à moteur) et par les trains (bruit des chemins de fer).
+
+2
+
+Valeurs limites d’exposition au bruit
+
 Degré de sensibilité
 (art. 43)
 
@@ -1422,6 +1663,9 @@ I
 II
 III
 IV
+
+3
+31
 
 Valeur de
 planification
@@ -1477,219 +1721,26 @@ Nuit
 
 Lr en dB (A)
 
-3 Détermination du niveau d’évaluation
-31 Principes
-1 Le niveau d’évaluation Lr pour le bruit du trafic routier se calcule à partir des ni-
+Détermination du niveau d’évaluation
+Principes
 
-veaux d’évaluation partiels du bruit des véhicules à moteur (Lr1) et du bruit des
+1 Le niveau d’évaluation Lr pour le bruit du trafic routier se calcule à partir des
+
+niveaux d’évaluation partiels du bruit des véhicules à moteur (Lr1) et du bruit des
 chemins de fer (Lr2):
 Lr = 10 ⋅ log (100,1 ⋅ Lr1 + 100,1 ⋅ Lr2)
-2 Le niveau d’évaluation partiel Lr est la somme du niveau moyen Leq,m, pondéré
-1
+2 Le niveau d’évaluation partiel Lr1 est la somme du niveau moyen Leq,m, pondéré
 A, engendré par les véhicules à moteur, et de la correction de niveau K1:
 
 Lr1 = Leq,m + K1
-3 Le niveau d’évaluation partiel Lr
+3 Le niveau d’évaluation partiel Lr2 est la somme du niveau moyen Leq,b, pondéré
 
-2 est la somme du niveau moyen Leq,b, pondéré
 A, engendré par les chemins de fer, et de la correction de niveau K2:
-
 Lr2 = Leq,b + K2
-4 Les niveaux d’évaluation partiels Lr et Lr sont déterminés pour le trafic moyen
-1
-2
+
+4 Les niveaux d’évaluation partiels Lr1 et Lr2 sont déterminés pour le trafic moyen
+
 de jour et de nuit à partir d’une chaussée supposée sèche.
-
-32 Trafic moyen de jour et de nuit
-1 Le trafic moyen de jour et de nuit est la moyenne annuelle du trafic horaire entre 6
-
-et 22 heures et entre 22 et 6 heures.
-2 Le trafic horaire de jour (Nt) ou de nuit (Nn) des véhicules à moteur comprend
-
-deux volumes de trafic partiels qui sont Nt1 et Nt2 ou Nn1 et Nn2.
-
-23
-
-814.41
-
-Protection de l'équilibre écologique
-
-3 Les volumes de trafic partiels Nt et Nn des véhicules à moteur comprennent les
-1
-1
-voitures de tourisme, les voitures de livraison, les minibus, les cyclomoteurs et les
-trolleybus.
-4 Les volumes de trafic partiels Nt et Nn des véhicules à moteur comprennent les
-2
-2
-camions, les semi-remorques, les autocars et autobus, les motocycles et les tracteurs.
-5 Le trafic ferroviaire comprend tous les trains qui circulent régulièrement ou selon
-
-les besoins, y compris les déplacements de service.
-33 Détermination du trafic moyen de jour et de nuit des véhicules à moteur
-1 Le trafic moyen de jour et de nuit (Nt, Nn) ainsi que les volumes de trafic partiels
-
-(Nt1, Nt2, Nn1, Nn2) sont déterminés comme il suit:
-a.
-
-Pour les routes existantes, par comptage des véhicules;
-
-b.
-
-Pour les routes qui seront construites ou modifiées, sur la base de prévisions
-du trafic.
-
-2 Si les données obtenues par les comptages des véhicules sont insuffisantes ou que
-
-l’on ne dispose pas de prévisions détaillées, les volumes de trafic Nt, Nn, Nt1, Nt2,
-Nn1 et Nn2 se calculent sur la base du trafic journalier moyen (TJM; véhicules en 24
-h):
-Nt = 0,058 · TJM
-Nt1 = 0,909 · Nt
-Nt2 = 0,109 · Nt
-
-Nn = 0,009 · TJM
-Nn1 = 0,959 · Nn
-Nn2 = 0,059 · Nn
-
-3 Le TJM est déterminé en fonction des règles reconnues en matière de technique et
-
-de planification du trafic.
-34 Détermination du trafic moyen de jour et de nuit des trains
-Le trafic moyen de jour et de nuit des trains est déterminé comme il suit:
-a.
-
-Pour les installations ferroviaires existantes, à partir de l’horaire et des données du trafic;
-
-b.
-
-Pour les installations ferroviaires qui seront construites ou modifiées, sur la
-base de prévisions du trafic.
-
-35 Corrections de niveau
-1 La correction de niveau K
-
-1 pour le bruit des véhicules à moteur se calcule à partir
-du trafic moyen de jour et de nuit comme il suit:
-
-pour
-N < 31,6
-K1 = – 5
-N ≤ 100
-K1 = 10 ⋅ log (N/100) pour 31,6 ≤
-pour
-N > 100
-K1 = 0
-N représente le trafic horaire des véhicules à moteur Nt ou Nn.
-2 La correction de niveau K
-
-2 pour le bruit des chemins de fer est égale à –5. Pour les
-grincements fréquents et nettement perçus, la correction de niveau est égale à 0.
-
-24
-
-814.41
-
-Protection contre le bruit
-
-Annexe 4
-(art. 40, al. 1)
-
-Valeurs limites d’exposition au bruit des chemins de fer
-1 Champ d’application
-1 Les valeurs limites d’exposition selon le chiffre 2 s’appliquent au bruit des trains
-circulant sur des voies normales ou étroites.
-2 Le bruit produit par les trains circulant sur la route est assimilé au bruit du trafic
-
-routier (annexe 3, ch. 1).
-3 Le bruit produit par les funiculaires ainsi que par les ateliers de réparation des
-
-chemins de fer, les installations de production d’énergie et les installations ferroviaires similaires est assimilé au bruit des installations de l’industrie et des arts et métiers (annexe 6, ch. 1).
-2 Valeurs limites d’exposition au bruit
-Degré de sensibilité
-(art. 43)
-
-I
-II
-III
-IV
-
-Valeur de
-planification
-Lr en dB (A)
-
-Valeur limite
-d’immission
-Lr en dB (A)
-
-Valeur d’alarme
-
-Jour
-
-Nuit
-
-Jour
-
-Nuit
-
-Jour
-
-Nuit
-
-50
-55
-60
-65
-
-40
-45
-50
-55
-
-55
-60
-65
-70
-
-45
-50
-55
-60
-
-65
-70
-70
-75
-
-60
-65
-65
-70
-
-Lr en dB (A)
-
-3 Détermination du niveau d’évaluation
-31 Principes
-1 Le niveau d’évaluation Lr pour le bruit des chemins de fer se calcule à partir des
-niveaux d’évaluation partiels du bruit de la circulation des trains (Lr1) et du bruit des
-manoeuvres (Lr2):
-
-Lr = 10 ⋅ log (100,1 ⋅ Lr1 + 100,1 ⋅ Lr2)
-2 Le niveau d’évaluation partiel Lr est la somme du niveau moyen Leq,f, pondéré
-1
-A, engendré par la circulation des trains, et de la correction de niveau K1:
-
-Lr1 = Leq,f + K1
-3 Le niveau d’évaluation partiel Lr est la somme du niveau moyen Leq,r, pondéré
-2
-A, engendré par les manoeuvres, et de la correction de niveau K2:
-
-Lr2 = Leq,r + K2
-4 Les niveaux d’évaluation partiels Lr
-
-1 et Lr2 sont déterminés pour l’exploitation
-
-moyenne de jour et de nuit.
 
 25
 
@@ -1697,9 +1748,260 @@ moyenne de jour et de nuit.
 
 Protection de l'équilibre écologique
 
-32 Exploitation moyenne de jour et de nuit
+32
+
+Trafic moyen de jour et de nuit
+
+1 Le trafic moyen de jour et de nuit est la moyenne annuelle du trafic horaire entre 6
+
+et 22 heures et entre 22 et 6 heures.
+2 Le trafic horaire de jour (Nt) ou de nuit (Nn) des véhicules à moteur comprend
+
+deux volumes de trafic partiels qui sont Nt1 et Nt2 ou Nn1 et Nn2.
+3 Les volumes de trafic partiels Nt1 et Nn1 des véhicules à moteur comprennent les
+
+voitures de tourisme, les voitures de livraison, les minibus, les cyclomoteurs et les
+trolleybus.
+4 Les volumes de trafic partiels Nt et Nn2 des véhicules à moteur comprennent les
+2
+camions, les semi-remorques, les autocars et autobus, les motocycles et les tracteurs.
+5 Le trafic ferroviaire comprend tous les trains qui circulent régulièrement ou selon
+
+les besoins, y compris les déplacements de service.
+
+33
+
+Détermination du trafic moyen de jour et de nuit
+des véhicules à moteur
+
+1 Le trafic moyen de jour et de nuit (Nt, Nn) ainsi que les volumes de trafic partiels
+
+(Nt1, Nt2, Nn1, Nn2) sont déterminés comme il suit:
+a.
+
+pour les routes existantes, par comptage des véhicules;
+
+b.
+
+pour les routes qui seront construites ou modifiées, sur la base de prévisions
+du trafic.
+
+2 Si les données obtenues par les comptages des véhicules sont insuffisantes ou que
+
+l’on ne dispose pas de prévisions détaillées, les volumes de trafic Nt, Nn, Nt1, Nt2,
+Nn1 et Nn2 se calculent sur la base du trafic journalier moyen (TJM; véhicules en
+24 h):
+Nt
+Nt1
+Nt2
+
+=
+=
+=
+
+0,058 ⋅ TJM
+0,909 ⋅ Nt
+0,109 ⋅ Nt
+
+Nn
+Nn1
+Nn2
+
+=
+=
+=
+
+0,009 ⋅ TJM
+0,959 ⋅ Nn
+0,059 ⋅ Nn
+
+3 Le TJM est déterminé en fonction des règles reconnues en matière de technique et
+
+de planification du trafic.
+
+34
+
+Détermination du trafic moyen de jour et de nuit
+des trains
+
+Le trafic moyen de jour et de nuit des trains est déterminé comme il suit:
+
+26
+
+a.
+
+pour les installations ferroviaires existantes, à partir de l’horaire et des données du trafic;
+
+b.
+
+pour les installations ferroviaires qui seront construites ou modifiées, sur la
+base de prévisions du trafic.
+
+814.41
+
+Protection contre le bruit
+
+35
+
+Corrections de niveau
+
+1 La correction de niveau K1 pour le bruit des véhicules à moteur se calcule à partir
+
+du trafic moyen de jour et de nuit comme il suit:
+
+K1
+K1
+K1
+
+=
+=
+=
+
+–5
+10 ⋅ log(N/100)
+0
+
+pour
+pour 31,6 ≤
+pour
+
+N < 31,6
+N ≤ 100
+N > 100
+
+N représente le trafic horaire des véhicules à moteur Nt ou Nn.
+2 La correction de niveau K2 pour le bruit des chemins de fer est égale à –5. Pour les
+grincements fréquents et nettement perçus, la correction de niveau est égale à 0.
+
+27
+
+814.41
+
+Protection de l'équilibre écologique
+
+Annexe 4
+(art. 40, al. 1)
+
+Valeurs limites d’exposition au bruit des chemins de fer
+1
+
+Champ d’application
+
+1 Les valeurs limites d’exposition selon le ch. 2 s’appliquent au bruit des trains cir-
+
+culant sur des voies normales ou étroites.
+2 Le bruit produit par les trains circulant sur la route est assimilé au bruit du trafic
+
+routier (annexe 3, ch. 1).
+3 Le bruit produit par les funiculaires ainsi que par les ateliers de réparation des
+
+chemins de fer, les installations de production d’énergie et les installations ferroviaires similaires est assimilé au bruit des installations de l’industrie et des arts et
+métiers (annexe 6, ch. 1).
+
+2
+
+Valeurs limites d’exposition au bruit
+
+Degré de sensibilité
+(art. 43)
+
+I
+II
+III
+IV
+
+3
+31
+
+Valeur de
+planification
+Lr en dB (A)
+
+Valeur limite
+d’immission
+Lr en dB (A)
+
+Valeur d’alarme
+
+Jour
+
+Nuit
+
+Jour
+
+Nuit
+
+Jour
+
+Nuit
+
+50
+55
+60
+65
+
+40
+45
+50
+55
+
+55
+60
+65
+70
+
+45
+50
+55
+60
+
+65
+70
+70
+75
+
+60
+65
+65
+70
+
+Lr en dB (A)
+
+Détermination du niveau d’évaluation
+Principes
+
+1 Le niveau d’évaluation Lr pour le bruit des chemins de fer se calcule à partir des
+
+niveaux d’évaluation partiels du bruit de la circulation des trains (Lr1) et du bruit des
+manoeuvres (Lr2):
+Lr = 10 ⋅ log (100,1 ⋅ Lr1 + 100,1 ⋅ Lr2)
+2 Le niveau d’évaluation partiel Lr1 est la somme du niveau moyen Leq,f, pondéré
+
+A, engendré par la circulation des trains, et de la correction de niveau K1:
+
+Lr1 = Leq,f + K1
+
+28
+
+814.41
+
+Protection contre le bruit
+
+3 Le niveau d’évaluation partiel Lr2 est la somme du niveau moyen Leq,r, pondéré
+
+A, engendré par les manoeuvres, et de la correction de niveau K2:
+
+Lr2 = Leq,r + K2
+4 Les niveaux d’évaluation partiels Lr1 et Lr2 sont déterminés pour l’exploitation
+moyenne de jour et de nuit.
+
+32
+
+Exploitation moyenne de jour et de nuit
+
 1 L’exploitation moyenne de jour et de nuit est la moyenne annuelle de la circulation
-respectivement des trains et des manoeuvres entre 6 et 22 heures et entre 22 et
+
+respectivement des trains et des manœuvres entre 6 et 22 heures et entre 22 et
 6 heures.
 2 La circulation des trains comprend tous les trains qui circulent régulièrement ou
 
@@ -1711,40 +2013,50 @@ opérations d’exploitation qui servent à la dislocation ou à la formation de
 
 a.
 
-Pour les installations ferroviaires existantes, à partir de l’horaire et des données d’exploitation;
+pour les installations ferroviaires existantes, à partir de l’horaire et des données d’exploitation;
 
 b.
 
-Pour les installations ferroviaires qui seront construites ou modifiées, sur la
+pour les installations ferroviaires qui seront construites ou modifiées, sur la
 base de prévisions de l’exploitation.
 
-33 Corrections de niveau
-1 La correction de niveau K pour le bruit de la circulation des trains est calculée
-1
+33
+
+Corrections de niveau
+
+1 La correction de niveau K1 pour le bruit de la circulation des trains est calculée
 comme il suit:
 
-pour
-N < 7,9
-K1 = –15
-N ≤ 79
-K1 = 10 ⋅ log (N/250) pour 7,9 ≤
-pour
-N > 79
-K1 = – 5
-N représente le nombre de trains circulant de jour ou de nuit.
-2 La correction de niveau K
+K1
+K1
+K1
 
-2 pour le bruit des manoeuvres prend en considération la
+=
+=
+=
+
+–15
+10 ⋅ log (N/250)
+−5
+
+N < 7,9
+N ≤ 79
+N > 79
+
+pour
+pour 7,9 ≤
+pour
+
+N représente le nombre de trains circulant de jour ou de nuit.
+2 La correction de niveau K2 pour le bruit des manoeuvres prend en considération la
+
 fréquence et l’audibilité de tous les événements sonores à composantes impulsives,
 tonales ou qui comportent des grincements:
-
 Audibilité de tous les événements sonores
 
 Faible
 Nette
 Forte
-
-26
 
 Fréquence de tous les événements sonores
 Rare
@@ -1765,20 +2077,22 @@ Fréquente
 6
 8
 
+29
+
 814.41
 
-Protection contre le bruit
+Protection de l'équilibre écologique
 
-Annexe 528
+Annexe 547
 (art. 40, al. 1)
 
 Valeurs limites d’exposition au bruit des aérodromes civils
-
 1
 
 Champ d’application et définitions
 
 1 Les valeurs limites d’exposition définies au ch. 2 s’appliquent au bruit du trafic
+
 aérien sur les aérodromes civils.
 2 Par
 
@@ -1791,10 +2105,10 @@ inférieure ou égale à 8618 kg.
 4 Par grands avions, on entend les aéronefs dont la masse maximale au décollage est
 
 supérieure à 8618 kg.
-5 Le bruit causé sur les aérodromes civils par des ateliers de réparation, des entrepri-
+5 Le bruit causé sur les aérodromes civils par des ateliers de réparation, des entre-
 
-ses d’entretien et d’autres installations de ce genre est assimilé au bruit causé par les
-installations industrielles et artisanales (annexe 6, ch. 1).
+prises d’entretien et d’autres installations de ce genre est assimilé au bruit causé par
+les installations industrielles et artisanales (annexe 6, ch. 1).
 
 2
 21
@@ -1807,8 +2121,15 @@ Degré de sensibilité
 (art. 43)
 
 I
+II
+III
+IV
 
-Valeur de planification Valeur limite
+22
+
+Valeur de planification
+
+Valeur limite
 d’immissions
 
 Valeur d’alarme
@@ -1820,36 +2141,19 @@ Lrk en dB(A)
 Lrk en dB(A)
 
 50
+55
+60
+65
 
 55
-
-65
-
-II
-
-55
-
 60
-
+65
 70
-
-III
-
-60
 
 65
-
 70
-
-IV
-
-65
-
 70
-
 75
-
-22
 
 Valeurs limites d’exposition au bruit causé par l’ensemble
 du trafic des petits aéronefs et des grands avions, en Lr
@@ -1857,24 +2161,31 @@ du trafic des petits aéronefs et des grands avions, en Lr
 Pour le bruit causé par l’ensemble du trafic sur les aérodromes civils où circulent de
 grands avions, les valeurs limites d’exposition suivantes sont applicables en plus des
 valeurs limites d’exposition en Lrk:
-28
+47
+
+30
 
 Nouvelle teneur selon le ch. I de l’O du 30 mai 2001 (RO 2001 1610).
 
-27
-
 814.41
 
+Protection contre le bruit
+
 221
+
+Valeurs limites d’exposition pour la journée
+(06 à 22 heures), en Lrt
+
 Degré de sensibilité
 (art. 43)
 
 I
+II
+III
+IV
 
-Protection de l'équilibre écologique
+222
 
-Valeurs limites d’exposition pour la journée
-(06 à 22 heures), en Lrt
 Valeur de planification
 
 Valeur limite
@@ -1889,43 +2200,32 @@ Lrt en dB(A)
 Lrt en dB(A)
 
 53
+57
+60
+65
 
 55
-
 60
-
-II
-
-57
-
-60
-
 65
-
-III
-
-60
-
-65
-
 70
 
-IV
-
+60
 65
-
 70
-
 75
-
-222
-
-Degré de sensibilité
-(art. 43)
 
 Valeurs limites d’exposition pour la première
 (22 à 23 heures), la deuxième (23 à 24 heures) et
 la dernière heure de la nuit (05 à 06 heures), en Lrn
+
+Degré de sensibilité
+(art. 43)
+
+I
+II
+III
+IV
+
 Valeur de planification
 
 Valeur limite
@@ -1939,36 +2239,19 @@ Lrn en dB(A)
 
 Lrn en dB(A)
 
-I
-
 43
+47/501
+50
+55
 
 45
-
+50/551
 55
-
-II
-
-47/50 1
-
-50/55 1
-
-60/65 1
-
-III
-
-50
-
-55
-
-65
-
-IV
-
-55
-
 60
 
+55
+60/65 1
+65
 70
 
 1
@@ -1987,6 +2270,9 @@ Degré de sensibilité
 (art. 43)
 
 I
+II
+III
+IV
 
 Valeur de planification
 
@@ -2002,42 +2288,27 @@ L max en dB(A)
 L max en dB(A)
 
 70
+75
+80
+85
 
 75
-
-85
-
-II
-
-75
-
 80
-
+85
 90
-
-III
-
-80
 
 85
-
 90
-
-IV
-
-85
-
 90
-
 95
 
-28
+31
 
-Protection contre le bruit
+814.41
 
 3
 
-814.41
+Protection de l'équilibre écologique
 
 Détermination du niveau d’évaluation Lrk
 pour le bruit causé par le trafic des petits aéronefs
@@ -2045,9 +2316,7 @@ Principes
 
 31
 
-1 Le niveau d’évaluation Lr
-
-k pour le bruit causé par le trafic des petits aéronefs est la
+1 Le niveau d’évaluation Lrk pour le bruit causé par le trafic des petits aéronefs est la
 somme du niveau moyen Leqk, pondéré A, et de la correction de niveau K:
 
 Lrk = Leqk + K
@@ -2087,20 +2356,19 @@ Nombre de mouvements n pour les aérodromes civils
 nouveaux
 
 1 Pour les aérodromes civils qui doivent être construits ou modifiés, le nombre de
-
 mouvements n est déterminé sur la base de prévisions du trafic.
 2 Lorsqu’il n’est pas possible d’établir des prévisions détaillées, n est calculé à partir
-
 du nombre annuel de mouvements prévisibles N comme suit:
+
 n = (N ⋅ 2,4) / (365 ⋅ 12)
 
-29
+32
 
 814.41
 
-34
+Protection contre le bruit
 
-Protection de l'équilibre écologique
+34
 
 Correction de niveau
 
@@ -2137,20 +2405,21 @@ avions est la somme du niveau moyen Leqg, pondéré A, dû en moyenne annuelle a
 vols effectués entre 6 et 22 heures:
 
 Lrg = Leqg
-4 Le niveau d’évaluation de nuit Lr pour le bruit causé par le trafic des grands
-n
-avions est le niveau moyen Leqn pondéré A, dû en moyenne annuelle aux vols effectués entre 22 et 23 heures, 23 et 24 heures et entre 05 et 06 heures:
+4 Le niveau d’évaluation de nuit Lrn pour le bruit causé par le trafic des grands
 
+avions est le niveau moyen Leqn pondéré A, dû en moyenne annuelle aux vols
+effectués entre 22 et 23 heures, 23 et 24 heures et entre 05 et 06 heures:
 Lrn = Leqn
 
 42
 
 Opérations de vol déterminantes
 
-1 Les niveaux moyens Leq et Leq sont déterminés sur la base des données
-g
-n
+1 Les
+
+niveaux moyens Leqg et Leqn sont déterminés sur la base des données
 d’exploitation.
+
 2 Pour les aérodromes civils qui doivent être construits ou modifiés, les opérations
 
 de vol sont déterminées sur la base de prévisions du trafic.
@@ -2158,66 +2427,70 @@ de vol sont déterminées sur la base de prévisions du trafic.
 
 de la nuit (05 à 06 heures) sont attribués à la deuxième heure de la nuit (23 à 24 heures).
 
-30
+33
 
-Protection contre le bruit
+814.41
 
 5
 
-814.41
+Protection de l'équilibre écologique
 
 Détermination du niveau de bruit maximum moyen
 L max pour les hélistations
 
 1 Pour les hélistations, le niveau de bruit maximum moyen L max est la moyenne
-
 énergétique du niveau de bruit maximum d’un nombre représentatif de survols ou de
 passages.
 2 Pour déterminer L max, les mesures se feront avec les appareils réglés sur SLOW
+
 ou avec un enregistreur de niveau dont la vitesse d’écriture est de 16 mm/s.
 
-31
+34
 
 814.41
 
-Protection de l'équilibre écologique
+Protection contre le bruit
 
 Annexe 6
 (art. 40, al. 1)
 
 Valeurs limites d’exposition au bruit de l’industrie
 et des arts et métiers
-1 Champ d’application
-1 Les valeurs limites d’exposition selon le chiffre 2 s’appliquent au bruit produit par:
+1
+
+Champ d’application
+
+1 Les valeurs limites d’exposition selon le ch. 2 s’appliquent au bruit produit par:
 
 a.
 
-Les installations industrielles, artisanales et agricoles;
+les installations industrielles, artisanales et agricoles;
 
 b.
 
-La manutention des marchandises dans les installations industrielles, artisanales et agricoles ainsi que dans les gares et les aérodromes;
+la manutention des marchandises dans les installations industrielles, artisanales et agricoles ainsi que dans les gares et les aérodromes;
 
 c.
 
-Le trafic sur l’aire d’exploitation des entreprises industrielles et artisanales
+le trafic sur l’aire d’exploitation des entreprises industrielles et artisanales
 ainsi que dans les environs immédiats des bâtiments agricoles;
 
 d.
 
-Les parcs à voitures couverts ainsi que les grandes places de parcage à ciel
+les parcs à voitures couverts ainsi que les grandes places de parcage à ciel
 ouvert hors des routes;
 
 e.
 
-Les installations de chauffage, de ventilation et de climatisation.
+les installations de chauffage, de ventilation et de climatisation.
 
 2 Les installations de production d’énergie, d’évacuation, d’extraction et de transport
 
 à bande, les téléphériques et les funiculaires, les remontées mécaniques ainsi que les
 installations destinées à la pratique de sports motorisés, qui sont exploités régulièrement durant une période prolongée, sont assimilés aux installations industrielles et
 artisanales.
-2 Valeurs limites d’exposition
+
+2
 Degré de sensibilité
 (art. 43)
 
@@ -2226,8 +2499,7 @@ II
 III
 IV
 
-32
-
+Valeurs limites d’exposition
 Valeur de
 planification
 Lr en dB (A)
@@ -2282,23 +2554,30 @@ Nuit
 
 Lr en dB (A)
 
+35
+
 814.41
 
-Protection contre le bruit
+Protection de l'équilibre écologique
 
-3 Détermination du niveau d’évaluation
-31 Principes
+3
+31
+
+Détermination du niveau d’évaluation
+Principes
+
 1 Le niveau d’évaluation Lr pour le bruit de l’industrie, des arts et métiers et autres
+
 bruits semblables se calcule séparément pour le jour (7 à 19 h) et pour la nuit (19 à
 7 h) à partir des niveaux d’évaluation partiels Lr,i de chaque phase de bruit:
-
 Lr = 10 ⋅ log Σ 100,1 ⋅ Lr,i
 i
 2 Le niveau d’évaluation partiel Lr,i se calcule pour la durée moyenne journalière de
-la phase de bruit i comme il suit:
 
+la phase de bruit i comme il suit:
 Lr,i = Leq,i + K1,i + K2,i + K3,i + 10 ⋅ log (ti/to)
 Signification:
+
 Leq,i
 K1,i
 K2,i
@@ -2314,133 +2593,146 @@ durée journalière moyenne de la phase de bruit i en minutes;
 720 minutes.
 
 3 Les phases de bruit sont les périodes durant lesquelles le niveau acoustique ainsi
+
 que les composantes tonales ou impulsives sont perçus de façon uniforme au lieu
 d’immission.
 
-32 Durée journalière moyenne des phases de bruit
-1 La durée journalière moyenne (ti) de la phase de bruit i se calcule à partir de sa du-
+32
 
-rée annuelle (Ti) et du nombre annuel de jours d’exploitation (B):
+Durée journalière moyenne des phases de bruit
+
+1 La durée journalière moyenne (ti) de la phase de bruit i se calcule à partir de sa
+
+durée annuelle (Ti) et du nombre annuel de jours d’exploitation (B):
 ti = Ti/B
-2 Pour les installations qui seront construites ou
+2 Pour
 
-modifiées, la durée journalière
+les installations qui seront construites ou modifiées, la durée journalière
 moyenne de la phase de bruit i est déterminée sur la base des prévisions d’exploitation.
-33 Corrections de niveau
-1 La correction de niveau K
 
-1 est de:
+33
+
+Corrections de niveau
+
+1 La correction de niveau K1 est de:
+
+36
 
 a.
 
-Pour le bruit selon chiffre 1, 1er alinéa, lettres a et b
+pour le bruit selon ch. 1, al. 1, let. a et b
 
 5;
 
 b.
 
-Pour le bruit selon chiffre 1, 1er alinéa, lettre c
+pour le bruit selon ch. 1, al. 1, let. c
 
 0;
 
 c.
 
-Pour le bruit selon chiffre 1, 1er alinéa, lettre d
+pour le bruit selon ch. 1, al. 1, let.
 
 0 le jour,
 5 la nuit;
 
 d.
 
-Pour le bruit selon chiffre 1, 1er alinéa, lettre e
+pour le bruit selon ch. 1, al. 1, let. e
 
 5 le jour,
 10 la nuit.
-
-33
-
-814.41
-
-Protection de l'équilibre écologique
-
-2 La correction de niveau K
-
-2 prend en considération l’audibilité des composantes
-tonales du bruit au lieu d’immission. Elle est de:
-
-a.
-
-Pour une audibilité nulle des composantes tonales
-
-0;
-
-b.
-
-Pour une audibilité faible des composantes tonales
-
-2;
-
-c.
-
-Pour une audibilité nette des composantes tonales
-
-4;
-
-d.
-
-Pour une audibilité forte des composantes tonales
-
-6.
-
-3 La correction de niveau K
-
-3 prend en considération l’audibilité des composantes
-impulsives du bruit au lieu d’immission. Elle est de:
-
-34
-
-a.
-
-Pour une audibilité nulle des composantes impulsives
-
-0;
-
-b.
-
-Pour une audibilité faible des composantes impulsives
-
-2;
-
-c.
-
-Pour une audibilité nette des composantes impulsives
-
-4;
-
-d.
-
-Pour une audibilité forte des composantes impulsives
-
-6.
 
 814.41
 
 Protection contre le bruit
 
-Annexe 729
+2 La correction de niveau K2 prend en considération l’audibilité des composantes
+
+tonales du bruit au lieu d’immission. Elle est de:
+a.
+
+pour une audibilité nulle des composantes tonales
+
+0;
+
+b.
+
+pour une audibilité faible des composantes tonales
+
+2;
+
+c.
+
+pour une audibilité nette des composantes tonales
+
+4;
+
+d.
+
+pour une audibilité forte des composantes tonales
+
+6.
+
+3 La correction de niveau K3 prend en considération l’audibilité des composantes
+
+impulsives du bruit au lieu d’immission. Elle est de:
+a.
+
+pour une audibilité nulle des composantes impulsives
+
+0;
+
+b.
+
+pour une audibilité faible des composantes impulsives
+
+2;
+
+c.
+
+pour une audibilité nette des composantes impulsives
+
+4;
+
+d.
+
+pour une audibilité forte des composantes impulsives
+
+6.
+
+37
+
+814.41
+
+Protection de l'équilibre écologique
+
+Annexe 748
 (art. 40, al. 1)
 
 Valeurs limites d’exposition au bruit des installations de tir
-1 Champ d’application
-1 Les valeurs limites d’exposition selon le chiffre 2 s’appliquent au bruit des installations de tir, dans lesquelles seules des armes à feu portatives ou de poing sont utilisées pour tirer sur des cibles fixes ou mobiles. Font exception les installations sises
+1
+
+Champ d’application
+
+1 Les valeurs limites d’exposition selon le ch. 2 s’appliquent au bruit des installa-
+
+tions de tir, dans lesquelles seules des armes à feu portatives ou de poing sont utilisées pour tirer sur des cibles fixes ou mobiles. Font exception les installations sises
 sur le terrain ou à proximité immédiate des places permanentes de tir et d’exercice
 militaires.
-2 Les valeurs limites d’exposition selon le chiffre 2 ne sont pas applicables au bruit
-du tir avec de la munition petit calibre.
-3 Les installations de tir sont considérées comme des installations publiques lorsqu’elles sont nécessaires pour des exercices de tir au sens des articles 62 et 63 de la
-loi fédérale du 3 février 1995 sur l’armée et l’administration militaire30.
+2 Les valeurs limites d’exposition selon le ch. 2 ne sont pas applicables au bruit du
 
-2 Valeurs limites d’exposition
+tir avec de la munition petit calibre.
+3 Les installations de tir sont considérées comme des installations publiques lors-
+
+qu’elles sont nécessaires pour des exercices de tir au sens des art. 62 et 63 de la loi
+fédérale du 3 février 1995 sur l’armée et l’administration militaire49.
+
+2
+
+Valeurs limites d’exposition
+
 Degré de sensibilité
 (art. 43)
 
@@ -2479,29 +2771,35 @@ Lr en dB (A)
 80
 
 Aucune valeur d’alarme n’est valable pour le bruit des installations ayant une correction de niveau K < –15. Pour de telles installations, des mesures d’isolation
-acoustique au sens de l’article 15 ne sont pas nécessaires.
-3 Détermination du niveau d’évaluation
-31 Principes
-1 Le niveau d’évaluation Lr pour le bruit des installations de tir est la somme du niveau de bruit moyen (moyenne énergétique) d’un coup de feu L et de la correction
-de niveau K:
+acoustique au sens de l’art. 15 ne sont pas nécessaires.
 
-Lr = L + K
-2 Les mesures pour déterminer le niveau de bruit d’un coup de feu seront effectuées
-avec les appareils réglés sur FAST.
+48
+49
 
-29
-30
+38
 
-Mise à jour par le ch. II de l’O du 24 janv. 1996 (RO 1996 759) et le ch. I de l’O du 16
-juin 1997, en vigueur depuis le 1er août 1997 (RO 1997 1588).
+Mise à jour par le ch. II de l’O du 24 janv. 1996 (RO 1996 759) et le ch. I de l’O du
+16 juin 1997, en vigueur depuis le 1er août 1997 (RO 1997 1588).
 RS 510.10
 
-35
+Protection contre le bruit
+
+3
+31
 
 814.41
 
-Protection de l'équilibre écologique
+Détermination du niveau d’évaluation
+Principes
 
+1 Le niveau d’évaluation Lr pour le bruit des installations de tir est la somme du
+
+niveau de bruit moyen (moyenne énergétique) d’un coup de feu L et de la correction
+de niveau K:
+Lr = L + K
+2 Les mesures pour déterminer le niveau de bruit d’un coup de feu seront effectuées
+
+avec les appareils réglés sur FAST.
 3 Lorsque sur une installation on tire à des distances différentes, tant le niveau de
 
 bruit d’un coup de feu que la correction de niveau seront déterminés séparément
@@ -2510,52 +2808,74 @@ corrections de niveau Ki ainsi déterminés, on calculera le niveau d’évaluat
 comme il suit:
 Lr = 10 ⋅ log Σ 100,1 ⋅ (Li+Ki)
 i
-32 Correction de niveau
+
+32
+
+Correction de niveau
+
 1 La correction de niveau K se calcule comme il suit:
 
 K = 10 ⋅ log (Dw + 3 ⋅ Ds) + 3 ⋅ log M – 44
 Signification:
+
 Dw
-Ds
-M
 
 le nombre annuel de demi-jours de tir durant la semaine sur une moyenne
 de trois ans;
+
+Ds
+
 le nombre annuel de demi-jours de tir durant les dimanches sur une
 moyenne de trois ans;
+
+M
+
 le nombre annuel des coups de feu sur une moyenne de trois ans.
 
-2 Chaque activité de tir, le matin ou l’après-midi, d’une durée supérieure à deux heures, compte pour un demi-jour de tir. Si l’activité de tir dure deux heures ou moins
+2 Chaque activité de tir, le matin ou l’après-midi, d’une durée supérieure à deux heu-
+
+res, compte pour un demi-jour de tir. Si l’activité de tir dure deux heures ou moins
 longtemps, elle compte pour la moitié d’un demi-jour de tir.
 3 Pour déterminer les demi-jours de tir et le nombre des coups de feu, on tiendra
+
 compte de tous les tirs qui se déroulent régulièrement sur une période de trois ans.
 Les tirs militaires irréguliers et extraordinaires ne sont pas pris en considération.
 4 Pour les installations nouvelles ou modifiées, les demi-jours de tir et le nombre des
 
 coups de feu seront déterminés sur la base de prévisions d’exploitation.
 
-36
+39
 
 814.41
 
-Protection contre le bruit
+Protection de l'équilibre écologique
 
-Annexe 831
+Annexe 850
 (art. 40, al. 1)
 
 Valeurs limites d’exposition au bruit des aérodromes militaires
-1 Champ d’application
-1 Les valeurs limites d’exposition selon le chiffre 2 s’appliquent au bruit du trafic
-aérien sur les aérodromes militaires.
+1
+
+Champ d’application
+
+1 Les valeurs limites d’exposition selon le ch. 2 s’appliquent au bruit du trafic aérien
+
+sur les aérodromes militaires.
 2 Les aéroports régionaux et les champs d’aviation civils également utilisés par
+
 l’aviation militaire sont considérés comme aérodromes militaires.
 3 Les hélicoptères sont assimilés aux avions à hélices.
 4 Le bruit des ateliers de réparation, entreprises d’entretien et exploitations similaires
-sur les aérodromes militaires est assimilé au bruit des installations de l’industrie et
-des arts et métiers (annexe 6, chiffre 1).
 
-2 Valeurs limites d’exposition
-21 Valeurs limites d’exposition en Lr
+sur les aérodromes militaires est assimilé au bruit des installations de l’industrie et
+des arts et métiers (annexe 6, ch. 1).
+
+2
+21
+
+Valeurs limites d’exposition
+Valeurs limites d’exposition en Lr
+
 Degré de sensibilité
 (art. 43)
 
@@ -2563,6 +2883,8 @@ I
 II
 III
 IV
+
+22
 
 Valeur de
 planification
@@ -2593,10 +2915,23 @@ Lr en dB (A)
 70
 75
 
-22 Valeurs limites d’exposition en Lrz
+Valeurs limites d’exposition en Lrz
+
 Outre les valeurs limites d’exposition en Lr, les valeurs limites d’exposition en Lr au
 sens de l’annexe 5, nommées ci-après Lrz, sont applicables au bruit dû au trafic civil
 sur les aérodromes militaires:
+
+50
+
+40
+
+Introduite par le ch. II de l’O du 27 juin 1995 (RO 1995 3694). Mise à jour selon le ch. II,
+al. 2 de l’O du 12 avril 2000 (RO 2000 1388).
+
+814.41
+
+Protection contre le bruit
+
 Degré de sensibilité
 (art. 43)
 
@@ -2605,6 +2940,7 @@ II
 III
 IV
 
+3
 31
 
 Valeur de
@@ -2636,69 +2972,70 @@ Lrz en dB (A)
 70
 75
 
-Introduite par le ch. II de l’O du 27 juin 1995 (RO 1995 3694). Mise à jour selon le ch. II,
-al. 2 de l’O du 12 avril 2000 (RO 2000 1388).
+Détermination du niveau d’évaluation
+Principes
 
-37
-
-814.41
-
-Protection de l'équilibre écologique
-
-3 Détermination du niveau d’évaluation
-31 Principes
 1 Le niveau d’évaluation Lr du bruit des aérodromes militaires se calcule à partir des
 
-niveaux d’évaluation du bruit des avions militaires, Lrm, et du bruit des avions civils, Lrz, comme suit:
+niveaux d’évaluation du bruit des avions militaires, Lrm, et du bruit des avions civils,
+Lrz, comme suit:
 Lr = 10 · log (100,1 · Lrm + 100,1 · Lrz)
 2 Le niveau d’évaluation Lr se calcule comme le niveau d’évaluation Lr du bruit des
 
 aérodromes civils selon l’annexe 5, ch. 3 et 4.
-3 Le niveau d’évaluation Lr se calcule à partir des niveaux d’évaluation partiels du
-m
-bruit des avions à réaction, Lrj, et du bruit des avions à hélices, Lrp, comme suit:
+3 Le niveau d’évaluation Lrm se calcule à partir des niveaux d’évaluation partiels du
 
+bruit des avions à réaction, Lrj, et du bruit des avions à hélices, Lrp, comme suit:
 Lrm = 10 · log (100,1 · Lrj + 100,1 · Lrp)
-4 Le niveau d’évaluation partiel Lr est la somme du niveau moyen Leq , pondéré A,
-j
-j
+
+4 Le niveau d’évaluation partiel Lrj est la somme du niveau moyen Leqj, pondéré A,
 engendré par le mouvement des avions à réaction, et des corrections de niveau K0 et
-K1:
+K1 :
 
 Lrj = Leqj + K0 + K1
-5 Le niveau d’évaluation partiel Lr est la somme du niveau moyen Leq , pondéré A,
-p
+5 Le niveau d’évaluation partiel Lr est la somme du niveau moyen Leqp, pondéré A,
 p
 engendré par le mouvement des avions à hélices, et des corrections de niveau K0 et
-K2:
+
+K2 :
 
 Lrp = Leqp + K0 + K2
-6 Les niveaux moyens Leq
+6 Les niveaux moyens Leqj et Leq sont déterminés pour le nombre moyen de moup
+vements horaires des avions à réaction et à hélices (nombre de mouvements nj et np)
 
-j et Leqp sont déterminés pour le nombre moyen de mouvements horaires des avions à réaction et à hélices (nombre de mouvements nj et np)
 un jour de trafic moyen.
+
 7 Par mouvement, on entend chaque décollage et chaque atterrissage d’avions à
 
 réaction et à hélices. Les procédures de remise des gaz comptent pour deux mouvements.
-32 Nombre de mouvements nj et np pour les aérodromes militaires
-1 Pour établir le nombre de mouvements n
 
-j et np sur les aérodromes militaires exis-
+41
+
+814.41
+
+32
+
+Protection de l'équilibre écologique
+
+Nombre de mouvements nj et np pour
+les aérodromes militaires
+
+1 Pour établir le nombre de mouvements nj et np sur les aérodromes militaires exis-
 
 tants, on applique la méthode suivante:
 a.
 
-On détermine, séparément pour les avions à réaction et à hélices, les six
-mois où le trafic est le plus intense au cours d’une année d’exploitation;
+on détermine, séparément pour les avions à réaction et à hélices, les six mois
+où le trafic est le plus intense au cours d’une année d’exploitation;
 
 b.
 
-On détermine, pendant ces six mois, le nombre de mouvements des avions à
+on détermine, pendant ces six mois, le nombre de mouvements des avions à
 réaction Mj et des avions à hélices Mp;
 
 c.
 
-On calcule le nombre de mouvements nj et np à partir de Mj et Mp en effectuant la moyenne sur 130 jours et sur douze heures de jour:
+on calcule le nombre de mouvements nj et np à partir de Mj et Mp en effectuant la moyenne sur 130 jours et sur douze heures de jour:
 nj = Mj/(12 · 130)
 np = Mp/(12 · 130)
 
@@ -2706,20 +3043,13 @@ np = Mp/(12 · 130)
 
 ments nj et np sont déterminés sur la base de prévisions du trafic.
 
-38
+33
 
-814.41
+Corrections de niveau
 
-Protection contre le bruit
+1 La correction de niveau K0 est égale à –8.
+2 La correction de niveau K1 est calculée, à partir du nombre annuel de mouvements
 
-33 Corrections de niveau
-1 La correction de niveau K
-
-0 est égale à –8.
-
-2 La correction de niveau K
-
-1 est calculée, à partir du nombre annuel de mouvements
 d’avions à réaction Nj, comme suit:
 
 K1 = 0
@@ -2728,20 +3058,15 @@ K1 = 10 · log (Nj/15 000)
 pour Nj < 15 000
 pour Nj ≥ 15 000
 
-3 La correction de niveau K est calculée, à partir du nombre annuel de mouvements
-2
+3 La correction de niveau K
+
+2 est calculée, à partir du nombre annuel de mouvements
 d’avions à hélices Np, comme suit:
 
 K2 = 0
 K2 = 10 · log (Np/15 000)
 
+42
+
 pour Np < 15 000
 pour Np ≥ 15 000
-
-39
-
-814.41
-
-40
-
-Protection de l'équilibre écologique
