@@ -4,8 +4,8 @@ sr: "946.204"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/23"
 title: "Ordonnance du 25 novembre 1998 instituant des mesures à l'encontre de l'UNITA"
 lang: "fr"
-version: "2002-06-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/23/20020627/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-23-20020627-fr-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/23/20030101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-23-20030101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,17 +14,19 @@ instituant des mesures à l’encontre de l’UNITA
 
 946.204
 
-du 25 novembre 1998 (Etat le 23 juillet 2002)
+du 25 novembre 1998 (Etat le 24 décembre 2002)
 
 Le Conseil fédéral suisse,
-vu l’art. 102, ch. 8, de la constitution fédérale1,2
+vu l’art. 2 de la loi fédérale du 22 mars 2002 sur l’application de sanctions
+internationales (loi sur les embargos)1,2
 arrête:
 
 Art. 1
 
 Assistance militaire
 
-Toute assistance militaire à l’Union nationale pour l’indépendance totale de l’Angola (UNITA) est interdite.
+Toute assistance militaire à l’Union nationale pour l’indépendance totale de l'Angola
+(UNITA) est interdite.
 Art. 2
 
 Matériel de guerre
@@ -59,10 +61,10 @@ services de transport terrestre ou de navigation maritime ou intérieure.
 
 RO 1999 151
 1
-[RS 1 3]. A la disposition mentionnée correspond actuellement l’art. 184, al. 3 de la cst.
-du 18 avril 1999 (RS 101).
+RS 946.231
 2
-Nouvelle teneur selon le ch. I de l’O du 7 nov. 2001 (RO 2001 3583).
+Nouvelle teneur selon le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 3957).
 
 1
 
@@ -74,16 +76,9 @@ Commerce extérieur
 
 Diamants bruts
 
-1 L’importation, le transit la mise en entrepôts douaniers et la sortie d’entrepôts
-
-douaniers de diamants bruts originaires de l’Angola sont interdits.
-2 Sont exemptés les diamants bruts accompagnés d’un certificat d’origine délivré par
-le gouvernement de l’Angola sous le régime approuvé par les autorités compétentes
-des Nations Unies.
-3 En cas de doute quant à l’origine de diamants bruts, les autorités douanières peu-
-
-vent retenir la marchandise jusqu’à ce que leur origine ait été déterminée par le
-Secrétariat d’Etat à l’économie (seco).
+L’ordonnance du 29 novembre 2002 sur le commerce international des diamants
+bruts4 est applicable à l’importation, à l’exportation, au transit, à l’entrée dans un
+entrepôt douanier et à la sortie d’un entrepôt douanier de diamants bruts en provenance d’Angola.
 Art. 6
 
 Avoirs
@@ -94,13 +89,13 @@ geants ou à des membres adultes de leur famille énumérés à l’annexe 3 son
 2 Le transfert à l’UNITA ou aux personnes énumérés à l’annexe 3, ou la mise à leur
 disposition directe ou indirecte de fonds et autres ressources financières est interdite.
 
-Art. 6a4
+Art. 6a5
 
 Déclaration obligatoire
 
 1 Quiconque détient ou gère des avoirs dont il faut admettre qu’ils tombent sous le
 
-coup du gel des avoirs défini à l’art. 6, al. 1, doit les déclarer sans délai au seco.
+coup du gel des avoirs défini à l’art. 6, al. 1, doit les déclarer sans délai au Secrétariat d'Etat à l'économie (seco).
 2 Sur la déclaration doivent figurer le nom du bénéficiaire, l’objet et le montant des
 avoirs gelés.
 
@@ -131,6 +126,7 @@ l’UNITA:
 
 3
 4
+5
 
 2
 
@@ -142,24 +138,27 @@ b.
 
 octroi de certificats de navigabilité;
 
-Nouvelle teneur selon le ch. I de l’O du 7 nov. 2001 (RO 2001 3583).
-Introduit par le ch. I de l’O du 7 nov. 2001 (RO 2001 3583).
-
-Mesures à l’encontre de l’UNITA
-
-946.204
-
 c.
 
 couverture de nouveaux sinistres au titre de contrats d’assurance existants;
 
+Nouvelle teneur selon l’art. 12 ch. 1 de l’O du 29 nov. 2002 sur les diamants, en vigueur
+depuis le 1er janv. 2003 (RS 946.231.11).
+RS 946.231.11
+Introduit par le ch. I de l’O du 7 nov. 2001 (RO 2001 3583).
+
+Mesures à l’encontre de l’UNITA
+
 d.
+
+946.204
 
 conclusion ou prolongation de contrats d’assurance directe.
 
-3 En cas de doute, le seco décide quels aéronefs tombent sous le coup de cette interdiction.5
+3 En cas de doute, le seco décide quels aéronefs tombent sous le coup de cette inter-
 
-Art. 96
+diction.6
+Art. 97
 Art. 10
 
 Bureaux de l’UNITA
@@ -179,173 +178,84 @@ Art. 12
 Champ d’application des art. 2 à 4 et 8
 
 Les art. 2 à 4 et 8 ne s’appliquent que dans la mesure où la loi du 13 décembre 1996
-sur le contrôle des biens7, la loi fédérale du 13 décembre 1996 sur le matériel de
-guerre8 ainsi que leurs ordonnances d’application ne sont pas applicables.
-Art. 13
+sur le contrôle des biens8, la loi fédérale du 13 décembre 1996 sur le matériel de
+guerre9 ainsi que leurs ordonnances d’application ne sont pas applicables.
+Art. 12a10
+
+Contrôles
+
+1 Le seco procède aux contrôles.
+2 Le contrôle à la frontière incombe à l’Administration fédérale des douanes.
+3 Le contrôle des mesures frappant le trafic aérien incombe à l’Office fédéral de
+
+l’aviation civile.
+Art. 1311
 
 Dispositions pénales
 
-1 Quiconque, intentionnellement, aura violé une disposition de la présente ordon-
+1 Quiconque aura violé les dispositions des art. 1 à 6, 7, 8 et 10 sera puni conformé-
 
-nance ou une décision qui s’y réfère sera puni des arrêts ou d’une amende de
-500 000 francs au plus.
-2 En cas d’infraction par négligence, l’amende sera de 50 000 francs au plus.
-3 La tentative est punissable.
-4 L’action pénale se prescrit par cinq ans.
-5 Au demeurant, la loi fédérale du 22 mars 1974 sur le droit pénal administratif9 est
+ment à l’art. 9 de la loi sur les embargos.
+2 Quiconque
 
-applicable. Le seco est chargé de la poursuite et du jugement des infractions, sous
-réserve de l’art. 21, al. 1 et 3, de ladite loi.
-6 Le seco peut notamment saisir ou confisquer les marchandises visées aux art. 2 à 5
+aura violé les dispositions de l’art. 6a sera puni conformément à
+l’art. 10 de la loi sur les embargos.
 
-et 8 ainsi que les véhicules ou tout autre moyen de transport servant à leur acheminement.
-5
 6
 7
 8
 9
+10
+11
 
 Nouvelle teneur selon le ch. I de l’O du 7 nov. 2001 (RO 2001 3583).
-Abrogé par le ch. I de l'O du 26 juin 2002 (RO 2002 1947).
+Abrogé par le ch. I de l’O du 26 juin 2002 (RO 2002 1947).
 RS 946.202
 RS 514.51
-RS 313.0
+Introduit par le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 3957).
+Nouvelle teneur selon le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 3957).
 
 3
 
 946.204
 
-Art. 14
-
 Commerce extérieur
 
-Conflits de normes
+3 Le seco est chargé de la poursuite et du jugement des infractions au sens des art. 9
+et 10 de la loi sur les embargos; il peut ordonner des saisies ou des confiscations.
+4 Les art. 11 et 14, al. 2, de la loi sur les embargos sont réservés.
 
-S’il y a simultanément violation des dispositions de la présente ordonnance et de
-celles de la loi fédérale du 1er octobre 1925 sur les douanes10, de la loi fédérale du
-13 décembre 1996 sur le matériel de guerre11, ou de la loi fédérale du 13 décembre
-1996 sur le contrôle des biens12, seules les dispositions pénales de la loi en question
-sont applicables.
-Art. 15
+Art. 14 à 1712
+Art. 17a13
+Art. 18
 
-Collaboration avec des autorités étrangères et les Nations Unies
+Entrée en vigueur14
 
-1 Les autorités compétentes en matière d’exécution, de contrôle, de prévention et de
+1 La présente ordonnance entre en vigueur le 26 novembre 1998.
+2 ...15
 
-poursuite judiciaire peuvent collaborer avec les autorités étrangères compétentes et
-avec les Nations Unies.
-2 Elles peuvent notamment demander aux autorités étrangères et aux Nations Unies
-
-de leur transmettre les données nécessaires à l’application de la présente ordonnance. A cette fin, elles sont autorisées à leur communiquer des informations concernant les avoirs et les comptes bloqués, la nature, la quantité, les lieux de destination et d’utilisation prévus, le but de l’utilisation, les destinataires des marchandises,
-des composants et des technologies ainsi que les personnes qui ont pris part à leur
-fabrication, à leur livraison ou à leur activité d’intermédiaire, lorsque l’autorité
-étrangère ou les Nations Unies:13
-a.
-
-sont tenues au secret de fonction, et
-
-b.
-
-donnent l’assurance que ces informations seront uniquement utilisées pour la
-fourniture des renseignements désirés.
-
-Art. 1614
-
-Entraide administrative au profit d’autorités étrangères et
-des Nations Unies
-
-1 Les autorités compétentes en matière d’exécution, de contrôle, de prévention et de
-poursuite judiciaire sont aussi habilitées à fournir des renseignements aux autorités
-étrangères et ’aux Nations Unies, conformément à l’art. 15, al. 2, lorsque l’autorité
-requérante:
-
-10
-11
 12
 13
 14
+15
 
 4
 
-a.
+Abrogés par le ch. I de l’O du 30 oct. 2002 (RO 2002 3957).
+Introduit par le ch. I de l’O du 7 nov. 2001 (RO 2001 3583). Abrogé par le ch. I de l’O du
+30 oct. 2002 (RO 2002 3957).
+Nouvelle teneur selon le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 3957).
+Introduit par le ch. I de l’O du 7 nov. 2001 (RO 2001 3583). Abrogé par le ch. I de l’O du
+30 oct. 2002 (RO 2002 3957).
 
-a besoin de ces renseignements pour la prévention ou la poursuite d’actes
-délictueux;
-
-b.
-
-est tenue au secret de fonction;
-
-c.
-
-confirme que les renseignements obtenus ne seront utilisés dans une procédure pénale que dans les cas où l’entraide judiciaire internationale ne serait
-pas exclue en raison de la nature de l’infraction; le seco décide en accord
-avec l’Office fédéral de la Justice;
-
-RS 631.0
-RS 514.51
-RS 946.202
-Nouvelle teneur selon le ch. I de l’O du 7 nov. 2001 (RO 2001 3583).
-Nouvelle teneur selon le ch. I de l’O du 7 nov. 2001 (RO 2001 3583).
+946.204
 
 Mesures à l’encontre de l’UNITA
 
-946.204
-
-d.
-
-donne l’assurance que les renseignements obtenus seront uniquement utilisés
-à des fins conformes à celles de la présente ordonnance et ne seront pas
-transmis à des tiers, et
-
-e.
-
-assure la réciprocité.
-
-2 La loi du 20 mars 1981 sur l’entraide pénale internationale15 est réservée. Les vio-
-
-lations de l’embargo ne constituent pas des infractions à des mesures monétaires,
-économiques ou commerciales au sens de l’art. 3, al. 3, de cette loi.
-Art. 17
-
-Utilisation des renseignements
-
-1 Les
-
-autorités suisses ne sont autorisées à utiliser les renseignements obtenus
-qu’aux fins de l’exécution de la présente ordonnance.
-2 L’utilisation de ces renseignements dans une autre procédure pénale est réservée
-pour autant que des éléments concrets permettent de présumer qu’ils peuvent apporter des éclaircissements dans cette procédure.
-
-Art. 17a16
-
-Adaptation des annexes et prolongation de la durée de validité
-
-Le Département fédéral de l’économie peut, après consultation du Département fédéral des affaires étrangères et du Département fédéral des finances, adapter les annexes et décider de prolonger la validité de l’ordonnance pour une durée limitée.
-Art. 18
-
-Entrée en vigueur et durée de validité17
-
-1 La présente ordonnance entre en vigueur le 26 novembre 1998.
-2 Elle a effet jusqu’au 7 novembre 2003.18
-
-15
-16
-17
-18
-
-RS 351.1
-Introduit par le ch. I de l’O du 7 nov. 2001 (RO 2001 3583).
-Nouvelle teneur selon le ch. I de l’O du 7 nov. 2001 (RO 2001 3583).
-Introduit par le ch. I de l’O du 7 nov. 2001 (RO 2001 3583).
-
-5
-
-946.204
-
-Commerce extérieur
-
-Annexe 119
+Annexe 116
 (art. 2, 3, 7, al. 2, et 8, al. 1)
 
 Points d’entrée sur le territoire angolais
@@ -366,15 +276,15 @@ Autres points d’entrée:
 
 Malongo, Cabinda Province
 
-19
-
-6
+16
 
 Nouvelle teneur selon le ch. II de l’O du 7 nov. 2001 (RO 2001 3583).
 
-Mesures à l’encontre de l’UNITA
+5
 
 946.204
+
+Commerce extérieur
 
 Annexe 2
 (art. 4)
@@ -386,23 +296,29 @@ Bailundo
 Mungo
 Nharea
 
-7
+6
+
+Mesures à l’encontre de l’UNITA
 
 946.204
 
-Commerce extérieur
-
-Annexe 320
+Annexe 317
 (art. 6 et 9)
 
 Dirigeants de l’UNITA
 
-20
-
-8
+17
 
 Le texte de cette annexe ne figure pas dans le présent recueil. Le tiré à part peut être
 obtenu auprès du seco, secteur politique de contrôle à l’exportation et sanctions,
 Effingerstrasse 1, 3003 Berne (voir RO 2002 1947). L’annexe peut également être
 consultée à l’adresse internet qui suit: (http://www.seco-admin.ch).
 Seule la version imprimée fait foi.
+
+7
+
+946.204
+
+8
+
+Commerce extérieur
