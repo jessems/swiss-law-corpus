@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/276"
 title: "Alkoholverordnung vom 12. Mai 1999 (AlkV)"
 short: "AlkV"
 lang: "de"
-version: "1999-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/276/19990701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-276-19990701-de-pdf-a.pdf"
+version: "2003-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/276/20030401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-276-20030401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,12 @@ zum Alkohol- und zum Hausbrennereigesetz
 680.11
 
 (Alkoholverordnung, AlkV)
-vom 12. Mai 1999 (Stand am 6. Juli 1999)
+vom 12. Mai 1999 (Stand am 25. März 2003)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 70 Absatz 1 und 78 des Alkoholgesetzes1 (Gesetz),
-auf Artikel 12 Absatz 4 des Bundesgesetzes vom 23. Juni 19442 über die Konzessionierung der Hausbrennerei,
+auf Artikel 12 Absatz 4 des Bundesgesetzes vom 23. Juni 19442
+über die Konzessionierung der Hausbrennerei,
 auf Artikel 21 des Lebensmittelgesetzes3 (LMG)
 sowie auf Artikel 107 Absatz 1 des Verwaltungsstrafrechtsgesetzes4 (VStrR),
 verordnet:
@@ -30,8 +31,7 @@ Art. 1
 
 Gegenstand
 
-Diese Verordnung regelt die Herstellung, die Besteuerung und den Handel mit
-gebrannten Wassern.
+Diese Verordnung regelt die Herstellung, die Besteuerung und den Handel mit gebrannten Wassern.
 Art. 2
 
 Begriffe
@@ -56,11 +56,6 @@ als Wein, Obstwein, verdünnter Obstwein, Bier, Frucht- und Beerenwein
 definierten Erzeugnisse mit einem Alkoholgehalt von nicht mehr als
 15 Volumenprozenten ohne Zusatz von gebrannten Wassern;
 
-d.
-
-Landwirt, Landwirtin: Bewirtschafter oder Bewirtschafterinnen im Sinne der
-landwirtschaftlichen Begriffsverordnung vom 7. Dezember 19985, die einen
-
 AS 1999 1731
 1
 SR 680
@@ -70,17 +65,18 @@ SR 680.1
 SR 817.0
 4
 SR 313.0
-5
-SR 910.91
 
 1
 
 680.11
 
+d.
+
 Alkoholmonopol
 
-Betrieb mit mindestens 1 Hektare, bei Betrieben mit Spezialkulturen mindestens 50 Aren und bei Betrieben mit Reben in Steil- und Terrassenlagen
-mindestens 30 Aren anrechenbarer Nutzfläche führen.
+Landwirt, Landwirtin: Bewirtschafter oder Bewirtschafterinnen im Sinne der
+landwirtschaftlichen Begriffsverordnung vom 7. Dezember 19985, die einen
+Betrieb mit mindestens 1 Hektare, bei Betrieben mit Spezialkulturen mindestens 50 Aren und bei Betrieben mit Reben in Steil- und Terrassenlagen mindestens 30 Aren anrechenbarer Nutzfläche führen.
 
 2. Kapitel: Herstellung gebrannter Wasser
 1. Abschnitt: Konzession
@@ -88,9 +84,9 @@ Art. 3
 
 Grundsatz
 
-1 Die Konzessionen für das Herstellen oder Reinigen von gebrannten Wassern werden
+1 Die Konzessionen für das Herstellen oder Reinigen von gebrannten Wassern wer-
 
-den folgenden Kategorien zugeordnet:
+den den folgenden Kategorien zugeordnet:
 a.
 
 Gewerbebrennereien;
@@ -103,23 +99,20 @@ c.
 
 landwirtschaftliche Brennereien.
 
-In der Konzession werden insbesondere die erlaubten Brennereirohstoffe, die
-Grösse und Leistung der Brennerei sowie allfällige Bedingungen und Auflagen festgelegt.
-2
+2 In
 
+der Konzession werden insbesondere die erlaubten Brennereirohstoffe, die
+Grösse und Leistung der Brennerei sowie allfällige Bedingungen und Auflagen festgelegt.
 Art. 4
 
 Konzessionsvoraussetzungen
 
 1 Voraussetzung für die Konzessionserteilung an Gewerbebrennereien oder Lohn-
 
-brennereien ist neben der fachlichen und persönlichen Eignung die Handlungsfähigkeit der für die Geschäftsführung verantwortlichen Person bzw. des Geschäftsinhabers
-oder der Geschäftsinhaberin.
-2 Ist diese bereits wegen schwerer oder wiederholter Widerhandlung gegen die Alko-
-
-hol- oder Lebensmittelgesetzgebung oder gegen entsprechende ausländische Vorschriften bestraft worden, so kann ihr die Konzession verweigert oder entzogen werden.
+brennereien ist neben der fachlichen und persönlichen Eignung die Handlungsfähigkeit der für die Geschäftsführung verantwortlichen Person bzw. des Geschäftsinhabers oder der Geschäftsinhaberin.
+2 Ist diese bereits wegen schwerer oder wiederholter Widerhandlung gegen die Alkohol- oder Lebensmittelgesetzgebung oder gegen entsprechende ausländische Vorschriften bestraft worden, so kann ihr die Konzession verweigert oder entzogen
+werden.
 3 Gewerbe- und Lohnbrennereien müssen für die Abnahme von gebrannten Wassern
-
 über amtlich geeichte Behälter, Waagen oder Durchlaufzähler verfügen.
 4 Gewerbebrennereien müssen für die Lagerung von gebrannten Wassern über Be-
 
@@ -130,28 +123,33 @@ Gewerbebrennerei
 
 Die gewerbliche Konzession bezeichnet die Produkte (Sprit, Sprit zu Trinkzwecken
 und Spirituosen) sowie die Rohstoffe, aus denen diese hergestellt werden dürfen.
+
+5
+
+2
+
+SR 910.91
+
+Alkoholverordnung
+
 Art. 6
+
+680.11
 
 Lohnbrennerei
 
 In der Konzession der fahrbaren Lohnbrennereien wird der Hauptstandort mit der
 Postadresse bezeichnet. Die weiteren Standorte müssen der Eidgenössischen Alkoholverwaltung im Voraus bekannt gegeben werden.
-2
-
-Alkoholverordnung
-
 Art. 7
-
-680.11
 
 Landwirtschaftliche Brennerei
 
-1 Die landwirtschaftliche Brennerei richtet sich nach dem Bundesgesetz vom 23. Juni
+1 Die landwirtschaftliche Brennerei richtet sich nach dem Bundesgesetz vom 23. Ju-
 
-19446 über die Konzessionierung der Hausbrennerei.
-2 Sind Landwirte oder Landwirtinnen infolge der örtlichen Lage ihres Betriebes ausser
+ni 19446 über die Konzessionierung der Hausbrennerei.
+2 Sind Landwirte oder Landwirtinnen infolge der örtlichen Lage ihres Betriebes aus-
 
-Stande, sich einer Lohnbrennerei zu bedienen, so kann die Eidgenössische Alkoholverwaltung einem benachbarten Landwirtschaftbetrieb die Bewilligung erteilen,
+ser Stande, sich einer Lohnbrennerei zu bedienen, so kann die Eidgenössische Alkoholverwaltung einem benachbarten Landwirtschaftbetrieb die Bewilligung erteilen,
 deren Rohstoffe zu brennen oder dessen Apparat auszuleihen oder zu vermieten. Die
 für die gewerbliche Produktion vorgesehenen Kontrollmassnahmen sind sinngemäss
 anwendbar.
@@ -162,10 +160,9 @@ Art. 8
 1 Die Eidgenössische Alkoholverwaltung kann die Vergrösserung des Blaseninhalts
 
 einer landwirtschaftlichen Brennerei auf maximal 150 Liter gestatten.
-2 Landwirte und Landwirtinnen, die ihre Brennerei vernichten oder unbrauchbar ma-
+2 Landwirte und Landwirtinnen, die ihre Brennerei vernichten oder unbrauchbar
 
-chen, haben das Recht, während 25 Jahren ihre Konzession zu reaktivieren. Dieses
-Recht ist übertragbar. Vorbehalten bleibt Artikel 7 Absatz 1.
+machen, haben das Recht, während 25 Jahren ihre Konzession zu reaktivieren. Dieses Recht ist übertragbar. Vorbehalten bleibt Artikel 7 Absatz 1.
 Art. 9
 
 Andere Konzessionen
@@ -187,18 +184,6 @@ sionsvorschriften.
 2 Die Kontrollkosten können dem Inhaber oder der Inhaberin der Konzession über-
 
 bunden werden.
-Art. 11
-
-Kontrollvorrichtungen
-
-1 Die Eidgenössische Alkoholverwaltung kann Kontrollvorrichtungen anordnen, so-
-
-weit sie solche als erforderlich erachtet. Die Kosten können dem Inhaber oder der
-Inhaberin der Brennerei überbunden werden.
-2 Die Kontrollvorrichtungen dürfen nur durch die Organe der Eidgenössischen Alko-
-
-holverwaltung angebracht und entfernt werden.
-3 Jede Beschädigung oder Störung ist unverzüglich zu melden.
 
 6
 
@@ -207,15 +192,33 @@ SR 680.1
 3
 
 680.11
-Art. 12
+
+Art. 11
 
 Alkoholmonopol
 
+Kontrollvorrichtungen
+
+1 Die
+
+Eidgenössische Alkoholverwaltung kann Kontrollvorrichtungen anordnen,
+soweit sie solche als erforderlich erachtet. Die Kosten können dem Inhaber oder der
+Inhaberin der Brennerei überbunden werden.
+
+2 Die
+
+Kontrollvorrichtungen dürfen nur durch die Organe der Eidgenössischen
+Alkoholverwaltung angebracht und entfernt werden.
+
+3 Jede Beschädigung oder Störung ist unverzüglich zu melden.
+
+Art. 12
+
 Andere Kontrollmassnahmen
 
-1 Mit dem Brennen darf erst begonnen werden, nachdem der Brennbeginn der Eidge-
+1 Mit dem Brennen darf erst begonnen werden, nachdem der Brennbeginn der Eid-
 
-nössischen Alkoholverwaltung angemeldet wurde.
+genössischen Alkoholverwaltung angemeldet wurde.
 2 Die Eidgenössische Alkoholverwaltung kann andere Kontrollmassnahmen anord-
 
 nen, die ihr als gerechtfertigt erscheinen.
@@ -244,6 +247,8 @@ Steuerpflichtige
 
 1 Der Steuerpflicht unterliegen:
 
+4
+
 a.
 
 Gewerbeproduzenten und -produzentinnen;
@@ -256,26 +261,23 @@ c.
 
 Kleinproduzenten und -produzentinnen.
 
-Kleinproduzenten und -produzentinnen sind Private, deren Jahresproduktion
-100 Liter reinen Alkohol nicht übersteigt.
-2
+Alkoholverordnung
 
+680.11
+
+2 Kleinproduzenten
+
+und -produzentinnen sind Private, deren Jahresproduktion
+100 Liter reinen Alkohol nicht übersteigt.
 Art. 17
 
 Massnahmen bei Zahlungsverzug
 oder Zahlungsunfähigkeit
 
-Die Eidgenössische Alkoholverwaltung kann das Herstellen von gebrannten Wassern
-verweigern oder an das Erbringen einer Sicherheitsleistung knüpfen, wenn:
+Die Eidgenössische Alkoholverwaltung kann das Herstellen von gebrannten Wassern verweigern oder an das Erbringen einer Sicherheitsleistung knüpfen, wenn:
 a.
 
-4
-
 verfallene Steuerschulden vorliegen;
-
-Alkoholverordnung
-
-680.11
 
 b.
 
@@ -290,8 +292,7 @@ Art. 18
 Die Steuerforderung entsteht:
 a.
 
-bei Gewerbe-, Kleinproduzenten und -produzentinnen im Zeitpunkt der
-Erzeugung;
+bei Gewerbe-, Kleinproduzenten und -produzentinnen im Zeitpunkt der Erzeugung;
 
 b.
 
@@ -315,17 +316,21 @@ Verfahren
 
 1 Die Veranlagung erfolgt auf Grund der Erklärung der steuerpflichtigen Person. Die
 
-Eidgenössische Alkoholverwaltung kann die Veranlagung auch auf Grund ihrer eigenen Feststellungen vornehmen.
+Eidgenössische Alkoholverwaltung kann die Veranlagung auch auf Grund ihrer
+eigenen Feststellungen vornehmen.
 2 Für die Steuerveranlagung sind das Volumen oder die Masse und die Alkoholgrad-
 
 stärke massgebend.
 3 Unterliegt das Endprodukt der ermässigten Steuer nach Artikel 23bis Absatz 2 des
+Gesetzes und ergibt dessen Veranlagung einen Saldo zu Gunsten der steuerpflichtigen Person, so wird dieser auf Gesuch hin rückerstattet oder verrechnet. Dem Gesuch sind Unterlagen beizulegen, aus denen Art und Menge der verwendeten Ausgangsstoffe hervorgehen.
 
-Gesetzes und ergibt dessen Veranlagung einen Saldo zu Gunsten der steuerpflichtigen
-Person, so wird dieser auf Gesuch hin rückerstattet oder verrechnet. Dem Gesuch sind
-Unterlagen beizulegen, aus denen Art und Menge der verwendeten Ausgangsstoffe
-hervorgehen.
+5
+
+680.11
+
 Art. 20
+
+Alkoholmonopol
 
 Landwirte und Landwirtinnen
 
@@ -334,30 +339,18 @@ Landwirte und Landwirtinnen
 sie entgeltlich oder unentgeltlich an Dritte abgeben oder für welche der steuerfreie
 Eigenbedarf nicht beansprucht werden kann.
 2 Landwirte und Landwirtinnen mit oder ohne begrenztem steuerfreiem Eigenbedarf
-
 sind verpflichtet, jede Weitergabe unverzüglich in die Brennkarte einzutragen.
-
-5
-
-680.11
-
-Alkoholmonopol
-
 3 Erreichen die zu versteuernden Weitergaben eine Menge von 50 Liter effektiver
-
-Gradstärke, so sind sie jeweils am Ende des betreffenden Monats der Brennereiaufsichtstelle zur Veranlagung anzumelden. Mengen von weniger als 50 Liter werden am
-Ende des Rechnungsjahres auf Grund der Eintragungen in der Brennkarte veranlagt.
-4 Bei Landwirten und Landwirtinnen mit begrenztem steuerfreiem Eigenbedarf erfolgt
-
-die Steuerabrechnung der über die steuerfreie Menge hinaus verbrauchten Spirituosen
-am Ende des Rechnungsjahres.
+Gradstärke, so sind sie jeweils am Ende des betreffenden Monats der Brennereiaufsichtstelle zur Veranlagung anzumelden. Mengen von weniger als 50 Liter werden
+am Ende des Rechnungsjahres auf Grund der Eintragungen in der Brennkarte veranlagt.
+4 Bei Landwirten und Landwirtinnen mit begrenztem steuerfreiem Eigenbedarf erfolgt die Steuerabrechnung der über die steuerfreie Menge hinaus verbrauchten Spirituosen am Ende des Rechnungsjahres.
 5 Entspricht die steuerpflichtige Person den gesetzlichen Anforderungen an einen
-
 Landwirt oder eine Landwirtin nicht mehr, so erfolgt die Besteuerung für das entsprechende Rechnungsjahr.
 
 4. Abschnitt: Einfuhr
 Art. 21
-Bestehen bei der Einfuhr Zweifel, ob eine Monopolgebühr zu erheben ist, so entscheidet die Eidgenössische Alkoholverwaltung. Die Zollorgane erheben diese Monopolgebühr nach dem Veranlagungsverfahren der Zollgesetzgebung.
+Bestehen bei der Einfuhr Zweifel, ob eine Monopolgebühr zu erheben ist, so entscheidet die Eidgenössische Alkoholverwaltung. Die Zollorgane erheben diese
+Monopolgebühr nach dem Veranlagungsverfahren der Zollgesetzgebung.
 
 5. Abschnitt: Ausfuhr
 Art. 22
@@ -375,20 +368,19 @@ Handel mit gebrannten Wassern.
 auszuführenden Erzeugnisse in der Erzeugungsstätte oder an der Grenze durch die
 Zollorgane vorzunehmen ist.
 
+6
+
+Alkoholverordnung
+
+680.11
+
 6. Abschnitt: Steuer
 Art. 23
 
 Steuersatz
 
 Die Steuer beträgt 29 Franken je Liter reiner Alkohol.
-
-6
-
-Alkoholverordnung
-
 Art. 24
-
-680.11
 
 Steuerfreiheit für Landwirte und Landwirtinnen
 
@@ -405,15 +397,18 @@ betreiben;
 
 b.
 
-Personen, die einen Landwirtschaftsbetrieb verpachten, auch wenn sie sich die
-Pflege und Nutzung von Obstbäumen vorbehalten, sowie Eigentümer und Eigentümerinnen des Betriebs, welche die Nutzung des Bodens unter den Obstbäumen Dritten überlassen.
+Personen, die einen Landwirtschaftsbetrieb verpachten, auch wenn sie sich
+die Pflege und Nutzung von Obstbäumen vorbehalten, sowie Eigentümer
+und Eigentümerinnen des Betriebs, welche die Nutzung des Bodens unter
+den Obstbäumen Dritten überlassen.
 
-3 Der Anspruch auf steuerfreien Eigenbedarf fällt in dem Zeitpunkt dahin, in dem die
+3 Der Anspruch auf steuerfreien Eigenbedarf fällt in dem Zeitpunkt dahin, in dem
 
-Voraussetzungen für die Anerkennung als Landwirt oder Landwirtin nicht mehr erfüllt sind.
-4 Fällt der steuerfreie Eigenbedarf dahin, können vom Vorrat an Spirituosen höchstens
+die Voraussetzungen für die Anerkennung als Landwirt oder Landwirtin nicht mehr
+erfüllt sind.
+4 Fällt der steuerfreie Eigenbedarf dahin, können vom Vorrat an Spirituosen höchs-
 
-20 Liter zum Eigenverbrauch steuerfrei belassen werden.
+tens 20 Liter zum Eigenverbrauch steuerfrei belassen werden.
 Art. 25
 
 Begrenzung des steuerfreien Eigenbedarfes
@@ -423,8 +418,7 @@ Begrenzung des steuerfreien Eigenbedarfes
 Höchstgrenze festsetzen:
 a.
 
-bei Landwirtschaftsbetrieben öffentlich-rechtlicher Körperschaften oder
-gemeinnütziger Anstalten sowie bei den Landwirtschaftsbetrieben natürlicher
+bei Landwirtschaftsbetrieben öffentlich-rechtlicher Körperschaften oder gemeinnütziger Anstalten sowie bei den Landwirtschaftsbetrieben natürlicher
 oder juristischer Personen, die von einer angestellten Person verwaltet oder
 geführt werden;
 
@@ -441,17 +435,8 @@ ermächtigt sind;
 d.
 
 bei Landwirten und Landwirtinnen, die mit dem Inhaber oder der Inhaberin
-einer gewerblichen Brennerei oder mit einem gewerblichen Brennauftraggeber oder einer gewerblichen Brennauftraggeberin in gemeinsamem Haushalt
-leben oder deren Landwirtschaftsbetrieb in räumlicher Verbindung mit einer
-Gewerbebrennerei, einem Gastgewerbebetrieb oder einem gewerblichen
-Betrieb steht, in welchem Erzeugnisse des Obst- oder Weinbaues verarbeitet
-werden;
-
-e.
-
-bei Landwirten und Landwirtinnen, die als Mitglieder von Produzentengenossenschaften des Weinbaues zur Ablieferung ihrer gesamten Traubenernte
-an die Genossenschaft verpflichtet sind, selber keinerlei Handel mit Spirituosen betreiben, und solche von der Genossenschaft für den Eigenbedarf
-beziehen wollen;
+einer gewerblichen Brennerei oder mit einem gewerblichen Brennauftraggeber oder einer gewerblichen Brennauftraggeberin in gemeinsamem Haushalt leben oder deren Landwirtschaftsbetrieb in räumlicher Verbindung mit
+einer Gewerbebrennerei, einem Gastgewerbebetrieb oder einem gewerblichen Betrieb steht, in welchem Erzeugnisse des Obst- oder Weinbaues verarbeitet werden;
 
 7
 
@@ -459,10 +444,14 @@ beziehen wollen;
 
 Alkoholmonopol
 
+e.
+
+bei Landwirten und Landwirtinnen, die als Mitglieder von Produzentengenossenschaften des Weinbaues zur Ablieferung ihrer gesamten Traubenernte an die Genossenschaft verpflichtet sind, selber keinerlei Handel mit
+Spirituosen betreiben, und solche von der Genossenschaft für den Eigenbedarf beziehen wollen;
+
 f.
 
-bei Landwirtschaftsbetrieben, die von einer oder mehreren Personen auf
-gemeinsame Rechnung bewirtschaftet werden, von denen eine oder mehrere
+bei Landwirtschaftsbetrieben, die von einer oder mehreren Personen auf gemeinsame Rechnung bewirtschaftet werden, von denen eine oder mehrere
 Personen einer weiteren regelmässigen Erwerbstätigkeit nachgehen;
 
 g.
@@ -485,14 +474,13 @@ Spirituosen erschwert ist.
 
 sen je erwachsene, im Landwirtschaftsbetrieb ständig tätige Person und 1 Liter je
 Stück Grossvieh. Die Eidgenössische Alkoholverwaltung kann in den Fällen von
-Absatz 1 Buchstabe i die Höchstmenge des steuerfreien Eigenbedarfs in Abweichung
-von dieser Regel festsetzen.
+Absatz 1 Buchstabe i die Höchstmenge des steuerfreien Eigenbedarfs in Abweichung von dieser Regel festsetzen.
 Art. 26
 
 Steuerbegünstigung für Kleinproduzenten und -produzentinnen
 
-Die Steuer für Kleinproduzenten und -produzentinnen wird um 30 Prozent ermässigt.
-Die Ermässigung wird für höchstens 5 Liter reinen Alkohols je Haushalt und Rechnungsjahr gewährt.
+Die Steuer für Kleinproduzenten und -produzentinnen wird um 30 Prozent ermässigt. Die Ermässigung wird für höchstens 5 Liter reinen Alkohols je Haushalt und
+Rechnungsjahr gewährt.
 
 7. Abschnitt: Steueraussetzung
 Art. 27
@@ -501,9 +489,10 @@ Bewilligung
 
 1 Die Eidgenössische Alkoholverwaltung kann Personen, die gewerbsmässig produ-
 
-zieren, importieren oder mit Spirituosen handeln, bewilligen, gebrannte Wasser unter
-Steueraussetzung in Steuer- oder Verschlusslager zu verbringen.
+zieren, importieren oder mit Spirituosen handeln, bewilligen, gebrannte Wasser unter Steueraussetzung in Steuer- oder Verschlusslager zu verbringen.
 2 Die Bewilligung wird erteilt, wenn die gesuchstellende Person:
+
+8
 
 a.
 
@@ -519,36 +508,33 @@ c.
 über Räume und Behälter verfügt, die den Anforderungen an die Kontrolle
 genügen.
 
+Alkoholverordnung
+
 Art. 28
+
+680.11
 
 Steuerlager
 
 1 In den von der Eidgenössischen Alkoholverwaltung als Steuerlager zugelassenen
 
 Gebäuden und Räumlichkeiten dürfen sich nur unversteuerte gebrannte Wasser befinden.
+2 Im Steuerlager dürfen Lagerinhaber und -inhaberinnen in Ausübung ihrer beruf-
 
-8
-
-Alkoholverordnung
-
-680.11
-
-2 Im Steuerlager dürfen Lagerinhaber und -inhaberinnen in Ausübung ihrer berufli-
-
-chen Tätigkeit unter Steueraussetzung gebrannte Wasser herstellen, be- und verarbeiten, lagern, entgegennehmen und zum Versand bereitstellen.
+lichen Tätigkeit unter Steueraussetzung gebrannte Wasser herstellen, be- und verarbeiten, lagern, entgegennehmen und zum Versand bereitstellen.
 3 Der Kleinhandel ist von der Steueraussetzung ausgenommen.
 
 Art. 29
 
 Verschlusslager
 
-In Räumen und Behältern, die als Verschlusslager dienen, dürfen Lagerinhaber und inhaberinnen in Ausübung ihrer beruflichen Tätigkeit unter Steueraussetzung gebrannte Wasser aus eigener Produktion lagern.
+In Räumen und Behältern, die als Verschlusslager dienen, dürfen Lagerinhaber und
+-inhaberinnen in Ausübung ihrer beruflichen Tätigkeit unter Steueraussetzung gebrannte Wasser aus eigener Produktion lagern.
 Art. 30
 
 Aufzeichnungspflicht
 
-Lagerinhaber und -inhaberinnen haben über die Ein- und Ausgänge, die Vorräte sowie
-über die zugelassenen Tätigkeiten Aufzeichnungen zu führen.
+Lagerinhaber und -inhaberinnen haben über die Ein- und Ausgänge, die Vorräte sowie über die zugelassenen Tätigkeiten Aufzeichnungen zu führen.
 Art. 31
 
 Beförderung unter Steueraussetzung
@@ -556,9 +542,9 @@ Beförderung unter Steueraussetzung
 1 Gebrannte Wasser dürfen zwischen Steuerlagern unter Steueraussetzung befördert
 
 werden, wenn sie von einem durch die Eidgenössische Alkoholverwaltung anerkannten Verwaltungsdokument begleitet werden.
-2 Die für die Ein- oder Ausfuhr zugelassenen Zolldokumente werden als Begleitdo-
+2 Die für die Ein- oder Ausfuhr zugelassenen Zolldokumente werden als Begleit-
 
-kumente zwischen der Grenze und dem Steuerlager sowie umgekehrt anerkannt.
+dokumente zwischen der Grenze und dem Steuerlager sowie umgekehrt anerkannt.
 3 Bei der Einfuhr muss die Steueraussetzung in der Einfuhrdeklaration beantragt
 
 werden.
@@ -572,43 +558,36 @@ Steuerpflicht
 1 Die Steuer ist bei der Entnahme der gebrannten Wasser aus dem Lager oder bei der
 
 Feststellung nicht steuerbefreiter Fehlmengen im Sinne von Artikel 33 zu entrichten.
-2 Bei der Beförderung unter Steueraussetzung zwischen Steuerlagern werden Emp-
+2 Bei der Beförderung unter Steueraussetzung zwischen Steuerlagern werden Empfänger oder Empfängerinnen mit der Bestätigung des Warenempfangs steuerpflichtig.
+3 Versender oder Versenderinnen werden von der Steuer befreit, sobald sie im Be-
 
-fänger oder Empfängerinnen mit der Bestätigung des Warenempfangs steuerpflichtig.
-3 Versender oder Versenderinnen werden von der Steuer befreit, sobald sie im Besitz
-
-der unterzeichneten Empfangsbestätigung sind.
+sitz der unterzeichneten Empfangsbestätigung sind.
 4 Die Steuer ist nicht zu entrichten, wenn der Sprit an Betriebe geliefert wird, die im
 
 Besitze einer Bewilligung der Eidgenössischen Alkoholverwaltung im Sinne von
 Artikel 38 sind.
-5 Wer gebrannte Wasser unter Steueraussetzung importiert, ist ab der Grenze bis zum
-
-Steuerlager steuerpflichtig.
-6 Wer gebrannte Wasser unter Steueraussetzung exportiert, bleibt bis zur Feststellung
-
-der Ausfuhr durch die Zollorgane steuerpflichtig.
 
 9
 
 680.11
-Art. 33
 
 Alkoholmonopol
+
+5 Wer gebrannte Wasser unter Steueraussetzung importiert, ist ab der Grenze bis
+zum Steuerlager steuerpflichtig.
+6 Wer gebrannte Wasser unter Steueraussetzung exportiert, bleibt bis zur Feststellung der Ausfuhr durch die Zollorgane steuerpflichtig.
+
+Art. 33
 
 Fehlmengen
 
 1 Als Fehlmenge gilt der Unterschied zwischen dem Anfangslagerbestand und sämt-
 
-lichen Eingängen einerseits und dem Schlusslagerbestand und sämtlichen Ausgängen
-andererseits. Die Abrechnung der Fehlmenge erfolgt getrennt nach Steuersatzkategorie.
+lichen Eingängen einerseits und dem Schlusslagerbestand und sämtlichen Ausgängen andererseits. Die Abrechnung der Fehlmenge erfolgt getrennt nach Steuersatzkategorie.
 2 Der Teil der Fehlmenge, der bei Steuerlagern auf Verarbeitungs-, Abfüll- und
-
 Lagerverluste und bei Verschlusslagern auf Lagerverluste zurückzuführen ist, wird
 nicht besteuert.
-3 Lagerinhaber und -inhaberinnen haben die Fehlmenge anhand von Aufzeichnungen
-
-zu belegen.
+3 Lagerinhaber und -inhaberinnen haben die Fehlmenge anhand von Aufzeichnungen zu belegen.
 4 Das Eidgenössische Finanzdepartement legt die Höchstmengen fest, die als steuer-
 
 befreit anerkannt werden.
@@ -623,20 +602,25 @@ des Begleitdokuments für den Verkehr von Spirituosen und Sprit unter Steuerauss
 2 Steuerlagerbetriebe müssen ihre Abrechnung über getätigte Exporte innert dreier
 
 Monate nach Exportdatum einreichen.
-3 Ergibt sich ein Saldo zu Gunsten des Steuerlagerbetriebes, wird ihm dieser gutge-
+3 Ergibt sich ein Saldo zu Gunsten des Steuerlagerbetriebes, wird ihm dieser gut-
 
-schrieben und verrechnet.
+geschrieben und verrechnet.
 4 Verschlusslagerbetriebe haben die Auslagerungen gebrannter Wasser laufend zur
-
 Veranlagung anzumelden.
+
 Art. 35
 
 Entzug der Bewilligung
 
-Die Eidgenössische Alkoholverwaltung entzieht die Bewilligung zum Betreiben eines
-Steuer- oder Verschlusslagers, wenn die Voraussetzungen für die Bewilligung nicht
-mehr erfüllt sind oder wenn die Vorschriften über das Verfahren der Steueraussetzung
-in schwerer Weise oder wiederholt missachtet werden.
+Die Eidgenössische Alkoholverwaltung entzieht die Bewilligung zum Betreiben
+eines Steuer- oder Verschlusslagers, wenn die Voraussetzungen für die Bewilligung
+nicht mehr erfüllt sind oder wenn die Vorschriften über das Verfahren der Steueraussetzung in schwerer Weise oder wiederholt missachtet werden.
+
+10
+
+Alkoholverordnung
+
+680.11
 
 4. Kapitel: Verwendung von Sprit
 1. Abschnitt: Denaturierung
@@ -647,11 +631,6 @@ holverwaltung. Für die Denaturierung wird eine Gebühr erhoben.
 2 Jegliche Vorkehren, welche die Wirksamkeit der Denaturierstoffe vermindern sol-
 
 len, sind untersagt.
-10
-
-Alkoholverordnung
-
-680.11
 
 2. Abschnitt: Vollständig denaturierter Sprit
 Art. 37
@@ -679,8 +658,8 @@ beim Bezug kleiner Mengen undenaturierten Sprits.
 
 4 Die Bewilligung kann verweigert oder zurückgezogen werden, wenn die Bedin-
 
-gungen für die Erteilung voraussichtlich nicht oder nicht mehr erfüllt sind oder wenn
-die vorschriftsgemässe Verwendung des Sprits nicht gesichert erscheint.
+gungen für die Erteilung voraussichtlich nicht oder nicht mehr erfüllt sind oder
+wenn die vorschriftsgemässe Verwendung des Sprits nicht gesichert erscheint.
 Art. 39
 
 Verwendungszweck
@@ -689,7 +668,11 @@ Verwendungszweck
 
 Sprit unmöglich ist, kann die Eidgenössische Alkoholverwaltung die Verwendung
 von undenaturiertem Sprit für folgende Zwecke bewilligen:
-zur Herstellung von Arzneimitteln und pharmazeutischen Spezialitäten mit Ausnahme von reinen Alkohol-Wasser-Mischungen;
+a.
+
+zur Herstellung von Arzneimitteln und pharmazeutischen Spezialitäten mit
+Ausnahme von reinen Alkohol-Wasser-Mischungen;
+
 b.
 
 zur gewerblichen Herstellung von Lebensmitteln, Lebensmittelzutaten und
@@ -699,17 +682,16 @@ Alkohol mehr enthalten;
 c.
 
 für wissenschaftliche, chemische und technische Zwecke.
-
-2 Wer Arzneimittel oder pharmazeutische Spezialitäten herstellt, muss im Besitze
-
-einer entsprechenden kantonalen Bewilligung sein und die Richtlinien der für die
-Heilmittelkontrolle zuständigen Stelle einhalten.
-
 11
 
 680.11
 
 Alkoholmonopol
+
+2 Wer Arzneimittel oder pharmazeutische Spezialitäten herstellt, muss im Besitze
+
+einer entsprechenden kantonalen Bewilligung sein und die Richtlinien der für die
+Heilmittelkontrolle zuständigen Stelle einhalten.
 
 4. Abschnitt:
 Abgabe von Sprit durch die Eidgenössische Alkoholverwaltung
@@ -745,24 +727,25 @@ Grosshandel
 
 1 Wer Grosshandel betreiben will, muss bei der Eidgenössischen Alkoholverwaltung
 
-ein Bewilligungsgesuch einreichen, das die notwendigen Angaben über die benutzten
-Räume und die verantwortlichen Personen des Betriebes enthält.
+ein Bewilligungsgesuch einreichen, das die notwendigen Angaben über die benutzten Räume und die verantwortlichen Personen des Betriebes enthält.
 2 Für die Bewilligung wird eine Gebühr von 500 Franken pro Kalenderjahr erhoben.
 
+12
+
+Alkoholverordnung
+
 Art. 44
+
+680.11
 
 Kleinhandel
 
 1 Die eidgenössische Kleinhandelsbewilligung berechtigt, Konsumenten und Kon-
 
 sumentinnen ausserhalb des Geschäftssitzkantons mit gebrannten Wassern zu beliefern.
-2 Für die Bewilligung wird eine Gebühr von 3000 Franken pro Kalenderjahr erhoben.
+2 Für die Bewilligung wird eine Gebühr von 3000 Franken pro Kalenderjahr er-
 
-12
-
-Alkoholverordnung
-
-680.11
+hoben.
 
 3. Abschnitt: Ausnahme
 Art. 45
@@ -770,21 +753,18 @@ Art. 45
 
 1,2 Volumenprozenten und mit Esswaren, deren Alkoholgehalt 6 Gewichtsprozent
 nicht übersteigt, ist den Handelsvorschriften nicht unterstellt.
-2 Die Kontrollvorschriften des Artikels 42a des Gesetzes gelten für Unternehmen, die
-
-solche Lebensmittel herstellen.
+2 Die Kontrollvorschriften des Artikels 42a des Gesetzes gelten für Unternehmen,
+die solche Lebensmittel herstellen.
 
 4. Abschnitt: Kontrollzeichen
 Art. 46
 1 Spirituosen und alkoholhaltige Erzeugnisse zu Trinkzwecken in Flaschen oder an-
 
 deren Behältnissen müssen auf der Etikette den Namen des schweizerischen Produktionsbetriebs bzw. des Importeurs oder der Importeurin enthalten.
-2 Flaschen und Behältnisse, die nicht vorschriftsgemäss etikettiert oder mit den Namen
+2 Flaschen
 
-mehrerer Importeure oder Importeurinnen versehen sind, müssen mit Bewilligung der
-Eidgenössischen Alkoholverwaltung nachetikettiert oder mit einer Zusatzetikette
-versehen werden, auf der einzig der Name des Importeurs oder der Importeurin oder
-des schweizerischen Produktionsbetriebs aufgeführt ist.
+und Behältnisse, die nicht vorschriftsgemäss etikettiert oder mit den
+Namen mehrerer Importeure oder Importeurinnen versehen sind, müssen mit Bewilligung der Eidgenössischen Alkoholverwaltung nachetikettiert oder mit einer Zusatzetikette versehen werden, auf der einzig der Name des Importeurs oder der Importeurin oder des schweizerischen Produktionsbetriebs aufgeführt ist.
 3 Spirituosen und alkoholhaltige Erzeugnisse zu Trinkzwecken, die sich in Betriebs-,
 
 Lager- oder Verkaufsräumen befinden, müssen vorschriftsgemäss etikettiert und versteuert sein.
@@ -795,10 +775,15 @@ Die zuständige kantonale Behörde liefert der Eidgenössischen Alkoholverwaltun
 vierteljährlich ein Verzeichnis der Kleinhandels- und Ausschankbewilligungen und
 zeigt ihr die Änderungen im Bewilligungsstand an.
 
+13
+
+680.11
+
+Alkoholmonopol
+
 6. Abschnitt: Koordination
 Art. 48
-Die Eidgenössische Alkoholverwaltung fördert die Koordination unter den Kantonen
-in der Behandlung der Fragen des Kleinhandels, indem sie namentlich:
+Die Eidgenössische Alkoholverwaltung fördert die Koordination unter den Kantonen in der Behandlung der Fragen des Kleinhandels, indem sie namentlich:
 a.
 
 die Zusammenarbeit zwischen Bund und Kantonen und unter den Kantonen
@@ -807,11 +792,6 @@ unterstützt;
 b.
 
 die gegenseitige Information ausbaut;
-13
-
-680.11
-
-Alkoholmonopol
 
 c.
 
@@ -820,19 +800,16 @@ Wasser einheitlich anwenden;
 
 d.
 
-die Kantone in Rechtsfragen und bei der Ordnung des Kleinhandels mit
-gebrannten Wassern berät.
+die Kantone in Rechtsfragen und bei der Ordnung des Kleinhandels mit gebrannten Wassern berät.
 
 6. Kapitel: Widerhandlungen
 1. Abschnitt: Anzeige
 Art. 49
 1 Anzeigen wegen Widerhandlungen gegen die Alkoholgesetzgebung sind bei der
-
 Eidgenössischen Alkoholverwaltung, bei einer Brennereiaufsichtstelle oder bei einer
 Polizeistelle einzureichen. Vorbehalten bleibt die Zuständigkeit der Zollverwaltung
 nach den Artikeln 50 Absatz 2 und 56.
 2 Die Organe der Bundesverwaltung, die Kantons- und Gemeindepolizei sowie die
-
 Brennereiaufsichtstelle sind verpflichtet, Widerhandlungen, die ihnen angezeigt
 werden oder die sie in ihrer dienstlichen Tätigkeit wahrnehmen, unverzüglich der
 Eidgenössischen Alkoholverwaltung zu melden.
@@ -847,29 +824,27 @@ Allgemeine Bestimmungen
 suchungen erforderlichen Weisungen.
 2 Die Zollorgane, die eine Widerhandlung aufdecken, haben unverzüglich die nötige
 
-Untersuchung durchzuführen. Nach ihrem Abschluss sind die Akten an die Eidgenössische Alkoholverwaltung oder an die nach Artikel 56 für die Beurteilung zuständige
-Zollverwaltungsstelle zu leiten.
-Art. 51
-
-Beschlagnahme von Gegenständen
-
-1 Beschlagnahmte Gegenstände sind in einem Protokoll zu verzeichnen und zu ver-
-
-wahren. In besonderen Fällen können sie dem Inhaber oder der Inhaberin zur weiteren
-Benützung überlassen werden.
-2 Die Beschlagnahme kann auch dann erfolgen, wenn der Gegenstand sich im Besitze
-
-Dritter befindet, die nicht als Beschuldigte in Betracht fallen, oder wenn er nach
-Massgabe des Schuldbetreibungsrechtes gepfändet, mit Arrest belegt oder in eine
-Konkursmasse einbezogen wurde. Die untersuchende Person unterrichtet die ihr bekannten Berechtigten von der Beschlagnahme.
+Untersuchung durchzuführen. Nach ihrem Abschluss sind die Akten an die Eidgenössische Alkoholverwaltung oder an die nach Artikel 56 für die Beurteilung zuständige Zollverwaltungsstelle zu leiten.
 
 14
 
 Alkoholverordnung
 
-Art. 52
+Art. 51
 
 680.11
+
+Beschlagnahme von Gegenständen
+
+1 Beschlagnahmte Gegenstände sind in einem Protokoll zu verzeichnen und zu ver-
+
+wahren. In besonderen Fällen können sie dem Inhaber oder der Inhaberin zur weiteren Benützung überlassen werden.
+2 Die Beschlagnahme kann auch dann erfolgen, wenn der Gegenstand sich im Besit-
+
+ze Dritter befindet, die nicht als Beschuldigte in Betracht fallen, oder wenn er nach
+Massgabe des Schuldbetreibungsrechtes gepfändet, mit Arrest belegt oder in eine
+Konkursmasse einbezogen wurde. Die untersuchende Person unterrichtet die ihr bekannten Berechtigten von der Beschlagnahme.
+Art. 52
 
 Musterentnahme
 
@@ -888,21 +863,25 @@ Art. 53
 Schlussprotokoll
 
 Das Schlussprotokoll (Art. 61 VStrR) hat Angaben über die Darstellung des Tatbestandes der Widerhandlung und seiner Begleitumstände und, wo die Festsetzung
-möglich ist, die Höhe der mit der Widerhandlung zusammenhängenden Fiskalabgaben
-oder sonstigen Forderungen der Eidgenössischen Alkoholverwaltung zu enthalten.
+möglich ist, die Höhe der mit der Widerhandlung zusammenhängenden Fiskalabgaben oder sonstigen Forderungen der Eidgenössischen Alkoholverwaltung zu
+enthalten.
 Art. 54
 
 Eröffnung des Schlussprotokolls
 
 1 Bei der Eröffnung des Schlussprotokolls ist der beschuldigten Person schriftlich
 
-Rechtsbelehrung zu erteilen. Sie ist zu fragen, ob sie sich zum Schlussprotokoll aussprechen, Akteneinsicht verlangen oder eine Ergänzung der Untersuchung beantragen
-will. Ihre Antworten und allfällige Erklärungen sind festzuhalten und von ihr zu
+Rechtsbelehrung zu erteilen. Sie ist zu fragen, ob sie sich zum Schlussprotokoll aussprechen, Akteneinsicht verlangen oder eine Ergänzung der Untersuchung beantragen will. Ihre Antworten und allfällige Erklärungen sind festzuhalten und von ihr zu
 unterschreiben. Jede Ablehnung eines Antrages auf Ergänzung der Untersuchung ist
 von der untersuchenden Person schriftlich zu begründen.
 2 Die schriftliche Eröffnung des Schlussprotokolls nach Artikel 61 Absatz 3 VStrR
-
 bleibt vorbehalten.
+
+15
+
+680.11
+
+Alkoholmonopol
 
 3. Abschnitt:
 Entscheide der Eidgenössischen Alkoholverwaltung
@@ -910,25 +889,19 @@ Art. 55
 
 Verfahren
 
-1 Die Eidgenössische Alkoholverwaltung erlässt einen Straf- oder Einziehungsbe-
+1 Die
 
-scheid oder stellt das Verfahren ein. Sind infolge der Widerhandlung Fiskalabgaben
-nicht erhoben worden, erlässt sie eine Verfügung über die Leistungspflicht nach den
-Artikeln 12 und 63 VStrR.
-2 Der Betrag der nachzuentrichtenden oder rückzuerstattenden Abgabe und der Zinsen
+Eidgenössische Alkoholverwaltung erlässt einen Straf- oder Einziehungsbescheid oder stellt das Verfahren ein. Sind infolge der Widerhandlung Fiskalabgaben nicht erhoben worden, erlässt sie eine Verfügung über die Leistungspflicht
+nach den Artikeln 12 und 63 VStrR.
 
-entspricht der Gesamtheit der Fiskalabgaben, die von den nach Gesetz sowie den in
-Artikel 12 VStrR aufgeführten Zahlungspflichtigen geschuldet ist. Die Zinsen werden
-vom Zeitpunkt der Fälligkeit der Steuerforderung an berechnet.
-3 Die Eidgenössische Alkoholverwaltung bestimmt, in welchen Fällen ein Strafbe-
+2 Der Betrag der nachzuentrichtenden oder rückzuerstattenden Abgabe und der Zin-
 
-scheid im abgekürzten Verfahren nach Artikel 65 VStrR erlassen werden kann.
+sen entspricht der Gesamtheit der Fiskalabgaben, die von den nach Gesetz sowie den
+in Artikel 12 VStrR aufgeführten Zahlungspflichtigen geschuldet ist. Die Zinsen
+werden vom Zeitpunkt der Fälligkeit der Steuerforderung an berechnet.
+3 Die Eidgenössische Alkoholverwaltung bestimmt,
 
-15
-
-680.11
-
-Alkoholmonopol
+in welchen Fällen ein Strafbescheid im abgekürzten Verfahren nach Artikel 65 VStrR erlassen werden kann.
 
 4 Bevor von der untersuchenden Person ein Strafbescheid im abgekürzten Verfahren
 
@@ -968,11 +941,12 @@ die Unterschriften der beschuldigten und der untersuchenden Person.
 
 4. Abschnitt: Strafkompetenz der Zollverwaltung
 Art. 56
-1 Die Zollverwaltung beurteilt Widerhandlungen gegen die Alkoholgesetzgebung, die
+1 Die Zollverwaltung beurteilt Widerhandlungen gegen die Alkoholgesetzgebung,
+die von ihren Organen aufgedeckt und festgestellt worden sind, soweit die gefährdeten oder hinterzogenen Monopolgebühren 1000 Franken nicht übersteigen und
+nicht mehr als die folgenden Mengen Gegenstand des Verfahrens bilden:
 
-von ihren Organen aufgedeckt und festgestellt worden sind, soweit die gefährdeten
-oder hinterzogenen Monopolgebühren 1000 Franken nicht übersteigen und nicht mehr
-als die folgenden Mengen Gegenstand des Verfahrens bilden:
+16
+
 a.
 
 25 Liter Spirituosen;
@@ -985,32 +959,30 @@ c.
 
 200 kg brutto andere alkoholhaltige Erzeugnisse.
 
+Alkoholverordnung
+
+680.11
+
 2 Die zur Ausfällung der Busse zuständige Zollverwaltungsstelle entscheidet auch
 
-über die strafrechtlichen Massnahmen, die Kosten sowie die Fiskalabgaben. Die Zollverwaltung behandelt Einsprachen gegen Straf- und Einziehungsbescheide. Begehren
-um gerichtliche Beurteilung werden von der Eidgenössischen Alkoholverwaltung behandelt.
-3 Beschwerden gegen die Festsetzung der Fiskalabgaben werden erstinstanzlich durch
+über die strafrechtlichen Massnahmen, die Kosten sowie die Fiskalabgaben. Die
+Zollverwaltung behandelt Einsprachen gegen Straf- und Einziehungsbescheide. Begehren um gerichtliche Beurteilung werden von der Eidgenössischen Alkoholverwaltung behandelt.
+3 Beschwerden
 
-die Eidgenössische Alkoholverwaltung beurteilt. In diesen Fällen entscheidet sie auch
-über die Busse, die strafrechtlichen Massnahmen und die Kosten.
+gegen die Festsetzung der Fiskalabgaben werden erstinstanzlich
+durch die Eidgenössische Alkoholverwaltung beurteilt. In diesen Fällen entscheidet
+sie auch über die Busse, die strafrechtlichen Massnahmen und die Kosten.
 
 5. Abschnitt: Vollzug
 Art. 57
 1 Die Eidgenössische Alkoholverwaltung vollstreckt die Entscheide nach den Vor-
 
 schriften des VStrR.
-
-16
-
-Alkoholverordnung
-
-680.11
-
 2 Bei den von Zollorganen aufgedeckten, jedoch von der Eidgenössischen Alkohol-
 
 verwaltung beurteilten Widerhandlungen werden die Strafentscheide durch die Zollverwaltung eröffnet, die auch die Vollstreckungsmassnahmen trifft. Die Zollverwaltung besorgt für Rechnung der Eidgenössischen Alkoholverwaltung namentlich die
-Eintreibung der Monopolgebühren, Bussen und Kosten. Ferner vollstreckt sie die nach
-Artikel 56 in eigener Zuständigkeit erlassenen Entscheide.
+Eintreibung der Monopolgebühren, Bussen und Kosten. Ferner vollstreckt sie die
+nach Artikel 56 in eigener Zuständigkeit erlassenen Entscheide.
 
 7. Kapitel: Vollstreckung
 Art. 58
@@ -1028,15 +1000,23 @@ Art. 59
 
 Sicherstellungsverfügung
 
-1 Die Sicherstellungsverfügung nach Artikel 67 des Gesetzes kann von der Eidge-
+1 Die Sicherstellungsverfügung nach Artikel 67 des Gesetzes kann von der Eid-
 
-nössischen Alkoholverwaltung getroffen werden, sobald die gesetzlichen Voraussetzungen gegeben sind. Es kann dies auch dann geschehen, wenn die einzutreibende
-Forderung noch nicht rechtskräftig geworden ist.
+genössischen Alkoholverwaltung getroffen werden, sobald die gesetzlichen Voraussetzungen gegeben sind. Es kann dies auch dann geschehen, wenn die einzutreibende Forderung noch nicht rechtskräftig geworden ist.
 2 Zugleich mit dem Erlass der Sicherstellungsverfügung ist bei der zuständigen Ar-
 
-restbehörde ein Arrestgesuch nach Artikel 274 des Bundesgesetzes über Schuldbetreibung und Konkurs7 zu stellen. Dem Gesuch sind eine Ausfertigung der Sicherstellungsverfügung, eine Bescheinigung über den Rechtsgrund und die mutmassliche
-Höhe des sicherzustellenden Anspruches sowie ein Verzeichnis der zu arrestierenden
-Gegenstände und ihres Standortes beizulegen. Nach Erlass des Arrestbefehls ist unverzüglich am Arrestort Betreibung auf Pfändung anzuheben.
+restbehörde ein Arrestgesuch nach Artikel 274 des Bundesgesetzes über Schuldbetreibung und Konkurs7 zu stellen. Dem Gesuch sind eine Ausfertigung der Sicher7
+
+SR 281.1
+
+17
+
+680.11
+
+Alkoholmonopol
+
+stellungsverfügung, eine Bescheinigung über den Rechtsgrund und die mutmassliche Höhe des sicherzustellenden Anspruches sowie ein Verzeichnis der zu arrestierenden Gegenstände und ihres Standortes beizulegen. Nach Erlass des Arrestbefehls
+ist unverzüglich am Arrestort Betreibung auf Pfändung anzuheben.
 3 Die Einreichung einer Beschwerde gegen die Sicherstellungsverfügung hemmt den
 
 Vollzug nicht.
@@ -1054,30 +1034,20 @@ Gesuch hin Stundung gewähren.
 
 Schuldners oder der Schuldnerin die Eintreibung des zu leistenden Betrages als
 grosse Härte erscheinen liessen, auf Gesuch hin einen teilweisen oder vollständigen
-7
-
-SR 281.1
-
-17
-
-680.11
-
-Alkoholmonopol
-
 Erlass gewähren. Dem Gesuch sind Unterlagen beizulegen, aus denen der Stand der
 finanziellen Verhältnisse (Vermögens- und Einkommensverhältnisse, Schuldverpflichtungen) deutlich hervorgeht.
 3 An die Gewährung einer Stundung oder eines Erlasses können besondere Bedin-
 
 gungen, wie Sicherheitsleistung oder Verzicht auf die Erzeugung gebrannter Wasser
-für eine bestimmte Zeit, geknüpft werden. Werden diese Bedingungen nicht beachtet,
-so können die gewährten Erleichterungen als hinfällig erklärt werden.
+für eine bestimmte Zeit, geknüpft werden. Werden diese Bedingungen nicht beachtet, so können die gewährten Erleichterungen als hinfällig erklärt werden.
 Art. 61
 
 Untergang und willentliche Vernichtung
 
-1 Der Untergang einer versteuerten oder unversteuerten Ware ist der Eidgenössischen
+1 Der
 
-Alkoholverwaltung unverzüglich zu melden.
+Untergang einer versteuerten oder unversteuerten Ware ist der Eidgenössischen Alkoholverwaltung unverzüglich zu melden.
+
 2 Wer ein Gesuch um Erlass oder Rückerstattung der Fiskalabgaben stellt, hat den
 
 Nachweis der Besteuerung der Ware zu erbringen.
@@ -1087,18 +1057,15 @@ Nachweis der Besteuerung der Ware zu erbringen.
 Art. 62
 Die Eidgenössische Alkoholverwaltung vollzieht diese Verordnung.
 
+18
+
+Alkoholverordnung
+
+680.11
+
 2. Abschnitt: Aufhebung bisherigen Rechts
 Art. 63
 Es werden aufgehoben:
-
-8
-9
-10
-11
-12
-
-18
-
 a.
 
 die Verordnung vom 6. April 19628 zum Alkohol- und zum Hausbrennereigesetz;
@@ -1110,8 +1077,7 @@ Kernobstbrand;
 
 c.
 
-die Verordnung vom 21. August 199110 über die Steuer auf Spezialitätenbrand
-und Spirituosen aus Hackfrüchten;
+die Verordnung vom 21. August 199110 über die Steuer auf Spezialitätenbrand und Spirituosen aus Hackfrüchten;
 
 d.
 
@@ -1119,18 +1085,8 @@ die Verordnung vom 21. August 199111 über die Alkoholmonopolgebühren;
 
 e.
 
-die Verordnung vom 21. August 199112 über eine besondere Monopolgebühr
-auf gewissen Branntweinen, Likören und Bittern in Flaschen sowie auf
-Alcopops;
-[AS 1962 319, 1974 1966, 1982 701, 1997 390]
-[AS 1991 1860, 1997 414]
-[AS 1991 1861, 1997 419]
-[AS 1991 1862, 1997 415]
-[AS 1991 1866, 1993 3196, 1998 1608]
-
-Alkoholverordnung
-
-680.11
+die Verordnung vom 21. August 199112 über eine besondere Monopolgebühr auf gewissen Branntweinen, Likören und Bittern in Flaschen sowie
+auf Alcopops;
 
 f.
 
@@ -1149,10 +1105,20 @@ die Verordnung vom 20. Dezember 198515 über eine reduzierte Monopolgebühr auf 
 Art. 64
 Diese Verordnung tritt am 1. Juli 1999 in Kraft.
 
+8
+9
+10
+11
+12
 13
 14
 15
 
+[AS 1962 319, 1974 1966, 1982 701, 1997 390]
+[AS 1991 1860, 1997 414]
+[AS 1991 1861, 1997 419]
+[AS 1991 1862, 1997 415]
+[AS 1991 1866, 1993 3196, 1998 1608]
 [AS 1970 467, 1993 3197]
 [AS 1984 1322, 1987 2479]
 [AS 1986 180]
@@ -1161,6 +1127,35 @@ Diese Verordnung tritt am 1. Juli 1999 in Kraft.
 
 680.11
 
+Alkoholmonopol
+
+Anhang16
+
+Übernahmepreis für Kernobstbrand
+Der Übernahmepreis der Eidgenössischen Alkoholverwaltung für Kernobstbrand
+beträgt je Liter 100 Prozent Alkohol franko Übernahmestelle:
+Franken
+
+16
+
 20
 
-Alkoholmonopol
+a.
+
+bei einer Übernahmemenge bis 100 Liter
+
+7.50
+
+b.
+
+bei einer Übernahmemenge über 100 bis 200 Liter
+
+3.50
+
+c.
+
+bei einer Übernahmemenge über 200 Liter
+
+–.50
+
+Eingefügt durch Ziff. I der V vom 7. März 2003 (AS 2003 542).
