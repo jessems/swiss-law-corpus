@@ -4,8 +4,8 @@ sr: "747.224.114.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1989/1999_1999_1999"
 title: "Vorschriften vom 19. Mai 1989 betreffend die Mindestanforderungen und Prüfbedingungen für Navigationsradaranlagen in der Rheinschifffahrt"
 lang: "de"
-version: "2003-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/1999_1999_1999/20030401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1989-1999_1999_1999-20030401-de-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/1999_1999_1999/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1989-1999_1999_1999-20040101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -44,7 +44,8 @@ hinausragende Hindernisse im Fahrwasser sicher und rechtzeitig erkennen lassen.
 
 Baumusterprüfung
 
-Radaranlagen sind zum Einbau an Bord von Schiffen nur dann zugelassen, wenn anhand einer Baumusterprüfung nachgewiesen wurde, dass sie die in diesen Vorschriften festgelegten Mindestanforderungen erfüllen.
+Radaranlagen sind zum Einbau an Bord von Schiffen nur dann zugelassen, wenn
+anhand einer Baumusterprüfung nachgewiesen wurde, dass sie die in diesen Vorschriften festgelegten Mindestanforderungen erfüllen.
 § 1.04
 
 Antrag auf Baumusterprüfung
@@ -92,7 +93,8 @@ Der Ergebnisbericht dieser Prüfung und die Messprotokolle des horizontalen und
 vertikalen Strahlungsdiagramms der Antenne sind dem Antrag beizufügen.
 Diese Unterlagen und die bei der Baumusterprüfung ermittelten Daten werden bei
 der Prüfbehörde aufbewahrt.
-4. Im Rahmen der Baumusterprüfung ist unter Antragsteller zu verstehen: Eine juristische oder natürliche Person, unter deren Namen, Handelsmarke oder sonstiger
+4. Im Rahmen der Baumusterprüfung ist unter Antragsteller zu verstehen: Eine
+juristische oder natürliche Person, unter deren Namen, Handelsmarke oder sonstiger
 charakteristischer Bezeichnung die zur Baumusterprüfung angemeldete Anlage hergestellt oder gewerblich vertrieben wird.
 § 1.05
 
@@ -140,7 +142,9 @@ erteilte Zulassungsnummer umgehend mit.
 
 Erklärung des Herstellers
 
-Zu jeder Anlage muss eine Erklärung des Herstellers mitgeliefert werden, in der zugesichert ist, dass die Anlage die bestehenden Mindestanforderungen erfüllt und ohne Einschränkungen dem bei der Prüfung vorgestellten Baumuster baugleich ist.
+Zu jeder Anlage muss eine Erklärung des Herstellers mitgeliefert werden, in der
+zugesichert ist, dass die Anlage die bestehenden Mindestanforderungen erfüllt und
+ohne Einschränkungen dem bei der Prüfung vorgestellten Baumuster baugleich ist.
 § 1.08
 
 Änderungen an zugelassenen Anlagen
@@ -150,6 +154,30 @@ Falls Änderungen beabsichtigt sind, sind diese der Prüfbehörde schriftlich mi
 2. Die Prüfbehörde entscheidet, ob die Zulassung weiterhin bestehen bleibt oder ob
 eine Nachprüfung bzw. eine erneute Baumusterprüfung notwendig ist. Im Falle einer
 neuen Zulassung wird eine neue Zulassungsnummer erteilt.
+§ 1.095
+
+Anordnungen vorübergehender Art
+
+Die Zentralkommission für die Rheinschifffahrt kann Anordnungen vorübergehender
+Art beschließen, wenn es zur Anpassung an die technische Entwicklung der Binnenschifffahrt notwendig erscheint, in dringenden Fällen Abweichungen von diesen
+Vorschriften zuzulassen oder Versuche, durch die die Sicherheit und Leichtigkeit
+des Schiffsverkehrs nicht beeinträchtigt werden, zu ermöglichen. Die Anordnungen
+sind von der zuständigen Behörde zu veröffentlichen und gelten höchstens drei Jahre. Sie werden in allen Rheinuferstaaten und Belgien gleichzeitig in Kraft gesetzt
+und unter der gleichen Voraussetzung aufgehoben.
+
+4
+5
+
+Fassung gemäss Ziff. I der V des EVED vom 19. Dez. 1990, in Kraft seit 1. April 1991
+(AS 1991 745).
+Eingefügt durch Ziff. I der V des UVEK vom 29. Jan. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 376).
+
+3
+
+747.224.114.1
+
+Rheinschifffahrt
 
 Kapitel 2: Allgemeine Mindestanforderungen an Radaranlagen
 § 2.01
@@ -161,17 +189,6 @@ Konstruktion, Ausführung
 3. Soweit in der Rheinschiffsuntersuchungsordnung oder in diesen Vorschriften
 nicht besonders vorgeschrieben, gelten für die Anforderungen an die Stromversorgung, die Sicherheit, die gegenseitige Beeinflussung von Bordgeräten, den Kompassschutzabstand, die klimatische Belastbarkeit, die mechanische Belastbarkeit, die
 Umweltbelastbarkeit, die Lärmemission und die Gerätekennzeichnung die in der
-4
-
-Fassung gemäss Ziff. I der V des EVED vom 19. Dez. 1990, in Kraft seit 1. April 1991
-(AS 1991 745).
-
-3
-
-747.224.114.1
-
-Rheinschifffahrt
-
 «IEC Publication 945 Marine Navigational Equipment General Requirements» festgelegten Anforderungen und Messmethoden.
 Zusätzlich gelten die Anforderungen der ITU Radio Regulations. Alle Anforderungen dieser Vorschriften müssen bei Umgebungstemperaturen des Sichtgeräts von
 0°C bis 40°C erfüllt werden.
@@ -203,25 +220,27 @@ englischer Sprache beschriftet sein. Symbole müssen den in der IMO-Empfehlung
 Nr. A.278 (VIII) «Symbols for controls on marine navigational radar equipment»
 oder den in der IEC-Publikation Nr. 417 enthaltenen Bestimmungen entsprechen;
 Ziffern und Buchstaben müssen mindestens 4 mm hoch sein.
-Wenn aus technischen Gründen eine Schriftgrösse von 4 mm für bestimmte Bezeichnungen nachweisbar nicht möglich und aus operationeller Sicht eine kleinere
-Schrift akzeptabel ist, ist eine Reduzierung auf 3 mm erlaubt.
-3. Die Anlage muss so ausgeführt sein, dass Bedienungsfehler nicht zum Ausfall der
-Anlage führen.
-4. Funktionen, die über die Mindestanforderungen hinausgehen sowie Anschlussmöglichkeiten für externe Geräte müssen so beschaffen sein, dass die Anlage unter
-allen Bedingungen die Mindestanforderungen erfüllt.
 
 4
 
 Navigationsradaranlagen
 
-§ 2.04
-
 747.224.114.1
+
+Wenn aus technischen Gründen eine Schriftgrösse von 4 mm für bestimmte
+Bezeichnungen nachweisbar nicht möglich und aus operationeller Sicht eine kleinere
+Schrift akzeptabel ist, ist eine Reduzierung auf 3 mm erlaubt.
+3. Die Anlage muss so ausgeführt sein, dass Bedienungsfehler nicht zum Ausfall der
+Anlage führen.
+4. Funktionen, die über die Mindestanforderungen hinausgehen sowie Anschlussmöglichkeiten für externe Geräte müssen so beschaffen sein, dass die Anlage unter
+allen Bedingungen die Mindestanforderungen erfüllt.
+§ 2.04
 
 Bedienungsanleitungen
 
 1. Zu jeder Anlage muss eine ausführliche Bedienungsanleitung geliefert werden.
-Diese muss in deutscher, englischer, französischer und niederländischer Sprache erhältlich sein und mindestens folgende Informationen enthalten:
+Diese muss in deutscher, englischer, französischer und niederländischer Sprache
+erhältlich sein und mindestens folgende Informationen enthalten:
 a.
 
 Inbetriebnahme und Bedienung;
@@ -240,7 +259,8 @@ Hinweise für den technisch einwandfreien Einbau.
 
 2. Zu jeder Anlage ist eine Kurzbedienungsanleitung in dauerhafter Ausführung zu
 liefern.
-Diese muss in deutscher, englischer, französischer und niederländischer Sprache erhältlich sein.
+Diese muss in deutscher, englischer, französischer und niederländischer Sprache
+erhältlich sein.
 § 2.05
 
 Einbau und Funktionsprüfung
@@ -259,6 +279,13 @@ von einer Person gleichzeitig möglich sein.
 Wenn das Bedienteil als abgesetzte Einheit vorhanden ist, müssen sich daran alle
 Bedienorgane befinden, die bei der Radarfahrt unmittelbar gebraucht werden.
 Drahtlose Fernbedienungen sind nicht erlaubt.
+
+5
+
+747.224.114.1
+
+Rheinschifffahrt
+
 3. Es muss möglich sein, den Bildschirm auch bei hoher Umgebungshelligkeit auszuwerten. Gegebenenfalls erforderliche Sehhilfsvorrichtungen müssen geeignet sein
 und sich auf einfache Art und Weise an der Anlage anbringen und von der Anlage
 entfernen lassen.
@@ -270,13 +297,6 @@ Bildauflösung
 1. Azimutale Auflösung
 Die azimutale Auflösung ist bereichs- und entfernungsabhängig. Die geforderte entfernungsabhängige Mindestauflösung für die unteren Bereiche bis einschliesslich
 1200 m ist in Anlage 1 dargestellt.
-
-5
-
-747.224.114.1
-
-Rheinschifffahrt
-
 Unter Mindestauflösung ist der azimutale Mindestabstand zwischen Standardreflektoren (s. § 5.03 Ziffer 2) zu verstehen, bei dem diese deutlich getrennt dargestellt
 werden.
 2. Mindestentfernung und radiale Auflösung
@@ -323,9 +343,18 @@ Variabler Entfernungsmessring
 1. Es muss ein variabler Entfernungsmessring vorhanden sein.
 2. Innerhalb von acht Sekunden muss der Messring auf jede mögliche Entfernung
 eingestellt werden können.
+
+6
+
+Navigationsradaranlagen
+
+747.224.114.1
+
 3. Die mit dem variablen Messring eingestellte Entfernung darf sich auch nach dem
 Umschalten auf andere Entfernungsbereiche nicht ändern.
-4. Die Entfernungsanzeige muss drei- oder vierstellig numerisch erfolgen. Die Ablesegenauigkeit muss einschliesslich des 2000-m-Bereichs 10 m betragen. Der Radius des Messrings muss mit der numerischen Anzeige übereinstimmen.
+4. Die Entfernungsanzeige muss drei- oder vierstellig numerisch erfolgen. Die
+Ablesegenauigkeit muss einschliesslich des 2000-m-Bereichs 10 m betragen. Der
+Radius des Messrings muss mit der numerischen Anzeige übereinstimmen.
 § 3.05
 
 Vorauslinie
@@ -333,12 +362,6 @@ Vorauslinie
 1. Eine Vorauslinie muss von der Position im Radarbild, die der Antennenposition
 entspricht, bis zum äussersten Rand des Radarbildes reichen.
 2. Die Vorauslinie darf nicht breiter als 0,5 Grad sein, am äusseren Rand des Radarbildes gemessen.
-6
-
-Navigationsradaranlagen
-
-747.224.114.1
-
 3. Die Radaranlage muss mit einer Justiermöglichkeit versehen sein, mit der jeder
 azimutale Einbauwinkelfehler der Antenne korrigiert werden kann.
 4. Nachdem der Einbauwinkelfehler korrigiert worden ist, darf nach dem Einschalten der Radaranlage die Abweichung der Vorauslinie von der Kiellinie nicht grösser
@@ -363,6 +386,13 @@ Peilskala
 2. Die Peilskala muss mindestens in 72 Teile zu je 5 Grad unterteilt sein. Die Teilstriche, die jeweils 10 Grad angeben, müssen deutlich länger sein als die Teilstriche,
 die 5 Grad angeben.
 Der Winkelwert 000 der Peilskala muss in der Mitte des oberen Randes des Radarbildes angeordnet sein.
+
+7
+
+747.224.114.1
+
+Rheinschifffahrt
+
 3. Die Peilskala muss dreistellig von 000 bis 360 Grad im Uhrzeigersinn beziffert
 sein. Die Bezifferung ist in arabischen Ziffern, alle 10 Grad oder alle 30 Grad, anzubringen.
 Die Zahl 000 darf durch eine deutliche Pfeilmarke ersetzt werden.
@@ -381,11 +411,6 @@ sich deutlich von der Vorauslinie abheben;
 b.
 
 quasikontinuierlich dargestellt werden;
-7
-
-747.224.114.1
-
-Rheinschifffahrt
 
 c.
 
@@ -438,7 +463,14 @@ Unterdrückung von Störungen durch andere Radaranlagen
 Störungen durch andere Radaranlagen ermöglicht.
 2. Der Betrieb dieser Einrichtung darf nicht dazu führen, dass Nutzziele unterdrückt
 werden.
+
+8
+
+Navigationsradaranlagen
+
 § 3.11
+
+747.224.114.1
 
 Kompatibilität mit Radarantwortbaken
 
@@ -452,14 +484,7 @@ Bereich der abgeklungenen Seegangsenttrübung das Rauschen gerade sichtbar zu
 machen und anderseits kräftige Radarechos mit einer äquivalenten Rückstrahlfläche
 in der Grössenordnung von 10 000 m2, in beliebigen Entfernungen, nicht sichtbar
 zumachen.
-
-8
-
-Navigationsradaranlagen
-
 § 3.13
-
-747.224.114.1
 
 Frequenzabstimmung
 
@@ -505,6 +530,12 @@ Systemempfindlichkeit
 Die Systemempfindlichkeit muss so dimensioniert sein, dass ein Standardreflektor in
 einer Entfernung von 1200 m bei jedem Antennenumlauf auf dem Radarbild einwandfrei wiedergegeben wird. Bei einem 1 m2-Reflektor in der gleichen Entfernung
 darf der Quotient aus der Zahl der Antennenumdrehungen mit Radarecho in einem
+9
+
+747.224.114.1
+
+Rheinschifffahrt
+
 bestimmten Zeitraum und der Zahl aller Antennenumdrehungen im selben Zeitraum
 auf der Basis von 100 Umdrehungen (Blip-Scan-Verhältnis) nicht schlechter als 0,8
 sein.
@@ -517,14 +548,7 @@ Die Zielspur muss quasikontinuierlich und ihre Helligkeit geringer sein als die 
 dazugehörenden Ziels; die Zielspur muss die Farbe des Radarbildes haben.
 Die Länge der Zielspur darf den operationellen Anforderungen angepasst werden
 können, darf aber nicht länger als zwei Antennenumdrehungen dauern. Das Radarbild darf durch die Zielspur nicht beeinträchtigt werden.
-
-9
-
-747.224.114.1
-
 § 3.17
-
-Rheinschifffahrt
 
 Tochtergeräte
 
@@ -543,7 +567,11 @@ zu einer Fehlfunktion führen kann, müssen vor einer unbeabsichtigten Betätigu
 geschützt sein.
 3. Alle Bedienorgane und Anzeigen müssen mit einer blendungsfreien, für alle
 Lichtverhältnisse geeigneten Beleuchtung ausgerüstet sein, die mit einem unabhängigen Einsteller bis auf Null eingestellt werden kann.
-4. Die folgenden Funktionen müssen eigene Bedienorgane mit unmittelbarem Zugriff haben:
+4. Die folgenden Funktionen müssen eigene Bedienorgane mit unmittelbarem
+Zugriff haben:
+
+10
+
 a.
 
 Stand-by/on;
@@ -572,6 +600,8 @@ g.
 
 Variable range marker (VRM);
 
+Navigationsradaranlagen
+
 h.
 
 Cursor oder Electronic Bearing Line (EBL) (falls vorhanden);
@@ -579,6 +609,8 @@ Cursor oder Electronic Bearing Line (EBL) (falls vorhanden);
 i.
 
 Ship’s heading marker suppression (SHM).
+
+747.224.114.1
 
 Wenn für die obengenannten Funktionen Drehknöpfe benutzt werden, ist deren konzentrische Anordnung aufeinander nicht erlaubt.
 5. Zumindest die Bedienorgane für Verstärkung, Seegangechounterdrückung und
@@ -589,13 +621,6 @@ eine negative Auswirkung auf die Stellgrösse haben.
 7. Wenn Drucktasten benützt werden, müssen diese so gestaltet sein, dass sie auch
 durch Ertasten gefunden und betätigt werden können. Ausserdem müssen sie einen
 deutlich spürbaren Druckpunkt haben.
-
-10
-
-Navigationsradaranlagen
-
-747.224.114.1
-
 8. Die jeweiligen Helligkeiten der folgenden Darstellungsgrössen müssen unabhängig voneinander von Null bis zum operationell erforderlichen Wert eingestellt werden können:
 a.
 
@@ -644,7 +669,14 @@ Peilskala, Peillinie und nautische Informationen nach § 3.14 Ziffer 2.
 vermindert werden können.
 11. Zur Abschaltung der Vorauslinie muss eine Taste mit automatischer Rückstellung vorhanden sein.
 12. Die Enttrübungseinrichtungen müssen sich stufenlos ab Null einstellen lassen.
+
+11
+
+747.224.114.1
+
 § 4.02
+
+Rheinschifffahrt
 
 Bilddarstellung
 
@@ -659,14 +691,7 @@ das Radarbild oder das Radarbild und zusätzliche nautische Informationen darges
 Peilskala.
 5. Unter Raster-Scan-Darstellung versteht man die quasistatische Darstellung des
 Radarbildes aus einer ganzen Antennenumdrehung in der Art eines Fernsehbildes.
-
-11
-
-747.224.114.1
-
 § 4.03
-
-Rheinschifffahrt
 
 Eigenschaften des Radarbildes
 
@@ -693,7 +718,14 @@ Bildwiederholung muss in einer Frequenz von mindestens 50 Hz erfolgen.
 3. Der Helligkeitsunterschied zwischen dem Schreiben eines Echos und seinem
 Nachleuchten innerhalb der Zeit einer Antennenumdrehung soll möglichst gering
 sein.
+
+12
+
+Navigationsradaranlagen
+
 § 4.06
+
+747.224.114.1
 
 Linearität der Bilddarstellung
 
@@ -707,14 +739,7 @@ Genauigkeit der Entfernungs- und Azimutmessung
 1. Die Ermittlung der Entfernung eines Zieles mit den variablen oder festen Entfernungsmessringen muss mit einer Genauigkeit von ± 10 m oder ± 1,5 Prozent erfolgen, wobei jeweils der grössere Wert gilt.
 2. Der Winkelwert, unter dem ein Objekt gepeilt wird, darf nicht mehr als 1 Grad
 vom wirklichen Wert abweichen.
-
-12
-
-Navigationsradaranlagen
-
 § 4.08
-
-747.224.114.1
 
 Antenneneigenschaften und Sendespektrum
 
@@ -759,6 +784,12 @@ Dämpfung der Nebenzipfel mindestens –25 dB.
 7. Das Frequenzspektrum der von der Antenne abgestrahlten Hochfrequenzenergie
 muss den Forderungen der ITU Radio-Regulations entsprechen.
 
+13
+
+747.224.114.1
+
+Rheinschifffahrt
+
 Kapitel 5: Prüfbedingungen und Prüfverfahren für Radaranlagen
 § 5.01
 
@@ -777,12 +808,6 @@ Abgestrahlte Funkstörungen und elektromagnetische Verträglichkeit
 Publication 945 Marine Navigational Equipment Interference», im Frequenzbereich
 von 30 MHz bis 2000 MHz durchgeführt.
 Die Anforderungen nach § 2.02 Ziffer 1 müssen erfüllt sein.
-13
-
-747.224.114.1
-
-Rheinschifffahrt
-
 2. Die Anforderungen nach § 2.02 Ziffer 2 an die elektromagnetische Verträglichkeit müssen erfüllt sein.
 § 5.03
 
@@ -801,7 +826,8 @@ Formel:
 a = Kantenlänge in m
 Bei einem Standardreflektor mit dreieckförmigen Flächen betragen die Kantenlängen
 a = 0,222 m.
-Die für die Prüfung der Reichweiten und Auflösungsforderungen bei einer Wellenlänge von 3,2 cm festgelegten Abmessungen der Reflektoren werden auch dann benutzt, wenn die zu untersuchende Radaranlage eine andere Wellenlänge als 3,2 cm
+Die für die Prüfung der Reichweiten und Auflösungsforderungen bei einer Wellenlänge von 3,2 cm festgelegten Abmessungen der Reflektoren werden auch dann
+benutzt, wenn die zu untersuchende Radaranlage eine andere Wellenlänge als 3,2 cm
 hat.
 3. Es wird je ein Standardreflektor in Entfernungen von 15 m, 30 m, 45 m, 60 m,
 85 m, 300 m, 800 m, 1170 m, 1185 m und 1200 m zum Antennenstandort aufgestellt.
@@ -809,23 +835,23 @@ Neben dem Standardreflektor in 85 m Entfernung werden beidseitig rechtwinklig zu
 Peilrichtung im Abstand von 5 m Standard-Reflektoren aufgestellt.
 Neben dem Standardreflektor in 300 m Entfernung wird rechtwinklig zur Peilrichtung im Abstand von 18 m ein Reflektor mit einer äquivalenten Rückstrahlfläche von
 300 m2 aufgestellt.
-Weitere Reflektoren mit einer Rückstrahlfläche von 1 m2 und 1000 m2 werden mit
-einem azimutalen Winkel zueinander von mindestens 15 Grad in der gleichen Entfernung von 300 m zur Antenne aufgestellt.
-Neben dem Standardreflektor in 1200 m Entfernung werden beidseitig rechtwinklig
-zur Peilrichtung im Abstand von 30 m Standardreflektoren und ein Reflektor mit einer Rückstrahlfläche von 1 m2 aufgestellt.
-4. Die Radaranlage ist auf beste Bildqualität einzuregeln. Die Verstärkung muss so
-eingestellt werden, dass in dem Gebiet ausserhalb des Wirkungsbereiches der Nahechodämpfung gerade kein Rauschen mehr sichtbar ist.
-Der Einsteller für Seegangechounterdrückung (STC) ist auf «Minimum» und der für
-Regenechounterdrückung (FTC) auf «Aus» zu schalten.
-Alle Bedienorgane, die einen Einfluss auf die Bildqualität haben, dürfen während
-der Dauer der Prüfung auf einer bestimmten Antennenhöhe nicht mehr verstellt werden und sind in geeigneter Weise zu fixieren.
-
 14
 
 Navigationsradaranlagen
 
 747.224.114.1
 
+Weitere Reflektoren mit einer Rückstrahlfläche von 1 m2 und 1000 m2 werden mit
+einem azimutalen Winkel zueinander von mindestens 15 Grad in der gleichen Entfernung von 300 m zur Antenne aufgestellt.
+Neben dem Standardreflektor in 1200 m Entfernung werden beidseitig rechtwinklig
+zur Peilrichtung im Abstand von 30 m Standardreflektoren und ein Reflektor mit
+einer Rückstrahlfläche von 1 m2 aufgestellt.
+4. Die Radaranlage ist auf beste Bildqualität einzuregeln. Die Verstärkung muss so
+eingestellt werden, dass in dem Gebiet ausserhalb des Wirkungsbereiches der Nahechodämpfung gerade kein Rauschen mehr sichtbar ist.
+Der Einsteller für Seegangechounterdrückung (STC) ist auf «Minimum» und der für
+Regenechounterdrückung (FTC) auf «Aus» zu schalten.
+Alle Bedienorgane, die einen Einfluss auf die Bildqualität haben, dürfen während
+der Dauer der Prüfung auf einer bestimmten Antennenhöhe nicht mehr verstellt werden und sind in geeigneter Weise zu fixieren.
 5. Die Antenne ist in einer beliebigen Höhe zwischen 5 und 10 m über der Wasseroberfläche oder dem Gelände aufzustellen. Die Reflektoren müssen in einer solchen
 Höhe über der Wasseroberfläche oder dem Gelände aufgestellt werden, dass ihre
 effektive Rückstrahlung dem in Ziffer 2 angegebenen Wert entspricht.
@@ -845,13 +871,13 @@ Die Messung der Antenneneigenschaften muss nach der Methode «IEC Publication
 II
 
 Übergangsbestimmungen
-Aufgrund der mit Beschluss 1969-II-18 angenommenen Vorschriften5 zugelassene
+Aufgrund der mit Beschluss 1969-II-18 angenommenen Vorschriften6 zugelassene
 Radargerätetypen gelten als zugelassen aufgrund der neuen Vorschriften bis zum
 31. Dezember 1999.
 III
 Diese Vorschriften treten am 1. Januar 1990 in Kraft.
 
-5
+6
 
 [AS 1974 1263. SR 747.224.114.4 Art. 3 Bst. a]
 
