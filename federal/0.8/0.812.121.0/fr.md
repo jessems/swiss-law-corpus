@@ -4,25 +4,24 @@ sr: "0.812.121.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/802_803_802"
 title: "Convention unique sur les stupéfiants de 1961, conclue le 30 mars 1961"
 lang: "fr"
-version: "2001-12-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/802_803_802/20011218/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1970-802_803_802-20011218-fr-pdf-a.pdf"
+version: "2004-03-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/802_803_802/20040315/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1970-802_803_802-20040315-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 Texte original
 
-Convention unique
-sur les stupéfiants de 19611
-
 0.812.121.0
 
+Convention unique
+sur les stupéfiants de 19611
 Conclue à New York le 30 mars 1961
 Signée par la Suisse le 20 avril 1961
 Approuvée par l’Assemblée fédérale le 5 décembre 19682
 Instrument de ratification déposé par la Suisse le 23 janvier 1970
 Entrée en vigueur pour la Suisse le 22 février 1970
 
-(Etat le 2 avril 2002)
+(Etat le 13 juillet 2004)
 
 Préambule
 Les Parties,
@@ -38,8 +37,8 @@ doivent être coordonnées et universelles,
 Estimant qu’une action universelle de cet ordre exige une coopération internationale
 guidée par les mêmes principes et visant des buts communs,
 Reconnaissant la compétence de l’Organisation des Nations Unies en matière de
-contrôle des stupéfiants et désireuses que les organes internationaux intéressés
-soient groupés dans le cadre de cette Organisation,
+contrôle des stupéfiants et désireuses que les organes internationaux intéressés soient
+groupés dans le cadre de cette Organisation,
 Désireuse de conclure une convention internationale acceptable pour tous, remplaçant la plupart des traités existants relatifs aux stupéfiants, limitant l’usage des stupéfiants aux fins médicales et scientifiques et établissant une coopération internationale constante pour mettre en œuvre ces principes et atteindre ces buts,
 Conviennent de ce qui suit:
 
@@ -53,7 +52,6 @@ RO 1970 802
 1
 
 0.812.121.0
-
 Art. 1
 
 Substances thérapeutiques. Matériel médical et de laboratoire
@@ -89,7 +87,8 @@ Le terme «cocaïer» désigne toute espèce d’arbustes du genre érythroxylon
 f)
 
 L’expression «feuille de coca» désigne la feuille du cocaïer à l’exception de
-la feuille dont toute l’ecgonine, la cocaïne et tout autre alcaloïde ecgoninique ont été enlevés.
+la feuille dont toute l’ecgonine, la cocaïne et tout autre alcaloïde ecgoninique
+ont été enlevés.
 
 g)
 
@@ -196,33 +195,35 @@ y)
 
 Le terme «territoire» désigne toute partie d’un Etat qui est traitée comme une
 entité distincte pour l’application du système de certificats d’importation et
-d’autorisations d’exportation prévu à l’article 31. Cette définition ne s’applique pas au terme «territoire» tel qu’il est employé aux articles 42 et 46.
+d’autorisations d’exportation prévu à l’article 31. Cette définition ne
+s’applique pas au terme «territoire» tel qu’il est employé aux articles 42 et
+46.
 
 2. Aux fins de cette Convention, un stupéfiant sera considéré comme consommé
 lorsqu’il aura été fourni à toute personne ou entreprise pour la distribution au détail,
 pour l’usage médical ou pour la recherche scientifique; le mot «consommation»
 s’entendra conformément à cette définition.
-Art. 2
-
-Substances soumises au contrôle
-
-1. Sauf en ce qui concerne les mesures de contrôle limitées à des stupéfiants donnés, les stupéfiants du Tableau 1 sont soumis à toutes les mesures de contrôle applicables aux stupéfiants visés par la présente Convention et, en particulier, aux mesu-
 
 3
 
 0.812.121.0
+Art. 2
 
 Substances thérapeutiques. Matériel médical et de laboratoire
 
-res prévues dans les articles ci-après: 4 (paragraphe c), 19, 20, 21, 29, 30, 31, 32, 33,
-34 et 37.
+Substances soumises au contrôle
+
+1. Sauf en ce qui concerne les mesures de contrôle limitées à des stupéfiants donnés,
+les stupéfiants du Tableau 1 sont soumis à toutes les mesures de contrôle applicables
+aux stupéfiants visés par la présente Convention et, en particulier, aux mesures prévues dans les articles ci-après: 4 (paragraphe c), 19, 20, 21, 29, 30, 31, 32, 33, 34 et
+37.
 2. Les stupéfiants du Tableau II sont soumis aux mêmes mesures de contrôle que les
 stupéfiants du Tableau I, à l’exception des mesures prévues aux paragraphes 2 et 5
 de l’article 30, en ce qui concerne le commerce de détail.
 3. Les préparations autres que celles du Tableau III sont soumises aux mêmes mesures de contrôle que les stupéfiants qu’elles contiennent, mais les évaluations (article
 19) et les statistiques (article 20) autres que celles se rapportant à ces stupéfiants ne
-seront pas requises dans le cas de telles préparations et les dispositions de l’article
-29 (paragraphe 2, c) et de l’article 30 (paragraphe 1, b, ii) ne seront pas appliquées.
+seront pas requises dans le cas de telles préparations et les dispositions de l’article 29
+(paragraphe 2, c) et de l’article 30 (paragraphe 1, b, ii) ne seront pas appliquées.
 4. Les préparations du Tableau III sont soumises aux mêmes mesures de contrôle
 que les préparations qui contiennent des stupéfiants du Tableau II, sauf que les paragraphes 1, b, et 3 à 15 de l’article 31 ne seront pas appliqués et que pour les évaluations (article 19) et les statistiques (article 20) les renseignements demandés seront
 limités aux quantités de stupéfiants utilisées dans la fabrication desdites préparations.3
@@ -243,13 +244,8 @@ lieu sous la surveillance et le contrôle directs de ladite Partie ou être subo
 
 6. En plus des mesures de contrôle applicable à tous les stupéfiants du Tableau I,
 l’opium est soumis aux dispositions des articles 23 et 24, la feuille de coca aux dispositions des articles 26 et 27 et le cannabis aux dispositions de l’article 28.4
-7. Le pavot à opium, le cocaïer, la plante de cannabis, la paille de pavot et les
-feuilles de cannabis sont soumis aux mesures de contrôle prévues respectivement
-aux articles 22 à 24; 22, 26 et 27; 28; 25; et 28.5
-8. Les Parties feront tout ce qui est en leur pouvoir afin de soumettre à des mesures
-de surveillance autant que faire se pourra les substances qui ne sont pas visées par la
-présente Convention, mais qui peuvent être utilisées pour la fabrication illicite de
-stupéfiants.
+7. Le pavot à opium, le cocaïer, la plante de cannabis, la paille de pavot et les feuilles de cannabis sont soumis aux mesures de contrôle prévues respectivement aux
+articles 22 à 24; 22, 26 et 27; 28; 25; et 28.5
 3
 4
 5
@@ -264,6 +260,10 @@ Stupéfiants – Conv.
 
 0.812.121.0
 
+8. Les Parties feront tout ce qui est en leur pouvoir afin de soumettre à des mesures
+de surveillance autant que faire se pourra les substances qui ne sont pas visées par la
+présente Convention, mais qui peuvent être utilisées pour la fabrication illicite de
+stupéfiants.
 9. Les Parties ne sont pas tenus d’appliquer les dispositions de la présente Convention aux stupéfiants qui sont couramment employés dans l’industrie à des fins autres
 que les fins médicales ou scientifiques, à condition:
 a)
@@ -296,20 +296,16 @@ contrôle applicables aux stupéfiants du Tableau I;
 
 ii)
 
-En attendant sa décision, prise en vertu du sous-paragraphe iii du présent paragraphe, la Commission peut décider que les Parties appliquent provisoirement à ladite substance toutes les mesures de contrôle applicables aux stupéfiants du Tableau I. Les Parties appliqueront provisoirement ces mesures à
-la substance en question;
+En attendant sa décision, prise en vertu du sous-paragraphe iii du présent paragraphe, la Commission peut décider que les Parties appliquent provisoirement à ladite substance toutes les mesures de contrôle applicables aux stupéfiants du Tableau I. Les Parties appliqueront provisoirement ces mesures à la
+substance en question;
 
-iii) Si l’Organisation mondiale de la santé constate que cette substance peut
-donner lieu à des abus analogues et produire des effets nocifs analogues à
-ceux des stupéfiants du Tableau I ou du Tableau II, ou qu’elle est transformable en un stupéfiant, elle en avisera la Commission, et celle-ci pourra
-alors décider, selon la recommandation de l’Organisation mondiale de la
-santé, que cette substance sera inscrite au Tableau I ou au Tableau II.
+iii) Si l’Organisation mondiale de la santé constate que cette substance peut donner lieu à des abus analogues et produire des effets nocifs analogues à ceux
+des stupéfiants du Tableau I ou du Tableau II, ou qu’elle est transformable
+en un stupéfiant, elle en avisera la Commission, et celle-ci pourra alors décider, selon la recommandation de l’Organisation mondiale de la santé, que
+cette substance sera inscrite au Tableau I ou au Tableau II.
 4. Si l’Organisation mondiale de la santé constate qu’une préparation ne peut, en
 raison des substances qu’elle contient, donner lieu à des abus ni produire d’effets
-nocifs (paragraphe 3) et que le stupéfiant qu’elle contient n’est pas facilement récupérable, la Commission, selon la recommandation de l’Organisation mondiale de la
-santé, pourra inscrire cette préparation au Tableau III.
-5. Si l’Organisation mondiale de la santé constate qu’un stupéfiant du Tableau I est
-particulièrement susceptible de donner lieu à des abus et de produire des effets nocifs (paragraphe 3), et que ce danger n’est pas compensé par des avantages théra-
+nocifs (paragraphe 3) et que le stupéfiant qu’elle contient n’est pas facilement récu-
 
 5
 
@@ -317,10 +313,14 @@ particulièrement susceptible de donner lieu à des abus et de produire des effe
 
 Substances thérapeutiques. Matériel médical et de laboratoire
 
-peutiques appréciables que ne posséderaient pas des substances autres que celles du
+pérable, la Commission, selon la recommandation de l’Organisation mondiale de la
+santé, pourra inscrire cette préparation au Tableau III.
+5. Si l’Organisation mondiale de la santé constate qu’un stupéfiant du Tableau I est
+particulièrement susceptible de donner lieu à des abus et de produire des effets nocifs (paragraphe 3), et que ce danger n’est pas compensé par des avantages thérapeutiques appréciables que ne posséderaient pas des substances autres que celles du
 Tableau IV, la Commission peut, selon la recommandation de l’Organisation mondiale de la santé, inscrire ce stupéfiant au Tableau IV.
 6. Lorsqu’une notification a trait à un stupéfiant du Tableau I ou du Tableau II ou à
-une préparation du Tableau III, la Commission, mise à part l’action prévue par le paragraphe 5, peut, selon la recommandation de l’Organisation mondiale de la santé,
+une préparation du Tableau III, la Commission, mise à part l’action prévue par le
+paragraphe 5, peut, selon la recommandation de l’Organisation mondiale de la santé,
 modifier l’un ou l’autre des Tableaux, soit:
 a)
 
@@ -362,15 +362,19 @@ En attendant son examen par le Conseil, la décision de la Commission restera en
 
 9. Les décisions de la Commission prises en application du présent article ne seront
 pas soumises à l’examen prévu à l’article 7.
+
+6
+
+Stupéfiants – Conv.
+
 Art. 4
+
+0.812.121.0
 
 Obligations générales
 
 Les Parties prendront les mesures législatives et administratives qui pourront être
 nécessaires:
-
-6
-
 a)
 
 Pour exécuter les dispositions de la présente Convention dans leurs propres
@@ -381,16 +385,13 @@ b)
 Pour coopérer avec les autres Etats à l’exécution des dispositions de ladite
 Convention; et
 
-Stupéfiants – Conv.
-
 c)
-
-Art. 5
-
-0.812.121.0
 
 Sous réserve des dispositions de la présente Convention, pour limiter exclusivement aux fins médicales et scientifiques la production, la fabrication,
 l’exportation, l’importation, la distribution, le commerce, l’emploi et la détention des stupéfiants.
+
+Art. 5
+
 Les organes internationaux de contrôle
 
 Reconnaissant la compétence de l’Organisation des Nations Unies en matière de
@@ -428,6 +429,12 @@ b)
 A appeler l’attention de l’Organe sur toutes les questions qui peuvent avoir
 trait aux fonctions de celui-ci;
 
+7
+
+0.812.121.0
+
+Substances thérapeutiques. Matériel médical et de laboratoire
+
 c)
 
 A formuler des recommandations pour mettre en œuvre les dispositions de la
@@ -436,25 +443,19 @@ présente Convention ou atteindre les buts qu’elle vise, y compris des program
 d)
 
 A attirer l’attention des Etats non Parties sur les décisions et recommandations qu’elle adopte conformément aux fonctions que lui confère la présente
-Convention de façon qu’ils examinent les mesures qu’elle peut être amenée
-à prendre en vertu de la présente Convention.
-
-7
-
-0.812.121.0
+Convention de façon qu’ils examinent les mesures qu’elle peut être amenée à
+prendre en vertu de la présente Convention.
 
 Art. 9
-
-Substances thérapeutiques. Matériel médical et de laboratoire
 
 Composition de l’Organe6
 
 1. L’Organe se compose de onze membres élus par le Conseil ainsi qu’il suit:
 a)
 
-Trois membres ayant l’expérience de la médecine, de la pharmacologie ou de
-la pharmacie et choisis sur une liste d’au moins cinq personnes désignées par
-l’Organisation mondiale de la santé; et
+Trois membres ayant l’expérience de la médecine, de la pharmacologie ou
+de la pharmacie et choisis sur une liste d’au moins cinq personnes désignées
+par l’Organisation mondiale de la santé; et
 
 b)
 
@@ -481,6 +482,23 @@ Durée du mandat et rémunération des membres de l’Organe
 séance de l’Organe à laquelle son successeur a le droit de siéger.
 3. Un membre de l’Organe qui a été absent lors de trois sessions consécutives sera
 considéré comme démissionnaire.
+
+6
+7
+8
+9
+
+8
+
+Voir aussi la modification de cette disposition au RS 0.812.121.01 art. 2.
+Voir aussi la modification de cette disposition au RS 0.812.121.01 art. 2.
+Voir les dispositions introduite par le RS 0.812.121.01 art. 2.
+Voir aussi la modification de cette disposition au RS 0.812.121.01 art. 3.
+
+Stupéfiants – Conv.
+
+0.812.121.0
+
 4. Le Conseil peut, sur la recommandation de l’Organe, révoquer un membre de
 l’Organe qui ne remplit plus les conditions requises au paragraphe 2 de l’article 9.
 Cette recommandation doit être formulée par un vote affirmatif de huit membres de
@@ -489,25 +507,6 @@ l’Organe.10
 son titulaire, le Conseil pourvoit à cette vacance en élisant un autre membre aussitôt
 que possible pour le reste de la durée du mandat, conformément aux dispositions
 applicables de l’article 9.
-
-6
-7
-8
-9
-10
-
-8
-
-Voir aussi la modification de cette disposition au RS 0.812.121.01 art. 2.
-Voir aussi la modification de cette disposition au RS 0.812.121.01 art. 2.
-Voir les dispositions introduite par le RS 0.812.121.01 art. 2.
-Voir aussi la modification de cette disposition au RS 0.812.121.01 art. 3.
-Voir aussi la modification de cette disposition au RS 0.812.121.01 art. 3.
-
-Stupéfiants – Conv.
-
-0.812.121.0
-
 6. Les membres de l’Organe reçoivent une rémunération appropriée dont le montant
 est fixé par l’Assemblée générale.
 Art. 11
@@ -537,19 +536,12 @@ qu’il estimera nécessaire afin de compléter les évaluations ou d’élucide
 5. L’Organe confirmera ensuite, dans le plus bref délai possible, les évaluations, y
 compris les évaluations supplémentaires; il pourra également les modifier avec le
 consentement du gouvernement intéressé.12
-6. Outre la documentation prévue à l’article 15, l’Organe publiera, aux dates qu’il
-aura fixées, mais au moins une fois par an, les renseignements relatifs aux évaluations qui lui paraîtront devoir faciliter l’application de la présente Convention.
-Art. 13
 
-Application du régime des statistiques
-
-1. L’Organe fixera la manière et la forme sous lesquelles les statistiques devront être
-fournies comme prévu à l’article 20 et prescrira les formulaires à cette fin.
-2. L’Organe examinera les statistiques afin de déterminer si les Parties ou tous autres Etats se sont conformés aux dispositions de la présente Convention.
-
+10
 11
 12
 
+Voir aussi la modification de cette disposition au RS 0.812.121.01 art. 3.
 Voir aussi la modification de cette disposition au RS 0.812.121.01 art. 4.
 Voir aussi la modification de cette disposition au RS 0.812.121.01 art. 5.
 
@@ -559,9 +551,17 @@ Voir aussi la modification de cette disposition au RS 0.812.121.01 art. 5.
 
 Substances thérapeutiques. Matériel médical et de laboratoire
 
+6. Outre la documentation prévue à l’article 15, l’Organe publiera, aux dates qu’il
+aura fixées, mais au moins une fois par an, les renseignements relatifs aux évaluations qui lui paraîtront devoir faciliter l’application de la présente Convention.
+Art. 13
+
+Application du régime des statistiques
+
+1. L’Organe fixera la manière et la forme sous lesquelles les statistiques devront
+être fournies comme prévu à l’article 20 et prescrira les formulaires à cette fin.
+2. L’Organe examinera les statistiques afin de déterminer si les Parties ou tous autres Etats se sont conformés aux dispositions de la présente Convention.
 3. L’Organe pourra demander les renseignements supplémentaires qu’il estimera
-nécessaires pour compléter ces statistiques ou élucider telle indication qui s’y
-trouve.
+nécessaires pour compléter ces statistiques ou élucider telle indication qui s’y trouve.
 4. L’Organe n’aura pas compétence pour poser des questions ou exprimer une opinion au sujet des statistiques relatives aux stupéfiants requis pour les besoins spéciaux.
 Art. 14
 
@@ -597,24 +597,22 @@ l’attention des Parties, du Conseil et de la Commission sur la question.13
 2. Lorsqu’il appelle l’attention des Parties, du Conseil et de la Commission sur une
 question conformément à l’alinéa c du paragraphe 1 ci-dessus, l’Organe peut, s’il
 juge une telle mesure nécessaire, recommander aux Parties d’arrêter l’importation de
-stupéfiants en provenance du pays intéressé, ou l’exportation de stupéfiants à destination de ce pays ou territoire, ou, à la fois, l’importation et l’exportation, soit pour
-une période déterminée, soit jusqu’à ce que la situation dans ce pays ou territoire lui
-donne satisfaction. L’Etat intéressé a le droit de porter la question devant le Conseil.14
-3. L’Organe a le droit de publier un rapport sur toute question visée par les dispositions du présent article, et de le communiquer au Conseil, qui le transmettra à toutes
-les Parties. Si l’Organe publie dans ce rapport une décision prise en vertu du présent
-
 13
-14
 
 10
 
-Voir aussi la modification de cette disposition au RS 0.812.121.01 art. 6.
 Voir aussi la modification de cette disposition au RS 0.812.121.01 art. 6.
 
 Stupéfiants – Conv.
 
 0.812.121.0
 
+stupéfiants en provenance du pays intéressé, ou l’exportation de stupéfiants à destination de ce pays ou territoire, ou, à la fois, l’importation et l’exportation, soit pour
+une période déterminée, soit jusqu’à ce que la situation dans ce pays ou territoire lui
+donne satisfaction. L’Etat intéressé a le droit de porter la question devant le
+Conseil.14
+3. L’Organe a le droit de publier un rapport sur toute question visée par les dispositions du présent article, et de le communiquer au Conseil, qui le transmettra à toutes
+les Parties. Si l’Organe publie dans ce rapport une décision prise en vertu du présent
 article, ou des renseignements concernant cette décision, il doit également y publier
 l’avis du gouvernement intéressé si celui-ci le demande.
 4. Dans les cas où une décision de l’Organe publiée conformément au présent article n’a pas été prise à l’unanimité l’opinion de la minorité doit être exposée.
@@ -631,7 +629,9 @@ Rapports de l’Organe
 analyse des évaluations et des renseignements statistiques dont il dispose et, dans les
 cas appropriés, un exposé des explications que les gouvernements ont pu fournir ou
 ont été requis de fournir, ainsi que toute observation et recommandation que
-l’Organe peut vouloir formuler. Ces rapports sont présentés au Conseil par l’intermédiaire de la Commission, qui peut formuler les observations qu’elle juge opportunes.
+l’Organe peut vouloir formuler. Ces rapports sont présentés au Conseil par
+l’intermédiaire de la Commission, qui peut formuler les observations qu’elle juge
+opportunes.
 2. Les rapports sont communiqués aux Parties et publiés ultérieurement par le Secrétaire général. Les Parties autorisent la libre distribution de ces rapports.
 Art. 1616
 
@@ -643,27 +643,28 @@ Art. 17
 Administration spéciale
 
 Les Parties maintiendront une administration spéciale chargée d’appliquer les dispositions de la présente Convention.
-Art. 18
-
-Renseignements à fournir au Secrétaire général par les Parties
-
-1. Les Parties fourniront au Secrétaire général les renseignements que la Commission peut demander en tant que nécessaire pour l’excercice de ses fonctions, et notamment:
-a)
-
+14
 15
 16
 
-Un rapport annuel relatif au fonctionnement de la Convention dans chacun
-de leurs territoires;
-
+Voir aussi la modification de cette disposition au RS 0.812.121.01 art. 6.
 Voir la disposition introduite par le RS 0.812.121.01 art. 7.
 Voir aussi la modification de cette disposition au RS 0.812.121.01 art. 8.
 
 11
 
 0.812.121.0
+Art. 18
 
 Substances thérapeutiques. Matériel médical et de laboratoire
+
+Renseignements à fournir au Secrétaire général par les Parties
+
+1. Les Parties fourniront au Secrétaire général les renseignements que la Commission peut demander en tant que nécessaire pour l’exercice de ses fonctions, et notamment:
+a)
+
+Un rapport annuel relatif au fonctionnement de la Convention dans chacun
+de leurs territoires;
 
 b)
 
@@ -672,9 +673,9 @@ De temps à autre, les textes de toutes les lois et de tous les règlements prom
 c)
 
 Toutes précisions que la Commission demandera sur les affaires de trafic illicite, et notamment les détails de chaque affaire de trafic illicite découverte
-qui pourront présenter de l’importance soit en raison de la lumière qu’ils
-jettent sur les sources d’approvisionnement en stupéfiants du trafic illicite,
-soit en raison des quantités en cause ou de la méthode utilisée par les trafiquants illicites; et
+qui pourront présenter de l’importance soit en raison de la lumière qu’ils jettent sur les sources d’approvisionnement en stupéfiants du trafic illicite, soit
+en raison des quantités en cause ou de la méthode utilisée par les trafiquants
+illicites; et
 
 d)
 
@@ -714,10 +715,6 @@ Les quantités de stupéfiants qu’il est nécessaire d’ajouter aux stocks sp
 quantités spécifiées aux alinéas a, b et d du paragraphe 1 du présent article, augmentée de toute quantité nécessaire pour porter les stocks existant au 31 décembre
 de l’année précédente au niveau évalué conformément aux dispositions de l’alinéa c
 du paragraphe 1.18
-3. Tout Etat pourra fournir en cours d’année des évaluations supplémentaires en exposant les circonstances qui les rendent nécessaires.
-4. Les Parties feront connaître à l’Organe la méthode employée pour déterminer les
-quantités indiquées dans les évaluations et les modifications qui auront pu être apportées à cette méthode.
-
 17
 18
 
@@ -730,6 +727,10 @@ Stupéfiants – Conv.
 
 0.812.121.0
 
+3. Tout Etat pourra fournir en cours d’année des évaluations supplémentaires en
+exposant les circonstances qui les rendent nécessaires.
+4. Les Parties feront connaître à l’Organe la méthode employée pour déterminer les
+quantités indiquées dans les évaluations et les modifications qui auront pu être apportées à cette méthode.
 5. Sous réserve des déductions prévues au paragraphe 3 de l’article 21, les évaluations ne devront pas être dépassées.19
 Art. 2020
 
@@ -743,7 +744,8 @@ Production ou fabrication de stupéfiants;
 
 b)
 
-Utilisation de stupéfiants pour la fabrication d’autres stupéfiants, de préparations du Tableau III et de substances non visées par la présente Convention et utilisation de la paille de pavot pour la fabrication de stupéfiants;
+Utilisation de stupéfiants pour la fabrication d’autres stupéfiants, de préparations du Tableau III et de substances non visées par la présente Convention
+et utilisation de la paille de pavot pour la fabrication de stupéfiants;
 
 c)
 
@@ -770,26 +772,18 @@ rapportent;
 
 b)
 
-Les statistiques ayant trait aux sujets mentionnés à l’alinéa d du paragraphe
-1 seront établis trimestriellement et seront fournies à l’Organe dans le délai
+Les statistiques ayant trait aux sujets mentionnés à l’alinéa d du paragraphe 1
+seront établis trimestriellement et seront fournies à l’Organe dans le délai
 d’un mois à compter de la fin du trimestre auquel elles se rapportent.
 
 3. Outre les renseignements visés au paragraphe 1 du présent article, les Parties
 peuvent adresser à l’Organe, dans toute la mesure du possible, pour chacun de leurs
 territoires, les renseignements concernant les superficies (en hectares) cultivées en
 vue de la production de l’opium.
-4. Les Parties ne sont pas tenues de fournir de statistiques ayant trait aux stocks
-spéciaux, mais elles fourniront séparément des statistiques ayant trait aux stupéfiants
+4. Les Parties ne sont pas tenues de fournir de statistiques ayant trait aux stocks spéciaux, mais elles fourniront séparément des statistiques ayant trait aux stupéfiants
 importés ou acquis dans le pays ou territoire pour les besoins spéciaux, ainsi qu’aux
 quantités de stupéfiants prélevés sur les stocks spéciaux pour satisfaire aux besoins
 de la population civile.
-Art. 21
-
-Limitation de la fabrication et de l’importation
-
-1. La quantité totale de chaque stupéfiant qui sera fabriquée et importée par un pays
-ou territoire quelconque au cours d’une année donnée ne devra pas être supérieure à
-la somme des éléments suivants:
 
 19
 20
@@ -800,9 +794,15 @@ Voir aussi la modification de cette disposition au RS 0.812.121.01 art. 10.
 13
 
 0.812.121.0
+Art. 21
 
 Substances thérapeutiques. Matériel médical et de laboratoire
 
+Limitation de la fabrication et de l’importation
+
+1. La quantité totale de chaque stupéfiant qui sera fabriquée et importée par un pays
+ou territoire quelconque au cours d’une année donnée ne devra pas être supérieure à
+la somme des éléments suivants:
 a)
 
 La quantité consommée, dans la limite de l’évaluation correspondante, à des
@@ -811,8 +811,7 @@ fins médicales et scientifiques;
 b)
 
 La quantité utilisée, dans la limite de l’évaluation correspondante, en vue de
-la fabrication d’autres stupéfiants, de préparations du Tableau III et de
-substances non visées par la présente Convention;
+la fabrication d’autres stupéfiants, de préparations du Tableau III et de substances non visées par la présente Convention;
 
 c)
 
@@ -834,15 +833,16 @@ les stocks spéciaux pour satisfaire aux besoins de la population civile.
 3. Si l’Organe constate que la quantité fabriquée et importée au cours d’une année
 donnée excède la somme des quantités énumérées au paragraphe 1, compte tenu des
 déductions prévues au paragraphe 2 du présent article, l’excédent ainsi constaté qui
-subsisterait à la fin de l’année sera déduit, l’année suivante, des quantités qui doivent être fabriquées ou importées, ainsi que du total des évaluations défini au paragraphe 2 de l’article 19.
+subsisterait à la fin de l’année sera déduit, l’année suivante, des quantités qui doivent
+être fabriquées ou importées, ainsi que du total des évaluations défini au paragraphe
+2 de l’article 19.
 4. a)
 
 S’il ressort des statistiques des importations ou des exportations (article 20)
-que la quantité exportée à destination d’un pays ou territoire quelconque dépasse le total des évaluations relatives à ce pays ou territoire, tel qu’il est
-défini au paragraphe 2 de l’article 19, augmenté des quantités déclarées
-comme ayant été exportées et déduction faite de tout excédent constaté aux
-termes du paragraphe 3 du présent article, l’Organe peut en faire notification
-aux Etats, qui, à son avis, devraient en être informés.
+que la quantité exportée à destination d’un pays ou territoire quelconque dépasse le total des évaluations relatives à ce pays ou territoire, tel qu’il est défini au paragraphe 2 de l’article 19, augmenté des quantités déclarées comme
+ayant été exportées et déduction faite de tout excédent constaté aux termes
+du paragraphe 3 du présent article, l’Organe peut en faire notification aux
+Etats, qui, à son avis, devraient en être informés.
 
 b)
 
@@ -853,27 +853,20 @@ pays ou territoire en ce qui concerne à la fois toute quantité importée en
 excédent et la quantité supplémentaire requise; ou
 ii) Dans les cas exceptionnels où l’exportation est, de l’avis du gouvernement du pays exportateur, indispensable au traitement des malades.
 
-Art. 21bis 21
-Art. 2222
-
-Disposition spéciale applicable à la culture
-
-Lorsque la situation dans le pays ou un territoire d’une Partie est telle que l’interdiction de la culture du pavot à opium, du cocaïer ou de la plante de cannabis est, à
-21
-22
-
 14
-
-Voir la disposition introduite par le RS 0.812.121.01 art. 11.
-Voir aussi la modification de cette disposition au RS 0.812.121.01 art. 12.
 
 Stupéfiants – Conv.
 
 0.812.121.0
 
-son avis, la mesure la plus appropriée pour protéger la santé publique, et empêcher
-que des stupéfiants ne soient détournés vers le trafic illicite, la Partie intéressée en
-interdira la culture.
+Art. 21bis 21
+Art. 2222
+
+Disposition spéciale applicable à la culture
+
+Lorsque la situation dans le pays ou un territoire d’une Partie est telle que
+l’interdiction de la culture du pavot à opium, du cocaïer ou de la plante de cannabis
+est, à son avis, la mesure la plus appropriée pour protéger la santé publique, et empêcher que des stupéfiants ne soient détournés vers le trafic illicite, la Partie intéressée en interdira la culture.
 Art. 23
 
 Organismes nationaux de l’opium
@@ -914,8 +907,21 @@ d’opium médicinal ou de préparations à base d’opium. Les Parties ne sont
 pas tenues d’étendre cette clause à l’opium médicinal et aux préparations à
 base d’opium.
 
-3. Les fonctions administratives prévues au paragraphe 2 seront exercées par un
-seul organisme d’Etat si la constitution de la Partie intéressée le permet.
+3. Les fonctions administratives prévues au paragraphe 2 seront exercées par un seul
+organisme d’Etat si la constitution de la Partie intéressée le permet.
+
+21
+22
+
+Voir la disposition introduite par le RS 0.812.121.01 art. 11.
+Voir aussi la modification de cette disposition au RS 0.812.121.01 art. 12.
+
+15
+
+0.812.121.0
+
+Substances thérapeutiques. Matériel médical et de laboratoire
+
 Art. 24
 
 Restrictions à la production de l’opium destiné au commerce
@@ -931,15 +937,8 @@ d’opium dans l’ensemble du monde.
 
 b)
 
-Aucune Partie n’autorisera la production de l’opium ou n’augmentera sa
-production d’opium si, à son avis, une telle production ou augmentation de
-la production sur son territoire risque d’alimenter le trafic illicite de l’opium.
-
-15
-
-0.812.121.0
-
-Substances thérapeutiques. Matériel médical et de laboratoire
+Aucune Partie n’autorisera la production de l’opium ou n’augmentera sa production d’opium si, à son avis, une telle production ou augmentation de la
+production sur son territoire risque d’alimenter le trafic illicite de l’opium.
 
 2. a)
 
@@ -983,15 +982,18 @@ b)
 
 Nonobstant les dispositions de l’alinéa a du présent paragraphe, une Partie
 peut importer l’opium produit par tout pays qui a produit et exporté de
-l’opium pendant les dix années qui ont précédé le 1er janvier 1961, si un organisme ou agence de contrôle national a été établi et fonctionne aux fins
-définies à l’article 23 dans le pays intéressé et si celui-ci possède des moyens
-efficaces de faire en sorte que l’opium qu’il produit n’alimente pas le trafic
-illicite.
-
-5. Les dispositions du présent article n’empêcheront pas une Partie:
+l’opium pendant les dix années qui ont précédé le 1er janvier 1961, si un or-
 
 16
 
+Stupéfiants – Conv.
+
+0.812.121.0
+
+ganisme ou agence de contrôle national a été établi et fonctionne aux fins définies à l’article 23 dans le pays intéressé et si celui-ci possède des moyens
+efficaces de faire en sorte que l’opium qu’il produit n’alimente pas le trafic
+illicite.
+5. Les dispositions du présent article n’empêcheront pas une Partie:
 a)
 
 De produire de l’opium en quantité suffisante pour ses besoins; ou
@@ -1000,11 +1002,7 @@ b)
 
 D’exporter de l’opium saisi dans le trafic illicite à une autre Partie, conformément aux exigences de la présente Convention.
 
-Stupéfiants – Conv.
-
 Art. 25
-
-0.812.121.0
 
 Contrôle de la paille de pavot
 
@@ -1019,7 +1017,9 @@ b)
 Que la fabrication de stupéfiants à partir de la paille de pavot est contrôlée
 de façon satisfaisante.
 
-2. Les Parties appliqueront à la paille de pavot le système de certificats d’importation et d’autorisations d’exportation prévu aux paragraphes 4 à 15 de l’article 31.
+2. Les Parties appliqueront à la paille de pavot le système de certificats
+d’importation et d’autorisations d’exportation prévu aux paragraphes 4 à 15 de
+l’article 31.
 3. Les Parties fourniront les mêmes statistiques sur l’importation et l’exportation de
 la paille de pavot que celles qui sont prévues pour les stupéfiants aux paragraphes 1,
 d, et 2, b, de l’article 20.
@@ -1027,9 +1027,9 @@ Art. 26
 
 Le cocaïer et la feuille de coca
 
-1. Si une Partie autorise la culture de cocaïer, elle lui appliquera, ainsi qu’à la
-feuille de coca, le régime de contrôle prévu à l’article 23, pour le pavot à opium; en
-ce qui concerne l’alinéa d du paragraphe 2 de cet article, l’obligation imposée à
+1. Si une Partie autorise la culture de cocaïer, elle lui appliquera, ainsi qu’à la feuille
+de coca, le régime de contrôle prévu à l’article 23, pour le pavot à opium; en ce qui
+concerne l’alinéa d du paragraphe 2 de cet article, l’obligation imposée à
 l’organisme mentionné sera seulement d’entrer matériellement en possession de la
 récolte, aussitôt que possible après qu’elle aura été faite.
 2. Dans la mesure du possible, les Parties feront procéder à l’arrachage de tous les
@@ -1046,7 +1046,13 @@ l’exportation, le commerce et la détention de ces feuilles.
 (article 20) concernant les feuilles de coca destinées à la préparation d’un tel produit
 aromatique; toutefois, il n’y aura pas lieu de le faire si les mêmes feuilles de coca
 sont utilisées pour l’extraction d’alcaloïdes ainsi que pour celle de produits aromatiques, et si ce fait est précisé dans les évaluations et les statistiques.
+
+17
+
+0.812.121.0
 Art. 28
+
+Substances thérapeutiques. Matériel médical et de laboratoire
 
 Contrôle du cannabis
 
@@ -1057,13 +1063,6 @@ de cannabis ou de résine de cannabis, elle lui appliquera le régime de contrô
 exclusivement à des fins industrielles (fibres et graines) ou pour des buts horticulturaux.
 3. Les Parties adopteront les mesures qui peuvent être nécessaires pour empêcher
 l’abus des feuilles de la plante de cannabis ou le trafic illicite de celles-ci.
-
-17
-
-0.812.121.0
-
-Substances thérapeutiques. Matériel médical et de laboratoire
-
 Art. 29
 
 Fabrication
@@ -1086,7 +1085,8 @@ c)
 Exigeront que les fabricants de stupéfiants titulaires d’une licence se munissent de permis périodiques précisant les catégories et les quantités de stupéfiants qu’ils auront le droit de fabriquer. Cependant, un permis périodique ne
 sera pas nécessaire pour les préparations.
 
-3. Les Parties empêcheront l’accumulation, en la possession des fabricants de stupéfiants, de quantités de stupéfiants et de paille de pavot excédant celles qui sont nécessaires au fonctionnement normal de l’entreprise, compte tenu de la situation du
+3. Les Parties empêcheront l’accumulation, en la possession des fabricants de stupéfiants, de quantités de stupéfiants et de paille de pavot excédant celles qui sont
+nécessaires au fonctionnement normal de l’entreprise, compte tenu de la situation du
 marché.
 Art. 30
 
@@ -1108,33 +1108,31 @@ dans lesquels ce commerce et cette distribution peuvent se faire. Cependant, une
 c)
 
 Les dispositions des alinéas a et b concernant le régime des licences ne
-s’appliqueront pas nécessairement aux personnes dûment autorisées à exercer des fonctions thérapeutiques ou scientifiques et agissant dans l’exercice
-de ces fonctions.
-
-2. En outre, les Parties:
+s’appliqueront pas nécessairement aux personnes dûment autorisées à exer-
 
 18
 
+Stupéfiants – Conv.
+
+0.812.121.0
+
+cer des fonctions thérapeutiques ou scientifiques et agissant dans l’exercice
+de ces fonctions.
+2. En outre, les Parties:
 a)
 
 Empêcheront aussi l’accumulation, en la possession des commerçants, des
-distributeurs, des entreprises d’Etat, ou des personnes dûment autorisées visées ci-dessus, de quantités de stupéfiants et de paille de pavot excédant
-celles qui sont nécessaires au fonctionnement normal de l’entreprise, compte
+distributeurs, des entreprises d’Etat, ou des personnes dûment autorisées visées ci-dessus, de quantités de stupéfiants et de paille de pavot excédant celles qui sont nécessaires au fonctionnement normal de l’entreprise, compte
 tenu de la situation du marché;
 
 b)
 
 i)
 
-Exigeront que les stupéfiants ne soient fournis ou dispensés à des particuliers que sur ordonnance médicale. Cette disposition n’est pas nécessairement applicable aux stupéfiants que des particuliers peuvent léga-
-
-Stupéfiants – Conv.
-
 ii)
 
-0.812.121.0
-
-lement obtenir, utiliser, dispenser ou administrer à l’occasion de l’exercice dûment autorisé de leurs fonctions thérapeutiques; et
+Exigeront que les stupéfiants ne soient fournis ou dispensés à des particuliers que sur ordonnance médicale. Cette disposition n’est pas nécessairement applicable aux stupéfiants que des particuliers peuvent légalement obtenir, utiliser, dispenser ou administrer à l’occasion de
+l’exercice dûment autorisé de leurs fonctions thérapeutiques; et
 Si les Parties jugent ces mesures nécessaires ou souhaitables, elles exigeront que les ordonnances prescrivant des stupéfiants du Tableau I
 soient écrites sur des formules officielles qui seront fournies sous la
 forme de carnet à souches par les autorités administratives compétentes
@@ -1147,11 +1145,10 @@ conditionnements contenant des stupéfiants et les étiquettes sous lesquelles l
 communiquée par l’Organisation mondiale de la santé.
 4. Si une Partie juge qu’une telle mesure est nécessaire ou souhaitable, elle exigera
 que tout conditionnement contenant un stupéfiant porte un double filet rouge très
-apparent. Le colis dans lequel ce conditionnement est expédié ne portera pas ce
-double filet rouge.
+apparent. Le colis dans lequel ce conditionnement est expédié ne portera pas ce double filet rouge.
 5. Les Parties exigeront que l’étiquette sous laquelle une drogue est mise en vente
-indique nommément le ou les stupéfiants qu’elle contient ainsi que leur poids ou
-leur pourcentage. L’obligation de fournir ces renseignements sur l’étiquette ne
+indique nommément le ou les stupéfiants qu’elle contient ainsi que leur poids ou leur
+pourcentage. L’obligation de fournir ces renseignements sur l’étiquette ne
 s’appliquera pas nécessairement à un stupéfiant dispensé à un particulier sur prescription magistrale.
 6. Les dispositions des paragraphes 2 et 5 ne s’appliqueront pas nécessairement au
 commerce de détail ni à la distribution au détail des stupéfiants du Tableau II.
@@ -1169,6 +1166,11 @@ b)
 Dans les limites du total des évaluations afférentes à ce pays ou territoire,
 tel, qu’il est défini au paragraphe 2 de l’article 19, en y ajoutant les quantités
 qui doivent être réexportées.
+19
+
+0.812.121.0
+
+Substances thérapeutiques. Matériel médical et de laboratoire
 
 2. Les Parties exerceront dans les ports francs et les zones franches la même surveillance et le même contrôle que dans les autres parties de leurs territoires, étant
 entendu, toutefois, qu’elles pourront appliquer un régime plus sévère.
@@ -1179,12 +1181,6 @@ Les Parties contrôleront au moyen d’une licence l’importation et l’export
 b)
 
 Les Parties exerceront une surveillance sur toutes les personnes et entreprises se livrant à une telle importation ou exportation ou y participant.
-
-19
-
-0.812.121.0
-
-Substances thérapeutiques. Matériel médical et de laboratoire
 
 4. a)
 
@@ -1230,15 +1226,6 @@ copie officielle de celle-ci.
 8. Les exportations sous forme d’envois adressés à une banque au compte d’une
 personne différente de celle dont le nom figure sur l’autorisation d’exportation ou à
 une boîte postale seront interdites.
-9. Les exportations sous forme d’envois adressés à un entrepôt de douane seront
-interdites, sauf si le gouvernement du pays importateur précise sur le certificat
-d’importation produit par la personne ou l’établissement qui demande l’autorisation
-d’exportation qu’il a approuvé l’importation de l’envoi afin que celui-ci soit déposé
-dans un entrepôt de douane. En pareil cas, l’autorisation d’exportation précisera que
-l’envoi est effectué à cette fin. Tout retrait de l’entrepôt de douane sera subordonné
-à la présentation d’un permis émanant des autorités dont relève l’entrepôt, et, dans le
-cas d’un envoi à destination de l’étranger, il sera assimilé à une exportation nouvelle
-au sens de la présente Convention.
 
 20
 
@@ -1246,10 +1233,19 @@ Stupéfiants – Conv.
 
 0.812.121.0
 
+9. Les exportations sous forme d’envois adressés à un entrepôt de douane seront
+interdites, sauf si le gouvernement du pays importateur précise sur le certificat
+d’importation produit par la personne ou l’établissement qui demande l’autorisation
+d’exportation qu’il a approuvé l’importation de l’envoi afin que celui-ci soit déposé
+dans un entrepôt de douane. En pareil cas, l’autorisation d’exportation précisera que
+l’envoi est effectué à cette fin. Tout retrait de l’entrepôt de douane sera subordonné à
+la présentation d’un permis émanant des autorités dont relève l’entrepôt, et, dans le
+cas d’un envoi à destination de l’étranger, il sera assimilé à une exportation nouvelle
+au sens de la présente Convention.
 10. Les envois de stupéfiants entrant dans le territoire d’une Partie ou en sortant
 sans être accompagnés d’une autorisation d’exportation seront retenus par les autorités compétentes.
 11. Une Partie n’autorisera pas le passage en transit sur son territoire, en direction
-d’un autre pays, d’un envoi quelconque de stupéfiants, que cet envoi soit ou non déchargé du véhicule qui le transporte, sauf si la copie de l’autorisation d’expor-tation
+d’un autre pays, d’un envoi quelconque de stupéfiants, que cet envoi soit ou non déchargé du véhicule qui le transporte, sauf si la copie de l’autorisation d’exportation
 pour cet envoi est présentée aux autorités compétentes de ladite Partie.
 12. Les autorités compétentes d’un pays ou territoire quelconque à travers lequel le
 passage d’un envoi de stupéfiants est autorisé prendront toutes les mesures nécessaires pour empêcher le déroutement dudit envoi vers une destination autre que celle
@@ -1272,7 +1268,13 @@ s’appliqueront dans la mesure où les circonstances l’exigent.
 stupéfiants en transit.
 16. Aucune des dispositions de cet article, à part les paragraphes 1, a, et 2 ne
 s’appliquera nécessairement aux préparations du Tableau III.
+
+21
+
+0.812.121.0
 Art. 32
+
+Substances thérapeutiques. Matériel médical et de laboratoire
 
 Dispositions spéciales concernant le transport des stupéfiants dans
 les trousses de premiers secours des navires ou aéronefs effectuant
@@ -1281,12 +1283,6 @@ des parcours internationaux
 1. Le transport international par navires ou aéronefs de quantités limitées de stupéfiants susceptibles d’être nécessaires pendant le voyage pour l’administration des
 premiers secours et pour les cas d’urgence ne sera pas considéré comme une importation ou une exportation au sens de la présente Convention.
 2. Des précautions appropriées seront prises par le pays d’immatriculation pour empêcher 1’usage indu des stupéfiants mentionnées au paragraphe 1 ou leur détournement à des fins illicites. La Commission recommandera ces précautions en consultation avec les organisations internationales compétentes.
-21
-
-0.812.121.0
-
-Substances thérapeutiques. Matériel médical et de laboratoire
-
 3. Les stupéfiants transportés par navires ou aéronefs conformément aux dispositions du paragraphe 1 seront soumis aux lois, règlements, permis et licences du pays
 d’immatriculation sans préjudice du droit des autorités locales compétentes de procéder à des vérifications, inspections et autres opérations de contrôle à bord des navires ou aéronefs. L’administration de ces stupéfiants en cas d’urgence ne sera pas
 considérée comme contrevenant aux dispositions de l’article 30, paragraphe 2, b.
@@ -1300,6 +1296,9 @@ Art. 34
 Mesures de surveillance et d’inspection
 
 Les Parties exigeront:
+
+22
+
 a)
 
 Que toutes les personnes à qui des licences sont délivrées en application de
@@ -1319,19 +1318,16 @@ alinéa b) d’ordonnances médicales sont utilisés, ces carnets à souches, y
 compris les souches, seront également conservés pendant une période qui ne
 sera pas inférieure à deux ans.
 
+Stupéfiants – Conv.
+
 Art. 3523 24
+
+0.812.121.0
 
 Lutte contre le trafic illicite
 
 Compte dûment tenu de leurs régimes constitutionnel, juridique et administratif, les
 Parties:
-
-23
-
-24
-
-22
-
 a)
 
 Assureront sur le plan national une coordination de l’action préventive et répressive contre le trafic illicite; à cette fin, elles pourront utilement désigner
@@ -1346,15 +1342,6 @@ c)
 Coopéreront étroitement entre elles et avec les organisations internationales
 compétentes dont elles sont membres afin de mener une lutte coordonnée
 contre le trafic illicite;
-
-Pour l’entraide judiciaire entre la Suisse et les Etats-Unis d’Amérique, voir l’art. 36 de la
-LF du 3 oct. 1975 relative au traité conclu avec les Etats-Unis d’Amérique sur l’entraide
-judiciaire en matière pénale (RS 351.93).
-Voir aussi la modification de cette disposition au RS 0.812.121.01, art. 13.
-
-Stupéfiants – Conv.
-
-0.812.121.0
 
 d)
 
@@ -1376,38 +1363,34 @@ Dispositions pénales
 1. Sous réserve de ses dispositions constitutionnelles, chaque Partie adoptera les
 mesures nécessaires pour que la culture et la production, la fabrication, l’extraction,
 la préparation, la détention, l’offre, la mise en vente, la distribution, l’achat, la vente,
-la livraison, à quelque titre que ce soit, le courtage, l’envoi, l’expédition en transit,
-le transport, l’importation et l’exportation de stupéfiants non conformes aux dispositions de la présente Convention, ou tout autre acte qui, de l’avis de ladite Partie,
-serait contraire aux dispositions de la présente Convention, constituent des infractions punissables lorsqu’elles sont commises intentionnellement et pour que les infractions graves soient passibles d’un châtiment adéquat, notamment de peines de
-prison ou d’autres peines privatives de liberté.25
+la livraison, à quelque titre que ce soit, le courtage, l’envoi, l’expédition en transit, le
+transport, l’importation et l’exportation de stupéfiants non conformes aux dispositions de la présente Convention, ou tout autre acte qui, de l’avis de ladite Partie, serait contraire aux dispositions de la présente Convention, constituent des infractions
+punissables lorsqu’elles sont commises intentionnellement et pour que les infractions graves soient passibles d’un châtiment adéquat, notamment de peines de prison
+ou d’autres peines privatives de liberté.25
 2. Sous réserve des dispositions constitutionnelles de chaque Partie, de son système
 juridique et de sa législation nationale,
-
-25
-
 a)
 
 i)
+ii)
+
+23
+
+24
+25
 
 Chacune des infractions énumérées au paragraphe 1 sera considérée
 comme une infraction distincte, si elles sont commises dans des pays
 différents;
-ii) La participation intentionnelle à l’une quelconque desdites infractions,
+La participation intentionnelle à l’une quelconque desdites infractions,
 l’association ou l’entente en vue de la commettre ou la tentative de la
 commettre, ainsi que les actes préparatoires et les opérations financières
-intentionnellement accomplis, relatifs aux infractions dont il est question dans cet article, constitueront des infractions passibles des peines
-prévues au paragraphe 1;
-iii) Les condamnations prononcées à l’étranger pour ces infractions seront
-prises en considération aux fins d’établissement de la récidive; et
-iv) Les infractions graves précitées, qu’elles soient commises par des nationaux ou des étrangers, seront poursuivies par la Partie sur le territoire de laquelle l’infraction a été commise, ou par la Partie sur le territoire de laquelle le délinquant se trouvera si son extradition n’est pas
-acceptable conformément à la législation de la Partie à laquelle la demande est adressée, et si ledit délinquant n’a pas été déjà poursuivi et
-jugé.
+intentionnellement accomplis, relatifs aux infractions dont il est ques-
 
-b)
-
-Il est souhaitable que les infractions mentionnées au paragraphe 1 et dans la
-partie ii de l’alinéa a du paragraphe 2 soient considérées comme des cas
-
+Pour l’entraide judiciaire entre la Suisse et les Etats-Unis d’Amérique, voir l’art. 36 de la
+LF du 3 oct. 1975 relative au traité conclu avec les Etats-Unis d’Amérique sur l’entraide
+judiciaire en matière pénale (RS 351.93).
+Voir aussi la modification de cette disposition au RS 0.812.121.01, art. 13.
 Voir aussi la modification de cette disposition au RS 0.812.121.01 art. 14.
 
 23
@@ -1416,13 +1399,23 @@ Voir aussi la modification de cette disposition au RS 0.812.121.01 art. 14.
 
 Substances thérapeutiques. Matériel médical et de laboratoire
 
-d’extradition aux termes de tout traité d’extradition conclu ou à conclure
-entre des Parties et soient reconnues comme cas d’extradition entre elles par
-les Parties qui ne subordonnent pas l’extradition à l’existence d’un traité ou
-à la réciprocité, étant entendu, toutefois, que l’extradition sera accordée
-conformément à la législation de la Partie à qui la demande d’extradition est
-adressée et que ladite Partie aura le droit de refuser de procéder à l’arrestation du délinquant ou de refuser d’accorder son extradition si les autorités
-compétentes considèrent que l’infraction n’est pas suffisamment grave.26
+tion dans cet article, constitueront des infractions passibles des peines
+prévues au paragraphe 1;
+iii) Les condamnations prononcées à l’étranger pour ces infractions seront
+prises en considération aux fins d’établissement de la récidive; et
+iv) Les infractions graves précitées, qu’elles soient commises par des nationaux ou des étrangers, seront poursuivies par la Partie sur le territoire
+de laquelle l’infraction a été commise, ou par la Partie sur le territoire
+de laquelle le délinquant se trouvera si son extradition n’est pas acceptable conformément à la législation de la Partie à laquelle la demande
+est adressée, et si ledit délinquant n’a pas été déjà poursuivi et jugé.
+b)
+
+Il est souhaitable que les infractions mentionnées au paragraphe 1 et dans la
+partie ii de l’alinéa a du paragraphe 2 soient considérées comme des cas
+d’extradition aux termes de tout traité d’extradition conclu ou à conclure entre des Parties et soient reconnues comme cas d’extradition entre elles par les
+Parties qui ne subordonnent pas l’extradition à l’existence d’un traité ou à la
+réciprocité, étant entendu, toutefois, que l’extradition sera accordée conformément à la législation de la Partie à qui la demande d’extradition est adressée et que ladite Partie aura le droit de refuser de procéder à l’arrestation du
+délinquant ou de refuser d’accorder son extradition si les autorités compétentes considèrent que l’infraction n’est pas suffisamment grave.26
+
 3. Aucune disposition du présent article ne portera atteinte aux dispositions du droit
 pénal d’une Partie en matière de juridiction.
 4. Les dispositions du présent article seront limitées en matière de compétence par
@@ -1439,9 +1432,23 @@ Art. 3827
 Traitement des toxicomanes
 
 1. Les Parties prendront particulièrement en considération les mesures à prendre
-pour faire traiter et soigner les toxicomanes et assurer leur réadaption.
-2. Si la toxicomanie constitue un grave problème pour une Partie et si ses ressources économiques le permettent, il est souhaitable qu’elle crée les services adéquats
-en vue du traitement efficace des toxicomanes.
+pour faire traiter et soigner les toxicomanes et assurer leur réadaptation.
+2. Si la toxicomanie constitue un grave problème pour une Partie et si ses ressources
+économiques le permettent, il est souhaitable qu’elle crée les services adéquats en
+vue du traitement efficace des toxicomanes.
+
+26
+27
+
+24
+
+Voir aussi la modification de cette disposition au RS 0.812.121.01 art. 14.
+Voir aussi la modification de cette disposition au RS 0.812.121.01 art. 15.
+
+Stupéfiants – Conv.
+
+0.812.121.0
+
 Art. 38bis 28
 Art. 39
 
@@ -1454,22 +1461,7 @@ sévères que celles qui sont prévues par la présente Convention, et notamment
 d’exiger que les préparations du Tableau III ou les stupéfiants du Tableau II soient
 soumis aux mesures de contrôle applicables aux stupéfiants du Tableau I, ou à certaines d’entre elles, si elle le juge nécessaire ou opportun pour la protection de la
 santé publique.
-
-26
-27
-28
-
-24
-
-Voir aussi la modification de cette disposition au RS 0.812.121.01 art. 14.
-Voir aussi la modification de cette disposition au RS 0.812.121.01 art. 15.
-Voir la disposition introduite par le RS 0.812.121.01 art. 16.
-
-Stupéfiants – Conv.
-
 Art. 40
-
-0.812.121.0
 
 Langues de la Convention et procédure de signature,
 de ratification et d’adhésion
@@ -1500,6 +1492,18 @@ La présente Convention s’appliquera à tous les territoires non métropolitai
 Partie représente sur le plan international, sauf si le consentement préalable d’un tel
 territoire est nécessaire en vertu soit de la constitution de la Partie ou du territoire
 intéressé, soit de la coutume. En ce cas, la Partie s’efforcera d’obtenir dans le plus
+28
+29
+
+Voir la disposition introduite par le RS 0.812.121.01 art. 16.
+RS 0.193.501
+
+25
+
+0.812.121.0
+
+Substances thérapeutiques. Matériel médical et de laboratoire
+
 bref délai le consentement du territoire qui est nécessaire et, lorsque ce consentement aura été obtenu, elle le notifiera au Secrétaire général. La présente Convention
 s’appliquera au territoire ou territoires désignés par la notification, dès la date de la
 réception de cette dernière par le Secrétaire général. Dans les cas où le consentement
@@ -1511,17 +1515,6 @@ Territoires aux fins des articles 19, 20, 21 et 31
 1. Toute Partie peut notifier au Secrétaire général qu’aux fins des articles 19, 20, 21
 et 31 l’un de ses territoires est divisé en deux ou plusieurs territoires ou que deux ou
 plusieurs de ses territoires sont groupés en un seul.
-
-29
-
-RS 0.193.501
-
-25
-
-0.812.121.0
-
-Substances thérapeutiques. Matériel médical et de laboratoire
-
 2. Deux ou plusieurs Parties peuvent notifier au Secrétaire général qu’à la suite de
 l’institution d’une union douanière entre elles, ces Parties constituent un seul territoire aux fins des articles 19, 20, 21 et 31.
 3. Toute notification faite en vertu du paragraphe 1 ou 2 ci-dessus prendra effet au
@@ -1539,8 +1532,6 @@ remplaceront, entre les Parties, les dispositions des traités ci-après:
 33
 34
 35
-36
-37
 
 26
 
@@ -1575,6 +1566,17 @@ janvier 1912, à Genève le 11 février 1925, le 19 février 1925 et le 13 juill
 1931, à Bangkok le 27 novembre 1931, et à Genève le 26 juin 1936, sauf en
 ce qui concerne ses effets sur la dernière de ces Conventions;
 
+RS 0.812.121.2
+La Suisse n’est pas partie à cet accord.
+RS 0.812.121.4
+RS 0.812.121.5
+La Suisse n’est pas partie à cette Convention.
+RS 0.812.121.21
+
+Stupéfiants – Conv.
+
+0.812.121.0
+
 g)
 
 Les conventions et accords visés aux alinéas a à e, tels qu’ils ont été amendés par le protocole de 1946 visé à l’alinéa f;
@@ -1590,19 +1592,6 @@ i)
 Protocole visant à limiter et à réglementer la culture du pavot, ainsi que la
 production, le commerce international, le commerce de gros et l’emploi de
 l’opium, signé à New York, le 23 juin 195337, si ce Protocole entre en vigueur.
-
-RS 0.812.121.2
-La Suisse n’est pas partie à cet accord.
-RS 0.812.121.4
-RS 0.812.121.5
-La Suisse n’est pas partie à cette Convention.
-RS 0.812.121.21
-RS 0.812.121.52
-RS 0.812.121.3
-
-Stupéfiants – Conv.
-
-0.812.121.0
 
 2. Dès l’entrée en vigueur de la présente Convention, l’article 9 de la Convention
 pour la répression du trafic illicite des drogues nuisibles, signée à Genève, le 26 juin
@@ -1620,8 +1609,8 @@ exécution des dispositions du chapitre VI de la Convention mentionnée à l’a
 de l’article 44, telle qu’elle a été amendée, et par l’Organe de contrôle, créé en exécution des dispositions du chapitre II de la Convention mentionnée à l’alinéa d de
 l’article 44, telle qu’elle a été amendée.
 2. Le Conseil fixera la date à laquelle le nouvel Organe mentionné à l’article 9 entrera en fonctions. A cette date, ledit Organe assumera les fonctions du Comité central permanent et celles de l’Organe de contrôle mentionnés au paragraphe 1, à
-l’égard des Etats qui sont Parties aux traités énumérés à l’article 44 et qui ne sont
-pas Parties à la présente Convention.
+l’égard des Etats qui sont Parties aux traités énumérés à l’article 44 et qui ne sont pas
+Parties à la présente Convention.
 Art. 46
 
 Dénonciation
@@ -1633,6 +1622,21 @@ consentement donné en vertu de l’article 42, dénoncer la présente Conventio
 déposant un instrument à cet effet auprès du Secrétaire général.
 2. Si le Secrétaire général reçoit la dénonciation avant le 1er juillet ou à cette date,
 elle prendra effet le 1er janvier de l’année suivante; si la dénonciation est reçue après
+
+36
+37
+38
+
+RS 0.812.121.52
+RS 0.812.121.3
+RS 0.812.121.6
+
+27
+
+0.812.121.0
+
+Substances thérapeutiques. Matériel médical et de laboratoire
+
 le 1er juillet, elle prendra effet comme si elle avait été reçue l’année suivante avant le
 1er juillet ou à cette date.
 3. La présente Convention viendra à expiration si, par suite de dénonciations notifiées conformément aux dispositions du paragraphe 1, les conditions de son entrée
@@ -1645,22 +1649,10 @@ Amendements
 dudit amendement et les raisons qui l’ont motivé seront communiqués au Secrétaire
 général qui les communiquera aux Parties et au Conseil. Le Conseil pourra décider
 soit:
-
-38
-
-RS 0.812.121.6
-
-27
-
-0.812.121.0
-
-Substances thérapeutiques. Matériel médical et de laboratoire
-
 a)
 
 De convoquer une conférence, conformément au paragraphe 4 de l’Article
-62 de la Charte des Nations Unies, en vue d’étudier l’amendement proposé;
-soit
+62 de la Charte des Nations Unies39, en vue d’étudier l’amendement proposé; soit
 
 b)
 
@@ -1677,8 +1669,9 @@ Art. 48
 Différends
 
 1. S’il s’élève entre deux ou plusieurs Parties un différend concernant l’interprétation ou l’application de la présente Convention, lesdites Parties se consulteront en
-vue de régler ce différend par voie de négociation, d’enquête, de médiation, de conciliation, d’arbitrage, de recours à des organismes régionaux, par voie judiciaire ou
-par d’autres moyens pacifiques de leur choix.
+vue de régler ce différend par voie de négociation, d’enquête, de médiation, de
+conciliation, d’arbitrage, de recours à des organismes régionaux, par voie judiciaire
+ou par d’autres moyens pacifiques de leur choix.
 2. Tout différend de ce genre qui n’aura pas été réglé par les moyens prévus au paragraphe 1 sera soumis à la Cour internationale de Justice.
 Art. 49
 
@@ -1687,6 +1680,10 @@ Réserves transitoires
 1. Une Partie peut, au moment de la signature, de la ratification ou de l’adhésion, se
 réserver le droit d’autoriser temporairement dans l’un de ses territoires:
 a)
+
+39
+
+28
 
 L’usage de l’opium à des fins quasi médicales;
 
@@ -1698,6 +1695,12 @@ c)
 
 La mastication de la feuille de coca;
 
+RS 0.120
+
+Stupéfiants – Conv.
+
+0.812.121.0
+
 d)
 
 L’usage du cannabis, de la résine de cannabis, d’extraits et teintures de cannabis à des fins non médicales; et
@@ -1707,9 +1710,6 @@ e)
 La production, la fabrication et le commerce des stupéfiants visés aux alinéas a à d aux fins mentionnées dans lesdits alinéas.
 
 2. Les réserves faites en vertu du paragraphe 1 seront soumises aux restrictions suivantes:
-
-28
-
 a)
 
 Les activités mentionnées au paragraphe 1 ne pourront être autorisées que
@@ -1718,12 +1718,8 @@ dans la mesure où elles étaient traditionnelles dans les territoires pour lesq
 b)
 
 Aucune exportation des stupéfiants visés au paragraphe 1 aux fins mentionnées dans ledit paragraphe ne pourra être autorisée à destination d’un Etat
-non Partie ou d’un territoire auquel la présente Convention ne s’applique
-pas aux termes de l’article 42;
-
-Stupéfiants – Conv.
-
-0.812.121.0
+non Partie ou d’un territoire auquel la présente Convention ne s’applique pas
+aux termes de l’article 42;
 
 c)
 
@@ -1757,9 +1753,10 @@ finalement supprimés en même temps que ces usages.
 3. Toute Partie faisant une réserve en vertu du paragraphe 1 devra:
 a)
 
-Inclure dans le rapport annuel qu’elle adressera au Secrétaire général, conformément à l’alinéa a du paragraphe 1 de l’article 18, un exposé des progrès accomplis au cours de l’année précédente en vue de rendre effective
-l’abolition de l’usage, de la production, de la fabrication ou du commerce
-visée au paragraphe 1; et
+Inclure dans le rapport annuel qu’elle adressera au Secrétaire général,
+conformément à l’alinéa a du paragraphe 1 de l’article 18, un exposé des
+progrès accomplis au cours de l’année précédente en vue de rendre effective
+l’abolition de l’usage, de la production, de la fabrication ou du commerce visée au paragraphe 1; et
 
 b)
 
@@ -1770,17 +1767,25 @@ manière et sous la forme prescrites par l’Organe.
 4. a)
 
 Si une Partie qui fait une réserve en vertu du paragraphe 1 ne fournit pas:
-i) Le rapport mentionné à l’alinéa a du paragraphe 3 dans les six mois
-suivant la fin de l’année à laquelle ont trait les renseignements qu’il
+i) Le rapport mentionné à l’alinéa a du paragraphe 3 dans les six mois suivant la fin de l’année à laquelle ont trait les renseignements qu’il
 contient;
-ii) Les évaluations mentionnée à l’alinéa b du paragraphe 3 dans les trois
-mois suivant la date fixée à cet égard par l’Organe conformément au paragraphe 1 de l’article 12;
+
+29
+
+0.812.121.0
+
+Substances thérapeutiques. Matériel médical et de laboratoire
+
+ii)
+
+Les évaluations mentionnée à l’alinéa b du paragraphe 3 dans les trois
+mois suivant la date fixée à cet égard par l’Organe conformément au
+paragraphe 1 de l’article 12;
 iii) Les statistiques mentionnées à l’alinéa b du paragraphe 3 dans les trois
 mois suivant la date où elles doivent être fournies conformément au paragraphe 2 de l’article 20;
 l’Organe ou le Secrétaire général, selon le cas, adressera à la Partie en
 cause une notification indiquant son retard et lui demandera de fournir
 ces renseignements dans un délai de trois mois à compter de la réception de cette notification.
-
 b)
 
 Si une Partie ne se conforme pas, dans le délai indiqué ci-dessus, à la demande de l’Organe ou du Secrétaire général, la réserve en question faite en
@@ -1788,21 +1793,15 @@ vertu du paragraphe 1 cessera d’avoir effet.
 
 5. L’Etat qui aura fait des réserves pourra à tout moment et par voie de notification
 écrite retirer tout ou partie de ses réserves.
-29
-
-0.812.121.0
-
 Art. 50
-
-Substances thérapeutiques. Matériel médical et de laboratoire
 
 Autres réserves
 
 1. Aucune réserve n’est autorisée en dehors des réserves faites conformément à
 l’article 49 ou aux paragraphes suivants.
 2. Tout Etat peut, au moment de la signature, de la ratification ou de l’adhésion,
-faire des réserves sur les dispositions suivantes de la présente Convention: paragraphes 2 et 3 de l’article 12; paragraphe 2 de l’article 13; paragraphes 1 et 2 de
-l’article 14; alinéa b du paragraphe 1 de l’article 31; et article 48.
+faire des réserves sur les dispositions suivantes de la présente Convention: paragraphes 2 et 3 de l’article 12; paragraphe 2 de l’article 13; paragraphes 1 et 2 de l’article
+14; alinéa b du paragraphe 1 de l’article 31; et article 48.
 3. Tout Etat qui désire devenir Partie à la Convention mais qui veut être autorisé à
 faire des réserves autres que celles qui sont énumérées au paragraphe 2 du présent
 article ou à l’article 49 peut aviser le Secrétaire général de cette intention. A moins
@@ -1818,7 +1817,11 @@ Art. 51
 
 Notification
 
-Le Secrétaire général notifiera à tous les Etats mentionnés au paragraphe 1 de l’article 40:
+Le Secrétaire général notifiera à tous les Etats mentionnés au paragraphe 1 de
+l’article 40:
+
+30
+
 a)
 
 Les signatures, ratifications ou adhésions conformément à l’article 40;
@@ -1827,6 +1830,10 @@ b)
 
 La date à laquelle la présente Convention entrera en vigueur conformément à
 l’article 41;
+
+Stupéfiants – Conv.
+
+0.812.121.0
 
 c)
 
@@ -1837,23 +1844,20 @@ d)
 Les déclarations et notifications conformément aux articles 42, 43, 47, 49 et
 50.
 
-En foi de quoi les soussignés, dûment autorisés, ont signé la présente Convention au
+En foi de quoi, les soussignés, dûment autorisés, ont signé la présente Convention au
 nom de leurs gouvernements respectifs.
 Fait à New York, le trente mars mil neuf cent soixante et un, en un seul exemplaire
 qui sera conservé dans les archives de l’Organisation des Nations Unies et dont les
 copies certifiées conformes seront envoyées à tous les Etats Membres de l’Organisation des Nations Unies et aux autres Etats visés au paragraphe 1 de l’article 40.
 (Suivent les signatures)
 
-30
-
-Stupéfiants – Conv.
-
-0.812.121.0
-
 Tableaux
 Les tableaux I–IV mentionnés dans la Convention peuvent être modifiés ou complétés par la Commission internationale des stupéfiants. Le texte des tableaux I–III
 valable au moment de l’entrée en vigueur de la Convention pour la Suisse figure
-dans l’ordonnance du Service fédéral de l’hygiène publique du 1er juillet 1970 concernant les stupéfiants et autres substances et préparations soumis au contrôle conformément à la loi fédérale sur les stupéfiants, celui du tableau IV a la teneur suivante:
+dans l’ordonnance du Service fédéral de l’hygiène publique du 1er juillet 1970
+concernant les stupéfiants et autres substances et préparations soumis au contrôle
+conformément à la loi fédérale sur les stupéfiants, celui du tableau IV a la teneur
+suivante:
 
 Liste des stupéfiants inclus dans le tableau IV
 Cannabis et résine de cannabis
@@ -1868,96 +1872,68 @@ Les sels des stupéfiants inscrits au présent tableau, dans tous les cas où ce
 
 Substances thérapeutiques. Matériel médical et de laboratoire
 
-Champ d’application de la convention le 18 décembre 2001
+Champ d’application de la convention le 15 mars 2004
 Etats parties
 
 Ratification
 Adhésion (A)
-Déclaration de succession (S)
+Déclaration de
+succession (S)
 
 Afghanistan
-19 mars
-16 novembre
 Afrique du Sud*
-7 avril
 Algérie*
 Allemagne
-3 décembre
-Antigua et Barbuda
-5 avril
+Antigua-et-Barbuda
 Arabie Saoudite
-21 avril
-10 octobre
 Argentine*
 Australie
-1er décembre
 Ile Christmas
-1er décembre
 Ile Norfolk
-1er décembre
 Iles Ashmore et Cartier
-1er décembre
 Iles Cocos
-1er décembre
 Territoire antarctique
 australien
-1er décembre
-Territoire de l'Ile de Heard et
-des Iles Mc Donald
-1er décembre
-1er février
+Territoire de l'Ile de Heard
+et des Iles Mc Donald
 Autriche*
 Azerbaïdjan
-11 janvier
 Bahamas
-13 août
-7 février
-Bahreïn*
-25 avril
 Bangladesh*
 Barbade
-21 juin
-20 février
 Bélarus*
 Belgique
-17 octobre
-Bolivie
-23 septembre
-Botswana
-27 décembre
-Brésil
-18 juin
-Brunéi
-25 novembre
-Bulgarie
-25 octobre
-Burkina Faso
-16 septembre
-Burundi
-18 février
 Bénin
-27 avril
+Botswana
+Brésil
+Brunéi
+Bulgarie
+Burkina Faso
 Cameroun
-15 janvier
 Canada
-11 octobre
-Cap-Vert
-24 mai
 Chili
-7 février
 Chine (Taiwan)
-12 mai
 Chine*
-Hong Kong
-6 juin
-Macao
-19 octobre
+Hong Kong a
+Macao b
 Chypre
-30 janvier
+Cité du Vatican
+Colombie
+Congo (Kinshasa)
+Corée (Sud)
 
-32
-
-Entrée en vigueur
+19 mars
+16 novembre
+7 avril
+3 décembre
+5 avril
+21 avril
+10 octobre
+1er décembre
+1er décembre
+1er décembre
+1er décembre
+1er décembre
 
 1963
 1971 A
@@ -1998,92 +1974,125 @@ Entrée en vigueur
 1967
 1967
 
+1er décembre
+
 1967 A
 
 31 décembre
 
 1967
 
+1er décembre
+1er février
+11 janvier
+13 août
+25 avril
+21 juin
+20 février
+17 octobre
+27 avril
+27 décembre
+18 juin
+25 novembre
+25 octobre
+16 septembre
+15 janvier
+11 octobre
+7 février
+12 mai
+23 août
+6 juin
+19 octobre
+30 janvier
+1er septembre
+3 mars
+19 novembre
+13 février
+
 1967 A
 1978 A
-1999
+1999 A
 1975 S
-1990 A
 1975 A
 1976 S
 1964
 1969
-1976 A
+1962
 1984 A
 1964
 1987 A
 1968
 1969 A
-1993 A
-1962
 1962 A
 1961
-1990 A
 1968
 1969
+1985
+1997
+1999
+1969 A
+1970
+1975 A
+1973
+1962
 
 31 décembre
 3 mars
 10 février
 10 juillet
-9 mars
 25 mai
 30 novembre
 13 décembre
 16 novembre
-23 octobre
+13 décembre
 26 janvier
 13 décembre
 25 décembre
 24 novembre
 16 octobre
-20 mars
 13 décembre
 13 décembre
-13 décembre
-23 juin
 8 mars
 11 juin
+22 septembre
+1er juillet
+20 décembre
+1er mars
+1er octobre
+2 avril
+19 décembre
+13 décembre
 
 1967
 1978
 1999
 1973
-1990
 1975
 1966
 1964
 1969
-1976
+1964
 1985
 1964
 1987
 1968
 1969
-1993
 1964
 1964
-1964
-1990
 1968
 1969
-
-1997
-1999
-1969 A
-
-1er juillet
-20 décembre
-1er mars
-
+1985
 1997
 1999
 1969
+1970
+1975
+1973
+1964
+
+32
+
+Entrée en vigueur
 
 0.812.121.0
 
@@ -2093,13 +2102,11 @@ Etats parties
 
 Ratification
 Adhésion (A)
-Déclaration de succession (S)
+Déclaration de
+succession (S)
 
 Entrée en vigueur
 
-Colombie
-Congo (Kinshasa)
-Corée (Sud)
 Costa Rica
 Côte d'Ivoire
 Croatie
@@ -2110,6 +2117,7 @@ Dominique
 Egypte*
 El Salvador
 Equateur
+Erythrée
 Espagne
 Etats-Unis
 Tous les territoires dont les
@@ -2128,6 +2136,7 @@ Grèce
 Guatemala
 Guinée
 Guinée-Bissau
+Guyana
 Haïti
 Honduras
 Hongrie*
@@ -2142,9 +2151,6 @@ Italie
 Jamaïque
 Japon
 
-3 mars
-19 novembre
-13 février
 7 mai
 10 juillet
 26 juillet
@@ -2155,12 +2161,10 @@ Japon
 20 juillet
 26 février
 14 janvier
+30 janvier
 1er mars
 25 mai
 
-1975 A
-1973
-1962
 1970
 1962 A
 1993 S
@@ -2171,12 +2175,10 @@ Japon
 1966
 1998
 1964 A
+2002 A
 1966
 1967 A
 
-2 avril
-19 décembre
-13 décembre
 6 juin
 13 décembre
 8 octobre
@@ -2187,12 +2189,10 @@ Japon
 19 août
 28 mars
 13 décembre
+1er mars
 31 mars
 24 juin
 
-1975
-1973
-1964
 1970
 1964
 1991
@@ -2203,6 +2203,7 @@ Japon
 1966
 1998
 1964
+2002
 1966
 1967
 
@@ -2238,6 +2239,7 @@ Japon
 1er décembre
 7 octobre
 27 octobre
+15 juillet
 29 janvier
 16 avril
 24 avril
@@ -2260,6 +2262,7 @@ Japon
 1967
 1968 A
 1995 A
+2002 A
 1973
 1973 A
 1964
@@ -2282,6 +2285,7 @@ Japon
 31 décembre
 6 novembre
 26 novembre
+14 août
 28 février
 16 mai
 13 décembre
@@ -2304,6 +2308,7 @@ Japon
 1967
 1968
 1995
+2002
 1973
 1973
 1964
@@ -2317,6 +2322,7 @@ Japon
 1975
 1964
 1964
+
 33
 
 0.812.121.0
@@ -2327,7 +2333,8 @@ Etats parties
 
 Ratification
 Adhésion (A)
-Déclaration de succession (S)
+Déclaration de
+succession (S)
 
 Jordanie
 Kazakhstan
@@ -2348,11 +2355,9 @@ Madagascar
 Malaisie
 Malawi
 Mali
-Malte
 Maroc
 Marshall, Iles
 Maurice
-Mauritanie
 Mexique
 Micronésie
 Moldova
@@ -2360,7 +2365,6 @@ Monaco
 Mongolie
 Mozambique
 Myanmar*
-Népal*
 Nicaragua
 Niger
 Nigéria
@@ -2371,8 +2375,10 @@ Nioué
 Tokelau
 Oman
 Ouganda
-Ouzbékistan
 Pakistan*
+Panama
+Papouasie-Nouvelle-Guinée*
+Paraguay
 
 15 novembre
 29 avril
@@ -2393,11 +2399,9 @@ Pakistan*
 11 juillet
 8 juin
 15 décembre
-22 février
 4 décembre
 9 août
 18 juillet
-24 octobre
 18 avril
 29 avril
 15 février
@@ -2405,7 +2409,6 @@ Pakistan*
 6 mai
 8 juin
 29 juillet
-29 juin
 21 juin
 18 avril
 6 juin
@@ -2416,8 +2419,10 @@ Pakistan*
 26 mars
 24 juillet
 15 avril
-24 août
 9 juillet
+4 décembre
+28 octobre
+3 février
 
 34
 
@@ -2442,11 +2447,9 @@ Entrée en vigueur
 1967 A
 1965 A
 1964 A
-1990 A
 1961 A
 1991 A
 1969 S
-1989 A
 1967
 1991 A
 1995 A
@@ -2454,7 +2457,6 @@ Entrée en vigueur
 1991 A
 1998 A
 1963
-1987 A
 1973
 1963 A
 1969
@@ -2465,8 +2467,10 @@ Entrée en vigueur
 1963 A
 1987 A
 1988 A
-1995 A
 1965
+1963
+1980 S
+1972
 
 13 décembre
 29 mai
@@ -2487,11 +2491,9 @@ Entrée en vigueur
 10 août
 8 juillet
 14 janvier
-24 mars
 13 décembre
 8 septembre
 12 mars
-23 novembre
 18 mai
 29 mai
 17 mars
@@ -2499,7 +2501,6 @@ Entrée en vigueur
 5 juin
 8 juillet
 13 décembre
-29 juillet
 21 juillet
 13 décembre
 6 juillet
@@ -2510,8 +2511,10 @@ Entrée en vigueur
 13 décembre
 23 août
 15 mai
-23 septembre
 8 août
+13 décembre
+16 septembre
+4 mars
 
 1964
 1997
@@ -2532,11 +2535,9 @@ Entrée en vigueur
 1967
 1965
 1965
-1990
 1964
 1991
 1968
-1989
 1967
 1991
 1995
@@ -2544,7 +2545,6 @@ Entrée en vigueur
 1991
 1998
 1964
-1987
 1973
 1964
 1969
@@ -2555,8 +2555,10 @@ Entrée en vigueur
 1964
 1987
 1988
-1995
 1965
+1964
+1975
+1972
 
 0.812.121.0
 
@@ -2566,79 +2568,98 @@ Etats parties
 
 Ratification
 Adhésion (A)
-Déclaration de succession (S)
+Déclaration de
+succession (S)
+
+Pays-Bas*
+16 juillet
+Antilles néerlandaises
+16 juillet
+Arubac
+24 décembre
+Pérou
+22 juillet
+Philippines
+2 octobre
+Pologne*
+16 mars
+Portugal
+30 décembre
+République dominicaine
+26 septembre
+République tchèque*
+30 décembre
+Roumanie*
+14 janvier
+Royaume-Uni
+2 septembre
+Anguilla
+26 janvier
+Bermudes
+26 janvier
+Gibraltar
+26 janvier
+Guyane britannique
+26 janvier
+Honduras britannique
+26 janvier
+Ile de Man
+24 juin
+Iles Cayman
+26 janvier
+Iles Falkland
+26 janvier
+Iles Gilbert et Ellice (Tuvalu)26 janvier
+Iles Turques et Caïques
+26 janvier
+Iles Vierges britanniques
+26 janvier
+Iles de la Manche
+24 juin
+Montserrat
+26 janvier
+Sainte-Hélène
+26 janvier
+Russie*
+20 février
+Saint-Kitts-et-Nevis
+9 mai
+Saint-Marin
+10 octobre
+Saint-Vincent-et-les Grenadines 3 décembre
+Sainte-Lucie
+5 juillet
+Salomon, Iles
+17 mars
+Sao Tomé-et-Principe
+20 juin
+Sénégal
+24 janvier
+Serbie-et-Monténégro
+12 mars S
+Seychelles
+27 février
+Singapour
+15 mars
+Slovaquie*
+28 mai
+Somalie
+9 juin
+Soudan
+24 avril
+Sri Lanka*
+11 juillet
+Suède
+18 décembre
+Suisse*
+23 janvier
+Suriname
+29 mars
+Syrie
+22 août
 
 Entrée en vigueur
 
-Panama
-Papouasie-Nouvelle-Guinée*
-Paraguay
-Pays-Bas*
-Antilles néerlandaises
-Aruba
-Pérou
-Philippines
-Pologne*
-Portugal
-Roumanie*
-Royaume-Uni
-Anguilla
-Bermudes
-Gibraltar
-Guyane britannique
-Honduras britannique
-Ile de Man
-Iles Cayman
-Iles Falkland
-Iles Gilbert et Ellice
-(Tuvalu)
-Iles Turques et Caïques
-Iles Vierges britanniques
-Iles de la Manche
-Montserrat
-Sainte-Hélène
-République dominicaine
-Russie*
-Saint-Kitts-et-Nevis
-Saint-Marin
-Saint-Siège
-Saint-Vincent-et-les
-Grenadines
-Sainte-Lucie
-Salomon, Iles
-Sao Tomé-et-Principe
-Sénégal
-Seychelles
-Sierra Leone
-Singapour
-Slovaquie*
-Slovénie
-Somalie
-
-4 décembre
-28 octobre
-3 février
-16 juillet
-16 juillet
-24 décembre
-22 juillet
-2 octobre
-16 mars
-30 décembre
-14 janvier
-2 septembre
-26 janvier
-26 janvier
-26 janvier
-26 janvier
-26 janvier
-24 juin
-26 janvier
-26 janvier
-
-1963
-1980 S
-1972
 1965
 1965 A
 1985
@@ -2646,6 +2667,8 @@ Somalie
 1967
 1966
 1971
+1972 A
+1993 S
 1974 A
 1964
 1965 A
@@ -2656,10 +2679,32 @@ Somalie
 1977 A
 1965 A
 1965 A
+1965 A
+1965 A
+1965 A
+1977 A
+1965 A
+1965 A
+1964
+1994 A
+2000 A
+2001 S
+1991 S
+1982 S
+1996 A
+1964 A
+2001
+1992 A
+1973 A
+1993 S
+1988 A
+1974 A
+1963 A
+1964
+1970
+1990 S
+1962 A
 
-13 décembre
-16 septembre
-4 mars
 15 août
 15 août
 1er janvier
@@ -2667,6 +2712,8 @@ Somalie
 1er novembre
 15 avril
 29 janvier
+26 octobre
+1er janvier
 13 février
 13 décembre
 26 janvier
@@ -2677,10 +2724,32 @@ Somalie
 24 juin
 26 janvier
 26 janvier
+26 janvier
+26 janvier
+26 janvier
+24 juin
+26 janvier
+26 janvier
+13 décembre
+8 juin
+9 novembre
+27 octobre
+22 février
+7 juillet
+20 juillet
+13 décembre
+27 avril
+28 mars
+14 avril
+1er janvier
+9 juillet
+24 mai
+13 décembre
+17 janvier
+22 février
+25 novembre
+13 décembre
 
-1964
-1975
-1972
 1965
 1965
 1986
@@ -2688,6 +2757,8 @@ Somalie
 1967
 1966
 1972
+1972
+1993
 1974
 1964
 1965
@@ -2698,102 +2769,31 @@ Somalie
 1977
 1965
 1965
-
-26 janvier
-26 janvier
-26 janvier
-24 juin
-26 janvier
-26 janvier
-26 septembre
-20 février
-9 mai
-10 octobre
-1er septembre
-
-1965 A
-1965 A
-1965 A
-1977 A
-1965 A
-1965 A
-1972 A
-1964
-1994 A
-2000 A
-1970
-
-26 janvier
-26 janvier
-26 janvier
-24 juin
-26 janvier
-26 janvier
-26 octobre
-13 décembre
-8 juin
-9 novembre
-1er octobre
-
 1965
 1965
 1965
 1977
 1965
 1965
-1972
 1964
 1994
 2000
-1970
-
-3 décembre
-5 juillet
-17 mars
-20 juin
-24 janvier
-27 février
-6 juin
-15 mars
-28 mai
-6 juillet
-9 juin
-
-2001
-1991 S
-1982 S
-1996 A
-1964 A
-1992 A
-1994 A
-1973 A
-1993 S
-1992 S
-1988 A
-
-27 octobre
-22 février
-7 juillet
-20 juillet
-13 décembre
-28 mars
-6 juillet
-14 avril
-1er janvier
-25 juin
-9 juillet
-
 1979
 1979
 1978
 1996
 1964
 1992
-1994
+1992
 1973
 1993
-1991
 1988
+1974
+1964
+1965
+1970
+1975
+1964
 35
 
 0.812.121.0
@@ -2804,16 +2804,10 @@ Etats parties
 
 Ratification
 Adhésion (A)
-Déclaration de succession (S)
+Déclaration de
+succession (S)
 
-Soudan
-Sri Lanka*
-Suède
-Suisse*
-Suriname
-Syrie
 Tchad
-République tchèque*
 Thaïlande
 Togo
 Tonga
@@ -2822,20 +2816,11 @@ Tunisie
 Turkménistan
 Turquie
 Ukraine*
-Uruguay
 Venezuela
-Yougoslavie
 Zambie
 Zimbabwe
 
-24 avril
-11 juillet
-18 décembre
-23 janvier
-29 mars
-22 août
 29 janvier
-30 décembre
 31 octobre
 6 mai
 5 septembre
@@ -2844,24 +2829,13 @@ Zimbabwe
 21 février
 23 mai
 15 avril
-31 octobre
 14 février
-12 mars
 12 août
 1er décembre
 
-*
-
 Entrée en vigueur
 
-1974 A
-1963 A
-1964
-1970
-1990 S
-1962 A
 1963
-1993 S
 1961
 1963 A
 1973 S
@@ -2870,20 +2844,11 @@ Entrée en vigueur
 1996 A
 1967 A
 1964
-1975 A
 1969
-2001 S
 1965 A
 1998 S
 
-24 mai
 13 décembre
-17 janvier
-22 février
-25 novembre
-13 décembre
-13 décembre
-1er janvier
 13 décembre
 13 décembre
 4 juin
@@ -2892,20 +2857,11 @@ Entrée en vigueur
 22 mars
 22 juin
 13 décembre
-30 novembre
 16 mars
-27 avril
 11 septembre
 18 avril
 
-1974
 1964
-1965
-1970
-1975
-1964
-1964
-1993
 1964
 1964
 1970
@@ -2914,226 +2870,38 @@ Entrée en vigueur
 1996
 1967
 1964
-1975
 1969
-1992
 1965
 1980
 
-Réserves et déclarations, voir ci-après.
+*
 
-Réserves et déclarations
-Afrique du Sud
-L’instrument d’adhésion contient la réserve suivante: …compte tenu de la réserve à
-l’article 48 de la convention prévue par l’article 50, paragraphe 2.
-Algérie
-La République algérienne démocratique et populaire ne se considère pas comme liée
-par les dispositions de l’article 48, paragraphe 2, qui prévoient le renvoi obligatoire
-de tout différend à la Cour internationale de Justice.
-La République algérienne démocratique et populaire déclare que pour qu’un différend soit soumis à la Cour internationale de Justice, l’accord de toutes les parties en
-cause sera dans chaque cas nécessaire.
-Argentine
-Réserve au paragraphe 2 de l’article 48: La République Argentine ne reconnaît pas
-la juridiction obligatoire de la Cour internationale de Justice.
+Réserves et déclarations, voir ci-après.
+Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO.
+Les textes en français et en anglais pourront être consultés à l’adresse du Site Internet des
+Nations Unies: http://untreaty.un.org ou obtenus à la Direction du droit international public
+(DDIP), Section des traités internationaux, 3003 Berne.
+a Jusqu’au 30 juin 1997, la convention était applicable à Hong Kong sur la base d’une
+déclaration territoriale du Royaume- Uni. A partir du 1er juillet 1997, Hong Kong est
+devenue une Région administrative spéciale (RAS) de la République populaire de Chine.
+En vertu de la déclaration chinoise du 6 juin 1997, la convention est également applicable à
+la RAS Hong Kong à partir du 1er juillet 1997.
+b Jusqu’au 19 déc. 1999, la convention était applicable à Macao sur la base d’une déclaration
+d’extension territoriale du Portugal. A partir du 20 déc. 1999, Macao est devenue une
+Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la
+déclaration chinoise du 19 oct. 1999, la convention est également applicable à la RAS
+Macao à partir du 20 déc. 1999.
+c Au 1er janv. 1986 l’île d’Aruba, qui faisait partie des Antilles néerlandaises, a accédé
+à l’autonomie interne au sein du Royaume des Pays-Bas. Ce changement n’affecte que le
+fonctionnement des relations constitutionnelles internes au sein du Royaume.
+
+Réserve et déclaration
+Suisse
+La Suisse maintient en vigueur l’art. 9 de la convention pour la répression du trafic
+illicite des drogues nuisibles, signée à Genève le 26 juin 19367.
+
+7
 
 36
-
-Stupéfiants – Conv.
-
-0.812.121.0
-
-Autriche
-La République d’Autriche interprète l’article 36, 1er alinéa, comme suit:
-L’obligation de la Partie contenue dans cette disposition peut être également exécutée par des règlements administratifs prévoyant une sanction adéquate pour les infractions y énumérées.
-Bahreïn
-Bahreïn a formulé une réserve à l’égard de l’article 48, paragraphe 2.
-Bangladesh
-L’instrument d’adhésion contient les réserves mentionnées aux alinéas a, d et e du
-paragraphe 1 de l’article 49 de la convention et en vertu desquelles le Gouvernement
-du Bangladesh peut se réserver le droit d’autoriser temporairement dans son territoire:
-a)
-
-l’usage de l’opium à des fins quasi médicales;
-
-d)
-
-l’usage du cannabis, de la résine de cannabis, d’extraits et teintures de cannabis à des fins non médicales; et
-
-e)
-
-la production, la fabrication et le commerce des stupéfiants visés aux alinéas
-a et d aux fins mentionnées dans lesdits alinéas.
-
-Bélarus
-Le Bélarus ne se considère pas comme lié par les dispositions des paragraphes 2 et 3
-de l’article 12, du paragraphe 2 de l’article 13, des paragraphes 1 et 2 de l’article 14
-et du paragraphe 1, b, de l’article 31, dans la mesure où elles concernent des Etats
-qui sont privés de la possibilité de devenir parties à la convention aux termes de son
-article 40.
-Chine
-Même réserve que Bahreïn.
-Jusqu’au 30 juin 1997, la convention était applicable à Hong Kong sur la base d’une
-déclaration territoriale du Royaume- Uni. A partir du 1er juillet 1997, Hong Kong est
-devenue une Région administrative spéciale (RAS) de la République populaire de
-Chine. En vertu de la déclaration chinoise du 6 juin 1997, la convention est également applicable à la RAS Hong Kong à partir du 1er juillet 1997.
-Jusqu’au 19 décembre 1999, la convention était applicable à Macao sur la base
-d’une déclaration d’extension territoriale du Portugal. A partir du 20 décembre
-1999, Macao est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 19 octobre 1999, la
-convention est également applicable à la RAS Macao à partir du 20 décembre 1999.
-Egypte
-Il est entendu que la ratification de la République Arabe Unie de la présente convention ne signifie en aucune façon qu’elle reconnaisse Israël. En outre, aucune relation conventionnelle ne sera établie entra la République Arabe Unie et Israël.
-37
-
-0.812.121.0
-
-Substances thérapeutiques. Matériel médical et de laboratoire
-
-France
-Le Gouvernement de la République française déclare adhérer à la convention en se
-réservant la possibilité prévue par l’article 44, alinéa 2, in fine de maintenir en vigueur l’article 9 de la convention pour la répression du trafic illicite des drogues
-nuisibles, signée à Genève le 26 juin 193639.
-Hongrie
-Même réserve que celle du Bélarus.
-Inde
-Sous les réserves mentionnées aux alinéas a, b, d et e du paragraphe 1 de l’article 49
-de la convention et en vertu desquelles le Gouvernement indien peut se réserver le
-droit d’autoriser temporairement dans l’un de ses territoires:
-a)
-
-l’usage de l’opium à des fins quasi médicales;
-
-b)
-
-l’usage de l’opium à fumer;
-
-d)
-
-l’usage du cannabis, de la résine de cannabis, d’extraits et teintures de cannabis à des fins non médicales; et
-
-e)
-
-la production, la fabrication et le commerce des stupéfiants visés aux alinéas
-a, b et d aux fins mentionnées dans lesdits alinéas.
-
-Le Gouvernement indien ne reconnaissant pas les autorités de la Chine nationaliste
-comme le Gouvernement légitime de la Chine, il ne peut considérer la signature de
-ladite convention par un représentant de la Chine nationaliste comme étant une signature valable au nom de la Chine.
-Indonésie
-En ce qui concerne le paragraphe 2 de l’article 48, le Gouvernement indonésien ne
-se considère pas comme lié par les dispositions de ce paragraphe qui prévoient le
-renvoi obligatoire à la Cour internationale de Justice de tout différend qui ne pourra
-être réglé conformément aux dispositions du paragraphe 1. Le Gouvernement indonésien estime que pour qu’un différend soit soumis pour décision à la Cour internationale de Justice, il faudra obtenir dans chaque cas l’accord de toutes les parties au
-différend.
-Liechtenstein
-La Principauté de Liechtenstein maintient en vigueur l’article 9 de la Convention
-pour la répression du trafic illicite des drogues nuisibles, signée à Genève le 26 juin
-193640.
-
-39
-40
-
-38
-
-RS 0.812.121.6
-RS 0.812.121.6
-
-Stupéfiants – Conv.
-
-0.812.121.0
-
-Myanmar
-Je signe la présente convention unique étant entendu que l’Etat chan est autorisé à se
-réserver le droit:
-1.
-
-de permettre aux toxicomanes de l’Etat chan de fumer l’opium pendant une
-période transitoire de vingt ans à compter de la date d’entrée en vigueur de
-la présente convention;
-
-2.
-
-de produire et de fabriquer de l’opium à cet effet;
-
-3.
-
-de fournir la liste des fumeurs d’opium de l’Etat chan lorsque le Gouvernement de cet Etat aura fini de dresser cette liste, le 31 décembre 1963.
-
-Népal
-Le Gouvernement népalais se réserve le droit, conformément à l’article 49, paragraphe 1, de la convention, d’autoriser temporairement sur son territoire:
-i)
-
-l’usage de l’opium à des fins quasi médicales;
-
-ii)
-
-l’usage du cannabis, de la résine de cannabis, d’extraits et teintures de cannabis à des fins non médicales; et
-
-iii) la production, la fabrication et le commerce des stupéfiants visés aux alinéas
-i) et ii) ci-dessus.
-Pakistan
-Le Gouvernement de la République islamique du Pakistan autorisera temporairement dans l’un de ses territoires:
-i)
-
-l’usage de l’opium à des fins quasi médicales;
-
-ii)
-
-l’usage du cannabis, de la résine de cannabis, d’extraits et teintures de cannabis à des fins non médicales; et
-
-iii) la production, la fabrication et le commerce des stupéfiants visés aux alinéas
-i) et ii) ci-dessus.
-Papouasie-Nouvelle-Guinée
-Conformément à l’article 50, paragraphe 2, le Gouvernement de la Papouasie-Nouvelle-Guinée émet une réserve à l’égard de l’article 48, paragraphe 2, qui prévoit le
-renvoi d’un différend à la Cour internationale de Justice.
-Pays-Bas
-Eu égard à l’égalité qui existe du point de vue du droit public entre les Pays-Bas et
-les Antilles néerlandaises, le terme «non métropolitains» mentionné dans l’article 42
-de la présente convention perd son sens initial en ce qui concerne les Antilles néerlandaises et sera en conséquence considéré comme signifiant «non européens».
-Au 1er janvier 1986 l’île d’Aruba, qui faisait partie des Antilles néerlandaises, a accédé à l’autonomie interne au sein du Royaume des Pays-Bas. Ce changement
-n’affecte que le fonctionnement des relations constitutionnelles internes au sein du
-Royaume.
-
-39
-
-0.812.121.0
-
-Substances thérapeutiques. Matériel médical et de laboratoire
-
-Pologne
-Même réserve que celle du Bélarus.
-République tchèque
-Même réserve que celle du Bélarus.
-Roumanie
-a)
-
-La République socialiste de Roumanie déclare qu’elle ne se considère pas
-comme liée par les dispositions du paragraphe 2 de l’article 48, en vertu
-desquelles les différends entre deux ou plusieurs Parties contractantes touchant l’interprétation ou l’application de la convention, qui n’auront pas été
-réglés par voie de négociation ou par un autre moyen de règlement, seront
-portés, à la requête de l’une des Parties contractantes intéressée, devant la
-Cour internationale de Justice.
-La République socialiste de Roumanie considère que de pareils différends
-seront soumis à la Cour internationale de Justice seulement avec le consentement de toutes les parties en litige, pour chaque cas particulier.
-
-b)
-
-Même réserve que celle de Bélarus.
-
-Russie
-Même réserve que celle du Bélarus.
-Slovaquie
-Même réserve que celle du Bélarus.
-Sri Lanka
-Le Gouvernement ceylanais a notifié au Secrétaire général qu’en ce qui concerne
-l’article 17 de la convention, l’administration existante serait maintenue afin d’assurer l’application des dispositions de la convention et qu’il ne sera pas créé une «administration générale» à cet effet.
-Le Gouvernement ceylanais a ajouté que cette déclaration ne devait pas être considérée comme une réserve.
-Suisse
-La Suisse maintient en vigueur l’article 9 de la convention pour la répression du trafic illicite des drogues nuisibles, signée à Genève le 26 juin 193641.
-Ukraine
-Même réserve que celle du Bélarus.
-
-41
-
-40
 
 RS 0.812.121.6
