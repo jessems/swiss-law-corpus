@@ -4,8 +4,8 @@ sr: "0.747.305.91"
 eli: "https://fedlex.data.admin.ch/eli/cc/1958/983_1025_1031"
 title: "Convention du 6 mars 1948 portant création de l'organisation maritime internationale (avec annexes)"
 lang: "fr"
-version: "2002-11-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/983_1025_1031/20021107/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1958-983_1025_1031-20021107-fr-pdf-a.pdf"
+version: "2003-08-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/983_1025_1031/20030827/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1958-983_1025_1031-20030827-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Conclue à Genève le 6 mars 1948
 Approuvée par l’Assemblée fédérale le 6 juin 19552
 Entrée en vigueur le 17 mars 1958
 
-(Etat le 6 juillet 2004)
+(Etat le 7 octobre 2003)
 
 Les états parties à la présente convention
 décident de créer l’Organisation maritime internationale3 (ci-après dénommée «Organisation»)
@@ -72,7 +72,8 @@ sur le milieu marin dont elle pourra être saisie par tout organisme ou toute
 institution spécialisée des Nations Unies;
 e)
 
-de permettre l’échange de renseignements entre Gouvernements sur les questions étudiées par l’Organisation.
+de permettre l’échange de renseignements entre Gouvernements sur les
+questions étudiées par l’Organisation.
 
 Partie II
 Fonctions
@@ -125,12 +126,11 @@ Organisation maritime internationale – Conv.
 0.747.305.91
 
 Art. 3
-Pour les questions qu’elle estime susceptibles de règlement par les méthodes commerciales habituelles en matière de transports maritimes internationaux,
-l’Organisation recommande ce mode de règlement. Si elle est d’avis qu’une question
-concernant les pratiques restrictives déloyales des entreprises de navigation maritime
-n’est pas susceptible de règlement par les méthodes commerciales habituelles en
-matière de transports maritimes internationaux ou si, à l’épreuve, il n’a pas été possible de la résoudre par ces méthodes, l’Organisation, sous réserve que la question
-ait d’abord fait l’objet de négociations directes entre les membres intéressés, examine la question, à la demande de l’un d’entre eux.
+Pour les questions qu’elle estime susceptibles de règlement par les méthodes commerciales habituelles en matière de transports maritimes internationaux, l'Organisation recommande ce mode de règlement. Si elle est d’avis qu’une question concernant les pratiques restrictives déloyales des entreprises de navigation maritime n’est
+pas susceptible de règlement par les méthodes commerciales habituelles en matière
+de transports maritimes internationaux ou si, à l’épreuve, il n’a pas été possible de la
+résoudre par ces méthodes, l’Organisation, sous réserve que la question ait d’abord
+fait l’objet de négociations directes entre les membres intéressés, examine la question, à la demande de l’un d’entre eux.
 
 Partie III
 Membres
@@ -138,7 +138,8 @@ Art. 4
 Tous les Etats peuvent devenir membres de l’Organisation aux conditions prévues à
 la Partie III.
 Art. 5
-Les Membres des Nations Unies peuvent devenir membres de l’Organisation en adhérant à la Convention conformément aux dispositions de l’art. 71.
+Les Membres des Nations Unies peuvent devenir membres de l’Organisation en
+adhérant à la Convention conformément aux dispositions de l’art. 71.
 Art. 6
 Les Etats non membres des Nations Unies qui ont été invités à envoyer des représentants à la Conférence maritime des Nations Unies convoquée à Genève le 19 février 1948 peuvent devenir membres en adhérant à la Convention conformément aux
 dispositions de l’art. 71.
@@ -191,9 +192,11 @@ soixante jours également.
 
 4
 
-Nouvelle teneur selon la Résolution de l’Assemblée de l’OMCI du 17 oct. 1974, approuvée par l’Ass. féd. le 24 sept. 1975 et en vigueur pour la Suisse depuis le
+Nouvelle teneur selon la Résolution de l’Assemblée de l’OMCI du 17 oct. 1974,
+approuvée par l’Ass. féd. le 24 sept. 1975 et en vigueur pour la Suisse depuis le
 1er avril 1978 (RO 1978 365, 1977 1074 art. 1er let. d; FF 1975 I 937).
-Nouvelle teneur adaptée par l’Assemblée générale de l’OMCI du 17 nov. 1977, approuvée par l’Ass. féd. le 9 déc. 1980 et en vigueur pour la Suisse depuis le
+Nouvelle teneur adaptée par l’Assemblée générale de l’OMCI du 17 nov. 1977,
+approuvée par l’Ass. féd. le 9 déc. 1980 et en vigueur pour la Suisse depuis le
 10 nov. 1984 (RO 1984 1268, 1982 670; FF 1980 II 721).
 
 Organisation maritime internationale – Conv.
@@ -268,7 +271,8 @@ l)
 
 décider de réunir une conférence internationale ou de suivre toute autre procédure appropriée pour l’adoption des conventions internationales ou des
 amendements à des conventions internationales élaborés par le Comité de la
-Nouvelle teneur adaptée par l’Assemblée générale de l’OMCI du 17 nov. 1977, approuvée par l’Ass. féd. le 9 déc. 1980 et en vigueur pour la Suisse depuis le
+Nouvelle teneur adaptée par l’Assemblée générale de l’OMCI du 17 nov. 1977,
+approuvée par l’Ass. féd. le 9 déc. 1980 et en vigueur pour la Suisse depuis le
 10 nov. 1984 (RO 1984 1268, 1982 670; FF 1980 II 721).
 
 5
@@ -286,36 +290,37 @@ recommandations, prévue à l’al. j) du présent article, ne doit pas être d�
 Partie VI
 Le Conseil
 Art. 1610
-Le Conseil se compose de quarante membres élus par l’Assemblée.
+Le Conseil se compose de trente-deux membres élus par l’Assemblée.
 Art. 1711
-En élisant les Membres du Conseil, l’Assemblée observe les principes suivants:
+En élisant les membres du Conseil, l’Assemblée observe les principes suivants:
 a)
 
-dix sont des Etats qui sont le plus intéressés à fournir des services internationaux de navigation maritime;
+huit sont des Etats qui sont le plus intéressés à fournir des services internationaux de navigation maritime;
 
 b)
 
-dix sont d’autres Etats qui sont le plus intéressés dans le commerce international maritime;
+huit sont d’autres Etats qui sont le plus intéressés dans le commerce international maritime;
 
 c)
 
-vingt sont des Etats qui n’ont pas été élus au titre des al. a) ou b) ci-dessus,
-qui ont des intérêts particuliers dans le transport maritime ou la navigation et
-dont l’élection garantit que toutes les grandes régions géographiques du
-monde sont représentées au Conseil.
+seize sont des Etats qui n’ont pas été élus au titre des alinéas a ou b ci-dessus, qui ont des intérêts particuliers dans le transport maritime ou la navigation et dont l’élection garantit que toutes les grandes régions géographiques
+du monde sont représentées au Conseil.
 
 Art. 18
 Les Membres représentés au Conseil, en vertu de l’art. 16, restent en fonction jusqu’à la clôture de la session ordinaire suivante de l’Assemblée. Les membres sortants sont rééligibles.
 
 10
+
 11
 
 6
 
-Nouvelle teneur selon le ch. I des Amendements de l'Assemblée de l'Organisation du
-4 nov. 1993, en vigueur depuis le 7 nov. 2002 (RO 2004 3291).
-Nouvelle teneur selon le ch. I des Amendements de l'Assemblée de l'Organisation du
-4 nov. 1993, en vigueur depuis le 7 nov. 2002 (RO 2004 3291).
+Nouvelle teneur selon la Résolution de l’Assemblée générale de l’OMCI du 15 nov. 1979,
+approuvée par l’Ass. féd. le 9 déc.1980 et en vigueur pour la Suisse depuis le
+10 nov. 1984 (RO 1984 1276,1982 670; FF 1980 II 721).
+Nouvelle teneur selon la Résolution de l’Assemblée générale de l’OMCI du 15 nov. 1979,
+approuvée par l’Ass. féd. le 9 déc. 1980 et en vigueur pour la Suisse depuis le
+10 nov. 1984 (RO 1984 1276, 1982 670; FF 1980 II 721).
 
 Organisation maritime internationale – Conv.
 
@@ -323,7 +328,7 @@ Organisation maritime internationale – Conv.
 
 Art. 1912
 a) Le Conseil nomme son président et adopte son règlement intérieur, sauf dispositions contraires de la présente Convention.
-b) Vingt-six Membres du Conseil constituent le quorum. 13
+b) Vingt et un Membres du Conseil constituent le quorum.
 c) Le Conseil se réunit, après préavis d’un mois, sur convocation de son président
 ou à la demande d’au moins quatre de ses membres, aussi souvent qu’il peut être
 nécessaire à la bonne exécution de sa mission. Il se réunit à tout endroit qu’il juge
@@ -331,7 +336,7 @@ approprié.
 Art. 20
 Le Conseil, s’il examine une question qui intéresse particulièrement un membre de
 l’organisation, invite celui-ci à participer sans droit de vote, à ses délibérations.
-Art. 2114
+Art. 2113
 a) Le Conseil examine le projet de programme de travail et les prévisions budgétaires préparés par le Secrétaire général à la lumière des propositions du Comité de la
 sécurité maritime, du Comité juridique, du Comité de la protection du milieu marin,
 du Comité de la coopération technique et d’autres organes de l’Organisation et il en
@@ -345,17 +350,19 @@ Membres, pour information, en les accompagnant de ses observations et de ses rec
 c) Le Conseil n’examine les questions relevant des art. 28, 33, 38 et 43 qu’après
 avoir consulté le Comité de la sécurité maritime, le Comité juridique, le Comité de la
 protection du milieu marin ou le Comité de la coopération technique suivant le cas.
-
+Art. 22
+Le Conseil, avec l’approbation de l’Assemblée nomme le Secrétaire général. Le
+Conseil prend toutes dispositions utiles en vue de recruter le personnel nécessaire. Il
+fixe les conditions d’emploi du Secrétaire général et du personnel en s’inspirant le
+plus possible des dispositions prises par l’Organisation des Nations Unies et par ses
+institutions spécialisées.
 12
 
 13
-14
 
 Nouvelle teneur selon la Résolution de l’Assemblée générale de l’OMCI du 15 nov. 1979,
 approuvée par l’Ass. féd. Le 9 déc. 1980 et en vigueur pour la Suisse depuis le
 10 nov. 1984 (RO 1984 1276, 1982 670; FF 1980 II 721).
-Nouvelle teneur selon le ch. I des Amendements de l'Assemblée de l'Organisation du
-4 nov. 1993, en vigueur depuis le 7 nov. 2002 (RO 2004 3291).
 Nouvelle teneur selon la Résolution de l’Assemblée générale de l’OMCI du 17 nov. 1977,
 approuvée par l’Ass. féd. le 9 déc. 1980 et en vigueur pour la Suisse depuis le
 10 nov. 1984 (RO 1984 1268, 1982 670; FF 1980 II 721).
@@ -366,37 +373,31 @@ approuvée par l’Ass. féd. le 9 déc. 1980 et en vigueur pour la Suisse depui
 
 Navigation
 
-Art. 22
-Le Conseil, avec l’approbation de l’Assemblée nomme le Secrétaire général. Le
-Conseil prend toutes dispositions utiles en vue de recruter le personnel nécessaire. Il
-fixe les conditions d’emploi du Secrétaire général et du personnel en s’inspirant le
-plus possible des dispositions prises par l’Organisation des Nations Unies et par ses
-institutions spécialisées.
-Art. 2315
+Art. 2314
 A chaque session ordinaire, le Conseil fait rapport à l’Assemblée sur les travaux accomplis par l’Organisation depuis la précédente session ordinaire.
-Art. 2416
+Art. 2415
 Le Conseil soumet à l’Assemblée les comptes de l’Organisation, accompagnés de
 ses observations et de ses recommandations.
-Art. 2517
+Art. 2516
 a) Le Conseil peut conclure des accords ou prendre des dispositions concernant les
 relations avec les autres organisations, conformément aux dispositions de la Partie
 XV. Ces accords et ces dispositions seront soumis à l’approbation de l’Assemblée.
 b) Compte tenu des dispositions de la partie XV et des relations entretenues avec
 d’autres organismes par les comités respectifs en vertu des art. 28, 33 38 et 43, le
 Conseil assure entre les sessions de l’Assemblée les relations avec les autres organisations.
-Art 2618
+Art 2617
 Entre les sessions de l’Assemblée, le Conseil exerce toutes les fonctions dévolues à
 l’Organisation, à l’exception de la charge de faire des recommandations qui résulte
 de l’al. j) de l’art. 15. En particulier, le Conseil coordonne les activités des organes
 de l’Organisation et peut apporter au programme de travail, dans la mesure strictement nécessaire, les modifications qui peuvent s’imposer pour assurer le bon fonctionnement de l’Organisation.
+
+14
 
 15
 
 16
 
 17
-
-18
 
 8
 
@@ -419,9 +420,9 @@ Organisation maritime internationale – Conv.
 
 Partie VII
 Comité de la Sécurité Maritime
-Art. 2719
+Art. 2718
 Le Comité de la sécurité maritime se compose de tous les Membres.
-Art. 2820
+Art. 2819
 a) Le Comité de la sécurité maritime examine toutes les questions qui relèvent de la
 compétence de l’Organisation, telles que les aides à la navigation maritime, la construction et l’équipement des navires, les questions d’équipage dans la mesure où elles intéressent la sécurité, les règlements destinés à prévenir les abordages, la manipulation des cargaisons dangereuses, la réglementation de la sécurité en mer, les renseignements hydrographiques, les journaux de bord et les documents intéressant la
 navigation maritime, les enquêtes sur les accidents en mer, le sauvetage des biens et
@@ -431,19 +432,19 @@ conseil, ou qui pourront lui être confiées dans le cadre du présent article a
 ou en vertu de tout autre instrument international et qui pourront être acceptées par
 l’Organisation.
 c) Compte tenu des dispositions de l’art. 25, le Comité de la sécurité maritime, à la
-demande de l’Assemblée et21 du Conseil ou s’il le juge utile dans l’intérêt de ses
+demande de l’Assemblée et20 du Conseil ou s’il le juge utile dans l’intérêt de ses
 propres travaux, maintient avec d’autres organismes des rapports étroits propres à
 promouvoir les buts de l’Organisation.
-Art. 2922
+Art. 2921
 Le Comité de la sécurité maritime soumet au Conseil:
+
+18
 
 19
 
 20
 
 21
-
-22
 
 a)
 
@@ -477,30 +478,30 @@ approuvée par l’Ass. féd. le 9 déc. 1980 et en vigueur pour la Suisse depui
 
 Navigation
 
-Art. 3023
+Art. 3022
 Le Comité de la sécurité maritime se réunit au moins une fois par an. Il élit son Bureau une fois par an et adopte son règlement intérieur.
-Art. 3124
+Art. 3123
 Nonobstant toute disposition contraire de la présente Convention mais sous réserve des
 dispositions de l’art. 27, le Comité de la sécurité maritime, lorsqu’il exerce les fonctions qui lui ont été attribuées aux termes ou en vertu d’une convention internationale
 ou de tout autre instrument, se conforme aux dispositions pertinentes de cette convention ou de cet instrument, notamment pour les règles de procédure à suivre.
 
-Partie VIII25
+Partie VIII24
 Comité juridique
 Art. 32
 Le Comité juridique se compose de tous les Membres.
 Art. 33
-a) Le Comité juridique examine toutes les questions juridiques qui relèvent de la
+a) Le Comité juridique examine toutes les question juridiques qui relèvent de la
 compétence de l’Organisation.
 b) Le Comité juridique prend toutes les mesures nécessaires pour mener à bien les
 missions que lui assigne la présente Convention, l’Assemblée ou le Conseil, ou qui
 pourront lui être confiées dans le cadre du présent article aux termes ou en vertu de
 tout autre instrument international et qui pourront être acceptées par l’Organisation.
 
+22
+
 23
 
 24
-
-25
 
 10
 
@@ -516,7 +517,8 @@ approuvée par l’Ass. féd. le 9 déc. 1980 et en vigueur paour la Suisse depu
 10 nov. 1984, les anciens articles 32 à 42 deviennent les art. 31 à 41 et les références aux
 articles qui figurent dans le texte de la convention sont modifiées en conséquence
 (RO 1984 1268, 1982 670; FF 1980 II 721).
-Introduit par la Résolution de l’Assemblée générale de l’OMCI du 14 nov. 1975, approuvée par l’Ass. féd. le 9 déc. 1980 et en vigueur pour la Suisse depuis le
+Introduit par la Résolution de l’Assemblée générale de l’OMCI du 14 nov. 1975,
+approuvée par l’Ass. féd. le 9 déc. 1980 et en vigueur pour la Suisse depuis le
 22 mai 1982 (RO 1982 671 670; FF 1980 II 721).
 
 Organisation maritime internationale – Conv.
@@ -524,7 +526,7 @@ Organisation maritime internationale – Conv.
 0.747.305.91
 
 c) Compte tenu des dispositions de l’art. 25, le Comité juridique à la demande de
-l’Assemblée et26 du conseil ou s’il le juge utile dans l’intérêt de ses propres travaux,
+l’Assemblée et25 du conseil ou s’il le juge utile dans l’intérêt de ses propres travaux,
 maintient avec d’autres organismes des rapports étroits propres à promouvoir les
 buts de l’Organisation.
 Art. 34
@@ -548,7 +550,7 @@ lui ont été attribuées aux termes ou en vertu d’une convention internationa
 tout autre instrument, se conforme aux dispositions pertinentes de cette convention
 ou de cet instrument, notamment pour les règles de procédure à suivre.
 
-Partie IX27
+Partie IX26
 Comité de la protection du milieu marin
 Art. 37
 Le Comité de la protection du milieu marin se compose de tous les Membres.
@@ -558,16 +560,17 @@ relèvent de la compétence de l’Organisation dans le domaine de la préventio
 pollution des mers par les navires et de la lutte contre cette pollution, et plus particulièrement:
 a)
 
-26
+25
 
-27
+26
 
 exercer les fonctions conférées ou susceptibles d’être conférées à l’Organisation aux termes ou en vertu de conventions internationales visant à prévenir et à combattre la pollution par les navires, notamment en ce qui concerne
 
 Mots introduits par le Résolution de l’Assemblé générale de l’OMCI du 17 nov. 1977
 approuvée par l’Ass. féd. le 9 déc. 1980 et en vigueur pour la Suisse depuis le
 10 nov.1984 (RO 1984 1268, 1982 670; FF 1980 II 721).
-Introduit par la Résolution de l’Assemblée générale de l’OMCI du 14 nov. 1975, approuvée par l’Ass. féd. le 9 déc. 1980 et en vigueur pour la Suisse depuis le
+Introduit par la Résolution de l’Assemblée générale de l’OMCI du 14 nov. 1975,
+approuvée par l’Ass. féd. le 9 déc. 1980 et en vigueur pour la Suisse depuis le
 22 mai 1982 (RO 1982 671 670; FF 1980 II 721).
 
 11
@@ -592,7 +595,8 @@ faire des recommandations et élaborer des directives;
 d)
 
 favoriser, en tenant compte des dispositions de l’art. 25, la coopération avec
-les organismes régionaux exerçant des activités dans le domaine de la prévention de la pollution des mers par les navires et de la lutte contre cette pollution;
+les organismes régionaux exerçant des activités dans le domaine de la prévention de la pollution des mers par les navires et de la lutte contre cette
+pollution;
 
 e)
 
@@ -633,7 +637,7 @@ Organisation maritime internationale – Conv.
 
 0.747.305.91
 
-Partie X28
+Partie X27
 Comité de la coopération technique
 Art. 42
 Le Comité de la coopération technique se compose de tous les Membres.
@@ -666,8 +670,10 @@ le rapport sur ses travaux depuis la dernière session du conseil.
 Art. 45
 Le Comité de la coopération technique se réunit au moins une fois par an. Il élit son
 Bureau une fois par an et adopte son règlement intérieur.
-
-28
+Art. 46
+Nonobstant toute disposition contraire de la présente Convention mais sous réserve
+des dispositions de l’art. 42, le Comité de la coopération technique, lorsqu’il exerce
+les fonctions qui lui ont été attribuées aux termes ou en vertu d’une convention in27
 
 Introduit par la Résolution de l’Assemblée générale de l’OMCI du 17 nov. 1977,
 approuvée par l’Ass. féd. le 9 déc. 1980 et en vigueur pour la Suisse depuis le
@@ -679,19 +685,16 @@ approuvée par l’Ass. féd. le 9 déc. 1980 et en vigueur pour la Suisse depui
 
 Navigation
 
-Art. 46
-Nonobstant toute disposition contraire de la présente Convention mais sous réserve
-des dispositions de l’art. 42, le Comité de la coopération technique, lorsqu’il exerce
-les fonctions qui lui ont été attribuées aux termes ou en vertu d’une convention internationale ou de tout autre instrument, se conforme aux dispositions pertinentes de
+ternationale ou de tout autre instrument, se conforme aux dispositions pertinentes de
 cette convention ou de cet instrument, notamment pour les règles de procédure à
 suivre.
 
-Partie XI29
+Partie XI28
 Secrétariat
 Art. 47
 Le Secrétariat comprend le Secrétaire général, ainsi que les autres membres du personnel que peut exiger l’Organisation. Le Secrétaire général est le plus haut fonctionnaire de l’Organisation et, sous réserve des dispositions de l’art. 22, il nomme le
 personnel mentionné ci-dessus.
-Art. 4830
+Art. 4829
 Le Secrétariat est chargé de tenir à jour toutes les archives nécessaires à l’accomplissement des tâches de l’Organisation, et de préparer, centraliser et distribuer les
 notes, documents, ordres du jour, procès-verbaux et renseignements utiles au travail
 de l’Organisation.
@@ -702,10 +705,14 @@ Art. 50
 Le Secrétaire général est chargé de tenir les membres au courant de l’activité de
 l’Organisation. Tout membre peut accréditer un ou plusieurs représentants qui se
 tiendront en rapport avec le Secrétaire général.
+Art. 51
+Dans l’accomplissement de leurs devoirs, le Secrétaire général et le personnel ne
+sollicitent ou n’acceptent d’instructions d’aucun Gouvernement ni d’aucune autorité
+extérieure à l’Organisation. Ils s’abstiennent de tout acte incompatible avec leur situation de fonctionnaires internationaux et ne sont responsables qu’envers l’Organisation. Chaque membre de l’organisation s’engage à respecter le caractère exclusi-
+
+28
 
 29
-
-30
 
 14
 
@@ -722,17 +729,14 @@ Organisation maritime internationale – Conv.
 
 0.747.305.91
 
-Art. 51
-Dans l’accomplissement de leurs devoirs, le Secrétaire général et le personnel ne
-sollicitent ou n’acceptent d’instructions d’aucun Gouvernement ni d’aucune autorité
-extérieure à l’Organisation. Ils s’abstiennent de tout acte incompatible avec leur situation de fonctionnaires internationaux et ne sont responsables qu’envers l’Organisation. Chaque membre de l’organisation s’engage à respecter le caractère exclusivement international des fonctions du Secrétaire général et du personnel et à ne pas
+vement international des fonctions du Secrétaire général et du personnel et à ne pas
 chercher à les influencer dans l’exécution de leur tâche.
-Art. 5231
+Art. 5230
 Le Secrétaire général assume toutes les autres fonctions qui peuvent lui être assignées par la Convention, l’Assemblée ou le Conseil.
 
 Partie XII
 Finances
-Art. 5332
+Art. 5331
 Chaque membre prend à sa charge les appointements, les frais de déplacement et les
 autres dépenses de sa délégation aux réunions tenues par l’Organisation.
 Art. 54
@@ -742,6 +746,13 @@ Art. 55
 a) Sous réserve de tout accord pouvant être conclu entre l’Organisation et l’Organisation des Nations Unies, l’Assemblée examine et approuve les prévisions budgétaires.
 b) L’Assemblée répartit le montant des dépenses entre tous les membres selon un
 barème établi par elle, compte tenu des propositions du Conseil à ce sujet.
+Art. 5632
+Tout Membre qui ne remplit pas ses obligations financières vis-à-vis de l’organisation
+dans un délai d’un an à compter de la date de leur échéance n’a droit de vote ni à
+l’Assemblée, ni au Conseil, ni au Comité de la sécurité maritime, ni au Comité juridique, ni au Comité da la protection du milieu marin, ni au Comité de la coopération
+technique; l’Assemblée peut toutefois, si elle le désire, déroger à ces dispositions.
+
+30
 
 31
 
@@ -753,6 +764,9 @@ approuvée par l’Ass. Féd. le 9 déc 1980 et en vigueur pour la Suisse depuis
 Nouvelle teneur selon la Résolution de l’Assemblée générale l’OMCI du 14 nov. 1975,
 approuvée par l’Ass. Féd. le 9 déc 1980 et en vigueur pour le Suisse depuis le
 22 mai 1982 (RO 1982 671 670; FF 1980 II 721).
+Nouvelle teneur selon la Résolution de l’Assemblée générale de l’OMCI du 17 nov. 1977,
+approuvée par l’Ass féd. le 9 déc. 1980 et en vigueur par la Suisse depuis le 10 nov. 1984
+(RO 1984 1268, 1982 670; FF 1980 II 721).
 
 15
 
@@ -760,15 +774,9 @@ approuvée par l’Ass. Féd. le 9 déc 1980 et en vigueur pour le Suisse depuis
 
 Navigation
 
-Art. 5633
-Tout Membre qui ne remplit pas ses obligations financières vis-à-vis de l’organisation
-dans un délai d’un an à compter de la date de leur échéance n’a droit de vote ni à
-l’Assemblée, ni au Conseil, ni au Comité de la sécurité maritime, ni au Comité juridique, ni au Comité da la protection du milieu marin, ni au Comité de la coopération
-technique; l’Assemblée peut toutefois, si elle le désire, déroger à ces dispositions.
-
 Partie XIII
 Vote
-Art. 5734
+Art. 5733
 Si le convention ou un accord international conférant des attributions à l’Assemblée,
 au Conseil, au Comité de la sécurité maritime, au Comité juridique, au Comité de la
 protection du milieu marin ou au Comité de la coopération technique n’en dispose
@@ -796,29 +804,34 @@ de l’Organisation dans un autre lieu.
 c) Si le Conseil le juge nécessaire, l’Assemblée peut se réunir en tout lieu autre que
 le siège.
 
+Partie XV
+Relations avec les Nations Unies et les autres Organisations
+Art. 5934
+Conformément à l’Art. 57 de la Charte35, l’Organisation sera reliée à l’Organisation
+des Nations Unies au titre d’institution spécialisée dans le domaine de la navigation
+maritime et de ses effets sur le milieu marin. Les relations sont établies par un ac-
+
 33
 
 34
 
+35
+
 16
 
-Nouvelle teneur selon la Résolution de l’Assemblée générale de l’OMCI du 17 nov. 1977,
-approuvée par l’Ass féd. le 9 déc. 1980 et en vigueur par la Suisse depuis le 10 nov. 1984
-(RO 1984 1268, 1982 670; FF 1980 II 721).
 Nouvelle tenens selon la Résolution de l’Assemblée générale de l’OMCI du 17 nov. 1977,
 approuvée par l’Ass féd. le 9 déc. 1980 et en vigueur par la Suisse depuis le 10 nov. 1984
 (RO 1984 1268, 1982 670; FF 1980 II 721).
+Nouvelle teneur selon la Résolution de l’Assemblée générale de l’OMCI du 17 nov. 1977,
+approuvée par l’Ass. féd. le 9 déc. 1980 et en vigueur par la Suisse depuis le
+10 nov. 1984 (RO 1984 1268, 1982 670; FF 1980 II 721).
+RS 0.120
 
 Organisation maritime internationale – Conv.
 
 0.747.305.91
 
-Partie XV
-Relations avec les Nations Unies et les autres Organisations
-Art. 5935
-Conformément à l’Art. 57 de la Charte36, l’Organisation sera reliée à l’Organisation
-des Nations Unies au titre d’institution spécialisée dans le domaine de la navigation
-maritime et de ses effets sur le milieu marin. Les relations sont établies par un accord conclu avec l’Organisation des Nations Unies, en vertu de l’Art. 63 de la Charte
+cord conclu avec l’Organisation des Nations Unies, en vertu de l’Art. 63 de la Charte
 et selon les dispositions de l’art. 25 de la Convention.
 Art. 60
 S’il se présente des questions d’intérêt commun pour l’Organisation et une institution des Nations Unies, l’Organisation collaborera avec cette institution; elle procédera à l’examen de ces questions et prendra des mesures à leur sujet de concert avec
@@ -837,21 +850,6 @@ mutuellement satisfaisantes, conclus par les autorités compétentes des organis
 intéressées. L’Organisation pourra également assumer toutes les fonctions administratives de sa compétence, qui ont été confiées à un Gouvernement en vertu d’un
 instrument international.
 
-35
-
-36
-
-Nouvelle teneur selon la Résolution de l’Assemblée générale de l’OMCI du 17 nov. 1977,
-approuvée par l’Ass. féd. le 9 déc. 1980 et en vigueur par la Suisse depuis le
-10 nov. 1984 (RO 1984 1268, 1982 670; FF 1980 II 721).
-RS 0.120
-
-17
-
-0.747.305.91
-
-Navigation
-
 Partie XVI
 Capacités juridiques, privilèges et immunités
 Art. 64
@@ -861,13 +859,20 @@ Convention générale sur les privilèges et immunités des institutions spécia
 régis par elle. Réserve est faite des modifications qui peuvent être apportées par le
 texte final (ou révisé) de l’Annexe approuvée par l’Organisation, conformément aux
 sections 36 et 38 de la susdite Convention générale.
+
+17
+
+0.747.305.91
+
+Navigation
+
 Art. 65
 Chaque membre s’engage à appliquer les dispositions de l’Annexe II de la présente
 Convention, tant qu’il n’a pas adhéré à ladite Convention générale en ce qui concerne l’Organisation.
 
 Partie XVII
 Amendements
-Art. 6637
+Art. 6636
 Les textes des projets d’amendements à la Convention sont communiqués aux
 Membres par le Secrétaire général six mois au moins avant qu’ils ni soient soumis à
 l’examen de l’Assemblée. Les amendements sont adoptés par l’Assemblée à la majorité des deux tiers des voix. Douze mois après son approbation par les deux tiers
@@ -878,8 +883,12 @@ Art. 67
 Tout amendement adopté dans les conditions prévues à l’art. 66 est déposé auprès du
 Secrétaire général de l’Organisation des Nations Unies, qui en communique sans
 délai le texte à tous les membres.
+Art. 68
+Les déclarations ou acceptations prévues par l’art. 66 sont signifiées par la communication d’un instrument au Secrétaire général, en vue du dépôt auprès du Secrétaire
+général de l’Organisation des Nations Unies. Le Secrétaire général informe les
+membres de la réception dudit instrument et de la date à laquelle l’amendement entrera en vigueur.
 
-37
+36
 
 18
 
@@ -891,14 +900,9 @@ Organisation maritime internationale – Conv.
 
 0.747.305.91
 
-Art. 68
-Les déclarations ou acceptations prévues par l’art. 66 sont signifiées par la communication d’un instrument au Secrétaire général, en vue du dépôt auprès du Secrétaire
-général de l’Organisation des Nations Unies. Le Secrétaire général informe les
-membres de la réception dudit instrument et de la date à laquelle l’amendement entrera en vigueur.
-
 Partie XVIII
 Interprétation
-Art. 6938
+Art. 6937
 Tout différend ou toute question surgissant à propos de l’interprétation ou de
 l’application de la Convention est soumis à l’Assemblée pour règlement ou réglé de
 toute autre manière dont les parties au différend peuvent convenir. Aucune disposition du présent article ne porte atteinte au droit, pour tout organe de l’Organisation,
@@ -906,7 +910,7 @@ de régler un tel différend ou une telle question qui surgirait pendant la dur�
 mandat.
 Art. 70
 Toute question de droit qui ne peut être réglée par les moyens indiqués à l’art. 69 est
-portée, par l’Organisation, devant la Cour internationale de Justice, pour avis consultatif, conformément à l’Art. 96 de la Charte des Nations Unies39.
+portée, par l’Organisation, devant la Cour internationale de Justice, pour avis consultatif, conformément à l’Art. 96 de la Charte des Nations Unies38.
 
 Partie XIX
 Dispositions Diverses
@@ -930,10 +934,18 @@ L’acceptation.
 
 L’acceptation s’effectue par le dépôt d’un instrument entre les mains du Secrétaire
 général de l’Organisation des Nations Unies.
+Art. 72
+
+Territoires
+
+a) Les membres peuvent à tout moment déclarer que leur participation à la Convention entraîne celle de l’ensemble, d’un groupe ou d’un seul des territoires dont ils
+assurent les relations internationales.
+b) La présente Convention ne s’applique pas aux territoires dont les membres assurent les relations internationales que si une déclaration à cet effet a été faite en leur
+nom conformément aux dispositions du paragraphe a du présent article.
+
+37
 
 38
-
-39
 
 Nouvelle teneur selon la Résolution de l’Assemblée générale de l’OMCI du 14 nov. 1975,
 approuvée par l’Ass. féd. le 9 déc. 1980 et en vigueur pour la Suisse depuis le
@@ -943,22 +955,14 @@ RS 0.120
 19
 
 0.747.305.91
-Art. 72
 
 Navigation
 
-Territoires
-
-a) Les membres peuvent à tout moment déclarer que leur participation à la Convention entraîne celle de l’ensemble, d’un groupe ou d’un seul des territoires dont ils
-assurent les relations internationales.
-b) La présente Convention ne s’applique pas aux territoires dont les membres assurent les relations internationales que si une déclaration à cet effet a été faite en leur
-nom conformément aux dispositions du paragraphe a du présent article.
 c) Toute déclaration faite conformément au paragraphe a du présent article est
 communiquée au Secrétaire général de l’Organisation des Nations Unies, lequel en
-envoie copie à tous les Etats invités à la Conférence maritime des Nations Unies
-ainsi qu’à tous autres Etats qui seront devenus Membres.
+envoie copie à tous les Etats invités à la Conférence maritime des Nations Unies ainsi qu’à tous autres Etats qui seront devenus Membres.
 d) Dans les cas où, en vertu d’un accord de tutelle, l’Organisation des Nations Unies
-est l’Autorité chargée de l’administration de certains territoires, l’Organisation des
+est l’Autorité chargée de l’administration de certains territoires, l'Organisation des
 Nations Unies peut accepter la Convention au nom de l’un, de plusieurs ou de la totalité de ses Territoires sous tutelle, conformément à la procédure indiquée à l’art.
 71.
 Art. 73
@@ -974,8 +978,8 @@ l’Organisation des Nations Unies.
 b) L’application de la Convention aux territoires ou groupes de territoires visés à
 l’art. 72 peut prendre fin à tout moment par notification écrite adressée au Secrétaire
 général de l’Organisation des Nations Unies par le membre chargé de leurs relations
-extérieures ou par les Nations Unies, s’il s’agit d’un Territoire sous tutelle dont
-l’administration relève des Nations Unies. Le Secrétaire général de l’Organisation
+extérieurs ou par les Nations Unies, s’il s’agit d’un Territoire sous tutelle dont
+l’administration relève des Nations Unies. Le Secrétaire général de l'Organisation
 des Nations Unies en avise aussitôt tous les membres et le Secrétaire général de
 l’Organisation. La notification prend effet douze mois après la date à laquelle elle
 parvient au Secrétaire général de l’Organisation des Nations Unies.
@@ -986,6 +990,11 @@ Art. 74
 La présente Convention entrera en vigueur lorsque vingt et une nations dont sept
 devront posséder chacune un tonnage global au moins égal à un million de tonneaux
 de jauge brute, y auront adhéré, conformément aux dispositions de l’art. 71.
+Art. 75
+Tous les Etats invités à la Conférence maritime des Nations Unies et tous les autres
+Etats qui seront devenus Membres seront informés par le Secrétaire général de
+l’Organisation des Nations Unies de la date à laquelle chaque Etat deviendra partie à
+la Convention, ainsi que la date à laquelle la Convention entrera en vigueur.
 
 20
 
@@ -993,11 +1002,6 @@ Organisation maritime internationale – Conv.
 
 0.747.305.91
 
-Art. 75
-Tous les Etats invités à la Conférence maritime des Nations Unies et tous les autres
-Etats qui seront devenus Membres seront informés par le Secrétaire général de
-l’Organisation des Nations Unies de la date à laquelle chaque Etat deviendra partie à
-la Convention, ainsi que la date à laquelle la Convention entrera en vigueur.
 Art. 76
 La présente Convention, dont les textes anglais, français et espagnol font également
 foi, sera déposée auprès du Secrétaire général de l’Organisation des Nations Unies
@@ -1018,7 +1022,8 @@ Fait à Genève, le 6 mars 1948
 
 Navigation
 
-Annexe I40
+Annexe I39
+
 Annexe II
 (Mentionnée à l’art. 65)
 
@@ -1038,7 +1043,7 @@ Section 3
 Pour l’application des dispositions des sections 1 et 2 de la présente Annexe, les
 membres se conformeront, dans la mesure du possible, aux clauses types de la Convention générale sur les privilèges et immunités des institutions spécialisées.
 
-40
+39
 
 22
 
@@ -1048,7 +1053,7 @@ Sans objet. Voir actuellement les art. 16 et 17 de la convention.
 
 Organisation maritime internationale – Conv.
 
-Champ d’application de la convention le 5 mars 2004
+Champ d’application de la convention le 27 août 2003
 Etats parties
 
 Ratification
@@ -1095,7 +1100,7 @@ Congo (Kinshasa)
 Corée (Nord)
 Corée (Sud)
 Costa Rica
-Côte d’Ivoire
+Côte d'Ivoire
 Croatie
 
 28 février
@@ -1267,6 +1272,7 @@ Entrée en vigueur
 1981
 1960
 1992
+
 23
 
 0.747.305.91
@@ -1323,7 +1329,7 @@ Japon
 Jordanie
 Kazakhstan
 Kenya
-Kiribati
+Koweït
 
 6 mai
 3 juin
@@ -1368,7 +1374,7 @@ Kiribati
 9 novembre
 11 mars
 22 août
-28 octobre
+5 juillet
 
 24
 
@@ -1417,7 +1423,7 @@ Entrée en vigueur
 1973
 1994
 1973
-2003
+1960
 
 6 mai
 3 juin
@@ -1462,7 +1468,7 @@ Entrée en vigueur
 9 novembre
 11 mars
 22 août
-28 octobre
+5 juillet
 
 1966
 1959
@@ -1507,7 +1513,7 @@ Entrée en vigueur
 1973
 1994
 1973
-2003
+1960
 
 0.747.305.91
 
@@ -1520,7 +1526,6 @@ Adhésion (A)
 Signature sans réserve
 de ratification (Si)
 
-Koweït
 Lettonie
 Liban
 Libéria
@@ -1564,8 +1569,8 @@ Portugal
 Qatar
 Roumanie
 Russie
+République dominicaine
 
-5 juillet
 1er mars
 3 mai
 6 janvier
@@ -1609,10 +1614,10 @@ Russie
 19 mai
 28 avril
 24 décembre
+25 août
 
 Entrée en vigueur
 
-1960
 1993
 1966
 1959
@@ -1656,8 +1661,8 @@ Entrée en vigueur
 1977
 1965
 1958
+1953
 
-5 juillet
 1er mars
 3 mai
 6 janvier
@@ -1701,8 +1706,8 @@ Entrée en vigueur
 19 mai
 28 avril
 24 décembre
+17 mars
 
-1960
 1993
 1966
 1959
@@ -1746,6 +1751,7 @@ Entrée en vigueur
 1977
 1965
 1958
+1958
 25
 
 0.747.305.91
@@ -1759,7 +1765,6 @@ Adhésion (A)
 Signature sans réserve
 de ratification (Si)
 
-République dominicaine
 République tchèque
 Royaume-Uni
 Saint-Kitts-et-Nevis
@@ -1799,28 +1804,24 @@ Venezuela
 Vietnam
 Yémen
 
-25 août
 18 juin
 14 février
 8 octobre
 10 avril
 12 mars
 
-1953
 1993
 1949
 2001
 1980
 2002
 
-17 mars
 18 juin
 17 mars
 8 octobre
 10 avril
 12 mars
 
-1958
 1993
 1958
 2001
@@ -1989,7 +1990,8 @@ Le Gouvernement Royal déclare en outre que son acceptation de la Convention sus
 manière que ce soir la législation en vigueur dans le territoire du Royaume du Cambodge.
 Chine
 Du 7 juin 1967 au 30 juin 1997, la convention était applicable à Hong Kong sur la
-base d’une déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la
+base d’une déclaration d’extension territoriale du Royaume-Uni. A partir du 1er
+juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la
 République populaire de Chine. En vertu de la déclaration chinoise du 19 décembre
 1984, la convention est également applicable à la RAS Hong Kong à partir du 1er
 juillet 1997.
@@ -2086,7 +2088,7 @@ Navigation
 
 Islande
 … l’Islande se réserve le droit de revenir sur sa ratification s’il était décidé par la
-suite d’étendre la compétence de l’OMCI à des questions de nature purement commerciale ou financière.
+suite d’étendre la compétence de l’OMCI à des question de nature purement commerciale ou financière.
 … l’Islande accorde une grande importance à la validité réelle de l’art. 59 de la
 Convention, concernant le retrait.
 Malaisie
@@ -2096,7 +2098,7 @@ des taux d’intérêts raisonnables ou même privilégiés, ou l’attribution 
 malaisiens des cargaisons appartenant au Gouvernement ou contrôlées par lui, ou
 encore le fait de réserver le cabotage à la marine marchande nationale) ainsi que
 toutes autres dispositions que le Gouvernement malaisien pourrait prendre, à seule
-fin de favoriser le développement de la marine marchande malaisienne, sont compatibles avec les buts de l’Organisation intergouvernementale consultative de la navigation maritime, tels qu’ils sont définis à l’art. 1b, de la convention. En conséquence, toutes recommandations que l’Organisation pourrait adopter en la matière
+fin de favoriser le développement de la marine marchande malaysienne, sont compatibles avec les buts de l’Organisation intergouvernementale consultative de la navigation maritime, tels qu’ils sont définis à l’art. 1b, de la convention. En conséquence, toutes recommandations que l’Organisation pourrait adopter en la matière
 seront sujettes à un nouvel examen de la part du Gouvernement malaisien. Le Gouvernement malaisien déclare expressément, en outre, que son acceptation de la convention susmentionnée n’a pas et n’aura pas pour effet de modifier ou d’amender de
 quelque manière que ce soit la législation en vigueur en Malaisie.
 Maroc
@@ -2125,10 +2127,9 @@ Organisation maritime internationale – Conv.
 Norvège
 Déclaration analogue à celle du Danemark.
 Pays-Bas
-Au 1er janvier 1986 l’île d’Aruba, qui faisait partie des Antilles néerlandaises, a
-acquis son autonomie interne au sein du Royaume des Pays-Bas. Ce changement
+Au 1er janvier 1986 l’île d’Aruba, qui faisait partie des Antilles néerlandaises, a acquis son autonomie interne au sein du Royaume des Pays-Bas. Ce changement
 n’affecte que le fonctionnement des relations constitutionnelles internes au sein du
-Royaume.
+Royaume
 Pologne
 En acceptant la Convention relative à la création d’une Organisation intergouvernementale consultative de la navigation maritime, signée à Genève le 6 mars 1948, le
 Gouvernement de la République populaire de Pologne déclare qu’il approuve le programme de travail de l’Organisation adopté par l’Assemblée lors de sa première session, tenue en janvier 1959.
@@ -2136,11 +2137,10 @@ Le Gouvernement de la République populaire de Pologne estime que c’est dans l
 domaines technique et nautique que l’Organisation doit contribuer au développement du commerce et de la navigation maritimes dans le monde.
 Serbie et Monténégro
 En devenant membre de l’Organisation, le Gouvernement de la Serbie et Monténégro tient à déclarer qu’il n’accepte pas l’idée d’un élargissement éventuel des activités de l’Organisation qui, du domaine purement technique et nautique, seraient
-étendues à des questions de caractère économique et commercial, ainsi qu’il est
-prévu aux al. b et c de l’art. 1 de la Convention relative à la création d’une Organisation intergouvernementale consultative de la navigation maritime. Dans
-l’éventualité d’un tel élargissement des activités de l’Organisation, le Gouvernement
-de la Serbie et Monténégro se réserve le droit de reconsidérer sa position, compte
-tenu de la situation qui en résulterait.
+étendues à des questions de caractère économique et commercial, ainsi qu’il est prévu aux al. b et c de l’art. 1 de la Convention relative à la création d’une Organisation
+intergouvernementale consultative de la navigation maritime. Dans l’éventualité
+d’un tel élargissement des activités de l’Organisation, le Gouvernement de la Serbie
+et Monténégro se réserve le droit de reconsidérer sa position, compte tenu de la situation qui en résulterait.
 D’autre part, le Gouvernement de la Serbie et Monténégro se déclare prêt à
 s’acquitter de toutes ses obligations à l’égard de l’Organisation, comme il est indiqué dans l’instrument d’acceptation.
 Suède

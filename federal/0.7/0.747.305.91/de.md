@@ -4,8 +4,8 @@ sr: "0.747.305.91"
 eli: "https://fedlex.data.admin.ch/eli/cc/1958/983_1025_1031"
 title: "Abkommen vom 6. März 1948 zur Schaffung einer Internationalen Seeschifffahrts-Organisation (mit Anhängen)"
 lang: "de"
-version: "2002-11-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/983_1025_1031/20021107/de/pdf-a/fedlex-data-admin-ch-eli-cc-1958-983_1025_1031-20021107-de-pdf-a.pdf"
+version: "2003-08-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/983_1025_1031/20030827/de/pdf-a/fedlex-data-admin-ch-eli-cc-1958-983_1025_1031-20030827-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Abgeschlossen in Genf am 6. März 1948
 Von der Bundesversammlung genehmigt am 6. Juni 19553
 In Kraft getreten am 17. März 1958
 
-(Stand am 6. Juli 2004)
+(Stand am 7. Oktober 2003)
 
 Die am vorliegenden Abkommen beteiligten Staaten
 beschliessen, die Internationale Seeschiffahrts-Organisation4 (nachstehend «die
@@ -70,10 +70,12 @@ auf Massnahmen beruhen, die auf eine Einschränkung der Freiheit für die
 Schiffe aller Flaggen, am internationalen Handel teilzunehmen, abzielen;
 c)
 
-Prüfung der mit dem einschränkenden, unloyalen Geschäftsgebaren der Seeschiffahrtsunternehmungen zusammenhängenden Fragen, gemäss dem
-II. Teil;
+Prüfung der mit dem einschränkenden, unloyalen Geschäftsgebaren der Seeschiffahrtsunternehmungen zusammenhängenden Fragen, gemäss dem II.
+Teil;
 
-d)6 alle Fragen der Schiffahrt und der Auswirkungen der Schiffahrt auf die Meeresumwelt, die ein Organ oder eine Sonderorganisation der Vereinten Nationen ihr unterbreitet, zu prüfen;
+d)6 alle Fragen der Schiffahrt und der Auswirkungen der Schiffahrt auf die
+Meeresumwelt, die ein Organ oder eine Sonderorganisation der Vereinten
+Nationen ihr unterbreitet, zu prüfen;
 e)
 
 Besorgung des Nachrichtenaustausches zwischen den Regierungen über die
@@ -122,7 +124,7 @@ von der BVers genehmigt am 9. Dez. 1980, in Kraft getreten für die Schweiz am
 Fassung gemäss Resolution der Generalversammlung der IMCO vom 17. Nov. 1977,
 von der BVers genehmigt am 9. Dez. 1980 und in Kraft getreten für die Schweiz am
 10. Nov. 1984 (AS 1984 1268, 1982 670; BBl 1980 II 709). Gemäss derselben Resolution
-wurden die Art. 3 – 31 in Art. 2 – 30 umnumeriert und die Verweise auf diese Artikel
+wurden die Art. 3 – 31 in Art. 2 – 30 umnumeriert und die Verweise auf diese Art.
 entsprechend geändert.
 
 Schaffung einer Internationalen Seeschifffahrtsorganisation
@@ -136,8 +138,8 @@ Art der Regelung empfehlen. Ist sie der Ansicht, dass eine das einschränkende,
 unloyale Geschäftsgebaren der Seeschiffahrtsunternehmungen betreffende Frage für
 die Regelung durch die im internationalen Seetransport üblichen Handelsmethoden
 nicht geeignet ist, oder wenn es erwiesenermassen nicht möglich war, sie durch
-diese Methoden zu lösen, wird die Organisation, sofern das Problem vorher Gegenstand direkter Verhandlungen zwischen den interessierten Mitgliedern war, dieses auf
-Gesuch eines derselben überprüfen.
+diese Methoden zu lösen, wird die Organisation, sofern das Problem vorher Gegenstand direkter Verhandlungen zwischen den interessierten Mitgliedern war, dieses
+auf Gesuch eines derselben überprüfen.
 
 III. Teil
 Mitglieder
@@ -183,8 +185,9 @@ Kein Staat oder Territorium kann entgegen einem Beschluss der Generalversammlung
 IV. Teil
 Organe
 Art. 119
-Die Organisation besteht aus einer Versammlung, einem Rat, einem Schiffssicherheitsausschuss, einem Rechtsausschuss, einem Ausschuss für den Schutz der Meeresumwelt, einem Ausschuss für technische Zusammenarbeit und den sonstigen von
-der Organisation zu irgendeinem Zeitpunkt für erforderlich erachteten Nebenorganen sowie aus einem Sekretariat.
+Die Organisation besteht aus einer Versammlung, einem Rat, einem Schiffssicherheitsausschuss, einem Rechtsausschuss, einem Ausschuss für den Schutz der
+Meeresumwelt, einem Ausschuss für technische Zusammenarbeit und den sonstigen
+von der Organisation zu irgendeinem Zeitpunkt für erforderlich erachteten Nebenorganen sowie aus einem Sekretariat.
 
 V. Teil
 Die Versammlung
@@ -250,7 +253,8 @@ sie genehmigt das Arbeitsprogramm der Organisation;
 
 g)
 
-sie beschliesst über den Haushalt und bestimmt die Finanzordnung der Organisation gemäss Teil XII;
+sie beschliesst über den Haushalt und bestimmt die Finanzordnung der
+Organisation gemäss Teil XII;
 
 h)
 
@@ -265,7 +269,8 @@ von ihr nicht gebilligten Empfehlungen oder Übereinkünfte werden, allenfalls m
 j)
 
 sie empfiehlt den Mitgliedern die Annahme von Vorschriften und Richtlinien betreffend die Sicherheit auf See, die Verhütung und Bekämpfung der
-Meeresverschmutzung durch Schiffe und sonstige der Organisation durch internationale Übereinkünfte über die Auswirkungen der Schiffahrt auf die
+Meeresverschmutzung durch Schiffe und sonstige der Organisation durch
+internationale Übereinkünfte über die Auswirkungen der Schiffahrt auf die
 Meeresumwelt oder auf Grund solcher Übereinkünfte zugewiesene Fragen
 sowie die Annahme von Änderungen solcher Vorschriften und Richtlinien,
 die ihr unterbreitet worden sind;
@@ -299,34 +304,37 @@ zur Abgabe von Empfehlungen gemäss Buchstabe j) nicht übertragen werden darf.
 VI. Teil
 Der Rat
 Art. 1611
-Der Rat setzt sich aus 40 Mitgliedern zusammen, die durch die Versammlung gewählt werden.
+Der Rat setzt sich aus 32 Mitgliedern zusammen, die durch die Versammlung gewählt werden.
 Art. 1712
 Bei der Wahl der Mitglieder des Rates beachtet die Versammlung folgende Grundsätze:
 
 11
+
 12
 
 6
 
 a.
 
-zehn sind aus Staaten zu wählen, die das grösste Interesse haben, internationaleSeeschiffahrtsdienste zur Verfügung zu stellen;
+acht sind aus Staaten zu wählen, die das grösste Interesse haben, internationale Seeschiffahrtsdienste zur Verfügung zu stellen;
 
-b
+b.
 
-zehn sind aus anderen Staaten zu wählen, die das grösste Interesse am internationalen Seehandel haben;
+acht sind aus anderen Staaten zu wählen, die das grösste Interesse am internationalen Seehandel haben;
 
 c.
 
-zwanzig sind aus Staaten zu wählen, die aufgrund der Buchstaben a und b
+sechzehn sind aus Staaten zu wählen, die aufgrund der Buchstaben a und b
 bei der Wahl nicht berücksichtigt worden sind, die besondere Interessen am
 Seetransport oder der Seeschiffahrt haben und deren Wahl gewährleistet,
 dass alle grossen geographischen Regionen der Welt im Rat vertreten sind.
 
-Fassung gemäss Änderungen der Versammlung der Organisation vom 4. Nov. 1993,
-in Kraft seit 7. Nov. 2002 (AS 2004 3291).
-Fassung gemäss Änderungen der Versammlung der Organisation vom 4. Nov. 1993,
-in Kraft seit 7. Nov. 2002 (AS 2004 3291).
+Fassung gemäss Resolution der Generalversammlung der IMCO vom 15. Nov. 1979,
+von der BVers genehmigt am 9. Dez. 1980 und in Kraft getreten für die Schweiz am
+10. Nov. 1984 (AS 1984 1276, 1982 670; BBl 1980 II 709).
+Fassung gemäss Resolution der Generalversammlung der IMCO vom 15. Nov. 1979,
+von der BVers genehmigt am 9. Dez. 1980 und in Kraft getreten für die Schweiz am
+10. Nov. 1984 (AS 1984 1276, 1982 670; BBl 1980 II 709).
 
 Schaffung einer Internationalen Seeschifffahrtsorganisation
 
@@ -337,35 +345,35 @@ Die gestützt auf Artikel 16 im Rat vertretenen Mitglieder bleiben bis zum Schlu
 der nächsten ordentlichen Tagung der Versammlung im Amte. Die aus dem Rat
 ausscheidenden Mitglieder sind wiederwählbar.
 Art. 1913
-a) Der Rat ernennt seinen Präsidenten und gibt sich eine Geschäftsordnung, soweit
+a. Der Rat ernennt seinen Präsidenten und gibt sich eine Geschäftsordnung, soweit
 das vorliegende Abkommen nichts anderes bestimmt.
-b) Der Rat ist bei Anwesenheit von 26 Mitgliedern beschlussfähig.14
-c) Einen Monat nach der Ankündigung versammelt sich der Rat auf Einberufung
+b. Der Rat ist bei Anwesenheit von 21 Mitgliedern beschlussfähig.
+c. Einen Monat nach der Ankündigung versammelt sich der Rat auf Einberufung
 durch seinen Präsidenten oder auf Gesuch von mindestens vier seiner Mitglieder,
 sooft es für die Durchführung seiner Aufgabe notwendig ist. Er versammelt sich
 dort, wo es ihm angezeigt erscheint.
 Art. 20
 Prüft der Rat eine Frage, die ein Mitglied der Organisation besonders interessiert, so
 ladet er dieses ein, ohne Stimmrecht an seinen Besprechungen teilzunehmen.
-Art. 2115
-a) Der Rat prüft den Entwurf eines Arbeitsprogramms und die Haushaltsvoranschläge, die vom Generalsekretär auf Grund der Vorschläge des Schiffssicherheitsausschusses, des Rechtsausschusses, des Ausschusses für den Schutz der Meeresumwelt, des Ausschusses für technische Zusammenarbeit und anderer Organe der
-Organisation ausgearbeitet worden sind; er stellt unter Berücksichtigung dieser
-Vorschläge das Arbeitsprogramm und den Haushalt der Organisation auf und legt
-sie der Versammlung vor, wobei er den allgemeinen Interessen und den Prioritäten
-der Organisation Rechnung trägt.
-b) Der Rat nimmt die Berichte, Vorschläge und Empfehlungen des Schiffssicherheitsausschusses, des Rechtsausschusses, des Ausschusses für den Schutz der Meeresumwelt, des Ausschusses für technische Zusammenarbeit und anderer Organe der
-Organisation entgegen und übermittelt sie mit seinen Bemerkungen und Empfehlungen der Versammlung oder, wenn diese nicht tagt, den Mitgliedern zur Unterrichtung.
+Art. 2114
+a) Der Rat prüft den Entwurf eines Arbeitsprogramms und die Haushaltsvoranschläge, die vom Generalsekretär auf Grund der Vorschläge des Schiffssicherheitsausschusses, des Rechtsausschusses, des Ausschusses für den Schutz der
+Meeresumwelt, des Ausschusses für technische Zusammenarbeit und anderer Organe der Organisation ausgearbeitet worden sind; er stellt unter Berücksichtigung
+dieser Vorschläge das Arbeitsprogramm und den Haushalt der Organisation auf und
+legt sie der Versammlung vor, wobei er den allgemeinen Interessen und den Prioritäten der Organisation Rechnung trägt.
+b) Der Rat nimmt die Berichte, Vorschläge und Empfehlungen des Schiffssicherheitsausschusses, des Rechtsausschusses, des Ausschusses für den Schutz der
+Meeresumwelt, des Ausschusses für technische Zusammenarbeit und anderer Organe der Organisation entgegen und übermittelt sie mit seinen Bemerkungen und
+Empfehlungen der Versammlung oder, wenn diese nicht tagt, den Mitgliedern zur
+Unterrichtung.
 c) Der Rat prüft die unter die Artikel 28, 33, 38 und 43 fallenden Fragen erst, nachdem er den Schiffssicherheitsausschuss, den Rechtsausschuss, den Ausschuss für
+den Schutz der Meeresumwelt oder den Ausschuss für technische Zusammenarbeit
+dazu gehört hat.
 13
 
 14
-15
 
 Fassung gemäss Resolution der Generalversammlung der IMCO vom 15. Nov. 1979,
 von der BVers genehmigt am 9. Dez. 1980 und in Kraft getreten für die Schweiz am
 10. Nov. 1984 (AS 1984 1276, 1982 670; BBl 1980 II 709).
-Fassung gemäss Änderungen der Versammlung der Organisation vom 4. Nov. 1993,
-in Kraft seit 7. Nov. 2002 (AS 2004 3291).
 Fassung gemäss Resolution der Generalversammlung der IMCO vom 17. Nov. 1977,
 von der BVers genehmigt am 9. Dez. 1980 und in Kraft getreten für die Schweiz am
 10. Nov. 1984 (AS 1984 1268, 1982 670; BBl 1980 II 709).
@@ -376,20 +384,18 @@ von der BVers genehmigt am 9. Dez. 1980 und in Kraft getreten für die Schweiz a
 
 Schifffahrt
 
-den Schutz der Meeresumwelt oder den Ausschuss für technische Zusammenarbeit
-dazu gehört hat.
 Art. 22
 Der Rat ernennt, unter Vorbehalt der Genehmigung durch die Versammlung, den
 Generalsekretär. Der Rat trifft die zur Einstellung des nötigen Personals erforderlichen Vorkehren. Er setzt die Anstellungsbedingungen des Generalsekretärs und des
 Personals fest und hält sich dabei möglichst an die durch die Vereinten Nationen und
 ihre Spezialorganisationen getroffenen Anordnungen.
-Art. 2316
+Art. 2315
 Der Rat erstattet der Versammlung auf jeder ordentlichen Tagung über die seit der
 letzten ordentlichen Tagung von der Organisation geleistete Arbeit Bericht.
-Art. 2417
+Art. 2416
 Der Rat unterbreitet der Versammlung die Finanzberichte der Organisation nebst
 seinen Bemerkungen und Empfehlungen.
-Art. 2518
+Art. 2517
 a) Der Rat kann Abkommen schliessen oder Anordnungen über die Beziehungen
 der Organisation zu anderen Organisationen – wie in Teil XV vorgesehen – treffen.
 Diese Abkommen und Anordnungen bedürfen der Genehmigung durch die Versammlung.
@@ -397,15 +403,17 @@ b) Im Hinblick auf Teil XV und die von den jeweiligen Ausschüssen aufgrund der
 Artikel 28, 33, 38 und 43 zu anderen Organismen unterhaltenen Beziehungen ist der
 Rat zwischen den Tagungen der Versammlung für die Beziehungen zu anderen
 Organisationen verantwortlich .
-Art. 2619
+Art. 2618
 Zwischen den Tagungen der Versammlung nimmt der Rat alle Aufgaben der Organisation wahr, ausgenommen die Abgabe von Empfehlungen gemäss Artikel 15
-Buchstabe i). Insbesondere koordiniert der Rat die Tätigkeit der Organe der Organi16
+Buchstabe i). Insbesondere koordiniert der Rat die Tätigkeit der Organe der Organisation und kann die für die wirksame Arbeit der Organisation unbedingt erforderlichen Änderungen des Arbeitsprogramms vornehmen.
+
+15
+
+16
 
 17
 
 18
-
-19
 
 8
 
@@ -426,13 +434,11 @@ Schaffung einer Internationalen Seeschifffahrtsorganisation
 
 0.747.305.91
 
-sation und kann die für die wirksame Arbeit der Organisation unbedingt erforderlichen Änderungen des Arbeitsprogramms vornehmen.
-
 VII. Teil
 Seesicherheitskomitee
-Art. 2720
+Art. 2719
 Das Seesicherheitskomitee setzt sich aus allen Mitgliedern zusammen.
-Art. 2821
+Art. 2820
 a) Der Schiffssicherheitsausschuss prüft alle in den Zuständigkeitsbereich der
 Organisation fallenden Fragen, wie zum Beispiel die Navigationshilfen, Bau und
 Ausrüstung von Schiffen, Bemannung der Schiffe unter dem Gesichtspunkt der
@@ -446,12 +452,13 @@ ihm durch dieses Abkommen, von der Versammlung oder vom Rat übertragenen
 Aufgaben sowie aller Aufgaben im Sinne dieses Artikels, die ihm durch die Bestimmungen oder auf Grund einer anderen internationalen Übereinkunft übertragen
 und von der Organisation angenommen werden.
 c) Der Schiffssicherheitsausschuss wird im Hinblick auf Artikel 25, auf Ersuchen
-der Versammlung und22 des Rates, oder wenn er dies im Interesse seiner eigenen
+der Versammlung und21 des Rates, oder wenn er dies im Interesse seiner eigenen
 Arbeit für nützlich hält, enge Beziehungen zu anderen Organismen unterhalten,
 soweit dies den Zielen der Organisation dienlich ist.
-Art. 2923
+Art. 2922
 Der Schiffssicherheitsausschuss unterbreitet dem Rat:
-a)
+
+19
 
 20
 
@@ -459,10 +466,18 @@ a)
 
 22
 
-23
+a)
 
 von ihm ausgearbeitete Vorschläge betreffend Sicherheitsvorschriften oder
 die Änderungen von Sicherheitsvorschriften;
+
+b)
+
+von ihm ausgearbeitete Empfehlungen und Richtlinien;
+
+c)
+
+einen Bericht über seine Arbeit seit der letzten Tagung des Rates.
 
 Fassung gemäss Resolution der ausserordentlichen Versammlung der IMCO vom 17. Okt.
 1974, von der BVers genehmigt am 24. Sept. 1975 und in Kraft getreten für die Schweiz
@@ -480,24 +495,17 @@ von der BVers genehmigt am 9. Dez. 1980 und in Kraft getreten für die Schweiz a
 9
 
 0.747.305.91
-b)
-
-von ihm ausgearbeitete Empfehlungen und Richtlinien;
-
-c)
-
-einen Bericht über seine Arbeit seit der letzten Tagung des Rates.
 
 Schifffahrt
 
-Art. 3024
+Art. 3023
 Das Seesicherheitskomitee tritt jährlich mindesten einmal zu einer Tagung zusammen. An jeder Jahrestagung ernennt es sein Büro und erlässt sein eigenes Reglement.
-Art. 3125
+Art. 3124
 Ungeachtet gegenteiliger Bestimmungen dieses Übereinkommens, aber vorbehältlich des Artikels 27, hat der Schiffssicherheitsausschuss bei der Wahrnehmung der
 ihm durch die Bestimmungen oder auf Grund eines internationalen Übereinkommens oder einer anderen Übereinkunft übertragenen Aufgaben den einschlägigen
 Bestimmungen des betreffenden Übereinkommens oder der betreffenden Übereinkunft zu entsprechen, insbesondere was die Regeln über das anzuwendende Verfahren anbetrifft.
 
-VIII. Teil26
+VIII. Teil25
 Rechtsausschuss
 Art. 32
 Der Rechtsausschuss besteht aus allen Mitgliedern.
@@ -507,11 +515,13 @@ Organisation.
 b) Der Rechtsausschuss trifft alle erforderlichen Massnahmen, um die ihm durch
 dieses Abkommen, von der Versammlung oder vom Rat übertragenen Aufgaben
 sowie alle Aufgaben im Sinne dieses Artikel wahrzunehmen, die ihm durch die
+Bestimmungen oder auf Grund einer anderen internationalen Übereinkunft übertragen und von der Organisation angenommen werden.
+
+23
+
 24
 
 25
-
-26
 
 10
 
@@ -522,8 +532,8 @@ Aufgehoben durch Resolution der fünften ausserordentlichen Versammlung der IMCO
 vom 17. Okt. 1974, von der BVers genehmigt am 24. Sept. 1975 (AS 1978 365;
 BBl 1975 I 929). Fassung gemäss Resolution der Generalversammlung der IMCO vom
 14. Nov. 1975, von der BVers genehmigt am 9. Dez. 1980 und in Kraft getreten für die
-Schweiz am 22. Mai 1982 (AS 1982 671 670; BBl 1980 II 709). Umnumerierung der
-Art. 32–42 in Art. 31–41 durch Resolution der Generalversammlung der IMCO vom
+Schweiz am 22. Mai 1982 (AS 1982 671 670; BBl 1980 II 709). Umnumerierung der Art.
+32–42 in Art. 31–41 durch Resolution der Generalversammlung der IMCO vom
 17. Nov. 1977, von der BVers genehmigt am 9. Dez. 1980 und in Kraft getreten für die
 Schweiz am 10. Nov. 1984 (AS 1984 1268, 1982 670; BBl 1980 II 709). Die Verweise
 auf diese Art. wurden entsprechend geändert.
@@ -535,8 +545,7 @@ Schaffung einer Internationalen Seeschifffahrtsorganisation
 
 0.747.305.91
 
-Bestimmungen oder auf Grund einer anderen internationalen Übereinkunft übertragen und von der Organisation angenommen werden.
-c) Der Rechtsausschuss wird im Hinblick auf Artikel 25, auf Ersuchen der Versammlung und27 des Rates oder wenn er dies im Interesse seiner eigenen Arbeit für
+c) Der Rechtsausschuss wird im Hinblick auf Artikel 25, auf Ersuchen der Versammlung und26 des Rates oder wenn er dies im Interesse seiner eigenen Arbeit für
 nützlich hält, enge Beziehungen zu anderen Organismen unterhalten, soweit dies den
 Zielen der Organisation dienlich ist.
 Art. 34
@@ -560,7 +569,7 @@ anderen Übereinkunft übertragenen Aufgaben den einschlägigen Bestimmungen des
 betreffenden Übereinkommens oder der betreffenden Übereinkunft zu entsprechen,
 insbesondere was die Regeln über das anzuwendende Verfahren anbetrifft.
 
-IX. Teil28
+IX. Teil27
 Ausschuss für den Schutz der Meeresumwelt
 Art. 37
 Der Ausschuss für den Schutz der Meeresumwelt besteht aus allen Mitgliedern.
@@ -568,9 +577,14 @@ Art. 38
 Der Ausschuss für den Schutz der Meeresumwelt prüft alle Angelegenheiten, die in
 den Zuständigkeitsbereich der Organisation fallen und die sich auf die Verhütung
 und Bekämpfung der Meeresverschmutzung durch Schiffe beziehen; insbesondere
+a)
+
+26
+
 27
 
-28
+nimmt er alle Aufgaben wahr, die der Organisation durch die Bestimmungen
+oder auf Grund internationaler Übereinkünfte zur Verhütung und Bekämp-
 
 Worte eingefügt durch Resolution der Generalversammlung der IMCO vom
 17. Nov. 1977, von der BVers genehmigt am 9. Dez. 1980 und in Kraft getreten für die
@@ -585,12 +599,7 @@ von der BVers genehmigt am 9. Dez. 1980 und in Kraft getreten für die Schweiz a
 
 Schifffahrt
 
-a)
-
-nimmt er alle Aufgaben wahr, die der Organisation durch die Bestimmungen
-oder auf Grund internationaler Übereinkünfte zur Verhütung und Bekämpfung der Meeresverschmutzung durch Schiffe übertragen werden oder werden können, vor allem hinsichtlich der Annahme und Änderung von Vorschriften oder sonstigen Bestimmungen, gemäss den betreffenden
-Übereinkünften;
-
+fung der Meeresverschmutzung durch Schiffe übertragen werden oder werden können, vor allem hinsichtlich der Annahme und Änderung von Vorschriften oder sonstigen Bestimmungen, gemäss den betreffenden Übereinkünften;
 b)
 
 prüft er geeignete Massnahmen, um die Durchsetzung der unter Buchstabe
@@ -617,9 +626,7 @@ Art. 39
 Der Ausschuss für den Schutz der Meeresumwelt unterbreitet dem Rat
 a)
 
-von ihm ausgearbeitete Vorschläge für Vorschriften zur Verhütung und
-Bekämpfung der Meeresverschmutzung durch Schiffe und für Änderungen
-dieser Vorschriften;
+von ihm ausgearbeitete Vorschläge für Vorschriften zur Verhütung und Bekämpfung der Meeresverschmutzung durch Schiffe und für Änderungen dieser Vorschriften;
 
 b)
 
@@ -637,13 +644,14 @@ Ungeachtet gegenteiliger Bestimmungen dieses Abkommens, aber vorbehältlich des
 Artikels 37, hat der Ausschuss für den Schutz der Meeresumwelt bei der Wahrnehmung der ihm durch die Bestimmungen oder auf Grund eines internationalen Abkommens oder einer anderen Übereinkunft übertragenen Aufgaben den einschlägigen Bestimmungen des betreffenden Übereinkommens oder der betreffenden
 Übereinkunft zu entsprechen, insbesondere was die Regeln über das anzuwendende
 Verfahren anbetrifft.
+
 12
 
 Schaffung einer Internationalen Seeschifffahrtsorganisation
 
 0.747.305.91
 
-X. Teil29
+X. Teil28
 Ausschuss für technische Zusammenarbeit
 Art. 42
 Der Ausschuss für technische Zusammenarbeit besteht aus allen Mitgliedern.
@@ -678,7 +686,7 @@ Art. 45
 Der Ausschuss für technische Zusammenarbeit tritt mindestens einmal im Jahr
 zusammen. Er wählt alljährlich sein Büro und gibt sich eine Geschäftsordnung.
 
-29
+28
 
 Eingefügt durch Resolution der Generalversammlung der IMCO vom 17. Nov. 1977,
 von der BVers genehmigt am 9. Dez. 1980 und in Kraft getreten für die Schweiz am
@@ -696,12 +704,12 @@ Artikels 42, hat der Ausschuss für technische Zusammenarbeit bei der Wahrnehmun
 Übereinkommens oder der betreffenden Übereinkunft zu entsprechen, insbesondere
 was die Regeln über das anzuwendende Verfahren anbetrifft.
 
-XI. Teil30
+XI. Teil29
 Das Sekretariat
-Art. 4731
+Art. 4730
 Das Sekretariat besteht aus dem Generalsekretär und dem für die Organisation
 erforderlichen sonstigen Personal. Der Generalsekretär ist der leitende Verwaltungsbeamte der Organisation und stellt – vorbehältlich des Artikel 22 – ihr Personal ein.
-Art. 4832
+Art. 4831
 Das Sekretariat führt alle für die Erledigung der Aufgaben der Organisation erforderlichen Akten; es verfasst, sammelt und verteilt die Schriftstücke, Arbeitsunterlagen, Tagesordnungen, Sitzungsberichte und Mitteilungen, die für die Arbeit der
 Organisation benötigt werden.
 Art. 49
@@ -712,16 +720,18 @@ Art. 50
 Der Generalsekretär hat die Mitglieder über die Tätigkeit der Organisation auf dem
 laufenden zu halten. Jedes Mitglied kann einen oder mehrere Vertreter bezeichnen,
 die für die Verbindung mit dem Generalsekretär sorgen.
+
+29
+
 30
 
 31
 
-32
-
 14
 
 Umnumerierung der Teile VIII – XVII in XI – XX bzw. der Art. 33 – 63 in 43 – 73 durch
-Resolution der Generalversammlung der IMCO vom 17. Nov. 1977, von der BVers genehmigt am 9. Dez. 1980 und in Kraft getreten für die Schweiz am 10. Nov. 1984
+Resolution der Generalversammlung der IMCO vom 17. Nov. 1977, von der BVers
+genehmigt am 9. Dez. 1980 und in Kraft getreten für die Schweiz am 10. Nov. 1984
 (AS 1984 1268, 1982 670; BBl 1980 II 709). Die Verweise auf die Teile und Art. wurden
 entsprechend geändert.
 Fassung gemäss Resolution der Generalversammlung der IMCO vom 14. Nov. 1975,
@@ -738,15 +748,16 @@ Schaffung einer Internationalen Seeschifffahrtsorganisation
 Art. 51
 Für die Erfüllung ihrer Pflichten haben der Generalsekretär und dass Personal keinerlei Instruktionen seitens einer Regierung oder einer der Organisation nicht angehörenden Behörde einzuverlangen oder anzunehmen. Sie haben sich jeder Handlung,
 die mit ihrer Stellung als internationale Beamte unvereinbar ist, zu enthalten und
-sind nur der Organisation verantwortlich. Jedes Mitglied der Organisation verpflichtet sich, den ausschliesslich internationalen Charakter der Funktionen des Generalsekretärs und des Personals anzuerkennen und nicht zu versuchen, diese in der
-Erfüllung ihrer Aufgaben zu beeinflussen.
-Art. 5233
+sind nur der Organisation verantwortlich. Jedes Mitglied der Organisation verpflichtet sich, den ausschliesslich internationalen Charakter der Funktionen des
+Generalsekretärs und des Personals anzuerkennen und nicht zu versuchen, diese in
+der Erfüllung ihrer Aufgaben zu beeinflussen.
+Art. 5232
 Der Generalsekretär nimmt alle sonstigen Aufgaben wahr, die ihm durch dieses
 Abkommen, von der Versammlung oder vom Rat übertragen werden.
 
 XII. Teil
 Finanzen
-Art. 5334
+Art. 5333
 Jedes Mitglied kommt selbst für die Bezüge, Reisekosten und sonstigen Aufwendungen seiner Delegation bei den Sitzungen der Organisation auf.
 Art. 54
 Der Rat überprüft die durch das Generalsekretariat aufgestellten Abrechnungen und
@@ -757,9 +768,9 @@ den Vereinten Nationen abgeschlossen werden, überprüft und genehmigt die Versa
 b. Die Versammlung verteilt die Ausgaben auf alle Mitglieder gemäss einer von ihr
 aufgestellten Skala, die den bezüglichen Vorschlägen des Rates Rechnung trägt.
 
-33
+32
 
-34
+33
 
 Fassung gemäss Resolution der Generalversammlung der IMCO vom 14. Nov. 1975,
 von der BVers genehmigt am 9. Dez. 1980 und in Kraft getreten für die Schweiz am
@@ -774,14 +785,14 @@ von der BVers genehmigt am 9. Dez. 1980 und in Kraft getreten für die Schweiz a
 
 Schifffahrt
 
-Art. 5635
+Art. 5634
 Ein Mitglied, das seinen finanziellen Verpflichtungen gegenüber der Organisation
 binnen einem Jahr nach dem Fälligkeitstermin nicht nachkommt, hat in der Versammlung, im Rat, im Schiffssicherheitsausschuss, im Rechtsausschuss, im Ausschuss für den Schutz der Meeresumwelt und im Ausschuss für technische Zusammenarbeit kein Stimmrecht; die Versammlung kann, wenn die es wünscht, von
 dieser Bestimmung abweichen.
 
 XIII. Teil
 Abstimmung
-Art. 5736
+Art. 5735
 Soweit dieses Abkommen oder eine andere internationale Übereinkunft, die der
 Versammlung, dem Rat, dem Schiffssicherheitsausschuss, dem Rechtsausschuss,
 dem Ausschuss für den Schutz der Meeresumwelt oder dem Ausschuss für technische Zusammenarbeit Aufgaben überträgt, nichts anderes vorsieht, gelten folgende
@@ -809,9 +820,9 @@ b. Die Versammlung kann, sofern notwendig, mit Zweidrittelsmehrheit den Sitz der
 Organisation an einen andern Ort verlegen.
 c. Erachtet es der Rat für notwendig, so kann sich die Versammlung auch an irgendeinem andern Orte als am Sitz versammeln.
 
-35
+34
 
-36
+35
 
 16
 
@@ -828,10 +839,11 @@ Schaffung einer Internationalen Seeschifffahrtsorganisation
 
 XV. Teil
 Beziehungen zu den Vereinten Nationen und anderen Organisationen
-Art. 5937
-Die Organisation ist gemäss Artikel 57 der Charta der Vereinten Nationen38 als
-Sonderorganisation auf dem Gebiet der Schiffahrt und der Auswirkungen der Schiffahrt auf die Meeresumwelt mit den Vereinten Nationen verbunden. Diese Beziehung wird auf Grund des Artikels 63 der Charta der Vereinten Nationen durch eine
-nach Artikel 25 dieses Abkommens mit den Vereinten Nationen geschlossene Vereinbarung hergestellt.
+Art. 5936
+Die Organisation ist gemäss Artikel 57 der Charta der Vereinten Nationen als Sonderorganisation auf dem Gebiet der Schiffahrt und der Auswirkungen der Schiffahrt
+auf die Meeresumwelt mit den Vereinten Nationen verbunden. Diese Beziehung
+wird auf Grund des Artikels 63 der Charta der Vereinten Nationen durch eine nach
+Artikel 25 dieses Abkommens mit den Vereinten Nationen geschlossene Vereinbarung hergestellt.
 Art. 60
 Stellt sich eine im gemeinsamen Interesse der Organisation und einer Spezialorganisation der Vereinten Nationen liegende Frage, so arbeitet die Organisation mit jener
 Spezialorganisation zusammen; sie wird im Einvernehmen mit jener Spezialorganisation die Überprüfung solcher Fragen vornehmen und entsprechende Massnahmen
@@ -845,19 +857,17 @@ Die Organisation kann über alle in ihren Zuständigkeitsbereich fallende Fragen
 erforderlichen Abmachungen treffen, um mit den nichtstaatlichen internationalen
 Organisationen zu beraten oder zusammenzuarbeiten.
 Art. 63
-Unter Vorbehalt der Genehmigung durch eine Zweidrittelsmehrheit der Versammlung kann die Organisation innerhalb ihres Zuständigkeitsbereichs von allen internationalen staatlichen oder nichtstaatlichen Organisationen Aufgaben, Hilfsmittel und
-Verpflichtungen übernehmen, die ihr durch internationale Vereinbarungen oder
+Unter Vorbehalt der Genehmigung durch eine Zweidrittelsmehrheit der Versammlung kann die Organisation innerhalb ihres Zuständigkeitsbereichs von allen internationalen staatlichen oder nichtstaatlichen Organisationen Aufgaben, Hilfsmittel
+und Verpflichtungen übernehmen, die ihr durch internationale Vereinbarungen oder
 gegenseitig annehmbare Abmachungen übertragen werden, welche zwischen den
 zuständigen Behörden der fraglichen Organisationen getroffen worden sind. Die
 Organisation kann innerhalb ihres Zuständigkeitsbereiches ebenfalls alle Verwaltungsaufgaben übernehmen, die einer Regierung durch eine internationale Vereinbarung übertragen werden.
-37
 
-38
+36
 
 Fassung gemäss Resolution der Generalversammlung der IMCO vom 17. Nov. 1977,
 von der BVers genehmigt am 9. Dez. 1980 und in Kraft getreten für die Schweiz am
 10. Nov. 1984 (AS 1984 1268, 1982 670; BBl 1980 II 709).
-SR 0.120
 
 17
 
@@ -870,8 +880,9 @@ Rechtsfähigkeit, Privilegien und Immunitäten
 Art. 64
 Die Rechtsfähigkeit sowie die Privilegien und Immunitäten, die der Organisation
 zuerkannt werden oder die ihr an und für sich zukommen, werden durch das durch
-die Generalversammlung der Vereinten Nationen am 21. November 1947 genehmigte allgemeine Abkommen über die Privilegien und Immunitäten der Spezialorganisationen umschrieben und durch dieses geregelt. Vorbehalten bleiben die Abänderungen, die durch den endgültigen (oder revidierten) Text des durch die Organisation
-gemäss den Abschnitten 36 und 38 des genannten allgemeinen Abkommens genehmigten Anhangs angebracht werden können.
+die Generalversammlung der Vereinten Nationen am 21. November 1947 genehmigte allgemeine Abkommen über die Privilegien und Immunitäten der Spezialorganisationen umschrieben und durch dieses geregelt. Vorbehalten bleiben die
+Abänderungen, die durch den endgültigen (oder revidierten) Text des durch die
+Organisation gemäss den Abschnitten 36 und 38 des genannten allgemeinen Abkommens genehmigten Anhangs angebracht werden können.
 Art. 65
 Jedes Mitglied, das dem genannten allgemeinen Abkommen nicht beigetreten ist,
 verpflichtet sich, hinsichtlich der Organisation die Bestimmungen des Anhangs II
@@ -879,11 +890,10 @@ des vorliegenden Abkommens anzuwenden.
 
 XVII. Teil
 Abänderungen
-Art. 6639
+Art. 6637
 Änderungsvorschläge zu diesem Übereinkommen werden den Mitgliedern vom
 Generalsekretär mindestens sechs Monate vor ihrer Beratung durch die Versammlung übermittelt. Ihre Annahme bedarf der Zweidrittelmehrheit der Versammlung.
-Jede Änderung tritt zwölf Monate nach ihrer Annahme durch zwei Drittel der
-ordentlichen Mitglieder der Organisation für alle Mitglieder in Kraft. Erklärt ein
+Jede Änderung tritt zwölf Monate nach ihrer Annahme durch zwei Drittel der ordentlichen Mitglieder der Organisation für alle Mitglieder in Kraft. Erklärt ein
 Mitglied binnen 60 Tagen seit Beginn dieser zwölfmonatigen Frist, dass es wegen
 einer Änderung aus der Organisation austritt, so wird dieser Austritt, ungeachtet der
 Bestimmungen von Artikel 58, im Zeitpunkt des Inkrafttretens der Änderung rechtskräftig.
@@ -891,7 +901,7 @@ Art. 67
 Jede gemäss Artikel 66 angenommene Abänderung wird beim Generalsekretär der
 Vereinten Nationen, der allen Mitgliedern ohne Verzug davon Kenntnis gibt, hinterlegt.
 
-39
+37
 
 18
 
@@ -910,7 +920,7 @@ Generalsekretär der Vereinten Nationen. Der Generalsekretär unterrichtet die M
 
 XVIII. Teil
 Auslegung
-Art. 6940
+Art. 6938
 Jede Frage oder Streitigkeit betreffend die Auslegung oder Anwendung dieses
 Abkommens wird zur Beilegung der Versammlung unterbreitet oder auf andere, von
 den Streitparteien vereinbarte Weise beigelegt. Dieser Artikel schliesst nicht aus,
@@ -945,7 +955,7 @@ Annahme.
 Die Annahme wird durch Hinterlegung einer Urkunde beim Generalsekretär der
 Vereinten Nationen vollzogen.
 
-40
+38
 
 Fassung gemäss Resolution der Generalversammlung der IMCO vom 14. Nov. 1975,
 von der BVers genehmigt am 9. Dez. 1980 und in Kraft getreten für die Schweiz am
@@ -954,6 +964,7 @@ von der BVers genehmigt am 9. Dez. 1980 und in Kraft getreten für die Schweiz a
 19
 
 0.747.305.91
+
 Art. 72
 
 Schifffahrt
@@ -1019,7 +1030,7 @@ So geschehen zu Genf, den 6. März 1948.
 
 Schifffahrt
 
-Anhang I41
+Anhang I39
 Anhang II
 (in Artikel 65 erwähnt)
 
@@ -1043,17 +1054,17 @@ passen sich die Mitgliedstaaten möglichst den Standardklauseln des allgemeinen
 Abkommens betreffend die Privilegien und Immunitäten der Spezialorganisationen
 an.
 
-41
+39
 
 22
 
 Gegenstandslos. Siehe heute die Art. 16 und 17 des Abk.
 
-Schaffung einer Internationalen Seeschifffahrtsorganisation
-
 0.747.305.91
 
-Geltungsbereich des Abkommens am 5. März 2004
+Schaffung einer Internationalen Seeschifffahrtsorganisation
+
+Geltungsbereich des Abkommens am 27. August 2003
 Vertragsstaaten
 
 Ratifikation
@@ -1061,6 +1072,8 @@ Beitritt (B)
 Unterzeichnet ohne
 Ratifikationsvorbehalt
 (U)
+
+In-Kraft-Treten
 
 Ägypten
 Albanien
@@ -1095,7 +1108,7 @@ Deutschland
 Dominica
 Dominikanische Republik
 Dschibuti
-Ecuador*
+Ekuador*
 El Salvador
 Eritrea
 Estland
@@ -1127,26 +1140,6 @@ Gabun
 31. Dezember
 5. April
 17. Februar
-1. März
-1. Juli
-19. Dezember
-4. März
-4. November
-3. Juni
-7. Januar
-18. Dezember
-25. August
-20. Februar
-12. Juli
-12. Februar
-31. August
-31. Januar
-14. März
-21. April
-9. April
-1. April
-
-In-Kraft-Treten
 
 1958
 1993
@@ -1171,24 +1164,6 @@ In-Kraft-Treten
 1984
 1960
 1972
-1973
-1997
-1999
-1981
-1960
-1959
-1959 U
-1979
-1953
-1979
-1956
-1981
-1993
-1992
-1983
-1959
-1952
-1976
 
 17. März
 24. Mai
@@ -1213,24 +1188,6 @@ In-Kraft-Treten
 31. Dezember
 5. April
 17. Februar
-1. März
-1. Juli
-19. Dezember
-4. März
-4. November
-3. Juni
-7. Januar
-18. Dezember
-17. März
-20. Februar
-17. März
-12. Februar
-31. August
-31. Januar
-14. März
-21. April
-17. März
-1. April
 
 1958
 1993
@@ -1255,7 +1212,61 @@ In-Kraft-Treten
 1984
 1960
 1972
-1973
+
+1. Juli
+19. Dezember
+4. März
+4. November
+3. Juni
+7. Januar
+18. Dezember
+25. August
+20. Februar
+12. Juli
+12. Februar
+31. August
+31. Januar
+14. März
+21. April
+9. April
+1. April
+
+1997
+1999
+1981
+1960
+1959
+1959 U
+1979
+1953
+1979
+1956
+1981
+1993
+1992
+1983
+1959
+1952
+1976
+
+1. Juli
+19. Dezember
+4. März
+4. November
+3. Juni
+7. Januar
+18. Dezember
+17. März
+20. Februar
+17. März
+12. Februar
+31. August
+31. Januar
+14. März
+21. April
+17. März
+1. April
+
 1997
 1999
 1981
@@ -1308,7 +1319,6 @@ Israel
 Italien
 Jamaika
 Japan
-Jemen
 Jordanien
 Kambodscha*
 Kamerun
@@ -1317,7 +1327,6 @@ Kap Verde
 Kasachstan
 Katar
 Kenia
-Kiribati
 Kolumbien
 Komoren
 Kongo (Brazzaville)
@@ -1330,6 +1339,8 @@ Kuwait
 Lettland
 Libanon
 Liberia
+Libyen
+Litauen
 
 11. Januar
 22. Juni
@@ -1352,7 +1363,6 @@ Liberia
 28. Januar
 11. Mai
 17. März
-14. März
 9. November
 3. Januar
 1. Mai
@@ -1361,7 +1371,6 @@ Liberia
 11. März
 19. Mai
 22. August
-28. Oktober
 19. November
 3. August
 5. September
@@ -1374,6 +1383,8 @@ Liberia
 1. März
 3. Mai
 6. Januar
+16. Februar
+7. Dezember
 
 24
 
@@ -1400,7 +1411,6 @@ In-Kraft-Treten
 1957
 1976
 1958
-1979
 1973
 1961
 1961
@@ -1409,7 +1419,6 @@ In-Kraft-Treten
 1994
 1977
 1973
-2003
 1974
 2001
 1975
@@ -1422,6 +1431,8 @@ In-Kraft-Treten
 1993
 1966
 1959
+1970
+1995
 
 11. Januar
 22. Juni
@@ -1444,7 +1455,6 @@ In-Kraft-Treten
 17. März
 11. Mai
 17. März
-14. März
 9. November
 3. Januar
 1. Mai
@@ -1453,7 +1463,6 @@ In-Kraft-Treten
 11. März
 19. Mai
 22. August
-28. Oktober
 19. November
 3. August
 5. September
@@ -1466,6 +1475,8 @@ In-Kraft-Treten
 1. März
 3. Mai
 6. Januar
+16. Februar
+7. Dezember
 
 1979
 1993
@@ -1488,7 +1499,6 @@ In-Kraft-Treten
 1958
 1976
 1958
-1979
 1973
 1961
 1961
@@ -1497,7 +1507,6 @@ In-Kraft-Treten
 1994
 1977
 1973
-2003
 1974
 2001
 1975
@@ -1510,6 +1519,8 @@ In-Kraft-Treten
 1993
 1966
 1959
+1970
+1995
 
 Schaffung einer Internationalen Seeschifffahrtsorganisation
 
@@ -1521,8 +1532,6 @@ Unterzeichnet ohne
 Ratifikationsvorbehalt
 (U)
 
-Libyen
-Litauen
 Luxemburg
 Madagaskar
 Malawi
@@ -1544,7 +1553,7 @@ Namibia
 Nepal
 Neuseeland
 Nicaragua
-Niederlande
+Niederlande*
 Aruba
 Niederländische Antillen
 Nigeria
@@ -1558,15 +1567,15 @@ Paraguay
 Peru
 Philippinen
 Polen*
-Portugal*
-Macau
+Portugal
 Rumänien
 Russland
 Salomoninseln
 Samoa
+San Marino
+São Tomé und Príncipe
+Saudi-Arabien
 
-16. Februar
-7. Dezember
 14. Februar
 8. März
 19. Januar
@@ -1603,18 +1612,18 @@ Samoa
 9. November
 16. März
 17. März
-2. Februar
 28. April
 24. Dezember
 27. Juni
 25. Oktober
+12. März
+9. Juli
+25. Februar
 
 0.747.305.91
 
 In-Kraft-Treten
 
-1970
-1995
 1991 B
 1961
 1989
@@ -1651,14 +1660,14 @@ In-Kraft-Treten
 1964
 1960
 1976
-1990
 1965
 1958
 1988
 1996
+2002
+1990
+1969
 
-16. Februar
-7. Dezember
 14. Februar
 8. März
 19. Januar
@@ -1695,14 +1704,14 @@ In-Kraft-Treten
 9. November
 16. März
 17. März
-2. Februar
 28. April
 24. Dezember
 27. Juni
 25. Oktober
+12. März
+9. Juli
+25. Februar
 
-1970
-1995
 1991
 1961
 1989
@@ -1739,11 +1748,13 @@ In-Kraft-Treten
 1964
 1960
 1976
-1990
 1965
 1958
 1988
 1996
+2002
+1990
+1969
 25
 
 0.747.305.91
@@ -1758,25 +1769,14 @@ Unterzeichnet ohne
 Ratifikationsvorbehalt
 (U)
 
-San Marino
-12. März
-St. Kitts und Nevis
-8. Oktober
-St. Lucia
-10. April
-St. Vincent und die Grenadinen 29. April
-São Tomé und Príncipe
-9. Juli
-Saudi-Arabien
-25. Februar
 Schweden*
 27. April
-20. Juli
 Schweiz*
+20. Juli
 Senegal
 7. November
-Serbien und Montenegro
 11. Dezember
+Serbien und Montenegro*
 Seychellen
 13. Juni
 Sierra Leone
@@ -1789,18 +1789,23 @@ Slowenien
 10. Februar
 Somalia
 4. April
-Spanien*
 23. Januar
+Spanien*
 Sri Lanka
 6. April
-Südafrika
-28. Februar
+St. Kitts und Nevis
+8. Oktober
+St. Lucia
+10. April
+St. Vincent und die Grenadinen 29. April
 Sudan
 5. Juli
 Suriname
 14. Oktober
 Syrien
 28. Januar
+Südafrika
+28. Februar
 Tansania
 8. Januar
 Thailand
@@ -1815,8 +1820,8 @@ Tschechische Republik
 18. Juni
 Tunesien
 23. Mai
-Türkei*
 25. März
+Türkei*
 Turkmenistan
 26. August
 Ukraine
@@ -1830,8 +1835,8 @@ Vanuatu
 Venezuela
 27. Oktober
 Vereinigte Arabische Emirate 4. März
-Vereinigte Staaten*
 17. August
+Vereinigte Staaten*
 Vereinigtes Königreich
 14. Februar
 Vietnam
@@ -1846,12 +1851,6 @@ Vorbehalte und Erklärungen siehe hiernach.
 
 In-Kraft-Treten
 
-2002
-2001
-1980
-1981
-1990
-1969
 1959
 1955
 1960
@@ -1864,10 +1863,13 @@ In-Kraft-Treten
 1978
 1962
 1972
-1995
+2001
+1980
+1981
 1974
 1976
 1963
+1995
 1974
 1973
 1983
@@ -1888,12 +1890,6 @@ In-Kraft-Treten
 1984
 1973
 
-12. März
-8. Oktober
-10. April
-29. April
-9. Juli
-25. Februar
 27. April
 17. März
 7. November
@@ -1906,10 +1902,13 @@ In-Kraft-Treten
 4. April
 23. Januar
 6. April
-28. Februar
+8. Oktober
+10. April
+29. April
 5. Juli
 14. Oktober
 28. Januar
+28. Februar
 8. Januar
 20. September
 20. Juni
@@ -1930,12 +1929,6 @@ In-Kraft-Treten
 12. Juni
 21. November
 
-2002
-2001
-1980
-1981
-1990
-1969
 1959
 1958
 1960
@@ -1948,10 +1941,13 @@ In-Kraft-Treten
 1978
 1962
 1972
-1995
+2001
+1980
+1981
 1974
 1976
 1963
+1995
 1974
 1973
 1983
@@ -1983,11 +1979,6 @@ Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit
 dem 1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der
 Volksrepublik China. Auf Grund der chinesischen Erklärung vom 19. Dezember 1984
 ist das Übereinkommen seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.
-Vom 2. Februar 1990 bis zum 19. Dezember 1999 war das Übereinkommen auf
-Grund einer Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem
-20. Dezember 1999 bildet Macau eine Besondere Verwaltungsregion (SAR) der
-Volksrepublik China. Auf Grund der chinesischen Erklärung vom 13. April 1987 ist
-das Übereinkommen seit dem 20. Dezember 1999 auch in der SAR Macau anwendbar.
 Dänemark
 Die dänische Regierung unterstützt das während der ersten Versammlung der Organisation im Januar 1959 angenommene Arbeitsprogramm und ist der Auffassung, dass
 die Organisation ihren Beitrag zur Entwicklung der Schiffahrt und des Seehandels in
@@ -2005,6 +1996,13 @@ Finnland
 Gleiche Erklärung wie Dänemark.
 Griechenland
 Gleiche Erklärung wie Dänemark.
+Indien
+Bei der Annahme des Übereinkommens über die Zwischenstaatliche Beratende
+Seeschiffahrts-Organisation erklärt die indische Regierung, dass alle Massnahmen,
+die sie getroffen hat oder treffen wird, um ihre einheimische Schiffahrt und ihre
+Schiffahrtsindustrien zu fördern oder zu unterstützen (z. B. die Anleihefinanzierung
+einheimischer Schiffahrtsgesellschaften zu angemessenen oder begünstigten Zinssätzen oder die Zuteilung von Schiffsfrachten, die der Regierung gehören oder ihrer
+Kontrolle unterstehen, an einheimische Schiffe oder die Reservierung des Küsten-
 
 27
 
@@ -2012,13 +2010,7 @@ Gleiche Erklärung wie Dänemark.
 
 Schifffahrt
 
-Indien
-Bei der Annahme des Übereinkommens über die Zwischenstaatliche Beratende
-Seeschiffahrts-Organisation erklärt die indische Regierung, dass alle Massnahmen,
-die sie getroffen hat oder treffen wird, um ihre einheimische Schiffahrt und ihre
-Schiffahrtsindustrien zu fördern oder zu unterstützen (z. B. die Anleihefinanzierung
-einheimischer Schiffahrtsgesellschaften zu angemessenen oder begünstigten Zinssätzen oder die Zuteilung von Schiffsfrachten, die der Regierung gehören oder ihrer
-Kontrolle unterstehen, an einheimische Schiffe oder die Reservierung des Küstenhandels für die einheimische Schiffahrt), und alle anderen Massnahmen, welche die
+handels für die einheimische Schiffahrt), und alle anderen Massnahmen, welche die
 indische Regierung ausschliesslich zur Förderung der Entwicklung ihrer nationalen
 Schiffahrt trifft, mit den Zielen der Zwischenstaatlichen Beratenden SeeschiffahrtsOrganisation im Sinne des Artikels 1b des Übereinkommens in Einklang stehen.
 Alle von der Organisation angenommenen diesbezüglichen Empfehlungen werden
@@ -2030,7 +2022,10 @@ Bei der Annahme des Übereinkommens erklärt die Regierung der Republik Indonesi
 Seehandels in der ganzen Welt auf dem Gebiet der technischen und nautischen
 Angelegenheiten leisten kann.
 In Angelegenheiten rein kommerzieller oder wirtschaftlicher Art ist die Regierung
-der Auffassung, dass die Unterstützung und Förderung ihrer einheimischen Schifffahrtsindustrien zur Entwicklung ihres Binnen- und Aussenhandels und für Sicherheitszwecke mit den Zielen der Organisation im Sinne des Artikels 1b des Übereinkommens in Einklang stehen.
+der Auffassung, dass die Unterstützung und Förderung ihrer einheimischen
+Schiffahrtsindustrien zur Entwicklung ihres Binnen- und Aussenhandels und für
+Sicherheitszwecke mit den Zielen der Organisation im Sinne des Artikels 1b des
+Übereinkommens in Einklang stehen.
 Die Annahme bewirkt daher keine Änderung der in der Republik Indonesien geltenden Rechtsvorschriften, und jede von der Organisation angenommene diesbezügliche Empfehlung unterliegt der Überprüfung durch die Regierung der Republik
 Indonesien.
 Irak
@@ -2041,20 +2036,21 @@ der Küstenschiffahrt auf einheimische Handelsschiffe, sowie zu allen sonstigen
 Massnahmen zur Entwicklung und Vergrösserung der einheimischen Flotte oder der
 einheimischen Schiffahrt.
 Island
-... Island wird seine Ratifikation erneut überprüfen, wenn in der Folge beschlossen
+...Island wird seine Ratifikation erneut überprüfen, wenn in der Folge beschlossen
 werden sollte, die Zuständigkeit von IMCO so zu erweitern, dass diese sich auch mit
 Fragen rein finanzieller und kommerzieller Art zu befassen hätte.
+...Island legt grossen Nachdruck auf die wirkliche Tragweite von Artikel 59 des
+Übereinkommens betreffend den Austritt.
+Kambodscha
+Bei der Annahme des Übereinkommens über die Zwischenstaatliche Beratende Seeschiffahrts-Organisation erklärt die Königliche Regierung von Kambodscha, dass die
+Massnahmen, die sie getroffen hat oder treffen wird, um ihre einheimische Schiffahrt
+
 28
 
 Schaffung einer Internationalen Seeschifffahrtsorganisation
 
 0.747.305.91
 
-... Island legt grossen Nachdruck auf die wirkliche Tragweite von Artikel 59 des
-Übereinkommens betreffend den Austritt.
-Kambodscha
-Bei der Annahme des Übereinkommens über die Zwischenstaatliche Beratende Seeschiffahrts-Organisation erklärt die Königliche Regierung von Kambodscha, dass die
-Massnahmen, die sie getroffen hat oder treffen wird, um ihre einheimische Schiffahrt
 und ihre Schiffahrtsindustrien zu fördern oder zu unterstützen (z. B. Anleihenfinanzierung einheimischer Schiffahrtsgesellschaften zu angemessenen oder begünstigten
 Zinssätzen oder die Zuteilung von Schiffsfrachten, die der Königlichen Regierung
 gehören oder ihrer Kontrolle unterstehen, an kambodschanische Schiffe oder die
@@ -2076,21 +2072,23 @@ von der Organisation angenommenen einschlägigen Empfehlungen von der Regierung 
 Annahme noch künftig für sich als verbindlich anerkennen, wenn diese Empfehlungen ihrem innerstaatlichen positiven Recht zuwiderlaufen.
 Malaysia
 Mit der Annahme des Übereinkommens über die Zwischenstaatliche Beratende
-Seeschiffahrts-Organisation erklärt die malaysische Regierung, dass alle Massnahmen, die sie gegebenenfalls trifft, um ihre einheimische Schiffahrt und verladende Wirtschaft zu fördern oder zu unterstützen (wie etwa Finanzierung der Anleihen
+Seeschiffahrts-Organisation erklärt die malaysische Regierung, dass alle Massnahmen, die sie gegebenenfalls trifft, um ihre einheimische Schiffahrt und verladende
+Wirtschaft zu fördern oder zu unterstützen (wie etwa Finanzierung der Anleihen
 einheimischer Reedereien zu angemessenen oder sogar Vorzugs-Zinssätzen oder die
 Zuweisung malaysischen Frachtguts an Schiffe, die der malaysischen Regierung
 gehören oder von ihr kontrolliert werden, oder die ausschliessliche Überlassung der
 Küstenschiffahrt an malaysische Schiffe) sowie sonstige Massnahmen, welche sie
 zur Entwicklungsförderung ihrer einheimische Schiffahrt trifft, mit den Zielen der
 Zwischenstaatlichen Beratenden Seeschiffahrts-Organisation im Sinne des Artikels
-1b des Übereinkommens in Einklang stehen. Alle von der Organisation angenom29
+1b des Übereinkommens in Einklang stehen. Alle von der Organisation angenommenen diesbezüglichen Empfehlungen werden daher von der malaysischen Regierung überprüft werden. Die malaysische Regierung erklärt ferner ausdrücklich, dass
+die Annahme des genannten Übereinkommens weder jetzt noch künftig eine Änderung der in Malaysia geltenden einschlägigen Rechtsvorschriften bewirkt.
+
+29
 
 0.747.305.91
 
 Schifffahrt
 
-menen diesbezüglichen Empfehlungen werden daher von der malaysischen Regierung überprüft werden. Die malaysische Regierung erklärt ferner ausdrücklich, dass
-die Annahme des genannten Übereinkommens weder jetzt noch künftig eine Änderung der in Malaysia geltenden einschlägigen Rechtsvorschriften bewirkt.
 Marokko
 Beim Beitritt zu der Organisation legt die Regierung des Königreichs Marokko Wert
 darauf zu erklären, dass sie die Möglichkeit einer Ausweitung des Tätigkeitsbereichs
@@ -2105,9 +2103,11 @@ Die Regierung der Vereinigten Mexikanischen Staaten ist bei der Annahme des
 bezwecken, und erklärt ausdrücklich, dass ihre Annahme der genannten internationale Übereinkunft weder jetzt noch künftig eine Änderung in der Anwendung der
 Gesetze gegen Monopole im Hoheitsgebiet der Republik Mexiko bewirkt.
 Niederlande
-Am 1. Januar 1986 erhielt die Insel Aruba, die ein Teil der Niederländischen Antillen war, die innere Autonomie innerhalb des Königreichs der Niederlande. Diese
-Änderung betrifft nur die internen verfassungsrechtlichen Beziehungen innerhalb
-des Königreichs.
+Vom 2. Februar 1990 bis zum 19. Dezember 1999 war das Übereinkommen auf
+Grund einer Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem
+20. Dezember 1999 bildet Macau eine Besondere Verwaltungsregion (SAR) der
+Volksrepublik China. Auf Grund der chinesischen Erklärung vom 13. April 1987 ist
+das Übereinkommen seit dem 20. Dezember 1999 auch in der SAR Macau anwendbar.
 Norwegen
 Gleiche Erklärung wie Dänemark.
 Polen
@@ -2117,6 +2117,8 @@ ihrer ersten Tagung im Januar 1959 genehmigte Arbeitsprogramm der Organisation
 unterstützt.
 Die Regierung der Polnischen Volksrepublik ist der Auffassung, dass die Organisation ihren Beitrag zur Entwicklung der Schiffahrt und des Seehandels in der ganzen
 Welt auf dem Gebiet der technischen und nautischen Angelegenheiten zu leisten hat.
+Schweden
+Gleiche Erklärung wie Dänemark.
 
 30
 
@@ -2124,8 +2126,6 @@ Schaffung einer Internationalen Seeschifffahrtsorganisation
 
 0.747.305.91
 
-Schweden
-Gleiche Erklärung wie Dänemark.
 Schweiz
 Bei Anlass der Hinterlegung ihrer Ratifikationsurkunde in bezug auf das Abkommen
 zur Schaffung der Intergouvernementalen Beratenden Seeschiffahrts-Organisation
@@ -2160,6 +2160,7 @@ Davon ausgehend, dass die Bestimmungen des Übereinkommens über die Zwischensta
 hiermit erklärt, dass die Ratifizierung dieses Übereinkommens durch die Regierung
 der Vereinigten Staaten von Amerika weder jetzt noch künftig eine Änderung in der
 Anwendung der Antitrustgesetze der Vereinigten Staaten von Amerika bewirkt.
+
 31
 
 0.747.305.91
