@@ -4,8 +4,8 @@ sr: "740.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/496"
 title: "Verordnung vom 1. November 2000 über die Kontingente für 40-Tonnen- sowie Leer- und Leichtfahrten (Fahrten-Kontingentsverordnung)"
 lang: "de"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/496/20030101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-496-20030101-de-pdf-a.pdf"
+version: "2004-11-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/496/20041111/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-496-20041111-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 über die Kontingente für 40-Tonnen- sowie Leer- und
 Leichtfahrten
 (Fahrten-Kontingentsverordnung)
-vom 1. November 2000 (Stand am 14. Januar 2003)
+vom 1. November 2000 (Stand am 16. November 2004)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 4 und 5 des Verkehrsverlagerungsgesetzes vom
@@ -62,7 +62,6 @@ BBl 1999 6971
 1
 
 740.11
-
 Art. 3
 
 Kombinierter Verkehr
@@ -81,6 +80,9 @@ Fahrzeugen beträgt für die Jahre 2001 bis 2004 22 000 Bewilligungen pro Jahr.
 
 für die Jahre 2001 und 2002 hälftig, für die Jahre 2003 und 2004 wird eine Aufteilung von je 150 000 grenzüberschreitenden und 250 000 BinnentransportBewilligungen vorgenommen. Der Anteil des Bundes wird für Bewilligungen für
 grenzüberschreitende Fahrten (Transit, Import, Export), jener der Kantone für Binnentransporte verwendet.3
+3bis Für das Jahr 2004 erhöht sich der Anteil der den Kantonen zugeteilten Bewilligungen für Binnentransporte in dem Umfang, in dem die grenzüberschreitenden
+Bewilligungen nicht benötigt werden. Die Kantone dürfen die zusätzlichen Bewilligungen nur nach Rücksprache mit dem Eidgenössischen Departement für Umwelt,
+Verkehr, Energie und Kommunikation erteilen.4
 4 Die Erteilung der Bewilligungen nach Absatz 2 ist allein Sache des Bundes.
 
 2. Kapitel: Bewilligungen des Bundes
@@ -109,19 +111,20 @@ Gültigkeit der Bewilligung
 
 Einfuhrtransport.
 2 Die Bewilligung verliert zwei Monate nach Ausstellung ihre Gültigkeit.
-3 Bei einem Jahreswechsel verlieren die im Vorjahr ausgestellten Bewilligungen spä-
-
-testens am 10. Januar des Folgejahres ihre Gültigkeit.
 
 3
+4
 
 2
 
 Fassung gemäss Ziff. I der V vom 18. Dez. 2002 (AS 2003 23).
+Eingefügt durch Ziff. I der V vom 10. Nov. 2004 (AS 2004 4567).
 
 Fahrten-Kontingentsverordnung
 
 740.11
+
+3 Bei einem Jahreswechsel verlieren die im Vorjahr ausgestellten Bewilligungen spätestens am 10. Januar des Folgejahres ihre Gültigkeit.
 
 2. Abschnitt: Bewilligung für Leer- und Leichtfahrten
 Art. 6
@@ -140,9 +143,7 @@ stellt.
 
 einzureichen.
 3 Die Bewilligung verliert zwei Monate nach Ausstellung ihre Gültigkeit.
-4 Bei einem Jahreswechsel verlieren die im Vorjahr ausgestellten Bewilligungen spä-
-
-testens am 10. Januar des Folgejahres ihre Gültigkeit.
+4 Bei einem Jahreswechsel verlieren die im Vorjahr ausgestellten Bewilligungen spätestens am 10. Januar des Folgejahres ihre Gültigkeit.
 
 3. Kapitel: Kantonale Bewilligungen
 Art. 8
@@ -155,8 +156,8 @@ ten gemäss der Tabelle in Anhang 1 zugeteilt. Das Eidgenössische Departement f
 Umwelt, Verkehr, Energie und Kommunikation kann auf Antrag der Konferenz der
 Kantonsregierungen die Tabelle ändern.
 2 Die Kantone können ihre Bewilligungen an andere Kantone abtreten, falls deren
-
 Anteil erschöpft ist.
+
 Art. 9
 
 Erteilung der Bewilligung
@@ -165,24 +166,31 @@ Erteilung der Bewilligung
 
 unternehmungen im Güterverkehr in der Form von Tageskarten.
 2 Unter Vorbehalt der entsprechenden Vorschriften dieser Verordnung bestimmen
-
 die Kantone selbständig die Kriterien für die Erteilung der kantonalen
 Bewilligungen und das dafür erforderliche Verfahren.
 3 Die Bewilligung in der Form einer Tageskarte wird von demjenigen Kanton erteilt,
+
 in dem das Fahrzeug bzw. die Fahrzeuggruppe, welche den Transport ausführt, zugelassen ist.
 
-Art. 10
-
-Gültigkeit der Tageskarte
-
-Eine Tageskarte entspricht drei Bewilligungen und berechtigt zu einer oder
-mehreren innerhalb des Schweizer Territoriums an einem bestimmten Tag mit einem
-bestimmten Fahrzeug durchgeführten Fahrten.
 3
 
 740.11
+Art. 10
 
 Kombinierter Verkehr
+
+Gültigkeit der Tageskarte
+
+1 Eine
+
+Tageskarte entspricht drei Bewilligungen und berechtigt zu einer oder
+mehreren innerhalb des Schweizer Territoriums an einem bestimmten Tag mit einem
+bestimmten Fahrzeug durchgeführten Fahrten.
+2 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunika-
+
+tion kann festlegen, dass eine Tageskarte nur noch zwei Bewilligungen entspricht,
+wenn bis Ende 2004 auch mit den zusätzlichen Binnentransportbewilligungen nach
+Artikel 3 Absatz 3bis der Bedarf nicht gedeckt werden kann.5
 
 4. Kapitel: Abgaben
 1. Abschnitt: Abgabe auf Bewilligungen für 40-Tonnen-Fahrten
@@ -190,17 +198,16 @@ Art. 11
 
 Berechnung und Höhe der Abgabe
 
-1
+1 Die Abgabe setzt sich zusammen aus der leistungsabhängigen Schwerverkehrsab-
 
-Die Abgabe setzt sich zusammen aus der leistungsabhängigen
-Schwerverkehrsabgabe (LSVA) für ein Maximalgewicht von 34 t sowie einer fixen
-durchschnittlichen Zusatzabgabe (DZA).
+gabe (LSVA) für ein Maximalgewicht von 34 t sowie einer fixen durchschnittlichen
+Zusatzabgabe (DZA).
 2 Der LSVA-Teil der Abgabe wird für die gesamte von der Bewilligung oder Tages-
 
 karte abgedeckte Strecke auf Schweizer Territorium gemäss gefahrenen Kilometern
 erhoben.
 3 Die DZA für eine Bewilligung oder Tageskarte beträgt:
-CHF
+Fr.
 
 im Jahr 2001
 im Jahr 2002
@@ -212,22 +219,36 @@ im Jahr 2004
 55.–
 55.–
 
-4 Für nicht verwendete Bewilligungen oder Tageskarten erfolgt keine Rückerstattung
-der DZA.
+4 Für nicht verwendete Bewilligungen oder Tageskarten erfolgt keine Rückerstat-
 
+tung der DZA.
 Art. 12
 
 Erhebung der Abgabe für im Ausland zugelassene Fahrzeuge
 
 1 Die DZA ist bei der ersten Zolldurchfahrt in bar zu entrichten.
-2 Für den LSVA-Teil der Abgabe gelten die Artikel 26–29 der Schwerverkehrsab-
+2 Für den LSVA-Teil der Abgabe gelten die Artikel 26–29 der Schwerverkehrsabgabeverordnung vom 6. März 20006 (SVAV) sinngemäss.
 
-gabeverordnung vom 6. März 20004 (SVAV) sinngemäss.
 Art. 13
 
 Erhebung der Abgabe für in der Schweiz zugelassene Fahrzeuge
 
-1 Die Artikel 15–25 SVAV5 finden sinngemäss Anwendung.
+1 Die Artikel 15–25 SVAV7 finden sinngemäss Anwendung.
+
+5
+6
+7
+
+4
+
+Eingefügt durch Ziff. I der V vom 10. Nov. 2004 (AS 2004 4567).
+SR 641.811
+SR 641.811
+
+Fahrten-Kontingentsverordnung
+
+740.11
+
 2 Die Ausgabestelle des Bundes und die Kantone erstellen für die DZA gemäss den
 
 Vorgaben des Bundesamtes eine Rechnung, welche gleichzeitig mit der Bewilligung
@@ -238,25 +259,13 @@ eine anfechtbare Verfügung verlangen.
 
 oder Tageskarte zahlbar.
 
-3
-5
-
-4
-
-SR 641.811
-SR 641.811
-
-Fahrten-Kontingentsverordnung
-
-740.11
-
 2. Abschnitt: Abgabe auf Leer- und Leichtfahrten
 Art. 14
 
 Tarif
 
 Die Abgabe für eine Leer- oder Leichtfahrt ist pauschal und beträgt:
-CHF
+Fr.
 
 im Jahr 2001
 im Jahr 2002
@@ -270,7 +279,7 @@ Art. 15
 80.–
 Erhebung der Abgabe für im Ausland zugelassene Fahrzeuge
 
-Artikel 29 SVAV6 findet sinngemäss Anwendung, wobei für die Bezahlung der Abgabe nur Bargeld angenommen wird.
+Artikel 29 SVAV8 findet sinngemäss Anwendung, wobei für die Bezahlung der Abgabe nur Bargeld angenommen wird.
 Art. 16
 
 Erhebung der Abgabe für in der Schweiz zugelassene Fahrzeuge
@@ -289,6 +298,16 @@ zahlbar.
 Transittransport auf Grund einer Bewilligung nach Artikel 6 verlangen. Dazu muss
 er den Nachweis erbringen, dass der Transittransport durchgeführt worden ist.
 
+8
+
+SR 641.811
+
+5
+
+740.11
+
+Kombinierter Verkehr
+
 5. Kapitel: Schlussbestimmungen
 1. Abschnitt: Vollzug
 Art. 17
@@ -298,32 +317,24 @@ Vollzug durch die Kantone
 1 Die Kantone vollziehen diese Verordnung, soweit der Vollzug nicht dem Bund
 
 zugewiesen oder die kantonale Vollzugshoheit durch spezielle Bundesgesetze beschränkt ist.
-2
-
 Die Kantone erlassen die in ihrem Bereich notwendigen Ausführungsbestimmungen.
 
-6
+2
 
-SR 641.811
-
-5
-
-740.11
-
-Art. 187
-
-Kombinierter Verkehr
+Art. 189
 
 Vollzug durch den Bund
 
-Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation und das Eidgenössische Finanzdepartement erlassen in Absprache mit den Kantonen die in ihren Bereichen notwendigen Ausführungsbestimmungen. Das Eidgenössische Finanzdepartement nach Rücksprache mit dem Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation legt insbesondere die Entschädigung der Kantone im Zusammenhang mit den LastwagenfahrtenKontingenten fest.
+Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation und das Eidgenössische Finanzdepartement erlassen in Absprache mit den Kantonen die in ihren Bereichen notwendigen Ausführungsbestimmungen. Das Eidgenössische Finanzdepartement nach Rücksprache mit dem Eidgenössischen
+Departement für Umwelt, Verkehr, Energie und Kommunikation legt insbesondere
+die Entschädigung der Kantone im Zusammenhang mit den LastwagenfahrtenKontingenten fest.
 
 2. Abschnitt: Inkrafttreten
 Art. 19
 Diese Verordnung tritt am 1. Januar 2001 in Kraft und gilt bis zum 31. Dezember
 2004.
 
-7
+9
 
 6
 
@@ -334,7 +345,7 @@ Fassung gemäss Ziff. I der V vom 5. Juni 2001, in Kraft seit 1. Jan. 2001
 
 Fahrten-Kontingentsverordnung
 
-Anhang8
+Anhang10
 (Art. 8 Abs. 1)
 
 Verteilung der Kontingentsfahrten mit 40 t für den Binnenverkehr auf die Kantone nach dem Bestand schwerer Fahrzeuge
@@ -373,7 +384,7 @@ CH Binnen
 CH grenzüberschreitend
 Total CH-Kontingente
 
-8
+10
 
 Anteil %
 
