@@ -1,0 +1,131 @@
+---
+jurisdiction: "LU"
+number: "846a"
+title: "Beschluss über die Bekämpfung der Rinderseuche IBR-IPV (Infektiöse Bovine Rhinotracheitis – Infektiöse Pustulöse Vulvovaginitis)"
+lang: "de"
+version: "1983-01-01"
+source: "https://www.lexfind.ch/tolv/58565/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/11076"
+format: "pdf"
+---
+
+Beschluss
+über die Bekämpfung der Rinderseuche IBR-IPV (Infektiöse Bovine Rhinotracheitis – Infektiöse Pustulöse
+Vulvovaginitis)
+vom 27. Dezember 1982 *
+Der Regierungsrat des Kantons Luzern,
+gestützt auf Art. 9 des Tierseuchengesetzes vom 1. Juli 1966 1 und Art. 42a und 62.3 der Tierseuchenverordnung vom 15.
+
+Dezember 1967, in der Fassung vom 7. Juli 1982 2,
+auf Antrag des Sanitätsdepartementes,
+
+beschliesst:
+
+§1
+
+Überwachung der Seuchenlage
+
+Die Milchviehbestände sind jährlich zweimal durch serologische Untersuchung von Kannenmilchproben auf
+IBR-IPV-Infektionen zu kontrollieren.
+1
+
+Das Kantonale Laboratorium untersucht die Kannenmilchproben, die durch die Ortsexperten in den
+Milchannahmestellen erhoben werden, und meldet die Befunde dem Kantonstierarzt.
+2
+
+Der Kantonstierarzt beauftragt den Kontrolltierarzt, verdächtige und verseuchte Bestände blutserologisch zu
+untersuchen.
+3
+
+4
+
+Die Viehhandelsbestände sind zusätzlich jährlich mindestens einmal blutserologisch zu untersuchen.
+
+Im Einvernehmen mit dem Bundesamt für Veterinärwesen kann der Kantonstierarzt die Zeitabstände für die
+periodischen Untersuchungen angemessen verlängern.
+5
+
+§2
+
+Kontrolltierarzt
+
+Kontrolltierarzt im Sinne dieser Verordnung ist der mit der Bekämpfung der Tuberkulose und der
+Brucellose amtlich beauftragte Tierarzt.
+1
+
+Der Kontrolltierarzt stellt auf Verlangen des Tierhalters Zeugnisse aus für Tiere aus IBR-IPV-frei
+anerkannten Beständen, sofern die Bedingungen gemäss Art. 42a.3 der Tierseuchenverordnung 3 erfüllt sind.
+2
+
+§3
+
+Zeugnisse für neueingestellte Tiere
+
+Tiere der Rindergattung dürfen in Bestände des Kantons Luzern nur verbracht werden, wenn sie mit dem
+grünen tierärztlichen Zeugnis begleitet sind, das bestätigt, dass eine blutserologische Untersuchung, die nicht
+länger als sechs Wochen zurückliegt, einen negativen Befund ergeben hat und der Herkunftsbestand
+anerkannt frei ist von IBR-IPV.
+1
+
+2
+
+2
+
+Der Tierhalter hat das Zeugnis während dreier Jahre aufzubewahren.
+
+§4
+
+Nachkontrollen
+
+Der Tierhalter hat alle neueingestellten Tiere, die aus andern Kantonen stammen, innert der
+Währschaftsfrist, spätestens innert drei Wochen, blutserologisch auf IBR-IPV untersuchen zu lassen.
+1
+
+Der Kantonstierarzt kann weitere Nachkontrollen anordnen, sofern dies seuchenpolizeilich notwendig
+erscheint.
+2
+
+§5
+
+Ausnahmen
+
+Der Kantonstierarzt kann im Rahmen der Tierseuchenverordnung unter sichernden Bedingungen
+Ausnahmen von den Vorschriften gemäss den §§ 3 und 4 bewilligen.
+1
+
+Im Einvernehmen mit dem Bundesamt für Veterinärwesen kann der Kantonstierarzt für Regionen mit
+günstiger Seuchenlage gestatten, dass Tiere aus IBR-IPV-freien Beständen ohne vorgängige blutserologische
+Untersuchung in andere Bestände verbracht werden.
+2
+
+§6
+
+Kostentragung
+
+Die Kosten für amtlich angeordnete Laboratoriumsuntersuchungen werden von der Tierseuchenkasse
+übernommen.
+1
+
+Die Kosten für die Entnahme und Einsendung von Blutproben sind in der Regel vom Tierhalter zu bezahlen.
+Bei Bestandesuntersuchungen im Zusammenhang mit der Sanierung werden die Tierarztkosten von der
+Tierseuchenkasse übernommen.
+2
+
+§7
+
+Strafbestimmungen
+
+Wer den Vorschriften dieses Beschlusses zuwiderhandelt, wird gemäss den Strafbestimmungen der Art. 47, 48 und 50 des Tierseuchengesetzes
+4 bestraft.
+
+§8
+
+Inkrafttreten
+
+Dieser Beschluss tritt am 1. Januar 1983 in Kraft. Er ist zu veröffentlichen.
+
+Luzern, 27. Dezember 1982
+
+Im Namen des Regierungsrates
+Der Schultheiss: Gut
+Der Staatsschreiber: Schwegler
