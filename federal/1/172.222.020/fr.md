@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/38"
 title: "Ordonnance du 18 décembre 2002 relative à l'assurance des employés de l'administration fédérale dans la Caisse fédérale de pensions PUBLICA (OAEP)"
 short: "OAEP"
 lang: "fr"
-version: "2003-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/38/20031101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-38-20031101-fr-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/38/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-38-20050101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ dans la Caisse fédérale de pensions PUBLICA
 172.222.020
 
 (OAEP)
-du 18 décembre 2002 (Etat le 14 octobre 2003)
+du 18 décembre 2002 (Etat le 11 janvier 2005)
 
 Le Conseil fédéral suisse,
 vu l’art. 4, al. 2 et 3, de la loi fédérale du 23 juin 2000 régissant la Caisse fédérale
@@ -88,12 +88,14 @@ Principe
 
 La répartition des employés dans les plans de prévoyance se fonde sur les art. 7
 OCFP 1 et OCFP 2.
-Art. 3
+Art. 38
 
 Salaire annuel déterminant
 
-Les prestations de l’employeur prévues au chapitre 4 OPers8 et non mentionnées
-dans la présente ordonnance ne sont pas assurées dans le cadre des plans de prévoyance.
+Les prestations de l’employeur prévues au chap. 4 OPers9 et qui ne sont pas mentionnées dans la présente ordonnance ainsi que les allocations prévues par
+l’ordonnance du 10 décembre 2004 concernant les allocations uniques versées au
+personnel de la Confédération en 2005 et en 200610 ne sont pas assurées dans le
+cadre des plans de prévoyance.
 Art. 4
 
 Assurance dans le plan de base et dans le plan complémentaire
@@ -118,40 +120,51 @@ Accord concernant le congé non payé
 elle doit convenir auparavant avec l’employé concerné si l’assurance dans le plan de
 base ou le plan complémentaire et l’obligation de cotiser seront reconduites et selon
 quelles modalités.
-2 S’il a été convenu que l’obligation de cotiser est maintenue, les cotisations sont
-déduites du salaire de l’employé dès la fin du congé.
-3 Si le congé est partiellement payé, les al. 1 et 2 s’appliquent par analogie à la partie
-
-non payée du congé.
-
 7
 
 8
+
+9
+10
 
 2
 
 Nouvelle teneur selon le ch. 4 de l’annexe à l’O du 26 sept. 2003 relative aux conditions
 de travail du personnel du Tribunal pénal fédéral, en vigueur depuis le 1er nov. 2003
 (RS 172.220.117).
+Nouvelle teneur selon l’art. 5 de l’O du 10 déc. 2004 concernant les allocations uniques
+versées au personnel de la Confédération en 2005 et en 2006, en vigueur jusqu’au
+31 déc. 2006 (RS 172.220.111.8).
 RS 172.220.111.3
+RS 172.220.111.8
 
 Assurance des employés de l’administration fédérale
 dans la Caisse fédérale de pensions PUBLICA
 
-Art. 6
-
 172.222.020
+
+2 S’il a été convenu que l’obligation de cotiser est maintenue, les cotisations sont
+
+déduites du salaire de l’employé dès la fin du congé.
+3 Si le congé est partiellement payé, les al. 1 et 2 s’appliquent par analogie à la partie
+
+non payée du congé.
+Art. 6
 
 Annonce du salaire déterminant
 
-1 Si, en vertu des art. 40, al. 1 et 2, ou 52, al. 7, OPers9 aucune compensation du
+1 Si,
 
+en vertu des art. 40, al. 1 et 2, ou 52a OPers11 aucune compensation du
 renchérissement n’est versée à un employé ou si, en vertu de l’art. 56, al. 2 et 3,
 OPers, le salaire de cet employé est réduit, l’unité responsable au sens de l’art. 1,
-al. 2, annonce à PUBLICA le salaire déterminant précédent, jusqu’à ce que la compensation du renchérissement soit à nouveau versée ou que le droit au salaire en cas
-de maladie ou d’accident expire.
+al. 2, annonce à PUBLICA le salaire déterminant précédent, jusqu’à ce que la
+compensation du renchérissement soit à nouveau versée ou que le droit au salaire en
+cas de maladie ou d’accident expire.12
+
 2 Si l’employé choisit un horaire de travail particulier selon l’art. 31 de l’ordonnance
-du DFF du 6 décembre 2001 concernant l’ordonnance sur le personnel de la Confédération (O-OPers)10, l’unité responsable au sens de l’art. 1, al. 2, annonce à
+
+du DFF du 6 décembre 2001 concernant l’ordonnance sur le personnel de la Confédération (O-OPers)13, l’unité responsable au sens de l’art. 1, al. 2, annonce à
 PUBLICA le salaire déterminant, qui correspond à l’horaire de travail normal.
 3 En cas de mesures liées à des restructurations selon l’art. 104 OPers, le plan social
 
@@ -176,17 +189,17 @@ Art. 8
 
 Modification du droit en vigueur
 
-L’ordonnance de conversion du système salarial du 30 novembre 200111 est modifiée comme suit:
+L’ordonnance de conversion du système salarial du 30 novembre 200114 est modifiée comme suit:
 Art. 3
 Abrogé
-Annexe 2
-Abrogée
 
-9
-10
 11
+12
+13
+14
 
 RS 172.220.111.3
+Nouvelle teneur selon le ch. II de l’O du 22 déc. 2004 (RO 2005 3).
 RS 172.220.111.31
 RS 172.221.110
 
@@ -194,9 +207,11 @@ RS 172.221.110
 
 172.222.020
 
-Art. 9
-
 Agents fédéraux
+
+Annexe 2
+Abrogée
+Art. 9
 
 Dispositions transitoires
 
@@ -204,9 +219,9 @@ Dispositions transitoires
 
 naissance selon l’annexe 2, let. h, sont assurées à partir du 1er octobre 2003.
 2 Les employés liés par des rapports de travail au sens de l’annexe 3, let. a, ch. 1,
+
 sont assurés dans le plan complémentaire si ces rapports de travail ont été conclus
 après l’entrée en vigueur de la présente ordonnance.
-
 Art. 10
 
 Entrée en vigueur
@@ -226,12 +241,12 @@ Annexe 1
 Salaires et suppléments sur le salaire assurés
 dans le plan de base
 
-12
-13
+15
+16
 
 a.
 
-le salaire mensuel selon l’art. 36 OPers12, l’évolution du salaire selon
+le salaire mensuel selon l’art. 36 OPers15, l’évolution du salaire selon
 l’art. 39, al. 1 à 5, OPers et les adaptations exceptionnelles du salaire selon
 l’art. 40, al. 4, OPers, jusqu’au montant maximal de l’échelon d’évaluation A;
 
@@ -245,12 +260,12 @@ la compensation du renchérissement selon l’art. 44, al. 2, let. a et b, OPers
 
 d.
 
-le salaire annuel déterminant coordonné selon l’art. 23, al. 1, let. c, des statuts de la CFP du 24 août 199413 des employés ayant atteint l’âge de 55 ans
+le salaire annuel déterminant coordonné selon l’art. 23, al. 1, let. c, des statuts de la CFP du 24 août 199416 des employés ayant atteint l’âge de 55 ans
 révolus au moment de l’entrée en vigueur de la présente ordonnance (art. 71,
 al. 1, OCFP 1).
 
 RS 172.220.111.3
-RS 172.222.1
+[RO 1995 533 3705, 1999 2450 2451. RO 2004 301 art. 1].
 
 5
 
@@ -258,7 +273,7 @@ RS 172.222.1
 
 Agents fédéraux
 
-Annexe 2
+Annexe 217
 (art. 4, al. 1)
 
 Salaires et suppléments sur le salaire assurés
@@ -267,23 +282,19 @@ Montant de coordination
 (art. 12 OCFP 2)
 
 a. Pour les employés selon l’annexe 3, let. a et b:
-1. le salaire mensuel selon l’art. 36 OPers14,
-l’évolution du salaire selon l’art. 39, al. 1 à 5,
-OPers et les adaptations exceptionnelles du salaire
-selon l’art. 40, al. 4, OPers jusqu’au montant
-maximal de l’échelon d’évaluation A,
+1. le salaire mensuel selon l’art. 36 OPers18, l’évolution du salaire selon l’art. 39, al. 1 à 5, OPers et
+les adaptations exceptionnelles du salaire selon
+l’art. 40, al. 4, OPers jusqu’au montant maximal de
+l’échelon d’évaluation A,
 2. l’indemnité de résidence selon l’art. 43 OPers,
 3. la compensation du renchérissement selon l’art. 44,
 al. 2, let. a et b, OPers;
 
 correspond à 30 % du
 salaire annuel déterminant, mais au plus au
-montant limite inférieur
-au sens de l’art. 8, al. 1,
-de la loi fédérale du
-25 juin 1982 sur la prévoyance professionnelle
-vieillesse, survivants et
-invalidité (LPP)15.
+montant de coordination
+au sens de l’art. 12, al. 1,
+OCFP 2.
 
 b. Pour les employés selon l’annexe 3, let. c à h:
 1. le salaire mensuel,
@@ -296,37 +307,45 @@ c. salaires selon l’art. 38, al. 2, OPers;
 
 idem let. a
 
-d. le salaire déterminant, qui dépasse le septuple du
+d. le salaire déterminant qui dépasse deux fois la somme
+maximale fixée à l’art. 8, al. 1, de la loi fédérale du
+25 juin 1982 sur la prévoyance professionnelle
+vieillesse, survivants et invalidité (LPP)19, augmenté
+du montant de coordination au sens de l’art. 12, al. 1,
+OCFP 2
+
 pas de montant
-montant limite inférieur selon l’art. 8, al. 1, de la LPP; de coordination
+de coordination
+
 e. la prime de fonction selon les art. 46 et 114, al. 2,
 let. f, OPers;
 
 pas de montant
 de coordination
 
-f. les primes de prestations selon les art. 47 et 114, al. 2, pas de montant
-de coordination
+f. les primes de prestations selon les art. 47 et 114, al. 2,
 let. g, OPers, pour autant qu’elles dépassent le
-montant fixé à l’art. 14 O-OPers16;
-g. les allocations spéciales selon les art. 48 et 115, let. e,
-OPers, à l’exception de l’allocation pour travail en
-équipe selon l’art. 15 O-OPers;
+montant fixé à l’art. 14 O-OPers20;
 
 pas de montant
 de coordination
 
-h. les primes de reconnaissance selon l’art. 49 OPers;
+g. les allocations spéciales selon les art. 48, 115, let. e et
+116a OPers, à l’exception de l’allocation pour travail
+en équipe selon l’art. 15 O-OPers;
 
 pas de montant
 de coordination
 
-14
-15
-16
+17
+18
+19
+20
 
 6
 
+Mise à jour selon le ch. II de l’O du 22 déc. 2004 (RO 2005 3) et le ch. I de l’O
+du 22 déc. 2004 (RO 2005 9).
 RS 172.220.111.3
 RS 831.40
 RS 172.220.111.31
@@ -339,6 +358,11 @@ dans la Caisse fédérale de pensions PUBLICA
 Montant de coordination
 (art. 12 OCFP 2)
 
+h. les primes de reconnaissance selon l’art. 49 OPers;
+
+pas de montant
+de coordination
+
 i. les allocations liées au marché de l’emploi selon
 l’art. 50 OPers;
 
@@ -346,16 +370,16 @@ pas de montant
 de coordination
 
 j. la part conservée du gain assuré selon l’art. 25,
-al. 2 et 3, des statuts de la CFP du 24 août 199417,
+al. 2 et 3, des statuts de la CFP du 24 août 199421,
 avant l’entrée en vigueur de la présente ordonnance
 (art. 71, al. 2, OCFP 1).
 
 pas de montant
 de coordination
 
-17
+21
 
-RS 172.222.1
+[RO 1995 533 3705, 1999 2450 2451. RO 2004 301 art. 1].
 
 7
 
@@ -368,8 +392,8 @@ Annexe 3
 
 Employés assurés dans le plan complémentaire
 
-18
-19
+22
+23
 
 8
 
@@ -383,7 +407,7 @@ Les employés avec lesquels il a été convenu:
 b.
 
 les employés bénéficiant d’une rente d’invalidité selon la loi fédérale du
-19 juin 1959 sur l’assurance-invalidité18 (cas de réadaptation);
+19 juin 1959 sur l’assurance-invalidité22 (cas de réadaptation);
 
 c.
 
@@ -391,7 +415,7 @@ le personnel des services de nettoyage employé de manière irrégulière;
 
 d.
 
-les apprentis au sens de la loi fédérale du 19 avril 1978 sur la formation professionnelle (LFPr)19, ayant atteint l’âge de 17 ans révolus;
+les apprentis au sens de la loi fédérale du 19 avril 1978 sur la formation professionnelle (LFPr)23, ayant atteint l’âge de 17 ans révolus;
 
 e.
 
@@ -411,4 +435,7 @@ les diplômés d’une université ou d’une haute école spécialisée engagé
 comme stagiaires.
 
 RS 831.20
-RS 412.10
+[RO 1979 1687, 1985 660 ch. I 21, 1987 600 art. 17 al. 3, 1991 857 appendice ch. 4,
+1992 288 annexe ch. 17 2521 art. 55 ch. 1, 1996 2588 art. 25 al. 2, annexe ch. 1,
+1998 1822 art. 2, 1999 2374 ch. I 2, 2003 187 annexe ch. II 2. RO 2003 4557
+annexe ch. I 1]. Voir actuellement l’O du 13 déc. 2002 (RS 412.10)
