@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/28"
 title: "Energieverordnung vom 7. Dezember 1998 (EnV)"
 short: "EnV"
 lang: "de"
-version: "2002-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/28/20021001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-28-20021001-de-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/28/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-28-20040101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Energieverordnung
 730.01
 
 (EnV)
-vom 7. Dezember 1998 (Stand am 24. September 2002)
+vom 7. Dezember 1998 (Stand am 22. Dezember 2003)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 16 Absatz 1 des Energiegesetzes vom 26. Juni 19981
@@ -89,8 +89,7 @@ und Geräten;
 
 k.
 
-Verbrauchs-Zielwerte: die nach einem energietechnischen Prüfverfahren
-ermittelteten Werte über den spezifischen Energieverbrauch, die von bestimmten Anlagen, Fahrzeugen und Geräten nicht überschritten werden sollen;
+Verbrauchs-Zielwerte: die nach einem energietechnischen Prüfverfahren ermittelteten Werte über den spezifischen Energieverbrauch, die von bestimmten Anlagen, Fahrzeugen und Geräten nicht überschritten werden sollen;
 
 l.
 
@@ -136,22 +135,21 @@ Verordnung
 
 lichen Energieversorgung verpflichtet, die Energieerzeugungsanlagen der unabhängigen Produzenten mit dem Netz so zu verbinden, dass die Einspeisung und der Bezug von Energie sichergestellt sind. Die Kosten für die Erstellung der dazu notwendigen Erschliessungsleitungen gehen zu Lasten des unabhängigen Produzenten.
 6 Die unabhängigen Produzenten erstatten dem von der Einspeisung betroffenen
+
 Unternehmen der öffentlichen Energieversorgung und dem Bundesamt für Energie
 (Bundesamt) periodisch Bericht über die selbst erzeugte und die an das Netz abgegebene Energie.
-
 Art. 3
 
 Überschussenergie und regelmässig produzierte Energie
 
-1 Als Überschussenergie gilt die von einem unabhängigen
+1 Als Überschussenergie gilt die von einem unabhängigen Produzenten erzeugte
 
-Produzenten erzeugte
 Energie, für die am Ort der Produktionsstätte kein Eigenbedarf besteht.
 2 Die von unabhängigen Produzenten angebotene Energie gilt dann als regelmässig
-erzeugt, wenn Energiemenge, Zeitperiode und Zeitdauer der Einspeisung innerhalb
-einer angemessenen Bandbreite vorhersehbar sind oder wenn Energiemenge, Zeitperioden und Zeitdauer der Einspeisung Gegenstand des Vertrages zwischen dem betroffenen Unternehmen der öffentlichen Energieversorgung und dem unabhängigen
-Produzenten sind.
 
+erzeugt, wenn Energiemenge, Zeitperiode und Zeitdauer der Einspeisung innerhalb
+einer angemessenen Bandbreite vorhersehbar sind oder wenn Energiemenge, Zeitperioden und Zeitdauer der Einspeisung Gegenstand des Vertrages zwischen dem
+betroffenen Unternehmen der öffentlichen Energieversorgung und dem unabhängigen Produzenten sind.
 Art. 4
 
 Marktorientierte Bezugspreise
@@ -159,9 +157,12 @@ Marktorientierte Bezugspreise
 1 Die Vergütung nach marktorientierten Bezugspreisen
 
 richtet sich nach den vermiedenen Kosten des Unternehmens der öffentlichen Energieversorgung für die Beschaffung gleichwertiger Energie.
+
 2 Die beanspruchten Systemdienstleistungen (insbesondere Netzregulierung inklu-
 
-sive Konsumanpassung) müssen vom unabhängigen Produzenten abgegolten werden. Die durch die Einspeisung auf Nieder- oder Mittelspannungsebene vermiedenen Kosten des Unternehmens der öffentlichen Energieversorgung sind der Vergütung hinzuzuschlagen.
+sive Konsumanpassung) müssen vom unabhängigen Produzenten abgegolten werden. Die durch die Einspeisung auf Nieder- oder Mittelspannungsebene vermiedenen
+Kosten des Unternehmens der öffentlichen Energieversorgung sind der Vergütung
+hinzuzuschlagen.
 Art. 5
 
 Wasserkraftwerke
@@ -173,6 +174,7 @@ Artikel 51 des Wasserrechtsgesetzes vom 22. Dezember 19164.
 2 Mehrere
 
 kleine Wasserkraftwerke eines unabhängigen Produzenten, die wirtschaftlich und örtlich eine Einheit bilden, gelten als eine Anlage.
+
 3 Bei Elektrizität, die aus Wasserkraftwerken mit einer Bruttoleistung über 1 MW
 
 gewonnen wird, richtet sich die Vergütung nach den marktorientierten Bezugspreisen für gleichwertige Energie (Art. 4).
@@ -184,7 +186,6 @@ SR 721.80
 3
 
 730.01
-
 Art. 6
 
 Energie
@@ -322,10 +323,11 @@ Art. 11
 
 Angabe des Energieverbrauchs und der CO2-Emissionen7
 
-1 Wer Anlagen, Fahrzeuge und Geräte, die nach Artikel 7 Absatz 1 dem energietechnischen Prüfverfahren unterliegen, anbietet oder in Verkehr bringt, muss deren
+1 Wer Anlagen, Fahrzeuge und Geräte, die nach Artikel 7 Absatz 1 dem energie-
+
+technischen Prüfverfahren unterliegen, anbietet oder in Verkehr bringt, muss deren
 Energieverbrauch angeben. Bei Personenwagen sind zusätzlich die CO2-Emissionen
 anzugeben.8
-
 7
 8
 
@@ -339,6 +341,7 @@ Fassung gemäss Ziff. I der V vom 4. Sept. 2002 (AS 2002 3005).
 Energie
 
 2 Die Angabe muss in einheitlicher und vergleichbarer Form Auskunft über den
+
 Energieverbrauch und die CO2-Emissionen bei den massgebenden Betriebsarten
 geben.9 Die verschiedenen Werte sind vergleichbar, wenn sie nach dem gleichen
 energietechnischen Prüfverfahren ermittelt worden sind.
@@ -375,9 +378,9 @@ Art. 13
 
 Aus- und Weiterbildung
 
-1 Die Aus- und Weiterbildung von Personen, die mit Aufgaben nach dem Gesetz
+1 Die Aus- und Weiterbildung von Personen, die mit Aufgaben nach dem Gesetz und
 
-und dieser Verordnung betraut sind, wird namentlich gefördert:
+dieser Verordnung betraut sind, wird namentlich gefördert:
 a.
 
 durch finanzielle Beiträge an entsprechende Veranstaltungen der Kantone
@@ -431,6 +434,7 @@ Forschung, Entwicklung und Demonstration
 
 Förderung der Grundlagenforschung, angewandten Forschung und forschungsnahen Entwicklung neuer Energietechnologien im Rahmen von Mehrjahresprogrammen richtet sich nach den Artikeln 23–25 des Forschungsgesetzes vom
 7. Oktober 198310.
+
 2 Pilot- und Demonstrationsanlagen sowie -projekte im Energiebereich werden nach
 
 Anhörung des Standortkantons unterstützt, sofern:
@@ -494,9 +498,7 @@ ohne Unterstützung nicht wirtschaftlich ist.
 3 Die Unterstützung von Massnahmen zur Nutzung der Wasserkraft beschränkt sich
 
 auf Wasserkraftwerke mit einer Bruttoleistung bis 1 MW (Art. 5 Abs. 1).
-4 Bei der Nutzung von Energieholz werden die Aufbereitung, Lagerung und ener-
 
-gietechnische Verwertung von Wald-, Rest-, Alt- und Flurholz unterstützt.
 10
 
 SR 420.1
@@ -507,7 +509,12 @@ SR 420.1
 
 Energie
 
-5 Bei der Nutzung von Abwärme aus chemischen Prozessen werden alle dafür erforderlichen technischen Einrichtungen mit Finanzhilfen unterstützt, nicht aber die für
+4 Bei der Nutzung von Energieholz werden die Aufbereitung, Lagerung und ener-
+
+gietechnische Verwertung von Wald-, Rest-, Alt- und Flurholz unterstützt.
+5 Bei der Nutzung von Abwärme aus chemischen Prozessen werden alle dafür erfor-
+
+derlichen technischen Einrichtungen mit Finanzhilfen unterstützt, nicht aber die für
 den chemischen Prozess selber benötigten System- und Anlagenteile.
 
 2. Abschnitt: Finanzielle Beiträge
@@ -546,11 +553,12 @@ c.
 die Bewilligung von Massnahmen nach Artikel 13 des Gesetzes nicht unverhältnismässig erschwert.
 
 2 ...11
-3 Globalbeiträge werden auch an Kantone geleistet, die zusammen mit anderen
-Kantonen ein gemeinsames Programm durchführen.
-4 Die Kantone erstatten dem Bundesamt bis zum 31. März des Nachfolgejahres Be-
+3 Globalbeiträge
 
-richt über das durchgeführte Programm.12 Der Bericht hat angemessene Auskunft zu
+werden auch an Kantone geleistet, die zusammen mit anderen
+Kantonen ein gemeinsames Programm durchführen.
+
+4 Die Kantone erstatten dem Bundesamt bis zum 31. März des Nachfolgejahres Bericht über das durchgeführte Programm.12 Der Bericht hat angemessene Auskunft zu
 geben über:
 
 11
@@ -567,17 +575,17 @@ b.
 
 die mit dem Programm erwarteten und ausgelösten Investitionen unter Berücksichtigung allfälliger Mitnahmeeffekte;
 
-c.
-
-den Totalbetrag der eingesetzten finanziellen Mittel, aufgeteilt nach Bundesund Kantonsanteilen sowie nach Förderbereichen und unter Angabe der
-durchschnittlichen Höhe der ausbezahlten Finanzhilfen;
-
 Aufgehoben durch Ziff. I der V vom 7. Dez. 2001 (AS 2002 181).
 Fassung gemäss Ziff. I der V vom 7. Dez. 2001 (AS 2002 181).
 
 730.01
 
 Verordnung
+
+c.
+
+den Totalbetrag der eingesetzten finanziellen Mittel, aufgeteilt nach Bundesund Kantonsanteilen sowie nach Förderbereichen und unter Angabe der
+durchschnittlichen Höhe der ausbezahlten Finanzhilfen;
 
 d.
 
@@ -603,7 +611,8 @@ Name bzw. Firma des Gesuchstellers;
 
 b.
 
-Liste der Kantone und Gemeinden, auf deren Gebiet die vorgesehenen Arbeiten geplant sind;
+Liste der Kantone und Gemeinden, auf deren Gebiet die vorgesehenen
+Arbeiten geplant sind;
 
 c.
 
@@ -641,10 +650,6 @@ Einreichung der Gesuche und Stellungnahme der Kantone
 
 mindestens zwei Monate vor Baubeginn bzw. vor Beginn der Projektausführung
 einzureichen.
-2 Die Gesuche um Globalbeiträge des Bundes sind dem Bundesamt bis spätestens
-
-31. Oktober des Vorjahres einzureichen.
-
 13
 
 Fassung gemäss Ziff. I der V vom 7. Dez. 2001 (AS 2002 181).
@@ -655,10 +660,13 @@ Fassung gemäss Ziff. I der V vom 7. Dez. 2001 (AS 2002 181).
 
 Energie
 
+2 Die Gesuche um Globalbeiträge des Bundes sind dem Bundesamt bis spätestens
+
+31. Oktober des Vorjahres einzureichen.
 3 Das Bundesamt unterbreitet Gesuche um objektgebundene Finanzhilfen, die für die
+
 Kantone energiepolitisch bzw. -technisch von Bedeutung sind, dem betroffenen
 Standortkanton zur Stellungnahme.
-
 Art. 20
 
 Verfügung
@@ -668,9 +676,11 @@ Verfügung
 entscheidet das Bundesamt innert zweier Monate nach Eingang der vollständigen
 Gesuchsunterlagen in der Regel durch Verfügung. Es besteht kein Rechtsanspruch
 auf objektgebundene Finanzhilfen und Globalbeiträge.
-2 Das Bundesamt kann für die Beurteilung von Gesuchen um objektgebundene Fi-
+2 Das
 
-nanzhilfen und Globalbeiträge eine beratende Kommission einsetzen und Sachverständige beiziehen.
+Bundesamt kann für die Beurteilung von Gesuchen um objektgebundene
+Finanzhilfen und Globalbeiträge eine beratende Kommission einsetzen und Sachverständige beiziehen.
+
 3 Die Verfügung bestimmt die Einzelheiten des zu unterstützenden Projekts bzw.
 
 Förderprogramms und nennt die Auflagen und Bedingungen, die mit der Verfügung
@@ -702,10 +712,6 @@ Nachträgliche Kontrolle und Massnahmen
 Vorschriften dieser Verordnung entsprechen. Es führt zu diesem Zweck Stichproben
 durch und verfolgt begründete Hinweise, wonach eine Anlage oder ein Gerät den
 Vorschriften nicht entspricht.
-2 Das Bundesamt ist befugt, die für den Nachweis der Konformität erforderlichen
-
-Unterlagen und Informationen zu verlangen, Muster zu erheben und Prüfungen zu
-veranlassen.
 
 10
 
@@ -713,6 +719,10 @@ veranlassen.
 
 Verordnung
 
+2 Das Bundesamt ist befugt, die für den Nachweis der Konformität erforderlichen
+
+Unterlagen und Informationen zu verlangen, Muster zu erheben und Prüfungen zu
+veranlassen.
 3 Legt die Person, die Anlagen oder Geräte in Verkehr bringt, die verlangten Unter-
 
 lagen innerhalb der vom Bundesamt festgesetzten Frist nicht oder nicht vollständig
@@ -777,7 +787,6 @@ Inhalt, Umfang, Form und Zeitplan der Berichterstattung an das Departement;
 g.
 
 Sanktionen bei Nichterfüllung des Leistungsauftrages.
-
 11
 
 730.01
@@ -795,12 +804,15 @@ tungserbringung.
 2 Es berücksichtigt bei der Beurteilung des Zielerreichungsgrades die konjunkturelle
 
 Lage, Preisentwicklung und Wirkung anderer Massnahmen.
-3 Ergeben sich in Bezug auf die Rahmenbedingungen nach Absatz 2 erhebliche Än-
+3 Ergeben sich in Bezug auf die Rahmenbedingungen nach Absatz 2 erhebliche
 
-derungen ausserhalb des Verantwortungsbereiches der Vereinbarungspartner, können beide eine Anpassung des Leistungsauftrages, insbesondere der Ziele und Fristen, verlangen.
+Änderungen ausserhalb des Verantwortungsbereiches der Vereinbarungspartner,
+können beide eine Anpassung des Leistungsauftrages, insbesondere der Ziele und
+Fristen, verlangen.
 4 Stellt das Departement fest, dass die Ziele des Leistungsauftrages aus Gründen, die
 
-im Verantwortungsbereich der beauftragten privaten Organisation liegen, nicht innert der festgelegten Frist erreicht werden können, kann es die Leistungsvereinbarung nach erfolgloser schriftlicher Mahnung fristlos kündigen.
+im Verantwortungsbereich der beauftragten privaten Organisation liegen, nicht
+innert der festgelegten Frist erreicht werden können, kann es die Leistungsvereinbarung nach erfolgloser schriftlicher Mahnung fristlos kündigen.
 Art. 26
 
 Untersuchung der Auswirkungen
@@ -838,12 +850,10 @@ Anlagen und Geräte unrechtmässig in Verkehr bringt (Art. 10);
 b.15 den Energieverbrauch von Anlagen, Fahrzeugen und Geräten und bei Personenwagen zusätzlich die CO2-Emissionen nicht oder unrechtmässig angibt
 (Art. 11).
 14
-15
 
 12
 
 Fassung gemäss Ziff. I der V vom 7. Dez. 2001 (AS 2002 181).
-Fassung gemäss Ziff. I der V vom 4. Sept. 2002 (AS 2002 3005).
 
 730.01
 
@@ -858,9 +868,9 @@ Art. 29
 
 zenten kann von beiden Parteien nach Ablauf von einem Jahr nach Inkrafttreten dieser Verordnung eine Anpassung an die Anforderungen von Artikel 7 des Gesetzes
 und dieser Verordnung verlangt werden.
-2 Bis zum 31. Dezember 2001 werden auch objektgebundene Finanzhilfen nach Ar-
+2 Bis zum 31. Dezember 2001 werden auch objektgebundene Finanzhilfen nach
 
-tikel 16 geleistet, wenn das Projekt den Anforderungen von Artikel 15 entspricht
+Artikel 16 geleistet, wenn das Projekt den Anforderungen von Artikel 15 entspricht
 und der betroffene Standortkanton keine Globalbeiträge des Bundes (Art. 15 EnG)
 erhält.
 Art. 30
@@ -880,15 +890,14 @@ Art. 31
 
 Inkrafttreten
 
-1 Diese Verordnung tritt mit Ausnahme des Artikels 17
-
-am 1. Januar 1999 in Kraft.
-
+1 Diese Verordnung tritt mit Ausnahme des Artikels 17 am 1. Januar 1999 in Kraft.
 2 Artikel 17 tritt am 1. Januar 2000 in Kraft.
 
+15
 16
 17
 
+Fassung gemäss Ziff. I der V vom 4. Sept. 2002 (AS 2002 3005).
 [AS 1992 397, 1993 2366, 1994 1168 1839, 1995 2760, 1996 2243 Ziff. I 64]
 [AS 1996 108, 1998 1796 Art. 1 Ziff. 10]
 
@@ -1005,11 +1014,13 @@ d. vollständig mit Wasser gefülltes Gerät.
 
 Konformitätserklärung
 Die Konformitätserklärung muss folgende Angaben enthalten:
-a. Namen und Adresse des Herstellers oder seines in der Schweiz niedergelassenen Vertreters;
+a. Namen und Adresse des Herstellers oder seines in der Schweiz
+niedergelassenen Vertreters;
 b. Beschreibung des Wassererwärmers, Warmwasser- oder Wärmespeichers;
 c. Erklärung, dass der Wassererwärmer, Warmwasser- oder Wärmespeicher die Anforderungen nach Ziffer 2 erfüllt;
-d. Namen und Adresse der Person, welche die Konformitätserklärung
-für den Hersteller oder seinen in der Schweiz niedergelassenen Vertreter unterzeichnet.
+d. Namen und Adresse der Person, welche die Konformitätserklärung für
+den Hersteller oder seinen in der Schweiz niedergelassenen Vertreter
+unterzeichnet.
 
 4
 
@@ -1061,7 +1072,9 @@ Interesse besteht, geheimgehalten werden.
 7.1
 
 Für die unter Ziffer 1.1 aufgeführten Anlagen und Geräte, die vor Inkrafttreten dieser Verordnung auf den Markt gekommen sind, gelten die Anforderungen und das Verfahren für die Zulassung nach der Energienutzungsverordnung vom 22. Januar 199218.
-Artikel 10 Absatz 2 gilt nicht für die unter Ziffer 1.1 aufgeführten Anlagen und Geräte, für die eine Zulassung nach der Energienutzungsverordnung vom 22. Januar 1992 erteilt worden ist.
+Artikel 10 Absatz 2 gilt nicht für die unter Ziffer 1.1 aufgeführten Anlagen
+und Geräte, für die eine Zulassung nach der Energienutzungsverordnung
+vom 22. Januar 1992 erteilt worden ist.
 
 7.2
 
@@ -1098,7 +1111,8 @@ des Europäischen Parlaments und des Rates vom 3. September 199620 über Anforde
 -gefriergeräten und entsprechenden Kombinationen.
 
 3. Energietechnisches Prüfverfahren
-Der Energieverbrauch der in Ziffer 1 genannten Geräte wird entsprechend der europäischen Norm EN 153 gemessen.
+Der Energieverbrauch und weitere Eigenschaften der in Ziffer 1 genannten Geräte
+werden entsprechend der europäischen Norm EN 153 gemessen.
 
 4. Konformitätserklärung
 Die Konformitätserklärung muss folgende Angaben enthalten:
@@ -1114,12 +1128,12 @@ b.
 
 eine Beschreibung des Gerätes;
 
-Eingefügt durch Ziff. II Abs. 1 der V vom 7 Dez. 2001 (AS 2002 181).
+Eingefügt durch Ziff. II Abs. 1 der V vom 7 Dez. 2001 (AS 2002 181). Bereinigt durch
+Ziff. I Abs. 1 der V vom 19. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4747).
 ABl. L 236 vom 18.9.1996, S. 36
-Der Text der Richtlinie kann beim BBL, Vertrieb Publikationen, 3003 Bern, zu den in
-der Gebührenverordnung EDMZ vom 21. Dez. 1994 (SR 172.041.11) festgehaltenen
-Bedingungen oder beim Schweizerischen Informationszentrum für technische Regeln
-(switec), Mühlebachstr. 54, 8008 Zürich, bezogen werden.
+Der Text der Richtlinie kann beim BBL, Vertrieb Publikationen, 3003 Bern, zu den in der
+Gebührenverordnung EDMZ vom 21. Dez. 1994 (SR 172.041.11) festgehaltenen Bedingungen oder beim Schweizerischen Informationszentrum für technische Regeln (switec),
+Mühlebachstr. 54, 8008 Zürich, bezogen werden.
 
 17
 
@@ -1199,8 +1213,7 @@ Verordnung
 7. Angabe des Energieverbrauchs und Kennzeichnung
 7.1
 
-Die Angabe des Energieverbrauchs und die Kennzeichnung erfolgen
-gemäss:
+Die Angabe des Energieverbrauchs und die Kennzeichnung erfolgen gemäss:
 a. der Richtlinie 92/75/EWG des Rates vom 22. September 199221 über
 die Angabe des Verbrauchs an Energie und anderen Ressourcen durch
 Haushaltsgeräte mittels einheitlicher Etiketten und Produktinformationen; und
@@ -1224,10 +1237,9 @@ zum 31. Dezember 2002 vom Markt zu nehmen.
 
 ABl. L 297 vom 13.10.1992, S. 16
 ABl. L 45 vom 17.2.1994, S. 1
-Der Text der Richtlinie kann beim BBL, Vertrieb Publikationen, 3003 Bern, zu den in
-der Gebührenverordnung EDMZ vom 21. Dez. 1994 (SR 172.041.11) festgehaltenen
-Bedingungen oder beim Schweizerischen Informationszentrum für technische Regeln
-(switec), Mühlebachstr. 54, 8008 Zürich, bezogen werden.
+Der Text der Richtlinie kann beim BBL, Vertrieb Publikationen, 3003 Bern, zu den in der
+Gebührenverordnung EDMZ vom 21. Dez. 1994 (SR 172.041.11) festgehaltenen Bedingungen oder beim Schweizerischen Informationszentrum für technische Regeln (switec),
+Mühlebachstr. 54, 8008 Zürich, bezogen werden.
 
 19
 
@@ -1279,8 +1291,7 @@ c. Geräte mit getrennten Wasch- und Schleuderbehältern (z.B. Doppelbehälterma
 2. Angabe des Energieverbrauchs und Kennzeichnung
 2.1
 
-Die Angabe des Energieverbrauchs und die Kennzeichnung erfolgen
-gemäss:
+Die Angabe des Energieverbrauchs und die Kennzeichnung erfolgen gemäss:
 a. der Richtlinie 92/75/EWG des Rates vom 22. September 199226 über
 die Angabe des Verbrauchs an Energie und anderen Ressourcen durch
 Haushaltsgeräte mittels einheitlicher Etiketten und Produktinformationen; und
@@ -1294,8 +1305,7 @@ Fassung der Richtlinie 96/89/EG der Kommission vom 17. Dezember
 
 Wer Haushaltswaschmaschinen in Verkehr bringt, muss dafür sorgen, dass
 die Energieetikette an den Ausstellungsexemplaren der genannten Geräte,
-auf der Verkaufsverpackung und in den Verkaufsunterlagen (Prospekt,
-Bedienungsanleitung usw.) erscheint.
+auf der Verkaufsverpackung und in den Verkaufsunterlagen (Prospekt, Bedienungsanleitung usw.) erscheint.
 
 25
 26
@@ -1304,7 +1314,8 @@ Bedienungsanleitung usw.) erscheint.
 
 22
 
-Eingefügt durch Ziff. II Abs. 1 der V vom 7 Dez. 2001 (AS 2002 181).
+Eingefügt durch Ziff. II Abs. 1 der V vom 7 Dez. 2001 (AS 2002 181). Bereinigt durch
+Ziff. I Abs. 1 der V vom 19. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4747).
 ABl. L 297 vom 13.10.1992, S. 16
 ABl. L 136 vom 21.6.1995, S.1
 ABl. L 338 vom 28.12.1996, S. 85
@@ -1318,7 +1329,8 @@ Verordnung
 730.01
 
 3. Energietechnisches Prüfverfahren
-Der Energieverbrauch der in Ziffer 1 genannten Geräte wird entsprechend der europäischen Norm EN 153 gemessen.
+Der Energieverbrauch und weitere Eigenschaften der in Ziffer 1 genannten Geräte
+werden entsprechend der europäischen Norm EN 60456 gemessen.
 
 4. Übergangsregelung
 Geräte, die die Anforderungen dieses Anhangs nicht erfüllen, sind spätestens bis
@@ -1347,8 +1359,7 @@ anderen Energiequellen betrieben werden können.
 2. Angabe des Energieverbrauchs und Kennzeichnung
 2.1
 
-Die Angabe des Energieverbrauchs und die Kennzeichnung erfolgen
-gemäss:
+Die Angabe des Energieverbrauchs und die Kennzeichnung erfolgen gemäss:
 a. der Richtlinie 92/75/EWG des Rates vom 22. September 199230 über
 die Angabe des Verbrauchs an Energie und anderen Ressourcen durch
 Haushaltsgeräte mittels einheitlicher Etiketten und Produktinformationen; und
@@ -1360,11 +1371,11 @@ Energieetikettierung für elektrische Haushaltswäschetrockner.
 
 Wer Haushaltswäschetrockner in Verkehr bringt, muss dafür sorgen, dass
 die Energieetikette an den Ausstellungsexemplaren der genannten Geräte,
-auf der Verkaufsverpackung und in den Verkaufsunterlagen (Prospekt,
-Bedienungsanleitung usw.) erscheint.
+auf der Verkaufsverpackung und in den Verkaufsunterlagen (Prospekt, Bedienungsanleitung usw.) erscheint.
 
 3. Energietechnisches Prüfverfahren
-Der Energieverbrauch der in Ziffer 1 genannten Geräte wird entsprechend der europäischen Norm EN 153 gemessen.
+Der Energieverbrauch und weitere Eigenschaften der in Ziffer 1 genannten Geräte
+werden entsprechend der europäischen Norm EN 61121 gemessen.
 
 29
 30
@@ -1372,13 +1383,12 @@ Der Energieverbrauch der in Ziffer 1 genannten Geräte wird entsprechend der eur
 
 24
 
-Eingefügt durch Ziff. II Abs. 1 der V vom 7 Dez. 2001 (AS 2002 181).
+Eingefügt durch Ziff. II Abs. 1 der V vom 7 Dez. 2001 (AS 2002 181). Bereinigt durch
+Ziff. I Abs. 1 der V vom 19. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4747).
 ABl. L 297 vom 13.10.1992, S. 16
 ABl. L 136 vom 21.6.1995, S. 28
 Der Text der Richtlinien kann beim BBL, Vertrieb Publikationen, 3003 Bern, zu den in
-der Gebührenverordnung EDMZ vom 21. Dez. 1994 (SR 172.041.11) festgehaltenen
-Bedingungen oder beim Schweizerischen Informationszentrum für technische Regeln
-(switec), Mühlebachstr. 54, 8008 Zürich, bezogen werden.
+der Gebührenverordnung EDMZ vom 21. Dez. 1994 (SR 172.041.11) festgehaltenen Bedingungen oder beim Schweizerischen Informationszentrum für technische Regeln (switec), Mühlebachstr. 54, 8008 Zürich, bezogen werden.
 
 Verordnung
 
@@ -1428,17 +1438,16 @@ Anhang.
 
 26
 
-Die Angabe des Energieverbrauchs und die Kennzeichnung erfolgen
-gemäss:
+Die Angabe des Energieverbrauchs und die Kennzeichnung erfolgen gemäss:
 a. der Richtlinie 92/75/EWG des Rates vom 22. September 199233 über
 die Angabe des Verbrauchs an Energie und anderen Ressourcen durch
 
-Eingefügt durch Ziff. II Abs. 1 der V vom 7 Dez. 2001 (AS 2002 181).
+Eingefügt durch Ziff. II Abs. 1 der V vom 7 Dez. 2001 (AS 2002 181). Bereinigt durch
+Ziff. I Abs. 1 der V vom 19. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4747).
 ABl. L 297 vom 13.10.1992, S. 16
-Der Text der Richtlinie kann beim BBL, Vertrieb Publikationen, 3003 Bern, zu den in
-der Gebührenverordnung EDMZ vom 21. Dez. 1994 (SR 172.041.11) festgehaltenen
-Bedingungen oder beim Schweizerischen Informationszentrum für technische Regeln
-(switec), Mühlebachstr. 54, 8008 Zürich, bezogen werden.
+Der Text der Richtlinie kann beim BBL, Vertrieb Publikationen, 3003 Bern, zu den in der
+Gebührenverordnung EDMZ vom 21. Dez. 1994 (SR 172.041.11) festgehaltenen Bedingungen oder beim Schweizerischen Informationszentrum für technische Regeln (switec),
+Mühlebachstr. 54, 8008 Zürich, bezogen werden.
 
 Verordnung
 
@@ -1453,12 +1462,12 @@ Energieetikettierung für Haushaltslampen (Beleuchtungsquellen).
 
 2.2
 
-Wer Haushaltslampen in Verkehr bringt, muss dafür sorgen, dass die
-Energieetikette an den Ausstellungsexemplaren der genannten Geräte, auf
-der Verkaufsverpackung und in den Verkaufsunterlagen (Prospekt, Bedienungsanleitung usw.) erscheint.
+Wer Haushaltslampen in Verkehr bringt, muss dafür sorgen, dass die Energieetikette an den Ausstellungsexemplaren der genannten Geräte, auf der
+Verkaufsverpackung und in den Verkaufsunterlagen (Prospekt, Bedienungsanleitung usw.) erscheint.
 
 3. Energietechnisches Prüfverfahren
-Der Energieverbrauch der in Ziffer 1 genannten Geräte wird entsprechend der europäischen Norm EN 153 gemessen.
+Der Energieverbrauch und weitere Eigenschaften der in Ziffer 1 genannten Geräte
+werden entsprechend der europäischen Norm EN 50285 gemessen.
 
 4. Übergangsregelung
 Geräte, die die Anforderungen dieses Anhangs nicht erfüllen, sind spätestens bis
@@ -1467,10 +1476,9 @@ zum 31. Dezember 2002 vom Markt zu nehmen.
 34
 
 ABl. L 71 vom 10.3.1998, S. 1
-Der Text der Richtlinie kann beim BBL, Vertrieb Publikationen, 3003 Bern, zu den in
-der Gebührenverordnung vom 21. Dez. 1994 (SR 172.041.11) festgehaltenen
-Bedingungen oder beim Schweizerischen Informationszentrum für technische Regeln
-(switec), Mühlebachstr. 54, 8008 Zürich, bezogen werden.
+Der Text der Richtlinie kann beim BBL, Vertrieb Publikationen, 3003 Bern, zu den in der
+Gebührenverordnung vom 21. Dez. 1994 (SR 172.041.11) festgehaltenen Bedingungen
+oder beim Schweizerischen Informationszentrum für technische Regeln (switec), Mühlebachstr. 54, 8008 Zürich, bezogen werden.
 
 27
 
@@ -1495,8 +1503,7 @@ anderen Energiequellen betrieben werden können.
 2. Angabe des Energieverbrauchs und Kennzeichnung
 2.1
 
-Die Angabe des Energieverbrauchs und die Kennzeichnung erfolgen
-gemäss:
+Die Angabe des Energieverbrauchs und die Kennzeichnung erfolgen gemäss:
 a. der Richtlinie 92/75/EWG des Rates vom 22. September 199236 über
 die Angabe des Verbrauchs an Energie und anderen Ressourcen durch
 Haushaltsgeräte mittels einheitlicher Etiketten und Produktinformationen; und
@@ -1511,9 +1518,8 @@ Energieetikette an den Ausstellungsexemplaren der genannten Geräte, auf
 der Verkaufsverpackung und in den Verkaufsunterlagen (Prospekt, Bedienungsanleitung usw.) erscheint.
 
 3. Energietechnisches Prüfverfahren
-Das Verfahren zur Messung des Energieverbrauchs richtet sich nach der Richtlinie
-92/75/EWG.
-
+Der Energieverbrauch und weitere Eigenschaften der in Ziffer 1 genannten Geräte
+werden entsprechend der europäischen Norm EN 50242 gemessen.
 35
 36
 37
@@ -1521,14 +1527,14 @@ Das Verfahren zur Messung des Energieverbrauchs richtet sich nach der Richtlinie
 
 28
 
-Eingefügt durch Ziff. II Abs. 1 der V vom 7 Dez. 2001 (AS 2002 181).
+Eingefügt durch Ziff. II Abs. 1 der V vom 7 Dez. 2001 (AS 2002 181). Bereinigt durch
+Ziff. I Abs. 1 der V vom 19. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4747).
 ABl. L 297 vom 13.10.1992, S. 16
 ABl. L 118 vom 7.5.1997, S. 1
 ABl. L 56 vom 4.3.1999, S. 46
 Der Text der Richtlinien kann beim BBL, Vertrieb Publikationen, 3003 Bern, zu den in
-der Gebührenverordnung vom 21. Dez. 1994 (SR 172.041.11) festgehaltenen
-Bedingungen oder beim Schweizerischen Informationszentrum für technische Regeln
-(switec), Mühlebachstr. 54, 8008 Zürich, bezogen werden.
+der Gebührenverordnung vom 21. Dez. 1994 (SR 172.041.11) festgehaltenen Bedingungen oder beim Schweizerischen Informationszentrum für technische Regeln (switec),
+Mühlebachstr. 54, 8008 Zürich, bezogen werden.
 
 Verordnung
 
@@ -1563,8 +1569,7 @@ anderen Energiequellen betrieben werden können.
 2. Angabe des Energieverbrauchs und Kennzeichnung
 2.1
 
-Die Angabe des Energieverbrauchs und die Kennzeichnung erfolgen
-gemäss:
+Die Angabe des Energieverbrauchs und die Kennzeichnung erfolgen gemäss:
 a. der Richtlinie 92/75/EWG des Rates vom 22. September 199240 über
 die Angabe des Verbrauchs an Energie und anderen Ressourcen durch
 Haushaltsgeräte mittels einheitlicher Etiketten und Produktinformationen; und
@@ -1578,26 +1583,27 @@ Wer kombinierte Haushalts-Wasch-Trockenautomaten in Verkehr bringt,
 muss dafür sorgen, dass die Energieetikette an den Ausstellungsexemplaren
 der genannten Geräte, auf der Verkaufsverpackung und in den Verkaufsunterlagen (Prospekt, Bedienungsanleitung usw.) erscheint.
 
-3. Energietechnisches Prüfverfahren
-Das Verfahren zur Messung des Energieverbrauchs richtet sich nach der Richtlinie
-92/75/EWG.
 39
 40
 41
 
 30
 
-Eingefügt durch Ziff. II Abs. 1 der V vom 7 Dez. 2001 (AS 2002 181).
+Eingefügt durch Ziff. II Abs. 1 der V vom 7 Dez. 2001 (AS 2002 181). Bereinigt durch
+Ziff. I Abs. 1 der V vom 19. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4747).
 ABl. L 297 vom 13.10.1992, S. 16
 ABl. L 266 vom 18.10.1996, S. 1
 Der Text der Richtlinien kann beim BBL, Vertrieb Publikationen, 3003 Bern, zu den in
-der Gebührenverordnung vom 21. Dez. 1994 (SR 172.041.11) festgehaltenen
-Bedingungen oder beim Schweizerischen Informationszentrum für technische Regeln
-(switec), Mühlebachstr. 54, 8008 Zürich, bezogen werden.
+der Gebührenverordnung vom 21. Dez. 1994 (SR 172.041.11) festgehaltenen Bedingungen oder beim Schweizerischen Informationszentrum für technische Regeln (switec),
+Mühlebachstr. 54, 8008 Zürich, bezogen werden.
 
 Verordnung
 
 730.01
+
+3. Energietechnisches Prüfverfahren
+Der Energieverbrauch und weitere Eigenschaften der in Ziffer 1 genannten Geräte
+werden entsprechend der europäischen Norm EN 50229 gemessen.
 
 4. Übergangsregelung
 Geräte, die die Anforderungen dieses Anhangs nicht erfüllen, sind spätestens bis
@@ -1634,9 +1640,8 @@ Inhalt der Angaben
 2.1
 
 Wer einen neuen Personenwagen anbietet, muss den Treibstoffverbrauch
-in Liter pro 100 Kilometer und die CO2-Emissionen in Gramm pro Kilometer gemäss den Anhängen I und IV der Richtlinie 1999/94/EG des europäischen Parlaments und des Rates vom 13. Dezember 199943 über die
-Bereitstellung von Verbraucherinformationen über den Treibstoffverbrauch
-und CO2-Emissionen beim Marketing für neue Personenwagen (Richtlinie
+in Liter pro 100 Kilometer und die CO2-Emissionen in Gramm pro Kilometer gemäss den Anhängen I und IV der Richtlinie 1999/94/EG des europäischen Parlaments und des Rates vom 13. Dezember 199943 über die Bereitstellung von Verbraucherinformationen über den Treibstoffverbrauch und
+CO2-Emissionen beim Marketing für neue Personenwagen (Richtlinie
 1999/94/EG) angeben.
 
 2.2
@@ -1649,8 +1654,7 @@ Bewertungszahl =
 4000 + 9 * G
 wobei: V: Treibstoffverbrauch des Fahrzeugs in kg/100 km
 G: Fahrzeugleergewicht gemäss Artikel 7 Absatz 1 der Verordnung
-vom 19. Juni 199544 über die technischen Anforderungen an
-Strassenfahrzeuge (VTS)45 in kg
+vom 19. Juni 199544 über die technischen Anforderungen an Strassenfahrzeuge (VTS)45 in kg
 
 42
 43
@@ -1718,17 +1722,16 @@ Schriftgrösse angegeben werden, wie in Figur 1.
 
 In Werbeschriften müssen der Treibstoffverbrauch, die CO2-Emissionen und
 die Kategorie gemäss Ziffer 2.2 angegeben werden, wenn der Verbrauch
-oder die Leistung des Fahrzeugs hervorgehoben wird. Diese Angaben müssen ferner in länderspezifischen Preislisten und Listen mit technischen
-Informationen gemacht werden.
+oder die Leistung des Fahrzeugs hervorgehoben wird. Diese Angaben müssen ferner in länderspezifischen Preislisten und Listen mit technischen Informationen gemacht werden.
 
 46
 47
 48
 
-gemäss einer Messung der Eidgenössischen Matrialprüfungsanstalt für das Bundesamt
-für Energie 1998
-gemäss einer Messung der Eidgenössischen Matrialprüfungsanstalt für das Bundesamt
-für Energie 1998
+gemäss einer Messung der Eidgenössischen Matrialprüfungsanstalt für das Bundesamt für
+Energie 1998
+gemäss einer Messung der Eidgenössischen Matrialprüfungsanstalt für das Bundesamt für
+Energie 1998
 Gemäss dem Schweizerischen Verein des Gas- und Wasserfaches (SVGW)
 
 33
@@ -1741,8 +1744,7 @@ Energie
 
 Energietechnisches Prüfverfahren
 
-Der Treibstoffverbrauch und die CO2-Emissionen der Personenwagen werden
-gemessen nach Art. 97 Abs. 5 VTS49.
+Der Treibstoffverbrauch und die CO2-Emissionen der Personenwagen werden gemessen nach Art. 97 Abs. 5 VTS49.
 
 5
 
@@ -1770,8 +1772,8 @@ e. CO2-Emissionen in Gramm pro Kilometer.
 
 Die Eidgenössische Fahrzeugkontrolle des Eidgenössischen Departements
 für Verteidigung, Bevölkerungsschutz und Sport teilt dem Bundesamt oder
-der vom Bundesamt bezeichneten Stelle jeweils bis Mitte Februar die
-Anzahl der im vorhergehenden Kalenderjahr neu zugelassenen Personenwagen mit, unterteilt nach Marke, Typ und Treibstoffart.
+der vom Bundesamt bezeichneten Stelle jeweils bis Mitte Februar die Anzahl der im vorhergehenden Kalenderjahr neu zugelassenen Personenwagen
+mit, unterteilt nach Marke, Typ und Treibstoffart.
 
 5.4
 
@@ -1831,11 +1833,12 @@ der EG-Richtlinie 80/1268/EWG
 
 CO2-Emissionen
 
-XXX Gramm/km
-
 CO2 ist das für die Erderwärmung hauptverantwortliche Treibhausgas
 
+XXX Gramm/km
+
 Relativer Verbrauch
+
 Treibstoffverbrauch verglichen mit allen
 angebotenen Fahrzeugtypen
 A
@@ -1872,10 +1875,8 @@ E
 
 Informationen zum Treibstoffverbrauch und zu den CO2-Emissionen, inklusive
 einer Auflistung aller angebotenen Neuwagen, sind kostenlos an allen Verkaufsstellen erhältlich oder im Internet unter www.energie-schweiz.ch abrufbar.
-
-Der Treibstoffverbrauch und die CO2-Emissionen eines Fahrzeugs sind auch
-vom Fahrstil und anderen nichttechnischen Faktoren abhängig.
-
+Der Treibstoffverbrauch und die CO2-Emissionen eines Fahrzeugs sind auch vom
+Fahrstil und anderen nichttechnischen Faktoren abhängig.
 Gültigkeit der Deklaration: 6. 2004
 
 35
@@ -1897,6 +1898,7 @@ CO2 ist das für die Erderwärmung hauptverantwortliche Treibhausgas
 
 Energieeffizienz des Fahrzeugs
 Relativer Verbrauch
+
 Treibstoffverbrauch verglichen mit allen angebotenen Fahrzeugtypen
 
 A
@@ -1938,3 +1940,70 @@ vom Fahrstil und anderen nichttechnischen Faktoren abhängig.
 Gültigkeit der Deklaration: 6. 2004
 
 36
+
+730.01
+
+Verordnung
+
+Anhang 3.751
+(Art. 7 Abs. 1 und 2; 11 Abs. 1 und 2)
+
+Angabe des Energieverbrauchs von Elektrobacköfen
+1. Geltungsbereich
+1.1
+
+Netzbetriebene Elektrobacköfen unterliegen einem energietechnischen
+Prüfverfahren.
+
+1.2
+
+Keinem energietechnischen Prüfverfahren unterliegen:
+a. Geräte, die auch aus anderen Energiequellen betrieben werden können;
+b. tragbare Geräte, die nicht für den ortsfesten Einbau bestimmt sind und
+deren Gewicht unter 18 kg liegt.
+
+2. Angabe des Energieverbrauchs und Kennzeichnung
+2.1
+
+Die Angabe des Energieverbrauchs und die Kennzeichnung erfolgen
+gemäss:
+a. der Richtlinie 92/75/EWG des Rates vom 22. September 199252 über die
+Angabe des Verbrauchs an Energie und anderen Ressourcen durch
+Haushaltsgeräte mittels einheitlicher Etiketten und Produktinformationen; und
+b. der Richtlinie 2002/40/EG der Kommission vom 8. Mai 200253 zur
+Durchführung der Richtlinie 92/75/EWG des Rates betreffend die
+Energieetikettierung für Elektrobacköfen.
+
+2.2
+
+Wer Elektrobacköfen in Verkehr bringt, muss dafür sorgen, dass die Energieetikette an den Ausstellungsexemplaren der genannten Geräte, auf der
+Verkaufsverpackung und in den Verkaufsunterlagen (Prospekt, Bedienungsanleitung usw.) erscheint.
+
+3. Energietechnisches Prüfverfahren
+Der Energieverbrauch und weitere Eigenschaften der in Ziffer 1 genannten Geräte
+werden entsprechend der europäischen Norm EN 50304 gemessen.
+
+51
+52
+53
+
+Eingefügt durch Ziff. I Abs. 2 der V vom 19. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4747).
+ABl. L 297 vom 13.10.1992, S. 16
+ABl. L 128 vom 15.05.2002, S. 45
+Der Text der Richtlinien kann beim BBL, Vertrieb Publikationen, 3003 Bern, zu den in
+der Gebührenverordnung EDMZ vom 21. Dez. 1994 (SR 172.041.11) festgehaltenen
+Bedingungen oder beim Schweizerischen Informationszentrum für technische Regeln
+(switec), Mühlebachstr. 54, 8008 Zürich, bezogen werden.
+
+37
+
+730.01
+
+Energie
+
+4. Übergangsregelung
+Geräte, die die Anforderungen dieses Anhangs nicht erfüllen, sind spätestens bis
+zum 30. Juni 2004 vom Markt zu nehmen.
+
+38
