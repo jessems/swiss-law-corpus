@@ -5,15 +5,15 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1387_1387_1387"
 title: "Giftverordnung vom 19. September 1983 (GV)"
 short: "GV"
 lang: "de"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1387_1387_1387/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1387_1387_1387-20020101-de-pdf-a.pdf"
+version: "2002-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1387_1387_1387/20020601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1387_1387_1387-20020601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 813.01
 
 Giftverordnung (GV)1
-vom 19. September 1983 (Stand am 28. Dezember 2001)
+vom 19. September 1983 (Stand am 2. Juli 2002)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 3a Absatz 4, 6 Absatz 3, 15a, 21 Absatz 2, 23 Absatz 3 und 39
@@ -21,9 +21,15 @@ Absatz 2 des Giftgesetzes vom 21. März 19692 (Giftgesetz, GG),3
 Artikel 40 des Arbeitsgesetzes4,
 Artikel 83 des Unfallversicherungsgesetzes5,6
 Artikel 23 des Gewässerschutzgesetzes vom 8. Oktober 19717,
+in Ausführung des Abkommens vom 21. Juni 19998 zwischen der Europäischen
+Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit (Abkommen über die
+Freizügigkeit),9
+sowie des Abkommens vom 21. Juni 200110 und seines Anhanges K zur Änderung
+des Übereinkommens vom 4. Januar 1960 zur Errichtung der Europäischen
+Freihandelsassoziation (EFTA-Abkommen),11
 verordnet:
 
-8
+12
 
 1. Kapitel: Zweck, Geltungsbereich und Begriffe
 Art. 1
@@ -35,23 +41,7 @@ a.
 
 verhüten, dass durch Gifte Menschen gefährdet oder Tiere, die nicht bekämpft werden sollen, geschädigt werden;
 
-b.
-
-die Beratung über den Verkehr mit Giften fördern, damit Vergiftungen verhütet und behoben werden können;
-
-c.
-
-die Information der Hersteller, Abgeber und Verwender über die Gefährlichkeit der Gifte verbessern und dazu beitragen, dass Erzeugnisse verwendet
-werden, die weniger gefährlich sind.
-
-Art. 1a9
-
-Ausnahmen für landwirtschaftliche Hilfsstoffe nach Artikel 3a GG
-
-1 Die Artikel 4–12 und 15 Absätze 2–4 GG sowie das 2. und 3. Kapitel (Art. 3–17
-
-und 18–38) und der 2. Abschnitt des 4. Kapitels (Art. 42–48) dieser Verordnung
-gelten unter Vorbehalt von Artikel 38b Absatz 2 nicht für landwirtschaftliche HilfsAS 1983 1387
+AS 1983 1387
 1
 Abkürzung eingefügt durch Ziff. I der V vom 4. Nov. 1998 (AS 1999 56 1362).
 2
@@ -71,10 +61,17 @@ AS 1983 1516
 Art. 74]. Der genannten Bestimmung entspricht heute Art. 9 des Gewässerschutzgesetzes
 vom 24. Jan. 1991 (SR 814.20).
 8
-Fassung gemäss Ziff. I der V vom 23. Juni 1999, in Kraft seit 1. Aug. 1999 (AS 1999
-2036).
+SR 0.142.112.681
 9
-Eingefügt durch Ziff. I der V vom 23. Juni 1999, in Kraft seit 1. Aug. 1999 (AS 1999
+Lemma eingefügt durch Ziff. I der V vom 28. Sept. 2001, in Kraft seit 1. Juni 2002 (AS
+2002 1517).
+10
+SR 0.632.31; BBl 2001 5028
+11
+Lemma eingefügt durch Ziff. I der V vom 1. Mai 2002, in Kraft seit 1. Juni 2002 (AS
+2002 1406).
+12
+Fassung gemäss Ziff. I der V vom 23. Juni 1999, in Kraft seit 1. Aug. 1999 (AS 1999
 2036).
 
 1
@@ -83,7 +80,23 @@ Eingefügt durch Ziff. I der V vom 23. Juni 1999, in Kraft seit 1. Aug. 1999 (AS
 
 Verkehr mit Giften
 
-stoffe, die in Anwendung von Artikel 3a GG in die Liste nach Artikel 17a aufgenommen worden sind oder einem Düngertyp der Liste nach Artikel 17e entsprechen.10
+b.
+
+die Beratung über den Verkehr mit Giften fördern, damit Vergiftungen verhütet und behoben werden können;
+
+c.
+
+die Information der Hersteller, Abgeber und Verwender über die Gefährlichkeit der Gifte verbessern und dazu beitragen, dass Erzeugnisse verwendet
+werden, die weniger gefährlich sind.
+
+Art. 1a13
+
+Ausnahmen für landwirtschaftliche Hilfsstoffe nach Artikel 3a GG
+
+1 Die Artikel 4–12 und 15 Absätze 2–4 GG sowie das 2. und 3. Kapitel (Art. 3–17
+
+und 18–38) und der 2. Abschnitt des 4. Kapitels (Art. 42–48) dieser Verordnung
+gelten unter Vorbehalt von Artikel 38b Absatz 2 nicht für landwirtschaftliche Hilfsstoffe, die in Anwendung von Artikel 3a GG in die Liste nach Artikel 17a aufgenommen worden sind oder einem Düngertyp der Liste nach Artikel 17e entsprechen.14
 2 Bestimmungen des Giftgesetzes oder dieser Verordnung, die an die Giftliste, eine
 
 Giftklasse oder den Giftbegriff anknüpfen, sind sinngemäss anwendbar, soweit diese
@@ -122,7 +135,7 @@ Berufliche Verwenderin:
 
 Jede natürliche oder juristische Person, die eine
 Ware beruflich oder gewerbsmässig aufbewahrt,
-verarbeitet, abgibt oder verwendet.11
+verarbeitet, abgibt oder verwendet.15
 
 Betriebe des
 Chemikalien-Grosshandels
@@ -130,6 +143,22 @@ Chemikalien-Grosshandels
 
 Betriebe, die Gifte an Betriebe der chemischen Industrie, an Betriebe des Grossverbrauchs oder an
 Wiederverkäufer abgeben.
+
+13
+14
+15
+
+2
+
+Eingefügt durch Ziff. I der V vom 23. Juni 1999, in Kraft seit 1. Aug. 1999 (AS 1999
+2036).
+Fassung gemäss Anhang Ziff. 1 der Dünger-Verordnung vom 10. Jan. 2001, in Kraft seit
+1. März 2001 (SR 916.171).
+Eingefügt durch Ziff. I der V vom 4. Nov. 1998 (AS 1999 56 1362).
+
+813.01
+
+Giftverordnung
 
 Betrieb der chemischen
 Industrie (Art. 15 Abs. 4 GG)
@@ -144,19 +173,6 @@ Betriebe des Grossverbrauchs
 Betriebe, die Gifte zur eigenen Verwendung oder
 Verarbeitung in Gross- oder Einheitspackungen
 unmittelbar vom Hersteller oder einem Grosshandelsbetrieb beziehen.
-
-10
-11
-
-2
-
-Fassung gemäss Anhang Ziff. 1 der Dünger-Verordnung vom 10. Jan. 2001, in Kraft seit
-1. März 2001 (SR 916.171).
-Eingefügt durch Ziff. I der V vom 4. Nov. 1998 (AS 1999 56 1362).
-
-813.01
-
-Giftverordnung
 
 Beziehen
 (Art. 3 Abs. 1 GG)
@@ -194,14 +210,27 @@ Gifte, die für den Gebrauch in Gewerbe und Industrie bestimmt sind.
 Landwirtschaftliche Hilfsstoffe
 
 Erzeugnisse, die der landwirtschaftlichen Produktion dienen, oder nach Artikel 158 Absatz 2 des
-Landwirtschaftsgesetzes12 bezeichnete Erzeugnisse mit vergleichbarem nichtlandwirtschaftlichem Einsatzbereich. Als landwirtschaftliche
-Hilfsstoffe sind insbesondere Dünger und Pflanzenschutzmittel zu verstehen. 13
+Landwirtschaftsgesetzes16 bezeichnete Erzeugnisse mit vergleichbarem nichtlandwirtschaftlichem Einsatzbereich. Als landwirtschaftliche
+Hilfsstoffe sind insbesondere Dünger und Pflanzenschutzmittel zu verstehen.17
 
 Markenartikel
 (Art. 13 Abs. 1 Bst. c GG)
 
 Gifte, die unter einem Warenkennzeichen in den
 Verkehr gebracht werden.
+
+16
+17
+
+SR 910.1
+Eingefügt durch Ziff. I der V vom 23. Juni 1999, in Kraft seit 1. Aug. 1999 (AS 1999
+2036).
+
+3
+
+813.01
+
+Verkehr mit Giften
 
 Offene Verkaufsstelle
 (Art. 13 Abs. 1 Bst. a GG)
@@ -213,19 +242,6 @@ Geschäftslokalen, Fahrzeuge, sofern sie nicht für
 den Verkauf im Innern eingerichtet sind; nicht als
 offene Verkaufsstellen gelten Kioske innerhalb
 von Verkaufslokalen.
-
-12
-13
-
-SR 910.1
-Eingefügt durch Ziff. I der V vom 23. Juni 1999, in Kraft seit 1. Aug. 1999 (AS 1999
-2036).
-
-3
-
-813.01
-
-Verkehr mit Giften
 
 Originalpackung
 (Art. 13 Abs. 1 Bst. c GG)
@@ -278,7 +294,11 @@ kumsprodukte und der giftigen gewerblichen Produkte. Das Bundesamt für Gesundhe
 
 a.
 
+4
+
 den chemischen Namen des Stoffes;
+
+Giftverordnung
 
 b.
 
@@ -288,9 +308,9 @@ c.
 
 besondere Bemerkungen.
 
-3 Das Verzeichnis der giftigen Publikumsprodukte (Giftliste 2) enthält:
+813.01
 
-4
+3 Das Verzeichnis der giftigen Publikumsprodukte (Giftliste 2) enthält:
 
 a.
 
@@ -301,10 +321,6 @@ b.
 die chemische oder handelsübliche Bezeichnung der giftigen Bestandteile;
 der prozentuale Anteil von Bestandteilen der Giftklasse 1 wird stets angegeben, der Giftklassen 2 und 3 nur, wenn sie für die Einteilung massgeblich
 sind; bei Schwankungen des Gehaltes ist der Höchstwert anzugeben;
-
-813.01
-
-Giftverordnung
 
 c.
 
@@ -390,6 +406,12 @@ g.
 
 die Warnfarbe, den Warngeruch oder die Vergällung.
 
+5
+
+813.01
+
+Verkehr mit Giften
+
 Art. 4
 
 Giftklassen
@@ -404,15 +426,13 @@ ren, in der Regel an der Ratte, ermittelten akut-oralen Letaldosen:
 
 Giftklasse 1
 
-bis
+bis 5 mg/kg,
 
 –
 
 Giftklasse 2
 
 5 – 50 mg/kg,
-
-5 mg/kg,
 
 –
 
@@ -425,13 +445,8 @@ Giftklasse 3
 Giftklasse 4
 
 500 – 2000 mg/kg,
-5
-
-813.01
 
 –
-
-Verkehr mit Giften
 
 Giftklasse 5
 
@@ -469,8 +484,8 @@ des Giftes oder der Verpackung oder andere Eigenschaften wie Geruch oder
 Geschmack der Gifte.
 
 4 Besteht ein Gift aus mehreren giftigen Stoffen, so wird seine gesamte akut-orale
-
 Letaldosis aus den Letaldosis-Werten der einzelnen Stoffe und deren Konzentrationen im Erzeugnis ermittelt. Das Bundesamt kann in begründeten Fällen eine zusätzliche experimentelle toxikologische Untersuchung verlangen.
+
 Art. 5
 
 Uneingeschränkte Zulassung zur Selbstbedienung
@@ -479,10 +494,15 @@ Uneingeschränkte Zulassung zur Selbstbedienung
 
 ses für die Abgabe durch Selbstbedienung uneingeschränkt zugelassen wird.
 2 Das Gift wird in der Giftliste mit der Angabe 5S aufgeführt.
-3 Ein Gift der Klasse 5 kann insbesondere dann zur Selbstbedienung uneingeschränkt
-zugelassen werden, wenn seine akut-orale Letaldosis zwischen 3000 und 5000
-mg/kg liegt und die Reizwirkung auf Schleimhäute für die Gesamtgefährlichkeit
-nicht berücksichtigt werden muss.
+3 Ein Gift der Klasse 5 kann insbesondere dann zur Selbstbedienung uneingeschränkt zugelassen werden, wenn seine akut-orale Letaldosis zwischen 3000 und
+5000 mg/kg liegt und die Reizwirkung auf Schleimhäute für die Gesamtgefährlichkeit nicht berücksichtigt werden muss.
+
+6
+
+813.01
+
+Giftverordnung
+
 4 Publikumsprodukte
 
 mit einer akut-oralen Letaldosis zwischen 2000 und 3000
@@ -498,13 +518,6 @@ Anmelder
 1 Ein Gift darf nur vom Hersteller, Importeur, Vertreter oder Verkäufer angemeldet
 
 werden.
-
-6
-
-813.01
-
-Giftverordnung
-
 2 Der Anmelder muss seinen Geschäftssitz in der Schweiz haben.
 
 Art. 7
@@ -547,6 +560,12 @@ darüber informieren, ob ein Stoff oder Erzeugnis unter das Giftgesetz fällt. D
 die Prüfung benötigten Unterlagen einverlangen und Proben erheben lassen, die unentgeltlich zur Verfügung zu stellen sind.
 4 Für die Anmeldung ist der Fragebogen des Bundesamtes zu verwenden.
 
+7
+
+813.01
+
+Verkehr mit Giften
+
 Art. 8
 
 Gifte für Anwendungsversuche
@@ -573,13 +592,7 @@ a.
 die vollständigen Angaben über die Zusammensetzung sowie den Zweck und
 die Art der Verwendung;
 
-7
-
-813.01
-
 b.
-
-Verkehr mit Giften
 
 vorhandene wissenschaftliche Gutachten, Versuchs- und Untersuchungsprotokolle und -berichte;
 
@@ -597,15 +610,15 @@ die Prospekte.
 
 1bis Das Bundesamt kann vom Anmelder zudem ein Sicherheitsdatenblatt verlan-
 
-gen.14
+gen.18
 2 Den Anmeldungen für Stoffe der Giftliste oder für Erzeugnisse, die neue Gifte ent-
 
 halten, muss der Anmelder alle ihm bekannten wissenschaftlichen Unterlagen und
 Publikationen beilegen, die für die Klassierung dienen können.
 3 Der Anmelder muss dem Bundesamt bei der Anmeldung mitteilen, wenn das Gift
-
 noch in anderer als der vorgelegten Packung in den Verkehr gebracht werden soll.
-Art. 9a15
+
+Art. 9a19
 
 Anforderungen an Prüfungen und Untersuchungen
 
@@ -619,7 +632,18 @@ legt, die im Labor oder unter Aussenbedingungen durchgeführt wurden, um Daten
 über die Eigenschaften oder die Sicherheit von Stoffen oder Erzeugnissen zu gewinnen, muss:
 a.
 
+18
+19
+
+8
+
 den Ergebnissen eine schriftliche Erklärung der für die Leitung der Prüfungen verantwortlichen Person beilegen, dass die Prüfungen nach den Grundsätzen der Guten Laborpraxis durchgeführt worden sind; und
+Eingefügt durch Ziff. I der V vom 4. Nov. 1998 (AS 1999 56 1362).
+Eingefügt durch Ziff. I der V vom 4. Nov. 1998 (AS 1999 56 1362).
+
+813.01
+
+Giftverordnung
 
 b.
 
@@ -640,24 +664,12 @@ Prüfung der Anmeldung
 scheidet, ob Muster des Giftes zur Verfügung gestellt werden müssen.
 2 Reichen die Unterlagen für die Prüfung nicht aus, geben sie Anlass zu Irrtümern
 
-oder verleiten sie zu unsachgemässer Verwendung des Giftes, so verfügt das Bun14
-15
-
-8
-
-Eingefügt durch Ziff. I der V vom 4. Nov. 1998 (AS 1999 56 1362).
-Eingefügt durch Ziff. I der V vom 4. Nov. 1998 (AS 1999 56 1362).
-
-813.01
-
-Giftverordnung
-
-desamt, welche Änderungen und Ergänzungen der Anmelder vornehmen muss und
+oder verleiten sie zu unsachgemässer Verwendung des Giftes, so verfügt das Bundesamt, welche Änderungen und Ergänzungen der Anmelder vornehmen muss und
 ob er zusätzliche Untersuchungen (Art. 4 Abs. 3) durchführen muss.
 3 Das Bundesamt kann in begründeten Fällen, namentlich wenn die Prüfdaten von
 
 besonderer Wichtigkeit sind oder Zweifel an der Einhaltung der Grundsätze der Guten Laborpraxis bestehen, von den zuständigen Behörden im In- oder Ausland die
-Durchführung eines Prüfungsaudits (Überprüfung der Prüfung) bei der Prüfeinrichtung verlangen.16
+Durchführung eines Prüfungsaudits (Überprüfung der Prüfung) bei der Prüfeinrichtung verlangen.20
 Art. 11
 
 Beizug anderer Bundesämter
@@ -665,11 +677,31 @@ Beizug anderer Bundesämter
 1 Gifte, die als landwirtschaftliche Hilfsstoffe dienen, werden vom Bundesamt in Zu-
 
 sammenarbeit mit dem Bundesamt für Landwirtschaft beurteilt. Sie werden erst in
-die Giftliste aufgenommen, wenn die Begutachtung des Bundesamtes für Landwirtschaft abgeschlossen ist.17
+die Giftliste aufgenommen, wenn die Begutachtung des Bundesamtes für Landwirtschaft abgeschlossen ist.21
 2 Ein Gift, das nach Art seiner Verwendung ins Wasser oder Abwasser gelangen
-
 kann oder bei dem umweltgefährdende Verwendungen oder Beseitigungsarten zu
-erwarten sind, muss den Anforderungen der Gewässerschutz- und Umweltschutzgesetzgebung genügen. Besteht Grund zur Annahme, dass ein Gift diese Anforderungen nicht erfüllt, so kann das Bundesamt für Umwelt, Wald und Landschaft18 beantragen, dass der Anmelder es auf eigene Kosten begutachten lässt.19
+erwarten sind, muss den Anforderungen der Gewässerschutz- und Umweltschutzgesetzgebung genügen. Besteht Grund zur Annahme, dass ein Gift diese Anforderungen nicht erfüllt, so kann das Bundesamt für Umwelt, Wald und Landschaft22 beantragen, dass der Anmelder es auf eigene Kosten begutachten lässt.23
+
+20
+21
+22
+
+23
+
+Eingefügt durch Ziff. I der V vom 4. Nov. 1998 (AS 1999 56 1362).
+Fassung gemäss Ziff. II 2 der V vom 29. Jan. 1997, in Kraft seit 1. März 1997 (AS 1997
+697).
+Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 4a der Publikationsverordnung vom 15. Juni 1998 (SR 170.512.1) angepasst. Die Anpassung wurde im ganzen
+Text vorgenommen.
+Fassung gemäss Art. 70 Ziff. 1 der Stoffverordnung vom 9. Juni 1986, in Kraft seit
+1. Sept. 1986 (SR 814.013).
+
+9
+
+813.01
+
+Verkehr mit Giften
+
 Art. 12
 
 Voranzeige
@@ -696,35 +728,12 @@ Wirkung der Voranzeige
 1 Die Voranzeige berechtigt den Anmelder noch nicht, das Gift in den Verkehr zu
 
 bringen.
-
-16
-17
-18
-
-19
-
-Eingefügt durch Ziff. I der V vom 4. Nov. 1998 (AS 1999 56 1362).
-Fassung gemäss Ziff. II 2 der V vom 29. Jan. 1997, in Kraft seit 1. März 1997 (AS 1997
-697).
-Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 4a der Publikationsverordnung vom 15. Juni 1998 (SR 170.512.1) angepasst. Die Anpassung wurde im ganzen
-Text vorgenommen.
-Fassung gemäss Art. 70 Ziff. 1 der Stoffverordnung vom 9. Juni 1986, in Kraft seit
-1. Sept. 1986 (SR 814.013).
-
-9
-
-813.01
-
-Verkehr mit Giften
-
 2 Nach der Voranzeige kann der Anmelder innert eines Jahres die Änderungen und
 
 Unterlagen einreichen, die für die Aufnahme des Stoffes oder Erzeugnisses in die
 Giftliste verlangt werden.
 3 Nach Ablauf dieses Jahres muss er eine neue Anmeldung einreichen.
-4 Ist der Anmelder mit der Voranzeige nicht einverstanden, kann er seine abwei-
-
-chende Beurteilung dem Bundesamt vorlegen. Kommt keine Einigung zustande, so
+4 Ist der Anmelder mit der Voranzeige nicht einverstanden, kann er seine abweichende Beurteilung dem Bundesamt vorlegen. Kommt keine Einigung zustande, so
 kann er über die streitigen Punkte eine beschwerdefähige Verfügung verlangen.
 
 3. Abschnitt: Aufnahme und Nachführung
@@ -749,6 +758,13 @@ gung des Bundesamtes in den Verkehr gebracht werden.
 5 Das Gift darf in den Verkehr gebracht werden, sobald die Verfügung rechtskräftig
 
 ist oder der Anmelder dem Bundesamt schriftlich mitgeteilt hat, dass er auf eine Beschwerde verzichtet.
+
+10
+
+813.01
+
+Giftverordnung
+
 6 Das Gift darf nur entsprechend der Verfügung in den Verkehr gebracht werden.
 
 Art. 15
@@ -769,13 +785,6 @@ das Bundesamt eine Frist bis zu zwölf Monaten gewähren.
 4 Werden dem Anmelder wesentliche neue Daten bekannt, so muss er sie dem Bun-
 
 desamt sofort und unaufgefordert mitteilen.
-
-10
-
-813.01
-
-Giftverordnung
-
 Art. 16
 
 Neue Erkenntnisse
@@ -796,37 +805,20 @@ aus der Giftliste gestrichen.
 
 um diese Gifte zu erfassen.
 
-2a. Kapitel:20
+2a. Kapitel:24
 Listen der landwirtschaftlichen Hilfsstoffe nach Artikel 3a GG
-1. Abschnitt: Liste der Pflanzenschutzmittel nach Artikel 3a GG21
+1. Abschnitt: Liste der Pflanzenschutzmittel nach Artikel 3a GG25
 Art. 17a
 
-Aufnahme von Pflanzenschutzmitteln in die Liste22
+Aufnahme von Pflanzenschutzmitteln in die Liste26
 
 1 Das Bundesamt verfügt die Aufnahme eines Pflanzenschutzmittels in die Liste der
 
 Pflanzenschutzmittel von Amtes wegen, wenn das Erzeugnis vom Bundesamt für
 Landwirtschaft in Anwendung von Artikel 160 Absatz 7 des Landwirtschaftsgesetzes
-vom 29. April 199823 als frei für die Einfuhr und das Inverkehrbringen verfügt wurde und wenn:24
-
-20
-21
-22
-23
 24
 25
-
-a.
-
-es identische Wirkstoffe in gleicher Konzentration sowie den gleichen Formulierungstyp aufweist wie ein in der Giftliste aufgeführter Pflanzenschutzmittel25;
-
-b.
-
-keine eindeutigen Anhaltspunkte vorliegen, dass seine chemische Zusammensetzung nicht identisch ist mit einem in der Giftliste aufgeführten Pflanzenschutzmittel;
-
-c.
-
-es als Pflanzenschutzmittel in einem Land zugelassen ist, dessen Klassierungs-, Kennzeichnungs-, Verpackungs- und Vollzugsvorschriften ein min-
+26
 
 Eingefügt durch Ziff. I der V vom 23. Juni 1999, in Kraft seit 1. Aug. 1999 (AS 1999
 2036).
@@ -834,11 +826,6 @@ Eingefügt durch Anhang Ziff. 1 der Dünger-Verordnung vom 10. Jan. 2001, in Kra
 1. März 2001 (SR 916.171).
 Fassung gemäss Anhang Ziff. 1 der Dünger-Verordnung vom 10. Jan. 2001, in Kraft seit
 1. März 2001 (SR 916.171).
-SR 910.1
-Fassung gemäss Anhang Ziff. 1 der Dünger-Verordnung vom 10. Jan. 2001, in Kraft seit
-1. März 2001 (SR 916.171).
-Ausdruck gemäss Anhang Ziff. 1 der Dünger-Verordnung vom 10. Jan. 2001, in Kraft
-seit 1. März 2001 (SR 916.171). Diese Änd. ist im ganzen Erlass berücksichtigt.
 
 11
 
@@ -846,7 +833,19 @@ seit 1. März 2001 (SR 916.171). Diese Änd. ist im ganzen Erlass berücksichtig
 
 Verkehr mit Giften
 
-destens gleichwertiges Schutzniveau wie die schweizerische Giftgesetzgebung gewährleisten;
+vom 29. April 199827 als frei für die Einfuhr und das Inverkehrbringen verfügt wurde und wenn:28
+a.
+
+es identische Wirkstoffe in gleicher Konzentration sowie den gleichen Formulierungstyp aufweist wie ein in der Giftliste aufgeführter Pflanzenschutzmittel29;
+
+b.
+
+keine eindeutigen Anhaltspunkte vorliegen, dass seine chemische Zusammensetzung nicht identisch ist mit einem in der Giftliste aufgeführten Pflanzenschutzmittel;
+
+c.
+
+es als Pflanzenschutzmittel in einem Land zugelassen ist, dessen Klassierungs-, Kennzeichnungs-, Verpackungs- und Vollzugsvorschriften ein mindestens gleichwertiges Schutzniveau wie die schweizerische Giftgesetzgebung gewährleisten;
+
 d.
 
 die Gefahrenkennzeichnung und die Bezeichnung der Wirkstoffe auf der
@@ -860,7 +859,7 @@ keine Anhaltspunkte bestehen, dass der Verkehr mit dem Erzeugnis zu unannehmbare
 
 f.
 
-die Rechte des Erstanmelders (Art. 6) nach Anhang 1C des WTO-Abkommens vom 15. April 199426 zur Errichtung der Welthandelsorganisation, insbesondere nach dessen Artikel 39 durch die Aufnahme des Erzeugnisses in
+die Rechte des Erstanmelders (Art. 6) nach Anhang 1C des WTO-Abkommens vom 15. April 199430 zur Errichtung der Welthandelsorganisation, insbesondere nach dessen Artikel 39 durch die Aufnahme des Erzeugnisses in
 die Liste nicht verletzt werden.
 
 2 Das Bundesamt stützt sich bei der Prüfung, ob ein ausländisches Erzeugnis die
@@ -876,6 +875,14 @@ Art. 17b
 Inhalt der Verfügung und ihre Veröffentlichung
 
 Die Verfügung des Bundesamtes wird im Bundesblatt veröffentlicht und nennt:
+
+27
+28
+29
+30
+
+12
+
 a.
 
 das Warenkennzeichen;
@@ -888,6 +895,16 @@ c.
 
 Name und Adresse des verantwortlichen Inverkehrbringers oder Herstellers
 im Herkunftsland;
+SR 910.1
+Fassung gemäss Anhang Ziff. 1 der Dünger-Verordnung vom 10. Jan. 2001, in Kraft seit
+1. März 2001 (SR 916.171).
+Ausdruck gemäss Anhang Ziff. 1 der Dünger-Verordnung vom 10. Jan. 2001, in Kraft
+seit 1. März 2001 (SR 916.171). Diese Änd. ist im ganzen Erlass berücksichtigt.
+SR 0.632.20
+
+813.01
+
+Giftverordnung
 
 d.
 
@@ -917,19 +934,7 @@ Art. 17c
 
 1 Sind die massgebenden Voraussetzungen und Kriterien nach Artikel 17a für die
 
-Aufnahme eines Erzeugnisses in die Liste der Pflanzenschutzmittel nicht mehr er-
-
-26
-
-12
-
-SR 0.632.20
-
-813.01
-
-Giftverordnung
-
-füllt, so verfügt das Bundesamt alle erforderlichen Anpassungen, einschliesslich der
+Aufnahme eines Erzeugnisses in die Liste der Pflanzenschutzmittel nicht mehr erfüllt, so verfügt das Bundesamt alle erforderlichen Anpassungen, einschliesslich der
 allfälligen Streichung des Erzeugnisses aus der Liste.
 2 Geht von einem Erzeugnis, das aus der Liste der der Pflanzenschutzmittel gestri-
 
@@ -942,9 +947,9 @@ Art. 17d
 Veröffentlichung eines nachgeführten Verzeichnisses
 
 Das Bundesamt veröffentlicht gemeinsam mit dem Bundesamt für Landwirtschaft
-periodisch ein nachgeführtes Verzeichnis der der Pflanzenschutzmittel, die rechtskräftig in die Listen nach Artikel 17a sowie nach Artikel 15 der Pflanzenschutzmittel-Verordnung vom 23. Juni 199927 aufgenommen worden sind.
+periodisch ein nachgeführtes Verzeichnis der der Pflanzenschutzmittel, die rechtskräftig in die Listen nach Artikel 17a sowie nach Artikel 15 der Pflanzenschutzmittel-Verordnung vom 23. Juni 199931 aufgenommen worden sind.
 
-2. Abschnitt:28 Liste der Düngertypen nach Artikel 3a GG
+2. Abschnitt:32 Liste der Düngertypen nach Artikel 3a GG
 Art. 17e
 
 Erlass der Liste
@@ -952,19 +957,14 @@ Erlass der Liste
 1 Das Bundesamt erlässt gemeinsam mit dem Bundesamt für Landwirtschaft eine Li-
 
 ste derjenigen Düngertypen, die nach Artikel 3a GG und Artikel 160 Absatz 7 des
-Landwirtschaftsgesetzes vom 29. April 199829 eingeführt werden dürfen (gemeinsame Düngerliste BLW-BAG).
+Landwirtschaftsgesetzes vom 29. April 199833 eingeführt werden dürfen (gemeinsame Düngerliste BLW-BAG).
 2 Die Regelungen des Wettbewerbs- und des Immaterialgüterrechts werden durch
 
 den Erlass dieser Liste nicht berührt.
-Art. 17f
 
-Änderungen der Liste
-
-Geht von einem nach Artikel 3a GG eingeführten Dünger, der einem Düngertyp entspricht, der aus der gemeinsamen Düngerliste BLW-BAG (Art. 17e) gestrichen wurde, eine erhebliche Gefahr für die Gesundheit aus, kann das Bundesamt die Importeure anweisen, den von ihnen eingeführten Dünger zurückzurufen und zu reexportieren oder zu vernichten. Kommen die verantwortlichen Importeure dieser Verpflichtung nicht nach, veranlasst es auf deren Kosten den Rückruf und die entschädigungslose Einziehung und Vernichtung des Erzeugnisses.
-
-27
-28
-29
+31
+32
+33
 
 SR 916.161
 Eingefügt durch Anhang Ziff. 1 der Dünger-Verordnung vom 10. Jan. 2001, in Kraft seit
@@ -976,6 +976,12 @@ SR 910.1
 813.01
 
 Verkehr mit Giften
+
+Art. 17f
+
+Änderungen der Liste
+
+Geht von einem nach Artikel 3a GG eingeführten Dünger, der einem Düngertyp entspricht, der aus der gemeinsamen Düngerliste BLW-BAG (Art. 17e) gestrichen wurde, eine erhebliche Gefahr für die Gesundheit aus, kann das Bundesamt die Importeure anweisen, den von ihnen eingeführten Dünger zurückzurufen und zu reexportieren oder zu vernichten. Kommen die verantwortlichen Importeure dieser Verpflichtung nicht nach, veranlasst es auf deren Kosten den Rückruf und die entschädigungslose Einziehung und Vernichtung des Erzeugnisses.
 
 3. Kapitel: Verkehr mit Giften der Klassen 1–5
 1. Abschnitt: Allgemeines
@@ -1016,14 +1022,30 @@ Gesuch
 kantonalen Behörde ein entsprechendes Gesuch ein. Betriebe des Bundes richten ihr
 Gesuch an das Bundesamt.
 2 Das Gesuch kann von einer Einzelperson mit Wohnsitz in der Schweiz oder einem
-
 Betrieb (Unternehmen, Firma, Lehranstalt, Institut oder Laboratorium) mit Geschäftssitz in der Schweiz eingereicht werden.
+2bis Für Angehörige von Mitgliedstaaten der Europäischen Union und der Europäi-
+
+schen Freihandelsassoziation (EFTA) ist ein Aufenthaltsrecht nach dem Abkommen
+über die Freizügigkeit und dem EFTA-Abkommen dem Wohn- und Geschäftssitz
+nach Absatz 2 gleichgestellt. Sie richten ihr Gesuch an den Kanton, in dem sie ihre
+Tätigkeit erstmals ausüben wollen.34
+34
+
+14
+
+Eingefügt durch Ziff. I der V vom 28. Sept. 2001 (AS 2002 1517). Fassung gemäss Ziff. I
+der V vom 1. Mai 2002, in Kraft seit 1. Juni 2002 (AS 2002 1406).
+
+813.01
+
+Giftverordnung
+
 3 Gesuche von Betrieben, deren Arbeitnehmer obligatorisch bei der Schweizerischen
 
 Unfallversicherungsanstalt (SUVA) versichert sind, werden von der kantonalen Behörde oder vom Bundesamt der SUVA unterbreitet. Die SUVA prüft, welche betrieblichen Massnahmen der Betrieb zum Schutze der Arbeitnehmer gegen Unfälle
 und Berufskrankheiten treffen muss, und gibt der kantonalen Behörde oder dem
 Bundesamt das Ergebnis ihrer Prüfung bekannt.
-4 Bei Betrieben, die nicht dem Arbeitsgesetz30 unterstehen und deren Arbeitnehmer
+4 Bei Betrieben, die nicht dem Arbeitsgesetz35 unterstehen und deren Arbeitnehmer
 
 nicht obligatorisch bei der SUVA versichert sind, z.B. bei Heimarbeit, kann ein Gesuch um eine allgemeine Bewilligung oder ein Giftbuch nur vom Arbeitgeber oder
 Betriebsinhaber gestellt werden.
@@ -1035,17 +1057,7 @@ Verantwortlicher für den Giftverkehr
 
 a.
 
-30
-
-14
-
 der Inhaber des Giftscheins;
-
-SR 822.11
-
-813.01
-
-Giftverordnung
 
 b.
 
@@ -1078,6 +1090,8 @@ die Ausweise.
 
 2 Die Prüfung umfasst, je nach Art der Bewilligung:
 
+35
+
 a.
 
 Kenntnisse über die Giftgesetzgebung;
@@ -1095,6 +1109,14 @@ d.
 
 allgemeine toxikologische Kenntnisse.
 
+SR 822.11
+
+15
+
+813.01
+
+Verkehr mit Giften
+
 3 Zur Vorbereitung der Prüfung können Kurse durchgeführt werden. Das Departe-
 
 ment regelt die Organisation, das Lehrprogramm und die Dauer der Kurse sowie die
@@ -1108,19 +1130,13 @@ Erteilung der Bewilligung
 
 1 Die zuständige Behörde erteilt dem Gesuchsteller die Bewilligung, wenn er die
 
-Voraussetzungen erfüllt.
+jeweiligen Voraussetzungen nach den Artikeln 26–35 erfüllt. Bewilligungen nach
+den Artikeln 30a Absatz 1 und 35a Absatz 1 erteilt sie, wenn der Nachweis über die
+erforderliche Berufserfahrung und die erforderlichen weiteren Befähigungen im Umgang mit Giften erbracht worden ist.36
 2 Die Bewilligung kann mit Auflagen verbunden werden.
 3 Die Bewilligung an einen Betrieb nennt mindestens einen Verantwortlichen.
-4 Die
-
-allgemeinen Bewilligungen werden kantonsweise innerhalb der Kategorien
+4 Die allgemeinen Bewilligungen werden kantonsweise innerhalb der Kategorien
 A–E fortlaufend numeriert.
-
-15
-
-813.01
-
-Verkehr mit Giften
 
 Art. 23
 
@@ -1159,6 +1175,17 @@ In Ausnahmefällen kann dieser Zeitraum verlängert werden.
 
 Verantwortliche oder der Bewilligungsinhaber wegen vorsätzlicher oder wiederholter fahrlässiger Widerhandlungen gegen die Giftgesetzgebung bestraft worden ist
 oder wenn die Voraussetzungen der Erteilung nicht mehr erfüllt sind.
+36
+
+16
+
+Fassung gemäss Ziff. I der V vom 28. Sept. 2001, in Kraft seit 1. Juni 2002 (AS 2002
+1517).
+
+813.01
+
+Giftverordnung
+
 Art. 25
 
 Änderungen
@@ -1166,6 +1193,44 @@ Art. 25
 Der Bewilligungsinhaber muss der zuständigen Behörde jede Änderung der für die
 erteilte Bewilligung massgebenden Voraussetzungen sofort melden. Bei Betrieben,
 deren Arbeitnehmer obligatorisch bei der SUVA versichert sind, meldet die zuständige Behörde alle betrieblichen Änderungen der SUVA.
+Art. 25a37
+
+Bescheinigung der Berufserfahrung und weiterer Befähigungen
+im Umgang mit Giften
+
+1 Die zuständige kantonale Behörde bescheinigt den Nachweis über den Besitz all-
+
+gemeiner, kaufmännischer oder fachlicher Kenntnisse und Fähigkeiten in folgenden
+Belangen:
+a.
+
+selbständige Tätigkeiten und Vermittlertätigkeiten des Handels mit und der
+Verteilung von Giften sowie berufliche Verwendung von Giften nach den
+Artikeln 2 und 4 der Richtlinie 74/556/EWG des Rates vom 4. Juni 1974
+über die Einzelheiten der Übergangsmassnahmen auf dem Gebiet der Tätigkeiten des Handels mit und der Verteilung von Giftstoffen und der Tätigkeiten, die die berufliche Verwendung dieser Stoffe umfassen, einschliesslich
+der Vermittlertätigkeiten38 (nachstehend: Richtlinie 74/556/EWG);
+
+b.
+
+berufliche Verwendung von Giften nach den Artikeln 3 und 4 der Richtlinie
+74/556/EWG.
+
+2 Die Bescheinigung hat Auskunft zu geben, ob:
+
+a.
+
+der Gesuchsteller die in den Artikeln 2 und 3 der Richtlinie 74/556/EWG
+genannten Bedingungen erfüllt;
+
+b.
+
+die Tätigkeit des Gesuchstellers auf die Verteilung von Giften oder auf ihre
+berufliche Verwendung beschränkt war und ob bestimmte Gifte von der
+bescheinigten beruflichen Tätigkeit ausgeschlossen waren.
+
+3 Die Bescheinigung wird vom Bundesamt ausgestellt, wenn der Gesuchsteller die
+
+Kenntnisse und Fähigkeiten in einem Betrieb des Bundes erworben hat.
 
 2. Abschnitt: Bezugsbewilligungen
 Art. 26
@@ -1173,6 +1238,9 @@ Art. 26
 Empfangsbestätigung
 
 1 Gegen Empfangsbestätigung kann ein Gift der Klasse 3 beziehen, wer:
+
+37
+38
 
 a.
 
@@ -1182,22 +1250,22 @@ b.
 
 urteilsfähig und mindestens 18 Jahre alt ist, oder
 
-c.
+Eingefügt durch Ziff. I der V vom 28. Sept. 2001, in Kraft seit 1. Juni 2002 (AS 2002
+1517).
+ABl. Nr. L 307 vom 18.11.1974, S. 1. Der Text dieser Richtlinie kann beim Bundesamt
+für Gesundheit, Abteilung Chemikalien, eingesehen werden.
 
-Lehrling nach dem Berufsbildungsgesetz31 ist und Gifte berufsmässig handhaben muss.
-
-2 Die Bestellung kann mündlich, telefonisch oder schriftlich erfolgen.
-
-31
-
-16
-
-SR 412.10
+17
 
 813.01
 
-Giftverordnung
+Verkehr mit Giften
 
+Lehrling nach dem Berufsbildungsgesetz39 ist und Gifte berufsmässig handhaben muss.
+
+c.
+
+2 Die Bestellung kann mündlich, telefonisch oder schriftlich erfolgen.
 3 Der Abgeber informiert den Bezüger schriftlich über die erforderlichen Schutz-
 
 massnahmen. Der Bezüger ist für ihre Einhaltung verantwortlich.
@@ -1209,8 +1277,9 @@ mehrere Bezüger verwendet werden.
 Gift per Post an einen berufsmässigen Verwender gesandt wird und wenn aus der
 Bestellung oder der Kopie des Lieferscheines der Empfänger, die Art und Menge des
 Giftes ersichtlich sind. Die Annahme der Sendung gilt als Empfangsbestätigung.
-6 Wird ein Gift der Klasse 3 per Post an einen nichtberufsmässigen Verwender verschickt, so:
+6 Wird ein Gift der Klasse 3 per Post an einen nichtberufsmässigen Verwender ver-
 
+schickt, so:
 a.
 
 muss die Sendung als Einschreib- oder Wertsendung aufgegeben und mit
@@ -1231,8 +1300,8 @@ gilt der Empfangsschein der Post zusammen mit der Bescheinigung des
 Empfängers als Empfangsbestätigung.
 
 7 Der Abgeber muss die Empfangsbestätigung oder die sie ersetzenden Dokumente
-
 ein Jahr lang aufbewahren.
+
 Art. 27
 
 Giftschein für Gifte der Klasse 2
@@ -1264,6 +1333,17 @@ Exemplare unterschreiben. Der Giftschein ist nicht übertragbar und muss vom Inh
 4 Der Abgeber informiert den Bezüger über die erforderlichen Schutzmassnahmen.
 
 Der Bezüger ist für ihre Einhaltung verantwortlich.
+
+39
+
+18
+
+SR 412.10
+
+813.01
+
+Giftverordnung
+
 5 Der Abgeber des Giftes muss das Original des Giftscheines fünf Jahre aufbewah-
 
 ren. Das Doppel überlässt er dem Inhaber.
@@ -1274,12 +1354,6 @@ Giftschein für Gifte der Klasse 1
 1 Der Giftschein für Gifte der Klasse 1 berechtigt den Inhaber, für einen bestimmten
 
 Zweck eine bestimmte Menge von Giften der Klasse 1 zu beziehen.
-17
-
-813.01
-
-Verkehr mit Giften
-
 2 Wer einen Giftschein für Gifte der Klasse 1 erwerben will, muss:
 
 a.
@@ -1350,6 +1424,13 @@ Der Bezüger ist für ihre Einhaltung verantwortlich.
 
 und dem Abgeber des Giftes überlassen. Dieser muss den Giftschein mindestens fünf
 Jahre aufbewahren.
+
+19
+
+813.01
+
+Verkehr mit Giften
+
 Art. 30
 
 Giftbuch II
@@ -1358,13 +1439,7 @@ Giftbuch II
 
 holt bestimmte Gifte der Klasse 2 zur eigenen Verwendung oder Verarbeitung zu beziehen. Die Gifte werden einzeln oder in Gruppen im Giftbuch eingetragen.
 2 Das Giftbuch II wird nur Betrieben des Grossverbrauchs, die der SUVA unterstellt
-
 sind, erteilt. Der Verantwortliche muss:
-18
-
-813.01
-
-Giftverordnung
 
 a.
 
@@ -1381,6 +1456,26 @@ angeben, wie er die Gifte verwenden will.
 
 3 Der Bezüger muss bei jedem Bezug die Nummer des Giftbuches II angeben.
 
+Art. 30a40
+
+Bezugsbewilligung nach EG-Recht
+
+1 Bezugsbewilligungen im Sinne der Artikel 26–30 werden ebenfalls erteilt an Per-
+
+sonen, die sich über genügende Berufserfahrung und weitere Befähigungen im Umgang mit Giften im Sinne der Artikel 3 und 4 Absatz 1 der Richtlinie 74/556/EWG
+ausweisen. Vorbehalten bleiben das Recht, im Sinne von Artikel 3 Unterabsatz 2 der
+Richtlinie den Bezug sehr giftiger Stoffe oder Erzeugnisse einzuschränken, und das
+Recht, im Sinne von Artikel 5 der Richtlinie die Bezugsbewilligung zu verweigern
+oder auf bestimmte Gifte zu beschränken.
+2 Der Nachweis genügender Berufserfahrung und weiterer Befähigungen im Umgang
+
+mit Giften wird erbracht durch eine entsprechende Bescheinigung, ausgestellt von
+der zuständigen Behörde oder Stelle des Ursprungs- oder Herkunftsstaates (Art. 4
+Abs. 2 der Richtlinie 74/556/EWG).
+3 In Bezug auf das Erfordernis eines Wohn- oder Geschäftssitzes in der Schweiz ist
+
+Artikel 19 Absatz 2bis sinngemäss anwendbar.
+
 3. Abschnitt: Allgemeine Bewilligungen
 Art. 31
 
@@ -1391,6 +1486,10 @@ Allgemeine Bewilligung A
 ten, nicht jedoch zur Schädlingsbekämpfung mit hochgiftigen Gasen, Nebeln oder
 Stäuben.
 2 Die Bewilligung wird erteilt:
+
+40
+
+20
 
 a.
 
@@ -1403,6 +1502,12 @@ Firmen und Betrieben des Chemikalien-Grosshandels;
 c.
 
 wissenschaftlichen Instituten und Laboratorien;
+Eingefügt durch Ziff. I der V vom 28. Sept. 2001, in Kraft seit 1. Juni 2002 (AS 2002
+1517).
+
+813.01
+
+Giftverordnung
 
 d.
 
@@ -1443,13 +1548,7 @@ a.
 
 allen Giften, die in der Giftliste aufgeführt sind; mit Giften der Klasse 1, deren Handhabung besondere Kenntnisse erfordert, wenn sie in der Bewilligung ausdrücklich genannt sind;
 
-19
-
-813.01
-
 b.
-
-Verkehr mit Giften
 
 Giften in Originalpackungen, die ausschliesslich zu Forschungszwecken, als
 Ausgangsstoffe, Hilfsstoffe oder Zwischenprodukte für chemische Produktionsprozesse dienen.
@@ -1473,9 +1572,9 @@ d.
 
 anderen Betrieben mit Verantwortlichen, die die Voraussetzungen nach Absatz 5 erfüllen.
 
-4 Dem Inhaber einer Bewilligung zur Führung einer Drogerie wird die Bewilligung B
+4 Dem Inhaber einer Bewilligung zur Führung einer Drogerie wird die Bewilligung
 
-ohne besonderes Gesuch erteilt, sofern er nicht ausdrücklich darauf verzichtet.
+B ohne besonderes Gesuch erteilt, sofern er nicht ausdrücklich darauf verzichtet.
 5 Der Verantwortliche muss handlungsfähig und gut beleumdet sein. Er muss:
 
 a.
@@ -1487,7 +1586,13 @@ b.
 diplomierter Drogist, diplomierter Laborant oder vom Kanton anerkannter
 Leiter einer Drogerie sein, oder
 
+21
+
+813.01
+
 c.
+
+Verkehr mit Giften
 
 die Prüfung nach Artikel 21 bestanden haben.
 
@@ -1528,15 +1633,7 @@ Allgemeine Bewilligung D
 nannten Gifte der Klassen 1–4 anzubieten und sie auf Rechnung Dritter zu bestellen.
 Gifte der Klasse 1, deren Handhabung besondere Kenntnisse erfordert, sind von der
 Bewilligung D ausgeschlossen.
-
-20
-
-813.01
-
-Giftverordnung
-
 2 Die Bewilligung D wird Firmen erteilt, die im Schweizerischen Handelsregister
-
 eingetragen sind und einen Verantwortlichen beschäftigen.
 3 Der Verantwortliche muss handlungsfähig, gut beleumdet und unterschriftsberech-
 
@@ -1558,6 +1655,34 @@ nach Artikel 21 bestanden haben. Die Prüfung erstreckt sich auch auf die prakti
 Anwendung und Handhabung der Gifte.
 4 Der Verantwortliche muss bei jedem Bezug die Bewilligungsnummer angeben.
 5 Das Bundesamt bezeichnet die Gifte, die dieser Bewilligung unterstellt sind.
+
+22
+
+813.01
+
+Giftverordnung
+
+Art. 35a41
+
+Bewilligung nach EG-Recht
+
+1 Allgemeine
+
+Bewilligungen A–E im Sinne der Artikel 31–35 werden ebenfalls
+erteilt an Personen, die sich über genügende Berufserfahrung und weitere Befähigungen im Umgang mit Giften im Sinne der Artikel 2 und 4 Absatz 1 der Richtlinie
+74/556/EWG ausweisen. Vorbehalten bleibt das Recht, im Sinne von Artikel 5 der
+Richtlinie eine allgemeine Bewilligung A–E zu verweigern oder auf bestimmte Gifte
+zu beschränken.
+
+2 Der Nachweis genügender Berufserfahrung und weiterer Befähigungen im Umgang
+
+mit Giften wird erbracht durch eine entsprechende Bescheinigung, ausgestellt von
+der zuständigen Behörde oder Stelle des Ursprungs- oder Herkunftsstaates (Art. 4
+Abs. 2 der Richtlinie 74/556/EWG).
+3 Die
+
+Eintragung in ein offizielles Firmenregister in einem EG- oder EFTAMitgliedstaat ist der Eintragung im Schweizerischen Handelsregister nach Artikel 34
+Absatz 2 gleichgestellt.42
 
 4. Abschnitt: Abgabe von Giften
 Art. 36
@@ -1590,7 +1715,7 @@ die Gefährlichkeit des Giftes aufmerksam machen.
 
 nehmen kann, dass sie die zum Schutz vor Missbrauch erforderliche Urteilsfähigkeit
 besitzen.
-Art. 36a32
+Art. 36a43
 
 Abgabe eines Sicherheitsdatenblattes
 
@@ -1598,17 +1723,23 @@ Abgabe eines Sicherheitsdatenblattes
 
 ten Abgabe und auf deren Wunsch auch bei weiteren Abgaben des Giftes das nach
 den Artikeln 48a und 48b bereitgestellte Sicherheitsdatenblatt übergeben. Im Einvernehmen mit dem Eidgenössischen Departement für Umwelt, Verkehr, Energie
-32
+und Kommunikation (UVEK) kann das Departement Ausnahmen vorsehen für Gifte,
+41
+42
+43
 
+Eingefügt durch Ziff. I der V vom 28. Sept. 2001, in Kraft seit 1. Juni 2002 (AS 2002
+1517).
+Eingefügt durch Ziff. I der V vom 1. Mai 2002, in Kraft seit 1. Juni 2002 (AS 2002
+1406).
 Eingefügt durch Ziff. I der V vom 4. Nov. 1998 (AS 1999 56 1362).
 
-21
+23
 
 813.01
 
 Verkehr mit Giften
 
-und Kommunikation (UVEK) kann das Departement Ausnahmen vorsehen für Gifte,
 für welche nach international harmonisierten Vorschriften kein Sicherheitsdatenblatt
 abzugeben ist.
 2 Die berufliche Verwenderin eines Giftes hat Anspruch darauf, das Sicherheitsdatenblatt vom Abgeber kostenlos in den von ihr gewünschten Amtssprachen zu erhalten. Im beiderseitigen Einvernehmen kann es auch in einer anderen Sprache abgegeben werden.
@@ -1633,11 +1764,10 @@ Abgabe von Motorenbenzin
 
 Verkaufsstellen sind.
 2 Der Bezug von Motorenbenzin an Tankstellen durch Selbstbedienung ist gestattet.
-
 Eine fachkundige Person ist dafür nicht erforderlich.
 3 Benzintanksäulen können auch als Automaten ausgestaltet sein.
 
-3a. Kapitel:33
+3a. Kapitel:44
 Verkehr mit landwirtschaftlichen Hilfsstoffen nach Artikel 3a GG
 Art. 38a
 
@@ -1654,9 +1784,9 @@ der Schweiz haben.
 mit folgenden Angaben melden:
 a.
 
-33
+44
 
-22
+24
 
 Name, Adresse und Telefonnummer des Importeurs;
 
@@ -1667,11 +1797,11 @@ Eingefügt durch Ziff. I der V vom 23. Juni 1999, in Kraft seit 1. Aug. 1999 (AS
 
 Giftverordnung
 
-b.34 bei Pflanzenschutzmitteln:
+b.45 bei Pflanzenschutzmitteln:
 1. das Warenkennzeichen bzw. die Handelsbezeichnung des Erzeugnisses
 (Art. 17b Bst. a),
 2. die Ordnungsnummer (Art. 17b Bst. h);
-c. 35 bei Düngern: die Typenbezeichnung und deren Nummer gemäss der Liste
+c. 46 bei Düngern: die Typenbezeichnung und deren Nummer gemäss der Liste
 nach Artikel 17e;
 d.
 
@@ -1697,16 +1827,16 @@ Grundsätze für den Verkehr
 
 schutzmittel nach Artikel 17a aufgeführt sind oder einem Düngertyp der Liste nach
 Artikel 17e entsprechen, ist unter Vorbehalt von Artikel 48c nur in Originalverpackungen, wie sie der Hersteller oder Inverkehrbringer im Herkunftsland auf den
-Markt bringt, und unter Einhaltung der Auflagen gestattet. 36
+Markt bringt, und unter Einhaltung der Auflagen gestattet. 47
 2 Das Bundesamt kann vorschreiben, dass die gewerbsmässige Abgabe nur Inhabern
-einer allgemeinen Bewilligung erlaubt ist. In diesem Fall sind die Artikel 31–35
-sinngemäss anwendbar.
+einer allgemeinen Bewilligung erlaubt ist. In diesem Fall sind die Artikel 31–35a
+sinngemäss anwendbar.48
 3 Die Erzeugnisse dürfen nur abgegeben werden, wenn auf ihrer Verpackung Name
 
 und Adresse des schweizerischen Importeurs angebracht sind (Art. 48c Abs. 2).
 4 Sie dürfen nicht durch Selbstbedienung abgegeben werden.
 
-Art. 38c37
+Art. 38c49
 
 Schutzklausel
 
@@ -1715,10 +1845,11 @@ nach Artikel 17a aufgeführt ist oder einem Düngertyp der Liste nach Artikel 17
 die geeigneten Massnahmen. Insbesondere kann es den Verkehr mit dem Erzeugnis
 bis zur Klärung des Sachverhalts vorläufig untersagen.
 
-34
-35
-36
-37
+45
+46
+47
+48
+49
 
 Fassung gemäss Anhang Ziff. 1 der Dünger-Verordnung vom 10. Jan. 2001, in Kraft seit
 1. März 2001 (SR 916.171).
@@ -1726,10 +1857,12 @@ Fassung gemäss Anhang Ziff. 1 der Dünger-Verordnung vom 10. Jan. 2001, in Kraf
 1. März 2001 (SR 916.171).
 Fassung gemäss Anhang Ziff. 1 der Dünger-Verordnung vom 10. Jan. 2001, in Kraft seit
 1. März 2001 (SR 916.171).
+Fassung des zweiten Satzes gemäss Ziff. I der V vom 28. Sept. 2001, in Kraft seit 1. Juni
+2002 (AS 2002 1517).
 Fassung gemäss Anhang Ziff. 1 der Dünger-Verordnung vom 10. Jan. 2001, in Kraft seit
 1. März 2001 (SR 916.171).
 
-23
+25
 
 813.01
 
@@ -1774,16 +1907,15 @@ jedes Freiwerden des Giftes soweit als möglich verhindern.
 
 bens- oder Futtermitteln, mit anderen ungiftigen Stoffen und Erzeugnissen oder mit
 Heilmitteln geben; verboten sind insbesondere Gebinde, die üblicherweise für Lebens- oder Heilmittel verwendet werden.
-3 Verpackungen und Behälter müssen so gewählt werden, dass sie nach dem Verbrauch des Inhaltes nicht zur Aufbewahrung von ungiftigen Stoffen, insbesondere
+3 Verpackungen und Behälter müssen so gewählt werden, dass sie nach dem Ver-
+
+brauch des Inhaltes nicht zur Aufbewahrung von ungiftigen Stoffen, insbesondere
 von Lebens- oder Heilmitteln, verleiten.
-4 Die Verpackung, Kennzeichnung und Beschriftung von Giften, die aus dem Aus-
-
-land eingeführt werden, müssen den schweizerischen Vorschriften entsprechen. Verantwortlich ist der unmittelbare Empfänger, der Importeur und der Anmelder.
+4 Die Verpackung, Kennzeichnung und Beschriftung von Giften, die aus dem Ausland eingeführt werden, müssen den schweizerischen Vorschriften entsprechen. Verantwortlich ist der unmittelbare Empfänger, der Importeur und der Anmelder.
 5 Das Bundesamt kann Ausnahmen gestatten, wenn die Anwendung der Vorschriften
-
 dieses Abschnittes infolge technischer Schwierigkeiten nicht möglich oder nicht zumutbar ist, insbesondere bei Giften, die in der Schweiz neu bezeichnet und beschriftet werden müssen.
 
-24
+26
 
 813.01
 
@@ -1791,8 +1923,8 @@ Giftverordnung
 
 6 Für Druckgaspackungen gilt zusätzlich zu dieser Verordnung die Verordnung vom
 
-26. Juni 199538 über Druckgaspackungen.39
-7 Das Departement40 gibt nach Anhören der interessierten Fachkreise und der SUVA
+26. Juni 199550 über Druckgaspackungen.51
+7 Das Departement52 gibt nach Anhören der interessierten Fachkreise und der SUVA
 
 Empfehlungen über die Verpackungen und Behälter ab.
 Art. 43
@@ -1805,6 +1937,7 @@ sind und vom Inhalt nicht angegriffen werden. Sie müssen dicht schliessen und,
 wenn der Inhalt nicht zur einmaligen Verwendung bestimmt ist, sich wieder gut
 schliessen lassen.
 2 Für Gifte der Klassen 1 und 2 sind Säcke nur zugelassen, wenn sie flüssigkeitsdicht
+
 und zerreissfest sind. Das Bundesamt kann für Schädlingsbekämpfungsmittel in Originalpackungen bis 1,5 kg Gewicht Ausnahmen gestatten.
 3 Flüssige Gifte der Klassen 1–3 dürfen bis zu einer Menge von 1 Liter nur in den
 
@@ -1840,16 +1973,16 @@ Kennzeichnung und Beschriftung
 von diesem gut abheben. Die Angaben müssen bei normalem Gebrauch des Giftes
 gut lesbar bleiben.
 
-38
-39
-40
+50
+51
+52
 
 SR 817.045.1
 Fassung gemäss Ziff. I der V vom 23. Juni 1999, in Kraft seit 1. Aug. 1999 (AS 1999
 2036).
 Ausdruck gemäss Ziff. I der V vom 4. Nov. 1998 (AS 1999 56 1362).
 
-25
+27
 
 813.01
 
@@ -1861,17 +1994,16 @@ schachtel, Glasflasche in Schutzhülle, abgegeben, so muss auch die zusätzliche
 Versandkartons, die nicht zu Ausstell- oder Verkaufszwecken verwendet werden,
 und durchsichtige Umhüllungen, bei denen das Giftband und die Beschriftung der
 inneren Verpackung vollständig erkennbar und lesbar sind.
-4 Verpackungen und Behälter von Giften, die als Gratis- oder Versuchsmuster abgegeben werden, müssen die gleichen Kennzeichnungen und Aufschriften tragen wie
-die Originalpackungen.
-5 Kann
+4 Verpackungen und Behälter von Giften, die als Gratis- oder Versuchsmuster abge-
 
-bei Giftbehältern von über 50 Liter Inhalt das Giftband aus technischen
+geben werden, müssen die gleichen Kennzeichnungen und Aufschriften tragen wie
+die Originalpackungen.
+5 Kann bei Giftbehältern von über 50 Liter Inhalt das Giftband aus technischen
 Gründen nicht angebracht werden, so kann das Bundesamt gestatten, dass lediglich
 die chemische oder handelsübliche Bezeichnung des Giftes angegeben wird. Für
 Gifte der Klassen 1 und 2 müssen jedoch in jedem Fall die Aufschrift «Gift» und das
 Totenkopfsymbol gut sichtbar angebracht werden.
-
-6 Das Departement41 kann für gewerbliche Produkte, die nur an Gewerbe, Industrie,
+6 Das Departement53 kann für gewerbliche Produkte, die nur an Gewerbe, Industrie,
 
 Wissenschaft, abgegeben werden, ein anderes gleichwertiges Kennzeichnungssystem
 zulassen.
@@ -1900,21 +2032,23 @@ bei Giften der Klassen 4 und 5:
 rot.
 
 2 Das Giftband muss endlos um die Verpackung und um den Behälter herumgeführt
+
 werden oder mindestens die ganze Breite des Etiketts oder etikettenartigen Aufdruckes einnehmen. Die Breite des Giftbandes muss mindestens ein Zehntel des grössten
 Ausmasses der Verpackung, des Behälters bzw. des Etiketts oder etikettartigen Aufdruckes betragen, mindestens aber 15 mm.
-3 Das Giftband muss am Fusse des Behälters, der Verpackung oder des Etiketts angebracht und mit diesen dauerhaft verbunden werden. Bei Tuben muss das Giftband
+3 Das Giftband muss am Fusse des Behälters, der Verpackung oder des Etiketts an-
+
+gebracht und mit diesen dauerhaft verbunden werden. Bei Tuben muss das Giftband
 unmittelbar unter der Tubenschulter oder, parallel zur Tubenachse, auf der ganzen
 Länge der Tube angebracht sein.
-
 Art. 46
 
 Angaben im Giftband
 
 1 Im Giftband müssen angegeben werden:
 
-41
+53
 
-26
+28
 
 a.
 
@@ -1962,14 +2096,13 @@ schrift «Gift» und mit dem Totenkopfsymbol gekennzeichnet werden. Dabei muss
 das Totenkopfsymbol mindestens ein Zehntel der grössten Ausdehnung der Verpackung oder des Behälters betragen. Die Fläche muss mindestens 2 cm2 betragen,
 braucht aber nicht grösser als 30 cm2 zu sein.
 3 Bei Giften der Klassen 1 und 2 müssen die Gehaltsangaben im schwarzen Band mit
-
 weisser Farbe oder in einem weissen Feld, das sich im schwarzen Band befindet, mit
 schwarzer Farbe eingetragen werden.
 4 Das Giftband darf nur die Angaben nach den Absätzen 1–3 sowie die durch andere
-
 Erlasse vorgeschriebenen Angaben enthalten, insbesondere für Pflanzenschutzmittel,
 Desinfektionsmittel sowie Erzeugnisse, die nach Art ihrer Verwendung ins Wasser
-gelangen oder geeignet sind, die Umwelt zu gefährden. Das Bundesamt kann gestatten, dass weitere Angaben im Band angebracht werden, insbesondere Warnaufschriften wie «brennbar» oder «explosiv».42
+gelangen oder geeignet sind, die Umwelt zu gefährden. Das Bundesamt kann gestatten, dass weitere Angaben im Band angebracht werden, insbesondere Warnaufschriften wie «brennbar» oder «explosiv».54
+
 Art. 47
 
 Weitere Aufschriften
@@ -1978,7 +2111,7 @@ Weitere Aufschriften
 
 deren Etiketten die folgenden Angaben gemacht werden:
 
-42
+54
 
 a.
 
@@ -2004,19 +2137,17 @@ bei gewerblichen Produkten gegebenenfalls international anerkannte Warnsymbole.
 Fassung gemäss Art. 70 Ziff. 1 der Stoffverordnung vom 9. Juni 1986, in Kraft seit
 1. Sept. 1986 (SR 814.013).
 
-27
+29
 
 813.01
 
 Verkehr mit Giften
 
 2 Die Aufschriften auf dem Behälter und der Verpackung dürfen nicht Anlass zu
-
 Irrtum geben oder zu unsachgemässem Verkehr mit dem Gift verleiten. Insbesondere
 sind Aufschriften wie «nur wenig giftig», «praktisch ungiftig», «nicht giftig» unzulässig.
-3 ...43
+3 ...55
 4 Als Angaben über die Erste Hilfe gelten Hinweise auf Massnahmen, die von Laien
-
 ergriffen werden können, z.B. «zum Erbrechen bringen», «keinen Alkohol geben»,
 «Essigwasser oder Fruchtsäfte geben», «nötigenfalls künstlich beatmen», «sofort den
 Arzt rufen».
@@ -2030,7 +2161,7 @@ Verbotene Kennzeichnung
 Bei Giften der Klassen 1 und 2 dürfen die Verpackungen oder Behälter keine gelben
 oder roten, bei Giften der Klasse 3 keine roten Streifen aufweisen, die zur Verwechslung mit anderen Giftklassen führen könnten.
 
-2a. Abschnitt:44 Sicherheitsdatenblatt
+2a. Abschnitt:56 Sicherheitsdatenblatt
 Art. 48a
 
 Bereitstellung des Sicherheitsdatenblattes
@@ -2048,15 +2179,15 @@ Anforderungen an das Sicherheitsdatenblatt
 
 1 Das Sicherheitsdatenblatt muss die Angaben enthalten, die für die berufliche Ver-
 
-wenderin zum Schutz von Leben und Gesundheit erforderlich sind. Es enthält gleichzeitig die nach Artikel 38 der Stoffverordnung vom 9. Juni 198645 zum Schutz der
+wenderin zum Schutz von Leben und Gesundheit erforderlich sind. Es enthält gleichzeitig die nach Artikel 38 der Stoffverordnung vom 9. Juni 198657 zum Schutz der
 Umwelt erforderlichen Angaben.
 2 Das Departement legt im Einvernehmen mit dem UVEK die erforderlichen Angaben und die Form des Sicherheitsdatenblattes fest. Es berücksichtigt dabei international harmonisierte Vorschriften.
 
-43
-44
-45
+55
+56
+57
 
-28
+30
 
 Aufgehoben durch Art. 70 Ziff. 1 der Stoffverordnung vom 9. Juni 1986 (SR 814.013).
 Eingefügt durch Ziff. I der V vom 4. Nov. 1998 (AS 1999 56 1362).
@@ -2066,11 +2197,11 @@ SR 814.013
 
 Giftverordnung
 
-2b. Abschnitt:46
+2b. Abschnitt:58
 Kennzeichnung und Verpackung von landwirtschaftlichen Hilfsstoffen
 nach Artikel 3a GG
 Art. 48c
-1 Landwirtschaftliche Hilfsstoffe nach Artikel 3a GG dürfen nur in ihrer Originalverpackung eingeführt werden. Vorbehalten bleiben Veränderungen an der Originalverpackung, die Angaben oder Elemente betreffen, die ausschliesslich zur Kennzeichnung von Vertriebswegen bestimmt sind. 47
+1 Landwirtschaftliche Hilfsstoffe nach Artikel 3a GG dürfen nur in ihrer Originalverpackung eingeführt werden. Vorbehalten bleiben Veränderungen an der Originalverpackung, die Angaben oder Elemente betreffen, die ausschliesslich zur Kennzeichnung von Vertriebswegen bestimmt sind.59
 2 Der Importeur darf die von ihm eingeführten Erzeugnisse nur abgeben, wenn er die
 Bezeichnung «Schweizerischer Importeur ... »: gefolgt von seinem Namen und seiner
 Adresse auf der Verpackung angebracht hat. Diese Angaben müssen gut sichtbar und
@@ -2093,7 +2224,6 @@ irrtümlich oder missbräuchlich verwendet werden können.
 verschlossenen Schrank aufbewahrt werden. Grosse Mengen, die nicht eingeschlossen werden können, müssen für Unbefugte unzugänglich sein. Räume und Schränke
 müssen die gut lesbare, nicht abwaschbare Aufschrift «Gift» tragen.
 4 Gifte der Klassen 3 und 4 dürfen nicht in Gestellen aufbewahrt werden, aus denen
-
 der Käufer sie selber nehmen kann.
 5 Gifte der Klasse 5, die nicht uneingeschränkt zur Selbstbedienung zugelassen sind,
 
@@ -2103,21 +2233,19 @@ Art. 50
 
 Lagerung zur eigenen Verwendung
 
-1 Wer ein Gift aufbewahrt, das er später selber verwenden oder
-
-verarbeiten will,
+1 Wer ein Gift aufbewahrt, das er später selber verwenden oder verarbeiten will,
 
 muss das Gift:
 
-46
-47
+58
+59
 
 Eingefügt durch Ziff. I der V vom 23. Juni 1999, in Kraft seit 1. Aug. 1999 (AS 1999
 2036).
 Fassung gemäss Anhang Ziff. 1 der Dünger-Verordnung vom 10. Jan. 2001, in Kraft seit
 1. März 2001 (SR 916.171).
 
-29
+31
 
 813.01
 
@@ -2164,7 +2292,6 @@ Grundsatz
 
 zu Verharmlosung geben und nicht zu unsachgemässer Verwendung verleiten.
 2 Angaben dürfen sich nicht auf Zeugnisse, Gutachten oder Empfehlungen von Laien
-
 stützen.
 3 Wenn ein Stoff oder ein Erzeugnis in die Giftliste aufgenommen ist, dürfen Anga-
 
@@ -2190,18 +2317,16 @@ Kataloge und Prospekte
 
 Produkte aufgeführt, so müssen die Angaben nach Artikel 53 bei jedem Produkt gemacht werden.
 
-30
+32
 
 813.01
 
 Giftverordnung
 
-2 Werden in Katalogen überwiegend
+2 Werden in Katalogen überwiegend giftige Produkte aufgeführt, so genügt beim
 
-giftige Produkte aufgeführt, so genügt beim
 einzelnen Produkt die Angabe der Giftklasse. Die übrigen Angaben nach Artikel 53
 müssen an einer zentralen Stelle gut sichtbar gemacht werden.
-
 3 In Fachpublikationen und bei Direktwerbung, die sich an wissenschaftliche Kreise,
 
 an die chemische Industrie oder den Chemikalien-Grosshandel richtet, sind die Angaben nach Artikel 53 nicht erforderlich.
@@ -2216,7 +2341,6 @@ die Selbstbedienung zugelassen sind.
 Massnahmen bei Diebstahl, Verlust oder irrtümlicher Abgabe
 Art. 56
 1 Bei Diebstahl, Verlust oder irrtümlicher Abgabe von Giften der Klasse 1 muss der
-
 Bestohlene, der Verlierer oder der Abgeber unverzüglich die Polizei und die zuständige kantonale Behörde benachrichtigen.
 2 Bei Giften der Klassen 2 und 3 muss der Bestohlene, der Verlierer oder der Abge-
 
@@ -2257,7 +2381,7 @@ c.
 
 die Adresse und die Telefonnummer einer Giftauskunftsstelle;
 
-31
+33
 
 813.01
 
@@ -2276,7 +2400,7 @@ Art. 58
 Betriebe, die nicht dem Arbeitsgesetz
 oder der obligatorischen Unfallversicherung unterstehen
 
-Für Betriebe, die nicht dem Arbeitsgesetz48 oder der obligatorischen Unfallversicherung unterstellt sind, kann das Departement die in Artikel 17 GG vorgeschriebenen
+Für Betriebe, die nicht dem Arbeitsgesetz60 oder der obligatorischen Unfallversicherung unterstellt sind, kann das Departement die in Artikel 17 GG vorgeschriebenen
 Schutzmassnahmen nach Anhören der interessierten Kreise näher umschreiben. Es
 sorgt dabei für die Koordination der Vorschriften über den Arbeitnehmerschutz und
 den Giftverkehr.
@@ -2286,8 +2410,8 @@ Erleichterungen für Betriebe der chemischen Industrie
 und des Chemikalien-Grosshandels
 
 1 Bei Betrieben der chemischen Industrie und des Chemikalien-Grosshandels, deren
+Arbeitnehmer dem Arbeitsgesetz61 oder der obligatorischen Unfallversicherung unterstellt sind, fallen weg:
 
-Arbeitnehmer dem Arbeitsgesetz49 oder der obligatorischen Unfallversicherung unterstellt sind, fallen weg:
 a.
 
 die Vorschriften über die Denaturierung, die Verpackung und Behälter für
@@ -2306,40 +2430,41 @@ Ausgangsstoffe, Hilfsstoffe oder Zwischenprodukte für chemische Produktionsproz
 3 Geben diese Betriebe Gifte an Detailbezüger ab, so gelten für den Detailverkehr die
 
 Vorschriften für die Denaturierung, Verpackung und Behälter (Art. 41–47).
+4 Die Erleichterungen können auch auf die Lagerung von Giften in nicht betriebsei-
 
-48
-49
+genen Lagerhäusern, die der obligatorischen Unfallversicherung unterstellt sind,
+ausgedehnt werden. Das Departement erlässt nach Anhören des Staatssekretariats für
+Wirtschaft (seco)62, der SUVA und der interessierten Fachkreise die erforderlichen
+Vorschriften.
 
-32
+60
+61
+62
+
+34
 
 SR 822.11
 SR 822.11
+Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997. Diese Änd. ist im
+ganzen Erlass berücksichtigt.
 
 813.01
 
 Giftverordnung
 
-4 Die Erleichterungen können auch auf die Lagerung von Giften in nicht betriebsei-
-
-genen Lagerhäusern, die der obligatorischen Unfallversicherung unterstellt sind,
-ausgedehnt werden. Das Departement erlässt nach Anhören des Staatssekretariats für
-Wirtschaft (seco)50, der SUVA und der interessierten Fachkreise die erforderlichen
-Vorschriften.
-5 Die Vorschriften der Verordnung vom 28. September 198151 über den Schutz der
+5 Die Vorschriften der Verordnung vom 28. September 198163 über den Schutz der
 
 Gewässer vor wassergefährdenden Flüssigkeiten bleiben vorbehalten.
-
 Art. 60
 
 Erleichterungen für Betriebe des Grossverbrauchs
 
-1 Betrieben des Grossverbrauchs, deren Arbeitnehmer dem Arbeitsgesetz52 oder der
+1 Betrieben des Grossverbrauchs, deren Arbeitnehmer dem Arbeitsgesetz64 oder der
 
 obligatorischen Unfallversicherung unterstellt sind, können Erleichterungen in bezug
 auf Denaturierung, Verpackungen und Behälter (Art. 41–47) gewährt werden. Diese
 Erleichterungen können sich auf den Verkehr mit Betrieben der chemischen Industrie und des Chemikalien-Grosshandels sowie auf den innerbetrieblichen Giftverkehr des Grossverbrauchs erstrecken.
 2 Das Departement erlässt nach Anhören des seco und der SUVA die erforderlichen
-
 Vorschriften.
 
 5. Kapitel: Förderung der Kenntnisse über Gifte und Vergiftungen
@@ -2362,33 +2487,34 @@ andere Kriterien zu liefern.
 2 Sie stellt dem Fachausschuss (Art. 24 GG) die Unterlagen zur Verfügung, die er für
 
 die Beurteilung und für die Einteilung der Gifte in die Giftklassen benötigt.
-
-50
-51
-
-52
-
-Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997. Diese Änd. ist im
-ganzen Erlass berücksichtigt.
-[AS 1981 1644, 1993 3022 Ziff. IV 6. AS 1998 2019 Art.24 Bst. a]. Siehe heute die V
-vom 1. Juli 1998 über den Schutz der Gewässer vor wassergefährdenden Flüssigkeiten
-(SR 814.202).
-SR 822.11
-
-33
-
-813.01
-
-Verkehr mit Giften
-
 3 Sie kann sich zur Erfüllung ihrer Aufgaben auch der ihr zugänglichen Datenbanken
+
 und Dokumentationsdienste bedienen.
 4 Sie trifft die notwendigen Massnahmen zum Schutz der Daten vor unbefugtem Zu-
 
 griff.
 5 Sie stellt dem Bundesamt für Umwelt, Wald und Landschaft auf Verlangen die An-
 
-gaben zur Verfügung, die zum Vollzug der Stoffverordnung vom 9. Juni 198653 erforderlich sind.54
+gaben zur Verfügung, die zum Vollzug der Stoffverordnung vom 9. Juni 198665 erforderlich sind.66
+63
+
+64
+65
+66
+
+[AS 1981 1644, 1993 3022 Ziff. IV 6. AS 1998 2019 Art.24 Bst. a]. Siehe heute die V
+vom 1. Juli 1998 über den Schutz der Gewässer vor wassergefährdenden Flüssigkeiten
+(SR 814.202).
+SR 822.11
+SR 814.013
+Eingefügt durch Art. 70 Ziff. 1 der Stoffverordnung vom 9. Juni 1986, in Kraft seit
+1. Sept. 1986 (SR 814.013).
+
+35
+
+813.01
+
+Verkehr mit Giften
 
 2. Abschnitt: Giftauskunftsstellen
 Art. 63
@@ -2428,19 +2554,6 @@ zung der Gifte, soweit sie solche benötigen, um bei Vergiftungsfällen Ärzten,
 nur so weit mitteilen, als dies für die Behandlung von eingetretenen oder befürchteten Vergiftungen erforderlich ist; Einzelheiten der Zusammensetzung dürfen sie nur
 mitteilen, soweit sie für die Behandlung unabdingbar sind.
 
-53
-54
-
-34
-
-SR 814.013
-Eingefügt durch Art. 70 Ziff. 1 der Stoffverordnung vom 9. Juni 1986, in Kraft seit
-1. Sept. 1986 (SR 814.013).
-
-813.01
-
-Giftverordnung
-
 6. Kapitel: Behörden und Verfahren
 1. Abschnitt: Kantone
 Art. 65
@@ -2463,6 +2576,13 @@ Kontrollen
 1 Die Vollzugsbehörden können jederzeit Kontrollen vornehmen und die Betriebsin-
 
 haber bei der Anwendung der Giftgesetzgebung beraten.
+
+36
+
+813.01
+
+Giftverordnung
+
 2 Sie orientieren den kontrollierten Betrieb über das Ergebnis einer Kontrolle. An-
 
 ordnungen von erheblicher Tragweite zur Herbeiführung des vorschriftgemässen Zustandes teilen sie ihm schriftlich mit.
@@ -2484,27 +2604,10 @@ Art. 70
 
 Bewilligungen
 
-1 Die Bewilligungen für die Bundesverwaltung werden
+1 Die Bewilligungen für die Bundesverwaltung werden den Verwaltungseinheiten
 
-den Verwaltungseinheiten
-nach Artikel 58 des Verwaltungsorganisationsgesetzes55 (VwOG) oder den ihnen
+nach Artikel 58 des Verwaltungsorganisationsgesetzes67 (VwOG) oder den ihnen
 unterstellten Verwaltungseinheiten erteilt.
-
-55
-
-[AS 1979 114, 1983 170 931 Art. 59 Ziff. 2, 1985 699, 1987 226 Ziff. II 2 808, 1989
-2116, 1990 3 Art. 1 1530 Ziff. II 1 1587 Art. 1, 1991 362 Ziff. I, 1992 2 Art. 1 288
-Anhang Ziff. 2 510 581 Anhang Ziff. 2, 1993 1770, 1995 978 4093 Anhang Ziff. 2 4362
-Art. 1 5050 Anhang Ziff. 1, 1996 546 Anhang Ziff. 1 1486 1498 Anhang Ziff. 1. AS
-1997 2022 Art. 63]. Siehe heute das Regierungs- und Verwaltungsorganisationsgesetz
-vom 21. März 1997 (SR 172.010).
-
-35
-
-813.01
-
-Verkehr mit Giften
-
 2 Für den Sanitätsdienst der Armee wird der Armeeapotheke die allgemeine Bewilli-
 
 gung A erteilt.
@@ -2524,11 +2627,29 @@ Erzeugnissen erheben lassen oder direkt erheben.
 3bis Es kann zu Kontrollzwecken vom Anmelder oder von den Abgebern eines Giftes
 
 das Sicherheitsdatenblatt verlangen; es koordiniert diese Kontrollen soweit nötig mit
-dem Bundesamt für Umwelt, Wald und Landschaft sowie den Kantonen.56
+dem Bundesamt für Umwelt, Wald und Landschaft sowie den Kantonen.68
 4 Es kann von der Zollverwaltung Meldungen über die Einfuhr bestimmter Waren
-
 verlangen.
+
+67
+
+68
+
+[AS 1979 114, 1983 170 931 Art. 59 Ziff. 2, 1985 699, 1987 226 Ziff. II 2 808, 1989
+2116, 1990 3 Art. 1 1530 Ziff. II 1 1587 Art. 1, 1991 362 Ziff. I, 1992 2 Art. 1 288
+Anhang Ziff. 2 510 581 Anhang Ziff. 2, 1993 1770, 1995 978 4093 Anhang Ziff. 2 4362
+Art. 1 5050 Anhang Ziff. 1, 1996 546 Anhang Ziff. 1 1486 1498 Anhang Ziff. 1. AS
+1997 2022 Art. 63]. Siehe heute das Regierungs- und Verwaltungsorganisationsgesetz
+vom 21. März 1997 (SR 172.010).
+Eingefügt durch Ziff. I der V vom 4. Nov. 1998 (AS 1999 56 1362).
+
+37
+
+813.01
+
 Art. 72
+
+Verkehr mit Giften
 
 Verzeichnis der Bewilligungsinhaber
 
@@ -2548,33 +2669,40 @@ Grenze zurückweisen.
 2 Verfügungen gemäss Absatz 1 unterliegen der Beschwerde an das Bundesamt. Be-
 
 treffen die Verfügungen die Einfuhr von Düngern nach Artikel 3a GG, so richtet
-sich der Rechtsmittelweg nach der Landwirtschaftsgesetzgebung.57
+sich der Rechtsmittelweg nach der Landwirtschaftsgesetzgebung.69
 
-56
-57
+4. Abschnitt: Weitere Vollzugsbehörden für den Arbeitnehmerschutz
+Art. 75
+In Betrieben, die dem Arbeitsgesetz70 oder der obligatorischen Unfallversicherung
+unterstellt sind, sorgen die für den Vollzug dieser Gesetze zuständigen Behörden
+auch für die Einhaltung der Schutzmassnahmen nach dieser Verordnung.
 
-36
+5. Abschnitt:71 Bestätigung der «Guten Laborpraxis»
+Art. 75a72
+1 Ein Betrieb in der Schweiz mit Prüfeinrichtungen, in welchen Prüfungen nach den
 
-Eingefügt durch Ziff. I der V vom 4. Nov. 1998 (AS 1999 56 1362).
+Grundsätzen der Guten Laborpraxis durchgeführt werden, muss beim Bundesamt ein
+Gesuch stellen, wenn er mit seiner Prüfeinrichtung in das nationale Verzeichnis eingetragen werden und eine Bescheinigung erhalten will. Die Eintragung und die Be-
+
+69
+70
+71
+72
+
+38
+
 Zweiter Satz eingefügt durch Anhang Ziff. 1 der Dünger-Verordnung vom 10. Jan. 2001,
 in Kraft seit 1. März 2001 (SR 916.171).
+SR 822.11
+Eingefügt durch Art. 70 Ziff. 1 der Stoffverordnung vom 9. Juni 1986, in Kraft seit
+1. Sept. 1986 (SR 814.013).
+Fassung gemäss Ziff. I der V vom 4. Nov. 1998 (AS 1999 56 1362).
 
 813.01
 
 Giftverordnung
 
-4. Abschnitt: Weitere Vollzugsbehörden für den Arbeitnehmerschutz
-Art. 75
-In Betrieben, die dem Arbeitsgesetz58 oder der obligatorischen Unfallversicherung
-unterstellt sind, sorgen die für den Vollzug dieser Gesetze zuständigen Behörden
-auch für die Einhaltung der Schutzmassnahmen nach dieser Verordnung.
-
-5. Abschnitt:59 Bestätigung der «Guten Laborpraxis»
-Art. 75a60
-1 Ein Betrieb in der Schweiz mit Prüfeinrichtungen, in welchen Prüfungen nach den
-
-Grundsätzen der Guten Laborpraxis durchgeführt werden, muss beim Bundesamt ein
-Gesuch stellen, wenn er mit seiner Prüfeinrichtung in das nationale Verzeichnis eingetragen werden und eine Bescheinigung erhalten will. Die Eintragung und die Bescheinigung erfolgen, nachdem das Bundesamt die Einhaltung der Grundsätze der
+scheinigung erfolgen, nachdem das Bundesamt die Einhaltung der Grundsätze der
 Guten Laborpraxis kontrolliert und bestätigt hat.
 2 Der Betrieb muss das
 
@@ -2610,32 +2738,16 @@ begründete Zweifel an der Einhaltung der Grundsätze der Guten Laborpraxis hat
 oder wenn dies von einer dazu berechtigten Behörde im In- oder Ausland verlangt
 wird.
 5 Das Bundesamt stimmt seine Tätigkeit im Bereich der Guten Laborpraxis auf die
-entsprechenden Tätigkeiten des Bundesamtes für Umwelt, Wald und Landschaft sowie des Schweizerischen Heilmittelinstitutes ab.61
-
-58
-59
-60
-61
-
-SR 822.11
-Eingefügt durch Art. 70 Ziff. 1 der Stoffverordnung vom 9. Juni 1986, in Kraft seit
-1. Sept. 1986 (SR 814.013).
-Fassung gemäss Ziff. I der V vom 4. Nov. 1998 (AS 1999 56 1362).
-Fassung gemäss Ziff. II 5 der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002 (AS 2001
-3294).
-
-37
-
-813.01
-
-Verkehr mit Giften
+entsprechenden Tätigkeiten des Bundesamtes für Umwelt, Wald und Landschaft sowie des Schweizerischen Heilmittelinstitutes ab.73
 
 7. Kapitel: Gebühren
 1. Abschnitt: Gebühren des Bundesamtes
-Art. 7662
+Art. 7674
 1 Die Gebühren des Bundesamtes betragen:
-
 Fr.
+
+73
+74
 
 a.
 
@@ -2652,6 +2764,20 @@ b.
 für Änderungen in der Zusammensetzung eines Giftes oder
 der Verpackung
 
+100–540
+
+Fassung gemäss Ziff. II 5 der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002 (AS 2001
+3294).
+Fassung gemäss Ziff. I der V vom 20. Mai 1992 (AS 1992 1175).
+
+39
+
+813.01
+
+Verkehr mit Giften
+
+Fr.
+
 c.
 
 für die stichprobenweise analytische Überprüfung eines Erzeugnisses:
@@ -2660,35 +2786,21 @@ massgebenden Elementen Unterschiede zur Anmeldung ergibt
 2. wenn die Untersuchung bei den für die Einteilung
 massgebenden Elementen Unterschiede zur Verfügung
 ergibt
-zusätzlich Untersuchungskosten bis zu einem Höchstbetrag von 10 000 Franken.
+zusätzlich Untersuchungskosten bis zu einem Höchstbetrag von 10 000 Franken
 
-d.63 für die Kontrolle betreffend Einhaltung der Guten Laborpraxis:
+d.75 für die Kontrolle betreffend Einhaltung der Guten Laborpraxis:
 1. hinsichtlich der Vorbereitung und der Durchführung
 von Inspektionen sowie die Berichterstattung,
 je Tag und Person
 zusätzliche Auslagen, die im Rahmen der Inspektion
-entstehen, werden separat verrechnet,
+entstehen, werden separat verrechnet
 2. hinsichtlich der Vorbereitung und der Durchführung
 eines Prüfungsaudits sowie der Berichterstattung,
 wenn durch das Prüfungsaudit Abweichungen von den
 Grundsätzen der Guten Laborpraxis festgestellt werden, je Tag und Person
 zusätzliche Auslagen, die im Rahmen eines solchen
-Audits entstehen, werden separat verrechnet;
-e.64 für die Beanstandung eines Sicherheitsdatenblattes
-2 Die Gebühr für die Prüfung gesondert eingereichter Packungs-,
-
-Reklame- und Broschürentexte beträgt
-62
-63
-64
-
-38
-
-Fassung gemäss Ziff. I der V vom 20. Mai 1992 (AS 1992 1175).
-Fassung gemäss Ziff. I der V vom 4. Nov. 1998 (AS 1999 56 1362).
-Eingefügt durch Ziff. I der V vom 4. Nov. 1998 (AS 1999 56 1362).
-
-100–540
+Audits entstehen, werden separat verrechnet
+e.76 für die Beanstandung eines Sicherheitsdatenblattes
 
 400–2400
 400–2400
@@ -2697,23 +2809,43 @@ Eingefügt durch Ziff. I der V vom 4. Nov. 1998 (AS 1999 56 1362).
 
 1200-1800
 200-1000
+
+f.77 für das Ausstellen einer Bescheinigung nach Artikel 25a
+
+50–200
+
+2 Die Gebühr für die Prüfung gesondert eingereichter Packungs-,
+
 100–540
 
-813.01
-
-Giftverordnung
-
+Reklame- und Broschürentexte beträgt
 3 Für die Überprüfung von abweichenden Beurteilungen bei Voranzeigen und die
 
 Prüfung von Wiedererwägungsgesuchen werden Gebühren bis zu 10 000 Franken
 erhoben.
 
 2. Abschnitt: Gebühren der Kantone
-Art. 7765
+Art. 7778
 
 Bewilligungen
 
 Es können folgende Gebühren erhoben werden:
+75
+76
+77
+78
+
+40
+
+Fassung gemäss Ziff. I der V vom 4. Nov. 1998 (AS 1999 56 1362).
+Eingefügt durch Ziff. I der V vom 4. Nov. 1998 (AS 1999 56 1362).
+Eingefügt durch Ziff. I der V vom 28. Sept. 2001, in Kraft seit 1. Juni 2002 (AS 2002
+1517).
+Fassung gemäss Ziff. I der V vom 20. Mai 1992 (AS 1992 1175).
+
+813.01
+
+Giftverordnung
 
 Fr.
 
@@ -2765,7 +2897,11 @@ für eine Mutation
 
 18–100
 
-Art. 7866
+i.79 für das Ausstellen einer Bescheinigung
+nach Artikel 25a
+Art. 7880
+
+50–200
 
 Besondere Kontrollen
 
@@ -2779,40 +2915,21 @@ Art. 79
 Aufhebung bisherigen Rechts
 
 Es werden aufgehoben:
-
-65
-66
-67
-68
-69
-
 1.
 
-die Vollziehungsverordnung vom 23. Dezember 197167 zum Bundesgesetz
+die Vollziehungsverordnung vom 23. Dezember 197181 zum Bundesgesetz
 über den Verkehr mit Giften;
 
 2.
 
-die Verordnung vom 19. Mai 197268 über die Zulassung von Produkten der
+die Verordnung vom 19. Mai 197282 über die Zulassung von Produkten der
 Giftklasse 5 zur Selbstbedienung;
 
 3.
 
-der Gebührentarif vom 30. Juni 197669 zum Giftgesetz.
-
-Fassung gemäss Ziff. I der V vom 20. Mai 1992 (AS 1992 1175).
-Fassung gemäss Ziff. I der V vom 20. Mai 1992 (AS 1992 1175).
-[AS 1972 442, 1974 662, 1976 1531 Art. 5 Ziff. 1]
-[AS 1972 1719]
-[AS 1976 1531, 1980 1061]
-
-39
-
-813.01
+der Gebührentarif vom 30. Juni 197683 zum Giftgesetz.
 
 Art. 80
-
-Verkehr mit Giften
 
 Übergangsbestimmung
 
@@ -2820,12 +2937,31 @@ Verkehr mit Giften
 
 andere Giftklasse einzuteilen sind oder nicht mehr als Gifte im Sinne des Giftgesetzes gelten, und trifft die entsprechenden Verfügungen. Für diese wird keine Gebühr
 erhoben.
+79
+80
+81
+82
+83
+
+Eingefügt durch Ziff. I der V vom 28. Sept. 2001, in Kraft seit 1. Juni 2002 (AS 2002
+1517).
+Fassung gemäss Ziff. I der V vom 20. Mai 1992 (AS 1992 1175).
+[AS 1972 442, 1974 662, 1976 1531 Art. 5 Ziff. 1]
+[AS 1972 1719]
+[AS 1976 1531, 1980 1061]
+
+41
+
+813.01
+
+Verkehr mit Giften
+
 2 Gifte dürfen noch bis zum 30. November 1999 ohne das in den Artikeln 48a und
 
 48b vorgeschriebene Sicherheitsdatenblatt an berufliche Verwenderinnen abgegeben
-werden.70
+werden.84
 3 Der Nachweis nach Artikel 9a Absatz 2 muss nicht erbracht werden für Ergebnisse
-von Prüfungen, die vor Inkrafttreten der noch zu erlassenden Verordnung des Departementes über die Gute Laborpraxis (Art. 75a Abs. 3) begonnen worden sind.71
+von Prüfungen, die vor Inkrafttreten der noch zu erlassenden Verordnung des Departementes über die Gute Laborpraxis (Art. 75a Abs. 3) begonnen worden sind.85
 
 Art. 81
 
@@ -2833,10 +2969,10 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Dezember 1983 in Kraft.
 
-70
-71
+84
+85
 
-40
+42
 
 Eingefügt durch Ziff. I der V vom 4. Nov. 1998 (AS 1999 56 1362).
 Eingefügt durch Ziff. I der V vom 4. Nov. 1998 (AS 1999 56 1362).
