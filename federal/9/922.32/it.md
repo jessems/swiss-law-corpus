@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/298_298_298"
 title: "Ordinanza del 21 gennaio 1991 sulle riserve d'importanza internazionale e nazionale d'uccelli acquatici e migratori (ORUAM)"
 short: "ORUAM"
 lang: "it"
-version: "2000-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/298_298_298/20000301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-298_298_298-20000301-it-pdf-a.pdf"
+version: "2001-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/298_298_298/20010801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-298_298_298-20010801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e nazionale d’uccelli acquatici e migratori
 922.32
 
 (ORUAM)
-del 21 gennaio 1991 (Stato 28 marzo 2000)
+del 21 gennaio 1991 (Stato 14 agosto 2001)
 
 Il Consiglio federale svizzero,
 visto l’articolo 11 della legge federale del 20 giugno 19861 su la caccia e la protezione dei mammiferi e degli uccelli selvatici (Legge sulla caccia) e l’articolo 26 della
@@ -35,8 +35,7 @@ Art. 1
 Scopo
 
 Le riserve d’importanza internazionale e nazionale d’uccelli acquatici e migratori
-hanno per scopo la protezione e la conservazione degli uccelli migratori e degli
-uccelli acquatici che vivono tutto l’anno in Svizzera.
+hanno per scopo la protezione e la conservazione degli uccelli migratori e degli uccelli acquatici che vivono tutto l’anno in Svizzera.
 Art. 2
 
 Designazione
@@ -56,8 +55,7 @@ lo scopo della protezione;
 
 c.
 
-provvedimenti particolari per la protezione delle specie come pure la loro
-durata di validità;
+provvedimenti particolari per la protezione delle specie come pure la loro durata di validità;
 
 d.
 
@@ -85,8 +83,7 @@ Art. 3
 
 Modificazioni minime
 
-Il Dipartimento federale dell’interno ha la facoltà di modificare leggermente i limiti
-del perimetro delle zone protette, nonché le altre disposizioni dell’articolo 2 capoverso 2 relative all’inventario.
+Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni5 ha la facoltà di modificare leggermente i limiti del perimetro delle zone protette, nonché le altre disposizioni dell’articolo 2 capoverso 2 relative all’inventario.
 Art. 4
 
 Misure particolari in caso di soppressione o di modificazione
@@ -106,6 +103,7 @@ Protezione delle specie
 rali:
 
 4
+5
 
 2
 
@@ -124,12 +122,9 @@ speciali in virtù dell’articolo 2 capoverso 2;
 
 d.
 
-è vietato portare seco o conservare armi e trappole. I Cantoni possono
-autorizzare eccezioni per persone che abitano all’interno della zona. Le
-persone autorizzate a cacciare o obbligate al servizio militare hanno il diritto,
-rispettivamente durante la caccia o per adempiere gli obblighi militari
-(servizio, tiro e ispezione obbligatori), di attraversare la zona lungo sentieri o
-strade muniti di armi scariche;
+è vietato portare seco o conservare armi e trappole. I Cantoni possono autorizzare eccezioni per persone che abitano all’interno della zona. Le persone
+autorizzate a cacciare o obbligate al servizio militare hanno il diritto, rispettivamente durante la caccia o per adempiere gli obblighi militari (servizio, tiro e ispezione obbligatori), di attraversare la zona lungo sentieri o strade
+muniti di armi scariche;
 
 e.
 
@@ -143,8 +138,9 @@ i Cantoni possono autorizzare misure speciali di promozione e protezione del
 patrimonio ittico (misure di gestione alieutica), nella misura in cui in tal
 modo non sia compromesso l’obiettivo delle riserve di uccelli acquatici e
 migratori.
-
 RS 170.512
+La designazione dell’unità amministrativa è stata adattata giusta l’art. 4a dell’O del
+15 giu. 1998 sulle pubblicazioni ufficiali (RS 170.512.1).
 
 Riserve d’importanza internazionale e nazionale d’uccelli acquatici e migratori
 
@@ -167,14 +163,13 @@ ponderando i diversi interessi in causa.
 
 rale dell’ambiente, delle foreste e del paesaggio (Ufficio federale), la collaborazione
 di quest’ultimo è retta dagli articoli 62a e 62b della legge federale del 21 marzo
-19975 sull’organizzazione del Governo e dell’Amministrazione.6
+19976 sull’organizzazione del Governo e dell’Amministrazione.7
 2 Le riserve di uccelli acquatici e migratori devono essere prese in considerazione
 
 durante l’elaborazione dei piani direttori e dei piani di utilizzazione.
 3 Rimangono salvi altri provvedimenti di più ampia portata o di altro tenore intesi a
 
-proteggere i biotopi giusta l’articolo 2 capoverso 2 della presente ordinanza o gli
-articoli 18 e seguenti della legge federale del 1° luglio 19667 sulla protezione della
+proteggere i biotopi giusta l’articolo 2 capoverso 2 della presente ordinanza o gli articoli 18 e seguenti della legge federale del 1° luglio 19668 sulla protezione della
 natura e del paesaggio.
 Art. 7
 
@@ -197,9 +192,9 @@ Prevenzione dei danni causati dalla selvaggina
 
 servizio cantonale competente, prendere in ogni tempo provvedimenti contro determinati animali selvatici cacciabili che causino danni considerevoli.
 
-5
 6
 7
+8
 
 RS 172.010
 Introdotto dal II 21 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento e
@@ -223,8 +218,7 @@ Provvedimenti particolari
 
 dimenti particolari per la regolazione delle popolazioni di mammiferi appartenenti a
 specie cacciabili, sempreché necessario per la prevenzione di danni intollerabili e
-non pregiudizievole per gli scopi della protezione. Questi provvedimenti devono
-essere previamente autorizzati dall’Ufficio federale8.
+non pregiudizievole per gli scopi della protezione. Questi provvedimenti devono essere previamente autorizzati dall’Ufficio federale9.
 2 Il servizio cantonale competente provvede a coordinare siffatti provvedimenti con
 
 il servizio della protezione della natura e il servizio forestale.
@@ -262,7 +256,7 @@ sottoposta per parere all’Ufficio cantonale.
 zionali, i compiti di polizia della caccia devono essere affidati anche alle guardie di
 confine.
 
-8
+9
 
 4
 
@@ -314,14 +308,12 @@ organizzazione ed esecuzione della ricerca di animali feriti nella riserva;
 h.
 
 allacciamento di contatti, informazione e collaborazione con i rappresentanti
-dei Comuni, dell’agricoltura e della selvicoltura, della protezione della
-natura e del paesaggio, nonché della caccia;
+dei Comuni, dell’agricoltura e della selvicoltura, della protezione della natura e del paesaggio, nonché della caccia;
 
 i.
 
 difesa degli interessi della protezione delle specie all’atto dell’elaborazione
-dei piani direttori e dei piani d’utilizzazione comunali e regionali, nella
-misura in cui questi ultimi concernano la riserva;
+dei piani direttori e dei piani d’utilizzazione comunali e regionali, nella misura in cui questi ultimi concernano la riserva;
 
 k.
 
@@ -338,16 +330,14 @@ con il servizio cantonale competente e l’Ufficio federale.
 
 federale, affidare altri compiti ai sorveglianti delle riserve.
 3 I sorveglianti delle riserve tengono un diario sui lavori eseguiti.
-4 Sull’adempimento di questi compiti viene fatto rapporto ogni anno all’Ufficio
-federale.
+4 Sull’adempimento di questi compiti viene fatto rapporto ogni anno all’Ufficio federale.
 
 Art. 13
 
 Formazione
 
 1 I Cantoni si occupano della formazione di base dei sorveglianti delle riserve.
-2 L’Ufficio federale organizza corsi di perfezionamento sui problemi particolari
-relativi alle riserve degli uccelli acquatici e migratori.
+2 L’Ufficio federale organizza corsi di perfezionamento sui problemi particolari relativi alle riserve degli uccelli acquatici e migratori.
 
 5
 
@@ -360,18 +350,17 @@ Art. 14
 
 Sorveglianza e formazione
 
-1 La Confederazione concede ai Cantoni, secondo la loro capacità finanziaria, in-
+1 La Confederazione concede ai Cantoni, secondo la loro capacità finanziaria, inden-
 
-dennità del 30 al 50 per cento delle spese causate dalla sorveglianza delle riserve.
+nità del 30 al 50 per cento delle spese causate dalla sorveglianza delle riserve.
 2 Sono
 
 computabili, di massima, oneri salariali di un ammontare globale di
-60 000 franchi (1 posto di sorvegliante di riserva) per riserva d’importanza internazionale e oneri salariali di un ammontare globale di 30 000 franchi (½ posto di
-sorvegliante di riserva) per riserva d’importanza nazionale.
+60 000 franchi (1 posto di sorvegliante di riserva) per riserva d’importanza internazionale e oneri salariali di un ammontare globale di 30 000 franchi (½ posto di sorvegliante di riserva) per riserva d’importanza nazionale.
+3 Nei limiti dei crediti autorizzati, la Confederazione può inoltre sostenere i provve-
 
-3 Nei limiti dei crediti autorizzati, la Confederazione può inoltre sostenere i prov-
-
-vedimenti seguenti, con sussidi del 30 al 50 per cento, secondo la capacità finanziaria dei Cantoni:
+dimenti seguenti, con sussidi del 30 al 50 per cento, secondo la capacità finanziaria
+dei Cantoni:
 a.
 
 formazione di base ed equipaggiamento dei sorveglianti delle riserve, come
@@ -409,18 +398,18 @@ Disposizione comune
 
 La Confederazione non effettua più alcuna indennità se lo scopo della protezione è
 troppo fortemente compromesso da altre forme di utilizzazione.
-Art. 16a9
+Art. 16a10
 
 Competenza
 
-L'Ufficio federale dispone in merito alle indennità.
+L’Ufficio federale dispone in merito alle indennità.
 
-9
+10
 
 6
 
 Introdotto dal n. I 2.10 dell’O del 26 giu. 1996 sulla nuova attribuzione delle competenze
-decisionali nell'Amministrazione federale, in vigore dal 1° ago. 1996 (RU 1996 2243).
+decisionali nell’Amministrazione federale, in vigore dal 1° ago. 1996 (RU 1996 2243).
 
 Riserve d’importanza internazionale e nazionale d’uccelli acquatici e migratori
 
@@ -436,45 +425,202 @@ La presente ordinanza entra in vigore il 1° febbraio 1991.
 
 Caccia
 
-Allegato 110
+Allegato 111
 (art. 2 cpv. 1)
 
-Riserve d’importanza internazionale e nazionale
-d’uccelli acquatici e migratori
-1. Ermatingerbecken, Cantone TG
-2. Stein am Rhein, Cantoni TG, SH
-3. Klingnauerstausee, Cantone AG
-4. Fanel – Chablais de Cudrefin, Pointe de Marin, Cantoni NE, BE, VD, FR
-5. Chevroux – Portalban, Cantoni VD, FR
-6. Yvonand – Cheyres, Cantoni FR, VD
-7. Grandson – Champ Pittet, Cantone VD
-8. Les Grangettes, Cantoni VD, VS
-9. Rhône – Verbois, Cantone GE
+Riserve d’importanza internazionale
+N.
 
-Riserve d’importanza nazionale d’uccelli acquatici e migratori
-1. Col de Bretolet, Cantone VS
-2. Grenchner Witi, Canton SO
+Località
 
-10
+Cantone (i)
+
+Iscrizione
+
+1
+2
+3
+4
+
+Ermatingerbecken
+Stein am Rhein
+Klingnauerstausee
+Fanel - Chablais de Cudrefin,
+Pointe de Marin
+Chevroux fino a Portalban
+Yvonand fino a Cheyres
+Grandson fino a Champ-Pittet
+Les Grangettes
+Rhône fino a Verbois
+Versoix fino a Ginevra
+
+TG
+SH, TG
+AG
+BE, FR,
+VD, NE
+FR, VD
+FR, VD
+VD
+VD, VS
+GE
+GE
+
+1991
+1991
+1991
+1991
+1991
+1991
+1991
+1991
+1991
+2001
+
+2001
+2001
+2001
+2001
+2001
+
+5
+6
+7
+8
+9
+11
+
+Revisione
+
+2001
+2001
+
+Riserve d’importanza nazionale
+N.
+
+Località
+
+Cantone (i)
+
+Iscrizione
+
+Revisione
+
+101
+102
+103
+104
+105
+
+Col de Bretolet
+Witi
+Alter Rhein: Rheineck
+Rorschacher Bucht / Arbon
+Zürich-Obersee: Guntliweid
+fino a Bätzimatt
+Reuss: Bremgarten - Zufikon
+fino al ponte di Rottenschwil
+Kanderdelta fino a Hilterfingen
+Wohlensee
+(Halenbrücke fino a Wohleibrücke)
+Stausee Niederried
+Hagneckdelta e St. Petersinsel
+Häftli presso Büren
+Aare presso Soletta e riserva
+naturale Aare Flumenthal
+Plaine de l’Orbe: Chavornay fino a Bochuz
+Salavaux
+Mies / Versoix
+Pointe de Promenthoux
+Port Noir fino a Hermance
+Bolle di Magadino
+
+VS
+BE, SO
+SG
+SG
+SZ
+
+1991
+1992
+2001
+2001
+2001
+
+2001
+2001
+
+AG
+
+2001
+
+BE
+BE
+
+2001
+2001
+
+BE
+BE
+BE
+SO
+
+2001
+2001
+2001
+2001
+
+VD
+VD
+VD, GE
+VD
+GE
+TI
+
+2001
+2001
+2001
+2001
+2001
+2001
+
+106
+108
+109
+110
+111
+112
+113
+114
+115
+116
+117
+118
+119
+
+11
 
 8
 
-Aggiornato giusta il n. I dell’O del 24 giu. 1992 (RU 1992 1311).
+Nuovo testo giusta il n. I 1 dell’O del 15 giu. 2001, in vigore dal 1° ago. 2001 (RU 2001
+1908).
 
 Riserve d’importanza internazionale e nazionale d’uccelli acquatici e migratori
 
 922.32
 
-Allegato 2
+Allegato 212
 (art. 2 cpv. 2 e 3)
 
 Inventario federale delle riserve d’importanza internazionale e
-nazionale d’uccelli acquatici e migratori11
+nazionale d’uccelli acquatici e migratori
 
-11
+12
 
-Questo inventario è pubblicato sotto forma di tiratura a parte e quindi non nella RU. Può
-essere ordinato all’EDMZ, 3003 Berna (vedi RU 1992 1311).
+Il testo del presente allegato e delle sue modifiche non viene pubblicato nella RU (vedi
+RU 1991 305, 1992 1311, 2001 1908). Il testo può essere consultato in ogni momento
+presso la Cancelleria federale, presso l’Ufficio federale dell’ambiente, delle foreste e del
+paesaggio e presso i Cantoni.
 
 9
 
