@@ -4,8 +4,8 @@ sr: "837.174"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/1101_1101_1101"
 title: "Ordinanza del 3 marzo 1997 sulla previdenza professionale obbligatoria dei disoccupati"
 lang: "it"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1101_1101_1101/20000101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1101_1101_1101-20000101-it-pdf-a.pdf"
+version: "2001-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1101_1101_1101/20010101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1101_1101_1101-20010101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,12 +15,12 @@ dei disoccupati
 
 837.174
 
-del 3 marzo 1997 (Stato 22 febbraio 2000)
+del 3 marzo 1997 (Stato 23 gennaio 2001)
 
 Il Consiglio federale svizzero,
-visto l’articolo 22a capoverso 3 della legge del 25 giugno 1982 1 sull’assicurazione
+visto l’articolo 22a capoverso 3 della legge del 25 giugno 19821 sull’assicurazione
 contro la disoccupazione (LADI) e l’articolo 97 capoverso 1 della legge federale del
-25 giugno 1982 2 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità (LPP),
+25 giugno 19822 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità (LPP),
 ordina:
 
 Art. 1
@@ -58,7 +58,6 @@ Principi per determinare il salario coordinato
 
 limite giornalieri). Gli importi limite applicabili alle persone con un grado d'invalidità del 50 per cento ai sensi della legge federale del 19 giugno 19593 sull'assicurazione per l'invalidità sono ridotti della metà.
 2 I salari provenienti da guadagni intermedi (art. 24 LADI) e da un’occupazione a
-
 tempo parziale (art. 10 cpv. 2 lett. b LADI) percepiti durante un periodo di controllo
 
 RU 1997 1101
@@ -75,7 +74,7 @@ RS 831.20
 
 Assicurazione contro la disoccupazione
 
-sono divisi per il numero di giorni controllati corrispondenti a un periodo di controllo (salario giornaliero). 4
+sono divisi per il numero di giorni controllati corrispondenti a un periodo di controllo (salario giornaliero).4
 Art. 4
 
 Salario giornaliero coordinato
@@ -106,17 +105,15 @@ c.
 meno l'importo di coordinamento calcolato su base giornaliera in virtù dell'articolo 3 capoverso 1.
 
 2 Se il salario giornaliero proveniente da un’attività intermedia o da un’attività a
-
 tempo parziale ai sensi dell’articolo 2 capoverso 1 LPP è assicurato, dal salario
-giornaliero coordinato ai sensi del capoverso 1 è dedotto il salario giornaliero coordinato proveniente da un guadagno intermedio o da un’attivit à a tempo parziale.7
+giornaliero coordinato ai sensi del capoverso 1 è dedotto il salario giornaliero coordinato proveniente da un guadagno intermedio o da un’attività a tempo parziale.7
+
 Art. 6
 
 Salario coordinato per il calcolo delle prestazioni per i superstiti
 e d'invalidità
 
-1 Le prestazioni in caso di morte o invalidità si calcolano sulla base del salario gior-
-
-naliero coordinato del periodo di controllo nel quale si è verificato l'evento assicurato. Nel caso in cui l'assicurato non abbia potuto adempiere il suo obbligo regolamentare di controllo a causa dell'evento, si tiene conto dei giorni del periodo di
+1 Le prestazioni in caso di morte o invalidità si calcolano sulla base del salario giornaliero coordinato del periodo di controllo nel quale si è verificato l'evento assicurato. Nel caso in cui l'assicurato non abbia potuto adempiere il suo obbligo regolamentare di controllo a causa dell'evento, si tiene conto dei giorni del periodo di
 controllo precedente e sino al verificarsi dell'evento in questione.
 
 4
@@ -126,7 +123,7 @@ controllo precedente e sino al verificarsi dell'evento in questione.
 
 2
 
-Nuovo testo giusta il n. I dell’O del 15 set. 1999, in vigore dal 1° gen. 2000
+Nuovo testo giusta il n. I dell'O del 15 set. 1999, in vigore dal 1° gen. 2000
 (RU 1999 2551).
 Nuovo testo giusta il n. I dell'O del 15 set. 1999, in vigore dal 1° gen. 2000
 (RU 1999 2551).
@@ -139,10 +136,9 @@ Previdenza professionale obbligatoria dei disoccupati
 
 837.174
 
-2 L'importo delle rendite è calcolato in base alla somma degli averi di vecchiaia re-
-
-lativi agli anni mancanti dall'inizio dell'assicurazione sino all'età che dà diritto al
+2 L'importo delle rendite è calcolato in base alla somma degli averi di vecchiaia relativi agli anni mancanti dall'inizio dell'assicurazione sino all'età che dà diritto al
 pensionamento, senza interessi.
+
 Art. 7
 
 Uscita dall'assicurazione obbligatoria dei disoccupati
@@ -151,7 +147,7 @@ Per gli assicurati che escono dall'assicurazione obbligatoria dei disoccupati (a
 cpv. 1bis LPP), il mantenimento della previdenza per i rischi morte e invalidità è possibile solo se essi:
 a.
 
-non sottostanno all'assicurazione obbligatoria ai sensi dell'articolo 2 capoverso 1 o non vi sottostanno di nuovo secondo il capoverso 1 bis LPP o
+non sottostanno all'assicurazione obbligatoria ai sensi dell'articolo 2 capoverso 1 o non vi sottostanno di nuovo secondo il capoverso 1bis LPP o
 
 b.
 
@@ -162,25 +158,23 @@ Art. 8
 
 Determinazione dell'aliquota di contribuzione
 
-1 Per i rischi morte e invalidità, l’aliquota di contribuzione delle donne e degli uo-
+1 Per i rischi morte e invalidità, l’aliquota di contribuzione delle donne e degli uomi-
 
-mini è:
+ni è:
 a.
 
-del 3,50 per cento del salario giornaliero coordinato fino all’età di 54 anni;
+del 2,20 per cento del salario giornaliero coordinato fino all’età di 54 anni;
 
 b.
 
-dell’1,74 per cento del salario giornaliero coordinato a decorrere dai 55
+dell’1,10 per cento del salario giornaliero coordinato a decorrere dai 55
 anni.8
 
 2 L’istituto collettore controlla regolarmente se l’aliquota di contribuzione copra le
-
 spese e ne riferisce all’ufficio di compensazione dell’assicurazione contro la disoccupazione almeno una volta all’anno. Se è necessario adeguare l’aliquota di contribuzione in funzione dell’evoluzione del rischio, l’istituto collettore sottopone una
 proposta di adeguamento all’ufficio di compensazione dell’assicurazione contro la
-disoccupazione, a destinazione del Consiglio federale. 9
+disoccupazione, a destinazione del Consiglio federale.9
 3 La domanda di modifica dell’aliquota di contribuzione è presentata all’ufficio di
-
 compensazione dell’assicurazione contro la disoccupazione al più tardi tre mesi prima della data effettiva dell’adeguamento.10
 4 L'istituto collettore tiene una statistica sui rischi morte e invalidità dei disoccupati.
 
@@ -199,7 +193,7 @@ co dell'assicurazione contro la disoccupazione.
 9
 10
 
-Nuovo testo giusta il n. I dell’O del 12 gen. 2000 (RU 2000 378).
+Nuovo testo giusta il n. I dell’O del 20 dic. 2000 (RU 2001 142).
 Nuovo testo giusta il n. I dell'O del 15 set. 1999, in vigore dal 1° gen. 2000
 (RU 1999 2551).
 Nuovo testo giusta il n. I dell'O del 15 set. 1999, in vigore dal 1° gen. 2000

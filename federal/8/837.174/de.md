@@ -4,8 +4,8 @@ sr: "837.174"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/1101_1101_1101"
 title: "Verordnung vom 3. März 1997 über die obligatorische berufliche Vorsorge von arbeitslosen Personen"
 lang: "de"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1101_1101_1101/20000101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1101_1101_1101-20000101-de-pdf-a.pdf"
+version: "2001-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1101_1101_1101/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1101_1101_1101-20010101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,11 +15,11 @@ von arbeitslosen Personen
 
 837.174
 
-vom 3. März 1997 (Stand am 22. Februar 2000)
+vom 3. März 1997 (Stand am 23. Januar 2001)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 22a Absatz 3 des Arbeitslosenversicherungsgesetzes1 (AVIG)
-und auf Artikel 97 Absatz 1 des Bundesgesetzes vom 25. Juni 1982 2 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG),
+und auf Artikel 97 Absatz 1 des Bundesgesetzes vom 25. Juni 19822 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG),
 verordnet:
 
 Art. 1
@@ -90,9 +90,8 @@ Koordinierter Tageslohn
 2 Der koordinierte Tageslohn ist die positive Differenz aus dem Arbeitslosentaggeld
 
 abzüglich des auf einen Tag nach Artikel 3 Absatz 1 umgerechneten Koordinationsabzuges.
-3 Beträgt der koordinierte Tageslohn weniger als der auf den Tag umgerechnete Be-
+3 Beträgt der koordinierte Tageslohn weniger als der auf den Tag umgerechnete Betrag nach Artikel 8 Absatz 2 BVG, so muss er auf diesen Betrag aufgerundet werden.
 
-trag nach Artikel 8 Absatz 2 BVG, so muss er auf diesen Betrag aufgerundet werden.
 Art. 5
 
 Koordinierter Tageslohn bei Zwischenverdienst und
@@ -111,8 +110,8 @@ c.
 abzüglich des auf einen Tag nach Artikel 3 Absatz 1 umgerechneten Koordinationsabzuges.
 
 2 Ist der Tageslohn aus Zwischenverdiensttätigkeit oder Teilzeitbeschäftigung nach
-
 Artikel 2 Absatz 1 BVG versichert, so wird vom koordinierten Tageslohn nach Absatz 1 der koordinierte Tageslohn aus Zwischenverdiensttätigkeit oder Teilzeitbeschäftigung abgezogen.7
+
 Art. 6
 
 Koordinierter Lohn für die Berechnung der Hinterlassenen- und
@@ -172,11 +171,11 @@ Festsetzung des Beitragssatzes
 Männer:
 a.
 
-3,50 Prozent des koordinierten Taglohnes bis zum Alter 54;
+2,20 Prozent des koordinierten Taglohnes bis zum Alter 54;
 
 b.
 
-1,74 Prozent des koordinierten Taglohnes ab Alter 55. 8
+1,10 Prozent des koordinierten Taglohnes ab Alter 55.8
 
 2 Die Auffangeinrichtung prüft regelmässig, ob der Beitragssatz kostendeckend ist
 
@@ -184,10 +183,10 @@ und erstattet der Ausgleichsstelle der Arbeitslosenversicherung mindestens einma
 jährlich Bericht. Ist auf Grund des Risikoverlaufs der Beitragssatz anzupassen, stellt
 die Auffangeinrichtung der Ausgleichsstelle der Arbeitslosenversicherung zuhanden
 des Bundesrates Antrag auf Anpassung.9
-3 Der Antrag auf Änderung des Beitragssatzes ist der Ausgleichsstelle der Arbeits-
+3 Der Antrag auf Änderung des Beitragssatzes ist der Ausgleichsstelle der Arbeitslo-
 
-losenversicherung spätestens drei Monate vor dem Zeitpunkt einzureichen, auf den
-die Anpassung wirksam werden soll.10
+senversicherung spätestens drei Monate vor dem Zeitpunkt einzureichen, auf den die
+Anpassung wirksam werden soll.10
 4 Die Auffangeinrichtung führt eine Statistik über die Risiken Tod und Invalidität
 
 der arbeitslosen Personen.
@@ -212,7 +211,7 @@ von den steuerbaren Einkünften abziehbar.
 9
 10
 
-Fassung gemäss Ziff. I der V vom 12. Jan. 2000 (AS 2000 378).
+Fassung gemäss Ziff. I der V vom 20. Dez. 2000 (AS 2001 142).
 Fassung gemäss Ziff. I der V vom 15. September 1999, in Kraft seit 1. Jan. 2000 (AS
 1999 2551).
 Fassung gemäss Ziff. I der V vom 15. September 1999, in Kraft seit 1. Jan. 2000 (AS
