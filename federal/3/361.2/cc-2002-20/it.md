@@ -4,8 +4,8 @@ sr: "361.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/20"
 title: "Ordinanza del 21 novembre 2001 sul sistema informatizzato di gestione e indice informatizzato delle persone e dei fascicoli dell'Ufficio federale di polizia (Ordinanza IPAS)"
 lang: "it"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/20/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-20-20020101-it-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/20/20030101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-20-20030101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ dell’Ufficio federale di polizia
 361.2
 
 (Ordinanza IPAS)
-del 21 novembre 2001 (Stato 22 gennaio 2002)
+del 21 novembre 2001 (Stato 24 dicembre 2002)
 
 Il Consiglio federale svizzero,
 visto l’articolo 351octies capoverso 8 del Codice penale1 (CP),
@@ -113,11 +113,8 @@ Dati trattati nel sistema principale
 1 Nel sistema principale sono trattati dati e documenti relativi alle seguenti catego-
 
 rie:
-a.
-
-dati e documenti relativi a persone che gli organi di polizia svizzeri o stranieri hanno trattato a scopo di identificazione e che sono state notificate
-all’Ufficio federale per confronto di dati (categoria «AFIS»);
-
+a.2 dati e documenti relativi a persone che gli organi di polizia svizzeri o stranieri o il Corpo delle guardie di confine hanno trattato a scopo d’identificazione e che sono state notificate all’Ufficio federale per confronto di dati
+(categoria «AFIS»);
 b.
 
 dati e documenti relativi a persone annunciate come autori presunti di reati,
@@ -150,6 +147,11 @@ persona fisica o giuridica.
 
 2
 
+2
+
+Nuovo testo giusta il n. I dell’O del 29 nov. 2002, in vigore dal 1° gen. 2003
+(RU 2002 4174).
+
 361.2
 
 Ordinanza IPAS
@@ -168,7 +170,7 @@ persona è registrata;
 c.
 
 la designazione dei sistemi d’informazione dell’Ufficio federale nei quali
-una determinata persona è registrata, ad eccezione dei sistemi di cui all’articolo 11 della legge federale del 7 ottobre 19942 sugli Uffici centrali di polizia giudiziaria della Confederazione (LUC) e all’articolo 15 della legge federale del 21 marzo 19973 sulle misure per la salvaguardia della sicurezza
+una determinata persona è registrata, ad eccezione dei sistemi di cui all’articolo 11 della legge federale del 7 ottobre 19943 sugli Uffici centrali di polizia giudiziaria della Confederazione (LUC) e all’articolo 15 della legge federale del 21 marzo 19974 sulle misure per la salvaguardia della sicurezza
 interna (LMSI).
 
 Art. 7
@@ -215,8 +217,8 @@ Utenti interni all’Ufficio federale
 piere i loro compiti legali hanno bisogno di dati registrati nel sistema.
 2 I diritti d’accesso sono disciplinati nell’allegato 2.
 
-2
 3
+4
 
 RS 360
 RS 120
@@ -238,7 +240,7 @@ il Ministero pubblico della Confederazione, nell’ambito di inchieste di polizi
 
 b.
 
-le autorità federali incaricate di effettuare i controlli di sicurezza conformemente all’articolo 2 capoverso 4 lettera c LMSI4;
+le autorità federali incaricate di effettuare i controlli di sicurezza conformemente all’articolo 2 capoverso 4 lettera c LMSI5;
 
 c.
 
@@ -275,8 +277,8 @@ dei richiedenti l’asilo e delle persone bisognose di protezione;
 d.
 
 i servizi dell’Ufficio federale degli stranieri competenti per l’adempimento
-dei compiti previsti dalla legge federale del 26 marzo 19315 concernente la
-dimora e il domicilio degli stranieri e dalla legge del 29 settembre 19526
+dei compiti previsti dalla legge federale del 26 marzo 19316 concernente la
+dimora e il domicilio degli stranieri e dalla legge del 29 settembre 19527
 sulla cittadinanza;
 
 e.
@@ -303,9 +305,9 @@ straniere di cui all’articolo 11 dati relativi ai richiedenti l’asilo, ai ri
 persone provvisoriamente ammesse solo previa consultazione dell’Ufficio federale
 competente.
 
-4
 5
 6
+7
 
 4
 
@@ -339,10 +341,10 @@ soppressione di questi dati. Se la richiesta concerne una persona dispersa, anch
 suoi congiunti ai sensi dell’articolo 110 numero 2 CP possono esercitare tale diritto.
 2 Il diritto alla consultazione, alla rettifica e alla soppressione dei dati è retto dalle
 
-disposizioni della legge federale del 19 giugno 19927 sulla protezione dei dati
-(LPD). Per i dati comunicati da INTERPOL è fatto salvo l’articolo 13 dell’ordinanza del 1° dicembre 19868 sull’Ufficio centrale nazionale INTERPOL Svizzera.
+disposizioni della legge federale del 19 giugno 19928 sulla protezione dei dati
+(LPD). Per i dati comunicati da INTERPOL è fatto salvo l’articolo 13 dell’ordinanza del 1° dicembre 19869 sull’Ufficio centrale nazionale INTERPOL Svizzera.
 Per le iscrizioni nell’indice di dati che dipendono dalle competenze della PGF è
-fatto salvo l’articolo 14 LUC9.
+fatto salvo l’articolo 14 LUC10.
 Art. 14
 
 Sorveglianza e responsabilità
@@ -357,9 +359,9 @@ d’intesa con i responsabili della registrazione.
 
 fornisce i mezzi informatici necessari alla gestione di IPAS.
 
-7
 8
 9
+10
 
 RS 235.1
 RS 351.21
@@ -375,7 +377,7 @@ Coordinamento e prestazioni di servizio della polizia
 
 Sicurezza dei dati
 
-La sicurezza dei dati è garantita dall’ordinanza del 23 febbraio 200010 sull’informatica nell’Amministrazione federale (OIAF).
+La sicurezza dei dati è garantita dall’ordinanza del 23 febbraio 200011 sull’informatica nell’Amministrazione federale (OIAF).
 Art. 16
 
 Durata della conservazione dei dati
@@ -383,11 +385,11 @@ Durata della conservazione dei dati
 1 I dati del sistema principale che sono in correlazione con dati dattiloscopici memo-
 
 rizzati nel sistema automatico d’identificazione delle impronte digitali (O del 21
-nov. 200111 sul trattamento dei dati segnaletici; AFIS) o con profili di DNA memorizzati nel sistema d’informazione basato sui profili di DNA (O SIDNA del 31 mag.
-200012) sono cancellati contemporaneamente ai dati corrispondenti memorizzati in
+nov. 200112 sul trattamento dei dati segnaletici; AFIS) o con profili di DNA memorizzati nel sistema d’informazione basato sui profili di DNA (O SIDNA del 31 mag.
+200013) sono cancellati contemporaneamente ai dati corrispondenti memorizzati in
 questi sistemi d’informazione.
 2 Al momento della cancellazione dei profili di DNA sono cancellati anche tutti gli
-altri dati conservati nell’ IPAS relativi alla persona in questione, se non vi è altro
+altri dati conservati nell’IPAS relativi alla persona in questione, se non vi è altro
 materiale segnaletico che si riferisca alla stessa persona. Se gli altri dati conservati in
 IPAS non possono essere cancellati, la nota riguardante l’esistenza di un profilo di
 DNA è cancellata contemporaneamente al profilo di DNA.
@@ -415,9 +417,9 @@ sono destinati alla cancellazione, assieme a tutti i documenti che vi si riferis
 
 no distrutti.
 
-10
 11
 12
+13
 
 6
 
@@ -435,11 +437,11 @@ Art. 19
 Modifica del diritto vigente
 
 Le ordinanze qui appresso sono modificate come segue:
-1. Ordinanza del 31 maggio 200013 concernente il sistema d’informazione basato sui
+1. Ordinanza del 31 maggio 200014 concernente il sistema d’informazione basato sui
 profili di DNA
 Art. 22
 Abrogato
-2. Ordinanza del 16 marzo 199814 sull’Ufficio di comunicazione in materia di
+2. Ordinanza del 16 marzo 199815 sull’Ufficio di comunicazione in materia di
 riciclaggio di denaro
 Art. 3 cpv. 1 lett. c
 ...
@@ -449,8 +451,8 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2002.
 
-13
 14
+15
 
 RS 361.1
 RS 955.23. La modificazione qui appresso è inserita nell’O menzionata.
@@ -461,7 +463,7 @@ RS 955.23. La modificazione qui appresso è inserita nell’O menzionata.
 
 Coordinamento e prestazioni di servizio della polizia
 
-Allegato 1
+Allegato 116
 (art. 4 cpv. 2)
 
 Catalogo dei dati
@@ -515,6 +517,8 @@ capelli)
 17. Pseudonimi e caratteristiche
 Sottocategoria «Dati di base» relativa alle persone giuridiche
 
+16
+
 8
 
 1.
@@ -537,6 +541,11 @@ Nazionalità
 
 Forma giuridica
 
+Aggiornato giusta il n. II 1 dell’O del 29 nov. 2002, in vigore dal 1° gen. 2003
+(RU 2002 4174).
+
+Ordinanza IPAS
+
 6.
 
 Informazioni del registro di commercio
@@ -544,8 +553,6 @@ Informazioni del registro di commercio
 7.
 
 Nome dei membri degli organi direttivi
-
-Ordinanza IPAS
 
 8.
 
@@ -658,14 +665,14 @@ Priorità
 
 10. Termine
 11. Riferimento
-12. Categoria
-13. Stato di avanzamento della pratica (fase)
 9
 
 361.2
 
 Coordinamento e prestazioni di servizio della polizia
 
+12. Categoria
+13. Stato di avanzamento della pratica (fase)
 14. Data della fase
 15. Collaboratore incaricato della fase
 Sottocategoria «Contenuti» relativa alle persone fisiche o giuridiche e agli oggetti
@@ -693,6 +700,10 @@ Osservazioni (domande e risposte inerenti alla pratica)
 6.
 
 Misure
+
+7.
+
+Osservazioni divergenti
 
 B. Categoria «Interpol»
 Sottocategoria «Dati di base» relativa alle persone fisiche
@@ -739,11 +750,16 @@ Luogo d’origine
 14. Nomi controllati/identità accertata
 15. Data del decesso
 16. Connotati (segni particolari, altezza, colore degli occhi, della pelle e dei capelli)
-17. Pseudonimi e caratteristiche
-Sottocategoria «Dati di base» relativa alle persone giuridiche
 
 10
 
+Ordinanza IPAS
+
+361.2
+
+17. Pseudonimi e caratteristiche
+18. Conviventi (more uxorio)
+Sottocategoria «Dati di base» relativa alle persone giuridiche
 1.
 
 Numero
@@ -751,8 +767,6 @@ Numero
 2.
 
 Nome
-
-Ordinanza IPAS
 
 3.
 
@@ -781,8 +795,6 @@ Indirizzo
 9.
 
 Altri nomi e caratteristiche
-
-361.2
 
 Sottocategoria «Dati di base» relativa agli oggetti
 1.
@@ -859,6 +871,12 @@ Tipo (entrata/uscita, autorità di rilascio o destinatario)
 
 Data della pratica
 
+11
+
+361.2
+
+Coordinamento e prestazioni di servizio della polizia
+
 4.
 
 Data della registrazione e collaboratore responsabile
@@ -882,11 +900,6 @@ Luogo dell’annuncio
 9.
 
 Priorità
-11
-
-361.2
-
-Coordinamento e prestazioni di servizio della polizia
 
 10. Termine
 11. Riferimento
@@ -895,55 +908,32 @@ Coordinamento e prestazioni di servizio della polizia
 14. Data della fase
 15. Collaboratore incaricato della fase
 Sottocategoria «Contenuti» relativa alle persone fisiche o giuridiche e agli oggetti
-1.
 
 12
 
+1.
+
 Osservazioni (testo libero di 600 caratteri con antecedenti e fattispecie relativi alla persona o all’oggetto)
+
+2.
+
+Osservazioni divergenti
 
 Categoria AFIS
 
-A
 –
 –
-–
-
-A
-
-A
 
 G
 
 G
 
+17
+18
+
+–
+
 G
-
-Permanenza 24h
-
-Sezione ricerche/RIPOL
-Sezione documenti
-d’identità
-Ufficio di comunicazione in materia di riciclaggio di denaro
-
-A
-
-A
-
-Fascicoli
-
-A
-
-Dati di base
-
-Servizio
-d’identificazione
-Sezione AFIS
-
-Servizi
-
-UFP
-
-Servizio
 
 Pratiche
 
@@ -957,8 +947,6 @@ A
 
 A
 
-A
-
 –
 
 –
@@ -966,20 +954,18 @@ A
 –
 
 G
-
-A
 
 A
 
 Contenuti
 
-G
+Categoria Interpol
 
 G
 
 G
 
-A
+G
 
 A
 
@@ -987,7 +973,38 @@ A
 
 Dati di base
 
-Categoria Interpol
+Nuovo testo giusta il n. II 2 dell’O del 29 nov. 2002, in vigore dal 1° gen. 2003 (RU 2002 4174).
+Abrogata dal n. II 2 dell’O del 29 nov. 2002 (RU 2002 4174).
+
+A
+
+A
+
+Sezione ricerche/RIPOL
+Sezione documenti
+d’identità
+Ufficio di comunicazione in materia di riciclaggio di denaro
+
+A
+
+A
+
+Fascicoli
+
+Permanenza 24h
+
+Dati di base
+
+Sezione AFIS
+
+Abrogata18
+
+Servizi
+
+UFP
+
+Servizio
+
 Fascicoli
 
 G = Get (Visualizzare)
@@ -1007,8 +1024,6 @@ A
 
 A
 
-A
-
 Pratiche
 
 –
@@ -1016,8 +1031,6 @@ Pratiche
 G
 
 G
-
-A
 
 A
 
@@ -1035,11 +1048,9 @@ A
 
 G
 
-A
-
 13
 
-Allegato 2
+Allegato 217
 (art. 9 cpv. 2)
 
 361.2
@@ -1200,7 +1211,7 @@ A
 
 –
 
-–
+G
 
 G
 
@@ -1342,6 +1353,102 @@ A
 
 361.2
 
+–
+
+G
+
+G
+
+Sezione analisi preliminare
+
+–
+
+–
+
+–
+
+G
+
+G
+
+–
+
+G
+
+Sezione Open Source
+Intelligence (OSINT)
+Sezione Uffici centrali
+
+Trattamento
+d’informazione e Uffici centrali
+Divisone Operazioni
+
+Ordinanza IPAS
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+G
+
+G
+
+G
+
+G
+
+G
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+15
+
+361.2
+
 Categoria AFIS
 
 G
@@ -1368,6 +1475,8 @@ IPAS
 
 Consulente per la
 protezione dei dati
+
+16
 
 Servizio informazioni,
 valutazioni, protezione e sicurezza
@@ -1576,13 +1685,9 @@ A
 
 –
 
-15
-
 361.2
 
 Categoria AFIS
-
-16
 
 Divisione della protezione delle informazioni e delle opere
 
@@ -1666,4 +1771,12 @@ Contenuti
 
 –
 
+17
+
 361.2
+
+361.2
+
+18
+
+Coordinamento e prestazioni di servizio della polizia
