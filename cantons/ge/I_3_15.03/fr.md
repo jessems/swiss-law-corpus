@@ -1,0 +1,218 @@
+---
+jurisdiction: "GE"
+number: "I 3 15.03"
+title: "Règlement d'exécution de la loi fédérale sur les loteries et les paris professionnels"
+lang: "fr"
+version: "1994-01-01"
+source: "https://www.lexfind.ch/tolv/174007/fr"
+lexfind: "https://www.lexfind.ch/fe/de/tol/31294"
+format: "pdf"
+---
+
+Règlement d'exécution de la loi fédérale sur les
+loteries et les paris professionnels
+
+I 3 15.03
+
+Tableau historique
+du 9 mai 1952
+(Entrée en vigueur : 18 mai 1952)
+
+Le CONSEIL D'ETAT de la République et canton de Genève,
+vu la loi fédérale du 8 juin 1923 sur les loteries et les paris professionnels (ci-après : loi fédérale) et son ordonnance d'exécution du 27 mai 1924,
+arrête :
+
+Chapitre I Loteries
+Art. 1 Organisation, définition
+1 Aucune loterie ne peut être organisée et exploitée dans le canton sans une autorisation.
+2 Est réputée loterie toute opération qui offre, en échange d'un versement ou lors de la conclusion d'un contrat, la chance de réaliser un avantage matériel consistant en un lot,
+l'acquisition, l'importance ou la nature de ce lot étant subordonnées, d'après un plan, au hasard d'un tirage de titres ou de numéros ou de quelque procédé analogue (art. 1 de la loi
+fédérale).
+3 Sont assimilés aux loteries (art. 43 de l'ordonnance fédérale) :
+a) toutes les opérations appliquant le procédé dit de la boule de neige (avalanche, Hydra, Gella, Multiplex).
+Sont qualifiées telles les opérations subordonnant la livraison de marchandises, la distribution de primes ou d'autres prestations à des conditions ne constituant un avantage
+pour le preneur que s'il réussit à engager d'autres personnes à conclure la même opération;
+b) les concours de tous genres auxquels ne peuvent participer que les personnes ayant fait un versement ou conclu un contrat et qui font dépendre l'acquisition ou le montant des
+prix pour une large part du hasard ou de circonstances inconnues du participant;
+c) l'installation et l'exploitation d'appareils de vente ou de jeu qui ne distribuent ni argent ni objets en tenant lieu, si l'acquisition, la nature ou la valeur du prix promis en échange
+d'un versement ou lors de la conclusion d'un contrat dépendent pour une large part du hasard.
+Art. 2 Requête
+1 L'autorisation doit être demandée par écrit au département de justice, police et sécurité. La requête doit indiquer :
+a) le nom du ou des organisateurs responsables;
+b) le but auquel est affecté le produit de l'entreprise;
+c) le plan détaillé de celle-ci comprenant notamment le nombre total et le prix des billets, le nombre total et la valeur des lots, la valeur du lot le plus élevé, ainsi que des
+indications précises sur l'organisation et le tirage;
+d) la durée de l'exploitation.
+2 Le département de justice, police et sécurité peut, en tout temps, demander d'autres justifications et exiger des garanties, telles que le contrôle effectif d'un officier ministériel et la
+consignation préalable des lots et l'expertise de ceux-ci aux frais des organisateurs.
+Art. 3
+L'exploitation, dans le canton, d'une loterie organisée et autorisée dans un autre canton ne peut se faire sans l'autorisation du département de justice, police et sécurité.
+Art. 4 Opérations pouvant être autorisées
+Peuvent seules être autorisées, à l'exclusion de toutes opérations à caractère commercial ou professionnel :
+a) les loteries (tombolas) organisées par des groupements régulièrement constitués, à l'occasion d'une réunion récréative, lorsque l'émission et le tirage des billets, ainsi que la
+délivrance des lots sont en corrélation directe avec la réunion récréative (art. 2 de la loi fédérale). Dans ces cas, la vente des billets peut intervenir exceptionnellement 4
+semaines au plus tôt avant le tirage pour autant que le montant de l'émission s'élève à 40 000 F. Il ne peut être délivré, ni directement, ni indirectement, plus de 3 autorisations
+par année au même groupement;(5)
+b) les loteries visant un but d'utilité publique ou de bienfaisance (art. 5 et suivants de la loi fédérale).
+Art. 5 Lots
+1 Les lots en espèces sont interdits. Toutefois, ils peuvent être exceptionnellement autorisés lorsque la vente des billets n'est pas limitée au territoire genevois.
+2 Dans tous les cas, le montant des lots estimés à leur valeur réelle doit être au moins égal à 30% du montant nominal des billets émis. Le nombre des billets gagnants ne peut, en
+règle générale, être inférieur à 2% des billets émis.
+Art. 6 Autorisation pouvant être refusée
+L'autorisation peut être refusée :
+a) lorsque les antécédents et la moralité des requérants ou organisateurs de la loterie n'offrent pas des garanties suffisantes;
+b) lorsque les conditions fixées par le présent règlement ou par la loi fédérale ne sont pas remplies ou que l'organisation générale ne présente pas des garanties morales et
+financières suffisantes;
+c) s'il est à craindre que le trop grand nombre de loteries ou d'appels à la charité publique n'importune ou ne mette trop fortement à contribution la population;
+d) lorsque les conditions d'une précédente autorisation n'ont pas été observées;
+e) lorsque le requérant a déjà obtenu une autorisation plusieurs années de suite; s'il bénéficie régulièrement d'une subvention des pouvoirs publics ou d'une allocation prise sur le
+produit d'autres loteries ou d'opérations analogues, ou encore s'il procède régulièrement à un appel au public par le moyen d'une collecte à domicile, d'une vente sur la voie
+publique ou d'un appel par l'envoi de chèques postaux ou de lettres.
+Art. 7 Autorisation retirée
+L'autorisation peut être retirée si, postérieurement à sa délivrance, le département de justice, police et sécurité apprend qu'il existe à la charge des organisateurs des faits qui, s'ils
+avaient été connus en temps utile, leur auraient fait refuser cette autorisation ou si les prescriptions légales relatives aux loteries ou les conditions fixées par le département ne sont pas
+observées.
+Art. 8 (4)
+Art. 9 Billet-prime
+Il est interdit à quiconque, et notamment à tout commerçant, de remettre à sa clientèle, à titre de prime ou de toute autre manière analogue, des billets ou fractions de billets d'une
+loterie, même si cette dernière a été régulièrement autorisée.
+Art. 10 Colportage, étalage
+Sont interdits :
+a) le colportage professionnel des billets;
+b) la vente et l'étalage des billets sur la voie publique. Toutefois cette dernière forme d'exploitation peut être autorisée lorsqu'il s'agit d'une loterie d'intérêt général.
+Art. 11(9) Tombolas
+1 Tout organisateur de tombola dite notamment « roue de bonne fortune », « margotton », « bobino » est tenu d'annoncer préalablement au public le numéro de la série qui va être
+tirée.
+2 Lorsqu'il s'agit de tombolas américaines ou d'attractions nécessitant l'emploi d'enveloppes, celles-ci doivent être présentées au moins 15 jours à l'avance au département de justice,
+police et sécurité, service du droit des pauvres. Ne sont admissibles que les enveloppes vides, non transparentes, d'un format et d'une couleur identiques.
+3 Pour pouvoir être offerte ou vendue, chaque enveloppe doit porter le timbre officiel du département de justice, police et sécurité, la date de la manifestation et le prix.
+4 L'offre ou la vente d'enveloppes ouvertes ou mal fermées est interdite.
+Art. 12(9) Emolument
+Pour une autorisation de tombola ou de loterie, il est perçu d'avance un émolument de 1% de la valeur d'émission, avec minimum de 30 F.
+Art. 13 Tirage, publication
+1 Le tirage est public. Il ne peut avoir lieu qu'à une date agréée d'avance par le département de justice, police et sécurité et avec le concours d'un fonctionnaire délégué à cet effet. Ce
+dernier consigne dans un rapport toutes les opérations du tirage.
+2 Le résultat de ce dernier doit être publié dans la Feuille d'avis officielle, dans un délai maximum de 15 jours.
+3 Cette publication doit indiquer que les lots deviennent caducs et sont utilisés au profit de l'oeuvre à laquelle est destinée la loterie, s'ils ne sont pas réclamés dans un délai de 6 mois.
+4 Un émolument de 25 F à 50 F par heure ou fraction d'heure est perçu lorsque le tirage est effectué après 24 heures. (6)
+Art. 14 Comptes
+
+Le ou les organisateurs responsables doivent adresser au département de justice, police et sécurité un rapport détaillé et rendre compte du résultat de la loterie dans le délai fixé.
+
+Chapitre II(4) Lotos
+Art. 15(4) Lotos
+1 Seuls peuvent être autorisés à organiser des lotos :
+a) les cercles privés (art. 16, 17, al. 1, lettre c, et 38, de la loi sur la restauration, le débit de boissons et l'hébergement, du 17 décembre 1987) qui n'admettent à prendre part au
+jeu que les personnes régulièrement admises dans la société, conformément aux statuts. Ces groupements peuvent recevoir au maximum 3 autorisations par année;(7)
+b) les associations au sens des articles 60 à 79 du code civil constituées depuis 5 ans et réunissant 25 membres au moins. Les conditions suivantes sont applicables :
+1° une seule autorisation peut être accordée par année et par société. Elle est limitée à un seul jour et est prise en compte pour l'application de l'article 4, lettre a,
+2° aucune autorisation n'est accordée pendant le mois de décembre,
+3° le loto ne peut être exploité que dans des locaux situés dans la commune, le quartier ou l'agglomération où se trouve le siège de la société,
+4° seuls les lots en nature sont admis,
+5° seules peuvent être utilisées les séries de cartons fournies par le département de justice, police et sécurité,
+6° le prix maximum des cartons est fixé à 2 F. Toutefois 5 séries à 5 F peuvent être autorisées par loto.
+2 Aucune autorisation ne peut être délivrée aux sociétés d'épargne, de contemporains, aux amicales, « cagnottes » ou autres groupements analogues.
+
+Chapitre III(4) Opérations interdites
+Art. 16 Procédé dit « boule de neige »
+Toutes les opérations appliquant le procédé dit de la « boule de neige » sont interdites.
+Art. 17 Appareils de jeu
+L'installation et l'exploitation d'appareils de vente ou de jeu, dont les prix dépendent pour une large part du hasard, sont interdites.
+
+Chapitre IV(4) Commerce professionnel des valeurs à lots et emprunts à primes
+Art. 18
+Nul ne peut, en dehors des cas prévus à l'article 38 de l'ordonnance du Conseil fédéral du 27 mai 1924, se livrer au commerce professionnel des valeurs à lots, sans une autorisation du
+Conseil d'Etat.
+Art. 19
+1 L'autorisation n'est accordée, après enquête, que lorsque les conditions suivantes sont remplies :
+a) le requérant doit être établi dans le canton et être inscrit au registre du commerce. Il doit, en outre, justifier d'un capital propre suffisant à assurer l'exploitation normale de
+l'entreprise;
+b) la moralité et les antécédents ainsi que les capacités commerciales du ou des requérants, soit des associés, des membres de l'administration et de la direction, doivent
+présenter des garanties suffisantes pour l'exploitation régulière d'un commerce de valeurs à lots;
+c) l'autorisation peut en outre être subordonnée au dépôt de sûretés appropriées.
+2 L'autorisation est personnelle et non transmissible.
+3 Les aides ou agents du titulaire de l'autorisation doivent être au bénéfice d'une autorisation spéciale.
+Art. 20
+L'autorisation peut être retirée par le Conseil d'Etat si le titulaire se rend coupable de violations réitérées des prescriptions fédérales et cantonales sur le commerce des valeurs à lots.
+Elle devient caduque et doit être retirée dès le moment où il cesse de remplir les conditions fixées à l'article 19 ci-dessus.
+Art. 21
+Le département des finances (10) est chargé, dans les limites fixées par la loi fédérale (art. 17 à 27), de la surveillance des emprunts à primes.
+
+Chapitre V(4) Paris professionnels
+Art. 22
+Les paris professionnels ainsi que la négociation et la conclusion professionnelles de paris au totalisateur sont interdits.
+
+Chapitre VI(4) Dispositions finales(1)
+Art. 22A(4) Recours
+1 Sous réserve de l'alinéa 2 ci-après, les décisions prises par le département, en application du présent règlement, peuvent faire l'objet d'un recours au Conseil d'Etat.
+2 Le recours doit cependant être adressé au Tribunal administratif lorsque la décision attaquée porte sur la définition de la loterie (tombola) ou sur la notion d'utilité publique.
+Art. 23
+1 Lorsque la loi fédérale n'en dispose pas autrement (art. 38 à 52) et sans préjudice des poursuites en cas de crimes ou délits, les contrevenants au présent règlement sont passibles
+des peines de police.
+2 Celles-ci sont applicables aux personnes qui, de quelque manière que ce soit, entravent ou tentent d'entraver le contrôle exercé par l'autorité compétente, soit en refusant de donner à
+celle-ci les renseignements nécessaires à l'application de la loi et de ses règlements d'exécution, soit en lui donnant des renseignements inexacts.
+Art. 24
+1 Le présent règlement entre immédiatement en vigueur.
+2 Sont abrogées toutes dispositions contraires au présent règlement et notamment le règlement d'exécution de la loi fédérale sur les loteries et paris professionnels, du 9 septembre
+1924, avec toutes ses modifications ultérieures.
+
+RSG
+
+Intitulé
+
+I 3 15.03
+
+R d'exécution de la loi fédérale sur les loteries et les paris professionnels
+
+Date d'adoption
+
+Entrée en vigueur
+
+09.05.1952
+
+18.05.1952
+
+30.12.1958
+
+01.04.1959
+
+22.04.1969
+01.06.1971
+08.02.1978
+
+29.04.1969
+21.06.1971
+01.04.1978
+
+26.08.1981
+12.05.1982
+27.02.1989
+17.06.1992
+04.10.1993
+22.12.1993
+
+03.09.1981
+20.05.1982
+09.03.1989
+25.06.1992
+14.10.1993
+01.01.1994
+
+Modifications :
+1. n.t. : chap. V
+Création du RSG
+2. n.t. : 8 in fine
+3. n. : 8/2; n.t. : 8/1
+4. n. : (d. : chap. II-V
+chap. III-VI) chap. II, 22A;
+n.t. : 15;
+a. : 8
+5. n.t. : 4/a
+6. n. : 13/4
+7. n.t. : 15/1a
+8. n.t. : 12
+9. n.t. : 11-12
+10. n.t. : dénomination du département
+(2/1 phr. 1, 2/2, 3, 7, 11/2-3, 13/1, 14, 15/1b 5°, 21)
+
+Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
