@@ -4,8 +4,8 @@ sr: "0.351.913.61"
 eli: "https://fedlex.data.admin.ch/eli/cc/1977/97_97_97"
 title: "Vertrag vom 13. November 1969 zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik Deutschland über die Ergänzung des Europäischen Übereinkommens über die Rechtshilfe in Strafsachen vom 20. April 1959 und die Erleichterung seiner Anwendung (mit Bemerkungen und Verzeichnis)"
 lang: "de"
-version: "2001-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/97_97_97/20010901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1977-97_97_97-20010901-de-pdf-a.pdf"
+version: "2002-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/97_97_97/20020301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1977-97_97_97-20020301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -24,7 +24,7 @@ Von der Bundesversammlung genehmigt am 11. März 19712
 Ratifikationsurkunden ausgetauscht am 22. März 1976
 In Kraft getreten am 1. Januar 1977
 
-(Stand am 13. November 2001)
+(Stand am 13. Mai 2003)
 
 Der Schweizerische Bundesrat
 und
@@ -95,15 +95,16 @@ an den nach Artikel 3 des Übereinkommens oder nach diesem Vertrag herauszugeben
 auf Ersuchen einer zuständigen Behörde auch Gegenstände herausgegeben, die aus
 einer mit Strafe bedrohten Handlung herrühren, sowie das durch ihre Verwertung
 erlangte Entgelt, es sei denn, dass eine an der strafbaren Handlung nicht beteiligte
-Person Rechte an ihnen geltend macht und ihre Ansprüche weder befriedigt noch sichergestellt worden sind. Der Vorlage eines Beschlagnahmebeschlusses oder eines
+Person Rechte an ihnen geltend macht und ihre Ansprüche weder befriedigt noch
+sichergestellt worden sind. Der Vorlage eines Beschlagnahmebeschlusses oder eines
 richterlichen Ersuchens nach Absatz 1 bedarf es nicht.
 4 Der ersuchende Staat ist berechtigt, von der in Artikel 6 Ziffer 2 des Übereinkom-
 
 mens vorgesehenen Rückgabe von Gegenständen an den ersuchten Staat abzusehen,
 wenn in diesem Staat keine Rechte an diesen Gegenständen geltend gemacht werden.
-5 Ersuchen nach Absatz 3 können auch noch bis zur Beendigung der Strafvollstre-
+5 Ersuchen nach Absatz 3 können auch noch bis zur Beendigung der Strafvollstrek-
 
-ckung gestellt werden.
+kung gestellt werden.
 6 Auf Ersuchen einer für den Entzug von Ausweisen für Führer von Motorfahrzeu-
 
 gen* zuständigen Behörde werden dieser die strafgerichtlichen Erkenntnisse und
@@ -132,6 +133,29 @@ Vertrag mit der Bundesrepublik Deutschland
 
 Prozessbeteiligten bei Untersuchungshandlungen nicht vorsieht, dies aber nach den
 innerstaatlichen Vorschriften des ersuchenden Staates zulässig ist.
+Art. IIIA5
+
+(Zu Art. 7 des Übereinkommens)
+
+a)
+
+Die zuständigen Stellen eines Vertragsstaates können im Rahmen der Verfolgung von Straftaten und Ordnungswidrigkeiten, für die im anderen Vertragsstaat die Leistung von Rechtshilfe zulässig ist, gerichtliche und andere
+behördliche Schriftstücke unmittelbar durch die Post an Personen übersenden, die sich im Hoheitsgebiet des anderen Vertragsstaates aufhalten. Die
+Vertragsstaaten übermitteln sich wechselseitig eine Liste der behördlichen
+Schriftstücke, die auf diesem Wege übersandt werden dürfen;
+
+b)
+
+Schriftstücke oder zumindest deren wesentliche Passagen werden in der am
+Zustellungsort des Empfängers gesprochenen Amtssprache oder in der vom
+Empfänger gesprochenen Amtssprache der Vertragsstaaten abgefasst oder in
+eine dieser Amtssprachen übersetzt;
+
+c)
+
+Die Artikel 8, 9 und 12 des Übereinkommens gelten auch für den Fall, dass
+die Vorladung durch die Post zugestellt worden ist.
+
 Art. IV
 
 (Zu Art. 10 des Übereinkommens)
@@ -143,21 +167,35 @@ Art. V
 
 Gestattet der ersuchte Staat die Anwesenheit einer im Hoheitsgebiet des ersuchenden
 Staates in Haft befindlichen Person bei der Erledigung eines Rechtshilfeersuchens,
-so hat er sie für die Dauer ihres Aufenthalts in seinem Hoheitsgebiet in Haft zu halten und sie nach Vornahme der Rechtshilfehandlung dem ersuchenden Staat unverzüglich wieder zuzuführen, sofern nicht dieser die Freilassung verlangt. Entsprechendes gilt für die Durchbeförderung eines solchen Häftlings durch das Hoheitsgebiet eines der beiden Staaten.
+so hat er sie für die Dauer ihres Aufenthalts in seinem Hoheitsgebiet in Haft zu
+halten und sie nach Vornahme der Rechtshilfehandlung dem ersuchenden Staat unverzüglich wieder zuzuführen, sofern nicht dieser die Freilassung verlangt. Entsprechendes gilt für die Durchbeförderung eines solchen Häftlings durch das Hoheitsgebiet eines der beiden Staaten.
 Art. VI
 
 (Zu Art. 12 des Übereinkommens)
 
-Solange ein Häftling, dessen Anwesenheit bei der Erledigung eines Rechtshilfeersuchens im ersuchten Staat gestattet worden ist, sich in dessen Hoheitsgebiet aufhält,
-darf er dort wegen keiner vor seiner Zuführung begangenen Handlung verfolgt werden.
+Solange ein Häftling, dessen Anwesenheit bei der Erledigung eines Rechtshilfeersuchens im ersuchten Staat gestattet worden ist, sich in dessen Hoheitsgebiet aufhält, darf er dort wegen keiner vor seiner Zuführung begangenen Handlung verfolgt
+werden.
+
+5
+
+Eingefügt durch Art. 1 Ziff. 1 des Vertrages vom 8. Juli 1999, genehmigt durch die
+BVers am 26. Sept. 2000 und in Kraft seit 1. März 2002 (AS 2003 1022, 2002 2730
+Art. 1 Abs. 1 Bst. b; BBl 2000 862).
+
+3
+
+0.351.913.61
+
 Art. VII
+
+Rechtshilfe
 
 (Zu Art. 14 des Übereinkommens)
 
 1 Telefonische und telegrafische Ersuchen bedürfen schriftlicher Bestätigung.
 2 Werden in dringenden Fällen auf Veranlassung von Justizbehörden Rechtshilfeer-
 
-suchen von dem Bundesamt für Polizei5 oder dem Bundeskriminalamt der Bundesrepublik Deutschland gestellt, so ist ausserdem der Auftrag der Justizbehörde einschliesslich des Aktenzeichens anzugeben.
+suchen von dem Bundesamt für Polizei6 oder dem Bundeskriminalamt der Bundesrepublik Deutschland gestellt, so ist ausserdem der Auftrag der Justizbehörde einschliesslich des Aktenzeichens anzugeben.
 3 In Zustellungsersuchen ist bei den Angaben über den Gegenstand und den Grund
 
 des Ersuchens auch die Art des zuzustellenden Schriftstücks sowie die Stellung des
@@ -168,10 +206,29 @@ Art. VIII
 
 1 Soweit dieser Vertrag nichts anderes bestimmt, können die Justizbehörden der bei-
 
-den Staaten unmittelbar miteinander verkehren.6 Im Zusammenhang mit einem
-5
+den Staaten unmittelbar miteinander verkehren.7 Im Zusammenhang mit einem
+Rechtshilfeersuchen kann auf diesem Weg auch der Antrag gestellt werden, die Anwesenheit von Prozessbeteiligten bei der Vornahme der Rechtshilfehandlungen im
+ersuchten Staat zu gestatten.
+2 Ersuchen um Zuführung oder Durchbeförderung von Häftlingen werden durch die
+
+Justizministerien der Länder (Landesjustizverwaltungen) der Bundesrepublik
+Deutschland einerseits und das Bundesamt für Justiz8 der Schweizerischen Eidgenossenschaft andererseits übermittelt. In dringenden Fällen können Doppel der Ersuchen gleichzeitig auf dem in Absatz 1 vorgesehenen Weg übermittelt werden.9
+3 Verwaltungsbehörden, die Zuwiderhandlungen zu verfolgen oder über den Entzug
+
+des Führerausweises* infolge einer Zuwiderhandlung gegen die Verkehrsvorschriften zu entscheiden haben, sind zur Stellung von Rechtshilfeersuchen berechtigt.
+Diese Ersuchen sind an die Strafverfolgungsbehörden des anderen Staates zu richten, in deren Amtsbezirk die Rechtshilfe geleistet werden soll.10
+* für die Bundesrepublik: die Entziehung der Fahrerlaubnis
 
 6
+
+7
+
+8
+9
+
+10
+
+4
 
 Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 4a der Publikationsverordnung vom 15. Juni 1998 (SR 170.512.1) angepasst. Die Anpassung wurde im
 ganzen Text vorgenommen.
@@ -179,27 +236,23 @@ Die örtlich zuständige deutsche Justizbehörde kann mit dem Programm "Elektron
 Orts- und Gerichtsdatei der Bundesrepublik Deutschland" ermittelt werden.
 Schweizerische Justizbehörden können die Diskette mit dem Programm beim Bundesamt
 für Justiz, Sektion Rechtshilfe, 3003 Bern beziehen.
+Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 4a der Publikationsverordnung vom 15. Juni 1998 (SR 170.512.1) angepasst.
+Fassung gemäss Art. 1 Ziff. 2 des Vertrages vom 8. Juli 1999, genehmigt durch die
+BVers am 26. Sept. 2000 und in Kraft seit 1. März 2002 (AS 2003 1022, 2002 2730
+Art. 1 Abs. 1 Bst. b; BBl 2000 862).
+Die örtlich zuständige deutsche Justizbehörde kann mit dem Programm "Elektronische
+Orts- und Gerichtsdatei der Bundesrepublik Deutschland" ermittelt werden.
+Schweizerische Justizbehörden können die Diskette mit dem Programm beim Bundesamt
+für Justiz, Sektion Rechtshilfe, 3003 Bern beziehen.
 
-3
+Vertrag mit der Bundesrepublik Deutschland
 
 0.351.913.61
 
-Rechtshilfe
-
-Rechtshilfeersuchen kann auf diesem Weg auch der Antrag gestellt werden, die Anwesenheit von Prozessbeteiligten bei der Vornahme der Rechtshilfehandlungen im
-ersuchten Staat zu gestatten.
-2 Ersuchen um Vornahme von Durchsuchungen oder Beschlagnahmen, um Herausgabe von Gegenständen, um Zuführung oder Durchbeförderung von Häftlingen sowie die Erledigungsakten werden durch das Bundesamt für Justiz7 einerseits und die
-Justizministerien der Länder (Landesjustizverwaltungen) der Bundesrepublik
-Deutschland andererseits übermittelt. In dringenden Fällen können Doppel der Ersuchen gleichzeitig auf dem in Absatz 1 vorgesehenen Weg übermittelt werden.
-3 Verwaltungsbehörden, die Zuwiderhandlungen zu verfolgen oder über den Entzug
-
-des Führerausweises* infolge einer Zuwiderhandlung gegen die Verkehrsvorschriften zu entscheiden haben, sind zur Stellung von Rechtshilfeersuchen berechtigt.
-Diese Ersuchen sind an die Strafverfolgungsbehörden des anderen Staates zu richten, in deren Amtsbezirk die Rechtshilfe geleistet werden soll.8
-* für die Bundesrepublik: die Entziehung der Fahrerlaubnis
 4 Ersuchen um Übermittlung von Auskünften oder Auszügen aus dem Strafregister
 
 zu strafrechtlichen Zwecken, einschliesslich der Löschung von Eintragungen im
-Strafregister, sind zu richten an das Bundesamt für Justiz9 einerseits und an die
+Strafregister, sind zu richten an das Bundesamt für Justiz11 einerseits und an die
 Strafregisterbehörden der Bundesrepublik Deutschland andererseits; in Angelegenheiten der Erteilung von Auskünften über Zuwiderhandlungen gegen die Verkehrsvorschriften wird der Schriftverkehr jedoch unmittelbar zwischen dem Bundesamt
 für Polizei in Bern und dem Kraftfahrt-Bundesamt der Bundesrepublik Deutschland
 in Flensburg geführt.
@@ -215,28 +268,7 @@ dem Bundesamt für Polizei und dem Bundeskriminalamt der Bundesrepublik
 Deutschland durchgeführt werden.
 * für die Bundesrepublik: Vernehmungen
 
-7
-
-8
-
-9
-
-4
-
-Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 4a der Publikationsverordnung vom 15. Juni 1998 (SR 170.512.1) angepasst. Die Anpassung wurde im
-ganzen Text vorgenommen.
-Die örtlich zuständige deutsche Justizbehörde kann mit dem Programm "Elektronische
-Orts- und Gerichtsdatei der Bundesrepublik Deutschland" ermittelt werden.
-Schweizerische Justizbehörden können die Diskette mit dem Programm beim Bundesamt
-für Justiz, Sektion Rechtshilfe, 3003 Bern beziehen.
-Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 4a der Publikationsverordnung vom 15. Juni 1998 (SR 170.512.1) angepasst. Die Anpassung wurde im
-ganzen Text vorgenommen.
-
-Vertrag mit der Bundesrepublik Deutschland
-
 Art. X
-
-0.351.913.61
 
 (Zu Art. 16 des Übereinkommens)
 
@@ -261,6 +293,18 @@ abgelehnt werden, die Tat sei im Ausland begangen worden.
 kehr begangenen Zuwiderhandlung ist auch dann zulässig, wenn diese nach dem
 Recht eines Staates oder beider Staaten als Übertretung oder Ordnungswidrigkeit zu
 würdigen ist. Dabei sind die am Tatort geltenden Verkehrsregeln zu berücksichtigen.
+
+11
+
+Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 4a der Publikationsverordnung vom 15. Juni 1998 (SR 170.512.1) angepasst. Die Anpassung wurde im
+ganzen Text vorgenommen.
+
+5
+
+0.351.913.61
+
+Rechtshilfe
+
 3 Der vom Verletzten bei einer zuständigen Behörde des ersuchenden Staates fristge-
 
 recht gestellte, nach dem Recht beider Staaten erforderliche Strafantrag ist auch im
@@ -284,23 +328,17 @@ in den Fällen des Absatzes 2 ausserdem eine Abschrift der am Tatort geltenden V
 5 Der ersuchende Staat wird so bald wie möglich von dem auf Grund des Ersuchens
 Veranlassten unterrichtet; zu gegebener Zeit wird ihm eine Ausfertigung oder eine
 als richtig bescheinigte Abschrift der abschliessenden Entscheidung übersandt. Die
-überlassenen Gegenstände und Akten werden nach Abschluss des Verfahrens kostenfrei zurückgegeben, sofern nicht darauf verzichtet wird.
+überlassenen Gegenstände und Akten werden nach Abschluss des Verfahrens
+kostenfrei zurückgegeben, sofern nicht darauf verzichtet wird.
 6 Wurde eine Strafverfolgung eingeleitet, so sehen die Behörden des ersuchenden
 
 Staates von weiteren Verfolgungs- oder Vollstreckungsmassnahmen gegen den Beschuldigten wegen derselben Tat ab,
 a)
 
 wenn das Verfahren von einem Gericht oder einer Strafverfolgungsbehörde
-aus materiellrechtlichen Gründen endgültig eingestellt worden ist, insbesondere wenn die Eröffnung des Hauptverfahrens abgelehnt oder der Beschul-
-
-5
-
-0.351.913.61
-
-Rechtshilfe
-
-digte ausser Verfolgung gesetzt worden und die Frist für die Einlegung eines
+aus materiellrechtlichen Gründen endgültig eingestellt worden ist, insbesondere wenn die Eröffnung des Hauptverfahrens abgelehnt oder der Beschuldigte ausser Verfolgung gesetzt worden und die Frist für die Einlegung eines
 Rechtsmittels abgelaufen ist;
+
 b)
 
 wenn er rechtskräftig freigesprochen worden ist;
@@ -319,13 +357,21 @@ der Sicherung und Besserung
 
 7 Sie können jedoch die Verfolgung oder die Vollstreckung fortsetzen oder wieder-
 
-aufnehmen, wenn sie aus nachträglich bekannt gewordenen Gründen vor Erlass einer gerichtlichen Strafverfügung oder eines gerichtlichen Strafbefehls, vor Beginn
+aufnehmen, wenn sie aus nachträglich bekannt gewordenen Gründen vor Erlass
+einer gerichtlichen Strafverfügung oder eines gerichtlichen Strafbefehls, vor Beginn
 der erstinstanzlichen Hauptverhandlung oder vor Erlass einer Verwaltungsverfügung
 des ersuchten Staates das Ersuchen zurückgenommen haben.
 8 Die aus der Anwendung dieses Artikels entstehenden Kosten werden nicht erstattet.
+
+6
+
+Vertrag mit der Bundesrepublik Deutschland
+
+0.351.913.61
+
 9 Dieser Artikel findet auch auf Verfahren nach Artikel 6 Ziffer 2 des Europäischen
 
-Auslieferungsübereinkommens vom 13. Dezember 195710 Anwendung.
+Auslieferungsübereinkommens vom 13. Dezember 195712 Anwendung.
 Art. XIII
 
 (Zu Art. 22 des Übereinkommens)
@@ -351,16 +397,6 @@ schriftlich mitteilt, sie stimme einer weiteren Erstreckung** nicht zu.
 * für die Bundesrepublik: verlängert
 ** für die Bundesrepublik: Verlängerung
 
-10
-
-6
-
-SR 0.353.1
-
-0.351.913.61
-
-Vertrag mit der Bundesrepublik Deutschland
-
 Art. XV
 Dieser Vertrag gilt auch für das Land Berlin, sofern nicht die Regierung der Bundesrepublik Deutschland gegenüber dem Schweizerischen Bundesrat innerhalb von drei
 Monaten nach Inkrafttreten des Vertrages eine gegenteilige Erklärung abgibt.
@@ -378,6 +414,17 @@ andernfalls zugleich mit diesem Übereinkommen.
 nach der Kündigung ausser Kraft. Er tritt auch ohne besondere Kündigung in dem
 Zeitpunkt ausser Kraft, in dem das Europäische Übereinkommen über die Rechtshilfe in Strafsachen zwischen den Parteien des vorliegenden Vertrages unwirksam
 wird.
+
+12
+
+SR 0.353.1
+
+7
+
+0.351.913.61
+
+Rechtshilfe
+
 Zu Urkund dessen haben die Bevollmächtigten diesen Vertrag unterschrieben und
 mit ihren Siegeln versehen.
 Geschehen zu Bonn, am 13. November 1969, in zwei Urschriften in deutscher
@@ -394,11 +441,11 @@ Hans Lacher
 Duckwitz
 H. Maassen
 
-7
+8
+
+Vertrag mit der Bundesrepublik Deutschland
 
 0.351.913.61
-
-Rechtshilfe
 
 Bemerkungen
 Anlässlich der Verhandlungen vom 20. Februar bis 2. März 1967 in Bern über den
@@ -431,9 +478,6 @@ Die Delegationen sind übereinstimmend davon ausgegangen, dass Artikel 2 des
 b des Übereinkommens nach Möglichkeit die Rechtshilfe unter Bedingungen oder
 Auflagen zu leisten anstatt das Ersuchen abzulehnen, wenn dadurch die Beeinträchtigung der Interessen des ersuchten Staates vermieden werden kann.
 Zu Artikel II dieses Vertrages
-
-8
-
 a)
 
 Nach der Rechtsprechung des Schweizerischen Bundesgerichts ist ein Beschluss über die Beschlagnahme eines nicht in der Schweiz befindlichen Gegenstandes nichtig. Die in Absatz 1 getroffene Regelung soll dem Rechnung
@@ -450,9 +494,11 @@ c)
 
 Für Ersuchen nach Absatz 5 bleibt die Strafverfolgungsbehörde zuständig.
 
-Vertrag mit der Bundesrepublik Deutschland
+9
 
 0.351.913.61
+
+Rechtshilfe
 
 Zu Artikel III dieses Vertrages
 a)
@@ -466,7 +512,8 @@ Fragen anzuregen.
 b)
 
 Artikel III ist erforderlich, weil in der Schweiz das Recht einzelner Kantone
-die Anwesenheit von Prozessbeteiligten bei Untersuchungshandlungen in ihren Strafverfahren nicht zulässt.
+die Anwesenheit von Prozessbeteiligten bei Untersuchungshandlungen in
+ihren Strafverfahren nicht zulässt.
 
 c)
 
@@ -500,17 +547,17 @@ vom 13. Oktober 1970 gegenstandslos geworden, wonach Artikel 16 Absatz 2
 des Grundgesetzes der Bundesrepublik Deutschland der Rückführung nicht
 entgegensteht.
 
-9
+10
+
+Vertrag mit der Bundesrepublik Deutschland
 
 0.351.913.61
-
-Rechtshilfe
 
 Zu Artikel VIII dieses Vertrages
 a)
 
 Jeder der beiden Staaten wird dem andern ein Verzeichnis seiner nach Artikel VIII des Zusatzvertrages zum unmittelbaren Schriftverkehr berechtigten
-Justiz- und Verwaltungsbehörden übermitteln.11
+Justiz- und Verwaltungsbehörden übermitteln.13
 
 b)
 
@@ -545,9 +592,7 @@ Es ist Sache des ersuchenden Staates, sich über den Ersatz der Kosten für die 
 Zu Artikel XII dieses Vertrages
 a)
 
-11
-
-10
+13
 
 Zu Absatz 2
 Eine erneute Prüfung der Frage, ob die Übernahme der Verfolgung von Zuwiderhandlungen im Strassenverkehr in diesem Vertrage geregelt werden
@@ -559,12 +604,15 @@ Die örtlich zuständige deutsche Justizbehörde wird heute mit dem Programm
 Schweizerische Justizbehörden können die Diskette mit dem Programm beim Bundesamt
 für Justiz, Sektion Rechtshilfe, 3003 Bern beziehen.
 
-Vertrag mit der Bundesrepublik Deutschland
+11
 
 0.351.913.61
 
+Rechtshilfe
+
 als deren Zahl ständig steigt. Die Regelung in Absatz 2 dürfte es auch als
-weitgehend unnötig erscheinen lassen, von dem betroffenen Fahrer eine Sicherheitsleistung für eine etwaige Geldstrafe und die Verfahrenskosten zu
+weitgehend unnötig erscheinen lassen, von dem betroffenen Fahrer eine
+Sicherheitsleistung für eine etwaige Geldstrafe und die Verfahrenskosten zu
 fordern oder zu diesem Zweck das Fahrzeug zu beschlagnahmen. Diese Regelung stellt eine Anordnung im Sinne von Paragraph 6 des deutschen Strafgesetzbuches dar.
 b)
 
@@ -611,11 +659,11 @@ Zu Artikel 19 des Übereinkommens
 Es wird als selbstverständlich angesehen, dass auch die teilweise Ablehnung eines
 Ersuchens begründet werden muss.
 
-11
+12
 
 0.351.913.61
 
-Rechtshilfe
+Vertrag mit der Bundesrepublik Deutschland
 
 Zu Artikel XIII Absatz 2 dieses Vertrages
 Betrifft das strafgerichtliche Erkenntnis mehrere Verurteilte, so kann der ersuchte
@@ -632,30 +680,30 @@ O. Schürch
 
 D. Grützner
 
-12
-
-Vertrag mit der Bundesrepublik Deutschland
-
-0.351.913.61
-
-Verzeichnis
-der Justizbehörden der Bundesrepublik Deutschland,
-die berechtigt sind, in Strafsachen und Zivilsachen unmittelbar
-mit den Justizbehörden der Schweiz zu verkehren12
-
-12
-
-Siehe Fussn. zu Art. VIII Abs. 1 erster Satz.
-
 13
 
 0.351.913.61
 
 Rechtshilfe
 
-Verzeichnis der schweizerischen Behörden, denen der direkte
-Verkehr in Rechtshilfesachen mit ausländischen Amtsstellen
-gestattet ist (Alphabetisch geordnet)13
+Verzeichnis
+der Justizbehörden der Bundesrepublik Deutschland,
+die berechtigt sind, in Strafsachen und Zivilsachen unmittelbar mit den
+Justizbehörden der Schweiz zu verkehren14
+
+14
+
+14
+
+Siehe Fussn. zu Art. VIII Abs. 1 erster Satz.
+
+Vertrag mit der Bundesrepublik Deutschland
+
+0.351.913.61
+
+Verzeichnis der schweizerischen Behörden, denen der direkte Verkehr
+in Rechtshilfesachen mit ausländischen Amtsstellen gestattet ist
+(Alphabetisch geordnet)15
 Legende
 A.
 B.
@@ -723,15 +771,15 @@ Oberzolldirektion (OZD), 3003 Bern
 Bundesamt für Veterinärwesen (BVET), 3003 Bern
 Bundesamt für Gesundheit (BAG), 3003 Bern
 
-13
+15
 
 AS 2001 2611
 
-14
+15
 
 0.351.913.61
 
-Vertrag mit der Bundesrepublik Deutschland
+Rechtshilfe
 
 B. Kantonale Behörden/Autorités cantonales/Autorità cantonali
 Aargau/Argovie/Argovia
@@ -797,6 +845,7 @@ IV. –
 Konkursämter*
 
 –
+16
 
 Aarau
 Kulm
@@ -816,11 +865,9 @@ in Oberentfelden
 in Baden
 in Brugg
 
-15
-
 0.351.913.61
 
-Rechtshilfe
+Vertrag mit der Bundesrepublik Deutschland
 
 Appenzell A. Rh./Appenzell Rhodes-Extérieures/Appenzello Esterno
 I.
@@ -910,22 +957,19 @@ Kantonales Untersuchungsrichteramt, in Appenzell
 Jugendsekretariat, in Appenzell
 Jugendsekretariat, in Oberegg
 
-IV. –
-
-Konkursämter, in*
-
-16
-
-Appenzell
+17
 
 0.351.913.61
 
-Vertrag mit der Bundesrepublik Deutschland
-
+IV. –
 –
 
+Konkursämter, in*
 Betreibungsämter, in*
 
+Rechtshilfe
+
+Appenzell
 Oberegg
 Appenzell
 Oberegg
@@ -1012,11 +1056,11 @@ IV. –
 
 Betreibungs- und Konkursamt Basel-Stadt, in Basel*
 
-17
+18
 
 0.351.913.61
 
-Rechtshilfe
+Vertrag mit der Bundesrepublik Deutschland
 
 Bern/Berne/Berna
 Ia.
@@ -1050,8 +1094,6 @@ IIa. –
 –
 –
 IIb. –
-
-18
 
 Obergericht, in Bern*/Cour suprême, à Berne*
 Appellationshof, in Bern*/Cour d’appel, à Berne*
@@ -1110,10 +1152,9 @@ Burg-dorf
 VI Signau Trachselwald,
 in Langnau i.E.
 VII Konolfingen, in Schlosswil
+19
 
 0.351.913.61
-
-Vertrag mit der Bundesrepublik Deutschland
 
 –
 
@@ -1124,6 +1165,8 @@ III. –
 –
 
 IV. –
+
+Rechtshilfe
 
 VIII Bern-Laupen, in Bern
 IX Schwarzenburg-Seftigen, in Belp
@@ -1182,6 +1225,8 @@ faillites*
 –
 –
 
+20
+
 Berner Jura-Seeland, in Biel/
 Jura bernois-Seeland, à Bienne
 Emmental-Oberaargau, in
@@ -1189,11 +1234,9 @@ Burgdorf
 Bern-Mittelland, in Bern
 Berner Oberland, in Interlaken
 
-19
-
 0.351.913.61
 
-Rechtshilfe
+Vertrag mit der Bundesrepublik Deutschland
 
 Freiburg/Fribourg/Friburgo
 Ia.
@@ -1217,19 +1260,19 @@ IIb. –
 Tribunaux d’arrondissement*/
 Bezirksgerichte*
 
-à Estavayer-le-Lac
 de la Broye
-à Romont
+à Estavayer-le-Lac
 de la Glâne
-à Bulle
+à Romont
 de la Gruyère
-du Lac/des Seeà Morat/in Murten
-bezirks
-à Fribourg
+à Bulle
+du Lac/des Seebezirks
+à Morat/in Murten
 de la Sarine
+à Fribourg
 de la Singine/des
-à Tavel/in Tafers
 Sensebezirks
+à Tavel/in Tafers
 à Châtel-Saint-Denis
 de la Veveyse
 
@@ -1243,13 +1286,13 @@ de la Glâne
 à Romont
 de la Gruyère
 à Bulle
-du Lac/des Seeà Morat/in Murten
-bezirks
-à Fribourg
+du Lac/des Seebezirks
+à Morat/in Murten
 de la Sarine
+à Fribourg
 de la Singine/des
-à Tavel/in Tafers
 Sensebezirks
+à Tavel/in Tafers
 à Châtel-Saint-Denis
 de la Veveyse
 
@@ -1266,13 +1309,13 @@ de la Glâne
 de la Gruyère
 à Bulle
 du Lac/des
-à Morat/in Murten
 Seebezirks
-à Fribourg
+à Morat/in Murten
 de la Sarine
+à Fribourg
 de la Singine/des
-à Tavel/in Tafers
 Sensebezirks
+à Tavel/in Tafers
 à Châtel-Saint-Denis
 de la Veveyse
 Office des faillites, à Fribourg*/Konkursamt, in Freiburg*
@@ -1286,27 +1329,27 @@ Ia.
 IIa. –
 –
 –
-20
 
 Cour de justice, à Genève*
 Cour de cassation, à Genève*
 Procureur général, à Genève*
 Autorité de surveillance en matière de poursuites pour dettes et faillites, à Genève*
 Tribunal de première instance, à Genève*
+21
 
 0.351.913.61
 
-Vertrag mit der Bundesrepublik Deutschland
+–
+–
+–
+–
+–
+–
+–
+–
+–
 
-–
-–
-–
-–
-–
-–
-–
-–
-–
+Rechtshilfe
 
 Cour d’assises, à Genève
 Cour correctionnelle, à Genève
@@ -1409,20 +1452,19 @@ Ilanz
 in Chur
 in Davos Platz
 in Ilanz
-21
+
+22
 
 0.351.913.61
+
+Vertrag mit der Bundesrepublik Deutschland
 
 –
 
 IV. –
 –
 
-22
-
 Kreisämter
-
-Rechtshilfe
 
 Samedan
 Thusis
@@ -1467,9 +1509,6 @@ Sur Tasna
 Thusis
 Trins
 
-Ein Konkursamt pro Bezirk*
-Betreibungsämter (in allen Kreisen)*
-
 in Samedan
 in Thusis
 in Tiefencastel
@@ -1512,9 +1551,14 @@ in Susch
 in Thusis
 in Trin
 
+Ein Konkursamt pro Bezirk*
+Betreibungsämter (in allen Kreisen)*
+
+23
+
 0.351.913.61
 
-Vertrag mit der Bundesrepublik Deutschland
+Rechtshilfe
 
 Jura/Jura/Giura
 Ia.
@@ -1606,6 +1650,8 @@ IIb. –
 
 Amtsgerichte*
 
+24
+
 Entlebuch
 Hochdorf
 Luzern-Land
@@ -1616,9 +1662,9 @@ Willisau
 in Kriens
 in Luzern
 
-23
-
 0.351.913.61
+
+Vertrag mit der Bundesrepublik Deutschland
 
 –
 
@@ -1633,8 +1679,6 @@ Jugendgerichte
 Amtsstatthalterämter
 
 Konkursämter*
-
-Rechtshilfe
 
 Entlebuch
 Hochdorf
@@ -1687,8 +1731,6 @@ IIb. –
 
 Tribunaux de district, à*
 
-24
-
 –
 
 Tribunaux correctionnels, à
@@ -1716,9 +1758,9 @@ Le Locle
 Môtiers (Val-de-Travers)
 Neuchâtel
 
-0.351.913.61
+25
 
-Vertrag mit der Bundesrepublik Deutschland
+0.351.913.61
 
 III. –
 
@@ -1728,6 +1770,8 @@ Neuchâtel
 IV. –
 
 Service des poursuites et des faillites, à Neuchâtel*
+
+Rechtshilfe
 
 Nidwalden/Nidwald/Nidvaldo
 Ia.
@@ -1795,7 +1839,8 @@ IIa. –
 –
 
 –
-IIb. –
+
+26
 
 Kantonsgericht, in St. Gallen*
 Kassationsgericht, in St. Gallen*
@@ -1811,18 +1856,16 @@ Altstätten
 Uznach
 Gossau
 Aufsichtsbehörde für Schuldbetreibung und Konkurs, in St. Gallen*
-Bezirksgerichte*
-
-Alttoggenburg
-
-in Wil
-
-25
 
 0.351.913.61
 
-Rechtshilfe
+Vertrag mit der Bundesrepublik Deutschland
 
+IIb. –
+
+Bezirksgerichte*
+
+Alttoggenburg in Wil
 Gaster
 in Uznach
 Gossau
@@ -1846,6 +1889,7 @@ Werdenberg
 in Mels
 Wil
 in Wil
+
 IV. –
 –
 
@@ -1921,20 +1965,20 @@ Militär- und Polizeidepartement, in Schwyz
 IIa. –
 –
 –
-–
-26
 
 Verhöramt, in Schwyz
 kantonales Strafgericht, in Schwyz
 kantonales Jugendgericht, in Schwyz
-Kantonsgericht, in Schwyz*
+27
 
 0.351.913.61
 
-Vertrag mit der Bundesrepublik Deutschland
-
+–
 –
 
+Rechtshilfe
+
+Kantonsgericht, in Schwyz*
 Staatsanwaltschaft, in Schwyz
 
 IIb. –
@@ -1984,6 +2028,8 @@ IV. –
 
 –
 
+28
+
 Konkursämter*
 
 Betreibungsämter*
@@ -2022,7 +2068,6 @@ Oberiberg
 Reichenburg
 Riemstalden
 Rothenthurm
-Sattel
 
 in Schwyz
 in Goldau
@@ -2040,14 +2085,12 @@ in Brunnen
 in Unteriberg
 in Brunnen
 in Schwyz
-in Schwyz
-
-27
 
 0.351.913.61
 
-Rechtshilfe
+Vertrag mit der Bundesrepublik Deutschland
 
+Sattel
 Schübelbach
 Schwyz
 Steinen
@@ -2058,6 +2101,7 @@ Vorderthal
 Wangen
 Wollerau
 
+in Schwyz
 in Schwyz
 in Arth
 
@@ -2126,8 +2170,6 @@ Konkursämter*
 
 –
 
-28
-
 Betreibungsämter*
 
 Solothurn
@@ -2135,19 +2177,19 @@ Olten
 Dornach
 BucheggbergWasseramt
 Dorneck
-Grenchen-
 
 in Solothurn
 in Olten
 in Dornach
 in Solothurn
 in Dornach
+29
 
 0.351.913.61
 
-Vertrag mit der Bundesrepublik Deutschland
+Rechtshilfe
 
-Bettlach
+GrenchenBettlach
 Lebern
 Olten-Gösgen
 Solothurn
@@ -2232,17 +2274,19 @@ Ia.
 
 IIa. –
 –
-–
+30
 
 Obergericht, in Frauenfeld*
 Staatsanwaltschaft, in Frauenfeld
 Jugendanwaltschaft, in Frauenfeld
-Kantonales Untersuchungsrichteramt, in Frauenfeld
-29
 
 0.351.913.61
 
-Rechtshilfe
+Vertrag mit der Bundesrepublik Deutschland
+
+–
+
+Kantonales Untersuchungsrichteramt, in Frauenfeld
 
 IIb. –
 
@@ -2312,18 +2356,18 @@ Thundorf
 Tobel
 in Oberneunforn
 Uesslingen
-in Dozwil
-Uttwil
 
-30
+31
 
 0.351.913.61
 
-Vertrag mit der Bundesrepublik Deutschland
+Rechtshilfe
 
+Uttwil
 Weinfelden
 Zihlschlacht
 
+in Dozwil
 in Amriswil
 
 Uri/Uri/Uri
@@ -2384,23 +2428,18 @@ IIa. –
 –
 –
 –
-–
+
+32
 
 Tribunal cantonal, à Lausanne*
 Procureur général du canton de Vaud, à Lausanne
 Juge d’instruction cantonal, à Lausanne
 Tribunal des mineurs, à Lausanne
 Tribunal des baux, à Lausanne*
-Autorités inférieures de surveilLausanne
-lance en matière de LP sont les
-Nyon
-présidents des tribunaux
-Vevey
-d’arrondissement, à*
-Yverdon
-31
 
-0.351.913.61
+Vertrag mit der Bundesrepublik Deutschland
+
+–
 
 –
 IIb. –
@@ -2417,12 +2456,15 @@ III. –
 
 –
 
-IV. –
+0.351.913.61
 
-32
-
-Rechtshilfe
-
+Autorités inférieures de surveilLausanne
+lance en matière de LP sont les
+Nyon
+présidents des tribunaux
+Vevey
+d’arrondissement, à*
+Yverdon
 Autorité supérieure de surveillance en matière de LP est une section du
 Tribunal cantonal, à Lausanne*
 Tribunal d’arrondissement de l’Est Aigle
@@ -2482,17 +2524,20 @@ Moudon
 Orbe
 Payerne
 Yverdon
+33
+
+0.351.913.61
+
+IV. –
+
 Offices des poursuites et
 des faillites, à*
+
+Rechtshilfe
 
 Aigle
 Château-d’Oex
 Cossonay
-
-0.351.913.61
-
-Vertrag mit der Bundesrepublik Deutschland
-
 Cully (Lavaux)
 Echallens
 Grandson
@@ -2536,6 +2581,9 @@ Bezirksgerichte in*
 –
 
 –
+III. –
+
+34
 
 Brig
 Leuk-Stadt
@@ -2556,14 +2604,19 @@ Sierre
 Sion
 Visp
 Tribunal des mineurs, à Sion/Jugendgericht, in Sitten
-
-III. –
-
 Tribunaux d’instruction pénale/Untersuchungsrichterämter
 
 Oberwallis
 Valais central
 Bas-Valais
+
+in Visp
+à Sion
+à St-Maurice
+
+0.351.913.61
+
+Vertrag mit der Bundesrepublik Deutschland
 
 IV. –
 
@@ -2576,17 +2629,6 @@ Brig
 Conthey
 Entremont
 Goms
-
-in Visp
-à Sion
-à St-Maurice
-
-33
-
-0.351.913.61
-
-Rechtshilfe
-
 Hérens
 Leuk
 Martigny
@@ -2647,8 +2689,6 @@ IIa. –
 –
 IIb. –
 
-34
-
 Kassationsgericht, in Zürich*
 Obergericht, in Zürich*
 Handelsgericht, in Zürich*
@@ -2663,20 +2703,24 @@ Bezirksgerichte, in*
 Affoltern a. A.
 Andelfingen
 Bülach
-Dielsdorf
-Hinwil
-Horgen
+
+35
 
 0.351.913.61
 
-Vertrag mit der Bundesrepublik Deutschland
+Rechtshilfe
 
+Dielsdorf
+Hinwil
+Horgen
 Meilen
 Pfäffikon (ZH)
 Uster
 Winterthur
 Zürich
 III. –
+
+36
 
 Bezirksanwaltschaften, in
 
@@ -2735,7 +2779,13 @@ in Winterthur
 Zürich
 in Zürich
 
+0.351.913.61
+
+Vertrag mit der Bundesrepublik Deutschland
+
 IV. –
+
+–
 
 Konkursämter, in*
 
@@ -2744,13 +2794,6 @@ Andelfingen
 Bassersdorf
 Bauma
 Bülach
-
-35
-
-0.351.913.61
-
-Rechtshilfe
-
 Dielsdorf
 Dietikon
 Dübendorf
@@ -2777,9 +2820,14 @@ Wald
 Wetzikon
 Winterthur
 Zürich
-–
-
-36
 
 Betreibungsämter (in allen
 Gemeinden)*
+
+37
+
+0.351.913.61
+
+38
+
+Rechtshilfe

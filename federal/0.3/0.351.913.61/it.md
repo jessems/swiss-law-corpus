@@ -4,8 +4,8 @@ sr: "0.351.913.61"
 eli: "https://fedlex.data.admin.ch/eli/cc/1977/97_97_97"
 title: "Accordo del 13 novembre 1969 tra la Confederazione Svizzera e la Repubblica federale di Germania che completa la Convenzione europea di assistenza giudiziaria in materia penale del 20 aprile 1959 e ne agevola l'applicazione (con Osservazione e Elenco)"
 lang: "it"
-version: "2001-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/97_97_97/20010901/it/pdf-a/fedlex-data-admin-ch-eli-cc-1977-97_97_97-20010901-it-pdf-a.pdf"
+version: "2002-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/97_97_97/20020301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1977-97_97_97-20020301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -25,7 +25,7 @@ Approvato dall’Assemblea federale l’11 marzo 19712
 Istrumenti di ratificazione scambiati il 22 marzo 1976
 Entrato in vigore il 1° gennaio 1977
 
-(Stato 13 novembre 2001)
+(Stato 13 maggio 2003)
 
 Il Consiglio federale svizzero
 e
@@ -51,7 +51,8 @@ in uno dei due Stati appellarsi a un tribunale parimente competente in materia p
 
 b)
 
-nei procedimenti circa eventuali pretese di risarcimento per carcerazione ingiustificata;
+nei procedimenti circa eventuali pretese di risarcimento per carcerazione
+ingiustificata;
 
 c)
 
@@ -59,7 +60,7 @@ in materia di grazia.
 
 RU 1977 97; FF 1970 II 197
 1
-Il testo originale è pubblicato sotto lo stesso numero nell’ediz. ted. della presente
+Il testo originale tedesco è pubblicato sotto lo stesso numero nell’ediz. ted. della presente
 Raccolta.
 2
 Cpv. 1 n. 2 del DF dell’11 mar. 1971 (RU 1977 85).
@@ -104,43 +105,76 @@ dell’esecuzione della pena.
 veicoli a motore, gli atti e le decisioni della giurisdizione penale sono messi a disposizione di detta autorità, in quanto possano essere importanti per la pronuncia della
 decisione.
 7 All’atto della consegna degli oggetti, lo Stato richiesto, ove abbia rinunciato alla
-loro restituzione, non può far valere un diritto di pegno doganale od un’altra garanzia reale a tenore delle prescrizioni del diritto doganale o fiscale, salvo che il proprietario degli oggetti, leso dal reato, sia lui stesso tenuto al pagamento di siffatto
+loro restituzione, non può far valere un diritto di pegno doganale od un’altra garanzia reale a tenore delle prescrizioni del diritto doganale o fiscale, salvo che il
+proprietario degli oggetti, leso dal reato, sia lui stesso tenuto al pagamento di siffatto
 tributo.
 8 Oggetti, documenti o atti la cui consegna è stata autorizzata, sono, sempreché nella
 
-fattispecie non sia stata concordata altra cosa, inviati per posta o consegnati al confine.
+fattispecie non sia stata concordata altra cosa, inviati per posta o consegnati al
+confine.
 Art. III
 
 (Ad articolo 4 della Convenzione)
 
-Le persone che concorrono al procedimento sono autorizzate ad assistere all’esecuzione degli atti d’assistenza giudiziaria nel territorio dello Stato richiesto, anche se
-la legge di quest’ultimo non prevede la loro presenza all’esecuzione di atti istruttori,
-purché ciò sia ammissibile secondo le prescrizioni di diritto interno dello Stato richiedente.
+Le persone che concorrono al procedimento sono autorizzate ad assistere
+all’esecuzione degli atti d’assistenza giudiziaria nel territorio dello Stato richiesto,
+anche se la legge di quest’ultimo non prevede la loro presenza all’esecuzione di atti
+istruttori, purché ciò sia ammissibile secondo le prescrizioni di diritto interno dello
+Stato richiedente.
 
 2
 
 Acc. con la Repubblica federale di Germania
 
-Art. IV
+Art. IIIA5
 
 0.351.913.61
 
+(Ad articolo 7 della Convenzione)
+
+a)
+
+Gli uffici competenti di uno Stato contraente possono inviare, nell’ambito
+del perseguimento di reati e di violazioni dell’ordine pubblico, per i quali
+nell’altro Stato è accordata l’assistenza giudiziaria, atti giudiziari e altri
+documenti amministrativi direttamente per via postale alle persone che si
+trovano sul territorio dell’altro Stato contraente. Gli Stati contraenti si scambiano un elenco degli atti amministrativi che possono essere trasmessi in tal
+modo.
+
+b)
+
+I documenti o perlomeno i passaggi essenziali sono redatti nella lingua
+ufficiale parlata nel luogo di consegna del destinatario o nella lingua ufficiale degli Stati contraenti parlata dal destinatario oppure sono tradotti in
+una di queste lingue.
+
+c)
+
+Gli articoli 8, 9 e 12 della Convenzione si applicano anche in caso di
+citazione a comparire trasmessa per posta.
+
+Art. IV
+
 (Ad articolo 10 della Convenzione)
 
-L’articolo 10 Paragrafo 3 della Convenzione è applicabile ai casi di citazione di testimoni o di periti, anche se non sono presenti le condizioni dell’articolo 10 paragrafo 1 della Convenzione.
+L’articolo 10 Paragrafo 3 della Convenzione è applicabile ai casi di citazione di
+testimoni o di periti, anche se non sono presenti le condizioni dell’articolo 10 paragrafo 1 della Convenzione.
 Art. V
 
 (Ad articolo 11 della Convenzione)
 
-Lo Stato richiesto, se permette a una persona detenuta nel territorio dello Stato richiedente di assistere all’esecuzione di una commissione rogatoria, deve tenere in
-stato di detenzione la persona trasferita, per tutta la durata del soggiorno sul suo territorio, e, eseguito l’atto di assistenza giudiziaria, rimandarla senza indugio allo
+Lo Stato richiesto, se permette a una persona detenuta nel territorio dello Stato
+richiedente di assistere all’esecuzione di una commissione rogatoria, deve tenere in
+stato di detenzione la persona trasferita, per tutta la durata del soggiorno sul suo
+territorio, e, eseguito l’atto di assistenza giudiziaria, rimandarla senza indugio allo
 Stato richiedente, in quanto questi non ne richieda la liberazione. Dicasi del pari per
 il transito di una persona detenuta, attraverso il territorio di uno dei due Stati.
 Art. VI
 
 (Ad articolo 12 della Convenzione)
 
-La persona detenuta, autorizzata ad assistere all’esecuzione di una commissione rogatoria nel territorio dello Stato richiesto, non può, durante il soggiorno in detto territorio, essere ivi perseguita per un atto commesso prima del suo trasferimento.
+La persona detenuta, autorizzata ad assistere all’esecuzione di una commissione
+rogatoria nel territorio dello Stato richiesto, non può, durante il soggiorno in detto
+territorio, essere ivi perseguita per un atto commesso prima del suo trasferimento.
 Art. VII
 
 (Ad articolo 14 della Convenzione)
@@ -148,11 +182,24 @@ Art. VII
 1 Le domande fatte per mezzo del telefono o del telegrafo esigono una conferma
 
 scritta.
+
+5
+
+Introdotto dall’art. 1 n. 1 dell’Acc. dell’8 lug. 1999, approvato dall’AF il 26 set. 2000 ed
+in vigore dal 1° mar. 2002 (RU 2003 1022, 2002 2730 art. 1 cpv. 1 lett. b; FF 2000 763).
+
+3
+
+0.351.913.61
+
+Assistenza giudiziaria
+
 2 Se, in casi urgenti, le domande d’assistenza sono presentate, per incarico di
-un’autorità giudiziaria, dall’Ufficio federale di polizia5 o dal «Bundeskriminalamt»
+un’autorità giudiziaria, dall’Ufficio federale di polizia6 o dal «Bundeskriminalamt»
 della Repubblica federale di Germania, deve essere pure indicato l’incarico ricevuto
 dall’autorità giudiziaria, incluso il riferimento all’inserto.
-3 Le domande di notificazione devono pure designare, oltre alle indicazioni sull’oggetto e sul motivo della domanda, la natura del documento da notificare come
+3 Le domande di notificazione devono pure designare, oltre alle indicazioni
+sull’oggetto e sul motivo della domanda, la natura del documento da notificare come
 anche la posizione del destinatario nel procedimento.
 
 Art. VIII
@@ -161,41 +208,61 @@ Art. VIII
 
 1 Salvo disposizione contraria del presente Accordo, le autorità giudiziarie dei due
 
-Stati possono corrispondere direttamente fra loro.6 In connessione con una commissione rogatoria è parimente possibile, per la stessa via, richiedere, per le persone che
+Stati possono corrispondere direttamente fra loro.7 In connessione con una commissione rogatoria è parimente possibile, per la stessa via, richiedere, per le persone che
 concorrono al procedimento, l’autorizzazione di assistere all’esecuzione degli atti di
 assistenza giudiziaria nel territorio dello Stato richiesto.
+2 Le domande intese al trasferimento o al transito di persone detenute sono trasmesse, da un lato, dai ministri di giustizia dei «Laender» («Landesjustizverwaltungen»)
+della Repubblica federale di Germania, dall’altro, dall’Ufficio federale di giustizia8
+della Confederazione Svizzera. In casi urgenti può essere contemporaneamente
+trasmesso un duplicato della domanda per la via prevista nel paragrafo 1.9
+3 Le autorità amministrative preposte al perseguimento delle contravvenzioni o competenti a decidere la revoca della licenza di condurre per effetto di una violazione
+delle prescrizioni sulla circolazione stradale sono autorizzate ad avanzare domande
+d’assistenza giudiziaria. Siffatte domande vanno indirizzate alle autorità dell’altro
+Stato, preposte al perseguimento penale, nella cui giurisdizione l’assistenza giudiziaria deve essere prestata.10
+4 Le domande intese alla trasmissione di informazioni o di estratti del casellario
 
-5
-
+giudiziale per scopi penali, inclusa la cancellazione di iscrizioni nello stesso, vanno
+trasmesse, da un lato, all’Ufficio federale di giustizia11, dall’altro, ai servizi del casellario giudiziale della Repubblica federale di Germania; tuttavia, l’Ufficio federale
 6
+
+7
+
+8
+9
+
+10
+
+11
+
+4
 
 La designazione dell’unità amministrativa è stata adattata giusta l’art. 4a dell’O del
 15 giu. 1998 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta modificazione è stato
 tenuto conto in tutto il presente testo.
-L'autorità giudiziaria tedesca territorialmente competente può essere ricercata con il programma "Banca dati elettronica delle località e dei tribunali della Repubblica federale tedesca". Le autorità giudiziarie svizzere possono ottenere il dischetto con il programma
-presso l'Ufficio federale di giustizia, Sezione assistenza giudiziaria, 3003 Berna.
+L’autorità giudiziaria tedesca territorialmente competente può essere ricercata con il
+programma "Banca dati elettronica delle località e dei tribunali della Repubblica federale
+tedesca". Le autorità giudiziarie svizzere possono ottenere il dischetto con il programma
+presso l’Ufficio federale di giustizia, Sezione assistenza giudiziaria, 3003 Berna.
+La designazione dell’unità amministrativa è stata adattata giusta l’art. 4a dell’O del
+15 giu. 1998 sulle pubblicazioni ufficiali (RS 170.512.1).
+Nuovo testo giusta l’art. 1 n. 1 dell’Acc. dell’8 lug. 1999, approvato dall’AF il
+26 set. 2000 ed in vigore dal 1° mar. 2002 (RU 2003 1022, 2002 2730 art. 1 cpv. 1
+lett. b; FF 2000 763).
+L’autorità giudiziaria tedesca territorialmente competente può essere ricercata con il
+programma "Banca dati elettronica delle località e dei tribunali della Repubblica federale
+tedesca". Le autorità giudiziarie svizzere possono ottenere il dischetto con il programma
+presso l’Ufficio federale di giustizia, Sezione assistenza giudiziaria, 3003 Berna.
+La designazione dell’unità amministrativa è stata adattata giusta l’art. 4a dell’O del
+15 giu. 1998 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta modificazione è stato
+tenuto conto in tutto il presente testo.
 
-3
+Acc. con la Repubblica federale di Germania
 
 0.351.913.61
 
-Assistenza giudiziaria
-
-2 Le domande intese all’esecuzione di perquisizioni o di sequestri, alla consegna
-
-d’oggetti o al trasferimento o al transito di persone detenute, come anche gli atti relativi all’esecuzione sono trasmessi, da un lato, dall’Ufficio federale di giustizia7,
-dall’altro, dai ministri di giustizia dei «Länder» («Landesjustizverwaltungen») della
-Repubblica federale di Germania. In casi urgenti può essere contemporaneamente
-trasmesso un duplicato della domanda per la via prevista al capoverso 1.
-3 Le autorità amministrative preposte al perseguimento delle contravvenzioni o competenti a decidere la revoca della licenza di condurre per effetto di una violazione
-delle prescrizioni sulla circolazione stradale sono autorizzate ad avanzare domande
-d’assistenza giudiziaria. Siffatte domande vanno indirizzate alle autorità dell’altro
-Stato, preposte al perseguimento penale, nella cui giurisdizione l’assistenza giudiziaria deve essere prestata. 8
-4 Le domande intese alla trasmissione di informazioni o di estratti del casellario giu-
-
-diziale per scopi penali, inclusa la cancellazione di iscrizioni nello stesso, vanno trasmesse, da un lato, all’Ufficio federale di giustizia9, dall’altro, ai servizi del casellario giudiziale della Repubblica federale di Germania; tuttavia, l’Ufficio federale di
-polizia, a Berna, ed il «Kraftfahrt-Bundesamt» della Repubblica federale di Germania, a Flensburg, corrispondono direttamente per lo scambio di informazioni inerenti
-alle violazioni delle prescrizioni sulla circolazione stradale.
+di polizia, a Berna, ed il «Kraftfahrt-Bundesamt» della Repubblica federale di
+Germania, a Flensburg, corrispondono direttamente per lo scambio di informazioni
+inerenti alle violazioni delle prescrizioni sulla circolazione stradale.
 5 L’Ufficio federale di giustizia e il «Bundesministerium der Justiz» della Repubbli-
 
 ca federale di Germania corrispondono direttamente per lo scambio di informazioni
@@ -204,36 +271,15 @@ stranieri.
 Art. IX
 L’Ufficio federale di polizia e il «Bundeskriminalamt» della Repubblica federale di
 Germania possono corrispondere direttamente in materia di assistenza giudiziaria
-ove trattisi di affari penali trattati dalla polizia, per i quali si richiedono soltanto informazioni, interrogatori o provvedimenti investigativi ad opera della polizia.
+ove trattisi di affari penali trattati dalla polizia, per i quali si richiedono soltanto
+informazioni, interrogatori o provvedimenti investigativi ad opera della polizia.
 Art. X
 
 (Ad articolo 16 della Convenzione)
 
 Le domande e gli altri atti sono redatti nella lingua dello Stato richiedente. Non si
 possono esigere traduzioni.
-
-7
-
-8
-
-9
-
-4
-
-La designazione dell’unità amministrativa è stata adattata giusta l’art. 4a dell’O del
-15 giu. 1998 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta modificazione è stato
-tenuto conto in tutto il presente testo.
-L'autorità giudiziaria tedesca territorialmente competente può essere ricercata con il programma "Banca dati elettronica delle località e dei tribunali della Repubblica federale tedesca". Le autorità giudiziarie svizzere possono ottenere il dischetto con il programma
-presso l'Ufficio federale di giustizia, Sezione assistenza giudiziaria, 3003 Berna.
-La designazione dell’unità amministrativa è stata adattata giusta l’art. 4a dell’O del
-15 giu. 1998 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta modificazione è stato
-tenuto conto in tutto il presente testo.
-
-Acc. con la Repubblica federale di Germania
-
 Art. XI
-
-0.351.913.61
 
 (Ad articolo 20 della Convenzione)
 
@@ -252,8 +298,10 @@ gli Stati qualifichi detta infrazione come contravvenzione o come infrazione dis
 nel luogo dell’infrazione.
 3 La querela prescritta dal diritto di ambedue gli Stati, presentata in tempo utile dalla
 
-persona lesa a un’autorità competente dello Stato richiedente, ha pure effetto nel territorio dell’altro Stato. La querela prescritta unicamente dal diritto dello Stato richiesto può essere presentata entro il termine legale previsto; quest’ultimo decorre dal
-giorno in cui l’autorità competente del perseguimento riceve la domanda.
+persona lesa a un’autorità competente dello Stato richiedente, ha pure effetto nel
+territorio dell’altro Stato. La querela prescritta unicamente dal diritto dello Stato
+richiesto può essere presentata entro il termine legale previsto; quest’ultimo decorre
+dal giorno in cui l’autorità competente del perseguimento riceve la domanda.
 4 Alla domanda vanno allegati:
 
 a)
@@ -265,21 +313,32 @@ b)
 una copia delle disposizioni penali applicabili al fatto incriminato, secondo
 il diritto vigente nel luogo del commesso reato;
 
+5
+
+0.351.913.61
+
 c)
+
+Assistenza giudiziaria
 
 inoltre, nei casi previsti nel capoverso 2, una copia delle norme di circolazione vigenti nel luogo del commesso reato.
 
 5 Lo Stato richiedente è informato il più presto possibile circa il seguito dato alla
 
-domanda; a tempo dato, gli è trasmesso un esemplare o una copia certificata conforme della decisione conclusiva. Salvo rinuncia, gli oggetti e gli atti trasmessi sono
-restituiti gratuitamente dopo la chiusura del procedimento.
+domanda; a tempo dato, gli è trasmesso un esemplare o una copia certificata
+conforme della decisione conclusiva. Salvo rinuncia, gli oggetti e gli atti trasmessi
+sono restituiti gratuitamente dopo la chiusura del procedimento.
 6 Se è già stato aperto un procedimento penale, le autorità dello Stato richiedente si
 astengono dall’intraprendere nuovi provvedimenti di perseguimento o di esecuzione
 contro l’imputato, per cagione del medesimo fatto,
 
 a)
 
-se il procedimento dinanzi a un tribunale o a un’autorità incaricata del procedimento penale è stato sospeso definitivamente per motivi di diritto materiale, segnatamente ove l’apertura del dibattimento sia stata denegata o l’imputato sia stato posto fuori causa e sia spirato il termine per interporre ricorso;
+se il procedimento dinanzi a un tribunale o a un’autorità incaricata del
+procedimento penale è stato sospeso definitivamente per motivi di diritto
+materiale, segnatamente ove l’apertura del dibattimento sia stata denegata o
+l’imputato sia stato posto fuori causa e sia spirato il termine per interporre
+ricorso;
 
 b)
 
@@ -294,22 +353,17 @@ d)
 fin tanto che l’esecuzione della pena è parzialmente o totalmente sospesa o
 la pronuncia sulla pena differita.
 
-5
+7 Esse
 
-0.351.913.61
-
-Assistenza giudiziaria
-
-7 Esse possono nondimeno continuare il procedimento o l’esecuzione ove, per mo-
-
-tivi successivamente venuti a loro conoscenza, abbiano ritirato la domanda sia prima
-della pronuncia di una decisione penale amministrativa di carattere giudiziario o
-prima di un’ordinanza penale di carattere giudiziario, sia prima dell’inizio del dibattimento di prima istanza o prima della pronuncia di una decisione amministrativa
-dello Stato richiesto.
+possono nondimeno continuare il procedimento o l’esecuzione ove, per
+motivi successivamente venuti a loro conoscenza, abbiano ritirato la domanda sia
+prima della pronuncia di una decisione penale amministrativa di carattere giudiziario
+o prima di un’ordinanza penale di carattere giudiziario, sia prima dell’inizio del
+dibattimento di prima istanza o prima della pronuncia di una decisione amministrativa dello Stato richiesto.
 8 Le spese ingenerate dall’applicazione del presente articolo non sono rimborsate.
 9 Il presente articolo si applica parimente ai procedimenti di cui all’articolo 6 para-
 
-grafo 2 della Convenzione europea d’estradizione del 13 dicembre 195710.
+grafo 2 della Convenzione europea d’estradizione del 13 dicembre 195712.
 Art. XIII
 
 (Ad articolo 22 della Convenzione)
@@ -323,7 +377,18 @@ federale di Germania.
 sioni della giurisdizione penale per permettere a quest’ultimo Stato di esaminare se
 debbano essere presi eventuali provvedimenti interni in base alla decisione richiesta.
 La corrispondenza in merito avviene tra l’Ufficio federale di giustizia e il «Bundesministerium der Justiz» della Repubblica federale di Germania.
+
+12
+
+6
+
+RS 0.353.1
+
+Acc. con la Repubblica federale di Germania
+
 Art. XIV
+
+0.351.913.61
 
 (Ad articolo 29 della Convenzione)
 
@@ -336,27 +401,24 @@ mesi prima dello spirare del termine, di non più consentire una protrazione ult
 Art. XV
 Il presente Accordo è parimente applicabile al «Land» Berlino, salvo che il Governo
 della Repubblica federale di Germania trasmetta al Consiglio federale svizzero una
-dichiarazione contraria, nei tre mesi che seguono la data dell’entrata in vigore dell’Accordo.
+dichiarazione contraria, nei tre mesi che seguono la data dell’entrata in vigore
+dell’Accordo.
 Art. XVI
 1 Il presente Accordo deve essere ratificato; gli strumenti di ratificazione saranno
+
 scambiati a Berna, il più presto possibile.
-2 Il presente Accordo entra in vigore un mese dopo lo scambio dei rispettivi strumenti di ratificazione, sempreché a questa data la Convenzione europea d’assistenza
-giudiziaria in materia penale sia vincolante per ambedue gli Stati partecipi del presente Accordo, altrimenti contemporaneamente alla Convenzione.
-10
+2 Il
 
-6
-
-RS 0.353.1
-
-Acc. con la Repubblica federale di Germania
-
-0.351.913.61
-
+presente Accordo entra in vigore un mese dopo lo scambio dei rispettivi
+strumenti di ratificazione, sempreché a questa data la Convenzione europea
+d’assistenza giudiziaria in materia penale sia vincolante per ambedue gli Stati partecipi del presente Accordo, altrimenti contemporaneamente alla Convenzione.
 3 Il presente Accordo può essere disdetto in ogni tempo per iscritto; esso cesserà di
 
-essere in vigore sei mesi dopo la notificazione della disdetta, come anche, senza speciale disdetta, al momento in cui la Convenzione europea di assistenza giudiziaria in
-materia penale cesserà di avere effetto per gli Stati partecipi del presente Accordo.
-In fede di che, i plenipotenziari hanno firmato il presente Accordo e vi hanno apposto i loro sigilli.
+essere in vigore sei mesi dopo la notificazione della disdetta, come anche, senza
+speciale disdetta, al momento in cui la Convenzione europea di assistenza giudiziaria in materia penale cesserà di avere effetto per gli Stati partecipi del presente
+Accordo.
+In fede di che, i plenipotenziari hanno firmato il presente Accordo e vi hanno
+apposto i loro sigilli.
 Fatto a Bonn, il 13 novembre 1969 in due originali in lingua tedesca.
 
 Per la
@@ -380,7 +442,9 @@ Osservazioni
 In occasione dei negoziati svoltisi a Berna dal 20 febbraio al 2 marzo 1967 per la
 conclusione dell’Accordo tra la Confederazione Svizzera e la Repubblica federale di
 Germania che completa la Convenzione europea di assistenza giudiziaria in materia
-penale del 20 aprile 1959 e ne agevola l’applicazione, le due delegazioni hanno fondato le loro discussioni sulle considerazioni seguenti e hanno convenuto quanto segue per l’applicazione uniforme della Convenzione e dell’Accordo:
+penale del 20 aprile 1959 e ne agevola l’applicazione, le due delegazioni hanno
+fondato le loro discussioni sulle considerazioni seguenti e hanno convenuto quanto
+segue per l’applicazione uniforme della Convenzione e dell’Accordo:
 Ad articolo 1 della Convenzione e ad articolo I dell’Accordo
 a)
 
@@ -389,7 +453,8 @@ domanda, se lo Stato richiesto è verosimilmente in grado di prestare l’assist
 
 b)
 
-I reati per cui è comminata esclusivamente la multa possono essere contravvenzioni secondo il diritto svizzero. Il perseguimento di contravvenzioni, indipendentemente dal fatto che siano passibili dell’arresto o soltanto della
+I reati per cui è comminata esclusivamente la multa possono essere contravvenzioni secondo il diritto svizzero. Il perseguimento di contravvenzioni,
+indipendentemente dal fatto che siano passibili dell’arresto o soltanto della
 multa, è, secondo il diritto di taluni Cantoni, affidato ad autorità amministrative. In questa misura, codeste autorità sono equiparate a quelle giudiziarie a
 tenore dell’articolo 1 della Convenzione.
 
@@ -405,11 +470,15 @@ Esse raccomanderanno pertanto alle loro autorità competenti, nei casi dell’ar
 lettera b della Convenzione, di subordinare quanto possibile l’assistenza a condizioni e oneri invece di respingere la domanda, qualora in tal modo si possa evitare
 un pregiudizio per gli interessi dello Stato richiesto.
 Ad articolo II dell’Accordo
+
+8
+
 a)
 
-Secondo la giurisprudenza del Tribunale federale svizzero, l’ordine di sequestro di un oggetto che non si trova in Svizzera è nullo. Il disciplinamento
-previsto nel capoverso 1 deve tenerne conto. Questa disposizione non impedisce al pubblico ministero germanico di chiedere la consegna di oggetti
-sempreché alleghi alla domanda un ordine giudiziale di sequestro.
+Secondo la giurisprudenza del Tribunale federale svizzero, l’ordine di
+sequestro di un oggetto che non si trova in Svizzera è nullo. Il disciplinamento previsto nel capoverso 1 deve tenerne conto. Questa disposizione non
+impedisce al pubblico ministero germanico di chiedere la consegna di
+oggetti sempreché alleghi alla domanda un ordine giudiziale di sequestro.
 
 b)
 
@@ -422,23 +491,22 @@ c)
 Per le domande giusta il capoverso 5 rimane competente l’autorità incaricata
 del perseguimento penale.
 
-Ad articolo III dell’Accordo
-a)
-
-8
-
-Ci si è attenuti all’idea che la partecipazione delle autorità o persone coinvolte nella procedura nello Stato richiedente dovrebbe essere retta dal diritto
-
 Acc. con la Repubblica federale di Germania
 
 0.351.913.61
 
+Ad articolo III dell’Accordo
+a)
+
+Ci si è attenuti all’idea che la partecipazione delle autorità o persone coinvolte nella procedura nello Stato richiedente dovrebbe essere retta dal diritto
 dello Stato in cui essa è prevista in forma più estesa. Lo stesso vale riguardo
 al diritto di queste persone di porre domande completive.
+
 b)
 
 L’articolo III è necessario poiché in Svizzera il diritto di alcuni Cantoni non
-consente ai partecipanti al processo di assistere ad atti istruttori nei loro procedimenti penali.
+consente ai partecipanti al processo di assistere ad atti istruttori nei loro
+procedimenti penali.
 
 c)
 
@@ -448,14 +516,20 @@ delle parti all’esecuzione degli atti d’assistenza. Se presenti, i partecipa
 processo possono però porre domande completive.
 
 Ad articolo 7 della Convenzione
-L’articolo 7 paragrafo 1 della Convenzione esclude, secondo interpretazione concorde, che gli scritti qui menzionati siano, salvo diversa intesa, notificati direttamente per posta al destinatario residente in un altro Stato.
+L’articolo 7 paragrafo 1 della Convenzione esclude, secondo interpretazione
+concorde, che gli scritti qui menzionati siano, salvo diversa intesa, notificati direttamente per posta al destinatario residente in un altro Stato.
 Ad articolo IV dell’Accordo
 La domanda d’anticipazioni può essere presentata dai testimoni e dai periti.
 Ad articolo 11 paragrafo 2 della Convenzione e ad articolo V dell’Accordo
+
+*
+
 a)
 
-La delegazione germanica ha avvertito che probabilmente la Corte costituzionale federale considererà alla stregua di un’estradizione a tenore dell’articolo 16 capoverso 2 primo periodo del «Grundgesetz für die Bundesrepublik Deutschland» la riconsegna di un cittadino germanico in stato
-d’arresto secondo l’articolo 11 della Convenzione e la dichiarerà pertanto incostituzionale.*
+La delegazione germanica ha avvertito che probabilmente la Corte costituzionale federale considererà alla stregua di un’estradizione a tenore
+dell’articolo 16 capoverso 2 primo periodo del «Grundgesetz für die Bundesrepublik Deutschland» la riconsegna di un cittadino germanico in stato
+d’arresto secondo l’articolo 11 della Convenzione e la dichiarerà pertanto
+incostituzionale.*
 
 b)
 
@@ -467,36 +541,27 @@ c)
 Un procedimento penale pendente nello Stato richiesto contro la persona
 detenuta è considerato sospeso in caso d’applicazione dell’articolo V.
 
-Ad articolo VIII dell’Accordo
-
-*
-
-11
-
-a)
-
-Ciascuno Stato trasmette all’altro un elenco delle proprie autorità giudiziarie
-e amministrative legittimate, secondo l’articolo VIII, a corrispondere direttamente fra loro.11
-
-b)
-
-Le relazioni dirette tra le autorità che le due Parti contraenti hanno designato
-come uffici centrali in virtù di accordi multilaterali rimangono impregiudicate.
-
 L’osservazione fatta sotto la lettera a) ad articolo 11 paragrafo 2 della Convenzione e
 ad articolo V dell’Accordo è divenuta priva di oggetto in seguito alla decisione della
 Corte costituzionale federale del 13 ottobre 1970, secondo cui l’articolo 16 capoverso 2
 del «Grundgesetz für die Bundesrepublik Deutschland» non si oppone alla riconsegna.
-L'autorità giudiziaria tedesca territorialmente competente può essere oggi ricercata con il
-programma "Banca dati elettronica delle località e dei tribunali della Repubblica federale
-tedesca". Le autorità giudiziarie svizzere possono ottenere il dischetto con il programma
-presso l'Ufficio federale di giustizia, Sezione assistenza giudiziaria, 3003 Berna.
 
 9
 
 0.351.913.61
 
 Assistenza giudiziaria
+
+Ad articolo VIII dell’Accordo
+a)
+
+Ciascuno Stato trasmette all’altro un elenco delle proprie autorità giudiziarie
+e amministrative legittimate, secondo l’articolo VIII, a corrispondere direttamente fra loro.13
+
+b)
+
+Le relazioni dirette tra le autorità che le due Parti contraenti hanno designato
+come uffici centrali in virtù di accordi multilaterali rimangono impregiudicate.
 
 Ad articolo IX dell’Accordo
 a)
@@ -525,38 +590,48 @@ Ad articolo XI dell’Accordo
 Spetta allo Stato richiedente di accordarsi con l’avente diritto circa il rimborso delle
 spese per la consegna di un oggetto soltanto a scopo di restituzione.
 Ad articolo XII dell’Accordo
+a)
+
+13
 
 10
-
-a)
 
 Ad capoverso 2
 Un riesame della questione a sapere se l’assunzione del perseguimento di
 infrazioni alla circolazione stradale debba essere disciplinata nell’ambito
 dell’Accordo ha condotto all’accoglimento di questo capoverso. L’ammissibilità del perseguimento di queste infrazioni nell’altro Stato dovrebbe
-essere tanto più necessaria visto che il numero delle stesse è in continuo
-aumento. Il disciplinamento previsto nel capoverso 2 dovrebbe poi far apparire del tutto superflua la possibilità di chiedere al conducente colpito la prestazione di garanzie per una pena eventuale e per le spese procedurali ovvero
-di sequestrare a tal fine il veicolo. Questo disciplinamento corrisponde a una
-«Anordnung» nel senso del paragrafo 6 del Codice penale germanico.
 
-b)
-
-Ad capoverso 3
-Ci si è attenuti all’idea che l’autorità competente a procedere dello Stato
-richiesto informa immediatamente anche l’autorità richiedente, appena ricevuta la domanda, se non vi è una querela prescritta dal diritto dello Stato
-richiesto. L’autorità richiedente deve informare l’avente diritto della situazione giuridica e del disciplinamento contrattuale stipulato tra i due Stati.
+L’autorità giudiziaria tedesca territorialmente competente può essere oggi ricercata con il
+programma "Banca dati elettronica delle località e dei tribunali della Repubblica federale
+tedesca". Le autorità giudiziarie svizzere possono ottenere il dischetto con il programma
+presso l’Ufficio federale di giustizia, Sezione assistenza giudiziaria, 3003 Berna.
 
 Acc. con la Repubblica federale di Germania
 
 0.351.913.61
+
+essere tanto più necessaria visto che il numero delle stesse è in continuo
+aumento. Il disciplinamento previsto nel capoverso 2 dovrebbe poi far apparire del tutto superflua la possibilità di chiedere al conducente colpito la
+prestazione di garanzie per una pena eventuale e per le spese procedurali
+ovvero di sequestrare a tal fine il veicolo. Questo disciplinamento
+corrisponde a una «Anordnung» nel senso del paragrafo 6 del Codice penale
+germanico.
+b)
+
+Ad capoverso 3
+Ci si è attenuti all’idea che l’autorità competente a procedere dello Stato
+richiesto informa immediatamente anche l’autorità richiedente, appena
+ricevuta la domanda, se non vi è una querela prescritta dal diritto dello Stato
+richiesto. L’autorità richiedente deve informare l’avente diritto della situazione giuridica e del disciplinamento contrattuale stipulato tra i due Stati.
 
 c)
 
 Ad capoverso 6
 aa) Le delegazioni hanno concordemente accettato che la prescrizione
 dev’essere considerata un motivo di diritto materiale a tenore dell’articolo XII capoverso 6 lettera a dell’Accordo.
-bb) Il disciplinamento previsto nella lettera c del presente capoverso si riferisce all’esecuzione di una misura di sicurezza (misura di sicurezza o di
-correzione).
+bb) Il disciplinamento previsto nella lettera c del presente capoverso si
+riferisce all’esecuzione di una misura di sicurezza (misura di sicurezza
+o di correzione).
 cc) L’articolo XII capoverso 6 lettera d dell’Accordo è inteso nel senso che
 l’esecuzione della pena (esecuzione della pena o della misura di sicurezza o di correzione) a tenore di questa disposizione è sospesa qualora
 sia stata ordinata una delle seguenti misure, previste dal diritto dei due
@@ -572,13 +647,21 @@ liberazione condizionale
 3. differimento della pena
 differimento dell’esecuzione di una
 pena privativa della libertà
-Questa disposizione definitoria è stata convenuta poiché le suddette misure sono differentemente designate dal diritto dei due Stati. Il differimento della pena non è regolato nel diritto svizzero.
+Questa disposizione definitoria è stata convenuta poiché le suddette
+misure sono differentemente designate dal diritto dei due Stati. Il differimento della pena non è regolato nel diritto svizzero.
 
 d)
 
 Ad capoverso 7
-L’inserimento della locuzione «prima della pronuncia di una decisione amministrativa» è apparso necessario poiché la liberazione condizionale e la
+L’inserimento della locuzione «prima della pronuncia di una decisione
+amministrativa» è apparso necessario poiché la liberazione condizionale e la
 sua revoca possono, in Svizzera, essere ordinate anche da autorità amministrative.
+
+11
+
+0.351.913.61
+
+Assistenza giudiziaria
 
 Ad articolo 19 della Convenzione
 È ovvio che anche il rifiuto parziale di una domanda dev’essere motivato.
@@ -596,32 +679,30 @@ O. Schürch
 
 D. Grützner
 
-11
-
-0.351.913.61
-
-Assistenza giudiziaria
-
-Allegato
-
-Elenco
-delle autorità giudiziarie della Repubblica federale di Germania
-autorizzate, in materia penale e civile, a corrispondere
-direttamente con le autorità giudiziarie della Svizzera12
-
 12
-
-12
-
-Vedi nota all’art. VIII cpv. 1 prima frase.
 
 Acc. con la Repubblica federale di Germania
 
 0.351.913.61
 
 Elenco
+delle autorità giudiziarie della Repubblica federale di Germania
+autorizzate, in materia penale e civile, a corrispondere
+direttamente con le autorità giudiziarie della Svizzera14
+
+14
+
+Vedi nota all’art. VIII cpv. 1 prima frase.
+
+13
+
+0.351.913.61
+
+Assistenza giudiziaria
+
+Elenco
 delle autorità svizzere che possono corrispondere direttamente
-con le autorità estere in materia di assistenza giudiziaria13
+con le autorità estere in materia di assistenza giudiziaria15
 (Secondo l’ordine dell’originale tedesco)
 
 Legenda
@@ -635,7 +716,8 @@ Autorità federali
 Autorità cantonali
 Tribunali cantonali superiori
 Autorità amministrative cantonali
-Altri Tribunali e Ministeri pubblici dei Cantoni, Autorità di vigilanza per esecuzioni e fallimenti
+Altri Tribunali e Ministeri pubblici dei Cantoni, Autorità di vigilanza per
+esecuzioni e fallimenti
 IIb. Tribunali regionali
 III. Autorità penali regionali
 IV. Uffici d’esecuzioni e fallimenti
@@ -653,7 +735,7 @@ A. Autorità federali
 21.
 
 Tribunale federale, 1014 Losanna *
-Tribunale federale delle assicurazioni, 6000 Lucerna*
+Tribunale federale delle assicurazioni, 6000 Lucerna *
 Giustizia militare, cancelleria dei tribunali, 3003 Berna
 Tribunali di divisione
 Tribunali militari d’appello
@@ -680,7 +762,7 @@ Direzione generale delle dogane (DGD), 3003 Berna
 Ufficio federale di veterinaria (UFV), 3003 Berna
 Ufficio federale della sanità pubblica (UFSP), 3003 Berna
 
-13
+15
 
 RU 2001 2611
 
@@ -699,11 +781,11 @@ RU 2001 2611
 16.
 17.
 
-13
+14
 
 0.351.913.61
 
-Assistenza giudiziaria
+Acc. con la Repubblica federale di Germania
 
 B. Kantonale Behörden / Autorités cantonales / Autorità cantonali
 Aargau / Argovie / Argovia
@@ -780,11 +862,11 @@ Bremgarten
 
 in Baden
 
-14
+15
 
 0.351.913.61
 
-Acc. con la Repubblica federale di Germania
+Assistenza giudiziaria
 
 Brugg
 Laufenburg
@@ -865,9 +947,11 @@ Ib.
 
 Justiz- und Polizeidirektion, in Appenzell
 
-15
+16
 
 0.351.913.61
+
+Acc. con la Repubblica federale di Germania
 
 II.
 
@@ -875,8 +959,6 @@ II.
 –
 –
 –
-
-Assistenza giudiziaria
 
 Bezirksgericht, in Appenzell *
 Bezirksgericht, in Oberegg *
@@ -961,11 +1043,11 @@ Liestal
 Sissach
 Waldenburg
 
-16
-
-Acc. con la Repubblica federale di Germania
+17
 
 0.351.913.61
+
+Assistenza giudiziaria
 
 Basel-Stadt / Bâle-Ville / Basilea Città
 Ia.
@@ -1029,7 +1111,8 @@ IIa. –
 –
 
 –
-–
+
+18
 
 Obergericht, in Bern * / Cour suprême, à Berne *
 Appellationshof, in Bern * / Cour d’appel, à Berne *
@@ -1067,15 +1150,17 @@ drogue et de crime organisé, à
 Berne
 Jugendstaatsanwälte
 – Procureur(e)s des mineurs
-Aufsichtsbehörde in Betreibungs- – Autorité de surveillance en
-17
 
 0.351.913.61
 
-Assistenza giudiziaria
+Acc. con la Repubblica federale di Germania
 
+–
+
+Aufsichtsbehörde in Betreibungs- –
 und Konkurssachen, in Bern *
 
+Autorité de surveillance en
 matière de poursuite et faillite,
 à Berne *
 
@@ -1139,10 +1224,6 @@ III. –
 Regionalprokuratoren /
 Procureur(e)s régionaux
 
-I
-I
-II
-
 Oberland, in Spiez
 Bern-Mittelland, in Bern
 Bern Stadt, in Bern
@@ -1150,20 +1231,23 @@ Emmental Oberaargau, in
 Burgdorf
 Seeland, in Biel / à Bienne
 Jura bernois, à Moutier
+
+I
+
 Berner Jura-Seeland, in Biel /
 Jura bernois-Seeland, à Bienne
+I
 Jura bernois-Seeland, agence de
 Moutier, à Moutier
-Emmental-Oberaargau, in
+II Emmental-Oberaargau, in
 Langenthal
-
 III Bern-Mittelland, in Bern
 IV Berner Oberland, in Thun
-18
+19
 
 0.351.913.61
 
-Acc. con la Repubblica federale di Germania
+Assistenza giudiziaria
 
 –
 
@@ -1227,45 +1311,18 @@ de la Glâne
 à Romont
 de la Gruyère
 à Bulle
-du Lac / des Seeà Morat / in Murten
-bezirks
-à Fribourg
+du Lac / des Seebezirks
+à Morat / in Murten
 de la Sarine
+à Fribourg
 de la Singine /
 des Sensebezirks à Tavel / in Tafers
-de la Veveyse
 à Châtel-Saint-Denis
+de la Veveyse
 
 III. –
 
 Préfets / Oberamtmänner *
-
-de la Broye
-à Estavayer-le-Lac
-de la Glâne
-à Romont
-de la Gruyère
-à Bulle
-du Lac / des Seeà Morat / in Murten
-bezirks
-à Fribourg
-de la Sarine
-de la Singine /
-des Sensebezirks à Tavel / in Tafers
-de la Veveyse
-à Châtel-Saint-Denis
-
-19
-
-0.351.913.61
-
-IV. –
-
-–
-
-Assistenza giudiziaria
-
-Offices des poursuites * / Betreibungsämter *
 
 de la Broye
 à Estavayer-le-Lac
@@ -1281,6 +1338,33 @@ de la Singine /
 des Sensebezirks à Tavel / in Tafers
 à Châtel-Saint-Denis
 de la Veveyse
+
+20
+
+0.351.913.61
+
+Acc. con la Repubblica federale di Germania
+
+IV. –
+
+–
+
+Offices des poursuites * / Betreibungsämter *
+
+de la Broye
+à Estavayer-le-Lac
+de la Glâne
+à Romont
+de la Gruyère
+à Bulle
+du Lac / des Seeà Morat / in Murten
+bezirks
+à Fribourg
+de la Sarine
+de la Singine /
+des Sensebezirks à Tavel / in Tafers
+de la Veveyse
+à Châtel-Saint-Denis
 Office des faillites, à Fribourg * / Konkursamt, in Freiburg *
 
 Genf / Genève / Ginevra
@@ -1344,8 +1428,6 @@ IIa. –
 –
 –
 
-20
-
 Obergericht, in Glarus *
 Kantonsgericht, in Glarus *
 Kantonsgerichtspräsident als Einzelrichter in Zivil- und Strafsachen, in
@@ -1354,9 +1436,11 @@ Direktion des Innern des Kantons Glarus als Aufsichtsbehörde über
 Schuldbetreibung und Konkurs, in Glarus *
 Staatsanwaltschaft, in Glarus
 
+21
+
 0.351.913.61
 
-Acc. con la Repubblica federale di Germania
+Assistenza giudiziaria
 
 III. –
 
@@ -1464,17 +1548,18 @@ in Conters i. P.
 
 –
 
+22
+
 Kreisämter
 
 in Vella
 in Luzein
 in Maienfeld
 in Mesocco
-21
 
 0.351.913.61
 
-Assistenza giudiziaria
+Acc. con la Repubblica federale di Germania
 
 Val Müstair
 Oberengadin
@@ -1572,11 +1657,11 @@ tribunal cantonal, à Porrentruy *
 
 –
 
-22
+23
 
 0.351.913.61
 
-Acc. con la Repubblica federale di Germania
+Assistenza giudiziaria
 
 III. –
 
@@ -1627,6 +1712,8 @@ IV. –
 
 –
 
+24
+
 Jugendgerichte
 
 Amtsstatthalterämter
@@ -1673,11 +1760,9 @@ Willisau
 
 Betreibungsämter (in jeder Gemeinde) *
 
-23
+Acc. con la Repubblica federale di Germania
 
 0.351.913.61
-
-Assistenza giudiziaria
 
 Neuenburg / Neuchâtel / Neuchâtel
 Ia.
@@ -1755,11 +1840,11 @@ IV. –
 Konkursamt, in Stans *
 Betreibungsamt, in Stans *
 
-24
+25
 
 0.351.913.61
 
-Acc. con la Repubblica federale di Germania
+Assistenza giudiziaria
 
 Obwalden / Obwald / Obvaldo
 Ia.
@@ -1818,6 +1903,14 @@ IIb. –
 
 Bezirksgerichte *
 
+IV. –
+–
+
+Konkursamt, in St. Gallen *
+Betreibungsämter (in allen Gemeinden) *
+
+26
+
 Alttoggenburg in Wil
 Gaster
 in Uznach
@@ -1843,17 +1936,9 @@ in Mels
 Wil
 in Wil
 
-IV. –
-–
-
-Konkursamt, in St. Gallen *
-Betreibungsämter (in allen Gemeinden) *
-
-25
-
 0.351.913.61
 
-Assistenza giudiziaria
+Acc. con la Repubblica federale di Germania
 
 Schaffhausen / Schaffhouse / Sciaffusa
 Ia.
@@ -1969,13 +2054,13 @@ in Küssnacht (SZ)
 in Lachen
 in Schwyz
 
-26
+27
 
 0.351.913.61
 
-Acc. con la Repubblica federale di Germania
-
 –
+
+Assistenza giudiziaria
 
 Jugendanwälte
 Kreis I
@@ -1985,6 +2070,8 @@ Kreis III
 IV. –
 
 –
+
+28
 
 Konkursämter *
 
@@ -2055,11 +2142,9 @@ in Schwyz
 in Schwyz
 in Arth
 
-27
-
 0.351.913.61
 
-Assistenza giudiziaria
+Acc. con la Repubblica federale di Germania
 
 Solothurn / Soleure / Soletta
 Ia.
@@ -2126,8 +2211,6 @@ Konkursämter *
 
 –
 
-28
-
 Betreibungsämter *
 
 Solothurn
@@ -2154,9 +2237,11 @@ in Solothurn
 in Balsthal
 in Breitenbach
 
+29
+
 0.351.913.61
 
-Acc. con la Repubblica federale di Germania
+Assistenza giudiziaria
 
 Tessin / Tessin / Ticino
 Ia.
@@ -2243,6 +2328,8 @@ IIb. –
 
 Bezirksgerichte *
 
+30
+
 Arbon
 Bischofszell
 Diessenhofen
@@ -2250,11 +2337,10 @@ Frauenfeld
 Kreuzlingen
 Münchwilen
 Steckborn
-29
 
 0.351.913.61
 
-Assistenza giudiziaria
+Acc. con la Repubblica federale di Germania
 
 Weinfelden
 III. –
@@ -2266,8 +2352,6 @@ IV. –
 Konkursamt, in Frauenfeld *
 
 –
-
-30
 
 Friedensrichter- und
 Betreibungsämter *
@@ -2323,9 +2407,11 @@ Weinfelden
 in Amriswil
 Zihlschlacht
 
-Acc. con la Repubblica federale di Germania
+31
 
 0.351.913.61
+
+Assistenza giudiziaria
 
 Uri / Uri / Uri
 Ia.
@@ -2389,6 +2475,8 @@ IIa. –
 
 –
 
+32
+
 Tribunal cantonal, à Lausanne *
 Procureur général du canton de Vaud, à Lausanne
 Juge d’instruction cantonal, à Lausanne
@@ -2404,9 +2492,9 @@ Yverdon
 Autorité supérieure de surveillance en matière de LP est une section du
 Tribunal cantonal, à Lausanne *
 
-31
-
 0.351.913.61
+
+Acc. con la Repubblica federale di Germania
 
 IIb. –
 
@@ -2422,13 +2510,9 @@ III. –
 
 –
 
-32
-
 Tribunal d’arrondissement
 de l’Est vaudois, à Vevey
 comprenant les districts de *
-
-Assistenza giudiziaria
 
 Aigle
 Lavaux
@@ -2492,14 +2576,16 @@ Orbe
 Payerne
 Yverdon
 
-0.351.913.61
+33
 
-Acc. con la Repubblica federale di Germania
+0.351.913.61
 
 IV. –
 
 Offices des poursuites et des
 faillites, à *
+
+Assistenza giudiziaria
 
 Aigle
 Château-d’Oex
@@ -2541,6 +2627,8 @@ II.
 –
 III. –
 
+34
+
 Tribunal cantonal, à Sion * / Kantonsgericht, in Sitten *
 Chancellerie d’Etat pour les autorités administratives cantonales /
 Staatskanzlei für die kantonalen Verwaltungsbehörden
@@ -2576,13 +2664,11 @@ in Visp
 à Sion
 à St-Maurice
 
-33
-
-0.351.913.61
+Acc. con la Repubblica federale di Germania
 
 IV. –
 
-Assistenza giudiziaria
+0.351.913.61
 
 Offices des poursuites et des failli- Brig
 tes des districts de * /
@@ -2650,8 +2736,6 @@ IIa. –
 –
 –
 
-34
-
 Kassationsgericht, in Zürich *
 Obergericht, in Zürich *
 Handelsgericht, in Zürich *
@@ -2661,9 +2745,9 @@ Staatsanwaltschaft, in Zürich
 Bezirksanwaltschaften I, II, III IV und V für den Kanton Zürich, in Zürich
 Jugendstaatsanwaltschaft, in Winterthur
 
-0.351.913.61
+35
 
-Acc. con la Repubblica federale di Germania
+0.351.913.61
 
 IIb. –
 
@@ -2672,6 +2756,10 @@ Bezirksgerichte, in *
 III. –
 
 Bezirksanwaltschaften, in
+
+36
+
+Assistenza giudiziaria
 
 Affoltern a. A.
 Andelfingen
@@ -2721,39 +2809,33 @@ Stadtrat von Winterthur
 Jugendanwaltschaft der Bezirke
 Affoltern und
 Dietikon
+in Zürich
 Bülach und
 Dielsdorf
+in Bülach
 Hinwil und
 Pfäffikon
-Horgen
-Uster
-
-in Zürich
-in Bülach
 in Wetzikon
+Horgen
 in Horgen
+Uster
 in Meilen
-
 Andelfingen und
-35
+Winterthur
+in Winterthur
+Zürich
+in Zürich
 
 0.351.913.61
+
+Acc. con la Repubblica federale di Germania
 
 IV. –
 
 –
 
-36
-
 Konkursämter, in *
 
-Betreibungsämter (in allen
-Gemeinden) *
-
-Assistenza giudiziaria
-
-Winterthur
-Zürich
 Affoltern a. A.
 Andelfingen
 Bassersdorf
@@ -2786,5 +2868,13 @@ Wetzikon
 Winterthur
 Zürich
 
-in Winterthur
-in Zürich
+Betreibungsämter (in allen
+Gemeinden) *
+
+37
+
+0.351.913.61
+
+38
+
+Assistenza giudiziaria
