@@ -4,8 +4,8 @@ sr: "811.112.52"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/476"
 title: "Ordonnance du 31 octobre 2000 sur l'expérimentation d'un modèle spécial d'enseignement et d'examen pour le cursus pharmaceutique de l'Ecole polytechnique fédérale de Zurich et pour le diplôme fédéral de pharmacien"
 lang: "fr"
-version: "2000-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/476/20001101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-476-20001101-fr-pdf-a.pdf"
+version: "2003-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/476/20031001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-476-20031001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance
 sur l’expérimentation d’un modèle spécial d’enseignement
 et d’examen pour le cursus pharmaceutique de l’Ecole polytechnique
 fédérale de Zurich et pour le diplôme fédéral de pharmacien
-du 31 octobre 2000 (Etat le 12 décembre 2000)
+du 31 octobre 2000 (Etat le 23 septembre 2003)
 
 Le Département fédéral de l’intérieur,
 vu l’art. 46a de l’ordonnance générale du 19 novembre 1980 concernant
@@ -31,8 +31,9 @@ Art. 1
 
 Objet
 
-La présente ordonnance régit le modèle spécial d’enseignement et d’examen (modèle) pour le cursus des sciences pharmaceutiques de l’Ecole polytechnique fédérale
-de Zurich (cursus pharmacie EPFZ) et pour le diplôme fédéral de pharmacien.
+La présente ordonnance régit le modèle spécial d’enseignement et d’examen
+(modèle) pour le cursus des sciences pharmaceutiques de l’Ecole polytechnique
+fédérale de Zurich (cursus pharmacie EPFZ) et pour le diplôme fédéral de pharmacien.
 Art. 2
 
 Champ d’application
@@ -52,9 +53,9 @@ Art. 3
 
 Tronc commun et enseignement à option
 
-1 Le cursus pharmacie EPFZ comprend un tronc commun et un enseignement à op-
+1 Le cursus pharmacie EPFZ comprend un tronc commun et un enseignement à
 
-tion.
+option.
 2 Le tronc commun comprend les cours obligatoires pour tous les étudiants.
 3 L’enseignement à option comprend les cours qui sont proposés au choix individuel
 des étudiants dans le cadre de leurs études.
@@ -78,7 +79,8 @@ Structure des études
 d’études professionnelles et une année de stage d’assistant.
 2 Il comprend deux examens au cours des années d’études de base, un examen de
 
-diplôme au cours des études professionnelles et l’examen final conduisant au diplôme fédéral à la fin de l’année de stage d’assistant.
+diplôme au cours des études professionnelles et l’examen final conduisant au
+diplôme fédéral à la fin de l’année de stage d’assistant.
 Art. 5
 
 Programmes d’enseignement
@@ -88,11 +90,11 @@ Programmes d’enseignement
 thématiques, informatique, physique, biologie, chimie analytique, inorganique, organique et physique) et sur les bases de la biomédecine (notamment introduction aux
 sciences pharmaceutiques et anatomie/physiologie).
 2 Les études professionnelles portent, à partir des connaissances, des capacités et des
+
 aptitudes pratiques acquises au cours des études de base, sur les connaissances, les
 capacités et les aptitudes pratiques concernant l’ensemble du réseau des médicaments, de la provenance des substances jusqu’à l’utilisation par le patient.
 3 La cinquième année consiste en un stage d’assistant d’une durée de douze mois
-dans une pharmacie publique, une pharmacie d’hôpital ou dans l’industrie pharmaceutique. Elle permet au candidat d’acquérir, en plus des connaissances, des capacités et des aptitudes pratiques acquises au cours des études de base et des études
-professionnelles, les bases pour assumer, en tant que membre du corps médical, la
+dans une pharmacie publique, une pharmacie d’hôpital ou dans l’industrie pharmaceutique. Elle permet au candidat d’acquérir, en plus des connaissances, des capacités et des aptitudes pratiques acquises au cours des études de base et des études professionnelles, les bases pour assumer, en tant que membre du corps médical, la
 responsabilité pharmaceutique dans tous les domaines de la pharmacie.
 
 Section 3
@@ -156,19 +158,23 @@ l’enseignement à option prescrit par l’EPFZ, et accompli les tests formatif
 ceux-ci prévoient.
 2 L’EPFZ délivre les attestations d’études et annonce au Comité directeur des examens fédéraux pour les professions médicales (Comité directeur) les candidats qui
 ne satisfont pas aux exigences énoncées à l’al. 1.
+3 Le Comité directeur statue sur l’admissibilité d’un candidat aux examens ou sur la
 
+révocation d’une autorisation.2
 Art. 8
 
 Examinateurs, notation
 
-1 Les examinateurs sont choisis parmi les personnes enseignant dans le cadre du mo-
+1 Les examinateurs sont choisis parmi les personnes enseignant dans le cadre du
 
-dèle. Le Comité directeur désigne les examinateurs sur proposition de l’EPFZ.
-2 Un seul examinateur est responsable de la notation des examens écrits. Deux examinateurs font passer et notent les examens oraux et les examens pratiques.
+modèle. Le Comité directeur désigne les examinateurs sur proposition de l’EPFZ.
+2 Un seul examinateur est responsable de la notation des examens écrits. Deux exa-
+
+minateurs font passer et notent les examens oraux et les examens pratiques.
 3 Un président de commission d’examens (président local ou suppléant du président
+
 local) assiste en outre aux examens oraux. Les examens pratiques sont supervisés
 par un président de commission d’examens.
-
 Art. 9
 
 Notes
@@ -195,6 +201,13 @@ Exclusion définitive
 Le candidat exclu définitivement du présent modèle l’est également de tout autre
 examen équivalent des professions médicales (cursus selon un modèle ou cursus traditionnel).
 
+2
+
+Introduit par le ch. 4 de l'annexe à l’O du DFI du 3 sept. 2003 sur l’expérimentation d’un
+modèle spécial d’enseignement et d’examens applicable au cursus en sciences
+pharmaceutiques de la Section de pharmacie de l’Université de Genève et au diplôme
+fédéral de pharmacien (RS 811.112.55).
+
 3
 
 811.112.52
@@ -206,8 +219,9 @@ Professions sanitaires
 Premier et second examens propédeutiques
 
 Art. 13
-1 Le premier examen propédeutique a lieu au terme de la première année d’études, le
-second au terme de la deuxième.
+1 Les premier et second examens propédeutiques ont lieu pendant et/ou à la fin de
+
+l’année d’études correspondante.3
 2 Est admis à se présenter au second examen propédeutique, le candidat qui:
 
 a.
@@ -223,8 +237,9 @@ a accompli un stage d’au moins six semaines.
 
 premier et le second examens propédeutiques comprennent chacun quatre
 épreuves composées d’un ou de plusieurs examens partiels.
-4 Chaque épreuve est appréciée par une note principale, calculée à partir de la
-moyenne pondérée des examens partiels qu’elle comprend, arrondie à une deminote.
+
+4 Chaque épreuve est sanctionnée par une note principale correspondant à la
+moyenne pondérée des notes des parties qu’elle comprend, arrondie à une deminote. Les différentes parties peuvent faire l'objet d'une notation au dixième de point.4
 5 Le candidat a échoué au premier et au second examens propédeutiques s’il obtient
 plus de deux notes principales inférieures à 4 ou une note principale inférieure à 3.
 
@@ -248,12 +263,34 @@ Travail de diplôme
 1 Le candidat peut commencer son travail de diplôme au plus tôt au terme du 7e se-
 
 mestre et doit y consacrer seize semaines au moins.
-2 Le travail de diplôme porte sur une étude expérimentale pluridisciplinaire du do-
+2 Le
 
-maine des sciences pharmaceutiques avec un rapport final.
+travail de diplôme porte sur une étude expérimentale pluridisciplinaire du
+domaine des sciences pharmaceutiques avec un rapport final.
+
 3 Le candidat a réussi le travail de diplôme s’il obtient au moins la note 4.
 
+3
+
+4
+
+4
+
+Nouvelle teneur selon le ch. 4 de l’annexe à l’O du DFI du 3 sept. 2003 sur
+l’expérimentation d’un modèle spécial d’enseignement et d’examens applicable au cursus
+en sciences pharmaceutiques de la Section de pharmacie de l’Université de Genève et au
+diplôme fédéral de pharmacien (RS 811.112.55).
+Nouvelle teneur selon le ch. 4 de l’annexe à l’O du DFI du 3 sept. 2003 sur
+l’expérimentation d’un modèle spécial d’enseignement et d’examens applicable au cursus
+en sciences pharmaceutiques de la Section de pharmacie de l’Université de Genève et au
+diplôme fédéral de pharmacien (RS 811.112.55).
+
+Expérimentation d'un modèle spécial d'enseignement et d'examen
+pour le cursus pharmaceutique de l'EPFZ
+
 Art. 16
+
+811.112.52
 
 Examen professionnel théorique
 
@@ -261,17 +298,11 @@ Examen professionnel théorique
 
 du 7e semestre. L’examen se compose de cinq épreuves pluridisciplinaires qui font
 l’objet de dix examens partiels au plus.
-2 Chaque épreuve est appréciée par une note principale, calculée à partir de la
+2 Chaque épreuve est appréciée par
+
+une note principale, calculée à partir de la
 moyenne pondérée des notes des examens partiels qu’elle comprend, arrondie à une
 demi-note.
-
-4
-
-Expérimentation d'un modèle spécial d'enseignement et d'examen
-pour le cursus pharmaceutique de l'EPFZ
-
-811.112.52
-
 3 Le candidat a échoué à l’examen professionnel théorique s’il obtient plus de deux
 
 notes principales inférieures à 4 ou une note principale inférieure à 3.
@@ -283,9 +314,9 @@ Résultat de l’examen de diplôme
 
 diplôme et passé l’examen professionnel théorique.
 2 Dans le calcul de la note globale de l’examen de diplôme, l’examen professionnel
+
 théorique compte comme note simple alors que le travail de diplôme compte double.
 La note globale est arrondie à une demi-note.
-
 Art. 18
 
 Répétition
@@ -295,7 +326,8 @@ Répétition
 chacun une fois.
 2 Lors de la répétition de l’examen professionnel théorique non réussi, ni la réparti-
 
-tion des disciplines, ni les disciplines choisies de l’enseignement à option ne peuvent être modifiées.
+tion des disciplines, ni les disciplines choisies de l’enseignement à option ne peuvent
+être modifiées.
 
 Section 6
 
@@ -366,7 +398,7 @@ Indemnisation des praticiens libéraux
 
 Les praticiens libéraux reçoivent un supplément de 200 % sur les indemnités fixées
 par l’ordonnance du 12 novembre 1984 fixant les taxes et indemnités relatives aux
-examens fédéraux des professions médicales2.
+examens fédéraux des professions médicales5.
 
 Section 8
 
@@ -387,9 +419,7 @@ Art. 26
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 1er novembre 1999 concernant l’expérimentation d’un modèle
-spécial d’enseignement et d’examen pour le cursus pharmaceutique de l’Ecole
-polytechnique fédérale de Zurich3 est abrogée.
+L’ordonnance du 1er novembre 1999 concernant l’expérimentation d’un modèle spécial d’enseignement et d’examen pour le cursus pharmaceutique de l’Ecole polytechnique fédérale de Zurich6 est abrogée.
 Art. 27
 
 Dispositions transitoires
@@ -398,10 +428,10 @@ Dispositions transitoires
 
 présent modèle s’applique aux étudiants de deuxième année d’études dès
 2001/2002, à ceux de troisième année dès 2002/2003, à ceux de quatrième année dès
-2003/2004 et à ceux de cinquième année dès 2004/2005. La réglementations concernant le travail de diplôme est applicable immédiatement aussi aux étudiants qui
-suivent le cursus selon l’ancien droit; l’art. 15 de la présente ordonnance est applicable par analogie.
-2
-3
+2003/2004 et à ceux de cinquième année dès 2004/2005. La réglementations concernant le travail de diplôme est applicable immédiatement aussi aux étudiants qui sui-
+
+5
+6
 
 6
 
@@ -413,6 +443,8 @@ pour le cursus pharmaceutique de l'EPFZ
 
 811.112.52
 
+vent le cursus selon l’ancien droit; l’art. 15 de la présente ordonnance est applicable
+par analogie.
 2 Une seule session d’examens selon l’ancien droit est organisée si l’examen correspondant a lieu parallèlement selon le présent modèle au cours de la même année.
 3 Les examens selon l’ancien droit ont lieu pour la dernière fois:
 
