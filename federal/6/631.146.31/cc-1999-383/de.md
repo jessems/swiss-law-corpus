@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Verordnung vom 20. September 1999 über die Zollbegünstigung nach Verwendungszweck (Zollbegünstigungsverordnung, ZBV)"
 short: "ZBV"
 lang: "de"
-version: "2000-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20000601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20000601-de-pdf-a.pdf"
+version: "2000-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20000701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20000701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Zollbegünstigung nach Verwendungszweck
 (Zollbegünstigungsverordnung)
-vom 20. September 1999 (Stand am 13. Juni 2000)
+vom 20. September 1999 (Stand am 11. Juli 2000)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf den Bundesratsbeschluss vom 21. Juli 19421 betreffend Ermächtigung
@@ -214,8 +214,7 @@ Hartweizen, nicht denaturiert
 1001.
 Weichweizen
 90 31
-*
-Tarif-Nr.
+Tarif-Nr. *
 
 Zollansatz
 Fr. je 100 kg
@@ -233,12 +232,14 @@ Die Zulassung zum ermässigten Ansatz setzt voraus, dass die Früchte einen Fa10
 20 90 nicht als Weiterverarbeitung im Sinne der Verordnung.
 90 10
 90 29
+
 5
 
 Bereinigt gemäss Ziff. I der V des EFD vom 29. Sept. 1999 (AS 1999 2706), vom 30.
 Nov. 1999 (AS 1999 3550) , Ziff. II der V des EFD vom 10. Dez. 1999 (AS 2000 209),
 Ziff. I der V des EFD vom 19. Januar 2000 (AS 2000 321), vom 30. März 2000 (AS
-2000 1016), vom 7. April 2000 (AS 2000 1133) und vom 24. Mai 2000 (AS 2000 1432).
+2000 1016), vom 7. April 2000 (AS 2000 1133), vom 24. Mai 2000 (AS 2000 1432) und
+vom 29. Juni 2000 (AS 2000 1752).
 
 3
 
@@ -342,10 +343,10 @@ Futtermittelanfall
 10.50
 —.60
 8.50
-4.50
+5.50
 11.—
-12.50
-12.50
+13.50
+14.—
 
 *
 Tarif-Nr.
@@ -588,7 +589,7 @@ Ernährung ohne Futtermittelanfall
 10.—
 10.—
 
-14.40
+16.20
 10.—
 10.—
 
@@ -673,7 +674,7 @@ zur Teilentfettung für die
 menschliche Ernährung
 zu technischen Zwecken
 
-5.50
+6.50
 
 zur menschlichen
 Ernährung ohne Futtermittelanfall
