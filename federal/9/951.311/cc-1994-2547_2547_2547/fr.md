@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/2547_2547_2547"
 title: "Ordonnance du 19 octobre 1994 sur les fonds de placement (OFP)"
 short: "OFP"
 lang: "fr"
-version: "2004-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2547_2547_2547/20040501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2547_2547_2547-20040501-fr-pdf-a.pdf"
+version: "2004-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2547_2547_2547/20040801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2547_2547_2547-20040801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les fonds de placement
 951.311
 
 (OFP)
-du 19 octobre 1994 (Etat le 20 avril 2004)
+du 19 octobre 1994 (Etat le 27 juillet 2004)
 
 Le Conseil fédéral suisse,
 vu la loi fédérale du 18 mars 1994 sur les fonds de placement (LFP)1
@@ -158,11 +158,9 @@ Règles de placement
 
 1 Le règlement décrit les placements autorisés:
 
-a.
-
-par genre (droits de participation, créances; maisons d’habitation, immeubles
-à caractère commercial; métaux précieux, produits de base, etc.);
-
+a.6 par genre (droits de participation, créances, instruments financiers dérivés;
+maisons d’habitation, immeubles à caractère commercial; métaux précieux,
+produits de base, etc.);
 b.
 
 par secteur économique, pays ou groupe de pays.
@@ -194,6 +192,9 @@ Prix d’émission et de rachat; suppléments et déductions
 (art. 7, al. 3, let. c, LFP)
 
 Le règlement indique séparément les suppléments qui s’ajoutent à la valeur d’inventaire et les déductions dont celle-ci sera diminuée, notamment:
+
+6
+
 a.
 
 les rémunérations de la direction du fonds, de la banque dépositaire et des
@@ -204,6 +205,9 @@ b.
 
 les frais accessoires d’achat et de vente des placements (courtage, émoluments, frais de notaire, droits de mutation pour les fonds immobiliers, commissions de vente versées à des intermédiaires, commissions réglementaires
 de la direction, taxes, etc.), s’ils ne sont pas imputés à la fortune du fonds.
+
+Nouvelle teneur selon le ch. I de l'O du 23 juin 2004, en vigueur depuis le 1er août 2004
+(RO 2004 3535).
 
 3
 
@@ -259,16 +263,16 @@ les actifs du même segment.
 demnités requises dans le règlement.
 5 Les art. 7a et 7b sont applicables par analogie à la procédure de regroupement de
 
-segments.6
-Art. 7a7
+segments.7
+Art. 7a8
 
 Conditions du regroupement de fonds de placement
 (art. 7, al. 3, LFP)
 
 1
 
-6
 7
+8
 
 4
 
@@ -309,7 +313,7 @@ L’autorité de surveillance peut faire dépendre de conditions supplémentaire
 
 2
 
-Art. 7b8
+Art. 7b9
 
 Procédure de regroupement de fonds de placement
 
@@ -354,7 +358,7 @@ le rachat des parts.
 
 bourse ou hors bourse de sa part (art. 42 LFP).
 
-8
+9
 
 Introduit par le ch. I de l’O du 25 oct. 2000, en vigueur depuis le 1er janv. 2001
 (RO 2000 2713).
@@ -408,7 +412,7 @@ c.
 
 la gestion des comptes de parts;
 
-d.9
+d.10
 
 les prestations de services de nature administrative pour des fonds de placement et d’autres patrimoines analogues, tels que les portefeuilles collectifs
 internes des banques, les fondations de placement et les sociétés
@@ -425,17 +429,8 @@ Capital minimum
 
 La direction du fonds doit disposer d’un capital-actions intégralement libéré de
 1 million de francs au minimum.
-Art. 12
 
-Organisation
-(art. 9, al. 4, LFP)
-
-1 Le conseil d’administration se compose d’au moins trois membres.
-2 La direction réglemente son organisation, notamment la répartition des compéten-
-
-ces entre le conseil d’administration et l’organe de gestion.
-
-9
+10
 
 6
 
@@ -444,9 +439,20 @@ Nouvelle teneur selon le ch. I de l’O du 25 oct. 2000, en vigueur depuis le 1e
 
 Fonds de placement – O
 
-Art. 13
+Art. 12
 
 951.311
+
+Organisation
+(art. 9, al. 4, LFP)
+
+1 Le conseil d’administration se compose d’au moins trois membres.
+2 La direction garantit une organisation appropriée et adéquate, en particulier dans
+les domaines du management des risques, du système de contrôle interne (SCI) et du
+«compliance». Elle réglemente son organisation, en particulier la répartition des
+compétences entre le conseil d’administration et l’organe de gestion.11
+
+Art. 13
 
 Obligation d’informer
 (art. 9, al. 5, 10, al. 2, LFP)
@@ -492,7 +498,18 @@ tion, elle n’a aucun droit aux commissions réglementaires sur l’achat et la
 5 Aucun courtage n’est imputé à un fonds pour le transfert d’un investissement d’un
 
 fonds à un autre s’ils sont gérés par une même direction.
+
+11
+
+Nouvelle teneur selon le ch. I de l'O du 23 juin 2004, en vigueur depuis le 1er août 2004
+(RO 2004 3535).
+
+7
+
+951.311
 Art. 15
+
+Crédit
 
 Définition des fonds propres
 (art. 13 LFP)
@@ -507,15 +524,9 @@ b.
 
 les réserves ouvertes et le report à nouveau, déduction faite des pertes reportées;
 
-7
-
-951.311
-
-Crédit
-
 c.
 
-les réserves latentes constituées conformément à l’art. 669 du code des obligations10, à condition qu’elles soient attribuées à un compte spécial et reconnaissables comme fonds propres;
+les réserves latentes constituées conformément à l’art. 669 du code des obligations12, à condition qu’elles soient attribuées à un compte spécial et reconnaissables comme fonds propres;
 
 d.
 
@@ -547,8 +558,8 @@ Montant des fonds propres
 
 1 La direction doit disposer, comme fonds propres, des pourcentages suivants de la
 
-fortune totale des fonds de placement qu’elle gère, mais de 10 millions de francs au
-plus:
+fortune totale des fonds de placement qu’elle gère, mais de 20 millions de francs au
+plus:13
 a.
 
 1 pour cent des premiers 100 millions de francs;
@@ -558,30 +569,31 @@ b.
 3/ pour cent de la partie qui dépasse 100 mais n’excède pas 500 millions de
 4
 
-c.
-
-1/ pour cent de la partie qui excède 500 millions de francs.
-2
-
 francs;
 
+12
+13
+
+8
+
+RS 220
+Nouvelle teneur selon le ch. I de l'O du 23 juin 2004, en vigueur depuis le 1er août 2004
+(RO 2004 3535).
+
+Fonds de placement – O
+
+951.311
+
+c.14 1/2 % de la partie qui excède 500 millions mais n’excède pas 1 milliard de
+francs;
+d.15 1/4 % de la partie qui excède 1 milliard de francs.
 2 La proportion prescrite entre les fonds propres et la fortune totale des fonds de pla-
 
 cement gérés doit être maintenue en permanence.
 3 La direction déduit de ses fonds propres la valeur comptable de ses participations.
 4 Elle communique immédiatement les fonds propres manquants à l’autorité de surveillance.
 
-10
-
-8
-
-RS 220
-
-Fonds de placement – O
-
 Art. 17
-
-951.311
 
 Rapport de gestion
 
@@ -591,7 +603,7 @@ jours qui suivent son approbation par l’assemblée générale.
 2 Elle joint au rapport de gestion un état des fonds propres requis par la loi et existant
 
 le jour de l’établissement du bilan.
-3 Les dispositions du code des obligations11 déterminent l’établissement et la présen-
+3 Les dispositions du code des obligations16 déterminent l’établissement et la présen-
 
 tation des comptes annuels.
 Art. 18
@@ -614,7 +626,23 @@ Art. 19
 Obligation d’informer
 
 La banque dépositaire communique au réviseur le nom de la ou des personnes responsables, au sein de la banque, des tâches liées au fonds.
+
+14
+15
+16
+
+Nouvelle teneur selon le ch. I de l'O du 23 juin 2004, en vigueur depuis le 1er août 2004
+(RO 2004 3535).
+Introduite par le ch. I de l'O du 23 juin 2004, en vigueur depuis le 1er août 2004
+(RO 2004 3535).
+RS 220
+
+9
+
+951.311
 Art. 20
+
+Crédit
 
 Tâches
 (art. 19 LFP)
@@ -635,16 +663,6 @@ Délai d’opposition, entrée en vigueur et paiement en espèces
 (art. 21, al. 4 et 6, LFP)
 
 L’art. 8 s’applique par analogie au changement de banque dépositaire.
-
-11
-
-RS 220
-
-9
-
-951.311
-
-Crédit
 
 Section 4
 
@@ -690,36 +708,26 @@ remplissent les conditions énoncées à l’al. 1.
 3 Elle peut en outre subordonner l’octroi de l’autorisation à l’assujettissement du dis-
 
 tributeur aux directives correspondantes d’une organisation professionnelle.
-Art. 2312
+
+10
+
+Fonds de placement – O
+
+Art. 2317
+
+951.311
 
 Exemptions de l’obligation d’obtenir une autorisation
 (art. 22, al. 4, LFP)
 
 Les directions, les banques au sens de la loi fédérale du 8 novembre 1934 sur les
-banques et les caisses d’épargne13, les négociants en valeurs mobilières au sens de la
-loi du 24 mars 1995 sur les bourses14, La Poste Suisse et les institutions d’assurance
-au sens de la loi du 23 juin 1978 sur la surveillance des assurances15 sont exemptés
+banques et les caisses d’épargne18, les négociants en valeurs mobilières au sens de la
+loi du 24 mars 1995 sur les bourses19, La Poste Suisse et les institutions d’assurance
+au sens de la loi du 23 juin 1978 sur la surveillance des assurances20 sont exemptés
 de l’obligation faite aux distributeurs d’obtenir une autorisation.
-
-12
-13
-14
-15
-
-10
-
-Nouvelle teneur selon le ch. II 64 de l’O du 1 déc. 1997, en vigueur depuis le
-1er janv. 1998 (RO 1997 2779).
-RS 952.0
-RS 954.1
-RS 961.01
-
-Fonds de placement – O
 
 Section 5
 Art. 24
-
-951.311
 
 Investisseurs
 Paiement; titrisation des parts
@@ -727,10 +735,10 @@ Paiement; titrisation des parts
 
 1 Comme domicile de paiement, il y a lieu de prévoir une banque au sens de la loi
 
-fédérale du 8 novembre 1934 sur les banques et les caisses d’épargne16 ou La Poste
-Suisse.17
+fédérale du 8 novembre 1934 sur les banques et les caisses d’épargne21 ou La Poste
+Suisse.22
 2 Lorsque l’investisseur exige un certificat, ses droits doivent être incorporés dans
-des papiers-valeurs (art. 965 CO18) sans valeur nominale, libellés au nom d’une personne déterminée ou au porteur. Les certificats libellés au nom d’une personne déterminée sont créés comme des titres à ordre (art. 967 et 1145 CO).
+des papiers-valeurs (art. 965 CO23) sans valeur nominale, libellés au nom d’une personne déterminée ou au porteur. Les certificats libellés au nom d’une personne déterminée sont créés comme des titres à ordre (art. 967 et 1145 CO).
 3 Des certificats ne peuvent être émis qu’après paiement en espèces du prix d’émis-
 
 sion.
@@ -750,7 +758,31 @@ inférieur à quatre par an.
 2 L’autorité de surveillance peut, dans des cas justifiés, prescrire d’autres délais de
 
 dénonciation.
+
+17
+18
+19
+20
+21
+22
+23
+
+Nouvelle teneur selon le ch. II 64 de l’O du 1 déc. 1997, en vigueur depuis le
+1er janv. 1998 (RO 1997 2779).
+RS 952.0
+RS 954.1
+RS 961.01
+RS 952.0
+Nouvelle teneur selon le ch. II 64 de l’O du 1 déc. 1997, en vigueur depuis le
+1er janv. 1998 (RO 1997 2779).
+RS 220
+
+11
+
+951.311
 Art. 26
+
+Crédit
 
 Délai accordé à la direction pour le remboursement
 (art. 24, al. 3, LFP)
@@ -758,11 +790,6 @@ Délai accordé à la direction pour le remboursement
 1 La direction peut prévoir dans le règlement que le remboursement sera provisoi-
 
 rement et exceptionnellement différé:
-
-16
-17
-18
-
 a.
 
 lorsqu’un marché, qui constitue la base de l’évaluation d’une part importante
@@ -778,18 +805,7 @@ c.
 
 lorsqu’en raison de restrictions imposées au trafic des devises ou de restrictions frappant d’autres transferts de valeurs patrimoniales les activités concernant le fonds sont paralysées;
 
-RS 952.0
-Nouvelle teneur selon le ch. II 64 de l’O du 1 déc. 1997, en vigueur depuis le
-1er janv. 1998 (RO 1997 2779).
-RS 220
-
-11
-
-951.311
-
-Crédit
-
-d.19 lors de dénonciations importantes pouvant affecter de manière considérable
+d.24 lors de dénonciations importantes pouvant affecter de manière considérable
 les intérêts des autres investisseurs.
 2 Elle informera sans tarder l’organe de révision, l’autorité de surveillance et, de ma-
 
@@ -828,26 +844,7 @@ transférer à celle-ci les droits et les devoirs découlant des contrats de pla
 
 par la loi, les créances et la propriété sur les droits et les choses faisant partie du
 fonds.
-
-Chapitre 3
-Section 1
-
-Règles de placement
-Dispositions générales
-
-Art. 29
-
-Respect des règles de placement
-(art. 43 LFP)
-
-1 Les taux limites indiqués au chap. 3 s’appliquent à la fortune totale des fonds es-
-
-timée à la valeur vénale; ils doivent être respectés en permanence.
-2 Lorsque les limites sont dépassées par suite de variations du marché ou de la for-
-
-tune du fonds (p. ex. suite à l’exercice de droits de souscription préférentiels), le vo-
-
-19
+24
 
 12
 
@@ -856,16 +853,30 @@ Introduite par le ch. I de l’O du 25 oct. 2000, en vigueur depuis le 1er janv.
 
 Fonds de placement – O
 
+Chapitre 3
+Section 1
+Art. 29
+
 951.311
 
-lume des placements doit être réduit au taux admissible dans un délai raisonnable en
+Règles de placement
+Dispositions générales
+Respect des règles de placement
+(art. 43 LFP)
+
+1 Les taux limites indiqués au chap. 3 s’appliquent à la fortune totale des fonds es-
+
+timée à la valeur vénale; ils doivent être respectés en permanence.
+2 Lorsque les limites sont dépassées par suite de variations du marché ou de la for-
+
+tune du fonds (p. ex. suite à l’exercice de droits de souscription préférentiels), le volume des placements doit être réduit au taux admissible dans un délai raisonnable en
 tenant compte des intérêts des investisseurs.
-3 Les nouveaux fonds en valeurs mobilières doivent respecter les limites de place-
+3 Les fonds en valeurs mobilières et de la catégorie «autres fonds» doivent respecter
 
-ment trois mois après la date de libération de la première émission.
-4 Les nouveaux fonds immobiliers doivent respecter les limites de placement deux
+les limites de placement six mois après la date de libération de la première émission.25
+4 Les fonds immobiliers doivent respecter les limites de placement deux ans après la
 
-ans après la date de libération de la première émission.
+date de libération de la première émission.26
 5 A la demande de la direction, l’autorité de surveillance peut prolonger les délais
 
 prévus aux al. 3 et 4.
@@ -881,49 +892,35 @@ Section 2
 
 Fonds en valeurs mobilières
 
-Art. 31
+Art. 3127
 
 Principes
-a. Placements admis
-(art. 32 LFP)
+a. Placements admis pour les fonds en valeurs mobilières
 
-1 Sont admis comme placements de fonds en valeurs mobilières:
+1 Sont admis comme placements pour les fonds en valeurs mobilières:
+
+25
+26
+27
 
 a.
 
-des papiers-valeurs et des droits-valeurs au sens de l’art. 32, al. 1, de la loi
-s’ils contiennent un droit de participation ou un droit créance;
+des valeurs mobilières;
 
-b.20 des warrants sur ces droits, sous réserve de l’art. 36, al. 4;
+b.
+
+des parts de fonds en valeurs mobilières et de la catégorie «autres fonds» qui
+remplissent les exigences fixées à l’art. 40;
+
 c.
 
-des parts d’autres fonds en valeurs mobilières;
-
-d.
-
-des instruments du marché financier, reconnus par l’autorité de surveillance
-comme valeurs mobilières;
-
-e.
-
-des avoirs en banque jusqu’à 25 pour cent de la fortune du fonds.
-
-2 Les instruments financiers dérivés au sens de l’art. 36 ne sont pas considérés
-
-comme des valeurs mobilières.
-3 L’admission de valeurs mobilières nouvellement émises à une bourse ou à un autre
-
-marché réglementé ouvert au public doit être prévue dans les conditions d’émission
-et obtenue dans un délai d’un an, faute de quoi les titres seront vendus dans un délai
-d’un mois.
-4 La direction d’un fonds en valeurs mobilières peut placer au maximum 10 pour
-
-cent de la fortune du fonds:
-
-20
-
-Nouvelle teneur selon le ch. I de l’O du 25 oct. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2713).
+des instruments du marché monétaire au sens de l’art. 41a, al. 1;
+Nouvelle teneur selon le ch. I de l'O du 23 juin 2004, en vigueur depuis le 1er août 2004
+(RO 2004 3535).
+Nouvelle teneur selon le ch. I de l'O du 23 juin 2004, en vigueur depuis le 1er août 2004
+(RO 2004 3535).
+Nouvelle teneur selon le ch. I de l'O du 23 juin 2004, en vigueur depuis le 1er août 2004
+(RO 2004 3535).
 
 13
 
@@ -931,30 +928,39 @@ Nouvelle teneur selon le ch. I de l’O du 25 oct. 2000, en vigueur depuis le 1e
 
 Crédit
 
-a.
+d.
 
-en papiers-valeurs et en droits-valeurs qui ne satisfont pas aux exigences
-mentionnées à l’art. 32, al. 1, de la loi;
+des avoirs à vue et à terme jusqu’à échéance de douze mois auprès de banques qui ont leur siège en Suisse ou dans un pays membre de l’Union européenne ou dans un autre Etat si la banque est soumise dans son pays
+d’origine à une surveillance comparable à celle exercée en Suisse;
 
-b.
+e.
 
-en droits de créance qui ne sont pas des instruments du marché monétaire et
-qui, d’après leurs caractéristiques, peuvent être assimilés à des valeurs mobilières, qui sont aliénables et transférables et dont la valeur peut être déterminée lors de toute émission ou de tout rachat des parts.
+des instruments financiers dérivés au sens de l’art. 36.
 
-5 Les placements au sens de l’al. 4 ne peuvent, en tout, excéder 10 pour cent de la
+2 On entend par valeurs mobilières les papiers-valeurs et les droits-valeurs au sens de
 
-fortune du fonds.
-6 Les fonds en valeurs mobilières ne peuvent pas acquérir de certificats sur métaux
+l’art. 32, al. 1, de la loi qui incorporent un droit de participation ou de créance ou le
+droit d’acquérir de tels papiers-valeurs ou droits-valeurs par souscription ou
+échange, comme notamment les warrants.
+3 L’admission de valeurs mobilières nouvellement émises à une bourse ou à un autre
 
-précieux ni d’autres titres sur matières premières.
-Art. 3221
+marché réglementé ouvert au public doit être prévue dans les conditions d’émission
+et obtenue dans un délai d’un an, faute de quoi les titres seront vendus dans un délai
+d’un mois.
+4 Au maximum 10 % de la fortune du fonds peuvent être investis en placements au-
+
+tres que ceux mentionnés à l’al. 1.
+5 Les placements en métaux précieux, certificats sur métaux précieux ainsi qu’en
+
+d’autres titres sur matières premières ne sont pas admis.
+Art. 3228
 
 b. Liquidités
 (art. 32, al. 3, LFP)
 
 On entend par liquidités les avoirs en banque et les prétentions découlant d’opérations de mise ou de prise en pension, à vue et à terme jusqu’à échéance de douze
 mois.
-Art. 3322
+Art. 3329
 
 Techniques et instruments de placement
 a. Prêts de valeurs mobilières (securities lending) et opérations de
@@ -963,25 +969,16 @@ mise ou de prise en pension (Repo, Reverse Repo)
 
 1 Le prêt de valeurs mobilières et les opérations de mise ou de prise en pension ne
 
-peuvent être effectués que dans les limites de la gestion courante de la fortune du
-fonds. La banque dépositaire répond de la conformité aux conditions du marché et
-aux exigences professionnelles de l’exécution du prêt de valeurs mobilières et des
-opérations de mise ou de prise en pension.
+sont admis qu’aux fins d’une gestion efficace de la fortune du fonds. La banque dépositaire répond de la conformité aux conditions du marché et aux exigences professionnelles de l’exécution du prêt de valeurs mobilières et des opérations de mise ou
+de prise en pension. 30
 2 Des banques, des courtiers, des sociétés d’assurance et des organismes de clearing
 
 peuvent être appelés au titre d’emprunteurs du prêt de valeurs mobilières s’ils sont
 experts en la matière et s’ils fournissent des sûretés correspondant au volume et au
 risque des affaires envisagées. Les opérations de mise ou de prise en pension peuvent être effectuées avec les emprunteurs précités aux mêmes conditions.
-3 Le prêt de valeurs mobilières et les opérations de mise ou de prise en pension sont
-
-réglés par un contrat-type.
-4 Le prêt de valeurs mobilières et les opérations de mise ou de prise en pension en
-
-tant que Reverse Repo ne sont pas considérés comme un octroi de crédits au sens de
-l’art. 34, al. 1.
-
-21
-22
+28
+29
+30
 
 14
 
@@ -989,11 +986,20 @@ Nouvelle teneur selon le ch. I de l’O du 25 oct. 2000, en vigueur depuis le 1e
 (RO 2000 2713).
 Nouvelle teneur selon le ch. I de l’O du 25 oct. 2000, en vigueur depuis le 1er janv. 2001
 (RO 2000 2713).
+Nouvelle teneur selon le ch. I de l'O du 23 juin 2004, en vigueur depuis le 1er août 2004
+(RO 2004 3535).
 
 Fonds de placement – O
 
 951.311
 
+3 Le prêt de valeurs mobilières et les opérations de mise ou de prise en pension sont
+
+réglés par un contrat-type.
+4 Le prêt de valeurs mobilières et les opérations de mise ou de prise en pension en
+
+tant que Reverse Repo ne sont pas considérés comme un octroi de crédits au sens de
+l’art. 34, al. 1.
 5 Les opérations de mise ou de prise en pension en tant que Repo sont considérées
 
 comme un octroi de crédits au sens de l’art. 34, al. 2, à moins que les avoirs obtenus
@@ -1019,140 +1025,190 @@ c. Droits de gage grevant la fortune du fonds
 vent mettre plus de 25 pour cent de la fortune du fonds en gage ou en garantie.
 2 Elles ne peuvent grever de cautions la fortune du fonds.
 
-Art. 36
+Art. 3631
 
-d. instruments financiers dérivés23
+Instruments financiers dérivés
 (art. 34, al. 2, let. e, LFP)
 
-1 Les instruments financiers dérivés sont admis dans les limites de la gestion cou-
+1 Les instruments financiers dérivés sont admis aux fins d’une gestion efficace de la
 
-rante de la fortune du fonds:
+fortune du fonds:
 a.
 
-si, directement ou indirectement, ils ont pour objet des valeurs mobilières au
-sens de l’art. 31, al. 1; et
+si les sous-jacents sont des placements au sens de l’art. 31, al. 1, let. a à e, ou
+des indices financiers, des taux d’intérêts, des taux de change ou des devises;
 
-b.24 ...
+b.
+
+si les sous-jacents sont admis comme placements selon le règlement du
+fonds;
+
 c.
 
 s’ils sont négociés en bourse ou sur un autre marché réglementé ouvert au
-public ou si la société avec laquelle la direction conclut ce genre d’opérations remplit les conditions à fixer par l’autorité de surveillance;
+public;
 
-d.25 s’ils n’exercent aucun effet de levier sur la fortune du fonds ni ne correspondent à une vente à découvert.
-2 Ils sont autorisés si les risques qui en résultent ou qui sont à prévoir sont couverts
+d.
 
-par des actifs du fonds.
-3 Ils peuvent également être utilisés pour couvrir des risques de change.
-4 Les warrants au sens de l’art. 31, al. 1, let. b, sont à traiter comme des instruments
-financiers dérivés.26
+s’ils n’exercent aucun effet de levier sur la fortune du fonds ni ne correspondent à une vente à découvert.
 
-23
-24
-25
-26
+2 Pour les opérations sur des instruments dérivés OTC (opérations OTC), les exigen-
 
-Nouvelle teneur selon le ch. I de l’O du 25 oct. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2713).
-Abrogée par le ch. I de l’O du 25 oct. 2000 (RO 2000 2713).
-Introduit par le ch. I de l’O du 25 oct. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2713).
-Introduit par le ch. I de l’O du 25 oct. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2713).
+ces suivantes doivent en outre être remplies:
+a.
+
+31
+
+la contrepartie doit être une banque ou un institut financier spécialisés dans
+ce genre d’opérations et soumis à une surveillance.
+Nouvelle teneur selon le ch. I de l'O du 23 juin 2004, en vigueur depuis le 1er août 2004
+(RO 2004 3535).
 
 15
 
 951.311
-Art. 36a27
+b.
 
 Crédit
 
-Dispositions spéciales
-a. Domaine d’application des dispositions sur la répartition
-des risques
-(art. 33 LFP)
+les instruments dérivés OTC doivent être négociables chaque jour et doivent
+pouvoir être évalués de manière fiable et reconstitués en tout temps.
 
-Les dispositions sur la répartition des risques des art. 37 à 41 sont applicables:
-a.
+3 Les instruments financiers dérivés, à l’exception des instruments financiers dérivés
 
-aux placements au sens de l’art. 31;
+basés sur des indices, et les créances envers les contreparties résultant d’opérations
+sur OTC doivent être inclus dans les prescriptions de répartition des risques figurant
+dans les art. 37 à 40.
+4 Les warrants assimilés à des instruments financiers dérivés.
 
-b.
+Art. 36a32
+Art. 3733
 
-aux liquidités au sens de l’art. 32 qui ne sont pas conservées par la banque
-dépositaire;
+Prescriptions relatives à la répartition des risques pour les fonds
+en valeurs mobilières
 
-c.
+1 La direction d’un fonds en valeurs mobilières peut placer, y compris les instru-
 
-aux instruments financiers dérivés au sens de l’art. 36;
+ments financiers dérivés, au maximum 10 % de la fortune du fonds sous la forme de
+valeurs mobilières ou d’instruments du marché monétaire d’un même émetteur. La
+valeur totale des valeurs mobilières et des instruments du marché monétaire des
+émetteurs auprès desquels plus de 5 % de la fortune du fonds ont été placés, ne peut
+dépasser 40 % de la fortune du fonds.
+2 La direction peut investir au maximum 20 % de la fortune du fonds dans des avoirs
 
-d.
+à vue et à terme auprès d’une même banque. Dans cette limite, aussi bien les liquidités (art. 32) que les avoirs en banque (art. 31, al. 1, let. d) doivent être pris en
+considération.
+3 La direction peut investir au maximum 5 % de la fortune du fonds dans des opéra-
 
-aux prétentions découlant d’affaires liées à des instruments financiers dérivés. L’autorité de surveillance règle les exceptions.
+tions sur des instruments financiers dérivés OTC auprès d’une même contrepartie. Si
+la contrepartie est une banque au sens de l’art. 31, al. 1, let. d, la limite est augmentée à 10 % de la fortune du fonds.
+4 Les placements, les avoirs et les créances auprès d’un même établissement selon
 
-Art. 37
+les al. 1 à 1ter ne doivent pas dépasser 20 % de la fortune du fonds.
+5 Les restrictions fixées à al. 1 et 3 et à l’art. 38, al. 1, ne peuvent pas être cumulées.
+6 Pour les fonds comportant différents segments, ces restrictions sont valables pour
 
-b. Limitation des placements dans des valeurs mobilières d’un même
-émetteur28
-(art. 32 à 34 LFP)
+chaque segment.
+7 Les sociétés qui forment un groupe sur la base de prescriptions internationales en
 
-1 Les fonds en valeurs mobilières peuvent placer au maximum 10 pour cent de la
+matière d’établissement des comptes doivent être considérées comme un seul émetteur.
 
-fortune du fonds sous la forme de valeurs mobilières d’un même émetteur. Toutefois, la valeur totale des valeurs mobilières d’émetteurs, dans lesquelles plus de 5
-pour cent de la fortune du fonds ont été investis, ne peut dépasser 40 pour cent de la
-fortune du fonds.
-2 Ils peuvent investir au maximum 35 pour cent de la fortune du fonds dans des valeurs mobilières d’un même émetteur si celles-ci sont émises ou garanties par un
-Etat ou une collectivité de droit public d’un pays de l’Organisation de coopération et
-de développement économique (OCDE) ou par des institutions internationales à caractère public dont la Suisse ou un Etat membre de l’Union européenne fait partie.
-Ils mentionneront l’émetteur ou le garant dans le règlement et dans le prospectus.
-3 Les restrictions énumérées aux al. 1 et 2 ne peuvent être cumulées.
-4 Les restrictions précitées s’appliquent à chaque segment des fonds à segments mul-
-
-tiples.
-Art. 38
-
-c. Exceptions aux restrictions de placement en valeurs mobilières
-d’un même émetteur29
-(art. 32 à 34 LFP)
-
-1 Les fonds en valeurs mobilières peuvent investir, avec l’assentiment de l’autorité
-
-de surveillance, jusqu’à 100 pour cent de la fortune du fonds dans des valeurs mobilières d’un même émetteur si celles-ci sont émises ou garanties par un Etat, une collectivité de droit public d’un pays de l’OCDE ou par des institutions internationales
-27
-28
-29
+32
+33
 
 16
 
-Introduit par le ch. I de l’O du 25 oct. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2713).
-Nouvelle teneur selon le ch. I de l’O du 25 oct. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2713).
-Nouvelle teneur selon le ch. I de l’O du 25 oct. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2713).
+Introduit par le ch. I de l’O du 25 oct. 2000 (RO 2000 2713). Abrogé par le ch. I de l'O du
+23 juin 2004, avec effet au 1er août 2004 (RO 2004 3535).
+Nouvelle teneur selon le ch. I de l'O du 23 juin 2004, en vigueur depuis le 1er août 2004
+(RO 2004 3535).
 
 Fonds de placement – O
 
+Art. 37a34
+
 951.311
 
-à caractère public dont la Suisse ou un Etat membre de l’Union européenne fait partie.
-2 L’autorité de surveillance délivre l’autorisation lorsque la protection des investis-
+Dérogations pour les fonds indiciels
+(art. 32 à 34 LFP)
 
-seurs n’est pas menacée.
-3 Les placements doivent être répartis en valeurs mobilières appartenant à six émis-
+1 La direction d’un fonds en valeurs mobilières peut investir au maximum 20 % de la
 
-sions différentes au moins. Au maximum 30 pour cent de la fortune du fonds peuvent être placés en valeurs mobilières d’une même émission.
-4 Les fonds en valeurs mobilières mentionnent l’autorisation spéciale accordée par
+fortune du fonds dans des valeurs mobilières ou des instruments du marché monétaire d’un même émetteur:
+a.
 
-l’autorité de surveillance dans le prospectus et dans les publications promotionnelles. Ils mentionnent également l’émetteur ou le garant lorsque plus de 35 pour cent
-de la fortune du fonds sont placés dans ses émissions.
-5 Lorsqu’un fonds en valeurs mobilières a investi plus de 35 pour cent de la fortune
+si le règlement du fonds prévoit de reproduire un indice déterminé, reconnu
+par l’autorité de surveillance pour les droits de participation et de créance
+(fonds indiciel), et
 
-du fonds dans des valeurs mobilières d’émetteurs définis à l’al. 1, il doit citer expressément ces derniers et leurs garants dans le règlement.
+b.
+
+si l’indice est suffisamment diversifié, représentatif du marché auquel il se
+réfère et est publié de façon appropriée.
+
+2 Cette limite est augmentée à 35 % pour les valeurs mobilières et les instruments du
+
+marché monétaire d’un même émetteur qui domine largement certains marchés réglementés. Cette dérogation n’est autorisée que pour un seul émetteur.
+Art. 3835
+
+Dérogations pour les placements émis ou garantis par les institutions
+de droit public
+
+1 La direction peut investir au maximum 35 % de la fortune du fonds en valeurs mo-
+
+bilières ou en instruments du marché monétaire d’un même émetteur si ceux-ci sont
+émis ou garantis par un Etat ou une collectivité de droit public d’un pays de
+l’Organisation de coopération et de développement économique (OCDE) ou par des
+institutions internationales à caractère public dont la Suisse ou un Etat membre de
+l’Union européenne fait partie. Elle mentionne l’émetteur ou le garant dans le
+règlement et dans le prospectus.
+2 Elle peut investir, avec l’autorisation de l’autorité de surveillance, jusqu’à 100 %
+
+de la fortune du fonds dans de telles valeurs mobilières ou de tels instruments du
+marché monétaire d’un même émetteur. Dans ce cas, elle observera les règles suivantes:
+
+34
+35
+
+a.
+
+les placements doivent être investis en valeurs mobilières ou en instruments
+du marché monétaire et répartis sur six émissions différentes au moins;
+
+b.
+
+au maximum 30 % de la fortune du fonds peuvent être placés en valeurs mobilières ou en instruments du marché monétaire d’une même émission;
+
+c.
+
+l’autorisation spéciale accordée par l’autorité de surveillance doit être mentionnée dans le prospectus ainsi que dans les publications promotionnelles.
+
+d.
+
+les émetteurs auprès desquels plus de 35 % de la fortune du fonds ont été investis et les garants correspondants doivent également être mentionnés dans
+le règlement.
+
+Introduit par le ch. I de l'O du 23 juin 2004, en vigueur depuis le 1er août 2004
+(RO 2004 3535).
+Nouvelle teneur selon le ch. I de l'O du 23 juin 2004, en vigueur depuis le 1er août 2004
+(RO 2004 3535).
+
+17
+
+951.311
+
+Crédit
+
+3 L’autorité de surveillance donne son autorisation si la protection des investisseurs
+
+n’est pas menacée.
+4 La limite de 40 % prescrite à l’art. 37, al. 1, ne s’applique pas aux investissements
+
+autorisés par le présent article.
 Art. 39
 
-d. Limitation de la participation détenue dans le capital d’un seul
-émetteur30
-(art. 32 à 34 LFP)
+Limitation de la participation détenue dans le capital d’un seul
+émetteur36
 
 1 La direction ne peut acquérir pour aucun des fonds en valeurs mobilières qu’elle
 
@@ -1161,95 +1217,228 @@ vote ou qui lui permettent d’exercer une influence notable sur la gestion d’
 2 L’autorité de surveillance peut accorder des dérogations si la direction prouve
 
 qu’elle n’exerce pas d’influence notable.
-3 En outre, une direction ne peut acquérir plus de 10 pour cent d’actions sans droits
-
-de vote ou d’obligations d’un même émetteur.
-4 La limitation prévue à l’al. 3 n’est pas applicable si, au moment de l’acquisition, le
-
-montant brut des obligations ne peut être calculé.
-5 Les limitations prévues aux al. 1 et 3 ne s’appliquent pas aux valeurs mobilières
-
-émises ou garanties par un Etat, par une collectivité de droit public d’un pays de
-l’OCDE ou par des institutions internationales à caractère public dont la Suisse ou
-un Etat membre de l’Union européenne fait partie.
-
-30
-
-Nouvelle teneur selon le ch. I de l’O du 25 oct. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2713).
-
-17
-
-951.311
-Art. 40
-
-Crédit
-
-e. Investissements de fonds en valeurs mobilières dans d’autres
-fonds en valeurs mobilières31
-(art. 34, al. 1, LFP)
-
-1 Sous réserve de l’art. 41, la direction d’un fonds en valeurs mobilières ne peut pla-
-
-cer que 10 pour cent au plus de la fortune du fonds dans des parts d’autres fonds en
-valeurs mobilières.
-2 Elle peut, avec l’assentiment de l’autorité de surveillance, effectuer des placements
-
-dans des parts d’autres fonds gérés par elle-même. Ces fonds doivent mentionner
-dans leur règlement les secteurs géographiques ou industriels dans lesquels ils sont
-spécialisés. Il y aura lieu de souligner la nature de ces placements dans le règlement
-et dans le prospectus. Aucun frais ou émolument ne peut être imputé à la fortune du
-fonds.
-3 Un fonds en valeurs mobilières ne peut acquérir que 10 pour cent au plus des parts
-
-d’un autre fonds en valeurs mobilières.
-Art. 41
-
-f. Fonds de fonds en valeurs mobilières (funds of ucits)32
-(art. 34, al. 1, LFP)
-
-1 Les fonds de fonds en valeurs mobilières placent leurs actifs exclusivement dans
-
-des parts d’autres fonds en valeurs mobilières.
-2 La direction d’un fonds de fonds en valeurs mobilières ne peut:
+3 La direction peut acquérir, en outre, pour un fonds en valeurs mobilières:
 
 a.
 
-acquérir aucune part d’un autre fonds de fonds en valeurs mobilières;
+au plus 10 % d’actions sans droit de vote, d’obligations ou d’instruments du
+marché monétaire d’un même émetteur;
 
 b.
 
-placer plus de 20 pour cent de sa fortune dans des parts d’un même fonds en
-valeurs mobilières.
+25 % des parts d’autres fonds de placement qui remplissent les exigences
+fixées à l’art. 40. 37
 
-3 Elle doit:
+4 La limitation prévue à l’al. 3 n’est pas applicable si, au moment de l’acquisition, le
 
-31
-32
+montant brut des obligations, des instruments du marché monétaire ou des parts
+d’autres fonds ne peut être calculé. 38
+5 Les limitations prévues aux al. 1 et 3 ne s’appliquent pas aux valeurs mobilières et
+
+aux instruments du marché monétaire émis ou garantis par un Etat, par une collectivité de droit public d’un pays de l’OCDE ou par des institutions internationales à
+caractère public dont la Suisse ou un Etat membre de l’Union européenne fait partie.39
+Art. 4040
+
+Investissements dans des fonds en valeurs mobilières
+et dans d’autres fonds
+
+1 La direction d’un fonds en valeurs mobilières ne peut effectuer des placements en
+
+parts d’autres fonds en valeurs mobilières ou en parts d’autres fonds que si:
+a.
+
+36
+37
+38
+39
+40
 
 18
 
-a.
-
-décrire dans le règlement du fonds et dans le prospectus le genre de fonds en
-valeurs mobilières dans lesquels elle est habilitée à investir;
-
-b.
-
-indiquer de façon détaillée dans le prospectus la totalité des rémunérations,
-des frais, des charges fiscales, des commissions et des autres dépenses qui
-peuvent être mis directement ou indirectement à la charge de l’investisseur.
-
-Nouvelle teneur selon le ch. I de l’O du 25 oct. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2713).
-Nouvelle teneur selon le ch. I de l’O du 25 oct. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2713).
+leurs règlements ou leurs statuts limitent pour leur part à 10 % au total les
+placements dans d’autres fonds;
+Nouvelle teneur selon le ch. I de l'O du 23 juin 2004, en vigueur depuis le 1er août 2004
+(RO 2004 3535).
+Nouvelle teneur selon le ch. I de l'O du 23 juin 2004, en vigueur depuis le 1er août 2004
+(RO 2004 3535).
+Nouvelle teneur selon le ch. I de l'O du 23 juin 2004, en vigueur depuis le 1er août 2004
+(RO 2004 3535).
+Nouvelle teneur selon le ch. I de l'O du 23 juin 2004, en vigueur depuis le 1er août 2004
+(RO 2004 3535).
+Nouvelle teneur selon le ch. I de l'O du 23 juin 2004, en vigueur depuis le 1er août 2004
+(RO 2004 3535).
 
 Fonds de placement – O
 
-Section 3
+951.311
+
+b.
+
+pour ces fonds, en relation avec leur but, leur organisation, leur politique de
+placement, la protection des investisseurs, la répartition des risques,
+l’émission et le rachat des parts et le contenu des rapports annuel et semestriel sont comparables aux dispositions d’un fonds en valeurs mobilières;
+
+c.
+
+dans le pays où la direction a son siège, ces fonds sont autorisés en tant que
+fonds de placement et sont soumis à une surveillance de l’Etat visant la protection des investisseurs comparable à celle de la Suisse et que l’entraide
+internationale est garantie;
+
+2 La direction d’un fonds en valeurs mobilières peut placer, au maximum:
+
+a.
+
+20 % de la fortune du fonds dans des parts d’un même fonds en valeurs mobilières ou d’un autre fonds, et
+
+b.
+
+30 % de la fortune du fonds dans des parts de fonds de placement qui ne sont
+ni des fonds en valeurs mobilières ni des autres fonds, mais qui remplissent
+les conditions de la directive OPCVM de l’Union européenne41 à moins que
+le règlement ne prévoie un pourcentage plus élevé.
+
+3 La direction d’un fonds en valeurs mobilières n’est pas tenue de respecter les rè-
+
+gles de répartition des risques au sens des art. 37 à 39 pour les placements dans des
+fonds en valeurs mobilières et dans d’autres fonds.
+4 Lorsque la direction acquiert des parts d’un fonds en valeurs mobilières ou d’un
+autre fonds géré directement ou indirectement par elle-même ou par une société à
+laquelle la direction est liée dans le cadre d’une communauté de gestion ou de
+contrôle ou par une participation directe ou indirecte de plus que 10 % du capital ou
+des voix, aucune commission d’émission ou de rachat ne peut être débitée.
+5 Lorsque la direction peut placer selon le règlement plus de 49 % de la fortune du
+
+fonds dans des fonds en valeurs mobilières ou dans d’autres fonds:
+
+41
+
+a.
+
+le règlement du fonds, le prospectus simplifié et le prospectus détaillé doivent mentionner le taux maximal total de la commission de gestion des fonds
+dans lesquels des investissements sont effectués;
+
+b.
+
+le rapport annuel doit contenir le taux de la commission de gestion débitée
+au fonds en valeurs mobilières ainsi que le taux maximal de la commission
+de gestion des fonds en valeurs mobilières et des autres fonds dans lesquels
+des investissements sont effectués.
+
+Directive 85/611/CEE du Conseil des Communautés européennes du 20 déc. 1985 portant
+coordination des dispositions législatives, réglementaires et administratives concernant
+certains organismes de placements collectifs en valeurs mobilières (OPCVM) (JO1 L 375.
+p. 3); Directive 2001/107/CE du Parlement européen et du Conseil du 21 janv. 2002
+modifiant la directive 85/611/CEE du Conseil portant coordination des dispositions
+législatives, réglementaires et administratives concernant certains organismes de
+placements collectifs en valeurs mobilières (OPCVM) en vue d’introduire une
+réglementation relative aux sociétés de gestion et aux prospectus simplifiés (JO1 L 41.
+p. 20); Directive 2001/108/CE du Parlement européen et du Conseil du 21 janv. 2002
+modifiant la directive 85/611/CEE du Conseil portant coordination des dispositions
+législatives, réglementaires et administratives concernant certains organismes de
+placements collectifs en valeurs mobilières (OPCVM), en ce qui concerne les placements
+des OPCVM (JO1 L 41 p.35).
+
+19
 
 951.311
+Art. 4142
+
+Crédit
+
+Instruments du marché monétaire
+(art. 32 LFP)
+
+1 La direction d’un fonds en valeurs mobilières peut acquérir des instruments du
+
+marché monétaire s’ils sont liquides et peuvent être évalués et s’ils sont négociés en
+bourse ou sur un autre marché réglementé ouvert au public.
+2 Les instruments du marché monétaire qui ne sont pas négociés en bourse ou sur un
+
+autre marché réglementé ouvert au public ne peuvent être acquis que si l’émission
+ou l’émetteur est soumis aux dispositions sur la protection des créanciers et des investisseurs et si les instruments du marché monétaire sont émis ou garantis par:
+a.
+
+la Banque nationale suisse;
+
+b.
+
+la banque centrale d’un Etat membre de l’Union européenne;
+
+c.
+
+la Banque centrale européenne;
+
+d.
+
+l’Union européenne;
+
+e.
+
+la Banque européenne d’investissement;
+
+f.
+
+l’OCDE;
+
+g.
+
+un autre Etat, y compris par les Etats qui le composent;
+
+h.
+
+une organisation internationale à caractère public dont la Suisse ou au moins
+un Etat membre de l’Union européenne fait partie;
+
+i.
+
+une corporation de droit public;
+
+j.
+
+une entreprise dont les valeurs mobilières sont négociées en bourse ou sur un
+autre marché réglementé ouvert au public;
+
+k.
+
+une banque, un négociant en valeurs mobilières ou une autre institution soumis à une surveillance comparable à celle exercée en Suisse.
+
+Art. 41a43
+
+Obligations d’informer particulières dans le prospectus
+(art. 50 LFP)
+
+1 Le prospectus d’un fonds en valeurs mobilières précise les catégories d’instruments
+
+de placement dans lesquels la fortune du fonds sera investie et si des opérations sur
+instruments financiers dérivés seront effectuées. Il précise si les instruments financiers dérivés réduisent ou augmentent l’engagement ainsi que les effets possibles de
+l’utilisation d’instruments financiers dérivés sur le profil de risque du fonds en valeurs mobilières.
+2 Lorsque la direction peut investir au minimum deux tiers de la fortune du fonds
+
+dans d’autres placements que ceux qui sont définis à l’art. 31, al. 1, let. a et d, ou si
+elle constitue un fonds indiciel (art. 37a), cela doit être précisé et mise en évidence
+dans le prospectus ainsi que dans les autres publications promotionnelles.
+
+42
+43
+
+20
+
+Nouvelle teneur selon le ch. I de l'O du 23 juin 2004, en vigueur depuis le 1er août 2004
+(RO 2004 3535).
+Introduit par le ch. I de l'O du 23 juin 2004, en vigueur depuis le 1er août 2004
+(RO 2004 3535).
+
+Fonds de placement – O
+
+951.311
+
+3 Lorsqu’un fonds en valeurs mobilières est susceptible, sur la base de la composi-
+
+tion de ses placements ou des techniques de placement utilisées, de connaître une
+volatilité accrue, cette caractéristique doit être mise en évidence dans le prospectus
+ainsi que dans les autres publications promotionnelles.
+
+Section 3
 
 Autres fonds
 (art. 35 LFP)
@@ -1265,7 +1454,7 @@ un montant illimité de liquidités si les objectifs d’investissement du fonds
 2 La direction peut recourir à des crédits jusqu’à concurrence d’un taux maximum de
 
 25 pour cent de la fortune du fonds. L’autorité de surveillance peut, dans des cas
-particuliers motivés, autoriser des crédits plus élevés ou, notamment lorsque les placements envisagés impliquent un effet de levier supplémentaire, exiger une réduction des crédits.33
+particuliers motivés, autoriser des crédits plus élevés ou, notamment lorsque les placements envisagés impliquent un effet de levier supplémentaire, exiger une réduction des crédits.44
 3 Les placements qui ne sont pas négociés en bourse ou sur un autre marché régle-
 
 menté ouvert au public ou qui ne sont pas cotés sont estimés à la valeur qui leur serait attribuée s’ils étaient vendus avec soin. Le règlement décrit le mode d’évaluation.
@@ -1287,33 +1476,26 @@ b.
 
 les placements sous forme de métaux précieux;
 
-c.34
-
-les instruments financiers dérivés dont la valeur dépend du prix des valeurs
+c.45 les instruments financiers dérivés dont la valeur dépend du prix des valeurs
 de base (p. ex. des valeurs mobilières, des produits de base, des métaux précieux, etc.) ou de taux de référence (p. ex. des intérêts, des devises, des indices, etc.);
 
-d.35 ...
-e.36 les parts d’autres fonds de placement.
-
-33
-34
-35
-36
+44
+45
 
 Nouvelle teneur de la phrase selon le ch. I de l’O du 25 oct. 2000, en vigueur depuis le
 1er janv. 2001 (RO 2000 2713).
 Nouvelle teneur selon le ch. I de l’O du 25 oct. 2000, en vigueur depuis le 1er janv. 2001
 (RO 2000 2713).
-Abrogée par le ch. I de l’O du 25 oct. 2000 (RO 2000 2713).
-Introduite par le ch. I de l’O du 25 oct. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2713).
 
-19
+21
 
 951.311
-Art. 44
 
 Crédit
+
+d.46 ...
+e.47 les parts d’autres fonds de placement.
+Art. 44
 
 Fonds présentant un risque particulier; qualifications professionnelles de la direction et de ses mandataires
 (art. 35, al. 4 et 6, LFP)
@@ -1354,6 +1536,11 @@ Placements autorisés et limitations
 
 1 Les fonds immobiliers sont autorisés à investir dans:
 
+46
+47
+
+22
+
 a.
 
 des maisons d’habitation, des immeubles à caractère commercial et des immeubles utilisés à des fins artisanale ou industrielle si on peut en attendre un
@@ -1368,6 +1555,14 @@ c.
 des terrains à bâtir (y compris les bâtiments à démolir) et les immeubles en
 construction jusqu’à concurrence de 20 pour cent de la fortune du fonds;
 
+Abrogée par le ch. I de l’O du 25 oct. 2000 (RO 2000 2713).
+Introduite par le ch. I de l’O du 25 oct. 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2713).
+
+Fonds de placement – O
+
+951.311
+
 d.
 
 les constructions en droit de superficie jusqu’à concurrence de 20 pour cent
@@ -1378,17 +1573,9 @@ e.
 des cédules hypothécaires ou d’autres droits de gage immobilier contractuels
 jusqu’à concurrence de 10 pour cent de la fortune du fonds.
 
-2 Les terrains à bâtir (y compris les bâtiments à démolir), les immeubles en construc-
+2 Les placements au sens de l’al. 1, let. c et d, ne peuvent excéder ensemble 25 % de
 
-tion et les immeubles assortis d’un droit de superficie ne peuvent ensemble excéder
-25 pour cent de la fortune du fonds.
-
-20
-
-Fonds de placement – O
-
-951.311
-
+la fortune du fonds. 48
 3 Les placements à l’étranger sont autorisés, pour autant que le règlement le prévoie
 
 expressément, dans les pays qui garantissent une estimation de la valeur vénale correspondant aux prescriptions suisses en la matière.
@@ -1411,7 +1598,7 @@ et des voix.
 
 2 Elle doit se réserver, dans un règlement d’utilisation et d’administration au sens de
 
-l’art. 647, al. 1, du code civil37 (CC), l’application de tous les droits, mesures et actes prévus aux art. 647a à 651 CC.
+l’art. 647, al. 1, du code civil49 (CC), l’application de tous les droits, mesures et actes prévus aux art. 647a à 651 CC.
 3 Le droit de préemption prévu à l’art. 682 CC ne peut être supprimé par contrat.
 4 Les parts de copropriété d’installations communautaires propres à des immeubles
 
@@ -1429,25 +1616,30 @@ nées des parts dénoncées.
 2 Sont réputés valeurs mobilières à court terme servant un intérêt fixe les droits de
 
 créance jusqu’à douze mois d’échéance ou d’échéance résiduelle.
+
+48
+49
+
+Nouvelle teneur selon le ch. I de l'O du 23 juin 2004, en vigueur depuis le 1er août 2004
+(RO 2004 3535).
+RS 210
+
+23
+
+951.311
+
+Crédit
+
 3 On entend par avoirs disponibles à court terme l’encaisse, le compte de chèques
 
-postaux et les avoirs en banque à vue et à terme jusqu’à douze mois d’échéance, ainsi que les promesses fermes de crédits faites par une banque jusqu’à concurrence de
-10 pour cent de la fortune du fonds. Les limites de crédit ne doivent pas dépasser la
-limite maximale des gages admis selon l’art. 40, al. 3, de la loi.
+postaux et les avoirs en banque à vue et à terme jusqu’à douze mois d’échéance,
+ainsi que les promesses fermes de crédits faites par une banque jusqu’à concurrence
+de 10 pour cent de la fortune du fonds. Les limites de crédit ne doivent pas dépasser
+la limite maximale des gages admis selon l’art. 40, al. 3, de la loi.
 4 Des valeurs mobilières servant un intérêt fixe jusqu’à 24 mois d’échéance ou
 
 d’échéance résiduelle peuvent être détenues pour garantir le financement de constructions planifiées.
-
-37
-
-RS 210
-
-21
-
-951.311
 Art. 49
-
-Crédit
 
 Estimation des immeubles
 (art. 39 LFP)
@@ -1499,6 +1691,8 @@ Récusation des experts chargés des estimations
 cuser.
 2 Il y a lieu de présumer un conflit d’intérêts notamment lorsqu’un expert:
 
+24
+
 a.
 
 est ou a été associé en tant qu’architecte, entrepreneur ou à un autre titre à un
@@ -1507,6 +1701,10 @@ projet de construction;
 b.
 
 est ou a été acheteur ou vendeur de l’objet à estimer;
+
+Fonds de placement – O
+
+951.311
 
 c.
 
@@ -1524,13 +1722,7 @@ Honoraires des experts chargés des estimations
 (art. 39, al. 6, LFP)
 
 Nul expert n’est autorisé à tirer plus de 10 pour cent de son revenu annuel des mandats qu’il a reçus d’une même direction ou de directions liées.
-22
-
-Fonds de placement – O
-
 Art. 53
-
-951.311
 
 Projets de construction de la direction
 (art. 40 LFP)
@@ -1592,11 +1784,16 @@ d.
 
 de renseignements concernant le représentant et le service de paiement prévu
 en Suisse;
+25
 
+951.311
 e.
 
-de renseignements concernant les distributeurs et les modalités de distribution prévues.
+Crédit
 
+de renseignements concernant les distributeurs et les modalités de distribution prévues;
+
+f. 50 pour les OPCVM: du prospectus simplifié.
 Art. 56
 
 Conditions requises pour l’octroi de l’autorisation
@@ -1612,11 +1809,6 @@ d’une bonne réputation;
 b.
 
 d’une formation spécialisée (p. ex. d’une formation bancaire ou d’une formation de nature comparable);
-23
-
-951.311
-
-Crédit
 
 c.
 
@@ -1640,7 +1832,7 @@ remplissent les conditions énoncées à l’al. 1.
 présentant aux directives d’une association professionnelle.
 4 L’autorisation est accordée aux banques, aux négociants en valeurs mobilières, aux
 
-assurances et aux directions sans qu’ils soient tenus de justifier des conditions énumérées à l’al. 1, let. a à d.38
+assurances et aux directions sans qu’ils soient tenus de justifier des conditions énumérées à l’al. 1, let. a à d.51
 5 L’autorisation d’exercer comme représentant tient lieu également d’autorisation de
 
 distribuer des parts conformément à l’art. 22 de la loi et l’art. 22 de la présente ordonnance.
@@ -1651,12 +1843,27 @@ Expiration de la validité de l’autorisation
 
 L’autorisation accordée en vertu de l’art. 45 de la loi expire lorsque l’autorité de
 surveillance du pays d’origine retire l’autorisation au fonds.
+
+50
+51
+
+26
+
+Introduite par le ch. I de l'O du 23 juin 2004, en vigueur depuis le 1er août 2004
+(RO 2004 3535).
+Nouvelle teneur selon l’art. 57 ch. 2 de l’O du 2 déc. 1996 sur les bourses, en vigueur
+depuis le 1er fév. 1997 (RS 954.11).
+
+Fonds de placement – O
+
 Art. 58
+
+951.311
 
 Service de paiement
 (art. 45, al. 4, LFP)
 
-On prévoira une banque au sens de la loi fédérale du 8 novembre 1934 sur les banques et les caisses d’épargne39 comme service de paiement.
+On prévoira une banque au sens de la loi fédérale du 8 novembre 1934 sur les banques et les caisses d’épargne52 comme service de paiement.
 Art. 59
 
 Dénomination du fonds de placement
@@ -1672,47 +1879,69 @@ Fonds de placement créés sous l’ancien droit, soumis à une surveillance com
 La banque agissant comme représentant signale dans toutes les publications qu’un
 fonds n’est pas soumis à une surveillance comparable à celle qui est appliquée en
 Suisse.
-38
-39
-
-24
-
-Nouvelle teneur selon l’art. 57 ch. 2 de l’O du 2 déc. 1996 sur les bourses, en vigueur
-depuis le 1er fév. 1997 (RS 954.11).
-RS 952.0
-
-Fonds de placement – O
-
-Art. 61
-
-951.311
+Art. 6153
 
 Prescriptions régissant les publications et les déclarations
 (art. 46, al. 3, 50 et 51, LFP)
 
 1 Le représentant d’un fonds de placement étranger publie le règlement du fonds ou
 
-les statuts, le prospectus, le rapport annuel et le rapport semestriel dans une langue
-officielle. L’autorité de surveillance peut autoriser leur publication dans une langue
-étrangère si ladite publication concerne un cercle particulier d’intéressés.
-2 Il indique dans les publications le pays d’origine du fonds, le service du paiement,
+les statuts, le prospectus, le prospectus simplifié dans le cas d’un OPCVM ainsi que
+le rapport annuel et le rapport semestriel dans une langue officielle. L’autorité de
+surveillance peut autoriser leur publication dans une autre langue si ladite publication concerne un cercle particulier d’intéressés.
+2 Les publications doivent indiquer:
 
-le représentant et le lieu où le règlement du fonds ou les statuts, le prospectus, le
-rapport annuel et le rapport semestriel peuvent être obtenus gratuitement.
-3 Il remet sans délai les rapports annuel et semestriel à l’autorité de surveillance, lui
-communique immédiatement les modifications du règlement du fonds, des statuts ou
-du prospectus et publie ces modifications dans les organes prévus à cet effet (Feuille
-officielle suisse du commerce et dans un quotidien ou un hebdomadaire).
-4 Il publie conjointement et à intervalles réguliers les prix d’émission et de rachat
+a.
+
+le pays d’origine du fonds;
+
+b.
+
+le service de paiement;
+
+c.
+
+le représentant;
+
+d.
+
+le lieu où le règlement du fonds ou les statuts, le prospectus, le prospectus
+simplifié dans le cas d’un OPCVM ainsi que le rapport annuel et le rapport
+semestriel peuvent être obtenus.
+
+3 Pour les OPCVM, les indications au sens de l’al. 2 doivent également être faites
+
+dans la publicité.
+4 Le représentant d’un fonds de placement étranger remet sans délai les rapports an-
+
+nuel et semestriel à l’autorité de surveillance, lui communique immédiatement les
+modifications du règlement du fonds, des statuts, du prospectus, ainsi que du prospectus simplifié dans le cas d’un OPCVM et publie ces modifications dans la Feuille
+officielle suisse du commerce et dans un quotidien ou un hebdomadaire.
+52
+53
+
+RS 952.0
+Nouvelle teneur selon le ch. I de l'O du 23 juin 2004, en vigueur depuis le 1er août 2004
+(RO 2004 3535).
+
+27
+
+951.311
+
+Crédit
+
+5 Il publie conjointement et à intervalles réguliers les prix d’émission et de rachat
 
 des parts.
 
 Chapitre 5
 Section 1
-Art. 62
 
 Reddition des comptes et obligations de publier
 Obligation de tenir une comptabilité
+
+Art. 62
+
 Principes
 (art. 47 LFP)
 
@@ -1722,7 +1951,7 @@ comptabilité et des comptes annuels.
 2 Les directions des fonds à segments multiples doivent tenir une comptabilité sépa-
 
 rée pour chaque segment.
-3 Les dispositions du code des obligations40 concernant la comptabilité commerciale
+3 Les dispositions du code des obligations54 concernant la comptabilité commerciale
 
 et les principes régissant l’établissement régulier des comptes (art. 662a CO) sont
 applicables par analogie en tant qu’ils ne divergent pas de la loi ni des ordonnances.
@@ -1737,17 +1966,6 @@ ainsi que pour chaque jour où des parts sont émises ou rachetées.
 
 obtenu si on le vendait avec soin au moment de l’évaluation. Le cours des placements cotés ou négociés sur un marché réglementé ouvert au public est réputé valeur
 vénale.
-
-40
-
-RS 220
-
-25
-
-951.311
-
-Crédit
-
 3 Pour déterminer la valeur d’inventaire, on retranche d’abord les engagements éven-
 
 tuels du fonds, ainsi que les impôts probablement dus lors de la liquidation de la fortune du fonds immobilier, de la valeur vénale de la fortune du fonds, puis on divise
@@ -1763,7 +1981,17 @@ Gains et pertes de capital
 ont été comptabilisées lors d’exercices précédents.
 3 Les versements intermédiaires sont interdits.
 
+54
+
+28
+
+RS 220
+
+Fonds de placement – O
+
 Art. 65
+
+951.311
 
 Revalorisations et amortissements des placements
 (art. 47 LFP)
@@ -1795,30 +2023,28 @@ Section 2
 
 Rapports annuel et semestriel
 
-Art. 67
+Art. 6755
 
 Principes
 (art. 48 et 49 LFP)
 
 1 La direction, la banque dépositaire et les distributeurs doivent, avant la conclusion
 
-du contrat, tenir gratuitement à la disposition des intéressés les rapports annuel et
-semestriel.
-2 Les segments des fonds à segments multiples seront présentés séparément dans le
+du contrat, tenir gratuitement à la disposition des intéressés les derniers rapports annuel et semestriel publiés.
+2 Les segments des fonds à segments multiples sont présentés séparément dans les
 
-rapport annuel et dans le rapport semestriel.
-26
+rapports annuel et semestriel.
+3 Les rapports annuel et semestriel doivent être tenus à la disposition du public aux
 
-Fonds de placement – O
-
+endroits indiqués dans le prospectus et dans le prospectus simplifié.
 Art. 68
-
-951.311
 
 Compte de fortune
 (art. 48, al. 1, let. a, LFP)
 
 1 Le compte de fortune doit au moins comprendre les postes suivants:
+
+55
 
 a.
 
@@ -1827,6 +2053,15 @@ les valeurs mobilières;
 b.
 
 les valeurs immobilières;
+
+Nouvelle teneur selon le ch. I de l'O du 23 juin 2004, en vigueur depuis le 1er août 2004
+(RO 2004 3535).
+
+29
+
+951.311
+
+Crédit
 
 c.
 
@@ -1909,6 +2144,9 @@ Utilisation du résultat
 
 Le compte relatif à l’utilisation du résultat doit comprendre au moins les rubriques
 suivantes:
+
+30
+
 a.
 
 le produit net de l’exercice;
@@ -1924,11 +2162,6 @@ les bénéfices en capital d’exercices précédents destinés à être versés
 d.
 
 le report de l’année précédente;
-27
-
-951.311
-
-Crédit
 
 e.
 
@@ -1946,7 +2179,11 @@ h.
 
 le report à compte nouveau.
 
+Fonds de placement – O
+
 Art. 71
+
+951.311
 
 Variation de la fortune nette du fonds
 (art. 48 LFP)
@@ -1961,11 +2198,7 @@ b.
 
 les distributions;
 
-c.
-
-le solde des mouvements des parts, y compris la participation des souscripteurs aux revenus courus et la participation des porteurs de parts sortants aux
-revenus courus;
-
+c.56 le solde des mouvements des parts;
 d.
 
 le résultat total;
@@ -1981,8 +2214,8 @@ Inventaire de la fortune du fonds
 
 1 L’inventaire de la fortune du fonds sera établi au moins selon les genres de place-
 
-ment (valeurs mobilières, instruments financiers dérivés, métaux précieux, commodities, etc.) et à l’intérieur de ceux-ci en fonction de la politique d’investissement,
-par exemple par secteur économique, critère géographique, genre de valeurs mobilières, monnaie, etc.
+ments (valeurs mobilières, avoirs en banque, instruments du marché monétaire, instruments financiers dérivés, métaux précieux, commodities, etc.) et à l’intérieur de
+ceux-ci en fonction de la politique d’investissement, par exemple par secteur économique, critère géographique, genre de valeurs mobilières, monnaie, etc. 57
 2 On indiquera le montant de chaque position ou sous-position constituée et son
 
 pourcentage par rapport à la fortune totale du fonds; cette dernière exigence vaut
@@ -2007,7 +2240,7 @@ qui sont définies à l’art. 31, al. 4, let. a;
 
 e.
 
-qui sont définies à l’art. 31, al. 4, let. b;
+... 58
 
 f.
 
@@ -2019,13 +2252,23 @@ chaque catégorie; chaque position sera désignée par un titre.
 5 Les valeurs mobilières prêtées (art. 33) seront comprises dans l’inventaire, bien
 
 qu’il y ait eu transfert de propriété, et elles seront signalées par la mention «prêté(es)».
-28
 
-Fonds de placement – O
+56
+57
+58
 
-Art. 73
+Nouvelle teneur selon le ch. I de l'O du 23 juin 2004, en vigueur depuis le 1er août 2004
+(RO 2004 3535).
+Nouvelle teneur selon le ch. I de l'O du 23 juin 2004, en vigueur depuis le 1er août 2004
+(RO 2004 3535).
+Abrogée par le ch. I de l'O du 23 juin 2004, avec effet au 1er août 2004 (RO 2004 3535).
+
+31
 
 951.311
+Art. 73
+
+Crédit
 
 Liste des achats, des ventes et des autres opérations
 (art. 48, al. 1, let. d, 49, al. 5, LFP)
@@ -2099,12 +2342,13 @@ Le rapport annuel contiendra un tableau de la fortune nette du fonds et de la va
 d’inventaire par part des trois exercices écoulés. Le jour de référence est le dernier
 jour de l’exercice.
 
-29
+32
 
-951.311
+Fonds de placement – O
+
 Art. 76
 
-Crédit
+951.311
 
 Rapport abrégé du réviseur
 (art. 48, al. 1, let. h, LFP)
@@ -2122,8 +2366,9 @@ les indications sur l’émission, le rachat et le nombre total des parts en cir
 
 c.
 
-les indications sur les offices de dépôt et les personnes auxquelles ont été déléguées des compétences en matière d’investissement ou d’autres tâches, de
-même que les informations concernant des affaires d’une importance économique ou juridique particulière figurent dans le rapport annuel.
+les indications sur les offices de dépôt et les personnes auxquelles ont été
+déléguées des compétences en matière d’investissement ou d’autres tâches,
+de même que les informations concernant des affaires d’une importance économique ou juridique particulière figurent dans le rapport annuel.
 
 2 En outre, le réviseur doit certifier dans le rapport annuel des fonds immobiliers
 
@@ -2141,20 +2386,49 @@ revient, les valeurs assurées et les valeurs vénales estimées de chacun des
 immeubles sont exacts.
 
 Section 3
-
-Autres publications
-
 Art. 77
 
+Autres publications
 Prospectus
 (art. 50 LFP)
 
 1 La direction remet le prospectus à l’autorité de surveillance et elle lui communique
-
 les modifications ultérieures au plus tard lors de leur publication. Elle date le prospectus et y mentionne toutes les informations permettant d’apprécier le fonds de placement. Elle l’adapte en cas de modifications majeures.
-2 Le prospectus doit contenir au minimum le règlement et l’annexe qui accompagne
+2 Le règlement du fonds ainsi que l’annexe I à la présente ordonnance constituent le
 
-la présente ordonnance.
+contenu minimal du prospectus. 59
+Art.77a60
+
+Prospectus simplifié pour les fonds en valeurs mobilières
+(art. 50 LFP)
+
+1 Le prospectus simplifié contient sous forme condensée et facilement compréhensi-
+
+ble pour l’investisseur moyen les informations au sens de l’annexe II qui accompa-
+
+59
+60
+
+Nouvelle teneur selon le ch. I de l'O du 23 juin 2004, en vigueur depuis le 1er août 2004
+(RO 2004 3535).
+Introduit par le ch. I de l'O du 23 juin 2004, en vigueur depuis le 1er août 2004
+(RO 2004 3535).
+
+33
+
+951.311
+
+Crédit
+
+gne la présente ordonnance. L’autorité de surveillance concrétise ces exigences et les
+adapte au droit des Communautés européennes.
+2 Le prospectus simplifié doit être mis gratuitement à la disposition des investisseurs
+
+avant la conclusion du contrat.
+3 La direction remet le prospectus simplifié et toute modification à l’autorité de sur-
+
+veillance, au plus tard lors de sa publication. Elle date le prospectus simplifié et
+l’adapte lors de modifications importantes.
 Art. 78
 
 Publication du prix d’émission et du prix de rachat
@@ -2164,13 +2438,6 @@ Publication du prix d’émission et du prix de rachat
 
 glement, simultanément les prix d’émission et de rachat lors de chaque émission et
 de chaque rachat de parts.
-
-30
-
-Fonds de placement – O
-
-951.311
-
 2 Pour les fonds en valeurs mobilières et les autres fonds, elle publie les prix au
 
 moins deux fois par mois. S’agissant des fonds immobiliers, la publication des prix
@@ -2181,10 +2448,12 @@ est régie par l’art. 41, al. 2, de la loi.
 
 Chapitre 6
 Section 1
-Art. 79
 
 Révision et surveillance
 Réviseurs
+
+Art. 79
+
 Organisation
 (art. 52 LFP)
 
@@ -2204,6 +2473,8 @@ Conditions de la reconnaissance
 
 1 L’autorité de surveillance reconnaît une société de révision:
 
+34
+
 a.
 
 si les structures de gestion décrites dans ses statuts et dans le règlement d’organisation garantissent une révision experte;
@@ -2214,11 +2485,14 @@ si les membres de la direction jouissent d’une bonne réputation et disposent,
 pour la plupart d’entre eux, de connaissances approfondies de la révision, du
 domaine bancaire ou financier, ou encore du droit;
 
-c.
+Fonds de placement – O
 
-si les réviseurs responsables jouissent d’une bonne réputation et sont titulaires du diplôme fédéral d’expert-comptable, d’un diplôme étranger de même
-valeur ou peuvent faire valoir, d’une autre manière, des connaissances approfondies de la révision;
+951.311
 
+c.61 les réviseurs responsables jouissent d’une bonne réputation et sont titulaires
+du diplôme fédéral d’expert-comptable, d’un diplôme étranger de même
+valeur ou peuvent faire valoir, d’une autre manière, des connaissances
+approfondies de la révision;
 d.
 
 si elle s’engage à se borner à fournir des services à des tiers et à s’abstenir de
@@ -2241,15 +2515,10 @@ si elle se consacre exclusivement à des activités de révision et aux travaux
 qui ont un rapport direct avec ces activités tels que les contrôles, les liquidations et les assainissements. Elle n’est pas autorisée à fournir des prestations
 propres au secteur bancaire ou au négoce de valeurs mobilières ni à pratiquer
 la gestion de fortunes.
-31
-
-951.311
-
-Crédit
 
 2 Les sociétés qui sont reconnues comme des institutions de révision des banques, en
 
-vertu de la loi fédérale du 8 novembre 1934 sur les banques et les caisses d’épargne41, n’ont pas besoin d’une autorisation spéciale pour réviser les fonds de placement et les directions.
+vertu de la loi fédérale du 8 novembre 1934 sur les banques et les caisses d’épargne62, n’ont pas besoin d’une autorisation spéciale pour réviser les fonds de placement et les directions.
 3 L’autorité de surveillance peut édicter des conditions supplémentaires pour les
 
 fonds présentant un risque particulier (art. 35, al. 6, LFP).
@@ -2275,6 +2544,19 @@ dépassent pas 10 pour cent de l’ensemble de ses honoraires annuels; l’autor
 
 2 Le réviseur n’est pas autorisé à se charger de travaux d’administration ou de comptabilité pour le fonds de placement dont il assure la révision ou pour la direction ni à
 accepter d’autres tâches incompatibles avec le mandat qui lui a été confié.
+61
+62
+
+Nouvelle teneur selon le ch. I de l'O du 23 juin 2004, en vigueur depuis le 1er août 2004
+(RO 2004 3535).
+RS 952.0
+
+35
+
+951.311
+
+Crédit
+
 3 Il est interdit de conclure un arrangement prévoyant pour la révision une indemnité
 
 forfaitaire ou une durée déterminée.
@@ -2285,8 +2567,8 @@ Obligation d’informer
 
 1 Les réviseurs reconnus sont tenus d’informer immédiatement l’autorité de surveil-
 
-lance de toute modification de leurs statuts et de leurs règlements d’organisation ainsi que de tout changement survenu dans la composition de leurs organes et à propos
-des réviseurs responsables des contrôles.
+lance de toute modification de leurs statuts et de leurs règlements d’organisation
+ainsi que de tout changement survenu dans la composition de leurs organes et à propos des réviseurs responsables des contrôles.
 2 Le réviseur remet chaque année un rapport d’activité à l’autorité de surveillance.
 
 Art. 83
@@ -2301,20 +2583,13 @@ charger un réviseur reconnu d’effectuer la révision conformément aux art. 5
 
 61, al. 1, de la loi peut désigner elle-même un réviseur; à la demande de l’autorité de
 surveillance, la direction devra faire une avance de frais.
-41
-
-32
-
-RS 952.0
-
-Fonds de placement – O
 
 Section 2
-Art. 84
-
-951.311
 
 Surveillance
+
+Art. 84
+
 Nomination d’un gérant
 (art. 60 LFP)
 
@@ -2352,8 +2627,13 @@ tructions nécessaires pour sauvegarder les droits des investisseurs.
 4 Les décisions prises par le gérant peuvent faire l’objet d’un recours à l’autorité de
 
 surveillance dans les dix jours qui suivent le jour où le recourant en a eu connaissance, sauf s’il existe un autre moyen de droit.
+36
 
-Chapitre 742 ...
+Fonds de placement – O
+
+951.311
+
+Chapitre 763 ...
 Art. 85
 
 Chapitre 8
@@ -2365,30 +2645,16 @@ Art. 86
 Abrogation du droit en vigueur
 
 Sont abrogées:
-
-42
-43
-44
-
 a.
 
-l’ordonnance du 20 janvier 1967 sur les fonds de placement43;
+l’ordonnance du 20 janvier 1967 sur les fonds de placement64;
 
 b.
 
 l’ordonnance du 23 décembre 1980 sur les créances comptables à court
-terme, comme placements pour les fonds de placement44.
+terme, comme placements pour les fonds de placement65.
 
-Abrogé par le ch. I de l’O du 24 mars 2004, avec effet au 1er mai 2004 (RO 2004 2073).
-[RO 1967 145, 1971 145 art. 16 al. 2, 1985 1769 2230]
-[RO 1981 61]
-
-33
-
-951.311
 Art. 87
-
-Crédit
 
 Dispositions transitoires
 
@@ -2411,6 +2677,11 @@ d’un an, quelles que soient les éventuelles modifications de règlement en su
 5 Dans le délai de deux ans à compter de l’entrée en vigueur de la présente ordon-
 
 nance,
+
+63
+64
+65
+
 a.
 
 les personnes à la tête de la direction doivent satisfaire aux exigences requises à l’art. 9, al. 5, de la loi;
@@ -2429,7 +2700,16 @@ d.
 les experts chargés des estimations doivent satisfaire aux exigences requises
 à l’art. 50;
 
+Abrogé par le ch. I de l’O du 24 mars 2004, avec effet au 1er mai 2004 (RO 2004 2073).
+[RO 1967 145, 1971 145 art. 16 al. 2, 1985 1769 2230]
+[RO 1981 61]
+
+37
+
+951.311
 e.
+
+Crédit
 
 les organes de révision doivent satisfaire à la prescription concernant le capital social minimum (art. 79).
 
@@ -2441,27 +2721,69 @@ nance, les fonds immobiliers doivent satisfaire aux prescriptions régissant la 
 4, 62 à 78) doivent être remplies dans le premier rapport de gestion qui suit la clôture du premier exercice réalisé entièrement sous le régime du nouveau droit.
 8 Les dispositions des art. 36, al. 4, et 36a doivent être respectées à compter du
 
-1er juillet 2001, indépendamment de toute éventuelle modification en cours du règlement du fonds.45
+1er juillet 2001, indépendamment de toute éventuelle modification en cours du règlement du fonds.66
+Art. 87a67
+
+Dispositions transitoires concernant la modification du 23 juin 2004
+
+1 Les requêtes en modification de règlement déposées avant l’entrée en vigueur de la
+
+présente modification sont traitées selon l’ancien droit.
+2 Des segments supplémentaires d’un fonds en valeurs mobilières à segments multi-
+
+ples existant ne seront autorisés que si l’ensemble du règlement du fonds est adapté
+aux dispositions modifiées de la présente ordonnance.
+3 Jusqu’au 31 décembre 2005 au plus tard:
+
+a.
+
+les directions et les banques dépositaires doivent soumettre conjointement à
+l’autorité de surveillance, pour approbation, les règlements des fonds en
+valeurs mobilières existants, adaptés aux prescriptions modifiées;
+
+b.
+
+les directions de fonds en valeurs mobilières existants doivent publier les
+prospectus adaptés aux prescriptions modifiées ainsi que les prospectus simplifiés publiés pour la première fois et les remettre dans le même délai à
+l’autorité de surveillance;
+
+c.
+
+les directions doivent respecter les nouvelles dispositions relatives aux fonds
+propres au sens de l’art. 16, al. 1, OFP.
+
+4 L’autorité de surveillance fixe la date à compter de laquelle les directions des nou-
+
+veaux fonds en valeurs mobilières doivent remettre un prospectus simplifié pour la
+première fois.
+5 L’autorité de surveillance peut prolonger les délais fixés dans le présent article
+dans des cas particuliers.
+
 Art. 88
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1995.
-45
 
-34
+66
+67
+
+38
 
 Introduit par le ch. I de l’O du 25 oct. 2000, en vigueur depuis le 1er janv. 2001
 (RO 2000 2713).
+Introduit par le ch. I de l'O du 23 juin 2004, en vigueur depuis le 1er août 2004
+(RO 2004 3535).
 
 Fonds de placement – O
 
 951.311
-Annexe
-(art. 77)
+Annexe I68
+(art. 77a)
 
-Indications qui doivent figurer dans le prospectus
-Outre les indications prescrites par la loi et par l’ordonnance, le prospectus doit contenir les informations suivantes:
+Contenu minimal du prospectus
+Outre les indications prescrites par la loi et par l’ordonnance, le prospectus doit
+contenir les informations suivantes:
 1
 
 Informations concernant le fonds de placement
@@ -2470,18 +2792,24 @@ Informations concernant le fonds de placement
 1.2
 1.3
 
+1.14
+
 Date de la constitution du fonds;
-Durée du fonds; si elle est limitée (art. 29, al. 1, let. b, LFP)
+Durée du fonds; si elle est limitée (art. 29, al. 1, let. b, LFP);
 Indications générales concernant le régime fiscal déterminant applicable au
 fonds (y compris les impôts anticipés retenus);
 Fréquence des versements;
 Identité du réviseur;
 Informations concernant les parts (p. ex. la nature du droit lié aux parts; les
-titres ou certificats existants; les caractéristiques des titres et coupures éventuelles; les conditions dans lesquelles la dissolution du fonds peut être prononcée et les conséquences de la dissolution);
+titres ou certificats existants; les caractéristiques des titres et coupures
+éventuelles; les conditions dans lesquelles la dissolution du fonds peut être
+prononcée et les conséquences de la dissolution);
 Le cas échéant, informations sur les bourses et les marchés où les parts sont
 cotées ou négociées;
-Modalités et conditions de l’émission, de la vente, du rachat et du remboursement des parts (mode, fréquence du calcul et de la publication des prix;
-on indiquera en outre où ils sont publiés et dans quels organes);
+Modalités et conditions de l’émission, de la vente, du rachat et du remboursement des parts (p. ex. mode, fréquence du calcul et de la publication de la
+valeur nette d’inventaire; on indiquera en outre où ils sont publiés et dans
+quels organes; indication sur les coûts liés à la vente, à l’émission, au rachat
+et au remboursement des parts);
 Informations concernant le calcul et l’affectation des résultats;
 Description des objectifs d’investissement, de la politique d’investissement
 et de ses limites, des instruments et des techniques de placement admis et
@@ -2489,19 +2817,9 @@ de leur étendue;
 Indications sur l’estimation de la fortune;
 Indications concernant les rémunérations mises à la charge du fonds au profit de tiers;
 Indications sur la nature du fonds (fonds en valeurs mobilières, autres fonds
-ou fonds immobiliers).
+ou fonds immobiliers);
+Le cas échéant, indication particulière sur la volatilité accrue.
 
-1.4
-1.5
-1.6
-
-1.7
-1.8
-1.9
-1.10
-1.11
-1.12
-1.13
 2
 
 Informations concernant la direction
@@ -2514,10 +2832,35 @@ Date de la constitution, forme juridique, siège et administration principale;
 Informations concernant les autres fonds gérés par la direction;
 Identité et fonctions des membres du conseil d’administration et de la direction et mention de leur principale activité en dehors de la direction;
 Montant du capital souscrit et libéré;
-Personnes auxquelles on a délégué des compétences en matière d’investissement et d’autres tâches annexes.
+
+1.4
+1.5
+1.6
+
+1.7
+1.8
+
+1.9
+1.10
+1.11
+1.12
+1.13
 
 2.4
+68
+
+Anciennement annexe. Mise à jour selon le ch. II al. 1 de l'O du 23 juin 2004, en vigueur
+depuis le 1er août 2004 (RO 2004 3535).
+
+39
+
+951.311
 2.5
+
+Crédit
+
+Personnes auxquelles on a délégué des compétences en matière d’investissement et d’autres tâches annexes.
+
 3
 
 Informations concernant la banque dépositaire
@@ -2527,11 +2870,6 @@ Informations concernant la banque dépositaire
 
 Forme juridique et siège de l’administration centrale;
 Activité principale.
-35
-
-951.311
-
-Crédit
 
 4
 
@@ -2558,4 +2896,167 @@ les paiements aux investisseurs et pour racheter des parts. Les informations
 et les publications concernant un fonds seront diffusées dans l’Etat où se
 trouve le siège du fonds et dans les Etats tiers où les parts sont commercialisées.
 
-36
+6
+
+Autres informations sur les placements
+
+6.1
+
+Le cas échéant, résultats passés du fonds – ces indications peuvent soit être
+contenues dans le prospectus, soit être jointes à ce dernier;
+
+6.2
+
+Profil de l’investisseur type pour lequel le fonds a été constitué.
+
+7
+
+Informations économiques
+Coûts ou émoluments éventuels à l’exception de ceux mentionnés sous le
+ch. 1.8, en séparant ceux qui sont à la charge de l’investisseur de ceux qui
+sont à la charge de la fortune du fonds.
+
+40
+
+951.311
+
+Fonds de placement – O
+
+Annexe II69
+(art. 77a)
+
+Contenu du prospectus simplifié
+Le prospectus simplifié contient les indications suivantes:
+1
+
+Présentation sommaire du fonds
+
+1.1
+
+Date de la fondation du fonds et indication de l’Etat dans lequel le fonds a
+été constitué;
+
+1.2
+
+Le cas échéant, indication sur les différentes classes de parts;
+
+1.3
+
+Nom de la direction;
+
+1.4
+
+Pour les fonds à durée limitée, indication de la durée;
+
+1.5
+
+Nom de la banque dépositaire;
+
+1.6
+
+Nom de l’organe de révision;
+
+1.7
+
+Nom du groupe financier qui propose le fonds (p. ex. une banque).
+
+2
+
+Information sur les placements
+
+2.1
+
+Définition sommaire du but des placements;
+
+2.2
+
+Stratégie de placement et appréciation sommaire du profil de risque du fonds
+(le cas échéant, y compris des informations au sens des art. 32 ss de la loi);
+
+2.3
+
+Le cas échéant, évolution de la valeur du fonds accompagnée d’une clause
+de mise en garde selon laquelle l’évolution passée ne constitue pas un indice
+pour le développement futur;
+
+2.4
+
+Profil de l’investisseur type pour lequel le fonds a été constitué.
+
+3
+
+Informations économiques
+
+3.1
+
+Indication sur les dispositions fiscales pour le fonds (y compris les déductions de l’impôt anticipé);
+
+3.2
+
+Indication sur les commissions d’émission et de rachat de parts;
+
+3.3
+
+Indications sur les commissions et les coûts à la charge de l’investisseur et à
+la charge de la fortune du fonds.
+
+4
+
+Informations relatives au commerce
+
+4.1
+
+Marche à suivre pour l’acquisition de parts;
+
+4.2
+
+Marche à suivre pour la vente de parts;
+
+69
+
+Introduite par le ch. II al. 2 de l'O du 23 juin 2004, en vigueur depuis le 1er août 2004
+(RO 2004 3535).
+
+41
+
+951.311
+
+Crédit
+
+4.3
+
+Pour les fonds disposant de segments, indication, le cas échéant, sur la marche à suivre pour passer d’un segment à l’autre, avec mention des coûts liés
+à ce passage;
+
+4.4
+
+Le cas échéant, la date et les modalités relatives à la distribution des revenus;
+
+4.5
+
+Fréquence et indication sur les publications et les endroits où les valeurs
+d’inventaire sont publiées ou mises à disposition.
+
+5
+
+Autres informations
+
+5.1
+
+Indications sur le lieu où le prospectus ainsi que les rapports annuel et
+semestriel peuvent être obtenus gratuitement;
+
+5.2
+
+Autorité de surveillance compétente;
+
+5.3
+
+Indications sur la personne de contact auprès de laquelle il est possible, le
+cas échéant, d’obtenir des informations supplémentaires;
+
+5.4
+
+Date de publication du prospectus simplifié.
+
+42
