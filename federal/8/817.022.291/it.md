@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/3337_3337_3337"
 title: "Ordinanza del DFI del 26 giugno 1995 concernente i funghi commestibili (Ordinanza sui funghi, OFung)"
 short: "OFung"
 lang: "it"
-version: "2002-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3337_3337_3337/20020501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3337_3337_3337-20020501-it-pdf-a.pdf"
+version: "2004-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3337_3337_3337/20040501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3337_3337_3337-20040501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,18 +22,19 @@ Il Dipartimento federale dell’interno,
 visto l’articolo 201 dell’ordinanza del 1° marzo 19952 sulle derrate alimentari
 (ODerr),
 ordina:
-
 Art. 13
 
 Lista positiva e autorizzazioni
 
-1 Come funghi commestibili sono ammessi unicamente i funghi elencati nell’allegato
+1 Come funghi commestibili sono ammessi unicamente i funghi elencati nell’alle-
 
-1.
-2 L’Ufficio federale della sanità pubblica (Ufficio federale) può autorizzare, su do-
+gato 1.
+2 L’Ufficio
 
-manda motivata, altre specie di funghi e determinarne le forme commerciali.
+federale della sanità pubblica (Ufficio federale) può autorizzare, su
+domanda motivata, altre specie di funghi e determinarne le forme commerciali.
 L’articolo 3 capoversi 3-4 e 6-8 ODerr si applica per analogia.
+
 3 Il titolare dell’autorizzazione comunica all’Ufficio federale, di propria iniziativa e
 
 immediatamente, nuove conoscenze sulle specie di funghi per quanto concerne
@@ -82,9 +83,10 @@ Nuovo testo giusta il n. I dell’O del DFI del 27 mar. 2002, in vigore dal 1° 
 
 817.022.291
 
-Polizia degli alimenti e degli oggetti d’uso e consumo
+Polizia degli alimenti e degli oggetti d'uso e consumo
 
 3 Per il trasporto e la messa in commercio, i funghi freschi devono essere posti in
+
 imballaggi piani in modo da non essere danneggiati o sporcati.
 4 ...5
 
@@ -113,19 +115,15 @@ non devono essere mescolati con altri ingredienti.
 specie. La parte dei frammenti di funghi che attraversano un setaccio a maglie di 5
 (± 0,25) mm, non deve superare il 6 per cento in massa.
 3 Il tenore d’acqua dei funghi secchi, eccettuati i funghi Shiitake non deve superare i
-valori seguenti:
 
+valori seguenti:
 a.
 
-funghi liofilizzati
-
-6 per cento in massa;
+funghi liofilizzati 6 per cento in massa;
 
 b.
 
-funghi essiccati all’aria
-
-12 per cento in massa.
+funghi essiccati all’aria 12 per cento in massa.
 
 4 Il tenore d’acqua dei funghi Shiitake non deve superare il 13 per cento in massa.
 
@@ -136,12 +134,13 @@ Granulato di funghi e polvere di funghi
 1 Il granulato di funghi e la polvere di funghi devono essere ottenuti unicamente da
 
 funghi menzionati nella colonna C.1 dell’allegato 1.
-2 Il granulato di funghi e la polvere di funghi devono essere messi in commercio
-solo separatamente secondo la specie dei funghi e non devono essere mescolati con
-altri ingredienti.
-3 Il granulato di funghi e la polvere di funghi devono essere immagazzinati al riparo
+2 Il granulato di funghi e la polvere di funghi devono essere messi in commercio solo
 
+separatamente secondo la specie dei funghi e non devono essere mescolati con altri
+ingredienti.
+3 Il granulato di funghi e la polvere di funghi devono essere immagazzinati al riparo
 dall’umidità. Il tenore d’acqua non deve superare il 9 per cento in massa.
+
 Art. 7
 
 Funghi in conserve umide
@@ -163,7 +162,8 @@ le sostanze menzionate nell’ordinanza del 26 giugno 19956 sugli additivi,
 ammesse dal Dipartimento federale dell’interno.
 
 Abrogato dal n. I dell’O del DFI del 27 mar. 2002 (RU 2002 781).
-RS 817.021.22
+[RU 1995 3218, 1997 1481, 1998 530, 2000 351. RU 2002 1201 art. 10 cpv. 1]. Vedi ora
+l’O del 27 marzo 2002 (RS 817.021.22).
 
 817.022.291
 
@@ -179,12 +179,13 @@ Art. 8
 
 Paste di funghi
 
-1 Le paste di funghi possono essere ottenute solo con funghi menzionati nella co-
+1 Le paste di funghi possono essere ottenute solo con funghi menzionati nella colon-
 
-lonna C.3 dell’allegato 1.
+na C.3 dell’allegato 1.
 2 È vietato ottenere paste di funghi con miscele di funghi.
-3 È vietato aggiungere alle paste di funghi preimballate ingredienti che non provengono da funghi, fatta eccezione per il sale da cucina e l’olio commestibile.
+3 È vietato aggiungere alle paste di funghi preimballate ingredienti che non proven-
 
+gono da funghi, fatta eccezione per il sale da cucina e l’olio commestibile.
 Art. 9
 
 Masse per guarnitura a base di funghi
@@ -227,25 +228,25 @@ centrato secco di funghi di X» (X = nome della specie).
 8
 
 RS 941.281
-Nuovo testo del per. giusta il n. I dell’O del DFI del 27 mar. 2002, in vigore dal 1° mag.
-2002 (RU 2002 781).
+Nuovo testo del per. giusta il n. I dell’O del DFI del 27 mar. 2002, in vigore dal
+1° mag. 2002 (RU 2002 781).
 
 3
 
 817.022.291
-
 Art. 11
 
-Polizia degli alimenti e degli oggetti d’uso e consumo
+Polizia degli alimenti e degli oggetti d'uso e consumo
 
 Derrate alimentari a base di funghi pronte per la cottura
 
 1 Per le derrate alimentari contenenti funghi, possono essere impiegati solo funghi
 
-coltivati (allegato 1, colonna A) oppure funghi selvatici controllati (allegato 1, colonne B1 e C.1-C.4).
+coltivati (allegato 1, colonna A) oppure funghi selvatici controllati (allegato 1,
+colonne B1 e C.1-C.4).
 2 Nella preparazione di funghi per le derrate alimentari pronte per la cottura valgono
-i requisiti ai sensi degli articoli 2 a 9.
 
+i requisiti ai sensi degli articoli 2 a 9.
 Art. 12
 
 Derrate alimentari trifolate, «succo di tartufi»
@@ -257,19 +258,21 @@ essere denominati tartufi.
 
 a.
 
-«trifolato» o «tartufato» oppure «con tartufi» se la parte di tartufi è di almeno
-il 3 per cento in massa, riferito al prodotto finito;
+«trifolato» o «tartufato» oppure «con tartufi» se la parte di tartufi è di almeno il 3 per cento in massa, riferito al prodotto finito;
 
 b.
 
 «trifolato al X %» o «tartufato al X %» oppure «con X % di tartufi» se la
 parte di tartufi è di almeno 1 per cento in massa, riferito al prodotto finito.
 
-3 Le derrate alimentari il cui tenore di tartufi è inferiore all’1 per cento in massa, riferito al prodotto finito, non devono essere designate con denominazioni che ricordino i tartufi.
-4 Il «succo di tartufi» è un estratto liquido, che viene ottenuto alla prima sterilizzazione dei tartufi interi oppure di parti di tartufi delle specie Tuber melanosporum e
+3 Le derrate alimentari il cui tenore di tartufi è inferiore all’1 per cento in massa,
+
+riferito al prodotto finito, non devono essere designate con denominazioni che ricordino i tartufi.
+4 Il «succo di tartufi» è un estratto liquido, che viene ottenuto alla prima sterilizza-
+
+zione dei tartufi interi oppure di parti di tartufi delle specie Tuber melanosporum e
 Tuber brumale. È permessa un’aggiunta di sale da cucina (non superiore al 5 % in
 massa), di spezie o di acquavite.
-
 Art. 13
 
 Disposizioni sui funghi commestibili preimballati
@@ -312,10 +315,10 @@ Art. 15
 
 Disposizioni finali
 
-1 I funghi commestibili e le derrate alimentari che li contengono possono essere fab-
+1 I funghi commestibili e le derrate alimentari che li contengono possono essere
 
-bricati, imballati od importati secondo la previgente legislazione fino al 31 dicembre
-1997. Essi possono essere consegnati al consumatore fino al 31 dicembre 1998.10
+fabbricati, imballati od importati secondo la previgente legislazione fino al 31 dicembre 1997. Essi possono essere consegnati al consumatore fino al 31 dicembre
+1998.10
 2 La presente ordinanza entra in vigore il 1° luglio 1995.
 
 Disposizione finale della modificazione del 27 marzo 200211
@@ -332,7 +335,7 @@ RU 2002 781
 
 817.022.291
 
-Polizia degli alimenti e degli oggetti d’uso e consumo
+Polizia degli alimenti e degli oggetti d'uso e consumo
 
 Allegato 112
 (art. 1, 6 cpv. 1, 8 cpv. 1, 9 cpv. 1, 10 cpv. 4, 11 cpv. 1 e 12 cpv. 1)
@@ -529,7 +532,7 @@ Nome latino
 
 Cantharellus
 cibarius (Fr.)
-cinercus Pers.: Fr.
+cinereus Pers.: Fr.
 tubaeformis (Fr.)
 xanthopus (Pers.) Duby
 
@@ -546,6 +549,10 @@ x
 Cenococcum
 geophylum Fr.
 
+odora (Bull.: Fr.) Kummer
+Clitopilus
+prunulus (Scop.: Fr.)
+Kummer
 Coprinus
 comatus (Müll.: Fr.) Pers.
 comatus (forma ovatus)
@@ -561,28 +568,15 @@ x
 x
 
 x
-x
 
 x
 x
 
 x
 x
-x
 
 x
 x
-
-Agarico geotropo
-Agarico imbutiforme, Imbutino
-
-x
-x
-
-odora (Bull.: Fr.) Kummer
-Clitopilus
-prunulus (Scop.: Fr.)
-Kummer
 
 x
 
@@ -602,12 +596,24 @@ x
 x
 
 x
+x
+
+Agarico geotropo
+Agarico imbutiforme,
+Imbutino
+
+x
+x
+
 Prugnolo bastardo,
 Falso prugnolo
 
 x
 
 Agarico chiomato
+
+x
+
 x
 
 x
@@ -697,7 +703,7 @@ x
 
 Nome latino
 
-Polizia degli alimenti e degli oggetti d’uso e consumo
+Polizia degli alimenti e degli oggetti d'uso e consumo
 
 Nome italiano
 
@@ -1021,7 +1027,8 @@ ulmarium (Bull.: Fr.) Kühn.
 Macrolepiota
 procera (Scop: Fr.) Sing.
 rachodes (Vitt.) Sing.
-rickenii (Vel.) Bellu et Lanzoni
+rickenii (Vel.) Bellu et
+Lanzoni
 
 x
 x
@@ -1068,8 +1075,10 @@ esculenta (L.: Fr.) Pers.
 semilibera DC.
 = gigas (Batsch.: Fr.) Pers.
 (et varietates)
+Pholiota
+nameco (T. Ito) Ito+Imai
 
-Polizia degli alimenti e degli oggetti d’uso e consumo
+Polizia degli alimenti e degli oggetti d'uso e consumo
 
 Nome italiano
 
@@ -1159,9 +1168,8 @@ x
 
 x
 
-Pholiota
-nameco (T. Ito) Ito+Imai
 Foliotta coltivata
+
 Pleurotus
 cornucopiae (Paul: Pers.)
 Rolland
@@ -1186,7 +1194,8 @@ roseolus (Corda ) Th. Fries
 x
 
 Rhodocybe
-gemina (Fr.) Kuiper et Noordeloos
+gemina (Fr.) Kuiper et
+Noordeloos
 Rozites
 caperatus (Pers.: Fr.) Karst.
 Russula
@@ -1376,24 +1385,12 @@ Schroeter
 x
 
 x
-x
-x
 
 x
 x
 x
 
 x
-
-x
-
-x
-
-x
-
-x
-x
-
 x
 x
 
@@ -1404,64 +1401,77 @@ x
 x
 
 x
+
+x
+x
+
+x
+x
+
+x
+
+x
+
+x
+
 Matsutake
+
+x
+x
+
+x
 
 Tartufo nero d’estate
 
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+x
+x
+
+x
+x
+x
+
+x
+x
+x
+
+x
+x
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
 Tartufo alba
-
-x
-
-x
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-x
-x
-
-x
-x
-x
-
-x
-x
-x
-
-x
-x
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
 
 x
 
@@ -1471,7 +1481,7 @@ x
 
 817.022.291
 
-Polizia degli alimenti e degli oggetti d’uso e consumo
+Polizia degli alimenti e degli oggetti d'uso e consumo
 
 Nome latino
 
@@ -1571,7 +1581,7 @@ impurità
 minerali
 
 impurità
-organiche1)
+organichea)
 
 Funghi
 carbonizzati
@@ -1579,13 +1589,14 @@ in parte
 o del tutto
 
 Funghi con Funghi forati da vermi
-muffa visibile a
+muffa
+visibile a
 totale
 di cui con
 occhio
 gravi
 nudo
-danni2)
+dannib)
 
 Funghi commestibili
 freschi
@@ -1595,7 +1606,7 @@ freschi
 0,5
 1
 
-83)
+8c)
 0,3
 
 –
@@ -1653,7 +1664,7 @@ secchi
 0,5
 –
 
-4)
+d)
 
 2
 
@@ -1666,6 +1677,9 @@ secchi
 –
 
 –
+
+0,2
+0,2
 
 0,02
 0,02
@@ -1684,20 +1698,17 @@ secchi
 
 Granulato di funghi e
 polvere di funghi
-
 Funghi in conserve umide
 paste di funghi comprese
 – da coltivazioni
-0,2
 – selvatici
-0,2
 
 –
 
-1)
-2)
-3)
-4)
+a)
+b)
+c)
+d)
 
 impurità di provenienza vegetale
 quattro e più fori per fungo
@@ -1715,4 +1726,4 @@ Nuovo testo giusta il n. II dell’O del del DFI 27 mar. 2002, in vigore dal 1°
 
 14
 
-Polizia degli alimenti e degli oggetti d’uso e consumo
+Polizia degli alimenti e degli oggetti d'uso e consumo
