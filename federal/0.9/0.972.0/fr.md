@@ -4,8 +4,8 @@ sr: "0.972.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/840_840_840"
 title: "Accord du 13 juin 1976 portant création du Fonds international de développement agricole (avec annexes)"
 lang: "fr"
-version: "2001-02-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/840_840_840/20010221/fr/xml/fedlex-data-admin-ch-eli-cc-1978-840_840_840-20010221-fr-xml-2.xml"
+version: "2004-10-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/840_840_840/20041012/fr/xml/fedlex-data-admin-ch-eli-cc-1978-840_840_840-20041012-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Accord<br>portant création du Fonds international<br>de développement agricole
 
 Conclu à Rome le 13 juin 1976<br>Approuvé par l’Assemblée fédérale le 24 juin 1977[^1]<br>Instrument de ratification déposé par la Suisse le 21 octobre 1977<br>Entré en vigueur pour la Suisse le 30 novembre 1977
 
-(État le 21 février 2001)
+(État le 12 octobre 2004)
 
 *Préambule*
 
@@ -555,22 +555,22 @@ Modifications
 
 29. *Modification des par. 1 à 4, 7, 11 et 25 à 29**.* Les procédures énoncées aux par. 1 à 4, 7, 11 et 25 à 29 de la présente annexe peuvent être modifiées de temps à autre à la majorité des deux tiers du nombre total des voix du Conseil des gouverneurs. Sauf décision contraire, toute modification des par. 1 à 4, 7, 11 et 25 à 29 prend effet dès son adoption.
 
-Champ d’application le 1
-
-er
-
-février 1991
+Champ d’application le 12 octobre 2004
 
 | États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afghanistan | 13 décembre | 1978 A | 13 décembre | 1978 |
+| Afrique du Sud | 14 février | 1997 A | 14 février | 1997 |
+| Albanie | 3 novembre | 1992 A | 3 novembre | 1992 |
 | Algérie | 26 mai | 1978 | 26 mai | 1978 |
 | Allemagne | 14 octobre | 1977 | 30 novembre | 1977 |
 | Angola | 24 avril | 1985 A | 24 avril | 1985 |
 | Antigua-et-Barbuda | 21 janvier | 1986 A | 21 janvier | 1986 |
 | Arabie Saoudite | 15 juillet | 1977 | 30 novembre | 1977 |
 | Argentine | 11 septembre | 1978 | 11 septembre | 1978 |
+| Arménie | 23 mars | 1993 A | 23 mars | 1993 |
 | Autriche | 12 décembre | 1977 | 12 décembre | 1977 |
+| Azerbaïdjan | 11 avril | 1994 A | 11 avril | 1994 |
 | Bangladesh | 9 mai | 1977 | 30 novembre | 1977 |
 | Barbade | 13 décembre | 1978 A | 13 décembre | 1978 |
 | Belgique | 9 décembre | 1977 | 9 décembre | 1977 |
@@ -578,10 +578,12 @@ février 1991
 | Bénin | 28 décembre | 1977 A | 28 décembre | 1977 |
 | Bhoutan | 13 décembre | 1978 A | 13 décembre | 1978 |
 | Bolivie | 30 décembre | 1977 | 30 décembre | 1977 |
+| Bosnie et Herzégovine | 18 mars | 1994 A | 18 mars | 1994 |
 | Botswana | 21 juillet | 1977 A | 30 novembre | 1977 |
 | Brésil | 2 novembre | 1978 | 2 novembre | 1978 |
 | Burkina Faso | 14 décembre | 1977 A | 14 décembre | 1977 |
 | Burundi | 13 décembre | 1978 A | 13 décembre | 1978 |
+| Cambodge | 25 août | 1992 A | 25 août | 1992 |
 | Cameroun | 20 juin | 1977 A | 30 novembre | 1977 |
 | Canada | 28 novembre | 1977 | 30 novembre | 1977 |
 | Cap-Vert | 12 octobre | 1977 A | 30 novembre | 1977 |
@@ -596,6 +598,7 @@ février 1991
 | Corée (Sud) | 26 janvier | 1978 | 26 janvier | 1978 |
 | Costa Rica | 16 novembre | 1978 | 16 novembre | 1978 |
 | Côte d’Ivoire | 19 janvier | 1982 A | 19 janvier | 1982 |
+| Croatie | 24 mars | 1997 A | 24 mars | 1997 |
 | Cuba* | 15 novembre | 1977 | 30 novembre | 1977 |
 | Danemark | 28 juin | 1977 | 30 novembre | 1977 |
 | Djibouti | 14 décembre | 1977 A | 14 décembre | 1977 |
@@ -604,6 +607,7 @@ février 1991
 | El Salvador | 31 octobre | 1977 | 30 novembre | 1977 |
 | Émirats arabes unis | 28 décembre | 1977 | 28 décembre | 1977 |
 | Équateur | 19 juillet | 1977 | 30 novembre | 1977 |
+| Érythrée | 31 mars | 1994 A | 31 mars | 1994 |
 | Espagne | 27 novembre | 1978 | 27 novembre | 1978 |
 | États-Unis | 4 octobre | 1977 | 30 novembre | 1977 |
 | Éthiopie | 7 septembre | 1977 | 30 novembre | 1977 |
@@ -612,6 +616,7 @@ février 1991
 | France* | 12 décembre | 1977 | 12 décembre | 1977 |
 | Gabon | 5 juin | 1978 A | 5 juin | 1978 |
 | Gambie | 13 décembre | 1977 A | 13 décembre | 1977 |
+| Géorgie | 1<sup>er</sup> février | 1995 A | 1<sup>er</sup> février | 1995 |
 | Ghana | 5 décembre | 1977 | 5 décembre | 1977 |
 | Grèce | 30 novembre | 1978 | 30 novembre | 1978 |
 | Grenade | 25 juillet | 1980 A | 25 juillet | 1980 |
@@ -622,18 +627,22 @@ février 1991
 | Guyana | 13 décembre | 1977 A | 13 décembre | 1977 |
 | Haïti | 19 décembre | 1977 A | 19 décembre | 1977 |
 | Honduras | 13 décembre | 1977 | 13 décembre | 1977 |
+| Îles Cook | 25 mars | 1993 A | 25 mars | 1993 |
 | Îles Salomon | 13 mars | 1981 A | 13 mars | 1981 |
 | Inde | 28 mars | 1977 | 30 novembre | 1977 |
 | Indonésie | 27 septembre | 1977 | 30 novembre | 1977 |
 | Iran | 12 décembre | 1977 A | 12 décembre | 1977 |
 | Iraq | 13 décembre | 1977 | 13 décembre | 1977 |
 | Irlande | 14 octobre | 1977 A | 30 novembre | 1977 |
+| Islande | 8 août | 2001 A | 8 août | 2001 |
 | Israël | 10 janvier | 1978 A | 10 janvier | 1978 |
 | Italie | 10 décembre | 1977 | 10 décembre | 1977 |
 | Jamaïque | 13 avril | 1977 | 30 novembre | 1977 |
 | Japon | 25 octobre | 1977 | 30 novembre | 1977 |
 | Jordanie | 15 février | 1979 A | 15 février | 1979 |
+| Kazakhstan | 25 septembre | 1998 A | 25 septembre | 1998 |
 | Kenya | 10 novembre | 1977 | 30 novembre | 1977 |
+| Kirghizistan | 10 septembre | 1993 A | 10 septembre | 1993 |
 | Koweït | 29 juillet | 1977 | 30 novembre | 1977 |
 | Laos | 13 décembre | 1978 A | 13 décembre | 1978 |
 | Lesotho | 13 décembre | 1977 A | 13 décembre | 1977 |
@@ -641,6 +650,7 @@ février 1991
 | Libéria | 11 avril | 1978 A | 11 avril | 1978 |
 | Libye | 15 avril | 1977 A | 30 novembre | 1977 |
 | Luxembourg | 9 décembre | 1977 | 9 décembre | 1977 |
+| Macédoine | 26 janvier | 1994 A | 26 janvier | 1994 |
 | Madagascar | 12 janvier | 1979 A | 12 janvier | 1979 |
 | Malaisie | 23 janvier | 1990 A | 23 janvier | 1990 |
 | Malawi | 13 décembre | 1977 A | 13 décembre | 1977 |
@@ -651,8 +661,11 @@ février 1991
 | Maurice | 29 janvier | 1979 A | 29 janvier | 1979 |
 | Mauritanie | 26 juin | 1979 A | 26 juin | 1979 |
 | Mexique | 31 octobre | 1977 | 30 novembre | 1977 |
+| Moldova | 17 janvier | 1996 A | 17 janvier | 1996 |
+| Mongolie | 9 février | 1994 A | 9 février | 1994 |
 | Mozambique | 16 octobre | 1978 A | 16 octobre | 1978 |
 | Myanmar | 23 janvier | 1990 A | 23 janvier | 1990 |
+| Namibie | 16 octobre | 1992 A | 16 octobre | 1992 |
 | Népal | 5 mai | 1978 A | 5 mai | 1978 |
 | Nicaragua | 28 octobre | 1977 | 30 novembre | 1977 |
 | Niger | 13 décembre | 1977 A | 13 décembre | 1977 |
@@ -692,9 +705,11 @@ février 1991
 | Suriname | 15 février | 1983 A | 15 février | 1983 |
 | Swaziland | 18 novembre | 1977 | 30 novembre | 1977 |
 | Syrie | 29 novembre | 1978 | 29 novembre | 1978 |
+| Tadjikistan | 26 janvier | 1994 A | 26 janvier | 1994 |
 | Tanzanie | 25 novembre | 1977 | 30 novembre | 1977 |
 | Tchad | 3 novembre | 1977 | 30 novembre | 1977 |
 | Thaïlande | 30 novembre | 1977 | 30 novembre | 1977 |
+| Timor-Leste | 4 mars | 2003 A | 4 mars | 2003 |
 | Togo | 26 avril | 1979 A | 26 avril | 1979 |
 | Tonga | 12 avril | 1982 A | 12 avril | 1982 |
 | Trinité et Tobago | 24 mars | 1988 A | 24 mars | 1988 |
