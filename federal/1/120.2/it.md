@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/284"
 title: "Ordinanza del 27 giugno 2001 sulle misure per la salvaguardia della sicurezza interna (OMSI)"
 short: "OMSI"
 lang: "it"
-version: "2003-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/284/20031101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-284-20031101-it-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/284/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-284-20050101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza
 sulle misure per la salvaguardia della sicurezza interna
 (OMSI)
-del 27 giugno 2001 (Stato 11 novembre 2003)
+del 27 giugno 2001 (Stato 7 dicembre 2004)
 
 Il Consiglio federale svizzero,
 visti gli articoli 5 capoverso 2, 11 capoverso 1, 17 capoverso 1, 26 capoverso 3 e 30
@@ -268,7 +268,8 @@ valutate soltanto nella misura in cui non sono soggette al segreto delle telecom
 
 4
 
-Introdotto dall'art. 20 dell'O del 15 ott. 2003 concernente la condotta della guerra elettronica (RS 510.292).
+Introdotto dall’art. 20 dell’O del 15 ott. 2003 concernente la condotta della guerra
+elettronica (RS 510.292).
 
 Misure per la salvaguardia della sicurezza interna - O
 
@@ -337,7 +338,7 @@ Stato.
 5
 
 RS 510.292
-[RU 1999 3461, 2000 1227 allegato n. II 1 2027. RU 2001 3173 art. 25]. Vedi ora l'O del
+[RU 1999 3461, 2000 1227 allegato n. II 1 2027. RU 2001 3173 art. 25]. Vedi ora l’O del
 30 nov. 2001 (RS 120.3).
 
 5
@@ -636,7 +637,7 @@ La presente ordinanza entra in vigore il 1° agosto 2001.
 
 Misure per la salvaguardia della sicurezza interna - O
 
-Allegato 1
+Allegato 17
 (art. 8 cpv. 2 lett. c)
 
 Elenco dei fatti e delle constatazioni che le autorità federali
@@ -660,13 +661,13 @@ presentino un’attinenza con la sicurezza interna,
 – istanze di accreditamento o di rilascio di diritti di presenza in Svizzera
 di cittadini di Stati esteri o di membri delle organizzazioni internazionali,
 – richieste del visto che devono essere sottoposte per parere al SAP conformemente all’articolo 25 capoverso 2 lettera a dell’ordinanza del
-14 gennaio 19987 concernente l’entrata e la notificazione degli stranieri.
+14 gennaio 19988 concernente l’entrata e la notificazione degli stranieri.
 
 3.
 
 Dipartimento federale dell’interno
 Ufficio federale della sanità pubblica
-– infrazioni contro la legge del 22 marzo 19918 sulla radioprotezione con
+– infrazioni contro la legge del 22 marzo 19919 sulla radioprotezione con
 un potenziale di messa in pericolo a livello nazionale.
 
 4.
@@ -674,21 +675,19 @@ un potenziale di messa in pericolo a livello nazionale.
 7
 8
 9
-
 10
 
 Dipartimento federale di giustizia e polizia
 a. Ufficio federale di giustizia
 – segnalazioni internazionali, arresti, estradizioni di presunti autori
 di crimini in stretto rapporto con la sicurezza.
-b. Ufficio federale dell’immigrazione, dell’integrazione e dell’emigrazione9
+b. Ufficio federale della migrazione:
 – domande di naturalizzazione per parere conformemente all’articolo 14 lettera d della legge del 29 settembre 195210 sulla cittadinanza,
 
+Aggiornato giusta il n. 1 dell’all. all’O del 3 nov. 2004, in vigore dal 1° gen. 2005
+(RU 2004 4813).
 RS 142.211
 RS 814.50
-La designazione dell’unità amministrativa è stata adattata giusta l’art. 4a dell’O del
-15 giu. 1998 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta modificazione è stato
-tenuto conto in tutto il presente testo.
 RS 141.0
 
 11
@@ -702,7 +701,6 @@ Sicurezza della Confederazione
 c.
 
 d.
-
 5.
 
 11
@@ -712,24 +710,25 @@ d.
 
 12
 
-richieste di visto da sottoporre per parere al SAP conformemente
-all’articolo 25 capoverso 2 lettera a dell’ordinanza del 14 gennaio
-199811 concernente l’entrata e la notificazione degli stranieri,
-– rapporti concernenti le migrazioni e il fenomeno dei passatori,
-– informazioni su sviluppi che possono essere rilevanti per la sicurezza interna ed esterna della Svizzera.
+richieste da sottoporre per parere all’Ufficio federale di polizia
+conformemente all’articolo 25 capoverso 2 lettera b dell’ordinanza
+del 14 gennaio 199811 concernente l’entrata e la notificazione degli
+stranieri,
+– rapporti concernenti la migrazione e il fenomeno dei passatori,
+– informazioni su sviluppi che possono essere rilevanti per la sicurezza interna ed esterna della Svizzera,
+– rapporti concernenti Paesi e situazioni nonché valutazioni della
+situazione, e
+– domande d’asilo per parere giusta gli articoli 53 e 73 della legge
+del 26 giugno 199812 sull’asilo, limitato ai Paesi d’origine indicati
+dal SAP;
 Ministero pubblico della Confederazione
 – comunicazione di decisioni penali e di decreti d’abbandono concernenti cause penali il cui perseguimento e giudizio soggiace alla
-giurisdizione federale o che devono essergli comunicati in applicazione dell’ordinanza del 1° dicembre 199912 sulla comunicazione,
+giurisdizione federale o che devono essergli comunicati in applicazione dell’ordinanza del 1° dicembre 199913 sulla comunicazione,
 nella misura in cui siano inerenti ai compiti previsti dalla legge,
 – importazione ed esportazione nonché transito illegale di merci che
 soggiacciono alla legislazione sul materiale bellico, sull’energia
 nucleare e sul controllo dei beni a duplice impiego.
-Ufficio federale dei rifugiati
-– rapporti concernenti Paesi e situazioni nonché valutazioni della situazione,
-– informazioni su sviluppi che possono essere rilevanti per la sicurezza interna ed esterna della Svizzera,
-– domande d’asilo per parere giusta gli articoli 53 e 73 della legge del
-26 giugno 199813 sull’asilo, limitato ai Paesi d’origine indicati dal
-SAP.
+...
 
 Dipartimento federale della difesa, della protezione della popolazione e dello
 sport
@@ -750,9 +749,10 @@ c. Centrale nazionale d’allarme
 esterna della Svizzera.
 
 RS 142.211
-RS 312.3
 RS 142.31
-[RU 1999 655. RU 2002 377 art. 28]. Vedi ora l'O del 19 dic. 2001 (RS 120.4).
+[RU 2000 2 2103 all. n. II 1, 2001 3294 n. II 2. RU 2004 4865]. Vedi ora l’O del
+10 nov. 2004 (RS 312.3).
+[RU 1999 655. RU 2002 377 art. 28]. Vedi ora l’O del 19 dic. 2001 (RS 120.4).
 
 Misure per la salvaguardia della sicurezza interna - O
 
@@ -781,7 +781,9 @@ a. Segretariato di Stato dell’economia (Seco)
 – autorizzazioni di principio e d’esportazione, negate o revocate in
 applicazione della legge sul materiale bellico o della legge sul
 controllo dei beni a duplice impiego,
-– imprese e persone che si trovano nel nostro Paese o all’estero sospettate di violare la legge sul materiale bellico o la legge sul controllo dei beni a duplice impiego,
+– imprese e persone che si trovano nel nostro Paese o all’estero
+sospettate di violare la legge sul materiale bellico o la legge sul
+controllo dei beni a duplice impiego,
 – aspetti rilevanti per la sicurezza nell’ambito del mercato del lavoro.
 b. Ufficio federale della formazione professionale e della tecnologia
 – dati personali dei titolari del permesso d’impiego di sostanze
@@ -843,13 +845,16 @@ RS 814.012
 
 Misure per la salvaguardia della sicurezza interna - O
 
-Allegato 2
+Allegato 217
 (art. 18 cpv. 1)
 
 Elenco delle autorità e degli uffici ai quali
 possono essere comunicati dati personali
 A sostegno dei relativi scopi e tenendo conto delle pertinenti condizioni, possono
 essere comunicati dati personali alle autorità e agli uffici seguenti:
+
+17
+
 1.
 
 Autorità di sorveglianza (Delegazione delle Commissioni della gestione,
@@ -893,35 +898,36 @@ Ufficio federale di giustizia per la trattazione di domande d’assistenza giudi
 
 9.
 
-Ufficio federale dell’immigrazione, dell’integrazione e dell’emigrazione:
-– per trattare domande di naturalizzazione;
+Ufficio federale della migrazione:
+– per trattare domande di naturalizzazione,
 – per applicare provvedimenti nei confronti degli stranieri, segnatamente
-per il loro respingimento.
+per il loro respingimento, e
+– per valutare le domande d’asilo;
 
-10. Ufficio federale dei rifugiati per valutare le domande d’asilo.
-11. Servizi preposti alla sicurezza militare:
-– per valutare la situazione dal profilo della sicurezza militare;
-– per proteggere informazioni e opere militari;
+Aggiornato giusta il n. 1 dell’all. all’O del 3 nov. 2004, in vigore dal 1° gen. 2005
+(RU 2004 4813).
+
 15
 
 120.2
 
 Sicurezza della Confederazione
 
-–
-–
-
-per adempiere compiti di polizia giudiziaria e di sicurezza nell’ambito
+10. ...
+11. Servizi preposti alla sicurezza militare:
+– per valutare la situazione dal profilo della sicurezza militare;
+– per proteggere informazioni e opere militari;
+– per adempiere compiti di polizia giudiziaria e di sicurezza nell’ambito
 dell’esercito;
-quando i militari sono convocati in servizio attivo segnatamente per
+– quando i militari sono convocati in servizio attivo segnatamente per
 garantire la sicurezza preventiva dell’esercito da atti di spionaggio,
 sabotaggio e altri atti illeciti, per ottenere informazioni nonché per
 garantire la protezione dei membri del Consiglio federale, del cancelliere della Confederazione e di altre persone.
-
 12. Servizio informazioni strategico del Dipartimento federale della difesa, della
 protezione della popolazione e dello sport in relazione a informazioni rilevanti in materia di politica della sicurezza sull’estero e sulle fonti straniere.
 13. Centrale nazionale d’allarme in vista di ottenere, analizzare e diffondere le
-informazioni secondo l’ordinanza del 3 dicembre 199017 sulla Centrale nazionale d’allarme.
+informazioni secondo l’ordinanza del 3 dicembre 199018 sulla Centrale
+nazionale d’allarme.
 14. Divisione della protezione delle informazioni e delle opere del Dipartimento
 federale della difesa, della protezione della popolazione e dello sport per lo
 svolgimento di controlli di sicurezza relativi alle persone.
@@ -932,8 +938,8 @@ un’indagine di polizia giudiziaria.
 – per operare controlli di polizia di frontiera, doganali ed effettuare
 procedure penali amministrative.
 17. Segretariato di Stato dell’economia (Seco):
-– per l’esecuzione della legge del 13 dicembre 199618 sul materiale bello
-della legge del 13 dicembre 199619 sul controllo dei beni a duplice
+– per l’esecuzione della legge del 13 dicembre 199619 sul materiale bello
+della legge del 13 dicembre 199620 sul controllo dei beni a duplice
 impiego;
 – per adottare misure nel settore del diritto riguardante l’economia esterna;
 – per preparare o attuare un’indagine di polizia giudiziaria.
@@ -942,14 +948,9 @@ concessione dei permessi d’impiego di sostanze esplosive.
 19. Ufficio federale dell’agricoltura e Ufficio federale di veterinaria in relazione
 all’esecuzione della legislazione sulla radioprotezione e sulla protezione
 dell’ambiente.
-20. Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle
-comunicazioni o direttamente l’Ufficio federale dell’aviazione civile,
-l’Ufficio federale delle comunicazioni e le Ferrovie federali svizzere per
-l’esecuzione delle misure di polizia di sicurezza.
-21. Ufficio federale dell’energia
-17
 18
 19
+20
 
 16
 
@@ -959,15 +960,16 @@ RS 946.202
 
 Misure per la salvaguardia della sicurezza interna - O
 
-–
-–
-
 120.2
 
-per l’applicazione della legislazione sull’energia nucleare e sulla radioprotezione;
-per l’esercizio dei suoi diritti di partecipazione nel settore del diritto
+20. Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle
+comunicazioni o direttamente l’Ufficio federale dell’aviazione civile,
+l’Ufficio federale delle comunicazioni e le Ferrovie federali svizzere per
+l’esecuzione delle misure di polizia di sicurezza.
+21. Ufficio federale dell’energia
+– per l’applicazione della legislazione sull’energia nucleare e sulla radioprotezione;
+– per l’esercizio dei suoi diritti di partecipazione nel settore del diritto
 riguardante l’economia esterna.
-
 22. Ufficio federale dell’ambiente, delle foreste e del paesaggio in relazione
 all’esecuzione della legislazione sulla radioprotezione e sulla protezione
 dell’ambiente.
@@ -975,7 +977,7 @@ dell’ambiente.
 24 Servizi interni dell’Ufficio:
 – per preparare o attuare indagini di polizia giudiziaria;
 – per il disbrigo di compiti in conformità della legge federale del
-7 ottobre 199420 sugli Uffici centrali di polizia giudiziaria della
+7 ottobre 199421 sugli Uffici centrali di polizia giudiziaria della
 Confederazione;
 – nel quadro di un affare penale internazionale (INTERPOL);
 – per trattare richieste d’assistenza giudiziaria in materia di polizia;
@@ -987,7 +989,7 @@ la cui sicurezza potrebbe essere minacciata;
 – per l’attuazione di misure di protezione di oggetti, informazioni e valori
 in Svizzera e all’estero.
 
-20
+21
 
 RS 360
 
