@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1978/1836_1836_1836"
 title: "Loi fédérale du 23 juin 1978 sur la surveillance des institutions d'assurance privées (Loi sur la surveillance des assurances, LSA)"
 short: "LSA"
 lang: "fr"
-version: "2003-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1836_1836_1836/20030201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1978-1836_1836_1836-20030201-fr-pdf-a.pdf"
+version: "2004-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1836_1836_1836/20040701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1978-1836_1836_1836-20040701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,10 +17,10 @@ d’assurance privées
 961.01
 
 (Loi sur la surveillance des assurances [LSA])
-du 23 juin 1978 (Etat le 28 janvier 2003)
+du 23 juin 1978 (Etat le 1er juin 2004)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu les art. 34, 2e al., 34bis et 37bis de la constitution fédérale1;2
+vu les art. 34, 2e al., 34bis et 37bis de la constitution1;2
 vu le message du Conseil fédéral du 5 mai 19763,
 arrête:
 
@@ -95,8 +95,8 @@ privés entre lesquels il existe des liens étroits de nature économique ou fin
 c.bis6 Les institutions d’assurance en faveur du personnel, créées par les associations professionnelles ou interprofessionnelles ou institutions similaires qui
 ne pratiquent l’assurance que comme tâche accessoire et n’assurent que leur
 personnel, leurs membres ainsi que les travailleurs qu’ils occupent; ces institutions d’assurance doivent être inscrites dans le registre de la prévoyance
-professionnelle (art. 48, al. 1, de la LF du 25 juin 19827 sur la prévoyance
-professionnelle vieillesse, survivants et invalidité [LPP]) s’il ne s’agit pas de
+professionnelle (art. 48, al. 1, de la LF du 25 juin 1982 sur la prévoyance
+professionnelle vieillesse, survivants et invalidité7, LPP) s’il ne s’agit pas de
 fondations de prévoyance en faveur du personnel dont l’activité s’étend au
 domaine de la prévoyance vieillesse, survivants et invalidité;
 c.ter8 L’institution supplétive prévue à l’art. 60 LPP;
@@ -108,11 +108,12 @@ e.
 
 ...9
 
-f.10 Les caisses-maladie au sens de l’art. 12 de la loi fédérale du 18 mars 199411
-sur l’assurance-maladie (LAMal);
-g.12 Les réassureurs assimilés à des caisses-maladie en application de l’art. 14, 2e
-alinéa, LAMal.
+f.10 Les caisses-maladie au sens de l’art. 12 de la loi fédérale du 18 mars 1994 sur
+l’assurance-maladie11 (LAMal);
+g.12 Les réassureurs assimilés à des caisses-maladie en application de l’art. 14,
+al. 2, LAMal.
 2 Le Département fédéral de justice et police peut excepter de la surveillance d’autres
+
 institutions d’assurance lorsqu’elles présentent des aspects similaires qui le justifient.
 
 6
@@ -157,14 +158,14 @@ du Département fédéral de justice et police pour chaque branche d’assurance
 protéger les assurés, le Conseil fédéral peut édicter des restrictions à la pratique de
 certaines branches d’assurance.
 2 Aucun agrément n’est requis des institutions d’assurance ayant leur siège dans un
+
 Etat avec lequel la Suisse a conclu, sur une base de réciprocité, un accord de droit
 international public prévoyant la reconnaissance de prescriptions et de mesures de
 droit de surveillance et garantissant que cet Etat applique des règles équivalentes à
 celles de la Suisse, pour l’assurance des grands risques selon l’annexe à la loi du 20
-mars 199216 sur l’assurance dommages ainsi que pour les assurances selon les art. 12
-et 13 de la loi du 18 juin 199317 sur l’assurance-vie qui sont conclues à l’initiative
-du preneur d’assurance.18
-
+mars 1992 sur l’assurance dommages16 ainsi que pour les assurances selon les art. 12
+et 13 de la loi du 18 juin 1993 sur l’assurance-vie17 qui sont conclues à l’initiative du
+preneur d’assurance.18
 Art. 8
 
 Demande d’agrément
@@ -206,19 +207,16 @@ f.19 Les tarifs et autres documents d’assurance soumis à approbation et desti
 Abrogé par le ch. 2 de l’annexe à la LF du 18 mars 1994 sur l’assurance-maladie
 (RS 832.10).
 Abrogé par le ch.. I de la LF du 18 juin 1993 (RO 1993 3204; FF 1993 I 757).
-Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 20 mars 1992 sur l’assurance
-dommages, en vigueur depuis le 1er janv. 1993 (RS 961.71).
+Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 20 mars 1992 sur l’assurance dommages, en vigueur depuis le 1er janv. 1993 (RS 961.71).
 RS 961.71
 RS 961.61
 Introduit par le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er janv. 1994
 (RO 1993 3204 3208; FF 1993 I 757).
-Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 20 mars 1992 sur l’assurance
-dommages, en vigueur depuis le 1er janv. 1993 (RS 961.71).
+Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 20 mars 1992 sur l’assurance dommages, en vigueur depuis le 1er janv. 1993 (RS 961.71).
 
 3
 
 961.01
-
 g.
 
 Assurance privée
@@ -238,11 +236,12 @@ prouver qu’elles ont adhéré au Bureau national d’assurance et au Fonds nat
 
 b.
 
-communiquer le nom et l’adresse du représentant chargé du règlement des
-sinistres désigné dans chacun des Etats de l’Espace économique européen,
+communiquer le nom et l’adresse du représentant chargé du règlement des sinistres désigné dans chacun des Etats de l’Espace économique européen,
 conformément à l’art. 79b de la loi fédérale du 19 décembre 1958 sur la circulation routière20.21
 
-3 En ce qui concerne l’activité à l’étranger, les éléments du plan d’exploitation mentionnés sous la let. g de l’al. 1 sont limités aux indications qui ont de l’importance
+3 En ce qui concerne l’activité à l’étranger, les éléments du plan d’exploitation men-
+
+tionnés sous la let. g de l’al. 1 sont limités aux indications qui ont de l’importance
 pour apprécier la situation des institutions d’assurance opérant sur le plan international, en particulier du point de vue de leur solvabilité.
 4 La let. f de l’al. 1 n’est pas applicable aux institutions de réassurance et la let. g ne
 l’est que dans la mesure où les indications ont de l’importance pour apprécier la situation de telles institutions, en particulier du point de vue de leur solvabilité.
@@ -258,17 +257,23 @@ approbation peut être approuvée par l’autorité de surveillance.
 2 Le Conseil fédéral désigne les parties du plan d’exploitation soumises à approba-
 
 tion.
+Art. 9a23
+
+Fusion, scission et transformation
+
+La fusion, la scission et la transformation d’institutions d’assurance sont soumises à
+l’approbation de l’autorité de surveillance.
 Art. 10
 
 Garantie
 
 Les institutions d’assurance doivent offrir la garantie nécessaire aux assurés, en particulier en ce qui concerne leur solvabilité, leur organisation et la conduite de leurs
 affaires.
-
 20
 21
 
 22
+23
 
 4
 
@@ -276,8 +281,9 @@ RS 741.01
 Introduit par le ch. I de la LF du 23 juin 1995 (RO 1995 5679; FF 1995 I 49).
 Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er fév. 2003
 (RO 2003 232 233; FF 2002 4093).
-Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 20 mars 1992 sur l’assurance
-dommages, en vigueur depuis le 1er janv. 1993 (RS 961.71).
+Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 20 mars 1992 sur l’assurance dommages, en vigueur depuis le 1er janv. 1993 (RS 961.71).
+Introduit par le ch. 12 de l’annexe à la loi du 3 oct. 2003 sur la fusion, en vigueur depuis le
+1er juillet 2004 (RS 221.301).
 
 Loi sur la surveillance
 
@@ -290,7 +296,7 @@ Forme juridique
 1 Les institutions d’assurance doivent être constituées en sociétés anonymes ou coo-
 
 pératives. Des exceptions dûment justifiées sont réservées.
-2 ...23
+2 ...24
 
 Art. 12
 
@@ -300,11 +306,12 @@ Activité étrangère à l’assurance
 
 rance. Le Conseil fédéral peut prévoir des exceptions.
 2 Les institutions d’assurance ne peuvent prendre de participation déterminante à une
+
 entreprise étrangère à l’assurance que si elles y sont autorisées. Le Conseil fédéral
 règle les détails.
 3 L’autorisation est accordée si le genre et l’étendue de la participation ne risquent
-pas d’être préjudiciables aux intérêts des assurés. L’autorisation peut être subordonnée à des conditions.
 
+pas d’être préjudiciables aux intérêts des assurés. L’autorisation peut être subordonnée à des conditions.
 Art. 13
 
 Séparation des branches
@@ -312,11 +319,11 @@ Séparation des branches
 1 Les institutions d’assurance qui pratiquent l’assurance directe sur la vie ne peuvent
 
 pratiquer aucune autre branche, hormis l’assurance complémentaire en cas d’invalidité, de décès par accident et de maladie, ainsi que l’assurance en cas de maladie et
-d’invalidité.24
-2 ...25
+d’invalidité.25
+2 ...26
 3 Le Conseil fédéral détermine dans quelle mesure l’assurance d’indemnité au décès
-peut être exploitée comme complément des assurances en cas d’accidents, de maladie et d’invalidité.26
 
+peut être exploitée comme complément des assurances en cas d’accidents, de maladie et d’invalidité.27
 Art. 14
 
 Institutions d’assurance étrangères
@@ -326,11 +333,11 @@ Institutions d’assurance étrangères
 l’assurance dans leur pays d’origine et y exercer une activité en matière d’assurance
 directe depuis trois ans au moins au moment du dépôt de la demande. Il n’est pas nécessaire que l’activité soit exercée depuis trois ans, lorsque l’entreprise:
 
-23
 24
 25
 26
 27
+28
 
 a.
 
@@ -339,11 +346,11 @@ Résulte d’une fusion d’entreprises ou
 b.
 
 A été créée par une ou plusieurs entreprises afin de pratiquer une branche
-d’assurance déterminée, exploitée auparavant par l’une des entreprises concernées.27
+d’assurance déterminée, exploitée auparavant par l’une des entreprises concernées.28
 
 Abrogé par le ch.. I de la LF du 18 juin 1993 (RO 1993 3204; FF 1993 I 757).
-Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er janv.
-1994 (RO 1993 3204 3208; FF 1993 I 757).
+Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er janv. 1994
+(RO 1993 3204 3208; FF 1993 I 757).
 Abrogé par le ch.. I de la LF du 18 juin 1993 (RO 1993 3204; FF 1993 I 757).
 Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 20 mars 1992 sur l’assurance
 dommages, en vigueur depuis le 1er janv. 1993 (RS 961.71).
@@ -357,21 +364,21 @@ dommages, en vigueur depuis le 1er janv. 1993 (RS 961.71).
 Assurance privée
 
 2 Elles doivent entretenir un siège en Suisse pour l’ensemble de leurs affaires suisses
+
 et désigner un mandataire général pour diriger ce siège. La nomination et la procuration de celui-ci doivent être approuvées par l’autorité de surveillance.
 3 Le Conseil fédéral détermine la fonction, les droits et les obligations du mandataire
 
 général.
-4 Les dispositions particulières applicables aux institutions d’assurance dommages
+4 Les dispositions particulières applicables aux institutions d’assurance dommages en
 
-en vertu de la loi du 20 mars 199228 sur l’assurance dommages et aux institutions
-d’assurance-vie en vertu de la loi du 18 juin 199329 sur l’assurance-vie sont réservées.30
+vertu de la loi du 20 mars 1992 sur l’assurance dommages29 et aux institutions d’assurance-vie en vertu de la loi du 18 juin 1993 sur l’assurance-vie30 sont réservées.31
 Art. 15
 
 Couverture pour les institutions d’assurance en faveur du personnel
 
 Le Conseil fédéral détermine à quelles conditions et dans quelle mesure des institutions d’assurance suisses ou étrangères peuvent couvrir les risques assumés par des
 institutions d’assurance en faveur du personnel (art. 4, al. 1, let. c) sans être au bénéfice de l’agrément pour pratiquer l’assurance sur la vie.
-Art. 1631
+Art. 1632
 
 Intermédiaires
 
@@ -390,20 +397,21 @@ Institutions d’assurance suisses
 rance. Elle veille au maintien de la solvabilité, à l’observation du plan d’exploitation
 et au respect de la législation suisse sur la surveillance.
 2 Elle veille en outre, en ce qui concerne les activités exercées en Suisse, au respect
-du droit suisse en matière d’assurance privée et intervient quand une situation préjudiciable aux assurés se produit.
 
+du droit suisse en matière d’assurance privée et intervient quand une situation préjudiciable aux assurés se produit.
 Art. 18
 
 Institutions d’assurance étrangères
 
 1 L’autorité de surveillance contrôle l’activité des institutions d’assurance étrangères
 
-en Suisse. Elle veille au maintien de la solvabilité, à l’observation du plan d’exploitation et au respect des prescriptions de la législation suisse sur la surveillance.32
-28
+en Suisse. Elle veille au maintien de la solvabilité, à l’observation du plan d’exploitation et au respect des prescriptions de la législation suisse sur la surveillance.33
+2 L’art. 17, al. 2, est applicable par analogie.
 29
 30
 31
 32
+33
 
 6
 
@@ -411,21 +419,20 @@ RS 961.71
 RS 961.61
 Introduit par le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er janv. 1994
 (RO 1993 3204 3208; FF 1993 I 757).
-Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er janv.
-1994 (RO 1993 3204 3208; FF 1993 I 757).
-Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er janv.
-1994 (RO 1993 3204 3208; FF 1993 I 757).
+Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er janv. 1994
+(RO 1993 3204 3208; FF 1993 I 757).
+Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er janv. 1994
+(RO 1993 3204 3208; FF 1993 I 757).
 
 Loi sur la surveillance
 
 961.01
 
-2 L’art. 17, al. 2, est applicable par analogie.
 3 Lorsque l’autorisation de pratiquer l’assurance dans leur pays d’origine prend fin,
+
 les institutions d’assurance étrangères doivent en informer sans délai l’autorité de
 surveillance.
-
-Art. 1933
+Art. 1934
 
 Modification du plan d’exploitation
 
@@ -433,56 +440,53 @@ Toute modification des éléments du plan d’exploitation qui sont soumis à ap
 approuvée par l’autorité de surveillance.
 Art. 20
 
-Examen des tarifs soumis à approbation34
+Examen des tarifs soumis à approbation35
 
 Au cours de la procédure d’approbation, l’autorité de surveillance examine, d’après
 les calculs de tarifs que lui présentent les institutions d’assurance, si les primes prévues restent dans les limites qui garantissent, d’une part, la solvabilité des institutions d’assurance et, d’autre part, la protection des assurés contre les abus.
-L’art. 38a, al. 3, est réservé.35
+L’art. 38a, al. 3, est réservé.36
 Art. 21
 
 Bilan
 
 1 Les institutions d’assurance établies en Suisse doivent établir leur bilan annuel au
 
-31 décembre.36
+31 décembre.37
 2 Les dispositions du droit des sociétés anonymes sur la constitution et la dissolution
 
-de réserves latentes ne s’appliquent pas aux réserves techniques.37
+de réserves latentes ne s’appliquent pas aux réserves techniques.38
 3 Pour les institutions d’assurance, le Conseil fédéral peut édicter des règles déro-
 
 geant au code des obligations concernant l’amortissement des frais de fondation,
-d’augmentation de capital et d’organisation ainsi que l’estimation des actifs et la manière de porter au bilan les plus-values.38
+d’augmentation de capital et d’organisation ainsi que l’estimation des actifs et la manière de porter au bilan les plus-values.39
 4 L’autorité de surveillance fait publier les bilans dans la Feuille officielle suisse du
 
-commerce.39
+commerce.40
 
-33
 34
 35
 36
 37
 38
 39
+40
 
-Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 20 mars 1992 sur l’assurance
-dommages, en vigueur depuis le 1er janv. 1993 (RS 961.71).
-Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 20 mars 1992 sur l’assurance
-dommages, en vigueur depuis le 1er janv. 1993 (RS 961.71).
+Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 20 mars 1992 sur l’assurance dommages, en vigueur depuis le 1er janv. 1993 (RS 961.71).
+Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 20 mars 1992 sur l’assurance dommages, en vigueur depuis le 1er janv. 1993 (RS 961.71).
 Nouvelle teneur de la phrase selon le ch. I de la LF du 23 juin 1995, en vigueur depuis le
 1er janv. 1996 (RO 1995 5679 5680; FF 1995 I 49).
-Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er janv.
-1994 (RO 1993 3204 3208; FF 1993 I 757).
+Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er janv. 1994
+(RO 1993 3204 3208; FF 1993 I 757).
 Nouvelle teneur selon l’art. 7 ch. 3 disp. fin. tit. XXVI CO, en vigueur depuis le 1er juillet
 1992 (RS 220 in fine).
 Introduit par l’art. 7 ch. 3 disp. fin. tit. XXVI CO, en vigueur depuis le 1er juillet 1992
 (RS 220 in fine).
-Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er janv.
-1994 (RO 1993 3204 3208; FF 1993 I 757).
+Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er janv. 1994
+(RO 1993 3204 3208; FF 1993 I 757).
 
 7
 
 961.01
-
 Art. 22
 
 Assurance privée
@@ -493,6 +497,7 @@ Rapport
 
 30 juin de chaque année, un rapport sur l’exercice écoulé. Ce délai peut être prolongé.
 2 Les institutions d’assurance étrangères doivent présenter chaque année un rapport
+
 sur l’ensemble de leurs affaires, sur l’état de leurs avoirs et de leurs engagements en
 Suisse ainsi que sur les recettes et dépenses afférentes à leurs affaires suisses.
 3 Ces rapports doivent être établis d’après les directives de l’autorité de surveillance.
@@ -510,10 +515,10 @@ Emolument
 
 institutions d’assurance soumises à la surveillance, des émoluments qui sont fixés
 par le Conseil fédéral.
-2 Pour les institutions de réassurance, le Conseil fédéral peut fixer un émolument
+2 Pour les institutions de réassurance, le Conseil fédéral peut fixer un émolument cal-
 
-calculé d’après le total des primes encaissées.40
-Art. 2541
+culé d’après le total des primes encaissées.41
+Art. 2542
 
 Rapport de l’autorité de surveillance
 
@@ -521,9 +526,9 @@ L’autorité de surveillance publie chaque année un rapport sur la situation d
 
 Chapitre 5
 
-Lieu d’exécution42
+Lieu d’exécution43
 
-Art. 2643
+Art. 2644
 
 Application
 
@@ -534,56 +539,56 @@ Lieu d’exécution
 
 Les institutions d’assurance doivent s’acquitter de leurs obligations découlant des
 contrats d’assurance au domicile suisse de l’assuré.
-40
 41
 42
 43
+44
 
 8
 
-Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er janv.
-1994 (RO 1993 3204 3208; FF 1993 I 757).
+Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er janv. 1994
+(RO 1993 3204 3208; FF 1993 I 757).
 Nouvelle teneur selon le ch. I de la LF du 9 oct. 1987, en vigueur depuis le 1er avril 1988
 (RO 1988 414 415; FF 1986 III 117).
 Nouvelle teneur selon le ch. 28 de l’annexe à la loi du 24 mars 2000 sur les fors, en
 vigueur depuis le 1er janv. 2001 (RS 272).
-Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er janv.
-1994 (RO 1993 3204 3208; FF 1993 I 757).
+Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er janv. 1994
+(RO 1993 3204 3208; FF 1993 I 757).
 
 Loi sur la surveillance
 
 961.01
 
-Art. 28 et 2944
-Art. 3045
+Art. 28 et 2945
+Art. 3046
 
 Clauses dérogatoires
 
 Les clauses des contrats d’assurance qui dérogent au présent chapitre sont nulles.
 Sont réservés les art. 101b et 101c de la loi fédérale du 2 avril 1908 sur le contrat
-d’assurance46 concernant la liberté du choix de la loi applicable ainsi que les possibilités de prorogation de for pour les grands risques prévues par la Convention de
-Lugano du 16 septembre 198847 concernant la compétence judiciaire et l’exécution
-des décisions en matière civile et commerciale.
+d’assurance47 concernant la liberté du choix de la loi applicable ainsi que les possibilités de prorogation de for pour les grands risques prévues par la Convention de
+Lugano du 16 septembre 1988 concernant la compétence judiciaire et l’exécution des
+décisions en matière civile et commerciale48.
 
 Chapitre 6
 
 ...
 
-Art. 31 à 3648
+Art. 31 à 3649
 
 Chapitre 7
-Dispositions particulières à certaines branches d’assurances49
-Section 150 ...
+Dispositions particulières à certaines branches d’assurances50
+Section 151 ...
 Art. 37 et 38
 ...
 
-Section 251
+Section 252
 Assurance contre les dommages dus à des événements naturels
 Art. 38a
 1 Les institutions d’assurance ne peuvent conclure de contrats d’assurance contre les
+
 dommages causés par l’incendie pour des risques situés en Suisse que si la couverture contre les dommages dus à des événements naturels est incluse dans ces contrats.
 
-44
 45
 46
 47
@@ -591,15 +596,15 @@ dommages causés par l’incendie pour des risques situés en Suisse que si la c
 49
 50
 51
+52
 
 Abrogés par le ch. 28 de l’annexe à la loi du 24 mars 2000 sur les fors (RS 272).
-Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er janv.
-1994 (RO 1993 3204 3208; FF 1993 I 757).
+Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er janv. 1994
+(RO 1993 3204 3208; FF 1993 I 757).
 RS 221.229.1
 RS 0.275.11
 Abrogés par le ch. I de la LF du 18 juin 1993 (RO 1993 3204; FF 1993 I 757).
-Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 20 mars 1992 sur l’assurance
-dommages, en vigueur depuis le 1er janv. 1993 (RS 961.71).
+Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 20 mars 1992 sur l’assurance dommages, en vigueur depuis le 1er janv. 1993 (RS 961.71).
 Abrogée par le ch. I de la LF du 23 juin 1995 (RO 1995 5679; FF 1995 I 49).
 Introduit par le ch. 2 de l’annexe à la loi du 20 mars 1992 sur l’assurance dommages, en
 vigueur depuis le 1er janv. 1993 (RS 961.71).
@@ -611,9 +616,11 @@ vigueur depuis le 1er janv. 1993 (RS 961.71).
 Assurance privée
 
 2 Dans l’assurance contre les dommages dus à des événements naturels, l’étendue de
+
 la couverture et le tarif sont uniformes et obligatoires pour toutes les institutions
 d’assurance.
 3 L’autorité de surveillance examine, d’après les calculs de tarifs que lui présentent
+
 les institutions d’assurance, si les primes qui en découlent sont justes du point de vue
 du risque et des frais.
 4 Le Conseil fédéral édicte les prescriptions de détail concernant:
@@ -641,15 +648,15 @@ Fixer, si nécessaire, les conditions d’assurance;
 b.
 
 Prendre les mesures nécessaires à une répartition, entre les institutions
-d’assurance, de la charge découlant des sinistres, notamment ordonner la
-participation à une organisation de droit privé gérée par les institutions d’assurance elles-mêmes.
+d’assurance, de la charge découlant des sinistres, notamment ordonner la participation à une organisation de droit privé gérée par les institutions d’assurance elles-mêmes.
 
-Section 352
+Section 353
 Règlement des sinistres dans l’assurance-responsabilité civile
 des véhicules automobiles
 Art. 38b
-L’autorité de surveillance contrôle le bon déroulement du règlement des sinistres,
-qui est fixé dans les dispositions de la loi fédérale du 19 décembre 1958 sur la circulation routière53 concernant l’assurance-responsabilité civile des véhicules automobiles.
+L’autorité de surveillance contrôle le bon déroulement du règlement des sinistres, qui
+est fixé dans les dispositions de la loi fédérale du 19 décembre 1958 sur la circulation
+routière54 concernant l’assurance-responsabilité civile des véhicules automobiles.
 
 Chapitre 8
 
@@ -664,8 +671,9 @@ Transfert volontaire du portefeuille suisse
 tice et police, transférer son portefeuille suisse, c’est-à-dire les contrats d’assurance
 qui doivent être exécutés en Suisse (art. 27), en tout ou en partie, avec ses droits et
 obligations, à une autre institution d’assurance soumise à la surveillance.
-52
+
 53
+54
 
 10
 
@@ -678,20 +686,22 @@ Loi sur la surveillance
 961.01
 
 2 Le transfert doit être publié trois fois aux frais de l’institution d’assurance dans la
+
 Feuille officielle suisse du commerce. Les assurés peuvent faire opposition au transfert pendant trois mois à compter de la première publication. L’autorité de surveillance peut fixer un délai plus long.
 3 Le Département fédéral de justice et police n’autorise le transfert que si les intérêts
+
 des assurés sont sauvegardés dans leur ensemble.
 4 Sauf disposition contraire du Département fédéral de justice et police, le caution-
 
-nement déposé selon la loi du 4 février 191954 sur les cautionnements des sociétés
+nement déposé selon la loi du 4 février 191955 sur les cautionnements des sociétés
 d’assurances étrangères, les biens affectés au fonds de sûreté selon la loi fédérale du
-25 juin 193055 sur la garantie des obligations assumées par les sociétés suisses
+25 juin 193056 sur la garantie des obligations assumées par les sociétés suisses
 d’assurances sur la vie, ainsi que les biens affectés à la fortune liée selon la loi du 20
-mars 199256 sur l’assurance dommages passent à l’institution d’assurance cessionnaire.57
+mars 199257 sur l’assurance dommages passent à l’institution d’assurance cessionnaire.58
 5 Lors de chaque transfert de portefeuille, le preneur d’assurance a le droit de résilier
-le contrat d’assurance dans un délai de trois mois dès le transfert. L’institution d’assurance cessionnaire est tenue d’informer individuellement du transfert les preneurs
-d’assurance des contrats qu’elle reprend.58
 
+le contrat d’assurance dans un délai de trois mois dès le transfert. L’institution d’assurance cessionnaire est tenue d’informer individuellement du transfert les preneurs
+d’assurance des contrats qu’elle reprend.59
 Art. 40
 
 Retrait de l’agrément; renonciation
@@ -701,17 +711,18 @@ Retrait de l’agrément; renonciation
 tement fédéral de justice et police la somme de revenir à une situation conforme à la
 loi dans un délai déterminé. Si elle n’obtempère pas à cette sommation, le Département fédéral de justice et police lui retire l’agrément.
 2 Lorsqu’une institution d’assurance renonce à l’agrément, le Département fédéral de
+
 justice et police la libère de la surveillance et lui restitue les cautionnements qu’elle a
 constitués, dès qu’elle a rempli toutes les obligations qui lui incombent en vertu du
-droit de surveillance.59
+droit de surveillance.60
 3 Lorsqu’une institution d’assurance, qui renonce à l’agrément, ne satisfait plus aux
+
 exigences légales, le Département fédéral de justice et police peut exiger que, malgré
 sa renonciation, elle rétablisse la situation légale.
 4 Les cautionnements ne peuvent être restitués que lorsque l’institution d’assurance a
 
-rempli toutes les obligations mentionnées à l’article 2 de la loi du 4 février 191960
-sur les cautionnements.61
-54
+rempli toutes les obligations mentionnées à l’article 2 de la loi du 4 février 191961
+sur les cautionnements.62
 55
 56
 57
@@ -719,20 +730,18 @@ sur les cautionnements.61
 59
 60
 61
+62
 
 RS 961.02
-RS 961.03. Actuellement "LF sur la garantie des obligations découlant d'assurance sur la
+RS 961.03. Actuellement "LF sur la garantie des obligations découlant d’assurance sur la
 vie".
 RS 961.71
-Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 20 mars 1992 sur l’assurance
-dommages, en vigueur depuis le 1er janv. 1993 (RS 961.71).
+Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 20 mars 1992 sur l’assurance dommages, en vigueur depuis le 1er janv. 1993 (RS 961.71).
 Introduit par le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er janv. 1994
 (RO 1993 3204 3208; FF 1993 I 757).
-Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 20 mars 1992 sur l’assurance
-dommages, en vigueur depuis le 1er janv. 1993 (RS 961.71).
+Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 20 mars 1992 sur l’assurance dommages, en vigueur depuis le 1er janv. 1993 (RS 961.71).
 RS 961.02
-Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 20 mars 1992 sur l’assurance
-dommages, en vigueur depuis le 1er janv. 1993 (RS 961.71).
+Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 20 mars 1992 sur l’assurance dommages, en vigueur depuis le 1er janv. 1993 (RS 961.71).
 
 11
 
@@ -749,11 +758,14 @@ Publication
 lorsqu’en cas de renonciation à l’agrément elle ne rétablit pas la situation légale
 (art. 40, 1er à 3e al.), il doit en être donné connaissance aux assurés par une publication.
 2 Une publication a également lieu avant qu’une institution d’assurance soit libérée
-de la surveillance selon l’article 40, 2e alinéa, de manière à donner aux assurés l’occasion, pendant un délai de trois mois au moins à compter de la première publication, de faire opposition à la restitution du cautionnement.
+
+de la surveillance selon l’article 40, 2e alinéa, de manière à donner aux assurés l’occasion, pendant un délai de trois mois au moins à compter de la première publication,
+de faire opposition à la restitution du cautionnement.
 3 Lorsqu’une institution d’assurance transfère, selon l’article 39, 1er alinéa, la totalité
 de son portefeuille suisse, avec ses droits et obligations, à une autre institution d’assurance soumise à la surveillance et renonce en même temps à l’agrément selon l’art.
 40, al. 2, on peut renoncer à la publication selon l’al. 2 du présent article.
 4 Les publications sont faites trois fois dans la Feuille officielle suisse du commerce,
+
 aux frais de l’institution d’assurance.
 
 Chapitre 9
@@ -766,9 +778,9 @@ Conseil fédéral
 
 1 Le Conseil fédéral édicte:
 
-a.62 Des prescriptions complétant:
-1. les art. 3, al. 1, 5, al. 3, 12, 13, al. 3, 14, al. 3, 15, 21, al. 3, 24, 38a, al. 4
-et 5, 39, al. 5, et 44 de la présente loi;
+a.63 Des prescriptions complétant:
+1.64 les art. 3, al. 1, 5, al. 3, 9a, 12, 13, al. 3, 14, al. 3, 15, 21, al. 3, 24, 38a,
+al. 4 et 5, 39, al. 5, et 44 de la présente loi;
 2. des prescriptions prévoyant une intervention quand une situation préjudiciable aux assurés se produit.
 b.
 
@@ -779,60 +791,84 @@ Les prescriptions d’exécution.
 Art. 43
 
 Département fédéral de justice et police; Office fédéral
-des assurances privées63
+des assurances privées65
 
 1 La surveillance et le pouvoir de décision appartiennent à l’Office fédéral des assu-
 
 rances privées dans tous les cas où la loi ne les attribue pas expressément au Département fédéral de justice et police.
-2 Avant d’arrêter des instructions de portée générale, le Département fédéral de jus-
 
-tice et police consulte ceux qui y sont directement intéressés. Cette disposition s’applique par analogie aux décisions de portée collective de l’Office fédéral des assurances privées.
-62
 63
+64
+65
 
 12
 
 Nouvelle teneur selon le ch. I de la LF du 23 juin 1995, en vigueur depuis le 1er janv.
 1996 (RO 1995 5679 5680; FF 1995 I 49).
+Nouvelle teneur selon le ch. 12 de l’annexe à la loi du 3 oct. 2003 sur la fusion, en vigueur
+depuis le 1er juillet 2004 (RS 221.301).
 Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié). Il a été tenu compte de
 cette modification dans tout le présent texte.
 
 Loi sur la surveillance
 
-Art. 44
-
 961.01
+
+2 Avant d’arrêter des instructions de portée générale, le Département fédéral de jus-
+
+tice et police consulte ceux qui y sont directement intéressés. Cette disposition s’applique par analogie aux décisions de portée collective de l’Office fédéral des assurances privées.
+Art. 44
 
 Surveillance en vertu de plusieurs lois
 
 Si des institutions d’assurance sont soumises à la surveillance de la Confédération en
 vertu de plusieurs lois, le Conseil fédéral veille à ce qu’une seule autorité entretienne
 des rapports de surveillance avec ces institutions d’assurance.
-Art. 4564
-Art. 45a65
+Art. 4566
+Art. 45a67
 
 Commission de recours
 
 1 La commission de recours en matière de surveillance des assurances privées statue
 
-en première instance sur les recours contre les décisions prises par l’office fédéral
-des assurances privées et le Département fédéral de justice et police en application
-de la présente loi et d’autres actes législatifs en matière de surveillance des assurances.
-2 Ses décisions peuvent faire l’objet d’un recours de droit administratif devant le Tribunal fédéral.
+en première instance sur les recours contre les décisions prises par l’Office fédéral
+des assurances privées et le Département fédéral de justice et police en application de
+la présente loi et d’autres actes législatifs en matière de surveillance des assurances.
+2 Ses décisions peuvent faire l’objet d’un recours de droit administratif devant le Tri-
 
+bunal fédéral.
 Art. 46
-1
 
-Procédure66
+Procédure68
 
-et 2 ....67
-
+1 et 2 ....69
 3 Lorsqu’une décision sur des tarifs qui concernent des contrats d’assurance en cours
+
 est prise, celle-ci est annoncée dans la Feuille fédérale. Cet avis tient lieu, pour les
-assurés, de notification de la décision selon l’art. 36 de la loi fédérale du 20 décembre 1968 sur la procédure administrative68. Les recours doivent être déposés dans les
+assurés, de notification de la décision selon l’art. 36 de la loi fédérale du 20 décembre 1968 sur la procédure administrative70. Les recours doivent être déposés dans les
 trente jours suivants. Durant le délai de recours, les décisions peuvent être consultées
 à l’Office fédéral des assurances privées.
 4 Les recours contre les décisions concernant des tarifs n’ont pas d’effet suspensif.
+
+66
+67
+68
+69
+70
+
+Abrogé par le ch. I de la LF du 23 juin 1995 (RO 1995 5679; FF 1995 I 49).
+Introduit par le ch. 66 de l’annexe à la LF du 4 oct. 1991, en vigueur depuis le 1er janv.
+1994 (RO 1992 288; RS 173.110.01 art. 2 al. 1; FF 1991 II 461).
+Nouvelle teneur selon le ch. 66 de l’annexe à la LF du 4 oct. 1991, en vigueur depuis le
+1er janv. 1994 RO 1992 288; RS 173.110.01 art. 2 al. 1; FF 1991 II 461).
+Abrogés par le ch. 66 de l’annexe à la LF du 4 oct. 1991 (RO 1992 288; FF 1991 II 461).
+RS 172.021
+
+13
+
+961.01
+
+Assurance privée
 
 Chapitre 10 Autres compétences
 Art. 47
@@ -844,38 +880,15 @@ Tribunaux
 d’assurance ou entre celles-ci et les assurés.
 2 Pour les contestations relatives aux assurances complémentaires à l’assurance-ma-
 
-ladie sociale au sens de la LAMal69, les cantons prévoient une procédure simple et
-
-64
-65
-66
-67
-68
-69
-
-Abrogé par le ch. I de la LF du 23 juin 1995 (RO 1995 5679; FF 1995 I 49).
-Introduit par le ch. 66 de l’annexe à la LF du 4 oct. 1991, en vigueur depuis le 1er janv.
-1994 (RO 1992 288; RS 173.110.01 art. 2 al. 1; FF 1991 II 461).
-Nouvelle teneur selon le ch. 66 de l’annexe à la LF du 4 oct. 1991, en vigueur depuis le
-1er janv. 1994 RO 1992 288; RS 173.110.01 art. 2 al. 1; FF 1991 II 461).
-Abrogés par le ch. 66 de l’annexe à la LF du 4 oct. 1991 (RO 1992 288; FF 1991 II 461).
-RS 172.021
-RS 832.10
-
-13
-
-961.01
-
-Assurance privée
-
-rapide et dans laquelle le juge établit d’office les faits et apprécie librement les preuves.70
+ladie sociale au sens de la LAMal71, les cantons prévoient une procédure simple et
+rapide et dans laquelle le juge établit d’office les faits et apprécie librement les preuves.72
 3 Dans les contestations au sens de l’al. 2, les parties ne supportent aucun frais de
 
 procédure; toutefois, le juge peut mettre à la charge de la partie téméraire tout ou
-partie de ces frais.71
+partie de ces frais.73
 4 Les tribunaux suisses doivent remettre sans frais à l’autorité de surveillance une co-
 
-pie de tous les jugements civils concernant des dispositions du droit du contrat d’assurance.72 73
+pie de tous les jugements civils concernant des dispositions du droit du contrat d’assurance.74 75
 Art. 48
 
 Cantons
@@ -885,8 +898,9 @@ Cantons
 die est réservé aux cantons. Ceux-ci peuvent imposer aux institutions d’assurance
 contre l’incendie, pour le portefeuille suisse, des contributions modérées destinées à
 la protection contre le feu et prélevées sur les primes d’assurance incendie, et requérir d’elles dans ce but des indications sur les primes d’assurance contre l’incendie se
-rapportant à leur territoire.74
+rapportant à leur territoire.76
 2 Les prescriptions législatives des cantons relatives aux établissements cantonaux
+
 d’assurance sont réservées.
 
 Chapitre 11 Dispositions pénales
@@ -898,12 +912,7 @@ Inobservation de prescriptions d’ordre
 
 ou d’une ordonnance, à des instructions de portée générale arrêtées en vertu de telles
 prescriptions ou encore à une décision qui leur a été signifiée sous la menace de la
-peine prévue au présent article seront punies d’une amende d’ordre de 5000 francs
-au plus. Dans les cas sans gravité, il est possible de donner un avertissement au lieu
-d’infliger une peine.75
-1bis L’al. 1 s’applique aussi aux infractions prévues à l’art. 79c, al. 1, de la loi fédérale du 19 décembre 1958 sur la circulation routière76 relatif au bon déroulement du
-
-70
+peine prévue au présent article seront punies d’une amende d’ordre de 5000 francs au
 71
 72
 73
@@ -913,27 +922,28 @@ d’infliger une peine.75
 
 14
 
+RS 832.10
 Introduit par le ch. 2 de l’annexe à la LF du 18 mars 1994 sur l’assurance-maladie, en
-vigueur depuis le 1er janv. 1996 (RS 832.10, 832.101 art. 1er).
+vigueur depuis le 1er janv. 1996 (RS 832.10, 832.101 art. 1).
 Introduit par le ch. 2 de l’annexe à la LF du 18 mars 1994 sur l’assurance-maladie, en
-vigueur depuis le 1er janv. 1996 (RS 832.10, 832.101 art. 1er).
+vigueur depuis le 1er janv. 1996 (RS 832.10, 832.101 art. 1).
 Introduit par le ch. 2 de l’annexe à la loi du 20 mars 1992 sur l’assurance dommages, en
 vigueur depuis le 1er janv. 1993 (RS 961.71).
 Anciennement al. 2.
-Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er janv.
-1994 (RO 1993 3204 3208; FF 1993 I 757).
-Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 20 mars 1992 sur l’assurance
-dommages, en vigueur depuis le 1er janv. 1993 (RS 961.71).
-RS 741.01
+Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er janv. 1994
+(RO 1993 3204 3208; FF 1993 I 757).
 
 Loi sur la surveillance
 
 961.01
 
-règlement des sinistres dans l’assurance-responsabilité civile des véhicules automobiles.77
+plus. Dans les cas sans gravité, il est possible de donner un avertissement au lieu
+d’infliger une peine.77
+1bis L’al. 1 s’applique aussi aux infractions prévues à l’art. 79c, al. 1, de la loi fédérale du 19 décembre 1958 sur la circulation routière78 relatif au bon déroulement du
+règlement des sinistres dans l’assurance-responsabilité civile des véhicules automobiles.79
 2 L’Office fédéral des assurances privées poursuit et juge ces contraventions selon la
 
-loi fédérale du 22 mars 1974 sur le droit pénal administratif78. Les dispositions générales de celle-ci (art. 2 à 13) sont applicables.
+loi fédérale du 22 mars 1974 sur le droit pénal administratif80. Les dispositions générales de celle-ci (art. 2 à 13) sont applicables.
 Art. 50
 
 Délits et contraventions
@@ -944,18 +954,16 @@ autorisée à opérer en Suisse,
 celui qui aura exposé faussement ou dissimulé la situation d’affaires de l’institution
 d’assurance à l’autorité de surveillance,
 celui qui exerce une activité en libre prestation de services en vertu de l’art. 7d de la
-loi du 20 mars 199279 sur l’assurance dommages ou de l’art. 12 de la loi du 18 juin
-199380 sur l’assurance-vie et qui n’a pas transmis les documents prescrits à l’autorité
-de surveillance,81
+loi du 20 mars 1992 sur l’assurance dommages81 ou de l’art. 12 de la loi du 18 juin
+1993 sur l’assurance-vie82 et qui n’a pas transmis les documents prescrits à l’autorité
+de surveillance,83
 sera puni de l’emprisonnement pour six mois au plus ou de l’amende.
 2. Si l’auteur a agi par négligence, la peine sera l’amende.
 3. Le juge pourra prononcer, pour cinq ans au plus, l’interdiction d’exercer toute activité dirigeante dans une institution d’assurance soumise à la présente loi contre celui qui aura été condamné à une peine d’emprisonnement.
 4. L’instruction et le jugement des infractions énumérées dans le présent art. incombent aux cantons. L’Office fédéral des assurances privées peut requérir l’ouverture
-de l’instruction selon l’art. 258 de la loi fédérale du 15 juin 1934 sur la procédure
-pénale82.
+de l’instruction selon l’art. 258 de la loi fédérale du 15 juin 1934 sur la procédure pénale84.
 5. En matière de contravention, l’action pénale se prescrit par deux ans, la peine par
 cinq ans.
-6. Si, dans une institution, les infractions sont commises par un mandataire ou un représentant, l’art. 6 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif83 est applicable.
 
 77
 78
@@ -964,7 +972,10 @@ cinq ans.
 81
 82
 83
+84
 
+Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 20 mars 1992 sur l’assurance dommages, en vigueur depuis le 1er janv. 1993 (RS 961.71).
+RS 741.01
 Introduit par le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er fév. 2003
 (RO 2003 232 233; FF 2002 4093).
 RS 313.0
@@ -973,13 +984,14 @@ RS 961.61
 4e partie introduite par le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er janv.
 1994 RO 1993 3204 3208; FF 1993 I 757).
 RS 312.0
-RS 313.0
 
 15
 
 961.01
 
 Assurance privée
+
+6. Si, dans une institution, les infractions sont commises par un mandataire ou un représentant, l’art. 6 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif85 est applicable.
 
 Chapitre 12 Dispositions finales
 Section 1
@@ -988,9 +1000,9 @@ Art. 51
 
 Abrogation du droit fédéral
 
-La loi fédérale du 25 juin 188584 concernant la surveillance des entreprises privées
-en matière d’assurance ainsi que les art. 12, 13, 18 et 25, al. 2, de la loi fédérale du 4
-février 191985 sur les cautionnements des sociétés d’assurances sont abrogés.
+La loi fédérale du 25 juin 1885 concernant la surveillance des entreprises privées en
+matière d’assurance86 ainsi que les art. 12, 13, 18 et 25, al. 2, de la loi fédérale du 4
+février 1919 sur les cautionnements des sociétés d’assurances87 sont abrogés.
 Art. 52
 
 Modification d’actes législatifs
@@ -1004,7 +1016,7 @@ Dispositions transitoires et entrée en vigueur
 
 Art. 53
 
-Surveillance simplifiée86
+Surveillance simplifiée88
 
 1 Les institutions d’assurance qui relèvent de la surveillance simplifiée au sens de
 
@@ -1013,30 +1025,23 @@ Suisse sans l’agrément du Département fédéral de justice et police, doiven
 l’agrément prévu à l’art. 7 dans le délai d’une année et s’adapter à la loi dans les dix
 ans.
 2 Les institutions d’assurance qui n’ont pas obtenu l’agrément à l’expiration du délai
+
 d’adaptation ne doivent plus conclure de nouvelles assurances. La présente loi ne
 s’applique pas à la liquidation des assurances en cours.
 3 Les institutions d’assurance soumises jusqu’ici à la surveillance simplifiée doivent
 
-s’adapter à cette loi dans les dix ans à compter de l’entrée en vigueur de la modification du 18 juin 199387 de la loi sur la surveillance des assurances.88
-Art. 53a89
+s’adapter à cette loi dans les dix ans à compter de l’entrée en vigueur de la modification du 18 juin 1993 de la loi sur la surveillance des assurances89.90
 
-Assurance-responsabilité civile pour véhicules automobiles
-
-1 Pour mettre fin au système des tarifs uniformes dans l’assurance-responsabilité ci-
-
-vile pour véhicules automobiles, le Conseil fédéral détermine le contenu des derniers
-calculs rétrospectifs global et individuel ainsi que la date à laquelle ils doivent être
-effectués.
-
-84
 85
 86
 87
 88
 89
+90
 
 16
 
+RS 313.0
 [RS 10 279; RO 1974 1857 annexe ch. 23]
 RS 961.02. Actuellement "LF sur les cautionnements des sociétés d’assurance étrangères
 (loi sur les cautionnements)".
@@ -1045,13 +1050,20 @@ Nouvelle teneur selon le ch. I de la LF du 23 juin 1995, en vigueur depuis le 1e
 RO 1993 3204 3208
 Introduit par le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er janv. 1994
 (RO 1993 3204 3208; FF 1993 I 757).
-Introduit par le ch. I de la LF du 23 juin 1995, en vigueur depuis le 1er janv. 1996
-(RO 1995 5679 5680; FF 1995 I 49).
 
 Loi sur la surveillance
 
+Art. 53a91
+
 961.01
 
+Assurance-responsabilité civile pour véhicules automobiles
+
+1 Pour mettre fin au système des tarifs uniformes dans l’assurance-responsabilité ci-
+
+vile pour véhicules automobiles, le Conseil fédéral détermine le contenu des derniers
+calculs rétrospectifs global et individuel ainsi que la date à laquelle ils doivent être
+effectués.
 2 Dans le cadre du dernier calcul rétrospectif global, le Conseil fédéral détermine le
 
 montant des réserves pour fluctuations, pour frais et de sécurité qui revient aux institutions d’assurance en tant que fonds propres.
@@ -1071,10 +1083,13 @@ Entrée en vigueur
 1 La présente loi est soumise au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er janvier 197990
+Date de l’entrée en vigueur: 1er janvier 197992
 
-90
+91
+92
 
+Introduit par le ch. I de la LF du 23 juin 1995, en vigueur depuis le 1er janv. 1996
+(RO 1995 5679 5680; FF 1995 I 49).
 Art. 1 de l’ACF du 22 nov. 1978 (RS 961.011)
 
 17
@@ -1086,14 +1101,14 @@ Assurance privée
 Annexe
 
 Modification d’actes législatifs
-1. Loi sur les cautionnements91
-Art. 1, 1er et 3e al.92
+1. Loi sur les cautionnements93
+Art. 1, 1er et 3e al.94
 ...
 Art. 10, 1er al.
 ...
 Art. 19
 ...
-2. Loi sur la garantie93
+2. Loi sur la garantie95
 Art. 1, 1er al.
 ...
 Art. 3
@@ -1103,22 +1118,22 @@ Art. 4, 1er al.
 Art. 19 et 31
 ...
 
-91
-92
 93
+94
+95
 
 18
 
 RS 961.02. Les dispositions mentionnées ci-dessous sont insérées dans ladite loi.
 Ces dispositions ont actuellement une nouvelle teneur.
-RS 961.03. Actuellement "LF sur la garantie des obligations découlant d'assurance sur la
+RS 961.03. Actuellement "LF sur la garantie des obligations découlant d’assurance sur la
 vie". Les dispositions mentionnées ci-dessous sont insérées dans ladite loi.
 
 Loi sur la surveillance
 
 961.01
 
-3. Loi sur le contrat d’assurance94
+3. Loi sur le contrat d’assurance96
 Art. 22
 ...
 Art. 36, titre marginal et 1er al.
@@ -1129,24 +1144,24 @@ Art. 98, 1er al.
 ...
 Art. 101
 ...
-4. Loi sur l’assurance en cas de maladie et d’accidents95
+4. Loi sur l’assurance en cas de maladie et d’accidents97
 Art. 3, 5e al.
 ...
 Art. 33, 4e al., let. c
 ...
-5. Loi fédérale sur la procédure administrative96
+5. Loi fédérale sur la procédure administrative98
 Art. 55, 5e al.
 ...
 
-94
-95
-
 96
+97
+
+98
 
 RS 221.229.1. Les dispositions mentionnées ci-dessous sont insérées dans ladite loi.
-[RS 8 283; RO 1959 888, 1964 961, 1968 66, 1971 1461 ch. II art. 6 ch. 2, 1977 2249
-ch. I 611, 1982 196 1676 annexe ch. 1 2184 art. 114, 1990 1091, 1991 362 ch. II 412,
-1992 288 annexe ch. 37, 1995 511. RO 1995 1328 annexe ch. 1]
+[RS 8 283; RO 1959 888, 1964 961, 1968 66, 1971 1461 ch. II art. 6 ch. 2, 1977 2249 ch.
+I 611, 1982 196 1676 annexe ch. 1 2184 art. 114, 1990 1091, 1991 362 ch. II 412, 1992
+288 annexe ch. 37, 1995 511. RO 1995 1328 annexe ch. 1]
 RS 172.021. La disposition mentionnée ci-dessous est insérée dans ladite loi.
 
 19
