@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Ordonnance générale du 7 décembre 1998 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2002-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20020601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20020601-fr-pdf-a.pdf"
+version: "2002-07-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20020704/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20020704-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,15 +16,16 @@ sur l’importation de produits agricoles
 916.01
 
 (Ordonnance sur les importations agricoles, OIAgr)
-du 7 décembre 1998 (Etat le 25 juin 2002)
+du 7 décembre 1998 (Etat le 16 juillet 2002)
 
 Le Conseil fédéral suisse,
-vu les art. 20, al. 1 à 3, 21, al. 2 et 5, 24, al. 1, 177 et 185, al. 3,
-de la loi du 29 avril 1998 sur l’agriculture (LAgr)1,
-vu l’art. 4 de la loi fédérale du 4 octobre 19742 instituant des mesures destinées
-à améliorer les finances fédérales,
-vu l’art. 142, al. 2, de la loi fédérale du 1er octobre 1925 sur les douanes3,
-et l’art. 10, al. 1, de la loi fédérale du 9 octobre 1986 sur le tarif des douanes4,
+vu les art. 20, al. 1 à 3, 21, al. 2, 24, al. 1, 177 et 185, al. 3, de la loi du 29 avril
+1998 sur l’agriculture (LAgr)1,
+vu l’art. 4 de la loi fédérale du 4 octobre 1974 instituant des mesures destinées à
+améliorer les finances fédérales2,
+vu l’art 142, al. 2, de la loi fédérale du 1er octobre 1925 sur les douanes3,
+vu les art. 4, al. 3, let. c, et 10, al. 1, de la loi fédérale du 9 octobre 1986 sur le tarif
+des douanes4,5
 arrête:
 
 Chapitre 1: Dispositions générales
@@ -48,13 +49,6 @@ douanier suisse ou y ont leur siège social.
 4 L’assujetti au contrôle douanier doit indiquer le numéro du PGI de l’importateur
 (détenteur du PGI) dans la déclaration de douane.
 
-Art. 2
-
-Service compétent
-
-Le service compétent est, sous réserve des dispositions de la loi du 8 octobre 19825
-sur l’approvisionnement du pays, l’Office fédéral de l’agriculture (office).
-
 RO 1998 3125
 1
 RS 910.1
@@ -65,15 +59,21 @@ RS 631.0
 4
 RS 632.10
 5
-RS 531
+Nouvelle teneur selon le ch. I de l’O du 26 juin 2002 (RO 2002 1789).
 
 1
 
 916.01
 
-Art. 3
+Art. 2
 
 Agriculture
+
+Service compétent
+
+Le service compétent est, sous réserve des dispositions de la loi du 8 octobre 19826
+sur l’approvisionnement du pays, l’Office fédéral de l’agriculture (office).
+Art. 3
 
 Dédouanement électronique
 
@@ -95,7 +95,7 @@ ouvrable suivant l’échéance du délai (le timbre postal fait foi ou, en cas 
 personnelle, la date de réception). Pour déterminer si la télécopie ou le message
 électronique a été remis à temps, la date et l’heure de la transmission imprimée sur
 la télécopie ou la date et l’heure de réception figurant sur le message électronique
-fait foi.6
+fait foi.7
 2 Si le message est incomplet ou incorrect, l’autorité compétente accorde au requé-
 
 rant un délai supplémentaire de trois jours ouvrables pour l’adapter.
@@ -105,7 +105,7 @@ Art. 5
 
 Droits de douane, affectation de parts de droits de douane
 
-Les droits de douane qui dérogent au tarif général des douanes7 et les parts de droits
+Les droits de douane qui dérogent au tarif général des douanes8 et les parts de droits
 de douane à affectation spéciale sont fixés dans l’annexe 1.
 Art. 6
 
@@ -118,16 +118,27 @@ Valeurs indicatives d’importation et fourchette
 
 Les valeurs indicatives d’importation et la fourchette selon l’art. 20, al. 3 et 4, LAgr
 sont fixées dans l’annexe 3.
+
+6
+7
+8
+
+2
+
+RS 531
+Nouvelle teneur selon le ch. I de l’O du 1er nov. 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2838).
+RS 632.10 annexe
+
+Importations agricoles
+
 Art. 8
+
+916.01
 
 Prix franco frontière suisse, non dédouané
 
 1 Le prix franco frontière suisse, non dédouané, se compose des éléments suivants:
-
-6
-7
-
-2
 
 a.
 
@@ -137,14 +148,6 @@ b.
 
 des frais de transport et d’assurance des produits agricoles franco wagon
 frontière suisse.
-
-Nouvelle teneur selon le ch. I de l’O du 1er nov. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2838).
-RS 632.10 annexe
-
-Importations agricoles
-
-916.01
 
 2 L’office établit le prix des produits agricoles franco frontière suisse non dédoua-
 
@@ -194,9 +197,6 @@ de contingent tarifaire.
 1 Peuvent obtenir des parts de contingent tarifaire, les personnes qui sont domici-
 
 liées sur le territoire douanier suisse ou y ont leur siège social.
-2 L’attribution d’une part de contingent tarifaire est subordonnée à la détention d’un
-
-PGI.
 
 3
 
@@ -204,6 +204,9 @@ PGI.
 
 Agriculture
 
+2 L’attribution d’une part de contingent tarifaire est subordonnée à la détention d’un
+
+PGI.
 Art. 14
 
 Entente sur l’utilisation de parts de contingent tarifaire
@@ -213,7 +216,7 @@ Entente sur l’utilisation de parts de contingent tarifaire
 droit à une part de contingent que les importations de produits agricoles de ce dernier soient imputées à la part de contingent du détenteur.
 2 L’entente sur l’utilisation doit intervenir avant la réception de la déclaration en
 douane: le détenteur de la part de contingent tarifaire doit l'annoncer à l’office par
-écrit avant les formalités d’importation.8
+écrit avant les formalités d’importation.9
 3 Le numéro du PGI de l’ayant droit à une part de contingent tarifaire qui importe le
 produit agricole doit être indiqué dans la déclaration en douane.
 4 Lorsque les parts de contingent tarifaire sont attribuées en fonction des quantités
@@ -258,7 +261,19 @@ Art. 16
 Appel d’offres
 
 L’office publie un appel d’offres dans la Feuille officielle suisse du commerce.
+
+9
+
+4
+
+Nouvelle teneur selon le ch. I de l’O du 21 sept. 2001, en vigueur depuis le 1er janv. 2002
+(RO 2001 2583).
+
+Importations agricoles
+
 Art. 17
+
+916.01
 
 Offres
 
@@ -268,17 +283,6 @@ d’offres en utilisant le formulaire prévu à cet effet.
 2 Tout enchérisseur peut, dans les limites de la quantité mise en adjudication, sou-
 
 mettre au maximum cinq offres à des prix et pour des quantités différents.
-8
-
-4
-
-Nouvelle teneur selon le ch. I de l’O du 21 sept. 2001, en vigueur depuis le 1er janv. 2002
-(RO 2001 2583).
-
-Importations agricoles
-
-916.01
-
 3 Après l’échéance du délai, les offres ne peuvent être ni modifiées ni retirées.
 
 Art. 18
@@ -329,17 +333,16 @@ rant une période déterminée, de produits agricoles suisses de même nature, d
 2 On ne peut faire valoir une prestation en faveur de la production suisse que si les
 
 produits agricoles sont pris en charge directement du producteur et lui sont payés.
-Les exceptions à la prise en charge directe du producteur sont réglées dans les ordonnances spécifiques par produit.
-3 Les exigences de qualité sont supposées remplies lorsque les produits agricoles
-correspondent aux critères de qualité des maisons ou des organisations chargées, par
-l’office, d’effectuer les contrôles.
-
 5
 
 916.01
 
 Agriculture
 
+Les exceptions à la prise en charge directe du producteur sont réglées dans les ordonnances spécifiques par produit.
+3 Les exigences de qualité sont supposées remplies lorsque les produits agricoles
+correspondent aux critères de qualité des maisons ou des organisations chargées, par
+l’office, d’effectuer les contrôles.
 4 Un produit agricole indigène ne peut faire l’objet qu’une seule fois d’une prestation en faveur de la production suisse.
 5 Lorsque l’importation au TC est subordonnée à l’obligation du détenteur d’une
 
@@ -356,7 +359,7 @@ Chapitre 4:
 Exceptions au régime du permis d’importation, tolérances
 à l’importation
 Section 1: Produits agricoles sans contingent tarifaire
-Art. 239
+Art. 2310
 
 Envois
 
@@ -364,23 +367,14 @@ Peuvent être importées sans PGI, des quantités n’excédant pas 20 kg brut o
 lorsqu’il s’agit de produits agricoles qui ne font pas l’objet d’un contingent tarifaire.
 L’exception ne concerne pas les envois de produits de la position tarifaire ex
 1209.9100.
-Art. 2410
+Art. 2411
 
 Trafic des voyageurs
 
 Dans le trafic des voyageurs, l’importation de produits agricoles destinés aux besoins privés n’est pas soumise au PGI.
 
-Section 2: Produits agricoles faisant l’objet d’un contingent tarifaire
-Art. 25
-
-Envois
-
-1 Les produits agricoles faisant l’objet d’un contingent tarifaire peuvent être impor-
-
-tés en quantités de 20 kg brut ou de 20 l au maximum sans PGI.
-
-9
 10
+11
 
 6
 
@@ -393,6 +387,14 @@ Importations agricoles
 
 916.01
 
+Section 2: Produits agricoles faisant l’objet d’un contingent tarifaire
+Art. 25
+
+Envois
+
+1 Les produits agricoles faisant l’objet d’un contingent tarifaire peuvent être impor-
+
+tés en quantités de 20 kg brut ou de 20 l au maximum sans PGI.
 2 Lorsqu’il s’agit de produits agricoles importés une seule fois en faible quantité et
 
 dans des circonstances particulières, notamment en vue d’une foire ou d’une autre
@@ -406,7 +408,7 @@ b.
 
 les admettre au TC sans les imputer au contingent tarifaire à attribuer.
 
-Art. 2611
+Art. 2612
 
 Trafic des voyageurs
 
@@ -423,7 +425,7 @@ admises au TC, selon annexe 6, sans être imputées au contingent.
 
 2 L’art. 5 de l’ordonnance du 30 janvier 2002 sur le trafic des
 
-voyageurs12 ne
+voyageurs13 ne
 s’applique pas aux quantités passibles de droits selon le taux hors contingent tarifaire.
 Art. 27
 
@@ -440,15 +442,9 @@ Art. 28
 la mesure où la mise en oeuvre de la réglementation régissant
 l’importation de produits agricoles ou l’application d’accords internationaux l’exige,
 les producteurs, les chargeurs, les entrepositaires, les transformateurs, les commerçants, les grossistes, les détaillants, les importateurs, les expéditeurs, leurs organisations respectives ainsi que leurs services centraux, notamment, peuvent être invités à
-prêter leur concours à la collecte et à la communication de données concernant la
-situation du marché.
 
-2 Les données doivent correspondre à l’état de fait au moment où elles ont été rele-
-
-vées et être vérifiables par les services chargés de l’exécution des mesures.
-
-11
 12
+13
 
 Nouvelle teneur selon le ch. 2 de l'annexe 2 à l'O du 30 janv. 2002 sur le trafic des
 voyageurs, en vigueur depuis le 1er mars 2002 (RS 631.251.1).
@@ -460,8 +456,14 @@ RS 631.251.1
 
 Agriculture
 
+prêter leur concours à la collecte et à la communication de données concernant la
+situation du marché.
+2 Les données doivent correspondre à l’état de fait au moment où elles ont été rele-
+
+vées et être vérifiables par les services chargés de l’exécution des mesures.
+
 Section 2: Emoluments
-Art. 2913
+Art. 2914
 
 Régime des émoluments
 
@@ -471,14 +473,14 @@ Art. 30
 
 Dispositions générales
 
-Les dispositions de l’ordonnance du 7 décembre 199814 sur les émoluments perçus
+Les dispositions de l’ordonnance du 7 décembre 199815 sur les émoluments perçus
 par l’Office fédéral de l’agriculture sont applicables.
 Art. 31
 
 Tarif des émoluments
 
 Le tarif des émoluments figure dans l’annexe 7.
-Art. 3215
+Art. 3216
 
 Section 3: Mesures de sauvegarde
 Art. 33
@@ -491,13 +493,10 @@ fédérale des douanes), les mesures d’organisation nécessaires permettant d�
 nécessaires ne soient disponibles ou évaluées. Si les données statistiques relatives à
 un numéro du tarif font défaut, des données se rapportant à des produits agricoles
 similaires peuvent être utilisées.
-4 Afin de tenir compte des particularités de produits agricoles périssables ou saison-
 
-niers, des périodes plus courtes peuvent être fixées pour ces produits.
-
-13
 14
 15
+16
 
 8
 
@@ -510,6 +509,10 @@ Abrogé par le ch. I de l’O du 17 nov. 1999 (RO 1999 3628).
 Importations agricoles
 
 916.01
+
+4 Afin de tenir compte des particularités de produits agricoles périssables ou saison-
+
+niers, des périodes plus courtes peuvent être fixées pour ces produits.
 
 Chapitre 6: Dispositions finales
 Art. 34
@@ -544,7 +547,7 @@ La présente ordonnance entre en vigueur le 1er janvier 1999.
 
 Agriculture
 
-Annexe 116
+Annexe 117
 (art. 5)
 
 Liste des droits de douane applicables lors de l’importation
@@ -606,15 +609,15 @@ Texte complémentaire
 [1] Les droits de douane qui s’écartent du tarif général sont imprimés
 en caractères italiques gras
 
-16
+17
 
 10
 
 Nouvelle teneur selon le ch. II de l’O du 17 nov. 1999 (RO 1999 3628). Mise à jour selon
 le ch. I de l’O du 13 déc. 1999 (RO 1999 3622), le ch. II al. 1 de l’O du 1er nov. 2000
-(RO 2000 2838), le ch. 14 de l’annexe à l’O du 3 juillet 2001 (RO 2001 2091), le ch. I de
-l'O du 8 mars 2002 (RO 2002 1482) et le ch. I de l'O de l'OFAG du 24 mai 2002, en
-vigueur depuis le 1er juin 2002 (RO 2002 1485).
+(RO 2000 2838), le ch. 14 de l’annexe à l’O du 3 juillet 2001 (RO 2001 2091), le ch. I
+de l'O du 8 mars 2002 (RO 2002 1482) et le ch. I de l'O de l'OFAG du 21 juin 2002
+(RO 2002 1785).
 
 916.01
 
@@ -3149,6 +3152,31 @@ aliments pour animaux et oléagineux
 Numéro
 du tarif
 
+Droit de
+douane
+[1]
+
+Numéro
+du tarif
+
+Droit de
+douane
+[1]
+
+Numéro
+du tarif
+
+Droit de
+douane
+[1]
+
+Numéro
+du tarif
+
+Droit de
+douane
+[1]
+
 0505.9011
 0511.9919
 0713.1011
@@ -3165,96 +3193,119 @@ du tarif
 0713.9092
 0802.2110
 
-20
+16.00
+15.00
+20.00
+4.85
+20.00
+0.35
+1.90
+19.00
+4.85
+19.00
+0.35
+1.90
+20.00
+4.85
+10.00
 
-Droit de
-douane
-[1]
+0508.0091
+0708.9010
+0713.1012
+0713.2011
+0713.2092
+0713.3191
+0713.3213
+0713.3312
+0713.3911
+0713.3992
+0713.4091
+0713.5014
+0713.9012
+0714.1010
+0802.2120
 
-Numéro
-du tarif
+14.00
+20.00
+2.00
+20.00
+4.85
+19.00
+1.25
+1.90
+19.00
+4.85
+19.00
+0.35
+2.00
+23.00
+11.40
 
-16.00 0508.0091
-15.00 0708.9010
-20.00 * 0713.1012
-4.85 0713.2011
-20.00 * 0713.2092
-0.35 0713.3191
-1.90 * 0713.3213
-19.00 * 0713.3312
-4.85 0713.3911
-19.00 * 0713.3992
-0.35 0713.4091
-1.90 * 0713.5014
-20.00 * 0713.9012
-4.85 0714.1010
-10.00 0802.2120
+0511.9110
+0709.9091
+0713.1013
+0713.2012
+0713.3111
+0713.3192
+0713.3291
+0713.3313
+0713.3912
+0713.4011
+0713.4092
+0713.5091
+0713.9013
+0714.2010
+0802.2210
 
-Droit de
-douane
-[1]
+0.00
+25.00
+1.25
+2.00
+19.00
+4.85
+19.00
+1.25
+1.90
+19.00
+4.85
+19.00
+0.35
+20.00
+13.00
 
-Numéro
-du tarif
-
-14.00 0511.9110
-20.00 * 0709.9091
-2.00 * 0713.1013
-20.00 * 0713.2012
-4.85 0713.3111
-19.00 * 0713.3192
-1.25 0713.3291
-1.90 * 0713.3313
-19.00 * 0713.3912
-4.85 0713.4011
-19.00 * 0713.4092
-0.35 0713.5091
-2.00 * 0713.9013
-23.00 0714.2010
-11.40 * 0802.2210
-
-Droit de
-douane
-[1]
-
-Numéro
-du tarif
-
-0.00 0511.9911
-25.00 0712.9070
-1.25 0713.1091
-2.00 * 0713.2013
-19.00 * 0713.3112
-4.85 0713.3211
-19.00 * 0713.3292
-1.25 0713.3391
-1.90 * 0713.3913
-19.00 * 0713.4012
-4.85 0713.5012
-19.00 * 0713.5092
-0.35 0713.9091
-20.00 0714.9010
-13.00 0802.2220
-
-Droit de
-douane
-[1]
+0511.9911
+0712.9070
+0713.1091
+0713.2013
+0713.3112
+0713.3211
+0713.3292
+0713.3391
+0713.3913
+0713.4012
+0713.5012
+0713.5092
+0713.9091
+0714.9010
+0802.2220
 
 15.00
 25.00
-20.00 *
+20.00
 0.35
-1.90 *
-19.00 *
+1.90
+19.00
 4.85
-19.00 *
+19.00
 1.25
-1.90 *
-19.00 *
+1.90
+19.00
 4.85
-20.00 *
+20.00
 18.00
-11.40 *
+11.40
+
+20
 
 916.01
 
@@ -3335,7 +3386,7 @@ du tarif
 0.95 1003.0030
 49.00 1003.0070
 0.95 1004.0031
-2.75 * 1005.1000
+2.75 1005.1000
 43.90 1005.9030
 10.00 1006.2010
 13.00 1006.4010
@@ -3343,20 +3394,20 @@ du tarif
 0.35 1008.2010
 0.95 1008.3030
 28.35 1008.9031
-25.00 * 1008.9071
-32.00 * 1102.1031
-19.00 * 1102.3021
-30.00 * 1103.1111
-30.00 * 1103.1310
-33.00 * 1103.1921
-20.00 * 1103.1991
-30.00 * 1103.2021
-33.00 * 1104.1210
-30.00 * 1104.1921
-37.00 * 1104.2210
+25.00 1008.9071
+32.00 1102.1031
+19.00 1102.3021
+30.00 1103.1111
+30.00 1103.1310
+33.00 1103.1921
+20.00 1103.1991
+30.00 1103.2021
+33.00 1104.1210
+30.00 1104.1921
+37.00 1104.2210
 30.00 1104.2911
 8.00 1104.2931
-33.00 * 1104.3011
+33.00 1104.3011
 92.60 1104.3070
 22.50 1105.1021
 25.00 1106.3010
@@ -3367,11 +3418,11 @@ du tarif
 10.35 1108.1992
 17.00 1201.0021
 0.10 1201.0027
-1.20 1202.1023
-1.20 1202.2010
-58.65 1202.2026
-0.90 1203.0023
-0.90 1204.0010
+0.10 * 1202.1023
+0.10 * 1202.2010
+57.55 * 1202.2026
+0.10 * 1203.0023
+0.10 * 1204.0010
 43.45 1204.0026
 0.10 1205.1023
 0.10 1205.1040
@@ -3389,15 +3440,15 @@ douane
 Numéro
 du tarif
 
-8.15 * 0802.3210
+8.15 0802.3210
 8.00 0813.5012
 15.00 0901.9011
-25.00 * 1001.1050
-25.00 * 1001.9050
-28.00 * 1002.0050
-12.00 * 1003.0040
-24.00 * 1003.0080
-5.50 * 1004.0039
+25.00 1001.1050
+25.00 1001.9050
+28.00 1002.0050
+12.00 1003.0040
+24.00 1003.0080
+5.50 1004.0039
 49.00 1005.9010
 25.00 1005.9040
 0.95 1006.2020
@@ -3405,10 +3456,10 @@ du tarif
 0.50 1008.1010
 0.95 1008.2030
 16.00 1008.3040
-20.00 1008.9032
-0.75 * 1101.0012
-29.00 * 1102.2012
-19.00 * 1102.9012
+23.00 * 1008.9032
+0.75 1101.0012
+29.00 1102.2012
+19.00 1102.9012
 4.85 1103.1112
 4.85 1103.1320
 10.35 1103.1922
@@ -3423,17 +3474,17 @@ du tarif
 22.00 1104.3081
 17.00 1105.2021
 22.00 1107.1011
-20.00 * 1107.2011
-22.00 * 1108.1110
+20.00 1107.2011
+22.00 1108.1110
 0.00 1108.1310
 3.00 1108.1911
 5.00 1108.2010
 0.10 1201.0023
 0.10 1201.0091
-52.70 1202.1024
+51.70 * 1202.1024
 19.00 1202.2021
-1.15 1202.2027
-84.70 1203.0024
+0.10 * 1202.2027
+83.95 * 1203.0024
 4.00 1204.0021
 0.10 1204.0027
 53.60 1205.1024
@@ -3455,33 +3506,33 @@ du tarif
 13.00 0802.3220
 15.00 0813.5021
 1.00 1001.1011
-2.50 * 1001.9011
-2.50 * 1002.0011
-2.80 * 1003.0010
-0.70 * 1003.0061
-3.60 * 1004.0010
+2.50 1001.9011
+2.50 1002.0011
+2.80 1003.0010
+0.70 1003.0061
+3.60 1004.0010
 43.90 1004.0040
 0.85 1005.9021
 2.50 1006.1010
 11.00 1006.3010
-16.00 * 1007.0010
+16.00 1007.0010
 0.95 1008.1030
 3.00 1008.2040
 0.50 1008.9013
-2.00 1008.9041
-30.00 * 1101.0031
+2.30 * 1008.9041
+30.00 1101.0031
 28.00 1102.2021
-23.00 1102.9021
-30.00 * 1103.1191
+26.00 * 1102.9021
+30.00 1103.1191
 30.00 1103.1911
-18.00 * 1103.1931
-33.00 * 1103.2011
-33.00 * 1103.2091
-22.00 * 1104.1911
-29.00 * 1104.1991
-18.00 * 1104.2310
-29.00 * 1104.2921
-25.00 * 1104.2991
+18.00 1103.1931
+33.00 1103.2011
+33.00 1103.2091
+22.00 1104.1911
+29.00 1104.1991
+18.00 1104.2310
+29.00 1104.2921
+25.00 1104.2991
 74.10 1104.3021
 22.00 1104.3091
 18.00 1106.1010
@@ -3493,10 +3544,10 @@ du tarif
 10.35 1108.2020
 24.70 1201.0024
 1.70 1202.1010
-45.45 1202.1026
-1.20 1202.2023
-1.20 1203.0010
-78.95 1203.0026
+44.35 * 1202.1026
+0.10 * 1202.2023
+0.10 * 1203.0010
+78.15 * 1203.0026
 0.10 1204.0023
 0.10 1205.1010
 46.35 1205.1026
@@ -3512,15 +3563,15 @@ Droit de
 douane
 [1]
 
-8.15 *
+8.15
 15.00
 11.90
 46.00
 61.00
 56.50
-13.70 *
+13.70
 48.00
-11.00 *
+11.00
 11.25
 0.95
 3.35
@@ -3529,9 +3580,9 @@ douane
 0.10
 62.00
 0.95
-27.00 *
+27.00
 28.00
-30.00 *
+30.00
 38.00
 38.00
 4.85
@@ -3544,19 +3595,19 @@ douane
 10.35
 34.60
 10.35
-22.00 *
-19.00 *
-21.00 *
-2.00 *
+22.00
+19.00
+21.00
+2.00
 0.00
 5.00
 6.00
 18.90
 17.00
-1.10
-63.70
+0.10 *
+62.65 *
 15.00
-0.85
+0.10 *
 50.70
 6.00
 0.10
@@ -3668,15 +3719,15 @@ du tarif
 0.00 1515.5011
 0.00 1515.9091
 9.00 1517.9010
-27.00 * 1702.3021
+23.00 * 1702.3021
 0.00 1702.9011
 2.00 2102.1091
 18.00 2301.1011
-15.00 * 2302.2011
-15.00 * 2302.4021
+15.00 2302.2011
+15.00 2302.4021
 0.00 2303.1012
 26.00 2304.0010
-8.00 * 2306.3010
+8.00 2306.3010
 11.00 2306.6010
 17.00 2308.0030
 10.00 2309.9011
@@ -3730,12 +3781,12 @@ du tarif
 0.00 2102.2011
 27.00 2301.1019
 17.00 2302.2019
-15.00 * 2302.4022
+15.00 2302.4022
 23.00 2303.1018
-13.00 * 2305.0010
+13.00 2305.0010
 13.00 2306.4110
 15.00 2306.7010
-0.00 2308.0040
+6.00 * 2308.0040
 20.00 2309.9041
 20.00 3505.1010
 31.00 3823.1110
@@ -3777,28 +3828,28 @@ du tarif
 13.00 1506.0019
 21.00 1508.1010
 0.00 1509.9010
-19.00 * 1511.9091
+13.00 * 1511.9091
 2.00 1512.2110
 28.50 1513.1991
 16.00 1514.1110
 16.00 1515.1110
 40.00 1515.3010
 40.00 1515.9011
-21.00 1516.2010
-32.00 * 1518.0081
+17.00 * 1516.2010
+32.00 1518.0081
 0.00 1702.4011
 0.00 1802.0010
 0.00 2102.2021
 27.00 2301.2010
 17.00 2302.3021
-15.00 * 2302.5010
+15.00 2302.5010
 0.00 2303.2010
 10.00 2306.1010
-10.00 * 2306.4910
+12.00 * 2306.4910
 16.00 2306.9010
 14.00 2308.0050
 0.00 2309.9081
-3.00 * 3505.2010
+3.00 3505.2010
 17.00 3823.1210
 28.00 3825.9010
 
@@ -3831,24 +3882,24 @@ douane
 34.00
 0.00
 16.00
-3.00 *
+0.00 *
 0.00
 16.50
 0.00
 0.00
 0.00
 0.00
-23.00
+18.00 *
 16.00
 0.00
 0.00
 0.00
 0.00
-15.00 *
-15.00 *
+15.00
+15.00
 10.00
 1.00
-10.00 *
+12.00 *
 2.00
 12.00
 162.00
@@ -4947,7 +4998,7 @@ en caractères italiques gras
 
 Agriculture
 
-Annexe 217
+Annexe 218
 (art. 6)
 
 Prix-seuils par groupe de produits
@@ -4999,7 +5050,7 @@ des animaux
 2304. 0010
 3505. 1010
 
-17
+18
 
 30
 
@@ -5069,7 +5120,7 @@ Importations agricoles
 
 916.01
 
-Annexe 318
+Annexe 319
 (art. 7)
 
 Valeurs indicatives d’importation des aliments pour animaux
@@ -5206,7 +5257,7 @@ Topinambours
 
 0714.
 
-18
+19
 
 *
 
@@ -6480,7 +6531,7 @@ Les montants relatifs aux prix-seuils et aux valeurs indicatives d’importation
 
 Agriculture
 
-Annexe 419
+Annexe 420
 (art. 10)
 
 Liste des contingents tarifaires et des contingents
@@ -6594,18 +6645,18 @@ Semences de taureaux
 
 [1] Les indications qui s’écartent du tarif général sont imprimées
 en caractères italiques gras
-19
+20
 
 40
 
 Mise à jour selon l’art. 8 de l’O de l’OFAG du 30 mars 1999 concernant l’importation de
-beurre (RS 916.357.1), le ch. II de l’O du 17 nov. 1999 (RO 1999 3628), le ch. I des O de
-l’OFAG du 18 sept. 2000 (RO 2000 2378), du 17 oct. 2000 (RO 2000 2580), du 6 nov.
-2000 (RO 2000 2926), le ch. I al. 2 de l’O du 10 janv. 2001 (RO 2001 299), le ch. I de
-l’O du DFE du 18 mai 2001 (RO 2001 1474), le ch. 14 de l’annexe à l’O du 3 juillet
-2001 (RO 2001 2091), le ch. II al. 1 de l'O du 21 sept. 2001 (RO 2001 2583), le ch. I de
-l'O du DFE du 1er mai 2002 (RO 2002 934) et le ch. I de l'O du 8 mars 2002, en vigueur
-depuis le 1er juin 2002 (RO 2002 1482).
+beurre (RS 916.357.1), le ch. II de l’O du 17 nov. 1999 (RO 1999 3628), le ch. I des O
+de l’OFAG du 18 sept. 2000 (RO 2000 2378), du 17 oct. 2000 (RO 2000 2580), du
+6 nov. 2000 (RO 2000 2926), le ch. I al. 2 de l’O du 10 janv. 2001 (RO 2001 299),
+le ch. I de l’O du DFE du 18 mai 2001 (RO 2001 1474), le ch. 14 de l’annexe à l’O du
+3 juillet 2001 (RO 2001 2091), le ch. II al. 1 de l'O du 21 sept. 2001 (RO 2001 2583),
+le ch. I de l'O du DFE du 1er mai 2002 (RO 2002 934), le ch. I de l'O du 8 mars 2002
+(RO 2002 1482) et le ch. II de l'O du 26 juin 2002 (RO 2002 1789).
 
 916.01
 
@@ -6932,7 +6983,6 @@ Contingent tarifaire
 
 06.2
 06.3
-
 06.4
 
 44
@@ -6957,7 +7007,6 @@ Jambon en boîte et jambon cuit
 Produits de charcuterie
 1601. 0011
 0021
-0031
 0210. 1991
 Autres viandes:
 de volaille, y compris volaille
@@ -6987,14 +7036,10 @@ en conserves et abats de volaille
 9961
 9971
 9981
+1601 0031
 1602. 3110
 3210
 3910
-de porc, y compris pâté,
-0103. 9120
-granulés pour la fabrication de soupes
-9220
-et porcs de boucherie (zones franches)
 
 4000
 [e]
@@ -7003,12 +7048,8 @@ et porcs de boucherie (zones franches)
 
 71
 3148
-
 50 698
 42 200
-[2]
-
-8498
 [2]
 
 916.01
@@ -7032,6 +7073,11 @@ Contingent tarifaire
 
 [1]
 
+de porc, y compris pâté,
+0103. 9120
+granulés pour la fabrication de soupes
+9220
+et porcs de boucherie (zones franches)
 0203. 1191
 1291
 1981
@@ -7043,6 +7089,10 @@ Contingent tarifaire
 9012
 1602. 4210
 4910
+
+8498
+[2]
+
 [1] Les indications qui s’écartent du tarif général sont imprimées
 en caractères italiques gras
 [2] Quantités indicatives
@@ -7053,8 +7103,6 @@ contingent
 tarifaire
 [1]
 
-07
-
 Produit
 
 Numéro(s)
@@ -7064,19 +7112,13 @@ du tarif
 
 [1]
 
+07
+
 Produits laitiers en équivalents de lait,
 dont:
 
 0401/0406
 [2]
-
-Volume du
-contingent
-tarifaire (t)
-[1]
-
-527 000
-(litres par jour)
 
 07.1
 
@@ -7084,10 +7126,6 @@ Lait provenant des zones franches
 
 0401. 1010
 2010
-
-60 000
-[3]
-(tonnes)
 
 07.2
 
@@ -7097,25 +7135,6 @@ Poudre de lait
 
 Divers produits laitiers
 
-07.4
-07.41
-
-Beurre
-frais, non salé
-autres
-Augmentation temporaire du contingent tarifaire
-pour l’an 2001
-Augmentation temporaire du contingent tarifaire
-pour l’an 2000
-Augmentation temporaire du contingent tarifaire
-pour l’an 2000
-autres matières grasses du lait
-
-07.41.1
-0.7.41.2
-0.7.41.3
-07.42
-
 0402. 2111
 2911
 0403. 1091
@@ -7124,15 +7143,41 @@ autres matières grasses du lait
 9091
 0404. 9081
 0405. 2010
+
+07.4
+07.41
+
+Beurre
+frais, non salé
+autres
+...
+Augmentation temporaire du contingent tarifaire
+pour l’an 2000
+Augmentation temporaire du contingent tarifaire
+pour l’an 2000
+
+Volume du
+contingent
+tarifaire (t)
+[1]
+
+527 000
+(litres par jour)
+
+60 000
+[3]
+(tonnes)
+
+07.41.1
+0.7.41.2
+0.7.41.3
+
 0405. 1011
 1091
 1011
 1091
 1011
 1091
-1011
-1091
-9010
 
 [4]
 200
@@ -7140,10 +7185,9 @@ autres matières grasses du lait
 
 [6]
 1 100
-4 000
+
 1 000
 2 500
-10
 
 45
 
@@ -7165,30 +7209,34 @@ du tarif
 
 [1]
 
+07.42
 07.5
 
+autres matières grasses du lait
 «Contingent fontal»
-Compris dans le contingent préférentiel no 121
 
 07.6
 
-46
-
+Compris dans le contingent préférentiel no 121
 de 5000 t selon l'O du 8 mars 2002 sur
 l’importation et l’exportation de fromage entre la
 Suisse et la Communauté européenne,
 RS 632.110.411
 Autres produits laitiers
 
+46
+
 Volume du
 contingent
 tarifaire (t)
 [1]
 
+9010
 ex 0406. 9051
 ex
 9059
 
+10
 2 624
 [7]
 
@@ -7399,7 +7447,7 @@ dont:
 Pommes de terre, y compris plants de pommes
 de terre
 Augmentation temporaire du contingent tarifaire
-pour 200220
+pour 200221
 
 0701. 1010
 9010
@@ -7435,7 +7483,7 @@ Produits à base de pommes de terre
 Les indications qui s’écartent du tarif général sont imprimées en caractères
 italiques gras
 
-20
+21
 
 Valable à partir du 3 mai 2002
 
@@ -7895,7 +7943,7 @@ ex 1302. 2019
 ex
 2029
 
-140
+240
 
 ex
 21
@@ -8137,7 +8185,7 @@ Caséine
 
 Agriculture
 
-Annexe 521
+Annexe 522
 (art. 26)
 
 Exceptions au régime du permis général d’importation
@@ -8179,7 +8227,7 @@ Vins naturels, rouges et blancs
 
 20 kg
 
-21
+22
 
 56
 
@@ -8212,7 +8260,7 @@ en vigueur depuis le 1er mars 2002 (RS 631.251.1).
 
 Importations agricoles
 
-Annexe 622
+Annexe 623
 (art. 26)
 
 Importations pour l’usage privé dans le trafic des voyageurs
@@ -8248,7 +8296,7 @@ cidre de pommes et cidre de poires
 Vin naturel rouge et blanc, importé par des personnes âgées d’au moins
 17 ans
 
-22
+23
 
 au total
 
@@ -8288,7 +8336,7 @@ voyageurs, en vigueur depuis le 1er mars 2002 (RS 631.251.1).
 
 Agriculture
 
-Annexe 723
+Annexe 724
 (art. 31)
 
 Tarif des émoluments pour le trafic des marchandises
@@ -8326,7 +8374,7 @@ k. Céréales panifiables
 
 On entend par décharge chaque lot de marchandise dédouané.
 
-23
+24
 
 Nouvelle teneur selon le ch. II al. 2 de l’O du 21 sept. 2001, en vigueur depuis
 le 1er janv. 2002 (RO 2001 2583).
