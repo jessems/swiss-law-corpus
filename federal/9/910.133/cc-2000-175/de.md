@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/175"
 title: "Verordnung vom 29. März 2000 über Sömmerungsbeiträge (Sömmerungsbeitragsverordnung, SöBV)"
 short: "SöBV"
 lang: "de"
-version: "2002-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/175/20020501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-175-20020501-de-pdf-a.pdf"
+version: "2003-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/175/20030501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-175-20030501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 910.133
 
 (Sömmerungsbeitragsverordnung, SöBV)
-vom 29. März 2000 (Stand am 28. Mai 2002)
+vom 29. März 2000 (Stand am 6. Mai 2003)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 77 Absätze 2 und 3, 168 und 177
@@ -61,9 +61,8 @@ Artikel 4 mit dem Normalbesatz.
 setzt.
 
 AS 2000 1105
-SR 910.1
-
 1
+SR 910.1
 
 1
 
@@ -77,30 +76,32 @@ Beitragsansätze
 
 1 Die Ansätze für die Berechnung der Sömmerungsbeiträge betragen:
 
-a.
-
-120 Franken pro Normalstoss für Schafe, ausgenommen Milchschafe;
-
-b.2 300 Franken pro Raufutter verzehrende Grossvieheinheit (RGVE) für
-gemolkene Kühe, Milchschafe und Milchziegen bei einer ununterbrochenen
+a.2 in Abhängigkeit vom Weidesystem pro Normalstoss für Schafe, ausgenommen Milchschafe:
+– bei ständiger Behirtung
+300 Franken
+– bei Umtriebsweide
+220 Franken
+– bei übrigen Weiden
+120 Franken;
+b.3 300 Franken pro Raufutter verzehrende Grossvieheinheit (RGVE) für gemolkene Kühe, Milchschafe und Milchziegen bei einer ununterbrochenen
 Sömmerungsdauer von 56–100 Tagen;
-c.3 300 Franken pro Normalstoss für die übrigen Raufutter verzehrenden Tiere.
+c.4 300 Franken pro Normalstoss für die übrigen Raufutter verzehrenden Tiere.
 2 Werden gemolkene Kühe, Milchschafe und Milchziegen weniger als 56 oder mehr
 
-als 100 Tagen ununterbrochen gesömmert, so berechnet sich der Beitrag nach
-Absatz 1 Buchstabe c.4
+als 100 Tagen ununterbrochen gesömmert, so berechnet sich der Beitrag nach Absatz 1 Buchstabe c.5
 3 Das Bundesamt für Landwirtschaft (Bundesamt) legt die Anforderungen an die
 
-Weidesysteme fest.5
+Weidesysteme fest.6
 Art. 5
 
 Kürzung der Beiträge bei grösseren Abweichungen
 vom Normalbesatz
 
-1 Die Beiträge werden um 25 Prozent gekürzt, wenn die Bestossung den Normalbe-
+1 Die Beiträge werden um 25 Prozent gekürzt, wenn die Bestossung den Normal-
 
-satz um 10–15 Prozent, mindestens aber um zwei Normalstösse, übersteigt.
+besatz um 10–15 Prozent, mindestens aber um zwei Normalstösse, übersteigt.
 2 Kein Beitrag wird ausgerichtet, wenn die Bestossung den Normalbesatz um mehr
+
 als 15 Prozent, mindestens aber um drei Normalstösse, übersteigt.
 3 Liegt die Bestossung um mehr als 25 Prozent unter dem Normalbesatz, so werden
 die Sömmerungsbeiträge nach dem tatsächlichen Besatz berechnet.
@@ -116,6 +117,15 @@ umgerechnet in Normalstösse.
 3 Der Kanton setzt für jeden Sömmerungs-, Hirten- oder Gemeinschaftsweidebetrieb
 
 den Normalbesatz fest für:
+
+2
+3
+4
+5
+6
+
+2
+
 a.
 
 Schafe, ohne Milchschafe;
@@ -124,19 +134,8 @@ b.
 
 die übrigen Tiere.
 
-4 Massgebend sind die durchschnittlichen Besatzzahlen in den Jahren 1996–1998.
-
-War der Besatz auf einem Betrieb in den Basisjahren durch ausserordentliche Umstände beeinflusst oder fehlen die Daten, entscheidet der Kanton. Er kann insbesondere die Angaben des Alpwirtschaftskatasters berücksichtigen.
-5 Das Bundesamt legt für Schafe, ohne Milchschafe, pro Hektare Nettoweidefläche
-
-einen Höchstbesatz je nach Standort, Weideorganisation und Weidesystem fest.
-2
-3
-4
-5
-
-2
-
+Fassung gemäss Ziff. I der V vom 24. April 2002, in Kraft seit 1. Mai 2003
+(AS 2002 1140).
 Fassung gemäss Ziff. I der V vom 24. April 2002 (AS 2002 1140).
 Fassung gemäss Ziff. I der V vom 24. April 2002 (AS 2002 1140).
 Fassung gemäss Ziff. I der V vom 24. April 2002 (AS 2002 1140).
@@ -146,6 +145,12 @@ Sömmerungsbeitragsverordnung
 
 910.133
 
+4 Massgebend sind die durchschnittlichen Besatzzahlen in den Jahren 1996–1998.
+
+War der Besatz auf einem Betrieb in den Basisjahren durch ausserordentliche Umstände beeinflusst oder fehlen die Daten, entscheidet der Kanton. Er kann insbesondere die Angaben des Alpwirtschaftskatasters berücksichtigen.
+5 Das Bundesamt legt für Schafe, ohne Milchschafe, pro Hektare Nettoweidefläche
+
+einen Höchstbesatz je nach Standort, Weideorganisation und Weidesystem fest.
 6 Liegt ein Bewirtschaftungsplan vor, so stützt sich der Kanton bei der Festsetzung
 
 des Normalbesatzes auf die darin enthaltenen Besatzzahlen.
@@ -163,9 +168,7 @@ b.
 
 Tiere, die weniger als 20 Tage gesömmert werden.
 
-2 Beträgt die Nettoweidefläche weniger als 50 Aren pro RGVE, so wird der Normal-
-
-besatz entsprechend gekürzt. Zur Nettoweidefläche gehören die mit Futterpflanzen
+2 Beträgt die Nettoweidefläche weniger als 50 Aren pro RGVE, so wird der Normalbesatz entsprechend gekürzt. Zur Nettoweidefläche gehören die mit Futterpflanzen
 bewachsenen eigenen, gepachteten oder mit schriftlicher Vereinbarung zur Nutzung
 überlassenen Flächen, soweit sie beweidet werden dürfen.
 3 Das Bundesamt umschreibt die nicht oder nur beschränkt beweidbaren Flächen.
@@ -213,6 +216,13 @@ wesentlich reduziert hat.
 4 Der Bewirtschafter oder die Bewirtschafterin kann gegen die Neufestsetzung des
 
 Normalbesatzes nach Absatz 3 innerhalb von 30 Tagen Einsprache erheben und die
+
+3
+
+910.133
+
+Landwirtschaft
+
 Überprüfung des Entscheids aufgrund eines Bewirtschaftungsplanes verlangen, der
 innerhalb eines Jahres vorzulegen ist.
 Art. 9
@@ -222,13 +232,6 @@ Bewirtschaftungsplan
 1 Der Bewirtschaftungsplan muss die Angaben enthalten, die zur Festsetzung des
 
 Normalbesatzes erforderlich sind, der einer nachhaltigen Bewirtschaftung entspricht.
-
-3
-
-910.133
-
-Landwirtschaft
-
 Das Bundesamt legt die Anforderungen fest, denen ein Bewirtschaftungsplan genügen muss.
 2 Der Bewirtschaftungsplan muss von Fachleuten erstellt werden, die vom Bewirtschafter oder von der Bewirtschafterin unabhängig sind.
 
@@ -237,6 +240,12 @@ Art. 10
 1 Die Sömmerungs-, Hirten- und Gemeinschaftsweidebetriebe müssen sachgerecht
 
 und umweltschonend bewirtschaftet werden. Insbesondere sind folgende Anforderungen zu erfüllen:
+
+7
+8
+
+4
+
 a.
 
 Die Sömmerungstiere müssen in eingezäunter Weide gehalten oder einmal
@@ -256,10 +265,11 @@ d.
 Die Düngung der Weideflächen muss auf eine ausgewogene und artenreiche
 Zusammensetzung der Pflanzenbestände und auf eine massvolle und abgestufte Nutzung ausgerichtet sein. In erster Linie sind die alpeigenen Dünger
 zu verwenden. Stickstoffhaltige Mineraldünger, Klärschlamm und alpfremde
-flüssige Dünger, dürfen nicht ausgebracht werden. Die Kantone können
-Ausnahmebewilligungen erteilen für den Einsatz von getrocknetem oder
-entwässertem Klärschlamm aus Anlagen im Berggebiet und der Hügelzone,
-wenn keine andere Verwendung zu vernünftigen Kosten möglich ist.
+flüssige Dünger, dürfen nicht ausgebracht werden. Für Rückstände aus
+nichtlandwirtschaftlichen Abwasserreinigungsanlagen mit höchstens 200
+Einwohnerwerten und aus nichtlandwirtschaftlichen Abwassergruben ohne
+Abfluss bleibt Anhang 4.5 Ziffer 323 der Stoffverordnung vom 9. Juni
+19867 vorbehalten.8
 
 e.
 
@@ -269,6 +279,14 @@ werden. Sie bedürfen einer Bewilligung der zuständigen kantonalen Fachstelle.
 f.
 
 Raufutter darf nur zur Überbrückung witterungsbedingter Ausnahmesituationen zugeführt werden.
+
+SR 814.013
+Fassung des vierten Satz gemäss Anhang Ziff. 2 der V vom 26. März 2003, in Kraft seit
+1. Mai 2003 (AS 2003 940).
+
+Sömmerungsbeitragsverordnung
+
+910.133
 
 g.
 
@@ -286,12 +304,6 @@ einzuhalten.
 2 Werden ökologische Schäden festgestellt, so kann der Kanton Auflagen für die
 
 Weideführung und die Düngung verfügen und entsprechende Aufzeichnungen verlangen.
-
-4
-
-Sömmerungsbeitragsverordnung
-
-910.133
 
 4. Abschnitt: Verfahren
 Art. 11
@@ -336,9 +348,9 @@ Art. 13
 
 Auszahlung der Beiträge
 
-1
+1 Der
 
-Der Kanton zahlt den Beitragsberechtigten die Sömmerungsbeiträge bis zum
+Kanton zahlt den Beitragsberechtigten die Sömmerungsbeiträge bis zum
 31. Dezember des Beitragsjahres aus.
 
 2 Bilden die Beitragsberechtigten Alpkorporationen oder Alpgenossenschaften, so
@@ -353,12 +365,19 @@ b.
 
 so eine wesentliche administrative Vereinfachung erreicht wird.
 
-3 Werden Beiträge an öffentlich-rechtliche Körperschaften (Gemeinden, Bürgerge-
+5
 
-meinden) ausgerichtet, so haben die Viehhalter mit den entsprechenden Sömmerungsrechten Anspruch auf mindestens 80 Prozent der Beiträge.
+910.133
+
+Landwirtschaft
+
+3 Werden
+
+Beiträge an öffentlich-rechtliche Körperschaften (Gemeinden, Bürgergemeinden) ausgerichtet, so haben die Viehhalter mit den entsprechenden Sömmerungsrechten Anspruch auf mindestens 80 Prozent der Beiträge.
+
 4 Beiträge, die nicht zugestellt werden können, verfallen nach fünf Jahren. Der
-
 Kanton muss sie dem Bundesamt zurückerstatten.
+
 Art. 14
 
 Auszahlungsdaten
@@ -366,24 +385,13 @@ Auszahlungsdaten
 1 Der Kanton stellt dem Bundesamt jährlich die Besatz- und die Auszahlungsdaten
 
 auf elektronischen Datenträgern sowie die Sammellisten auf Papier zu. Das Bundesamt setzt in Zusammenarbeit mit den Kantonen die technische und die organisatorische Ausgestaltung der Datenübernahme fest.
-
-5
-
-910.133
-
-Landwirtschaft
-
-2 Das Bundesamt überweist dem Kanton den Gesamtbetrag auf Grund der Sammel-
-
-liste.
+2 Das Bundesamt überweist dem Kanton den Gesamtbetrag auf Grund der Sammelliste.
 3 Der Kanton erstellt ein nach Gemeinden geordnetes Verzeichnis, woraus der
 Standort der Betriebe, die Bewirtschafter, die Normalstösse, aufgegliedert nach gemolkenen Tieren, übrigen Tieren, Schafen und der entsprechenden Sömmerungsdauer hervorgehen.
 
 5. Abschnitt: Kontrolle
 Art. 15
-1 Der Kanton kann für den Vollzug Organisationen beiziehen, die für eine sachge-
-
-mässe und unabhängige Kontrolle Gewähr bieten. Die Kontrolltätigkeit der beigezogenen Organisationen wird vom Kanton stichprobeweise überprüft.
+1 Der Kanton kann für den Vollzug Organisationen beiziehen, die für eine sachgemässe und unabhängige Kontrolle Gewähr bieten. Die Kontrolltätigkeit der beigezogenen Organisationen wird vom Kanton stichprobeweise überprüft.
 2 Der Kanton oder die Organisation überprüft die vom Bewirtschafter oder von der
 
 Bewirtschafterin eingereichten Angaben, die Beitragsberechtigung und die Einhaltung der Anforderungen.
@@ -407,6 +415,12 @@ Betriebe.
 
 die verfügten Sanktionen.
 
+6
+
+Sömmerungsbeitragsverordnung
+
+910.133
+
 6. Abschnitt:
 Verwaltungssanktionen und Eröffnung von Verfügungen
 Art. 16
@@ -416,9 +430,6 @@ Kürzung oder Verweigerung der Beiträge
 1 Der Kanton kürzt oder verweigert den Beitrag, wenn der Gesuchsteller oder die
 
 Gesuchstellerin:
-
-6
-
 a.
 
 vorsätzlich oder fahrlässig falsche Angaben macht;
@@ -437,17 +448,13 @@ die Bestimmungen dieser Verordnung und weitere Auflagen, die ihm oder
 ihr im Zusammenhang mit der Sömmerung auferlegt wurden, nicht oder nur
 teilweise einhält;
 
-Sömmerungsbeitragsverordnung
-
-910.133
-
 e.
 
 landwirtschaftsrelevante Vorschriften des Bundesgesetzes vom 4. Oktober
-19916 über den Wald, des Bundesgesetzes vom 24. Januar 19917 über den
-Schutz der Gewässer, des Bundesgesetzes vom 7. Oktober 19838 über den
-Umweltschutz, des Bundesgesetzes vom 1. Juli 19669 über den Natur- und
-Heimatschutz oder des Tierschutzgesetzes vom 9. März 197810 nicht einhält;
+19919 über den Wald, des Bundesgesetzes vom 24. Januar 199110 über den
+Schutz der Gewässer, des Bundesgesetzes vom 7. Oktober 198311 über den
+Umweltschutz, des Bundesgesetzes vom 1. Juli 196612 über den Natur- und
+Heimatschutz oder des Tierschutzgesetzes vom 9. März 197813 nicht einhält;
 die Nichteinhaltung dieser Vorschriften muss mit einem rechtskräftigen Entscheid festgestellt werden;
 
 f.
@@ -455,8 +462,8 @@ f.
 allfällige kantonale oder kommunale Vorschriften für eine nachhaltige Bewirtschaftung verletzt.
 
 2 Bei vorsätzlicher oder wiederholter Verletzung von Vorschriften kann der Kanton
-
 die Gewährung von Beiträgen während höchstens fünf Jahren verweigern.
+
 Art. 17
 
 Eröffnung von Verfügungen
@@ -473,42 +480,37 @@ Vollzug
 auftragt sind.
 2 Das Bundesamt beaufsichtigt den Vollzug in den Kantonen.
 
-Art. 19
-
-Aufhebung bisherigen Rechts
-
-Die Verordnung vom 7. Dezember 199811 über Sömmerungsbeiträge an die Landwirtschaft wird aufgehoben.
-Art. 20
-
-Änderung bisherigen Rechts
-
-1. Die Verordnung vom 29. Februar 198812 über die Jagd und den Schutz wildlebender Säugetiere und Vögel wird wie folgt geändert:
-Art. 10 Abs. 1 und 3bis
-...
-
-6
-7
-8
 9
 10
 11
 12
+13
 
 SR 921.0
 SR 814.20
 SR 814.01
 SR 451
 SR 455
-[AS 1999 287]
-SR 922.01. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 
 7
 
 910.133
 
+Art. 19
+
 Landwirtschaft
 
-2. Die Verordnung vom 7. Dezember 199813 über die Direktzahlungen an die Landwirtschaft wird wie folgt geändert:
+Aufhebung bisherigen Rechts
+
+Die Verordnung vom 7. Dezember 199814 über Sömmerungsbeiträge an die Landwirtschaft wird aufgehoben.
+Art. 20
+
+Änderung bisherigen Rechts
+
+1. Die Verordnung vom 29. Februar 198815 über die Jagd und den Schutz wildlebender Säugetiere und Vögel wird wie folgt geändert:
+Art. 10 Abs. 1 und 3bis
+...
+2. Die Verordnung vom 7. Dezember 199816 über die Direktzahlungen an die Landwirtschaft wird wie folgt geändert:
 Art. 30 Abs. 1 Bst. g
 ...
 Art. 49 Abs. 3
@@ -517,9 +519,9 @@ Art. 21
 
 Übergangsbestimmungen
 
-1 Auf Betrieben mit mehr als hundert Schafen kontrolliert der Kanton die Weidefüh-
+1 Auf Betrieben mit mehr als hundert Schafen kontrolliert der Kanton die Weide-
 
-rung und die Ausscheidung nicht beweidbarer Flächen bis spätestens am 30. September 2003. Gegebenenfalls korrigiert er den nach Artikel 6 festgelegten Normalbesatz.
+führung und die Ausscheidung nicht beweidbarer Flächen bis spätestens am 30. September 2003. Gegebenenfalls korrigiert er den nach Artikel 6 festgelegten Normalbesatz.
 2 Im Jahre 2000 erfolgt keine Kürzung der Beiträge nach Artikel 5 Absätze 1 und 2.
 3 Bis zur definitiven Festsetzung des Normalbesatzes durch die Kantone werden die
 Sömmerungsbeiträge 1999 ausbezahlt. Allfällige Differenzen werden mit der Auszahlung ausgeglichen, die der definitiven Festsetzung folgt.
@@ -533,9 +535,12 @@ Art. 22
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Mai 2000 in Kraft.
-
-13
+14
+15
+16
 
 8
 
+[AS 1999 287]
+SR 922.01. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 SR 910.13. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
