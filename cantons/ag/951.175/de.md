@@ -1,0 +1,66 @@
+---
+jurisdiction: "AG"
+number: "951.175"
+title: "Vollziehungsverordnung zum Bundesgesetz über das Gewerbe der Reisenden"
+lang: "de"
+version: "2003-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/951.175/versions/772/show_as_json"
+lexfind: "https://www.lexfind.ch/fe/de/tol/576"
+format: "lexwork"
+---
+
+951.175
+
+Vollziehungsverordnung zum Bundesgesetz über das Gewerbe der Reisenden
+
+Vom 25.09.2002 (Stand 01.01.2003)
+
+Der Regierungsrat des Kantons Aargau,
+
+gestützt auf Art. 2 Abs. 2 des Bundesgesetzes über das Gewerbe der Reisenden vom 23. März 2001[^1] und § 5 des Organisationsgesetzes (Gesetz über die Organisation des Regierungsrates und der kantonalen Verwaltung) vom 26. März 1985[^2],
+
+beschliesst:
+
+###### § 1
+
+<sup>1</sup> Das Pass- und Patentamt ist die zuständige kantonale Behörde gemäss dem Bundesgesetz über das Gewerbe der Reisenden.
+
+###### § 2
+
+<sup>1</sup> Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt, unter dem Vorbehalt, dass die Stimmberechtigten dem Gesetz I zur Aufgabenteilung zwischen Kanton und Gemeinden (GAT I) am 24. November 2002 zustimmen, am 1. Januar 2003 in Kraft.
+
+<sup>2</sup> Mit dem Inkrafttreten dieser Verordnung sind aufgehoben:
+
+- a) die Vollziehungsverordnung zum Gesetz über den Markt- und Hausierverkehr vom 12. Juni 1899[^3];
+- b) die Vollziehungsverordnung zum Bundesgesetz über die Handelsreisenden vom 17. Juli 1931[^4].
+
+Aarau, 25. September 2002
+
+Regierungsrat Aargau
+
+Landammann
+
+Hasler
+
+Staatsschreiber
+
+Pfirter
+
+2002 S. 427
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| 25.09.2002 | 01.01.2003 | Erlass | Erstfassung | 2002 S. 427 |
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 25.09.2002 | 01.01.2003 | Erstfassung | 2002 S. 427 |
+
+[^1]: SR 943.1
+[^2]: SAR 153.100
+[^3]: AGS Bd. 1 S. 350; 1999 S. 42, 43
+[^4]: AGS Bd. 2 S. 446
