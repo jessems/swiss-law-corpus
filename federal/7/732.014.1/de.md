@@ -4,8 +4,8 @@ sr: "732.014.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/13"
 title: "Reglement des UVEK vom 15. Oktober 2001 für den Entsorgungsfonds für Kernkraftwerke"
 lang: "de"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/13/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-13-20010101-de-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/13/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-13-20040101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ für den Entsorgungsfonds für Kernkraftwerke
 
 732.014.1
 
-vom 15. Oktober 2001 (Stand am 15. Januar 2002)
+vom 15. Oktober 2001 (Stand am 3. Februar 2004)
 
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und
 Kommunikation,
@@ -85,9 +85,10 @@ SR 732.014
 
 Energie
 
-3 Die Erfolgsanteile umfassen Zins, Zinseszins, Gewinne und Verluste auf dem
-Fondsvermögen. Sie werden für jeden Inhaber per 31. Dezember des Rechnungsjahres berechnet und seinem Konto gutgeschrieben bzw. belastet.
+3 Die
 
+Erfolgsanteile umfassen Zins, Zinseszins, Gewinne und Verluste auf dem
+Fondsvermögen. Sie werden für jeden Inhaber per 31. Dezember des Rechnungsjahres berechnet und seinem Konto gutgeschrieben bzw. belastet.
 Art. 3
 
 Verwaltungskosten
@@ -150,6 +151,7 @@ Anteil der Versicherungsansprüche und Garantien
 
 einen Viertel des angesammelten Kapitals nicht überschreiten.
 2 Inhaber, die ihre Beiträge in Form von Versicherungsansprüchen oder Garantien
+
 entrichten wollen, müssen bei der Kommission ein Gesuch einreichen.
 
 2
@@ -168,9 +170,9 @@ Art. 7
 
 Versicherungsansprüche und Garantien
 
-1 Versicherungsansprüche und
+1 Versicherungsansprüche
 
-Garantien können als Beiträge anerkannt werden,
+und Garantien können als Beiträge anerkannt werden,
 
 wenn:
 a.
@@ -225,6 +227,7 @@ Bezahlung von Entsorgungsmassnahmen
 1 Die Inhaber reichen Rechnungen für Aufwendungen im Zusammenhang mit der
 
 Entsorgung dem Sekretariat zur Begleichung ein.
+
 2
 
 SR 221.229.1
@@ -235,10 +238,12 @@ SR 221.229.1
 
 Energie
 
-2 Das Sekretariat prüft die Rechnungen in formeller Hinsicht und veranlasst die termingerechte Zahlung durch den Fonds.
-3 Der Inhaber kann wählen, ob die Bezahlung seiner Einlage belastet oder mit seinen
-Versicherungsansprüchen und Garantien verrechnet wird.
+2 Das Sekretariat prüft die Rechnungen in formeller Hinsicht und veranlasst die
 
+termingerechte Zahlung durch den Fonds.
+3 Der Inhaber kann wählen, ob die Bezahlung seiner Einlage belastet oder mit seinen
+
+Versicherungsansprüchen und Garantien verrechnet wird.
 Art. 9
 
 Rückerstattungen an den Inhaber nach Erfüllen
@@ -285,39 +290,61 @@ Sie bestimmt die Depotstellen und die Revisionsstelle und ernennt die Vermögens
 2 Die Kommission überwacht die Tätigkeiten des Sekretariats und der von ihr einge-
 
 setzten Fachleute.
-Art. 11
+Art. 113
 
 Anlagebeschränkung
 
-Die Mittel des Fonds dürfen nicht in Unternehmen der beitragspflichtigen Inhaber
-angelegt werden sowie in Unternehmen, deren Aktiven mehrheitlich in Kernanlagen
-investiert sind.
+1 Die Mittel des Fonds dürfen nicht angelegt werden in:
+
+3
 
 4
 
+a.
+
+die beitragspflichtigen Unternehmen;
+
+b.
+
+Unternehmen, deren Beteiligung an einem beitragspflichtigen Unternehmen
+20 % übersteigt;
+
+Fassung gemäss Ziff. I der V des UVEK vom 16. Dez. 2003 (AS 2004 645).
+
 Entsorgungsfonds für Kernkraftwerke
 
-Art. 12
+c.
 
 732.014.1
+
+schweizerische Unternehmen, die auf Grund von Strombezugsrechten Strom
+aus Kernkraftwerken liefern oder beziehen und weiterliefern.
+
+2 Die Beschränkungen nach Absatz 1 gelten nicht für die Anlage von Fondsmitteln
+
+in Kollektivanlagen wie z.B. indexgebundene Vermögensanlagen und Anlagen in
+Fondsprodukte.
+Art. 12
 
 Rechnungswesen
 
 1 Das Rechnungsjahr entspricht dem Kalenderjahr.
-2 Die Fondsrechnung wird nach den Artikeln 957–964 des Obligationenrechts3 geführt. Die Bilanz und die Jahresrechnung geben Aufschluss über die Vermögenslage
+2 Die Fondsrechnung wird nach den Artikeln 957–964 des Obligationenrechts4 ge-
+
+führt. Die Bilanz und die Jahresrechnung geben Aufschluss über die Vermögenslage
 und das jährliche Fondsergebnis.
 3 Wertschriften werden zu Kursen bilanziert, wie sie von den Banken bei der Depot-
 
 bewertung ermittelt werden.
-4 Die Kommission erstattet den jährlichen Tätigkeitsbericht innerhalb von sechs Mo-
+4 Die Kommission erstattet den jährlichen Tätigkeitsbericht innerhalb von sechs
 
-naten nach Rechnungsabschluss.
+Monaten nach Rechnungsabschluss.
 
 4. Abschnitt: Inkrafttreten
 Art. 13
 Dieses Reglement tritt rückwirkend auf den 1. Januar 2001 in Kraft.
 
-3
+4
 
 SR 220
 
