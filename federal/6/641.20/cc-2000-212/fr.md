@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/212"
 title: "Loi fédérale du 2 septembre 1999 régissant la taxe sur la valeur ajoutée (Loi sur la TVA, LTVA)"
 short: "LTVA"
 lang: "fr"
-version: "2002-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/212/20020701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-212-20020701-fr-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/212/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-212-20040101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,10 +16,10 @@ régissant la taxe sur la valeur ajoutée
 641.20
 
 (Loi sur la TVA, LTVA)
-du 2 septembre 1999 (Etat le 25 juin 2002)
+du 2 septembre 1999 (Etat le 16 décembre 2003)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu l’art. 130 de la Constitution fédérale (cst.)1;
+vu l’art. 130 de la Constitution fédérale (Cst.)1;
 vu le rapport du 28 août 1996 de la commission de l’économie et des redevances
 du Conseil national2;
 vu l’avis du Conseil fédéral du 15 janvier 19973,
@@ -45,7 +45,7 @@ Relation avec le droit cantonal
 
 Ce que la présente loi soumet à la TVA, ce qu’elle déclare hors du champ de l’impôt
 ou exonère, ne peut être soumis par les cantons ou les communes à un impôt du
-même genre (art. 134 cst.). Les impôts sur les billets d’entrée et les droits de mutation ne sont pas des impôts du même genre.
+même genre (art. 134 Cst.). Les impôts sur les billets d’entrée et les droits de mutation ne sont pas des impôts du même genre.
 Art. 3
 
 Définition du territoire suisse et de l’étranger
@@ -77,12 +77,13 @@ FF 1997 II 366
 
 Impôts
 
-3 Aussi longtemps que les vallées de Samnaun et de Sampuoir sont exclues du territoire douanier suisse, la présente loi ne s’applique dans ces deux vallées qu’aux
+3 Aussi longtemps que les vallées de Samnaun et de Sampuoir sont exclues du terri-
+
+toire douanier suisse, la présente loi ne s’applique dans ces deux vallées qu’aux
 prestations de services et aux prestations du secteur de l’hôtellerie et de la restauration. Les pertes fiscales que cette disposition entraîne pour la Confédération doivent
 être compensées par les communes de Samnaun et de Tschlin; il sera tenu compte
 d’une manière appropriée des frais de perception moins élevés. Le Conseil fédéral
 règle les modalités en accord avec les communes de Samnaun et de Tschlin.
-
 Art. 4
 
 Indexation
@@ -139,9 +140,9 @@ b.
 lorsqu’un bien est mis à la disposition d’un tiers à des fins d’usage ou de
 jouissance.
 
-3 Sont des biens les choses, mobilières et immobilières, ainsi que le courant électrique, le gaz, la chaleur, le froid et les biens analogues.
-4 Si quelqu’un s’est engagé à faire des travaux sur un bien et qu’il les fait exécuter,
-en totalité ou en partie, par un tiers (sous-traitant), il y a livraison entre ce tiers et
+3 Sont des biens les choses, mobilières et immobilières, ainsi que le courant électri-
+
+que, le gaz, la chaleur, le froid et les biens analogues.
 
 2
 
@@ -149,6 +150,9 @@ en totalité ou en partie, par un tiers (sous-traitant), il y a livraison entre 
 
 Loi sur la TVA
 
+4 Si quelqu’un s’est engagé à faire des travaux sur un bien et qu’il les fait exécuter,
+
+en totalité ou en partie, par un tiers (sous-traitant), il y a livraison entre ce tiers et
 lui, de même qu’entre lui et celui qui lui a passé la commande (mandant, maître de
 l’ouvrage).
 Art. 7
@@ -218,19 +222,20 @@ exclue du champ de l’impôt et pour l’imposition de laquelle il n’a pas op
 
 3 Il y a enfin prestation à soi-même dans la mesure où, en cas de transfert à titre oné-
 
-reux ou gratuit de tout ou partie d’un patrimoine, l’assujetti destinataire de la livraison de biens ou de la prestation de services ne la destine pas à une activité imposable mentionnée à l’art. 38, al. 2.
-3
+reux ou gratuit de tout ou partie d’un patrimoine, l’assujetti destinataire de la livrai3
 
 641.20
 
 Impôts
 
+son de biens ou de la prestation de services ne la destine pas à une activité imposable mentionnée à l’art. 38, al. 2.
 4 Les prestations de services à soi-même ne sont pas imposables. Sont réservées
+
 l’imposition visée à l’al. 3 et l’imposition de l’utilisation de services dont l’acquisition dans l’un des buts visés à l’al. 1, let. a à d, donne droit à la déduction totale ou
 partielle de l’impôt préalable.
 5 L’impôt acquitté précédemment sur les prestations à soi-même peut, en cas de
-
 changement d’affectation, être déduit conformément à l’art. 42.
+
 Art. 10
 
 Prestation de services fournie par une entreprise ayant son siège à
@@ -257,13 +262,15 @@ Livraison de biens et prestation de services en cas de représentation
 expressément au nom et pour le compte du représenté, de sorte que l’opération se
 réalise directement entre le représenté et le tiers, est considéré, dans le cadre de cette
 opération, comme un simple intermédiaire.
-2 Si le représentant effectue une livraison de biens ou fournit une prestation de services pour le compte d’un représenté sans agir expressément au nom de celui-ci, il y a
+2 Si le représentant effectue une livraison de biens ou fournit une prestation de servi-
+
+ces pour le compte d’un représenté sans agir expressément au nom de celui-ci, il y a
 livraison de biens ou prestation de services aussi bien entre le représenté et le représentant qu’entre le représentant et le tiers.
 3 En matière de commission, il y a livraison de biens autant entre le commettant et le
-
 commissionnaire qu’entre le commissionnaire et le tiers. Le fournisseur est, en matière de commission de vente, le commettant et, en matière de commission d’achat,
 le commissionnaire.
 4 En cas de livraison de biens effectuée dans le cadre d’une vente aux enchères
+
 d’objets d’art et d’antiquités, la preuve qu’il s’agit d’une simple prestation d’intermédiaire est réputée fournie si le commissaire-priseur:
 
 4
@@ -285,7 +292,8 @@ Art. 12
 
 Délimitation entre livraison de biens et prestation de services
 
-Pour éviter une double imposition, une non-imposition ou une distorsion de la concurrence, le Conseil fédéral peut régler la délimitation entre livraison de biens et
+Pour éviter une double imposition, une non-imposition ou une distorsion de la
+concurrence, le Conseil fédéral peut régler la délimitation entre livraison de biens et
 prestation de services en dérogeant aux art. 6 et 7.
 
 Section 2
@@ -299,7 +307,8 @@ Lieu de la livraison de biens
 Est réputé lieu de la livraison:
 a.
 
-l’endroit où le bien se trouve lors du transfert du pouvoir de disposer économiquement de celui-ci, lors de sa remise ou lors de sa mise à la disposition d’un tiers à des fins d’usage ou de jouissance;
+l’endroit où le bien se trouve lors du transfert du pouvoir de disposer
+économiquement de celui-ci, lors de sa remise ou lors de sa mise à la disposition d’un tiers à des fins d’usage ou de jouissance;
 
 b.
 
@@ -318,9 +327,10 @@ le prestataire a le siège de son activité économique ou un établissement sta
 
 a.
 
-pour les prestations de services en relation avec un bien immobilier (administration et estimation de ce bien, prestations de services en relation avec
-l’acquisition ou la constitution de droits réels immobiliers, prestations de
-services en relation avec la préparation ou la coordination de travaux immobiliers, notamment les travaux d’architectes et d’ingénieurs): le lieu où se
+pour les prestations de services en relation avec un bien immobilier
+(administration et estimation de ce bien, prestations de services en relation
+avec l’acquisition ou la constitution de droits réels immobiliers, prestations
+de services en relation avec la préparation ou la coordination de travaux immobiliers, notamment les travaux d’architectes et d’ingénieurs): le lieu où se
 trouve le biens-fonds;
 
 b.
@@ -337,21 +347,23 @@ lieu où le prestataire exerce effectivement ces activités;
 
 d.
 
-pour les prestations artistiques, scientifiques, didactiques, sportives, récréatives et les prestations analogues, y compris celles de l’organisateur: le lieu
-où le prestataire exerce, exclusivement ou principalement, ces activités;
+pour les prestations artistiques, scientifiques, didactiques, sportives, récréatives et les prestations analogues, y compris celles de l’organisateur: le lieu où
+le prestataire exerce, exclusivement ou principalement, ces activités;
 
 e.
 
-pour les prestations de services dans le domaine de la coopération internationale au développement et de l’aide humanitaire: le lieu auquel la prestation de services est destinée.
+pour les prestations de services dans le domaine de la coopération internationale au développement et de l’aide humanitaire: le lieu auquel la prestation
+de services est destinée.
 5
 
 641.20
 
 Impôts
 
-3 Est réputé lieu des prestations de services énumérées ci-après l’endroit où le destinataire a le siège de son activité économique ou un établissement stable pour lequel
-les prestations de services sont fournies ou, à défaut d’un tel siège ou d’un tel établissement, le lieu de son domicile ou l’endroit à partir duquel il exerce son activité:
+3 Est réputé lieu des prestations de services énumérées ci-après l’endroit où le desti-
 
+nataire a le siège de son activité économique ou un établissement stable pour lequel
+les prestations de services sont fournies ou, à défaut d’un tel siège ou d’un tel établissement, le lieu de son domicile ou l’endroit à partir duquel il exerce son activité:
 a.
 
 la cession et la concession de droits immatériels et de droits analogues;
@@ -363,8 +375,9 @@ les prestations relevant du domaine publicitaire;
 c.
 
 les prestations des conseillers, gestionnaires de fortune, fiduciaires, bureaux
-d’encaissement, ingénieurs, bureaux d’études, avocats, notaires (sous réserve
-de l’al. 2, let. a), experts-comptables, interprètes et traducteurs, les prestations de management et les prestations analogues;
+d’encaissement, ingénieurs, bureaux d’études, avocats, notaires (sous
+réserve de l’al. 2, let. a), experts-comptables, interprètes et traducteurs, les
+prestations de management et les prestations analogues;
 
 d.
 
@@ -377,7 +390,8 @@ les prestations de services en matière de télécommunications;
 
 f.
 
-la renonciation totale ou partielle à exercer une activité industrielle ou professionnelle ou à faire valoir l’un des droits énumérés dans le présent alinéa;
+la renonciation totale ou partielle à exercer une activité industrielle ou
+professionnelle ou à faire valoir l’un des droits énumérés dans le présent alinéa;
 
 g.
 
@@ -385,7 +399,8 @@ la location de services;
 
 h.
 
-les opérations bancaires, financières et d’assurance, y compris celles de réassurance, à l’exception de la location de coffres-forts.
+les opérations bancaires, financières et d’assurance, y compris celles de
+réassurance, à l’exception de la location de coffres-forts.
 
 Art. 15
 
@@ -410,8 +425,9 @@ Art. 16
 
 Dérogation
 
-Pour éviter une double imposition, une non-imposition ou une distorsion de la concurrence, le Conseil fédéral peut déterminer le lieu où l’opération est imposable, en
-dérogeant aux art. 13 à 15.
+Pour éviter une double imposition, une non-imposition ou une distorsion de la
+concurrence, le Conseil fédéral peut déterminer le lieu où l’opération est imposable,
+en dérogeant aux art. 13 à 15.
 
 Section 3
 
@@ -423,8 +439,6 @@ Principe
 
 Lorsqu’une opération est exclue du champ de l’impôt, l’impôt frappant la livraison
 et l’importation de biens et de services utilisés pour la réaliser sur le territoire suisse
-ou à l’étranger ne peut être déduit au titre de l’impôt préalable que si l’assujetti a
-opté pour son imposition conformément à l’art. 26.
 
 6
 
@@ -432,6 +446,8 @@ opté pour son imposition conformément à l’art. 26.
 
 Loi sur la TVA
 
+ou à l’étranger ne peut être déduit au titre de l’impôt préalable que si l’assujetti a
+opté pour son imposition conformément à l’art. 26.
 Art. 18
 
 Liste des opérations exclues
@@ -439,7 +455,8 @@ Liste des opérations exclues
 Sont exclus du champ de l’impôt:
 1.
 
-le transport de biens qui est soumis aux services réservés au sens de la législation sur la poste; par contre, le transport des colis postaux est imposable;
+le transport de biens qui est soumis aux services réservés au sens de la
+législation sur la poste; par contre, le transport des colis postaux est imposable;
 
 2.
 
@@ -456,8 +473,9 @@ est imposable;
 
 4.
 
-les autres prestations de soins fournies par des infirmières ou par des organisations d’aide et de soins à domicile ainsi que dans des homes, pour autant
-qu’elles soient prescrites par un médecin;
+les autres prestations de soins fournies par des infirmières ou par des
+organisations d’aide et de soins à domicile ainsi que dans des homes, pour
+autant qu’elles soient prescrites par un médecin;
 
 5.
 
@@ -490,7 +508,6 @@ des institutions aménagées à cet effet;
 10. les opérations étroitement liées à la promotion de la culture et de la formation des jeunes réalisées par des organisations d’utilité publique d’échanges
 de jeunes; on entend par jeunes au sens de la présente disposition toutes les
 personnes de moins de 25 ans révolus;
-
 7
 
 641.20
@@ -503,19 +520,19 @@ fournies en relation avec ces opérations:
 a. les opérations réalisées dans le domaine de l’éducation des enfants et
 des jeunes, de l’enseignement, de l’instruction, de la formation continue et du recyclage professionnel, y compris l’enseignement dispensé
 par des professeurs privés ou des écoles privées,
-b. les opérations réalisées dans le domaine des cours, conférences et autres
-manifestations à caractère scientifique ou didactique; l’activité des
-conférenciers est exclue du champ de l’impôt, indépendamment du fait
-que les honoraires soient versés aux conférenciers ou à leurs
+b. les opérations réalisées dans le domaine des cours, conférences et
+autres manifestations à caractère scientifique ou didactique; l’activité
+des conférenciers est exclue du champ de l’impôt, indépendamment du
+fait que les honoraires soient versés aux conférenciers ou à leurs
 employeurs,
-c. les opérations réalisées dans le cadre des examens organisés dans le
-domaine de la formation,
+c. les opérations réalisées dans le cadre des examens organisés dans le domaine de la formation,
 d. les prestations de services d’ordre organisationnel (y compris les prestations accessoires qui y sont liées) que les membres d’une institution
 qui réalise des opérations exclues du champ de l’impôt en vertu des
 let. a à c fournissent à cette institution,
-e. les prestations de services d’ordre organisationnel (y compris les prestations accessoires qui y sont liées) fournies aux services de la Confédération, des cantons et des communes qui réalisent, à titre onéreux ou à
-titre gratuit, des opérations exclues du champ de l’impôt en vertu des
-let. a à c;
+e. les prestations de services d’ordre organisationnel (y compris les prestations accessoires qui y sont liées) fournies aux services de la
+Confédération, des cantons et des communes qui réalisent, à titre
+onéreux ou à titre gratuit, des opérations exclues du champ de l’impôt
+en vertu des let. a à c;
 12. la location de services assurée par des institutions religieuses ou philosophiques sans but lucratif à des fins relevant des soins aux malades, de
 l’assistance et de la sécurité sociales, de la protection de l’enfance et de la
 jeunesse, de l’éducation et de la formation, ou encore à des fins ecclésiales,
@@ -560,8 +577,7 @@ protection de l’enfance et de la jeunesse et du sport sans but lucratif, ainsi
 que par des organisations d’utilité publique d’aide et de soins à domicile,
 des maisons de retraite, des homes médicalisés et des organismes exploitant
 des appartements protégés, pour autant que ces opérations soient réalisées à
-leur seul profit dans le but de les soutenir financièrement; les opérations
-réalisées lors de brocantes par les institutions d’assistance sociale, d’aide sociale et de sécurité sociale, exclusivement pour leurs propres besoins;
+leur seul profit dans le but de les soutenir financièrement; les opérations réalisées lors de brocantes par les institutions d’assistance sociale, d’aide sociale et de sécurité sociale, exclusivement pour leurs propres besoins;
 18. les opérations d’assurance et de réassurance, y compris les opérations relatives à l’activité des courtiers ou des intermédiaires d’assurances;
 19. les opérations suivantes réalisées dans les domaines du marché monétaire et
 du marché des capitaux:
@@ -569,7 +585,8 @@ a. l’octroi et la négociation de crédits, ainsi que la gestion de crédits p
 celui qui les a octroyés;
 b. la négociation et la prise en charge d’engagements, de cautionnements
 et d’autres sûretés et garanties, ainsi que la gestion de garanties de crédits par celui qui les a octroyés;
-c. les opérations sur les dépôts de fonds, comptes courants, paiements, virements, créances d’argent, chèques et autres effets de commerce, y
+c. les opérations sur les dépôts de fonds, comptes courants, paiements,
+virements, créances d’argent, chèques et autres effets de commerce, y
 compris leur négociation; est par contre imposable le recouvrement de
 créances sur mandat du créancier (opérations d’encaissement);
 d. les opérations portant sur les moyens de paiement légaux (valeurs suisses et étrangères telles que les devises, les billets de banque ou les
@@ -577,9 +594,7 @@ monnaies), y compris leur négociation; sont par contre imposables les
 pièces de collection (billets et monnaies) qui ne sont pas normalement
 utilisées comme moyen de paiement légal;
 e. les opérations (au comptant et à terme), y compris la négociation, portant sur les papiers-valeurs, sur les droits-valeurs et dérivés ainsi que
-sur des parts de sociétés et d’autres associations; sont par contre impo-
-
-9
+sur des parts de sociétés et d’autres associations; sont par contre impo9
 
 641.20
 
@@ -601,8 +616,8 @@ la garde de dépôts lombards par la Banque nationale suisse;
 prestations fournies par les communautés de copropriétaires par étages à
 leurs membres, pour autant que ces prestations consistent en la mise à leur
 disposition de la propriété commune à des fins d’usage, en son entretien, sa
-remise en état, en d’autres opérations de gestion ou en la livraison de chaleur
-et de biens analogues;
+remise en état, en d’autres opérations de gestion ou en la livraison de
+chaleur et de biens analogues;
 21. la mise à la disposition de tiers, à des fins d’usage ou de jouissance,
 d’immeubles ou de parts d’immeubles; sont par contre imposables:
 a. la location d’appartements et de chambres pour l’hébergement d’hôtes
@@ -614,17 +629,18 @@ le stationnement de véhicules, sauf s’il s’agit d’une prestation accessoi
 d. la location et l’affermage de dispositifs et de machines fixés à demeure
 et faisant partie intégrante d’une installation autre que sportive;
 e. la location de coffres-forts;
-f. la location de surfaces de stands de foires ou d’exposition et celle de
-locaux destinés à des foires ou des congrès;
+f. la location de surfaces de stands de foires ou d’exposition et celle de locaux destinés à des foires ou des congrès;
 22. la livraison, au maximum à leur valeur faciale, de timbres-poste ayant valeur
 d’affranchissement sur le territoire suisse et d’autres timbres officiels;
 23. les opérations réalisées dans le domaine des paris, loteries et autres jeux de
 hasard avec mise d’argent, pour autant qu’elles soient soumises à un impôt
 spécial ou à d’autres taxes;
 24. la livraison de biens d’occasion qui ont été utilisés uniquement dans le cadre
-d’une des activités que le présent article exclut du champ de l’impôt, à condition que ces biens aient été soumis à l’ancien impôt sur le chiffre d’affaires
-ou que leur acquisition n’ait pas donné droit à la déduction de l’impôt préalable, ainsi que la livraison de biens utilisés dans l’entreprise et dont
-l’acquisition n’a pas donné droit à la déduction de l’impôt préalable;
+d’une des activités que le présent article exclut du champ de l’impôt, à
+condition que ces biens aient été soumis à l’ancien impôt sur le chiffre
+d’affaires ou que leur acquisition n’ait pas donné droit à la déduction de
+l’impôt préalable, ainsi que la livraison de biens utilisés dans l’entreprise et
+dont l’acquisition n’a pas donné droit à la déduction de l’impôt préalable;
 
 5
 
@@ -698,7 +714,6 @@ l’exportation (marchandises en transit non dédouanées);
 la livraison, la transformation, la réparation, l’entretien, l’affrètement et la
 location d’aéronefs utilisés par des entreprises assurant une navigation aérienne professionnelle (transports et trafic charter) et dont les opérations
 concernant les vols internationaux sont supérieures à celles émanant du trafic aérien national; la livraison, la location, la réparation et l’entretien des
-objets incorporés à ces aéronefs ou des objets servant à leur exploitation; la
 
 Introduit par le ch. I de la LF du 22 juin 2001, en vigueur depuis le 1er janv. 2002
 (RO 2001 3086 3087; FF 2001 1380 1387).
@@ -710,13 +725,14 @@ RS 831.10
 
 Impôts
 
+objets incorporés à ces aéronefs ou des objets servant à leur exploitation; la
 livraison de biens destinés à l’avitaillement de ces aéronefs ainsi que les
 prestations de services effectuées pour les besoins directs de ces aéronefs et
 de leur cargaison;
 8.
 
-les prestations de services effectuées par un intermédiaire agissant expressément au nom et pour le compte d’un tiers, si l’opération ayant fait l’objet
-de l’entremise est exonérée de l’impôt en vertu du présent article, ou réalisée
+les prestations de services effectuées par un intermédiaire agissant expressément au nom et pour le compte d’un tiers, si l’opération ayant fait l’objet de
+l’entremise est exonérée de l’impôt en vertu du présent article, ou réalisée
 uniquement à l’étranger; si l’opération ayant fait l’objet de l’entremise est
 effectuée aussi bien sur le territoire suisse qu’à l’étranger, seule la partie de
 l’entremise concernant l’opération réalisée à l’étranger est exonérée de
@@ -727,8 +743,8 @@ l’impôt;
 les prestations de services fournies par des agences de voyages en leur propre nom, dans la mesure où elles recourent à des livraisons de biens et à des
 prestations de services de tiers fournies à l’étranger par ces derniers; si des
 opérations sont effectuées aussi bien sur le territoire suisse qu’à l’étranger,
-seule la partie de la prestation de services de l’agence de voyages concernant
-les opérations à l’étranger est exonérée de l’impôt.
+seule la partie de la prestation de services de l’agence de voyages
+concernant les opérations à l’étranger est exonérée de l’impôt.
 
 3 Pour préserver la neutralité concurrentielle, le Conseil fédéral peut exonérer de
 
@@ -773,12 +789,12 @@ Principe
 
 1 Est assujetti à l’impôt quiconque, même sans but lucratif, exerce de manière indé-
 
-pendante une activité commerciale ou professionnelle en vue de réaliser des recettes,
-à condition que les livraisons de biens, les prestations de services et les prestations à
-soi-même qu’il a effectuées sur le territoire suisse dépassent globalement la somme
-de 75 000 francs par an. L’activité des membres des conseils d’administration, des
-conseils de fondation ou d’autres personnes exerçant des fonctions analogues est
-considérée comme une activité dépendante.
+pendante une activité commerciale ou professionnelle en vue de réaliser des
+recettes, à condition que les livraisons de biens, les prestations de services et les
+prestations à soi-même qu’il a effectuées sur le territoire suisse dépassent
+globalement la somme de 75 000 francs par an. L’activité des membres des conseils
+d’administration, des conseils de fondation ou d’autres personnes exerçant des
+fonctions analogues est considérée comme une activité dépendante.
 2 Sont notamment assujettis les personnes physiques, les sociétés de personnes, les
 personnes morales de droit privé ou de droit public, les établissements publics non
 autonomes, et les collectivités de personnes n’ayant pas la capacité juridique qui
@@ -810,8 +826,10 @@ personnes ou une personne morale réunit sous une direction unique une ou plusie
 personnes morales, personnes physiques ou sociétés de personnes, notamment par la
 détention de la majorité des voix.
 2 Les effets de l’imposition de groupe sont limités aux opérations internes; celles-ci
+
 doivent être comptabilisées.
 3 Un ou plusieurs sous-groupes peuvent être constitués, pour autant que tous les
+
 partenaires soumis à une direction unique en fassent partie. Pour tenir compte de la
 situation effective du point de vue de l’économie d’entreprise, des structures et de
 l’organisation des affaires, l’Administration fédérale des contributions peut autoriser
@@ -824,7 +842,6 @@ doit être maintenue pendant au moins cinq ans.
 13
 
 641.20
-
 Art. 23
 
 Impôts
@@ -836,10 +853,10 @@ Collectivités publiques
 même que les autres institutions de droit public ainsi que les personnes et les organismes chargés de tâches de droit public sont assujettis si leurs prestations commerciales dépassent la limite du chiffre d’affaires minimal déterminant et si le chiffre
 d’affaires des prestations imposables fournies à des tiers autres que des collectivités
 publiques excède le montant de 25 000 francs par année. Lesdits services, institutions, personnes et organismes ne sont pas assujettis pour les prestations qu’ils fournissent dans l’exercice de la puissance publique, même s’ils perçoivent des émoluments, des contributions ou des taxes pour ces prestations. L’exercice de fonctions
-arbitrales relève de la puissance publique. Les prestations en faveur de la communauté fournies par des offices de tourisme et des sociétés de développement touristique sur mandat de collectivités publiques ne sont pas imposables si la contreprestation provient exclusivement de taxes touristiques de droit public.
+arbitrales relève de la puissance publique. Les prestations en faveur de la communauté fournies par des offices de tourisme et des sociétés de développement touristique sur mandat de collectivités publiques ne sont pas imposables si la contre-prestation provient exclusivement de taxes touristiques de droit public.
 2 Sont notamment réputées professionnelles ou commerciales, et donc imposables,
-les activités mentionnées ci-après:
 
+les activités mentionnées ci-après:
 a.
 
 les télécommunications;
@@ -904,18 +921,22 @@ p.
 
 les activités liées à la construction d’installations destinées au transport.
 
-3 Si un service autonome remplit les conditions de l’assujettissement à l’impôt visées
+3 Si
 
-à l’al. 1, il doit imposer les prestations fournies à des tiers autres que des collectivités publiques, les prestations analogues fournies à d’autres collectivités publiques ou
-à des groupements de collectivités publiques et les prestations analogues fournies à
-d’autres services de la même collectivité publique; ces dernières ne doivent toutefois
+un service autonome remplit les conditions de l’assujettissement à l’impôt
+visées à l’al. 1, il doit imposer les prestations fournies à des tiers autres que des
+collectivités publiques, les prestations analogues fournies à d’autres collectivités
+publiques ou à des groupements de collectivités publiques et les prestations
+analogues fournies à d’autres services de la même collectivité publique; ces
 14
 
 641.20
 
 Loi sur la TVA
 
-être imposées que si le service autonome fournit des prestations analogues principalement à des tiers autres que des collectivités publiques.
+dernières ne doivent toutefois être imposées que si le service autonome fournit des
+prestations analogues principalement à des tiers autres que des collectivités
+publiques.
 4 Les collectivités publiques peuvent demander à être imposées globalement ou par
 
 groupes de services.
@@ -928,9 +949,9 @@ Est au surplus assujetti à l’impôt quiconque, au cours d’une année civile
 aux conditions mentionnées à l’art. 10 pour plus de 10 000 francs de prestations de
 services d’entreprises ayant leur siège à l’étranger. Si cet acquéreur n’est pas déjà
 assujetti en vertu de l’art. 21, al. 1, l’assujettissement se limite à ces acquisitions. Le
-montant minimal de 10 000 francs par année civile s’applique également à l’assujetti
-visé à l’art. 21, al. 1; celui-ci doit cependant déclarer toute acquisition (art. 38, al. 1,
-let. b).
+montant minimal de 10 000 francs par année civile s’applique également à
+l’assujetti visé à l’art. 21, al. 1; celui-ci doit cependant déclarer toute acquisition
+(art. 38, al. 1, let. b).
 Art. 25
 
 Exemptions
@@ -966,22 +987,21 @@ les institutions d’utilité publique dont le chiffre d’affaires annuel ne d�
 pas 150 000 francs au sens de l’art. 21, al. 3.
 
 2 L’exemption visée à l’al. 1, let. b, est applicable, même lorsque l’assujetti exerce
+
 en parallèle une autre activité imposable.
 
+15
+
+641.20
 Art. 26
+
+Impôts
 
 Options pour l’imposition des opérations exclues du champ
 de l’impôt
 
 1 Pour préserver la neutralité concurrentielle ou simplifier la perception de l’impôt,
-
 l’Administration fédérale des contributions peut autoriser:
-
-15
-
-641.20
-
-Impôts
 
 a.
 
@@ -995,15 +1015,17 @@ l’option pour l’imposition des opérations mentionnées à l’art. 18, ch. 
 21) s’il est établi qu’elles sont fournies à des assujettis suisses.
 
 2 L’Administration fédérale des contributions doit donner suite à la requête lorsque
+
 l’assujetti garantit qu’il remplira ses obligations. Elle peut faire dépendre l’octroi du
 droit d’option de la remise de sûretés.
 3 L’assujettissement volontaire porte sur cinq ans au moins.
 4 L’option vaut pour la totalité des opérations d’un chiffre de l’art. 18 cité ci-dessus
+
 qu’un assujetti réalise; en ce qui concerne les ch. 20 et 21, l’option est possible pour
 chaque objet.
 5 Lors de la cessation de l’option, l’imposition des prestations à soi-même au sens de
-l’art. 9 est réservée.
 
+l’art. 9 est réservée.
 Art. 27
 
 Option pour l’assujettissement
@@ -1015,10 +1037,10 @@ les entreprises qui ne remplissent pas les conditions d’assujettissement fixé
 peuvent s’y assujettir à titre volontaire, aux conditions fixées par l’Administration
 fédérale des contributions.
 2 Ont en particulier droit à l’assujettissement volontaire les entreprises qui se sont
+
 lancées dans une activité visant à réaliser, sur le territoire suisse et au plus tard dans
 les cinq ans à venir, un chiffre d’affaires annuel imposable dépassant régulièrement
 250 000 francs. L’assujettissement commence avec le début de l’activité.
-
 Art. 28
 
 Début de l’assujettissement
@@ -1029,26 +1051,28 @@ civile au cours de laquelle le chiffre d’affaires déterminant a été atteint
 déterminant l’assujettissement n’a pas été exercée durant toute l’année civile, le
 chiffre d’affaires sera rapporté à l’année entière.
 2 Lorsque l’activité déterminant l’assujettissement débute ou s’étend par la reprise
-d’un commerce ou par l’ouverture d’un nouveau secteur d’activité, l’assujettissement commence à ce moment-là s’il y a lieu d’admettre que le chiffre d’affaires
-déterminant l’assujettissement sera supérieur à 75 000 francs dans les douze mois
-suivants.
-3 Quiconque est exempté de l’assujettissement conformément à l’art. 25, al. 1, let. a,
-est assujetti dès la fin de l’année civile au cours de laquelle le chiffre d’affaires déterminant l’assujettissement a dépassé 250 000 francs, ou au cours de laquelle
-l’impôt restant dû après déduction de l’impôt préalable a dépassé 4000 francs.
-L’assujettissement peut commencer au moment de l’extension de l’activité au sens
-de l’al. 2, s’il y a lieu d’admettre qu’un des deux montants limite sera dépassé dans
-les douze mois suivants.
 
-16
+d’un commerce ou par l’ouverture d’un nouveau secteur d’activité,
+l’assujettissement commence à ce moment-là s’il y a lieu d’admettre que le chiffre
+d’affaires déterminant l’assujettissement sera supérieur à 75 000 francs dans les
+douze mois suivants.
+3 Quiconque est exempté de l’assujettissement conformément à l’art. 25, al. 1, let. a,
+
+est assujetti dès la fin de l’année civile au cours de laquelle le chiffre d’affaires dé16
 
 641.20
 
 Loi sur la TVA
 
+terminant l’assujettissement a dépassé 250 000 francs, ou au cours de laquelle
+l’impôt restant dû après déduction de l’impôt préalable a dépassé 4000 francs.
+L’assujettissement peut commencer au moment de l’extension de l’activité au sens
+de l’al. 2, s’il y a lieu d’admettre qu’un des deux montants limite sera dépassé dans
+les douze mois suivants.
 4 L’assujettissement visé à l’art. 24 subsiste pour chaque année civile au cours de
+
 laquelle des prestations de services d’entreprises ayant leur siège à l’étranger ont été
 acquises pour plus de 10 000 francs.
-
 Art. 29
 
 Fin de l’assujettissement
@@ -1056,7 +1080,8 @@ Fin de l’assujettissement
 L’assujettissement prend fin:
 a.
 
-avec la cessation de l’activité imposable; en cas de liquidation d’un patrimoine, notamment lors d’une liquidation volontaire ou forcée ou d’un concordat par abandon d’actifs, à la clôture de la procédure de liquidation;
+avec la cessation de l’activité imposable; en cas de liquidation d’un patrimoine, notamment lors d’une liquidation volontaire ou forcée ou d’un
+concordat par abandon d’actifs, à la clôture de la procédure de liquidation;
 
 b.
 
@@ -1078,9 +1103,9 @@ Succession fiscale
 Ils répondent solidairement de la dette fiscale du défunt jusqu’à concurrence de leur
 part héréditaire, y compris les avances d’hoirie.
 2 Quiconque reprend une entreprise avec actifs et passifs en reprend les droits et
+
 obligations fiscales. Pendant deux ans, à compter de la communication ou de la publication de la reprise, l’ancien débiteur de l’impôt reste obligé, solidairement avec
 le nouveau, pour les dettes fiscales contractées avant la reprise.
-
 Art. 31
 
 Représentation fiscale
@@ -1099,6 +1124,12 @@ les associés d’une société simple, d’une société en nom collectif ou d�
 société en commandite, dans le cadre de leur responsabilité définie par le
 droit civil;
 
+17
+
+641.20
+
+Impôts
+
 b.
 
 quiconque exécute ou fait exécuter une vente aux enchères volontaire;
@@ -1108,12 +1139,6 @@ c.
 à la fin de l’assujettissement d’une personne morale dissoute, d’une société
 commerciale ou d’une collectivité de personnes sans capacité juridique, les
 personnes chargées de la liquidation jusqu’à concurrence du produit de la liquidation;
-
-17
-
-641.20
-
-Impôts
 
 d.
 
@@ -1126,8 +1151,7 @@ tous les partenaires d’une imposition de groupe, pour l’ensemble de la dette
 fiscale du groupe.
 
 2 La responsabilité prévue à l’art. 12 de la loi fédérale du 22 mars 1974 sur le droit
-
-pénal administratif (DPA) 8 est réservée.
+pénal administratif (DPA)8 est réservée.
 3 Les personnes visées à l’al. 1, let. c et d, ne répondent que des dettes fiscales, inté-
 
 rêts et frais qui prennent naissance ou qui échoient pendant leur mandat; leur responsabilité n’est pas engagée si elles prouvent qu’elles ont fait tout ce qui pouvait
@@ -1151,16 +1175,15 @@ fournies au bénéficiaire. La contre-prestation comprend la couverture de tous 
 frais, y compris ceux qui sont facturés séparément. En cas de livraison de biens ou
 de prestation de services à un proche, la contre-prestation correspond à la valeur qui
 aurait été convenue entre des tiers indépendants.
-3 Lors de la fourniture d’une prestation au personnel, la base de calcul est, en dérogation à l’al. 2, la contre-prestation payée; l’assujetti est toutefois redevable, au minimum, de l’impôt qui serait dû au titre d’une prestation à soi-même. Le personnel
+3 Lors de la fourniture d’une prestation au personnel, la base de calcul est, en déro-
+
+gation à l’al. 2, la contre-prestation payée; l’assujetti est toutefois redevable, au minimum, de l’impôt qui serait dû au titre d’une prestation à soi-même. Le personnel
 intéressé de manière déterminante à l’entreprise n’est pas concerné par la présente
 disposition.
-4 En cas d’échanges de biens ou d’opérations analogues, la valeur de chaque livraison de biens ou prestation de services vaut contre-prestation; si une prestation est
+4 En cas d’échanges de biens ou d’opérations analogues, la valeur de chaque livrai-
+
+son de biens ou prestation de services vaut contre-prestation; si une prestation est
 effectuée en paiement d’une dette, le montant de la dette ainsi éteinte vaut alors
-contre-prestation; en cas d’échange standard, la contre-prestation ne comprend que
-le coût du travail exécuté.
-5 Font en outre partie de la contre-prestation les contributions de droit public, hormis
-l’impôt lui-même dû sur la livraison de biens ou sur la prestation de services.
-6 Ne font pas partie de la contre-prestation:
 
 8
 
@@ -1172,6 +1195,12 @@ RS 313.0
 
 Loi sur la TVA
 
+contre-prestation; en cas d’échange standard, la contre-prestation ne comprend que
+le coût du travail exécuté.
+5 Font en outre partie de la contre-prestation les contributions de droit public, hormis
+l’impôt lui-même dû sur la livraison de biens ou sur la prestation de services.
+6 Ne font pas partie de la contre-prestation:
+
 a.
 
 les montants correspondant à des contributions de droit public que l’assujetti
@@ -1180,7 +1209,8 @@ et pour le compte de ce dernier, pour autant que l’assujetti les facture sépa
 
 b.
 
-les subventions et autres contributions des pouvoirs publics, même lorsqu’elles sont versées sur la base d’un mandat de prestations, ainsi que les
+les subventions et autres contributions des pouvoirs publics, même
+lorsqu’elles sont versées sur la base d’un mandat de prestations, ainsi que les
 montants des consignes d’emballages;
 
 c.
@@ -1220,16 +1250,12 @@ s’agissant de biens qui ont déjà été utilisés, sur la valeur de ces biens
 valeur, il est tenu compte d’un amortissement linéaire d’un cinquième par
 année écoulée.
 
-2 Si des biens immobiliers sont prélevés durablement au titre d’une prestation à soimême au sens de l’art. 9, al. 1 ou 3, ou si l’assujettissement prend fin, l’impôt se
+2 Si des biens immobiliers sont prélevés durablement au titre d’une prestation à soi-
+
+même au sens de l’art. 9, al. 1 ou 3, ou si l’assujettissement prend fin, l’impôt se
 calcule sur la base définie à l’al. 1 (sans la valeur du sol), mais au plus sur le montant des dépenses qui avaient alors donné droit à la déduction de l’impôt préalable.
 Pour déterminer la valeur du bien, il est tenu compte d’un amortissement linéaire
 d’un vingtième par année écoulée.
-3 Si des biens ou des éléments les composant sont prélevés temporairement au titre
-
-d’une prestation à soi-même au sens de l’art. 9, al. 1 ou 3, l’impôt se calcule sur le
-loyer qui serait facturé à un tiers indépendant pour cette utilisation.
-4 En cas de prestation à soi-même au sens de l’art. 9, al. 2, l’impôt se calcule sur le
-prix (sans la valeur du sol) qui serait facturé pour la livraison à un tiers indépendant.
 
 19
 
@@ -1237,9 +1263,15 @@ prix (sans la valeur du sol) qui serait facturé pour la livraison à un tiers i
 
 Impôts
 
-5 En cas de prestation de services à soi-même au sens de l’art. 9, al. 4, seconde
-phrase, l’impôt se calcule sur la valeur des prestations de services non encore utilisées.
+3 Si des biens ou des éléments les composant sont prélevés temporairement au titre
+d’une prestation à soi-même au sens de l’art. 9, al. 1 ou 3, l’impôt se calcule sur le
+loyer qui serait facturé à un tiers indépendant pour cette utilisation.
+4 En cas de prestation à soi-même au sens de l’art. 9, al. 2, l’impôt se calcule sur le
 
+prix (sans la valeur du sol) qui serait facturé pour la livraison à un tiers indépendant.
+5 En cas de prestation de services à soi-même au sens de l’art. 9, al. 4, seconde
+
+phrase, l’impôt se calcule sur la valeur des prestations de services non encore utilisées.
 Art. 35
 
 Imposition de la marge
@@ -1248,15 +1280,16 @@ Imposition de la marge
 
 peut, pour calculer l’impôt sur la vente, déduire le prix d’achat de ce bien du prix de
 vente, à condition qu’il n’ait pas eu le droit de déduire l’impôt préalable sur le prix
-d’achat, ou qu’il n’ait pas exercé ce droit. Est considéré comme revendeur quiconque agit pour son propre compte ou sur la base d’un contrat de commission d’achat
-ou de vente pour le compte d’un tiers.
+d’achat, ou qu’il n’ait pas exercé ce droit. Est considéré comme revendeur quiconque agit pour son propre compte ou sur la base d’un contrat de commission
+d’achat ou de vente pour le compte d’un tiers.
 2 Sont aussi des biens mobiliers usagés identifiables les objets d’art, les pièces de
+
 collection et les antiquités, mais non les métaux précieux ni les pierres précieuses.
 Le Conseil fédéral précise ces biens.
 3 Lorsque des biens mentionnés aux al. 1 et 2 sont acquis à un prix global, l’impôt
+
 peut être calculé, aux conditions fixées par le Conseil fédéral, sur la différence entre
 la recette totale réalisée par la vente de ceux-ci et leur prix d’achat global.
-
 Art. 36
 
 Taux de l’impôt
@@ -1273,16 +1306,13 @@ a.
 
 sur les livraisons de biens et les prestations à soi-même portant sur:
 1. l’eau amenée par des conduites;
-2. les produits comestibles et les boissons, à l’exclusion des boissons alcooliques; le taux de 2,4 % ne s’applique pas aux produits comestibles
-et aux boissons remis dans le cadre de prestations de la restauration;10
-la remise de produits comestibles et de boissons est considérée comme
-une prestation de la restauration lorsque l’assujetti les prépare ou les
-sert chez des clients ou lorsqu’il tient à la disposition de tiers des installations particulières pour leur consommation sur place; lorsque les
+2. les produits comestibles et les boissons, à l’exclusion des boissons
+alcooliques; le taux de 2,4 % ne s’applique pas aux produits comestibles et aux boissons remis dans le cadre de prestations de la restauration;10 la remise de produits comestibles et de boissons est considérée
+comme une prestation de la restauration lorsque l’assujetti les prépare
+ou les sert chez des clients ou lorsqu’il tient à la disposition de tiers des
+installations particulières pour leur consommation sur place; lorsque les
 produits comestibles et les boissons sont destinés à être emportés ou livrés, le taux réduit est applicable si des mesures appropriées d’ordre
 organisationnel ont été prises;
-3. le bétail, la volaille et le poisson;
-4. les céréales;
-5. les semences, tubercules et oignons à planter, plantes vivantes, boutures, greffons, fleurs coupées et rameaux, également en bouquets, couronnes et arrangements analogues; à condition qu’il y ait facturation séparée, la livraison de ces biens est imposable au taux réduit même si
 Nouvelle teneur selon le ch. I de l’O du 23 déc. 1999 sur le relèvement des taux de la taxe
 sur la valeur ajoutée en faveur du financement des grands projets ferroviaires, en vigueur
 depuis le 1er jan. 2001 (RO 2000 1134).
@@ -1294,12 +1324,18 @@ depuis le 1er jan. 2001 (RO 2000 1134).
 
 Loi sur la TVA
 
+3.
+4.
+5.
+
 6.
 7.
 8.
 9.
-b.
 
+le bétail, la volaille et le poisson;
+les céréales;
+les semences, tubercules et oignons à planter, plantes vivantes, boutures, greffons, fleurs coupées et rameaux, également en bouquets, couronnes et arrangements analogues; à condition qu’il y ait facturation séparée, la livraison de ces biens est imposable au taux réduit même si
 elle est effectuée en combinaison avec une prestation imposable au taux
 normal;
 les aliments et les litières pour animaux, les acides destinés à l’ensilage
@@ -1307,6 +1343,8 @@ et les engrais;
 les préparations pour la protection des plantes, les paillis et autres matériaux de couverture végétaux;
 les médicaments;
 les journaux, revues, livres et autres imprimés sans caractère publicitaire définis par le Conseil fédéral;
+
+b.
 
 sur les prestations de services fournies par les sociétés de radio et de télévision, à l’exception des prestations qui ont un caractère commercial;
 
@@ -1320,10 +1358,8 @@ sur les prestations dans le domaine de l’agriculture qui consistent à travail
 directement soit le sol, aux fins de la production naturelle, soit les produits
 tirés du sol.
 
-2 L’impôt est de 3,6 % sur les prestations du secteur de l’hébergement, jusqu’au
-
-31 décembre 2003;11 l’Assemblée fédérale peut prolonger ce délai par une loi fédérale; est une prestation du secteur de l’hébergement le logement avec petit-déjeuner,
-même si celui-ci est facturé séparément.
+2 L’impôt sur les prestations du secteur de l’hébergement est de 3,6 % jusqu’au
+31 décembre 2006. Par prestation du secteur de l’hébergement, on entend le logement avec petit-déjeuner, même si celui-ci est facturé séparément.11
 3 L’impôt est de 7,6 % sur toutes les autres opérations imposables.12
 4 Les prestations qui sont étroitement liées du point de vue économique et qui se
 
@@ -1341,19 +1377,11 @@ Facturation et transfert de l’impôt
 1 Pour sa livraison de biens ou sa prestation de services, l’assujetti doit, sur demande
 
 de l’acquéreur assujetti, dresser une facture portant:
-a.
-
 11
-
 12
 
-le nom et l’adresse sous lesquels il figure au registre des contribuables ou
-qu’il a le droit d’utiliser dans ses transactions commerciales, ainsi que son
-numéro d’immatriculation au registre des contribuables;
-
-Nouvelle teneur selon le ch. I de l’O du 23 déc. 1999 sur le relèvement des taux de la taxe
-sur la valeur ajoutée en faveur du financement des grands projets ferroviaires, en vigueur
-depuis le 1er jan. 2001 (RO 2000 1134).
+Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le
+1er janv. 2004 (RO 2003 4351 4352; FF 2002 6807 6818).
 Nouvelle teneur selon le ch. I de l’O du 23 déc. 1999 sur le relèvement des taux de la taxe
 sur la valeur ajoutée en faveur du financement des grands projets ferroviaires, en vigueur
 depuis le 1er jan. 2001 (RO 2000 1134).
@@ -1362,9 +1390,15 @@ depuis le 1er jan. 2001 (RO 2000 1134).
 
 641.20
 
-b.
-
 Impôts
+
+a.
+
+le nom et l’adresse sous lesquels il figure au registre des contribuables ou
+qu’il a le droit d’utiliser dans ses transactions commerciales, ainsi que son
+numéro d’immatriculation au registre des contribuables;
+
+b.
 
 le nom et l’adresse que l’acquéreur du bien ou du service a le droit d’utiliser
 dans ses transactions commerciales;
@@ -1388,12 +1422,14 @@ le taux et le montant de l’impôt dû sur la contre-prestation; si l’impôt 
 let. a, est réservé.
 
 2 Lorsqu’une facture destinée à un acquéreur assujetti porte sur des livraisons de
+
 biens ou sur des prestations de services indépendantes, imposables à des taux différents, l’assujetti indiquera la répartition de la contre-prestation par genre
 d’opération.
 3 Les notes de crédit et autres documents qui, dans la marche habituelle des affaires,
 
 remplacent les factures, leur sont assimilés si les indications prescrites à l’al. 1 y figurent.
 4 La personne qui n’est pas immatriculée au registre des contribuables ou qui calcule
+
 l’impôt sur la revente de biens visés à l’art. 35 n’a le droit de faire figurer l’impôt ni
 sur les étiquettes, les listes de prix ou les offres analogues ni sur les factures. En outre, l’assujetti qui applique la procédure de déclaration selon l’art. 47, al. 3, n’a pas
 le droit de mentionner l’impôt dans le contrat ou sur la facture.
@@ -1401,7 +1437,9 @@ le droit de mentionner l’impôt dans le contrat ou sur la facture.
 services imposées à des taux différents sont remboursées en bloc (notamment les
 bonifications ou les ristournes annuelles), le fournisseur ou le prestataire de services
 assujetti à l’impôt doit délivrer au bénéficiaire assujetti une pièce justificative indiquant la répartition du remboursement selon les différents taux.
-6 Les tribunaux civils connaissent des contestations portant sur le transfert de
+6 Les
+
+tribunaux civils connaissent des contestations portant sur le transfert de
 l’impôt.
 
 Chapitre 4
@@ -1416,26 +1454,27 @@ Généralités
 
 par l’usage commercial indiquées à l’al. 2, il peut déduire, dans son décompte
 d’impôt, les montants de l’impôt préalable suivants, qui doivent être attestés:
+a.
 
 22
-
-a.
 
 ceux que d’autres assujettis lui ont facturés, conformément à l’art. 37, pour
 des livraisons de biens et des prestations de services;
 
-b.
-
-ceux qu’il a déclarés lors de l’acquisition de prestations de services d’entreprises ayant leur siège à l’étranger;
-
 Loi sur la TVA
-
-c.
 
 641.20
 
-l’impôt sur l’importation de biens versé ou dû par l’assujetti à l’Administration fédérale des douanes ainsi que l’impôt grevant des biens importés
-qu’il a déclaré (art. 83).
+b.
+
+ceux qu’il a déclarés lors de l’acquisition de prestations de services
+d’entreprises ayant leur siège à l’étranger;
+
+c.
+
+l’impôt sur l’importation de biens versé ou dû par l’assujetti à
+l’Administration fédérale des douanes ainsi que l’impôt grevant des biens
+importés qu’il a déclaré (art. 83).
 
 2 Donnent droit à la déduction de l’impôt préalable les affectations suivantes:
 
@@ -1459,14 +1498,15 @@ al. 1, let. c) ainsi que les travaux sur des biens dont il sera fait usage pour
 des prestations à soi-même au sens de l’art. 9, al. 2.
 
 3 L’assujetti peut également déduire les montants de l’impôt préalable mentionnés à
+
 l’al. 1 lorsqu’il utilise des biens ou des services pour des activités mentionnées à
 l’art. 19, al. 2, ou pour des activités qui seraient imposables s’il les effectuait sur le
 territoire suisse.
 4 Ne donnent pas droit à la déduction de l’impôt préalable notamment les opérations
 
 exclues du champ de l’impôt, les activités qui ne sont pas considérées comme des
-opérations, les activités privées, les opérations exercées dans le cadre de la puissance
-publique.
+opérations, les activités privées, les opérations exercées dans le cadre de la
+puissance publique.
 5 Sont de plus exclus du droit à la déduction de l’impôt préalable 50 % des montants
 
 de l’impôt grevant les frais de nourriture et de boisson.
@@ -1492,12 +1532,6 @@ pour l’impôt sur l’acquisition de prestations de services d’entreprises a
 leur siège à l’étranger, au moment où l’assujetti déclare cet impôt dans son
 décompte à l’Administration fédérale des contributions;
 
-c.
-
-pour l’impôt sur l’importation visé à l’al. 1, let. c, au terme de la période de
-décompte au cours de laquelle la déclaration douanière a été acceptée et où
-l’assujetti dispose de l’original du document d’importation.
-
 Nouvelle teneur selon le ch. I de l’O du 23 déc. 1999 sur le relèvement des taux de la taxe
 sur la valeur ajoutée en faveur du financement des grands projets ferroviaires, en vigueur
 depuis le 1er jan. 2001 (RO 2000 1134).
@@ -1505,20 +1539,26 @@ depuis le 1er jan. 2001 (RO 2000 1134).
 23
 
 641.20
+c.
 
 Impôts
 
-8 Si l’assujetti reçoit des dons qui ne peuvent être considérés comme la contreprestation d’une opération déterminée, il réduit proportionnellement l’impôt préalable. Il agit de même s’il reçoit des subventions ou d’autres contributions des pouvoirs publics. Lors de livraisons de biens à l’étranger exonérées en vertu de l’art. 19,
-al. 2, ch. 1, les remboursements, les contributions et les aides financières ne sont pas
-considérés comme des subventions ou contributions des pouvoirs publics.
+pour l’impôt sur l’importation visé à l’al. 1, let. c, au terme de la période de
+décompte au cours de laquelle la déclaration douanière a été acceptée et où
+l’assujetti dispose de l’original du document d’importation.
 
+8 Si l’assujetti reçoit des dons qui ne peuvent être considérés comme la contre-pres-
+
+tation d’une opération déterminée, il réduit proportionnellement l’impôt préalable. Il
+agit de même s’il reçoit des subventions ou d’autres contributions des pouvoirs publics. Lors de livraisons de biens à l’étranger exonérées en vertu de l’art. 19, al. 2,
+ch. 1, les remboursements, les contributions et les aides financières ne sont pas
+considérés comme des subventions ou contributions des pouvoirs publics.
 Art. 39
 
 Exclusion du droit à la déduction de l’impôt préalable dans des cas
 particuliers
 
 1 L’assujetti qui sait ou qui, s’il avait procédé à un contrôle attentif, aurait pu savoir
-
 que la personne qui lui a délivré une facture conformément à l’art. 37, al. 1, n’était
 pas inscrite comme contribuable, n’est pas autorisé à déduire l’impôt préalable.
 2 L’assujetti qui fait usage de la règle prévue à l’art. 35 pour l’imposition de biens
@@ -1530,9 +1570,11 @@ Art. 40
 Réduction de la déduction de l’impôt préalable en cas de diminution
 de la contre-prestation
 
-Si l’assujetti a versé des contre-prestations inférieures à celles qui ont été convenues,
-ou s’il a bénéficié d’un remboursement, l’impôt préalable doit être calculé uniquement sur la contre-prestation effectivement payée ou être réduit d’autant dans le décompte de la période au cours de laquelle la diminution de la contre-prestation est
-intervenue.
+Si l’assujetti a versé des contre-prestations inférieures à celles qui ont été
+convenues, ou s’il a bénéficié d’un remboursement, l’impôt préalable doit être
+calculé uniquement sur la contre-prestation effectivement payée ou être réduit
+d’autant dans le décompte de la période au cours de laquelle la diminution de la
+contre-prestation est intervenue.
 Art. 41
 
 Double affectation
@@ -1556,18 +1598,20 @@ la réception des biens ou des services ou encore au moment de l’importation, 
 qu’elles l’aient été plus tard, la déduction de l’impôt préalable peut être opérée, sous
 réserve des al. 2 et 3, dans le décompte de la période fiscale au cours de laquelle les
 conditions ont été remplies.
+
+24
+
+641.20
+
+Loi sur la TVA
+
 2 Dans ce cas, l’impôt payé précédemment sur les opérations suivantes peut être dé-
 
 duit au titre de l’impôt préalable, pour autant que ces opérations soient destinées à
 une affectation future imposable:
 a.
-24
 
 l’acquisition de biens faite à titre onéreux sur le territoire suisse;
-
-641.20
-
-Loi sur la TVA
 
 b.
 
@@ -1605,6 +1649,9 @@ Naissance de la créance fiscale
 1 Pour la livraison de biens et la prestation de services, la créance fiscale prend nais-
 
 sance:
+
+14
+
 a.
 
 en cas d’établissement du décompte d’après les contre-prestations convenues:
@@ -1623,14 +1670,7 @@ en cas d’établissement du décompte d’après les contre-prestations reçues
 moment de l’encaissement de la contre-prestation; cela vaut également pour
 les paiements anticipés.
 
-2 En cas de prestations à soi-même, la créance fiscale prend naissance au moment où
-elles ont lieu.
-3 En cas d’acquisition de prestations de services d’entreprises ayant leur siège à
-l’étranger, la créance fiscale prend naissance au moment de leur réception.
-
-14
-
-Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC - RS 171.11)
+Rectifié par la Commission de rédaction de l’Ass. féd. [art. 33 LREC - RO 1974 1051]
 
 25
 
@@ -1638,9 +1678,14 @@ Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC - RS 1
 
 Impôts
 
+2 En cas de prestations à soi-même, la créance fiscale prend naissance au moment où
+elles ont lieu.
+3 En cas d’acquisition de prestations de services d’entreprises ayant leur siège à
+l’étranger, la créance fiscale prend naissance au moment de leur réception.
 4 En cas de rectification de la déduction de l’impôt préalable prévue à l’art. 40, la
-créance fiscale prend naissance au moment où la diminution ou le remboursement de
-la contre-prestation intervient.
+
+créance fiscale prend naissance au moment où la diminution ou le remboursement
+de la contre-prestation intervient.
 5 En cas d’imposition en vertu de l’art. 41, al. 2, la créance fiscale prend naissance à
 la fin de chaque année.
 
@@ -1650,14 +1695,18 @@ Mode de décompte
 
 1 Le décompte est établi en principe d’après les contre-prestations convenues.
 2 Si la contre-prestation versée par le destinataire est inférieure à la contre-prestation
+
 convenue (notamment en raison d’un escompte, d’une remise, d’une perte) ou si la
 contre-prestation reçue fait l’objet d’un remboursement (notamment en raison de
 l’annulation de la livraison, d’un rabais consenti ultérieurement, d’une ristourne), il
 est possible de porter cette différence en déduction du chiffre d’affaires imposable,
 dans le décompte de la période où la diminution de la contre-prestation a été comptabilisée ou le remboursement effectué.
-3 Si la contre-prestation versée par le destinataire est supérieure à la contreprestation convenue, ce surplus est pris en compte dans le décompte de la période où
-la contre-prestation a été reçue.
+3 Si la contre-prestation versée par le destinataire est supérieure à la contre-presta-
+
+tion convenue, ce surplus est pris en compte dans le décompte de la période où la
+contre-prestation a été reçue.
 4 L’Administration fédérale des contributions autorise l’assujetti qui le demande à
+
 établir ses décomptes d’impôt selon les contre-prestations reçues, dans la mesure où
 cela simplifie sa comptabilité. Elle doit en fixer les conditions de manière à ce que
 l’assujetti ne soit ni favorisé ni désavantagé.
@@ -1689,6 +1738,13 @@ leur siège à l’étranger (art. 24).
 2 Sur demande, l’Administration fédérale des contributions autorise, dans des cas
 
 fondés, d’autres périodes de décompte; elle en fixe les conditions.
+
+26
+
+641.20
+
+Loi sur la TVA
+
 Art. 46
 
 Auto-taxation
@@ -1697,12 +1753,6 @@ L’assujetti est tenu de déclarer spontanément l’impôt et l’impôt préa
 forme prescrite, à l’Administration fédérale des contributions, dans les 60 jours qui
 suivent l’expiration de la période de décompte. Si l’assujettissement prend fin, le
 délai commence à courir à partir de ce moment-là.
-26
-
-641.20
-
-Loi sur la TVA
-
 Art. 47
 
 Paiement de l’impôt
@@ -1731,12 +1781,14 @@ l’assujetti.
 
 excédent peut toutefois être compensé par les dettes fiscales résultant
 d’importations, même si ces dettes ne sont pas encore exigibles.
+
 3 Il peut en outre être affecté à la rectification de l’auto-taxation ou à la garantie des
+
 créances visées à l’art. 71, al. 1.
 4 Si l’excédent de l’impôt préalable ou un autre solde en faveur de l’assujetti est
+
 remboursé au-delà du 60e jour qui suit celui où le décompte ou la demande écrite de
 remboursement du solde sont parvenus à l’Administration fédérale des contributions, un intérêt rémunératoire au taux en vigueur pour l’intérêt moratoire sera crédité pour la période allant du 61e jour à celui du remboursement. Un intérêt rémunératoire sera également accordé à l’assujetti si celui-ci se voit rembourser des montants qui lui ont été réclamés à tort.
-
 Art. 49
 
 Prescription de la créance fiscale
@@ -1745,35 +1797,40 @@ Prescription de la créance fiscale
 
 dant laquelle elle a pris naissance.
 2 La prescription est interrompue par tout acte tendant au recouvrement et par toute
+
 rectification venant de la part des autorités compétentes; elle est suspendue tant que
 l’assujetti ne peut être poursuivi en Suisse ou, en cas de décompte de l’impôt selon
 les contre-prestations reçues, tant que la contre-prestation n’est pas encaissée.
-3 L’interruption et la suspension ont effet à l’égard de toutes les personnes tenues au
-paiement.
-4 La créance fiscale se prescrit dans tous les cas par quinze ans à compter de la fin de
-l’année civile pendant laquelle elle a pris naissance.
 
 27
 
 641.20
 
-Art. 50
-
 Impôts
+
+3 L’interruption et la suspension ont effet à l’égard de toutes les personnes tenues au
+
+paiement.
+4 La créance fiscale se prescrit dans tous les cas par quinze ans à compter de la fin
+de l’année civile pendant laquelle elle a pris naissance.
+
+Art. 50
 
 Prescription du droit à la déduction de l’impôt préalable
 
 1 Le droit à la déduction de l’impôt préalable se prescrit par cinq ans à compter de la
 
 fin de l’année civile pendant laquelle il a pris naissance.
-2 La prescription est interrompue par tout exercice de ce droit envers l’Adminis-
+2 La
 
-tration fédérale des contributions.
+prescription est interrompue par tout exercice de ce droit envers
+l’Administration fédérale des contributions.
 3 La prescription est suspendue tant qu’est pendante une procédure de décision, de
+
 réclamation ou de recours relative au droit que le requérant fait valoir.
 4 Le droit à la déduction de l’impôt préalable se prescrit dans tous les cas par quinze
-ans à compter de la fin de l’année civile pendant laquelle il a pris naissance.
 
+ans à compter de la fin de l’année civile pendant laquelle il a pris naissance.
 Art. 51
 
 Remise d’impôt
@@ -1801,11 +1858,20 @@ Banque de données d’adresses et banque de données juridiques
 fédérale des contributions gère une banque de données
 d’adresses et une banque de données juridiques qui permettent de déterminer et de
 prélever l’impôt et qui contiennent également des données sur les poursuites et les
-sanctions administratives et pénales. Elle peut autoriser les personnes de l’Administration fédérale des douanes chargées de déterminer et de prélever la TVA à interroger la banque de données d’adresses. Sont au demeurant applicables les articles ciaprès qui concernent l’entraide administrative et le secret.
+sanctions administratives et pénales. Elle peut autoriser les personnes de
+l’Administration fédérale des douanes chargées de déterminer et de prélever la TVA
+à interroger la banque de données d’adresses. Sont au demeurant applicables les articles ci-après qui concernent l’entraide administrative et le secret.
 2 Le Conseil fédéral arrête les dispositions d’exécution relatives à l’organisation et
+
 au fonctionnement des banques de données mentionnées à l’al. 1, aux données à
 collecter, à l’accès aux données, aux autorisations de les traiter, à la durée de leur
 conservation, à leur archivage et à leur effacement.
+
+28
+
+641.20
+
+Loi sur la TVA
 
 Art. 54
 
@@ -1816,15 +1882,10 @@ Entraide administrative
 nes ainsi que l’Administration fédérale des contributions se prêtent assistance dans
 l’accomplissement de leurs tâches; elles doivent, gratuitement, faire les communications appropriées, donner les renseignements nécessaires et permettre la consultation
 des dossiers.
-
-28
-
-641.20
-
-Loi sur la TVA
-
 2 Les autres autorités administratives de la Confédération, des cantons, des districts,
-des arrondissements et des communes ainsi que les établissements et entreprises fédéraux autonomes ont l’obligation de renseigner l’Administration fédérale des contributions si les renseignements demandés par elle peuvent avoir de l’importance
+
+des arrondissements et des communes ainsi que les établissements et entreprises fédéraux autonomes ont l’obligation de renseigner l’Administration fédérale des
+contributions si les renseignements demandés par elle peuvent avoir de l’importance
 pour l’exécution de la présente loi et la perception de l’impôt; la communication de
 renseignements est gratuite. Un renseignement ne peut être refusé que si la défense
 d’intérêts publics importants l’exige, en particulier la sûreté intérieure ou la sûreté
@@ -1832,16 +1893,19 @@ extérieure de la Confédération ou des cantons, ou si le renseignement devait 
 considérablement l’autorité sollicitée dans l’accomplissement de sa tâche. Le secret
 postal et le secret des télécommunications doivent être sauvegardés.
 3 Les contestations portant sur l’obligation de renseigner incombant aux autorités
-administratives de la Confédération sont tranchées par le Conseil fédéral; les contestations portant sur l’obligation de renseigner incombant aux autorités des cantons,
-des districts, des arrondissements et des communes sont jugées par le Tribunal fédéral si le gouvernement cantonal a rejeté la demande de renseignements (art. 116 ss
-de la LF du 16 déc. 1943 d’organisation judiciaire , OJ 15 16).
-4 Les organisations auxquelles ont été confiées des tâches de droit public ont, dans
 
+administratives de la Confédération sont tranchées par le Conseil fédéral; les
+contestations portant sur l’obligation de renseigner incombant aux autorités des
+cantons, des districts, des arrondissements et des communes sont jugées par le Tribunal fédéral si le gouvernement cantonal a rejeté la demande de renseignements
+(art. 116 ss de la LF du 16 déc. 1943 d’organisation judiciaire , OJ15 16).
+4 Les organisations auxquelles ont été confiées des tâches de droit public ont, dans
 les limites de ces tâches, la même obligation de renseigner que les autorités; l’al. 3
 est applicable par analogie.
-5 L’Administration fédérale des douanes communique spontanément à l’Administration fédérale des contributions les observations qui peuvent avoir de l’importance
-pour la perception de l’impôt.
+5 L’Administration
 
+fédérale des douanes communique spontanément à
+l’Administration fédérale des contributions les observations qui peuvent avoir de
+l’importance pour la perception de l’impôt.
 Art. 55
 
 Secret
@@ -1867,6 +1931,15 @@ b.
 Département fédéral des finances à demander des renseignements officiels
 aux autorités chargées de l’exécution de la présente loi;
 
+RS 173.110
+Rectifié par la Commission de rédaction de l’Ass. féd. [art. 33 LREC - RO 1974 1051]
+
+29
+
+641.20
+
+Impôts
+
 c.
 
 dans les cas d’espèce, à l’égard des autorités chargées des poursuites pour
@@ -1876,15 +1949,6 @@ d.
 
 lorsqu’il s’agit d’indiquer si une entreprise est enregistrée ou non en tant que
 contribuable.
-
-RS 173.110
-Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC - RS 171.11)
-
-29
-
-641.20
-
-Impôts
 
 Chapitre 7
 
@@ -1906,9 +1970,9 @@ plus réunies.
 l’assujettissement (art. 29, let. b) et omet de l’annoncer est censée avoir opté pour
 l’assujettissement.
 4 Quiconque a acquis des prestations de services d’entreprises ayant leur siège à
+
 l’étranger (art. 24) doit remettre une déclaration écrite à l’Administration fédérale
 des contributions dans les 60 jours qui suivent la fin de l’année civile où les conditions de l’assujettissement sont réunies.
-
 Art. 57
 
 Obligation de l’assujetti de fournir des renseignements
@@ -1917,10 +1981,11 @@ Obligation de l’assujetti de fournir des renseignements
 
 tions sur tous les faits qui peuvent avoir de l’importance pour la constatation de
 l’assujettissement ou pour le calcul de l’impôt.
-2 Le secret professionnel protégé par la loi est réservé. Les détenteurs du secret professionnel ont l’obligation de présenter leurs livres ou leurs notes, mais ils peuvent
+2 Le secret professionnel protégé par la loi est réservé. Les détenteurs du secret pro-
+
+fessionnel ont l’obligation de présenter leurs livres ou leurs notes, mais ils peuvent
 cacher les noms des clients ou les remplacer par des codes. En cas de doute, le président de la Commission fédérale de recours en matière de contributions, sur demande de l’Administration fédérale des contributions ou de l’assujetti, désigne des
 experts neutres comme organe de contrôle.
-
 Art. 58
 
 Comptabilité
@@ -1931,22 +1996,18 @@ importants pour la détermination de l’assujettissement, le calcul de l’imp�
 de l’impôt préalable déductible puissent y être constatés aisément et de manière
 sûre. L’Administration fédérale des contributions peut édicter des dispositions particulières à ce sujet. Celles-ci ne peuvent toutefois aller au-delà des dispositions du
 droit commercial que si cela est indispensable pour prélever correctement la TVA.
-2 L’assujetti doit conserver dûment pendant dix ans ses livres comptables, pièces
-justificatives, papiers d’affaires et autres documents. L’art. 962, al. 2, CO17, est réservé. Les pièces justificatives qui se rapportent aux biens immobiliers seront conservées pendant 20 ans. Si, au terme du délai de conservation, la créance fiscale à
-laquelle se rapportent les livres comptables, pièces justificatives, papiers d’affaires
-
-17
 
 30
-
-RS 220
 
 641.20
 
 Loi sur la TVA
 
-et autres documents pertinents n’est pas encore prescrite, cette obligation subsiste
-jusqu’à la prescription.
+2 L’assujetti doit conserver dûment pendant dix ans ses livres comptables, pièces
+justificatives, papiers d’affaires et autres documents. L’art. 962, al. 2, du code des
+obligations (CO)17, est réservé. Les pièces justificatives qui se rapportent aux biens
+immobiliers seront conservées pendant 20 ans. Si, au terme du délai de conservation, la créance fiscale à laquelle se rapportent les livres comptables, pièces justificatives, papiers d’affaires et autres documents pertinents n’est pas encore prescrite,
+cette obligation subsiste jusqu’à la prescription.
 3 Si l’enregistrement exact de certains faits essentiels pour le calcul de l’impôt entraîne une charge excessive pour l’assujetti, l’Administration fédérale des contributions doit lui accorder des facilités et admettre qu’il calcule l’impôt par approximation, pour autant qu’il n’en résulte aucune diminution ni augmentation notable du
 montant de l’impôt, aucune distorsion marquante de la concurrence, et que cela ne
 complique pas de manière excessive les décomptes d’autres assujettis ni les contrôles fiscaux.
@@ -1962,6 +2023,7 @@ d’impôt – calculé aux taux de la dette fiscale nette déterminants pour lu
 n’excédant pas 60 000 francs peut arrêter ses décomptes au moyen de la méthode
 des taux de la dette fiscale nette.
 2 Lorsque les décomptes sont établis au moyen de la méthode des taux de la dette
+
 fiscale nette, l’impôt dû est déterminé en multipliant le chiffre d’affaires total imposable (impôt inclus) réalisé au cours d’une période de décompte par le taux de la
 dette fiscale nette accordé par l’Administration fédérale des contributions; les taux
 de la dette fiscale nette tiennent compte de manière forfaitaire des montants de
@@ -1979,23 +2041,28 @@ Taxation par voie d’estimation
 
 Si les documents comptables font défaut ou s’ils sont incomplets, ou si les résultats
 présentés par l’assujetti ne correspondent manifestement pas à la réalité, l’Administration fédérale des contributions procède, dans les limites de son pouvoir d’appréciation, à une estimation.
-Art. 61
 
-Obligation de fournir des renseignements
+17
 
-1 L’Administration fédérale des contributions peut demander, à titre gratuit, aux tiers
-
-qui y sont astreints tout renseignement nécessaire à la détermination de l’assujettissement ou au calcul de l’impôt et de l’impôt préalable déductible, de même que la
-production ou la présentation des livres comptables, des pièces justificatives, des
-papiers d’affaires et autres documents.
-2 Les tiers astreints à fournir des renseignements sont les personnes, établissements,
-sociétés et collectivités de personnes:
+RS 220
 
 31
 
 641.20
 
 Impôts
+
+Art. 61
+
+Obligation de fournir des renseignements
+
+1 L’Administration fédérale des contributions peut demander, à titre gratuit, aux tiers
+
+qui y sont astreints tout renseignement nécessaire à la détermination de
+l’assujettissement ou au calcul de l’impôt et de l’impôt préalable déductible, de
+même que la production ou la présentation des livres comptables, des pièces justificatives, des papiers d’affaires et autres documents.
+2 Les tiers astreints à fournir des renseignements sont les personnes, établissements,
+sociétés et collectivités de personnes:
 
 a.
 
@@ -2053,6 +2120,12 @@ b.
 
 si l’inscription ou la radiation au registre des contribuables est contestée;
 
+RS 952.0
+
+641.20
+
+Loi sur la TVA
+
 c.
 
 si l’existence ou l’étendue de la créance d’impôt, de la responsabilité solidaire ou du droit à la déduction de l’impôt préalable ou au remboursement
@@ -2066,23 +2139,17 @@ l’impôt;
 e.
 
 si d’autres obligations fondées sur la présente loi ou sur des ordonnances ou
-des instructions arrêtées en application de celle-ci sont contestées ou violées;
+des instructions arrêtées en application de celle-ci sont contestées ou
+violées;
 
 f.
 
 si préventivement, dans un cas d’espèce, la détermination d’office de
-l’assujettissement, de la dette fiscale, du droit à la déduction de l’impôt pré-
+l’assujettissement, de la dette fiscale, du droit à la déduction de l’impôt préalable, de la base de calcul de l’impôt, du taux applicable ou de la responsabilité solidaire fait l’objet d’une demande ou semble s’imposer.
 
-RS 952.0
-
-641.20
-
-Loi sur la TVA
-
-alable, de la base de calcul de l’impôt, du taux applicable ou de la responsabilité solidaire fait l’objet d’une demande ou semble s’imposer.
 2 Sont au surplus applicables les dispositions de la loi fédérale du 20 décembre 1968
 
-sur la procédure administrative (PA) 19.
+sur la procédure administrative (PA)19.
 Art. 64
 
 Réclamation
@@ -2112,7 +2179,16 @@ donnent à penser que la décision attaquée n’est pas conforme à la loi.
 7 La réclamation est à traiter avec diligence. La décision sur réclamation doit être
 
 motivée et indiquer les voies de droit.
+19
+
+RS 172.021
+
+33
+
+641.20
 Art. 65
+
+Impôts
 
 Recours
 
@@ -2125,24 +2201,11 @@ Recours de droit administratif
 
 1 Les décisions de la Commission fédérale de recours en matière de contributions
 
-peuvent, conformément aux art. 97 ss OJ21, faire l’objet d’un recours de droit administratif auprès du Tribunal fédéral dans les 30 jours qui suivent leur notification.
-19
-20
-21
-
-RS 172.021
-RS 172.021
-RS 173.110
-
-33
-
-641.20
-
-Impôts
-
+peuvent, conformément aux art. 97 ss OJ21, faire l’objet d’un recours de droit
+administratif auprès du Tribunal fédéral dans les 30 jours qui suivent leur notification.
 2 L’Administration fédérale des contributions a également qualité pour former un
-recours de droit administratif (art. 103, let. b, OJ).
 
+recours de droit administratif (art. 103, let. b, OJ).
 Art. 67
 
 Révision et interprétation
@@ -2153,10 +2216,11 @@ l’Adminis-
 
 tration fédérale des contributions est régie par les art. 66 à 68 PA22.
 2 La révision et l’interprétation des décisions de la Commission fédérale de recours
+
 en matière de contributions sont régies par les art. 66 à 69 PA.
 3 La révision et l’interprétation des arrêts du Tribunal fédéral sont régies par les
-art. 136 ss OJ23.
 
+art. 136 ss OJ23.
 Art. 68
 
 Frais et indemnités
@@ -2173,17 +2237,32 @@ Poursuite
 
 1 Si, après sommation, l’impôt, les intérêts, les frais ou les amendes ne sont pas ver-
 
-sés, la poursuite est ouverte; la production dans une procédure de faillite ou de concordat est réservée.
+sés, la poursuite est ouverte; la production dans une procédure de faillite ou de
+concordat est réservée.
 2 Si une créance fiscale ou une amende fixée par une décision non encore entrée en
-
 force est contestée, sa collocation définitive n’a lieu que lorsque la décision est entrée en force.
 3 La mainlevée de l’opposition relève de l’Administration fédérale des contributions.
 Par contre, lorsqu’une décision valant titre de mainlevée au sens de l’art. 80 de la loi
+20
+21
+22
+23
+
+34
+
+RS 172.021
+RS 173.110
+RS 172.021
+RS 173.110
+
+641.20
+
+Loi sur la TVA
+
 fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite (LP)24 est entrée
 en force, le juge de mainlevée du canton où a lieu la poursuite est compétent.
-4 Les décisions entrées en force de l’Administration fédérale des contributions por-
 
-tant sur l’impôt, les intérêts, les frais ou les amendes sont assimilées à des jugements
+4 Les décisions entrées en force de l’Administration fédérale des contributions portant sur l’impôt, les intérêts, les frais ou les amendes sont assimilées à des jugements
 exécutoires conformément à l’art. 80 LP.
 5 La créance fiscale existe indépendamment du fait qu’elle soit ou non produite dans
 un inventaire officiel ou dans une sommation publique.
@@ -2197,20 +2276,6 @@ Sûretés
 fédérale des contributions peut demander des sûretés pour
 l’impôt, les intérêts ou les frais, même s’ils ne sont pas fixés par une décision entrée
 en force ou s’ils ne sont pas encore échus:
-22
-23
-24
-
-34
-
-RS 172.021
-RS 173.110
-RS 281.1
-
-641.20
-
-Loi sur la TVA
-
 a.
 
 si le recouvrement paraît menacé;
@@ -2231,16 +2296,37 @@ si l’assujetti reprend entièrement ou en partie l’exploitation commerciale
 d’une entreprise tombée en faillite.
 
 2 La demande de sûretés doit indiquer le motif juridique de la garantie, le montant à
+
 garantir et l’endroit où la garantie doit être déposée; elle est considérée comme ordonnance de séquestre au sens de l’art. 274 LP25. L’opposition à l’ordonnance de
 séquestre est exclue.
 3 La demande de sûretés de l’Administration fédérale des contributions peut être
+
 contestée, conformément aux art. 44 ss PA26, devant la Commission fédérale de recours en matière de contributions dans les 30 jours qui suivent sa notification. Le
 recours ne suspend pas l’exécution.
 4 Les décisions de la Commission fédérale de recours en matière de contributions
-peuvent, conformément aux art. 97 ss OJ27, faire l’objet d’un recours de droit administratif auprès du Tribunal fédéral dans les 30 jours qui suivent leur notification. Le
-recours ne suspend pas l’exécution.
+
+peuvent, conformément aux art. 97 ss OJ27, faire l’objet d’un recours de droit
+administratif auprès du Tribunal fédéral dans les 30 jours qui suivent leur notification. Le recours ne suspend pas l’exécution.
 5 L’Administration fédérale des contributions a également qualité pour former un
+
 recours de droit administratif.
+
+24
+25
+26
+27
+
+RS 281.1
+RS 281.1
+RS 172.021
+RS 173.110
+
+35
+
+641.20
+
+Impôts
+
 6 La notification de la décision sur la créance vaut ouverture d’action au sens de
 l’art. 279 LP. Le délai pour introduire la poursuite court dès que la décision sur la
 créance est entrée en force.
@@ -2254,14 +2340,10 @@ Autres mesures relatives aux sûretés
 1 Lorsque le montant de l’impôt préalable déductible excède l’impôt à payer, cette
 
 différence peut:
-
-25
-26
-27
-
 a.
 
-soit être compensée avec des dettes fiscales résultant de périodes antérieures;
+soit être compensée avec des dettes fiscales résultant de périodes
+antérieures;
 
 b.
 
@@ -2271,17 +2353,8 @@ paraît gravement menacée; le montant mis en compte est crédité d’un intér
 au taux de l’intérêt moratoire pour la période allant du 61e jour après la réception du décompte d’impôt par l’Administration fédérale des contributions
 jusqu’au moment de la compensation.
 
-RS 281.1
-RS 172.021
-RS 173.110
-
-35
-
-641.20
-
-Impôts
-
 2 L’assujetti sans domicile ni siège social sur le territoire suisse doit, afin de remplir
+
 ses obligations, désigner un mandataire ayant son domicile ou son siège social sur le
 territoire suisse. Cela n’entraîne toutefois pas la constitution d’un établissement stable au sens des dispositions sur les impôts directs. L’Administration fédérale des
 contributions peut en outre demander à cet assujetti de garantir les dettes fiscales
@@ -2303,6 +2376,13 @@ Droit applicable
 
 La législation douanière est applicable à l’impôt sur l’importation de biens, dans la
 mesure où les dispositions suivantes n’y dérogent pas.
+
+36
+
+641.20
+
+Loi sur la TVA
+
 Art. 73
 
 Objet de l’impôt
@@ -2330,7 +2410,7 @@ Importations franches d’impôt
 
 Est franche d’impôt l’importation:
 
-36
+28
 
 1.
 
@@ -2341,14 +2421,10 @@ l’impôt est insignifiant, conformément aux modalités réglées par le Dépa
 
 de moyens de paiement légaux (billets de banque et monnaies suisses ou
 étrangers) à l’exception des pièces de collection qui ne sont pas normalement utilisées comme moyen de paiement légal; de papiers-valeurs, de manuscrits (y compris les manuscrits d’auteurs, d’écrivains et de compositeurs)
-
-641.20
-
-Loi sur la TVA
-
 et de documents sans valeur de collection; de timbres-poste ayant valeur
 d’affranchissement sur le territoire suisse et d’autres timbres officiels au
 maximum à leur valeur faciale; de titres de transport d’organismes de transports publics étrangers;
+
 3.
 
 d’organes humains par des institutions médicalement reconnues et par des
@@ -2357,8 +2433,8 @@ exigée à cette fin;
 
 4.
 
-d’œuvres d’art que des artistes-peintres ou des sculpteurs ont personnellement créées et qui ont été importées sur le territoire suisse par eux-mêmes ou
-sur mandat de leur part, à l’exception de la contre-prestation au sens de
+d’œuvres d’art que des artistes-peintres ou des sculpteurs ont personnellement créées et qui ont été importées sur le territoire suisse par eux-mêmes
+ou sur mandat de leur part, à l’exception de la contre-prestation au sens de
 l’art. 76, al. 1, let. d;
 
 5.
@@ -2375,6 +2451,14 @@ au ch. 11;
 
 de biens dédouanés avec passavant en vue d’une exportation temporaire, à
 l’exception de la contre-prestation au sens de l’art. 76, al. 1, let. e;
+
+RS 631.0
+
+37
+
+641.20
+
+Impôts
 
 7.
 
@@ -2394,9 +2478,9 @@ l’exception de la contre-prestation au sens de l’art. 76, al. 1, let. g;
 de biens d’origine suisse en retour qui ont été sortis de la libre circulation
 intérieure suite à une exportation et qui ont été renvoyés à l’expéditeur sur le
 territoire suisse sans avoir été modifiés, pour autant qu’ils n’aient pas été
-exonérés de l’impôt du fait de leur exportation; dans la mesure où le montant
-de l’impôt est important, l’exonération a lieu par remboursement; l’art. 80
-est applicable par analogie;
+exonérés de l’impôt du fait de leur exportation; dans la mesure où le
+montant de l’impôt est important, l’exonération a lieu par remboursement;
+l’art. 80 est applicable par analogie;
 
 10. de biens au sens de l’art. 17, al. 1, LD qui sont importés provisoirement par
 un assujetti en vue d’être réparés ou travaillés à façon dans le cadre d’un
@@ -2408,17 +2492,6 @@ Art. 75
 Assujettissement
 
 1 Est assujetti à l’impôt quiconque est assujetti aux droits de douane.
-
-28
-
-RS 631.0
-
-37
-
-641.20
-
-Impôts
-
 2 La responsabilité solidaire au sens de l’art. 13 LD29 est supprimée pour les décla-
 
 rants en douane professionnels (art. 31, al. 3, LD) lorsque l’importateur:
@@ -2459,12 +2532,21 @@ vente ou de commission;
 b.
 
 sur la valeur marchande, dans les autres cas; est considéré comme valeur
-marchande tout ce qu’un importateur devrait payer, au stade de l’importation, à un fournisseur indépendant du pays d’origine du bien, au moment
-de la naissance de la créance fiscale et dans des conditions de libre concurrence, pour obtenir le même bien;
+marchande tout ce qu’un importateur devrait payer, au stade de
+l’importation, à un fournisseur indépendant du pays d’origine du bien, au
 
+RS 631.0
+
+Loi sur la TVA
+
+641.20
+
+moment de la naissance de la créance fiscale et dans des conditions de libre
+concurrence, pour obtenir le même bien;
 c.
 
-sur la contre-prestation pour des travaux au sens de l’art. 6, al. 2, let. a, effectués par des non-assujettis au sens des art. 21 et 26 pour le compte
+sur la contre-prestation pour des travaux au sens de l’art. 6, al. 2, let. a,
+effectués par des non-assujettis au sens des art. 21 et 26 pour le compte
 d’autrui au moyen de biens importés;
 
 d.
@@ -2489,21 +2571,15 @@ vue d’être réparés ou travaillés à façon dans le cadre d’un contrat d�
 g.
 
 sur la contre-prestation pour l’utilisation de biens dédouanés avec passavant
-en vue d’une importation temporaire, à condition que l’impôt sur cette contre-prestation soit important; si l’utilisation temporaire n’est pas liée à une
-indemnité ou ne donne lieu qu’à une indemnité réduite, la contre-prestation
-déterminante est celle qui aurait été facturée à un tiers indépendant.
-
-RS 631.0
-
-641.20
-
-Loi sur la TVA
+en vue d’une importation temporaire, à condition que l’impôt sur cette
+contre-prestation soit important; si l’utilisation temporaire n’est pas liée à
+une indemnité ou ne donne lieu qu’à une indemnité réduite, la contre-prestation déterminante est celle qui aurait été facturée à un tiers indépendant.
 
 2 Si le calcul de l’impôt a été effectué sur la base d’une contre-prestation, le montant
 versé ou dû par l’importateur en vertu de l’art. 33 est déterminant. En cas de modification ultérieure de la contre-prestation, l’art. 44, al. 2 et 3 est applicable par analogie.
 3 Doivent être intégrés dans la base de calcul pour autant qu’ils ne soient pas déjà
-inclus dans la contre-prestation ou la valeur marchande:
 
+inclus dans la contre-prestation ou la valeur marchande:
 a.
 
 les impôts, les droits de douane et les autres taxes dus en dehors du pays
@@ -2517,11 +2593,19 @@ lieu où le bien doit être acheminé au moment de la naissance de la créance
 fiscale; si ce lieu est inconnu, le premier lieu de destination est l’endroit sur
 le territoire suisse où le transbordement est effectué.
 
-4 S’il y a doute quant à l’exactitude de la déclaration ou si les déclarations sur la valeur font défaut, l’Administration fédérale des douanes peut procéder dans les limites de son pouvoir d’appréciation à une estimation de la base de calcul de l’impôt.
+4 S’il y a doute quant à l’exactitude de la déclaration ou si les déclarations sur la va-
+
+leur font défaut, l’Administration fédérale des douanes peut procéder dans les limites de son pouvoir d’appréciation à une estimation de la base de calcul de l’impôt.
 5 Lors de l’établissement de la base de calcul de l’impôt, les prix ou valeurs libellés
 
 en devises étrangères doivent être convertis en francs suisses selon le taux de change
 (vente) coté en bourse la veille de la naissance de l’obligation de payer l’impôt.
+39
+
+641.20
+
+Impôts
+
 Art. 7730
 
 Taux de l’impôt
@@ -2539,30 +2623,18 @@ Art. 78
 
 Naissance et exigibilité de la créance fiscale
 
-1 La créance fiscale prend naissance en même temps
-
-que l’assujettissement aux
+1 La créance fiscale prend naissance en même temps que l’assujettissement aux
 
 droits de douanes.
 2 L’assujetti qui a fourni des sûretés pour l’impôt peut payer dans un délai de 60
+
 jours à compter de la facturation par l’Administration fédérale des douanes; sont
 exclus les envois dans le trafic postal ainsi que les importations déclarées oralement
 à la douane.
-3 En ce qui concerne la constitution de sûretés, des allégements peuvent être accordés si la perception de l’impôt ne s’en trouve pas compromise.
+3 En ce qui concerne la constitution de sûretés, des allégements peuvent être accor-
 
-30
-
-Nouvelle teneur selon le ch. I de l’O du 23 déc. 1999 sur le relèvement des taux de la taxe
-sur la valeur ajoutée en faveur du financement des grands projets ferroviaires, en vigueur
-depuis le 1er jan. 2001 (RO 2000 1134).
-
-39
-
-641.20
-
+dés si la perception de l’impôt ne s’en trouve pas compromise.
 Art. 79
-
-Impôts
 
 Prescription de la créance fiscale
 
@@ -2573,9 +2645,10 @@ dant laquelle elle est échue.
 rectification venant de la part des autorités compétentes. Elle est suspendue tant que
 le débiteur ne peut être poursuivi en Suisse ou que la créance fait l’objet d’une procédure de recours.
 3 L’interruption et la suspension ont effet à l’égard de toutes les personnes tenues au
+
 paiement.
-4 La créance fiscale se prescrit dans tous les cas par quinze ans à compter de la fin de
-l’année civile au cours de laquelle elle a pris naissance.
+4 La créance fiscale se prescrit dans tous les cas par quinze ans à compter de la fin
+de l’année civile au cours de laquelle elle a pris naissance.
 
 Art. 80
 
@@ -2587,8 +2660,25 @@ cinq ans à compter de la fin de l’année civile pendant laquelle il a pris na
 2 L’impôt perçu en trop n’est pas remboursé si l’assujetti visé aux art. 21 et 26 peut
 
 déduire l’impôt payé lors de l’importation au titre de l’impôt préalable, conformément à l’art. 38.
-3 La prescription est interrompue par tout exercice de ce droit envers l’Administration fédérale des douanes.
-4 La prescription est suspendue tant qu’est pendante une procédure de recours relative au droit que le requérant fait valoir.
+3 La
+
+prescription est interrompue par tout exercice de ce droit envers
+l’Administration fédérale des douanes.
+30
+
+40
+
+Nouvelle teneur selon le ch. I de l’O du 23 déc. 1999 sur le relèvement des taux de la taxe
+sur la valeur ajoutée en faveur du financement des grands projets ferroviaires, en vigueur
+depuis le 1er jan. 2001 (RO 2000 1134).
+
+641.20
+
+Loi sur la TVA
+
+4 La prescription est suspendue tant qu’est pendante une procédure de recours rela-
+
+tive au droit que le requérant fait valoir.
 5 Le droit au remboursement de l’impôt perçu en trop ou par erreur se prescrit dans
 
 tous les cas par quinze ans à compter de la fin de l’année civile pendant laquelle il a
@@ -2618,28 +2708,21 @@ de douane non remboursés.
 
 a.
 
-40
-
 si la réexportation a lieu dans les cinq ans à compter de la fin de l’année civile pendant laquelle l’impôt a été perçu, et que
-
-641.20
-
-Loi sur la TVA
 
 b.
 
-s’il est prouvé que le bien réexporté est identique au bien importé antérieurement.
+s’il est prouvé que le bien réexporté est identique au bien importé
+antérieurement.
 
-3 Dans certains cas, le remboursement
-
-peut dépendre d’une déclaration faite en
+3 Dans certains cas, le remboursement peut dépendre d’une déclaration faite en
 
 bonne et due forme à l’étranger.
 4 Les demandes de remboursement doivent être présentées lors du dédouanement à
+
 l’exportation. Les demandes de remboursement ultérieures peuvent être prises en
 considération si, dans les 60 jours qui suivent le dédouanement à l’exportation, elles
 sont présentées par écrit à la Direction de l’arrondissement des douanes où la réexportation a eu lieu.
-
 Art. 82
 
 Autorités
@@ -2650,22 +2733,29 @@ Celle-ci arrête les instructions et prend les décisions nécessaires.
 2 Les organes de l’Administration fédérale des douanes sont habilités à procéder à
 
 toutes les investigations nécessaires pour vérifier les éléments pertinents pour la
-taxation. Les art. 54, 55 et 57 à 61 sont applicables par analogie. Les investigations à
-mener auprès des contribuables peuvent, en accord avec l’Administration fédérale
+taxation. Les art. 54, 55 et 57 à 61 sont applicables par analogie. Les investigations
+à mener auprès des contribuables peuvent, en accord avec l’Administration fédérale
 des contributions, être confiées à cette dernière.
+
+41
+
+641.20
+
+Impôts
+
 Art. 83
 
 Report du paiement de l’impôt
 
 1 Les assujettis enregistrés auprès de l’Administration fédérale des contributions qui
 
-établissent leurs décomptes selon la méthode effective peuvent procéder au report du
-paiement de l’impôt pour autant qu’ils importent et exportent régulièrement des
+établissent leurs décomptes selon la méthode effective peuvent procéder au report
+du paiement de l’impôt pour autant qu’ils importent et exportent régulièrement des
 biens et qu’il en résulte régulièrement d’importants excédents d’impôt préalable.
 2 L’Administration fédérale des contributions peut autoriser les assujettis à livrer
+
 sans impôt à d’autres assujettis les biens importés selon la procédure de report qui
 sont façonnés ou transformés sur le territoire suisse.
-
 Art. 84
 
 Remise
@@ -2688,15 +2778,10 @@ ces faits aient été constatés officiellement par la douane ou dûment prouvé
 par une déclaration des Chemins de fer fédéraux ou d’une autorité fédérale,
 cantonale ou communale;
 
-41
-
-641.20
-
-Impôts
-
 c.
 
-si une demande de supplément d’impôt, eu égard à des circonstances particulières, devait entraîner une charge inéquitable pour l’assujetti;
+si une demande de supplément d’impôt, eu égard à des circonstances
+particulières, devait entraîner une charge inéquitable pour l’assujetti;
 
 d.
 
@@ -2723,9 +2808,16 @@ Soustraction de l’impôt
 1 Quiconque, intentionnellement, s’est procuré ou a procuré à un tiers un avantage
 
 fiscal illicite, notamment s’est soustrait à l’impôt ou a obtenu une exonération, une
+42
+
+641.20
+
+Loi sur la TVA
+
 bonification, une restitution ou un remboursement injustifiés d’impôts est puni
 d’une amende pouvant atteindre le quintuple de l’impôt soustrait ou de la valeur de
 l’avantage illicite.
+
 2 La tentative et la complicité sont punissables.
 3 Quiconque, par négligence, a obtenu, pour lui ou pour un tiers, un avantage fiscal
 
@@ -2738,9 +2830,6 @@ Mise en péril de l’impôt
 
 plus lourde, est puni d’une amende de 10 000 francs au plus, dans les cas graves ou
 en cas de récidive, d’une amende de 30 000 francs au plus, quiconque, intentionnellement ou par négligence:
-
-42
-
 a.
 
 ne s’est pas annoncé comme assujetti alors que la loi le prévoit;
@@ -2756,13 +2845,10 @@ n’a pas dûment tenu, établi, conservé ou produit les livres de comptes, pi�
 
 d.
 
-a, en déposant un décompte d’impôt, une demande d’exonération, de bonification, de remboursement ou de déduction d’impôt ou en tant que tiers astreint à fournir des renseignements, donné de fausses indications, dissimulé
-des faits importants ou présenté des pièces justificatives fausses à l’appui de
-tels faits;
-
-641.20
-
-Loi sur la TVA
+a, en déposant un décompte d’impôt, une demande d’exonération, de
+bonification, de remboursement ou de déduction d’impôt ou en tant que tiers
+astreint à fournir des renseignements, donné de fausses indications, dissimulé des faits importants ou présenté des pièces justificatives fausses à
+l’appui de tels faits;
 
 e.
 
@@ -2779,8 +2865,8 @@ a omis de déclarer ou a déclaré de façon inexacte des données et des biens
 déterminants pour la perception de l’impôt.
 
 2 Une amende plus élevée peut être prononcée jusqu’à concurrence de la valeur de
-l’impôt mis en péril ou de l’avantage illicite recherché.
 
+l’impôt mis en péril ou de l’avantage illicite recherché.
 Art. 87
 
 Infractions commises dans une entreprise
@@ -2790,6 +2876,17 @@ des personnes punissables en vertu de l’art. 6 DPA31 implique des mesures
 d’instruction hors de proportion avec la peine encourue, l’autorité peut renoncer à
 poursuivre ces personnes et condamner l’entreprise (art. 7 DPA) au paiement de
 l’amende.
+
+31
+
+RS 313.0
+
+43
+
+641.20
+
+Impôts
+
 Art. 88
 
 Relation avec la loi sur le droit pénal administratif
@@ -2799,9 +2896,11 @@ Relation avec la loi sur le droit pénal administratif
 
 sur le territoire suisse, à l’Administration fédérale des contributions, en matière
 d’impôt sur les importations, à l’Administration fédérale des douanes.
-3 Le partage des compétences mentionné à l’al. 2 s’applique également à la poursuite
-pour insoumission à une décision de l’autorité (art. 292 CP33).
+3 Le
 
+partage des compétences mentionné à l’al. 2 s’applique également à la
+poursuite pour insoumission à une décision de l’autorité (art. 292 du code pénal,
+CP33).
 Art. 89
 
 Concours de dispositions pénales
@@ -2810,24 +2909,9 @@ Concours de dispositions pénales
 
 même fait, de l’art. 85 de la présente loi.
 2 Si l’acte punissable constitue à la fois une soustraction ou une mise en péril de
+
 l’impôt sur l’importation et une infraction à d’autres dispositions fédérales réprimées par l’Administration fédérale des douanes, la peine applicable est celle qui
 sanctionne l’infraction la plus grave; elle peut être augmentée de manière adéquate.
-
-31
-32
-33
-34
-
-RS 313.0
-RS 313.0
-RS 311.0
-RS 313.0
-
-43
-
-641.20
-
-Impôts
 
 Titre 5
 Chapitre 1
@@ -2841,6 +2925,12 @@ Art. 90
 d’exécution; il doit préalablement consulter les milieux intéressés.
 2 Il peut en particulier:
 
+32
+33
+34
+
+44
+
 a.
 
 réglementer le dégrèvement de la TVA pour les missions diplomatiques, les
@@ -2853,6 +2943,14 @@ arrêter les conditions auxquelles l’impôt frappant les livraisons de biens o
 les prestations de services effectuées sur le territoire suisse pour des destinataires dont le domicile ou le siège social est à l’étranger peut leur être
 remboursé, pour autant que la réciprocité soit assurée par le pays de leur
 domicile ou de leur siège social;
+
+RS 313.0
+RS 311.0
+RS 313.0
+
+641.20
+
+Loi sur la TVA
 
 c.
 
@@ -2893,8 +2991,6 @@ régler les modalités du régime transitoire.
 
 3 Le Département fédéral des finances a la compétence:
 
-44
-
 a.
 
 d’autoriser, à certaines conditions, l’exonération fiscale de livraisons de
@@ -2903,10 +2999,6 @@ biens sur le territoire suisse en vue de l’exportation dans le trafic des voya
 b.
 
 de fixer le taux de l’intérêt moratoire et le taux de l’intérêt rémunératoire.
-
-641.20
-
-Loi sur la TVA
 
 Chapitre 2
 
@@ -2926,41 +3018,6 @@ La loi fédérale du 1er octobre 1925 sur les douanes36 est modifiée comme suit
 Art. 109, al. 1, let. c, ch. 5
 ...
 
-Chapitre 3
-
-Dispositions transitoires
-
-Art. 93
-
-Application de l’ancien droit
-
-1 Les dispositions abrogées ainsi que leurs dispositions d’exécution sont applicables,
-
-sous réserve de l’art. 94, à tous les faits et rapports juridiques ayant pris naissance au
-cours de leur durée de validité.
-2 L’al. 1 est également applicable lorsque la contre-prestation d’une livraison de
-biens ou d’une prestation de services effectuée avant l’entrée en vigueur de la présente loi n’est reçue qu’après cette date. La dette fiscale prend toutefois naissance à
-l’entrée en vigueur de la présente loi et est exigible 60 jours plus tard. Dès l’entrée
-en vigueur, les diminutions et remboursements ultérieurs de la contre-prestation
-doivent être pris en considération conformément à l’art. 44, al. 2.
-
-Art. 94
-
-Application du nouveau droit
-
-1 Le nouveau droit s’applique aux opérations effectuées dès l’entrée en vigueur de la
-
-présente loi ainsi qu’aux importations de biens qui ne seront dédouanés qu’à partir
-de l’entrée en vigueur de la présente loi.
-2 Pour déterminer si les conditions d’assujettissement en vertu de l’art. 21, al. 1, sont
-remplies à l’entrée en vigueur de la présente loi, le nouveau droit doit être appliqué
-aux opérations imposables en vertu de la présente loi et exécutées dans les douze
-mois qui précèdent.
-3 Les livraisons de biens et les prestations de services effectuées partiellement avant
-l’entrée en vigueur de la présente loi sont imposées conformément à l’ancien droit
-pour cette part. Pour la part effectuée après l’entrée en vigueur de la présente loi, le
-nouveau droit est applicable.
-
 35
 36
 
@@ -2973,6 +3030,41 @@ RS 631.0. La modification mentionnée ci-dessous est insérée dans ladite loi.
 
 Impôts
 
+Chapitre 3
+
+Dispositions transitoires
+
+Art. 93
+
+Application de l’ancien droit
+
+1 Les dispositions abrogées ainsi que leurs dispositions d’exécution sont applicables,
+
+sous réserve de l’art. 94, à tous les faits et rapports juridiques ayant pris naissance
+au cours de leur durée de validité.
+2 L’al. 1 est également applicable lorsque la contre-prestation d’une livraison de
+
+biens ou d’une prestation de services effectuée avant l’entrée en vigueur de la présente loi n’est reçue qu’après cette date. La dette fiscale prend toutefois naissance à
+l’entrée en vigueur de la présente loi et est exigible 60 jours plus tard. Dès l’entrée
+en vigueur, les diminutions et remboursements ultérieurs de la contre-prestation
+doivent être pris en considération conformément à l’art. 44, al. 2.
+Art. 94
+
+Application du nouveau droit
+
+1 Le nouveau droit s’applique aux opérations effectuées dès l’entrée en vigueur de la
+
+présente loi ainsi qu’aux importations de biens qui ne seront dédouanés qu’à partir
+de l’entrée en vigueur de la présente loi.
+2 Pour déterminer si les conditions d’assujettissement en vertu de l’art. 21, al. 1, sont
+
+remplies à l’entrée en vigueur de la présente loi, le nouveau droit doit être appliqué
+aux opérations imposables en vertu de la présente loi et exécutées dans les douze
+mois qui précèdent.
+3 Les livraisons de biens et les prestations de services effectuées partiellement avant
+l’entrée en vigueur de la présente loi sont imposées conformément à l’ancien droit
+pour cette part. Pour la part effectuée après l’entrée en vigueur de la présente loi, le
+nouveau droit est applicable.
 4 Les dispositions concernant le droit ultérieur au dégrèvement de l’impôt préalable
 
 en vertu de l’art. 42 sont également applicables lorsque, conformément à l’ancien
@@ -2985,8 +3077,9 @@ Modification des taux de l’impôt
 
 cables par analogie. Le Conseil fédéral modifie de manière appropriée les valeurs
 limites fixées à l’art. 59.
-2 Pour la déclaration des montants d’impôt aux anciens taux, des délais suffisamment longs, définis selon la nature des contrats de livraison de biens et de prestations de services, devront être accordés aux contribuables.
+2 Pour la déclaration des montants d’impôt aux anciens taux, des délais suffisam-
 
+ment longs, définis selon la nature des contrats de livraison de biens et de prestations de services, devront être accordés aux contribuables.
 Art. 96
 
 Délais
@@ -2994,6 +3087,12 @@ Délais
 A l’entrée en vigueur de la présente loi, les assujettis peuvent à nouveau faire usage
 des possibilités de choix prévues aux art. 26 et 59. Les délais s’y rapportant courent
 à nouveau à compter de l’entrée en vigueur de la présente loi.
+
+46
+
+641.20
+
+Loi sur la TVA
 
 Chapitre 4
 
@@ -3013,25 +3112,19 @@ Pour les entreprises de distribution d’eau, de gaz, d’électricité, les fou
 chauffage à distance ainsi que les exploitants d’installations d’épuration des eaux
 usées, le délai de facturation aux anciens taux est prolongé jusqu’au 30 juin 2001.
 2 Les nouveaux taux s’appliquent aux opérations et parts d’opérations effectuées à
-partir du 1er janvier 2001.
-3 L’importation de biens est soumise aux nouveaux taux si les biens ont été dédoua-
 
-nés à l’importation à partir du 1er janvier 2001.
+partir du 1er janvier 2001.
+3 L’importation de biens est soumise aux nouveaux taux si les biens ont été dédouanés à l’importation à partir du 1er janvier 2001.
+4 Si
+
+une opération pour laquelle la contre-prestation a été convenue avant le
+1er janvier 2001 est soumise à un taux majoré par la présente modification, le fournisseur de la prestation peut exiger de l’acquéreur, sauf convention contraire expresse, le paiement du supplément d’impôt qui en résulte.
 
 37
 38
 
-46
-
 ACF du 29 mars 2000 (RO 2000 1346).
 RO 2000 1134
-
-Loi sur la TVA
-
-641.20
-
-4 Si une opération pour laquelle la contre-prestation a été convenue avant le
-1er janvier 2001 est soumise à un taux majoré par la présente modification, le fournisseur de la prestation peut exiger de l’acquéreur, sauf convention contraire expresse, le paiement du supplément d’impôt qui en résulte.
 
 47
 
