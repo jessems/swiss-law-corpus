@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/808_808_808"
 title: "Ordonnance du 25 février 1998 sur le matériel de guerre (OMG)"
 short: "OMG"
 lang: "fr"
-version: "1999-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/808_808_808/19990101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-808_808_808-19990101-fr-pdf-a.pdf"
+version: "1999-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/808_808_808/19991001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-808_808_808-19991001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le matériel de guerre
 514.511
 
 (OMG)
-du 25 février 1998 (Etat le 10 novembre 1998)
+du 25 février 1998 (Etat le 5 octobre 1999)
 
 Le Conseil fédéral suisse,
 vu les articles 5, 3e alinéa, 15, 2e alinéa, 17, 3e alinéa, 20, 3e alinéa, 26, 29, 30, 31, 43
@@ -260,6 +260,7 @@ avoir consulté le Ministère public de la Confédération.
 déral des affaires étrangères (DFAE), sur les demandes d’autorisation concernant les
 marchés passés avec l’étranger (art. 22 LFMG) et la conclusion de contrats aux termes
 de l’article 20 LFMG.
+En outre, la décision de l’OFAEE se prend en accord avec:
 
 3
 4
@@ -270,12 +271,12 @@ de l’article 20 LFMG.
 
 4
 
-Nouvelle teneur selon l’art. 50 ch. 2 de l’O du 21 sept. 1998 sur les armes, en vigueur depuis
-le 1er janv. 1999 (RS 514.541).
+Nouvelle teneur selon l’art. 50 ch. 2 de l’O du 21 sept. 1998 sur les armes, en vigueur
+depuis le 1er janv. 1999 (RS 514.541).
 RS 941.41
 RS 941.411
 RS 514.541
-Introduit par l’art. 50 ch. 2 de l’O du 21 sept. 1998 sur les armes, en vigueur depuis le 1er
+Introduit par l’art. 50 ch. 2 de l’O du 21 sept. 1998 sur les armes, en vigueur depuis le 1 er
 janv. 1999 (RS 514.541).
 RS 748.111.1
 
@@ -283,7 +284,6 @@ Matériel de guerre - O
 
 514.511
 
-En outre, la décision de l’OFAEE se prend en accord avec:
 a.
 
 les services compétents du Département fédéral de la défense, de la protection
@@ -353,6 +353,7 @@ b.
 le double des factures adressées aux acheteurs et aux parties aux contrats; les
 reçus signés par les acheteurs de la marchandise dans les cas de paiement
 comptant;
+
 5
 
 514.511
@@ -492,8 +493,8 @@ les cantons peuvent autoriser l’acquisition d’armes à feu individuelles tir
 en rafales dans le cadre des législations fédérale et cantonales sur les armes.
 Ils surveillent les collections de ces armes;
 
-[RO 1973 114 256, 1978 199, 1987 791, 1992 2497, 1996 1035 ch. II, 1997 17 art. 38 ch.
-2; 941.411 art. 91]
+[RO 1973 114 256, 1978 199, 1980 536 art. 91, 1987 791, 1992 2497, 1996 1035 ch. II,
+1997 17 art. 38 ch. 2]
 
 7
 
@@ -537,7 +538,7 @@ Matériel de guerre - O
 Liste du matériel de guerre
 
 514.511
-Annexe 1
+Annexe 111
 (art. 2)
 
 Note:
@@ -577,7 +578,6 @@ Autres équipements (robots, etc.)
 Systèmes d’armes à énergie dirigée (p. ex. systèmes laser)
 Matériel cryogénique (à basse température) et supraconducteur
 Logiciels
-(Ne vise pas du matériel de guerre; ne figure que pour que la numérotation coïncide avec celle de la LM)
 
 KM 3
 KM 4
@@ -598,7 +598,10 @@ KM 18
 KM 19
 KM 20
 KM 21
-KM 22
+11
+
+Mise à jour selon le ch. I de l'O du 25 août 1999, en vigueur depuis le 1er oct. 1999 (RO
+1999 2454).
 
 9
 
@@ -610,13 +613,17 @@ Rubrique
 
 Désignation des biens
 
+KM 22
+
+(Ne vise pas du matériel de guerre; ne figure que pour que la numérotation coïncide avec celle de la LM)
+
 KM 1
 
 Armes individuelles à épauler et armes de poing de tout calibre,
 leurs accessoires et leurs composants spécialement conçus,
 à l’exception des armes suivantes:
-a. armes de chasse et armes de sport incontestablement reconnaissables qui, dans la même exécution, ne sont pas également des armes
-de combat;
+a. armes de chasse et armes de sport incontestablement reconnaissables ( p. ex. selon les normes ISSF) qui, dans la même exécution, ne
+sont pas également des armes de combat;
 b. armes à un coup et armes se chargeant par la bouche;
 c. armes de poing et fusils à répétition tirant des cartouches à percussion annulaire;
 d. armes anciennes, pour lesquelles des munitions utilisables ne sont
@@ -650,6 +657,16 @@ gaz et de produits pyrotechniques.
 Note:
 Le chiffre KM 2b ne vise pas les pistolets de signalisation.
 
+10
+
+Matériel de guerre - O
+
+514.511
+
+Rubrique
+
+Désignation des biens
+
 KM 3
 
 Munitions et leurs composants spécialement conçus, destinés aux
@@ -657,23 +674,7 @@ armes visées aux rubriques KM 1, KM 2 ou KM 12
 Notes:
 1.
 Les composants spécialement conçus comprennent:
-
-10
-
-Matériel de guerre - O
-
-Rubrique
-
-514.511
-
-Désignation des biens
-
 a.
-
-2.
-
-KM 4
-
 les pièces en métal ou en plastique comme les enclumes d’amorces, les
 godets pour balles, les maillons, les ceintures et les pièces métalliques
 pour munitions;
@@ -687,9 +688,12 @@ les étuis combustibles pour charges;
 e.
 les sous-munitions, y compris les petites bombes, les petites mines et
 les projectiles à guidage terminal.
+2.
 La rubrique KM 3 ne vise pas les munitions serties sans projectile (munition
 d’exercice, munition de signalisation) et les munitions inertes d’instruction
 à chambre de poudre percée.
+
+KM 4
 
 Bombes, torpilles, roquettes, missiles, et équipement et accessoires
 connexes, comme il suit, spécialement conçus pour l’engagement au
@@ -709,6 +713,14 @@ KM 5
 
 Matériel de conduite de tir, spécialement conçu pour l’engagement
 au combat, et ses composants et accessoires spécialement conçus
+a.
+b,
+
+viseurs d’armement, calculateurs de bombardement, appareils de pointage
+et systèmes destinés au contrôle des armements;
+systèmes d’acquisition, de désignation, de télémétrie ou de poursuite de
+cible; matériel de détection, de fusion de données (data fusion) et matériel
+d’intégration de capteurs (sensor integration equipment).
 Note:
 sont notamment visés les viseurs d’armement, calculateurs de bombardement, appareils de pointage et systèmes destinés au contrôle des armements.
 
@@ -717,19 +729,6 @@ KM 6
 Véhicules blindés et autres véhicules automobiles ainsi que leurs
 composants, spécialement conçus ou modifiés pour l’engagement au
 combat
-Note
-technique:
-Au sens de la rubrique KM 6, le terme ‹véhicule automobile› comprend les
-remorques.
-Notes:
-1. La rubrique KM 6 comprend:
-a.
-les véhicules blindés armés ou non, spécialement conçus ou modifiés pour l’engagement au combat;
-b.
-les autres véhicules de toute nature, spécialement conçus ou modifiés pour l’engagement d’armes (tels que les chars de combat,
-armés ou non, équipés de supports pour armes, d’équipements
-pour la pose de mines ou le lancement de munitions, visés au
-chiffre KM 4;
 
 11
 
@@ -740,15 +739,24 @@ Equipement
 
 Désignation des biens
 
+Note
+technique:
+Au sens de la rubrique KM 6, le terme ‹véhicule automobile› comprend les
+remorques.
+Notes:
+1. La rubrique KM 6 comprend:
+a.
+les véhicules blindés armés ou non, spécialement conçus ou modifiés pour l’engagement au combat (sont également inclus les
+chars de dépannage et de sauvetage);
+b.
+les autres véhicules de toute nature, spécialement conçus ou modifiés pour l’engagement d’armes (tels que les chars de combat,
+armés ou non, équipés de supports pour armes, d’équipements
+pour la pose de mines ou le lancement de munitions, visés au
+chiffre KM 4;
 c.
-2.
-
-3.
-
-KM 7
-
 les véhicules chenillés, spécialement conçus ou modifiés pour
 l’engagement au combat.
+2.
 La conception ou la modification d’un véhicule automobile pour l’engagement au combat peut impliquer une modification structurelle,
 électrique ou mécanique touchant au moins un composant militaire
 spécialement conçu. Ces composants sont entre autres les suivants:
@@ -760,7 +768,10 @@ c.
 la protection blindée des parties vitales, par exemple les réservoirs à carburant ou les cabines;
 d.
 les armatures spéciales pour les supports d’armes.
+3.
 La rubrique KM 6 ne vise pas les véhicules civils ou les fourgons blindés servant au transport de valeurs.
+
+KM 7
 
 Gaz lacrymogènes et autres substances irritantes destinés à la lutte
 anti-émeute:
@@ -794,12 +805,21 @@ j.
 iodacétone;
 2.
 Ne sont pas compris:
+
+12
+
+Matériel de guerre - O
+
+Rubrique
+
+514.511
+
+Désignation des biens
+
 les gaz lacrymogènes et autres substances irritantes destinés à l’autodéfense
 des particuliers.
 
 KM 8
-
-12
 
 Explosifs militaires et combustibles militaires, y compris les agents
 propulsifs:
@@ -810,18 +830,6 @@ suivants:
 (340 kilobars);
 2. explosifs organiques ayant des pressions de détonation égales
 ou supérieures à 25 GPa (250 kilobars) et demeurant stables
-
-Matériel de guerre - O
-
-Rubrique
-
-514.511
-
-Désignation des biens
-
-b.
-c.
-
 sur des périodes de 5 minutes ou plus à des températures égales
 ou supérieures à 250 C (523 K);
 3. propergols solides de classe UN 1.1 ayant une impulsion spécifique théorique (dans des conditions standard) de plus de 250
@@ -836,17 +844,26 @@ maintenir un taux de combustion en régime continu de plus de
 (68,9 bars) et de température 21 C (294 K); ou
 7. propergols double base à charge énergétique et élastomères
 (Nitramite E.R.) avec allongement à contrainte maximale supérieur à 5 pour cent à –40 C (233 K);
-Produits pyrotechniques militaires;
-Autres substances, comme il suit:
+b. Produits pyrotechniques militaires;
+c. Autres substances, comme il suit:
 1. combustibles pour aéronefs spécialement formulés à des fins
 militaires;
 2. matériel militaire comprenant des épaississants pour combustibles hydrocarbonés, spécialement formulés pour les lanceflammes ou les munitions incendiaires, notamment les stéarates ou palmates métalliques (également appelés Octol) (CAS
 637–12–7) et gélifiants M1, M2, M3;
 3. oxydants liquides, constitués de ou contenant de l’acide nitrique fumant inhibé (IRFNA) ou du difluorure d’oxygène.
-
 Note:
 Les combustibles d’aéronefs visés à la rubrique KM 8c1 sont les produits finis et
 non leurs composants.
+
+13
+
+514.511
+
+Equipement
+
+Rubrique
+
+Désignation des biens
 
 KM 9
 
@@ -857,21 +874,7 @@ ou non en vue de leur utilisation commerciale, quel que soit leur état
 d’entretien ou de fonctionnement, et qu’ils comportent ou non des
 systèmes de lancement d’armes ou un blindage; et leurs coques ou
 parties de coques;
-
-13
-
-514.511
-Rubrique
-
-Equipement
-
-Désignation des biens
-
-b.
-
-KM 10
-
-moteurs, comme il suit:
+b. moteurs, comme il suit:
 1. moteurs diesels spécialement conçus pour sous-marins, présentant les deux caractéristiques suivantes:
 a. une puissance de 1,12 MW (1500 CV) ou plus; et
 b. une vitesse de rotation égale ou supérieure à 700 tr/mn;
@@ -883,6 +886,8 @@ c. refroidis par liquide; et
 d. hermétiques;
 3. moteurs diesels amagnétiques de 37,3 kW (50 CV) ou plus,
 dont plus de 75 pour cent de la masse composante est amagnétique.
+
+KM 10
 
 Aéronefs, véhicules aériens non habités, moteurs et matériel d’aéronef, matériel connexe et composants, spécialement conçus ou modifiés pour l’engagement au combat, comme il suit:
 a. aéronefs de combat et leurs composants spécialement conçus;
@@ -905,7 +910,25 @@ ont été certifiés pour un usage civil par les services de l’aviation civile
 d’un Etat membre.
 2.
 La rubrique KM 10 c ne vise pas:
+
+14
+
+Matériel de guerre - O
+
+Rubrique
+
+514.511
+
+Désignation des biens
+
 a.
+
+3.
+
+4.
+
+KM 11
+
 les moteurs aéronautiques conçus ou modifiés pour l’engagement au
 combat et certifiés par les services de l’aviation civile d’un Etat
 membre en vue de l’emploi dans des avions civils, ou leurs composants
@@ -913,24 +936,10 @@ spécialement conçus;
 b.
 les moteurs à mouvement alternatif ou leurs composants spécialement
 conçus.
-3.
 Aux termes des rubriques KM 10 b et KM 10 c, portant sur les composants
 spécialement conçus pour des aéronefs ou moteurs aéronautiques non militaires modifiés pour le combat et le matériel connexe, seuls sont visés les
 composants militaires et le matériel connexe militaire nécessaires à la modification en vue de l’engagement au combat..
-4.
 La rubrique KM 10 d ne vise pas les drones d’exploration.
-
-14
-
-Matériel de guerre - O
-
-514.511
-
-Rubrique
-
-Désignation des biens
-
-KM 11
 
 Matériel électronique non visé par ailleurs dans cette liste spécialement conçu pour l’engagement au combat et ses composants
 spécialement conçus
@@ -977,28 +986,33 @@ La rubrique KM 12 vise les systèmes d’armes utilisant l’une des méthodes
 de propulsion suivantes:
 a.
 électromagnétique;
-b.
-électrothermique;
-c.
-par plasma;
-d.
-à gaz léger; ou
-e.
-chimique (uniquement lorsqu’elle est utilisée avec l’une des autres méthodes ci-dessus).
-3.
-La rubrique KM 12 ne vise pas la technologie afférente à l’induction magnétique pour la propulsion continue d’engins de transport civil.
-4.
-Pour les systèmes d’armes utilisant des munitions sous-calibrées ou faisant
-appel exclusivement à la propulsion chimique, et leurs munitions, voir les
-rubriques KM 1, KM 2, KM 3 et KM 4.
 
 15
 
 514.511
+Rubrique
+
+Equipement
+
+Désignation des biens
+
+b.
+c.
+d.
+e.
+3.
+4.
 
 KM 13
 
-Equipement
+électrothermique;
+par plasma;
+à gaz léger; ou
+chimique (uniquement lorsqu’elle est utilisée avec l’une des autres méthodes ci-dessus).
+La rubrique KM 12 ne vise pas la technologie afférente à l’induction magnétique pour la propulsion continue d’engins de transport civil.
+Pour les systèmes d’armes utilisant des munitions sous-calibrées ou faisant
+appel exclusivement à la propulsion chimique, et leurs munitions, voir les
+rubriques KM 1, KM 2, KM 3 et KM 4.
 
 Matériel et constructions blindés ou de protection et leurs composants, comme il suit:
 a. plaques de blindage, comme il suit:
@@ -1039,16 +1053,21 @@ c. matériel générateur d’énergie ou de propulsion nucléaire, y compris
 les réacteurs nucléaires, spécialement conçus pour l’engagement au
 combat et leurs composants spécialement conçus ou modifiés pour
 le combat.
-Note technique:
-Aux fins de la rubrique KM 17, le terme bibliothèque (base de données techniques
-paramétriques) signifie un ensemble d’informations techniques à caractère militaire, dont la consultation permet d’augmenter la performance du matériel ou des
-systèmes militaires.
 
 16
 
 Matériel de guerre - O
 
+Rubrique
+
 514.511
+
+Désignation des biens
+
+Note technique:
+Aux fins de la rubrique KM 17, le terme bibliothèque (base de données techniques
+paramétriques) signifie un ensemble d’informations techniques à caractère militaire, dont la consultation permet d’augmenter la performance du matériel ou des
+systèmes militaires.
 
 KM 18
 
@@ -1108,6 +1127,16 @@ matériel pour le contrôle et l’orientation d’un faisceau d’ions à haute
 k.
 feuillards qualifiés pour l’usage spatial pour la neutralisation de faisceaux d’isotopes d’hydrogène négatifs.
 
+17
+
+514.511
+
+Equipement
+
+Rubrique
+
+Désignation des biens
+
 KM 20
 
 Matériel cryogénique (à basse température) et supraconducteur
@@ -1116,12 +1145,6 @@ a. matériel spécialement conçu ou aménagé pour être installé à bord
 d’un véhicule automobile, d’un navire, d’un aéronef ou d’un engin
 spatial selon cette liste, pour l’engagement au combat, et capable de
 fonctionner en mouvement et de produire ou de maintenir des températures inférieures à -170 C (103 K);
-17
-
-514.511
-
-Equipement
-
 Note:
 La rubrique KM 20 a comprend les systèmes mobiles contenant ou utilisant
 des accessoires ou des composants fabriqués à partir de matériaux non métalliques ou non conducteurs de l’électricité, tels que les matières plastiques
@@ -1154,7 +1177,7 @@ coïncidence de la numérotation avec celle de la LM)
 
 Matériel de guerre - O
 
-Annexe 2
+Annexe 212
 (art. 6 et 7)
 
 Liste des pays pour lesquels, aux termes des articles 6 et 7 de
@@ -1171,8 +1194,10 @@ Etats-Unis
 Finlande
 France
 Grande-Bretagne
-
 Grèce
+
+12
+
 Hongrie
 Irlande
 Italie
@@ -1181,8 +1206,13 @@ Luxembourg
 Nouvelle-Zélande
 Norvège
 Pays-Bas
+Pologne
 Portugal
 Suède
+République tchèque
+
+Mise à jour selon le ch. I de l'O du 25 août 1999, en vigueur depuis le 1er oct. 1999 (RO
+1999 2454).
 
 19
 
