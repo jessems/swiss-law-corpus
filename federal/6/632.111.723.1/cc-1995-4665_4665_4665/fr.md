@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665"
 title: "Ordonnance du 26 octobre 1995 sur les taux des contributions à l'exportation de produits agricoles de base"
 lang: "fr"
-version: "2002-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665/20021001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4665_4665_4665-20021001-fr-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665/20030101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4665_4665_4665-20030101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ de produits agricoles de base
 
 632.111.723.1
 
-du 26 octobre 1995 (Etat le 24 septembre 2002)
+du 26 octobre 1995 (Etat le 12 novembre 2002)
 
 Le Département fédéral des finances,
 vu l’art. 3 de l’ordonnance du 18 octobre 19951
@@ -43,9 +43,9 @@ ex
 2010/2090
 3020
 
-22.10
-31.40b
-277.90b
+21.30
+31.60b
+279.90b
 
 ex
 
@@ -61,12 +61,12 @@ ex
 ex
 9110/9910
 
-383.50
-447.60
-465.70c
-762.40
-155.—
-161.20c
+376.90
+438.—
+440.30c
+777.60
+151.60
+152.40c
 
 ex 0405.1011/1019
 ex
@@ -74,9 +74,9 @@ ex
 ex
 9010/9090
 
-1101.50
-760.50
-800.40
+1096.10
+755.10
+793.80
 
 0408.1110/1190
 1910/1990
@@ -98,17 +98,17 @@ Fr.
 
 1101.0029
 
-95.40
+93.60
 
 1102.1029
 
-95.40
+93.60
 
 1103.1199
 1919
 
-95.40
-95.40
+93.60
+93.60
 
 ex 1104.1919
 ex
@@ -118,10 +118,10 @@ ex
 ex
 3089
 
-95.40
-95.40
-91.50e
-63.—f
+93.60
+93.60
+87.80e
+59.30f
 
 1701.1100
 1200
@@ -137,8 +137,8 @@ RO 1995 4665
 1
 RS 632.111.723
 2
-Nouvelle teneur selon le ch. I de l’O du DFF du 20 août 2002 (RO 2002 3002). Mise à
-jour selon le ch. I de l'O du DFF du 9 sept. 2002 (RO 2002 3004).
+Nouvelle teneur selon le ch. I de l’O du DFF du 25 oct. 2002, en vigueur depuis le
+1er janv. 2003 (RO 2002 3480).
 
 1
 
@@ -228,9 +228,9 @@ RS 632.10 annexe
 Pour fabriquer des glaces comestibles:
 Taux
 ex 0401.2010/2090
-7.50
+7.70
 ex 0401.3020
-57.90
+59.90
 L’intéressé renonce à son droit d’importer
 Fabrication de mayonnaise, sauces à salade ou produits similaires au sens
 1.05
