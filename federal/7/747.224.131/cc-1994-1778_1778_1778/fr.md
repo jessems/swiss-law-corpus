@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/1778_1778_1778"
 title: "Règlement de visite des bateaux du Rhin du 18 mai 1994"
 short: "RVBR"
 lang: "fr"
-version: "2001-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1778_1778_1778/20010401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1778_1778_1778-20010401-fr-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1778_1778_1778/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1778_1778_1778-20020101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ entré en vigueur le 1er janvier 1995
 N'étant pas publiés au RO, ce règlement et ses modifications ne figurent pas dans le
 présent recueil. Des tirés à part peuvent être obtenus auprès de l'Office central fédéral des
 imprimés et du matériel, 3000 Berne (voir RS 747.224.131.1 art. 1er et RO 1995 3938,
-1996 3435, 1997 676 922, 1998 1475, 2000 2213).
+1996 3435, 1997 676 922, 1998 1475, 2000 2211 2213).
 
 1
 
