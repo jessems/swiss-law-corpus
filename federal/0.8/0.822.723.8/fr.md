@@ -4,8 +4,8 @@ sr: "0.822.723.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/204"
 title: "Convention n<sup>o</sup> 138 du 26 juin 1973 concernant l'âge minimum d'admission à l'emploi"
 lang: "fr"
-version: "2000-08-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/204/20000817/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-204-20000817-fr-pdf-a.pdf"
+version: "2004-11-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/204/20041123/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-204-20041123-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,14 +20,14 @@ Approuvée par l’Assemblée fédérale le 18 mars 19991
 Instrument de ratification déposé par la Suisse le 17 août 19992
 Entrée en vigueur pour la Suisse le 17 août 20003
 
-(Etat le 29 mai 2001)
+(Etat le 12 avril 2005)
 
 La Conférence générale de l’Organisation internationale du Travail,
 convoquée à Genève par le Conseil d’administration du Bureau international du
 Travail, et s’y étant réunie le 6 juin 1973, en sa cinquante-huitième session;
 après avoir décidé d’adopter diverses propositions relatives à l’âge minimum
-d’admission à l’emploi, question qui constitue le quatrième point à l’ordre du jour
-de la session;
+d’admission à l’emploi, question qui constitue le quatrième point à l’ordre du jour de
+la session;
 notant les termes de la convention sur l’âge minimum (industrie)4, 1919, de la convention sur l’âge minimum (travail maritime), 1920, de la convention sur l’âge minimum (agriculture), 1921, de la convention sur l’âge minimum (soutiers et chauffeurs)5, 1921, de la convention sur l’âge minimum (travaux non industriels), 1932,
 de la convention (révisée) sur l’âge minimum (travail maritime)6, 1936, de la convention (révisée) de l’âge minimum (industrie), 1937, de la convention (révisée) sur
 l’âge minimum (travaux non industriels), 1937, de la convention sur l’âge minimum
@@ -36,8 +36,7 @@ l’âge minimum (travaux non industriels), 1937, de la convention sur l’âge 
 considérant que le moment est venu d’adopter un instrument général sur ce sujet, qui
 devrait graduellement remplacer les instruments existants applicables à des secteurs
 économiques limités, en vue de l’abolition totale du travail des enfants;
-après avoir décidé que cet instrument prendrait la forme d’une convention internationale,
-adopte, ce vingt-sixième jour de juin mil neuf cent soixante-treize, la convention ciaprès, qui sera dénommée Convention sur l’âge minimum, 1973:
+
 RO 2001 1427; FF 1999 475
 1
 RO 2001 1426
@@ -68,6 +67,8 @@ Conv. no 15 sur l’âge minimum (soutiers et chauffeurs) du 11 nov. 1921
 
 Protection des travailleurs
 
+après avoir décidé que cet instrument prendrait la forme d’une convention internationale,
+adopte, ce vingt-sixième jour de juin mil neuf cent soixante-treize, la convention ciaprès, qui sera dénommée Convention sur l’âge minimum, 1973:
 Art. 1
 Tout Membre pour lequel la présente Convention est en vigueur s’engage à poursuivre une politique nationale visant à assurer l’abolition effective du travail des enfants et à élever progressivement l’âge minimum d’admission à l’emploi ou au travail à un niveau permettant aux adolescents d’atteindre le plus complet développement physique et mental.
 Art. 2
@@ -98,11 +99,6 @@ Art. 3
 ou les conditions dans lesquelles il s’exerce, est susceptible de compromettre la
 santé, la sécurité ou la moralité des adolescents ne devra pas être inférieur à dix-huit
 ans.
-2. Les types d’emploi ou de travail visés au par. 1 ci-dessus seront déterminés par la
-législation nationale ou l’autorité compétente, après consultation des organisations
-d’employeurs et de travailleurs intéressées, s’il en existe.
-3. Nonobstant les dispositions du par. 1 ci-dessus, la législation nationale ou
-l’autorité compétente pourra, après consultation des organisations d’employeurs et
 8
 
 2
@@ -113,20 +109,23 @@ Age minimum d'admission à l'emploi - Convention no 138
 
 0.822.723.8
 
+2. Les types d’emploi ou de travail visés au par. 1 ci-dessus seront déterminés par la
+législation nationale ou l’autorité compétente, après consultation des organisations
+d’employeurs et de travailleurs intéressées, s’il en existe.
+3. Nonobstant les dispositions du par. 1 ci-dessus, la législation nationale ou
+l’autorité compétente pourra, après consultation des organisations d’employeurs et
 de travailleurs intéressées, s’il en existe, autoriser l’emploi ou le travail d’adolescents dès l’âge de seize ans à condition que leur santé, leur sécurité et leur moralité
 soient pleinement garanties et qu’ils aient reçu, dans la branche d’activité correspondante, une instruction spécifique et adéquate ou une formation professionnelle.
 Art. 4
 1. Pour autant que cela soit nécessaire et après avoir consulté les organisations
-d’employeurs et de travailleurs intéressées, s’il en existe, l’autorité compétente pourra ne pas appliquer la présente Convention à des catégories limitées d’emploi ou de
-travail lorsque l’application de la présente Convention à ces catégories soulèverait
-des difficultés d’exécution spéciales et importantes.
+d’employeurs et de travailleurs intéressées, s’il en existe, l’autorité compétente
+pourra ne pas appliquer la présente Convention à des catégories limitées d’emploi ou
+de travail lorsque l’application de la présente Convention à ces catégories soulèverait des difficultés d’exécution spéciales et importantes.
 2. Tout Membre qui ratifie la présente Convention devra, dans le premier rapport sur
 l’application de celle-ci qu’il est tenu de présenter au titre de l’art. 22 de la Constitution de l’Organisation internationale du Travail9, indiquer, avec motifs à l’appui,
 les catégories d’emploi qui auraient été l’objet d’une exclusion au titre du par. 1 du
 présent article, et exposer, dans ses rapports ultérieurs, l’état de sa législation et de
-sa pratique quant à ces catégories, en précisant dans quelle mesure il a été donné
-effet ou il est proposé de donner effet à la présente Convention à l’égard desdites
-catégories.
+sa pratique quant à ces catégories, en précisant dans quelle mesure il a été donné effet ou il est proposé de donner effet à la présente Convention à l’égard desdites catégories.
 3. Le présent article n’autorise pas à exclure du champ d’application de la présente
 Convention les emplois ou travaux visés à l’art. 3.
 Art. 5
@@ -142,17 +141,8 @@ les industries extractives; les industries manufacturières; le bâtiment et les
 publics; l’électricité, le gaz et l’eau; les services sanitaires; les transports, entrepôts
 et communications; les plantations et autres entreprises agricoles exploitées principalement à des fins commerciales, à l’exclusion des entreprises familiales ou de petites dimensions produisant pour le marché local et n’employant pas régulièrement
 des travailleurs salariés.
-4. Tout Membre ayant limité le champ d’application de la convention en vertu du
-présent article:
-a)
-
 9
-10
 
-devra indiquer, dans les rapports qu’il est tenu de présenter au titre de l’art.
-22 de la Constitution de l’Organisation internationale du Travail10, la situa-
-
-RS 0.820.1
 RS 0.820.1
 
 3
@@ -161,8 +151,14 @@ RS 0.820.1
 
 Protection des travailleurs
 
-tion générale de l’emploi ou du travail des adolescents et des enfants dans
+4. Tout Membre ayant limité le champ d’application de la convention en vertu du
+présent article:
+a)
+
+devra indiquer, dans les rapports qu’il est tenu de présenter au titre de l’art.
+22 de la Constitution de l’Organisation internationale du Travail10, la situation générale de l’emploi ou du travail des adolescents et des enfants dans
 les branches d’activité qui sont exclues du champ d’application de la présente Convention ainsi que tout progrès réalisé en vue d’une plus large application des dispositions de la convention;
+
 b)
 
 pourra, en tout temps, étendre le champ d’application de la convention par
@@ -202,19 +198,22 @@ l’instruction reçue.
 2. La législation nationale pourra aussi, sous réserve des conditions prévues aux al.
 a) et b) du par. 1 ci-dessus, autoriser l’emploi ou le travail des personnes d’au moins
 quinze ans qui n’ont pas encore terminé leur scolarité obligatoire.
-3. L’autorité compétente déterminera les activités dans lesquelles l’emploi ou le travail pourra être autorisé conformément au par. 1 et 2 du présent article et prescrira la
-durée, en heures, et les conditions de l’emploi ou du travail dont il s’agit.
-4. Nonobstant les dispositions des par. 1 et 2 du présent article, un Membre qui a
-fait usage des dispositions du par. 4 de l’art. 2 peut, tant qu’il s’en prévaut, substi-
+10
 
 4
+
+RS 0.820.1
 
 Age minimum d'admission à l'emploi - Convention no 138
 
 0.822.723.8
 
-tuer les âges de douze et quatorze ans aux âges de treize et quinze ans indiqués au
-par. 1 et l’âge de quatorze ans à l’âge de quinze ans indiqué au par. 2 du présent article.
+3. L’autorité compétente déterminera les activités dans lesquelles l’emploi ou le travail pourra être autorisé conformément au par. 1 et 2 du présent article et prescrira la
+durée, en heures, et les conditions de l’emploi ou du travail dont il s’agit.
+4. Nonobstant les dispositions des par. 1 et 2 du présent article, un Membre qui a fait
+usage des dispositions du par. 4 de l’art. 2 peut, tant qu’il s’en prévaut, substituer les
+âges de douze et quatorze ans aux âges de treize et quinze ans indiqués au par. 1 et
+l’âge de quatorze ans à l’âge de quinze ans indiqué au par. 2 du présent article.
 Art. 8
 1. Après consultation des organisations d’employeurs et de travailleurs intéressées,
 s’il en existe, l’autorité compétente pourra, en dérogation à l’interdiction d’emploi
@@ -240,14 +239,14 @@ convention (révisée) sur l’âge minimum (travaux non industriels), 1937, de 
 2. L’entrée en vigueur de la présente Convention ne ferme pas à une ratification ultérieure la convention (révisée) sur l’âge minimum (travail maritime), 1936, la convention (révisée) de l’âge minimum (industrie), 1937, la convention (révisée) sur
 l’âge minimum (travaux non industriels), 1937, la convention sur l’âge minimum
 (pêcheurs), 1959, et la convention sur l’âge minimum (travaux souterrains), 1965.
-3. La convention sur l’âge minimum (industrie), 1919, la convention sur l’âge minimum (travail maritime), 1920, la convention sur l’âge minimum (agriculture),
-1921, et la convention sur l’âge minimum (soutiers et chauffeurs), 1921, seront fermées à toute ratification ultérieure lorsque tous les Etats Membres parties à ces con5
+5
 
 0.822.723.8
 
 Protection des travailleurs
 
-ventions consentiront à cette fermeture, soit en ratifiant la présente Convention, soit
+3. La convention sur l’âge minimum (industrie), 1919, la convention sur l’âge minimum (travail maritime), 1920, la convention sur l’âge minimum (agriculture),
+1921, et la convention sur l’âge minimum (soutiers et chauffeurs), 1921, seront fermées à toute ratification ultérieure lorsque tous les Etats Membres parties à ces conventions consentiront à cette fermeture, soit en ratifiant la présente Convention, soit
 par une déclaration communiquée au Directeur général du Bureau international du
 Travail.
 4. Dès l’entrée en vigueur de la présente Convention:
@@ -298,9 +297,10 @@ f)
 le fait qu’un Membre partie à la convention sur l’âge minimum (travaux
 souterrains), 1965, accepte les obligations de la présente Convention et, soit
 fixe, conformément à l’art. 2 de la présente Convention, un âge minimum au
-moins égal à celui qu’il avait spécifié en exécution de la convention de
-1965, soit précise qu’un tel âge s’applique, conformément à l’art. 3 de la
-présente Convention, aux travaux souterrains, entraîne de plein droit la dénonciation immédiate de la convention sur l’âge minimum (travaux souterrains), 1965.
+moins égal à celui qu’il avait spécifié en exécution de la convention de 1965,
+soit précise qu’un tel âge s’applique, conformément à l’art. 3 de la présente
+Convention, aux travaux souterrains, entraîne de plein droit la dénonciation
+immédiate de la convention sur l’âge minimum (travaux souterrains), 1965.
 
 Age minimum d'admission à l'emploi - Convention no 138
 
@@ -309,8 +309,8 @@ Age minimum d'admission à l'emploi - Convention no 138
 5. Dès l’entrée en vigueur de la présente Convention:
 a)
 
-l’acceptation des obligations de la présente Convention entraîne la dénonciation de la convention sur l’âge minimum (industrie), 1919, en application
-de son art. 12;
+l’acceptation des obligations de la présente Convention entraîne la dénonciation de la convention sur l’âge minimum (industrie), 1919, en application de
+son art. 12;
 
 b)
 
@@ -356,8 +356,7 @@ Membres de l’Organisation sur la date à laquelle la présente Convention entr
 vigueur.
 Art. 15
 Le Directeur général du Bureau international du Travail communiquera au Secrétaire général des Nations Unies, aux fins d’enregistrement, conformément à l’art.
-102 de la Charte des Nations Unies, des renseignements complets au sujet de toutes
-ratifications et de tous actes de dénonciation qu’il aura enregistrés conformément
+102 de la Charte des Nations Unies11, des renseignements complets au sujet de toutes ratifications et de tous actes de dénonciation qu’il aura enregistrés conformément
 aux articles précédents.
 Art. 16
 Chaque fois qu’il le jugera nécessaire, le Conseil d’administration du Bureau international du Travail présentera à la Conférence générale un rapport sur l’application
@@ -384,92 +383,108 @@ Les versions française et anglaise du texte de la présente Convention font ég
 foi.
 (Suivent les signatures)
 
-Champ d’application de la convention le 1er avril 2001
+11
 
 8
 
+RS 0.120
+
 Age minimum d'admission à l'emploi - Convention no 138
 
+0.822.723.8
+
+Champ d’application le 23 novembre 2004
 Etats parties
 
 Ratification
-Succession (S)
+Déclaration de
+succession (S)
 
-Afrique du Sud1
-Albanie2
-Algérie2
-Allemagne1
-Antigua et Barbuda2
-Argentine3
-Azerbaïdjan2
-Barbade1
-Bélarus2
-Belgique1
-Belize3
-Bolivie3
-Bosnie et Herzégovine1
-Botswana3
-Bulgarie2
-Burkina Faso1
-Cambodge3
-Chili1
-Chine2
-Hong Kong1 4 *
-Macao2 5
-Chypre1
-Congo3
-Corée (Sud)1
-Costa Rica1
-Croatie1
-Cuba1
-Danemark1 6
-Dominique1
-Egypte3
-El Salvador3
-Emirats arabes unis1
-Erythrée3
-Espagne1
-Ethiopie3
-Finlande1
+Afrique du Suda
+Albanieb
+Algérieb
+Allemagnea
+Angolac
+Antigua-et-Barbudab
+Argentinec
+Autrichea
+Azerbaïdjanb
+Bahamasc
+Barbadea
+Bélarusb
+Belgiquea
+Belizec
+Béninc
+Boliviec
+Bosnie et Herzégovinea
+Botswanac
+Brésilb
+Bulgarieb
+Burkina Fasoa
+Burundic
+Cambodgec
+Camerounc
+Chilia
+Chine* b
+Hong Kong* a d
+Macaob e
+Chyprea
+Colombiec
+Comoresa
+Congo (Brazzaville)c
+Congo (Kinshasa)c
+Corée (Sud)a
+Costa Ricaa
+Côte d’Ivoirec
+Croatiea
+Cubaa
+Danemarka f
+Dominiquea
+Egyptec
+El Salvadorc
 
 30 mars
 16 février
 30 avril
 8 avril
+13 juin
 17 mars
 11 novembre
+18 septembre
 19 mai
+31 octobre
 4 janvier
 3 mai
 19 avril
 6 mars
 11 juin
+11 juin
 2 juin
 5 juin
+28 juin
 23 avril
 11 février
+19 juillet
 23 août
+13 août
 1er février
 28 avril
 28 avril
 6 octobre
 2 octobre
+2 février
+17 mars
 26 novembre
+20 juin
 28 janvier
 11 juin
+7 février
 8 octobre
 7 mars
 13 novembre
 27 septembre
 9 juin
 23 janvier
-2 octobre
-22 février
-16 mai
-27 mai
-13 janvier
-
-0.822.723.8
 
 Entrée en vigueur
 
@@ -477,138 +492,130 @@ Entrée en vigueur
 1998
 1984
 1976
+2001
 1983
 1996
+2000
 1992
+2001
 2000
 1979
 1988
 2000
+2001
 1997
 1993
 1997
+2001
 1980
 1999
+2000
 1999
+2001
 1999
 1999
 1999
 2000
 1997
+2001
+2004
 1999
+2001
 1999
 1976
+2003
 1991 S
 1975
 1997
 1983
 1999
 1996
-1998
-2000
-1977
-1999
-1976
 
 30 mars
 16 février
 30 avril
 8 avril
+13 juin
 17 mars
 11 novembre
+18 septembre
 19 mai
+31 octobre
 4 janvier
 3 mai
 19 avril
 6 mars
 11 juin
+11 juin
 2 juin
 5 juin
+28 juin
 23 avril
 11 février
+19 juillet
 23 août
+13 août
 1er février
 28 avril
 28 avril
 6 octobre
 2 octobre
+2 février
+17 mars
 26 novembre
+20 juin
 28 janvier
 11 juin
+7 février
 8 octobre
-19 juin
+7 mars
 13 novembre
 27 septembre
 9 juin
 23 janvier
-2 octobre
-22 février
-16 mai
-27 mai
-13 janvier
 
 2001
 1999
 1985
 1977
+2002
 1984
 1997
+2001
 1993
+2002
 2001
 1980
 1989
 2001
+2002
 1998
 1994
 1998
+2002
 1981
 2000
+2001
 2000
+2002
 2000
 2000
 2000
 2000
 1998
+2002
+2005
 2000
+2002
 2000
 1977
+2004
 1991
 1976
 1998
 1984
 2000
 1997
-1999
-2001
-1978
-2000
-1977
-
-1
-2
-3
-4
-5
-6
-
-L’âge minimum spécifié en application de l’art. 2, al. 1, est de 15 ans.
-L’âge minimum spécifié en application de l’art. 2, al. 1, est de 16 ans.
-L’âge minimum spécifié en application de l’art. 2, al. 1, est de 14 ans.
-Applicable avec modification.
-Applicable sans modification.
-Non applicable aux îles Féroé et à Groenland.
-* Réserves et déclaration, voir ci-après.
-
-France1
-
-13 juillet
-
-1990
-
-13 juillet
-
-1991
-
 9
 
 0.822.723.8
@@ -618,50 +625,69 @@ Protection des travailleurs
 Etats parties
 
 Ratification
-Succession (S)
+Déclaration de
+succession (S)
 
-Géorgie2
-Grèce2
-Guatemala3
-Guinée équatoriale3
-Guyane2
-Honduras3
-Hongrie1
-Indonésie2
-Iraq2
-Irlande1
-Islande2
-Israël2
-Italie2
-Jordanie1
-Kenya1
-Kirghizistan1
-Koweït2
-Libye2
-Lituanie1
-Luxembourg2
-Macédoine2
-Malaisie2
-Malawi3
-Malte1
-Maroc2
-Maurice2
-Moldova1
-Népal3
-Nicaragua3
-Niger3
-Norvège2
-Pays-Bas2
-Aruba3 4
-Philippines2
-Pologne2
-Portugal1
-République dominicaine3 *
+Emirats arabes unisa
+Equateurc
+Erythréec
+Espagnea
+Ethiopiec
+Fidjia
+Finlandea
+Franceb
+Gambiec
+Géorgieb
+Grèceb
+Grenadeb
+Guatemalac
+Guinée équatorialec
+Guinéeb
+Guyanab
+Hondurasc
+Hongrieb
+Indonésiea
+Iraqa
+Irlandeb
+Islandea
+Israëla
+Italiea
+Jamaïquea
+Japona
+Jordanieb
+Kazakhstanc
+Kenyab
+Kirghizistanb
+Koweïta
+Lesothoa
+Libanc
+Libyea
+Lituanieb
+Luxembourga
+Macédoinea
+Madagascara
+Malaisiea
+Malawic
+Malia
+Malteb
+Maroca
+Mauricea
 
+2 octobre
+19 septembre
+22 février
+16 mai
+27 mai
+3 janvier
+13 janvier
+13 juillet
+4 septembre
 23 septembre
 14 mars
+14 mai
 27 avril
 12 juin
+6 juin
 15 avril
 9 juin
 28 mai
@@ -671,37 +697,46 @@ République dominicaine3 *
 6 décembre
 21 juin
 28 juillet
+13 octobre
+5 juin
 23 mars
+18 mai
 9 avril
 31 mars
 15 novembre
+14 juin
+10 juin
 19 juin
 22 juin
 24 mars
 17 novembre
+31 mai
 9 septembre
 19 novembre
+11 mars
 9 juin
 6 janvier
 30 juillet
-21 septembre
-30 mai
-2 novembre
-4 décembre
-8 juillet
-14 septembre
-24 mars
-4 juin
-22 mars
-20 mai
-15 juin
+
+10
 
 Entrée en vigueur
 
+1998
+2000
+2000
+1977
+1999
+2002
+1976
+1990
+2000
 1996
 1986
+2003
 1990
 1985
+2003
 1998
 1980
 1998
@@ -711,35 +746,42 @@ Entrée en vigueur
 1999
 1979
 1981
+2003
+2000
 1998
+2001
 1979
 1992
 1999
+2001
+2003
 1975
 1998
 1977
 1991 S
+2000
 1997
 1999
+2002
 1988
 2000
 1990
-1999
-1997
-1981
-1978
-1980
-1976
-1987
-1998
-1978
-1998
-1999
 
+2 octobre
+19 septembre
+22 février
+16 mai
+27 mai
+3 janvier
+13 janvier
+13 juillet
+4 septembre
 23 septembre
 14 mars
+14 mai
 27 avril
 12 juin
+6 juin
 15 avril
 9 juin
 28 mai
@@ -749,35 +791,42 @@ Entrée en vigueur
 6 décembre
 21 juin
 28 juillet
+13 octobre
+5 juin
 23 mars
+18 mai
 9 avril
 31 mars
 15 novembre
+14 juin
+10 juin
 19 juin
 22 juin
 24 mars
 17 novembre
+31 mai
 9 septembre
 19 novembre
+11 mars
 9 juin
 6 janvier
 30 juillet
-21 septembre
-30 mai
-2 novembre
-4 décembre
-8 juillet
-14 septembre
-28 mars
-4 juin
-22 mars
-20 mai
-15 juin
 
+1999
+2001
+2001
+1978
+2000
+2004
+1977
+1991
+2001
 1997
 1987
+2004
 1991
 1986
+2004
 1999
 1981
 1999
@@ -787,207 +836,340 @@ Entrée en vigueur
 2000
 1980
 1982
+2004
+2001
 1999
+2002
 1980
 1993
 2000
+2002
+2004
 1976
 1999
 1978
 1991
+2001
 1998
 2000
+2003
 1989
 2001
 1991
-2000
-1998
-1982
-1979
-1981
-1977
-1987
-1999
-1979
-1999
-2000
-
-1
-2
-3
-4
-
-L’âge minimum spécifié en application de l’art. 2, al. 1, est de 16 ans.
-L’âge minimum spécifié en application de l’art. 2, al. 1, est de 15 ans.
-L’âge minimum spécifié en application de l’art. 2, al. 1, est de 14 ans.
-Non applicable aux îles Féroé et à Groenland.
-* Réserves et déclaration, voir ci-après.
-
-Roumanie1
-10
-
-19 novembre
-
-1975
-
-19 novembre
-
-1976
 
 Age minimum d'admission à l'emploi - Convention no 138
 
 Etats parties
 
 Ratification
-Succession (S)
+Déclaration de
+succession (S)
 
-Russie1
-Rwanda2
-Saint-Marin1
-Sénégal3
-Seychelles3
-Slovaquie3
-Slovénie3
-Sri Lanka2
-Suède3
-Suisse3 *
-Tadjikistan1
-Tanzanie2
-Togo2
-Tunisie1
-Turquie3
-Ukraine1
-Uruguay3
-Venezuela2
-Yougoslavie3
-Zambie3
+Mauritaniec
+Moldovab
+Mongoliea
+Mozambiquea
+Namibiec
+Népalc
+Nicaraguac
+Nigerc
+Nigériaa
+Norvègea
+Ougandac
+Panama* c
+Papouasie-Nouvelle-Guinéeb
+Paraguayc
+Pays-Bas* a
+Arubac
+Pérouc
+Philippinesa
+Polognea
+Portugal* b
+République centrafricainec
+République dominicaine* c
+Roumanieb
+Royaume-Uni* b
+Russieb
+Rwandac
+Saint-Marinb
+Sénégal* c
+Serbie-et-Monténégroa
+Seychellesa
+Slovaquieb
+Slovéniea
+Soudanc
+Sri-Lankac
+Suèdea
+Suisse* a
+Swazilanda
+Syriea
+Tadjikistanb
+Tanzaniec
+Thaïlande* a
+Togoc
+Tunisieb
+Turquiea
 
+3 décembre
+21 septembre
+16 décembre
+16 juin
+15 novembre
+30 mai
+2 novembre
+4 décembre
+2 octobre
+8 juillet
+25 mars
+31 octobre
+2 juin
+3 mars
+14 septembre
+24 mars
+13 novembre
+4 juin
+22 mars
+20 mai
+28 juin
+15 juin
+19 novembre
+7 juin
 3 mai
 15 avril
 1er février
 15 décembre
+24 novembre
 7 mars
 29 septembre
 29 mai
+7 mars
 11 février
 23 avril
 17 août
+23 octobre
+18 septembre
 26 novembre
 16 décembre
+11 mai
 16 mars
 19 octobre
 30 octobre
-3 mai
-2 juin
-15 juillet
-6 décembre
-9 février
 
 0.822.723.8
 
 Entrée en vigueur
 
+2001
+1999
+2002
+2003
+2000
+1997
+1981
+1978
+2002
+1980
+2003
+2000
+2000
+2004
+1976
+1987
+2002
+1998
+1978
+1998
+2000
+1999
+1975
+2000
 1979
 1981
 1995
 1999
+2000 S
 2000
 1997
-1992
+1992 S
+2003
 2000
 1990
 1999
+2002
+2001
 1993
 1998
+2004
 1984
 1995
 1998
-1979
-1977
-1987
-1983
-1976
 
+3 décembre
+21 septembre
+16 décembre
+16 juin
+15 novembre
+30 mai
+2 novembre
+4 décembre
+2 octobre
+8 juillet
+25 mars
+31 octobre
+2 juin
+3 mars
+14 septembre
+24 mars
+13 novembre
+4 juin
+22 mars
+20 mai
+28 juin
+15 juin
+19 novembre
+7 juin
 3 mai
 15 avril
 1er février
 15 décembre
+6 décembre
 7 mars
 29 septembre
 29 mai
+7 mars
 11 février
 23 avril
 17 août
+23 octobre
+18 septembre
 26 novembre
 16 décembre
+11 mai
 16 mars
 19 octobre
 30 octobre
-3 mai
-2 juin
-15 juillet
-6 décembre
-9 février
 
+2002
+2000
+2003
+2004
+2001
+1998
+1982
+1979
+2003
+1981
+2004
+2001
+2001
+2005
+1977
+1987
+2003
+1999
+1979
+1999
+2001
+2000
+1976
+2001
 1980
 1982
 1996
 2000
+1984
 2001
 1998
 1993
+2004
 2001
 1991
 2000
+2003
+2002
 1994
 1999
+2005
 1985
 1996
 1999
-1980
-1978
-1988
-1984
-1977
-
-1
-2
-3
-
-L’âge minimum spécifié en application de l’art. 2, al. 1, est de 16 ans.
-L’âge minimum spécifié en application de l’art. 2, al. 1, est de 14 ans.
-L’âge minimum spécifié en application de l’art. 2, al. 1, est de 15 ans.
-* Réserves et déclaration, voir ci-après.
-
 11
 
 0.822.723.8
 
 Protection des travailleurs
 
+Etats parties
+
+Ratification
+Déclaration de
+succession (S)
+
+Ukraineb
+Uruguaya
+Venezuelac
+Vietnama
+Yémenc
+Zambiea
+Zimbabwe
+
+3 mai
+2 juin
+15 juillet
+24 juin
+15 juin
+9 février
+6 juin
+
+*
+
+a
+b
+c
+d
+e
+f
+
+Entrée en vigueur
+
+1979
+1977
+1987
+2003
+2000
+1976
+2000
+
+3 mai
+2 juin
+15 juillet
+24 juin
+15 juin
+9 février
+6 juin
+
+1980
+1978
+1988
+2004
+2001
+1977
+2001
+
+Réserves et déclarations.
+Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
+RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet
+de l’Organisation internationale du travail:
+http://www.ilo.org/ilolex/french/convdisp1.htm ou obtenus à la Direction du droit
+international public (DDIP), Section des traités internationaux, 3003 Berne.
+L’âge minimum spécifié en application de l’art. 2, al. 1, est de 15 ans.
+L’âge minimum spécifié en application de l’art. 2, al. 1, est de 16 ans.
+L’âge minimum spécifié en application de l’art. 2, al. 1, est de 14 ans.
+Applicable avec modification.
+Applicable sans modification.
+Non applicable aux îles Féroé et à Groenland.
+
 Réserves et déclarations
-Chine: Hong Kong
-Les modifications au titre de l’art. 3 de la convention sont les suivantes:
-1)
-
-Avec l’autorisation écrite du Commissaire au travail, les personnes ayant
-atteint l’âge de 15 ans, bien qu’âgées de moins de 16 ans, pourront exercer
-un métier dangereux, tel que défini par l’Ordonnance sur les fabriques et les
-entreprises industrielles, et pourront actionner les machines à travailler le
-bois.
-
-2)
-
-Avec l’autorisation écrite de la Commission des licences, les personnes
-ayant atteint l’âge de 15 ans, bien qu’âgées de moins de 16 ans, pourront
-être employées par, ou dans, les établissements dotés d’une licence de vente
-d’alcool pour consommation sur place entre 6 heures et 22 heures.
-
-République dominicaine
-Le champ d’application de la convention est limité à l’industrie ou aux activités
-économiques énumérées à l’art. 5, par. 3. L’emploi de personnes âgées de 12 à 14
-ans pour des travaux légers est autorisé dans les conditions prévues par l’art. 7,
-par. 4.
 Suisse
 L’âge minimum applicable aux travaux souterrains en vertu de l’art. 3 de la convention est de 19 ans révolus et de 20 ans révolus pour les apprentis.
 
