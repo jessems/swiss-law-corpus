@@ -1,0 +1,136 @@
+---
+jurisdiction: "CH"
+sr: "513.111"
+eli: "https://fedlex.data.admin.ch/eli/cc/2003/686"
+title: "Ordonnance du DDPS du 28 novembre 2003 sur l'organisation de l'armée (OOA-DDPS)"
+short: "OOA-DDPS"
+lang: "fr"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/686/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-686-20040101-fr-pdf-a.pdf"
+format: "pdf"
+---
+
+Ordonnance du DDPS
+sur l’organisation de l’armée
+
+513.111
+
+(OOA-DDPS)
+du 28 novembre 2003 (Etat le 22 décembre 2003)
+
+Le Département fédéral de la défense, de la protection de la population et
+des sports,
+vu l’art. 9, al. 2, de l’ordonnance de l’Assemblée fédérale du 4 octobre 2002
+sur l’organisation de l’armée (OOrgA)1,
+vu les art. 2, al. 2 et 3, 4, al. 4, et 7 de l’ordonnance du 26 novembre 2003
+sur l’organisation de l’armée (OOA)2,
+arrête:
+Art. 1
+
+Articulation des corps de troupes et des formations
+
+1 L’articulation et la réserve de la disponibilité des corps de troupe et des formations
+
+sont fixées dans l’appendice 1.
+2 L’articulation comprend notamment:
+
+a.
+
+la désignation et le numéro de la formation;
+
+b.
+
+le type de formation;
+
+c.
+
+les indications concernant le pourcentage de la réserve de la disponibilité par
+formation;
+
+d.
+
+la subordination;
+
+e.
+
+le canton qui assume les tâches cantonales particulières;
+
+f.
+
+la région d’où, dans la mesure du possible, doivent provenir les militaires.
+
+Art. 2
+
+Tableaux d’effectif réglementaire
+
+Les tableaux d’effectif réglementaire sont fixés dans l’appendice 2.
+Art. 3
+
+Subordinations particulières
+
+Les subordinations particulières des corps de troupe et des formations dans les
+domaines de l’instruction et des affaires personnelles sont fixées dans l’appendice 3.
+Art. 4
+
+Exécution
+
+Le chef de l’armée est chargé de l’exécution de la présente ordonnance.
+
+RO 2003 4737
+1
+RS 513.1
+2
+RS 513.11
+
+1
+
+513.111
+Art. 5
+
+Organisation de l'armée
+
+Abrogation du droit en vigueur
+
+Sont abrogées:
+a.
+
+l’ordonnance du DDPS du 19 décembre 1994 sur l’organisation de l’armée3;
+
+b.
+
+l’ordonnance du DDPS du 9 décembre 1994 concernant l’état-major de
+l’armée4.
+
+Art. 6
+
+Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 1er janvier 2004.
+
+3
+4
+
+2
+
+[RO 1995 727, 1996 248, 1997 150 719 2830, 1999 886, 2000 92 2861, 2001 3334,
+2002 892 art. 24 al. 2 ch. 2]
+Non publiée au RO.
+
+513.111
+
+Ordonnance du DDPS
+
+Appendices5
+(art. 1, al. 2, 2 et 3)
+
+5
+
+Les appendices 1 à 3 et leurs modifications ne sont pas publiés dans le RO.
+
+3
+
+513.111
+
+4
+
+Organisation de l'armée
