@@ -4,8 +4,8 @@ sr: "946.206"
 eli: "https://fedlex.data.admin.ch/eli/cc/1990/1316_1316_1316"
 title: "Verordnung vom 7. August 1990 über Wirtschaftsmassnahmen gegenüber der Republik Irak"
 lang: "de"
-version: "2002-07-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1316_1316_1316/20020704/de/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1316_1316_1316-20020704-de-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1316_1316_1316/20030101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1316_1316_1316-20030101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,13 +15,14 @@ der Republik Irak1
 
 946.206
 
-vom 7. August 1990 (Stand am 30. Juli 2002)
+vom 7. August 1990 (Stand am 10. Dezember 2002)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 102 Ziffern 8 und 9 der Bundesverfassung2,
+gestützt auf Artikel 2 des Bundesgesetzes vom 22. März 20022 über
+die Durchsetzung von internationalen Sanktionen (Embargogesetz, EmbG),3
 verordnet:
 
-Art. 13
+Art. 14
 
 Handelsverbot
 
@@ -48,13 +49,13 @@ Frachtraum zu diesem Zweck (Charter), durch Strassen-, See- und Lufttransportunt
 3
 
 Luftfahrzeugen im Verkehr von und nach der Republik Irak ist die Benutzung des
-schweizerischen Luftraums untersagt.4
+schweizerischen Luftraums untersagt.5
 
 4
 
 Das Bundesamt für Zivilluftfahrt kann, mit dem Einverständnis der zuständigen
 Stellen im Departement für auswärtige Angelegenheiten, Ausnahmen gewähren aus
-humanitären Gründen oder zum Schutz allgemeiner Interessen.5
+humanitären Gründen oder zum Schutz allgemeiner Interessen.6
 
 Art. 2
 
@@ -62,23 +63,25 @@ Zahlungsverkehr, Kredite
 
 1 Zahlungen und Darlehen an irakische natürliche oder juristische Personen privaten
 
-und öffentlichen Rechts im Zusammenhang mit Geschäften nach Artikel 1 sind untersagt.6
+und öffentlichen Rechts im Zusammenhang mit Geschäften nach Artikel 1 sind untersagt.7
 
 AS 1990 1316
 1
 Fassung gemäss Ziff. I der V vom 11. März 1991 (AS 1991 784).
 2
-[BS 1 3]. Den genannten Bestimmungen entsprechen heute die Art. 184-186 der BV vom
-18. April 1999 (SR 101).
+SR 946.231
 3
-Fassung gemäss Ziff. I der V vom 11. März 1991 (AS 1991 784).
+Fassung gemäss Ziff. I der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3959).
 4
-Eingefügt durch Ziff. I der V vom 27. April 1998, in Kraft seit 1. Juni 1998 (AS 1998
-1487).
+Fassung gemäss Ziff. I der V vom 11. März 1991 (AS 1991 784).
 5
-Eingefügt durch Ziff. I der V vom 27. April 1998, in Kraft seit 1. Juni 1998 (AS 1998
-1487).
+Eingefügt durch Ziff. I der V vom 27. April 1998, in Kraft seit 1. Juni 1998
+(AS 1998 1487).
 6
+Eingefügt durch Ziff. I der V vom 27. April 1998, in Kraft seit 1. Juni 1998
+(AS 1998 1487).
+7
 Fassung gemäss Ziff. I der V vom 11. März 1991 (AS 1991 784).
 
 1
@@ -89,10 +92,10 @@ Aussenhandel
 
 2 Untersagt sind ferner sämtliche übrigen Finanztransaktionen an die irakische
 Regierung oder an gewerbliche, industrielle oder öffentliche Unternehmen oder an
-Privatpersonen in der Republik Irak.7
-3 ...8
+Privatpersonen in der Republik Irak.8
+3 ...9
 
-Art. 39
+Art. 310
 
 Garantien
 
@@ -105,22 +108,21 @@ Art. 4
 
 Ausnahmen
 
-1 Von den Verboten nach den Artikeln 1 und 2 können ausgenommen werden:10
+1 Von den Verboten nach den Artikeln 1 und 2 können ausgenommen werden:11
 
-a.11 die Aus- und Durchfuhr von Medikamenten und, in Ausnahmesituationen,
+a.12 die Aus- und Durchfuhr von Medikamenten und, in Ausnahmesituationen,
 von Lebensmitteln zu humanitären Zwecken;
-b.12 die Aus- und Durchfuhr von nichtstrategischen Gütern sowie die Erbringung
+b.13 die Aus- und Durchfuhr von nichtstrategischen Gütern sowie die Erbringung
 von dazugehörigen Dienstleistungen, die von den zuständigen UNOGremien bewilligt wurden;
-c.13 die Beförderung von Reisegepäck und -gut bei Personentransporten nach der
+c.14 die Beförderung von Reisegepäck und -gut bei Personentransporten nach der
 oder von der Republik Irak;
-d.14 die Aus- und Durchfuhr von Waren sowie der Zahlungsverkehr für den gewöhnlichen Bedarf der schweizerischen Vertretung in der Republik Irak, des
+d.15 die Aus- und Durchfuhr von Waren sowie der Zahlungsverkehr für den gewöhnlichen Bedarf der schweizerischen Vertretung in der Republik Irak, des
 Internationalen Komitees vom Roten Kreuz (IKRK) und der im Irak niedergelassenen schweizerischen Unternehmen;
-e.15 die Einfuhr von Waren und der Zahlungsverkehr zugunsten der irakischen
+e.16 die Einfuhr von Waren und der Zahlungsverkehr zugunsten der irakischen
 Botschaft in der Schweiz im Rahmen der anwendbaren völkerrechtlichen
 Bestimmungen;
 f.
 
-7
 8
 9
 10
@@ -130,15 +132,16 @@ f.
 14
 15
 16
+17
 
 2
 
-... 16
+... 17
 
 Fassung gemäss Ziff. I der V vom 11. März 1991 (AS 1991 784).
 Aufgehoben durch Ziff. I der V vom 26. Juni 1996 (AS 1996 1995).
-Fassung gemäss Ziff. I der V vom 27. April 1998, in Kraft seit 1. Juni 1998 (AS 1998
-1487).
+Fassung gemäss Ziff. I der V vom 27. April 1998, in Kraft seit 1. Juni 1998
+(AS 1998 1487).
 Fassung gemäss Ziff. I der V vom 16. Okt. 1991 (AS 1991 2210).
 Fassung gemäss Ziff. I der V vom 3. Juli 2002 (AS 2002 2138).
 Fassung gemäss Ziff. I der V vom 3. Juli 2002 (AS 2002 2138).
@@ -151,16 +154,16 @@ Wirtschaftsmassnahmen gegenüber der Republik Irak – V
 
 946.206
 
-g.17 der Handel mit Waren aus dem Irak zur Finanzierung von Waren im Sinne
+g.18 der Handel mit Waren aus dem Irak zur Finanzierung von Waren im Sinne
 der Buchstaben a und b;
 h.
 
-... 18
+... 19
 
-2 Das Staatssekretariat für Wirtschaft (seco)19 entscheidet nach Rücksprache mit den
+2 Das Staatssekretariat für Wirtschaft (seco)20 entscheidet nach Rücksprache mit den
 
-zuständigen Stellen des Eidgenössischen Departementes für auswärtige Angelegenheiten und des Eidgenössischen Finanzdepartementes über Ausnahmebewilligungen.20
-Art. 4a21
+zuständigen Stellen des Eidgenössischen Departementes für auswärtige Angelegenheiten und des Eidgenössischen Finanzdepartementes über Ausnahmebewilligungen.21
+Art. 4a22
 
 Immunität
 
@@ -168,28 +171,30 @@ Nicht mit Arrest belegt oder gepfändet werden können:
 a.
 
 Erdöl und Erdölprodukte, die in Übereinstimmung mit Artikel 4 Absatz 1
-Buchstabe g aus dem Irak exportiert werden, solange sie im irakischen
-Eigentum sind;
+Buchstabe g aus dem Irak exportiert werden, solange sie im irakischen Eigentum sind;
 
 b.
 
 Konossemente und andere Dokumente sowie Zahlungen im Zusammenhang
 mit Exporten nach Buchstabe a.
 
-Art. 4b22 Rechtsschutz
-Beschwerdeentscheide, die sich auf diese Verordnung stützen, unterliegen der Beschwerde an den Bundesrat nach den Artikeln 72 ff. des Verwaltungsverfahrensgesetzes23.
-Art. 524
+Art. 4b23
+Art. 4c24
+
+Kontrolle
+
+1 Das seco führt die Kontrollen durch.
+2 Die Kontrolle an der Grenze obliegt der Eidgenössischen Zollverwaltung.
+3 Die Kontrolle der Massnahmen zum Luftverkehr obliegt dem Bundesamt für Zivilluftfahrt.
+
+Art. 525
 
 Strafbestimmungen
 
-1 Wer vorsätzlich einer Bestimmung von Artikel 1 oder 2 dieser Verordnung zuwi-
+1 Wer gegen die Artikel 1–3 dieser Verordnung verstösst, wird nach Artikel 9 des
 
-derhandelt, wird mit Busse bis zu 500 000 Franken bestraft.
-2 Bei Fahrlässigkeit beträgt die Busse bis zu 50 000 Franken.
-3 Der Versuch ist strafbar.
-3bis
+Embargogesetzes bestraft.
 
-17
 18
 19
 20
@@ -199,8 +204,6 @@ derhandelt, wird mit Busse bis zu 500 000 Franken bestraft.
 24
 25
 
-Die Strafverfolgung verjährt in fünf Jahren.25
-
 Eingefügt durch Ziff. I der V vom 16. Okt. 1991 (AS 1991 2210).
 Eingefügt durch Ziff. I der V vom 26. Juni 1996 (AS 1996 1995). Aufgehoben durch
 Ziff. I der V vom 3. Juli 2002 (AS 2002 2138).
@@ -208,11 +211,12 @@ Ausdruck gemäss Art. 21 Ziff. 15 der V vom 17. Nov. 1999, in Kraft seit 1. Juli
 (AS 2000 187). Diese Änd. ist im ganzen Erlass berücksichtigt.
 Fassung gemäss Ziff. I der V vom 26. Juni 1996 ( AS 1996 1995).
 Eingefügt durch Ziff. I der V vom 26. Juni 1996 (AS 1996 1995).
-Eingefügt durch Ziff. I der V vom 26. Juni 1996 (AS 1996 1995).
-SR 172.021
-Fassung gemäss Ziff. I der V vom 26. Juni 1996 ( AS 1996 1995).
-Eingefügt durch Ziff. I der V vom 27. April 1998, in Kraft seit 1. Juni 1998 (AS 1998
-1487).
+Eingefügt durch Ziff. I der V vom 26. Juni 1996 (AS 1996 1995). Aufgehoben durch
+Ziff. I der V vom 30. Okt. 2002 (AS 2002 3959).
+Eingefügt durch Ziff. I der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3959).
+Fassung gemäss Ziff. I der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3959).
 
 3
 
@@ -220,20 +224,12 @@ Eingefügt durch Ziff. I der V vom 27. April 1998, in Kraft seit 1. Juni 1998 (A
 
 Aussenhandel
 
-4 Im übrigen findet das Verwaltungsstrafrechtsgesetz26 Anwendung.27 Die Verfol-
+2 Verstösse nach den Artikeln 9 und 10 des Embargogesetzes werden vom seco
 
-gung und Beurteilung von Widerhandlungen ist dem seco übertragen. Dieses kann
-Waren im Sinne von Artikel 1 sowie die diese Waren befördernden Transportmittel
-namentlich beschlagnahmen oder einziehen.
-5 Liegt
+verfolgt und beurteilt; dieses kann Beschlagnahmungen oder Einziehungen anordnen.
+3 Vorbehalten bleiben die Artikel 11 und 14 Absatz 2 des Embargogesetzes.
 
-gleichzeitig eine Widerhandlung gegen die Bestimmungen des Zollgesetzes28, des Atomgesetzes vom 23. Dezember 195929, des Kriegsmaterialgesetzes vom
-13. Dezember 199630, oder des Güterkontrollgesetzes vom 13. Dezember 199631
-vor, so finden ausschliesslich die Strafbestimmungen des betreffenden Gesetzes
-Anwendung.32
-Art. 5a33 Mitwirkung der Zollorgane
-Waren im Sinne von Artikel 1 sowie die diese Waren befördernden Fahrzeuge und
-anderen Transportmittel werden von den Zollorganen zurückgehalten. Die Zollorgane erstatten dem seco Meldung; dieses entscheidet über das weitere Vorgehen.
+Art. 5a26
 Art. 6
 
 Vollzugsvorschriften
@@ -251,23 +247,8 @@ ihres Inkrafttretens nicht durch beidseitige Erfüllung beendet wurden.
 2 Diese Verordnung tritt am 7. August 1990, 11.00 Uhr, in Kraft.
 
 26
-27
-28
-29
-30
-31
-32
-33
 
 4
 
-SR 313.0
-Fassung gemäss Ziff. I der V vom 27. April 1998, in Kraft seit 1. Juni 1998 (AS 1998
-1487).
-SR 631.0
-SR 732.0
-SR 514.51
-SR 946.202
-Fassung gemäss Ziff. I der V vom 27. April 1998 (AS 1998 1487), in Kraft seit 1. Juni
-1998.
-Eingefügt durch Ziff. I der V vom 26. Juni 1996 (AS 1996 1995).
+Eingefügt durch Ziff. I der V vom 26. Juni 1996 (AS 1996 1995). Aufgehoben durch
+Ziff. I der V vom 30. Okt. 2002 (AS 2002 3959).
