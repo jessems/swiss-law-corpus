@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/667"
 title: "Legge federale del 13 dicembre 2002 sull'eliminazione di svantaggi nei confronti dei disabili (Legge sui disabili, LDis)"
 short: "LDis"
 lang: "it"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/667/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-667-20040101-it-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/667/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-667-20050101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,8 +19,8 @@ sull’eliminazione di svantaggi nei confronti dei disabili
 del 13 dicembre 2002 (Stato 22 dicembre 2003)
 
 L’Assemblea federale della Confederazione Svizzera,
-visti gli articoli 8 capoverso 4, 87, 92 capoverso 1 e 112 capoverso 6 della
-Costituzione federale1;
+visti gli articoli 8 capoverso 4, 87, 92 capoverso 1 e 112 capoverso 6
+della Costituzione federale1;
 visto il messaggio del Consiglio federale dell’11 dicembre 20002,
 decreta:
 
@@ -29,13 +29,13 @@ Art. 1
 
 Scopo
 
-1 Scopo
+1 Scopo della presente legge è impedire, ridurre o eliminare gli svantaggi nei con-
 
-della presente legge è impedire, ridurre o eliminare gli svantaggi nei
-confronti dei disabili.
-2 La legge crea le condizioni quadro affinché i disabili, a seconda delle loro possibilità, possano partecipare più facilmente alla vita della società e, in particolare, affinché possano in modo autonomo coltivare contatti sociali, seguire una formazione e
+fronti dei disabili.
+2 La legge crea le condizioni quadro affinché i disabili, a seconda delle loro possibi-
+
+lità, possano partecipare più facilmente alla vita della società e, in particolare, affinché possano in modo autonomo coltivare contatti sociali, seguire una formazione e
 un perfezionamento ed esercitare un’attività lucrativa.
-
 Art. 2
 
 Definizioni
@@ -48,16 +48,15 @@ sociali, di spostarsi, di seguire una formazione e un perfezionamento o di eserc
 un’attività lucrativa.
 2 Vi è svantaggio quando i disabili, nei confronti dei non disabili, sono trattati diver-
 
-samente di diritto o di fatto e, senza giustificazione oggettiva, ne subiscono un
-pregiudizio oppure quando non è prevista una diversità di trattamento necessaria a
+samente di diritto o di fatto e, senza giustificazione oggettiva, ne subiscono un pregiudizio oppure quando non è prevista una diversità di trattamento necessaria a
 ristabilire un’uguaglianza di fatto fra i disabili e i non disabili.
 3 Vi è svantaggio nell’accesso a una costruzione, a un impianto, a un alloggio, a
 
 un’infrastruttura o a un veicolo dei trasporti pubblici, quando questi sono concepiti
 in modo tale che l’accesso da parte dei disabili risulti impossibile o difficile.
 4 Vi è svantaggio nel fruire di una prestazione quando l’accesso a quest’ultima è
-impossibile o difficile per i disabili.
 
+impossibile o difficile per i disabili.
 RU 2003 4487
 1
 RS 101
@@ -130,8 +129,7 @@ legge;
 
 e.
 
-alle prestazioni accessibili in genere al pubblico fornite da privati, dalle
-Ferrovie federali svizzere (FFS), da altre imprese concessionarie e dagli enti
+alle prestazioni accessibili in genere al pubblico fornite da privati, dalle Ferrovie federali svizzere (FFS), da altre imprese concessionarie e dagli enti
 pubblici;
 
 f.
@@ -150,7 +148,7 @@ RS 747.201
 RS 748.0
 RS 172.220.1
 
-Eliminazione di svantaggi nei confronti dei disabili - LF
+Eliminazione di svantaggi nei confronti dei disabili - L
 
 Art. 4
 
@@ -164,20 +162,19 @@ Art. 5
 
 Provvedimenti della Confederazione e dei Cantoni
 
-1 La Confederazione e i Cantoni adottano provvedimenti per impedire, ridurre o
+1 La Confederazione e i Cantoni adottano provvedimenti per impedire, ridurre o eli-
 
-eliminare gli svantaggi; tengono conto delle esigenze particolari delle donne disabili.
-2I
+minare gli svantaggi; tengono conto delle esigenze particolari delle donne disabili.
+2 I provvedimenti adeguati destinati a compensare gli svantaggi esistenti nei con-
 
-provvedimenti adeguati destinati a compensare gli svantaggi esistenti nei
-confronti dei disabili non infrangono l’articolo 8 capoverso 1 della Costituzione
-federale.
+fronti dei disabili non infrangono l’articolo 8 capoverso 1 della Costituzione federale.
 Art. 6
 
 Prestazioni di privati
 
 I privati che forniscono prestazioni al pubblico non devono discriminare un disabile
 per la sua disabilità.
+
 Sezione 2: Diritti soggettivi e procedure
 Art. 7
 
@@ -186,23 +183,19 @@ o di veicoli
 
 1 In caso di nuova costruzione o di rinnovo di una costruzione o di un impianto
 
-secondo l’articolo 3 lettere a, c e d, chi è svantaggiato ai sensi dell’articolo
-2 capoverso 3 può:
+secondo l’articolo 3 lettere a, c e d, chi è svantaggiato ai sensi dell’articolo 2 capoverso 3 può:
 a.
 
-nella procedura di autorizzazione di costruzione, chiedere all’autorità
-competente che si rinunci allo svantaggio;
+nella procedura di autorizzazione di costruzione, chiedere all’autorità competente che si rinunci allo svantaggio;
 
 b.
 
 al termine della procedura di autorizzazione di costruzione, far valere eccezionalmente nella giurisdizione civile un diritto all’eliminazione, se l’assenza dei provvedimenti stabiliti per legge non era ravvisabile nella procedura
 di autorizzazione di costruzione.
 
-2 In caso di infrastruttura o di veicolo dei trasporti pubblici secondo l’articolo
-3 lettera b, chi è svantaggiato ai sensi dell’articolo 2 capoverso 3 può chiedere
-all’autorità amministrativa di ordinare che le FFS o un’altra impresa concessionaria
-eliminino lo svantaggio o vi rinuncino.
+2 In caso di infrastruttura o di veicolo dei trasporti pubblici secondo l’articolo 3 let-
 
+tera b, chi è svantaggiato ai sensi dell’articolo 2 capoverso 3 può chiedere all’autorità amministrativa di ordinare che le FFS o un’altra impresa concessionaria eliminino lo svantaggio o vi rinuncino.
 Art. 8
 
 Diritti soggettivi in materia di prestazioni
@@ -223,8 +216,8 @@ elimini lo svantaggio o vi rinunci.
 Diritti fondamentali
 
 3 Chi è discriminato ai sensi dell’articolo 6 può chiedere al giudice il versamento di
-
 un’indennità.
+
 Art. 9
 
 Diritto di ricorso e di azione delle organizzazioni di aiuto ai disabili
@@ -234,6 +227,7 @@ Diritto di ricorso e di azione delle organizzazioni di aiuto ai disabili
 organizzazioni d’importanza nazionale di aiuto ai disabili che esistono da
 almeno dieci anni possono far valere diritti per svantaggi che hanno ripercussioni su
 un gran numero di disabili.
+
 2 Il Consiglio federale designa le organizzazioni autorizzate a ricorrere.
 3 Il diritto di ricorso comprende:
 
@@ -243,6 +237,7 @@ un gran numero di disabili.
 13
 14
 15
+16
 
 4
 
@@ -276,6 +271,7 @@ la facoltà di ricorrere contro le decisioni delle autorità federali sul rilasc
 concessioni in virtù:
 1. degli articoli 28 e 30 della legge federale del 21 dicembre 1948 sulla
 navigazione aerea;
+2. dell’articolo 14 della legge federale del 30 aprile 199716 sulle telecomunicazioni;
 
 RS 741.01
 RS 742.101
@@ -283,23 +279,21 @@ RS 744.21
 RS 747.201
 RS 748.0
 RS 743.12
+RS 784.10
 
-Eliminazione di svantaggi nei confronti dei disabili - LF
+Eliminazione di svantaggi nei confronti dei disabili - L
 
-2.
 3.
 
 151.3
 
-dell’articolo 14 della legge federale del 30 aprile 199716 sulle
-telecomunicazioni;
 dell’articolo 10 della legge federale del 21 giugno 199117 sulla radiotelevisione.
 
 4 L’autorità comunica le decisioni ai sensi del capoverso 3 lettere c e d che possono
 
-essere oggetto di ricorso da parte di organizzazioni mediante notifica scritta o
-pubblicazione sul Foglio federale o sull’organo ufficiale del Cantone. L’organizzazione che non ha fatto ricorso può intervenire come parte nel seguito della
-procedura solo se la decisione è modificata a svantaggio dei disabili.
+essere oggetto di ricorso da parte di organizzazioni mediante notifica scritta o pubblicazione sul Foglio federale o sull’organo ufficiale del Cantone. L’organizzazione
+che non ha fatto ricorso può intervenire come parte nel seguito della procedura solo
+se la decisione è modificata a svantaggio dei disabili.
 5 Se
 
 una procedura di opposizione precede l’emanazione di una decisione, la
@@ -350,11 +344,12 @@ Casi particolari
 1 Nella ponderazione degli interessi secondo l’articolo 11 capoverso 1, il giudice o
 
 l’autorità amministrativa non ordina l’eliminazione dello svantaggio nell’accesso a
-16
+costruzioni, impianti o abitazioni ai sensi dell’articolo 3 lettera a, c e d, se l’onere
+per l’adeguamento supera il 5 per cento del valore assicurativo della costruzione o
+del valore a nuovo dell’impianto oppure il 20 per cento delle spese di rinnovo.
 17
 18
 
-RS 784.10
 RS 784.40
 RS 173.110
 
@@ -364,15 +359,10 @@ RS 173.110
 
 Diritti fondamentali
 
-costruzioni, impianti o abitazioni ai sensi dell’articolo 3 lettera a, c e d, se l’onere
-per l’adeguamento supera il 5 per cento del valore assicurativo della costruzione o
-del valore a nuovo dell’impianto oppure il 20 per cento delle spese di rinnovo.
 2 Nella ponderazione degli interessi secondo l’articolo 11 capoverso 1, il giudice o
 l’autorità amministrativa considera il termine transitorio per l’adeguamento dei
 trasporti pubblici (art. 22); tiene pure conto delle modalità d’esecuzione definite
-dalla Confederazione per il versamento di aiuti finanziari (art. 23 cpv. 3) e dei
-conseguenti piani d’esercizio e d’investimento elaborati dalle imprese di trasporti
-pubblici.
+dalla Confederazione per il versamento di aiuti finanziari (art. 23 cpv. 3) e dei conseguenti piani d’esercizio e d’investimento elaborati dalle imprese di trasporti pubblici.
 3 Il giudice o l’autorità amministrativa obbliga le FFS, l’impresa concessionaria o
 
 l’ente pubblico chiamati in causa a prevedere un’adeguata soluzione alternativa se
@@ -387,7 +377,6 @@ Provvedimenti nel settore del personale
 
 disposizione per garantire ai disabili pari opportunità. Adotta i provvedimenti necessari all’attuazione della legge in tutti i rapporti di lavoro e a tutti i livelli, in particolare in occasione dell’assunzione di personale.
 2 Il capoverso 1 si applica ai datori di lavoro ai sensi dell’articolo 3 della legge del
-
 24 marzo 200019 sul personale federale.
 
 Art. 14
@@ -396,6 +385,7 @@ Provvedimenti a favore delle persone affette da disturbi
 del linguaggio, audiolese o ipovedenti
 
 1 Nei rapporti con la popolazione, le autorità considerano le esigenze particolari
+
 delle persone affette da disturbi del linguaggio, audiolese o ipovedenti.
 2 Nella misura in cui le autorità offrano le loro prestazioni su Internet, tali presta-
 
@@ -420,16 +410,14 @@ linguistiche delle persone ipovedenti;
 b.
 
 sostenere organizzazioni e istituzioni a scopo non lucrativo e d’importanza
-nazionale che si adoperano per le esigenze politiche di linguaggio e di
+nazionale che si adoperano per le esigenze politiche di linguaggio e di comprensione delle persone affette da disturbi del linguaggio, audiolese e ipovedenti
 
 RS 172.220.1
 
-Eliminazione di svantaggi nei confronti dei disabili - LF
+Eliminazione di svantaggi nei confronti dei disabili - L
 
 151.3
 
-comprensione delle persone affette da disturbi del linguaggio, audiolese e
-ipovedenti
 4 La Confederazione può sostenere misure volte a rendere le trasmissioni televisive
 
 accessibili alle persone audiolese e ipovedenti.
@@ -437,10 +425,10 @@ Art. 15
 
 Prescrizioni sulle norme tecniche
 
-1 Al fine di assicurare ai disabili una rete di trasporti pubblici adeguata alle loro
+1 Al fine di assicurare ai disabili una rete di trasporti pubblici adeguata alle loro esi-
 
-esigenze, il Consiglio federale emana per le FFS e per altre imprese che necessitano
-di una concessione federale, prescrizioni relative alla concezione:
+genze, il Consiglio federale emana per le FFS e per altre imprese che necessitano di
+una concessione federale, prescrizioni relative alla concezione:
 a.
 
 delle stazioni ferroviarie, delle fermate e degli aeroporti;
@@ -460,15 +448,11 @@ dei disabili nelle costruzioni e negli impianti costruiti o sussidiati dalla Con
 
 zione della tecnica. Il Consiglio federale può dichiarare vincolanti norme tecniche o
 altre regole stabilite da organizzazioni private.
-
-4 Il Consiglio federale consulta le cerchie interessate prima di emanare le prescri-
-
-zioni di cui ai capoversi 1 e 2.
-
+4 Il Consiglio federale consulta le cerchie interessate prima di emanare le prescrizioni di cui ai capoversi 1 e 2.
 5 Possono essere emanate prescrizioni differenti a seconda che si tratti di costruzioni,
+
 impianti, sistemi di comunicazione, sistemi di emissione dei biglietti o veicoli nuovi
 o già esistenti.
-
 Art. 16
 
 Programmi d’integrazione dei disabili
@@ -509,10 +493,9 @@ nazionale o di una regione linguistica, in particolare con aiuti finanziari.
 7
 
 151.3
+Art. 17
 
 Diritti fondamentali
-
-Art. 17
 
 Progetti pilota d’integrazione professionale
 
@@ -529,17 +512,14 @@ Informazione, consulenza e valutazione dell’efficienza
 maggiormente la popolazione sui problemi di parità di trattamento dei disabili e
 sulla loro integrazione e intese a presentare alle cerchie interessate le diverse possibilità di intervento.
 2 Può fornire consulenza a privati e ad autorità e destinare loro raccomandazioni.
-3 Valuta
+3 Valuta periodicamente l’impatto dei suoi provvedimenti sull’integrazione dei disa-
 
-periodicamente l’impatto dei suoi provvedimenti sull’integrazione dei
-disabili. Può inoltre valutare le ripercussioni dei provvedimenti presi da altri enti
-pubblici o da privati.
+bili. Può inoltre valutare le ripercussioni dei provvedimenti presi da altri enti pubblici o da privati.
 Art. 19
 
 Ufficio per le pari opportunità dei disabili
 
-Il Consiglio federale istituisce un Ufficio per le pari opportunità dei disabili.
-L’Ufficio promuove segnatamente:
+Il Consiglio federale istituisce un Ufficio per le pari opportunità dei disabili. L’Ufficio promuove segnatamente:
 a.
 
 l’informazione sulle basi legali e sulle direttive volte a impedire, ridurre o
@@ -574,7 +554,7 @@ di percezione o di articolazione, e alle persone loro particolarmente vicine, l�
 
 8
 
-Eliminazione di svantaggi nei confronti dei disabili - LF
+Eliminazione di svantaggi nei confronti dei disabili - L
 
 151.3
 
@@ -596,9 +576,9 @@ presente legge.
 
 formi alle esigenze dei disabili entro dieci anni dall’entrata in vigore della presente
 legge.
-3 Durante i termini di adeguamento ai sensi dei capoversi 1 e 2, le imprese di
+3 Durante i termini di adeguamento ai sensi dei capoversi 1 e 2, le imprese di tra-
 
-trasporti pubblici possono esigere che vengano considerati i loro piani d’esercizio e
+sporti pubblici possono esigere che vengano considerati i loro piani d’esercizio e
 d’investimento basati sulle modalità d’esecuzione definite dalla Confederazione per
 il versamento di aiuti finanziari (art. 23 cpv. 3).
 Art. 23
@@ -620,12 +600,12 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore:20 1° gennaio 2004
-cifre 2 e 3 dell’allegato: 1° gennaio 2005
+Data dell’entrata in vigore: 1° gennaio 2004
+Le cifre 2 e 3 dell’allegato entrano in vigore il 1° gennaio 200520
 
 20
 
-DCF del 25 lug. 2003 (RU 2003 4496).
+DCF del 25 giu. 2003 (RU 2003 4496).
 
 9
 
@@ -645,24 +625,18 @@ Art. 3 cpv. 2 lett. d
 
 2. Legge federale del 14 dicembre 1990 22 sull’imposta federale diretta
 Art. 33 cpv. 1 lett. h e hbis
-1 Sono dedotti dai proventi:
+...
 
-h.
-
-le spese per malattia e infortunio del contribuente o delle persone al cui
-sostentamento egli provvede, quando tali spese sono sopportate dal contribuente medesimo e superano il 5 per cento dei proventi imponibili, dopo le
-deduzioni di cui agli articoli 26 a 33;
-
-hbis. le spese per disabilità del contribuente o delle persone disabili ai sensi della
-legge del 13 dicembre 200223 sui disabili al cui sostentamento egli provvede,
-quando tali spese sono sopportate dal contribuente medesimo;
-
-3. Legge federale del 14 dicembre 1990 24 sull’armonizzazione delle
+3. Legge federale del 14 dicembre 1990 23 sull’armonizzazione delle
 imposte dirette dei Cantoni e dei Comuni
 Art. 9 cpv. 2 lett. h e hbis
-2 Sono deduzioni generali:
+...
 
-h.
+4. Legge federale del 19 dicembre 1958 24 sulla circolazione stradale
+Art. 3 cpv. 4 primo periodo
+...
+Art. 8 cpv. 2 secondo periodo
+...
 
 21
 22
@@ -671,41 +645,22 @@ h.
 
 10
 
-le spese per malattia e infortunio del contribuente o delle persone al cui
-sostentamento egli provvede, quando tali spese sono sopportate dal contribuente medesimo e superano una franchigia determinata dal diritto cantonale;
+RS 431.01. La modificazione qui appresso è stata inserita nella LF menzionata.
+RS 642.11. La modificazione qui appresso è stata inserita nella LF menzionata.
+RS 642.14. La modificazione qui appresso è stata inserita nella LF menzionata.
+RS 741.01. Le modificazioni qui appresso sono state inserite nella LF menzionata.
 
-RS 431.01. La modificazione qui appresso è stata inserita nella L menzionata.
-RS 642.11
-RS 151.3
-RS 642.14
-
-Eliminazione di svantaggi nei confronti dei disabili - LF
+Eliminazione di svantaggi nei confronti dei disabili - L
 
 151.3
 
-hbis le spese per disabilità del contribuente o delle persone disabili ai sensi della
-legge del 13 dicembre 200225 sui disabili al cui sostentamento egli provvede,
-quando tali spese sono sopportate dal contribuente medesimo;
-
-4. Legge federale del 19 dicembre 1958 26 sulla circolazione stradale
-Art. 3 cpv. 4 primo periodo
-...
-
-Art. 8 cpv. 2 secondo periodo
-...
-
-5. Legge del 30 aprile 1997 27 sulle telecomunicazioni
+5. Legge del 30 aprile 199725 sulle telecomunicazioni
 Art. 16 cpv. 1 lett. e nonché cpv. 1bis
-e. Abrogata
 ...
 
 25
-26
-27
 
-RS 151.3
-RS 741.01. Le modificazioni qui appresso sono state inserite nella L menzionata.
-RS 784.10. La modificazione qui appresso é stata inserita nella L menzionata.
+RS 784.10. La modificazione qui appresso è stata inserita nella LF menzionata.
 
 11
 
