@@ -4,162 +4,190 @@ sr: "531.215.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/1004_1004_1004"
 title: "Verordnung vom 6. Juli 1983 über die Pflichtlagerhaltung von Arzneimitteln"
 lang: "de"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1004_1004_1004/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1004_1004_1004-20020101-de-pdf-a.pdf"
+version: "2004-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1004_1004_1004/20040401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1004_1004_1004-20040401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 Verordnung
-über die Pflichtlagerhaltung von Antibiotika
+über die Pflichtlagerhaltung von Arzneimitteln1
 
 531.215.31
 
-vom 6. Juli 1983 (Stand am 28. Dezember 2001)
+vom 6. Juli 1983 (Stand am 16. März 2004)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 8, 27, 52 und 55 des Landesversorgungsgesetzes1
+gestützt auf die Artikel 8, 27, 52, 55 und 57 des Landesversorgungsgesetzes
+vom 8. Oktober 19822 (LVG),3
 verordnet:
+Art. 14
 
-Art. 1
+Obligatorische Lagerpflicht
 
-Grundsatz
+Die im Anhang aufgeführten Waren sind zur Sicherstellung der Versorgung des
+Landes mit Arzneimitteln der obligatorischen Pflichtlagerhaltung unterstellt.
+Art. 25
 
-1 Zur Sicherstellung der Pflichtlagerhaltung dürfen die unten aufgeführten Waren
+Lagerpflicht des ersten Inverkehrbringers
 
-nur mit einer besonderen Bewilligung nach Artikel 3 eingeführt werden:
-Tarifnummer2
+1 Lagerpflichtig ist, wer Waren gemäss Anhang als Handelsfirma oder Produzent
 
-Warenbezeichnung
+zum ersten Mal im Inland in Verkehr bringt, indem er solche Waren einführt oder
+verarbeitet.
+2 Lagerpflichtige haben mit dem Bundesamt für wirtschaftliche Landesversorgung
 
-ex 2309.9089, 9090
+(BWL) einen obligatorischen Pflichtlagervertrag abzuschliessen (Art. 8 Abs. 5
+LVG). Das BWL kann Lagerpflichtige vom Abschluss eines Pflichtlagervertrags
+befreien, wenn sie sich schriftlich verpflichten, die gleichen finanziellen Leistungen
+zu erbringen, wie sie sich aus einem Pflichtlagervertrag ergäben.
+3 Der Lagerpflichtige hat während der Vertragsdauer innerhalb des schweizerischen
 
-Antibiotika und antibiotisch wirkende Zubereitungen für die Tierfütterung
-antibiotisch wirkende Substanzen
-antibiotisch wirkende Substanzen
-antibiotisch wirkende Substanzen
-Antibiotika
-Antibiotikahaltige und antibiotisch wirkende Arzneiwaren (rein oder
-mit anderen Arzneistoffen gemischt), auch für die Veterinärmedizin.3
+Zollgebietes ein Pflichtlager an Waren nach Absatz 1 zu halten.
+4 Als Inland gelten das schweizerische Staatsgebiet und die Zollanschlussgebiete,
 
-ex 2933.4900
-ex 2933.5920, 9910
-ex 2934.9920
-2941.1000/9000
-ex 3003.1000/2000
-ex 3004.1000/2000
+nicht jedoch die Zollausschlussgebiete.
 
-2 Die Treuhandstelle der Schweizerischen Antibiotika-Importeure (TSA) ist zustän-
-
-dig für die Bewilligungserteilung. Sie verfügt im Auftrag des Bundesamtes für wirtschaftliche Landesversorgung (Bundesamt).
-3 Das Eidgenössische Volkswirtschaftsdepartement (EVD) kann Antibiotika, deren
-Inlandproduktion den Bedürfnissen der Landesversorgung genügt, von der Bewilligungspflicht ausnehmen.
-
-Art. 24
-
-Begriffsbestimmungen
-
-Antibiotika im Sinne dieser Verordnung sind Erzeugnisse der Zolltarifnummern5
-2933.4900, 2933.5920, 9910, 2934.9920, 2941.1000/9000, Arzneiwaren (ex
-3003.1000/2000, 3004.1000/2000) sowie Wirk- und Ergänzungsstoffe für Tierfutter
-(ex 2309.9089, 9090), die Mikroorganismen wie Bakterien, Pilze oder Viren vernichten oder im Wachstum hemmen und zu den im Anhang (Positivliste) aufgeführten Stoffen gehören.
 AS 1983 1004
 1
-SR 531
+Fassung gemäss Ziff. I der V vom 18. Febr. 2004, in Kraft seit 1. April 2004
+(AS 2004 1361).
 2
-Siehe SR 632.10 Anhang
+SR 531
 3
-Fassung gemäss Ziff. I der V vom 27. Juni 1995 (AS 1995 2622). Bereinigt gemäss
-Anhang Ziff. 5 der V vom 3. Juli 2001, in Kraft seit 1. Jan. 2002 (AS 2001 2091).
+Fassung gemäss Ziff. I der V vom 18. Febr. 2004, in Kraft seit 1. April 2004
+(AS 2004 1361).
 4
-Fassung gemäss Ziff. I der V vom 27. Juni 1995 (AS 1995 2622). Bereinigt gemäss
-Anhang Ziff. 5 der V vom 3. Juli 2001, in Kraft seit 1. Jan. 2002 (AS 2001 2091).
+Fassung gemäss Ziff. I der V vom 18. Febr. 2004, in Kraft seit 1. April 2004
+(AS 2004 1361).
 5
-Siehe SR 632.10 Anhang
+Fassung gemäss Ziff. I der V vom 18. Febr. 2004, in Kraft seit 1. April 2004
+(AS 2004 1361).
 
 1
 
 531.215.31
-
 Art. 36
 
 Wirtschaftliche Verteidigung
 
-Bewilligungsverfahren
+Meldepflichten
 
-Es werden Generaleinfuhrbewilligungen erteilt. Diese berechtigen die Importeure,
-Waren nach Artikel 1 aus allen Ländern und ohne mengenmässige oder zeitliche Beschränkung zu importieren.
+1 Wer Waren nach Artikel 1 zum ersten Mal in Verkehr bringt, muss der Treuhand-
+
+stelle der Schweizerischen Heilmittel-Pflichtlagerhalter (TSH) unverzüglich und
+unaufgefordert davon Kenntnis geben.
+2 Wer zur Pflichtlagerhaltung verpflichtet ist, hat der TSH nach den Weisungen des
+
+BWL periodisch über Art und Menge der in Verkehr gebrachten Güter Meldung zu
+erstatten.
+3 Die TSH gibt ihrerseits dem BWL im Hinblick auf den Abschluss, die Änderung
+
+oder die Aufhebung eines Pflichtlagervertrags vom Inhalt dieser Meldungen Kenntnis.
 Art. 47
 
-Bedingungen für die Bewilligungserteilung
+Feststellen der Lagerpflicht
 
-1 Die Erteilung der Generaleinfuhrbewilligung wird vom Abschluss und von der Er-
+1 Das BWL stellt in strittigen Fällen gestützt auf die Meldungen der TSH gegenüber
 
-füllung eines Vertrages abhängig gemacht, worin sich der Importeur verpflichtet,
-innerhalb des schweizerischen Zollgebietes während der Vertragsdauer ein Pflichtlager an Antibiotika zu halten.
-2 Für Kleinimporte sowie für Waren, die nicht auf Pflichtlager gelegt werden müssen
-
-(Art. 6), können Generaleinfuhrbewilligungen erteilt werden, wenn sich der Importeur durch Unterzeichnung einer Verpflichtung bereit erklärt, die gleichen finanziellen Leistungen zu erbringen, wie sie sich aus dem Pflichtlagervertrag ergeben würden.
-Art. 58
-
-Entzug und Verweigerung von Generaleinfuhrbewilligungen
-
-Das Bundesamt kann von sich aus oder auf Antrag der TSA Generaleinfuhrbewilligungen entziehen oder verweigern, wenn der Importeur die an die Generaleinfuhrbewilligung geknüpften Bedingungen betreffend Pflichtlagerhaltung oder die Verpflichtungen im Zusammenhang mit der Befreiung von der Lagerhaltungspflicht
-verletzt oder nicht erfüllt.
-Art. 6
-
-Ausmass und Qualität der Pflichtlager
-
-Das EVD bestimmt nach Anhören der beteiligten Wirtschaftskreise:
+dem Inverkehrbringer durch Verfügung fest:
 a.
 
-die Waren, die gelagert werden müssen;
+die Pflicht zum Abschluss eines Pflichtlagervertrags über Waren nach Artikel 1;
 
 b.
 
-Ausmass und Qualität der Pflichtlager für die wirtschaftliche Landesverteidigung und für schwere Mangellagen sowie die Bemessungsgrundlage, nach
-denen der Umfang der Pflichtlager der einzelnen Halter festgelegt wird.
+den Zeitpunkt der Anlegung des Pflichtlagers;
 
-Art. 7
+c.
 
-Pflichtlagerverträge
+den Wegfall der Lagerpflicht.
+
+2 Die
+
+Eidgenössische Zollverwaltung und das Schweizerische Heilmittelinstitut
+erteilen dem BWL in geeigneter Weise die erforderlichen Auskünfte über Einfuhren
+von Waren nach Artikel 1.
+Art. 58
+
+Pflichtlagervertrag
 
 Die Einzelheiten der Pflichtlagerhaltung werden durch einheitlich lautende Verträge
-zwischen dem Bundesamt und den Pflichtlagerhaltern geordnet.
-Art. 8
+zwischen dem BWL und den Pflichtlagerhaltern geregelt.
+Art. 69
 
-Meldepflicht
+Ausmass und Qualität der Pflichtlager
 
-Der Pflichtlagerhalter muss periodisch, entsprechend den Weisungen des EVD, seine
-gesamten Lagerbestände (Pflichtlager und freiwillig angelegte Vorräte) an den in
-Artikel 1 aufgeführten Waren melden.
+Das Eidgenössische Volkswirtschaftsdepartement (EVD) bestimmt nach Anhören
+der beteiligten Wirtschaftskreise:
+
 6
 7
 8
+9
 
 2
 
-Fassung gemäss Ziff. I der V vom 27. Juni 1995 (AS 1995 2622).
-Fassung gemäss Ziff. I der V vom 27. Juni 1995 (AS 1995 2622).
-Fassung gemäss Ziff. I der V vom 27. Juni 1995 (AS 1995 2622).
+a.
 
-Pflichtlagerhaltung von Antibiotika
+diejenigen Waren des Anhangs, die an Pflichtlager gelegt werden müssen;
 
-Art. 9
+b.
+
+das Ausmass und die Qualität der Pflichtlager sowie die Bemessungsgrundlagen, nach denen der Umfang der Pflichtlager der einzelnen Halter festgelegt wird.
+
+Fassung gemäss Ziff. I der V vom 18. Febr. 2004, in Kraft seit 1. April 2004
+(AS 2004 1361).
+Fassung gemäss Ziff. I der V vom 18. Febr. 2004, in Kraft seit 1. April 2004
+(AS 2004 1361).
+Fassung gemäss Ziff. I der V vom 18. Febr. 2004, in Kraft seit 1. April 2004
+(AS 2004 1361).
+Fassung gemäss Ziff. I der V vom 18. Febr. 2004, in Kraft seit 1. April 2004
+(AS 2004 1361).
+
+Pflichtlagerhaltung von Arzneimitteln
+
+Art. 710
 
 531.215.31
 
+Periodische Meldungen
+
+Der Pflichtlagerhalter muss periodisch nach den Weisungen des BWL seine gesamten Lagerbestände (Pflichtlager und freiwillig angelegte Vorräte) an den im Anhang
+aufgeführten Waren melden.
+Art. 811
+
+Kontrollen
+
+1 Das BWL kann zur Feststellung der Lagerpflicht jederzeit Einsicht in Geschäfts-
+
+unterlagen von Firmen und Betrieben nehmen und deren Geschäftsräumlichkeiten,
+Plätze, Lagerräume, Silos und Transportmittel überprüfen und kontrollieren.
+2 Das BWL kann die Überprüfung der Voraussetzungen der Lagerpflicht sowie die
+
+damit verbundenen Befugnisse der TSH oder Dritten übertragen.
+Art. 9
+
 Schlussbestimmungen
 
-1 Das EVD und das Eidgenössische Finanzdepartement werden mit dem Vollzug be-
+1 Das BWL vollzieht diese Verordnung. Das EVD kann nach Anhören der beteilig-
 
-auftragt.
-2 Der Bundesratsbeschluss vom 30. Dezember 19709 über die Vorratshaltung an
+ten Wirtschaftskreise den Anhang ändern.12
+2 Der Bundesratsbeschluss vom 30. Dezember 197013 über die Vorratshaltung an
 
 Antibiotika wird aufgehoben.
 3 Diese Verordnung tritt am 1. September 1983 in Kraft.
 
-9
+10
+11
+12
+13
 
+Fassung gemäss Ziff. I der V vom 18. Febr. 2004, in Kraft seit 1. April 2004
+(AS 2004 1361).
+Fassung gemäss Ziff. I der V vom 18. Febr. 2004, in Kraft seit 1. April 2004
+(AS 2004 1361).
+Fassung gemäss Ziff. I der V vom 18. Febr. 2004, in Kraft seit 1. April 2004
+(AS 2004 1361).
 [AS 1970 1672, 1975 1035]
 
 3
@@ -168,18 +196,73 @@ Antibiotika wird aufgehoben.
 
 Wirtschaftliche Verteidigung
 
-Anhang10
-(Art. 2)
+Anhang14
+(Art. 1)
 
-Verzeichnis der in der Schweiz bekannten antibiotischen
-Produkte
-(Positivliste)11
+Warenliste
+1. Antibiotika
+Zolltarifnummer15
 
-10
-11
+Warenbezeichnung
+
+ex
+
+2309.9089, 9090
+
+Antibiotika und antibiotisch wirkende Zubereitungen
+für die Tierfütterung
+
+ex
+
+2933.4900
+
+antibiotisch wirkende Substanzen
+
+ex
+
+2933.5920, 9910
+
+antibiotisch wirkende Substanzen
+
+ex
+
+2934.9920
+
+antibiotisch wirkende Substanzen
+
+2941.1000/9000
+
+Antibiotika
+
+ex
+
+3003.1000/2000
+
+Antibiotikahaltige und antibiotisch wirkende Arzneiwaren (rein oder
+
+ex
+
+3004.1000/2000
+
+mit anderen Arzneistoffen gemischt), auch für die
+Veterinärmedizin.
+
+2. Virostatika
+ATC-Code16
+
+Warenbezeichnung
+
+J05AH
+
+Neuraminidase-Hemmer
+
+14
+15
+16
 
 4
 
-Eingefügt durch Ziff. II 3 der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002 (AS 2001
-3294).
-Der Text dieses Verzeichnisses wird in der AS nicht veröffentlicht. Er kann bei der Treuhandstelle der Schweizerischen Antibiotika-Importeure, 3001 Bern, bezogen werden.
+Eingefügt durch Ziff. II 3 der V vom 17. Okt. 2001 (AS 2001 3294). Fassung gemäss
+Ziff. II der V vom 18. Febr. 2004, in Kraft seit 1. April 2004 (AS 2004 1361).
+SR 632.10 Anhang
+Anatomic Therapeutic, Chemical Classification Code (ATC)
