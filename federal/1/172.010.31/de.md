@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/5050_5050_5050"
 title: "Bundesgesetz vom 24. März 1995 über Statut und Aufgaben des Eidgenössischen Instituts für Geistiges Eigentum (IGEG)"
 short: "IGEG"
 lang: "de"
-version: "2002-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/5050_5050_5050/20020701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-5050_5050_5050-20020701-de-pdf-a.pdf"
+version: "2004-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/5050_5050_5050/20040201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-5050_5050_5050-20040201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Eidgenössischen Instituts für Geistiges Eigentum
 172.010.31
 
 (IGEG)
-vom 24. März 1995 (Stand am 25. Juni 2002)
+vom 24. März 1995 (Stand am 20. Januar 2004)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 64 und 85 Ziffer 1 der Bundesverfassung1,2
@@ -146,15 +146,18 @@ tragt ihm die vom Bund für gemeinwirtschaftliche Leistungen des Instituts zu er
 
 Statut und Aufgaben des Eidgenössischen Instituts für Geistiges Eigentum
 
-Art. 5
-
 172.010.31
+
+5 Für das Honorar der Mitglieder des Institutsrates und die weiteren mit diesen
+
+Personen vereinbarten Vertragsbedingungen gilt Artikel 6a Absätze 1–5 des Bundespersonalgesetzes vom 24. März 20005 sinngemäss.6
+Art. 5
 
 Direktor oder Direktorin
 
-1 Der Direktor oder die Direktorin ist bei der Erfüllung der hoheitlichen Aufgaben
+1 Der Direktor oder die Direktorin ist bei der Erfüllung der hoheitlichen Aufgaben an
 
-an die Weisungen des Bundesrats beziehungsweise des zuständigen Departements
+die Weisungen des Bundesrats beziehungsweise des zuständigen Departements
 gebunden; Artikel 1 Absatz 2 und die Spezialgesetzgebung bleiben vorbehalten.
 2 Der Direktor oder die Direktorin steht der Direktion vor und erstattet der Auf-
 
@@ -169,12 +172,9 @@ Art. 7
 
 Geschäftsführung
 
-1 Die
+1 Die Direktion ist für die Geschäftsführung des Instituts verantwortlich, soweit nicht
 
-Direktion ist für die Geschäftsführung des Instituts verantwortlich, soweit
-nicht nach Artikel 4 oder Artikel 8 Absatz 3 ausdrücklich der Institutsrat zuständig
-ist.
-
+nach Artikel 4 oder Artikel 8 Absatz 3 ausdrücklich der Institutsrat zuständig ist.
 2 Sie erstellt jährlich den Geschäftsbericht, die Jahresrechnung und den Voranschlag.
 
 Art. 8
@@ -188,7 +188,31 @@ forderlichen Vorschriften.
 3 Die
 
 Anstellungsbedingungen der Direktionsmitglieder werden vom Institutsrat
-festgelegt.
+festgelegt. Artikel 6a Absätze 1–5 des Bundespersonalgesetzes vom 24. März 20007
+gilt sinngemäss.8
+
+5
+6
+
+7
+8
+
+SR 172.220.1
+Eingefügt durch Ziff. I 1 des BG vom 20. Juni 2003 über die Entlöhnung und weitere
+Vertragsbedingungen des obersten Kaders und der Mitglieder leitender Organe von
+Unternehmen und Anstalten des Bundes, in Kraft seit 1. Febr. 2004 (AS 2004 297 300;
+BBl 2002 7496 7514).
+SR 172.220.1
+Zweiter Satz eingefügt durch Ziff. I 1 des BG vom 20. Juni 2003 über die Entlöhnung und
+weitere Vertragsbedingungen des obersten Kaders und der Mitglieder leitender Organe
+von Unternehmen und Anstalten des Bundes, in Kraft seit 1. Febr. 2004 (AS 2004 297
+300; BBl 2002 7496 7514).
+
+3
+
+172.010.31
+
+Organisation der Bundesverwaltung
 
 3. Abschnitt: Aufsicht
 Art. 9
@@ -207,12 +231,6 @@ a.
 
 dem Leitbild;
 
-3
-
-172.010.31
-
-Organisation der Bundesverwaltung
-
 b.
 
 einer rollenden Vierjahresplanung;
@@ -226,8 +244,11 @@ Art. 11
 Tresorerie
 
 1 Das Institut verfügt beim Bund über ein Kontokorrent.
-2 Der Bund gewährt dem Institut zur Sicherstellung seiner Zahlungsbereitschaft
+2 Der
+
+Bund gewährt dem Institut zur Sicherstellung seiner Zahlungsbereitschaft
 Darlehen zu Marktzinsen.
+
 3 Das Institut legt überschüssige Gelder beim Bund zu Marktzinsen an.
 
 Art. 12
@@ -251,7 +272,14 @@ geltungen pro Schutzrechtsbereich im Vierjahresdurchschnitt kostendeckend sind.
 3 Die Gebührenordnung des Instituts unterliegt der Genehmigung durch den Bun-
 
 desrat.
+
+4
+
+Statut und Aufgaben des Eidgenössischen Instituts für Geistiges Eigentum
+
 Art. 14
+
+172.010.31
 
 Entgelte für Dienstleistungen
 
@@ -271,14 +299,7 @@ Reserven
 
 tionen; sie dürfen eine den Bedürfnissen des Instituts angemessene Höhe nicht
 übersteigen.
-
-4
-
-Statut und Aufgaben des Eidgenössischen Instituts für Geistiges Eigentum
-
 Art. 17
-
-172.010.31
 
 Steuerfreiheit
 
@@ -317,25 +338,30 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens:5
-für die Artikel 3 und 4 Absätze 1, 2 und 4: 15. November 1995,
-für die Artikel 4 Absatz 3 und 13 Absatz 3: 1. Januar 1997
-für alle übrigen Bestimmungen: 1. Januar 1996.
-
-5
-
-BRB vom 25. Okt. 1995 (AS 1995 5054)
-
 5
 
 172.010.31
 
 Organisation der Bundesverwaltung
 
+Datum des Inkrafttretens:9
+für die Artikel 3 und 4 Absätze 1, 2 und 4: 15. November 1995,
+für die Artikel 4 Absatz 3 und 13 Absatz 3: 1. Januar 1997
+für alle übrigen Bestimmungen: 1. Januar 1996.
+
+9
+
+6
+
+BRB vom 25. Okt. 1995 (AS 1995 5054)
+
+Statut und Aufgaben des Eidgenössischen Instituts für Geistiges Eigentum
+
+172.010.31
 Anhang
 
 Änderungen bisherigen Rechts
-1. Das Verwaltungsorganisationsgesetz6 wird wie folgt geändert:
+1. Das Verwaltungsorganisationsgesetz10 wird wie folgt geändert:
 Art. 58 Abs. 1 Bst. C
 Streichen
 Bundesamt für geistiges Eigentum
@@ -344,7 +370,7 @@ Ufficio federale della proprietà intellettuale
 Art. 58 Abs. 1 Bst. E
 Ergänzen
 ...
-2. Das Markenschutzgesetz vom 28. August 19927 wird wie folgt geändert:
+2. Das Markenschutzgesetz vom 28. August 199211 wird wie folgt geändert:
 Art. 10 Abs. 2 und 4
 2 ...
 4 Aufgehoben
@@ -359,25 +385,24 @@ Art. 41 Abs. 2
 ...
 Art. 43 Abs. 2
 Aufgehoben
-6
+10
+
+11
+
+[AS 1979 114, 1983 170 931 Art. 59 Ziff. 2, 1985 699, 1987 226 Ziff. II 2 808, 1989
+2116, 1990 3 Art. 1 1530 Ziff. II 1 1587 Art. 1, 1991 362 Ziff. I, 1992 2 Art. 1 288 Anhang Ziff. 2 510 581 Anhang Ziff. 2, 1993 1770, 1995 978 4093 Anhang Ziff. 2 4362 Art.
+1, 1996 546 Anhang Ziff. 1 1486 1498 Anhang Ziff. 1. AS 1997 2022 Art. 63]
+SR 232.11. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
 
 7
 
-6
-
-[AS 1979 114, 1983 170 931 Art. 59 Ziff. 2, 1985 699, 1987 226 Ziff. II 2 808, 1989
-2116, 1990 3 Art. 1 1530 Ziff. II 1 1587 Art. 1, 1991 362 Ziff. I, 1992 2 Art. 1 288
-Anhang Ziff. 2 510 581 Anhang Ziff. 2, 1993 1770, 1995 978 4093 Anhang Ziff. 2 4362
-Art. 1, 1996 546 Anhang Ziff. 1 1486 1498 Anhang Ziff. 1. AS 1997 2022 Art. 63]
-SR 232.11. Die hiernach aufgeführten Änd. sind eingefügt imgenannten BG.
-
-Statut und Aufgaben des Eidgenössischen Instituts für Geistiges Eigentum
-
 172.010.31
+
+Organisation der Bundesverwaltung
 
 Art. 45 Abs. 2
 ...
-3. Das Bundesgesetz vom 30. März 19008 betreffend die gewerblichen Muster und
+3. Das Bundesgesetz vom 30. März 190012 betreffend die gewerblichen Muster und
 Modelle wird wie folgt geändert:
 Art. 10 Abs. 1 und 2
 1 ...
@@ -387,7 +412,7 @@ Art. 15 Abs. 2 Ziff. 2
 ...
 Art. 22 Abs. 2
 Aufgehoben
-4. Das Bundesgesetz vom 25. Juni 19549 betreffend die Erfindungspatente wird wie
+4. Das Bundesgesetz vom 25. Juni 195413 betreffend die Erfindungspatente wird wie
 folgt geändert:
 Art. 41
 ...
@@ -399,17 +424,11 @@ Art. 49 Abs. 3 und 4, Art. 55a, Art. 59a Abs. 2, Art. 96 Abs. 1bis, Art. 97 Bst.
 Art. 98 Abs. 2, Art. 105 Abs. 2 und Art. 119
 Aufgehoben
 
+12
+13
+
 8
-9
 
 [BS 2 873; AS 1956 805, 1962 459, 1988 1776 Anhang Ziff. I Bst. f, 1992 288 Anhang
 Ziff. 9, 1995 1784. AS 2002 1456 Anhang Ziff. I]
-SR 232.14. Die hiernach aufgeführten Änd. sind eingefügt imgenannten BG.
-
-7
-
-172.010.31
-
-8
-
-Organisation der Bundesverwaltung
+SR 232.14. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
