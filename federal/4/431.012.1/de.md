@@ -4,8 +4,8 @@ sr: "431.012.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100"
 title: "Verordnung vom 30. Juni 1993 über die Durchführung von statistischen Erhebungen des Bundes (Statistikerhebungsverordnung)"
 lang: "de"
-version: "2000-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100/20001101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2100_2100_2100-20001101-de-pdf-a.pdf"
+version: "2001-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100/20010801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2100_2100_2100-20010801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung
 über die Durchführung von statistischen Erhebungen
 des Bundes
-vom 30. Juni 1993 (Stand am 14. November 2000)
+vom 30. Juni 1993 (Stand am 24. Juli 2001)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 5 Absatz 1 und 6 Absatz 1 des Bundesstatistikgesetzes
@@ -73,8 +73,8 @@ SR 431.01
 Statistik
 
 2 Rechte und Pflichten dieser Institute und Organisationen werden in besonderen
-
 Verträgen geregelt. Bezüglich der Verwendung von personenbezogenen Daten verpflichten die Erhebungsorgane die Institute und Organisationen insbesondere:
+
 a.
 
 die Daten, die ihnen mitgeteilt oder die von ihnen im Rahmen ihres Auftrages erhoben werden, einzig zur Ausführung des Auftrages zu verwenden;
@@ -88,17 +88,17 @@ c.
 den Erhebungsorganen nach Beendigung des Auftrages alle Daten zurückzugeben und elektronisch gespeicherte Daten zu löschen.
 
 3 Die Erhebungsorgane vergewissern sich, dass die privaten Befragungsinstitute und
-
 Organisationen die erforderlichen technischen und organisatorischen Massnahmen
 zur Bearbeitung dieser Daten gemäss der Datenschutzverordnung vom 14. Juni
 19932 über die Datenbearbeitung im Auftrag getroffen haben.
+
 Art. 6
 
 Mitwirkung der Befragten
 
-1 Die zur Befragung ausgewählten natürlichen und juristischen Personen des privaten
+1 Die zur Befragung ausgewählten natürlichen und juristischen Personen des priva-
 
-und öffentlichen Rechts werden zur Teilnahme eingeladen. Die Auskunftspflicht
+ten und öffentlichen Rechts werden zur Teilnahme eingeladen. Die Auskunftspflicht
 richtet sich nach dem Anhang.
 2 Die ausgewählten natürlichen und juristischen Personen werden über den Charak-
 
@@ -111,9 +111,8 @@ chen Gründen nicht antworten kann, können geeignete Vertreter hinzugezogen wer
 die in Anstalten, Heimen und ähnlichen Kollektivhaushaltungen wohnen und nicht
 selber antworten können, erfolgt die Befragung der Vertreter im Einverständnis mit
 der Leitung.
-4 Namen und Vornamen der nach Absatz 3 befragten Personen werden nicht erho-
+4 Namen und Vornamen der nach Absatz 3 befragten Personen werden nicht erhoben.
 
-ben.
 Art. 7
 
 Geheimhaltungs- und Sorgfaltspflicht
@@ -145,9 +144,8 @@ Verwendung der Angaben
 1 Die Angaben aus den Erhebungen dürfen nur für statistische Zwecke verwendet
 
 werden. Die Ausnahmen sind im Anhang aufgeführt.
-2 Angaben, die nach der Verordnung vom 30. Juni 19933
+2 Angaben, die nach der Verordnung vom 30. Juni 19933 über das Betriebs- und
 
-über das Betriebs- und
 Unternehmensregister zur Nachführung dieses Registers notwendig sind, können Erhebungen bei Betrieben und Unternehmen entnommen werden, sofern diese vorgängig orientiert werden.
 Art. 9
 
@@ -195,12 +193,10 @@ Art. 12
 
 Kostenteilung
 
-1 Der Bund und gegebenenfalls mitinteressierte Stellen tragen die Kosten für
+1 Der Bund und gegebenenfalls mitinteressierte Stellen tragen die Kosten für die
 
-die
 Vorbereitung und Durchführung der Erhebungen, die Auswertung und die Veröffentlichung der Ergebnisse. Die Kantone und Gemeinden tragen je die aus ihrer
 Mitwirkung entstehenden Kosten.
-
 3
 
 SR 431.903
@@ -212,15 +208,15 @@ SR 431.903
 Statistik
 
 2 Die Kantone und Gemeinden tragen die Mehrkosten, die durch Zusatzerhebungen
-
 nach Artikel 4 entstehen. Davon abweichende Regelungen sind im Anhang aufgeführt.
+
 Art. 13
 
 Posttaxen für eidgenössische Zählungen
 
-1 Die Eidgenössische Finanzverwaltung entrichtet
+1 Die Eidgenössische Finanzverwaltung entrichtet die Posttaxen pauschal für fol-
 
-die Posttaxen pauschal für folgende Sendungen im Zusammenhang mit eidgenössischen Zählungen:
+gende Sendungen im Zusammenhang mit eidgenössischen Zählungen:
 a.
 
 Sendungen bis 20 kg im Verkehr zwischen Behörden und Amtsstellen des
@@ -378,26 +374,18 @@ Durchführung von statistischen Erhebungen des Bundes
 431.012.1
 
 Anhang27
-
 Erhebungsorgan:
 Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
-
-27
 
 Bundesamt für Statistik
 Statistik des jährlichen
 Bevölkerungsstandes (ESPOP)
-Ausgewählte Angaben aus Personenregistern über Bestand und Bewegungen (Geburten, Todesfälle,
+
+Erhebungsgegenstand:
+
+Ausgewählte Angaben aus
+Personenregistern über Bestand und
+Bewegungen (Geburten, Todesfälle,
 Zivilstandswechsel, Wanderungen,
 Erwerb des Schweizer Bürgerrechts,
 Umwandlung des Aufenthaltsstatus
@@ -405,25 +393,46 @@ etc.) der ständigen schweizerischen
 und ausländischen Bevölkerung sowie der nichtständigen ausländischen Bevölkerung (Saisonarbeiter,
 Kurzaufenthalter, Asylsuchende,
 Grenzgänger usw.)
+
+Art der Erhebung und Erhebungsmethode:
+
 Vollerhebung
+
+Befragte:
+
 Bundesamt für Ausländerfragen,
 Bundesamt für Flüchtlinge, Ständige
-Mission der Schweiz bei den
-internationalen Organisationen in
-Genf
+Mission der Schweiz bei den internationalen Organisationen in Genf
+
+Auskunftspflicht:
+
 Obligatorisch
+
+Zeitpunkt der Durchführung:
+
 –
+
+Periodizität:
+
 Laufend
+
+Mitwirkende bei der Durchführung:
+
 Kantone, Städte
+
+Besondere Bestimmungen:
+
 Keine
 
+27
+
 Bereinigt gemäss Ziff. I der V vom 29. Juni 1994 (AS 1994 1580), 27. Juni 1995
-(AS 1995 3490) und 26. Juni 1996 (AS 1996 2258), Anhang Ziff. 2 der Mineralölsteuerverordnung vom 20. Nov. 1996 (SR 641.611), Ziff. I der V vom 16. Juni 1997 (AS 1997
-1529), II 23 der V vom 1. Dez. 1997 (AS 1997 2779), I der V vom 8. Juni 1998
-(AS 1998 1750), Ziff. II 12 der V vom 25. Nov. 1998 (AS 1999 704), Ziff. I der V vom
-7. Juni 1999 (AS 1999 2117), Anhang Ziff. II 9 der Bundesinformatikverordnung vom
-23. Febr. 2000 (SR 172.010.58), Ziff. I der V vom 13. Juni 2000 (AS 2000 1723) und
-vom 18. Okt. 2000 (AS 2000 2619).
+(AS 1995 3490) und 26. Juni 1996 (AS 1996 2258), Anhang Ziff. 2 der Mineralölsteuerverordnung vom 20. Nov. 1996 (SR 641.611), Ziff. I der V vom 16. Juni 1997
+(AS 1997 1529), II 23 der V vom 1. Dez. 1997 (AS 1997 2779), I der V vom
+8. Juni 1998 (AS 1998 1750), Ziff. II 12 der V vom 25. Nov. 1998 (AS 1999 704),
+Ziff. I der V vom 7. Juni 1999 (AS 1999 2117), Anhang Ziff. II 9 der Bundesinformatikverordnung vom 23. Febr. 2000 (SR 172.010.58), Ziff. I der V vom 13. Juni 2000
+(AS 2000 1723), vom 18. Okt. 2000 (AS 2000 2619) und vom 15. Juni 2001, in Kraft seit
+1. Aug. 2001 (AS 2001 1695).
 
 7
 
@@ -431,86 +440,121 @@ vom 18. Okt. 2000 (AS 2000 2619).
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-
-Besondere Bestimmungen:
-
-8
 
 Statistik
 
 Bundesamt für Statistik
 Statistik der Geburten
+
+Erhebungsgegenstand:
+
 Ausgewählte Angaben, die für die
-Führung der Register benötigt werden, sowie Art und Ort der Geburt
-bzw. Name der Hebamme, Nummer
-im Hebammentagebuch, Körperlänge und Gewicht des Kindes; Eheschliessungs- und Geburtsdatum der
-Eltern, Zahl vorangegangener Lebendgeburten und Datum der letzten
-Lebendgeburt; Zivilstand und Konfession der Mutter. Bei Totgeburten
-ist zusätzlich zu melden: Beruf und
-Stellung im Beruf der Eltern; Ursache(n) der Totgeburt; Name, Adresse und Unterschrift des zuständigen
-Arztes bzw. der zuständigen Hebamme
+Führung der Register benötigt
+werden, sowie Art und Ort der
+Geburt bzw. Name der Hebamme,
+Nummer im Hebammentagebuch,
+Körperlänge und Gewicht des
+Kindes; Eheschliessungs- und
+Geburtsdatum der Eltern, Zahl vorangegangener Lebendgeburten und
+Datum der letzten Lebendgeburt;
+Zivilstand und Konfession der
+Mutter. Bei Totgeburten ist zusätzlich zu melden: Beruf und Stellung
+im Beruf der Eltern; Ursache(n) der
+Totgeburt; Name, Adresse und
+Unterschrift des zuständigen Arztes
+bzw. der zuständigen Hebamme
+
+Art der Erhebung und Erhebungsmethode:
+
 Vollerhebung
+
+Befragte:
+
 Zivilstandsämter, Ärzte/Hebammen,
 Bundesämter für Ausländerfragen
 und für Flüchtlinge
+
+Auskunftspflicht:
+
 Obligatorisch
+
+Zeitpunkt der Durchführung:
+
 –
+
+Periodizität:
+
 Laufend
-Eidgenössisches Amt für das Zivilstandswesen und andere Bundesstellen, Kantonale Aufsichtsbehörden
-im Zivilstandswesen, Kantone,
-Städte
-Rückfragen von Statistikstellen, Forschern oder Forschungsstellen kann
-das Bundesamt auf deren Begehren
-an den zuständigen Arzt weiterleiten. Für medizinische Forschungen
-dürfen die Erhebungspapiere der
-Totgeborenen in Abweichung zu
-Artikel 11 auch nach Abschluss der
-Verarbeitung aufbewahrt werden
+
+Mitwirkende bei der Durchführung:
+
+Eidgenössisches Amt für das Zivilstandswesen und andere Bundesstellen, Kantonale Aufsichtsbehörden im Zivilstandswesen,
+Kantone, Städte
+
+Besondere Bestimmungen:
+
+Rückfragen von Statistikstellen,
+Forschern oder Forschungsstellen
+kann das Bundesamt auf deren
+Begehren an den zuständigen Arzt
+weiterleiten. Für medizinische
+Forschungen dürfen die Erhebungspapiere der Totgeborenen in
+Abweichung zu Artikel 11 auch
+nach Abschluss der Verarbeitung
+aufbewahrt werden
+
+8
 
 Durchführung von statistischen Erhebungen des Bundes
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
 
 431.012.1
 
 Bundesamt für Statistik
 Gesundheitszustand
 der Lebendgeborenen
+
+Erhebungsgegenstand:
+
 Schwangerschaftsdauer, Anzahl
-vorausgegangener Schwangerschaften, Verlegung der Mutter oder des
-Kindes vor oder nach der Geburt,
-kongenitale Missbildungen, Ort der
-Geburt sowie Angaben, die eine
-Verbindung mit der Statistik der
-Geburten und der Medizinischen
+vorausgegangener Schwangerschaften, Verlegung der Mutter oder
+des Kindes vor oder nach der
+Geburt, kongenitale Missbildungen,
+Ort der Geburt sowie Angaben, die
+eine Verbindung mit der Statistik
+der Geburten und der Medizinischen
 Statistik der Krankenhäuser ermöglichen.
+
+Art der Erhebung und Erhebungsmethode:
+
 Vollerhebung
+
+Befragte:
+
 Ärzte und Hebammen
+
+Auskunftspflicht:
+
 Obligatorisch
+
+Zeitpunkt der Durchführung:
+
 –
+
+Periodizität:
+
 laufend
+
+Mitwirkende bei der Durchführung:
+
 –
-Rückfragen von Statistik- oder Forschungsstellen kann das Bundesamt
-an den zuständigen Arzt weiterleiten
+
+Besondere Bestimmungen:
+
+Rückfragen von Statistik- oder
+Forschungsstellen kann das Bundesamt an den zuständigen Arzt weiterleiten
 
 9
 
@@ -519,65 +563,91 @@ an den zuständigen Arzt weiterleiten
 Erhebungsorgan:
 Bezeichnung der Erhebung:
 
-Erhebungsgegenstand:
-
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-
-Besondere Bestimmungen:
-
-10
-
 Statistik
 
 Bundesamt für Statistik
 Statistik der Anerkennungen
 und Feststellungen
 der Vaterschaft
+
+Erhebungsgegenstand:
+
 Ausgewählte Angaben, die für die
 Führung der Register benötigt
 werden
+
+Art der Erhebung und Erhebungsmethode:
+
 Vollerhebung
+
+Befragte:
+
 Zivilstandsämter
+
+Auskunftspflicht:
+
 Obligatorisch
+
+Zeitpunkt der Durchführung:
+
 –
+
+Periodizität:
+
 Laufend
-Eidgenössisches Amt für das
-Zivilstandswesen, kantonale
-Aufsichtsbehörden im
-Zivilstandswesen, Kantone, Städte
+
+Mitwirkende bei der Durchführung:
+
+Eidgenössisches Amt für das Zivilstandswesen, kantonale Aufsichtsbehörden im Zivilstandswesen,
+Kantone, Städte
+
+Besondere Bestimmungen:
+
 Keine
+
+10
 
 Durchführung von statistischen Erhebungen des Bundes
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
 
 431.012.1
 
 Bundesamt für Statistik
 Statistik der Adoptionen
-Ausgewählte Angaben aus den Adoptionsverfügungen der zuständigen
-Behörden
+
+Erhebungsgegenstand:
+
+Ausgewählte Angaben aus den
+Adoptionsverfügungen der zuständigen Behörden
+
+Art der Erhebung und Erhebungsmethode:
+
 Vollerhebung
+
+Befragte:
+
 Eidgenössisches Amt für das Zivilstandswesen
+
+Auskunftspflicht:
+
 Obligatorisch
+
+Zeitpunkt der Durchführung:
+
 –
+
+Periodizität:
+
 Laufend
+
+Mitwirkende bei der Durchführung:
+
 Bundesamt für Ausländerfragen
+
+Besondere Bestimmungen:
+
 Keine
 
 11
@@ -586,66 +656,101 @@ Keine
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-
-Besondere Bestimmungen:
-
-12
 
 Statistik
 
 Bundesamt für Statistik
 Statistik der Heiraten
+
+Erhebungsgegenstand:
+
 Ausgewählte Angaben, die für die
-Führung der Register benötigt werden, sowie Konfession der Brautleute
+Führung der Register benötigt
+werden, sowie Konfession der
+Brautleute
+
+Art der Erhebung und Erhebungsmethode:
+
 Vollerhebung
+
+Befragte:
+
 Zivilstandsämter, Bundesämter für
 Ausländerfragen und für Flüchtlinge
+
+Auskunftspflicht:
+
 Obligatorisch
+
+Zeitpunkt der Durchführung:
+
 –
+
+Periodizität:
+
 Laufend
-Eidgenössisches Amt für das Zivilstandswesen und andere Bundesstellen, Kantonale Aufsichtsbehörden
-im Zivilstandswesen, Kantone,
-Städte
+
+Mitwirkende bei der Durchführung:
+
+Eidgenössisches Amt für das Zivilstandswesen und andere Bundesstellen, Kantonale Aufsichtsbehörden im Zivilstandswesen,
+Kantone, Städte
+
+Besondere Bestimmungen:
+
 Keine
+
+12
 
 Durchführung von statistischen Erhebungen des Bundes
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
 
-Erhebungsgegenstand:
-
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
-
 431.012.1
 
 Bundesamt für Statistik
 Statistik der Scheidungen,
-Trennungen, Ungültigerklärungen von Ehen und Klageabweisungen
-Ausgewählte Angaben aus den Unterlagen der Gerichte sowie Ort und
-Datum der Trauung, Wohnort; Heimatstaat des Mannes und der Frau
-vor der Eheschliessung sowie zum
-Zeitpunkt des Urteils; Zahl der Lebendgeborenen und Ort sowie Geburtsdatum der unmündigen Kinder
+Trennungen, Ungültigerklärungen von Ehen und
+Klageabweisungen
+
+Erhebungsgegenstand:
+
+Ausgewählte Angaben aus den
+Unterlagen der Gerichte sowie Ort
+und Datum der Trauung, Wohnort;
+Heimatstaat des Mannes und der
+Frau vor der Eheschliessung sowie
+zum Zeitpunkt des Urteils; Zahl der
+Lebendgeborenen und Ort sowie
+Geburtsdatum der unmündigen
+Kinder
+
+Art der Erhebung und Erhebungsmethode:
+
 Vollerhebung
+
+Befragte:
+
 Gerichte
+
+Auskunftspflicht:
+
 Obligatorisch
+
+Zeitpunkt der Durchführung:
+
 –
+
+Periodizität:
+
 Laufend
+
+Mitwirkende bei der Durchführung:
+
 Bundesamt für Ausländerfragen
+
+Besondere Bestimmungen:
+
 Keine
 
 13
@@ -654,69 +759,85 @@ Keine
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-
-Besondere Bestimmungen:
-
-14
 
 Statistik
 
 Bundesamt für Statistik
 Statistik der Todesfälle
 und Todesursachen
+
+Erhebungsgegenstand:
+
 Ausgewählte Angaben, die für die
-Führung der Register benötigt werden, sowie Name und Adresse des
-Todesortes (Spital/Heim) oder des
-behandelnden Arztes, Geburtsstunde, Konfession, Datum des
-letzten Zivilstandswechsels; Geburtsdatum und Staatsangehörigkeit
-des überlebenden Ehegatten; Beruf
-und Stellung im Beruf des Verstorbenen; Todesursache(n) und
+Führung der Register benötigt
+werden, sowie Name und Adresse
+des Todesortes (Spital/Heim) oder
+des behandelnden Arztes, Geburtsstunde, Konfession, Datum des
+letzten Zivilstandswechsels;
+Geburtsdatum und Staatsangehörigkeit des überlebenden Ehegatten;
+Beruf und Stellung im Beruf des
+Verstorbenen; Todesursache(n) und
 Grundlage der Diagnose; Datum von
 Verkehrsunfällen, die den Tod
 (mit)verursachten; Name, Adresse
 und Unterschrift des Arztes, der die
 Todesursache gemeldet hat
+
+Art der Erhebung und Erhebungsmethode:
+
 Vollerhebung
+
+Befragte:
+
 Zivilstandsämter, Ärzte, Bundesämter für Ausländerfragen und für
 Flüchtlinge, Politische Direktion des
 Eidgenössische Departements für
 auswärtige Angelegenheiten
+
+Auskunftspflicht:
+
 Obligatorisch
+
+Zeitpunkt der Durchführung:
+
 –
+
+Periodizität:
+
 Laufend
-Eidgenössisches Amt für das Zivilstandswesen und andere Bundesstellen, Kantonale Aufsichtsbehörden
-im Zivilstandswesen, Kantone,
-Städte
+
+Mitwirkende bei der Durchführung:
+
+Eidgenössisches Amt für das Zivilstandswesen und andere Bundesstellen, Kantonale Aufsichtsbehörden im Zivilstandswesen,
+Kantone, Städte
+
+Besondere Bestimmungen:
+
 1. Stehen Todesfälle im Zusammenhang mit einer übertragbaren Krankheit, die gemäss Melde-Verordnung
-vom 21. September 1987 (SR
-818.141.1 ) der Auskunfts- oder
-Meldepflicht unterstellt ist, so gibt
-das Bundesamt für Statistik in Abweichung zu
+vom 13. Januar 1999 (SR 818.141.1)
+der Auskunfts- oder Meldepflicht
+unterstellt ist, so gibt das Bundesamt
+für Statistik in Abweichung zu
+
+14
 
 Durchführung von statistischen Erhebungen des Bundes
 
 431.012.1
 
-Artikel 8 dem Bundesamt für Gesundheit28 die zur Erfüllung seiner
-Aufgaben notwendigen Angaben
-weiter. Das Bundesamt für Gesundheit darf die Personendaten nicht
-weitergeben. Es vernichtet sie nach
-Abschluss der Abklärungen.
+Artikel 8 dem Bundesamt für
+Gesundheit28 die zur Erfüllung
+seiner Aufgaben notwendigen Angaben weiter. Das Bundesamt für
+Gesundheit darf die Personendaten
+nicht weitergeben. Es vernichtet sie
+nach Abschluss der Abklärungen.
 2. Für die medizinische Forschung
 dürfen die Erhebungspapiere in Abweichung zu Artikel 11 auch nach
 Abschluss der Verarbeitung aufbewahrt werden.
 3. Rückfragen von Statistikstellen,
 Forschern oder Forschungsstellen
-kann das Bundesamt auf deren Begehren an den zuständigen Arzt
+kann das Bundesamt auf deren
+Begehren an den zuständigen Arzt
 weiterleiten
 
 28
@@ -730,62 +851,92 @@ ganzen Erlass berücksichtigt.
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
-
-16
 
 Statistik
 
 Bundesamt für Statistik
-Amtliches Verzeichnis der Zivilstandskreise der Schweiz
+Amtliches Verzeichnis der
+Zivilstandskreise der Schweiz
+
+Erhebungsgegenstand:
+
 Name der Zivilstandskreise, Name
-der Heimatgemeinden und der politischen Gemeinden je Zivilstandskreis
+der Heimatgemeinden und der
+politischen Gemeinden je Zivilstandskreis
+
+Art der Erhebung und Erhebungsmethode:
+
 Vollerhebung
+
+Befragte:
+
 Aufsichtsbehörden im Zivilstandswesen, Zivilstandsämter
+
+Auskunftspflicht:
+
 Obligatorisch
+
+Zeitpunkt der Durchführung:
+
 –
+
+Periodizität:
+
 Laufend
+
+Mitwirkende bei der Durchführung:
+
 –
+
+Besondere Bestimmungen:
+
 Keine
+
+16
 
 Durchführung von statistischen Erhebungen des Bundes
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
 
-Erhebungsgegenstand:
-
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
-
 431.012.1
 
 Bundesamt für Statistik
 Statistik der Wanderungen der
 schweizerischen Wohnbevölkerung
+
+Erhebungsgegenstand:
+
 Weg- und zugewanderte Personen
-nach Herkunftsort oder -land, Zielort oder -land sowie demographischen und sozioökonomischen
-Merkmalen der Personen und ihrer
-Angehörigen
+nach Herkunftsort oder -land, Zielort oder -land sowie demographischen und sozioökonomischen Merkmalen der
+Personen und ihrer Angehörigen
+
+Art der Erhebung und Erhebungsmethode:
+
 Vollerhebung
+
+Befragte:
+
 Gemeinden
+
+Auskunftspflicht:
+
 Obligatorisch
+
+Zeitpunkt der Durchführung:
+
 –
+
+Periodizität:
+
 Laufend
+
+Mitwirkende bei der Durchführung:
+
 Kantone
+
+Besondere Bestimmungen:
+
 Das Bundesamt kann mit Kantonen,
 bei denen die Anforderungen für die
 Mitteilung von Einzelangaben noch
@@ -799,47 +950,54 @@ treffen.
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
-
-18
 
 Statistik
 
 Bundesamt für Statistik
 Amtliches Gemeindeverzeichnis der Schweiz
+
+Erhebungsgegenstand:
+
 Name der politischen Gemeinde (mit
 Gemeinde-Nr.), Gliederung nach
-Kantonen und Bezirken. Neu entstandene politische Gemeinden, aufgehobene politische Gemeinden
+Kantonen und Bezirken. Neu
+entstandene politische Gemeinden,
+aufgehobene politische Gemeinden
+
+Art der Erhebung und Erhebungsmethode:
+
 Vollerhebung
+
+Befragte:
+
 Eidgenössische Vermessungsdirektion
+
+Auskunftspflicht:
+
 Obligatorisch
+
+Zeitpunkt der Durchführung:
+
 –
+
+Periodizität:
+
 Laufend
+
+Mitwirkende bei der Durchführung:
+
 –
+
+Besondere Bestimmungen:
+
 Keine
+
+18
 
 Durchführung von statistischen Erhebungen des Bundes
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
-
-Erhebungsgegenstand:
-
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
 
 431.012.1
 
@@ -847,15 +1005,42 @@ Bundesamt für Statistik
 Staaten- und Gebietsschlüssel
 für personenbezogene
 Statistiken des Bundes
+
+Erhebungsgegenstand:
+
 Name der Staaten und Gebiete,
-Gliederung nach Kontinenten, unselbständige Gebiete nach Kontinenten, alle Gebiete nach Kontinenten
+Gliederung nach Kontinenten,
+unselbständige Gebiete nach
+Kontinenten, alle Gebiete nach
+Kontinenten
+
+Art der Erhebung und Erhebungsmethode:
+
 Vollerhebung
+
+Befragte:
+
 Eidgenössisches Departement für
 auswärtige Angelegenheiten
+
+Auskunftspflicht:
+
 Obligatorisch
+
+Zeitpunkt der Durchführung:
+
 –
+
+Periodizität:
+
 Laufend
+
+Mitwirkende bei der Durchführung:
+
 –
+
+Besondere Bestimmungen:
+
 Keine
 
 19
@@ -864,74 +1049,117 @@ Keine
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-
-Art der Erhebung und Erhebungsmethode:
-
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
-
-20
 
 Statistik
 
 Bundesamt für Statistik
-Arealstatistik der Schweiz
-1992–1997
-Hektarweise Bestimmung der Bodennutzung nach ca. 70 Nutzungsklassen für das Gebiet der ganzen
-Schweiz
-Stichprobenerhebung; Stichprobenpunkte in der Landschaft, als repräsentativ für je eine Hektare Landesfläche betrachtet
-Ohne Befragung
-–
-1993 bis 1999
-Alle zwölf Jahre
-Bundesamt für Landestopographie
-Keine
+Schweizerische Arbeitskräfteerhebung (SAKE)
 
-Durchführung von statistischen Erhebungen des Bundes
-
-Erhebungsorgan:
-Bezeichnung der Erhebung:
 Erhebungsgegenstand:
 
-Art der Erhebung und Erhebungsmethode:
-
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
-
-431.012.1
-
-Bundesamt für Statistik
-Schweizerische Arbeitskräfteerhebung (SAKE)
 Arbeitsmarktstatus, Indikatoren zur
 Erwerbssituation, Arbeitssuche,
 Weiterbildung, unbezahlte Arbeit,
-Migration und weitere soziodemographische und ökonomische Merkmale zur Bestimmung der Lebenslage der Zielperson und Haushaltsmitglieder
-Repräsentative Stichprobe von mindestens 15 000 Haushalten, telefonische Befragung
+Migration und weitere soziodemographische und ökonomische
+Merkmale zur Bestimmung der
+Lebenslage der Zielperson und
+Haushaltsmitglieder
+
+Art der Erhebung und Erhebungsmethode:
+
+Repräsentative Stichprobe von
+Haushalten, telefonische Befragung
+
+Befragte:
+
 Personen in Privathaushalten
+
+Auskunftspflicht:
+
 Freiwillig
+
+Zeitpunkt der Durchführung:
+
 –
+
+Periodizität:
+
 Jährlich
+
+Mitwirkende bei der Durchführung:
+
 Befragungsinstitute
+
+Besondere Bestimmungen:
+
 Bei Personen, die während mehreren
 Jahren an der Erhebung teilnehmen,
 dürfen Personenbezeichnung und
-Antworten aus dem Vorjahr
-wiederverwendet werden. Personen,
-die während mehrerer Jahre an der
+Antworten aus dem Vorjahr wiederverwendet werden. Personen, die
+während mehrerer Jahre an der
 Erhebung teilnehmen, wird eine
 Entschädigung ausgerichtet. Die
 SAKE des Jahres 2001 dient als
 Kontrollerhebung der Volkszählung
 2000.
+
+20
+
+Durchführung von statistischen Erhebungen des Bundes
+
+431.012.1
+
+Erhebungsorgan:
+
+Bundesamt für Statistik
+
+Bezeichnung der Erhebung:
+
+Syntheseerhebung soziale Sicherheit und Arbeitsmarkt (SESAM)
+
+Erhebungsgegenstand:
+
+Arbeitsmarktstatus, Indikatoren zur
+Erwerbssituation, Arbeitssuche,
+Weiterbildung, unbezahlte Arbeit,
+Migration und weitere soziodemographische und ökonomische
+Merkmale zur Bestimmung der
+Lebenslage der Zielperson und
+Haushaltsmitglieder, Einkommen,
+Beiträge sowie Renten und
+Leistungen der Sozialversicherungen
+
+Art der Erhebung und Erhebungsmethode:
+
+Verknüpfung von Informationen aus
+folgenden Datenquellen: Schweizerische Arbeitskräfteerhebung,
+Register der Sozialversicherungen
+
+Befragte:
+
+–
+
+Auskunftspflicht:
+
+–
+
+Zeitpunkt der Durchführung:
+
+–
+
+Periodizität:
+
+Jährlich
+
+Mitwirkende bei der Durchführung:
+
+Arbeitslosenversicherung
+(AVAM/ASAL), Bundesamt für
+Sozialversicherung, Zentrale Ausgleichsstelle der AHV/IV
+
+Besondere Bestimmungen:
+
+–
 
 21
 
@@ -948,7 +1176,8 @@ Statistik der Gesamtarbeitsverträge (GAV)
 Erhebungsgegenstand:
 
 Inhalt der Gesamtarbeitsverträge,
-Tariflöhne, Minimallöhne, Ergebnisse der Lohnverhandlungen
+Tariflöhne, Minimallöhne,
+Ergebnisse der Lohnverhandlungen
 
 Art der Erhebung und Erhebungsmethode:
 
@@ -986,31 +1215,59 @@ Durchführung von statistischen Erhebungen des Bundes
 Erhebungsorgan:
 Bezeichnung der Erhebung:
 
-Erhebungsgegenstand:
-
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
-
 431.012.1
 
-Bundesamt für Statistik
+Sammelstelle für die Statistik
+der Unfallversicherung
 Statistik der Lohnentwicklung
 aufgrund von Unfallmeldungen
-Löhne, Arbeitszeit, Informationen
-über die Arbeitnehmer und ihren
-Arbeitsplatz
+
+Erhebungsgegenstand:
+
+Löhne nach allen Komponenten, die
+im Schweizerischen Lohnstatistiksystem definiert sind (inklusive
+Löhne die höher als der maximal
+versicherte Verdienst sind), Arbeitszeit (Betriebsübliche Arbeitszeit,
+vertragliche Arbeitszeit und
+Beschäftigungsgrad des Versicherten), Informationen über die
+Arbeitnehmer (Geschlecht,
+Geburstdatum, Zivilstand,
+Nationalität, Wohnort, Ausbildungsniveau, Anzahl unterhaltspflichtiger Kinder, Unfalldatum,
+Versicherungszweig) und ihren
+Arbeitsplatz (Arbeitsort, nötige
+Arbeitgeberinformationen zum
+Identifizieren der Wirtschaftsweige,
+Arbeitsbereich, ausgeübter Beruf,
+Anstellungsdatum, Anzahl Urlaubstage, berufliche Stellung, Art des
+Arbeitsvertrages)
+
+Art der Erhebung und Erhebungsmethode:
+
 Vollerhebung
+
+Befragte:
+
 Versicherer der Branche Unfallversicherung
+
+Auskunftspflicht:
+
 Obligatorisch
+
+Zeitpunkt der Durchführung:
+
 –
+
+Periodizität:
+
 Vierteljährlich
-Sammelstelle für die Statistik der
-Unfallversicherung
+
+Mitwirkende bei der Durchführung:
+
+Bundesamt für Statistik (verantwortlich für die Erstellung der
+Statistik)
+
+Besondere Bestimmungen:
+
 Keine
 
 23
@@ -1019,63 +1276,95 @@ Keine
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-Art der Erhebung und
-Erhebungsmethode:
-Befragte:
-
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
-
-24
 
 Statistik
 
 Bundesamt für Statistik
 Lohnstrukturerhebung
+
+Erhebungsgegenstand:
+
 Löhne, Arbeitszeit, personen- und
 arbeitsplatzbezogene Merkmale
+
+Art der Erhebung und
+Erhebungsmethode:
+
 Repräsentative Stichprobe
+
+Befragte:
+
 Unternehmen, Betriebe, öffentliche
 Verwaltungen, Betriebe des öffentlichen Rechts und andere öffentlichrechtliche Körperschaften
+
+Auskunftspflicht:
+
 Obligatorisch
+
+Zeitpunkt der Durchführung:
+
 –
+
+Periodizität:
+
 Alle zwei Jahre
+
+Mitwirkende bei der Durchführung:
+
 –
+
+Besondere Bestimmungen:
+
 Keine
+
+24
 
 Durchführung von statistischen Erhebungen des Bundes
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
 
 431.012.1
 
 Bundesamt für Statistik
 Befragung neu entstandener
 Unternehmungen
-Branche, Tätigkeitsbeginn, Beschäftigte nach Arbeitsort, Arbeitszeit
-und Geschlecht, Gründungsform
+
+Erhebungsgegenstand:
+
+Branche, Tätigkeitsbeginn,
+Beschäftigte nach Arbeitsort,
+Arbeitszeit und Geschlecht,
+Gründungsform
+
+Art der Erhebung und Erhebungsmethode:
+
 Vollerhebung
+
+Befragte:
+
 Arbeitsstätten und Unternehmen, die
-erstmals ins Betriebs- und Unternehmensregister aufgenommen werden
+erstmals ins Betriebs- und Unternehmensregister aufgenommen
+werden
+
+Auskunftspflicht:
+
 Obligatorisch
+
+Zeitpunkt der Durchführung:
+
 –
+
+Periodizität:
+
 Vierteljährlich
+
+Mitwirkende bei der Durchführung:
+
 Kantone, die ebenfalls Erstbefragungen durchführen
+
+Besondere Bestimmungen:
+
 In Abweichung zu Artikel 8 werden
 die notwendigen Angaben zur Nachführung des Betriebs- und Unternehmensregisters verwendet
 
@@ -1086,75 +1375,115 @@ die notwendigen Angaben zur Nachführung des Betriebs- und Unternehmensregisters
 Erhebungsorgan:
 Bezeichnung der Erhebung:
 
-Erhebungsgegenstand:
-
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
-
-26
-
 Statistik
 
 Bundesamt für Statistik
 Betriebszählung; sekundärer
-und tertiärer
-Wirtschaftssektor
+und tertiärer Wirtschaftssektor
+
+Erhebungsgegenstand:
+
 Anzahl Beschäftigte, Geschlecht und
 Heimat, Lehrlinge, Arbeitszeit; Art
 der wirtschaftlichen Tätigkeit;
 Rechtsformen, Verflechtung mit ausländischen Unternehmen, Jahr der
 Tätigkeitsaufnahme
+
+Art der Erhebung und Erhebungsmethode:
+
 Vollerhebung
+
+Befragte:
+
 Arbeitsstätten und Unternehmen des
 privaten und öffentlichen Sektors im
 sekundären und tertiären Sektor
+
+Auskunftspflicht:
+
 Obligatorisch
+
+Zeitpunkt der Durchführung:
+
 28. September 2001
-Alle drei bis vier Jahre
-(Hauptzählungen alle zehn Jahre)
+
+Periodizität:
+
+Alle drei bis vier Jahre (Hauptzählungen alle zehn Jahre)
+
+Mitwirkende bei der Durchführung:
+
 Kantonale Amtsstellen, Gemeinden
 (obligatorisch)
+
+Besondere Bestimmungen:
+
 In Abweichung zu Artikel 8 werden
-die notwendigen Angaben zur Nachführung des Betriebs- und Unternehmensregisters verwendet. Nicht
-weiter unterteilte Angaben über die
-Zahl von Unternehmen, Arbeitsstätten und Beschäftigten nach Wirtschaftsarten dürfen in Abweichung
-zu Artikel 10 veröffentlicht werden
+die notwendigen Angaben zur Nachführung des Betriebs- und Unternehmensregisters (BUR) verwendet.
+In Abweichung zu Artikel 9 dürfen
+die den Unternehmen und Betrieben
+im BUR zugeteilte Identifikationsnummer (BUR-Nr.), die vom BFS
+zugeordneten Wirtschaftszweige
+(NOGA-Code) sowie der Hinweis,
+ob es sich um den Hauptsitz eines
+Unternehmens oder einen Nebenbetrieb handelt bekanntgegeben
+werden, sofern die Unternehmen
+diese Weitergabe nicht ausdrücklich
+untersagen. Nicht weiter unterteilte
+Angaben über die Zahl von Unternehmen, Arbeitsstätten und
+Beschäftigten nach Wirtschaftsarten
+dürfen in Abweichung zu Artikel 10
+veröffentlicht werden.
+
+26
 
 Durchführung von statistischen Erhebungen des Bundes
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
 
 431.012.1
 
 Bundesamt für Statistik
 Beschäftigungsstatistik
+
+Erhebungsgegenstand:
+
 Anzahl Beschäftigte nach Arbeitsort, Arbeitszeit und Geschlecht;
 Mangel und Überfluss an Arbeitskräften nach Qualifikationskategorien; Beschäftigungsaussichten; Anzahl offene Stellen
+
+Art der Erhebung und Erhebungsmethode:
+
 Repräsentative Stichprobe
+
+Befragte:
+
 Arbeitsstätten und Unternehmen des
 privaten und öffentlichen Sektors
+
+Auskunftspflicht:
+
 Obligatorisch
+
+Zeitpunkt der Durchführung:
+
 –
+
+Periodizität:
+
 Vierteljährlich
+
+Mitwirkende bei der Durchführung:
+
 Organisationen der Wirtschaft,
 Befragungsinstitute
-Keine
+
+Besondere Bestimmungen:
+
+Bei einer finanziellen Beteiligung
+der Kantone wird die Stichprobe für
+die Ermittlung von kantonalen
+Ergebnissen aufgestockt.
 
 27
 
@@ -1162,60 +1491,90 @@ Keine
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
-
-28
 
 Statistik
 
 Bundesamt für Statistik
 Konkursstatistik
-Anzahl Konkurseröffnungen, -erledigungen; Konkursverluste in Franken; Anzahl Zahlungsbefehle, Pfändungsvollzug und Verwertungen
+
+Erhebungsgegenstand:
+
+Anzahl Konkurseröffnungen,
+-erledigungen; Konkursverluste in
+Franken; Anzahl Zahlungsbefehle,
+Pfändungsvollzug und Verwertungen
+
+Art der Erhebung und Erhebungsmethode:
+
 Vollerhebung
+
+Befragte:
+
 Kantonale Konkursämter
+
+Auskunftspflicht:
+
 Obligatorisch
+
+Zeitpunkt der Durchführung:
+
 –
+
+Periodizität:
+
 Jährlich
+
+Mitwirkende bei der Durchführung:
+
 –
+
+Besondere Bestimmungen:
+
 Keine
+
+28
 
 Durchführung von statistischen Erhebungen des Bundes
 
-Erhebungsorgan:
-Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
-
 431.012.1
 
+Bezeichnung der Erhebung:
+
 Bundesamt für Statistik
-Produzenten- und
-Importpreise
+Produzenten- und Importpreise
+
+Erhebungsgegenstand:
+
 Preise ab Produzent und ab Zoll
+
+Art der Erhebung und Erhebungsmethode:
+
 Teilerhebung
-Private und öffentliche
-Unternehmen und Betriebe,
-Organisationen der Wirtschaft,
-Verwaltungsstellen
-Freiwillig
+
+Befragte:
+
+Private und öffentliche Unternehmen und Betriebe, Organisationen der Wirtschaft, Verwaltungsstellen
+
+Auskunftspflicht:
+
+Obligatorisch
+
+Zeitpunkt der Durchführung:
+
 –
+
+Erhebungsorgan:
+
+Periodizität:
+
 Monatlich
+
+Mitwirkende bei der Durchführung:
+
 Organisationen der Wirtschaft
+
+Besondere Bestimmungen:
+
 Keine
 
 29
@@ -1224,62 +1583,89 @@ Keine
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
-
-30
 
 Statistik
 
 Bundesamt für Statistik
 Landesindex
 der Konsumentenpreise
+
+Erhebungsgegenstand:
+
 Entwicklung der Konsumentenpreise von Waren und Dienstleistungen, die für die privaten
 Haushalte von Bedeutung sind
+
+Art der Erhebung und Erhebungsmethode:
+
 Teilerhebung
-Private und öffentliche
-Unternehmen und Betriebe,
-Verwaltungsstellen,
-Branchenorganisationen
+
+Befragte:
+
+Private und öffentliche Unternehmen und Betriebe, Verwaltungsstellen, Branchenorganisationen
+
+Auskunftspflicht:
+
 Obligatorisch
+
+Zeitpunkt der Durchführung:
+
 –
+
+Periodizität:
+
 Monatlich
+
+Mitwirkende bei der Durchführung:
+
 Private Auftragnehmer
+
+Besondere Bestimmungen:
+
 Keine
+
+30
 
 Durchführung von statistischen Erhebungen des Bundes
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
 
 431.012.1
 
 Bundesamt für Statistik
 Mietpreise, laufende Erhebung
+
+Erhebungsgegenstand:
+
 Mietpreise und Strukturdaten von
 Wohnungen
+
+Art der Erhebung und Erhebungsmethode:
+
 Repräsentative Stichprobe
+
+Befragte:
+
 Vermieter, Mieter
+
+Auskunftspflicht:
+
 Obligatorisch
+
+Zeitpunkt der Durchführung:
+
 –
+
+Periodizität:
+
 Vierteljährlich
+
+Mitwirkende bei der Durchführung:
+
 Befragungsinstitute
+
+Besondere Bestimmungen:
+
 Erhebung im Rahmen des Landesindexes
 
 31
@@ -1289,66 +1675,92 @@ Erhebung im Rahmen des Landesindexes
 Erhebungsorgan:
 Bezeichnung der Erhebung:
 
-Erhebungsgegenstand:
-
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
-
-32
-
 Statistik
 
 Bundesamt für Statistik
-Preiserhebungen für
-internationale Preis- und
-Kaufkraftvergleiche
+Preiserhebungen für internationale Preis- und Kaufkraftvergleiche
+
+Erhebungsgegenstand:
+
 Die für die Verwender (private
-Haushalte, öffentlicher Sektor, Unternehmen) massgebenden Preise
+Haushalte, öffentlicher Sektor,
+Unternehmen) massgebenden Preise
 von Konsum- und Investitionsgütern
+
+Art der Erhebung und Erhebungsmethode:
+
 Teilerhebung
-Private und öffentliche
-Unternehmen und Betriebe,
-Organisationen der Wirtschaft,
-Verwaltungsstellen
+
+Befragte:
+
+Private und öffentliche Unternehmen und Betriebe, Organisationen der Wirtschaft, Verwaltungsstellen
+
+Auskunftspflicht:
+
 Freiwillig
+
+Zeitpunkt der Durchführung:
+
 –
+
+Periodizität:
+
 Jährlich
+
+Mitwirkende bei der Durchführung:
+
 –
+
+Besondere Bestimmungen:
+
 Die Erhebung erfolgt in Zusammenarbeit mit der Organisation für wirtschaftliche Zusammenarbeit und
 Entwicklung (OECD), der EU und
 den beteiligten Ländern
+
+32
 
 Durchführung von statistischen Erhebungen des Bundes
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
 
 431.012.1
 
 Bundesamt für Statistik
 Mietpreise, Strukturerhebung
+
+Erhebungsgegenstand:
+
 Mietpreise und Strukturdaten von
 Wohnungen
-Repräsentative Stichprobe zur Ermittlung regionaler Resultate
+
+Art der Erhebung und Erhebungsmethode:
+
+Repräsentative Stichprobe zur
+Ermittlung regionaler Resultate
+
+Befragte:
+
 Vermieter, Mieter
+
+Auskunftspflicht:
+
 Obligatorisch
-Erstmals 1995
+
+Zeitpunkt der Durchführung:
+
+–
+
+Periodizität:
+
 Alle zwei bis drei Jahre
-Kantone, Gemeinden (obligatorisch)
+
+Mitwirkende bei der Durchführung:
+
+–
+
+Besondere Bestimmungen:
+
 Keine
 
 33
@@ -1357,130 +1769,187 @@ Keine
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
-
-34
 
 Statistik
 
 Bundesamt für Statistik
 Schweizerischer Baupreisindex
+
+Erhebungsgegenstand:
+
 Produzentenpreise der wesentlichen
 Bauleistungen der wichtigsten Bauwerkstypen im Hoch- und Tiefbau,
 gesamtschweizerische und regionale
 Resultate
+
+Art der Erhebung und Erhebungsmethode:
+
 Teilerhebung
+
+Befragte:
+
 Unternehmungen, öffentliche und
-private Bauherren, Banken,
-Versicherungen, Dienste der Bundesund Kantonsverwaltungen,
+private Bauherren, Banken, Versicherungen, Dienste der Bundesund Kantonsverwaltungen,
 Architekten und Ingenieure
-Freiwillig
-Erstmals 1998
+
+Auskunftspflicht:
+
+Obligatorisch
+
+Zeitpunkt der Durchführung:
+
+–
+
+Periodizität:
+
 Halbjährlich
+
+Mitwirkende bei der Durchführung:
+
 Organisationen der Bauwirtschaft
+
+Besondere Bestimmungen:
+
 Keine
+
+34
 
 Durchführung von statistischen Erhebungen des Bundes
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
 
 431.012.1
 
 Bundesamt für Statistik
 Produktions-, Auftrags-,
 Umsatz- und Lagerstatistik
+
+Erhebungsgegenstand:
+
 Angaben über Produktion, Aufträge,
 Umsätze und Fertigwarenlager
+
+Art der Erhebung und Erhebungsmethode:
+
 Repräsentative Stichprobe
+
+Befragte:
+
 Unternehmungen, Organisationen
 der Wirtschaft
+
+Auskunftspflicht:
+
 Obligatorisch
+
+Zeitpunkt der Durchführung:
+
 –
-Vierteljährlich
-(Schlachtungsstatistik monatlich)
+
+Periodizität:
+
+Vierteljährlich (Schlachtungsstatistik monatlich)
+
+Mitwirkende bei der Durchführung:
+
 Organisationen der Wirtschaft
+
+Besondere Bestimmungen:
+
 Keine
 
 35
 
 431.012.1
 
-Erhebungsorgan:
-Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-Art der Erhebung und Erhebungsmethode:
-
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
-
-36
-
 Statistik
+
+Bezeichnung der Erhebung:
 
 Bundesamt für Statistik
 Produktions- und Wertschöpfungsstatistik
+
+Erhebungsgegenstand:
+
 Buchhaltungsdaten, Beschäftigte
-Vollerhebung für grosse und repräsentative Stichprobe für mittlere und
-kleine Unternehmungen
+
+Art der Erhebung und Erhebungsmethode:
+
+Vollerhebung für grosse und
+repräsentative Stichprobe für
+mittlere und kleine Unternehmungen
+
+Erhebungsorgan:
+
+Befragte:
+
 Unternehmungen
+
+Auskunftspflicht:
+
 Freiwillig
+
+Zeitpunkt der Durchführung:
+
 –
+
+Periodizität:
+
 Jährlich
+
+Mitwirkende bei der Durchführung:
+
 Organisationen der Wirtschaft
+
+Besondere Bestimmungen:
+
 Keine
+
+36
 
 Durchführung von statistischen Erhebungen des Bundes
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung
-Besondere Bestimmungen:
 
 431.012.1
 
 Bundesamt für Statistik
 Detailhandelsumsätze,
 Konjunkturerhebung
-Wertmässige Umsätze in Detailhandel
-und verwandten Wirtschaftszweigen
-nach Produktgruppen, Anzahl
-Verkaufsstellen, Öffnungsdauer
+
+Erhebungsgegenstand:
+
+Wertmässige Umsätze in Detailhandel und verwandten Wirtschaftszweigen nach Produktgruppen, Anzahl Verkaufsstellen, Öffnungsdauer
+
+Art der Erhebung und Erhebungsmethode:
+
 Repräsentative Stichprobe
+
+Befragte:
+
 Unternehmen und Betriebe des
 Detailhandels
+
+Auskunftspflicht:
+
 Obligatorisch
+
+Zeitpunkt der Durchführung:
+
 –
+
+Periodizität:
+
 Monatlich
+
+Mitwirkende bei der Durchführung
+
 Organisationen der Wirtschaft
+
+Besondere Bestimmungen:
+
 keine
 
 37
@@ -1498,17 +1967,13 @@ Strukturerhebung
 
 Erhebungsgegenstand:
 
-Wertmässige Umsätze in
-Detailhandel und verwandten
-Wirtschaftszweigen nach
-Produktegruppen, Verkaufsfläche,
-Zahl der Beschäftigten
+Wertmässige Umsätze in Detailhandel und verwandten Wirtschaftszweigen nach Produktegruppen,
+Verkaufsfläche, Zahl der
+Beschäftigten
 
 Art der Erhebung und Erhebungsmethode:
 
-Repräsentative Stichprobe,
-Vollerhebung bei grösseren
-Unternehmen
+Repräsentative Stichprobe, Vollerhebung bei grösseren Unternehmen
 
 Befragte:
 
@@ -1541,30 +2006,46 @@ Durchführung von statistischen Erhebungen des Bundes
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
 
 431.012.1
 
 Bundesamt für Statistik
 Einkommens- und
 Verbrauchserhebung
+
+Erhebungsgegenstand:
+
 Einnahmen und Ausgaben von
 privaten Haushalten, Mengenverbrauch von ausgewählten Gütern,
 Strukturdaten von Haushalten und
 Personen, Konsum- und Sparverhalten, Sonderthemen
+
+Art der Erhebung und Erhebungsmethode:
+
 Repräsentative Stichprobe
+
+Befragte:
+
 Privathaushalte
+
+Auskunftspflicht:
+
 Freiwillig
+
+Zeitpunkt der Durchführung:
+
+-
+
+Periodizität:
+
 Jährlich
+
+Mitwirkende bei der Durchführung:
+
 Befragungsinstitute
+
+Besondere Bestimmungen:
+
 Keine
 
 39
@@ -1598,7 +2079,7 @@ Obligatorisch
 
 Zeitpunkt der Durchführung:
 
-Ab 2000
+–
 
 Periodizität:
 
@@ -1618,36 +2099,56 @@ Durchführung von statistischen Erhebungen des Bundes
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-
-Art der Erhebung und Erhebungsmethode:
-
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
 
 431.012.1
 
 Bundesamt für Statistik
-Landwirtschaftliche
-Strukturerhebung
-Betriebsfläche, Tierbestand, Arbeitskräfte und weitere Daten gemäss ergänzenden Erhebungen zu
+Landwirtschaftliche Strukturerhebung
+
+Erhebungsgegenstand:
+
+Betriebsfläche, Tierbestand,
+Arbeitskräfte und weitere Daten
+gemäss ergänzenden Erhebungen zu
 den Betriebsstrukturdaten
+
+Art der Erhebung und Erhebungsmethode:
+
 Vollerhebung, koordiniert mit den
 Erhebungen zur Umsetzung agrarpolitischer Massnahmen, gestützt
 auf die Landwirtschaftliche Betriebsdatenverordnung vom 22. Juni
-1994 (SR 431.914)
+199429 (AS 1994 1688, 1997 704)
+
+Befragte:
+
 Landwirtschaftsbetriebe gemäss
 Normen des BFS
+
+Auskunftspflicht:
+
 Obligatorisch
+
+Zeitpunkt der Durchführung:
+
 Mai
+
+Periodizität:
+
 Jährlich
+
+Mitwirkende bei der Durchführung:
+
 Kantone, Gemeinden (obligatorisch)
+
+Besondere Bestimmungen:
+
 In Abweichung zu Artikel 8 werden
 die notwendigen Angaben zur Nachführung des Betriebs- und Unternehmensregisters verwendet
+
+29
+
+Siehe heute die Landwirtschaftliche Datenverordnung vom 7. Dez. 1998
+(SR 919.117.71).
 
 41
 
@@ -1659,14 +2160,11 @@ Bezeichnung der Erhebung:
 Statistik
 
 Bundesamt für Statistik
-Eidgenössische
-Betriebszählung des ersten
-Sektors
+Eidgenössische Betriebszählung des ersten Sektors
 
 Erhebungsgegenstand:
 
-Unternehmen, Arbeitskräfte,
-Ausstattung, Gebäudekoordinaten
+Unternehmen, Arbeitskräfte, Ausstattung, Gebäudekoordinaten
 
 Art der Erhebung und Erhebungsmethode:
 
@@ -1691,8 +2189,7 @@ Alle 5 Jahre
 
 Mitwirkende bei der Durchführung:
 
-Kantons- und
-Gemeindeverwaltungen
+Kantons- und Gemeindeverwaltungen
 
 Besondere Bestimmungen:
 
@@ -1760,64 +2257,140 @@ Keine
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-
-Art der Erhebung und Erhebungsmethode:
-
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-
-Besondere Bestimmungen:
-
-44
 
 Statistik
 
 Bundesamt für Statistik
-Schweizerische Forststatistik
-Waldflächen, Holzschlag, Pflanzungen, Einnahmen, Ausgaben und Investitionen der Betriebe
-Vollerhebung mit Fragebogen. Bei
-den Betrieben mit Betriebsabrechnung (BAR) werden die notwendigen Informationen den Buchhaltungsgrundlagen entnommen
-Öffentliche Forstbetriebe und
-Forstdienste
+Eidgenössische Obstbaumzählung 2001
+
+Erhebungsgegenstand:
+
+Feldobstbäume (Hochstamm) nach
+Arten und Neupflanzungen
+
+Art der Erhebung und Erhebungsmethode:
+
+Vollerhebung
+
+Befragte:
+
+Landwirtschaftsbetriebe
+
+Auskunftspflicht:
+
 Obligatorisch
-Dezember–April
-Jährlich
-Bundesamt für Umwelt, Wald und
-Landschaft, Kantonsforstämter,
-Kreis- und Revierförster
-Keine
+
+Zeitpunkt der Durchführung:
+
+15. August–5. September 2001
+
+Periodizität:
+
+alle 10 Jahre
+
+Mitwirkende bei der Durchführung:
+
+Bundesamt für Landwirtschaft,
+Kantonale Zentralstellen für Obstbau
+
+Besondere Bestimmungen:
+
+–
+
+44
 
 Durchführung von statistischen Erhebungen des Bundes
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
 
 431.012.1
 
 Bundesamt für Statistik
+Schweizerische Forststatistik
+
+Erhebungsgegenstand:
+
+Waldflächen, Holzschlag,
+Pflanzungen, Einnahmen, Ausgaben
+und Investitionen der Betriebe
+
+Art der Erhebung und Erhebungsmethode:
+
+Vollerhebung mit Fragebogen. Bei
+den Betrieben mit Betriebsabrechnung (BAR) werden die notwendigen Informationen den Buchhaltungsgrundlagen entnommen
+
+Befragte:
+
+Öffentliche Forstbetriebe und
+Forstdienste
+
+Auskunftspflicht:
+
+Obligatorisch
+
+Zeitpunkt der Durchführung:
+
+Dezember–April
+
+Periodizität:
+
+Jährlich
+
+Mitwirkende bei der Durchführung:
+
+Bundesamt für Umwelt, Wald und
+Landschaft, Kantonsforstämter,
+Kreis- und Revierförster
+
+Besondere Bestimmungen:
+
+Keine
+
+45
+
+431.012.1
+
+Erhebungsorgan:
+Bezeichnung der Erhebung:
+
+Statistik
+
+Bundesamt für Statistik
 Bau- und Wohnbaustatistik
+
+Erhebungsgegenstand:
+
 Anzahl, Kosten und Merkmale der
 geplanten, der im Bau befindlichen
-sowie der getätigten Bauten
+sowie der getätigten Bauten; zusätzliche Merkmale für Bauten ausserhalb der Bauzonen
+
+Art der Erhebung und Erhebungsmethode:
+
 Vollerhebung
+
+Befragte:
+
 Bauherren, Architekten, Unternehmen
+
+Auskunftspflicht:
+
 Obligatorisch
+
+Zeitpunkt der Durchführung:
+
 –
+
+Periodizität:
+
 Jährlich
+
+Mitwirkende bei der Durchführung:
+
 Kantone, Gemeinden
+
+Besondere Bestimmungen:
+
 Die Kantone und Gemeinden sind
 verpflichtet, dem Bundesamt für
 Statistik im Rahmen der Bau- und
@@ -1828,68 +2401,56 @@ notwendigen Angaben zu liefern,
 soweit diese dem Bundesamt für
 Statistik nicht aus anderen Quellen
 bekannt sind (Art. 7 Abs. 2 und 3
-der Verordnung über das
-eigenössische Gebäude- und
-Wohnungsregister)
-
-45
-
-431.012.1
-
-Erhebungsorgan:
-Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
+der Verordnung vom 31. Mai 2000
+über das eidgenössische Gebäudeund Wohnungsregister;
+SR 431.841). Enthält auch Auskünfte gemäss Art. 45 Abs. 2 der
+Raumplanungsverordnung (RPV)
+vom 28. Juni 2000 (SR 700.1).
 
 46
-
-Statistik
-
-Bundesamt für Statistik
-Wohnbaustatistik
-Anzahl und Merkmale der baubewilligten, sich im Bau befindlichen
-und fertigerstellten Wohnungen
-Teilerhebung
-Bauherren
-Obligatorisch
-–
-Vierteljährlich
-Kantone, Gemeinden
-Keine
 
 Durchführung von statistischen Erhebungen des Bundes
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
 
 431.012.1
 
 Bundesamt für Statistik
-Zählung der leerstehenden
+Wohnbaustatistik
+
+Erhebungsgegenstand:
+
+Anzahl und Merkmale der baubewilligten, sich im Bau
+befindlichen und fertigerstellten
 Wohnungen
-Anzahl und Merkmale leerstehender
-Wohnungen
-Vollerhebung
-Eigentümer, Liegenschaftsverwaltungen
+
+Art der Erhebung und Erhebungsmethode:
+
+Teilerhebung
+
+Befragte:
+
+Bauherren
+
+Auskunftspflicht:
+
 Obligatorisch
+
+Zeitpunkt der Durchführung:
+
 –
-Jährlich
-Kantone, Gemeinden (obligatorisch)
+
+Periodizität:
+
+Vierteljährlich
+
+Mitwirkende bei der Durchführung:
+
+Kantone, Gemeinden
+
+Besondere Bestimmungen:
+
 Keine
 
 47
@@ -1898,82 +2459,101 @@ Keine
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-Monatliche Erhebung:
-
-Jährliche Erhebung:
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
-
-48
 
 Statistik
 
 Bundesamt für Statistik
-Hotelstatistik
-Öffnungszeit und Beherbergungskapazität; Ankünfte und Logiernächte
-der Gäste nach Wohnsitzländern;
-Angaben über die Auslastung der
-Gästezimmer
-Gästezimmer und Gastbetten nach
-Zimmerausstattung und Preisen
-Vollerhebung bei Betrieben bzw. bei
-deren Besitzern und/oder Leitern
-Besitzer und/oder Leiter von Hotels
-und hotelähnlichen Betrieben sowie
-Kurhäusern (Kurbetriebe, Sanatorien, Bäder usw.)
+Zählung der leerstehenden
+Wohnungen
+
+Erhebungsgegenstand:
+
+Anzahl und Merkmale leerstehender
+Wohnungen
+
+Art der Erhebung und Erhebungsmethode:
+
+Vollerhebung
+
+Befragte:
+
+Eigentümer, Liegenschaftsverwaltungen
+
+Auskunftspflicht:
+
 Obligatorisch
+
+Zeitpunkt der Durchführung:
+
 –
-Monatlich/Jährlich
-Kantone, Gemeinden, Verkehrsvereine
-Das Bundesamt für Statistik ist ermächtigt, die Angaben der Meldepflichtigen notfalls an Ort und Stelle
-zu überprüfen
+
+Periodizität:
+
+Jährlich
+
+Mitwirkende bei der Durchführung:
+
+Kantone, Gemeinden (obligatorisch)
+
+Besondere Bestimmungen:
+
+Keine
+
+48
 
 Durchführung von statistischen Erhebungen des Bundes
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-
-Art der Erhebung und Erhebungsmethode:
-
-Befragte:
-
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
 
 431.012.1
 
 Bundesamt für Statistik
-Parahotelleriestatistik
-Öffnungszeiten und Beherbergungskapazität; Logiernächte der Gäste
-nach Wohnsitzländern
-Ferienhäuser und -wohnungen,
-Chalets, Bungalows und Privatzimmer: Vollerhebung in den Kantonen
-BE, OW, GR, TI, VD, VS und in
-ausgewählten Orten anderer Kantone. Übrige Beherbergungsformen
-(Vollerhebungen): Zelt-, Wohnwagenplätze; Touristen- und Massenlager, Heime, Vereins- und Klubhäuser, Berg- und Schutzhütten sowie
-Unterkünfte für organisierte Gästegruppen (Ferienkolonien, Freizeitkurse und dgl.); Jugendherbergen
-Kantonale und kommunale Stellen
-sowie touristische Organisationen
-auf kantonaler, regionaler und örtlicher Ebene; Besitzer und/oder Leiter
-von Betrieben und Beherbergungsstätten
+Hotelstatistik
+
+Erhebungsgegenstand:
+– Monatliche Erhebung:
+
+Öffnungszeit und Beherbergungskapazität; Ankünfte und Logiernächte der Gäste nach Wohnsitzländern; Angaben über die Auslastung der Gästezimmer
+
+– Jährliche Erhebung:
+
+Gästezimmer und Gastbetten nach
+Zimmerausstattung und Preisen
+
+Art der Erhebung und Erhebungsmethode:
+
+Vollerhebung bei Betrieben bzw. bei
+deren Besitzern und/oder Leitern
+
+Befragte:
+
+Besitzer und/oder Leiter von Hotels
+und hotelähnlichen Betrieben sowie
+Kurhäusern (Kurbetriebe,
+Sanatorien, Bäder usw.)
+
+Auskunftspflicht:
+
 Obligatorisch
+
+Zeitpunkt der Durchführung:
+
 –
-Zweimal jährlich
-Kantone, Gemeinden, touristische
-Organisationen, Verbände
-Die Aufteilung der Finanzierung
-zwischen Bund, Kantonen und touristischen Organisationen ist in einem besonderen Vertrag zu regeln.
+
+Periodizität:
+
+Monatlich/Jährlich
+
+Mitwirkende bei der Durchführung:
+
+Kantone, Gemeinden, Verkehrsvereine
+
+Besondere Bestimmungen:
+
+Das Bundesamt für Statistik ist
+ermächtigt, die Angaben der Meldepflichtigen notfalls an Ort und Stelle
+zu überprüfen
 
 49
 
@@ -1981,63 +2561,108 @@ zwischen Bund, Kantonen und touristischen Organisationen ist in einem besonderen
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
-
-50
 
 Statistik
 
 Bundesamt für Statistik
-Fremdenverkehrsbilanz
-Ermittlung der Einnahmen und Ausgaben der Schweiz im grenzüberschreitenden Fremdenverkehr
-Teilerhebungen
-Tourismusunternehmen und -organisationen, Organisationen der Wirtschaft und Anbieter touristischer
-Güter und Dienstleistungen, Einzelpersonen
-Freiwillig
+Parahotelleriestatistik
+
+Erhebungsgegenstand:
+
+Öffnungszeiten und Beherbergungskapazität; Logiernächte der Gäste
+nach Wohnsitzländern
+
+Art der Erhebung und Erhebungsmethode:
+
+Ferienhäuser und -wohnungen,
+Chalets, Bungalows und Privatzimmer: Vollerhebung in den
+Kantonen BE, OW, GR, TI, VD, VS
+und in ausgewählten Orten anderer
+Kantone. Übrige Beherbergungsformen (Vollerhebungen): Zelt-,
+Wohnwagenplätze; Touristen- und
+Massenlager, Heime, Vereins- und
+Klubhäuser, Berg- und Schutzhütten
+sowie Unterkünfte für organisierte
+Gästegruppen (Ferienkolonien, Freizeitkurse und dgl.); Jugendherbergen
+
+Befragte:
+
+Kantonale und kommunale Stellen
+sowie touristische Organisationen
+auf kantonaler, regionaler und
+örtlicher Ebene; Besitzer und/oder
+Leiter von Betrieben und
+Beherbergungsstätten
+
+Auskunftspflicht:
+
+Obligatorisch
+
+Zeitpunkt der Durchführung:
+
 –
-Jährlich
-Schweizerische Nationalbank
-Keine
+
+Periodizität:
+
+Zweimal jährlich
+
+Mitwirkende bei der Durchführung:
+
+Kantone, Gemeinden, touristische
+Organisationen, Verbände
+
+Besondere Bestimmungen:
+
+Die Aufteilung der Finanzierung
+zwischen Bund, Kantonen und
+touristischen Organisationen ist in
+einem besonderen Vertrag zu regeln.
+
+50
 
 Durchführung von statistischen Erhebungen des Bundes
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-
-Art der Erhebung und Erhebungsmethode:
-
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
 
 431.012.1
 
 Bundesamt für Statistik
-In Verkehr gesetzte neue
-Motorfahrzeuge
-Neue Motorfahrzeuge nach Fahrzeugart, Herkunftsland, Kantonen,
-Marken, Typen und technischen
-Merkmalen
-Statistische Auswertung der zentralen Datenbank der Eidgenössischen
-Fahrzeugkontrolle, Vollerhebung
-Kantonale Strassenverkehrsämter
-Obligatorisch
+Fremdenverkehrsbilanz
+
+Erhebungsgegenstand:
+
+Ermittlung der Einnahmen und Ausgaben der Schweiz im grenzüberschreitenden Fremdenverkehr
+
+Art der Erhebung und Erhebungsmethode:
+
+Teilerhebungen
+
+Befragte:
+
+Tourismusunternehmen und
+-organisationen, Organisationen der
+Wirtschaft und Anbieter
+touristischer Güter und Dienstleistungen, Einzelpersonen
+
+Auskunftspflicht:
+
+Freiwillig
+
+Zeitpunkt der Durchführung:
+
 –
-Monatlich und jährlich
-Generalstab/Logistik, Eidgenössische Fahrzeugkontrolle
+
+Periodizität:
+
+Jährlich
+
+Mitwirkende bei der Durchführung:
+
+Schweizerische Nationalbank
+
+Besondere Bestimmungen:
+
 Keine
 
 51
@@ -2046,71 +2671,96 @@ Keine
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-
-Art der Erhebung und Erhebungsmethode:
-
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
-
-52
 
 Statistik
 
 Bundesamt für Statistik
-Motorfahrzeugbestand
-Am 30. September immatrikulierte
-Motorfahrzeuge nach Fahrzeugart,
+Inverkehrsetzung neuer Fahrzeuge
+
+Erhebungsgegenstand:
+
+Neue Fahrzeuge nach Fahrzeugart,
 Herkunftsland, Kantonen, Marken,
 Typen und technischen Merkmalen
-Statistische Auswertung der zentralen Datenbank der Eidgenössischen
-Fahrzeugkontrolle, Vollerhebung
+
+Art der Erhebung und Erhebungsmethode:
+
+Statistische Auswertung der
+zentralen Datenbank der Eidgenössischen Fahrzeugkontrolle,
+Vollerhebung
+
+Befragte:
+
 Kantonale Strassenverkehrsämter
+
+Auskunftspflicht:
+
 Obligatorisch
+
+Zeitpunkt der Durchführung:
+
 –
-Jährlich
+
+Periodizität:
+
+Monatlich und jährlich
+
+Mitwirkende bei der Durchführung:
+
 Generalstab/Logistik, Eidgenössische Fahrzeugkontrolle
+
+Besondere Bestimmungen:
+
 Keine
+
+52
 
 Durchführung von statistischen Erhebungen des Bundes
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
 
 431.012.1
 
 Bundesamt für Statistik
-Erhebung der Gütertransporte
-auf der Strasse
-Leistungen (Kilometer, Tonnen,
-Tonnen-Kilometer) nach Fahrstrecke, Art der transportierten Güter
-und Art des Verkehrs
-Inländische Fahrzeuge, Erhebung
-auf dem Korrespondenzweg
-Nutzfahrzeughalter
+Strassenfahrzeugbestand
+
+Erhebungsgegenstand:
+
+Am 30. September immatrikulierte
+Strassenfahrzeuge nach Fahrzeugart,
+Herkunftsland, Kantonen, Marken,
+Typen und technischen Merkmalen
+
+Art der Erhebung und Erhebungsmethode:
+
+Statistische Auswertung der
+zentralen Datenbank der Eidgenössischen Fahrzeugkontrolle,
+Vollerhebung
+
+Befragte:
+
+Kantonale Strassenverkehrsämter
+
+Auskunftspflicht:
+
 Obligatorisch
-1998 (Referenztage über das Jahr
-verteilt)
-Alle fünf Jahre
-Generalstab/Logistik,
-Eidg. Fahrzeugkontrolle
-Zusatzerhebung: Güterverkehr an
-der Schweizer Grenze
-(Durchführung: Bundesamt für
-Raumentwicklung)
+
+Zeitpunkt der Durchführung:
+
+–
+
+Periodizität:
+
+Jährlich
+
+Mitwirkende bei der Durchführung:
+
+Generalstab/Logistik, Eidgenössische Fahrzeugkontrolle
+
+Besondere Bestimmungen:
+
+Keine
 
 53
 
@@ -2118,66 +2768,98 @@ Raumentwicklung)
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
-
-54
 
 Statistik
 
 Bundesamt für Statistik
-Strassenverkehrsunfälle
-Anzahl Unfälle nach Kanton, Unfalltyp, Objektart, Unfallstelle und
-Strassenart, Mängel/Einflüssen;
-Verunfallte Personen nach Alter und
-Geschlecht sowie Unfallfolgen
-Vollerhebung
-Kantonale und kommunale Polizeistellen
+Erhebung der Gütertransporte
+auf der Strasse
+
+Erhebungsgegenstand:
+
+Leistungen (Kilometer, Tonnen,
+Tonnen-Kilometer) nach Fahrstrecke, Art der transportierten Güter
+und Art des Verkehrs
+
+Art der Erhebung und Erhebungsmethode:
+
+Inländische Fahrzeuge, Erhebung
+auf dem Korrespondenzweg
+
+Befragte:
+
+Nutzfahrzeughalter
+
+Auskunftspflicht:
+
 Obligatorisch
-–
-Laufend
-Kantone, Gemeinden
-Keine
+
+Zeitpunkt der Durchführung:
+
+1998 (Referenztage über das Jahr
+verteilt)
+
+Periodizität:
+
+Alle fünf Jahre
+
+Mitwirkende bei der Durchführung:
+
+Generalstab/Logistik,
+Eidg. Fahrzeugkontrolle
+
+Besondere Bestimmungen:
+
+Zusatzerhebung: Güterverkehr an
+der Schweizer Grenze (Durchführung: Bundesamt für Raumentwicklung)
+
+54
 
 Durchführung von statistischen Erhebungen des Bundes
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
 
 431.012.1
 
 Bundesamt für Statistik
-Strassenrechnung
-Ausgaben und Einnahmen des Bundes, der Kantone, der Gemeinden
-und der Stassenkörperschaften für
-den Bau, den Unterhalt und Betrieb
-des Strassenwesens
-Bund und Kantone: Vollerhebung;
-Gemeinden: Stichprobeerhebung
-Bundesamt für Strassen, kantonale
-und kommunale Verwaltungen,
-Korporationen
+Strassenverkehrsunfälle
+
+Erhebungsgegenstand:
+
+Anzahl Unfälle nach Kanton,
+Unfalltyp, Objektart, Unfallstelle
+und Strassenart, Mängel/Einflüssen;
+Verunfallte Personen nach Alter und
+Geschlecht sowie Unfallfolgen
+
+Art der Erhebung und Erhebungsmethode:
+
+Vollerhebung
+
+Befragte:
+
+Kantonale und kommunale Polizeistellen
+
+Auskunftspflicht:
+
 Obligatorisch
+
+Zeitpunkt der Durchführung:
+
 –
-Jährlich
-–
+
+Periodizität:
+
+Laufend
+
+Mitwirkende bei der Durchführung:
+
+Bundesamt für Strassen, Kantone,
+Gemeinden
+
+Besondere Bestimmungen:
+
 Keine
 
 55
@@ -2186,40 +2868,104 @@ Keine
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
-
-56
 
 Statistik
 
 Bundesamt für Statistik
-Einreise von Motorfahrzeugen
-in die Schweiz
-Grenzüberquerende ausländische
-Personenwagen und Motorräder
-nach Herkunft und Bestimmungsort
-Zählung
+Strassenrechnung
+
+Erhebungsgegenstand:
+
+Ausgaben und Einnahmen des
+Bundes, der Kantone, der
+Gemeinden und der Stassenkörperschaften für den Bau, den Unterhalt
+und Betrieb des Strassenwesens
+
+Art der Erhebung und Erhebungsmethode:
+
+Bund und Kantone: Vollerhebung;
+Gemeinden: Stichprobeerhebung
+
+Befragte:
+
+Bundesamt für Strassen, kantonale
+und kommunale Verwaltungen,
+Korporationen
+
+Auskunftspflicht:
+
+Obligatorisch
+
+Zeitpunkt der Durchführung:
+
 –
+
+Periodizität:
+
+Jährlich
+
+Mitwirkende bei der Durchführung:
+
 –
-–
-Laufend
-Eidgenössische Zollverwaltung
+
+Besondere Bestimmungen:
+
 Keine
 
+56
+
 Durchführung von statistischen Erhebungen des Bundes
+
+Erhebungsorgan:
+Bezeichnung der Erhebung:
+
+431.012.1
+
+Bundesamt für Statistik
+Einreise von Motorfahrzeugen
+in die Schweiz
+
+Erhebungsgegenstand:
+
+Grenzüberquerende Personenwagen
+nach Herkunft und Bestimmungsort
+
+Art der Erhebung und Erhebungsmethode:
+
+Zählung
+
+Befragte:
+
+–
+
+Auskunftspflicht:
+
+–
+
+Zeitpunkt der Durchführung:
+
+–
+
+Periodizität:
+
+Laufend
+
+Mitwirkende bei der Durchführung:
+
+Eidgenössische Zollverwaltung
+
+Besondere Bestimmungen:
+
+Keine
+
+57
 
 431.012.1
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
+
+Statistik
 
 Bundesamt für Statistik
 Statistik des öffentlichen
@@ -2233,99 +2979,89 @@ Betriebs- und Verkehrsleistungen,
 Personalbestand und Finanzen der
 Unternehmungen des öffentlichen
 Verkehrs
+
+Art der Erhebung und Erhebungsmethode:
+
 Vollerhebung
+
+Befragte:
+
 Unternehmungen des öffentlichen
 Verkehrs
+
+Auskunftspflicht:
+
 Obligatorisch
+
+Zeitpunkt der Durchführung:
+
 –
+
+Periodizität:
+
 Jährlich
+
+Mitwirkende bei der Durchführung:
+
 Bundesamt für Verkehr
+
+Besondere Bestimmungen:
+
 Keine
 
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
-
-57
-
-431.012.1
-
-Erhebungsorgan:
-Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
-
 58
-
-Statistik
-
-Bundesamt für Statistik
-Pensionskassenstatistik
-Rechtsform, Charakteristik, Reglement (Finanzierung und Rechtsansprüche) und Versicherte (Aktive
-und Pensionierte) der Vorsorgeeinrichtungen sowie Buchhaltungsund geschlechtsspezifische versicherungstechnische Angaben
-Vollerhebung
-Berufliche Vorsorgeeinrichtungen
-privaten und öffentlichen Rechts
-sowie Einrichtungen, die im Rahmen der gesamten beruflichen Vorsorge lediglich einzelne Teilaufgaben übernehmen
-Obligatorisch
-–
-Alle zwei Jahre
-Bundesamt für Sozialversicherung
-Änderungen des Fragenkatalogs
-werden vor dem Erhebungsjahr bekanntgegeben
 
 Durchführung von statistischen Erhebungen des Bundes
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
 
 431.012.1
 
 Bundesamt für Statistik
-Statistik der sozialmedizinischen Institutionen
-Betriebe nach Rechtsformen, Art der
-Tätigkeit, Einrichtung und Ausstattung. Anzahl und Struktur der Beschäftigten und der Patienten. Betriebsrechnung
+Pensionskassenstatistik
+
+Erhebungsgegenstand:
+
+Rechtsform, Charakteristik,
+Reglement (Finanzierung und
+Rechtsansprüche) und Versicherte
+(Aktive und Pensionierte) der Vorsorgeeinrichtungen sowie Buchhaltungs- und geschlechtsspezifische
+versicherungstechnische Angaben
+
+Art der Erhebung und Erhebungsmethode:
+
 Vollerhebung
-Alters- und Pflegeheime, Institutionen zur stationären Betreuung von
-Invaliden, Alkohol- und Drogenkranken, Erholungsheime und Betriebe zur Behandlung psychosozialer Fälle
+
+Befragte:
+
+Berufliche Vorsorgeeinrichtungen
+privaten und öffentlichen Rechts
+sowie Einrichtungen, die im
+Rahmen der gesamten beruflichen
+Vorsorge lediglich einzelne Teilaufgaben übernehmen
+
+Auskunftspflicht:
+
 Obligatorisch
-Jährlich
-Kantone
-Die Kantone sorgen für die Durchführung der Erhebung in ihrem Gebiet. Sie melden dem Bundesamt
-Neugründungen und Aufhebungen
-von Betrieben. Die Daten werden
-nach den Artikeln 49–51, 53–56, 58
-und 59 des Krankenversicherungsgesetzes (SR 832.10) und Artikel 30
-der Verordnung vom 27. Juni 1995
-über die Krankenversicherung (SR
-832.102) für Aufsichts- und Kontrollaufgaben des Bundesamtes für
-Sozialversicherung verwendet. Auf
-Antrag der Betriebe können die
-Kantone beim Eidgenössischen Departement des Innern eine um ein bis
-zwei Jahre verzögerte Einführung
-beantragen.
+
+Zeitpunkt der Durchführung:
+
+–
+
+Periodizität:
+
+Alle zwei Jahre
+
+Mitwirkende bei der Durchführung:
+
+Bundesamt für Sozialversicherung
+
+Besondere Bestimmungen:
+
+Änderungen des Fragenkatalogs
+werden vor dem Erhebungsjahr
+bekanntgegeben
 
 59
 
@@ -2333,143 +3069,208 @@ beantragen.
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
-
-60
 
 Statistik
 
 Bundesamt für Statistik
-Krankenhausstatistik
-Rechtsform, Art der Tätigkeit,
-Einrichtung und Ausstattung,
-Ausbildungsmöglichkeiten, Betten,
-Pflegetage und Leistungen. Anzahl
-und Struktur der Beschäftigten und
-Patienten. Betriebsrechnung und
-Investitionsrechnung
+Statistik der sozialmedizinischen Institutionen
+
+Erhebungsgegenstand:
+
+Betriebe nach Rechtsformen, Art der
+Tätigkeit, Einrichtung und Ausstattung. Anzahl und Struktur der
+Beschäftigten und der Patienten.
+Betriebsrechnung
+
+Art der Erhebung und Erhebungsmethode:
+
 Vollerhebung
-Krankenhäuser
+
+Befragte:
+
+Alters- und Pflegeheime,
+Institutionen zur stationären
+Betreuung von Invaliden, Alkoholund Drogenkranken, Erholungsheime und Betriebe zur Behandlung
+psychosozialer Fälle
+
+Auskunftspflicht:
+
 Obligatorisch
+
+Zeitpunkt der Durchführung:
+
+–
+
+Periodizität:
+
 Jährlich
-Kantone, Gemeinden, Verbände des
-Gesundheitswesens
-Die Kantone sorgen für die Durchführung der Erhebung in ihrem Gebiet. Sie melden dem Bundesamt
+
+Mitwirkende bei der Durchführung:
+
+Kantone
+
+Besondere Bestimmungen:
+
+Die Kantone sorgen für die Durchführung der Erhebung in ihrem
+Gebiet. Sie melden dem Bundesamt
 Neugründungen und Aufhebungen
 von Betrieben. Die Daten werden
 nach den Artikeln 49–51, 53–56, 58
 und 59 des Krankenversicherungsgesetzes (SR 832.10) und Artikel 30
 der Verordnung vom 27. Juni 1995
-über die Krankenversicherung (SR
-832.102) für Aufsichts- und Kontrollaufgaben des Bundesamtes für
-Sozialversicherung verwendet. Auf
-Antrag der Betriebe können die
-Kantone beim Eidgenössischen Departement des Innern eine um ein bis
-zwei Jahre verzögerte Einführung
-beantragen.
+über die Krankenversicherung
+(SR 832.102) für Aufsichts- und
+Kontrollaufgaben des Bundesamtes
+für Sozialversicherung verwendet.
+Auf Antrag der Betriebe können die
+Kantone beim Eidgenössischen
+Departement des Innern eine um ein
+bis zwei Jahre verzögerte Einführung beantragen.
+
+60
 
 Durchführung von statistischen Erhebungen des Bundes
 
+Erhebungsorgan:
+Bezeichnung der Erhebung:
+
 431.012.1
 
-Die Kantone sorgen für die Durchführung der Erhebung in ihrem Gebiet. Sie melden dem Bundesamt
+Bundesamt für Statistik
+Krankenhausstatistik
+
+Erhebungsgegenstand:
+
+Rechtsform, Art der Tätigkeit, Einrichtung und Ausstattung, Ausbildungsmöglichkeiten, Betten,
+Pflegetage und Leistungen. Anzahl
+und Struktur der Beschäftigten und
+Patienten. Betriebsrechnung und
+Investitionsrechnung
+
+Art der Erhebung und Erhebungsmethode:
+
+Vollerhebung
+
+Befragte:
+
+Krankenhäuser
+
+Auskunftspflicht:
+
+Obligatorisch
+
+Zeitpunkt der Durchführung:
+
+–
+
+Periodizität:
+
+Jährlich
+
+Mitwirkende bei der Durchführung:
+
+Kantone, Gemeinden, Verbände des
+Gesundheitswesens
+
+Besondere Bestimmungen:
+
+Die Kantone sorgen für die Durchführung der Erhebung in ihrem
+Gebiet. Sie melden dem Bundesamt
+Neugründungen und Aufhebungen
+von Betrieben. Die Daten werden
+nach den Artikeln 49–51, 53–56, 58
+und 59 des Krankenversicherungsgesetzes (SR 832.10) und Artikel 30
+der Verordnung vom 27. Juni 1995
+über die Krankenversicherung
+(SR 832.102) für Aufsichts- und
+Kontrollaufgaben des Bundesamtes
+für Sozialversicherung verwendet.
+Auf Antrag der Betriebe können die
+Kantone beim Eidgenössischen
+Departement des Innern eine um ein
+bis zwei Jahre verzögerte Einführung beantragen.
+Die Kantone sorgen für die Durchführung der Erhebung in ihrem
+Gebiet. Sie melden dem Bundesamt
 Neugründungen und Aufhebungen
 von Betrieben. Die Daten werden
 nach den Artikeln 49–51, 53–56, 58
 und 59 des Krankenversicherungsgesetzes (SR 832.10) und Artikel 31
-der Verordnung vom 27. Juni 1995
-über die Krankenversicherung (SR
-832.102) für Aufsichts- und Kontrollaufgaben des Bundesamtes für
-Sozialversicherung verwendet. Auf
-Antrag der Betriebe können die
-Kantone beim Eidgenössischen Departement des Innern eine um 1–2
-Jahre verzögerte Einführung beantragen
 
 61
 
 431.012.1
 
-Erhebungsorgan:
-Bezeichnung der Erhebung:
-Erhebungsgegenstand:
+Statistik
 
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
+der Verordnung vom 27. Juni 1995
+über die Krankenversicherung
+(SR 832.102) für Aufsichts- und
+Kontrollaufgaben des Bundesamtes
+für Sozialversicherung verwendet.
+Auf Antrag der Betriebe können die
+Kantone beim Eidgenössischen
+Departement des Innern eine um
+1–2 Jahre verzögerte Einführung
+beantragen
 
 62
 
-Statistik
+Durchführung von statistischen Erhebungen des Bundes
+
+Erhebungsorgan:
+Bezeichnung der Erhebung:
+
+431.012.1
 
 Bundesamt für Statistik
 Medizinische Statistik
 der Krankenhäuser
+
+Erhebungsgegenstand:
+
 Soziodemographische Merkmale,
 Angaben über die Hospitalisation,
 Diagnosen- und Operationscodes
 stationär behandelter Patienten
 (Aufenthaltsdauer mehr als
 24 Stunden)
+
+Art der Erhebung und Erhebungsmethode:
+
 Vollerhebung
+
+Befragte:
+
 Krankenhäuser
+
+Auskunftspflicht:
+
 Obligatorisch
+
+Zeitpunkt der Durchführung:
+
+–
+
+Periodizität:
+
 Jährlich
+
+Mitwirkende bei der Durchführung:
+
 Kantone, Gemeinden, Verbände des
 Gesundheitswesens
+
+Besondere Bestimmungen:
+
 Die Diagnosen und verwandte
 Gesundheitsprobleme sind mit dem
 4-stelligen Code der Internationalen
 Klassifikation der Krankheiten
-(ICD), 10. Revision, die
-diagnostischen und operativen
-Eingriffe sind nach dem 4-stelligen
-Code der schweizerischen Ausgabe
-der amerikanischen
-Operationsklassifikation, ICD-9CM-Vol. 3, zu schlüsseln.
-
-Durchführung von statistischen Erhebungen des Bundes
-
-Erhebungsorgan:
-Bezeichnung der Erhebung:
-
-Erhebungsgegenstand:
-
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
-
-431.012.1
-
-Bundesamt für Statistik
-Inventaraufnahme
-der kantonalen Daten
-über die Gesundheitsberufe
-Kantonale Gesetze und Reglemente,
-Anzahl und Merkmale medizinischer Berufe und Hilfsberufe
-Vollerhebung
-Kantonale Gesundheitsdirektionen
-und kantonale statistische Ämter
-Freiwillig
-1995
-Alle zwei Jahre
-–
-Keine
+(ICD), 10. Revision, die diagnostischen und operativen Eingriffe sind
+nach dem 4-stelligen Code der
+schweizerischen Ausgabe der
+amerikanischen Operationsklassifikation, ICD-9-CM-Vol. 3,
+zu schlüsseln.
 
 63
 
@@ -2478,72 +3279,98 @@ Keine
 Erhebungsorgan:
 Bezeichnung der Erhebung:
 
-Erhebungsgegenstand:
-
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-
-Besondere Bestimmungen:
-
-64
-
 Statistik
 
 Bundesamt für Statistik
-Statistik der ambulanten
-Behandlung und Betreuung im
-Alkohol- und Drogenbereich
-Ein- und Austritte; Gesundheitszustand und soziodemographische
-Merkmale der Klienten sowie alkohol- und drogenbedingte Probleme;
-durchgeführte Massnahmen
+Inventaraufnahme
+der kantonalen Daten
+über die Gesundheitsberufe
+
+Erhebungsgegenstand:
+
+Kantonale Gesetze und Reglemente,
+Anzahl und Merkmale
+medizinischer Berufe und Hilfsberufe
+
+Art der Erhebung und Erhebungsmethode:
+
 Vollerhebung
-Institutionen zur Betreuung von Alkohol- und Drogenpatienten
+
+Befragte:
+
+Kantonale Gesundheitsdirektionen
+und kantonale statistische Ämter
+
+Auskunftspflicht:
+
 Freiwillig
-Monatlich
-Bundesamt für Gesundheit, Schweizerische Fachstelle für Alkohol- und
-andere Drogenprobleme
+
+Zeitpunkt der Durchführung:
+
+1995
+
+Periodizität:
+
+Alle zwei Jahre
+
+Mitwirkende bei der Durchführung:
+
+–
+
+Besondere Bestimmungen:
+
 Keine
+
+64
 
 Durchführung von statistischen Erhebungen des Bundes
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-
-Art der Erhebung und Erhebungsmethode:
-
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
 
 431.012.1
 
 Bundesamt für Statistik
-Schweizerische Gesundheitsbefragung
-Sozio-demographische und ökonomische Merkmale, Gesundheitszustand, Einstellungen und Lebensgewohnheiten, Gesundheitsverhalten,
-Behinderungen und gesundheitliche
-Belastungen, Angebot und Inanspruchnahme von Dienstleistungen
-des Gesundheits- und Sozialwesens,
-Versicherungsverhältnisse und soziale Sicherheit
-Stichprobe von mindestens 16 000
-Personen. Telefonische, mündliche
-oder schriftliche Befragung
-Personen in Privathaushalten und in
-Kollektivhaushalten
+Statistik der ambulanten
+Behandlung und Betreuung im
+Alkohol- und Drogenbereich
+
+Erhebungsgegenstand:
+
+Ein- und Austritte; Gesundheitszustand und soziodemographische
+Merkmale der Klienten sowie
+alkohol- und drogenbedingte
+Probleme; durchgeführte Massnahmen
+
+Art der Erhebung und Erhebungsmethode:
+
+Vollerhebung
+
+Befragte:
+
+Institutionen zur Betreuung von
+Alkohol- und Drogenpatienten
+
+Auskunftspflicht:
+
 Freiwillig
+
+Zeitpunkt der Durchführung:
+
 –
-Alle fünf Jahre, erstmals 1992/93
-Befragungsinstitute; Gemeinden und
-regionale Statistikstellen
-Gemeinden, in denen Personen zu
-befragen sind, stellen ihre Personenregister zur Verfügung
+
+Periodizität:
+
+Monatlich
+
+Mitwirkende bei der Durchführung:
+
+Bundesamt für Gesundheit, Schweizerische Fachstelle für Alkohol- und
+andere Drogenprobleme
+
+Besondere Bestimmungen:
+
+Keine
 
 65
 
@@ -2551,23 +3378,71 @@ befragen sind, stellen ihre Personenregister zur Verfügung
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
-
-66
 
 Statistik
 
 Bundesamt für Statistik
+Schweizerische Gesundheitsbefragung
+
+Erhebungsgegenstand:
+
+Sozio-demographische und
+ökonomische Merkmale, Gesundheitszustand, Einstellungen und
+Lebensgewohnheiten, Gesundheitsverhalten, Behinderungen und
+gesundheitliche Belastungen,
+Angebot und Inanspruchnahme von
+Dienstleistungen des Gesundheitsund Sozialwesens, Versicherungsverhältnisse und soziale Sicherheit
+
+Art der Erhebung und Erhebungsmethode:
+
+Stichprobe von mindestens 16 000
+Personen. Telefonische, mündliche
+oder schriftliche Befragung,
+Indirekterhebung
+
+Befragte:
+
+Personen in Privathaushalten und in
+Kollektivhaushalten
+
+Auskunftspflicht:
+
+Freiwillig
+
+Zeitpunkt der Durchführung:
+
+–
+
+Periodizität:
+
+Alle fünf Jahre, erstmals 1992/93
+
+Mitwirkende bei der Durchführung:
+
+Befragungsinstitute; Gemeinden,
+Kantone und regionale Statistikstellen
+
+Besondere Bestimmungen:
+
+Gemeinden und Kantone, in denen
+Personen zu befragen sind, stellen
+ihre Administrativ- und Registerdaten zur Verfügung
+
+66
+
+Durchführung von statistischen Erhebungen des Bundes
+
+Erhebungsorgan:
+Bezeichnung der Erhebung:
+
+431.012.1
+
+Bundesamt für Statistik
 Statistik diagnosebezogener
 Fallkosten
+
+Erhebungsgegenstand:
+
 Sozialdemographische Merkmale,
 Angaben über die Hospitalisation,
 Diagnosen- und Operationscodes,
@@ -2575,52 +3450,43 @@ fakturierter Betrag, Anzahl
 Leistungen nach GRAT/INFRAPosition von stationär, teilstationär
 oder ambulant behandelten
 Personen
+
+Art der Erhebung und Erhebungsmethode:
+
 Vollerhebung
+
+Befragte:
+
 Krankenhäuser
+
+Auskunftspflicht:
+
 Freiwillig
+
+Zeitpunkt der Durchführung:
+
+–
+
+Periodizität:
+
 Jährlich
+
+Mitwirkende bei der Durchführung:
+
 Kantone, Gemeinden, Verbände des
 Gesundheitswesens
+
+Besondere Bestimmungen:
+
 Die Diagnosen und verwandte
 Gesundheitsprobleme sind mit dem
 4-stelligen Code der Internationalen
 Klassifikation der Krankheiten
-(ICD), 10. Revision, die
-diagnostischen und operativen
-Eingriffe sind nach dem 4-stelligen
-Code der schweizerischen Ausgabe
-der amerikanischen
-Operationsklassifikation, ICD-9CM-Vol. 3, zu schlüsseln.
-
-Durchführung von statistischen Erhebungen des Bundes
-
-Erhebungsorgan:
-Bezeichnung der Erhebung:
-
-Erhebungsgegenstand:
-Art der Erhebung und Erhebungsmethode:
-
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
-
-431.012.1
-
-Bundesamt für Statistik
-Statistik der
-Sozialhilfeempfängerinnen und
-Sozialhilfeempfänger
-Empfänger kantonaler und kommunaler bedarfsabhängiger Leistungen
-Stichprobe der Gemeinden Vollerhebung in den Gemeinden auf Jahresbasis
-Zuständige Dienststellen in den Gemeinden
-Obligatorisch
-Erste Erhebung 1999
-Jährlich
-Kantone, Gemeinden
-Keine
+(ICD), 10. Revision, die diagnostischen und operativen Eingriffe sind
+nach dem 4-stelligen Code der
+schweizerischen Ausgabe der
+amerikanischen Operationsklassifikation, ICD-9-CM-Vol. 3,
+zu schlüsseln.
 
 67
 
@@ -2628,53 +3494,109 @@ Keine
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
-
-68
 
 Statistik
 
 Bundesamt für Statistik
-Personen in Ausbildung
-Schülerinnen, Schüler, Studierende,
-Klassen, Lehrverträge (nur BBT-Berufe), Zertifikate. Merkmale: schulische, sozio-demographische
-Vollerhebung
-Kantone, Schulen, Verbände
+Statistik der
+Sozialhilfeempfängerinnen und
+Sozialhilfeempfänger
+
+Erhebungsgegenstand:
+
+Empfänger kantonaler und kommunaler bedarfsabhängiger Leistungen
+
+Art der Erhebung und Erhebungsmethode:
+
+Stichprobe der Gemeinden Vollerhebung in den Gemeinden auf
+Jahresbasis
+
+Befragte:
+
+Zuständige Dienststellen in den
+Gemeinden
+
+Auskunftspflicht:
+
 Obligatorisch
-–
+
+Zeitpunkt der Durchführung:
+
+Erste Erhebung 1999
+
+Periodizität:
+
 Jährlich
-Kantone, Gemeinden, Verbände
+
+Mitwirkende bei der Durchführung:
+
+Kantone, Gemeinden, Zentrale Ausgleichstelle der AHV/IV, Bundesamt für Sozialversicherung, Staatssekretariat für Wirtschaft
+
+Besondere Bestimmungen:
+
 Keine
+
+68
 
 Durchführung von statistischen Erhebungen des Bundes
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-
-Periodizität:
-Mitwirkende bei der Durchführung:
-
-Besondere Bestimmungen:
 
 431.012.1
 
 Bundesamt für Statistik
+Personen in Ausbildung
+
+Erhebungsgegenstand:
+
+Schülerinnen, Schüler, Studierende,
+Klassen, Lehrverträge (nur BBTBerufe), Zertifikate. Merkmale:
+schulische, sozio-demographische
+
+Art der Erhebung und Erhebungsmethode:
+
+Vollerhebung
+
+Befragte:
+
+Kantone, Schulen, Verbände
+
+Auskunftspflicht:
+
+Obligatorisch
+
+Zeitpunkt der Durchführung:
+
+–
+
+Periodizität:
+
+Jährlich
+
+Mitwirkende bei der Durchführung:
+
+Kantone, Gemeinden, Verbände
+
+Besondere Bestimmungen:
+
+Keine
+
+69
+
+431.012.1
+
+Erhebungsorgan:
+Bezeichnung der Erhebung:
+
+Statistik
+
+Bundesamt für Statistik
 Kompetenzmessungen
 bei den 15jährigen
+
+Erhebungsgegenstand:
+
 Hauptbefragung: Leistungsprofile
 der 15jährigen Schülerinnen und
 Schüler; Fähigkeiten und Kenntnisse
@@ -2684,89 +3606,93 @@ und fachübergreifenden
 Kompetenzfeldern.
 Nachbefragungen: Übergänge von
 der Ausbildung ins Erwerbsleben
+
+Art der Erhebung und Erhebungsmethode:
+
 Repräsentative Stichprobe
+
+Befragte:
+
 Schülerinnen und Schüler, Schulen
+
+Auskunftspflicht:
+
 Freiwillig
+
+Zeitpunkt der Durchführung:
+
 Hauptbefragung: erstmals 2000
 Nachbefragungen: anschliessend an
 Hauptbefragung
+
+Periodizität:
+
 Hauptbefragung: alle drei Jahre
+
+Mitwirkende bei der Durchführung:
+
 EDK, Kantone, Schulen,
-Befragungsinstitute (nur
-Nachbefragungen)
+Befragungsinstitute (nur Nachbefragungen)
+
+Besondere Bestimmungen:
+
 Für die Nachbefragungen dürfen
 Namen und Adressen der Befragten
 der Hauptbefragung aufbewahrt
 werden
 
-69
+70
 
-431.012.1
+Durchführung von statistischen Erhebungen des Bundes
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
-Erhebungsgegenstand:
 
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
-
-70
-
-Statistik
+431.012.1
 
 Bundesamt für Statistik
 Statistik der Maturitäten
 und Lehrerpatente
+
+Erhebungsgegenstand:
+
 Durch die Gymnasien und die
 Berufsmaturitätsschulen, die
 Schweizerische Maturitätskommission und die Schweizerische
 Berufsmaturitätskommission in der
 Schweiz ausgestellte Maturitätszeugnisse, durch die Lehrerseminare
 ausgestellte Lehrerpatente
-Vollerhebung
-Gymnasien, Berufsmaturitätsschulen, Bundesamt für Bildung und
-Wissenschaft für die Schweizerische
-Maturitätskommission, die Schweizerische Berufsmaturitätskommission, Lehrerseminare und Institutionen der Lehrkräfteausbildung
-Obligatorisch
-–
-Jährlich
-–
-Keine
-
-Durchführung von statistischen Erhebungen des Bundes
-
-Erhebungsorgan:
-Bezeichnung der Erhebung:
-Erhebungsgegenstand:
 
 Art der Erhebung und Erhebungsmethode:
+
+Vollerhebung
+
 Befragte:
+
+Gymnasien, Berufsmaturitätsschulen, Bundesamt für Bildung und
+Wissenschaft für die Schweizerische
+Maturitätskommission, die
+Schweizerische Berufsmaturitätskommission, Lehrerseminare und
+Institutionen der Lehrkräfteausbildung
+
 Auskunftspflicht:
+
+Obligatorisch
+
 Zeitpunkt der Durchführung:
+
+–
+
 Periodizität:
+
+Jährlich
+
 Mitwirkende bei der Durchführung:
+
+–
+
 Besondere Bestimmungen:
 
-431.012.1
-
-Bundesamt für Statistik
-Lehrkräfte
-im ausseruniversitären Bereich
-Lehrkräfte (demografische Merkmale, Status, Ausbildung) und ihre
-Unterrichtsleistung
-Vollerhebung (Sekundärstatistik;
-Fragebogen)
-Kantone, Schulen
-Obligatorisch
-–
-Jährlich
-Kantone, Schulen
 Keine
 
 71
@@ -2775,89 +3701,147 @@ Keine
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-
-Besondere Bestimmungen:
-
-72
 
 Statistik
 
 Bundesamt für Statistik
-Schweizerische
-Studierendendatei
+Lehrkräfte
+im ausseruniversitären Bereich
+
+Erhebungsgegenstand:
+
+Lehrkräfte (demografische Merkmale, Status, Ausbildung) und ihre
+Unterrichtsleistung
+
+Art der Erhebung und Erhebungsmethode:
+
+Vollerhebung (Sekundärstatistik;
+Fragebogen)
+
+Befragte:
+
+Kantone, Schulen
+
+Auskunftspflicht:
+
+Obligatorisch
+
+Zeitpunkt der Durchführung:
+
+–
+
+Periodizität:
+
+Jährlich
+
+Mitwirkende bei der Durchführung:
+
+Kantone, Schulen
+
+Besondere Bestimmungen:
+
+Keine
+
+72
+
+Durchführung von statistischen Erhebungen des Bundes
+
+Erhebungsorgan:
+Bezeichnung der Erhebung:
+
+431.012.1
+
+Bundesamt für Statistik
+Schweizerische Studierendendatei
+
+Erhebungsgegenstand:
+
 Studienverlauf und -richtung sowie
 Prüfungen (ca. 20 Variablen) aller
 an schweizerischen Hochschulen
 (inkl. Fachhochschulen) immatrikulierten Personen und Prüfungen im
 Anschluss an Hochschulstudien vor
 einer extrauniversitären Instanz
+
+Art der Erhebung und Erhebungsmethode:
+
 Vollerhebung
-Hochschulen (inkl. Fachhochschulen), universitäre und extrauniversitäre Prüfungsorgane, Bundesamt für
-Gesundheit, Schweizerische Hochschulkonferenz
+
+Befragte:
+
+Hochschulen (inkl. Fachhochschulen), universitäre und extrauniversitäre Prüfungsorgane,
+Bundesamt für Gesundheit,
+Schweizerische Hochschulkonferenz
+
+Auskunftspflicht:
+
 Obligatorisch
+
+Zeitpunkt der Durchführung:
+
 –
+
+Periodizität:
+
 Semesterweise für die Studenten,
 laufend für die Prüfungen
+
+Mitwirkende bei der Durchführung:
+
 Konferenz der schweizerischen
 Hochschulsekretäre, Erziehungsdirektorenkonferenz, BBT
+
+Besondere Bestimmungen:
+
 Mit Zustimmung der Betroffenen
 können gewisse Informationen zu
-bestimmten administrativen Zwecken verwendet werden.
+bestimmten administrativen
+Zwecken verwendet werden.
 Gestützt auf Art. 10 Abs. 3ter des
 Bundesstatistikgesetzes (SR 431.01)
-können die Kantone und die Hochschulen der schweizerischen Studierendendatei für jede immatrikulierte
-Person und das betreffende Semester
-folgende Informationen entnehmen:
-Matrikelnummer; Hochschule; Studiensemester; Studienkategorie,
-Studienstufe und Studiengang;
-Datum und Stufe der letzten bestandenen Prüfung sowie Studiengang,
-
-Durchführung von statistischen Erhebungen des Bundes
-
-431.012.1
-
-in dem sie abgelegt wurde; Angabe,
-ob es sich um den ersten oder den
-zweiten Bildungsweg handelt;
-Gesamtanzahl in der Schweiz im
-gewählten Studiengang absolvierter
-Semester; Wohnort zum Zeitpunkt
-des Erwerbs des Studienberechtigungsausweises; Art, Ausstellungsort und Jahr des Erwerbs des
-Studienberechtigungsausweises;
-Geburtsjahr und Geschlecht der studierenden Person.
+können die Kantone und die Hochschulen der schweizerischen
+Studierendendatei für jede immatrikulierte Person und das betreffende
+Semester folgende Informationen
+entnehmen: Matrikelnummer; Hochschule; Studiensemester; Studienkategorie, Studienstufe und
+Studiengang; Datum und Stufe der
+letzten bestandenen Prüfung sowie
+Studiengang, in dem sie abgelegt
+wurde; Angabe, ob es sich um den
+ersten oder den zweiten Bildungsweg handelt; Gesamtanzahl in der
 
 73
 
 431.012.1
 
+Statistik
+
+Schweiz im gewählten Studiengang
+absolvierter Semester; Wohnort zum
+Zeitpunkt des Erwerbs des Studienberechtigungsausweises; Art, Ausstellungsort und Jahr des Erwerbs
+des Studienberechtigungsausweises;
+Geburtsjahr und Geschlecht der
+studierenden Person.
+
+74
+
+Durchführung von statistischen Erhebungen des Bundes
+
 Erhebungsorgan:
 Bezeichnung der Erhebung:
 
-Statistik
+431.012.1
 
 Bundesamt für Statistik
-Erhebung bei den
-Absolventinnen und
-Absolventen der Hochschulen
-zum Übergang vom Studium in
-den Beruf
+Erhebung bei den Absolventinnen und Absolventen der
+Hochschulen zum Übergang
+vom Studium in den Beruf
 
 Erhebungsgegenstand:
 
 Studium, Erwerbssuche nach Studienabschluss, weiterer Erwerbsverlauf
 unter besonderer Berücksichtigung
 der Erwerbssituation ein Jahr und
-fünf Jahre nach Abschluss,
-Weiterbildung und ausserberufliches
+fünf Jahre nach Abschluss, Weiterbildung und ausserberufliches
 Engagement im Zeitverlauf
 
 Art der Erhebung und Erhebungsmethode:
@@ -2898,41 +3882,6 @@ Besondere Bestimmungen:
 
 Keine
 
-74
-
-Durchführung von statistischen Erhebungen des Bundes
-
-Erhebungsorgan:
-Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-
-Besondere Bestimmungen:
-
-431.012.1
-
-Bundesamt für Statistik
-Schweizerische
-Hochschulpersonaldatei
-Leistungen der in den
-schweizerischen Hochschulen (inkl.
-Fachhochschulen) beschäftigten
-Personen
-Vollerhebung
-Hochschulen (inkl. Fachhochschulen)
-Obligatorisch
-–
-Jährlich
-Konferenz der schweizerischen
-Hochschulsekretäre, Erziehungsdirektorenkonferenz, BBT
-Keine
-
 75
 
 431.012.1
@@ -2940,70 +3889,94 @@ Keine
 Erhebungsorgan:
 Bezeichnung der Erhebung:
 
-Erhebungsgegenstand:
-
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-
-Besondere Bestimmungen:
-
-76
-
 Statistik
 
 Bundesamt für Statistik
-Statistik der
-Hochschulfinanzen
-(inkl. Fachhochschulen)
-Einnahmen, Ausgaben und Finanzierung der Hochschulen (inkl.
-Fachhochschulen)
+Schweizerische
+Hochschulpersonaldatei
+
+Erhebungsgegenstand:
+
+Leistungen der in den schweizerischen Hochschulen (inkl. Fachhochschulen) beschäftigten Personen
+
+Art der Erhebung und Erhebungsmethode:
+
 Vollerhebung
-Hochschulen (inkl. Fachhochschulen), Kontrollorgane, Schweizerische Hochschulkonferenz, Schweizerischer Nationalfonds, kantonale
-Verwaltungen
+
+Befragte:
+
+Hochschulen (inkl. Fachhochschulen)
+
+Auskunftspflicht:
+
 Obligatorisch
+
+Zeitpunkt der Durchführung:
+
 –
+
+Periodizität:
+
 Jährlich
+
+Mitwirkende bei der Durchführung:
+
 Konferenz der schweizerischen
 Hochschulsekretäre, Erziehungsdirektorenkonferenz, BBT
+
+Besondere Bestimmungen:
+
 Keine
+
+76
 
 Durchführung von statistischen Erhebungen des Bundes
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
 
-Erhebungsgegenstand:
-
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
-
 431.012.1
 
 Bundesamt für Statistik
-Erhebung über die Forschung
-und Entwicklung in der
-Bundesverwaltung und in den
-kantonalen Verwaltungen
-Für Forschung und Entwicklung
-eingesetzte finanzielle und personelle Mittel in der Bundesverwaltung
-und in den kantonalen Verwaltungen
-Vollerhebung (via ARAMIS)
-Bundesämter und kantonale Verwaltungen
-Obligatorisch für die
-Bundesverwaltung
+Statistik der
+Hochschulfinanzen
+(inkl. Fachhochschulen)
+
+Erhebungsgegenstand:
+
+Einnahmen, Ausgaben und
+Finanzierung der Hochschulen (inkl.
+Fachhochschulen)
+
+Art der Erhebung und Erhebungsmethode:
+
+Vollerhebung
+
+Befragte:
+
+Hochschulen (inkl. Fachhochschulen), Kontrollorgane, Schweizerische Hochschulkonferenz,
+Schweizerischer Nationalfonds,
+kantonale Verwaltungen
+
+Auskunftspflicht:
+
+Obligatorisch
+
+Zeitpunkt der Durchführung:
+
 –
+
+Periodizität:
+
 Jährlich
-–
+
+Mitwirkende bei der Durchführung:
+
+Konferenz der schweizerischen
+Hochschulsekretäre, Erziehungsdirektorenkonferenz, BBT
+
+Besondere Bestimmungen:
+
 Keine
 
 77
@@ -3013,62 +3986,97 @@ Keine
 Erhebungsorgan:
 Bezeichnung der Erhebung:
 
-Erhebungsgegenstand:
-
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
-
-78
-
 Statistik
 
 Bundesamt für Statistik
-Erhebung über Forschung
-und Entwicklung
-in den Privatunternehmen
+Erhebung über die Forschung
+und Entwicklung in der
+Bundesverwaltung und in den
+kantonalen Verwaltungen
+
+Erhebungsgegenstand:
+
 Für Forschung und Entwicklung
-eingesetzte finanzielle und personelle Mittel in den Privatunternehmen
-Teilerhebung
-Privatunternehmen
-Freiwillig
+eingesetzte finanzielle und
+personelle Mittel in der Bundesverwaltung und in den kantonalen
+Verwaltungen
+
+Art der Erhebung und Erhebungsmethode:
+
+Vollerhebung (via ARAMIS)
+
+Befragte:
+
+Bundesämter und kantonale
+Verwaltungen
+
+Auskunftspflicht:
+
+Obligatorisch für die Bundesverwaltung
+
+Zeitpunkt der Durchführung:
+
 –
-Alle vier Jahre
-Schweizerischer Handels- und Industrieverein (Vorort)
+
+Periodizität:
+
+Jährlich
+
+Mitwirkende bei der Durchführung:
+
+–
+
+Besondere Bestimmungen:
+
 Keine
+
+78
 
 Durchführung von statistischen Erhebungen des Bundes
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
 
 431.012.1
 
 Bundesamt für Statistik
-Erhebung über Forschung und
-Entwicklung im Tertiärsektor
-Finanzielle und personelle Mittel für
-Forschung und Entwicklung der Institutionen des Tertiärsektors
-Vollerhebung
-Hochschulen, Fachhochschulen und
-Höhere Fachschulen
-Obligatorisch
+Erhebung über Forschung
+und Entwicklung
+in den Privatunternehmen
+
+Erhebungsgegenstand:
+
+Für Forschung und Entwicklung
+eingesetzte finanzielle und
+personelle Mittel in den Privatunternehmen
+
+Art der Erhebung und Erhebungsmethode:
+
+Teilerhebung
+
+Befragte:
+
+Privatunternehmen
+
+Auskunftspflicht:
+
+Freiwillig
+
+Zeitpunkt der Durchführung:
+
 –
-Jährlich
-–
+
+Periodizität:
+
+Alle vier Jahre
+
+Mitwirkende bei der Durchführung:
+
+Schweizerischer Handels- und
+Industrieverein (Vorort)
+
+Besondere Bestimmungen:
+
 Keine
 
 79
@@ -3077,64 +4085,99 @@ Keine
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-
-Besondere Bestimmungen:
-
-80
 
 Statistik
 
 Bundesamt für Statistik
-Indikatoren
-zum Kulturbetrieb
-Kreation, Produktion, Diffusion und
-Kulturkonsum: Autoren, Institutionen, Aufführungen und Veranstaltungen, Publikum, Finanzen, Personal, usw.
-Vollerhebungen und/oder Stichprobeerhebungen
-Bibliotheken, Filmproduzenten und
--verteiler, Kinos, Medien
-Freiwillig
-erstmals 1993
+Erhebung über Forschung und
+Entwicklung im Tertiärsektor
+
+Erhebungsgegenstand:
+
+Finanzielle und personelle Mittel für
+Forschung und Entwicklung der
+Institutionen des Tertiärsektors
+
+Art der Erhebung und Erhebungsmethode:
+
+Vollerhebung
+
+Befragte:
+
+Hochschulen, Fachhochschulen und
+Höhere Fachschulen
+
+Auskunftspflicht:
+
+Obligatorisch
+
+Zeitpunkt der Durchführung:
+
+–
+
+Periodizität:
+
 Jährlich
-Bundesamt für Kultur, Zeitungsverlegerverband, Procinéma,
-Cinésuisse, Schweizerische Radiound Fernsehgesellschaft (SRG), AG
-für
-Werbemittelforschung (WEMF),
-Suissimage
+
+Mitwirkende bei der Durchführung:
+
+–
+
+Besondere Bestimmungen:
+
 Keine
+
+80
 
 Durchführung von statistischen Erhebungen des Bundes
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
 
 431.012.1
 
 Bundesamt für Statistik
-Öffentliche
-Kulturfinanzierung
-Kulturförderungsausgaben der öffentlichen Gemeinwesen
-Auswertung der Finanzstatistik
-Öffentliche Verwaltungen
-Obligatorisch
-–
+Indikatoren
+zum Kulturbetrieb
+
+Erhebungsgegenstand:
+
+Kreation, Produktion, Diffusion und
+Kulturkonsum: Autoren,
+Institutionen, Aufführungen und
+Veranstaltungen, Publikum,
+Finanzen, Personal, usw.
+
+Art der Erhebung und Erhebungsmethode:
+
+Vollerhebungen und/oder Stichprobeerhebungen
+
+Befragte:
+
+Bibliotheken, Filmproduzenten und
+-verteiler, Kinos, Medien
+
+Auskunftspflicht:
+
+Freiwillig
+
+Zeitpunkt der Durchführung:
+
+erstmals 1993
+
+Periodizität:
+
 Jährlich
-Eidgenössische Finanzverwaltung
+
+Mitwirkende bei der Durchführung:
+
+Bundesamt für Kultur, Zeitungsverlegerverband, Procinéma,
+Cinésuisse, Schweizerische Radiound Fernsehgesellschaft (SRG), AG
+für Werbemittelforschung (WEMF),
+Suissimage
+
+Besondere Bestimmungen:
+
 Keine
 
 81
@@ -3143,58 +4186,90 @@ Keine
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
-
-82
 
 Statistik
 
 Bundesamt für Statistik
-Nationalratswahlen
-Wahlergebnisse der Gemeinden
-nach Listen und Kandidaten
-Vollerhebung: Protokolle und Formulare der Gemeinden, Wahlzettel
-Gemeinden
+Öffentliche Kulturfinanzierung
+
+Erhebungsgegenstand:
+
+Kulturförderungsausgaben der
+öffentlichen Gemeinwesen
+
+Art der Erhebung und Erhebungsmethode:
+
+Auswertung der Finanzstatistik
+
+Befragte:
+
+Öffentliche Verwaltungen
+
+Auskunftspflicht:
+
 Obligatorisch
-Wahljahre
-Alle vier Jahre
-Bundeskanzlei, Kantone, Gemeinden
+
+Zeitpunkt der Durchführung:
+
+–
+
+Periodizität:
+
+Jährlich
+
+Mitwirkende bei der Durchführung:
+
+Eidgenössische Finanzverwaltung
+
+Besondere Bestimmungen:
+
 Keine
+
+82
 
 Durchführung von statistischen Erhebungen des Bundes
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
 
 431.012.1
 
 Bundesamt für Statistik
-Statistik der eidgenössischen
-Volksabstimmungen
-Abstimmungsergebnisse auf Ebene
-Gemeinde
-Vollerhebung: Protokolle der Kantone
-Kantone
+Nationalratswahlen
+
+Erhebungsgegenstand:
+
+Wahlergebnisse der Gemeinden
+nach Listen und Kandidaten
+
+Art der Erhebung und Erhebungsmethode:
+
+Vollerhebung: Protokolle und
+Formulare der Gemeinden, Wahlzettel
+
+Befragte:
+
+Gemeinden
+
+Auskunftspflicht:
+
 Obligatorisch
-–
-Laufend
-Bundeskanzlei, Staatskanzleien der
-Kantone
+
+Zeitpunkt der Durchführung:
+
+Wahljahre
+
+Periodizität:
+
+Alle vier Jahre
+
+Mitwirkende bei der Durchführung:
+
+Bundeskanzlei, Kantone,
+Gemeinden
+
+Besondere Bestimmungen:
+
 Keine
 
 83
@@ -3203,61 +4278,95 @@ Keine
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
-
-84
 
 Statistik
 
 Bundesamt für Statistik
-Polizeiliche Kriminalstatistik
-Wichtigste Verstösse gegen das
-Strafgesetzbuch (SR 311.0), ermittelte Täter. Anzeige und Deliktsmodalitäten bei den BetäubungsmittelVerstössen
-Vollerhebung
-Polizeistellen
-Freiwillig
+Statistik der eidgenössischen
+Volksabstimmungen
+
+Erhebungsgegenstand:
+
+Abstimmungsergebnisse auf Ebene
+Gemeinde
+
+Art der Erhebung und Erhebungsmethode:
+
+Vollerhebung: Protokolle der
+Kantone
+
+Befragte:
+
+Kantone
+
+Auskunftspflicht:
+
+Obligatorisch
+
+Zeitpunkt der Durchführung:
+
 –
-Jährlich
-Bundesamt für Polizei, kantonale
-Polizeikommandos
+
+Periodizität:
+
+Laufend
+
+Mitwirkende bei der Durchführung:
+
+Bundeskanzlei, Staatskanzleien der
+Kantone
+
+Besondere Bestimmungen:
+
 Keine
+
+84
 
 Durchführung von statistischen Erhebungen des Bundes
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
 
 431.012.1
 
 Bundesamt für Statistik
-Schweizerische Strafurteilsstatistik
-Rechtskräftig verurteilte und im
-Zentralstrafregister eingetragene
-Personen über 18 Jahren. Identifikationscode, soziodemographische
-Merkmale, Delikte und Sanktionen
+Polizeiliche Kriminalstatistik
+
+Erhebungsgegenstand:
+
+Wichtigste Verstösse gegen das
+Strafgesetzbuch (SR 311.0),
+ermittelte Täter. Anzeige und
+Deliktsmodalitäten bei den
+Betäubungsmittel-Verstössen
+
+Art der Erhebung und Erhebungsmethode:
+
 Vollerhebung
-Einzelrichter und Gerichte in Strafsachen
-Obligatorisch
+
+Befragte:
+
+Polizeistellen
+
+Auskunftspflicht:
+
+Freiwillig
+
+Zeitpunkt der Durchführung:
+
 –
-Laufend
-Bundesamt für Polizei
+
+Periodizität:
+
+Jährlich
+
+Mitwirkende bei der Durchführung:
+
+Bundesamt für Polizei, kantonale
+Polizeikommandos
+
+Besondere Bestimmungen:
+
 Keine
 
 85
@@ -3266,63 +4375,93 @@ Keine
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
-
-86
 
 Statistik
 
 Bundesamt für Statistik
-Schweizerische
-Jugendstrafurteilsstatistik
-Rechtskräftige Verurteilungen von
-Jugendlichen; Identifikationscode,
-soziodemographische Merkmale,
-Delikte und Sanktionen
+Schweizerische Strafurteilsstatistik
+
+Erhebungsgegenstand:
+
+Rechtskräftig verurteilte und im
+Zentralstrafregister eingetragene
+Personen über 18 Jahren. Identifikationscode, soziodemographische
+Merkmale, Delikte und Sanktionen
+
+Art der Erhebung und Erhebungsmethode:
+
 Vollerhebung
-Kantonale Jugendgerichtsbehörden
+
+Befragte:
+
+Einzelrichter und Gerichte in Strafsachen
+
+Auskunftspflicht:
+
 Obligatorisch
-laufend
-Jährlich
-Kantonale Institutionen der Jugendstrafrechtspflege
+
+Zeitpunkt der Durchführung:
+
+–
+
+Periodizität:
+
+Laufend
+
+Mitwirkende bei der Durchführung:
+
+Bundesamt für Polizei
+
+Besondere Bestimmungen:
+
 Keine
+
+86
 
 Durchführung von statistischen Erhebungen des Bundes
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
 
 431.012.1
 
 Bundesamt für Statistik
-Erhebung
-über die Untersuchungshaft
-Bestand an Personen in Untersuchungshaft
-Teilerhebung
-Straf- und Massnahmeanstalten, Regional- und Bezirksgefängnisse,
-Untersuchungsgefängnisse
-Freiwillig
-–
+Schweizerische
+Jugendstrafurteilsstatistik
+
+Erhebungsgegenstand:
+
+Rechtskräftige Verurteilungen von
+Jugendlichen; Identifikationscode,
+soziodemographische Merkmale,
+Delikte und Sanktionen
+
+Art der Erhebung und Erhebungsmethode:
+
+Vollerhebung
+
+Befragte:
+
+Kantonale Jugendgerichtsbehörden
+
+Auskunftspflicht:
+
+Obligatorisch
+
+Zeitpunkt der Durchführung:
+
+laufend
+
+Periodizität:
+
 Jährlich
-Institutionen, die der Durchführung
-der Untersuchungshaft dienen
+
+Mitwirkende bei der Durchführung:
+
+Kantonale Institutionen der Jugendstrafrechtspflege
+
+Besondere Bestimmungen:
+
 Keine
 
 87
@@ -3331,60 +4470,93 @@ Keine
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
-
-88
 
 Statistik
 
 Bundesamt für Statistik
-Schweizerische Strafvollzugsstatistik
-Alle in eine Institution des Strafund Massnahmenvollzugs eingewiesenen Personen ab 18 Jahren. Identifikationscode, soziodemographische
-Merkmale, Zeitpunkt des Ein- und
-Austritts
-Vollerhebung
-Straf- und Massnahmeanstalten, Regional- und Bezirksgefängnisse
-Obligatorisch
+Erhebung
+über die Untersuchungshaft
+
+Erhebungsgegenstand:
+
+Bestand an Personen in Untersuchungshaft
+
+Art der Erhebung und Erhebungsmethode:
+
+Teilerhebung
+
+Befragte:
+
+Straf- und Massnahmeanstalten,
+Regional- und Bezirksgefängnisse,
+Untersuchungsgefängnisse
+
+Auskunftspflicht:
+
+Freiwillig
+
+Zeitpunkt der Durchführung:
+
 –
-Laufend
-Institutionen des Straf- und Massnahmenvollzugs
+
+Periodizität:
+
+Jährlich
+
+Mitwirkende bei der Durchführung:
+
+Institutionen, die der Durchführung
+der Untersuchungshaft dienen
+
+Besondere Bestimmungen:
+
 Keine
+
+88
 
 Durchführung von statistischen Erhebungen des Bundes
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
 
 431.012.1
 
 Bundesamt für Statistik
-Anstaltenkatalog
-Anlage und Kapazität, Aufgaben
-und Konzepte, Personal sowie Angebot in den Bereichen Arbeit, Freizeit, Betreuung und Behandlung
+Schweizerische Strafvollzugsstatistik
+
+Erhebungsgegenstand:
+
+Alle in eine Institution des Strafund Massnahmenvollzugs eingewiesenen Personen ab 18 Jahren.
+Identifikationscode, soziodemographische Merkmale, Zeitpunkt des
+Ein- und Austritts
+
+Art der Erhebung und Erhebungsmethode:
+
 Vollerhebung
-Kantone, Regional-, Amts-,
-Bezirks-, Untersuchungsgefängnisse
+
+Befragte:
+
+Straf- und Massnahmeanstalten,
+Regional- und Bezirksgefängnisse
+
+Auskunftspflicht:
+
 Obligatorisch
-Erstmals 1993
-Alle drei Jahre
+
+Zeitpunkt der Durchführung:
+
+–
+
+Periodizität:
+
+Laufend
+
+Mitwirkende bei der Durchführung:
+
 Institutionen des Straf- und Massnahmenvollzugs
+
+Besondere Bestimmungen:
+
 Keine
 
 89
@@ -3393,40 +4565,49 @@ Keine
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
-
-90
 
 Statistik
 
 Bundesamt für Statistik
-Statistik der gemeinnützigen
-Arbeit
-Alle Personen, die eine unbedingte
-Freiheitsstrafe ersatzweise in Form
-eines Einsatzes in gemeinnütziger
-Arbeit verbüssen; Identifikationscode, soziodemographische Merkmale, Straftaten und -dauer, Angaben
-über die Dauer, die Art des Einsatzes
-und der Beschäftigungssektoren
+Anstaltenkatalog
+
+Erhebungsgegenstand:
+
+Anlage und Kapazität, Aufgaben
+und Konzepte, Personal sowie
+Angebot in den Bereichen Arbeit,
+Freizeit, Betreuung und Behandlung
+
+Art der Erhebung und Erhebungsmethode:
+
 Vollerhebung
-Kantonale Stellen für gemeinnützige
-Arbeit bzw. kantonale Vollzugsbehörden
+
+Befragte:
+
+Kantone, Regional-, Amts-,
+Bezirks-, Untersuchungsgefängnisse
+
+Auskunftspflicht:
+
 Obligatorisch
-laufend
-jährlich
-Bundesamt für Justiz, kantonale
-Vollzugsbehörden
-Artikel 5 der Verordnung 3 vom
-16. Dezember 1985 zum Schweizerischen Strafgesetzbuch (SR 311.03)
+
+Zeitpunkt der Durchführung:
+
+Erstmals 1993
+
+Periodizität:
+
+Alle drei Jahre
+
+Mitwirkende bei der Durchführung:
+
+Institutionen des Straf- und Massnahmenvollzugs
+
+Besondere Bestimmungen:
+
+Keine
+
+90
 
 Durchführung von statistischen Erhebungen des Bundes
 
@@ -3434,6 +4615,60 @@ Erhebungsorgan:
 Bezeichnung der Erhebung:
 
 431.012.1
+
+Bundesamt für Statistik
+Statistik der gemeinnützigen
+Arbeit
+
+Erhebungsgegenstand:
+
+Alle Personen, die eine unbedingte
+Freiheitsstrafe ersatzweise in Form
+eines Einsatzes in gemeinnütziger
+Arbeit verbüssen; Identifikationscode, soziodemographische Merkmale, Straftaten und -dauer, Angaben über die Dauer, die Art des
+Einsatzes und der Beschäftigungssektoren
+
+Art der Erhebung und Erhebungsmethode:
+
+Vollerhebung
+
+Befragte:
+
+Kantonale Stellen für gemeinnützige
+Arbeit bzw. kantonale Vollzugsbehörden
+
+Auskunftspflicht:
+
+Obligatorisch
+
+Zeitpunkt der Durchführung:
+
+laufend
+
+Periodizität:
+
+jährlich
+
+Mitwirkende bei der Durchführung:
+
+Bundesamt für Justiz, kantonale
+Vollzugsbehörden
+
+Besondere Bestimmungen:
+
+Artikel 5 der Verordnung 3 vom
+16. Dezember 1985 zum
+Schweizerischen Strafgesetzbuch
+(SR 311.03)
+
+91
+
+431.012.1
+
+Erhebungsorgan:
+Bezeichnung der Erhebung:
+
+Statistik
 
 Bundesamt für Statistik
 Statistik des elektronisch
@@ -3445,7 +4680,8 @@ Erhebungsgegenstand:
 Alle zu einer unbedingten Freiheitsstrafe verurteilten Personen, die
 diese Strafe oder einen Zeitabschnitt
 ersatzweise im elektronisch überwachten Strafvollzug verbüssen;
-Identifikationscode, soziodemographische Merkmale, Straftaten und dauer, Angaben über Beginn, Ende
+Identifikationscode, soziodemographische Merkmale, Straftaten und
+-dauer, Angaben über Beginn, Ende
 bzw. Abbruch des elektronisch überwachten Strafvollzugs
 
 Art der Erhebung und Erhebungsmethode:
@@ -3472,33 +4708,32 @@ Jährlich
 Mitwirkende bei der Durchführung:
 
 Kantonale Vollzugsbehörden,
-Bundesamt für Justiz
-(Subventionsbehörde für
-Modellversuche)
+Bundesamt für Justiz (Subventionsbehörde für Modellversuche)
 
 Besondere Bestimmungen:
 
 Bewilligung des Bundesrates an die
-Kantone zur Durchführung des elektronisch überwachten Strafvollzugs
+Kantone zur Durchführung des
+elektronisch überwachten Strafvollzugs
 
-91
+92
 
-431.012.1
+Durchführung von statistischen Erhebungen des Bundes
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
 
-Statistik
+431.012.1
 
 Bundesamt für Statistik
 Opferhilfestatistik
 
 Erhebungsgegenstand:
 
-Alle Kontakte mit einer Opferhilfeberatungsstelle pro Jahr; alle Personen, welche um eine Entschädigungs- oder Genugtuungsleistung
-bei einer Behörde ersucht haben;
-soziodemographische Merkmale von
-Opfer und Täter, Täter-Opfer-Beziehung, Straftatenarten, Art der Hilfe
+Alle Kontakte mit einer Opferhilfeberatungsstelle pro Jahr; alle
+Personen, welche um eine Entschädigungs- oder Genugtuungsleistung bei einer Behörde ersucht
+haben; soziodemographische Merkmale von Opfer und Täter, TäterOpfer-Beziehung, Straftatenarten,
+Art der Hilfe
 
 Art der Erhebung und Erhebungsmethode:
 
@@ -3506,10 +4741,10 @@ Vollerhebung
 
 Befragte:
 
-Opferhilfestellen, kantonale Behörden bzw. Entschädigungs- und
+Opferhilfestellen, kantonale
+Behörden bzw. Entschädigungs- und
 Genugtuungsbehörden Kantonale
-Bewährungshilfestellen bzw.
-Schutzaufsichtsämter
+Bewährungshilfestellen bzw. Schutzaufsichtsämter
 
 Auskunftspflicht:
 
@@ -3531,14 +4766,14 @@ Besondere Bestimmungen:
 
 Keine
 
-92
+93
 
-Durchführung von statistischen Erhebungen des Bundes
+431.012.1
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
 
-431.012.1
+Statistik
 
 Bundesamt für Statistik
 Erhebung
@@ -3546,7 +4781,7 @@ Erhebung
 
 Erhebungsgegenstand:
 
-Klientenbestände und –bewegungen;
+Klientenbestände und -bewegungen;
 personelle und finanzielle
 Ressourcen
 
@@ -3581,14 +4816,14 @@ Besondere Bestimmungen:
 
 Keine
 
-93
+94
 
-431.012.1
+Durchführung von statistischen Erhebungen des Bundes
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
 
-Statistik
+431.012.1
 
 Bundesamt für Statistik
 Schweizerische
@@ -3597,12 +4832,10 @@ Strafverfahrensstatistik
 Erhebungsgegenstand:
 
 Personen, zu denen die Eröffnung
-und der Abschluss eines
-Strafverfahrens im Strafregister
-gemeldet wird. Identifikationscode,
-sozio-demografische Merkmale,
-Straftaten; Abtretung und
-Abschlussart des Strafverfahrens
+und der Abschluss eines Strafverfahrens im Strafregister gemeldet
+wird. Identifikationscode, soziodemografische Merkmale, Straftaten;
+Abtretung und Abschlussart des
+Strafverfahrens
 
 Art der Erhebung und Erhebungsmethode:
 
@@ -3632,61 +4865,67 @@ Besondere Bestimmungen:
 
 Keine
 
-94
-
-Durchführung von statistischen Erhebungen des Bundes
-
-Erhebungsorgan:
-
-Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
-
-431.012.1
-
-Politische Direktion
-des Eidgenössischen Departements für auswärtige Angelegenheiten
-Auslandschweizer-Statistik
-Aufenthaltsstaat, Doppelbürgerschaft, Geschlecht sowie weitere soziodemographische Angaben über
-die im Ausland niedergelassenen
-Schweizer
-Vollerhebung
-Konsularische Vertretungen der
-Schweiz
-Obligatorisch
-–
-Laufend
-–
-Keine
-
 95
 
 431.012.1
 
 Erhebungsorgan:
+
 Bezeichnung der Erhebung:
+
+Statistik
+
+Politische Direktion
+des Eidgenössischen
+Departements für auswärtige
+Angelegenheiten
+Auslandschweizer-Statistik
 
 Erhebungsgegenstand:
 
+Aufenthaltsort, Doppelbürgerschaft,
+Geschlecht, Stimmrecht, sowie
+weitere soziodemographische
+Angaben über die im Ausland
+niedergelassenen Schweizer
+
 Art der Erhebung und Erhebungsmethode:
+
+Vollerhebung
+
 Befragte:
+
+Konsularische Vertretungen der
+Schweiz
+
 Auskunftspflicht:
-Zeitpunkt der Durchführung
+
+Obligatorisch
+
+Zeitpunkt der Durchführung:
+
+–
+
 Periodizität:
 
+einmal im Jahr
+
 Mitwirkende bei der Durchführung:
+
+–
+
 Besondere Bestimmungen:
+
+Keine
 
 96
 
-Statistik
+Durchführung von statistischen Erhebungen des Bundes
+
+Erhebungsorgan:
+Bezeichnung der Erhebung:
+
+431.012.1
 
 Direktion für Entwicklung
 und Zusammenarbeit
@@ -3694,59 +4933,45 @@ Kantonale und kommunale
 Hilfe an Entwicklungsländer
 und Länder Osteuropas
 sowie GUS-Staaten
+
+Erhebungsgegenstand:
+
 Leistungen (Entwicklungszusammenarbeit und humanitäre Hilfe) der
 Kantone und Gemeinden an Entwicklungsländer und an Länder Osteuropas sowie GUS-Staaten: an
 schweizerischen Organisationen
 oder direkt einbezahlte Beiträge
-Vollerhebung, schriftliche Befragung
-Kantone und Gemeinden
-Freiwillig
-–
-Alle fünf Jahre: Vollerhebung.
-Weitere Jahre: Erhebung in den Gemeinden und Kantonen, die Beiträge
-leisten
-Institut universitaire d'études du
-développement (IUED), Genf
-Keine
-
-Durchführung von statistischen Erhebungen des Bundes
-
-Erhebungsorgan:
-Bezeichnung der Erhebung:
-
-Erhebungsgegenstand:
 
 Art der Erhebung und Erhebungsmethode:
+
+Vollerhebung, schriftliche
+Befragung
+
 Befragte:
+
+Kantone und Gemeinden
+
 Auskunftspflicht:
-Zeitpunkt der Durchführung:
+
+Freiwillig
+
+Zeitpunkt der Durchführung
+
+–
+
 Periodizität:
+
+Alle fünf Jahre: Vollerhebung.
+Weitere Jahre: Erhebung in den
+Gemeinden und Kantonen, die Beiträge leisten
+
 Mitwirkende bei der Durchführung:
+
+Institut universitaire d’études du
+développement (IUED), Genf
+
 Besondere Bestimmungen:
 
-431.012.1
-
-Direktion für Entwicklung
-und Zusammenarbeit
-Leistungen von privaten
-Institutionen an Entwicklungsländer und Länder Osteuropas
-sowie GUS-Staaten
-Leistungen
-(Entwicklungszusammenarbeit und
-humanitäre Hilfe) von privaten
-Hilfsorganisationen an Entwicklungsländer und Länder Osteuropas
-sowie GUS-Staaten (Erhebung von
-privaten Spenden ohne öffentliche
-Beiträge)
-Vollerhebung, schriftliche Befragung
-Private Hilfsorganisationen
-Freiwillig
-–
-Jährlich
-Institut universitaire d'études du
-développement (IUED), Genf
-Die einzelnen Ergebnisse dieser Erhebung werden mit der Zustimmung
-der Befragten publiziert.
+Keine
 
 97
 
@@ -3754,29 +4979,56 @@ der Befragten publiziert.
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
-
-98
 
 Statistik
 
-Bundesamt für Kultur
-Filmverleih
-Für den Verleih in der Schweiz eingeführte Filme
-Vollerhebung
-Verleihorganisationen
-Obligatorisch
+Direktion für Entwicklung
+und Zusammenarbeit
+Leistungen von privaten
+Institutionen an Entwicklungsländer und Länder Osteuropas
+sowie GUS-Staaten
+
+Erhebungsgegenstand:
+
+Leistungen (Entwicklungszusammenarbeit und humanitäre Hilfe)
+von privaten Hilfsorganisationen an
+Entwicklungsländer und Länder
+Osteuropas sowie GUS-Staaten
+(Erhebung von privaten Spenden
+ohne öffentliche Beiträge)
+
+Art der Erhebung und Erhebungsmethode:
+
+Vollerhebung, schriftliche
+Befragung
+
+Befragte:
+
+Private Hilfsorganisationen
+
+Auskunftspflicht:
+
+Freiwillig
+
+Zeitpunkt der Durchführung:
+
 –
+
+Periodizität:
+
 Jährlich
-Procinéma
-Keine
+
+Mitwirkende bei der Durchführung:
+
+Institut universitaire d’études du
+développement (IUED), Genf
+
+Besondere Bestimmungen:
+
+Die einzelnen Ergebnisse dieser Erhebung werden mit der Zustimmung
+der Befragten publiziert.
+
+98
 
 Durchführung von statistischen Erhebungen des Bundes
 
@@ -3784,6 +5036,50 @@ Erhebungsorgan:
 Bezeichnung der Erhebung:
 
 431.012.1
+
+Bundesamt für Kultur
+Filmverleih
+
+Erhebungsgegenstand:
+
+Für den Verleih in der Schweiz eingeführte Filme
+
+Art der Erhebung und Erhebungsmethode:
+
+Vollerhebung
+
+Befragte:
+
+Verleihorganisationen
+
+Auskunftspflicht:
+
+Obligatorisch
+
+Zeitpunkt der Durchführung:
+
+–
+
+Periodizität:
+
+Jährlich
+
+Mitwirkende bei der Durchführung:
+
+Procinéma
+
+Besondere Bestimmungen:
+
+Keine
+
+99
+
+431.012.1
+
+Erhebungsorgan:
+Bezeichnung der Erhebung:
+
+Statistik
 
 Bundesamt für Umwelt, Wald
 und Landschaft
@@ -3823,65 +5119,50 @@ Besondere Bestimmungen:
 
 Keine
 
-99
-
-431.012.1
-
-Erhebungsorgan:
-Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
-
 100
-
-Statistik
-
-Bundesamt für Umwelt, Wald
-und Landschaft
-Eidgenössische Jagdstatistik
-Bestand, Abschuss, Fallwild von
-wildlebenden Tieren
-Zählungen/Schätzungen
-Kantonale Jagdverwaltungen
-Obligatorisch
-–
-Jährlich
-–
-Keine
 
 Durchführung von statistischen Erhebungen des Bundes
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
 
 431.012.1
 
 Bundesamt für Umwelt, Wald
 und Landschaft
-Fischereistatistik
-Bestand, Fang und Besatz von
-Fischen und Krebsen
-Vollerhebung (Fang, Besatz),
-Teilerhebung (Bestand)
-Kantonale Fischereiverwaltungen
+Eidgenössische Jagdstatistik
+
+Erhebungsgegenstand:
+
+Bestand, Abschuss, Fallwild von
+wildlebenden Tieren
+
+Art der Erhebung und Erhebungsmethode:
+
+Zählungen/Schätzungen
+
+Befragte:
+
+Kantonale Jagdverwaltungen
+
+Auskunftspflicht:
+
 Obligatorisch
+
+Zeitpunkt der Durchführung:
+
 –
+
+Periodizität:
+
 Jährlich
+
+Mitwirkende bei der Durchführung:
+
 –
+
+Besondere Bestimmungen:
+
 Keine
 
 101
@@ -3890,31 +5171,47 @@ Keine
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
-
-102
 
 Statistik
 
 Bundesamt für Umwelt, Wald
 und Landschaft
-Erhebung über den Holzmarkt
-Angebot, Nachfrage und Lager von
-Stamm-, Industrie- und Brennholz
-Vollerhebung
-Kreisforstämter
+Fischereistatistik
+
+Erhebungsgegenstand:
+
+Bestand, Fang und Besatz von
+Fischen und Krebsen
+
+Art der Erhebung und Erhebungsmethode:
+
+Vollerhebung (Fang, Besatz), Teilerhebung (Bestand)
+
+Befragte:
+
+Kantonale Fischereiverwaltungen
+
+Auskunftspflicht:
+
 Obligatorisch
+
+Zeitpunkt der Durchführung:
+
 –
-Halbjährlich
-Kantonsforstämter
+
+Periodizität:
+
+Jährlich
+
+Mitwirkende bei der Durchführung:
+
+–
+
+Besondere Bestimmungen:
+
 Keine
+
+102
 
 Durchführung von statistischen Erhebungen des Bundes
 
@@ -3922,6 +5219,52 @@ Erhebungsorgan:
 Bezeichnung der Erhebung:
 
 431.012.1
+
+Bundesamt für Umwelt, Wald
+und Landschaft
+Erhebung über den Holzmarkt
+
+Erhebungsgegenstand:
+
+Angebot, Nachfrage und Lager von
+Stamm-, Industrie- und Brennholz
+
+Art der Erhebung und Erhebungsmethode:
+
+Vollerhebung
+
+Befragte:
+
+Kreisforstämter
+
+Auskunftspflicht:
+
+Obligatorisch
+
+Zeitpunkt der Durchführung:
+
+–
+
+Periodizität:
+
+Halbjährlich
+
+Mitwirkende bei der Durchführung:
+
+Kantonsforstämter
+
+Besondere Bestimmungen:
+
+Keine
+
+103
+
+431.012.1
+
+Erhebungsorgan:
+Bezeichnung der Erhebung:
+
+Statistik
 
 Bundesamt für Umwelt, Wald
 und Landschaft
@@ -3961,74 +5304,57 @@ Besondere Bestimmungen:
 
 Keine
 
-103
-
-431.012.1
-
-Erhebungsorgan:
-Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
-
 104
-
-Statistik
-
-Bundesamt für Gesundheit
-Infektionskrankheiten
-Erfassung von Infektionskrankheiten
-(Tuberkulose, Hepatitis A, B, usw.)
-mit Angaben zur Person, Klinik, zur
-Diagnostik und Epidemiologie
-Vollerhebung
-Ärzte und Laboratorien
-Obligatorisch
-laufend
-Laufend
-Kantonsärzte
-– Epidemiengesetz vom
-18. Dezember 1970
-(SR 818.101 )
-– Verordnung über die Meldung
-übertragbarer Krankheiten vom
-21. 9. 1987 (SR 818.141.1 )
 
 Durchführung von statistischen Erhebungen des Bundes
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
 
-Erhebungsgegenstand:
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
-
 431.012.1
 
 Bundesamt für Gesundheit
-Statistik über die Dosimetrie
-der beruflich
-strahlenexponierten Personen
-Strahlendosen durch äussere Bestrahlung und Inkorporation
+Infektionskrankheiten
+
+Erhebungsgegenstand:
+
+Erfassung von Infektionskrankheiten
+(Tuberkulose, Hepatitis A, B, usw.)
+mit Angaben zur Person, Klinik, zur
+Diagnostik und Epidemiologie
+
+Art der Erhebung und Erhebungsmethode:
+
 Vollerhebung
-Zehn Personendosimetriestellen
-(ungefähr 60 000 Personen)
+
+Befragte:
+
+Ärzte und Laboratorien
+
+Auskunftspflicht:
+
 Obligatorisch
-–
-Jährlich
-–
-Keine
+
+Zeitpunkt der Durchführung:
+
+laufend
+
+Periodizität:
+
+Laufend
+
+Mitwirkende bei der Durchführung:
+
+Kantonsärzte
+
+Besondere Bestimmungen:
+
+– Epidemiengesetz vom
+18. Dezember 1970
+(SR 818.101)
+– Verordnung über die Meldung
+übertragbarer Krankheiten vom
+13. Januar 1999 (SR 818.141.1)
 
 105
 
@@ -4036,61 +5362,91 @@ Keine
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
-
-106
 
 Statistik
 
 Bundesamt für Gesundheit
-«Drogenberichte» der Kantone
-Tätigkeit der Kantone in der Suchtprävention und -betreuung; Lage der
-Suchtprobleme in den Kantonen
+Statistik über die Dosimetrie
+der beruflich strahlenexponierten Personen
+
+Erhebungsgegenstand:
+
+Strahlendosen durch äussere
+Bestrahlung und Inkorporation
+
+Art der Erhebung und Erhebungsmethode:
+
 Vollerhebung
-Direktionen des Gesundheitswesens
+
+Befragte:
+
+Zehn Personendosimetriestellen
+(ungefähr 60 000 Personen)
+
+Auskunftspflicht:
+
 Obligatorisch
+
+Zeitpunkt der Durchführung:
+
 –
-Alle zwei Jahre
+
+Periodizität:
+
+Jährlich
+
+Mitwirkende bei der Durchführung:
+
 –
+
+Besondere Bestimmungen:
+
 Keine
+
+106
 
 Durchführung von statistischen Erhebungen des Bundes
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
 
 431.012.1
 
 Bundesamt für Gesundheit
-Sentinella
-Konsultationen bei praktizierenden
-Ärzten über verschiedene, insbesondere infektiöse Krankheiten
-(z.B. Grippe, Masern)
-Stichprobeerhebung (anonym)
-Arztpraxen
-Freiwillig
-laufend
-Wöchentlich
-Fakultäre Instanz für Allgemeinmedizin der Universität Bern
-Jährliches, teilweise wechselndes
-Erfassungsprogramm
+«Drogenberichte» der Kantone
+
+Erhebungsgegenstand:
+
+Tätigkeit der Kantone in der Suchtprävention und -betreuung; Lage der
+Suchtprobleme in den Kantonen
+
+Art der Erhebung und Erhebungsmethode:
+
+Vollerhebung
+
+Befragte:
+
+Direktionen des Gesundheitswesens
+
+Auskunftspflicht:
+
+Obligatorisch
+
+Zeitpunkt der Durchführung:
+
+–
+
+Periodizität:
+
+Alle zwei Jahre
+
+Mitwirkende bei der Durchführung:
+
+–
+
+Besondere Bestimmungen:
+
+Keine
 
 107
 
@@ -4098,109 +5454,155 @@ Erfassungsprogramm
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-Art der Erhebung und
-Erhebungsmethode:
-
-Befragte:
-
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
-
-108
 
 Statistik
 
 Bundesamt für Gesundheit
+Sentinella
+
+Erhebungsgegenstand:
+
+Konsultationen bei praktizierenden
+Ärzten über verschiedene, insbesondere infektiöse Krankheiten
+(z. B. Grippe, Masern)
+
+Art der Erhebung und Erhebungsmethode:
+
+Stichprobeerhebung (anonym)
+
+Befragte:
+
+Arztpraxen
+
+Auskunftspflicht:
+
+Freiwillig
+
+Zeitpunkt der Durchführung:
+
+laufend
+
+Periodizität:
+
+Wöchentlich
+
+Mitwirkende bei der Durchführung:
+
+Fakultäre Instanz für Allgemeinmedizin der Universität Bern
+
+Besondere Bestimmungen:
+
+Jährliches, teilweise wechselndes
+Erfassungsprogramm
+
+108
+
+Durchführung von statistischen Erhebungen des Bundes
+
+431.012.1
+
+Bezeichnung der Erhebung:
+
+Bundesamt für Gesundheit
 Krebsmortalität als Folge
 beruflicher Strahlenexposition
+
+Erhebungsgegenstand:
+
 Strahlendosen und Todesursache
+
+Art der Erhebung und
+Erhebungsmethode:
+
 Vollerhebung (Personen, die vor
 dem 31. Dezember 1993 bei einem
 schweizerischen Kernkraftwerk als
 Eigenpersonal tätig waren)
-Zentrales schweizerisches Dosisregister, Kernkraftwerkbetreiber, Zivilstandsregister, Bundesamt für Statistik
+
+Befragte:
+
+Zentrales schweizerisches Dosisregister, Kernkraftwerkbetreiber,
+Zivilstandsregister, Bundesamt für
+Statistik
+
+Auskunftspflicht:
+
 Freiwillig
+
+Erhebungsorgan:
+
+Zeitpunkt der Durchführung:
+
 1994–1998
+
+Periodizität:
+
 Einmalig
+
+Mitwirkende bei der Durchführung:
+
 Forschungsbeauftragte
-Richtlinien des Eidgenössischen Departementes des Innern vom
+
+Besondere Bestimmungen:
+
+Richtlinien des Eidgenössischen
+Departementes des Innern vom
 21. März 1994 über die Erhebung
 und Verwendung radioepidemiologischer Daten zur Krebsmortalität
 als Folge beruflicher Strahlenexposition (BBl 1994 II 441)
-
-Durchführung von statistischen Erhebungen des Bundes
-
-Erhebungsorgan:
-Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
-
-431.012.1
-
-Bundesamt für Gesundheit
-Swiss Paediatric Surveillance
-Unit (SPSU)
-Erfassung seltener Krankheiten bei
-hospitalisierten Kindern (kongenitale
-Röteln, kongenitale Toxoplasmose,
-akute schlaffe Lähmungen, hämorrhagisch-urämisches Syndrom usw.)
-Vollerhebung
-Pädiatrische Ausbildungskliniken
-freiwillig
-laufend
-jährlich
-Schweizerische Gesellschaft für Pädiatrie
-Artikel 1, 3 und 27 des Epidemiengesetzes vom 18. Dezember 1970
-(SR 818.101) sowie Artikel 10 und 16
-der Melde-Verordnung vom
-21. September 1987 (SR 818.141.1)
 
 109
 
 431.012.1
 
-Statistik
-
 Erhebungsorgan:
-
-Bundesamt für Gesundheit
-
 Bezeichnung der Erhebung:
 
-Nationale Methadonstatistik
+Statistik
+
+Bundesamt für Gesundheit
+Swiss Paediatric Surveillance
+Unit (SPSU)
 
 Erhebungsgegenstand:
 
-Angaben zur Person
-(soziodemographische Grundmerkmale), zur Methadonsubstitution, zu
-früheren Substitutionsbehandlungen
-und zum aktuellen Drogenkonsum
-Vollerhebung
-Kantonsärzte
-Obligatorisch
-Laufend
-Laufend
-–
-Keine
+Erfassung seltener Krankheiten bei
+hospitalisierten Kindern
+(kongenitale Röteln, kongenitale
+Toxoplasmose, akute schlaffe
+Lähmungen, hämorrhagischurämisches Syndrom usw.)
 
 Art der Erhebung und Erhebungsmethode:
+
+Vollerhebung
+
 Befragte:
+
+Pädiatrische Ausbildungskliniken
+
 Auskunftspflicht:
+
+freiwillig
+
 Zeitpunkt der Durchführung:
+
+laufend
+
 Periodizität:
+
+jährlich
+
 Mitwirkende bei der Durchführung:
+
+Schweizerische Gesellschaft für
+Pädiatrie
+
 Besondere Bestimmungen:
+
+Artikel 1, 3 und 27 des Epidemiengesetzes vom 18. Dezember 1970
+(SR 818.101) sowie Artikel 10 und
+16 der Melde-Verordnung vom
+13. Januar 1999 (SR 818.141.1)
 
 110
 
@@ -4208,28 +5610,45 @@ Durchführung von statistischen Erhebungen des Bundes
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
 
 431.012.1
 
-Bundesamt
-für Sozialversicherung
-Krankenversicherungsstatistik
-Versichertenbestand, Einnahmen
-und Ausgaben der Krankenkassen
+Bundesamt für Gesundheit
+Nationale Methadonstatistik
+
+Erhebungsgegenstand:
+
+Angaben zur Person (soziodemographische Grundmerkmale), zur
+Methadonsubstitution, zu früheren
+Substitutionsbehandlungen und zum
+aktuellen Drogenkonsum
+
+Art der Erhebung und Erhebungsmethode:
+
 Vollerhebung
-Krankenkassen
+
+Befragte:
+
+Kantonsärzte
+
+Auskunftspflicht:
+
 Obligatorisch
+
+Zeitpunkt der Durchführung:
+
+Laufend
+
+Periodizität:
+
+Laufend
+
+Mitwirkende bei der Durchführung:
+
 –
-Jährlich
-–
+
+Besondere Bestimmungen:
+
 Keine
 
 111
@@ -4239,67 +5658,90 @@ Keine
 Erhebungsorgan:
 Bezeichnung der Erhebung:
 
-Erhebungsgegenstand:
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
-
-112
-
 Statistik
 
 Bundesamt
 für Sozialversicherung
-Statistik über den
-Finanzhaushalt der
-obligatorischen
-Unfallversicherung
-(Unfallversicherungs-Betriebsrechnungen)
-Betriebsrechnungen und weitere
-Angaben der Versicherer
+Krankenversicherungsstatistik
+
+Erhebungsgegenstand:
+
+Versichertenbestand, Einnahmen
+und Ausgaben der Krankenkassen
+
+Art der Erhebung und Erhebungsmethode:
+
 Vollerhebung
-Unfallversicherer
+
+Befragte:
+
+Krankenkassen
+
+Auskunftspflicht:
+
 Obligatorisch
+
+Zeitpunkt der Durchführung:
+
 –
+
+Periodizität:
+
 Jährlich
+
+Mitwirkende bei der Durchführung:
+
 –
+
+Besondere Bestimmungen:
+
 Keine
+
+112
 
 Durchführung von statistischen Erhebungen des Bundes
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-
-Art der Erhebung und
-Erhebungsmethode:
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
 
 431.012.1
 
 Bundesamt
 für Sozialversicherung
-Statistik der beruflichen
-Vorsorge
-Aktuelle Kennzahlen der beruflichen Vorsorge, die nicht mit der
-Pensionskassenstatistik ermittelbar
-sind, im Zusammenhang mit Gesetzesund Verordnungsänderungen sowie
-mit Revisionsvorhaben
-Repräsentative Stichprobe
-Einrichtungen, die Aufgaben der beruflichen Vorsorge übernehmen
+Statistik über den Finanzhaushalt der obligatorischen
+Unfallversicherung (Unfallversicherungs-Betriebsrechnungen)
+
+Erhebungsgegenstand:
+
+Betriebsrechnungen und weitere
+Angaben der Versicherer
+
+Art der Erhebung und Erhebungsmethode:
+
+Vollerhebung
+
+Befragte:
+
+Unfallversicherer
+
+Auskunftspflicht:
+
 Obligatorisch
-Bei Bedarf
+
+Zeitpunkt der Durchführung:
+
 –
-Bundesamt für Statistik
+
+Periodizität:
+
+Jährlich
+
+Mitwirkende bei der Durchführung:
+
+–
+
+Besondere Bestimmungen:
+
 Keine
 
 113
@@ -4309,64 +5751,96 @@ Keine
 Erhebungsorgan:
 Bezeichnung der Erhebung:
 
+Statistik
+
+Bundesamt
+für Sozialversicherung
+Statistik der beruflichen
+Vorsorge
+
 Erhebungsgegenstand:
 
-Art der Erhebung und Erhebungsmethode:
+Aktuelle Kennzahlen der beruflichen Vorsorge, die nicht mit der
+Pensionskassenstatistik ermittelbar
+sind, im Zusammenhang mit
+Gesetzes- und Verordnungsänderungen sowie mit Revisionsvorhaben
+
+Art der Erhebung und
+Erhebungsmethode:
+
+Repräsentative Stichprobe
+
 Befragte:
+
+Einrichtungen, die Aufgaben der
+beruflichen Vorsorge übernehmen
+
 Auskunftspflicht:
+
+Obligatorisch
+
 Zeitpunkt der Durchführung:
+
+Bei Bedarf
+
 Periodizität:
+
+–
+
 Mitwirkende bei der Durchführung:
+
+Bundesamt für Statistik
+
 Besondere Bestimmungen:
+
+Keine
 
 114
 
-Statistik
+Durchführung von statistischen Erhebungen des Bundes
+
+Erhebungsorgan:
+Bezeichnung der Erhebung:
+
+431.012.1
 
 Bundesamt für Sport
 Statistik über die körperliche
 Leistungsfähigkeit
 der Stellungspflichtigen
+
+Erhebungsgegenstand:
+
 Auswertung der Prüfung der
 Stellungspflichtigen nach
 Disziplinen und Regionen
-Vollerhebung
-Aushebungsorgane
-Obligatorisch
-–
-Jährlich
-–
-Keine
-
-Durchführung von statistischen Erhebungen des Bundes
-
-Erhebungsorgan:
-
-Bezeichnung der Erhebung:
-Erhebungsgegenstand:
 
 Art der Erhebung und Erhebungsmethode:
 
+Vollerhebung
+
 Befragte:
+
+Aushebungsorgane
+
 Auskunftspflicht:
+
+Obligatorisch
+
 Zeitpunkt der Durchführung:
+
+–
+
 Periodizität:
+
+Jährlich
+
 Mitwirkende bei der Durchführung:
+
+–
+
 Besondere Bestimmungen:
 
-431.012.1
-
-Kommission
-für die Pädagogischen Rekrutenprüfungen
-Pädagogische
-Rekrutenprüfungen
-Sozialwissenschaftliche Fragestellungen, insbesondere aus der Bildungsforschung
-Vollerhebung. Befragung in Klassen, schriftlich und zum Teil mündlich
-Männliche und z. T. weibliche Rekruten
-Freiwillig
-–
-Jährlich
-Rekrutenschulen und Prüfungsexperten
 Keine
 
 115
@@ -4375,7 +5849,60 @@ Keine
 
 Erhebungsorgan:
 
+Bezeichnung der Erhebung:
+
 Statistik
+
+Kommission
+für die Pädagogischen
+Rekrutenprüfungen
+Eidgenössische Jugend- und
+Rekrutenbefragungen «ch-x»
+
+Erhebungsgegenstand:
+
+Sozialwissenschaftliche Fragestellungen, insbesondere aus der
+Bildungsforschung
+
+Art der Erhebung und Erhebungsmethode:
+
+Rekruten: Befragung in Klassen,
+schriftlich; repräsentative Zufallsstichprobe von Nichtrekruten:
+plaziertes Interview analog
+Rekrutensituation
+
+Befragte:
+
+Rekruten in Schulen sowie rund
+2000 20-jährige Erwachsene beiderlei Geschlechts mit Wohnsitz in
+der Schweiz
+
+Auskunftspflicht:
+
+Freiwillig
+
+Zeitpunkt der Durchführung:
+
+–
+
+Periodizität:
+
+Zweijährlich
+
+Mitwirkende bei der Durchführung:
+
+rund 200 nebenamtlich tätige
+Expertinnen und Experten
+
+Besondere Bestimmungen:
+
+Keine
+
+116
+
+Durchführung von statistischen Erhebungen des Bundes
+
+431.012.1
 
 Bezeichnung der Erhebung:
 
@@ -4384,54 +5911,38 @@ Erwerb von Grundstücken
 durch Personen im Ausland
 
 Erhebungsgegenstand:
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
 
 Ferienwohnungen
-Vollerhebung
-Kantone, Grundbuchämter
-Obligatorisch
-–
-Jährlich
-Kantonale Bewilligungsbehörden
-Keine
-
-116
-
-Durchführung von statistischen Erhebungen des Bundes
-
-Erhebungsorgan:
-Bezeichnung der Erhebung:
-Erhebungsgegenstand:
 
 Art der Erhebung und Erhebungsmethode:
+
+Vollerhebung
+
+Erhebungsorgan:
+
 Befragte:
+
+Kantone, Grundbuchämter
+
 Auskunftspflicht:
+
+Obligatorisch
+
 Zeitpunkt der Durchführung:
+
+–
+
 Periodizität:
+
+Jährlich
+
 Mitwirkende bei der Durchführung:
+
+Kantonale Bewilligungsbehörden
+
 Besondere Bestimmungen:
 
-431.012.1
-
-Bundesamt für Polizei
-Drogentote
-Den Zentralstellendiensten von den
-kantonalen Polizeistellen gemeldete
-Drogentote, epidemiologische Analyse
-Vollerhebung
-Kantone
-Obligatorisch
-–
-Jährlich
-Bundesamt für Gesundheit, Bundesamt für Statistik
-Die Daten werden dem Bundesamt
-für Statistik im Rahmen der Todesursachenstatistik zur Verfügung gestellt
+Keine
 
 117
 
@@ -4440,65 +5951,95 @@ für Statistik im Rahmen der Todesursachenstatistik zur Verfügung gestellt
 Erhebungsorgan:
 Bezeichnung der Erhebung:
 
-Erhebungsgegenstand:
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
-
-118
-
 Statistik
 
-Bundesamt für
-Privatversicherungswesen
-Berichterstattung
-der in der Schweiz tätigen
-Versicherungseinrichtungen
-(Versicherungseinrichtungen)
-Jahresrechnung der Versicherungseinrichtungen
+Bundesamt für Polizei
+Drogentote
+
+Erhebungsgegenstand:
+
+Den Zentralstellendiensten von den
+kantonalen Polizeistellen gemeldete
+Drogentote, epidemiologische
+Analyse
+
+Art der Erhebung und Erhebungsmethode:
+
 Vollerhebung
-In der Schweiz beaufsichtigte Versicherungseinrichtungen
+
+Befragte:
+
+Kantone
+
+Auskunftspflicht:
+
 Obligatorisch
+
+Zeitpunkt der Durchführung:
+
 –
+
+Periodizität:
+
 Jährlich
-–
-Keine
+
+Mitwirkende bei der Durchführung:
+
+Bundesamt für Gesundheit, Bundesamt für Statistik
+
+Besondere Bestimmungen:
+
+Die Daten werden dem Bundesamt
+für Statistik im Rahmen der Todesursachenstatistik zur Verfügung
+gestellt
+
+118
 
 Durchführung von statistischen Erhebungen des Bundes
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-
-Besondere Bestimmungen:
 
 431.012.1
 
-Eidgenössische
-Finanzverwaltung
-Finanzstatistik
-der öffentlichen Verwaltungen
-Rechnungen, Budgets und Planung
-der Finanzströme der öffentlichen
-Verwaltungen
-Voll- und Teilerhebungen
-Verwaltungen des Bundes der Kantone und der Gemeinden
+Bundesamt für
+Privatversicherungen
+Berichterstattung
+der in der Schweiz tätigen
+Versicherungseinrichtungen
+(Versicherungseinrichtungen)
+
+Erhebungsgegenstand:
+
+Jahresrechnung der Versicherungseinrichtungen
+
+Art der Erhebung und Erhebungsmethode:
+
+Vollerhebung
+
+Befragte:
+
+In der Schweiz beaufsichtigte
+Versicherungseinrichtungen
+
+Auskunftspflicht:
+
 Obligatorisch
+
+Zeitpunkt der Durchführung:
+
 –
+
+Periodizität:
+
 Jährlich
-Verwaltungen des Bundes, der
-Kantone und der Gemeinden, kantonale Statistikämter
+
+Mitwirkende bei der Durchführung:
+
+–
+
+Besondere Bestimmungen:
+
 Keine
 
 119
@@ -4508,69 +6049,99 @@ Keine
 Erhebungsorgan:
 Bezeichnung der Erhebung:
 
+Statistik
+
+Eidgenössische
+Finanzverwaltung
+Finanzstatistik
+der öffentlichen Verwaltungen
+
 Erhebungsgegenstand:
 
+Rechnungen, Budgets und Planung
+der Finanzströme der öffentlichen
+Verwaltungen
+
 Art der Erhebung und Erhebungsmethode:
+
+Voll- und Teilerhebungen
+
 Befragte:
+
+Verwaltungen des Bundes der
+Kantone und der Gemeinden
+
 Auskunftspflicht:
+
+Obligatorisch
+
 Zeitpunkt der Durchführung:
+
+–
+
 Periodizität:
+
+Jährlich
+
 Mitwirkende bei der Durchführung:
+
+Verwaltungen des Bundes, der
+Kantone und der Gemeinden,
+kantonale Statistikämter
 
 Besondere Bestimmungen:
 
+Keine
+
 120
 
-Statistik
+Durchführung von statistischen Erhebungen des Bundes
+
+Erhebungsorgan:
+Bezeichnung der Erhebung:
+
+431.012.1
 
 Eidgenössische
 Finanzverwaltung
 Beschaffungsstatistik
 des Bundes, der Kantone
 und Gemeinden
-Getätigte Zahlungsströme für
-bewegliche Güter und
-Dienstleistungen
-Voll- und Teilerhebungen
-Verwaltungen des Bundes, die
-Schweizerische Post, SBB
-Obligatorisch
-–
-Jährlich
-Verwaltungen des Bundes, Verwaltungen der Kantone und Gemeinden
-später
-Keine
 
-Durchführung von statistischen Erhebungen des Bundes
-
-Erhebungsorgan:
-Bezeichnung der Erhebung:
 Erhebungsgegenstand:
 
+Getätigte Zahlungsströme für
+bewegliche Güter und Dienstleistungen
+
 Art der Erhebung und Erhebungsmethode:
+
+Voll- und Teilerhebungen
+
 Befragte:
+
+Verwaltungen des Bundes, die
+Schweizerische Post, SBB
+
 Auskunftspflicht:
+
+Obligatorisch
+
 Zeitpunkt der Durchführung:
+
+–
+
 Periodizität:
+
+Jährlich
+
 Mitwirkende bei der Durchführung:
+
+Verwaltungen des Bundes, Verwaltungen der Kantone und
+Gemeinden später
+
 Besondere Bestimmungen:
 
-431.012.1
-
-Eidgenössische
-Steuerverwaltung
-Statistik
-der direkten Bundessteuer
-Steuerpflichtige natürliche und juristische Personen, Einkommen bzw.
-Ertrag und Kapital; nach Kantonen
-und Einkommens- bzw. Renditestufen
-Vollerhebung
-Kantonale Steuerverwaltungen
-Obligatorisch
-–
-Alle zwei Jahre
-Kantonale Steuerverwaltungen
-Lieferung der Daten durch die Kantone auf EDV-Datenträgern oder Listen
+Keine
 
 121
 
@@ -4579,63 +6150,101 @@ Lieferung der Daten durch die Kantone auf EDV-Datenträgern oder Listen
 Erhebungsorgan:
 Bezeichnung der Erhebung:
 
+Statistik
+
+Eidgenössische
+Steuerverwaltung
+Statistik
+der direkten Bundessteuer
+
 Erhebungsgegenstand:
 
+Steuerpflichtige natürliche und
+juristische Personen, Einkommen
+bzw. Ertrag und Kapital; nach
+Kantonen und Einkommens- bzw.
+Renditestufen
+
 Art der Erhebung und Erhebungsmethode:
+
+Vollerhebung
+
 Befragte:
+
+Kantonale Steuerverwaltungen
+
 Auskunftspflicht:
+
+Obligatorisch
+
 Zeitpunkt der Durchführung:
+
+–
+
 Periodizität:
+
+Alle zwei Jahre bzw. jährlich
+
 Mitwirkende bei der Durchführung:
+
+Kantonale Steuerverwaltungen
+
 Besondere Bestimmungen:
+
+Lieferung der Daten durch die
+Kantone auf EDV-Datenträgern
+oder Listen
 
 122
 
-Statistik
+Durchführung von statistischen Erhebungen des Bundes
+
+Erhebungsorgan:
+Bezeichnung der Erhebung:
+
+431.012.1
 
 Eidgenössische
 Steuerverwaltung
 Direkte Bundessteuer:
 Steuererträge und Kopfquoten
 nach Gemeinden
-Steuererträge und Kopfquoten der
-natürlichen und juristischen Personen nach Gemeinden
-Vollerhebung
-Kantonale Steuerverwaltungen
-Obligatorisch
-–
-Alle zwei Jahre
-Kantonale Steuerverwaltungen
-Lieferung der Daten durch die Kantone auf EDV-Datenträgern oder Listen
 
-Durchführung von statistischen Erhebungen des Bundes
-
-Erhebungsorgan:
-Bezeichnung der Erhebung:
 Erhebungsgegenstand:
+
+Steuererträge und Kopfquoten der
+natürlichen und juristischen
+Personen nach Gemeinden
+
 Art der Erhebung und Erhebungsmethode:
+
+Vollerhebung
+
 Befragte:
+
+Kantonale Steuerverwaltungen
+
 Auskunftspflicht:
+
+Obligatorisch
+
 Zeitpunkt der Durchführung:
+
+–
+
 Periodizität:
+
+Alle zwei Jahre bzw. jährlich
+
 Mitwirkende bei der Durchführung:
+
+Kantonale Steuerverwaltungen
+
 Besondere Bestimmungen:
 
-431.012.1
-
-Eidgenössische
-Steuerverwaltung
-Steuerbelastung
-in der Schweiz
-Geltendes Steuerrecht von Bund,
-Kantonen und Gemeinden
-Teilerhebung aufgrund der kantonalen und kommunalen Steuergesetze
-Kantonale Steuerverwaltungen
-Obligatorisch
-–
-Jährlich
-Kantonale Steuerverwaltungen
-Keine
+Lieferung der Daten durch die
+Kantone auf EDV-Datenträgern
+oder Listen
 
 123
 
@@ -4643,65 +6252,96 @@ Keine
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
-
-124
 
 Statistik
 
 Eidgenössische
 Steuerverwaltung
-Gesamtschweizerische
-Vermögensstatistik
-Vermögen der natürlichen Personen
-nach Kantonen und Stufen des
-Reinvermögens
-Vollerhebung
+Steuerbelastung
+in der Schweiz
+
+Erhebungsgegenstand:
+
+Geltendes Steuerrecht von Bund,
+Kantonen und Gemeinden
+
+Art der Erhebung und Erhebungsmethode:
+
+Teilerhebung aufgrund der kantonalen und kommunalen Steuergesetze
+
+Befragte:
+
 Kantonale Steuerverwaltungen
+
+Auskunftspflicht:
+
 Obligatorisch
+
+Zeitpunkt der Durchführung:
+
 –
-Alle sechs Jahre
+
+Periodizität:
+
+Jährlich
+
+Mitwirkende bei der Durchführung:
+
 Kantonale Steuerverwaltungen
-Lieferung der Daten durch die Kantone auf EDV-Datenträgern oder Listen
+
+Besondere Bestimmungen:
+
+Keine
+
+124
 
 Durchführung von statistischen Erhebungen des Bundes
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
 
 431.012.1
 
 Eidgenössische
 Steuerverwaltung
-Mehrwertsteuer: Umsätze
-und Steuererträge
-Steuerbare Umsätze, von der Steuer
-ausgenommene und steuerfreie Umsätze, Umsatzsteuer vor und nach
-Vorsteuerabzug; nach Wirtschaftssektoren, Rechtsformen und Umsatzklassen
+Gesamtschweizerische
+Vermögensstatistik
+
+Erhebungsgegenstand:
+
+Vermögen der natürlichen Personen
+nach Kantonen und Stufen des
+Reinvermögens
+
+Art der Erhebung und Erhebungsmethode:
+
 Vollerhebung
-Mehrwertsteuerpflichtige
+
+Befragte:
+
+Kantonale Steuerverwaltungen
+
+Auskunftspflicht:
+
 Obligatorisch
+
+Zeitpunkt der Durchführung:
+
 –
-Jährlich
-–
-Keine
+
+Periodizität:
+
+Alle sechs Jahre
+
+Mitwirkende bei der Durchführung:
+
+Kantonale Steuerverwaltungen
+
+Besondere Bestimmungen:
+
+Lieferung der Daten durch die
+Kantone auf EDV-Datenträgern
+oder Listen
 
 125
 
@@ -4709,63 +6349,96 @@ Keine
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
-
-126
 
 Statistik
 
-Eidgenössische Zollverwaltung
-Aussenhandelsstatistik
-Importe und Exporte von Warenmengen und -werten nach Zolltarifpositionen, Herkunfts- und Bestimmungsländern
+Eidgenössische Steuerverwaltung
+Mehrwertsteuer: Umsätze
+und Steuererträge
+
+Erhebungsgegenstand:
+
+Steuerbare Umsätze, von der Steuer
+ausgenommene und steuerfreie Umsätze, Umsatzsteuer vor und nach
+Vorsteuerabzug; nach Wirtschaftssektoren, Rechtsformen, Umsatzklassen und Steuerbetragsstufen
+
+Art der Erhebung und Erhebungsmethode:
+
 Vollerhebung
-Importeure, Exporteure, Spediteure
+
+Befragte:
+
+Mehrwertsteuerpflichtige
+
+Auskunftspflicht:
+
 Obligatorisch
+
+Zeitpunkt der Durchführung:
+
 –
-Monatlich
+
+Periodizität:
+
+Jährlich
+
+Mitwirkende bei der Durchführung:
+
 –
-Die Ein- und Ausfuhren werden in
-Abweichung zu Artikel 10 nach den
-Nummern des schweizerischen Gebrauchszolltarifs (SR 632.10 Anhang) veröffentlicht. Im Einzelfall
-können gewisse Zahlen zusammengefasst werden
+
+Besondere Bestimmungen:
+
+Keine
+
+126
 
 Durchführung von statistischen Erhebungen des Bundes
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
 
 431.012.1
 
 Eidgenössische Zollverwaltung
-Transitstatistik
-Transit der Waren nach Menge, aufgeschlüsselt nach Produktgruppen,
-Land, Verkehrszweigen und Übertrittszonen
-Vollerhebung, Auswertung von
-Transport- oder Transitdokumenten
-Bahntransit: SBB; Strassentransit:
-Zollmeldepflichtige
+Aussenhandelsstatistik
+
+Erhebungsgegenstand:
+
+Importe und Exporte von Warenmengen und -werten nach Zolltarifpositionen, Herkunfts- und
+Bestimmungsländern
+
+Art der Erhebung und Erhebungsmethode:
+
+Vollerhebung
+
+Befragte:
+
+Importeure, Exporteure, Spediteure
+
+Auskunftspflicht:
+
 Obligatorisch
+
+Zeitpunkt der Durchführung:
+
 –
+
+Periodizität:
+
 Monatlich
+
+Mitwirkende bei der Durchführung:
+
 –
-Keine
+
+Besondere Bestimmungen:
+
+Die Ein- und Ausfuhren werden in
+Abweichung zu Artikel 10 nach den
+Nummern des schweizerischen
+£Gebrauchszolltarifs (SR 632.10
+Anhang) veröffentlicht. Im Einzelfall können gewisse Zahlen
+zusammengefasst werden
 
 127
 
@@ -4773,58 +6446,92 @@ Keine
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
-
-128
 
 Statistik
 
 Eidgenössische Zollverwaltung
-Mineralölsteuerstatistik
-Verkehr mit Waren, die dem Mineralölsteuergesetz unterliegen, nach Art
-und Menge
-Vollerhebung
-Steuerpflichtige Personen
+Transitstatistik
+
+Erhebungsgegenstand:
+
+Transit der Waren nach Menge, aufgeschlüsselt nach Produktgruppen,
+Land, Verkehrszweigen und Übertrittszonen
+
+Art der Erhebung und Erhebungsmethode:
+
+Vollerhebung, Auswertung von
+Transport- oder Transitdokumenten
+
+Befragte:
+
+Bahntransit: SBB; Strassentransit:
+Zollmeldepflichtige
+
+Auskunftspflicht:
+
 Obligatorisch
+
+Zeitpunkt der Durchführung:
+
 –
+
+Periodizität:
+
 Monatlich
+
+Mitwirkende bei der Durchführung:
+
 –
+
+Besondere Bestimmungen:
+
 Keine
+
+128
 
 Durchführung von statistischen Erhebungen des Bundes
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
 
 431.012.1
 
-Staatssekretariat für
-Wirtschaft
-Kollektive
-Arbeitsstreitigkeiten
-Streiks und Aussperrungen
-Teilerhebung
-Unternehmen, Arbeitnehmerorganisationen
+Eidgenössische Zollverwaltung
+Mineralölsteuerstatistik
+
+Erhebungsgegenstand:
+
+Verkehr mit Waren, die dem
+Mineralölsteuergesetz vom 21. Juni
+1996 (SR 641.61) unterliegen, nach
+Art und Menge
+
+Art der Erhebung und Erhebungsmethode:
+
+Vollerhebung
+
+Befragte:
+
+Steuerpflichtige Personen
+
+Auskunftspflicht:
+
 Obligatorisch
+
+Zeitpunkt der Durchführung:
+
 –
-Jährlich
+
+Periodizität:
+
+Monatlich
+
+Mitwirkende bei der Durchführung:
+
 –
+
+Besondere Bestimmungen:
+
 Keine
 
 129
@@ -4834,69 +6541,92 @@ Keine
 Erhebungsorgan:
 Bezeichnung der Erhebung:
 
-Erhebungsgegenstand:
-
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
-
-130
-
 Statistik
 
-Staatssekretariat für
-Wirtschaft
-Private und öffentliche
-Arbeitsvermittlungen
-und Personalverleih
-Vermittlung von Arbeitsverträgen,
-von Personen für künstlerische oder
-ähnliche Darbietungen und Auslandvermittlung gemäss Arbeitsvermittlungsgesetz
+Staatssekretariat für Wirtschaft
+Kollektive
+Arbeitsstreitigkeiten
+
+Erhebungsgegenstand:
+
+Streiks und Aussperrungen
+
+Art der Erhebung und Erhebungsmethode:
+
 Teilerhebung
-Stellensuchende/Arbeitgeber
+
+Befragte:
+
+Unternehmen, Arbeitnehmerorganisationen
+
+Auskunftspflicht:
+
 Obligatorisch
+
+Zeitpunkt der Durchführung:
+
 –
-Monatlich
-Kantone, Gemeinden, private Vermittlungsbüros
+
+Periodizität:
+
+Jährlich
+
+Mitwirkende bei der Durchführung:
+
+–
+
+Besondere Bestimmungen:
+
 Keine
+
+130
 
 Durchführung von statistischen Erhebungen des Bundes
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-
-Art der Erhebung und Erhebungsmethode:
-
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
 
 431.012.1
 
-Staatssekretariat für
-Wirtschaft
-Entlassungen und Betriebsschliessungen
-Kündigungen, Entlassungen und
-Betriebsschliessungen, betroffene
-Betriebe und Arbeitnehmer
-Vollerhebung für Betriebe, bei denen mindestens zehn Arbeitnehmer
-betroffen sind
-Arbeitgeber
+Staatssekretariat für Wirtschaft
+Private und öffentliche
+Arbeitsvermittlungen
+und Personalverleih
+
+Erhebungsgegenstand:
+
+Vermittlung von Arbeitsverträgen,
+von Personen für künstlerische oder
+ähnliche Darbietungen und Auslandvermittlung gemäss Arbeitsvermittlungsgesetz vom 6. Oktober
+1989 (SR 823.11)
+
+Art der Erhebung und Erhebungsmethode:
+
+Teilerhebung
+
+Befragte:
+
+Stellensuchende/Arbeitgeber
+
+Auskunftspflicht:
+
 Obligatorisch
+
+Zeitpunkt der Durchführung:
+
 –
+
+Periodizität:
+
 Monatlich
-Kantonale Arbeitsämter
-Gemäss Artikel 10 der Verordnung
-vom 14. Dezember 1992 über das
-Informationssystem für die Arbeitsvermittlung und Arbeitsmarktstatistik (SR 823.114)
+
+Mitwirkende bei der Durchführung:
+
+Kantone, Gemeinden, private Vermittlungsbüros
+
+Besondere Bestimmungen:
+
+Keine
 
 131
 
@@ -4905,70 +6635,99 @@ Informationssystem für die Arbeitsvermittlung und Arbeitsmarktstatistik (SR 823
 Erhebungsorgan:
 Bezeichnung der Erhebung:
 
-Erhebungsgegenstand:
-
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
-
-132
-
 Statistik
 
-Staatssekretariat für
-Wirtschaft
-Statistik über die
-Arbeitslosenversicherung
-und Insolvenzentschädigung
-Finanzen und Leistungsbezüge der
-Arbeitslosenversicherung: Beiträge,
-Leistungen, Darlehen, Fondsmittel,
-Verwaltungsausgaben; Merkmale
-der Bezüger
-Vollerhebung
-Versicherte
+Staatssekretariat für Wirtschaft
+Entlassungen und Betriebsschliessungen
+
+Erhebungsgegenstand:
+
+Kündigungen, Entlassungen und
+Betriebsschliessungen, betroffene
+Betriebe und Arbeitnehmer
+
+Art der Erhebung und Erhebungsmethode:
+
+Vollerhebung für Betriebe, bei
+denen mindestens zehn Arbeitnehmer betroffen sind
+
+Befragte:
+
+Arbeitgeber
+
+Auskunftspflicht:
+
 Obligatorisch
+
+Zeitpunkt der Durchführung:
+
 –
+
+Periodizität:
+
 Monatlich
-Arbeitslosenkassen
-Gemäss Artikel 6 der Verordnung
-vom 28. November 1983 über die
-Informations- und Auszahlungssysteme der Arbeitslosenversicherung
-(SR 837.063.1)
+
+Mitwirkende bei der Durchführung:
+
+Kantonale Arbeitsämter
+
+Besondere Bestimmungen:
+
+Gemäss Artikel 10 der Verordnung
+vom 14. Dezember 1992 über das
+Informationssystem für die Arbeitsvermittlung und Arbeitsmarktstatistik (SR 823.114)
+
+132
 
 Durchführung von statistischen Erhebungen des Bundes
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
 
 431.012.1
 
-Staatssekretariat für
-Wirtschaft
-Kurzarbeit
-Kurzarbeit gemäss Arbeitslosenversicherungsgesetz
-Vollerhebung für Betriebe mit sechs
-und mehr Arbeitnehmern
-Arbeitgeber
+Staatssekretariat für Wirtschaft
+Statistik über die
+Arbeitslosenversicherung
+und Insolvenzentschädigung
+
+Erhebungsgegenstand:
+
+Finanzen und Leistungsbezüge der
+Arbeitslosenversicherung: Beiträge,
+Leistungen, Darlehen, Fondsmittel,
+Verwaltungsausgaben; Merkmale
+der Bezüger
+
+Art der Erhebung und Erhebungsmethode:
+
+Vollerhebung
+
+Befragte:
+
+Versicherte
+
+Auskunftspflicht:
+
 Obligatorisch
+
+Zeitpunkt der Durchführung:
+
 –
+
+Periodizität:
+
 Monatlich
-Kantonale Arbeitsämter
-Gemäss Artikel 10 der Verordnung
-vom 14. Dezember 1992 über das
-Informationssystem für die Arbeitsvermittlung und Arbeitsmarktstatistik
+
+Mitwirkende bei der Durchführung:
+
+Arbeitslosenkassen
+
+Besondere Bestimmungen:
+
+Gemäss Artikel 6 der Verordnung
+vom 28. November 1983 über die
+Informations- und Auszahlungssysteme der Arbeitslosenversicherung (SR 837.063.1)
 
 133
 
@@ -4976,65 +6735,93 @@ Informationssystem für die Arbeitsvermittlung und Arbeitsmarktstatistik
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
-
-134
 
 Statistik
 
-Staatssekretariat für
-Wirtschaft
-Offene Stellen
-Bei den Arbeitsämtern gemeldete offene Stellen
-Teilerhebung
+Staatssekretariat für Wirtschaft
+Kurzarbeit
+
+Erhebungsgegenstand:
+
+Kurzarbeit gemäss Arbeitslosenversicherungsgesetz
+
+Art der Erhebung und Erhebungsmethode:
+
+Vollerhebung für Betriebe mit sechs
+und mehr Arbeitnehmern
+
+Befragte:
+
 Arbeitgeber
-Freiwillig
+
+Auskunftspflicht:
+
+Obligatorisch
+
+Zeitpunkt der Durchführung:
+
 –
+
+Periodizität:
+
 Monatlich
-Kantonale und kommunale Arbeitsämter
+
+Mitwirkende bei der Durchführung:
+
+Kantonale Arbeitsämter
+
+Besondere Bestimmungen:
+
 Gemäss Artikel 10 der Verordnung
 vom 14. Dezember 1992 über das
-Informationssystem für die Arbeitsvermittlung und Arbeitsmarktstatistik
+Informationssystem für die Arbeitsvermittlung und Arbeitsmarktstatistik (SR 823.114)
+
+134
 
 Durchführung von statistischen Erhebungen des Bundes
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
 
-Erhebungsgegenstand:
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-Auskunftspflicht:
-
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
-
 431.012.1
 
-Staatssekretariat für
-Wirtschaft
-Registrierte arbeitslose
-und nicht arbeitslose Stellensuchende
-Stellensuchende nach sozioökonomischen Merkmalen
-Vollerhebung
-Stellensuchende
-Obligatorisch für Arbeitslose, die
-Anspruch auf eine Arbeitslosenentschädigung haben
+Staatssekretariat für Wirtschaft
+Offene Stellen
+
+Erhebungsgegenstand:
+
+Bei den Arbeitsämtern gemeldete
+offene Stellen
+
+Art der Erhebung und Erhebungsmethode:
+
+Teilerhebung
+
+Befragte:
+
+Arbeitgeber
+
+Auskunftspflicht:
+
+Freiwillig
+
+Zeitpunkt der Durchführung:
+
 –
+
+Periodizität:
+
 Monatlich
+
+Mitwirkende bei der Durchführung:
+
 Kantonale und kommunale Arbeitsämter
+
+Besondere Bestimmungen:
+
 Gemäss Artikel 10 der Verordnung
 vom 14. Dezember 1992 über das
-Informationssystem für die Arbeitsvermittlung und Arbeitsmarktstatistik
+Informationssystem für die Arbeitsvermittlung und Arbeitsmarktstatistik (SR 823.114)
 
 135
 
@@ -5042,65 +6829,96 @@ Informationssystem für die Arbeitsvermittlung und Arbeitsmarktstatistik
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
-
-136
 
 Statistik
 
-Staatssekretariat für
-Wirtschaft
-Arbeitsmarktliche
-Massnahmen (AM)
-Arbeitsmarktliche Massnahmen gemäss Arbeitslosenversicherungsgesetz (SR 837.0)
+Staatssekretariat für Wirtschaft
+Registrierte arbeitslose
+und nicht arbeitslose Stellensuchende
+
+Erhebungsgegenstand:
+
+Stellensuchende nach sozioökonomischen Merkmalen
+
+Art der Erhebung und Erhebungsmethode:
+
 Vollerhebung
-Versicherte, bei denen die Anspruchsvoraussetzungen erfüllt sind,
-öffentliche und private Institutionen
-Obligatorisch
+
+Befragte:
+
+Stellensuchende
+
+Auskunftspflicht:
+
+Obligatorisch für Arbeitslose, die
+Anspruch auf eine Arbeitslosenentschädigung haben
+
+Zeitpunkt der Durchführung:
+
 –
-Jährlich
-Kantone
+
+Periodizität:
+
+Monatlich
+
+Mitwirkende bei der Durchführung:
+
+Kantonale und kommunale Arbeitsämter
+
+Besondere Bestimmungen:
+
 Gemäss Artikel 10 der Verordnung
-über das Informationssystem für die
-Arbeitsvermittlung und Arbeitsmarktstatistik
+vom 14. Dezember 1992 über das
+Informationssystem für die Arbeitsvermittlung und Arbeitsmarktstatistik (SR 823.114)
+
+136
 
 Durchführung von statistischen Erhebungen des Bundes
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
 
 431.012.1
 
-Staatssekretariat für
-Wirtschaft
-Berufsprüfungen und höhere
-Fachprüfungen
-Prüfungen, Prüflinge nach soziodemographischen Merkmalen und Erfolgen
-Teilerhebung
-Berufsverbände
-Obligatorisch für alle BBT-Berufe
+Staatssekretariat für Wirtschaft
+Arbeitsmarktliche
+Massnahmen (AM)
+
+Erhebungsgegenstand:
+
+Arbeitsmarktliche Massnahmen
+gemäss Arbeitslosenversicherungsgesetz vom 25. Juni 1982 (SR 837.0)
+
+Art der Erhebung und Erhebungsmethode:
+
+Vollerhebung
+
+Befragte:
+
+Versicherte, bei denen die Anspruchsvoraussetzungen erfüllt sind,
+öffentliche und private Institutionen
+
+Auskunftspflicht:
+
+Obligatorisch
+
+Zeitpunkt der Durchführung:
+
 –
+
+Periodizität:
+
 Jährlich
+
+Mitwirkende bei der Durchführung:
+
 Kantone
-Keine
+
+Besondere Bestimmungen:
+
+Gemäss Artikel 10 der Verordnung
+vom 14. Dezember 1992 über das
+Informationssystem für die Arbeitsvermittlung und Arbeitsmarktstatistik (SR 823.114)
 
 137
 
@@ -5108,59 +6926,90 @@ Keine
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
-
-138
 
 Statistik
 
-Staatssekretariat für
-Wirtschaft
-Konsumentenstimmungsindex
-Einschätzung der konjunkturellen
-Lage und Entwicklung
-Repräsentative Stichprobe; telefonisch
-Privathaushalte
-Freiwillig
+Staatssekretariat für Wirtschaft
+Berufsprüfungen und höhere
+Fachprüfungen
+
+Erhebungsgegenstand:
+
+Prüfungen, Prüflinge nach soziodemographischen Merkmalen und
+Erfolgen
+
+Art der Erhebung und Erhebungsmethode:
+
+Teilerhebung
+
+Befragte:
+
+Berufsverbände
+
+Auskunftspflicht:
+
+Obligatorisch für alle BBT-Berufe
+
+Zeitpunkt der Durchführung:
+
 –
-Vierteljährlich
-Befragungsinstitute
+
+Periodizität:
+
+Jährlich
+
+Mitwirkende bei der Durchführung:
+
+Kantone
+
+Besondere Bestimmungen:
+
 Keine
+
+138
 
 Durchführung von statistischen Erhebungen des Bundes
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
 
 431.012.1
 
-Bundesamt für Berufsbildung
-und Technologie
-Berufsberatung
-Tätigkeit der Berufsberater und soziodemographische Merkmale der
-Ratsuchenden
-Vollerhebung
-Berufsberater
-Obligatorisch
+Staatssekretariat für Wirtschaft
+Konsumentenstimmungsindex
+
+Erhebungsgegenstand:
+
+Einschätzung der konjunkturellen
+Lage und Entwicklung
+
+Art der Erhebung und Erhebungsmethode:
+
+Repräsentative Stichprobe;
+telefonisch
+
+Befragte:
+
+Privathaushalte
+
+Auskunftspflicht:
+
+Freiwillig
+
+Zeitpunkt der Durchführung:
+
 –
-Jährlich
-Kantone
+
+Periodizität:
+
+Vierteljährlich
+
+Mitwirkende bei der Durchführung:
+
+Befragungsinstitute
+
+Besondere Bestimmungen:
+
 Keine
 
 139
@@ -5168,69 +7017,99 @@ Keine
 431.012.1
 
 Erhebungsorgan:
+Bezeichnung der Erhebung:
 
 Statistik
 
-Bundesamt für Landwirtschaft
-(Eidgenössische Forschungsanstalt
-für Betriebswirtschaft und Landtechnik FAT)
-
-Bezeichnung der Erhebung:
-
-Zentrale Auswertung
-von Buchhaltungsdaten
+Bundesamt für Berufsbildung
+und Technologie
+Berufsberatung
 
 Erhebungsgegenstand:
 
-Buchhaltungsergebnisse von Landwirtschaftsbetrieben
-Teilerhebung
-Landwirtschaftliche Buchstellen
-Freiwillig
-–
-Jährlich
-Kantone
-Keine
+Tätigkeit der Berufsberater und
+soziodemographische Merkmale der
+Ratsuchenden
 
 Art der Erhebung und Erhebungsmethode:
+
+Vollerhebung
+
 Befragte:
+
+Berufsberater
+
 Auskunftspflicht:
+
+Obligatorisch
+
 Zeitpunkt der Durchführung:
+
+–
+
 Periodizität:
+
+Jährlich
+
 Mitwirkende bei der Durchführung:
+
+Kantone
+
 Besondere Bestimmungen:
+
+Keine
 
 140
 
 Durchführung von statistischen Erhebungen des Bundes
 
 Erhebungsorgan:
-Bezeichnung der Erhebung:
-Erhebungsgegenstand:
 
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
+Bezeichnung der Erhebung:
 
 431.012.1
 
 Bundesamt für Landwirtschaft
-Obstkulturen in der Schweiz
-Bewirtschafter, Standort, Arten,
-teilweise Sorten, Pflanzjahr, Flächen,
-Anzahl Bäume und Pflanzabstände
-der Obstkulturen
-Nachführen der Pflanz- und
-Rodungstätigkeit
-Kantone bzw. Kantonale Zentralstellen für Obstbau (KZO)
-Obligatorisch
-Anfangs März bis Ende August
+(Eidgenössische Forschungsanstalt für Agrarwirtschaft
+und Landtechnik FAT)
+Zentrale Auswertung
+von Buchhaltungsdaten
+
+Erhebungsgegenstand:
+
+Buchhaltungsergebnisse von Landwirtschaftsbetrieben
+
+Art der Erhebung und Erhebungsmethode:
+
+Teilerhebung
+
+Befragte:
+
+Landwirtschaftsbetriebe
+
+Auskunftspflicht:
+
+Freiwillig
+
+Zeitpunkt der Durchführung:
+
+–
+
+Periodizität:
+
 Jährlich
-Bundesamt für Statistik
-Die KZO werden für ihre Arbeit entschädigt
+
+Mitwirkende bei der Durchführung:
+
+Landwirtschaftliche Buch- und
+Treuhandstellen, Partner gemäss
+Zusammenarbeitsvertrag
+
+Besondere Bestimmungen:
+
+Vertrag über die Zusammenarbeit
+im Rahmen der zentralen Auswertung von landwirtschaftlichen
+Buchhaltungsdaten (Zusammenarbeitsvertrag)
 
 141
 
@@ -5239,35 +7118,47 @@ Die KZO werden für ihre Arbeit entschädigt
 Erhebungsorgan:
 Bezeichnung der Erhebung:
 
-Erhebungsgegenstand:
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
-
-142
-
 Statistik
 
 Bundesamt für Landwirtschaft
-Ertrag der Apfel- und
-Birnenkulturen der Schweiz
-(Nachernteerhebung)
-Ernteerträge der Hauptsorten und
-deren Verwendungszweck
-Stichprobe. Befragung auf dem Korrespondenzweg
-Bewirtschafter mit Obstkulturen
-(Schweiz ohne Wallis), Kantonale
-Zentralstelle für Obstbau VS
-Freiwillig
-November
+Obstkulturen in der Schweiz
+
+Erhebungsgegenstand:
+
+Bewirtschafter, Standort, Arten, teilweise Sorten, Pflanzjahr, Flächen,
+Anzahl Bäume und Pflanzabstände
+der Obstkulturen
+
+Art der Erhebung und Erhebungsmethode:
+
+Nachführen der Pflanz- und
+Rodungstätigkeit
+
+Befragte:
+
+Kantone bzw. Kantonale Zentralstellen für Obstbau (KZO)
+
+Auskunftspflicht:
+
+Obligatorisch
+
+Zeitpunkt der Durchführung:
+
+Anfangs Januar bis Ende August
+
+Periodizität:
+
 Jährlich
-Office arboricole professionnel Lausanne
-Keine
+
+Mitwirkende bei der Durchführung:
+
+Bundesamt für Statistik
+
+Besondere Bestimmungen:
+
+Die KZO werden für ihre Arbeit entschädigt
+
+142
 
 Durchführung von statistischen Erhebungen des Bundes
 
@@ -5275,6 +7166,57 @@ Erhebungsorgan:
 Bezeichnung der Erhebung:
 
 431.012.1
+
+Bundesamt für Landwirtschaft
+Ertrag der Apfel- und
+Birnenkulturen der Schweiz
+(Nachernteerhebung)
+
+Erhebungsgegenstand:
+
+Ernteerträge der Hauptsorten und
+deren Verwendungszweck
+
+Art der Erhebung und Erhebungsmethode:
+
+Stichprobe. Befragung auf dem
+Korrespondenzweg
+
+Befragte:
+
+Bewirtschafter mit Obstkulturen
+(Schweiz ohne Wallis), Kantonale
+Zentralstelle für Obstbau VS
+
+Auskunftspflicht:
+
+Freiwillig
+
+Zeitpunkt der Durchführung:
+
+November
+
+Periodizität:
+
+Jährlich
+
+Mitwirkende bei der Durchführung:
+
+Office arboricole professionnel
+Lausanne
+
+Besondere Bestimmungen:
+
+Keine
+
+143
+
+431.012.1
+
+Erhebungsorgan:
+Bezeichnung der Erhebung:
+
+Statistik
 
 Bundesamt für Landwirtschaft
 Rebbau-Statistik
@@ -5287,14 +7229,12 @@ Gemeinden, Volumen der Traubenbzw. Mosternte, Qualität in Brix
 
 Art der Erhebung und Erhebungsmethode:
 
-Rebbaukataster,
-Weinerntedeklarationen
+Rebbaukataster, Weinerntedeklarationen
 
 Befragte:
 
 Kantone, Rebbewirtschafter und
-Rebbewirtschafterinnen,
-Weinkellereien
+Rebbewirtschafterinnen, Weinkellereien
 
 Auskunftspflicht:
 
@@ -5316,141 +7256,147 @@ Besondere Bestimmungen:
 
 Die Daten der Rebbaustatistik
 stammen aus den im Rahmen der
-Verordnung über Rebbau und die
-Einfuhr von Wein erhobenen Daten
+Weinverordnung vom 7. Dezember
+1998 (SR 916.140) erhobenen Daten
 der Kantone
 
-143
+144
 
-431.012.1
+Durchführung von statistischen Erhebungen des Bundes
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
 
-Erhebungsgegenstand:
-Art der Erhebung und Erhebungsmethode:
-
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
-
-144
-
-Statistik
+431.012.1
 
 Bundesamt für Landwirtschaft
 Schätzung des Ertrages der
 Apfel- und Birnenkulturen der
 Schweiz
-Hauptsorten
-Stichproben mittels
-Feldbeobachtungen, Beurteilung der
-Fruchtbehangsdichten und
-Fruchtgrössenbestimmung,
-Prognoseerstellung mit der Statistik
-„Obstkulturen der Schweiz„
-Kantonale Zentralstellen für Obstbau
-(KZO)
-Freiwillig
-Juni/Juli
-Jährlich
-–
-Die KZO werden für ihre Arbeit entschädigt
-
-Durchführung von statistischen Erhebungen des Bundes
-
-Erhebungsorgan:
-
-431.012.1
-
-Bezeichnung der Erhebung:
-
-Bundesamt für
-Veterinärwesen
-Tierseuchenstatistik
 
 Erhebungsgegenstand:
+
+Hauptsorten
+
 Art der Erhebung und Erhebungsmethode:
+
+Stichproben mittels Feldbeobachtungen, Beurteilung der
+Fruchtbehangsdichten und Fruchtgrössenbestimmung, Prognoseerstellung mit der Statistik «Obstkulturen der Schweiz»
+
 Befragte:
+
+Kantonale Zentralstellen für Obstbau
+(KZO)
+
 Auskunftspflicht:
+
+Freiwillig
+
 Zeitpunkt der Durchführung:
+
+Juni/Juli
+
 Periodizität:
+
+Jährlich
+
 Mitwirkende bei der Durchführung:
+
+–
+
 Besondere Bestimmungen:
 
-Auftreten von Seuchenfällen
-Vollerhebung
-Seuchenpolizeiliche Organe
-Obligatorisch
-–
-Wöchentlich
-Kantonale Veterinärämter
-Keine
+Die KZO werden für ihre Arbeit entschädigt
 
 145
 
 431.012.1
 
-Erhebungsorgan:
-Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
-
-146
-
 Statistik
 
-Bundesamt für
-Veterinärwesen
-Fleischkontrollstatistik
-Anzahl der durch die Fleischkontrolle erfassten Schlachttiere und
-Entscheide der Fleischkontrolleure
-über die Genusstauglichkeit
+Bezeichnung der Erhebung:
+
+Bundesamt für Veterinärwesen
+Tierseuchenstatistik
+
+Erhebungsgegenstand:
+
+Auftreten von Seuchenfällen
+
+Art der Erhebung und Erhebungsmethode:
+
 Vollerhebung
-Fleischkontrolleure
+
+Erhebungsorgan:
+
+Befragte:
+
+Seuchenpolizeiliche Organe
+
+Auskunftspflicht:
+
 Obligatorisch
+
+Zeitpunkt der Durchführung:
+
 –
-Jährlich
-Gemeinden, kantonale Veterinärämter
+
+Periodizität:
+
+Wöchentlich
+
+Mitwirkende bei der Durchführung:
+
+Kantonale Veterinärämter
+
+Besondere Bestimmungen:
+
 Keine
+
+146
 
 Durchführung von statistischen Erhebungen des Bundes
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
 
 431.012.1
 
-Bundesamt für
-Veterinärwesen
-Tierversuchsstatistik
-Anzahl der Tiere, die in Tierversuchen in der Schweiz verwendet werden nach Kantonen, Tierarten und
-vier Versuchszwecken
+Bundesamt für Veterinärwesen
+Fleischkontrollstatistik
+
+Erhebungsgegenstand:
+
+Anzahl der durch die Fleischkontrolle erfassten Schlachttiere und
+Entscheide der Fleischkontrolleure
+über die Genusstauglichkeit
+
+Art der Erhebung und Erhebungsmethode:
+
 Vollerhebung
-Inhaber der Tierversuchsbewilligung
+
+Befragte:
+
+Fleischkontrolleure
+
+Auskunftspflicht:
+
 Obligatorisch
+
+Zeitpunkt der Durchführung:
+
 –
+
+Periodizität:
+
 Jährlich
-Kantonale Veterinärämter
+
+Mitwirkende bei der Durchführung:
+
+Gemeinden, kantonale Veterinärämter
+
+Besondere Bestimmungen:
+
 Keine
 
 147
@@ -5459,68 +7405,92 @@ Keine
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
-
-148
 
 Statistik
 
-Bundesamt
-für Wohnungswesen
-Tätigkeit der paritätischen
-Schlichtungsbehörden
-Anrufe von Schlichtungsbehörden in
-Miet- und Pachtsachen
+Bundesamt für Veterinärwesen
+Tierversuchsstatistik
+
+Erhebungsgegenstand:
+
+Anzahl der Tiere, die in Tierversuchen in der Schweiz verwendet
+werden nach Kantonen, Tierarten
+und vier Versuchszwecken
+
+Art der Erhebung und Erhebungsmethode:
+
 Vollerhebung
-Schlichtungsbehörden in Miet- und
-Pachtsachen
+
+Befragte:
+
+Inhaber der Tierversuchsbewilligung
+
+Auskunftspflicht:
+
 Obligatorisch
+
+Zeitpunkt der Durchführung:
+
 –
-Halbjährlich
-Kantonale Justizdirektionen / Kantonale Obergerichte
+
+Periodizität:
+
+Jährlich
+
+Mitwirkende bei der Durchführung:
+
+Kantonale Veterinärämter
+
+Besondere Bestimmungen:
+
 Keine
+
+148
 
 Durchführung von statistischen Erhebungen des Bundes
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
 
 431.012.1
 
-Bundesamt für
-Raumentwicklung
-Touristische Transportanlagen
-der Schweiz
-Technische Angaben von eidgenössisch konzessionierten Seilbahnen
-sowie von kantonalen Seilbahnen
-und Skiliften
+Bundesamt
+für Wohnungswesen
+Tätigkeit der paritätischen
+Schlichtungsbehörden
+
+Erhebungsgegenstand:
+
+Anrufungen von Schlichtungsbehörden in Miet- und Pachtsachen
+
+Art der Erhebung und Erhebungsmethode:
+
 Vollerhebung
-Interkantonales Konkordat
-Seilbahnen und Skilifte IKSS, Thun,
-eidgenössisch konzessionierte
-Seilbahnunternehmungen
+
+Befragte:
+
+Schlichtungsbehörden in Miet- und
+Pachtsachen
+
+Auskunftspflicht:
+
 Obligatorisch
-Erstmals 1978
-Alle drei bis fünf Jahre
-Bundesamt für Verkehr, Bundesamt
-für Statistik
+
+Zeitpunkt der Durchführung:
+
+–
+
+Periodizität:
+
+Halbjährlich
+
+Mitwirkende bei der Durchführung:
+
+Kantonale Justizdirektionen/
+Kantonale Obergerichte
+
+Besondere Bestimmungen:
+
 Keine
 
 149
@@ -5529,75 +7499,101 @@ Keine
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-
-Art der Erhebung und Erhebungsmethode:
-
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-
-Mitwirkende bei der Durchführung:
-
-Besondere Bestimmungen:
-
-150
 
 Statistik
 
-Bundesamt für
-Raumentwicklung
-Alpenquerender Güterverkehr
-auf Strasse und Schiene
-Anzahl schwere Strassengüterfahrzeuge und technische Merkmale;
-Herkunft, Bestimmungsort, Gewicht
-und Kategorie der Güter; Transport
-im Huckepackverkehr
-Manuelle Zählung während 15 Tagen; repräsentative Stichprobe von
-schweren Strassengüterfahrzeugen
-während etwa 120 Tagen
-(repräsentative Haupterhebung)
-Fahrzeugführer
-Freiwillig
-erstmals 1979
-Jährlich (manuelle Zählung); alle
-fünf Jahre (repräsentative Haupterhebung)
-Bundesamt für Strassen, Bundesamt
-für Verkehr, Schweizerische Bundesbahnen, Kantone, private Auftragnehmer
+Bundesamt für Raumentwicklung
+Touristische Transportanlagen
+der Schweiz
+
+Erhebungsgegenstand:
+
+Technische Angaben von eidgenössisch konzessionierten Seilbahnen sowie von kantonalen Seilbahnen und Skiliften
+
+Art der Erhebung und Erhebungsmethode:
+
+Vollerhebung
+
+Befragte:
+
+Interkantonales Konkordat Seilbahnen und Skilifte IKSS, Thun,
+eidgenössisch konzessionierte Seilbahnunternehmungen
+
+Auskunftspflicht:
+
+Obligatorisch
+
+Zeitpunkt der Durchführung:
+
+Erstmals 1978
+
+Periodizität:
+
+Alle drei bis fünf Jahre
+
+Mitwirkende bei der Durchführung:
+
+Bundesamt für Verkehr, Bundesamt
+für Statistik
+
+Besondere Bestimmungen:
+
 Keine
+
+150
 
 Durchführung von statistischen Erhebungen des Bundes
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-
-Besondere Bestimmungen:
 
 431.012.1
 
-Bundesamt für
-Raumentwicklung
-Grenzüberquerender
-Güterverkehr Strasse
-Schwere Strassengüterfahrzeuge mit
-ausländischer Immatrikulation beim
-Grenzübertritt
-Stichprobeerhebung (werktags)
+Bundesamt für Raumentwicklung
+Alpenquerender Güterverkehr
+auf Strasse und Schiene
+
+Erhebungsgegenstand:
+
+Anzahl schwere Strassengüterfahrzeuge und technische Merkmale;
+Herkunft, Bestimmungsort, Gewicht
+und Kategorie der Güter; Transport
+im Huckepackverkehr
+
+Art der Erhebung und Erhebungsmethode:
+
+Manuelle Zählung während
+15 Tagen; repräsentative Stichprobe
+von schweren Strassengüterfahrzeugen während etwa 120 Tagen
+(repräsentative Haupterhebung)
+
+Befragte:
+
 Fahrzeugführer
+
+Auskunftspflicht:
+
 Freiwillig
-erstmals 1993
-Alle fünf Jahre
-Bundesamt für Statistik, Eidgenössische Zollverwaltung, private Auftragnehmer
-Ergänzung zur Erhebung der Gütertransporte auf der Strasse des Bundesamtes für Statistik
+
+Zeitpunkt der Durchführung:
+
+erstmals 1979
+
+Periodizität:
+
+Jährlich (manuelle Zählung); alle
+fünf Jahre (repräsentative Haupterhebung)
+
+Mitwirkende bei der Durchführung:
+
+Bundesamt für Strassen, Bundesamt
+für Verkehr, Schweizerische
+Bundesbahnen, Kantone, private
+Auftragnehmer
+
+Besondere Bestimmungen:
+
+Keine
 
 151
 
@@ -5605,63 +7601,95 @@ Ergänzung zur Erhebung der Gütertransporte auf der Strasse des Bundesamtes fü
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-
-Besondere Bestimmungen:
-
-152
 
 Statistik
 
-Bundesamt für
-Raumentwicklung
-Alpen- und grenzüberquerender Personenverkehr
-Personenverkehr auf Schiene und
-Strasse an den Alpen- und Grenzübergängen der Schweiz
-Stichprobeerhebung
-Führer von Personen- und Gesellschaftswagen, Zugreisende
+Bundesamt für Raumentwicklung
+Grenzüberquerender
+Güterverkehr Strasse
+
+Erhebungsgegenstand:
+
+Schwere Strassengüterfahrzeuge mit
+ausländischer Immatrikulation beim
+Grenzübertritt
+
+Art der Erhebung und Erhebungsmethode:
+
+Stichprobeerhebung (werktags)
+
+Befragte:
+
+Fahrzeugführer
+
+Auskunftspflicht:
+
 Freiwillig
-erstmals 1996
+
+Zeitpunkt der Durchführung:
+
+erstmals 1993
+
+Periodizität:
+
 Alle fünf Jahre
-Bundesamt für Statistik, Bundesamt
-für Strassen, Bundesamt für Verkehr, Eidgenössische Zollverwaltung, SBB, Kantone, private Auftragnehmer
-Keine
+
+Mitwirkende bei der Durchführung:
+
+Bundesamt für Statistik, Eidgenössische Zollverwaltung, private
+Auftragnehmer
+
+Besondere Bestimmungen:
+
+Ergänzung zur Erhebung der Gütertransporte auf der Strasse des
+Bundesamtes für Statistik
+
+152
 
 Durchführung von statistischen Erhebungen des Bundes
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
 
 431.012.1
 
-Bundesamt für
-Raumentwicklung
-Mikrozensus Verkehr
-Von der Wohnbevölkerung benutzte
-Verkehrsmittel und zurückgelegte
-Strecken
-Repräsentative Stichprobe
-Privathaushalte und Personen
+Bundesamt für Raumentwicklung
+Alpen- und grenzüberquerender Personenverkehr
+
+Erhebungsgegenstand:
+
+Personenverkehr auf Schiene und
+Strasse an den Alpen- und Grenzübergängen der Schweiz
+
+Art der Erhebung und Erhebungsmethode:
+
+Stichprobeerhebung
+
+Befragte:
+
+Führer von Personen- und Gesellschaftswagen, Zugreisende
+
+Auskunftspflicht:
+
 Freiwillig
-1974–1994, 2000
+
+Zeitpunkt der Durchführung:
+
+erstmals 1996
+
+Periodizität:
+
 Alle fünf Jahre
-Bundesamt für Statistik, Befragungsinstitute
+
+Mitwirkende bei der Durchführung:
+
+Bundesamt für Statistik, Bundesamt
+für Strassen, Bundesamt für
+Verkehr, Eidgenössische Zollverwaltung, SBB, Kantone, private
+Auftragnehmer
+
+Besondere Bestimmungen:
+
 Keine
 
 153
@@ -5670,64 +7698,94 @@ Keine
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
-
-154
 
 Statistik
 
-Bundesamt für
-Raumentwicklung
-Periodische Erhebung
-der Fahrleistungen
-Fahrleistungsdaten des privaten
-Strassenverkehrs
+Bundesamt für Raumentwicklung
+Mikrozensus Verkehr
+
+Erhebungsgegenstand:
+
+Von der Wohnbevölkerung benutzte
+Verkehrsmittel und zurückgelegte
+Strecken
+
+Art der Erhebung und Erhebungsmethode:
+
 Repräsentative Stichprobe
-Ablesung der Kilometerzähler bei
-den Fahrzeugen
+
+Befragte:
+
+Privathaushalte und Personen
+
+Auskunftspflicht:
+
 Freiwillig
-Erstmals 1995
+
+Zeitpunkt der Durchführung:
+
+1974–1994, 2000
+
+Periodizität:
+
 Alle fünf Jahre
-Kantonale Strassenverkehrsämter,
-Bundesamt für Statistik
-keine
+
+Mitwirkende bei der Durchführung:
+
+Bundesamt für Statistik,
+Befragungsinstitute
+
+Besondere Bestimmungen:
+
+Keine
+
+154
 
 Durchführung von statistischen Erhebungen des Bundes
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
 
 431.012.1
 
-Bundesamt für Zivilluftfahrt
-Luftverkehrsstatistik
-Bewegungen aller Luftfahrzeuge,
-Passagiere, Fracht und Post nach
-Herkunft und Bestimmung
-Vollerhebung
-Behörden der Flughäfen, Flugplätze
-und Unternehmen
-Obligatorisch
-–
-Monatlich
-–
-Keine
+Bundesamt für Raumentwicklung
+Periodische Erhebung
+der Fahrleistungen
+
+Erhebungsgegenstand:
+
+Fahrleistungsdaten des privaten
+Strassenverkehrs
+
+Art der Erhebung und Erhebungsmethode:
+
+Repräsentative Stichprobe
+
+Befragte:
+
+Ablesung der Kilometerzähler bei
+den Fahrzeugen
+
+Auskunftspflicht:
+
+Freiwillig
+
+Zeitpunkt der Durchführung:
+
+Erstmals 1995
+
+Periodizität:
+
+Alle fünf Jahre
+
+Mitwirkende bei der Durchführung:
+
+Kantonale Strassenverkehrsämter,
+Bundesamt für Statistik
+
+Besondere Bestimmungen:
+
+keine
 
 155
 
@@ -5735,71 +7793,97 @@ Keine
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
-
-156
 
 Statistik
 
-Bundesamt für Wasser und
-Geologie
-Statistik der Wasserkraftanlagen der Schweiz
-Zentralen mit einer Leistung ab Generator oder mit einer Leistungsaufnahme der Pumpenmotoren von
-mindestens 300 kW
-Teilerhebung / schriftlich, Telephoninterview
-Unternehmen
-Freiwillig
+Bundesamt für Zivilluftfahrt
+Luftverkehrsstatistik
+
+Erhebungsgegenstand:
+
+Bewegungen aller Luftfahrzeuge,
+Passagiere, Fracht und Post nach
+Herkunft und Bestimmung
+
+Art der Erhebung und Erhebungsmethode:
+
+Vollerhebung
+
+Befragte:
+
+Behörden der Flughäfen, Flugplätze
+und Unternehmen
+
+Auskunftspflicht:
+
+Obligatorisch
+
+Zeitpunkt der Durchführung:
+
 –
-Laufend
+
+Periodizität:
+
+Monatlich
+
+Mitwirkende bei der Durchführung:
+
 –
-Die erhobenen Daten dienen der
-Oberaufsicht über die Wasserkraftnutzung in der Schweiz im weiten
-Sinn und werden dementsprechend
-aufbewahrt. Die Namen der Unternehmen werden in Abweichung zu
-Artikel 10 veröffentlicht
+
+Besondere Bestimmungen:
+
+Keine
+
+156
 
 Durchführung von statistischen Erhebungen des Bundes
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
-
-29
 
 431.012.1
 
-Bundesamt
-für Energie29
-Elektrizitätsstatistik
-Produktion, Verbrauch, Verkehr mit
-dem Ausland, Belastungsverlauf,
-Bedarfsdeckung, finanzwirtschaftliche Daten
-Voll- und Teilerhebung
-Elektrizitätsunternehmen
-Freiwillig
-–
-Wöchentlich, monatlich, jährlich
-–
-Keine
+Bundesamt für Wasser und
+Geologie
+Statistik der Wasserkraftanlagen der Schweiz
 
-Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997. Diese Änd. ist im
-ganzen Erlass berücksichtigt.
+Erhebungsgegenstand:
+
+Zentralen mit einer Leistung ab
+Generator oder mit einer Leistungsaufnahme der Pumpenmotoren von
+mindestens 300 kW
+
+Art der Erhebung und Erhebungsmethode:
+
+Teilerhebung / schriftlich, Telephoninterview
+
+Befragte:
+
+Unternehmen
+
+Auskunftspflicht:
+
+Freiwillig
+
+Zeitpunkt der Durchführung:
+
+–
+
+Periodizität:
+
+Laufend
+
+Mitwirkende bei der Durchführung:
+
+–
+
+Besondere Bestimmungen:
+
+Die erhobenen Daten dienen der
+Oberaufsicht über die Wasserkraftnutzung in der Schweiz im weiten
+Sinn und werden dementsprechend
+aufbewahrt. Die Namen der Unternehmen werden in Abweichung zu
+Artikel 10 veröffentlicht
 
 157
 
@@ -5807,72 +7891,111 @@ ganzen Erlass berücksichtigt.
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
-
-158
 
 Statistik
 
 Bundesamt
-für Energie
-Gesamtenergiestatistik
-Produktion, Verbrauch, Ein- und
-Ausfuhr von Erdöl, Elektrizität,
-Erdgas, Kohle, Fernwärme und industriellen Abfällen. Produktion von
-Elektrizität und Wärme aus neuen
-erneuerbaren Energien mittels statistischen Erhebungen in den Bereichen Energieholz, Sonne, Biogas,
-Klärgas, Deponiegas, Wind, Wärmepumpen, Kehrichtverbrennung,
-Spezialfeuerungen. Anzahl, Verkäufe und installierte Leistung der
-Energieanlagen erneuerbarer Energien. Preise der Energie; Ausgaben
-der Endverbraucher, andere energierelevante Wirtschaftsdaten
-Voll- und Teilerhebungen
-Fernheizwerke, Unternehmen des
-2. und 3. Sektors, Haushalte, Betreiber/innen von Anlagen in den
-Bereichen Energieholz, Sonnenenergie, Biogas, Kehrichtverbrennung und Wärmepumpen
-Freiwillig; obligatorisch für
-Unternehmen des 2. und 3. Sektors
+für Energie30
+Elektrizitätsstatistik
+
+Erhebungsgegenstand:
+
+Produktion, Verbrauch, Verkehr mit
+dem Ausland, Belastungsverlauf,
+Bedarfsdeckung, finanzwirtschaftliche Daten
+
+Art der Erhebung und Erhebungsmethode:
+
+Voll- und Teilerhebung
+
+Befragte:
+
+Elektrizitätsunternehmen
+
+Auskunftspflicht:
+
+Freiwillig
+
+Zeitpunkt der Durchführung:
+
 –
-Monatlich, jährlich
-Befragungsinstitute, Fachverbände
+
+Periodizität:
+
+Wöchentlich, monatlich, jährlich
+
+Mitwirkende bei der Durchführung:
+
+–
+
+Besondere Bestimmungen:
+
 Keine
+
+30
+
+158
+
+Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997. Diese Änd. ist im
+ganzen Erlass berücksichtigt.
 
 Durchführung von statistischen Erhebungen des Bundes
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
 
 431.012.1
 
-Bundesamt für Strassen
-Automatische
-Strassenverkehrszählung
-Anzahl Fahrzeuge, Verkehrszählung
-an automatischen Dauerzählstationen; ergänzende Längen-, Gewichtsund Geschwindigkeitsmessungen
-Zählung mit Schleifendetektoren
-und Achssensoren
-Ohne Befragung
+Bundesamt
+für Energie
+Gesamtenergiestatistik
+
+Erhebungsgegenstand:
+
+Produktion, Verbrauch, Ein- und
+Ausfuhr von Erdöl, Elektrizität,
+Erdgas, Kohle, Fernwärme und
+industriellen Abfällen. Produktion
+von Elektrizität und Wärme aus
+neuen erneuerbaren Energien mittels
+statistischen Erhebungen in den
+Bereichen Energieholz, Sonne, Biogas, Klärgas, Deponiegas, Wind,
+Wärmepumpen, Kehrichtverbrennung, Spezialfeuerungen.
+Anzahl, Verkäufe und installierte
+Leistung der Energieanlagen
+erneuerbarer Energien. Preise der
+Energie; Ausgaben der Endverbraucher, andere energierelevante
+Wirtschaftsdaten
+
+Art der Erhebung und Erhebungsmethode:
+
+Voll- und Teilerhebungen
+
+Befragte:
+
+Fernheizwerke, Unternehmen des
+2. und 3. Sektors, Haushalte,
+Betreiber/innen von Anlagen in den
+Bereichen Energieholz, Sonnenenergie, Biogas, Kehrichtverbrennung und Wärmepumpen
+
+Auskunftspflicht:
+
+Freiwillig; obligatorisch für Unternehmen des 2. und 3. Sektors
+
+Zeitpunkt der Durchführung:
+
 –
-–
-Laufend
-Kantonale Tiefbauämter
+
+Periodizität:
+
+Monatlich, jährlich
+
+Mitwirkende bei der Durchführung:
+
+Befragungsinstitute, Fachverbände
+
+Besondere Bestimmungen:
+
 Keine
 
 159
@@ -5881,78 +8004,94 @@ Keine
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-
-Art der Erhebung und Erhebungsmethode:
-
-Befragte:
-Auskunftspflicht:
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-
-Besondere Bestimmungen:
-
-160
 
 Statistik
 
 Bundesamt für Strassen
-Schweizerische
+Automatische
 Strassenverkehrszählung
-Verkehrszählungen auf dem Ausserorts-Strassennetz der Schweiz an
-Zählstellen; ergänzende Herkunftsund Kategorienzählungen
-Tageszählungen aller Motorfahrzeuge / Strichverfahren, manuelle
-und elektrische Handzählgeräte
+
+Erhebungsgegenstand:
+
+Anzahl Fahrzeuge, Verkehrszählung
+an automatischen Dauerzählstationen; ergänzende Längen-,
+Gewichts- und Geschwindigkeitsmessungen
+
+Art der Erhebung und Erhebungsmethode:
+
+Zählung mit Schleifendetektoren
+und Achssensoren
+
+Befragte:
+
 Ohne Befragung
+
+Auskunftspflicht:
+
 –
-2000
-Alle fünf Jahre
-Bundesamt für Statistik, Bundesamt
-für Informatik und
-Telekommunikation, Kantonale
-Tiefbauämter
+
+Zeitpunkt der Durchführung:
+
+–
+
+Periodizität:
+
+Laufend
+
+Mitwirkende bei der Durchführung:
+
+Kantonale Tiefbauämter
+
+Besondere Bestimmungen:
+
 Keine
+
+160
 
 Durchführung von statistischen Erhebungen des Bundes
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
 
-Erhebungsgegenstand:
-
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-Auskunftspflicht:
-
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
-
 431.012.1
 
-Schweizerische Nationalbank
-Ertragsbilanz
-(Bilanz der laufenden
-Transaktionen)
-Erhebung des grenzüberschreitenden Handels mit Gütern (ohne Aussenhandel gemäss Erhebung der
-Oberzolldirektion) und Dienstleistungen, des Transithandels, der
-grenzüberschreitenden Arbeits- und
-Vermögenseinkommen und der unentgeltlichen Übertragungen gemäss
-den Richtlinien des Internationalen
-Währungsfonds. Gliederung nach
-Ländern, Art der Transaktion sowie
-nach Wirtschaftsbranchen
-Teilerhebung
-Natürliche und juristische Personen
-Obligatorisch für juristische Personen, wenn der Transaktionswert im
-Quartal 100 000 Franken je Erhebungsgegenstand überschreitet. Die
-Auskunftspflicht ist ebenfalls erfüllt,
-wenn die am Zahlungsverkehr beteiligte Bank die Transaktion meldet
+Bundesamt für Strassen
+Schweizerische
+Strassenverkehrszählung
+
+Erhebungsgegenstand:
+
+Verkehrszählungen auf dem Ausserorts-Strassennetz der Schweiz an
+Zählstellen; ergänzende Herkunftsund Kategorienzählungen
+
+Art der Erhebung und Erhebungsmethode:
+
+Tageszählungen aller Motorfahrzeuge/Strichverfahren, manuelle und
+elektronische Handzählgeräte
+
+Befragte:
+
+Ohne Befragung
+
+Auskunftspflicht:
+
 –
-Vierteljährlich
-Bundesamt für Statistik
+
+Zeitpunkt der Durchführung:
+
+2000
+
+Periodizität:
+
+Alle fünf Jahre
+
+Mitwirkende bei der Durchführung:
+
+Bundesamt für Statistik, Bundesamt
+für Informatik und Telekommunikation, Kantonale Tiefbauämter
+
+Besondere Bestimmungen:
+
 Keine
 
 161
@@ -5961,82 +8100,110 @@ Keine
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
-Erhebungsgegenstand:
-
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-Auskunftspflicht:
-
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
-
-162
 
 Statistik
 
 Schweizerische Nationalbank
-Kapitalverkehrsbilanz
-Erhebung des Kapitalverkehrs
-(Stromgrössen) mit dem Ausland
-gemäss den Richtlinien des Internationalen Währungsfonds. Gliederung nach Ländern, Art der Transaktion sowie nach Wirtschaftsbranchen
+Ertragsbilanz
+(Bilanz der laufenden
+Transaktionen)
+
+Erhebungsgegenstand:
+
+Erhebung des grenzüberschreitenden Handels mit Gütern (ohne Aussenhandel gemäss Erhebung der
+Oberzolldirektion) und Dienstleistungen, des Transithandels, der
+grenzüberschreitenden Arbeits- und
+Vermögenseinkommen und der
+unentgeltlichen Übertragungen
+gemäss den Richtlinien des Internationalen Währungsfonds.
+Gliederung nach Ländern, Art der
+Transaktion sowie nach Wirtschaftsbranchen
+
+Art der Erhebung und Erhebungsmethode:
+
 Teilerhebung
+
+Befragte:
+
 Natürliche und juristische Personen
-Obligatorisch für private und juristische Personen, wenn der Transaktionswert im Quartal 1 Million
-Franken je Erhebungsgegenstand
-überschreitet. Die Auskunftspflicht
-ist ebenfalls erfüllt, wenn die am
-Zahlungsverkehr beteiligte Bank die
-Transaktion meldet
+
+Auskunftspflicht:
+
+Obligatorisch für juristische
+Personen, wenn der Transaktionswert im Quartal 100 000 Franken je
+Erhebungsgegenstand überschreitet.
+Die Auskunftspflicht ist ebenfalls
+erfüllt, wenn die am Zahlungsverkehr beteiligte Bank die Transaktion
+meldet
+
+Zeitpunkt der Durchführung:
+
 –
+
+Periodizität:
+
 Vierteljährlich
-–
+
+Mitwirkende bei der Durchführung:
+
+Bundesamt für Statistik
+
+Besondere Bestimmungen:
+
 Keine
+
+162
 
 Durchführung von statistischen Erhebungen des Bundes
 
 Erhebungsorgan:
 Bezeichnung der Erhebung:
 
-Erhebungsgegenstand:
-
-Art der Erhebung und Erhebungsmethode:
-Befragte:
-Auskunftspflicht:
-
-Zeitpunkt der Durchführung:
-Periodizität:
-Mitwirkende bei der Durchführung:
-Besondere Bestimmungen:
-
 431.012.1
 
 Schweizerische Nationalbank
-Finanzielle Forderungen
-und Verpflichtungen gegenüber dem Ausland
-und Direktinvestitionen
-(Auslandvermögen)
-Erhebung der finanziellen Forderungen und Verpflichtungen
-(Bestandesgrössen) gegenüber dem
-Ausland, der schweizerischen Direktinvestitionen im Ausland und
-der ausländischen Direktinvestitionen in der Schweiz gemäss den
-Richtlinien des Internationalen
-Währungsfonds. Gliederung nach
-Ländern, Art der Bestandesgrösse
-sowie nach Wirtschaftsbranchen.
-Die Erhebung der Direktinvestitionen umfasst auch Angaben über die
-Tätigkeit der Direktinvestitionsunternehmen (Personalbestand im
-Ausland respektive in der Schweiz)
+Kapitalverkehrsbilanz
+
+Erhebungsgegenstand:
+
+Erhebung des Kapitalverkehrs
+(Stromgrössen) mit dem Ausland
+gemäss den Richtlinien des Internationalen Währungsfonds.
+Gliederung nach Ländern, Art der
+Transaktion sowie nach Wirtschaftsbranchen
+
+Art der Erhebung und Erhebungsmethode:
+
 Teilerhebung
-Private und juristische Personen
-Obligatorisch für private und juristische Personen, deren Guthaben,
-Verpflichtungen oder Direktinvestitionen zum Erhebungszeitpunkt
-(Ende Jahr) 10 Millionen Franken je
-Erhebungsgegenstand übersteigen
+
+Befragte:
+
+Natürliche und juristische Personen
+
+Auskunftspflicht:
+
+Obligatorisch für private und
+juristische Personen, wenn der
+Transaktionswert im Quartal
+1 Million Franken je Erhebungsgegenstand überschreitet. Die Auskunftspflicht ist ebenfalls erfüllt,
+wenn die am Zahlungsverkehr
+beteiligte Bank die Transaktion
+meldet
+
+Zeitpunkt der Durchführung:
+
 –
-Jährlich
+
+Periodizität:
+
+Vierteljährlich
+
+Mitwirkende bei der Durchführung:
+
 –
+
+Besondere Bestimmungen:
+
 Keine
 
 163
@@ -6044,71 +8211,156 @@ Keine
 431.012.1
 
 Erhebungsorgan:
-
 Bezeichnung der Erhebung:
+
+Statistik
+
+Schweizerische Nationalbank
+Finanzielle Forderungen
+und Verpflichtungen gegenüber dem Ausland
+und Direktinvestitionen (Auslandvermögen)
+
 Erhebungsgegenstand:
+
+Erhebung der finanziellen Forderungen und Verpflichtungen
+(Bestandesgrössen) gegenüber dem
+Ausland, der schweizerischen
+Direktinvestitionen im Ausland und
+der ausländischen Direktinvestitionen in der Schweiz gemäss
+den Richtlinien des Internationalen
+Währungsfonds. Gliederung nach
+Ländern, Art der Bestandesgrösse
+sowie nach Wirtschaftsbranchen.
+Die Erhebung der Direktinvestitionen umfasst auch Angaben
+über die Tätigkeit der Direktinvestitionsunternehmen (Personalbestand im Ausland respektive in
+der Schweiz)
+
 Art der Erhebung und Erhebungsmethode:
 
+Teilerhebung
+
 Befragte:
+
+Private und juristische Personen
+
 Auskunftspflicht:
+
+Obligatorisch für private und
+juristische Personen, deren Guthaben, Verpflichtungen oder Direktinvestitionen zum Erhebungszeitpunkt (Ende Jahr) 10 Millionen
+Franken je Erhebungsgegenstand
+übersteigen
+
 Zeitpunkt der Durchführung:
+
+–
+
 Periodizität:
+
+Jährlich
+
 Mitwirkende bei der Durchführung:
+
+–
+
 Besondere Bestimmungen:
+
+Keine
 
 164
 
-Statistik
+Durchführung von statistischen Erhebungen des Bundes
+
+Erhebungsorgan:
+
+Bezeichnung der Erhebung:
+
+431.012.1
 
 Schweizerische Fachstelle
 für Alkohol- und andere
 Drogenprobleme
 Health Behaviour in SchoolAged Children (HBSC)
-Gesundheitsverhalten und Konsumgewohnheiten von Schulpflichtigen
-Repräsentative Stichprobe (auf Basis von Schulklassen), schriftliche
-Befragung
-Schweizerische Schüler und Schülerinnen der Klassenstufen 5–9
-Freiwillig
-Erstmals 1986
-Alle vier Jahre
-Bundesamt für Gesundheit, WHOEurope (Kopenhagen)
-Keine
 
-Durchführung von statistischen Erhebungen des Bundes
-
-Erhebungsorgan:
-Bezeichnung der Erhebung:
 Erhebungsgegenstand:
 
+Gesundheitsverhalten und Konsumgewohnheiten von Schulpflichtigen
+
 Art der Erhebung und Erhebungsmethode:
+
+Repräsentative Stichprobe (auf
+Basis von Schulklassen), schriftliche
+Befragung
+
 Befragte:
+
+Schweizerische Schüler und Schülerinnen der Klassenstufen 5–9
+
 Auskunftspflicht:
+
+Freiwillig
+
 Zeitpunkt der Durchführung:
+
+Erstmals 1986
+
 Periodizität:
+
+Alle vier Jahre
+
 Mitwirkende bei der Durchführung:
+
+Bundesamt für Gesundheit, WHOEurope (Kopenhagen)
+
 Besondere Bestimmungen:
 
-431.012.1
-
-Konjunkturforschungsstelle
-ETH Zürich
-Konjunkturtest
-Indikatoren in der Industrie, im
-Baugewerbe und in Dienstleistungsbranchen der vergangenen und
-künftigen Geschäftsentwicklungen
-Stichprobe: Panelerhebungen
-Unternehmungen
-Freiwillig
-–
-Monatlich, quartalsweise, jährlich,
-dreijährlich
-Branchenverbände
 Keine
 
 165
 
 431.012.1
 
-166
+Erhebungsorgan:
+Bezeichnung der Erhebung:
 
 Statistik
+
+Konjunkturforschungsstelle
+ETH Zürich
+Konjunkturtest
+
+Erhebungsgegenstand:
+
+Indikatoren in der Industrie, im
+Baugewerbe und in Dienstleistungsbranchen der vergangenen und
+künftigen Geschäftsentwicklungen
+
+Art der Erhebung und Erhebungsmethode:
+
+Stichprobe: Panelerhebungen
+
+Befragte:
+
+Unternehmungen
+
+Auskunftspflicht:
+
+Freiwillig
+
+Zeitpunkt der Durchführung:
+
+–
+
+Periodizität:
+
+Monatlich, quartalsweise, jährlich,
+dreijährlich
+
+Mitwirkende bei der Durchführung:
+
+Branchenverbände
+
+Besondere Bestimmungen:
+
+Keine
+
+166
