@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/1834_1834_1834"
 title: "Europäisches Übereinkommen vom 15. November 1975 über die Hauptstrassen des internationalen Verkehrs (AGR) (mit Anlagen)"
 short: "AGR"
 lang: "de"
-version: "2001-12-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1834_1834_1834/20011204/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1834_1834_1834-20011204-de-pdf-a.pdf"
+version: "2002-08-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1834_1834_1834/20020829/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1834_1834_1834-20020829-de-pdf-a.pdf"
 format: "pdf"
 ---
 
