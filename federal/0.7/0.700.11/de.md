@@ -4,203 +4,117 @@ sr: "0.700.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/390"
 title: "Protokoll vom 20. Dezember 1994 über den Beitritt des Fürstentums Monaco zum Übereinkommen zum Schutz der Alpen (Beitrittsprotokoll)"
 lang: "de"
-version: "1999-04-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/390/19990428/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-390-19990428-de-pdf-a.pdf"
-format: "pdf"
+version: "2004-06-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/390/20040616/de/xml/fedlex-data-admin-ch-eli-cc-2003-390-20040616-de-xml-5.xml"
+format: "akn"
 ---
+
+0.700.11
+
+AS **2003**2551; BBl **1997** IV 657
 
 Originaltext
 
-0.700.11
+Protokoll <br>über den Beitritt des Fürstentums Monaco<br>zum Übereinkommen zum Schutz der Alpen
 
-Protokoll
-über den Beitritt des Fürstentums Monaco
-zum Übereinkommen zum Schutz der Alpen
 (Beitrittsprotokoll)
+
 Abgeschlossen in Chambéry am 20. Dezember 1994
-Von der Bundesversammlung genehmigt am 16. Dezember 19981
+
+Von der Bundesversammlung genehmigt am 16. Dezember 1998[^1]
+
 Schweizerische Ratifikationsurkunde hinterlegt am 28. Januar 1999
+
 In Kraft getreten für die Schweiz am 28. April 1999
 
-(Stand am 12. August 2003)
+(Stand am 16. Juni 2004)
 
-Die Bundesrepublik Deutschland,
-die Französische Republik,
-die Italienische Republik,
-das Fürstentum Liechtenstein,
-die Republik Österreich,
-die Republik Slowenien,
-die Schweizerische Eidgenossenschaft,
-die Europäische Gemeinschaft,
-Unterzeichner des Übereinkommens vom 7. November 19912 zum Schutze der
-Alpen (Alpenkonvention),
-einerseits,
-und das Fürstentum Monaco andererseits,
-in Anbetracht der Tatsache, dass das Fürstentum Monaco der Alpenkonvention als
-Vertragspartei beizutreten wünscht,
+Die Bundesrepublik Deutschland, <br>die Französische Republik, <br>die Italienische Republik, <br>das Fürstentum Liechtenstein, <br>die Republik Österreich, <br>die Republik Slowenien, <br>die Schweizerische Eidgenossenschaft, <br>die Europäische Gemeinschaft,
+
+Unterzeichner des Übereinkommens vom 7. November 1991[^2] zum Schutze der <br>Alpen (Alpenkonvention), <br>*einerseits,*
+
+und das *Fürstentum Monaco andererseits,*
+
+in Anbetracht der Tatsache, dass das Fürstentum Monaco der Alpenkonvention als Vertragspartei beizutreten wünscht,
+
 in dem Bestreben, für den Schutz der Alpen im gesamten Alpenraum Sorge zu tragen,
+
 sind wie folgt übereingekommen:
 
-Art. 1
-Das Fürstentum Monaco wird Vertragspartei des Übereinkommens zum Schutz der
-Alpen in seiner durch das vorliegende Beitrittsprotokoll geänderten Fassung.
-Art. 2
-In der Präambel wird «das Fürstentum Monaco» im Anschluss an «das Fürstentum
-Liechtenstein» aufgeführt.
+###### Art. 1
 
-AS 2003 2551; BBl 1997 IV 657
-1
-AS 2003 2540
-2
-SR 0.700.1
+Das Fürstentum Monaco wird Vertragspartei des Übereinkommens zum Schutz der Alpen in seiner durch das vorliegende Beitrittsprotokoll geänderten Fassung.
 
-1
+###### Art. 2
 
-0.700.11
+In der Präambel wird «das Fürstentum Monaco» im Anschluss an «das Fürstentum Liechtenstein» aufgeführt.
 
-Raumplanung
+###### Art. 3
 
-Art. 3
-Die Anlage3, die das Gebiet der Alpen, Anwendungsbereich der Alpenkonvention,
-beschreibt und darstellt, wird folgendermassen abgeändert:
-a)
+Die Anlage[^3], die das Gebiet der Alpen, Anwendungsbereich der Alpenkonvention, beschreibt und darstellt, wird folgendermassen abgeändert:
 
-die Liste der Verwaltungseinheiten des Alpenraums wird wie folgt ergänzt:
-– Fürstentum Monaco.
+- a)
+  die Liste der Verwaltungseinheiten des Alpenraums wird wie folgt ergänzt:
+  - – Fürstentum Monaco.
+- b) an die Stelle der Landkarte in der Anlage der Alpenkonvention tritt die diesem Beitrittsprotokoll beigefügte Karte.
 
-b)
+###### Art. 4
 
-an die Stelle der Landkarte in der Anlage der Alpenkonvention tritt die diesem Beitrittsprotokoll beigefügte Karte.
+<sup>(1)</sup>
 
-Art. 4
-(1) Die Zustimmung, durch dieses Beitrittsprotokoll gebunden zu sein, kann ausgedrückt werden durch:
-–
+Die Zustimmung, durch dieses Beitrittsprotokoll gebunden zu sein, kann ausgedrückt werden durch:
 
-eine Unterzeichnung, die keiner Ratifikation, Annahme oder Genehmigung
-bedarf. Der Staat, der von dieser Möglichkeit Gebrauch macht, notifiziert
-dem Verwahrer zum Zeitpunkt der Unterzeichnung, dass seine Unterschrift
-als Zustimmung gilt, durch dieses Beitrittsprotokoll gebunden zu sein;
+- – eine Unterzeichnung, die keiner Ratifikation, Annahme oder Genehmigung bedarf. Der Staat, der von dieser Möglichkeit Gebrauch macht, notifiziert dem Verwahrer zum Zeitpunkt der Unterzeichnung, dass seine Unterschrift als Zustimmung gilt, durch dieses Beitrittsprotokoll gebunden zu sein;
+- – eine Unterzeichnung, die der Ratifikation, Annahme oder Genehmigung bedarf; die Ratifikations-, Annahme- oder Genehmigungsurkunden werden beim Verwahrer hinterlegt.
 
-–
+<sup>(2)</sup>
 
-eine Unterzeichnung, die der Ratifikation, Annahme oder Genehmigung bedarf; die Ratifikations-, Annahme- oder Genehmigungsurkunden werden
-beim Verwahrer hinterlegt.
+Das Beitrittsprotokoll tritt drei Monate nach dem Tage in Kraft, an dem die folgenden drei Bedingungen erfüllt sind:
 
-(2) Das Beitrittsprotokoll tritt drei Monate nach dem Tage in Kraft, an dem die folgenden drei Bedingungen erfüllt sind:
-–
+- – die Alpenkonvention ist in Kraft getreten;
+- – die Vertragsparteien der Alpenkonvention haben ihre Zustimmung ausgedrückt, durch dieses Beitrittsprotokoll gebunden zu sein;
+- – das Fürstentum Monaco hat seine Zustimmung ausgedrückt, durch dieses Beitrittsprotokoll gebunden zu sein.
 
-die Alpenkonvention ist in Kraft getreten;
+<sup>(3)</sup> Für die Unterzeichnerstaaten, die noch nicht Vertragsparteien der Alpenkonvention sind, wird die Zustimmung, durch dieses Beitrittsprotokoll gebunden zu sein, erst an dem Tage wirksam, an dem die Alpenkonvention für sie in Kraft tritt.
 
-–
+###### Art. 5
 
-die Vertragsparteien der Alpenkonvention haben ihre Zustimmung ausgedrückt, durch dieses Beitrittsprotokoll gebunden zu sein;
+Ab Unterzeichnung dieses Beitrittsprotokolls kann kein Staat seiner Zustimmung, durch die Alpenkonvention gebunden zu sein, Ausdruck verleihen, wenn er nicht zuvor oder gleichzeitig seine Zustimmung ausdrückt, durch dieses Beitrittsprotokoll gebunden zu sein.
 
-–
+###### Art. 6
 
-das Fürstentum Monaco hat seine Zustimmung ausgedrückt, durch dieses
-Beitrittsprotokoll gebunden zu sein.
-
-(3) Für die Unterzeichnerstaaten, die noch nicht Vertragsparteien der Alpenkonvention sind, wird die Zustimmung, durch dieses Beitrittsprotokoll gebunden zu sein,
-erst an dem Tage wirksam, an dem die Alpenkonvention für sie in Kraft tritt.
-Art. 5
-Ab Unterzeichnung dieses Beitrittsprotokolls kann kein Staat seiner Zustimmung,
-durch die Alpenkonvention gebunden zu sein, Ausdruck verleihen, wenn er nicht
-zuvor oder gleichzeitig seine Zustimmung ausdrückt, durch dieses Beitrittsprotokoll
-gebunden zu sein.
-
-3
-
-2
-
-Die Anlage wird in der AS nur soweit veröffentlicht, als sie das schweizerische
-Anwendungsgebiet betrifft. Die ganze Anlage kann beim Bundesamt für
-Raumentwicklung (ARE), 3003 Bern, eingesehen oder bezogen werden.
-
-Alpenkonvention - Beitrittsprotokoll
-
-0.700.11
-
-Art. 6
 Für die Kündigung dieses Beitrittsprotokolls ist die Kündigung der Alpenkonvention erforderlich.
-Art. 7
+
+###### Art. 7
+
 Der Verwahrer notifiziert allen Vertragsparteien und allen Unterzeichnerstaaten:
-–
 
-jede Unterzeichnung mit der Angabe, ob sie der Ratifikation, Annahme oder
-Genehmigung bedarf;
+- – jede Unterzeichnung mit der Angabe, ob sie der Ratifikation, Annahme oder Genehmigung bedarf;
+- – jede Hinterlegung einer Ratifikations‑, Annahme- oder Genehmigungsurkunde;
+- – jeden Zeitpunkt des Inkrafttretens gemäss Artikel 4;
+- – jede Notifikation einer Kündigung und den Zeitpunkt ihres Inkrafttretens.
 
-–
+*Zu Urkund dessen* haben die hierzu gehörig befugten Unterzeichneten dieses Beitrittsprotokoll unterschrieben.
 
-jede Hinterlegung einer Ratifikations-, Annahme- oder Genehmigungsurkunde;
-
-–
-
-jeden Zeitpunkt des Inkrafttretens gemäss Artikel 4;
-
-–
-
-jede Notifikation einer Kündigung und den Zeitpunkt ihres Inkrafttretens.
-
-Zu Urkund dessen haben die hierzu gehörig befugten Unterzeichneten dieses Beitrittsprotokoll unterschrieben.
 Geschehen zu Chambéry am 20. Dezember 1994 in deutscher, französischer, italienischer und slowenischer Sprache, wobei die vier Wortlaute gleichermassen verbindlich sind, in einer Urschrift, die im Staatsarchiv der Republik Österreich hinterlegt wird. Der Verwahrer übermittelt allen Unterzeichnerstaaten beglaubigte Abschriften.
+
 (Es folgen die Unterschriften)
 
-3
+Geltungsbereich des Protokolls am 16. Juni 2004
 
-0.700.11
+| Vertragsstaaten | Ratifikation |  | Inkrafttreten |  |
+|---|---|---|---|---|
+| Deutschland | 22. Dezember | 1998 | 22. März | 1999 |
+| Europäische Union | 14. Januar | 1998 | 22. März | 1999 |
+| Frankreich | 13. April | 1995 | 22. März | 1999 |
+| Italien | 7. Mai | 2004 | 7. August | 2004 |
+| Liechtenstein | 16. März | 1995 | 22. März | 1999 |
+| Monaco | 26. Januar | 1995 | 22. März | 1999 |
+| Österreich | 8. Juli | 1997 | 22. März | 1999 |
+| Schweiz | 28. Januar | 1999 | 28. April | 1999 |
+| Slowenien | 22. Mai | 1995 | 22. März | 1999 |
+| Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die Informationen können auf Deutsch auf der Internetseite des österreichischen Bundesministeriums für europäische und internationale Angelegenheiten: https://www.bmeia.gv.at/themen/voelkerrecht/staatsvertraege/oesterreich-als-depositaer eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 
-Raumplanung
-
-Geltungsbereich des Protokolls am 28. November 2002
-Vertragsstaaten
-
-Ratifikation
-
-Deutschland
-EG/EWG/EU
-Frankreich
-Liechtenstein
-Monaco
-Österreich
-Schweiz
-Slowenien
-
-22. Dezember
-14. Januar
-13. April
-16. März
-26. Januar
-8. Juli
-28. Januar
-22. Mai
-
-4
-
-In-Kraft-Treten
-
-1998
-1998
-1995
-1995
-1995
-1997
-1999
-1995
-
-22. März
-22. März
-22. März
-22. März
-22. März
-22. März
-28. April
-22. März
-
-1999
-1999
-1999
-1999
-1999
-1999
-1999
-1999
+[^1]: AS 2003 2540
+[^2]: SR 0.700.1
+[^3]: Die Anlage wird in der AS nur soweit veröffentlicht, als sie das schweizerische Anwendungsgebiet betrifft. Die ganze Anlage kann beim Bundesamt für Raumentwicklung (ARE), 3003 Bern, eingesehen oder bezogen werden.
