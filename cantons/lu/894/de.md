@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "894"
 title: "Heimfinanzierungsgesetz"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/180999/de"
+version: "2003-07-01"
+source: "https://www.lexfind.ch/tolv/181000/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32116"
 format: "pdf"
 ---
@@ -38,11 +38,10 @@ stationären Therapie- und Rehabilitationsangebote im Suchtbereich 2 .
 
 II. Behörden und Zuständigkeiten
 §3
-1
 
 Behörden
 
-Das Gesetz wird vollzogen durch
+1 Das Gesetz wird vollzogen durch
 
 a.
 
@@ -50,11 +49,10 @@ den Regierungsrat,
 
 b. das Gesundheits- und Sozialdepartement 3 .
 
-Die Einweisungsbefugnisse des Sicherheitsdepartementes beim Massnahmenvollzug, des
-Bildungsdepartementes im Sonderschulwesen und des Gemeinderates beim zivilrechtlichen Kindesschutz
-bleiben bestehen. 4
-2
+2 Die Einweisungsbefugnisse des Justiz- und Sicherheitsdepartementes 4 beim Massnahmenvollzug, des
 
+Bildungs- und Kulturdepartementes 4 im Sonderschulwesen und des Gemeinderates beim zivilrechtlichen
+Kindesschutz bleiben bestehen. 5
 §4
 
 Regierungsrat
@@ -65,7 +63,6 @@ a.
 schliesst mit andern Kantonen Vereinbarungen über die Heimfinanzierung und die Zusammenarbeit ab,
 
 b. anerkennt die Heime im Kanton, auf die das Gesetz Anwendung findet,
-
 c.
 
 legt die Kostgeldansätze für die Heime im Kanton fest,
@@ -74,11 +71,9 @@ d. setzt die Beiträge für die Sonderschulung fest,
 e. legt unter Berücksichtigung der Besonderheiten der Heime die Grundsätze für die anrechenbaren
 Betriebskosten und Betriebsdefizite fest,
 f.
-
-wählt die Koordinationskommission.
-
 §5
 
+wählt die Koordinationskommission.
 Gesundheits- und Sozialdepartement
 
 Das Gesundheits- und Sozialdepartement
@@ -101,20 +96,17 @@ f.
 kontrolliert die Kostengutsprachen bei Heimeinweisungen.
 
 §6
-1
 
 Koordinationskommission
 
-Die Koordinationskommission ist ein beratendes Organ des Regierungsrates.
+1 Die Koordinationskommission ist ein beratendes Organ des Regierungsrates.
 
-Sie besteht aus je einem Vertreter des Bildungs- 5 , des Sicherheits- 5 , des Gesundheits- und Sozial- und des
-Finanzdepartementes sowie aus je zwei Vertretern des Verbandes der Fürsorgebehörden und
-Bürgergemeinden, des Gemeindeammännerverbandes und der Heimleiterkonferenz des Kantons Luzern.
-2
+2 Sie besteht aus je einem Vertreter des Bildungs- und Kultur-, des Justiz- und Sicherheits-, des Gesundheits-
 
-3
+und Sozial- und des Finanzdepartementes sowie aus je zwei Vertretern des Verbandes der Fürsorgebehörden
+und Bürgergemeinden, des Gemeindeammännerverbandes und der Heimleiterkonferenz des Kantons Luzern.
 
-Sie nimmt insbesondere Stellung zu
+3 Sie nimmt insbesondere Stellung zu
 
 a.
 
@@ -123,11 +115,9 @@ Entwürfen von Vollzugsverordnungen,
 b. Anträgen für die Anerkennung von Heimen,
 c.
 
-4
-
 finanziellen Belangen von grundsätzlicher Bedeutung.
 
-Sie ist administrativ dem Gesundheits- und Sozialdepartement unterstellt.
+4 Sie ist administrativ dem Gesundheits- und Sozialdepartement unterstellt.
 
 III. Anerkennung
 §7
@@ -135,6 +125,7 @@ III. Anerkennung
 Voraussetzungen
 
 Die Anerkennung eines Heimes setzt voraus, dass
+
 a.
 
 die Aufsicht gemäss den Vorschriften des Bundes und des Kantons sichergestellt ist,
@@ -172,11 +163,10 @@ c.
 Betriebsdefizite.
 
 § 10
-1
 
 Kostgeld
 
-Das Kostgeld ist in der Reihenfolge zu tragen:
+1 Das Kostgeld ist in der Reihenfolge zu tragen:
 
 a.
 
@@ -189,27 +179,25 @@ von den unterstützungspflichtigen Verwandten (Art. 328 ZGB 6 ),
 
 d. vom unterstützungspflichtigen Gemeinwesen.
 
-Sofern eine Behörde eine Heimeinweisung anordnet, sichert sie dem Heim die Bezahlung des Kostgeldes zu
-und erlässt eine Unterstützungsanzeige an das für die Unterstützung zuständige Gemeinwesen mit Kopie an
-das Gesundheits- und Sozialdepartement.
-2
+2 Sofern eine Behörde eine Heimeinweisung anordnet, sichert sie dem Heim die Bezahlung des Kostgeldes
 
-Die einweisende Behörde bezahlt dem Heim das Kostgeld, sofern es nicht von den Kostenpflichtigen
+zu und erlässt eine Unterstützungsanzeige an das für die Unterstützung zuständige Gemeinwesen mit Kopie
+an das Gesundheits- und Sozialdepartement.
+
+3 Die einweisende Behörde bezahlt dem Heim das Kostgeld, sofern es nicht von den Kostenpflichtigen
+
 gemäss Abs. 1a bis c oder Dritten direkt bezahlt wird.
-3
 
-Das für die Unterstützung zuständige Gemeinwesen erstattet der einweisenden Behörde das bezahlte
+4 Das für die Unterstützung zuständige Gemeinwesen erstattet der einweisenden Behörde das bezahlte
+
 Kostgeld und macht den Kostgeldanspruch gegenüber den Kostenpflichtigen gemäss Abs. 1 unter
 Berücksichtigung ihrer wirtschaftlichen Leistungsfähigkeit geltend.
-4
 
 § 11
 
 Kosten der Sonderschulung
 
-1
-
-Als Kosten der Sonderschulung gelten die Kosten für
+1 Als Kosten der Sonderschulung gelten die Kosten für
 
 a.
 
@@ -220,37 +208,33 @@ c.
 
 Massnahmen pädagogisch-therapeutischer Art gemäss Art. 19 Abs. 2c Invalidenversicherungsgesetz 7 .
 
-Diese Kosten werden für alle anerkannten Heime mit interner Sonderschule gesamthaft ermittelt und je zur
+2 Diese Kosten werden für alle anerkannten Heime mit interner Sonderschule gesamthaft ermittelt und je zur
+
 Hälfte vom Kanton und von den Einwohnergemeinden, in welchen die Schüler ihren Wohnsitz haben,
 getragen.
-2
-
 § 12
 
 Defizitbeiträge
 
-Kanton und Bürgergemeinden tragen die Betriebsdefizite der Heime, wobei der Kanton und die Gesamtheit
+1 Kanton und Bürgergemeinden tragen die Betriebsdefizite der Heime, wobei der Kanton und die Gesamtheit
+
 der Bürgergemeinden je die Hälfte übernehmen. Wo keine Bürgergemeinde besteht, ist die
 Einwohnergemeinde kostenpflichtig.
-1
 
-Der Defizitanteil der Gemeinden ist auf die einzelnen Gemeinden wie folgt aufzuteilen: 1/3 nach der
-Einwohnerzahl und 2/3 nach der Einwohnerzahl geteilt durch die Summe der Steuerfüsse von Einwohner- und
-Bürgergemeinde.
-2
+2 Der Defizitanteil der Gemeinden ist auf die einzelnen Gemeinden wie folgt aufzuteilen: 1/3 nach der
+
+Einwohnerzahl und 2/3 nach der Einwohnerzahl geteilt durch die Summe der Steuerfüsse von Einwohnerund Bürgergemeinde.
 
 V. Verfahrensrecht
 § 13
 
 Rechtsmittel
 
-Entscheide des Gesundheits- und Sozialdepartementes können gemäss den Bestimmungen des Gesetzes
+1 Entscheide des Gesundheits- und Sozialdepartementes können gemäss den Bestimmungen des Gesetzes
+
 über die Verwaltungsrechtspflege 8 angefochten werden.
-1
 
-2
-
-Die Verwaltungsgerichtsbeschwerde ist ausgeschlossen.
+2 Die Verwaltungsgerichtsbeschwerde ist ausgeschlossen.
 
 VI. Schlussbestimmungen
 § 14
@@ -270,9 +254,9 @@ Der Staatsschreiber: Franz Schwegler
 2 Eingefügt durch Gesetz über den Finanzausgleich vom 5. März 2002, in Kraft seit dem 1. Januar 2003 (G 2002 257).
 3 Gemäss Änderung des Organisationsgesetzes vom 5. Juni 2000, in Kraft seit dem 1. Januar 2001 (G 2000 273), wurde in den §§ 3, 5, 6,
 10 und 13 die Bezeichnung «Fürsorgedepartement» durch «Gesundheits- und Sozialdepartement» ersetzt.
-4 Fassung gemäss Änderung des Organisationsgesetzes vom 5. Juni 2000, in Kraft seit dem 1. Januar 2001 (G 2000 273).
-5 Gemäss Änderung des Organisationsgesetzes vom 5. Juni 2000, in Kraft seit dem 1. Januar 2001 (G 2000 273), wurden die
-Bezeichnungen «Erziehungsdepartement» bzw. «Justizdepartement» durch «Bildungsdepartement» bzw. «Sicherheitsdepartement» ersetzt.
+4 Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurden in den §§ 3 und 6
+die Bezeichnungen «Sicherheitsdepartement» bzw. «Bildungsdepartement» durch «Justiz- und Sicherheitsdepartement» bzw. «Bildungsund Kulturdepartement» ersetzt.
+5 Fassung gemäss Änderung des Organisationsgesetzes vom 5. Juni 2000, in Kraft seit dem 1. Januar 2001 (G 2000 273).
 6 SR 210
 7 SR 831.20
 8 SRL Nr. 40
