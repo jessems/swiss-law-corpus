@@ -5,16 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/3445_3445_3445"
 title: "Verordnung des EDI vom 26. Juni 1995 über die hygienischen und mikrobiologischen Anforderungen an Lebensmittel, Gebrauchsgegenstände, Räume, Einrichtungen und Personal (Hygieneverordnung, HyV)"
 short: "HyV"
 lang: "de"
-version: "2000-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3445_3445_3445/20000701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3445_3445_3445-20000701-de-pdf-a.pdf"
+version: "2002-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3445_3445_3445/20020501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3445_3445_3445-20020501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 817.051
-Verordnung
-über die hygienischen und mikrobiologischen Anforderungen an Lebensmittel, Gebrauchsgegenstände, Räume, Einrichtungen und Personal1
+Verordnung des EDI
+über die hygienischen und mikrobiologischen
+Anforderungen an Lebensmittel, Gebrauchsgegenstände,
+Räume, Einrichtungen und Personal1
 (Hygieneverordnung, HyV)
-vom 26. Juni 1995 (Stand am 11. Juli 2000)
+vom 26. Juni 1995 (Stand am 7. Mai 2002)
 
 Das Eidgenössische Departement des Innern,
 gestützt auf die Artikel 10 Absatz 2 und 17 Absatz 4 der Lebensmittelverordnung
@@ -41,13 +43,17 @@ Art. 2
 Produktegruppen
 
 Für die hygienische und mikrobiologische Beurteilung werden folgende Produktegruppen unterschieden:4
-a. ...5
+a.
+
+...5
+
 b.6 genussfertige Produkte:
 1. Lebensmittel die naturbelassen genussfertig sind,
 
 AS 1995 3445
 1
-Fassung gemäss Ziff. I der V des EDI vom 30. Jan. 1998 (AS 1998 321).
+Fassung gemäss Ziff. I der V des EDI vom 27. März 2002, in Kraft seit 1. Mai 2002 (AS
+2002 839).
 2
 SR 817.02
 3
@@ -65,17 +71,11 @@ Fassung gemäss Ziff. I der V des EDI vom 30. Jan. 1998 (AS 1998 321).
 
 Lebensmittelpolizei und Gebrauchsgegenstände
 
-2.
-
-Lebensmittel, die durch Reinigen, Waschen, Schälen, Lufttrocknen,
-Zerkleinern, Ansäuern, kalte Keimreduktion oder chemische Konservierung ohne eine Hitzebehandlung genussfertig gemacht worden sind,
-Lebensmittel, die durch Technologieschritte wie Gärung, Reifung, Teilerhitzung, Bestrahlung usw. genussfertig gemacht worden sind,
-Lebensmittel, die durch eine Hitzebehandlung (Art. 13 LMV) oder
-Behandlungen wie Kochen, Braten, Backen, Frittieren, in kochend heisser Flüssigkeit Lösen usw. genussfertig gemacht worden sind;
-
-3.
-4.
-
+2.7 Lebensmittel, die durch Reinigen, Waschen, Schälen, Lufttrocknen,
+Zerkleinern, Ansäuern, Gärung, Reifung oder weitere biologische, chemische oder physikalische Technologieschritte, jedoch ohne abschliessende Hitzebehandlung genussfertig gemacht worden sind;
+3.8 Lebensmittel, die durch eine Wärmebehandlung (Art. 13 LMV) oder
+Behandlung wie Kochen, Braten, Backen, Frittieren, In-kochendheisser-Flüssigkeit-Lösen usw. genussfertig gemacht worden sind;
+4. ... 9
 c.
 
 nicht genussfertige Produkte:
@@ -90,41 +90,46 @@ Art. 3
 
 Grenzwerte und Toleranzwerte für Mikroorganismen
 
-1 Die Grenzwerte in Anhang 1 bezeichnen die Menge von Mikroorganismen, bei de-
+1 Die Grenzwerte in Anhang 1 bezeichnen die Mengen von Mikroorganismen, bei
 
-ren Überschreitung ein Produkt gesundheitsgefährdend, verdorben oder unbrauchbar
-ist.
+deren Überschreitung ein Produkt als gesundheitsgefährdend gilt.10
 2 Die Toleranzwerte in Anhang 2 bezeichnen die Mengen von Mikroorganismen, die
 
 erfahrungsgemäss nicht überschritten werden, wenn die Rohmaterialien sorgfältig
 ausgewählt werden, die gute Herstellungspraxis eingehalten und das Produkt sachgerecht aufbewahrt wird. Wird ein Toleranzwert überschritten, so gilt die Ware als
 im Werte vermindert.
-3 ...7
+3 ...11
 
 Art. 4
 
 Untersuchungsmethoden
 
-Die amtliche Prüfung der Proben wird nach den Methoden von Kapitel 56 „Mikrobiologie„ (Ausgabe 2000) des Schweizerischen Lebensmittelbuches8 durchgeführt
-(Referenzmethoden).9 Andere Untersuchungsmethoden sind zulässig, wenn sie
-nachweislich zu gleichen Beurteilungen führen wie die Referenzmethoden.10
+Die amtliche Prüfung der Proben wird nach den Methoden von Kapitel 56 «Mikrobiologie» des Schweizerischen Lebensmittelbuches12 durchgeführt (Referenzmethoden).13 Andere Untersuchungsmethoden sind zulässig, wenn sie nachweislich
+zu gleichen Beurteilungen führen wie die Referenzmethoden.14
 
-2. Abschnitt: Hygiene-Anforderungen beim Umgang mit Lebensmitteln
-Art. 5
-
-Räume und Installationen
-
-Die der Herstellung, Verarbeitung, Lagerung oder Abgabe von Lebensmitteln dienenden Räume und Installationen sowie die für den Transport von Lebensmitteln
 7
 8
 9
 10
+11
+12
+13
+14
 
 2
 
+Fassung gemäss Ziff. I der V des EDI vom 27. März 2002, in Kraft seit 1. Mai 2002 (AS
+2002 839).
+Fassung gemäss Ziff. I der V des EDI vom 27. März 2002, in Kraft seit 1. Mai 2002 (AS
+2002 839).
+Aufgehoben durch Ziff. I der V des EDI vom 27. März 2002 (AS 2002 839).
+Fassung gemäss Ziff. I der V des EDI vom 27. März 2002, in Kraft seit 1. Mai 2002 (AS
+2002 839).
 Aufgehoben durch Ziff. I der V des EDI vom 31. Jan. 2000 (AS 2000 368).
-In der AS nicht veröffentlicht; zu beziehen bei der EDMZ, 3003 Bern.
-Fassung gemäss Ziff. I der V des EDI vom 22. Juni 2000 (AS 2000 1764).
+In der AS nicht veröffentlicht; zu beziehen beim BBL, Vertrieb Publikationen,
+3003 Bern.
+Fassung gemäss Ziff. I der V des EDI vom 27. März 2002, in Kraft seit 1. Mai 2002 (AS
+2002 839).
 Fassung des Satzes gemäss Ziff. I der V des EDI vom 31. Jan. 2000, in Kraft seit 1. März
 2000 (AS 2000 368).
 
@@ -132,16 +137,21 @@ Hygieneverordnung
 
 817.051
 
+2. Abschnitt: Hygiene-Anforderungen beim Umgang mit Lebensmitteln
+Art. 5
+
+Räume und Installationen
+
+Die der Herstellung, Verarbeitung, Lagerung oder Abgabe von Lebensmitteln dienenden Räume und Installationen sowie die für den Transport von Lebensmitteln
 verwendeten Fahrzeuge müssen sauber und instand gehalten sein. Sie müssen so
 konzipiert und gebaut sein, dass:
-a.11 eine angemessene Reinigung und, wenn nötig, eine Desinfektion möglich
+a.15 eine angemessene Reinigung und, wenn nötig, eine Desinfektion möglich
 ist;
-b.12 geeignete, kontrollierbare Temperaturbedingungen herrschen;
+b.16 geeignete, kontrollierbare Temperaturbedingungen herrschen;
 c.
 
 eine hinreichende natürliche oder mechanische Belüftung vorhanden ist,
-wobei bei mechanischer Belüftung keine Luftströmungen aus einem
-kontaminierten in einen reinen Bereich auftreten dürfen;
+wobei bei mechanischer Belüftung keine Luftströmungen aus einem kontaminierten in einen reinen Bereich auftreten dürfen;
 
 d.
 
@@ -180,23 +190,16 @@ Art. 6
 Mobile Lebensmittelauslagen
 
 Für Marktstände und ähnliche mobile Lebensmittelauslagen gelten folgende Anforderungen:
-a.13 Sie müssen über geeignete Bedienungswerkzeuge sowie nötigenfalls über
+a.17 Sie müssen über geeignete Bedienungswerkzeuge sowie nötigenfalls über
 eine Waschgelegenheit und eine Vorrichtung für die Aufnahme von Abfällen verfügen.
-
-11
-12
-13
-
 b.
+
+15
+16
+17
 
 Die Arbeits- und Verkaufstische müssen:
 1. aus glattem, gut zu reinigendem Material bestehen,
-2. geeignete Schutzvorrichtungen aufweisen, um die Waren vor dem
-Publikum, vor Tieren und vor Umwelteinflüssen zu schützen.
-
-c.
-
-Zur Vorratshaltung leichtverderblicher oder einer Kühlvorschrift unterstellter Lebensmittel muss ein Kühlgerät vorhanden sein.
 
 Fassung gemäss Ziff. I der V des EDI vom 31. Jan. 2000, in Kraft seit 1. März 2000 (AS
 2000 368).
@@ -207,15 +210,23 @@ Fassung gemäss Ziff. I der V des EDI vom 30. Jan. 1998 (AS 1998 321).
 
 817.051
 
-Art. 714
-
 Lebensmittelpolizei und Gebrauchsgegenstände
+
+2.
+
+geeignete Schutzvorrichtungen aufweisen, um die Waren vor dem Publikum, vor Tieren und vor Umwelteinflüssen zu schützen.
+
+c.
+
+Zur Vorratshaltung leichtverderblicher oder einer Kühlvorschrift unterstellter Lebensmittel muss ein Kühlgerät vorhanden sein.
+
+Art. 718
 
 Kühlhaltung
 
 Die Kühlhaltung von Lebensmitteln muss mit geeigneten Temperaturmessgeräten
 sowie Kühl- und Tiefkühleinrichtungen jederzeit gesichert und im Rahmen der
-Selbstkontrolle (Art. 23 des Lebensmittelgesetzes15) kontrolliert werden.
+Selbstkontrolle (Art. 23 des Lebensmittelgesetzes19) kontrolliert werden.
 Art. 8
 
 Halten und Mitführen von Tieren
@@ -240,9 +251,8 @@ oder die Lebensmittelkontaminationen verursachen können, müssen gut zugänglic
 sein und eine wirksame Reinigung und Desinfektion zulassen. Sie müssen:
 a.
 
-wenn möglich aus korrosionsfreiem Material bestehen und so gebaut,
-beschaffen und instand gehalten sein, dass sie vollkommen reingehalten
-werden können und Lebensmittelkontaminationen (mikrobielle und chemische) vermieden werden;
+wenn möglich aus korrosionsfreiem Material bestehen und so gebaut, beschaffen und instand gehalten sein, dass sie vollkommen reingehalten werden können und Lebensmittelkontaminationen (mikrobielle und chemische)
+vermieden werden;
 
 b.
 
@@ -264,10 +274,9 @@ kommt, muss die für Trinkwasser geltenden Anforderungen erfüllen.
 
 deren Zwecken verwendet wird, die in keinem Zusammenhang mit Lebensmitteln
 stehen, ist gesondert zu- und abzuleiten. Die separaten Leitungssysteme müssen
-leicht identifizierbar sein, und es darf weder eine Verbindung zur Trinkwasserleitung noch die Möglichkeit des Rückflusses in diese bestehen.
 
-14
-15
+18
+19
 
 4
 
@@ -277,6 +286,8 @@ SR 817.0
 Hygieneverordnung
 
 817.051
+
+leicht identifizierbar sein, und es darf weder eine Verbindung zur Trinkwasserleitung noch die Möglichkeit des Rückflusses in diese bestehen.
 
 3. Abschnitt:
 Lebensmittelsicherheit, Rohstoff- und Produktehygiene
@@ -340,18 +351,18 @@ wahren, welche die Vermehrung gesundheitsgefährdender oder verderbniserregender
 
 trennt aufzubewahren. Bei der Verarbeitung und Zubereitung (waschen, rüsten,
 usw.) sind zur Abgrenzung geeignete Vorkehrungen zu treffen.
-3 Rohstoffe, die mikrobielle Verderbnis zeigen oder mikrobielle Toxine enthalten,
-
-dürfen nicht mehr zu Lebensmitteln verarbeitet werden. Sie müssen als ungeniessbar
-bezeichnet und in separaten und gesicherten Behältnissen entsorgt werden.
 
 5
 
 817.051
 
-Art. 1316
-
 Lebensmittelpolizei und Gebrauchsgegenstände
+
+3 Rohstoffe, die mikrobielle Verderbnis zeigen oder mikrobielle Toxine enthalten,
+
+dürfen nicht mehr zu Lebensmitteln verarbeitet werden. Sie müssen als ungeniessbar
+bezeichnet und in separaten und gesicherten Behältnissen entsorgt werden.
+Art. 1320
 
 Konserven
 
@@ -375,10 +386,9 @@ bei Beuteln Blähungen oder durchlässige Stellen (Lecke) festgestellt werden;
 
 e.
 
-die Produkte eine atypische Sensorik aufweisen (z.B. bezüglich Geruch,
-Geschmack oder Farbe).
+die Produkte eine atypische Sensorik aufweisen (z.B. bezüglich Geruch, Geschmack oder Farbe).
 
-Art. 1417
+Art. 1421
 
 Lebensmitteltemperaturen
 
@@ -402,7 +412,7 @@ Art. 15
 Lagerung und Transport
 
 Lebensmittel müssen so gelagert und transportiert werden, dass Kontaminationen
-soweit als möglich vermieden werden.18 In Behältnissen, welche auch für andere
+soweit als möglich vermieden werden.22 In Behältnissen, welche auch für andere
 Waren verwendet werden, dürfen sie nur dann transportiert oder gelagert werden,
 wenn jede Verunreinigung oder nachteilige Beeinflussung des Lebensmittels ausgeschlossen ist.
 Art. 16
@@ -411,11 +421,9 @@ Auslage und Verkauf
 
 Unverpackte Lebensmittel, die an Verkaufstellen oder in Verpflegungsstätten offen
 zur Selbstbedienung angeboten werden oder die den Konsumentinnen oder Konsumenten sonst zugänglich sind, dürfen dadurch nicht nachteilig beeinflusst werden.
-Zur Selbstbedienung müssen geeignete Bedienungswerkzeuge und Verpackungsmaterialien vorhanden sein. Selbstbedienungsstellen dieser Art müssen durch das Verkaufspersonal überwacht werden.
-
-16
-17
-18
+Zur Selbstbedienung müssen geeignete Bedienungswerkzeuge und Verpackungsma20
+21
+22
 
 6
 
@@ -425,9 +433,10 @@ Fassung gemäss Ziff. I der V des EDI vom 30. Jan. 1998 (AS 1998 321).
 
 Hygieneverordnung
 
-Art. 17
-
 817.051
+
+terialien vorhanden sein. Selbstbedienungsstellen dieser Art müssen durch das Verkaufspersonal überwacht werden.
+Art. 17
 
 Entsorgung von Abfällen
 
@@ -474,9 +483,9 @@ Art. 20
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 1. Juli 198719 über die hygienisch-mikrobiologischen Anforderungen an Lebensmittel, Gebrauchs- und Verbrauchsgegenstände wird aufgehoben.
+Die Verordnung vom 1. Juli 198723 über die hygienisch-mikrobiologischen Anforderungen an Lebensmittel, Gebrauchs- und Verbrauchsgegenstände wird aufgehoben.
 
-19
+23
 
 [AS 1987 903, 1988 386]
 
@@ -504,19 +513,19 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 1995 in Kraft.
 
-Schlussbestimmungen der Änderung vom 30. Januar 199820
+Schlussbestimmungen der Änderung vom 30. Januar 199824
 1
 
 Lebensmittel dürfen noch bis zum 31. Dezember 1999 nach bisherigem Recht
-(Fassung vom 26. Juni 199521) hergestellt, importiert und an Konsumentinnen und
+(Fassung vom 26. Juni 199525) hergestellt, importiert und an Konsumentinnen und
 Konsumenten abgegeben werden.
 2
 
 In Abweichung von Absatz 1 müssen die in den Anhängen 1 und 2 zu dieser Verordnung aufgeführten neuen Grenz- und Toleranzwerte unmittelbar ab Inkrafttreten
 eingehalten werden.
 
-20
-21
+24
+25
 
 8
 
@@ -527,7 +536,7 @@ AS 1995 3445
 
 Hygieneverordnung
 
-Anhang 122
+Anhang 126
 (Art. 3 Abs. 1)
 
 Grenzwerte für Mikroorganismen
@@ -536,25 +545,30 @@ Legende:
 nn
 KBE
 aw-Wert
-<
+≤
 
 Methoden:
 
-Kapitel 56 «Mikrobiologie» des Schweizerischen Lebensmittelbuches23
-
-Mikroorganismen
+Kapitel 56
+«Mikrobiologie» des Schweizerischen Lebensmittelbuches27
 
 = nicht nachweisbar
 = koloniebildende Einheit
 = Wasseraktivitätswert
 = kleiner gleich
 
+Mikroorganismen
+
 Produktegruppen/Produkt
 
-Grenzwert KBE
-
-Erreger von Infektionskrankheiten, Toxi-Infektionen oder Intoxikationen
 Bacillus cereus
+
+– nicht genussfertige Lebensmittel
+– genussfertige Lebensmittel, ausgenommen
+Gewürze
+– nicht genussfertige und genussfertige
+Säuglingsanfangsnahrung und Folgenahrung
+– genussfertige Lebensmittel
 
 Thermotolerante
 Campylobacter spp.
@@ -565,38 +579,35 @@ Listeria monocytogenes
 Pseudomonas aeruginosa
 Salmonella spp.
 
-Koagulasepositive Staphylokokken
+Koagulasepositive
+Staphylokokken
 
-22
-23
+26
+27
 
-– nicht genussfertige Lebensmittel
-– genussfertige Lebensmittel, ausgenommen
-Gewürze
-– nicht genussfertige und genussfertige
-Säuglingsanfangsnahrung und Folgenahrung
-– genussfertige Lebensmittel
 – nicht genussfertige Lebensmittel
 – genussfertige Lebensmittel
 – nicht genussfertige und genussfertige
 Säuglingsanfangsnahrung und Folgenahrung
 – genussfertige Lebensmittel
 – Fleischerzeugnisse mit einem aw-Wert
-< 0.92
+≤ 0.92
 – Gefrierprodukte, die gefroren konsumiert
 werden
 – kaltgeräucherte Fische
 – Kosmetika für Babys und die Anwendung
 in Augennähe
 – Trinkwasser
-– nicht genussfertige und genussfertige Säuglingsanfangsnahrung und Folgenahrung
+– nicht genussfertige und genussfertige
+Säuglingsanfangsnahrung und Folgenahrung
 – genussfertige Lebensmittel
-– Gewürze
 – nicht genussfertige Lebensmittel
 – genussfertige Lebensmittel
 – nicht genussfertige Säuglingsanfangsnahrung und Folgenahrung
 – genussfertige Säuglingsanfangsnahrung
 und Folgenahrung
+
+Grenzwert KBE
 
 105 pro g
 104 pro g
@@ -613,15 +624,15 @@ nn pro 25 g
 nn pro 5 l
 nn pro 50 g
 nn pro 25 g
-nn pro 25 g
 105 pro g
 104 pro g
 103 pro g
 102 pro g
 
-Fassung gemäss Ziff. II der V des EDI vom 31. Jan. 2000, in Kraft seit 1. März 2000 (AS
-2000 368).
-In der AS nicht veröffentlicht; zu beziehen bei der EDMZ, 3003 Bern.
+Fassung gemäss Ziff. II der V des EDI vom 27. März 2002, in Kraft seit 1. Mai 2002 (AS
+2002 839).
+In der AS nicht veröffentlicht; zu beziehen beim BBL, Vertrieb Publikationen,
+3003 Bern.
 
 9
 
@@ -629,109 +640,89 @@ In der AS nicht veröffentlicht; zu beziehen bei der EDMZ, 3003 Bern.
 
 Lebensmittelpolizei und Gebrauchsgegenstände
 
-Anhang 224
+Anhang 228
 (Art. 3 Abs. 2)
 
 A. Toleranzwerte für Produkte
 Legende:
+
+KBE
+
 Methoden:
 
-nn
-= nicht nachweisbar
-KBE = koloniebildende Einheit
-Kapitel 56 «Mikrobiologie» des Schweizerischen
-Lebensmittelbuches25
+Kapitel 56
+«Mikrobiologie» des Schweizerischen Lebensmittelbuches29
+
+= koloniebildende Einheit
 
 Produkt
 
 Untersuchungskriterien
 
+Toleranzwerte KBE
+
 1
-
-Vorzugsmilch
-
-2
 
 Pasteurisierte Milch
 
-3
+2
 
 Buttermilch, Molke,
 Milch-, Molke-,
 Buttermilchgetränke
 
 Aerobe, mesophile Keime
-20 000/g
 Enterobacteriaceae
-100/g
-Koagulasepositive Staphylokokken
-100/g
 Aerobe, mesophile Keime
-100 000/g
 Enterobacteriaceae
+
+100 000/g
 10/g
-Aerobe, mesophile Keime
 100 000/g
-Enterobacteriaceae
 10/g
 
-4
+3
 
-Sauermilch, Joghurt, Enterobacteriaceae
-10/g
-stichfest, gerührt, flüs- Hefen
-1 000/g
-sig, mit oder ohne
+Sauermilch, Joghurt,
+stichfest, gerührt,
+flüssig, mit oder ohne
 Zutaten
 Kefir
-Enterobacteriaceae
-10/g
 Milchpulver
-Aerobe, mesophile Keime
-50 000/g
-Enterobacteriaceae
-10/g
-Rahm
-– flüssig (pasteuriAerobe, mesophile Keime
-100 000/g
-siert oder aus Vor- Enterobacteriaceae
-10/g
-zugsmilch)
-– geschlagen (pasteu- Aerobe, mesophile Keime
-1 Mio./g
-risiert oder aus
-Escherichia coli
-10/g
-Vorzugsmilch)
-Koagulasepositive Staphylokokken
-100/g
-– geschlagen (hoch- Aerobe, mesophile Keime
-100 000/g
-pasteurisiert, UHT- Enterobacteriaceae
-10/g
-erhitzt)
-Käse
-Extrahart- und Hart- Escherichia coli
-10/g
-käse sowie Reibkäse Koagulasepositive Staphylokokken
-100/g
-oder Fonduemischungen aus Hartkäse
 
+4
 5
 6
+61
+62
+63
 7
 71
-72
-73
-8
-81
 
-24
-25
+28
+29
 
 10
 
-Toleranzwerte KBE
+Rahm
+– flüssig,
+pasteurisiert
+– geschlagen,
+pasteurisiert
+
+Enterobacteriaceae
+Hefen
+
+10/g
+1 000/g
+
+Enterobacteriaceae
+Aerobe, mesophile Keime
+Enterobacteriaceae
+
+10/g
+50 000/g
+10/g
 
 Bemerkungen
 
@@ -741,14 +732,45 @@ der Wert für
 aerobe, mesophile Keime
 nicht angewendet werden.
 
+Aerobe, mesophile Keime
+100 000/g
+Enterobacteriaceae
+10/g
+Aerobe, mesophile Keime
+1 Mio./g
+Escherichia coli
+10/g
+Koagulasepositive Staphylokokken
+100/g
+Aerobe, mesophile Keime
+100 000/g
+Enterobacteriaceae
+10/g
+
+– geschlagen,
+UHT-erhitzt
+Käse
+Extrahart- und
+Escherichia coli
+Hartkäse,
+Koagulasepositive Staphylokokken
+sowie geriebener Käse
+und Käsemischungen
+aus Hartkäse
+
+10/g
+100/g
+
 Reibkäse
 und Fonduemischungen:
 Siehe auch
-Art. 78 LMV.
+Artikel 57
+LMV.
 
-Fassung gemäss Ziff. II der V des EDI vom 31. Jan. 2000, in Kraft seit 1. März 2000 (AS
-2000 368).
-In der AS nicht veröffentlicht; zu beziehen bei der EDMZ, 3003 Bern.
+Fassung gemäss Ziff. II der V des EDI vom 27. März 2002, in Kraft seit 1. Mai 2002 (AS
+2002 839).
+In der AS nicht veröffentlicht; zu beziehen beim BBL, Vertrieb Publikationen,
+3003 Bern.
 
 817.051
 
@@ -758,26 +780,31 @@ Produkt
 
 Untersuchungskriterien
 
-82
+72
 
-Halbhartkäse (oder
-Fonduemischungen
-mit HalbhartkäseZutaten)
-
+Halbhartkäse,
 Escherichia coli
-Koagulasepositive Staphylokokken
+sowie geriebener Käse Koagulasepositive Staphylokokken
+und Käsemischungen
+mit Halbhartkäsezutaten
 
-83
+73
 
 Weichkäse, inkl. essbarem Rindenanteil
 Frischkäse
 
-84
-85
+74
+75
+8
+81
+
+82
 9
 91
 
 92
+
+93
 
 Toleranzwerte KBE
 
@@ -805,63 +832,59 @@ Escherichia coli
 Hefen
 50 000/g
 
-– Butter aus unpas- Aerobe, mesophile Keime
-teurisiertem Rahm Escherichia coli
-Koagulasepositive Staphylokokken
-10 Fleischerzeugnisse
-101 – Zerkleinertes oder Escherichia coli
-gehacktes Fleisch
-für Tatar oder ähnliche, genussfertige
-
 Bemerkungen
 
 Reibkäse
 und Fonduemischungen:
 Siehe auch
-Art. 78 LMV.
+Artikel 57
+LMV.
 
-Auf Sauerrahmbutter kann der
-Wert für aerobe,
-mesophile Keime nicht angewendet werden.
+Auf gesäuerte
+Butter nach
+Artikel 65
+Absatz 2 Buchstabe b LMV
+kann der Wert
+für aerobe,
+mesophile
+Keime nicht
+angewendet
+werden.
 
+– Butter aus
+Aerobe, mesophile Keime
 1 Mio./g
+unpasteurisiertem Escherichia coli
 10/g
+Rahm
+Koagulasepositive Staphylokokken
 100/g
-1 000/g
-
 Fleischerzeugnisse
-102 – Rohwurstwaren und Enterobacteriaceae
+– Rohes, zerkleinertes Escherichia coli
 100/g
-ausgereifte
+oder gehacktes
+Fleisch für Tatar
+oder ähnliche
+Zubereitungen,
+welche roh gegessen
+werden
+– Fleischerzeugnisse Enterobacteriaceae
+100/g
+zum Rohessen,
 Clostridium perfringens
 100/g
-Rohpökelwaren
+ausgereift
 Koagulasepositive Staphylokokken 1 000/g
-103 – Rohwurstwaren
-Enterobacteriaceae
+(Rohpökelwaren
+und Rohwurstwaren
+ausgereift)
+– Fleischerzeugnisse Enterobacteriaceae
 10 000/g
-mit abgebrochener Clostridium perfringens
-100/g
-Reifung sowie
-Koagulasepositive Staphylokokken 1 000/g
-streichfähige Rohwürste
-104 – Kochpökelwaren, Aerobe, mesophile Keime
-100 000/g
-Koch- und BrühEnterobacteriaceae
-100/g
-wurstwaren in
-ganzen Stücken
-zusätzlich für
+zum Rohessen,
 Clostridium perfringens
 100/g
-Produkte ohne
-Pökelstoff
-105 – Kochpökelwaren, Aerobe, mesophile Keime
-1 Mio./g
-Koch- und BrühEnterobacteriaceae
-1 000/g
-wurstwaren
-aufgeschnitten
+mit abgebrochener Koagulasepositive Staphylokokken 1 000/g
+Reifung (Rohwurstwaren mit abgebrochener Reifung)
 
 11
 
@@ -875,80 +898,93 @@ Untersuchungskriterien
 
 Toleranzwerte KBE
 
-zusätzlich für
+– Fleischerzeugnisse Aerobe, mesophile Keime
+100 000/g
+gekocht, in ganzen Enterobacteriaceae
+100/g
+Stücken
+zusätzlich
 Clostridium perfringens
 100/g
-Produkte ohne
-Pökelstoff
-106 – In der Packung
+für Produkte
+ohne Pökelstoff
+95 – Fleischerzeugnisse Aerobe, mesophile Keime
+1 Mio./g
+gekocht,
+Enterobacteriaceae
+1 000/g
+aufgeschnitten
+zusätzlich
+Clostridium perfringens
+100/g
+für Produkte
+ohne Pökelstoff
+96 – In der Packung
 Aerobe, mesophile Keime
 10 000/g
 pasteurisierte
 Enterobacteriaceae
 10/g
 Produkte
-zusätzlich für
+zusätzlich
 Clostridium perfringens
 10/g
-Produkte ohne
-Pökelstoff
-107 – Geräucherte Fische Aerobe, mesophile Keime
+für Produkte
+ohne Pökelstoff
+97 – Geräucherte Fische Aerobe, mesophile Keime
 1 Mio./g
 Enterobacteriaceae
 1 000/g
 Koagulasepositive Staphylokokken 1 000/g
-108 – Gekochte, geschälte Aerobe, mesophile Keime
+98 – Fisch-, KrebsAerobe, mesophile Keime
 100 000/g
-Crevetten
-Enterobacteriaceae
+und WeichtierEnterobacteriaceae
 100/g
-Koagulasepositive Staphylokokken 1 000/g
-11 Suppen
-111 – nicht genussfertige Escherichia coli
-100/g
-Koagulasepositive Staphylokokken 1 000/g
-112 – genussfertige
+erzeugnisse gekocht Koagulasepositive Staphylokokken 1 000/g
+10 Suppen
+101 – genussfertige
 Aerobe, mesophile Keime
 100 000/g
 Escherichia coli
 10/g
 Koagulasepositive Staphylokokken
 100/g
-12 Teigwaren, ungekocht
-121 – trocken
+11 Teigwaren, ungekocht
+111 – trocken
 Aerobe, mesophile Keime
 100 000/g
 Enterobacteriaceae
 1 000/g
 Koagulasepositive Staphylokokken 10 000/g
-122 – nass
+112 – nass
 Aerobe, mesophile Keime
 1 Mio./g
 Enterobacteriaceae
 10 000/g
 Koagulasepositive Staphylokokken 1 000/g
-123 – nass mit Füllung
-Wie 122 aber zusätzlich:
-Clostridium perfringens
+113 – nass mit Füllung
+Wie 112 aber zusätzlich:
+Fleischfüllung Clostridium
 100/g
-Bacillus cereus
+perfringens
 1 000/g
+Pflanzliche Füllung Bacillus cereus
 
-13
+Bemerkungen
+
+94
+
+12
 
 Eier und
 Eierprodukte
 
-Säuglingsanfangsnahrung und Folgenahrung
-141 – genussfertig
+13
 
-Bemerkungen
+Säuglingsanfangsnahrung,
+Folgenahrung
 
-Auf Produkte
-mit fermentierten Zutaten
-kann der Wert
-für aerobe, mesophile Keime
-nicht angewendet werden.
+12
 
 Aerobe, mesophile Keime
 100 000/g
@@ -957,21 +993,14 @@ Escherichia coli
 Koagulasepositive Staphylokokken
 100/g
 
-14
-
-12
-
-Aerobe, mesophile Keime
-Enterobacteriaceae
-
-10 000/g
-10/g
-
 Auf Produkte
 mit fermentierten Zutaten
 kann der Wert
-für aerobe, mesophile Keime
-nicht angewendet werden.
+für aerobe,
+mesophile
+Keime nicht
+angewendet
+werden.
 
 817.051
 
@@ -979,70 +1008,108 @@ Hygieneverordnung
 
 Produkt
 
-142 – nicht genussfertig
-
-15
-16
-
 Untersuchungskriterien
+
+Toleranzwerte KBE
+
+131 – genussfertig
 
 Aerobe, mesophile Keime
 Enterobacteriaceae
 
-vorgeschnittene, ge- Escherichia coli
-nussfertige Blattsalate
-ohne Sauce
+10 000/g
+10/g
+
+132 – nicht genussfertig
+
+Aerobe, mesophile Keime
+Enterobacteriaceae
+
+100 000/g
+100/g
+
+14
+
 Patisseriewaren
+
 Aerobe, mesophile Keime
 Escherichia coli
 Koagulasepositive Staphylokokken
 
-17
+1 Mio./g
+10/g
+100/g
+
+15
 
 Speiseeis
 
-18
+16
 
 Genussfertige
-Getränke aus Automaten
+Getränke
+aus Automaten
 
-Toleranzwerte KBE
-
-50 000/g
+Aerobe, mesophile Keime
+100 000/g
+Enterobacteriaceae
 100/g
+Koagulasepositive Staphylokokken
+100/g
+Aerobe, mesophile Keime
+100 000/g
 
 Bemerkungen
 
 Auf Produkte
 mit fermentierten Zutaten
 kann der Wert
-für aerobe, mesophile Keime
-nicht angewendet werden.
-
-10/g
-1 Mio./g
-10/g
-100/g
-
+für aerobe,
+mesophile
+Keime nicht
+angewendet
+werden.
 Auf Produkte
 mit fermentierten Zutaten
 kann der Wert
-für aerobe, mesophile Keime
-nicht angewendet werden.
+für aerobe,
+mesophile
+Keime nicht
+angewendet
+werden.
+Auf Produkte
+mit fermentierten Zutaten
+kann der Wert
+für aerobe,
+mesophile
+Keime nicht
+angewendet
+werden.
 
-Aerobe, mesophile Keime
-100 000/g
-Enterobacteriaceae
-100/g
-Koagulasepositive Staphylokokken
-100/g
-Aerobe, mesophile Keime
-100 000/g
+13
 
-B. Toleranzwerte für Trinkwasser
+817.051
+
+Lebensmittelpolizei und Gebrauchsgegenstände
+
+B. Toleranzwerte für Trinkwasser, Mineralwasser, Quellwasser
+und Eis
+Legende:
+
+nn
+KBE
+
+Methoden:
+
+Kapitel 56
+«Mikrobiologie» des Schweizerischen Lebensmittelbuches30
+
 Produkt
 
 1
+
+= nicht nachweisbar
+= koloniebildende Einheit
 
 Untersuchungskriterien
 
@@ -1067,24 +1134,21 @@ nn/100ml
 nn/100ml
 nn/100ml
 nn/100ml
-20/ml
-nn/100 ml
-nn/100 ml
 
 11
 
 Trinkwasser
 unbehandelt
-– an der Quelle
+– an der Fassung
 
 12
 
-– im Verteilernetz
+– im Verteilnetz
 
 13
 
-– abgefüllt in
-Behältnisse
+– abgefüllt
+in Behältnisse
 
 2
 21
@@ -1095,52 +1159,48 @@ Aerobe, mesophile Keime
 Behandlung
 Escherichia coli
 Enterokokken
-– im Verteilernetz
+– im Verteilnetz
 wie 12
+– abgefüllt
+wie 13
+in Behältnisse
+Mineralwasser
+und Quellwasser
+– an der Quelle
+Aerobe, mesophile Keime
+Escherichia coli
+Enterokokken
+Pseudomonas aeruginosa
+– abgefüllt
+Escherichia coli
+in Behältnisse
+Enterokokken
+Pseudomonas aeruginosa
+Eis als Zusatz
+Aerobe, mesophile Keime
+zu Speisen
+Escherichia coli
+oder Getränken
+Enterokokken
+Pseudomonas aeruginosa
 
 22
-
-Bemerkungen
-
-13
-
-817.051
-
 23
 3
 31
 
-– abgefüllt in
-Behältnisse
-Mineralwasser
-– an der Quelle
-
 32
-
-– abgefüllt in
-Behältnisse
-
 4
 
-Eis als Zusatz zu
-Speisen oder
-Getränken
+30
 
-Lebensmittelpolizei und Gebrauchsgegenstände
+14
 
-wie 13
+Bemerkungen
 
-Aerobe, mesophile Keime
-Escherichia coli
-Enterokokken
-Pseudomonas aeruginosa
-Escherichia coli
-Enterokokken
-Pseudomonas aeruginosa
-Aerobe, mesophile Keime
-Escherichia coli
-Enterokokken
-Pseudomonas aeruginosa
+20/ml
+nn/100 ml
+nn/100 ml
 
 100/ml
 nn/100ml
@@ -1154,68 +1214,88 @@ nn/100ml
 nn/100ml
 nn/100ml
 
+In der AS nicht veröffentlicht; zu beziehen beim BBL, Vertrieb Publikationen,
+3003 Bern.
+
+817.051
+
+Hygieneverordnung
+
 C. Toleranzwerte für Produktegruppen
+Legende:
+
+KBE
+
+Methoden:
+
+Kapitel 56
+«Mikrobiologie» des Schweizerischen Lebensmittelbuches31
+
 Produkt
+
+= koloniebildende Einheit
 
 Untersuchungskriterien
 
+Toleranzwerte KBE
+
 1
 
-Rohe, in den genussfertigen Zustand gebrachte Lebensmittel
-(Art. 2 Bst. b Ziff. 2
-und 3)
-
-Escherichia coli
-Koagulasepositive Staphylokokken
-
-10/g
-100/g
+Naturbelassen genuss- Escherichia coli
+fertige und rohe, in den Koagulasepositive Staphylokokken
+genussfertigen Zustand
+gebrachte Lebensmittel
+(Art. 2 Bst. b Ziff. 1
+und 2).
 
 2
 
-Hitzebehandelte, kalt
-oder aufgewärmt
-genussfertige Lebensmittel (Art. 2 Bst. b
-Ziff.4)
-Genussfertige Produkte, ausgenommen
-fermentierte oder solche mit fermentierten
-Zutaten
+Hitzebehandelte,
+kalt oder aufgewärmt
+genussfertige
+Lebensmittel
+(Art. 2 Bst. b Ziff. 3)
 Genussfertige
-Lebensmittel,
-ausgenommen
-schimmelgereifte
+Produkte, die sich
+nicht C1 oder C2
+zuordnen lassen
+(Mischprodukte)
 
 Aerobe, mesophile Keime
 Enterobacteriaceae
 Koagulasepositive Staphylokokken
 
+4
+
+Genussfertige
+Lebensmittel,
+ausgenommen
+schimmelgereifte
+
+Schimmelpilze
+
+31
+
+In der AS nicht veröffentlicht; zu beziehen beim BBL, Vertrieb Publikationen,
+3003 Bern.
+
+3
+
+10/g
+100/g
+
+Bemerkungen
+
 1 Mio./g
 100/g
 100/g
 
-3
-
-4
-
-14
-
-Toleranzwerte KBE
-
 Aerobe, mesophile Keime
 10 Mio./g
 Escherichia coli
-1000/g
+100/g
 Koagulasepositive Staphylokokken
-1000/g
-Schimmelpilze
-
-von
-blossem
-Auge
-sichtbar
-verschimmelt
-
-Bemerkungen
+100/g
 
 Die Toleranzwerte für
 Produktegruppen kommen
@@ -1224,6 +1304,30 @@ in Anhang 2,
 Liste A «Toleranzwerte für
 Produkte» spezifische Werte
 festgelegt sind.
-wie unter Pkt. 1.
+Wie unter
+Ziff. 1.
 
-wie unter Pkt. 1.
+Wie unter
+Ziff. 1.
+Auf Produkte
+mit fermentierten Zutaten
+kann der Wert
+für aerobe,
+mesophile
+Keime nicht
+angewendet
+werden.
+
+von
+blossem
+Auge
+nicht
+erkennbar
+
+15
+
+817.051
+
+16
+
+Lebensmittelpolizei und Gebrauchsgegenstände
