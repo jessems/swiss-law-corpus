@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/314"
 title: "Loi fédérale du 4 octobre 2002 sur le Tribunal pénal fédéral (LTPF)"
 short: "LTPF"
 lang: "fr"
-version: "2003-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/314/20030801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-314-20030801-fr-pdf-a.pdf"
+version: "2003-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/314/20031201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-314-20031201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le Tribunal pénal fédéral
 173.71
 
 (LTPF)
-du 4 octobre 2002 (Etat le 22 juillet 2003)
+du 4 octobre 2002 (Etat le 14 octobre 2003)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 191a de la Constitution1,
@@ -39,9 +39,10 @@ Principe
 n’exclue pas le recours à celui-ci.
 3 Il comprend 15 à 35 postes de juge.
 4 L’Assemblée fédérale détermine dans une ordonnance le nombre de postes de juge.
-5 Elle peut autoriser, pour une période de deux ans au plus, des postes de juge supplémentaires si le Tribunal pénal fédéral est confronté à un surcroît inhabituel de
-travail que ses moyens ne lui permettent plus de maîtriser.
+5 Elle peut autoriser, pour une période de deux ans au plus, des postes de juge sup-
 
+plémentaires si le Tribunal pénal fédéral est confronté à un surcroît inhabituel de
+travail que ses moyens ne lui permettent plus de maîtriser.
 Art. 2
 
 Indépendance
@@ -65,7 +66,6 @@ FF 2001 4000
 1
 
 173.71
-
 Art. 4
 
 Autorités judiciaires fédérales
@@ -94,6 +94,7 @@ Incompatibilité à raison de la fonction
 
 ou juges au Tribunal fédéral ni exercer aucune autre fonction au service de la Confédération.
 2 Ils ne peuvent exercer aucune activité susceptible de nuire à l’exercice de leur
+
 fonction de juge, à l’indépendance du tribunal ou à sa réputation ni représenter des
 tiers à titre professionnel devant les tribunaux.
 3 Ils ne peuvent exercer aucune fonction officielle pour un Etat étranger ni accepter
@@ -115,16 +116,16 @@ Art. 8
 Incompatibilité à raison de la personne
 
 Les parents et alliés en ligne directe ou, jusqu’au quatrième degré inclus, en ligne
-collatérale, les conjoints, les conjoints de frères ou de sœurs et les personnes qui
-font durablement ménage commun ne peuvent être juges au Tribunal pénal fédéral
-en même temps.
+collatérale, les conjoints, les conjoints de frères ou de sœurs et les personnes qui font
+durablement ménage commun ne peuvent être juges au Tribunal pénal fédéral en
+même temps.
 
 3
 
 2
 
 Nouvelle teneur selon l’art. 3 de l’O du 25 juin 2003, en vigueur depuis le 1er août 2003
-(RO 2003 2131). Voir aussi l'art. 1 al. 2 de la LF du 21 juin 2002 loi sur le siège du
+(RO 2003 2131). Voir aussi l’art. 1 al. 2 de la LF du 21 juin 2002 loi sur le siège du
 Tribunal pénal fédéral et celui du Tribunal administratif fédéral (RS 173.72).
 
 Tribunal pénal fédéral
@@ -166,6 +167,40 @@ leurs devoirs.
 2 Ils prêtent serment devant la cour plénière.
 3 Le serment peut être remplacé par une promesse solennelle.
 
+Art. 11a4
+
+Immunité
+
+1 Un juge peut, pendant la durée de son mandat, faire l’objet d’une procédure pénale
+
+pour un crime ou un délit qui n’a pas trait à l’exercice de sa fonction ou de son activité, à la condition expresse qu’il y ait consenti par écrit ou que la cour plénière ait
+donné son autorisation.
+2 L’arrestation préventive pour cause de risque de fuite ou, en cas de crime, de fla-
+
+grant délit, est réservée. L’autorité qui ordonne l’arrestation doit, dans les vingtquatre heures, requérir directement l’autorisation de la cour plénière, à moins que la
+personne n’y ait consenti par écrit.
+3 La personne qui, au moment d’entamer son mandat, fait l’objet d’une procédure
+
+pénale pour un acte visé à l’al. 1, a le droit de demander à la cour plénière de se prononcer contre la poursuite de la détention qui a été ordonnée et contre les citations à
+comparaître à des audiences. Sa requête n’a pas d’effet suspensif.
+4 L’immunité ne peut être invoquée contre un jugement qui est entré en force et qui
+
+prévoit une peine privative de liberté dont l’exécution a été ordonnée avant le début
+du mandat.
+5 Si le consentement pour la poursuite pénale d’un membre du Tribunal fédéral est
+
+refusé, l’autorité de poursuite pénale peut faire recours auprès de l’Assemblée fédérale dans les dix jours.
+4
+
+Introduit par le ch. II 4 let. c de l’annexe à la loi du 13 déc. 2002 sur le Parlement,
+en vigueur depuis le 1er déc. 2003 (RS 171.10).
+
+3
+
+173.71
+
+Autorités judiciaires fédérales
+
 Art. 12
 
 Statut juridique
@@ -198,13 +233,6 @@ nal pénal fédéral, qu’elle choisit parmi les juges.
 2 Le président préside la cour plénière et est membre de la direction du tribunal. Il
 
 représente le Tribunal pénal fédéral à l’extérieur.
-
-3
-
-173.71
-
-Autorités judiciaires fédérales
-
 3 En cas d’empêchement, il est remplacé par le vice-président et, si ce dernier est
 
 empêché, par le juge le plus ancien et, à ancienneté égale, par le plus âgé.
@@ -244,7 +272,13 @@ d’instruction extraordinaires.
 cipation des deux tiers au moins des juges.
 3 Les juges exerçant leur fonction à temps partiel disposent d’une voix.
 
+4
+
+Tribunal pénal fédéral
+
 Art. 16
+
+173.71
 
 Direction du tribunal
 
@@ -273,14 +307,7 @@ Présidence des cours
 2 En cas d’empêchement, le président est remplacé par le juge le plus ancien et, à
 
 ancienneté égale, par le plus âgé.
-
-4
-
-Tribunal pénal fédéral
-
 Art. 19
-
-173.71
 
 Vote
 
@@ -289,8 +316,8 @@ Vote
 leurs décisions et procèdent aux nominations à la majorité absolue des voix, à moins
 que la loi n’en dispose autrement.
 2 En cas d’égalité des voix lors de décisions, celle du président est prépondérante;
-s’il s’agit d’une nomination, le sort décide.
 
+s’il s’agit d’une nomination, le sort décide.
 Art. 20
 
 Répartition des affaires
@@ -305,11 +332,19 @@ Changement de jurisprudence et précédents
 
 cours qu’avec l’accord des cours intéressées réunies.
 2 Lorsqu’une cour entend trancher une question juridique qui concerne plusieurs
+
 cours, elle demande l’accord des cours intéressées réunies si elle est d’avis qu’une
 décision commune est souhaitable pour le développement du droit ou pour l’uniformité de la jurisprudence.
 3 Les cours réunies ne peuvent siéger ou décider par voie de circulation qu’avec la
+
 participation de deux tiers au moins des juges de chacune des cours intéressées. La
 décision est prise sans débats; elle lie la cour qui doit statuer sur la cause.
+
+5
+
+173.71
+
+Autorités judiciaires fédérales
 
 Art. 22
 
@@ -317,8 +352,10 @@ Greffiers
 
 1 Le Tribunal pénal fédéral nomme les greffiers.
 2 Les greffiers participent à l’instruction et au jugement des affaires. Ils ont voix
+
 consultative.
 3 Ils élaborent des rapports sous la responsabilité d’un juge et rédigent les arrêts du
+
 Tribunal pénal fédéral.
 4 Ils remplissent les autres tâches que leur attribue le règlement.
 
@@ -338,13 +375,6 @@ Secrétaire général
 2 Le secrétaire général dirige l’administration du tribunal, y compris les services
 
 scientifiques. Il dirige le secrétariat de la cour plénière et des organes administratifs.
-
-5
-
-173.71
-
-Autorités judiciaires fédérales
-
 Art. 25
 
 Information
@@ -362,23 +392,35 @@ Art. 26
 Compétence
 
 La cour des affaires pénales statue:
+
+5
+6
+
+6
+
 a.
 
 sur les affaires qui relèvent de la juridiction fédérale en vertu des art. 340 et
-340bis du code pénal4, pour autant que le procureur général de la Confédération n’en ait pas délégué l’instruction et le jugement aux autorités cantonales;
+340bis du code pénal5, pour autant que le procureur général de la Confédération n’en ait pas délégué l’instruction et le jugement aux autorités cantonales;
 
 b.
 
 sur les affaires de droit pénal administratif que le Conseil fédéral a déférées
 au Tribunal pénal fédéral en application de la loi fédérale du 22 mars 1974
-sur le droit pénal administratif5;
+sur le droit pénal administratif6;
 
 c.
 
 sur les demandes de réhabilitation formées à l’égard des jugements rendus
 par une juridiction de la Confédération.
+RS 311.0
+RS 313.0
+
+Tribunal pénal fédéral
 
 Art. 27
+
+173.71
 
 Composition
 
@@ -395,7 +437,7 @@ b.
 
 par trois juges lorsque la sanction prévisible est l’emprisonnement ou la
 réclusion d’une durée de plus de un an, mais de dix ans au plus, ou une
-mesure privative de liberté au sens des art. 43, 44 et 100bis du code pénal6;
+mesure privative de liberté au sens des art. 43, 44 et 100bis du code pénal7;
 
 c.
 
@@ -410,18 +452,8 @@ compose est augmenté en conséquence.
 
 qui suivent la communication de l’acte d’accusation que la cour siège à trois juges.
 4 La cour des affaires pénales siège à trois juges pour statuer sur les demandes de
+
 réhabilitation.
-4
-5
-6
-
-6
-
-RS 311.0
-RS 313.0
-RS 311.0
-
-Tribunal pénal fédéral
 
 Section 2
 
@@ -431,9 +463,12 @@ Art. 28
 
 Compétence
 
-173.71
-
 1 La cour des plaintes statue:
+
+7
+8
+9
+10
 
 a.
 
@@ -444,7 +479,7 @@ pénales relevant de la juridiction fédérale (art. 26, let. a);
 b.
 
 sur les mesures de contrainte ou les actes s’y rapportant dans la mesure où la
-loi fédérale du 15 juin 1934 sur la procédure pénale7 ou une autre loi fédérale le prévoit;
+loi fédérale du 15 juin 1934 sur la procédure pénale8 ou une autre loi fédérale le prévoit;
 
 c.
 
@@ -454,19 +489,29 @@ d’instruction fédéraux et de leurs greffiers qui sont contestées;
 d.
 
 sur les plaintes qui lui sont soumises en vertu de la loi fédérale du 22 mars
-1974 sur le droit pénal administratif8;
+1974 sur le droit pénal administratif9;
 
 e.
 
 sur les plaintes contre les mandats d’arrêt aux fins d’extradition et contre les
 autres décisions prises en vertu de l’art. 47 de la loi du 20 mars 1981 sur
-l’entraide pénale internationale9;
+l’entraide pénale internationale10;
+RS 311.0
+RS 312.0
+RS 313.0
+RS 351.1
+
+7
+
+173.71
+
+Autorités judiciaires fédérales
 
 f.
 
 sur les recours contre les mandats d’arrêt aux fins de remise et les décisions
 du service central relatives à des demandes de mise en liberté qui sont fondés sur les art. 19 et 20 de la loi fédérale du 22 juin 2001 sur la coopération
-avec la Cour pénale internationale10;
+avec la Cour pénale internationale11;
 
 g.
 
@@ -488,22 +533,6 @@ Composition
 La cour des plaintes siège à trois juges, à moins que la loi n’attribue la compétence
 de statuer au président.
 
-7
-8
-9
-10
-
-RS 312.0
-RS 313.0
-RS 351.1
-RS 351.6
-
-7
-
-173.71
-
-Autorités judiciaires fédérales
-
 Section 3
 
 Procédure
@@ -513,18 +542,34 @@ Art. 30
 Principe
 
 La procédure devant le Tribunal pénal fédéral est régie par la loi fédérale du 15 juin
-1934 sur la procédure pénale11, sauf dans les cas prévus aux art. 26, let. b, et 28,
-al. 1, let. d, où est applicable la loi fédérale du 22 mars 1974 sur le droit pénal administratif12.
+1934 sur la procédure pénale12, sauf dans les cas prévus aux art. 26, let. b, et 28,
+al. 1, let. d, où est applicable la loi fédérale du 22 mars 1974 sur le droit pénal administratif13.
 Art. 31
 
 Révision, interprétation et rectification des arrêts
 de la cour des plaintes
 
 1 Les art. 136 à 145 de la loi fédérale d’organisation judiciaire du 16 décembre
-194313 s’appliquent par analogie à la révision, à l’interprétation et à la rectification
+
+194314 s’appliquent par analogie à la révision, à l’interprétation et à la rectification
 des arrêts de la cour des plaintes.
 2 Les motifs que le demandeur aurait pu faire valoir par un recours contre l’arrêt de
+
 la cour des plaintes ne sont pas recevables comme motifs de révision.
+
+11
+12
+13
+14
+
+8
+
+RS 351.6
+RS 312.0
+RS 313.0
+RS 173.110
+
+Tribunal pénal fédéral
 
 Chapitre 3
 
@@ -534,10 +579,12 @@ Art. 32
 
 Modification du droit en vigueur
 
+173.71
+
 1 Les modifications du droit en vigueur figurent en annexe.
 2 L’Assemblée fédérale peut adapter par voie d’ordonnance les dispositions de lois
-fédérales qui, bien que contraires à la présente loi, n’ont pas été formellement modifiées par celle-ci.
 
+fédérales qui, bien que contraires à la présente loi, n’ont pas été formellement modifiées par celle-ci.
 Art. 33
 
 Dispositions transitoires
@@ -549,56 +596,43 @@ res pendantes devant l’ancienne cour pénale fédérale et l’ancienne chambr
 
 l’entrée en vigueur de la présente loi.
 3 Jusqu’à l’entrée en vigueur de la révision totale de la loi fédérale d’organisation
-judiciaire du 16 décembre 194314, les arrêts du Tribunal pénal fédéral peuvent être
-attaqués comme suit:
 
+judiciaire du 16 décembre 194315, les arrêts du Tribunal pénal fédéral peuvent être
+attaqués comme suit:
 a.
 
-11
-12
-13
-14
+dans les 30 jours qui suivent leur notification, les arrêts de la cour des plaintes relatifs aux mesures de contrainte sont sujets à recours devant le Tribunal
+fédéral pour violation du droit fédéral; la procédure est réglée par les art. 214
+à 216, 218 et 219 de la loi fédérale du 15 juin 1934 sur la procédure
+pénale16, qui sont applicables par analogie;
 
-8
-
-dans les 30 jours qui suivent leur notification, les arrêts de la cour des
-plaintes relatifs aux mesures de contrainte sont sujets à recours devant le
-Tribunal fédéral pour violation du droit fédéral; la procédure est réglée par
-
-RS 312.0
-RS 313.0
-RS 173.110
-RS 173.110
-
-Tribunal pénal fédéral
-
-173.71
-
-les art. 214 à 216, 218 et 219 de la loi fédérale du 15 juin 1934 sur la procédure pénale15, qui sont applicables par analogie;
 b.
-
-Art. 34
 
 les arrêts de la cour des affaires pénales peuvent être portés devant la Cour
 de cassation du Tribunal fédéral; la procédure est réglée par les art. 268 à
 278bis de la loi fédérale du 15 juin 1934 sur la procédure pénale, à
 l’exception de l’art. 269, al. 2, qui n’est pas applicable; le procureur général
 de la Confédération a qualité pour recourir.
+
+Art. 34
+
 Référendum et entrée en vigueur
 
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur:16
-Les art. 1 à 14, 15, al. 1, let. a à d, al. 2 et 3, 16 à 20, 22 à 24, 32 et 34 ainsi que les ch. 2 à 6
-de l’annexe: 1er août 2003.
+Date de l’entrée en vigueur:17
+Les art. 1 à 14, 15, al. 1, let. a à d, al. 2 et 3, 16 à 20, 22 à 24, 32 et 34 ainsi que les ch. 2 à 6 de
+l’annexe: 1er août 2003.
 Toutes les autres dispositions: 1er avril 2004
 
 15
 16
+17
 
+RS 173.110
 RS 312.0
-Art. 1 de l'O du 25 juin 2003 (RO 2003 2131).
+Art. 1 de l’O du 25 juin 2003 (RO 2003 2131).
 
 9
 
@@ -613,20 +647,20 @@ Modification du droit en vigueur
 Les textes législatifs mentionnés ci-après sont modifiés comme suit:
 
 1. Loi fédérale du 21 mars 1997 instituant des mesures visant
-au maintien de la sûreté intérieure17
+au maintien de la sûreté intérieure18
 Art. 13, al. 4
 4 Le département compétent ou le Conseil fédéral arbitre les différends au sein de
 
 l’administration fédérale; la cour des plaintes du Tribunal pénal fédéral arbitre les
 différends entre les organes de la Confédération et ceux des cantons.
 
-2. Loi fédérale du 26 juin 1998 sur l’archivage18
+2. Loi fédérale du 26 juin 1998 sur l’archivage19
 Art. 1, al. 1, let. d
 ...
 Art. 4, al. 4
 ...
 
-3. Loi du 26 mars 1934 sur les garanties politiques19
+3. Loi du 26 mars 1934 sur les garanties politiques20
 Art. 4, al. 2
 ...
 Art. 5
@@ -634,15 +668,16 @@ Art. 5
 Art. 6, al. 2
 ...
 
-17
 18
 19
+20
 
 10
 
 RS 120
 RS 152.1. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-RS 170.21. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
+[RS 1 141; RO 1962 811 art. 60 al. 2, 1977 2249 ch. I 121, 1987 226, 2000 273 annexe
+ch. I 414. RO 2003 3543 annexe ch. I 1]
 
 Tribunal pénal fédéral
 
@@ -651,7 +686,7 @@ Tribunal pénal fédéral
 Art. 8, al. 1 et 3
 ...
 
-4. Loi du 14 mars 1958 sur la responsabilité20
+4. Loi du 14 mars 1958 sur la responsabilité21
 Art. 1, al. 1, let. c
 ...
 Art. 14, al. 5 et 6
@@ -660,19 +695,19 @@ Art. 15, al. 1, 2e phrase, et al. 5bis
 ...
 5bis Abrogé
 
-5. Loi du 24 mars 2000 sur le personnel de la Confédération21
+5. Loi du 24 mars 2000 sur le personnel de la Confédération22
 Art. 2, al. 1, let. f
 ...
 Art. 3, al. 3
 ...
 
-6. Loi fédérale du 23 juin 2000 régissant la Caisse fédérale de pensions22
+6. Loi fédérale du 23 juin 2000 régissant la Caisse fédérale de pensions23
 Art. 1, al. 1, let. e
 ...
 
-20
 21
 22
+23
 
 RS 170.32. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 RS 172.220.1. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
@@ -684,10 +719,11 @@ RS 172.222.0. La modification mentionnée ci-dessous est insérées dans ladite 
 
 Autorités judiciaires fédérales
 
-7. Loi fédérale d’organisation judiciaire du 16 décembre 194323
+7. Loi fédérale d’organisation judiciaire du 16 décembre 194324
 Art. 12, al. 1, let. d, f et g ainsi que al. 2
-1 Le tribunal constitue, pour une période de deux années civiles, les sections suivantes:
+1 Le tribunal constitue, pour une période de deux années civiles, les sections sui-
 
+vantes:
 d.
 
 abrogée
@@ -712,19 +748,19 @@ Art. 22, al. 1, phrase introductive
 Art. 23, phrase introductive
 Les juges ou les suppléants peuvent être récusés par les parties ou demander euxmêmes leur récusation: …
 Art. 26, al. 1
-1 Si un cas de récusation
+1 Si
 
-(art. 22 et 23) est contesté, la décision est prise, en
+un cas de récusation (art. 22 et 23) est contesté, la décision est prise, en
 l’absence des juges visés, par la section compétente du tribunal.
 Art. 27
 Abrogé
 
-8. Code pénal24
+8. Code pénal25
 Art. 340, ch. 3
 3. Les dispositions des lois fédérales spéciales concernant la compétence du Tribunal pénal fédéral sont réservées.
 
-23
 24
+25
 
 12
 
@@ -752,8 +788,8 @@ Le Tribunal pénal fédéral statue sur les conflits de compétence entre
 cantons.
 Art. 381, al. 2
 2 Dans les causes jugées par la cour des affaires pénales du Tribunal
-pénal fédéral, ce produit appartient à la Confédération.
 
+pénal fédéral, ce produit appartient à la Confédération.
 Art. 394, let. a
 Pour les jugements rendus en vertu du présent code ou d’une autre loi
 fédérale, le droit de grâce sera exercé:
@@ -763,7 +799,7 @@ par l’Assemblée fédérale, dans les causes jugées par la cour
 des affaires pénales du Tribunal pénal fédéral ou une autorité
 administrative fédérale;
 
-9. Loi fédérale du 15 juin 1934 sur la procédure pénale25
+9. Loi fédérale du 15 juin 1934 sur la procédure pénale26
 Changement d’expressions
 1 Le terme de «Chambre d’accusation» est remplacé par celui de «cour des plaintes»
 
@@ -777,7 +813,7 @@ al. 2, 109, 110, al. 1, 111, 112, 119, al. 3, 124, 218 et 241, al. 2.
 
 pénales» aux art. 28, al. 1, 97, al. 1 et 2, 107, 140, al. 1, 141, 148, al. 3, 165, 331,
 al. 1 et 2, 332, 333, al. 1, et 341, al. 1.
-25
+26
 
 RS 312.0
 
@@ -794,7 +830,7 @@ Art. 1, al. 1, ch. 1 et 3 à 6
 
 le Tribunal pénal fédéral, composé de la cour des affaires pénales et de la
 cour des plaintes, dont les compétences sont définies dans la loi fédérale
-du 4 octobre 2002 sur le Tribunal pénal fédéral26;
+du 4 octobre 2002 sur le Tribunal pénal fédéral27;
 
 3.
 
@@ -830,11 +866,11 @@ Art. 18bis
 1 Dans les cas simples, le procureur général peut déléguer aux autorités cantonales
 
 l’instruction et le jugement d’une affaire de droit pénal fédéral au sens de l’art. 340,
-ch. 2, et 340bis du code pénal27.
+ch. 2, et 340bis du code pénal28.
 2 L’art. 18, al. 2 et 4, est applicable par analogie.
 
-26
 27
+28
 
 14
 
@@ -848,9 +884,10 @@ Tribunal pénal fédéral
 Art. 27, al. 6
 6 Au
 
-surplus, les art. 352 à 358 du code pénal28 sont applicables en matière
+surplus, les art. 352 à 358 du code pénal29 sont applicables en matière
 d’entraide judiciaire.
 Art. 38, al. 1
+
 1 L’indemnité du défenseur désigné d’office est fixée par le tribunal ou, en cas de
 
 non-lieu, par le procureur général (art. 106 et 121).
@@ -860,29 +897,26 @@ XIII. De la récusation, des délais et de leur restitution
 Art. 99
 1 La récusation obligatoire et facultative des magistrats et fonctionnaires judiciaires,
 de même que les délais et la restitution pour inobservation de ceux-ci sont régis par
-la loi fédérale d’organisation judiciaire du 16 décembre 194329.
+la loi fédérale d’organisation judiciaire du 16 décembre 194330.
 2 Les dispositions sur la récusation obligatoire et facultative s’appliquent aussi aux
-
 experts, aux traducteurs et aux interprètes.
 3 Les art. 22, al. 1, 23 à 25 et 26, al. 2, de la loi fédérale d’organisation judiciaire du
-
 16 décembre 1943 s’appliquent par analogie à la récusation obligatoire et facultative
 du procureur de la Confédération ainsi que des juges d’instruction fédéraux et de
 leurs greffiers. La cour des plaintes du Tribunal pénal fédéral statue sur les demandes de récusation qui sont contestées.
+
 Art. 102, al. 2
 2 Le procureur général statue sur les propositions. Les art. 18, al. 1 et 2, et 18bis,
-
 al. 1, sont réservés.
-Art. 106, al. 1bis
-1bis Il notifie également cette suspension au lésé ainsi qu’à la victime d’une infrac-
 
-tion au sens de l’art. 2 de la loi fédérale du 4 octobre 1991 sur l’aide aux victimes
-d’infractions30. Ces personnes peuvent porter plainte contre la suspension des
+Art. 106, al. 1bis
+1bis Il notifie également cette suspension au lésé ainsi qu’à la victime d’une infraction au sens de l’art. 2 de la loi fédérale du 4 octobre 1991 sur l’aide aux victimes
+d’infractions31. Ces personnes peuvent porter plainte contre la suspension des
 recherches dans les dix jours, auprès de la cour des plaintes du Tribunal pénal fédéral.
 
-28
 29
 30
+31
 
 RS 311.0
 RS 173.110
@@ -899,6 +933,7 @@ Titre précédant l’art. 120
 III. Du non-lieu et de la mise en accusation
 Art. 120
 1 Au cours ou après l’issue de l’instruction préparatoire, le procureur général peut
+
 renoncer à la poursuite et rendre une ordonnance de non-lieu.
 2 L’ordonnance de non-lieu est brièvement motivée.
 3 Elle est communiquée:
@@ -914,7 +949,7 @@ au lésé;
 3.
 
 à la victime d’une infraction au sens de l’art. 2 de la loi fédérale du
-4 octobre 1991 sur l’aide aux victimes d’infractions31;
+4 octobre 1991 sur l’aide aux victimes d’infractions32;
 
 4.
 
@@ -937,8 +972,7 @@ accompagnée d’un bref exposé des motifs, à la personne concernée.
 plaintes dans les dix jours.
 Art. 121, 2e phrase
 … Le procureur général peut les mettre totalement ou partiellement à la charge de
-l’inculpé qui, par son attitude répréhensible ou par sa légèreté, a provoqué ou
-sérieusement entravé les opérations de l’instruction.
+l’inculpé qui, par son attitude répréhensible ou par sa légèreté, a provoqué ou sérieusement entravé les opérations de l’instruction.
 Art. 122, al. 3
 3 Le procureur général soumet le dossier, accompagné de sa proposition, à la cour
 
@@ -947,15 +981,15 @@ leurs observations.
 Titre précédant l’art. 125
 Abrogé
 
-31
+32
 
 16
 
 RS 312.5
 
-173.71
-
 Tribunal pénal fédéral
+
+173.71
 
 Art. 126
 1 L’acte d’accusation désigne:
@@ -979,7 +1013,7 @@ les preuves invoquées pour les débats;
 5.
 
 la composition de la cour des affaires pénales (art. 27 de la loi fédérale du
-4 octobre 2002 sur le Tribunal pénal fédéral32).
+4 octobre 2002 sur le Tribunal pénal fédéral33).
 
 2 Il n’est pas motivé.
 
@@ -997,7 +1031,7 @@ au lésé;
 3.
 
 à la victime d’une infraction au sens de l’art. 2 de la loi fédérale du
-4 octobre 1991 sur l’aide aux victimes d’infractions33;
+4 octobre 1991 sur l’aide aux victimes d’infractions34;
 
 4.
 
@@ -1014,18 +1048,17 @@ Abrogés
 Art. 135
 Abrogé
 Art. 136
-1 Si l’accusé n’a pas de défenseur, le président de la cour
-
-des affaires pénales
+1 Si l’accusé n’a pas de défenseur, le président de la cour des affaires pénales
 
 l’informe qu’il a le droit de s’en pourvoir.
-2 Si l’accusé ne fait pas usage de ce droit dans le délai qui lui est imparti, le président lui désigne un défenseur.
+2 Si l’accusé ne fait pas usage de ce droit dans le délai qui lui est imparti, le prési-
 
+dent lui désigne un défenseur.
 Art. 162
 Abrogé
 
-32
 33
+34
 
 RS 173.71
 RS 312.5
@@ -1059,8 +1092,9 @@ importantes du président, le déroulement des débats et l’accomplissement
 des formalités légales, les réquisitions et les conclusions des parties, les
 décisions intervenues et le dispositif du jugement.
 
-2 D’office ou sur réquisition d’une partie, le président peut ordonner qu’une déclaration soit consignée intégralement, lorsque sa teneur présente une importance particulière.
+2 D’office ou sur réquisition d’une partie, le président peut ordonner qu’une décla-
 
+ration soit consignée intégralement, lorsque sa teneur présente une importance particulière.
 Art. 212, al. 1
 1 La nullité du jugement pénal prononcé par suite d’une demande en révision ou
 
@@ -1069,19 +1103,20 @@ civiles.
 Art. 213
 Le juge d’instruction ou le président de la cour des affaires pénales peut accorder
 l’assistance judiciaire au lésé aux conditions prévues à l’art. 152 de la loi fédérale
-d’organisation judiciaire du 16 décembre 194334.
+d’organisation judiciaire du 16 décembre 194335.
 Art. 216
 La plainte doit être déposée par écrit auprès du Tribunal pénal fédéral. Le détenu
 peut la remettre à son geôlier, qui doit la faire parvenir immédiatement au Tribunal
 pénal fédéral.
 Art. 219, al. 1 et 2
-1 Si la plainte ne paraît pas de prime abord irrecevable ou mal fondée, le président
+1 Si la plainte ne paraît pas de prime abord irrecevable ou mal fondée, le président de
 
-de la cour des plaintes ou le juge qu’il a désigné la communique au juge
-d’instruction et lui impartit un délai pour répondre. Après l’expiration de ce délai, la
-cour des plaintes statue.
+la cour des plaintes ou le juge qu’il a désigné la communique au juge d’instruction et
+lui impartit un délai pour répondre. Après l’expiration de ce délai, la cour des plaintes statue.
+2 Si la plainte est déclarée fondée, la cour des plaintes ordonne les mesures nécessai-
 
-34
+res.
+35
 
 18
 
@@ -1091,8 +1126,6 @@ Tribunal pénal fédéral
 
 173.71
 
-2 Si la plainte est déclarée fondée, la cour des plaintes ordonne les mesures nécessaires.
-
 Ch. II (art. 220 à 228)
 Abrogé
 Art. 229, phrase introductive et ch. 4
@@ -1101,11 +1134,11 @@ La révision d’un jugement exécutoire rendu par la cour des affaires pénales
 
 lorsque la Cour européenne des droits de l’homme a constaté, dans un arrêt
 définitif, une violation de la Convention de sauvegarde des droits de
-l’homme et des libertés fondamentales du 4 novembre 195035, ou de ses
-protocoles, qu’une indemnité est inapte à remédier aux effets de la violation et que la révision est nécessaire pour remédier à cette violation; dans ce
-cas, la demande en révision doit être introduite au plus tard nonante jours
-après que l’arrêt de la Cour européenne des droits de l’homme est devenu
-définitif au sens de l’art. 44 de cette Convention.
+l’homme et des libertés fondamentales du 4 novembre 195036, ou de ses protocoles, qu’une indemnité est inapte à remédier aux effets de la violation et
+que la révision est nécessaire pour remédier à cette violation; dans ce cas, la
+demande en révision doit être introduite au plus tard nonante jours après que
+l’arrêt de la Cour européenne des droits de l’homme est devenu définitif au
+sens de l’art. 44 de cette Convention.
 
 Art. 232, al. 1 et 3
 1 La demande en révision doit être déposée par écrit auprès du Tribunal pénal fédé-
@@ -1126,8 +1159,11 @@ aux parties la possibilité d’assister à l’administration des preuves.
 Art. 236
 Si la demande en révision est fondée, la cour des affaires pénales du Tribunal pénal
 fédéral annule le jugement et en rend un nouveau.
+Art. 239, al. 1
+1 Les jugements de la cour des affaires pénales du Tribunal pénal fédéral deviennent
 
-35
+exécutoires:
+36
 
 RS 0.101
 
@@ -1137,10 +1173,6 @@ RS 0.101
 
 Autorités judiciaires fédérales
 
-Art. 239, al. 1
-1 Les jugements de la cour des affaires pénales du Tribunal pénal fédéral deviennent
-
-exécutoires:
 1.
 
 si le délai de recours au Tribunal fédéral est échu sans avoir été utilisé;
@@ -1168,21 +1200,23 @@ Art. 279
 
 compétence, les autorités de poursuite pénale qui ont été saisies en premier lieu
 soumettent l’affaire à la cour des plaintes du Tribunal pénal fédéral.
-2 Un recours peut être interjeté contre la décision portant sur la juridiction de la
-
-Confédération ou d’un canton prise par les autorités cantonales de poursuite pénale
-ou par le procureur général de la Confédération ainsi qu’en cas de retard dans la
-prise d’une telle décision. Les art. 214 à 219 sont applicables par analogie.
+2 Un recours peut être interjeté contre la décision portant sur la juridiction de la Confédération ou d’un canton prise par les autorités cantonales de poursuite pénale ou
+par le procureur général de la Confédération ainsi qu’en cas de retard dans la prise
+d’une telle décision. Les art. 214 à 219 sont applicables par analogie.
 3 En cas de contestations sur l’entraide pénale nationale, les autorités concernées de
 
 la Confédération et des cantons peuvent saisir la cour des plaintes.
 
-10. Loi fédérale du 22 mars 1974 sur le droit pénal administratif36
+10. Loi fédérale du 22 mars 1974 sur le droit pénal administratif37
 Changement d’expressions
-1 Le terme de «Tribunal fédéral» est remplacé par celui de «Tribunal pénal fédéral» à
+1 Le terme de «Tribunal fédéral» est remplacé par celui de «Tribunal pénal fédéral»
 
-l’art. 22, al. 2.
-36
+à l’art. 22, al. 2.
+2 Le terme de «Chambre d’accusation du Tribunal fédéral» est remplacé par celui de
+
+«cour des plaintes du Tribunal pénal fédéral» et celui de «Chambre d’accusation»,
+par celui de «cour des plaintes» aux art. 25, titre marginal et al. 1 à 4, 26, al. 1 à 3,
+37
 
 20
 
@@ -1192,10 +1226,6 @@ Tribunal pénal fédéral
 
 173.71
 
-2 Le terme de «Chambre d’accusation du Tribunal fédéral» est remplacé par celui de
-
-«cour des plaintes du Tribunal pénal fédéral» et celui de «Chambre d’accusation»,
-par celui de «cour des plaintes» aux art. 25, titre marginal et al. 1 à 4, 26, al. 1 à 3,
 27, al. 3, 29, al. 2, 30, al. 5, 33, al. 3, 50, al. 3, 51, al. 6, 88, al. 4, 96, al. 1, 98, al. 2,
 100, al. 4, et 102, al. 3.
 3 Le terme de «Cour pénale fédérale» est remplacé par celui de «cour des affaires
@@ -1204,33 +1234,35 @@ pénales» aux art. 21, al. 3, 81, 82 et 89, al. 1.
 Art. 41, al. 2
 2 Les art. 74 à 85 de la loi fédérale du 15 juin 1934 sur la procédure
 
-pénale37 et l’art. 48 de la loi fédérale de procédure civile fédérale du
-4 décembre 194738 s’appliquent par analogie à l’audition et à
-l’indemnisation des témoins; si un témoin refuse, sans motif légitime,
-de faire une déposition qui lui a été demandée par référence à
-l’art. 292 du code pénal39 et sous la menace des peines qui y sont prévues, il sera déféré au juge pénal pour insoumission à cette décision.
+pénale38 et l’art. 48 de la loi fédérale de procédure civile fédérale du
+4 décembre 194739 s’appliquent par analogie à l’audition et à l’indemnisation des témoins; si un témoin refuse, sans motif légitime, de
+faire une déposition qui lui a été demandée par référence à l’art. 292
+du code pénal40 et sous la menace des peines qui y sont prévues, il
+sera déféré au juge pénal pour insoumission à cette décision.
 Art. 43, al. 2
 2 L’occasion doit être offerte à l’inculpé de s’exprimer sur le choix des
+
 experts et sur les questions à leur poser. Au surplus, les art. 92 à 96 de
-la loi fédérale du 15 juin 1934 sur la procédure pénale40 et l’art. 61 de
-la loi fédérale de procédure civile fédérale du 4 décembre 194741
+la loi fédérale du 15 juin 1934 sur la procédure pénale41 et l’art. 61 de
+la loi fédérale de procédure civile fédérale du 4 décembre 194742
 s’appliquent par analogie à la désignation des experts, ainsi qu’à leurs
 droits et devoirs.
-
 Art. 83, al. 2
 Abrogé
 Art. 93, al. 2
-2 Si l’administration rejette la prétention d’un tiers fondée sur
-l’art. 59, ch. 1, al. 2, du code pénal42 au produit de la réalisation d’un
-objet ou d’une valeur confisqués, elle rend une décision en application de la loi fédérale du 20 décembre 1968 sur la procédure administrative43.
+2 Si l’administration rejette la prétention d’un tiers fondée sur l’art. 59,
 
-37
+ch. 1, al. 2, du code pénal43 au produit de la réalisation d’un objet ou
+d’une valeur confisqués, elle rend une décision en application de la loi
+fédérale du 20 décembre 1968 sur la procédure administrative44.
+
 38
 39
 40
 41
 42
 43
+44
 
 RS 312.0
 RS 273
@@ -1246,7 +1278,7 @@ RS 172.021
 
 Autorités judiciaires fédérales
 
-11. Code pénal militaire du 13 juin 192744
+11. Code pénal militaire du 13 juin 192745
 Art. 223, al. 1 et 2
 1 En cas de conflit de compétence entre la juridiction ordinaire et la
 
@@ -1263,7 +1295,7 @@ b.
 à l’Assemblée fédérale dans les causes jugées par le Tribunal
 pénal fédéral;
 
-12. Procédure pénale militaire du 23 mars 197945
+12. Procédure pénale militaire du 23 mars 197946
 Art. 21
 
 Différends
@@ -1273,20 +1305,20 @@ Art. 136, al. 2
 2 Le tribunal décline d’office sa compétence lorsque la cause ne relève pas de la
 
 juridiction militaire. Les arrêts rendus par le Tribunal pénal fédéral en vertu de
-l’art. 223 du code pénal militaire du 13 juin 192746 lient le tribunal et les parties.
+l’art. 223 du code pénal militaire du 13 juin 192747 lient le tribunal et les parties.
 
-13. Loi du 20 mars 1981 sur l’entraide pénale internationale47
+13. Loi du 20 mars 1981 sur l’entraide pénale internationale48
 Art. 48, al. 2
 2 Un recours peut être déposé devant la cour des plaintes de Tribunal pénal fédéral
 
 dans un délai de dix jours dès la notification écrite du mandat d’arrêt. Les art. 214 à
-219 de la loi fédérale du 15 juin 1934 sur la procédure pénale48 sont applicables par
+219 de la loi fédérale du 15 juin 1934 sur la procédure pénale49 sont applicables par
 analogie.
-44
 45
 46
 47
 48
+49
 
 22
 
@@ -1301,37 +1333,37 @@ Tribunal pénal fédéral
 173.71
 
 14. Loi fédérale du 22 juin 2001 sur la coopération avec la Cour pénale
-internationale49
+internationale50
 Art. 19, al. 4, 1re phrase
 4 Le mandat d’arrêt aux fins de remise peut faire l’objet d’un recours au Tribunal
-pénal fédéral dans un délai de dix jours à compter de la notification écrite. ...
 
+pénal fédéral dans un délai de dix jours à compter de la notification écrite. ...
 Art. 20, al. 2, 4e phrase
 2 … La décision du service central peut faire l’objet d’un recours au Tribunal pénal
+
 fédéral dans un délai de dix jours à compter de la notification écrite. ...
 
 15. Arrêté fédéral du 21 décembre 1995 relatif à la coopération
 avec les tribunaux internationaux chargés de poursuivre les violations
-graves du droit international humanitaire50
+graves du droit international humanitaire51
 Art. 12, al. 2
 2 Un recours peut être déposé devant la cour des plaintes du Tribunal pénal fédéral
-
 dans un délai de dix jours dès la notification écrite du mandat d’arrêt. Les art. 214 à
-219 de la loi fédérale du 15 juin 1934 sur la procédure pénale51 sont applicables par
+219 de la loi fédérale du 15 juin 1934 sur la procédure pénale52 sont applicables par
 analogie.
 
 16. Loi fédérale du 7 octobre 1994 sur les Offices centraux
-de police criminelle de la Confédération52
+de police criminelle de la Confédération53
 Art. 4, al. 2
 2 L’autorité supérieure hiérarchiquement arbitre les différends au sein de l’adminis-
 
 tration fédérale; la cour des plaintes du Tribunal pénal fédéral arbitre les différends
 entre autorités de la Confédération et autorités des cantons.
 
-49
 50
 51
 52
+53
 
 RS 351.6
 RS 351.20
@@ -1345,7 +1377,7 @@ RS 360
 Autorités judiciaires fédérales
 
 17. Loi fédérale du 23 septembre 1953 sur la navigation maritime
-sous pavillon suisse53
+sous pavillon suisse54
 Art. 15, al. 1
 1 Les
 
@@ -1356,7 +1388,7 @@ soit prévue la compétence du Tribunal pénal fédéral ou celle des tribunaux 
 présente loi appartient au canton de Bâle-Ville.
 
 18. Loi fédérale du 6 octobre 2000 sur la surveillance de la
-correspondance par poste et télécommunication54
+correspondance par poste et télécommunication55
 Art. 7, al. 1, let. a
 1 L’ordre de surveillance doit être transmis pour autorisation à l’autorité suivante:
 
@@ -1365,20 +1397,20 @@ a.
 au président de la cour des plaintes du Tribunal pénal fédéral, s’il émane
 d’une autorité civile de la Confédération;
 
-19. Loi du 22 mars 1991 sur la radioprotection55
+19. Loi du 22 mars 1991 sur la radioprotection56
 Art. 46, al. 1
 1 Les délits visés à l’art. 43 relèvent du Tribunal pénal fédéral.
 
 20. Loi fédérale du 8 juin 1923 sur les loteries et les paris
-professionnels56
+professionnels57
 Art. 51
 V. Contestation
 en matière de for
 
-53
 54
 55
 56
+57
 
 24
 
@@ -1393,7 +1425,7 @@ Tribunal pénal fédéral
 
 173.71
 
-21. Loi du 4 février 1919 sur les cautionnements57
+21. Loi du 4 février 1919 sur les cautionnements58
 Art. 20, al. 1
 1 Les organes, représentants et auxiliaires d’une société qui, intention-
 
@@ -1401,7 +1433,7 @@ nellement, omettent de faire à l’autorité de surveillance des communications
 inexactes, sont punis par le Tribunal pénal fédéral de l’emprisonnement jusqu’à deux ans ou de l’amende jusqu’à 20 000 francs. Ces
 deux peines peuvent être cumulées.
 
-57
+58
 
 RS 961.02
 
