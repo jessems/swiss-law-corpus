@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Ordinanza del 20 settembre 1999 sull'agevolazione doganale secondo l'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OAD"
 lang: "it"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20040101-it-pdf-a.pdf"
+version: "2004-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20040401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20040401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’agevolazione doganale secondo l’impiego
 631.146.31
 
 (Ordinanza sulle agevolazioni doganali, OADo)
-del 20 settembre 1999 (Stato 27 gennaio 2004)
+del 20 settembre 1999 (Stato 13 aprile 2004)
 
 Il Dipartimento federale delle finanze,
 visto il decreto del Consiglio federale del 21 luglio 19421
@@ -242,8 +242,8 @@ peso lordo
 
 20.––
 
-Nuovo testo giusta il n. I dell'O del DFF del 22 dic. 2003 (RU 2004 81). Aggiornato dal n.
-I dell'O del DFF del 14 gen. 2004 (RU 2004 453).
+Nuovo testo giusta il n. I dell’O del DFF del 22 dic. 2003 (RU 2004 81). Aggiornato dal
+n. I delle O del DFF del 14 gen. 2004 (RU 2004 453) e del 31 mar. 2004 (RU 2004 1841).
 
 3
 
@@ -987,7 +987,7 @@ foraggiamento
 
 1.50
 10.—
-5.050
+4.25
 
 9
 
@@ -1115,7 +1115,7 @@ favore
 Fr. / 100 kg
 peso lordo
 
-6.10
+5.30
 
 1.85
 
@@ -2113,10 +2113,11 @@ Indicare nella dichiarazione per
 l’importazione il nome del prodotto
 secondo il permesso della stazione
 federale di ricerche per la produzione
-animale.
+animale e lattiere8.
 2903.
 Cloroformio (triclorometano)
 13 00 tecnico
+
 3823.
 
 11 90
@@ -2145,16 +2146,13 @@ Altre lastre, altri fogli e pellicole di
 4105.
 4106.
 
+8
+
 20
 
 Cuoi umidi sottoposti a preconciatura,
 10 00 d’un tenore in acqua superiore al 50 %
 19 00 in peso
-10 00
-21 00
-31 00
-40 00
-91 00
 
 Impiego
 
@@ -2208,6 +2206,15 @@ i lati
 per la concia
 
 10.—
+
+10 00
+21 00
+31 00
+40 00
+91 00
+
+La designazione dell’unità amministrativa è stata stralciata giusta l’art. 4a dell’O del
+15 giu. 1998 sulle pubblicazioni ufficiali (RS 170.512.1).
 
 —.30
 
