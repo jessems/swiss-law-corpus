@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/427"
 title: "Ordonnance du DFAE du 20 septembre 2002 concernant l'ordonnance sur le personnel de la Confédération (O-OPers - DFAE)"
 short: "O-OPers-DFAE"
 lang: "fr"
-version: "2002-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/427/20021001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-427-20021001-fr-pdf-a.pdf"
+version: "2003-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/427/20030701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-427-20030701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de la Confédération
 172.220.111.343.3
 
 (O-OPers – DFAE)
-du 20 septembre 2002 (Etat le 24 septembre 2002)
+du 20 septembre 2002 (Etat le 13 mai 2003)
 
 Le Département fédéral des affaires étrangères (DFAE),
 en accord avec le Département fédéral des finances (DFF),
@@ -37,10 +37,11 @@ Champ d’application
 
 tant sur certaines dispositions, au personnel soumis à la discipline des transferts du
 DFAE (département).
-2 Elle s’applique par analogie aux autres membres du personnel du département affectés à l’étranger ainsi qu’au personnel d’autres départements affectés à l’étranger
+2 Elle s’applique par analogie aux autres membres du personnel du département
+
+affectés à l’étranger ainsi qu’au personnel d’autres départements affectés à l’étranger
 pour autant que ceci soit prévu dans leur contrat de travail ou dans une convention
 conclue entre le département et le service compétent.
-
 Art. 2
 
 Rapports de service
@@ -100,7 +101,8 @@ d.
 
 Personne accompagnante: conjoint ou partenaire de l’employé soumis à la
 discipline des transferts dans la mesure où il vit en ménage commun avec
-l’employé et l’accompagne dans son transfert; de plus, le partenaire doit satisfaire aux dispositions de l’art. 116;
+l’employé et l’accompagne dans son transfert; de plus, le partenaire doit
+satisfaire aux dispositions de l’art. 116;
 
 e.
 
@@ -290,11 +292,10 @@ la convention se fait par voie de correspondance.
 2 Le chef d’une division politique évalue les prestations des chefs de mission pour
 
 lesquels il est compétent sur la base d’une auto-évaluation écrite du chef de mission.
-L’évaluation des prestations intervient par voie de correspondance en cas
-d’éloignement géographique du lieu d’affectation.
+L’évaluation des prestations intervient par voie de correspondance en cas d’éloignement géographique du lieu d’affectation.
 3 Les chefs de mission peuvent évaluer des prestations et passer les conventions
-
 d’objectifs des chefs de mission qui leur sont subordonnés par voie de correspondance.
+
 Art. 12
 
 Evaluation du potentiel
@@ -348,7 +349,8 @@ se déclarer prêt à se soumettre à la discipline des transferts.
 
 2 Les candidats au service diplomatique doivent, en plus des conditions énumérées à
 
-l’al. 1, avoir effectué des études universitaires complètes suisses conclues par une licence ou par un doctorat, ou pouvoir faire état d’une formation équivalente.
+l’al. 1, avoir effectué des études universitaires complètes suisses conclues par une
+licence ou par un doctorat, ou pouvoir faire état d’une formation équivalente.
 3 Les candidats au service consulaire doivent, en plus des conditions énumérées dans
 
 l’al. 1, posséder une formation technique reconnue par la Confédération, être titulaire d’un certificat de maturité, ou pouvoir faire état d’une formation équivalente.
@@ -373,17 +375,20 @@ Autres nationalités
 
 L’autorité compétente d’après l’art. 4 (autorité de nomination) ne peut engager pour
 une durée indéterminée une personne qui ne possède pas exclusivement la nationalité suisse que si cette personne peut attester:
-a.
 
 4
-
-qu’elle a définitivement renoncé à son autre nationalité, ou
 
 RS 120.4
 
 5
 
 172.220.111.343.3
+
+Personnel fédéral
+
+a.
+
+qu’elle a définitivement renoncé à son autre nationalité, ou
 
 b.
 
@@ -392,8 +397,6 @@ en raison des dispositions légales de l’Etat concerné.
 
 Section 2
 Art. 16
-
-Personnel fédéral
 
 Emploi dans les services de carrière
 Concours d’admission
@@ -416,8 +419,9 @@ Commissions d’admission
 et une commission pour l’admission au service consulaire. Il règle l’organisation et
 la procédure des commissions d’admission.
 2 Les commissions comptent 20 membres au maximum.
-3 Elles évaluent les candidats lors de l’examen d’entrée du point de vue de leurs aptitudes générales aux services de carrières et se prononcent, à l’issue de la formation
-interne et après l’examen final, sur l’engagement de durée indéterminée dans le service diplomatique ou dans le service consulaire.
+3 Elles évaluent les candidats lors de l’examen d’entrée du point de vue de leurs
+aptitudes générales aux services de carrières et se prononcent, à l’issue de la formation interne et après l’examen final, sur l’engagement de durée indéterminée dans le
+service diplomatique ou dans le service consulaire.
 
 Art. 18
 
@@ -561,6 +565,8 @@ Promotions
 bande de fonction supérieure comme indiqué dans l’annexe 2.
 3 Une promotion peut intervenir au plus tôt après:
 
+8
+
 a.
 
 deux ans de classe de salaire pour les promotions jusqu’à la 20e classe de
@@ -571,17 +577,13 @@ b.
 trois ans de classe de salaire pour les promotions à la 22e classe de salaire ou
 à une classe de salaire supérieure.
 
-4 Lorsque la dernière promotion n’a pas pris effet au début d’une année civile, la du-
-
-rée minimum d’après l’al. 3 peut être réduite de trois mois au maximum.
-
-8
-
 Ordonnance sur le personnel de la Confédération - O du DFAE
 
 172.220.111.343.3
 
-5 Dans des cas particuliers et après audition de la commission de promotion compétente, la durée minimum selon l’al. 3, let. b, peut être réduite d’un an au maximum.
+4 Lorsque la dernière promotion n’a pas pris effet au début d’une année civile, la
+durée minimum d’après l’al. 3 peut être réduite de trois mois au maximum.
+5 ...5
 
 Art. 28
 
@@ -589,7 +591,6 @@ Evolution du salaire
 (art. 39 OPers)
 
 1 La base de calcul de l’évolution annuelle du salaire en raison des prestations et de
-
 l’expérience est le montant maximum pour l’échelon d’évaluation A de la classe de
 salaire la plus élevée de la bande de fonction concernée.
 2 Les employés qui sont promus dans une bande de fonction supérieure reçoivent
@@ -637,6 +638,10 @@ salaire inférieure.
 4 Si le nombre d’employés qualifiés pour une fonction plus élevée dépasse le nombre de postes correspondant aux besoins du service dans cette fonction, les employés
 les plus qualifiés seront promus.
 
+5
+
+Abrogé par le ch. I de l’O du DFAE du 8 avril 2003 (RO 2003 1019).
+
 9
 
 172.220.111.343.3
@@ -653,10 +658,9 @@ Art. 32
 
 Commissions de promotion
 
-1 Les
+1 Les commissions de promotions suivantes émettent leurs recommandation à l’in-
 
-commissions de promotions suivantes émettent leurs recommandation à
-l’intention du service compétent:
+tention du service compétent:
 a.
 
 commission de promotion I pour les employés du service diplomatique ainsi
@@ -665,8 +669,7 @@ supérieures;
 
 b.
 
-commission de promotion II pour les autres employés des services de
-carrière.
+commission de promotion II pour les autres employés des services de carrière.
 
 2 Le département règle l’organisation et la composition des commissions de promo-
 
@@ -685,7 +688,8 @@ fonction, ils reçoivent le salaire précédent (sans une éventuelle allocation
 maximum pendant quatre ans, à condition que l’affectation à la nouvelle fonction ne
 soit pas fondée sur l’évaluation des prestations ou des aptitudes. Après ce délai, le
 salaire est fixé d’après l’évaluation des prestations ou selon l’attribution du poste à
-une bande de fonction déterminée. Les cas particuliers d’après l’al. 3 demeurent réservés.
+une bande de fonction déterminée. Les cas particuliers d’après l’al. 3 demeurent
+réservés.
 3 Dans des cas particuliers, le département peut attribuer un poste des bandes de
 
 fonction 3 à 5 du service diplomatique à un employé classé dans une bande de fonction supérieure à condition que le contingent de postes de cette bande de fonction ne
@@ -736,12 +740,11 @@ la DRE pour les fonctions des classes de salaire 1 à 31.
 Section 3
 Allocations salariales pour les employés affectés à l’étranger
 Art. 36
-1 Sur demande de la représentation à l’étranger et après entente avec la division po-
+1 Sur demande de la représentation à l’étranger et après entente avec la division
 
-litique compétente, la DRE peut verser une allocation spéciale en compensation des
-inconvénients non pris en compte par ailleurs pour le séjour à l’étranger nécessaire
-en raison des exigences du service des employés soumis à la discipline des transferts
-ou affectés à l’étranger, leurs personnes accompagnantes et enfants au lieu
+politique compétente, la DRE peut verser une allocation spéciale en compensation
+des inconvénients non pris en compte par ailleurs pour le séjour à l’étranger nécessaire en raison des exigences du service des employés soumis à la discipline des
+transferts ou affectés à l’étranger, leurs personnes accompagnantes et enfants au lieu
 d’affectation, lorsqu’il y a lieu de tenir compte d’un mise en danger accrue de la vie
 et de l’intégrité corporelle.
 2 L’allocation correspond au maximum à la valeur de dix points d’inconvénients
@@ -764,7 +767,8 @@ Prestations en cas d’accident professionnel
 (art. 63 OPers)
 
 1 En cas d’accident professionnel entraînant des lésions corporelles ou l’invalidité
-ou en cas d’atteinte à la santé due à une maladie professionnelle assimilable à un accident professionnel, la personne concernée a droit à:
+ou en cas d’atteinte à la santé due à une maladie professionnelle assimilable à un
+accident professionnel, la personne concernée a droit à:
 
 a.
 
@@ -774,7 +778,7 @@ d’incapacité complète de travail, jusqu’au décès;
 b.
 
 la part du salaire déterminant correspondant au degré d’invalidité selon la loi
-sur l’assurance-accidents du 20 mars 1981 (LAA)5, en cas d’incapacité partielle de travail.
+sur l’assurance-accidents du 20 mars 1981 (LAA)6, en cas d’incapacité partielle de travail.
 
 2 L’employeur peut verser une prestation discrétionnaire dans les cas d’atteintes à la
 personne couverts par l’al. 1, let. a.
@@ -788,7 +792,7 @@ Autres prestations
 
 selon les principes de la LAA et contribue aux frais des obsèques selon l’art. 26,
 al. 4, de l’ordonnance du DFF concernant l’ordonnance du 6 décembre 2001 sur le
-personnel de la Confédération6 (O-OPers), lorsque des personnes accompagnantes et
+personnel de la Confédération7 (O-OPers), lorsque des personnes accompagnantes et
 des enfants vivant en ménage commun, souffrent d’accidents ou maladies couverts
 par les art. 39 et 40, pour autant qu’ils aient droit à l’allocation pour charge
 d’assistance.
@@ -802,8 +806,8 @@ Accidents professionnels
 Sont considérés comme accidents professionnels pour les employés affectés à
 l’étranger en particulier les accidents qui surviennent:
 
-5
 6
+7
 
 12
 
@@ -1007,11 +1011,13 @@ sur le compte de congé sabbatique des employés.
 
 de transferts. Dans des cas particuliers, la DRE peut autoriser la prise d’un congé
 sabbatique à un autre moment.
-4 Le crédit de temps est converti en jours de congé sabbatique sur la base d’une durée hebdomadaire de travail de 41 heures.
-5 Les al. 3 à 5 de l’art. 34 O-OPers7 demeurent réservés.
+4 Le crédit de temps est converti en jours de congé sabbatique sur la base d’une
+durée hebdomadaire de travail de 41 heures.
+5 Les al. 3 à 5 de l’art. 34 O-OPers8 demeurent réservés.
 6 Les prestations du département pendant un congé sabbatique s’orientent en fonction du lieu d’affectation Berne. Celui qui ne prend pas le congé sabbatique à
-l’occasion d’un transfert peut demander à la DRE, dans des cas motivés, que le département assume les éventuels frais fixes au lieu d’affectation pendant la durée du
-congé sabbatique.
+l’occasion d’un transfert peut demander à la DRE, dans des cas motivés, que le
+département assume les éventuels frais fixes au lieu d’affectation pendant la durée
+du congé sabbatique.
 
 Art. 52
 
@@ -1022,7 +1028,7 @@ Heures d’appoint et heures supplémentaires
 
 hebdomadaire de travail d’après l’art. 47 est dépassée.
 
-7
+8
 
 RS 172.220.111.31
 
@@ -1072,11 +1078,9 @@ l’étranger, les jours de congé restants sont compensés.
 
 l’étranger, les jours de compensation selon l’art. 64, al. 2, OPers seront réduits en
 proportion.
-5 Si les exigences du service interdisent d’accorder des jours de congé, ceux-ci se-
-
-ront compensés par des congés de même durée.
+5 Si les exigences du service interdisent d’accorder des jours de congé, ceux-ci
+seront compensés par des congés de même durée.
 6 Les chefs des représentations à l’étranger décident du moment de la compensation.
-
 Celle-ci intervient en règle générale dans un délai de trois mois, mais toujours avant
 un transfert.
 
@@ -1133,7 +1137,8 @@ les chefs des représentations à l’étranger pour les employés qui leur sont
 subordonnés.
 
 2 La compétence pour l’octroi des congés des autres employés se règle d’après
-l’art. 9. Ces services peuvent déléguer cette compétence pour les employés des représentations à l’étranger aux chefs de ces représentations.
+l’art. 9. Ces services peuvent déléguer cette compétence pour les employés des
+représentations à l’étranger aux chefs de ces représentations.
 
 Section 2
 Art. 56
@@ -1203,7 +1208,8 @@ Service militaire ou service civil
 
 Le droit supplémentaire aux vacances à l’étranger par rapport au droit aux vacances
 en Suisse sera réduit du nombre de jours de services accomplis par les employés qui
-accomplissent volontairement un service militaire ou civil obligatoire pour les employés domiciliés en Suisse.
+accomplissent volontairement un service militaire ou civil obligatoire pour les
+employés domiciliés en Suisse.
 
 Section 3
 Congé pour employés à l’étranger
@@ -1213,10 +1219,10 @@ des transferts, en particulier pour les activités et événements mentionnés d
 l’annexe 3.
 2 En cas de mariage, naissance, décès, ainsi qu’en cas de maladie et d’accident
 
-d’après l’art. 40, al. 3, O-OPers8, le congé peut être prolongé de quatre jours au
+d’après l’art. 40, al. 3, O-OPers9, le congé peut être prolongé de quatre jours au
 maximum pour tenir compte de la durée du voyage.
 
-8
+9
 
 18
 
@@ -1321,7 +1327,7 @@ Personnel fédéral
 Indemnités versées pour les voyages en avion à l’étranger
 (art. 72, al. 2, let. b, OPers)
 
-1 L’art. 47 O-OPers9 s’applique par analogie aux voyages de service en avion à
+1 L’art. 47 O-OPers10 s’applique par analogie aux voyages de service en avion à
 l’étranger.
 2 Pour les voyages payés d’après l’art. 61, al. 2, let. f à i, le prix d’un billet de la
 classe «Economy» est remboursé. En présence de motifs prépondérants, la DRE peut
@@ -1340,9 +1346,10 @@ Art. 66
 Indemnités versées pour l’hébergement en Suisse
 (art. 72, al. 2, let. a, OPers; art. 44 O-OPers)
 
-1 L’hébergement à l’extérieur avec petit déjeuner est remboursé à raison de 180
+1 L’hébergement
 
-francs en chambre simple et de 230 francs en chambre double.
+à l’extérieur avec petit déjeuner est remboursé à raison de
+180 francs en chambre simple et de 230 francs en chambre double.
 2 L’hébergement privé avec petit déjeuner est remboursé par un forfait de 30 francs.
 
 Art. 67
@@ -1354,7 +1361,6 @@ Indemnités versées pour l’hébergement et les repas à l’étranger
 
 l’étranger en tentant compte des frais usuels raisonnables de l’endroit.
 2 Lorsqu’elle n’a fixé aucun remboursement, les frais effectifs sont remboursés à
-
 condition que la représentation à l’étranger ait procédé à la réservation.
 3 L’hébergement privé avec petit déjeuner est remboursé par un forfait de 30 francs.
 
@@ -1369,7 +1375,7 @@ ou de participants externes aux concours d’admission
 Sur demande, la DRE peut rembourser les frais entraînés par la présentation ou par
 l’examen d’entrée des personnes externes qui posent leur candidature à un poste ou
 
-9
+10
 
 20
 
@@ -1380,7 +1386,7 @@ Ordonnance sur le personnel de la Confédération - O du DFAE
 172.220.111.343.3
 
 qui participent à un concours d’admission. Le remboursement est fixé d’après les
-art. 43 à 45 O-OPers10 et d’après l’art. 67.
+art. 43 à 45 O-OPers11 et d’après l’art. 67.
 Art. 69
 
 Remboursement des frais de participants internes aux concours
@@ -1406,24 +1412,29 @@ Remboursement de frais spéciaux en relation avec des affectations
 de longue durée à l’étranger
 (art. 81 et 82, al. 3, let. a, OPers)
 
-1 En cas d’affectation de longue durée, les employés ont les droits prévus par les art.
+1 En cas d’affectation de longue durée, les employés ont les droits prévus par les
 
-43 à 48 O-OPers11 et par les art. 63 à 67.
+art. 43 à 48 O-OPers12 et par les art. 63 à 67.
 2 Le fret aérien, l’indemnité forfaitaire pour défendre des intérêts, l’indemnité pour
+
 frais d’installation et d’équipement et les voyages de visite sont indemnisés dans le
 cadre de la présente ordonnance.
 
 Section 4
 Remboursement des frais en relation avec les voyages d’inspection
 Art. 72
-1 Sont comme voyages d’inspection les voyages des employés de l’inspection diplomatique ou de l’inspection consulaire et financière dans le but d’inspecter les représentations à l’étranger.
+1 Sont
+
+comme voyages d’inspection les voyages des employés de l’inspection
+diplomatique ou de l’inspection consulaire et financière dans le but d’inspecter les
+représentations à l’étranger.
 2 Pour les voyages d’inspection, les employés ont droit aux indemnités prévues par
 
-les art. 43 à 48 O-OPers12 et par les art. 63 à 67.
+les art. 43 à 48 O-OPers13 et par les art. 63 à 67.
 
-10
 11
 12
+13
 
 RS 172.220.111.31
 RS 172.220.111.31
@@ -1443,7 +1454,7 @@ les employés de la DDC
 Art. 73
 1 Des indemnités selon l’art. 19, al. 2, de la loi du 24 mars 2000 sur le personnel de
 
-la Confédération (Lpers) 13 peuvent être versées en cas de résiliation des rapports de
+la Confédération (Lpers)14 peuvent être versées en cas de résiliation des rapports de
 travail des employés de la DDC dans les cas suivants:
 a.
 
@@ -1485,7 +1496,7 @@ Indemnité de résidence
 
 L’indemnité de résidence n’est pas versée.
 
-13
+14
 
 22
 
@@ -1520,7 +1531,7 @@ le travail effectuée lors des neuf jours de fêtes générales déterminés par
 DRE d’après l’art. 53, al. 2.
 
 2 L’indemnité pour le travail effectué le dimanche est régie par l’art. 12, al. 1,
-O-OPers14.
+O-OPers15.
 
 Art. 78
 
@@ -1543,11 +1554,12 @@ Prestations en cas d’emploi à temps partiel
 1 Les employés à temps partiel reçoivent la part de l’indemnité pour inconvénients,
 
 de l’indemnité de mobilité et du forfait pour travail de relations publiques correspondant à leur degré d’occupation.
-2 Si le degré d’occupation est de moins de 80 %, les indemnités suivantes seront réduites de la différence entre 80 % et le degré d’occupation:
+2 Si le degré d’occupation est de moins de 80 %, les indemnités suivantes seront
 
+réduites de la différence entre 80 % et le degré d’occupation:
 a.
 
-14
+15
 
 frais accessoires pendant le transfert (art. 90);
 
@@ -1629,7 +1641,8 @@ Réduction
 (art. 81 OPers)
 
 L’indemnité pour inconvénients est réduite, pour chaque année suivante, de 20 % de
-son montant initial après cinq années de séjour au même lieu d’affectation. La réduction prend effet le 1er janvier de l’année suivante.
+son montant initial après cinq années de séjour au même lieu d’affectation. La
+réduction prend effet le 1er janvier de l’année suivante.
 
 Section 3
 Art. 84
@@ -1749,9 +1762,9 @@ f.
 
 frais d’installation et d’équipement.
 
-2 Les frais d’après l’al. 1, let. e et f, font l’objet d’une indemnité forfaitaire. Les in-
+2 Les frais d’après l’al. 1, let. e et f, font l’objet d’une indemnité forfaitaire. Les
 
-demnités forfaitaires pour les frais d’installation et d’équipement dépendent de la
+indemnités forfaitaires pour les frais d’installation et d’équipement dépendent de la
 classe de salaire des employés, de la taille de leur ménage et du degré d’équipement
 de la nouvelle résidence.
 Art. 91
@@ -1815,7 +1828,8 @@ Voyages pour suivre un traitement médical
 (art. 82, al. 3, let. a, OPers)
 
 1 Les frais de voyage sont remboursés lorsque le voyage de l’employé, des personnes
-accompagnantes ou des enfants dans le but de suivre un traitement médical a été approuvé par le service médical de l’administration générale de la Confédération.
+accompagnantes ou des enfants dans le but de suivre un traitement médical a été
+approuvé par le service médical de l’administration générale de la Confédération.
 2 Pour
 
 les voyages en Suisse, les frais de voyage sont remboursés du lieu
@@ -1837,7 +1851,8 @@ Droit
 1 Les employés soumis à la discipline des transferts ont droit pour chaque année de
 
 séjour au lieu d’affectation à l’étranger au remboursement d’un voyage de vacances
-en Suisse. Ce droit est également accordé aux personnes accompagnantes et aux enfants.
+en Suisse. Ce droit est également accordé aux personnes accompagnantes et aux
+enfants.
 27
 
 172.220.111.343.3
@@ -1962,14 +1977,11 @@ Remboursement des frais de représentation des employés à
 l’étranger
 (art. 82, al. 3, let. a, OPers)
 
-1 Les
+1 Les dépenses encourues par les employés à des fins de représentation sont rem-
 
-dépenses encourues par les employés à des fins de représentation sont
-remboursées avec l’accord du chef de la représentation à l’étranger.
-
-2 L’étendue et la forme des tâches de représentation des employés et de leurs
-personnes accompagnantes sont fixées dans une convention passée entre les chefs
-des représentations à l’étranger et les employés.
+boursées avec l’accord du chef de la représentation à l’étranger.
+2 L’étendue et la forme des tâches de représentation des employés et de leurs personnes accompagnantes sont fixées dans une convention passée entre les chefs des
+représentations à l’étranger et les employés.
 
 29
 
@@ -1983,15 +1995,14 @@ Remboursement des frais de représentation des employés auprès des
 missions multilatérales à Genève
 (art. 82, al. 3, let. a et c, OPers)
 
-1 Les dépenses encourues par les employés auprès des missions multilatérales à Ge-
+1 Les dépenses encourues par les employés auprès des missions multilatérales à
 
-nève qui assument des tâches de représentation sont remboursées.
+Genève qui assument des tâches de représentation sont remboursées.
 2 Sur proposition des chefs des missions, la DRE décide à quels employés des tâches
 
 de représentation sont confiées.
-3 La DRE fixe le montant du remboursement des frais d’après la fonction et les tâ-
-
-ches de représentation des employés ainsi que des obligations de représentation de
+3 La DRE fixe le montant du remboursement des frais d’après la fonction et les
+tâches de représentation des employés ainsi que des obligations de représentation de
 leurs personnes accompagnantes.
 
 Section 11
@@ -2032,10 +2043,9 @@ Art. 106
 Catégories et échelons de fonction
 (art. 82, al. 3, let. c, OPers)
 
-1 La DRE range en quatre catégories les lieux d’affectation selon les priorités du dé-
+1 La DRE range en quatre catégories les lieux d’affectation selon les priorités du
 
-partement dans la gestion des relations extérieures et en tenant compte des structures
-des frais au lieu d’affectation. Les indemnités forfaitaires pour le travail de relations
+département dans la gestion des relations extérieures et en tenant compte des structures des frais au lieu d’affectation. Les indemnités forfaitaires pour le travail de
 
 30
 
@@ -2043,8 +2053,7 @@ Ordonnance sur le personnel de la Confédération - O du DFAE
 
 172.220.111.343.3
 
-publiques des chefs des représentations à l’étranger reposent sur cette
-classification. L’annexe 4 précise les montants.
+relations publiques des chefs des représentations à l’étranger reposent sur cette classification. L’annexe 4 précise les montants.
 2 Sur proposition des chefs des représentations à l’étranger, la DRE alloue aux
 
 employés chargés d’un travail de relations publiques l’un des treize échelons de
@@ -2127,7 +2136,8 @@ b.
 en cas de baisse de l’indice, au début du trimestre qui suit la date du relevé
 des prix.
 
-2 L’adaptation au pouvoir d’achat intervient entre les modifications périodiques selon l’évolution du taux de change et des prix.
+2 L’adaptation au pouvoir d’achat intervient entre les modifications périodiques
+selon l’évolution du taux de change et des prix.
 
 Section 13
 Art. 112
@@ -2222,9 +2232,9 @@ Remboursement
 (art. 85 OPers)
 
 1 Les prêts doivent être remboursés par mensualités en quatre ans au plus.
-2 Le solde du prêt est immédiatement exigible en cas d’aliénation de l’objet pour le-
+2 Le solde du prêt est immédiatement exigible en cas d’aliénation de l’objet pour
 
-quel le prêt a été accordé.
+lequel le prêt a été accordé.
 3 En cas de résiliation du bail pour le dépôt de garantie duquel un prêt a été accordé,
 
 le solde est exigible dès le remboursement du dépôt et des intérêts éventuels.
@@ -2265,9 +2275,10 @@ de vie commune naît au plus tôt 24 mois après l’extinction d’un droit pr�
 partir du transfert suivant. Est déterminant le moment de la communication à la DRE
 de la dissolution d’un partenariat de vie commune.
 3 Le droit est échu quand la personne accompagnante peut faire valoir un droit propre à des indemnités en raison d’un rapport de travail avec la Confédération.
-4 L’allocation pour personnes accompagnantes sur l’indemnité forfaitaire pour la tenue du ménage d’après l’art. 120 est versée également aux employés élevant seul un
-ou des enfants et qui ont droit à l’allocation pour charges d’entretien à condition que
-les enfants vivent en ménage commun.
+4 L’allocation pour personnes accompagnantes sur l’indemnité forfaitaire pour la
+tenue du ménage d’après l’art. 120 est versée également aux employés élevant seul
+un ou des enfants et qui ont droit à l’allocation pour charges d’entretien à condition
+que les enfants vivent en ménage commun.
 
 Art. 118
 
@@ -2292,9 +2303,9 @@ Allocation pour personnes accompagnantes
 sur l’indemnité forfaitaire pour la tenue du ménage
 (art. 82, al. 3, let. a, 114, al. 3, OPers)
 
-1 L’allocation pour personnes accompagnantes sur l’indemnité forfaitaire pour la te-
+1 L’allocation pour personnes accompagnantes sur l’indemnité forfaitaire pour la
 
-nue du ménage se monte à 8975 francs par an.
+tenue du ménage se monte à 8975 francs par an.
 2 La réduction de l’allocation est régie par l’art. 89.
 
 Art. 121
@@ -2308,7 +2319,6 @@ forfaitaire pour le travail de relations publiques
 employés ont droit à une allocation pour personnes accompagnantes sur
 l’indemnité forfaitaire pour le travail de relations publiques lorsque leurs personnes
 accompagnantes prennent part au travail de relations publiques d’après les dispositions d’une convention à cet effet.
-
 2 Le montant de l’allocation est fixé dans l’annexe 4.
 3 La réduction et la restitution de l’allocation sont régies par l’art. 107.
 
@@ -2368,7 +2378,8 @@ Montant de la participation
 1 Si le revenu de l’activité lucrative de la personne accompagnante se monte à
 
 16 800 francs par an au maximum, le département participe à ses frais de prévoyance professionnelle à raison de 6600 francs.
-2 Il n’y a pas de participation du département aux frais si le revenu de l’activité lucrative de la personne accompagnante dépasse 44 000 francs par an.
+2 Il n’y a pas de participation du département aux frais si le revenu de l’activité
+lucrative de la personne accompagnante dépasse 44 000 francs par an.
 3 Si le revenu de l’activité lucrative de la personne accompagnante se situe entre
 16 800 et 44 000 francs par an, la participation aux frais de prévoyance est réduite
 en proportion.
@@ -2384,7 +2395,8 @@ Personnel fédéral
 Fin de la participation
 (art. 114, al. 3, OPers)
 
-Le droit à la participation aux frais de prévoyance professionnelle de la personne accompagnante s’éteint lorsque:
+Le droit à la participation aux frais de prévoyance professionnelle de la personne
+accompagnante s’éteint lorsque:
 a.
 
 l’employé quitte le service de carrière;
@@ -2457,11 +2469,11 @@ Début et fin des contributions aux frais de formation
 
 obligatoire, mais au plus tôt pour l’année pendant laquelle l’enfant atteint l’âge de
 quatre ans révolus.
-2 Les contributions aux frais de formation sont allouées jusqu’à la maturité ou
-jusqu’à un diplôme de fin d’études correspondant, jusqu’à la fin de la première formation professionnelle, jusqu’à la fin du premier diplôme d’études supérieures ou
+2 Les contributions aux frais de formation sont allouées jusqu’à la maturité ou jus-
+
+qu’à un diplôme de fin d’études correspondant, jusqu’à la fin de la première formation professionnelle, jusqu’à la fin du premier diplôme d’études supérieures ou
 jusqu’à la fin d’une formation professionnelle reposant sur un apprentissage, mais
 au plus tard jusqu’à l’atteinte par l’enfant de l’âge de 25 ans révolus.
-
 Art. 130
 
 Droit aux contributions aux frais de formation en cas de transfert
@@ -2469,7 +2481,8 @@ en Suisse
 (art. 82, al. 3, let. a, 114, al. 3, OPers)
 
 En cas de transfert en Suisse d’employés soumis à la discipline des transferts, les
-contributions aux frais de formation peuvent continuer à être allouées lorsque le niveau de la formation et les conditions scolaires des enfants l’exigent.
+contributions aux frais de formation peuvent continuer à être allouées lorsque le
+niveau de la formation et les conditions scolaires des enfants l’exigent.
 
 Section 3
 
@@ -2487,9 +2500,9 @@ Art. 132
 Discipline des transferts
 (art. 25, al. 4, OPers)
 
-1 Les employés du département soumis à la discipline des transferts peuvent être af-
+1 Les employés du département soumis à la discipline des transferts peuvent être
 
-fectés en tout temps à la centrale ou à l’étranger.
+affectés en tout temps à la centrale ou à l’étranger.
 2 Ils peuvent demander un transfert à un autre lieu d’affectation après l’écoulement
 d’une durée minimum de séjour en des lieux d’affectation aux conditions de vie difficiles ou très difficiles.
 
@@ -2526,7 +2539,8 @@ Comportement au lieu d’affectation
 
 respect des autorités et des ressortissants de l’Etat de résidence. Ils entretiennent les
 relations nécessaires à l’accomplissement de leurs tâches. Ils s’abstiennent de toute
-déclaration et de toute action qui pourraient avoir des effets préjudiciables sur la politique des autorités suisses, notamment sur la politique extérieure.
+déclaration et de toute action qui pourraient avoir des effets préjudiciables sur la
+politique des autorités suisses, notamment sur la politique extérieure.
 2 Ils veillent à ce que les personnes appartenant à leur ménage ne compromettent pas
 l’exercice de leurs fonctions et ne portent pas atteinte aux intérêts de la Suisse.
 
@@ -2581,9 +2595,9 @@ Logement privé
 1 Les employés ont le libre choix de leur logement lorsque aucun logement ne leur
 
 est attribué d’après l’art. 136.
-2 Dans des cas fondés, les chefs des représentations à l’étranger peuvent limiter la li-
+2 Dans des cas fondés, les chefs des représentations à l’étranger peuvent limiter la
 
-berté de choix du logement ou refuser un logement lorsque celui-ci ne répond pas
+liberté de choix du logement ou refuser un logement lorsque celui-ci ne répond pas
 aux exigences de sécurité ou aux exigences de la fonction des employés.
 Art. 138
 
@@ -2602,7 +2616,9 @@ Art. 139
 Voyages dans les Etats avec lesquels la Suisse n’entretient
 pas de relations diplomatiques
 
-Les titulaires d’un passeport diplomatique ou d’un passeport de service doivent obtenir au préalable une autorisation de la DRE pour voyager dans des Etats avec lesquels la Suisse n’entretient pas de relations diplomatiques.
+Les titulaires d’un passeport diplomatique ou d’un passeport de service doivent
+obtenir au préalable une autorisation de la DRE pour voyager dans des Etats avec
+lesquels la Suisse n’entretient pas de relations diplomatiques.
 
 Section 2
 Autorisations et communications en matière de droit du personnel
@@ -2650,7 +2666,8 @@ leur appartenance à une association dont le siège est à l’étranger;
 
 b.
 
-les publications, exposés et déclarations publiques à l’extérieur qui ne résultent pas du service lorsqu’ils concernent la politique extérieure de la
+les publications, exposés et déclarations publiques à l’extérieur qui ne
+résultent pas du service lorsqu’ils concernent la politique extérieure de la
 Suisse ou l’activité du département;
 
 c.
@@ -2673,7 +2690,8 @@ Titres et décorations d’autorités étrangères
 1 Les employés affectés à l’étranger doivent refuser les titres et décorations conférés
 
 par des autorités étrangères.
-2 Si un refus n’est pas possible, ils doivent annoncer à l’instance compétente les titres et décorations reçus des autorités étrangères. Celle-ci décide de la suite à donner.
+2 Si un refus n’est pas possible, ils doivent annoncer à l’instance compétente les
+titres et décorations reçus des autorités étrangères. Celle-ci décide de la suite à donner.
 
 Art. 145
 
@@ -2722,7 +2740,8 @@ Obligation de témoigner
 (art. 94 OPers)
 
 Les employés affectés à l’étranger doivent demander une autorisation si eux-mêmes
-ou leurs personnes accompagnantes sont invités à faire une déposition devant un organe de l’administration de la justice de l’Etat de résidence exigeant de leur part la
+ou leurs personnes accompagnantes sont invités à faire une déposition devant un
+organe de l’administration de la justice de l’Etat de résidence exigeant de leur part la
 renonciation à l’immunité diplomatique ou consulaire.
 
 Chapitre 12 Procédure, opposition et recours
@@ -2749,13 +2768,15 @@ Elimination des divergences d’appréciation
 1 Les employés affectés à l’étranger qui ne sont pas d’accord avec l’évaluation qui
 
 est faite de leurs prestations peuvent demander une réévaluation au supérieur direct
-de leur supérieur d’après l’art. 6 O-OPers15.
-2 Les employés des représentations à l’étranger et des missions multilatérales à Genève évalués par le chef de mission adressent leur demande de réexamen de
-l’évaluation de leurs prestations:
+de leur supérieur d’après l’art. 6 O-OPers16.
+2 Les employés
 
+des représentations à l’étranger et des missions multilatérales à
+Genève évalués par le chef de mission adressent leur demande de réexamen de
+l’évaluation de leurs prestations:
 a.
 
-15
+16
 
 à la division politique compétente pour l’évaluation du personnel du service
 diplomatique et des chefs des représentations consulaires;
@@ -2784,7 +2805,7 @@ Art. 151
 
 Réexamen de l’élimination des divergences
 
-Le réexamen de l’élimination des divergences d’après l’art. 6, al. 2, O-OPers16 est
+Le réexamen de l’élimination des divergences d’après l’art. 6, al. 2, O-OPers17 est
 effectué par:
 a.
 
@@ -2835,7 +2856,7 @@ promotion du point de vue de l’employé concerné.
 commission de promotion compétente qui est consultée par l’instance de recours
 dans le cadre de l’instruction du recours.
 
-16
+17
 
 42
 
@@ -2851,7 +2872,7 @@ Recours interne
 
 Art. 155
 1 Les recours internes d’après l’art. 35 de la loi du 24 mars 2000 sur le personnel de
-la Confédération17 doivent être adressés au service des recours du département, au
+la Confédération18 doivent être adressés au service des recours du département, au
 secrétariat général.
 2 Les employés subordonnés au secrétariat général adressent leurs recours au service
 
@@ -2917,7 +2938,7 @@ voyages d’inspection (art. 70 ss);
 
 m. Salaire et autres prestations en cas de maladie et d’accident et en cas de service militaire et civil des employés à l’étranger (art. 74 et 78);
 
-17
+18
 
 n.
 
@@ -2983,23 +3004,23 @@ Art. 157
 
 a.
 
-le règlement d’exécution I du 21 décembre 200118;
+le règlement d’exécution I du 21 décembre 200119;
 
 b.
 
-le règlement d’exécution II du 6 avril 197618;
+le règlement d’exécution II du 6 avril 197619;
 
 c.
 
-le règlement d’exécution V du 1er janvier 200218;
+le règlement d’exécution V du 1er janvier 200219;
 
 d.
 
-le règlement d’exécution VII du 1er janvier 200218.
+le règlement d’exécution VII du 1er janvier 200219.
 
 2 Les règlements suivants sont modifiés comme suit:
 
-règlement d’exécution III du 1er avril 199718
+règlement d’exécution III du 1er avril 199719
 
 a.
 
@@ -3007,7 +3028,7 @@ Art. 1, 4 à 8 et 9
 Abrogés
 b.
 
-règlement d’exécution IV du 1er janvier 200218
+règlement d’exécution IV du 1er janvier 200219
 
 Art. 10.1, al. 3
 Abrogé
@@ -3021,10 +3042,10 @@ Prise en compte des lieux d’affectation en cas de retraite anticipée
 
 1 Les années de séjour passées avant le 1er janvier 2002 dans des lieux de services
 
-aux conditions de vie difficiles ou très difficiles sont prises en compte en cas de retraite anticipée.
-2 La prise en compte des lieux d’affectation avant 1998 et de 1998 à 2001 se fait sur
-la base des tableaux de points d’indice contenus dans l’annexe 1.
-18
+aux conditions de vie difficiles ou très difficiles sont prises en compte en cas de
+retraite anticipée.
+
+19
 
 44
 
@@ -3032,9 +3053,12 @@ Non publiés dans le RO.
 
 Ordonnance sur le personnel de la Confédération - O du DFAE
 
-Art. 159
-
 172.220.111.343.3
+
+2 La prise en compte des lieux d’affectation avant 1998 et de 1998 à 2001 se fait sur
+la base des tableaux de points d’indice contenus dans l’annexe 1.
+
+Art. 159
 
 Conservation de la classe de salaire précédente
 (art. 33)
@@ -3152,9 +3176,8 @@ Conditions de vie très difficiles
 3.
 
 Pour le calcul des 12 années pondérées, on calcule la différence de points
-entre les valeurs limites «conditions de vie très difficiles» (62 points)
-et «ville de Berne» (95 points), soit 33 points, et on la multiplie par 12
-(= années). Le résultat de 396 points correspond à 12 années pondérées.
+entre les valeurs limites «conditions de vie très difficiles» (62 points) et
+«ville de Berne» (95 points), soit 33 points, et on la multiplie par 12 (= années). Le résultat de 396 points correspond à 12 années pondérées.
 
 4.
 
@@ -3205,90 +3228,7 @@ Droit à l’anticipation de la retraite
 
 47
 
-172.220.111.343.3
-
-Personnel fédéral
-
-Partie 2
-
-Prise en compte des lieux d’affectation avant 1998
-
-Points d’indice pour les affectations avant le 1er janvier 1998
-95
-
-95
-
-95
-
-Conditions de vie normales
-
-74
-
-70
-
-63
-
-Conditions de vie difficiles
-
-56
-
-47
-
-Conditions de vie très difficiles
-
-Zone 1
-
-Zone 2
-
-Zone 3
-
-Zone 4
-
-Zone 5
-
-Zone 6
-
-Zone 7
-
-Zone 9
-
-Annecy
-Besançon
-Bonn
-Bregenz
-Dijon
-Düsseldorf
-Florence
-Francfort
-Freiburg i. Br.
-Gênes
-Cologne
-Luxemburg
-Lyon
-Milan
-Marseille
-Mulhouse
-Munich
-Nice
-Strasbourg
-Stuttgart
-Turin
-Venise
-
-Amsterdam
-Anvers
-Bordeaux
-Berlin
-Bruxelles
-La Haye
-Hambourg
-Hanovre
-Le Havre
-Lille
-Naples
-Rome
-Rotterdam
-Vienne
+48
 
 Athènes
 Atlanta
@@ -3334,6 +3274,44 @@ Varsovie
 Windhoek
 Zagreb
 
+Amsterdam
+Anvers
+Bordeaux
+Berlin
+Bruxelles
+La Haye
+Hambourg
+Hanovre
+Le Havre
+Lille
+Naples
+Rome
+Rotterdam
+Vienne
+
+Annecy
+Besançon
+Bonn
+Bregenz
+Dijon
+Düsseldorf
+Florence
+Francfort
+Freiburg i. Br.
+Gênes
+Cologne
+Luxemburg
+Lyon
+Milan
+Marseille
+Mulhouse
+Munich
+Nice
+Strasbourg
+Stuttgart
+Turin
+Venise
+
 Alger
 Amman
 Brasilia
@@ -3349,6 +3327,37 @@ San José
 Santiago
 Tegucigalpa
 Tel-Aviv
+
+Zone 5
+
+Zone 4
+
+Zone 3
+
+Zone 2
+
+74
+
+Zone 1
+
+95
+Conditions de vie difficiles
+
+95
+
+Conditions de vie normales
+
+95
+
+70
+
+Prise en compte des lieux d’affectation avant 1998
+
+Points d’indice pour les affectations avant le 1er janvier 1998
+
+Partie 2
+
+Personnel fédéral
 
 Abidjan
 Abu Dhabi
@@ -3377,6 +3386,12 @@ Rosario
 Saigon
 Salvador de B.
 
+Zone 6
+
+63
+
+47
+
 Addis-Abeba
 Accra
 Bangkok
@@ -3404,6 +3419,8 @@ Séoul
 Shanghai
 Taipeh
 
+Zone 7
+
 Almaty
 Bagdad
 Bamako
@@ -3425,24 +3442,15 @@ Taschkent
 Téhéran
 Tirana
 
-48
+Zone 9
+
+Conditions de vie très difficiles
+
+56
 
 172.220.111.343.3
 
-Ordonnance sur le personnel de la Confédération - O du DFAE
-
-95
-
-95
-
-95
-
-Conditions de vie normales
-Zone 1
-
-Zone 2
-
-Zone 3
+49
 
 Palma de M.
 Paris
@@ -3456,36 +3464,53 @@ Washington
 Wellington
 Winnipeg
 
-49
-
-74
-
-70
-
-63
-
-Conditions de vie difficiles
-Zone 4
+Zone 3
 
 Zone 5
 
-56
+Zone 4
 
-47
+Zone 2
 
-Conditions de vie très difficiles
-Zone 6
+Zone 1
 
-Zone 7
+70
 
 Singapour
 Skopje
 Santo Domingo
 Yaoundé
 
+Zone 6
+
+63
+
 Tripolis
 
+Zone 7
+
 Zone 9
+
+Conditions de vie très difficiles
+
+56
+
+47
+
+74
+Conditions de vie difficiles
+
+Conditions de vie normales
+
+95
+
+95
+
+95
+
+172.220.111.343.3
+
+Ordonnance sur le personnel de la Confédération - O du DFAE
 
 172.220.111.343.3
 
@@ -4039,7 +4064,7 @@ Copenhague
 Dresde
 Dublin
 Düsseldorf
-Francfort / Main
+Francfort/Main
 Gênes
 Hambourg
 Helsinki
@@ -4384,7 +4409,8 @@ Classe de salaire 20
 
 Employés du service diplomatique qui ont subi avec succès le concours d’admission
 prévu pour le service diplomatique et à qui sont confiées pour la première fois des
-tâches spécialisées correspondant à leur formation dans le domaine de la défense diplomatique des intérêts.
+tâches spécialisées correspondant à leur formation dans le domaine de la défense
+diplomatique des intérêts.
 A1.2
 
 Deuxième secrétaire d’ambassade
@@ -4414,15 +4440,14 @@ Après avoir franchi avec succès les étapes indispensables de développement e
 qualification spécifiques à la carrière:
 Tâches de conduite de niveau moyen dans le domaine de la défense diplomatique
 des intérêts dans un domaine politique, économique, culturel ou autre à la centrale
-
+ou auprès d’une représentation, ou dans le domaine de la gestion des ressources
+diplomatiques à la centrale;
 54
 
 Ordonnance sur le personnel de la Confédération - O du DFAE
 
 172.220.111.343.3
 
-ou auprès d’une représentation, ou dans le domaine de la gestion des ressources
-diplomatiques à la centrale;
 Tâches spécialisées hautement qualifiées dans le domaine de la défense diplomatique des intérêts dans un domaine politique, économique, culturel ou autre à la
 centrale ou auprès des représentations multilatérales.
 A2.1
@@ -4435,7 +4460,8 @@ Classe de salaire 26
 
 Employés du service diplomatique qui, après au moins trois ans d’activité en
 24e classe de salaire se voient confier des tâches avec responsabilités de conduite de
-niveau moyen dans le domaine de la défense diplomatique des intérêts ou, dans certains cas, qui assument en raison de leurs connaissances spécialisées dans un domaine politique, économique, culturel ou autre, des tâches spécialisées hautement
+niveau moyen dans le domaine de la défense diplomatique des intérêts ou, dans certains cas, qui assument en raison de leurs connaissances spécialisées dans un
+domaine politique, économique, culturel ou autre, des tâches spécialisées hautement
 qualifiées dans le domaine de la défense diplomatique des intérêts. En font notamment partie les employés qui:
 –
 
@@ -4561,7 +4587,8 @@ A4
 Bande de fonction 4
 
 Direction de petites représentations diplomatiques avec nombreuses accréditations
-collatérales ou tâches prioritaires de politique extérieure particulièrement importantes pour la Suisse, ou tâches supérieures de conduite dans le domaine de la défense des intérêts et de la gestion des ressources à la centrale.
+collatérales ou tâches prioritaires de politique extérieure particulièrement importantes pour la Suisse, ou tâches supérieures de conduite dans le domaine de la
+défense des intérêts et de la gestion des ressources à la centrale.
 A4.1
 
 Chef de mission
@@ -4607,25 +4634,24 @@ Employés du service diplomatique ayant au moins trois ans d’activité en 33e 
 de salaire à qui sont confiées l’une des fonctions de cadre suivantes:
 –
 
-Direction de l’une des missions suivantes: Abidjan, Ankara, Athènes, Bangkok, Belgrade, Brasilia, Bruxelles (bil. / OTAN), Budapest, Buenos Aires,
+Direction de l’une des missions suivantes: Abidjan, Ankara, Athènes, Bangkok, Belgrade, Brasilia, Bruxelles (bil./OTAN), Budapest, Buenos Aires,
 Bucarest, Canberra, Caracas, Copenhague, Helsinki, Islamabad, Jakarta,
 Kiev, La Haye, Le Caire, Lisbonne, Madrid, Mexico, Nairobi (bil./ONU),
 New Delhi, CG New York, Oslo, Ottawa, Paris OCDE, Prague, Pretoria,
 Riad, Séoul, Sofia, Stockholm, Strassbourg CE, Téhéran, Tel Aviv, Varsovie, Vienne (OSCE/ONU)
 
-57
-
-172.220.111.343.3
-
 –
-
-A6
-
-Personnel fédéral
 
 Fonctions à la centrale: chef DP I, chef DP II Afrique, chef DP II Amérique,
 chef DP II Asie, chef DP III, chef DP IV, chef DP V, chef DP VI, chef de
 l’inspectorat diplomatique
+57
+
+172.220.111.343.3
+
+A6
+
+Personnel fédéral
 
 Bande de fonction 6
 
@@ -4668,7 +4694,8 @@ Collaborateur consulaire
 Classe de salaire 12
 
 Employés du service consulaire qui ont subi avec succès le concours d’admission
-prévu pour le service consulaire et à qui sont confiées pour la première fois des tâches spécialisées correspondant à leur formation dans le domaine des prestations
+prévu pour le service consulaire et à qui sont confiées pour la première fois des
+tâches spécialisées correspondant à leur formation dans le domaine des prestations
 consulaires et de l’administration.
 B1.2
 
@@ -4681,26 +4708,27 @@ Employés du service consulaire qui, après au moins deux ans et trois mois d’
 en 12e classe de salaire ont acquis des connaissances approfondies dans le domaine
 des prestations consulaires et de l’administration et qui assument de manière autonome les tâches spécialisées correspondantes.
 
-58
-
-Ordonnance sur le personnel de la Confédération - O du DFAE
-
 B1.3
 
 Secrétaire de consulat
 Collaborateur consulaire
-
-172.220.111.343.3
 
 Classe de salaire 16
 
 Employés du service consulaire qui, après au moins deux ans d’activité en 14e classe
 de salaire, assument de manière autonome une large gamme de tâches spécialisées
 dans le domaine des prestations consulaires et de l’administration.
+
+58
+
+Ordonnance sur le personnel de la Confédération - O du DFAE
+
 B1.4
 
 Vice-consul
 Collaborateur consulaire
+
+172.220.111.343.3
 
 Classe de salaire 18
 
@@ -4714,8 +4742,7 @@ responsabilités, ou
 
 –
 
-assument la suppléance d’une chancellerie ou la direction d’un service
-consulaire important d’une grande chancellerie.
+assument la suppléance d’une chancellerie ou la direction d’un service consulaire important d’une grande chancellerie.
 
 B1.5
 
@@ -4746,17 +4773,10 @@ spécifiques à la carrière:
 Conduite du service dans une représentation ou conduite administrative à la centrale;
 Dans des cas particuliers: tâches spécialisées dans le domaine de la défense diplomatique des intérêts dans un domaine politique, économique, culturel ou autre à la
 centrale ou auprès de représentations.
-
-59
-
-172.220.111.343.3
-
 B2.1
 
 Consul
 Collaborateur consulaire
-
-Personnel fédéral
 
 Classe de salaire 20
 
@@ -4773,15 +4793,19 @@ assument la suppléance d’une grande chancellerie ou la conduite d’un servic
 –
 
 assument à la centrale la conduite d’un service administratif ou la suppléance d’un service administratif important, ou
+59
+
+172.220.111.343.3
 
 –
+
+B2.2
+
+Personnel fédéral
 
 assument, dans des cas particuliers et en raison de leur aptitude générale à la
 défense diplomatique des intérêts, des tâches semblables à celles des
 employés sous ch. A1.1.
-
-B2.2
-
 Consul
 Collaborateur consulaire
 
@@ -4797,7 +4821,8 @@ conduite du service ou de l’administration d’après le ch. B2.1, ou
 –
 
 assument, dans des cas particuliers et en raison de leur aptitude générale à la
-défense diplomatique des intérêts, des tâches semblables à celles des employés sous ch. A1.2.
+défense diplomatique des intérêts, des tâches semblables à celles des
+employés sous ch. A1.2.
 
 B2.3
 
@@ -4808,9 +4833,6 @@ Classe de salaire 24
 
 Employés du service consulaire ayant au moins trois ans d’activité en 22e classe de
 salaire et qui:
-
-60
-
 –
 
 ont entièrement fait leurs preuves, dans l’accomplissement de tâches de conduite du service ou de l’administration selon ch. B2.1, par leur efficacité,
@@ -4821,10 +4843,6 @@ leur initiative, leur autonomie et leur sens des responsabilités, ou
 assument, dans des cas particuliers et en raison de leur aptitude générale à la
 défense des intérêts diplomatiques, des tâches semblables à celles des
 employés sous ch. A1.3.
-
-172.220.111.343.3
-
-Ordonnance sur le personnel de la Confédération - O du DFAE
 
 B3
 
@@ -4840,6 +4858,13 @@ centrale;
 Dans des cas particuliers: tâches spécialisées hautement qualifiées dans le domaine
 de la protection diplomatique des intérêts dans le domaine politique, économique,
 culturel ou autre à la centrale ou auprès de représentations multilatérales.
+
+60
+
+172.220.111.343.3
+
+Ordonnance sur le personnel de la Confédération - O du DFAE
+
 B3.1
 
 Consul
@@ -4895,12 +4920,6 @@ assument la direction d’une représentation consulaire ou la direction intéri
 
 sont chargé de la conduite d’une très grande chancellerie, ou
 
-61
-
-172.220.111.343.3
-
-Personnel fédéral
-
 –
 
 assument à la centrale la conduite d’une division administrative de la direction des ressources et du réseau ou la conduite d’une section importante
@@ -4908,9 +4927,8 @@ chargée de tâches de défense des intérêts consulaires, ou
 
 –
 
-assument des tâches de défense des intérêts diplomatiques semblables à
-celles des employés sous ch. A2.1 et qui ont fait entièrement leurs preuves
-par leur efficacité, leur initiative, leur autonomie et leur sens des responsabilités.
+assument des tâches de défense des intérêts diplomatiques semblables à celles des employés sous ch. A2.1 et qui ont fait entièrement leurs preuves par
+leur efficacité, leur initiative, leur autonomie et leur sens des responsabilités.
 
 B3.3
 
@@ -4925,14 +4943,19 @@ Employés du service consulaire ayant au moins trois ans d’activité dans la 2
 de salaire qui ont entièrement fait leurs preuves dans l’accomplissement des tâches
 d’après le ch. B3.2 par leur efficacité, leur initiative, leur autonomie et leur sens des
 responsabilités.
+61
+
+172.220.111.343.3
 
 C
 
-Service de secrétariat et spécialisé19
+Service de secrétariat et spécialisé20
 
 C1
 
 Echelon de fonction 1
+
+Personnel fédéral
 
 Tâches simples de secrétariat et de chancellerie
 C1.1
@@ -4969,21 +4992,9 @@ Classe de salaire 12
 Employés du service de secrétariat et spécialisé ayant au moins deux ans d’activité
 en 10e classe qui assument également de manière autonome des tâches de secrétariat
 exigeantes et qui exécutent éventuellement des travaux simples de chancellerie.
-
-19
-
-62
-
-Le DFAE n’engage plus de nouveaux collaborateurs du service de secrétariat et spécialisé
-dans les services de carrière.
-
-Ordonnance sur le personnel de la Confédération - O du DFAE
-
 C1.5
 
 Secrétaire d’administration
-
-172.220.111.343.3
 
 Classe de salaire 13
 
@@ -5008,6 +5019,17 @@ Employés du service de secrétariat et spécialisé ayant au moins deux ans d�
 en 12e ou en 13e classe de salaire qui exécutent de manière autonome des travaux
 exigeants de secrétariat pour des chefs de mission ou de poste ou pour les titulaires
 de fonctions comparables, ou qui, selon les instructions des supérieurs, collaborent à
+20
+
+62
+
+Le DFAE n’engage plus de nouveaux collaborateurs du service de secrétariat et spécialisé
+dans les services de carrière.
+
+Ordonnance sur le personnel de la Confédération - O du DFAE
+
+172.220.111.343.3
+
 des tâches spécialisées simples dans le domaine de la défense des intérêts ou à des
 travaux exigeants de chancellerie.
 C2.2
@@ -5026,7 +5048,8 @@ Assistant d’équipe
 Classe de salaire 16
 
 Employés du service de secrétariat et spécialisé ayant au moins deux ans d’activité
-dans la 14e ou la 15e classe de salaire qui exécutent de manière autonome des travaux exigeants de secrétariat pour les chefs de mission de grandes et très grandes représentations ou pour les titulaires de fonctions comparables à la centrale ou qui,
+dans la 14e ou la 15e classe de salaire qui exécutent de manière autonome des travaux exigeants de secrétariat pour les chefs de mission de grandes et très grandes
+représentations ou pour les titulaires de fonctions comparables à la centrale ou qui,
 selon les instructions des supérieurs, collaborent à des tâches spécialisées simples
 dans le domaine de la défense des intérêts ou à des travaux exigeants de chancellerie.
 C2.4
@@ -5040,13 +5063,7 @@ dans la 16e classe de salaire et qui ont entièrement fait leurs preuves dans
 l’accomplissement de tâches selon le ch. C2.3 par leur efficacité, leur initiative, leur
 autonomie et leur sens des responsabilités.
 
-63
-
-172.220.111.343.3
-
 C3
-
-Personnel fédéral
 
 Niveau de fonction 3
 
@@ -5069,9 +5086,16 @@ Employés du service de secrétariat et spécialisé ayant au moins deux ans en
 18e classe de salaire qui ont entièrement fait leurs preuves dans l’accomplissement
 autonome de tâches spécialisées simples dans le domaine de la défense des intérêts
 ou de travaux important de chancellerie par leur efficacité, leur initiative, leur autonomie et leur sens des responsabilités.
+
+63
+
+172.220.111.343.3
+
 C3.3
 
 Spécialiste
+
+Personnel fédéral
 
 Classe de salaire 20
 
@@ -5094,7 +5118,8 @@ Spécialiste
 Classe de salaire 22
 
 Employés du service de secrétariat et spécialisé ayant au moins trois ans d’activité
-dans la 20e ou la 21e classe de salaire et qui assument de manière autonome des tâches spécialisées exigeantes dans le domaine des la défense des intérêts.
+dans la 20e ou la 21e classe de salaire et qui assument de manière autonome des
+tâches spécialisées exigeantes dans le domaine des la défense des intérêts.
 C3.6
 
 Spécialiste
@@ -5102,9 +5127,8 @@ Spécialiste
 Classe de salaire 23
 
 Employés du service de secrétariat et spécialisé ayant au moins trois ans d’activité
-dans la 22e classe de salaire et ont entièrement fait leurs preuves dans
-l’accomplissement de tâches selon ch. C3.5 par leur efficacité, leur initiative, leur
-autonomie et leur sens des responsabilités.
+dans la 22e classe de salaire et ont entièrement fait leurs preuves dans l’accomplissement de tâches selon ch. C3.5 par leur efficacité, leur initiative, leur autonomie
+et leur sens des responsabilités.
 
 64
 
@@ -5266,7 +5290,6 @@ Annexe 4
 
 Indemnité forfaitaire pour le travail de relations publiques
 Montants des indemnités forfaitaires
-
 Echelon de fonction
 
 Employé
