@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/165"
 title: "Ordonnance du 7 décembre 1998 concernant les suppléments et les aides dans le domaine du lait (Ordonnance sur le soutien du prix du lait, OSL)"
 short: "OSL"
 lang: "fr"
-version: "2001-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/165/20010501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-165-20010501-fr-pdf-a.pdf"
+version: "2002-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/165/20020501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-165-20020501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance
 concernant le prix-cible, les suppléments et les aides
 dans le domaine du lait
 (Ordonnance sur le soutien du prix du lait, OSL)
-du 7 décembre 1998 (Etat le 20 mars 2001)
+du 7 décembre 1998 (Etat le 5 février 2002)
 
 Le Conseil fédéral suisse,
 vu les art. 28, al. 2, 29, al. 1, 38, al. 2, 39, al. 2, 40, al. 2, 41, al. 3, 43, al. 1, et 177,
@@ -28,10 +28,10 @@ Prix-cible
 
 Art. 1
 1 Le prix-cible est fixé notamment en fonction de l’appréciation du marché et des
+
 fonds fournis par la Confédération pour le soutien du marché laitier. Le supplément
 de non-ensilage n’est pas pris en considération.
 2 Le prix-cible s’élève à 77 centimes par kg de lait contenant au total 73 g de matière
-
 grasse et de protéine.
 
 Section 2
@@ -56,6 +56,7 @@ b.
 
 2 Pour obtenir l’équivalent en lait entier, on multiplie par 1,12 le poids du lait écrémé contenant 5 g de matière grasse du lait au plus par kg.
 3 Le lait servant à la fabrication de mascarpone ou de sérac destiné à la production
+
 de fromage aux herbes est réputé lait transformé en fromage.
 
 RO 1999 1226
@@ -82,8 +83,7 @@ Art. 2a3
 
 Supplément pour le lait de brebis et de chèvre transformé en fromage
 
-Le supplément est aussi versé pour le lait de brebis et de chèvre transformé en
-fromage.
+Le supplément est aussi versé pour le lait de brebis et de chèvre transformé en fromage.
 Art. 3
 
 Supplément de non-ensilage
@@ -105,10 +105,11 @@ c.
 
 mi-dur.
 
-2 Ce supplément n’est versé que pour le lait qui a été transformé sans les additifs vi-
+2 Ce supplément n’est versé que pour le lait qui a été transformé sans les additifs
 
-sés par la législation relative aux denrées alimentaires, à l’exception des cultures, de
-la présure et du sel, et qui n’a pas été pasteurisé, bactofugé ni traité par un autre procédé équivalent.
+visés par la législation relative aux denrées alimentaires, à l’exception des cultures,
+de la présure et du sel, et qui n’a pas été pasteurisé, bactofugé ni traité par un autre
+procédé équivalent.
 Art. 4
 
 Demandes
@@ -127,8 +128,8 @@ Décompte et péremption du droit aux suppléments
 
 décompte des suppléments est établi pour la période du 1er novembre au
 31 octobre.
-
 2 Le droit aux suppléments s’éteint si la demande n’est pas déposée le 15 décembre
+
 au plus tard.
 
 3
@@ -136,8 +137,8 @@ au plus tard.
 
 2
 
-Introduit par le ch. I de l’O du 10 janv. 2001, en vigueur depuis le 1er mai 2001 (RO 2001
-842).
+Introduit par le ch. I de l’O du 10 janv. 2001, en vigueur depuis le 1er mai 2001
+(RO 2001 842).
 RS 817.02
 
 Soutien du prix du lait
@@ -150,8 +151,8 @@ Aides accordées dans le pays
 
 Art. 6
 
-Aides pour le beurre déshydraté et la matière grasse du lait servant à
-la fabrication de glaces
+Aides pour le beurre déshydraté et la matière grasse du lait servant
+à la fabrication de glaces
 
 1 La Confédération verse des aides pour:
 
@@ -168,6 +169,7 @@ l’utilisation de matière grasse du lait dans la fabrication de glaces.
 prise du requérant.
 3 Le droit à des aides naît au moment de la vente du beurre déshydraté ou de l’utilisation de la matière grasse du lait dans la fabrication de glaces.5
 4 Par beurre déshydraté, on entend le beurre fondu, les fractions de matière grasse du
+
 lait et la crème à rôtir.
 5 Il n’est pas accordé d’aides pour le beurre déshydraté transformé :
 
@@ -187,14 +189,19 @@ plus de 20 % de matière grasse du lait, destinées aux consommateurs;
 d.6 en beurre, utilisé par les boulangeries et l’industrie, dont la part en matière
 grasse dépasse 50 % de beurre déshydraté;
 e.7 en autres produits à tartiner.
-6 Il n’est pas accordé d’aides pour le beurre importé au taux du contingent, à la fa-
+6 Il n’est pas accordé d’aides pour le beurre importé au taux du contingent, à la
 
-veur d’un permis général d’importation (PGI) pour beurre destiné à l’industrie alimentaire.8
+faveur d’un permis général d’importation (PGI) pour beurre destiné à l’industrie alimentaire.8
 Art. 7
 
 Aides pour le lait écrémé transformé
 
 1 La Confédération verse des aides pour le lait écrémé du pays:
+
+5
+6
+7
+8
 
 a.
 
@@ -208,13 +215,6 @@ c.
 
 qui, sous la forme de lait écrémé en poudre ou de lait écrémé, sert à la fabrication de succédanés du lait.
 
-2 Peuvent prétendre à des aides les requérants:
-
-5
-6
-7
-8
-
 Nouvelle teneur selon le ch. I de l’O du 12 janv. 2000 (RO 2000 406).
 Nouvelle teneur selon le ch. I de l’O du 12 janv. 2000 (RO 2000 406).
 Introduite par le ch. I de l’O du 12 janv. 2000 (RO 2000 406).
@@ -226,10 +226,13 @@ Introduit par le ch. I de l’O du 12 janv. 2000 (RO 2000 406).
 
 Agriculture
 
+2 Peuvent prétendre à des aides les requérants:
+
 a.
 
 qui produisent et vendent ou utilisent eux-mêmes dans leur entreprise des
-concentrés de protéine, de la caséine acide, de la caséine-présure et des caséinates;
+concentrés de protéine, de la caséine acide, de la caséine-présure et des
+caséinates;
 
 b.
 
@@ -238,6 +241,7 @@ dans leur entreprise des succédanés du lait contenant au moins 30 %
 d’extrait sec de lait écrémé.
 
 3 Par concentrés de protéine, on entend les produits fabriqués uniquement avec du
+
 lait écrémé et contenant au moins 50 % de protéine. Le Département fédéral de
 l’économie (DFE) désigne les produits à base de concentrés de protéine donnant
 droit à des aides.
@@ -252,6 +256,20 @@ Aides pour le lait écrémé affouragé
 
 La Confédération verse des aides pour le lait écrémé produit dans l’exploitation ou
 le lait écrémé du pays acheté, affouragé à l’état frais.
+Art. 8a9
+
+Aide pour la poudre de lait entier et pour le lait concentré
+
+1 La Confédération verse une aide pour la transformation de poudre de lait entier du
+
+pays dans l’établissement s’il est renoncé à des importations au taux du contingent.
+L’aide est aussi octroyée si la poudre de lait entier est fabriquée dans l’établissement
+à partir de lait suisse.
+2 L’aide est fixée par kilo net de poudre de lait entier contenant 26 % de matière
+grasse du lait.
+3 Le lait concentré produit à base de lait du pays est assimilé à la poudre de lait en-
+
+tier.
 Art. 9
 
 Montant
@@ -264,9 +282,21 @@ Demandes
 1 Les demandes de versement des aides doivent être adressées tous les mois au ser-
 
 vice administratif.
-2 Les demandes de versement des aides aux exploitations d’estivage doivent être
-adressées au service administratif au moins une fois par an.
 
+9
+
+4
+
+Introduit par le ch. I de l’O du 7 nov. 2001, en vigueur depuis le 1er mai 2002
+(RO 2002 213).
+
+Soutien du prix du lait
+
+916.350.2
+
+2 Les demandes de versement des aides aux exploitations d’estivage doivent être
+
+adressées au service administratif au moins une fois par an.
 Art. 11
 
 Décompte et péremption du droit aux suppléments
@@ -285,16 +315,10 @@ Versement
 
 1 La Confédération verse des aides à l’exportation:
 
-4
-
-Soutien du prix du lait
-
-916.350.2
-
 a.
 
 du fromage des numéros du tarif 0406.10, 0406.20, 0406.30, ex 0406.40 et
-0406.90 de la loi sur le tarif des douanes9, exporté vers les pays ne faisant
+0406.90 de la loi sur le tarif des douanes10, exporté vers les pays ne faisant
 pas partie de la CE;
 
 b.
@@ -302,9 +326,10 @@ b.
 des autres produits laitiers des numéros du tarif ex 0401.30, 0402.10, ex
 0402.21, ex 0402.29, 0403.10 et ex 0403.90.
 
-2 Ces aides ne sont versées que pour les produits fabriqués en Suisse et dont les ingrédients à base de lait proviennent exclusivement du pays, y compris de la zone
-franche de Genève.
+2 Ces aides ne sont versées que pour les produits fabriqués en Suisse et dont les
 
+ingrédients à base de lait proviennent exclusivement du pays, y compris de la zone
+franche de Genève.
 Art. 13
 
 Droit aux aides
@@ -330,21 +355,13 @@ Demandes
 1 Les demandes de versement des aides à l’exportation doivent être adressées tous
 
 les mois au service administratif.
-2 Avant de demander des aides à l’exportation de produits laitiers autres que le fromage, le requérant doit envoyer la recette de son produit à l’Office fédéral de
+2 Avant de demander des aides à l’exportation de produits laitiers autres que le fro-
+
+mage, le requérant doit envoyer la recette de son produit à l’Office fédéral de
 l’agriculture (office) en lui indiquant les équivalents lipido-protéiques et le numéro
 du tarif.
-3 L’office calcule le montant de l’aide par kilogramme de produit et décide de
-l’accorder pour autant que les conditions visées aux art. 12, al. 1, let. b, et 13 soient
-remplies.
-4 La demande doit être accompagnée de la décision de l’office visée à l’al. 3 et de la
-déclaration d’exportation des autorités douanières suisses.
-5 S’agissant de fromages, l’exportation devra en outre être attestée par une déclaration d’importation délivrée par les autorités douanières du pays destinataire. Si le
-produit est envoyé par avion ou par bateau, le connaissement (Bill of Lading) ou le
-connaissement aérien (Airway Bill) peut tenir lieu de déclaration d’importation. En
-cas de doute, le requérant devra fournir a posteriori la déclaration d’importation du
-pays de destination.
 
-9
+10
 
 RS 632.10 annexe
 
@@ -352,9 +369,23 @@ RS 632.10 annexe
 
 916.350.2
 
-Art. 16
-
 Agriculture
+
+3 L’office calcule le montant de l’aide par kilogramme de produit et décide de
+
+l’accorder pour autant que les conditions visées aux art. 12, al. 1, let. b, et 13 soient
+remplies.
+4 La demande doit être accompagnée de la décision de l’office visée à l’al. 3 et de la
+
+déclaration d’exportation des autorités douanières suisses.
+5 S’agissant de fromages, l’exportation devra en outre être attestée par une déclara-
+
+tion d’importation délivrée par les autorités douanières du pays destinataire. Si le
+produit est envoyé par avion ou par bateau, le connaissement (Bill of Lading) ou le
+connaissement aérien (Airway Bill) peut tenir lieu de déclaration d’importation. En
+cas de doute, le requérant devra fournir a posteriori la déclaration d’importation du
+pays de destination.
+Art. 16
 
 Décompte et péremption du droit aux suppléments
 
@@ -415,9 +446,15 @@ Mandat de prestations
 
 portée, la procédure, les conditions et la rétribution des prestations exigées font
 l’objet d’un contrat.
-2 Le mandat de prestations est adjugé conformément à la loi fédérale du 16 décembre
+6
 
-1994 sur les marchés publics10.
+Soutien du prix du lait
+
+916.350.2
+
+2 Le mandat de prestations est adjugé conformément à la loi fédérale du 16 décem-
+
+bre 1994 sur les marchés publics11.
 Art. 19
 
 Décision concernant les demandes et le versement
@@ -425,20 +462,10 @@ Décision concernant les demandes et le versement
 1 L’office statue sur les demandes.
 2 Il verse les suppléments et les aides.
 
-10
-
-6
-
-RS 172.056.1
-
-Soutien du prix du lait
-
 Art. 20
 
-916.350.2
-
-Obligation faite à l’utilisateur de lait de verser les suppléments et de
-tenir une comptabilité
+Obligation faite à l’utilisateur de lait de verser les suppléments et
+de tenir une comptabilité
 
 S’agissant des suppléments prévus aux art. 2 et 3, l’utilisateur de lait doit:
 a.
@@ -466,11 +493,9 @@ b.
 
 la manière dont il a utilisé le lait.
 
-2 L’utilisateur de lait doit effectuer un contrôle quotidien de la fabrication et en pré-
-
-senter sur demande les résultats aux organes de contrôle de l’office.
+2 L’utilisateur de lait doit effectuer un contrôle quotidien de la fabrication et en présenter sur demande les résultats aux organes de contrôle de l’office.
 3 L’utilisateur de lait est tenu de conserver pendant au moins trois ans les enregistrements, rapports et justificatifs concernant les aides et les suppléments qui sont
-nécessaires aux contrôles.11
+nécessaires aux contrôles.12
 
 Section 6
 
@@ -489,7 +514,9 @@ Entrée en vigueur et durée de validité
 2 Elle a effet jusqu’au 30 avril 2009.
 
 11
+12
 
+RS 172.056.1
 Introduit par le ch. I de l’O du 12 janv. 2000 (RO 2000 406).
 
 7
