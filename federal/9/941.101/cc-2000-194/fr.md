@@ -4,8 +4,8 @@ sr: "941.101"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/194"
 title: "Ordonnance du 12 avril 2000 sur la monnaie (O sur la monnaie)"
 lang: "fr"
-version: "2000-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/194/20000501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-194-20000501-fr-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/194/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-194-20040101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur la monnaie
 (O sur la monnaie)
-du 12 avril 2000 (Etat le 9 mai 2000)
+du 12 avril 2000 (Etat le 16 décembre 2003)
 
 Le Conseil fédéral suisse,
 vu les art. 1, 4, 5 et 6 de la loi fédérale du 22 décembre 1999 sur l’unité monétaire et
@@ -22,7 +22,6 @@ les moyens de paiement1,
 vu l’art. 4 de la loi fédérale du 4 octobre 1974 instituant des mesures destinées
 à améliorer les finances fédérales2,
 arrête:
-
 Art. 1
 
 Dénominations officielles et abréviations
@@ -53,7 +52,6 @@ Art. 2
 Valeurs nominales et caractéristiques
 
 1 Les monnaies courantes ont les valeurs nominales et les caractéristiques suivantes:
-
 Valeur nominale
 
 Diamètre
@@ -73,13 +71,13 @@ Alliage
 
 13,2
 
-Légende
+Inscription en relief
 
-Cupro-nickel
+Cupronickel
 
 2 fr.
 1 fr.
-½ fr.
+1/2 fr.
 
 27
 23
@@ -93,39 +91,9 @@ Cannelures
 Cannelures
 Cannelures
 
-Cupro-nickel
-Cupro-nickel
-Cupro-nickel
-
-20 c.
-10 c.
-20 c.
-10 c.
-5 c.
-
-21
-19
-21
-19
-17
-
-4
-3
-4
-3
-1,8
-
-Surface lisse
-Surface lisse
-Surface lisse
-Surface lisse
-Surface lisse
-
-Cupro-nickel
-Cupro-nickel
-Nickel pur
-Nickel pur
-Bronze d’aluminium
+Cupronickel
+Cupronickel
+Cupronickel
 
 RO 2000 1203
 1
@@ -152,6 +120,27 @@ Tranche
 
 Alliage
 
+20 c.
+10 c.
+5 c.
+
+21
+19
+17
+
+4
+3
+1,8
+
+Surface lisse
+Surface lisse
+Surface lisse
+
+Cupronickel
+Cupronickel
+Bronze
+d’aluminium
+
 1 c.
 
 16
@@ -161,6 +150,8 @@ Alliage
 Surface lisse
 
 Bronze
+
+3
 
 2 Le Département fédéral des finances (DFF) fixe la composition exacte des alliages
 des monnaies ainsi que les tolérances applicables aux alliages et aux dimensions des
@@ -175,10 +166,11 @@ Mise hors cours
 
 risation émises par la Confédération ont pouvoir libératoire jusqu’à la date de leur
 mise hors cours.
+
 2 La mise hors cours de monnaies est régie par des dispositions particulières. Le DFF
+
 fixe le tarif auquel les monnaies mises hors cours sont reprises après expiration du
 délai d’échange.
-
 Art. 4
 
 Programme de frappe
@@ -194,49 +186,63 @@ Approvisionnement en monnaie
 La Poste Suisse et les Chemins de fer fédéraux secondent la Banque nationale suisse
 lors de la mise en circulation des monnaies courantes et du retrait des monnaies courantes, des monnaies commémoratives et des monnaies de thésaurisation.
 2 Les monnaies sont en principe remises et reprises par la Banque nationale suisse,
+
 La Poste Suisse et les Chemins de fer fédéraux à leur valeur nominale. Pour les
 monnaies courantes que l’acquéreur n’utilise pas dans le trafic des paiements et dont
 le coût de revient est supérieur à la valeur nominale, le DFF fixe un prix couvrant les
 frais.
+
 3 Les caisses de La Poste Suisse et des Chemins de fédéraux échangent les monnaies
+
 dans les limites de leur encaisse.
+
 4 Les gros consommateurs de monnaies et les déposants de grandes quantités de
 
 monnaies peuvent être assujettis à des conditions spéciales.
+3
+
+2
+
+Nouvelle teneur selon l'art. 2 de l'O du 26 nov. 2003 sur la mise hors cours de monnaies
+courantes, en vigueur depuis le 1er janv. 2004 (RS 941.103.2).
+
+Ordonnance sur la monnaie
+
 Art. 6
+
+941.101
 
 Retrait de la circulation
 
 1 La Banque nationale suisse retire de la circulation les monnaies usées, détériorées
 
 ou qui n’ont plus cours.
+
 2 Les monnaies usées sont remboursées à leur valeur nominale; pour les monnaies
+
 détériorées, une déduction peut être opérée sur la valeur nominale.
-
-2
-
-Ordonnance sur la monnaie
-
 Art. 7
-
-941.101
 
 Fausse monnaie
 
 1 La Banque nationale suisse, La Poste Suisse, les Chemins de fer fédéraux et les
 
-services de police transmettent, en l'état, à l’Office fédéral de la police, les monnaies
+services de police transmettent, en l’état, à l’Office fédéral de la police, les monnaies
 contrefaites, falsifiées ou suspectes qui leur sont remises ou présentées, en communiquant le nom et l’adresse du porteur ainsi que, le cas échéant, toutes observations
 utiles à l’enquête (indices d’infraction).
 2 L’Office fédéral de la police examine s’il y a indice d’infraction aux dispositions
+
 sur la protection de la monnaie. Pour le reste, l’Office fédéral de la police procède
 conformément aux prescriptions de la procédure pénale fédérale.
-3 La Monnaie fédérale vérifie l’authenticité des pièces suspectes et établit des descriptions techniques. Elle rend inutilisables les pièces contrefaites ou falsifiées. La
+3 La Monnaie fédérale vérifie l’authenticité des pièces suspectes et établit des des-
+
+criptions techniques. Elle rend inutilisables les pièces contrefaites ou falsifiées. La
 Monnaie fédérale exécute les décisions des autorités judiciaires et administratives
 compétentes concernant la destruction des pièces contrefaites ou falsifiées.
-4 La Banque nationale remplace à leur valeur nominale les pièces de monnaie sus-
 
-pectes qui s'avèrent authentiques.
+4 La Banque nationale remplace à leur valeur nominale les pièces de monnaie
+suspectes qui s’avèrent authentiques.
+
 Art. 8
 
 Abrogation du droit en vigueur
@@ -244,16 +250,16 @@ Abrogation du droit en vigueur
 Sont abrogés:
 a.
 
-l’ordonnance du 19 novembre 1997 sur la monnaie3;
+l’ordonnance du 19 novembre 1997 sur la monnaie4;
 
 b.
 
 l’arrêté du Conseil fédéral du 1er avril 1971 mettant hors cours les pièces de
-monnaie en argent4;
+monnaie en argent5;
 
 c.
 
-l’ordonnance du 2 juillet 1980 sur le remplacement des pièces de cinq centimes5.
+l’ordonnance du 2 juillet 1980 sur le remplacement des pièces de cinq centimes6.
 
 Art. 9
 
@@ -261,9 +267,9 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er mai 2000.
 
-3
 4
 5
+6
 
 [RO 1997 2757, 1999 704 ch. II 32]
 [RO 1971 366 1289]
