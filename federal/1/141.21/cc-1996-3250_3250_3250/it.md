@@ -4,8 +4,8 @@ sr: "141.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/3250_3250_3250"
 title: "Ordinanza del 2 dicembre 1996 sulle tasse riscosse in applicazione della legge sulla cittadinanza"
 lang: "it"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3250_3250_3250/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-3250_3250_3250-20040101-it-pdf-a.pdf"
+version: "2004-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3250_3250_3250/20040701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-3250_3250_3250-20040701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sulla cittadinanza
 
 141.21
 
-del 2 dicembre 1996 (Stato 16 dicembre 2003)
+del 2 dicembre 1996 (Stato 22 giugno 2004)
 
 Il Consiglio federale svizzero,
 visto l’articolo 38 della legge federale del 29 settembre 19521
@@ -39,57 +39,40 @@ Calcolo delle tasse
 1 Sono riscosse le tasse seguenti:
 
 a.
-b.2
-c.3
 
 Fr.
 
-per le decisioni in materia di autorizzazioni federali di naturalizzazione
+per le decisioni in materia di autorizzazioni federali di naturalizzazione 220
 
-220
-
-per le decisioni in materia di reintegrazione e di naturalizzazione
+b.2 per le decisioni in materia di reintegrazione e di naturalizzazione
 agevolata
 
 250
 
-per altre decisioni
+c.3 per altre decisioni
 
 125
 
 2 La tassa prevista nel capoverso 1 lettera a è dimezzata qualora il richiedente pre-
 
 senti l’istanza prima del venticinquesimo anno d’età.
-3 Oltre alle tasse previste al capoverso 1 lettera b, possono essere riscosse le tasse
+3 Oltre alle tasse previste nel capoverso 1 lettera b, può essere riscossa una tassa di
 
-seguenti a favore dei Cantoni:
-
-Fr.
-
-a.
-
-per la stesura del rapporto d’inchiesta del Cantone di domicilio
-
-125
-
-b.
-
-per le spese delle autorità dello stato civile
-
-55 4
+125 franchi a favore dei Cantoni per la stesura del rapporto d’inchiesta da parte del
+Cantone di domicilio.4
 
 RU 1996 3250
 1
 RS 141.0
 2
-Nuovo testo giusta il n. I dell'O del 19 nov. 2003, in vigore dal 1° gen. 2004
+Nuovo testo giusta il n. I dell’O del 19 nov. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4329).
 3
-Nuovo testo giusta il n. I dell'O del 19 nov. 2003, in vigore dal 1° gen. 2004
+Nuovo testo giusta il n. I dell’O del 19 nov. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4329).
 4
-Nuovo testo giusta il n. I dell'O del 19 nov. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4329).
+Nuovo testo giusta il n. III dell’O del 28 apr. 2004, in vigore dal 1° lug. 2004
+(RU 2004 2903).
 
 1
 

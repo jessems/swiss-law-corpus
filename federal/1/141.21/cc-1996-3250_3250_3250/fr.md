@@ -4,8 +4,8 @@ sr: "141.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/3250_3250_3250"
 title: "Ordonnance du 2 décembre 1996 sur les émoluments perçus en application de la loi sur la nationalité"
 lang: "fr"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3250_3250_3250/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-3250_3250_3250-20040101-fr-pdf-a.pdf"
+version: "2004-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3250_3250_3250/20040701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-3250_3250_3250-20040701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,10 +15,10 @@ de la loi sur la nationalité
 
 141.21
 
-du 2 décembre 1996 (Etat le 16 décembre 2003)
+du 2 décembre 1996 (Etat le 22 juin 2004)
 
 Le Conseil fédéral suisse,
-vu l’art. 38 de la loi du 29 septembre 19521 sur la nationalité,
+vu l’art. 38 de la loi du 29 septembre 1952 sur la nationalité1,
 arrête:
 Art. 1
 
@@ -57,9 +57,10 @@ c.3 pour d’autres décisions
 2 L’émolument prévu à l’al. 1, let. a, est réduit de moitié lorsque le requérant pré-
 
 sente la requête avant 25 ans révolus.
-3 En plus des émoluments prévus à l’al. 1, let. b, les émoluments suivants peuvent
+3 En plus des émoluments prévus à l’al. 1, let. b, un émolument de 125 francs peut
 
-être perçus en faveur des cantons:
+être perçu en faveur des cantons pour l’établissement du rapport d’enquête par le
+canton de domicile.4
 
 RO 1996 3250
 1
@@ -70,29 +71,16 @@ Nouvelle teneur selon le ch. I de l'O du 19 nov. 2003, en vigueur depuis le 1er 
 3
 Nouvelle teneur selon le ch. I de l'O du 19 nov. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 4329.
+4
+Nouvelle teneur selon le ch. III de l'O du 28 avril 2004, en vigueur depuis le
+1er juillet 2004 (RO 2004 2903).
 
 1
 
 141.21
+Art. 4
 
 Droit de cité. Etablissement. Séjour
-
-Francs
-
-a.
-
-pour l’établissement du rapport d’enquête par le canton
-de domicile
-
-125
-
-b.
-
-pour les frais des autorités de l’état civil
-
-554
-
-Art. 4
 
 Supplément d’émolument
 
@@ -151,18 +139,6 @@ Art. 9
 Prescription
 
 1 La créance d’émolument se prescrit par cinq ans.
-
-4
-
-2
-
-Nouvelle teneur selon le ch. I de l'O du 19 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4329.
-
-Emoluments perçus en application de la loi sur la nationalité
-
-141.21
-
 2 La prescription est interrompue par tout acte administratif invoquant la créance
 
 auprès de l’assujetti.
@@ -170,17 +146,23 @@ Art. 10
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 25 novembre 19915 sur les émoluments perçus en application de la
-loi sur la nationalité est abrogée.
+L’ordonnance du 25 novembre 1991 sur les émoluments perçus en application de la
+loi sur la nationalité5 est abrogée.
+5
+
+2
+
+[RO 1991 2552]
+
+Emoluments perçus en application de la loi sur la nationalité
+
 Art. 11
+
+141.21
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1997.
-
-5
-
-[RO 1991 2552]
 
 3
 
