@@ -1,0 +1,103 @@
+---
+jurisdiction: "NE"
+number: "152.513.7"
+title: "Arrêté concernant le statut des enseignants porteurs d'un titre HES reconnu"
+lang: "fr"
+version: "2002-08-01"
+source: "https://www.lexfind.ch/tolv/55104/fr"
+lexfind: "https://www.lexfind.ch/fe/de/tol/10374"
+format: "pdf"
+---
+
+152.513.7
+29
+mai
+2002
+
+Arrêté
+concernant le statut des enseignants
+porteurs d'un titre HES reconnu
+
+Le Conseil d'Etat de la République et Canton de Neuchâtel,
+vu l'article 2 de la loi fédérale sur les hautes écoles spécialisées (LHES), du
+6 octobre 19951);
+vu l'article 26 de l'ordonnance fédérale relative à la création et à la gestion
+des hautes écoles spécialisées, du 11 septembre 19962);
+vu l'article 1 de l'ordonnance fédérale sur l'obtention a posteriori du titre
+d'une haute école spécialisée, du 4 juillet 20003);
+vu la loi sur le statut de la fonction publique, du 28 juin 19954);
+vu le règlement général d'application de la loi sur le statut de la fonction
+publique, du 15 janvier 19965);
+vu le règlement des enseignants, du 3 juillet 19966);
+vu le règlement d'application, pour le personnel des établissements
+d'enseignement public, de la loi concernant le statut général du personnel
+relevant du budget de l'Etat, du 14 juillet 19827);
+sur la proposition du conseiller d'Etat, chef du Département de l'instruction
+publique et des affaires culturelles,
+arrête:
+
+Article premier 1Le personnel enseignant porteur d'un titre HES reconnu
+est mis au bénéfice du statut des porteurs d'un diplôme ou d'une licence
+universitaire au sens de la loi sur le statut de la fonction publique et du
+règlement d'application qui en découle.
+
+FO 2002 No 40
+1)
+RS 414.71
+2)
+RS 414.711
+3)
+RS 414.711.5
+4)
+RSN 152.510
+5)
+FO 1996 N° 5; actuellement R du 9 mars 2005 (RSN 152.511)
+6)
+RSN 152.513
+7)
+RSN 152.513.0
+
+1
+
+152.513.7
+2
+
+La modification intervient au premier du mois qui suit la décision
+d'équivalence délivrée par l'Office fédéral de la formation professionnelle et
+de la technologie (OFFT), mais au plus tôt à la rentrée scolaire d'août 2002.
+Art. 2 Pour les détenteurs d'un titre HES, le titre pédagogique requis pour
+la nomination à un poste de directeur ou de membre du personnel
+enseignant, pour l'enseignement secondaire, degrés 1 et 2, est:
+– le diplôme délivré par la HEP-BEJUNE (+7 à +12);
+– l'autorisation d'enseigner dans les écoles secondaires, degrés 1 et 2;
+– les titres jugés équivalents.
+Art. 3 Pour les détenteurs d'un titre HES, le titre pédagogique requis pour
+la nomination à un poste de membre du personnel enseignant, pour la
+formation professionnelle, est:
+– le diplôme délivré par la HEP-BEJUNE (+7 à +12);
+– le diplôme fédéral d'aptitudes pédagogiques d'un domaine
+d'enseignement délivré par l'Institut suisse de pédagogie pour la
+formation professionnelle (ISPFP);
+– le certificat fédéral d'aptitudes pédagogiques pour l'enseignement des
+branches pratiques délivré par l'ISPFP;
+– l'autorisation d'enseigner dans les écoles secondaires, degré 2;
+– l'autorisation d'enseigner dans les écoles professionnelles;
+– les titres jugés équivalents.
+Art. 4
+
+1
+
+Le présent arrêté entre en vigueur à la rentrée scolaire d'août 2002.
+
+2
+
+Son application ne peut donner droit à une quelconque rétroactivité.
+
+Art. 5 1Le Département de l'instruction publique et des affaires culturelles
+est chargé de l'application du présent arrêté.
+2
+
+Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
+neuchâteloise.
+
+2
