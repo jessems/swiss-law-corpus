@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665"
 title: "Ordonnance du 26 octobre 1995 sur les taux des contributions à l'exportation de produits agricoles de base"
 lang: "fr"
-version: "2001-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665/20010701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4665_4665_4665-20010701-fr-pdf-a.pdf"
+version: "2001-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665/20011001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4665_4665_4665-20011001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ de produits agricoles de base
 
 632.111.723.1
 
-du 26 octobre 1995 (Etat le 12 juin 2001)
+du 26 octobre 1995 (Etat le 4 septembre 2001)
 
 Le Département fédéral des finances,
 vu l’art. 3 de l’ordonnance du 18 octobre 19951
@@ -43,9 +43,9 @@ ex
 2010/2090
 3020
 
-12.20—
-29.40b
-259.20b
+13.20—
+29.80b
+263.—b
 
 ex
 
@@ -61,12 +61,12 @@ ex
 ex
 9110/9910
 
-258.30
-350.10
-315.10c
-545.80
-121.20
-109.10c
+277.—
+397.80
+364.70c
+586.20
+137.70
+126.30c
 
 ex 0405.1011/1019
 ex
@@ -108,7 +108,7 @@ Fr.
 1919
 
 102.60
-102.60—
+102.60
 
 ex 1104.1919
 ex
@@ -120,8 +120,8 @@ ex
 
 102.60
 102.60
-85.20e
-55.60f
+85.—e
+55.50f
 
 1701.1100
 1200
@@ -137,8 +137,8 @@ RO 1995 4665
 1
 RS 632.111.723
 2
-Nouvelle teneur selon le ch. I de l’O du DFF du 30 mai 2001, en vigueur depuis le
-1er juillet 2001 (RO 2001 1489).
+Nouvelle teneur selon le ch. I de l’O du DFF du 22 août 2001, en vigueur depuis le
+1er oct. 2001 (RO 2001 2128).
 
 1
 
