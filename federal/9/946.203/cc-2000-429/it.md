@@ -4,8 +4,8 @@ sr: "946.203"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/429"
 title: "Ordinanza del 2 ottobre 2000 che istituisce provvedimenti nei confronti delle persone e delle organizzazioni legate a Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban"
 lang: "it"
-version: "2004-05-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20040520/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20040520-it-pdf-a.pdf"
+version: "2004-06-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20040610/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20040610-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza
 che istituisce provvedimenti nei confronti
 delle persone e delle organizzazioni legate a
 Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban1
-del 2 ottobre 2000 (Stato 25 maggio 2004)
+del 2 ottobre 2000 (Stato 8 giugno 2004)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge federale del 22 marzo 20022 sull’applicazione di sanzioni internazionali (Legge sugli embarghi, LEmb),3
@@ -128,9 +128,9 @@ fisiche menzionate nell’allegato 2.17
 Abrogato dal n. I dell’O del 1° mag. 2002 (RU 2002 1646).
 Introdotti dal n. I dell’O dell’11 apr. 2001 (RU 2001 1353). Abrogati dal n. I dell’O del
 1° mag. 2002 (RU 2002 1646).
-Nuovo testo giusta il n. I dell'O del 18 mag. 2004 (RU 2004 2579).
-Nuovo testo giusta il n. I dell'O del 18 mag. 2004 (RU 2004 2579).
-Introdotto dal n. I dell'O del 18 mag. 2004 (RU 2004 2579).
+Nuovo testo giusta il n. I dell’O del 18 mag. 2004 (RU 2004 2579).
+Nuovo testo giusta il n. I dell’O del 18 mag. 2004 (RU 2004 2579).
+Introdotto dal n. I dell’O del 18 mag. 2004 (RU 2004 2579).
 Introdotto dal n. I dell’O dell’11 apr. 2001 (RU 2001 1353).
 Nuovo testo giusta il n. I dell’O del 1° mag. 2002 (RU 2002 1646).
 
@@ -185,10 +185,10 @@ e.22 blocco delle risorse economiche: l’impedimento del loro impiego per acqui
 
 La designazione dell’unità amministrativa è stata adattata giusta l’art. 4a dell’O del
 15 giu. 1998 sulle pubblicazioni ufficiali (RS 170.512.1).
-Introdotto dal n. I dell'O del 18 mag. 2004 (RU 2004 2579).
+Introdotto dal n. I dell’O del 18 mag. 2004 (RU 2004 2579).
 Nuovo testo giusta il n. I dell’O del 30 nov. 2001 (RU 2002 155).
-Introdotta dal n. I dell'O del 18 mag. 2004 (RU 2004 2579).
-Introdotta dal n. I dell'O del 18 mag. 2004 (RU 2004 2579).
+Introdotta dal n. I dell’O del 18 mag. 2004 (RU 2004 2579).
+Introdotta dal n. I dell’O del 18 mag. 2004 (RU 2004 2579).
 
 3
 
@@ -268,7 +268,6 @@ C. Elenco di persone appartenenti o associate all’organizzazione «Al-Qaïda»
 (162 persone)
 D. Elenco di enti appartenenti o associati all’organizzazione «Al-Qaïda»
 (103 enti)
-E. Persone e enti eliminati dall’elenco (4 persone e 11 enti)
 Le persone appartenenti o associate ai Taliban sono riportate con il nome sotto il
 quale erano note all’epoca in cui i Taliban controllavano l’Afghanistan. Le persone
 appartenenti o associate all’organizzazione Al-Qaïda sono elencate in ordine alfabetico secondo il cognome. Gli enti appartenenti o associati ai Taliban e all’organizzazione Al-Qaïda sono elencati in ordine alfabetico. Tutte le località geografiche
@@ -283,7 +282,9 @@ L’aggiornamento dell’all. 2 è pubblicato ogni sei mesi nella RU. Il testo c
 2 nella sua ultima versione aggiornata, e le modifiche successive, possono essere ottenuti
 presso il Segretariato di Stato dell’economia (Seco), Settore Politica dei controlli
 all’esportazione, Effingerstrasse 27, 3003 Berna. L’all. 2 e le sue modifiche possono
-essere consultati anche all’indirizzo Internet; http://www.seco.admin.ch, accessibile tramite: Politica economica esterna, Sanzioni/Embarghi, Sanzioni della Svizzera .
+essere consultati anche all’indirizzo Internet; http://www.seco.admin.ch, accessibile
+tramite: Politica economica esterna, Sanzioni/Embarghi, Sanzioni della Svizzera (vedi
+anche RU 2004 2761).
 
 Provvedimenti nei confronti delle persone e delle organizzazioni legate a
 Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
@@ -345,7 +346,6 @@ Altre informazioni: dati supplementari, in aggiunta a quelli riportati nelle alt
 categorie.
 na
 Non disponibile informazioni che non sono disponibili.
-
 Enti
 Name
 Nome: denominazione dell’ente.
@@ -370,12 +370,6 @@ Altre informazioni: dati supplementari, in aggiunta a quelli riportati nelle alt
 categorie.
 na
 Non disponibile: informazioni che non sono disponibili.
-
-9
-
-946.203
-
-Commercio con l’estero
 
 Modifiche dell’allegato II
 
@@ -460,12 +454,11 @@ Versione originale
 
 18a modifica
 
-10
-
-Provvedimenti nei confronti delle persone e delle organizzazioni legate a
-Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
+9
 
 946.203
+
+Commercio con l’estero
 
 A. Elenco di persone appartenenti o associate ai Taliban (143 persone)
 1. Name: 1: MOHAMMAD 2: RABBANI 3: na 4: na
@@ -505,11 +498,13 @@ Title: Mullah Designation: Deputy Minister of Agriculture DOB: na POB: na
 Good quality a.k.a.: na Low quality a.k.a.: na Nationality: Afghan Passport no.:
 na National identification no.: na Address: na Listed on: 23 Feb. 2001 Other
 information: na
-11
+
+10
+
+Provvedimenti nei confronti delle persone e delle organizzazioni legate a
+Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
 
 946.203
-
-Commercio con l’estero
 
 9. Name: 1: ATTIQULLAH 2: AKHUND 3: na 4: na
 Title: Maulavi Designation: Deputy Minister of Agriculture DOB: Approximately
@@ -550,12 +545,11 @@ Title 1: Mullah Title 2: Haji Designation: Deputy Minister of Communication
 DOB: Approximately 1963 POB: Kandahar city, Afghanistan Good quality a.k.a.:
 na Low quality a.k.a.: na Nationality: Afghan Passport no.: na National identification no.: na Address: na Listed on: 25 Jan. 2001 Other information: na
 
-12
-
-Provvedimenti nei confronti delle persone e delle organizzazioni legate a
-Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
+11
 
 946.203
+
+Commercio con l’estero
 
 17. Name: 1: ABDUL RAZAQ 2: na 3: na 4: na
 Title: Maulavi Designation: Minister of Commerce DOB: Approximately 1958
@@ -594,11 +588,12 @@ Title: Mullah Designation: Deputy, Minister of Defence DOB: Approximately
 Nationality: Afghan Passport no.: na National identification no.: na Address: na
 Listed on: 23 Feb. 2001 Other information: na
 
-13
+12
+
+Provvedimenti nei confronti delle persone e delle organizzazioni legate a
+Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
 
 946.203
-
-Commercio con l’estero
 
 25. Name: 1: ABDUL RAUF 2: KHADEM 3: na 4: na
 Title: Mullah Designation: Commander of Central Corpus DOB: Between 1958
@@ -639,12 +634,11 @@ POB: Kandahar, Afghanistan Good quality a.k.a.: na Low quality a.k.a.: na
 Nationality: Afghan Passport no.: na National identification no.: na Address: na
 Listed on: 25 Jan. 2001 Other information: na
 
-14
-
-Provvedimenti nei confronti delle persone e delle organizzazioni legate a
-Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
+13
 
 946.203
+
+Commercio con l’estero
 
 33. Name: 1: ABDUL RAHMAN 2: ZAHED 3: na 4: na
 Title: na Designation: Deputy Minister of Foreign Affairs DOB: Between 1963 and
@@ -684,11 +678,12 @@ Title: Maulavi Designation: Minister of Frontier Affairs DOB: Approximately
 1948 POB: Khost province, Zadran district, Afghanistan Good quality a.k.a.: na
 Low quality a.k.a.: na Nationality: Afghan Passport no.: na National identification no.: na Address: na Listed on: 31 Jan. 2001 Other information: na
 
-15
+14
+
+Provvedimenti nei confronti delle persone e delle organizzazioni legate a
+Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
 
 946.203
-
-Commercio con l’estero
 
 41. Name: 1: ABDUL HAKIM 2: MONIB 3: na 4: na
 Title: Maulavi Designation: Deputy Minister of Frontier Affairs DOB: Between
@@ -728,12 +723,11 @@ POB: na Good quality a.k.a.: na Low quality a.k.a.: na Nationality: Afghan
 Passport no.: na National identification no.: na Address: na Listed on: 23 Feb.
 2001 Other information: na
 
-16
-
-Provvedimenti nei confronti delle persone e delle organizzazioni legate a
-Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
+15
 
 946.203
+
+Commercio con l’estero
 
 49. Name: 1: ABDUL RAHMAN 2: AHMAD 3: HOTTAK 4: na
 Title: Maulavi Designation: Deputy (Cultural) Minister of Information and Culture
@@ -774,11 +768,12 @@ DOB: Between 1968 and 1973 POB: Kunar province, Afghanistan Good quality
 a.k.a.: na Low quality a.k.a.: na Nationality: Afghan Passport no.: na National
 identification no.: na Address: na Listed on: 23 Feb. 2001 Other information: na
 
-17
+16
+
+Provvedimenti nei confronti delle persone e delle organizzazioni legate a
+Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
 
 946.203
-
-Commercio con l’estero
 
 57. Name: 1: SAED 2: MOHAMMAD 3: AZIM 4: AGHA
 Title: Maulavi Designation: Passport and Visa Dept DOB: Approximately 1966
@@ -818,12 +813,11 @@ Title: Maulavi Designation: Deputy Minister of Planning DOB: Between 1968 and
 a.k.a.: na Nationality: Afghan Passport no.: na National identification no.: na
 Address: na Listed on: 23 Feb. 2001 Other information: na
 
-18
-
-Provvedimenti nei confronti delle persone e delle organizzazioni legate a
-Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
+17
 
 946.203
+
+Commercio con l’estero
 
 65. Name: 1: MOHAMMAD MUSA 2: HOTTAK 3: na 3: na 4: na
 Title: Maulavi Designation: Deputy Minister of Planning DOB: Approximately
@@ -865,11 +859,12 @@ Title: Maulavi Designation: Minister of Haj and Religious Affairs DOB: Between
 quality a.k.a.: na Nationality: Afghan Passport no.: na National identification
 no.: na Address: na Listed on : 31 Jan. 2001 Other information: na
 
-19
+18
+
+Provvedimenti nei confronti delle persone e delle organizzazioni legate a
+Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
 
 946.203
-
-Commercio con l’estero
 
 73. Name: 1: MOSLIM 2: HAQQANI 3: na 4: na
 Title: Maulavi Designation: Deputy Minister of Haj and Religious Affairs DOB:
@@ -910,12 +905,11 @@ Title: Maulavi Designation: a) Deputy Minister of Preventing Vice and Propagatin
 Asem Low quality a.k.a.: na Nationality: Afghan Passport no.: na National
 identification no.: na Address: na Listed on: 23 Feb. 2001 Other information: na
 
-20
-
-Provvedimenti nei confronti delle persone e delle organizzazioni legate a
-Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
+19
 
 946.203
+
+Commercio con l’estero
 
 81. Name: 1: QARI 2: AHMADULLA 3: na 4: na
 Title: na Designation: Minister of Security (Intelligence) DOB: Approximately
@@ -958,11 +952,12 @@ Title: Maulavi Designation: Governor of Baghlan Province DOB: Approximately
 Nationality: Afghan Passport no.: na National identification no.: na Address: na
 Listed on: 23 Feb. 2001 Other information: na
 
-21
+20
+
+Provvedimenti nei confronti delle persone e delle organizzazioni legate a
+Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
 
 946.203
-
-Commercio con l’estero
 
 89. Name: 1: NURULLAH 2: NURI 3: na 4: na
 Title: Maulavi Designation: a) Governor of Balkh Province b) Head of Northern
@@ -1002,12 +997,11 @@ Title: Mullah Designation: Governor of Kandahar Province DOB: Approximately
 1963 POB: Panjwae district, Kandahar province, Afghanistan Good quality a.k.a.:
 na Low quality a.k.a.: na Nationality: Afghan Passport no.: na National identification no.: na Address: na Listed on: 23 Feb. 2001 Other information: na
 
-22
-
-Provvedimenti nei confronti delle persone e delle organizzazioni legate a
-Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
+21
 
 946.203
+
+Commercio con l’estero
 
 97. Name: 1: ABDUL MANAN 2: NYAZI 3: na 4: na
 Title: Mullah Designation: Governor of Kabul Province DOB: Approximately
@@ -1048,11 +1042,12 @@ and 1963 POB: Spinboldak district, Kandahar province, Afghanistan Good quality
 a.k.a.: na Low quality a.k.a.: na Nationality: Afghan Passport no.: na National
 identification no.: na Address: na Listed on: 23 Feb. 2001 Other information: na
 
-23
+22
+
+Provvedimenti nei confronti delle persone e delle organizzazioni legate a
+Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
 
 946.203
-
-Commercio con l’estero
 
 105. Name: 1: TAHA 2: na 3: na 4: na
 Title: Maulavi Designation: Governor of Paktia Province DOB: Approximately
@@ -1095,12 +1090,11 @@ POB: Paktia province, Afghanistan Good quality a.k.a.: na Low quality a.k.a.: na
 Nationality: Afghan Passport no.: na National identification no.: na Address: na
 Listed on: 23 Feb. 2001 Other information: na
 
-24
-
-Provvedimenti nei confronti delle persone e delle organizzazioni legate a
-Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
+23
 
 946.203
+
+Commercio con l’estero
 
 113. Name: 1: SHAHABUDDIN 2: DELAWAR 3: na 4: na
 Title: Maulavi Designation: Deputy of High Court DOB: Approximately 1953
@@ -1141,11 +1135,12 @@ POB: na Good quality a.k.a.: na Low quality a.k.a.: na Nationality: Afghan
 Passport no.: na National identification no.: na Address: na Listed on: 25 Jan.
 2001 Other information: na
 
-25
+24
+
+Provvedimenti nei confronti delle persone e delle organizzazioni legate a
+Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
 
 946.203
-
-Commercio con l’estero
 
 121. Name: 1: AZIZIRAHMAN 2: na 3: na 4: na
 Title: Mr Designation: Third Secretary, Taliban Embassy, Abu Dhabi DOB: na
@@ -1186,12 +1181,11 @@ DOB: na POB: na Good quality a.k.a.: na Low quality a.k.a.: na Nationality:
 Afghan Passport no.: na National identification no.: na Address: na Listed on:
 25 Jan. 2001 Other information: na
 
-26
-
-Provvedimenti nei confronti delle persone e delle organizzazioni legate a
-Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
+25
 
 946.203
+
+Commercio con l’estero
 
 129. Name: 1: NAZIRULLAH 2: ANAFI 3: na 4: na
 Title: Maulavi Designation: Commercial Attache, Taliban «Embassy», Islamabad
@@ -1232,11 +1226,12 @@ Title 1: Alhaj Title 2: Maulavi Designation: Trade Representative, Taliban «Con
 a.k.a.: na Nationality: Afghan Passport no.: na National identification no.: na
 Address: na Listed on: 25 Jan. 2001 Other information: na
 
-27
+26
+
+Provvedimenti nei confronti delle persone e delle organizzazioni legate a
+Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
 
 946.203
-
-Commercio con l’estero
 
 137. Name: 1: RAHAMATULLAH 2: KAKAZADA 3: na 4: na
 Title: Maulavi Designation: Consul General, Taliban «Consulate General», Karachi
@@ -1272,19 +1267,17 @@ Title: Maulavi Designation: Repatriation Attache, Taliban «Consulate General»,
 Quetta DOB: na POB: na Good quality a.k.a.: na Low quality a.k.a.: na Nationality: Afghan Passport no.: na National identification no.: na Address: na Listed
 on: 25 Jan. 2001 Other information: na
 
-28
-
-Provvedimenti nei confronti delle persone e delle organizzazioni legate a
-Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
+27
 
 946.203
+
+Commercio con l’estero
 
 B. Elenco di enti appartenenti o associati ai Taliban (1 ente)
 1. Name: DE AFGHANISTAN MOMTAZ BANK
 A.k.a.: na F.k.a.: na Address: na Listed on: na Other information: na
 
-C. Elenco di persone appartenenti o associate all’organizzazione
-«Al-Qaïda» (162 persone)
+C. Elenco di persone appartenenti o associate all’organizzazione «AlQaïda» (162 persone)
 1. Name: 1: MOHAMAD NASIR 2: ABAS 3: na 4: na
 Title: na Designation: na DOB: 6 May 1969 POB: Singapore Good quality a.k.a.:
 na Low quality a.k.a.: a) Abu Husna b) Addy Mulyono c) Malik d) Khairudin e)
@@ -1315,11 +1308,12 @@ Nationality: na Passport no.: na National identification no.: na Address: Via
 Lungotevere Dante – Rome, Italy (Domicile) Listed on: 17 March 2004 Other
 information: na
 
-29
+28
+
+Provvedimenti nei confronti delle persone e delle organizzazioni legate a
+Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
 
 946.203
-
-Commercio con l’estero
 
 5. Name: 1: YOUSSEF 2: ABDAOUI 3: na 4: na
 Title: na Designation: na DOB: 4 June 1966 POB: Kairouan (Tunisia) Good
@@ -1359,12 +1353,11 @@ Title: na Designation: na DOB: December 14, 1965 POB: Kuwait Good quality
 a.k.a.: na Low quality a.k.a.: Abo Ghaith Nationality: Kuwaiti citizenship withdrawn Passport no.: na National identification no.: na Address: na Listed on:
 16 Jan. 2004 Other information: na
 
-30
-
-Provvedimenti nei confronti delle persone e delle organizzazioni legate a
-Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
+29
 
 946.203
+
+Commercio con l’estero
 
 13. Name: 1: IBRAHIM 2: ALI 3: MUHAMMAD 4: ABU BAKR
 Title: na Designation: na DOB: na POB: na Good quality a.k.a.: Al-Libi, Abd alMuhsin Low quality a.k.a.: na Nationality: na Passport no.: na National identification no.: na Address: na Listed on: 11 Jan. 2002. Other information: Affiliated
@@ -1397,11 +1390,12 @@ Muhammad Low quality a.k.a.: Al-Makki, Abu Asim Nationality: na Passport
 no.: na National identification no.: na Address: na Listed on: 17 Oct. 2001 Other
 information: Yemen.
 
-31
+30
+
+Provvedimenti nei confronti delle persone e delle organizzazioni legate a
+Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
 
 946.203
-
-Commercio con l’estero
 
 19. Name: 1: ASCHRAF 2: AL-DAGMA 3: na 4: na
 Title: na Designation: na DOB: 28 April 1969 POB: Absan, Gaza Strip, Palestinian Territories Good quality a.k.a.: a) Aschraf Al-Dagma, born 28 April 1969 in
@@ -1441,12 +1435,11 @@ quality a.k.a.: na Nationality: na Passport no.: na National identification no.:
 Address: a) Via D. Fringuello, 20 – Rome, Italy b) Milan (Domicile) Listed on:
 17 March 2004 Other information: na
 
-32
-
-Provvedimenti nei confronti delle persone e delle organizzazioni legate a
-Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
+31
 
 946.203
+
+Commercio con l’estero
 
 24. Name: 1: JIM’ALE 2: AHMED 3: NUR 4: ALI
 Title: na Designation: na DOB: na POB: na Good quality a.k.a.: a) Jimale,
@@ -1487,11 +1480,12 @@ Yassin Abdullah b) Kahdi, Yasin Low quality a.k.a.: na Nationality: na Passport
 no.: na National identification no.: na Address: na Listed on: 17 Oct. 2001 Other
 information: Jeddah, Saudi Arabia.
 
-33
+32
+
+Provvedimenti nei confronti delle persone e delle organizzazioni legate a
+Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
 
 946.203
-
-Commercio con l’estero
 
 32. Name: 1: NAZIH 2: ABDUL HAMED 3: AL-RAGHIE 4: na
 Title: na Designation: na DOB: a) 30 Mar 1964 b) 14 May 1964 POB: Tripoli,
@@ -1533,12 +1527,11 @@ a.k.a.: na Nationality: Yemeni Passport no.: A005487 (Yemen) issued August 13,
 1995 National identification no.: na Address: na Listed on: 27 Feb. 2004 Other
 information: na
 
-34
-
-Provvedimenti nei confronti delle persone e delle organizzazioni legate a
-Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
+33
 
 946.203
+
+Commercio con l’estero
 
 39. Name: 1: MEHREZ 2: AMDOUNI 3: na 4: na
 Title: na Designation: na DOB: 18 Dec. 1969 POB: Tunis, Tunisia Good quality
@@ -1579,11 +1572,12 @@ Germany Passport no.: Provisional German Passport No.: 28642163 (issued by the
 city of Hamburg) National identification no.: na Address: Formerly resident at:
 Bunatwiete 23, 21073 Hamburg/Germany Listed on: 30 Sept. 2002 Other information: na
 
-35
+34
+
+Provvedimenti nei confronti delle persone e delle organizzazioni legate a
+Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
 
 946.203
-
-Commercio con l’estero
 
 46. Name: 1: SHAMIL 2: BASAYEV 3: na 4: na
 Title: na Designation: na DOB: 1/14/1965 POB: Chechen village of DyshniVedeno Good quality a.k.a.: Abdullakh Shamil Abu-Idris Low quality a.k.a.: na
@@ -1620,12 +1614,11 @@ a.k.a.: Sharaabi, Tarek Low quality a.k.a.: a) Haroun b) Frank Nationality: Tuni
 2002 Other information: Codice Fiscale: CHRTRK70C31Z352U. His mother’s
 name is Charaabi Hedia.
 
-36
-
-Provvedimenti nei confronti delle persone e delle organizzazioni legate a
-Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
+35
 
 946.203
+
+Commercio con l’estero
 
 52. Name: 1: HADDAD 2: FETHI 3: BEN ASSEN 4: na
 Title: na Designation: na DOB: a) 28th March 1963 b) 28th June 1963 POB:
@@ -1663,11 +1656,12 @@ Good quality a.k.a.: Omar El Mouhajer Low quality a.k.a.: Saber Nationality:
 Tunisian Passport no.: K/929139 issued on 14 February 1995 National identification no.: 00319547 issued on 08 December 1994 Address: Via Dubini n. 3, Gallarate (VA), Italy Listed on: 24 Apr. 2002 Other information: Codice Fiscale:
 SSDSBN68B10Z352F. His mother’s name is Saidani Beya.
 
-37
+36
+
+Provvedimenti nei confronti delle persone e delle organizzazioni legate a
+Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
 
 946.203
-
-Commercio con l’estero
 
 58. Name: 1: HAMRAOUI 2: KAMEL 3: BENN MOULDI 4: na
 Title: na Designation: na DOB: 21.10.1977 POB: Beja, Tunisia Good quality
@@ -1709,12 +1703,11 @@ Low quality a.k.a.: na Nationality: na Passport no.: na National identification
 no.: na Address: Mosque in Via Quaranta, Milan, Italy (Domicile) Listed on:
 12 Nov 2003 Other information: na
 
-38
-
-Provvedimenti nei confronti delle persone e delle organizzazioni legate a
-Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
+37
 
 946.203
+
+Commercio con l’estero
 
 66. Name: 1: AWEYS 2: HASSAN 3: DAHIR 4: na
 Title: na Designation: na DOB: 1935 POB: na Good quality a.k.a.: a) Ali, Sheikh
@@ -1757,11 +1750,12 @@ identification no.: na Address: Via del Fosso di Centocelle n.66, Rome, Italy
 Listed on: 24 Apr. 2002 Other information: Codice Fiscale:
 SSYBLK62T26Z336L
 
-39
+38
+
+Provvedimenti nei confronti delle persone e delle organizzazioni legate a
+Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
 
 946.203
-
-Commercio con l’estero
 
 74. Name: 1: MOUSSA 2: BEN AMOR 3: ESSAADI 4: na
 Title: na Designation: na DOB: 4 Dec. 1964 POB: Tabarka (Tunisia) Good quality a.k.a.: na Low quality a.k.a.: a) Dah Dah b) Abdelrahmman c) Bechir Nationality: na Passport no.: na National identification no.: na Address: Via Milano
@@ -1803,12 +1797,11 @@ b) Foopie c) Fupi d) Ahmed, A e) Al Tanzani, Ahmad f) Bakr, Abu g) Khabar, Abu
 Nationality: Tanzania Passport no.: na National identification no.: na Address:
 na Listed on: 17 Oct. 2001 Other information: na
 
-40
-
-Provvedimenti nei confronti delle persone e delle organizzazioni legate a
-Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
+39
 
 946.203
+
+Commercio con l’estero
 
 80. Name: 1: HUDA 2: BIN ABDUL 3: HAQ 4: na
 Title: na Designation: na DOB: a) February 9, 1960 b) February 2, 1960 POB:
@@ -1848,11 +1841,12 @@ Address: na Listed on: 17 Oct. 2001Other information: Jordan. Originally from
 Ramlah; place of residence while in Jordan – al-Shumaysani (Sheisani) (area of
 Amman), behind the trade unions complex.
 
-41
+40
+
+Provvedimenti nei confronti delle persone e delle organizzazioni legate a
+Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
 
 946.203
-
-Commercio con l’estero
 
 87. Name: 1: ALI 2: GHALEB 3: HIMMAT 4: na
 Title: na Designation: na DOB: 16 June 1938 POB: Damascus, Syria Good quality a.k.a.: na Low quality a.k.a.: na Nationality: Switzerland Passport no.: na
@@ -1894,12 +1888,11 @@ Nasreddin in Tangiers, Morocco Listed on: 24 Apr. 2002 Other information:
 Italian Fiscal Code: NSRDRS29S22Z315Y. Mr. Nasreddin left his residence at 1 via
 delle Scuole, 6900 Lugano, Switzerland in 1994 and moved to Morocco.
 
-42
-
-Provvedimenti nei confronti delle persone e delle organizzazioni legate a
-Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
+41
 
 946.203
+
+Commercio con l’estero
 
 93. Name: 1: NURJAMAN 2: RIDUAN 3: ISAMUDDIN 4: na
 Title: na Designation: na DOB: April 4, 1964 POB: Cianjur, West Java, Indonesia
@@ -1937,11 +1930,12 @@ Title: na Designation: na DOB: June 20, 1967 POB: Tulay, Jolo Sulu, Phillippines
 Good quality a.k.a.: a) Kipli Sali b) Julkipli Salim Low quality a.k.a.: na Nationality: na Passport no.: na National identification no.: na Address: na Listed on:
 9 September 2003 Other information: na
 
-43
+42
+
+Provvedimenti nei confronti delle persone e delle organizzazioni legate a
+Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
 
 946.203
-
-Commercio con l’estero
 
 100. Name: 1: ABDULLAHI 2: HUSSEIN 3: KAHIE 4: na
 Title: na Designation: na DOB: na POB: na Good quality a.k.a.: na Low quality
@@ -1980,12 +1974,11 @@ Title: na Designation: na DOB: 1 February 1962 POB Algiers Good quality
 a.k.a.: na Low quality a.k.a.: na Nationality: na Passport no.: na National identification no.: na Address: na Listed on: 16 Jan. 2004 Other information: Son of
 Abdelkader and Johra Birouh.
 
-44
-
-Provvedimenti nei confronti delle persone e delle organizzazioni legate a
-Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
+43
 
 946.203
+
+Commercio con l’estero
 
 108. Name: 1: TAREK 2: BEN HABIB 3: MAAROUFI 4: na
 Title: na Designation: na DOB: November 23, l965 POB: Ghardimaou, Tunisia
@@ -2029,11 +2022,13 @@ Low quality a.k.a.: na Nationality: na Passport no.: na National identification
 no.: na Address: a) C/O Ahmed Shah C/O Painda Mohammad Al-Karim Set,
 Peshawar, Pakistan b) C/O Alam General Store Shop 17, Awami Market, Peshawar,
 Pakistan c) C/O Zahir Sha S/ Listed on: 17 Oct. 2001 Other information: na
-45
+
+44
+
+Provvedimenti nei confronti delle persone e delle organizzazioni legate a
+Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
 
 946.203
-
-Commercio con l’estero
 
 116. Name: 1: DAKI 2: MOHAMMED 3: na 4: na
 Title: na Designation: na DOB: 29.03.1965 POB: Morocco Good quality a.k.a.:
@@ -2069,6 +2064,13 @@ Title: na Designation: na DOB: 5th February 1962 POB: Osniers, Algeria Good
 quality a.k.a.: na Low quality a.k.a.: na Nationality: na Passport no.: na
 National identification no.: na Address: Via Padova, 82 – Milan, Italy (Domicile)
 Listed on: 17 March 2004 Other information: na
+
+45
+
+946.203
+
+Commercio con l’estero
+
 122. Name: 1: DJAMEL 2: MOUSTFA 3: na 4: na
 Title: na Designation: na DOB: 28 Sept. 1973 POB: Tiaret, Algeria Good quality
 a.k.a: a) Ali Barkani, born 22 Aug. 1973 in Morocco b) Kalad Belkasam, born 31
@@ -2077,13 +2079,6 @@ Djamel, born 26 Sept. 1973 in Mahdia, Algeria e) Mustafa Djamel, born 31 Dec.
 1979 in Mascara, Algeria f) Balkasam Kalad, born 26 Aug. 1973 in Algiers, Algeria
 g) Bekasam Kalad, born 26 Aug. 1973 in Algiers, Algeria h) Belkasam Kalad, born
 26 Aug. 1973 in Algiers, Algeria i) Damel Mostafa, born 31 Dec. 1979 in Algiers,
-46
-
-Provvedimenti nei confronti delle persone e delle organizzazioni legate a
-Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
-
-946.203
-
 Algeria j) Djamal Mostafa, born 31 Dec. 1979 in Maskara, Algeria k) Djamal
 Mostafa, born 10 June 1982 l) Djamel Mostafa, born 31 Dec. 1979 in Maskara,
 Algeria m) Djamel Mostafa, born 31 Dec. 1979 in Algiers, Algeria n) Fjamel
@@ -2117,18 +2112,19 @@ Identity Card Nr. AE 1111288, expiration date 21/03/2005. Address: a) via Arogno
 32, 6911 Campione d’Italia, Italy b) via per Arogno 32, ch-6911 Campione d’Italia,
 Italy c) via Riasc 4, ch-6911 Campione d’Italia I, Italy Listed on: 9 Nov. 2001
 Other information: na
+
+46
+
+Provvedimenti nei confronti delle persone e delle organizzazioni legate a
+Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
+
+946.203
+
 127. Name: 1: NASRI AIT 2: EL HADI 3: MUSTAPHA 4: na
 Title: na Designation: na DOB: 5 March 1962 POB Tunis Good quality a.k.a.: na
 Low quality a.k.a.: na Nationality: Passport no.: na National identification no.:
 na Address: na Listed on: 11 Nov. 2003 Other information: Son of Abdelkader
 and Amina Aissaoui.
-
-47
-
-946.203
-
-Commercio con l’estero
-
 128. Name: 1: ABDELGHANI 2: MZOUDI 3: na 4: na
 Title: na Designation: na DOB: 6 December 1972 POB: Marrakesh, Morocco
 Good quality a.k.a: a) Abdelghani Mazwati b) Abdelghani Mazuti Low quality
@@ -2165,17 +2161,16 @@ Title: na Designation: na DOB: 12 September 1974 POB: Bologhine (Algeria)
 Good quality a.k.a.: na Low quality a.k.a.: Abdallah o Abdullah Nationality: na
 Passport no.: na National identification no.: na Address: of no fixed address in
 Italy Listed on: 25 June 2003 Other information: na
-134. Name: 1: ABDELHALIM 2: REMADNA 3: na 4: na
-Title: na Designation: na DOB: April 2, 1966 POB: Bistra, Algeria Good quality
-a.k.a.: na Low quality a.k.a.: na Nationality: na Passport no.: na National identification: na. Address: na Listed on: 3 Sept. 2002 Other information: na
 
-48
-
-Provvedimenti nei confronti delle persone e delle organizzazioni legate a
-Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
+47
 
 946.203
 
+Commercio con l’estero
+
+134. Name: 1: ABDELHALIM 2: REMADNA 3: na 4: na
+Title: na Designation: na DOB: April 2, 1966 POB: Bistra, Algeria Good quality
+a.k.a.: na Low quality a.k.a.: na Nationality: na Passport no.: na National identification: na. Address: na Listed on: 3 Sept. 2002 Other information: na
 135. Name: 1: LAZHER 2: BEN KHALIFA 3: BEN AHMED 4: ROUINE
 Title: na Designation: na DOB: 20.11.1975 POB: Sfax, Tunisia Good quality
 a.k.a.: na Low quality a.k.a.: a) Salmane b) Lazhar Nationality: na Passport no.:
@@ -2212,16 +2207,18 @@ of Jordan, no.: E778675, issued in Rusaifah on 23 June 1996, valid until 23 June
 9731050433, issued on 11 April 2001, valid until 10 April 2006 National identification no.: na Address: Currently in detention awaiting trial Listed on: 23 Sept.
 2003 Other information: a) Name of father: Abdullah Shalabi b) Name of mother:
 Ammnih Shalabi
+
+48
+
+Provvedimenti nei confronti delle persone e delle organizzazioni legate a
+Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
+
+946.203
+
 141. Name: 1: PARLINDUNGAN 2: SIREGAR 3: na 4: na
 Title: na Designation: na DOB: a) April 25, 1957 b) 25 April 1967 POB: Indonesian Good quality a.k.a.: a) Siregar, Parlin b) Siregar, Saleh Parlindungan Low
 quality a.k.a.: na Nationality: Indonesian Passport no.: na National identification
 no.: na Address: na Listed on: 9 September 2003 Other information: na
-49
-
-946.203
-
-Commercio con l’estero
-
 142. Name: 1: AHMED 2: SALIM 3: SWEDAN 4: SHEIKH
 Title: na Designation: na DOB: a) 9 Apr 1969 b) 9 Apr 1960 POB: Mombasa,
 Kenya Good quality a.k.a.: a) Ally, Ahmed b) Suweidan, Sheikh Ahmad Salem c)
@@ -2253,19 +2250,17 @@ identification no.: na Address: Via Carlo Porta n. 97, Legnano, Italy Listed on:
 148. Name: 1: YULDASHEV 2: TOHIR 3: na 4: na
 Title: na Designation: na DOB: na POB: na Good quality a.k.a.: Yuldashev,
 Takhir Low quality a.k.a.: na Nationality: na Passport no.: na National identification no.: na Address: na Listed on: 17 Oct. 2001 Other information: Uzbekistan.
+49
+
+946.203
+
+Commercio con l’estero
+
 149. Name: 1: MOURAD 2: TRABELSI 3: na 4: na
 Title: na Designation: na DOB: 20.05.1969 POB: Menzel Temine, Tunisia Good
 quality a.k.a.: na Low quality a.k.a.: Abou Djarrah Nationality: Afghan Passport
 no.: na National identification no.: na Address: Via Geromini 15, Cremona, Italy
 Listed on: 12 Nov. 2003 Other information: na
-
-50
-
-Provvedimenti nei confronti delle persone e delle organizzazioni legate a
-Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
-
-946.203
-
 150. NAME: 1: MOHAMMED 2: TUFAIL 3: na 4: na
 Title: na Designation: na DOB: na POB: na Good quality a.k.a.: a) Tufail, S.M.
 b) Tuffail, Sheik Mohammed Low quality a.k.a.: na Nationality: Pakistani Passport no.: na National identification no.: na Address: na Listed on: 24 Dec. 2001
@@ -2301,12 +2296,12 @@ Annaba (DZZ), Italy b) Vicolo Duchessa, 16 and Via Genova, 121 – Naples, Italy
 Title: na Designation: na DOB: 12 September 1952 POB: USSR, Eastern Kazakhstan region, village of Vydriha Good quality a.k.a.: na Low quality a.k.a.: AbdulMuslimovich Nationality: Russian Federation Passport no.: Russian passport 43
 No. 1600453 National identification no.: na Address: formerly Russian Federation, Chechen Republic, Grozny, Derzhavina str., 281-59 Listed on: 25 June 2003
 Other information: na
+50
 
-51
+Provvedimenti nei confronti delle persone e delle organizzazioni legate a
+Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
 
 946.203
-
-Commercio con l’estero
 
 157. Name: 1: ABDUL RAHMAN 2: YASIN 3: na 4: na
 Title: na Designation: na DOB: 10 Apr 1960 POB: Bloomington, Indiana U.S.A.
@@ -2348,12 +2343,11 @@ D. Elenco di enti appartenenti o associati all’organizzazione
 A.k.a.: Al Harakat Al Islamiyya F.k.a.: na Address: na Listed on: 6 Oct. 2001
 Other information: na
 
-52
-
-Provvedimenti nei confronti delle persone e delle organizzazioni legate a
-Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
+51
 
 946.203
+
+Commercio con l’estero
 
 2. Name: AFGHAN SUPPORT COMMITTEE (ASC)
 A.k.a.: a) Lajnat ul Masa Eidatul Afghaniab b) Jamiat Ayat-ur-Rhas al Islamiac
@@ -2393,16 +2387,16 @@ A.k.a.: na F.k.a.: na Address: 2940 Pillsbury Avenue, Suite 4, Minneapolis, Minn
 10. Name: AL-BARAKAT BANK OF SOMALIA (BSS)
 A.k.a.: Barakat Bank Of Somalia F.k.a.: na Address: a) Mogadishu, Somalia
 b) Bossaso, Somalia Listed on: 9 Nov. 2001 Other information: na
-
-53
-
-946.203
-
-Commercio con l’estero
-
 11. Name: AL-BARAKAT FINANCE GROUP
 A.k.a.: na F.k.a.: na Address: a) Dubai, UAE b) Mogadishu, Somalia Listed on:
 9 Nov. 2001 Other information: na
+52
+
+Provvedimenti nei confronti delle persone e delle organizzazioni legate a
+Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
+
+946.203
+
 12. Name: AL-BARAKAT FINANCIAL HOLDING CO.
 A.k.a.: na F.k.a.: na Address: a) Dubai, UAE b) Mogadishu, Somalia Listed on:
 9 Nov. 2001 Other information: na
@@ -2439,17 +2433,16 @@ A.k.a.: na F.k.a.: na Address: Somalia Listed on: 13 Mar. 2002 Other information
 22. Name: AL-HARAMAYN FOUNDATION (KENYA)
 A.k.a.: na F.k.a.: na Address: a) Nairobi, Kenya b) Garissa, Kenya c) Dadaab,
 Kenya Listed on: 26 Jan. 2004 Other information: na
-
-54
-
-Provvedimenti nei confronti delle persone e delle organizzazioni legate a
-Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
-
-946.203
-
 23. Name: AL-HARAMAYN FOUNDATION (TANZANIA)
 A.k.a.: na F.k.a.: na Address: a) P.O. Box 3616, Dar es Salaam, Tanzania b) Tanga
 c) Singida Listed on: 26 Jan. 2004 Other information: na
+
+53
+
+946.203
+
+Commercio con l’estero
+
 24. Name: AL-ITIHAAD AL-ISLAMIYA/AIAI
 A.k.a.: na F.k.a.: na Address: na Listed on: 6 Oct. 2001 Other information: na
 25. Name: AL-JIHAD/ EGYPTIAN ISLAMIC MOVEMENT
@@ -2486,16 +2479,17 @@ Kurdistan g) Kurdistand Taliban h) Soldiers of God F.k.a: na Adress: na Listed o
 31. Name: ARMED ISLAMIC GROUP
 A.k.a.: a) Al Jamm’ah Al-Islamiah Al- Musallah b) GIA c) Groupement Islamique
 Armé F.k.a.: na Address: na Listed on: 6 Oct. 2001 Other information: na
-
-55
-
-946.203
-
-Commercio con l’estero
-
 32. Name: ASAT TRUST REG.
 A.k.a.: na F.k.a.: na Address: Altenbach 8, 9490 Vaduz Fl, Liechtenstein Listed
 on: 9 Nov. 2001 Other information: na
+
+54
+
+Provvedimenti nei confronti delle persone e delle organizzazioni legate a
+Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
+
+946.203
+
 33. Name: ASBAT AL-ANSAR
 A.k.a.: na F.k.a.: na Address: na Listed on: 6 Oct. 2001 Other information: na
 34. Name: BA TAQWA FOR COMMERCE AND REAL ESTATE COMPANY
@@ -2531,17 +2525,15 @@ Somalia d) Raxmo, Somalia e) Ticis, Somalia f) Kowthar, Somalia g) Noobir,
 Somalia h) Bubaarag, Somalia i) Gufure, Somalia j) Xuuxuule, Somalia k) Ala
 Aamin, Somalia l) Guureeye, Somalia m) Najax, Somalia n) Carafaat, Somalia
 Listed on: 9 Nov. 2001 Other information: na
-
-56
-
-Provvedimenti nei confronti delle persone e delle organizzazioni legate a
-Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
-
-946.203
-
 44. Name: BARAKAAT TELECOMMUNICATIONS CO. SOMALIA, LTD.
 A.k.a.: na F.k.a.: na Address: P.O. Box 3313, Dubai, UAE Listed on: 9 Nov. 2001
 Other information: na
+55
+
+946.203
+
+Commercio con l’estero
+
 45. Name: BARAKAAT WIRE TRANSFER COMPANY
 A.k.a.: na F.k.a.: na Address: 4419 South Brandon Street, Seattle, Washington
 Listed on: 9 Nov. 2001 Other information: na
@@ -2580,15 +2572,16 @@ Other information: na
 A.k.a.: a) Al Bir Al Dawalia b) BIF c) BIF-USA d) Mezhdunarodnyj Blagotvoritel’nyl Fond F.k.a.: na Address: a) 8820 Mobile Avenue, IA, Oak Lawn, Illinois,
 60453 U.S.A. b) P.O. Box 548, Worth, Illinois, 60482 U.S.A. c) (Formerly located
 at) 9838 S. Roberts Road, Suite 1W, Palos Hills, Illinois, 60465 U.S.A. d) (Formerly
-57
-
-946.203
-
-Commercio con l’estero
-
 located at) 20-24 Branford Place, Suite 705, Newark, New Jersey, 07102 U.S.A.
 e) Bashir Safar Ugli 69, Baku, Azerbaijan f) 69 Boshir Safaroglu St., Baku, Azerbaijan g) Sarajevo, Bosnia-Herzegovina h) Zenica, Bosnia-Herzegovina i) (Last known
 address) 3 King Street, South Waterloo, Ontario, N2J 3Z6 Canada j) (Last known
+56
+
+Provvedimenti nei confronti delle persone e delle organizzazioni legate a
+Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
+
+946.203
+
 address) P.O. Box 1508 Station 1, Mississauga, Ontario, L4Y 4G2 Canada k) (Last
 known address) 2465 Cawthra Rd., #203, Mississauga, Ontario, L5A 3P2 Canada
 l) Ottawa, Canada m) Grozny, Chechnya n) 91 Paihonggou, Lanzhou, Gansu, China
@@ -2626,14 +2619,6 @@ A.k.a.: El-Ahouel F.k.a.: na Address: na Listed on: 11 Nov. 2003 Other informati
 A.k.a.: a) The Eastern Turkistan Islamic Party b) The Eastern Turkistan Islamic
 Party of Allah F.k.a.: na Address: na Listed on: 11 Sept. 2002 Other information:
 na
-
-58
-
-Provvedimenti nei confronti delle persone e delle organizzazioni legate a
-Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
-
-946.203
-
 61. Name: GLOBAL RELIEF FOUNDATION (GRF)
 A.k.a.: a) Fondation Secours Mondial (FSM) b) Secours mondial de France
 (SEMONDE) c) Fondation Secours Mondial – Belgique a.s.b.l. d) Fondation
@@ -2641,6 +2626,12 @@ Secours Mondial vzw e) FSM f) Stichting Wereldhulp – Belgie, v.z.w. g) Fondati
 Secours Mondial – Kosova h) Fondation Secours Mondial “World Relief” F.k.a.: na
 Address: a) 9935 South 76th Avenue, Unit 1, Bridgeview, Illinois 60455, U.S.A.
 b) P.O. Box 1406, Bridgeview, Illinois 60455, U.S.A. c) 49 rue du Lazaret, 67100
+57
+
+946.203
+
+Commercio con l’estero
+
 Strasebourg, France d) Vaatjesstraat, 29, 2580 Putte, Belgium e) Rue des Bataves
 69, 1040 Etterbeek, Brussels, Belgium f) P.O. Box 6, 1040 Etterbeek 2, Brussels,
 Belgium g) Mula Mustafe Baseskije Street No. 72, Sarajevo, Bosnia h) Put Mladih
@@ -2674,13 +2665,6 @@ A.k.a.: IMU F.k.a.: na Address: na Listed on: 6 Oct. 2001 Other information: na
 68. Name: JAISH-I-MOHAMMED
 A.k.a.: Army of Mohammed F.k.a.: na Address: Pakistan Listed on: 17 Oct. 2001
 Other information: na
-
-59
-
-946.203
-
-Commercio con l’estero
-
 69. Name: JAM’YAH TA’AWUN AL-ISLAMIA
 A.k.a.: a) Society of Islamic Cooperation b) Jam’iyat Al Ta’awun Al Islamiyya
 c) Jit F.k.a.: na Address: Qandahar City, Afghanistan Listed on: 17 Oct. 2001
@@ -2690,6 +2674,13 @@ A.k.a.: a) Jema’ah Islamiyah b) Jemaah Islamiya c) Jemaah Islamiah d) Jamaah
 Islamiyah e) Jama’ah Islamiyah F.k.a.: na Address: na Listed on: 25 Oct. 2002
 Other information: The network in Southeast Asia. Founded by the late Abdullah
 Sungkar.
+58
+
+Provvedimenti nei confronti delle persone e delle organizzazioni legate a
+Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
+
+946.203
+
 71. Name: LAJNAT AL DAAWA AL ISLAMIYA (LDI)
 A.k.a.: na F.k.a.: na Address: na Listed on: 20 Feb. 2003 Other information: na
 72. Name: LASHKAR I JHANGVI (LJ)
@@ -2724,17 +2715,17 @@ A.k.a.: na F.k.a.: na Address: Corso Sempione 69, 20149 Milan, Italy Listed on:
 81. Name: NASCO NASREDDIN HOLDING A.S.
 A.k.a.: na F.k.a.: na Address: Zemin Kat, 219 Demirhane Caddesi, Zeytinburnu,
 Istanbul, Turkey Listed on: 3 Sept. 2002 Other information: na
-60
-
-Provvedimenti nei confronti delle persone e delle organizzazioni legate a
-Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
-
-946.203
-
 82. Name: NASCOSERVICE S.R.L.
 A.k.a.: na F.k.a.: na Address: Corso Sempione 69, 20149 Milan, Italy Listed on:
 3 Sept. 2002 Other information: Fiscal Code: 08557650150 V.A.T. Number: IT
 08557650150
+
+59
+
+946.203
+
+Commercio con l’estero
+
 83. Name: NASCOTEX S.A
 A.k.a.: a) Industrie Generale De Filature Et Tissage b) Industrie Generale De Textile F.k.a.: na Address: a) KM 7 Route de Rabat, BP 285, Tangiers, Morocco
 b) KM 7 Route de Rabat, Tangiers, Morocco Listed on: 3 Sept. 2002 Other information: na
@@ -2768,18 +2759,19 @@ A.k.a.: a) Jamiat Ihia Al-Turath Al-Islamiya b) Revival of Islamic Society Herit
 on the African Continent c) Jamia Ihya ul Turath F.k.a.: na Address: a) Pakistan
 b) Afghanistan Listed on: 11 Jan. 2002 Other information: NOTE: Only the
 Pakistan and Afghanistan offices of this entity will be designated
-
-61
-
-946.203
-
-Commercio con l’estero
-
 92. Name: RIYADUS-SALIKHIN RECONNAISSANCE AND SABOTAGE
 BATTALION OF CHECHEN MARTYRS (RSRSBCM)
 A.k.a.: a) Riyadus-Salikhin Reconnaissance and Sabotage Battalion b) Riyadh-asSaliheen c) The Sabotage and Military Surveillance Group of the Riyadh al-Salihin
 Martyrs d) Firqat al-Takhrib wa al-Istitla al-Askariyah li Shuhada Riyadh al-Salihin
 F.k.a.: na Address: na Listed on: 4 Mar. 2003 Other information: na
+
+60
+
+Provvedimenti nei confronti delle persone e delle organizzazioni legate a
+Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
+
+946.203
+
 93. Name: SALAFIST GROUP FOR CALL AND COMBAT/ GSPC
 A.k.a.: Le Groupe Salafiste Pour La Prediction et le Combat F.k.a.: na Address: na
 Listed on: 6 Oct. 2001 Other information: na
@@ -2813,17 +2805,15 @@ Establishment d) Himmat Establishment Address: a) c/o Asat Trust Reg., Altenbach
 Italy Listed on: 9 Nov. 2001 (revised on 4 Nov. 2003) Other information: na
 102. Name: YOUSSEF M. NADA
 A.k.a.: na F.k.a.: na Address: Via Riasc 4, Ch-6911 Campione D’italia I, Switzerland Listed on: 9 Nov. 2001 Other information: na
-
-62
-
-Provvedimenti nei confronti delle persone e delle organizzazioni legate a
-Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
-
-946.203
-
 103. Name: YOUSSEF M. NADA & CO. GESELLSCHAFT M.B.H.
 A.k.a.: na F.k.a.: na Address: Kaertner Ring 2/2/5/22, 1010 Vienna, Austria Listed
 on: 9 Nov. 2001 Other information: na
+
+61
+
+946.203
+
+Commercio con l’estero
 
 E. Persone e enti eliminati dall’elenco (4 persone e 11 enti)
 Taliban entities
@@ -2866,18 +2856,19 @@ Eliminato con modifica del 17 gennaio 2002.
 A.k.a.: na F.k.a.: na Address: na
 Eliminato con modifica del 17 gennaio 2002.
 
-63
-
-946.203
-
-Commercio con l’estero
-
 Al-Qaida individuals
 1. Name 1: LIBAN 2: HUSSEIN 3: na 4: na
 Title: na Designation: na DOB: na POB: na Good quality a.k.a.: na Low quality
 a.k.a.: na Nationality: na Passport no.: na National identification no.: na Address: a) 925 Washington Street, Dorchester, Massachusetts b) 2019 Bank Street,
 Ontario, Ottawa, Canada
 Eliminato con modifica del 12 settembre 2002.
+
+62
+
+Provvedimenti nei confronti delle persone e delle organizzazioni legate a
+Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
+
+946.203
 
 2. Name 1: ABDIRISAK 2: ADEN 3: na 4: na
 Title: na Designation: na DOB: 01 June 1968 POB: na Good quality a.k.a.: na
@@ -2911,24 +2902,17 @@ A.k.a.: na F.k.a.: na Address: 1929 5th Street, Suite 204, Minneapolis, Minnesot
 Eliminato con modifica del 12 settembre 2002.
 Stato al 7 aprile 2004
 
-64
-
-Provvedimenti nei confronti delle persone e delle organizzazioni legate a
-Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
+63
 
 946.203
+
+Commercio con l’estero
 
 Allegato 329
 
 29
 
+64
+
 Introdotto dal n. II cpv. 2 dell’O dell’11 apr. 2001 (RU 2001 1353). Abrogato dal
 n. III al. 1 dell’O del 1° mag. 2002 (RU 2002 1646).
-
-65
-
-946.203
-
-66
-
-Commercio con l’estero
