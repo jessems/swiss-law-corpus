@@ -1,0 +1,264 @@
+---
+jurisdiction: "BL"
+number: "790.453"
+title: "Verordnung über das Naturschutzgebiet «Ramstein-Aleten», Bretzwil und Lauwil"
+lang: "de"
+version: "2002-01-30"
+source: "https://www.lexfind.ch/tolv/17300/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/3985"
+format: "pdf"
+---
+
+1
+
+790.453
+
+Verordnung
+über das Naturschutzgebiet «Ramstein-Aleten», Bretzwil
+und Lauwil
+Vom 15. Januar 2002 (Stand 30. Januar 2002)
+
+Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 12 des Gesetzes vom 20. November 1991 1) betreffend den Natur- und Landschaftsschutz,
+beschliesst:
+§ 1
+Schutzgebiet
+1
+Das Gebiet «Ramstein-Aleten», Gemeinden Bretzwil und Lauwil, bestehend
+aus Parzelle Nr. 1672 und Teilflächen der Parzellen Nr. 1404, 1595 und 1657,
+alle Gemeinde Bretzwil, sowie einer Teilfläche der Parzelle Nr. 375, Gemeinde
+Lauwil, wird als Objekt von regionaler Bedeutung in das Inventar der geschützten Naturobjekte des Kantons Basel-Landschaft aufgenommen.
+2
+Der Perimeter des Naturschutzgebietes ist in einem Plan eingetragen, welcher bei der kantonalen Naturschutzfachstelle eingesehen werden kann.
+3
+Die Gesamtfläche des Naturschutzgebietes beträgt 38,14 ha.
+§ 2
+Schutzziele
+1
+Für das Naturschutzgebiet gelten folgende Schutzziele:
+a.
+Erhaltung und Förderung der standortgemässen Waldgesellschaften mit
+ihrer typischen Fauna und Flora;
+b.
+Erhaltung und Förderung von Alt- und Totholz;
+c.
+Erhaltung unerschlossener und ungenutzter Waldgebiete als Lebensraum
+für störungsempfindliche sowie für Alt- und Totholz bewohnende Arten;
+d.
+Förderung von extensiv bewirtschafteten, strukturreichen und stufig aufgebauten Waldbeständen mit gezielter Pflege und Förderung von seltenen Arten, insbesondere der lichtliebenden Arten;
+e.
+Förderung und Erhaltung der artenreichen Magerwiesen und -weiden mit
+ihren spezifischen Lebensgemeinschaften sowie der stellenweise vorkommenden Bodenvernässungen;
+f.
+Förderung und Erhaltung ungestörter Felsstandorte mit ihren charakteristischen Lebensgemeinschaften;
+g.
+Förderung von naturnahen, stufig aufgebauten Waldrändern;
+h.
+Erhaltung und Förderung der naturnahen Fliessgewässer;
+1) GS 31.59, SGS 790
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0420
+
+2
+
+790.453
+
+i.
+
+Erhaltung und Förderung der Feldgehölze, Hecken, Einzelbäume und Büsche;
+Erhaltung und Förderung der seltenen und der geschützten Tier- und
+Pflanzenarten.
+
+j.
+
+§ 3
+Schutzmassnahmen
+1
+Massnahmen, Veränderungen, Eingriffe und Störungen, welche einem der
+Schutzziele widersprechen, sind untersagt. Es ist verboten, das Naturschutzgebiet in seinem Bestand zu gefährden sowie in seinem Wert oder seiner Wirkung zu beeinträchtigen.
+2
+Verboten sind insbesondere:
+a.
+Bauten, Anlagen, Einrichtungen sowie Boden- und Terrainveränderungen
+jeglicher Art, sofern diese nicht im Nutz- und Schutzkonzept vorgesehen
+sind;
+b.
+Freizeitaktivitäten mit übermässigen Immissionen auf Fauna und Flora;
+c.
+Durchführen von nicht bewilligten Veranstaltungen;
+d.
+Wegwerfen, Ablagern oder Einleiten von Abfällen, Materialien und Flüssigkeiten aller Art;
+e.
+Laufen lassen von Hunden;
+f.
+Reiten oder Befahren des Gebietes abseits der erlaubten Wege;
+g.
+Starten oder Landen für Gleitschirmflüge sowie Modellfliegen;
+h.
+Entfachen von Feuer ausserhalb der erlaubten Feuerstellen;
+i.
+Befahren mit Motorfahrzeugen ohne Berechtigung;
+j.
+Verwenden von chemischen Schädlingsbekämpfungs- oder Pflanzenschutzmitteln sowie Ausbringen von Düngemitteln auf den Magerwiesen
+und -weiden;
+k.
+Pflücken, Ausgraben oder Ansiedeln von Pflanzen und Pilzen sowie Sammeln, Fangen, Aussetzen oder Stören von Tieren;
+l.
+Erstellen neuer Wald- und Maschinenwege, sofern diese im Nutz- und
+Schutzkonzept nicht enthalten sind.
+3
+Vorbehalten bleiben sämtliche Eingriffe und Massnahmen gemäss Nutz- und
+Schutzkonzept. Der Unterhalt bestehender Wald- und Maschinenwege sowie
+die Untersuchung und Restaurierung archäologischer Stätten durch die
+Kantonsarchäologie bleiben in Absprache mit der kantonalen Naturschutzfachstelle gewährleistet.
+4
+Die Rechte der privaten Grundeigentümer bezüglich Eigengebrauch bleiben
+gewährleistet.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0420
+
+3
+
+790.453
+
+§ 4
+Bewilligungen
+1
+Veranstaltungen unterliegen einer generellen Bewilligungspflicht. Bewilligungen können unter Beachtung der Schutzziele erteilt werden und soweit dadurch
+keine Beeinträchtigung des Naturschutzgebietes entsteht. Das Bewilligungsverfahren richtet sich nach den kantonalen waldrechtlichen Bestimmungen.
+§ 5
+Aufsicht, Pflege und Unterhalt
+1
+Die kantonale Naturschutzfachstelle sorgt in enger Zusammenarbeit mit dem
+Forstamt beider Basel und den Grundeigentümern für die Betreuung des Naturschutzgebietes gemäss §§ 17, 27 und 28 des Gesetzes vom 20.November
+19911) über den Natur- und Landschaftsschutz.
+2
+In gegenseitigem Einverständnis können Pflege und Aufsicht auch geeigneten Dritten übertragen werden. Im Waldareal erfolgt die Aufsicht durch den
+Forstdienst.
+3
+Das von der kantonalen Naturschutzfachstelle, dem Forstamt und den Eigentümern gemeinsam erarbeitete Nutz- und Schutzkonzept mit Abgeltungsberechnung für die Waldflächen bildet die Grundlage für Nutzung, Pflege und Unterhalt des geschützten Gebietes.
+4
+Das Nutz- und Schutzkonzept mit Abgeltungsberechnung ist nach 25 Jahren
+von den beiden kantonalen Fachstellen gemeinsam mit den betroffenen Grundeigentümern zu überprüfen und bei Bedarf in gegenseitigem Einvernehmen anzupassen. Gleichzeitig ist die finanzielle Abgeltung allfälliger Mindererträge neu
+zu ermitteln und für die neue Periode zu entrichten.
+5
+Die auf die Schutzziele abgestimmte Nutzung und Pflege der naturschützerisch wertvollen Bereiche im Offenland wird mit Bewirtschaftungsvereinbarungen geregelt.
+6
+Die Pflegearbeiten dürfen nur bei trockenem Wetter und bei trockenen Bodenverhältnissen ausgeführt werden. Um Gewässerverunreinigungen zu vermeiden, sind durch die Bewirtschafter jeweils die erforderlichen Vorsichtsmassnahmen zu treffen.
+§ 6
+Haftung
+1
+Die Bewirtschafter oder Auftragnehmer tragen die Verantwortung für eine
+sachgerechte, sorgfältige Pflege der Naturobjekte sowie für die Einhaltung erforderlicher Schutzvorkehrungen.
+2
+Der jeweilige Bewirtschafter oder Auftragnehmer ist haftbar bei durch ihn ver ursachten Schädigungen der Naturobjekte oder bei Gewässerverunreinigungen.
+
+1) GS 31.59, SGS 790
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0420
+
+4
+
+790.453
+
+§ 7
+Waldareal
+1
+Bei der forstwirtschaftlichen Nutzung des Waldareales gelten die Grundsätze
+des naturnahen Waldbaus.
+2
+Die Naturschutzziele sowie die sich daraus ergebenden Massnahmen sind jeweils bei Revisionen des Betriebsplanes in die forstliche Planung zu integrieren.
+3
+Für sämtliche Massnahmen, insbesondere für die Holznutzung gelten die Bestimmungen der Waldgesetzgebung.
+§ 8
+Jagd
+1
+Die Jagd bleibt im bisherigen Rahmen gewährleistet. Es gelten die einschlägigen gesetzlichen Bestimmungen.
+2
+Der Wildbestand ist so zu regulieren, dass die Waldungen mit standortgerechten Baumarten und ohne aufwändige Wildschutzmassnahmen natürlich
+verjüngt werden können.
+§ 9
+Veränderungen im Schutzgebiet
+1
+Veränderungen im Schutzgebiet, Änderungen der Nutzung sowie das Ansiedeln von Pflanzen und Tieren dürfen nur mit dem Einverständnis und unter Aufsicht der kantonalen Naturschutzfachstelle vorgenommen werden.
+§ 10
+Übertretungen
+1
+Widerhandlungen gegen die Schutzvorschriften werden mit Busse oder Haft
+bestraft.
+2
+Bei Missachtung der Schutzvorschriften kann je nach Zuständigkeit das Forstamt oder die kantonale Naturschutzfachstelle die Herstellung des rechtmässigen Zustandes innert angemessener Frist verfügen. Wird eine solche Anordnung nicht befolgt, so ist die zuständige Fachstelle befugt, die notwendigen
+Massnahmen auf Kosten der Fehlbaren durchführen zu lassen.
+§ 11
+Inkrafttreten
+1
+Diese Verordnung tritt nach Rechtskraft des begleitenden Regierungsratsbeschlusses in Kraft1).
+
+1) In Kraft seit 30. Januar 2002.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0420
+
+790.453
+
+5
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+15.01.2002
+
+30.01.2002
+
+Erlass
+
+Erstfassung
+
+GS 34.0420
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0420
+
+790.453
+
+6
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+Erlass
+
+15.01.2002
+
+30.01.2002
+
+Erstfassung
+
+GS 34.0420
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0420
