@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "802"
 title: "Verordnung über die Gesundheitsbehörden der Gemeinden"
 lang: "de"
-version: "1993-07-01"
-source: "https://www.lexfind.ch/tolv/59077/de"
+version: "2004-04-01"
+source: "https://www.lexfind.ch/tolv/59079/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11182"
 format: "pdf"
 ---
@@ -12,8 +12,9 @@ format: "pdf"
 Verordnung
 über die Gesundheitsbehörden der Gemeinden
 vom 25. Juni 1993 *
+
 Der Regierungsrat des Kantons Luzern,
-gestützt auf § 13 Absatz 3 des Gesetzes über das Gesundheitswesen vom 29. Juni 1981 1,
+gestützt auf § 13 Absatz 3 des Gesetzes über das Gesundheitswesen vom 29. Juni 1981 1 ,
 auf Antrag des Gesundheitsdepartementes,
 
 beschliesst:
@@ -23,22 +24,21 @@ I. Organisation
 
 Gesundheitsbehörde der Gemeinde
 
-Gesundheitsbehörde der Gemeinde ist gemäss § 13 Absatz 1 des Gesundheitsgesetzes 2 der Gemeinderat oder, wo eine solche
-
-besteht, die Ortsgesundheitskommission.
+Gesundheitsbehörde der Gemeinde ist gemäss § 13 Absatz 1 des Gesundheitsgesetzes 2 der Gemeinderat
+oder, wo eine solche besteht, die Ortsgesundheitskommission.
 §2
 
 Zusammensetzung der Ortsgesundheitskommission
 
-Die Ortsgesundheitskommission besteht aus mindestens drei Mitgliedern. Nach Möglichkeit soll ihr mindestens ein Arzt oder eine Ärztin
-angehören. Der Gemeinderat muss mit mindestens einem Mitglied vertreten sein.
-
+Die Ortsgesundheitskommission besteht aus mindestens drei Mitgliedern. Nach Möglichkeit soll ihr
+mindestens ein Arzt oder eine Ärztin angehören. Der Gemeinderat muss mit mindestens einem Mitglied
+vertreten sein.
 §3
 
 Wahl der Ortsgesundheitskommission
 
-Der Gemeinderat wählt die Ortsgesundheitskommission auf eine Amtsdauer von vier Jahren und aus deren Mitte den Präsidenten oder die
-Präsidentin.
+Der Gemeinderat wählt die Ortsgesundheitskommission auf eine Amtsdauer von vier Jahren und aus deren
+Mitte den Präsidenten oder die Präsidentin.
 
 II. Aufgaben und Befugnisse der Gesundheitsbehörde
 §4
@@ -58,18 +58,18 @@ gesundheitspolizeilichen Massnahmen.
 3
 
 §5
-1
 
 Überwachung der Wohnhygiene
+
+1
 
 Die Gesundheitsbehörde der Gemeinde überwacht die Wohnhygiene.
 
 Besteht begründeter Verdacht, dass eine Wohnung den hygienischen Anforderungen nicht genügt, hat die
 Gesundheitsbehörde der Gemeinde das Recht, diese zu inspizieren. Eigentümer und Eigentümerinnen, Mieter
-2
-
 und Mieterinnen, Pächter und Pächterinnen sowie Verwalter und Verwalterinnen haben ihr Zutritt zu
 gewähren und auf Verlangen wahrheitsgetreue Auskunft zu erteilen.
+2
 
 Werden Missstände bekannt, sucht die Gesundheitsbehörde der Gemeinde durch Aufklärung und Mahnung
 darauf hinzuwirken, dass die gesundheitsgefährdenden Einflüsse möglichst rasch und gründlich beseitigt und
@@ -89,23 +89,24 @@ Treten Missstände auf, sucht die Gesundheitsbehörde der Gemeinde durch Aufklä
 hinzuwirken, dass die gesundheitsgefährdenden Einflüsse möglichst rasch und gründlich beseitigt und die
 erforderlichen Verbesserungen vorgenommen werden. Nötigenfalls ordnet sie die erforderlichen
 Massnahmen an. Ist sie nicht selber zuständig, beantragt sie bei der zuständigen Stelle (Umweltschutzstelle,
-kantonales Amt für Umweltschutz usw.), die geeigneten Massnahmen zu treffen.
+Dienststelle Umwelt und Energie 3 usw.), die geeigneten Massnahmen zu treffen.
 2
 
 §7
 
 Gesundheitserziehung und -förderung
 
-Die Gesundheitsbehörde der Gemeinde befasst sich mit der Gesundheitserziehung, -förderung und -vorsorge. Sie kann zu diesem Zweck mit
-geeigneten andern Institutionen zusammenarbeiten.
+Die Gesundheitsbehörde der Gemeinde befasst sich mit der Gesundheitserziehung, -förderung und -vorsorge.
+Sie kann zu diesem Zweck mit geeigneten andern Institutionen zusammenarbeiten.
 
 III. Schlussbestimmungen
 §8
 
 Aufhebung eines Erlasses
 
-Die Verordnung betreffend die Rechte und Pflichten der Ortsgesundheitskommissionen vom 22. Januar 1930 3 wird aufgehoben.
-
+Die Verordnung betreffend die Rechte und Pflichten der Ortsgesundheitskommissionen vom 22. Januar 1930
+4
+wird aufgehoben.
 §9
 
 Inkrafttreten
@@ -117,3 +118,11 @@ Luzern, 25. Juni 1993
 Im Namen des Regierungsrates
 Der Schultheiss: Huber
 Der Staatsschreiber: Baumeler
+
+* G 1993 266
+1 SRL Nr. 800
+2 SRL Nr. 800
+3 Gemäss Änderung vom 13. Februar 2004 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die
+Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. April 2004 (G 2004 76), wurde die Bezeichnung «kantonales Amt für
+Umweltschutz» durch «Dienststelle Umwelt und Energie» ersetzt.
+4 V X 473 (SRL Nr. 802)
