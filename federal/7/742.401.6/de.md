@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/3436_3436_3436"
 title: "Verordnung des UVEK vom 3. Dezember 1996 über die Beförderung gefährlicher Güter mit der Eisenbahn und mit Seilbahnen (RSD)"
 short: "RSD"
 lang: "de"
-version: "2000-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3436_3436_3436/20000701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-3436_3436_3436-20000701-de-pdf-a.pdf"
+version: "2001-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3436_3436_3436/20010701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-3436_3436_3436-20010701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ mit der Eisenbahn
 742.401.6
 
 (RSD)
-vom 3. Dezember 1996 (Stand am 27. Juni 2000)
+vom 3. Dezember 1996 (Stand am 3. Juli 2001)
 
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und
 Kommunikation1,
@@ -52,10 +52,10 @@ Art. 3
 
 Weisungen, Ausnahmen
 
-1 Das Bundesamt für Verkehr kann für den Vollzug dieser Verordnung Weisungen
+1 Das BAV kann für den Vollzug dieser Verordnung Weisungen erlassen und bei
 
-erlassen und bei zwingenden Gründen Ausnahmen von einzelnen Bestimmungen
-gestatten, wenn daraus keine erhöhte Gefahr für die betreffenden Transporte entsteht.
+zwingenden Gründen Ausnahmen von einzelnen Bestimmungen gestatten, wenn
+daraus keine erhöhte Gefahr für die betreffenden Transporte entsteht.
 
 AS 1996 3436
 1
@@ -64,8 +64,9 @@ Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
 SR 742.401
 3
 Das RID (Anlage I zur CIM; SR 0.742.403.1) wird weder in der AS noch in der SR
-veröffentlicht. Separatdrucke mit Einschluss der Änderungen können bei der EDMZ,
-3003 Bern, bezogen werden (siehe AS 2000 1656).
+veröffentlicht. Separatdrucke mit Einschluss der Änderungen können bei der SBB AG,
+Zentrallager Wyler, Wylerstrasse 121, 3014 Bern, bezogen werden (siehe AS 2000 1656,
+2001 1609).
 4
 Fassung gemäss Ziff. I der V des UVEK vom 25. Nov. 1998, in Kraft seit 1. Jan. 1999
 (AS 1999 778).
@@ -125,14 +126,12 @@ ergänzen (z. B. «Chemikalien RSD, siehe beil. Liste»). Das
 Anbringen eines Kreuzes im Frachtbrief entfällt.
 Randnummer 101a
 Die nachstehend aufgeführten Gegenstände:
-– Nr. 0378, 0044, Anzündhütchen der Ziffern 35
-und 47;
+– Nr. 0378, 0044, Anzündhütchen der Ziffern 35 und 47;
 – Nr. 0339, 0012, Patronen für Handfeuerwaffen der
 Ziffern 37 und 47;
-– Nr. 0338, 0014, Patronen für Waffen, Manöver,
-der Ziffern 37 und 47;
-– Nr. 0379, 0055, Treibladungshülsen, leer, mit
-Treibladungsanzünder der Ziffern 37 und 47
+– Nr. 0338, 0014, Patronen für Waffen, Manöver, der
+Ziffern 37 und 47;
+– Nr. 0379, 0055, Treibladungshülsen, leer, mit Treibladungsanzünder der Ziffern 37 und 47
 unterliegen nicht dem Abschnitt 2
 «Beförderungsvorschriften», sofern die folgenden Bedingungen erfüllt sind:
 
@@ -163,13 +162,6 @@ SR 741.621
 
 RID-Vorschriften
 
-Eisenbahnen
-
-Abweichende Vorschriften für die Beförderung gefährlicher Güter
-mit der Eisenbahn (RSD) im nationalen Verkehr
-
-1.
-
 Randnummer 217 (2)
 
 Anhang VI:
@@ -183,15 +175,20 @@ Keine Vorschriften
 
 4
 
-Die Gegenstände dürfen nur im Einvernehmen mit
-der zuständigen Behörde den vorstehenden Benennungen zugeordnet werden.
-2. Die Gegenstände müssen, wie in Randnummer
-101 Tabelle 1 Spalten 4 und 5 angegeben und in
-Randnummer 103 Absatz 3 Tabelle 2 und Absatz 4 Tabelle 3 im einzelnen erläutert, verpackt
-sein. Die allgemeinen Verpackungsvorschriften
-der Randnummer 102 Absätze 1, 2, 8 bis 10 und
-12 sowie der Randnummer 1500 Absätze 1, 2 und
-5 sind zu beachten.
+Eisenbahnen
+
+Abweichende Vorschriften für die Beförderung gefährlicher Güter
+mit der Eisenbahn (RSD) im nationalen Verkehr
+
+1. Die Gegenstände dürfen nur im Einvernehmen mit der
+zuständigen Behörde den vorstehenden Benennungen
+zugeordnet werden.
+2. Die Gegenstände müssen, wie in Randnummer 101
+Tabelle 1 Spalten 4 und 5 angegeben und in Randnummer 103 Absatz 3 Tabelle 2 und Absatz 4 Tabelle 3
+im einzelnen erläutert, verpackt sein. Die allgemeinen
+Verpackungsvorschriften der Randnummer 102
+Absätze 1, 2, 8 bis 10 und 12 sowie der Randnummer
+1500 Absätze 1, 2 und 5 sind zu beachten.
 3. Die zulässige Höchstmasse beträgt 10 kg je Versandstück und 50 kg je Sendung.
 Zu Tauchzwecken verwendete Gefässe für Gase der Ziffer 1A müssen alle zweieinhalb Jahre einer Sichtprüfung
 und alle fünf Jahre einer vollständigen wiederkehrenden
@@ -221,6 +218,8 @@ Die Vorschriften der Randnummer 2 Absatz 3 und der
 Randnummer 12 des RID/RSD gelten sinngemäss.
 Die Stoffe und Gegenstände des RID, die nur in Güterzügen befördert werden dürfen, sind zur Beförderung auf
 Fahrgastschiffen nicht zugelassen.
+Die Stoffe und Gegenstände des RID dürfen nicht in für
+Fahrgäste zugängliche Räume verladen werden.
 
 Beförderung gefährlicher Güter mit der Eisenbahn
 
@@ -231,8 +230,6 @@ RID-Vorschriften
 Abweichende Vorschriften für die Beförderung gefährlicher Güter
 mit der Eisenbahn (RSD) im nationalen Verkehr
 
-Die Stoffe und Gegenstände des RID dürfen nicht in für
-Fahrgäste zugängliche Räume verladen werden.
 2. Fährschiffe
 Auf den Fährstrecken Horgen–Meilen und Beckenried–
 Gersau dürfen Motorfahrzeuge und ihre Anhänger oder
