@@ -3,15 +3,15 @@ jurisdiction: "LU"
 number: "890b"
 title: "Geschäftsreglement der tripartiten Kommission"
 lang: "de"
-version: "2002-12-01"
-source: "https://www.lexfind.ch/tolv/57955/de"
+version: "2004-04-01"
+source: "https://www.lexfind.ch/tolv/57956/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10966"
 format: "pdf"
 ---
 
 Geschäftsreglement
 der tripartiten Kommission
-vom 5. November 2002*
+vom 5. November 2002 *
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 6 Absatz 4 des Gesetzes über die Arbeitslosenversicherung und den Arbeitslosenhilfsfonds
@@ -24,7 +24,8 @@ beschliesst:
 Vorschlagsrecht
 
 Die Vertreterinnen und Vertreter der Arbeitsmarktbehörde und der Arbeitslosenkasse des Kantons Luzern
-werden auf Vorschlag des Kantonalen Arbeitsamtes, die übrigen Mitglieder auf Vorschlag der Arbeitgeberund der Arbeitnehmerorganisationen gewählt.
+werden auf Vorschlag der Dienststelle Wirtschaft und Arbeit 2 , die übrigen Mitglieder auf Vorschlag der
+Arbeitgeber- und der Arbeitnehmerorganisationen gewählt.
 §2
 
 Beratung der regionalen Arbeitsvermittlungszentren
@@ -49,31 +50,32 @@ Behörden oder Amtsstellen Vorschläge unterbreiten.
 
 Information der tripartiten Kommission
 
-Das Kantonale Arbeitsamt sorgt dafür, dass die tripartite Kommission die für ihre Tätigkeit benötigten
-Informationen erhält. Die tripartite Kommission kann die Leiterinnen und Leiter der regionalen
+Die Dienststelle Wirtschaft und Arbeit sorgt dafür, dass die tripartite Kommission die für ihre Tätigkeit
+benötigten Informationen erhält. Die tripartite Kommission kann die Leiterinnen und Leiter der regionalen
 Arbeitsvermittlungszentren direkt anhören.
 §5
 
 Zustimmung nach Artikel 16 Absatz 2i AVIG
 
 Die tripartite Kommission erteilt ihre Zustimmung nach Artikel 16 Absatz 2i des Bundesgesetzes über die
-obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung (AVIG) vom 25. Juni 1982 2
+obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung (AVIG) vom 25. Juni 1982 3
 (Zumutbarkeitserklärung für eine Arbeit, deren Entlöhnung geringer ist als 70% des versicherten
 Verdienstes) auf Antrag des örtlich zuständigen regionalen Arbeitsvermittlungszentrums in der Form eines
 Beschlusses.
 1
 
-Das regionale Arbeitsvermittlungszentrum reicht die Anträge beim Sekretariat der tripartiten Kommission
-ein.
 2
 
+Das regionale Arbeitsvermittlungszentrum reicht die Anträge beim Sekretariat der tripartiten Kommission
+
+ein.
 §6
 
 Prüfung von Programmen
 
-Die tripartite Kommission überprüft zuhanden des Kantonalen Arbeitsamtes die Gesuche um Beiträge an
-Programme für die vorübergehende Beschäftigung von Versicherten hinsichtlich ihrer Konkurrenzierung der
-privaten Wirtschaft.
+Die tripartite Kommission überprüft zuhanden der Dienststelle Wirtschaft und Arbeit die Gesuche um
+Beiträge an Programme für die vorübergehende Beschäftigung von Versicherten hinsichtlich ihrer
+Konkurrenzierung der privaten Wirtschaft.
 §7
 
 Einberufung
@@ -106,13 +108,13 @@ oder die Präsidentin den Stichentscheid.
 Ausstandsgründe
 
 Für die Mitglieder der tripartiten Kommission gelten sinngemäss die Ausstandsgründe gemäss § 14 des
-Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972 3 .
+Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972 4 .
 § 10
 
 Sekretariat
 
-Das Kantonale Arbeitsamt besorgt das Sekretariat. Es führt insbesondere das Sitzungsprotokoll und die
-Geschäftskontrolle, erledigt die Korrespondenz und das Rechnungswesen und archiviert die Akten.
+Die Dienststelle Wirtschaft und Arbeit besorgt das Sekretariat. Sie führt insbesondere das Sitzungsprotokoll
+und die Geschäftskontrolle, erledigt die Korrespondenz und das Rechnungswesen und archiviert die Akten.
 § 11
 
 Beizug von Sachverständigen
@@ -124,7 +126,7 @@ beiziehen und anhören.
 Berichterstattung
 
 Die tripartite Kommission erstattet der Ausgleichsstelle der eidgenössischen Arbeitslosenversicherung und
-dem Wirtschaftsdepartement einmal jährlich Bericht über ihre Tätigkeit.
+dem Bau-, Umwelt- und Wirtschaftsdepartement 5 einmal jährlich Bericht über ihre Tätigkeit.
 § 13
 
 Geheimhaltung
@@ -146,7 +148,7 @@ Sitzungsgelder und die Reiseentschädigungen nach den Ansätzen der Ausgleichsst
 Arbeitslosenversicherung.
 1
 
-Das Kantonale Arbeitsamt führt eine spezielle Rubrik, über die es die Sitzungsgelder und die
+Die Dienstelle Wirtschaft und Arbeit führt eine spezielle Rubrik, über die sie die Sitzungsgelder und die
 Reiseentschädigungen der Vertreterinnen und Vertreter der Arbeitgeber- und der Arbeitnehmerschaft
 budgetieren und mit dem Bund abrechnen kann.
 2
@@ -155,7 +157,7 @@ budgetieren und mit dem Bund abrechnen kann.
 
 Aufhebung eines Erlasses
 
-Das Geschäftsreglement der tripartiten Kommission vom 2. Juli 199 6 4 wird aufgehoben.
+Das Geschäftsreglement der tripartiten Kommission vom 2. Juli 1996 6 wird aufgehoben.
 § 16
 
 Inkrafttreten
@@ -168,3 +170,14 @@ Luzern, 5. November 2002
 Im Namen des Regierungsrates
 Der Schultheiss: Ulrich Fässler
 Der Staatsschreiber: Viktor Baumeler
+
+* G 2002 512
+1 SRL Nr. 890
+2 Gemäss Änderung vom 13. Februar 2004 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die
+Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. April 2004 (G 2004 76), wurde in den §§ 1, 4, 6, 10 und 14 die
+Bezeichnung «kantonales Arbeitsamt» durch «Dienststelle Wirtschaft und Arbeit» ersetzt.
+3 SR 837.0
+4 SRL Nr. 40
+5 Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurde die Bezeichnung
+«Wirtschaftsdepartement» durch «Bau-, Umwelt- und Wirtschaftsdepartement» ersetzt.
+6 G 1996 164 (SRL Nr. 890b)
