@@ -1,0 +1,58 @@
+---
+jurisdiction: "BE"
+number: "665.1"
+title: "Gesetz über die Hundetaxe"
+lang: "fr"
+version: "1992-12-15"
+source: "https://www.lexfind.ch/tolv/109102/fr"
+lexfind: "https://www.lexfind.ch/fe/de/tol/20522"
+format: "pdf"
+---
+
+665.1
+25 octobre 1903
+
+Loi
+sur la taxe des chiens
+Le Grand Conseil du canton de Berne,
+Sur proposition du Conseil-exécutif,
+décrète:
+Article premier [Teneur du 6. 5. 1985]
+Pour chaque chien gardé dans le canton de Berne et âgé de plus de trois mois, la commune compétente
+peut percevoir une taxe annuelle. Celle-ci est comprise entre 20 et 100 francs par chien.
+Art. 2
+Le droit de fixer cette taxe appartient aux communes municipales; il leur est loisible aussi d'établir à cet
+effet, par voie de règlement et dans les limites indiquées ci-dessus, différentes catégories.
+Art. 3
+1 Le produit de la taxe et des amendes payées volontairement sera versé dans la caisse de la commune
+
+municipale où le propriétaire du chien a son domicile.
+2 Les chiens qui sont placés pour six mois au moins dans une commune autre que celle du domicile de
+
+leur propriétaire, seront frappées dans chacune des deux communes d'une taxe égale à la moitié de la
+taxe annuelle qui est perçue.
+3 Il en sera de même des chiens qui, employées pour le trait, sont emmenés journellement hors de la
+
+commune de domicile de leur propriétaire dans une autre commune et passent une partie du jour dans
+cette dernière.
+Art. 4
+Celui qui soustrait la taxe devra s'acquitter du montant de cette taxe ainsi que d'une amende de deux fois
+ce montant. En cas de non-paiement de l'amende, on procédera conformément aux dispositions du Code
+de procédure pénale [RSB 321.1] et le chien devra, en outre, être abattu. [Teneur du 17. 9. 1992]
+Art. 5
+Si, en cas d'infraction avérée aux prescriptions de la présente loi, le contrevenant paie immédiatement la
+taxe et l'amende, la poursuite pénale pourra être abandonnée.
+Art. 6
+Le Conseil-exécutif est chargé de l'exécution de la présente loi, qui abroge celle du 4 décembre 1868.
+Art. 7
+Elle entrera en vigueur le 1 er janvier 1904, après son acceptation par le peuple.
+Berne, 27 mai 1903
+Au nom du Grand Conseil,
+le président: Jacot
+le chancelier: Kistler
+Appendice
+Modifications
+29. 9. 1968 L BL 1968/195; L concernant la compensation financière et portant modification des
+prescriptions relatives aux subventions et aux redevances (art. 34); en vigueur dès le 1. 1. 1969
+6. 5. 1985 L BL 1985/188; en vigueur dès le 1. 1. 1986
+17. 9. 1992 D BL 1992/346; en vigueur dès le 15. 12. 1992
