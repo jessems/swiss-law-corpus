@@ -4,8 +4,8 @@ sr: "916.357.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/215"
 title: "Verordnung des BLW vom 30. März 1999 über die Buttereinfuhr"
 lang: "de"
-version: "2000-07-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/215/20000715/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-215-20000715-de-pdf-a.pdf"
+version: "2000-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/215/20001001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-215-20001001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des BLW
 
 916.357.1
 
-vom 30. März 1999 (Stand am 25. Juli 2000)
+vom 30. März 1999 (Stand am 3. Oktober 2000)
 
 Das Bundesamt für Landwirtschaft
 gestützt auf Artikel 42 Absätze 1 und 3 des Landwirtschaftsgesetzes vom
@@ -107,8 +107,7 @@ Art. 95
 
 Übergangsbestimmung
 
-Die Erhöhung des Zollkontingentes 07.41 vom 15. Juli 2000 um 2000 Tonnen wird
-den Butterproduzenten nach Artikel 1 Absatz 3 zugeteilt.
+Die Erhöhung des Zollkontingentes 07.41 vom 18. September 2000 um 1000 Tonnen wird den Butterproduzenten nach Artikel 1 Absatz 3 zugeteilt.
 Art. 10
 
 Inkrafttreten
@@ -123,4 +122,4 @@ Diese Verordnung tritt am 1. Mai 1999 in Kraft.
 
 SR 916.01. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 Diese Nummer hat eine neue Fassung.
-Fassung gemäss Ziff. II der V des BLW vom 6. Juli 2000 (AS 2000 1885).
+Fassung gemäss Ziff. II der V des BLW vom 18. Sept. 2000 (AS 2000 2378).

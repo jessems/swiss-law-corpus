@@ -4,8 +4,8 @@ sr: "916.357.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/215"
 title: "Ordinanza dell'UFAG del 30 marzo 1999 concernente l'importazione di burro"
 lang: "it"
-version: "2000-07-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/215/20000715/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-215-20000715-it-pdf-a.pdf"
+version: "2000-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/215/20001001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-215-20001001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ concernente l’importazione di burro
 
 916.357.1
 
-del 30 marzo 1999 (Stato 25 luglio 2000)
+del 30 marzo 1999 (Stato 3 ottobre 2000)
 
 L’Ufficio federale dell’agricoltura,
 visto l’articolo 42 capoversi 1 e 3 della legge sull’agricoltura1,
@@ -106,8 +106,8 @@ Art. 95
 
 Disposizione transitoria
 
-L’aumento di 2000 tonnellate del contingente doganale 07.41 applicabile dal 15
-luglio 2000 è assegnato ai produttori di burro giusta l’articolo 1 capoverso 3.
+L’aumento di 1000 tonnellate del contingente doganale 07.41 applicabile dal
+18 settembre 2000 è assegnato ai produttori di burro giusta l’articolo 1 capoverso 3.
 Art. 10
 
 Entrata in vigore
@@ -122,4 +122,4 @@ La presente ordinanza entra in vigore il 1° maggio 1999.
 
 RS 916.01. La modificazione qui appresso è inserita nel testo menzionato.
 Questo numero ha ora un nuovo testo.
-Nuovo testo giusta il n. II dell'O dell'UFAG del 6 lug. 2000 (RU 2000 1885).
+Nuovo testo giusta il n. II dell'O dell'UFAG del 18 set. 2000 (RU 2000 2378).
