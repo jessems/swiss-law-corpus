@@ -1,0 +1,128 @@
+---
+jurisdiction: "NE"
+number: "931.11"
+title: "Règlement concernant l'exploitation des mines d'asphalte du Val-de-Travers"
+lang: "fr"
+version: "1968-11-01"
+source: "https://www.lexfind.ch/tolv/55263/fr"
+lexfind: "https://www.lexfind.ch/fe/de/tol/10407"
+format: "pdf"
+---
+
+931.11
+12
+mai
+1967
+
+Règlement
+concernant l'exploitation des mines d'asphalte du
+Val-de-Travers
+
+Le Conseil d'Etat de la République et Canton de Neuchâtel,
+vu la loi cantonale sur les mines et les carrières, du 22 mai 19351);
+sur la proposition du conseiller d'Etat, chef du département des Travaux
+publics,
+arrête:
+
+Article premier 1Le concessionnaire d'une mine d'asphalte est tenu de
+remettre chaque année au Conseil d'Etat, avant le 1er octobre, son
+programme d'exploitation pour les 12 mois suivants et un plan à échelle
+1:1000.
+2
+
+Ce plan indique l'emplacement, les altitudes et les dimensions des
+tranchées, puits et galeries, ainsi que les voies de roulage, les installations
+de pompage, de transformation du courant électrique et les compresseurs.
+3
+
+Le plan doit être tenu constamment à jour et mentionner la longueur des
+avancements annuels et des surfaces dépilées.
+
+Art. 2 L'exploitation se fait à ciel ouvert, la pente des talus ne doit pas
+dépasser quarante-cinq degrés.
+
+Art. 3 L'exploitation souterraine doit s'effectuer par quartiers et suivant la
+méthode du dépilage.
+Art. 4 1Chaque quartier doit être exploité d'une manière complète,
+séparément, et dans un temps assez court pour qu'il n'y ait aucun danger
+d'éboulement prématuré.
+
+RLN III 821
+1)
+RSN 931.1
+
+1
+
+931.11
+2
+
+Dans chaque quartier, l'exploitation des piliers (dépilage) doit suivre
+aussitôt que possible le traçage; des sondages d'au moins trois mètres
+dirigés vers le haut et vers le bas doivent être effectués à différents
+endroits du gisement, afin de déterminer la présence de couches
+asphaltiques à proximité.
+1
+
+Art. 5 Les galeries assurant les communications entre les ouvertures de
+la mine et les parties non encore attaquées ou non encore épuisées
+doivent être maintenues constamment en parfait état de solidité.
+2
+
+Les piliers de sûreté nécessaires sont réservés pour leur protection.
+1
+
+Art. 6 Les galeries sont établies en principe au mur et prennent toute
+l'épaisseur du banc.
+2
+
+En cas de besoin, le département des Travaux publics peut toutefois
+autoriser le concessionnaire à laisser provisoirement une certaine
+épaisseur d'asphalte (stross) au toit ou au mur; dans cette éventualité, la
+nature des couches supérieures ou inférieures doit toutefois être reconnue
+par des sondages.
+3
+
+Sauf autorisation du département des Travaux publics, les galeries
+principales de traçage doivent avoir une largeur maximum de 2 m 50 et
+une pente minimum de 3‰.
+
+Art. 7 Les piliers auront une largeur suffisante pour garantir dans tous les
+cas la sécurité des ouvriers et de l'exploitation. En règle générale, la
+largeur minimum admise dans la partie la plus étroite sera de 18 m.
+
+Art. 8 Le concessionnaire doit installer des moyens d'épuisement et de
+ventilation suffisants pour assurer un assèchement complet et l'aération
+constante de la mine dans toutes les parties en exploitation.
+
+Art. 9 Le concessionnaire doit pourvoir aux soutènements nécessaires
+pour toutes les parties de la mine où l'exploitation n'est pas terminée ou qui
+doivent demeurer ouvertes.
+
+Art. 10 Le concessionnaire est tenu d'avoir sur place:
+a) les engins et outils indispensables pour effectuer des sondages peu
+profonds;
+
+2
+
+931.11
+b) les instruments nécessaires pour lever des plans de la mine indiquant
+l'altitude et les coordonnées de chaque point relevé;
+c) le matériel de sauvetage nécessaire en cas d'accident.
+
+Art. 11 Le présent règlement abroge le règlement concernant
+l'exploitation des mines d'asphalte du Val-de-Travers, du 27 novembre
+1896.
+2)
+
+Art. 12 Les départements des Travaux publics et de l'Industrie sont
+chargés d'appliquer le règlement concernant l'exploitation des mines
+d'asphalte du Val-de-Travers qui a été publié dans la Feuille officielle et
+inséré au Recueil de la législation neuchâteloise.
+
+2)
+
+er
+
+Teneur selon A du 1 novembre 1968
+
+3
