@@ -4,8 +4,8 @@ sr: "946.231.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/710"
 title: "Verordnung vom 29. November 2002 über den internationalen Handel mit Rohdiamanten (Diamantenverordnung)"
 lang: "de"
-version: "2003-08-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20030829/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-710-20030829-de-pdf-a.pdf"
+version: "2003-09-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20030923/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-710-20030923-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung
 über den internationalen Handel mit Rohdiamanten
 (Diamantenverordnung)
-vom 29. November 2002 (Stand am 9. September 2003)
+vom 29. November 2002 (Stand am 30. September 2003)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021,
@@ -100,7 +100,8 @@ der Sendung ein schweizerisches Zertifikat beiliegt, das von den Zollbehörden b
 
 c.
 
-die Rohdiamanten sich in Behältnissen befinden, die gegen Eingriffe geschützt sowie versiegelt sind; und
+die Rohdiamanten sich in Behältnissen befinden, die gegen Eingriffe
+geschützt sowie versiegelt sind; und
 
 d.
 
@@ -145,6 +146,7 @@ Zuständige Zollämter
 
 Rohdiamanten dürfen nur bei den Flughafen-Zollämtern Basel, Genf und
 Zürich abgefertigt werden.
+
 2 Die Oberzolldirektion kann im Einvernehmen mit dem seco weitere Zollämter zur
 
 Abfertigung von Rohdiamanten zuständig erklären.
@@ -181,12 +183,13 @@ Embargogesetzes bestraft.
 
 gegen Artikel 9 dieser Verordnung verstösst, wird nach Artikel 10 des
 Embargogesetzes bestraft.
+
 3 Verstösse nach den Artikeln 9 und 10 des Embargogesetzes werden vom seco
 
 verfolgt und beurteilt.
-4 Vorbehalten bleiben die Artikel
+4 Vorbehalten bleiben
 
-11 Absatz 2 und 14 Absatz 2 des Embargo-
+die Artikel 11 Absatz 2 und 14 Absatz 2 des Embargo-
 
 gesetzes.
 Art. 12
@@ -234,48 +237,44 @@ Liste der Teilnehmer
 Angola
 Armenien
 Australien
-Belarus*
+Belarus
 Botswana
 China
 Côte d’Ivoire (Elfenbeinküste)
 Demokratische Republik Kongo
 Europäische Gemeinschaft
 Guinea
-Guyana*
+Guyana
 Indien
 Israel
 Japan
 Kanada
-Kroatien**
+Kroatien
 Laos
 Lesotho
-Libanon*
+Libanon
 Mauritius
-*
-**
 
 Namibia
-Polen*
-Republik Kongo*
+Polen
+Republik Kongo
 Republik Korea
 Russland
 Schweiz
 Sierra Leone
 Simbabwe
-Slowenien*
+Slowenien
 Sri Lanka
 Südafrika
 Tansania
 Thailand
 Ukraine
-Ungarn*
-Venezuela*
+Ungarn
+Venezuela
 Vereinigte Arabische Emirate
 Vereinigte Staaten von Amerika
+Vietnam
 Zentralafrikanische Republik
-
-Neue Teilnehmer seit 21. Mai 2003
-Neuer Teilnehmer seit 28. Aug. 2003
 
 Der Handel mit Rohdiamanten ist auch mit dem Chinesischen Taipei gestattet.
 
@@ -284,4 +283,5 @@ Der Handel mit Rohdiamanten ist auch mit dem Chinesischen Taipei gestattet.
 4
 
 Fassung gemäss Ziff. I der V des EVD vom 20. Mai 2003 (AS 2003 1200). Bereinigt
-durch Ziff. I der V des EVD vom 28. Aug. 2003 (AS 2003 3260).
+durch Ziff. I der V des EVD vom 28. Aug. 2003 (AS 2003 3260) und vom 22. Sept. 2003
+(AS 2003 3493).
