@@ -4,8 +4,8 @@ sr: "946.111.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/144"
 title: "Verordnung des EVD vom 15. Februar 2000 über die Zuteilung von Importländern zu den Länderkategorien für Exportrisikogarantien"
 lang: "de"
-version: "2000-05-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/144/20000509/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-144-20000509-de-pdf-a.pdf"
+version: "2000-07-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/144/20000720/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-144-20000720-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung des EVD
 über die Zuteilung von Importländern
 zu den Länderkategorien für Exportrisikogarantien
-vom 15. Februar 2000 (Stand am 25. Juli 2000)
+vom 15. Februar 2000 (Stand am 26. September 2000)
 
 Das Eidgenössische Volkswirtschaftsdepartement,
 gestützt auf Artikel 16 Absatz 5 der Verordnung vom 15. Juni 19981 über die
@@ -76,8 +76,7 @@ Bolivien
 Bosnien-Herzegowina
 Botswana
 Brasilien
-1
-Brunei
+Bruneia
 Bulgarien
 Burkina Faso
 Burundi
@@ -136,7 +135,7 @@ EC
 7
 4
 7
-6
+5
 7
 7
 6
@@ -154,7 +153,7 @@ EC
 4
 1
 5
-6
+7
 4
 6
 7
@@ -179,8 +178,8 @@ EC
 
 2
 
-Bereinigt gemäss Ziff. I der V des EVD vom 5. Juli 2000, in Kraft seit 9. Mai 2000
-(AS 2000 1887)
+Bereinigt gemäss Ziff. I der V des EVD vom 5. Juli 2000 (AS 2000 1887) und 30. Aug.
+2000, in Kraft seit 20. Juli 2000 (RO 2000 2313).
 
 946.111.6
 
@@ -298,7 +297,7 @@ KI
 6
 7
 7
-5
+6
 6
 1
 1
@@ -353,8 +352,7 @@ Kroatien
 Kuba
 Kuwait
 Laos
-1
-Lesotho
+Lesothoa
 Lettland
 Libanon
 Liberia
@@ -364,8 +362,7 @@ Luxemburg
 Macao
 Madagaskar
 Malawi
-1
-Malaysia
+Malaysiaa
 Malediven
 Mali
 Malta
@@ -526,8 +523,7 @@ Spanien
 Sri Lanka
 St. Kitts und Nevis
 St. Vincent und Grenadinen
-1
-Südafrika
+Südafrikaa
 Sudan
 Surinam
 Swasiland
@@ -535,8 +531,7 @@ Syrien
 Tadschikistan
 Taiwan
 Tansania
-1
-Thailand
+Thailanda
 Togo
 Trinidad und Tobago
 Tschad
@@ -662,8 +657,7 @@ Venezuela
 Vietnam
 Weissrussland
 Zentralafrikanische Republik
-1
-Zimbabwe
+Zimbabwea
 Zypern
 
 HU
@@ -690,9 +684,9 @@ CY
 7
 4
 
-1
+a
+
+6
 
 Im Vergleich zur Ländereinteilung vom 2. August 1999 wurde die
 Klassifizierung dieser Länder geändert.
-
-6
