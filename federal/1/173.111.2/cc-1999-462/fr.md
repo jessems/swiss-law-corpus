@@ -4,8 +4,8 @@ sr: "173.111.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/462"
 title: "Règlement du 16 novembre 1999 du Tribunal fédéral des assurances (Cour des assurances sociales du Tribunal fédéral suisse)"
 lang: "fr"
-version: "2001-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/462/20010401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-462-20010401-fr-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/462/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-462-20020101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ du Tribunal fédéral des assurances
 173.111.2
 
 (Cour des assurances sociales du Tribunal fédéral)
-du 16 novembre 1999 (Etat le 3 avril 2001)
+du 16 novembre 1999 (Etat le 28 décembre 2001)
 
 Le Tribunal fédéral des assurances,
 vu les art. 122 ss de la loi fédérale d’organisation judiciaire du 16 décembre 1943
@@ -66,9 +66,9 @@ RS 173.110
 Toutes les fonctions désignées dans le présent règlement au masculin s’entendent aussi
 bien pour une femme que pour un homme.
 3
-Nouvelle teneur selon le ch. I de l'O du TFA du 13 mars 2001 (RO 2001 965).
+Nouvelle teneur selon le ch. I de l’O du TFA du 13 mars 2001 (RO 2001 965).
 4
-Abrogée par le ch. I de l'O du TFA du 13 mars 2001 (RO 2001 965).
+Abrogée par le ch. I de l’O du TFA du 13 mars 2001 (RO 2001 965).
 
 1
 
@@ -238,8 +238,7 @@ langue de la décision attaquée.
 2 En règle générale, l’arrêt est rédigé dans la langue officielle en laquelle l’échange
 d’écritures a eu lieu ou, s’il n’y a pas eu d’échange d’écritures, dans la langue de la
 décision attaquée.
-3 Lorsque le tribunal statue en instance unique, l’arrêt est rédigé dans celle des langues officielles qui est commune aux parties. Si ces dernières appartiennent à des
-régions linguistiques différentes, il est rédigé, en principe, dans la langue de la partie
+3 Lorsque le tribunal statue en instance unique, l’arrêt est rédigé dans celle des langues officielles qui est commune aux parties. Si ces dernières appartiennent à des régions linguistiques différentes, il est rédigé, en principe, dans la langue de la partie
 défenderesse.
 
 Art. 14
@@ -251,9 +250,9 @@ Projets d’arrêts
 bres de la chambre, en règle générale, par voie de circulation.
 2 Si l’un d’entre eux propose une modification, le président soumet de nouveau le
 projet à la chambre et lui fait connaître sa position.
-3 En règle générale, le président décide seul des modifications qui ont une portée
+3 En règle générale, le président décide seul des modifications qui ont une portée pu-
 
-purement rédactionnelle.
+rement rédactionnelle.
 
 4
 
@@ -282,7 +281,7 @@ général et du directeur de la chancellerie; la cour peut édicter des directiv
 cette fin;
 
 c.6 l’élaboration de règlements et tarifs conformément aux art. 8, 14, al. 1, et
-160 OJ, ainsi que l'adoption de directives pour l’accréditation des journalistes;
+160 OJ, ainsi que l’adoption de directives pour l’accréditation des journalistes;
 d.
 
 l’établissement du rapport de gestion (art. 21, al. 2, OJ);
@@ -317,6 +316,7 @@ k.
 
 ...10
 
+l.11 la désignation des juges, membres de la commission de recours.
 2 En règle générale, la cour plénière prend ses décisions par voie de circulation.
 
 Chaque juge peut cependant demander une délibération orale.
@@ -329,12 +329,15 @@ administratif (y compris les nominations et les promotions) au bulletin secret.
 8
 9
 10
+11
 
 Nouvelle teneur selon le ch. I de l’O du TFA du 13 mars 2001 (RO 2001 965).
 Nouvelle teneur selon le ch. I de l’O du TFA du 13 mars 2001 (RO 2001 965).
 RS 172.221.10
 Nouvelle teneur selon le ch. I de l’O du TFA du 13 mars 2001 (RO 2001 965).
-Abrogée par le ch. I de l'O du TFA du 13 mars 2001 (RO 2001 965).
+Abrogée par le ch. I de l’O du TFA du 13 mars 2001 (RO 2001 965).
+Introduite par l'art. 13 de l'O du 23 oct. 2001 sur le personnel du Tribunal fédéral des
+assurances, en vigueur depuis le 1er janv. 2002 (RS 172.220.115).
 
 5
 
@@ -358,11 +361,11 @@ Compétence
 1 La direction du tribunal est responsable de l’administration du tribunal et traite des
 
 affaires qui ne relèvent ni de la cour plénière en vertu de l’art. 15, ni du président en
-vertu de l’art. 19 ni du secrétaire général en vertu de l'art. 20.11
+vertu de l’art. 19 ni du secrétaire général en vertu de l’art. 20.12
 2 Elle a notamment les attributions suivantes:
 
-a.12 nommer et promouvoir les personnes (art. 126 OJ) qui ne relèvent pas de la
-compétence de la cour plénière en vertu de l’art. 15, al. 1, let. b, ou du secrétaire général en vertu de l'art. 20, al. 2, let. g;
+a.13 nommer et promouvoir les personnes (art. 126 OJ) qui ne relèvent pas de la
+compétence de la cour plénière en vertu de l’art. 15, al. 1, let. b, ou du secrétaire général en vertu de l’art. 20, al. 2, let. g;
 b.
 
 planifier la maîtrise du volume des affaires;
@@ -396,17 +399,17 @@ h.
 
 représenter le tribunal auprès du Tribunal fédéral au sujet des questions relatives à l’administration et à l’informatique;
 
-i.13 assurer le recrutement, la formation et la promotion du personnel pour autant
+i.14 assurer le recrutement, la formation et la promotion du personnel pour autant
 que cela ne relève pas des compétences du secrétaire général;
-j.14 exercer le pouvoir disciplinaire sur les chefs et les employés des services
+j.15 exercer le pouvoir disciplinaire sur les chefs et les employés des services
 pour autant que ce pouvoir ne ressortisse pas à la cour plénière;
-k.15 élaborer des directives et des règles uniformes pour la rédaction des arrêts.
+k.16 élaborer des directives et des règles uniformes pour la rédaction des arrêts.
 
-11
 12
 13
 14
 15
+16
 
 6
 
@@ -496,12 +499,12 @@ a.
 
 contrôler l’administration, les services de sécurité et la conciergerie;
 
-b.16 gérer le patrimoine immobilier (construction, utilisation, location, entretien);
+b.17 gérer le patrimoine immobilier (construction, utilisation, location, entretien);
 c.
 
 établir les comptes, le budget et la planification financière, contrôler les finances;
 
-d.17 s’occuper des relations publiques et de la communication, y compris l'accréditation des journalistes;
+d.18 s’occuper des relations publiques et de la communication, y compris l’accréditation des journalistes;
 e.
 
 préparer et exécuter les décisions de la direction du tribunal et de la cour
@@ -512,11 +515,11 @@ f.
 assurer le secrétariat de la présidence, de la direction du tribunal ainsi que de
 la cour plénière;
 
-g.18 nommer et promouvoir les employés des services autres que les chefs de
+g.19 nommer et promouvoir les employés des services autres que les chefs de
 ceux-ci et assurer le recrutement, la formation et la promotion de ce personnel.
 3 Il assiste aux séances de la cour plénière et de la direction du tribunal avec voix
 consultative.
-4 La direction règle la suppléance.19
+4 La direction règle la suppléance.20
 
 Art. 21
 
@@ -543,10 +546,10 @@ bunal fédéral.
 
 quate auprès du service informatique des deux tribunaux.
 
-16
 17
 18
 19
+20
 
 8
 
@@ -571,7 +574,7 @@ tribunal, la présidence ou le secrétariat général.
 3 La chancellerie est dirigée par un directeur. Ce dernier est placé sous la sur-
 
 veillance du président pour les tâches visées aux al. 1 et 2 et, s’il y a lieu, sous celle
-de la direction du tribunal. Le directeur de la chancellerie propose au secrétaire général la nomination et la promotion de ses collaborateurs.20
+de la direction du tribunal. Le directeur de la chancellerie propose au secrétaire général la nomination et la promotion de ses collaborateurs.21
 
 Chapitre 3
 
@@ -581,8 +584,8 @@ Art. 24
 
 Abrogation du droit en vigueur
 
-Le règlement du 1er octobre 1969 du Tribunal fédéral des assurances21 est abrogé.
-Art. 2522
+Le règlement du 1er octobre 1969 du Tribunal fédéral des assurances22 est abrogé.
+Art. 2523
 
 Disposition transitoire
 
@@ -595,12 +598,12 @@ Entrée en vigueur
 
 Le présent règlement entre en vigueur le 1er janvier 2000.
 
-20
 21
 22
+23
 
-Nouvelle teneur de la phrase selon le ch. I de l’O du TFA du 13 mars 2001 (RO 2001
-965).
+Nouvelle teneur de la phrase selon le ch. I de l’O du TFA du 13 mars 2001
+(RO 2001 965).
 [RO 1969 982, 1977 311, 1992 448]
 RO 1999 3460
 
