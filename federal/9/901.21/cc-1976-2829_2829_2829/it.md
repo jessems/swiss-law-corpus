@@ -4,8 +4,8 @@ sr: "901.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/1976/2829_2829_2829"
 title: "Ordinanza del 22 dicembre 1976 sulla concessione di fideiussioni e di contributi sui costi d'interesse nelle regioni montane"
 lang: "it"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2829_2829_2829/20010101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2829_2829_2829-20010101-it-pdf-a.pdf"
+version: "2004-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2829_2829_2829/20040401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2829_2829_2829-20040401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,10 +15,12 @@ sui costi d’interesse nelle regioni montane1
 
 901.21
 
-del 22 dicembre 1976 (Stato 12 dicembre 2000)
+del 22 dicembre 1976 (Stato 23 marzo 2004)
 
 Il Consiglio federale svizzero,
-visto l’articolo 12 capoverso 1 della legge federale del 25 giugno 19762 sulla concessione di fideiussioni nelle regioni montane (detta qui di seguito «legge federale»),
+visto l’articolo 12 capoverso 1 della legge federale del 25 giugno 19762
+sulla concessione di fideiussioni nelle regioni montane (detta qui di seguito
+«legge federale»),
 ordina:
 
 Capitolo 1:
@@ -86,9 +88,8 @@ Art. 4a6
 
 Concessione di contributi sui costi d’interesse
 
-1 Contributi
+1 Contributi sui costi d’interesse possono essere concessi per progetti di singole
 
-sui costi d’interesse possono essere concessi per progetti di singole
 aziende, per progetti comuni a una branca o per impianti e attrezzature che servono a
 parecchie aziende se il progetto permette
 a.
@@ -104,8 +105,7 @@ grazie all’estensione dell’attività dell’azienda a un nuovo settore.
 
 a.
 
-i prodotti e le prestazioni del progetto promosso sono venduti soprattutto
-fuori della regione o
+i prodotti e le prestazioni del progetto promosso sono venduti soprattutto fuori della regione o
 
 b.
 
@@ -118,13 +118,16 @@ a.
 
 a progetti la cui esecuzione sia già stata iniziata al momento della presentazione della domanda;
 
-b.7 a progetti di rifinanziamento, di rilievo di azienda e di risanamento, nella misura in cui non si tratta di un riorientamento aziendale;
+b.7 a progetti di rifinanziamento, di rilievo di azienda e di risanamento, nella
+misura in cui non si tratta di un riorientamento aziendale;
 c.
 
 ai richiedenti la cui situazione finanziaria non giustifichi la concessione di
 tali contributi.
 
-4 I contributi sui costi d’interesse devono, nella misura del possibile, essere coordinati con i provvedimenti cantonali corrispondenti.
+4 I contributi sui costi d’interesse devono, nella misura del possibile, essere coordi-
+
+nati con i provvedimenti cantonali corrispondenti.
 
 4
 5
@@ -134,11 +137,11 @@ tali contributi.
 2
 
 Nuovo testo giusta il n. I dell’O del 27 mar. 1985 (RU 1985 393).
-[RU 1975 392, 1980 1798, 1985 397, 1991 857 all. n. 24, 1992 288 all. n. 43. RU 1997
-2995 art. 25]. Vedi ora la LF del 21 mar. 1997 (RS 901.1).
+[RU 1975 392, 1980 1798, 1985 397, 1991 857 all. n. 24, 1992 288 all. n. 43.
+RU 1997 2995 art. 25]. Vedi ora la LF del 21 mar. 1997 (RS 901.1).
 Introdotto dal n. I dell’O del 27 mar. 1985 (RU 1985 393).
-Nuovo testo giusta il n. I dell'O dell'8 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000
-2837).
+Nuovo testo giusta il n. I dell’O dell’8 nov. 2000, in vigore dal 1° gen. 2001
+(RU 2000 2837).
 
 Concessione di fideiussioni e di contributi nelle regioni montane – O
 
@@ -174,8 +177,9 @@ Compiti della Cooperativa svizzera di fideiussione
 
 1 La Cooperativa svizzera di fideiussione esamina le domande sotto il profilo della
 
-personalità del richiedente e delle prospettive d’esercizio, poi le sottopone al Segretariato di Stato dell'economia11 (Seco).
+personalità del richiedente e delle prospettive d’esercizio, poi le sottopone al Segretariato di Stato dell’economia11 (Seco).
 2 L’esame della domanda è affidato, per quanto possibile, alle cooperative regionali
+
 di fideiussione delle arti e mestieri o alle banche interessate.
 3 Due rappresentanti del Dipartimento federale dell’economia12 prendono parte, in
 
@@ -185,7 +189,8 @@ Art. 1013
 Compiti del Seco
 
 Il Seco esamina se la domanda è conforme al programma di sviluppo regionale ai
-sensi della legge federale del 28 giugno 197414 sull’aiuto agli investimenti nelle regioni montane; inoltre, nel caso di contributi sui costi d’interesse, se le condizioni
+sensi della legge federale del 28 giugno 197414 sull’aiuto agli investimenti nelle
+regioni montane; inoltre, nel caso di contributi sui costi d’interesse, se le condizioni
 stabilite nell’articolo 4a della presente ordinanza sono pure soddisfatte.
 8
 9
@@ -205,13 +210,12 @@ presente testo.
 Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997. Di detta
 modificazione è stato tenuto conto in tutto il presente testo.
 Nuovo testo giusta il n. I dell’O del 27 mar. 1985 (RU 1985 393).
-[RU 1975 392, 1980 1798, 1985 397, 1991 857 all. n. 24, 1992 288 all. n. 43. RU 1997
-2995 art. 25]. Vedi ora la LF del 21 mar. 1997 (RS 901.1).
+[RU 1975 392, 1980 1798, 1985 397, 1991 857 all. n. 24, 1992 288 all. n. 43.
+RU 1997 2995 art. 25]. Vedi ora la LF del 21 mar. 1997 (RS 901.1).
 
 3
 
 901.21
-
 Art. 1115
 
 Sviluppo economico
@@ -254,7 +258,8 @@ Adattamento degli statuti della Cooperativa e rapporto
 
 1 La Cooperativa di fideiussione deve adattare i suoi statuti e regolamenti alla legge
 
-federale e alla presente ordinanza e sottoporli per approvazione al Dipartimento federale dell’economia.
+federale e alla presente ordinanza e sottoporli per approvazione al Dipartimento
+federale dell’economia.
 2 Alla fine di ogni anno civile, la Cooperativa di fideiussione presenta un rapporto
 
 d’attività al Dipartimento federale dell’economia.
@@ -265,8 +270,8 @@ d’attività al Dipartimento federale dell’economia.
 4
 
 Nuovo testo giusta il n. I dell’O del 27 mar. 1985 (RU 1985 393).
-Nuovo testo giusta il n. I dell’O del 26 nov. 1997, in vigore dal 1° gen. 1997 (RU 1997
-3008).
+Nuovo testo giusta il n. I dell’O del 26 nov. 1997, in vigore dal 1° gen. 1997
+(RU 1997 3008).
 
 Concessione di fideiussioni e di contributi nelle regioni montane – O
 
@@ -275,10 +280,9 @@ Concessione di fideiussioni e di contributi nelle regioni montane – O
 Capitolo 4: Sussidi
 Sezione 1: Spese amministrative
 Art. 1517
-1 La Confederazione rimborsa alla Cooperativa di fideiussione le spese amministra-
-
-tive derivanti dalla concessione di fideiussioni e di contributi sui costi d’interesse, in
-quanto non siano a carico delle aziende beneficiarie.
+1 La Confederazione rimborsa alla Cooperativa svizzera di fideiussione e alle cooperative regionali di fideiussione le spese amministrative derivanti dalla concessione di
+fideiussioni e di contributi sui costi d’interesse, in quanto non siano a carico delle
+aziende beneficiarie.18
 2 La Confederazione prende a carico le spese amministrative per:
 
 a.
@@ -312,44 +316,45 @@ Art. 17
 
 Determinazione delle spese amministrative sussidiabili
 
-1 La Cooperativa di fideiussione presenta al Seco, alla fine di ogni anno civile, un
+1 La Cooperativa di fideiussione presenta al Seco per la fine di ogni anno un conto
 
-conto consuntivo delle spese amministrative.
+consuntivo delle sue spese amministrative e di quelle delle cooperative regionali di
+fideiussione.19
 2 Il Seco decide l’entità delle spese amministrative sussidiabili.
 
-Art. 18
-
-Determinazione dei sussidi per le perdite derivanti da fideiussioni
-
-1 Per ciascuna perdita subita,
-
-la Cooperativa di fideiussione presenta al Seco un
-conto per la quota di perdita della Confederazione.
-
-2 Il sussidio è deciso dal Seco.
-
 17
+18
+19
 
 Nuovo testo giusta il n. I dell’O del 27 mar. 1985 (RU 1985 393).
+Nuovo testo giusta il n. I dell'O del 5 mar. 2004 (RU 2004 1433).
+Nuovo testo giusta il n. I dell'O del 5 mar. 2004 (RU 2004 1433).
 
 5
 
 901.21
+Art. 18
 
 Sviluppo economico
+
+Determinazione dei sussidi per le perdite derivanti da fideiussioni
+
+1 Per ciascuna perdita subita, la Cooperativa di fideiussione presenta al Seco un conto
+
+per la quota di perdita della Confederazione.
+2 Il sussidio è deciso dal Seco.
 
 Art. 19
 
 Versamento dei sussidi per spese amministrative e per coprire perdite
-derivanti da fideiussioni18
+derivanti da fideiussioni20
 
-1 Il pagamento dei sussidi giusta gli articoli 17 e I8 avviene appena la decisione sul
-
+1 Il pagamento dei sussidi giusta gli articoli 17 e 18 avviene appena la decisione sul
 sussidio assume forza esecutiva.
 2 Il Seco può accordare alla Cooperativa di fideiussione anticipazioni sul conto delle
 
 spese amministrative sussidiabili.
-Art. 19a19
+Art. 19a21
 
 Versamento e restituzione dei contributi sui costi d’interesse
 
@@ -362,14 +367,17 @@ le condizioni e gli oneri non sono rispettati o la situazione finanziaria di un�
 beneficiaria si è considerevolmente deteriorata il Seco può revocare le promesse di
 contributi sui costi d’interesse; inoltre esige la restituzione di tali contributi qualora
 essi non siano utilizzati conformemente allo scopo previsto.
-3 Il Seco determina i contributi sui costi d’interesse da pagare in base alle sue decisioni di assegnazione e li versa alla Cooperativa svizzera di fideiussione che in seguito effettua i pagamenti.
+3 Il Seco determina i contributi sui costi d’interesse da pagare in base alle sue deci-
+
+sioni di assegnazione e li versa alla Cooperativa svizzera di fideiussione che in
+seguito effettua i pagamenti.
 
 Capitolo 5: Entrata in vigore
 Art. 20
 La presente ordinanza entra in vigore il 1° gennaio 1977.
 
-18
-19
+20
+21
 
 6
 

@@ -4,8 +4,8 @@ sr: "901.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/1976/2829_2829_2829"
 title: "Verordnung vom 22. Dezember 1976 über die Gewährung von Bürgschaften und Zinskostenbeiträgen in Berggebieten"
 lang: "de"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2829_2829_2829/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2829_2829_2829-20010101-de-pdf-a.pdf"
+version: "2004-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2829_2829_2829/20040401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2829_2829_2829-20040401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ und Zinskostenbeiträgen in Berggebieten1
 
 901.21
 
-vom 22. Dezember 1976 (Stand am 12. Dezember 2000)
+vom 22. Dezember 1976 (Stand am 23. März 2004)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 12 Absatz 1 des Bundesgesetzes vom 25. Juni 19762 über die
@@ -71,11 +71,10 @@ Art. 4
 
 Anforderungen an die Bewilligung von Gesuchen
 
-1 Gesuche um Bürgschaftsgewährung dürfen nur bewilligt werden, wenn
+1 Gesuche
 
-der Ge-
-
-suchsteller fähig und vertrauenswürdig ist und wenn sein Betrieb
+um Bürgschaftsgewährung dürfen nur bewilligt werden, wenn der
+Gesuchsteller fähig und vertrauenswürdig ist und wenn sein Betrieb
 a.
 
 einem nach den Bestimmungen des Bundesgesetzes vom 28. Juni 19746 über
@@ -88,10 +87,12 @@ leistungs- oder entwicklungsfähig ist.
 2 Der Gesuchsteller ist soweit als möglich zur Bestellung von Sicherheiten anzuhal-
 
 ten.
-Art. 4a7 Gewährung von Zinskostenbeiträgen
-1 Zinskostenbeiträge können
+Art. 4a7
 
-gewährt werden an Vorhaben einzelner Betriebe, an
+Gewährung von Zinskostenbeiträgen
+
+1 Zinskostenbeiträge können gewährt werden an Vorhaben einzelner Betriebe, an
+
 Gemeinschaftsprojekte einer Branche oder für Anlagen und Einrichtungen, die mehreren Betrieben dienen, wenn das Vorhaben:
 a.
 
@@ -116,8 +117,8 @@ mit dem Vorhaben eine erhebliche Lücke in der Produktions- oder Versorgungsstru
 
 a.
 
-für Vorhaben, deren Ausführung im Zeitpunkt der Gesuchseinreichung
-schon begonnen hat;
+für Vorhaben, deren Ausführung im Zeitpunkt der Gesuchseinreichung schon
+begonnen hat;
 
 b.8 für Refinanzierungen, Betriebsübernahmen und Sanierungen, soweit es sich
 nicht um eine betriebliche Neuausrichtung handelt;
@@ -137,9 +138,9 @@ men der Kantone koordiniert werden.
 2
 
 Fassung gemäss Ziff. I der V vom 27. März 1985 (AS 1985 393).
-[AS 1975 392, 1980 1798, 1985 387, 1991 857 Anhang Ziff. 24, 1992 288 Anhang Ziff.
-43. AS 1997 2995 Art. 25]. Siehe heute das BG vom 29 März 1997 über Investitionshilfe
-für Berggebiete (SR 901.1).
+[AS 1975 392, 1980 1798, 1985 387, 1991 857 Anhang Ziff. 24, 1992 288 Anhang
+Ziff. 43. AS 1997 2995 Art. 25]. Siehe heute das BG vom 29 März 1997 über
+Investitionshilfe für Berggebiete (SR 901.1).
 Eingefügt durch Ziff. I der V vom 27. März 1985 (AS 1985 393).
 Fassung gemäss Ziff. I der V vom 8. Nov. 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 2837).
@@ -176,8 +177,8 @@ der Schweiz weiter.
 Art. 810
 Art. 911
 
-Aufgaben der Zentralstelle für das gewerbliche Bürgschaftswesen der
-Schweiz
+Aufgaben der Zentralstelle für das gewerbliche Bürgschaftswesen
+der Schweiz
 
 1 Die
 
@@ -207,12 +208,12 @@ Bundesgesetzes vom 28. Juni 197414 über Investitionshilfe für Berggebiete ent-
 Fassung gemäss Ziff. I der V vom 27. März 1985 (AS 1985 393).
 Aufgehoben durch Ziff. I der V vom 27. März 1985 (AS 1985 393).
 Fassung gemäss Ziff. I der V vom 27. März 1985 (AS 1985 393).
-Ausdruck gemäss Art. 22 Abs. 1 Ziff. 22 der V vom 17. Nov. 1999, in Kraft seit 1. Juli
-1999 (AS 2000 187). Diese Änd. ist im gesamten Erlass berücksichtigt.
+Ausdruck gemäss Art. 22 Abs. 1 Ziff. 22 der V vom 17. Nov. 1999, in Kraft seit
+1. Juli 1999 (AS 2000 187). Diese Änd. ist im gesamten Erlass berücksichtigt.
 Fassung gemäss Ziff. I der V vom 27. März 1985 (AS 1985 393).
-[AS 1975 392, 1980 1798, 1985 387, 1991 857 Anhang Ziff. 24, 1992 288 Anhang Ziff.
-43. AS 1997 2995 Art. 25]. Siehe heute das BG vom 29 März 1997 über Investitionshilfe
-für Berggebiete (SR 901.1).
+[AS 1975 392, 1980 1798, 1985 387, 1991 857 Anhang Ziff. 24, 1992 288 Anhang
+Ziff. 43. AS 1997 2995 Art. 25]. Siehe heute das BG vom 29 März 1997 über
+Investitionshilfe für Berggebiete (SR 901.1).
 
 3
 
@@ -243,7 +244,9 @@ Wiedereingänge aus Verlusten
 in einem Bürgschaftsfall Verluste, so hat die Zentralstelle für das
 gewerbliche Bürgschaftswesen der Schweiz alle Vorkehren zu treffen, um den Forderungsbetrag wieder einzubringen.
 
-2 Die Wiedereingänge gehen an den Bund und an die Zentralstelle für das gewerbliche Bürgschaftswesen der Schweiz im Verhältnis ihrer Beteiligung an den Bürgschaftsverlusten.
+2 Die Wiedereingänge gehen an den Bund und an die Zentralstelle für das gewerb-
+
+liche Bürgschaftswesen der Schweiz im Verhältnis ihrer Beteiligung an den Bürgschaftsverlusten.
 
 3. Kapitel: Übrige Voraussetzungen der Bundeshilfe
 Art. 1316
@@ -271,15 +274,14 @@ dem Eidgenössischen Volkswirtschaftsdepartement zur Genehmigung zu unterbreiten
 4
 
 Fassung gemäss Ziff. I der V vom 27. März 1985 (AS 1985 393).
-Fassung gemäss Ziff. I der V vom 26. Nov. 1997, in Kraft seit 1. Jan. 1998 (AS 1997
-3008).
+Fassung gemäss Ziff. I der V vom 26. Nov. 1997, in Kraft seit 1. Jan. 1998
+(AS 1997 3008).
 
 Bürgschaftsgewährung und Zinskostenbeiträge in Berggebieten – Verordnung
 
 901.21
 
 2 Die Zentralstelle für das gewerbliche Bürgschaftswesen der Schweiz erstattet dem
-
 Eidgenössischen Volkswirtschaftsdepartement auf Ende jedes Kalenderjahres über
 ihre Tätigkeit Bericht.
 
@@ -288,8 +290,8 @@ ihre Tätigkeit Bericht.
 Art. 1517
 1 Der Bund entschädigt der Zentralstelle für das gewerbliche Bürgschaftswesen der
 
-Schweiz die ihr aus der Bürgschaftsgewährung und den Zinskostenbeiträgen entstehenden Verwaltungskosten, soweit diese nicht vom geförderten Betrieb getragen
-werden.
+Schweiz und den regionalen gewerblichen Bürgschaftsgenossenschaften die ihr aus
+der Bürgschaftsgewährung und den Zinskostenbeiträgen entstehenden Verwaltungskosten, soweit diese nicht vom geförderten Betrieb getragen werden.18
 2 Der Bund übernimmt die Kosten für:
 
 a.
@@ -326,38 +328,38 @@ Festsetzung der beitragsberechtigten Verwaltungskosten
 
 1 Die Zentralstelle für das gewerbliche Bürgschaftswesen der Schweiz legt dem seco
 
-auf Ende jedes Kalenderjahres für die aufgelaufenen Verwaltungskosten Rechnung
-ab.
-2 Das
-
-seco trifft über die Höhe der beitragsberechtigten Verwaltungskosten eine
-Verfügung.
+auf Ende jedes Jahres für die ihr und den regionalen gewerblichen Bürgschaftsgenossenschaften aufgelaufenen Verwaltungskosten Rechnung ab.19
 
 17
+18
+19
 
 Fassung gemäss Ziff. I der V vom 27. März 1985 (AS 1985 393).
+Fassung gemäss Ziff. I der V vom 5. März 2004 (AS 2004 1433).
+Fassung gemäss Ziff. I der V vom 5. März 2004 (AS 2004 1433).
 
 5
 
 901.21
 
-Art. 18
-
 Wirtschaftliche Entwicklung
+
+2 Das seco trifft über die Höhe der beitragsberechtigten Verwaltungskosten eine
+
+Verfügung.
+Art. 18
 
 Festsetzung der Beiträge an Bürgschaftsverluste
 
-1 Die Zentralstelle für das gewerbliche Bürgschaftswesen
+1 Die Zentralstelle für das gewerbliche Bürgschaftswesen der Schweiz stellt dem
 
-der Schweiz stellt dem
 seco nach jedem Verlustfall für den Verlustanteil des Bundes Rechnung.
-
 2 Das seco setzt den Beitrag durch Verfügung fest.
 
 Art. 19
 
 Auszahlung der Beiträge an die Verwaltungskosten
-und Bürgschaftsverluste18
+und Bürgschaftsverluste20
 
 1 Die Auszahlung der Beiträge nach den Artikeln 17 und 18 erfolgt nach Eintritt der
 
@@ -365,7 +367,10 @@ Rechtskraft der Beitragsfestsetzung.
 2 Das seco kann der Zentralstelle für das gewerbliche Bürgschaftswesen der Schweiz
 
 auf Rechnung der beitragsberechtigten Verwaltungskosten Vorschüsse gewähren.
-Art. 19a19 Auszahlung und Rückforderung der Zinskostenbeiträge
+Art. 19a21
+
+Auszahlung und Rückforderung der Zinskostenbeiträge
+
 1 Die Zentralstelle für das gewerbliche Bürgschaftswesen der Schweiz meldet dem
 
 seco rechtzeitig die Zinskostenbeiträge, die zur Zahlung fällig werden. Gleichzeitig
@@ -386,8 +391,8 @@ cherungsverfügungen und überweist sie der Zentralstelle für das gewerbliche B
 Art. 20
 Diese Verordnung tritt am 1. Januar 1977 in Kraft.
 
-18
-19
+20
+21
 
 6
 
