@@ -4,8 +4,8 @@ sr: "811.112.56"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/385"
 title: "Ordinanza del 4 ottobre 2001 concernente la sperimentazione di un modulo speciale di insegnamento e di esame per il corso di studi parziale in scienze farmaceutiche all'Università di Berna"
 lang: "it"
-version: "2001-10-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/385/20011004/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-385-20011004-it-pdf-a.pdf"
+version: "2003-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/385/20031001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-385-20031001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza
 concernente la sperimentazione di un modulo speciale
 di insegnamento e di esame per il corso di studi parziale
 in scienze farmaceutiche all’Università di Berna
-del 4 ottobre 2001 (Stato 6 novembre 2001)
+del 4 ottobre 2001 (Stato 23 settembre 2003)
 
 Il Dipartimento federale dell’interno
 visto l’articolo 46a dell’ordinanza generale del 19 novembre 19801 sugli esami federali per le professioni mediche (OPMed),
@@ -48,12 +48,6 @@ durata dello studio quinquennale in scienze farmaceutiche e del diploma federale
 farmacisti.
 2 Durante lo studio di base si svolgono due esami propedeutici.
 
-Art. 4
-
-Programmi d’insegnamento
-
-Lo studio di base comprende i fondamenti di scienze naturali (segnatamente matematica, informatica, fisica, biologia e chimica analitica, inorganica, organica e fisica)
-nonché i fondamenti di biomedicina (in particolare introduzione alle scienze farmaceutiche e anatomia / fisiologia).
 RU 2001 2569
 1
 RS 811.112.1
@@ -62,7 +56,15 @@ RS 811.112.1
 
 811.112.56
 
+Art. 4
+
 Professioni sanitarie
+
+Programmi d’insegnamento
+
+Lo studio di base comprende i fondamenti di scienze naturali (segnatamente matematica, informatica, fisica, biologia e chimica analitica, inorganica, organica e
+fisica) nonché i fondamenti di biomedicina (in particolare introduzione alle scienze
+farmaceutiche e anatomia / fisiologia).
 
 Sezione 3: Esami in generale
 Art. 5
@@ -99,11 +101,12 @@ Art. 6
 
 Ammissione agli esami
 
-1 Sono ammessi agli studi gli studenti che hanno seguito i corsi d’insegnamento pre-
+1 Sono ammessi agli studi gli studenti che hanno seguito i corsi d’insegnamento
 
-scritti dall’Università e che hanno superato le verifiche di conoscenze intermedie in
-essi previste.
-2 L’Università rilascia gli attestati di studio e segnala alla Giunta direttiva degli esami federali per le professioni mediche (Giunta direttiva) gli studenti che non soddisfano i requisiti di cui al capoverso 1.
+prescritti dall’Università e che hanno superato le verifiche di conoscenze intermedie
+in essi previste.
+2 L’Università rilascia gli attestati di studio e segnala alla Giunta direttiva degli
+esami federali per le professioni mediche (Giunta direttiva) gli studenti che non soddisfano i requisiti di cui al capoverso 1.
 3 La Giunta direttiva decide in merito all’ammissione agli esami o alla revoca di
 
 un’autorizzazione d’ammissione già rilasciata.
@@ -116,12 +119,21 @@ Esaminatori; valutazione
 nell’ambito del modulo. Essi sono nominati dalla Giunta direttiva su proposta
 dell’Università.
 2 Gli esami scritti sono valutati da un unico esaminatore. Gli esami orali e quelli
+
 pratici sono condotti e valutati da due esaminatori.
 3 Agli esami orali è inoltre presente un presidente d’esame (presidente locale o un
 
 suo rappresentante). Gli esami pratici sono sorvegliati nel limite delle possibilità da
 un presidente d’esame.
+
+2
+
+Sperimentazione di un modulo speciale di insegnamento e di esame
+per il corso di studi parziale in scienze farmaceutiche all’Università di Berna
+
 Art. 8
+
+811.112.56
 
 Assegnazione dei voti
 
@@ -132,16 +144,9 @@ Comunicazione dei risultati degli esami
 
 1 L’università comunica al presidente locale i risultati degli esami.
 2 Il presidente locale comunica il risultato di ogni esame completo agli studenti a
+
 mezzo di decisione formale.
-
-2
-
-Sperimentazione di un modulo speciale di insegnamento e di esame
-per il corso di studi parziale in scienze farmaceutiche all’Università di Berna
-
 Art. 10
-
-811.112.56
 
 Promozione
 
@@ -159,13 +164,14 @@ Art. 12
 
 Contenuto e ammissione
 
-1 Dopo il primo anno di studio si svolge il primo esame propedeutico e dopo il se-
+1 Il primo e il secondo esame propedeutico si tengono durante e/o alla fine del corri-
 
-condo anno, il secondo.
+spondente anno di studio.2
 2 Il primo ed il secondo esame propedeutico comprendono ognuno quattro singoli
-
 esami che consistono in uno o più esami parziali.
 3 Al secondo esame propedeutico sono ammessi gli studenti che:
+
+2
 
 a.
 
@@ -175,13 +181,25 @@ b.
 
 hanno effettuato una pratica d’ospedale della durata di almeno sei settimane.
 
+Nuovo testo giusta il n. 2. dell’all. all’O del DFI del 3 set. 2003, concernente la
+sperimentazione di un modulo speciale d’insegnamento e d’esame per il corso di studi in
+scienze farmaceutiche del dipartimento di farmacia dell’Università di Ginevra e per il
+diploma federale di farmacista (RS 811.112.55).
+
+3
+
+811.112.56
+
 Art. 13
+
+Professioni sanitarie
 
 Risultato e ripetizione
 
-1 Ad ogni singola prova d’esame è attribuita una nota principale calcolata sulla base
+1 Per ogni singola prova d’esame viene assegnato un voto principale calcolato sulla
 
-della media delle note parziali ottenute negli esami intermedi in essa contenuti e arrotondata a due decimali.
+media ponderata dei voti dei relativi esami parziali e arrotondato al mezzo punto. Gli
+esami parziali possono essere valutati al decimo di punto.3
 2 Il primo e il secondo esame propedeutico non è superato, se più di due note princi-
 
 pali sono inferiori a 4 e una nota principale è inferiore a 3.
@@ -193,19 +211,12 @@ Tasse
 
 Per il primo e il secondo esame propedeutico è prelevata una tassa di 200 franchi
 ciascuno.
-
-3
-
-811.112.56
-
 Art. 15
-
-Professioni sanitarie
 
 Indennità per liberi professionisti
 
 I farmacisti liberi professionisti ricevono un supplemento del 200 per cento sulle
-indennità disciplinate dall’ordinanza del 12 novembre 19842 che stabilisce le tasse e
+indennità disciplinate dall’ordinanza del 12 novembre 19844 che stabilisce le tasse e
 le indennità riguardanti gli esami federali per le professioni mediche.
 
 Sezione 6: Disposizioni finali
@@ -228,11 +239,31 @@ Disposizioni transitorie
 
 2001/2002 e del secondo anno di studio a partire dal 2002/2003.
 2 Per gli esami secondo il diritto anteriore si svolge ogni anno solo una sessione
+
 d’esami se lo stesso anno, parallelamente, si svolge l’esame pertinente in base al
 modulo.
-3 Gli esami secondo il diritto anteriore si svolgono un’ultima volta negli anni se-
 
-guenti:
+3
+
+4
+
+4
+
+Nuovo testo giusta il n. 2. dell’all. all’O del DFI del 3 set. 2003, concernente la
+sperimentazione di un modulo speciale d’insegnamento e d’esame per il corso di studi in
+scienze farmaceutiche del dipartimento di farmacia dell’Università di Ginevra e per il
+diploma federale di farmacista (RS 811.112.55).
+RS 811.112.11
+
+Sperimentazione di un modulo speciale di insegnamento e di esame
+per il corso di studi parziale in scienze farmaceutiche all’Università di Berna
+
+811.112.56
+
+3 Gli
+
+esami secondo il diritto anteriore si svolgono un’ultima volta negli anni
+seguenti:
 a.
 
 esame di scienze naturali
@@ -260,8 +291,10 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 4 ottobre 2001.
 
-2
+5
 
-4
+811.112.56
 
-RS 811.112.11
+6
+
+Professioni sanitarie
