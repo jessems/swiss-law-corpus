@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665"
 title: "Ordinanza del 26 ottobre 1995 sulle aliquote dei contributi all'esportazione dei prodotti agricoli di base"
 lang: "it"
-version: "2000-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665/20001001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4665_4665_4665-20001001-it-pdf-a.pdf"
+version: "2001-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665/20010101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4665_4665_4665-20010101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ dei prodotti agricoli di base
 
 632.111.723.1
 
-del 26 ottobre 1995 (Stato 19 settembre 2000)
+del 26 ottobre 1995 (Stato 21 novembre 2000)
 
 Il Dipartimento federale delle finanze,
 visto l’articolo 3 dell’ordinanza del 18 ottobre 19951 concernente i contributi
@@ -29,20 +29,25 @@ Aliquote dei contributi all’esportazione
 Le aliquote dei contributi all’esportazione dei prodotti agricoli di base indicati qui
 appresso sono le seguenti:
 Voce di tariffa
-delle dogane a
+delle doganea
 
 Aliquota per 100 kg
 peso effettivo
 Fr.
+
+Voce di tariffa
+delle dogane
 
 ex 0401.1010/1090
 ex
 2010/2090
 3020
 
-015.60
-028.70b
-252.10b
+010.80
+029.60b
+260.80b
+
+ex
 
 ex 0402.1000
 ex
@@ -56,12 +61,12 @@ ex
 ex
 9110/9910
 
-275.10
-371.70
-347.50c
-590.20
-128.70
-120.30c
+221.50
+348.50
+316.10c
+623.40
+120.60
+109.40c
 
 ex 0405.1011/1019
 ex
@@ -75,38 +80,35 @@ ex
 
 0408.1110/1190
 1910/1990
-9110/9190
-ex
-9910/9990
 
 215.15
-082.95
-156.73
-043.23
+082.95d
 
 ex
-
-Voce di tariffa
-delle dogane
 
 Aliquota per 100 kg
 peso effettivo
 Fr.
 
+0408.9110/9190
+9910/9990
+
+156.73
+043.23
+
 1101.0029
 
-111.70d
+103.30
 
 1102.1029
 
-111.70d
+103.30
 
 1103.1199
-ex
 1919
 
-111.70d
-111.70d
+103.30
+103.30
 
 ex 1104.1919
 ex
@@ -116,10 +118,10 @@ ex
 ex
 3089
 
-111.70d
-111.70d
-95.40e
-065.30f
+103.30
+103.30
+94.30e
+064.80f
 
 1701.1100
 1200
@@ -129,28 +131,32 @@ ex
 040.40
 040.20
 
-1702.1100/1900
-1100/1900
-2010
-
-014.65
-15.95g
-18.89
+ex
 
 RU 1995 4665
 1
 RS 632.111.723
 2
-Nuovo testo giusta il n. I dell'O del DFF dell' 8 set. 2000 (RU 2000 2227).
+Nuovo testo giusta il n. I dell'O del DFF del 24 ott. 2000, in vigore dal 1° gen. 2001
+(RU 2000 2669).
 
 1
 
 632.111.723.1
 
-Voce di tariffa
-delle dogane a
+Tariffa doganale svizzera
 
-1702.2020
+Voce di tariffa
+delle doganea
+
+Aliquota per 100 kg
+peso effettivo
+Fr.
+
+1702.1100/1900
+1100/1900
+2010
+2020
 3029
 3032
 3038
@@ -159,8 +165,6 @@ delle dogane a
 4019
 4021
 4029
-6010
-6021
 a
 b
 
@@ -170,17 +174,13 @@ e
 f
 g
 
-Tariffa doganale svizzera
-
-Aliquota per 100 kg
-peso effettivo
-Fr.
-
 Voce di tariffa
 delle dogane
 
+14.65
+15.95g
+18.89
 —.—
-
 15.40
 40.40
 18.89
@@ -189,23 +189,25 @@ delle dogane
 40.40
 53.55
 27.01
-18.89
-53.55
 
 Aliquota per 100 kg
 peso effettivo
 Fr.
 
-1702.6028
+1702.6010
+6021
+6028
 9019
 9029
 9031
 9032
 9039
 
-11.—
-40.40
-18.89
+018.89
+053.55
+011.—
+040.40
+018.89
 53.55
 27.01
 11.—
@@ -228,8 +230,9 @@ ex 0401.2010/2090
 ex 0401.3020
 –.—
 L’interessato rinuncia al suo diritto di importare
-o
-Aliquota valevole a partire dal 1 novembre 2000: Fr. 100.70
+Per la fabbricazione di maionese, salse per insalata e prodotti simili ai
+1.05
+sensi degli art. 114 – 117 dell’ordinanza sulle derrate alimentari (RS 817.02)
 Per le merci della voce 1904.10 di tariffa
 Per le altre merci dei capitoli 15-22
 Allo stato di sciroppo
