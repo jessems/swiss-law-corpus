@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1979/337_337_337"
 title: "Ordinanza dell'8 novembre 1978 sulla navigazione nelle acque svizzere (Ordinanza sulla navigazione interna, ONI)"
 short: "ONI"
 lang: "it"
-version: "2001-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/337_337_337/20010501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1979-337_337_337-20010501-it-pdf-a.pdf"
+version: "2002-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/337_337_337/20020301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1979-337_337_337-20020301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla navigazione nelle acque svizzere
 747.201.1
 
 (Ordinanza sulla navigazione interna, ONI)1
-dell’8 novembre 1978 (Stato 11 dicembre 2001)
+dell’8 novembre 1978 (Stato 16 aprile 2002)
 
 Il Consiglio federale svizzero,
 visto l’articolo 56 della legge federale del 3 ottobre 19752 sulla navigazione interna,
@@ -144,8 +144,8 @@ Nuovo testo giusta il n. I dell’O del 9 mar. 2001, in vigore dal 1° mag. 2001
 Introdotta dal n. I dell’O del 9 mar. 2001, in vigore dal 1° mag. 2001 (RU 2001 1089).
 GU L 164 del 30.6.1994, p. 15; corretto in: GU L 127 del 10.6.1995, p. 27 e L 41 del
 15.2.2000, p. 20. Il testo della direttiva può essere richiesto, ai sensi dell’ordinanza del
-21 dicembre 1994 sugli emolumenti dell’UCFSM (RS 172.041.11), all’EDMZ, 3003
-Berna.
+21 dicembre 1994 sugli emolumenti dell’UCFSM (RS 172.041.11), all’UFCL,
+Distribuzione pubblicazioni, 3003 Berna.
 
 Ordinanza
 
@@ -5027,8 +5027,10 @@ con o senza vela
 Lettera a
 fanale a luce ordinaria bianca visibile da
 tutti i lati
+4a
+
 fanali laterali:
-4a luce ordinaria verde
+luce ordinaria verde
 luce ordinaria rossa
 I fanali possono essere collocati a prua
 uno accanto all’altro o riuniti in una
@@ -5039,6 +5041,7 @@ luce ordinaria bianca
 fanali laterali:
 luce ordinaria verde
 luce ordinaria rossa
+
 4b
 
 fanale di poppa:
@@ -5070,6 +5073,7 @@ Articolo 25 capoverso 1
 convoglio rimorchiato
 luce ordinaria bianca
 visibile da tutti i lati
+
 7
 – natanti a vela
 luce ordinaria bianca
@@ -5123,12 +5127,12 @@ Battelli in servizio regolare
 Articolo 27 lettera a
 fanale d’albero:
 luce chiara bianca
-
-12
-
 fanali laterali:
 luce chiara verde
 luce chiara rossa
+
+12
+
 fanale di poppa:
 luce ordinaria bianca e inoltre, a 1 m almeno sopra il fanale d’albero:
 luce chiara verde, visibile da tutti i lati
@@ -5917,17 +5921,411 @@ suono di una sirena
 
 Navigazione interna
 
-Allegato 5
-(Art. 78 a 85)
+Allegato 5249
+(art. 84 cpv. 1)
 
-Permesso di condurre249
+Permesso di condurre
+1.
+
+Carta, colore e formato del documento
+
+1.1
+
+I permessi di condurre devono essere stampati su carta di sicurezza dotata dei
+seguenti elementi di sicurezza:
+a.
+
+filigrana bitonale integrale costituita dalla combinazione delle lettere CH e dalla croce svizzera;
+
+b.
+
+striscia doppia iridescente IRISAFE di colore verde e lilla con caratteri visibili della combinazione delle lettere CH e della croce
+svizzera;
+
+c.
+
+fibre visibili di colore rosso e verde;
+
+d.
+
+fibre visibili ai raggi UV di colore blu, giallo e rosso;
+
+e.
+
+inchiostro di sicurezza della ditta SICPA applicato con guilloche.
+
+1.2
+
+I permessi di condurre devono essere stampati su carta di sicurezza blu
+(SICPA n. 144 860) di formato A5 (21×14,8 cm).
+
+2.
+
+Contenuto dei permessi di condurre
+
+2.1
+
+I permessi di condurre per conduttori di imprese di navigazione con concessione federale sono compilati conformemente al modello 1.
+
+2.2
+
+I permessi di condurre cantonali sono compilati conformemente al modello 2.
+
+3.
+
+Disposizioni transitorie
+
+3.1
+
+I permessi di condurre rilasciati entro il 28 febbraio 2002 rimangono validi.
+
+3.2
+
+Per la modifica di permessi o il rilascio di nuovi permessi, dal 1° gennaio
+2003 si applicano le disposizioni del presente allegato. I nuovi permessi possono essere rilasciati conformemente alle disposizioni del presente allegato
+dal 1° marzo 2002.
 
 249
 
+Nuovo testo giusta il n. I dell’O del DATEC del 29 gen. 2002, in vigore dal 1° mar. 2002
+(RU 2002 545).
+
 102
 
-I moduli contenuti in questo all., pubblicati nella RU 1979 337, 1992 219, non sono più
-riprodotti nella RS.
+Muss Brille oder Kontaktschalen tragen
+Doit porter des lunettes ou des verres de contact
+Deve portare occhiali o lenti a contatto
+
+Darf nur das bezeichnete Schiff führen
+Ne doit conduire que Ie bateau indiqué
+Può condurre solo il natante indicato
+
+Kat. B beschränkt auf das bezeichnete Gewässer
+Cat. B limitée au plan d'eau indiqué
+Cat. B limitata al piano d'acqua indicato
+
+Kat. B beschränkt auf die bezeichnete Personenzahl
+Cat. B limitée au nombre de passagers indiqué
+Cat. B limitata al numero di passeggeri indicato
+
+Dieser Ausweis gilt auch für die Grenzgewässer wie Genfersee, Bodensee
+(Schifferpatent), Langensee und Luganersee.
+Le présent permis est aussi valable sur toutes les eaux frontalières telles que le
+Léman, Ie lac de Constance, Ie lac Majeur et Ie lac de Lugano.
+Questo permesso è anche valevole su tutte Ie acque confinarie aperte alla
+navigazione come il Lemano, il lago di Costanza, il lago Maggiore e il lago di Lugano.
+
+02
+
+03
+
+04
+
+05
+
+06
+
+Prescrizioni
+Il titolare è tenuto ad annunciare entro 14 giorni all'autorità competente, presentando la
+licenza, i cambiamenti dei dati indicati nel documento. Se trasferisce il domicilio in un altro
+cantone, deve comunicarlo all'autorità del nuovo cantone entro il medesimo termine.
+II permesso deve trovarsi a bordo e presentato, a richiesta, agli organi di controllo.
+
+Prescriptions
+Le titulaire est tenu d'annoncer dans les 14 jours à I'autorité compétente, en lui présentant
+son permis, les changements de faits annotés dans Ie document. S'il y a transfert du domicile
+dans un autre canton, il s'annoncera à I'autorité de ce canton dans Ie même délai.
+Le permis doit se trouver à bord et doit être présenté aux organes de contrôle sur demande.
+
+Vorschriften
+Der Inhaber ist verpflichtet, Änderungen der im Ausweis vermerkten Tatsachen der
+zuständigen Behörde (bei Wohnsitzverlegung in einen andern Kanton der Behörde des
+neuen Wohnsitzkantons) innert 14 Tagen anzuzeigen und den Ausweis vorzulegen.
+Der Ausweis ist an Bord mitzuführen und auf Verlangen den Kontrollorganen vorzuweisen.
+
+Auflagen
+Obligations
+Obblighi
+
+4
+
+01
+
+Text der Verfügungen der Behörde
+Texte des décisions de l'autorité
+Testo delle decisioni dell'autorità
+
+Vorschriften auf Seite 4 beachten
+Observer les prescriptions de la page 4
+Osservare le prescrizioni a pagina 4
+
+Schifffahrt Navigation Navigazione
+
+Führerausweis
+Permis de conduire
+Licenza di condurre
+
+Schweizerische Eidgenossenschaft
+Confédération suisse
+Confederazione svizzera
+
+Ordinanza
+
+747.201.1
+
+Modello 1
+
+Permesso di condurre per conduttori di imprese di navigazione
+con concessione federale
+
+103
+
+104
+2
+
+Bern,
+
+den
+le
+il
+
+Kategorie und allfällige Verfügungen der Behörde
+Catégorie et décisions éventuelles de l’autorité
+Categoria e eventuali decisioni dell‘autorità
+
+Heimatgemeinde
+Commune d’origine
+Comune di origine
+
+Geburtsdatum
+Date de naissance
+Data di nascita
+
+Wohnsitz
+Domicile
+Domicilio
+
+Beruf
+Profession
+Professione
+
+Name und Vorname
+Nom et prénom
+Cognome e nome
+
+Bundesamt für Verkehr
+Office fédéral des transports
+Ufficio federale dei trasporti
+
+Behörde/Autorité/Autorità
+
+Datum der Prüfung
+Date de l’examen
+Data dell‘esame
+
+(Ausländer: Heimatstaat)
+(étrangers: pays d’origine)
+(stranieri: paese d’origine)
+
+Unterschrift des Inhabers
+Signature du titulaire
+Firma del titolare
+Neuer Wohnsitz
+Nouveau domicile
+Nuovo domicilio
+
+Photographie
+Photographie
+Fotografia
+
+Datum und Stempel
+Date et timbre
+Data e timbro
+
+Stempel d. Beh.
+Sceau de l’autor.
+Bollo dell’autorità.
+
+3
+
+747.201.1
+Navigazione interna
+
+Muss Brille oder Kontaktschalen tragen
+Doit porter des lunettes ou des verres de contact
+Deve portare occhiali o lenti a contatto
+
+Darf nur das bezeichnete Schiff führen
+Ne doit conduire que Ie bateau indiqué
+Può condurre solo il natante indicato
+
+Kat. B beschränkt auf das bezeichnete Gewässer
+Cat. B limitée au plan d'eau indiqué
+Cat. B limitata al piano d'acqua indicato
+
+Kat. B beschränkt auf die bezeichnete Personenzahl
+Cat. B limitée au nombre de passagers indiqué
+Cat. B limitata al numero di passeggeri indicato
+
+Dieser Ausweis gilt auch für die Grenzgewässer wie Genfersee, Bodensee
+(Schifferpatent), Langensee und Luganersee.
+Le présent permis est aussi valable sur toutes les eaux frontalières telles que le
+Léman, Ie lac de Constance, Ie lac Majeur et Ie lac de Lugano.
+Questo permesso è anche valevole su tutte Ie acque confinarie aperte alla
+navigazione come il Lemano, il lago di Costanza, il lago Maggiore e il lago di Lugano.
+
+02
+
+03
+
+04
+
+05
+
+06
+
+Prescrizioni
+Il titolare è tenuto ad annunciare entro 14 giorni all'autorità competente, presentando la
+licenza, i cambiamenti dei dati indicati nel documento. Se trasferisce il domicilio in un altro
+cantone, deve comunicarlo all'autorità del nuovo cantone entro il medesimo termine.
+II permesso deve trovarsi a bordo e presentato, a richiesta, agli organi di controllo.
+
+Prescriptions
+Le titulaire est tenu d'annoncer dans les 14 jours à I'autorité compétente, en lui présentant
+son permis, les changements de faits annotés dans Ie document. S'il y a transfert du domicile
+dans un autre canton, il s'annoncera à I'autorité de ce canton dans Ie même délai.
+Le permis doit se trouver à bord et doit être présenté aux organes de contrôle sur demande.
+
+Vorschriften
+Der Inhaber ist verpflichtet, Änderungen der im Ausweis vermerkten Tatsachen der
+zuständigen Behörde (bei Wohnsitzverlegung in einen andern Kanton der Behörde des
+neuen Wohnsitzkantons) innert 14 Tagen anzuzeigen und den Ausweis vorzulegen.
+Der Ausweis ist an Bord mitzuführen und auf Verlangen den Kontrollorganen vorzuweisen.
+
+Auflagen
+Obligations
+Obblighi
+
+4
+
+01
+
+Text der Verfügungen der Behörde
+Texte des décisions de l'autorité
+Testo delle decisioni dell'autorità
+
+Vorschriften auf Seite 4 beachten
+Observer les prescriptions de la page 4
+Osservare le prescrizioni a pagina 4
+
+Schifffahrt Navigation Navigazione
+
+Führerausweis
+Permis de conduire
+Licenza di condurre
+
+Schweizerische Eidgenossenschaft
+Confédération suisse
+Confederazione svizzera
+
+Ordinanza
+
+747.201.1
+
+Modello 2
+
+Permesso di condurre cantonale
+
+105
+
+den
+le
+il
+
+Neuer Wohnsitz
+Nouveau domicile
+Nuovo domicilo
+
+Kunden-Nr.
+o
+N de client
+o
+N de cliente
+
+Heimatort
+Lieu d’origine
+Luogo d‘origine
+Schiffe besonderer Bauart und solche, die nicht
+unter eine der Kategorien A bis D fallen
+Bateaux de construction particulière et ceux ne
+faisant pas partie des catégories A à D
+Natanti di costruzione particolare e natanti che
+non fanno parte delle categorie da A fino a D
+
+Verfügungen der Behörde (Text s. Seite 4)
+Décisions de I'autorité (texte v. page 4)
+Decisioni dell'autorità (testo v. pagina 4)
+
+E
+
+Segelschiffe
+Bateaux à voile
+Natanti a vela
+
+Güterschiffe mit Maschinenantrieb,
+Schubschiffe and Schlepper
+Bateaux à marchandises motorisés,
+pousseurs et remorqueurs
+Natanti motorizzati per il trasporto di merci,
+spingitori a rimorchiatori
+
+C
+
+Geburtsdatum
+Date de naissance
+Data di nascita
+
+D
+
+Fahrgastschiffe
+Bateaux à passagers
+Natanti per passeggeri
+
+B
+
+Cognome, nomi
+Domicilio
+
+Photographie
+Photographie
+Fotografia
+
+3
+KATEGORIEN – CATÉGORIES - CATEGORIE
+Schiffe mit Maschinenantrieb
+Bateaux motorisés
+Natanti motorizzati
+
+Nom, prénoms
+Domicile
+
+Unterschrift des Inhabers
+Signature du titulaire
+Firma del titolare
+
+106
+A
+
+Name, Vornamen
+Wohnsitz
+
+2
+Prüfungsdatum und Stempel
+Date de I'examen et sceau
+Data dell'esame e bollo
+
+747.201.1
+Navigazione interna
 
 Ordinanza
 
@@ -5984,23 +6382,482 @@ dei trasporti non sono riconosciuti.
 I moduli contenuti in questo all., pubblicati nella RU 1979 337, non sono più riprodotti
 nella RS.
 
-103
+107
 
 747.201.1
 
 Navigazione interna
 
-Allegato 7
-(Art. 92 a 98)
+Allegato 7251
+(art. 97 cpv. 1)
 
-Licenza di navigazione251
+Licenze di navigazione
+1.
+
+Carta, colore e formato del documento
+
+1.1
+
+Le licenze di navigazione per natanti sottoposti alla vigilanza cantonale
+devono essere stampate su carta di sicurezza dotata dei seguenti elementi di
+sicurezza:
+a.
+
+filigrana bitonale integrale costituita dalla combinazione delle lettere CH e dalla croce svizzera;
+
+b.
+
+striscia doppia iridescente IRISAFE di colore verde e lilla con caratteri visibili della combinazione delle lettere CH e della croce
+svizzera;
+
+c.
+
+fibre visibili di colore rosso e verde;
+
+d.
+
+fibre visibili ai raggi UV di colore blu, giallo e rosso;
+
+e.
+
+inchiostro di sicurezza della ditta SICPA applicato con guilloche.
+
+1.2
+
+Le licenze di navigazione per natanti sottoposti alla vigilanza cantonale devono essere stampate su carta di sicurezza grigia (SICPA n. 170 449) di formato A5 (21×14,8 cm).
+
+1.3
+
+Le licenze di navigazione per natanti di imprese di navigazione con concessione federale devono essere stampate su carta bianca impermeabile (tipo
+«neobond» rivestita, bianca) di formato A4 (29,7×21 cm).
+
+2.
+
+Contenuto delle licenze di navigazione
+
+2.1
+
+Le licenze di navigazione per l’ammissione ordinaria di natanti soggetti alla
+vigilanza cantonale sono compilate conformemente al modello 1.
+
+2.2
+
+Le licenze di navigazione per natanti di imprese di navigazione con concessione federale sono compilate conformemente al modello 3.
+
+2.3
+
+Le licenze di navigazione per natanti non sdoganati e le licenze di navigazione collettive sono compilate conformemente al modello 1; esse si distinguono mediante un’annotazione apposita sulla licenza. I modelli 2 e 4 non
+sono più utilizzati; si elimina la relativa illustrazione.
+
+3.
+
+Disposizioni transitorie
+
+3.1
+
+Le licenze di navigazione rilasciate entro il 28 febbraio 2002 rimangono
+valide.
 
 251
 
-104
+Nuovo testo giusta il n. I dell’O del DATEC del 29 gen. 2002, in vigore dal 1° mar. 2002
+(RU 2002 545).
 
-I moduli contenuti in questo all., pubblicati nella RU 1979 337, 1992 219, 1994 1011,
-non sono più riprodotti nella RS.
+108
+
+Ordinanza
+
+3.2
+
+747.201.1
+
+Per la modifica di licenze o il rilascio di nuove licenze, dal 1° gennaio 2003
+si applicano le disposizioni del presente allegato. Le nuove licenze possono
+essere rilasciate conformemente alle disposizioni del presente allegato dal
+1° marzo 2002.
+
+109
+
+4
+
+110
+
+Ausrüstung - Equipement - Armamento
+
+ZoIIvorschrlften
+Wurden im Ausland Reparaturen oder sonstige Änderungen am Schiff vorgenommen, so
+sind sie beim Einreisezollamt anzumelden. Dem Zollamt ist eine Rechnung vorzulegen, in der
+allenfalls ersetzte oder hinzugefügte Teile nach Art, Gewicht and Wert einzeln aufgeführt
+sind.
+Über die Benützung von anderen als Zollandeplätzen am schweizerischen Ufer von
+Grenzgewässern bestehen besondere Vorschriften: Merkblatt bei der Zollverwaltung
+verlangen.
+Prescriptions douanières
+Si le bateau a été l’objet, à l'étranger, de réparations ou de modifications, il faut les annoncer
+au bureau de douane d'entrée et lui présenter la facture y relative. Si des pièces ont été
+échangées ou ajoutées, elles doivent être mentionnées séparément dans la facture, selon le
+genre, le poids et la valeur.
+L'utilisation de débarcadères autres que douaniers sur la rive suisse des eaux frontalières est
+régie par des prescriptions spéciales (demander à l’administration des douanes la notice y
+relative).
+Prescrizioni doganali
+Se il natante è sottoposto all'estero a riparazioni o modificazioni, queste ultime vanno
+notificate all'ufficio doganale d'entrata. All'ufficio doganale dev'essere presentate una fattura
+nella quale siano indicati il genere, il peso e il valore di ogni pezzo eventualmente sostituito o
+aggiunto.
+Circa l'utilizzazione, sulla riva svizzera di acque di confine, di punti d'approdo diversi da quelli
+doganali esistono disposizioni particolari; chiedere le rispettive istruzioni all'amministrazione
+delle dogane.
+
+Prescrizioni
+I fatti che richiedono una modificazione di questa licenza vanno annunciati entro 14 giorni
+all'autorità che l’ha rilasciata.
+La Iicenza deve trovarsi a bordo e presentata, a richiesta, agli organi di controllo.
+
+Prescriptions
+Tout fait nécessitant une modification de ce permis doit être annoncé dans les 14 jours à
+l'autorité qui I'a délivré.
+Le permis doit se trouver à bord et doit être présenté aux organes de contrôle sur demande.
+
+Vorschriften
+Tatsachen, die eine Änderung dieses Ausweises erfordern, sind der Ausgabestelle innert
+14 Tagen zu melden.
+Der Ausweis ist an Bord mitzuführen and auf Verlangen den Kontrollorganen vorzuweisen.
+
+Etabli par:
+
+Vorschriften auf Seite 4 beachten
+Observer les prescriptions de la page 4
+Osservare le prescrizioni a pagina 4
+
+Ausgestellt durch:
+
+Schiffsausweis
+Permis de navigation
+Licenza di navigazione
+
+Schweizerische Eidgenossenschaft
+Confédération suisse
+Confederazione svizzera
+
+Rilasciata da:
+
+747.201.1
+Navigazione interna
+
+Modello 1
+
+Licenza di navigazione per l’ammissione ordinaria di natanti
+soggetti alla vigilanza cantonale, licenza di navigazione collettiva
+e licenza di navigazione per natanti non sdoganati
+
+Marca & tipo motore
+Motore No
+Potenza
+(kW)
+Certificato d’omolog.
+Standort
+Lieu de stationnement
+Luogo di stazione
+
+Prüfungen
+Expertises
+Perizie
+
+1. Inverkehrsetzung
+1re mise en circulation
+1a entrata in circolazione
+
+Marque & type
+moteur
+N o du moteur
+Puissance
+(kW)
+Approbation de type
+
+Motormarke & Typ
+Motor Nr.
+Leistung
+(kW)
+Abgas-Typengenehm.
+
+(t)
+Segelfläche
+2
+Surface vélique (m )
+Superficie velica
+
+(cm)
+
+Typenschein
+Carte type
+Certificato tipo
+
+Breite
+Largeur
+Larghezza
+Ladung
+Charge
+Carico
+
+(cm)
+
+3
+
+Personenzahl
+Nombre de personnes
+Numero di posti
+
+Länge
+Longueur
+Lunghezza
+
+Material
+Matière
+Materiale
+
+Decisioni dell‘autorità
+
+Décisions de l‘autorité
+
+Annotazioni cantonali
+
+Annotations cantonales
+
+Verfügungen der Behörde
+
+Marke und Typ
+Marque et type
+Marca e tipo
+
+Kantonale Vermerke
+
+Heimatstaat
+Pays d’origine
+Paese d‘origine
+
+Art des Schiffes
+Genre du bateau
+Genere del natante
+
+Stamm-Nummer
+N o matricule
+N o di matricola
+
+Bes. Verwendung
+Usage spécial
+Uso speciale
+
+Kennzeichen
+Signes distinctifs
+Contrassegni
+
+Schalen-Nummer
+o
+N de la coque (HIN)
+N o dello scafo
+
+Hafter – Détenteur – Detentore
+
+Haftpflichtversicherung
+Assurance resp. civile
+Assicurazione resp. civile
+
+Geburtsdatum
+Date de naissance
+Data di nascita
+
+Cognome, nomi
+Domicilio
+
+Nom, prénoms
+Domicile
+
+Name, Vorname
+Wohnsitz
+
+2
+
+Ordinanza
+
+747.201.1
+
+111
+
+747.201.1
+
+Navigazione interna
+
+Licenze di navigazione per natanti di imprese
+di navigazione con concessione federale
+Schweizerische Eidgenossenschaft
+Confédération suisse
+Confederazione svizzera
+für das
+pour le
+per il
+
+Modello 3
+
+Schiffsausweis
+Permis de navigation
+Licenza di navigazione
+Eigentum
+Propriété de
+Proprietà di
+
+Das Schiff darf zum gewerbsmässigen Transport von
+Le bateau peut être utilisé pour le transport professionnel
+Il battello può essere adibito al trasporto professionale
+auf dem
+sur le lac
+sul lago
+
+Zone
+zone
+zona
+
+verwendet werden
+
+Die Tragfähigkeit des Schiffes beträgt
+La capacité de charge du bateau est de
+La portata del battello è di
+
+Personen beziehungsweise
+personnes ou de
+persone o di
+
+Tonnen
+tonnes
+tonnellate
+
+Schiffskategorie
+Catégorie du bateau
+Categoria di battello
+
+Rettungsmittelbestand
+Nombre d’engins de sauvetage
+Numero di attrezzi di salvataggio
+
+Länge über Alles
+Longueur hors tout
+Lunghezza fuori tutto
+Seitenhöhe
+Creux
+Altezza laterale
+
+m
+
+Breite über Alles
+Largeur hors tout
+Larghezza fuori tutto
+
+m
+
+Freibord
+Franc-bord
+Francobordo
+
+Baujahr
+Date de construction
+Anno di costruzione
+
+Deckfläche
+Surface des ponts
+Area dei ponti
+
+Antriebsart
+Mode de propulsion
+Modo di propulsione
+
+Leistung/Drehzahl
+Puissance/Nombre de tours
+Potenza/Giri
+
+Abgas-Typenprüf-Nummer
+Numéro d’homologation concernant les gaz d’échappement
+Numero d’omologazione relativo ai gas di scarico
+Besatzung
+
+E
+
+quipage
+
+Der Schiffsführer muss einen
+Führerausweis besitzen der Kategorie
+Le conducteur du bateau doit être titulaire d’un permis de conduire de la
+catégorie
+Il conducente del battello dev’essere in
+possesso di un permesso di condurre
+della categoria
+
+Kursfahrt
+Course régulière
+Servizio regolare
+
+Allfällige Verfügungen der Behörde
+Décisions éventuelles de l’autorité
+Eventuali decisioni dell’autorità
+
+m
+
+Breite auf Spant
+Largeur hors membrures
+Larghezza fuori ossatura
+
+m
+
+m
+
+Sicherheitsabstand
+Distance de sécurité
+Distanza di sicurezza
+
+m
+
+m
+
+Anzahl Motoren
+Nombre de moteurs
+Numero di motori
+
+2
+
+kW
+
+min-1
+
+M
+E
+
+quipaggio
+Sonderfahrt
+Course spéciale
+Corsa speciale
+
+zulässige Fahrgastzahl
+Nombre de passagers admis
+Numero di passeggeri autorizzati
+
+Die Ausrüstung muss den Vorschriften der Verordnung über Bau und Betrieb von Schiffen und Anlagen öffentlicher
+Schifffahrtsunternehmen und den auf sie gestützten Ausführungsbestimmungen entsprechen.
+L’équipement doit être conforme aux prescriptions de l’ordonnance sur la construction et l’exploitation des bateaux et installations des
+entreprises publiques de navigation, ainsi qu’aux dispositions d’exécution y relatives.
+L’attrezzatura deve essere conforme all’ordinanza concernente la costruzione e l’esercizio dei battelli e delle installazioni delle imprese pubbliche di navigazione nonché alle relative disposizioni esecutive.
+Bern, den
+Berne, le
+Berna,
+
+Bundesamt für Verkehr
+Office fédéral des transports
+Ufficio federale dei trasporti
+Der Chef
+Le chef
+Il capo
+
+112
+
+______________________________________
 
 747.201.1
 
@@ -6017,7 +6874,7 @@ all’estero252
 I moduli contenuti in questo all., pubblicati nella RU 1979 337, 1992 219, non sono più
 riprodotti nella RS.
 
-105
+113
 
 747.201.1
 
@@ -6030,7 +6887,7 @@ Documenti d’assicurazione253
 
 253
 
-106
+114
 
 I moduli contenuti in questo all., pubblicati nella RU 1979 337, non sono più riprodotti
 nella RS.
@@ -6078,7 +6935,7 @@ federale di metrologia. Prima di ogni misurazione, vanno verificati con un calib
 Aggiornato dal n. II dell’O dell’11 set. 1991 (RU 1992 219) e dell’8 apr. 1998, in vigore
 dal 15 mag. 1998 (RU 1998 1476)..
 
-107
+115
 
 747.201.1
 
@@ -6112,13 +6969,13 @@ Per tener conto dell’imprecisione degli apparecchi, i risultati ottenuti duran
 Qualora il risultato superasse il livello massimo ammissibile è eseguita un’altra serie
 di misurazioni, con due passaggi nelle due direzioni. In tal caso è determinante il secondo dei risultati più elevati ottenuti.
 
-108
+116
 
 Ordinanza
 
 747.201.1
 
-109
+117
 
 747.201.1
 
@@ -6165,7 +7022,7 @@ natanti di lunghezza di più di 4 a 6,5 m
 
 255
 
-110
+118
 
 – idroscivolanti a motore entrobordo
 
@@ -6245,7 +7102,7 @@ di quella superiore. In mancanza di tali marche, l’altezza è misurata dal tan
 Aggiornato dal n. II cpv. 1 dell’O del 9 mar. 2001, in vigore dal 1° mag. 2001 (RU 2001
 1089).
 
-111
+119
 
 747.201.1
 
@@ -6260,7 +7117,7 @@ caso.
 5. Arrontondamenti delle vele
 Gli arrotondamenti prodotti dalle ralinghe non vengono presi in considerazione.
 
-112
+120
 
 Ordinanza
 
@@ -6275,7 +7132,7 @@ Marca di immersione
 
 Aggiornato dal n. II dell’O dell’11 set. 1991, in vigore dal 1° gen. 1992 (RU 1992 219).
 
-113
+121
 
 747.201.1
 
@@ -6327,7 +7184,7 @@ p indica il coefficiente ottenuto in funzione del rapporto x/L, dove x è la
 distanza tra l’estremità del battello ed il punto dove l’insellamento è
 uguale a 0,25 s.
 
-114
+122
 
 747.201.1
 
@@ -6446,7 +7303,7 @@ in zona 3
 40
 20
 
-115
+123
 
 747.201.1
 
@@ -6460,7 +7317,7 @@ Il calcolo del bordo libero sarà effettuato secondo il modello seguente:258
 
 258
 
-116
+124
 
 I moduli contenuti in questo n., pubblicati nella RU 1979 337, non sono più riprodotti
 nella RS.
@@ -6508,7 +7365,7 @@ Aggiornato dal n. II dell’O dell’11 set. 1991 (RU 1992 219), dell’8 apr. 1
 260 Un estintore supplementare con lo stesso contenuto o una coperta antincendio devono essere disponibili se vi è un impianto di riscaldamento o un’attrezzatura da cucina.
 261 Un estintore supplementare con lo stesso contenuto o una coperta antincendio devono essere disponibili se vi è un impianto di riscaldamento o un’attrezzatura da cucina.
 
-117
+125
 
 747.201.1
 
@@ -6557,7 +7414,7 @@ ridotta; il giubbotto deve essere provvisto di chiusura facilmente operabile;
 Un estintore supplementare con lo stesso contenuto o una coperta antincendio devono essere disponibili se vi è un impianto di riscaldamento o un’attrezzatura da cucina.
 263 Un estintore supplementare con lo stesso contenuto o una coperta antincendio devono essere disponibili se vi è un impianto di riscaldamento o un’attrezzatura da cucina.
 
-118
+126
 
 Ordinanza
 
@@ -6623,7 +7480,7 @@ deve scegliere per tutti i passeggeri dell’imbarcazione l’attrezzatura idone
 La carta nautica può essere chiesta al Touring Club Svizzero, Rad+Freizeit, casella postale 176, 1217 Meyrin 1 o consultata presso l’Ufficio federale dei trasporti, 3003 Berna.
 265 RS 747.201.7
 
-119
+127
 
 747.201.1
 
@@ -6634,7 +7491,7 @@ Allegato 16
 
 ...
 
-120
+128
 
 Ordinanza
 
@@ -6659,7 +7516,7 @@ Fluhmattstrasse 1
 Casella postale
 6002 Lucerna
 
-121
+129
 
 747.201.1
 
@@ -6721,7 +7578,7 @@ di diametro maggiore delle camere d’aria.
 
 268
 
-122
+130
 
 Introdotto dal n. II dell’O dell’11 set. 1991 (RU 1992 219). Aggiornato dal n. II dell’O
 dell’8 apr. 1998 (RU 1998 1476) e dal n. II cpv. 1 dell’O del 9 mar. 2001, in vigore dal
@@ -6764,7 +7621,7 @@ più vicino al timone dev’essere almeno di 50 cm.
 
 Le imbarcazioni a vela devono offrire uno spazio sufficiente per un azionamento sicuro delle vele e del timone.
 
-123
+131
 
 747.201.1
 
@@ -6848,7 +7705,7 @@ calme, manovre di ancoraggio
 269
 270
 
-124
+132
 
 Introdotto dal n. II dell’O dell’11 set. 1991, in vigore dal 1° gen. 1992 (RU 1992 219).
 Questa materia può essere oggetto dell’esame pratico.
@@ -6941,7 +7798,7 @@ Trasporti e contabilità
 Orario
 Trasporti speciali
 
-125
+133
 
 747.201.1
 
@@ -7010,7 +7867,7 @@ Soccorso a natanti in difficoltà
 248
 249
 
-126
+134
 
 Ordinanza
 
@@ -7100,7 +7957,7 @@ eliche, anche con un solo motore)
 – approdo perpendicolare da prua
 – accosto da poppa
 
-127
+135
 
 747.201.1
 
@@ -7180,7 +8037,7 @@ Basi elementari della condotta dei natanti271
 
 271
 
-128
+136
 
 Questa materia può essere oggetto dell’esame pratico.
 
@@ -7235,7 +8092,7 @@ Issare e ammainare le vele, a una boa e in corso di rotta
 Manovra con virate con vento di prua e di poppa
 Accosto a una boa o a un pontile e partenza
 
-129
+137
 
 747.201.1
 
@@ -7299,7 +8156,7 @@ Introdotto dal n. II cpv. 2 dell’O del 9 mar. 2001, in vigore dal 1° mag. 200
 273 GU L 164 del 30.6.1994, p. 15; corretto in: GU L 127 del 10.6.1995, p. 27 e L 41 del
 15.2.2000, p. 20.
 
-130
+138
 
 747.201.1
 
@@ -7336,7 +8193,7 @@ previsti in questa fase di costruzione.
 Introdotto dal n. II cpv. 2 dell’O del 9 mar. 2001, in vigore dal 1° mag. 2001 (RU 2001
 1089).
 
-131
+139
 
 747.201.1
 
@@ -7382,7 +8239,7 @@ Introdotto dal n. II cpv. 2 dell’O del 9 mar. 2001, in vigore dal 1° mag. 200
 276 GU L 164 del 30.6.1994, p. 15; corretto in: GU L 127 del 10.6.1995, p. 27 e L 41 del
 15.2.2000, p. 20.
 
-132
+140
 
 Ordinanza
 
@@ -7416,7 +8273,7 @@ Introdotto dal n. II cpv. 2 dell’O del 9 mar. 2001, in vigore dal 1° mag. 200
 278 GU L 164 del 30.6.1994, p. 15; corretto in: GU L 127 del 10.6.1995, p. 27 e L 41 del
 15.2.2000, p. 20.
 
-133
+141
 
 747.201.1
 
@@ -7478,7 +8335,7 @@ le varianti non influiscano sul livello di sicurezza e su altri requisiti in mat
 281 GU L 164 del 30.6.1994, p. 15; corretto in: GU L 127 del 10.6.1995, p. 27 e L 41 del
 15.2.2000, p.20.
 
-134
+142
 
 Ordinanza
 
@@ -7523,7 +8380,7 @@ per almeno dieci anni dalla data di fabbricazione dell’ultimo esemplare. Nel
 caso in cui né il costruttore né il suo rappresentante siano stabiliti in Svizzera, l’obbligo di tenere a disposizione la documentazione tecnica incombe
 alla persona responsabile della messa in circolazione del prodotto sul mercato svizzero.
 
-135
+143
 
 747.201.1
 
@@ -7560,7 +8417,7 @@ Introdotto dal n. II cpv. 2 dell’O del 9 mar. 2001, in vigore dal 1° mag. 200
 283 GU L 164 del 30.6.1994, p. 15; corretto in: GU L 127 del 10.6.1995, p. 27 e L 41 del
 15.2.2000, p. 20.
 
-136
+144
 
 Ordinanza
 
@@ -7619,7 +8476,7 @@ Introdotto dal n. II cpv. 2 dell’O del 9 mar. 2001, in vigore dal 1° mag. 200
 285 GU L 164 del 30.6.1994, p. 15; corretto in: GU L 127 del 10.6.1995, p. 27 e L 41 del
 15.2.2000, p. 20.
 
-137
+145
 
 747.201.1
 
@@ -7671,7 +8528,7 @@ qualifiche del personale, ecc.
 L’organismo notificato svolge periodicamente verifiche ispettive per assicurarsi che il costruttore mantenga e applichi il sistema qualità e fornisce al
 costruttore un rapporto sulle verifiche ispettive effettuate.
 
-138
+146
 
 Ordinanza
 
@@ -7698,7 +8555,7 @@ n. 4.4).
 Ogni organismo notificato comunica agli altri organismi notificati le informazioni pertinenti riguardanti le approvazioni dei sistemi qualità rilasciate o
 ritirate.
 
-139
+147
 
 747.201.1
 
@@ -7761,7 +8618,7 @@ Introdotto dal n. II cpv. 2 dell’O del 9 mar. 2001, in vigore dal 1° mag. 200
 287 GU L 164 del 30.6.1994, p. 15; corretto in: GU L 127 del 10.6.1995, p. 27 e L 41 del
 15.2.2000, p. 20.
 
-140
+148
 
 Ordinanza
 
@@ -7806,7 +8663,7 @@ il numero di identificazione di quest’ultimo nel corso della fabbricazione.
 
 Il costruttore, o il suo rappresentante, deve essere in grado di esibire, a richiesta, gli attestati di conformità dell’organismo notificato.
 
-141
+149
 
 747.201.1
 
@@ -7846,7 +8703,7 @@ Introdotto dal n. II cpv. 2 dell’O del 9 mar. 2001, in vigore dal 1° mag. 200
 289 GU L 164 del 30.6.1994, p. 15; corretto in: GU L 127 del 10.6.1995, p. 27 e L 41 del
 15.2.2000, p. 20.
 
-142
+150
 
 747.201.1
 
@@ -7907,7 +8764,7 @@ Introdotto dal n. II cpv. 2 dell’O del 9 mar. 2001, in vigore dal 1° mag. 200
 291 GU L 164 del 30.6.1994, p. 15; corretto in: GU L 127 del 10.6.1995, p. 27 e L 41 del
 15.2.2000, p. 20.
 
-143
+151
 
 747.201.1
 
@@ -7962,7 +8819,7 @@ di qualità, ad esempio risultati di analisi, calcoli, prove, ecc.;
 – la documentazione prevista dalla sezione «Fabbricazione» del sistema garanzia di qualità, quali i rapporti ispettivi e i dati sulle prove, le tarature,
 le qualifiche del personale, ecc.
 
-144
+152
 
 Ordinanza
 
@@ -7996,7 +8853,7 @@ e 4.4).
 Ogni organismo notificato comunica agli altri organismi notificati le opportune informazioni riguardanti le approvazioni di sistemi qualità rilasciate o
 ritirate.
 
-145
+153
 
 747.201.1
 
@@ -8046,7 +8903,7 @@ Introdotto dal n. II cpv. 2 dell’O del 9 mar. 2001, in vigore dal 1° mag. 200
 293 GU L 164 del 30.6.1994, p. 15; corretto in: GU L 127 del 10.6.1995, p. 27 e L 41 del
 15.2.2000, p. 20.
 
-146
+154
 
 Ordinanza
 
@@ -8086,7 +8943,7 @@ Introdotto dal n. II cpv. 2 dell’O del 9 mar. 2001, in vigore dal 1° mag. 200
 295 GU L 164 del 30.6.1994, p. 15; corretto in: GU L 127 del 10.6.1995, p. 27 e L 41 del
 15.2.2000, p. 20.
 
-147
+155
 
 747.201.1
 
@@ -8130,7 +8987,7 @@ Introdotto dal n. II cpv. 2 dell’O del 9 mar. 2001, in vigore dal 1° mag. 200
 297 GU L 164 del 30.6.1994, p. 15; corretto in: GU L 127 del 10.6.1995, p. 27 e L 41 del
 15.2.2000, p. 20.
 
-148
+156
 
 Ordinanza
 
@@ -8217,10 +9074,10 @@ deve tuttavia contenere almeno i dati di cui al capoverso 1.
 Introdotto dal n. II cpv. 2 dell’O del 9 mar. 2001, in vigore dal 1° mag. 2001 (RU 2001
 1089).
 
-149
+157
 
 747.201.1
 
-150
+158
 
 Navigazione interna
