@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/517"
 title: "Ordinanza dell'Istituto svizzero per gli agenti terapeutici del 9 novembre 2001 concernente i requisiti per l'omologazione di medicamenti (Ordinanza per l'omologazione di medicamenti, OOMed)"
 short: "OOMed"
 lang: "it"
-version: "2002-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/517/20020701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-517-20020701-it-pdf-a.pdf"
+version: "2002-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/517/20021101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-517-20021101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza
 dell’Istituto svizzero per gli agenti terapeutici
 concernente i requisiti per l’omologazione di medicamenti
 (Ordinanza per l’omologazione di medicamenti, OOMed)
-del 9 novembre 2001 (Stato 6 agosto 2002)
+del 9 novembre 2001 (Stato 26 novembre 2002)
 
 L’Istituto svizzero per gli agenti terapeutici (Istituto),
 visti gli articoli 11 capoverso 3, 17 capoverso 2, 60 e 82 capoverso 2 della legge del
@@ -219,14 +219,15 @@ c.
 
 il controllo delle materie prime;
 
-d.
-
-il controllo dei prodotti intermedi;
 3
 
 812.212.22
 
 Sostanze terapeutiche
+
+d.
+
+il controllo dei prodotti intermedi;
 
 e.
 
@@ -539,7 +540,13 @@ estera.
 
 nologici per uso umano smerciato in Svizzera.
 
-Sezione 6: Disposizioni transitorie e finali4
+Sezione 5a:4 Modifiche secondo gli art. 10–12 OM
+Art. 22a
+La definizione delle modifiche soggette ad autorizzazione secondo l’articolo 10
+capoverso 3 dell’ordinanza del 17 ottobre 20015 sui medicamenti (OM), delle modifiche soggette all’obbligo di notificazione secondo l’articolo 11 capoverso 3, nonché i cambiamenti principali che richiedono una nuova omologazione si trova negli
+allegati 7–9.
+
+Sezione 6: Disposizioni transitorie e finali6
 Art. 23
 
 Ispezioni
@@ -548,20 +555,7 @@ Ispezioni
 
 ritiene necessario.
 2 L’esecuzione di ispezioni all’estero e le competenze degli ispettori sono rette dagli
-articoli 42 capoversi 2 e 3 e 43 dell’ordinanza del 17 ottobre 20015 sull’autorizzazione dei medicamenti.
-
-Art. 23a6
-
-Disposizione transitoria
-
-1 Durante il periodo di transizione di cui all’articolo 95 capoverso 1 della LATer,
-
-chiunque chieda la prima omologazione per un medicamento registrato dall’Ufficio
-intercantonale di controllo dei medicamenti o dall’Ufficio federale della sanità pubblica, deve presentare, prima della scadenza della registrazione, oltre ai dati e alle
-prove richiesti per una proroga secondo l’articolo 9 capoverso 2 dell’ordinanza del
-17 ottobre 20017 sui medicamenti, anche i dati e le prove richiesti dai nuovi requisiti
-introdotti dalla LATer e dalle relative disposizioni d’esecuzione.
-2 Per i medicamenti per uso umano, l’Istituto riscuote i seguenti emolumenti:
+articoli 42 capoversi 2 e 3 e 43 dell’ordinanza del 17 ottobre 20017 sull’autorizzazione dei medicamenti.
 
 4
 5
@@ -570,9 +564,31 @@ introdotti dalla LATer e dalle relative disposizioni d’esecuzione.
 
 8
 
+Introdotta dal n. I dell’O dell’Istituto svizzero per gli agenti terapeutici del 12 set. 2002,
+in vigore dal 1° nov. 2002 (RU 2002 3660).
+RS 812.212.21
+Nuovo testo giusta il n. I dell’O dell’Istituto del 3 giu. 2002 (RU 2002 2502).
+RS 812.212.1
+
+Ordinanza per l’omologazione di medicamenti
+
+Art. 23a8
+
+812.212.22
+
+Disposizione transitoria
+
+1 Durante il periodo di transizione di cui all’articolo 95 capoverso 1 della LATer,
+
+chiunque chieda la prima omologazione per un medicamento registrato dall’Ufficio
+intercantonale di controllo dei medicamenti o dall’Ufficio federale della sanità pubblica, deve presentare, prima della scadenza della registrazione, oltre ai dati e alle
+prove richiesti per una proroga secondo l’articolo 9 capoverso 2 dell’OM9, anche i
+dati e le prove richiesti dai nuovi requisiti introdotti dalla LATer e dalle relative disposizioni d’esecuzione.
+2 Per i medicamenti per uso umano, l’Istituto riscuote i seguenti emolumenti:
+
 a.
 
-500 franchi per l’esame dei dati e delle prove di cui all’articolo 9 capoverso 2 dell’ordinanza del 17 ottobre 2001 sui medicamenti;
+500 franchi per l’esame dei dati e delle prove di cui all’articolo 9 capoverso 2 dell’OM;
 
 b.
 
@@ -581,14 +597,6 @@ b.
 c.
 
 300 franchi per l’esame dell’informazione ai pazienti;
-Nuovo testo giusta il n. I dell’O dell’Istituto del 3 giu. 2002 (RU 2002 2502).
-RS 812.212.1
-Introdotto dal n. I dell'O dell’Istituto del 3 giu. 2002 (RU 2002 2502).
-RS 812.212.21
-
-Ordinanza per l’omologazione di medicamenti
-
-812.212.22
 
 d.
 
@@ -603,7 +611,7 @@ e.
 
 a.
 
-250 franchi per l’esame dei dati e delle prove di cui all’articolo 9 capoverso 2 dell’ordinanza del 17 ottobre 2001 sui medicamenti;
+250 franchi per l’esame dei dati e delle prove di cui all’articolo 9 capoverso 2 dell’OM;
 
 b.
 
@@ -623,6 +631,12 @@ Art. 24
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2002.
+
+8
+9
+
+Introdotto dal n. I dell’O dell’Istituto del 3 giu. 2002 (RU 2002 2502).
+RS 812.212.21
 
 9
 
@@ -873,18 +887,18 @@ sul foglietto illustrativo nella rubrica «Precauzioni d’uso»: «Questo medic
 ogni dose sono assunti fino a ... g (per i bambini fino a ... g) di alcol. Sussiste un rischio per la salute tra gli altri per malati di fegato, alcolisti, epilettici, cerebrolesi, donne in gravidanza, donne in allattamento nonché per
 bambini se si supera la speciale dose per bambini. L’effetto di altri medicamenti può essere rafforzato o limitato»;
 
+13
+
+812.212.22
+
+Sostanze terapeutiche
+
 c.
 
 se non c’è un foglietto illustrativo, l’avvertenza conformemente alla lettera b
 deve figurare sul contenitore;
 
-13
-
-812.212.22
-
 d.
-
-Sostanze terapeutiche
 
 laddove esiste anche un’informazione professionale sul medicamento, nella
 rubrica «Altre indicazioni» va indicata la quantità di alcol in g assunta per
@@ -2198,6 +2212,270 @@ Stato dell’informazione
 
 812.212.22
 
+Sostanze terapeutiche
+
+Allegato 710
+(art. 22a)
+
+Modifiche soggette ad autorizzazione secondo l’articolo 10 OM11
+1
+
+Definizioni
+
+1 Sono considerate collettive le domande nelle quali viene richiesta contemporaneamente la stessa modifica per diversi medicamenti.
+2 Sono considerate multiple le domande nelle quali vengono richieste contemporaneamente diverse modifiche per uno o più medicinali.
+3 Sono considerati collettivi i testi nei quali un detentore di omologazione presenta
+per diverse forme di somministrazione dello stesso principio attivo un’informazione
+comune per il personale sanitario o i pazienti.
+
+2
+
+Modifiche soggette ad autorizzazione con perizia
+scientifica
+
+1 Sono considerate soggette ad autorizzazione con perizia scientifica le modifiche
+seguenti:
+
+1.
+
+tutte le modifiche della qualità di un medicamento, sempre che non si tratti
+di una modifica soggetta all’obbligo di notificazione conformemente all’allegato 8;
+
+2.
+
+modifiche dell’informazione professionale sul medicamento oppure dell’informazione destinata ai pazienti con presentazione di documentazione;.
+
+3.
+
+modifiche, rilevanti per la sicurezza, dell’informazione professionale sul
+medicamento oppure dell’informazione destinata ai pazienti;
+
+4.
+
+la modifica o il completamento di un’indicazione;
+
+5.
+
+la modifica o il completamento di una posologia raccomandata;
+
+6.
+
+la modifica o il completamento di un tipo di animale target;
+
+7.
+
+la modifica del termine di vendita.
+
+2 Domande collettive sono ammesse per modifiche secondo le cifre 1, 2 e 3; per le
+
+ultime due, tuttavia, solo quando si tratta di testi collettivi.
+
+10
+11
+
 34
 
+Introdotto dal n. II dell’O dell’Istituto svizzero per gli agenti terapeutici del 12 set. 2002,
+in vigore dal 1° nov. 2002 (RU 2002 3660).
+RS 812.212.21
+
+Ordinanza per l’omologazione di medicamenti
+
+3
+
+812.212.22
+
+Modifiche soggette ad autorizzazione senza perizia
+scientifica
+
+1 Sono considerate soggette ad autorizzazione con perizia scientifica le modifiche
+seguenti:
+
+1.
+
+modifiche dell’informazione professionale sul medicamento oppure dell’informazione destinata ai pazienti senza presentazione di documentazione,
+sempre che non si tratti di una modifica soggetta all’obbligo di notificazione
+conformemente all’allegato 8;
+
+2.
+
+adattamento dell’informazione professionale sul medicamento oppure dell’informazione destinata ai pazienti di un medicamento generico a quella del
+preparato originale, sempre che non si tratti di una modifica soggetta all’obbligo di notificazione conformemente all’allegato 8;
+
+3.
+
+la modifica del nome del preparato;
+
+4.
+
+rinuncia a una misura di confezione, sempre che non si tratti di una modifica
+soggetta all’obbligo di notificazione conformemente all’allegato 8;
+
+5.
+
+segnalazione di una nuova misura di confezione, sempre che non debba essere presentata nessuna documentazione sulla qualità;
+
+6.
+
+modifica di una misura di confezione, sempre che non debba essere presentata nessuna documentazione sulla qualità;
+
+7.
+
+invece di distribuzione in Svizzera: nuova omologazione di un medicamento
+solamente per la messa in circolazione all’estero;
+
+8.
+
+oltre all’omologazione di un medicamento per la messa in circolazione
+all’estero, anche omologazione per la distribuzione in Svizzera;
+
+9.
+
+trasmissione dell’omologazione, cambiamento del nome o del domicilio di
+chi detiene l’omologazione.
+
+2 Sono ammesse domande collettive; per le due prime cifre, tuttavia, solamente
+
+quando si tratta di testi collettivi.
+
+35
+
+812.212.22
+
 Sostanze terapeutiche
+
+Allegato 812
+(art. 22a)
+
+Modifiche soggette all’obbligo di notificazione secondo
+l’articolo 11 OM13
+Sono considerate modifiche soggette all’obbligo di notificazione le modifiche seguenti:
+1.
+
+modifica del testo fisso per l’indicazione di conservabilità sull’elemento
+della confezione («EXP» invece di «utilizzabile sino a», oppure «utilizzabile
+sino a» invece di «EXP»);
+
+2.
+
+nuovo design per esempio per tutte le confezioni di altri preparati (Corporate
+Identity) di un detentore dell’omologazione, dopo che la prima confezione è
+stata inoltrata come domanda soggetta ad autorizzazione ed è stata autorizzata;
+
+3.
+
+rinuncia a una misura di una confezione, nel caso che così non venga a mancare tutta una sequenza;
+
+4.
+
+inserimento di nuovi effetti collaterali, interazioni, controindicazioni, indicazioni di messa in guardia/misure cautelative per medicamenti generici, dopo che la modifica per il preparato originale è stata sottoposta a perizia ed
+autorizzata;
+
+5.
+
+adattamento al preparato originale dell’informazione su un medicamento
+introdotto secondo l’articolo 14 capoverso 2 LATer;
+
+6.
+
+adattamento al preparato di base dell’informazione su un medicamento in
+co-martketing;
+
+7.
+
+eliminazione oppure inserimento dell’indicazione del fornitore sull’elemento
+della confezione;
+
+8.
+
+altro fabbricante o fabbricante supplementare di un principio attivo, nel caso
+che ci sia un Ph. Eur. Certificate of Suitability per il principio attivo del
+nuovo fabbricante. Sono esclusi i vaccini, i sieri, gli allergeni, i prodotti del
+sangue e il plasma sanguigno nonché i prodotti fabbricati biotecnologicamente;
+
+9.
+
+cambiamento del nome di un produttore di materiale;
+
+10. altro fabbricante o fabbricante supplementare per un prodotto intermedio per
+la produzione di un principio attivo. Sono esclusi i vaccini, i sieri, gli allergeni, i prodotti del sangue e il plasma sanguigno nonché i prodotti fabbricati
+biotecnologicamente;
+
+12
+13
+
+36
+
+Introdotto dal n. II dell’O dell’Istituto svizzero per gli agenti terapeutici del 12 set. 2002,
+in vigore dal 1° nov. 2002 (RU 2002 3660).
+RS 812.212.21
+
+Ordinanza per l’omologazione di medicamenti
+
+812.212.22
+
+11. limitazione delle specificazioni o inserimento di un esame supplementare
+nelle specificazioni di un materiale iniziale oppure di un prodotto intermedio
+per la preparazione di un principio attivo;
+12. modifica delle dimensioni della partita di un principio attivo. Sono esclusi i
+vaccini, i sieri, gli allergeni, i prodotti del sangue e il plasma sanguigno nonché i prodotti fabbricati biotecnologicamente;
+13. limitazione delle specificazioni o inserimento di un esame supplementare
+nelle specificazioni di un principio attivo;
+14. limitazione delle specificazioni o inserimento di un esame supplementare
+nelle specificazioni nel controllo del processo del medicamento;
+15. modifica delle dimensioni della partita del medicamento. Sono esclusi i vaccini, i sieri, gli allergeni, i prodotti del sangue e il plasma sanguigno nonché
+i prodotti fabbricati biotecnologicamente;
+16. limitazione delle specificazioni o inserimento di un esame supplementare
+nelle specificazioni del medicamento;
+17. modifiche minime nella fabbricazione di eccipienti che non corrispondono a
+una farmacopea e che sono stati descritti nella documentazione originale;
+18. limitazione delle specificazioni o inserimento di un esame supplementare
+nelle specificazioni di un eccipiente del medicamento;
+19. modifiche minime della procedura d’esame di eccipienti che non corrispondono a una farmacopea;
+20. modifica della procedura d’esame per l’imballaggio primario;
+21. modifica della procedura d’esame per dispositivi per la somministrazione del
+medicamento;
+22. modifica della forma del contenitore primario;
+23. modifica della dicitura o di altri marchi di compresse o capsule.
+
+37
+
+812.212.22
+
+Sostanze terapeutiche
+
+Allegato 914
+(art. 22a)
+
+Modifiche importanti secondo l’articolo 12 OM15
+Sono considerate importanti e richiedono l’esecuzione di una nuova procedura di
+omologazione le modifiche seguenti:
+
+14
+15
+
+38
+
+1.
+
+la modifica del principio attivo;
+
+2.
+
+la modifica della forma galenica;
+
+3.
+
+la modifica di un organismo geneticamente modificato in un medicamento;
+
+4.
+
+la modifica o il completamento della posologia (= grado della posologia);
+
+5.
+
+la modifica o il completamento di un modo d’applicazione.
+
+Introdotto dal n. II dell’O dell’Istituto svizzero per gli agenti terapeutici del 12 set. 2002,
+in vigore dal 1° nov. 2002 (RU 2002 3660).
+RS 812.212.21

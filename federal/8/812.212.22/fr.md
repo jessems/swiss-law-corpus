@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/517"
 title: "Ordonnance de l'Institut suisse des produits thérapeutiques du 9 novembre 2001 sur les exigences relatives à l'autorisation de mise sur le marché des médicaments (Ordonnance sur les exigences relatives aux médicaments, OEMéd)"
 short: "OEMéd"
 lang: "fr"
-version: "2002-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/517/20020701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-517-20020701-fr-pdf-a.pdf"
+version: "2002-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/517/20021101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-517-20021101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ de l’Institut suisse des produits thérapeutiques
 sur les exigences relatives à l’autorisation de mise
 sur le marché des médicaments
 (Ordonnance sur les exigences relatives aux médicaments, OEMéd)
-du 9 novembre 2001 (Etat le 6 août 2002)
+du 9 novembre 2001 (Etat le 26 novembre 2002)
 
 L’Institut suisse des produits thérapeutiques (institut),
 vu les art. 11, al. 3, 17, al. 2, 60 et 82, al. 2, de la loi du 15 décembre 2000
@@ -572,22 +572,43 @@ lots libérés par l’institut.
 3 Par ailleurs, il doit annoncer chaque année à l’institut la quantité de médicaments
 immunologiques à usage humain distribués par ses soins en Suisse.
 
+Section 5a4 Modifications au sens des art. 10 à 12 OMéd
+Art. 22a
+Les modifications soumises à approbation au sens de l’art. 10, al. 3, de l’ordonnance
+du 17 octobre 2001 sur les médicaments (Oméd)5, les modifications soumises à
+l’obligation d’annoncer au sens de l’art. 11, al. 3, Oméd, ainsi que les modifications
+essentielles nécessitant une nouvelle procédure d’autorisation, sont précisées aux
+annexes 7 à 9.
+
+4
+5
+
+8
+
+Introduite par le ch. I de l’O de l’institut du 12 sept. 2002, en vigueur depuis le
+1er nov. 2002 (RO 2002 3660).
+RS 812.212.21
+
+Exigences relatives aux médicaments
+
 Section 6
 
-Disposition transitoire et dispositions finales4
+Disposition transitoire et dispositions finales6
 
 Art. 23
 
 Inspections
+
+812.212.22
 
 1 L’institut peut en tout temps effectuer des inspections axées sur le produit, s’il le
 
 juge nécessaire.
 2 Les inspections à l’étranger et les attributions des inspecteurs sont définies aux
 art. 42, al. 2 et 3, et 43 de l’ordonnance du 17 octobre 2001 sur les autorisations
-dans le domaine des médicaments5.
+dans le domaine des médicaments7.
 
-Art. 23a6
+Art. 23a8
 
 Disposition transitoire
 
@@ -595,28 +616,13 @@ Disposition transitoire
 
 autorisation initiale pour un médicament enregistré auprès de l’Office intercantonal
 de contrôle des médicaments ou auprès de l’Office fédéral de la santé publique, doit,
-avant l’échéance de l’enregistrement, avancer les preuves que son médicament ré4
-5
-6
-
-8
-
-Nouvelle teneur selon le ch. I de l’O de l’institut du 3 juin 2002 (RO 2002 2502).
-RS 812.212.1
-Introduit par le ch. I de l’O de l’institut du 3 juin 2002 (RO 2002 2502).
-
-Exigences relatives aux médicaments
-
-812.212.22
-
-pond non seulement aux conditions de prolongation au sens de l’art. 9, al. 2, de
-l’ordonnance du 17 octobre 2001 sur les médicaments7, mais aussi aux nouvelles
-conditions instaurées par la LPTh et les ordonnances d’application afférentes.
+avant l’échéance de l’enregistrement, avancer les preuves que son médicament répond non seulement aux conditions de prolongation au sens de l’art. 9, al. 2, de
+l’Oméd9, mais aussi aux nouvelles conditions instaurées par la LPTh et les ordonnances d’application afférentes.
 2 L’institut perçoit les émoluments suivants pour les médicaments à usage humain:
 
 a.
 
-500 francs pour l’examen des documents requis par l’art. 9, al. 2, de l’ordonnance du 17 octobre 2001 sur les médicaments;
+500 francs pour l’examen des documents requis par l’art. 9, al. 2, de l’Oméd;
 
 b.
 
@@ -639,7 +645,7 @@ originales.
 
 a.
 
-250 francs pour l’examen des documents requis par l’art. 9, al. 2, de l’ordonnance du 17 octobre 2001 sur les médicaments;
+250 francs pour l’examen des documents requis par l’art. 9, al. 2, de l’Oméd;
 
 b.
 
@@ -660,8 +666,14 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2002
 
+6
 7
+8
+9
 
+Nouvelle teneur selon le ch. I de l’O de l’institut du 3 juin 2002 (RO 2002 2502).
+RS 812.212.1
+Introduit par le ch. I de l’O de l’institut du 3 juin 2002 (RO 2002 2502).
 RS 812.212.21
 
 9
@@ -1322,7 +1334,7 @@ Dans la mesure où l’institut ne publie pas lui-même l’information professi
 incombe au requérant d’en assurer la publication et de le confirmer à l’institut avec
 mention du lieu et de la date.
 
-2
+3
 
 Exigences
 
@@ -2206,3 +2218,284 @@ Titulaire de l’autorisation (mention du fabricant facultative)
 Mise à jour de l’information
 
 34
+
+Exigences relatives aux médicaments
+
+812.212.22
+
+Annexe 710
+(art. 22a)
+
+Modifications soumises à approbation selon l’art. 10 OMéd11
+1
+
+Définitions
+
+1 Par demande groupée, on entend une demande portant sur une seule modification
+concernant plusieurs médicaments simultanément.
+2 Par demande multiple, on entend une demande portant sur différentes modifica-
+
+tions concernant un ou plusieurs médicaments simultanément.
+3 Par textes communs, on entend les textes d’information professionnelle et
+d’information aux patients qui sont établis par le titulaire d’une autorisation et qui
+sont communs à plusieurs formes galéniques du même principe actif.
+
+2
+
+Modifications soumises à approbation avec
+expertise scientifique
+
+1 Sont réputées modifications soumises à approbation avec expertise scientifique:
+
+1.
+
+toute modification portant sur la qualité d’un médicament, pour autant qu’il
+ne s’agisse pas d’une modification soumise à l’obligation d’annoncer selon
+l’annexe 8;
+
+2.
+
+toute modification de l’information professionnelle ou de l’information destinée aux patients étayée par une documentation;
+
+3.
+
+toute modification de l’information professionnelle ou de l’information destinée aux patients ayant trait à la sécurité du médicament;
+
+4.
+
+toute modification d’une indication ou adjonction de données;
+
+5.
+
+toute modification d’une posologie ou adjonction de données;
+
+6.
+
+tout changement relatif aux espèces animales à traiter ou adjonction de données;
+
+7.
+
+toute modification du délai d’attente.
+
+2 Il est admis de déposer une demande groupée pour les modifications visées aux
+
+points 1, 2 et 3; toutefois, les demandes collectives pour les modifications visées aux
+points 2 et 3 ne sont admises que si elles portent sur des textes communs.
+
+10
+11
+
+Introduite par le ch. II de l’O de l’institut du 12 sept. 2002, en vigueur depuis le
+1er nov. 2002 (RO 2002 3660).
+RS 812.212.21
+
+35
+
+812.212.22
+
+3
+
+Substances thérapeutiques
+
+Modifications soumises à approbation sans
+expertise scientifique
+
+1 Sont réputées modifications soumises à approbation sans expertise scientifique:
+
+1.
+
+toute modification de l’information professionnelle ou de l’information aux
+patients non étayée par une documentation, pour autant qu’il ne s’agisse pas
+d’une modification soumise à l’obligation d’annoncer selon l’annexe 8;
+
+2.
+
+toute adaptation de l’information professionnelle ou de l’information aux
+patients accompagnant un générique à celle accompagnant la préparation
+originale, pour autant qu’il ne s’agisse pas d’une modification soumise à
+l’obligation d’annoncer selon l’annexe 8;
+
+3.
+
+toute modification de la désignation de la préparation;
+
+4.
+
+toute suppression d’une taille d’emballage, pour autant qu’il ne s’agisse pas
+d’une modification soumise à l’obligation d’annoncer selon l’annexe 8;
+
+5.
+
+toute annonce d’une nouvelle taille d’emballage sans documentation sur la
+qualité;
+
+6.
+
+toute modification d’une taille d’emballage sans documentation sur la qualité;
+
+7.
+
+toute conversion d’une autorisation de mise sur le marché d’un médicament
+en Suisse en autorisation de mise sur le marché exclusivement à l’étranger;
+
+8.
+
+toute extension d’une autorisation de mise sur le marché d’un médicament
+exclusivement à l’étranger à la mise sur le marché en Suisse;
+
+9.
+
+tout transfert de l’autorisation et tout changement de raison sociale ou de
+domicile du titulaire de l’autorisation.
+
+2 Les demandes groupées sont admises; dans le cas des modifications visées aux
+
+points 1 et 2, les demandes collectives ne sont admises que si elles portent sur des
+textes communs.
+
+36
+
+Exigences relatives aux médicaments
+
+812.212.22
+
+Annexe 812
+(art. 22a)
+
+Modifications soumises à l’obligation d’annoncer
+selon l’art. 11 OMéd13
+Sont réputées modifications soumises à l’obligation d’annoncer les modifications
+suivantes:
+1.
+
+modification du texte obligatoire de la durée de conservation figurant sur les
+éléments d’emballage («EXP» au lieu de «à utiliser jusqu’à» ou vice-versa);
+
+2.
+
+nouveau graphisme, par ex. pour tous les emballages des autres préparations
+du même titulaire d’autorisation (Corporate Identity), après que le premier
+emballage a été approuvé sur la base d’une demande correspondante;
+
+3.
+
+suppression d’une taille d’emballage sous condition qu’il y ait pas élimination d’une séquence entière;
+
+4.
+
+prise en compte de nouveaux effets indésirables, interactions, contre-indications, mises en garde ou mesures de précaution pour un générique après que
+la modification a été expertisée et approuvée pour la préparation originale;
+
+5.
+
+adaptation de l’information accompagnant un médicament importé au sens
+de l’art. 14, al. 2, LPTh, à l’information accompagnant la préparation originale;
+
+6.
+
+adaptation de l’information accompagnant un médicament en co-marketing à
+l’information accompagnant la préparation de base;
+
+7.
+
+suppression ou inscription du nom du répartiteur sur les éléments
+d’emballage;
+
+8.
+
+fabricant nouveau ou supplémentaire d’un principe actif si ce fabricant peut
+présenter un certificat de conformité de la Pharmacopée européenne; sont
+exclus les vaccins, sérums, allergènes, produits sanguins, produits à base de
+plasma et produits biotechnologiques;
+
+9.
+
+changement de raison sociale du fabricant d’un principe actif;
+
+10. fabricant nouveau ou supplémentaire d’un produit intermédiaire nécessaire à
+la fabrication d’un principe actif; sont exclus les vaccins, sérums, allergènes,
+produits sanguins, produits à base de plasma et produits biotechnologiques;
+11. restriction des spécifications ou introduction d’une nouvelle analyse dans les
+spécifications d’une matière première ou d’un produit intermédiaire nécessaire à la fabrication d’un principe actif;
+
+12
+13
+
+Introduite par le ch. II de l’O de l’institut du 12 sept. 2002, en vigueur depuis le
+1er nov. 2002 (RO 2002 3660).
+RS 812.212.21
+
+37
+
+812.212.22
+
+Substances thérapeutiques
+
+12. modification de la taille des lots d’un principe actif; sont exclus les vaccins,
+sérums, allergènes, produits sanguins, produits à base de plasma et produits
+biotechnologiques;
+13. restriction des spécifications ou introduction d’une nouvelle analyse dans les
+spécifications d’un principe actif;
+14. restriction des spécifications ou introduction d’une nouvelle analyse dans les
+spécifications relatives au contrôle en cours de fabrication du médicament;
+15. modification de la taille des lots du médicament; sont exclus les vaccins, sérums, allergènes, produits sanguins, produits à base de plasma et produits
+biotechnologiques;
+16. restriction des spécifications ou introduction d’une nouvelle analyse dans les
+spécifications du médicament;
+17. modification mineure intervenue dans la fabrication d’excipients qui ne correspondent à aucune pharmacopée et qui ont été décrits dans la documentation originale;
+18. restriction des spécifications ou introduction d’une nouvelle analyse dans les
+spécifications d’un excipient du médicament;
+19. modification mineure des procédures d’analyse d’excipients qui ne correspondent à aucune pharmacopée;
+20. modification de la procédure d’analyse de l’emballage primaire;
+21. modification de la procédure d’analyse de dispositifs d’administration de
+médicaments;
+22. modification de la forme du récipient primaire;
+23. modification de l’impression ou d’autres marquages de comprimés ou de
+capsules.
+
+38
+
+Exigences relatives aux médicaments
+
+812.212.22
+
+Annexe 914
+(art. 22a)
+
+Modifications essentielles selon l’art. 12 OMéd15
+Sont réputées modifications essentielles nécessitant une nouvelle procédure d’autorisation du médicament:
+
+14
+15
+
+1.
+
+tout changement de principe actif;
+
+2.
+
+tout changement de forme galénique;
+
+3.
+
+toute modification d’un organisme génétiquement modifié dans un médicament;
+
+4.
+
+toute modification des dosages ou adjonction de données;
+
+5.
+
+toute modification du mode d’administration ou adjonction de données.
+
+Introduite par le ch. II de l’O de l’institut du 12 sept. 2002, en vigueur depuis le
+1er nov. 2002 (RO 2002 3660).
+RS 812.212.21
+
+39
+
+812.212.22
+
+40
+
+Substances thérapeutiques

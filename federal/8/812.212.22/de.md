@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/517"
 title: "Verordnung des Schweizerischen Heilmittelinstituts vom 9. November 2001 über die Anforderungen an die Zulassung von Arzneimitteln (Arzneimittel-Zulassungsverordnung, AMZV)"
 short: "AMZV"
 lang: "de"
-version: "2002-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/517/20020701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-517-20020701-de-pdf-a.pdf"
+version: "2002-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/517/20021101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-517-20021101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ von Arzneimitteln
 812.212.22
 
 (Arzneimittel-Zulassungsverordnung, AMZV)
-vom 9. November 2001 (Stand am 6. August 2002)
+vom 9. November 2001 (Stand am 26. November 2002)
 
 Das Schweizerische Heilmittelinstitut (Institut),
 gestützt auf die Artikel 11 Absatz 3, 17 Absatz 2, 60 und 82 Absatz 2 des Heilmittelgesetzes vom 15. Dezember 20001 (HMG)
@@ -562,7 +562,25 @@ freigegebenen Charge melden.
 
 immunologischen Arzneimitteln für die Verwendung am Menschen melden.
 
-6. Abschnitt: Übergangs- und Schlussbestimmungen4
+5a. Abschnitt:4 Änderungen nach den Artikeln 10–12 VAM
+Art. 22a
+Die Umschreibung der genehmigungspflichtigen Änderungen nach Artikel 10
+Absatz 3 Arzneimittelverordnung vom 17. Oktober 20015 (VAM), der meldepflichtigen Änderungen nach Artikel 11 Absatz 3 VAM sowie der wesentlichen Änderungen, die eine Neuzulassung erfordern, erfolgt in den Anhängen 7–9.
+
+4
+5
+
+8
+
+Eingefügt durch Ziff. I der V des Instituts vom 12. Sept. 2002, in Kraft seit 1. Nov. 2002
+(AS 2002 3660).
+SR 812.212.21
+
+Arzneimittel-Zulassungsverordnung
+
+812.212.22
+
+6. Abschnitt: Übergangs- und Schlussbestimmungen6
 Art. 23
 
 Inspektionen
@@ -573,31 +591,17 @@ dies für erforderlich erachtet.
 2 Die Durchführung von Inspektionen im Ausland und die Befugnisse der Inspekto-
 
 rinnen und Inspektoren richten sich nach den Artikeln 42 Absätze 2 und 3 und 43
-der Arzneimittel-Bewilligungsverordnung vom 17. Oktober 20015.
-Art. 23a6
+der Arzneimittel-Bewilligungsverordnung vom 17. Oktober 20017.
+Art. 23a8
 
 Übergangsbestimmung
 
 1 Wer während der Übergangsfrist nach Artikel 95 Absatz 1 des HMG für ein Arz-
 
 neimittel, das bei der Interkantonalen Kontrollstelle für Heilmittel oder dem Bundesamt für Gesundheit registriert wurde, um die erstmalige Zulassung durch das Institut ersucht, muss vor Ablauf der Registrierung zusätzlich zu den Angaben und
-4
-5
-6
-
-8
-
-Fassung gemäss Ziff. I der V des Instituts vom 3. Juni 2002 (AS 2002 2502).
-SR 812.212.1
-Eingefügt durch Ziff. I der V des Instituts vom 3. Juni 2002 (AS 2002 2502).
-
-Arzneimittel-Zulassungsverordnung
-
-812.212.22
-
-Belegen für eine Verlängerung nach Artikel 9 Absatz 2 der Arzneimittelverordnung
-vom 17. Oktober 20017 für diejenigen Anforderungen Angaben und Belege einreichen, welche durch das HMG und die darauf gestützten Ausführungsbestimmungen
-neu eingeführt wurden.
+Belegen für eine Verlängerung nach Artikel 9 Absatz 2 der VAM9 für diejenigen
+Anforderungen Angaben und Belege einreichen, welche durch das HMG und die
+darauf gestützten Ausführungsbestimmungen neu eingeführt wurden.
 2 Das Institut erhebt bei Humanarzneimitteln folgende Gebühren:
 
 3
@@ -605,7 +609,7 @@ neu eingeführt wurden.
 a.
 
 500 Franken für die Prüfung der Angaben und Belege nach Artikel 9 Absatz
-2 der Arzneimittelverordnung vom 17. Oktober 2001;
+2 der VAM;
 
 b.
 
@@ -627,7 +631,7 @@ Das Institut erhebt bei Tierarzneimitteln folgende Gebühren:
 a.
 
 250 Franken für die Prüfung der Angaben und Belege nach Artikel 9 Absatz
-2 der Arzneimittelverordnung vom 17. Oktober 2001;
+2 der VAM;
 
 b.
 
@@ -647,8 +651,14 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2002 in Kraft.
 
+6
 7
+8
+9
 
+Fassung gemäss Ziff. I der V des Instituts vom 3. Juni 2002 (AS 2002 2502).
+SR 812.212.1
+Eingefügt durch Ziff. I der V des Instituts vom 3. Juni 2002 (AS 2002 2502).
 SR 812.212.21
 
 9
@@ -2217,6 +2227,267 @@ Stand der Information
 
 812.212.22
 
+Heilmittel
+
+Anhang 710
+(Art. 22a)
+
+Genehmigungspflichtige Änderungen nach Artikel 10 VAM11
+1
+
+Begriffe
+
+1 Als Sammelgesuche gelten Gesuche, bei denen die gleiche Änderung bei mehreren
+
+Arzneimitteln gleichzeitig beantragt wird.
+2 Als Mehrfachgesuche gelten Gesuche, bei denen unterschiedliche Änderungen bei
+
+einem oder mehreren Arzneimitteln gleichzeitig beantragt werden.
+3 Als Sammeltexte gelten Texte, bei denen eine Zulassungsinhaberin für mehrere
+
+Darreichungsformen des gleichen Wirkstoffes eine gemeinsame Arzneimittelfachoder Patienteninformation vorlegt.
+
+2
+
+Genehmigungspflichtige Änderungen mit
+wissenschaftlicher Begutachtung
+
+1 Als
+
+genehmigungspflichtige Änderungen mit wissenschaftlicher Begutachtung
+gelten:
+1.
+
+alle Änderungen zur Qualität eines Arzneimittels, sofern es sich nicht um
+eine meldepflichtige Änderung nach Anhang 8 handelt,
+
+2.
+
+Änderungen der Arzneimittelfach- oder Patienteninformation mit Vorlage
+von Dokumentation,
+
+3.
+
+sicherheitsrelevante Änderungen der Arzneimittelfach- oder Patienteninformation,
+
+4.
+
+die Änderung oder Ergänzung einer Indikation,
+
+5.
+
+die Änderung oder Ergänzung einer Dosierungsempfehlung,
+
+6.
+
+die Änderung oder Ergänzung einer Zieltierart,
+
+7.
+
+die Änderung einer Absetzfrist.
+
+2 Sammelgesuche sind zulässig für Änderungen nach den Ziffern 1, 2 und 3, für die
+
+beiden letzteren jedoch nur, wenn es sich um Sammeltexte handelt.
+
+10
+11
+
 34
 
+Eingefügt durch Ziff. II der V des Instituts vom 12. Sept. 2002, in Kraft seit 1. Nov. 2002
+(AS 2002 3660).
+SR 812.212.21
+
+Arzneimittel-Zulassungsverordnung
+
+3
+
+812.212.22
+
+Genehmigungspflichtige Änderungen ohne
+wissenschaftliche Begutachtung
+
+1 Als genehmigungspflichtige Änderungen ohne wissenschaftliche Begutachtung
+gelten:
+
+1.
+
+Änderungen der Arzneimittelfach- oder Patienteninformation ohne Vorlage
+von Dokumentation, sofern es sich nicht um eine meldepflichtige Änderung
+nach Anhang 8 handelt,
+
+2.
+
+Anpassung der Arzneimittelfach- oder Patienteninformation eines Generikums an diejenige des Originalpräparates, sofern es sich nicht um eine meldepflichtige Änderung nach Anhang 8 handelt,
+
+3.
+
+die Änderung der Präparatebezeichnung,
+
+4.
+
+Verzicht auf eine Packungsgrösse, sofern es sich nicht um eine meldepflichtige Änderung nach Anhang 8 handelt,
+
+5.
+
+Anmeldung einer neuen Packungsgrösse, sofern keine Unterlagen zur Qualität eingereicht werden,
+
+6.
+
+Änderung einer Packungsgrösse, sofern keine Unterlagen zur Qualität eingereicht werden,
+
+7.
+
+statt Vertrieb in der Schweiz: Zulassung eines Arzneimittels neu nur für das
+Inverkehrbringen im Ausland,
+
+8.
+
+zusätzlich zur Zulassung eines Arzneimittels für das Inverkehrbringen im
+Ausland. Neu zusätzlich auch für den Vertrieb in der Schweiz,
+
+9.
+
+Übertragung der Zulassung, Änderung des Namens oder Domizils der Zulassungsinhaberin.
+
+2 Sammelgesuche sind zulässig, für die ersten beiden Ziffern, jedoch nur, wenn es
+
+sich um Sammeltexte handelt.
+
+35
+
+812.212.22
+
 Heilmittel
+
+Anhang 812
+(Art. 22a)
+
+Meldepflichtige Änderungen nach Artikel 11 VAM13
+Als meldepflichtige Änderungen gelten:
+1.
+
+Änderung des Fixtextes für den Haltbarkeitshinweis auf den Packungselementen («EXP» statt «verwendbar bis», oder «verwendbar bis» statt «EXP»),
+
+2.
+
+neues Design z.B. für alle Packungen weiterer Präparate (Corporate Identity)
+einer Zulassungsinhaberin, nachdem die 1. Packung als genehmigungspflichtiges Gesuch eingereicht und genehmigt wurde,
+
+3.
+
+Verzicht auf eine Packungsgrösse, falls damit nicht eine ganze Sequenz entfällt,
+
+4.
+
+Aufnahme neuer unerwünschter Wirkungen, Interaktionen, Kontraindikationen, Warnhinweise/Vorsichtsmassnahmen bei Generika, nachdem die
+Änderung beim Originalpräparat begutachtet und genehmigt wurde,
+
+5.
+
+Anpassung der Arzneimittelinformation eines nach Artikel 14 Absatz 2
+HMG eingeführten Arzneimittels an das Originalpräparat,
+
+6.
+
+Anpassung der Arzneimittelinformation eines Co-Marketing-Arzneimittels
+an sein Basispräparat,
+
+7.
+
+Streichung oder Aufnahme der Bezeichnung der Auslieferfirma auf den
+Packungselementen,
+
+8.
+
+anderer oder zusätzlicher Hersteller eines Wirkstoffs, falls ein Ph. Eur. Certificate of Suitability für den Wirkstoff des neuen Herstellers vorliegt. Davon
+ausgenommen sind Impfstoffe, Seren, Allergene, Produkte aus Blut und
+Blutplasma sowie biotechnologisch hergestellte Produkte,
+
+9.
+
+Änderung des Namens eines Wirkstoffherstellers,
+
+10. anderer oder zusätzlicher Hersteller für ein Zwischenprodukt zur Herstellung
+eines Wirkstoffs. Davon ausgenommen sind Impfstoffe, Seren, Allergene,
+Produkte aus Blut und Blutplasma sowie biotechnologisch hergestellte Produkte,
+11. Einengung der Spezifikationen oder Aufnahme einer zusätzlichen Prüfung in
+die Spezifikationen eines Ausgangsmaterials oder eines Zwischenprodukts
+zur Herstellung eines Wirkstoffs,
+12. Änderung der Chargengrösse eines Wirkstoffs. Davon ausgenommen sind
+Impfstoffe, Seren, Allergene, Produkte aus Blut und Blutplasma sowie biotechnologisch hergestellte Produkte,
+
+12
+13
+
+36
+
+Eingefügt durch Ziff. II der V des Instituts vom 12. Sept. 2002, in Kraft seit 1. Nov. 2002
+(AS 2002 3660).
+SR 812.212.21
+
+Arzneimittel-Zulassungsverordnung
+
+812.212.22
+
+13. Einengung der Spezifikationen oder Aufnahme einer zusätzlichen Prüfung in
+die Spezifikationen eines Wirkstoffs,
+14. Einengung der Spezifikationen oder Aufnahme einer zusätzlichen Prüfung in
+die Spezifikationen bei der Inprozesskontrolle des Arzneimittels,
+15. Änderung der Chargengrösse des Arzneimittels. Davon ausgenommen sind
+Impfstoffe, Seren, Allergene, Produkte aus Blut und Blutplasma sowie biotechnologisch hergestellte Produkte,
+16. Einengung der Spezifikationen oder Aufnahme einer zusätzlichen Prüfung in
+die Spezifikationen des Arzneimittels,
+17. geringfügige Änderung in der Herstellung von Hilfsstoffen, die nicht einem
+Arzneibuch entsprechen und die in den Originalunterlagen beschrieben wurden,
+18. Einengung der Spezifikationen oder Aufnahme einer zusätzlichen Prüfung in
+die Spezifikationen eines Hilfsstoffs des Arzneimittels,
+19. geringfügige Änderung des Prüfverfahrens von Hilfsstoffen, die nicht einem
+Arzneibuch entsprechen,
+20. Änderung des Prüfverfahrens für die Primärverpackung,
+21. Änderung des Prüfverfahrens für Vorrichtungen zur Verabreichung des Arzneimittels,
+22. Änderung der Form des Primärbehälters,
+23. Änderung des Aufdrucks oder anderer Markierungen von Tabletten oder
+Kapseln.
+
+37
+
+812.212.22
+
+Heilmittel
+
+Anhang 914
+(Art. 22a)
+
+Wesentliche Änderungen nach Artikel 12 VAM15
+Als wesentliche Änderungen, welche die Durchführung eines neuen Zulassungsverfahrens des Arzneimittels erfordern, gelten:
+
+14
+15
+
+38
+
+1.
+
+die Änderung des Wirkstoffes,
+
+2.
+
+die Änderung der galenischen Form,
+
+3.
+
+die Änderung an einem gentechnisch veränderten Organismus in einem Arzneimittel,
+
+4.
+
+die Änderung oder Ergänzung von Dosierungen (= Dosierungsstärken),
+
+5.
+
+die Änderung oder Ergänzung eines Applikationsweges.
+
+Eingefügt durch Ziff. II der V des Instituts vom 12. Sept. 2002, in Kraft seit 1. Nov. 2002
+(AS 2002 3660).
+SR 812.212.21
