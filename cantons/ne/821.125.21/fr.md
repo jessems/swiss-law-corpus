@@ -1,0 +1,97 @@
+---
+jurisdiction: "NE"
+number: "821.125.21"
+title: "Arrêté approuvant l'accord provisoire 1998 passé entre la Fédération suisse des physiothérapeutes, section de Neuchâtel et la Fédération neuchâteloise des assureurs-maladie"
+lang: "fr"
+version: "1998-01-01"
+source: "https://www.lexfind.ch/tolv/59701/fr"
+lexfind: "https://www.lexfind.ch/fe/de/tol/11300"
+format: "pdf"
+---
+
+821.125.21
+8
+avril
+1998
+
+Arrêté
+approuvant l'accord provisoire 1998 passé entre
+la Fédération suisse des physiothérapeutes,
+section de Neuchâtel et la Fédération neuchâteloise
+des assureurs-maladie
+
+Le Conseil d'Etat de la République et Canton de Neuchâtel,
+vu les articles 43 et 46 de la loi sur l'assurance-maladie (LAMal), du 18 mars
+19941);
+vu l'article 56, alinéa 1, de la loi sur l'assurance-accidents (LAA), du 20 mars
+19812);
+vu l'article 27, alinéa 1, de la loi sur l'assurance-invalidité (LAI), du 19 juin
+19593);
+vu l'article 26, alinéa 1, de la loi sur l'assurance militaire (LAM), du 19 juin
+19924);
+vu la convention tarifaire suisse, du 1er septembre 1997, conclue entre la
+Fédération suisse des physiothérapeutes (FSP) et le Concordat des
+assureurs-maladie suisse (CAMS), la Commission des tarifs médicaux LAA
+(CTM), l'Office fédéral des assurances sociales (OFAS) et l'Office fédéral de
+l'assurance militaire (OFAM), en matière de rémunération des prestations
+fournies aux assurés par les physiothérapeutes;
+vu l'accord provisoire 1998 complémentaire à ladite convention, passé entre la
+Fédération suisse des physiothérapeutes, section de Neuchâtel (FNP) et la
+Fédération neuchâteloise des assureurs-maladie (FNAM), en matière de
+facturation transitoire de la valeur tarifaire du point, valable dès le 1er janvier
+1998;
+attendu que l'accord provisoire 1998 est applicable dans le canton de
+Neuchâtel et doit être approuvé par l'autorité cantonale conformément,
+notamment, à l'article 46, alinéa 4, LAMal;
+considérant que la Fédération suisse des physiothérapeutes, section de
+Neuchâtel (FNP) et la Fédération neuchâteloise des assureurs-maladie
+(FNAM) sollicitent l'approbation de leur accord provisoire 1998 dans l'intervalle
+de la ratification par le Conseil fédéral de la convention tarifaire suisse;
+sur la proposition de la conseillère d'Etat, cheffe du Département de la justice,
+de la santé et de la sécurité,
+arrête:
+
+Article premier L'accord provisoire 1998, complémentaire à la convention
+tarifaire suisse, du 1er septembre 1997, passé entre la Fédération suisse des
+FO 1998 No 28
+1)
+RS 832.10
+2)
+RS 832.20
+3)
+RS 831.20
+4)
+RS 833.1
+
+1
+
+821.125.21
+physiothérapeutes, section de Neuchâtel (FNP) et la Fédération neuchâteloise
+des assureurs-maladie (FNAM), en matière de facturation transitoire de la
+valeur tarifaire du point, valable dès le 1er janvier 1998, est approuvé.
+Art. 2 Le présent arrêté abroge et remplace l'arrêté du 9 juin 19815)
+approuvant la convention du 13 février 1981 conclue entre la Fédération suisse
+des physiothérapeutes, section intercantonale Vaud-Valais-Neuchâtel, sous
+section neuchâteloise et la Fédération cantonale neuchâteloise des sociétés
+de secours mutuels, ainsi que les arrêtés des 3 décembre 19906) et 22 juin
+19927), approuvant les avenants No 8 et 9 à la convention précitée.
+Art. 3
+
+1
+
+Le présent arrêté entre en vigueur au 1er janvier 1998.
+
+2
+
+Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
+neuchâteloise.
+
+5)
+6)
+7)
+
+2
+
+RLN VII 1170
+RLN XV 275
+RSN XVI 437
