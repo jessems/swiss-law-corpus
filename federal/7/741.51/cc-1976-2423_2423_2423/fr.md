@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1976/2423_2423_2423"
 title: "Ordonnance du 27 octobre 1976 réglant l'admission des personnes et des véhicules à la circulation routière (Ordonnance réglant l'admission à la circulation routière, OAC)"
 short: "OAC"
 lang: "fr"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2423_2423_2423/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2423_2423_2423-20050101-fr-pdf-a.pdf"
+version: "2005-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2423_2423_2423/20050201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2423_2423_2423-20050201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ et des véhicules à la circulation routière
 741.51
 
 (Ordonnance réglant l’admission à la circulation routière,1 OAC)
-du 27 octobre 1976 (Etat le 27 juillet 2004)
+du 27 octobre 1976 (Etat le 21 décembre 2004)
 
 Le Conseil fédéral suisse,
 vu les art. 12 à 15, 22, al. 1, 25, 55, al. 7, let. b, 57 et 103 à 106 de la loi fédérale du
@@ -544,7 +544,15 @@ minimal requis et ne peuvent obtenir le permis de conduire qu’à 18 ans révol
 révolus peuvent effectuer des transports internationaux de marchandises lorsqu’ils
 ont obtenu le certificat fédéral de capacité au terme de l’apprentissage de conducteur
 de camions ou suivi avec succès la formation minimale décrite à l’annexe 10, ch. 1.
+3bis La formation minimale décrite à l’annexe 10, ch. 1, doit être suivie auprès d’un
+organisateur de cours reconnu par l’autorité d’admission. La durée de la formation
+dépend de la réalisation des objectifs. L’enseignement pratique de la conduite en vue
+d’atteindre les objectifs minimaux doit être dispensé par un moniteur de conduite de
+la catégorie II.23
 4 L’autorité cantonale peut:
+
+22
+23
 
 a.
 
@@ -561,6 +569,17 @@ délivrer un permis de conduire de la catégorie spéciale M à des personnes
 n’ayant pas atteint l’âge minimum, lorsque l’utilisation d’un autre moyen de
 transport ne saurait être exigé.
 
+Nouvelle teneur selon le ch. I de l’O du 26 sept. 2003, en vigueur depuis le 1er nov. 2003
+(RO 2003 3719).
+Introduit par le ch. I de l’O du 27 oct. 2004, en vigueur depuis le 1er fév. 2005
+(RO 2004 5057).
+
+7
+
+741.51
+
+Circulation routière
+
 5 Les titulaires du permis de conduire des catégories spéciales G ou M peuvent,
 
 avant d’avoir atteint l’âge de 16 ans, conduire des véhicules automobiles ne nécessitant pas de permis (art. 5, al. 2).
@@ -571,17 +590,6 @@ Exigences médicales minimales
 1 Tout candidat au permis d’élève conducteur, au permis de conduire ou à une auto-
 
 risation de transporter des personnes à titre professionnel doit satisfaire aux exigences médicales de l’annexe 1.
-22
-
-Nouvelle teneur selon le ch. I de l’O du 26 sept. 2003, en vigueur depuis le 1er nov. 2003
-(RO 2003 3719).
-
-7
-
-741.51
-
-Circulation routière
-
 2 Toute personne utilisant un véhicule automobile pour lesquels le permis de con-
 
 duire n’est pas nécessaire doit présenter une acuité visuelle corrigée ou non de 0,2
@@ -597,21 +605,47 @@ Pratique de la conduite
 1 Tout candidat au permis de conduire de la catégorie D doit justifier de la conduite
 
 régulière de voitures automobiles de la catégorie C ou de trolleybus pendant une
-année.23
+année.24
 2 L’obligation d’avoir conduit des voitures automobiles selon les exigences de l’al. 1
 
 ne concerne pas les candidats qui ont suivi avec succès la formation minimale
-décrite à l’annexe 10, ch. 2, et qui ont conduit:24
-a.25 une voiture automobile de la catégorie C ou un trolleybus pendant trois mois
+décrite à l’annexe 10, ch. 2, et qui ont conduit:25
+a.26 une voiture automobile de la catégorie C ou un trolleybus pendant trois mois
 au moins, ou
 b.
 
 des voitures automobiles de la catégorie B régulièrement pendant deux ans
 au moins.
 
+2bis La formation minimale décrite à l’annexe 10, ch. 2, doit être suivie auprès d’un
+organisateur de cours reconnu par l’autorité d’admission. La durée de la formation
+dépend de la réalisation des objectifs. L’enseignement pratique de la conduite en vue
+d’atteindre les objectifs minimaux doit être dispensé par un moniteur de conduite de
+la catégorie II qui est titulaire d’un permis de conduire de la catégorie D.27
+
+24
+25
+26
+27
+
+8
+
+Nouvelle teneur selon le ch. I de l’O du 26 sept. 2003, en vigueur depuis le 1er nov. 2003
+(RO 2003 3719).
+Nouvelle teneur selon le ch. I de l’O du 26 sept. 2003, en vigueur depuis le 1er nov. 2003
+(RO 2003 3719).
+Nouvelle teneur selon le ch. I de l’O du 26 sept. 2003, en vigueur depuis le 1er nov. 2003
+(RO 2003 3719).
+Introduit par le ch. I de l’O du 27 oct. 2004, en vigueur depuis le 1er fév. 2005
+(RO 2004 5057).
+
+Admission des personnes et des véhicules
+
+741.51
+
 3 Les candidats au permis de conduire de la sous-catégorie D1 doivent avoir conduit:
 
-a.26 une voiture automobile de la catégorie C ou un trolleybus pendant trois mois
+a.28 une voiture automobile de la catégorie C ou un trolleybus pendant trois mois
 au moins, ou
 b.
 
@@ -631,28 +665,8 @@ Les courses d’apprentissage ne sont pas considérées comme pratique de la con
 pendant un an au moins, et jusqu’à l’octroi du permis d’élève conducteur ou, si un
 tel permis n’est pas nécessaire, jusqu’à l’admission à l’examen pratique de conduite,
 le candidat ne doit avoir commis, avec un véhicule automobile, aucune infraction
-23
-24
-25
-26
-
-8
-
-Nouvelle teneur selon le ch. I de l’O du 26 sept. 2003, en vigueur depuis le 1er nov. 2003
-(RO 2003 3719).
-Nouvelle teneur selon le ch. I de l’O du 26 sept. 2003, en vigueur depuis le 1er nov. 2003
-(RO 2003 3719).
-Nouvelle teneur selon le ch. I de l’O du 26 sept. 2003, en vigueur depuis le 1er nov. 2003
-(RO 2003 3719).
-Nouvelle teneur selon le ch. I de l’O du 26 sept. 2003, en vigueur depuis le 1er nov. 2003
-(RO 2003 3719).
-
-Admission des personnes et des véhicules
-
-741.51
-
 aux dispositions du droit de la circulation routière entraînant ou ayant entraîné un
-retrait du permis de conduire.27
+retrait du permis de conduire.29
 Art. 9
 
 Contrôle de la vue
@@ -661,9 +675,13 @@ Contrôle de la vue
 
 duire ou d’autorisation de transporter des personnes à titre professionnel, le candidat
 doit avoir effectué un examen sommaire des facultés visuelles auprès d’un médecin
-ou d’un opticien reconnu par l’autorité cantonale.28 Ce contrôle se fait selon
+ou d’un opticien reconnu par l’autorité cantonale.30 Ce contrôle se fait selon
 l’annexe 4. Son résultat sera présenté en même temps que la demande de permis.
 2 Le contrôle portera sur les fonctions suivantes:
+
+28
+29
+30
 
 a.
 
@@ -676,10 +694,23 @@ spéciales F, G ou M:
 b.
 
 pour les candidats à un permis d’élève conducteur ou à un permis de conduire des catégories C et D, des sous-catégories C1 ou D1 ou à une autorisation d’effectuer des transports professionnels de personnes, ainsi que pour
+
+Nouvelle teneur selon le ch. I de l’O du 26 sept. 2003, en vigueur depuis le 1er nov. 2003
+(RO 2003 3719).
+Nouvelle teneur selon le ch. I de l’O du 26 sept. 2003, en vigueur depuis le 1er nov. 2003
+(RO 2003 3719).
+Nouvelle teneur selon le ch. I de l’O du 26 sept. 2003, en vigueur depuis le 1er nov. 2003
+(RO 2003 3719).
+
+9
+
+741.51
+
+Circulation routière
+
 les candidats à un permis de moniteur de conduite des catégories I, II et IV,
 on examinera en outre la vision stéréoscopique et la motilité pupillaire.
-
-3 Le contrôle de la vue ne doit pas dater de plus de 24 mois.29
+3 Le contrôle de la vue ne doit pas dater de plus de 24 mois.31
 
 Art. 10
 
@@ -698,25 +729,8 @@ de plus de six ans.
 
 a.
 
-27
-28
-29
-
 les instructions concernant les mesures de sécurité à prendre sur les lieux
 d’un accident et sur la façon d’alerter les services de sauvetage;
-
-Nouvelle teneur selon le ch. I de l’O du 26 sept. 2003, en vigueur depuis le 1er nov. 2003
-(RO 2003 3719).
-Nouvelle teneur selon le ch. I de l’O du 26 sept. 2003, en vigueur depuis le 1er nov. 2003
-(RO 2003 3719).
-Nouvelle teneur selon le ch. I de l’O du 26 sept. 2003, en vigueur depuis le 1er nov. 2003
-(RO 2003 3719).
-
-9
-
-741.51
-
-Circulation routière
 
 b.
 
@@ -733,6 +747,10 @@ d’arrêter les hémorragies graves et les rudiments des massages cardiaques.
 
 que les exigences imposées aux instructeurs doivent être approuvés par l’OFROU.
 5 Ne sont pas tenus de suivre un cours de premiers secours aux blessés:
+
+31
+
+10
 
 a.
 
@@ -756,6 +774,11 @@ les personnes non mentionnées aux let. a à e pouvant fournir la preuve
 qu’elles ont reçu la formation en matière de premiers secours dans un institut
 reconnu par l’OFROU.
 
+Nouvelle teneur selon le ch. I de l’O du 26 sept. 2003, en vigueur depuis le 1er nov. 2003
+(RO 2003 3719).
+
+Admission des personnes et des véhicules
+
 122
 
 Demande de permis d’élève conducteur
@@ -765,15 +788,17 @@ Art. 11
 
 Dépôt de la demande
 
+741.51
+
 1 Toute personne désirant obtenir un permis d’élève conducteur, un permis de con-
 
 duire ou une autorisation de transporter des personnes à titre professionnel doit
-adresser à l’autorité compétente ou à l’un des services désignés par elle:30
+adresser à l’autorité compétente ou à l’un des services désignés par elle:32
 a.
 
 une formule de demande selon l’annexe 4, remplie complètement et conformément à la vérité;
 
-b.31 deux photos passeport en couleurs de format 35×45 mm;
+b.33 deux photos passeport en couleurs de format 35×45 mm;
 c.
 
 un certificat attestant la participation complète à un cours de premiers
@@ -784,21 +809,6 @@ secours au sens de l’art. 10.
 lus ou l’apprenti mécanicien en motocycles doit joindre à sa demande une attestation
 de l’Office cantonal de la formation professionnelle, selon laquelle un contrat
 d’apprentissage valable a été conclu.
-
-30
-31
-
-10
-
-Nouvelle teneur selon le ch. I de l’O du 26 sept. 2003, en vigueur depuis le 1er nov. 2003
-(RO 2003 3719).
-Nouvelle teneur selon le ch. I de l’O du 26 sept. 2003, en vigueur depuis le 1er nov. 2003
-(RO 2003 3719).
-
-Admission des personnes et des véhicules
-
-741.51
-
 3 Lors du dépôt de la première demande, le requérant doit se présenter personnelle-
 
 ment et produire une pièce d’identité valable avec photo. La personne habilitée à
@@ -836,6 +846,21 @@ les candidats handicapés physiquement.
 
 dans le certificat médical figurant à l’annexe 2. Son résultat sera communiqué à
 l’autorité cantonale au moyen de la formule selon l’annexe 3.
+
+32
+33
+
+Nouvelle teneur selon le ch. I de l’O du 26 sept. 2003, en vigueur depuis le 1er nov. 2003
+(RO 2003 3719).
+Nouvelle teneur selon le ch. I de l’O du 26 sept. 2003, en vigueur depuis le 1er nov. 2003
+(RO 2003 3719).
+
+11
+
+741.51
+
+Circulation routière
+
 3 Les épileptiques sont autorisés à conduire un véhicule automobile dans la mesure
 
 où un neurologue ou un médecin spécialisé dans le traitement de l’épilepsie délivre
@@ -876,11 +901,6 @@ f.
 
 peut se faire remettre un extrait du casier judiciaire et, en cas de doute, un
 certificat de bonnes mœurs.
-11
-
-741.51
-
-Circulation routière
 
 2 Dans les cas visés à l’al. 1, let. b et c, l’autorité cantonale met à la disposition du
 
@@ -904,6 +924,10 @@ autorisées.
 tous les cantons, si elles ont été faites par un médecin, un psychologue ou un institut
 désignés officiellement et si elles ne sont pas antérieures à une année.
 
+12
+
+Admission des personnes et des véhicules
+
 123
 
 Dispositions communes aux examens théorique et
@@ -912,6 +936,8 @@ pratique
 Art. 12
 
 Lieu de l’examen
+
+741.51
 
 1 Le canton de domicile peut autoriser un candidat à subir l’examen théorique de
 
@@ -941,14 +967,8 @@ didat dispose des connaissances décrites à l’annexe 11, ch. II.1. Le manuel 
 règles de la circulation routière, édité par l’OFROU, sert de référence à cet égard. Il
 est remis par l’autorité cantonale à toute personne présentant sa première demande
 de permis suisse d’élève conducteur ou de conduire.
-12
-
-Admission des personnes et des véhicules
-
-741.51
-
 1bis Le candidat peut passer l’examen théorique de base un mois au plus tôt avant
-d’avoir atteint l’âge minimal requis.32
+d’avoir atteint l’âge minimal requis.34
 2 Les cantons élaborent les questions d’examen de concert avec l’OFROU.
 3 Ne sont pas tenus de passer l’examen théorique de base:
 
@@ -973,7 +993,17 @@ le véhicule tracteur.
 examen théorique de base adapté aux particularités de la catégorie du véhicule.
 5 La réussite de l’examen théorique de base reste valable pendant deux ans.
 
+34
+
+Introduit par le ch. I de l’O du 26 sept. 2003, en vigueur depuis le 1er nov. 2003
+(RO 2003 3719).
+
+13
+
+741.51
 Art. 14
+
+Circulation routière
 
 Première saisie des données dans FABER
 
@@ -996,9 +1026,6 @@ lorsque les conditions de son obtention sont remplies.
 
 puissance n’excède pas 25 kW et dont le rapport entre la puissance et le poids à vide
 n’excède pas 0,16 kW/kg. La restriction n’est pas appliquée aux:
-
-32
-
 a.
 
 personnes ayant 25 ans révolus;
@@ -1013,23 +1040,36 @@ c.
 personnes qui seront formées à la conduite de motocycles dans le cadre des
 cours de l’armée ou de la police.
 
-Introduit par le ch. I de l’O du 26 sept. 2003, en vigueur depuis le 1er nov. 2003
-(RO 2003 3719).
-
-13
-
-741.51
-
-Circulation routière
-
 3 Le permis d’élève conducteur peut faire l’objet des mêmes conditions, restrictions
 
-et indications supplémentaires que le permis de conduire.33
+et indications supplémentaires que le permis de conduire.35
 4 Les titulaires sont tenus d’annoncer dans les quatorze jours à l’autorité compétente,
 
 en présentant leur permis d’élève conducteur, toute circonstance qui nécessite une
 modification ou un remplacement du permis.
+5 Le maître d’apprentissage est tenu d’annoncer sans délai à l’autorité d’admission
+ayant délivré le permis d’élève conducteur qu’une résiliation du contrat d’apprentissage avec l’apprenti mécanicien en motocycles est survenue pendant la durée de
+validité du permis d’élève conducteur de la catégorie A. L’autorité compétente
+invite le titulaire du permis à déposer son permis d’élève conducteur et lui délivre,
+pour la période de validité restante, un permis d’élève conducteur de la catégorie A
+limitée aux motocycles dont la puissance n’est pas supérieure à 25 kW et dont le
+rapport entre la puissance et le poids à vide n’excède pas 0,16 kW/kg.36
+
+35
+36
+
+14
+
+Nouvelle teneur selon le ch. I de l’O du 28 avril 2004, en vigueur depuis le 1er janv. 2005
+(RO 2004 2853).
+Introduit par le ch. I de l’O du 27 oct. 2004, en vigueur depuis le 1er fév. 2005
+(RO 2004 5057).
+
+Admission des personnes et des véhicules
+
 Art. 16
+
+741.51
 
 Validité
 
@@ -1060,7 +1100,7 @@ le titulaire a échoué trois fois de suite à l’examen de conduite et que l�
 b.
 
 l’apprentissage est interrompu avant que l’apprenti conducteur de camions
-n’ait atteint l’âge de 18 ans.34
+n’ait atteint l’âge de 18 ans.37
 
 4 Seule peut demander un deuxième permis d’élève conducteur la personne qui, sur
 
@@ -1081,35 +1121,32 @@ sans être accompagné.
 2bis Le permis d’élève conducteur de la sous-catégorie D1 donne le droit d’effectuer
 des courses d’apprentissage avec des véhicules de la sous-catégorie C1, celui de la
 sous-catégorie D1E des courses d’apprentissages avec des ensembles de véhicules
-de la sous-catégorie C1E.35
-
-33
-34
-35
-
-14
-
-Nouvelle teneur selon le ch. I de l’O du 28 avril 2004, en vigueur depuis le 1er janv. 2005
-(RO 2004 2853).
-Nouvelle teneur selon le ch. I de l’O du 28 avril 2004, en vigueur depuis le 1er janv. 2005
-(RO 2004 2853).
-Introduit par le ch. I de l’O du 26 sept. 2003, en vigueur depuis le 1er nov. 2003
-(RO 2003 3719).
-
-Admission des personnes et des véhicules
-
-741.51
-
+de la sous-catégorie C1E.38
 3 Le titulaire du permis d’élève conducteur des catégories BE, CE ou DE et des
 
 sous-catégories C1E ou D1E peut, sans être accompagné, effectuer des courses
 d’apprentissage avec des trains routiers s’il est en possession du permis de conduire
 du véhicule tracteur.
+
+37
+38
+
+Nouvelle teneur selon le ch. I de l’O du 28 avril 2004, en vigueur depuis le 1er janv. 2005
+(RO 2004 2853).
+Introduit par le ch. I de l’O du 26 sept. 2003, en vigueur depuis le 1er nov. 2003
+(RO 2003 3719).
+
+15
+
+741.51
+
+Circulation routière
+
 4 Il est interdit de transporter des personnes durant les courses d’apprentissage avec
 
 des véhicules de la catégorie D ou de la sous-catégorie D1. Font exception à cette
 règle la personne accompagnatrice au sens de l’art. 15, al. 1, LCR, le moniteur de
-conduite, l’expert de la circulation et d’autres élèves conducteurs.36
+conduite, l’expert de la circulation et d’autres élèves conducteurs.39
 5 Les autorisations et conditions suivantes doivent être mentionnées dans le permis
 
 d’élève conducteur:
@@ -1131,9 +1168,9 @@ les apprentis conducteurs de camions ne peuvent effectuer des courses
 d’apprentissage que s’ils sont accompagnés d’un moniteur de conduite ou
 d’une personne autorisée à former de tels apprentis. Cet accompagnement
 n’est nécessaire que jusqu’à 18 ans révolus pour les courses d’apprentissage
-effectuées avec un véhicules automobile de la catégorie B;
+effectuées avec un véhicule automobile de la catégorie B;
 
-d.37 le permis d’élève conducteur de la sous-catégorie C1 permet d’effectuer des
+d.40 le permis d’élève conducteur de la sous-catégorie C1 permet d’effectuer des
 courses d’apprentissage avec une voiture automobile du service du feu d’un
 poids total de plus de 7500 kg et avec un camion d’auto-école de la catégorie
 C.
@@ -1155,24 +1192,24 @@ des sous-catégories A1 ou B1 doit pouvoir prouver qu’elle a suivi un cours de
 2 La participation au cours présuppose que le candidat est en possession du permis
 
 d’élève conducteur.
+3 Sont dispensées du cours les personnes qui sont déjà titulaires d’un permis de con-
 
-36
-37
+duire de l’une des catégories ou sous-catégories mentionnées à l’al. 1.
+
+39
+40
+
+16
 
 Nouvelle teneur selon le ch. I de l’O du 26 sept. 2003, en vigueur depuis le 1er nov. 2003
 (RO 2003 3719).
 Introduite par le ch. I de l’O du 26 sept. 2003, en vigueur depuis le 1er nov. 2003
 (RO 2003 3719).
 
-15
+Admission des personnes et des véhicules
 
 741.51
 
-Circulation routière
-
-3 Sont dispensées du cours les personnes qui sont déjà titulaires d’un permis de con-
-
-duire de l’une des catégories ou sous-catégories mentionnées à l’al. 1.
 4 Le cours vise notamment à développer le sens de la circulation et les facultés à
 
 percevoir les dangers, afin d’amener l’élève conducteur à circuler de manière défensive, en faisant preuve d’égards et de sens des responsabilités. Le cours dure huit
@@ -1195,7 +1232,7 @@ connaissances de base de la dynamique de la conduite et de la technique d’obse
 de son véhicule. L’instruction de base a en outre pour but de le sensibiliser à une
 conduite défensive, responsable et économe en énergie. Les candidats au permis de
 conduire de la catégorie A n’ont pas le droit de suivre l’instruction pratique de base
-avec des véhicules de la sous-catégorie A1.38
+avec des véhicules de la sous-catégorie A1.41
 3 L’instruction pratique de base dure:
 
 a.
@@ -1229,18 +1266,19 @@ Instruction des apprentis conducteurs de camions
 séder une autorisation de former de tels apprentis. Celle-ci n’est accordée par
 l’autorité cantonale qu’aux maîtres d’apprentissage ou aux personnes travaillant
 dans l’entreprise, qui possèdent l’expérience du métier de chauffeur, qui ont conduit
-38
+des camions durant au moins trois ans sans avoir compromis la sécurité routière par
 
-16
+41
 
 Phrase introduite par le ch. I de l’O du 26 sept. 2003, en vigueur depuis le 1er nov. 2003
 (RO 2003 3719).
 
-Admission des personnes et des véhicules
+17
 
 741.51
 
-des camions durant au moins trois ans sans avoir compromis la sécurité routière par
+Circulation routière
+
 des infractions aux règles de la circulation, qui jouissent d’une bonne réputation et
 offrent la garantie qu’on peut leur confier la formation de jeunes adultes.
 2 Toute personne qui désire obtenir l’autorisation de former des apprentis conduc-
@@ -1271,7 +1309,7 @@ Art. 21
 si le candidat au permis de conduire des catégories C ou D ou des sous-catégories
 C1 ou D1 connaît les prescriptions figurant à l’annexe 11, ch. II. 2.
 2 Les cantons élaborent les questions d’examen de concert avec l’OFROU.
-3 ...39
+3 ...42
 4 La réussite de l’examen théorique complémentaire reste valable deux ans.
 
 128
@@ -1288,26 +1326,25 @@ même dans une situation difficile du trafic, de conduire selon les règles de l
 2 Les conditions d’admission et la matière de l’examen se fondent sur l’annexe 12.
 3 Ne sont pas soumis à l’examen pratique:
 
-39
-
-Abrogé par le ch. I de l’O du 26 sept. 2003, avec effet au 1er nov. 2003 (RO 2003 3719).
-
-17
-
-741.51
-
-Circulation routière
-
 a.
+
+42
+
+18
 
 les titulaires d’un permis de conduire de la catégorie B ou de la sous-catégorie B1 qui désirent obtenir un permis de conduire de la sous-catégorie A1 et
 qui ont suivi avec succès la formation pratique de base selon l’art. 19;
+Abrogé par le ch. I de l’O du 26 sept. 2003, avec effet au 1er nov. 2003 (RO 2003 3719).
+
+Admission des personnes et des véhicules
 
 b.
 
+741.51
+
 les personnes qui désirent obtenir un permis de conduire des catégories spéciales G et M. L’art. 28, al. 2, est réservé;
 
-c.40 les titulaires d’un permis de conduire de la catégorie C ou de la sous-catégorie C1 qui désirent obtenir un permis de conduire de la sous-catégorie D1.
+c.43 les titulaires d’un permis de conduire de la catégorie C ou de la sous-catégorie C1 qui désirent obtenir un permis de conduire de la sous-catégorie D1.
 4 S’il s’avère que lors de l’examen pratique le candidat connaît insuffisamment les
 
 règles de la circulation, l’autorité d’admission ordonne un nouvel examen portant
@@ -1357,20 +1394,21 @@ des cours dispensés par l’armée ou la police.
 
 3 La restriction concernant la catégorie A est levée, à la demande du titulaire du
 
-permis de conduire, au plus tôt deux ans après la délivrance du permis de cette caté40
+permis de conduire, au plus tôt deux ans après la délivrance du permis de cette catégorie si l’autorité compétente constate que, durant les deux ans précédant le dépôt de
+la demande, le candidat n’a commis aucune infraction aux dispositions du droit de la
 
-18
+43
 
 Introduite par le ch. I de l’O du 26 sept. 2003, en vigueur depuis le 1er nov. 2003
 (RO 2003 3719).
 
-Admission des personnes et des véhicules
+19
 
 741.51
 
-gorie si l’autorité compétente constate que, durant les deux ans précédant le dépôt de
-la demande, le candidat n’a commis aucune infraction aux dispositions du droit de la
-circulation routière ayant entraîné ou pouvant entraîner le retrait du permis de conduire.41
+Circulation routière
+
+circulation routière ayant entraîné ou pouvant entraîner le retrait du permis de conduire.44
 Art. 24a
 
 Inscription de droits
@@ -1385,13 +1423,13 @@ du véhicule avec lequel les transports peuvent être faits;
 b.
 
 l’autorisation de conduire des trolleybus conformément à l’art. 17, al. 3, de
-l’ordonnance du 6 juillet 1951 sur les trolleybus42;
+l’ordonnance du 6 juillet 1951 sur les trolleybus45;
 
 c.
 
 le droit d’utiliser le signe distinctif «Médecin/Urgence», accordé aux médecins désignés pour les services d’urgence sur proposition de la Société cantonale des médecins;
 
-d.43 l’autorisation, pour les titulaires de la sous-catégorie C1, de conduire des
+d.46 l’autorisation, pour les titulaires de la sous-catégorie C1, de conduire des
 voitures automobiles du service du feu d’un poids total de plus de 7500 kg,
 quel que soit le nombre de places, à condition d’avoir passé l’examen de
 conduite avec une voiture automobile du service du feu d’un poids effectif
@@ -1421,9 +1459,13 @@ l’autorité.
 2 En cas de perte d’un permis, un nouveau permis d’élève conducteur ou un nouveau
 
 permis de conduire ne peut être délivré que si la perte est confirmée par écrit. Si le
-41
-42
-43
+permis qui a été remplacé est retrouvé, il doit être remis à l’autorité dans un délai de
+
+44
+45
+46
+
+20
 
 Nouvelle teneur selon le ch. I de l’O du 26 sept. 2003, en vigueur depuis le 1er nov. 2003
 (RO 2003 3719).
@@ -1431,13 +1473,10 @@ RS 744.211
 Introduite par le ch. I de l’O du 26 sept. 2003, en vigueur depuis le 1er nov. 2003
 (RO 2003 3719).
 
-19
+Admission des personnes et des véhicules
 
 741.51
 
-Circulation routière
-
-permis qui a été remplacé est retrouvé, il doit être remis à l’autorité dans un délai de
 quatorze jours. Les personnes se trouvant à l’étranger ne reçoivent en principe
 qu’une attestation des autorisations de conduire enregistrées en Suisse.
 Art. 24d
@@ -1464,17 +1503,17 @@ Art. 25
 
 Autorisation
 
-1 Pour transporter professionnellement des personnes (art. 3, al. 1bis, OTR 244) avec
+1 Pour transporter professionnellement des personnes (art. 3, al. 1bis, OTR 247) avec
 
 des véhicules des catégories B ou C, des sous-catégories B1 ou C1 ou de la catégorie
-spéciale F, il faut une autorisation de transporter des personnes à titre professionnel.45
+spéciale F, il faut une autorisation de transporter des personnes à titre professionnel.48
 2 L’autorisation de transporter des personnes à titre professionnel n’est pas néces-
 
 saire pour:
 a.
 
 le transport professionnel de personnes malades, blessées ou handicapées
-dans des véhicules automobiles aménagés à cet effet et équipés d’avertisseurs spéciaux (art. 82, al. 2, et 110, al. 3, let. a, OETV46) lorsque:
+dans des véhicules automobiles aménagés à cet effet et équipés d’avertisseurs spéciaux (art. 82, al. 2, et 110, al. 3, let. a, OETV49) lorsque:
 1. des malades, blessés ou handicapés faisant partie du personnel d’une
 entreprise, exclusivement, sont transportés au moyen de véhicules
 appartenant à l’entreprise,
@@ -1491,20 +1530,21 @@ dans d’autres prestations et que le trajet n’excède pas 50 km.
 
 titulaire d’un permis de conduire de la catégorie B, de la sous-catégorie B1 ou de la
 catégorie spéciale F lorsque le candidat peut prouver:
-44
-45
-46
 
-20
+47
+48
+49
 
 RS 822.222
 Nouvelle teneur selon le ch. I de l’O du 26 sept. 2003, en vigueur depuis le 1er nov. 2003
 (RO 2003 3719).
 RS 741.41
 
-Admission des personnes et des véhicules
+21
 
 741.51
+
+Circulation routière
 
 a.
 
@@ -1518,7 +1558,7 @@ b.
 lors d’un examen pratique complémentaire, qu’il est capable de transporter
 des personnes dans un véhicule automobile de la catégorie, sous-catégorie
 ou catégorie spéciale correspondante sans les mettre en danger, même dans
-des situations de trafic difficiles.47
+des situations de trafic difficiles.50
 
 4 L’autorisation d’effectuer des transports professionnels de personnes sera accordée
 
@@ -1531,15 +1571,15 @@ pendant au moins une année avant le dépôt de la demande, aucune infraction au
 dispositions du droit de la circulation routière ayant entraîné ou pouvant entraîner le
 retrait du permis de conduire. Cette règle s’applique également au titulaire du permis
 de conduire de la sous-catégorie C1 s’il a passé avec succès l’examen théorique
-complémentaire visé à l’annexe 11, ch. 2.48
+complémentaire visé à l’annexe 11, ch. 2.51
 5 L’autorisation n’est valable qu’avec le permis de conduire.
 
 12a
 
 Obligations d’annoncer et contrôles médicaux
-subséquents49
+subséquents52
 
-Art. 2650
+Art. 2653
 
 Obligations d’annoncer
 
@@ -1552,10 +1592,12 @@ les quatorze jours sa nouvelle adresse à l’autorité compétente au nouveau l
 domicile. Si le nouveau domicile est à l’étranger, il doit annoncer son départ à
 l’autorité compétente jusque-là.
 
-47
-48
-49
 50
+51
+52
+53
+
+22
 
 Nouvelle teneur selon le ch. I de l’O du 26 sept. 2003, en vigueur depuis le 1er nov. 2003
 (RO 2003 3719).
@@ -1566,17 +1608,15 @@ Introduit par le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 1er avri
 Nouvelle teneur selon le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 1er avril 2003
 (RO 2002 3259).
 
-21
+Admission des personnes et des véhicules
 
 741.51
 
-Circulation routière
+Art. 26a54
+Art. 26b55
 
-Art. 26a51
-Art. 26b52
-
-... 53
-Art. 2754
+... 56
+Art. 2757
 
 Contrôle médical subséquent effectué par un médecin-conseil
 
@@ -1628,12 +1668,10 @@ tenu d’utiliser les formules reproduites aux annexes 2 et 3.
 
 ments concernant l’aptitude de la personne à examiner à conduire des véhicules
 automobiles.
-51
-52
-53
 54
-
-22
+55
+56
+57
 
 Introduit par le ch. I de l’O du 17 oct. 1979 (RO 1979 1753). Abrogé par le ch. I de l’O du
 3 juillet 2002 (RO 2002 3259).
@@ -1643,16 +1681,18 @@ Tit. abrogé par le ch. I de l’O du 3 juillet 2002 (RO 2002 3259).
 Nouvelle teneur selon le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 1er avril 2003
 (RO 2002 3259).
 
-Admission des personnes et des véhicules
+23
 
 741.51
 
-13
-13156
+Circulation routière
 
-Mesures55
+13
+13159
+
+Mesures58
 Nouvel examen de conduite, course de contrôle et retrait
-du permis à titre préventif57
+du permis à titre préventif60
 
 Art. 28
 
@@ -1681,10 +1721,10 @@ Course de contrôle
 
 1 L’autorité ordonne une course de contrôle pour déterminer les mesures à prendre si
 
-l’aptitude du conducteur à conduire un véhicule automobile soulève des doutes.58
+l’aptitude du conducteur à conduire un véhicule automobile soulève des doutes.61
 2 Si la personne concernée ne réussit pas la course de contrôle:
 
-a.59 le permis de conduire lui sera retiré ou l’usage du permis de conduire étranger lui sera interdit. La personne concernée peut demander un permis d’élève
+a.62 le permis de conduire lui sera retiré ou l’usage du permis de conduire étranger lui sera interdit. La personne concernée peut demander un permis d’élève
 conducteur;
 b.
 
@@ -1694,11 +1734,13 @@ nécessaire d’avoir un permis de conduire
 
 3 La course de contrôle ne peut pas être répétée.
 
-55
-56
-57
 58
 59
+60
+61
+62
+
+24
 
 Nouvelle teneur selon le ch. I de l’O du 28 avril 2004, en vigueur depuis le 1er janv. 2005
 (RO 2004 2853).
@@ -1711,18 +1753,16 @@ Nouvelle teneur selon le ch. I de l’O du 28 avril 2004, en vigueur depuis le 1
 Nouvelle teneur selon le ch. I de l’O du 28 avril 2004, en vigueur depuis le 1er janv. 2005
 (RO 2004 2853).
 
-23
+Admission des personnes et des véhicules
 
 741.51
-
-Circulation routière
 
 4 Si la personne concernée ne se présente pas à la course de contrôle et ne produit
 
 pas d’excuse, ladite course est réputée comme non réussie. Lorsqu’elle ordonne la
 course de contrôle, l’autorité doit informer la personne concernée des conséquences
 d’une telle négligence.
-Art. 3060
+Art. 3063
 
 Retrait à titre préventif
 
@@ -1731,23 +1771,23 @@ Le permis d’élève conducteur ou le permis de conduire peut être retiré à 
 132
 
 Retrait du permis, interdiction de circuler et
-avertissement61
+avertissement64
 
-Art. 3162
+Art. 3165
 
 Obligation d’informer
 
 Lorsque le retrait du permis d’élève conducteur ou du permis de conduire est prononcé pour une durée indéterminée ou définitivement, l’autorité compétente informe
 l’intéressé, en lui notifiant sa décision, des conditions qui lui permettront d’obtenir
 de nouveau un permis d’élève conducteur ou un permis de conduire.
-Art. 3263
+Art. 3266
 
 Restitution volontaire du permis de conduire
 
 Lorsqu’un conducteur rend de son plein gré le permis de conduire à l’autorité, les
 effets sont les mêmes que pour un retrait. L’autorité doit lui remettre un accusé de
 réception.
-Art. 3364
+Art. 3367
 
 Portée du retrait
 
@@ -1763,13 +1803,11 @@ toutes les catégories spéciales.
 
 médicales.
 
-60
-61
-62
 63
 64
-
-24
+65
+66
+67
 
 Nouvelle teneur selon le ch. I de l’O du 28 avril 2004, en vigueur depuis le 1er janv. 2005
 (RO 2004 2853).
@@ -1782,9 +1820,11 @@ Nouvelle teneur selon le ch. I de l’O du 28 avril 2004, en vigueur depuis le 1
 Nouvelle teneur selon le ch. I de l’O du 28 avril 2004, en vigueur depuis le 1er janv. 2005
 (RO 2004 2853).
 
-Admission des personnes et des véhicules
+25
 
 741.51
+
+Circulation routière
 
 4 L’autorité compétente pour prononcer le retrait peut:
 
@@ -1813,7 +1853,7 @@ b.
 jouit d’une bonne réputation en tant que conducteur du véhicule de la catégorie, sous-catégorie ou catégorie spéciale pour laquelle il s’agit d’abréger la
 durée du retrait.
 
-Art. 3465
+Art. 3468
 
 Infractions commises à l’étranger
 
@@ -1821,43 +1861,50 @@ Lorsque l’usage du permis de conduire national a été interdit à l’étrang
 compétente examine s’il y a lieu de prononcer, en plus, un retrait du permis d’élève
 conducteur ou du permis de conduire. Si une autre mesure a été décidée à l’étranger,
 elle doit examiner s’il convient d’infliger un avertissement.
-Art. 3566
+Art. 3569
+
+132b
+
+Interdiction de circuler et avertissement70
+
 Art. 36
 
-Interdiction de circuler et avertissement67
+Interdiction de circuler et avertissement71
 
 1 L’autorité administrative du canton de domicile est tenue d’interdire à des person-
 
 nes de circuler avec des véhicules automobiles pour lesquels un permis de conduire
 n’est pas nécessaire, lorsqu’elles n’en ont pas l’aptitude par suite de maladies ou
 d’infirmités physiques ou mentales, pour cause d’alcoolisme ou d’autres formes de
-toxicomanie ou qui en sont incapables pour d’autres raisons.68
-2 Une interdiction de circuler peut être ordonnée pour un mois au minimum lorsque
+toxicomanie ou qui en sont incapables pour d’autres raisons.72
 
-le conducteur, en violant les règles de la circulation, a mis en danger de façon grave
-ou à plusieurs reprises la circulation ou a incommodé plusieurs fois les autres usa-
-
-65
-66
-67
 68
+69
+70
+71
+72
+
+26
 
 Nouvelle teneur selon le ch. I de l’O du 28 avril 2004, en vigueur depuis le 1er janv. 2005
 (RO 2004 2853).
 Abrogé par le ch. I de l’O du 28 avril 2004, avec effet au 1er janv. 2005 (RO 2004 2853).
+Introduit par le ch. I de l’O du 27 oct. 2004, en vigueur depuis le 1er fév. 2005
+(RO 2004 5057).
 Nouvelle teneur selon le ch. I de l’O du 28 avril 2004, en vigueur depuis le 1er janv. 2005
 (RO 2004 2853).
 Nouvelle teneur selon le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 1er avril 2003
 (RO 2002 3259).
 
-25
+Admission des personnes et des véhicules
 
 741.51
 
-Circulation routière
+2 Une interdiction de circuler peut être ordonnée pour un mois au minimum lorsque
 
-gers de la route. L’autorité peut donner un avertissement lorsqu’elle renonce à
-l’interdiction de circuler.69
+le conducteur, en violant les règles de la circulation, a mis en danger de façon grave
+ou à plusieurs reprises la circulation ou a incommodé plusieurs fois les autres usagers de la route. L’autorité peut donner un avertissement lorsqu’elle renonce à
+l’interdiction de circuler.73
 3 Une interdiction de circuler d’un mois au minimum doit être prononcée contre
 
 toute personne qui a conduit un véhicule automobile pour lequel le permis de conduire n’est pas nécessaire:
@@ -1886,12 +1933,12 @@ si elle a conduit le véhicule malgré une interdiction de circuler;
 
 f.
 
-si elle a pris la fuite après avoir blessé ou tué une personne.70
+si elle a pris la fuite après avoir blessé ou tué une personne.74
 
 4 L’autorité peut prononcer un avertissement lorsque le taux d’alcool dans le sang
 
-atteint 0,50 pour mille et plus, mais moins de 0,80.71
-Art. 3772
+atteint 0,50 pour mille et plus, mais moins de 0,80.75
+Art. 3776
 
 Portée de l’interdiction de circuler
 
@@ -1902,7 +1949,7 @@ la décision.
 
 Saisie des permis par la police
 
-Art. 3873
+Art. 3877
 
 Motifs
 
@@ -1910,22 +1957,11 @@ Motifs
 
 lorsque le conducteur:
 
-69
-70
-71
-72
 73
-
-26
-
-a.
-
-est manifestement pris de boisson ou présente un taux d’alcool dans le sang
-de 0,80 pour mille déterminé par un éthylomètre;
-
-b.
-
-est manifestement incapable de conduire pour d’autres raisons;
+74
+75
+76
+77
 
 Nouvelle teneur selon le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 1er avril 2003
 (RO 2002 3259).
@@ -1938,11 +1974,22 @@ Nouvelle teneur selon le ch. I de l’O du 28 avril 2004, en vigueur depuis le 1
 Nouvelle teneur selon le ch. I de l’O du 28 avril 2004, en vigueur depuis le 1er janv. 2005
 (RO 2004 2853).
 
-Admission des personnes et des véhicules
-
-c.
+27
 
 741.51
+
+Circulation routière
+
+a.
+
+est manifestement pris de boisson ou présente un taux d’alcool dans le sang
+de 0,80 pour mille déterminé par un éthylomètre;
+
+b.
+
+est manifestement incapable de conduire pour d’autres raisons;
+
+c.
 
 effectue une course d’apprentissage sans être accompagné conformément
 aux prescriptions.
@@ -2011,40 +2058,40 @@ Procédure
 1 La police confirmera par écrit la saisie du permis de conduire et indiquera au con-
 
 ducteur quelle est la conséquence légale de cette mesure.
-2 ...74
+2 ...78
 
-74
+78
+
+28
 
 Abrogé par le ch. I de l’O du 28 avril 2004, avec effet au 1er janv. 2005 (RO 2004 2853).
 
-27
-
-741.51
-
-Circulation routière
+Admission des personnes et des véhicules
 
 134
 
 Cours d’éducation routière à titre de formation
-complémentaire75
+complémentaire79
 
 Art. 40
 
 Généralités
 
+741.51
+
 1 Les cantons organisent les cours d’éducation routière pour conducteurs fautifs
 
-conformément à l’art. 25, al. 3, let. e, LCR.76
+conformément à l’art. 25, al. 3, let. e, LCR.80
 2 Les personnes fréquentant les cours doivent être amenées, par une formation com-
 
-plémentaire adéquate, à se comporter correctement dans la circulation.77
+plémentaire adéquate, à se comporter correctement dans la circulation.81
 3 Peuvent être appelés à suivre un cours d’éducation routière les conducteurs de
 
 véhicules automobiles, les cyclomotoristes et les cyclistes qui, de façon réitérée, ont
-compromis la sécurité routière en violant des règles de la circulation.78 La convocation est envoyée par l’autorité compétente pour retirer les permis de conduire.
+compromis la sécurité routière en violant des règles de la circulation.82 La convocation est envoyée par l’autorité compétente pour retirer les permis de conduire.
 4 Outre la fréquentation d’un cours d’éducation routière, d’autres mesures peuvent
 
-être ordonnées (avertissement, retrait du permis, interdiction de circuler).79
+être ordonnées (avertissement, retrait du permis, interdiction de circuler).83
 5 Les frais du cours sont à la charge des participants.
 
 Art. 41
@@ -2053,18 +2100,16 @@ Organisation; procédure
 
 1 Toute personne qui désire organiser des cours d’éducation routière doit être recon-
 
-nue par l’autorité cantonale.80
+nue par l’autorité cantonale.84
 1bis L’acte de reconnaissance est délivré si:
 
-75
-76
-77
-78
 79
 80
 81
-
-28
+82
+83
+84
+85
 
 a.
 
@@ -2083,7 +2128,7 @@ didactiques appropriés;
 d.
 
 le programme des cours et la matière enseignée garantissent l’enseignement
-prescrit.81
+prescrit.85
 
 Nouvelle teneur selon le ch. I de l’O du 13 fév. 1991, en vigueur depuis le 1er juin 1991
 (RO 1991 982).
@@ -2100,27 +2145,29 @@ Nouvelle teneur selon le ch. I de l’O du 28 avril 2004, en vigueur depuis le 1
 Introduit par le ch. I de l’O du 28 avril 2004, en vigueur depuis le 1er janv. 2005
 (RO 2004 2853).
 
-Admission des personnes et des véhicules
+29
 
 741.51
 
+Circulation routière
+
 1ter Les cours d’éducation routière reconnus sont valables dans l’ensemble de la
 
-Suisse.82
+Suisse.86
 2 La durée des cours dépend de leur nature ainsi que de la répartition des leçons; elle
 
-sera toutefois en règle générale de huit heures.83
+sera toutefois en règle générale de huit heures.87
 3 Si, durant le cours, l’aptitude à conduire d’un participant soulève des doutes,
 
 l’autorité cantonale en sera informée. Celle-ci prendra les mesures qui s’imposent;
-elle pourra notamment ordonner une répétition du cours, un enseignement de la conduite ou un nouvel examen (art. 28).84
+elle pourra notamment ordonner une répétition du cours, un enseignement de la conduite ou un nouvel examen (art. 28).88
 4 La convocation au cours mentionnera comme motif l’infraction commise.
 5 Si, sans excuse, il n’est pas donné suite à la convocation, l’autorité cantonale fixera
 
 une nouvelle date; le conducteur en question doit prendre à sa charge les frais résultant du cours qu’il a manqué.
 6 L’intéressé peut recourir, selon l’art. 24 LCR, contre la décision lui ordonnant de
 
-fréquenter un cours d’éducation routière.85 Il ne lui est pas possible de recourir contre de nouvelles convocations fondées sur un arrangement fixant un autre terme.
+fréquenter un cours d’éducation routière.89 Il ne lui est pas possible de recourir contre de nouvelles convocations fondées sur un arrangement fixant un autre terme.
 
 14
 
@@ -2141,22 +2188,24 @@ d’un permis de conduire national valable ou
 b.
 
 d’un permis de conduire international valable prescrit soit par la convention
-internationale du 24 avril 192686 relative à la circulation automobile soit par
-la convention du 19 septembre 194987 ou par celle du 8 novembre 196888 sur
-la circulation routière.89
+internationale du 24 avril 192690 relative à la circulation automobile soit par
+la convention du 19 septembre 194991 ou par celle du 8 novembre 196892 sur
+la circulation routière.93
 
 2 Le permis étranger, national ou international, donne à son titulaire le droit de con-
 
 duire en Suisse toutes les catégories de véhicules pour lesquelles le permis est établi.
 
-82
-83
-84
-85
 86
 87
 88
 89
+90
+91
+92
+93
+
+30
 
 Introduit par le ch. I de l’O du 28 avril 2004, en vigueur depuis le 1er janv. 2005
 (RO 2004 2853).
@@ -2171,17 +2220,15 @@ Non ratifiée par la Suisse.
 RS 0.741.10. Voir aussi l’ac. européen du 1er mai 1971 (RS 0.741.101).
 Nouvelle teneur selon le ch. I de l’O du 7 mars 1994 (RO 1994 726).
 
-29
+Admission des personnes et des véhicules
 
 741.51
-
-Circulation routière
 
 3 Les conducteurs de cyclomoteurs, de motocycles légers, de véhicules automobiles
 
 agricoles et de véhicules automobiles de travail en provenance d’un pays étranger
 n’ont pas besoin d’un permis de conduire si ledit pays n’en exige pas. Ces conducteurs doivent toujours être porteurs d’une pièce d’identité munie d’une photo et ne
-peuvent conduire que le véhicule avec lequel ils sont entrés en Suisse.90
+peuvent conduire que le véhicule avec lequel ils sont entrés en Suisse.94
 3bis Sont tenus d’obtenir un permis de conduire suisse:
 
 a.
@@ -2190,10 +2237,10 @@ les conducteurs de véhicules automobiles en provenance de l’étranger qui
 résident depuis plus de douze mois en Suisse sans avoir séjourné plus de
 trois mois consécutifs à l’étranger;
 
-b.91 les personnes qui conduisent à titre professionnel des véhicules automobiles
+b.95 les personnes qui conduisent à titre professionnel des véhicules automobiles
 immatriculés en Suisse, nécessitant un permis de conduire des catégories C
 ou D ou des sous-catégories C1 ou D1 ou encore une autorisation au sens de
-l’art. 25.92
+l’art. 25.96
 4 Ne peut pas être utilisé en Suisse le permis de conduire étranger que le conducteur
 
 a obtenu en éludant les dispositions de la présente ordonnance concernant l’obtention du permis de conduire suisse ou les règles de compétence valables dans son
@@ -2212,10 +2259,10 @@ teurs de cyclomoteurs, de motocycles légers et de motocycles d’une cylindrée
 125 cm3 au plus, en provenance de l’étranger, sont autorisés à circuler en Suisse,
 pourvu qu’ils soient âgés d’au moins 16 ans et qu’aucun motif d’exclusion ne s’y
 oppose.
-3 Dans des cas dûment motivés, l’OFROU93 peut accorder des dérogations concer-
+3 Dans des cas dûment motivés, l’OFROU97 peut accorder des dérogations concer-
 
 nant l’âge minimal de conducteurs en provenance de l’étranger.
-Art. 4494
+Art. 4498
 
 Obtention du permis de conduire suisse
 
@@ -2226,13 +2273,11 @@ de contrôle, qu’il connaît les règles de la circulation et qu’il est à m
 d’une façon sûre des véhicules des catégories pour lesquelles le permis devrait être
 valable. Les conducteurs de voitures automobiles doivent effectuer la course de
 contrôle avec un véhicule de la catégorie permettant de conduire tous les véhicules
-90
-91
-92
-93
 94
-
-30
+95
+96
+97
+98
 
 Nouvelle teneur selon le ch. I de l’O du 7 mars 1994 (RO 1994 726).
 Nouvelle teneur selon le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 1er avril 2003
@@ -2242,13 +2287,15 @@ Nouveau terme selon le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 1e
 (RO 2002 3259). Il a été tenu compte de cette modification dans tout le présent texte.
 Nouvelle teneur selon le ch. I de l’O du 7 mars 1994 (RO 1994 726).
 
-Admission des personnes et des véhicules
+31
 
 741.51
 
+Circulation routière
+
 des catégories inscrites dans le permis. Si le titulaire d’un permis est en outre habilité à conduire des motocycles, aucune autre course de contrôle ne sera exigée pour
 cette catégorie. S’agissant des examens médicaux, les art. 7, al. 1, 9, 11a, al. 1 et 2,
-et 27 sont applicables par analogie.95
+et 27 sont applicables par analogie.99
 2 Le permis de conduire suisse donnant le droit de conduire des véhicules auto-
 
 mobiles à titre professionnel n’est délivré à des conducteurs de véhicules automobiles en provenance de l’étranger que si, indépendamment de la course de contrôle, ils
@@ -2292,24 +2339,23 @@ b.
 
 sur demande, lorsqu’il quitte le pays et n’y a pas de domicile. Lorsque la
 durée de l’interdiction est illimitée, il est possible d’inscrire dans le permis
-qu’il n’est pas valable en Suisse, s’il existe un risque d’usage abusif.96
+qu’il n’est pas valable en Suisse, s’il existe un risque d’usage abusif.100
 
 5 Si l’interdiction de faire usage du permis ne peut pas être notifiée au titulaire en
 
 Suisse, l’OFROU sera chargé d’y procéder par la voie de l’entraide judiciaire.
 
-95
-96
+99
 
 Nouvelle teneur selon le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 1er avril 2003
 (RO 2002 3259).
-Nouvelle teneur selon le ch. I de l’O du 7 mars 1994 (RO 1994 726).
+100 Nouvelle teneur selon le ch. I de l’O du 7 mars 1994 (RO 1994 726).
 
-31
+32
+
+Admission des personnes et des véhicules
 
 741.51
-
-Circulation routière
 
 6 L’interdiction de faire usage du permis, fondée sur le fait que les règles suisses ou
 
@@ -2322,7 +2368,7 @@ dont l’usage lui a été interdit; ou
 
 b.
 
-obtenu un permis valable dans le nouvel Etat de domicile.97
+obtenu un permis valable dans le nouvel Etat de domicile.101
 
 7 Tout retrait de permis de conduire étranger, prononce par des autorités étrangères,
 
@@ -2335,12 +2381,12 @@ Permis de conduire internationaux
 
 d’un permis national suisse ou étranger. Un permis de conduire international délivré
 sur le vu d’un permis suisse n’est pas valable en Suisse.
-2 ...98
+2 ...102
 3 Le canton qui a délivré le permis national ou sur le territoire duquel séjourne le
 
 titulaire d’un permis étranger est compétent pour délivrer le permis international.
 Les cantons peuvent autoriser des associations d’usagers de la route à établir des
-permis de conduire internationaux en faveur de titulaires de permis de conduire suisses.99 100
+permis de conduire internationaux en faveur de titulaires de permis de conduire suisses.103 104
 4 En cas de retrait ou d’interdiction de faire usage d’un permis de conduire national,
 le permis de conduire international sera aussi retiré pour la durée de la mesure.
 
@@ -2362,28 +2408,27 @@ ouvertement les occasions d’enseigner la conduite, ceux qui travaillent comme 
 un permis de moniteur de conduite si l’enseignement de la conduite constitue leur
 activité exclusive ou prépondérante dans l’entreprise.
 
-97
-98
+101
+102
 
 Nouvelle teneur selon le ch. I de l’O du 7 mars 1994 (RO 1994 726).
 Abrogé par le ch. II 10 de l’annexe 1 à l’O du 19 juin 1995 concernant les exigences
 techniques requises pour les véhicules routiers (RS 741.41).
-99
-Nouvelle teneur de la phrase selon le ch. I de l’O du 11 avril 2001, en vigueur depuis le
+103 Nouvelle teneur de la phrase selon le ch. I de l’O du 11 avril 2001, en vigueur depuis le
 1er juin 2001 (RO 2001 1387).
-100 Nouvelle teneur selon le ch. II 10 de l’annexe 1 à l’O du 19 juin 1995 concernant les
+104 Nouvelle teneur selon le ch. II 10 de l’annexe 1 à l’O du 19 juin 1995 concernant les
 exigences techniques requises pour les véhicules routiers, en vigueur depuis le
 1er oct. 1995 (RS 741.41).
 
-32
-
-Admission des personnes et des véhicules
+33
 
 741.51
 
+Circulation routière
+
 3 Celui qui forme les candidats aux permis de conduire des catégories spéciales F, G
 
-ou M n’a pas besoin d’un permis de moniteur.101
+ou M n’a pas besoin d’un permis de moniteur.105
 4 Par enseignement de la conduite, il faut entendre la formation d’élèves conducteurs
 
 désireux d’obtenir un permis de conduire.
@@ -2391,18 +2436,20 @@ Art. 48
 
 Délivrance
 
-1 Le permis de moniteur de conduite est délivré par le canton de domicile.102
-2 Il a une durée illimitée et est valable sur tout le territoire suisse.103
+1 Le permis de moniteur de conduite est délivré par le canton de domicile.106
+2 Il a une durée illimitée et est valable sur tout le territoire suisse.107
 3 Les catégories de permis de moniteur de conduite sont les suivantes:
 
-a.104 catégorie I
+a.108 catégorie I
 
-véhicules automobiles et ensembles de véhicules des catégories B et BE et de la sous-catégorie B1;
+véhicules automobiles et ensembles de véhicules des
+catégories B et BE et de la sous-catégorie B1;
 
-b.105 catégorie II
+b.109 catégorie II
 
-véhicules automobiles et ensembles de véhicules des catégories C, D, CE et DE ainsi que des sous-catégories C1, D1,
-C1E et D1E;
+véhicules automobiles et ensembles de véhicules des
+catégories C, D, CE et DE ainsi que des sous-catégories C1,
+D1, C1E et D1E;
 
 c.
 
@@ -2410,7 +2457,7 @@ Enseignement théorique;
 
 catégorie III
 
-d.106 catégorie IV
+d.110 catégorie IV
 
 véhicules automobiles de la catégorie A et des souscatégories A1 et B1.
 
@@ -2430,12 +2477,14 @@ désirée et sur la formation reçue antérieurement. Des certificats profession
 seront joints à la demande.
 2 Est admis à recevoir la formation tout candidat qui répond aux conditions suivantes:
 
-101
-102
-103
-104
 105
 106
+107
+108
+109
+110
+
+34
 
 a.
 
@@ -2458,11 +2507,9 @@ Nouvelle teneur selon le ch. I de l’O du 26 sept. 2003, en vigueur depuis le 1
 Nouvelle teneur selon le ch. I de l’O du 26 sept. 2003, en vigueur depuis le 1er nov. 2003
 (RO 2003 3719).
 
-33
+Admission des personnes et des véhicules
 
 741.51
-
-Circulation routière
 
 c.
 
@@ -2477,7 +2524,7 @@ moniteur;
 
 e.
 
-...107
+...111
 
 f.
 
@@ -2490,7 +2537,7 @@ avoir subi avec succès l’examen préliminaire décrit à l’annexe 5.
 3 Les experts de la circulation qui désirent obtenir le permis de moniteur de conduite
 
 doivent compléter leur formation et passer l’examen dans les matières sur lesquelles
-n’a pas porté l’examen d’expert de la circulation.108
+n’a pas porté l’examen d’expert de la circulation.112
 4 Les titulaires d’une licence valable de moniteur de conduite, délivrée à l’étranger,
 
 sont dispensés de l’examen préliminaire et des cours de l’école professionnelle. Ils
@@ -2526,34 +2573,34 @@ Formation
 1 Tout candidat doit fréquenter une école professionnelle reconnue par l’OFROU.
 
 Après avoir consulté le canton de domicile, la commission d’examens visée à
-l’art. 54, al. 1, peut exempter de cette obligation toute personne en mesure de prouver qu’elle a déjà acquis, d’une autre façon, les connaissances requises.109
+l’art. 54, al. 1, peut exempter de cette obligation toute personne en mesure de prouver qu’elle a déjà acquis, d’une autre façon, les connaissances requises.113
 
-107
-108
+111
+112
 
 Abrogée par le ch. I de l’O du 3 juillet 2002 (RO 2002 3259).
 Nouvelle teneur selon le ch. I de l’O du 11 avril 2001, en vigueur depuis le 1er juin 2001
 (RO 2001 1387).
-109 Nouvelle teneur de la phrase selon le ch. I de l’O du 28 avril 2004, en vigueur depuis le
+113 Nouvelle teneur de la phrase selon le ch. I de l’O du 28 avril 2004, en vigueur depuis le
 1er janv. 2005 (RO 2004 2853).
 
-34
-
-Admission des personnes et des véhicules
+35
 
 741.51
+
+Circulation routière
 
 2 La formation que reçoit le candidat au permis de moniteur des catégories I, II et IV
 
 doit lui permettre, d’une part, d’acquérir dans les matières énumérées à l’annexe 6
 les connaissances nécessaires pour dispenser un enseignement adéquat, d’autre part
 de réunir les qualités indispensables pour donner des leçons théoriques et pratiques
-et porter un jugement sur les résultats obtenus par les élèves.110
+et porter un jugement sur les résultats obtenus par les élèves.114
 3 Dans les limites du programme d’enseignement et afin de s’exercer conformément
 
 aux instructions reçues, tout candidat au permis de moniteur des catégories I, II et IV
 donnera, sous surveillance, des leçons de conduite, soit dans une école professionnelle, soit chez un moniteur fonctionnant comme instructeur dans une école professionnelle. Il est interdit aux candidats de donner d’autres leçons à titre professionnel
-(art. 47) avant d’avoir obtenu le permis de moniteur de conduite.111
+(art. 47) avant d’avoir obtenu le permis de moniteur de conduite.115
 4 La formation que reçoit le candidat au permis de moniteur de conduite de la caté-
 
 gorie III doit lui permettre d’acquérir les qualités indispensables pour donner des
@@ -2591,18 +2638,18 @@ d’examens écrits ou d’épreuves d’enseignement, elles donneront à chaque
 pour chaque groupe de matières, une note qu’elles communiqueront à la commission
 d’examen en lui remettant les documents. Elles annonceront les candidats à la commission d’examen qui est compétente pour le lieu où se trouve l’école professionnelle.
 
-110
+114
 
 Nouvelle teneur selon le ch. I de l’O du 13 fév. 1991, en vigueur depuis le 1er juin 1991
 (RO 1991 982).
-111 Nouvelle teneur selon le ch. I de l’O du 13 fév. 1991, en vigueur depuis le 1er juin 1991
+115 Nouvelle teneur selon le ch. I de l’O du 13 fév. 1991, en vigueur depuis le 1er juin 1991
 (RO 1991 982).
 
-35
+36
+
+Admission des personnes et des véhicules
 
 741.51
-
-Circulation routière
 
 3 S’il paraît douteux, en cours de formation, que le candidat possède les qualités
 
@@ -2622,7 +2669,7 @@ Examens de moniteurs de conduite
 
 IV doit passer un examen théorique, qui comprend une épreuve orale et une épreuve
 écrite portant sur les groupes de matières énumérées à l’annexe 6. Le candidat passera en outre l’examen pratique, qui comprend une épreuve d’enseignement de la
-théorie et de la conduite, ainsi qu’un jugement sur son élève.112
+théorie et de la conduite, ainsi qu’un jugement sur son élève.116
 2 Le candidat au permis de moniteur de la catégorie III doit passer un examen théorique, qui est une épreuve orale et écrite portant sur les groupes de matières prévus
 pour sa formation (art. 50, al. 4). L’examen pratique consistera en une épreuve
 d’enseignement théorique.
@@ -2631,7 +2678,7 @@ d’enseignement théorique.
 la catégorie II ou IV, il doit passer un examen théorique limité aux matières énumérées à l’annexe 6, ch. 2 ou 3, ainsi qu’un examen pratique de moniteur de conduite.
 Le titulaire d’un permis de moniteur de la catégorie III, qui désire obtenir un permis
 de la catégorie I, II ou IV, doit compléter sa formation et passer des examens théoriques et pratiques dans les groupes de matières qui ne lui étaient pas nécessaires pour
-son activité antérieure.113
+son activité antérieure.117
 4 Pour établir le résultat de l’examen, il sera tenu compte des notes données par
 l’école professionnelle.
 5 La commission d’examens notifiera par écrit au candidat le résultat de l’examen,
@@ -2648,25 +2695,25 @@ Répétition des examens
 peut le repasser lors de la prochaine session; s’il échoue une seconde fois, il ne peut
 plus être candidat au permis de moniteur de conduite pendant cinq ans au moins. Le
 candidat qui a échoué à l’examen préliminaire décrit à l’annexe 5, ch. 25 ou 26, peut
-le repasser dans les quatorze jours; s’il échoue une deuxième fois, il peut se présen112
+le repasser dans les quatorze jours; s’il échoue une deuxième fois, il peut se présen116
 
 Nouvelle teneur selon le ch. I de l’O du 13 fév. 1991, en vigueur depuis le 1er juin 1991
 (RO 1991 982).
-113 Nouvelle teneur selon le ch. I de l’O du 13 fév. 1991, en vigueur depuis le 1er juin 1991
+117 Nouvelle teneur selon le ch. I de l’O du 13 fév. 1991, en vigueur depuis le 1er juin 1991
 (RO 1991 982).
 
-36
-
-Admission des personnes et des véhicules
+37
 
 741.51
 
+Circulation routière
+
 ter une troisième fois lors de la session suivante; s’il échoue encore, il ne peut plus
-être candidat au permis de moniteur de conduite pendant cinq ans au moins.114
+être candidat au permis de moniteur de conduite pendant cinq ans au moins.118
 2 Le candidat qui a échoué à l’examen de moniteur de conduite peut se représenter à
 
 l’examen au terme d’un délai de six mois au moins. S’il échoue, il ne peut se présenter au troisième et dernier examen qu’au terme d’un nouveau délai de six mois et
-après avoir suivi des cours complémentaires.115
+après avoir suivi des cours complémentaires.119
 3 Le deuxième examen comprend seulement les groupes de matières pour lesquels
 
 les résultats ont été insuffisants lors du premier, tandis que le troisième examen
@@ -2679,7 +2726,7 @@ Commissions d’examens
 
 Celles-ci doivent être composées en majorité de représentants des cantons ainsi que
 d’autres spécialistes, notamment de psychologues, de pédagogues et de moniteurs de
-conduite.116
+conduite.120
 2 Les commissions procèdent aux examens préliminaires, aux examens de moniteurs
 
 et aux examens partiels.
@@ -2703,26 +2750,26 @@ Avis et autorisation
 1 Celui qui ouvre ou qui ferme une école de conduite est tenu d’en aviser l’autorité
 
 compétente du canton où l’école a son siège. Il est aussi tenu d’aviser cette autorité
-lorsqu’il engage un moniteur de conduite ou qu’un contrat de travail est résilié.117
+lorsqu’il engage un moniteur de conduite ou qu’un contrat de travail est résilié.121
 2 Celui qui veut ouvrir une école de conduite sans être titulaire du permis de moni-
 
 teur doit être en possession d’une autorisation cantonale. Celle-ci est accordée lorsque le requérant a un passé garantissant une exploitation irréprochable de l’école.
-114
+118
 
 Nouvelle teneur selon le ch. I de l’O du 13 fév. 1991, en vigueur depuis le 1er juin 1991
 (RO 1991 982).
-115 Nouvelle teneur selon le ch. I de l’O du 13 fév. 1991, en vigueur depuis le 1er juin 1991
+119 Nouvelle teneur selon le ch. I de l’O du 13 fév. 1991, en vigueur depuis le 1er juin 1991
 (RO 1991 982).
-116 Nouvelle teneur selon le ch. I de l’O du 11 avril 2001, en vigueur depuis le 1er juin 2001
+120 Nouvelle teneur selon le ch. I de l’O du 11 avril 2001, en vigueur depuis le 1er juin 2001
 (RO 2001 1387).
-117 Nouvelle teneur selon le ch. I de l’O du 13 fév. 1991, en vigueur depuis le 1er juin 1991
+121 Nouvelle teneur selon le ch. I de l’O du 13 fév. 1991, en vigueur depuis le 1er juin 1991
 (RO 1991 982).
 
-37
+38
+
+Admission des personnes et des véhicules
 
 741.51
-
-Circulation routière
 
 3 Sont également considérés comme écoles de conduite les établissements qui don-
 
@@ -2735,7 +2782,7 @@ Activité
 
 1 Chaque école de conduite doit offrir aux élèves une formation théorique et pratique
 
-complète selon les principes de la pédagogie et de la méthodologie.118 Sont exceptés
+complète selon les principes de la pédagogie et de la méthodologie.122 Sont exceptés
 les établissements qui donnent des cours préparatoires sur simulateurs de conduite.
 2 Celui qui possède seulement un permis pour l’enseignement théorique ne peut
 
@@ -2769,20 +2816,20 @@ ques par jour, sans toutefois dépasser 11 heures, le surplus devant être compe
 dans les 6 mois. Pour les moniteurs salariés, la durée du travail (enseignement théorique et pratique de la conduite) peut atteindre 55 heures au plus par semaine. Pour
 les moniteurs dont l’enseignement de la conduite représente une profession accessoire, toute autre activité doit être entièrement portée en compte.
 
-118
-
-38
+122
 
 Nouvelle teneur selon le ch. I de l’O du 13 fév. 1991, en vigueur depuis le 1er juin 1991
 (RO 1991 982).
 
-Admission des personnes et des véhicules
+39
 
 741.51
 
+Circulation routière
+
 3 Chaque moniteur doit tenir à jour les documents de contrôle suivants:
 
-a.119 une carte de formation pour chaque élève conducteur, sur laquelle sont indiqués les leçons de théorie de la circulation et les leçons de conduite dispensées, avec la date et l’heure, le degré de formation et les examens de conduite qu’il a subis;
+a.123 une carte de formation pour chaque élève conducteur, sur laquelle sont indiqués les leçons de théorie de la circulation et les leçons de conduite dispensées, avec la date et l’heure, le degré de formation et les examens de conduite qu’il a subis;
 b.
 
 une fiche hebdomadaire indiquant, par jour ouvrable et par semaine, les
@@ -2824,7 +2871,7 @@ d.
 
 technique de la conduite;
 
-e.120 sens de la circulation et perception des dangers.
+e.124 sens de la circulation et perception des dangers.
 En accord avec l’OFROU, les cantons fixent les exigences auxquelles doivent
 répondre les cours de perfectionnement. Il incombe aux organisateurs d’assurer
 l’exécution complète du programme de perfectionnement.
@@ -2835,19 +2882,20 @@ l’exécution complète du programme de perfectionnement.
 fectionnement qu’il a suivi. Cette attestation ne sera délivrée qu’aux moniteurs qui
 auront suivi entièrement le cours.
 
-119
+123
 
 Nouvelle teneur selon le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 1er avril 2003
 (RO 2002 3259).
-120 Introduite par le ch. I de l’O du 13 fév. 1991, en vigueur depuis le 1er juin 1991
+124 Introduite par le ch. I de l’O du 13 fév. 1991, en vigueur depuis le 1er juin 1991
 (RO 1991 982).
 
-39
+40
 
-741.51
+Admission des personnes et des véhicules
+
 Art. 60
 
-Circulation routière
+741.51
 
 Surveillance
 
@@ -2888,27 +2936,29 @@ si, à la suite d’un examen ordonné conformément à l’art. 60, al. 2, le m
 
 3 Le permis de moniteur de conduite pourra être retiré au moniteur qui, malgré un
 
-avertissement, n’observera pas les prescriptions relatives à l’exercice de sa profession.121
+avertissement, n’observera pas les prescriptions relatives à l’exercice de sa profession.125
 4 Le permis de moniteur de conduite sera retiré au moniteur qui aura cessé d’exercer
 
 sa profession pendant plus de cinq ans et qui n’aura pas fréquenté, durant cette
-période, les cours de perfectionnement prescrits. Il devra passer un examen de contrôle avant de récupérer le permis de moniteur.122
+période, les cours de perfectionnement prescrits. Il devra passer un examen de contrôle avant de récupérer le permis de moniteur.126
 5 L’autorisation délivrée selon l’art. 55, al. 2, sera retirée après un avertissement
 
 resté sans effet, lorsqu’une situation anormale compromet une formation judicieuse
 ou une gestion irréprochable.
 6 Les art. 17, al. 3, et 23, al. 3a, LCR sont applicables par analogie.
 
-121
+125
 
 Nouvelle teneur selon le ch. I de l’O du 13 fév. 1991, en vigueur depuis le 1er juin 1991
 (RO 1991 982).
-122 Nouvelle teneur selon le ch. I de l’O du 13 fév. 1991, en vigueur depuis le 1er juin 1991
+126 Nouvelle teneur selon le ch. I de l’O du 13 fév. 1991, en vigueur depuis le 1er juin 1991
 (RO 1991 982).
 
-40
+41
 
-Admission des personnes et des véhicules
+741.51
+
+Circulation routière
 
 154
 
@@ -2917,8 +2967,6 @@ Dispositions spéciales
 Art. 62
 
 Echange d’expériences
-
-741.51
 
 1 Les cantons organisent des journées de discussion, de leur propre initiative ou à la
 
@@ -2936,7 +2984,7 @@ Moniteurs de la Confédération
 sports (DDPS) peut former ses moniteurs de conduite selon les conditions qui
 s’appliquent aux candidats au permis cantonal de moniteur de conduite. Il incombe
 aux commissions d’examens prévues à l’art. 54 de faire passer les examens de
-moniteur de conduite. Le DDPS peut déléguer un représentant à l’examen.123
+moniteur de conduite. Le DDPS peut déléguer un représentant à l’examen.127
 2 Le titulaire d’un permis cantonal de moniteur pourra obtenir, sans examen, un
 
 permis fédéral du même genre; inversement, le titulaire d’un permis fédéral de
@@ -2946,7 +2994,7 @@ moniteur bénéficie du même avantage.
 compétents pour délivrer le permis fédéral de conduire.
 4 Le titulaire d’un permis fédéral de moniteur de conduite qui n’exerce plus la fonc-
 
-tion de moniteur au service de la Confédération est tenu de déposer ledit document.124 Dans ce cas, le service compétent fera le nécessaire pour qu’un permis
+tion de moniteur au service de la Confédération est tenu de déposer ledit document.128 Dans ce cas, le service compétent fera le nécessaire pour qu’un permis
 cantonal de moniteur lui soit délivré.
 Art. 64
 
@@ -2965,18 +3013,18 @@ faire l’objet d’un recours de droit administratif au Tribunal fédéral.
 examens préliminaires, des examens de moniteurs et des examens partiels peuvent
 faire l’objet d’un recours à l’autorité cantonale ou fédérale qui est compétente pour
 délivrer le permis de moniteur. La commission d’examen est considérée comme
-partie au litige. La décision de la dernière instance cantonale ou de l’autorité fédé123
+partie au litige. La décision de la dernière instance cantonale ou de l’autorité fédé127
 
 Nouvelle teneur selon le ch. I de l’O du 11 avril 2001, en vigueur depuis le 1er juin 2001
 (RO 2001 1387).
-124 Nouvelle teneur selon le ch. I de l’O du 11 avril 2001, en vigueur depuis le 1er juin 2001
+128 Nouvelle teneur selon le ch. I de l’O du 11 avril 2001, en vigueur depuis le 1er juin 2001
 (RO 2001 1387).
 
-41
+42
+
+Admission des personnes et des véhicules
 
 741.51
-
-Circulation routière
 
 rale peut être portée, par voie de recours, devant le DETEC, dans les trente jours dès
 la notification. L’art. 24 LCR est applicable.
@@ -3043,11 +3091,11 @@ Formation
 des contrôles de véhicules portera sur les branches énumérées à l’annexe 7. L’expert
 de la circulation chargé des examens de conduite ou des contrôles de véhicules qui
 
-42
-
-Admission des personnes et des véhicules
+43
 
 741.51
+
+Circulation routière
 
 désire cumuler ces deux fonctions doit compléter sa formation dans les groupes de
 branches pour lesquels il n’a pas reçu de formation.
@@ -3092,19 +3140,20 @@ mois au moins.
 obtenu avait été insuffisant, le troisième examen sur toutes les matières ayant fait
 l’objet du deuxième.
 
-43
+44
 
-741.51
+Admission des personnes et des véhicules
+
 Art. 69
 
-Circulation routière
+741.51
 
 Tâches des autorités
 
 1 Les cantons sont responsables de la formation de leurs experts de la circulation.
 
 Les commissions cantonales ou intercantonales, dans lesquelles sont délégués des
-chefs des services des automobiles, des experts de la circulation en chef125 et
+chefs des services des automobiles, des experts de la circulation en chef129 et
 d’autres spécialistes, sont chargées de l’examen.
 2 Les services fédéraux compétents pour procéder aux examens de conduite et aux
 
@@ -3112,11 +3161,11 @@ contrôles des véhicules formeront les experts de la circulation de la Conféd�
 leur feront passer un examen conformément aux exigences de la présente ordonnance. D’un commun accord, les cantons peuvent être chargés de la formation et de
 l’examen de ces experts de la circulation. Le DDPS peut, de concert avec le DETEC,
 atténuer les exigences prévues, lorsqu’il s’agit d’experts de la circulation de la Confédération chargés de procéder seulement à des contrôles subséquents de véhicules
-ou à des examens de conduite sur des véhicules militaires à chenilles.126
+ou à des examens de conduite sur des véhicules militaires à chenilles.130
 3 Les cantons établiront un règlement de formation et d’examen; il en va de même
 
 des services compétents de la Confédération qui n’ont pas chargé les cantons de la
-formation et de l’examen de leurs experts de la circulation.127
+formation et de l’examen de leurs experts de la circulation.131
 4 Les cantons et les services fédéraux compétents sont responsables du perfectionne-
 
 ment de leurs experts de la circulation. Ils ont en particulier l’obligation d’assurer le
@@ -3134,18 +3183,20 @@ conduisant elles-mêmes est tenu d’établir une liste des preneurs. Sur demand
 donnera aux organes chargés du contrôle la possibilité d’en prendre connaissance.
 2 Les listes seront conservées pendant deux ans.
 
-125
+129
 
 Nouveaux termes selon le ch. I de l’O du 3 juillet 2002, en vigueur depuis le
 1er avril 2003 (RO 2002 3259).
-126 Nouvelle teneur de la phrase selon l’art. 4 de l’O du 22 juin 1998, en vigueur depuis le
+130 Nouvelle teneur de la phrase selon l’art. 4 de l’O du 22 juin 1998, en vigueur depuis le
 1er janv. 1998 (RO 1998 1796).
-127 Nouvelle teneur selon le ch. 4 de l’annexe à l’O du 30 janv. 1991 relative à l’approbation
+131 Nouvelle teneur selon le ch. 4 de l’annexe à l’O du 30 janv. 1991 relative à l’approbation
 d’actes législatifs des cantons par la Confédération (RS 172.068).
 
-44
+45
 
-Admission des personnes et des véhicules
+741.51
+
+Circulation routière
 
 2
 21
@@ -3159,8 +3210,6 @@ Art. 71
 
 Principes
 
-741.51
-
 1 Le permis de circulation et les plaques seront délivrés:
 
 a.
@@ -3173,17 +3222,17 @@ si le véhicule répond aux prescriptions sur la construction et l’équipement
 
 c.
 
-si l’impôt prélevé conformément à la Limpauto128 a été acquitté ou si le
+si l’impôt prélevé conformément à la Limpauto132 a été acquitté ou si le
 véhicule en est exonéré;
 
 d.
 
-si le véhicule fabriqué à l’étranger a été dédouané ou libéré du dédouanement.129
+si le véhicule fabriqué à l’étranger a été dédouané ou libéré du dédouanement.133
 
 2 Une autorisation de l’administration des douanes n’est pas nécessaire pour délivrer
 
 des permis de circulation à court terme et des permis de circulation collectifs ainsi
-que les plaques correspondantes (art. 20 à 26 OAV130).
+que les plaques correspondantes (art. 20 à 26 OAV134).
 3 L’immatriculation provisoire des véhicules est régie par les art. 16 à 19 OAV.
 4 Les conducteurs doivent toujours être porteurs de l’original du permis de circula-
 
@@ -3191,7 +3240,7 @@ tion, à moins qu’un duplicata ne leur ait été délivré. Les conducteurs de
 automobiles agricoles ne sont pas tenus d’être porteurs du permis de circulation
 lorsqu’ils effectuent des courses entre la ferme, les champs ou la forêt; il en va de
 même des conducteurs de remorques des services du feu ou de la protection civile
-qui effectuent des courses sur le territoire de la commune.131
+qui effectuent des courses sur le territoire de la commune.135
 Art. 72
 
 Exceptions
@@ -3206,29 +3255,29 @@ b.
 
 les voitures à bras équipées d’un moteur;
 
-c.132 les remorques suivantes, à l’exception des remorques spéciales:
+c.136 les remorques suivantes, à l’exception des remorques spéciales:
 1. les remorques agricoles dont la vitesse maximale est de 30 km/h, lorsqu’elles sont tirées par des tracteurs ou des véhicules automobiles dont
 la vitesse maximale ne dépasse pas 30 km/h, de par leur construction,
 2. les remorques agricoles dont la vitesse maximale est de 30 km/h et dont
 le poids garanti n’excède pas 1500 kg, attelées à des véhicules automobiles dont la vitesse maximale excède 30 km/h, de par leur construction, et dont toutes les roues sont motrices,
-128
-129
+132
+133
 
 RS 641.51
 Nouvelle teneur selon le ch. 5 de l’annexe à l’O du 20 nov. 1996 sur l’imposition des
 véhicules automobiles, en vigueur depuis le 1er janv. 1997 (RS 641.511).
-130 RS 741.31
-131 Nouvelle teneur selon le ch. III de l’O du 7 avril 1982 (RO 1982 531).
-132 Nouvelle teneur selon le ch. 3 de l’annexe 1 à l’O du 2 sept. 1998 (RO 1998 2352).
+134 RS 741.31
+135 Nouvelle teneur selon le ch. III de l’O du 7 avril 1982 (RO 1982 531).
+136 Nouvelle teneur selon le ch. 3 de l’annexe 1 à l’O du 2 sept. 1998 (RO 1998 2352).
 
-45
+46
 
-741.51
-
-Circulation routière
+Admission des personnes et des véhicules
 
 3.
 4.
+
+741.51
 
 les remorques attelées à des chariots à moteur et à des chariots de travail,
 les remorques et les essieux porteurs attelés à des monoaxes.
@@ -3247,35 +3296,33 @@ f.
 
 les chariots de dépannage;
 
-g.133 les conteneurs montés sur roues; l’autorisation de les remorquer de ou à destination de la gare de transbordement est établie pour le véhicule tracteur et
+g.137 les conteneurs montés sur roues; l’autorisation de les remorquer de ou à destination de la gare de transbordement est établie pour le véhicule tracteur et
 limitée à certains genres de conteneurs;
-h.134 les véhicules automobiles remorqués;
-i.135 les véhicules transportés sur une voiture automobile de transport ou une remorque et que l’on conduit pour les charger et les décharger, si le détenteur
+h.138 les véhicules automobiles remorqués;
+i.139 les véhicules transportés sur une voiture automobile de transport ou une remorque et que l’on conduit pour les charger et les décharger, si le détenteur
 du véhicule de transport a conclu une assurance au sens de l’art. 27, al. 1,
-OAV136;
-j.137 les véhicules que des entreprises de la branche automobile déplacent dans le
+OAV140;
+j.141 les véhicules que des entreprises de la branche automobile déplacent dans le
 périmètre de l’entreprise, si tant est qu’une assurance au sens de l’art. 27,
 al. 1, OAV, a été conclue;
-k.138 les cyclomoteurs légers;
-l.139 les chaises d’invalides à propulsion électrique dont la vitesse maximale
+k.142 les cyclomoteurs légers;
+l.143 les chaises d’invalides à propulsion électrique dont la vitesse maximale
 n’excède pas 10 km/h.
 2 Un signe distinctif d’assurance selon l’art. 37 OAV est exigé pour les véhicules
 
-mentionnés à l’al. 1, let. a, b, k et l. 140
+mentionnés à l’al. 1, let. a, b, k et l. 144
 3 Si l’attestation d’assurance a été déposée, les cantons peuvent, par l’envoi d’une con-
 
 vocation, autoriser qu’un véhicule soit amené à l’expertise par le chemin le plus court.
 
-133
-134
-135
-136
 137
 138
 139
 140
-
-46
+141
+142
+143
+144
 
 Abrogée par le ch. III de l’O du 7 avril 1982 (RO 1982 531). Nouvelle teneur selon le
 ch. II 4 de l’O du 7 mars 1994 (RO 1994 816).
@@ -3292,7 +3339,11 @@ Introduite par le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 1er avr
 Nouvelle teneur selon le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 1er avril 2003
 (RO 2002 3259).
 
-Admission des personnes et des véhicules
+47
+
+741.51
+
+Circulation routière
 
 212
 
@@ -3301,8 +3352,6 @@ Permis de circulation
 Art. 73
 
 Genres de permis
-
-741.51
 
 Les genres de permis de circulation sont les suivants;
 a.
@@ -3349,28 +3398,28 @@ pour la nouvelle immatriculation de véhicules qui ont changé de canton de
 stationnement ou de détenteur:
 1. l’ancien permis de circulation,
 2. en cas de changement du détenteur d’un véhicule non dédouané, une
-autorisation des autorités douanières établie au nom du nouveau détenteur.141
+autorisation des autorités douanières établie au nom du nouveau détenteur.145
 
 2 La personne qui demande un permis à court terme n’a pas besoin d’être détentrice
 
 du véhicule, et il n’est pas nécessaire que ce dernier soit immatriculé dans le canton
-de stationnement.142
+de stationnement.146
 3 Le permis de circulation collectif est délivré par le canton dans lequel l’entreprise a
 
 son siège; il est établi au nom de l’entreprise ou de son chef responsable.
 
-141
+145
 
 Nouvelle teneur selon le ch. 5 de l’annexe à l’O du 20 nov. 1996 sur l’imposition des
 véhicules automobiles, en vigueur depuis le 1er janv. 1997 (RS 641.511).
-142 Nouvelle teneur selon le ch. I de l’O du 11 avril 2001, en vigueur depuis le 1er juin 2001
+146 Nouvelle teneur selon le ch. I de l’O du 11 avril 2001, en vigueur depuis le 1er juin 2001
 (RO 2001 1387).
 
-47
+48
+
+Admission des personnes et des véhicules
 
 741.51
-
-Circulation routière
 
 4 Le permis pour les véhicules de remplacement peut être aussi délivré par le canton
 dans lequel le véhicule original est devenu inutilisable et le véhicule de remplacement a été pris en charge.
@@ -3392,21 +3441,21 @@ signé par le constructeur ou l’importateur.
 directement un véhicule pour leur usage personnel. Dans ce cas, l’expert de la circulation remplit le rapport d’expertise lors de l’expertise individuelle du véhicule.
 3 Un rapport d’expertise spécial (form. 13.20 B) est nécessaire pour annoncer les
 
-modifications techniques apportées à un véhicule (art. 34, al. 2, OETV143).144
+modifications techniques apportées à un véhicule (art. 34, al. 2, OETV147).148
 4 Les rapports d’expertise ou leur contenu, ainsi que les renseignements techniques
 
 annexés doivent être conservés par l’autorité pendant quinze ans à dater de la première mise en circulation des véhicules.
 5 En accord avec les cantons, l’autorité compétente du DDPS et la Direction géné-
 
 rale des douanes, l’OFROU définit le contenu du rapport d’expertise et publie des
-instructions sur la manière de le remplir.145
-Art. 76146
+instructions sur la manière de le remplir.149
+Art. 76150
 
 Contrôle du dédouanement et de l’imposition
 
 1 Le rapport d’expertise (form. 13.20 A) muni du sceau de la douane sert d’attesta-
 
-tion de dédouanement et d’imposition conformément à la Limpauto147.
+tion de dédouanement et d’imposition conformément à la Limpauto151.
 2 Le droit d’utiliser en Suisse un véhicule non dédouané et non imposé doit se fonder
 
 sur une autorisation des autorités douanières.
@@ -3415,25 +3464,24 @@ sur une autorisation des autorités douanières.
 res de véhicules pour lesquels l’attestation du dédouanement ou de l’imposition
 selon l’al. 1 ou l’autorisation selon l’al. 2 ne sont pas nécessaires.
 
-143
-144
+147
+148
 
 RS 741.41
 Nouvelle teneur selon le ch. II 10 de l’annexe 1 à l’O du 19 juin 1995 concernant les
 exigences techniques requises pour les véhicules routiers, en vigueur depuis le
 1er oct. 1995 (RS 741.41).
-145 Nouvelle teneur selon le ch. I de l’O du 3 sept. 2003 (RO 2003 3373).
-146 Nouvelle teneur selon le ch. 5 de l’annexe à l’O du 20 nov. 1996 sur l’imposition des
+149 Nouvelle teneur selon le ch. I de l’O du 3 sept. 2003 (RO 2003 3373).
+150 Nouvelle teneur selon le ch. 5 de l’annexe à l’O du 20 nov. 1996 sur l’imposition des
 véhicules automobiles, en vigueur depuis le 1er janv. 1997 (RS 641.511).
-147 RS 641.51
+151 RS 641.51
 
-48
-
-Admission des personnes et des véhicules
-
-Art. 77
+49
 
 741.51
+Art. 77
+
+Circulation routière
 
 Lieu de stationnement
 
@@ -3468,7 +3516,7 @@ considéré comme détenteur celui qui possède effectivement et durablement le 
 propre intérêt.
 1bis Lorsque plusieurs personnes sont détentrices d’un véhicule, elles sont tenues
 d’indiquer à l’autorité d’immatriculation la personne responsable qui sera inscrite
-dans le permis de circulation en qualité de détenteur.148
+dans le permis de circulation en qualité de détenteur.152
 2 L’autorité cantonale n’examine la qualité de détenteur qu’en cas de doute, notam-
 
 ment lorsque l’attestation d’assurance n’est pas établie au nom de celui qui demande
@@ -3484,33 +3532,33 @@ de circulation collectif ont une durée de validité illimitée.
 2 La durée de validité du permis pour les véhicules de remplacement, du permis de
 
 circulation pour l’immatriculation provisoire des véhicules et du permis à court
-terme est régie par l’OAV149. En ce qui concerne la validité de l’autorisation spéciale, c’est l’OCR150 qui fait foi.
+terme est régie par l’OAV153. En ce qui concerne la validité de l’autorisation spéciale, c’est l’OCR154 qui fait foi.
 3 Dans les limites de l’art. 17 OAV, la durée de validité du permis de circulation
 
 pour l’immatriculation provisoire des véhicules non dédouanés ne peut être fixée ou
 prorogée au-delà de celle de l’autorisation douanière que lorsque celle-ci le prévoit
 expressément.
 
-148
+152
 
 Introduit par le ch. I de l’O du 28 avril 2004, en vigueur depuis le 1er janv. 2005
 (RO 2004 2853).
-149 RS 741.31
-150 RS 741.11
+153 RS 741.31
+154 RS 741.11
 
-49
+50
 
-741.51
-
-Circulation routière
+Admission des personnes et des véhicules
 
 Art. 80
+
+741.51
 
 Inscriptions
 
 1 Sont réputées conditions spéciales au sens des art. 10, al. 3, et 96, ch. 1, al. 3,
 
-LCR:151
+LCR:155
 a.
 
 les décisions de l’autorité inscrites dans le permis de circulation ou dans
@@ -3522,11 +3570,11 @@ b.
 les inscriptions fixant le maximum autorisé pour les poids et dimensions des
 véhicules;
 
-c.152 les inscriptions relatives au nombre de places.
+c.156 les inscriptions relatives au nombre de places.
 2 Doit être inscrite dans le permis de circulation l’affectation d’un véhicule au trans-
 
-port professionnel de personnes selon l’art. 3, OTR 2153; font exception les véhicules
-énoncés à l’art. 4, al. 1, let. d, OTR 2.154
+port professionnel de personnes selon l’art. 3, OTR 2157; font exception les véhicules
+énoncés à l’art. 4, al. 1, let. d, OTR 2.158
 3 Le permis de circulation des véhicules spéciaux mentionnera l’obligation de pos-
 
 séder une autorisation spéciale. S’il s’agit de véhicules destinés à tirer des remorques
@@ -3538,11 +3586,11 @@ l’autorité».
 son véhicule à des tiers peut demander à l’autorité d’immatriculation, au moyen
 d’une formule officielle, qu’un changement de détenteur requière son assentiment ou
 celui d’une autre personne mentionnée sur la formule. L’autorité d’immatriculation
-inscrit cette restriction dans le permis de circulation.155
+inscrit cette restriction dans le permis de circulation.159
 5 L’autorité d’immatriculation conserve la formule dans sa forme originale ou d’une
 
-autre manière reproductible tant que l’inscription subsiste.156
-Art. 81157
+autre manière reproductible tant que l’inscription subsiste.160
+Art. 81161
 
 Annulation
 
@@ -3550,16 +3598,14 @@ Annulation
 
 détenteur doit faire annuler par l’autorité le permis de circulation et, le cas échéant,
 son duplicata. Si le détenteur omet de remplir cette obligation, les plaques mentionnées dans le permis ne lui sont plus attribuées, sauf s’il fournit la preuve que le véhicule a été démoli ou immatriculé au nom d’un autre détenteur.
-151
-152
-153
-154
-
 155
 156
 157
+158
 
-50
+159
+160
+161
 
 Nouvelle teneur selon le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 1er avril 2003
 (RO 2002 3259).
@@ -3576,9 +3622,11 @@ Introduit par le ch. I de l’O du 11 avril 2001, en vigueur depuis le 1er juin 
 Nouvelle teneur selon le ch. I de l’O du 11 avril 2001, en vigueur depuis le 1er juin 2001
 (RO 2001 1387).
 
-Admission des personnes et des véhicules
+51
 
 741.51
+
+Circulation routière
 
 2 Lorsqu’un permis de circulation contenant une inscription selon l’art. 80, al. 4, est
 
@@ -3613,7 +3661,7 @@ Sortes de plaques
 
 1 L’autorité délivre:
 
-a.158 des plaques avec lettres et chiffres noirs sur fond blanc pour les voitures
+a.162 des plaques avec lettres et chiffres noirs sur fond blanc pour les voitures
 automobiles, les motocycles, les quadricycles à moteur et les tricycles à
 moteur, les monoaxes et les remorques;
 b.
@@ -3624,10 +3672,14 @@ c.
 
 des plaques avec lettres et chiffres noirs sur fond brun clair pour les véhicules spéciaux;
 
-d.159 des plaques avec lettres et chiffres noirs sur fond vert clair pour les véhicules
+d.163 des plaques avec lettres et chiffres noirs sur fond vert clair pour les véhicules
 agricoles;
-e.160 des plaques avec lettres et chiffres noirs sur fond jaune pour les motocycles
+e.164 des plaques avec lettres et chiffres noirs sur fond jaune pour les motocycles
 légers et les quadricycles légers à moteur;
+
+162
+163
+
 f.
 
 des plaques avec lettres et chiffres blancs sur fond gris noir pour les véhicules de l’armée; si ces plaques ne peuvent être fixées de manière appropriée,
@@ -3636,42 +3688,39 @@ un champ gris noir;
 
 g.
 
-...161
-
-158
-159
+...165
 
 Nouvelle teneur selon le ch. 3 de l’annexe 1 à l’O du 2 sept. 1998 (RO 1998 2352).
 Nouvelle teneur selon le ch. II 10 de l’annexe 1 à l’O du 19 juin 1995 concernant les
 exigences techniques requises pour les véhicules routiers, en vigueur depuis le
 1er oct. 1995 (RS 741.41).
-160 Nouvelle teneur selon le ch. II 10 de l’annexe 1 à l’O du 19 juin 1995 concernant les
+164 Nouvelle teneur selon le ch. II 10 de l’annexe 1 à l’O du 19 juin 1995 concernant les
 exigences techniques requises pour les véhicules routiers, en vigueur depuis le
 1er oct. 1995 (RS 741.41).
-161 Abrogée par le ch. II 10 de l’annexe 1 à l’O du 19 juin 1995 concernant les exigences
+165 Abrogée par le ch. II 10 de l’annexe 1 à l’O du 19 juin 1995 concernant les exigences
 techniques requises pour les véhicules routiers (RS 741.41).
 
-51
+52
+
+Admission des personnes et des véhicules
 
 741.51
-
-Circulation routière
 
 2 Les plaques suivantes sont munies d’un signe spécial:
 
 a.
 
-les plaques pour l’immatriculation provisoire selon l’art. 18 OAV162;
+les plaques pour l’immatriculation provisoire selon l’art. 18 OAV166;
 
 b.
 
-...163
+...167
 
 c.
 
 les plaques professionnelles portent la lettre «U»;
 
-d.164 les plaques des véhicules dont les détenteurs bénéficient de privilèges et
+d.168 les plaques des véhicules dont les détenteurs bénéficient de privilèges et
 d’immunités diplomatiques ou consulaires portent le sigle «CD», «CC» ou
 «AT» sur fond vert foncé ou bleu foncé.
 3 Si, pour plus de trois mois consécutifs, un véhicule est classé dans une catégorie
@@ -3685,30 +3734,28 @@ Matériau, confection
 1 Les plaques seront en métal inoxydable; elles pourront être munies d’un enduit
 
 réfléchissant. L’OFROU peut autoriser l’utilisation d’autres matériaux appropriés et
-fixer des exigences minimales pour le matériel réfléchissant.165
+fixer des exigences minimales pour le matériel réfléchissant.169
 2 Les écussons, les lettres et les chiffres seront emboutis de telle manière que leur
 
-relief ait 1,5 mm de hauteur. Les écussons doivent correspondre au modèle officiel.166
+relief ait 1,5 mm de hauteur. Les écussons doivent correspondre au modèle officiel.170
 3 Les plaques, dont les coins doivent être arrondis (rayon 1 cm), auront les dimen-
 
 sions suivantes:
-a.167 la plaque avant des voitures automobiles, ainsi que la plaque des monoaxes,
+a.171 la plaque avant des voitures automobiles, ainsi que la plaque des monoaxes,
 des véhicules agricoles et des remorques de travail auront une longueur de
 30 cm et une hauteur de 8 cm;
-b.168 la plaque arrière des voitures automobiles, ainsi que la plaque des remorques
+b.172 la plaque arrière des voitures automobiles, ainsi que la plaque des remorques
 de transport attelées à des voitures automobiles, auront soit 30 cm de longueur et 16 de hauteur (format haut) soit 50 cm de longueur et 11 cm de hauteur (format long);
 
-162
-163
-164
-
-165
 166
 167
-
 168
 
-52
+169
+170
+171
+
+172
 
 RS 741.31
 Abrogée par le ch. I de l’O du 11 avril 2001 (RO 2001 1387).
@@ -3722,20 +3769,21 @@ exigences techniques requises pour les véhicules routiers, en vigueur depuis le
 1er oct. 1995 (RS 741.41).
 Nouvelle teneur selon le ch. 3 de l’annexe 1 à l’O du 2 sept. 1998 (RO 1998 2352).
 
-Admission des personnes et des véhicules
+53
 
 741.51
 
-c.169 la plaque des motocycles, des motocycles légers, des quadricycles légers à
+Circulation routière
+
+c.173 la plaque des motocycles, des motocycles légers, des quadricycles légers à
 moteur, des quadricycles à moteur et des tricycles à moteur ainsi que la plaque de
 leurs remorques auront une longueur de 18 cm et une hauteur de 14 cm.
 4 L’OFROU peut fixer un format diffèrent pour les plaques destinées aux véhicules dont
-
 les détenteurs bénéficient des privilèges et immunités diplomatiques ou consulaires.
 5 Pour les remorques militaires, le format de la plaque portant deux lignes d’inscriptions
 
 correspond au format des plaques de motocycles; s’il n’y a qu’une seule ligne
-d’inscriptions, il correspond au format de la plaque avant des voitures automobiles.170
+d’inscriptions, il correspond au format de la plaque avant des voitures automobiles.174
 Art. 84
 
 Système de numérotation
@@ -3796,58 +3844,53 @@ VD
 VS
 NE
 GE
-JU171
+JU175
 
 2 Les plaques des voitures automobiles, des monoaxes et des remorques d’une part,
 
 et celles des motocycles, des quadricycles à moteur et des tricycles à moteur d’autre
-part, ainsi que chaque genre de plaque, suivant sa couleur et ses caractéristiques spéciales, seront numérotées séparément, en règle générale à partir du chiffre 1.172
+part, ainsi que chaque genre de plaque, suivant sa couleur et ses caractéristiques spéciales, seront numérotées séparément, en règle générale à partir du chiffre 1.176
 3 Les plaques de la Confédération portent seulement l’écusson fédéral et se distin-
 
 guent par les lettres et chiffres suivants:
-A1 ...
-A2 ...
-A3 ...
-A4 ...
+A1 ... = Département fédéral des affaires étrangères
+A2 ... = Département fédéral de l’intérieur
+A3 ... = Département fédéral de justice et police
 
-= Département fédéral des affaires étrangères
-= Département fédéral de l’intérieur
-= Département fédéral de justice et police
-= Département fédéral de la défense, de la protection de la population et
-
-169
+173
 
 Nouvelle teneur selon le ch. II 10 de l’annexe 1 à l’O du 19 juin 1995 concernant les
 exigences techniques requises pour les véhicules routiers, en vigueur depuis le
 1er oct. 1995 (RS 741.41).
-170 Nouvelle teneur selon le ch. II 10 de l’annexe 1 à l’O du 19 juin 1995 concernant les
+174 Nouvelle teneur selon le ch. II 10 de l’annexe 1 à l’O du 19 juin 1995 concernant les
 exigences techniques requises pour les véhicules routiers, en vigueur depuis le
 1er oct. 1995 (RS 741.41).
-171 Canton introduit par le ch. I de l’O du 15 nov. 1978, en vigueur depuis le 1er janv. 1979
+175 Canton introduit par le ch. I de l’O du 15 nov. 1978, en vigueur depuis le 1er janv. 1979
 (RO 1978 1805).
-172 Nouvelle teneur selon le ch. II 10 de l’annexe 1 à l’O du 19 juin 1995 concernant les
+176 Nouvelle teneur selon le ch. II 10 de l’annexe 1 à l’O du 19 juin 1995 concernant les
 exigences techniques requises pour les véhicules routiers, en vigueur depuis le
 1er oct. 1995 (RS 741.41).
 
-53
+54
+
+Admission des personnes et des véhicules
 
 741.51
 
-Circulation routière
-
+A4 ... = Département fédéral de la défense, de la protection de la population et
 des sports
 A5 ... = Département fédéral des finances
-A6 ... = Département fédéral de l’économie173
+A6 ... = Département fédéral de l’économie177
 A7 ... = Département fédéral de l’environnement, des transports, de l’énergie et
 de la communication
 A8 ... = Chancellerie fédérale
-P ... = La Poste Suisse et Chemins de fer fédéraux174
-M ... = Véhicules militaires.175
+P ... = La Poste Suisse et Chemins de fer fédéraux178
+M ... = Véhicules militaires.179
 4 Les plaques destinées aux véhicules dont les détenteurs bénéficient de privilèges et
 
 d’immunités diplomatiques ou consulaires sont dépourvues d’écussons mais portent
-en noir les lettres du canton.176 Le sigle et les lettres peuvent être appliqués de
-manière indélébile par un procédé photographique.177 Les chiffres et le point peuvent être appliqués selon ce même procédé ou consister en pièces d’aluminium
+en noir les lettres du canton.180 Le sigle et les lettres peuvent être appliqués de
+manière indélébile par un procédé photographique.181 Les chiffres et le point peuvent être appliqués selon ce même procédé ou consister en pièces d’aluminium
 découpées et rivées sur la plaque. Le premier des deux groupes de chiffres séparés
 par un point sert de numéro d’ordre au sein de chaque mission, poste, délégation ou
 organisation, et le second désigne le pays lui-même ou l’organisation. Les plus petits
@@ -3859,26 +3902,23 @@ Disposition, caractères
 1 Sur la plaque avant des voitures automobiles et sur la plaque des monoaxes, des
 
 véhicules agricoles et des remorques de travail, il faut inscrire de gauche à droite les
-lettres attribuées, un point à mi-hauteur, puis le numéro.178
+lettres attribuées, un point à mi-hauteur, puis le numéro.182
 2 Sur la plaque arrière de format haut des voitures automobiles ainsi que sur la pla-
 
 que des motocycles, des motocycles légers, des quadricycles légers à moteur, des
 quadricycles à moteur et des tricycles à moteur, des remorques de transport et des
 remorques spéciales doivent figurer, dans la partie supérieure, de gauche à droite
-l’écusson fédéral, le sigle du canton et l’écusson cantonal puis, dans la partie inférieure, le numéro.179 Sur la plaque arrière de format long des voitures automobiles et
-173
-174
-175
-
-176
+l’écusson fédéral, le sigle du canton et l’écusson cantonal puis, dans la partie infé-
 
 177
-
 178
-
 179
 
-54
+180
+
+181
+
+182
 
 Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
 Nouvelle teneur de la ligne selon le ch. II 47 de l’O du 1er déc. 1997, en vigueur depuis le
@@ -3895,30 +3935,30 @@ depuis le 1er oct. 1995 (RS 741.41).
 Nouvelle teneur selon le ch. II 10 de l’annexe 1 à l’O du 19 juin 1995 concernant les
 exigences techniques requises pour les véhicules routiers, en vigueur depuis le
 1er oct. 1995 (RS 741.41).
-Nouvelle teneur selon le ch. II 10 de l’annexe 1 à l’O du 19 juin 1995 concernant les
-exigences techniques requises pour les véhicules routiers, en vigueur depuis le
-1er oct. 1995 (RS 741.41).
 
-Admission des personnes et des véhicules
+55
 
 741.51
 
+Circulation routière
+
+rieure, le numéro.183 Sur la plaque arrière de format long des voitures automobiles et
 de leurs remorques, doivent figurer de gauche à droite l’écusson fédéral, le sigle du
-canton, un point à mi-hauteur, le numéro et l’écusson cantonal.180
+canton, un point à mi-hauteur, le numéro et l’écusson cantonal.184
 3 Sur la plaque portant deux lignes d’inscriptions, utilisée pour les remorques mili-
 
 taires, les deux premiers chiffres sont inscrits dans la partie supérieure, à côté de la
 lettre attribuée; sur la plaque portant une seule ligne d’inscriptions, on laisse un plus
-grand espace entre le deuxième et le troisième chiffre.181 L’écusson est supprimé.
+grand espace entre le deuxième et le troisième chiffre.185 L’écusson est supprimé.
 4 Sur la plaque avant ainsi que sur la plaque arrière de format long des véhicules uti-
 
 lisés par les représentations diplomatiques ou consulaires, par les délégations permanentes ou les organisations internationales, doivent figurer de gauche à droite le
 champ dans lequel s’inscrit l’un des trois sigles, les lettres du canton et les deux
 groupes de chiffres séparés par un point. Sur la plaque arrière de format haut se
 trouve, dans la partie supérieure, le sigle inscrit dans le champ coloré et les lettres du
-canton puis, dans la partie inférieure, les deux groupes de chiffres.182
+canton puis, dans la partie inférieure, les deux groupes de chiffres.186
 5 L’OFROU fixe l’aspect des caractères ainsi que les dimensions des lettres et des
-chiffres.183
+chiffres.187
 
 Art. 86
 
@@ -3948,31 +3988,42 @@ de carrière.
 3 Le sigle «AT» est destiné aux véhicules automobiles des membres du personnel
 
 administratif et technique des missions diplomatiques.
+
+183
+
+184
+185
+
+186
+
+187
+
+56
+
+Nouvelle teneur selon le ch. II 10 de l’annexe 1 à l’O du 19 juin 1995 concernant les
+exigences techniques requises pour les véhicules routiers, en vigueur depuis le
+1er oct. 1995 (RS 741.41).
+Nouvelle teneur selon le ch. I de l’O du 15 avril 1987 (RO 1987 628).
+Nouvelle teneur selon le ch. II 10 de l’annexe 1 à l’O du 19 juin 1995 concernant les
+exigences techniques requises pour les véhicules routiers, en vigueur depuis le
+1er oct. 1995 (RS 741.41).
+Nouvelle teneur selon le ch. II 10 de l’annexe 1 à l’O du 19 juin 1995 concernant les
+exigences techniques requises pour les véhicules routiers, en vigueur depuis le
+1er oct. 1995 (RS 741.41).
+Nouvelle teneur selon le ch. 11 de l’annexe à l’O du 6 déc. 1999 sur l’organisation du
+Département fédéral de l’environnement, des transports, de l’énergie et
+de la communication (RS 172.217.1).
+
+Admission des personnes et des véhicules
+
+741.51
+
 4 L’emploi du sigle «CD» ou «AT» séparé est interdit. Le sigle «CC» séparé n’est
 
 autorisé que sur l’un des véhicules dont est détenteur un chef de poste honoraire
 d’un poste consulaire, à qui le Conseil fédéral a accordé l’exequatur. Le permis de
 circulation de ce véhicule portera la mention «Sigle CC autorisé».
-180
-181
-
-Nouvelle teneur selon le ch. I de l’O du 15 avril 1987 (RO 1987 628).
-Nouvelle teneur selon le ch. II 10 de l’annexe 1 à l’O du 19 juin 1995 concernant les
-exigences techniques requises pour les véhicules routiers, en vigueur depuis le
-1er oct. 1995 (RS 741.41).
-182 Nouvelle teneur selon le ch. II 10 de l’annexe 1 à l’O du 19 juin 1995 concernant les
-exigences techniques requises pour les véhicules routiers, en vigueur depuis le
-1er oct. 1995 (RS 741.41).
-183 Nouvelle teneur selon le ch. 11 de l’annexe à l’O du 6 déc. 1999 sur l’organisation du
-Département fédéral de l’environnement, des transports, de l’énergie et
-de la communication (RS 172.217.1).
-
-55
-
-741.51
 Art. 87
-
-Circulation routière
 
 Délivrance des plaques
 
@@ -3981,7 +4032,7 @@ Délivrance des plaques
 les plaques sont déposées ou retirées depuis plus d’un an, l’attribution d’autres numéros est autorisée; en outre, elle se fait également d’après l’art. 81.
 2 Lorsqu’il perd les plaques, le détenteur doit en informer immédiatement l’autorité,
 
-qui lui délivre alors des plaques ayant un autre numéro; elle peut annoncer le numéro des plaques perdues dans le système de recherches informatisées RIPOL.184
+qui lui délivre alors des plaques ayant un autre numéro; elle peut annoncer le numéro des plaques perdues dans le système de recherches informatisées RIPOL.188
 3 Les fabricants n’ont pas le droit de délivrer des plaques directement aux détenteurs.
 4 Les plaques munies du sigle «CD», «CC» et «AT» sont délivrées en accord avec le
 
@@ -3989,7 +4040,7 @@ Département fédéral des affaires étrangères.
 5 A l’exception des plaques destinées à l’immatriculation provisoire, les plaques
 
 restent la propriété de l’autorité.
-Art. 87a185
+Art. 87a189
 
 Délivrance de plaques munies d’un enduit réfléchissant
 
@@ -4002,7 +4053,7 @@ demande.
 
 Véhicules servant aux examens et aux écoles de conduite
 
-Art. 88186
+Art. 88190
 
 Véhicules servant aux examens
 
@@ -4010,7 +4061,22 @@ Véhicules servant aux examens
 2 Les véhicules servant aux examens ne doivent pas être munis d’accessoires inha-
 
 bituels facilitant la conduite.
-Art. 88a187
+
+188
+
+Nouvelle teneur selon le ch. I de l’O du 11 avril 2001, en vigueur depuis le 1er juin 2001
+(RO 2001 1387).
+189 Introduit par le ch. I de l’O du 15 avril 1987 (RO 1987 628).
+190 Nouvelle teneur selon le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 1er avril 2003
+(RO 2002 3259).
+
+57
+
+741.51
+
+Circulation routière
+
+Art. 88a191
 
 Véhicules particuliers servant aux examens
 
@@ -4018,29 +4084,12 @@ Véhicules particuliers servant aux examens
 
 tifs propres à faciliter le changement de vitesses ou dont l’énergie est fournie par une
 batterie électrique, le candidat n’a le droit de conduire que les véhicules correspondants.
-
-184
-
-Nouvelle teneur selon le ch. I de l’O du 11 avril 2001, en vigueur depuis le 1er juin 2001
-(RO 2001 1387).
-185 Introduit par le ch. I de l’O du 15 avril 1987 (RO 1987 628).
-186 Nouvelle teneur selon le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 1er avril 2003
-(RO 2002 3259).
-187 Introduit par le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 1er avril 2003
-(RO 2002 3259).
-
-56
-
-Admission des personnes et des véhicules
-
-741.51
-
 2 Lorsque l’examen pratique de la sous-catégorie A1 est passé sur un motocycle dont
 
 la vitesse est limitée à 45 km/h, le candidat n’a le droit de conduire que les motocycles correspondants.
 3 Les restrictions seront inscrites dans le permis de conduire (art. 24b).
 
-Art. 89188
+Art. 89192
 
 Véhicules servant aux écoles de conduite
 
@@ -4068,12 +4117,14 @@ criptions concernant les cycles.
 2 Les cyclomoteurs sont admis à circuler s’ils sont munis du permis de circulation
 
 pour cyclomoteurs et d’une plaque de contrôle valable, telle qu’elle est mentionnée
-dans le permis de circulation.189
+dans le permis de circulation.193
 Art. 91
 
 Permis de circulation
 
 1 Le permis de circulation est délivré:
+
+191
 
 a.
 
@@ -4084,7 +4135,19 @@ b.
 
 lorsque le véhicule présenté est conforme au type reconnu;
 
+Introduit par le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 1er avril 2003
+(RO 2002 3259).
+192 Nouvelle teneur selon le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 1er avril 2003
+(RO 2002 3259).
+193 Nouvelle teneur selon le ch. 3 de l’annexe 1 à l’O du 2 sept. 1998 (RO 1998 2352).
+
+58
+
+Admission des personnes et des véhicules
+
 c.
+
+741.51
 
 lorsque la preuve a été fournie que le cyclomoteur construit à l’étranger est
 dédouané ou libéré du dédouanement.
@@ -4093,22 +4156,9 @@ dédouané ou libéré du dédouanement.
 
 moteurs a été effectué chez le fabricant ou l’importateur selon l’art. 92 ou après une
 expertise individuelle selon l’art. 93. Sa validité est illimitée.
-
-188
-
-Nouvelle teneur selon le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 1er avril 2003
-(RO 2002 3259).
-189 Nouvelle teneur selon le ch. 3 de l’annexe 1 à l’O du 2 sept. 1998 (RO 1998 2352).
-
-57
-
-741.51
-
-Circulation routière
-
 3 En cas de contrôle par groupe, c’est l’autorité d’immatriculation du canton où se
 
-trouve l’entreprise qui est compétente pour délivrer le permis de circulation. ...190
+trouve l’entreprise qui est compétente pour délivrer le permis de circulation. ...194
 4 Le cyclomotoriste doit toujours être porteur du permis de circulation.
 
 Art. 92
@@ -4149,25 +4199,24 @@ douanière.
 2 Les cyclomoteurs usagés dont le permis de circulation et la plaque ont été retirés
 
 par l’autorité ou dont le permis de circulation a été égaré seront expertises individuellement par un expert de la circulation avant leur réadmission. Le contrôle du
-dédouanement191 n’a pas lieu si le véhicule porte des traces distinctes d’utilisation
+dédouanement195 n’a pas lieu si le véhicule porte des traces distinctes d’utilisation
+194
+195
+
+Phrase abrogée par le ch. I de l’O du 11 avril 2001 (RO 2001 1387).
+RO 1977 138
+
+59
+
+741.51
+
+Circulation routière
+
 ou si le détenteur peut prouver que le véhicule a été acheté en Suisse ou dans la
 Principauté de Liechtenstein.
 3 Si un moteur auxiliaire est monté après coup sur un cycle, l’autorité cantonale
 délivre le permis de circulation lorsqu’elle a constaté, à la suite d’une expertise, que
 le véhicule est conforme aux exigences fixées pour les cyclomoteurs.
-
-190
-191
-
-58
-
-Phrase abrogée par le ch. I de l’O du 11 avril 2001 (RO 2001 1387).
-RO 1977 138
-
-Admission des personnes et des véhicules
-
-741.51
-
 4 Dans les cas prévus aux alinéas 1 à 3, l’autorité d’immatriculation porte toutes les
 
 inscriptions nécessaires dans le permis de circulation et atteste que le véhicule est
@@ -4185,11 +4234,11 @@ Plaque de contrôle
 1 Lorsque les cyclomoteurs sont contrôlés par groupe, la plaque de contrôle est déli-
 
 vrée par le canton du lieu de stationnement, si le détenteur présente le permis de circulation prévu à l’art. 92, al. 3, de la présente ordonnance et l’attestation d’assurance
-exigée par l’art. 38, al. 2 OAV192.
+exigée par l’art. 38, al. 2 OAV196.
 2 Lorsque les cyclomoteurs sont contrôlés individuellement, le canton du lieu de sta-
 
 tionnement délivre la plaque et le permis de circulation, si le détenteur présente
-l’attestation d’assurance exigée par l’art. 38, al. 2, OAV193.
+l’attestation d’assurance exigée par l’art. 38, al. 2, OAV197.
 3 Les plaques pour cyclomoteurs sont délivrées à partir du 1er janvier de l’année
 
 indiquée sur la plaque; elles restent valables jusqu’au 31 mai de l’année suivante.
@@ -4198,43 +4247,42 @@ indiquée sur la plaque; elles restent valables jusqu’au 31 mai de l’année 
 inscrira le numéro de la plaque dans le permis de circulation. Sur
 demande du détenteur, le même numéro de plaque sera inscrit dans les permis de circulation d’autres cyclomoteurs du même détenteur, dont le lieu de stationnement est
 situé dans le même canton. Le signe distinctif d’assurance ne sera collé que dans un
-seul permis de circulation. Le cyclomotoriste doit être porteur de ce permis de circulation en plus du permis du cyclomoteur utilisé.194
+seul permis de circulation. Le cyclomotoriste doit être porteur de ce permis de circulation en plus du permis du cyclomoteur utilisé.198
 
 5 Il n’est pas nécessaire de présenter une nouvelle attestation d’assurance:
 
 a.
 
+196
+
 pour transférer la plaque d’un cyclomoteur inutilisable (art. 9, al. 2, OAV),
 sur un cyclomoteur de remplacement en parfait état de fonctionnement, sans
 autorisation officielle et pendant trente jours au plus;
 
+RS 741.31. Nouvelle référence selon le ch. II de l’O du 24 mai 1989, en vigueur depuis le
+1er janv. 1990 (RO 1989 1189).
+197 Nouvelle référence selon le ch. II de l’O du 24 mai 1989, en vigueur depuis le
+1er janv. 1990 (RO 1989 1189).
+198 Nouvelle teneur selon le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 1er avril 2003
+(RO 2002 3259).
+
+60
+
+Admission des personnes et des véhicules
+
 b.
+
+741.51
 
 pour attribuer, en cas de changement de véhicule, la plaque du cyclomoteur
 retiré de la circulation à un autre cyclomoteur appartenant au même détenteur.
 
 6 Les plaques de contrôle pour cyclomoteurs ont 14 cm de hauteur et 10 cm de largeur. Elles sont en métal inoxydable recouvert d’une matière réfléchissante jaune.
 Sur le tiers supérieur, figurent en noir et en relief, à gauche les deux lettres attribuées
-
-192
-
-RS 741.31. Nouvelle référence selon le ch. II de l’O du 24 mai 1989, en vigueur depuis le
-1er janv. 1990 (RO 1989 1189).
-193 Nouvelle référence selon le ch. II de l’O du 24 mai 1989, en vigueur depuis le
-1er janv. 1990 (RO 1989 1189).
-194 Nouvelle teneur selon le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 1er avril 2003
-(RO 2002 3259).
-
-59
-
-741.51
-
-Circulation routière
-
 au canton et, à droite, les deux derniers chiffres du millésime; figure de même sur la
 partie inférieure un numéro de trois, cinq ou six chiffres.
 7 L’OFROU fixe l’aspect des caractères ainsi que les dimensions des lettres et des
-chiffres.195
+chiffres.199
 
 Art. 95
 
@@ -4268,14 +4316,25 @@ Cyclomoteurs de la Confédération et des cantons
 1 Pour l’immatriculation des cyclomoteurs de la Confédération, les règles spéciales
 
 suivantes sont applicables:
-
-195
-
 a.
 
 les plaques de contrôle sont délivrées par les services compétents pour délivrer les signes distinctifs de cycles et portent des lettres conformes à celles
-de ces signes distinctifs (annexe 3 OAV196). Leur durée de validité est illimitée; doivent figurer de gauche à droite, sur le tiers supérieur, une croix fédérale et les lettres attribuées au véhicule;
+de ces signes distinctifs (annexe 3 OAV200). Leur durée de validité est illimi-
 
+199
+
+Nouvelle teneur selon le ch. 11 de l’annexe à l’O du 6 déc. 1999 sur l’organisation du
+Département fédéral de l’environnement, des transports, de l’énergie et
+de la communication (RS 172.217.1).
+200 RS 741.31
+
+61
+
+741.51
+
+Circulation routière
+
+tée; doivent figurer de gauche à droite, sur le tiers supérieur, une croix fédérale et les lettres attribuées au véhicule;
 b.
 
 l’attestation d’assurance n’est pas nécessaire;
@@ -4284,17 +4343,6 @@ c.
 
 les permis de circulation ne doivent pas accompagner le véhicule; ils seront
 déposés auprès du service qui les délivre.
-
-Nouvelle teneur selon le ch. 11 de l’annexe à l’O du 6 déc. 1999 sur l’organisation du
-Département fédéral de l’environnement, des transports, de l’énergie et
-de la communication (RS 172.217.1).
-196 RS 741.31
-
-60
-
-Admission des personnes et des véhicules
-
-741.51
 
 2 Les cyclomoteurs des cantons, pour lesquels une assurance-responsabilité civile
 
@@ -4312,7 +4360,7 @@ de circulation ni d’une plaque de contrôle ou d’un signe distinctif d’ass
 Expertises des véhicules
 ...
 
-Art. 98 à 104197
+Art. 98 à 104201
 
 242
 
@@ -4322,34 +4370,20 @@ Art. 105
 1 Sont réputées expertises individuelles les expertises qui précédent la première
 
 immatriculation, ainsi que les contrôles subséquents.
-2 et 3 ...198
-4 Sous réserve des art. 29 à 31 OETV199, les expertises individuelles faites par une
-
+2 et 3 ...202
+4 Sous réserve des art. 29 à 31 OETV203, les expertises individuelles faites par une
 autorité d’immatriculation seront reconnues par les autres. Sont également reconnus
 les contrôles de véhicules effectués par des fournisseurs (art. 32 OETV), lorsque ces
-derniers fournissent la preuve que le canton de stationnement les a habilités à effectuer le contrôle garage.200 201
+derniers fournissent la preuve que le canton de stationnement les a habilités à effectuer le contrôle garage.204 205
 
-25
-251
-
-Mesures administratives
-Retrait des permis de circulation
-
-Art. 106
-
-Motifs de retrait
-
-1 Le permis de circulation doit être retiré:
-
-a.
-197
-198
-199
-200
 201
+202
+203
+204
+205
 
-lorsque les conditions fixées par la LCR ou par les prescriptions d’exécution
-régissant la délivrance du permis ne sont pas remplies;
+62
+
 Abrogés par l’art. 46 de l’O du 19 juin 1995 sur la réception par type des véhicules
 routiers (RS 741.511).
 Abrogés par le ch. II 10 de l’annexe 1 à l’O du 19 juin 1995 concernant les exigences
@@ -4361,12 +4395,28 @@ Nouvelle teneur selon le ch. II 10 de l’annexe 1 à l’O du 19 juin 1995 conc
 exigences techniques requises pour les véhicules routiers, en vigueur depuis le
 1er oct. 1995 (RS 741.41).
 
-61
+Admission des personnes et des véhicules
+
+25
+251
+
+Mesures administratives
+Retrait des permis de circulation
+
+Art. 106
+
+Motifs de retrait
 
 741.51
-b.
 
-Circulation routière
+1 Le permis de circulation doit être retiré:
+
+a.
+
+lorsque les conditions fixées par la LCR ou par les prescriptions d’exécution
+régissant la délivrance du permis ne sont pas remplies;
+
+b.
 
 lorsque, sans raison suffisante, le détenteur ne donne pas suite à l’ordre de
 présenter son véhicule à l’expertise;
@@ -4382,12 +4432,12 @@ b.
 
 lorsqu’un usage abusif a été fait du permis ou des plaques;
 
-c.202 lorsque les impôts ou les taxes dus pour des véhicules du même détenteur
+c.206 lorsque les impôts ou les taxes dus pour des véhicules du même détenteur
 n’ont pas été payés.
 3 Le retrait du permis de circulation entraîne toujours la saisie des plaques. Lorsqu’il
 
 s’agit de plaques interchangeables, elles peuvent être laissées au détenteur pour l’un
-des véhicules. La saisie des véhicules est régie par l’art. 221, al. 3 et 4, OETV203.204
+des véhicules. La saisie des véhicules est régie par l’art. 221, al. 3 et 4, OETV207.208
 Art. 107
 
 Durée et exécution
@@ -4413,22 +4463,24 @@ donner au détenteur la possibilité de s’exprimer verbalement ou par écrit.
 2 La décision de retrait sera notifiée par écrit avec indication des motifs et des voies
 
 de recours.
-3 Le permis de circulation peut être retiré immédiatement, à titre préventif, pour des
-
-raisons de sécurité routière ou pour absence d’assurance.
-
-202
+206
 
 Nouvelle teneur selon le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 1er avril 2003
 (RO 2002 3259).
-203 RS 741.41
-204 Nouvelle teneur de la phrase selon le ch. II 10 de l’annexe 1 à l’O du 19 juin 1995
+207 RS 741.41
+208 Nouvelle teneur de la phrase selon le ch. II 10 de l’annexe 1 à l’O du 19 juin 1995
 concernant les exigences techniques requises pour les véhicules routiers, en vigueur
 depuis le 1er oct. 1995 (RS 741.41).
 
-62
+63
 
-Admission des personnes et des véhicules
+741.51
+
+Circulation routière
+
+3 Le permis de circulation peut être retiré immédiatement, à titre préventif, pour des
+
+raisons de sécurité routière ou pour absence d’assurance.
 
 252
 
@@ -4438,12 +4490,10 @@ Art. 109
 
 Usage interdit
 
-741.51
-
 Si, lors d’une expertise ou d’un contrôle, il est constaté que des véhicules, pour lesquels un permis de circulation n’est pas nécessaire selon l’art. 72, ne présentent pas
 toutes les garanties de sécurité ou ne sont pas dans un état conforme aux prescriptions, l’autorité peut interdire d’en faire usage jusqu’à ce qu’ils aient été remis en
 état. La saisie des véhicules de ce genre est régie par l’art. 221, al. 3 et 4,
-OETV205.206
+OETV209.210
 Art. 110
 
 Procédure
@@ -4474,7 +4524,7 @@ b.
 si, lors d’un contrôle de transports de marchandises dangereuses par route, il
 est constaté qu’une ou plusieurs violations des prescriptions déterminantes
 en la matière menacent directement la sécurité des autres usagers de la
-route.207
+route.211
 
 2 Le permis de circulation peut être saisi lorsque le véhicule, en raison de son état ou
 
@@ -4483,28 +4533,28 @@ pourrait être évité ou lorsque le permis de circulation et les plaques sont u
 3 La saisie du permis de circulation entraîne aussi celle des plaques. Le véhicule peut
 
 être saisi et soumis à un contrôle.
-Art. 112
-
-Interdiction de continuer la course
-
-La police empêchera le conducteur de continuer sa course et saisira le véhicule si les
-motifs prévus à l’art. 111 peuvent être invoqués au sujet d’un véhicule qui, confor205
-206
+209
+210
 
 RS 741.41
 Nouvelle teneur de la phrase selon le ch. II 10 de l’annexe 1 à l’O du 19 juin 1995
 concernant les exigences techniques requises pour les véhicules routiers, en vigueur
 depuis le 1er oct. 1995 (RS 741.41).
-207 Nouvelle teneur selon le ch. I de l’O du 15 juin 2001, en vigueur depuis le 1er août 2001
+211 Nouvelle teneur selon le ch. I de l’O du 15 juin 2001, en vigueur depuis le 1er août 2001
 (RO 2001 1821).
 
-63
+64
+
+Admission des personnes et des véhicules
+
+Art. 112
 
 741.51
 
-Circulation routière
+Interdiction de continuer la course
 
-mément à l’art. 72, peut circuler sans être muni d’un permis de circulation et de plaques et si elle constate que des véhicules circulent, bien qu’ils ne soient pas admis en
+La police empêchera le conducteur de continuer sa course et saisira le véhicule si les
+motifs prévus à l’art. 111 peuvent être invoqués au sujet d’un véhicule qui, conformément à l’art. 72, peut circuler sans être muni d’un permis de circulation et de plaques et si elle constate que des véhicules circulent, bien qu’ils ne soient pas admis en
 vertu de la présente ordonnance. Elle pourra saisir de tels véhicules et les soumettre
 à un contrôle.
 Art. 113
@@ -4539,7 +4589,7 @@ munis:
 a.
 
 d’un permis national de circulation valable ou d’un certificat international
-pour automobiles valable, prescrit par la convention du 24 avril 1926208 relative à la circulation automobile, et
+pour automobiles valable, prescrit par la convention du 24 avril 1926212 relative à la circulation automobile, et
 
 b.
 
@@ -4549,35 +4599,34 @@ la let. a.
 2 Les cyclomoteurs, motocycles légers, motocycles ayant une cylindrée de 125 cm3
 au maximum, véhicules automobiles agricoles, voitures automobiles de travail et
 remorques qui viennent de l’étranger et pour lesquels le pays de provenance n’exige
-ni plaques ni permis de circulation, peuvent circuler en Suisse sans avoir de plaques.209 Au lieu du permis de circulation, on exigera un document contenant les renseignements essentiels sur le véhicule et le détenteur.
-3 La plaque arrière suffit pour les véhicules automobiles venant d’Etats qui ne déli-
+ni plaques ni permis de circulation, peuvent circuler en Suisse sans avoir de plaques.213 Au lieu du permis de circulation, on exigera un document contenant les renseignements essentiels sur le véhicule et le détenteur.
 
-vrent pas de plaque avant.210
-208
+212
 
 RS 0.741.11. Voir aussi la conv. du 8 nov. 1968 sur le circulation routière (RS 0.741.10)
 et l’ac. européen du 1er mai 1971 (RS 0.741.101).
-209 Nouvelle teneur selon le ch. I de l’O du 13 nov. 1991, en vigueur depuis le 1er janv. 1992
+213 Nouvelle teneur selon le ch. I de l’O du 13 nov. 1991, en vigueur depuis le 1er janv. 1992
 (RO 1991 2536).
-210 Nouvelle teneur selon le ch. II 10 de l’annexe 1 à l’O du 19 juin 1995 concernant les
-exigences techniques requises pour les véhicules routiers, en vigueur depuis le
-1er oct. 1995 (RS 741.41).
 
-64
-
-Admission des personnes et des véhicules
+65
 
 741.51
 
-4 Les véhicules étrangers doivent être munis du signe distinctif de l’Etat d’immatriculation.
+Circulation routière
 
+3 La plaque arrière suffit pour les véhicules automobiles venant d’Etats qui ne déli-
+
+vrent pas de plaque avant.214
+4 Les véhicules étrangers doivent être munis du signe distinctif de l’Etat d’immatri-
+
+culation.
 Art. 115
 
 Immatriculation suisse
 
 1 Les véhicules automobiles et les remorques immatriculés à l’étranger doivent être
 
-pourvus d’un permis de circulation suisse et de plaques de contrôle suisses:211
+pourvus d’un permis de circulation suisse et de plaques de contrôle suisses:215
 a.
 
 s’ils ont leur lieu de stationnement depuis plus d’une année en Suisse sans
@@ -4595,7 +4644,7 @@ si le détenteur qui a son domicile légal en Suisse réside pendant moins de
 douze mois consécutifs à l’étranger et utilise son véhicule en Suisse pendant
 plus d’un mois;
 
-d.212 s’ils servent à transporter contre rémunération des personnes ou des marchandises qui sont prises en charge en Suisse pour y être ensuite déposées
+d.216 s’ils servent à transporter contre rémunération des personnes ou des marchandises qui sont prises en charge en Suisse pour y être ensuite déposées
 (transports intérieurs);
 e.
 
@@ -4605,10 +4654,10 @@ s’ils ne remplissent pas les conditions fixées par l’art. 114, al. 1 et 2.
 
 autorités douanières peuvent autoriser l’usage du véhicule en Suisse pendant une
 période de trente jours consécutifs au maximum; lorsque ce délai est écoulé, le véhicule doit être immatriculé en Suisse.
-3 ...213
+3 ...217
 4 Les cyclomoteurs étrangers doivent être immatriculés comme motocycles ou
 comme motocycles légers tant qu’ils ne sont pas conformes en tous points à un type
-de cyclomoteur reconnu en Suisse.214
+de cyclomoteur reconnu en Suisse.218
 5 Avant d’être immatriculés en Suisse, les véhicules étrangers seront soumis à une
 
 expertise officielle.
@@ -4616,28 +4665,34 @@ expertise officielle.
 
 remettre les plaques et le permis étranger. L’autorité cantonale annule les permis et
 détruit ou rend caduques les plaques de contrôle. Elle envoie les permis à l’autorité
-d’immatriculation en lui annonçant que le véhicule a été immatriculé en Suisse et
-que les plaques de contrôle ont été détruites ou rendues caduques. Le détenteur peut
+214
 
-211
-212
+215
+216
+217
+218
 
+66
+
+Nouvelle teneur selon le ch. II 10 de l’annexe 1 à l’O du 19 juin 1995 concernant les
+exigences techniques requises pour les véhicules routiers, en vigueur depuis le
+1er oct. 1995 (RS 741.41).
 Nouvelle teneur selon le ch. I de l’O du 7 mars 1994 (RO 1994 726).
 Nouvelle teneur selon l’art. 59 ch. 3 de l’O du 6 mars 2000 relative à une redevance sur le
 trafic des poids lourds, en vigueur depuis le 1er janv. 2001 (RS 641.811).
-213 Abrogé par le ch. I de l’O du 7 mars 1994 (RO 1994 726).
-214 Nouvelle teneur selon le ch. II 10 de l’annexe 1 à l’O du 19 juin 1995 concernant les
+Abrogé par le ch. I de l’O du 7 mars 1994 (RO 1994 726).
+Nouvelle teneur selon le ch. II 10 de l’annexe 1 à l’O du 19 juin 1995 concernant les
 exigences techniques requises pour les véhicules routiers, en vigueur depuis le
 1er oct. 1995 (RS 741.41).
 
-65
+Admission des personnes et des véhicules
 
 741.51
 
-Circulation routière
-
+d’immatriculation en lui annonçant que le véhicule a été immatriculé en Suisse et
+que les plaques de contrôle ont été détruites ou rendues caduques. Le détenteur peut
 exiger la restitution des plaques de contrôle devenues caduques ou une preuve de
-leur destruction.215
+leur destruction.219
 Art. 116
 
 Mesures administratives
@@ -4649,10 +4704,10 @@ admissibles lorsqu’il s’agit de véhicules étrangers qui n’offrent manife
 toute garantie de sécurité et présentent ainsi un danger pour la sécurité routière.
 2 La saisie du permis de circulation étranger et des plaques étrangères ou l’interdic-
 
-tion d’en faire usage sont également admissibles si le permis ou les plaques sont utilisés abusivement. Est réservé l’art. 60, ch. 4, al. 2, OAV216.
+tion d’en faire usage sont également admissibles si le permis ou les plaques sont utilisés abusivement. Est réservé l’art. 60, ch. 4, al. 2, OAV220.
 3 La procédure est régie par les art. 108, 110 et 113 de la présente ordonnance et par
 
-l’art. 221, al. 3 et 4, OETV217.218
+l’art. 221, al. 3 et 4, OETV221.222
 4 Les mesures ordonnées selon l’al. 1 doivent être annulées lorsque le véhicule con-
 
 testé offre de nouveau toute garantie de sécurité; sinon, on appliquera l’art. 115, al. 6,
@@ -4677,17 +4732,15 @@ Avis, statistiques, contrôles de la circulation
 Avis
 ...
 
-Art. 118219
-
-215
-
-216
-217
-218
+Art. 118223
 
 219
 
-66
+220
+221
+222
+
+223
 
 Nouvelle teneur selon le ch. II 10 de l’annexe 1 à l’O du 19 juin 1995 concernant les
 exigences techniques requises pour les véhicules routiers, en vigueur depuis le
@@ -4699,15 +4752,17 @@ exigences techniques requises pour les véhicules routiers, en vigueur depuis le
 1er oct. 1995 (RS 741.41).
 Abrogé par l’art. 22 de l’O du 18 oct. 2000 sur le registre ADMAS (RS 741.55).
 
-Admission des personnes et des véhicules
-
-312
+67
 
 741.51
 
+Circulation routière
+
+312
+
 Avis de délivrance de nouveaux permis
 
-Art. 119220
+Art. 119224
 Art. 120
 
 Changement du lieu de stationnement
@@ -4715,22 +4770,22 @@ Changement du lieu de stationnement
 1 Lorsqu’un véhicule ou une remorque sont immatriculés dans un autre canton,
 
 l’autorité d’immatriculation renverra le permis de circulation annulé et une attestation de restitution et de destruction des plaques de contrôle à l’autorité de l’ancien
-canton de stationnement qui les a délivrés.221
+canton de stationnement qui les a délivrés.225
 2 Sur demande, l’ancien canton de stationnement doit transmettre au nouveau canton
 
 de stationnement soit le rapport d’expertise du véhicule et, le cas échéant, du tachygraphe, soit une copie certifiée conforme.
-Art. 121222
-Art. 122223
+Art. 121226
+Art. 122227
 
 Contrôles de la Direction générale des douanes
 
 1 La Direction générale des douanes arrête avec les cantons les règles à appliquer
 
-pour le contrôle subséquent du dédouanement et du prélèvement de l’impôt conformément à la Limpauto224 et pour la gestion des contrôles en général. Elle a le droit
+pour le contrôle subséquent du dédouanement et du prélèvement de l’impôt conformément à la Limpauto228 et pour la gestion des contrôles en général. Elle a le droit
 de faire les vérifications y afférentes.
 2 En cas d’immatriculation provisoire de véhicules non dédouanés ou non imposés,
 
-les cantons doivent remettre au Contrôle fédéral des véhicules225 les documents
+les cantons doivent remettre au Contrôle fédéral des véhicules229 les documents
 relatifs à l’exonération exigés par la Direction générale des douanes. En accord avec
 le Contrôle fédéral des véhicules, la Direction générale des douanes peut prévoir un
 système électronique de transmission des informations.
@@ -4739,7 +4794,7 @@ système électronique de transmission des informations.
 
 Avis d’infractions et d’autres faits
 
-Art. 123226
+Art. 123230
 
 Avis à l’autorité compétente en matière de circulation routière
 
@@ -4747,46 +4802,46 @@ Avis à l’autorité compétente en matière de circulation routière
 
 culation routière du canton où est domicilié le contrevenant les actes suivants:
 a.
+224
+225
+226
+227
 
 les autorités de police et les autorités pénales: les dénonciations pour cause
 d’infraction à des prescriptions en matière de circulation routière;
-
-220
-221
-222
-223
 
 Abrogé par le ch. I de l’O du 3 juillet 2002 (RO 2002 3259).
 Nouvelle teneur selon le ch. I de l’O du 3 sept. 2003 (RO 2003 3373).
 Abrogé par le ch. I de l’O du 3 sept. 2003 (RO 2003 3373).
 Nouvelle teneur selon le ch. 5 de l’annexe à l’O du 20 nov. 1996 sur l’imposition des
 véhicules automobiles, en vigueur depuis le 1er janv. 1997 (RS 641.511).
-224 RS 641.51
-225 Nouvelle expression selon le ch. I de l’O du 3 sept. 2003 (RO 2003 3373). Il a été tenu
+228 RS 641.51
+229 Nouvelle expression selon le ch. I de l’O du 3 sept. 2003 (RO 2003 3373). Il a été tenu
 compte de cette modification dans tout le présent texte.
-226 Nouvelle teneur selon le ch. I de l’O du 13 nov. 1991, en vigueur depuis le 1er janv. 1992
+230 Nouvelle teneur selon le ch. I de l’O du 13 nov. 1991, en vigueur depuis le 1er janv. 1992
 (RO 1991 2536).
 
-67
+68
 
-741.51
+Admission des personnes et des véhicules
+
 b.
 
-Circulation routière
+741.51
 
 les autorités pénales, sur demande et dans des cas d’espèce: les jugements
 pour cause d’infraction à des prescriptions en matière de circulation routière;
 
-c.227 ...
+c.231 ...
 2 L’autorité compétente en matière de circulation routière détruit les avis concernant
 
 des dénonciations et des condamnations au sens de l’al. 1, lorsqu’il est établi
-qu’elles ne donnent lieu à aucune mesure.228
+qu’elles ne donnent lieu à aucune mesure.232
 3 Si la police ou une autorité pénale est informée de faits, par exemple de graves
 
 maladies ou de toxicomanie, pouvant entraîner un refus ou un retrait du permis, elle
 en avise l’autorité compétente en matière de circulation routière.
-Art. 124229
+Art. 124233
 
 314
 
@@ -4806,8 +4861,8 @@ les permis, pour constater les faits ou pour juger dans une procédure pénale o
 administrative.
 3 Chacun a le droit, lorsqu’il justifie de son identité, de demander, sur sa personne ou
 son véhicule, des renseignements tirés des registres ou des contrôles.
-4 Les dispositions du code pénal suisse230 et de l’ordonnance du 21 décembre
-1973231 sur le casier judiciaire sont applicables lorsqu’il s’agit de donner des renseignements tirés des registres des peines tenus par les autorités compétentes en
+4 Les dispositions du code pénal suisse234 et de l’ordonnance du 21 décembre
+1973235 sur le casier judiciaire sont applicables lorsqu’il s’agit de donner des renseignements tirés des registres des peines tenus par les autorités compétentes en
 matière de circulation routière ou des casiers judiciaires.
 
 Art. 126
@@ -4821,13 +4876,11 @@ qués à chacun.
 
 quées dans un accident et, au nouveau détenteur, en cas de changement de détenteur.
 
-227
-228
-229
-230
 231
-
-68
+232
+233
+234
+235
 
 Abrogée par l’art. 34 de l’O du 1er déc. 1999 sur le casier judiciaire informatisé
 (RS 331).
@@ -4838,9 +4891,11 @@ RS 311.0
 [RO 1974 57, 1983 34, 1991 2514, 1996 3111, 1998 1565. RO 1999 3509 art. 33].
 Voir actuellement l’O du 1er déc. 1999 sur le casier judiciaire informatisé (RS 331).
 
-Admission des personnes et des véhicules
+69
 
 741.51
+
+Circulation routière
 
 3 Les renseignements tirés du permis de circulation peuvent être communiqués, sur
 
@@ -4850,7 +4905,7 @@ d’une procédure.
 
 d’assurance (art. 74, al. 1, LCR), en vue d’élucider des accidents survenus à
 l’étranger avec une participation suisse, le nom de l’assureur tenu de couvrir la réparation des dommages un jour donné et pour une plaque de contrôle ou un véhicule
-déterminés.232
+déterminés.236
 
 32
 
@@ -4860,10 +4915,10 @@ Art. 127
 
 Statistique des véhicules
 
-1 La statistique des véhicules est établie par l’Office fédéral de la statistique233.
+1 La statistique des véhicules est établie par l’Office fédéral de la statistique237.
 2 La statistique des véhicules comprend:
 
-a.234 l’effectif, au 30 septembre, des véhicules automobiles immatriculés;
+a.238 l’effectif, au 30 septembre, des véhicules automobiles immatriculés;
 b.
 
 le nombre mensuel des véhicules automobiles prévus sous let. a, qui ont été
@@ -4886,32 +4941,32 @@ importés chaque mois.
 
 statistique des véhicules automobiles prévue à l’al. 2, let. a et b, lui seront fournis
 par le Contrôle fédéral des véhicules, pour la statistique des remorques, des cyclomoteurs et des cycles (al. 2, let. c et d) par les cantons et pour la statistique des
-importations (al. 2, let. e) par la Direction générale de douanes.235
+importations (al. 2, let. e) par la Direction générale de douanes.239
 4 Les formules nécessaires aux relevés statistiques sont délivrées par l’Office fédéral
 de la statistique. A sa demande, l’OFROU peut régler différemment la procédure à
 suivre pour ces communications.
 
-232
+236
 
 Introduit par le ch. II 1 de l’O du 22 nov. 1995, en vigueur depuis le 1er janv. 1996
 (RO 1995 5465).
-233 Nouvelle dénomination selon l’art. 1 de l’ACF du 23 avril 1980 concernant l’adaptation
+237 Nouvelle dénomination selon l’art. 1 de l’ACF du 23 avril 1980 concernant l’adaptation
 des dispositions du droit fédéral aux nouvelles dénominations des départements et
 des offices (non publié). Il a été tenu compte de cette modification dans tout le présent
 texte.
-234 Nouvelle teneur selon le ch. II 10 de l’annexe 1 à l’O du 19 juin 1995 concernant les
+238 Nouvelle teneur selon le ch. II 10 de l’annexe 1 à l’O du 19 juin 1995 concernant les
 exigences techniques requises pour les véhicules routiers, en vigueur depuis le
 1er oct. 1995 (RS 741.41).
-235 Nouvelle teneur selon le ch. II 1 de l’O du 22 nov. 1995, en vigueur depuis le
+239 Nouvelle teneur selon le ch. II 1 de l’O du 22 nov. 1995, en vigueur depuis le
 1er janv. 1996 (RO 1995 5465).
 
-69
+70
 
-741.51
-
-Circulation routière
+Admission des personnes et des véhicules
 
 Art. 128
+
+741.51
 
 Statistique des accidents
 
@@ -4924,13 +4979,13 @@ a.
 
 les accidents enregistrés par la police qui ont entraîné des dommages corporels;
 
-b.236 les accidents enregistrés par la police qui ont entraîné des dommages matériels.
+b.240 les accidents enregistrés par la police qui ont entraîné des dommages matériels.
 3 Les cantons sont tenus de signer chaque mois les accidents de la circulation rou-
 
 tière, mentionnés à l’al. 2, qui sont survenus sur leur territoire; à cet effet, ils utiliseront les formules délivrées par l’Office fédéral de la statistique.
 4 La statistique des accidents est publiée chaque année.
 
-Art. 129237
+Art. 129241
 
 33
 331
@@ -4944,28 +4999,26 @@ Principes
 
 1 Le contrôle de la circulation sur la voie publique incombe aux organes de police
 
-compétents selon le droit cantonal, sous réserve de l’art. 136 de la présente ordonnance ainsi que de l’ordonnance du 11 février 2004 sur la circulation militaire238.239
+compétents selon le droit cantonal, sous réserve de l’art. 136 de la présente ordonnance ainsi que de l’ordonnance du 11 février 2004 sur la circulation militaire242.243
 2 Les organes de police agissent de manière à aider et à éduquer les usagers de la
 
 route; ils empêchent les conducteurs de commettre des infractions et font en sorte
 que les contrevenants soient dénoncés lorsqu’une infraction a été constatée. Est
-réservée la procédure prévue par la loi fédérale du 24 juin 1970240 sur les amendes
+réservée la procédure prévue par la loi fédérale du 24 juin 1970244 sur les amendes
 d’ordre infligées aux usagers de la route.
 3 Les autorités de police procéderont régulièrement à des contrôles systématiques de
 
 la circulation.
 4 L’OFROU établit des instructions sur les contrôles automatiques de la circulation
 
-sans postes d’interception et règle la procédure à suivre.241
+sans postes d’interception et règle la procédure à suivre.245
 
-236
-237
-238
-239
 240
 241
-
-70
+242
+243
+244
+245
 
 Nouvelle teneur selon le ch. I de l’O du 13 nov. 1991, en vigueur depuis le 1er janv. 1992
 (RO 1991 2536).
@@ -4978,11 +5031,12 @@ Nouvelle teneur selon le ch. 11 de l’annexe à l’O du 6 déc. 1999 sur l’o
 Département fédéral de l’environnement, des transports, de l’énergie et
 de la communication (RS 172.217.1).
 
-Admission des personnes et des véhicules
-
-Art. 131
+71
 
 741.51
+Art. 131
+
+Circulation routière
 
 Contrôle des permis
 
@@ -4992,7 +5046,7 @@ culation et des autorisations spéciales peut se faire en tout temps.
 2 Hors de la circulation publique, la présentation des permis et des autorisations est
 
 obligatoire pour permettre d’élucider les infractions et les accidents qui ont un rapport de temps et de lieu avec une course déterminée.
-Art. 132242
+Art. 132246
 
 Contrôle des poids
 
@@ -5013,26 +5067,28 @@ Contrôle de vitesse
 L’OFROU établit des instructions concernant les contrôles de vitesse par la police et
 les méthodes de mesure. Il règle l’utilisation des appareils automatiques servant à
 mesurer la vitesse.
-Art. 133a243
+Art. 133a247
 
 Contrôles de l’entretien du système antipollution
 
-1 Se fondant sur la fiche d’entretien (art. 35, al. 4, OETV244), les organes de police
+1 Se fondant sur la fiche d’entretien (art. 35, al. 4, OETV248), les organes de police
 
-contrôlent si le détenteur a fait effectuer le service d’entretien du système antipollution (art. 59a, OCR245).246 En cas de violation de cette obligation, ils ordonnent que
+contrôlent si le détenteur a fait effectuer le service d’entretien du système antipollution (art. 59a, OCR249).250 En cas de violation de cette obligation, ils ordonnent que
 le service d’entretien non effectué soit accompli; ils prononcent des amendes d’ordre
 ou dénoncent le fautif.
 2 Les organes de police peuvent effectuer, dans le trafic, des contrôles subséquents
 des gaz d’échappement, selon l’art. 36 OETV, en collaboration avec l’autorité
-d’immatriculation.247
+d’immatriculation.251
 
-242
-243
-244
-245
 246
-
 247
+248
+249
+250
+
+251
+
+72
 
 Nouvelle teneur selon le ch. I de l’O du 30 juin 2004, en vigueur depuis le 1er janv. 2005
 (RO 2004 3527).
@@ -5047,12 +5103,11 @@ Nouvelle teneur selon le ch. II 10 de l’annexe 1 à l’O du 19 juin 1995 conc
 exigences techniques requises pour les véhicules routiers, en vigueur depuis le
 1er oct. 1995 (RS 741.41).
 
-71
+Admission des personnes et des véhicules
 
-741.51
 Art. 134
 
-Circulation routière
+741.51
 
 Contrôle des diplomates et des personnes ayant un statut analogue
 
@@ -5074,7 +5129,7 @@ Art. 135
 Constatation des faits
 
 La police procédera à la constatation des faits lors d’accidents de la circulation qui
-doivent être annoncés selon l’art. 51 LCR et les art. 54 à 56 OCR248. Dans les autres
+doivent être annoncés selon l’art. 51 LCR et les art. 54 à 56 OCR252. Dans les autres
 cas, elle devra le faire si une personne impliquée le demande; l’art. 130, al. 2, est
 réservé.
 
@@ -5103,17 +5158,17 @@ dans l’accomplissement des tâches de police routière; elles prendront les me
 nécessaires, notamment à proximité de la frontière, pour prévenir les infractions en
 matière de circulation internationale.
 
-248
-
-72
+252
 
 RS 741.11
 
-Admission des personnes et des véhicules
-
-Art. 137
+73
 
 741.51
+
+Circulation routière
+
+Art. 137
 
 Procédure
 
@@ -5129,7 +5184,7 @@ pénale.
 
 concernant l’exécution des contrôles de police routière par les bureaux de douane.
 
-333249
+333253
 
 Constatation de l’incapacité de conduire
 
@@ -5168,18 +5223,18 @@ contrôlée s’est rincé la bouche.
 
 a.
 
-249
+253
+
+74
 
 permettent des mesures dans une fourchette correspondant à un taux d’alcool
 dans le sang de 0,20 à 3,00 pour mille;
 Nouvelle teneur selon le ch. I de l’O du 28 avril 2004, en vigueur depuis le 1er janv. 2005
 (RO 2004 2853).
 
-73
+Admission des personnes et des véhicules
 
 741.51
-
-Circulation routière
 
 b.
 
@@ -5241,8 +5296,6 @@ Obligations de la police
 
 1 La police est notamment tenue d’informer la personne concernée:
 
-74
-
 a.
 
 qu’en cas de refus de coopérer à un test préliminaire ou au contrôle de l’air
@@ -5251,10 +5304,11 @@ expiré, une prise de sang sera ordonnée (art. 55, al. 3, LCR);
 b.
 
 que l’acceptation du résultat du contrôle de l’air expiré entraînera l’introduction d’une procédure administrative et d’une procédure pénale.
-
-Admission des personnes et des véhicules
+75
 
 741.51
+
+Circulation routière
 
 2 Lorsque la personne concernée refuse de se soumettre à un examen préliminaire, à
 
@@ -5303,12 +5357,14 @@ Avis d’experts
 expert reconnu, à l’attention de l’autorité compétente pour la sanction pénale et le
 retrait du permis, quant à leur portée sur la capacité de conduire, lorsque:
 
-250
+254
+
+76
 
 a.
 
 il est prouvé que le sang contient une substance diminuant la capacité de
-conduire autre que l’alcool ou une substance visée à l’art. 2, al. 2, OCR250;
+conduire autre que l’alcool ou une substance visée à l’art. 2, al. 2, OCR254;
 
 b.
 
@@ -5318,11 +5374,9 @@ de conduire.
 
 RS 741.11
 
-75
+Admission des personnes et des véhicules
 
 741.51
-
-Circulation routière
 
 2 L’expert prend en compte les constatations de la police, les résultats de l’examen
 
@@ -5365,37 +5419,40 @@ de l’amende.
 conduire, d’un permis de circulation ou d’une autorisation, n’aura pas annoncé dans
 les délais toute circonstance nécessitant une modification ou le remplacement de ces
 documents ou n’aura pas annoncé à temps à l’autorité compétente sa nouvelle
-adresse en Suisse en cas de changement de domicile,251
+adresse en Suisse en cas de changement de domicile,255
 celui qui n’aura pas rendu dans les délais à l’autorité le duplicata d’un permis après
 en avoir retrouvé l’original,
 sera puni d’une amende de 100 francs au plus.
 
-251
-
-76
+255
 
 Nouvelle teneur selon le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 1er avril 2003
 (RO 2002 3259).
 
-Admission des personnes et des véhicules
+77
 
 741.51
+
+Circulation routière
 
 4. Celui qui aura apposé un sigle «CD» ou «AT» séparé sur son véhicule ou qui
 aura fait usage d’un sigle «CC» séparé sans y être autorisé, sera puni d’une amende
 de 100 francs au plus.
 5. Les fabricants de plaques qui auront délivré des plaques directement à des détenteurs de véhicules seront punis des arrêts ou de l’amende.
-Art. 144
+Art. 144256
 
-Apprentissage de conducteur de camion
+Annonce de la résiliation des contrats d’apprentissage
 
-Le maître d’apprentissage qui n’aura pas annoncé l’interruption de l’apprentissage
-de son élève sera puni de l’amende.
+Le maître d’apprentissage qui n’annonce pas la résiliation du contrat d’apprentissage
+conclu avec l’apprenti conducteur de camions auquel le permis d’élève conducteur a
+été délivré avant qu’il ait atteint 18 ans ou la résiliation du contrat d’apprentissage
+conclu avec l’apprenti mécanicien en motocycles, survenue pendant la durée de
+validité du permis d’élève conducteur de la catégorie A, est puni de l’amende.
 Art. 145
 
 Conducteurs de cyclomoteurs
 
-1. et 2. ...252
+1. et 2. ...257
 3. Celui aura conduit un cyclomoteur sans le permis de circulation ou la plaque
 nécessaires,
 celui qui aura permis à un tiers d’utiliser un cyclomoteur sans plaque ou sans permis
@@ -5406,34 +5463,36 @@ sera puni des arrêts ou de l’amende.
 civile prescrite,
 celui qui permet à un tiers de faire usage d’un cyclomoteur non couvert par
 l’assurance-responsabilité civile prescrite,
-sera puni de l’amende.253
+sera puni de l’amende.258
 5. Le détenteur d’un cyclomoteur qui n’aura pas annoncé dans les délais un changement de détenteur ou un remplacement du véhicule,
 le titulaire d’un permis de conduire pour cyclomoteur qui n’aura pas annoncé à
 l’autorité des circonstances qui requièrent une modification ou un remplacement de
 ce document,
-sera puni de l’amende.254
+sera puni de l’amende.259
+
+256
+
+Nouvelle teneur selon le ch. I de l’O du 27 oct. 2004, en vigueur depuis le 1er fév. 2005
+(RO 2004 5057).
+257 Abrogés par le ch. I de l’O du 3 juillet 2002 (RO 2002 3259).
+258 Nouvelle teneur selon le ch. I de l’O du 11 avril 2001, en vigueur depuis le 1er juin 2001
+(RO 2001 1387).
+259 Nouvelle teneur selon le ch. I de l’O du 11 avril 2001, en vigueur depuis le 1er juin 2001
+(RO 2001 1387).
+
+78
+
+Admission des personnes et des véhicules
+
 Art. 146
+
+741.51
 
 Enseignement des règles de la circulation
 
 Celui qui, sans présenter d’excuse, n’aura pas donné suite à une convocation l’obligeant à suivre un enseignement des règles de la circulation sera puni des arrêts ou de
 l’amende.
-
-252
-253
-
-Abrogés par le ch. I de l’O du 3 juillet 2002 (RO 2002 3259).
-Nouvelle teneur selon le ch. I de l’O du 11 avril 2001, en vigueur depuis le 1er juin 2001
-(RO 2001 1387).
-254 Nouvelle teneur selon le ch. I de l’O du 11 avril 2001, en vigueur depuis le 1er juin 2001
-(RO 2001 1387).
-
-77
-
-741.51
 Art. 147
-
-Circulation routière
 
 Conducteurs en provenance de l’étranger
 
@@ -5445,8 +5504,8 @@ permis de circulation et sans plaques, alors qu’il aurait dû se procurer des 
 plaques suisses,
 celui qui aura conduit un véhicule étranger non muni du signe distinctif du pays
 d’immatriculation
-sera puni de l’amende255.
-2. ...256
+sera puni de l’amende260.
+2. ...261
 Art. 148
 
 Moniteurs de conduite
@@ -5469,21 +5528,21 @@ celui qui aura formé des élèves au moyen de simulateurs de conduite sans êtr
 possession de l’autorisation requise,
 celui qui, sans être titulaire du permis de moniteur et sans autorisation, aura dirigé
 une école de conduite,
-sera puni des arrêts ou de l’amende.
 
-255
+260
 
 Nouvelle teneur du dernier membre de phrase selon le ch. I de l’O du 7 mars 1994
 (RO 1994 726).
-256 Abrogé par le ch. II de l’O du 7 avril 1982 (RO 1982 535).
+261 Abrogé par le ch. II de l’O du 7 avril 1982 (RO 1982 535).
 
-78
-
-Admission des personnes et des véhicules
-
-Art. 149
+79
 
 741.51
+
+Circulation routière
+
+sera puni des arrêts ou de l’amende.
+Art. 149
 
 Loueurs de véhicules automobiles
 
@@ -5504,12 +5563,12 @@ Exécution
 donner aux formules contenues dans les annexes 2 à 4, ainsi que 8 et 9.
 2 L’OFROU édicte des instructions concernant la forme, le contenu, l’aspect, le
 
-papier et l’impression des:257
+papier et l’impression des:262
 a.
 
 permis d’élève conducteur;
 
-b.258 permis de conduire;
+b.263 permis de conduire;
 c.
 
 permis de circulation, y compris des permis de circulation pour cyclomoteurs;
@@ -5524,7 +5583,7 @@ autorisations de former des apprentis conducteurs de camions;
 
 f.
 
-autorisations spéciales 259
+autorisations spéciales 264
 
 3 Les inscriptions dans les permis et les autorisations ne peuvent être faites que par
 
@@ -5535,19 +5594,17 @@ titulaire, doivent être munies du sceau et de la signature de l’autorité com
 4 Un duplicata du permis de circulation, que l’autorité peut marquer comme tel, ne
 
 sera délivré que si la perte de l’original a été confirmée par écrit. Le titulaire est tenu
-de rendre le duplicata dans les quatorze jours après que l’original a été retrouvé.260
-5 L’OFROU peut:261
+de rendre le duplicata dans les quatorze jours après que l’original a été retrouvé.265
+5 L’OFROU peut:266
 
-a.
+262
+263
+264
+265
+266
 
-257
-258
-259
-260
-261
+80
 
-modifier les exigences médicales après avoir consulté la Fédération des
-médecins suisses;
 Nouvelle teneur selon le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 1er avril 2003
 (RO 2002 3259).
 Nouvelle teneur selon le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 1er avril 2003
@@ -5558,22 +5615,26 @@ Nouvelle teneur selon le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 
 Nouvelle teneur selon le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 1er avril 2003
 (RO 2002 3259).
 
-79
+Admission des personnes et des véhicules
 
 741.51
-b.
 
-Circulation routière
+a.
+
+modifier les exigences médicales après avoir consulté la Fédération des
+médecins suisses;
+
+b.
 
 publier pour les médecins-conseils des instructions, destinées à l’usage officiel, sur la manière de procéder à l’examen médical;
 
-c.262 fixer des méthodes uniformes pour les examens prévus aux art. 9, al. 1, 11a
+c.267 fixer des méthodes uniformes pour les examens prévus aux art. 9, al. 1, 11a
 et 27;
 d.
 
 fixer les exigences auxquelles les conducteurs de véhicules automobiles doivent satisfaire en matière de psychologie du trafic;
 
-e.263 modifier les délais fixés pour la reconnaissance des plaques et permis étrangers et renoncer à la course de contrôle selon l’art. 44, al. 1, ainsi qu’à l’examen théorique selon l’art. 44, al. 2, à l’égard des conducteurs dont le pays de
+e.268 modifier les délais fixés pour la reconnaissance des plaques et permis étrangers et renoncer à la course de contrôle selon l’art. 44, al. 1, ainsi qu’à l’examen théorique selon l’art. 44, al. 2, à l’égard des conducteurs dont le pays de
 provenance a des exigences équivalant à celles de la Suisse pour ce qui est
 de la formation et de l’examen;
 f.
@@ -5591,13 +5652,13 @@ des spécialistes en la matière.
 les cours de perfectionnement lors desquels les participants acquerront la maîtrise du
 véhicule ainsi que les connaissances de base en matière de dynamique de la conduite
 nécessaires à la conduite dans le trafic. L’OFROU établit des instructions concernant
-le déroulement de ces cours.264
+le déroulement de ces cours.269
 8 Dans
 
 des cas motivés, l’Administration des douanes peut, par dérogation à
 l’art. 115, al. 1, let. d, autoriser des transports intérieurs au moyen de véhicules
 immatriculés à l’étranger pour autant que la perception des redevances dues soit
-garantie.265
+garantie.270
 
 Art. 151
 
@@ -5609,26 +5670,25 @@ peuvent être délivrés dès l’entrée en vigueur de la présente ordonnance;
 l’être à partir du 1er juillet 1977. Les permis établis selon les anciennes prescriptions
 donnent le droit de conduire des véhicules dans les mêmes limites qu’actuellement;
 ils devront être échangés contre des permis conformes à l’annexe 10 lorsque l’autorité en donne l’ordre aux détenteurs; les cantons veilleront à ce que tous les permis
-établis selon les anciennes prescriptions soient échangés jusqu’au 31 décembre 1995
-
-262
+267
 
 Nouvelle teneur selon le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 1er avril 2003
 (RO 2002 3259).
-263 Nouvelle teneur selon le ch. I de l’O du 7 mars 1994 (RO 1994 726).
-264 Introduit par le ch. 3 de l’annexe 1 à l’O du 2 sept. 1998 (RO 1998 2352). Nouvelle
+268 Nouvelle teneur selon le ch. I de l’O du 7 mars 1994 (RO 1994 726).
+269 Introduit par le ch. 3 de l’annexe 1 à l’O du 2 sept. 1998 (RO 1998 2352). Nouvelle
 teneur selon le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 1er avril 2003
 (RO 2002 3259).
-265 Introduit par l’art. 59 ch. 3 de l’O du 6 mars 2000 relative à une redevance sur le trafic
+270 Introduit par l’art. 59 ch. 3 de l’O du 6 mars 2000 relative à une redevance sur le trafic
 des poids lourds, en vigueur depuis le 1er janv. 2001 (RS 641.811).
 
-80
-
-Admission des personnes et des véhicules
+81
 
 741.51
 
-au plus tard.266 En délivrant de nouveaux permis aux anciens conducteurs, on observera les règles suivantes:
+Circulation routière
+
+établis selon les anciennes prescriptions soient échangés jusqu’au 31 décembre 1995
+au plus tard.271 En délivrant de nouveaux permis aux anciens conducteurs, on observera les règles suivantes:
 a.
 
 les titulaires d’un permis d’élève conducteur établi selon les anciennes prescriptions passeront l’examen de conduite d’après les règles en vigueur jusqu’à présent; les candidats ayant réussi leur examen obtiendront un permis de
@@ -5679,30 +5739,31 @@ délivrées dès le 1er juillet 1977. Les plaques actuelles pour voitures de loc
 plaques professionnelles et d’essai devront être échangées contre des plaques munies
 d’un signe spécial dans un délai de trois ans dès l’entrée en vigueur de la présente
 ordonnance.
-5 Les plaques de formats anciens doivent être remplacées lorsque l’autorité compé-
 
-tente en donne l’ordre aux détenteurs.267
-266
+271
+
+82
 
 Nouvelle teneur de la phrase selon le ch. III al. 3 de l’O du 15 avril 1987
 (RO 1987 628).
 
-81
+Admission des personnes et des véhicules
 
 741.51
 
-Circulation routière
+5 Les plaques de formats anciens doivent être remplacées lorsque l’autorité compé-
 
+tente en donne l’ordre aux détenteurs.272
 6 Les cyclomoteurs importés ou construits en Suisse après le 1er janvier 1978 doivent
 
-être munis d’un permis de circulation et de plaques conformes à la présente ordonnance.268 Les cyclomoteurs importés avant cette date seront admis selon les règles
+être munis d’un permis de circulation et de plaques conformes à la présente ordonnance.273 Les cyclomoteurs importés avant cette date seront admis selon les règles
 de l’ancien droit (étiquette, signe distinctif transférable) jusqu’au 31 décembre 1983,
 à la condition que le détenteur présente le permis délivré selon l’ancien droit ou le
 cyclomoteur muni de l’étiquette; à partir du 1er janvier 1984, ces cyclomoteurs
 seront aussi immatriculés sur la base d’un contrôle subséquent conforme à la présente ordonnance. Les cantons peuvent appliquer la présente ordonnance déjà avant
 le 1er janvier 1984 aux cyclomoteurs qui sont admis selon l’ancien droit et qui ont
 été refusés lors des contrôles. Lorsqu’un cyclomoteur a été admis selon les règles de
-l’ancien droit, au vu d’une attestation de contrôle, son conducteur doit toujours porter cette attestation sur lui.269
+l’ancien droit, au vu d’une attestation de contrôle, son conducteur doit toujours porter cette attestation sur lui.274
 7 Si des raisons impérieuses l’exigent, le DETEC peut proroger les délais fixés par
 
 les présentes dispositions transitoires et, au besoin, édicter des règles transitoires
@@ -5711,7 +5772,7 @@ pour d’autres cas.
 
 dispositions transitoires, les mesures et les peines en vigueur auparavant restent
 aussi applicables.
-Art. 151a270
+Art. 151a275
 
 Dispositions transitoires découlant des modifications du 19 juin 1995
 
@@ -5727,7 +5788,26 @@ véhicules dont la vitesse maximale ne dépasse pas 45 km/h.
 prescriptions actuelles peuvent continuer d’être appliquées aux véhicules
 automobiles immatriculés avant le 1er octobre 1995 qui, selon le nouveau droit, sont
 réputés quadricycles légers à moteur, quadricycles à moteur ou tricycles à moteur.
-Art. 151b271
+
+272
+273
+
+Nouvelle teneur selon le ch. III al. 3 de l’O du 15 avril 1987 (RO 1987 628).
+Nouvelle teneur selon le ch. I de l’O du 17 oct. 1979, en vigueur depuis le 1er janv. 1980
+(RO 1979 1753).
+274 Dernière phrase introduite par le ch. I de l’O du 17 oct. 1979, en vigueur depuis le
+1er janv. 1980 (RO 1979 1753).
+275 Introduit par le ch. II 10 de l’annexe 1 à l’O du 19 juin 1995 concernant les exigences
+techniques requises pour les véhicules routiers, en vigueur depuis le 1er oct. 1995
+(RS 741.41).
+
+83
+
+741.51
+
+Circulation routière
+
+Art. 151b276
 
 Dispositions transitoires de la modification du 11 avril 2001
 
@@ -5735,32 +5815,12 @@ Dispositions transitoires de la modification du 11 avril 2001
 
 véhicules, peuvent demander l’annulation du code 05 pour les courses en circulation
 internationale. En trafic interne, la restriction devient caduque même sans annulation.
-267
-268
-
-Nouvelle teneur selon le ch. III al. 3 de l’O du 15 avril 1987 (RO 1987 628).
-Nouvelle teneur selon le ch. I de l’O du 17 oct. 1979, en vigueur depuis le 1er janv. 1980
-(RO 1979 1753).
-269 Dernière phrase introduite par le ch. I de l’O du 17 oct. 1979, en vigueur depuis le
-1er janv. 1980 (RO 1979 1753).
-270 Introduit par le ch. II 10 de l’annexe 1 à l’O du 19 juin 1995 concernant les exigences
-techniques requises pour les véhicules routiers, en vigueur depuis le 1er oct. 1995
-(RS 741.41).
-271 Introduit par le ch. I de l’O du 11 avril 2001, en vigueur depuis le 1er juin 2001
-(RO 2001 1387).
-
-82
-
-Admission des personnes et des véhicules
-
-741.51
-
 2 Les plaques de contrôle munies de la lettre «V» doivent être remplacées par des
 
 plaques de la série ordinaire une année au plus tard après l’entrée en vigueur de
 l’art. 82, al. 2, modifié. Le détenteur peut demander l’annulation de l’inscription
 «Voiture de location».
-Art. 151c272
+Art. 151c277
 
 Dispositions transitoires de la modification du 15 juin 2001
 
@@ -5771,8 +5831,8 @@ l’art. 11, al. 5, de l’ancien droit, donne à son titulaire le droit de cond
 
 cars est constatée lors d’un examen pratique avec un véhicule de la catégorie D servant aux examens (annexe 12, ch. V). Est admise à cet examen toute personne qui a
 conduit un tel véhicule pendant un an en trafic régional de ligne ou qui peut prouver
-qu’elle a suivi la formation minimale décrite à l’annexe 10, ch. 2.273
-Art. 151d274
+qu’elle a suivi la formation minimale décrite à l’annexe 10, ch. 2.278
+Art. 151d279
 
 Dispositions transitoires découlant de la modification
 du 3 juillet 2002
@@ -5801,6 +5861,23 @@ d’élève conducteur ou d’un permis de conduire établi selon le droit actue
 la conduite des véhicules automobiles des catégories spéciales ne soit interdite par la
 même occasion, l’autorisation de conduire des véhicules de la catégorie spéciale F
 n’est maintenue que pour les véhicules mentionnés à l’art. 3, al. 3.
+276
+
+Introduit par le ch. I de l’O du 11 avril 2001, en vigueur depuis le 1er juin 2001
+(RO 2001 1387).
+277 Introduit par le ch. I de l’O du 15 juin 2001, en vigueur depuis le 1er août 2001
+(RO 2001 1821).
+278 Nouvelle teneur selon le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 1er avril 2003
+(RO 2002 3259).
+279 Introduit par le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 1er avril 2003
+(RO 2002 3259).
+
+84
+
+Admission des personnes et des véhicules
+
+741.51
+
 4 La procédure prévue par le droit actuel s’applique à la délivrance du permis de
 
 conduire aux titulaires du permis d’élève conducteur selon le droit actuel. Les titulaires d’un permis d’élève conducteur de la catégorie A1 actuelle doivent suivre la
@@ -5808,22 +5885,6 @@ formation pratique de base prévue à l’art. 19.
 5 Moyennant une autorisation de l’autorité d’admission, les titulaires d’un permis
 
 d’élève conducteur de la catégorie A1 actuelle peuvent:
-
-272
-
-Introduit par le ch. I de l’O du 15 juin 2001, en vigueur depuis le 1er août 2001
-(RO 2001 1821).
-273 Nouvelle teneur selon le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 1er avril 2003
-(RO 2002 3259).
-274 Introduit par le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 1er avril 2003
-(RO 2002 3259).
-
-83
-
-741.51
-
-Circulation routière
-
 a.
 
 effectuer des courses d’apprentissage avec des motocycles de la catégorie A
@@ -5857,43 +5918,42 @@ voitures automobiles des services du feu dont le poids total excède 7500 kg.
 donnera l’autorisation de conduire des véhicules automobiles des nouvelles catégories C1, C1E, D1 et D1E ainsi que d’effecteur des transports professionnels de personnes selon l’art. 25. L’autorisation délivrée pour la conduite de véhicules d’un
 poids total de 3500 kg au maximum et de plus de 16 places assises outre le siège du
 conducteur est mentionnée à titre d’indication supplémentaire dans le permis de
-conduire et n’est valable qu’en trafic interne.275
+conduire et n’est valable qu’en trafic interne.280
 10 Après l’établissement du nouveau permis de conduire, la catégorie D2 actuelle
 donnera l’autorisation de conduire des véhicules automobiles des nouvelles souscatégories D1 et D1E, limitée à la conduite des minibus jusqu’à 3500 kg affectés au
 transport non professionnel de personnes. La restriction aux minibus n’excédant pas
 3500 kg ne s’applique pas aux titulaires d’un permis de conduire de la catégorie C1
 actuelle. Elle sera levée lors de l’obtention de la nouvelle sous-catégorie C1.
+
+280
+
+Phrase introduite par le ch. I de l’O du 26 sept. 2003, en vigueur depuis le 1er nov. 2003
+(RO 2003 3719).
+
+85
+
+741.51
+
+Circulation routière
+
 L’obligation de se soumettre à un contrôle médical selon l’art. 27, al. 1, let. a, ch. 1,
 n’est instaurée que pour les titulaires d’un permis de conduire de la sous-catégorie
 D1 illimitée. L’autorisation délivrée pour la conduite de véhicules d’un poids total
 de 3500 kg au maximum et de plus de 16 places assises outre le siège du conducteur
 est mentionnée à titre d’indication supplémentaire dans le permis de conduire et
-n’est valable qu’en trafic interne.276
-275
-
-Phrase introduite par le ch. I de l’O du 26 sept. 2003, en vigueur depuis le 1er nov. 2003
-(RO 2003 3719).
-276 Phrase introduite par le ch. I de l’O du 26 sept. 2003, en vigueur depuis le 1er nov. 2003
-(RO 2003 3719).
-
-84
-
-Admission des personnes et des véhicules
-
-741.51
-
+n’est valable qu’en trafic interne.281
 11 Après l’établissement d’un nouveau permis de conduire, la catégorie F actuelle
 donnera l’autorisation de conduire des véhicules automobiles de la nouvelle catégorie spéciale F ainsi que de la nouvelle sous-catégorie A1, limitée aux motocycles
 dont la vitesse maximale n’excède pas 45 km/h.
 12 L’obligation de se soumettre à un contrôle médical selon l’art. 27, al. 1, let. b, ne
 s’applique pas aux personnes possédant déjà un permis de conduire pour cyclomoteurs.
-13 ...277
+13 ...282
 14 Après l’établissement du nouveau permis de conduire, la catégorie C actuelle sans
 l’autorisation de tracter des remorques de la catégorie E au moyen de véhicules
 automobiles (condition 09 actuelle) donne l’autorisation de conduire des véhicules
-automobiles des nouvelles catégories BE et DE ainsi que des nouvelles sous-catégories C1E et D1E, si un permis de conduire a été délivré pour le véhicule correspondant.278
+automobiles des nouvelles catégories BE et DE ainsi que des nouvelles sous-catégories C1E et D1E, si un permis de conduire a été délivré pour le véhicule correspondant.283
 
-Art. 151e279
+Art. 151e284
 
 Dispositions transitoires relatives à la modification
 du 26 septembre 2003
@@ -5907,51 +5967,72 @@ la sous-catégorie D1 dans des véhicules d’un poids total de 3500 kg au maxim
 avant le 1er avril 2003 ne sont habilités à dispenser la formation pratique de base au
 sens de l’art. 19 qu’après avoir suivi le cours de perfectionnement prescrit par
 l’OFROU.
+
+281
+
+Phrase introduite par le ch. I de l’O du 26 sept. 2003, en vigueur depuis le 1er nov. 2003
+(RO 2003 3719).
+282 Abrogé par le ch. I de l’O du 26 sept. 2003, avec effet au 1er nov. 2003 (RO 2003 3719).
+283 Nouvelle teneur selon le ch. I de l’O du 26 sept. 2003, en vigueur depuis le 1er nov. 2003
+(RO 2003 3719).
+284 Introduit par le ch. I de l’O du 26 sept. 2003, en vigueur depuis le 1er nov. 2003
+(RO 2003 3719).
+
+86
+
+Admission des personnes et des véhicules
+
 Art. 152
+
+741.51
 
 Modification du droit en vigueur
 
-1. L’ordonnance du 20 novembre 1959280 sur la responsabilité civile et
+1. L’ordonnance du 20 novembre 1959285 sur la responsabilité civile et
 l’assurance en matière de circulation routière est modifiée comme il suit:
 Art. 10, al. 4
 ...
 Art. 13, al. 2
 ...
+Art. 16, al. 1
+...
+Art. 22, al. 1, phrase introductive, al. 2 et 3286
+...
+Art. 23, al. 1 et 2, phrases introductives287
+...
+Art. 24 et 25288
+...
+Art. 26, al. 2
+...
+Art. 38, al. 1, 3 et 4289
+...
+Art. 51, al. 3290
+...
 
-277
-278
+285
+286
+287
+288
+289
+290
 
-Abrogé par le ch. I de l’O du 26 sept. 2003, avec effet au 1er nov. 2003 (RO 2003 3719).
-Nouvelle teneur selon le ch. I de l’O du 26 sept. 2003, en vigueur depuis le 1er nov. 2003
-(RO 2003 3719).
-279 Introduit par le ch. I de l’O du 26 sept. 2003, en vigueur depuis le 1er nov. 2003
-(RO 2003 3719).
-280 RS 741.31. Actuellement «O sur l’assurance des véhicules». Les modifications
+RS 741.31. Actuellement «O sur l’assurance des véhicules». Les modifications
 mentionnées ci-dessous sont insérées dans ladite ordonnance.
+Cette disposition a actuellement une nouvelle teneur.
+Cette disposition a actuellement une nouvelle teneur.
+Ces dispositions ont actuellement une nouvelle teneur.
+Cette disposition a actuellement une nouvelle teneur.
+La 1re phrase de l’al. 3 a actuellement une nouvelle teneur.
 
-85
+87
 
 741.51
 
 Circulation routière
 
-Art. 16, al. 1
+Art. 60, ch. 2, al. 3291 et ch. 3, al 1.
 ...
-Art. 22, al. 1, phrase introductive, al. 2 et 3281
-...
-Art. 23, al. 1 et 2, phrases introductives282
-...
-Art. 24 et 25283
-...
-Art. 26, al. 2
-...
-Art. 38, al. 1, 3 et 4 284
-...
-Art. 51, al. 3285
-...
-Art. 60, ch. 2, al. 3286 et ch. 3, al 1.
-...
-2. L’ordonnance du 6 juillet 1951 sur les trolleybus287, est modifiée
+2. L’ordonnance du 6 juillet 1951 sur les trolleybus292, est modifiée
 comme il suit:
 Art. 17, al. 3, 1re et 2e phrases
 ...
@@ -5961,94 +6042,7 @@ Abrogation du droit antérieur
 
 Toutes les dispositions contraires à la présente ordonnance sont abrogées à la date de
 son entrée en vigueur, notamment:
-281
-282
-283
-284
-285
-286
-287
 
-86
-
-Cette disposition a actuellement une nouvelle teneur.
-Cette disposition a actuellement une nouvelle teneur.
-Ces dispositions ont actuellement une nouvelle teneur.
-Cette disposition a actuellement une nouvelle teneur.
-La 1re phrase de l’al. 3 a actuellement une nouvelle teneur.
-Cette disposition a actuellement une nouvelle teneur.
-RS 744.211. La modification mentionnée ci-dessous est insérée dans ladite ordonnance
-
-Admission des personnes et des véhicules
-
-741.51
-
-a.
-
-arrêté du Conseil fédéral du 10 mai 1957288 concernant la circulation automobile internationale;
-
-b.
-
-arrêté du Conseil fédéral du 21 octobre 1960289 concernant des mesures de
-contrôle relatives à la circulation routière;
-
-c.
-
-arrêté du Conseil fédéral du 3 décembre 1965290 sur les exigences auxquelles
-doivent satisfaire les véhicules servant aux examens de conduite ou aux autoécoles;
-
-d.
-
-arrêté du Conseil fédéral du 28 janvier 1966291 concernant les véhicules à
-moteur et les conducteurs en provenance de l’étranger;
-
-e.
-
-arrêté du Conseil fédéral du 10 janvier 1967292 concernant les permis pour
-élèves conducteurs de camions;
-
-f.
-
-arrêté du Conseil fédéral du 10 novembre 1967293 concernant la forme des
-permis destinés aux véhicules automobiles et à leurs conducteurs;
-
-g.
-
-arrêté du Conseil fédéral du 14 février 1968294 sur la constatation de
-l’ébriété des usagers de la route;
-
-h.
-
-arrêté du Conseil fédéral du 22 janvier 1969295 concernant les plaques de
-contrôle pour les véhicules automobiles des bénéficiaires de privilèges et
-immunités diplomatiques ou consulaires;
-
-i.
-
-arrêté du Conseil fédéral du 2 juillet 1969296 concernant les moniteurs et
-écoles de conduite;
-
-k.
-
-arrêté du Conseil fédéral du 27 août 1969297 groupant les dispositions administratives prises en application de la loi sur la circulation routière;
-
-l.
-
-arrêté du Conseil fédéral du 28 avril 1971298 concernant les exigences médicales requises des conducteurs de véhicules et l’examen médical;
-
-m. l’art. 20 de l’ordonnance du 6 juillet 1951299 sur les trolleybus.
-Art. 154
-
-Entrée en vigueur
-
-1 L’art. 19 ne s’applique pas aux conducteurs qui se sont inscrits pour l’examen de
-
-conduite avant le 1er mars 1977.
-2 La présente ordonnance entre en vigueur le 1er janvier 1977.
-
-288
-289
-290
 291
 292
 293
@@ -6056,7 +6050,59 @@ conduite avant le 1er mars 1977.
 295
 296
 297
+298
+299
+300
+301
 
+88
+
+a.
+
+arrêté du Conseil fédéral du 10 mai 1957293 concernant la circulation automobile internationale;
+
+b.
+
+arrêté du Conseil fédéral du 21 octobre 1960294 concernant des mesures de
+contrôle relatives à la circulation routière;
+
+c.
+
+arrêté du Conseil fédéral du 3 décembre 1965295 sur les exigences auxquelles
+doivent satisfaire les véhicules servant aux examens de conduite ou aux autoécoles;
+
+d.
+
+arrêté du Conseil fédéral du 28 janvier 1966296 concernant les véhicules à
+moteur et les conducteurs en provenance de l’étranger;
+
+e.
+
+arrêté du Conseil fédéral du 10 janvier 1967297 concernant les permis pour
+élèves conducteurs de camions;
+
+f.
+
+arrêté du Conseil fédéral du 10 novembre 1967298 concernant la forme des
+permis destinés aux véhicules automobiles et à leurs conducteurs;
+
+g.
+
+arrêté du Conseil fédéral du 14 février 1968299 sur la constatation de
+l’ébriété des usagers de la route;
+
+h.
+
+arrêté du Conseil fédéral du 22 janvier 1969300 concernant les plaques de
+contrôle pour les véhicules automobiles des bénéficiaires de privilèges et
+immunités diplomatiques ou consulaires;
+
+i.
+
+arrêté du Conseil fédéral du 2 juillet 1969301 concernant les moniteurs et
+écoles de conduite;
+Cette disposition a actuellement une nouvelle teneur.
+RS 744.211. La modification mentionnée ci-dessous est insérée dans ladite ordonnance
 [RO 1957 416]
 [RO 1960 1237]
 [RO 1965 1053]
@@ -6066,23 +6112,35 @@ conduite avant le 1er mars 1977.
 [RO 1968 261]
 [RO 1969 170]
 [RO 1969 477 532]
-[RO 1969 813 1116, 1971 479 art. 10 al.2 716, 1972 611 746 art. 7 al. 2, 1973 2155
-ch. II, 1974 57 art. 25]
-298 [RO 1971 479]
-299 RS 744.211
 
-87
+Admission des personnes et des véhicules
 
 741.51
 
-Circulation routière
+k.
 
-Disposition finale de la modification du 15 avril 1987300
+arrêté du Conseil fédéral du 27 août 1969302 groupant les dispositions administratives prises en application de la loi sur la circulation routière;
+
+l.
+
+arrêté du Conseil fédéral du 28 avril 1971303 concernant les exigences médicales requises des conducteurs de véhicules et l’examen médical;
+
+m. l’art. 20 de l’ordonnance du 6 juillet 1951304 sur les trolleybus.
+Art. 154
+
+Entrée en vigueur
+
+1 L’art. 19 ne s’applique pas aux conducteurs qui se sont inscrits pour l’examen de
+
+conduite avant le 1er mars 1977.
+2 La présente ordonnance entre en vigueur le 1er janvier 1977.
+
+Disposition finale de la modification du 15 avril 1987305
 La présente modification entre en vigueur le 1er mai 1985. Les véhicules, parties
 intégrantes ou appareils régulièrement inscrits pour l’homologation avant cette date
 sont soumis à la réglementation applicable jusqu’ici.
 
-Dispositions finales de la modification du 15 avril 1987301
+Dispositions finales de la modification du 15 avril 1987306
 1 Les cantons mettront les plaques recouvertes d’un enduit réfléchissant à disposition
 
 des détenteurs de véhicules au plus tard à partir du 1er janvier 1988.
@@ -6090,7 +6148,7 @@ des détenteurs de véhicules au plus tard à partir du 1er janvier 1988.
 
 ront être délivrées conformément aux prescriptions actuelles.
 
-Dispositions finales de la modification du 13 février 1991302
+Dispositions finales de la modification du 13 février 1991307
 1 Les personnes ayant atteint l’âge minimal requis et qui ont déposé avant le 1er jan-
 
 vier 1993 une demande de permis d’élève conducteur de la catégorie A, A1, A2, B,
@@ -6102,6 +6160,27 @@ l’art. 17a ou l’instruction pratique de base selon l’art. 17b.
 même mesure qu’actuellement si, dans le cadre de leur perfectionnement, ils suivent
 d’ici au 31 décembre 1992 un cours consacré à l’enseignement de la théorie de la
 circulation. L’attestation confirmant la participation à un tel cours doit être remise à
+302
+303
+304
+305
+306
+307
+
+[RO 1969 813 1116, 1971 479 art. 10 al.2 716, 1972 611 746 art. 7 al. 2, 1973 2155
+ch. II, 1974 57 art. 25]
+[RO 1971 479]
+RS 744.211
+RO 1985 460
+RO 1987 628
+RO 1991 982
+
+89
+
+741.51
+
+Circulation routière
+
 l’autorité cantonale compétente. Si le cours n’est pas suivi dans les délais, l’autorisation d’enseigner échoit au 31 décembre 1992.
 3 Les permis de moniteur de la catégorie I délivrés avant le 1er juin 1991 donnent à
 leurs titulaires le droit d’enseigner la conduite de motocycles et de délivrer les attestations selon l’art. 17b, s’ils possèdent le permis de conduire de la catégorie A et se
@@ -6114,27 +6193,12 @@ ils doivent l’être à partir du 1er janvier 1992.
 
 peuvent faire valoir les droits instaurés par la présente modification d’ordonnance
 même sans demander l’échange de leur permis.
-
-300
-301
-302
-
-88
-
-RO 1985 460
-RO 1987 628
-RO 1991 982
-
-Admission des personnes et des véhicules
-
-741.51
-
 6 Les véhicules servant aux examens de conduite des catégories C et C + E répon-
 
 dant aux exigences du droit antérieur peuvent être encore utilisés jusqu’au 31 décembre 1995; le poids effectif de l’ensemble de véhicules utilisés pour l’examen de
 conduite de la catégorie C + E ne doit toutefois pas être inférieur à 15 t.
 
-Dispositions finales de la modification du 13 novembre 1991303
+Dispositions finales de la modification du 13 novembre 1991308
 1 Seront inscrits dans ADMAS, tenu par l’OFROU, les avertissements prononcés à
 
 partir du 1er janvier 1993. Les autorités judiciaires menant une procédure pénale sur
@@ -6148,15 +6212,15 @@ n’est plus permis de transmettre de telles inscriptions aux autorités judicia
 autorités compétentes en matière de circulation routière n’ont plus le droit d’en tenir
 compte, lorsque plus de cinq ans séparent l’infraction actuelle de l’infraction précédente.
 
-303
-
-RO 1991 2536
-
-89
+308
 
 90
 
-304
+RO 1991 2536
+
+91
+
+309
 
 Lettre a: 155 cm
 Pas de maladies mentales. Pas de
@@ -6212,7 +6276,7 @@ conduite de la catégorie III
 3e groupe
 
 741.51
-Annexe 1304
+Annexe 1309
 (art. 7, 11a et 65)
 
 Mise à jour selon le ch. II de l’O du 13 fév. 1991 (RO 1991 982), le ch. I de l’O du 13 nov. 1991 (RO 1991 2536) et le ch. II de l’O du 3 juillet 2002,
@@ -6223,9 +6287,9 @@ en vigueur depuis le 1er avril 2003 (RO 2002 3259).
 
 Exigences médicales
 
-Circulation routière
+Admission des personnes et des véhicules
 
-91
+92
 
 5 Cage thoracique et colonne
 vertébrale
@@ -6233,6 +6297,8 @@ vertébrale
 4 Ouïe
 
 3 Vue
+
+Circulation routière
 
 Acuité visuelle non corrigée ou
 corrigée: au moins 1,0 pour un œil et
@@ -6267,8 +6333,6 @@ pathologiques entravant la respiration
 et la motilité.
 
 1er groupe
-
-Admission des personnes et des véhicules
 
 Pas de déformation ni de processus
 pathologiques entravant considérablement la respiration et la motilité.
@@ -6331,7 +6395,7 @@ d’aphakie, sauf en cas de correction au
 
 741.51
 
-92
+93
 
 9 Membres
 
@@ -6341,8 +6405,6 @@ d’assimilation
 7 Cœur et vaisseaux
 
 6 Organes respiratoires
-
-Circulation routière
 
 Pas de tuberculose pulmonaire active.
 Pas d’affection pulmonaire chronique
@@ -6360,6 +6422,8 @@ Pas de courbures, de raccourcissements, de mutilations, de raideurs ou de
 paralysies rendant la conduitedifficile.
 
 1er groupe
+
+Admission des personnes et des véhicules
 
 Pas de troubles cardio-vasculairesgraves. Pas d’anomalie grave de latension artérielle.
 Pas de troubles fonctionnels graves du
@@ -6390,7 +6454,7 @@ Pas de graves troubles circulatoires.
 
 741.51
 
-Admission des personnes et des véhicules
+Circulation routière
 
 Annexe 2
 
@@ -6447,18 +6511,18 @@ Taille (sans chaussures):
 12
 *
 
+94
+
 Poids (sans vêtements):
 
 Le candidat donne l’impression d’être en bonne santé*/malade*
 Souligner ce qui convient.
 
-93
-
 741.51
 
-2
+Admission des personnes et des véhicules
 
-Circulation routière
+2
 
 Système nerveux
 Réflexes:
@@ -6513,8 +6577,18 @@ Maladies de l’oreille interne ou moyenne:
 
 Cage thoracique et colonne vertébrale
 
+corr.:
+corr.:
+à gauche:
+
+de naissance:
+des suites d’un accident:
+des suites d’une maladie:
 à droite:
 
+à gauche:
+
+Déformations, difformités, raideurs:
 6
 
 Organes respiratoires
@@ -6545,30 +6619,17 @@ Action cardiaque au repos:
 après 10 flexions de genoux:
 temps de récupération:
 
-94
-
-à gauche:
-
-de naissance:
-des suites d’un accident:
-des suites d’une maladie:
-
-Déformations, difformités, raideurs:
-
 74
-
-corr.:
-corr.:
 
 Pression artérielle (systolique et diastolique):
 
-à gauche:
+95
 
-Admission des personnes et des véhicules
+741.51
 
 8
 
-741.51
+Circulation routière
 
 Abdomen et organes de l’assimilation
 
@@ -6609,17 +6670,17 @@ Oui*/Non*
 Lieu et date:
 *
 
-Signature du médecin:
+96
 
 Souligner ce qui convient.
 
-95
+Signature du médecin:
 
 741.51
 
-Circulation routière
+Admission des personnes et des véhicules
 
-Annexe 3305
+Annexe 3310
 
 Rapport médical
 (art. 11a, 27, 49 et 65)
@@ -6698,16 +6759,16 @@ Oui*/Non*
 
 Souligner ce qui convient.
 
-305
+310
 
 Nouvelle teneur selon le ch. II de l’O du 26 sept. 2003, en vigueur depuis le 1er nov. 2003
 (RO 2003 3719).
 
-96
-
-Admission des personnes et des véhicules
+97
 
 741.51
+
+Circulation routière
 
 2
 
@@ -6745,19 +6806,19 @@ Autres remarques:
 Lieu et date:
 *
 
-Oui*/Non*
-
-Signature du médecin:
+98
 
 Souligner ce qui convient.
 
-97
+Signature du médecin:
+
+Oui*/Non*
 
 741.51
 
-Circulation routière
+Admission des personnes et des véhicules
 
-Annexe 4306
+Annexe 4311
 (art. 11)
 
 Demande de permis d’élève conducteur
@@ -6773,7 +6834,6 @@ Prénom:
 Nom(s) précédent(s) éventuel(s):
 Noms des parents:
 Date de naissance:
-
 (jour/mois/année)
 
 Adresse:
@@ -6793,16 +6853,16 @@ Signature:
 Champ réservé à
 la saisie électronique de la signature
 
-306
-
-98
+311
 
 Nouvelle teneur selon le ch. II de l’O du 3 juillet 2002 (RO 2002 3259). Mise à jour par
 le ch. II de l’O du 26 sept. 2003, en vigueur depuis le 1er nov. 2003 (RO 2003 3719).
 
+99
+
 741.51
 
-Admission des personnes et des véhicules
+Circulation routière
 
 Demande de délivrance d’un permis d’élève conducteur ou d’un permis de conduire
 de la (des) catégorie(s): A
@@ -6888,6 +6948,9 @@ Catégorie D, sous-catégorie D1, autorisation de transporter des personnes à
 titre professionnel
 Avez-vous un expérience pratique de la conduite de véhicules des catégories
 ou des sous-catégories suivantes et, si oui, depuis combien de temps?
+
+100
+
 B
 
 ans
@@ -6924,11 +6987,9 @@ ans
 
 mois
 
-99
-
 741.51
 
-Circulation routière
+Admission des personnes et des véhicules
 
 4
 
@@ -6961,11 +7022,11 @@ Maladies, infirmités et toxicomanies
 5.1
 
 Souffrez-vous d’affections incomplètement guéries telles que:
-– maladie des organes respiratoires?................................................................
+– maladie des organes respiratoires? ...............................................................
 – maladie cardio-vasculaire?............................................................................
 – maladie rénale? .............................................................................................
 – maladie du système nerveux? .......................................................................
-– maladie des organes abdominaux?................................................................
+– maladie des organes abdominaux? ...............................................................
 – blessure consécutive à un accident?..............................................................
 
 5.2
@@ -6973,7 +7034,7 @@ Souffrez-vous d’affections incomplètement guéries telles que:
 Souffrez-vous ou avez-vous souffert:
 – d’évanouissements? ......................................................................................
 – d’états de faiblesse? ......................................................................................
-– de toxicomanies (alcool, drogues, médicaments)?........................................
+– de toxicomanies (alcool, drogues, médicaments)? .......................................
 – de troubles mentaux? ....................................................................................
 – de crises d’épilepsie ou de crises semblables?..............................................
 – de surdité? .....................................................................................................
@@ -6999,13 +7060,13 @@ mentaux ou de dépression?
 ...........................................................................................................................
 
 5.7
-100
 
 Êtes-vous bénéficiaire d’une rente de maladie ou d’accident? .........................
+101
 
 741.51
 
-Admission des personnes et des véhicules
+Circulation routière
 
 5.8
 
@@ -7026,7 +7087,7 @@ non corrigée
 
 corrigée
 
-à dr.:......... à g.: .......... à dr.: ........ à g.: .........
+à dr.: ........ à g.: ......... à dr.: ........ à g.:..........
 2. Champ visuel horizontal
 sans limite
 
@@ -7085,15 +7146,15 @@ avec lunettes ou verres de contact
 seulement avec une autorisation médicale
 Remarques.........................................................................................................
 ...........................................................................................................................
-Date: .................................................... Signature et sceau: ..............................
+Date: .................................................... Signature et sceau:...............................
 
-101
+102
 
 741.51
 
-6
+Admission des personnes et des véhicules
 
-Circulation routière
+6
 
 Personnes sous tutelle
 Êtes-vous mineur ou sous tutelle?
@@ -7140,11 +7201,12 @@ OAC)
 Ressortissants étrangers: livret pour étrangers et permis de
 conduire étranger
 
-102
-
-Admission des personnes et des véhicules
+103
 
 741.51
+
+Circulation routière
+
 Appendice
 
 Description des catégories, sous-catégories et catégories spéciales
@@ -7217,11 +7279,11 @@ Ensembles de véhicules composés d’un véhicule tracteur de la sous-catégori
 le poids de l’ensemble n’excède pas 12 000 kg et que le poids total de la
 remorque ne soit pas supérieur au poids à vide du véhicule tracteur.
 
-103
+104
+
+Admission des personnes et des véhicules
 
 741.51
-
-Circulation routière
 
 D1E
 
@@ -7244,12 +7306,13 @@ M
 
 Cyclomoteurs.
 
-104
-
-Admission des personnes et des véhicules
+105
 
 741.51
-Annexe 5307
+
+Circulation routière
+
+Annexe 5312
 
 Examen préliminaire des moniteurs de conduite
 (Art. 49)
@@ -7307,16 +7370,16 @@ b. pour les candidats au permis de moniteur de conduite de la catégorie II,
 
 L’examen préliminaire comprend:
 
-307
+312
+
+106
 
 Mise à jour selon le ch. II de l’O du 13 fév. 1991, en vigueur depuis le 1er juin 1991
 (RO 1991 982).
 
-105
+Admission des personnes et des véhicules
 
 741.51
-
-Circulation routière
 
 3
 
@@ -7335,12 +7398,13 @@ Le titulaire du permis de moniteur de conduite de la catégorie I, II ou III qui
 désire obtenir le permis de moniteur de la catégorie IV ne sera soumis, avant
 sa formation, qu’à l’examen pratique de conduite selon le ch. 25, let. c.
 
-106
-
-Admission des personnes et des véhicules
+107
 
 741.51
-Annexe 6308
+
+Circulation routière
+
+Annexe 6313
 
 Groupes de matières pour les examens théoriques
 des moniteurs de conduite
@@ -7375,16 +7439,16 @@ Règles et prescriptions concernant le trafic lourd: règles de circulation,
 emploi des véhicules et transports spéciaux, interdiction de circuler le
 dimanche et de nuit, transports de marchandises dangereuses.
 
-308
+313
+
+108
 
 Mise à jour selon le ch. II de l’O du 13 fév. 1991, en vigueur depuis le 1er juin 1991
 (RO 1991 982).
 
-107
+Admission des personnes et des véhicules
 
 741.51
-
-Circulation routière
 
 Technique automobile; physique
 Construction et fonctionnement des dispositifs de freinage des voitures automobiles lourdes et de leurs remorques, de la transmission et du mécanisme
@@ -7401,12 +7465,13 @@ et de l’équipement des différents motocycles, en particulier des pneumatique
 de fonctionnement et le bon état de marche; lois de la physique appliquées à
 la conduite de motocycles à deux et trois roues.
 
-108
-
-Admission des personnes et des véhicules
+109
 
 741.51
-Annexe 7309
+
+Circulation routière
+
+Annexe 7314
 
 Groupes de matières pour les examens
 d’expert de la circulation
@@ -7439,19 +7504,19 @@ Selon les prescriptions sur la construction et l’équipement des véhicules ro
 5e groupe de matières: Sens de la conduite
 Manière d’observer la circulation; environnement (en ce qui concerne la circulation routière); dynamique et tactique de la circulation; dangers et conséquences de l’absorption d’alcool, de stupéfiants et de médicaments.
 
-309
+314
+
+110
 
 Mise à jour selon le ch. II 10 de l’annexe 1 à l’O du 19 juin 1995 concernant les exigences
 techniques requises pour les véhicules routiers, en vigueur depuis le
 1er oct. 1995 (RS 741.41).
 
-109
-
-741.51
+Admission des personnes et des véhicules
 
 12
 
-Circulation routière
+741.51
 
 Travaux pratiques
 6e groupe de matières: Faire passer un examen pratique à un candidat au
@@ -7500,12 +7565,11 @@ de la circulation.
 Principes fondamentaux sur la manière de mener une conversation; activité
 de l’expert de la circulation en tant que tâche spéciale; relations de l’expert
 de la circulation avec le public.
-
-110
-
-Admission des personnes et des véhicules
+111
 
 741.51
+
+Circulation routière
 
 3e groupe de matières: Mathématiques et technique automobile
 Opérations mathématiques de base; système des grandeurs et unités; principe
@@ -7521,13 +7585,13 @@ Travaux pratiques
 automobile légère (voiture de livraison ou véhicule articulé léger) et établir
 les documents de contrôle.
 
-111
+112
 
 741.51
 
-Circulation routière
+Admission des personnes et des véhicules
 
-Annexe 8310
+Annexe 8315
 (art. 141, al. 3)
 
 Rapport de police établi lorsqu’une personne est suspectée
@@ -7613,9 +7677,7 @@ d’alcool
 Après l’événement
 Quoi/quantité?
 
-310
-
-112
+315
 
 Fin de la consommation
 d’alcool
@@ -7623,9 +7685,11 @@ d’alcool
 Nouvelle teneur selon le ch. II al. 1 de l’O du 28 avril 2004, en vigueur depuis le
 1er janv. 2005 (RO 2004 2853 3299).
 
+113
+
 741.51
 
-Admission des personnes et des véhicules
+Circulation routière
 
 43
 
@@ -7708,25 +7772,25 @@ reconnue
 Lieu, date:
 11
 
-oui
-
 non
 
 Signature:
 
 Stupéfiants, test préliminaire
 non
+Motifs de l’opération:
+
+114
+
+oui
 
 oui
 
 Heure:
 
-Motifs de l’opération:
-113
-
 741.51
 
-Circulation routière
+Admission des personnes et des véhicules
 
 urine
 
@@ -7818,13 +7882,13 @@ Copie au médecin mandaté
 Copie au laboratoire chargé de l’analyse du sang et des urines, en le priant
 de transmettre le rapport écrit d’analyse et la facture à …
 
-114
+115
 
 741.51
 
-Admission des personnes et des véhicules
+Circulation routière
 
-Annexe 9311
+Annexe 9316
 (art. 142a, al. 1)
 
 Rapport de l’examen médical sur la consommation d’alcool,
@@ -7923,18 +7987,18 @@ Quoi/quelle quantité?
 Comment? (pour les
 stupéfiants/médicaments) de
 
-311
+316
+
+116
 
 à
 
 Nouvelle teneur selon le ch. II al. 1 de l’O du 28 avril 2004, en vigueur depuis le
 1er janv. 2005 (RO 2004 2853).
 
-115
-
 741.51
 
-Circulation routière
+Admission des personnes et des véhicules
 
 Quand?
 52
@@ -8005,8 +8069,6 @@ récente
 
 83
 
-116
-
 rouge
 
 perforée
@@ -8050,9 +8112,11 @@ oui
 
 non
 
+117
+
 741.51
 
-Admission des personnes et des véhicules
+Circulation routière
 
 pupilles
 
@@ -8150,13 +8214,18 @@ excitée/irritée
 larmoyante
 
 volubile
-triste
-
 euphorique
 
 imprécise
 
 hésitante
+
+Compréhension verbale
+sans problèmes
+
+118
+
+triste
 
 Expression verbale
 normale
@@ -8173,18 +8242,13 @@ normale
 impossible à exécuter,
 car:
 
-Compréhension verbale
-sans problèmes
-
 problématique, motif:
-
-117
 
 741.51
 
-14
+Admission des personnes et des véhicules
 
-Circulation routière
+14
 
 Coopération
 bonne
@@ -8223,16 +8287,16 @@ Original à l’autorité pénale
 Copie à l’autorité chargée des mesures administratives
 Copie au laboratoire chargé de l’analyse du sang/des urines
 
-118
+119
 
 741.51
 
-Admission des personnes et des véhicules
+Circulation routière
 
-Annexe 10312
+Annexe 10317
 (art. 5 et 11)
 
-Formation minimale des conducteurs de camions et d’autocars313
+Formation minimale des conducteurs de camions et d’autocars318
 1
 11
 
@@ -8291,20 +8355,20 @@ h.
 livrer les marchandises et les documents d’accompagnement et réceptionner
 les quittances;
 
-312
+317
 
 Abrogée par le ch. 3 de l’annexe 1 à l’O du 2 sept. 1998 (RO 1998 2352). Nouvelle teneur
 selon le ch. II de l’O du 15 juin 2001, en vigueur depuis le 1er août 2001
 (RO 2001 1821).
-313 Description des exigences professionnelles pratiques en vertu de la Directive du Conseil
+318 Description des exigences professionnelles pratiques en vertu de la Directive du Conseil
 no 76/914/CEE du 16 déc. 1976, modifiée par la Décision no 85/368/CEE du Conseil du
 16 juillet 1985, dans JOCE no C338 du 21.12.1992, p. 15 et 23.
 
-119
+120
+
+Admission des personnes et des véhicules
 
 741.51
-
-Circulation routière
 
 i.
 
@@ -8378,11 +8442,11 @@ h.
 repérer et localiser les incidents techniques dans les meilleurs délais; lorsque
 les dérangements sont mineurs, les éliminer et, lorsqu’ils sont plus importants, prendre les mesures appropriées;
 
-120
-
-Admission des personnes et des véhicules
+121
 
 741.51
+
+Circulation routière
 
 i.
 
@@ -8395,13 +8459,12 @@ j.
 rendre compte verbalement et par écrit des événements inhabituels et rédiger
 des rapports de routine.
 
-121
+122
+
+Admission des personnes et des véhicules
 
 741.51
-
-Circulation routière
-
-Annexe 11314
+Annexe 11319
 (art. 13 et 21)
 
 Preuve de l’acquisition des connaissances théoriques
@@ -8451,18 +8514,17 @@ l’égard des autres usagers de la route;
 la perception et l’appréciation des situations du trafic et les décisions à prendre, notamment le temps de réaction, les modifications du comportement du
 conducteur sous l’influence de l’alcool, de stupéfiants et de produits pharmaceutiques, ainsi que les effets des états d’excitation et de fatigue;
 
-314
-
-122
+319
 
 Introduite par le ch. II de l’O du 3 juillet 2002 (RO 2002 3259). Mise à jour par le ch. II
 de l’O du 26 sept. 2003, en vigueur depuis le 1er nov. 2003 (RO 2003 3719).
 
-Admission des personnes et des véhicules
-
-1.2.3
+123
 
 741.51
+1.2.3
+
+Circulation routière
 
 les règles régissant l’usage écologique du véhicule (conduire en ménageant
 l’environnement et de manière économe, en évitant le bruit), notamment:
@@ -8539,11 +8601,11 @@ direction, les catadioptres, les rétroviseurs, les systèmes lave-glaces et les
 essuie-glaces, le dispositif d’échappement, les ceintures de sécurité et les
 avertisseurs acoustiques;
 
-123
+124
+
+Admission des personnes et des véhicules
 
 741.51
-
-Circulation routière
 
 1.6.2
 
@@ -8628,11 +8690,11 @@ les prescriptions régissant le transport de marchandises par camion;
 
 Prescriptions spécifiques de la catégorie C
 
-124
-
-Admission des personnes et des véhicules
+125
 
 741.51
+
+Circulation routière
 
 2.16
 
@@ -8712,18 +8774,20 @@ principales pièces, des connexions, de l’utilisation et de l’entretien cour
 
 les règles de la circulation, signaux et marques régissant l’usage des véhicules des sous-catégories C1 et D1.
 
-125
+126
+
+Admission des personnes et des véhicules
 
 741.51
-
-Circulation routière
-
-Annexe 12315
+Annexe 12320
 (art. 22)
 
 Examen pratique
 I. Conditions d’admission
 Sont admis à l’examen pratique:
+
+320
+
 a.
 
 les candidats à un permis de conduire de la catégorie A qui:
@@ -8767,21 +8831,18 @@ f.
 
 les candidats à un permis de conduire de la sous-catégorie A1 qui:
 1. sont en possession d’un permis d’élève conducteur valable de la souscatégorie A1,
-
-315
-
-126
-
 Introduite par le ch. II de l’O du 3 juillet 2002 (RO 2002 3259). Mise à jour par le
 ch. II de l’O du 26 sept. 2003 (RO 2003 3719) et le ch. II al. 2 de l’O du 28 avril 2004,
 en vigueur depuis le 1er janv. 2005 (RO 2004 2853).
 
-Admission des personnes et des véhicules
+127
+
+741.51
+
+Circulation routière
 
 2.
 3.
-
-741.51
 
 ont suivi un cours de théorie de la circulation (art. 18), et
 ont suivi l’instruction pratique de base pour élèves motocyclistes
@@ -8833,11 +8894,11 @@ usagers de la route – et notamment des plus vulnérables;
 
 conduire de façon respectueuse de l’environnement et économe.
 
-127
+128
+
+Admission des personnes et des véhicules
 
 741.51
-
-Circulation routière
 
 III. Exigences minimales
 La preuve des aptitudes et comportements cités au ch. I est apportée par l’examen
@@ -8922,12 +8983,11 @@ revêtir et ajuster les équipement de protection, tels que gants, bottes, vête
 
 procéder à un contrôle aléatoire du commutateur d’arrêt d’urgence (le cas
 échéant), de la chaîne et du niveau d’huile;
-
-128
-
-Admission des personnes et des véhicules
+129
 
 741.51
+
+Circulation routière
 
 1.3
 
@@ -8972,10 +9032,11 @@ C.
 
 Catégories B, BE, C, CE, D ainsi que DE et sous-catégories B1, C1, C1E,
 D1 et D1E
-Préparation et contrôle technique du véhicule, compte tenu des impératifs
-de la sécurité routière:
+Préparation et contrôle technique du véhicule, compte tenu des impératifs de
+la sécurité routière:
 – régler le siège si nécessaire afin d’obtenir une position assise correcte;
-– régler les rétroviseurs, la ceinture de sécurité et, le cas échéant, les appuis-tête.
+– régler les rétroviseurs, la ceinture de sécurité et, le cas échéant, les
+appuis-tête.
 
 D.
 
@@ -9005,17 +9066,18 @@ mode de chargement, arrimage de la charge (pour la catégorie BE uniquement);
 contrôler le mécanisme d’attelage et les connexions du système de freinage
 et du circuit électrique (pour la catégorie BE uniquement);
 
-129
+130
+
+Admission des personnes et des véhicules
 
 741.51
 
-Circulation routière
-
 2
 
-Catégorie B et sous-catégorie B1: les manœuvres spéciales suivantes doivent
-faire l’objet de contrôles aléatoires en relation avec la sécurité routière (au
-moins deux manœuvres des ch. 2.1 à 2.4, dont une en marche arrière):
+Catégorie B et sous-catégorie B1: les manœuvres spéciales suivantes
+doivent faire l’objet de contrôles aléatoires en relation avec la sécurité
+routière (au moins deux manœuvres des ch. 2.1 à 2.4, dont une en marche
+arrière):
 
 2.1
 
@@ -9087,6 +9149,12 @@ contrôler le mécanisme d’attelage et les connexions du système de freinage
 et du circuit électrique (uniquement pour les catégories CE et DE ainsi que
 les sous-catégories C1E et D1E);
 
+131
+
+741.51
+
+Circulation routière
+
 1.5
 
 être capable de prendre des mesures particulières pour la sécurité du véhicule: contrôler la carrosserie, les portes de service, les issues de secours, le
@@ -9097,12 +9165,6 @@ uniquement);
 1.6
 
 lire une carte routière (facultatif).
-
-130
-
-Admission des personnes et des véhicules
-
-741.51
 
 2
 
@@ -9152,21 +9214,25 @@ la circulation et la formation de files;
 si le véhicule ne peut pas être assuré en engageant une vitesse);
 – veiller spécialement aux particularités du véhicule en s’engageant dans
 la circulation, pour utiliser les intervalles entre les véhicules et pour traverser la chaussée (accélération et vitesse maximale limitées);
-– circuler judicieusement à droite;
-– connaître le comportement du véhicule au freinage.
 
+132
+
+Admission des personnes et des véhicules
+
+–
+–
 G.
+
+741.51
+
+circuler judicieusement à droite;
+connaître le comportement du véhicule au freinage.
 
 Transport professionnel de personnes au moyen de véhicules légers
 affectés au transport de personnes
 
 Il est exigé de conduire de manière fluide, avec habileté et une bonne perception de
 la circulation. A cet effet, le candidat doit largement dépasser les exigences minimales requises pour les catégories spécifiques.
-131
-
-741.51
-
-Circulation routière
 
 IV. Durée de l’examen et itinéraire à parcourir
 La durée de l’examen et l’itinéraire à parcourir doivent être suffisants pour permettre
@@ -9221,6 +9287,12 @@ un autocar d’une longueur d’au moins 10 m et d’une largeur
 d’au moins 2,30 m, et atteignant une vitesse d’au moins
 80 km/h;
 
+133
+
+741.51
+
+Circulation routière
+
 Catégorie BE:
 
 un ensemble de véhicules composé d’un véhicule d’examen
@@ -9233,12 +9305,6 @@ légèrement moins large, pour autant que la visibilité vers
 l’arrière soit assurée par les rétroviseurs extérieurs du
 véhicule tracteur. La remorque doit avoir un poids effectif
 d’au moins 800 kg;
-
-132
-
-Admission des personnes et des véhicules
-
-741.51
 
 Catégorie CE:
 
@@ -9284,6 +9350,12 @@ d’au moins 4 t, d’une longueur d’au moins 5 m et pouvant
 atteindre une vitesse de 80 km/h; il est aussi possible
 d’utiliser un véhicule d’examen de la sous-catégorie C1.
 
+134
+
+Admission des personnes et des véhicules
+
+741.51
+
 Sous-catégorie C1E:
 
 un ensemble de véhicules composé d’un véhicule d’examen
@@ -9296,12 +9368,6 @@ tracteur. La caisse fermée de la remorque peut être légèrement moins large, 
 soit garantie par les seuls rétroviseurs extérieurs du véhicule
 tracteur. La remorque doit avoir un poids effectif d’au moins
 800 kg.
-
-133
-
-741.51
-
-Circulation routière
 
 Sous-catégorie D1E:
 
@@ -9336,10 +9402,14 @@ qu’un conducteur est susceptible de rencontrer. Il est souhaitable que l’exa
 puisse se dérouler dans diverses conditions de densité du trafic. Le temps de conduite sur route doit être utilisé de manière optimale afin d’évaluer les capacités de
 l’élève conducteur dans toutes les zones de circulation susceptibles d’être rencontrées, en mettant particulièrement l’accent sur le passage d’une zone à une autre.
 
+135
+
+741.51
+
+Circulation routière
+
 VII. Evaluation
 1
-
-134
 
 Dans chaque situation du trafic, on évaluera l’aisance de l’élève conducteur
 à manier les diverses commandes du véhicule ainsi que l’adresse et la sûreté
@@ -9350,10 +9420,6 @@ dangereux compromettant directement la sécurité du véhicule d’examen, de
 ses passagers ou des autres usagers de la route, ayant nécessité ou non
 l’intervention de l’examinateur, seront sanctionnés par l’interruption immédiate de l’examen. L’examinateur sera toutefois libre de décider de mener ou
 non l’examen pratique à son terme.
-
-Admission des personnes et des véhicules
-
-741.51
 
 2
 
@@ -9400,6 +9466,12 @@ priorité: priorité aux carrefours; céder le passage dans d’autres situation
 position correcte sur la route, sur les voies de circulation, dans les carrefours
 à sens giratoire, en fonction du type et des caractéristiques du véhicule; anticipation de la position à occuper sur la route;
 
+136
+
+Admission des personnes et des véhicules
+
+741.51
+
 3.6
 
 distance de sécurité: maintien d’une distance adéquate à l’avant, à l’arrière et
@@ -9420,12 +9492,6 @@ correct aux feux de circulation; respect des indications des agents réglant la
 circulation; comportement correct en présence de panneaux de signalisation
 et de marques routières;
 
-135
-
-741.51
-
-Circulation routière
-
 3.9
 
 signalisation: donner en temps utile les signaux nécessaires et corrects; indiquer correctement les changements de direction; réagir de manière appropriée à tous les signaux donnés par les autres usagers de la route;
@@ -9437,4 +9503,10 @@ utilisation des divers systèmes de freinage (pour les catégories C, D, CE et
 DE uniquement); utiliser les autres systèmes de réduction de la vitesse (pour
 les catégories C, D, CE et DE uniquement).
 
-136
+137
+
+741.51
+
+138
+
+Circulation routière
