@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/520"
 title: "Ordinanza del 17 ottobre 2001 relativa ai dispositivi medici (ODmed)"
 short: "ODmed"
 lang: "it"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/520/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-520-20020101-it-pdf-a.pdf"
+version: "2004-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/520/20040901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-520-20040901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ relativa ai dispositivi medici
 812.213
 
 (ODmed)
-del 17 ottobre 2001 (Stato 28 dicembre 2001)
+del 17 ottobre 2001 (Stato 7 settembre 2004)
 
 Il Consiglio federale svizzero,
 visti gli articoli 2 capoverso 2, 4 capoverso 2, 45 capoverso 3, 46 capoverso 2,
@@ -52,7 +52,8 @@ diagnosticare, controllare, curare o attenuare traumi o handicap oppure compensa
 
 c.
 
-studiare o modificare la struttura anatomica, sostituirne parti oppure studiare, modificare o sostituire un processo fisiologico;
+studiare o modificare la struttura anatomica, sostituirne parti oppure studiare,
+modificare o sostituire un processo fisiologico;
 
 d.
 
@@ -142,8 +143,10 @@ Eccezioni al campo di applicazione
 dispositivi medici classici e impiantabili attivi ricavati utilizzando tessuto
 umano devitalizzato o che ne contengono sono applicabili unicamente l’articolo 6
 capoverso 3, gli articoli 26 e 27 e la sezione 5.
-2 Per quanto concerne i dispositivi medici classici e quelli impiantabili attivi, la presente ordinanza non si applica:
 
+2 Per quanto concerne i dispositivi medici classici e quelli impiantabili attivi, la pre-
+
+sente ordinanza non si applica:
 a.
 
 2
@@ -161,8 +164,7 @@ colo 1 della direttiva 89/381/CEE6 e che a integrazione del prodotto possono
 dispiegare un effetto sul corpo umano;
 b.
 
-agli organi, tessuti o cellule vivi di origine umana né ai prodotti che al momento dell’immissione in commercio contengono tessuti o cellule vivi di
-origine umana;
+agli organi, tessuti o cellule vivi di origine umana né ai prodotti che al momento dell’immissione in commercio contengono tessuti o cellule vivi di origine umana;
 
 c.
 
@@ -177,15 +179,13 @@ Definizioni
 
 a.
 
-accessori: componenti che di per sé non sono dispositivi medici ma che
-sono destinati in modo specifico dal fabbricante a essere impiegati insieme a
+accessori: componenti che di per sé non sono dispositivi medici ma che sono destinati in modo specifico dal fabbricante a essere impiegati insieme a
 un dispositivo medico secondo le istruzioni del suo fabbricante;
 
 b.
 
 dispositivo su misura: dispositivo medico non fabbricato in serie, bensì costruito sulla base di una prescrizione scritta e sotto la responsabilità di una
-persona professionalmente qualificata per un paziente menzionato con
-nome;
+persona professionalmente qualificata per un paziente menzionato con nome;
 
 c.
 
@@ -197,27 +197,33 @@ d.
 
 evento grave: avvenimento legato a un dispositivo medico imputabile a difetti di funzionamento, modifica di caratteristiche importanti, etichettatura
 impropria o istruzioni per l’uso inesatte, che hanno provocato, o avrebbero
-potuto provocare, la morte o gravi peggioramenti dello stato di salute dei pazienti, degli utilizzatori o di terze persone.
+potuto provocare, la morte o gravi peggioramenti dello stato di salute dei pazienti, degli utilizzatori o di terze persone;
 
+e.7 Stato contraente: Stato con il quale la Svizzera ha concluso una convenzione
+di diritto internazionale sul reciproco riconoscimento di valutazioni e procedure di conformità per dispositivi medici;
+f. 8 Stato terzo: Stato con il quale la Svizzera non ha concluso alcuna convenzione di diritto internazionale sul reciproco riconoscimento di valutazioni e
+procedure di conformità per dispositivi medici.
 2 L’applicazione da parte di specialisti di un dispositivo medico importato direttamente da uno Stato terzo o fabbricato all’interno dell’azienda, sempreché non si
-tratti di un reagente per la diagnosi in vitro, e la dispensazione di un dispositivo medico rimesso a nuovo sono considerate prima immissione in commercio.
-
 6
 
-Direttiva 89/381/CEE del Consiglio del 14 giugno 1989 che estende il campo di
-applicazione delle direttive 65/65/CEE e 75/319/CEE per il ravvicinamento delle
-disposizioni legislative, regolamentari ed amministrative relative alle specialità
-medicinali e che fissa disposizioni speciali per i medicinali derivati dal sangue o dal
-plasma umani (GUCE n. L 181 del 28.6.1989, p. 44). I testi delle direttive menzionate
-nella presente ordinanza possono essere ottenuti presso il Centro svizzero d’informazioni
-sulle norme tecniche, Bürglistrasse 29, 8400 Winterthur, oppure essere richiamati
-all’indirizzo Internet http://europa.eu.int/eur-lex/it/index.html.
+7
+8
+
+Direttiva 89/381/CEE del Consiglio del 14 giu. 1989 che estende il campo di applicazione
+delle direttive 65/65/CEE e 75/319/CEE per il ravvicinamento delle disposizioni legislative, regolamentari ed amministrative relative alle specialità medicinali e che fissa disposizioni speciali per i medicinali derivati dal sangue o dal plasma umani (GUCE n. L 181 del
+28.6.1989, p. 44). I testi delle direttive menzionate nella presente ordinanza possono essere ottenuti presso il Centro svizzero d’informazioni sulle norme tecniche, Bürglistrasse
+29, 8400 Winterthur, oppure essere richiamati all’indirizzo Internet
+http://europa.eu.int/eur-lex/it/index.html.
+Introdotta dal n. I 5 dell'O del 18 ago. 2004 (RU 2004 4037).
+Introdotta dal n. I 5 dell'O del 18 ago. 2004 (RU 2004 4037).
 
 3
 
 812.213
 
 Sostanze terapeutiche
+
+tratti di un reagente per la diagnosi in vitro, e la dispensazione di un dispositivo medico rimesso a nuovo sono considerate prima immissione in commercio.
 
 Sezione 2: Premesse per l’immissione in commercio
 Art. 4
@@ -226,79 +232,73 @@ Requisiti cui devono adempiere i dispositivi medici
 
 1 I requisiti fondamentali secondo l’articolo 45 capoverso 2 LATer sono definiti per:
 
-a.
-
-i dispositivi medici classici, nell’allegato I della direttiva 93/42/CEE7;
-
+a.9 i dispositivi medici classici, nell’allegato I della direttiva 93/42/CEE10;
 b.
 
 i dispositivi medico-diagnostici in vitro, nell’allegato I della direttiva 98/79/
-CE8;
+CE11;
 
 c.
 
 i dispositivi medici impiantabili attivi, nell’allegato I della direttiva 90/385/
-CEE9.
+CEE12.
 
-2 L’osservanza dei requisiti fondamentali concretizzati in norme tecniche10, specifi-
-
-che tecniche comuni11 o prescrizioni della farmacopea12 si ritiene adempiuta quando
+2 L’osservanza dei requisiti fondamentali concretizzati in norme tecniche13, specifiche tecniche comuni14 o prescrizioni della farmacopea15 si ritiene adempiuta quando
 il dispositivo medico concorda con dette norme, specifiche o prescrizioni.
 3 L’Istituto svizzero per gli agenti terapeutici (Istituto) designa le norme tecniche e
+
 le specifiche tecniche comuni idonee a concretizzare i requisiti fondamentali cui devono adempiere i dispositivi medici e ne pubblica il titolo e la fonte nel Foglio federale.
-4 Per l’immissione in commercio di dispositivi medici che sono sostanze o che contengono organismi sono fatte salve le disposizioni della legge del 7 ottobre 198313
+4 Per l’immissione in commercio di dispositivi medici che sono sostanze o che con-
+
+tengono organismi sono fatte salve le disposizioni della legge del 7 ottobre 198316
 sulla protezione dell’ambiente.
+5 Per la classificazione, l’imballaggio e l’etichettatura di dispositivi medici per la
 
-Art. 5
-
-Classificazione
-
-1 I dispositivi medici classici sono suddivisi dal responsabile della prima immissione
-
-in commercio nelle classi I, IIa, IIb e III, in funzione dei possibili rischi che si possono presentare in occasione delle utilizzazioni previste. La classificazione è eseguita conformemente alle regole definite nell’allegato IX della direttiva 93/42 CEE.
-7
-
-8
+diagnosi in vitro nonché di dispositivi medici classici non invasivi e non utilizzati
 9
-
 10
 
-11
-12
-13
-
-4
-
-Direttiva 93/42/CEE del Consiglio del 14 giugno 1993 sui dispositivi medici (GUCE n. L
-169 del 12.7.1993, p. 1) modificata dalla Direttiva 98/79/CE del Parlamento europeo e
-del Consiglio del 27 ottobre 1998 relativa ai dispositivi medico-diagnostici in vitro
-(GUCE n. L 331 del 7.12.1998, p. 1) e Direttiva 2000/70/CE del Parlamento europeo e
-del Consiglio, del 16 novembre 2000, che modifica la Direttiva 93/42/CEE del Consiglio
-per quanto riguarda i dispositivi medici che incorporano derivati stabili del sangue o del
-plasma umano (GUCE n. L 313 del 13.12.2000, p. 22).
-Direttiva 98/79CE del Parlamento europeo e del Consiglio del 27 ottobre 1998 relativa ai
+Nuovo testo giusta il n. I 5 dell'O del 18 ago. 2004 (RU 2004 4037).
+Direttiva 93/42/CEE del Consiglio, del 14 giu. 1993, concernente i dispositivi medici (GU
+n. L 169 del 12.07.1993, pag. 1), modificata dalla direttiva 2001/104/CE del Parlamento
+europeo e del Consiglio, del 7 dic. 2001, che modifica la direttiva 93/42/CEE del
+Consiglio concernente i dispositivi medici (GU L 6 del 10.01.2002, pag. 50) e la direttiva
+2003/32/CE della Commissione, del 23 apr. 2003, recante modalità specifiche relative ai
+requisiti previsti dalla direttiva 93/42/CEE del Consiglio per i dispositivi medici fabbricati
+con tessuti d’origine animale (GU L 105 del 26.04.2003, pag. 18).
+11 Direttiva 98/79CE del Parlamento europeo e del Consiglio del 27 ott. 1998 relativa ai
 dispositivi medico-diagnostici in vitro, GUCE n. L 331 del 7.12.1998, p. 1.
-Direttiva 90/385/CEE del Consiglio, del 20 giugno 1990, per il ravvicinamento delle
-legislazioni degli Stati membri relative ai dispositivi medici impiantabili attivi (GUCE
-n. L 189 del 20.7.1990, p. 17), modificata dalla Direttiva 93/42/CEE del Consiglio del
-14 giugno 1993 sui dispositivi medici e dalla Direttiva 93/68/CEE del Consiglio del
-22 luglio 1993 che modifica varie direttive della CEE (GUCE n. L 220 del 30. 8. 1993,
-p. 1).
+12 Direttiva 90/385/CEE del Consiglio, del 20 giu. 1990, per il ravvicinamento delle legislazioni degli Stati membri relative ai dispositivi medici impiantabili attivi (GUCE n. L 189
+del 20.7.1990, p. 17), modificata dalla Direttiva 93/42/CEE del Consiglio del 14 giu. 1993
+sui dispositivi medici e dalla Direttiva 93/68/CEE del Consiglio del 22 lug. 1993 che modifica varie direttive della CEE (GUCE n. L 220 del 30. 8. 1993, p. 1).
+13
 Le norme tecniche sono ottenibili presso l’Associazione svizzera di normalizzazione
-(SNV) e, per le apparecchiature elettriche, presso l’Associazione svizzera degli
-elettrotecnici (ASE), Luppmenstrasse 1, 8320 Fehraltorf.
+(SNV) e, per le apparecchiature elettriche, presso l’Associazione svizzera degli elettrotecnici (ASE), Luppmenstrasse 1, 8320 Fehraltorf.
+14
 Le specifiche tecniche comuni sono ottenibili presso il Centro svizzero d’informazioni
 sulle norme tecniche, Bürglistrasse 29, 8400 Winterthur.
+15
 RS 812.211
+16
 RS 814.01
+
+4
 
 Dispositivi medici
 
 812.213
 
-2 Per quanto riguarda i dispositivi medici importati da uno Stato con il quale la
+mediante contatto fisico sono applicabili le disposizioni corrispondenti della direttiva 99/45/CE17.18
+Art. 519
 
-Svizzera ha concluso una convenzione di diritto internazionale sul reciproco riconoscimento di valutazioni e procedure di conformità (Stato contraente), la classificazione già eseguita può essere ripresa.
+Classificazione
+
+1 I dispositivi medici classici sono suddivisi dal responsabile della prima immissione
+
+in commercio nelle classi I, IIa, IIb e III, in funzione dei possibili rischi che si possono presentare in occasione delle utilizzazioni previste. La classificazione è eseguita conformemente alle regole definite nell’allegato IX della direttiva 93/42/CEE20.
+2 Per quanto riguarda i dispositivi medici importati da uno Stato contraente, può
+essere ripresa una classificazione già eseguita secondo il capoverso 1.
+
 Art. 6
 
 Obbligo di notifica per l’immissione in commercio di dispositivi
@@ -326,6 +326,13 @@ della presente ordinanza.
 
 o in uno Stato contraente dispositivi medico-diagnostici in vitro deve comunicare
 all’Istituto, al più tardi in coincidenza con l’immissione in commercio:
+
+17
+
+18
+19
+20
+
 a.
 
 il proprio nome e indirizzo;
@@ -344,7 +351,21 @@ destinati a uso proprio:
 3. le caratteristiche di prestazione secondo l’allegato I, sezione A, numero
 3 della direttiva 98/79/CE,
 4. i risultati della loro valutazione delle prestazioni,
-5. i certificati relativi alla procedure della valutazione di conformità eseguite.
+Direttiva 1999/45/CE del Parlamento europeo e del Consiglio del 31 mag. 1999 concernente il ravvicinamento delle disposizioni legislative, regolamentari ed amministrative
+degli Stati membri relative alla classificazione, all’imballaggio e all’etichettatura dei preparati pericolosi (GU L 200 del 30.07.1999, pag. 1).
+Introdotto dal n. I 5 dell'O del 18 ago. 2004 (RU 2004 4037).
+Nuovo testo giusta il n. I 5 dell'O del 18 ago. 2004 (RU 2004 4037).
+Le nuove classificazioni, decise nell’ambito della direttiva 93/42/CEE, sono determinanti
+anche per la presente ordinanza.
+
+5
+
+812.213
+5.
+
+Sostanze terapeutiche
+
+i certificati relativi alla procedure della valutazione di conformità eseguite.
 
 3 Chi immette in commercio in Svizzera dispositivi medici secondo l’articolo 2 ca-
 
@@ -362,14 +383,7 @@ e l’applicazione generali.
 4 I cambiamenti dei dati di cui ai capoversi 1-3 sono raccolti e comunicati all’Istituto
 
 una volta all’anno.
-
-5
-
-812.213
-
 Art. 7
-
-Sostanze terapeutiche
 
 Informazioni sui dispositivi
 
@@ -412,6 +426,9 @@ Contrassegno di conformità e numero d’identificazione
 1 Tutti i dispositivi medici immessi in commercio in Svizzera devono recare un con-
 
 trassegno di conformità secondo l’allegato 1. Sono eccettuati:
+
+6
+
 a.
 
 i dispositivi su misura;
@@ -424,7 +441,11 @@ c.
 
 i dispositivi destinati alle indagini cliniche;
 
+Dispositivi medici
+
 d.
+
+812.213
 
 i dispositivi destinati alle valutazioni delle prestazioni.
 
@@ -432,14 +453,9 @@ i dispositivi destinati alle valutazioni delle prestazioni.
 
 l’allegato 3 deve essere valutata da un organo incaricato della valutazione della
 conformità devono recare il numero d’identificazione dell’organo competente.
-3 Il contrassegno di conformità e, se necessario, il rispettivo numero d’identificazione devono essere apposti sul dispositivo medico stesso oppure, se ciò non è possibile, sull’imballaggio nonché sulle istruzioni per l’uso e, se possibile, sulla confezione commerciale. La scritta deve essere facilmente visibile, ben leggibile e indelebile.
+3 Il contrassegno di conformità e, se necessario, il rispettivo numero d’identifica-
 
-6
-
-Dispositivi medici
-
-812.213
-
+zione devono essere apposti sul dispositivo medico stesso oppure, se ciò non è possibile, sull’imballaggio nonché sulle istruzioni per l’uso e, se possibile, sulla confezione commerciale. La scritta deve essere facilmente visibile, ben leggibile e indelebile.
 4 In vece del contrassegno di conformità secondo l’allegato 1, può essere apposto
 
 anche un contrassegno di conformità estero riconosciuto in Svizzera nel quadro di
@@ -447,8 +463,9 @@ una convenzione sul reciproco riconoscimento di valutazioni di conformità. I ri
 5 L’Istituto può riconoscere contrassegni di conformità e numeri d’identificazione
 esteri o altri dati concernenti l’organo incaricato della valutazione della conformità.
 Tali dati sostituiscono i contrassegni di conformità e i numeri d’identificazione secondo i capoversi 1 e 2.
-6 L’Istituto può pubblicare i numeri d’identificazione o i dati di cui ai capoversi 4
-e 5 che li sostituiscono.
+6 L’Istituto può pubblicare i numeri d’identificazione o i dati di cui ai capoversi 4 e 5
+
+che li sostituiscono.
 
 Sezione 3: Valutazione della conformità
 Art. 9
@@ -468,8 +485,8 @@ pubblicizzata.
 all’interno dell’esercito o nel quadro dei suoi compiti speciali, il Dipartimento federale dell’interno (Dipartimento), d’intesa con il Dipartimento federale della difesa,
 della protezione della popolazione e dello sport, può concedere deroghe.
 4 L’Istituto può concedere deroghe per quanto riguarda l’immissione in commercio
-di singoli dispositivi medici non conformi, se:
 
+di singoli dispositivi medici non conformi, se:
 a.
 
 sono destinati a eliminare situazioni di pericolo di morte o disturbi permanenti di una funzione corporale;
@@ -482,26 +499,25 @@ c.
 
 sono applicati esclusivamente su singole persone.
 
+7
+
+812.213
 Art. 10
+
+Sostanze terapeutiche
 
 Procedura e certificato
 
 1 La procedura di valutazione della conformità, il certificato necessario e la dichiara-
 
 zione di conformità sono conformi all’allegato 3.
-2 Se si fa ricorso a un organo incaricato della valutazione della conformità, tutti i
+2 Se si fa ricorso a un organo incaricato della valutazione della conformità, tutti i dati
 
-dati necessari per la valutazione della conformità devono essere messi a disposizione
-di tale organo.
+necessari per la valutazione della conformità devono essere messi a disposizione di
+tale organo.
 3 Un certificato modificato, sospeso o revocato da un organo incaricato della valuta-
 
 zione della conformità non può più essere utilizzato nella sua forma originaria.
-
-7
-
-812.213
-
-Sostanze terapeutiche
 
 Sezione 4: Organi incaricati della valutazione della conformità
 Art. 11
@@ -512,7 +528,7 @@ Presupposti
 
 a.
 
-accreditati conformemente all’ordinanza del 17 giugno 199614 sul sistema
+accreditati conformemente all’ordinanza del 17 giugno 199621 sul sistema
 svizzero di accreditamento;
 
 b.
@@ -549,18 +565,11 @@ Validità dei certificati
 limitano un certificato da essi rilasciato se le condizioni per il rilascio non sono più
 soddisfatte.
 2 Essi prendono le decisioni e rilasciano i certificati secondo le procedure di cui agli
+
 allegati II e III delle direttive 93/42/CEE e 90/385/CEE e agli allegati IV e V della
 direttiva 98/79/CE per una durata di validità massima di cinque anni.
 
-Art. 13
-
-Obbligo di notifica e d’informazione
-
-Gli organi incaricati della valutazione della conformità notificano agli altri organi
-incaricati della valutazione della conformità e all’Istituto tutti i certificati da essi rilasciati, modificati, sospesi o revocati, indicando i rispettivi gruppi di prodotti. Su
-richiesta, notificano anche i certificati rilasciati o negati.
-
-14
+21
 
 8
 
@@ -568,16 +577,25 @@ RS 946.512
 
 Dispositivi medici
 
+Art. 13
+
 812.213
+
+Obbligo di notifica e d’informazione
+
+Gli organi incaricati della valutazione della conformità notificano agli altri organi
+incaricati della valutazione della conformità e all’Istituto tutti i certificati da essi rilasciati, modificati, sospesi o revocati, indicando i rispettivi gruppi di prodotti. Su
+richiesta, notificano anche i certificati rilasciati o negati.
 
 Sezione 5: Sorveglianza sui dispositivi medici
 Art. 14
 
 Controlli autonomi
 
-1 La persona responsabile della prima immissione in commercio di un prodotto ge-
+1 La persona responsabile della prima immissione in commercio di un prodotto in
 
-stisce un sistema di osservazione dei prodotti. In esso rientrano, per ogni prodotto:
+Svizzera o in uno Stato contraente gestisce un sistema di osservazione dei prodotti.22
+In esso rientrano, per ogni prodotto:
 a.
 
 contestazioni;
@@ -606,14 +624,18 @@ Art. 15
 
 Notifica di eventi gravi e di ritiri sistematici
 
-1 Se viene a conoscenza di eventi gravi, la persona responsabile della prima immis-
+1 Se viene a conoscenza di eventi gravi avvenuti in Svizzera, la persona responsabile
 
-sione in commercio deve notificarli all’Istituto e avviare le misure correttive. Deve
-parimenti notificare i ritiri sistematici di prodotti per i medesimi motivi.
+della prima immissione in commercio deve notificarli all’Istituto e avviare le misure
+correttive. Deve parimenti notificare i ritiri sistematici di prodotti per i medesimi
+motivi. Le notificazioni relative a eventi gravi e a ritiri sistematici in uno Stato
+contraente devono essere indirizzate alle autorità competenti dello Stato contraente
+interessato.23
 2 Procede
 
 alla notificazione entro 30 giorni dalla conoscenza degli eventi. Se
 l’evento ha provocato la morte o gravi peggioramenti dello stato di salute, deve notificarlo entro 10 giorni.
+
 3 Entro un termine ragionevole, deve inoltre consegnare all’Istituto un rapporto fi-
 
 nale sulle misure adottate e i relativi effetti.
@@ -623,6 +645,18 @@ dici deve notificarlo all’Istituto entro il termine di cui al capoverso 2.
 5 Gli ospedali designano e notificano all’Istituto un esperto idoneo, con formazione
 
 medica o tecnica, che assume l’obbligo di notifica.
+22
+23
+
+Nuovo testo giusta il n. I dell'O del 18 ago. 2004 (RU 2004 4037).
+Nuovo testo giusta il n. I dell'O del 18 ago. 2004 (RU 2004 4037).
+
+9
+
+812.213
+
+Sostanze terapeutiche
+
 6 L’Istituto assicura che le notificazioni siano sistematicamente raccolte, valutate e,
 se necessario, inoltrate. Esso informa i Cantoni e le autorità competenti degli Stati
 contraenti in merito a eventi gravi.
@@ -632,57 +666,69 @@ Art. 16
 
 Obbligo di prescrizione
 
-1 I dispositivi medici destinati a uso proprio che possono mettere in pericolo la sa-
+1 I dispositivi medici destinati a uso proprio che possono mettere in pericolo la salute
 
-lute delle persone anche se utilizzati a regola d’arte o che contengono medicamenti
+delle persone anche se utilizzati a regola d’arte o che contengono medicamenti
 soggetti a prescrizione medica possono essere dispensati solo su prescrizione medica.
+2 L’Istituto elenca mediante ordinanza i gruppi di prodotti che possono essere di-
 
-9
-
-812.213
-
-Sostanze terapeutiche
-
-2 L’Istituto elenca mediante ordinanza i gruppi di prodotti che possono essere dispensati solo su prescrizione medica.
-
+spensati solo su prescrizione medica.
 Art. 17
 
 Dispensazione
 
-1 La dispensazione di dispositivi medici è conforme allo scopo cui sono destinati e
+1 La dispensazione di dispositivi medici è conforme allo scopo cui sono destinati e ai
 
-ai dati della persona responsabile della loro prima immissione in commercio.
+dati della persona responsabile della loro prima immissione in commercio.
 2 I dispositivi medici che possono essere dispensati solo su prescrizione medica, i
+
 dispositivi medici acquistati nei servisol per uso proprio e che non appartengono alla
 classe I nonché i dispositivi medico-diagnostici in vitro che servono per uso proprio
 possono essere dispensati unicamente se il punto di vendita può assicurare la consulenza specialistica, ovvero se sono soddisfatti i presupposti aziendali.
-3 La dispensazione al pubblico di dispositivi medico-diagnostici in vitro per la diagnosi di malattie trasmissibili dell’uomo è vietata. L’Istituto può autorizzare eccezioni nell’interesse della salute pubblica.
+3 La dispensazione al pubblico di dispositivi medico-diagnostici in vitro per la dia-
 
-Art. 18
+gnosi di malattie trasmissibili dell’uomo è vietata. L’Istituto può autorizzare eccezioni nell’interesse della salute pubblica.
+Art. 1824
 
 Applicazione
 
-1 Quanto ai dispositivi medici destinati all’applicazione da parte di specialisti e che
+1 I dispositivi medici, destinati all’applicazione da parte di specialisti e che possono
 
-possono mettere in pericolo la salute delle persone se non sono utilizzati a regola
-d’arte, il Dipartimento può definire i gruppi di prodotti nonché le condizioni specialistiche e aziendali.
-2 L’Istituto elenca mediante ordinanza i relativi gruppi di prodotti.
+mettere in pericolo la salute delle persone se non sono utilizzati a regola d’arte, sono
+elencati nell’allegato 6.
+2 I gruppi di dispositivi menzionati nell’allegato 6 possono essere utilizzati soltanto
+
+alle condizioni specifiche e d’esercizio ivi menzionate.
+3 Il Dipartimento è autorizzato ad adeguare l’allegato 6 all’evoluzione tecnica e a
+
+completarlo con gruppi di dispositivi destinati all’applicazione da parte di specialisti
+e che possono mettere in pericolo la salute delle persone se non sono utilizzati a
+regola d’arte.
+
+24
+
+10
+
+Nuovo testo giusta il n. I dell'O del 18 ago. 2004 (RU 2004 4037).
+
+Dispositivi medici
 
 Art. 19
 
+812.213
+
 Riapprontamento e modifica
 
-1 Chi, quale specialista, utilizza più volte un dispositivo medico, prima di ogni
+1 Chi, quale specialista, utilizza più volte un dispositivo medico, prima di ogni nuova
 
-nuova applicazione assicura un test di funzionamento e il corretto riapprontamento.
-Vanno tenute in considerazione le istruzioni della persona responsabile della prima
-immissione in commercio del dispositivo.
+applicazione assicura un test di funzionamento e il corretto riapprontamento. Vanno
+tenute in considerazione le istruzioni della persona responsabile della prima immissione in commercio del dispositivo.
 2 I dati procedurali e di convalida della sterilizzazione vanno registrati se il riap-
 
 prontamento deve portare a dispositivi medici sterili.
 3 Chi modifica o fa modificare oppure riappronta o fa riapprontare dispositivi medici
-in modo tale che non servono più allo scopo previsto o non forniscono più la prestazione prevista deve soddisfare le condizioni valide per la prima immissione in commercio.
 
+in modo tale che non servono più allo scopo previsto o non forniscono più la prestazione prevista deve soddisfare le condizioni valide per la prima immissione in commercio.
 Art. 20
 
 Manutenzione
@@ -694,13 +740,6 @@ alle prescrizioni nonché i relativi esami.
 
 qualità, pianificata e organizzata opportunamente all’interno dell’azienda e si orienta
 in particolare:
-
-10
-
-Dispositivi medici
-
-812.213
-
 a.
 
 alle istruzioni fornite dal responsabile della prima immissione in commercio;
@@ -721,8 +760,8 @@ b.
 i dispositivi medici calibrabili con funzioni di misurazione.
 
 4 Per i dispositivi medici con funzioni di misurazione possono essere previsti metodi
+di controllo conformemente all’ordinanza del 17 dicembre 198425 sulle verificazioni.
 
-di controllo conformemente all’ordinanza del 17 dicembre 198415 sulle verificazioni.
 Art. 21
 
 Pubblicità
@@ -735,6 +774,16 @@ sull’efficacia, corrispondono all’informazione sul prodotto.
 
 sono vietate.
 3 La pubblicità è vietata per i dispositivi medici che:
+
+25
+
+RS 941.210
+
+11
+
+812.213
+
+Sostanze terapeutiche
 
 a.
 
@@ -760,8 +809,6 @@ chiede un attestato concernente la commerciabilità.
 particolari.
 4 Un certificato è revocato se:
 
-15
-
 a.
 
 è stato rilasciato sulla base di documenti falsi;
@@ -774,13 +821,6 @@ d’importazione o di esportazione;
 c.
 
 i dispositivi costituiscono un pericolo per la salute degli utilizzatori, dei pazienti o di terzi.
-RS 941.210
-
-11
-
-812.213
-
-Sostanze terapeutiche
 
 Sezione 7: Controlli nel quadro della sorveglianza sul mercato
 Art. 23
@@ -790,11 +830,14 @@ Principio
 1 I controlli nel quadro della sorveglianza sul mercato (controlli successivi) garanti-
 
 scono che i dispositivi medici immessi in commercio, le procedure relative
-all’immissione in commercio e l’impiego dei dispositivi soddisfino le prescrizioni
-della presente ordinanza.
+all’immissione in commercio, la sorveglianza sui dispositivi e l’impiego degli stessi
+soddisfino le prescrizioni della presente ordinanza. Il controllo successivo riguarda
+anche dispositivi medici immessi in commercio negli Stati contraenti da persone con
+sede in Svizzera, nonché le procedure relative all’immissione in commercio e la
+sorveglianza sui dispositivi.26
 2 I controlli successivi sono eseguiti in forma di prove per campionatura o in seguito
-a eventi gravi.
 
+a eventi gravi.
 Art. 24
 
 Organi
@@ -802,6 +845,16 @@ Organi
 1 L’Istituto è competente per i controlli successivi dei dispositivi medici. Per settori
 
 parziali di questi controlli è fatta salva la competenza di altri organi federali o istituzioni.
+26
+
+12
+
+Nuovo testo giusta il n. I 5 dell'O del 18 ago. 2004 (RU 2004 4037).
+
+Dispositivi medici
+
+812.213
+
 2 I Cantoni controllano:
 
 a.
@@ -835,21 +888,17 @@ informa gli organi competenti per i controlli successivi nei singoli casi in
 merito alle notificazioni inoltrate secondo l’articolo 6.
 
 2 In seno all’organo di coordinamento sono rappresentate le autorità che svolgono
-
 compiti esecutivi nell’ambito dei dispositivi medici. L’Istituto assume la presidenza
 e gestisce la segreteria dell’organo di coordinamento.
 3 Le altre autorità che svolgono compiti esecutivi informano l’Istituto in merito alle
-
 loro attività legate al controllo successivo dei dispositivi medici.
+
 Art. 26
 
 Competenze
 
 Allo scopo di verificare la conformità dei dispositivi medici, gli organi competenti
 per i controlli successivi possono, gratuitamente:
-
-12
-
 a.
 
 esigere i necessari attestati e informazioni;
@@ -862,10 +911,6 @@ c.
 
 far eseguire esami;
 
-Dispositivi medici
-
-812.213
-
 d.
 
 accedere ai locali commerciali delle persone tenute a fornire informazioni e
@@ -876,6 +921,28 @@ e.
 esigere che i documenti o le informazioni siano redatti in una lingua ufficiale
 o in inglese.
 
+Art. 26a27
+
+Trattamento di dati personali
+
+1 Gli organi competenti per l’esecuzione sono autorizzati a trattare i dati personali di
+
+cui necessitano per adempiere tutti i compiti loro attribuiti dalla presente ordinanza.
+Essi possono trattare anche dati concernenti lo stato di salute rilevati in relazione con
+la sorveglianza del mercato da parte delle autorità (art. 58 e 59 LATer).
+
+27
+
+Introdotto dal n. I 5 dell'O del 18 ago. 2004 (RU 2004 4037).
+
+13
+
+812.213
+
+Sostanze terapeutiche
+
+2 Tutti i trattamenti sottostanno alla legge federale del 19 giugno 199228 sulla protezione dei dati.
+
 Art. 27
 
 Misure di carattere amministrativo
@@ -885,9 +952,7 @@ Misure di carattere amministrativo
 competente comunica alla persona responsabile dell’immissione in commercio il
 risultato della procedura di controllo e gli offre la possibilità di esprimersi in merito.
 L’autorità può ordinare misure. Essa accorda un termine appropriato per la loro esecuzione.
-2 Se esiste un sospetto fondato che un dispositivo medico, pur rispettando le prescri-
-
-zioni della legge, rappresenta un pericolo immediato e grave per la sicurezza e la
+2 Se esiste un sospetto fondato che un dispositivo medico, pur rispettando le prescrizioni della legge, rappresenta un pericolo immediato e grave per la sicurezza e la
 salute del paziente, dell’utilizzatore o di terzi, gli organi d’esecuzione competenti
 per il caso in questione adottano immediatamente misure intese a ritirare il dispositivo dal mercato, proibirne l’immissione in commercio o provvedere al suo sequestro. L’Istituto avvia in seguito le misure necessarie.
 
@@ -899,11 +964,11 @@ Diritto previgente: abrogazione
 Sono abrogati i seguenti atti legislativi:
 a.
 
-l’ordinanza del 24 gennaio 199616 relativa ai dispositivi medici;
+l’ordinanza del 24 gennaio 199629 relativa ai dispositivi medici;
 
 b.
 
-l’ordinanza del 24 febbraio 199317 concernente le diagnosi in vitro.
+l’ordinanza del 24 febbraio 199330 concernente le diagnosi in vitro.
 
 Art. 29
 
@@ -913,40 +978,43 @@ Disposizioni transitorie
 
 vitro per la diagnosi di malattie trasmissibili dell’uomo possono essere immessi in
 commercio per la prima volta in Svizzera ancora fino al 7 dicembre 2003. Le autorizzazioni e registrazioni di dispositivi medico-diagnostici in vitro secondo il diritto
-previgente rimangono valide fino alla scadenza dell’autorizzazione o al più tardi
-fino a tre anni dopo l’entrata in vigore della presente ordinanza.
+previgente rimangono valide fino alla scadenza dell’autorizzazione o al più tardi fino
+a tre anni dopo l’entrata in vigore della presente ordinanza.
 2 I dispositivi medici della classe I possono essere immessi in commercio per la
 
 prima volta secondo il diritto previgente ancora per due anni dopo l’entrata in vigore
 della presente ordinanza.
 
-16
-17
+28
+29
+30
 
+14
+
+RS 235.1
 [RU 1996 987 1868, 1998 1496]
 [RU 1993 967, 1996 2348]
 
-13
+Dispositivi medici
 
 812.213
 
-Sostanze terapeutiche
+3 I dispositivi medici contenenti sostanze che utilizzate separatamente sono conside-
 
-3 I dispositivi medici contenenti sostanze che utilizzate separatamente sono considerate componenti di medicamenti o medicamenti derivati dal sangue umano o dal plasma sanguigno ai sensi dell’articolo 1 della direttiva 89/381/CEE e che a integrazione del prodotto possono dispiegare un effetto sul corpo umano possono essere
+rate componenti di medicamenti o medicamenti derivati dal sangue umano o dal plasma sanguigno ai sensi dell’articolo 1 della direttiva 89/381/CEE e che a integrazione del prodotto possono dispiegare un effetto sul corpo umano possono essere
 immessi in commercio per la prima volta secondo il diritto previgente ancora fino al
 13 dicembre 2002.
-
 Art. 30
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2002.
 
-14
+15
 
 812.213
 
-Dispositivi medici
+Sostanze terapeutiche
 
 Allegato 1
 (art. 8 cpv. 1)
@@ -961,11 +1029,11 @@ tale organo.
 
 MD nnnnn
 
-15
+16
 
 812.213
 
-Sostanze terapeutiche
+Dispositivi medici
 
 Allegato 2
 (art. 8 cpv. 1)
@@ -979,11 +1047,11 @@ tale organo.
 
 nnnn
 
-16
+17
 
 812.213
 
-Dispositivi medici
+Sostanze terapeutiche
 
 Allegato 3
 (art. 10 cpv. 1)
@@ -1048,6 +1116,9 @@ i dispositivi su misura.
 
 4. Se l’offerente ottiene sistemi e unità di trattamento esclusivamente con componenti dotati della dichiarazione di conformità e destinati all’utilizzazione prevista
 dalla relativa persona che li ha immessi in commercio, esso deve dichiarare che:
+
+18
+
 a.
 
 la compatibilità reciproca dei componenti secondo le istruzioni della persona
@@ -1059,14 +1130,13 @@ sono allegati al sistema o all’unità di trattamento le pertinenti istruzioni
 d’utilizzazione, comprese le informazioni della persona che li ha immessi in
 commercio; e
 
-c.
+Dispositivi medici
 
-l’intera attività è controllata internamente in modo adeguato.
-17
+c.
 
 812.213
 
-Sostanze terapeutiche
+l’intera attività è controllata internamente in modo adeguato.
 
 5. Valutazione della conformità per i dispositivi medici classici della classe I:
 La valutazione della conformità deve seguire la procedura definita nell’allegato VII
@@ -1113,18 +1183,19 @@ Prima della prima immissione in commercio occorre allestire la necessaria dichia
 8. Valutazione della conformità per i dispositivi medici classici della classe III:
 La valutazione della conformità deve essere eseguita, a scelta, conformemente a una
 delle seguenti procedure secondo la direttiva 93/42 CEE:
-a.
 
-18
+19
+
+812.213
+
+Sostanze terapeutiche
+
+a.
 
 la procedura relativa al sistema completo di garanzia di qualità (valutazione
 della conformità CE secondo l’allegato II di detta direttiva);
 
-Dispositivi medici
-
 b.
-
-812.213
 
 la procedura di dichiarazione di certificazione CE secondo l’allegato III di
 detta direttiva, unitamente:
@@ -1154,8 +1225,8 @@ Prima della prima immissione in commercio occorre allestire la necessaria dichia
 medici di tutte le classi destinati all’indagine clinica:
 La valutazione della conformità deve seguire la procedura definita nell’allegato VIII
 della direttiva 93/42/CEE oppure, per i dispositivi medici impiantabili attivi, l’allegato 6 della direttiva 90/385/CEE.
-11. Valutazione della conformità per tutti i dispositivi medico-diagnostici in vitro,
-ad eccezione di quelli che figurano nell’allegato II della direttiva 98/79/CE, di quelli
+11. Valutazione della conformità per tutti i dispositivi medico-diagnostici in vitro, ad
+eccezione di quelli che figurano nell’allegato II della direttiva 98/79/CE, di quelli
 destinati a uso proprio e di quelli destinati alla valutazione delle prestazioni:
 La valutazione della conformità deve seguire la procedura definita nell’allegato III
 della direttiva 98/79/CE. Prima della prima immissione in commercio occorre allestire la necessaria dichiarazione di conformità.
@@ -1164,12 +1235,11 @@ La valutazione della conformità deve seguire la procedura definita nell’alleg
 della direttiva 98/79/CE; la produzione dei dispositivi deve essere attestata, conformemente all’articolo 6 dell’allegato III della direttiva 98/79/CE, da un certificato di
 esame CE del progetto rilasciata da un organo incaricato della valutazione della
 conformità; prima della prima immissione in commercio occorre allestire la necessaria dichiarazione di conformità.
+20
 
-19
+Dispositivi medici
 
 812.213
-
-Sostanze terapeutiche
 
 13. Valutazione della conformità per i dispositivi medico-diagnostici in vitro secondo l’allegato II, elenco B, della direttiva 98/79/CE:
 La valutazione della conformità deve essere eseguita, a scelta, conformemente a una
@@ -1199,8 +1269,7 @@ della conformità CE secondo l’allegato IV di detta direttiva);
 b.
 
 la procedura di dichiarazione di certificazione CE secondo l’allegato V di
-detta direttiva, unitamente alla procedura relativa alla garanzia di qualità
-della produzione secondo l’allegato VII.
+detta direttiva, unitamente alla procedura relativa alla garanzia di qualità della produzione secondo l’allegato VII.
 
 Prima della prima immissione in commercio occorre allestire la necessaria dichiarazione di conformità.
 15. Valutazione della conformità per i dispositivi medico-diagnostici in vitro destinati alla valutazione delle prestazioni:
@@ -1208,11 +1277,11 @@ La valutazione della conformità deve seguire la procedura definita nell’alleg
 della direttiva 98/79/CE. Prima della valutazione delle prestazioni occorre allestire
 una dichiarazione secondo l’allegato VIII della direttiva 98/79/CE.
 
-20
+21
 
 812.213
 
-Dispositivi medici
+Sostanze terapeutiche
 
 Allegato 4
 
@@ -1228,9 +1297,10 @@ Organismo notificato
 Organo incaricato della valutazione della
 conformità
 
-Direttiva 80/181/CEE18
+Direttiva 80/181/CEE31
 
-Ordinanza sulle unità (RS 941.202)
+Ordinanza del 23 novembre 1994 sulle
+unità (RS 941.202)
 
 Dichiarazione di conformità CE
 (allegato 2 o II, sistema completo
@@ -1265,7 +1335,7 @@ Certificazione (di prodotti)
 Produzione (di dispositivi)
 
 Organo competente secondo la direttiva
-65/65/CEE19
+65/65/CEE32
 
 Istituto svizzero per gli agenti terapeutici,
 Berna
@@ -1274,17 +1344,17 @@ Attestato di omologazione CE
 
 Attestato di omologazione
 
-18
-19
+31
+32
+
+22
 
 GUCE n. L 39 del 15.2.1980, p. .4.
 GUCE n. L 22 del 9.2.1965, p. 369/65.
 
-21
-
 812.213
 
-Sostanze terapeutiche
+Dispositivi medici
 
 Allegato 5
 (art. 29 cpv. 1)
@@ -1293,7 +1363,8 @@ Condizioni per autorizzazioni e dichiarazioni secondo
 l’articolo 29 capoverso 1 per dispositivi medico-diagnostici
 in vitro per la diagnosi di malattie trasmissibili dell’uomo
 1 Condizioni per la vendita
-I dispositivi medico-diagnostici in vitro per la diagnosi di malattie trasmissibili dell’uomo (DIV) possono essere immessi in commercio in Svizzera soltanto se:
+I dispositivi medico-diagnostici in vitro per la diagnosi di malattie trasmissibili
+dell’uomo (DIV) possono essere immessi in commercio in Svizzera soltanto se:
 a.
 
 si prestano all’impiego previsto (specificità, sensibilità);
@@ -1309,9 +1380,6 @@ il fabbricante dispone di un sistema di garanzia di qualità e assicura una fabb
 2 Incarti riguardanti i prodotti
 2.1 La persona che immette per la prima volta in commercio un prodotto deve allestire e tenere costantemente aggiornato un incarto corrispondente, redatto in una lingua ufficiale o in inglese.
 2.2 L’incarto relativo al DIV deve recare:
-
-22
-
 a.
 
 il nome e l’indirizzo del fabbricante e dell’importatore;
@@ -1349,9 +1417,11 @@ i.
 
 indicazioni per l’imballaggio, il contenitore e il prospetto accluso alla confezione.
 
-Dispositivi medici
+23
 
 812.213
+
+Sostanze terapeutiche
 
 3 Presentazione
 3.1 Sull’imballaggio di un DIV devono figurare:
@@ -1409,16 +1479,16 @@ c.
 
 indicazioni sulle misure cautelari e su eventuali fattori perturbanti.
 
-3.4 Il prospetto accluso alla confezione non deve contenere indicazioni che non
-sono attestate nell’incarto riguardante il prodotto.
+3.4 Il prospetto accluso alla confezione non deve contenere indicazioni che non sono
+attestate nell’incarto riguardante il prodotto.
 3.5 Se, per ragioni tecniche, non è possibile iscrivere tutte le indicazioni, l’Istituto
 può consentire al richiedente talune omissioni.
 
-23
+24
+
+Dispositivi medici
 
 812.213
-
-Sostanze terapeutiche
 
 4 Dichiarazione (notification)
 4.1 La persona che li immette per la prima volta in commercio, dichiara all’Istituto,
@@ -1466,4 +1536,48 @@ Può essere vincolata a oneri.
 5.3 La persona richiedente acclude l’incarto riguardante il prodotto. L’Istituto può
 esigere indicazioni supplementari.
 
-24
+25
+
+812.213
+
+Sostanze terapeutiche
+
+Allegato 633
+(art. 18)
+
+1. Gruppi di dispositivi
+I seguenti gruppi di dispositivi possono essere utilizzati esclusivamente da un medico o da uno specialista formato conformemente alle disposizioni del presente allegato, sotto il controllo e la responsabilità di un medico:
+a.
+
+dispositivi per iniezione destinati a rimanere nel corpo umano per più di
+30 giorni (dispositivi a lunga permanenza);
+
+b.
+
+laser della classe 4 conformemente alla norma EN 60825-1:199434 e modifiche A1:2002 e A2:2001 (laser altamente energetico).
+
+2. Requisiti per la formazione:
+
+33
+34
+
+26
+
+a.
+
+i dispositivi a lunga permanenza possono essere utilizzati da infermieri diplomati provvisti della formazione speciale nell’ambito dei prodotti per iniezione a lunga permanenza o da persone in possesso di una formazione e di
+un perfezionamento equivalenti;
+
+b.
+
+il laser altamente energetico può essere utilizzato da estetisti provvisti
+dell’attestato federale di capacità o di un attestato equivalente oppure da persone in possesso di una formazione e di un perfezionamento equivalenti, che
+siano state sufficientemente istruite sull’uso dell’apparecchio in questione;
+
+c.
+
+i pazienti ai quali è stato applicato il laser altamente energetico devono essere assistiti dal medico prima e dopo il trattamento.
+
+Introdotto dal n. II cpv. 2 dell'O del 18 ago. 2004 (RU 2004 4037).
+Questa norma può essere ottenuta presso il Centro svizzero d’informazione sulle regole
+tecniche, Bürglistr. 29, 8400 Winterthur.
