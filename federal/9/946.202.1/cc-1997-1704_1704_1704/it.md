@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/1704_1704_1704"
 title: "Ordinanza del 25 giugno 1997 sull'esportazione, l'importazione e il transito dei beni utilizzabili a fini civili e militari e dei beni militari speciali (Ordinanza sul controllo dei beni a duplice impiego, OBDI)"
 short: "OBDI"
 lang: "it"
-version: "2002-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1704_1704_1704/20020301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1704_1704_1704-20020301-it-pdf-a.pdf"
+version: "2003-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1704_1704_1704/20030701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1704_1704_1704-20030701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ e dei beni militari speciali
 946.202.1
 
 (Ordinanza sul controllo dei beni a duplice impiego, OBDI)
-del 25 giugno 1997 (Stato 12 marzo 2002)
+del 25 giugno 1997 (Stato 24 giugno 2003)
 
 Il Consiglio federale svizzero,
 visti gli articoli 2 capoverso 2, 11 e 22 capoverso 1 della legge del
@@ -36,14 +36,17 @@ Campo d’applicazione
 1 La presente ordinanza disciplina l’esportazione, l’importazione e il transito di beni
 
 utilizzabili a fini civili e militari e di beni militari speciali che sono oggetto di misure di controllo internazionali non obbligatorie dal profilo del diritto internazionale.
-2 I beni utilizzabili a fini civili e militari dell’elenco industriale del Regime Wassenaar (WA), del Regime di controllo della tecnologia relativa ai missili (MTCR), dell’elenco dei beni a duplice impiego del Gruppo di fornitori di articoli nucleari
+2 I beni utilizzabili a fini civili e militari dell’elenco industriale del Regime Wasse-
+
+naar (WA), del Regime di controllo della tecnologia relativa ai missili (MTCR),
+dell’elenco dei beni a duplice impiego del Gruppo di fornitori di articoli nucleari
 (NSG) e del Gruppo Australia (AG) sono elencati nell’allegato 2.
 3 I beni militari speciali dell’elenco delle munizioni del Regime Wassenaar sono
 
 elencati nell’allegato 3.
-4 La presente ordinanza è applicabile al territorio doganale svizzero, ai depositi do-
+4 La presente ordinanza è applicabile al territorio doganale svizzero, ai depositi
 
-ganali svizzeri e ai territori esclusi dalla linea doganale.
+doganali svizzeri e ai territori esclusi dalla linea doganale.
 
 RU 1997 1704
 1
@@ -73,27 +76,33 @@ a.
 sviluppo: tutte le fasi che precedono la produzione di serie, segnatamente
 progettazione, ricerca, analisi, elaborazione dei concetti, assemblaggio e
 collaudo dei prototipi, elaborazione dei piani di produzione pilota e dei dati
-di progettazione, processo di trasformazione dei dati di progettazione in prodotti, progettazione di configurazione, progettazione di integrazione, rappresentazioni grafiche;
+di progettazione, processo di trasformazione dei dati di progettazione in
+prodotti, progettazione di configurazione, progettazione di integrazione,
+rappresentazioni grafiche;
 
 b.
 
-produzione: tutte le fasi di fabbricazione, segnatamente ingegneria della produzione, fabbricazione, integrazione, assemblaggio, controllo, ispezione
+produzione: tutte le fasi di fabbricazione, segnatamente ingegneria della
+produzione, fabbricazione, integrazione, assemblaggio, controllo, ispezione
 (collaudo), garanzia di qualità;
 
 c.
 
-utilizzazione: funzionamento, installazione (inclusa l’installazione sul posto), manutenzione (collaudo), riparazione, revisione e rimessa a nuovo;
+utilizzazione: funzionamento, installazione (inclusa l’installazione sul
+posto), manutenzione (collaudo), riparazione, revisione e rimessa a nuovo;
 
 d.
 
 tecnologia: informazioni specifiche, in genere non accessibili al pubblico o
 che non servono alla ricerca scientifica fondamentale, sotto forma di dati
-tecnici o di assistenza tecnica, necessarie allo sviluppo, alla produzione o all’utilizzazione;
+tecnici o di assistenza tecnica, necessarie allo sviluppo, alla produzione o
+all’utilizzazione;
 
 e.
 
 dati tecnici: disegni di progettazione, piani, diagrammi, modelli, formule,
-specificazioni e progetti tecnici, manuali e istruzioni, incluse quelle registrate su supporti di dati;
+specificazioni e progetti tecnici, manuali e istruzioni, incluse quelle
+registrate su supporti di dati;
 
 f.
 
@@ -102,7 +111,8 @@ materia d’esercizio, formazione, consulenza ecc.;
 
 g.
 
-valore dei beni: prezzo o valore secondo l’articolo 9 dell’ordinanza del 5 dicembre 19885 sulla statistica del commercio esterno.
+valore dei beni: prezzo o valore secondo l’articolo 9 dell’ordinanza del
+5 dicembre 19885 sulla statistica del commercio esterno.
 
 2 Nell’allegato 1 sono elencate altre definizioni.
 
@@ -120,7 +130,6 @@ destinazione, di un permesso d’esportazione del Segretariato di Stato dell’e
 degli elementi principali del bene o che costituiscono complessivamente oltre il 25
 per cento del valore del bene. Gli impianti non sono considerati come beni ai sensi
 della presente disposizione.
-
 5
 6
 
@@ -143,22 +152,23 @@ Obbligo di notifica
 cui all’articolo 3, deve essere notificata per scritto al Seco7 se:
 a.
 
-l’esportatore sa che tali beni sono destinati o potrebbero essere destinati, totalmente o parzialmente, allo sviluppo, alla produzione o all’utilizzazione di
-armi nucleari, biologiche o chimiche (armi ABC) o di sistemi vettori destinati all’impiego di armi ABC o alla costruzione di impianti per armi ABC o
-dei loro sistemi vettori;
+l’esportatore sa che tali beni sono destinati o potrebbero essere destinati,
+totalmente o parzialmente, allo sviluppo, alla produzione o all’utilizzazione
+di armi nucleari, biologiche o chimiche (armi ABC) o di sistemi vettori destinati all’impiego di armi ABC o alla costruzione di impianti per armi ABC
+o dei loro sistemi vettori;
 
 b.
 
 l’esportatore è stato informato dal Seco che i beni potrebbero essere destinati, totalmente o parzialmente, a uno degli scopi menzionati nella lettera a.
 
 2 L’obbligo di notifica di cui al capoverso 1 si applica pure ai beni degli allegati 2 e
-3 per i quali è già stato rilasciato un permesso d’esportazione o per i quali sono previste agevolazioni o deroghe all’obbligo del permesso.
-3 Nei 14 giorni che seguono la notifica, i beni possono essere esportati solo con l’ap-
+3 per i quali è già stato rilasciato un permesso d’esportazione o per i quali sono
+previste agevolazioni o deroghe all’obbligo del permesso.
+3 Nei 14 giorni che seguono la notifica, i beni possono essere esportati solo con
 
-provazione del Seco. Il Seco verifica se l’esportazione è compatibile con l’articolo 7
-della legge federale del 13 dicembre 19968 sul materiale bellico. Se il termine di 14
-giorni non è sufficiente, può ordinare un divieto d’esportazione provvisorio o altri
-provvedimenti cautelari.
+l’approvazione del Seco. Il Seco verifica se l’esportazione è compatibile con l’articolo 7 della legge federale del 13 dicembre 19968 sul materiale bellico. Se il termine
+di 14 giorni non è sufficiente, può ordinare un divieto d’esportazione provvisorio o
+altri provvedimenti cautelari.
 Art. 5
 
 Condizioni per il rilascio di un permesso individuale
@@ -211,14 +221,16 @@ Commercio
 f.10 per l’esportazione di armi corte da fuoco e armi da fuoco portatili, relativi
 accessori e parti, nonché munizioni o elementi di munizioni: un permesso
 d’importazione dello Stato di destinazione, sempreché il destinatario non sia
-un Governo estero o un’azienda che agisce per conto di quest’ultimo; al posto di un permesso d’importazione può essere fornita una prova che un permesso d’importazione non è necessario.
+un Governo estero o un’azienda che agisce per conto di quest’ultimo; al
+posto di un permesso d’importazione può essere fornita una prova che un
+permesso d’importazione non è necessario.
 Art. 6
 
 Rifiuto del permesso individuale
 
-1 Il permesso individuale è rifiutato se vi sono ragioni di supporre che i beni che de-
+1 Il permesso individuale è rifiutato se vi sono ragioni di supporre che i beni che
 
-vono essere esportati:
+devono essere esportati:
 a.
 
 sono utilizzati per lo sviluppo, la produzione o l’impiego di armi biologiche
@@ -234,8 +246,11 @@ c.
 
 contribuiscono all’armamento convenzionale di uno Stato il cui comportamento minaccia la sicurezza regionale o globale.
 
-2 Per il resto si applicano i motivi di rifiuto di cui all’articolo 6 della legge sul controllo dei beni a duplice impiego.11
-3 La riesportazione di un bene importato può pure essere rifiutata se lo Stato d’origine informa il Seco che, per la riesportazione, esige il suo consenso e questo manca.
+2 Per il resto si applicano i motivi di rifiuto di cui all’articolo 6 della legge sul
+controllo dei beni a duplice impiego.11
+3 La riesportazione di un bene importato può pure essere rifiutata se lo Stato
+d’origine informa il Seco che, per la riesportazione, esige il suo consenso e questo
+manca.
 
 Art. 7
 
@@ -292,18 +307,18 @@ b.
 
 garantiscono un’esecuzione regolamentare degli affari transfrontalieri;
 
-c.14 si impegnano a esportare armi corte da fuoco e armi da fuoco portatili, relativi accessori e parti, nonché munizioni o elementi di munizioni soltanto dopo aver ricevuto un permesso d’importazione dello Stato di destinazione o la
-prova che un tale permesso non è necessario.
-1bis Il permesso d’importazione o la prova che un tale permesso non è necessario de-
-
-vono poter essere presentati in qualsiasi momento su richiesta del Seco. L’obbligo di
-presentazione si estingue cinque anni dopo uno sdoganamento.15
-2 Per il PGS, la persona fisica o giuridica deve inoltre garantire un controllo atten-
-
-dibile all’interno dell’azienda all’atto dell’esportazione dei beni soggetti a controllo.16
+c.14 si impegnano a esportare armi corte da fuoco e armi da fuoco portatili,
+relativi accessori e parti, nonché munizioni o elementi di munizioni soltanto
+dopo aver ricevuto un permesso d’importazione dello Stato di destinazione o
+la prova che un tale permesso non è necessario.
+1bis Il permesso d’importazione o la prova che un tale permesso non è necessario
+devono poter essere presentati in qualsiasi momento su richiesta del Seco. L’obbligo
+di presentazione si estingue cinque anni dopo uno sdoganamento.15
+2 Per il PGS, la persona fisica o giuridica deve inoltre garantire un controllo attendibile all’interno dell’azienda all’atto dell’esportazione dei beni soggetti a
+controllo.16
 3 Il Seco può esigere informazioni sulla destinazione finale dei beni esportati con un
-
 PGO o un PGS.
+
 Art. 11
 
 Rifiuto del permesso generale d’esportazione
@@ -321,7 +336,8 @@ vi è un motivo di rifiuto secondo l’articolo 6; o
 
 b.
 
-la persona fisica o giuridica o i suoi organi sono stati condannati con sentenza passata in giudicato, nei due anni precedenti la presentazione della
+la persona fisica o giuridica o i suoi organi sono stati condannati con
+sentenza passata in giudicato, nei due anni precedenti la presentazione della
 domanda, per infrazioni:
 
 Nuovo testo giusta il n. I dell’O del 21 novembre 2001, in vigore dal 1° marzo 2002
@@ -341,7 +357,8 @@ Commercio
 
 1.
 
-alla legge federale del 13 dicembre 199617 sul controllo dei beni a duplice impiego;
+alla legge federale del 13 dicembre 199617 sul controllo dei beni a
+duplice impiego;
 alle disposizioni relative all’esportazione, importazione e transito della
 legge federale del 13 dicembre 199618 sul materiale bellico, della legge
 federale del 25 giugno 198219 sulle misure economiche esterne e della
@@ -395,7 +412,8 @@ i beni di cui all’allegato 2 parte 2 il cui numero di controllo delle esportaz
 
 d.
 
-le armi da fuoco portatili, le armi corte da fuoco e le loro munizioni, riesportate da agenti di scorta di Stati esteri dopo visite ufficiali annunciate;
+le armi da fuoco portatili, le armi corte da fuoco e le loro munizioni,
+riesportate da agenti di scorta di Stati esteri dopo visite ufficiali annunciate;
 
 e.
 
@@ -433,7 +451,8 @@ Svizzera;
 i.
 
 le armi da caccia, quelle per il tiro sportivo e le relative munizioni di persone
-che le hanno utilizzate verosimilmente in Svizzera per la caccia, il tiro sportivo o lo sport di combattimento, quando le stesse armi sono in seguito riesportate;
+che le hanno utilizzate verosimilmente in Svizzera per la caccia, il tiro sportivo o lo sport di combattimento, quando le stesse armi sono in seguito
+riesportate;
 
 j.
 
@@ -485,15 +504,18 @@ Art. 16
 
 Domande di importanza fondamentale
 
-1 Sulle domande di esportazione di importanza fondamentale, in particolare dal pro-
+1 Sulle domande di
 
-filo politico, e sulle domande di permessi generali di esportazione straordinari decide il Seco d’intesa con i servizi competenti del Dipartimento federale degli affari
+esportazione di importanza fondamentale, in particolare dal
+profilo politico, e sulle domande di permessi generali di esportazione straordinari
+decide il Seco d’intesa con i servizi competenti del Dipartimento federale degli affari
 esteri, del Dipartimento federale della difesa, della protezione della popolazione e
 dello sport27 e del Dipartimento federale dell’ambiente, dei trasporti, dell’energia e
-delle comunicazioni28 e dopo aver sentito il Dipartimento federale di giustizia e polizia.
+delle comunicazioni28 e dopo aver sentito il Dipartimento federale di giustizia e
+polizia.
 2 Se non è possibile giungere a un accordo, decide il Consiglio federale su proposta
-del Dipartimento federale dell’economia29.
 
+del Dipartimento federale dell’economia29.
 Art. 17
 
 Consulenza tecnica di periti
@@ -503,7 +525,9 @@ Consulenza tecnica di periti
 la consulenza tecnica il Seco può fare appello ad altre autorità federali,
 all’Associazione padronale svizzera dell’industria metalmeccanica (Swissmem), alla
 Società svizzera delle industrie chimiche (SSIC) o ad altre organizzazioni competenti nonché a periti.30
-2 Il personale delle organizzazioni competenti e i periti sono tenuti al segreto d’ufficio in virtù dell’articolo 320 del Codice penale31.
+2 Il personale delle organizzazioni competenti e i periti sono tenuti al segreto d’uffi-
+
+cio in virtù dell’articolo 320 del Codice penale31.
 
 Sezione 5: Obblighi dell’esportatore
 Art. 18
@@ -513,7 +537,8 @@ Riferimento ai controlli internazionali delle esportazioni
 Chiunque esporta beni per mezzo di un PGO o di un PGS o chiunque esporta beni
 che non necessitano di alcun permesso conformemente all’articolo 13 capoverso 1 è
 tenuto a menzionare sui documenti commerciali, quali conferme di ordini e fatture
-relativi all’esportazione, il riferimento seguente «Questi beni soggiacciono a controlli internazionali delle esportazioni», o un riferimento di contenuto equivalente.
+relativi all’esportazione, il riferimento seguente «Questi beni soggiacciono a
+controlli internazionali delle esportazioni», o un riferimento di contenuto equivalente.
 
 27
 28
@@ -539,7 +564,8 @@ Art. 19
 Indicazione del numero del permesso all’atto dell’esportazione
 
 Chiunque esporta beni con un permesso deve indicare il numero del permesso nella
-dichiarazione doganale. Se si tratta di un permesso individuale, esso deve essere presentato all’ufficio doganale con la richiesta di sdoganamento per lo scarico o
+dichiarazione doganale. Se si tratta di un permesso individuale, esso deve essere
+presentato all’ufficio doganale con la richiesta di sdoganamento per lo scarico o
 all’ufficio doganale di controllo per l’esame. Se si tratta di un permesso generale di
 esportazione, il numero del permesso (n. PGO o n. PGS) deve figurare sulla dichiarazione.
 Art. 20
@@ -550,9 +576,9 @@ Prova dell’esportazione esente da permesso
 
 29, 30 (solo le voci 3002.1000/9000), 34, 36-40, 54-56, 59, 62, 65 (solo la voce
 6506.1000), 68-76, 79, 81-90 e 93, ma che non soggiacciono all’obbligo del permesso di esportazione conformemente all’articolo 3 o ne sono esentati conformemente all’articolo 13, deve menzionare nella dichiarazione di esportazione l’indicazione «esente da permesso».33
-2 Su richiesta del Seco, si deve provare in ogni momento, esibendo i relativi docu-
+2 Su richiesta del Seco, si deve provare in ogni momento, esibendo i relativi documenti, che l’esportazione esente da permesso ha avuto luogo conformemente al
+diritto. L’onere della prova si estingue cinque anni dopo lo sdoganamento.
 
-menti, che l’esportazione esente da permesso ha avuto luogo conformemente al diritto. L’onere della prova si estingue cinque anni dopo lo sdoganamento.
 Art. 21
 
 Conservazione dei documenti
@@ -596,41 +622,43 @@ Nuovo testo giusta il n. I dell’O del 21 novembre 2001, in vigore dal 1° marz
 Commercio
 
 2 Esso può subordinare il rilascio dei certificati di importazione all’esibizione di
+
 prove relative all’importazione considerata (copie di ordini ecc.) e all’impiego finale
 dei beni.
-3 Esso controlla l’importazione dei beni per i quali ha rilasciato un certificato di importazione.
+3 Esso controlla l’importazione dei beni per i quali ha rilasciato un certificato di
 
+importazione.
 Art. 23
 
 Oneri
 
 1 L’importatore deve importare i beni per i quali è stato rilasciato un certificato di
 
-importazione entro sei mesi dal rilascio del certificato. Tale termine può essere prorogato su richiesta scritta fondata.
+importazione entro sei mesi dal rilascio del certificato. Tale termine può essere
+prorogato su richiesta scritta fondata.
 2 Egli deve provare al Seco l’avvenuta importazione mediante le ricevute doganali
+
 originali e le relative fatture del fornitore. La prova deve essere esibita immediatamente dopo aver ottenuto le ricevute doganali originali. Le importazioni temporanee
 con carnet ATA o con carta di passo non costituiscono uno sdoganamento dell’importazione.
-
 Art. 24
 
 Certificati di importazione non reclamati o
 reclamati solo parzialmente
 
-1 Se i beni per i quali è stato rilasciato un certificato di importazione non sono im-
-
-portati in Svizzera, il certificato di importazione deve essere restituito al Seco.
+1 Se i beni per i quali è stato rilasciato un certificato di importazione non sono
+importati in Svizzera, il certificato di importazione deve essere restituito al Seco.
 2 Se il certificato di importazione non può più essere ottenuto dalle autorità straniere
-
-o se è importata solo una parte dei beni dichiarati, l’importatore è tenuto a notificarlo per scritto al Seco prima della scadenza del termine per l’importazione dei beni.
+o se è importata solo una parte dei beni dichiarati, l’importatore è tenuto a notificarlo per scritto al Seco prima della scadenza del termine per l’importazione dei
+beni.
 
 Sezione 2: Transito
 Art. 25
 
 ...36
 
-1 Gli agenti doganali possono fermare i beni in transito degli allegati 2, 3 e 5 per accertamenti.37
+1 Gli agenti doganali possono fermare i beni in transito degli allegati 2, 3 e 5 per
+accertamenti.37
 2 Per quanto il Paese d’origine limiti l’esportazione di beni degli allegati 2, 3 e 5, il
-
 transito di tali beni è vietato se la persona autorizzata a disporne non è in grado di
 provare che la fornitura di beni verso il nuovo Paese destinatario avviene conformemente alle prescrizioni del Paese d’origine. La prova non deve essere esibita se i
 beni sono destinati a un Paese menzionato nell’allegato 4.38
@@ -655,17 +683,18 @@ O sul controllo dei beni a duplice impiego
 
 deve essere addotta al momento dell’entrata dei beni nel territorio doganale svizzero.
 In casi fondati, può essere concessa una proroga del termine.
-4 Il Seco vieta il transito se vi è motivo di supporre che esso contravviene alle misure
-di controllo internazionali sostenute dalla Svizzera.
+4 Il Seco vieta il transito se vi è motivo di supporre che esso contravviene alle
+misure di controllo internazionali sostenute dalla Svizzera.
 5 L’uscita da un deposito doganale è parificata al transito.
-
 6 I capoversi 1-3 non si applicano alle persone che viaggiano in aereo e fanno scalo
 
 intermedio in Svizzera e che, nei bagagli, portano con sé per uso personale armi da
 fuoco portatili e armi corte da fuoco, relative parti e accessori, nonché munizioni o
 elementi di munizioni, sempreché queste merci non lascino la zona di transito
-dell’aeroporto. Questo disciplinamento si applica per analogia anche ai bagagli spediti in precedenza o in seguito.39
+dell’aeroporto. Questo disciplinamento si applica per analogia anche ai bagagli
+spediti in precedenza o in seguito.39
 7 I capoversi 1-3 non si applicano agli agenti di scorta incaricati da uno Stato, in
+
 transito in occasione di visite ufficiali annunciate e in possesso di armi e delle relative munizioni.40
 
 Capitolo 4: Controllo e misure amministrative
@@ -675,7 +704,6 @@ Controllo
 
 1 Il Seco effettua i controlli.
 2 Il controllo al confine compete agli agenti doganali.
-
 3 L’Ufficio federale di polizia (UFP) assicura il servizio d’informazione.41
 
 Art. 27
@@ -685,11 +713,11 @@ Misure amministrative
 1 Il permesso è revocato se, dopo il rilascio, le circostanze si sono modificate in
 
 modo tale che sono adempiute le condizioni per il rifiuto secondo gli articoli 6 o 11.
-2 Il Seco può ritirare, non prorogare o rinnovare i permessi di esportazione e i cer-
+2 Il Seco può ritirare, non prorogare o rinnovare i permessi di esportazione e i
 
-tificati di importazione rilasciati oppure rifiutare per un periodo determinato il rilascio di ulteriori permessi di esportazione e certificati di importazione a chiunque non
-rispetti le condizioni e gli oneri connessi con i permessi e i certificati di importazione o le prescrizioni e le disposizioni emanate in virtù della legge del 13 dicembre
-199642 sul controllo dei beni a duplice impiego.
+certificati di importazione rilasciati oppure rifiutare per un periodo determinato il
+rilascio di ulteriori permessi di esportazione e certificati di importazione a chiunque
+non rispetti le condizioni e gli oneri connessi con i permessi e i certificati di importazione o le prescrizioni e le disposizioni emanate in virtù della legge del 13 dicembre 199642 sul controllo dei beni a duplice impiego.
 
 39
 40
@@ -784,12 +812,11 @@ Allegato 150
 
 50
 
-Il testo di questo allegato e le sue modificazioni non sono pubblicati nella RU. Copie
-dell’ordinanza, incluso l’allegato, possono essere ottenute presso l’Ufficio federale delle
-costruzioni e della logistica, Distribuzione pubblicazioni, 3003 Berna (vedi RU 1999
-3148, 2002 349). L’allegato può inoltre essere consultato al seguente indirizzo Internet:
-http://www.seco-admin.ch. (Aussenwirtschaftspolitik/Politique économique extérieure).
-Fa fede unicamente la versione stampata.
+Il testo di questo allegato non é pubblicato nella RU. Copie dell’ordinanza, incluso l’allegato, possono essere ottenute presso l’Ufficio federale delle costruzioni e della logistica,
+Distribuzione pubblicazioni, 3003 Berna (vedi RU 2003 1763). L’allegato può inoltre
+essere consultato al seguente indirizzo Internet: http://www.seco-admin.ch.
+(Aussenwirtschaftspolitik/Politique économique extérieure). Fa fede unicamente la
+versione stampata.
 
 13
 
@@ -804,11 +831,11 @@ Allegato 251
 
 14
 
-Il testo di questo allegato e le sue modificazioni non sono pubblicati nella RU. Copie
-dell’ordinanza, incluso l’allegato, possono essere ottenute presso l’Ufficio federale delle
-costruzioni e della logistica, Distribuzione pubblicazioni, 3003 Berna (vedi RU 1999
-3148, 2001 316, 2002 349). L’allegato può inoltre essere consultato al seguente indirizzo
-Internet: http://www.seco-admin.ch. (Aussenwirtschaftspolitik/Politique économique extérieure). Fa fede unicamente la versione stampata.
+Il testo di questo allegato non é pubblicato nella RU. Copie dell’ordinanza, incluso l’allegato, possono essere ottenute presso l’Ufficio federale delle costruzioni e della logistica,
+Distribuzione pubblicazioni, 3003 Berna (vedi RU 2003 1763). L’allegato può inoltre
+essere consultato al seguente indirizzo Internet: http://www.seco-admin.ch.
+(Aussenwirtschaftspolitik/Politique économique extérieure). Fa fede unicamente la
+versione stampata.
 
 O sul controllo dei beni a duplice impiego
 
@@ -819,12 +846,11 @@ Allegato 352
 
 52
 
-Il testo di questo allegato e le sue modificazioni non sono pubblicati nella RU. Copie
-dell’ordinanza, incluso l’allegato, possono essere ottenute presso l’Ufficio federale delle
-costruzioni e della logistica, Distribuzione pubblicazioni, 3003 Berna (vedi RU 1999
-3148, 2002 349). L’allegato può inoltre essere consultato al seguente indirizzo Internet:
-http://www.seco-admin.ch. (Aussenwirtschaftspolitik/Politique économique extérieure).
-Fa fede unicamente la versione stampata.
+Il testo di questo allegato non é pubblicato nella RU. Copie dell’ordinanza, incluso l’allegato, possono essere ottenute presso l’Ufficio federale delle costruzioni e della logistica,
+Distribuzione pubblicazioni, 3003 Berna (vedi RU 2003 1763). L’allegato può inoltre
+essere consultato al seguente indirizzo Internet: http://www.seco-admin.ch.
+(Aussenwirtschaftspolitik/Politique économique extérieure). Fa fede unicamente la
+versione stampata.
 
 15
 

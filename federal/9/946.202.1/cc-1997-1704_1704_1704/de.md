@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/1704_1704_1704"
 title: "Verordnung vom 25. Juni 1997 über die Aus-, Ein- und Durchfuhr zivil und militärisch verwendbarer Güter sowie besonderer militärischer Güter (Güterkontrollverordnung, GKV)"
 short: "GKV"
 lang: "de"
-version: "2002-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1704_1704_1704/20020301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1704_1704_1704-20020301-de-pdf-a.pdf"
+version: "2003-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1704_1704_1704/20030701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1704_1704_1704-20030701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 über die Aus-, Ein- und Durchfuhr zivil und militärisch
 verwendbarer Güter sowie besonderer militärischer Güter
 (Güterkontrollverordnung, GKV)
-vom 25. Juni 1997 (Stand am 12. März 2002)
+vom 25. Juni 1997 (Stand am 24. Juni 2003)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 2 Absatz 2, 11 und 22 Absatz 1 des Güterkontrollgesetzes
@@ -39,9 +39,9 @@ von Wassenaar (WA), des Raketentechnologie-Kontrollregimes (MTCR), der Dualuse-G
 3 Die besonderen militärischen Güter der Munitionsliste der Vereinbarung von Was-
 
 senaar sind in Anhang 3 aufgeführt.
-4 Die Verordnung gilt für das schweizerische Zollgebiet, die schweizerischen Zolla-
+4 Die Verordnung gilt für das schweizerische Zollgebiet, die schweizerischen Zoll-
 
-ger und die schweizerischen Zollausschlussgebiete.
+lager und die schweizerischen Zollausschlussgebiete.
 Art. 2
 
 Begriffe
@@ -193,7 +193,9 @@ e.
 
 Endverbleibserklärungen des Empfängers;
 
-f.10 für die Ausfuhr von Hand- und Faustfeuerwaffen, deren Zubehör und Bestandteilen sowie von Munition und Munitionsbestandteilen: eine Einfuhrbewilligung des Bestimmungslandes, sofern der Empfänger nicht eine ausländische Regierung beziehungsweise eine für eine solche tätige Unternehmung ist; an Stelle der Einfuhrbewilligung kann ein Nachweis eingereicht werden, dass eine Einfuhrbewilligung nicht erforderlich ist.
+f.10 für die Ausfuhr von Hand- und Faustfeuerwaffen, deren Zubehör und
+Bestandteilen sowie von Munition und Munitionsbestandteilen: eine Einfuhrbewilligung des Bestimmungslandes, sofern der Empfänger nicht eine
+ausländische Regierung beziehungsweise eine für eine solche tätige Unternehmung ist; an Stelle der Einfuhrbewilligung kann ein Nachweis eingereicht werden, dass eine Einfuhrbewilligung nicht erforderlich ist.
 
 8
 9
@@ -462,7 +464,7 @@ Art. 1527
 
 Lieferungen an Zollager
 
-Für die Lieferung von Gütern der Anhänge 2, 3 und 5 an Zolllager ist eine Einzelbewilligung erforderlich.
+Für die Lieferung von Gütern der Anhänge 2, 3 und 5 an Zollager ist eine Einzelbewilligung erforderlich.
 
 4. Abschnitt: Verfahren
 Art. 16
@@ -479,7 +481,6 @@ Bevölkerungsschutz und Sport28 und des Eidgenössischen Departementes für Umwe
 
 keine Einigung zustande, entscheidet auf Antrag des Eidgenössischen
 Volkswirtschaftsdepartementes der Bundesrat.
-
 25
 
 26
@@ -511,22 +512,7 @@ Zuzug von Experten zur technischen Beratung
 Maschinen-, Elektro- und Metall-Industrie (Swissmem), die Schweizerische Gesellschaft für chemische Industrie (SGCI) oder andere fachkundige Organisationen sowie Experten beiziehen.30
 2 Das Personal der fachkundigen Organisationen und die Experten sind zur Wahrung
 
-des Amtsgeheimnisses
-ches31 verpflichtet.
-
-im
-
-Sinne
-
-von
-
-Artikel
-
-320
-
-des
-
-Strafgesetzbu-
+des Amtsgeheimnisses im Sinne von Artikel 320 des Strafgesetzbuches31 verpflichtet.
 
 5. Abschnitt: Pflichten des Exporteurs
 Art. 18
@@ -622,11 +608,9 @@ Art. 24
 
 Nicht oder nur teilweise beanspruchte Einfuhrzertifikate
 
-1 Werden Güter, für die ein
+1 Werden Güter, für die ein Einfuhrzertifikat ausgestellt worden ist, nicht in die
 
-Einfuhrzertifikat ausgestellt worden ist, nicht in die
 Schweiz eingeführt, ist das Einfuhrzertifikat dem seco zurückzugeben.
-
 2 Ist das Einfuhrzertifikat von der ausländischen Behörde nicht mehr erhältlich oder
 
 wird nur ein Teil der gemeldeten Güter eingeführt, so muss dies der Importeur vor
@@ -666,7 +650,6 @@ ist beim Eintritt der Güter in das schweizerische Zollgebiet zu erbringen. In b
 ten internationalen Kontrollmassnahmen widerspricht, so verbietet das seco die
 Durchfuhr.
 5 Der Durchfuhr gleichgestellt ist die Auslagerung aus einem Zollager.
-
 6 Die Absätze 1–3 finden keine Anwendung auf Flugreisende, die in der Schweiz
 
 zwischenlanden und die für den persönlichen Gebrauch im Reisegepäck Hand- und
@@ -707,7 +690,6 @@ Güterkontrollverordnung
 946.202.1
 
 2 Die Kontrolle an der Grenze ist Sache der Zollorgane.
-
 3 Das Bundesamt für Polizei (BAP) führt den Informationsdienst.41
 
 Art. 27
@@ -811,8 +793,11 @@ Anhang 150
 
 50
 
-Der Text dieses Anhangs und seine Änd. werden in der AS nicht veröffentlicht. Separatdrucke der Verordnung mit Einschluss des Anhangs sind beim Bundesamt für Bauten
-und Logistik, Vertrieb Publikationen, 3003 Bern erhältlich. Der Anhang ist auch im Internet (www.seco-admin.ch [Aussenwirtschaftspolitik]) abrufbar. Verbindlich ist die gedruckte Fassung (siehe AS 1999 3148, 2002 349).
+Der Text dieses Anhangs wird in der AS nicht veröffentlicht. Separatdrucke der
+Verordnung mit Einschluss des Anhangs ist beim Bundesamt für Bauten und Logistik,
+Vertrieb Publikationen, 3003 Bern erhältlich. Der Anhang ist auch im Internet
+(www.seco-admin.ch [Aussenwirtschaftspolitik]) abrufbar. Verbindlich ist die gedruckte
+Fassung (siehe AS 2003 1763).
 
 13
 
@@ -827,8 +812,11 @@ Anhang 251
 
 14
 
-Der Text dieses Anhangs und seine Änd. werden in der AS nicht veröffentlicht. Separatdrucke der Verordnung mit Einschluss des Anhangs sind beim Bundesamt für Bauten
-und Logistik, Vertrieb Publikationen, 3003 Bern erhältlich. Der Anhang ist auch im Internet (www.seco-admin.ch [Aussenwirtschaftspolitik]) abrufbar. Verbindlich ist die gedruckte Fassung (siehe AS 1999 3148, 2001 316, 2002 349).
+Der Text dieses Anhangs wird in der AS nicht veröffentlicht. Separatdrucke der
+Verordnung mit Einschluss des Anhangs ist beim Bundesamt für Bauten und Logistik,
+Vertrieb Publikationen, 3003 Bern erhältlich. Der Anhang ist auch im Internet
+(www.seco-admin.ch [Aussenwirtschaftspolitik]) abrufbar. Verbindlich ist die gedruckte
+Fassung (siehe AS 2003 1763).
 
 Güterkontrollverordnung
 
@@ -839,8 +827,11 @@ Anhang 352
 
 52
 
-Der Text dieses Anhangs und seine Änd. werden in der AS nicht veröffentlicht. Ein Separatdruck der Verordnung mit Einschluss des Anhangs ist beim Bundesamt für Bauten
-und Logistik, Vertrieb Publikationen, 3003 Bern erhältlich. Der Anhang ist auch im Internet (www.seco-admin.ch [Aussenwirtschaftspolitik]) abrufbar. Verbindlich ist die gedruckte Fassung (siehe AS 1999 3148, 2002 349).
+Der Text dieses Anhangs wird in der AS nicht veröffentlicht. Ein Separatdruck der
+Verordnung mit Einschluss des Anhangs ist beim Bundesamt für Bauten und Logistik,
+Vertrieb Publikationen, 3003 Bern erhältlich. Der Anhang ist auch im Internet
+(www.seco-admin.ch [Aussenwirtschaftspolitik]) abrufbar. Verbindlich ist die gedruckte
+Fassung (siehe AS 2003 1763).
 
 15
 
