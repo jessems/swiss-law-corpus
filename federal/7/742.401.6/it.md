@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/3436_3436_3436"
 title: "Ordinanza del DATEC del 3 dicembre 1996 concernente il trasporto di merci pericolose per ferrovia e tramite impianti di trasporto a fune (RSD)"
 short: "RSD"
 lang: "it"
-version: "2003-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3436_3436_3436/20030201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-3436_3436_3436-20030201-it-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3436_3436_3436/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-3436_3436_3436-20040101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,12 +17,11 @@ per ferrovia
 
 742.401.6
 
-del 3 dicembre 1996 (Stato 11 marzo 2003)
+del 3 dicembre 1996 (Stato 22 giugno 2004)
 
 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni,1
 visto l’articolo 43 dell’ordinanza del 5 novembre 19862 sul trasporto pubblico,
 ordina:
-
 Art. 1
 
 Disposizioni applicabili
@@ -54,8 +53,10 @@ Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
 2
 RS 742.401
 3
-Il RID e le sue modificazioni (Allegato I del CIM; RS 0.742.403.1) non sono pubblicati
-nella RU e nella RS. Singoli esemplari possono essere richiesti presso le FFS SA, Zentrallager Wyler, Wylerstrasse 121, 3014 Berna (vedi RU 2000 1656, 2001 1609).
+Il RID (Allegato I alla CIM; RS 0.742.403.1) non è pubblicato né nella RU né nella RS.
+Estratti dell’All. e delle sue modifiche possono essere ottenuti presso l’Ufficio federale
+delle costruzioni e della logistica, Distribuzione pubblicazioni, 3003 Berna (vedi RU 2000
+1656, 2001 1609, 2004 2967).
 4
 Nuovo testo giusta il n. I dell’O del DATEC del 25 nov. 1998, in vigore dal 1° gen. 1999
 (RU 1999 778).
@@ -63,7 +64,6 @@ Nuovo testo giusta il n. I dell’O del DATEC del 25 nov. 1998, in vigore dal 1�
 1
 
 742.401.6
-
 Art. 3
 
 Ferrovie
@@ -72,7 +72,8 @@ Istruzioni, eccezioni
 
 1 L’UFT può emanare istruzioni per l’applicazione della presente ordinanza e, per
 
-motivi imperativi, autorizzare deroghe a certe disposizioni, a condizione che non risultino aggravati i rischi dei trasporti in causa.
+motivi imperativi, autorizzare deroghe a certe disposizioni, a condizione che non
+risultino aggravati i rischi dei trasporti in causa.
 2 ...5
 
 Art. 4
@@ -97,7 +98,8 @@ Allegato6
 Prescrizioni in deroga al RID
 Numeri delle prescrizioni del RID
 
-Prescrizioni deroganti al RID per il trasporto di merci pericolose per ferrovia nel traffico nazionale
+Prescrizioni deroganti al RID per il trasporto di merci pericolose per
+ferrovia nel traffico nazionale
 
 1.1.3
 
@@ -107,10 +109,10 @@ I seguenti oggetti:
 – UN 0338, UN 0014, cartucce per armi e per manovre;
 – UN 0379, UN 0055, cartucce propulsive con innesco
 della carica propulsiva
-non sono soggetti alle prescrizioni dei capitoli 1.3, 5.3,
-7.2, 7.5.11, disposizione speciale CV1 del RID, se sono
-soddisfatte le seguenti condizioni:
-1. Questi oggetti possono essere attribuiti a una delle denominazioni precitate solo previa intesa con l’autorità
+non sono soggetti alle prescrizioni dei capitoli 1.3, 5.3, 7.2,
+7.5.11, disposizione speciale CV1 del RID, se sono soddisfatte le seguenti condizioni:
+1. Questi oggetti possono essere attribuiti a una delle
+denominazioni precitate solo previa intesa con l’autorità
 competente.
 2. Questi oggetti devono essere imballati secondo quanto
 indicato per ogni singolo caso nel capitolo 3.2 RID, tabella
@@ -118,18 +120,20 @@ A colonne 8, 9a e 9b. Devono essere rispettate le prescrizioni generali d’imba
 4.1.1.2, 4.1.1.5 come pure le particolari prescrizioni
 d’imballaggio delle sottosezioni 4.1.5.2, da 4.1.5.10 a
 4.1.5.14.
-3. La massa massima per ogni singolo collo e per ogni singolo invio non deve superare rispettivamente 10 e 50 kg.
+3. La massa massima per ogni singolo collo e per ogni
+singolo invio non deve superare rispettivamente 10 e 50 kg.
 I veicoli stradali trasportati per ferrovia (trasporto
 combinato) nonché il loro contenuto devono soddisfare le
-condizioni dell’ordinanza del 17 aprile 19857 concernente
-il trasporto di merci pericolose su strada (SDR).
+condizioni dell’ordinanza del 17 aprile 19857 concernente il
+trasporto di merci pericolose su strada (SDR).
 I recipienti destinati alle immersioni sottomarine che
 contengono gas dei codici di classificazione 1A e 1O (RID
 2.2.2.1.2 e 2.2.2.1.3) devono essere sottoposti ad un esame
 visuale ogni due anni e mezzo e ad un esame periodico
 completo ogni cinque anni.
-I recipienti in materiale composito contenenti gas dei gruppi A, O e F devono essere sottoposti ad un esame periodico
-ogni 5 anni.
+I recipienti in materiale composito contenenti gas dei
+gruppi A, O e F devono essere sottoposti ad un esame
+periodico ogni 5 anni.
 
 1.1.4.4
 
@@ -149,7 +153,8 @@ Ferrovie
 
 Numeri delle prescrizioni del RID
 
-Prescrizioni deroganti al RID per il trasporto di merci pericolose per ferrovia nel traffico nazionale
+Prescrizioni deroganti al RID per il trasporto di merci pericolose per
+ferrovia nel traffico nazionale
 
 5.4.1.1.1
 
@@ -166,8 +171,9 @@ RSD, cfr. lista allegata»). Non è necessario riportare una
 croce nella lettera di vettura.
 Misure transitorie
 I contenitori-cisterna ammessi per il trasporto di determinate sostanze secondo le prescrizioni del capoverso 1.2.8.5
-dell’Appendice X, in vigore fino al 31 dicembre 1987, possono essere riutilizzati come grandi recipienti (IBC) per il
-trasporto di tali sostanze a condizione che soddisfino le
+dell’Appendice X, in vigore fino al 31 dicembre 1987,
+possono essere riutilizzati come grandi recipienti (IBC) per
+il trasporto di tali sostanze a condizione che soddisfino le
 prescrizioni RID 6.5.1.5, 6.5.1.6.4, 6.5.1.6.5 e 6.5.4.14.
 I dispositivi per il recupero dei gas durante le operazioni di
 riempimento e svuotamento di vagoni-cisterna, cisterne
@@ -211,7 +217,8 @@ Numeri delle prescrizioni del RID
 
 742.401.6
 
-Prescrizioni deroganti al RID per il trasporto di merci pericolose per ferrovia nel traffico nazionale
+Prescrizioni deroganti al RID per il trasporto di merci pericolose per
+ferrovia nel traffico nazionale
 
 3. Trasporto di UN 1076 fosgene
 Dal 1° gennaio 2004 sarà vietato il trasporto di fosgene in

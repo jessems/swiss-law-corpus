@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/3436_3436_3436"
 title: "Verordnung des UVEK vom 3. Dezember 1996 über die Beförderung gefährlicher Güter mit der Eisenbahn und mit Seilbahnen (RSD)"
 short: "RSD"
 lang: "de"
-version: "2003-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3436_3436_3436/20030201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-3436_3436_3436-20030201-de-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3436_3436_3436/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-3436_3436_3436-20040101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,12 +17,12 @@ mit der Eisenbahn
 742.401.6
 
 (RSD)
-vom 3. Dezember 1996 (Stand am 11. März 2003)
+vom 3. Dezember 1996 (Stand am 22. Juni 2004)
 
-Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation1,
+Das Eidgenössische Departement für Umwelt, Verkehr, Energie und
+Kommunikation1,
 gestützt auf Artikel 43 der Transportverordnung vom 5. November 19862,
 verordnet:
-
 Art. 1
 
 Anwendbare Vorschriften
@@ -65,7 +65,7 @@ SR 742.401
 Das RID (Anlage I zur CIM; SR 0.742.403.1) wird weder in der AS noch in der SR
 veröffentlicht. Separatdrucke mit Einschluss der Änderungen können bei der SBB AG,
 Zentrallager Wyler, Wylerstrasse 121, 3014 Bern, bezogen werden (siehe AS 2000 1656,
-2001 1609).
+2001 1609, 2004 2967).
 4
 Fassung gemäss Ziff. I der V des UVEK vom 25. Nov. 1998, in Kraft seit 1. Jan. 1999
 (AS 1999 778).
@@ -109,18 +109,21 @@ Die nachstehend aufgeführten Gegenstände:
 – UN 0378, UN 0044, Anzündhütchen;
 – UN 0339, UN 0012, Patronen für Handfeuerwaffen;
 – UN 0338, UN 0014, Patronen für Waffen, Manöver;
-– UN 0379, UN 0055,Treibladungshülsen, leer, mit
+– UN 0379, UN 0055, Treibladungshülsen, leer, mit
 Treibladungsanzünder
 unterliegen nicht den Vorschriften in 1.3, 5.3, 7.2, 7.5.11
 CW1 des RID, sofern folgende Bedingungen erfüllt sind:
 1. Diese Gegenstände dürfen nur im Einvernehmen mit der
-zuständigen Behörde den vorstehenden Benennungen zugeordnet werden.
-2. Diese Gegenstände müssen, wie in Kapitel 3.2 RID Tabelle A Spalten 8, 9a und 9b angegeben und im Einzelnen
-erläutert, verpackt sein. Die allgemeinen Verpackungsvorschriften der Unterabschnitte 4.1.1.1, 4.1.1.2, 4.1.1.5
+zuständigen Behörde den vorstehenden Benennungen
+zugeordnet werden.
+2. Diese Gegenstände müssen, wie in Kapitel 3.2 RID
+Tabelle A Spalten 8, 9a und 9b angegeben und im Einzelnen erläutert, verpackt sein. Die allgemeinen Verpackungsvorschriften der Unterabschnitte 4.1.1.1, 4.1.1.2, 4.1.1.5
 sowie die besonderen Verpackungsvorschriften der Unterabschnitte 4.1.5.2, 4.1.5.10 bis 4.1.5.14 sind zu beachten.
-3. Die zulässige Höchstmasse beträgt 10 kg je Versandstück und 50 kg je Sendung.
+3. Die zulässige Höchstmasse beträgt 10 kg je Versandstück
+und 50 kg je Sendung.
 Die zur Beförderung im Huckepackverkehr aufgegebenen
-Strassenfahrzeuge sowie deren Inhalt müssen den Bedingungen der Verordnung vom 17. April 19857 über die Beförderung gefährlicher Güter auf der Strasse (SDR) entsprechen.
+Strassenfahrzeuge sowie deren Inhalt müssen den Bedingungen der Verordnung vom 17. April 19857 über die
+Beförderung gefährlicher Güter auf der Strasse (SDR) entsprechen.
 Zu Tauchzwecken verwendete Gefässe für Gase der Klassifizierungscode 1A und 1O (RID 2.2.2.1.2 und 2.2.2.1.3)
 müssen alle zweieinhalb Jahre einer Sichtprüfung und alle
 fünf Jahre einer vollständigen wiederkehrenden Prüfung
@@ -157,7 +160,8 @@ wie folgt vorgegangen werden:
 Mit Ausnahme von Stoffen und Gegenständen der Klasse 7
 darf eine entsprechende Sammelbezeichnung verwendet
 werden, sofern dem Frachtbrief eine Liste (z. B. Lieferschein oder Beförderungspapier für Strassentransport) beigeheftet ist, welche die in 5.4.1.1.1 RID vorgeschriebenen
-Angaben enthält. Die Sammelbezeichnung ist mit der Abkürzung «RSD» und dem Hinweis «siehe beil. Liste» zu
+Angaben enthält. Die Sammelbezeichnung ist mit der
+Abkürzung «RSD» und dem Hinweis «siehe beil. Liste» zu
 ergänzen (z. B. «Chemikalien RSD, siehe beil. Liste»). Das
 Anbringen eines Kreuzes im Frachtbrief entfällt.
 Übergangsvorschriften
@@ -168,7 +172,8 @@ dürfen als Grosspackmittel (IBC) für die Beförderung
 dieser Stoffe weiter verwendet werden, sofern sie den
 folgenden Vorschriften des RID entsprechen: 6.5.1.5,
 6.5.1.6.4, 6.5.1.6.5 und 6.5.4.14.
-Die Einrichtungen für die Gaspendelung während des Befüllens und Entleerens der Kesselwagen, abnehmbaren
+Die Einrichtungen für die Gaspendelung während des
+Befüllens und Entleerens der Kesselwagen, abnehmbaren
 Tanks, Tankcontainer und Tankwechselaufbauten (Tankwechselbehälter) sowie von Batteriewagen und MEGC
 (siehe 4.3.2.3.3 RID) gelten als Bedienungsausrüstung des
 Tanks. Diese Einrichtungen müssen bei der erstmaligen
@@ -192,8 +197,8 @@ Gersau dürfen Motorfahrzeuge und ihre Anhänger oder
 andere Transportmittel unter folgender Bedingung auf
 Fährschiffen befördert werden: Diese Fahrzeuge und
 Transportmittel (inklusive Ladegut) müssen den geltenden
-Vorschriften für die Beförderung gefährlicher Güter auf
-den für Motorfahrzeuge geöffneten Strassen entsprechen.
+Vorschriften für die Beförderung gefährlicher Güter auf den
+für Motorfahrzeuge geöffneten Strassen entsprechen.
 
 6
 
