@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Verordnung vom 20. September 1999 über die Zollbegünstigung nach Verwendungszweck (Zollbegünstigungsverordnung, ZBV)"
 short: "ZBV"
 lang: "de"
-version: "2005-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20050201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20050201-de-pdf-a.pdf"
+version: "2005-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20050301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20050301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Zollbegünstigung nach Verwendungszweck
 (Zollbegünstigungsverordnung, ZBV1)
-vom 20. September 1999 (Stand am 8. Februar 2005)
+vom 20. September 1999 (Stand am 15. März 2005)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf den Bundesratsbeschluss vom 21. Juli 19422 betreffend Ermächtigung
@@ -222,7 +222,8 @@ Ziff. I der V des EFD vom 14. Jan. 2004 (AS 2004 453), vom 31. März 2004 (AS 20
 1841), vom 30. April 2004 (AS 2004 2351), vom 28. Mai 2004 (AS 2004 2965), vom
 30. Juni 2004 (AS 2004 3381), vom 30. Aug. 2004 (AS 2004 4127), vom 30. Sept. 2004
 (AS 2004 4349), vom 28. Okt. 2004 (AS 2004 4563), vom 30. Nov. 2004 (AS 2004
-4969), vom 20. Jan. 2005 (AS 2005 501) und vom 28. Jan. 2005 (AS 2005 727).
+4969), vom 20. Jan. 2005 (AS 2005 501), vom 28. Jan. 2005 (AS 2005 727) und vom
+28. Febr. 2005 (AS 2005 1247).
 
 3
 
@@ -587,7 +588,7 @@ frei
 26.––
 1.85
 —.50
-9.50
+8.50
 —.60
 6.—
 1.50
@@ -834,7 +835,7 @@ Ernährung
 10.—
 
 10.—
-18.60
+17.40
 —.60
 
 631.146.31
@@ -2006,6 +2007,8 @@ zur Weiterverarbeitung
 
 2103.
 2103.
+2106.
+2204.
 
 10 99
 
@@ -2014,20 +2017,15 @@ Gärkellerhefen mit einem
 
 10 00
 90 00
+90 30
+29 41
+29 42
 
 Sojasauce
 Gewürzsaucen
-
-2106.
-
 Eiweisshydrolysate und Hefeautolysate
-90 30 Bemerkung:
-Waren aus der Europäischen
-Gemeinschaft Fr. 5.–.
-2204.
 Verarbeitungsweine, weisse oder rote
-29 41
-29 42
+
 2207.
 
 Ethylalkohol, nicht denaturiert, mit
@@ -2066,25 +2064,12 @@ Produktename gemäss Bewilligung der
 Eidg. Forschungsanstalt für Nutztiere
 und Milchwirtschaft9 anzugeben.
 
-Zollansatz
-Fr. je 100 kg
-brutto
-
-1.—
-
-1.—
-
-10.—
-
 zur Herstellung von
 Produkten der
 Tarifnummer 2103.9000
 zur Weiterverarbeitung
 (Herstellung von
 Suppenwürzen usw.)
-
-10.—
-
 zur Weiterverarbeitung,
 andere als Herstellung
 von alkoholhaltigen
@@ -2111,9 +2096,18 @@ Ziegen-, Schweineund Pferdegattung
 sowie für Kaninchen
 und Hausgeflügel
 
-4.—
+Zollansatz
+Fr. je 100 kg
+brutto
 
+1.—
+
+1.—
+
+10.—
+10.—
 20.—
+4.—
 
 18.—
 
