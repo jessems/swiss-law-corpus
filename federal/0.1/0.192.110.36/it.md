@@ -4,8 +4,8 @@ sr: "0.192.110.36"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/248"
 title: "Sesto Protocollo addizionale del 5 marzo 1996 all'Accordo generale concernente i privilegi e le immunità del Consiglio d'Europa"
 lang: "it"
-version: "1998-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/248/19981101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-248-19981101-it-pdf-a.pdf"
+version: "2003-07-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/248/20030728/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-248-20030728-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,10 +16,10 @@ Sesto Protocollo addizionale
 all’Accordo generale concernente i privilegi e le immunità
 del Consiglio d’Europa
 Concluso a Strasburgo il 5 marzo 1996
-Firmato dalla Svizzera il 28 agosto 19982
+Firmato dalla Svizzera il 27 agosto 19982
 Entrato in vigore per la Svizzera il 1° novembre 1998
 
-(Stato 27 giugno 2000)
+(Stato 5 agosto 2003)
 
 Gli Stati membri del Consiglio d’Europa, firmatari del presente Protocollo,
 vista la Convenzione per la salvaguardia dei diritti dell’uomo e delle libertà fondamentali3, firmata a Roma il 4 novembre 1950 (di seguito denominata «la Convenzione»);
@@ -40,8 +40,7 @@ internazionale ai rappresentanti diplomatici.
 
 RU 2000 1650
 1
-Il testo originale è pubblicato sotto lo stesso numero nell'ediz. franc. della presente
-Raccolta
+Il testo originale è pubblicato sotto lo stesso numero nell’ediz. franc. della presente Raccolta
 2
 Senza riserva di ratifica.
 3
@@ -140,8 +139,7 @@ per quanto concerne ogni territorio indicato nella stessa dichiarazione, mediant
 
 Organizzazioni internazionali
 
-giorno del mese successivo allo scadere di un periodo di un mese dopo la data di
-ricezione della notifica da parte del Segretario generale.
+giorno del mese successivo allo scadere di un periodo di un mese dopo la data di ricezione della notifica da parte del Segretario generale.
 Art. 10
 Il Segretario generale del Consiglio d’Europa notifica agli Stati membri del Consiglio d’Europa:
 a.
@@ -173,22 +171,29 @@ certificata conforme a ciascuno degli Stati membri del Consiglio d’Europa.
 
 Privilegi e immunità del Consiglio d’Europa Sesto Protocollo addizionale
 
-Campo d'applicazione del sesto protocollo addizionale il 1° maggio 2000
+Campo d’applicazione del sesto protocollo addizionale il
+28 luglio 2003
 Stati partecipanti
 
-Ratificazione
-Firma senza riserva
-di ratificazione (F)
+Ratifica
+Firmato senza riserva di
+ratificazione (F)
 
 Albania
 Andorra
+Armenia
 Austria
+Belgio
+Bulgaria
 Cipro
 Croazia
 Danimarca
 Estonia
 Finlandia
-Francia9
+Francia*
+Georgia
+Germania
+Grecia
 Irlanda
 Islanda
 Italia
@@ -196,134 +201,231 @@ Lettonia
 Liechtenstein
 Lituania
 Lussemburgo
+Macedonia
+Malta
+Marocco
+Moldova*
 Norvegia
-Paesi Bassi10
+Paesi Bassi
+Antille olandesi
+Aruba
+Polonia
+Regno Unito*
+Repubblica Ceca
 Romania
+Russia
+Slovacchia
+Slovenia
 Spagna
 Svezia
-Svizzera
-Repubblica Ceca
-Ungheria
 
 4 giugno
 24 novembre
+18 giugno
 15 luglio
+29 giugno
+31 maggio
 9 febbraio
 11 ottobre
 28 agosto
 16 dicembre
 19 giugno
 17 novembre
+20 giugno
+2 ottobre
+19 marzo 2001
 28 ottobre
-4 novembre
+5 giugno
 3 novembre
 15 gennaio
-20 dicembre
+24 giugno
 22 giugno
 5 agosto
-30 ottobre
+29 novembre
+3 luglio
+12 ottobre
+27 giugno
+22 maggio
 21 gennaio
+21 gennaio
+21 gennaio
+24 gennaio
+9 novembre
+24 giugno
 9 aprile
+10 maggio
+24 novembre
+29 novembre
 21 gennaio
 2 luglio
-27 agosto
-24 giugno
-1° aprile
 
 Entrata in vigore
 
 1998 F
 1998
+2002
 1998
+2000
+2001
 2000
 1997
 1998
 1998
 1998
 1998
+2000
+2001
 1998
 1998
 1997
 1998 F
-1999
+1998
 1999
 1998
-1998 F
+2002
+2002
+1999
+2001
+1998
 1997
-1999
-1999
+1997
+1997
+2003
+2001
 1998
-1998 F
-1998
+1999
+2001
+1999
+2001
+1999
 1998
 
 1° novembre
 25 dicembre
+19 luglio
 1° novembre
-12 marzo
+30 luglio
+1° luglio
+10 marzo
 1° novembre
 1° novembre
 17 gennaio
 1° novembre
 18 dicembre
+21 luglio
+3 novembre
+20 aprile
 1° novembre
-5 dicembre
+1° dicembre
 1° novembre
 1° novembre
-21 gennaio
+1° dicembre
 1° ottobre
 1° novembre
+30 dicembre
+4 agosto
+1° dicembre
+28 luglio
+1° dicembre
 1° novembre
+1° novembre
+1° novembre
+25 febbraio
+10 dicembre
 1° novembre
 10 maggio
+11 giugno
+25 dicembre
+30 dicembre
 22 febbraio
 1° novembre
-1° novembre
-1° novembre
-1° novembre
 
 1998
 1998
+2002
 1998
+2000
+2001
 2000
 1998
 1998
 1999
 1998
 1998
-1998
-1998
-1998
-1998
 2000
+2001
+2001
+1998
+1999
+1998
+1998
+1999
+1999
+1998
+2002
+2002
+1999
+2001
 1999
 1998
 1998
 1998
+2003
+2001
+1998
 1999
+2001
+1999
+2001
 1999
 1998
-1998
+5
+
+0.192.110.36
+
+Organizzazioni internazionali
+
+Stati partecipanti
+
+Ratifica
+Firmato senza riserva di
+ratificazione (F)
+
+Svizzera
+Ungheria
+
+14 maggio
+1° aprile
+
+*
+
+Entrata in vigore
+
 1998
 1998
 
-Dichiarazione
+1° dicembre
+1° novembre
+
+1999
+1998
+
+Riserva e dichiarazioni vedi qui appresso
+
+Dichiarazioni
 Francia
 La Repubblica francese dichiara di interpretare, conformemente alla propria prassi
 usuale in materia di esenzioni fiscali e doganali accordate ai rappresentanti diplomatici, l’articolo 1 in fine del Protocollo, come non applicabile ai propri cittadini né
 ai «dimoranti permanenti» sul proprio territorio in quanto accorda dette esenzioni
 considerando i giudici al pari dei rappresentanti diplomatici.
+Moldova
+La Repubblica di Moldova dichiara che il Sesto Protocollo non sarà applicato al
+territorio de facto controllato dalle autorità dell’autoproclamata Repubblica di
+Transnistria, fino alla soluzione definitiva del conflitto in tale regione.
 
-9
-10
-
-Dichiarazione, vedere qui di seguito.
-Per il Regno in Europa, le Antille Olandesi e Aruba.
-
-5
-
-0.192.110.36
+Riserva
+Regno Unito
+Fintanto che non sarà stata adottata la legislazione necessaria, il Regno Unito si riserva il diritto di non applicare l’articolo 1 del Sesto Protocollo ai coniugi e ai figli
+minori dei giudici.
 
 6
-
-Organizzazioni internazionali

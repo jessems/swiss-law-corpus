@@ -4,22 +4,23 @@ sr: "0.192.110.36"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/248"
 title: "Sechstes Zusatzprotokoll vom 5. März 1996 zum Allgemeinen Abkommen über die Vorrechte und Immunitäten des Europarates"
 lang: "de"
-version: "1998-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/248/19981101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-248-19981101-de-pdf-a.pdf"
+version: "2003-07-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/248/20030728/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-248-20030728-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 Übersetzung1
 
 0.192.110.36
+
 Sechstes Zusatzprotokoll
 zum Allgemeinen Abkommen über die Vorrechte
 und Immunitäten des Europarates
 Abgeschlossen in Strassburg am 5. März 1996
-Von der Schweiz unterzeichnet am 28. August 19982
+Von der Schweiz unterzeichnet am 27. August 19982
 In Kraft getreten für die Schweiz am 1. November 1998
 
-(Stand am 27. Juni 2000)
+(Stand am 5. August 2003)
 
 Die Mitgliedstaaten des Europarats, die dieses Protokoll unterzeichnen,
 im Hinblick auf die am 4. November 19503 in Rom unterzeichnete Konvention zum
@@ -27,27 +28,20 @@ Schutze der Menschenrechte und Grundfreiheiten (im Folgenden als «Konvention»
 bezeichnet);
 im Hinblick auf das am 11. Mai 19944 in Strassburg unterzeichnete Protokoll Nr. 11
 zur Konvention über die Umgestaltung des durch die Konvention eingeführten
-Kontrollmechanismus (im Folgenden als «Protokoll Nr. 11 zur Konvention»
-bezeichnet), mit dem ein ständiger Europäischer Gerichtshof für Menschenrechte
-(im Folgenden, als «Gerichtshof» bezeichnet) errichtet wird, der die Europäische
-Kommission und den Europäischen Gerichtshof für Menschenrechte ersetzt;
+Kontrollmechanismus (im Folgenden als «Protokoll Nr. 11 zur Konvention» bezeichnet), mit dem ein ständiger Europäischer Gerichtshof für Menschenrechte (im
+Folgenden, als «Gerichtshof» bezeichnet) errichtet wird, der die Europäische Kommission und den Europäischen Gerichtshof für Menschenrechte ersetzt;
 ferner im Hinblick auf Artikel 51 der Konvention, der vorsieht, dass die Richter bei
 der Ausübung ihres Amtes die Vorrechte und Immunitäten geniessen, die in Artikel 40 der Satzung des Europarats und den auf Grund jenes Artikels geschlossenen
 Übereinkünften vorgesehen sind;
-eingedenk des am 2. September 1949 in Paris unterzeichneten Allgemeinen
-Abkommens über die Vorrechte und Immunitäten des Europarates5 (im Folgenden
-als «Allgemeines Abkommen» bezeichnet) und des Zweiten6, Vierten7 und Fünften8
+eingedenk des am 2. September 1949 in Paris unterzeichneten Allgemeinen Abkommens über die Vorrechte und Immunitäten des Europarates5 (im Folgenden als
+«Allgemeines Abkommen» bezeichnet) und des Zweiten6, Vierten7 und Fünften8
 Protokolls dazu;
 in der Erwägung, dass ein neues Protokoll zum Allgemeinen Abkommen angebracht
 ist, um den Richtern des Gerichtshofs Vorrechte und Immunitäten zu gewähren,
 haben Folgendes vereinbart:
-Art. 1
-Ausser den in Artikel 18 des Allgemeinen Abkommens vorgesehenen Vorrechten
-und Immunitäten geniessen die Richter für sich selbst, ihre Ehegatten und minder-
 
 AS 2000 1650
-Der französischen Originaltext findet sich unter der gleichen Nummer in der
-entsprechenden Ausgabe dieser Sammlung.
+Der französischen Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
 2
 Ohne Ratifikationsvorbehalt.
 3
@@ -70,12 +64,13 @@ SR 0.192.110.35
 
 Internationale Organisationen
 
-jährigen Kinder die Vorrechte, Immunitäten, Befreiungen und Erleichterungen, die
+Art. 1
+Ausser den in Artikel 18 des Allgemeinen Abkommens vorgesehenen Vorrechten
+und Immunitäten geniessen die Richter für sich selbst, ihre Ehegatten und minderjährigen Kinder die Vorrechte, Immunitäten, Befreiungen und Erleichterungen, die
 nach dem Völkerrecht diplomatischen Vertretern gewährt werden.
 Art. 2
-Im Sinne dieses Protokolls bezeichnet der Ausdruck «Richter» sowohl die nach
-Artikel 22 der Konvention gewählten Richter als auch jeden nach Artikel 27
-Absatz 2 der Konvention von einem beteiligten Staat bestellten Richter ad hoc.
+Im Sinne dieses Protokolls bezeichnet der Ausdruck «Richter» sowohl die nach Artikel 22 der Konvention gewählten Richter als auch jeden nach Artikel 27 Absatz 2
+der Konvention von einem beteiligten Staat bestellten Richter ad hoc.
 Art. 3
 Um den Richtern bei der Ausübung ihres Amtes volle Redefreiheit und Unabhängigkeit zu sichern, wird ihnen auch nach Ablauf ihrer Amtszeit Immunität von der
 Gerichtsbarkeit in Bezug auf ihre mündlichen und schriftlichen Äusserungen sowie
@@ -97,20 +92,19 @@ ohne Beeinträchtigung des Zwecks, für den sie gewährt wird, aufgehoben werden
 kann.
 (4) Der Generalsekretär des Europarats ist befugt, mit Zustimmung des Präsidenten
 des Gerichtshofs die Immunität anderer Mitarbeiter der Kanzlei nach Artikel 19 des
-Allgemeinen Abkommens und unter gebührender Berücksichtigung der in Absatz 3
-genannten Erwägungen aufzuheben.
-
 2
 
 Vorrechte und Immunitäten des Europarates Sechstes Zusatzprotokoll
 
 0.192.110.36
 
+Allgemeinen Abkommens und unter gebührender Berücksichtigung der in Absatz 3
+genannten Erwägungen aufzuheben.
 Art. 6
 (1) Schriftstücke und Papiere des Gerichtshofs, der Richter und der Kanzlei sind,
 soweit sie sich auf die Tätigkeit des Gerichtshofs beziehen, unverletzlich.
-(2) Der amtliche Schriftwechsel und die sonstigen amtlichen Mitteilungen des
-Gerichtshofs, der Richter und der Kanzlei dürfen nicht zurückgehalten oder der Zensur unterworfen werden.
+(2) Der amtliche Schriftwechsel und die sonstigen amtlichen Mitteilungen des Gerichtshofs, der Richter und der Kanzlei dürfen nicht zurückgehalten oder der Zensur
+unterworfen werden.
 Art. 7
 Dieses Protokoll liegt für die Mitgliedstaaten des Europarats, die das Allgemeine
 Abkommen unterzeichnet haben, zur Unterzeichnung auf; sie können ihre Zustimmung, gebunden zu sein, ausdrücken,
@@ -137,8 +131,6 @@ Art. 9
 (1) Jeder Staat kann bei der Unterzeichnung ohne Vorbehalt der Ratifikation, bei der
 Ratifikation oder jederzeit danach durch eine an den Generalsekretär des Europarats
 gerichtete Notifikation erklären, dass dieses Protokoll auf alle oder einzelne Hoheitsgebiete Anwendung findet, für deren internationale Beziehungen er verantwortlich ist und in denen die Konvention und die Protokolle dazu Anwendung finden.
-(2) Das Protokoll findet ab dem dreissigsten Tag nach Eingang der genannten Notifikation beim Generalsekretär des Europarats auf das oder die in der Erklärung
-bezeichneten Hoheitsgebiete Anwendung.
 
 3
 
@@ -146,8 +138,8 @@ bezeichneten Hoheitsgebiete Anwendung.
 
 Internationale Organisationen
 
-(3) Jede nach Absatz 1 abgegebene Erklärung kann in Bezug auf jedes darin
-bezeichnete Hoheitsgebiet durch eine an den Generalsekretär gerichtete Notifikation
+(2) Das Protokoll findet ab dem dreissigsten Tag nach Eingang der genannten Notifikation beim Generalsekretär des Europarats auf das oder die in der Erklärung bezeichneten Hoheitsgebiete Anwendung.
+(3) Jede nach Absatz 1 abgegebene Erklärung kann in Bezug auf jedes darin bezeichnete Hoheitsgebiet durch eine an den Generalsekretär gerichtete Notifikation
 zurückgenommen oder geändert werden. Die Rücknahme oder Änderung wird am
 ersten Tag des Monats wirksam, der auf einen Zeitabschnitt von einem Monat nach
 Eingang der Notifikation beim Generalsekretär folgt.
@@ -173,8 +165,9 @@ diesem Protokoll.
 
 Zu Urkund dessen haben die hierzu gehörig befugten Unterzeichneten dieses Protokoll unterschrieben.
 Geschehen zu Strassburg am 5. März 1996 in englischer und französischer Sprache,
-wobei jeder Wortlaut gleichermassen verbindlich ist, in einer Urschrift, die im
-Archiv des Europarats hinterlegt wird. Der Generalsekretär des Europarats übermittelt allen Mitgliedstaaten des Europarats beglaubigte Abschriften.
+wobei jeder Wortlaut gleichermassen verbindlich ist, in einer Urschrift, die im Archiv des Europarats hinterlegt wird. Der Generalsekretär des Europarats übermittelt
+allen Mitgliedstaaten des Europarats beglaubigte Abschriften.
+
 (Es folgen die Unterschriften)
 
 4
@@ -183,7 +176,7 @@ Archiv des Europarats hinterlegt wird. Der Generalsekretär des Europarats über
 
 Vorrechte und Immunitäten des Europarates Sechstes Zusatzprotokoll
 
-Geltungsbereich des Sechsten Zusatzprotokolls am 1. Mai 2000
+Geltungsbereich des Zusatzprotokolls am 28. Juli 2003
 Vertragsstaaten
 
 Ratifikation
@@ -194,10 +187,16 @@ Inkrafttreten
 
 Albanien
 Andorra
+Armenien
+Belgien
+Bulgarien
 Dänemark
+Deutschland
 Estland
 Finnland
-Frankreich9
+Frankreich*
+Georgien
+Griechenland
 Irland
 Island
 Italien
@@ -206,26 +205,47 @@ Lettland
 Liechtenstein
 Litauen
 Luxemburg
-Niederlande10
+Malta
+Marokko
+Mazedonien
+Moldau*
+Niederlande
+Aruba
+Niederländische Antillen
 Norwegen
 Österreich
+Polen
 Rumänien
+Russland
 Schweden
 Schweiz
+Slowakei
+Slowenien
 Spanien
 Tschechische Republik
 Ungarn
-Zypern
 
 4. Juni
 1998 U
 24. November 1998
+18. Juni
+2002
+29. Juni
+2000
+31. Mai
+2001
 28. August
 1998
+2. Oktober
+2001
 16. Dezember 1998
 19. Juni
 1998
 17. November 1998
+20. Juni
+2000
+19. März
+2001
 28. Oktober
 1998
 4. November 1998
@@ -239,34 +259,60 @@ Zypern
 1999
 5. August
 1998
+3. Juli
+2002
+12. Oktober
+1999
+29. November 2002
+27. Juni
+2001
+21. Januar
+1997
+21. Januar
+1997
 21. Januar
 1997
 30. Oktober
 1998
 15. Juli
 1998
+24. Januar
+2003
 9. April
 1999
+10. Mai
+2001
 2. Juli
 1998
 27. August
 1998 U
+24. November 1999
+29. November 2001
 21. Januar
 1999
 24. Juni
 1998
 1. April
 1998
-9. Februar
-2000
 
 1. November 1998
 25. Dezember 1998
+19. Juli
+2002
+30. Juli
+2000
+1. Juli
+2001
 1. November 1998
+3. November 2001
 17. Januar
 1999
 1. November 1998
 18. Dezember 1998
+21. Juli
+2000
+20. April
+2001
 1. November 1998
 5. Dezember 1998
 1. November 1998
@@ -277,36 +323,68 @@ Zypern
 1. Oktober
 1999
 1. November 1998
+4. August
+2002
+1. Dezember 1999
+30. Dezember 2002
+28. Juli
+2001
 1. November 1998
 1. November 1998
 1. November 1998
+1. November 1998
+1. November 1998
+25. Februar
+2003
 10. Mai
 1999
+11. Juni
+2001
 1. November 1998
 1. November 1998
+25. Dezember 1999
+30. Dezember 2001
 22. Februar
 1999
 1. November 1998
 1. November 1998
-10. März
-2000
-
-Erklärung
-Frankreich
-Die Französische Republik erklärt, den Artikel 1 in fine des Protokolls gemäss ihrer
-üblichen, diplomatischen Gesandten gewährten Steuer- und Zollbefreiungspraxis,
-insofern er solche Befreiungen durch die Gleichstellung der Richter mit den diplomatischen Gesandten gewährt, als weder auf ihre Staatsangehörigen noch auf ständige Aufenthalter in ihrem Hoheitsgebiet anwendbar auszulegen.
-
-9
-10
-
-Erklärung, siehe hiernach.
-Für das Königreich in Europa, die niederländischen Antillen und Aruba.
 
 5
 
 0.192.110.36
 
-6
-
 Internationale Organisationen
+
+Vertragsstaaten
+
+Ratifikation
+Unterschrift ohne
+Ratifikationsvorbehalt (U)
+
+Inkrafttreten
+
+Vereinigtes Königreich*
+Zypern
+
+9. November 2001
+9. Februar
+2000
+
+10. Dezember 2001
+10. März
+2000
+
+* Vorbehalt und Erklärungen, siehe hiernach.
+
+Vorbehalt und Erklärungen
+Frankreich
+Die Französische Republik erklärt, den Artikel 1 in fine des Protokolls gemäss ihrer
+üblichen, diplomatischen Gesandten gewährten Steuer- und Zollbefreiungspraxis,
+insofern er solche Befreiungen durch die Gleichstellung der Richter mit den diplomatischen Gesandten gewährt, als weder auf ihre Staatsangehörigen noch auf ständige Aufenthalter in ihrem Hoheitsgebiet anwendbar auszulegen.
+Moldau
+Die Republik Moldau erklärt, dass das 6. Protokoll nicht auf dem von den Organen
+der selbstproklamierten Republik Transnistrien tatsächlich kontrollierten Hoheitsgebiet angewendet wird, bis der Konflikt in der Region endgültig gelöst ist.
+Vereinigtes Königreich
+Solange die nötige Rechtsetzung nicht geregelt ist, behält sich das Vereinigte Königreich das Recht vor, Art. 1 des 6. Protokolls nicht auf die Ehegatten und minderjährigen Kinder von Richtern anzuwenden.
+
+6
