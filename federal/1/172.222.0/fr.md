@@ -4,8 +4,8 @@ sr: "172.222.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/107"
 title: "Loi fédérale du 23 juin 2000 régissant la Caisse fédérale de pensions (Loi sur la CFP)"
 lang: "fr"
-version: "2003-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/107/20030801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-107-20030801-fr-pdf-a.pdf"
+version: "2004-12-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/107/20041218/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-107-20041218-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ régissant la Caisse fédérale de pensions
 172.222.0
 
 (Loi sur la CFP)
-du 23 juin 2000 (Etat le 22 juillet 2003)
+du 23 juin 2000 (Etat le 28 décembre 2004)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 111, 113 et 173, al. 2, de la Constitution1,
@@ -101,6 +101,7 @@ Organisations affiliées
 
 organisations particulièrement proches de la Confédération.
 2 La conclusion et la résiliation des contrats d’affiliation relèvent de la compétence
+
 de la Commission de la caisse (art. 11). Les décisions de celle-ci sont soumises à
 l’approbation du Conseil fédéral.
 3 Le Conseil fédéral fixe les modalités par voie d’ordonnance; il définit notamment
@@ -141,6 +142,7 @@ Principes
 
 fixée à l’art. 8, al. 1, de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité (LPP)9 sont soumis au système de la primauté des prestations (plan de base).
 2 L’employeur détermine pour son personnel, après avoir consulté la Commission de
+
 la caisse, quelles parts de salaire peuvent être assurées au-delà du montant visé à
 l’al. 1 et quel plan d’assurance, séparé financièrement du plan de base conformément à l’al. 1, s’applique à ces parts de salaire.
 
@@ -184,27 +186,27 @@ de viduité;
 
 c.
 
-à un sixième de la rente de vieillesse ou de la rente d’invalidité pour les
-rentes d’enfant et d’orphelin.
+à un sixième de la rente de vieillesse ou de la rente d’invalidité pour les rentes d’enfant et d’orphelin.
 
 2 Le Conseil fédéral fixe la durée d’assurance complète. Pour les rentes d’invalidité
+
 et de survivant, la durée d’assurance prise en compte est celle que le membre aurait
 atteinte au moment de l’âge réglementaire de la retraite.
 3 Les bénéficiaires de rentes AI qui étaient assurés auprès de la Caisse fédérale de
+
 pensions lorsqu’est survenue l’incapacité de travail dont la cause est à l’origine de
 l’invalidité ont droit à une rente d’invalidité.
 4 Pour autant que l’employeur prenne en charge la totalité de leur financement, des
-rentes d’invalidité peuvent être accordées, dans des cas particuliers, lorsqu’une
-invalidité professionnelle est attestée par des examens médicaux. Le Conseil fédéral
+
+rentes d’invalidité peuvent être accordées, dans des cas particuliers, lorsqu’une invalidité professionnelle est attestée par des examens médicaux. Le Conseil fédéral
 en règle les modalités.
-5 La compensation du renchérissement accordée sur les rentes est calculée d’après le
+5 Sur proposition de la Commission de la caisse, le Conseil fédéral fixe le montant
 
-revenu de la fortune provenant de la réserve mathématique. L’employeur peut
-garantir en tout ou en partie la compensation du renchérissement à ses rentiers. Lorsque le revenu de la fortune disponible pour la compensation du renchérissement ne
-suffit pas à couvrir la compensation garantie, il verse la différence à la caisse. Les
-employeurs au sens de l’art. 3, let. a à c, garantissent à leur personnel la compensation du renchérissement à raison de 50 %.
+de l’adaptation au renchérissement accordée sur les rentes en fonction du revenu de
+la fortune disponible. Sa décision est sans effet pour les anciens employés de la
+Confédération qui, au moment de l’adaptation des rentes, perçoivent une rente d’une
+autre institution de prévoyance.10
 6 Sur présentation d’une demande, la Caisse fédérale de pensions octroie une rente
-
 transitoire au bénéficiaire d’une rente de vieillesse tant qu’il ne perçoit aucune rente
 AVS, mais au plus tard jusqu’à l’âge ordinaire de la retraite. La rente transitoire est
 totalement ou partiellement remboursable.
@@ -213,33 +215,66 @@ sens de l’al. 4, le bénéficiaire obtient un supplément fixe jusqu’à la n
 droit à une rente entière AI ou une rente de vieillesse AVS. L’employeur en assure
 le financement intégral. L’assuré n’est pas tenu de rembourser le supplément fixe.
 
+10
+
+Nouvelle teneur selon le ch. I de la LF du 17 déc. 2004, en vigueur jusqu'au 30 juin 2007
+(RO 2004 5265; FF 2004 5073).
+
 3
 
 172.222.0
-
-Art. 6
+Art. 5a11
 
 Personnel fédéral
 
+Adaptation extraordinaire au renchérissement accordée
+par les employeurs
+
+1 Si les possibilités financières de la Caisse fédérale de pensions ne permettent pas
+
+d’adapter, ou d’adapter suffisamment, les rentes au renchérissement, le Conseil fédéral peut décider d’accorder une adaptation appropriée et extraordinaire au renchérissement sur les rentes du personnel visé à l’art. 1, let. a, b, e et f ainsi que sur celles
+du personnel des unités administratives décentralisées sans personnalité juridique.
+Sa décision est sans effet pour les anciens employés de la Confédération qui, au
+moment de l’adaptation extraordinaire des rentes, perçoivent une rente d’une caisse
+de pensions autre que la Caisse fédérale de pensions ou sont subordonnés à un employeur autre que le Conseil fédéral.
+2 Les employeurs visés à l’art. 3, let. c et d, peuvent accorder à leurs rentiers une
+
+adaptation extraordinaire au renchérissement.
+3 Les employeurs remboursent à la Caisse fédérale de pensions le capital nécessaire
+
+au financement de l’adaptation extraordinaire au renchérissement.
+Art. 6
+
 Cotisations
 
-1 Les cotisations seront fixées de telle sorte que les prestations prévues aux art. 4 et
+1 Les cotisations seront fixées de telle sorte que les prestations prévues aux art. 4 et 5
 
-5 puissent être financées selon les règles techniques régissant les assurances.
-2 Les cotisations périodiques destinées à financer les prestations prévues à l’art. 4,
+puissent être financées selon les règles techniques régissant les assurances.
+2 Les cotisations périodiques destinées à financer les prestations prévues à l’art. 4, al.
 
-al. 1, sont financées à parts égales par l’assuré et par l’employeur. Elles sont échelonnées en fonction de l’âge.
+1, sont financées à parts égales par l’assuré et par l’employeur. Elles sont échelonnées en fonction de l’âge.
 3 Si le gain assuré augmente alors que le taux d’occupation ne change pas, l’assuré
+
 acquitte une cotisation unique dont le montant est fixé en fonction de l’âge.
 L’employeur est tenu de verser une contribution au moins équivalente à la somme
 des cotisations de tous les salariés. Le montant correspondant au surplus d’accroissement de la réserve mathématique est fourni par l’employeur au moment de
 l’augmentation dans la mesure où il ne peut pas être financé par les gains à disposition.
-
 Art. 7
 
 Cotisations volontaires de l’employeur
 
 L’employeur peut verser des cotisations à des fins particulières.
+
+11
+
+4
+
+Introduit par le ch. I de la LF du 17 déc. 2004, en vigueur jusqu'au 30 juin 2007
+(RO 2004 5265; FF 2004 5073).
+
+Caisse fédérale de pensions
+
+172.222.0
 
 Chapitre 3 Mise en œuvre de la prévoyance professionnelle
 Section 1
@@ -255,29 +290,15 @@ ration doté de la personnalité juridique. Elle peut être inscrite au registre
 3 La Caisse fédérale de pensions applique à ses membres la prévoyance profession-
 
 nelle régie par la présente loi. Elle est liée par les dispositions impératives de la
-LPP10 et de la loi du 17 décembre 1993 sur le libre passage11 et est inscrite au registre de la prévoyance professionnelle.
+LPP12 et de la loi du 17 décembre 1993 sur le libre passage13 et est inscrite au registre de la prévoyance professionnelle.
 4 Le Conseil fédéral peut confier d’autres tâches à la Caisse fédérale de pensions
-
 dans la mesure où elles ont un rapport objectif avec le champ d’activité défini par la
 présente loi. La Confédération prend à sa charge les frais qui en résultent.
 5 La
 
 Caisse fédérale de pensions peut déléguer certaines tâches à des tiers, à
 l’exclusion de celles définies aux art. 11, al. 1, et 20, al. 3.
-
-10
-11
-
-4
-
-RS 831.40
-RS 831.42
-
-Caisse fédérale de pensions
-
 Art. 9
-
-172.222.0
 
 Autres institutions de prévoyance
 
@@ -305,6 +326,10 @@ Art. 10
 Organes
 
 Les organes de la Caisse fédérale de pensions sont:
+
+12
+13
+
 a.
 
 la Commission de la caisse;
@@ -313,7 +338,15 @@ b.
 
 la direction.
 
+RS 831.40
+RS 831.42
+
+5
+
+172.222.0
 Art. 11
+
+Personnel fédéral
 
 Commission de la caisse
 
@@ -353,21 +386,13 @@ les séances de la Commission de la caisse et de ses comités.
 2 Elle nomme le personnel.
 3 La direction et le personnel sont soumis à la législation sur le personnel de la
 
-Confédération. Dans le cadre de la prévoyance professionnelle, ils sont assurés
-auprès de la Caisse fédérale de pensions.
-
-5
-
-172.222.0
-
+Confédération. Dans le cadre de la prévoyance professionnelle, ils sont assurés auprès de la Caisse fédérale de pensions.
 Art. 13
-
-Personnel fédéral
 
 Responsabilité
 
 La responsabilité des personnes chargées de la gestion, de l’administration et du
-contrôle est régie par la LPP12.
+contrôle est régie par la LPP14.
 Art. 14
 
 Traitement des données
@@ -376,8 +401,8 @@ Traitement des données
 
 leurs proches qui sont nécessaires à la mise en œuvre de la prévoyance professionnelle.
 2 Dans la mesure où l’exécution de ses tâches l’exige, elle peut traiter les données
-sensibles suivantes:
 
+sensibles suivantes:
 a.
 
 les données en matière de santé;
@@ -390,6 +415,16 @@ poursuites et sanctions administratives ou pénales.
 3 Afin de contrôler les données des assurés, la Caisse fédérale de pensions peut en
 
 particulier comparer ses données électroniques avec celles des institutions nationales
+14
+
+6
+
+RS 831.40
+
+Caisse fédérale de pensions
+
+172.222.0
+
 ou étrangères de prévoyance ou d’assurances sociales, notamment celles de la Caisse
 fédérale de compensation, de la Centrale de compensation, de la Caisse suisse de
 compensation, de l’assurance militaire, de la Caisse nationale suisse d’assurance en
@@ -431,17 +466,7 @@ l’équilibre financier.
 2 Si la Confédération cesse d’accorder des garanties, les mesures d’assainissement
 
 sont ordonnées à partir d’un découvert de 5 %.
-12
-
-6
-
-RS 831.40
-
-Caisse fédérale de pensions
-
 Art. 17
-
-172.222.0
 
 Placement des avoirs et affectation des revenus de la fortune
 
@@ -469,7 +494,13 @@ le volume de liquidités soit suffisant.
 de la fortune; il veille en premier lieu à la constitution des réserves et des provisions
 nécessaires. Si les revenus de la fortune excèdent la part à affecter aux réserves et
 aux provisions, le supplément doit être affecté spécialement à la réserve mathématique en vue de la compensation du renchérissement.
+
+7
+
+172.222.0
 Art. 18
+
+Personnel fédéral
 
 Présentation des comptes
 
@@ -480,8 +511,8 @@ Art. 19
 Recours contre les tiers responsables
 
 Si un tiers provoque un événement donnant droit aux prestations d’assurance, la
-Caisse fédérale de pensions est subrogée, jusqu’à concurrence de ses prestations,
-aux droits de l’ayant droit.
+Caisse fédérale de pensions est subrogée, jusqu’à concurrence de ses prestations, aux
+droits de l’ayant droit.
 
 Section 4
 
@@ -522,16 +553,9 @@ f.
 
 les conditions et modalités d’octroi d’une rente anticipée en vertu du règlement;
 
-7
-
-172.222.0
-
-Personnel fédéral
-
 g.
 
-les conditions et modalités d’octroi d’une rente anticipée en vertu de dispositions autres que celles du règlement et l’obligation pour l’employeur de
-verser des contributions pour les financer;
+les conditions et modalités d’octroi d’une rente anticipée en vertu de dispositions autres que celles du règlement et l’obligation pour l’employeur de verser des contributions pour les financer;
 
 h.
 
@@ -543,18 +567,23 @@ l’obligation de cotiser, en particulier le montant et l’échelonnement des c
 
 j.
 
-les conditions d’octroi d’une rente d’invalidité et les conditions d’octroi
-d’un supplément fixe;
+les conditions d’octroi d’une rente d’invalidité et les conditions d’octroi d’un
+supplément fixe;
 
 k.
 
-les cas dans lesquels des formules d’assurance particulières peuvent être
-arrêtées en accord avec les intéressés.
+les cas dans lesquels des formules d’assurance particulières peuvent être arrêtées en accord avec les intéressés.
 
 3 Le Conseil fédéral peut déléguer à la Commission de la caisse le pouvoir de régle-
 
 mentation que lui confère la loi dans certains domaines. Il peut se réserver la compétence d’approuver ces réglementations.
+8
+
+Caisse fédérale de pensions
+
 Art. 21
+
+172.222.0
 
 Statuts et règlements
 
@@ -586,8 +615,6 @@ arrête le règlement d’organisation et d’exploitation.
 Conseil fédéral.
 3 Les statuts fixent en particulier:
 
-8
-
 a.
 
 les règles applicables au report des frais administratifs;
@@ -618,8 +645,6 @@ g.
 
 les règles actuarielles.
 
-Caisse fédérale de pensions
-
 Chapitre 4
 Section 1
 
@@ -630,8 +655,6 @@ Art. 22
 
 Rentes transitoires et compensation du renchérissement
 
-172.222.0
-
 1 Les personnes dont le gain assuré au sens de l’art. 4, al. 1 et 2, est réduit et qui ont
 
 55 ans révolus lors de l’entrée en vigueur des nouvelles dispositions d’exécution
@@ -641,17 +664,23 @@ peuvent conserver le gain assuré qu’elles avaient jusqu’alors.
 une rente d’invalidité ou un supplément fixe continuent de bénéficier de ces prestations même si elles ne remplissent pas les conditions y donnant droit en vertu de la
 nouvelle législation. Les changements dans l’état de santé des personnes concernées
 sont réservés.
-3 Tant que les placements ne sont pas effectués dans les conditions définies à
+3 Tant
+
+que les placements ne sont pas effectués dans les conditions définies à
 l’art. 24, la Confédération garantit aux retraités visés à l’art. 1, al. 1, let. a, b, e et f,
 une compensation du renchérissement équivalente, en pourcentage, à celle qui est
 accordée au personnel actif de la Confédération.
 
+9
+
+172.222.0
 Art. 23
+
+Personnel fédéral
 
 Assurés soumis au régime transitoire des statuts antérieurs
 
-Les assurés soumis au régime transitoire des statuts en vigueur avant l’entrée en
-vigueur de la présente loi conservent leur statut. Le Conseil fédéral édicte les dispositions transitoires.
+Les assurés soumis au régime transitoire des statuts en vigueur avant l’entrée en vigueur de la présente loi conservent leur statut. Le Conseil fédéral édicte les dispositions transitoires.
 
 Section 2
 
@@ -678,24 +707,37 @@ pensions avant cette échéance.
 4 L’Administration fédérale des finances peut continuer à gérer la fortune de la
 Caisse fédérale de pensions sur mandat de celle-ci au-delà du délai fixé à l’al. 3.
 
-9
-
-172.222.0
-
 Art. 25
-
-Personnel fédéral
 
 Réserves fluctuantes
 
-La Confédération garantit les réserves fluctuantes manquantes à la Caisse fédérale
-de pensions jusqu’à ce qu’elles atteignent 10 % de la réserve mathématique portée
-au bilan d’ouverture ou de la réserve mathématique au sens de l’art. 29, al. 3. Pour
-couvrir des coûts, elle met à contribution les employeurs proportionnellement à la
-réserve mathématique nécessaire compte tenu du nombre de leurs assurés actifs et de
-leurs rentiers. Si leur participation devait avoir des conséquences financières sérieuses pour certains employeurs, la Confédération pourrait renoncer à tout ou partie de
-ces contributions.
+1 La Confédération garantit les réserves pour fluctuations qui manquent à la Caisse
+
+fédérale de pensions jusqu’à ce qu’elles atteignent 10 % de la réserve mathématique
+portée au bilan d’ouverture ou de la réserve mathématique au sens de l’art. 29, al.
+3.15 Pour couvrir des coûts, elle met à contribution les employeurs proportionnellement à la réserve mathématique nécessaire compte tenu du nombre de leurs assurés
+actifs et de leurs rentiers. Si leur participation devait avoir des conséquences financières sérieuses pour certains employeurs, la Confédération pourrait renoncer à tout
+ou partie de ces contributions.
+2 Malgré l’obligation de garantie imposée à la Confédération en vertu de l’al. 1, la
+
+Caisse fédérale de pensions peut accumuler une réserve pour fluctuations avant que
+les autres réserves et provisions nécessaires ne soient constituées complètement.16
+
+15
+16
+
+10
+
+Nouvelle teneur selon le ch. I de la LF du 17 déc. 2004, en vigueur jusqu'au 30 juin 2007
+(RO 2004 5265; FF 2004 5073).
+Introduit par le ch. I de la LF du 17 déc. 2004, en vigueur jusqu'au 30 juin 2007
+(RO 2004 5265; FF 2004 5073).
+
+Caisse fédérale de pensions
+
 Art. 26
+
+172.222.0
 
 Paiement du découvert technique
 
@@ -703,7 +745,7 @@ Paiement du découvert technique
 
 de la répartition définitive, entre les employeurs, du découvert technique de l’ancienne caisse. La Confédération prend en charge la part du découvert technique des
 organisations affilées résultant exclusivement de l’entrée en vigueur de la loi du
-17 décembre 1993 sur le libre passage13.
+17 décembre 1993 sur le libre passage17.
 2 La dette de la Confédération, représentée par le découvert technique au sens de
 
 l’al. 1, est soumise à un intérêt de 4 %. Le Conseil fédéral peut augmenter ce taux
@@ -718,8 +760,7 @@ les modalités de paiement de ce découvert technique à la Caisse fédérale de
 
 4 La Confédération peut prendre en charge tout ou partie du découvert technique de
 
-certaines organisations affiliées, si le paiement a des conséquences financières
-sérieuses pour l’organisation concernée. Le Conseil fédéral fixe les conditions préalables et les limites de cette prise en charge.
+certaines organisations affiliées, si le paiement a des conséquences financières sérieuses pour l’organisation concernée. Le Conseil fédéral fixe les conditions préalables et les limites de cette prise en charge.
 5 La charge que représente pour la Confédération le paiement du découvert techni-
 
 que est portée à l’actif du bilan; elle est amortie les années suivantes par inscription
@@ -729,20 +770,9 @@ au débit du compte de pertes et profits.
 un découvert technique à charge de la Confédération. Pour couvrir des coûts, elle
 met à contribution les employeurs proportionnellement à la réserve mathématique
 nécessaire compte tenu du nombre de leurs assurés actifs et de leurs rentiers. Si leur
-participation devait avoir des conséquences financières sérieuses pour certains
-employeurs, la Confédération pourrait renoncer à tout ou partie de ces contributions.
-
-13
-
-10
-
-RS 831.42
-
-Caisse fédérale de pensions
+participation devait avoir des conséquences financières sérieuses pour certains employeurs, la Confédération pourrait renoncer à tout ou partie de ces contributions.
 
 Section 3
-
-172.222.0
 
 Compétences
 
@@ -751,6 +781,16 @@ Le Conseil fédéral exerce les compétences de la Commission de la caisse penda
 deux ans au plus après l’entrée en vigueur de la présente loi. Il peut déléguer certaines compétences à la direction de la Caisse fédérale de pensions. La Commission de
 la caisse doit être entendue avant l’adoption des dispositions d’exécution, des statuts
 et des règlements et avant la prise de décisions importantes.
+
+17
+
+RS 831.42
+
+11
+
+172.222.0
+
+Personnel fédéral
 
 Section 4
 
@@ -789,9 +829,9 @@ il fait procéder à l’inscription de la Caisse fédérale de pensions au regi
 la prévoyance professionnelle.
 
 3 L’établissement reprend la qualité d’employeur dans les rapports de travail et de
+
 service existants. La reprise des rapports de travail et de service existants de
 l’ancienne caisse par la Caisse fédérale de pensions peut se dérouler de manière progressive. Le Conseil fédéral en règle les modalités.
-
 Art. 29
 
 Transfert des rapports de prévoyance
@@ -803,22 +843,17 @@ Caisse fédérale de pensions ou à une autre caisse de pensions, les assurés r
 soumis aux statuts de l’ancienne caisse.
 2 Il règle le transfert de tous les assurés dont les employeurs ont quitté l’ancienne
 caisse et de ceux qui n’ont plus d’employeurs.
-
-11
-
-172.222.0
-
-Personnel fédéral
-
 3 Le moment venu, il retire de l’ancienne caisse la réserve mathématique correspon-
 
-dante et la transfère à la Caisse fédérale de pensions. Lors du transfert, la valeur
-actuelle de chaque prestation acquise est inscrite au compte individuel de chaque
-assuré.
+dante et la transfère à la Caisse fédérale de pensions. Lors du transfert, la valeur actuelle de chaque prestation acquise est inscrite au compte individuel de chaque assuré.
 4 Le Conseil fédéral dissout l’ancienne caisse après la sortie de dernier employeur et
 
 du dernier assuré sans employeur au sens de l’al. 2. Avec la dissolution de cette
 caisse, il ordonne sa radiation du registre de la prévoyance professionnelle.
+
+12
+
+Caisse fédérale de pensions
 
 Chapitre 5
 
@@ -828,59 +863,54 @@ Art. 30
 
 Abrogation des statuts de la Caisse fédérale de pensions
 
-L’abrogation des statuts de la Caisse fédérale de pensions du 24 août 199414 par le
+172.222.0
+
+L’abrogation des statuts de la Caisse fédérale de pensions du 24 août 199418 par le
 Conseil fédéral est approuvée.
 Art. 31
 
 Modification du droit en vigueur
 
-1. Statut des fonctionnaires du 30 juin 192715
+1. Statut des fonctionnaires du 30 juin 192719
 Art. 48, al. 1 à 5ter
 Abrogés
-2. Loi fédérale du 6 octobre 1989 sur les finances de la Confédération16
+2. Loi fédérale du 6 octobre 1989 sur les finances de la Confédération20
 Préambule
 ...
 Art. 36, al. 4
 ...
-
-14
-15
-16
-
-12
-
-RS 172.222.1
-RS 172.221.10
-RS 611.0. Les modifications mentionnées ci-dessous sont insérées dans ladite loi
-
-Caisse fédérale de pensions
-
-172.222.0
-
-3. Loi du 30 avril 1997 sur l’organisation de la Poste17
+3. Loi du 30 avril 1997 sur l’organisation de la Poste21
 Préambule
 ...
 Art. 15, al. 1, dernière phrase
 ...
+
+18
+19
+20
+21
+
+[RO 1995 533 3705, 1999 2450 2451. RO 2004 301 art. 1]
+RS 172.221.10
+RS 611.0. Les modifications mentionnées ci-dessous sont insérées dans ladite loi
+RS 783.1. Les modifications mentionnées ci-dessous sont insérées dans ladite loi
+
+13
+
+172.222.0
 Art. 32
+
+Personnel fédéral
 
 Référendum et entrée en vigueur
 
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er mars 200118
+Date de l’entrée en vigueur: 1er mars 200122
 
-17
-18
-
-RS 783.1. Les modifications mentionnées ci-dessous sont insérées dans ladite loi
-ACF du 21 fév. 2001 (RO 2001 719)
-
-13
-
-172.222.0
+22
 
 14
 
-Personnel fédéral
+ACF du 21 fév. 2001 (RO 2001 719)
