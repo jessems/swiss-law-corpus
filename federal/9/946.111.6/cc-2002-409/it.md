@@ -4,8 +4,8 @@ sr: "946.111.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/409"
 title: "Ordinanza del DFE del 19 agosto 2002 concernente la classificazione dei Paesi importatori nelle categorie di Paesi stabilite in relazione alla garanzia dei rischi delle esportazioni"
 lang: "it"
-version: "2002-11-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/409/20021102/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-409-20021102-it-pdf-a.pdf"
+version: "2003-01-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/409/20030124/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-409-20030124-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza del DFE
 concernente la classificazione dei Paesi importatori
 nelle categorie di Paesi stabilite in relazione alla garanzia
 dei rischi delle esportazioni
-del 19 agosto 2002 (Stato 24 dicembre 2002)
+del 19 agosto 2002 (Stato 18 febbraio 2003)
 
 Il Dipartimento federale dell’economia (DFE),
 visto l’articolo 16 capoverso 5 dell’ordinanza del 15 giugno 19981 sulla garanzia
@@ -90,7 +90,6 @@ Cina
 Cipro
 Colombia
 Comore
-Congo
 
 AF
 AL
@@ -133,7 +132,6 @@ CN
 CY
 CO
 KM
-CG
 
 7
 7
@@ -176,13 +174,13 @@ CG
 3
 5
 7
-7
 
 3
 
 2
 
-Aggiornato dal n. I dell’O del DFE del 1° nov. 2002 (RU 2002 4348).
+Aggiornato dal n. I dell’O del DFE del 1° nov. 2002 (RU 2002 4348) e dal n. I dell’O del
+DFE del 23 gen. 2003 (RU 2003 359).
 
 Classificazione dei Paesi importatori nelle categorie di Paesi stabilite
 in relazione alla garanzia dei rischi delle esportazioni
@@ -193,6 +191,7 @@ Abbreviazione:
 
 Categoria di Paesi:
 
+Congo
 Corea (Nord)
 Corea (Sud)
 Costa d’Avorio
@@ -237,8 +236,8 @@ India
 Indonesia
 Iraq
 Iran
-Irlanda
 
+CG
 KP
 KR
 CI
@@ -283,8 +282,8 @@ IN
 ID
 IQ
 IR
-IE
 
+7
 7
 2
 7
@@ -329,7 +328,6 @@ IE
 6
 7
 4
-1
 
 946.111.6
 
@@ -345,6 +343,7 @@ Abbreviazione:
 
 Categoria di Paesi:
 
+Irlanda
 Islanda
 Isole Maldive
 Isole Salomon
@@ -390,8 +389,8 @@ Norvegia
 Nuova Zelanda
 Oman
 Paesi Bassi
-Pakistan
 
+IE
 IS
 MV
 SB
@@ -437,8 +436,8 @@ NO
 NZ
 OM
 NL
-PK
 
+1
 1
 5
 7
@@ -452,12 +451,12 @@ PK
 2
 7
 6
-4
+3
 7
 7
 7
 1
-4
+3
 1
 2
 7
@@ -484,7 +483,6 @@ PK
 1
 3
 1
-7
 
 4
 
@@ -497,6 +495,7 @@ Abbreviazione:
 
 Categoria di Paesi:
 
+Pakistan
 Panama
 Papua-Nuova Guinea
 Paraguay
@@ -541,8 +540,8 @@ Thailandia
 Togo
 Trinidad e Tobago
 Tunisia
-Turchia
 
+PK
 PA
 PG
 PY
@@ -587,8 +586,8 @@ TH
 TG
 TT
 TN
-TR
 
+7
 4
 5
 6
@@ -604,7 +603,7 @@ TR
 5
 3
 1
-6
+5
 7
 5
 5
@@ -633,7 +632,6 @@ TR
 7
 2
 3
-6
 
 946.111.6
 
@@ -649,6 +647,7 @@ Abbreviazione:
 
 Categoria di Paesi:
 
+Turchia
 Turkmenistan
 Tuvalu
 Ucraina
@@ -663,6 +662,7 @@ Yemen
 Zambia
 Zimbabwe
 
+TR
 TM
 TV
 UA
@@ -677,6 +677,7 @@ YE
 ZM
 ZW
 
+6
 7
 6
 7
