@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/1377_1377_1377"
 title: "Verordnung vom 12. April 1995 über die Beiträge des Bundes zur Prämienverbilligung in der Krankenversicherung (VPVK)"
 short: "VPVK"
 lang: "de"
-version: "2002-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1377_1377_1377/20020601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1377_1377_1377-20020601-de-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1377_1377_1377/20030101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1377_1377_1377-20030101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 über die Beiträge des Bundes
 zur Prämienverbilligung in der Krankenversicherung
 (VPVK)1
-vom 12. April 1995 (Stand am 14. Mai 2002)
+vom 12. April 1995 (Stand am 10. Dezember 2002)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 66 und 96 des Bundesgesetzes über die Krankenversicherung
@@ -32,9 +32,9 @@ Art. 2
 
 Bundes- und Kantonsbeitrag
 
-1 Der Höchstbetrag des Anteils jedes Kantons ergibt sich aus der Aufteilung des ge-
+1 Der Höchstbetrag des Anteils jedes Kantons ergibt sich aus der Aufteilung des
 
-samten Bundesbeitrages aufgrund des Verteilungsschlüssels nach Artikel 3.
+gesamten Bundesbeitrages aufgrund des Verteilungsschlüssels nach Artikel 3.
 2 Die von den Kantonen aus eigenen Mitteln zu erbringenden Beiträge werden auf-
 
 grund der Höchstbeträge nach Absatz 1 festgesetzt.
@@ -112,11 +112,13 @@ Berechnungsgrundlagen
 1 Für die Wohnbevölkerung der Kantone sind die Zahlen der letzten Erhebung über
 
 die mittlere Wohnbevölkerung massgebend.
-1bis Für die Anzahl versicherter Grenzgänger und Grenzgängerinnen und deren Fa-
+1bis Für
 
-milienangehörige nach Artikel 3 Absatz 1 Buchstabe c sind die Zahlen der letzten
+die Anzahl versicherter Grenzgänger und Grenzgängerinnen und deren
+Familienangehörige nach Artikel 3 Absatz 1 Buchstabe c sind die Zahlen der letzten
 Erhebung bei den Versicherern gemäss Statistikbogen des Bundesamtes für Sozialversicherung (BSV) massgebend. Das BSV gibt der Eidgenössischen Finanzverwaltung (EFV) diese Zahlen je Kanton im Hinblick auf die Veröffentlichung der
-Höchst- bzw. Mindestbeträge der Bundes- bzw. Kantonsbeiträge nach Absatz 4 bekannt.11
+Höchst- bzw. Mindestbeträge der Bundes- bzw. Kantonsbeiträge nach Absatz 4
+bekannt.11
 
 6
 7
@@ -164,9 +166,10 @@ Antrag auf Bundesbeiträge
 das laufende Jahr vorgesehenen Verbilligungsbeiträge auf dem dafür bestimmten
 Formular einzureichen. Sie geben dem BSV die kantonalrechtlichen Bestimmungen
 bekannt, nach denen diese Beiträge ausgerichtet werden.
-2 Kantone, welche die von ihnen zu übernehmenden Beiträge nach Artikel 66 Ab-
+2 Kantone,
 
-satz 5 des Gesetzes kürzen, haben dem BSV den entsprechenden Prozentsatz der
+welche die von ihnen zu übernehmenden Beiträge nach Artikel 66
+Absatz 5 des Gesetzes kürzen, haben dem BSV den entsprechenden Prozentsatz der
 Kürzung mit der Aufstellung nach Absatz 1 mitzuteilen. Das BSV berücksichtigt
 diese Kürzung bei der Auszahlung der Bundesbeiträge.
 Art. 6
@@ -174,18 +177,14 @@ Art. 6
 Auszahlung
 
 Die Bundesbeiträge werden wie folgt ausbezahlt:
-a.
-
-80 Prozent aufgrund der Aufstellung nach Artikel 5 Absatz 1 in drei Raten
+a.15 77 Prozent aufgrund der Aufstellung nach Artikel 5 Absatz 1 in drei Raten
 im laufenden Jahr;
-
 b.
-
-die restlichen Beiträge in der Regel spätestens drei Monate nach Eingang der
-Schlussabrechnung im folgenden Jahr.
 
 Art. 7
 
+die restlichen Beiträge in der Regel spätestens drei Monate nach Eingang der
+Schlussabrechnung im folgenden Jahr.
 Abrechnung
 
 1 Die Abrechnung über die Bundes- und Kantonsbeiträge erstreckt sich jeweils auf
@@ -199,21 +198,23 @@ Formular, welches insbesondere Angaben bezüglich Anzahl, Geschlecht, Alter, Ein
 
 Gemeinden überlassen, haben die Abrechnungen der Gemeinden zu überprüfen und
 zuhanden des BSV nach dessen Weisungen zusammenzufassen.
-
 12
 13
 14
+15
 
 SR 613.1
 Aufgehoben durch Ziff. I der V vom 3. Juli 2001 (AS 2001 2314).
 Fassung gemäss Ziff. I der V vom 3. Juli 2001, in Kraft seit 1. Juni 2002
 (AS 2002 927).
+Fassung gemäss Ziff. I der V vom 20. Nov. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3913).
 
 3
 
 832.112.4
 
-Art. 7a15
+Art. 7a16
 
 Krankenversicherung
 
@@ -225,7 +226,8 @@ renzen zwischen den nach Artikel 5 beantragten und den tatsächlich ausbezahlten
 Beiträgen auf das folgende Jahr übertragen.
 2 Es dürfen nur Differenzbeträge übertragen werden, welche sich auf Grund von
 
-Abweichungen zwischen den beantragten und den tatsächlich ausbezahlten Beiträgen ergeben. Es dürfen höchstens 10 Prozent der beantragten Bundesbeiträge übertragen werden. Die übertragenen Beträge verfallen, wenn sie nicht innerhalb des
+Abweichungen zwischen den beantragten und den tatsächlich ausbezahlten Beiträgen ergeben. Es dürfen höchstens 10 Prozent der beantragten Bundesbeiträge
+übertragen werden. Die übertragenen Beträge verfallen, wenn sie nicht innerhalb des
 Übertragsjahres verwendet werden.
 Art. 8
 
@@ -236,7 +238,7 @@ Kontrolle
 den Zeitpunkt und den Umfang der vorgenommenen Revision, die gemachten Feststellungen und die daraus zu ziehenden Schlüsse. Das BSV kann von den Revisionsstellen ergänzende Berichte verlangen.
 2 Das BSV prüft im Sinne des Artikels 25 des Subventionsgesetzes vom 5. Oktober
 
-199016, ob die Bundesbeiträge gesetzeskonform verwendet werden.
+199017, ob die Bundesbeiträge gesetzeskonform verwendet werden.
 3 Die Kantone haben dem BSV nach Artikel 11 des Subventionsgesetzes vom
 5. Oktober 1990 alle erforderlichen Auskünfte zu erteilen und ihm auch Einsicht in
 die Akten und den Zutritt an Ort und Stelle zu gewähren.
@@ -245,9 +247,9 @@ Art. 9
 
 Rückerstattung, Kürzung und Aufschub von Beitragszahlungen
 
-1 Zu Unrecht ausbezahlte Beiträge sind nach den Artikeln 28 und 30 des Subventi-
+1 Zu Unrecht ausbezahlte Beiträge sind nach den Artikeln 28 und 30 des Subven-
 
-onsgesetzes vom 5. Oktober 199017 zurückzuerstatten.
+tionsgesetzes vom 5. Oktober 199018 zurückzuerstatten.
 2 Ist eine Abrechnung unvollständig oder fehlerhaft oder wurden die Vorschriften
 
 des Gesetzes oder dieser Verordnung oder der darauf gestützten Weisungen nicht
@@ -257,19 +259,18 @@ Art. 10
 
 Zuständigkeit
 
-1 Wechseln Versicherte ihren Wohnsitz von einem Kanton in einen anderen, so be-
+1 Wechseln Versicherte ihren Wohnsitz von einem Kanton in einen anderen, so
 
-steht der Anspruch auf Prämienreduktionen für die ganze Dauer des Kalenderjahres
-nach dem Recht jenes Kantons, in welchem die Versicherten am 1. Januar ihren
-Wohnsitz hatten.
+besteht der Anspruch auf Prämienreduktionen für die ganze Dauer des Kalenderjahres nach dem Recht jenes Kantons, in welchem die Versicherten am 1. Januar
+ihren Wohnsitz hatten.
 2 Die Regelung gemäss Absatz 1 gilt analog für Versicherte nach Artikel 65a Buch-
 
-staben a und b des Gesetzes, deren konkreter Anknüpfungspunkt an einen bestimmten Kanton auf einen anderen Kanton übergeht.18
+staben a und b des Gesetzes, deren konkreter Anknüpfungspunkt an einen bestimmten Kanton auf einen anderen Kanton übergeht.19
 
-15
 16
 17
 18
+19
 
 4
 
@@ -281,7 +282,7 @@ Eingefügt durch Ziff. I der V vom 3. Juli 2001, in Kraft seit 1. Juni 2002
 
 Beiträge des Bundes zur Prämienverbilligung
 
-Art. 10a19
+Art. 10a20
 
 832.112.4
 
@@ -293,7 +294,8 @@ a.
 
 Für versicherte Grenzgänger und Grenzgängerinnen nach Artikel 3 Absatz 1
 Buchstabe c sind die Zahlen der letzten Erhebung des Statistikdienstes
-(Zentrales Ausländerregister) des Bundesamtes für Ausländerfragen, auf geschlüsselt nach Arbeitsort und Wohnstaat, massgebend;
+(Zentrales Ausländerregister) des Bundesamtes für Ausländerfragen, auf
+geschlüsselt nach Arbeitsort und Wohnstaat, massgebend;
 
 b.
 
@@ -311,13 +313,13 @@ Art. 11
 
 Schlussbestimmungen
 
-1 Die Verordnung vom 31. August 199220 über Beiträge an die Kantone zur Verbil-
+1 Die Verordnung vom 31. August 199221 über Beiträge an die Kantone zur Verbil-
 
 ligung der Prämien in der Krankenversicherung wird aufgehoben.
 2 Diese Verordnung tritt am 1. Januar 1996 in Kraft.
 
-19
 20
+21
 
 Eingefügt durch Ziff. I der V vom 3. Juli 2001, in Kraft seit 1. Juni 2002
 (AS 2002 927).
