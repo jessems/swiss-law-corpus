@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Ordonnance générale du 7 décembre 1998 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2004-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20040501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20040501-fr-pdf-a.pdf"
+version: "2004-05-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20040505/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20040505-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’importation de produits agricoles
 916.01
 
 (Ordonnance sur les importations agricoles, OIAgr)
-du 7 décembre 1998 (Etat le 4 mai 2004)
+du 7 décembre 1998 (Etat le 11 mai 2004)
 
 Le Conseil fédéral suisse,
 vu les art. 20, al. 1 à 3, 21, al. 2, 24, al. 1, 177 et 185, al. 3, de la loi du
@@ -5547,7 +5547,7 @@ du DFE du 18 mai 2001 (RO 2001 1474), le ch. 14 de l’annexe à l’O du 3 juil
 8 mars 2002 (RO 2002 1482), le ch. II de l’O du 26 juin 2002 (RO 2002 1789), le ch. I de
 l’O du DFE du 14 oct. 2002 (RO 2002 3353), le ch. II de l’O du 16 oct. 2002 (RO 2002
 3486), le ch. II al. 1 de l’O du 26 nov. 2003 (RO 2003 5397) et le ch. I de l’O du DFE du
-21 janv. 2004 (RO 2004 663).
+30 avril 2004 (RO 2004 2413).
 
 41
 
@@ -6394,6 +6394,8 @@ Pommes de terre, y compris plants de pommes de
 terre
 Augmentation temporaire du contingent tarifaire
 pour 200435
+Augmentation temporaire du contingent tarifaire
+pour 200436
 Produits à base de pommes de terre
 
 0701. 1010
@@ -6401,6 +6403,10 @@ Produits à base de pommes de terre
 0701. 9010
 
 18 250
+
+0701. 9010
+
+5 000
 
 0710. 1010
 9021
@@ -6423,6 +6429,7 @@ Produits à base de pommes de terre
 
 14.1
 14.1.1
+14.1.2
 14.2
 
 18 000
@@ -6442,6 +6449,7 @@ Désignation de la marchandise
 Légumes
 
 35
+36
 
 Numéro(s)
 du tarif
@@ -6451,10 +6459,6 @@ du tarif
 0011
 0020
 0021
-0030
-0031
-0090
-0091
 
 Contingent
 tarifaire
@@ -6464,7 +6468,8 @@ tarifaire
 166 076
 [2]
 
-Valable à partir du 22 janvier 2004.
+valable à partir du 22 janvier 2004
+valable à partir du 5 mai 2004
 
 49
 
@@ -6482,6 +6487,10 @@ Numéro(s)
 du tarif
 [1]
 
+0030
+0031
+0090
+0091
 0703. 1011
 1013
 1020
@@ -6532,10 +6541,6 @@ du tarif
 1120
 1121
 1191
-1198
-1910
-1911
-1920
 
 50
 
@@ -6563,6 +6568,10 @@ tarifaire
 (en tonnes)
 [1]
 
+1198
+1910
+1911
+1920
 1921
 1930
 1931
@@ -6614,10 +6623,6 @@ ex
 0021
 0030
 0031
-0040
-0041
-0050
-0708. 1010
 
 51
 
@@ -6635,6 +6640,10 @@ Numéro(s)
 du tarif
 [1]
 
+0040
+0041
+0050
+0708. 1010
 1011
 1020
 1021
@@ -6685,8 +6694,6 @@ du tarif
 9080
 9099
 [1] Les indications qui s’écartent du tarif général sont imprimées
-en caractères italiques gras
-[2] Le dépassement du contingent tarifaire est possible
 
 52
 
@@ -6698,6 +6705,24 @@ tarifaire
 916.01
 
 Importations agricoles
+
+Numéro du
+contingent
+tarifaire
+
+Désignation de la marchandise
+
+Numéro(s)
+du tarif
+[1]
+
+Contingent
+tarifaire
+(en tonnes)
+[1]
+
+en caractères italiques gras
+[2] Le dépassement du contingent tarifaire est possible
 
 9. Organisation de marché: légumes congelés
 Numéro du
@@ -6802,23 +6827,44 @@ ex
 3010
 ex
 3011
-ex
-3020
 
 13 360
 [2]
 [3]
 
-[1] Les indications qui s’écartent du tarif général sont imprimées
-en caractères italiques gras
-[2] Le dépassement du contingent tarifaire est possible
-[3] Sans les produits destinés à la transformation industrielle
-
 53
 
 916.01
 
+Numéro du
+contingent
+tarifaire
+[1]
+
 Agriculture
+
+Désignation de la marchandise
+
+Numéro(s)
+du tarif
+
+[1]
+
+[1]
+
+ex
+
+Contingent
+tarifaire
+(tonnes)
+[1]
+
+3020
+
+[1] Les indications qui s’écartent du tarif général sont imprimées
+en caractères italiques gras
+[2] Le dépassement du contingent tarifaire est possible
+[3] Sans les produits destinés à la transformation industrielle
 
 11. Organisation de marché: fruits à cidre et produits de fruits
 Numéro du
@@ -6855,6 +6901,13 @@ contingent tarifaire autonome
 Produits à base de fruits à pépins
 (en équivalents de fruits à pépins);
 contingent tarifaire autonome
+
+54
+
+Contingent
+tarifaire
+(tonnes)
+[1]
 
 0808. 1011
 2011
@@ -6901,25 +6954,37 @@ ex
 2202. 9021
 9051
 9071
-2206. 0011
 
 3100
 
 ex
 
-[1] Les indications qui s’écartent du tarif général sont imprimées
-en caractères italiques gras
+916.01
 
-54
+Importations agricoles
+
+Numéro du
+contingent
+tarifaire
+[1]
+
+Désignation de la marchandise
+
+Numéro(s)
+du tarif
+
+[1]
+
+[1]
 
 Contingent
 tarifaire
 (tonnes)
 [1]
 
-916.01
-
-Importations agricoles
+2206. 0011
+[1] Les indications qui s’écartent du tarif général sont imprimées
+en caractères italiques gras
 
 12. Organisation de marché: blé dur, blé panifiable et
 céréales secondaires destinés à l’alimentation de l’homme
@@ -7008,24 +7073,38 @@ Jus de raisin
 2204. 2121
 2131
 2141
-2921
-2922
-2931
-2932
 
 1 700 000
 
 23, 24 et 25 Vin
 
-[1] Les indications qui s’écartent du tarif général sont imprimées
-en caractères italiques gras
-[2] Dépassement du contingent tarifaire possible
-
 55
 
 916.01
 
+Numéro du
+contingent
+tarifaire
+
 Agriculture
+
+Désignation de la marchandise
+
+Numéro(s)
+du tarif
+
+Contingent
+tarifaire
+(tonnes)
+[1]
+
+2921
+2922
+2931
+2932
+[1] Les indications qui s’écartent du tarif général sont imprimées
+en caractères italiques gras
+[2] Dépassement du contingent tarifaire possible
 
 14. Préparations des types utilisés pour l’alimentation des animaux
 Numéro du
@@ -7090,7 +7169,7 @@ Caséine
 Importations agricoles
 
 916.01
-Annexe 536
+Annexe 537
 (art. 26)
 
 Exceptions au régime du permis général d’importation
@@ -7132,7 +7211,7 @@ Vins naturels, rouges et blancs
 
 20 kg
 
-36
+37
 
 20 kg
 20 kg
@@ -7165,7 +7244,7 @@ en vigueur depuis le 1er mars 2002 (RS 631.251.1).
 
 Agriculture
 
-Annexe 637
+Annexe 638
 (art. 26)
 
 Importations pour l’usage privé dans le trafic des voyageurs
@@ -7199,7 +7278,7 @@ cidre de pommes et cidre de poires
 Vin naturel rouge et blanc, importé par des personnes âgées d’au moins
 17 ans
 
-37
+38
 
 58
 
@@ -7239,12 +7318,12 @@ voyageurs, en vigueur depuis le 1er mars 2002 (RS 631.251.1).
 
 Importations agricoles
 
-Annexe 738
+Annexe 739
 (art. 31)
 
 Tarif des émoluments pour le trafic des marchandises avec
 l’étranger
-Pour les importations avec le permis général d’importation, il est prélevé les émoluments administratifs39 suivants:
+Pour les importations avec le permis général d’importation, il est prélevé les émoluments administratifs40 suivants:
 Groupes de marchandises
 
 Emolument par lot de marchandise
@@ -7267,8 +7346,8 @@ i.
 j.
 k.
 
-38
 39
+40
 
 Fruits et légumes, y compris légumes congelés et oignons à
 planter

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Allgemeine Verordnung vom 7. Dezember 1998 über die Einfuhr von landwirtschaftlichen Erzeugnissen (Agrareinfuhrverordnung, AEV)"
 short: "AEV"
 lang: "de"
-version: "2004-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20040501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20040501-de-pdf-a.pdf"
+version: "2004-05-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20040505/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20040505-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Allgemeine Verordnung
 über die Einfuhr von landwirtschaftlichen Erzeugnissen
 (Agrareinfuhrverordnung, AEV)
-vom 7. Dezember 1998 (Stand am 4. Mai 2004)
+vom 7. Dezember 1998 (Stand am 11. Mai 2004)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 20 Absätze 1–3, 21 Absatz 2, 24 Absatz 1, 177 und 185
@@ -5389,7 +5389,7 @@ Ziff. I der V vom 18. Mai 2001 (AS 2001 1474), Anhang Ziff. 4 der V vom 3. Juli 
 (AS 2001 2091), Ziff. II Abs. 1 der V vom 21. Sept. 2001 (AS 2001 2583), der V vom
 8. März 2002 (AS 2002 1482), Ziff. II der V vom 26. Juni 2002 (AS 2002 1789), Ziff. II
 der V vom 16. Okt. 2002 (AS 2002 3486), Ziff. II 1 der V vom 26. Nov. 2003 (AS 2003
-5397) und Ziff. I der V des EVD vom 21. Jan. 2004 (AS 2004 663).
+5397) und Ziff. I der V des EVD vom 30. April 2004 (AS 2004 2413).
 
 916.01
 
@@ -6219,12 +6219,15 @@ Kartoffeln, inklusive Saatkartoffeln
 
 14.1
 14.1.1
+14.1.2
 14.2
 
 0701. 1010
 9010
 Vorübergehende Erhöhung des Zollkon- 0701. 9010
 tingentes für 200444
+Vorübergehende Erhöhung des Zollkon- 0701. 9010
+tingentes für 200445
 Kartoffelprodukte
 0710. 1010
 9021
@@ -6246,13 +6249,16 @@ Kartoffelprodukte
 [1] Vom Generaltarif abweichende Angaben sind kursiv und fett gedruckt
 
 44
+45
 
 48
 
 gültig ab 22. Januar 2004
+gültig ab 5. Mai 2004
 
 18 250
 18 000
+5 000
 4 000
 
 916.01
@@ -6932,7 +6938,7 @@ Kasein
 
 Landwirtschaft
 
-Anhang 545
+Anhang 546
 (Art. 26)
 
 Ausnahmen von der Generaleinfuhrbewilligungspflicht für Einfuhren
@@ -6971,7 +6977,7 @@ Weintrauben zur Kelterung
 Traubensaft, auch mit Wasser verdünnt oder mit Kohlensäure versetzt
 Roter und weisser Naturwein
 
-45
+46
 
 56
 
@@ -7006,7 +7012,7 @@ in Kraft seit 1. März 2002 (RS 631.251.1).
 Agrareinfuhrverordnung
 
 916.01
-Anhang 646
+Anhang 647
 (Art. 26)
 
 Einfuhren im Reisendenverkehr
@@ -7042,7 +7048,7 @@ Birnenwein
 Roter und weisser Naturwein, eingeführt von Personen im Mindestalter
 von 17 Jahren
 
-46
+47
 
 insgesamt 0,5 kg
 
@@ -7068,12 +7074,12 @@ Kraft seit 1. März 2002 (RS 631.251.1).
 
 Landwirtschaft
 
-Anhang 747
+Anhang 748
 (Art. 31)
 
 Verzeichnis der anwendbaren Gebührensätze
 im Warenverkehr mit dem Ausland
-Für Einfuhren mit Generaleinfuhrbewilligung werden folgende Verwaltungsgebühren48 erhoben:
+Für Einfuhren mit Generaleinfuhrbewilligung werden folgende Verwaltungsgebühren49 erhoben:
 Warengruppen
 
 Gebühr pro verzollte Warenpartie
@@ -7094,8 +7100,8 @@ i.
 j.
 k.
 
-47
 48
+49
 
 58
 

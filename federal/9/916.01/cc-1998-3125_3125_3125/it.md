@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Ordinanza del 7 dicembre 1998 concernente l'importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr)"
 short: "OIAgr"
 lang: "it"
-version: "2004-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20040501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20040501-it-pdf-a.pdf"
+version: "2004-05-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20040505/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20040505-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’importazione di prodotti agricoli
 916.01
 
 (Ordinanza sulle importazioni agricole, OIAgr)
-del 7 dicembre 1998 (Stato 4 maggio 2004)
+del 7 dicembre 1998 (Stato 11 maggio 2004)
 
 Il Consiglio federale svizzero,
 visti gli articoli 20 capoversi 1–3, 21 capoversi 2 e 5, 24 capoverso 1, 177 e 185
@@ -5518,15 +5518,15 @@ doganale
 (pezzo)
 [1]
 
-Aggiornato giusta l’art. 8 dell’O dell’UFAG del 30 marzo 1999 concernente
-l’importazione di burro (RS 916.357.1), il n. II dell’O del 17 nov. 1999 (RU 1999 3628),
-il n. I dell’O dell’UFAG del 18 set. 2000 (RU 2000 2378), il n. I dell’O dell’UFAG del
-17 ott. 2000 (RU 2000 2580), del 6 nov. 2000 (RU 2000 2926), il n. I cpv. 2 dell’O del
+Aggiornato giusta l’art. 8 dell’O dell’UFAG del 30 mar. 1999 concernente l’importazione
+di burro (RS 916.357.1), il n. II dell’O del 17 nov. 1999 (RU 1999 3628), il n. I dell’O
+dell’UFAG del 18 set. 2000 (RU 2000 2378), il n. I dell’O dell’UFAG del 17 ott. 2000
+(RU 2000 2580), del 6 nov. 2000 (RU 2000 2926), il n. I cpv. 2 dell’O del
 10 gen. 2001 (RU 2001 299), il n. I dell’O del DFE del 18 mag. 2001 (RU 2001 1474), il
 n. 14 dell’all. all’O del 3 lug. 2001 (RU 2001 2091), il n. II cpv. 1 dell’O del 21 set. 2001
 (RU 2001 2583), il n. I dell’O dell’8 marzo 2002 (RU 2002 1482), il n. II dell’O del
 26 giu. 2002 (RU 2002 1789), del 16 ott. 2002 (RU 2002 3486), il n. II cpv. 1 dell’O del
-26 nov. 2003 (RU 2003 5397) e il n. I dell’O del DFE del 21 gen. 2004 (RO 2004 663).
+26 nov. 2003 (RU 2003 5397) e il n. I dell'O del DFE del 30 apr. 2004 (RU 2004 2413).
 
 41
 
@@ -6405,20 +6405,18 @@ Patate, comprese patate da semina e prodotti
 a base di patate, di cui:
 Patate, comprese patate da semina
 
-0701. 1010
-9010
-0710. 9010
-
-18 250
-
 14.1
 14.1.1
+14.1.2
 14.2
 
-Aumento temporaneo del contingente doganale
-per il 200446
+0701. 1010
+9010
+Aumento temporaneo del contingente doganale per 0701. 9010
+il 200446
+Aumento temporaneo del contingente doganale per 0701. 9010
+il 200447
 Prodotti a base di patate
-
 0710. 1010
 9021
 0712. 9021
@@ -6436,14 +6434,18 @@ Prodotti a base di patate
 9021
 9051
 
+18 250
 18 000
+5 000
 4 000
 
 [1] In corsivo e grassetto le indicazioni che divergono dalla tariffa generale
 
 46
+47
 
-Valido dal 22 gen. 2004.
+Valido dal 22 gen. 2004
+Valido dal 5 mag. 2004
 
 49
 
@@ -7177,7 +7179,7 @@ Caseina
 
 Importazione di prodotti agricoli
 
-Allegato 547
+Allegato 548
 (art. 26)
 
 Eccezioni all’obbligo di detenere un permesso generale
@@ -7211,7 +7213,7 @@ Uve fresche per la torchiatura
 Succo d’uva, anche diluito con acqua o gassato
 Vino naturale bianco o rosso
 
-47
+48
 
 Quantitativo
 massimo
@@ -7247,7 +7249,7 @@ in vigore dal 1° mar. 2002 (RS 631.251.1).
 
 Agricoltura
 
-Allegato 648
+Allegato 649
 (art. 26)
 
 Importazioni di merci per uso privato nel traffico viaggiatori
@@ -7281,7 +7283,7 @@ senza aggiunta di alcole; sidro di mele o di pere
 Vini naturali rossi e bianchi, importati da persone di età
 superiore ai 17 anni
 
-48
+49
 
 58
 
@@ -7321,12 +7323,12 @@ in vigore dal 1° mar. 2002 (RS 631.251.1).
 
 Importazione di prodotti agricoli
 
-Allegato 749
+Allegato 750
 (art. 31)
 
 Elenco delle aliquote di tassa applicabili al traffico merci
 con l’estero
-Per importazioni con PGI sono riscosse le seguenti tasse amministrative50:
+Per importazioni con PGI sono riscosse le seguenti tasse amministrative51:
 Gruppi di merci
 
 a.
@@ -7341,8 +7343,8 @@ i.
 j.
 k.
 
-49
 50
+51
 
 Frutta, legumi e ortaggi, compresi legumi e ortaggi
 surgelati e piante di cipolle
