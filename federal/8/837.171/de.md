@@ -4,8 +4,8 @@ sr: "837.171"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/698_698_698"
 title: "Verordnung vom 24. Januar 1996 über die Unfallversicherung von arbeitslosen Personen"
 lang: "de"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/698_698_698/20000101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-698_698_698-20000101-de-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/698_698_698/20030101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-698_698_698-20030101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,19 +15,20 @@ von arbeitslosen Personen
 
 837.171
 
-vom 24. Januar 1996 (Stand am 1. Februar 2000)
+vom 24. Januar 1996 (Stand am 10. Dezember 2002)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 22a Absatz 4 des Arbeitslosenversicherungsgesetzes (AVIG)1,
 verordnet:
 
-Art. 1
+Art. 12
 
 Anwendbares Recht
 
 Die Unfallversicherung der arbeitslosen Personen richtet sich nach den Vorschriften
-des Unfallversicherungsgesetzes2 und der Verordnung vom 20. Dezember
-19823 über die Unfallversicherung, sofern in den nachfolgenden Bestimmungen keine spezielle Regelung getroffen wird.
+des Bundesgesetzes vom 6. Oktober 20003 über den Allgemeinen Teil des Sozialversicherungsrechts, des Bundesgesetzes vom 20. März 19814 über die Unfallversicherung und der Verordnung vom 20. Dezember 19825 über die Unfallversicherung,
+sofern in den nachfolgenden Bestimmungen keine spezielle Regelung getroffen
+wird.
 Art. 2
 
 Versicherte Personen
@@ -47,82 +48,81 @@ mals die Anspruchsvoraussetzungen nach Artikel 8 AVIG erfüllt oder Entschädigu
 
 Person letztmals die Anspruchsvoraussetzungen nach Artikel 8 AVIG erfüllt hat
 oder Entschädigungen nach Artikel 29 AVIG bezogen hat.
-Art. 4
-
-Anspruch auf Taggeld
-
-Das Taggeld der Unfallversicherung wird unabhängig von zu bestehenden Wartezeiten (Art. 14 Abs. 4 und Art. 18 Abs. 1 AVIG) oder Einstelltagen (Art. 30 AVIG)
-ausgerichtet.
 
 AS 1996 698
 1
 SR 837.0
 2
-SR 832.20
+Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3950).
 3
+SR 830.1
+4
+SR 832.20
+5
 SR 832.202
 
 1
 
 837.171
 
-Art. 5
+Art. 4
 
 Arbeitslosenversicherung
 
+Anspruch auf Taggeld
+
+Das Taggeld der Unfallversicherung wird unabhängig von zu bestehenden Wartezeiten (Art. 14 Abs. 4 und Art. 18 Abs. 1 AVIG) oder Einstelltagen (Art. 30 AVIG)
+ausgerichtet.
+Art. 5
+
 Höhe des Taggeldes
 
-1 Das
+1 Das Taggeld der Unfallversicherung entspricht der Nettoentschädigung der Ar-
 
-Taggeld der Unfallversicherung entspricht der Nettoentschädigung der Arbeitslosenversicherung nach den Artikeln 22 und 22a AVIG, umgerechnet auf den
-Kalendertag.4
-
+beitslosenversicherung nach den Artikeln 22 und 22a AVIG, umgerechnet auf den
+Kalendertag.6
 2 Während Warte- oder Einstelltagen entspricht das Taggeld der Unfallversicherung
-
 der Nettoentschädigung der Arbeitslosenversicherung nach den Artikeln 22 und
-22a AVIG, die ohne Warte- oder Einstelltage ausgerichtet würde.5
+22a AVIG, die ohne Warte- oder Einstelltage ausgerichtet würde.7
 3 Zu den Taggeldern nach den Absätzen 1 und 2 richtet die Unfallversicherung die
-
 gesetzlichen Kinder- und Ausbildungszulagen nach Artikel 22 Absatz 1 AVIG aus.
 4 Die Unfallversicherung erbringt die ganze Leistung, wenn die Arbeitsunfähigkeit
 
 einer versicherten Person mehr als 50 Prozent beträgt, und die halbe Leistung, wenn
 die Arbeitsunfähigkeit mehr als 25, aber höchstens 50 Prozent beträgt. Bei einer Arbeitsunfähigkeit von 25 und weniger Prozent besteht kein Taggeldanspruch.
-5 Bei einem Unfall im Rahmen eines Programms zur vorübergehenden Beschäf-tigung oder eines Berufspraktikums entspricht das Taggeld demjenigen, das der versicherten Person ohne Programm zur vorübergehenden Beschäftigung oder Berufspraktikum ausgerichtet würde.6
+5 Bei einem Unfall im Rahmen eines Programms zur vorübergehenden Beschäfti-
 
+gung oder eines Berufspraktikums entspricht das Taggeld demjenigen, das der versicherten Person ohne Programm zur vorübergehenden Beschäftigung oder Berufspraktikum ausgerichtet würde.8
 Art. 6
 
 Zwischenverdienst nach Artikel 24 AVIG
 
-1 Erzielt
+1 Erzielt die versicherte Person einen Zwischenverdienst aus unselbständiger Er-
 
-die versicherte Person einen Zwischenverdienst aus unselbständiger Erwerbstätigkeit, so erbringt bei Berufsunfällen der Versicherer des betreffenden Betriebs die Leistungen.
-
+werbstätigkeit, so erbringt bei Berufsunfällen der Versicherer des betreffenden Betriebs die Leistungen.
 2 Sofern der Zwischenverdienst die Versicherung gegen Nichtberufsunfälle begrün-
 
-det, erbringt der Versicherer des betreffenden Betriebs die Leistungen bei Nichtberufsunfällen, die sich an Tagen ereignen, an denen die arbeitslose Person Zwischenverdienst erzielt oder erzielt hätte. Artikel 99 Absatz 2 der Verordnung vom 20. Dezember 19827 über die Unfallversicherung ist nicht anwendbar. 8
+det, erbringt der Versicherer des betreffenden Betriebs die Leistungen bei Nichtberufsunfällen, die sich an Tagen ereignen, an denen die arbeitslose Person Zwischenverdienst erzielt oder erzielt hätte. Artikel 99 Absatz 2 der Verordnung vom
+20. Dezember 19829 über die Unfallversicherung ist nicht anwendbar.10
 3 Erzielt die versicherte Person einen Zwischenverdienst aus selbständiger Erwerbs-
 
 tätigkeit, so erbringt bei Unfällen die SUVA die Leistungen.
-4 Bei
 
-einem Unfall während eines Zwischenverdienstes aus unselbständiger oder
-selbständiger Erwerbstätigkeit entspricht das Taggeld demjenigen, das der versicherten Person ohne Zwischenverdienst ausgerichtet würde.
-
-4
-5
 6
 7
 8
+9
+10
 
 2
 
-Fassung gemäss Ziff. II 4 der V vom 6. Nov. 1996, in Kraft seit 1. Jan. 1997 (AS 1996
-3071).
-Fassung gemäss Ziff. II 4 der V vom 6. Nov. 1996, in Kraft seit 1. Jan. 1997 (AS 1996
-3071).
-Eingefügt durch Ziff. I der V vom 15. September 1999, in Kraft seit 1. Jan. 2000 (AS
-1999 2549).
+Fassung gemäss Ziff. II 4 der V vom 6. Nov. 1996, in Kraft seit 1. Jan. 1997
+(AS 1996 3071).
+Fassung gemäss Ziff. II 4 der V vom 6. Nov. 1996, in Kraft seit 1. Jan. 1997
+(AS 1996 3071).
+Eingefügt durch Ziff. I der V vom 15. September 1999, in Kraft seit 1. Jan. 2000
+(AS 1999 2549).
 SR 832.202
 Zweiter Satz eingefügt durch Ziff. III der V vom 15. Dez. 1997 (AS 1998 151).
 
@@ -130,8 +130,11 @@ Unfallversicherung von arbeitslosen Personen
 
 837.171
 
-Art. 79
-Art. 810
+4 Bei einem Unfall während eines Zwischenverdienstes aus unselbständiger oder
+
+selbständiger Erwerbstätigkeit entspricht das Taggeld demjenigen, das der versicherten Person ohne Zwischenverdienst ausgerichtet würde.
+Art. 711
+Art. 812
 
 Teilarbeitslosigkeit
 
@@ -140,22 +143,19 @@ Art. 9
 
 Unfallmeldung
 
-1 Verunfallte
+1 Verunfallte arbeitslose Personen oder ihre Angehörigen haben der zuständigen
 
-arbeitslose Personen oder ihre Angehörigen haben der zuständigen
 Stelle der Arbeitslosenversicherung oder der SUVA den Unfall unverzüglich zu
-melden.11
+melden.13
+2 Die Unfallmeldung an die SUVA entbindet nicht von der Meldepflicht nach Artikel 42 Absatz 1 der Arbeitslosenversicherungsverordnung vom 31. August 198314.
 
-2 Die Unfallmeldung an die SUVA entbindet nicht von der Meldepflicht nach Arti-
-
-kel 42 Absatz 1 der Arbeitslosenversicherungsverordnung vom 31. August 198312.
-Art. 1013
+Art. 1015
 
 Prämien
 
 1 Die Prämien werden in Promillen der Entschädigung der Arbeitslosenversicherung
 
-festgesetzt.14
+festgesetzt.16
 2 Der Prämiensatz für die Nichtberufsunfallversicherung ist für alle arbeitslosen Per-
 
 sonen gleich hoch.
@@ -171,38 +171,35 @@ Ausgleichsstelle der Arbeitslosenversicherung jeweils auf den Beginn eines Kalen
 rung spätestens zwei Monate, bevor sie wirksam werden, mitzuteilen.
 6 Die SUVA führt über die Unfälle der arbeitslosen Personen eine Risikostatistik.
 
-Art. 11
-
-Änderung bisherigen Rechts
-
-Die Verordnung vom 20. Dezember 198215 über die Unfallversicherung wird wie
-folgt geändert:
-
-9
-10
 11
 12
 13
 14
 15
+16
 
 Aufgehoben durch Ziff. I der V vom 15. September 1999 (AS 1999 2549).
-Fassung gemäss Ziff. I der V vom 15. September 1999, in Kraft seit 1. Jan. 2000 (AS
-1999 2549).
-Fassung gemäss Ziff. I der V vom 15. September 1999, in Kraft seit 1. Jan. 2000 (AS
-1999 2549).
+Fassung gemäss Ziff. I der V vom 15. September 1999, in Kraft seit 1. Jan. 2000
+(AS 1999 2549).
+Fassung gemäss Ziff. I der V vom 15. September 1999, in Kraft seit 1. Jan. 2000
+(AS 1999 2549).
 SR 837.02
-Fassung gemäss Ziff. I der V vom 15. September 1999, in Kraft seit 1. Jan. 2000 (AS
-1999 2549).
+Fassung gemäss Ziff. I der V vom 15. September 1999, in Kraft seit 1. Jan. 2000
+(AS 1999 2549).
 AS 2000 242
-SR 832.202. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
 
 3
 
 837.171
 
+Art. 11
+
 Arbeitslosenversicherung
 
+Änderung bisherigen Rechts
+
+Die Verordnung vom 20. Dezember 198217 über die Unfallversicherung wird wie
+folgt geändert:
 Art. 7 Abs. 1 Bst. b
 ...
 Art. 23 Abs. 1 und 2
@@ -226,4 +223,8 @@ Inkrafttreten
 
 Diese Verordnung tritt rückwirkend auf den 1. Januar 1996 in Kraft.
 
+17
+
 4
+
+SR 832.202. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
