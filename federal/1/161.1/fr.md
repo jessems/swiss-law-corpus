@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1978/688_688_688"
 title: "Loi fédérale du 17 décembre 1976 sur les droits politiques (LDP)"
 short: "LDP"
 lang: "fr"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/688_688_688/20030101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1978-688_688_688-20030101-fr-pdf-a.pdf"
+version: "2003-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/688_688_688/20031201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1978-688_688_688-20031201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur les droits politiques
 
 161.1
 
-du 17 décembre 1976 (Etat le 22 octobre 2002)
+du 17 décembre 1976 (Etat le 14 octobre 2003)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 44, 66, 72 à 74, 90 et 122 de la constitution fédérale1,2
@@ -36,10 +36,10 @@ Domicile politique
 s’est annoncé à l’autorité locale. Les gens du voyage votent dans leur commune
 d’origine.5
 2 Celui qui dépose dans une commune d’autres papiers (certificat de nationalité,
-
 papiers provisoires, etc.) que son acte d’origine n’y acquiert le domicile politique
-qu’à la condition de prouver qu’il n’est pas inscrit au registre des électeurs du lieu
-où l’acte d’origine a été déposé.
+qu’à la condition de prouver qu’il n’est pas inscrit au registre des électeurs du lieu où
+l’acte d’origine a été déposé.
+
 Art. 4
 
 Registre des électeurs
@@ -81,9 +81,12 @@ Principes régissant l’exercice du droit de vote
 1 Le vote ne doit être exercé que par l’utilisation de bulletins de vote et de bulletins
 
 électoraux officiels. Leur sont assimilés les bulletins de saisie délivrés par les cantons en vue d’informatiser le dépouillement des scrutins.6
-2 Les bulletins de vote et les bulletins électoraux sans impression doivent être remplis à la main. Les bulletins électoraux avec impression ne peuvent être modifiés que
+2 Les bulletins de vote et les bulletins électoraux sans impression doivent être rem-
+
+plis à la main. Les bulletins électoraux avec impression ne peuvent être modifiés que
 par des inscriptions manuscrites.
 3 L’électeur doit exercer son droit en déposant personnellement son bulletin dans
+
 l’urne ou en votant par correspondance.7 L’expérimentation du vote électronique est
 régie par l’art. 8a.8
 4 et 5 ...9
@@ -125,8 +128,8 @@ lacunes du scrutin, de sauvegarder le secret du vote et de prévenir les abus.
 
 Phrase introduite par le ch. I de la LF du 18 mars 1994, en vigueur depuis le 15 nov. 1994
 (RO 1994 2414 2422; FF 1993 III 405)
-Nouvelle teneur selon le ch. I de la LF du 18 mars 1994, en vigueur depuis le 15 déc.
-1994 (RO 1994 2414 2422; FF 1993 III 405)
+Nouvelle teneur selon le ch. I de la LF du 18 mars 1994, en vigueur depuis le 15 déc. 1994
+(RO 1994 2414 2422; FF 1993 III 405)
 Phrase introduite par le ch. I de la LF du 21 juin 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3193 3199; FF 2001 6051).
 Abrogés par le ch. I de la LF du 18 mars 1994 (RO 1994 2414; FF 1993 III 405).
@@ -180,9 +183,10 @@ Date et exécution
 
 1 Le Conseil fédéral arrête les règles qui permettent de déterminer les jours des vota-
 
-tions. Ce faisant, il tient compte des besoins des électeurs, du Parlement, des cantons, des partis politiques et des organisations chargées de remettre le matériel de
-vote et évite les collisions pouvant résulter des différences entre l’année civile et
-l’année religieuse.13
+tions. Ce faisant, il tient compte des besoins des électeurs, du Parlement, des cantons,
+des partis politiques et des organisations chargées de remettre le matériel de vote et
+évite les collisions pouvant résulter des différences entre l’année civile et l’année
+religieuse.13
 
 10
 11
@@ -208,24 +212,22 @@ Droits politiques
 
 objets qui feront l’objet de la votation. Le délai de quatre mois peut être raccourci
 pour les lois fédérales déclarées urgentes.14
-2 Chaque canton assure l’exécution de la votation sur son territoire et arrête les
-mesures nécessaires.
+2 Chaque canton assure l’exécution de la votation sur son territoire et arrête les mesu-
 
+res nécessaires.
 Art. 11
 
 Textes soumis à la votation, bulletins de vote et explications15
 
 1 La Confédération met à la disposition des cantons les textes soumis à la votation et
-
 les bulletins de vote.
 2 Le texte soumis à la votation est accompagné de brèves explications du Conseil
 
-fédéral, qui doivent rester objectives et exposer également l’avis d’importantes
-minorités. Il doit contenir le libellé exact de la question qui figure sur le bulletin de
-vote.16 Dans le cas d’une initiative populaire ou d’un référendum, le comité fait part
-de ses arguments au Conseil fédéral, lequel les reprend dans ses explications.17 Le
-Conseil fédéral peut modifier ou refuser de reprendre des commentaires portant
-atteinte à l’honneur, manifestement contraires à la vérité ou trop longs.18
+fédéral, qui doivent rester objectives et exposer également l’avis d’importantes minorités. Il doit contenir le libellé exact de la question qui figure sur le bulletin de vote.16
+Dans le cas d’une initiative populaire ou d’un référendum, le comité fait part de ses
+arguments au Conseil fédéral, lequel les reprend dans ses explications.17 Le Conseil
+fédéral peut modifier ou refuser de reprendre des commentaires portant atteinte à
+l’honneur, manifestement contraires à la vérité ou trop longs.18
 3 Les électeurs reçoivent, au plus tôt quatre semaines avant le jour de la votation
 mais au plus tard trois semaines avant cette date, les documents qui, au regard du
 droit cantonal, leur permettent d’exprimer valablement leur vote (bulletin de vote,
@@ -319,9 +321,9 @@ Procès-verbal de la votation
 1 Après chaque votation, les responsables de chaque bureau de vote dressent un pro-
 
 cès-verbal dans lequel ils indiquent le nombre total des électeurs inscrits, y compris
-celui des Suisses de l’étranger, le nombre des votants, le nombre des bulletins
-blancs, des bulletins nuls et des bulletins valables, ainsi que le nombre des électeurs
-qui ont accepté le projet et le nombre de ceux qui l’ont rejeté.26
+celui des Suisses de l’étranger, le nombre des votants, le nombre des bulletins blancs,
+des bulletins nuls et des bulletins valables, ainsi que le nombre des électeurs qui ont
+accepté le projet et le nombre de ceux qui l’ont rejeté.26
 2 Le procès-verbal est transmis au gouvernement cantonal. Celui-ci procède à la
 
 récapitulation des résultats provisoires pour tout le canton, les communique à la
@@ -448,7 +450,8 @@ c.
 Répartition finale: Les sièges qui n’ont pas encore été attribués sont répartis
 entre les cantons ayant obtenu les restes les plus forts. Si plusieurs cantons
 ont le même reste, les premiers à être éliminés sont ceux qui ont obtenu les
-plus petits restes après la division du chiffre de leur population par le premier chiffre de répartition. Si ces restes sont aussi identiques, c’est le sort qui
+plus petits restes après la division du chiffre de leur population par le premier
+chiffre de répartition. Si ces restes sont aussi identiques, c’est le sort qui
 décide.
 
 Art. 1833
@@ -519,7 +522,6 @@ Date limite du dépôt des listes de candidats
 née de l’élection, lequel constitue la date limite du dépôt des listes de candidats; il
 précise à quelle autorité les listes doivent être remises.
 2 Les listes de candidats doivent parvenir à l’autorité cantonale au plus tard à la date
-
 limite du dépôt des listes.
 3 Les cantons communiquent sans retard toute liste de candidats à la Chancellerie
 
@@ -575,8 +577,8 @@ Signataires
 
 1 Toute liste de candidats doit porter la signature manuscrite d’un nombre minimum
 
-d’électeurs dont le domicile politique se trouve dans l’arrondissement. Ce nombre
-est de:
+d’électeurs dont le domicile politique se trouve dans l’arrondissement. Ce nombre est
+de:
 a.
 
 100 dans les cantons qui disposent de 2 à 10 sièges;
@@ -610,8 +612,8 @@ dans ce même arrondissement ou qui y a obtenu au moins trois pour cent des
 suffrages lors du dernier renouvellement intégral du Conseil national.44
 
 4 Le parti qui remplit les conditions prévues à l’al. 3 doit uniquement déposer les
-signatures valables de tous les candidats, du président et du secrétaire.45
 
+signatures valables de tous les candidats, du président et du secrétaire.45
 Art. 25
 
 Mandataire des signataires de la liste46
@@ -663,7 +665,6 @@ Candidatures multiples
 
 canton le biffe immédiatement de toutes les listes.
 2 La Chancellerie fédérale biffe immédiatement des listes de candidats d’un canton
-
 tout nom figurant déjà sur une liste électorale ou sur une liste de candidats d’un autre
 canton.
 3 La Chancellerie fédérale communique immédiatement aux cantons concernés les
@@ -726,7 +727,6 @@ Apparentement
 signataires ou de leurs mandataires, au plus tard à l’échéance du délai accordé pour
 la mise au point des listes (art. 29, al. 4). Entre listes apparentées, seul le sous-apparentement est autorisé.
 1bis Seuls sont valables les sous-apparentements entre listes de même dénomination
-
 qui ne se différencient que par une adjonction destinée à établir une distinction quant
 au sexe, à l’aile d’appartenance d’un groupement, à la région ou à l’âge des candidats.
 2 L’apparentement et le sous-apparentement doivent être indiqués sur les bulletins
@@ -796,9 +796,9 @@ Art. 35
 
 Mode de remplir le bulletin
 
-1 Celui qui utilise un bulletin électoral sans impression peut y inscrire le nom de
+1 Celui qui utilise un bulletin électoral sans impression peut y inscrire le nom de can-
 
-candidats éligibles, ainsi que la dénomination d’une liste ou son numéro d’ordre.
+didats éligibles, ainsi que la dénomination d’une liste ou son numéro d’ordre.
 2 Celui qui utilise un bulletin électoral imprimé peut biffer des noms de candidats
 
 (latoiser); il peut inscrire des noms de candidats d’autres listes (panacher). Il lui est
@@ -823,7 +823,6 @@ Suffrages complémentaires
 autant de suffrages complémentaires attribués à la liste dont la dénomination ou le
 numéro d’ordre est indiqué sur le bulletin. Si celui-ci ne porte aucune dénomination
 ni numéro d’ordre ou s’il porte plus d’une des dénominations déposées ou de numéros, les lignes laissées en blanc ne sont pas comptées (suffrages blancs).
-
 56
 57
 58
@@ -842,20 +841,22 @@ Nouvelle teneur selon le ch. I de la LF du 18 mars 1994, en vigueur depuis le
 Loi fédérale
 
 2 Lorsque plusieurs listes régionales de même dénomination sont déposées dans un
+
 canton, les suffrages complémentaires qui figurent sur un bulletin qui ne porte pas la
 désignation de la région, sont attribués à la liste de la région où le bulletin a été
 déposé.59
-2bis Dans les autres cas d’application de l’art. 31, al. 1bis, les suffrages complémentaires sont attribués à la liste dont la désignation est mentionnée sur le bulletin. Les
-suffrages complémentaires provenant des bulletins électoraux dont la dénomination
-est insuffisante sont attribués à la liste que le groupement a désignée comme liste
+2bis Dans les autres cas d’application de l’art. 31, al. 1bis, les suffrages complémentai-
+
+res sont attribués à la liste dont la désignation est mentionnée sur le bulletin. Les suffrages complémentaires provenant des bulletins électoraux dont la dénomination est
+insuffisante sont attribués à la liste que le groupement a désignée comme liste
 mère.60 61
 3 Les noms qui ne figurent sur aucune liste de l’arrondissement sont biffés. Les voix
-qu’ils ont obtenues comptent toutefois comme suffrages complémentaires lorsque le
-bulletin porte la dénomination d’une liste ou un numéro d’ordre. A défaut de ces
-précisions, ces suffrages ne sont pas comptés (suffrages blancs).
-4 Lorsque la dénomination de la liste ne concorde pas avec le numéro d’ordre qui lui
-est attribué, seule la dénomination est valable.
 
+qu’ils ont obtenues comptent toutefois comme suffrages complémentaires lorsque le
+bulletin porte la dénomination d’une liste ou un numéro d’ordre. A défaut de ces précisions, ces suffrages ne sont pas comptés (suffrages blancs).
+4 Lorsque la dénomination de la liste ne concorde pas avec le numéro d’ordre qui lui
+
+est attribué, seule la dénomination est valable.
 Art. 38
 
 Bulletins électoraux et suffrages nominatifs nuls
@@ -884,16 +885,16 @@ e.
 
 ...62.
 
-2 Lorsque le nom d’un candidat figure plus de deux fois sur un bulletin, les répéti-
-
-tions en surnombre sont biffées.
+2 Lorsque le nom d’un candidat figure plus de deux fois sur un bulletin, les répétitions en surnombre sont biffées.
 3 Lorsqu’un bulletin électoral contient plus de noms qu’il n’y a de sièges à occuper,
 les derniers noms sont biffés.
+4 Les causes de nullité et d’annulation découlant de la procédure cantonale (enveloppe électorale, timbre de contrôle ou estampille, etc.) sont réservées.63
 
 59
 60
 61
 62
+63
 
 Nouvelle teneur selon le ch. I de la LF du 18 mars 1994, en vigueur depuis le
 15 nov. 1994 (RO 1994 2414 2422; FF 1993 III 405)
@@ -902,6 +903,8 @@ Phrase introduite par le ch. I de la LF du 21 juin 2002, en vigueur depuis le 1e
 Introduit par le ch. I de la LF du 18 mars 1994, en vigueur depuis le 15 nov. 1994
 (RO 1994 2414 2422; FF 1993 III 405).
 Abrogée par le ch. II de la LF du 22 mars 1991 (RO 1991 2388; FF 1990 III 429).
+Introduit par le ch. I de la LF du 18 mars 1994, en vigueur depuis le 15 nov. 1994
+(RO 1994 2414 2422; FF 1993 III 405).
 
 13
 
@@ -909,12 +912,9 @@ Abrogée par le ch. II de la LF du 22 mars 1991 (RO 1991 2388; FF 1990 III 429).
 
 Droits politiques
 
-4 Les causes de nullité et d’annulation découlant de la procédure cantonale (enve-
-
-loppe électorale, timbre de contrôle ou estampille, etc.) sont réservées.63
 5 Le canton qui expérimente le vote électronique fixe dans son droit les conditions de
-la validité et les motifs de l’invalidité du vote.64
 
+la validité et les motifs de l’invalidité du vote.64
 Art. 39
 
 Récapitulation des résultats
@@ -950,15 +950,15 @@ Art. 40
 
 Première répartition des mandats entre les listes67
 
-1 Le nombre des suffrages de parti valables de toutes les listes est divisé par le nombre des mandats à attribuer plus un. Le nombre entier immédiatement supérieur au
+1 Le nombre des suffrages de parti valables de toutes les listes est divisé par le nom-
+
+bre des mandats à attribuer plus un. Le nombre entier immédiatement supérieur au
 quotient obtenu constitue le chiffre de répartition.68
 2 Chaque liste se voit attribuer autant de mandats que son nombre total de suffrages
+
 contient de fois ce chiffre de répartition.69
-3
+3 ...70
 
-...70
-
-63
 64
 65
 66
@@ -969,8 +969,6 @@ contient de fois ce chiffre de répartition.69
 
 14
 
-Introduit par le ch. I de la LF du 18 mars 1994, en vigueur depuis le 15 nov. 1994
-(RO 1994 2414 2422; FF 1993 III 405).
 Introduit par le ch. I de la LF du 21 juin 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3193 3199; FF 2001 6051).
 Nouvelle teneur selon le ch. I de la LF du 21 juin 2002, en vigueur depuis le
@@ -1032,6 +1030,7 @@ Art. 42
 Répartition des mandats entre les listes apparentées72
 
 1 Pour la répartition des mandats, chaque groupe de listes apparentées est considéré
+
 d’abord comme liste unique.
 2 Les mandats sont ensuite répartis, selon les art. 40 et 41, entre les listes formant le
 groupe. L’art. 37, al. 2 et 2bis, est réservé.73
@@ -1107,9 +1106,9 @@ peuvent donner leur suffrage à n’importe quel citoyen éligible. Celui qui a 
 plus grand nombre de voix est élu. En cas d’égalité des suffrages, c’est le sort qui
 décide.
 2 Le droit cantonal peut toutefois prévoir une élection tacite si, au trentième jour qui
+
 précède l’élection, l’autorité cantonale compétente n’a reçu qu’une seule candidature
 valable.76
-
 Art. 48
 
 Bulletin électoral
@@ -1187,7 +1186,6 @@ Avis d’élection; publication des résultats de l’élection
 sans retard et par écrit de leur élection aux candidats élus et communique leurs noms
 au Conseil fédéral.82
 2 Le canton publie dans la feuille officielle et dans les huit jours qui suivent le jour
-
 de l’élection les résultats obtenus par chacun des candidats et, le cas échéant, par
 chacune des listes; il mentionne les voies de recours.83
 
@@ -1222,9 +1220,9 @@ Droits politiques
 
 mentaires et des élections de remplacement sont publiés dans la Feuille fédérale.84
 4 A l’expiration du délai de recours (art. 77, al. 2), le canton transmet immédiatement
-
 son procès-verbal à la Chancellerie fédérale. Il transfère les bulletins électoraux à
 l’endroit indiqué par la Chancellerie fédérale dans les dix jours qui suivent l’expiration du délai de recours.85
+
 Art. 53
 
 Vérification des pouvoirs86
@@ -1240,7 +1238,6 @@ dans son règlement.87
 délivre le gouvernement cantonal, peut prendre part à cette délibération et émettre
 son vote, sauf en ce qui concerne sa propre élection.
 3 Lors de l’entrée en fonction d’un suppléant ou après une élection complémentaire
-
 ou une élection de remplacement, un nouveau membre du conseil ne peut prendre
 part aux délibérations qu’après validation de son élection.88
 
@@ -1300,10 +1297,9 @@ est sorti peuvent présenter une liste de candidatures.89
 2 Le candidat ainsi proposé est, après la mise au point de la liste de candidats (art. 22
 et 29), déclaré élu sans scrutin par le gouvernement cantonal, conformément à
 l’art. 45.90
-3 S’il n’est pas fait usage du droit de présentation, un scrutin a lieu.91 Lorsque plu-
-
-sieurs sièges sont vacants, les dispositions réglant l’élection selon le système de la
+3 S’il n’est pas fait usage du droit de présentation, un scrutin a lieu.91 Lorsque plusieurs sièges sont vacants, les dispositions réglant l’élection selon le système de la
 représentation proportionnelle sont applicables; sinon, l’élection a lieu selon le système majoritaire.
+
 Art. 5792
 
 Fin de la législature
@@ -1339,8 +1335,8 @@ Nouvelle teneur selon le ch. I de la LF du 21 juin 2002, en vigueur depuis le
 Nouvelle teneur selon le ch. I de la LF du 18 mars 1994, en vigueur depuis le
 15 nov. 1994 (RO 1994 2414 2422; FF 1993 III 405)
 La modification du titre quatrième (art. 59 à 67) du 21 juin 1996 (RO 1997 753) est
-applicable uniquement aux actes législatifs que les Chambres fédérales adopteront après
-le 31 mars 1997 (art. 2 al. 1 de l’O du 21 fév. 1997 – RO 1997 760).
+applicable uniquement aux actes législatifs que les Chambres fédérales adopteront après le
+31 mars 1997 (art. 2 al. 1 de l’O du 21 fév. 1997 – RO 1997 760).
 
 19
 
@@ -1358,9 +1354,9 @@ Art. 5995
 
 Délai
 
-Pour les actes législatifs sujets au référendum facultatif, le délai de la récolte des
-signatures et de l’établissement des attestations de la qualité d’électeur est de
-100 jours à compter de la publication officielle la plus récente du texte.
+Pour les actes législatifs et les arrêtés fédéraux sujets au référendum, le délai de la
+récolte des signatures et de l’établissement des attestations de la qualité d’électeur est
+de 100 jours à compter de la publication officielle du texte dans la Feuille fédérale.
 Art. 59a96
 
 Portée du délai
@@ -1396,8 +1392,8 @@ suivantes:100
 Introduit par le ch. I de la LF du 21 juin 1996, en vigueur depuis le 1er avril 1997
 (RO 1997 753 759; FF 1993 III 405).
 95
-Nouvelle teneur selon le ch. I de la LF du 21 juin 1996, en vigueur depuis le
-1er avril 1997 (RO 1997 753 759; FF 1993 III 405).
+Nouvelle teneur selon le ch. II 1 de l’annexe à la loi du 13 déc. 2002 sur le Parlement, en
+vigueur depuis le 1er déc. 2003 (RS 171.10).
 96
 Introduit par le ch. I de la LF du 21 juin 1996, en vigueur depuis le 1er avril 1997
 (RO 1997 753 759; FF 1993 III 405).
@@ -1502,9 +1498,7 @@ Refus de l’attestation
 1 L’attestation de la qualité d’électeur est refusée lorsque les conditions de l’art. 61
 
 de la présente loi ne sont pas remplies.
-2 Si l’électeur a signé plusieurs fois la demande, seule l’une des signatures est attes-
-
-tée.
+2 Si l’électeur a signé plusieurs fois la demande, seule l’une des signatures est attestée.
 3 Le motif du refus est indiqué sur la liste de signatures.
 
 Art. 64
@@ -1512,8 +1506,9 @@ Art. 64
 Interdiction de consulter les listes109
 
 1 ...110
-2 Une fois déposées, les listes de signatures ne peuvent être ni restituées ni consultées.
+2 Une fois déposées, les listes de signatures ne peuvent être ni restituées ni consul-
 
+tées.
 Art. 65111
 Art. 66
 
@@ -1574,7 +1569,6 @@ Art. 67a118
 Forme
 
 La lettre que le gouvernement cantonal adresse à la Chancellerie fédérale doit contenir les indications suivantes:
-a.
 
 113
 114
@@ -1582,6 +1576,8 @@ a.
 116
 117
 118
+
+a.
 
 le titre de l’acte législatif et la date de son adoption par l’Assemblée fédérale;
 
@@ -1642,7 +1638,9 @@ lequel elles portent.
 
 3 La Chancellerie fédérale notifie par écrit la décision sur l’aboutissement ou le non-
 
-aboutissement du référendum aux gouvernements de tous les cantons qui ont demandé celui-ci et elle la publie dans la Feuille fédérale, en indiquant le nombre des demandes valables et le nombre des demandes nulles.
+aboutissement du référendum aux gouvernements de tous les cantons qui ont
+demandé celui-ci et elle la publie dans la Feuille fédérale, en indiquant le nombre des
+demandes valables et le nombre des demandes nulles.
 
 Titre 5121
 
@@ -1744,18 +1742,21 @@ du texte dans la Feuille fédérale.
 tées.
 
 126
+127
+128
+129
+130
 
 Nouvelle teneur selon le ch. I de la LF du 21 juin 1996, en vigueur depuis le
 1er avril 1997 (RO 1997 753 759; FF 1993 III 405).
 Introduit par le ch. I de la LF du 21 juin 1996, en vigueur depuis le 1er avril 1997
 (RO 1997 753 759; FF 1993 III 405).
-128 Nouvelle teneur selon le ch. I de la LF du 21 juin 1996, en vigueur depuis le
+Nouvelle teneur selon le ch. I de la LF du 21 juin 1996, en vigueur depuis le
 1er avril 1997 (RO 1997 753 759; FF 1993 III 405).
-129 Introduit par le ch. I de la LF du 21 juin 2002, en vigueur depuis le 1er janv. 2003
+Introduit par le ch. I de la LF du 21 juin 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3193 3199; FF 2001 6051).
-130 Nouvelle teneur selon le ch. I de la LF du 21 juin 1996, en vigueur depuis le
+Nouvelle teneur selon le ch. I de la LF du 21 juin 1996, en vigueur depuis le
 1er avril 1997 (RO 1997 753 759; FF 1993 III 405).
-127
 
 25
 
@@ -1791,17 +1792,18 @@ c.
 les signatures qui figurent sur des listes déposées après l’échéance du délai
 imparti pour la récolte des signatures.132
 
-3 La Chancellerie fédérale publie dans la Feuille fédérale la décision sur l’aboutissement de l’initiative en indiquant, par canton, le nombre des signatures valables et
-des signatures nulles.
+3 La Chancellerie fédérale publie dans la Feuille fédérale la décision sur l’aboutis-
 
+sement de l’initiative en indiquant, par canton, le nombre des signatures valables et
+des signatures nulles.
 Art. 73133
 
 Retrait
 
-1 Toute initiative populaire peut être retirée par le comité d’initiative. Pour être
+1 Toute initiative populaire peut être retirée par le comité d’initiative. Pour être vala-
 
-valable, la déclaration de retrait doit être signée par la majorité absolue des membres
-du comité d’initiative ayant encore le droit de vote.
+ble, la déclaration de retrait doit être signée par la majorité absolue des membres du
+comité d’initiative ayant encore le droit de vote.
 2 Une initiative populaire peut être retirée jusqu’au jour où le Conseil fédéral fixe la
 
 date de la votation populaire. Auparavant, la Chancellerie fédérale invite le comité
@@ -1809,13 +1811,6 @@ d’initiative à lui faire part de sa décision en lui fixant un bref délai de
 3 Aucune initiative revêtant la forme d’une proposition conçue en termes généraux
 
 ne peut être retirée après qu’elle a été approuvée par l’Assemblée fédérale.
-Art. 74134
-
-Traitement
-
-1 Pour soumettre une initiative au vote populaire, le Conseil fédéral dispose d’un
-
-délai de dix mois à compter du vote final des Chambres fédérales, mais au maximum
 
 131
 
@@ -1825,8 +1820,6 @@ Nouvelle teneur selon le ch. I de la LF du 21 juin 1996, en vigueur depuis le
 1er janv. 2003 (RO 2002 3193 3199; FF 2001 6051).
 133 Nouvelle teneur selon le ch. I de la LF du 21 juin 1996, en vigueur depuis le
 1er avril 1997 (RO 1997 753 759; FF 1993 III 405).
-134 Nouvelle teneur selon le ch. I de la LF du 21 juin 1996, en vigueur depuis le
-1er avril 1997 (RO 1997 753 759; FF 1993 III 405).
 
 26
 
@@ -1834,21 +1827,28 @@ Nouvelle teneur selon le ch. I de la LF du 21 juin 1996, en vigueur depuis le
 
 Loi fédérale
 
+Art. 74134
+
+Traitement
+
+1 Pour soumettre une initiative au vote populaire, le Conseil fédéral dispose d’un
+
+délai de dix mois à compter du vote final des Chambres fédérales, mais au maximum
 de dix mois après l’échéance des délais légaux réservés au Parlement pour examiner
 l’initiative populaire.135
 2 Si un acte législatif (contre-projet indirect) est opposé à l’initiative, l’Assemblée
 fédérale peut prolonger le délai dans lequel la votation populaire doit avoir lieu.
-3 Lorsqu’une
+3 Lorsqu’une initiative
 
-initiative conçue en termes généraux est acceptée, la modification
+conçue en termes généraux est acceptée, la modification
 constitutionnelle y afférente, rédigée de toutes pièces, est soumise dans les 30 mois à
 la votation du peuple et des cantons.
 4 Le traitement d’une initiative populaire par le Conseil fédéral et l’Assemblée fédé-
 
 rale ainsi que les délais y relatifs sont régis par la loi du 23 mars 1962 sur les rapports entre les conseils136.137
-Examen de la validité138
-
 Art. 75
+
+Examen de la validité138
 
 1 Lorsqu’une initiative populaire ne respecte pas le principe de l’unité de la matière
 (art. 139, al. 3, et art. 194, al. 2, cst.139), celui de l’unité de la forme (art. 139, al. 3, et
@@ -1858,23 +1858,49 @@ partie, dans la mesure nécessaire.140
 2 L’unité de la matière est respectée lorsqu’il existe un rapport intrinsèque entre les
 différentes parties d’une initiative.
 3 L’unité de la forme est respectée lorsque l’initiative est déposée exclusivement sous
+
 la forme d’une proposition conçue en termes généraux ou exclusivement sous celle
 d’un projet rédigé de toutes pièces.
+
+134
+135
+136
+
+137
+138
+139
+140
+
+Nouvelle teneur selon le ch. I de la LF du 21 juin 1996, en vigueur depuis le
+1er avril 1997 (RO 1997 753 759; FF 1993 III 405).
+Nouvelle teneur selon le ch. I de la LF du 21 juin 2002, en vigueur depuis le
+1er janv. 2003 (RO 2002 3193 3199; FF 2001 6051).
+[RO 1962 811, 1966 1375, 1970 1249, 1972 245 1514, 1974 1051 ch. II 1, 1978 688
+art. 88 ch. 2, 1979 114 art. 66 679 1318, 1984 768, 1985 452, 1986 1712, 1987 600
+art. 16 ch. 3, 1989 257 260, 1990 1530 1642, 1991 857 appendice ch. 1, 1992 641 2344,
+1994 360 2147, 1995 4840, 1996 1725 annexe ch. I 2868, 1997 753 ch. II 760 art. 1
+2022 annexe ch. 4, 1998 646 1418 2847 annexe ch. 8, 1999 468, 2000 273 2093,
+2001 114 ch. I 1, 2002 3371 annexe ch. 1, 2003 2119. RO 2003 3543 annexe ch. I 3].
+Voir actuellement la loi du 13 déc. 2002 sur le Parlement (RS 171.10).
+Nouvelle teneur selon le ch. I de la LF du 21 juin 2002, en vigueur depuis le
+1er janv. 2003 (RO 2002 3193 3199; FF 2001 6051).
+Nouvelle teneur selon le ch. I de la LF du 21 juin 2002, en vigueur depuis le
+1er janv. 2003 (RO 2002 3193 3199; FF 2001 6051).
+RS 101
+Nouvelle teneur selon le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 1er mars 2000
+(RO 2000 411 413; FF 1999 7145).
+
+27
+
+161.1
+
+Droits politiques
 
 Art. 76141
 1 Lorsque l’Assemblée fédérale élabore un contre-projet, trois questions seront sou-
 
 mises aux électeurs sur le même bulletin de vote. Chaque électeur peut déclarer sans
 réserve:
-
-135
-136
-137
-138
-139
-140
-141
-
 a.
 
 S’il préfère l’initiative populaire au régime en vigueur;
@@ -1887,25 +1913,6 @@ c.
 
 Lequel des deux textes devrait entrer en vigueur au cas où le peuple et les
 cantons préféreraient les deux textes au régime en vigueur.
-Nouvelle teneur selon le ch. I de la LF du 21 juin 2002, en vigueur depuis le
-1er janv. 2003 (RO 2002 3193 3199; FF 2001 6051).
-RS 171.11
-Nouvelle teneur selon le ch. I de la LF du 21 juin 2002, en vigueur depuis le
-1er janv. 2003 (RO 2002 3193 3199; FF 2001 6051).
-Nouvelle teneur selon le ch. I de la LF du 21 juin 2002, en vigueur depuis le
-1er janv. 2003 (RO 2002 3193 3199; FF 2001 6051).
-RS 101
-Nouvelle teneur selon le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 1er mars 2000
-(RO 2000 411 413; FF 1999 7145).
-Abrogé par le ch. II de la LF du 7 oct. 1988 (RO 1989 260; FF 1987 III 369 380).
-Nouvelle teneur selon le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 1er mars 2000
-(RO 2000 411 413; FF 1999 7145).
-
-27
-
-161.1
-
-Droits politiques
 
 2 La majorité absolue est déterminée séparément pour chacune des questions. Les
 
@@ -1955,6 +1962,21 @@ le nom et l’adresse du président et du secrétaire du parti national.
 ques. Ce registre est public. L’Assemblée fédérale fixe les modalités dans une
 ordonnance.
 
+141
+
+Abrogé par le ch. II de la LF du 7 oct. 1988 (RO 1989 260; FF 1987 III 369 380).
+Nouvelle teneur selon le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 1er mars 2000
+(RO 2000 411 413; FF 1999 7145).
+142 Introduit par le ch. I de la LF du 21 juin 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 3193 3199; FF 2001 6051).
+143 RS 210
+
+28
+
+161.1
+
+Loi fédérale
+
 Titre 6
 
 Voies de recours
@@ -1968,22 +1990,6 @@ Recours
 a.144 La violation des dispositions sur le droit de vote selon les art. 2 à 4, l’art. 5,
 al. 3 et 6, et les art. 62 et 63 (recours touchant le droit de vote);
 b.145 Des irrégularités affectant les votations (recours touchant les votations);
-142
-
-Introduit par le ch. I de la LF du 21 juin 2002, en vigueur depuis le 1er janv. 2003
-(RO 2002 3193 3199; FF 2001 6051).
-143 RS 210
-144 Nouvelle teneur selon le ch. I de la LF du 18 mars 1994, en vigueur depuis le 15 nov.
-1994 (RO 1994 2414 2422; FF 1993 III 405)
-145 Nouvelle teneur selon le ch. I de la LF du 18 mars 1994, en vigueur depuis le 15 nov.
-1994 (RO 1994 2414 2422; FF 1993 III 405)
-
-28
-
-161.1
-
-Loi fédérale
-
 c.
 
 Des irrégularités affectant la préparation et l’exécution des élections au Conseil national (recours touchant les élections).
@@ -2013,7 +2019,34 @@ importance telles qu’elles ont pu influencer de façon déterminante le résul
 3 Le gouvernement cantonal notifie sa décision sur recours et les autres mesures prises conformément aux art. 34 à 38 et 61, al. 2, de la loi fédérale sur la procédure
 administrative149 et les communique aussi à la Chancellerie fédérale.150
 
+144
+145
+146
+147
+148
+149
+150
+
+Nouvelle teneur selon le ch. I de la LF du 18 mars 1994, en vigueur depuis le
+15 nov. 1994 (RO 1994 2414 2422; FF 1993 III 405)
+Nouvelle teneur selon le ch. I de la LF du 18 mars 1994, en vigueur depuis le
+15 nov. 1994 (RO 1994 2414 2422; FF 1993 III 405)
+Nouvelle teneur selon le ch. I de la LF du 21 juin 2002, en vigueur depuis le
+1er janv. 2003 (RO 2002 3193 3199; FF 2001 6051).
+Abrogé par le ch. I de la LF du 18 mars 1994 (RO 1994 2414; FF 1993 III 405).
+Introduit par le ch. I de la LF du 18 mars 1994, en vigueur depuis le 15 nov. 1994
+(RO 1994 2414 2422; FF 1993 III 405).
+RS 172.021
+Nouvelle teneur selon le ch. I de la LF du 18 mars 1994, en vigueur depuis le
+15 nov. 1994 (RO 1994 2414 2422; FF 1993 III 405)
+
+29
+
+161.1
+
 Art. 80
+
+Droits politiques
 
 Recours de droit administratif
 
@@ -2024,36 +2057,8 @@ compter de la notification de la décision.152
 2 Le recours de droit administratif est en outre recevable contre des décisions de la
 Chancellerie fédérale relatives à l’aboutissement d’une initiative populaire ou d’un
 référendum. Il n’est en revanche pas recevable contre la simple mention, dans la
-
-146
-147
-148
-149
-150
-151
-152
-
-Nouvelle teneur selon le ch. I de la LF du 21 juin 2002, en vigueur depuis le
-1er janv. 2003 (RO 2002 3193 3199; FF 2001 6051).
-Abrogé par le ch. I de la LF du 18 mars 1994 (RO 1994 2414; FF 1993 III 405).
-Introduit par le ch. I de la LF du 18 mars 1994, en vigueur depuis le 15 nov. 1994
-(RO 1994 2414 2422; FF 1993 III 405).
-RS 172.021
-Nouvelle teneur selon le ch. I de la LF du 18 mars 1994, en vigueur depuis le
-15 nov. 1994 (RO 1994 2414 2422; FF 1993 III 405)
-RS 173.110
-Nouvelle teneur selon le ch. I de la LF du 18 mars 1994, en vigueur depuis le
-15 nov. 1994 (RO 1994 2414 2422; FF 1993 III 405)
-
-29
-
-161.1
-
-Droits politiques
-
 Feuille fédérale, que l’initiative populaire ou la demande de référendum n’a manifestement pas atteint le nombre de signatures visé aux art. 66, al. 1, et 72, al. 1.153
 3 Les membres du comité d’initiative peuvent également former le recours de droit
-
 administratif contre des décisions de la Chancellerie fédérale touchant la validité
 formelle de la liste de signatures (art. 69, al. 1) ou le titre de l’initiative (art. 69,
 al. 2).
@@ -2077,6 +2082,24 @@ cantonal touchant les élections (art. 77, al. 1, let. c) dans les cinq jours à
 la notification de la décision. Le Conseil national statue lorsqu’il valide les élections
 (art. 53, al. 1).
 
+151
+152
+
+RS 173.110
+Nouvelle teneur selon le ch. I de la LF du 18 mars 1994, en vigueur depuis le
+15 nov. 1994 (RO 1994 2414 2422; FF 1993 III 405)
+153 Phrase introduite par le ch. I de la LF du 21 juin 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 3193 3199; FF 2001 6051).
+154 RS 173.110
+155 Nouvelle teneur de la phrase selon le ch. I de la LF du 18 mars 1994, en vigueur depuis le
+15 nov. 1994 (RO 1994 2414 2422; FF 1993 III 405).
+
+30
+
+161.1
+
+Loi fédérale
+
 Titre 7
 
 Dispositions communes
@@ -2096,28 +2119,6 @@ Utilisation de techniques nouvelles
 
 positions dérogeant à la présente loi s’ils entendent utiliser des moyens techniques
 nouveaux pour établir les résultats des scrutins.157
-
-153
-154
-155
-156
-157
-
-30
-
-Phrase introduite par le ch. I de la LF du 21 juin 2002, en vigueur depuis le 1er janv. 2003
-(RO 2002 3193 3199; FF 2001 6051).
-RS 173.110
-Nouvelle teneur de la phrase selon le ch. I de la LF du 18 mars 1994, en vigueur depuis le
-15 nov. 1994 (RO 1994 2414 2422; FF 1993 III 405).
-RS 173.110
-Nouvelle teneur selon le ch. I de la LF du 18 mars 1994, en vigueur depuis le
-15 nov. 1994 (RO 1994 2414 2422; FF 1993 III 405)
-
-161.1
-
-Loi fédérale
-
 2 L’utilisation de moyens techniques lors des scrutins est soumise à l’autorisation du
 Conseil fédéral.158
 
@@ -2150,6 +2151,30 @@ Relevés statistiques
 1 Le Conseil fédéral peut ordonner des relevés statistiques sur les élections au Con-
 
 seil national et sur les votations.
+
+156
+157
+158
+159
+160
+161
+
+RS 173.110
+Nouvelle teneur selon le ch. I de la LF du 18 mars 1994, en vigueur depuis le
+15 nov. 1994 (RO 1994 2414 2422; FF 1993 III 405)
+Introduit par le ch. I de la LF du 18 mars 1994, en vigueur depuis le 15 nov. 1994
+(RO 1994 2414 2422; FF 1993 III 405).
+Nouvelle teneur selon le ch. I de la LF du 18 mars 1994, en vigueur depuis le
+15 nov. 1994 (RO 1994 2414 2422; FF 1993 III 405)
+RS 172.021
+RS 173.110
+
+31
+
+161.1
+
+Droits politiques
+
 2 Après avoir entendu le gouvernement cantonal compétent, il peut prévoir que, dans
 
 des communes spécialement désignées, le scrutin aura lieu séparément selon les
@@ -2169,112 +2194,66 @@ Modification de lois fédérales
 1. Le code pénal suisse162 est complété comme il suit:
 Art. 282bis
 ...
-
-158 Introduit par le ch. I de la LF du 18 mars 1994, en vigueur depuis le 15 nov. 1994
-(RO 1994 2414 2422; FF 1993 III 405).
-159 Nouvelle teneur selon le ch. I de la LF du 18 mars 1994, en vigueur depuis le 15 nov.
-1994 (RO 1994 2414 2422; FF 1993 III 405)
-160 RS 172.021
-161 RS 173.110
-162 RS 311.0. La disposition mentionnée ci-dessous est insérée dans ledit code.
-
-31
-
-161.1
-
-Droits politiques
-
 2. La loi sur les rapports entre les conseils163 est modifiée comme il suit:
-Art. 22164
+Art. 22
 Abrogé
 Art. 23
 ...
-Art. 26, al. 1165
+Art. 26, al. 1
 ...
-Art. 27, al. 1166
+Art. 27, al. 1
 ...
 Art. 28, al. 1
 ...
-Art. 29, al. 2 et 3167
-Abrogés
-Art. 29, al. 4168
-...
-Art. 30
-...
-Art. 67, al. 2 et 3169
-...
 
+162
 163
-164
-165
-166
-167
-168
-169
 
 32
 
-RS 171.11. Les dispositions mentionnées ci-dessous sont insérées dans ladite loi.
-Cet article a actuellement une nouvelle teneur.
-Cet art. a actuellement une nouvelle teneur.
-Cet art. a actuellement une nouvelle teneur.
-Cet article a actuellement une nouvelle teneur.
-Cet article a actuellement une nouvelle teneur.
-Cet article est abrogé.
-
-161.1
+RS 311.0. La disposition mentionnée ci-dessous est insérée dans ledit code.
+[RO 1962 811, 1966 1375, 1970 1249, 1972 245 1514, 1974 1051 ch. II 1, 1979 114
+art. 66 679 1318, 1984 768, 1985 452, 1986 1712, 1987 600 art. 16 ch. 3, 1989 257 260,
+1990 1530 1642, 1991 857 appendice ch. 1, 1992 641 2344, 1994 360 2147, 1995 4840,
+1996 1725 annexe ch. I 2868, 1997 753 ch. II 760 art. 1 2022 annexe ch. 4, 1998 646 1418
+2847 annexe ch. 8, 1999 468, 2000 273 2093, 2001 114 ch. I 1, 2002 3371 annexe ch. 1,
+2003 2119. RO 2003 3543 annexe ch. I 3]
 
 Loi fédérale
 
-3. La loi fédérale d’organisation judiciaire170 est modifiée comme il suit:
+161.1
+
+Art. 29, al. 2 et 3
+Abrogés
+Art. 29, al. 4
+...
+Art. 30
+...
+Art. 67, al. 2 et 3
+...
+3. La loi fédérale d’organisation judiciaire164 est modifiée comme il suit:
 Art. 100, let. p
 ...
 Art. 106, al. 1
 ...
-4. La loi fédérale sur la procédure pénale171 est modifiée comme il suit:
-Art. 4, 1er, al. 5 et 6172
+4. La loi fédérale sur la procédure pénale165 est modifiée comme il suit:
+Art. 4, 1er, al. 5 et 6166
 ...
 Art. 5
 Abrogé
-5. La loi fédérale du 12 mars 1948173 relative à la force obligatoire du Recueil systématique des lois et ordonnances de 1848 à 1947 et à la nouvelle série du Recueil
+5. La loi fédérale du 12 mars 1948167 relative à la force obligatoire du Recueil systématique des lois et ordonnances de 1848 à 1947 et à la nouvelle série du Recueil
 des lois est modifiée comme il suit:
 Art. 4, let. a
 ...
-Art. 89
-
-Abrogation de lois fédérales
-
-Sont abrogées:
-
-170
-171
-172
-173
-174
-175
-176
-
-a.
-
-La loi fédérale du 19 juillet 1872174 sur les élections et votations fédérales;
-
-b.
-
-La loi fédérale du 17 juin 1874175 concernant les votations populaires sur les
-lois et arrêtés fédéraux;
-
-c.
-
-La loi fédérale du 23 mars 1962176 concernant le mode de procéder pour les
-initiatives populaires relatives à la revision de la constitution (loi sur les initiatives populaires);
+164
+165
+166
+167
 
 RS 173.110. Les dispositions mentionnées ci-dessous sont insérées dans ladite loi.
 RS 312.0
 Cet art. est actuellement abrogé.
 [RO 1949 II 1627, 1967 17 art. 4 al. 2, 1979 114 art. 72 let. 1. RO 1987 600 art. 16 ch. 1]
-[RS 1 147; RO 1952 69, 1966 875 art. 9, 1971 1361]
-[RS 1 162; RO 1962 827 art. 11 al. 3]
-[RO 1962 827]
 
 33
 
@@ -2282,18 +2261,37 @@ Cet art. est actuellement abrogé.
 
 Droits politiques
 
+Art. 89
+
+Abrogation de lois fédérales
+
+Sont abrogées:
+a.
+
+La loi fédérale du 19 juillet 1872168 sur les élections et votations fédérales;
+
+b.
+
+La loi fédérale du 17 juin 1874169 concernant les votations populaires sur les
+lois et arrêtés fédéraux;
+
+c.
+
+La loi fédérale du 23 mars 1962170 concernant le mode de procéder pour les
+initiatives populaires relatives à la revision de la constitution (loi sur les initiatives populaires);
+
 d.
 
-La loi fédérale du 25 juin 1965177 instituant des facilités en matière de votations et d’élections fédérales;
+La loi fédérale du 25 juin 1965171 instituant des facilités en matière de votations et d’élections fédérales;
 
 e.
 
-La loi fédérale du 8 mars 1963178 répartissant entre les cantons les députés
-au Conseil national;
+La loi fédérale du 8 mars 1963172 répartissant entre les cantons les députés au
+Conseil national;
 
 f.
 
-La loi fédérale du 14 février 1919179 concernant l’élection du Conseil national.
+La loi fédérale du 14 février 1919173 concernant l’élection du Conseil national.
 
 Chapitre 2
 Dispositions transitoires, exécution et entrée en vigueur
@@ -2306,12 +2304,38 @@ Dispositions transitoires
 tions et votations qui ont eu lieu avant la date de son entrée en vigueur. Il en va de
 même des demandes de référendum et des initiatives populaires déposées avant cette
 date. Le droit antérieur continue de régir ces cas.
-2 Dix-huit mois après l’entrée en vigueur de la présente loi, seules les listes de signatures conformes à ses dispositions seront admises.
+2 Dix-huit mois après l’entrée en vigueur de la présente loi, seules les listes de signa-
+
+tures conformes à ses dispositions seront admises.
 3 L’initiative populaire du Parti socialiste concernant la garantie de la liberté de la
 presse, déposée le 31 mai 1935, est classée avec l’assentiment de ses auteurs.
 4 Pour le renouvellement intégral du Conseil national en 1979, le Conseil fédéral
+
 fixera la répartition des sièges après la création du canton du Jura (dérogation à
-l’art. 16, al. 2).180
+l’art. 16, al. 2).174
+
+168
+169
+170
+171
+172
+173
+174
+
+34
+
+[RS 1 147; RO 1952 69, 1966 875 art. 9, 1971 1361]
+[RS 1 162; RO 1962 827 art. 11 al. 3]
+[RO 1962 827]
+[RO 1966 875]
+[RO 1963 415]
+[RS 1 168; RO 1975 601]
+Introduit par le ch. III de la LF du 9 mars 1978, en vigueur depuis le 1er janv. 1979
+(RO 1978 1694 1695; FF 1977 III 850).
+
+161.1
+
+Loi fédérale
 
 Art. 91
 
@@ -2320,29 +2344,8 @@ Exécution
 1 Le Conseil fédéral arrête les dispositions d’exécution.
 2 Pour être valables, les dispositions cantonales d’exécution doivent être approuvées
 
-par la Confédération181. Elles seront établies dans le délai de dix-huit mois à compter
+par la Confédération175. Elles seront établies dans le délai de dix-huit mois à compter
 de l’adoption de la présente loi par l’Assemblée fédérale.
-
-177
-178
-179
-180
-
-[RO 1966 875]
-[RO 1963 415]
-[RS 1 168; RO 1975 601]
-Introduit par le ch. III de la LF du 9 mars 1978, en vigueur depuis le 1er janv. 1979
-(RO 1978 1694 1695; FF 1977 III 850).
-181 Modifié par le ch. III de la LF du 15 déc. 1989 relative à l’approbation d’actes législatifs
-des cantons par la Confédération, en vigueur depuis le 1er fév. 1991 (RO 1991 362 369;
-FF 1988 II 1293).
-
-34
-
-161.1
-
-Loi fédérale
-
 Art. 92
 
 Référendum et entrée en vigueur
@@ -2350,11 +2353,14 @@ Référendum et entrée en vigueur
 1 La présente loi est soumise au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er juillet 1978182
+Date de l’entrée en vigueur: 1er juillet 1978176
 
-182
+175
 
-ACF du 21 mai 1978 (RO 1978 711)
+Modifié par le ch. III de la LF du 15 déc. 1989 relative à l’approbation d’actes législatifs
+des cantons par la Confédération, en vigueur depuis le 1er fév. 1991 (RO 1991 362 369;
+FF 1988 II 1293).
+176 ACF du 21 mai 1978 (RO 1978 711)
 
 35
 
