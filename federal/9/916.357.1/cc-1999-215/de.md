@@ -4,8 +4,8 @@ sr: "916.357.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/215"
 title: "Verordnung des BLW vom 30. März 1999 über die Buttereinfuhr"
 lang: "de"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/215/20000101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-215-20000101-de-pdf-a.pdf"
+version: "2000-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/215/20000715/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-215-20000715-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,10 +14,11 @@ Verordnung des BLW
 
 916.357.1
 
-vom 30. März 1999 (Stand am 25. Januar 2000)
+vom 30. März 1999 (Stand am 25. Juli 2000)
 
 Das Bundesamt für Landwirtschaft
-gestützt auf Artikel 42 Absätze 1 und 3 des Landwirtschaftsgesetzes1,
+gestützt auf Artikel 42 Absätze 1 und 3 des Landwirtschaftsgesetzes vom
+29. April 19981,
 verordnet:
 
 Art. 1
@@ -62,7 +63,6 @@ Bemessungsperiode für die Inlandleistung
 
 Die Inlandleistung wird berechnet auf Grund der Inlandleistung zwischen dem
 14. und dem 3. Monat vor der Kontingentsperiode.
-
 AS 1999 1440
 1
 SR 910.1
@@ -84,8 +84,8 @@ Gesuchseinreichung
 Inlandleistung bis spätestens am 30. November vor Beginn der Kontingentsperiode
 einzureichen.
 2 Die Meldung der Inlandleistungen kann über die Organisation der Butterhersteller
-
 erfolgen.
+
 Art. 6
 
 Einfuhr von anderen Fettstoffen aus Milch
@@ -102,13 +102,13 @@ Art. 8
 Änderung bisherigen Rechts
 
 Anhang 4 Ziffer 4, Marktordnung Milchprodukte, Nummer 07.4 der Agrareinfuhrverordnung vom 7. Dezember 19983 wird wie folgt geändert:
-...
-Art. 9
+...4
+Art. 95
 
 Übergangsbestimmung
 
-Gesuche für das Jahr 1999 sind dem Bundesamt unter Angabe der Inlandleistung bis
-spätestens am 31. Mai 1999 einzureichen.
+Die Erhöhung des Zollkontingentes 07.41 vom 15. Juli 2000 um 2000 Tonnen wird
+den Butterproduzenten nach Artikel 1 Absatz 3 zugeteilt.
 Art. 10
 
 Inkrafttreten
@@ -116,7 +116,11 @@ Inkrafttreten
 Diese Verordnung tritt am 1. Mai 1999 in Kraft.
 
 3
+4
+5
 
 2
 
 SR 916.01. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+Diese Nummer hat eine neue Fassung.
+Fassung gemäss Ziff. II der V des BLW vom 6. Juli 2000 (AS 2000 1885).
