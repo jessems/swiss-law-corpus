@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/1834_1834_1834"
 title: "Accord européen du 15 novembre 1975 sur les grandes routes de trafic international (AGR) (avec annexes)"
 short: "AGR"
 lang: "fr"
-version: "2000-10-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1834_1834_1834/20001020/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1834_1834_1834-20001020-fr-pdf-a.pdf"
+version: "2001-12-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1834_1834_1834/20011204/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1834_1834_1834-20011204-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
