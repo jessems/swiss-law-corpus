@@ -4,8 +4,8 @@ sr: "916.351.021.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/312"
 title: "Ordinanza del DFE del 13 aprile 1999 concernente l'assicurazione della qualità nella produzione lattiera"
 lang: "it"
-version: "2003-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/312/20030201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-312-20030201-it-pdf-a.pdf"
+version: "2004-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/312/20040901/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-312-20040901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 del DFE concernente l’assicurazione della qualità
 nella produzione lattiera1
-del 13 aprile 1999 (Stato 18 febbraio 2003)
+del 13 aprile 1999 (Stato 7 settembre 2004)
 
 Il Dipartimento federale dell’economia,
 visto l’articolo 4 dell’ordinanza del 7 dicembre 19982 sulla qualità del latte,
@@ -67,15 +67,11 @@ Agricoltura
 Sezione 2: Concimazione
 Art. 4
 1 La concimazione delle superfici foraggere eccessiva, unilaterale o eseguita fuori
+
 stagione è vietata. Nel quadro dello sfruttamento di superfici foraggere, il foraggio
 non dev’essere imbrattato con concimi aziendali e concimi a base di scarti.
-2
-
-I bollettini di consegna per i fanghi di depurazione vanno conservati per tre anni.4
-
-3 Per il compostaggio ai margini dei campi vanno osservate le istruzioni e le racco-
-
-mandazioni dell’Istituto per la protezione dell’ambiente e per l’agricoltura della
+2 I bollettini di consegna per i fanghi di depurazione vanno conservati per tre anni.4
+3 Per il compostaggio ai margini dei campi vanno osservate le istruzioni e le raccomandazioni dell’Istituto per la protezione dell’ambiente e per l’agricoltura della
 Stazione federale di ricerche in agroecologia e agricoltura nonché le direttive del
 servizio cantonale competente.
 
@@ -94,11 +90,12 @@ sizione normale del latte e del grasso del latte.
 3 Il foraggio e l’acqua di abbeveramento non devono pregiudicare la salute degli
 
 animali e la qualità del latte. Possono essere utilizzati unicamente alimenti per animali non guasti e ineccepibili dal profilo igienico.
-4 Gli alimenti per animali vietati o soggetti a restrizioni sono elencati nell’allegato 2. La
-lista di questi alimenti vale per tutti gli animali tenuti nelle stalle del bestiame da latte.
+4 Gli alimenti per animali vietati o soggetti a restrizioni sono elencati nell’allegato 2.
+La lista di questi alimenti vale per tutti gli animali tenuti nelle stalle del bestiame da
+latte.
 5 In caso di contaminazione radioattiva, vanno raccolte presso i servizi competenti
-informazioni sul foraggiamento.
 
+informazioni sul foraggiamento.
 Art. 6
 
 Insilati
@@ -112,7 +109,7 @@ zione federale di ricerche per la produzione animale.
 3 Gli insilati vanno prelevati in modo che non si verifichi una seconda fermentazione
 
 né sulla superficie di prelievo né nell’alimento per animali preparato per la somministrazione.
-4 Insilati di qualità difettosa possono essere somministrati unicamente dopo la mungitura. Insilati di cattiva qualità non possono essere somministrati alle vacche da latte e
+
 4
 
 2
@@ -124,6 +121,9 @@ Assicurazione della qualità nella produzione lattiera
 
 916.351.021.1
 
+4 Insilati di qualità difettosa possono essere somministrati unicamente dopo la mun-
+
+gitura. Insilati di cattiva qualità non possono essere somministrati alle vacche da latte e
 vanno allontanati dall’area di stabulazione del bestiame da latte. La qualità dell’insilato
 si basa sulle direttive emanate dalla Stazione federale di ricerche lattiere (FAM).
 Art. 7
@@ -134,7 +134,9 @@ Foraggiamento senza insilati
 
 esse prodotto è utilizzato per la fabbricazione di formaggio ai sensi dell’articolo 3
 dell’ordinanza del 7 dicembre 19985 sul sostegno del prezzo del latte.
-2 L’allegato 3 numero 1 stabilisce le esigenze relative al foraggiamento senza insilati.
+2 L’allegato 3 numero 1 stabilisce le esigenze relative al foraggiamento senza insi-
+
+lati.
 3 Oltre agli alimenti per animali di cui all’allegato 2, alcuni alimenti per animali
 
 sono vietati o soggetti a utilizzazione ristretta durante il periodo della fabbricazione
@@ -151,10 +153,10 @@ Immagazzinamento di alimenti per animali
 
 scano e non siano infestati da parassiti.
 2 Le stazioni federali di ricerche definiscono i prodotti che possono essere utilizzati
-per il trattamento delle piante e la protezione nonché la conservazione dei raccolti.
-3 Per il trattamento dei locali destinati all’immagazzinamento
 
-degli alimenti per
+per il trattamento delle piante e la protezione nonché la conservazione dei raccolti.
+3 Per il trattamento dei locali destinati all’immagazzinamento degli alimenti per
+
 animali possono essere utilizzati soltanto i prodotti del legno autorizzati dalla
 Stazione federale di ricerche in economia e tecnologia agricola (FAT).
 Art. 9
@@ -174,10 +176,7 @@ Manutenzione dei locali di stabulazione
 
 mento nonché i locali aziendali appartenenti alla stalla vanno mantenuti puliti, in
 ordine e in ottimo stato.
-2 I giacigli devono essere sempre asciutti e puliti. Come lettiera sono autorizzati uni-
 
-camente paglia e altri materiali adeguati quali canne, fogliame o segatura essiccata in
-ottimo stato.
 5
 
 RS 916.350.2
@@ -188,9 +187,13 @@ RS 916.350.2
 
 Agricoltura
 
-3 Per la lotta contro le mosche con sostanze insetticide sono ammessi unicamente
-prodotti autorizzati dalla FAM.
+2 I giacigli devono essere sempre asciutti e puliti. Come lettiera sono autorizzati uni-
 
+camente paglia e altri materiali adeguati quali canne, fogliame o segatura essiccata
+in ottimo stato.
+3 Per la lotta contro le mosche con sostanze insetticide sono ammessi unicamente
+
+prodotti autorizzati dalla FAM.
 Art. 11
 
 Tenuta e cura degli animali
@@ -228,61 +231,42 @@ Esecuzione del controllo delle mammelle
 di tutte le vacche il cui latte viene messo in commercio devono essere sottoposte alla
 prova di Schalm almeno una volta al mese. Il latte di quarti che reagiscono positivamente alla prova di Schalm (++, +++) è considerato difettoso.
 2 Nelle aziende d’estivazione il primo controllo va eseguito al più tardi sette giorni
+
 dopo il carico dell’alpe.
 3 La prova di Schalm può essere sostituita dalla determinazione, per ogni vacca, del
+
 numero di cellule in campioni di mungitura quotidiana dei 4/4, eseguita dalle federazioni d’allevamento, oppure dalla misurazione permanente della conduttività del
 latte di ogni quarto. Se il numero di cellule del latte di una vacca è superiore a
 150 000 o la conduttività del latte di un quarto diverge dalla norma nella misura del
 50 per cento, occorre sottoporre la vacca alla prova di Schalm.
 
+4
+
+Assicurazione della qualità nella produzione lattiera
+
 Art. 136
+
+916.351.021.1
 
 Registrazione dei risultati dei controlli
 
 I risultati dei controlli giusta l’articolo 12 vanno annotati per scritto e conservati per
 tre anni.
 
-6
-
-4
-
-Nuovo testo giusta il n. I dell’O del DFE del 20 dic. 2002, in vigore dal 1° feb. 2003
-(RU 2003 343).
-
-Assicurazione della qualità nella produzione lattiera
-
-916.351.021.1
-
 Sezione 6: Trattamento degli animali con medicamenti
-Art. 14
+Art. 147
 
 Trattamento delle vacche
 
-Un trattamento con medicamenti da vendersi su ricetta medica può essere eseguito
-solo dal veterinario o d’intesa con esso.
-Art. 15
+Nel trattamento con medicinali ci si deve attenere alle esigenze dell’ordinanza del
+18 agosto 20048 sui medicamenti per uso veterinario.
+Art. 159
 
 Registrazione dei trattamenti con medicamenti
 
-1 Per ogni trattamento con medicamenti che richiedono un termine d’attesa per la
-
-fornitura del latte vanno annotati il numero dell’animale, la data del trattamento, il
-nome del veterinario, il nome del medicamento, il termine di attesa prescritto nonché
-la data della ripresa della fornitura del latte in un registro, su una cartella clinica per
-il bestiame da latte o in altra forma scritta adeguata.
-2 Le iscrizioni vanno conservate per tre anni.7
-
-Art. 16
-
-Medicamenti destinati al trattamento delle vacche asciutte
-
-1 Durante la lattazione non possono essere usati medicamenti destinati al trattamento
-
-delle vacche asciutte (protezione delle mammelle).
-2 In caso di aborto o di parto prematuro di vacche trattate con medicamenti destinati
-
-al trattamento delle vacche asciutte nel periodo di asciutta minimo prescritto dal
-fabbricante, il latte può essere messo in commercio soltanto se l’analisi ha dimostrato che esso è esente da residui.
+L’obbligo di registrazione è retto dagli articoli 25–29 dell’ordinanza del 18 agosto
+200410 sui medicamenti per uso veterinario.
+Art. 1611
 
 Sezione 7: Esigenze relative al latte dei singoli animali
 Art. 17
@@ -296,7 +280,12 @@ Latte che non può essere messo in commercio
 
 1 È vietata in particolare la messa in commercio di:
 
+6
 7
+8
+9
+10
+11
 
 a.
 
@@ -305,7 +294,8 @@ latte di vacche che presentano sintomi di una malattia trasmissibile all’uomo
 
 b.
 
-latte proveniente da quarti curati con medicamenti che richiedono un periodo d’attesa per la fornitura del latte o che possono pregiudicare la qualità del
+latte proveniente da quarti curati con medicamenti che richiedono un periodo
+d’attesa per la fornitura del latte o che possono pregiudicare la qualità del
 latte durante il trattamento e il periodo d’attesa prescritto;
 
 c.
@@ -313,8 +303,18 @@ c.
 latte proveniente da quarti visibilmente infiammati o che hanno reagito
 positivamente alla prova di Schalm (++, +++);
 
+d.
+
+latte di vacche colpite da una malattia che può alterare la qualità del latte
+come infezioni o diarrea con febbre, acetonemia, cisti ovariche, infezioni
+
 Nuovo testo giusta il n. I dell’O del DFE del 20 dic. 2002, in vigore dal 1° feb. 2003
 (RU 2003 343).
+Nuovo testo giusta il n. I dell'O del 20 ago. 2004 (RU 2004 4093).
+RS 812.212.27
+Nuovo testo giusta il n. I dell'O del 20 ago. 2004 (RU 2004 4093).
+RS 812.212.27
+Abrogato dal n. I dell'O del 20 ago. 2004 (RU 2004 4093).
 
 5
 
@@ -322,13 +322,8 @@ Nuovo testo giusta il n. I dell’O del DFE del 20 dic. 2002, in vigore dal 1° 
 
 Agricoltura
 
-d.
-
-latte di vacche colpite da una malattia che può alterare la qualità del latte
-come infezioni o diarrea con febbre, acetonemia, cisti ovariche, infezioni
 dell’apparato genitale con perdite, ferite aperte o purulente alle mammelle o
 nella zona circostante;
-
 e.
 
 latte di vacche prodotto nei primi otto giorni dopo il parto;
@@ -375,56 +370,61 @@ né trattare il latte.
 2 Le persone che mungono o trattano il latte devono annunciare al produttore eventuali sintomi di malattia accertati dal medico. Il produttore è tenuto a informare il
 personale circa l’obbligo di notifica.
 3 Le persone occupate nella mungitura o nel trattamento del latte devono indossare
+
 abiti puliti e adeguati.
 4 È obbligatorio lavare accuratamente le mani e gli avambracci immediatamente
+
 prima della mungitura e mantenerli puliti durante l’intera operazione.
 5 Il produttore deve provvedere affinché il settore di mungitura sia provvisto di
 
 un’adeguata installazione sanitaria.
 6 Eventuali ferite vanno coperte da una fasciatura impermeabile.
 
-6
-
-Assicurazione della qualità nella produzione lattiera
-
 Art. 20
-
-916.351.021.1
 
 Mungitura
 
 1 Immediatamente prima e durante la mungitura, non è permesso svolgere attività
 
 che potrebbero alterare la qualità del latte. Ciò vale in particolare per i lavori d’insilamento nonché per trattamenti con medicamenti.
+
+6
+
+Assicurazione della qualità nella produzione lattiera
+
+916.351.021.1
+
 2 Prima
 
 della mungitura, occorre eliminare eventuali resti di acqua dalle parti
 dell’impianto e dai contenitori che entrano in contatto con il latte.
+
 3 All’inizio della mungitura, i primi getti di ogni quarto vanno controllati al fine di
 
 assicurarsi che il latte non presenti anomalie visibili. A tale scopo va usato un
 bicchiere per la premungitura o un altro dispositivo idoneo.
 4 Le vacche affette da malattie alla mammella o trattate con antibiotici vanno munte
-
 per ultime. Eccezioni a questo principio sono ammesse soltanto se è possibile escludere con certezza ogni contaminazione del latte.
 5 Prima della mungitura, le mammelle vanno pulite con materiale monouso (a secco:
-
 con paglia di legno o carta per mammelle; umido: con preparati per l’igiene delle
 mammelle) oppure sottoposte a una doccia. In caso di lavaggio con acqua, le mammelle vanno asciugate con materiale monouso. Per l’igiene e la cura delle mammelle
 sono ammessi unicamente i prodotti riconosciuti dalla FAM.
-6 L’acqua utilizzata per la pulizia delle mammelle deve essere ineccepibile dal
+6 L’acqua
+
+utilizzata per la pulizia delle mammelle deve essere ineccepibile dal
 profilo batteriologico.
+
 7 Per la mungitura a mano possono essere utilizzati unicamente unguenti puliti e
 
 riconosciuti dalla FAM.
 8 Per la disinfezione dei capezzoli possono essere utilizzate unicamente le sostanze
 
-autorizzate dall’Istituto svizzero per gli agenti terapeutici.8
+autorizzate dall’Istituto svizzero per gli agenti terapeutici.12
 
 Sezione 9:
 Pulizia e disinfezione degli impianti di mungitura
 e delle attrezzature per il latte
-Art. 219
+Art. 2113
 
 Principio
 
@@ -438,14 +438,20 @@ Detergenti e disinfettanti
 
 possono essere utilizzati soltanto prodotti chimici riconosciuti a tale scopo dalla
 FAM.
+2 I detergenti e i disinfettanti vanno conservati negli imballaggi originali o in conte-
 
-8
-9
+nitori particolari contrassegnati e provvisti dei dispositivi conformemente alla legge
+del 21 marzo 196914 sui veleni; essi vanno tenuti separatamente dalle derrate
+alimentari nonché dagli alimenti per animali.
+12
+13
+14
 
 Nuovo testo giusta il n. I dell’O del DFE del 20 dic. 2002, in vigore dal 1° feb. 2003
 (RU 2003 343).
 Nuovo testo giusta il n. I dell’O del DFE del 20 dic. 2002, in vigore dal 1° feb. 2003
 (RU 2003 343).
+RS 813.0
 
 7
 
@@ -453,9 +459,6 @@ Nuovo testo giusta il n. I dell’O del DFE del 20 dic. 2002, in vigore dal 1° 
 
 Agricoltura
 
-2 I detergenti e i disinfettanti vanno conservati negli imballaggi originali o in contenitori particolari contrassegnati e provvisti dei dispositivi conformemente alla legge
-del 21 marzo 196910 sui veleni; essi vanno tenuti separatamente dalle derrate
-alimentari nonché dagli alimenti per animali.
 3 Le sostanze della classe di tossicità 2 vanno conservate sotto chiave.
 
 Art. 23
@@ -475,16 +478,18 @@ Attrezzatura ausiliaria e materiale d’uso corrente
 1 Per la pulizia e la disinfezione possono essere utilizzate unicamente attrezzature
 
 ausiliarie ineccepibili dal profilo igienico quali spazzole, vasche adibite alla pulizia,
-secchi e spugne, da sostituire periodicamente, in particolare in caso di evidente usura. È vietato l’uso di stracci e panni.
+secchi e spugne, da sostituire periodicamente, in particolare in caso di evidente
+usura. È vietato l’uso di stracci e panni.
 2 Il materiale ausiliario utilizzato per pulire le attrezzature per il latte, segnatamente
-le spazzole, non può essere destinato ad altri scopi.
 
+le spazzole, non può essere destinato ad altri scopi.
 Art. 25
 
 Pulizia dei secchi e degli impianti di mungitura con lattedotto,
 delle sale di mungitura e delle attrezzature per il latte
 
 1 Le superfici esterne delle attrezzature per la mungitura e, se necessario, le sale di
+
 mungitura vanno pulite accuratamente immediatamente dopo la mungitura. Le parti
 degli impianti di mungitura che conducono il latte vanno risciacquate con acqua.
 2 Le altre attrezzature per il latte vanno risciacquate subito dopo l’uso.
@@ -495,28 +500,29 @@ riconosciuto dalla FAM. Se necessario, le parti degli impianti esposte quali rub
 guarnizioni, valvole di scarico, chiusure a vite dei filtri e spugne vanno lavate e
 disinfettate a mano.
 4 Per gli impianti di mungitura in stalle a stabulazione fissa e le sale di mungitura
+
 dotate di un impianto per la pulizia completamente automatico o con dosaggio
 automatico del detergente, il tempo di pulizia, la temperatura all’inizio e alla fina
 dell’operazione e la quantità di detergente usato devono essere controllati regolarmente nonché registrati almeno una volta al mese. Le iscrizioni vanno conservate
-per almeno tre anni.11
+per almeno tre anni.15
 5 La pulitura e la disinfezione degli impianti di mungitura in stalle a stabulazione
+
 fissa e delle sale di mungitura possono essere fatte costantemente o alternativamente
-10
-11
+con acqua bollente in un processo continuo (dentro/fuori) con l’aggiunta di un acido
+prescritto per questo processo (pulizia con acqua bollente e acidi).
+
+15
 
 8
 
-RS 813.0
 Nuovo testo giusta il n. I dell’O del DFE del 20 dic. 2002, in vigore dal 1° feb. 2003
 (RU 2003 343).
 
 Assicurazione della qualità nella produzione lattiera
 
-916.351.021.1
-
-con acqua bollente in un processo continuo (dentro/fuori) con l’aggiunta di un acido
-prescritto per questo processo (pulizia con acqua bollente e acidi).
 Art. 26
+
+916.351.021.1
 
 Prevenzione ed eliminazione del tartaro
 
@@ -553,7 +559,8 @@ messi in sesto. Il produttore deve farsi certificare la revisione mediante un ap
 modulo messo a disposizione dalla FAM, compilato e firmato dall’esperto.
 3 Le superfici delle attrezzature per il latte che entrano in contatto con il latte vanno
 
-controllate almeno una volta alla settimana al fine di rilevare eventuali danni o usura. Se necessario, occorre sostituire le attrezzature stesse o parti di esse.
+controllate almeno una volta alla settimana al fine di rilevare eventuali danni o
+usura. Se necessario, occorre sostituire le attrezzature stesse o parti di esse.
 
 Sezione 10: Trattamento e immagazzinamento del latte
 Art. 30
@@ -563,38 +570,36 @@ Trasporto del latte dall’impianto di mungitura
 1 Il latte va versato delicatamente attraverso il sistema di condotta e di riempimento
 
 nei recipienti di trasporto e d’immagazzinamento.
-2 Occorre ridurre al minimo la formazione di schiuma, in modo
-
-da evitare che
+2 Occorre ridurre al minimo la formazione di schiuma, in modo da evitare che
 
 un’alterazione della materia grassa pregiudichi la qualità del latte.
 3 Il sistema di trasporto va controllato periodicamente per verificarne la tenuta, la
 
 pulizia e l’usura. Eventuali parti danneggiate, porose o vecchie vanno sostituite.
-
-9
-
-916.351.021.1
-
 Art. 31
-
-Agricoltura
 
 Filtrazione del latte
 
 1 Durante o immediatamente dopo la mungitura, il latte va filtrato attraverso un
 
 apparecchio di filtrazione idoneo per le derrate alimentari e attraverso un filtro
+9
+
+916.351.021.1
+
+Agricoltura
+
 ovattato o di stoffa non tessuta. Sono autorizzati soltanto filtri monouso da sostituire
-prima di ogni mungitura.12
+prima di ogni mungitura.16
 2 Qualora venissero utilizzati altri tipi di filtro idonei per le derrate alimentari, il
+
 produttore deve esigere dal fabbricante o dal fornitore la prova che hanno la stessa
 efficacia filtrante. L’utilizzazione di filtri che influiscono sul numero di cellule è
-proibita.13
+proibita.17
 3 Se il latte di caseificio viene fornito direttamente due volte al giorno, il produttore
+
 di latte e l’utilizzatore possono convenire per scritto che il latte venga filtrato all’atto
 della presa in consegna da parte del caseificio.
-
 Art. 32
 
 Intervallo di fornitura del latte e condizioni di immagazzinamento
@@ -602,16 +607,16 @@ Intervallo di fornitura del latte e condizioni di immagazzinamento
 1 Il latte deve, per principio, essere consegnato due volte al giorno immediatamente
 
 dopo la mungitura.
-2 Deroghe sono ammesse unicamente alle condizioni seguenti: 14
+2 Deroghe sono ammesse unicamente alle condizioni seguenti: 18
 
 a.
 
 il latte venga raffreddato ai sensi dell’articolo 33 capoverso 2 e immagazzinato in un magazzino o locale per il latte ai sensi dell’articolo 40;
 
-b.15 se il latte viene utilizzato per la fabbricazione di latte di consumo o di
+b.19 se il latte viene utilizzato per la fabbricazione di latte di consumo o di
 prodotti a base di latte pastorizzato, uperizzato o sterilizzato, la prima mungitura può essere immagazzinata per 48 ore al massimo prima del trasporto
 verso l’azienda di trasformazione;
-c.16 se il latte è destinato alla trasformazione in prodotti a base di latte crudo o
+c.20 se il latte è destinato alla trasformazione in prodotti a base di latte crudo o
 termizzato, la durata di immagazzinamento deve essere conforme alle istruzioni del capo dell’azienda di trasformazione.
 Art. 33
 
@@ -621,13 +626,15 @@ Raffreddamento del latte
 
 rante tutto l’anno, con acqua fredda corrente. L’utilizzatore può autorizzare deroghe.
 2 Se la fornitura ha luogo una volta al giorno o ogni due giorni, il latte dev’essere
+
 raffreddato immediatamente dopo la mungitura in modo da raggiungere, entro due
 ore, la temperatura di almeno 8 °C se la fornitura ha luogo una volta al giorno, e di
-6 °C se la fornitura avviene ogni due giorni. Il latte va immagazzinato alle tempera12
-13
-14
-15
+6 °C se la fornitura avviene ogni due giorni. Il latte va immagazzinato alle temperature menzionate. Il produttore deve verificare regolarmente il tempo di raffreddamento e la temperatura d’immagazzinamento. Durante il raffreddamento e l’immagazzinamento non deve verificarsi alcuna alterazione della materia grassa che possa
 16
+17
+18
+19
+20
 
 10
 
@@ -646,12 +653,11 @@ Assicurazione della qualità nella produzione lattiera
 
 916.351.021.1
 
-ture menzionate. Il produttore deve verificare regolarmente il tempo di raffreddamento e la temperatura d’immagazzinamento. Durante il raffreddamento e l’immagazzinamento non deve verificarsi alcuna alterazione della materia grassa che possa
 pregiudicare la qualità del latte. Per il latte di caseificio, l’utilizzatore può autorizzare deroghe quanto alla temperatura di raffreddamento.
-3 Il latte delle aziende d’estivazione va raffreddato e immagazzinato immediatamente
-dopo la mungitura in modo da non alterare la qualità del latte e dei prodotti che se
-ne ottengono.
+3 Il latte delle aziende d’estivazione va raffreddato e immagazzinato immediatamen-
 
+te dopo la mungitura in modo da non alterare la qualità del latte e dei prodotti che se
+ne ottengono.
 Art. 34
 
 Collocazione dei recipienti per il trasporto del latte
@@ -672,7 +678,6 @@ Trasporto del latte
 
 co. Il veicolo adibito al trasporto va mantenuto pulito. Con il latte non possono essere trasportati animali e oggetti estranei, che potrebbero pregiudicarne la qualità.
 2 Se viene collocato fuori dall’azienda in vista del trasporto, il latte deve essere
-
 sorvegliato.
 3 I lattodotti vanno puliti e sottoposti a manutenzione secondo le indicazioni del
 
@@ -703,16 +708,16 @@ c.
 
 gli animali affetti da malattie trasmissibili all’uomo o ad altri animali devono
 poter essere isolati; nelle stalle a stabulazione libera deve sussistere la possibilità di separare vacche sane, malate e partorienti;
-11
-
-916.351.021.1
-
-Agricoltura
 
 d.
 
 pareti, pedane e pavimenti devono essere facili da pulire e deve essere
 garantito un buono scolo;
+11
+
+916.351.021.1
+
+Agricoltura
 
 e.
 
@@ -747,10 +752,10 @@ Impianti di mungitura
 stenti alla corrosione e facili da pulire. Non devono alterare la qualità del latte.
 2 Gli impianti di mungitura, le parti di impianto e i pezzi di ricambio devono essere
 
-perlomeno conformi alla norma ISO 570717.
+perlomeno conformi alla norma ISO 570721.
 3 Gli impianti di mungitura con lattodotto vanno installati secondo le istruzioni della
-FAT.
 
+FAT.
 Art. 39
 
 Locali di mungitura
@@ -778,13 +783,14 @@ una mungitura e l’altra;
 
 e.
 
-occorre disporre di quantità sufficienti di acqua calda (potabile) per la pulizia dell’impianto e delle attrezzature utilizzate.
+occorre disporre di quantità sufficienti di acqua calda (potabile) per la pulizia
+dell’impianto e delle attrezzature utilizzate.
 
 2 Il luogo di collocamento dell’impianto di mungitura mobile sui pascoli deve essere
 
 pulito.
 
-17
+21
 
 12
 
@@ -876,13 +882,13 @@ per il latte.
 i locali giusta i capoversi 1-3 possono essere impiegati unicamente per
 attività connesse al latte; sono vietate le installazioni che non servono alla produzione, al raffreddamento e all’immagazzinamento del latte. Nelle aziende d’estivazione
 è permesso l’immagazzinamento di derrate alimentari in contenitori chiusi.
+
 5 Alle aziende d’estivazione non si applicano il capoverso 3 lettere a ultima frase, c
 prima frase, d e i.
 
 13
 
 916.351.021.1
-
 Art. 41
 
 Agricoltura
@@ -890,7 +896,7 @@ Agricoltura
 Impianto di raffreddamento del latte
 
 L’impianto di raffreddamento deve essere conforme perlomeno ai requisiti della
-norma ISO 570818. La potenza dev’essere regolata in modo da raffreddare il latte a
+norma ISO 570822. La potenza dev’essere regolata in modo da raffreddare il latte a
 3-5 °C in due ore.
 Art. 42
 
@@ -906,6 +912,7 @@ sono ammessi soltanto l’alluminio o l’acciaio inossidabile.
 trattamento, il raffreddamento, l’immagazzinamento, il trasporto e il ritiro del latte,
 ma non per l’immagazzinamento di siero o di latte magro.
 3 Il deposito delle attrezzature per la mungitura e delle attrezzature per il latte deve
+
 essere protetto, ubicato fuori dalla stalla e sufficientemente distante dal letamaio e
 dalla fossa del liquame. Il deposito delle attrezzature per la mungitura nelle sale di
 mungitura è autorizzato, sempreché avvenga in condizioni igieniche ineccepibili.
@@ -921,16 +928,17 @@ Disposizioni transitorie
 
 non hanno una successione garantita e fino al 31 ottobre 2001 per le aziende d’estivazione periodi transitori per l’adattamento degli edifici e delle installazioni esistenti
 ai sensi della sezione 11. La qualità del latte non deve tuttavia essere pregiudicata.
-2 Le aziende che consegnano il latte una volta al giorno devono soddisfare le prescrizioni sul raffreddamento e sui magazzini (art. 33 e 40) al più tardi entro il
-31 ottobre 2001.
+2 Le aziende che consegnano il latte una volta al giorno devono soddisfare le pre-
 
+scrizioni sul raffreddamento e sui magazzini (art. 33 e 40) al più tardi entro il
+31 ottobre 2001.
 Art. 44
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° maggio 1999.
 
-18
+22
 
 14
 
@@ -940,7 +948,6 @@ Zurigo.
 Assicurazione della qualità nella produzione lattiera
 
 916.351.021.1
-
 Allegato 1
 (art. 2)
 
@@ -949,9 +956,7 @@ Concimi:
 I concimi sono destinati al nutrimento delle piante:
 a.
 
-concimi aziendali (liquame, letame, colaticcio, percolato e residui simili
-provenienti dalle aziende che tengono bestiame, in forma preparata o non
-preparata);
+concimi aziendali (liquame, letame, colaticcio, percolato e residui simili provenienti dalle aziende che tengono bestiame, in forma preparata o non preparata);
 
 b.
 
@@ -992,7 +997,9 @@ Prodotti fitosanitari e per la protezione dei raccolti:
 Per prodotti fitosanitari ai sensi della presente ordinanza s’intendono le sostanze e i
 prodotti quali i fungicidi (contro i funghi), i battericidi (contro i batteri), gli insetticidi (contro gli insetti), i topicidi (contro i topi), i diserbanti (contro le erbe
 infestanti) e i regolatori della crescita delle piante, utilizzati in campicoltura e in
-foraggicoltura nonché, nella misura in cui agli animali vengono somministrate piante, in frutticoltura, in orticoltura e nella gestione di parchi. Sono inclusi anche i prodotti per la protezione dei raccolti.
+foraggicoltura nonché, nella misura in cui agli animali vengono somministrate
+piante, in frutticoltura, in orticoltura e nella gestione di parchi. Sono inclusi anche i
+prodotti per la protezione dei raccolti.
 Insilati:
 Alimenti per animali sottoposti a processi di conservazione mediante fermentazione
 lattica. I cereali e le leguminose a granelli nonché il foraggio grezzo addizionato di
@@ -1007,8 +1014,7 @@ quale il latte non può essere messo in commercio.
 Assicurazione della qualità nella produzione lattiera
 
 916.351.021.1
-
-Allegato 219
+Allegato 223
 (art. 5 cpv. 4)
 
 Alimenti per animali vietati o il cui impiego
@@ -1068,7 +1074,7 @@ cipolle,
 
 –
 
-alimenti che non soddisfano i requisiti dell’O del 1° marzo 199520 sul libro
+alimenti che non soddisfano i requisiti dell’O del 1° marzo 199524 sul libro
 dei prodotti destinati all’alimentazione degli animali,
 
 –
@@ -1077,8 +1083,8 @@ alimenti composti non destinati alle vacche da latte.
 
 2 Alimenti per animali ammessi in quantità limitate
 
-19
-20
+23
+24
 
 –
 
@@ -1094,7 +1100,6 @@ spergola, miscele di veccia; al massimo 1/3 della razione complessiva (materia s
 
 olio di fegato di merluzzo e suoi derivati: al massimo 50 g per animale al
 giorno.
-
 Aggiornato dal il n. I dell’O del DFE del 28 set. 2000 (RU 2000 2707) e dal n. II dell’O
 del DFE del 20 dic. 2002, in vigore dal 1° feb. 2003 (RU 2003 343).
 [RU 1995 1065. RU 1999 2084 art. 31]. Vedi ora l’O del 10 giu. 1999 (RS 916.307.1).
@@ -1146,8 +1151,7 @@ Subito dopo il trasporto vanno puliti e disinfettati.
 
 –
 
-I recipienti per l’immagazzinamento e il trasporto dopo lo svuotamento
-devono essere puliti e disinfettati almeno una volta alla settimana.
+I recipienti per l’immagazzinamento e il trasporto dopo lo svuotamento devono essere puliti e disinfettati almeno una volta alla settimana.
 
 –
 
@@ -1174,7 +1178,6 @@ aziende di estivazione: entro il giorno stesso).
 Assicurazione della qualità nella produzione lattiera
 
 916.351.021.1
-
 Allegato 3
 (art. 7)
 
@@ -1193,8 +1196,7 @@ giacigli) devono essere completamente evacuate dal liquame.
 
 –
 
-Il latte delle vacche alle quali sono stati somministrati insilati e che sono
-state trasferite in stalle con foraggiamento senza insilati non può essere utilizzato per la fabbricazione di formaggio per dieci giorni. Durante tale
+Il latte delle vacche alle quali sono stati somministrati insilati e che sono state trasferite in stalle con foraggiamento senza insilati non può essere utilizzato per la fabbricazione di formaggio per dieci giorni. Durante tale
 periodo, le vacche sono tenute separatamente e possono essere munte solo
 alla fine dello stesso.
 
@@ -1203,8 +1205,8 @@ alla fine dello stesso.
 Se gli insilati sono immagazzinati nell’area aziendale o sono somministrati
 ad animali che non siano vacche in lattazione, come il bestiame da ingrasso,
 il bestiame giovane, il bestiame in asciutta, il bestiame minuto e i cavalli,
-occorre adottare i necessari provvedimenti per evitare che il latte venga
-contaminato dai batteri o dalle spore responsabili della fermentazione butirrica. In particolare vanno osservate le esigenze di cui al numero 3.
+occorre adottare i necessari provvedimenti per evitare che il latte venga contaminato dai batteri o dalle spore responsabili della fermentazione butirrica.
+In particolare vanno osservate le esigenze di cui al numero 3.
 
 2 Alimenti per animali vietati o soggetti a restrizioni
 Durante il periodo della fabbricazione del formaggio e nelle quattro settimane che lo
@@ -1264,8 +1266,7 @@ disposizione per il foraggiamento.
 –
 
 La stalla e la corsia di foraggiamento delle vacche da latte vanno divise con
-pareti fisse (senza aperture) dalla stalla e dall’area di foraggiamento degli
-animali ai quali vengono somministrati insilati.
+pareti fisse (senza aperture) dalla stalla e dall’area di foraggiamento degli animali ai quali vengono somministrati insilati.
 
 –
 
