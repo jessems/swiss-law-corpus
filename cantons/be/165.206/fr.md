@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "165.206"
 title: "Reglement über die Obliegenheiten und Verrichtungen der Gerichtspräsidentinnen und Gerichtspräsidenten in den Gerichtskreisen Vl (Signau - Trachselwald), IX (Schwarzenburg - Seftigen), Xl (Interlaken - Oberhasli), Xll (Frutigen - Niedersimmental) und Xlll (Obersimmental - Saanen)"
 lang: "fr"
-version: "1997-01-01"
-source: "https://www.lexfind.ch/tolv/123488/fr"
+version: "1999-06-01"
+source: "https://www.lexfind.ch/tolv/123491/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22223"
 format: "pdf"
 ---
@@ -14,12 +14,15 @@ format: "pdf"
 
 Règlement
 concernant les attributions des présidents et présidentes du tribunal
-des arrondissements judiciaires VI (Signau - Trachselwald), IX
-(Schwarzenburg - Seftigen), XI (Interlaken - Oberhasli), XII (Frutigen Niedersimmental) et XIII (Obersimmental - Gessenay)
+des arrondissements judiciaires VI (Signau – Trachselwald), IX
+(Schwarzenburg – Seftigen), XI (Interlaken – Oberhasli), XII (Frutigen –
+Niedersimmental) et XIII (Obersimmental – Gessenay)
 La Cour suprême du canton de Berne,
-en application de l'article 30, 2 e alinéa de la loi du 14 mars 1995 sur l'organisation des juridictions civile et
-pénale [RSB 161.1] (LOJ) et de l'article 14, 1 er alinéa du décret du 16 mars 1995 sur l'organisation des
-autorités judiciaires et du Ministère public [RSB 161.11] ,
+en application de l'article 30, 2e alinéa de la loi du 14 mars 1995 sur l'organisation des juridictions civile et
+pénale (LOJ) [Abrogée par L du 11. 6. 2009 sur l'organisation des autorités judiciaires et du Ministère public
+(LOJM); RSB 161.1] et de l'article 14, 1er alinéa du décret du 16 mars 1995 sur l'organisation des autorités
+judiciaires et du Ministère public [Abrogé par D du 8. 9. 2009 sur l'attribution des postes de juges et de
+procureurs et procureures (DPJP); RSB 161.11],
 arrête:
 Article premier
 Les attributions des présidents et présidentes du tribunal des arrondissements judiciaires VI, IX, XI, XII et
@@ -52,8 +55,9 @@ surveillance de la Cour suprême.
 Art. 2
 1 Le président ou la présidente responsable de la direction des affaires accomplit les tâches définies à
 
-l'article 15, 2 e alinéa du décret sur l'organisation des autorités judiciaires et du Ministère public [RSB
-161.11] .
+l'article 15, 2e alinéa du décret sur l'organisation des autorités judiciaires et du Ministère public [Abrogé par
+D du 8. 9. 2009 sur l'attribution des postes de juges et de procureurs et procureures (DPJP); RSB 161.11].
+
 2 En cas de besoin, il ou elle sera déchargé(e) de certaines des tâches qui lui sont attribuées à l'article
 
 premier.
@@ -61,14 +65,15 @@ premier.
 
 surveillance de la Cour suprême.
 Art. 3
-
-Le présent règlement entre en vigueur le 1 er janvier 1997.
+Le présent règlement entre en vigueur le 1er janvier 1997.
 Berne, 16 septembre 1996
 Au nom de la Cour suprême
 du canton de Berne,
 le président: Naegeli
 le greffier: Scheurer
 Appendice
-16. 9. 1996 R ROB 96-77; en vigueur dès le 1. 1. 1997
+16.9.1996 R
+ROB 96–77; en vigueur dès le 1. 1. 1997
 Modification
-29. 3. 1999 R ROB 99-33; en vigueur dès le 1. 6. 1999
+29.3.1999 R
+ROB 99–33; en vigueur dès le 1. 6. 1999
