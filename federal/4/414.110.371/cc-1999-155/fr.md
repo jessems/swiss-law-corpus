@@ -4,21 +4,21 @@ sr: "414.110.371"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/155"
 title: "Ordonnance du Conseil des EPF du 14 mai 1998 sur l'organisation de l'Ecole polytechnique fédérale de Zurich (Ordonnance sur l'organisation de l'EPFZ)"
 lang: "fr"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/155/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-155-20020101-fr-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/155/20030101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-155-20030101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 414.110.371
-Ordonnance
+Ordonnance du Conseil des EPF
 sur l’organisation de l’Ecole polytechnique fédérale
 de Zurich
-(Ordonnance sur l’organisation de l’EPFZ)
-du 14 mai 1998 (Etat le 16 octobre 2001)
+(Ordonnance sur l’organisation de l’EPFZ)1
+du 14 mai 1998 (Etat le 11 février 2003)
 
 Le Conseil des écoles polytechniques fédérales,
 vu l’art. 6, al. 2, let. a, de l’ordonnance du 13 janvier 1993
-sur le domaine des écoles polytechniques fédérales1,
+sur le domaine des écoles polytechniques fédérales2,
 arrête:
 
 Section 1
@@ -68,6 +68,9 @@ le vice-président de la planification et de la logistique.
 
 RO 1999 1178 2694
 1
+Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 14 nov. 2002, en vigueur
+depuis le 1er janv. 2003 (RO 2002 4001).
+2
 [RO 1993 820, 1997 2495, 1999 704 ch. II 10 1167 annexe ch. 3. RO 2000 198
 art. 31]. Voir actuellement l’O du 6 déc. 1999 (RS 414.110.3).
 
@@ -115,7 +118,7 @@ e.
 
 nomme les vice-recteurs et les délégués sur proposition du membre de la direction qui sera leur supérieur hiérarchique;
 
-f.2
+f.3
 
 prend les décisions relevant de l’employeur pour le personnel de l’EPFZ.
 
@@ -141,7 +144,7 @@ générale, des assistants et des étudiants du département concerné.
 extraordinaires en professeurs ordinaires.
 5 Les autres membres de la direction sont subordonnés au président.
 
-2
+3
 
 2
 
@@ -222,7 +225,7 @@ Définition et tâches
 tituts ou laboratoires, en chaires et en unités logistiques qui lui sont propres.
 2 Le département constitue l’unité d’organisation réunissant les membres de l’école
 engagés dans un domaine scientifique au sens des art. 2 à 6 et 8 de l’ordonnance du
-13 janvier 1993 sur les EPF3 et assure l’enseignement, la recherche et les services
+13 janvier 1993 sur les EPF4 et assure l’enseignement, la recherche et les services
 dans le domaine considéré.
 3 Il est notamment responsable des études de diplôme et des cycles postgrades de
 son domaine, organise et gère l’enseignement de son domaine de spécialisation dans
@@ -248,7 +251,7 @@ c.
 
 Département de génie mécanique et des procédés;
 
-d.4 Département des technologies de l'information et d’électricité;
+d.5 Département des technologies de l’information et d’électricité;
 e.
 
 Département d’informatique;
@@ -269,9 +272,9 @@ i.
 
 Département de physique;
 
-j.
+j.6
 
-Département de chimie;
+Département de chimie et des sciences biologiques appliquées;
 
 k.
 
@@ -279,21 +282,26 @@ Département de biologie;
 
 l.
 
-Département des sciences biologiques appliquées;
+...7
 
 m. Département des sciences de la terre;
 n.
 
-3
 4
+5
+6
+7
 
 4
 
 Département des sciences naturelles de l’environnement;
 
 RS 414.131
-Nouvelle teneur selon le ch. I de l’O des EPF du 12 juillet 2001, en vigueur depuis le
-1er oct. 2001 (RO 2001 2447).
+Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 12 juillet 2001, en vigueur
+depuis le 1er oct. 2001 (RO 2001 2447).
+Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 23 janv. 2003
+(RO 2003 275).
+Abrogée par le ch. I de l’O du Conseil des EPF du 23 janv. 2003 (RO 2003 275).
 
 Organisation de l’EPFZ
 
@@ -343,7 +351,7 @@ Art. 14
 Organisation
 
 Le département est géré par un organe composé des représentants suivants des quatre groupes de personnes relevant de l’école mentionnés à l’art. 13, al. 1, de la loi du
-4 octobre 1991 sur les EPF5:
+4 octobre 1991 sur les EPF8:
 a.
 
 en règle générale, tous les professeurs appartenant au département ainsi
@@ -364,7 +372,7 @@ aux départements
 Font partie de l’EPFZ le Collegium Helveticum et le Centro Svizzero di Calcolo
 Scientifico à Manno.
 
-5
+8
 
 RS 414.110
 
@@ -459,8 +467,8 @@ Réglementation spéciale pour les étudiants en pharmacie
 
 1 Les étudiants suisses passent les examens selon l’ordonnance générale du 19 no-
 
-vembre 1980 concernant les examens fédéraux des professions médicales6 et l’ordonnance du 16 avril 1980 concernant les examens de pharmacien7. Ils obtiennent le
-diplôme fédéral de pharmacie.
+vembre 1980 concernant les examens fédéraux des professions médicales9 et l’ordonnance du 16 avril 1980 concernant les examens de pharmacien10. Ils obtiennent
+le diplôme fédéral de pharmacie.
 2 L’al. 1 s’applique aussi aux étudiants étrangers qui remplissent les conditions
 énumérées à l’art. 16 de l’ordonnance générale concernant les examens fédéraux des
 professions médicales.
@@ -478,21 +486,9 @@ Art. 20
 
 Doctorats
 
-1 L’EPFZ décerne les diplômes de docteur suivants, qui habilitent leur titulaire à
+1 L’EPF Zurich décerne le diplôme de «docteur ès sciences» (Dr ès sc. ETH Zurich).
 
-porter le titre conféré:
-a.
-
-docteur ès sciences techniques (Dr ès sc. techn.)
-
-b.
-
-docteur ès sciences naturelles (Dr ès sc.)
-
-c.
-
-docteur ès sciences mathématiques (Dr ès sc. math.)
-
+Ce dernier habilite son titulaire à porter le titre conféré.11
 2 Les doctorats sont décernés au nom de l’EPFZ. Le recteur et le chef du départe-
 
 ment signent les documents.
@@ -512,11 +508,14 @@ nom de l’EPFZ. Le recteur et le chef de département signent les documents.
 département et le directeur de cours signent les documents.
 5 La direction de l’école règle les détails dans des ordonnances.
 
-6
-7
+9
+10
+11
 
 RS 811.112.1
 RS 811.112.5
+Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 14 nov. 2002, en vigueur
+depuis le 1er janv. 2003 (RO 2002 4001).
 
 7
 
@@ -560,7 +559,7 @@ eaux
 Architecture
 Art. 23
 
-Dipl. DPG EPFZ Architecture8
+Dipl. DPG EPFZ Architecture12
 
 Certificats didactiques
 
@@ -577,7 +576,7 @@ Art. 24
 
 Abrogation du droit en vigueur
 
-1 L’ordonnance du 14 septembre 1994 sur l’organisation de l’EPFZ9 est abrogée
+1 L’ordonnance du 14 septembre 1994 sur l’organisation de l’EPFZ13 est abrogée
 
 avec effet au 1er octobre 1998, sous réserve de l’al. 2.
 2 Sont abrogés avec effet au 1er octobre 1999: les art. 2, al. 1, 4, al. 2, let. c, 5, al. 2,
@@ -585,9 +584,9 @@ avec effet au 1er octobre 1998, sous réserve de l’al. 2.
 let. d, et 3, 6, al. 5, 7, al. 2, let. b, et 4, 10, al. 1, la section 3 (art. 11 à 14), les art. 15,
 al. 4, 19, al. 2, 20, al. 2, deuxième phrase, et 4, 21, al. 2, ainsi que 22 à 25.
 
-8
+12
 
-9
+13
 
 8
 
@@ -612,6 +611,14 @@ Entrée en vigueur
 
 6, al. 2, 7, al. 2, 9 à 14, 16, al. 4, 20, al. 2, 21, al. 3, deuxième phrase, et 4, ainsi que
 23, al. 1.
+
+Dispositions finales de la modification du 14 novembre 200214
+Toute personne admise comme candidat au doctorat à l’EPF Zurich avant le 1er janvier 2003 devra déclarer, lors de son inscription à l’examen de doctorat, si elle
+désire que l’appellation de son doctorat soit régie par l’ancien droit ou par le nouveau droit.
+
+14
+
+RO 2002 4001
 
 9
 
