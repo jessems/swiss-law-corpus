@@ -4,8 +4,8 @@ sr: "946.209.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/154"
 title: "Ordinanza del 19 marzo 2002 che istituisce provvedimenti nei confronti dello Zimbabwe"
 lang: "it"
-version: "2002-10-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/154/20021023/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-154-20021023-it-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/154/20030101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-154-20030101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ che istituisce provvedimenti nei confronti dello Zimbabwe
 del 19 marzo 2002 (Stato 10 dicembre 2002)
 
 Il Consiglio federale svizzero,
-visto l’articolo 184 capoverso 3 della Costituzione federale1,
+visto l’articolo 2 della legge federale del 22 marzo 20021 sull’applicazione di sanzioni internazionali (Legge sugli embarghi, LEmb),2
 ordina:
 
 Art. 1
@@ -35,7 +35,7 @@ rapporto alla fornitura, alla fabbricazione, alla manutenzione o all’utilizzo 
 cui ai capoversi 1 e 2.
 4 I capoversi 1 e 2 si applicano soltanto per quanto non siano applicabili la legge del
 
-13 dicembre 19962 sul controllo dei beni a duplice impiego e la legge del 13 dicembre 19963 sul materiale bellico con le relative ordinanze d’esecuzione.
+13 dicembre 19963 sul controllo dei beni a duplice impiego e la legge del 13 dicembre 19964 sul materiale bellico con le relative ordinanze d’esecuzione.
 Art. 2
 
 Blocco degli averi e del traffico dei pagamenti
@@ -46,19 +46,22 @@ controllati.
 2 È vietato trasferire fondi alle persone menzionate nel capoverso 1 o metterli diret-
 
 tamente o indirettamente a loro disposizione.
-3 Prelievi da conti bloccati e trasferimenti di valori patrimoniali bloccati possono
+3 Prelievi da conti bloccati e trasferimenti di valori patrimoniali bloccati possono es-
 
-essere eccezionalmente autorizzati se servono a tutelare interessi svizzeri. Il
+sere eccezionalmente autorizzati se servono a tutelare interessi svizzeri. Il
 Segretariato di Stato dell’economia (Seco) si pronuncia su queste eccezioni dopo
 aver consultato la Direzione politica del Dipartimento federale degli affari esteri e
 l’Amministrazione federale delle finanze.
 
 RU 2002 875
 1
-RS 101
+RS 946.231
 2
-RS 946.202
+Nuovo testo giusta il n. I dell’O del 30 ott. 2002, in vigore dal 1° gen. 2003
+(RU 2002 3976).
 3
+RS 946.202
+4
 RS 514.51
 
 1
@@ -109,147 +112,61 @@ blocco degli averi: l’impedimento di ogni atto che permetta la gestione o
 l’utilizzazione degli averi, fatte salve le normali operazioni effettuate dagli
 istituti finanziari.
 
-Art. 6
+Art. 5a5
+
+Controllo
+
+1 Il Seco effettua i controlli.
+2 Il controllo al confine compete all'Amministrazione federale delle dogane.
+
+Art. 66
 
 Disposizioni penali
 
-1 Chiunque
+1 Chiunque viola gli articoli 1, 2 e 4 della presente ordinanza è punito conforme-
 
-viola intenzionalmente una disposizione della presente ordinanza è
-punito con l’arresto o con la multa fino a 500 000 franchi.
+mente all’articolo 9 della legge sugli embarghi.
+2 Chiunque viola l’articolo 3 della presente ordinanza è punito conformemente
+all’articolo 10 della legge sugli embarghi.
 
-2 In caso di infrazione colposa il massimo della multa è di 50 000 franchi.
-3 Il tentativo è punibile.
-4 L’azione penale si prescrive in cinque anni.
-5 È applicabile la legge federale del 22 marzo 19744 sul diritto penale amministrativo. Il Seco è incaricato di perseguire e giudicare le infrazioni.
-6 Il Seco può sequestrare o confiscare le merci di cui all’articolo 1 nonché i veicoli o
-altri mezzi impiegati per il trasporto delle stesse.
-
-4
+5
+6
 
 2
 
-RS 313.0
+Introdotto dal n. I dell’O del 30 ott. 2002, in vigore dal 1° gen. 2003
+(RU 2002 3976).
+Nuovo testo giusta il n. I dell’O del 30 ott. 2002, in vigore dal 1° gen. 2003
+(RU 2002 3976).
 
 Provvedimenti nei confronti dello Zimbabwe
 
 946.209.2
 
-7 Se vi è violazione simultanea delle disposizioni della presente ordinanza e di
+3 Le infrazioni punibili conformemente agli articoli 9 e 10 della legge sugli embar-
 
-quelle della legge federale del 1° ottobre 19255 sulle dogane, della legge federale del
-13 dicembre 19966 sul materiale bellico o della legge del 13 dicembre 19967 sul
-controllo dei beni a duplice impiego, si applicano esclusivamente le disposizioni
-penali della legge in questione, fatte salve le infrazioni alla dichiarazione obbligatoria di cui all’articolo 3 della presente ordinanza.
-Art. 7
+ghi sono perseguite e giudicate dal Seco; esso può ordinare sequestri o confische.
+4 Sono fatti salvi gli articoli 11 e 14 capoverso 2 della legge sugli embarghi.
 
-Collaborazione con le autorità estere e con le Nazioni Unite
+Art. 7–107
+Art. 118
 
-1 Le autorità preposte all’esecuzione, controllo, prevenzione e perseguimento penale
+Entrata in vigore
 
-possono collaborare con le autorità estere competenti e con le Nazioni Unite.
-2 Esse possono in particolare chiedere alle autorità estere e alle Nazioni Unite la
+La presente ordinanza entra in vigore il 20 marzo 2002.
 
-messa a disposizione dei dati necessari. A tale scopo possono fornire loro
-informazioni concernenti averi e conti bloccati, la natura, la quantità, il luogo di
-destinazione e di utilizzazione, lo scopo dell’utilizzazione, i destinatari delle merci,
-degli elementi costitutivi e delle tecnologie, nonché indicazioni concernenti le
-persone che hanno preso parte alla loro fabbricazione, fornitura o mediazione, se
-l’autorità estera o le Nazioni Unite:
-a.
-
-sono vincolate dal segreto d’ufficio;
-
-b.
-
-garantiscono che i dati sono utilizzati esclusivamente per ottenere le informazioni desiderate.
-
-Art. 8
-
-Assistenza amministrativa a favore di autorità estere
-e delle Nazioni Unite
-
-1 Le autorità preposte all’esecuzione, controllo, prevenzione e perseguimento penale
-
-possono parimenti fornire informazioni alle autorità estere competenti o alle Nazioni
-Unite, conformemente all’articolo 7 capoverso 2, se il servizio richiedente:
-
-5
-6
 7
+8
 
-a.
-
-necessita di tali informazioni in relazione alla prevenzione o al perseguimento di reati;
-
-b.
-
-è vincolato dal segreto d’ufficio;
-
-c.
-
-conferma che i dati ottenuti saranno utilizzati in un procedimento penale
-soltanto se l’assistenza giudiziaria internazionale non è esclusa per il genere
-di reato in questione; il Seco decide d’intesa con l’Ufficio federale di
-giustizia;
-
-d.
-
-garantisce che i dati ottenuti saranno utilizzati esclusivamente per provve
-dimenti conformemente alla presente ordinanza e non saranno trasmessi a
-terzi; e
-
-e.
-
-garantisce la reciprocità.
-
-RS 631.0
-RS 514.51
-RS 946.202
+Abrogati dal n. I dell’O del 30 ott. 2002 (RU 2002 3976).
+Nuovo testo giusta il n. I dell’O del 30 ott. 2002, in vigore dal 1° gen. 2003
+(RU 2002 3976).
 
 3
 
 946.209.2
 
 Commercio con l’estero
-
-2 La legge federale del 20 marzo 19818 sull’assistenza in materia penale (AIMP)
-rimane salva. Le violazioni dell’embargo non costituiscono infrazioni a provvedimenti monetari, economici o commerciali ai sensi dell’articolo 3 capoverso 3 AIMP.
-
-Art. 9
-
-Utilizzazione dei dati
-
-1 Le autorità svizzere possono utilizzare i dati ottenuti soltanto ai fini dell’esecu-
-
-zione della presente ordinanza.
-2 È fatta salva l’utilizzazione di tali dati nell’ambito di un altro procedimento penale,
-
-purché elementi concreti permettano di presumere che essi apportino chiarimenti in
-questo procedimento.
-Art. 10
-
-Aggiornamento degli allegati e proroga della durata di validità
-
-Il Dipartimento federale dell’economia, dopo aver consultato il Dipartimento
-federale degli affari esteri e il Dipartimento federale delle finanze, può aggiornare
-gli allegati 1 e 2 e prorogare la validità della presente ordinanza per un periodo limitato.
-Art. 11
-
-Entrata in vigore e durata di validità
-
-La presente ordinanza entra in vigore il 20 marzo 2002 e ha effetto sino al 31 marzo
-2003.
-
-8
-
-4
-
-RS 351.1
-
-946.209.2
-
-Provvedimenti nei confronti dello Zimbabwe
 
 Allegato 1
 (art. 1 cpv. 2)
@@ -281,13 +198,14 @@ militari – e loro componenti appositamente progettate
 come fuoristrada e abbia una protezione balistica, di serie o aggiunta; armature profilate per detti veicoli
 17. Idranti e loro componenti appositamente progettate o modificate
 18. Veicoli muniti di idranti
-19. Veicoli specificamente progettati o modificati per essere elettrificati onde respingere gli assalitori; loro componenti appositamente progettate o modificate a tale scopo
+19. Veicoli specificamente progettati o modificati per essere elettrificati onde
+respingere gli assalitori; loro componenti appositamente progettate o modificate a tale scopo
 
-5
+4
+
+Provvedimenti nei confronti dello Zimbabwe
 
 946.209.2
-
-Commercio con l’estero
 
 20. Apparecchi acustici presentati dal fabbricante o dal fornitore come dispositivi antisommossa; loro componenti appositamente progettate
 21. Ceppi, catene e cinture a scariche elettriche, specificamente progettati per
@@ -326,16 +244,16 @@ scopi
 – amatolo
 – nitrocellulosa (contenente oltre il 12,5% di azoto)
 – nitroglicole
-6
-
-Provvedimenti nei confronti dello Zimbabwe
-
-–
-–
-–
-–
+5
 
 946.209.2
+
+–
+–
+–
+–
+
+Commercio con l’estero
 
 tetranitrato di pentaeritrite (PETN)
 cloruro di picrile
@@ -344,11 +262,11 @@ trinitrofenilmetilnitrammina (tetrile)
 
 31. Software specificamente progettato per gli equipaggiamenti elencati e tecnologia necessaria
 
-7
+6
 
 946.209.2
 
-Commercio con l’estero
+Provvedimenti nei confronti dello Zimbabwe
 
 Allegato 29
 (art. 2 cpv 1 e 2 nonché art. 4 cpv. 1)
@@ -376,8 +294,6 @@ e dal divieto di entrata e transito in Svizzera
 16. Hove, Richard
 
 9
-
-8
 
 Presidente, data di nascita 21.2.1924, Kutama
 Ministro aggiunto del programma di riforma
@@ -416,11 +332,13 @@ data di nascita 1935
 
 Nuovo testo giusta il n. I dell’O del DFE del 22 ott. 2002 (RU 2002 3970).
 
-Provvedimenti nei confronti dello Zimbabwe
+7
 
 946.209.2
 
 17. Karimanzira, David
+
+Commercio con l’estero
 
 Segretario per le Finanze,
 data di nascita 25.5.1947
@@ -483,9 +401,9 @@ energetico, data di nascita 4.7.1952
 35. Mnangagwa, Emmerson
 Presidente del Parlamento,
 data di nascita 15.9.1946
-9
+8
 
-946.209.2
+Provvedimenti nei confronti dello Zimbabwe
 
 36. Mobeshora, Swithun
 37. Mohadi, Kembo
@@ -511,9 +429,7 @@ data di nascita 15.9.1946
 53. Mutasa, Didymus
 54. *Mutiwekuziva, Kenneth
 
-10
-
-Commercio con l’estero
+946.209.2
 
 Ministro dei Trasporti e delle comunicazioni,
 data di nascita 20.8.1945
@@ -558,10 +474,11 @@ Segretario per le Relazioni esterne,
 data di nascita 27.7.1935
 Vice ministro dello Sviluppo delle piccole e
 medie imprese, data di nascita 27.5.1948
-
-Provvedimenti nei confronti dello Zimbabwe
+9
 
 946.209.2
+
+Commercio con l’estero
 
 55. Muzenda, Simon Vengesai
 
@@ -633,21 +550,27 @@ per le Finanze, data di nascita 15.6.1940
 74. Stamps, Timothy
 75. Tawengwa, Solomon
 
-11
+10
 
-946.209.2
+Provvedimenti nei confronti dello Zimbabwe
 
 76. Tungamirai, Josiah
 77. Utete, Charles
 78. Zimonte, Paradzai
 79. Zvinavashe, Vitalis
 
-12
-
-Commercio con l’estero
+946.209.2
 
 Segretario per l’Occupazione e
 l’indigenizzazione, data di nascita 8.10.1948
 Capo di gabinetto, data di nascita 30.10.1938
 Direttore penitenziario
 Generale (CSM), data di nascita 1943
+
+11
+
+946.209.2
+
+12
+
+Commercio con l’estero

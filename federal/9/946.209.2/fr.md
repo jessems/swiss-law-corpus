@@ -4,8 +4,8 @@ sr: "946.209.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/154"
 title: "Ordonnance du 19 mars 2002 instituant des mesures à l'encontre du Zimbabwe"
 lang: "fr"
-version: "2002-10-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/154/20021023/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-154-20021023-fr-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/154/20030101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-154-20030101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,8 @@ instituant des mesures à l’encontre du Zimbabwe
 du 19 mars 2002 (Etat le 10 décembre 2002)
 
 Le Conseil fédéral suisse,
-vu l’art. 184, al. 3, de la Constitution1,
+vu l’art. 2 de la loi fédérale du 22 mars 2002 sur l’application de sanctions
+internationales (loi sur les embargos)1,2
 arrête:
 
 Art. 1
@@ -34,8 +35,8 @@ militaires de même que leurs accessoires et pièces de rechange, sont interdits
 al. 1 et 2 est interdite.
 4 Les al. 1 et 2 ne s’appliquent que dans la mesure où la loi fédérale du 13 décembre
 
-1996 sur le contrôle des biens2, la loi fédérale du 13 décembre 1996 sur le matériel
-de guerre3 ainsi que leurs ordonnances d’exécution ne sont pas applicables.
+1996 sur le contrôle des biens3, la loi fédérale du 13 décembre 1996 sur le matériel
+de guerre4 ainsi que leurs ordonnances d’exécution ne sont pas applicables.
 Art. 2
 
 Gel des avoirs et trafic des paiements
@@ -54,10 +55,13 @@ après avoir consulté la Direction politique du Département fédéral des affa
 
 RO 2002 875
 1
-RS 101
+RS 946.231
 2
-RS 946.202
+Nouvelle teneur selon le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 3976).
 3
+RS 946.202
+4
 RS 514.51
 
 1
@@ -108,143 +112,59 @@ gel des avoirs: le fait d’empêcher toute action permettant la gestion ou
 l’utilisation des avoirs, à l’exception des actions administratives normales
 effectuées par des instituts financiers.
 
-Art. 6
+Art. 5a5
 
-Dispositions pénales
+Contrôles
 
-1 Celui qui, intentionnellement, aura violé une disposition de la présente ordonnance
+1 Le seco procède aux contrôles.
+2 Le contrôle à la frontière incombe à l’Administration fédérale des douanes.
 
-sera puni des arrêts ou d’une amende de 500 000 francs au plus.
-2 En cas d’infraction par négligence, l’amende sera de 50 000 francs au plus.
-3 La tentative est punissable.
-4 L’action pénale se prescrit par cinq ans.
-5 La loi fédérale du 22 mars 1974 sur le droit pénal administratif4 est applicable. Le
-seco est chargé de la poursuite et du jugement des infractions.
-
-4
+5
 
 2
 
-RS 313.0
+Introduit par le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 3976).
 
 Mesures à l’encontre du Zimbabwe
 
+Art. 66
+
 946.209.2
 
-6 Le seco peut saisir ou confisquer les marchandises visées à l’art. 1 ainsi que les
-véhicules ou tout autre moyen de transport servant à leur acheminement.
-7 S’il y a simultanément violation des dispositions de la présente ordonnance et de
+Dispositions pénales
 
-celles de la loi fédérale du 1er octobre 1925 sur les douanes5, de la loi fédérale du
-13 décembre 1996 sur le matériel de guerre6, ou de la loi fédérale du 13 décembre
-1996 sur le contrôle des biens7, seules les dispositions pénales de la loi en question
-sont applicables, à l’exception des infractions aux déclarations obligatoires prévues
-à l’art. 3 de la présente ordonnance.
-Art. 7
+1 Quiconque aura violé les dispositions des art. 1, 2 et 4 sera puni conformément à
 
-Collaboration avec des autorités étrangères et les Nations Unies
+l’art. 9 de la loi sur les embargos.
+2 Quiconque aura violé les dispositions de l’art. 3 de la présente ordonnance sera
+puni conformément à l’art. 10 de la loi sur les embargos.
+3 Le seco est chargé de la poursuite et du jugement des infractions au sens des art. 9
+et 10 de la loi sur les embargos; il peut ordonner des saisies ou des confiscations.
+4 Les art. 11 et 14, al. 2, de la loi sur les embargos sont réservés.
 
-1 Les autorités compétentes en matière d’exécution, de contrôle, de prévention et de
+Art. 7 à 107
+Art. 118
 
-poursuite judiciaire peuvent collaborer avec les autorités étrangères compétentes et
-avec les Nations Unies.
-2 Elles peuvent notamment demander aux autorités étrangères et aux Nations Unies
+Entrée en vigueur
 
-de leur transmettre les données nécessaires à l’application de la présente ordonnance. A cette fin, elles sont autorisées à leur communiquer des informations concernant les avoirs et les comptes bloqués, la nature, la quantité, les lieux de destination et d’utilisation prévus, le but de l’utilisation, les destinataires des marchandises,
-des composants et des technologies ainsi que les personnes qui ont pris part à leur
-fabrication, à leur livraison ou à leur activité d’intermédiaire, lorsque l’autorité
-étrangère ou les Nations Unies:
-a.
+La présente ordonnance entre en vigueur le 20 mars 2002.
 
-sont tenues au secret de fonction;
-
-b.
-
-donnent l’assurance que les renseignements seront uniquement utilisés pour
-l’obtention des informations désirées.
-
-Art. 8
-
-Entraide administrative au profit d’autorités étrangères
-et de l’Organisation des Nations Unies
-
-1 Les autorités compétentes en matière d’exécution, de contrôle, de prévention et de
-poursuite judiciaire sont aussi habilitées à fournir des renseignements aux autorités
-étrangères et à l’Organisation des Nations Unies, conformément à l’art. 7, al. 2, lorsque l’autorité requérante:
-
-5
 6
 7
+8
 
-a.
-
-a besoin de ces renseignements pour la prévention ou la poursuite d’actes
-délictueux;
-
-b.
-
-est tenue au secret de fonction;
-
-c.
-
-confirme que les renseignements obtenus ne seront utilisés dans une procédure pénale que dans les cas où l’entraide judiciaire internationale ne serait
-pas exclue en raison de la nature de l’infraction; le seco décide en accord
-avec l’Office fédéral de la justice;
-
-RS 631.0
-RS 514.51
-RS 946.202
+Nouvelle teneur selon le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 3976).
+Abrogés par le ch. I de l’O du 30 oct. 2002 (RO 2002 3976).
+Nouvelle teneur selon le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 3976).
 
 3
 
 946.209.2
 
 Commerce extérieur
-
-d.
-
-donne l’assurance que les renseignements obtenus seront uniquement utilisés à des fins conformes à celles de la présente ordonnance et ne seront pas
-transmis à des tiers, et
-
-e.
-
-assure la réciprocité.
-
-2 La loi fédérale du 20 mars 1981 sur l’entraide pénale internationale8 est réservée.
-
-Les violations de l’embargo ne constituent pas des infractions à des mesures monétaires, économiques ou commerciales au sens de l’art. 3, al. 3, de cette loi.
-Art. 9
-
-Utilisation des renseignements
-
-1 Les
-
-autorités suisses ne sont autorisées à utiliser les renseignements obtenus
-qu’aux fins de l’exécution de la présente ordonnance.
-2 L’utilisation de ces renseignements dans une autre procédure pénale est réservée
-pour autant que des éléments concrets permettent de présumer qu’ils peuvent apporter des éclaircissements dans cette procédure.
-
-Art. 10
-
-Adaptation des annexes et prolongation de la durée de validité
-
-Le Département fédéral de l’économie peut, après consultation du Département fédéral des affaires étrangères et du Département fédéral des finances, adapter les annexes 1 et 2 et décider de prolonger la validité de l’ordonnance pour une durée limitée.
-Art. 11
-
-Entrée en vigueur et durée de validité
-
-La présente ordonnance entre en vigueur le 20 mars 2002 et a effet jusqu’au 31 mars
-2003.
-
-8
-
-4
-
-RS 351.1
-
-Mesures à l’encontre du Zimbabwe
-
-946.209.2
 
 Annexe 1
 (art. 1, al. 2)
@@ -304,11 +224,11 @@ route, qui ont été équipés d’origine ou a posteriori d’une protection ba
 19. Véhicules spécialement conçus ou modifiés pour être électrifiés en vue de
 repousser des assaillants et leurs composants spécialement conçus ou modifiés à cet effet.
 
-5
+4
+
+Mesures à l’encontre du Zimbabwe
 
 946.209.2
-
-Commerce extérieur
 
 20. Appareils acoustiques présentés par le fabricant ou fournisseur comme équipement anti-émeute, et leurs composants spécialement conçus.
 21. Fers à entraver, chaînes, manilles et ceintures à choc électrique, spécialement conçus pour entraver les êtres humains; sauf:
@@ -341,11 +261,11 @@ explosifs de fabrication artisanale.
 d’image ou les senseurs transistorisés conçus à cette fin.
 29. Charges explosives à découpage linéaire.
 
-6
-
-Mesures à l’encontre du Zimbabwe
+5
 
 946.209.2
+
+Commerce extérieur
 
 30. Explosifs et substances connexes, comme suit:
 –
@@ -362,11 +282,11 @@ pentaérythritol tétranitrate (PETN),
 31. Logiciels spécialement conçus et technologies requises pour tous les articles
 énumérés ci-dessus.
 
-7
+6
 
 946.209.2
 
-Commerce extérieur
+Mesures à l’encontre du Zimbabwe
 
 Annexe 29
 (art. 2, al. 1 et 2 ainsi que art. 4, al. 1)
@@ -398,23 +318,19 @@ et à l’interdiction d’entrée et de transit
 
 9
 
-8
-
 Président, né le 21.2.1924 à Kutama
 «Minister of State» chargée du programme
 de réforme agraire (anciennement: «Minister
 of State» auprès du vice-président Muzenda),
 née le 25.2.1968
-Secrétaire permanent et porte-parole du
-ministre de l’information
+Secrétaire permanent et porte-parole du ministre de l’information
 Vice-ministre des collectivités locales,
 des travaux publics et du logement,
 né le 10.6.1962
 Ministre de l’éducation, des sports et de la
 culture, né le 25.11.1939
 Préfet de police, né le 10.3.1953
-Secrétaire aux questions foncières et à la
-réinstallation, né en 1936
+Secrétaire aux questions foncières et à la réinstallation, né en 1936
 Ministre de la justice, né le 25.1.1947
 Ministre des mines et de l’énergie,
 né le 14.3.1955
@@ -436,11 +352,13 @@ Vice-ministre des finances et du développement économique, né le 4.4.1949
 
 Nouvelle teneur selon le ch. I de l’O du DFE du 22 oct. 2002 (RO 2002 3970).
 
-Mesures à l’encontre du Zimbabwe
+7
 
 946.209.2
 
 20. Lesabe, Thenjiwe
+
+Commerce extérieur
 
 Secrétaire à la condition féminine,
 née en 1933
@@ -459,14 +377,10 @@ née le 4.4.1941
 25. Makoni, Simbarashe
 Ministre des finances, né le 22.3.1950
 26. Malinga, Joshua
-Secrétaire adjoint du Politburo, Secrétaire
-adjoint aux personnes handicapées et
-défavorisées, né le 28.4.1944
+Secrétaire adjoint du Politburo, Secrétaire adjoint aux personnes handicapées et défavorisées, né le 28.4.1944
 27. Mangwana, Paul
-«Minister of State» des entreprises et des
-organismes semi-publics (anciennement:
-vice-ministre de la justice et des affaires
-parlementaires), né le 10.8.1961
+«Minister of State» des entreprises et des organismes semi-publics (anciennement:
+vice-ministre de la justice et des affaires parlementaires), né le 10.8.1961
 28. Mangwende, Witness
 Ministre des transports et des communications
 (anciennement: Secrétaire adjoint à
@@ -483,8 +397,7 @@ Secrétaire du Politburo, Secrétaire au bien-être
 des personnes handicapées et défavorisées,
 née le 14.10.1936
 33. Mathuthu, T.
-Secrétaire adjoint aux transports et aux
-services sociaux
+Secrétaire adjoint aux transports et aux services sociaux
 34. *Midzi,Amos Bernard Muvenga Ministre de l’énergie et du développement
 énergétique, né le 4.7.1952
 35. Mnangagwa, Emmerson
@@ -500,9 +413,9 @@ Ministre de l’information, né le 12.1.1957
 Ministre de la fonction publique, du travail et
 des affaires sociales, né le 7.5.1950
 
-9
+8
 
-946.209.2
+Mesures à l’encontre du Zimbabwe
 
 40. Moyo, Simon Khaya
 41. Mpofu, Obert
@@ -528,9 +441,7 @@ des affaires sociales, né le 7.5.1950
 59. Ndlovu, Naison
 60. Ndlovu, Sikhanyiso
 
-10
-
-Commerce extérieur
+946.209.2
 
 Secrétaire adjoint aux affaires juridiques,
 né en 1945
@@ -548,8 +459,7 @@ né le 17.12.1941, Réserve de Zimutu
 Épouse de Robert Mugabe, née le 23.7.1965
 Membre du Senior Committee du Politburo,
 née le 14.10.1934
-Ministre des ressources rurales et de la
-politique de l’eau, née le 15.4.1955
+Ministre des ressources rurales et de la politique de l’eau, née le 15.4.1955
 Membre du Senior Committee, né en 1949
 Ministre de l’enseignement supérieur et de la
 technologie, né le 23.10.1942
@@ -557,8 +467,7 @@ Ministre des finances et du développement
 économique (anciennement: ministre de
 l’industrie et du commerce international),
 né le 31.7.1941
-Vice-ministre des transports et des
-communications, né le 6.2.1954
+Vice-ministre des transports et des communications, né le 6.2.1954
 Secrétaire aux relations extérieures,
 né le 27.7.1935
 Vice-ministre du développement des petites et
@@ -566,8 +475,7 @@ moyennes entreprises, né le 27.5.1948
 Vice-président, né le 28.10.1922
 Membre du Senior Committee du Politburo,
 né le 28.10.1922
-Général de brigade (services de
-renseignement), né le 24.6.1957
+Général de brigade (services de renseignement), né le 24.6.1957
 Vice-ministre des affaires étrangères,
 né le 13.10.1954
 Secrétaire à la production et au travail,
@@ -575,7 +483,9 @@ né le 22.10.1930
 Secrétaire adjoint à l’intendance,
 né le 20.9.1949
 
-Mesures à l’encontre du Zimbabwe
+9
+
+946.209.2
 
 61. Nhema, Francis
 62. Nkomo, John
@@ -599,7 +509,9 @@ Mesures à l’encontre du Zimbabwe
 78. Zimonte, Paradzai
 79. Zvinavashe, Vitalis
 
-946.209.2
+10
+
+Commerce extérieur
 
 Ministre de l’environnement et du tourisme,
 né le 17.4.1959
@@ -608,9 +520,8 @@ du président (anciennement: ministre de
 l’intérieur), né le 22.8.1934
 Membre du Senior Committee, né en 1925
 Ministre du développement des petites et
-moyennes entreprises (anciennement:
-«Minister of State» chargé du secteur
-informel), née le 20.9.1949
+moyennes entreprises (anciennement: «Minister of State» chargé du secteur informel), née
+le 20.9.1949
 Ministre à la santé et à l’enfance (anciennement: vice-ministre), né le 2.8.1950
 Secrétaire adjoint à l’égalité entre les sexes et
 à la culture
@@ -624,23 +535,13 @@ Général de corps aérien (armée de l’air),
 né le 1.11.1955
 Vice-ministre de l’éducation, des sports et de
 la culture, né le 3.1.1949
-Secrétaire du Politburo, Secrétaire à la
-jeunesse
+Secrétaire du Politburo, Secrétaire à la jeunesse
 Ministre de la santé et de l’enfance,
 né le 15.10.1936
-Secrétaire adjoint du Politburo, Secrétaire
-adjoint aux finances, né le 15.6.1940
+Secrétaire adjoint du Politburo, Secrétaire adjoint aux finances, né le 15.6.1940
 Secrétaire à l’emploi et à l’indigénisation,
 né le 8.10.1948
 Chef de cabinet, né le 30.10.1938
 Directeur de l’administration pénitentiaire
 Général (chef d’état-major des armées),
 né en 1943
-
-11
-
-946.209.2
-
-12
-
-Commerce extérieur
