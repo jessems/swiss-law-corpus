@@ -4,8 +4,8 @@ sr: "784.101.113"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/480_480_480"
 title: "Ordonnance de l'OFCOM du 9 décembre 1997 sur les services de télécommunication et les ressources d'adressage"
 lang: "fr"
-version: "1999-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/19990201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-480_480_480-19990201-fr-pdf-a.pdf"
+version: "1999-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/19991001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-480_480_480-19991001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ et les ressources d’adressage
 
 784.101.113
 
-du 9 décembre 1997 (Etat le 9 février 1999)
+du 9 décembre 1997 (Etat le 5 octobre 1999)
 
 L’Office fédéral de la communication,
 vu les articles 11, 2e alinéa, et 28 de la loi du 30 avril 1997 sur les
@@ -69,10 +69,10 @@ universel
 Prescriptions techniques et administratives concernant l'acheminement des
 appels d'urgence et leur localisation
 
-Mise à jour selon le ch. I de l'O de l'OFCOM du 15 déc. 1998, en vigueur depuis le 1er fév.
-1999 (RO 1999 600).
-Le texte des prescriptions techniques et administratives n‘est pas publié au RO. Il peut être
-obtenu auprès de l‘Office fédéral de la communication, rue de l‘Avenir 44,
+Mise à jour selon le ch. I de l'O de l'OFCOM du 15 déc. 1998, en vigueur depuis le 1er
+fév. 1999 (RO 1999 600).
+Le texte des prescriptions techniques et administratives n‘est pas publié au RO. Il peut
+être obtenu auprès de l‘Office fédéral de la communication, rue de l‘Avenir 44,
 2501 Bienne
 
 Services de télécommunication et ressources d’adressage
@@ -90,6 +90,7 @@ administratives relatives aux ressources d’adressage7
 5.
 6.
 7.
+8.
 
 6
 7
@@ -106,9 +107,11 @@ Plan de numérotation X.12111
 Prescriptions techniques et administratives concernant l’utilisation d’indicatifs sans attribution formelle
 Prescriptions techniques et administratives concernant l’utilisation de numéros courts sans attribution formelle
 Prescriptions de gestion des paramètres de communication
+Prescriptions techniques et administratives concernant la répartition des
+numéros E.164
 
-Mise à jour selon le ch. I de l'O de l'OFCOM du 15 déc. 1998, en vigueur depuis le 1er fév.
-1999 (RO 1999 600).
+Mise à jour selon le ch. I des O de l'OFCOM du 15 déc. 1998 (RO 1999 600) et du 1er
+sept. 1999, en vigueur depuis le 1er oct. 1999 (RO 1999 2470).
 Le texte des plans nationaux de numérotation et des prescriptions techniques et
 administratives n’est pas publié au RO. Il peut être obtenu auprès de l’Office fédéral de la
 communication, rue de l’Avenir 44, 2501 Bienne.

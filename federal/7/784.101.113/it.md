@@ -1,0 +1,130 @@
+---
+jurisdiction: "CH"
+sr: "784.101.113"
+eli: "https://fedlex.data.admin.ch/eli/cc/1998/480_480_480"
+title: "Ordinanza dell'UFCOM del 9 dicembre 1997 sui servizi di telecomunicazione e gli elementi d'indirizzo"
+lang: "it"
+version: "1999-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/19991001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-480_480_480-19991001-it-pdf-a.pdf"
+format: "pdf"
+---
+
+784.101.113
+Ordinanza
+dell’Ufficio federale delle comunicazioni sui servizi
+di telecomunicazione e gli elementi d’indirizzo
+del 9 dicembre 1997 (Stato 5 ottobre 1999)
+
+L’Ufficio federale delle comunicazioni,
+visto l’articolo 11 capoversi 2 e 28 della legge del 30 aprile 19971 sulle telecomunicazioni;
+visti gli articoli 19 capoverso 4, 21 capoverso 2, 35 capoverso 1 e 63 capoverso 1
+dell’ordinanza del 6 ottobre 19972 sui servizi di telecomunicazione;
+visti gli articoli 2 capoverso 1, 18 capoverso 1, 32 e 52 capoverso 1 dell’ordinanza
+del 6 ottobre 19973 concernente gli elementi d’indirizzo nel settore delle telecomunicazioni,
+ordina:
+Art. 1
+La lista delle prescrizioni tecniche e amministrative relative ai servizi di telecomunicazione figura nell’allegato 1.
+Art. 2
+La lista dei piani nazionali di numerazione e delle prescrizioni tecniche e amministrative relative agli elementi d’indirizzo figura nell’allegato 2.
+Art. 3
+La presente ordinanza entra in vigore il 1° gennaio 1998.
+
+RU 1998 480
+1
+RS 784.10
+2
+RS 784.101.1
+3
+RS 784.104
+
+1
+
+784.101.113
+
+Telecomunicazioni
+
+Allegato 14
+(art. 1)
+
+Prescrizioni tecniche e amministrative relative ai servizi di
+telecomunicazione5
+1.
+
+2.
+
+3.
+
+4
+5
+
+2
+
+Technische Vorschriften für Zugang zu und Interkonnektion von elektronischen Verzeichnissen / Prescriptions techniques concernant l’accès aux annuaires électroniques et leur interconnexion
+Technische und administrative Vorschriften zur Dienstqualität der
+Grundversorgung / Prescriptions techniques et administratives concernant la
+qualité du service universel
+Prescrizioni tecniche e amministrative sull’istradamento e sull’identificazione
+dell’ubicazione delle chiamate d'emergenza
+
+Aggiornato dal n. I dell'O dell’UFCOM del 15 dic. 1998, in vigore dal 1° febbraio 1999
+(RU 1999 600).
+Il testo delle prescrizioni tecniche e amministrative non è pubblicato nella RU. Può essere
+ottenuto presso l'Ufficio federale delle comunicazioni, Zukunftsstrasse 44, Casella
+postale, 2501 Bienne.
+
+Servizi di telecomunicazione e elementi d’indirizzo
+
+784.101.113
+Allegato 26
+(art. 2)
+
+Piani nazionali di numerazione e prescrizioni tecniche e
+amministrative relative agli elementi d’indirizzo7
+1.
+2.
+3.
+4.
+5.
+
+6.
+
+7.
+8.
+
+6
+7
+
+8
+9
+10
+11
+
+Piano di numerazione E.164/19988
+Piano di numerazione E.164/20019
+Piano di numerazione F.6910
+Piano di numerazione X.12111
+Technische und administrative Vorschriften betreffend die Verwendung von
+Kennzahlen ohne formelle Zuteilung / Prescriptions techniques et administratives concernant l’utilisation d’indicatifs sans attribution formelle
+Technische und administrative Vorschriften betreffend die Verwendung von
+Kurznummern ohne formelle Zuteilung / Prescriptions techniques et administratives concernant l’utilisation de numéros courts sans attribution formelle
+Vorschriften über die Verwaltung der Kommunikationsparameter / Prescriptions de gestion des paramètres de communication
+Technische und administrative Vorschriften für die Aufteilung der E.164
+Nummern / Prescriptions techniques et administratives concernant la
+répartition des numéros E.164
+
+Aggiornato dal n. I dell'O dell’UFCOM del 15 dic. 1998 (RU 1999 600) e del 1° sett.
+1999, in vigore dal 1° ott. 1999 (RU 1999 2470).
+Il testo dei piani nazionali di numerazione e delle prescrizioni tecniche e amministrative
+non è pubblicato nella RU. Può essere ottenuto presso l'Ufficio federale delle comunicazioni, Zukunftsstrasse 44, Casella postale, 2501 Bienne.
+Approvato dalla Commissione federale delle comunicazioni il 9 dic. 1998.
+Approvato dalla Commissione federale delle comunicazioni il 9 dic. 1998.
+Approvato dalla Commissione federale delle comunicazioni il 9 dic. 1997.
+Approvato dalla Commissione federale delle comunicazioni il 9 dic. 1997.
+
+3
+
+784.101.113
+
+4
+
+Telecomunicazioni
