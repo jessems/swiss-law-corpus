@@ -1,0 +1,294 @@
+---
+jurisdiction: "ZH"
+number: "923.1"
+title: "Gesetz über die Fischerei"
+lang: "de"
+version: "2005-01-01"
+source: "https://zh.odat.ch/cc/923.1-047.html"
+lexfind: "https://www.lexfind.ch/fe/de/tol/22097"
+format: "odat"
+license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
+---
+
+Gesetz über die Fischerei
+
+(vom 5. Dezember 1976)[^1]
+
+# I. Allgemeine Bestimmungen
+
+###### § 1 Fischereiregal
+
+Das Recht zum Fang von Fischen, Krebsen und andern Wassertieren in den öffentlichen Gewässern des Kantons und in den mit diesen in Zusammenhang stehenden Kanälen und Weihern steht dem Staat zu. Vorbehalten bleiben die Sonderrechte von Gemeinden, Korporationen oder Privaten, soweit solche nachgewiesen werden.
+
+Der Fang darf auch da, wo Sonderrechte bestehen, nur im Rahmen der Vorschriften des Bundes, dieses Gesetzes und der gestützt darauf erlassenen Verordnungen und Verfügungen ausgeübt werden.
+
+Besondere internationale und interkantonale Vereinbarungen bleiben vorbehalten.
+
+###### § 2 Ablösung von Sonderrechten
+
+Zur Erhaltung der Fischerei und im Interesse einer gleichmässigen Bewirtschaftung der Gewässer können bestehende Sonderrechte abgelöst werden.
+
+Die Entschädigung für die Ablösung beträgt wenigstens den zwanzigfachen Betrag der durchschnittlichen jährlichen Ertragsfähigkeit.
+
+Im Übrigen gilt das Gesetz betreffend die Abtretung von Privatrechten[^2].
+
+###### § 3 Freiangelrecht
+
+Im Zürichsee, Greifensee, Pfäffikersee und Türlersee ist jedermann zur Freiangelfischerei vom Ufer aus berechtigt. Im öffentlichen Interesse aufgestellte Vorschriften, insbesondere solche des Natur- und Heimatschutzes, bleiben vorbehalten.
+
+Die zuständige Direktion[^3] erlässt nähere Vorschriften über die Ausübung des Rechtes zur Freiangelfischerei.
+
+Zu Beginn jeder Pachtperiode kann der Regierungsrat das Recht zur Freiangelfischerei auch auf andere Gewässer des Kantons ausdehnen.
+
+###### § 4 Fischereiberechtigung – 1. Arten und Dauer
+
+Die zuständige Direktion[^3] verleiht im Übrigen die Berechtigung zum Fischfang
+
+- a) durch Verpachtung von Kleinseen, Weihern, bestimmten Strecken von Flüssen und Bächen oder ganzen Bachläufen sowie Kanälen als für sich geschlossene Reviere;
+- b) durch Verpachtung der Garn-, Netz- und Reusenfischerei im Zürichsee, Greifensee und Pfäffikersee als für sich geschlossene Berufsfischerpachten;
+- c) durch Ausgabe von Patenten getrennt für den Zürichsee, Greifensee, Pfäffikersee und in den Fällen von § 20 jeweils für die von der zuständigen Direktion[^3] bestimmten und in den Patenten angeführten Arten der Fangausübung;
+- d) durch Abgabe von Fischereikarten auf Antrag der Pächter zur Fangausübung in bestimmten Revieren. Die Verpachtung erfolgt für eine Periode von höchstens acht Jahren. Patente und Fischereikarten werden für die Dauer eines Jahres abgegeben. Kürzere Bewilligungen bleiben vorbehalten.
+
+###### § 5 2. Ausweispflicht
+
+Der Inhaber einer Fischereiberechtigung ist verpflichtet, bei der Ausübung des Fanges den Ausweis auf sich zu tragen und ihn auf Verlangen der Fischereiaufseher, der Polizeiorgane, der Fischereipächter oder der Grundbesitzer vorzuweisen.
+
+Die Ausweispflicht gilt auch für Personen, welche den Fang aufgrund eines Sonderrechts ausüben.
+
+###### § 6 3. Mindestalter
+
+Der Erwerb von Patenten und Karten ist vom zurückgelegten 18. Altersjahr an möglich.
+
+Der Regierungsrat umschreibt die Voraussetzungen, unter welchen auch jüngere Personen Patente und Karten erlangen können.
+
+###### § 7 4. Ausschlussgründe
+
+Von der Verleihung einer Fischereiberechtigung sind ausgeschlossen:
+
+- a) Personen, die durch rechtskräftiges Urteil von der Fischereiberechtigung ausgeschlossen sind;
+- b) Personen, die einmal wegen schwerer oder mehrmals wegen leichter Verletzung der Fischerei- und Jagdvorschriften bestraft worden sind. Von der Pacht sind zudem ausgeschlossen:
+- c) Personen, die mit der Bezahlung von Steuern im Verzug sind;
+- d) Unmündige, Bevormundete und Verbeiständete;
+- e) Personen, die für sich oder ihre Angehörigen öffentliche Unterstützung beziehen oder eine solche nicht zurückerstattet haben;
+- f) Personen, auf welche infolge Konkurses oder fruchtloser Pfändung Verlustscheine bestehen, sofern sie nicht nachweisen, dass diese durch Zahlung, Nachlass oder Verzicht der Gläubiger hinfällig geworden sind, sowie Personen, gegen die der Konkurs mangels Aktiven eingestellt worden ist. In den Fällen gemäss lit. b verfügt die zuständige Direktion[^3] im Einzelfall eine ein- bis zehnjährige administrative Sperrfrist, welche vom Datum des Strafurteils an läuft.
+
+###### § 8 Krebse und andere Wassertiere
+
+Die Pächter dürfen in ihrem Revier auch den Krebsfang ausüben. Alle andern Fischereiberechtigten bedürfen dazu einer Bewilligung der zuständigen Direktion[^3].
+
+Der Fang anderer Wassertiere bedarf einer Bewilligung der zuständigen Direktion[^3]. Diese kann jedoch den Fang von Plankton an bestimmten Stellen allgemein zulassen. Für Forschungs- und Lehrzwecke ist die Entnahme solcher Wassertiere in geringem Umfang auch ohne Bewilligung gestattet, doch darf der Bestand am Fangort nicht gefährdet werden.
+
+###### § 9 Uferbegehungsrecht
+
+Die Fischereiberechtigten dürfen die Ufer begehen, soweit dies für die Ausübung der Fischerei notwendig ist; sie sind indessen den Besitzern der Ufer für daraus entstehenden Schaden ersatzpflichtig.
+
+Die Fischereiberechtigten haben bei der Ausübung des Uferbegehungsrechts den Vorschriften des Naturschutzes Beachtung zu schenken. Die zuständige Direktion[^3] kann für die einzelnen Naturschutzgebiete besondere Bestimmungen über die Fischereiausübung erlassen.
+
+Den Freiangelfischern steht dieses Uferbegehungsrecht nicht zu.
+
+# II. Pacht
+
+###### § 10 Begründung des Pachtverhältnisses
+
+Die zuständige Direktion[^3] verpachtet das Recht zum Fischfang. Sie bestimmt den Mindestpachtwert der Reviere und legt die höchstzulässigen Pachtzinse fest.
+
+Reviere mit normaler Ertragsfähigkeit werden öffentlich versteigert, wobei der Zuschlag unabhängig von den höchsten Angeboten an bewährte bisherige Pächter oder an ortsansässige Bewerber beziehungsweise Bewerbergruppen erfolgen kann, sofern ihr Steigerungsangebot angemessen erscheint.
+
+Bei Revieren mit gestörter Ertragsfähigkeit oder mit eingeschränkter Befischungsmöglichkeit wird das schriftliche Angebot desjenigen Bewerbers bevorzugt, der für Hege und Pflege die beste Gewähr bietet.
+
+Berufsfischerpachten werden an die am besten ausgewiesenen Bewerber vergeben.
+
+Die Verpachtung ist öffentlich auszuschreiben. Die zuständige Direktion[^3] kann jedoch bestimmte Bachabschnitte, Kanäle, Weiher und andere geschlossene Gewässer unter anderem für Zwecke der ökologischen Forschung freihändig verpachten oder für die Aufzucht von Fischen selbst beanspruchen.
+
+Die zuständige Direktion[^3] verpachtet die Fischgewässer aufgrund des Zustandes im Zeitpunkt der Verpachtung ohne Übernahme einer Garantie für den Fischbestand.
+
+###### § 11 Unterpacht, Stellvertretung und Karten
+
+Die zuständige Direktion[^3] umschreibt die Voraussetzungen für die Unterpacht, für die Stellvertretung der Pächter sowie für die verschiedenen Arten von Karten.
+
+###### § 12 Reviergrenzen
+
+Die zuständige Direktion[^3] bildet die Reviere nach biologischen und ökologischen Gesichtspunkten getrennt nach Gewässern mit vorwiegendem Forellenbestand und solchen mit gemischtem Fischbestand.
+
+###### § 13 Pächterzahl
+
+Die zuständige Direktion[^3] legt vor Beginn jeder Pachtperiode die minimale und die maximale Pächterzahl der Reviere fest. Sie kann ausnahmsweise auch während der Pachtperiode bei Eintritt besonderer Verhältnisse die zulässige Pächterzahl ändern.
+
+###### § 14 Pachtgesellschaften
+
+Sofern nichts anderes vereinbart wird, entsteht unter den Pächtern eine einfache Gesellschaft nach Art. 530ff. OR[^4]. Die Gesellschafter haben einen im Kanton Zürich niedergelassenen Bevollmächtigten zu bezeichnen, der sie gegenüber Behörden und Privaten vertritt. Sie haften für den Pachtzins solidarisch.
+
+###### § 15 Beteiligung an Revieren
+
+Niemand darf als Pächter oder Inhaber einer Jahreskarte an mehr als zwei zürcherischen Fischereirevieren beteiligt sein.
+
+Die zuständige Direktion[^3] kann die Zahl der abzugebenden Karten festlegen.
+
+###### § 16 Mithilfe bei der Fangausübung
+
+Jeder Pächter ist berechtigt, in seiner Anwesenheit eine Person zur Mithilfe bei der Fangausübung beizuziehen. Vorbehalten bleiben besondere Bestimmungen für die Berufsfischer.
+
+###### § 17 Pachtzins und Jungfischeinsätze
+
+Der Pachtzins ist jährlich zum voraus zu entrichten.
+
+Die zuständige Direktion[^3] legt für jedes Revier die jährlich auf Kosten der Pächter von den Fischereiaufsehern vorzunehmenden Jungfischeinsätze fest.
+
+In Revieren, für welche der Pachtzins und die Kosten der Jungfischeinsätze des letzten Pachtjahres nicht oder nicht vollständig bezahlt worden sind, dürfen die Pächter den Fischfang nicht ausüben und bleibt die Ausgabe von Fischereikarten gesperrt.
+
+Jeder Pächter hat einen angemessenen Anteil von Pachtzins und Einsatzkosten selbst zu übernehmen. Der Anteil muss mindestens dem Durchschnitt der Zahlungen von Unterpächtern und Karteninhabern entsprechen.
+
+###### § 18 Aufhebung oder Abänderung der Pacht
+
+Das Pachtverhältnis erlischt mit dem Tod des Pächters oder mit dem Eintritt eines Ausschliessungsgrundes gemäss § 7. Ist ein Revier an mehrere Personen verpachtet, entscheidet die zuständige Direktion[^3], ob sie das Pachtverhältnis mit den übrigen Pächtern fortsetzen will. Das gleiche Recht steht ihr zu, wenn für die zwischen den Pächtern bestehende Gemeinschaft andere Auflösungsgründe eintreten.
+
+Die zuständige Direktion[^3] kann überdies den Pachtvertrag aufheben, wenn die Pächter ihren Verpflichtungen trotz Mahnung und angemessener Fristansetzung nicht nachkommen.
+
+Ist eine voraussichtlich mehrere Jahre dauernde schwere Beeinträchtigung des Reviers eingetreten, kann die zuständige Direktion[^3] auf Verlangen der Pächter den Pachtzins ermässigen oder das Pachtverhältnis aufheben.
+
+Bei vorzeitiger Auflösung des Pachtverhältnisses werden bereits bezahlte Pachtzinse nur zurückerstattet, wenn besondere Umstände es rechtfertigen.
+
+# III. Patente
+
+###### § 19[^5] Gebühren und Einsatzkosten
+
+Die zuständige Direktion umschreibt die verschiedenen Arten von Patenten und setzt die Gebühren fest, welche auch die Beiträge an die Kosten der Jungfischeinsätze umfassen.
+
+Die Gebühren richten sich nach den örtlichen Befischungsmöglichkeiten und betragen Fr. 20 bis Fr. 500.
+
+###### § 20 Zusätzliche Patentgewässer
+
+Der Regierungsrat kann auf Beginn jeder Pachtperiode die Berechtigung zur Angelfischerei vom Ufer aus in grösseren Stauhaltungen der Flüsse ebenfalls dem Patentsystem unterwerfen.
+
+###### § 21[^5] Beschränkungen
+
+Die zuständige Direktion kann die Ausgabe von Patenten auf Grund fischereiwirtschaftlicher oder anderer öffentlicher Interessen beschränken
+
+###### § 22 Rückerstattung von Gebühren
+
+Bei Tod oder andauernder schwerer Krankheit des Patentinhabers werden die Gebühren auf Gesuch hin anteilmässig zurückerstattet.
+
+# IV. Fangausübung
+
+###### § 23 Grundsatz
+
+Für den Fischfang dürfen nur Geräte verwendet werden, die in den Fischereivorschriften ausdrücklich vorgesehen sind.
+
+###### § 24 Überwachung der Angelgeräte
+
+Die Angelgeräte sind von den Fischern, welche sie ausgelegt haben, zu überwachen.
+
+###### § 25 Aufnehmen von Fanggeräten und Markierungszeichen
+
+Das Aufnehmen fremder Fanggeräte oder Markierungszeichen ist nur den staatlichen Kontrollorganen gestattet.
+
+###### § 26 Natürliche Köder
+
+Die zuständige Direktion[^3] bestimmt, welche Fischereiberechtigten natürliche Köder fangen dürfen.
+
+Als Köderfische kommen nur solche in Frage, für die kein Fangmindestmass vorgeschrieben ist.
+
+Die zuständige Direktion[^3] bezeichnet die zulässigen Fanggeräte.
+
+###### § 27 Krebse
+
+Geräte und Methoden für den Krebsfang werden von der zuständigen Direktion[^3] festgelegt.
+
+###### § 28 Beschränkungen der Fangausübung
+
+Der Regierungsrat legt den Rahmen der Beschränkungen für alle Arten der Fangausübung fest. Die zuständige Direktion[^3] regelt die Einzelheiten.
+
+# V. Massnahmen zur Hebung der Fischerei
+
+###### § 29 Bewirtschaftung
+
+Die fischereiliche Bewirtschaftung der Gewässer ist Aufgabe der zuständigen Direktion[^3]. Der Erhaltung natürlicher Lebensgemeinschaften in und an den Gewässern ist dabei Rechnung zu tragen.
+
+###### § 30 Laichfischfang
+
+Die zuständige Direktion[^3] regelt zur Gewinnung von Brutmaterial den Laichfischfang während den entsprechenden Schonzeiten. Die Pächter staatlicher Reviere sind verpflichtet, den Laichfischfang durch die staatlichen Organe zu dulden.
+
+Laichfische sind, sofern sie lebensfähig sind und soweit es im Interesse der Bewirtschaftung liegt, wieder zurückzuversetzen.
+
+###### § 31 Fischzuchtanlagen
+
+Für die Ausbrütung und Aufzucht von Besatzfischen betreibt die zuständige Direktion[^3] staatliche Fischzuchtanlagen. Private Anlagen unterstehen ihrer Aufsicht.
+
+###### § 32 Fischeinsatz
+
+Sämtliche Fischeinsätze unterstehen der Aufsicht der zuständigen Direktion[^3]. Sie dürfen ein ökologisch vertretbares Mass nicht überschreiten.
+
+###### § 33 Bewilligungspflicht für technische Eingriffe
+
+Alle technischen Eingriffe sowie Trockenlegungen bedürfen einer Bewilligung. Diese wird von der Baudirektion im Einvernehmen mit der zuständigen Direktion[^3] erteilt.
+
+###### § 34 Aussergewöhnliche Verhältnisse
+
+Die zuständige Direktion[^3] kann bei Eintritt aussergewöhnlicher Verhältnisse die Fangausübung einschränken.
+
+# VI. Verwaltung und Aufsicht
+
+###### § 35 Zuständige Direktion
+
+Die zuständige Direktion[^3] verwaltet das Fischereiregal und übt die allgemeine Aufsicht über die Fischerei aus. Sie sorgt für die Erhaltung und Hebung des Regals.
+
+###### § 36 Fischereikommission
+
+Der zuständigen Direktion[^3] ist eine beratende Fischereikommission beigegeben. Diese wird vom Regierungsrat gewählt.
+
+###### § 37 Fischereiaufseher
+
+Die zuständige Direktion stellt Fischereiaufseher an und bestimmt ihre Aufgaben.[^6]
+
+Die zuständige Direktion[^3] kann nebenamtliche Fischereiaufseher ernennen. Sie regelt deren Ausbildung.
+
+Die Fischereiaufseher sind vom Statthalter ins Handgelübde zu nehmen. Ihren Meldungen kommt die nämliche Beweiskraft zu wie denjenigen der Polizeiangestellten gemäss der Strafprozessordnung[^7].
+
+Die besondern Bestimmungen für die Grenzgewässer bleiben vorbehalten.
+
+###### § 38 Polizei
+
+Die Polizeiorgane des Kantons und der Gemeinden überwachen die Einhaltung der Fischereivorschriften und unterstützen die Fischereiaufseher bei ihrer Aufgabe.
+
+###### § 39 Instruktionskurse
+
+Die zuständige Direktion[^3] kann die Pächter zum Besuch von Instruktionskursen verpflichten.
+
+###### § 40 Statistik
+
+Die zuständige Direktion[^3] führt eine Fang- und eine Besatzstatistik. Sie regelt das Meldeverfahren.
+
+# VII. Strafbestimmung
+
+###### § 41 Strafbestimmung
+
+Übertretungen dieses Gesetzes und der gestützt darauf erlassenen Verordnungen und Verfügungen werden, soweit nicht die Strafbestimmungen des Bundes zur Anwendung kommen, mit Haft oder Busse bestraft. In leichten Fällen kann ein Verweis erteilt werden.
+
+Die Untersuchung und Beurteilung der Übertretungen obliegt den Statthalterämtern.
+
+# VIII. Schluss- und Übergangsbestimmungen
+
+###### § 42 Ausführungsbestimmungen
+
+Der Regierungsrat erlässt eine Verordnung[^8] zu diesem Gesetz.
+
+###### § 43 Inkrafttreten, Aufhebung bisheriger Erlasse
+
+Dieses Gesetz tritt, sofern die Stimmberechtigten es annehmen, nach der amtlichen Veröffentlichung des Kantonsratsbeschlusses über die Erwahrung und nach der Genehmigung durch das Eidgenössische Departement des Innern[^9] auf den vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft[^10].
+
+Auf den gleichen Zeitpunkt wird das Gesetz betreffend die Fischerei vom 29. März 1885 aufgehoben.
+
+<sup>321</sup>
+
+<sup>781</sup>
+
+[^1]: OS 46, 592 und GS VII, 279.
+[^2]: .
+[^3]: Fassung gemäss G vom 15. März 1998 (OS 54, 517). In Kraft seit 1. August 1998 (OS 54, 624).
+[^4]: SR 220.
+[^5]: Fassung gemäss G vom 10. Mai 2004 (OS 59, 247). In Kraft seit 1. Januar 2005 (OS 59, 385).
+[^6]: Fassung gemäss G vom 27. September 1998 (OS 54, 752). In Kraft seit 1. Juli 1999 (OS 55, 62).
+[^7]: .
+[^8]: 923.11.
+[^9]: Vom Eidgenössischen Departement des Innern genehmigt am 12. Juli 1977.
+[^10]: In Kraft seit 1. Januar 1978.
