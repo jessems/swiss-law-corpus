@@ -5,14 +5,16 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/404"
 title: "Costituzione federale della Confederazione Svizzera del 18 aprile 1999"
 short: "Cost."
 lang: "it"
-version: "2003-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/404/20030801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-404-20030801-it-pdf-a.pdf"
+version: "2004-02-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/404/20040208/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-404-20040208-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-101
 Costituzione federale della Confederazione Svizzera
-del 18 aprile 1999 (Stato 15 luglio 2003)
+
+101
+
+del 18 aprile 1999 (Stato 11 maggio 2004)
 
 Preambolo
 In nome di Dio Onnipotente,
@@ -21,8 +23,7 @@ Consci della loro responsabilità di fronte al creato,
 Risoluti a rinnovare l’alleanza confederale e a consolidarne la coesione interna, al
 fine di rafforzare la libertà e la democrazia, l’indipendenza e la pace, in uno spirito
 di solidarietà e di apertura al mondo,
-Determinati a vivere la loro molteplicità nell’unità, nella considerazione e nel
-rispetto reciproci,
+Determinati a vivere la loro molteplicità nell’unità, nella considerazione e nel rispetto reciproci,
 Coscienti delle acquisizioni comuni nonché delle loro responsabilità verso le generazioni future,
 Consci che libero è soltanto chi usa della sua libertà e che la forza di un popolo si
 commisura al benessere dei più deboli dei suoi membri,
@@ -45,10 +46,11 @@ Scopo
 1 La Confederazione Svizzera tutela la libertà e i diritti del Popolo e salvaguarda
 
 l’indipendenza e la sicurezza del Paese.
-2 Promuove in
+2 Promuove
 
-modo sostenibile la comune prosperità, la coesione interna e la
+in modo sostenibile la comune prosperità, la coesione interna e la
 pluralità culturale del Paese.
+
 3 Provvede ad assicurare quanto possibile pari opportunità ai cittadini.
 
 RU 1999 2556
@@ -81,6 +83,7 @@ Stato di diritto
 
 1 Il diritto è fondamento e limite dell’attività dello Stato.
 2 L’attività dello Stato deve rispondere al pubblico interesse ed essere proporzionata
+
 allo scopo.
 3 Organi dello Stato, autorità e privati agiscono secondo il principio della buona
 
@@ -188,7 +191,6 @@ nonché a compiere un atto religioso o a seguire un insegnamento religioso.
 3
 
 101
-
 Art. 16
 
 Costituzione federale
@@ -249,20 +251,20 @@ Libertà d’associazione
 partecipare alle attività associative.
 3 Nessuno può essere costretto ad aderire a un’associazione o a farne parte.
 
+4
+
+Della Confederazione Svizzera
+
 Art. 24
+
+101
 
 Libertà di domicilio
 
 1 Ogni persona di cittadinanza svizzera può stabilirsi in qualsiasi luogo del Paese.
 2 Ha il diritto di lasciare la Svizzera e di entrarvi.
 
-4
-
-Della Confederazione Svizzera
-
 Art. 25
-
-101
 
 Protezione dall’espulsione, dall’estradizione e dal rinvio forzato
 
@@ -301,7 +303,6 @@ unirsi e di costituire associazioni a tutela dei loro interessi, nonché il diri
 aderirvi o no.
 2 I conflitti vanno per quanto possibile composti in via negoziale o conciliativa.
 3 Lo sciopero e la serrata sono leciti soltanto se si riferiscono ai rapporti di lavoro e
-
 non contrastano con impegni di preservare la pace del lavoro o di condurre trattative
 di conciliazione.
 4 La legge può vietare lo sciopero a determinate categorie di persone.
@@ -315,18 +316,18 @@ Garanzie procedurali generali
 alla parità ed equità di trattamento, nonché ad essere giudicato entro un termine
 ragionevole.
 2 Le parti hanno diritto d’essere sentite.
-3 Chi non dispone dei mezzi necessari ha diritto alla gratuità della procedura se la
-
-sua causa non sembra priva di probabilità di successo. Ha inoltre diritto al patrocinio
-gratuito qualora la presenza di un legale sia necessaria per tutelare i suoi diritti.
 
 5
 
 101
 
-Art. 30
-
 Costituzione federale
+
+3 Chi non dispone dei mezzi necessari ha diritto alla gratuità della procedura se la
+
+sua causa non sembra priva di probabilità di successo. Ha inoltre diritto al patrocinio
+gratuito qualora la presenza di un legale sia necessaria per tutelare i suoi diritti.
+Art. 30
 
 Procedura giudiziaria
 
@@ -336,9 +337,8 @@ cause giudiziarie ognuno ha diritto d’essere giudicato da un tribunale
 fondato sulla legge, competente nel merito, indipendente e imparziale. I tribunali
 d’eccezione sono vietati.
 
-2 Nelle azioni civili il convenuto ha diritto che la causa sia giudicata dal tribunale
-
-del suo domicilio. La legge può prevedere un altro foro.
+2 Nelle azioni civili il convenuto ha diritto che la causa sia giudicata dal tribunale del
+suo domicilio. La legge può prevedere un altro foro.
 3 L’udienza e la pronuncia della sentenza sono pubbliche. La legge può prevedere
 
 eccezioni.
@@ -346,9 +346,9 @@ Art. 31
 
 Privazione della libertà
 
-1 Nessuno può essere privato della libertà se non nei casi previsti dalla legge e
+1 Nessuno può essere privato della libertà se non nei casi previsti dalla legge e se-
 
-secondo le modalità da questa prescritte.
+condo le modalità da questa prescritte.
 2 Chi è privato della libertà ha diritto di essere informato immediatamente, in una
 
 lingua a lui comprensibile, sui motivi di tale privazione e sui diritti che gli spettano.
@@ -430,29 +430,30 @@ Diritti di cittadinanza
 1 Ha la cittadinanza svizzera chi possiede una cittadinanza comunale e la cittadinan-
 
 za di un Cantone.
-2 Nessuno dev’essere favorito o sfavorito a causa della sua cittadinanza. Sono
-eccettuate le prescrizioni sui diritti politici nei patriziati e nelle corporazioni, nonché
-sulle quote di partecipazione al loro patrimonio, salvo diversa disposizione della
-legislazione cantonale.
+2 Nessuno dev’essere favorito o sfavorito a causa della sua cittadinanza. Sono eccet-
 
+tuate le prescrizioni sui diritti politici nei patriziati e nelle corporazioni, nonché sulle
+quote di partecipazione al loro patrimonio, salvo diversa disposizione della legislazione cantonale.
 Art. 38
 
 Acquisizione e perdita della cittadinanza
 
-1 La Confederazione disciplina l’acquisizione e la perdita della cittadinanza per
+1 La
 
+Confederazione disciplina l’acquisizione e la perdita della cittadinanza per
 origine, matrimonio e adozione. Disciplina inoltre la perdita della cittadinanza
 svizzera per altri motivi e la reintegrazione nella medesima.
+
 2 La
 
 Confederazione emana prescrizioni minime sulla naturalizzazione degli
 stranieri da parte dei Cantoni e rilascia il relativo permesso.
+
 3 Essa agevola la naturalizzazione dei fanciulli apolidi.
 
 7
 
 101
-
 Art. 39
 
 Costituzione federale
@@ -484,8 +485,8 @@ pure nell’ambito delle assicurazioni sociali.
 Capitolo 3: Obiettivi sociali
 Art. 41
 1 A complemento della responsabilità e dell’iniziativa private, la Confederazione e i
-
 Cantoni si adoperano affinché:
+
 a.
 
 ognuno sia partecipe della sicurezza sociale;
@@ -530,7 +531,6 @@ Della Confederazione Svizzera
 101
 
 3 La Confederazione e i Cantoni perseguono gli obiettivi sociali nell’ambito delle
-
 loro competenze costituzionali e dei mezzi disponibili.
 4 Dagli obiettivi sociali non si possono desumere pretese volte a ottenere diretta-
 
@@ -562,8 +562,8 @@ Principi
 pimento dei loro compiti.
 2 Si devono rispetto e sostegno. Si prestano assistenza amministrativa e giudiziaria.
 3 Le controversie tra i Cantoni o tra i Comuni e la Confederazione vanno composte
-
 per quanto possibile con il negoziato e la mediazione.
+
 Art. 45
 
 Partecipazione al processo decisionale della Confederazione
@@ -582,6 +582,7 @@ Attuazione e esecuzione del diritto federale
 
 dalla legge.
 2 La Confederazione lascia ai Cantoni la massima libertà d’azione possibile e tiene
+
 conto delle loro particolarità.
 
 9
@@ -591,9 +592,9 @@ conto delle loro particolarità.
 Costituzione federale
 
 3 La Confederazione tiene conto dell’onere finanziario derivante dall’attuazione del
-
 diritto federale. Lascia ai Cantoni sufficienti fonti di finanziamento e provvede a
 un’adeguata perequazione finanziaria.
+
 Art. 47
 
 Autonomia dei Cantoni
@@ -608,9 +609,9 @@ Trattati intercantonali
 istituzioni in comune. In particolare possono adempiere insieme compiti d’interesse
 regionale.
 2 La Confederazione può parteciparvi nei limiti delle sue competenze.
-3 I trattati intercantonali non devono
+3I
 
-contraddire al diritto e agli interessi della
+trattati intercantonali non devono contraddire al diritto e agli interessi della
 Confederazione, né ai diritti di altri Cantoni. Devono essere portati a conoscenza
 della Confederazione.
 Art. 49
@@ -623,7 +624,9 @@ Preminenza e rispetto del diritto federale
 Sezione 3: Comuni
 Art. 50
 1 L’autonomia comunale è garantita nella misura prevista dal diritto cantonale.
-2 Nell’ambito del suo agire, la Confederazione tiene conto delle possibili conseguenze per i Comuni.
+2 Nell’ambito del suo agire, la Confederazione tiene conto delle possibili conse-
+
+guenze per i Comuni.
 3 La Confederazione prende in considerazione la particolare situazione delle città,
 
 degli agglomerati e delle regioni di montagna.
@@ -633,10 +636,10 @@ Art. 51
 
 Costituzioni cantonali
 
-1 Ogni
+1 Ogni Cantone si dà una costituzione democratica. La costituzione cantonale richie-
 
-Cantone si dà una costituzione democratica. La costituzione cantonale
-richiede l’approvazione del Popolo e deve poter essere riveduta qualora la maggioranza del Popolo lo richieda.
+de l’approvazione del Popolo e deve poter essere riveduta qualora la maggioranza
+del Popolo lo richieda.
 2 Le costituzioni cantonali devono ottenere la garanzia federale. La Confederazione
 
 conferisce tale garanzia se la costituzione cantonale non contraddice al diritto
@@ -669,6 +672,7 @@ Cantoni interessati, nonché quello del Popolo svizzero e dei Cantoni.
 
 modifiche territoriali tra Cantoni richiedono il consenso del Popolo e dei
 Cantoni interessati, nonché un decreto d’approvazione dell’Assemblea federale.
+
 4 Le rettifiche di confine possono essere convenute direttamente tra i Cantoni.
 
 Capitolo 2: Competenze
@@ -683,8 +687,8 @@ Affari esteri
 Paese; contribuisce in particolare ad aiutare le popolazioni nel bisogno e a lottare
 contro la povertà nel mondo, contribuisce a far rispettare i diritti umani e a promuovere la democrazia, ad assicurare la convivenza pacifica dei popoli nonché a salvaguardare le basi naturali della vita.
 3 La Confederazione tiene conto delle competenze dei Cantoni e ne salvaguarda gli
-
 interessi.
+
 Art. 55
 
 Collaborazione dei Cantoni alle decisioni di politica estera
@@ -693,16 +697,19 @@ Collaborazione dei Cantoni alle decisioni di politica estera
 
 Cantoni collaborano alla preparazione delle decisioni di politica estera che
 toccano le loro competenze o loro interessi essenziali.
+
 2 La
 
 Confederazione informa tempestivamente e compiutamente i Cantoni e li
 consulta.
-3 Ai pareri dei Cantoni è dato particolare rilievo nei settori che toccano loro competenze. In questi casi i Cantoni collaborano in modo appropriato ai negoziati internazionali.
+
+3 Ai pareri dei Cantoni è dato particolare rilievo nei settori che toccano loro compe-
+
+tenze. In questi casi i Cantoni collaborano in modo appropriato ai negoziati internazionali.
 
 11
 
 101
-
 Art. 56
 
 Costituzione federale
@@ -739,10 +746,10 @@ secondo il principio di milizia.
 Paese e ne protegge la popolazione. Sostiene le autorità civili nel far fronte a gravi
 minacce per la sicurezza interna e ad altre situazioni straordinarie. La legge può prevedere altri compiti.
 3 Soltanto la Confederazione ha il potere di disporre dell’esercito. Per mantenere
+
 l’ordine pubblico, i Cantoni possono impiegare le loro formazioni sul territorio
 cantonale quando i mezzi delle autorità civili non sono più sufficienti per far fronte a
 gravi minacce per la sicurezza interna.
-
 Art. 59
 
 Servizio militare e servizio sostitutivo
@@ -755,8 +762,11 @@ zio civile sostitutivo.
 
 Questa tassa è riscossa dalla Confederazione mediante imposizione ed esazione da
 parte dei Cantoni.
-4 La Confederazione emana prescrizioni per un’adeguata compensazione della
+4 La
+
+Confederazione emana prescrizioni per un’adeguata compensazione della
 perdita di guadagno.
+
 5 Chiunque, nel prestare servizio militare o civile, patisce danni alla salute o perisce
 
 ha diritto per sé o per i propri congiunti a un adeguato sostegno da parte della
@@ -794,12 +804,15 @@ di catastrofi e in situazioni di emergenza.
 3 Può dichiarare obbligatorio per gli uomini il servizio di protezione. Per le donne
 
 questo servizio è volontario.
-4 La Confederazione emana prescrizioni per un’adeguata compensazione della
+4 La
+
+Confederazione emana prescrizioni per un’adeguata compensazione della
 perdita di guadagno.
+
 5 Chiunque, nell’adempimento del servizio di protezione, patisce danni alla salute o
 
-perisce ha diritto per sé o per i propri congiunti a un adeguato sostegno da parte
-della Confederazione.
+perisce ha diritto per sé o per i propri congiunti a un adeguato sostegno da parte della
+Confederazione.
 
 Sezione 3: Formazione, ricerca e cultura
 Art. 62
@@ -825,7 +838,6 @@ suo sostegno all’esistenza di un coordinamento.
 13
 
 101
-
 Art. 64
 
 Costituzione federale
@@ -865,16 +877,17 @@ Gioventù e formazione degli adulti
 
 degli speciali bisogni di incoraggiamento e protezione dell’infanzia e della gioventù.
 2 A complemento delle misure cantonali, la Confederazione può sostenere l’attività
-extrascolastica giovanile nonché la formazione degli adulti.
 
+extrascolastica giovanile nonché la formazione degli adulti.
 Art. 68
 
 Sport
 
 1 La Confederazione promuove lo sport, in particolare l’educazione sportiva.
 2 Gestisce una scuola di sport.
-3 Può emanare prescrizioni sullo sport giovanile e dichiarare obbligatorio l’insegnamento dello sport nelle scuole.
+3 Può emanare prescrizioni sullo sport giovanile e dichiarare obbligatorio l’insegna-
 
+mento dello sport nelle scuole.
 Art. 69
 
 Cultura
@@ -910,9 +923,10 @@ comunità linguistiche.
 
 Confederazione sostiene i Cantoni plurilingui nell’adempimento dei loro
 compiti speciali.
-5 La Confederazione sostiene i provvedimenti dei Cantoni dei Grigioni e del Ticino
 
+5 La Confederazione sostiene i provvedimenti dei Cantoni dei Grigioni e del Ticino
 volti a conservare e promuovere le lingue romancia e italiana.
+
 Art. 71
 
 Cinematografia
@@ -928,7 +942,9 @@ Art. 72
 Chiesa e Stato
 
 1 Il disciplinamento dei rapporti tra Chiesa e Stato compete ai Cantoni.
-2 Nell’ambito delle loro competenze, la Confederazione e i Cantoni possono prendere provvedimenti per preservare la pace pubblica fra gli aderenti alle diverse
+2 Nell’ambito delle loro competenze, la Confederazione e i Cantoni possono pren-
+
+dere provvedimenti per preservare la pace pubblica fra gli aderenti alle diverse
 comunità religiose.
 3 ...2
 
@@ -969,11 +985,12 @@ Art. 75
 
 Pianificazione del territorio
 
-1 La Confederazione stabilisce
+1 La
 
-i principi della pianificazione territoriale. Questa
+Confederazione stabilisce i principi della pianificazione territoriale. Questa
 spetta ai Cantoni ed è volta a un’appropriata e parsimoniosa utilizzazione del suolo e
 a un ordinato insediamento del territorio.
+
 2 La Confederazione promuove e coordina gli sforzi dei Cantoni e collabora con
 
 loro.
@@ -988,7 +1005,9 @@ Acque
 
 parsimoniosa e alla protezione delle risorse idriche nonché alla difesa dagli effetti
 dannosi delle acque.
-2 Emana principi sulla conservazione e lo sfruttamento delle riserve idriche, sull’utilizzazione delle acque a scopi di produzione energetica e di raffreddamento e su altri
+2 Emana principi sulla conservazione e lo sfruttamento delle riserve idriche, sull’uti-
+
+lizzazione delle acque a scopi di produzione energetica e di raffreddamento e su altri
 interventi nel ciclo idrologico.
 3 Emana prescrizioni sulla protezione delle acque, sulla garanzia di adeguati deflussi
 
@@ -1005,8 +1024,8 @@ Confederazione decide d’intesa con i Cantoni interessati. Decide pure nel caso
 i Cantoni non riescano ad accordarsi in merito ai diritti concernenti riserve idriche
 intercantonali.
 6 Nell’adempimento dei suoi compiti, la Confederazione prende in considerazione
-gli interessi dei Cantoni da cui le acque provengono.
 
+gli interessi dei Cantoni da cui le acque provengono.
 Art. 77
 
 Foreste
@@ -1029,6 +1048,7 @@ Protezione della natura e del paesaggio
 
 1 La protezione della natura e del paesaggio compete ai Cantoni.
 2 Nell’adempimento dei suoi compiti, la Confederazione prende in considerazione
+
 gli obiettivi della protezione della natura e del paesaggio. Ha cura dei paesaggi, dei
 siti caratteristici, dei luoghi storici nonché dei monumenti naturali e culturali; quando l’interesse pubblico lo richieda, li conserva integri.
 3 Può sostenere gli sforzi volti a proteggere la natura e il paesaggio nonché, per
@@ -1103,10 +1123,11 @@ Circolazione stradale
 
 1 La Confederazione emana prescrizioni sulla circolazione stradale.
 2 Esercita l’alta vigilanza sulle strade d’importanza nazionale; può stabilire quali
+
 strade di transito debbano rimanere aperte alla circolazione.
 3 L’utilizzazione delle strade pubbliche è esente da tasse. L’Assemblea federale può
-consentire eccezioni.
 
+consentire eccezioni.
 Art. 83
 
 Strade nazionali
@@ -1125,11 +1146,12 @@ Art. 84
 
 Transito alpino*
 
-1 La Confederazione
+1 La
 
-protegge la regione alpina dalle ripercussioni negative del
+Confederazione protegge la regione alpina dalle ripercussioni negative del
 traffico di transito. Limita il carico inquinante del traffico di transito a una misura
 inoffensiva per l’uomo, la fauna, la flora e i loro spazi vitali.
+
 2 Il
 
 traffico transalpino per il trasporto di merci attraverso la Svizzera avviene
@@ -1172,6 +1194,7 @@ Imposta di consumo sui carburanti e altre tasse sul traffico
 
 1 La Confederazione può riscuotere un’imposta di consumo sui carburanti.
 2 Riscuote una tassa per l’utilizzazione delle strade nazionali con veicoli a motore e
+
 rimorchi non sottostanti alla tassa sul traffico pesante.
 3 Impiega la metà del prodotto netto dell’imposta di consumo sui carburanti nonché
 
@@ -1197,16 +1220,16 @@ stradale;
 
 e.
 
-contributi generali alle spese cantonali per le strade aperte ai veicoli a
-motore e contributi alla perequazione finanziaria nel settore stradale;
+contributi generali alle spese cantonali per le strade aperte ai veicoli a motore e contributi alla perequazione finanziaria nel settore stradale;
 
 f.
 
 contributi ai Cantoni senza strade nazionali o con strade alpine destinate al
 traffico internazionale.
 
-4 Se questi mezzi non bastano, la Confederazione riscuote un supplemento sull’imposta di consumo.
+4 Se questi mezzi non bastano, la Confederazione riscuote un supplemento sull’im-
 
+posta di consumo.
 Art. 87
 
 Ferrovie e altri mezzi di trasporto*
@@ -1219,8 +1242,11 @@ Sentieri e percorsi pedonali
 
 1 La Confederazione emana principi sulle reti di sentieri e percorsi pedonali.
 2 Può sostenere e coordinare i provvedimenti dei Cantoni per la realizzazione e la
+
 manutenzione di queste reti.
-3 Nell’adempimento dei suoi compiti, considera le reti dei sentieri e percorsi
+3 Nell’adempimento
+
+dei suoi compiti, considera le reti dei sentieri e percorsi
 pedonali e sostituisce i percorsi e sentieri che deve sopprimere.
 
 *
@@ -1243,14 +1269,15 @@ Politica energetica
 un approvvigionamento energetico sufficiente, diversificato, sicuro, economico ed
 ecologico, nonché per un consumo energetico parsimonioso e razionale.
 2 La Confederazione emana principi per l’utilizzazione delle energie indigene e di
+
 quelle rinnovabili e per un consumo energetico parsimonioso e razionale.
 3 Emana
 
 prescrizioni sul consumo energetico d’impianti, veicoli e apparecchi.
-Promuove lo sviluppo di tecniche energetiche, in particolare nel settore del risparmio energetico e delle energie rinnovabili.
+Promuove lo sviluppo di tecniche energetiche, in particolare nel settore del risparmio
+energetico e delle energie rinnovabili.
 
 4 Le misure concernenti il consumo di energia negli edifici competono in primo
-
 luogo ai Cantoni.
 5 Nella sua politica energetica, la Confederazione tiene conto di quanto intrapreso
 
@@ -1301,7 +1328,9 @@ Della Confederazione Svizzera
 
 101
 
-3 L’indipendenza della radio e della televisione nonché l’autonomia nella concezione dei programmi sono garantite.
+3 L’indipendenza della radio e della televisione nonché l’autonomia nella concezione
+
+dei programmi sono garantite.
 4 Devono essere considerati la situazione e i compiti di altri mezzi di comunicazione
 
 sociale, soprattutto della stampa.
@@ -1319,6 +1348,7 @@ Principi dell’ordinamento economico
 
 privata al benessere e alla sicurezza economica della popolazione.
 3 Nell’ambito delle loro competenze provvedono per condizioni quadro favorevoli
+
 all’economia privata.
 4 Sono ammissibili deroghe al principio della libertà economica, in particolare anche
 
@@ -1329,10 +1359,11 @@ Art. 95
 Attività economica privata*
 
 1 La Confederazione può emanare prescrizioni sull’esercizio dell’attività economica
-privata.
-2 Provvede alla creazione di
 
-uno spazio economico svizzero non discriminante.
+privata.
+2 Provvede
+
+alla creazione di uno spazio economico svizzero non discriminante.
 Garantisce alle persone con formazione accademica o titolari di un diploma federale,
 cantonale o riconosciuto da un Cantone la possibilità di esercitare la professione in
 tutta la Svizzera.
@@ -1361,7 +1392,6 @@ Con disposizione transitoria.
 21
 
 101
-
 Art. 97
 
 Costituzione federale
@@ -1398,9 +1428,9 @@ battere moneta e di emettere banconote.
 2 La Banca nazionale svizzera, in quanto banca centrale indipendente, conduce una
 
 politica monetaria nell’interesse generale del Paese; è amministrata con la collaborazione e sotto la vigilanza della Confederazione.
-3 La Banca nazionale costituisce sufficienti riserve monetarie attingendo ai suoi pro-
+3 La Banca nazionale costituisce sufficienti riserve monetarie attingendo ai suoi
 
-venti; parte di tali riserve è costituita in oro.
+proventi; parte di tali riserve è costituita in oro.
 4 L’utile netto della Banca nazionale spetta per almeno due terzi ai Cantoni.
 
 Art. 100
@@ -1424,7 +1454,6 @@ Comuni prendono in considerazione la situazione congiunturale.
 tere supplementi o concedere ribassi su tributi previsti dal diritto federale. I mezzi
 così prelevati vanno congelati; liberati che siano, i tributi diretti sono restituiti individualmente e quelli indiretti impiegati per la concessione di ribassi o per creare
 occasioni di lavoro.
-
 22
 
 Della Confederazione Svizzera
@@ -1459,7 +1488,8 @@ Art. 103
 Politica strutturale*
 
 La Confederazione può sostenere le regioni del Paese economicamente minacciate
-nonché promuovere rami economici e professioni che, nonostante le misure di solidarietà che si possono ragionevolmente esigere da loro, non riescono ad assicurare la propria esistenza. Se necessario, può derogare al principio della libertà economica.
+nonché promuovere rami economici e professioni che, nonostante le misure di solidarietà che si possono ragionevolmente esigere da loro, non riescono ad assicurare la
+propria esistenza. Se necessario, può derogare al principio della libertà economica.
 Art. 104
 
 Agricoltura
@@ -1561,7 +1591,9 @@ Armi e materiale bellico
 1 La Confederazione emana prescrizioni contro l’abuso di armi, accessori di armi e
 
 munizioni.
-2 Emana prescrizioni sulla fabbricazione, l’acquisto e lo smercio nonché sull’importazione, l’esportazione e il transito di materiale bellico.
+2 Emana prescrizioni sulla fabbricazione, l’acquisto e lo smercio nonché sull’im-
+
+portazione, l’esportazione e il transito di materiale bellico.
 
 *
 
@@ -1580,9 +1612,11 @@ Promozione della costruzione d’abitazioni e dell’accesso
 alla proprietà
 
 1 La Confederazione promuove la costruzione d’abitazioni e l’acquisto in proprietà
+
 di appartamenti e case per il fabbisogno privato personale, nonché l’attività di enti e
 organizzazioni dediti alla costruzione d’abitazioni a scopi d’utilità pubblica.
 2 Promuove in particolare l’acquisto e l’attrezzatura di terreni per la costruzione
+
 d’abitazioni, la razionalizzazione dell’edilizia abitativa, la riduzione del prezzo della
 costruzione d’abitazioni e la riduzione dei costi abitativi.
 3 Può emanare prescrizioni sull’attrezzatura dei terreni per la costruzione d’abita-
@@ -1600,10 +1634,10 @@ Settore locativo
 particolare contro le pigioni abusive, nonché sull’impugnabilità di disdette abusive e
 sulla protrazione temporanea dei rapporti di locazione.
 2 Può emanare prescrizioni sul conferimento dell’obbligatorietà generale a contratti
+
 quadro di locazione. I contratti quadro possono essere dichiarati di obbligatorietà
 generale soltanto se tengono adeguatamente conto di legittimi interessi minoritari e
 delle diversità regionali e non pregiudicano l’uguaglianza giuridica.
-
 Art. 110
 
 Lavoro*
@@ -1632,7 +1666,6 @@ il conferimento dell’obbligatorietà generale a contratti collettivi di lavoro
 soltanto se tengono conto adeguatamente di legittimi interessi minoritari e delle
 diversità regionali e non pregiudicano né l’uguaglianza giuridica né la libertà sindacale.
 3 Il 1° agosto è il giorno della festa nazionale. Per il diritto del lavoro, è equiparato a
-
 una domenica ed è rimunerato.
 
 *
@@ -1662,9 +1695,9 @@ loro funzione.
 razione federale vecchiaia, superstiti e invalidità e della previdenza professionale
 nonché a concedere agli assicurati e ai loro datori di lavoro agevolazioni fiscali su
 contributi e aspettative.
-4 In collaborazione con i Cantoni, promuove la previdenza individuale, in partico-
+4 In collaborazione con i Cantoni, promuove la previdenza individuale, in particolare
 
-lare mediante provvedimenti di politica fiscale e di politica della proprietà.
+mediante provvedimenti di politica fiscale e di politica della proprietà.
 Art. 112
 
 Assicurazione vecchiaia, superstiti e invalidità*
@@ -1754,7 +1787,8 @@ un istituto di previdenza;
 
 e.
 
-per dati gruppi d’indipendenti, la Confederazione può dichiarare obbligatoria la previdenza professionale, in generale o per singoli rischi.
+per dati gruppi d’indipendenti, la Confederazione può dichiarare obbligatoria
+la previdenza professionale, in generale o per singoli rischi.
 
 3 La previdenza professionale è finanziata con i contributi degli assicurati; almeno la
 
@@ -1833,8 +1867,8 @@ Assicurazione contro le malattie e gli infortuni
 
 infortuni.
 2 Può dichiararne obbligatoria l’affiliazione, in generale o per singoli gruppi della
-popolazione.
 
+popolazione.
 Art. 118
 
 Protezione della salute
@@ -1866,9 +1900,9 @@ Medicina riproduttiva e ingegneria genetica in ambito umano
 
 gneria genetica.
 2 La Confederazione emana prescrizioni sull’impiego del patrimonio germinale e
+
 genetico umano. In tale ambito provvede a tutelare la dignità umana, la personalità e
 la famiglia e si attiene in particolare ai principi seguenti:
-
 a.
 
 28
@@ -1907,8 +1941,7 @@ prodotti da embrioni;
 
 f.
 
-il patrimonio genetico di una persona può essere analizzato, registrato o
-rivelato soltanto con il suo consenso o in base a una prescrizione legale;
+il patrimonio genetico di una persona può essere analizzato, registrato o rivelato soltanto con il suo consenso o in base a una prescrizione legale;
 
 g.
 
@@ -1933,6 +1966,7 @@ Ingegneria genetica in ambito non umano
 
 tica.
 2 La Confederazione emana prescrizioni sull’impiego del patrimonio germinale e
+
 genetico di animali, piante e altri organismi. In tale ambito tiene conto della dignità
 della creatura nonché della sicurezza dell’essere umano, degli animali e
 dell’ambiente e protegge la varietà genetica delle specie animali e vegetali.
@@ -1951,6 +1985,7 @@ Costituzione federale
 Sezione 9: Dimora e domicilio degli stranieri
 Art. 121
 1 La legislazione sull’entrata, l’uscita, la dimora e il domicilio degli stranieri nonché
+
 sulla concessione dell’asilo compete alla Confederazione.
 2 Gli stranieri che compromettono la sicurezza del Paese possono essere espulsi.
 
@@ -1961,6 +1996,7 @@ Diritto civile
 
 1 La legislazione nel campo del diritto civile compete alla Confederazione.
 2 L’organizzazione dei tribunali, la procedura giudiziaria e l’amministrazione della
+
 giustizia in materia civile competono ai Cantoni.
 3 Le sentenze civili passate in giudicato sono esecutorie in tutta la Svizzera.
 
@@ -1973,8 +2009,7 @@ Diritto penale
 Confederazione.
 2 L’organizzazione dei tribunali e l’amministrazione della giustizia in materia pena-
 
-le, nonché l’esecuzione delle pene e delle misure competono ai Cantoni, salvo
-diversa disposizione della legge.
+le, nonché l’esecuzione delle pene e delle misure competono ai Cantoni, salvo diversa disposizione della legge.
 3 La Confederazione può concedere contributi ai Cantoni:
 
 a.
@@ -1990,6 +2025,36 @@ c.
 per istituzioni dove vengono eseguite misure educative nei confronti di
 fanciulli, adolescenti e giovani adulti.
 
+Art. 123a5
+1 Considerato il forte rischio di ricaduta, il criminale sessuomane o violento che
+
+nelle perizie necessarie alla formulazione della sentenza è stato definito estremamente pericoloso e classificato come refrattario alla terapia deve essere internato a vita.
+Liberazioni anticipate e permessi di libera uscita sono esclusi.
+2 È possibile redigere nuove perizie solo qualora nuove conoscenze scientifiche
+
+permettano di dimostrare che il criminale può essere curato e dunque non rappresen4
+
+5
+
+30
+
+Accettato nella votazione popolare del 12 mar. 2000 ed in vigore dal 1° apr. 2003
+(DF dell’8 ott. 1999, DCF del 17 mag. 2000, DF del 24 set. 2002 – RU 2002 3148 3147;
+FF 1997 I 1, 1999 7454, 2000 2656, 2001 3764).
+Accettato nella votazione popolare dell’8 feb. 2004 (DF del 20 giu. 2003, DCF del 21 apr.
+2004 – RU 2004 2341; FF 2000 2947, 2001 3063, 2003 3833, 2004 1935).
+
+Della Confederazione Svizzera
+
+101
+
+ta più alcun pericolo per la collettività. Se sulla base di queste nuove perizie è posta
+fine all’internamento, la responsabilità per una ricaduta è assunta dall’autorità che ha
+posto fine all’internamento.
+3 Tutte le perizie necessarie al giudizio del criminale sessuomane o violento devono
+
+essere redatte da almeno due periti esperti reciprocamente indipendenti e tenendo
+conto di tutti gli elementi importanti per il giudizio.
 Art. 124
 
 Aiuto alle vittime di reati
@@ -2003,31 +2068,22 @@ Metrologia
 
 La legislazione sulla metrologia compete alla Confederazione.
 
-4
-
-30
-
-Accettato nella votazione popolare del 12 mar. 2000 e in vigore dal 1° apr. 2003
-(DF dell’8 ott. 1999, DCF del 17 mag. 2000, DF del 24 set. 2002 – RU 2002 3148 3147;
-FF 1997 I 1, 1999 7454, 2000 2656, 2001 3764).
-
-Della Confederazione Svizzera
-
-101
-
 Capitolo 3: Ordinamento finanziario
-Art. 1265
+Art. 1266
 
 Gestione finanziaria
 
 1 La Confederazione equilibra a lungo termine le sue uscite ed entrate.
 2 L’importo massimo delle uscite totali da stanziare nel preventivo dipende dalle
+
 entrate totali stimate, tenuto conto della situazione economica.
-3 In caso di fabbisogno finanziario eccezionale l’importo massimo di cui al
+3 In
+
+caso di fabbisogno finanziario eccezionale l’importo massimo di cui al
 capoverso 2 può essere aumentato adeguatamente. L’Assemblea federale decide in
 merito all’aumento conformemente all’articolo 159 capoverso 3 lettera c.
-4 Se le uscite totali risultanti dal conto di Stato superano l’importo massimo di cui ai
 
+4 Se le uscite totali risultanti dal conto di Stato superano l’importo massimo di cui ai
 capoversi 2 o 3, le uscite che eccedono tale importo sono da compensare negli anni
 successivi.
 5 La legge disciplina i particolari.
@@ -2041,11 +2097,22 @@ Principi dell’imposizione fiscale
 calcolo, è, nelle linee essenziali, disciplinato dalla legge medesima.
 2 Per quanto compatibile con il tipo di imposta, in tale ambito vanno osservati in
 
-particolare i principi della generalità e dell’uniformità dell’imposizione, come pure
-il principio dell’imposizione secondo la capacità economica.
+particolare i principi della generalità e dell’uniformità dell’imposizione, come pure il
+principio dell’imposizione secondo la capacità economica.
 3 La doppia imposizione intercantonale è vietata. La Confederazione prende i prov-
 
 vedimenti necessari.
+6
+
+Accettato nella votazione popolare del 2 dic. 2001 (DF del 22 giu. 2001, DCF del
+4 feb. 2002 – RU 2002 241; FF 2000 4047, 2001 2093 2565, 2002 1101).
+
+31
+
+101
+
+Costituzione federale
+
 Art. 128
 
 Imposte dirette*
@@ -2071,24 +2138,11 @@ dello 0,825 per mille.
 
 l’onere causato dalle imposte dirette cantonali e comunali.
 3 Le conseguenze della progressione a freddo per l’imposta sul reddito delle persone
+
 fisiche sono compensate periodicamente.
-
-5
-*
-
-Accettato nella votazione popolare del 2 dic. 2001 (DF del 22 giu. 2001, DCF del
-4 feb. 2002 – RU 2002 241; FF 2000 4047, 2001 2093 2565, 2002 1101).
-Con disposizione transitoria.
-
-31
-
-101
-
-Costituzione federale
-
 4 I Cantoni provvedono all’imposizione e all’esazione . Tre decimi del gettito fiscale
-lordo spettano ai Cantoni; almeno un sesto di questa quota è devoluto alla perequazione finanziaria intercantonale.
 
+lordo spettano ai Cantoni; almeno un sesto di questa quota è devoluto alla perequazione finanziaria intercantonale.
 Art. 129
 
 Armonizzazione fiscale
@@ -2109,15 +2163,29 @@ Art. 130
 Imposta sul valore aggiunto*
 
 1 La Confederazione può riscuotere un’imposta sul valore aggiunto, con un’aliquota
+
 massima del 6,5 per cento, sulle forniture di beni e sulle prestazioni di servizi,
 compreso il consumo proprio, nonché sulle importazioni.
-2 Il 5 per cento del prodotto dell’imposta è destinato a provvedimenti di sgravio
+2 Il 5 per cento del prodotto dell’imposta è destinato a provvedimenti di sgravio delle
 
-delle classi di reddito inferiori.
+classi di reddito inferiori.
+
+*
+*
+
+32
+
+Con disposizione transitoria.
+Con disposizione transitoria.
+
+Della Confederazione Svizzera
+
+101
+
 3 Se, a causa dell’evolversi della piramide delle età, il finanziamento dell’assicu-
 
 razione vecchiaia, superstiti e invalidità non fosse più garantito, l’aliquota dell’imposta sul valore aggiunto può essere maggiorata di 1 punto percentuale al massimo
-mediante legge federale6.
+mediante legge federale7.
 Art. 131
 
 Imposte speciali di consumo*
@@ -2142,27 +2210,9 @@ le automobili e le loro parti costitutive;
 
 e.
 
-il petrolio, altri oli minerali, il gas naturale e i prodotti ottenuti dalla loro
-lavorazione nonché i carburanti.
+il petrolio, altri oli minerali, il gas naturale e i prodotti ottenuti dalla loro lavorazione nonché i carburanti.
 
 2 Può riscuotere una sovrimposta sui carburanti.
-
-*
-6
-
-32
-
-Con disposizione transitoria.
-Il legislatore ha fatto uso di questa competenza: si veda in merito l’art. 36 cpv. 1–3 della
-L del 2 set. 1999 sull’IVA nel testo del 23 dic. 1999 (RS 641.20). A partire dal
-1° gen. 2001, le aliquote dell’imposta sul valore aggiunto ammontano a: 7,6 % (aliquota
-normale), 2,4 % (aliquota ridotta) e 3,6 % (aliquota speciale per le prestazioni del settore
-alberghiero fino al 31 dic. 2003).
-
-Della Confederazione Svizzera
-
-101
-
 3 Il
 
 10 per cento del prodotto netto dell’imposizione delle bevande distillate è
@@ -2193,6 +2243,20 @@ Ciò che la legislazione federale sottomette all’imposta sul valore aggiunto, 
 imposte speciali di consumo, alla tassa di bollo e all’imposta preventiva, o che
 dichiara esente da queste imposte, non può essere gravato da imposte dello stesso
 genere da parte dei Cantoni e dei Comuni.
+
+7
+
+Il legislatore ha fatto uso di questa competenza: si veda in merito l’art. 36 cpv. 1–3 della L
+del 2 set. 1999 sull’IVA (RS 641.20). A partire dal 1° gen. 2001 e fino al 31 dic. 2006, le
+aliquote dell’imposta sul valore aggiunto ammontano a: 7,6 % (aliquota normale), 2,4 %
+(aliquota ridotta) e 3,6 % (aliquota speciale per le prestazioni del settore alberghiero).
+
+33
+
+101
+
+Costituzione federale
+
 Art. 135
 
 Perequazione finanziaria
@@ -2208,11 +2272,12 @@ Art. 136
 
 Diritti politici
 
-1 I diritti politici in materia federale spettano
+1I
 
-a tutte le persone di cittadinanza
+diritti politici in materia federale spettano a tutte le persone di cittadinanza
 svizzera che hanno compiuto il diciottesimo anno d’età, purché non siano interdette
 per infermità o debolezza mentali. Tutte hanno gli stessi diritti e doveri politici.
+
 2 Esse possono partecipare alle elezioni del Consiglio nazionale e alle votazioni
 
 federali, nonché lanciare e firmare iniziative popolari e referendum in materia
@@ -2223,54 +2288,22 @@ Partiti
 
 I partiti partecipano alla formazione dell’opinione e della volontà popolari.
 
-33
-
-101
-
-Costituzione federale
-
 Capitolo 2: Iniziativa e referendum
 Art. 138
 
 Iniziativa popolare per la revisione totale della Costituzione federale
 
-1 100 000 aventi diritto di voto possono proporre la revisione totale della Costitu-
+1 100 000 aventi diritto di voto possono proporre la revisione totale della Costituzio-
 
-zione entro diciotto mesi dalla pubblicazione ufficiale della relativa iniziativa.7
+ne entro diciotto mesi dalla pubblicazione ufficiale della relativa iniziativa.8
 2 Tale proposta va sottoposta al Popolo per approvazione.
 
-Art. 1398
-
-Iniziativa popolare elaborata per la revisione parziale
+Art. 139 (nuovo)9 Iniziativa popolare elaborata per la revisione parziale
 della Costituzione federale
-
 1 100 000 aventi diritto di voto possono chiedere la revisione parziale della Costitu-
 
 zione entro diciotto mesi dalla pubblicazione ufficiale della relativa iniziativa
 presentata in forma di progetto elaborato.
-2 Se l’iniziativa viola il principio dell’unità della forma o della materia o disposizioni cogenti del diritto internazionale, l’Assemblea federale la dichiara nulla in tutto o
-in parte.
-3 L’iniziativa è sottoposta al voto del Popolo e dei Cantoni. L’Assemblea federale ne
-raccomanda l’accettazione o il rifiuto. Può contrapporle un controprogetto.
-
-Art. 139a9
-
-Iniziativa popolare generica
-
-1 100 000 aventi diritto di voto possono chiedere l’adozione, la modifica o l’abro-
-
-gazione di disposizioni costituzionali o legislative entro diciotto mesi dalla pubblicazione ufficiale della relativa iniziativa presentata in forma di proposta generica.
-2 Se l’iniziativa viola il principio dell’unità della forma o della materia o disposizioni cogenti del diritto internazionale, l’Assemblea federale la dichiara nulla in tutto o
-in parte.
-3 Se condivide l’iniziativa, l’Assemblea federale elabora una corrispondente modifi-
-
-ca della Costituzione o legislazione federale.
-4 L’Assemblea federale può contrapporre un controprogetto alla modifica che essa
-
-ha elaborato nel senso dell’iniziativa. La modifica costituzionale e il relativo controprogetto sono sottoposti al voto del Popolo e dei Cantoni; la modifica legislativa e il
-relativo controprogetto sono sottoposti al voto del Popolo.
-
-7
 
 8
 
@@ -2283,36 +2316,48 @@ DCF 25 mar. 2003, DF 19 giu. 2003 – RU 2003 1949 1953; FF 2001 4315 4511, 2002
 5783, 2003 2713 3394 3401).
 Accettato in votazione popolare il 9 feb. 2003, in vigore dal 1° ag. 2003 (DF 4 ott. 2002,
 DCF 25 mar. 2003, DF 19 giu. 2003 – RU 2003 1949 1953; FF 2001 4315 4511, 2002
-5783, 2003 2713 3394 3401). Vedere anche i cpv. 1- 4 e 6 1.a frase, dell’art. 139, nel
-tenore del 18 apr. 1999 ancora in vigore, prima dell’indice analitico del presente
-documento.
-Accettato in votazione popolare il 9 feb. 2003 (DF 4 ott. 2002, DCF 25 mar. 2003 - RU
-2003 1949 1953; FF 2001 4315 4511, 2002 5783, 2003 2713). Questo articolo non è ancora in vigore.
+5783, 2003 2713 3394 3401).
 
 Della Confederazione Svizzera
 
 101
 
-5 Se respinge l’iniziativa, l’Assemblea federale la sottopone al voto del Popolo. Se
-l’iniziativa è accettata in votazione popolare, l’Assemblea federale elabora una
-corrispondente modifica della Costituzione o legislazione federale.
+2 Se l’iniziativa viola il principio dell’unità della forma o della materia o disposizioni
 
-Art. 139b10
+cogenti del diritto internazionale, l’Assemblea federale la dichiara nulla in tutto o in
+parte.
+3 L’iniziativa è sottoposta al voto del Popolo e dei Cantoni. L’Assemblea federale ne
+
+raccomanda l’accettazione o il rifiuto. Può contrapporle un controprogetto.
+Art. 139 (vecchio)10 Iniziativa popolare per la revisione parziale
+della Costituzione federale
+1 100 000 aventi diritto di voto possono chiedere la revisione parziale della Costitu-
+
+zione.
+2 L’iniziativa popolare per la revisione parziale può essere formulata come proposta
+
+generica o progetto elaborato.
+3 Se l’iniziativa viola il principio dell’unità della forma o della materia o disposizioni
+
+cogenti del diritto internazionale, l’Assemblea federale la dichiara nulla in tutto o in
+parte.
+4 Se condivide un’iniziativa presentata in forma di proposta generica, l’Assemblea
+
+federale elabora la revisione parziale nel senso dell’iniziativa e la sottopone al voto
+del Popolo e dei Cantoni. Se respinge l’iniziativa, la sottopone al Popolo; il Popolo
+decide se darle seguito. Se il Popolo approva l’iniziativa, l’Assemblea federale
+elabora il progetto proposto nell’iniziativa.
+5 ...
+6 Popolo e Cantoni votano nel contempo sull’iniziativa e sul controprogetto. I votanti
+
+possono approvare entrambi i testi. ...
+Art. 139a11
+Art. 139b12
 
 Procedura in caso di votazione su un’iniziativa e sul relativo
 controprogetto
 
-1 Gli aventi diritto di voto si pronunciano nel contempo:
-
-a.
-
-sull’iniziativa popolare o sulla modifica elaborata in base a un’iniziativa
-popolare; e
-
-b.
-
-sul controprogetto dell’Assemblea federale.
-
+1 ...
 2 Possono approvare entrambi i testi. Nella domanda risolutiva possono indicare a
 
 quale dei due va la loro preferenza nel caso risultino entrambi accettati.
@@ -2321,6 +2366,26 @@ quale dei due va la loro preferenza nel caso risultino entrambi accettati.
 le modifiche costituzionali, se entrambi i testi risultano accettati e, nella
 domanda risolutiva, un testo ha ottenuto la maggioranza del Popolo e l’altro la
 maggioranza dei Cantoni, entra in vigore il testo che nella domanda risolutiva ha
+
+10
+11
+
+12
+
+Queste disposizioni restano per il momento applicabili e l’iniziativa presentata in forma di
+proposta generica è ancora possibile (vedi cifra II del DF 19 giu. 2003 – RU 2003 1853).
+Accettato in votazione popolare il 9 feb. 2003 (DF 4 ott. 2002, DCF 25 mar. 2003 - RU
+2003 1949 1953; FF 2001 4315 4511, 2002 5783, 2003 2713). Questo articolo non è ancora in vigore.
+Accettato in votazione popolare il 9 feb. 2003, in vigore per i cpv. 2 e 3 dal 1° ago 2003
+(DF 4 ott. 2002, DCF 25 mar. 2003, DF 19 giu. 2003 – RU 2003 1949 1953; FF 2001
+4315 4511, 2002 5783, 2003 2713 3394 3401). Il cpv. 1 entra in vigore a data da stabilire.
+
+35
+
+101
+
+Costituzione federale
+
 ottenuto complessivamente la percentuale più elevata di voti del Popolo e dei
 Cantoni.
 Art. 140
@@ -2344,8 +2409,6 @@ di validità superiore a un anno; tali leggi devono essere sottoposte a votazion
 
 2 Sottostanno al voto del Popolo:
 
-10
-
 a.
 
 le iniziative popolari per la revisione totale della Costituzione;
@@ -2360,31 +2423,20 @@ c.
 il principio di una revisione totale della Costituzione in caso di disaccordo
 fra le due Camere.
 
-Accettato in votazione popolare il 9 feb. 2003, in vigore per i cpv. 2 e 3 dal 1° ago 2003
-(DF 4 ott. 2002, DCF 25 mar. 2003, DF 19 giu. 2003 – RU 2003 1949 1953; FF 2001
-4315 4511, 2002 5783, 2003 2713 3394 3401). Il cpv. 1 entra in vigore a data da stabilirsi.
-
-35
-
-101
-
-Costituzione federale
-
 Art. 141
 
 Referendum facoltativo
 
 1 Se 50 000 aventi diritto di voto o otto Cantoni ne fanno richiesta entro cento giorni
 
-dalla pubblicazione ufficiale dell’atto, sono sottoposti al voto del Popolo:11
+dalla pubblicazione ufficiale dell’atto, sono sottoposti al voto del Popolo:13
 a.
 
 le leggi federali;
 
 b.
 
-le leggi federali dichiarate urgenti e con durata di validità superiore a un
-anno;
+le leggi federali dichiarate urgenti e con durata di validità superiore a un anno;
 
 c.
 
@@ -2395,12 +2447,34 @@ d.
 i trattati internazionali:
 1. di durata indeterminata e indenunciabili,
 2. prevedenti l’adesione a un’organizzazione internazionale,
-3.12 comprendenti disposizioni importanti che contengono norme di diritto
-o per l’attuazione dei quali è necessaria l’emanazione di leggi federali.
+3.14 comprendenti disposizioni importanti che contengono norme di diritto o
+per l’attuazione dei quali è necessaria l’emanazione di leggi federali.
 
-2 ...13
+2 ...15
 
-Art. 141a14
+13
+
+14
+
+15
+
+36
+
+Accettato in votazione popolare il 9 feb. 2003, in vigore dal 1° ago 2003 (DF 4 ott. 2002,
+DCF 25 mar. 2003, DF 19 giu. 2003 – RU 2003 1949 1953; FF 2001 4315 4511, 2002
+5783, 2003 2713 3394 3401).
+Accettato in votazione popolare il 9 feb. 2003, in vigore dal 1° ago 2003 (DF 4 ott. 2002,
+DCF 25 mar. 2003, DF 19 giu. 2003 – RU 2003 1949 1953; FF 2001 4315 4511, 2002
+5783, 2003 2713 3394 3401).
+Abrogato in votazione popolare del 9 feb. 2003, con effeto dal 1° ago 2003 (DF 4 ott.
+2002, DCF 25 mar. 2003, DF 19 giu. 2003 – RU 2003 1949 1953; FF 2001 4315 4511,
+2002 5783, 2003 2713).
+
+Della Confederazione Svizzera
+
+Art. 141a16
+
+101
 
 Attuazione dei trattati internazionali
 
@@ -2425,31 +2499,6 @@ maggioranza dei votanti e dalla maggioranza dei Cantoni.
 4 I Cantoni di Obvaldo, Nidvaldo, Basilea Città, Basilea Campagna, Appenzello
 
 Esterno e Appenzello Interno dispongono di un mezzo voto ciascuno.
-
-11
-
-12
-
-13
-14
-
-36
-
-Accettato in votazione popolare il 9 feb. 2003, in vigore dal 1° ago 2003 (DF 4 ott. 2002,
-DCF 25 mar. 2003, DF 19 giu. 2003 – RU 2003 1949 1953; FF 2001 4315 4511, 2002
-5783, 2003 2713 3394 3401).
-Accettato in votazione popolare il 9 feb. 2003, in vigore dal 1° ago 2003 (DF 4 ott. 2002,
-DCF 25 mar. 2003, DF 19 giu. 2003 – RU 2003 1949 1953; FF 2001 4315 4511, 2002
-5783, 2003 2713 3394 3401).
-Abrogato in votazione popolare del 9 feb. 2003 (DF 4 ott. 2002, DCF 25 mar. 2003, DF
-19 giu. 2003 – RU 2003 1949; FF 2001 4315 4511, 2002 5783, 2003 2713).
-Accettato in votazione popolare il 9 feb. 2003, in vigore dal 1° ago 2003 (DF 4 ott. 2002,
-DCF 25 mar. 2003, DF 19 giu. 2003 – RU 2003 1949 1953; FF 2001 4315 4511, 2002
-5783, 2003 2713).
-
-Della Confederazione Svizzera
-
-101
 
 Titolo quinto: Autorità federali
 Capitolo 1: Disposizioni generali
@@ -2479,7 +2528,18 @@ Durata del mandato
 I membri del Consiglio nazionale e del Consiglio federale nonché il cancelliere della
 Confederazione sono eletti per un quadriennio. I giudici del Tribunale federale sono
 eletti per sei anni.
+16
+
+Accettato in votazione popolare il 9 feb. 2003, in vigore dal 1° ago 2003 (DF 4 ott. 2002,
+DCF 25 mar. 2003, DF 19 giu. 2003 – RU 2003 1949 1953; FF 2001 4315 4511, 2002
+5783, 2003 2713).
+
+37
+
+101
 Art. 146
+
+Costituzione federale
 
 Responsabilità dello Stato
 
@@ -2503,15 +2563,9 @@ Statuto
 
 diritti del Popolo e dei Cantoni.
 2 L’Assemblea federale consta di due Camere, il Consiglio nazionale e il Consiglio
+
 degli Stati; le due Camere sono dotate delle stesse competenze.
-
-37
-
-101
-
 Art. 149
-
-Costituzione federale
 
 Composizione ed elezione del Consiglio nazionale
 
@@ -2543,7 +2597,14 @@ convocazione.
 2 Un quarto dei membri di una Camera o il Consiglio federale possono chiedere che
 
 le Camere siano convocate in sessione straordinaria.
+
+38
+
+Della Confederazione Svizzera
+
 Art. 152
+
+101
 
 Presidenza
 
@@ -2568,14 +2629,7 @@ Art. 154
 Gruppi parlamentari
 
 I membri dell’Assemblea federale possono costituirsi in gruppi.
-
-38
-
-Della Confederazione Svizzera
-
 Art. 155
-
-101
 
 Servizi del Parlamento
 
@@ -2592,22 +2646,35 @@ Deliberazione separata
 3 La legge prevede deroghe al fine di garantire che, in caso di disaccordo fra le due
 
 Camere, sia presa una decisione concernente:
+
+17
+
 a.
 
 la validità o la nullità parziale di un’iniziativa popolare;
 
 b.
 
-la concretizzazione di un’iniziativa popolare generica accettata dal Popolo;
+...
 
 c.
 
-la concretizzazione di un decreto federale che dispone la revisione totale
-della Costituzione ed è stato accettato dal Popolo;
+...
 
 d.
 
-il preventivo o un’aggiunta al medesimo.15
+il preventivo o un’aggiunta al medesimo.17
+
+Accettato in votazione popolare il 9 feb. 2003, in vigore dal 1° ago 2003, in vigore per le
+lett. a e d dal 1° ago. 2003 (DF 4 ott. 2002, DCF 25 mar. 2003, DF 19 giu. 2003 – RU
+2003 1949 1953; FF 2001 4315 4511, 2002 5783, 2003 2713 3394 3401). Le lettere b e c
+entrano in vigore a data da stabilire.
+
+39
+
+101
+
+Costituzione federale
 
 Art. 157
 
@@ -2643,21 +2710,8 @@ Quorum e maggioranza richiesta
 
 1 Le Camere deliberano validamente se è presente la maggioranza dei loro membri.
 2 Nelle due Camere e nell’Assemblea federale plenaria decide la maggioranza dei
+
 votanti.
-
-15
-
-Accettato in votazione popolare il 9 feb. 2003, in vigore dal 1° ago 2003, in vigore per le
-lett. a e d dal 1° ago. 2003 (DF 4 ott. 2002, DCF 25 mar. 2003, DF 19 giu. 2003 – RU
-2003 1949 1953; FF 2001 4315 4511, 2002 5783, 2003 2713 3394 3401). Le lettere b e c
-entrano in vigore a data da stabilirsi.
-
-39
-
-101
-
-Costituzione federale
-
 3 Richiedono tuttavia il consenso della maggioranza dei membri di ciascuna Camera:
 
 a.
@@ -2671,11 +2725,11 @@ obbligatorietà generale nonché i crediti d’impegno e le dotazioni finanziari
 implicanti nuove spese uniche di oltre 20 milioni di franchi o nuove spese
 ricorrenti di oltre 2 milioni di franchi;
 
-c.16 l’aumento delle uscite totali in caso di fabbisogno finanziario eccezionale ai
+c.18 l’aumento delle uscite totali in caso di fabbisogno finanziario eccezionale ai
 sensi dell’articolo 126 capoverso 3.
 4 L’Assemblea federale può adeguare al rincaro mediante ordinanza gli importi di
-cui al capoverso 3 lettera b.17
 
+cui al capoverso 3 lettera b.19
 Art. 160
 
 Diritto di iniziativa e di proposta
@@ -2686,7 +2740,22 @@ tare e ciascun Cantone ha il diritto di sottoporre iniziative all’Assemblea fe
 2 I membri del Parlamento e il Consiglio federale hanno diritto di proposta in merito
 
 a un oggetto in deliberazione.
+
+18
+19
+
+40
+
+Accettato nella votazione popolare del 2 dic. 2001 (DF del 22 giu. 2001, DCF del
+4 feb. 2002 – RU 2002 241; FF 2000 4047, 2001 2093 2565, 2002 1101).
+Accettato nella votazione popolare del 2 dic. 2001 (DF del 22 giu. 2001, DCF del
+4 feb. 2002 – RU 2002 241; FF 2000 4047, 2001 2093 2565, 2002 1101).
+
+Della Confederazione Svizzera
+
 Art. 161
+
+101
 
 Divieto di ricevere istruzioni
 
@@ -2708,30 +2777,13 @@ Art. 163
 
 Forma degli atti emanati dall’Assemblea federale
 
-1 L’Assemblea federale emana norme di
-
-diritto sotto forma di legge federale o
+1 L’Assemblea federale emana norme di diritto sotto forma di legge federale o
 
 ordinanza.
 2 Gli altri atti sono emanati sotto forma di decreto federale; il decreto federale non
 
 sottostante a referendum è definito decreto federale semplice.
-
-16
-17
-
-40
-
-Accettato nella votazione popolare del 2 dic. 2001 (DF del 22 giu. 2001, DCF del
-4 feb. 2002 – RU 2002 241; FF 2000 4047, 2001 2093 2565, 2002 1101).
-Accettato nella votazione popolare del 2 dic. 2001 (DF del 22 giu. 2001, DCF del
-4 feb. 2002 – RU 2002 241; FF 2000 4047, 2001 2093 2565, 2002 1101).
-
-Della Confederazione Svizzera
-
 Art. 164
-
-101
 
 Legislazione
 
@@ -2778,33 +2830,6 @@ Legislazione d’urgenza
 
 dichiarate urgenti ed essere messe immediatamente in vigore dalla maggioranza dei
 membri di ciascuna Camera. La loro validità deve essere limitata nel tempo.
-2 Le leggi dichiarate urgenti per cui è chiesta la votazione popolare decadono un
-
-anno dopo la loro adozione da parte dell’Assemblea federale se nel frattempo non
-sono state accettate dal Popolo.
-3 Le leggi dichiarate urgenti e prive di base costituzionale decadono un anno dopo la
-
-loro adozione da parte dell’Assemblea federale se nel frattempo non sono state
-accettate dal Popolo e dai Cantoni. La loro validità dev’essere limitata nel tempo.
-4 Le leggi dichiarate urgenti non accettate in votazione non possono essere rinnovate.
-
-Art. 166
-
-Relazioni con l’estero e trattati internazionali
-
-1 L’Assemblea federale partecipa all’elaborazione della politica estera e vigila sulla
-
-cura delle relazioni con l’estero.
-2 Approva
-
-i trattati internazionali; sono esclusi quelli la cui conclusione è di
-competenza del Consiglio federale in virtù della legge o di un trattato internazionale.
-Art. 167
-
-Finanze
-
-L’Assemblea federale decide le spese della Confederazione, ne adotta il preventivo e
-ne approva il consuntivo.
 
 41
 
@@ -2812,6 +2837,32 @@ ne approva il consuntivo.
 
 Costituzione federale
 
+2 Le leggi dichiarate urgenti per cui è chiesta la votazione popolare decadono un
+anno dopo la loro adozione da parte dell’Assemblea federale se nel frattempo non
+sono state accettate dal Popolo.
+3 Le leggi dichiarate urgenti e prive di base costituzionale decadono un anno dopo la
+
+loro adozione da parte dell’Assemblea federale se nel frattempo non sono state
+accettate dal Popolo e dai Cantoni. La loro validità dev’essere limitata nel tempo.
+4 Le leggi dichiarate urgenti non accettate in votazione non possono essere rinno-
+
+vate.
+Art. 166
+
+Relazioni con l’estero e trattati internazionali
+
+1 L’Assemblea federale partecipa all’elaborazione della politica estera e vigila sulla
+
+cura delle relazioni con l’estero.
+2 Approva i trattati internazionali; sono esclusi quelli la cui conclusione è di
+competenza del Consiglio federale in virtù della legge o di un trattato internazionale.
+
+Art. 167
+
+Finanze
+
+L’Assemblea federale decide le spese della Confederazione, ne adotta il preventivo e
+ne approva il consuntivo.
 Art. 168
 
 Elezioni
@@ -2831,8 +2882,8 @@ Alta vigilanza
 ministrazione federale, sui tribunali federali e sugli altri enti incaricati di compiti
 federali.
 2 L’obbligo di mantenere il segreto non è opponibile alle delegazioni speciali di
-commissioni di vigilanza previste dalla legge.
 
+commissioni di vigilanza previste dalla legge.
 Art. 170
 
 Verifica dell’efficacia
@@ -2844,7 +2895,14 @@ Art. 171
 Mandati al Consiglio federale
 
 L’Assemblea federale può conferire mandati al Consiglio federale. La legge disciplina i dettagli e in particolare disciplina gli strumenti con i quali l’Assemblea federale può esercitare il suo influsso negli ambiti di competenza del Consiglio federale.
+
+42
+
+Della Confederazione Svizzera
+
 Art. 172
+
+101
 
 Relazioni tra Confederazione e Cantoni
 
@@ -2862,8 +2920,6 @@ Altri compiti e attribuzioni
 1 L’Assemblea federale ha inoltre i compiti e le attribuzioni seguenti:
 
 a.
-
-42
 
 prende provvedimenti a tutela della sicurezza esterna, dell’indipendenza e
 della neutralità della Svizzera;
@@ -2888,10 +2944,6 @@ prende misure per attuare il diritto federale;
 f.
 
 decide sulla validità delle iniziative popolari formalmente riuscite;
-
-Della Confederazione Svizzera
-
-101
 
 g.
 
@@ -2929,12 +2981,18 @@ Composizione e elezione
 2 I membri del Consiglio federale sono eletti dall’Assemblea federale dopo ogni
 
 rinnovo integrale del Consiglio nazionale.
+43
+
+101
+
+Costituzione federale
+
 3 Sono eletti per quattro anni fra tutti i cittadini svizzeri eleggibili al Consiglio
 
-nazionale.18
+nazionale.20
 4 Le diverse regioni e le componenti linguistiche del Paese devono essere equamente
 
-rappresentate.19
+rappresentate.21
 Art. 176
 
 Presidenza
@@ -2946,32 +3004,12 @@ eletti per un anno dall’Assemblea federale fra i membri del Consiglio federale
 3 La rielezione degli uscenti è esclusa. È parimenti esclusa l’elezione del presidente
 
 uscente alla carica di vicepresidente.
-
-18
-
-19
-
-Accettato nella votazione popolare del 7 feb. 1999 (DF del 9 ott. 1998, DCF del
-2 mar. 1999 – RU 1999 1239; FF 1993 IV 501, 1994 III 1236, 1998 3787,
-1999 2144 7589).
-Accettato nella votazione popolare del 7 feb. 1999 (DF del 9 ott. 1998, DCF del
-2 mar. 1999 – RU 1999 1239; FF 1993 IV 501, 1994 III 1236, 1998 3787,
-1999 2144 7589).
-
-43
-
-101
-
 Art. 177
-
-Costituzione federale
 
 Principio collegiale e dipartimentale
 
 1 Il Consiglio federale decide in quanto autorità collegiale.
-2 Per la loro preparazione ed esecuzione, gli affari del Consiglio federale sono ripar-
-
-titi fra i singoli membri secondo i dipartimenti.
+2 Per la loro preparazione ed esecuzione, gli affari del Consiglio federale sono ripartiti fra i singoli membri secondo i dipartimenti.
 3 Ai dipartimenti o alle unità amministrative loro subordinate è affidato il disbrigo
 
 autonomo di determinate pratiche; deve però rimanere garantita la protezione giuridica.
@@ -2983,16 +3021,35 @@ Amministrazione federale
 
 zione appropriata e al corretto adempimento dei compiti.
 2 L’amministrazione federale è strutturata in dipartimenti; ciascun dipartimento è
-diretto da un membro del Consiglio federale.
-3 Compiti amministrativi possono essere affidati per legge a organizzazioni e
-persone di diritto pubblico o privato che non fanno parte dell’amministrazione federale.
 
+diretto da un membro del Consiglio federale.
+3 Compiti
+
+amministrativi possono essere affidati per legge a organizzazioni e
+persone di diritto pubblico o privato che non fanno parte dell’amministrazione federale.
 Art. 179
 
 Cancelleria federale
 
 La Cancelleria federale è lo stato maggiore del Consiglio federale. È diretta dal
 cancelliere della Confederazione.
+
+20
+
+21
+
+44
+
+Accettato nella votazione popolare del 7 feb. 1999 (DF del 9 ott. 1998, DCF del
+2 mar. 1999 – RU 1999 1239; FF 1993 IV 501, 1994 III 1236, 1998 3787,
+1999 2144 7589).
+Accettato nella votazione popolare del 7 feb. 1999 (DF del 9 ott. 1998, DCF del
+2 mar. 1999 – RU 1999 1239; FF 1993 IV 501, 1994 III 1236, 1998 3787,
+1999 2144 7589).
+
+Della Confederazione Svizzera
+
+101
 
 Sezione 2: Competenze
 Art. 180
@@ -3020,14 +3077,7 @@ ne sia autorizzato dalla Costituzione o dalla legge.
 2 Provvede all’esecuzione della legislazione, dei decreti dell’Assemblea federale e
 
 delle sentenze delle autorità giudiziarie federali.
-
-44
-
-Della Confederazione Svizzera
-
 Art. 183
-
-101
 
 Finanze
 
@@ -3047,9 +3097,10 @@ dell’Assemblea federale; rappresenta la Svizzera nei confronti dell’estero.
 
 e ratifica i trattati internazionali. Li sottopone per approvazione
 all’Assemblea federale.
-3 Se la tutela degli interessi del Paese lo richiede, può emanare ordinanze e deci-
 
-sioni. La validità delle ordinanze dev’essere limitata nel tempo.
+3 Se la tutela degli interessi del Paese lo richiede, può emanare ordinanze e decisioni.
+
+La validità delle ordinanze dev’essere limitata nel tempo.
 Art. 185
 
 Sicurezza esterna e interna
@@ -3058,11 +3109,20 @@ Sicurezza esterna e interna
 
 Consiglio federale prende provvedimenti a tutela della sicurezza esterna,
 dell’indipendenza e della neutralità della Svizzera.
+
 2 Prende provvedimenti a tutela della sicurezza interna.
 3 Fondandosi direttamente sul presente articolo, può emanare ordinanze e decisioni
+
 per far fronte a gravi turbamenti, esistenti o imminenti, dell’ordine pubblico o della
 sicurezza interna o esterna. La validità di tali ordinanze dev’essere limitata nel
 tempo.
+
+45
+
+101
+
+Costituzione federale
+
 4 In
 
 casi urgenti, può mobilitare truppe. Se mobilita in servizio attivo più di
@@ -3075,8 +3135,10 @@ Relazioni tra Confederazione e Cantoni
 
 con questi ultimi.
 2 Approva gli atti normativi dei Cantoni laddove l’esecuzione del diritto federale lo
+
 richieda.
 3 Può sollevare reclamo contro i trattati intercantonali o contro quelli dai Cantoni
+
 con l’estero.
 4 Provvede all’osservanza del diritto federale nonché delle costituzioni cantonali e
 
@@ -3091,12 +3153,6 @@ a.
 
 sorveglia l’amministrazione federale e gli altri enti incaricati di compiti
 federali;
-
-45
-
-101
-
-Costituzione federale
 
 b.
 
@@ -3122,13 +3178,15 @@ Statuto
 2 La legge regola l’organizzazione e la procedura.
 3 Il Tribunale federale regola la propria amministrazione.
 4 Nell’elezione dei giudici federali l’Assemblea federale prende in considerazione il
-criterio della rappresentanza delle lingue ufficiali.
 
+criterio della rappresentanza delle lingue ufficiali.
 Art. 189
 
 Giurisdizione costituzionale
 
 1 Il Tribunale federale giudica:
+
+46
 
 a.
 
@@ -3138,6 +3196,10 @@ b.
 
 i ricorsi per violazione dell’autonomia comunale e di altre garanzie cantonali
 in favore di enti di diritto pubblico;
+
+Della Confederazione Svizzera
+
+101
 
 c.
 
@@ -3157,23 +3219,16 @@ Giurisdizione civile, penale e amministrativa
 1 La legge regola la competenza del Tribunale federale in materia civile, penale e
 
 amministrativa nonché in altri campi del diritto.
-2 Con il consenso dell’Assemblea federale, i Cantoni possono deferire al giudizio
+2 Con il consenso dell’Assemblea federale, i Cantoni possono deferire al giudizio del
 
-del Tribunale federale controversie nell’ambito del diritto amministrativo cantonale.
+Tribunale federale controversie nell’ambito del diritto amministrativo cantonale.
 Art. 191
 
 Diritto determinante
 
 Le leggi federali e il diritto internazionale sono determinanti per il Tribunale
 federale e per le altre autorità incaricate dell’applicazione del diritto.
-
-46
-
-Della Confederazione Svizzera
-
-Art. 191a20
-
-101
+Art. 191a22
 
 Altre autorità giudiziarie della Confederazione
 
@@ -3181,6 +3236,7 @@ Altre autorità giudiziarie della Confederazione
 
 cause penali che la legge attribuisce alla giurisdizione federale. La legge può conferirle altre competenze.
 2 La Confederazione istituisce autorità giudiziarie per giudicare le controversie di
+
 diritto pubblico inerenti alla sfera di competenze dell’amministrazione federale.
 3 La legge può prevedere altre autorità giudiziarie della Confederazione.
 
@@ -3195,38 +3251,12 @@ Principio
 
 presente Costituzione può essere riveduta in ogni tempo, interamente o
 parzialmente.
+
 2 Salvo diversa disposizione della presente Costituzione e della legislazione emanata
 
 in virtù di essa, la revisione avviene in via legislativa.
-Art. 193
 
-Revisione totale
-
-1 La revisione totale della Costituzione può essere proposta dal Popolo o da una
-
-delle due Camere oppure decisa dall’Assemblea federale.
-2 Se la revisione totale è proposta mediante iniziativa popolare o se non vi è unani-
-
-mità di vedute tra le due Camere, il Popolo decide se si debba procedere alla
-revisione totale.
-3 Se il Popolo si pronuncia per la revisione totale, si procede alla rielezione delle
-
-due Camere.
-4 Le disposizioni cogenti del diritto internazionale non possono essere violate.
-
-Art. 194
-
-Revisione parziale
-
-1 La revisione parziale della Costituzione può essere chiesta dal Popolo o decisa
-
-dall’Assemblea federale.
-2 Ogni revisione parziale deve rispettare il principio dell’unità della materia e non
-può violare le disposizioni cogenti del diritto internazionale.
-3 L’iniziativa popolare per la revisione parziale deve rispettare inoltre il principio
-dell’unità della forma.
-
-20
+22
 
 Accettato nella votazione popolare del 12 mar. 2000 e in vigore per il cpv. 1 dal
 1° apr. 2003 (DF dell’8 ott. 1999, DCF del 17 mag. 2000, DF del 24 set. 2002 –
@@ -3239,6 +3269,35 @@ vigore delle altre disposizioni sarà stabilita ulteriormente.
 
 Costituzione federale
 
+Art. 193
+
+Revisione totale
+
+1 La revisione totale della Costituzione può essere proposta dal Popolo o da una
+
+delle due Camere oppure decisa dall’Assemblea federale.
+2 Se la revisione totale è proposta mediante iniziativa popolare o se non vi è unani-
+
+mità di vedute tra le due Camere, il Popolo decide se si debba procedere alla
+revisione totale.
+3 Se il Popolo si pronuncia per la revisione totale, si procede alla rielezione delle due
+
+Camere.
+4 Le disposizioni cogenti del diritto internazionale non possono essere violate.
+
+Art. 194
+
+Revisione parziale
+
+1 La revisione parziale della Costituzione può essere chiesta dal Popolo o decisa
+
+dall’Assemblea federale.
+2 Ogni revisione parziale deve rispettare il principio dell’unità della materia e non
+
+può violare le disposizioni cogenti del diritto internazionale.
+3 L’iniziativa popolare per la revisione parziale deve rispettare inoltre il principio
+
+dell’unità della forma.
 Art. 195
 
 Entrata in vigore
@@ -3250,23 +3309,30 @@ Capitolo 2: Disposizioni transitorie
 Art. 196
 
 Disposizioni transitorie secondo il decreto federale
-del 18 dicembre 1998 su una nuova Costituzione federale21
+del 18 dicembre 1998 su una nuova Costituzione federale23
 
 1. Disposizione transitoria dell’art. 84 (Transito alpino)
 Il trasferimento del trasporto merci di transito dalla strada alla ferrovia deve essere
 ultimato entro dieci anni dall’accettazione dell’iniziativa popolare per la protezione
 della regione alpina dal traffico di transito.
 2. Disposizione transitoria dell’art. 85 (Tassa sul traffico pesante)
-1 Per
+1 Per l’utilizzazione delle strade aperte al traffico generale, la Confederazione ri-
 
-l’utilizzazione delle strade aperte al traffico generale, la Confederazione
-riscuote una tassa annua sui veicoli a motore e rimorchi svizzeri ed esteri con un
-peso complessivo di oltre 3,5 tonnellate ciascuno.
+scuote una tassa annua sui veicoli a motore e rimorchi svizzeri ed esteri con un peso
+complessivo di oltre 3,5 tonnellate ciascuno.
+
+23
+
+48
+
+Accettato nella votazione popolare del 3 mar. 2002 (DF del 5 ott. 2001, DCF del
+26 apr. 2002 – RU 2002 885; FF 2000 2204, 2001 1035 5157, 2002 3320).
+
+101
+
+Della Confederazione Svizzera
+
 2 La tassa ammonta a:
-
-a.
-
-Fr.
 
 per gli autocarri e i veicoli articolati:
 – di oltre 3,5 fino a 12 tonnellate
@@ -3274,10 +3340,7 @@ per gli autocarri e i veicoli articolati:
 – di oltre 18 fino a 26 tonnellate
 – di oltre 26 tonnellate
 
-650
-2000
-3000
-4000
+Fr.
 
 b.
 
@@ -3297,41 +3360,36 @@ per gli autobus:
 
 650
 
+a.
+
+650
+2000
+3000
+4000
+
 3 L’ammontare della tassa può essere adattato mediante legge federale, sempreché i
 
 costi del traffico stradale lo giustifichino.
 4 Inoltre, il Consiglio federale può, mediante ordinanza, adeguare la categoria tarif-
 
 fale dalle 12 tonnellate in poi secondo il capoverso 2 a eventuali modifiche delle
-categorie di peso nella legge federale del 19 dicembre 195822 sulla circolazione
+categorie di peso nella legge federale del 19 dicembre 195824 sulla circolazione
 stradale.
 5 Per i veicoli che non circolano in Svizzera tutto l’anno, il Consiglio federale
+
 gradua corrispondentemente l’ammontare della tassa; considera il dispendio causato
 dalla riscossione.
-
-21
-22
-
-48
-
-Accettato nella votazione popolare del 3 mar. 2002 (DF del 5 ott. 2001, DCF del
-26 apr. 2002 – RU 2002 885; FF 2000 2204, 2001 1035 5157, 2002 3320).
-RS 741.01
-
-Della Confederazione Svizzera
-
-101
-
 6 Il Consiglio federale disciplina l’esecuzione. Per speciali categorie di veicoli può
 
 stabilire le aliquote nel senso del capoverso 2, esentare dalla tassa determinati
 veicoli e emanare normative speciali segnatamente per i trasporti nella zona di
-confine. I veicoli immatricolati all’estero non vanno però privilegiati rispetto a
-quelli svizzeri. Il Consiglio federale può prevedere multe in caso di contravvenzione. I Cantoni riscuotono la tassa per i veicoli immatricolati in Svizzera.
+confine. I veicoli immatricolati all’estero non vanno però privilegiati rispetto a quelli
+svizzeri. Il Consiglio federale può prevedere multe in caso di contravvenzione. I
+Cantoni riscuotono la tassa per i veicoli immatricolati in Svizzera.
 7 In via legislativa si potrà rinunciare interamente o parzialmente alla tassa.
 8 Il presente articolo ha effetto sino all’entrata in vigore della legge del 19 dicembre
-1997 concernente una tassa sul traffico pesante commisurata alle prestazioni.
 
+1997 concernente una tassa sul traffico pesante commisurata alle prestazioni.
 3. Disposizione transitoria dell’art. 87 (Ferrovie e altri mezzi di trasporto)
 1 I grandi progetti ferroviari comprendono la nuova ferrovia transalpina (NFTA),
 
@@ -3342,10 +3400,19 @@ passivi, della protezione contro l’inquinamento fonico lungo le tratte ferrovi
 
 a.
 
+24
+
 fino all’entrata in vigore della tassa sul traffico pesante commisurata alle
 prestazioni o al consumo di cui all’articolo 85, utilizzare l’intero prodotto
 della tassa forfetaria sul traffico pesante di cui all’articolo 196 numero 2 e, a
 tal fine, al massimo raddoppiare le aliquote;
+RS 741.01
+
+49
+
+101
+
+Costituzione federale
 
 b.
 
@@ -3385,19 +3452,12 @@ emana il regolamento del fondo per mezzo di un’ordinanza.
 
 leggi federali. Occorre provare la necessità e la realizzabilità di ogni grande progetto
 nel suo insieme. Per il progetto NFTA ogni diversa fase di costruzione è integrata
-
-49
-
-101
-
-Costituzione federale
-
 nella legge federale. L’Assemblea federale stanzia i necessari mezzi finanziari
 mediante crediti d’impegno. Il Consiglio federale approva le tappe dei lavori e stabilisce le scadenze.
 5 La presente disposizione è valida fino alla conclusione dei lavori di costruzione e
-
 del finanziamento (rimborso degli anticipi) dei grandi progetti ferroviari di cui al
 capoverso 1.
+
 4. Disposizione transitoria dell’art. 90 (Energia nucleare)
 Sino al 23 settembre 2000 non saranno rilasciate autorizzazioni di massima, di
 costruzione, di avviamento o d’esercizio per nuovi impianti di produzione di energia
@@ -3412,6 +3472,12 @@ panificabili.
 2 La presente disposizione transitoria rimane in vigore sino al 31 dicembre 2003 al
 
 più tardi.
+50
+
+Della Confederazione Svizzera
+
+101
+
 7. Disposizione transitoria dell’art. 103 (Politica strutturale)
 Per non oltre dieci anni dall’entrata in vigore della presente Costituzione, i Cantoni
 possono mantenere i loro disciplinamenti che, per assicurare l’esistenza di parti
@@ -3422,8 +3488,6 @@ subordinano alla prova del bisogno l’apertura di nuovi esercizi pubblici.
 
 giochi d’azzardo e sulle case da gioco.
 2 Fino a tale momento si applicano le disposizioni qui appresso:
-
-50
 
 a.
 
@@ -3445,71 +3509,68 @@ d.
 e.
 
 ogni permesso cantonale dev’essere approvato dal Consiglio federale;
-un quarto delle entrate lorde dell’esercizio dei giochi è versato alla Confederazione, che devolverà questa quota alle vittime dei danni cagionati dai
 
-101
-
-Della Confederazione Svizzera
-
-cataclismi e ad opere di previdenza sociale, senza computarla nelle sue
-proprie prestazioni;
 f.
 
 la Confederazione può altresì stabilire convenienti misure sulle lotterie.
+
+un quarto delle entrate lorde dell’esercizio dei giochi è versato alla Confederazione, che devolverà questa quota alle vittime dei danni cagionati dai
+cataclismi e ad opere di previdenza sociale, senza computarla nelle sue
+proprie prestazioni;
 
 9. Disposizione transitoria dell’art. 110 cpv. 3 (Festa nazionale)
 1 Sino all’entrata in vigore della nuova legislazione federale, il Consiglio federale
 
 disciplina i particolari.
-2 Il giorno della festa nazionale non è computato nel
+2 Il giorno della festa nazionale non è computato nel numero dei giorni festivi
 
-numero dei giorni festivi
-
-secondo l’articolo 18 capoverso 2 della legge sul lavoro23.
+secondo l’articolo 18 capoverso 2 della legge del 13 marzo 194425 sul lavoro.
 10. Disposizione transitoria dell’art. 112 (Assicurazione per la vecchiaia,
 i superstiti e l’invalidità)
 Fintanto che l’assicurazione per la vecchiaia, i superstiti e l’invalidità non copre il
 fabbisogno esistenziale, la Confederazione versa ai Cantoni contributi per il finanziamento di prestazioni complementari.
 11. Disposizione transitoria dell’art. 113 (Previdenza professionale)
 Gli assicurati che appartengono alla generazione d’entrata e che non dispongono
-pertanto di un periodo intero di contribuzione devono poter beneficiare della protezione minima prescritta dalla legge, a seconda dell’importo del loro reddito, entro
-10–20 anni dall’entrata in vigore di quest’ultima.
-12. Disposizione transitoria dell’art. 12624 (Gestione finanziaria)
-1 Le
+pertanto di un periodo intero di contribuzione devono poter beneficiare della prote-
 
-maggiori uscite del conto finanziario della Confederazione sono ridotte
-mediante risparmi, finché non sia sostanzialmente raggiunto l’equilibrio dei conti.
-2 La maggiore uscita dell’esercizio 1999 non può superare i 5 miliardi di franchi e
-
-quella dell’esercizio 2000 i 2,5 miliardi di franchi; per l’esercizio 2001, essa non
-può superare il 2 per cento delle entrate.
-3 Se la situazione economica lo esige, la maggioranza dei membri delle Camere può,
-
-mediante ordinanza, prorogare le scadenze di cui al capoverso 2, per una durata
-complessiva non superiore a due anni.
-4 Nell’allestimento del preventivo e del piano finanziario pluriennale nonché
-nell’esame di progetti aventi conseguenze di carattere finanziario, l’Assemblea federale e il Consiglio federale tengono conto degli obiettivi fissati nel capoverso 2.
-5 Nell’attuare il preventivo, il Consiglio federale si avvale delle possibilità di
-risparmio a disposizione. A tale scopo, può congelare i crediti d’impegno e di pagamento già autorizzati. Sono fatte salve le pretese fondate su disposizioni legali e, nei
-casi specifici, le prestazioni garantite formalmente.
-6 Se gli obiettivi fissati nel capoverso 2 non sono raggiunti, il Consiglio federale
-
-stabilisce l’importo supplementare che deve essere risparmiato. A tal fine:
-a.
-
-23
-24
-
-decide i risparmi supplementari di sua competenza;
+25
 
 RS 822.11
-Trattasi dell’ art. 126 nel testo del 18 apr. 1999.
 
 51
 
 101
 
 Costituzione federale
+
+zione minima prescritta dalla legge, a seconda dell’importo del loro reddito, entro
+10–20 anni dall’entrata in vigore di quest’ultima.
+12. Disposizione transitoria dell’art. 12626 (Gestione finanziaria)
+1 Le maggiori uscite del conto finanziario della Confederazione sono ridotte median-
+
+te risparmi, finché non sia sostanzialmente raggiunto l’equilibrio dei conti.
+2 La maggiore uscita dell’esercizio 1999 non può superare i 5 miliardi di franchi e
+
+quella dell’esercizio 2000 i 2,5 miliardi di franchi; per l’esercizio 2001, essa non può
+superare il 2 per cento delle entrate.
+3 Se la situazione economica lo esige, la maggioranza dei membri delle Camere può,
+mediante ordinanza, prorogare le scadenze di cui al capoverso 2, per una durata
+complessiva non superiore a due anni.
+4 Nell’allestimento
+
+del preventivo e del piano finanziario pluriennale nonché
+nell’esame di progetti aventi conseguenze di carattere finanziario, l’Assemblea
+federale e il Consiglio federale tengono conto degli obiettivi fissati nel capoverso 2.
+
+5 Nell’attuare il preventivo, il Consiglio federale si avvale delle possibilità di risparmio a disposizione. A tale scopo, può congelare i crediti d’impegno e di pagamento
+già autorizzati. Sono fatte salve le pretese fondate su disposizioni legali e, nei casi
+specifici, le prestazioni garantite formalmente.
+6 Se gli obiettivi fissati nel capoverso 2 non sono raggiunti, il Consiglio federale
+
+stabilisce l’importo supplementare che deve essere risparmiato. A tal fine:
+a.
+
+decide i risparmi supplementari di sua competenza;
 
 b.
 
@@ -3525,22 +3586,32 @@ la stessa sessione e pongono in vigore la loro decisione conformemente all’art
 165 della Costituzione federale; esse sono vincolate dall’importo di risparmio fissato
 dal Consiglio federale conformemente al capoverso 6.
 9 Se, nell’ambito di un esercizio ulteriore, l’eccedenza di uscite supera nuovamente
+
 del 2 per cento le entrate, l’importo eccedentario va ricondotto a questo tasso nel
 corso dell’esercizio successivo. Se la congiuntura economica lo richiede, l’Assemblea federale può, mediante ordinanza, prorogare il termine di due anni al massimo.
-Per il resto, si applica la procedura di cui ai capoversi 4-8.
+Per il resto, si applica la procedura di cui ai capoversi 4–8.
 10 La presente disposizione resta in vigore sino alla sua sostituzione tramite misure
 
 costituzionali volte a limitare il disavanzo e l’indebitamento.
+
+26
+
+52
+
+Trattasi dell’ art. 126 nel testo del 18 apr. 1999.
+
+Della Confederazione Svizzera
+
+101
+
 13. Disposizione transitoria dell’art. 128 (Durata della riscossione dell’imposta)
 La facoltà di riscuotere l’imposta federale diretta decade alla fine del 2006 al più
 tardi.
 14. Disposizione transitoria dell’art. 130 (Imposta sul valore aggiunto)
 1 Fino all’entrata in vigore della legge concernente l’imposta sul valore aggiunto, le
+
 disposizioni d’esecuzione sono emanate dal Consiglio federale. Per le disposizioni
 d’esecuzione valgono i principi seguenti:
-
-52
-
 a.
 
 sono assoggettati all’imposta:
@@ -3551,8 +3622,7 @@ sul territorio svizzero (compreso il consumo proprio),
 b.
 
 sono esentati dall’imposta, senza diritto alla deduzione dell’imposta precedente:
-1. i servizi forniti dalla Posta Svizzera nell’ambito dei servizi riservati,
-escluso il trasporto di persone,
+1. i servizi forniti dalla Posta Svizzera nell’ambito dei servizi riservati, escluso il trasporto di persone,
 2. i servizi nel settore della sanità,
 3. i servizi nel settore dell’assistenza sociale e della sicurezza sociale,
 4. i servizi nel settore dell’educazione, dell’insegnamento e della protezione dell’infanzia e della gioventù,
@@ -3560,17 +3630,13 @@ escluso il trasporto di persone,
 6. le operazioni assicurative,
 7. le operazioni nel settore del mercato monetario e del mercato dei capitali, esclusi la gestione patrimoniale e l’incasso di crediti,
 8. il trasferimento, la locazione a lungo termine e l’affitto di fondi,
-
-Della Confederazione Svizzera
-
-101
-
 9. le scommesse, le lotterie e gli altri giochi d’azzardo,
 10. i servizi forniti da organismi senza scopo lucrativo ai loro membri in
 corrispettivo di quote stabilite dagli statuti,
 11. le forniture di valori di bollo svizzeri ufficiali utilizzati come tali.
 L’imposizione volontaria delle transazioni menzionate qui sopra con diritto
 alla deduzione dell’imposta precedente può essere autorizzata per salvaguardare la neutralità concorrenziale o semplificare la riscossione dell’imposta;
+
 c.
 
 sono esentati dall’imposta con diritto alla deduzione dell’imposta precedente:
@@ -3583,14 +3649,28 @@ non sono assoggettati all’imposta che grava le transazioni effettuate sul
 territorio svizzero:
 1. le imprese la cui cifra d’affari annuale imponibile non supera 75 000
 franchi,
-2. le imprese la cui cifra d’affari annuale imponibile non supera 250 000
+
+53
+
+101
+
+Costituzione federale
+
+2.
+3.
+4.
+
+le imprese la cui cifra d’affari annuale imponibile non supera 250 000
 franchi purché, dopo deduzione dell’imposta precedente, l’importo
 dell’imposta non superi regolarmente 4000 franchi all’anno,
-3. gli agricoltori, selvicoltori e orticoltori che forniscono esclusivamente
+gli agricoltori, selvicoltori e orticoltori che forniscono esclusivamente
 prodotti provenienti dalla loro azienda, nonché i mercanti di bestiame,
-4. i pittori e gli scultori per le opere d’arte che hanno creato personalmente.
+i pittori e gli scultori per le opere d’arte che hanno creato personalmente.
+
 L’assoggettamento fiscale volontario con diritto alla deduzione dell’imposta
 precedente può essere autorizzato per salvaguardare la neutralità concorrenziale o semplificare la riscossione dell’imposta;
+
+54
 
 e.
 
@@ -3609,16 +3689,7 @@ innesti, nonché fiori recisi e rami, anche in mazzi, corone e arrangiamenti sim
 dal Consiglio federale;
 2. al 2,0 per cento sulle prestazioni degli enti radiotelevisivi, escluse
 quelle di natura commerciale;
-
-53
-
-101
-
-Costituzione federale
-
-3.
-
-al 6,5 per cento sulle forniture e l’importazione di altri beni, nonché
+3. al 6,5 per cento sulle forniture e l’importazione di altri beni, nonché
 sugli altri servizi assoggettati all’imposta;
 
 f.
@@ -3638,15 +3709,20 @@ doganale o tenuta a fare una dichiarazione in dogana;
 h.
 
 il contribuente deve l’imposta sulla cifra d’affari imponibile; se destina i
-beni o i servizi che gli sono stati forniti a transazioni imponibili in Svizzera
-o all’estero, nel suo conteggio può dedurre a titolo di imposta precedente:
+beni o i servizi che gli sono stati forniti a transazioni imponibili in Svizzera o
+all’estero, nel suo conteggio può dedurre a titolo di imposta precedente:
 1. l’imposta che gli è stata addossata da altri contribuenti e
 2. l’imposta pagata al momento dell’importazione dei beni o dell’acquisizione dei servizi in provenienza dall’estero,
-3. il 2,0 per cento del prezzo dei prodotti naturali che ha acquistato da
-imprese non assoggettate all’imposta secondo la lettera d numero 3.
-Le spese che non hanno un carattere commerciale non danno diritto alla
-deduzione dell’imposta precedente;
 
+Della Confederazione Svizzera
+
+3.
+
+101
+
+il 2,0 per cento del prezzo dei prodotti naturali che ha acquistato da imprese non assoggettate all’imposta secondo la lettera d numero 3.
+
+Le spese che non hanno un carattere commerciale non danno diritto alla deduzione dell’imposta precedente;
 i.
 
 il periodo di conteggio dell’imposta e della deduzione dell’imposta precedente corrisponde di norma al trimestre civile;
@@ -3664,28 +3740,22 @@ possono essere ordinate semplificazioni se esse non si ripercuotono in notevole 
 m. la sottrazione fiscale e la messa in pericolo dell’imposta sono punite analogamente a quanto previsto dall’altro diritto penale fiscale della Confederazione;
 n.
 
-25
-
-54
-
 la regolamentazione speciale relativa alla punibilità delle aziende, prevista
-nell’articolo 7 della legge federale del 22 marzo 197425 sul diritto penale
+nell’articolo 7 della legge federale del 22 marzo 197427 sul diritto penale
 amministrativo, può essere applicata anche ai casi in cui entra in linea di
 conto una multa superiore ai 5000 franchi.
 
-RS 313.0
-
-Della Confederazione Svizzera
-
-101
-
 2 Durante i primi 5 anni dall’introduzione dell’imposta sul valore aggiunto, il 5 per
+
 cento del gettito dell’imposta è impiegato ogni anno per ridurre i premi dell’assicurazione contro le malattie, a favore delle classi di reddito inferiori. L’Assemblea
 federale decide sulla destinazione di tale quota una volta scaduto detto termine.
-3 Per l’imposta sul valore aggiunto relativa a determinate prestazioni turistiche
+3 Per
+
+l’imposta sul valore aggiunto relativa a determinate prestazioni turistiche
 fornite sul territorio svizzero, la Confederazione può stabilire per legge un’aliquota
 inferiore, purché tali prestazioni siano consumate in larga misura da stranieri e la
-situazione concorrenziale lo esiga26.
+situazione concorrenziale lo esiga28.
+
 4 La facoltà di riscuotere l’imposta sul valore aggiunto decade alla fine del 2006.
 
 15. Disposizione transitoria dell’art. 131 (Imposta sulla birra)
@@ -3696,31 +3766,13 @@ all’imposta preventiva)
 Fino all’entrata in vigore del nuovo ordinamento della perequazione finanziaria, la
 quota cantonale di partecipazione al gettito dell’imposta preventiva è del 12 per
 cento. Se l’aliquota dell’imposta preventiva è di oltre il 30 per cento, la quota cantonale si riduce al 10 per cento.
-Art. 19727
-
-Disposizioni transitorie successive all’accettazione
-della Costituzione federale del 18 aprile 1999
-
-1. Adesione della Svizzera all’ONU
-1 La Svizzera aderisce all’Organizzazione delle Nazioni Unite.
-2 Il Consiglio federale è abilitato a rivolgere al Segretario generale dell’Organizzazione delle Nazioni Unite una richiesta della Svizzera ai fini dell’ammissione in
-seno a tale organizzazione e una dichiarazione di intenti per l’adempimento degli
-obblighi che risultano dallo Statuto delle Nazioni Unite.
-
-Data dell’entrata in vigore: 1 gennaio 200028
-
-26
-
 27
 28
 
+RS 313.0
 Il legislatore ha fatto uso di questa competenza: si veda in merito l’art. 36 cpv. 2 della L
-del 2 set. 1999 sull’IVA, nel testo del 23 dic. 1999 che istituisce un’aliquota speciale
-dell’imposta sul valore aggiunto per le prestazioni alberghiere (RS 641.20). Fino al
-31 dic. 2003 l’aliquota speciale per le prestazioni alberghiere ammonta al 3,6 %.
-Accettato nella votazione popolare del 3 mar. 2002 (DF del 5 ott. 2001, DCF del
-26 apr. 2002 – RU 2002 885; FF 2000 2204, 2001 1035 5157, 2002 3320).
-DF del 28 set. 1999 (RU 1999 2555; FF 1999 6784)
+del 2 set. 1999 sull’IVA (RS 641.20), che istituisce l’aliquota speciale dell’imposta sul
+valore aggiunto per le prestazioni alberghiere a 3,6% fino al 31 dic. 2006.
 
 55
 
@@ -3728,20 +3780,66 @@ DF del 28 set. 1999 (RU 1999 2555; FF 1999 6784)
 
 Costituzione federale
 
+Art. 19729
+
+Disposizioni transitorie successive all’accettazione
+della Costituzione federale del 18 aprile 1999
+
+1. Adesione della Svizzera all’ONU
+1 La Svizzera aderisce all’Organizzazione delle Nazioni Unite.
+2 Il Consiglio federale è abilitato a rivolgere al Segretario generale dell’Organizza-
+
+zione delle Nazioni Unite una richiesta della Svizzera ai fini dell’ammissione in seno
+a tale organizzazione e una dichiarazione di intenti per l’adempimento degli obblighi
+che risultano dallo Statuto delle Nazioni Unite30.
+Data dell’entrata in vigore: 1 gennaio 200031
+
 Disposizioni finali del Decreto federale 18 dicembre 1998
 II
-1 La Costituzione federale della Confederazione Svizzera del 29 maggio 187429 è
-
+1 La Costituzione federale della Confederazione Svizzera del 29 maggio 187432 è
 abrogata.
 2 Le seguenti disposizioni della Costituzione federale abrogata che devono essere
 
 trasposte a livello di legge rimangono nondimeno applicabili fino all’entrata in
 vigore delle pertinenti disposizioni legislative:
-a. Art. 32quater cpv. 630
+a. Art. 32quater cpv. 633
 Per le bevande spiritose sono vietati il commercio ambulante e ogni forma di vendita
 girovaga.
-b. Art. 36quinquies cpv. 1 primo periodo, 2 dal secondo all’ultimo periodo, e 4 secondo periodo31
+
+29
+30
+31
+32
+
+33
+
+56
+
+Accettato nella votazione popolare del 3 mar. 2002 (DF del 5 ott. 2001, DCF del
+26 apr. 2002 – RU 2002 885; FF 2000 2204, 2001 1035 5157, 2002 3320).
+RS 0.120
+DF del 28 set. 1999 (RU 1999 2555; FF 1999 6784)
+[RS 1 3; RU 1949 1544 art. 2, 1951 619 art. 2, 1957 1065 art. 2, 1958 375 art. 2 804 art. 2
+806 art. 2, 1959 234 art. 2 933 art. 2, 1961 498 art. 2, 1962 803 art. 2 1717 art. 2 1888,
+1964 93 art. 2, 1966 1714 art. 2, 1969 1267 art. 2, 1970 1653 art. 2, 1971 329 art. 2 905
+art. 2 907 art. 2, 1972 1681 art. 2 1684 art. 2, 1973 429 art. 2 n. I a IV 1049 art. 2 1455,
+1974 721 art. 2 n. 1, 1975 1205 art. 2, 1976 713 715 2003, 1977 807 art. 2 1849 2228
+2230, 1978 212 484 1578 n. I e II, 1979 678, 1980 380, 1981 1243 1244, 1982 138, 1983
+240 444, 1984 290, 1985 150 151 658 659 1025 n. I e II, 1026 n. I e II 1648, 1987 282
+art. 2 cpv. 2 1125, 1988 art. 1, cpv. 2, 1991 246 247 art. 1, cpv. 2 1122 1578, 1992 1579
+art. 2, cpv. 2, 1993 3040 3041 art. 1, cpv. 2, 1994 258 n. I e II 263
+n. I e II 265 267 n. II 1096 1097 1099 1101 art. 1, cpv. 2, 1995 1455, 1996 1490 a 1492
+2502, 1998 918 2031, 1999 741 743 1239 1341]
+Art. 105
+
+Della Confederazione Svizzera
+
+101
+
+b. Art. 36quinquies cpv. 1 primo periodo, 2 dal secondo all’ultimo periodo, e 4 secondo
+periodo34
 1 La Confederazione riscuote, per l’utilizzazione delle strade nazionali di prima e
+
 seconda classe, una tassa annuale di 40 franchi sui veicoli a motore e sui rimorchi
 immatricolati in Svizzera o all’estero, il cui peso complessivo non superi le 3,5
 tonnellate. ...
@@ -3754,33 +3852,7 @@ tassa sui veicoli immatricolati in Svizzera e sorvegliano l’osservanza delle p
 4 ... Essa [la tassa] può anche essere applicata ad altre categorie di veicoli che non
 
 sono assoggettati alla tassa sul traffico pesante.
-
-29
-
-30
-31
-
-56
-
-[RS 1 3; RU 1949 1544 art. 2, 1951 619 art. 2, 1957 1065 art. 2, 1958 375 art. 2 804
-art. 2 806 art. 2, 1959 234 art. 2 933 art. 2, 1961 498 art. 2, 1962 803 art. 2 1717 art. 2
-1888, 1964 93 art. 2, 1966 1714 art. 2, 1969 1267 art. 2, 1970 1653 art. 2, 1971 329
-art. 2 905 art. 2 907 art. 2, 1972 1681 art. 2 1684 art. 2, 1973 429 art. 2 n. I a IV 1049
-art. 2 1455, 1974 721 art. 2 n. 1, 1975 1205 art. 2, 1976 713 715 2003, 1977 807 art. 2
-1849 2228 2230, 1978 212 484 1578 n. I e II, 1979 678, 1980 380, 1981 1243 1244,
-1982 138, 1983 240 444, 1984 290, 1985 150 151 658 659 1025 n. I e II, 1026 n. I e II
-1648, 1987 282 art. 2 cpv. 2 1125, 1988 art. 1, cpv. 2, 1991 246 247 art. 1, cpv. 2 1122
-1578, 1992 1579 art. 2, cpv. 2, 1993 3040 3041 art. 1, cpv. 2, 1994 258 n. I e II 263
-n. I e II 265 267 n. II 1096 1097 1099 1101 art. 1, cpv. 2, 1995 1455, 1996 1490 a 1492
-2502, 1998 918 2031, 1999 741 743 1239 1341]
-Art. 105
-Art. 86 cpv. 2
-
-Della Confederazione Svizzera
-
-101
-
-c. Art. 121bis cpv. 1, 2 e 3 primo e secondo periodo32
+c. Art. 121bis cpv. 1, 2 e 3 primo e secondo periodo35
 1 Se l’Assemblea federale adotta un controprogetto, ai votanti sono poste sulla stessa
 
 scheda tre domande. Ogni votante può dichiarare senza riserve:
@@ -3797,11 +3869,14 @@ se preferisce il controprogetto al diritto vigente;
 quale dei due testi dovrà entrare in vigore nel caso in cui Popolo e Cantoni li
 abbiano preferiti entrambi al diritto vigente.
 
-2 La maggioranza assoluta è accertata separatamente per ogni domanda. Non è
+2 La
+
+maggioranza assoluta è accertata separatamente per ogni domanda. Non è
 tenuto conto delle domande lasciate senza risposta.
-3 Se risultano accettati sia l’iniziativa sia il controprogetto, è determinante l’esito
-della terza domanda. Entra in vigore il testo che, secondo le risposte a questa
-domanda, ha raccolto il maggior numero di voti del Popolo e dei Cantoni. ...
+
+3 Se risultano accettati sia l’iniziativa sia il controprogetto, è determinante l’esito della
+terza domanda. Entra in vigore il testo che, secondo le risposte a questa domanda, ha
+raccolto il maggior numero di voti del Popolo e dei Cantoni. ...
 
 III
 L’Assemblea federale adeguerà formalmente alla nuova Costituzione federale le
@@ -3810,46 +3885,17 @@ IV
 1 Il presente decreto sottostà al voto del Popolo e dei Cantoni.
 2 L’Assemblea federale ne determina l’entrata in vigore.
 
-Disposizioni ancora applicabili fino all’entrata in vigore dell’art. 139b,
-cpv. 1, innanzi33.
-Art. 139
+34
+35
 
-Iniziativa popolare per la revisione parziale
-della Costituzione federale
-
-1 100 000 aventi diritto di voto possono chiedere la revisione parziale della Costitu-
-
-zione.
-2 L’iniziativa popolare per la revisione parziale può essere formulata come proposta
-generica o progetto elaborato.
-3 Se l’iniziativa viola il principio dell’unità della forma o della materia o disposizioni cogenti del diritto internazionale, l’Assemblea federale la dichiara nulla in
-tutto o in parte.
-4 Se condivide un’iniziativa presentata in forma di proposta generica, l’Assemblea
-federale elabora la revisione parziale nel senso dell’iniziativa e la sottopone al voto
-32
-33
-
+Art. 86 cpv. 2
 Art. 139 cpv. 6
-Cifra II DF 19 giu. 2003 (RU 2003 1853).
 
 57
 
 101
 
 Costituzione federale
-
-del Popolo e dei Cantoni. Se respinge l’iniziativa, la sottopone al Popolo; il Popolo
-decide se darle seguito. Se il Popolo approva l’iniziativa, l’Assemblea federale
-elabora il progetto proposto nell’iniziativa.
-5 ...
-6 Popolo e Cantoni votano nel contempo sull’iniziativa e sul controprogetto. I
-votanti possono approvare entrambi i testi. ...
-
-58
-
-Della Confederazione Svizzera
-
-101
 
 Indice analitico
 I numeri arabi si riferiscono agli articoli e i numeri romani alle disposizioni finali del Decreto
@@ -3896,8 +3942,10 @@ Aiuto
 – in situazioni di bisogno 12
 – alle vittime di reati 124
 Alcol 105, 131, 196 n. 14, n. 15, cifra II
-
 Alimenti 118
+
+58
+
 Alpi
 – contributi a strade alpine 86
 – protezione dal traffico di transito 84,
@@ -3939,15 +3987,15 @@ Approvvigionamento
 Arbitrio, protezione dall’- 9
 Argovia 1
 Armi 107
-
-59
-
-101
-
 Armonizzazione
 – delle imposte dirette 129
 – di registri ufficiali 65
 – fiscale 129
+
+101
+
+Della Confederazione Svizzera
+
 Arte 69
 Asilo 121
 Assegni familiari 116
@@ -3995,15 +4043,12 @@ Attuazione
 – dei diritti fondamentali 35
 – del diritto federale 46, 156, 164
 – dei trattati 141a
-– d'una iniviativa 156
-
-60
-
-Costituzione federale
-
+– d’una iniviativa 156
 Autobus 196 n. 2
-Autonomia cantonale nell’ambito scolastico 62, 66
+Autonomia cantonale nell’ambito scolastico
+62, 66
 Autonomia comunale 50, 189
+
 Autonomia
 – dei Cantoni 3, 43, 47
 – nella concezione dei programmi radiotelevisivi 93
@@ -4045,14 +4090,16 @@ Borse di studio 66
 Buona fede 5, 9
 Budget 126, 167, 156, 183
 
-Della Confederazione Svizzera
-
 C
 Caccia 79
 Calcolo
 – dell’imponibile 127
 – delle imposte 129
 Camere 148, 151
+
+59
+
+101
 Cancelleria federale 179
 Cancelliere federale, Cancelliera federale
 – durata del mandato 145
@@ -4095,9 +4142,6 @@ cifra II
 Cellule germinali 119
 Censura 17
 Cereali panificabili 196 n. 6
-
-101
-
 Chiesa 72
 Chimica
 – prodotti 104
@@ -4106,6 +4150,11 @@ Ciclo idrologico 76
 Cinematografia 71
 Circolazione stradale
 – competenza della Confederazione 82
+
+60
+
+Costituzione federale
+
 – impiego delle tasse 86
 – spese 85, 86, 196 n. 2
 Circondario elettorale 149
@@ -4115,7 +4164,8 @@ Cittadini 2
 Clonazione 119
 Coesione interna del Paese 2
 Collaborazione
-– dei Cantoni alle decisioni di politica estera 55
+– dei Cantoni alle decisioni di politica estera
+55
 – fra Confederazione e Cantoni 44–49, 172,
 185
 – fra Confederazione e Cantoni, nell’ambito
@@ -4149,11 +4199,6 @@ Compiti
 – regionali 48
 – dell’Amministrazione federale 178
 Comune prosperità 2
-
-61
-
-101
-
 Comuni 50
 Comunicazione 92–93
 Comunità
@@ -4162,6 +4207,9 @@ Comunità
 Concessione
 – dei programmi 93
 – per casinò 106, 196 n. 8
+
+Della Confederazione Svizzera
+
 Conciliazione, trattative di 28
 Conclusione di trattati internazionali 166
 Concorrenza
@@ -4186,7 +4234,8 @@ Conferimento dell’obbligatorietà generale
 – a contratti quadro di locazione 109
 Conflitti
 – armati 61
-– di competenza tra le autorità federali supreme 157, 173
+– di competenza tra le autorità federali
+supreme 157, 173
 – tra lavoratori e datori di lavoro 28
 Congiunti, avviso 31
 Congiuntura 100, 126
@@ -4206,11 +4255,6 @@ Consiglio federale
 – stato maggiore del 179
 Consiglio nazionale
 – composizione ed elezione 149
-
-62
-
-Costituzione federale
-
 – durata del mandato 145
 – elezioni 136
 – incompatibilità 144
@@ -4220,6 +4264,8 @@ Costituzione federale 193
 – sistema bicamerale 148
 Consulenza, agricola 104
 Consumatori 97
+
+101
 Consumo di alcol 105
 Consuntivo 167, 183
 Contrassegno autostradale 86, cifra II
@@ -4227,7 +4273,8 @@ Contratti
 – collettivi di lavoro 110
 – contratti quadro di locazione 109
 Contributi d’investimento 104
-Controprogetto 139, 139a, 139b, 139 originario
+Controprogetto 139, 139a, 139b, 139
+originario
 Controversie
 – di diritto pubblico 44, 189
 – nell’ambito del diritto amministrativo
@@ -4261,13 +4308,15 @@ abrogazione cifra II
 Costituzioni cantonali 51, 172, 186
 Costruzione d’abitazioni, promozione 108
 Creato (Preambolo)
-
-Della Confederazione Svizzera
-
 Creatura 120
 Creazione di occasioni di lavoro 100
+Criminale sessuomane o violento 123a
 Cultura 69
 Cure 41
+
+61
+
+101
 
 D
 Danni
@@ -4280,8 +4329,7 @@ Dati
 – genetici 119
 – protezione dei 13
 – statistici 65
-Datori di lavoro 28, 110, 111, 112, 113,
-114
+Datori di lavoro 28, 110, 111, 112, 113, 114
 Dazi 133
 Debolezza mentale 136
 Decisioni
@@ -4304,8 +4352,8 @@ Deputati
 – dei Cantoni 150
 – del Popolo 149
 Deroga al diritto cantonale 49
-Destinazione vincolata delle imposte 85,
-86, 112, 196 n. 3
+Destinazione vincolata delle imposte 85, 86,
+112, 196 n. 3
 Determinazione dell’imposta 128
 Dichiarazione
 – del Consiglio federale 157
@@ -4314,9 +4362,6 @@ Dichiarazione
 Difesa
 – diritti di 32
 – nazionale 57–61
-
-101
-
 Dignità 7, 120
 Dignità
 – della persona 7
@@ -4324,6 +4369,11 @@ Dignità
 Dimora 121
 Dio (Preambolo)
 Dipartimenti 177–178
+
+62
+
+Costituzione federale
+
 Dipendenza, da sostanze 131
 Diritti
 – costituzionali, restrizione 164
@@ -4357,7 +4407,7 @@ Diritto
 – in generale 5
 – internazionale 5, 139, 139a, 141a, 191,
 193, 194
-– penale 123
+– penale 123, 123a
 Diritto federale
 – esecuzione e osservanza 186
 – preminenza 49
@@ -4369,11 +4419,6 @@ Discriminazione 8
 Disdette nel settore locativo 109
 Disegni del Consiglio federale 181
 Disoccupazione 41, 100, 114
-
-63
-
-101
-
 Disposizioni
 – finali cifre II–IV
 – in materia di sussidi 159
@@ -4382,6 +4427,9 @@ Distillati 105, 131
 Divieto
 – dell’arbitrio 9
 – di ricevere istruzioni 161
+
+Della Confederazione Svizzera
+
 Domanda di grazia 157, 173
 Domenica 110
 Domicilio 24, 30, 39, 115, 121
@@ -4425,11 +4473,6 @@ Elezione
 – del Consiglio federale, del cancelliere
 della Confederazione, dei giudici del
 Tribunale federale, del generale 168
-
-64
-
-Costituzione federale
-
 Embrioni 119
 Energia
 – competenze della Confederazione 89–91
@@ -4437,6 +4480,8 @@ Energia
 – nucleare 90, 196 n. 4
 Enti dediti alla costruzione d’abitazioni a
 scopi d’utilità pubblica 108
+
+101
 Entrata in Svizzera 24, 121
 Entrata in vigore
 – della Costituzione cifra IV
@@ -4480,15 +4525,14 @@ Essenza dei diritti fondamentali 36
 Esteri, affari 54, 184
 Estero 54–56, 166, 184
 Estinzione, protezione delle specie minacciate di 78
-
-101
-
-Della Confederazione Svizzera
-
 Estradizione 25
 Età 8, 41
 Evoluzione dei prezzi, adattamento delle
 rendite alla 112
+
+63
+
+101
 
 F
 Fabbisogno 112, 108, 196 n. 10
@@ -4537,8 +4581,12 @@ G
 Garanzia
 – della proprietà 26
 – della via giudiziaria 29
-– federale alle costituzioni cantonali 51,
-172
+– federale alle costituzioni cantonali 51, 172
+
+64
+
+Costituzione federale
+
 Garanzie
 – cantonali 189
 – federali 51–53
@@ -4583,17 +4631,15 @@ Guerra, prevenzione 58
 
 I
 Immunità 162
-
-65
-
-101
-
 Impianti
 – consumo energetico di 89
 – di trasporto in condotta 91
 – in paludi 78
 Impiego
 – abusivo di dati personali 13
+
+Della Confederazione Svizzera
+
 – dell’esercito 58, 185
 Importazione
 – di distillati 105
@@ -4640,17 +4686,14 @@ Informazione
 – da parte del Consiglio federale 180
 – dei Cantoni da parte della Confederazione
 55
-
-66
-
-Costituzione federale
-
 – della Confederazione da parte dei Cantoni
 56
 – tramite radio e televisione 93
 Infortunio 41
 Ingegneria genetica 119, 120
 Iniziativa
+
+101
 – da parte di membri del Parlamento,
 gruppi, commissioni parlamentari e
 Cantoni 160
@@ -4660,11 +4703,11 @@ Cantoni 160
 originario
 Iniziativa popolare
 – con controprogetto 139, 139a, 139b
-– in generale 136, 138–139a, 142, 156,
-173, 139 originario
+– in generale 136, 138–139a, 142, 156, 173,
+139 originario
 Innocenza, presunzione di 32
-Inquinamento fonico, protezione contro
-196 n. 3
+Inquinamento fonico, protezione contro 196
+n. 3
 Insediamento 75
 Insegnamento
 – istruzione scolastica di base 19
@@ -4678,6 +4721,7 @@ Integrità 10, 11, 124
 Interdizione 136
 Interesse, pubblico 5, 36
 Interessi dei Cantoni 45, 54, 55
+Internato a vita 123a
 Interventi su animali vivi 80
 Intrattenimento 93
 Invalidi, integrazione 112
@@ -4696,13 +4740,12 @@ Istruzione
 – militare 60
 – obiettivi sociali 41
 – educazione sportiva 68
-
-101
-
-Della Confederazione Svizzera
-
 – scolastica di base 19, 62
 Italiano 4, 70
+
+65
+
+101
 
 K
 Kursaal 196 n. 8
@@ -4754,11 +4797,15 @@ Libertà
 Limite
 – del valore litigioso nell’ambito della
 protezione dei consumatori 97
-
 – dell’attività dello Stato 5
 Limiti dei diritti fondamentali 36
 Lingue
 – Cantoni plurilingui 70
+
+66
+
+Costituzione federale
+
 – comunità linguistiche 70
 – della procedura giudiziaria 31
 – diritto delle 70
@@ -4776,7 +4823,8 @@ Luoghi storici 78
 M
 Maggioranza
 – dei Cantoni 139, 139b, 142, 139 originario
-– richiesta 139, 139a, 139b, 142, 139 originario
+– richiesta 139, 139a, 139b, 142, 139
+originario
 Maggioranze
 – nelle votazione nelle Camere 159
 – nelle votazione popolari 142
@@ -4795,22 +4843,23 @@ Matrimonio 14, 38
 Medicina
 – dei trapianti 119a
 – riproduttiva 119
-Membri del Parlamento, diritto di iniziativa e di proposta 160
+Membri del Parlamento, diritto di iniziativa
+e di proposta 160
 Menomazione 8
 Mercato agricolo 104
 Merci, traffico transfrontaliero di 133
 Metrologia 125
 Mezzi
 – di comunicazione sociale 93
-
-67
-
-101
-
 – di trasporto 87
 – disponibili 41
 – giuridici delle organizzazioni dei consumatori 97
 Militare, servizio 59
+
+101
+
+Della Confederazione Svizzera
+
 Minacce 58, 102
 Minoranze linguistiche 70
 Misure
@@ -4852,15 +4901,11 @@ O
 Obblighi dei Cantoni, disposizioni fondamentali in materia di 164
 Obbligo di mantenere il segreto 169
 Obiettivi sociali 41
-
-68
-
-Costituzione federale
-
 Obvaldo 1
 Occupazione del territorio 104
 Ognuno 6, 9
 Oli minerali, imposte 131, 196 n. 3
+
 ONU Adesione della Svizzera 197 n. 1
 Oociti 119
 Operazioni fondiarie e ipotecarie,
@@ -4906,8 +4951,6 @@ Organizzazioni
 Origine 8, 38
 Oro 99
 
-Della Confederazione Svizzera
-
 P
 Pace
 – del lavoro 28
@@ -4915,6 +4958,10 @@ Pace
 – pace pubblica fra comunità religiose 72
 Paesaggi 78
 Paesaggio rurale 104
+
+67
+
+101
 Paese
 – costruzione di abitazioni 108
 – difesa 58
@@ -4957,9 +5004,6 @@ Peso complessivo 196 n. 2
 Petizioni 33
 Petrolio, imposte su 131
 Pianificazione del territorio 75
-
-101
-
 Pianificazioni dell’attività dello Stato 173
 Piano finanziario 183
 Pigioni 109
@@ -4967,6 +5011,11 @@ Pilastri della previdenza 111-113
 Pluralità
 – del Paese (Preambolo), 2
 – culturale e linguistica 69
+
+68
+
+Costituzione federale
+
 Plurilinguismo 70
 Politica
 – congiunturale 100
@@ -5010,11 +5059,6 @@ Pretese volte a ottenere prestazioni dello
 Stato 41
 Preventivo 126, 167, 183
 Previdenza
-
-69
-
-101
-
 – individuale 111
 – invalidità 111
 – istituto di 113
@@ -5023,6 +5067,11 @@ Previdenza
 – sociale, opere 196 n. 8
 – vecchiaia, superstiti e invalidità 111
 Prezzi, formazione dei 96
+
+101
+
+Della Confederazione Svizzera
+
 Principio
 – collegiale 177
 – della legalità 5
@@ -5067,11 +5116,6 @@ Protezione
 – civile 61
 – dagli abusi della medicina riproduttiva e
 dell’ingegneria genetica 119, 120
-
-70
-
-Costituzione federale
-
 – dall’arbitrio 9
 – dall’espulsione, dall’estradizione e dal
 rinvio forzato 25
@@ -5080,6 +5124,7 @@ rinvio forzato 25
 – del paesaggio 78, 86
 – dell’ambiente, costi 74
 – dell’economia indigena 101
+
 – della dignità umana, della personalità e
 della famiglia 119
 – della natura 78
@@ -5124,16 +5169,16 @@ Rapporto
 – del Consiglio federale all’Assemblea
 federale 187
 – sulla gestione del Consiglio federale 187
-
-101
-
-Della Confederazione Svizzera
-
-Rappresentanza della Svizzera nei confronti dell’estero 184
+Rappresentanza della Svizzera nei confronti
+dell’estero 184
 Ratifica 184
 Razionalizzazione edilizia 108
 Razza 8
 Realizzazione di opere pubbliche 81
+
+69
+
+101
 Reclamo contro i trattati intercantonali 172,
 186
 Reddito contadino 104
@@ -5178,7 +5223,6 @@ Revisione totale della Costituzione federale
 – procedura 156, 193
 – referendum obbligatorio 140
 Ribassi per stabilizzare la congiuntura 100
-
 Ricerca
 – agricola 104
 – centri di 64
@@ -5187,6 +5231,11 @@ Ricerca
 – nella medicina riproduttiva 119
 Riconoscimento di attestati di fine studi 95,
 196 n. 5
+
+70
+
+Costituzione federale
+
 Ricorsi
 – al Consiglio federale 187
 – in materia di programmi 93
@@ -5209,7 +5258,8 @@ Rinnovo
 – di leggi dichiarate urgenti 165
 – integrale del Consiglio nazionale 149
 Rinvio forzato 25
-Ripartizione dei compiti tra Confederazione e Cantoni 3, 54–135
+Ripartizione dei compiti tra Confederazione
+e Cantoni 3, 54–135
 Riserve
 – in oro 99
 – monetarie 99
@@ -5217,8 +5267,7 @@ Riserve
 Rispetto
 – del diritto federale 49, 186
 – in generale (Preambolo)
-– reciproco tra Confederazione e Cantoni
-44
+– reciproco tra Confederazione e Cantoni 44
 Romancio 4, 70
 
 S
@@ -5228,11 +5277,6 @@ San Gallo 1
 Sciaffusa 1
 Sciopero 28
 Scopo 2
-
-71
-
-101
-
 Scuola di sport 68
 Scuole 62, 68
 Scuole universitarie 63
@@ -5240,6 +5284,9 @@ Sedute, pubblicità delle 158
 Segreto redazionale 17
 Semicantoni 1, 142, 150
 Sentenza
+
+Della Confederazione Svizzera
+
 – civile 122
 – delle autorità giudiziarie federali 182
 – di un tribunale superiore 32
@@ -5284,11 +5331,6 @@ Sistema
 – bicamerale 148
 – proporzionale 149
 Siti caratteristici 78
-
-72
-
-Costituzione federale
-
 Situazione economica 126
 Situazioni
 – di bisogno 12
@@ -5297,6 +5339,8 @@ Situazioni
 Società
 – in generale 6
 – statistica 65
+
+101
 Soletta 1
 Solidarietà (Preambolo)
 Sostanze ausiliarie 104
@@ -5341,9 +5385,6 @@ Strade
 – pubbliche 82
 Stranieri 121
 Stupefacenti 118
-
-Della Confederazione Svizzera
-
 Suolo 75
 Supplemento sull’imposta di consumo sui
 carburanti 86, 131
@@ -5352,6 +5393,10 @@ Sussidi, disposizioni in materia di 159
 – Svantaggi 8
 Sviluppo
 – dei fanciulli e degli adolescenti 11
+
+71
+
+101
 – sostenibile 73
 Svitto 1
 Svizzeri all’estero 40
@@ -5394,9 +5439,6 @@ Transito
 – Trapianti 119a
 – Trasmissione di malattie 118, 119
 Trasporto
-
-101
-
 – aziende di 76
 – di animali 80
 – di energia 91
@@ -5406,6 +5448,11 @@ Trasporto
 – in condotta 91
 – merci di transito 84, 196 n. 1
 – mezzi di 87
+
+72
+
+Costituzione federale
+
 Trattamento, crudele, inumano o degradante 10, 25
 Trattati
 – tra Cantoni 48, 172, 186, 189
@@ -5449,11 +5496,6 @@ Turismo 196 n. 8
 Tutela
 – degli interessi 28
 – degli interessi del Paese 184
-
-73
-
-101
-
 – degli interessi dell’economia nazionale
 94, 101
 – dei consumatori 97
@@ -5464,6 +5506,11 @@ Tutela
 – della famiglia 116, 119
 – della fauna e della flora 78
 – della salute 118, 119
+
+101
+
+Della Confederazione Svizzera
+
 – della dignità umana 119
 – della libertà 2
 – della neutralità della Svizzera 173
@@ -5500,10 +5547,6 @@ Vallese 1
 Valore litigioso 97
 Varietà genetica 120
 
-74
-
-Costituzione federale
-
 Vaud 1
 Vedovanza 41
 Veicoli
@@ -5539,3 +5582,11 @@ Voto
 Z
 Zugo 1
 Zurigo 1
+
+73
+
+101
+
+74
+
+Costituzione federale
