@@ -1,0 +1,321 @@
+---
+jurisdiction: "GE"
+number: "H 3 25"
+title: "Loi sur l'aéroport international de Genève"
+lang: "fr"
+version: "1999-07-31"
+source: "https://www.lexfind.ch/tolv/174775/fr"
+lexfind: "https://www.lexfind.ch/fe/de/tol/31358"
+format: "pdf"
+---
+
+Loi sur l'aéroport international de Genève
+(LAIG)
+
+H 3 25
+
+Tableau historique
+du 10 juin 1993
+(Entrée en vigueur : 1 er janvier 1994)
+
+Le GRAND CONSEIL de la République et canton de Genève
+décrète ce qui suit :
+
+Chapitre I Dispositions générales
+Art. 1 Principe
+Etablissement
+
+1 La gestion et l'exploitation de l'aéroport sont confiées, dans les limites de la concession fédérale, à un établissement de droit public appelé « Aéroport international de Genève ».
+Personnalité juridique
+
+2 L'établissement est autonome et jouit de la pleine personnalité juridique.
+Art. 2 Mission
+1 L'établissement a pour mission de gérer et d'exploiter l'aéroport et ses installations en offrant, au meilleur coût, les conditions optimales de sécurité, d'efficacité et de confort pour ses
+utilisateurs.
+2 Dans toute son activité, qui doit concourir au développement de la vie économique, sociale et culturelle, l'établissement tient compte des intérêts généraux du pays, du canton et de la
+région qu'il dessert, ainsi que des objectifs de la protection de l'environnement.
+3 Les impératifs de l'aviation militaire suisse sont réservés.
+Art. 3 Siège
+Le siège de l'établissement est à Genève.
+Art. 4 Propriété
+Immeubles
+
+1 Les immeubles, soit les terrains compris dans le périmètre aéroportuaire selon la loi du 18 septembre 1992, ainsi que les constructions édifiées ou en cours de réalisation au moment
+de l'entrée en vigueur de la loi, demeurent, avec leurs accessoires au sens de l'article 644 du code civil suisse, la propriété de l'Etat de Genève. Ils sont mis à disposition de
+l'établissement en vue de son activité.
+Droit de superficie et de propriété par étage
+
+2 Les droits de superficie et de propriété par étage régulièrement consentis par l'Etat à des tiers sont réservés.
+Biens mobiliers - Fonds d'adaptation et de renouvellement
+
+3 Les biens mobiliers, ainsi que le capital net du fonds d'adaptation et de renouvellement, tels qu'arrêtés au jour de l'entrée en vigueur de la loi, sont transférés à l'établissement.
+
+Chapitre II Surveillance
+Art. 5 Conseil d'Etat
+1 L'établissement est placé sous la haute surveillance et le contrôle du Conseil d'Etat.
+2 Les budgets et les comptes de l'établissement sont soumis à l'approbation du Conseil d'Etat.
+3 Le Conseil d'Etat présente chaque année au Grand Conseil un rapport sur la gestion de l'établissement.
+4 Les compétences de l'autorité fédérale sont réservées.
+
+Chapitre III Gestion
+Art. 6 Organes
+Les organes de l'établissement sont :
+a) le conseil d'administration;
+b) le conseil de direction;
+c) l'organe de contrôle.
+Art. 7 Conseil d'administration
+1 L'établissement est géré, en conformité avec la concession fédérale, par un conseil d'administration formé de : (2)
+a) 1 membre de chaque parti représenté au Grand Conseil, désigné par ce dernier; (2)
+b) 5 membres désignés par le Conseil d'Etat;
+c) 1 membre désigné en son sein par le Conseil administratif de la commune du Grand-Saconnex;
+d) 1 membre désigné en son sein par le Conseil administratif de la commune de Meyrin;
+e) 2 membres désignés par le Conseil d'Etat, sur proposition des chefs des départements de l'économie publique des cantons romands;
+f) 1 membre désigné par le Conseil d'Etat, sur proposition des présidents des Conseils généraux des départements français limitrophes;
+g) 2 membres désignés par le Conseil d'Etat, parmi les compagnies aériennes opérant à Genève;
+h) 3 membres élus par le personnel de l'établissement. (2)
+2 Les administrateurs désignés par le Conseil d'Etat, conformément à l'alinéa 1, lettre b, doivent être choisis en fonction de leurs compétences ou de leur expérience dans le domaine
+de la gestion ou de l'aviation civile et représentant, dans la mesure du possible, les diverses tendances de la vie économique et sociale du canton et de sa région. (2)
+Mode d'élection
+
+3 Les administrateurs désignés par le personnel sont élus parmi les employés de l'établissement ayant le droit de vote, selon l'alinéa 5 ci-dessous.
+4 Ils sont élus au bulletin secret, selon le système de la répartition proportionnelle appliqué aux élections fédérales pour le Conseil national, à l'exception de la disposition concernant le
+cumul.
+5 Ont le droit de vote pour élire ces deux administrateurs, les employés de l'établissement y travaillant depuis au moins 2 ans à un poste à mi-temps au minimum.
+Art. 8 Durée du mandat
+1 Les administrateurs sont nommés ou élus pour une période de 4 ans, commençant le 1 er mars de l'année qui suit le renouvellement du Grand Conseil et du Conseil d'Etat. Ils sont
+rééligibles deux fois de suite.
+Absence
+
+2 Le membre du conseil d'administration qui n'assiste pas à la moitié des séances de ce conseil au cours d'un exercice est réputé démissionnaire de plein droit, sauf motif valable
+accepté par le Conseil d'Etat.
+Vacance
+
+3 En cas de décès, de démission ou de perte d'une condition de nomination ou de révocation, il est pourvu au remplacement de l'administrateur pour la fin de la période quadriennale,
+sauf si la vacance survient moins de 3 mois avant la fin de celle-ci.
+Art. 9 Incompatibilité
+Les membres du conseil d'administration, quel que soit leur mode de nomination, ne doivent être, ni directement ni indirectement, fournisseurs de l'établissement ou chargés de travaux
+pour le compte de celui-ci.
+Art. 10 Responsabilité
+Les membres du conseil d'administration sont personnellement responsables envers l'établissement des dommages qu'ils causent en manquant, consciemment ou par négligence, aux
+devoirs de leur fonction.
+Art. 11 Révocation
+Quel que soit le mode de nomination, le Conseil d'Etat peut en tout temps révoquer un membre du conseil d'administration pour justes motifs. Est notamment considéré comme tel le fait
+que, pendant la durée de ses fonctions, le membre du conseil d'administration s'est rendu coupable d'un acte grave, a manqué à ses devoirs ou est devenu incapable de bien gérer.
+Art. 12 Président, vice-présidents - Rémunération - Secrétariat
+1 Le président et le premier vice-président du conseil d'administration sont nommés par le Conseil d'Etat. Le conseil d'administration élit le deuxième vice-président; sa désignation est
+soumise à l'approbation du Conseil d'Etat.
+
+2 Ils sont désignés pour une durée de 4 ans et sont rééligibles au maximum deux fois.
+3 Le président et les vice-présidents sont choisis parmi les personnes mentionnées à l'article 7, alinéa 1, lettres a et b.
+4 La rémunération du président et des vice-présidents, des autres membres du conseil d'administration et du conseil de direction, est déterminée par le Conseil d'Etat.
+5 Le conseil d'administration nomme son secrétaire, qu'il choisit en dehors de ses membres.
+Art. 13 Attributions
+1 Le conseil d'administration est le pouvoir supérieur de l'établissement.
+2 Sous réserve des compétences du Grand Conseil, du Conseil d'Etat et de l'autorité compétente de la Confédération en matière d'aviation civile, le conseil d'administration est investi
+des pouvoirs les plus étendus pour la gestion de l'établissement et a notamment les attributions suivantes :
+a) il ordonne, par règlement, son mode de fonctionnement et de représentation ainsi que l'exercice de sa surveillance générale sur l'établissement;
+b) il fixe les compétences du conseil de direction et détermine les tâches qui lui sont déléguées. Il désigne, sous réserve du président et du premier vice-président, le deuxième
+vice-président ainsi que les deux autres de ses membres appelés à en faire partie;
+c) il veille à l'organisation adéquate des services d'administration générale, y compris de comptabilité, des services techniques et commerciaux;
+d) il détermine les attributions du directeur général et des cadres supérieurs;
+e) il adopte chaque année :
+1° le budget d'exploitation et le budget d'investissement,
+2° les comptes de clôture, soit bilan et compte de profits et pertes,
+3° le rapport de gestion qui sera présenté au Grand Conseil,
+4° le rapport de la commission consultative pour la lutte contre les nuisances dues au trafic aérien et le transmet au Conseil d'Etat;
+f) il se prononce sur le rapport annuel de l'organe de contrôle;
+g) il fixe, sous réserve des compétences de l'autorité fédérale, les tarifs, émoluments et redevances aéroportuaires;
+h) il arrête les programmes de travaux de sa compétence et contrôle l'emploi des sommes prévues pour leur exécution;
+i) il décide des opérations d'acquisition et d'aliénation d'actions, parts sociales, participation ou obligations;
+j) il établit le statut du personnel après concertation avec les organisations représentatives du personnel;
+k) il nomme et révoque les cadres supérieurs;
+l) il décide, dans les limites de ses compétences, de tous les appels de fonds destinés au financement de l'établissement;
+m) d'une manière générale, il prend toutes les dispositions pour l'exécution de la mission qui lui est assignée par l'article 2, ordonne toutes études et tous actes que requièrent la
+bonne administration de l'établissement et le développement de son activité.
+Art. 14 Séances
+1 Le conseil d'administration se réunit aussi souvent que l'exige l'intérêt de l'établissement.
+2 Il est convoqué par le président ou, à défaut, par un des vice-présidents.
+3 Il est aussi convoqué si 4 administrateurs au moins ou le Conseil d'Etat le demandent.
+4 La présence de la majorité des administrateurs est nécessaire pour la validité des délibérations. A défaut, une nouvelle séance est convoquée. Le conseil d'administration peut alors
+délibérer valablement, quel que soit le nombre des administrateurs présents.
+5 Les décisions sont prises à la majorité des membres présents, le président ne prenant pas part au vote. En cas d'égalité, le président départage.
+6 Les délibérations du conseil d'administration sont constatées par des procès-verbaux, avec mention des membres présents.
+Art. 15 Conseil de direction
+Composition
+
+1 Le conseil de direction se compose de 5 membres. Le président et les vice-présidents du conseil d'administration en font partie de droit. Les deux autres membres sont choisis
+chaque année en son sein, par le conseil d'administration. Ils sont rééligibles.
+2 Le conseil de direction est présidé, en principe, par le premier vice-président du conseil d'administration.
+3 Les membres du conseil d'administration choisis parmi le personnel de l'établissement ne peuvent faire partie du conseil de direction.
+4 Le secrétariat du conseil de direction est assumé par le secrétaire du conseil d'administration.
+Art. 16 Séances
+1 Le conseil de direction se réunit aussi souvent qu'il est nécessaire pour la bonne marche de l'établissement et l'exécution des affaires dont il est chargé.
+2 Il est convoqué par le président ou, à défaut, par un des vice-présidents.
+3 Il est aussi convoqué si 2 membres au moins de ce conseil le demandent.
+4 Il ne peut valablement délibérer que si 3 membres au moins sont présents.
+5 Les décisions sont prises à la majorité des membres présents. En cas d'égalité, la voix du président est prépondérante.
+6 Les délibérations du conseil de direction sont constatées par des procès-verbaux, avec mention des membres présents.
+Art. 17 Attributions
+Le conseil de direction a les attributions suivantes :
+a) il pourvoit à l'exécution des décisions du conseil d'administration et veille à la bonne marche de l'établissement, dont il suit la gestion courante;
+b) il exerce les pouvoirs qui lui sont délégués par le conseil d'administration;
+c) il nomme et révoque le personnel que le conseil d'administration place dans sa compétence;
+d) il prépare les délibérations du conseil d'administration, les rapports, propositions et suggestions à lui présenter.
+Art. 18 Contrôle
+1 Sous réserve d'approbation par le Conseil d'Etat, le conseil d'administration nomme, après un appel d'offre approprié, un organe de contrôle, choisi parmi les professionnels de la
+révision. Le mandat de révision est d'une année, renouvelable mais au maximum sept fois.
+2 Le rapport de révision est transmis au conseil d'administration et porté à la connaissance du contrôle financier cantonal.
+Art. 19 Direction
+1 Le directeur général de l'établissement assume la direction de celui-ci selon un cahier des charges adopté, conformément aux directives fédérales, par le conseil d'administration. Il
+exécute les décisions du conseil d'administration et du conseil de direction et assiste à leurs séances avec voix consultative. Il reçoit ses instructions du président du conseil
+d'administration.
+2 La nomination ou la révocation du directeur général est soumise à l'approbation du Conseil d'Etat.
+Art. 20 Ressources
+1 Les ressources de l'établissement sont :
+a) les recettes aéronautiques;
+b) les recettes commerciales, soit notamment le produit des concessions, locations, droits de gérance ou rentes foncières;
+c) les contributions de la Confédération et, cas échéant, des cantons et autres collectivités et corporations publiques suisses et françaises;
+d) les contributions des compagnies aériennes et d'autres organismes publics ou privés;
+e) les dons et legs;
+f) les revenus de ses fonds propres.
+2 Les recettes faisant l'objet d'une affectation par l'autorité fédérale ou par toute autre autorité compétente sont comptabilisées séparément pour assurer le respect de leur affectation.
+Art. 21 Exonération fiscale
+L'établissement est exempt des impôts cantonaux et communaux.
+
+Chapitre IV Commission consultative pour la lutte contre les nuisances dues au trafic aérien
+Art. 22 Principe
+Il est institué une commission consultative pour la lutte contre les nuisances dues au trafic aérien (ci-après : commission consultative).
+Art. 23 Buts en général
+1 La commission consultative a pour but de permettre les échanges d'informations et la concertation nécessaires entre l'établissement, les communes riveraines, les associations de
+protection de l'environnement et les utilisateurs, soit en particulier les compagnies aériennes.
+2 Elle veille à ce que l'établissement tienne compte, dans son activité, des objectifs de protection de l'environnement conformément à l'article 2, alinéa 2.
+3 Elle donne son avis sur le bilan écologique de l'aéroport.
+4 Elle présente chaque année au conseil d'administration un rapport sur ses activités.
+
+Art. 24 Lutte contre le bruit
+La commission consultative doit en particulier donner des avis sur toutes questions concernant le bruit provoqué par les aéronefs utilisant l'aéroport international de Genève ou
+survolant le canton, conformément à l'article 93 de l'ordonnance fédérale sur la navigation aérienne, du 14 novembre 1973 (ONA).
+Art. 25 Composition
+1 La commission se compose :
+a) du directeur général de l'aéroport et du chef de service chargé des questions d'environnement;
+b) d'un représentant du département de l'économie, de l'emploi et des affaires extérieures;
+c) d'un représentant du département de l'aménagement, de l'équipement et du logement;
+d) d'un représentant de l'office cantonal de l'environnement;
+e) de cinq représentants des communes genevoises sur le territoire desquelles s'étendent les zones de bruit de l'aéroport international de Genève, proposés par l'Association des
+communes genevoises;
+f) d'un représentant des communes françaises concernées, proposé par la sous-préfecture de Gex;
+g) de deux représentants des associations de protection de l'environnement;
+h) d'un représentant des riverains de l'aéroport international de Genève;
+i) du directeur régional de « Swisscontrol », services de la navigation aérienne;
+j) d'un représentant de Swissair et d'un représentant des compagnies aériennes étrangères utilisant l'aéroport;
+k) d'un professionnel de la navigation aérienne (pilote de ligne);
+l) d'un représentant de l'aviation générale;
+m) d'un architecte ou ingénieur acousticien.
+2 Les membres indiqués sous lettres e à l sont désignés par le Conseil d'Etat sur proposition des organismes et associations intéressées.
+Art. 26 Nomination et durée du mandat
+Les membres sont nommés par le Conseil d'Etat pour une période de 4 ans; leur mandat est renouvelable.
+Art. 27 Présidence
+1 La commission est présidée par le directeur général de l'aéroport ou, en son absence, par le chef de service chargé de l'environnement.
+Secrétariat
+
+2 Le secrétariat de la commission est assuré par la direction de l'aéroport.
+Art. 28 Sous-commissions
+1 La commission peut se subdiviser en sous-commissions pour l'étude de certaines questions spécifiques.
+2 Les sous-commissions font rapport à la commission plénière qui est seule habilitée à exprimer les avis prévus aux articles 23 et 24.
+Art. 29 Experts
+1 La commission peut s'adjoindre le concours d'experts permanents ou pour l'étude des questions spécifiques.
+2 Le conseil de direction détermine les conditions de leur collaboration.
+3 La commission peut également entendre des représentants des groupements intéressés.
+
+Chapitre V Exploitation
+Art. 30 En général
+L'établissement prend, sous réserve des compétences réservées au Conseil d'Etat et au Grand Conseil par la présente loi, toutes les mesures propres à remplir la mission qui lui est
+assignée par l'article 2 et veille au respect de la législation fédérale relative à la navigation aérienne et à l'exploitation d'aéroports ouverts au public, ainsi qu'aux dispositions spécifiques
+de la concession fédérale.
+Art. 31 Locations
+L'établissement peut donner en location les locaux techniques, administratifs et commerciaux, faisant partie des biens immobiliers de l'Etat sis dans le périmètre aéroportuaire, et dont il
+n'a pas lui-même l'usage.
+Art. 32 Entretien
+L'établissement assure l'entretien et l'adaptation des biens et équipements qui sont mis à sa disposition conformément à l'article 4.
+Art. 33 Investissements
+1 L'établissement décide des investissements dont il assure lui-même le financement, par ses ressources ou par l'emprunt.
+2 L'approbation du Conseil d'Etat est requise lorsqu'un tel investissement est décidé hors budget.
+3 L'établissement peut faire appel à un investisseur privé, constitué en société de financement et de construction. L'approbation du Conseil d'Etat est requise.
+4 L'approbation du Grand Conseil est requise :
+a) lorsque la réalisation d'un bâtiment ou d'un équipement implique un financement total ou partiel par l'impôt et de manière générale par les finances publiques cantonales;
+b) lorsqu'un bâtiment ou un équipement doit être implanté en tout ou en partie en dehors du périmètre aéroportuaire.
+Art. 34 Emprunts
+L'établissement peut contracter lui-même et à son propre nom des emprunts destinés au financement des investissements de sa compétence.
+
+Chapitre VI Comptabilité et finances
+Art. 35 En général
+L'établissement tient une comptabilité selon les normes comptables internationales (IAS). (3)
+Art. 36 Charges financières
+1 En contrepartie de la mise à disposition par l'Etat des biens immobiliers et équipements lui appartenant en vue de l'exploitation de l'aéroport, l'établissement assure la charge des frais
+financiers, soit les intérêts et amortissements encourus par l'Etat à leur sujet, y compris - conformément aux obligations résultant de l'article 40 - les indemnités que l'Etat serait appelé à
+payer à des riverains de l'aéroport en raison des nuisances qu'ils pourraient subir du fait de l'exploitation de ce dernier.(4)
+2 De même, l'établissement assume l'amortissement de ses biens propres.
+Art. 37 Réserve générale
+1 Le 50% au plus du solde le cas échéant disponible, après paiement des charges mentionnées à l'article 36, est attribué à la réserve générale de l'établissement.
+2 Le bénéfice de l'établissement après attribution prévue à l'alinéa 1 est versé à l'Etat.
+Art. 38 Compétences du Conseil d'Etat
+Les budgets, approuvés par le conseil d'administration, sont transmis au Conseil d'Etat, avant le 15 septembre de chaque année. Les comptes rendus le sont avant le 15 juin suivant
+l'exercice clôturé. Ces documents sont accompagnés de rapports explicatifs. Le Conseil d'Etat se prononce sur ces documents dans les deux mois après réception.
+
+Chapitre VII Dissolution
+Art. 39 Liquidation des biens
+1 La dissolution, le mode de liquidation de l'établissement et la désignation des liquidateurs ne peuvent être décidés que par le Grand Conseil.
+2 Le produit net de la liquidation revient à l'Etat de Genève.
+
+Chapitre VIII Dispositions transitoires
+Art. 40 Transfert des droits et obligations
+A l'exception de sa qualité de propriétaire immobilier dans le périmètre aéroportuaire, l'ensemble des droits et obligations de l'Etat de Genève relatifs à l'aéroport tels que notamment
+contrats, tarifs et taxes à percevoir ou à payer, sont transférés de plein droit à l'établissement au moment de l'entrée en vigueur de la présente loi.
+Art. 41 Transfert du personnel
+Droits acquis du personnel
+
+1 Le personnel travaillant à l'aéroport de Cointrin au sein du département de l'économie, de l'emploi et des affaires extérieures au moment de l'entrée en vigueur de la présente loi est
+transféré de plein droit à l'établissement, avec les droits économiques et les conditions de travail acquis au moment du transfert.
+
+Opposition au transfert
+
+2 Si un membre du personnel s'oppose expressément à son transfert, pour un motif reconnu valable, l'office du personnel de l'Etat s'efforce de le replacer aux meilleures conditions
+possibles, notamment au sein de l'administration cantonale ou d'autres établissements publics du canton.
+Caisse de pension
+
+3 Le personnel transféré à l'établissement peut rester affilié à la Caisse de prévoyance du personnel enseignant de l'instruction publique et des fonctionnaires de l'administration du
+canton de Genève (CIA). Le personnel engagé ultérieurement par l'établissement peut également y être affilié.
+Art. 42 Clause abrogatoire
+La loi du 10 mars 1956, instituant une commission consultative de l'aéroport de Genève-Cointrin, est abrogée.
+
+RSG
+
+Intitulé
+
+H 3 25
+
+L sur l'aéroport international de Genève
+
+Date d'adoption
+
+Entrée en vigueur
+
+10.06.1993
+
+01.01.1994
+
+28.04.1994
+19.12.1997
+17.12.199827.02.1999
+10.06.199931.07.1999
+
+25.06.1994
+07.02.1997
+
+Modifications :
+1. n.t. : dénomination du département (25/1c)
+2. n.t. : 7/1a, 7/1h, 7/2
+3. n.t. : 35
+4. n.t. : 36/1
+
+Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
