@@ -4,8 +4,8 @@ sr: "632.421.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/192"
 title: "Ordonnance du 8 mars 2002 sur les droits de douane applicables aux marchandises dans le trafic avec l'AELE et la CE (Ordonnance sur le libre-échange)"
 lang: "fr"
-version: "2002-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/192/20020601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-192-20020601-fr-pdf-a.pdf"
+version: "2003-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/192/20030401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-192-20030401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance
 sur les droits de douane applicables aux marchandises
 dans le trafic avec l’AELE et la CE
 (Ordonnance sur le libre-échange)
-du 8 mars 2002 (Etat le 4 juin 2002)
+du 8 mars 2002 (Etat le 25 mars 2003)
 
 Le Conseil fédéral suisse,
 vu l’art. 3 de la loi fédérale du 25 juin 1982 sur les mesures économiques
@@ -337,13 +337,13 @@ RS 0.632.31
 
 Régime tarfaire selon les accords avec la CEE et la CECA
 
-Annexe 1
+Annexe 122
 (art. 1)
-No du tarif22
+Numéro de tarif 23
 
-Taux préférentiel en fr. par 100 kg brut
-pour les Etats CE
-applicable tel que
+Droit de douane préférentiel en fr. par 100 kg brut
+Etats de la CE
+applicable
 
 0101. 1011
 9091
@@ -374,11 +374,9 @@ applicable tel que
 1090
 9019/
 0508. 0010
-0508. 0099/
-0510. 0000
 22
-
 23
+
 24
 25
 26
@@ -386,21 +384,22 @@ applicable tel que
 28
 29
 30
+31
 
 6
 
-pour les Etats AELE
-Taux normal moins applicable tel que
+Etats de l’AELE
+Tarif normal moins applicable
 
-Taux normal moins
+Tarif normal moins
 
 exempt
 10.—
 exempt
 
-23
-
 24
+
+25
 
 10.—
 10.—
@@ -411,30 +410,31 @@ exempt
 10.—
 9.—
 
-25
 26
 27
+28
 
-em28
+em29
 100.—
 
 exempt
 em
 100.—
 
+31
+
+exempt
+exempt
+exempt
+exempt
+exempt
+
 30
 
 exempt
-exempt
-exempt
-exempt
-exempt
 
-29
-
-exempt
-exempt
-
+Mise à jour selon le ch. 4 de l'annexe à l'O du 26 fév. 2003, en vigueur depuis le
+1er avril 2003 (RO 2003 529).
 Textes relatifs aux numéros indiqués dans la colonne No du tarif: v. RS 632.10 annexe ou
 dans le Tarif général suisse (publié sur Internet à l’adresse www.douane.admin.ch) ou
 dans le Tarif d’usage des douanes suisses D. 3 (disponible auprès de la Direction générale
@@ -456,12 +456,13 @@ dans les limites d’une quantité annuelle selon l’annexe 2 = exempt
 
 Ordonnance sur le libre-échange
 
-No du tarif
+Numéro de tarif
 
-Taux préférentiel en fr. par 100 kg brut
-pour les Etats CE
-applicable tel que
+Droit de douane préférentiel en fr. par 100 kg brut
+Etats de la CE
 
+0508. 0099/
+0510. 0000
 0602. 1000
 2011/2049
 2051/2059
@@ -511,12 +512,18 @@ applicable tel que
 6011
 9050
 0710. 4000
-8090
-31
 32
 
-pour les Etats AELE
-Taux normal moins applicable tel que
+Etats de l’AELE
+
+applicable
+
+Tarif normal moins applicable
+
+exempt
+
+exempt
+exempt
 
 exempt
 
@@ -527,24 +534,20 @@ exempt
 exempt
 
 exempt
-
-exempt
-
-exempt
 exempt
 exempt
 
 exempt
+
+32
+31
+31
 
 31
 31
 31
 
-31
-31
-31
-
-Taux normal moins
+Tarif normal moins
 
 exempt
 exempt
@@ -603,23 +606,22 @@ em
 em
 
 31
-32
 
 dans les limites d’une quantité annuelle selon l’annexe 2 = exempt
-ex 0710.8090: champignons = exempt
 
 7
 
 632.421.0
 
-No du tarif
+Numéro de tarif
 
 Régime tarfaire selon les accords avec la CEE et la CECA
 
-Taux préférentiel en fr. par 100 kg brut
-pour les Etats CE
-applicable tel que
+Droit de douane préférentiel en fr. par 100 kg brut
+Etats de la CE
+applicable
 
+8090
 0711. 2000
 9000
 0712. 9081/9089
@@ -661,7 +663,6 @@ applicable tel que
 1501. 0018/0019
 0028/0029
 1502. 0091/0099
-
 33
 34
 35
@@ -671,71 +672,74 @@ applicable tel que
 39
 40
 41
+42
 
 8
 
-34
+Etats de l’AELE
+Tarif normal moins applicable
 
-pour les Etats AELE
-Taux normal moins applicable tel que
-
-Taux normal moins
+Tarif normal moins
 
 33
-34
 35
 
-exempt
-exempt
-exempt
-36
-
-exempt
-
+34
+34
 36
 
 exempt
 exempt
-
-37
-37
+exempt
 37
 
 exempt
-exempt
+
+36
 
 exempt
 exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
+
 38
+37
+37
+
+exempt
+exempt
+
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
 39
-
-exempt
-
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-
 40
-40
+
+exempt
+
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+
 41
+40
+42
 
+ex 0710.8090: champignons = exempt
 ex 0711.2000: noires = exempt
 ex 0711.9000: maïs doux = fr. 3.—
 ex 0712.9081/9089: aulx non mélangés = exempt
@@ -750,11 +754,11 @@ ex 1502.0091/0099: produits pour usages techniques = exempt
 
 Ordonnance sur le libre-échange
 
-No du tarif
+Numéro de tarif
 
-Taux préférentiel en fr. par 100 kg brut
-pour les Etats CE
-applicable tel que
+Droit de douane préférentiel en fr. par 100 kg brut
+Etats de la CE
+applicable
 
 1504. 1010
 1098/1099
@@ -788,7 +792,7 @@ applicable tel que
 1604. 1100/
 1605. 9000
 1702. 5000
-9029
+9024
 1704. 1010/1030
 9010/9031
 9032
@@ -796,7 +800,6 @@ applicable tel que
 1803. 1000/
 1805. 0000
 
-42
 43
 44
 45
@@ -805,10 +808,10 @@ applicable tel que
 48
 49
 
-pour les Etats AELE
-Taux normal moins applicable tel que
+Etats de l’AELE
+Tarif normal moins applicable
 
-Taux normal moins
+Tarif normal moins
 
 exempt
 exempt
@@ -816,32 +819,32 @@ exempt
 exempt
 exempt
 exempt
-
-42
-
-54.55
-77.75
-54.55
-77.75
 
 43
+
+54.55
+77.75
+54.55
+77.75
+
+44
 
 12.—
 exempt
 exempt
+47
 46
 46
-46
-
-44
 
 45
+
+46
 46
 46
 46
 
 5.—
-47
+48
 47
 
 exempt
@@ -851,27 +854,21 @@ exempt
 exempt
 exempt
 
-48
-
-exempt
-
-exempt
-exempt
-
 49
 
-49
-
+exempt
+exempt
 em
 em
+em
 
+exempt
+exempt
+exempt
 em
 em
 exempt
 em
-
-em
-
 exempt
 
 ex 1506.0091/0099: produits pour usages techniques = exempt
@@ -885,19 +882,18 @@ ex 1516.2010/2099: huile de ricin hydrogénée (résine opal) = exempt
 ex 1518.0098/0099: linoxyne = exempt
 ex 1603.0000: extraits de viande de baleine, extraits et jus de crustacés, de mollusques ou
 d’autres invertébrés aquatiques, jus de poissons = exempt
-ex 1702.9029: maltose, chimiquement pur = exempt
 
 9
 
 632.421.0
 
-No du tarif
+Numéro de tarif
 
 Régime tarfaire selon les accords avec la CEE et la CECA
 
-Taux préférentiel en fr. par 100 kg brut
-pour les Etats CE
-applicable tel que
+Droit de douane préférentiel en fr. par 100 kg brut
+Etats de la CE
+applicable
 
 1806. 1010/1020
 2011/2019
@@ -994,10 +990,10 @@ em
 
 54
 
-pour les Etats AELE
-Taux normal moins applicable tel que
+Etats de l’AELE
+Tarif normal moins applicable
 
-Taux normal moins
+Tarif normal moins
 
 em
 em
@@ -1049,11 +1045,11 @@ ex 2004.9049: artichauts = fr. 24.50
 
 Ordonnance sur le libre-échange
 
-No du tarif
+Numéro de tarif
 
-Taux préférentiel en fr. par 100 kg brut
-pour les Etats CE
-applicable tel que
+Droit de douane préférentiel en fr. par 100 kg brut
+Etats de la CE
+applicable
 
 2005. 2011/2012
 6010/6090
@@ -1142,10 +1138,10 @@ exempt
 em
 exempt
 
-pour les Etats AELE
-Taux normal moins applicable tel que
+Etats de l’AELE
+Tarif normal moins applicable
 
-Taux normal moins
+Tarif normal moins
 
 em
 exempt
@@ -1198,13 +1194,13 @@ fr. 10.—
 
 632.421.0
 
-No du tarif
+Numéro de tarif
 
 Régime tarfaire selon les accords avec la CEE et la CECA
 
-Taux préférentiel en fr. par 100 kg brut
-pour les Etats CE
-applicable tel que
+Droit de douane préférentiel en fr. par 100 kg brut
+Etats de la CE
+applicable
 
 9029
 9030
@@ -1258,10 +1254,10 @@ em
 exempt
 64
 
-pour les Etats AELE
-Taux normal moins applicable tel que
+Etats de l’AELE
+Tarif normal moins applicable
 
-Taux normal moins
+Tarif normal moins
 
 exempt
 exempt
@@ -1338,11 +1334,11 @@ oeufs = fr. 45.—
 
 Ordonnance sur le libre-échange
 
-No du tarif
+Numéro de tarif
 
-Taux préférentiel en fr. par 100 kg brut
-pour les Etats CE
-applicable tel que
+Droit de douane préférentiel en fr. par 100 kg brut
+Etats de la CE
+applicable
 
 2307. 0000
 2309. 1010
@@ -1396,10 +1392,10 @@ applicable tel que
 75
 76
 
-pour les Etats AELE
-Taux normal moins applicable tel que
+Etats de l’AELE
+Tarif normal moins applicable
 
-Taux normal moins
+Tarif normal moins
 
 exempt
 exempt
@@ -1501,13 +1497,12 @@ ex 3505.1010: amidons estérifiés ou éthérifiés = fr. 6.—, autres fr. 1.20
 
 632.421.0
 
-No du tarif
+Numéro de tarif
 
 Régime tarfaire selon les accords avec la CEE et la CECA
 
-Taux préférentiel en fr. par 100 kg brut
-pour les Etats CE
-applicable tel que
+Droit de douane préférentiel en fr. par 100 kg brut
+Etats de la CE
 
 1290
 1300
@@ -1531,15 +1526,18 @@ applicable tel que
 
 14
 
-pour les Etats AELE
-Taux normal moins applicable tel que
+Etats de l’AELE
 
-Taux normal moins
+applicable
+
+Tarif normal moins applicable
+
+exempt
 
 exempt
 exempt
 
-exempt
+Tarif normal moins
 
 –.50
 exempt
