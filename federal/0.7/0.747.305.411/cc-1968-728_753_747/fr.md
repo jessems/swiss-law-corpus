@@ -4,8 +4,8 @@ sr: "0.747.305.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/1968/728_753_747"
 title: "Convention internationale du 5 avril 1966 sur les lignes de charge (avec annexes)"
 lang: "fr"
-version: "2003-09-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/728_753_747/20030925/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1968-728_753_747-20030925-fr-pdf-a.pdf"
+version: "2005-03-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/728_753_747/20050311/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1968-728_753_747-20050311-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,12 +20,13 @@ Approuvée par l’Assemblée fédérale le 12 mars 19681
 Instrument d’approbation déposé par la Suisse le 23 avril 1968
 Entrée en vigueur pour la Suisse le 23 juillet 19682
 
-(Etat le 13 janvier 2004)
+(Etat le 26 avril 2005)
 
 Les Gouvernements contractants,
 désireux d’établir des principes et des règles uniformes en ce qui concerne les limites autorisées pour l’immersion des navires effectuant des voyages internationaux,
 en raison de la nécessité d’assurer la sécurité de la vie humaine et des biens en mer;
-considérant que le meilleur moyen de parvenir à ces fins est de conclure une Convention;
+considérant que le meilleur moyen de parvenir à ces fins est de conclure une
+Convention;
 sont convenus des dispositions suivantes:
 Art. 1
 
@@ -42,8 +43,8 @@ Définitions
 
 Pour l’application de la présente Convention, sauf disposition contraire expresse:
 1. Le terme «règles» désigne les règles figurant en annexe de la présente Convention.
-2. Le terme «Administration» désigne le gouvernement de l’Etat dont le navire bat le
-pavillon.
+2. Le terme «Administration» désigne le gouvernement de l’Etat dont le navire bat
+le pavillon.
 3. Le terme «approuvé» signifie approuvé par l’Administration.
 
 RO 1968 753; FF 1967 II 1189
@@ -66,10 +67,11 @@ inversement. A cet égard, tout territoire dont les relations internationales so
 trouve dans un état d’avancement équivalent, à la date ou postérieurement à la date
 d’entrée en vigueur de la présente Convention pour chaque Gouvernement contractant.
 7. L’expression «navire existant» désigne un navire qui n’est pas un navire neuf.
-8. La «longueur» utilisée est égale à 96 pour cent de la longueur totale de la flottaison située à une distance au-dessus de la quille égale à 85 pour cent du creux minimum sur quille mesuré depuis le dessus de quille ou à la distance entre la face avant
-de l’étrave et l’axe de la mèche du gouvernail à cette flottaison si cette valeur est
-supérieure. Dans les navires conçus pour naviguer avec une quille inclinée, la flottaison à laquelle la longueur est mesurée doit être parallèle à la flottaison en charge
-prévue.
+8. La «longueur» utilisée est égale à 96 % de la longueur totale de la flottaison située à une distance au-dessus de la quille égale à 85 % du creux minimum sur quille
+mesuré depuis le dessus de quille ou à la distance entre la face avant de l’étrave et
+l’axe de la mèche du gouvernail à cette flottaison si cette valeur est supérieure. Dans
+les navires conçus pour naviguer avec une quille inclinée, la flottaison à laquelle la
+longueur est mesurée doit être parallèle à la flottaison en charge prévue.
 Art. 3
 
 Dispositions générales
@@ -77,7 +79,8 @@ Dispositions générales
 1. Aucun navire soumis aux prescriptions de la présente Convention ne doit prendre
 la mer pour un voyage international après la date d’entrée en vigueur de la présente
 Convention s’il n’a été soumis à une visite, marqué et pourvu d’un Certificat international de franc-bord (1966) ou, s’il y a lieu, d’un Certificat international
-d’exemption pour le franc-bord conformément aux dispositions de la présente Convention.
+d’exemption pour le franc-bord conformément aux dispositions de la présente
+Convention.
 2. Aucune disposition de la présente Convention n’interdit à une Administration
 d’assigner à un navire un franc-bord supérieur au franc-bord minimal déterminé
 conformément aux dispositions de l’Annexe I.
@@ -92,7 +95,8 @@ Navires immatriculés dans les pays dont le gouvernement est un Gouvernement con
 
 b.
 
-Navires immatriculés dans les territoires auxquels s’étend la présente Convention en vertu de l’article 32;
+Navires immatriculés dans les territoires auxquels s’étend la présente
+Convention en vertu de l’art. 32;
 
 c.
 
@@ -103,9 +107,9 @@ est un Gouvernement contractant.
 
 2
 
-Lignes de charge – conv.
-
 0.747.305.411
+
+Lignes de charge
 
 3. Les règles qui font l’objet de l’Annexe I sont spécialement établies pour les navires neufs.
 4. Les navires existants qui ne satisfont pas entièrement aux dispositions des règles
@@ -113,8 +117,11 @@ faisant l’objet de l’Annexe I ou d’une partie d’entre elles doivent au m
 aux prescriptions correspondantes moins rigoureuses que l’Administration appliquait
 aux navires effectuant des voyages internationaux avant l’entrée en vigueur de la
 présente Convention; en aucun cas il ne peut être exigé une augmentation de leur
-franc-bord. Pour bénéficier d’une réduction du franc-bord tel qu’il était fixé antérieurement, ces navires doivent remplir toutes les conditions imposées par la présente Convention.
-5. Les règles faisant l’objet de l’Annexe II s’appliquent aux navires neufs et aux navires existants visés par les dispositions de la présente Convention.
+franc-bord. Pour bénéficier d’une réduction du franc-bord tel qu’il était fixé
+antérieurement, ces navires doivent remplir toutes les conditions imposées par la
+présente Convention.
+5. Les règles faisant l’objet de l’Annexe II s’appliquent aux navires neufs et aux
+navires existants visés par les dispositions de la présente Convention.
 Art. 5
 
 Exceptions
@@ -164,22 +171,25 @@ de deux ou de plusieurs Etats, ils peuvent être exemptés par l’Administratio
 l’application des dispositions de la présente Convention, sous réserve qu’ils s’en
 tiennent strictement à de tels voyages, et que les gouvernements des Etats dans lesquels sont situés ces ports jugent que le caractère abrité ou les conditions du parcours entre ces ports ne justifient pas ou ne permettent pas l’application des dispositions de la présents Convention à des navires effectuant de tels voyages.
 2. Une Administration peut exempter tout navire qui présente certaines caractéristiques nouvelles de l’application de toute disposition de la présente Convention qui
-risquerait d’entraver sérieusement les recherches visant à améliorer ces caractéristiques ainsi que leur mise en œuvre à bord des navires effectuant des voyages interna3
+risquerait d’entraver sérieusement les recherches visant à améliorer ces caractéristiques ainsi que leur mise en œuvre à bord des navires effectuant des voyages inter3
 
 0.747.305.411
 
 Navigation
 
-tionaux. Il faut cependant que ce navire satisfasse aux prescriptions que
+nationaux. Il faut cependant que ce navire satisfasse aux prescriptions que
 l’Administration, eu égard au service auquel le navire est destiné, estime suffisantes
 pour assurer la sécurité générale du navire et qui sont jugées acceptables par les
 gouvernements des Etats dans lesquels le navire est appelé à se rendre.
-3. L’Administration accordant une telle exemption en vertu des dispositions des paragraphes 1 et 2 du présent article en communique à l’Organisation intergouvernementale consultative de la navigation maritime (dénommée ci-après «L’Organisation») les détails et les motifs que l’Organisation communique aux autres Gouvernements contractants pour information.
-4. Si, par suite de circonstances exceptionnelles, un navire qui normalement
-n’effectue pas de voyages internationaux est amené à entreprendre un voyage international isolé, il peut être exempté par l’Administration d’une ou de plusieurs des
-dispositions de la présents Convention, sous réserve qu’il satisfasse à des conditions
-que l’Administration estime suffisantes pour assurer sa sécurité au cours du voyage
-qu’il entreprend.
+3. L’Administration accordant une telle exemption en vertu des dispositions des
+par. 1 et 2 du présent article en communique à l’Organisation intergouvernementale
+consultative de la navigation maritime (dénommée ci-après «L’Organisation») les
+détails et les motifs que l’Organisation communique aux autres Gouvernements
+contractants pour information.
+4. Si, par suite de circonstances exceptionnelles, un navire qui normalement n’effectue pas de voyages internationaux est amené à entreprendre un voyage international
+isolé, il peut être exempté par l’Administration d’une ou de plusieurs des dispositions de la présents Convention, sous réserve qu’il satisfasse à des conditions que
+l’Administration estime suffisantes pour assurer sa sécurité au cours du voyage qu’il
+entreprend.
 Art. 7
 
 Force majeure
@@ -198,18 +208,17 @@ Equivalences
 matériaux, de dispositifs ou d’appareils, ou le recours à des dispositions particulières, qui diffèrent de ce qui est prescrit par la présente Convention, à condition de
 s’être assurée par des essais, ou de toute autre façon, que ces installations, matériaux, dispositifs, appareils ou dispositions sont au moins aussi efficaces que ceux
 qui sont prescrits par la présente Convention.
-2. Toute Administration qui autorise ainsi une installation, un matériau, un dispositif
-ou un appareil, ou encore le recours à des dispositions particulières qui diffèrent de
-ci qui est prescrit par la présente Convention, en communique les caractéristiques à
-l’Organisation, avec un rapport sur les essais effectués, pour diffusion aux Gouvernements contractants.
+2. Toute Administration qui autorise ainsi une installation, un matériau, un dispositif ou un appareil, ou encore le recours à des dispositions particulières qui diffèrent
+de ci qui est prescrit par la présente Convention, en communique les caractéristiques
+à l’Organisation, avec un rapport sur les essais effectués, pour diffusion aux Gouvernements contractants.
 
 4
 
-Lignes de charge – conv.
+0.747.305.411
+
+Lignes de charge
 
 Art. 9
-
-0.747.305.411
 
 Approbation à des fins expérimentales
 
@@ -232,24 +241,25 @@ Art. 11
 Zones et régions
 
 1. Un navire auquel s’applique la présente Convention doit se conformer aux dispositions applicables à ce navire dans les zones et régions décrites à l’Annexe II.
-2. Un port situé à la limite de deux zones ou régions adjacentes est considéré comme
-étant situé à l’intérieur de la zone ou de la région d’où arrive le navire ou vers laquelle il se dirige.
+2. Un port situé à la limite de deux zones ou régions adjacentes est considéré
+comme étant situé à l’intérieur de la zone ou de la région d’où arrive le navire ou
+vers laquelle il se dirige.
 Art. 12
 
 Immersion
 
-1. Sauf dans les cas prévus aux paragraphes 2 et 3 du présent article, les lignes de
-charge appropriées, marquées sur le bordé du navire et correspondant à la saison de
-l’année et à la zone ou à la région dans laquelle peut se trouver le navire, ne doivent
-être immergées à aucun moment lorsque le navire prend la mer, pendant le voyage et
-à l’arrivée.
+1. Sauf dans les cas prévus aux par. 2 et 3 du présent article, les lignes de charge
+appropriées, marquées sur le bordé du navire et correspondant à la saison de l’année
+et à la zone ou à la région dans laquelle peut se trouver le navire, ne doivent être
+immergées à aucun moment lorsque le navire prend la mer, pendant le voyage et à
+l’arrivée.
 2. Quand un navire se déplace en eau douce de densité égale à un, la ligne de charge
 appropriée peut être immergée à une profondeur correspondant à la correction pour
 eau douce indiquée dans le Certificat international de franc-bord (1966). Quand la
 densité de l’eau n’est pas égale à un, la correction est proportionnelle à la différence
 entre 1,025 et la densité réelle.
-3. Lorqu’un navire part d’un port situé sur une rivière ou dans des eaux intérieures, il
-est permis d’augmenter le chargement du navire d’une quantité correspondant au
+3. Lorqu’un navire part d’un port situé sur une rivière ou dans des eaux intérieures,
+il est permis d’augmenter le chargement du navire d’une quantité correspondant au
 poids du combustible et de toute autre matière consommable nécessaire à ses besoins
 entre le point de départ et la mer.
 
@@ -296,32 +306,34 @@ modifications de nature à influer sur les calculs servant à déterminer la pos
 (iii) les sabords de décharge
 (iv) les moyens d’accès aux locaux de l’équipage.
 
-2. Les inspections périodiques auxquelles il est fait référence à l’alinéa c du paragraphe 1 ci-dessus sont mentionnées sur le Certificat international de franc-bord (1966),
-ainsi que sur le Certificat international d’exemption pour le franc-bord accordé aux
-navires en application des dispositions de l’article 6, paragraphe 2 de la présente
+2. Les inspections périodiques auxquelles il est fait référence à l’alinéa c du
+paragraphe 1 ci-dessus sont mentionnées sur le Certificat international de franc-bord
+(1966), ainsi que sur le Certificat international d’exemption pour le franc-bord accordé aux navires en application des dispositions de l’art. 6, par. 2 de la présente
 Convention.
 Art. 15
 
 Maintien en état après les visites
 
-Après l’une quelconque des visites prévues à l’article 14, aucun changement ne doit
+Après l’une quelconque des visites prévues à l’art. 14, aucun changement ne doit
 être apporté sans autorisation de l’Administration à la structure, aux aménagements,
 aux équipements, aux matériaux ou aux échantillons ayant fait l’objet de la visite.
 
 6
 
-Lignes de charge – conv.
+0.747.305.411
+
+Lignes de charge
 
 Art. 16
-
-0.747.305.411
 
 Délivrance des certificats
 
 1. Un Certificat international de franc-bord (1966) est délivré à tout navire qui a été
 visé et marqué conformément aux dispositions de la présente Convention.
-2. Un Certificat international d’exemption pour le franc-bord sera délivré à tout navire auquel il aura été accordé une exemption en vertu des dispositions du paragraphe 2 ou du paragraphe 4 de l’article 6.
-3. Ces certificats sont délivrés, soit par l’Administration, soit par un agent ou un organisme dûment autorisé par elle. Dans tous les cas, l’Administration assume la
+2. Un Certificat international d’exemption pour le franc-bord sera délivré à tout navire auquel il aura été accordé une exemption en vertu des dispositions du par. 2 ou
+du par. 4 de l’art. 6.
+3. Ces certificats sont délivrés, soit par l’Administration, soit par un agent ou un
+organisme dûment autorisé par elle. Dans tous les cas, l’Administration assume la
 pleine responsabilité du certificat.
 4. Nonobstant toute autre disposition de la présente Convention, tout certificat international de franc-bord qui est en cours de validité lors de l’entrée en vigueur de la
 présente Convention pour le gouvernement de l’Etat dont le navire bat le pavillon,
@@ -332,15 +344,15 @@ Art. 17
 
 Délivrance d’un certificat par un autre gouvernement
 
-1. Un Gouvernement contractant peut, à la requête d’un autre Gouvernement contractant, faire visiter un navire et, s’il estime que les dispositions de la présente
+1. Un Gouvernement contractant peut, à la requête d’un autre Gouvernement
+contractant, faire visiter un navire et, s’il estime que les dispositions de la présente
 Convention sont observées, il délivre au navire un Certificat international de francbord (1966) ou en autorise la délivrance, conformément à la présente Convention.
 2. Une copie du certificat, une copie du rapport de visite établi pour le calcul des
 francs-bords et une copie de ces calculs sont remises dés que possible au gouvernement qui a fait la demande.
 3. Un certificat ainsi délivré doit comporter une déclaration établissant qu’il est délivré à la requête du gouvernement de l’Etat dont le navire bat ou battra le pavillon; il
 a la même valeur et est reconnu dans les mêmes conditions qu’un certificat délivré
-en application de l’article 16.
-4. Aucun Certificat international de franc-bord (1966) ne doit être délivré à un navire
-qui bat le pavillon d’un Etat dont le gouvernement n’est pas un Gouvernement
+en application de l’art. 16.
+4. Aucun Certificat international de franc-bord (1966) ne doit être délivré à un navire qui bat le pavillon d’un Etat dont le gouvernement n’est pas un Gouvernement
 contractant.
 Art. 18
 
@@ -349,9 +361,8 @@ Forme des certificats
 1. Les certificats sont établis dans la langue ou les langues officielles de l’Etat qui
 les délivre. Si la langue utilisée n’est ni l’anglais ni le français, le texte comprend
 une traduction dans l’une de ces langues.
-2. Les certificats sont conformes aux modèles figurant à l’Annexe III. La disposition
-typographique de chaque modèle de certificat est exactement reproduite dans tout
-certificat délivré ou dans toute copie certifiée conforme.
+2. Les certificats sont conformes aux modèles figurant à l’Annexe III. La disposition typographique de chaque modèle de certificat est exactement reproduite dans
+tout certificat délivré ou dans toute copie certifiée conforme.
 
 7
 
@@ -365,12 +376,13 @@ Durée de validité des certificats
 1. Le Certificat international de franc-bord (1966) est délivré pour une période dont
 la durée est fixée par l’Administration, sans que cette durée puisse excéder cinq ans
 à compter de la date de délivrance.
-2. Si, après la visite périodique prévue à l’alinéa b du paragraphe 1 de l’article 14, il
-ne peut être délivré de nouveau certificat au navire avant l’expiration du certificat
-initial, l’agent ou l’organisme qui effectue la visite peut proroger la validité dudit
-certificat pour une période qui ne doit pas excéder cinq mois. Cette prorogation est
-consignée sur le certificat et elle n’est accordée que si aucune modification de nature
-à affecter le franc-bord n’a été apportée à la structure, aux équipements, aux aménagements, aux matériaux ou aux échantillons.
+2. Si, après la visite périodique prévue à l’al. b du par. 1 de l’art. 14, il ne peut être
+délivré de nouveau certificat au navire avant l’expiration du certificat initial, l’agent
+ou l’organisme qui effectue la visite peut proroger la validité dudit certificat pour
+une période qui ne doit pas excéder cinq mois. Cette prorogation est consignée sur le
+certificat et elle n’est accordée que si aucune modification de nature à affecter le
+franc-bord n’a été apportée à la structure, aux équipements, aux aménagements, aux
+matériaux ou aux échantillons.
 3. Le Certificat international de franc-bord (1966) est annulé par l’Administration
 dans l’un des cas suivants:
 a.
@@ -381,13 +393,13 @@ importance telle qu’il devient nécessaire de lui assigner un franc-bord plus
 
 b.
 
-Si les installations et dispositifs mentionnés à l’alinéa c du paragraphe 1 de
-l’article 14 ne sont pas maintenus en état de bon fonctionnement;
+Si les installations et dispositifs mentionnés à l’al. c du par. 1 de l’art. 14 ne
+sont pas maintenus en état de bon fonctionnement;
 
 c.
 
 Si le certificat ne comporte pas de visa établissant que le navire a été soumis
-à l’inspection prévue à l’alinéa c du paragraphe 1 de l’article 14;
+à l’inspection prévue à l’al. c du par. 1 de l’art. 14;
 
 d.
 
@@ -397,19 +409,16 @@ présente plus la sécurité voulue.
 4. a.
 
 La durée de validité d’un Certificat international d’exemption pour le francbord délivré par une Administration à un navire bénéficiant des dispositions
-du paragraphe 2 de l’article 6 ne doit pas excéder cinq ans à partir de la date
-de la délivrance. Ce certificat est soumis à une procédure de prorogation, de
-visas et d’annulation semblable à celle prévue par le présent article pour les
-Certificats de franc-bord (1966).
+du par. 2 de l’art. 6 ne doit pas excéder cinq ans à partir de la date de la délivrance. Ce certificat est soumis à une procédure de prorogation, de visas et
+d’annulation semblable à celle prévue par le présent article pour les Certificats de franc-bord (1966).
 
 b.
 
-La validité d’un Certificat international d’exemption pour le franc-bord délivré à un navire bénéficiant d’une exemption au titre du paragraphe 4 de
-l’article 6 est limitée à la durée du voyage isolé pour lequel ce certificat est
-délivré.
+La validité d’un Certificat international d’exemption pour le franc-bord délivré à un navire bénéficiant d’une exemption au titre du par. 4 de l’art. 6 est
+limitée à la durée du voyage isolé pour lequel ce certificat est délivré.
 
-5. Tout certificat délivré à un navire par une Administration cesse d’être valable si le
-navire passe sous le pavillon d’un autre Etat.
+5. Tout certificat délivré à un navire par une Administration cesse d’être valable si
+le navire passe sous le pavillon d’un autre Etat.
 Art. 20
 
 Acceptation des certificats
@@ -420,16 +429,16 @@ certificats délivrés par eux-mêmes pour tout ce qui concerne les objectifs de
 
 8
 
-Lignes de charge – conv.
+0.747.305.411
+
+Lignes de charge
 
 Art. 21
 
-0.747.305.411
-
 Contrôle
 
-1. Tout navire auquel un certificat a été délivré en vertu de l’article 16 ou de l’article
-17 est soumis, dans les ports des autres Gouvernements contractants, à un contrôle
+1. Tout navire auquel un certificat a été délivré en vertu de l’art. 16 ou de l’art. 17
+est soumis, dans les ports des autres Gouvernements contractants, à un contrôle
 exercé par des fonctionnaires dûment autorisés par ces gouvernements. Les Gouvernements contractants veillent à ce que ce contrôle soit exercé dans la mesure où cela
 est raisonnable et possible en vue de vérifier qu’il existe à bord un certificat en cours
 de validité. Si le navire possède un Certificat international de franc-bord (1966) en
@@ -445,14 +454,16 @@ portées sur le certificat;
 
 c.
 
-Que pour tout ce qui concerne les dispositions des alinéas a et b du paragraphe 3 de l’article 19, le navire n’a pas subi de modifications d’une importance telle qu’il ne puisse manifestement prendre la mer sans danger pour les
-passagers ou l’équipage.
+Que pour tout ce qui concerne les dispositions des al. a et b du par. 3 de
+l’art. 19, le navire n’a pas subi de modifications d’une importance telle qu’il
+ne puisse manifestement prendre la mer sans danger pour les passagers ou
+l’équipage.
 
 Quand il existe à bord un Certificat international d’exemption pour le franc-bord en
 cours de validité, le contrôle a pour seul but de vérifier que toutes les conditions prévues dans ce certificat sont bien observées.
-2. Si ce contrôle est exercé en vertu de l’alinéa c du paragraphe 1 du présent article,
-son objet se limite à empêcher le navire d’appareiller avant qu’il puisse le faire sans
-danger pour les passagers ou l’équipage.
+2. Si ce contrôle est exercé en vertu de l’al. c du par. 1 du présent article, son objet
+se limite à empêcher le navire d’appareiller avant qu’il puisse le faire sans danger
+pour les passagers ou l’équipage.
 3. Dans le cas où le contrôle prévu au présent article donnerait lieu à une intervention de quelque nature que ce soit, le fonctionnaire chargé du contrôle informe immédiatement par écrit le Consul ou le représentant diplomatique de l’Etat dont le
 navire bat le pavillon de cette décision et de toutes les circonstances qui ont pu motiver cette intervention.
 Art. 22
@@ -460,7 +471,8 @@ Art. 22
 Bénéfice de la Convention
 
 Le bénéfice de la présente Convention ne peut être revendiqué en faveur d’un navire
-qui ne possède pas un certificat en cours de validité délivré en vertu de cette Convention.
+qui ne possède pas un certificat en cours de validité délivré en vertu de cette
+Convention.
 Art. 23
 
 Accidents
@@ -480,7 +492,8 @@ Navigation
 
 Traités et conventions antérieurs
 
-1. Tous les autres traités, conventions et accords concernant les lignes de charge actuellement en vigueur entre les Gouvernements parties à la présente Convention,
+1. Tous les autres traités, conventions et accords concernant les lignes de charge
+actuellement en vigueur entre les Gouvernements parties à la présente Convention,
 conservent leur plein et entier effet pendant la durée qui leur est assignée en ce qui
 concerne:
 a.
@@ -522,24 +535,22 @@ c.
 La liste des organismes non gouvernementaux habilités à agir en leur nom en
 ce qui concerne les lignes de charge, pour communication aux Gouvernements contractants.
 
-2. Chaque Gouvernement contractant s’engage à communiquer, à tout autre Gouvernement contractant qui en fera la demande, les normes de résistance qu’il utilise.
+2. Chaque Gouvernement contractant s’engage à communiquer, à tout autre
+Gouvernement contractant qui en fera la demande, les normes de résistance qu’il
+utilise.
 Art. 27
-
 Signature, approbation et adhésion
-
 1. La présente Convention reste ouverte pour signature pendant trois mois à compter
 du 5 avril 1966 et reste ensuite ouverte à l’adhésion. Les gouvernements des Etats
 membres de l’Organisation des Nations Unies, d’une institution spécialisée ou de
-l’Agence internationale de l’énergie atomique, ou parties au Statut de la Cour internationale de Justice3 peuvent devenir parties à la Convention par:
-
-3
 
 10
 
-RS 0.193.501
+0.747.305.411
 
-Lignes de charge – conv.
+Lignes de charge
 
+l’Agence internationale de l’énergie atomique, ou parties au Statut de la Cour internationale de Justice3 peuvent devenir parties à la Convention par:
 a.
 
 Signature sans réserve quant à l’approbation;
@@ -552,8 +563,6 @@ c.
 
 Adhésion.
 
-0.747.305.411
-
 2. L’approbation ou l’adhésion s’effectue par le dépôt auprès de l’Organisation d’un
 instrument d’approbation ou d’adhésion. L’Organisation informe tous les gouvernements qui ont signé la Convention ou y ont adhéré de toute nouvelle approbation
 ou adhésion et de la date de sa réception.
@@ -564,7 +573,7 @@ Entrée en vigueur
 1. La présente Convention entre en vigueur douze mois après la date à laquelle
 quinze gouvernements au moins – dont ceux de sept pays possédant chacun un tonnage global d’au moins un million de tonneaux de jauge brute – ont, soit signé la
 Convention sans réserve, soit déposé un instrument d’approbation ou d’adhésion
-conformément à l’article 27. L’Organisation informe tous les gouvernements qui ont
+conformément à l’art. 27. L’Organisation informe tous les gouvernements qui ont
 signé la présente Convention ou qui y ont adhéré de la date de son entrée en vigueur.
 2. Pour les gouvernements qui déposent un instrument d’approbation de la présente
 Convention ou d’adhésion à celle-ci au cours de la période de douze mois prévue au
@@ -572,13 +581,14 @@ paragraphe 1 du présent article, l’approbation ou l’adhésion prend effet a
 de l’entrée en vigueur de la présente Convention ou trois mois après la date de dépôt
 de l’instrument d’approbation ou d’adhésion si cette dernière date est plus tardive.
 3. Pour les gouvernements qui déposent un instrument d’approbation de la présente
-Convention ou d’adhésion à celle-ci après la date de son entrée en vigueur, la Convention entre en vigueur trois mois après la date de dépôt de l’instrument
+Convention ou d’adhésion à celle-ci après la date de son entrée en vigueur, la
+Convention entre en vigueur trois mois après la date de dépôt de l’instrument
 d’approbation ou d’adhésion.
 4. Après la date à laquelle ont été prises toutes les mesures nécessaires pour qu’un
 amendement à la présente Convention entre en vigueur, ou après la date à laquelle
 toutes les approbations nécessaires sont considérées comme recueillies en vertu de
-l’alinéa b du paragraphe 2 de l’article 29 dans le cas d’un amendement par approbation unanime, tout instrument d’approbation ou d’adhésion déposé est considéré
-comme s’appliquant à la Convention modifiée.
+l’al. b du par. 2 de l’art. 29 dans le cas d’un amendement par approbation unanime,
+tout instrument d’approbation ou d’adhésion déposé est considéré comme s’appliquant à la Convention modifiée.
 Art. 29
 
 Amendements
@@ -586,28 +596,31 @@ Amendements
 1. La présente Convention peut être amendée sur la proposition d’un Gouvernement
 contractant, selon l’une des procédures prévues au présent article.
 2. Amendement par approbation unanime
-a.
 
-A la demande d’un Gouvernement contractant, toute proposition
-d’amendement à la présente Convention qu’il formule est communiquée par
-l’Organisation à tous les Gouvernements contractants pour examen en vue
-de son approbation unanime.
+3
 
-b.
+RS 0.193.501
 
-Tout amendement ainsi communiqué entre en vigueur douze mois après la
-date de son approbation par tous les Gouvernements contractants, à moins
-que ceux-ci ne conviennent d’une date plus rapprochée. Un Gouvernement
 11
 
 0.747.305.411
 
 Navigation
 
+a.
+
+A la demande d’un Gouvernement contractant, toute proposition d’amendement à la présente Convention qu’il formule est communiquée par l’Organisation à tous les Gouvernements contractants pour examen en vue de son approbation unanime.
+
+b.
+
+Tout amendement ainsi communiqué entre en vigueur douze mois après la
+date de son approbation par tous les Gouvernements contractants, à moins
+que ceux-ci ne conviennent d’une date plus rapprochée. Un Gouvernement
 contractant qui n’a pas notifié à l’Organisation son approbation ou son refus
 de l’amendement dans un délai de trois ans à partir de la date où
 l’Organisation le lui a communiqué est considéré comme approuvant cet
 amendement.
+
 c.
 
 Tout amendement ainsi proposé sera considéré comme rejeté s’il n’est pas
@@ -615,6 +628,9 @@ approuvé dans les conditions prévues à l’alinéa b ci-dessus trois ans apr�
 que l’Organisation l’a communiqué pour la première fois aux Gouvernements contractants.
 
 3. Amendement après examen au sein de l’Organisation
+
+12
+
 a.
 
 A la demande d’un Gouvernement contractant, l’Organisation examine tout
@@ -652,20 +668,19 @@ e.
 Aucune des dispositions du présent paragraphe n’empêche le Gouvernement
 contractant qui a engagé au sujet d’un amendement à la présente Convention
 la procédure prévue audit paragraphe d’adopter, à tout moment, toute autre
-procédure qui lui paraît souhaitable en application du paragraphe 2 ou du paragraphe 4 du présent article.
 
+0.747.305.411
+
+Lignes de charge
+
+procédure qui lui paraît souhaitable en application du par. 2 ou du par. 4 du
+présent article.
 4. Amendement par une conférence
 a.
-
-12
 
 Sur demande formulée par un Gouvernement contractant et appuyée par un
 tiers au moins des Gouvernements contractants, l’Organisation convoque
 une conférence des gouvernements pour examiner les amendements à la présente Convention.
-
-Lignes de charge – conv.
-
-0.747.305.411
 
 b.
 
@@ -692,11 +707,9 @@ entrée en vigueur, cessera, à l’expiration de ce délai, d’être partie à
 5. Tout amendement à la présente Convention qui intervient par application du présent article et qui concerne la structure des navires n’est applicable qu’aux navires
 dont la quille a été posée ou qui se trouvent dans un état d’avancement équivalent à
 la date d’entrée en vigueur de cet amendement, ou après cette date.
-6. L’Organisation informe tous les Gouvernements contractants de tout amendement
-qui entre en vigueur en vertu du présent article, ainsi que de la date à laquelle chacun
-de ces amendements entrera en vigueur.
-7. Toute approbation ou toute déclaration faite en vertu du présent article est notifiée
-par écrit à l’Organisation, qui en informe tous les Gouvernements contractants.
+6. L’Organisation informe tous les Gouvernements contractants de tout amendement qui entre en vigueur en vertu du présent article, ainsi que de la date à laquelle
+chacun de ces amendements entrera en vigueur.
+7. Toute approbation ou toute déclaration faite en vertu du présent article est notifiée par écrit à l’Organisation, qui en informe tous les Gouvernements contractants.
 Art. 30
 
 Dénonciation
@@ -706,6 +719,13 @@ compter de la date à laquelle la Convention entre en vigueur à l’égard de c
 2. La dénonciation s’effectue par une notification écrite adressée à l’Organisation
 qui en communique la teneur et la date de réception à tous les autres Gouvernements
 contractants.
+
+13
+
+0.747.305.411
+
+Navigation
+
 3. La dénonciation prend effet un an après la date à laquelle l’Organisation en a reçu
 notification ou à l’expiration du délai stipulé dans la notification, si celui-ci est supérieur à un an.
 Art. 31
@@ -714,15 +734,7 @@ Suspension
 
 1. En cas d’hostilités ou dans d’autres circonstances exceptionnelles portant atteinte
 aux intérêts vitaux d’un Etat dont le gouvernement est un Gouvernement contractant,
-ce gouvernement peut suspendre l’application de la totalité ou d’une partie quel-
-
-13
-
-0.747.305.411
-
-Navigation
-
-conque des dispositions de la présente Convention. Le gouvernement qui use de
+ce gouvernement peut suspendre l’application de la totalité ou d’une partie quelconque des dispositions de la présente Convention. Le gouvernement qui use de
 cette faculté en informe immédiatement l’Organisation.
 2. Une telle décision ne prive pas les autres Gouvernements contractants du droit de
 contrôle qui leur est accordé aux termes de la présente Convention sur les navires du
@@ -751,10 +763,13 @@ dans la notification à partir de la date de réception de celle-ci, ou de telle
 
 2. a.
 
-Les Nations Unies, ou tout Gouvernement contractant, ayant fait une déclaration conformément à l’alinéa a du paragraphe 1 du présent article, peuvent
-à tout moment, après l’expiration d’une période ce cinq ans à partir de la
-date à laquelle l’application de la Convention a été ainsi étendue à un territoire quelconque, déclarer par une notification écrite à l’Organisation que la
-présente Convention cesse de s’appliquer audit territoire désigné dans la notification.
+Les Nations Unies, ou tout Gouvernement contractant, ayant fait une
+déclaration conformément à l’alinéa a du paragraphe 1 du présent article,
+peuvent à tout moment, après l’expiration d’une période ce cinq ans à partir
+de la date à laquelle l’application de la Convention a été ainsi étendue à un
+territoire quelconque, déclarer par une notification écrite à l’Organisation
+que la présente Convention cesse de s’appliquer audit territoire désigné dans
+la notification.
 
 b.
 
@@ -762,25 +777,23 @@ La Convention cesse de s’appliquer au territoire désigné dans la notificatio
 au bout d’un an à partir de la date de réception de la notification par
 l’Organisation, ou de toute autre période plus longue spécifiée dans la notification.
 
+14
+
+0.747.305.411
+
+Lignes de charge
+
 3. L’Organisation informe tous les Gouvernements contractants de l’extension de la
-présente Convention à tout territoire en vertu du paragraphe 1 du présent article et de
-la cessation de ladite extension conformément aux dispositions du paragraphe 2, en
-spécifiant, dans chaque cas, la date à partir de laquelle la présente Convention est
-devenue ou cesse d’être applicable.
+présente Convention à tout territoire en vertu du par. 1 du présent article et de la cessation de ladite extension conformément aux dispositions du par. 2, en spécifiant,
+dans chaque cas, la date à partir de laquelle la présente Convention est devenue ou
+cesse d’être applicable.
 Art. 33
 
 Enregistrement
 
 1. La présente Convention est déposée auprès de l’Organisation et le Secrétaire général de l’Organisation en adresse des copies certifiées conformes à tous les Gouvernements signataires ainsi qu’à tous les gouvernements qui y adhérent.
-
-14
-
-Lignes de charge – conv.
-
-0.747.305.411
-
-2. Dès son entrée en vigueur, la présente Convention sera enregistrée par les soins de
-l’Organisation conformément à l’Article 102 de la Charte de l’Organisation des Nations Unies4.
+2. Dès son entrée en vigueur, la présente Convention sera enregistrée par les soins
+de l’Organisation conformément à l’Art. 102 de la Charte de l’Organisation des Nations Unies4.
 Art. 34
 
 Langues
@@ -838,30 +851,31 @@ ceux qui sont ainsi définis.
 4. Les navires en bois ou de construction composite, les navires construits en tous
 autres matériaux dont l’emploi a été approuvé par l’Administration ainsi que les navires dont les caractéristiques particulières de construction rendent injustifiée ou
 pratiquement irréalisable l’application des dispositions de la présente Annexe reçoivent des francs-bords fixés par l’Administration.
-5. Les règles 10 à 26 incluse de la présente Annexe s’appliquent à tout navire auquel
-est assigné un franc-bord minimal. Des dérogations peuvent être accordées aux navires auxquels est assigné un franc-bord supérieur au franc-bord minimal sous réserve
-que les conditions de sécurité soient jugées satisfaisantes par l’Administration.
+5. Les règles 10 à 26 incluse de la présente Annexe s’appliquent à tout navire auquel est assigné un franc-bord minimal. Des dérogations peuvent être accordées aux
+navires auxquels est assigné un franc-bord supérieur au franc-bord minimal sous réserve que les conditions de sécurité soient jugées satisfaisantes par l’Administration.
 
 16
 
 0.747.305.411
 
-Lignes de charge – conv.
+Lignes de charge
 
 Règle 3
 
 Définition des termes utilisés dans les Annexes
 
-1. Longueur. La longueur (L) est égale à 96 pour cent de la longueur totale à la flottaison située à une distance du dessus de quille égale à 85 pour cent de creux minimum sur quille ou à la distance entre la face avant de l’étrave et l’axe de la mèche du
-gouvernail à cette flottaison, si cette valeur est supérieure. Dans les navires conçus
-pour naviguer avec une quille inclinée, la flottaison à laquelle la longueur est mesurée doit être parallèle à la flottaison en charge prévue.
+1. Longueur. La longueur (L) est égale à 96 % de la longueur totale à la flottaison
+située à une distance du dessus de quille égale à 85 % de creux minimum sur quille
+ou à la distance entre la face avant de l’étrave et l’axe de la mèche du gouvernail à
+cette flottaison, si cette valeur est supérieure. Dans les navires conçus pour naviguer
+avec une quille inclinée, la flottaison à laquelle la longueur est mesurée doit être parallèle à la flottaison en charge prévue.
 2. Perpendiculaires. Les perpendiculaires avant et arrière sont prises aux extrémités
 avant et arrière de la longueur (L). La perpendiculaire avant doit passer par
 l’intersection de la face avant de l’étrave avec la flottaison sur laquelle est mesurée
 la longueur.
 3. Milieu du navire. Le milieu du navire est situé au milieu de la longueur (L).
-4. Largeur. Sauf disposition expresse contraire, la largeur du navire (B) est la largeur
-maximale au milieu du navire, mesurée hors membres pour les navires à coque métallique et mesurée hors bordé pour les navires à coque non métallique.
+4. Largeur. Sauf disposition expresse contraire, la largeur du navire (B) est la largeur maximale au milieu du navire, mesurée hors membres pour les navires à coque
+métallique et mesurée hors bordé pour les navires à coque non métallique.
 5. Creux sur quille
 a.
 
@@ -890,16 +904,14 @@ a.
 Le creux de franc-bord (D) est le creux sur quille mesuré au milieu du navire
 augmenté de l’épaisseur de la tôle gouttière du pont de franc-bord, s’il en
 existe une, et augmenté, si le pont de franc-bord exposé possède un revêtement, de la
+T(L - S)
 valeur
-T
-S
-
 ; dans cette formule:
-
-est l’épaisseur moyenne du revêtement exposé en dehors des ouvertures
+L
+T est l’épaisseur moyenne du revêtement exposé en dehors des ouvertures
 de pont et
-la longueur totale des superstructures qui est définie au paragraphe 10 d
-de la présente règle.
+S la longueur totale des superstructures qui est définie au par. 10 d de la
+présente règle.
 17
 
 0.747.305.411
@@ -908,15 +920,16 @@ b.
 Navigation
 
 Le creux de franc-bord (D) d’un navire ayant une gouttière arrondie avec un
-rayon supérieur à 4 pour cent de la largeur (B) ou ayant des œuvres mortes
-d’une forme inhabituelle est le creux de franc-bord d’un navire ayant un
-maître couple à murailles verticales, avec le même bouge et une surface
-transversale de la partie haute équivalente à celle du maître couple du navire
-réel.
+rayon supérieur à 4 % de la largeur (B) ou ayant des œuvres mortes d’une
+forme inhabituelle est le creux de franc-bord d’un navire ayant un maître
+couple à murailles verticales, avec le même bouge et une surface transversale de la partie haute équivalente à celle du maître couple du navire réel.
 
 7. Coefficient de remplissage. Le coefficient de remplissage global (Cb) est donné
 par la formule:
-
+V
+Cb =
+dans laquelle
+L.B.d1
 ∆
 
 d1
@@ -924,10 +937,10 @@ d1
 est le volume déplacé par le navire, sans appendices, mesuré hors membres pour un navire à coque métallique et mesuré hors bordé pour un
 navire à coque non métallique, ce volume étant compté au tirant d’eau
 d1, et dans laquelle
-est égal à 85 pour cent du creux minimum sur quille.
+est égal à 85 % du creux minimum sur quille.
 
-8. Franc-bord. Le franc-bord assigné est la distance mesurée verticalement au milieu
-du navire entre le bord supérieur de la marque de la ligne de pont et le bord supérieur de la ligne de charge appropriée.
+8. Franc-bord. Le franc-bord assigné est la distance mesurée verticalement au milieu du navire entre le bord supérieur de la marque de la ligne de pont et le bord
+supérieur de la ligne de charge appropriée.
 9. Pont de franc-bord. Le pont de franc-bord est normalement le pont complet le
 plus élevé exposé aux intempéries et à la mer qui possède des dispositifs permanents
 de fermeture de toutes les ouvertures situées dans les parties découvertes et au-dessous duquel les ouvertures pratiquées dans le bordé sont munies de dispositifs permanents de fermeture étanche. Sur un navire n’ayant pas de pont de franc-bord
@@ -960,14 +973,17 @@ Une superstructure fermée est une superstructure:
 (ii) dont les ouvertures d’accès dans ces cloisons, s’il en existe, sont munies
 de portes satisfaisant aux dispositions de la règle 12;
 
-Lignes de charge – conv.
-
 0.747.305.411
 
-(iii) dont toutes les autres ouvertures pratiquées dans les côtés ou les extrémités sont munies de moyens de fermeture efficaces étanches aux intempéries.
-En outre, un château ou une dunette ne peuvent être considérés comme superstructures fermées que si l’équipage peut se rendre dans la chambre des
-machines et dans les autres locaux de service situés à l’intérieur de ces superstructures par d’autres moyens d’accès, utilisables à tout moment, lorsque
-les ouvertures des cloisons sont fermées.
+Lignes de charge
+
+(iii) dont toutes les autres ouvertures pratiquées dans les côtés ou les
+extrémités sont munies de moyens de fermeture efficaces étanches aux
+intempéries.
+En outre, un château ou une dunette ne peuvent être considérés comme
+superstructures fermées que si l’équipage peut se rendre dans la chambre des
+machines et dans les autres locaux de service situés à l’intérieur de ces
+superstructures par d’autres moyens d’accès, utilisables à tout moment, lorsque les ouvertures des cloisons sont fermées.
 c.
 
 La hauteur d’une superstructure est la plus faible hauteur verticale mesurée
@@ -1059,7 +1075,7 @@ l’arrière.
 
 0.747.305.411
 
-Lignes de charge – conv.
+Lignes de charge
 
 Fig. 1 Ligne de pont
 
@@ -1136,12 +1152,11 @@ de charge est marquée H.
 
 22
 
-Lignes de charge – conv.
-
 0.747.305.411
 
-9. Les lignes de charge supplémentaires exigées par d’autres conventions internationales en vigueur ou par des règles nationales peuvent être tracées perpendiculairement à la bande verticale visée au paragraphe 1 de la présente règle et à l’arrière de
-celle-ci.
+Lignes de charge
+
+9. Les lignes de charge supplémentaires exigées par d’autres conventions internationales en vigueur ou par des règles nationales peuvent être tracées perpendiculairement à la bande verticale visée au par. 1 de la présente règle et à l’arrière de celle-ci.
 Règle 7
 
 Marque de l’autorité habilitée pour l’assignation des francs-bords
@@ -1163,7 +1178,7 @@ Vérification des marques
 
 Il ne doit pas être délivré de certificat international de franc-bord, 1966, à un navire
 avant que le fonctionnaire ou l’inspecteur agissant en application des dispositions de
-l’article 13 de la présente Convention ait certifié que les marques sont apposées correctement et de façon durable sur les murailles du navire.
+l’art. 13 de la présente Convention ait certifié que les marques sont apposées correctement et de façon durable sur les murailles du navire.
 
 Chapitre II
 Conditions d’assignation du franc-bord
@@ -1178,19 +1193,18 @@ le type du navire sont tels que l’Administration juge son application superflu
 2. Le capitaine de tout navire neuf qui ne possède pas déjà une documentation sur la
 stabilité en vertu d’une Convention internationale pour la sauvegarde de la vie humaine en mer doit recevoir des informations suffisamment précises, dans une forme
 approuvée, pour lui permettre d’évaluer la stabilité du navire dans diverses conditions d’exploitation; une copie de ces données est transmise à l’Administration.
-
-23
-
-0.747.305.411
 Règle 11
-
-Navigation
 
 Cloisons situées aux extrémités des superstructures
 
 Les cloisons situées aux extrémités exposées de superstructures fermées doivent être
 d’une construction efficace et être jugées satisfaisantes par l’Administration.
+23
+
+0.747.305.411
 Règles 12
+
+Navigation
 
 Portes
 
@@ -1198,13 +1212,14 @@ Portes
 des superstructures fermées doivent être pourvues de portes en acier ou en matériau
 équivalent solidement fixées à la cloison de façon permanente et elles doivent être
 étanches aux intempéries lorsque ces portes sont fermées. Leur structure, leur renforcement et leur mise en place doivent être conçus de telle sorte que la résistance de
-l’ensemble soit égale à celle de la cloison non percée. Les systèmes
-d’assujettissement prévus pour garantir l’étanchéité aux intempéries doivent comporter des garnitures d’étanchéité, des tourniquets de serrage ou autres dispositifs
-analogues et doivent être fixés de façon permanente aux cloisons ou aux portes. Ces
-dernières doivent pouvoir se manœuvrer des deux côtés de la cloison.
-2. Sauf disposition contraires prévues dans la présente Annexe, la hauteur des seuils
-des ouvertures d’accès dans les cloisons situées aux extrémités des superstructures
-fermées doit être au moins de 380 millimètres (15 pouces) au-dessus du pont.
+l’ensemble soit égale à celle de la cloison non percée. Les systèmes d’assujettissement prévus pour garantir l’étanchéité aux intempéries doivent comporter des
+garnitures d’étanchéité, des tourniquets de serrage ou autres dispositifs analogues et
+doivent être fixés de façon permanente aux cloisons ou aux portes. Ces dernières
+doivent pouvoir se manœuvrer des deux côtés de la cloison.
+2. Sauf dispositions contraires prévues dans la présente Annexe, la hauteur des
+seuils des ouvertures d’accès dans les cloisons situées aux extrémités des
+superstructures fermées doit être au moins de 380 millimètres (15 pouces) au-dessus
+du pont.
 Règle 13
 
 Emplacement des écoutilles, descentes et manches à air
@@ -1231,11 +1246,11 @@ de l’Administration.
 
 24
 
-Lignes de charge – conv.
+0.747.305.411
+
+Lignes de charge
 
 Règle 15
-
-0.747.305.411
 
 Ecoutilles fermées par des panneaux mobiles et rendues étanches
 aux intempéries par des prélarts et des dispositifs à tringles
@@ -1267,13 +1282,12 @@ sont obtenues par interpolation.
 Barrots mobiles
 6. Lorsque les barrots mobiles destinés à soutenir les panneaux d’écoutille sont en
 acier doux, la résistance est calculée à partir d’une charge conventionnelle au moins
-égale à 1,75 tonne par mètre carré (358 livres par pied carré) pour les écoutilles situées dans un emplacement de la catégorie 1 et à 1,30 tonne par mètre carré (266
-livres par pied carré) pour les écoutilles situées dans un emplacement de la catégorie
-2. Le produit par 5 de la tension maximale sous la charge conventionnelle doit rester
-inférieur à la charge de rupture du matériau. Les barrots mobiles doivent être conçus
-de telle sorte que la flèche limite sous ces charges ne soit pas supérieure à 0,0022
-fois leur portée. Pour les navires d’une longueur inférieure ou égale à 100 mètres les
-dispositions applicables sont celles du paragraphe 5 de la présente règle.
+égale à 1,75 tonne par mètre carré (358 livres par pied carré) pour les écoutilles situées dans un emplacement de la catégorie 1 et à 1,30 tonne par mètre carré
+(266 livres par pied carré) pour les écoutilles situées dans un emplacement de la catégorie 2. Le produit par 5 de la tension maximale sous la charge conventionnelle
+doit rester inférieur à la charge de rupture du matériau. Les barrots mobiles doivent
+être conçus de telle sorte que la flèche limite sous ces charges ne soit pas supérieure
+à 0,0022 fois leur portée. Pour les navires d’une longueur inférieure ou égale à
+100 mètres les dispositions applicables sont celles du par. 5 de la présente règle.
 
 25
 
@@ -1283,28 +1297,26 @@ Navigation
 
 Panneaux de type ponton
 7. Lorsque des panneaux du type ponton, utilisés à la place de barrots mobiles et de
-panneaux, sont en acier doux, la résistance est calculée pour des charges conventionnelles indiquées au paragraphe 4 de la présente règle, le produit par 5 de la tension maximale sous la charge conventionnelle devant rester inférieur à la charge de
-rupture du matériau. Les panneaux du type ponton doivent être conçus de telle sorte
-que les flèches limites sous ces charges ne soient pas inférieures à 0,0022 fois leur
-portée. Les tôles en acier doux formant le dessus des panneaux ne seront pas d’une
+panneaux, sont en acier doux, la résistance est calculée pour des charges conventionnelles indiquées au par. 4 de la présente règle, le produit par 5 de la tension
+maximale sous la charge conventionnelle devant rester inférieur à la charge de rupture du matériau. Les panneaux du type ponton doivent être conçus de telle sorte que
+les flèches limites sous ces charges ne soient pas inférieures à 0,0022 fois leur portée. Les tôles en acier doux formant le dessus des panneaux ne seront pas d’une
 épaisseur inférieure à 1 pour cent de l’écartement des raidisseurs et jamais inférieure
 à 6 millimètres (0,24 pouce). Pour les navires d’une longueur inférieure ou égale à
-100 mètres, les dispositions applicables sont celles du paragraphe 5 de la présente
-règle.
+100 mètres, les dispositions applicables sont celles du par. 5 de la présente règle.
 8. La résistance et la rigidité des panneaux fabriqués en d’autres matériaux doivent
 être équivalentes à celles des panneaux en acier doux et satisfaire à cet égard aux
 prescriptions de l’Administration.
 Supports ou glissières
-9. Les supports ou glissières prévus pour barrots mobiles doivent être de construction robuste et permettre d’assurer la mise en place et la fixations efficace des barrots. Lorsqu’on utilise des barrots de type roulant, l’installation doit permettre
-d’assurer leur bonne mise en place lorsque l’écoutille est fermée.
+9. Les supports ou glissières prévus pour barrots mobiles doivent être de construction robuste et permettre d’assurer la mise en place et la fixation efficace des barrots.
+Lorsqu’on utilise des barrots de type roulant, l’installation doit permettre d’assurer
+leur bonne mise en place lorsque l’écoutille est fermée.
 Taquets
-10. Les taquets doivent être calibrés de façon à s’ajuster à la pente des coins. Ils doivent avoir au minimum 65 millimètres (2½ pouces) de large et être espacés de 600
-millimètres (23½ pouces) au maximum d’axe en axe; les taquets aux extrémités de
-chacun des côtés ne doivent pas être éloignés de plus de 150 millimètres (6 pouces)
-des angles du panneau d’écoutille.
+10. Les taquets doivent être calibrés de façon à s’ajuster à la pente des coins. Ils doivent avoir au minimum 65 millimètres (2½ pouces) de large et être espacés de
+600 millimètres (23½ pouces) au maximum d’axe en axe; les taquets aux extrémités
+de chacun des côtés ne doivent pas être éloignés de plus de 150 millimètres (6 pouces) des angles du panneau d’écoutille.
 Tringles et coins
-11. Les tringles et les coins doivent être solides et en bon état. Les coins doivent être
-en bois dur ou autre matériau équivalent; leur pente ne doit pas dépasser 1/6; leur
+11. Les tringles et les coins doivent être solides et en bon état. Les coins doivent
+être en bois dur ou autre matériau équivalent; leur pente ne doit pas dépasser 1/6; leur
 épaisseur de pointe doit être d’au moins 13 millimètres (½ pouce).
 Prélarts
 12. Il faut prévoir au moins deux épaisseurs de prélart en bon état par écoutille pour
@@ -1316,13 +1328,14 @@ doit prévoir des barres en acier ou tout autre système équivalent afin d’as
 la mise en place des prélarts et des tringles. Les panneaux d’écoutille mesurant plus
 de 1,5 mètre (4,9 pieds) de longueur doivent être assujettis à l’aide d’au moins deux
 dispositifs d’assujettissement.
+
 26
 
-Lignes de charge – conv.
+0.747.305.411
+
+Lignes de charge
 
 Règle 16
-
-0.747.305.411
 
 Ecoutilles fermées par des panneaux étanches aux intempéries
 en acier ou autre matériau équivalent, dotées de garnitures
@@ -1346,8 +1359,8 @@ rupture du matériau. Ils doivent être dessinés de telle sorte que la flèche 
 ces charges ne soit pas supérieure à 0,0028 fois leur porté. L’épaisseur des tôles
 d’acier doux constituant le dessus des panneaux de ce type ne doit pas être inférieure
 à 1 pour cent de l’écartement des raidisseurs, avec un minimum de 6 millimètres
-(0,24 pouce). Pour les navires de longueur inférieure ou égale à 100 mètres (328
-pieds), les dispositions applicables sont celles de la règle 15 5).
+(0,24 pouce). Pour les navires de longueur inférieure ou égale à 100 mètres
+(328 pieds), les dispositions applicables sont celles de la règle 15 5).
 3. La résistance et la rigidité des panneaux fabriqués en d’autres matériaux doivent
 êtres les mêmes que celles des panneaux en acier doux et satisfaire à cet égard aux
 prescriptions de l’Administration.
@@ -1361,17 +1374,18 @@ Règle 17
 Ouvertures situées dans la tranche des machines
 
 1. Les ouvertures de la tranche des machines situées dans les emplacements des catégories 1 ou 2 doivent être convenablement charpentées et être entourées d’un encaissement d’acier efficace d’une résistance largement suffisante; lorsque ces encaissement ne sont pas protégés par d’autres structures, leur résistance doit faire
-l’objet d’une étude particulière. Les ouvertures d’accès ménagées dans ces encaissements doivent être pourvues de portes conformes aux prescriptions de la règle 12
-1), et dont le seuil s’élève à une hauteur au moins égale à 600 millimètres (23½ pou27
+l’objet d’une étude particulière. Les ouvertures d’accès ménagées dans ces encaissements doivent être pourvues de portes conformes aux prescriptions de la règle
+12 1), et dont le seuil s’élève à une hauteur au moins égale à 600 millimètres (23½
+27
 
 0.747.305.411
 
 Navigation
 
-ces) au-dessus du pont si elles se trouvent dans un emplacement de la catégorie 1 et
-au moins égale à 380 millimètres (15 pouces) au-dessus du pont si elles se trouvent
-dans un emplacement de la catégorie 2. Les autres ouvertures ménagées dans ces
-encaissements doivent être pourvues de panneaux équivalents constamment maintenus en position voulue.
+pouces) au-dessus du pont si elles se trouvent dans un emplacement de la catégorie 1
+et au moins égale à 380 millimètres (15 pouces) au-dessus du pont si elles se trouvent dans un emplacement de la catégorie 2. Les autres ouvertures ménagées dans
+ces encaissements doivent être pourvues de panneaux équivalents constamment
+maintenus en position voulue.
 2. Les surbaux des puits d’air de chaufferie, des cheminées, et des manches à air du
 compartiment de la machine situés en des points exposés du pont de franc-bord ou
 du pont portant des superstructures doivent avoir, par rapport à ces ponts, toute la
@@ -1405,52 +1419,50 @@ Manches à air
 ponts de superstructures fermées doivent avoir des surbaux en acier ou en autre matériau équivalent, de construction robuste et efficacement fixés au pont. Lorsque la
 hauteur du surbau d’une manche à air quelconque est supérieur à 900 millimètres
 (35½ pouces), ce dernier doit être spécialement renforcé.
-2. Les manches à air traversant des superstructures ouvertes doivent avoir sur le pont
-de franc-bord de solides surbaux en acier ou en matériau équivalent.
+2. Les manches à air traversant des superstructures ouvertes doivent avoir sur le
+pont de franc-bord de solides surbaux en acier ou en matériau équivalent.
 
 28
 
-Lignes de charge – conv.
-
 0.747.305.411
+
+Lignes de charge
 
 3. Les manches à air situées dans les emplacements de la catégorie 1, dont les surbaux s’élèvent à une hauteur de plus de 4,5 mètres (14,8 pieds) au dessus du pont et
 les manches à air situées dans les emplacements de la catégorie 2, dont les surbaux
 s’élèvent à une hauteur de plus de 2,3 mètres (7,5 pieds) au-dessus du pont ne doivent être munies de dispositifs de fermeture que si l’Administration l’exige expressément.
-4. Sauf dans le cas prévu au paragraphe 3 de cette règle, les ouvertures des manches
-à air doivent être munies de dispositifs de fermeture efficaces et étanches aux intempéries. Sur les navires d’une longueur inférieure ou égale à 100 mètres (328 pieds)
-ces dispositifs doivent être fixés de manière permanente; lorsqu’il en est autrement
-sur les navires de plus grande longueur, ces dispositifs doivent être convenablement
-arrimés près des manches à air auxquelles ils sont destinés. Les manches à air situées
-dans les emplacements de la catégorie 1 doivent avoir des surbaux d’au moins 900
-millimètres (35½ pouces) de hauteur au-dessus du pont. Si elles sont situées dans les
-emplacements de la catégorie 2, les surbaux doivent avoir une hauteur d’au moins
-760 millimètres (30 pouces).
+4. Sauf dans le cas prévu au par. 3 de cette règle, les ouvertures des manches à air
+doivent être munies de dispositifs de fermeture efficaces et étanches aux intempéries. Sur les navires d’une longueur inférieure ou égale à 100 mètres (328 pieds) ces
+dispositifs doivent être fixés de manière permanente; lorsqu’il en est autrement sur
+les navires de plus grande longueur, ces dispositifs doivent être convenablement arrimés près des manches à air auxquelles ils sont destinés. Les manches à air situées
+dans les emplacements de la catégorie 1 doivent avoir des surbaux d’au moins
+900 millimètres (35½ pouces) de hauteur au-dessus du pont. Si elles sont situées
+dans les emplacements de la catégorie 2, les surbaux doivent avoir une hauteur d’au
+moins 760 millimètres (30 pouces).
 5. L’Administration peut exiger qu’aux endroits exposés du navire les hauteurs de
 surbaux soient augmentées à sa convenance.
 Règle 20
 
 Tuyaux de dégagement d’air
 
-Lorsque les tuyaux de dégagement d’air desservant des water ballasts et autres
-caisses se prolongent au-dessus du pont de franc-bord ou du pont des superstructures, les parties exposées de ces tuyaux doivent être de construction robuste; leur
-hauteur entre le pont et le point de pénétration de l’eau vers les compartiments inférieurs doit êtres au moins de 760 millimètres (30 pouces) sur le pont de franc-bord et
-de 450 millimètres (17½ pouces) sur le pont des superstructures. Lorsque l’importance de ces hauteurs risquerait de gêner les manœuvres, une hauteur moindre peut
-être acceptée si l’Administration est assurée que les dispositifs de fermeture et
-d’autres motifs justifient cette hauteur réduite.
+Lorsque les tuyaux de dégagement d’air desservant des water ballasts et autres caisses se prolongent au-dessus du pont de franc-bord ou du pont des superstructures, les
+parties exposées de ces tuyaux doivent être de construction robuste; leur hauteur entre le pont et le point de pénétration de l’eau vers les compartiments inférieurs doit
+êtres au moins de 760 millimètres (30 pouces) sur le pont de franc-bord et de 450
+millimètres (17½ pouces) sur le pont des superstructures. Lorsque l’importance de
+ces hauteurs risquerait de gêner les manœuvres, une hauteur moindre peut être acceptée si l’Administration est assurée que les dispositifs de fermeture et d’autres
+motifs justifient cette hauteur réduite.
 Des moyens d’obturation satisfaisants et attachés de façon permanente doivent être
 prévus pour la fermeture des tuyaux de dégagement d’air.
 Règle 21
 
 Sabords de chargement et autres ouvertures analogues
 
-1. Les sabords de chargement et autres ouvertures analogues sur bordé situés au-dessous du pont de franc-bord doivent être pourvus de porters conçues de façon à leur
+1. Les sabords de chargement et autres ouvertures analogues sur bordé situés audessous du pont de franc-bord doivent être pourvus de portes conçues de façon à leur
 garantir une étanchéité aux intempéries et une résistance équivalentes à celles de la
 partie de la coque les entoure. Le nombre de ces ouvertures doit être ramené au minimum compatible avec le type et l’exploitation normale du navire.
-2. Sauf autorisation de l’Administration le can inférieur de ces ouvertures ne doit pas
-se trouver au-dessous d’une ligne parallèle au livet en abord du pont de franc-bord
-et dont le point le plus bas n’est pas situé au-dessous de la ligne de charge la plus
-haute.
+2. Sauf autorisation de l’Administration le can inférieur de ces ouvertures ne doit
+pas se trouver au-dessous d’une ligne parallèle au livet en abord du pont de francbord et dont le point le plus bas n’est pas situé au-dessous de la ligne de charge la
+plus haute.
 
 29
 
@@ -1475,10 +1487,9 @@ facilement accessible et doté d’un indicateur d’ouverture et de fermeture.
 2. Dans les locaux des machines dont la surveillance est assurée en service normal
 par l’équipage, les prises d’eau et les décharges principales et auxiliaires desservant
 les machines peuvent être commandées sur place. Les commandes doivent être aisément accessibles et munies d’indicateurs d’ouverture et de fermeture.
-3. Les tuyaux de dalotage et de décharge, quel que soit le niveau d’où ils débouchent, qui pénètrent dans le bordé extérieur, soit à plus de 450 millimètres (17½
-pouces) au-dessous du pont de franc-bord, soit à moins de 600 millimètres (23½
-pouces) de la flottaison en charge d’été, doivent être munis d’un clapet de non-retour
-au droit du bordé extérieur. Sauf dispositions contraires du paragraphe 1, ce clapet
+3. Les tuyaux de dalotage et de décharge, quel que soit le niveau d’où ils débouchent, qui pénètrent dans le bordé extérieur, soit à plus de 450 millimètres
+(17½ pouces) au-dessous du pont de franc-bord, soit à moins de 600 millimètres
+(23½ pouces) de la flottaison en charge d’été, doivent être munis d’un clapet de nonretour au droit du bordé extérieur. Sauf dispositions contraires du par. 1, ce clapet
 peut être supprimé si l’épaisseur du tuyautage est suffisante.
 4. Les dalots desservant des superstructures ou des roufles qui ne sont pas munis de
 portes répondant aux prescriptions de la règle 12, doivent déboucher à l’extérieur du
@@ -1495,16 +1506,15 @@ Hublots
 1. Les hublots donnant sous le pont de franc-bord ou sur les locaux situés à
 l’intérieur de superstructures fermées doivent être pourvus à l’intérieur de contrehublots efficaces solidement fixés par des charnières de telle façon qu’ils puissent
 être fermés d’une façon efficace et assujettis étanches.
-2. En aucun cas le can inférieur des hublots ne doit se trouver au-dessous d’une ligne
-parallèle au livet du pont de franc-bord et dont le point le plus bas est situé soit à 2,5
 
 30
 
 0.747.305.411
 
-Lignes de charge – conv.
+Lignes de charge
 
-pour cent de la largeur (B) soit à 500 millimètres (19½ pouces) au-dessus de la flottaison en charge, la plus grande des deux valeurs devant être choisie.
+2. En aucun cas le can inférieur des hublots ne doit se trouver au-dessous d’une ligne parallèle au livet du pont de franc-bord et dont le point le plus bas est situé soit à
+2,5 % de la largeur (B) soit à 500 millimètres (19½ pouces) au-dessus de la flottaison en charge, la plus grande des deux valeurs devant être choisie.
 3. Les hublots et leurs verres s’il en est prévu ainsi que les contre-hublots doivent
 être d’une construction robuste et approuvée.
 Règle 24
@@ -1513,45 +1523,38 @@ Sabords de décharge
 
 1. Lorsque des pavois se trouvant sur les parties exposées du pont de franc-bord ou
 des ponts des superstructures forment des puits, des dispositions largement suffisantes doivent être prises pour évacuer rapidement l’eau des ponts et en assurer
-l’écoulement. Sous réserve des dispositions des paragraphe 2 et 3 de la présente règle, la section minimale des sabords de décharge (A) à prévoir de chaque bord et
-dans chaque puits sur le pont de franc-bord doit être cette donnée par les formules
-ci-après, dans les cas où la tonture, dans la région du puits, est égale ou supérieure à
-la tonture normale. La section minimale pour chaque puits sur les ponts des superstructures doit être égale à la moitié de la section donnée par ces mêmes formules.
+l’écoulement. Sous réserve des dispositions des par. 2 et 3 de la présente règle, la
+section minimale des sabords de décharge (A) à prévoir de chaque bord et dans chaque puits sur le pont de franc-bord doit être cette donnée par les formules ci-après,
+dans les cas où la tonture, dans la région du puits, est égale ou supérieure à la tonture
+normale. La section minimale pour chaque puits sur les ponts des superstructures
+doit être égale à la moitié de la section donnée par ces mêmes formules.
 Lorsque la longueur de pavois l dans le puits est inférieure ou égale à 20 mètres
-A = 0,7 + 0,035 l
-
-mètres carrés,
-
+A = 0,7 + 0,035 l (mètres carrés,)
 lorsque l est supérieur à 20 mètres
-A = 0,07 l
-
-mètres carrés.
-
-Dans ces formules, il n’est pas nécessaire de donner à l une valeur supérieure à
-0,7 L.
-Si le pavois a une hauteur moyenne supérieure à 1,2 mètre, la section requise doit
-être augmentée à raison de 0,004 mètre carré par mètre de longueur du puits pour
-chaque différence de hauteur de 0,1 mètre. Si le pavois a une hauteur moyenne inférieure à 0,9 mètre, la section requise peut être diminuée à raison de 0,004 mètre carré
-par mètre de longueur de puits pour chaque différence de hauteur de 0,1 mètre.
+A = 0,07 l (mètres carrés.)
+Dans ces formules, il n’est pas nécessaire de donner à l une valeur supérieure à 0,7 L.
+Si le pavois a une hauteur moyenne supérieure à 1,2 mètre, la section requise doit être
+augmentée à raison de 0,004 mètre carré par mètre de longueur du puits pour chaque
+différence de hauteur de 0,1 mètre. Si le pavois a une hauteur moyenne inférieure à
+0,9 mètre, la section requise peut être diminuée à raison de 0,004 mètre carré par mètre
+de longueur de puits pour chaque différence de hauteur de 0,1 mètre.
 Lorsque la longueur du pavois l dans le puits est inférieure ou égale à 66 pieds.
-A = 7,6 + 0,115 l
-
-pieds carrés,
-
+A = 7,6 + 0,115 l (pieds carrés,)
 lorsque l dépasse 66 pieds
-A = 0,23 l
+A = 0,23 l (pieds carrés.)
+Dans ces formules, il n’est pas nécessaire de donner à l une valeur supérieure à 0,7
+L.
+Si le pavois a une hauteur moyenne supérieure à 3,9 pieds, la section requise doit être
+augmentée à raison de 0,04 pied carré par pied de longueur du puits pour chaque différence de hauteur de 1 pied. Si le pavois a une hauteur moyenne inférieure à 3 pieds, la
+section requise peut être diminuée de 0,04 pied carré par pied de longueur pour chaque
+différence de hauteur de 1 pied.
 
-pieds carrés.
-
-Dans ces formules, il n’est pas nécessaire de donner à l une valeur supérieure
-à 0,7 L.
-Si le pavois a une hauteur moyenne supérieure à 3,9 pieds, la section requise doit
-être augmentée à raison de 0,04 pied carré par pied de longueur du puits pour chaque
-différence de hauteur de 1 pied. Si le pavois a une hauteur moyenne inférieure à 3
-pieds, la section requise peut être diminuée de 0,04 pied carré par pied de longueur
-pour chaque différence de hauteur de 1 pied.
-2. Sur les navires sans tonture la section calculée sera augmentée de 50 pour cent.
-Lorsque la tonture est inférieur à la normale, ce pourcentage s’obtient par interpolation.
+2. Sur les navires sans tonture la section calculée sera augmentée de 50 %. Lorsque
+la tonture est inférieure à la normale, ce pourcentage s’obtient par interpolation.
+3. Sur les navires pourvus d’un trunk qui ne répondent pas aux prescriptions de la
+règle 36 1 e ou qui possèdent des surbaux latéraux d’écoutille s’étendant de façon
+continue ou presque continue entre des superstructures détachées la section minimale des ouvertures des sabords de décharge est déterminée comme indiqué dans le
+tableau ci-après:
 
 31
 
@@ -1559,26 +1562,25 @@ Lorsque la tonture est inférieur à la normale, ce pourcentage s’obtient par 
 
 Navigation
 
-3. Sur les navires pourvus d’un trunk qui ne répondent pas aux prescriptions de la
-règle 36 1 e ou qui possèdent des surbaux latéraux d’écoutille s’étendant de façon
-continue ou presque continue entre des superstructures détachées la section minimale des ouvertures des sabords de décharge est déterminée comme indiqué dans le
-tableau ci-après:
 Largeur des écoutilles ou des trunks
 par rapport à la largeur du navire
 
 Section des sabords de décharge par
 rapport à la surface totale des pavois
 
-40% ou moins
-75% ou plus
+40 % ou moins
+75 % ou plus
 
-20%
-10%
+20 %
+10 %.
 
-Pour les largeurs intermédiaires, la section des sabords de décharge s’obtient par interpolation linéaire.
+Pour les largeurs intermédiaires, la section des sabords de décharge s’obtient par interpolation
+linéaire.
+
 4. Dans le cas de navires ayant une superstructure ouverte à l’une de ses extrémités
 ou à ses deux extrémités, des mesures adéquates approuvées par l’Administration
-doivent être prises pour évacuer l’eau pouvant s’introduire à l’intérieur de cette superstructure.
+doivent être prises pour évacuer l’eau pouvant s’introduire à l’intérieur de cette
+superstructure.
 5. Les seuils inférieurs des sabords de décharge doivent être aussi près que possible
 du pont. Les deux tiers de la section exigée pour les sabords de décharge doivent se
 trouver dans la moitié du puits la plus proche du point le plus bas de la courbe de
@@ -1587,34 +1589,32 @@ tonture.
 par des tringles ou des barres espacées d’environ 230 millimètres (9 pouces). Si les
 sabords de décharge sont munis de volets battants, un jeu suffisant doit être prévu
 pour empêcher tout coinçage. Les axes ou gonds des charnières doivent être en un
-matériau non corrodable. Si les volets battants sont munis de dispositifs
-d’assujettissement, ces dispositifs doivent être d’un type approuvé.
+matériau non corrodable. Si les volets battants sont munis de dispositifs d’assujettissement, ces dispositifs doivent être d’un type approuvé.
 Règle 25
 
 Protection de l’équipage
 
 1. La résistance des cloisons des roufles prévus pour le logement de l’équipage doit
 répondre aux exigences de l’Administration.
-2. Des rambardes ou des pavois efficaces doivent être installés dans toutes les parties
-exposées du pont de franc-bord et des ponts de superstructures. Les pavois ou rambardes doivent avoir au moins un mètre (39½ pouces) au-dessus du pont. Toutefois,
-lorsque cette hauteur risquerait de gêner les manœuvres normales du navire l’Administration peut approuver une hauteur moindre si elle estime qu’une protection suffisante est ainsi assurée.
+2. Des rambardes ou des pavois efficaces doivent être installés dans toutes les parties exposées du pont de franc-bord et des ponts de superstructures. Les pavois ou
+rambardes doivent avoir au moins un mètre (39½ pouces) au-dessus du pont. Toutefois, lorsque cette hauteur risquerait de gêner les manœuvres normales du navire
+l’Administration peut approuver une hauteur moindre si elle estime qu’une protection suffisante est ainsi assurée.
 3. La hauteur libre sous la filière la plus basse ne doit pas être supérieure à 230 millimètre (9 pouces). L’écartement entre les autres filières ne doit pas être supérieur à
 380 millimètres (15 pouces). Sur les navires ayant des gouttières arrondies, les rambardes doivent être placées sur les parties horizontales du pont.
-
-32
-
-Lignes de charge – conv.
-
-0.747.305.411
-
 4. Des passerelles, des filières, passages sous pont, ou autres dispositifs satisfaisants
 doivent être prévus pour la protection de l’équipage dans ses allées et venues entre
 les locaux qu’il habite, les entrées de la salle des machines et tout autre local utilisé
 pour l’exploitation normale du navire.
-5. La cargaison en pontée de tout navire doit être arrimée de telle sorte que toutes les
-ouvertures au droit de la cargaison qui donnent accès aux locaux de l’équipage, à la
-salle des machines et à tous les autres locaux utilisés pour l’exploitation du navire
+5. La cargaison en pontée de tout navire doit être arrimée de telle sorte que toutes
+les ouvertures au droit de la cargaison qui donnent accès aux locaux de l’équipage, à
+la salle des machines et à tous les autres locaux utilisés pour l’exploitation du navire
 puissent être convenablement fermées et assujetties pour empêcher toute admission
+32
+
+0.747.305.411
+
+Lignes de charge
+
 d’eau. Une protection efficace de l’équipage sous forme de garde-corps ou de filières doit être prévue au-dessus de la cargaison en pontée s’il n’existe pas de passage
 convenable sur le pont du navire ou en dessous.
 Règle 26
@@ -1646,6 +1646,13 @@ Ecoutilles
 4. Les écoutilles exposées situées sur le pont de franc-bord et sur le pont du gaillard
 ou au-dessus des caisses d’expansion des navires du type «A» doivent être munies
 de panneaux étanches aux intempéries en acier ou autre matériau équivalent.
+Systèmes d’évacuation de l’eau
+5. Les navires de type «A» munis d’un pavois doivent avoir des rambardes sur au
+moins la moitié de la longueur de la partie découverte du pont exposé ou posséder
+un autre système efficace d’évacuation de l’eau. Le can supérieur du carreau doit
+être maintenu aussi bas que possible.
+6. Lorsque les superstructures sont reliées par des trunks, des rambardes doivent
+être prévues sur toute la longueur des parties exposées du pont de franc-bord.
 
 33
 
@@ -1653,21 +1660,13 @@ de panneaux étanches aux intempéries en acier ou autre matériau équivalent.
 
 Navigation
 
-Systèmes d’évacuation de l’eau
-5. Les navires de type «A» munis d’un pavois doivent avoir des rambardes sur au
-moins la moitié de la longueur de la partie découverte du pont exposé ou posséder
-un autre système efficace d’évacuation de l’eau. Le can supérieur du carreau doit
-être maintenu aussi bas que possible.
-6. Lorsque les superstructures sont reliées par des trunks, des rambardes doivent être
-prévues sur toute la longueur des parties exposées du pont de franc-bord.
-
 Chapitre III
-Francs-Bords
+Francs-bords
 Règle 27
 
 Types de navires
 
-1. Pour la calcul du franc-bord, les navires sont divisés en deux types «A» et «B».
+1. Pour le calcul du franc-bord, les navires sont divisés en deux types «A» et «B».
 Type «A»
 2. Un navire du type «A» est un navire qui est conçu pour transporter uniquement
 des cargaisons liquides en vrac et qui n’est pourvu que d’ouvertures d’accès de faibles dimensions aux citernes de charge, ces ouvertures étant fermées par des panneaux en acier, ou en un matériau équivalent, munis de garnitures étanches. Un tel
@@ -1684,9 +1683,10 @@ réalisé.
 3. Un navire du type «A», de plus de 150 mètres (492 pieds) de long et conçu pour
 avoir des compartiments vides quand il est chargé à la ligne de charge d’été, doit
 pouvoir résister à l’envahissement de l’un quelconque de ces compartiments vides,
-supposé perméable à 95 pour cent, et rester à flot dans un état d’équilibre jugé satisfaisant par l’Administration. Dans un navire de ce type de plus de 225 mètres (738
-pieds) de long, la tranche des machines doit être traitée comme un compartiment
-envahissable, mais avec une perméabilité de 85 pour cent.
+supposé perméable à 95 %, et rester à flot dans un état d’équilibre jugé satisfaisant
+par l’Administration. Dans un navire de ce type de plus de 225 mètres (738 pieds) de
+long, la tranche des machines doit être traitée comme un compartiment envahissable,
+mais avec une perméabilité de 85 %.
 A titre d’indication pour les Administrations, les conditions suivantes peuvent être
 tenues pour satisfaisantes:
 a.
@@ -1696,30 +1696,28 @@ avoir lieu;
 
 b.
 
-La gîte maximale due à l’envahissement dissymétrique est de l’ordre de 150;
+La gîte maximale due à l’envahissement dissymétrique est de l’ordre de 15°;
 
 c.
 
 La hauteur métacentrique après envahissement est positive.
 
 4. On assignera à un navire du type «A» un franc-bord de base qui ne sera pas inférieur à celui qui figure dans la table A de la règle 28.
-
-34
-
-Lignes de charge – conv.
-
-0.747.305.411
-
 Type «B»
-5. Tous les navires qui ne satisfont pas aux prescriptions des paragraphes 2 et 3 de la
-présente règle sont considérés comme appartenant au type «B».
+5. Tous les navires qui ne satisfont pas aux prescriptions des par. 2 et 3 de la présente règle sont considérés comme appartenant au type «B».
 6. Aux navires du type «B» dont les écoutilles situées dans les emplacements de la
 catégorie 1 sont munies de panneaux conformes aux dispositions de la règle 15 7 ou
-de la règle 16, sauf dispositions contraires des paragraphes 7 à 10 inclus de la présente règle, il sera assigné des francs-bords conformes à ceux du tableau B (règle
-28).
+de la règle 16, sauf dispositions contraires des par. 7 à 10 inclus de la présente règle,
+il sera assigné des francs-bords conformes à ceux du tableau B (règle 28).
 7. Aux navires du type «B» de plus de 100 mètres (328 pieds) de long, il pourra être
 assigné un franc-bord inférieur à celui prévu au paragraphe 6 de la présente règle, à
 condition que l’Administration considère que, compte tenu du montant de la réduction:
+34
+
+Lignes de charge
+
+0.747.305.411
+
 a.
 
 Les mesures prises pour la protection de l’équipage sont satisfaisantes;
@@ -1738,16 +1736,16 @@ d.
 Le navire chargé à la ligne de charge d’été restera à flot dans un état
 d’équilibre satisfaisant après envahissement d’un compartiment avarié isolé
 quelconque à l’exception de la tranche des machines; la perméabilité de ce
-compartiment sera prise égale à 95 pour cent;
+compartiment sera prise égale à 95 %;
 
 e.
 
 Si le navire a plus de 225 mètres (738 pieds) de long, la tranche des machines doit être traitée comme un compartiment envahissable avec toutefois une
-perméabilité de 85 pour cent.
+perméabilité de 85 %.
 
 A titre d’indication pour l’Administration, il est précisé qu’aux fins d’application des
-paragraphes 7 d et e, les conditions prévues au paragraphe 3 alinéas a, b et c peuvent
-être considérées comme satisfaisantes.
+par. 7 d et e, les conditions prévues au par. 3 al. a, b et c peuvent être considérées
+comme satisfaisantes.
 Les calculs pourront être fondés sur les principales hypothèses suivantes:
 –
 
@@ -1764,11 +1762,19 @@ aucune cloison transversale principale n’est endommagée;
 –
 
 la hauteur du centre de gravité au-dessus de la ligne d’eau zéro est évaluée
-en prenant pour hypothèse un chargement homogène des cales et une quantité des liquides et approvisionnements consommables égale à 50 pour cent
-de la capacité maximale.
+en prenant pour hypothèse un chargement homogène des cales et une quantité des liquides et approvisionnements consommables égale à 50 % de la
+capacité maximale.
 
-8. Pour le calcul des francs-bords des navires du type «B» qui satisfont aux dispositions du paragraphe 7 de la présente règle, on ne diminuera pas la valeur indiquée au
-tableau B de la règle 28 de plus de 60 pour cent de la différence des valeurs indiquées aux tableaux B et A pour les navires de la longueur considérée.
+8. Pour le calcul des francs-bords des navires du type «B» qui satisfont aux dispositions du par. 7 de la présente règle, on ne diminuera pas la valeur indiquée au tableau
+B de la règle 28 de plus de 60 % de la différence des valeurs indiquées aux tableaux
+B et A pour les navires de la longueur considérée.
+9. La diminution mentionnée au paragraphe 8 peut être augmentée jusqu’à concurrence de 100 % de la différence entre les valeurs indiquées aux tables B et A de la
+règle 28 si le navire satisfait aux dispositions des règles 26 1., 2., 3., 5. et 6. comme
+s’il était un navire du type «A» et satisfait en outre aux dispositions du par. 7, al. a à
+d inclus de la présente règle, sous réserve de remplacer dans l’al. d l’envahissement
+d’un seul compartiment avarié quelconque par l’envahissement de deux compartiments quelconques adjacents dans le sens longitudinal, non compris la tranche des
+machines. De plus, tout navire de ce type de plus de 225 mètres (738 pieds) de long,
+chargé à la ligne de charge d’été, doit rester à flot dans un état d’équilibre satisfaisant après envahissement de la seule tranche des machines, la perméabilité de celleci étant présumée être de 85 %.
 
 35
 
@@ -1776,17 +1782,10 @@ tableau B de la règle 28 de plus de 60 pour cent de la différence des valeurs 
 
 Navigation
 
-9. La diminution mentionnée au paragraphe 8 peut être augmentée jusqu’à concurrence de 100 pour cent de la différence entre les valeurs indiquées aux tables B et A
-de la règle 28 si le navire satisfait aux dispositions des règles 26 1., 2., 3., 5. et 6.
-comme s’il était un navire du type «A» et satisfait en outre aux dispositions du paragraphe 7, alinéas a à d inclus de la présente règle, sous réserve de remplacer dans
-l’alinéa d l’envahissement d’un seul compartiment avarié quelconque par
-l’envahissement de deux compartiments quelconques adjacents dans le sens longitudinal, non compris la tranche des machines. De plus, tout navire de ce type de plus
-de 225 mètres (738 pieds) de long, chargé à la ligne de charge d’été, doit rester à flot
-dans un état d’équilibre satisfaisant après envahissement de la seule tranche des machines, la perméabilité de celle-ci étant présumée être de 85 pour cent.
-10. Aux navires du type «B» dont les panneaux d’écoutilles situés dans des emplacements de la catégorie 1 sont conformes aux dispositions de la règle 15, à l’exception toutefois du paragraphe 7 de ladite règle, il est assigné un franc-bord calculé
+10. Aux navires du type «B» dont les panneaux d’écoutilles situés dans des emplacements de la catégorie 1 sont conformes aux dispositions de la règle 15, à
+l’exception toutefois du par. 7 de ladite règle, il est assigné un franc-bord calculé
 d’après les valeurs indiquées à la table de base B de la règle 28 majorées des valeurs
 figurant au tableau suivant:
-
 Augmentation du franc-bord par rapport au franc-bord
 de base pour les navires du type «B» dont les panneaux d’écoutille
 ne sont pas conformes aux dispositions des règles 15 7 ou 16
@@ -1823,87 +1822,6 @@ du franc-bord
 114
 115
 116
-
-50
-52
-55
-57
-59
-62
-64
-68
-70
-
-117
-118
-119
-120
-121
-122
-123
-124
-125
-
-73
-76
-80
-84
-87
-91
-95
-99
-103
-
-126
-127
-128
-129
-130
-131
-132
-133
-134
-
-108
-112
-116
-121
-126
-131
-136
-142
-147
-
-36
-
-0.747.305.411
-
-Lignes de charge – conv.
-
-Longueur
-du navire
-(mètres)
-
-Augmentation
-du franc-bord
-(millimètres
-
-Longueur
-du navire
-(mètres)
-
-Augmentation
-du franc-bord
-(millimètres)
-
-Longueur
-du navire
-(mètres)
-
-Augmentation
-du franc-bord
-(millimètres)
-
 135
 136
 137
@@ -1927,6 +1845,15 @@ du franc-bord
 155
 156
 
+50
+52
+55
+57
+59
+62
+64
+68
+70
 153
 159
 164
@@ -1950,6 +1877,15 @@ du franc-bord
 247
 251
 
+117
+118
+119
+120
+121
+122
+123
+124
+125
 157
 158
 159
@@ -1973,6 +1909,15 @@ du franc-bord
 177
 178
 
+73
+76
+80
+84
+87
+91
+95
+99
+103
 254
 258
 261
@@ -1996,6 +1941,15 @@ du franc-bord
 306
 308
 
+126
+127
+128
+129
+130
+131
+132
+133
+134
 179
 180
 181
@@ -2019,6 +1973,15 @@ du franc-bord
 199
 200
 
+108
+112
+116
+121
+126
+131
+136
+142
+147
 311
 313
 315
@@ -2046,11 +2009,11 @@ Pour les longueurs intermédiaires, les francs-bords s’obtiennent par interpol
 Les francs-bords des navires d’une longueur supérieure à 200 mètres seront fixés par
 l’Administration.
 
-37
+36
 
 0.747.305.411
 
-Navigation
+Lignes de charge
 
 Augmentation du franc-bord par rapport au franc-bord
 de base pour les navires du type «B» dont les panneaux d’écoutille
@@ -2071,7 +2034,7 @@ Augmentation
 du franc-bord
 (pouces)
 
-350et
+350 et
 au-dessous
 360
 370
@@ -2158,13 +2121,12 @@ Navires du type «A»
 1. Le franc-bord de base pour les navires du type «A» est déterminé d’après la table
 suivante:
 
-38
+37
 
 0.747.305.411
-
-Lignes de charge – conv.
-
 Table A
+
+Navigation
 
 Table de franc-bord des navires du type «A»
 
@@ -2173,14 +2135,6 @@ du navire
 (mètres)
 
 Franc-bord
-
-Franc-bord
-
-(millimètres)
-
-Longueur
-du navire
-(mètres)
 
 24
 25
@@ -2219,6 +2173,16 @@ du navire
 58
 59
 60
+
+38
+
+Franc-bord
+
+(millimètres)
+
+Longueur
+du navire
+(mètres)
 
 Franc-bord
 
@@ -2420,12 +2384,11 @@ du navire
 
 (millimètres)
 
-39
-
 0.747.305.411
-Table A
 
-Navigation
+Lignes de charge
+
+Table A
 
 (suite)
 
@@ -2435,20 +2398,13 @@ du navire
 
 Franc-bord
 
-Longueur
-du navire
-(mètres)
-
-Franc-bord
-(millimètres)
-
-Longueur
-du navire
-(mètres)
-
 Franc-bord
 
 (millimètres)
+
+Longueur
+du navire
+(mètres)
 
 135
 136
@@ -2489,6 +2445,14 @@ Franc-bord
 171
 172
 173
+
+Franc-bord
+
+(millimètres)
+
+Longueur
+du navire
+(mètres)
 
 1719
 1736
@@ -2690,15 +2654,14 @@ Franc-bord
 3012
 3018
 
-40
-
 (millimètres)
 
+39
+
 0.747.305.411
-
-Lignes de charge – conv.
-
 Table A
+
+Navigation
 
 (suite)
 
@@ -2965,12 +2928,13 @@ linéaire.
 Les francs-bords des navires d’une longueur supérieure à 365 mètres seront fixés par
 l’Administration.
 
-41
+40
 
 0.747.305.411
-Table A
 
-Navigation
+Lignes de charge
+
+Table A
 
 Table de franc-bord des navires du type «A»
 
@@ -2985,7 +2949,7 @@ Longueur
 du navire
 (pieds)
 
-Franc-bords
+Franc-bord
 (pouces)
 
 Longueur
@@ -3199,13 +3163,12 @@ Franc-bord
 131,0
 131,4
 
-42
+41
 
 0.747.305.411
-
-Lignes de charge – conv.
-
 Table A
+
+Navigation
 
 (suite)
 
@@ -3398,12 +3361,13 @@ millimètres)
 721
 738
 
-43
+42
 
 0.747.305.411
-Table B
 
-Navigation
+Lignes de charge
+
+Table B
 
 (suite)
 
@@ -3411,7 +3375,7 @@ Longueur
 du navire
 (mètres)
 
-Franc-bords
+Franc-bord
 (millimètres)
 
 Longueur
@@ -3668,13 +3632,12 @@ Franc-bord
 3044
 3062
 
-44
+43
 
 0.747.305.411
-
-Lignes de charge – conv.
-
 Table B
+
+Navigation
 
 (suite)
 
@@ -3939,12 +3902,13 @@ Franc-bord
 4676
 4686
 
-45
+44
 
 0.747.305.411
-Table B
 
-Navigation
+Lignes de charge
+
+Table B
 
 (suite)
 
@@ -4099,7 +4063,12 @@ Pour les longueurs intermédiaires, les francs-bords s’obtiennent par interpol
 Les francs-bords des navires d’une longueur supérieure à 365 mètres seront fixés par
 l’Administration.
 
+45
+
+0.747.305.411
 Table B
+
+Navigation
 
 Table de franc-bord des navires du type «B»
 
@@ -4128,63 +4097,6 @@ Franc-bord
 90
 100
 110
-
-8,0
-8,9
-9,8
-10,8
-
-120
-130
-140
-150
-
-11,9
-13,0
-14,2
-15,5
-
-160
-170
-180
-190
-
-16,9
-18,3
-19,8
-21,3
-
-46
-
-0.747.305.411
-
-Lignes de charge – conv.
-
-Table B
-
-(suite)
-
-Longueur
-du navire
-(pieds)
-
-Franc-bord
-(pouces)
-
-Longueur
-du navire
-(pieds)
-
-Franc-bords
-(pouces)
-
-Longueur
-du navire
-(pieds)
-
-Franc-bord
-(pouces)
-
 200
 210
 220
@@ -4220,6 +4132,10 @@ Franc-bord
 520
 530
 
+8,0
+8,9
+9,8
+10,8
 22,9
 24,7
 26,6
@@ -4255,6 +4171,10 @@ Franc-bord
 98,1
 100,6
 
+120
+130
+140
+150
 540
 550
 560
@@ -4290,6 +4210,10 @@ Franc-bord
 860
 870
 
+11,9
+13,0
+14,2
+15,5
 103,0
 105,4
 107,7
@@ -4325,6 +4249,10 @@ Franc-bord
 164,3
 165,9
 
+160
+170
+180
+190
 880
 890
 900
@@ -4359,6 +4287,10 @@ Franc-bord
 1190
 1200
 
+16,9
+18,3
+19,8
+21,3
 167,4
 168,9
 170,4
@@ -4397,71 +4329,93 @@ Pour les longueurs intermédiaires, les francs-bords s’obtiennent par interpol
 Les francs-bords des navires d’une longueur supérieure à 1200 pieds seront fixés par
 l’Administration.
 
-47
+46
 
 0.747.305.411
-Règle 29
 
-Navigation
+Lignes de charge
+
+Règle 29
 
 Correction du franc-bord des navires d’une longueur inférieure ou
 égale à 100 mètres (328 pieds)
 
-Le franc-bord de base d’un navire de type «B» de longueur L comprise entre 24 mètres (79 pieds) et 100 mètres (328 pieds) et dont la longueur effective (E) de superstructures est inférieure ou égale à 35 pour cent de la longueur du navire doit être
-augmenté de la quantité suivante:
-7,5 (100–L)
+Le franc-bord de base d’un navire de type «B» de longueur L comprise entre
+24 mètres (79 pieds) et 100 mètres (328 pieds) et dont la longueur effective (E) de
+superstructures est inférieure ou égale à 35 pour cent de la longueur du navire doit
+être augmenté de la quantité suivante:
+
+E
+7,5 (100–L)  0,35 −  millimètres
+L
+
 où L
 E
 
 est la longueur du navire en mètres,
 est la longueur effective des superstructures en mètres, telle
-qu’elle est définie par le règle 35;
+qu’elle est définie par la règle 35;
 
 ou
-0,09 (328–L)
-où L
-E
-
+
+E
+0,09 (328–L)  0,35 −  pouces
+L
+
+où L est la longueur du navire en pieds,
+E est la longueur effective des superstructures en pieds, telle qu’elle
+est définie par la règle 35.
 Règle 30
 
-est la longueur du navire en pieds,
-est la longueur effective des superstructures en pieds, telle qu’elle
-est définie par le règle 35.
 Correction pour le coefficient de remplissage
 
 Lorsque le coefficient de remplissage (Cb) est supérieur à 0,68, le franc-bord de base
 défini à la règle 28 corrigé s’il y a lieu conformément aux règles 27 8) et 10) et règle
-29 doit être multiplié par le facteur
-Règle 31
+C + 0,68
+29 doit être multiplié par le facteur b
+1,36
 
 Correction de creux
-
+L
 1. Lorsque D est supérieur à
-
 , le franc-bord est augmenté de la valeur
+15
+L
+
+ D −  R millimètres,
+15 
+
+Règle 31
 
-R millimètres,
+L
+pour les longueurs inférieures à 120 mètres et 250 pour les longueurs
+0,48
+égales ou supérieures à 120 mètres, ou bien de la valeur suivante:
+L
+
+ D −  R pouces,
+15
+
+
 où R =
 
-pour les longueurs inférieures à 120 mètres et 250 pour les longueurs
-
-égales ou supérieures à 120 mètres, ou bien de la valeur suivante:
-R pouces,
+L
+pour les longueurs inférieures à 393,6 pieds et à 3 pour les
+131,2
+longueurs égales ou supérieures à 393,6 pieds.
 où R est égal à
 
-pour les longueurs inférieures à 393,6 pieds et à 3 pour les
-
-longueurs égales ou supérieures à 393,6 pieds.
-
-48
+47
 
 0.747.305.411
 
-Lignes de charge – conv.
+Navigation
 
 2. Lorsque D est inférieur à
 
+L
 , aucune réduction n’est prévue, sauf pour les navires
+15
 
 qui possèdent soit des superstructures fermées couvrant au moins une longueur égale
 à 0,6 L au milieu du navire, soit un trunk complet, soit un ensemble de superstructures fermées détachées et de trunks s’étendant sans interruption de l’avant à l’arrière,
@@ -4520,23 +4474,25 @@ Toutes autres superstructures
 
 Hauteur normale (en pieds)
 
-Pour des longueurs intermédiaires du navire, les hauteurs normales s’obtiennent par interpolation linéaire.
+Pour des longueurs intermédiaires du navire, les hauteurs normales s’obtiennent par
+interpolation linéaire.
 
 Règle 34
 
 Longueur des superstructures
 
-1. Sauf dispositions prévues dans le paragraphe 2 de la présente règle, la longueur
-d’une superstructure (S) est la longueur moyenne de la partie de la superstructure qui
+1. Sauf dispositions prévues dans le par. 2 de la présente règle, la longueur d’une
+superstructure (S) est la longueur moyenne de la partie de la superstructure qui
 s’étend à l’intérieur de la longueur (L).
-2. Lorsque la cloison d’extrémité d’une superstructure fermée présente une courbure
-convexe régulière à partir des murailles de cette superstructure, on peut considérer
-49
+
+48
 
 0.747.305.411
 
-Navigation
+Lignes de charge
 
+2. Lorsque la cloison d’extrémité d’une superstructure fermée présente une courbure
+convexe régulière à partir des murailles de cette superstructure, on peut considérer
 que cette superstructure s’étend en longueur jusqu’à une cloison plane équivalente,
 placée à une distance égale aux deux tiers de la flèche vers l’avant ou vers l’arrière
 de la partie courbe de la cloison. La flèche maximale pouvant être prise en considération est égale à la moitié de la largeur de la superstructure au point de raccordement de la façade courbe avec la muraille de la superstructure.
@@ -4544,9 +4500,9 @@ Règle 35
 
 Longueur effective des superstructures
 
-1. Sauf dispositions prévues dans le paragraphe 2 de la présente règle, la longueur
-effective (E) d’une superstructure fermée de hauteur normale est la longueur réelle
-de cette superstructure.
+1. Sauf dispositions prévues dans le par. 2 de la présente règle, la longueur effective
+(E) d’une superstructure fermée de hauteur normale est la longueur réelle de cette
+superstructure.
 2. Dans tous les cas où une superstructure fermée, de hauteur normale, est en retrait
 par rapport aux murailles, comme le permet la règle 3 10), la longueur effective est
 la longueur modifiée dans le rapport b/Bs dans lequel:
@@ -4570,9 +4526,6 @@ Règle 36
 Trunks
 
 1. Un trunk ou toute autre construction similaire ne s’étendant pas jusqu’aux murailles du navire est considéré comme efficace sous réserve que les conditions suivantes soient respectées:
-
-50
-
 a.
 
 Il est au moins aussi solide qu’une superstructure;
@@ -4584,16 +4537,18 @@ gouttière du pont du trunk est assez large pour constituer une passerelle satis
 munies de fermetures étanches aux intempéries peuvent être autorisées sur le
 pont de franc-bord;
 
+49
+
+0.747.305.411
+
+Navigation
+
 c.
 
 Une plate-forme permanente de manœuvre, s’étendant de l’avant à l’arrière
 et munie de rambardes, est constituée par le pont supérieur du trunk ou par
-
-0.747.305.411
-
-Lignes de charge – conv.
-
 des trunks détachés reliés aux superstructures par des passerelles permanentes efficaces;
+
 d.
 
 Les manches à air sont protégées par le trunk, par des capots étanches ou
@@ -4611,7 +4566,7 @@ même hauteur et de solidité équivalente;
 
 g.
 
-La largeur du trunk est au moins égale à 60 pour cent de la largeur du navire;
+La largeur du trunk est au moins égale à 60 % de la largeur du navire;
 
 h.
 
@@ -4621,9 +4576,8 @@ La longueur du trunk est au moins égale à 0,6 L s’il n’y a pas de superstr
 dans le rapport de sa largeur moyenne à B.
 3. La hauteur normale d’un trunk est la hauteur normale d’une superstructure autre
 qu’une demi-dunette.
-4. Lorsque la hauteur d’un trunk est inférieure à la normale, sa longueur effective est
-réduite dans le rapport de la hauteur réelle à la hauteur normale. Lorsque la hauteur
-des surbaux d’écoutille sur le pont supérieur du trunk est inférieure à la hauteur
+4. Lorsque la hauteur d’un trunk est inférieure à la normale, sa longueur effective
+est réduite dans le rapport de la hauteur réelle à la hauteur normale. Lorsque la hauteur des surbaux d’écoutille sur le pont supérieur du trunk est inférieure à la hauteur
 prescrite à la règle 15 1), la hauteur du trunk est réduite de la différence entre la
 hauteur réelle et la hauteur prescrite des surbaux d’écoutille.
 Règle 37
@@ -4637,16 +4591,25 @@ un navire de 122 mètres de long et au-dessus (14 pouces pour 79 pieds, 34 pouce
 pour 279 pieds et 42 pouces pour 400 pieds et au-dessus); pour des longueurs intermédiaires, les corrections d’obtiennent par interpolation linéaire.
 2. Lorsque la longueur effective totale des superstructures et trunks est inférieure à
 L, la réduction correspond au pourcentage indiqué dans un des deux tableaux suivants:
+
+50
+
+0.747.305.411
+
+Lignes de charge
+
 Pourcentage de réduction pour les navires du type «A»
 Longueur totale effective des superstructures et des trunks
-0
 
-Pourcentage de réduction pour tous les types
-de superstructure
+Pourcentage de
+réduction pour tous les
+types de superstructure
 
 0
 
 0,1 L 0,2 L 0,3 L 0,4 L 0,5 L 0,6 L 0,7 L 0,8 L 0,9 L 1,0 L
+
+0
 
 7
 
@@ -4664,27 +4627,28 @@ de superstructure
 
 75,3 87,7 100
 
-Pour les longueurs intermédiaires du superstructures les pourcentages s’obtiennent
-par interpolation linéaire.
-51
-
-0.747.305.411
-
-Navigation
+Pour les longueurs intermédiaires de superstructures les pourcentages s’obtiennent par
+interpolation linéaire.
 
 Pourcentage de réduction pour les navires du type «B»
 Ligne
 
-Longueur totale effective des superstructures et des trunks
-0
-
-0,1 L 0,2 L 0,3 L 0,4 L 0,5 L 0,6 L 0,7 L 0,8 L 0,9 L 1,0 L
-
 I
+
+Longueur totale effective des superstructures et des trunks
 
 Navires avec
 gaillard et sans
 château détaché
+Navires avec
+gaillard et avec
+château détaché
+
+II
+
+0
+
+0,1 L 0,2 L 0,3 L 0,4 L 0,5 L 0,6 L 0,7 L 0,8 L 0,9 L 1,0 L
 
 0
 
@@ -4694,31 +4658,21 @@ château détaché
 
 15
 
-23,5
-
-32
+23,5 32
 
 46
 
 63
 
 75,3 87,7 100
-
-II
-
-Navires avec
-gaillard et avec
-château détaché
 
 0
 
-6,3 12,7
+6,3
 
-19
+12,7 19
 
-27,5
-
-36
+27,5 36
 
 46
 
@@ -4726,12 +4680,14 @@ château détaché
 
 75,3 87,7 100
 
-Pour les longueurs intermédiaires du superstructures les pourcentages s’obtiennent
-par interpolation linéaire.
+Pour les longueurs intermédiaires de superstructures les pourcentages s’obtiennent par
+interpolation linéaire.
+
 3. Pour les navires du type «B»:
 a.
 
-Lorsque la longueur effective d’un château est inférieure à 0,2 L, les pourcentages sont obtenus par interpolation linéaire entre les lignes I et II.
+Lorsque la longueur effective d’un château est inférieure à 0,2 L, les
+pourcentages sont obtenus par interpolation linéaire entre les lignes I et II.
 
 b.
 
@@ -4741,6 +4697,10 @@ pourcentages sont tirés de la ligne II.
 c.
 
 Lorsque la longueur effective d’un gaillard est inférieure à 0,07 L, les pourcentages ci-dessus sont diminués de la quantité suivante:
+5x
+
+(0,07L - f)
+0,07 L
 
 dans laquelle f est la longueur effective du gaillard.
 Règle 38
@@ -4748,32 +4708,30 @@ Règle 38
 Tonture
 
 Observations générales
-1. La tonture se mesure à partir du livet du pont jusqu’à une ligne de référence tracée
-parallèlement à la flottaison prévue passant par le point d’intersection de la perpendiculaire milieu avec la ligne de tonture.
+
+1. La tonture se mesure à partir du livet du pont jusqu’à une ligne de référence tracée parallèlement à la flottaison prévue passant par le point d’intersection de la perpendiculaire milieu avec la ligne de tonture.
 2. Sur les navires prévus pour naviguer avec une quille inclinée, la tonture peut être
 mesurée par rapport à une ligne de référence parallèle à la flottaison en charge prévue.
-3. Sur les navires à pont découvert et sur les navires ayant des superstructures détachées, la tonture se mesure au pont de franc-bord.
-4. Sur les navires dont les hauts ont des formes inhabituelles comportant un talus ou
-un décrochement, la tonture est évaluée d’après le creux équivalent au milieu du navire.
-5. Sur les navires ayant une superstructure de hauteur normale s’étendant sur toute la
-longueur du pont de franc-bord, la tonture est mesurée au pont de la superstructure.
-Si la hauteur est supérieure à la hauteur normale, la plus faible différence (Z) entre la
-52
+51
 
 0.747.305.411
 
-Lignes de charge – conv.
+Navigation
 
-hauteur réelle et la hauteur normale est ajoutée à chacune des ordonnées extrêmes.
-De même, les ordonnées intermédiaires situées à L/6 et L/3 de chaque perpendiculaire sont augmentées respectivement de 0,444 Z et de 0,111 Z.
-6. Lorsque le pont supérieur d’une superstructure fermée a au moins la même tonture
-que la partie exposée du pont de franc-bord, il n’est pas tenu compte de la tonture de
-la partie couverte du pont de franc-bord.
+3. Sur les navires à pont découvert et sur les navires ayant des superstructures détachées, la tonture se mesure au pont de franc-bord.
+4. Sur les navires dont les hauts ont des formes inhabituelles comportant un talus ou
+un décrochement, la tonture est évaluée d’après le creux équivalent au milieu du navire.
+5. Sur les navires ayant une superstructure de hauteur normale s’étendant sur toute
+la longueur du pont de franc-bord, la tonture est mesurée au pont de la superstructure. Si la hauteur est supérieure à la hauteur normale, la plus faible différence (Z)
+entre la hauteur réelle et la hauteur normale est ajoutée à chacune des ordonnées extrêmes. De même, les ordonnées intermédiaires situées à L/6 et L/3 de chaque perpendiculaire sont augmentées respectivement de 0,444 Z et de 0,111 Z.
+6. Lorsque le pont supérieur d’une superstructure fermée a au moins la même tonture que la partie exposée du pont de franc-bord, il n’est pas tenu compte de la tonture de la partie couverte du pont de franc-bord.
 7. Lorsqu’une dunette ou un gaillard fermés ont une hauteur normale et une tonture
 plus importante que celle du pont de franc-bord, ou lorsque leur hauteur est supérieure à la hauteur normale, on augmente la tonture du pont de franc-bord de la manière indiquée au paragraphe 12 de la présente règle.
 Courbe de tonture normale
+
 8. Les ordonnées de la courbe de tonture normale sont données dans le tableau suivant:
 Courbe de tonture normale
+
 (L en mètres)
 Position
 
@@ -4781,10 +4739,12 @@ Ordonnées (en millimètres)
 
 Coefficients
 
+Moitié
+arrière
+
 Perpendiculaire arrière
-6 L à partir de la pp. AR
-1/ L à partir de la pp. AR
-3
+1/6 L à partir de la pp. AR
+1/3 L à partir de la pp. AR
 Milieu
 
 25 (L/3 + 10)
@@ -4797,46 +4757,38 @@ Milieu
 3
 1
 
+Moitié
+avant
+
 Milieu
-3 L à partir de la pp. AV
-1/ L à partir de la pp. AV
-6
+1/3 L à partir de la pp. AV
+1/6 L à partir de la pp. AV
 Perpendiculaire avant
 
 0
 5,6 (L/3 + 10)
 22,2 (L/3 + 10)
-50 (L/3+10)
+50 (L/3 + 10)
 
 1
 3
 3
 1
-
-Moitié
-arrière
-
-1/
-
-Moitié
-avant
-
-1/
 
 Mesure des écarts par rapport à la courbe de tonture normale
-9. Lorsque la ligne de tonture diffère de la ligne de tonture normale, les quatre ordonnées de chacune des courbes des moitiés avant et arrière sont multipliées par les
-coefficients correspondants donnés à la dernière colonne du tableau du paragraphe 8.
-Le huitième de la différence entre la somme des produits ainsi obtenus et celle des
-produits correspondant aux valeurs normales, détermine l’insuffisance ou l’excès de
-tonture des moitiés avant et arrière. La moyenne arithmétique des valeurs ainsi obtenues détermine l’insuffisance ou l’excès de tonture du pont.
 
-53
+9. Lorsque la ligne de tonture diffère de la ligne de tonture normale, les quatre ordonnées de chacune des courbes des moitiés avant et arrière sont multipliées par les
+coefficients correspondants donnés à la dernière colonne du tableau du par. 8. Le
+huitième de la différence entre la somme des produits ainsi obtenus et celle des produits correspondant aux valeurs normales, détermine l’insuffisance ou l’excès de
+tonture des moitiés avant et arrière. La moyenne arithmétique des valeurs ainsi obtenues détermine l’insuffisance ou l’excès de tonture du pont.
+52
 
 0.747.305.411
 
-Navigation
+Lignes de charge
 
 Courbe de tonture normale
+
 (L en pieds)
 Position
 
@@ -4844,10 +4796,12 @@ Ordonnées (en pouces)
 
 Coefficients
 
+Moitié
+arrière
+
 Perpendiculaire arrière
-6 L à partir de la pp. AR
-1/ L à partir de la pp. AR
-3
+1/6 L à partir de la pp. AR
+1/3 L à partir de la pp. AR
 Milieu
 
 0,1 L
@@ -4861,10 +4815,12 @@ Milieu
 3
 1
 
+Moitié
+avant
+
 Milieu
-3 L à partir de la pp. AV
-1/ L à partir de la pp. AV
-6
+1/3 L à partir de la pp. AV
+1/6 L à partir de la pp. AV
 Perpendiculaire avant
 
 0
@@ -4878,27 +4834,20 @@ Perpendiculaire avant
 3
 1
 
-Moitié
-arrière
-
-1/
-
-Moitié
-avant
-
-1/
-
 10. Lorsqu’il y a excès de tonture dans la moitié arrière et insuffisance de tonture
 dans la moitié avant, aucune réduction de franc-bord n’est accordée pour l’excès de
 tonture de la partie arrière et il n’est tenu compte que de l’insuffisance de tonture de
 la partie avant.
-11. Lorsqu’il y a excès de tonture dans la moitié avant et que l’insuffisance de tonture dans la moitié arrière ne dépasse pas 25 pour cent de la tonture normale, on
-prend en considération l’excès de tonture; lorsque l’insuffisance de tonture de la
-moitié arrière est supérieure à 50 pour cent de la tonture normale, il n’est pas tenu
-compte de l’excès de tonture à l’avant; lorsque la tonture à l’arrière se situe entre 50
-pour cent et 75 pour cent de la valeur normale, des corrections intermédiaires peuvent être admises pour l’excès de tonture à l’avant.
+11. Lorsqu’il y a excès de tonture dans la moitié avant et que l’insuffisance de tonture dans la moitié arrière ne dépasse pas 25 % de la tonture normale, on prend en
+considération l’excès de tonture; lorsque l’insuffisance de tonture de la moitié arrière
+est supérieure à 50 % de la tonture normale, il n’est pas tenu compte de l’excès de
+tonture à l’avant; lorsque la tonture à l’arrière se situe entre 50 % et 75 % de la valeur normale, des corrections intermédiaires peuvent être admises pour l’excès de
+tonture à l’avant.
 12. Lorsqu’un supplément de tonture est accordé pour une dunette ou un gaillard, il
 convient d’utiliser la formule suivante:
+1 L'
+s = y danslaquelle :
+3 L
 
 s
 
@@ -4907,7 +4856,8 @@ ajouter à l’excès de tonture,
 
 y
 
-= différence entre la hauteur réelle et la hauteur normale de la superstructure à l’extrémité de la ligne de tonture,
+= différence entre la hauteur réelle et la hauteur normale de la
+superstructure à l’extrémité de la ligne de tonture,
 
 L’ = longueur moyenne de la partie fermée de la dunette ou du gaillard,
 sans dépasser 0,5 L,
@@ -4917,26 +4867,35 @@ courbe de tonture réelle du pont de franc-bord et coupant l’ordonnée extrêm
 point situé au-dessous du pont de superstructure, à une distance de ce pont égale à la
 hauteur normale d’une superstructure. Le pont de superstructure ne doit en aucun
 point se trouver à une hauteur au-dessus de cette courbe plus faible que la hauteur
-54
 
-Lignes de charge – conv.
+53
 
 0.747.305.411
+
+Navigation
 
 normale de superstructure. Cette courbe doit être utilisée pour la détermination de la
 ligne de tonture des moitiés avant et arrière du navire.
 Correction pour écarts par rapport à la ligne de tonture normale
+
 13. La correction pour la tonture est égale à l’insuffisance ou à l’excès de tonture
-(voir paragraphes 9 à 11 de la présente règle), multiplié par le
+(voir par. 9 à 11 de la présente règle), multiplié par le
+facteur0,75 −
+
+S
+,
+2L
 
 S étant la longueur totale des superstructures fermées.
 Augmentation pour insuffisance de tonture
-14. Lorsque la tonture est moindre que la tonture normale, la correction pour insuffisance de tonture (voir paragraphe 13 de la présente règle) s’ajoute au franc-bord.
+
+14. Lorsque la tonture est moindre que la tonture normale, la correction pour
+insuffisance de tonture (voir par. 13 de la présente règle) s’ajoute au franc-bord.
 Déduction pour excès de tonture
-15. Dans les navires dont la superstructure fermée couvre 0,1 L en avant du milieu et
-0,1 L en arrière du milieu, la correction pour excès de tonture calculée d’après les
-dispositions du paragraphe 11 de la présente règle est déduite du franc-bord; dans les
-navires dont aucune superstructure fermée ne couvre le milieu, le franc-bord ne subit
+
+15. Dans les navires dont la superstructure fermée couvre 0,1 L en avant du milieu
+et 0,1 L en arrière du milieu, la correction pour excès de tonture calculée d’après les
+dispositions du par. 11 de la présente règle est déduite du franc-bord; dans les navires dont aucune superstructure fermée ne couvre le milieu, le franc-bord ne subit
 aucune déduction; lorsqu’une superstructure fermée couvre moins de 0,1 L en avant
 du milieu et moins de 0,1 L en arrière du milieu, la déduction s’obtient par interpolation linéaire. La déduction maximum pour excès de tonture est de 125 millimètres
 par 100 mètres de longueur (1½ pouce par 100 pieds de longueur).
@@ -4948,34 +4907,57 @@ Hauteur minimale d’étrave
 l’assiette prévue et le livet en abord du pont découvert. Cette hauteur ne doit pas être
 inférieure aux valeurs données par les formules suivantes:
 pour les navires de moins de 250 mètres de longueur:
-
+L  1,36
+
+millimètres;
+56L1 −
+
+500
+
+ C b + 0,68
 pour les navires d’une longueur égale ou supérieure à 250 mètres:
+1,36
+7000
+millimètres;
+C b + 0,68
+L
 
-L est la longueur du navire en mètres, et
+est la longueur du navire en mètres, et
+
 Cb est le coefficient de remplissage dont la valeur ne doit pas être prise inférieure à 0,68;
-ou bien,
 
-55
+54
 
 0.747.305.411
 
-Navigation
+Lignes de charge
 
+ou bien,
 pour les navires de moins de 820 pieds de longueur:
+L  1,36
+
+pouces;
+0,672L1 −
+
+1640
+
+ C b + 0,68
 
 pour les navires de 820 pieds au minimum:
-
+1,36
+275,6
+pouces;
+C b + 0,68
 L
-Cb
 
 est la longueur du navire en pieds, et
-est le coefficient de remplissage dont la valeur ne doit pas être prise inférieure
-à 0,68;
 
-2. Lorsque la hauteur d’étrave prévue au paragraphe 1 de la présente règle est obtenue grâce à la tonture, celle-ci doit s’étendre sur 15 pour cent au moins de la longueur du navire mesurée à partir de la perpendiculaire avant. Lorsqu’elle est obtenue
-grâce à l’existence d’une superstructure, cette dernière doit s’étendre de l’étrave à un
-point situé au moins à 7 pour cent de L en arrière de la perpendiculaire avant, et doit
-satisfaire aux conditions suivantes:
+Cb est le coefficient de remplissage dont la valeur ne doit pas être prise inférieure à 0,68;
+2. Lorsque la hauteur d’étrave prévue au paragraphe 1 de la présente règle est obtenue grâce à la tonture, celle-ci doit s’étendre sur 15 % au moins de la longueur du
+navire mesurée à partir de la perpendiculaire avant. Lorsqu’elle est obtenue grâce à
+l’existence d’une superstructure, cette dernière doit s’étendre de l’étrave à un point
+situé au moins à 7 % de L en arrière de la perpendiculaire avant, et doit satisfaire aux
+conditions suivantes:
 a.
 
 Sur les navires d’une longueur inférieure ou égale à 100 mètres (328 pieds),
@@ -4988,56 +4970,66 @@ pas nécessaire qu’elle soit conforme aux dispositions de la règle 3 10) mais
 elle doit être munie de dispositifs de fermeture donnant satisfaction à
 l’Administration.
 
-3. L’Administration peut accorder des dérogations lorsque des conditions exceptionnelles d’exploitation du navire ne lui permettent pas de se conformer aux dispositions des paragraphes 1 et 2 de la présente règle.
+3. L’Administration peut accorder des dérogations lorsque des conditions
+exceptionnelles d’exploitation du navire ne lui permettent pas de se conformer aux
+dispositions des par. 1 et 2 de la présente règle.
 Règle 40
 
 Francs-bords minimaux
 
 Franc-bord d’été
+
 1. Le franc-bord minimal d’été est le franc-bord tiré des tableaux appropriés de la
 règle 28 assorti des corrections mentionnées dans la règle 27 dans la mesure où elle
 s’applique, les règles 29, 30, 31, 32, 37 et 38 et, s’il y a lieu, la règle 39 de la présente Annexe.
-2. Le franc-bord en eau salée, calculé conformément au paragraphe 1 de la présente
-règle, mais sans la correction pour la position de la ligne de pont prévue à la règle
-32, ne doit pas être inférieur à 50 millimètres (2 pouces). Pour les navires dont les
-écoutilles situées sur les parties exposées du pont de franc-bord sont munies de panneaux ne répondant pas aux prescriptions des règles 15 7), 16 ou 26, ce franc-bord
-ne doit pas être inférieur à 150 millimètres (6 pouces).
+2. Le franc-bord en eau salée, calculé conformément au par. 1 de la présente règle,
+mais sans la correction pour la position de la ligne de pont prévue à la règle 32, ne
+doit pas être inférieur à 50 millimètres (2 pouces). Pour les navires dont les écoutilles situées sur les parties exposées du pont de franc-bord sont munies de panneaux
+ne répondant pas aux prescriptions des règles 15 7), 16 ou 26, ce franc-bord ne doit
+pas être inférieur à 150 millimètres (6 pouces).
 
-56
-
-Lignes de charge – conv.
+55
 
 0.747.305.411
 
+Navigation
+
 Franc-bord tropical
+
 3. Le franc-bord minimal dans la zone tropical s’obtient en déduisant du franc-bord
 d’été 1/48e du tirant d’eau d’été mesuré à partir du dessus de quille jusqu’au centre
 de l’anneau de la marque de franc-bord.
-4. Le franc-bord en eau salée, calculé conformément au paragraphe 1 de la présente
-règle, mais sans la correction pour la position de la ligne de pont prévue à la règle 32
-ne doit pas être inférieur à 50 millimètres (2 pouces). Pour les navires dont les écoutilles situées dans les emplacements de la catégorie 1 sont munies de panneaux ne
+4. Le franc-bord en eau salée, calculé conformément au par. 1 de la présente règle,
+mais sans la correction pour la position de la ligne de pont prévue à la règle 32 ne
+doit pas être inférieur à 50 millimètres (2 pouces). Pour les navires dont les écoutilles situées dans les emplacements de la catégorie 1 sont munies de panneaux ne
 répondant pas aux prescriptions des règles 15 7), 16 ou 26, ce franc-bord ne doit pas
 être inférieur à 150 millimètres (6 pouces).
 Franc-bord d’hiver
-5. Le franc-bord minimal d’hiver s’obtient en ajoutant au franc-bord d’été 1/48e du
+
+5. Le franc-bord minimal d’hiver s’obtient en ajoutant au franc-bord d’été 1/48 du
 tirant d’eau mesuré depuis le dessus de quille jusqu’au centre de l’anneau de la marque de franc-bord.
 Franc-bord d’hiver dans l’Atlantique nord
+
 6. Le franc-bord minimal des navires ne dépassant pas 100 mètres (328 pieds) de
 longueur qui naviguent, pendant la période saisonnière d’hiver, dans une partie quelconque de la région définie à la règle 52 de l’Annexe II est égal au franc-bord
 d’hiver augmenté de 50 millimètres (2 pouces). Pour les autres navires, il est égal au
 franc-bord d’hiver.
 Franc-bord en eau douce
-7. Le franc-bord minimal en eau douce de densité égale à 1 s’obtient en déduisant du
-franc-bord minimal en eau salée la valeur suivante:
 
+7. Le franc-bord minimal en eau douce de densité égale à 1 s’obtient en déduisant
+du franc-bord minimal en eau salée la valeur suivante:
+∆
+centimètres (pouces)
+40T
 où
 
 ∆ = déplacement en eau salée, en tonnes, à la flottaison en charge d’été;
-T = tonne par centimètre (ou par pouce) d’immersion en eau salée, à
-flottaison en charge d’été.
+T = tonne par centimètre (ou par pouce) d’immersion en eau salée,
+à flottaison en charge d’été.
 
 8. Lorsque le déplacement à la flottaison en charge d’été ne peut être déterminé de
-façon certaine, la déduction doit être égale à 1/48e du tirant d’eau d’été mesuré depuis le dessus de quille jusqu’au centre de l’anneau de la marque de franc-bord.
+façon certaine, la déduction doit être égale à 1/48 du tirant d’eau d’été mesuré depuis
+le dessus de quille jusqu’au centre de l’anneau de la marque de franc-bord.
 
 Chapitre IV
 Prescriptions particulières aux navires auxquels est assigné
@@ -5047,12 +5039,14 @@ Règle 41
 Champ d’application du présent chapitre
 
 Les règles 42 à 45 incluse s’appliquent uniquement aux navires auxquels sont assignés des francs-bords pour transport de bois.
-57
+
+56
 
 0.747.305.411
-Règle 42
 
-Navigation
+Lignes de charge
+
+Règle 42
 
 Définitions
 
@@ -5070,14 +5064,17 @@ Règle 43
 Construction du navire
 
 Superstructure
+
 1. Le navire doit avoir un gaillard dont la hauteur soit au moins égale à la hauteur
 normale et la longueur au moins égale à 0,07 L. De plus, tout navire dont la longueur
 est inférieure à 100 mètres (328 pieds) doit avoir à l’arrière une dunette ayant au
 moins la hauteur normale ou une demi-dunette surmontée d’un roufle ou d’un capot
 solide en acier, l’ensemble atteignant au moins cette même hauteur totale.
 Ballasts de double fond
+
 2. Les ballasts de double fond situés dans la demi-longueur du navire au milieu doivent avoir un cloisonnement longitudinal convenable étanche.
 Pavois
+
 3. Le navire doit être muni, soit de pavois fixes d’une hauteur au moins égale à 1
 mètre (39½ pouces), spécialement renforcés à la partie supérieure, supportés par de
 solides jambettes fixées au pont et pourvus des sabords de décharge nécessaire, soit
@@ -5087,16 +5084,17 @@ Règle 44
 Arrimage
 
 Généralités
+
 1. Les ouvertures dans le pont exposé sur lesquelles la pontée est arrimée doivent
 être soigneusement fermées et assujetties. Les manches à air doivent être efficacement protégées.
 2. Les chargements de bois en pontée doivent s’étendre au moins sur toute la longueur disponible, c’est-à-dire la longueur totale du ou des puits entre superstructures. S’il n’y a pas de superstructure à l’extrémité arrière, la pontée doit s’étendre au
 moins jusqu’à l’extrémité arrière de l’écoutille située le plus en arrière. La pontée
 
-58
-
-Lignes de charge – conv.
+57
 
 0.747.305.411
+
+Navigation
 
 doit être arrimée aussi solidement que possible au moins jusqu’à une hauteur égale à
 la hauteur normale d’une superstructure.
@@ -5105,12 +5103,14 @@ grande largeur du navire.
 4. Le chargement de bois en pontée doit être arrimé de façon compacte, amarré et
 assujetti. Il ne doit gêner en aucune façon la navigation et l’exploitation du navire.
 Montants
+
 5. Lorsque la nature du bois exige l’installation de montants, ces derniers doivent
 avoir une résistance appropriée compte tenu de la largeur du navire; leur écartement
 doit être en rapport avec la longueur et le type du bois transporté, mais ne doit pas
 dépasser 3 mètres (9,8 pieds). De robustes cornières ou des sabots métalliques efficacement fixés à la tôle gouttière ou tout autre dispositif aussi efficace doivent être
 prévus pour maintenir les montants.
 Saisines
+
 6. La pontée doit être efficacement fixée sur toute sa longueur par des saisines traversières indépendantes les unes des autres, et dont l’écartement ne dépasse pas 3
 mètres (9,8 pieds). Les pitons à œil prévus pour ces saisines doivent être efficacement fixés au carreau ou à la tôle gouttière à des intervalles de 3 mètres (9,8 pieds)
 au maximum. La distance entre une cloison d’extrémité de superstructures et le premier piton à œil ne doit pas dépasser 2 mètres (6,6 pieds). Des pitons à œil et des
@@ -5124,22 +5124,26 @@ l’écartement des saisines doit être réduit ou d’autres dispositions appro
 être prises en fonction de cette longueur.
 9. Tous les dispositifs exigés pour la fixation des saisines doivent avoir une résistance qui corresponde à celle de ces saisines.
 Stabilité
-10. Une marge suffisante de stabilité doit être prévue pour tous les stades du voyage,
-compte tenu des augmentations de poids, telles que celles qui résultent d’une absorption d’eau par la cargaison et du givrage, ainsi que des pertes de poids provenant
-de la consommation du combustible et des approvisionnements.
 
-59
+10. Une marge suffisante de stabilité doit être prévue pour tous les stades du
+voyage, compte tenu des augmentations de poids, telles que celles qui résultent
+d’une absorption d’eau par la cargaison et du givrage, ainsi que des pertes de poids
+provenant de la consommation du combustible et des approvisionnements.
+
+58
 
 0.747.305.411
 
-Navigation
+Lignes de charge
 
 Protection de l’équipage, accès à la tranche des machines, etc.
+
 11. En sus des prescriptions de la règle 25 5) de la présente Annexe, des garde-corps
 ou des filières de sécurité établis avec un écartement vertical maximum de 33 cm (13
 pouces) doivent être installés de chaque côte de la pontée jusqu’à une hauteur d’au
 moins un mètre (39 pouces) au-dessus de la cargaison.
 Appareils à gouverner
+
 12. Les appareils à gouverner doivent être efficacement protégés contre tout dommage provoqué par la cargaison et être accessibles dans toute la mesure du possible.
 Des dispositions efficaces doivent être prises pour permettre de gouverner en cas
 d’avarie des appareils à gouverner principaux.
@@ -5151,15 +5155,14 @@ Calcul du franc-bord
 27 5), 6) et 11), 28, 29, 30, 31, 32, 37 et 38. Toutefois, il y a lieu de remplacer les
 pourcentages donnés dans la règle 37 par les suivants:
 Longueur effective totale des superstructures
-
-Déduction pour tous
-les types de superstructures (en pourcentage)
-
 0
 
-0,1 L 0,2 L 0,3 L 0,4 L 0,5 L 0,6 L 0,7 L 0,8 L 0,9 L 1,0 L
-
+Déduction pour tous
 20
+les types de superstructures
+(en pourcentage)
+
+0,1 L 0,2 L 0,3 L 0,4 L 0,5 L 0,6 L 0,7 L 0,8 L 0,9 L 1,0 L
 
 31
 
@@ -5195,22 +5198,24 @@ dessus de quille.
 prescriptions de la règle 40 7), à partir du franc-bord d’été des navires transportant
 du bois en pontée.
 
-60
-
-Lignes de charge – conv.
+59
 
 0.747.305.411
+
+Navigation
+
 Annexe II
 
 Zones, régions et périodes saisonnières
 Les zones et régions définies dans la présente Annexe satisfont en général aux critères suivants:
 Zone d’été:
-10 pour cent au maximum de vents atteignant ou dépassant la force 8 de
-l’échelle Beaufort (34 nœuds);
-Zone tropicale:
-1 pour cent au maximum de vents atteignant ou dépassant la force 8 de
-l’échelle Beaufort (34 noeuds); une tempête tropicale au maximum par période décennale sur une superficie de 5 au carré, ceci dans n’importe quel
-mois de l’année.
+
+– 10 % au maximum de vents atteignant ou dépassant la force
+8 de l’échelle Beaufort (34 nœuds);
+Zone tropicale: – 1 % au maximum de vents atteignant ou dépassant la force 8
+de l’échelle Beaufort (34 noeuds); une tempête tropicale au
+maximum par période décennale sur une superficie de 5 au
+carré, ceci dans n’importe quel mois de l’année.
 Toutefois, pour des raisons pratiques, il a été jugé possible de les assouplir dans
 certaines régions particulières.
 Une carte des zones et régions5 définies ci-après est jointe à la présente Annexe à
@@ -5220,16 +5225,16 @@ Règle 46
 Zones et régions périodiques d’hiver de l’hémisphère nord
 
 1. Zones périodiques d’hiver I et II de l’Atlantique nord
-a.
+a)
 
 La zone périodique d’hiver I de l’Atlantique nord a les limites suivantes:
 le méridien 50° W. de la côte du Groenland au parallèle 45° N., ce parallèle
 jusqu’au méridien 15° W., ce méridien jusqu’au parallèle 60° N., ce parallèle
 jusqu’au méridien de Greenwich, ce méridien vers le nord.
-
 Périodes saisonnières:
 Hiver: 16 octobre–15 avril
 Eté: 16 avril–15 octobre
+
 b.
 
 La limite sud de la zone périodique d’hiver II de l’Atlantique nord est ainsi
@@ -5238,24 +5243,25 @@ Le méridien 68° 30’ W. de la côte des Etats-Unis au parallèle 40° N., la
 loxodromie jusqu’au point de latitude 36° N. et de longitude 73° W., le parallèle 36° N. jusqu’au méridien 25° W., la loxodromie jusqu’au cap Toriñana.
 Sont exclues de cette zone la zone périodique d’hiver I de l’Atlantique nord et
 la partie de la mer Baltique située au-delà du parallèle du Skaw dans le Skagerrak.
-
-5
-
-Cette carte, jubilée au RO 1968 824 n’est pas reproduite dans le présent recueil.
-
-61
-
-0.747.305.411
-
-Navigation
-
 Périodes saisonnières:
 Hiver: 1er novembre–31 mars
 Eté: 1er avril–31 octobre
+
+5
+
+60
+
+Cette carte, publiée au RO 1968 824, n’est pas reproduite dans le présent recueil.
+
+0.747.305.411
+
+Lignes de charge
+
 2. Région périodique d’hiver de l’Atlantique nord
 Les limites de la région périodique d’hiver de l’Atlantique nord sont ainsi définies:
-le méridien 68° 30’ W. de la côte des Etats-Unis au parallèle 40° N., la loxodromie jusqu’au point d’intersection le plus sud du méridien 61° W. avec la
-côte du Canada; les côtes est du Canada et des Etats-Unis.
+le méridien 68° 30’ W. de la côte des Etats-Unis au parallèle 40° N., la loxodromie
+jusqu’au point d’intersection le plus sud du méridien 61° W. avec la côte du Canada;
+les côtes est du Canada et des Etats-Unis.
 Périodes saisonnières
 Pour les navires d’une longueur supérieure à 100 mètres (328 pieds):
 Hiver: 16 décembre–15 février
@@ -5265,11 +5271,10 @@ Hiver: 1er novembre–31 mars
 Eté: 1er avril–31 octobre
 3. Zone périodique d’hiver du Pacifique nord
 La limite sud de la zone périodique d’hiver du Pacifique nord est ainsi définie:
-le parallèle 50° N. de la côte est de l’URSS à la côte ouest de Sakhaline; la
-côte ouest de Sakhaline jusqu’à l’extrémité sud des îles Kouriles, la loxodromie jusqu’à Wakkanai, île d’Hokkaido, Japon; les côtes est et sud de l’île
-d’Hokkaido jusqu’au méridien 145° E.; ce méridien jusqu’au parallèle 35°
-N., ce parallèle jusqu’au méridien 150° W., la loxodromie jusqu’à la pointe
-sud de l’île de Dall dans l’Alaska.
+le parallèle 50° N. de la côte est de l’URSS à la côte ouest de Sakhaline; la côte
+ouest de Sakhaline jusqu’à l’extrémité sud des îles Kouriles, la loxodromie jusqu’à
+Wakkanai, île d’Hokkaido, Japon; les côtes est et sud de l’île d’Hokkaido jusqu’au
+méridien 145° E.; ce méridien jusqu’au parallèle 35° N., ce parallèle jusqu’au méridien 150° W., la loxodromie jusqu’à la pointe sud de l’île de Dall dans l’Alaska.
 Périodes saisonnières:
 Hiver: 16 octobre–15 avril
 Eté: 16 avril–15 octobre
@@ -5278,66 +5283,57 @@ Règle 47
 Zone périodique d’hiver de l’hémisphère sud
 
 La limite nord de la zone périodique d’hiver de l’hémisphère sud est ainsi définie:
-la loxodromie du cap Tres Puntas sur la côte est du continent américain au
-point de latitude 34° S. et de longitude 50° W., le parallèle 34° S. jusqu’au
-méridien 17° E.; la loxodromie jusqu’au point de latitude 35°10’ S. et de
-longitude 20° E.; la loxodromie jusqu’au point de latitude 34° S. et de longitude 28° E.; la loxodromie jusqu’au point de latitude 35° 30’ S. et de longitude 118° E.; la loxodromie de ce point jusqu’au cap Grim sur la côte
-nord-ouest de Tasmanie; les côtes nord et est de Tasmanie jusqu’à
-l’extrémité sud de l’île de Bruny; les loxodromies tracées successivement
-jusqu’à Black Rock Point dans l’île Stewart au point de latitude 47° S. et de
-longitude 170° E. et, de là, au point de latitude 33° S. et de longitude 170°
-W.; le parallèle 33° S. jusqu’à la côte ouest du continent américain.
-
-62
-
-Lignes de charge – conv.
-
-0.747.305.411
-
+la loxodromie du cap Tres Puntas sur la côte est du continent américain au point de
+latitude 34° S. et de longitude 50° W., le parallèle 34° S. jusqu’au méridien 17° E.;
+la loxodromie jusqu’au point de latitude 35°10’ S. et de longitude 20° E.; la loxodromie jusqu’au point de latitude 34° S. et de longitude 28° E.; la loxodromie
+jusqu’au point de latitude 35° 30’ S. et de longitude 118° E.; la loxodromie de ce
+point jusqu’au cap Grim sur la côte nord-ouest de Tasmanie; les côtes nord et est de
+Tasmanie jusqu’à l’extrémité sud de l’île de Bruny; les loxodromies tracées successivement jusqu’à Black Rock Point dans l’île Stewart au point de latitude 47° S. et
+de longitude 170° E. et, de là, au point de latitude 33° S. et de longitude 170° W.; le
+parallèle 33° S. jusqu’à la côte ouest du continent américain.
 Périodes saisonnières:
 Hiver: 16 avril–15 octobre
 Eté: 16 octobre–15 avril
+
+61
+
+0.747.305.411
 Règle 48
+
+Navigation
 
 Zone tropicale
 
 1. Limite nord de la zone tropicale
 La limite nord de la zone tropicale est ainsi définie:
-le parallèle 13° N. de la côte est du continent américain au méridien 60° W.;
-la loxodromie jusqu’au point de latitude 10° N. et de longitude 58° W.; le
-parallèle 10° N. jusqu’au méridien 20° W., ce méridien vers le nord jusqu’au
-parallèle 30° N.; ce parallèle jusqu’à la côte ouest d’Afrique; le parallèle 8°
-N. de la côte est d’Afrique jusqu’au méridien 70° E.; ce méridien vers le
-nord jusqu’au parallèle 13° N.; ce parallèle jusqu’à la côte ouest de l’Inde; la
-côte sud de l’Inde jusqu’au point de latitude 10° 30’ N. sur la côte est; la
-loxodromie jusqu’au point de latitude 9° N. et de longitude 82° E.; le méridien 82° E. jusqu’au parallèle 8° N.; ce parallèle jusqu’à la côte ouest de Malaisie; les côtes du sud-est asiatique au point de latitude 10° N. sur la côte est
-du Viet-nam; le parallèle 10° N. jusqu’à la longitude 145° E. le méridien
-145° E. jusqu’à la latitude 13° N.; le parallèle 13° N. jusqu’à la côte ouest du
-continent américain.
-Saïgon est considéré comme étant à la limite de la zone tropicale et de la
-zone périodique tropicale.
+le parallèle 13° N. de la côte est du continent américain au méridien 60° W.; la loxodromie jusqu’au point de latitude 10° N. et de longitude 58° W.; le parallèle 10° N.
+jusqu’au méridien 20° W., ce méridien vers le nord jusqu’au parallèle 30° N.; ce parallèle jusqu’à la côte ouest d’Afrique; le parallèle 8° N. de la côte est d’Afrique
+jusqu’au méridien 70° E.; ce méridien vers le nord jusqu’au parallèle 13° N.; ce parallèle jusqu’à la côte ouest de l’Inde; la côte sud de l’Inde jusqu’au point de latitude
+10° 30’ N. sur la côte est; la loxodromie jusqu’au point de latitude 9° N. et de longitude 82° E.; le méridien 82° E. jusqu’au parallèle 8° N.; ce parallèle jusqu’à la côte
+ouest de Malaisie; les côtes du sud-est asiatique au point de latitude 10° N. sur la
+côte est du Viet-nam; le parallèle 10° N. jusqu’à la longitude 145° E. le méridien
+145° E. jusqu’à la latitude 13° N.; le parallèle 13° N. jusqu’à la côte ouest du continent américain.
+Saïgon est considéré comme étant à la limite de la zone tropicale et de la zone périodique tropicale.
 2. Limite sud de la zone tropicale
 La limite sud de la zone tropicale est ainsi définie:
-la loxodromie du Port de Santos, Brésil, jusqu’à l’intersection du méridien
-40° W. et du tropique du Caricorne; le tropique du Capricorne jusqu’à la
-côte ouest de l’Afrique; le parallèle 20° S. de la côte est de l’Afrique à la
-côte ouest de Madagascar; les côtes ouest et nord de Madagascar jusqu’au
-méridien 50° E.; ce méridien vers le nord jusqu’au parallèle 10° S., ce parallèle jusqu’au méridien 98° E.; la loxodromie jusqu’à Port Darwin, Australie; les côtes de l’Australie et de l’Ile Wessel vers l’est jusqu’au cap Wessel; le parallèle 11° S. jusqu’à la côte ouest du cap York; le parallèle 11° S.
-de la côte est du cap York jusqu’au méridien 150° W.; la loxodromie jusqu’au point de latitude 26° S. et de longitude 75° W.; la loxodromie jusqu’à
-la côte ouest du continent américain au point de latitude 30° S.
-Coquimbo et Santos sont considéré comme étant à la limite de la zone tropicale et de la zone d’été.
-
-63
-
-0.747.305.411
-
-Navigation
-
+la loxodromie du Port de Santos, Brésil, jusqu’à l’intersection du méridien 40° W. et
+du tropique du Capricorne; le tropique du Capricorne jusqu’à la côte ouest de
+l’Afrique; le parallèle 20° S. de la côte est de l’Afrique à la côte ouest de Madagascar; les côtes ouest et nord de Madagascar jusqu’au méridien 50° E.; ce méridien
+vers le nord jusqu’au parallèle 10° S., ce parallèle jusqu’au méridien 98° E.; la loxodromie jusqu’à Port Darwin, Australie; les côtes de l’Australie et de l’Ile Wessel
+vers l’est jusqu’au cap Wessel; le parallèle 11° S. jusqu’à la côte ouest du cap York;
+le parallèle 11° S. de la côte est du cap York jusqu’au méridien 150° W.; la loxodromie jusqu’au point de latitude 26° S. et de longitude 75° W.; la loxodromie
+jusqu’à la côte ouest du continent américain au point de latitude 30° S.
+Coquimbo et Santos sont considéré comme étant à la limite de la zone tropicale et de
+la zone d’été.
 3. Régions comprises dans la zone tropicale
 Les régions suivantes sont considérées comme appartenant à la zone tropicale:
+
+62
+
 a.
 
-Le canal de Suez, la mer Rouge et le golfe d’Aden, entre Port-Saïd et le méridien 45° E.;
+Le canal de Suez, la mer Rouge et le golfe d’Aden, entre Port-Saïd et le
+méridien 45° E.;
 Aden et Berbera sont considérés comme étant à la limite de la zone tropicale
 et de la zone périodique tropicale;
 
@@ -5347,9 +5343,13 @@ Le golfe Persique jusqu’au méridien 59° E.;
 
 c.
 
-La région délimitée par le parallèle 22° S. à partir de la côte est de
-l’Australie jusqu’aux récifs de la Grande-Barrière, puis par ces récifs jusqu’au point de latitude 11° S. La limite nord de cette région coïncide avec la
-limite sud de la zone tropicale.
+La région délimitée par le parallèle 22° S. à partir de la côte est de l’Australie jusqu’aux récifs de la Grande-Barrière, puis par ces récifs jusqu’au point
+de latitude 11° S. La limite nord de cette région coïncide avec la limite sud
+de la zone tropicale.
+
+0.747.305.411
+
+Lignes de charge
 
 Règle 49
 
@@ -5358,9 +5358,8 @@ Régions périodiques tropicales
 Sont classées régions périodiques tropicales:
 1. Dans l’Atlantique nord
 La région limitée:
-au nord par la loxodromie du cap Catoche, Yucatan, au cap San Antonio,
-Cuba, la côte nord de Cuba jusqu’au point de latitude 20° N., le parallèle 20°
-N. jusqu’au méridien 20° W.;
+au nord par la loxodromie du cap Catoche, Yucatan, au cap San Antonio, Cuba, la
+côte nord de Cuba jusqu’au point de latitude 20° N., le parallèle 20° N. jusqu’au méridien 20° W.;
 à l’ouest par la côte du continent américain;
 au sud et à l’est, par la limite nord de la zone tropicale.
 Périodes saisonnières:
@@ -5368,8 +5367,8 @@ Tropicale: 1er novembre–15 juillet
 Eté: 16 juillet–31 octobre
 2. Dans la mer d’Arabie
 La région limitée:
-à l’ouest par la côte de l’Afrique, le méridien 45° E. dans le golfe d’Aden, la
-côte sud de l’Arabie et le méridien 59° E. dans le golfe d’Oman;
+à l’ouest par la côte de l’Afrique, le méridien 45° E. dans le golfe d’Aden, la côte
+sud de l’Arabie et le méridien 59° E. dans le golfe d’Oman;
 au nord et à l’est par les côtes du Pakistan et de l’Inde;
 au sud par la limite nord de la zone tropicale.
 Périodes saisonnières:
@@ -5377,13 +5376,6 @@ Tropicale: 1er septembre–31 mai
 Eté: 1er juin–31 août
 3. Dans le golfe du Bengale
 Le golfe du Bengale au nord de la limite septentrionale de la zone tropicale.
-
-64
-
-Lignes de charge – conv.
-
-0.747.305.411
-
 Périodes saisonnières:
 Tropicale: 1er décembre–30 avril
 Eté: 1er mai–30 novembre
@@ -5400,7 +5392,13 @@ Périodes saisonnières:
 Tropicale: 1er avril–30 novembre
 Eté: 1er décembre–31 mars
 
+63
+
+0.747.305.411
+
 b.
+
+Navigation
 
 La région limitée:
 au nord par la limite sud de la zone tropicale;
@@ -5414,21 +5412,16 @@ Eté: 1er décembre–30 avril
 
 5. Dans la mer de Chine
 La région limitée:
-à l’ouest et au nord par les côtes du Viêt-nam et de Chine, du point de latitude 10° N. jusqu’à Hong-Kong;
-à l’est par la loxodromie de Hong-Kong au port de Sual (île de Luçon) et par
-la côte ouest des îles de Luçon, Samar et Leyte jusqu’au parallèle 10° N.;
+à l’ouest et au nord par les côtes du Viêt-nam et de Chine, du point de latitude 10°
+N. jusqu’à Hong-Kong;
+à l’est par la loxodromie de Hong-Kong au port de Sual (île de Luçon) et par la côte
+ouest des îles de Luçon, Samar et Leyte jusqu’au parallèle 10° N.;
 au sud par le parallèle 10° N.
-Hong-Kong et Sual sont considérés comme étant à la limite de la zone périodique tropicale et de la zone d’été.
+Hong-Kong et Sual sont considérés comme étant à la limite de la zone périodique
+tropicale et de la zone d’été.
 Périodes saisonnières:
 Tropicale: 21 janvier–30 avril
 Eté: 1er mai–30 janvier
-
-65
-
-0.747.305.411
-
-Navigation
-
 6. Dans le Pacifique nord
 a.
 
@@ -5450,10 +5443,14 @@ parallèle 33° N. et par la loxodromie tracée du point de latitude 33° N. et 
 longitude 123° W. jusqu’au point de latitude 13° N. et de longitude 105° W.;
 au sud par le parallèle 13° N.
 Périodes saisonnières:
-Tropicale: 1er mars–30 juin, et
-1er novembre–30 novembre
-Eté: 1er juillet–31 octobre, et
-1er décembre–28/29 février
+Tropicale: 1er mars–30 juin, et 1er novembre–30 novembre
+Eté: 1er juillet–31 octobre, et 1er décembre–28/29 février
+
+64
+
+0.747.305.411
+
+Lignes de charge
 
 7. Dans le Pacifique sud
 a.
@@ -5475,21 +5472,15 @@ Périodes saisonnières:
 Tropicale: 1er avril–30 novembre
 Eté: 1er décembre–31 mars
 
-66
-
-Lignes de charge – conv.
-
 Règle 50
-
-0.747.305.411
 
 Zones d’été
 
 Les autres régions constituent les zones d’été.
 Est toutefois région périodique d’hiver pour les navires d’une longueur égale ou inférieure à 100 mètres (328 pieds) la région limitée:
 au nord et à l’ouest par la côte est des Etats-Unis;
-à l’est par le méridien 68° 30’ W. à partir de son point d’intersection avec la
-côte est des Etats-Unis jusqu’au parallèle 40° N., et par la loxodromie jusqu’au point de latitude 36° N. et de longitude 73° W.;
+à l’est par le méridien 68° 30’ W. à partir de son point d’intersection avec la côte est
+des Etats-Unis jusqu’au parallèle 40° N., et par la loxodromie jusqu’au point de latitude 36° N. et de longitude 73° W.;
 au sud par le parallèle 36° N.
 Périodes saisonnières:
 Hiver: 1er novembre–31 mars
@@ -5505,28 +5496,30 @@ pieds), elle est une région périodique d’hiver.
 Périodes saisonnières:
 Hiver: 1er novembre–31 mars
 Eté: 1er avril–31 octobre
+
+65
+
+0.747.305.411
+
+Navigation
+
 2. Mer noire
 Cette mer est comprise dans les zones d’été.
-Toutefois, pour les navires d’une longueur égale ou inférieure à 100 mètres (328
-pieds), la partie de cette mer située au nord du parallèle 44° N. est une région périodique d’hiver.
+Toutefois, pour les navires d’une longueur égale ou inférieure à 100 mètres
+(328 pieds), la partie de cette mer située au nord du parallèle 44° N. est une région
+périodique d’hiver.
 Périodes saisonnières:
 Hiver: 1er décembre–28/29 février
 Eté: 1er mars–30 novembre
 3. Méditerranée
 Cette Mer est comprise dans les zones d’été.
 Est toutefois région périodique d’hiver pour les navires d’une longueur égale ou inférieure à 100 mètres (328 pieds) la région limitée:
-au nord et à l’Ouest par les côtes de France et d’Espagne et par le méridien
-3° E., de la côte de l’Espagne au parallèle 40° N.;
+au nord et à l’Ouest par les côtes de France et d’Espagne et par le méridien 3° E., de
+la côte de l’Espagne au parallèle 40° N.;
 au sud par ce parallèle du méridien 3° E. à la côte ouest de la Sardaigne;
-67
-
-0.747.305.411
-
-Navigation
-
-à l’est par les côtes ouest et nord de la Sardaigne de la latitude 40° N. au méridien 9° E., par ce méridien de la côte nord de la Sardaigne à la côte sud de
-la Corse, par les côtes ouest et nord de la Corse jusqu’au point de longitude
-9° E., et par la loxodromie de ce point au cap Sicié.
+à l’est par les côtes ouest et nord de la Sardaigne de la latitude 40° N. au méridien
+9° E., par ce méridien de la côte nord de la Sardaigne à la côte sud de la Corse, par
+les côtes ouest et nord de la Corse jusqu’au point de longitude 9° E., et par la loxodromie de ce point au cap Sicié.
 Périodes saisonnières:
 Hiver: 16 décembre–15 mars
 Eté: 16 mars–15 décembre
@@ -5544,7 +5537,7 @@ Ligne de charge d’hiver dans l’Atlantique nord
 
 La région de l’Atlantique nord mentionnée à la règle 40 6) (Annexe I) comprend:
 
-68
+66
 
 a.
 
@@ -5558,7 +5551,7 @@ Shetland sont considérées comme étant situées à la limite.
 
 0.747.305.411
 
-Lignes de charge – conv.
+Lignes de charge
 
 Annexe III
 
@@ -5566,12 +5559,12 @@ Certificats
 Certificat international de franc-bord (1966)
 (Sceau officiel)
 Délivré en vertu des dispositions de la Convention internationale de 1966 sur les lignes de charge, au nom du Gouvernement de
-(nom officiel complet du pays)
-(titre officiel complet de l’agent ou de l’organisme reconnu
-compétent en vertu des dispositions de la Convention
-internationale de 1966 sur les lignes de charge)
-
 par
+
+(nom officiel complet du pays)
+(titre officiel complet de l’agent ou de l’organisme reconnu compétent en
+vertu des dispositions de la Convention internationale de 1966 sur les lignes
+de charge)
 
 Nom du navire
 
@@ -5580,26 +5573,29 @@ distinctifs
 
 Franc-bord assigné à titre de:
  navire neuf
- navire existant
+6  navire existant
+
 
 Port
 d’immatriculation
 
 Longueur (L) mesurée
-conformément aux dispositions de l’article 2 8)
+conformément aux
+dispositions de l’art. 2 8)
 
 Type du navire
-(Type «A»
-
-6
-
+Type «A»
+Type «B»
 7
+Type «B» à franc-bord réduit
+Type «B» à franc-bord augmenté
 
- Type «B»
- Type «B» à franc-bord réduit
- Type «B» à franc-bord augmenté
+
+
+
 
-Franc-bord mesuré à partir de la ligne de pont
+Franc-bord mesuré à partir de la ligne
+de pont
 
 Emplacement de la ligne de charge
 
@@ -5621,7 +5617,8 @@ l’Atlantique nord
 mm (pouces) (H)
 
 mm (pouces) au-dessus de (E)
-Le bord supérieur de la ligne passant par le centre de l’anneau
+Le bord supérieur de la ligne passant
+par le centre de l’anneau
 mm (pouces) au-dessous de (E)
 
 mm (pouces) (HAN)
@@ -5631,7 +5628,7 @@ mm (pouces) (BH)
 
 mm (pouces) au-dessous de (E)
 mm (pouces) au-dessous de (BE)
-mm (pouces) au-dessous de (E)
+(pouces) au-dessous de (E)
 mm (pouces) au-dessous de (BE)
 
 mm (pouces) (BHAN)
@@ -5646,7 +5643,7 @@ Note: Les francs-bords et les lignes de charge qui ne sont pas applicables n’o
 Rayer les mentions inutiles.
 Rayer les mentions inutiles.
 
-69
+67
 
 0.747.305.411
 
@@ -5654,13 +5651,11 @@ Navigation
 
 Réduction en eau douce pour tous les francs-bords autres que les francs-bords pour
 transport de bois
-mm (pouces). Pour les francs-bords pour transport de
+mm (pouces). Pour les francs-bords pour transport de bois
 mm (pouces).
-bois.
 Le bord supérieur de la marque de la ligne de pont à partir de laquelle ces francsbords sont mesurés se trouve à
 mm (pouces) du pont
-en
-abord.
+en abord.
 
 Date de la visite initiale ou périodique
 
@@ -5669,11 +5664,11 @@ Date de la visite initiale ou périodique
 Il est certifié que ce navire a été visité et que les francs-bords ci-dessus ont été assignés et les lignes de charge ci-dessus marquées, conformément aux dispositions de
 la Convention internationale de 1966 sur les lignes de charge.
 Le présent certificat est valable jusqu’au
-sous réserve
-des inspections périodiques prévues à l’article 14 1) c de la Convention.
-Délivré à
+sous réserve des inspections périodiques prévues à l’art. 14 1) c de la Convention.
 
-’
+,
+
+Délivré à
 (lieu de délivrance du certificat)
 
 Le
@@ -5686,23 +5681,25 @@ et/ou
 (cachet de l’autorité qui délivre le certificat)
 
 Si le certificat est signé, ajouter la mention suivante:
+
 Les soussigné certifie être dûment habilité par ledit Gouvernement à délivrer le présent certificat.
 (signature)
 
-70
+Notes:
+1. Lorsqu’un navire part d’un port situé sur une rivière ou dans de eaux intérieures, il est permis d’augmenter son chargement d’une quantité correspondante au poids du combustible et de
+toute autre matière consommable nécessaire à ses besoins pendant le trajet entre le point de
+départ et la mer.
+2. Quand un navire se déplace en eau douce de densité égale à un, la ligne de charge appropriée peut être immergée à une profondeur correspondant à la correction pour eau douce indiquée ci-dessus. Quand la densité de l’eau n’est pas égale à un, la correction est proportionnelle
+à la différence entre 1,025 et la densité réelle.
+
+68
 
 0.747.305.411
 
-Lignes de charge – conv.
-
-Notes:
-1. Lorsqu’un navire part d’un port situé sur une rivière ou dans de eaux intérieures, il est
-permis d’augmenter son chargement d’une quantité correspondante au poids du combustible et de toute autre matière consommable nécessaire à ses besoins pendant le trajet entre le point de départ et la mer.
-2. Quand un navire se déplace en eau douce de densité égale à un, la ligne de charge appropriée peut être immergée à une profondeur correspondant à la correction pour eau
-douce indiquée ci-dessus. Quand la densité de l’eau n’est pas égale à un, la correction
-est proportionnelle à la différence entre 1,025 et la densité réelle.
+Lignes de charge
 
 Verso du certificat
+
 Il est certifié que l’inspection périodique prévue à l’article 14 1) c de la Convention
 a permis d’établir que le présent navire satisfait aux prescriptions de la Convention.
 A
@@ -5734,8 +5731,8 @@ le
 
 Signature et/ou cachet de l’autorité qui a délivré le certificat
 Le navire satisfaisant entièrement aux prescriptions de la Convention, la validité du
-présent certificat est, en application de l’article 19 2), prorogée jusqu’au
-’
+présent certificat est, en application de l’art. 19 2), prorogée jusqu’au
+.
 A
 
 le
@@ -5746,7 +5743,7 @@ le
 
 Signature et/ou cachet de l’autorité qui a délivré le certificat
 
-71
+69
 
 0.747.305.411
 
@@ -5755,11 +5752,11 @@ Navigation
 Certificat international d’exemption pour le franc-bord
 (Sceau officiel)
 Délivré en vertu des dispositions de la Convention internationale de 1966 sur les lignes de charge, au nom du Gouvernement de
-(nom officiel complet du pays)
 par
 
-(titre officiel complet de l’agent ou de l’organisme reconnu compétent en
-vertu des dispositions de la Convention susmentionnée)
+(nom officiel complet du pays)
+(titre officiel complet de l’agent ou de l’organisme reconnu compétent
+en vertu des dispositions de la Convention susmentionnée)
 
 Nom du navire
 
@@ -5767,30 +5764,32 @@ Numéro ou lettres distinctifs
 
 Port d’immatriculation
 
-Il est certifié que le navire ci-dessus désigné est exempté, en application des dispositions de l’article 6 2)/article 6 4)8 de la Convention internationale de 1966 sur les
-lignes de charge, des prescriptions de cette Convention.
-Les dispositions de la Convention dont le navire est exempté en application des dispositions de l’article 6 2) sont les suivantes:
+Il est certifié que le navire ci-dessus désigné est exempté, en application des dispositions de l’art. 6 2)/art. 6 4)8 de la Convention internationale de 1966 sur les lignes de
+charge, des prescriptions de cette Convention.
+Les dispositions de la Convention dont le navire est exempté en application des dispositions de l’art. 6 2) sont les suivantes:
 
 Le voyage pour lequel l’exemption est accordée en application des dispositions de
-l’article 6 4) est le suivant:
+l’art. 6 4) est le suivant:
 De:
 A:
 Conditions éventuelles auxquelles est subordonné l’octroi de l’exemption accordée
-en vertu de l’article 6 2) ou de l’article 6 4):
+en vertu de l’art. 6 2) ou de l’art. 6 4):
+
+Le présent certificat est valable jusqu’au
+sous réserve, le cas échéant, des inspections périodiques prévues à l’art. 14 1) c de la
+Convention.
 
 8
 
-72
+70
 
 Rayer les mentions inutiles.
 
 0.747.305.411
 
-Lignes de charge – conv.
+Lignes de charge
 
-Le présent certificat est valable jusqu’au _______________________ sous réserve, le
-cas échéant, des inspections périodiques prévues à l’article 14 1) c de la Convention.
-Délivré à ______________________________
+Délivré à
 (lieu de délivrance)
 
 Le
@@ -5807,6 +5806,7 @@ Le soussigné certifie être dûment habilité par ledit Gouvernement à délivr
 (signature)
 
 Verso du certificat
+
 Il est certifié que le navire remplit toujours les conditions imposées lors de l’octroi
 de l’exemption.
 A
@@ -5845,15 +5845,10 @@ le
 (date)
 
 Signature et/ou cachet de l’autorité qui a délivré le certificat
-
-73
-
-0.747.305.411
-
-Navigation
-
-Le navire remplissant toujours les conditions imposées lors de l’octroi de l’exemption, la validité du présent certificat est, en application de l’article 19 4) a de la
-Convention, prorogée jusqu’au ________________________’
+Le navire remplissant toujours les conditions imposées lors de l’octroi de
+l’exemption, la validité du présent certificat est, en application de l’art. 19 4) a de la
+Convention, prorogée jusqu’au
+.
 A
 
 le
@@ -5863,14 +5858,13 @@ le
 (date)
 
 Signature et/ou cachet de l’autorité qui a délivré le certificat
-
-74
+71
 
 0.747.305.411
 
-Lignes de charge – conv.
+Navigation
 
-Champ d’application de la convention le 25 septembre 2003
+Champ d’application le 11 mars 2005
 Etats parties
 
 Ratification
@@ -5916,10 +5910,8 @@ Colombie
 Comores
 Congo (Brazzaville)
 Congo (Kinshasa)
-Cook, Iles
 Corée (Nord)
 Corée (Sud)
-Côte d’Ivoire
 
 14 décembre
 30 mai
@@ -5957,10 +5949,10 @@ Côte d’Ivoire
 22 novembre
 6 juin
 20 mai
-21 décembre
 18 octobre
 10 juillet
-19 juillet
+
+72
 
 Entrée en vigueur
 
@@ -6000,10 +5992,8 @@ Entrée en vigueur
 2000 A
 1986 A
 1968 A
-2001 A
 1989 A
 1969
-1971
 
 21 juillet
 30 août
@@ -6041,10 +6031,8 @@ Entrée en vigueur
 22 février
 6 septembre
 20 août
-21 mars
 18 janvier
 10 octobre
-19 octobre
 
 1968
 2003
@@ -6082,15 +6070,12 @@ Entrée en vigueur
 2001
 1986
 1968
-2002
 1990
 1969
-1971
-75
 
 0.747.305.411
 
-Navigation
+Lignes de charge
 
 Etats parties
 
@@ -6101,6 +6086,9 @@ succession (S)
 Signature sans réserve
 de ratification (Si)
 
+Entrée en vigueur
+
+Côte d’Ivoire
 Croatie
 Cuba
 Danemark
@@ -6131,6 +6119,7 @@ Gambie
 Géorgie
 Ghana
 Grèce
+Grenade
 Guatemala
 Guinée
 Guinée équatoriale
@@ -6138,12 +6127,11 @@ Guyana
 Haïti
 Honduras
 Hongrie
-Inde
-Indonésie
-Iran
-Irlande
-Islande
+Iles Cook
+Iles Marshall
+Iles Salomon
 
+19 juillet
 27 juillet
 6 février
 28 juin
@@ -6158,6 +6146,7 @@ Islande
 17 novembre
 9 septembre
 
+1971
 1992 S
 1969 A
 1967
@@ -6172,6 +6161,7 @@ Islande
 1966
 1975 A
 
+19 octobre
 8 octobre
 6 mai
 21 juillet
@@ -6186,6 +6176,7 @@ Islande
 21 juillet
 9 septembre
 
+1971
 1991
 1969
 1968
@@ -6231,6 +6222,7 @@ Islande
 19 avril
 25 septembre
 12 juin
+28 juin
 5 septembre
 19 janvier
 24 avril
@@ -6238,59 +6230,53 @@ Islande
 6 avril
 16 novembre
 25 septembre
-19 avril
-17 janvier
-5 octobre
-28 août
-24 juin
+21 décembre
+26 avril
+30 juin
 
 1975 A
+9 septembre
 1975 A
+9 septembre
 1985 A
-1972 A
-1968 A
-1966
-1982 A
-1991 A
-1994 A
-1968
-1968
-1994 A
-1981 A
-1996 A
-1997 A
-1989 A
-1977 A
-1973 A
-1968
-1977 A
-1973 A
-1968
-1970
-
-9 septembre
-9 septembre
 18 octobre
+1972 A
 1er mars
+1968 A
 15 août
+1966
 21 juillet
+1982 A
 21 avril
+1991 A
 1er février
+1994 A
 19 juillet
+1968
 25 décembre
+1968
 12 septembre
+2004 A
+28 septembre
+1994 A
 5 décembre
+1981 A
 19 avril
+1996 A
 24 juillet
+1997 A
 10 mars
+1989 A
 6 juillet
+1977 A
 16 février
+1973 A
 25 décembre
-21 juillet
-17 avril
-5 janvier
-28 novembre
-24 septembre
+2001 A
+21 mars
+1988 A
+26 juillet
+2004 A 30 septembre
 
 1975
 1975
@@ -6303,6 +6289,7 @@ Islande
 1994
 1968
 1968
+2004
 1994
 1981
 1996
@@ -6310,19 +6297,14 @@ Islande
 1989
 1978
 1973
-1968
-1977
-1974
-1968
-1970
-
-76
-
-Entrée en vigueur
+2002
+1988
+2004
+73
 
 0.747.305.411
 
-Lignes de charge – conv.
+Navigation
 
 Etats parties
 
@@ -6333,6 +6315,11 @@ succession (S)
 Signature sans réserve
 de ratification (Si)
 
+Inde
+Indonésie
+Iran
+Irlande
+Islande
 Israël
 Italie
 Jamaïque
@@ -6353,7 +6340,6 @@ Malawi
 Maldives
 Malte
 Maroc
-Marshall, Iles
 Maurice
 Mauritanie
 Mexique
@@ -6370,12 +6356,12 @@ Oman
 Pakistan
 Panama
 Papouasie-Nouvelle-Guinée
-Pays-Bas
-Antilles néerlandaises
-Aruba
-Pérou
-Philippines
 
+19 avril
+17 janvier
+5 octobre
+28 août
+24 juin
 5 juillet
 19 avril
 18 août
@@ -6396,7 +6382,6 @@ Philippines
 29 janvier
 11 septembre
 19 janvier
-26 avril
 11 octobre
 4 décembre
 25 mars
@@ -6413,14 +6398,16 @@ Philippines
 5 décembre
 13 mai
 18 mai
-21 juillet
-21 juillet
-24 décembre
-18 janvier
-4 mars
+
+74
 
 Entrée en vigueur
 
+1968
+1977 A
+1973 A
+1968
+1970
 1967
 1968
 1982 A
@@ -6442,7 +6429,6 @@ Entrée en vigueur
 1974 A
 1968 A
 1988 A
-1988 A
 1967 A
 1970 A
 1970 A
@@ -6458,12 +6444,12 @@ Entrée en vigueur
 1968
 1966 Si
 1976 A
-1967
-1967
-1985
-1967
-1969
 
+21 juillet
+17 avril
+5 janvier
+28 novembre
+24 septembre
 21 juillet
 21 juillet
 18 novembre
@@ -6484,7 +6470,6 @@ Entrée en vigueur
 21 juillet
 11 décembre
 21 juillet
-26 juillet
 11 janvier
 21 juillet
 25 juin
@@ -6501,12 +6486,12 @@ Entrée en vigueur
 5 mars
 21 juillet
 18 août
-21 juillet
-21 juillet
-1er janvier
-21 juillet
-4 juin
 
+1968
+1977
+1974
+1968
+1970
 1968
 1968
 1982
@@ -6527,7 +6512,6 @@ Entrée en vigueur
 1968
 1974
 1968
-1988
 1989
 1968
 1970
@@ -6544,16 +6528,10 @@ Entrée en vigueur
 1969
 1968
 1976
-1968
-1968
-1986
-1968
-1969
-77
 
 0.747.305.411
 
-Navigation
+Lignes de charge
 
 Etats parties
 
@@ -6564,6 +6542,13 @@ succession (S)
 Signature sans réserve
 de ratification (Si)
 
+Entrée en vigueur
+
+Pays-Bas
+Antilles néerlandaises
+Aruba
+Pérou
+Philippines
 Pologne
 Portugal*
 Qatar
@@ -6575,13 +6560,20 @@ Bermudes
 Gibraltar
 Ile de Man
 Iles Cayman
+Iles Falkland
+Iles Turques et Caïques
+Iles Vierges britanniques
+Jersey
+Sainte-Hélène
 Russie
+Saint-Kitts-et-Nevis
 Saint-Vincent-et-les
 Grenadines
+Sainte-Lucie
 Samoa
 Sao Tomé-et-Principe
 Sénégal
-Serbie-et-Monténégro c
+Serbie-et-Monténégroc
 Seychelles
 Sierra Leone
 Singapour
@@ -6594,19 +6586,12 @@ Suède
 Suisse
 Suriname
 Syrie
-Tanzanie
-Thaïlande
-Togo
-Tonga
-Trinité-et-Tobago
-Tunisie
-Turquie
-Tuvalu
-Ukraine
-Uruguay
-Vanuatu
-Venezuela
 
+21 juillet
+21 juillet
+24 décembre
+18 janvier
+4 mars
 28 mai
 22 décembre
 31 janvier
@@ -6618,34 +6603,65 @@ Venezuela
 1er novembre
 11 octobre
 9 mai
+19 mai
+7 juillet
+10 juin
+19 mai
+10 juin
 4 juillet
+11 juin
 
-1969
-1969 A
-1980 A
-1973 A
-1993 S
-1971 A
 1967
-1975 A
-1988 A
-1984 A
-1988 A
-1966 Si
-
-28 août
-22 mars
-1er mai
-28 septembre
+21 juillet
+1967
+21 juillet
+1985
 1er janvier
+1967
+21 juillet
+1969
+4 juin
+1969
+28 août
+1969 A
+22 mars
+1980 A
+1er mai
+1973 A
+28 septembre
+1993 S
+1er janvier
+1971 A
 3 septembre
+1967
 21 juillet
+1975 A
 1er avril
+1988 A
 1er décembre
+1984 A
 19 octobre
+1988 A
 23 juin
+2004
+19 mai
+2004
+7 juillet
+2004
+10 juin
+2004
+19 mai
+2004
+10 juin
+1966 Si
 21 juillet
+2004 A 11 septembre
 
+1968
+1968
+1986
+1968
+1969
 1969
 1970
 1980
@@ -6657,9 +6673,16 @@ Venezuela
 1988
 1984
 1988
+2004
+2004
+2004
+2004
+2004
 1968
+2004
 
 29 avril
+20 mai
 23 octobre
 29 octobre
 18 août
@@ -6676,80 +6699,45 @@ Venezuela
 23 avril
 29 novembre
 6 février
-28 février
-30 décembre
-19 juillet
-12 avril
-24 août
-23 août
-5 août
-22 août
-25 octobre
-18 avril
-28 juillet
-15 octobre
 
 1986 A
-1979 A
-1998 A
-1977 A
-1968
-1976 A
-1993 A
-1971 A
-1995 S
-1992 S
-1967 A
-1991 A
-1974 A
-1967 A
-1968
-1975 S
-1975 A
-1989 A
-1992 A
-1989 A
-1977 A
-1966
-1966
-1968 A
-1985 A
-1993 A
-1977 A
-1982 A
-1974
-
 29 juillet
+2004 A 20 août
+1979 A
 23 janvier
+1998 A
 29 janvier
+1977 A
 18 novembre
+1968
 25 janvier
+1976 A
 1er janvier
+1993 A
 13 novembre
+1971 A
 21 décembre
+1995 S
 1er janvier
+1992 S
 25 juin
+1967 A
 21 juillet
+1991 A
 26 décembre
+1974 A
 10 août
+1967 A
 21 juillet
+1968
 23 juillet
+1975 S
 25 novembre
+1975 A
 6 mai
-28 mai
-30 mars
-19 octobre
-12 juillet
-21 juillet
-21 juillet
-5 novembre
-22 novembre
-25 janvier
-18 juillet
-28 octobre
-15 janvier
 
 1986
+2004
 1980
 1999
 1977
@@ -6766,26 +6754,11 @@ Venezuela
 1968
 1975
 1975
-1989
-1993
-1989
-1977
-1968
-1968
-1968
-1985
-1994
-1977
-1982
-1975
-
-78
-
-Entrée en vigueur
+75
 
 0.747.305.411
 
-Lignes de charge – conv.
+Navigation
 
 Etats parties
 
@@ -6796,10 +6769,34 @@ succession (S)
 Signature sans réserve
 de ratification (Si)
 
-Vietnam d
-Yémen e
+Tanzanie
+Thaïlande
+Togo
+Tonga
+Trinité-et-Tobago
+Tunisie
+Turquie
+Tuvalu
+Ukraine
+Uruguay
+Vanuatu
+Venezuela
+Vietnamd
+Yémene
 Zambie
 
+28 février
+30 décembre
+19 juillet
+12 avril
+24 août
+23 août
+5 août
+22 août
+25 octobre
+18 avril
+28 juillet
+15 octobre
 18 décembre
 6 mars
 2 septembre
@@ -6814,21 +6811,59 @@ c
 d
 e
 
+76
+
 Entrée en vigueur
 
+1989 A
+1992 A
+1989 A
+1977 A
+1966
+1966
+1968 A
+1985 A
+1993 A
+1977 A
+1982 A
+1974
 1990 A
 1979 A
 1970 A
 
+28 mai
+30 mars
+19 octobre
+12 juillet
+21 juillet
+21 juillet
+5 novembre
+22 novembre
+25 janvier
+18 juillet
+28 octobre
+15 janvier
 18 mars
 6 juin
 2 décembre
 
+1989
+1993
+1989
+1977
+1968
+1968
+1968
+1985
+1994
+1977
+1982
+1975
 1991
 1979
 1970
 
-Réserves et déclarations, voir ci-après.
+Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais pourront
 être consultés à l’adresse du site Internet l’Organisation maritime internationale (OMI):
 http://www.imo.org/Conventions/mainframe.asp?topic_id=248 ou obtenus à la Direction
@@ -6839,7 +6874,7 @@ la convention était applicable à la seule province de Taiwan (ainsi qu’aux �
 Kinmen et Matsu) en vertu de l’adhésion des autorités taiwanaises à la convention.
 A partir du 5 janv. 1974, la convention s’applique à la province de Taiwan ainsi qu’aux
 îles susmentionnées du fait que celles-ci sont considérées comme des parties intégrantes
-de la Chine et que la Chine est devenue partie à la convention.
+de la Chine et que la Chine est devenue partie à la conv..
 Du 16 août 1972 au 30 juin 1997, la convention était applicable à Hong Kong sur la base
 d’une déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet 1997,
 Hong Kong est devenue une Région administrative spéciale (RAS) de la République
@@ -6851,11 +6886,3 @@ populaire de Chine. En vertu de la déclaration chinoise du 5 juin 1997, la conv
 République socialiste du Vietnam avec la République du Vietnam.
 22.5.1990: Unification de la République Arabe du Yémen et la République démocratique
 populaire du Yémen en la République du Yémen.
-
-79
-
-0.747.305.411
-
-80
-
-Navigation
