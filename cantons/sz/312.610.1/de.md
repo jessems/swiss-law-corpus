@@ -3,19 +3,20 @@ jurisdiction: "SZ"
 number: "312.610.1"
 title: "Interkantonale Übereinkunft über den Viehhandel"
 lang: "de"
-version: "1944-01-01"
-source: "https://www.lexfind.ch/tolv/84436/de"
+version: "1967-05-29"
+source: "https://www.lexfind.ch/tolv/84438/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17091"
 format: "pdf"
 ---
 
 312.610.1
+Interkantonale Übereinkunft über den Viehhandel
+
 1
 
-Interkantonale Übereinkunft über den Viehhandel (Viehhandelskonkordat)
-(Vom 13. September 1943)
+(Viehhandelskonkordat)
 
-2
+(Vom 13. September 1943) 2
 
 Gestützt auf Art. 7, Abs. 2, der Bundesverfassung wird folgende interkantonale
 Übereinkunft beschlossen:
@@ -59,7 +60,7 @@ Für Angestellte oder Beauftragte, die im Kanton des Hauptgeschäftes weder
 wohnen noch vorwiegend tätig sind, wird das Nebenpatent vom Wohnsitzkanton
 erteilt.
 Dieser erhebt die Gebühren gemäss § 15, Ziff. 1 und 3.
-SRSZ 31.1.2000
+SRSZ 1.1.2015
 
 1
 
@@ -94,8 +95,8 @@ Das Patent darf nur erteilt werden, wenn der Gesuchsteller nachstehende Vorausse
 1. Er muss das Schweizerbürgerrecht besitzen und in der Schweiz Wohnsitz
 haben, vorbehältlich staatsvertraglicher Vereinbarungen.
 2. Er muss einen guten Leumund besitzen und Gewähr dafür bieten, dass er
-den Handel korrekt und unter Beachtung aller hiefür massgebenden Vorschriften betreiben wird. Die Bewilligungsbehörden können Auszüge aus
-dem schweizerischen Zentralstrafenregister und aus den kantonalen Strafenkontrollen einverlangen.
+den Handel korrekt und unter Beachtung aller hiefür massgebenden Vorschriften betreiben wird. Die Bewilligungsbehörden können Auszüge aus dem
+schweizerischen Zentralstrafenregister und aus den kantonalen Strafenkontrollen einverlangen.
 3. Er muss zahlungsfähig sein. Die Zahlungsfähigkeit fehlt insbesondere bei
 Bewerbern, gegen welche Verlustscheine bestehen oder die häufig betrieben
 werden.
@@ -130,8 +131,8 @@ Das Patent berechtigt zum Viehhandel vom Zeitpunkt der rechtskräftigen Erteilun
 a) Voraussetzungen
 
 Die kantonale Amtsstelle, die das Patent ausgestellt hat, muss es auf bestimmte
-oder unbestimmte Dauer entziehen, wenn dessen Inhaber eines der in § 8 aufgestellten Erfordernisse nicht mehr erfüllt, insbesondere wenn er sich einer
-vorsätzlichen oder grobfahrlässigen Verletzung tierseuchenpolizeilicher Vorschriften oder eines ernsten Vergehens schuldig gemacht hat.
+oder unbestimmte Dauer entziehen, wenn dessen Inhaber eines der in § 8 aufgestellten Erfordernisse nicht mehr erfüllt, insbesondere wenn er sich einer vorsätzlichen oder grobfahrlässigen Verletzung tierseuchenpolizeilicher Vorschriften
+oder eines ernsten Vergehens schuldig gemacht hat.
 § 12
 
 b) Beschwerderecht
@@ -156,7 +157,7 @@ b) Anmeldung von Ansprüchen
 
 Ansprüche auf die Kaution sind bis 1. April des nachfolgenden Jahres der zuständigen Amtsstelle des Kantons, der das Hauptpatent ausgestellt hat, anzumelden.
 Für nicht rechtzeitig angemeldete Ansprüche erlischt die Haftung der Kaution.
-SRSZ 31.1.2000
+SRSZ 1.1.2015
 
 3
 
@@ -176,7 +177,8 @@ Monaten, Schafe, Ziegen und Schweine)
 Fr. 50.2. Eine Umsatzgebühr:
 a) für jedes umgesetzte, über ein Jahr alte Pferd,
 Maultier oder Esel
-Fr. 10.b) für jedes umgesetzte Fohlen bis zum Alter von einem Jahr
+Fr. 10.b) für jedes umgesetzte Fohlen bis zum Alter von
+einem Jahr
 Fr.
 5.c) für jedes umgesetzte Stück Rindvieh über drei
 Monate
@@ -216,12 +218,12 @@ eines Patentes.
 4
 
 312.610.1
-§ 19
+§ 19 3
 
 d) Viehhandelskontrolle
 
-Jeder Viehhändler hat über alle von ihm abgeschlossenen Käufe und Verkäufe
-ein lückenloses Verzeichnis (Viehhandelskontrolle) auf vorgeschriebenem Formular zu führen.
+Die Viehhändler sind zur gewissenhaften Führung einer lückenlosen Viehhandelskontrolle verpflichtet, in welcher laufend jeder Tierzuwachs und -abgang
+einzutragen ist. Die kantonale Patentausgabestelle ist ermächtigt, Metzgereiinhaber von der Eintragung der Schlachttiere für den eigenen Bedarf in die Viehhandelskontrolle zu befreien, sofern auf andere Weise dieser Tierverkehr festgestellt werden kann.
 Diese Kontrollen können von den Kontrollbeamten jederzeit eingesehen und
 geprüft werden und sind gemäss den kantonalen Vorschriften den Amtsstellen
 einzusenden.
@@ -235,8 +237,7 @@ II. Verwaltung des Konkordates
 
 1. Organe
 
-Die der Übereinkunft angeschlossenen Kantone bilden eine Konferenz und
-bestellen einen Vorstand und einen geschäftsleitenden Ausschuss (Vorort).
+Die der Übereinkunft angeschlossenen Kantone bilden eine Konferenz und bestellen einen Vorstand und einen geschäftsleitenden Ausschuss (Vorort).
 § 22
 
 a) Konferenz
@@ -265,7 +266,7 @@ c) Vorort
 Der Vorort besteht aus dem Präsidenten, dem Sekretär und dem Kassier.
 Er erledigt die laufenden und die ihm vom Vorstand und von der Konferenz
 übertragenen Geschäfte.
-SRSZ 31.1.2000
+SRSZ 1.1.2015
 
 5
 
@@ -283,10 +284,10 @@ III. Straf- und Schlussbestimmungen
 1. Strafbestimmungen
 a) Strafen
 
-Wer den Viehhandel ohne Bewilligung ausübt oder durch einen Angestellten
-oder Beauftragten ausüben lässt, von dem er wissen muss, dass er nicht im
-Besitze des erforderlichen Patentes ist, wird mit Haft oder mit Busse von Fr.
-50.- bis Fr. 1000.- bestraft.
+Wer den Viehhandel ohne Bewilligung ausübt oder durch einen Angestellten oder
+Beauftragten ausüben lässt, von dem er wissen muss, dass er nicht im Besitze
+des erforderlichen Patentes ist, wird mit Haft oder mit Busse von Fr. 50.- bis Fr.
+1000.- bestraft.
 Wer in anderer Weise dieser Übereinkunft oder den zugehörigen Verordnungen
 und Verfügungen zuwiderhandelt, wird mit Busse von mindestens Fr. 10.- bestraft.
 § 27
@@ -322,12 +323,11 @@ Beachtung einer einjährigen Kündigungsfrist auf Ende eines Jahres zulässig.
 4. Inkrafttreten
 
 Diese interkantonale Übereinkunft über den Viehhandel tritt nach Genehmigung
-durch den Bundesrat und nach der Beitrittserklärung mindestens zweier Kanto6
+durch den Bundesrat und nach der Beitrittserklärung mindestens zweier Kantone auf den 1. Januar 1944 in Kraft.
+6
 
 312.610.1
-ne auf den 1. Januar 1944 in Kraft.
-Sie ersetzt die interkantonale Übereinkunft betreffend die Ausübung des Vieh3
-handels vom 1. Juli 1927.
+Sie ersetzt die interkantonale Übereinkunft betreffend die Ausübung des Viehhandels vom 1. Juli 1927. 4
 § 32
 
 5. Kantonale Ausführungsbestimmungen
@@ -340,11 +340,19 @@ Lausanne.
 1
 
 GS 12-351.
-Vom Bundesrat am 29. Oktober 1943 genehmigt.
-3
-GS 12-188.
+
 2
 
-SRSZ 31.1.2000
+Vom Bundesrat am 29. Oktober 1943 genehmigt.
+
+3
+
+Abs. 1 in der Fassung vom 29. Mai 1967.
+
+4
+
+GS 12-188.
+
+SRSZ 1.1.2015
 
 7
