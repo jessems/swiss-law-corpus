@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Ordonnance du 20 septembre 1999 sur l'allégement douanier selon l'emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OAD"
 lang: "fr"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20010101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20010101-fr-pdf-a.pdf"
+version: "2001-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20010401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20010401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’allégement douanier selon l’emploi
 631.146.31
 
 (Ordonnance sur les allégements douaniers, OADou1)
-du 20 septembre 1999 (Etat le 20 février 2001)
+du 20 septembre 1999 (Etat le 10 avril 2001)
 
 Le Département fédéral des finances,
 vu l’arrêté du Conseil fédéral du 21 juillet 1942 déléguant au Département des finances et des douanes le droit d’assigner à certaines marchandises des taux
@@ -215,8 +215,8 @@ Mise à jour selon le ch. I des O du DFF du 29 sept. 1999 (RO 1999 2706), du 30 
 des O du DFF du 19 janv. 2000 (RO 2000 321), du 30 mars 2000 (RO 2000 1016), du 7
 avril 2000 (RO 2000 1133), du 24 mai 2000 (RO 2000 1432), du 29 juin 2000 (RO 2000
 1752), du 12 sept. 2000 (RO 2000 2483), du 29 sept. 2000 (RO 2000 2533), le ch. II de
-l’O du DFF du 5 déc. 2000 (RO 2001 129) et le ch. I de l'O du DFF du 8 janv. 2001 (RO
-2001 321).
+l’O du DFF du 5 déc. 2000 (RO 2001 129), le ch. I des O du DFF du 8 janv. 2001 (RO
+2001 321) et du 29 mars 2001 (RO 2001 984).
 RS 817.02
 
 3
@@ -320,7 +320,7 @@ exempt
 28.––
 1.85
 –.50
-10.50
+9.50
 
 –.60
 
@@ -659,7 +659,7 @@ kg brut
 10.––
 10.––
 
-15.––
+13 20
 
 10.—
 10.–
@@ -779,8 +779,8 @@ kg brut
 1.50
 10.––
 
+6.35
 7.40
-8.50
 1.85
 
 1.––
