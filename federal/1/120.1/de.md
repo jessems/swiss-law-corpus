@@ -4,8 +4,8 @@ sr: "120.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/451"
 title: "Verordnung vom 7. November 2001 betreffend die Ausdehnung der Auskunftspflichten und des Melderechts von Behörden, Amtsstellen und Organisationen zur Gewährleistung der inneren und äusseren Sicherheit"
 lang: "de"
-version: "2001-11-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/451/20011108/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-451-20011108-de-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/451/20030101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-451-20030101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ und äusseren Sicherheit
 
 120.1
 
-vom 7. November 2001 (Stand am 18. Dezember 2001)
+vom 7. November 2001 (Stand am 14. Januar 2003)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 13 Absatz 3 des Bundesgesetzes vom 21. März 19971
@@ -37,11 +37,16 @@ Wahrnehmung ihrer Aufgaben notwendig sind.
 Feststellungen den Staatsschutzorganen unaufgefordert zur Überprüfung melden,
 wenn sie eine Verbindung zu mutmasslichen terroristischen Bestrebungen erkennen.
 Art. 2
-Diese Verordnung tritt am 8. November 2001 in Kraft und gilt bis zum 31. Dezember 2002.
+1 Diese Verordnung tritt am 8. November 2001 in Kraft und gilt bis zum 31. De-
+
+zember 2002.
+2 Die Geltungsdauer wird bis zum 31. Dezember 2003 verlängert.2
 
 AS 2001 3039
 1
 SR 120
+2
+Eingefügt durch Ziff. I der V vom 9. Dez. 2002 (AS 2003 1).
 
 1
 
