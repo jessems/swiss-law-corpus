@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/1694_1694_1694"
 title: "Ordonnance du 20 août 1997 sur la publication de la pharmacopée (Ordonnance sur la pharmacopée, OPha)"
 short: "OPha"
 lang: "fr"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1694_1694_1694/20010101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1694_1694_1694-20010101-fr-pdf-a.pdf"
+version: "2001-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1694_1694_1694/20011101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1694_1694_1694-20011101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,10 +16,10 @@ sur la publication de la pharmacopée1
 812.211
 
 (Ordonnance sur la pharmacopée, OPha)
-du 20 août 1997 (Etat le 23 janvier 2001)
+du 20 août 1997 (Etat le 20 novembre 2001)
 
 Le Conseil fédéral suisse,
-vu l’article 5, 1er alinéa, de la loi du 6 octobre 19892 sur la pharmacopée,
+vu l’art. 5, al. 1, de la loi du 6 octobre 19892 sur la pharmacopée,
 arrête:
 
 Art. 1
@@ -84,13 +84,14 @@ a.
 Addendum 1998 à la Pharmacopoea Europaea de mai 1997
 Addendum 1999 à la Pharmacopoea Europaea de mai 1998
 Addendum 2000 à la Pharmacopoea europaea d’avril 1999
-et Addendum 20001 à la Pharmacopoea de mai 20006;
+et Addendum 2001 à la Pharmacopoea d'avril 20006;
 b.
 
 Pharmacopoea Helvetica, 8e édition (Ph. Helv. 8), d’août 19977,
 Supplément 1998 à la Pharmacopoea Helvetica de juin 1998
 Supplément 1999 à la Pharmacopoea Helvetica de juin 1999
-et Supplément 2000 à la Pharmacopoea Helvetica de décembre 20008.
+Supplément 2000 à la Pharmacopoea Helvetica de septembre 2000
+et Supplément 2001 à la Pharmacopoea Helvetica d'octobre 20018
 
 4
 5
@@ -103,12 +104,12 @@ et Supplément 2000 à la Pharmacopoea Helvetica de décembre 20008.
 
 2
 
-Nouvelle teneur selon le ch. I de l'O du 20 déc. 2000 (RO 2001 134).
+Nouvelle teneur selon le ch. I de l’O du 17 oct. 2001 (RO 2001 2729).
 L’original est publié par le Conseil de l’Europe. On peut obtenir l’édition originale française et les traductions allemande et italienne à l’EDMZ, 3003 Berne, aux conditions
 fixées par l’O du 21 déc. 1994 sur les émoluments de l’OCFIM (RS 172.041.11).
 L’original est publié par le Conseil de l’Europe. On peut obtenir l’édition originale
 française et la traduction allemande à l’EDMZ, 3003 Berne, aux conditions fixées par l’O
-du 21 déc. 1994 sur les émoluments de l'OCFIM (RS 172.041.11).
+du 21 déc. 1994 sur les émoluments de l’OCFIM (RS 172.041.11).
 Est publiée par le Département fédéral de l’intérieur; on peut l’obtenir à l’EDMZ, 3003
 Berne, aux conditions fixées par l’O du 21 déc. 1994 sur les émoluments de l’OCFIM
 (RS 172.041.11).
