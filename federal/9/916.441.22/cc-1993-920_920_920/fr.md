@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/920_920_920"
 title: "Ordonnance du 3 février 1993 concernant l'élimination des déchets animaux (OELDA)"
 short: "OELDA"
 lang: "fr"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/920_920_920/20010101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-920_920_920-20010101-fr-pdf-a.pdf"
+version: "2001-04-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/920_920_920/20010415/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-920_920_920-20010415-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernant l’élimination des déchets animaux
 916.441.22
 
 (OELDA)
-du 3 février 1993 (Etat le 6 février 2001)
+du 3 février 1993 (Etat le 15 mai 2001)
 
 Le Conseil fédéral suisse,
 vu les art. 10, al. 1, 10a, 22 et 53 de la loi du 1er juillet 19661
@@ -79,7 +79,7 @@ RS 916.40
 2
 RS 814.01
 3
-Nouvelle teneur du 2e al. selon le ch. II de l'O du 20 déc. 2000 (RO 2001 259).
+Nouvelle teneur du 2e al. selon le ch. II de l’O du 20 déc. 2000 (RO 2001 259).
 
 1
 
@@ -172,7 +172,8 @@ Elimination des déchets de viande
 1 Les déchets de viande doivent être incinérés ou être rendus non nocifs par un autre
 
 procédé agréé par l’Office vétérinaire fédéral (office fédéral). L’art. 6 de la présente
-ordonnance et l’art. 183, al. 2 et 3, de l’ordonnance du 27 juin 1995 sur les épizooties5 demeurent réservés.
+ordonnance ainsi que l’art. 183, al. 2, 3 et 3bis, de l’ordonnance du 27 juin 1995 sur
+les épizooties5 demeurent réservés.6
 2 Les déchets de viande et les produits intermédiaires fabriqués à partir de ces dé-
 
 chets, farines et graisses d’extraction en particulier, ne doivent être ni importés ni
@@ -197,9 +198,43 @@ b.
 
 les cadavres d’animaux qui sont valorisés comme aliments pour carnivores
 tels que chiens, chats, animaux de zoos, animaux à fourrure et poissons à
-l’engrais sans avoir subi de traitement thermique.6
+l’engrais sans avoir subi de traitement thermique.7
 
-3 Les cadavres de vaches doivent dans tous les cas être incinérés ou enfouis en application de l’article 8.7
+3 Dans tous les cas, il faut incinérer:
+
+4
+5
+6
+7
+8
+
+a.
+
+les cadavres de vaches;
+
+b.
+
+les parties de la carcasse de bovins, de moutons et de chèvres figurant à
+l’art. 181 de l’ordonnance du 27 juin 1995 sur les épizooties8;
+
+Introduit par le ch. II de l’O du 20 déc. 2000 (RO 2001 259).
+RS 916.401
+Nouvelle teneur de la phrase selon le ch. 4 de l'annexe à l'O du 28 mars 2001 (RO 2001
+1337).
+Nouvelle teneur selon le ch. II de l’O du 17 avril 1996 (RO 1996 1215).
+RS 916.401
+
+3
+
+916.441.22
+
+Agriculture
+
+c.
+
+les déchets animaux qui ont été mêlés à des cadavres au sens de la let. a ou à
+des parties de carcasse au sens de la let. b et qui ne peuvent en être séparés
+sans qu’un doute subsiste.9
 
 Art. 6
 
@@ -208,23 +243,6 @@ Traitement et valorisation des déchets animaux à faible risque
 1 Les déchets de viande, les produits accessoires de l’abattage et les déchets du mé-
 
 tabolisme qui sont valorisés comme aliments pour animaux doivent subir un traitement selon l’article 5, 1er alinéa. Les exceptions suivantes sont admises:
-
-4
-5
-6
-7
-
-Introduit par le ch. II de l’O du 20 déc. 2000 (RO 2001 259).
-RS 916.401
-Nouvelle teneur selon le ch. II de l’O du 17 avril 1996 (RO 1996 1215).
-Introduit par le ch. II de l’O du 17 avril 1996 (RO 1996 1215).
-
-3
-
-916.441.22
-
-Agriculture
-
 a.
 
 la graisse de mammifères doit subir un traitement thermique à 133 °C pendant 20 minutes;
@@ -238,8 +256,8 @@ c.
 
 le sang et les déchets du métabolisme provenant des abattoirs doivent être
 soumis à un traitement thermique correspondant à la pasteurisation selon
-l’article 13, 2e alinéa, lettre b, de l’ordonnance du 1er mars 19958 sur les
-denrées alimentaires.9
+l’article 13, 2e alinéa, lettre b, de l’ordonnance du 1er mars 199510 sur les
+denrées alimentaires.11
 
 2 En outre, les déchets animaux à faible risque peuvent être notamment traités et va-
 
@@ -254,15 +272,36 @@ les déchets de viande peuvent être valorisés à l’état cru comme aliments 
 carnivores tels que chiens, chats, animaux de zoos, animaux à fourrure et
 poissons à l’engrais;
 
-c.10 l Les produits accessoires de l’abattage peuvent servir de matière première
+c.12 l Les produits accessoires de l’abattage peuvent servir de matière première
 pour la fabrication de produits chimiques, techniques et semblables; ils doivent être traités dans le cadre du processus de valorisation de façon à ce que
 d’éventuels agents pathogènes soient éliminés;
-cbis11. Les déchets de viande ne peuvent être valorisés comme matière première
+cbis13. Les déchets de viande ne peuvent être valorisés comme matière première
 pour la fabrication de produits chimiques, techniques et semblables qu’avec
 l’autorisation de l’Office vétérinaire fédéral; cette autorisation est accordée
 s’il est garanti qu’aucun composant de ces déchets ne peut parvenir dans les
 aliments pour animaux et que ces déchets sont traités de façon à ce que
 d’éventuels agents pathogènes soient éliminés;
+
+9
+10
+11
+12
+13
+
+4
+
+Introduit par le ch. II de l’O du 17 avril 1996 (RO 1996 1215). Nouvelle teneur selon le
+ch. 4 de l'annexe à l'O du 28 mars 2001 (RO 2001 1337).
+RS 817.02
+Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 8 juin 1998 (RO 1998 1575). La let. a
+entre en vigueur le 1er sept. 1998 (ch. II al. 2 de ladite modification).
+Nouvelle teneur selon le ch. II de l’O du 20 déc. 2000 (RO 2001 259).
+Introduite par le ch. II de l’O du 20 déc. 2000 (RO 2001 259).
+
+Elimination des déchets animaux
+
+916.441.22
+
 d.
 
 les produits accessoires de l’abattage peuvent être valorisés pour la fabrication d’objets usuels et de produits techniques sans avoir subi de traitement
@@ -273,33 +312,10 @@ e.
 les déchets du métabolisme peuvent être éliminés sans traitement thermique
 s’ils ne sont pas valorisés comme aliments pour animaux;
 
-f.12 les poissons morts qui ne présentent aucun signe de maladie contagieuse
+f.14 les poissons morts qui ne présentent aucun signe de maladie contagieuse
 pour l’animal ou pour l’homme ainsi que les déchets de poisson peuvent être
-valorisés comme aliments pour animaux au sens de l’article 46 de l’ordonnance du 27 juin 199513 sur les épizooties.
-
-8
-9
-10
-11
-12
-13
-
-4
-
-RS 817.02
-Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 8 juin 1998 (RO 1998 1575). La let. a
-entre en vigueur le 1er sept. 1998 (ch. II al. 2 de ladite modification).
-Nouvelle teneur selon le ch. II de l'O du 20 déc. 2000 (RO 2001 259).
-Introduite par le ch. II de l'O du 20 déc. 2000 (RO 2001 259).
-Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 15 mars 1999, en vigueur depuis le 1er
-juillet 1999 (RO 1999 1523).
-RS 916.401
-
-Elimination des déchets animaux
-
+valorisés comme aliments pour animaux au sens de l’article 46 de l’ordonnance du 27 juin 199515 sur les épizooties.
 Art. 7
-
-916.441.22
 
 Elimination sans valorisation
 
@@ -307,7 +323,7 @@ Elimination sans valorisation
 
 a.
 
-éliminés conformément à l’ordonnance du 10 décembre 199014 sur le traitement des déchets, après stérilisation selon un procédé approuvé; ou
+éliminés conformément à l’ordonnance du 10 décembre 199016 sur le traitement des déchets, après stérilisation selon un procédé approuvé; ou
 
 b.
 
@@ -318,7 +334,7 @@ incinérés ou enfouis.
 truits par aucun procédé usuel doivent être incinérés ou enfouis.
 3 Les déchets animaux qui doivent être incinérés peuvent être soumis à un traitement
 préalable dans une entreprise d’élimination (art. 14, 1er al.) si cette entreprise ne
-traite pas de déchets animaux qui sont valorisés comme aliments pour animaux.15
+traite pas de déchets animaux qui sont valorisés comme aliments pour animaux.17
 
 Art. 8
 
@@ -344,34 +360,39 @@ les entrailles de gibier tiré à la chasse;
 
 e.
 
-sur terrain privé, de petits animaux isolés d’un poids maximal de dix kilogrammes.
+sur terrain privé, de petits animaux isolés d’un poids maximal de dix kilogrammes;
 
-2 Les exigences concernant les emplacements prévus pour l’enfouissement de cada-
-
-vres d’animaux selon le 1er alinéa, lettres b et c, sont régies par l’annexe 2.
-Art. 9
-
-Déchets animaux contaminés par des substances chimiques
-ou radioactives
-
-Les dispositions de l’ordonnance du 12 novembre 198616 sur les mouvements de déchets spéciaux sont réservées pour les déchets animaux contaminés par des substances chimiques. La législation sur la protection contre les radiations est applicable
-aux déchets animaux contaminés par des substances radioactives.
-
+f.18 les animaux de compagnie dans des cimetières d’animaux.
 14
 15
 16
+17
+18
 
+Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 15 mars 1999, en vigueur depuis le 1er
+juillet 1999 (RO 1999 1523).
+RS 916.401
 RS 814.600
 Introduit par le ch. II de l’O du 17 avril 1996 (RO 1996 1215).
-RS 814.610
+Introduite par le ch. 4 de l'annexe à l'O du 28 mars 2001 (RO 2001 1337).
 
 5
 
 916.441.22
 
-Art. 10
-
 Agriculture
+
+2 Les exigences concernant les emplacements prévus pour l’enfouissement de cada-
+
+vres d’animaux selon l'al. 1, let. b et f, sont fixées à l’annexe 2.19
+Art. 9
+
+Déchets animaux contaminés par des substances chimiques
+ou radioactives
+
+Les dispositions de l’ordonnance du 12 novembre 198620 sur les mouvements de déchets spéciaux sont réservées pour les déchets animaux contaminés par des substances chimiques. La législation sur la protection contre les radiations est applicable
+aux déchets animaux contaminés par des substances radioactives.
+Art. 10
 
 Instructions particulières des autorités
 
@@ -381,7 +402,7 @@ ment le lait – et les œufs à couver contaminés par les agents d’une malad
 2 Le contrôleur des viandes décide si des déchets animaux contestés lors du contrôle
 
 des viandes peuvent être valorisés sous forme de conserves d’aliments pour animaux
-ou comme aliments pour carnivores.17 S’il autorise la valorisation, il délivre un certificat selon l’annexe 4 et informe le contrôle des denrées alimentaires ainsi que le
+ou comme aliments pour carnivores.21 S’il autorise la valorisation, il délivre un certificat selon l’annexe 4 et informe le contrôle des denrées alimentaires ainsi que le
 vétérinaire cantonal du lieu de destination en leur transmettant une copie.
 Art. 11
 
@@ -418,28 +439,42 @@ maux et de déchets de viande doit tenir un registre des quantités et de la pro
 des déchets animaux pris en charge.
 2 Les données doivent être transmises à l’autorité d’exécution chaque année.
 
+19
+20
+21
+
+6
+
+Nouvelle teneur selon le ch. 4 de l'annexe à l'O du 28 mars 2001 (RO 2001 1337).
+RS 814.610
+Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 8 juin 1998 (RO 1998 1575).
+
+Elimination des déchets animaux
+
 Art. 13
+
+916.441.22
 
 Surveillance du traitement thermique
 
 1 Les entreprises d’élimination des déchets doivent s’assurer du traitement thermique
 
-irréprochable des déchets animaux et de sa conformité aux exigences de l’annexe 3.
-2 Si le traitement thermique ne satisfait pas aux exigences, l’entreprise doit immédia-
+irréprochable des déchets animaux par:
+a.
 
-tement remédier aux carences constatées et signaler le fait à l’autorité d’exécution.
+l’enregistrement des températures lors du traitement thermique à l’aide d’un
+thermographe;
+
+b.
+
+le prélèvement et l’examen trimestriels d’échantillons conformément aux
+prescriptions techniques émises par l’office fédéral.22
+
+2 S’il apparaît que le traitement thermique n’est pas irréprochable, l’entreprise doit
+immédiatement corriger les défauts, traiter une nouvelle fois les déchets concernés
+ou les incinérer, et signaler le fait à l’autorité d’exécution.23
 3 Les enregistrements et les résultats d’examens doivent être conservés pendant deux
 ans et être mis à la disposition de l’autorité d’exécution si elle le demande.
-
-17
-
-6
-
-Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 8 juin 1998 (RO 1998 1575).
-
-Elimination des déchets animaux
-
-916.441.22
 
 Section 3: Exigences à l’égard des entreprises d’élimination
 Art. 14
@@ -458,11 +493,7 @@ b.
 être subdivisées du point de vue des bâtiments, des installations techniques
 et de l’exploitation en une partie «propre» et une partie «infectée»;
 
-c.
-
-être construites de telle façon que les eaux résiduaires puissent être collectées et stérilisées en cas de traitement de cadavres d’animaux contaminés par
-une épizootie hautement contagieuse;
-
+c.24 collecter les eaux résiduaires et les stériliser;
 d.
 
 être équipées selon l’annexe 1.
@@ -471,6 +502,11 @@ d.
 
 prises préparant des aliments pour animaux qui ne traitent ni cadavres d’animaux ni
 déchets provenant d’animaux contaminés par une épizootie hautement contagieuse:
+
+22
+23
+24
+
 a.
 
 il suffit que les installations de traitement thermique se trouvent dans une
@@ -481,7 +517,17 @@ b.
 les installations servant à collecter et à stériliser les eaux résiduaires ne sont
 pas requises.
 
+Nouvelle teneur selon le ch. 4 de l'annexe à l'O du 28 mars 2001 (RO 2001 1337).
+Nouvelle teneur selon le ch. 4 de l'annexe à l'O du 28 mars 2001 (RO 2001 1337).
+Nouvelle teneur selon le ch. 4 de l'annexe à l'O du 28 mars 2001 (RO 2001 1337).
+
+7
+
+916.441.22
+
 Art. 15
+
+Agriculture
 
 Installations d’incinération
 
@@ -489,7 +535,7 @@ Les installations servant à incinérer les déchets animaux doivent:
 a.
 
 brûler les déchets animaux de façon à permettre l’élimination des résidus
-selon l’ordonnance du 10 décembre 199018 sur le traitement des déchets;
+selon l’ordonnance du 10 décembre 199025 sur le traitement des déchets;
 
 b.
 
@@ -507,16 +553,6 @@ Elimination par le détenteur
 1 Celui qui, professionnellement, abat des animaux ou transforme de la viande doit
 
 éliminer ou faire éliminer les déchets animaux qu’il produit conformément à la présente ordonnance et aux prescriptions cantonales.
-18
-
-RS 814.600
-
-7
-
-916.441.22
-
-Agriculture
-
 2 Il doit prouver au canton, en lui présentant des conventions écrites, que l’élimina-
 
 tion des déchets animaux qu’il produit est garantie à long terme.
@@ -539,7 +575,17 @@ l’abattoir ou l’entreprise soit à nouveau garantie.
 déchets animaux dont ils sont responsables par une convention avec une entreprise
 d’élimination des déchets.
 
+25
+
+8
+
+RS 814.600
+
+Elimination des déchets animaux
+
 Art. 18
+
+916.441.22
 
 Infrastructure cantonale
 
@@ -559,11 +605,6 @@ Art. 19
 Infrastructure régionale
 
 Les cantons collaborent et font en sorte que leur région dispose au moins:
-
-19
-
-8
-
 a.
 
 d’une entreprise pour l’élimination des déchets animaux à haut risque dont
@@ -572,7 +613,7 @@ ils sont responsables;
 b.
 
 d’une installation, correspondant à leurs besoins, pour l’incinération de déchets animaux ou leur traitement selon un procédé de stérilisation approuvé
-et leur élimination selon l’ordonnance du 10 décembre 199019 sur le traitement des déchets;
+et leur élimination selon l’ordonnance du 10 décembre 199026 sur le traitement des déchets;
 
 c.
 
@@ -580,27 +621,7 @@ des conteneurs standard (containers) nécessaires au transport de cadavres
 d’animaux contaminés, et de véhicules de transport; la capacité requise est
 d’une tonne par 8000 unités de gros bétail (UGB).
 
-RS 814.600
-
-Elimination des déchets animaux
-
-Art. 20
-
-916.441.22
-
-Plan sectoriel pour l’élimination des déchets animaux par région
-
-1 Après avoir consulté les cantons, le Conseil fédéral détermine dans un plan secto-
-
-riel les régions pour l’élimination des déchets animaux incombant aux cantons.
-2 A la demande d’un canton et après avoir consulté les parties concernées, le Dépar-
-
-tement fédéral de l’économie20 peut modifier légèrement le plan sectoriel. Il peut en
-outre, avec l’accord des cantons concernés, inclure certains territoires limitrophes
-d’Etats voisins dans le plan sectoriel des régions.
-3 Le plan sectoriel pour l’élimination des déchets par région est publié sous la forme
-d’une annexe 5 à la présente ordonnance.
-
+Art. 2027
 Art. 21
 
 Exportation de déchets animaux
@@ -610,7 +631,7 @@ Exportation de déchets animaux
 éliminer en Suisse, au cas où le pays de destination restreindrait ou interdirait l’importation. Des conventions concernant l’élimination transfrontalière sont réservées.
 2 Pour le reste, l’importation, le transit et l’exportation de déchets animaux sont ré-
 
-gis par les articles 51, 55, 61 et 77 de l’ordonnance du 20 avril 198821 concernant
+gis par les articles 51, 55, 61 et 77 de l’ordonnance du 20 avril 198828 concernant
 l’importation, le transit et l’exportation d’animaux et de produits animaux.
 Art. 22
 
@@ -622,29 +643,14 @@ Prise en charge des frais
 
 tion, lorsqu’il en va de l’intérêt général ou qu’il en résulte des frais administratifs
 disproportionnés.
-4 Les cantons règlent la participation financière des communes à l’élimination.
-5 Des dérogations fondées sur une loi cantonale sont réservées.
 
-Art. 22a22
+26
+27
+28
 
-Indemnité pour les frais d’élimination des déchets de viande
-
-La Confédération alloue, dans les limites des crédits approuvés, une indemnité pour
-les frais occasionnés par l’obligation d’incinérer prescrite à l’art. 4a, al. 1; l’indemnité s’élève au maximum à 75 % des frais attestés.
-Art. 23
-
-Indemnisation des entreprises d’élimination des déchets par les cantons
-
-1 Les cantons versent aux entreprises qu’ils ont mandatées pour l’élimination des déchets animaux un montant correspondant aux frais effectifs de l’élimination qui ne
-sont pas couverts par le produit de la valorisation.
-
-20
-21
-22
-
-Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
+RS 814.600
+Abrogé par le ch. 4 de l'annexe à l'O du 28 mars 2001 (RO 2001 1337).
 RS 916.443.11
-Introduit par le ch. II de l'O du 20 déc. 2000 (RO 2001 259).
 
 9
 
@@ -652,6 +658,27 @@ Introduit par le ch. II de l'O du 20 déc. 2000 (RO 2001 259).
 
 Agriculture
 
+4 Les cantons règlent la participation financière des communes à l’élimination.
+5 Des dérogations fondées sur une loi cantonale sont réservées.
+
+Art. 22a29
+
+Indemnité pour les frais d’élimination des déchets de viande
+
+1 La Confédération alloue, dans les limites des crédits approuvés, une indemnité
+
+pour les frais occasionnés par l’obligation d’incinérer prescrite à l’art. 4a, al. 1;
+l’indemnité s’élève au maximum à 75 % des frais attestés.
+2 Ces frais consistent dans les pertes de recettes dues au fait que les produits fabriqués dans les entreprises d’élimination à partir des déchets de viandes ne peuvent
+plus être vendus, d’une part, dans les frais d’incinération, d’autre part.30
+
+Art. 23
+
+Indemnisation des entreprises d’élimination des déchets
+par les cantons
+
+1 Les cantons versent aux entreprises qu’ils ont mandatées pour l’élimination des déchets animaux un montant correspondant aux frais effectifs de l’élimination qui ne
+sont pas couverts par le produit de la valorisation.
 2 Pour le surplus, le versement d’indemnités n’est admis que pour maintenir une entreprise dont l’activité est indispensable à la tâche d’élimination incombant au canton. Les entreprises d’élimination des déchets qui bénéficient de telles indemnités ne
 sont pas autorisées à éliminer les déchets des abattoirs et des entreprises préparant
 des denrées alimentaires à meilleur compte que les entreprises qui ne touchent pas
@@ -677,6 +704,12 @@ Art. 24
 Mesures
 
 Lorsqu’une épizootie est constatée, l’autorité d’exécution du canton décide comment les déchets animaux doivent être éliminés, en particulier:
+
+29
+30
+
+10
+
 a.
 
 de l’entreprise d’élimination des déchets qui doit traiter les cadavres d’animaux lorsque plusieurs entreprises entrent en ligne de compte;
@@ -685,11 +718,18 @@ b.
 
 des mesures de précaution particulières.
 
+Introduit par le ch. II de l’O du 20 déc. 2000 (RO 2001 259).
+Introduit par le ch. 4 de l'annexe à l'O du 28 mars 2001 (RO 2001 1337).
+
+Elimination des déchets animaux
+
 Art. 25
+
+916.441.22
 
 Coordination
 
-Lorsqu’une épizootie est constatée, l’Office vétérinaire fédéral (office fédéral) peut:
+Lorsqu’une épizootie est constatée, l’office fédéral peut:31
 a.
 
 ordonner que tous les déchets animaux soient traités dans la région concernée;
@@ -711,13 +751,7 @@ Art. 26
 Exécution
 
 Sauf dispositions contraires, les cantons sont chargés de l’exécution.
-10
-
-Elimination des déchets animaux
-
 Art. 27
-
-916.441.22
 
 Autorisations et surveillance
 
@@ -737,13 +771,27 @@ haut risque et vérifie l’exécution conforme. Il détermine:
 3. les déchets animaux qui peuvent être traités.
 
 2 Le canton délivre les autorisations d’exploiter aux entreprises d’élimination des déchets ainsi que les autres autorisations prescrites dans la présente ordonnance.
-3 Le canton surveille l’élimination des déchets animaux. Il contrôle chaque année les
-entreprises qui traitent ou incinèrent des déchets animaux à haut risque ainsi que
-l’efficacité du traitement thermique selon l’annexe 3.
+
+3 Le canton surveille l’élimination des déchets animaux. Il contrôle notamment, sur
+la base des prescriptions techniques émises par l’office fédéral, les entreprises qui
+collectent, transportent, entreposent, traitent ou incinèrent des déchets animaux.32
 4 Sont réservées d’autres autorisations exigées par des dispositions du droit fédéral
 
 ou cantonal et qui ne relèvent pas de la législation sur les épizooties.
+
+31
+32
+
+Nouvelle teneur selon le ch. 4 de l'annexe à l'O du 28 mars 2001 (RO 2001 1337).
+Nouvelle teneur selon le ch. 4 de l'annexe à l'O du 28 mars 2001 (RO 2001 1337).
+
+11
+
+916.441.22
+
 Art. 28
+
+Agriculture
 
 Participation de l’office fédéral
 
@@ -753,7 +801,7 @@ Art. 29
 
 Modification et abrogation du droit en vigueur
 
-1. L’ordonnance du 10 décembre 199023 sur le traitement des déchets est modifiée
+1. L’ordonnance du 10 décembre 199033 sur le traitement des déchets est modifiée
 comme il suit:
 Art. 16, 2e al., let. g
 ...
@@ -761,26 +809,31 @@ Art. 30, deuxième phrase
 ...
 Art. 32, 2e al., let. d
 ...
-
-23
-
-RS 814.600. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-
-11
-
-916.441.22
-
-Agriculture
-
-2. L’ordonnance du 11 octobre 195724 sur le contrôle des viandes est modifiée
+2. L’ordonnance du 11 octobre 195734 sur le contrôle des viandes est modifiée
 comme il suit:
 Art. 113 à 116
 Abrogés
-3. L’ordonnance du 13 avril 198825 fixant des effectifs maximums pour la production de viande et d’œufs est modifiée comme il suit:
+3. L’ordonnance du 13 avril 198835 fixant des effectifs maximums pour la production de viande et d’œufs est modifiée comme il suit:
 Art. 9
 ...
-4. L’ordonnance du 15 décembre 196726 sur les épizooties est modifiée comme il
+
+33
+34
+35
+
+12
+
+RS 814.600. Les modifications mentionnées ci-dessous sont insérées dans ladite
+ordonnance.
+[RO 1957 929, 1964 59, 1970 160, 1985 43, 1987 820 ch. II 2, 1988 800 art. 89 ch. 3,
+1991 370 annexe ch. 8, 1993 3373, 1995 1666 annexe 3 ch. 1. RO 1997 1121 ch. III 1]
+[RO 1988 670, 1993 1598 annexe 2 ch. 4]
+
+Elimination des déchets animaux
+
+916.441.22
+
+4. L’ordonnance du 15 décembre 196736 sur les épizooties est modifiée comme il
 suit:
 Art. 7, ch. 7.4
 ...
@@ -788,31 +841,12 @@ Art. 21
 Abrogé
 Art. 22
 ...
+
 Art. 23
 Abrogé
-5. L’ordonnance du 20 avril 198827 concernant l’importation, le transit et l’exportation d’animaux et de produits animaux est modifiée comme il suit:
+5. L’ordonnance du 20 avril 198837 concernant l’importation, le transit et l’exportation d’animaux et de produits animaux est modifiée comme il suit:
 Art. 23, 2e al.
 ...
-
-24
-25
-26
-27
-
-12
-
-[RO 1957 929, 1964 59, 1970 160, 1985 43, 1987 820 ch. II 2, 1988 800 art. 89 ch. 3,
-1991 370 annexe ch. 8, 1993 3373, 1995 1666 annexe 3 ch. 1. RO 1997 1121 ch. III 1]
-[RO 1988 670, 1993 1598 annexe 2 ch. 4]
-[RO 1957 929, 1964 59, 1970 160, 1985 43, 1987 820 ch. II 2, 1988 800 art. 89 ch. 3,
-1991 370 annexe ch. 8, 1993 3373, 1995 1666 annexe 3 ch. 1. RO 1997 1121 ch. III 1]
-RS 916.443.11. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-
-Elimination des déchets animaux
-
-916.441.22
-
 Art. 24, 2e al., et 3e al., première phrase
 ...
 Art. 51
@@ -821,9 +855,27 @@ Art. 54
 ...
 Art. 55, 1er al.
 ...
+
+36
+
+37
+
+[RO 1967 2086, 1971 371, 1973 2266, 1974 840, 1976 1136, 1977 1194 art. 84 al. 1,
+1978 325, 1980 1064, 1981 572 art. 72 ch. 4, 1982 1300, 1984 1039, 1985 1346, 1988
+206 800 art. 89 ch. 4, 1990 375, 1991 370 annexe ch. 22 1333, 1993 920 art. 29 ch. 4
+3373. RO 1995 3716 art. 314 ch. 1].
+RS 916.443.11. Les modifications mentionnées ci-dessous sont insérées dans ladite
+ordonnance.
+
+13
+
+916.441.22
+
+Agriculture
+
 Art. 77
 ...
-6. L’ordonnance de l’Office vétérinaire fédéral du 19 mai 197628 concernant les établissements de destruction des cadavres et les installations de stérilisation (Prescriptions techniques) est abrogée.
+6. L’ordonnance de l’Office vétérinaire fédéral du 19 mai 197638 concernant les établissements de destruction des cadavres et les installations de stérilisation (Prescriptions techniques) est abrogée.
 Art. 30
 
 Dispositions transitoires
@@ -847,15 +899,15 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er mars 1993.
 
-28
+38
+
+14
 
 [RO 1976 1454]
 
-13
-
 916.441.22
 
-Agriculture
+Elimination des déchets animaux
 
 Annexe 1
 (art. 4, 14 et 15)
@@ -863,7 +915,9 @@ Annexe 1
 Equipement des centres collecteurs et des entreprises
 d’élimination des déchets
 1
+
 Aménagement des lieux
+
 1.1 Les centres collecteurs, les entreprises d’élimination qui traitent des déchets à
 haut risque ainsi que les installations d’incinération doivent être entourés
 d’une clôture ou aménagés de telle façon que des personnes non autorisées ou
@@ -875,7 +929,9 @@ pouvant être contaminées par des agents pathogènes. Cette partie doit constit
 1.4 La partie «infectée» doit être équipée de cabines de douche et on doit pouvoir
 y entrer et en sortir par un sas.
 2
+
 Equipements
+
 2.1 Les centres collecteurs et les installations d’incinération doivent être équipés
 d’installations de réfrigération maintenant les déchets animaux à une température de +4 °C au maximum si les déchets ne sont pas traités immédiatement
 après la livraison.
@@ -887,44 +943,21 @@ puissent être vidés dans toutes les entreprises d’élimination des déchets 
 Suisse qui sont destinées au traitement de cadavres d’animaux atteints d’épizooties.
 2.5 Les récipients et les véhicules aménagés pour le transport des cadavres d’animaux et des déchets de viande doivent être étanches et faits avec un matériau
 résistant à la corrosion et facile à nettoyer.
-3
-Nettoyage et désinfection
-3.1 Les centres collecteurs, les entreprises d’élimination des déchets et les installations d’incinération doivent être équipés pour le nettoyage et la désinfection
-des locaux, installations et appareils, et pourvus de lave-mains.
-3.2 Les entreprises d’élimination des déchets doivent en outre être équipées d’installations pour le nettoyage et la désinfection des véhicules.
-
-14
-
-Elimination des déchets animaux
-
-916.441.22
-
-3.3 Les centres collecteurs, les entreprises d’élimination des déchets et les véhicules doivent être tenus propres et désinfectés régulièrement.
 
 15
 
 916.441.22
 
+3
+
 Agriculture
 
-Annexe 2
-(art. 8)
+Nettoyage et désinfection
 
-Exigences concernant les emplacements prévus pour
-l’enfouissement des cadavres d’animaux
-1
-Lieu
-1.1 Les emplacements prévus pour l’enfouissement des cadavres d’animaux ne
-doivent pas se trouver dans des zones de protection des eaux souterraines (zones S 1, S 2, S 3) et dans les périmètres de protection des eaux souterraines.
-1.2 Ils ne doivent pas se trouver dans des régions menacées d’inondations, de chutes de pierres, de glissements de terrain ou particulièrement exposées à l’érosion.
-1.3 Les cadavres ne doivent pas être enfouis dans une zone de captage de sources
-et dans des régions d’importance pour l’obtention d’eau potable.
-2
-Mesures préventives
-2.1 Les cadavres d’animaux doivent être recouverts d’une couche de terre d’au
-moins 1,2 m.
-2.2 Si de grandes quantités de cadavres d’animaux sont enfouies, l’emplacement
-doit être clôturé pendant deux ans et ne pas être exploité.
+3.1 Les centres collecteurs, les entreprises d’élimination des déchets et les installations d’incinération doivent être équipés pour le nettoyage et la désinfection
+des locaux, installations et appareils, et pourvus de lave-mains.
+3.2 Les entreprises d’élimination des déchets doivent en outre être équipées d’installations pour le nettoyage et la désinfection des véhicules.
+3.3 Les centres collecteurs, les entreprises d’élimination des déchets et les véhicules doivent être tenus propres et désinfectés régulièrement.
 
 16
 
@@ -932,70 +965,40 @@ Elimination des déchets animaux
 
 916.441.22
 
-Annexe 329
-(art. 5 et 13)
+Annexe 239
+(art. 8)
 
-Surveillance du traitement thermique
+Exigences concernant les emplacements prévus pour
+l’enfouissement des cadavres d’animaux
 1
 
-Contrôles
+Lieu
 
-1.1
-
-Les entreprises d’élimination qui traitent des déchets animaux à haut risque
-doivent enregistrer les températures lors du traitement thermique à l’aide d’un
-thermographe.
-
-1.2
-
-Les entreprises d’élimination qui traitent des déchets animaux à haut risque
-doivent contrôler elles-mêmes tous les trois mois que leurs produits satisfont
-aux exigences microbiologiques.
-
-1.3
-
-Lorsque les déchets animaux sont destinés à la production d’aliments pour
-animaux et qu’un traitement selon l’art. 5, ch. 1, est prescrit, il y a lieu en outre de contrôler tous les trois mois la dénaturation de la protéine.
-
-1.4
-
-En outre, le canton ordonne le prélèvement et l’examen officiels d’échantillons au moins quatre fois par an à intervalles réguliers.
-
-1.5
-
-L’Office vétérinaire fédéral édicte des dispositions d’exécution de caractère
-technique sur le prélèvement et l’examen des échantillons.
-
+1.1 Les emplacements prévus pour l’enfouissement des cadavres d’animaux ne
+doivent pas se trouver dans des zones de protection des eaux souterraines
+(zones S 1, S 2, S 3) et dans les périmètres de protection des eaux souterraines.
+1.2 Ils ne doivent pas se trouver dans des régions de saturation du sol par l'eau ou
+dans des régions menacées d’inondations, de chutes de pierres, de glissements
+de terrain ou particulièrement exposées à l’érosion.
+1.3 Les cadavres ne doivent pas être enfouis dans une zone de captage de sources
+et dans des régions d’importance pour l’obtention d’eau potable.
 2
 
-Exigences
+Mesures préventives
 
-2.1
+2.1 Les cadavres d’animaux enfouis doivent se trouver au moins 2 m au-dessus du
+niveau de la nappe phréatique et être recouverts d’une couche de terre d’au
+moins 1,2 m.
+2.2 Si de grandes quantités de cadavres d’animaux sont enfouies, l’emplacement
+doit être choisi dans un autre secteur que ceux définis à l’art. 29,
+al. 1, de l’ordonnance du 28 octobre 1998 sur la protection des eaux40.
+L’emplacement doit être clôturé pendant deux ans et ne pas être exploité.
 
-Les produits fabriqués avec des déchets animaux qui ont subi un traitement
-thermique doivent satisfaire aux exigences ci-après avant de quitter
-l’entreprise d’élimination:
-a. absence de salmonelles par prélèvement comprenant cinq échantillons
-de 25 g chacun;
-b. les entérobactériacées sont tolérées comme suit par prélèvement
-de cinq échantillons:
-aa. entre 10 et 300 par g dans deux d’entre eux au maximum; et
-bb. moins de 10 par g dans les autres.
+39
+40
 
-2.2
-
-Les produits fabriqués avec des déchets à haut risque doivent en outre,
-immédiatement après le traitement thermique, être exempts de spores de bactéries pathogènes thermostables (1 g exempt de Clostridium perfringens).
-
-2.3
-
-La preuve de la dénaturation complète de la protéine (ch. 1.3) doit être
-apportée par le test ELISA.
-
-29
-
-Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 15 mars 1999, en vigueur depuis le 1er
-juillet 1999 (RO 1999 1523).
+Mise à jour selon le ch. 4 de l'annexe à l'O du 28 mars 2001 (RO 2001 1337).
+RS 814.201
 
 17
 
@@ -1003,7 +1006,19 @@ juillet 1999 (RO 1999 1523).
 
 Agriculture
 
-Annexe 430
+Annexe 341
+
+41
+
+18
+
+Abrogée par le ch. 4 de l'annexe à l'O du 28 mars 2001 (RO 2001 1337).
+
+916.441.22
+
+Elimination des déchets animaux
+
+Annexe 442
 (art. 10, 2e al.)
 (Couleur du papier: violet)
 
@@ -1045,8 +1060,14 @@ Copies:
 Service vétérinaire cantonal (canton de destination)
 Contrôle des denrées alimentaires (lieu de destination)
 La présente autorisation doit être conservée par le destinataire pendant une année.
-30
-
-18
+42
 
 Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 8 juin 1998 (RO 1998 1575).
+
+19
+
+916.441.22
+
+20
+
+Agriculture
