@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Ordinanza del 20 settembre 1999 sull'agevolazione doganale secondo l'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OAD"
 lang: "it"
-version: "2002-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20020601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20020601-it-pdf-a.pdf"
+version: "2002-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20020701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20020701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’agevolazione doganale secondo l’impiego
 631.146.31
 
 (Ordinanza sulle agevolazioni doganali, OADo)
-del 20 settembre 1999 (Stato 16 luglio 2002)
+del 20 settembre 1999 (Stato 23 luglio 2002)
 
 Il Dipartimento federale delle finanze,
 visto il decreto del Consiglio federale del 21 luglio 19421
@@ -165,9 +165,8 @@ diversi da quelli da
 redditoa
 Siero di latte in polvere, demineralizzato per la fabbricazione di
 prodotti alimentari o
-come foraggio di
-complemento per
-animali giovani
+come foraggio di complemento per animali
+giovani
 
 —.10
 
@@ -229,7 +228,8 @@ dell’8 gen. 2001 (RU 2001 321), del 29 mar. 2001 (RU 2001 984 1070), del
 del 29 ott. 2001 (RU 2001 2556), del 29 nov. 2001 (RU 2001 2980), del 23 nov. 2001
 (RU 2001 3077), del 20 dic. 2001 (RU 2002 206), del 28 feb. 2002 (RU 2002 327), del
 27 mar. 2002 (RU 2002 568), del 29 mag. 2002 (RU 2002 1472), del 31 mag. 2002
-(RU 2002 1473 1475) e del 27 giu. 2002 (RU 2002 1768).
+(RU 2002 1473 1475), del 27 giu. 2002 (RU 2002 1768) e del 28 giu. 2002 (RU 2002
+1927).
 
 3
 
@@ -597,7 +597,7 @@ peso lordo
 
 8.—
 
-10. —
+11.50
 
 12.50
 
