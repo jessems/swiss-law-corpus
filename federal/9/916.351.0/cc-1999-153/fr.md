@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/153"
 title: "Ordonnance du 7 décembre 1998 concernant l'assurance et le contrôle de la qualité dans l'économie laitière (Ordonnance sur la qualité du lait, OQL)"
 short: "OQL"
 lang: "fr"
-version: "2001-04-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/153/20010415/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-153-20010415-fr-pdf-a.pdf"
+version: "2002-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/153/20020601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-153-20020601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,14 +17,17 @@ dans l’économie laitière
 916.351.0
 
 (Ordonnance sur la qualité du lait, OQL)
-du 7 décembre 1998 (Etat le 15 mai 2001)
+du 7 décembre 1998 (Etat le 18 juin 2002)
 
 Le Conseil fédéral suisse,
 vu les art. 10, 11, al. 1 et 2, 44, 168 et 177, de la loi du 29 avril 1998
 sur l’agriculture1,
 arrête:
 
-Chapitre 1: Dispositions générales
+Chapitre 1
+
+Dispositions générales
+
 Art. 1
 
 But
@@ -50,8 +53,12 @@ c.
 
 traiter, transformer, emballer et céder à des revendeurs des produits laitiers.
 
-Chapitre 2: Assurance de la qualité
-Section 1: Généralités
+Chapitre 2
+Section 1
+
+Assurance de la qualité
+Généralités
+
 Art. 3
 
 Exigences générales
@@ -110,7 +117,10 @@ b.
 
 des établissements visés à l’art. 5, al. 1, let. b.
 
-Section 2: Agrément des établissements
+Section 2
+
+Agrément des établissements
+
 Art. 5
 1 Doivent être agréés par l’Office vétérinaire fédéral (office):
 
@@ -129,10 +139,8 @@ de la qualité. Le service d’inspection visé à l’art. 9 effectue le contr�
 l’agrément.
 4 Tout établissement agréé se voit attribuer un numéro d’agrément qui doit figurer
 sur ses produits ou sur une attestation à joindre impérativement au produit.
-5 L’office peut aussi attribuer un numéro d’agrément aux établissements transformant du lait de chèvre ou du lait de brebis ou traitant, transformant et cédant à des
-revendeurs des produits qui en sont tirés, pour autant que les exigences en matière
-d’assurance de la qualité soient remplies et que ces établissements aient l’intention
-d’exporter du lait ou des produits laitiers de ces espèces animales.
+5 L’office peut aussi attribuer un numéro d’agrément aux établissements transformant du lait de bufflonne, du lait de chèvre ou du lait de brebis ou traitant, transformant et cédant à des revendeurs des produits qui en sont tirés, pour autant que les
+exigences en matière d’assurance de la qualité soient remplies et que ces établisse-
 
 2
 
@@ -140,7 +148,9 @@ d’exporter du lait ou des produits laitiers de ces espèces animales.
 
 Qualité du lait
 
-Section 3:
+ments aient l’intention d’exporter du lait ou des produits laitiers de ces espèces animales.2
+
+Section 3
 Services d’inspection et de consultation en matière d’économie laitière
 Art. 6
 
@@ -190,7 +200,10 @@ res exerce la surveillance technique des SICL.
 2 Elle peut édicter des directives concernant l’exécution des tâches.
 3 Ses représentants peuvent participer aux séances des commissions de surveillance.
 
-Section 4: Inspection, analyses et consultation
+Section 4
+
+Inspection, analyses et consultation
+
 Art. 9
 
 Inspection
@@ -198,11 +211,10 @@ Inspection
 1 Les services d’inspection des SICL contrôlent si les établissements respectent les
 
 prescriptions relatives à l’assurance de la qualité (art. 6, al. 2, let. a). Ils peuvent
-confier ce contrôle à des experts lorsque des connaissances techniques spéciales sont
-requises.
-2 Ils doivent être accrédités par le Service d’accréditation suisse.
-3 La centrale coordonne le système d’assurance de la qualité assuré par les services
-d’inspection et, en cas de doute, décide lequel d’entre eux est compétent.
+2
+
+Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juin 2002
+(RO 2002 1409).
 
 3
 
@@ -210,14 +222,19 @@ d’inspection et, en cas de doute, décide lequel d’entre eux est compétent.
 
 Agriculture
 
+confier ce contrôle à des experts lorsque des connaissances techniques spéciales sont
+requises.
+2 Ils doivent être accrédités par le Service d’accréditation suisse.
+3 La centrale coordonne le système d’assurance de la qualité assuré par les services
+d’inspection et, en cas de doute, décide lequel d’entre eux est compétent.
 4 Les cantons réglementent la collaboration entre les services d’inspection des SICL
 et les autorités chargées de contrôler les denrées alimentaires ainsi que les autorités
 vétérinaires, notamment l’échange des informations nécessaires aux décisions de
 mesures destinées à préserver l’hygiène des denrées alimentaires.
 5 Les examens vétérinaires s’imposant au titre de l’assurance de la qualité dans les
 exploitations de production laitière sont effectués par le vétérinaire officiel au sens
-de l’art. 302 de l’ordonnance du 27 juin 1995 sur les épizooties2. L’office émet des
-directives techniques à ce sujet.3
+de l’art. 302 de l’ordonnance du 27 juin 1995 sur les épizooties3. L’office émet des
+directives techniques à ce sujet.4
 
 Art. 10
 
@@ -256,25 +273,24 @@ il assure la coordination entre les services d’analyse reconnus et le laborato
 
 3 Il peut édicter des directives pour les services d’analyse reconnus.
 
+3
+4
+
+4
+
+RS 916.401
+Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 28 mars 2001 (RO 2001 1337).
+
+916.351.0
+
+Qualité du lait
+
 Art. 12
 
 Recherche des résidus
 
 L’office effectue des programmes de recherche des résidus dans la mesure où cela
 s’avère nécessaire pour assurer les exportations de lait et de produits laitiers.
-
-2
-3
-
-4
-
-RS 916.401
-Nouvelle teneur selon le ch. 3 de l'annexe à l'O du 28 mars 2001 (RO 2001 1337).
-
-916.351.0
-
-Qualité du lait
-
 Art. 13
 
 Consultation
@@ -286,8 +302,12 @@ lait commercialisé, les transformateurs de lait et les affineurs de fromage. Il
 d’estivage, la consultation et l’inspection peuvent aller de pair.
 3 Les stations de recherches apportent leur soutien technique aux services de consultation.
 
-Chapitre 3: Contrôle de la qualité du lait commercialisé
-Section 1: Généralités
+Chapitre 3
+Section 1
+
+Contrôle de la qualité du lait commercialisé
+Généralités
+
 Art. 14
 
 Principe
@@ -310,7 +330,7 @@ Relation avec d’autres actes législatifs
 
 1 Les analyses du lait et des produits laitiers imposées par l’ordonnance du 1er mars
 
-1995 sur les denrées alimentaires4 ne sont pas touchées par le contrôle de la qualité
+1995 sur les denrées alimentaires5 ne sont pas touchées par le contrôle de la qualité
 prévu par la présente ordonnance.
 2 Sont en outre réservées les dispositions des autorités vétérinaires cantonales.
 
@@ -321,12 +341,8 @@ Responsabilité du contrôle de la qualité
 1 Les SICL sont responsables du contrôle de la qualité. Ils effectuent les contrôles ou
 
 en chargent un autre service.
-2 Les services chargés du contrôle doivent disposer d’un système de gestion de la
 
-qualité coordonné par la Centrale fédérale et être accrédités par le Service d’accréditation suisse.
-3 La centrale exerce la surveillance technique des services d’analyse.
-
-4
+5
 
 RS 817.02
 
@@ -336,7 +352,14 @@ RS 817.02
 
 Agriculture
 
-Section 2: Exigences de base en matière de qualité du lait
+2 Les services chargés du contrôle doivent disposer d’un système de gestion de la
+qualité coordonné par la Centrale fédérale et être accrédités par le Service d’accréditation suisse.
+3 La centrale exerce la surveillance technique des services d’analyse.
+
+Section 2
+
+Exigences de base en matière de qualité du lait
+
 Art. 18
 1 Le lait commercialisé doit, compte tenu de la dispersion des résultats due aux méthodes utilisées, sauf pour le point de congélation, satisfaire aux exigences suivantes:
 Critère
@@ -384,10 +407,18 @@ cryoscopie
 
 ≤ - 0,520 °C
 
+1bis Le Département fédéral de l’économie fixe les exigences auxquelles doivent
+
+satisfaire le lait de bufflonne, le lait de chèvre et le lait de brebis destinés aux
+établissements auxquels un numéro d’agrément a été attribué conformément à
+l’art. 5, al. 5.6
 2 Si des méthodes indirectes sont utilisées pour déterminer le point de congélation, la
 cryoscopie sert de méthode de référence.
 
-Section 3: Echantillonnage
+Section 3
+
+Echantillonnage
+
 Art. 19
 
 Echantillons
@@ -395,6 +426,18 @@ Echantillons
 1 Le SICL fait prélever, pour chaque producteur, un ou deux échantillons de lait
 
 commercialisé par mois et au moins 14 échantillons par année civile. Pour les producteurs ne commercialisant du lait que périodiquement, le nombre d’échantillons à
+
+6
+
+6
+
+Introduit par le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juin 2002
+(RO 2002 1409).
+
+916.351.0
+
+Qualité du lait
+
 prélever diminue en fonction des mois pendant lesquels ils ne commercialisent pas
 de lait.
 2 L’échantillonnage peut être manuel ou automatisé.
@@ -402,14 +445,9 @@ de lait.
 être évalués ou ne peuvent pas l’être avec certitude, on répétera l’échantillonnage
 dans le courant de ce même mois. Les échantillons de substitution peuvent être prélevés au plus tard le troisième jour du mois suivant si ce n’est plus possible avant la
 fin du mois.
-4 Le SICL veille à ce que le prélèvement et le transport des échantillons vers les services d’analyse répondent aux exigences techniques.
+4 Le SICL surveille le prélèvement des échantillons et veille à ce que leur collecte et
 
-6
-
-916.351.0
-
-Qualité du lait
-
+leur transport vers les services d’analyse répondent aux exigences techniques.7
 Art. 20
 
 Experts échantillonneurs
@@ -422,7 +460,10 @@ d’échantillonnage irrégulier.
 2 Le SICL organise l’échantillonnage chez les producteurs qui commercialisent directement leur lait ou leurs produits laitiers.
 3 Les chauffeurs qui effectuent l’échantillonnage automatisé dans les camions de ramassage doivent avoir suivi une formation adéquate (art. 22, let. d).
 
-Section 4: Exécution
+Section 4
+
+Exécution
+
 Art. 21
 
 Notification des résultats
@@ -444,6 +485,9 @@ Instructions de la centrale
 
 La centrale édicte, avec l’accord de l’office, des instructions pour la mise en œuvre
 du contrôle de la qualité, relatives notamment:
+
+7
+
 a.
 
 à l’échantillonnage manuel;
@@ -451,6 +495,15 @@ a.
 b.
 
 à l’échantillonnage automatisé;
+
+Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juin 2002
+(RO 2002 1409).
+
+7
+
+916.351.0
+
+Agriculture
 
 c.
 
@@ -476,19 +529,16 @@ h.
 
 aux suspensions de la livraison du lait et à leur révocation.
 
-7
-
-916.351.0
-
-Agriculture
-
-Section 5:
+Section 5
 Essais pratiques en vue de faire progresser le contrôle de la qualité
 Art. 23
 L’office peut ordonner des essais pratiques permettant de faire progresser le contrôle
 de la qualité. Ces essais sont réalisés sous la direction de la centrale.
 
-Chapitre 4: Financement
+Chapitre 4
+
+Financement
+
 Art. 24
 
 Frais d’inspection
@@ -515,6 +565,13 @@ au moins par les cantons ainsi que par les utilisateurs et les producteurs.
 3 La Confédération finance les essais permettant de faire progresser le contrôle de la
 
 qualité.
+
+8
+
+916.351.0
+
+Qualité du lait
+
 Art. 26
 
 Frais d’analyses et de consultation
@@ -529,17 +586,10 @@ Contributions aux frais de personnel liés à la consultation
 
 dépenses consenties pour le personnel spécialisé minimum – et reconnu comme tel
 par l’office – dont les SICL ont besoin pour assurer la consultation et le perfectionnement (art. 13) dans les domaines de la production du lait destiné à la commercialisation, de la transformation de lait et de l’affinage de fromages.
-2 Les cantons ainsi que les producteurs de lait, les transformateurs de lait et les affineurs de fromage ou leurs organisations financent les dépenses restantes, après dé-
-
-8
-
-916.351.0
-
-Qualité du lait
-
-duction de la contribution fédérale et des recettes provenant des émoluments perçus
+2 Les cantons ainsi que les producteurs de lait, les transformateurs de lait et les affineurs de fromage ou leurs organisations financent les dépenses restantes, après déduction de la contribution fédérale et des recettes provenant des émoluments perçus
 au titre de la consultation. Les cantons prennent à leur charge au moins la moitié de
 ces dépenses.
+
 Art. 28
 
 Fixation des contributions fédérales
@@ -553,13 +603,19 @@ des SICL.
 la qualité ou en suspend le versement si un SICL ne fournit pas dans une mesure
 suffisante les prestations servant de base au calcul de ces contributions.
 
-Chapitre 5: Attestations d’exportation
+Chapitre 5
+
+Attestations d’exportation
+
 Art. 29
 1 Le vétérinaire cantonal délivre les attestations d’exportation en accord avec le service d’inspection compétent, à moins que le pays de destination n’exige une autre
 autorité.
 2 L’exportateur couvre les frais d’attestation.
 
-Chapitre 6: Mesures administratives et voies de droit
+Chapitre 6
+
+Mesures administratives et voies de droit
+
 Art. 30
 
 Mesures administratives
@@ -568,6 +624,13 @@ Mesures administratives
 
 service d’inspection peut ordonner des mesures administratives en application de
 l’art. 169 de la loi du 29 avril 1998 sur l’agriculture.
+
+9
+
+916.351.0
+
+Agriculture
+
 2 Le service d’inspection peut confisquer les appareils, les produits auxiliaires et les
 médicaments qui ne doivent pas être utilisés en vertu de la présente ordonnance ou
 de ses dispositions d’exécution.
@@ -584,12 +647,6 @@ Art. 31
 Suspension de la livraison du lait
 
 1 Le SICL décide la suspension de la livraison du lait:
-
-9
-
-916.351.0
-
-Agriculture
 
 a.
 
@@ -608,9 +665,10 @@ après toute détection de substances inhibitrices.
 2 S’agissant de la charge en germes et du nombre de cellules, si deux échantillons
 
 par mois sont prélevés, c’est le résultat le plus mauvais des deux qui sert de référence pour décider de suspendre la livraison du lait.
-3 Si un producteur cesse temporairement de commercialiser du lait, seuls les mois
-pour lesquels les résultats sont disponibles servent de référence pour décider de suspendre la livraison du lait. A cet égard, les résultats ne doivent pas dater de plus
-d’une année. L’appréciation de la qualité repart à zéro en cas de changement d’exploitants.
+3 Si un producteur cesse temporairement de commercialiser du lait ou si le lait
+commercialisé n’a pas été examiné en dépit de sa livraison, seuls les mois pour
+lesquels les résultats sont disponibles servent de référence pour décider de suspendre
+la livraison du lait.8 A cet égard, les résultats ne doivent pas dater de plus d’une année. L’appréciation de la qualité repart à zéro en cas de changement d’exploitants.
 4 Le SICL décide aussi de suspendre la livraison du lait lorsqu’un producteur empêche l’échantillonnage ou l’analyse des échantillons.
 5 La suspension de la livraison du lait est révoquée si le producteur prouve sur la
 base d’une analyse du lait que les exigences de base visées à l’art. 18 sont remplies
@@ -626,7 +684,21 @@ dans les dix jours au service d’inspection compétent.
 2 Un recours peut être adressé dans les 30 jours à l’office contre toute décision sur
 opposition.
 
-Chapitre 7: Dispositions finales
+8
+
+10
+
+Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juin 2002
+(RO 2002 1409).
+
+916.351.0
+
+Qualité du lait
+
+Chapitre 7
+
+Dispositions finales
+
 Art. 33
 
 Exécution
@@ -644,4 +716,10 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er mai 1999.
 
-10
+11
+
+916.351.0
+
+12
+
+Agriculture

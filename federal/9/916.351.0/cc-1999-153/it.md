@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/153"
 title: "Ordinanza del 7 dicembre 1998 concernente l'assicurazione della qualità e il controllo di qualità nell'economia lattiera (Ordinanza sulla qualità del latte, OQL)"
 short: "OQL"
 lang: "it"
-version: "2001-04-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/153/20010415/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-153-20010415-it-pdf-a.pdf"
+version: "2002-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/153/20020601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-153-20020601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza
 concernente l’assicurazione della qualità e il controllo
 di qualità nell’economia lattiera
 (Ordinanza sulla qualità del latte, OQL)
-del 7 dicembre 1998 (Stato 15 maggio 2001)
+del 7 dicembre 1998 (Stato 18 giugno 2002)
 
 Il Consiglio federale svizzero,
 visti gli articoli 10, 11 capoversi 1 e 2, 44, 168 e 177 della legge sull’agricoltura1,
@@ -123,13 +123,18 @@ all’assicurazione della qualità. Il servizio di ispezione di cui all’artico
 l’esame d’ammissione.
 4 All’atto dell’ammissione ogni azienda riceve un numero di ammissione che deve
 essere apposto sui prodotti o allegato come certificato.
-5 L’Ufficio federale può assegnare un numero di ammissione anche alle aziende che tra-
+5 L’Ufficio federale può assegnare un numero di ammissione anche alle aziende che
 
-sformano latte di capra o di pecora o che lavorano, trasformano e vendono a rivenditori i
-relativi prodotti, sempre che le esigenze dell’assicurazione della qualità siano adempiute e
-tali aziende abbiano l’intenzione di esportare il latte di detti animali o i relativi prodotti.
+trasformano latte di bufala, di capra o di pecora o che lavorano, trasformano o vendono a rivenditori i relativi prodotti, sempre che le esigenze dell’assicurazione della
+qualità siano adempiute e tali aziende abbiano l’intenzione di esportare il latte di
+detti animali o i relativi prodotti.2
 
 2
+
+2
+
+Nuovo testo giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2002 (RU 2002
+1409).
 
 916.351.0
 
@@ -197,19 +202,19 @@ curazione della qualità da parte delle aziende (ispezione, art. 6 cpv. 2 lett. 
 3 La Centrale coordina il sistema di assicurazione della qualità dei servizi di ispe-
 
 zione e, in caso di dubbio, decide quale servizio di ispezione è competente.
-4 I Cantoni disciplinano la collaborazione tra i servizi di ispezione dei SICL e le
 
-autorità di controllo delle derrate alimentari nonché gli uffici di veterinaria, in parti3
+3
 
 916.351.0
 
 Agricoltura
 
-colare la reciproca informazione in caso vengano decisi provvedimenti d’igiene
+4 I Cantoni disciplinano la collaborazione tra i servizi di ispezione dei SICL e le
+autorità di controllo delle derrate alimentari nonché gli uffici di veterinaria, in particolare la reciproca informazione in caso vengano decisi provvedimenti d’igiene
 delle derrate alimentari.
 5 Le analisi veterinarie necessarie nell’ambito dell’assicurazione della qualità nelle
 aziende produttrici di latte sono effettuate dai veterinari ufficiali conformemente
-all’articolo 302 dell’ordinanza del 27 giugno 19952 sulle epizoozie. L’Ufficio federale emana le pertinenti prescrizioni tecniche.3
+all’articolo 302 dell’ordinanza del 27 giugno 19953 sulle epizoozie. L’Ufficio federale emana le pertinenti prescrizioni tecniche.4
 
 Art. 10
 
@@ -217,7 +222,8 @@ Analisi
 
 1 I servizi che analizzano il latte commerciale o i latticini dal profilo dell’assicura-
 
-zione della qualità conformemente alla presente ordinanza (art. 6 cpv. 2 lett. d) devono essere riconosciuti dall’Ufficio federale. Il Dipartimento federale dell’economia stabilisce le condizioni per il riconoscimento. Il laboratorio nazionale di riferimento propone il riconoscimento.
+zione della qualità conformemente alla presente ordinanza (art. 6 cpv. 2 lett. d)
+devono essere riconosciuti dall’Ufficio federale. Il Dipartimento federale dell’economia stabilisce le condizioni per il riconoscimento. Il laboratorio nazionale di riferimento propone il riconoscimento.
 2 Le aziende che fanno analizzare il latte commerciale o i latticini dal profilo dell’as-
 
 sicurazione della qualità, annunciano i servizi d’analisi al SICL, all’attenzione dell’Ufficio federale.
@@ -256,8 +262,8 @@ Analisi dei residui
 Se è necessario per assicurare l’esportazione di latte e latticini, l’Ufficio federale
 svolge programmi d’analisi dei residui.
 
-2
 3
+4
 
 4
 
@@ -306,7 +312,7 @@ Rapporto con altri atti normativi
 1 Le disposizioni della presente ordinanza relative al controllo di qualità non si ap-
 
 plicano all’analisi del latte e dei latticini conformemente all’ordinanza del 1° marzo
-19954 sulle derrate alimentari.
+19955 sulle derrate alimentari.
 2 Sono inoltre fatte salve le istruzioni degli uffici cantonali di veterinaria.
 
 Art. 17
@@ -319,7 +325,7 @@ tuarlo direttamente o incaricarne un altro servizio.
 2 I servizi d’analisi devono disporre di un sistema di gestione della qualità coordinato dalla Centrale e essere accreditati dal servizio svizzero di accreditamento.
 3 La Centrale è responsabile della vigilanza tecnica sui servizi d’analisi.
 
-4
+5
 
 RS 817.02
 
@@ -361,14 +367,14 @@ c.
 
 Sostanze inibitrici
 
-test microbiologico di inibizione non accertabile
-
 d.
 
 Punto di congelamento crioscopia
 
+test microbiologico di inibizione non accertabile
 ≤-0,520°C
 
+1bis Il Dipartimento federale dell’economia fissa le esigenze per il latte crudo di bufala, di capra e di pecora di aziende alle quali è stato assegnato un numero di ammissione giusta l’articolo 5 capoverso 5.6
 2 Qualora si utilizzino metodi indiretti per la determinazione del punto di congelamento, metodo di riferimento è la crioscopia.
 
 Sezione 3: Prelievo di campioni
@@ -387,9 +393,23 @@ in funzione del numero dei mesi senza produzione.
 precisione, occorre ripetere il prelievo per il mese in questione. Se non può essere
 effettuato durante il mese in corso, il prelievo può avvenire nei primi tre giorni del
 mese successivo.
-4 Il SICL provvede affinché la raccolta e il trasporto dei prelievi nei servizi d’analisi
+4 Il SICL vigila sul prelievo dei campioni e provvede affinché la raccolta e il tra-
 
-siano eseguiti a regola d’arte.
+sporto dei campioni nei servizi d’analisi siano eseguiti a regola d’arte.7
+
+6
+7
+
+6
+
+Introdotto dal n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2002 (RU 2002 1409).
+Nuovo testo giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2002 (RU 2002
+1409).
+
+916.351.0
+
+Qualità del latte
+
 Art. 20
 
 Incaricati dei prelievi
@@ -398,12 +418,6 @@ Incaricati dei prelievi
 
 prelievo manuale o del prelievo automatico stazionario nonché un supplente (collettore del latte, casaro o altre persone idonee a tal fine) e si occupa della loro formazione. La nomina deve essere confermata dal SICL. Qualora non fosse garantito il
 prelievo regolare di campioni, il SICL può esigere la designazione di nuovi incaricati.
-6
-
-916.351.0
-
-Qualità del latte
-
 2 Nel caso dei produttori che commercializzano direttamente il loro latte o i prodotti
 
 da esso derivati, il prelievo è organizzato dal SICL.
@@ -463,18 +477,18 @@ h.
 
 le sospensioni della fornitura e relativa revoca.
 
+7
+
+916.351.0
+
+Agricoltura
+
 Sezione 5:
 Esperimenti pratici nell’ambito del miglioramento dei controlli
 di qualità
 Art. 23
 L’Ufficio federale può predisporre esperimenti al fine di migliorare i controlli di
 qualità. La Centrale ne assume la direzione.
-
-7
-
-916.351.0
-
-Agricoltura
 
 Capitolo 4: Assunzione dei costi
 Art. 24
@@ -517,10 +531,17 @@ Contributi ai costi del personale di consulenza
 simo dei costi per il fabbisogno minimo dei SICL, riconosciuto dall’Ufficio federale,
 per quanto riguarda il personale specializzato che si occupa di consulenza e perfezionamento professionale (art. 13) nei settori della produzione di latte commerciale,
 della trasformazione del latte e della stagionatura del formaggio.
+
+8
+
+916.351.0
+
+Qualità del latte
+
 2 I costi rimanenti, dedotti il contributo federale e i proventi risultanti da tasse di
+
 consulenza, sono a carico dei Cantoni, come pure dei produttori, delle aziende di
 trasformazione del latte, delle aziende di stagionatura del formaggio o delle loro organizzazioni. I Cantoni assumono almeno la metà di questi costi.
-
 Art. 28
 
 Determinazione dei contributi federali
@@ -529,13 +550,6 @@ Determinazione dei contributi federali
 
 SICL.
 2 Determina i contributi federali per i singoli SICL.
-
-8
-
-916.351.0
-
-Qualità del latte
-
 3 Riduce o sospende i contributi per i costi di ispezione e consulenza nonché per i
 
 costi d’esecuzione del controllo di qualità presso un SICL, se quest’ultimo non fornisce in misura corrispondente le prestazioni che fungono da base per il calcolo dei
@@ -556,7 +570,7 @@ Provvedimenti amministrativi
 
 1 In caso d’infrazione alle prescrizioni della presente ordinanza e alle relative dispo-
 
-sizioni d’esecuzione, il servizio di ispezione può decidere provvedimenti amministrativi conformemente all’articolo 169 della legge sull’agricoltura5.
+sizioni d’esecuzione, il servizio di ispezione può decidere provvedimenti amministrativi conformemente all’articolo 169 della legge sull’agricoltura8.
 2 Il servizio di ispezione può sequestrare apparecchi, materie ausiliarie e medica-
 
 menti il cui uso è vietato dalla presente ordinanza o dalle relative prescrizioni d’esecuzione.
@@ -567,13 +581,21 @@ l’ammissione conformemente all’articolo 5 per un periodo limitato.
 vocare l’autorizzazione.
 5 I costi d’analisi, di controllo e procedurali sono addebitati, interamente o parzialmente, alle aziende responsabili delle irregolarità.
 
+8
+
+RS 910.1
+
+9
+
+916.351.0
+
 Art. 31
+
+Agricoltura
 
 Sospensione della fornitura di latte
 
 1 Il SICL decide la sospensione della fornitura di latte:
-
-5
 
 a.
 
@@ -588,22 +610,15 @@ c.
 
 in caso di qualsiasi accertamento della presenza di sostanze inibitrici.
 
-RS 910.1
-
-9
-
-916.351.0
-
-Agricoltura
-
 2 Qualora siano prelevati due campioni nel corso di un mese, ai fini della decisione
+
 di sospensione della fornitura di latte in funzione dei criteri legati al carico di germi
 e al numero di cellule si considera il risultato peggiore.
-3 Nel caso di produttori che provvisoriamente non commercializzano latte, ai fini
+3 Nel caso di produttori che provvisoriamente non commercializzano latte o nelle cui
 
-della decisione di sospensione della fornitura di latte entrano in linea di conto soltanto i mesi per i quali si dispone di risultati d’analisi. I risultati considerati devono
-datare al massimo di un anno. In caso di cambiamento di gestione, si procede ad una
-nuova valutazione della qualità.
+aziende, nonostante la fornitura, non sono state effettuate analisi del latte commerciale, ai fini della decisione di sospensione della fornitura di latte entrano in linea di
+conto soltanto i mesi per i quali si dispone di risultati d’analisi.9 I risultati considerati devono datare al massimo di un anno. In caso di cambiamento di gestione, si
+procede ad una nuova valutazione della qualità.
 4 La sospensione della fornitura di latte è decisa anche quando un produttore impe-
 
 disce il prelievo di campioni o l’analisi del campione di latte.
@@ -621,6 +636,17 @@ Protezione giuridica
 2 Contro le decisioni su opposizione può essere interposto ricorso entro 30 giorni
 
 all’Ufficio federale.
+
+9
+
+10
+
+Nuovo testo del per. giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2002
+(RU 2002 1409).
+
+916.351.0
+
+Qualità del latte
 
 Capitolo 7: Disposizioni finali
 Art. 33
@@ -640,4 +666,10 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° maggio 1999.
 
-10
+11
+
+916.351.0
+
+12
+
+Agricoltura
