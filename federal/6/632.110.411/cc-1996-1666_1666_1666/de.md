@@ -4,8 +4,8 @@ sr: "632.110.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/1666_1666_1666"
 title: "Verordnung vom 17. Juni 1996 über Zollansätze für Käse im Verkehr mit der Europäischen Gemeinschaft"
 lang: "de"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1666_1666_1666/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1666_1666_1666-20010101-de-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1666_1666_1666/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1666_1666_1666-20020101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ mit der Europäischen Gemeinschaft
 
 632.110.411
 
-vom 17. Juni 1996 (Stand am 7. November 2000)
+vom 17. Juni 1996 (Stand am 28. Dezember 2001)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 4 Absatz 3 des Zolltarifgesetzes1,
@@ -34,8 +34,7 @@ Ursprungsbestimmungen
 1 Die in den Anhängen 1 und 2 aufgeführten Zollansätze sind nur für Waren an-
 
 wendbar, bei deren Einfuhr eine Ausfuhrlizenz AGREX der EG vorgewiesen wird.
-Für Manchego, Roncal und Idiazabal wird der aufgeführte Zollansatz zudem nur
-angewendet, wenn der Käse der Beschreibung im Anhang 3 entspricht.
+Für Manchego, Roncal und Idiazabal wird der aufgeführte Zollansatz zudem nur angewendet, wenn der Käse der Beschreibung im Anhang 3 entspricht.
 2 Mit der Ausfuhrlizenz AGREX ist nachzuweisen, dass alle zur Fabrikation ver-
 
 wendeten Milchprodukte vollständig in der EG erzeugt worden sind, und dass für
@@ -54,7 +53,7 @@ ex 0406.4081 (Roquefort mit Ursprungsnachweis; Anhang 1) tritt rückwirkend auf 
 4 Die Geltungsdauer von Anhang 2 wird für Einfuhren bis zum 31. Dezember 2000
 
 verlängert.4
-5 Die Geltungsdauer von Anhang 2 wird für Einfuhren bis zum 31. Dezember 2001
+5 Die Geltungsdauer von Anhang 2 wird für Einfuhren bis zum 31. Dezember 2002
 
 verlängert.5
 
@@ -69,8 +68,8 @@ Fassung gemäss Ziff. I der V vom 3. Juni 1998 (AS 1998 1534).
 Eingefügt durch Ziff. I der V vom 26. Mai 1999, in Kraft seit 1. Juli 1999
 (AS 1999 1729).
 5
-Eingefügt durch Ziff. I der V vom 18. Okt. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2588).
+Eingefügt durch Ziff. I der V vom 18. Okt. 2000 (AS 2000 2588). Fassung gemäss Ziff. I
+der V vom 7. Nov. 2001, in Kraft seit 1. Jan. 2002 (AS 2001 3341).
 
 1
 
@@ -113,27 +112,17 @@ Käse aller Art, gerieben oder in Pulverform:
 Käse mit Schimmelbildung im Teig:
 – Danablu, Gorgonzola, Roquefort
 – Roquefort mit Ursprungsnachweis
-(anderer
-als
-dem
-Stresa-Abkommen
-entsprechend, Weichkäse)
+(anderer als dem Stresa-Abkommen entsprechend, Weichkäse)
 – Roquefort mit Ursprungsnachweis
-(anderer
-als
-dem
-Stresa-Abkommen
-entsprechend, Halbhartkäse)
+(anderer als dem Stresa-Abkommen entsprechend, Halbhartkäse)
 Caciocavallo, Canestrato (Pecorino Siciliano),
 Aostataler Fontina, Parmigiano Reggiano, Grana
-Padano, Pecorino (Pecorino Romano, Fiore Sardo,
-anderer Pecorino), Provolone (dem Stresa-Abkommen
+Padano, Pecorino (Pecorino Romano, Fiore Sardo, anderer Pecorino), Provolone (dem Stresa-Abkommen
 entsprechend):
 – Halbhartkäse
 – andere
 andere Halbhartkäse
-– Manchego (gemäss Umschreibung im
-Anhang 3)
+– Manchego (gemäss Umschreibung im Anhang 3)
 
 0
 233.20
@@ -185,22 +174,13 @@ Käse mit Schimmelbildung im Teig:
 – Halbhartkäse
 – andere
 andere Halbhartkäse:
-– Idiazabal
-(gemäss
-Umschreibung
-im
-Anhang 3)
+– Idiazabal (gemäss Umschreibung im Anhang 3)
 – Roncal (gemäss Umschreibung im Anhang 3)
 – Provolone (anderer als dem Stresa-Abkommen
 entsprechend)
 andere Hartkäse:
-– Manchego (gemäss Umschreibung im
-Anhang 3)
-– Idiazabal
-(gemäss
-Umschreibung
-im
-Anhang 3)
+– Manchego (gemäss Umschreibung im Anhang 3)
+– Idiazabal (gemäss Umschreibung im Anhang 3)
 – Roncal (gemäss Umschreibung im Anhang 3)
 – Provolone (anderer als dem Stresa-Abkommen
 entsprechend)
@@ -231,15 +211,20 @@ Anhang 3
 Manchego
 
 Bezeichnung:
-Produktionsgebiete:
 
 Manchego
+
+Produktionsgebiete:
+
 Autonome Region Castilla-La Mancha (Provinzen
 Albacete, Ciudad Real, Cuenca und Toledo)
+
 Form, Dimensionen,
-Zylindrische Laibe mit fast ebenen Plattseiten. Höhe: 8–
 Laibgewicht:
+
+Zylindrische Laibe mit fast ebenen Plattseiten. Höhe: 8–
 12 cm. Durchmesser: 18–22 cm. Laibgewicht: 2–3,5 kg.
+
 Allgemeine und beson- Mit harter, blassgelber oder grünlich-schwärzlicher Rinde,
 dere Eigenschaften:
 mit festem und kompaktem, weissem bis elfenbeinfarbengelblichem Teig, der kleine, unregelmässig verteilte Löcher
@@ -249,23 +234,32 @@ oder durch andere erlaubte Labfermente, wobei die Milch
 während 45–60 Minuten auf eine Temperatur von 28–
 32 °C erwärmt wird. Reifezeit mindestens 60 Tage.
 Fettgehalt in der
-mindestens 50 Prozent
 Trockensubstanz:
-Wassergehalt im fett- maximal 65 Prozent
-freien Käse (wff):
+
+mindestens 50 Prozent
+
+Wassergehalt im fettfreien Käse (wff):
+
+maximal 65 Prozent
 
 2
 
 Roncal
 
 Bezeichnung:
+
 Roncal
+
 Produktionsgebiet:
+
 Provinz Navarra
+
 Form, Dimensionen,
-Zylindrische Laibe mit fast ebenen Plattseiten. Höhe: 8–
 Laibgewicht:
+
+Zylindrische Laibe mit fast ebenen Plattseiten. Höhe: 8–
 12 cm. Durchmesser: 18–22 cm. Laibgewicht: 2–3,5 kg.
+
 Allgemeine und beson- Ursprungsgeschützter Käse. Mit harter, blassgelber oder
 dere Eigenschaften:
 grünlich-schwärzlicher Rinde, mit festem und kompaktem,
@@ -275,10 +269,13 @@ Milch von Schafen hergestellt. Gerinnung durch natürliches Lab oder durch ander
 die Milch während 45–60 Minuten auf eine Temperatur
 von 28–32 °C erwärmt wird. Reifezeit mindestens 60 Tage.
 Fettgehalt in der
-mindestens 50 Prozent
 Trockensubstanz:
-Wassergehalt im fett- maximal 65 Prozent
-freien Käse (wff):
+
+mindestens 50 Prozent
+
+Wassergehalt im fettfreien Käse (wff):
+
+maximal 65 Prozent
 
 4
 
@@ -291,16 +288,21 @@ Zollansätze für Käse im Verkehr mit der Europäischen Gemeinschaft
 Idiazabal
 
 Bezeichnung:
-Produktionsgebiete:
 
 Idiazabal
+
+Produktionsgebiete:
+
 Gegend von Urbia, Aralar, Urbasa, Andia und Monte San
 Donato sowie in den Provinzen Guipuzcoa, Navarra und
 Alava
+
 Form, Dimensionen,
-Zylindrische Laibe mit leicht ausgewölbten Seiten. Höhe:
 Laibgewicht:
+
+Zylindrische Laibe mit leicht ausgewölbten Seiten. Höhe:
 8–12 cm. Durchmesser: 16–25 cm. Laibgewicht: 1–3 kg.
+
 Allgemeine und beson- Ursprungsgeschützter Käse. Mit harter, glatter, gelber
 dere Eigenschaften:
 Rinde. Einige Käse werden ca. zehn Tage geräucht, die
@@ -310,10 +312,13 @@ Laxca und Carranzana hergestellt. Gerinnung durch natürliches Lab oder durch an
 die Milch während 8–10 Minuten auf eine Temperatur von
 38 °C erwärmt wird. Reifezeit mindestens 60 Tage.
 Fettgehalt in der
-mindestens 50 Prozent
 Trockensubstanz:
-Wassergehalt im fett- maximal 65 Prozent
-freien Käse (wff):
+
+mindestens 50 Prozent
+
+Wassergehalt im fettfreien Käse (wff):
+
+maximal 65 Prozent
 
 5
 
