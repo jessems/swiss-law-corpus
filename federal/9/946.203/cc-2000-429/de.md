@@ -4,8 +4,8 @@ sr: "946.203"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/429"
 title: "Verordnung vom 2. Oktober 2000 über Massnahmen gegenüber Personen und Organisationen mit Verbindungen zu Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban"
 lang: "de"
-version: "2004-11-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20041115/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20041115-de-pdf-a.pdf"
+version: "2005-03-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20050302/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20050302-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 über Massnahmen gegenüber Personen und
 Organisationen mit Verbindungen zu Usama bin Laden,
 der Gruppierung «Al-Qaïda» oder den Taliban1
-vom 2. Oktober 2000 (Stand am 9. November 2004)
+vom 2. Oktober 2000 (Stand am 8. März 2005)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Bundesgesetzes vom 22. März 20022 über
@@ -30,7 +30,8 @@ einschliesslich Waffen und Munition, Militärfahrzeuge und -ausrüstung, paramil
 2 ...6
 3 Die Gewährung, der Verkauf und die Vermittlung von technischer Beratung, Hilfe
 
-oder Ausbildung im Zusammenhang mit militärischen Tätigkeiten an die in Anhang 2 erwähnten natürlichen und juristischen Personen, Gruppen und Organisationen sind verboten.7
+oder Ausbildung im Zusammenhang mit militärischen Tätigkeiten an die in
+Anhang 2 erwähnten natürlichen und juristischen Personen, Gruppen und Organisationen sind verboten.7
 4 Die Absätze 1 und 3 gelten nur so weit, als nicht das Güterkontrollgesetz vom
 
 13. Dezember 19968 sowie das Kriegsmaterialgesetz vom 13. Dezember 19969 und
@@ -134,10 +135,10 @@ Ein- und Durchreise
 1 Die Einreise in die Schweiz oder die Durchreise durch die Schweiz ist den in
 
 Anhang 2 aufgeführten natürlichen Personen verboten.17
-2 Das Bundesamt für Zuwanderung, Integration und Auswanderung18 kann in Über-
+2 Das Bundesamt für Migration18 kann in Übereinstimmung mit den Beschlüssen
+des Sicherheitsrates der Vereinten Nationen oder zur Wahrung schweizerischer
+Interessen Ausnahmen gewähren.
 
-einstimmung mit den Beschlüssen des Sicherheitsrates der Vereinten Nationen oder
-zur Wahrung schweizerischer Interessen Ausnahmen gewähren.
 Art. 4b19
 
 Vollzug der Sperrung wirtschaftlicher Ressourcen
@@ -180,7 +181,7 @@ Buchstabe b;
 
 Eingefügt durch Ziff. I der V vom 11. April 2001 (AS 2001 1353).
 Fassung gemäss Ziff. I der V vom 1. Mai 2002 (AS 2002 1646).
-Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 4a der Publikationsverordnung vom 15. Juni 1998 (SR 170.512.1) angepasst.
+Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 Eingefügt durch Ziff. I der V vom 18. Mai 2004 (AS 2004 2579).
 Fassung gemäss Ziff. I der V vom 30. Nov. 2001 (AS 2002 155).
 Eingefügt durch Ziff. I der V vom 18. Mai 2004 (AS 2004 2579).
@@ -289,13 +290,13 @@ unabhängig vom entsprechenden politischen oder rechtlichen Status gemacht.
 
 6
 
-Fassung gemäss Ziff. II der V des EVD vom 31. März 2004 (AS 2004 1721). Der
-aktualisierte Anhang 2 wird alle sechs Monate in der AS veröffentlicht (siehe AS 2004
-2761 4095 4551). Der vollständige Text des Anhangs 2 in der letzten aktualisierten Fassung sowie nachfolgende Änderungen sind beim Staatssekretariat für Wirtschaft (seco),
-Ressort Exportkontrollpolitik und Sanktionen, Effingerstrasse 27, 3003 Bern, erhältlich.
-Der Anhang 2 und dessen Änderungen sind auch im Internet über folgende Adresse
-abrufbar: http://www.seco.admin.ch, Zugriff via: Aussenwirtschaft, Sanktionen/
-Embargos, Sanktionsmassnahmen.
+Fassung gemäss Ziff. II der V des EVD vom 31. März 2004 (AS 2004 1721).
+Der aktualisierte Anhang 2 wird alle sechs Monate in der AS veröffentlicht
+(siehe AS 2004 2761 4095 4551, 2005 1191). Der vollständige Text des Anhangs 2 in der
+letzten aktualisierten Fassung sowie nachfolgende Änderungen sind beim Staatssekretariat für Wirtschaft (seco), Ressort Exportkontrollpolitik und Sanktionen, Effingerstrasse 27,
+3003 Bern, erhältlich. Der Anhang 2 und dessen Änderungen sind auch im Internet über
+folgende Adresse abrufbar: http://www.seco.admin.ch, Zugriff via: Aussenwirtschaft,
+Sanktionen/Embargos, Sanktionsmassnahmen.
 
 Massnahmen gegenüber Personen und Organisationen mit Verbindungen zu
 Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban
@@ -421,7 +422,7 @@ Erstfassung
 
 6. Änderung
 
-9. 4.2002
+. 4.2002
 
 7. Änderung
 
@@ -1005,8 +1006,9 @@ a.k.a.: na Nationality: Afghan Passport no.: na National identification no.: na
 Address: na Listed on: 23 Feb. 2001 Other information: na
 95. Name: 1: WALIJAN 2: na 3: na 4: na
 Title: Maulavi Designation: Governor of Jawzjan Province DOB: Approximately
-1968 POB: Quetta, Pakistan Good quality a.k.a.: na Low quality a.k.a.: na Nationality: na Passport no.: na National identification no.: na Address: na Listed
-on: 23 Feb. 2001 Other information: na
+1968 POB: Quetta, Pakistan Good quality a.k.a.: na Low quality a.k.a.: na
+Nationality: na Passport no.: na National identification no.: na Address: na
+Listed on: 23 Feb. 2001 Other information: na
 96. Name: 1: MOHAMMAD HASAN 2: RAHMANI 3: na 4: na
 Title: Mullah Designation: Governor of Kandahar Province DOB: Approximately
 1963 POB: Panjwae district, Kandahar province, Afghanistan Good quality a.k.a.:
@@ -1049,9 +1051,11 @@ Title: Maulavi Designation: Governor of Logar Province DOB: Between 1953 and
 quality a.k.a.: na Nationality: Afghan Passport no.: na National identification
 no.: na Address: na Listed on: 23 Feb. 2001 Other information: na
 103. Name: 1: SHAMSUDIN 2: na 3: na 4: na
-Title: Maulavi Designation: Governor of Wardak (Maidan) Province DOB: Approximately 1968 POB: Keshim district, Badakhshan province, Afghanistan Good
-quality a.k.a.: na Low quality a.k.a.: na Nationality: Afghan Passport no.: na
-National identification no.: na Address: na Listed on: 23 Feb. 2001 Other information: na
+Title: Maulavi Designation: Governor of Wardak (Maidan) Province DOB:
+Approximately 1968 POB: Keshim district, Badakhshan province, Afghanistan
+Good quality a.k.a.: na Low quality a.k.a.: na Nationality: Afghan Passport no.:
+na National identification no.: na Address: na Listed on: 23 Feb. 2001 Other
+information: na
 104. Name: 1: MOHAMMAD RASUL 2: na 3: na 4: na
 Title: Maulavi Designation: Governor of Nimroz Province DOB: Between 1958
 and 1963 POB: Spinboldak district, Kandahar province, Afghanistan Good quality
@@ -1096,7 +1100,8 @@ quality a.k.a.: na Nationality: Afghan Passport no.: na National identification
 no.: na Address: na Listed on: 25 Jan. 2001 Other information: na
 111. Name: 1: SANANI 2: na 3: na 4: na
 Title: Maulavi Designation: Head of Dar-ul-Efta DOB: Approximately 1923 POB:
-Zabul province, Afghanistan Good quality a.k.a.: na Low quality a.k.a.: na Nationality: Afghan Passport no.: na National identification no.: na Address: na
+Zabul province, Afghanistan Good quality a.k.a.: na Low quality a.k.a.: na
+Nationality: Afghan Passport no.: na National identification no.: na Address: na
 Listed on: 23 Feb. 2001 Other information: na
 112. Name: 1: RAFIULLAH 2: MUAZEN 3: na 4: na
 Title: Maulavi Designation: Deputy of High Court DOB: Approximately 1943
@@ -1233,7 +1238,8 @@ Afghan Passport no.: na National identification no.: na Address: na Listed on:
 25 Jan. 2001 Other information: na
 135. Name: 1: AKHTAR 2: MOHAMMAD 3: na 4: na
 Title: Maulavi Designation: Education Attache, Taliban «Consulate General»,
-Peshawar DOB: na POB: na Good quality a.k.a.: na Low quality a.k.a.: na Nationality: Afghan Passport no.: na National identification no.: na Address: na
+Peshawar DOB: na POB: na Good quality a.k.a.: na Low quality a.k.a.: na
+Nationality: Afghan Passport no.: na National identification no.: na Address: na
 Listed on: 25 Jan. 2001 Other information: na
 136. Name: 1: MOHAMMAD 2: SADDIQ 3: na 4: na
 Title 1: Alhaj Title 2: Maulavi Designation: Trade Representative, Taliban «Consulate General», Peshawar DOB: na POB: na Good quality a.k.a.: na Low quality
@@ -1438,11 +1444,13 @@ Rohman f) Alghozi, Fathur Rahman g) Al-Gozhi, Fathur Rohman h) Al-Gozhi,
 Fathur Rahman i) Randy Alih j) Randy Ali k) Alih Randy l) Randy Adam Alih
 m) Sammy Sali Jamil n) Sammy Salih Jamil o) Rony Azad p) Rony Azad Bin Ahad
 q) Rony Azad Bin Ahmad r) Rony Azad Bin Amad s) Edris Anwar Rodin Low
-quality a.k.a.: a) Abu Saad b) Abu Sa’ad c) Freedom Fighter Nationality: Indonesian Passport no.: Philippines GG 672613 National identification no.: na Address: na Listed on: 9 September 2003 Other information: na
+quality a.k.a.: a) Abu Saad b) Abu Sa’ad c) Freedom Fighter Nationality: Indonesian Passport no.: Philippines GG 672613 National identification no.: na
+Address: na Listed on: 9 September 2003 Other information: na
 22. Name: 1: AHMED 2: MOHAMMED 3: HAMED 4: ALI
-Title: na Designation: na DOB: 1965 POB: Egypt Good quality a.k.a.: a) Abdurehman, Ahmed Mohammed b) Ahmed Hamed c) Ali, Ahmed Mohammed d) Ali,
-Hamed e) Hemed, Ahmed f) Shieb, Ahmed Low quality a.k.a.: a) Abu Fatima b)
-Abu Islam c) Abu Khadiijah d) Ahmed The Egyptian e) Ahmed, Ahmed f) AlMasri, Ahmad g) Al-Surir, Abu Islam h) Shuaib Nationality: Egyp Passport no.:
+Title: na Designation: na DOB: 1965 POB: Egypt Good quality a.k.a.: a)
+Abdurehman, Ahmed Mohammed b) Ahmed Hamed c) Ali, Ahmed Mohammed d)
+Ali, Hamed e) Hemed, Ahmed f) Shieb, Ahmed Low quality a.k.a.: a) Abu Fatima
+b) Abu Islam c) Abu Khadiijah d) Ahmed The Egyptian e) Ahmed, Ahmed f) AlMasri, Ahmad g) Al-Surir, Abu Islam h) Shuaib Nationality: Egyp Passport no.:
 na National identification no.: na Address: na Listed on: 17 Oct. 2001 Other
 information: Afghanistan.
 23. Name: 1: EL HEIT 2: ALÌ 3: na 4: na
@@ -1452,13 +1460,15 @@ quality a.k.a.: na Nationality: na Passport no.: na National identification no.:
 Address: a) Via D. Fringuello, 20 – Rome, Italy b) Milan (Domicile) Listed on:
 17 March 2004 Other information: na
 24. Name: 1: JIM’ALE 2: AHMED 3: NUR 4: ALI
-Title: na Designation: na DOB: na POB: na Good quality a.k.a.: a) Jimale, Ahmed Ali b) Jim’ale, Ahmad Nur Ali c) Jumale, Ahmed Nur d) Jumali, Ahmed Ali
+Title: na Designation: na DOB: na POB: na Good quality a.k.a.: a) Jimale,
+Ahmed Ali b) Jim’ale, Ahmad Nur Ali c) Jumale, Ahmed Nur d) Jumali, Ahmed Ali
 Low quality a.k.a.: na Nationality: na Passport no.: na National identification
 no.: na Address: P.O. Box 3312, Dubai, UAE On the list and other information:
 9 Nov. 2001 Other information: Mogadishu, Somalia.
 25. Name: 1: ABD AL-HADI 2: AL-IRAQI 3: na 4: na
 Title: na Designation: na DOB: na POB: na Good quality a.k.a.: Abdal Al-Hadi
-Al-Iraqi Low quality a.k.a.: Abu Abdallah Nationality: na Passport no. na National identification no. na Address: na Listed on: 6 Oct. 2001 Other information: na
+Al-Iraqi Low quality a.k.a.: Abu Abdallah Nationality: na Passport no. na
+National identification no. na Address: na Listed on: 6 Oct. 2001 Other information: na
 
 32
 
@@ -1488,7 +1498,8 @@ no.: na Address: Whereabouts currently unknown Listed on: 23 Sept. 2003 Other
 information:
 30. Name: 1: IBN AL-SHAYKH 2: AL-LIBI 3: na 4: na
 Title: na Designation: na DOB: na POB: na Good quality a.k.a.: na Low quality
-a.k.a.: na Nationality: na Passport no.: na National identification no.: na Address: na Listed on: 6 Oct. 2001 Other information: na
+a.k.a.: na Nationality: na Passport no.: na National identification no.: na
+Address: na Listed on: 6 Oct. 2001 Other information: na
 31. Name: 1: YASIN 2: na 3: na 4: AL-QADI
 Title: na Designation: na DOB: na POB: na Good quality a.k.a.: a) Kadi, Shaykh
 Yassin Abdullah b) Kahdi, Yasin Low quality a.k.a.: na Nationality: na Passport
@@ -1524,12 +1535,14 @@ no.: na Address: na Listed on: 25 Jan. 2001 Other information: Brother-in-law
 and close associate of UBL. Said to be head of UBL’s financial organization.
 36. Name: 1: MAHFOUZ 2: OULD 3: AL-WALID 4: na
 Title: na Designation: na DOB: 1 Jan 75 POB: na Good quality a.k.a.: a) Abu
-Hafs the Mauritanian b) Khalid Al-Shanqiti c) Mafouz Walad Al-Walid d) Mahamedou Ouid Slahi Low quality a.k.a.: na Nationality: na Passport no.: na
+Hafs the Mauritanian b) Khalid Al-Shanqiti c) Mafouz Walad Al-Walid d)
+Mahamedou Ouid Slahi Low quality a.k.a.: na Nationality: na Passport no.: na
 National identification no.: na Address: na Listed on: 6 Oct. 2001 Other information: na
 37. Name: 1: AIMAN 2: MUHAMMED 3: RABI 4: AL-ZAWAHIRI
 Title: na Designation: na DOB: 19 Jun 1951 POB: Giza, Egypt Good quality
-a.k.a.: a) Ayman Al-Zawahari b) Ahmed Fuad Salim Low quality a.k.a.: na Nationality: Thought to be an Egyption national Passport no.: a) 1084010 (Egypt) b)
-19820215 National identification no.: na Address: na Listed on: 25 Jan. 2001
+a.k.a.: a) Ayman Al-Zawahari b) Ahmed Fuad Salim Low quality a.k.a.: na
+Nationality: Thought to be an Egyption national Passport no.: a) 1084010 (Egypt)
+b) 19820215 National identification no.: na Address: na Listed on: 25 Jan. 2001
 Other information: Operational and Military Leader of Jihad Group. Former leader
 of Egyption Islamic Jihad, now a close associate of UBL.
 38. Name: 1: SHAYKH 2: ’ABD-AL-MAJID 3: AL-ZINDANI 4: na
@@ -1546,7 +1559,8 @@ address in Italy Listed on: 25 June 2003 Other information:
 Title: na Designation: na DOB: 1 January 1968 POB: Kef Rih, Algeria Good
 quality a.k.a.: a) El Para (combat name) b) Abderrezak Le Para c) Abou Haidara
 d) El Ourassi e) Abderrezak Zaimeche f) Abdul Rasak ammane Abu Haidra
-g) Abdalarak Low quality a.k.a.: na Nationality: Algerian Passport no.: na National identification no.: na Address: na Listed on: 4 Dec. 2003 Other information: na
+g) Abdalarak Low quality a.k.a.: na Nationality: Algerian Passport no.: na
+National identification no.: na Address: na Listed on: 4 Dec. 2003 Other information: na
 
 34
 
@@ -1559,7 +1573,8 @@ Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban
 Title: na Designation: na DOB: a) 1956 b) 1951 c) 1944 POB: Alexandria, Egypt
 Good quality a.k.a.: a) Subhi Abu Sitta b) Sheik Taysir Abdullah c) Mohamed Atef
 Low quality a.k.a.: a) Abu Hafs Al Masri b) Abu Hafs Al Masri El Khabir
-c) Taysir Nationality: Though to be an Egyptian national Passport no.: na National identification no.: na Address: na Listed on: 25 Jan. 2001 Other information: Senior lieutenant to UBL.
+c) Taysir Nationality: Though to be an Egyptian national Passport no.: na
+National identification no.: na Address: na Listed on: 25 Jan. 2001 Other information: Senior lieutenant to UBL.
 42. Name: 1: MUHSIN 2: MUSA 3: MATWALLI 4: ATWAH
 Title: na Designation: na DOB: 19 Jun 1964 POB: Egypt Good quality a.k.a.:
 a) Al-Muhajir, Abdul Rahman b) Al-Namer, Mohammed K.A. Low quality a.k.a.:
@@ -1602,11 +1617,13 @@ Aussenhandel
 48. Name: 1: MOKHTAR 2: BELMOKHTAR 3: na 4: na
 Title: na Designation: na DOB: 1 June 1972 POB: Ghardaia Good quality a.k.a.:
 na Low quality a.k.a.: na Nationality: na Passport no.: na National identification
-no.: na Address: na Listed on: 11 Nov. 2003 Other information: Son of Mohamed and Zohra Chemkha.
+no.: na Address: na Listed on: 11 Nov. 2003 Other information: Son of
+Mohamed and Zohra Chemkha.
 49. Name: 1: CHERIF 2: SAID 3: BEN ABDELHAKIM 4: na
 Title: na Designation: na DOB: 25.01.1970 POB: Menzel Temine, Tunisia Good
-quality a.k.a.: na Low quality a.k.a.: a) Djallal b) Youcef c) Abou Salman Nationality: na Passport no.: na National identification no.: na Address: Corso Lodi
-59, Milan, Italy Listed on: 12 Nov. 2003 Other information: na
+quality a.k.a.: na Low quality a.k.a.: a) Djallal b) Youcef c) Abou Salman
+Nationality: na Passport no.: na National identification no.: na Address: Corso
+Lodi 59, Milan, Italy Listed on: 12 Nov. 2003 Other information: na
 50. Name: 1: AOUADI 2: MOHAMED 3: BEN BELGACEM 4: BEN
 ABDALLAH
 Title: na Designation: na DOB: 12/11/1974 POB: Tunis, Tunisia Good quality
@@ -1648,7 +1665,9 @@ Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban
 55. Name: 1: AYADI 2: SHAFIQ 3: BEN MOHAMED 4: BEN MOHAMED
 Title: na Designation: na DOB: 21 March 1963 POB: Sfax, Tunisia Good quality
 a.k.a.: a) Bin Muhammad, Ayadi Chafiq b) Ayadi Chafik, Ben Muhammad
-c) Aiadi, Ben Muhammad d) Aiady, Ben Muhammad e) Ayadi Shafig Ben Mohamed f) Ben Mohamed, Ayadi Chafig Low quality a.k.a.: Abou El Baraa Nationality: a) Tunisian b) Bosnian Passport no.: E 423362 issued in Islamabad on
+c) Aiadi, Ben Muhammad d) Aiady, Ben Muhammad e) Ayadi Shafig Ben
+Mohamed f) Ben Mohamed, Ayadi Chafig Low quality a.k.a.: Abou El Baraa
+Nationality: a) Tunisian b) Bosnian Passport no.: E 423362 issued in Islamabad on
 05/15/1988 National identification no.: 1292931 Address: a) Helene Meyer Ring
 10-1415-80809, Munich, Germany b) 129 Park Road, NW8, London, England
 c) 28 Chausse Di Lille, Moscron, Belgium Listed on: 17 Oct. 2001 Other information: Tunisia. He is in Ireland. His mother’s name is Medina Abid.
@@ -1686,8 +1705,11 @@ Aussenhandel
 
 61. Name: 1: USAMA 2: MUHAMMED 3: AWAD 4: BIN LADEN
 Title: no Designation: no DOB: a) 30 Jul 57 b) 28 Jul 57 POB: a) Jeddah, Saudi
-Arabia b) Yemen Good quality a.k.a.: a) Usama Bin Laden b) Usama Bin Muhammed Bin Awad, Osama Bin Laden Low quality a.k.a.: Abu Abdallah Abd AlHakim Nationality: Saudi citizenship withdrawn, now officially and Afghan national Passport no.: na National identification no.: na Address: na Listed on: 25
-Jan. 2001 Other information: na
+Arabia b) Yemen Good quality a.k.a.: a) Usama Bin Laden b) Usama Bin
+Muhammed Bin Awad, Osama Bin Laden Low quality a.k.a.: Abu Abdallah Abd
+Al-Hakim Nationality: Saudi citizenship withdrawn, now officially and Afghan
+national Passport no.: na National identification no.: na Address: na Listed on:
+25 Jan. 2001 Other information: na
 62. Name: 1: BILAL 2: BIN MARWAN 3: na 4: na
 Title: na Designation: na DOB: 1947 POB: na Good quality a.k.a.: na Low
 quality a.k.a.: na Nationality: na Passport no.: na National identification no.: na
@@ -1706,8 +1728,8 @@ identification no.: na Address: na Listed on: 3 Sept. 2002 Other information: na
 65. Name: 1: MAXAMED 2: CABDULLAAH 3: CIISE 4: na
 Title: na Designation: na DOB: 8.10.1974 POB: Somalia Good quality a.k.a.: na
 Low quality a.k.a.: na Nationality: na Passport no.: na National identification
-no.: na Address: Mosque in Via Quaranta, Milan, Italy (Domicile) Listed on:
-12 Nov 2003 Other information: na
+no.: na Address: Mosque in Via Quaranta, Milan, Italy (Domicile) Listed
+on:12 Nov 2003 Other information: na
 66. Name: 1: AWEYS 2: HASSAN 3: DAHIR 4: na
 Title: na Designation: na DOB: 1935 POB: na Good quality a.k.a.: a) Ali, Sheikh
 Hassan Dahir Aweys b) Awes, Shaykh Hassan Dahir Low quality a.k.a.: Nationality: Somalia Passport no.: na National identification no.: na Address: na Listed
@@ -1746,8 +1768,9 @@ Nov 2003 Other information: na
 72. Name: 1: MOUNIR 2: EL MOTASSADEQ 3: na 4: na
 Title: na Designation: na DOB: April 3, 1974 POB: Marrakesh/Morocco Good
 quality a.k.a.: na Low quality a.k.a.: na Nationality: Morocco Passport no.:
-H 236483 (issued on October 24, 2000 by the Embassy of Morocco in Berlin) National identification no.: na Address: 21073 Hamburg, Göschenstrasse 13 Listed
-on: 30 Sept. 2002 Other information: na
+H 236483 (issued on October 24, 2000 by the Embassy of Morocco in Berlin)
+National identification no.: na Address: 21073 Hamburg, Göschenstrasse 13
+Listed on: 30 Sept. 2002 Other information: na
 73. Name: 1: ABDELKADER 2: MAHMOUD 3: ES SAYED 4: na
 Title: na Designation: na DOB: 12/26/1962 POB: Egypt Good quality a.k.a.:
 Es Sayed, Kader Low quality a.k.a.: na Nationality: na Passport no.: na National
@@ -1850,7 +1873,8 @@ Title: na Designation: na DOB: 16 June 1938 POB: Damascus, Syria Good quality a.
 National identification no.: na Address: via Posero 2, ch-6911 Campione D’Italia,
 Italy Listed on: 9 Nov. 2001 Other information: na
 88. Name: 1: ARMAND 2: ALBERT 3: FRIEDRICH 4: HUBER
-Title: na Designation: na DOB: 1927 POB: na Good quality a.k.a.: Huber, Ahmed Low quality a.k.a.: na Nationality: Switzerland Passport no.: na National
+Title: na Designation: na DOB: 1927 POB: na Good quality a.k.a.: Huber,
+Ahmed Low quality a.k.a.: na Nationality: Switzerland Passport no.: na National
 identification no.: na Address: Rossimattstrasse 33, 3074 Muri b. Bern, Switzerland Listed on: 9 Nov. 2001 Other information: na
 
 41
@@ -1861,7 +1885,8 @@ Aussenhandel
 
 89. Name: 1: ZAYN 2: AL-ABIDIN 3: MUHAMMAD 4: HUSAYN
 Title: na Designation: na DOB: 12 March 71 POB: Riyadh, Saudi Arabia Good
-quality a.k.a.: a) Abu Zubaida b) Abd Al-Hadi Al-Wahab c) Zain Al-Abidin Muhahhad Husain d) Zain Al-Abidin Muhahhad Husain Low quality a.k.a.: a) Abu
+quality a.k.a.: a) Abu Zubaida b) Abd Al-Hadi Al-Wahab c) Zain Al-Abidin
+Muhahhad Husain d) Zain Al-Abidin Muhahhad Husain Low quality a.k.a.: a) Abu
 Zubaydah b) Tariq Nationality: Thought to be a Saudi and Palestinian national
 Passport no.: Bearer of Egyptian passport No. 484824 issued on 18 January 1984 at
 the Egyptian embassy in Riyadh National identification no.: na Address: na
@@ -1933,8 +1958,9 @@ Good quality a.k.a.: a) Kipli Sali b) Julkipli Salim Low quality a.k.a.: na Nati
 9 September 2003 Other information: na
 100. Name: 1: ABDULLAHI 2: HUSSEIN 3: KAHIE 4: na
 Title: na Designation: na DOB: na POB: na Good quality a.k.a.: na Low quality
-a.k.a.: na Nationality: na Passport no.: na National identification no.: na Address: na Listed on: 9 Nov. 2001 Other information: Bakara Market, Dar Salaam
-Buildings, Mogadishu, Somalia
+a.k.a.: na Nationality: na Passport no.: na National identification no.: na
+Address: na Listed on: 9 Nov. 2001 Other information: Bakara Market, Dar
+Salaam Buildings, Mogadishu, Somalia
 101. Name: 1: MEHDI 2: KAMMOUN 3: na 4: na
 Title: na Designation: na DOB: April 3, 1968 POB: Tunis, Tunisia Good quality
 a.k.a.: na Low quality a.k.a.: na Nationality: na Passport no.: na National identification no.: na Address: Via Masina n.7, Milan, Italy Listed on: 3 Sept. 2002
@@ -1979,7 +2005,8 @@ National identification no.: na Address: na On the list and other information: 3
 Sept. 2002 Other information: na
 109. Name: 1: ABDULLKADIR 2: HUSSEIN 3: MAHAMUD 4: na
 Title: na Designation: na DOB: na POB: na Good quality a.k.a.: na Low quality
-a.k.a.: na Nationality: na Passport no.: na National identification no.: na Address: na Listed on: 9 Nov. 2001 Other information: Florence, Italy.
+a.k.a.: na Nationality: na Passport no.: na National identification no.: na
+Address: na Listed on: 9 Nov. 2001 Other information: Florence, Italy.
 110. Name: 1: UTHMAN 2: OMAR 3: MAHMOUD 4: na
 Title: na Designation: na DOB: a) 30 December 1960 b) 13 December 1960 POB:
 na Good quality a.k.a.: a) Uthman, Al-Samman b) Uthman, Umar Low quality
@@ -2059,7 +2086,8 @@ Shepherds Bush, London W12 OLW, UK b) 8 Adie Road, Hammersmith, London
 W6 OPW, UK Listed on: 24 Apr. 2002 Other information: na
 121. Name: 1: ABBES 2: MOUSTAFA 3: na 4: na
 Title: na Designation: na DOB: 5th February 1962 POB: Osniers, Algeria Good
-quality a.k.a.: na Low quality a.k.a.: na Nationality: na Passport no.: na National identification no.: na Address: Via Padova, 82 – Milan, Italy (Domicile)
+quality a.k.a.: na Low quality a.k.a.: na Nationality: na Passport no.: na
+National identification no.: na Address: Via Padova, 82 – Milan, Italy (Domicile)
 Listed on: 17 March 2004 Other information: na
 122. Name: 1: DJAMEL 2: MOUSTFA 3: na 4: na
 Title: na Designation: na DOB: 28 Sept. 1973 POB: Tiaret, Algeria Good quality
@@ -2069,15 +2097,16 @@ Djamel, born 26 Sept. 1973 in Mahdia, Algeria e) Mustafa Djamel, born 31 Dec.
 1979 in Mascara, Algeria f) Balkasam Kalad, born 26 Aug. 1973 in Algiers, Algeria
 g) Bekasam Kalad, born 26 Aug. 1973 in Algiers, Algeria h) Belkasam Kalad, born
 26 Aug. 1973 in Algiers, Algeria i) Damel Mostafa, born 31 Dec. 1979 in Algiers,
-Algeria j) Djamal Mostafa, born 31 Dec. 1979 in Maskara, Algeria k) Djamal Mostafa, born 10 June 1982 l) Djamel Mostafa, born 31 Dec. 1979 in Maskara, Algeria
-m) Djamel Mostafa, born 31 Dec. 1979 in Algiers, Algeria n) Fjamel Moustfa, born
-28 Sept. 1973 in Tiaret, Algeria o) Djamel Mustafa, born 31 Dec. 1979 p) Djamel
-Mustafa, born 31 Dec. 1979 in Mascara, Algeria Low quality a.k.a.: Mustafa Nationality: Algerian Passport no.: a) Counterfeit Danish driving licence no.
-20645897, made out to Ali Barkani, 22 Aug. 1973 in Morocco b) Algerian birth
-certificate, issued for Djamel Mostefa, born on 25 Sept. 1973 in Mehdia, Tiaret
-province, Algeria National identification no.: na Address: Currently in detention
-awaiting trial Listed on: 23 Sept. 2003 Other information: a) Name of father:
-Djelalli Moustfa b) Name of mother: Kadeja Mansore
+Algeria j) Djamal Mostafa, born 31 Dec. 1979 in Maskara, Algeria k) Djamal
+Mostafa, born 10 June 1982 l) Djamel Mostafa, born 31 Dec. 1979 in Maskara,
+Algeria m) Djamel Mostafa, born 31 Dec. 1979 in Algiers, Algeria n) Fjamel
+Moustfa, born 28 Sept. 1973 in Tiaret, Algeria o) Djamel Mustafa, born 31 Dec.
+1979 p) Djamel Mustafa, born 31 Dec. 1979 in Mascara, Algeria Low quality
+a.k.a.: Mustafa Nationality: Algerian Passport no.: a) Counterfeit Danish driving
+licence no. 20645897, made out to Ali Barkani, 22 Aug. 1973 in Morocco b) Algerian birth certificate, issued for Djamel Mostefa, born on 25 Sept. 1973 in Mehdia,
+Tiaret province, Algeria National identification no.: na Address: Currently in
+detention awaiting trial Listed on: 23 Sept. 2003 Other information: a) Name of
+father: Djelalli Moustfa b) Name of mother: Kadeja Mansore
 
 46
 
@@ -2095,7 +2124,8 @@ Kenya Passport no.: na National identification no.: na Address: na Listed on:
 124. Name: 1: ARIS 2: MUNANDAR 3: na 4: na
 Title: na Designation: na DOB: Approximately 34-40 years of age as of December
 2002 POB: Sambi, Boyolali, Java, Indonesia Good quality a.k.a.: na Low quality
-a.k.a.: na Nationality: na Passport no.: na National identification no.: na Address: na Listed on: 9 September 2003 Other information: na
+a.k.a.: na Nationality: na Passport no.: na National identification no.: na
+Address: na Listed on: 9 September 2003 Other information: na
 125. Name: 1: ABDUL HAKIM 2: MURAD 3: na 4: na
 Title: na Designation: na DOB: January 4, 1968 POB: Kuwait Good quality
 a.k.a.: a) Murad, Abdul Hakim Hasim b) Murad, Abdul Hakim Ali Hashim
@@ -2131,7 +2161,8 @@ Aussenhandel
 
 129. Name: 1: SAADI 2: NASSIM 3: na 4: na
 Title: na Designation: na DOB: 30.11.1974 POB: Haidra, Tunisia Good quality
-a.k.a.: na Low quality a.k.a.: Abou Anis Nationality: na Passport no.: na National identification no.: na Address: a) Via Monte Grappa 15, Arluno (Milan),
+a.k.a.: na Low quality a.k.a.: Abou Anis Nationality: na Passport no.: na
+National identification no.: na Address: a) Via Monte Grappa 15, Arluno (Milan),
 Italy b) Via Cefalonia 11, Milan, Italy (Domicile) Listed on: 12 Nov. 2003 Other
 information: na
 130. Name: 1: DRISSI 2: NOUREDDINE 3: na 4: na
@@ -2147,8 +2178,9 @@ Giovanni (MI), Italy b) Piazza Trieste, 11 – Mortara - Italy (Domicile as of O
 DRMTMN54H07Z301T
 132. Name: 1: NAJIB 2: OUAZ 3: na 4: na
 Title: na Designation: na DOB: 12 April 1960 POB: Hekaima (Tunisia) Good
-quality a.k.a.: na Low quality a.k.a.: na Nationality: na Passport no.: na National identification no.: na Address: Vicolo dei Prati n.2/2, Bologna, Italy Listed
-on: 25 June 2003 Other information: na
+quality a.k.a.: na Low quality a.k.a.: na Nationality: na Passport no.: na
+National identification no.: na Address: Vicolo dei Prati n.2/2, Bologna, Italy
+Listed on: 25 June 2003 Other information: na
 133. Name: 1: AHMED 2: HOSNI 3: RARRBO 4: na
 Title: na Designation: na DOB: 12 September 1974 POB: Bologhine (Algeria)
 Good quality a.k.a.: na Low quality a.k.a.: Abdallah o Abdullah Nationality: na
@@ -2166,7 +2198,8 @@ na National identification no.: na Address: Vicolo S. Giovanni, Rimini, Italy
 Title: na Designation: na DOB: 1 March 1970 POB: Taiz (Yemen) Good quality
 a.k.a.: na Low quality a.k.a.: Hitem Nationality: na Passport no.: na National
 identification no.: na Address: a) Via Milano n.105, Casal di Principe (Caserta),
-Italy b) Via di Saliceto n.51/9, Bologna, Italy Listed on: 25 June 2003 Other information: na
+Italy b) Via di Saliceto n.51/9, Bologna, Italy Listed on: 25 June 2003 Other
+information: na
 
 48
 
@@ -2221,7 +2254,8 @@ Aussenhandel
 143. Name: 1: THIRWAT 2: SALAH 3: SHIHATA 4: na
 Title: na Designation: na DOB: 29 Jun 60 POB: Egypt Good quality a.k.a.: a)
 Tarwat Salah Abdallah b) Salah Shihata Thirwat c) Shahata Thirwat Low quality
-a.k.a.: na Nationality: na Passport no.: na National identification no.: na Address: na Listed on: 6 Oct. 2001 Other information: na
+a.k.a.: na Nationality: na Passport no.: na National identification no.: na
+Address: na Listed on: 6 Oct. 2001 Other information: na
 144. Name: 1: YAZLD 2: SUFAAT 3: na 4: na
 Title: na Designation: na DOB: 20 January 1964 POB: Johor, Malaysia Good
 quality a.k.a.: na Low quality a.k.a.: a) Joe b) Abu Zufar Nationality: Malaysian
@@ -2230,7 +2264,10 @@ Taman Bukit Ampang, Selangor, Malaysia Listed on: 9 September 2003 Other
 information: na
 145. Name: 1: YASSIN 2: SYWAL 3: na 4: na
 Title: na Designation: na DOB: Approximately 1972 POB: na Good quality
-a.k.a.: a) Salim Yasin b) Mochtar Yasin Mahmud c) Abdul Hadi Yasin d) Muhamad Mubarok e) Muhammad Syawal Low quality a.k.a.: a) Abu Seta b) Mahmud c) Abu Muamar Nationality: Indonesian Passport no.: na National identification no.: na Address: na Listed on: 9 September 2003 Other information: na
+a.k.a.: a) Salim Yasin b) Mochtar Yasin Mahmud c) Abdul Hadi Yasin d)
+Muhamad Mubarok e) Muhammad Syawal Low quality a.k.a.: a) Abu Seta b)
+Mahmud c) Abu Muamar Nationality: Indonesian Passport no.: na National
+identification no.: na Address: na Listed on: 9 September 2003 Other information: na
 146. Name: 1: MANSOUR 2: THAER 3: na 4: na
 Title: na Designation: na DOB: March 21, 1974 POB: Baghdad, Iraq Good quality
 a.k.a.: na Low quality a.k.a.: na Nationality: na Passport no.: na National identification no.: na Address: na On the list and other information: 3 Sept. 2002
@@ -2261,7 +2298,8 @@ Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban
 
 151. Name: 1: AWEYS 2: DAHIR 3: UBEIDULLAHI 4: na
 Title: na Designation: na DOB: na POB: na Good quality a.k.a.: na Low quality
-a.k.a.: na Nationality: na Passport no.: na National identification no.: na Address: via Cipriano Facchinetti 84, Rome, Italy Listed on: 9 Nov. 2001 Other
+a.k.a.: na Nationality: na Passport no.: na National identification no.: na
+Address: via Cipriano Facchinetti 84, Rome, Italy Listed on: 9 Nov. 2001 Other
 information: na
 152. Name: 1: PATRICIA 2: ROSA 3: VINCK 4: na
 Title: na Designation: na DOB: 4/1/65 POB: Berchem, Antwerp Good quality
@@ -2337,8 +2375,10 @@ A.k.a.: Al Harakat Al Islamiyya F.k.a.: na Address: na Listed on: 6 Oct. 2001
 Other information: na
 2. Name: AFGHAN SUPPORT COMMITTEE (ASC)
 A.k.a.: a) Lajnat ul Masa Eidatul Afghaniab b) Jamiat Ayat-ur-Rhas al Islamiac
-c) Jamiat Ihya ul Turath al Islamia d) Ahya ul Turas F.k.a.: na Address: a) Headquarters – G.T. Road (probably Grand Trunk Road), near Pushtoon Garhi Pabbi,
-Peshawar, Pakistan b) Cheprahar Hadda, Mia Omar Sabaqah School, Jalabad, Afghanistan Listed on: 11 Jan. 2002 Other information: na
+c) Jamiat Ihya ul Turath al Islamia d) Ahya ul Turas F.k.a.: na Address: a)
+Headquarters – G.T. Road (probably Grand Trunk Road), near Pushtoon Garhi
+Pabbi, Peshawar, Pakistan b) Cheprahar Hadda, Mia Omar Sabaqah School, Jalabad,
+Afghanistan Listed on: 11 Jan. 2002 Other information: na
 
 52
 
@@ -2364,7 +2404,9 @@ Nassau, Bahamas c) P.O. Box N-4877, Nassau, Bahamas Listed on: 3 Sept. 2002
 Other information: na
 5. Name: AKIDA INVESTMENT CO. LTD.
 A.k.a.: Akida Investment Company Limited F.k.a.: Akida Bank Private Limited
-Address: a) C/o Arthur D. Hanna & Company b) 10 Deveaux Street, Nassau, Bahamas c) P.O. Box N-4877, Nassau, Bahamas Listed on: 3 Sept. 2002 Other information: na
+Address: a) C/o Arthur D. Hanna & Company b) 10 Deveaux Street, Nassau,
+Bahamas c) P.O. Box N-4877, Nassau, Bahamas Listed on: 3 Sept. 2002 Other
+information: na
 6. Name: AL BARAKA EXCHANGE L.L.C.
 A.k.a.: na F.k.a.: na Address: a) P.O. BOX 3313 Deira Dubai, UAE b) P.O. Box
 20066, Dubai, UAE Listed on: 9 Nov. 2001 Other information: na
@@ -2397,7 +2439,9 @@ A.k.a.: Barakaat Globetelcompany F.k.a.: na Address: a) P.O. Box 3313, Dubai,
 UAE b) Mogadishu, Somalia c) Hargeysa, Somalia Listed on: 9 Nov. 2001 Other
 information: na
 14. Name: A1-BARAKAT GROUP OF COMPANIES SOMALIA LIMITED
-A.k.a.: Al-Barakat Financial Company F.k.a.: na Address: a) P.O. Box 3313, Dubai, UAE b) Mogadishu, Somalia Listed on: 9 Nov. 2001 Other information: na
+A.k.a.: Al-Barakat Financial Company F.k.a.: na Address: a) P.O. Box 3313,
+Dubai, UAE b) Mogadishu, Somalia Listed on: 9 Nov. 2001 Other information:
+na
 15. Name: A1-BARAKAT INTERNATIONAL
 A.k.a.: Baraco Co. F.k.a.: na Address: Box 2923, Dubai, UAE Listed on: 9 Nov.
 2001 Other information: na
@@ -2431,7 +2475,6 @@ A.k.a.: na F.k.a.: na Address: na Listed on: 6 Oct. 2001 Other information: na
 25. Name: AL-JIHAD/ EGYPTIAN ISLAMIC MOVEMENT
 A.k.a.: a) Egyptian Al-Jihad b) Egyptian Islamic Jihad c) Jihad Group d) New Jihad
 F.k.a.: na Address: na Listed on: 6 Oct. 2001 Other information: na
-
 54
 
 Massnahmen gegenüber Personen und Organisationen mit Verbindungen zu
@@ -2446,7 +2489,8 @@ A.k.a.: Al-Nur Honey Center F.k.a.: na Address: Sanaa, Yemen Listed on: 17 Oct.
 A.k.a.: a) «The Base» b) Al Qaeda c) Islamic Salvation Foundation d) The Group
 for the Preservation of the Holy Sites e) The Islamic Army for the Liberation of
 Holy Places f) The World Islamic Front for Jihad Against Jews and Crusaders
-g) Usama Bin Laden Network h) Usama Bin Laden Organization F.k.a.: na Address: na Listed on: 6 Oct. 2001 Other information: na
+g) Usama Bin Laden Network h) Usama Bin Laden Organization F.k.a.: na
+Address: na Listed on: 6 Oct. 2001 Other information: na
 28. Name: AL RASHID TRUST
 A.k.a.: Al-Rasheed Trust F.k.a.: na Address: a) Kitas Ghar, Nazimabad 4, DahgelIftah, Karachi, Pakistan b) Jamia Maajid, Sulalman Park, Melgium Pura, Lahore,
 Pakistan c) Office Dha’rbi-M’unin, Opposite Khyber Bank, Abbottabad Road,
@@ -2506,7 +2550,8 @@ A.k.a.: na F.k.a.: na Address: 1929 South 5th Street, Suite 205, Minneapolis,
 Minnesota Listed on: 9 Nov. 2001 Other information: na
 42. Name: BARAKAAT NORTH AMERICA, INC.
 A.k.a.: na F.k.a.: na Address: a) 925 Washington Street, Dorchester, Massachusetts
-b) 2019 Bank Street, Ottawa, Ontario, Canada Listed on: 9 Nov. 2001 Other information: na
+b) 2019 Bank Street, Ottawa, Ontario, Canada Listed on: 9 Nov. 2001 Other
+information: na
 43. Name: BARAKAAT RED SEA TELECOMMUNICATIONS
 A.k.a.: na F.k.a.: na Address: a) Bossaso, Somalia b) Nakhiil, Somalia c) Huruuse,
 Somalia d) Raxmo, Somalia e) Ticis, Somalia f) Kowthar, Somalia g) Noobir,
@@ -2607,7 +2652,8 @@ Party of Allah F.k.a.: na Address: na Listed on: 11 Sept. 2002 Other information
 na
 61. Name: GLOBAL RELIEF FOUNDATION (GRF)
 A.k.a.: a) Fondation Secours Mondial (FSM) b) Secours mondial de France
-(SEMONDE) c) Fondation Secours Mondial – Belgique a.s.b.l. d) Fondation Secours Mondial vzw e) FSM f) Stichting Wereldhulp – Belgie, v.z.w. g) Fondation
+(SEMONDE) c) Fondation Secours Mondial – Belgique a.s.b.l. d) Fondation
+Secours Mondial vzw e) FSM f) Stichting Wereldhulp – Belgie, v.z.w. g) Fondation
 Secours Mondial – Kosova h) Fondation Secours Mondial “World Relief” F.k.a.: na
 Address: a) 9935 South 76th Avenue, Unit 1, Bridgeview, Illinois 60455, U.S.A.
 b) P.O. Box 1406, Bridgeview, Illinois 60455, U.S.A. c) 49 rue du Lazaret, 67100
@@ -2706,7 +2752,8 @@ A.k.a.: na F.k.a.: na Address: Corso Sempione 69, 20149 Milan, Italy Listed on:
 08557650150
 83. Name: NASCOTEX S.A
 A.k.a.: a) Industrie Generale De Filature Et Tissage b) Industrie Generale De Textile F.k.a.: na Address: a) KM 7 Route de Rabat, BP 285, Tangiers, Morocco
-b) KM 7 Route de Rabat, Tangiers, Morocco Listed on: 3 Sept. 2002 Other information: na
+b) KM 7 Route de Rabat, Tangiers, Morocco Listed on: 3 Sept. 2002 Other
+information: na
 
 60
 
@@ -2819,7 +2866,8 @@ A.k.a.: na F.k.a.: na Address: New Delhi, India
 Gestrichen mit Änderung vom 17. Januar 2002.
 4. Name: ARIANA AFGHAN AIRLINES
 A.k.a.: na F.k.a.: Bakhtar Afghan Airlines Address: a) Afghan Authority Building,
-P.O. Box 76, Ansari Watt, Kabul, Afghanistan b) Any other offices of Ariana Afghan Airlines
+P.O. Box 76, Ansari Watt, Kabul, Afghanistan b) Any other offices of Ariana
+Afghan Airlines
 Gestrichen mit Änderung vom 17. Januar 2002.
 5. Name: AFGHAN EXPORT BANK
 A.k.a.: na F.k.a.: na Address: na
@@ -2835,10 +2883,6 @@ Gestrichen mit Änderung vom 29. Januar 2002.
 8. Name: EXPORT PROMOTION BANK OF AFGHANISTAN
 A.k.a.: na F.k.a.: na Address: na
 Gestrichen mit Änderung vom 29. Januar 2002.
-Al-Qaida individuals
-1. Name 1: LIBAN 2: HUSSEIN 3: na 4: na
-Title: na Designation: na DOB: na POB: na Good quality a.k.a.: na Low quality
-a.k.a.: na Nationality: na Passport no.: na National identification no.: na Address: a) 925 Washington Street, Dorchester, Massachusetts b) 2019 Bank Street,
 
 63
 
@@ -2846,7 +2890,12 @@ a.k.a.: na Nationality: na Passport no.: na National identification no.: na Addr
 
 Aussenhandel
 
-Ontario, Ottawa, Canada
+Al-Qaida individuals
+1. Name 1: LIBAN 2: HUSSEIN 3: na 4: na
+Title: na Designation: na DOB: na POB: na Good quality a.k.a.: na Low quality
+a.k.a.: na Nationality: na Passport no.: na National identification no.: na
+Address: a) 925 Washington Street, Dorchester, Massachusetts b) 2019 Bank
+Street, Ontario, Ottawa, Canada
 Gestrichen mit Änderung vom 12. September 2002.
 2. Name 1: ABDIRISAK 2: ADEN 3: na 4: na
 Title: na Designation: na DOB: 01 June 1968 POB: na Good quality a.k.a.: na
