@@ -4,8 +4,8 @@ sr: "946.203"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/429"
 title: "Verordnung vom 2. Oktober 2000 über Massnahmen gegenüber Personen und Organisationen mit Verbindungen zu Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban"
 lang: "de"
-version: "2004-04-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20040407/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20040407-de-pdf-a.pdf"
+version: "2004-05-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20040520/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20040520-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 über Massnahmen gegenüber Personen und
 Organisationen mit Verbindungen zu Usama bin Laden,
 der Gruppierung «Al-Qaïda» oder den Taliban1
-vom 2. Oktober 2000 (Stand am 6. April 2004)
+vom 2. Oktober 2000 (Stand am 25. Mai 2004)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Bundesgesetzes vom 22. März 20022 über
@@ -66,26 +66,28 @@ Aussenhandel
 Art. 1a10
 Art. 211
 Art. 2a–2b12
-Art. 3
+Art. 313
 
-Sperrung von Geldern und Zahlungsverkehr
+Sperrung von Geldern und wirtschaftlichen Ressourcen
 
-1 Die Gelder, die sich im Besitz oder unter Kontrolle der natürlichen und juristischen
+1 Gelder und wirtschaftliche Ressourcen, die sich im Eigentum oder unter Kontrolle
 
-Personen, Gruppen und Organisationen nach Anhang 2 befinden, sind gesperrt.13
+der natürlichen und juristischen Personen, Gruppen und Organisationen nach
+Anhang 2 befinden, sind gesperrt.
 2 Es ist verboten, den in Anhang 2 erwähnten natürlichen und juristischen Personen,
 
-Gruppen und Organisationen Gelder zu überweisen oder sonstwie direkt oder indirekt zur Verfügung zu stellen.14
+Gruppen und Organisationen Gelder zu überweisen oder Gelder und wirtschaftliche
+Ressourcen sonstwie direkt oder indirekt zur Verfügung zu stellen.
 3 Das
 
 Staatssekretariat für Wirtschaft (seco) kann Zahlungen für Demokratisierungsprojekte oder humanitäre Massnahmen von den Bestimmungen der Absätze 1
 und 2 ausnehmen.
 
-4 Zahlungen aus gesperrten Konten und Übertragungen von gesperrten Vermögens-
+4 Das seco kann nach Rücksprache mit den zuständigen Stellen des Eidgenössischen
 
-werten können zum Schutze schweizerischer Interessen und zur Vermeidung von
-Härtefällen ausnahmsweise bewilligt werden. Das seco entscheidet nach Rücksprache mit der Politischen Direktion des Eidgenössischen Departementes für auswärtige Angelegenheiten und der Eidgenössischen Finanzverwaltung über solche
-Ausnahmen.15
+Departements für auswärtige Angelegenheiten und des Eidgenössischen Finanzdepartements Zahlungen aus gesperrten Konten, Übertragungen gesperrter Vermögenswerte sowie die Freigabe gesperrter wirtschaftlicher Ressourcen zum Schutze
+schweizerischer Interessen oder zur Vermeidung von Härtefällen ausnahmsweise
+bewilligen.
 Art. 4
 
 Meldepflicht
@@ -94,16 +96,13 @@ Meldepflicht
 
 men ist, dass sie unter die Sperre nach Artikel 3 Absatz 1 fallen, müssen diese dem
 seco unverzüglich melden.
-2 Die Meldungen müssen die Namen der Begünstigten sowie Gegenstand und Höhe
+2 Personen und Institutionen, die Kenntnisse über wirtschaftliche Ressourcen haben,
 
-der gesperrten Gelder enthalten.
-Art. 4a16
+von denen anzunehmen ist, dass sie unter die Sperrung nach Artikel 3 Absatz 1
+fallen, müssen diese dem seco unverzüglich melden.14
+3 Die Meldungen müssen die Namen der Begünstigten sowie Gegenstand und Wert
 
-Ein- und Durchreise
-
-1 Die Einreise in die Schweiz oder die Durchreise durch die Schweiz ist den in
-
-Anhang 2 aufgeführten natürlichen Personen verboten.17
+der gesperrten Gelder und wirtschaftlichen Ressourcen enthalten.15
 
 10
 11
@@ -111,8 +110,6 @@ Anhang 2 aufgeführten natürlichen Personen verboten.17
 13
 14
 15
-16
-17
 
 2
 
@@ -121,21 +118,33 @@ Ziff. I der V vom 1. Mai 2002 (AS 2002 1646).
 Aufgehoben durch Ziff. I der V vom 1. Mai 2002 (AS 2002 1646).
 Eingefügt durch Ziff. I der V vom 11. April 2001 (AS 2001 1353). Aufgehoben durch
 Ziff. I der V vom 1. Mai 2002 (AS 2002 1646).
-Fassung gemäss Ziff. I der V vom 1. Mai 2002 (AS 2002 1646).
-Fassung gemäss Ziff. I der V vom 1. Mai 2002 (AS 2002 1646).
-Fassung gemäss Ziff. I der V vom 30. Nov. 2001 (AS 2002 155).
-Eingefügt durch Ziff. I der V vom 11. April 2001 (AS 2001 1353).
-Fassung gemäss Ziff. I der V vom 1. Mai 2002 (AS 2002 1646).
+Fassung gemäss Ziff. I der V vom 18. Mai 2004 (AS 2004 2579).
+Fassung gemäss Ziff. I der V vom 18. Mai 2004 (AS 2004 2579).
+Eingefügt durch Ziff. I der V vom 18. Mai 2004 (AS 2004 2579).
 
 Massnahmen gegenüber Personen und Organisationen mit Verbindungen zu
 Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban
 
+Art. 4a16
+
 946.203
 
+Ein- und Durchreise
+
+1 Die Einreise in die Schweiz oder die Durchreise durch die Schweiz ist den in
+
+Anhang 2 aufgeführten natürlichen Personen verboten.17
 2 Das Bundesamt für Zuwanderung, Integration und Auswanderung18 kann in Über-
 
 einstimmung mit den Beschlüssen des Sicherheitsrates der Vereinten Nationen oder
 zur Wahrung schweizerischer Interessen Ausnahmen gewähren.
+Art. 4b19
+
+Vollzug der Sperrung wirtschaftlicher Ressourcen
+
+Die zuständigen Behörden ergreifen auf Anweisung des seco die für die Sperrung
+wirtschaftlicher Ressourcen notwendigen Massnahmen, z. B. die Anmerkung einer
+Verfügungssperre im Grundbuch oder die Pfändung oder Versiegelung von Luxusgütern.
 Art. 5
 
 Begriffsbestimmungen
@@ -147,7 +156,7 @@ Taliban: die «Taliban», «Taleban» oder «Islamic Movement of Taliban»,
 einschliesslich deren Gesellschaften, Unternehmungen, Einrichtungen, Körperschaften und Untergruppen, die sich im Besitz oder unter der Kontrolle
 der Taliban befinden;
 
-b.19 Gelder: finanzielle Vermögenswerte, einschliesslich Bargeld, Schecks,
+b.20 Gelder: finanzielle Vermögenswerte, einschliesslich Bargeld, Schecks,
 Geldforderungen, Wechsel, Geldanweisungen oder andere Zahlungsmittel,
 Guthaben, Schulden und Schuldenverpflichtungen, Wertpapiere und Schuldtitel, Wertpapierzertifikate, Obligationen, Schuldscheine, Optionsscheine,
 Pfandbriefe, Derivate; Zinserträge, Dividenden oder andere Einkünfte oder
@@ -157,16 +166,42 @@ Akkreditive, Konnossemente, Sicherungsübereignungen, Dokumente zur
 Verbriefung von Anteilen an Fondsvermögen oder anderen Finanzressourcen und jedes andere Finanzierungsinstrument für Exporte;
 c.
 
-Sperrung von Geldern: die Verhinderung jeder Handlung, welche die Verwaltung oder die Nutzung der Gelder ermöglicht; ausgenommen sind normale Verwaltungshandlungen von Finanzinstituten.
+Sperrung von Geldern: die Verhinderung jeder Handlung, welche die Verwaltung oder die Nutzung der Gelder ermöglicht; ausgenommen sind normale Verwaltungshandlungen von Finanzinstituten;
 
-Art. 5a20
+d.21 wirtschaftliche Ressourcen: Vermögenswerte jeder Art, unabhängig davon,
+ob sie materiell oder immateriell, beweglich oder unbeweglich sind, insbesondere Immobilien und Luxusgüter, mit Ausnahme von Geldern nach
+Buchstabe b;
+16
+17
+18
+19
+20
+21
+
+Eingefügt durch Ziff. I der V vom 11. April 2001 (AS 2001 1353).
+Fassung gemäss Ziff. I der V vom 1. Mai 2002 (AS 2002 1646).
+Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 4a der Publikationsverordnung vom 15. Juni 1998 (SR 170.512.1) angepasst.
+Eingefügt durch Ziff. I der V vom 18. Mai 2004 (AS 2004 2579).
+Fassung gemäss Ziff. I der V vom 30. Nov. 2001 (AS 2002 155).
+Eingefügt durch Ziff. I der V vom 18. Mai 2004 (AS 2004 2579).
+
+3
+
+946.203
+
+Aussenhandel
+
+e.22 Sperrung wirtschaftlicher Ressourcen: die Verhinderung ihrer Verwendung
+zum Erwerb von Geldern, Waren oder Dienstleistungen, einschliesslich des
+Verkaufs, des Vermietens oder des Verpfändens solcher Ressourcen.
+Art. 5a23
 
 Kontrolle
 
 1 Das seco führt die Kontrollen durch.
 2 Die Kontrolle an der Grenze obliegt der Eidgenössischen Zollverwaltung.
 
-Art. 621
+Art. 624
 
 Strafbestimmungen
 
@@ -178,31 +213,13 @@ kel 9 des Embargogesetzes bestraft.
 gegen Artikel 4 dieser Verordnung verstösst, wird nach Artikel 10 des
 Embargogesetzes bestraft.
 
-18
-19
-20
-21
-
-Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 4a der Publikationsverordnung vom 15. Juni 1998 (SR 170.512.1) angepasst.
-Fassung gemäss Ziff. I der V vom 30. Nov. 2001 (AS 2002 155).
-Eingefügt durch Ziff. I der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3955).
-Fassung gemäss Ziff. I der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3955).
-
-3
-
-946.203
-
-Aussenhandel
-
 3 Verstösse nach den Artikeln 9 und 10 des Embargogesetzes werden vom seco
 
 verfolgt und beurteilt; dieses kann Beschlagnahmungen oder Einziehungen anordnen.
 4 Vorbehalten bleiben die Artikel 11 und 14 Absatz 2 des Embargogesetzes.
 
-Art. 7–1022
-Art. 1123
+Art. 7–1025
+Art. 1126
 
 Inkrafttreten
 
@@ -210,9 +227,17 @@ Diese Verordnung tritt am 3. Oktober 2000 in Kraft.
 
 22
 23
+24
+25
+26
 
 4
 
+Eingefügt durch Ziff. I der V vom 18. Mai 2004 (AS 2004 2579).
+Eingefügt durch Ziff. I der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3955).
+Fassung gemäss Ziff. I der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3955).
 Aufgehoben durch Ziff. I der V vom 30. Okt. 2002 (AS 2002 3955).
 Fassung gemäss Ziff. I der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 3955).
@@ -222,9 +247,9 @@ Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban
 
 946.203
 
-Anhang 124
+Anhang 127
 
-24
+27
 
 Aufgehoben durch Ziff. III Abs. 1 der V vom 1. Mai 2002 (AS 2002 1646).
 
@@ -234,7 +259,7 @@ Aufgehoben durch Ziff. III Abs. 1 der V vom 1. Mai 2002 (AS 2002 1646).
 
 Aussenhandel
 
-Anhang 225
+Anhang 228
 (Art. 1, 3 Abs. 1 und 2, 4 sowie 4a)
 
 Natürliche und juristische Personen, Gruppen und
@@ -260,7 +285,7 @@ mit den Taliban oder der Gruppierung «Al-Qaïda» in Verbindung gebracht werden
 sind ebenfalls in alphabetischer Reihenfolge aufgeführt. Alle Ortsangaben werden
 unabhängig vom entsprechenden politischen oder rechtlichen Status gemacht.
 
-25
+28
 
 6
 
@@ -319,7 +344,7 @@ Pass No: Passnummer(n).
 National identification no.
 Nationale Identifikationsnummer: Nationale Identifikationsnummer (zum Beispiel
 Nummer für Identitätskarte, Nummer für Sozialversicherungsausweis, usw.)
-Adress
+Address
 Adresse: Bezeichnet den/die permanenten oder vorübergehenden (legalen oder
 illegalen) Wohnort(e) des Betroffenen.
 On the list since
@@ -337,7 +362,7 @@ A.k.a.
 Deckname: Alias (auch bekannt als).
 F.k.a.
 Ehemaliger Name: Ehemals bekannt unter.
-Adress
+Address
 Adresse: Adresse, wo die Organisation ansässig ist oder über Aussenstellen verfügt.
 On the list since
 Eingetragen am: Zeitpunkt, an welchem der Name in die UNO-Liste übernommen
@@ -2439,8 +2464,9 @@ Square, Khur Maksar, Aden, Yemen d) Al-Nasr Street, Doha, Qatar Listed on:
 30. Name: ANSAR AL-ISLAM
 A.k.a.: a) Devotees of Islam b) Jund al-Islam c) Soliders of Islam d) Kurdistan
 Supporters of Islam e) Supporters of Islam in Kurdistan f) Followers of Islam in
-Kurdistan g) Kurdistand Taliban h) Soldiers of God F.k.a: na Adress: na Listed on:
-24 Feb. 2003 Other information: Location: The Kurdish-controlled area of northeastern Iraq.
+Kurdistan g) Kurdistand Taliban h) Soldiers of God F.k.a: na Address: na Listed
+on: 24 Feb. 2003 Other information: Location: The Kurdish-controlled area of
+northeastern Iraq.
 31. Name: ARMED ISLAMIC GROUP
 A.k.a.: a) Al Jamm’ah Al-Islamiah Al- Musallah b) GIA c) Groupement Islamique
 Armé F.k.a.: na Address: na Listed on: 6 Oct. 2001 Other information: na
@@ -2858,9 +2884,9 @@ Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban
 
 946.203
 
-Anhang 326
+Anhang 329
 
-26
+29
 
 Eingefügt durch Ziff. II Abs. 2 der V vom 11. April 2001 (AS 2001 1353). Aufgehoben
 durch Ziff. III Abs. 1 der V vom 1. Mai 2002 (AS 2002 1646).

@@ -4,8 +4,8 @@ sr: "946.203"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/429"
 title: "Ordonnance du 2 octobre 2000 instituant des mesures à l'encontre de personnes et entités liées à Oussama ben Laden, au groupe «Al-Qaïda» ou aux Taliban"
 lang: "fr"
-version: "2004-04-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20040407/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20040407-fr-pdf-a.pdf"
+version: "2004-05-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20040520/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20040520-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ au groupe «Al-Qaïda» ou aux Taliban1
 
 946.203
 
-du 2 octobre 2000 (Etat le 6 avril 2004)
+du 2 octobre 2000 (Etat le 25 mai 2004)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi fédérale du 22 mars 2002 sur l’application de sanctions
@@ -79,25 +79,25 @@ Abrogé par le ch. I de l’O du 1er mai 2002 (RO 2002 1646).
 Commerce extérieur
 
 Art. 2a et 2b12
-Art. 3
+Art. 313
 
-Gel des avoirs et trafic des paiements
+Gel des avoirs et des ressources économiques
 
-1 Les avoirs appartenant aux personnes physiques et morales, aux groupes ou aux
+1 Les avoirs et les ressources économiques appartenant aux personnes physiques et
 
-entités cités à l’annexe 2 ou contrôlés par ces derniers sont gelés.13
-2 Il est interdit de fournir des fonds aux personnes physiques et morales, aux groupes
+morales, aux groupes ou aux entités cités à l’annexe 2 ou contrôlés par ces derniers
+sont gelés.
+2 Il est interdit de fournir des fonds aux personnes physiques et morales aux groupes
 
-ou aux entités cités à l’annexe 2 ou d’en mettre, directement ou indirectement, à leur
-disposition.14
+ou aux entités cités à l’annexe 2 ou de mettre à leur disposition, directement ou indirectement, des fonds ou des ressources économiques.
 3 Le Secrétariat d’Etat à l’économie (seco) peut exempter les paiements liés à des
 
 projets en faveur de la démocratisation ou à des activités humanitaires des interdictions prescrites aux al. 1 et 2.
-4 Des versements prélevés sur des comptes bloqués et des transferts de biens en ca-
+4 Le seco peut, après avoir consulté les offices compétents du Département fédéral
 
-pital gelés peuvent être autorisés à titre exceptionnel s’ils servent à protéger des intérêts suisses ou à prévenir des cas de rigueur. Le seco se prononce sur ces exceptions
-après avoir consulté la Direction politique du Département fédéral des affaires
-étrangères (DFAE) et l’Administration fédérale des finances.15
+des affaires étrangères et du Département fédéral des finances, autoriser des versements prélevés sur des comptes bloqués, des transferts de biens en capital gelés et le
+déblocage de ressources économiques gelées afin de protéger des intérêts suisses ou
+de prévenir des cas de rigueur.
 Art. 4
 
 Déclaration obligatoire
@@ -105,9 +105,12 @@ Déclaration obligatoire
 1 Quiconque détient ou gère des avoirs dont il faut admettre qu’ils tombent sous le
 
 coup du gel des avoirs défini à l’art. 3, al. 1, doit les déclarer sans délai au seco.
-2 Sur la déclaration doivent figurer le nom du bénéficiaire, l’objet et le montant des
+2 Les personnes ou les institutions qui ont connaissance de ressources économiques
 
-avoirs gelés.
+dont il faut admettre qu’elles tombent sous le coup du gel des ressources économiques défini à l’art. 3, al. 1, doivent les déclarer sans délai au seco.14
+3 Sur la déclaration doivent figurer le nom du bénéficiaire, l’objet et la valeur des
+
+avoirs et des ressources économiques gelés.15
 Art. 4a16
 
 Entrée en Suisse et transit
@@ -132,9 +135,9 @@ pour la protection d’intérêts suisses, accorder des dérogations.
 
 Introduits par le ch. I de l’O du 11 avril 2001 (RO 2001 1353). Abrogés par le ch. I de l’O
 du 1er mai 2002 (RO 2002 1646).
-Nouvelle teneur selon le ch. I de l’O du 1er mai 2002 (RO 2002 1646).
-Nouvelle teneur selon le ch. I de l’O du 1er mai 2002 (RO 2002 1646).
-Nouvelle teneur selon le ch. I de l’O du 30 nov. 2001 (RO 2002 155).
+Nouvelle teneur selon le ch. I de l'O du 18 mai 2004 (RO 2004 2579).
+Nouvelle teneur selon le ch. I de l'O du 18 mai 2004 (RO 2004 2579).
+Introduit par le ch. I de l'O du 18 mai 2004 (RO 2004 2579).
 Introduit par le ch. I de l’O du 11 avril 2001 (RO 2001 1353).
 Nouvelle teneur selon le ch. I de l’O du 1er mai 2002 (RO 2002 1646).
 La désignation de l’unité administrative a été adaptée selon l’art. 4a de l’O du
@@ -143,9 +146,16 @@ La désignation de l’unité administrative a été adaptée selon l’art. 4a 
 Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
 au groupe «Al-Qaïda» ou aux Taliban
 
-Art. 5
+Art. 4b19
 
 946.203
+
+Mise en œuvre du gel des ressources économiques
+
+Sur instruction du seco, les autorités compétentes prennent les mesures nécessaires
+pour le gel des ressources économiques, p. ex. la mention d’un blocage du registre
+foncier ou saisie ou la mise sous scellé des biens de luxe.
+Art. 5
 
 Définitions
 
@@ -156,7 +166,7 @@ Taliban: les «Taliban», «Talebans» ou «Mouvement Islamique Taliban», y
 compris les sociétés, entreprises, établissements et corporations qui sont leur
 propriété ou qu’ils contrôlent;
 
-b.19 Avoirs: tous les actifs financiers, y compris le numéraire, les chèques, les
+b.20 Avoirs: tous les actifs financiers, y compris le numéraire, les chèques, les
 créances monétaires, les lettres de change, les mandats ou autres moyens de
 paiement, les dépôts, les créances et reconnaissances de dette, les titres et titres de dette, les certificats de titres, les obligations, les titres de créances, les
 options, les lettres de gage, les dérivés; les recettes d’intérêts, les dividendes
@@ -167,16 +177,37 @@ c.
 
 Gel des avoirs: le fait d’empêcher toute action permettant la gestion ou
 l’utilisation des avoirs, à l’exception des actions administratives normales
-effectuées par des instituts financiers.
+effectuées par des instituts financiers;
 
-Art. 5a20
+d.21 ressources économiques: les valeurs de quelque nature que ce soit, corporelles ou incorporelles, mobilières ou immobilières, en particulier les immeubles et les biens de luxe, à l’exception des avoirs au sens de la let. b;
+e.22 gel des ressources économiques: toute action visant à empêcher leur utilisation afin d’obtenir des avoirs, des biens ou des services de quelque manière
+que ce soit, y compris par leur vente, leur location ou leur hypothèque.
+Art. 5a23
 
 Contrôles
 
 1 Le seco procède aux contrôles.
 2 Le contrôle à la frontière incombe à l’Administration fédérale des douanes.
 
-Art. 621
+19
+20
+21
+22
+23
+
+Introduit par le ch. I de l'O du 18 mai 2004 (RO 2004 2579).
+Nouvelle teneur selon le ch. I de l’O du 30 nov. 2001 (RO 2002 155).
+Introduite par le ch. I de l'O du 18 mai 2004 (RO 2004 2579).
+Introduite par le ch. I de l'O du 18 mai 2004 (RO 2004 2579).
+Introduit par le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 3955).
+
+3
+
+946.203
+Art. 624
+
+Commerce extérieur
 
 Dispositions pénales
 
@@ -193,34 +224,21 @@ et 10 de la loi sur les embargos; il peut ordonner des saisies ou des confiscati
 
 4 Les art. 11 et 14, al. 2, de la loi sur les embargos sont réservés.
 
-19
-20
-21
-
-Nouvelle teneur selon le ch. I de l’O du 30 nov. 2001 (RO 2002 155).
-Introduit par le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er janv. 2003
-(RO 2002 3955).
-Nouvelle teneur selon le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er janv. 2003
-(RO 2002 3955).
-
-3
-
-946.203
-
-Commerce extérieur
-
-Art. 7 à 1022
-Art. 1123
+Art. 7 à 1025
+Art. 1126
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 3 octobre 2000.
 
-22
-23
+24
+25
+26
 
 4
 
+Nouvelle teneur selon le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 3955).
 Abrogés par le ch. I de l’O du 30 oct. 2002 (RO 2002 3955).
 Nouvelle teneur selon le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3955).
@@ -230,9 +248,9 @@ au groupe «Al-Qaïda» ou aux Taliban
 
 946.203
 
-Annexe 124
+Annexe 127
 
-24
+27
 
 Abrogée par le ch. III al. 1 de l’O du 1er mai 2002 (RO 2002 1646).
 
@@ -242,7 +260,7 @@ Abrogée par le ch. III al. 1 de l’O du 1er mai 2002 (RO 2002 1646).
 
 Commerce extérieur
 
-Annexe 225
+Annexe 228
 (art. 1, 3, al. 1 et 2, 4 et 4a)
 
 Personnes physiques et morales, groupes et entités soumis
@@ -262,11 +280,11 @@ lequel ils étaient connus au moment où les Taliban contrôlaient l’Afghanist
 noms des individus appartenant ou associés à l’organisation «Al-Qaïda» sont classés dans l’ordre alphabétique du nom de famille. Les entités appartenant ou associées aux Taliban et à l’organisation Al-Qaïda sont classées dans l’ordre alphabétique. Tous les lieux géographiques figurant dans la liste sont cités indépendamment
 de leur statut politique ou juridique.
 
-25
+28
 
 6
 
-Nouvelle teneur selon le ch. II de l'O du DFE du 31 mars 2004 (RO 2004 1721).
+Nouvelle teneur selon le ch. II de l’O du DFE du 31 mars 2004 (RO 2004 1721).
 Une mise à jour de l’annexe 2 est publiée au Recueil officiel des lois fédérales tous les six
 mois. Le texte complet de l’annexe 2, dans sa dernière version mise à jour, ainsi que ses
 modifications subséquentes peuvent être obtenus auprès du Secrétariat d’Etat à
@@ -324,7 +342,7 @@ No de passeport: Numéro(s) de passeport.
 National identification no.
 No national d’identification: Numéros nationaux d’identification (par exemple:
 numéros de carte d’identité, numéro de sécurité sociale, etc.).
-Adress
+Address
 Adresse: Indique le(s) lieu(x) de résidence permanente ou temporaire (légale ou
 illégale) de l’intéressé
 On the list since
@@ -342,7 +360,7 @@ A.k.a.
 Alias: Alias (également connue sous le(s) nom(s) de).
 F.k.a.
 Ancien nom: Précédemment connue sous le nom de.
-Adress
+Address
 Adresse: Adresse(s) où l’entité est domiciliée ou possède des antennes.
 On the list since
 Inscrite depuis: Date à laquelle le nom a été inscrit sur la liste de l’ONU.
@@ -472,14 +490,12 @@ of Nangahar Province c) Head of Eastern Zone DOB: Between 1958 and 1963
 POB: Zardran tribe, Paktja province, Afghanistan Good quality a.k.a.: A. Kabir
 Low quality a.k.a.: na Nationality: Afghan Passport no.: na National identification no.: na Address: na Listed on: 25 Jan. 2001 Other information: na
 4. Name: 1: MOHAMMED 2: OMAR 3: na 4: na
-Title: Mullah Designation: Leader of the Faithful (’Amir ul-Mumineen’), Afghanistan DOB: Approximately 1966 POB: Uruzgan province, Adehrawood village
-Good quality a.k.a.: na Low quality a.k.a.: na Nationality: Afghan Passport no.:
-na National identification no.: na Address: na Listed on: 31 Jan. 2001 Other
-information: na
+Title: Mullah Designation: Leader of the Faithful (’Amir ul-Mumineen’), Afghanistan DOB: Approximately 1966 POB: Uruzgan province, Adehrawood village Good
+quality a.k.a.: na Low quality a.k.a.: na Nationality: Afghan Passport no.: na
+National identification no.: na Address: na Listed on: 31 Jan. 2001 Other information: na
 5. Name: 1: MOHAMMAD 2: TAHRE 3: ANWARI 4: na
-Title: Mullah Designation: Director of Administrative Affairs DOB: Approximately 1958 POB: Zurmat district, Paktia province, Afghanistan Good quality
-a.k.a.: na Low quality a.k.a.: na Nationality: Afghan Passport no.: na National
-identification no.: na Address: na Listed on: 23 Feb. 2001 Other information: na
+Title: Mullah Designation: Director of Administrative Affairs DOB: Approximately 1958 POB: Zurmat district, Paktia province, Afghanistan Good quality a.k.a.: na
+Low quality a.k.a.: na Nationality: Afghan Passport no.: na National identification no.: na Address: na Listed on: 23 Feb. 2001 Other information: na
 6. Name: 1: SAYYED MOHAMMED 2: HAQQANI 3: na 4: na
 Title: Maulavi Designation: Director of Administrative Affairs DOB: na POB: na
 Good quality a.k.a.: na Low quality a.k.a.: na Nationality: Afghan Passport no.:
@@ -641,9 +657,9 @@ Title: na Designation: Deputy Minister of Foreign Affairs DOB: Between 1963 and
 1968 POB: Logar province, Kharwar district, Afghanistan Good quality a.k.a.: na
 Low quality a.k.a.: na Nationality: Afghan Passport no.: na National identification no.: na Address: na Listed on: 25 Jan. 2001 Other information: na
 34. Name: 1: ABDUL JALIL 2: na 3: na 4: na
-Title: Maulavi Designation: Deputy Minister of Foreign Affairs DOB: Approximately 1963 POB: Shawalikott district, Kandahar province, Afghanistan Good
-quality a.k.a.: na Low quality a.k.a.: na Nationality: Afghan Passport no.: na
-National identification no.: na Address: na Listed on: 25 Jan. 2001 Other information: na
+Title: Maulavi Designation: Deputy Minister of Foreign Affairs DOB: Approximately 1963 POB: Shawalikott district, Kandahar province, Afghanistan Good quality
+a.k.a.: na Low quality a.k.a.: na Nationality: Afghan Passport no.: na National
+identification no.: na Address: na Listed on: 25 Jan. 2001 Other information: na
 35. Name: 1: ABDUL SATAR 2: PAKTIN 3: na 4: na
 Title: Dr. Designation: Protocol Dept., Ministry of Foreign Affairs DOB: na POB:
 Paktia, Afghanistan Good quality a.k.a.: na Low quality a.k.a.: na Nationality:
@@ -795,7 +811,8 @@ no.: na Address: na Listed on: 23 Feb. 2001 Other information: na
 Title: Mullah Designation: a) Deputy Minister of Mines and Industries b) Ambassador Extraordinary and Plenipotentiary, Taliban “Embassy”, Islamabad, Pakistan
 DOB: Approximately 1968 POB: Kandahar, Afghanistan Good quality a.k.a.:
 Abdul Salam Zaeef Low quality a.k.a.: na Nationality: Afghan Passport no.: na
-National identification no.: na Address: na Listed on: 25 Jan. 2001 Other information: na
+National identification no.: na Address: na Listed on: 25 Jan. 2001 Other
+information: na
 63. Name: 1: MOHAMMAD AZAM 2: ELMI 3: na 4: na
 Title: Maulavi Designation: Deputy Minister of Mines and Industries DOB: na
 POB: na Good quality a.k.a.: na Low quality a.k.a.: na Nationality: Afghan
@@ -835,9 +852,9 @@ district, Kandahar province, Afghanistan Good quality a.k.a.: na Low quality
 a.k.a.: na Nationality: Afghan Passport no.: na National identification no.: na
 Address: na Listed on: 25 Jan. 2001 Other information: na
 69. Name: 1: ROSTAM 2: NURISTANI 3: na 4: na
-Title: Maulavi Designation: Deputy Minister of Public Works DOB: Approximately 1963 POB: Nuristan province, Afghanistan Good quality a.k.a.: na Low
-quality a.k.a.: na Nationality: Afghan Passport no.: na National identification
-no.: na Address: na Listed on: 25 Jan. 2001 Other information: na
+Title: Maulavi Designation: Deputy Minister of Public Works DOB: Approximately 1963 POB: Nuristan province, Afghanistan Good quality a.k.a.: na Low quality
+a.k.a.: na Nationality: Afghan Passport no.: na National identification no.: na
+Address: na Listed on: 25 Jan. 2001 Other information: na
 70. Name: 1: ATIQULLAH 2: na 3: na 4: na
 Title 1: Hadji Title 2: Molla Designation: Deputy Minister of Public Works DOB:
 na POB: na Good quality a.k.a.: na Low quality a.k.a.: na Nationality: Afghan
@@ -984,8 +1001,8 @@ a.k.a.: na Nationality: Afghan Passport no.: na National identification no.: na
 Address: na Listed on: 23 Feb. 2001 Other information: na
 95. Name: 1: WALIJAN 2: na 3: na 4: na
 Title: Maulavi Designation: Governor of Jawzjan Province DOB: Approximately
-1968 POB: Quetta, Pakistan Good quality a.k.a.: na Low quality a.k.a.: na Nationality: na Passport no.: na National identification no.: na Address: na Listed
-on: 23 Feb. 2001 Other information: na
+1968 POB: Quetta, Pakistan Good quality a.k.a.: na Low quality a.k.a.: na Nationality: na Passport no.: na National identification no.: na Address: na Listed on:
+23 Feb. 2001 Other information: na
 
 22
 
@@ -1150,9 +1167,9 @@ Title: Malawi Designation: Taliban Chargé d’Affaires in Riyadh DOB: Approxima
 quality a.k.a.: na Nationality: Afghan Passport no.: na National identification
 no.: na Address: na Listed on: 25 Jan. 2001 Other information: na
 124. Name: 1: HABIBULLAH 2: FAIZI 3: na 4: na
-Title: na Designation: First Secretary/Deputy Head of Mission, Taliban «Embassy», Islamabad DOB: na POB: na Good quality a.k.a.: na Low quality a.k.a.:
-na Nationality: Afghan Passport no.: na National identification no.: na Address:
-na Listed on: 25 Jan. 2001 Other information: na
+Title: na Designation: First Secretary/Deputy Head of Mission, Taliban «Embassy», Islamabad DOB: na POB: na Good quality a.k.a.: na Low quality a.k.a.: na
+Nationality: Afghan Passport no.: na National identification no.: na Address: na
+Listed on: 25 Jan. 2001 Other information: na
 125. Name: 1: MOHAMMAD SOHAIL 2: SHAHEEN 3: na 4: na
 Title: na Designation: Second Secretary, Taliban "Embassy", Islamabad DOB: na
 POB: na Good quality a.k.a.: na Low quality a.k.a.: na Nationality: Afghan
@@ -1222,9 +1239,10 @@ Listed on: 25 Jan. 2001 Other information: na
 Commerce extérieur
 
 136. Name: 1: MOHAMMAD 2: SADDIQ 3: na 4: na
-Title 1: Alhaj Title 2: Maulavi Designation: Trade Representative, Taliban «Consulate General», Peshawar DOB: na POB: na Good quality a.k.a.: na Low quality
-a.k.a.: na Nationality: Afghan Passport no.: na National identification no.: na
-Address: na Listed on: 25 Jan. 2001 Other information: na
+Title 1: Alhaj Title 2: Maulavi Designation: Trade Representative, Taliban
+«Consulate General», Peshawar DOB: na POB: na Good quality a.k.a.: na Low
+quality a.k.a.: na Nationality: Afghan Passport no.: na National identification
+no.: na Address: na Listed on: 25 Jan. 2001 Other information: na
 137. Name: 1: RAHAMATULLAH 2: KAKAZADA 3: na 4: na
 Title: Maulavi Designation: Consul General, Taliban «Consulate General», Karachi
 DOB: na POB: na Good quality a.k.a.: na Low quality a.k.a.: na Nationality:
@@ -1242,8 +1260,8 @@ Afghan Passport no.: na National identification no.: na Address: na Listed on:
 25 Jan. 2001 Other information: na
 140. Name: 1: GUL AHMAD 2: HAKIMI 3: na 4: na
 Title: Maulavi Designation: Commercial Attache, Taliban «Consulate General»,
-Karachi DOB: na POB: na Good quality a.k.a.: na Low quality a.k.a.: na Nationality: Afghan Passport no.: na National identification no.: na Address: na Listed
-on: 25 Jan. 2001 Other information: na
+Karachi DOB: na POB: na Good quality a.k.a.: na Low quality a.k.a.: na Nationality: Afghan Passport no.: na National identification no.: na Address: na
+Listed on: 25 Jan. 2001 Other information: na
 141. Name: 1: ABDULLAH 2: MURAD 3: na 4: na
 Title: Maulavi Designation: Consul General, Taliban «Consulate General», Quetta
 DOB: na POB: na Good quality a.k.a.: na Low quality a.k.a.: na Nationality:
@@ -1301,9 +1319,6 @@ quality a.k.a.: a) Ferdjani Mouloud b) Rabah Di Roma Low quality a.k.a.: Mourad
 Nationality: na Passport no.: na National identification no.: na Address: Via
 Lungotevere Dante – Rome, Italy (Domicile) Listed on: 17 March 2004 Other
 information: na
-5. Name: 1: YOUSSEF 2: ABDAOUI 3: na 4: na
-Title: na Designation: na DOB: 4 June 1966 POB: Kairouan (Tunisia) Good
-quality a.k.a.: na Low quality a.k.a.: a) Abu Abdullah b) Abdellah c) Abdullah
 
 29
 
@@ -1311,6 +1326,9 @@ quality a.k.a.: na Low quality a.k.a.: a) Abu Abdullah b) Abdellah c) Abdullah
 
 Commerce extérieur
 
+5. Name: 1: YOUSSEF 2: ABDAOUI 3: na 4: na
+Title: na Designation: na DOB: 4 June 1966 POB: Kairouan (Tunisia) Good
+quality a.k.a.: na Low quality a.k.a.: a) Abu Abdullah b) Abdellah c) Abdullah
 Nationality: na Passport no.: na National identification no.: na Address: Piazza
 Giovane Italia n.2, Varese, Italy Listed on: 25 June 2003 Other information:
 6. Name: 1: KIFANE 2: ABDERRAHMANE 3: na 4: na
@@ -1345,10 +1363,7 @@ identification no.: na Address: na Listed on: 28 Jan. 2003 Other information: na
 Title: na Designation: na DOB: December 14, 1965 POB: Kuwait Good quality
 a.k.a.: na Low quality a.k.a.: Abo Ghaith Nationality: Kuwaiti citizenship withdrawn Passport no.: na National identification no.: na Address: na Listed on: 16
 Jan. 2004 Other information: na
-13. Name: 1: IBRAHIM 2: ALI 3: MUHAMMAD 4: ABU BAKR
-Title: na Designation: na DOB: na POB: na Good quality a.k.a.: Al-Libi, Abd alMuhsin Low quality a.k.a.: na Nationality: na Passport no.: na National identification no.: na Address: na Listed on: 11 Jan. 2002. Other information: Affiliated
-with Afghan Support Committee (ASC) and Revival of Islamic Heritage Society
-(RIHS).
+
 30
 
 Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
@@ -1356,19 +1371,23 @@ au groupe «Al-Qaïda» ou aux Taliban
 
 946.203
 
+13. Name: 1: IBRAHIM 2: ALI 3: MUHAMMAD 4: ABU BAKR
+Title: na Designation: na DOB: na POB: na Good quality a.k.a.: Al-Libi, Abd alMuhsin Low quality a.k.a.: na Nationality: na Passport no.: na National identification no.: na Address: na Listed on: 11 Jan. 2002. Other information: Affiliated
+with Afghan Support Committee (ASC) and Revival of Islamic Heritage Society
+(RIHS).
 14. Name: 1: MOHAMED 2: ABU DHESS 3: na 4:na
 Title: na Designation: na DOB: 22 Feb. 1964 POB: Irbid, Jordan Good quality
 a.k.a.: a) Yaser Hassan, born 1 Feb. 1966 in Hasmija b) Abu Ali Abu Mohamed
 Dhees, born 1 Feb. 1966 in Hasmija c) Mohamed Abu Dhess, born 1 Feb. 1966 in
 Hashmija, Iraq Low quality a.k.a.: na Nationality: Jordanian Passport no.:
 a)German International travel document no.: 0695982, expired b) German International travel document no.: 0785146, valid until 8 April 2004 National identification no.: na Address: Currently in detention awaiting trial Listed on: 23 Sept. 2003
-Other information: a) Name of father: Mouhemad Saleh Hassan b) Name of
-mother: Mariam Hassan, née Chalabia c) Distinguishing features: stiffening/deformation of the left index finger
+Other information: a) Name of father: Mouhemad Saleh Hassan b) Name of mother: Mariam Hassan, née Chalabia c) Distinguishing features: stiffening/deformation of the left index finger
 15. Name: 1: AMIN 2: MUHAMMAD 3: AH HAQ 4: na
 Title: na Designation: na DOB: 1960 POB: Nangahar Province, Afghanistan Good
 quality a.k.a.: a) Al-Haq, Amin b) Amin, Muhammad Low quality a.k.a.: a)
 Dr. Amin b) Ul-Haq, Dr. Amin Nationality: Afghan national Passport no.: na
-National identification no.: na Address: na Listed on: 25 Jan. 2001 Other information: Security coordinator for UBL.
+National identification no.: na Address: na Listed on: 25 Jan. 2001 Other
+information: Security coordinator for UBL.
 16. Name: 1: MUSTAFA 2: MUHAMMAD 3: AHMAD 4: na
 Title: na Designation: na DOB: na POB: Egypt Good quality a.k.a.: Shaykh
 Sai’id Low quality a.k.a.: na Nationality: na Passport no.: na National identification no.: na Address: na Listed on: 6 Oct. 2001 Other information: na
@@ -1387,17 +1406,16 @@ Title: na Designation: na DOB: 28 April 1969 POB: Absan, Gaza Strip, Palestinian
 Kannyouiz, Palestinian Territories b) Aschraf Al Dagma, born 28 April 1969 in the
 Gaza Strip, Palestinian Territories c) Aschraf Al Dagma, born 28 April 1969 in
 Palestinian Territories d) Aschraf Al Dagma, born 28 April 1969 in Abasan, Gaza
-Strip Low quality a.k.a.: na Nationality: Unresolved/Palestinian origin Passport
-no.: Refugee travel document issued by Landratsamt Altenburger Land (Altenburg
-County Administration Office), Germany, dated 30 April 2000 National identification no.: na Address: Currently in detention awaiting trial Listed on: 23 Sept. 2003
-Other information: na
-
 31
 
 946.203
 
 Commerce extérieur
 
+Strip Low quality a.k.a.: na Nationality: Unresolved/Palestinian origin Passport
+no.: Refugee travel document issued by Landratsamt Altenburger Land (Altenburg
+County Administration Office), Germany, dated 30 April 2000 National identification no.: na Address: Currently in detention awaiting trial Listed on: 23 Sept. 2003
+Other information: na
 20. Name: 1: KHALID 2: AL-FAWAZ 3: na 4: na
 Title: na Designation: na DOB: August 25, 1962 POB: na Good quality a.k.a.:
 a) Al-Fauwaz, Khaled b) Al-Fauwaz, Khaled A. c) Al-Fawwaz, Khalid d) Al Fawwaz, Khalik e) Al-Fawwaz, Khaled f) Al Fawwaz, Khaled Low quality a.k.a.: na
@@ -1432,9 +1450,6 @@ no.: na Address: P.O. Box 3312, Dubai, UAE On the list and other information:
 9 Nov. 2001 Other information: Mogadishu, Somalia.
 25. Name: 1: ABD AL-HADI 2: AL-IRAQI 3: na 4: na
 Title: na Designation: na DOB: na POB: na Good quality a.k.a.: Abdal Al-Hadi
-Al-Iraqi Low quality a.k.a.: Abu Abdallah Nationality: na Passport no. na National identification no. na Address: na Listed on: 6 Oct. 2001 Other information: na
-26. Name: 1: SAQAR 2: AL-JADAWI 3: na 4: na
-Title: na Designation: na DOB: 1965 POB: na Good quality a.k.a.: na Low
 32
 
 Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
@@ -1442,6 +1457,10 @@ au groupe «Al-Qaïda» ou aux Taliban
 
 946.203
 
+Al-Iraqi Low quality a.k.a.: Abu Abdallah Nationality: na Passport no. na National identification no. na Address: na Listed on: 6 Oct. 2001 Other information:
+na
+26. Name: 1: SAQAR 2: AL-JADAWI 3: na 4: na
+Title: na Designation: na DOB: 1965 POB: na Good quality a.k.a.: na Low
 quality a.k.a.: na Nationality: Thought to be a Yemeni and Saudi national. Passport no.: na National identification no.: na Address: na Listed on: 25 Jan. 2001
 Other information: Aide to UBL.
 27. Name: 1: ABU BAKR 2: AL-JAZIRI 3: na 4: na
@@ -1471,21 +1490,22 @@ information: Jeddah, Saudi Arabia.
 Title: na Designation: na DOB: a) 30 Mar 1964 b) 14 May 1964 POB: Tripoli,
 Libya Good quality a.k.a.: a) Anas Al-Liby b) Al-Libi, Anas c) Al-Raghie, Nazih
 d) Al-Sabai, Anas Low quality a.k.a.: na Nationality: Libya Passport no.: na
-National identification no.: na Address: na Listed on: 17 Oct. 2001 Other information: Afghanistan.
+National identification no.: na Address: na Listed on: 17 Oct. 2001 Other
+information: Afghanistan.
 33. Name: 1: FARAJ 2: FARJ 3: HASSAN 4: AL SAADI
 Title: na Designation: na DOB: 28.11.1980 POB: Libia Good quality a.k.a.:
 a) Mohamed Abdulla Imad, POB: Gaza, DOB: 28.11.1980 b) Muhamad Abdullah
 Imad, POB: Giordania, DOB: 28.11.1980 c) Imad Mouhamed Abdellah, POB:
-Palestine, DOB: 28.11.1980, Domicile: Viale Bligny 42, Milan, Italy Low quality
-a.k.a.: Hamza “the Libyan” Nationality: na Passport no.: na National identification no.: na Address: na Listed on: 12 Nov. 2003 Other information: na
-34. Name: 1: TARIQ 2: ANWAR 3: AHMAD 4: AL-SAYYID
-Title: na Designation: na DOB: 15 March 63 POB: Alexandria, Egypt Good
 33
 
 946.203
 
 Commerce extérieur
 
+Palestine, DOB: 28.11.1980, Domicile: Viale Bligny 42, Milan, Italy Low quality
+a.k.a.: Hamza “the Libyan” Nationality: na Passport no.: na National identification no.: na Address: na Listed on: 12 Nov. 2003 Other information: na
+34. Name: 1: TARIQ 2: ANWAR 3: AHMAD 4: AL-SAYYID
+Title: na Designation: na DOB: 15 March 63 POB: Alexandria, Egypt Good
 quality a.k.a.: a) Hamdi Ahmad Farag b) Amr Al-Fatih Fathi Low quality a.k.a.:
 na Nationality: na Passport no.: na National identification no.: na Address: na
 Listed on: 6 Oct. 2001 Other information: na
@@ -1496,8 +1516,8 @@ no.: na Address: na Listed on: 25 Jan. 2001 Other information: Brother-in-law
 and close associate of UBL. Said to be head of UBL’s financial organization.
 36. Name: 1: MAHFOUZ 2: OULD 3: AL-WALID 4: na
 Title: na Designation: na DOB: 1 Jan 75 POB: na Good quality a.k.a.: a) Abu
-Hafs the Mauritanian b) Khalid Al-Shanqiti c) Mafouz Walad Al-Walid d) Mahamedou Ouid Slahi Low quality a.k.a.: na Nationality: na Passport no.: na
-National identification no.: na Address: na Listed on: 6 Oct. 2001 Other information: na
+Hafs the Mauritanian b) Khalid Al-Shanqiti c) Mafouz Walad Al-Walid d) Mahamedou Ouid Slahi Low quality a.k.a.: na Nationality: na Passport no.: na National identification no.: na Address: na Listed on: 6 Oct. 2001 Other information:
+na
 37. Name: 1: AIMAN 2: MUHAMMED 3: RABI 4: AL-ZAWAHIRI
 Title: na Designation: na DOB: 19 Jun 1951 POB: Giza, Egypt Good quality
 a.k.a.: a) Ayman Al-Zawahari b) Ahmed Fuad Salim Low quality a.k.a.: na Nationality: Thought to be an Egyption national Passport no.: a) 1084010 (Egypt) b)
@@ -1531,7 +1551,8 @@ au groupe «Al-Qaïda» ou aux Taliban
 Title: na Designation: na DOB: a) 1956 b) 1951 c) 1944 POB: Alexandria, Egypt
 Good quality a.k.a.: a) Subhi Abu Sitta b) Sheik Taysir Abdullah c) Mohamed Atef
 Low quality a.k.a.: a) Abu Hafs Al Masri b) Abu Hafs Al Masri El Khabir
-c) Taysir Nationality: Though to be an Egyptian national Passport no.: na National identification no.: na Address: na Listed on: 25 Jan. 2001 Other information: Senior lieutenant to UBL.
+c) Taysir Nationality: Though to be an Egyptian national Passport no.: na National identification no.: na Address: na Listed on: 25 Jan. 2001 Other information:
+Senior lieutenant to UBL.
 42. Name: 1: MUHSIN 2: MUSA 3: MATWALLI 4: ATWAH
 Title: na Designation: na DOB: 19 Jun 1964 POB: Egypt Good quality a.k.a.:
 a) Al-Muhajir, Abdul Rahman b) Al-Namer, Mohammed K.A. Low quality a.k.a.:
@@ -1549,11 +1570,10 @@ quality a.k.a.: na Low quality a.k.a.: Hamza Nationality: na Passport no.: na
 National identification no.: na Address: Via di Saliceto n.51/9, Bologna, Italy
 Listed on: 25 June 2003 Other information: na
 45. Name: 1: SAID 2: BAHAJI 3: na 4: na
-Title: na Designation: na DOB: July 15, 1975 POB: Haselünne/Lower
-Saxony/Germany Good quality a.k.a.: na Low quality a.k.a.: na Nationality:
-Germany Passport no.: Provisional German Passport No.: 28642163 (issued by the
-city of Hamburg) National identification no.: na Address: Formerly resident at:
-Bunatwiete 23, 21073 Hamburg/Germany Listed on: 30 Sept. 2002 Other information: na
+Title: na Designation: na DOB: July 15, 1975 POB: Haselünne/Lower Saxony/Germany Good quality a.k.a.: na Low quality a.k.a.: na Nationality: Germany
+Passport no.: Provisional German Passport No.: 28642163 (issued by the city of
+Hamburg) National identification no.: na Address: Formerly resident at: Bunatwiete 23, 21073 Hamburg/Germany Listed on: 30 Sept. 2002 Other information:
+na
 46. Name: 1: SHAMIL 2: BASAYEV 3: na 4: na
 Title: na Designation: na DOB: 1/14/1965 POB: Chechen village of DyshniVedeno Good quality a.k.a.: Abdullakh Shamil Abu-Idris Low quality a.k.a.: na
 Nationality: na Passport no.: As of January 2002, Russian passport number was
@@ -1564,7 +1584,6 @@ Title: na Designation: na DOB: a) 1937 b) 1938 c) 1939 d) 1940 e) 1941 f) 1942
 g) 1943 h) 1944 i) 1945 POB: na Good quality a.k.a.: a) Mahmood, Sultan Bashiruddin b) Mehmood, Dr. Bashir Uddin c) Mekmud, Sultan Baishiruddin Low quality a.k.a.: na Nationality: Pakistani Passport no.: na National identification no.:
 na Address: Street 13, Wazir Akbar Khan, Kabul, Afghanistan Listed on: 24 Dec.
 2001 Other information: na
-
 35
 
 946.203
@@ -1586,8 +1605,7 @@ a.k.a.: Aouadi, Mohamed Ben Belkacem Low quality a.k.a.: na Nationality:
 Tunisian Passport no.: L 191609 issued on 02/28/1996 National identification no.:
 04643632 issued on 06/18/1999 Address: a) Via A. Masina n. 7, Milan, Italy b) Via
 Dopini No 3, GALLARATI – ITALY Listed on: 24 Apr. 2002 Other information:
-Codice Fiscale: DAOMMD74T11Z352Z. His mother’s name is Bent Ahmed
-Ourida.
+Codice Fiscale: DAOMMD74T11Z352Z. His mother’s name is Bent Ahmed Ourida.
 51. Name: 1: CHARAABI 2: TAREK 3: BEN BECHIR 4: BEN AMARA
 Title: na Designation: na DOB: 03/31/1970 POB: Tunis, Tunisia Good quality
 a.k.a.: Sharaabi, Tarek Low quality a.k.a.: a) Haroun b) Frank Nationality: Tunisian Passport no.: L 579603 issued in Milan on 19 Nov 1997 National identification no.: 007-99090 Address: Viale Bligny n.42, Milan, Italy Listed on: 24 Apr.
@@ -1745,12 +1763,10 @@ Commerce extérieur
 
 76. Name: 1: MUSTAFA 2: MOHAMED 3: FADHIL 4: na
 Title: na Designation: na DOB: 23 Jun 1976 POB: Cairo, Egypt Good quality
-a.k.a.: a) Al Masri, Abd Al Wakil b) Ali, Hassan c) Anis, Abu; d) Elbishy,
-Moustafa Ali e) Fadil, Mustafa Muhamad f) Fazul, Mustafa g) Mohammed, Mustafa
-Low quality a.k.a.: a) Al-Nubi, Abu b) Hussein c) Jihad, Abu d) Khalid e) Man,
-Nu f) Yussrr, Abu Nationality: a) Egypt b) Kenya Passport no.: na National
-identification no.: Kenyan Id. No. 12773667; Serial No. 201735161 Address: na
-Listed on: 17 Oct. 2001 Other information: na
+a.k.a.: a) Al Masri, Abd Al Wakil b) Ali, Hassan c) Anis, Abu; d) Elbishy, Moustafa Ali e) Fadil, Mustafa Muhamad f) Fazul, Mustafa g) Mohammed, Mustafa Low
+quality a.k.a.: a) Al-Nubi, Abu b) Hussein c) Jihad, Abu d) Khalid e) Man, Nu f)
+Yussrr, Abu Nationality: a) Egypt b) Kenya Passport no.: na National identification no.: Kenyan Id. No. 12773667; Serial No. 201735161 Address: na Listed on:
+17 Oct. 2001 Other information: na
 77. Name: 1: AIDER 2: FARID 3: na 4: na
 Title: na Designation: na DOB: 12th October 1964 POB: Algeri, Algeria Good
 quality a.k.a.: Achour Ali Low quality a.k.a.: na Nationality: na Passport no.: na
@@ -1835,9 +1851,8 @@ Title: na Designation: na DOB: 12 March 71 POB: Riyadh, Saudi Arabia Good
 quality a.k.a.: a) Abu Zubaida b) Abd Al-Hadi Al-Wahab c) Zain Al-Abidin Muhahhad Husain d) Zain Al-Abidin Muhahhad Husain Low quality a.k.a.: a) Abu
 Zubaydah b) Tariq Nationality: Thought to be a Saudi and Palestinian national
 Passport no.: Bearer of Egyptian passport No. 484824 issued on 18 January 1984 at
-the Egyptian embassy in Riyadh National identification no.: na Address: na
-Listed on: 25 Jan. 2001 Other information: Close associate of UBL and facilitator
-of terrorist travel.
+the Egyptian embassy in Riyadh National identification no.: na Address: na Listed on: 25 Jan. 2001 Other information: Close associate of UBL and facilitator of
+terrorist travel.
 90. Name: 1: AZAHARI 2: HUSIN 3: na 4: na
 Title: Dr. Designation: na DOB: 14 September 1957 POB: Negeri Sembilan,
 Malaysia Good quality a.k.a.: na Low quality a.k.a.: na Nationality: Malaysian
@@ -2031,8 +2046,7 @@ Shepherds Bush, London W12 OLW, UK b) 8 Adie Road, Hammersmith, London
 W6 OPW, UK Listed on: 24 Apr. 2002 Other information: na
 121. Name: 1: ABBES 2: MOUSTAFA 3: na 4: na
 Title: na Designation: na DOB: 5th February 1962 POB: Osniers, Algeria Good
-quality a.k.a.: na Low quality a.k.a.: na Nationality: na Passport no.: na National identification no.: na Address: Via Padova, 82 – Milan, Italy (Domicile)
-Listed on: 17 March 2004 Other information: na
+quality a.k.a.: na Low quality a.k.a.: na Nationality: na Passport no.: na National identification no.: na Address: Via Padova, 82 – Milan, Italy (Domicile) Listed on: 17 March 2004 Other information: na
 122. Name: 1: DJAMEL 2: MOUSTFA 3: na 4: na
 Title: na Designation: na DOB: 28 Sept. 1973 POB: Tiaret, Algeria Good quality
 a.k.a: a) Ali Barkani, born 22 Aug. 1973 in Morocco b) Kalad Belkasam, born 31
@@ -2103,9 +2117,8 @@ Commerce extérieur
 
 129. Name: 1: SAADI 2: NASSIM 3: na 4: na
 Title: na Designation: na DOB: 30.11.1974 POB: Haidra, Tunisia Good quality
-a.k.a.: na Low quality a.k.a.: Abou Anis Nationality: na Passport no.: na National identification no.: na Address: a) Via Monte Grappa 15, Arluno (Milan),
-Italy b) Via Cefalonia 11, Milan, Italy (Domicile) Listed on: 12 Nov. 2003 Other
-information: na
+a.k.a.: na Low quality a.k.a.: Abou Anis Nationality: na Passport no.: na National identification no.: na Address: a) Via Monte Grappa 15, Arluno (Milan), Italy
+b) Via Cefalonia 11, Milan, Italy (Domicile) Listed on: 12 Nov. 2003 Other information: na
 130. Name: 1: DRISSI 2: NOUREDDINE 3: na 4: na
 Title: na Designation: na DOB: 30.04.1969 POB: Tunisi, Tunisia Good quality
 a.k.a.: na Low quality a.k.a.: na Nationality: na Passport no.: na National identification no.: na Address: Via Plebiscito 3, Cermona, Italy Listed on: 12 Nov. 2003
@@ -2202,7 +2215,9 @@ Taman Bukit Ampang, Selangor, Malaysia Listed on: 9 September 2003 Other
 information: na
 145. Name: 1: YASSIN 2: SYWAL 3: na 4: na
 Title: na Designation: na DOB: Approximately 1972 POB: na Good quality
-a.k.a.: a) Salim Yasin b) Mochtar Yasin Mahmud c) Abdul Hadi Yasin d) Muhamad Mubarok e) Muhammad Syawal Low quality a.k.a.: a) Abu Seta b) Mahmud c) Abu Muamar Nationality: Indonesian Passport no.: na National identification no.: na Address: na Listed on: 9 September 2003 Other information: na
+a.k.a.: a) Salim Yasin b) Mochtar Yasin Mahmud c) Abdul Hadi Yasin d) Muhamad Mubarok e) Muhammad Syawal Low quality a.k.a.: a) Abu Seta b) Mahmud
+c) Abu Muamar Nationality: Indonesian Passport no.: na National identification
+no.: na Address: na Listed on: 9 September 2003 Other information: na
 146. Name: 1: MANSOUR 2: THAER 3: na 4: na
 Title: na Designation: na DOB: March 21, 1974 POB: Baghdad, Iraq Good quality
 a.k.a.: na Low quality a.k.a.: na Nationality: na Passport no.: na National identification no.: na Address: na On the list and other information: 3 Sept. 2002
@@ -2547,13 +2562,9 @@ l) Ottawa, Canada m) Grozny, Chechnya n) 91 Paihonggou, Lanzhou, Gansu, China
 730000 o) Hrvatov 30, 41000, Zagreb, Croatia p) Makhachkala, Daghestan q) Duisi,
 Georgia r) Tbilisi, Georgia s) Nazran, Ingushetia t) Burgemeester Kessensingel 40,
 Masstricht, Netherlands u) Stichting Benevolence International Nederland (a.k.a.
-Benevolence International Nederland, a.k.a. BIN). Radeborg 14B, 6228 CV
-Maastricht, Netherlands. Chamber of commerce, registration: 14063277 v) House
-111, First Floor, Street 64, F-10/3, Islamabad, Pakistan w) P.O. Box 1055,
-Peshawar, Pakistan x) Azovskaya 6, km. 3, off. 401, Moscow, Russia 113149 y)
-Ulitsa Oktyabr’skaya, dom. 89, Moscow, Russia 127521 z) P.O. Box 1937,
-Khartoum,
-Sudan
+Benevolence International Nederland, a.k.a. BIN). Radeborg 14B, 6228 CV Maastricht, Netherlands. Chamber of commerce, registration: 14063277 v) House 111,
+First Floor, Street 64, F-10/3, Islamabad, Pakistan w) P.O. Box 1055, Peshawar,
+Pakistan x) Azovskaya 6, km. 3, off. 401, Moscow, Russia 113149 y) Ulitsa Oktyabr’skaya, dom. 89, Moscow, Russia 127521 z) P.O. Box 1937, Khartoum, Sudan
 aa) P.O. Box 7600, Jeddah 21472, Saudi Arabia ab) P.O. Box 10845, Riyadh
 11442, Saudi Arabia ac) Dushanbe, Tajikistan ad) United Kingdom ae) Afghanistan
 af) Bangladesh ag) Gaza Strip ah) Bosnia-Herzegovina ai) Yemen Listed on:
@@ -2567,13 +2578,13 @@ c) (Last known address) P.O. Box 40015, 75 King Street South, Waterloo, Ontario,
 N2J 4V1 Canada d) (Last known address) 92 King Street, 201, Waterloo, Ontario,
 N2J 1P5 Canada Listed on: 21 Nov. 2002 Other information: na
 58. Name: BOSANSKA IDEALNA FUTURA
-A.k.a.: a) BIF-Bosnia b) Bosnian Ideal Future F.k.a.: na Address: a) Salke
-Lagumdzije 12, 71000 Sarajevo, Bosnia-Herzegovina b) Hadzije Mazica Put 16F,
+A.k.a.: a) BIF-Bosnia b) Bosnian Ideal Future F.k.a.: na Address: a) Salke Lagumdzije 12, 71000 Sarajevo, Bosnia-Herzegovina b) Hadzije Mazica Put 16F,
 72000 Zenica, Bosnia-Herzegovina c) Sehidska Street, Breza, Bosnia-Herzegovina
 d) Kanal 1, 72000 Zenica, Bosnia-Herzegovina e) Hamze Celenke 35, Ilidza, Sarajevo, Bosnia-Herzegovina Listed on: 21 Nov. 2002 Other information: Doing
 business as BECF Charitable Educational Center, Benevolence Educational Center
 59. Name: DJAMAT HOUMAT DAAWA SALAFIA (DHDS)
 A.k.a.: El-Ahouel F.k.a.: na Address: na Listed on: 11 Nov. 2003 Other information: na
+
 58
 
 Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
@@ -2594,14 +2605,13 @@ b) P.O. Box 1406, Bridgeview, Illinois 60455, U.S.A. c) 49 rue du Lazaret, 67100
 Strasebourg, France d) Vaatjesstraat, 29, 2580 Putte, Belgium e) Rue des Bataves
 69, 1040 Etterbeek, Brussels, Belgium f) P.O. Box 6, 1040 Etterbeek 2, Brussels,
 Belgium g) Mula Mustafe Baseskije Street No. 72, Sarajevo, Bosnia h) Put Mladih
-Muslimana Street 30/A, Sarajevo, Bosnia i) Rr. Skenderbeu 76, Lagjja Sefa,
-Gjakova, Kosovo j) Ylli Morina Road, Djakovica, Kosovo k) Rruga e Kavajes,
-Building No. 3, Apartment No. 61, P.O. Box 2892, Tirana, Albania l) House 267
-Street No. 54, Sector F – 11/4, Islamabad, Pakistan m) Saray Cad. No. 37 B Blok,
-Yesilyurt Apt. 2/4, Sirinevler, Turkey Listed on: 22 Oct. 2002 Other information:
-Other Foreign Locations: Afghanistan, Azerbaijan, Bangladesh, Chechnya (Russia),
-China, Eritrea, Ethiopia, Georgia, India, Ingushetia (Russia), Iraq, Jordan, Kashmir,
-Lebanon, West Bank and Gaza, Sierra Leone, Somalia and Syria. US. Federal Employer Identification: 36-3804626. V.A.T. Number: BE 454,419,759.
+Muslimana Street 30/A, Sarajevo, Bosnia i) Rr. Skenderbeu 76, Lagjja Sefa, Gjakova, Kosovo j) Ylli Morina Road, Djakovica, Kosovo k) Rruga e Kavajes, Building
+No. 3, Apartment No. 61, P.O. Box 2892, Tirana, Albania l) House 267 Street No.
+54, Sector F – 11/4, Islamabad, Pakistan m) Saray Cad. No. 37 B Blok, Yesilyurt
+Apt. 2/4, Sirinevler, Turkey Listed on: 22 Oct. 2002 Other information: Other
+Foreign Locations: Afghanistan, Azerbaijan, Bangladesh, Chechnya (Russia), China,
+Eritrea, Ethiopia, Georgia, India, Ingushetia (Russia), Iraq, Jordan, Kashmir, Lebanon, West Bank and Gaza, Sierra Leone, Somalia and Syria. US. Federal Employer
+Identification: 36-3804626. V.A.T. Number: BE 454,419,759.
 62. Name: GULF CENTER S.R.L.
 A.k.a.: na F.k.a.: na Address: Corso Sempione 69, 20149 Milan, Italy Listed on:
 3 Sept. 2002 Other information: Fiscal Code: 07341170152 V.A.T. Number: IT
@@ -2873,9 +2883,9 @@ Supprimé par modification du 12 septembre 2002.
 
 Commerce extérieur
 
-Annexe 326
+Annexe 329
 
-26
+29
 
 66
 
