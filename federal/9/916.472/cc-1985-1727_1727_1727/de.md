@@ -4,8 +4,8 @@ sr: "916.472"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/1727_1727_1727"
 title: "Verordnung vom 30. Oktober 1985 über die Gebühren des Bundesamtes für Lebensmittelsicherheit und Veterinärwesen (Gebührenverordnung BLV)"
 lang: "de"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1727_1727_1727/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1985-1727_1727_1727-20020101-de-pdf-a.pdf"
+version: "2002-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1727_1727_1727/20020601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1985-1727_1727_1727-20020601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,15 +15,19 @@ für Veterinärwesen
 
 916.472
 
-(GebVET)
-vom 30. Oktober 1985 (Stand am 4. September 2001)
+(BVET-GebV)1
+vom 30. Oktober 1985 (Stand am 18. Juni 2002)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 5 des Tierschutzgesetzes vom 9. März 19781,
-Artikel 45 Absatz 2 des Lebensmittelgesetzes2,3
-Artikel 56 des Tierseuchengesetzes vom 1. Juli 19664
-sowie auf Artikel 4 des Bundesgesetzes vom 4. Oktober 19745
+gestützt auf Artikel 5 des Tierschutzgesetzes vom 9. März 19782,
+Artikel 45 Absatz 2 des Lebensmittelgesetzes3,4
+Artikel 56 des Tierseuchengesetzes vom 1. Juli 19665
+Artikel 4 des Bundesgesetzes vom 4. Oktober 19746
 über Massnahmen zur Verbesserung des Bundeshaushalts,
+Artikel 65 Absatz 1 des Heilmittelgesetzes vom 15. Dezember 20007
+und Anhang 11 des Abkommens vom 21. Juni 19998 zwischen der Europäischen
+Gemeinschaft und der Schweizerischen Eidgenossenschaft über den Handel mit
+landwirtschaftlichen Erzeugnissen,9
 verordnet:
 
 1. Kapitel: Allgemeine Bestimmungen
@@ -36,61 +40,55 @@ Geltungsbereich
 gungen des Bundesamtes für Veterinärwesen (Bundesamt) auf dem Gebiet des:
 a.
 
-Tierschutzgesetzes vom 9. März 19786;
+Tierschutzgesetzes vom 9. März 1978;
 
-b.7
-
-Lebensmittelgesetzes8;
-
+b.10 Lebensmittelgesetzes;
 c.
 
-Tierseuchengesetzes vom 1. Juli 19669;
+Tierseuchengesetzes vom 1. Juli 1966;
 
-d.
-
-Übereinkommens vom 3. März 197310 über den internationalen Handel mit
-gefährdeten Arten freilebender Tiere und Pflanzen (Artenschutz-Übereinkommen) sowie der Artenschutzverordnung vom 19. August 197111.
-
-2 Die Kosten und Entschädigungen im Verwaltungsstrafverfahren richten sich nach
-
-der Verordnung vom 25. November 197412 über Kosten und Entschädigungen im
-Verwaltungsstrafverfahren.
 AS 1985 1727
 1
-SR 455
+Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
+1422).
 2
-SR 817.0
+SR 455
 3
+SR 817.0
+4
 Fassung des zweiten Alinea gemäss Anhang 3 Ziff. 5 der Fleischhygieneverordnung vom
 1. März 1995, in Kraft seit 1. Juli 1995 (SR 817.190).
-4
-SR 916.40
 5
-SR 611.010
+SR 916.40
 6
-SR 455
+SR 611.010
 7
+SR 812.21
+8
+SR 0.916.026.81; BBl 1999 6128
+9
+Fünftes und sechstes Lemma eingefügt durch Ziff. I der V vom 8. März 2002, in Kraft
+seit 1. Juni 2002 (AS 2002 1422).
+10
 Fassung gemäss Anhang 3 Ziff. 5 der Fleischhygieneverordnung vom 1. März 1995,
 in Kraft seit 1. Juli 1995 (SR 817.190).
-8
-SR 817.0
-9
-SR 916.40
-10
-SR 0.453
-11
-SR 453
-12
-SR 313.32
 
 1
 
 916.472
 
+d.
+
 Landwirtschaft
 
+Übereinkommens vom 3. März 197311 über den internationalen Handel mit
+gefährdeten Arten freilebender Tiere und Pflanzen (Artenschutz-Übereinkommen) sowie der Artenschutzverordnung vom 19. August 197112.
+
+2 Die Kosten und Entschädigungen im Verwaltungsstrafverfahren richten sich nach
+der Verordnung vom 25. November 197413 über Kosten und Entschädigungen im
+Verwaltungsstrafverfahren.
 3 Die Kosten und Entschädigungen im erstinstanzlichen Einspracheverfahren und im
-Beschwerdeverfahren richten sich nach der Verordnung vom 10. September 196913
+Beschwerdeverfahren richten sich nach der Verordnung vom 10. September 196914
 über Kosten und Entschädigungen im Verwaltungsverfahren.
 
 Art. 2
@@ -122,13 +120,31 @@ des finanziellen Interesses des Gebührenpflichtigen festgesetzt.
 
 sich die Höhe der Gebühr nach Zeitaufwand; Auslagen werden gesondert in Rechnung gestellt. Zusätzlich kann eine Schreibgebühr von 10 Franken je Seite erhoben
 werden.
-3 Die Gebühr nach Zeitaufwand wird nach dem Stundenansatz von 140 Franken bemessen.14
+3 Die Gebühr nach Zeitaufwand wird nach dem Stundenansatz von 140 Franken bemessen.15
 
 Art. 5
 
 Gebührenzuschlag
 
 1 Das Bundesamt kann einen Zuschlag bis zu 50 Prozent der Gebühr erheben, wenn:
+
+11
+12
+13
+14
+15
+
+2
+
+SR 0.453
+SR 453
+SR 313.32
+SR 172.041.0
+Fassung gemäss Anhang Ziff. 6 der V vom 28. März 2001 (AS 2001 1337).
+
+Gebühren des Bundesamtes für Veterinärwesen
+
+916.472
 
 a.
 
@@ -148,29 +164,13 @@ hat.
 2 Für grenztierärztliche Untersuchungen ausserhalb der Zollstunden für die Abferti-
 
 gung von Handelswaren werden zusätzlich zur Pauschalgebühr nach den Ansätzen
-
-13
-14
-
-2
-
-SR 172.041.0
-Fassung gemäss Anhang Ziff. 6 der V vom 28. März 2001 (AS 2001 1337).
-
-Gebühren des Bundesamtes für Veterinärwesen
-
-916.472
-
 im 2. Kapitel als Zuschlag die Gebühr nach Zeitaufwand und die Reisekosten erhoben.
 Art. 6
 
 Auslagen
 
 Auslagen sind die Kosten, die für die einzelne Dienstleistung zusätzlich anfallen, namentlich:
-a.
-
-Honorare nach der Verordnung vom 1. Oktober 197315 über Entschädigungen für Kommissionsmitglieder, Experten und Beauftragte;
-
+a.16 Honorare nach der Verordnung vom 12. Dezember 199617 über die Taggelder und Vergütungen der Mitglieder ausserparlamentarischer Kommissionen;
 b.
 
 Auslagen, die durch Beweiserhebungen, wissenschaftliche Untersuchungen,
@@ -208,35 +208,32 @@ Dienstleistung ausgeführt wurde.
 
 nach den für den Zoll geltenden Vorschriften fest. Die Artikel 11 und 12 sind nicht
 anwendbar.
-Art. 10
-
-Rechtsmittel
-
-1 Gegen die Gebührenverfügung kann bei der Rekurskommission EVD Beschwerde
-
-erhoben werden.16 Die Bestimmungen der Bundesverwaltungsrechtspflege sind anwendbar.
-2 Wird eine vom Zollamt erhobene Gebühr (Art. 9 Abs. 2) zusammen mit der Zoll-
-
-veranlagung angefochten oder bezieht sich die Beschwerde lediglich auf einen
-15
 
 16
+17
 
-[AS 1973 1559, 1989 50, 1996 518 Art. 72 Ziff. 2. AS 1996 1651 Art. 21 Bst. b].
-Siehe heute die V des EFD vom 12. Dez. 1996 über die Taggelder und Vergütungen der
-Mitglieder ausserparlamentarischer Kommissionen (SR 172.311).
-Fassung gemäss Anhang 3 Ziff. 41 der V vom 3. Febr. 1993 über die Organisation und
-das Verfahren eidgenössischer Rekurs- und Schiedskommissionen, in Kraft seit
-1. Jan. 1994 (SR 173.31).
+Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
+1422).
+SR 172.311
 
 3
 
 916.472
 
+Art. 10
+
 Landwirtschaft
 
+Rechtsmittel
+
+1 Gegen die Gebührenverfügung kann bei der Rekurskommission EVD Beschwerde
+
+erhoben werden.18 Die Bestimmungen der Bundesverwaltungsrechtspflege sind anwendbar.
+2 Wird eine vom Zollamt erhobene Gebühr (Art. 9 Abs. 2) zusammen mit der Zoll-
+
+veranlagung angefochten oder bezieht sich die Beschwerde lediglich auf einen
 Rechnungsfehler, so richten sich Zuständigkeit und Verfahren nach Artikel 109 des
-Zollgesetzes17.
+Zollgesetzes19.
 Art. 11
 
 Fälligkeit
@@ -285,11 +282,15 @@ herabsetzen oder erlassen.
 2 Es kann auf begründetes Gesuch des Gebührenpflichtigen (z. B. wenn eine Sen-
 
 dung später wegen Mängeln wieder ausgeführt wird) die Gebühr für die grenztierärztliche Untersuchung teilweise oder ausnahmsweise ganz zurückerstatten.
+18
 
-17
+19
 
 4
 
+Fassung gemäss Anhang 3 Ziff. 41 der V vom 3. Febr. 1993 über die Organisation und
+das Verfahren eidgenössischer Rekurs- und Schiedskommissionen, in Kraft seit
+1. Jan. 1994 (SR 173.31).
 SR 631.0
 
 Gebühren des Bundesamtes für Veterinärwesen
@@ -298,102 +299,80 @@ Gebühren des Bundesamtes für Veterinärwesen
 
 2. Kapitel: Gebührenansätze
 1. Abschnitt: Grenztierärztliche Untersuchungen
-Art. 1518
+Art. 1520
 
 Einfuhr
 
-Die Gebühren für grenztierärztliche Untersuchungen bei der Einfuhr werden nach
-folgenden Ansätzen berechnet, wobei die Mindestgebühr 10 Franken je Sendung
-beträgt:
-Zolltarifnummer19
+Die Gebühren für die grenztierärztliche Untersuchung bei der Einfuhr werden nach
+den Ansätzen des Anhangs berechnet.
+Art. 1621
 
-0101. 1011/9098
-0102. 1010/9099
-0103. 1010/9290
-0104. 1010/2090
-0105. 1100/9900
+Durchfuhr
 
-0106.
-1100
-1200
-ex
+1 Die grenztierärztliche Untersuchung bei der Durchfuhr von Tieren aus oder nach
 
-1900
+der Europäischen Gemeinschaft oder Norwegen ist gebührenfrei.
+2 Die Gebühren für die grenztierärztliche Untersuchung bei der Durchfuhr von Tie-
 
-2000
-
-3100
-3200
-
-18
-
-19
-
-Bezeichnung der Ware
-
-a. Lebende Tiere
-Pferde, Esel, Maultiere und Maulesel, lebend
-Tiere der Rindviehgattung, lebend
-Tiere der Schweinegattung, lebend
-Tiere der Schaf- oder Ziegengattung, lebend
-Hausgeflügel: Hühner, Enten, Gänse, Truthühner
-und Perlhühner, lebend:
-– zum Schlachten bestimmt
-– andere
-Andere Tiere lebend:
-– Säugetiere:
-– – Primaten:
-– – Wale, Delfine und Tümmler (Säugetiere der
-Ordnung der Cetacea); Sirenen und Seekühe
-(Säugetiere der Ordnung der Sirenen):
-– – andere:
-– – – Kaninchen
-jedoch je Sendung höchstens Fr. 100.–
-– – – andere Nagetiere, ausgenommen Mäuse und
-Ratten, Meerschweinchen und Goldhamster
-– – – andere
-– Reptilien (einschliesslich Schlangen und Meeresschildkröten):
-– – Schildkröten, Krokodile und Brückenechsen:
-– – – Sumpfschildkröten und mediterrane Landschildkröten
-– – – andere
-– – andere
-– Vögel:
-– – Greifvögel
-– – Papageienvögel (einschliesslich Papageien,
-Sittiche, Aras und Kakadus)
-– – andere:
-
-Gebührenansatz
+ren aus und nach anderen Ländern betragen für Sendungen mit:
 Fr.
 
-je Stück
-30.—
-16.—
-9.—
-5.—
-je 100 kg brutto
-4.—
-25.—
-je Stück
-5.–
+a.
 
-5.–
-–.50
-5.–
-je Stück
-–.50
-2.–
-je 100 kg brutto
+bis zu 25 Tieren der Pferde- und Rindergattung oder bis
+zu 50 Tieren der Schaf-, Ziegen- und Schweinegattung:
+gleichviel wie für die Untersuchung bei der Einfuhr,
+jedoch je Sendung höchstens
+
 50.–
-je Stück
-2.–
-5.–
-5.–
 
-Fassung gemäss Ziff. I der V vom 15. Jan. 1997 (AS 1997 499). Bereinigt gemäss
-Anhang Ziff. 4 der V vom 8. Juni 1998 (AS 1998 1575) und Anhang Ziff. 19 der V vom
-3. Juli 2001, in Kraft seit 1. Jan. 2002 (AS 2001 2091).
-SR 632.10 Anhang
+b.
+
+mehr als 25 Tieren der Pferde- und Rindergattung
+
+pro Stück 2.–
+
+c.
+
+mehr als 50 Tieren der Schaf-, Ziegen- und Schweinegattung
+
+pro Stück 1.–
+
+d.
+
+anderen Tieren: gleichviel wie für die Untersuchung bei
+der Einfuhr, jedoch höchstens
+
+je Sendung 30.–
+
+3 Für die grenztierärztliche Untersuchung von Tieren, die aus anderen Ländern auf
+
+dem Luftweg in die Schweiz und von dort auf dem Landweg nach der Europäischen
+Gemeinschaft oder Norwegen verbracht werden, gelten die Gebühren nach Absatz 2.
+Art. 1722
+
+Ausfuhr
+
+1
+
+Die grenztierärztliche Untersuchung bei der Ausfuhr von Tieren und Waren nach
+der Europäischen Gemeinschaft oder Norwegen ist gebührenfrei.
+
+2
+
+Die Gebühren für die grenztierärztliche Untersuchung bei der Ausfuhr von Tieren
+nach anderen Ländern betragen für Sendungen mit:
+
+20
+21
+22
+
+Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
+1422).
+Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
+1422).
+Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
+1422).
 
 5
 
@@ -401,658 +380,96 @@ SR 632.10 Anhang
 
 Landwirtschaft
 
-Zolltarifnummer19
-
-ex
-
-3910
-3990
-9000
-
-Bezeichnung der Ware
-
-– – – Federwild
-– – – andere, ausgenommen Kanarienvögel:
-– – – – Singvögel
-– – – – andere
-– andere:
-– – Bienenköniginnen
-– – Bienenvölker gefüllt
-– – andere:
-– – – Frösche zu Speisezwecken
-– – – andere
-Fische (einschliesslich Rundmäuler), lebend
-Krebstiere, lebend, zu Speisezwecken
-Weichtiere und andere wirbellose Wassertiere als
-Krebs- und Weichtiere, lebend, zu Speisezwecken
-
-0301. 9100/9990
-ex 0306. 2100/2900
-ex 0307. 1000/2100,
-3100,4100,
-5100, 6000,
-9100
-ex 9508. 0000
-Lebende Tiere für Zirkusse und Tierschauen:
-– Tiere der Nrn. 0101/0104 sowie Grosstiere der
-Nr. 0106.0090
-– andere Tiere
-0201. 1011/3099
-0202. 1011/3099
-0203. 1110/2999
-0204. 1010/5090
-0205. 0010/0090
-0206. 1011/9090
-
-0207. 1110/3699
-0208. 1000/9080
-
-ex 0209. 0011/0020
-
-6
-
-b. Fleisch und Fleischwaren
-Fleisch von Tieren der Rindviehgattung, frisch oder
-gekühlt
-Fleisch von Tieren der Rindviehgattung, gefroren
-Fleisch von Tieren der Schweinegattung, frisch, gekühlt oder gefroren
-Fleisch von Tieren der Schaf- oder Ziegengattung,
-frisch, gekühlt oder gefroren
-Fleisch von Pferden, Eseln, Maultieren oder Mauleseln, frisch, gekühlt oder gefroren
-Geniessbare Schlachtnebenprodukte von Tieren der
-Rindvieh-, Schweine-, Schaf- oder Ziegengattung,
-von Pferden, Eseln, Maultieren oder Mauleseln,
-frisch, gekühlt oder gefroren
-Fleisch und geniessbare Schlachtnebenprodukte von
-Geflügel der Nr. 0105, frisch, gekühlt oder gefroren
-Anderes Fleisch und andere geniessbare Schlachtnebenprodukte, frisch, gekühlt oder gefroren
-Schweinespeck ohne magere Teile, Schweinefett
-und Geflügelfett, weder ausgeschmolzen noch
-anders ausgezogen, frisch, gekühlt, gefroren,
-gesalzen oder in Salzlake, getrocknet oder
-geräuchert, zu Speisezwecken
-
-Gebührenansatz
-Fr.
-
-je 100 kg brutto
-25.–
-je Stück
-–.50
-2.–
-5.–
-je Volk
-5.–
-je 100 kg brutto
-4.–
-50.–
-1.—
-4.—
-4.—
-
-je Stück
-3.—
-je 100 kg brutto
-3.—
-4.—
-4.—
-4.—
-4.—
-4.—
-4.—
-
-4.—
-4.—
-je 100 kg brutto
-4.—
-
-Gebühren des Bundesamtes für Veterinärwesen
-
-Zolltarifnummer19
-
-0210. 1110/9990
-
-0302. 1100/7000
-0303. 1000/8000
-0304. 1010/9090
-0305. 1000/6990
-
-ex 0306. 1100/1900
-0306. 2100/2900
-
-ex 0307. 1000/9900
-
-ex 0504. 0031/0090
-ex 1502. 0091/0099
-1601. 0011/0049
-
-1602. 2010/9089
-1604. 1100/3000
-
-1605. 1000/9000
-ex 1902. 2000
-
-Bezeichnung der Ware
-
-Fleisch und geniessbare Schlachtnebenprodukte,
-gesalzen oder in Salzlake, getrocknet oder
-geräuchert; geniessbares Mehl und Pulver von
-Fleisch oder Schlachtnebenprodukten
-Fische, frisch oder gekühlt, ausgenommen Filets
-und anderes Fischfleisch der Nr. 0304
-Fische, gefroren, ausgenommen Filets und anderes
-Fischfleisch der Nr. 0304
-Fischfilets und anderes Fischfleisch (auch
-zerkleinert), frisch, gekühlt oder gefroren
-Fische, getrocknet, gesalzen oder in Salzlake;
-Fische, geräuchert, auch vor oder während des
-Räucherns gegart; Mehl, Pulver und Agglomerate in
-Form von Pellets, von Fischen, zur
-menschlichen Ernährung geeignet
-Krebstiere, auch ohne Panzer, frisch, gekühlt,
-gefroren, getrocknet, gesalzen oder in Salzlake;
-Krebstiere in ihrem Panzer, in Wasser oder Dampf
-gekocht, auch gekühlt, gefroren, getrocknet,
-gesalzen oder in Salzlake; Mehl, Pulver und
-Agglomerate in Form von Pellets, von Krebstieren,
-zur menschlichen Ernährung geeignet
-Weichtiere, auch ohne Schale, frisch, gekühlt,
-gefroren, getrocknet, gesalzen oder in Salzlake;
-wirbellose Wassertiere, andere als Krebs- und
-Weichtiere, lebend, frisch, gekühlt, gefroren,
-getrocknet, gesalzen oder in Salzlake; Mehl, Pulver
-und Agglomerate in Form von Pellets, von wirbellosen Wassertieren, andere als Krebstiere, zur
-menschlichen Ernährung geeeignet
-Därme, Magen und Blasen von anderen Tieren als
-Fischen, ganz oder geteilt, als Wursthüllen bestimmt
-Fette von Tieren der Rindvieh-, Schaf- oder
-Ziegengattung, roh (nicht ausgeschmolzen)
-Würste und ähnliche Erzeugnisse, aus Fleisch,
-Schlachtnebenprodukten oder Blut; Nahrungsmittelzubereitungen auf der Grundlage dieser
-Erzeugnisse
-Andere Zubereitungen und Konserven aus Fleisch,
-Schlachtnebenprodukten oder Blut
-Fischzubereitungen und Fischkonserven; Kaviar
-und Kaviarersatz aus Fischeiern zubereitet
-Krebstiere, Weichtiere und andere wirbellose
-Wassertiere, zubereitet oder haltbar gemacht
-Teigwaren, gefüllt (auch gekocht oder in anderer
-Weise zubereitet), mit einem Gehalt an Fleisch von
-über 20 Gewichtsprozent
-
-916.472
-
-Gebührenansatz
-Fr.
-
-4.—
-
-4.—
-4.—
-4.—
-4.—
-
-4.—
-
-4.—
-
-4.—
-4.—
-4.—
-
-4.—
-4.—
-je 100 kg brutto
-4.—
-4.—
-
-7
-
-916.472
-
-Landwirtschaft
-
-Zolltarifnummer19
-
-Bezeichnung der Ware
-
-ex 2103. 1000/2000,
-9000
-
-Zubereitungen zum Herstellen von Gewürzsaucen
-und zubereitete Gewürzsaucen; zusammengesetzte
-Würzmittel: mit einem Gehalt an Fleisch von über
-20 Gewichtsprozent
-Zubereitungen zum Herstellen von Suppen oder
-Brühen; Suppen oder Brühen, zubereitet;
-zusammengesetzte homogenisierte Nahrungsmittelzubereitungen (ausgenommen Diät- und Kindernährmittel), mit einem Gehalt an Fleisch von
-über 20 Gewichtsprozent
-Tierisches Blutplasma, zu Speisezwecken
-Waren aus Därmen, Goldschlägerhaut, Blasen oder
-Sehnen, als Wursthüllen bestimmt
-
-ex 2104. 1000/2000
-
-ex 3002. 1000
-ex 4206. 9000
-
-ex 0407. 0010/0090
-
-c. Samen, Embryonen, Eier
-Bruteier von Nutz- und Ziergeflügel
-
-0511. 1010/1090
-ex 0511. 9990
-
-Samen von Stieren
-Anderer tierischer Samen
-
-ex
-
-Unbefruchtete und befruchtete Eizellen
-(Embryonen) von Wirbeltieren
-
-9990
-
-ex 0511. 9190
-
-ex 0209. 0011/0020
-
-ex 0504. 0010/0090
-
-0505. 9011
-ex 0506. 1000/9000
-
-0508. 0010
-0508. 0091
-
-8
-
-Fischeier, zur menschlichen Ernährung nicht
-geeignet
-d. Tierfutter
-Schweinespeck, ohne magere Teile, Schweinefett
-und Geflügelfett, weder ausgeschmolzen noch
-anders ausgezogen, frisch, gekühlt, gefroren,
-gesalzen oder in Salzlake, getrocknet oder
-geräuchert, ausgenommen Futter für Aquarientiere:
-– zur Fütterung landwirtschaftlicher Nutztiere oder
-für die gewerbliche Fischzucht
-– zu anderen Futterzwecken
-Därme, Blasen und Mägen von anderen Tieren als
-Fischen, ganz oder geteilt, roh:
-– zur Fütterung landwirtschaftlicher Nutztiere oder
-für die gewerbliche Fischzucht
-– zu anderen Futterzwecken
-Mehl und Abfälle von Federn oder Federteilen
-Knochen und Stirnbeinzapfen, roh, entfettet, einfach
-bearbeitet (aber nicht zugeschnitten), mit Säure
-behandelt oder entleimt, zur Herstellung von
-Knochenmehl; Mehl und Abfälle dieser Stoffe
-Schrot, Mehl und Abfälle von Muschelschalen
-Garnelenschalen, auch gemahlen
-
-Gebührenansatz
-Fr.
-
-4.—
-
-4.—
-
-4.—
-4.—
-
-20.—
-je 1000 Anwendungseinheiten
-10.—
-10.—
-je 10 Eier
-10.—
-je 100 kg brutto
-20.—
-
-–.10
-1.—
-je 100 kg brutto
-–.10
-1.—
-–.10
-–.10
-
-–.10
-–.10
-
-Gebühren des Bundesamtes für Veterinärwesen
-
-916.472
-
-Zolltarifnummer19
-
-Bezeichnung der Ware
-
-ex 0508. 0099
-
-Muschelschalen, zur Herstellung von Schrot oder
-Mehl
-Waren tierischen Ursprungs, anderweit weder
-genannt noch inbegriffen; nichtlebende Tiere und
-Teile davon, der Tarifnummern 0101 bis 0105, andere Klauentiere, Federwild sowie Tiere des
-Kapitels 03, zur menschlichen Ernährung nicht
-geeignet; ausgenommen Futter für Aquarientiere
-sowie Mäuse, Ratten und Teile davon:
-– zur Fütterung landwirtschaftlicher Nutztiere oder
-für die gewerbliche Fischzucht
-– zu anderen Futterzwecken
-Fette und Öle und ihre Fraktionen (einschliesslich
-Schmalzöl, Oleostearin, Oleomargarin und Talgöl,
-Wollfett und daraus stammende Fettstoffe,
-einschliesslich Lanolin) von Säugetieren;
-Zubereitungen aus solchen Fetten, Ölen,
-Fraktionen und dergleichen; Rückstände aus der
-Verarbeitung von solchen Fetten, Ölen, Fraktionen
-und dergleichen
-
-–.10
-
-Mehl, Pulver und Agglomerate in Form von
-Pellets, von Fleisch, Schlachtnebenprodukten,
-Fischen, Krebstieren, Weichtieren oder anderen
-wirbellosen Wassertieren, zur menschlichen
-Ernährung nicht geeignet; Grieben
-ex 2309. (ohne 2309. Tierfutter, die Fleisch, Fleischerzeugnisse oder von
-9030,9049, Säugetieren stammendes Fett enthalten, aus9082)
-genommen Futter für Aquarientiere
-– zur Fütterung landwirtschaftlicher Nutztiere
-oder für die gewerbliche Fischzucht
-– zu anderen Futterzwecken
-ex 4205. 0090
-Kauspielzeug, aus ungegerbten Klauentierhäuten,
-ohne Zusatzstoffe, für Hunde
-
-–.10
-
-ex 0511. 9110/9919
-
-1501. 0012/0013
-1502. 0011/0019
-1503. 0010
-1505. 1010, 9010
-1506. 0011/0019
-ex 1516. 1010
-ex 1517. 1010, 9010
-ex 1518. 0098
-ex 1522. 0000
-2301. 1011/1019,
-2010
-
-ex 0504. 0010/0090
-ex 0511. 9990
-
-ex 0502. 1000/9000
-ex 0503. 0010/0090
-ex 0505. 1010,9019/
-9090
-ex 0506. 1000/9000
-ex 0507. 9000
-
-e. Verschiedene Stoffe, die Träger von
-Seuchenerregern sein können
-Rohe Erzeugnisse (ohne Hitzebehandlung), ausgenommen Labmagen zur Labgewinnung
-Waren tierischen Ursprungs, anderweit weder
-genannt noch inbegriffen, nichtlebende Tiere und
-Teile davon der Tarifnummern 0101 bis 0105 sowie
-andere Klauentiere und Federwild (nichtlebende und Teile davon, zu anderen als zu Futterzwecken), ausgenommen Mäuse, Ratten, Meerschweinchen, Goldhamster, Kanarienvögel und
-Teile davon
-Rohe Häute, Felle, Borsten, Haare, Wolle,
-Knochen, Hufe, Klauen, Hörner, Trophäen von
-Klauentieren und Tieren der Pferdegattung sowie
-Vogelbälge, Federn
-
-Gebührenansatz
-Fr.
-
-–.10
-1.—
-–.10
-
-–.10
-1.—
-1.—
-je 100 kg brutto
-–.10
-–.10
-
-–.10
-
-9
-
-916.472
-
-Zolltarifnummer19
-
-ex 4101. 1000/4000
-ex 4102. 1000/2900
-ex 4103. 1000/9000
-ex 4301. 2000/3000,
-ex
-6000/9000
-ex 5101. 1100/1900
-ex 5102. 1000/2000
-ex 5103. 1000/3000
-ex 0510. 0000
-ex 3002. 1000,3000/
-9000
-ex 3002. 9000
-
-ex 1504. 3010/3099
-ex 1521. 9010/9020
-ex 4101. 1000/4000
-ex 4102. 1000/2900
-
-ex 4103. 1000/9000
-ex 4301. 2000,6000/
-9000
-
-20
-
-10
-
-SR 453.1
-
-Landwirtschaft
-
-Bezeichnung der Ware
-
-Tierische Stoffe, die zur Herstellung von Arzneiwaren verwendet werden
-Immunbiologische Erzeugnisse zur Verwendung an
-Tieren
-Tierpathogene Keime
-jedoch je Sendung höchstens
-f. Warenkontrollen nach dem
-Artenschutz-Übereinkommen
-Fette und Öle und ihre Fraktionen von Walen, auch
-raffiniert, aber nicht chemisch modifiziert
-(ausgenommen Medizinallebertran)
-Walrat (Spermaceti)
-Rohe Häute und Felle von Tieren der Rindviehgattung oder von Pferden oder anderen Einhufern,
-ausgenommen solche von Haustieren
-Rohe Häute und Felle von Schafen oder Lämmern,
-ausgenommen solche von Haustieren
-Andere rohe Häute und Felle, ausgenommen
-solche von Haustieren
-Rohe Pelzfelle, ausgenommen solche von
-Lämmern, Ziegen, Zickeln, Kaninchen, Nerzen,
-Waschbären, Nutria, Bisam, Bibern, Rotfüchsen,
-Farmfüchsen und europäischen Hirscharten
-Andere Waren, die nach der Kontrollverordnung
-vom 16. Juni 197520 im Rahmen des ArtenschutzÜbereinkommens grenztierärztlich untersucht
-werden müssen
-
-Gebührenansatz
-Fr.
-
-–.10
-20.—
-je kg
-10.—
-50.—
-je 100 kg brutto
-4.—
-4.—
-4.—
-4.—
-je 100 kg brutto
-4.—
-4.—
-
-13.—
-
-916.472
-
-Gebühren des Bundesamtes für Veterinärwesen
-
-Art. 1621
-
-Durchfuhr
-
-Die Gebühren für grenztierärztliche Untersuchungen von Tieren bei der Durchfuhr
-betragen für:
 Fr.
 
 a.
 
+bis zu 25 Tieren der Pferde- und Rindergattung oder bis
+zu 50 Tieren der Schaf-, Ziegen und Schweinegattung:
+gleichviel wie für die Untersuchung bei der Einfuhr, jedoch je Sendung höchstens
+
+50.–
+
 b.
 
-Art. 17
-
-Sendungen mit bis zu 25 Tieren der Pferde- und Rindergattung
-oder bis zu 50 Tieren der Schaf-, Ziegen- und Schweinegattung:
-gleichviel wie für die Untersuchungen bei der Einfuhr, jedoch je
-Sendung höchstens
-Sendungen mit
 mehr als 25 Tieren der Pferde- und Rindergattung
-mehr als 50 Tieren der Schaf-, Ziegen- und Schweinegattung
-anderen Tieren:
-gleichviel wie für die Untersuchungen bei der Einfuhr,
-jedoch höchstens
 
-50.—
+pro Stück 2.–
 
-pro Stück
-pro Stück
-
-2.—
-1.—
-
-je Wagen
-
-30.—
-
-Ausfuhr
-
-Die Gebühren für grenztierärztliche Untersuchungen bei der Ausfuhr betragen für:
-Fr.
-
-a.22 Sendungen mit bis zu 25 Tieren der Pferde- und Rindergattung
-oder bis zu 50 Tieren der Schaf-, Ziegen- und Schweinegattung:
-gleichviel wie für die Untersuchungen bei der Einfuhr, jedoch je
-Sendung höchstens
-b.23 Sendungen mit
-mehr als 25 Tieren der Pferde- und Rindergattung
-mehr als 50 Tieren der Schaf-, Ziegen- und Schweinegattung
-anderen Tieren:
-gleichviel wie für die Untersuchungen bei der Einfuhr,
-jedoch höchstens
 c.
 
-21
-22
-23
-24
-25
+mehr als 50 Tieren der Schaf-, Ziegen- und Schweinegattung
 
-frisches oder tiefgekühltes Fleisch von Tieren der
-Pferde-, Rinder-, Schaf-, Ziegen- und Schweinegattung (Zolltarifnummern24 0201/0206 und ex 0209)25
-jedoch je Sendung höchstens
+pro Stück 1.–
 
-50.—
+d.
 
-pro Stück
+anderen Tieren: gleichviel wie für die Untersuchung bei
+der Einfuhr, jedoch höchstens
 
-2.—
+je Sendung 30.–
 
-pro Stück
+3 Für die grenztierärztliche Untersuchung bei der Ausfuhr von Tieren und Waren,
 
-1.—
+die nach Artikel 5 Buchstaben a–d der Artenschutzverordnung vom 19. August
+198123 eine Bewilligung für die Ausfuhr benötigen, gelten die Gebühren nach
+Artikel 15.
+4 Die Gebühren für die Ausfuhr von Fleisch nach anderen Ländern als nach Mit-
 
-je Wagen
+gliedstaaten der Europäischen Gemeinschaft oder Norwegen betragen für frisches,
+gekühltes oder gefrorenes Fleisch von Tieren der Pferde-, Rinder-, Schaf-, Ziegenund Schweinegattung (Zolltarifnummern24 0201/0206 und ex 0209) je 100 kg
+4 Franken, jedoch je Sendung höchstens 50 Franken.
+Art. 1825
 
-30.—
+Sömmerung und Winterung, täglicher Weidgang
 
-je 100 kg
-
-4.—
-50.—
-
-Fassung gemäss Art. 89 Ziff. 6 der EDAV vom 20. April 1988, in Kraft seit 1. Juni 1988
-(SR 916.443.11).
-Fassung gemäss Art. 89 Ziff. 6 der EDAV vom 20. April 1988, in Kraft seit 1. Juni 1988
-(SR 916.443.11).
-Fassung gemäss Art. 89 Ziff. 6 der EDAV vom 20. April 1988, in Kraft seit 1. Juni 1988
-(SR 916.443.11).
-Siehe SR 632.10 Anhang
-Fassung gemäss Ziff. I der V vom 30. Nov. 1987, in Kraft seit 1. Jan. 1988
-(AS 1987 2523).
-
-11
-
-916.472
-
-Art. 18
-
-Landwirtschaft
-
-Sömmerung, Winterung, täglicher Weidgang
-
-1 Die Gebühren für die grenztierärztliche Untersuchung bei der Wiedereinfuhr, oder
-
-beim täglichen Weidgang beim ersten Grenzübertritt, betragen:
+Die Gebühren für die grenztierärztliche Untersuchung von Tieren der Rinder-,
+Schaf-, Ziegen- und Schweinegattung betragen 16 Franken für eine Gruppe von
+1 bis 9 Tieren und 1.60 Franken für jedes weitere Tier, jedoch höchstens 160 Franken für die gesamte Herde:
 a.
+
+bei der Wiedereinfuhr schweizerischer Tiere nach der Sömmerung oder
+Winterung;
 
 b.
 
-für ganze Herden oder Einzeltiere, die infolge Krankheit oder Unfall vorzeitig zurückgeführt werden:
-Tiere der Pferde- und Rindergattung
-je Stück
-Tiere der Schaf-, Ziegen- und Schweinegattung
-je Stück
+bei der Einfuhr ausländischer Tiere zur Sömmerung oder Winterung;
 
-3.—
-1.50
+c.
 
-für die übrigen Einzeltiere die Gebühren nach Artikel 15.
-
-2 Abweichende Gebührenregelungen in der Vereinbarung vom 23. Oktober 191226
-
-zwischen der Schweiz und Frankreich über den Weidgang zu beiden Seiten der
-Grenze sowie im Abkommen vom 2. Juli 195327 zwischen Italien und der Schweiz
-betreffend den Grenz- und Weideverkehr bleiben vorbehalten.
+jährlich beim erstmaligen Grenzübertritt schweizerischer und ausländischer
+Tiere zum täglichen Weidegang.
 
 2. Abschnitt: Ein-, Durch- und Ausfuhrbewilligungen
 Art. 19
 Fr.
 1 Die Gebühren für Einfuhrbewilligungen betragen
 
+23
+24
+25
+
+6
+
 10.— bis 50.—
+
+SR 453
+SR 632.10 Anhang
+Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
+1422).
+
+916.472
+
+Gebühren des Bundesamtes für Veterinärwesen
 
 2 Die Gebühren für die Anerkennung als gewerbsmässiger Impor-
 
 teur von Fleisch und Fleischwaren oder für Dauerbewilligungen
 nach Artikel 7 Absatz 3 der Artenschutzverordnung vom
-19. August 198128 betragen
+19. August 198126 betragen
 3 Die Gebühren für Durchfuhrbewilligungen betragen
 
-30.—29
+30.—27
 10.— bis 30.—
 
 4 Die Gebühren für Ausfuhrbewilligungen und Wiederausfuhr-
@@ -1072,24 +489,6 @@ Art. 20
 1 Für die Behandlung eines Bewilligungsgesuchs für Aufstallungssysteme und Stall-
 
 einrichtungen werden die folgenden Gebühren erhoben:
-
-26
-27
-28
-29
-
-12
-
-[BS 14 181; AS 1997 802]
-SR 0.631.256.945.41
-SR 453
-Fassung gemäss Ziff. I der V vom 26. Okt. 1988, in Kraft seit 1. Jan. 1989
-(AS 1988 1881).
-
-916.472
-
-Gebühren des Bundesamtes für Veterinärwesen
-
 Fr.
 
 a.
@@ -1121,20 +520,40 @@ oder ohne Betriebsbesuch
 
 2 Zusätzlich zu den Gebühren werden die folgenden Auslagen in Rechnung gestellt:
 
+26
+27
+28
+
 a.
 
 die Auslagen für Übernachtungen bei mehrtägigen Betriebsbesuchen nach
-der Beamtenordnung (1) vom 10. November 195930;
+der Beamtenordnung (1) vom 10. November 195928;
 
 b.
 
 die Auslagen für Material:
 
+SR 453
+Fassung gemäss Ziff. I der V vom 26. Okt. 1988, in Kraft seit 1. Jan. 1989
+(AS 1988 1881).
+[AS 1959 1103, 1962 279 1229, 1964 595, 1968 111 1615, 1971 70, 1973 133 320,
+1974 1, 1976 2699, 1977 1413 Ziff. I und II 2155, 1979 1287, 1982 938, 1984 394 1285,
+1986 193 2091, 1987 941, 1988 7, 1989 8 1217, 1990 102 1736, 1991 1075 1078 1145
+1380 1642, 1992 3, 1993 820 Anhang Ziff. 1 1565 Art. 13 Abs. 1 2812, 1994 2 269 364,
+1995 3 3867 Anhang Ziff. 8 5067, 1997 230 299, 1998 726, 2000 419 Anhang Ziff. 1
+2953. AS 2001 2197 Anhang Ziff. I 2]
+
+7
+
+916.472
+
 c.
 
-die Auslagen für die allfällige praktische Prüfung (Art. 28 Abs. 2 der Tierschutzverordnung vom 27. Mai 198131).
+Landwirtschaft
 
-3a. Abschnitt:32 Genehmigung der Pläne für Schlachtanlagen
+die Auslagen für die allfällige praktische Prüfung (Art. 28 Abs. 2 der Tierschutzverordnung vom 27. Mai 198129).
+
+3a. Abschnitt:30 Genehmigung der Pläne für Schlachtanlagen
 Art. 20a
 1 Das Bundesamt erhebt für die Genehmigung der Pläne von Schlachtanlagen die
 
@@ -1165,69 +584,77 @@ für die Plangenehmigung
 
 ausserhalb des Genehmigungsverfahrens.
 
-30
-31
-32
-
-SR 172.221.101
-SR 455.1
-Eingefügt durch Ziff. I der Fleischhygieneverordnung vom 1. März 1995, in Kraft seit
-1. Juli 1995 (SR 817.190).
-
-13
-
-916.472
-
-Landwirtschaft
-
 4. Abschnitt:
-Kontrollen für die Ausfuhr von Fleisch und Fleischwaren33
+Kontrollen für die Ausfuhr von Tieren und tierischen Erzeugnissen31
 Art. 21
 
-Anerkennung von Ausfuhrbetrieben34
+Anerkennung von Ausfuhrbetrieben32
 
-1 Das Bundesamt erhebt für die Anerkennung eines Schlacht-, Zerlege- und Verar-
+1 Das Bundesamt erhebt für die Anerkennung von Ausfuhrbetrieben sowie für deren
 
-beitungsbetriebs oder eines Kühlhauses als Ausfuhrbetrieb sowie für ihre Kontrolle
-die folgenden Gebühren und Auslagen:35
+Kontrolle die folgenden Gebühren und Auslagen:33
 Fr.
 
 a.
 
 für die Anerkennung eine Grundgebühr
 
-b.36 für die Kontrolle und Erneuerung der Anerkennung
+b.34 für die Kontrolle und Erneuerung der Anerkennung
 eine Grundgebühr
 c.
 
-100.— bis 300.—
-50.— bis 150.—
+29
+30
+31
+32
+33
+34
+
+8
 
 eine Gebühr je Betriebsbesuch in einem:
 1. Schlacht-, Zerlege- und Verarbeitungsbetrieb
 2. Schlacht- und Zerlegebetrieb
 3. Zerlege- und Verarbeitungsbetrieb
-4. Zerlege- und Verarbeitungsbetrieb
-5. Zerlegebetrieb, Verarbeitungsbetrieb oder
-Kühlhaus
 
+100.— bis 300.—
+50.— bis 150.—
 300.—
 250.—
 200.—
+
+SR 455.1
+Eingefügt durch Ziff. I der Fleischhygieneverordnung vom 1. März 1995, in Kraft seit
+1. Juli 1995 (SR 817.190).
+Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
+1422).
+Eingefügt durch Art. 89 Ziff. 6 der EDAV vom 20. April 1988, in Kraft seit 1. Juni 1988
+(SR 916.443.11).
+Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
+1422).
+Fassung gemäss Art. 89 Ziff. 6 der EDAV vom 20. April 1988, in Kraft seit 1. Juni 1988
+(SR 916.443.11).
+
+916.472
+
+Gebühren des Bundesamtes für Veterinärwesen
+
+4.
+5.
+
+Zerlege- und Verarbeitungsbetrieb
+Zerlegebetrieb, Verarbeitungsbetrieb oder
+Kühlhaus
+6.35 Betrieb nach Artikel 297 Absatz 1 Buchstabe a der
+Tierseuchenverordnung vom 27. Juni 199536 (Tierhaltungen, Besamungsstationen, Entsorgungsbetriebe, Viehmärkte und ähnliche Einrichtungen)
+
 200.—
 150.—
 
-d.37 die Auslagen für den Amtsstempel des Kontrolltierarztes.
+150.—
+
+d.37 die Auslagen für den Amtsstempel des Exportkontrolltierarztes.
 2 Eine Gebühr nach Zeitaufwand und die Auslagen werden erhoben für:
-
-33
-34
-35
-36
-37
-38
-
-14
 
 a.
 
@@ -1242,26 +669,9 @@ c.
 Probenerhebungen und Laboruntersuchungen im Zusammenhang mit der
 Anerkennung.38
 
-Fassung gemäss Art. 89 Ziff. 6 der EDAV vom 20. April 1988, in Kraft seit 1. Juni 1988
-(SR 916.443.11).
-Eingefügt durch Art. 89 Ziff. 6 der EDAV vom 20. April 1988, in Kraft seit 1. Juni 1988
-(SR 916.443.11).
-Fassung gemäss Art. 89 Ziff. 6 der EDAV vom 20. April 1988, in Kraft seit 1. Juni 1988
-(SR 916.443.11).
-Fassung gemäss Art. 89 Ziff. 6 der EDAV vom 20. April 1988, in Kraft seit 1. Juni 1988
-(SR 916.443.11).
-Fassung gemäss Art. 89 Ziff. 6 der EDAV vom 20. April 1988, in Kraft seit 1. Juni 1988
-(SR 916.443.11).
-Fassung gemäss Ziff. II der V vom 15. Aug. 1990, in Kraft seit 1. Okt. 1990
-(AS 1990 1357).
-
-916.472
-
-Gebühren des Bundesamtes für Veterinärwesen
-
 Art. 21a39
 
-Dienstleistungen des Bundesamtes und der Kontrolltierärzte
+Dienstleistungen des Bundesamtes und der Exportkontrolltierärzte40
 
 1 Das Bundesamt erhebt für seine Dienstleistungen die folgenden Gebühren:
 Fr.
@@ -1284,10 +694,18 @@ Gebühr nach Zeitaufwand zuzüglich der Auslagen für:
 1. Prüfung von Bauplänen;
 2. Übersichtsuntersuchungen.
 
-2 Das Bundesamt erhebt für die vom Kontrolltierarzt im Ausfuhrbetrieb erbrachten
+2 Das Bundesamt erhebt für die von den Exportkontrolltierärzten erbrachten Dienst-
 
-Dienstleistungen die folgenden Gebühren:
+leistungen die folgenden Gebühren:41
 Fr.
+
+35
+36
+37
+38
+39
+40
+41
 
 a.
 
@@ -1304,54 +722,78 @@ Probenerhebung
 c.
 
 Gebühr nach Zeitaufwand zuzüglich der Auslagen für:
-1. Rohmaterial-, Produktions- und Schlusskontrollen sowie Protokollführung darüber;
-2. Überwachung der Betriebshygiene;
-3. Laboruntersuchungen.
 
-5. Abschnitt: Prüfung immunbiologischer Erzeugnisse
-Art. 22
-Fr.
-1 Die Gebühren für die Prüfung zur Zulassung und die
-
-700.— bis 3000.—
-
-Registrierung immunbiologischer Erzeugnisse betragen
-2 Die Gebühren für die Kontrolle eines Herstellungssatzes be-
-
-tragen für:
-a.
-
-Seren, Immunglobulinpräparate
-
-250.— bis
-
-b.
-
-Impfstoffe, Diagnostika
-
-400.— bis 1000.—
-
-500.—
-
-3 Die Auslagen für die Anschaffung und Haltung von Versuchstieren, mit Ausnahme
-
-der Labornagetiere, werden zusätzlich in Rechnung gestellt.
-
-39
-
+Eingefügt durch Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
+1422).
+SR 916.401
+Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
+1422).
+Fassung gemäss Ziff. II der V vom 15. Aug. 1990, in Kraft seit 1. Okt. 1990
+(AS 1990 1357).
 Eingefügt durch Art. 89 Ziff. 6 der EDAV vom 20. April 1988, in Kraft seit 1. Juni 1988
 (SR 916.443.11).
+Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
+1422).
+Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
+1422).
 
-15
+9
 
 916.472
 
 Landwirtschaft
 
+1.
+
+Rohmaterial-, Produktions- und Schlusskontrollen sowie Protokollführung darüber;
+2. Überwachung der Betriebshygiene;
+3.42 Probenerhebungen und Laboruntersuchungen;
+4.43 klinische Untersuchungen von Tieren und Erhebungen über die Seuchenlage.
+3 Bei der Ausfuhr von Tieren erheben die Exportkontrolltierärzte die Gebühren nach
+
+Absatz 2 direkt bei den Tierhaltern.44
+
+5. Abschnitt: 45 Prüfung immunologischer Erzeugnisse
+Art. 22
+1 Die Gebühren für die Prüfungen und Kontrollen immunologischer Erzeugnisse
+
+nach der Heilmittel- und der Tierseuchengesetzgebung betragen für:
+Fr.
+
+a.
+
+Gesuche für die Neuzulassung eines Produktes
+
+1500.– bis 10 000.–
+
+b.
+
+Gesuche für die periodische Erneuerung der Zulassung
+oder die Änderung einer bestehenden Zulassung
+
+200.– bis 3 000.–
+
+c.
+
+die Kontrolle eines Herstellungssatzes
+
+400.– bis 3 000.–
+
+2 Die Auslagen für die Anschaffung und Haltung von Versuchstieren werden geson-
+
+dert in Rechnung gestellt.
+
 6. Abschnitt: Inanspruchnahme der Fischuntersuchungsstelle
 Art. 23
 1 Die Gebühren für Dienstleistungen der Fischuntersuchungsstelle betragen:
 Fr.
+
+42
+43
+44
+45
+
+10
 
 a.
 
@@ -1376,6 +818,19 @@ d.
 Virusserologie
 
 30.—
+
+Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
+1422).
+Eingefügt durch Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
+1422).
+Eingefügt durch Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
+1422).
+Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
+1422).
+
+916.472
+
+Gebühren des Bundesamtes für Veterinärwesen
 
 e.
 
@@ -1408,58 +863,55 @@ h.
 
 wand erhoben; zusätzlich wird eine Schreibgebühr von 10 Franken je Seite in Rechnung gestellt.
 
-7. Abschnitt:
-Entschädigung der Eidgenössischen Kommission für Tierversuche
-durch Kantone
-Art. 24
-Die Kantone entschädigen die Kommissionsmitglieder, die sie nach Artikel 19 des
-Tierschutzgesetzes vom 9. März 197840 in Anspruch nehmen, nach der Verordnung
-vom 1. Oktober 197341 über die Entschädigungen für Kommissionsmitglieder, Experten und Beauftragte.
+7. Abschnitt: ...
+Art. 2446
 
-40
-41
-
-16
-
-SR 455
-[AS 1973 1559, 1989 50, 1996 518 Art. 72 Ziff. 2. AS 1996 1651 Art. 21 Bst. b].
-Siehe heute die V des EFD vom 12. Dez. 1996 über die Taggelder und Vergütungen der
-Mitglieder ausserparlamentarischer Kommissionen (SR 172.311).
-
-916.472
-
-Gebühren des Bundesamtes für Veterinärwesen
-
-8. Abschnitt:42 Prüfung von Kontrollorganen für die Fleischhygiene
+8. Abschnitt:47 Prüfung von Kontrollorganen für die Fleischhygiene
 Art. 24a
 1 Das Bundesamt erhebt für die Prüfung von Kontrollorganen für die Fleischhygiene
 
 folgende Gebühren:
 Fr.
 
+46
+47
+
 a.
-b.
-c.
-d.
 
 von leitenden Tierärztinnen
 und leitenden Tierärzten, eine Grundgebühr von
 
 700.—
 
+b.
+
 von Fleischinspektorinnen
 und Fleischinspektoren, eine Grundgebühr von
 
 800.—
+
+c.
 
 von Kandidatinnen und Kandidaten
 mit ausländischem Studienabschluss
 
 100.—
 
+d.
+
 für das Ausstellen der Diplome
 
 50.—
+
+Aufgehoben durch Ziff. I der V vom 8. März 2002 (AS 2002 1422).
+Eingefügt durch Ziff. I der Fleischhygieneverordnung vom 1. März 1995, in Kraft seit
+1. Juli 1995 (SR 817.190).
+
+11
+
+916.472
+
+Landwirtschaft
 
 3. Kapitel: Schlussbestimmungen
 Art. 25
@@ -1470,11 +922,11 @@ Es werden aufgehoben:
 1.
 
 die Gebührenverordnung des Bundesamtes für Veterinärwesen vom 13. Juni
-197743;
+197748;
 
 2.
 
-der Gebührentarif vom 1. April 197244 für die grenztierärztliche Untersuchung von vorübergehend in die Bundesrepublik Deutschland oder nach
+der Gebührentarif vom 1. April 197249 für die grenztierärztliche Untersuchung von vorübergehend in die Bundesrepublik Deutschland oder nach
 Österreich ausgeführtem Sömmerungs- und Winterungsvieh
 
 Art. 26
@@ -1482,30 +934,1520 @@ Art. 26
 Übergangsbestimmung
 
 Für Dienstleistungen, die vor dem Inkrafttreten dieser Verordnung erbracht worden
-sind , gilt die bisherige Gebührenverordnung45.
+sind , gilt die bisherige Gebührenverordnung50.
 Art. 27
 
 Inkrafttreten
 
-Diese Verordnung tritt am 1. Januar 1986 in Kraft
+Diese Verordnung tritt am 1. Januar 1986 in Kraft.
 
-42
-43
-44
-45
+48
+49
+50
 
-Eingefügt durch Ziff. I der Fleischhygieneverordnung vom 1. März 1995, in Kraft seit
-1. Juli 1995 (SR 817.190).
+12
+
 [AS 1977 1230, 1979 2634 Art. 2 Ziff. 7, 1981 1248 Art. 24 Ziff. 2,
 1986 1408 Art. 72 Ziff. 5]
 [AS 1972 783]
 [AS 1977 1230, 1979 2634 Art. 2 Ziff. 7, 1981 1248 Art. 24 Ziff. 2,
 1986 1408 Art. 72 Ziff. 5]
 
-17
+13
+
+51
+52
+
+1100
+1200
+
+a. Lebende Tiere
+Pferde, Esel, Maultiere und Maulesel, lebend
+Tiere der Rindviehgattung, ausg. Kälber, lebend
+Kälber, lebend
+Tiere der Schweinegattung, lebend
+Tiere der Schaf- oder Ziegengattung, lebend
+Hausgeflügel: Hühner, Enten, Gänse, Truthühner und Perlhühner, lebend:
+– zum Schlachten bestimmt
+– andere
+Andere Tiere, lebend:
+– Säugetiere
+– – Primaten
+– – Wale, Delfine und Tümmler (Säugetiere der
+Ordnung Cetacea), Sirenen und Seekühe
+(Säugetiere der Ordnung der Sirenen)
+
+Bezeichnung der Ware
+
+—
+—
+
+280.—
+280.—
+
+24.—
+24.—
+
+24.—
+24.—
+
+—
+280.—
+280.—
+280.—
+280.—
+
+—
+24.—
+24.—
+24.—
+24.—
+
+5.—
+5.—
+
+je Stück
+
+—.40
+—.40
+
+je 100 kg
+brutto
+
+—
+2.—
+—.40
+—.40
+—.40
+
+je Stück
+
+24.—
+24.—
+
+24.—
+24.—
+
+24.—
+24.—
+24.—
+24.—
+24.—
+
+Anhang51
+(Art. 15)
 
 916.472
 
+5.—
+5.—
+
+je Stück
+
+4.—
+25.—
+
+je 100 kg
+brutto
+
+24.—
+16.—
+16.—
+9.—
+5.—
+
+je Stück
+
+Gebührenansatz
+je Einheit
+
+Herkunft: übrige Länder
+Minimalgebühr
+pro Sendung
+
+Gebührenansatz
+je Einheit
+
+Minimalgebühr
+pro Sendung
+
+Maximalgebühr
+pro Sendung
+
+Herkunft: Europäische Gemeinschaft, Norwegen
+
+Eingefügt durch Ziff. II der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002 1422).
+SR 632.10 Anhang
+
+0106.
+
+0101. 1011/9098
+ex 0102. 1010/9099
+ex 0102. 1010/9099
+0103. 1010/9290
+0104. 1010/2090
+0105. 1100/9900
+
+Zolltarifnummer52
+
+Gebühren für die grenztierärztlichen Untersuchungen bei der Einfuhr
+
+Gebühren des Bundesamtes für Veterinärwesen
+
+14
+
+ex
+ex
+
+1900
+2000
+
+ex
+
+3990
+3990
+
+3910
+
+3100
+3200
+
+– – Hunde
+– – Kaninchen
+– – Nagetiere, ausgenommen Mäuse und Ratten für
+Labor- und Futterzwecke, Meerschweinchen
+und Goldhamster
+– – andere Säugetiere
+– Reptilien (einschliesslich Schlangen und Meeresschildkröten):
+– – Schildkröten, Krokodile, Brückenechsen
+
+1900
+1900
+1900
+
+ex
+ex
+ex
+
+– – Singvögel
+– – andere Vögel
+
+– – Federwild
+
+– – andere Reptilien
+– Vögel:
+– – Greifvögel
+– – Papageienvögel (einschliesslich Papageien, Sittiche,
+Aras und Kakadus)
+
+Bezeichnung der Ware
+
+Zolltarifnummer
+
+Landwirtschaft
+
+24.—
+24.—
+
+24.—
+
+24.—
+24.—
+
+—
+—
+
+280.—
+
+—
+—
+
+—
+
+—
+
+24.—
+
+24.—
+
+—
+
+280.—
+280.—
+—
+
+24.—
+
+24.—
+24.—
+24.—
+
+—.50
+2.—
+
+je Stück
+
+—.40
+
+je 100 kg
+brutto
+
+2.—
+5.—
+
+je Stück
+
+50.—
+
+je 100 kg
+brutto
+
+—.50
+
+5.—
+
+—.40
+—.40
+—.50
+
+24.—
+24.—
+
+24.—
+
+24.—
+24.—
+
+24.—
+
+24.—
+
+24.—
+
+24.—
+24.—
+24.—
+
+—.50
+2.—
+
+je Stück
+
+25.—
+
+je 100 kg
+brutto
+
+2.—
+5.—
+
+je Stück
+
+50.—
+
+je 100 kg
+brutto
+
+—.50
+
+5.—
+
+5.—
+5.—
+—.50
+
+Gebührenansatz
+je Einheit
+
+Herkunft: übrige Länder
+Minimalgebühr
+pro Sendung
+
+Gebührenansatz
+je Einheit
+
+Minimalgebühr
+pro Sendung
+
+Maximalgebühr
+pro Sendung
+
+Herkunft: Europäische Gemeinschaft, Norwegen
+
+916.472
+
+15
+
+0201. 1011/3099
+0202. 1011/3099
+0203. 1110/2999
+
+560.—
+560.—
+560.—
+
+—
+
+—
+
+24.—
+
+24.—
+
+280.—
+
+24.—
+
+b. Fleisch und Fleischerzeugnisse (zu Speisezwecken)
+Fleisch von Tieren der Rindviehgattung, frisch oder gekühlt 48.—
+Fleisch von Tieren der Rindviehgattung, gefroren
+48.—
+Fleisch von Tieren der Schweinegattung, frisch, gekühlt oder 48.—
+gefroren
+
+– andere Tiere
+
+280.—
+280.—
+
+280.—
+
+280.—
+—
+
+24.—
+24.—
+
+24.—
+
+– – Bienenvölker, Bienenköniginnen mit Begleitbienen
+
+Fische (einschliesslich Rundmäuler), lebend
+Krebstiere, lebend, zu Speisezwecken sowie Süsswasserkrebse zu anderen Zwecken
+ex 0307. 1000/2100, Weichtiere und andere wirbellose Wassertiere als Krebs3100, 4100, und Weichtiere, lebend, zu Speisezwecken
+5100, 6000,
+9100
+ex 9508. 1000/9000 Lebende Tiere für Zirkusse und Tierschauen:
+– Tiere der Nrn. 0101/0104 sowie Grosstiere der
+Nr. 0106.1100/1900
+
+0301. 9100/9990
+ex 0306. 2100/2900
+
+24.—
+24.—
+
+—.56
+—.56
+—.56
+
+3.—
+
+je 100 kg
+brutto
+
+3.—
+
+je Stück
+
+—.40
+
+—.40
+—.40
+
+je 100 kg
+brutto
+
+—.40
+
+je Volk oder
+Königin
+
+—.40
+50.—
+
+je 100 kg
+brutto
+
+24.—
+24.—
+24.—
+
+24.—
+
+24.—
+
+24.—
+
+24.—
+24.—
+
+24.—
+
+24.—
+24.—
+
+916.472
+
+4.—
+4.—
+4.—
+
+3.—
+
+je 100 kg
+brutto
+
+3.—
+
+je Stück
+
+4.—
+
+1.—
+4.—
+
+je 100 kg
+brutto
+
+5.—
+
+je Volk oder
+Königin
+
+4.—
+50.—
+
+je 100 kg
+brutto
+
+Gebührenansatz
+je Einheit
+
+Herkunft: übrige Länder
+Minimalgebühr
+pro Sendung
+
+Gebührenansatz
+je Einheit
+
+Minimalgebühr
+pro Sendung
+
+Maximalgebühr
+pro Sendung
+
+Herkunft: Europäische Gemeinschaft, Norwegen
+
+– – Frösche zu Speisezwecken
+– – andere Amphibien
+
+– andere Tiere:
+
+ex
+
+9000
+
+Bezeichnung der Ware
+
+Zolltarifnummer
+
+Gebühren des Bundesamtes für Veterinärwesen
+
+16
+
+0304. 1010/9090
+
+0303. 1100/8000
+
+0302. 1100/7000
+
+0210. 1110/9990
+
+ex 0209. 0011/0020
+
+0208. 1000/9080
+
+0207. 1110/3699
+
+0206. 1011/9090
+
+0205. 0010/0090
+
+0204. 1010/5090
+
+Zolltarifnummer
+
+Landwirtschaft
+
+560.—
+
+560.—
+
+560.—
+
+560.—
+
+560.—
+
+560.—
+
+560.—
+
+560.—
+
+560.—
+
+560.—
+
+—.56
+
+—.56
+
+—.56
+
+—.56
+
+—.56
+
+—.56
+
+—.56
+
+—.56
+
+—.56
+
+—.56
+
+24.—
+
+24.—
+
+24.—
+
+24.—
+
+24.—
+
+24.—
+
+24.—
+
+24.—
+
+24.—
+
+24.—
+
+4.—
+
+4.—
+
+4.—
+
+4.—
+
+4.—
+
+4.—
+
+4.—
+
+4.—
+
+4.—
+
+4.—
+
+Gebührenansatz
+je Einheit
+
+Herkunft: übrige Länder
+Minimalgebühr
+pro Sendung
+
+Gebührenansatz
+je Einheit
+
+Minimalgebühr
+pro Sendung
+
+Maximalgebühr
+pro Sendung
+
+Herkunft: Europäische Gemeinschaft, Norwegen
+
+Fleisch von Tieren der Schaf- oder Ziegengattung, frisch, ge- 48.—
+kühlt oder gefroren
+Fleisch von Pferden, Eseln, Maultieren oder Mauleseln,
+48.—
+frisch, gekühlt oder gefroren
+Geniessbare Schlachtnebenprodukte von Tieren der Rind48.—
+vieh-, Schweine-, Schaf- oder Ziegengattung, von Pferden,
+Eseln, Maultieren oder Mauleseln, frisch, gekühlt oder gefroren
+Fleisch und geniessbare Schlachtnebenprodukte von Geflü- 48.—
+gel der Nr. 0105, frisch, gekühlt oder gefroren
+Anderes Fleisch und andere geniessbare Schlachtnebenpro- 48.—
+dukte, frisch, gekühlt oder gefroren
+Schweinespeck ohne magere Teile, Schweinefett und Geflü- 48.—
+gelfett, weder ausgeschmolzen noch anders ausgezogen,
+frisch, gekühlt, gefroren, gesalzen oder in Salzlake, getrocknet oder geräuchert
+Fleisch und geniessbare Schlachtnebenprodukte, gesalzen
+48.—
+oder in Salzlake, getrocknet oder geräuchert; geniessbares
+Mehl und Pulver von Fleisch oder Schlachtnebenprodukten
+Fische, frisch oder gekühlt, ausgenommen Filets und anderes 48.—
+Fischfleisch der Nr. 0304
+Fische, gefroren, ausgenommen Filets und anderes Fisch48.—
+fleisch der Nr. 0304
+Fischfilets und anderes Fischfleisch (auch zerkleinert),
+48.—
+frisch, gekühlt oder gefroren
+
+Bezeichnung der Ware
+
+916.472
+
+17
+
+1602. 2010/9089
+
+1601. 0011/0049
+
+ex 0506. 1000/9000
+ex 1502. 0091/0099
+
+ex 0504. 0031/0090
+
+ex 0307. 1000/9900
+
+0306. 1100/1900
+ex 0306. 2100/2900
+
+0305. 1000/6990
+
+Zolltarifnummer
+
+560.—
+
+560.—
+
+560.—
+560.—
+
+560.—
+
+560.—
+
+560.—
+
+560.—
+
+—.56
+
+—.56
+
+—.56
+—.56
+
+—.56
+
+—.56
+
+—.56
+
+—.56
+
+24.—
+
+24.—
+
+24.—
+24.—
+
+24.—
+
+24.—
+
+24.—
+
+24.—
+
+916.472
+
+4.—
+
+4.—
+
+4.—
+4.—
+
+4.—
+
+4.—
+
+4.—
+
+4.—
+
+Gebührenansatz
+je Einheit
+
+Herkunft: übrige Länder
+Minimalgebühr
+pro Sendung
+
+Gebührenansatz
+je Einheit
+
+Minimalgebühr
+pro Sendung
+
+Maximalgebühr
+pro Sendung
+
+Herkunft: Europäische Gemeinschaft, Norwegen
+
+Fische, getrocknet, gesalzen oder in Salzlake; Fische, geräu- 48.—
+chert, auch vor oder während des Räucherns gegart; Mehl,
+Pulver und Agglomerate in Form von Pellets, von Fischen,
+zur menschlichen Ernährung geeignet
+Krebstiere, auch ohne Panzer, frisch, gekühlt, gefroren, ge- 48.—
+trocknet, gesalzen oder in Salzlake; Krebstiere in ihrem Panzer, in Wasser oder Dampf gekocht, auch gekühlt, gefroren,
+getrocknet, gesalzen oder in Salzlake; Mehl, Pulver und Agglomerate in Form von Pellets, von Krebstieren, zur menschlichen Ernährung geeignet
+Weichtiere, auch ohne Schale, frisch, gekühlt, gefroren, ge- 48.—
+trocknet, gesalzen oder in Salzlake; wirbellose Wassertiere,
+andere als Krebs- und Weichtiere, frisch, gekühlt, gefroren,
+getrocknet, gesalzen oder in Salzlake; Mehl, Pulver und Agglomerate in Form von Pellets, von wirbellosen Wassertieren,
+andere als Krebstiere, zur menschlichen Ernährung geeignet
+Därme, Magen und Blasen von anderen Tieren als Fischen, 48.—
+ganz oder geteilt, als Wursthüllen bestimmt oder zur
+menschlichen Ernährung geeignet
+Knochen und dergleichen
+48.—
+Fette von Tieren der Rindvieh-, Schaf- oder Ziegengattung, 48.—
+roh (nicht ausgeschmolzen)
+Würste und ähnliche Erzeugnisse, aus Fleisch, Schlachtne- 48.—
+benprodukten oder Blut; Nahrungsmittelzubereitungen auf
+der Grundlage dieser Erzeugnisse
+Andere Zubereitungen und Konserven aus Fleisch, Schlacht- 48.—
+nebenprodukten oder Blut
+
+Bezeichnung der Ware
+
+Gebühren des Bundesamtes für Veterinärwesen
+
+Samen von Stieren
+Anderer tierischer Samen
+
+Unbefruchtete und befruchtete Eizellen (Embryonen) von
+Wirbeltieren
+
+0511. 1010/1090
+ex 0511. 9990
+
+ex
+
 18
+
+9990
+
+24.—
+
+24.—
+24.—
+
+24.—
+
+c. Samen, Embryonen, Eier
+Bruteier von Nutz- und Ziergeflügel
+
+ex 0407. 0010/0090
+
+ex 3002. 1000
+ex 4206. 9000
+
+ex 2104. 1000
+
+ex 1902. 2000
+
+1605. 1000/9000
+
+280.—
+
+280.—
+280.—
+
+280.—
+
+560.—
+560.—
+
+560.—
+
+560.—
+
+560.—
+
+560.—
+
+560.—
+
+—.04
+
+je Ei
+
+—.40
+—.40
+
+je 1000 Anwendungs-einheiten
+
+—.56
+
+—.56
+—.56
+
+—.56
+
+—.56
+
+—.56
+
+—.56
+
+—.56
+
+24.—
+
+24.—
+24.—
+
+24.—
+
+24.—
+24.—
+
+24.—
+
+24.—
+
+24.—
+
+24.—
+
+24.—
+
+916.472
+
+je Ei
+
+1.—
+
+10.—
+10.—
+
+je 1000 Anwendungs-einheiten
+
+20.—
+
+4.—
+4.—
+
+4.—
+
+4.—
+
+4.—
+
+4.—
+
+4.—
+
+Gebührenansatz
+je Einheit
+
+Herkunft: übrige Länder
+Minimalgebühr
+pro Sendung
+
+Gebührenansatz
+je Einheit
+
+Minimalgebühr
+pro Sendung
+
+Maximalgebühr
+pro Sendung
+
+Herkunft: Europäische Gemeinschaft, Norwegen
+
+ex 2103. 1000/2000,
+9000
+
+Bezeichnung der Ware
+
+Fischzubereitungen und Fischkonserven; Kaviar und Kavia- 48.—
+rersatz aus Fischeiern zubereitet
+Krebstiere, Weichtiere und andere wirbellose Wassertiere, 48.—
+zubereitet oder haltbar gemacht
+Teigwaren, gefüllt (auch gekocht oder in anderer Weise zu- 48.—
+bereitet), mit einem Gehalt an Fleisch von über
+20 Gewichtsprozent
+Zubereitungen zum Herstellen von Gewürzsaucen und zube- 48.—
+reitete Gewürzsaucen; zusammengesetzte Würzmittel: mit
+einem Gehalt an Fleisch von über 20 Gewichtsprozent
+Zubereitungen zum Herstellen von Suppen oder Brühen;
+48.—
+Suppen oder Brühen, zubereitet: mit einem Gehalt an Fleisch
+von über 20 Gewichtsprozent, ausgenommen Diät- und Kindernährmittel
+Tierisches Blutplasma
+48.—
+Waren aus Därmen, Goldschlägerhaut, Blasen oder Sehnen, 48.—
+als Wursthüllen bestimmt
+
+1604. 1100/3000
+
+Zolltarifnummer
+
+Landwirtschaft
+
+19
+
+ex 0508. 0010
+0508. 0091
+ex 0508. 0099
+ex 0511. 9110/9919
+
+0505. 9011
+ex 0506. 1000/9000
+
+ex 0504. 0010/0090
+
+24.—
+
+—
+—
+—
+—
+
+—
+—
+
+—
+
+—
+
+280.—
+
+—.25
+—.25
+—.25
+—.25
+
+—.25
+—.25
+
+—.25
+
+—.25
+
+—.40
+
+je 100 kg
+brutto
+
+24.—
+24.—
+24.—
+24.—
+
+24.—
+24.—
+
+24.—
+
+24.—
+
+24.—
+
+916.472
+
+—.25
+—.25
+—.25
+—.25
+
+—.25
+—.25
+
+—.25
+
+—.25
+
+20.—
+
+je 100 kg
+brutto
+
+Gebührenansatz
+je Einheit
+
+Herkunft: übrige Länder
+Minimalgebühr
+pro Sendung
+
+Gebührenansatz
+je Einheit
+
+Minimalgebühr
+pro Sendung
+
+Maximalgebühr
+pro Sendung
+
+Herkunft: Europäische Gemeinschaft, Norwegen
+
+d. Tierfutter, ohne Futter für Aquarientiere
+Schweinespeck ohne magere Teile, Schweinefett und Geflü- 24.—
+gelfett, weder ausgeschmolzen noch anders ausgezogen,
+frisch, gekühlt, gefroren, gesalzen oder in Salzlake, getrocknet oder geräuchert
+Därme, Blasen und Mägen von anderen Tieren als Fischen, 24.—
+ganz oder geteilt, roh
+Mehl und Abfälle von Federn oder Federteilen
+24.—
+Knochen und Stirnbeinzapfen, roh, entfettet, einfach bear- 24.—
+beitet (aber nicht zugeschnitten), mit Säure behandelt oder
+entleimt; Mehl und Abfälle dieser Stoffe
+Schrot, Mehl und Abfälle von Muschelschalen
+24.—
+Garnelenschalen, auch gemahlen
+24.—
+Muschelschalen
+24.—
+Waren tierischen Ursprungs, anderweit weder genannt noch 24.—
+inbegriffen; nichtlebende Tiere und Teile davon, der Tarifnummern 0101 bis 0105, andere Klauentiere, Federwild
+sowie Tiere des Kapitels 03 sowie Mäuse, Ratten und Teile
+davon
+
+Fischeier, zur menschlichen Ernährung nicht geeignet
+
+ex 0511. 9190
+
+ex 0209. 0011/0020
+
+Bezeichnung der Ware
+
+Zolltarifnummer
+
+Gebühren des Bundesamtes für Veterinärwesen
+
+20
+
+ex 0504. 0010/0090
+
+ex 2309. 1010/1099,
+9011/9020,
+9041/9090
+ex 3503. 0000
+ex 4205. 0090
+
+—
+
+Mehl, Pulver und Agglomerate in Form von Pellets, von
+Fleisch, Schlachtnebenprodukten, Fischen, Krebstieren,
+Weichtieren oder anderen wirbellosen Wassertieren, zur
+menschlichen Ernährung nicht geeignet; Grieben
+Tierfutter mit Bestandteilen tierischer Herkunft (andere als
+Milchbestandteile)
+—
+—
+
+—
+
+Rindergelatine
+24.—
+Kauspielzeug, aus ungegerbten Klauentierhäuten, ohne Zu- 24.—
+satzstoffe, für Hunde
+
+e. Verschiedene Stoffe. die Träger von
+Seuchenerregern sein können
+Rohe Erzeugnisse (ohne Hitzebehandlung), ausgenommen
+Pulver von Labmagen zur Käseherstellung
+
+24.—
+
+—
+
+24.—
+
+24.—
+
+—
+
+Fette und Öle und ihre Fraktionen (einschliesslich Schmalz- 24.—
+stearin, Schmalzöl, Oleostearin, Oleomargarin und Talgöl,
+Wollfett und daraus stammende Fettstoffe, einschliesslich
+Lanolin); Zubereitungen aus solchen Fetten, Ölen, Fraktionen und dergleichen; Rückstände aus der Verarbeitung von
+solchen Fetten, Ölen, Fraktionen und dergleichen
+
+1501. 0012/0013,
+0022/0023
+1502. 0011/0019
+1503. 0010
+1505. 0011, 0091
+ex 1506. 0011/0019
+ex 1516. 1010
+1517. 1010, 9010
+1518. 0098
+ex 1522. 0000
+2301. 1011/1019,
+2010
+
+—.25
+
+—.25
+—.25
+
+—.25
+
+—.25
+
+—.25
+
+24.—
+
+24.—
+24.—
+
+24.—
+
+24.—
+
+24.—
+
+916.472
+
+—.25
+
+—.25
+—.25
+
+—.25
+
+—.25
+
+—.25
+
+Gebührenansatz
+je Einheit
+
+Herkunft: übrige Länder
+Minimalgebühr
+pro Sendung
+
+Gebührenansatz
+je Einheit
+
+Minimalgebühr
+pro Sendung
+
+Maximalgebühr
+pro Sendung
+
+Herkunft: Europäische Gemeinschaft, Norwegen
+
+Bezeichnung der Ware
+
+Zolltarifnummer
+
+Landwirtschaft
+
+Bezeichnung der Ware
+
+21
+
+—.25
+
+—.25
+
+—.25
+20.—
+1000.—
+
+—
+
+—
+
+—
+—
+—
+
+24.—
+
+24.—
+
+24.—
+
+24.—
+
+24.—
+
+916.472
+
+1000.—
+
+20.—
+
+—.25
+
+—.25
+
+—.25
+
+Gebührenansatz
+je Einheit
+
+Herkunft: übrige Länder
+Minimalgebühr
+pro Sendung
+
+Gebührenansatz
+je Einheit
+
+Minimalgebühr
+pro Sendung
+
+Maximalgebühr
+pro Sendung
+
+Herkunft: Europäische Gemeinschaft, Norwegen
+
+Waren tierischen Ursprungs, anderweit weder genannt noch 24.—
+inbegriffen; nichtlebende Tiere und Teile davon, der Tarifnummern 0101 bis 0105 sowie andere Klauentiere und Federwild (nichtlebende und Teile davon, zu anderen als zu
+Futterzwecken), ausgenommen Mäuse, Ratten, Meerschweinchen, Goldhamster, Kanarienvögel und Teile davon
+ex 0502. 1000/9000 Rohe Häute, Felle, Borsten, Haare, Wolle, Knochen, Hufe, 24.—
+ex 0503. 0010/0090 Klauen, Hörner, Trophäen von Klauentieren und Tieren der
+ex 0505. 1010, 9019/ Pferdegattung sowie Vogelbälge, Federn
+9090
+ex 0506. 1000/9000
+ex 0507. 1000/9000
+ex 4101. 2000/9000
+ex 4102. 1000/2900
+ex 4103. 1000/9000
+ex 4301. 3000, 6000/
+9000
+ex 5101. 1100/1900
+ex 5102. 1100/2000
+ex 5103. 1000/3000
+ex 0510. 0000
+Tierische Stoffe, die zur Herstellung von Arzneiwaren ver- 24.—
+wendet werden
+ex 3002. 1000, 3000/ Immunbiologische Erzeugnisse zur Verwendung an Tieren 24.—
+9000
+ex 3002. 9000
+Tierpathogene Keime
+24.—
+
+ex 0511. 9990
+
+Zolltarifnummer
+
+Gebühren des Bundesamtes für Veterinärwesen
+
+22
+
+ex 1521. 9010/9020
+ex 4101. 2000/9000
+
+ex 1504. 3010/3099
+
+—
+
+Tierische Abfälle zur Entsorgung
+
+f. Warenkontrollen nach dem
+Artenschutz-Übereinkommen
+Fette und Öle und ihre Fraktionen von Walen, auch raffi24.—
+niert, aber nicht chemisch modifiziert (ausgenommen Medizinallebertran)
+Walrat (Spermaceti)
+24.—
+Rohe Häute und Felle von Tieren der Rindviehgattung oder 24.—
+von Pferden oder anderen Einhufern, ausgenommen solche
+von Haustieren
+
+24.—
+
+—
+
+Fette und Öle und ihre Fraktionen (einschliesslich Schmalz- 24.—
+stearin, Schmalzöl, Oleostearin, Oleomargarin und Talgöl,
+Wollfett und daraus stammende Fettstoffe, einschliesslich
+Lanolin); Zubereitungen aus solchen Fetten, Ölen, Fraktionen und dergleichen; Rückstände aus der Verarbeitung von
+solchen Fetten, Ölen, Fraktionen und dergleichen
+
+ex 1501. 0018/0019,
+0028/0029
+ex 1502. 0091/0099
+ex 1503. 0091/0099
+ex 1505. 0019, 0099
+ex 1506. 0091/0099
+ex 1516. 1091/1099
+ex 1517. 1061/1099,
+9061/9099
+ex 1518. 0099
+ex 1522. 0000
+ex 0502. 1000/9000
+ex 0504. 0039/0090
+ex 0505. 9019/9090
+ex 0506. 1000/9000
+ex 0507. 1000/9000
+ex 0508. 0010, 0099
+ex 0511. 9190, 9990
+
+—
+—
+
+—
+
+5.—
+5.—
+
+5.—
+
+—.25
+
+—.25
+
+24.—
+24.—
+
+24.—
+
+24.—
+
+24.—
+
+916.472
+
+5.—
+5.—
+
+5.—
+
+—.25
+
+—.25
+
+Gebührenansatz
+je Einheit
+
+Herkunft: übrige Länder
+Minimalgebühr
+pro Sendung
+
+Gebührenansatz
+je Einheit
+
+Minimalgebühr
+pro Sendung
+
+Maximalgebühr
+pro Sendung
+
+Herkunft: Europäische Gemeinschaft, Norwegen
+
+Bezeichnung der Ware
+
+Zolltarifnummer
+
+Landwirtschaft
+
+23
+
+53
+
+SR 453.1
+
+ex 4301. 6000/9000
+
+ex 4103. 1000/9000
+
+Rohe Häute und Felle von Schafen oder Lämmern, ausge24.—
+nommen solche von Haustieren
+Andere rohe Häute und Felle, ausgenommen solche von
+24.—
+Haustieren
+Rohe Pelzfelle, ausgenommen solche von Lämmern, Ziegen, 24.—
+Zickeln, Kaninchen, Nerzen, Waschbären, Nutria, Bisam,
+Bibern, Rotfüchsen, Farmfüchsen und europäischen
+Hirscharten
+Andere Waren, die nach der Kontrollverordnung vom
+24.—
+16. Juni 197553 im Rahmen des ArtenschutzÜbereinkommens grenztierärztlich untersucht werden müssen
+
+ex 4102. 1000/2900
+
+5.—
+
+13.—
+
+—
+
+5.—
+
+5.—
+
+—
+
+—
+
+—
+
+24.—
+
+24.—
+
+24.—
+
+24.—
+
+916.472
+
+13.—
+
+5.—
+
+5.—
+
+5.—
+
+Gebührenansatz
+je Einheit
+
+Herkunft: übrige Länder
+Minimalgebühr
+pro Sendung
+
+Gebührenansatz
+je Einheit
+
+Minimalgebühr
+pro Sendung
+
+Maximalgebühr
+pro Sendung
+
+Herkunft: Europäische Gemeinschaft, Norwegen
+
+Bezeichnung der Ware
+
+Zolltarifnummer
+
+Gebühren des Bundesamtes für Veterinärwesen
+
+916.472
+
+24
 
 Landwirtschaft
