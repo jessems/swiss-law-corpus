@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665"
 title: "Verordnung vom 26. Oktober 1995 über die Ausfuhrbeitragsansätze für landwirtschaftliche Grundstoffe"
 lang: "de"
-version: "2001-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665/20010701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4665_4665_4665-20010701-de-pdf-a.pdf"
+version: "2001-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665/20011001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4665_4665_4665-20011001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ für landwirtschaftliche Grundstoffe
 
 632.111.723.1
 
-vom 26. Oktober 1995 (Stand am 12. Juni 2001)
+vom 26. Oktober 1995 (Stand am 4. September 2001)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf Artikel 3 der Verordnung vom 18. Oktober 19951
@@ -38,9 +38,9 @@ ex
 2010/2090
 3020
 
-12.20
-29.40b
-259.20b
+13.20
+29.80b
+263.—b
 
 ex 0402.1000
 ex
@@ -54,12 +54,12 @@ ex
 ex
 9110/9910
 
-258.30
-350.10
-315.10c
-545.80
-121.20
-109.10c
+277.—
+397.80
+364.70c
+586.20
+137.70
+126.30c
 
 ex 0405.1011/1019
 ex
@@ -115,8 +115,8 @@ ex
 
 102.60
 102.60
-85.20e
-55.60f
+85.—e
+55.50f
 
 1701.1100
 1200
@@ -134,8 +134,8 @@ AS 1995 4665
 1
 SR 632.111.723
 2
-Fassung gemäss Ziff. I der V des EFD vom 30. Mai 2001, in Kraft seit 1. Juli 2001
-(AS 2001 1489).
+Fassung gemäss Ziff. I der V des EFD vom 22. Aug. 2001, in Kraft seit 1. Okt. 2001
+(AS 2001 2128).
 
 1
 
