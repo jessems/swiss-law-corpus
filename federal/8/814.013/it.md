@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1986/1254_1254_1254"
 title: "Ordinanza del 9 giugno 1986 sulle sostanze pericolose per l'ambiente (Ordinanza sulle sostanze, Osost)"
 short: "Osost"
 lang: "it"
-version: "2001-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/1254_1254_1254/20010301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1986-1254_1254_1254-20010301-it-pdf-a.pdf"
+version: "2001-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/1254_1254_1254/20011001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1986-1254_1254_1254-20011001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,15 +16,15 @@ sulle sostanze pericolose per l’ambiente
 814.013
 
 (Ordinanza sulle sostanze, Osost)
-del 9 giugno 1986 (Stato 6 marzo 2001)
+del 9 giugno 1986 (Stato 31 luglio 2001)
 
 Il Consiglio federale svizzero,
-visti gli articoli 26 capoverso 3, 29, 30a-30d, 32abis, 38 capoverso 3, 39 capoverso 1,
-41 capoverso 3, 41a capoverso 2, 44 capoversi 2 e 3, 46 capoversi 2 e 3, 48 e 63
-capoverso 2 della legge federale del 7 ottobre 19831 sulla protezione dell’ambiente
-(LPAmb);2
-e gli articoli 9 capoverso 2 lettera c, 27 capoverso 2 e 48 capoverso 2 della legge
-federale del 24 gennaio 19913 sulla protezione delle acque,4
+visti gli articoli 26 capoverso 3, 29, 30a–30d, 32abis, 38 capoverso 3, 39
+capoverso 1, 41 capoverso 3, 41a capoverso 2, 44 capoversi 2 e 3, 46
+capoversi 2 e 3, 48 e 63 capoverso 2 della legge federale del 7 ottobre 19831
+sulla protezione dell’ambiente (LPAmb);2
+e gli articoli 9 capoverso 2 lettera c, 27 capoverso 2 e 48 capoverso 2
+della legge federale del 24 gennaio 19913 sulla protezione delle acque,4
 ordina:
 
 Capitolo 1: Disposizioni generali
@@ -53,7 +53,9 @@ RU 1986 1254
 1
 RS 814.01
 2
-Nuovo testo del comma 1 giusta il n. II 9 dell’O del 2 feb. 2000 relativa alla LF sul coordinamento e la semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
+Nuovo testo del comma 1 giusta il n. II 9 dell’O del 2 feb. 2000 relativa alla LF sul
+coordinamento e la semplificazione delle procedure d’approvazione dei piani
+(RU 2000 703).
 3
 RS 814.20
 4
@@ -69,11 +71,8 @@ Nuovo testo giusta il n. I dell’O del 4 nov. 1998 (RU 1999 39 1362).
 Protezione dell’equilibrio ecologico
 
 b.6 l’utilizzazione delle sostanze, dei prodotti e degli oggetti che possono mettere in pericolo l’ambiente o, attraverso esso, l’uomo.
-2 La presente ordinanza vale per le sostanze radioattive solo se causano effetti bio-
-
-logici dovuti alle loro proprietà chimiche e non alle radiazioni emesse.
+2 La presente ordinanza vale per le sostanze radioattive solo se causano effetti biologici dovuti alle loro proprietà chimiche e non alle radiazioni emesse.
 3 Per la limitazione delle emissioni provenienti da impianti che inquinano l’aria vale
-
 l’ordinanza del 16 dicembre 19857 contro l’inquinamento atmosferico; per le acque
 di scarico vale l’ordinanza del 28 ottobre 19988 sulla protezione delle acque
 (OPAc).9
@@ -107,7 +106,6 @@ b.
 le miscele semplici che non sono state confezionate per un impiego determinato e che, in virtù di loro proprietà chimiche, provocano un effetto biologico diretto o indiretto.
 
 2 Sono considerate materie prime le sostanze naturali estratte dalla natura. Parificati
-
 alle materie prime sono i rifiuti che:
 
 6
@@ -151,6 +149,7 @@ le sostanze che sono fornite con un nome di fantasia, vale a dire non con il
 loro nome chimico o con la loro usuale designazione commerciale.
 
 4 Sono considerati oggetti quelli d’uso e di consumo finiti, prodotti industrialmente o
+
 artigianalmente che sono stati trattati con sostanze o prodotti o ne contengono come
 componente in modo tale che loro proprietà chimiche possono provocare un effetto
 biologico diretto o indiretto.
@@ -216,7 +215,7 @@ fabbricante.15
 14
 15
 
-Fonte di consultazione: Ufficio federale della protezione dell’ambiente
+Fonte di consultazione: Ufficio federale dell’ambiente, delle foreste e del paesaggio.
 Nuovo testo giusta il n. I dell’O del 4 nov. 1998 (RU 1999 39 1362).
 Nuovo testo giusta il n. I dell’O del 4 nov. 1998 (RU 1999 39 1362).
 Nuovo testo giusta il n. I dell’O del 4 nov. 1998 (RU 1999 39 1362).
@@ -351,9 +350,12 @@ compatibilità con l’ambiente.
 
 e presentarla insieme alla sua valutazione della sostanza in un rapporto (rapporto
 della compatibilità con l’ambiente).
-4 Se fra la sostanza esaminata e la sostanza destinata alla fornitura esistono differenze
+4 Se fra la sostanza esaminata e la sostanza destinata alla fornitura esistono diffe-
 
-nel grado di purezza o nella composizione, il fabbricante deve assicurarsi che il risultato della sua valutazione sia trasferibile alla sostanza che sarà fornita. Deve consegnare il risultato dei suoi accertamenti nel rapporto della compatibilità con l’ambiente.
+renze nel grado di purezza o nella composizione, il fabbricante deve assicurarsi che
+il risultato della sua valutazione sia trasferibile alla sostanza che sarà fornita. Deve
+consegnare il risultato dei suoi accertamenti nel rapporto della compatibilità con
+l’ambiente.
 
 19
 
@@ -373,7 +375,7 @@ Il fabbricante di una sostanza vecchia deve almeno:
 a.20 procurarsi i dati pertinenti e accessibili sulle proprietà di tale sostanza;
 b.
 
-... 21
+...21
 
 c.
 
@@ -450,8 +452,7 @@ Sostanze pericolose
 
 3 Se produce egli stesso la sostanza utilizzata nella fabbricazione di un prodotto o di
 
-un oggetto, il fabbricante deve valutare detta sostanza conformemente agli articoli
-13, 14 o 15.
+un oggetto, il fabbricante deve valutare detta sostanza conformemente agli articoli 13, 14 o 15.
 4 Se c’è motivo di ritenere che l’azione combinata di più sostanze sia sensibilmente
 più deleteria per l’ambiente o, attraverso esso, per l’uomo. il fabbricante deve procedere ai necessari accertamenti.
 
@@ -507,18 +508,12 @@ Dichiarazione delle sostanze
 
 delle foreste e del paesaggio26 (Ufficio federale) il risultato del controllo autonomo
 delle:
+a.
 
 26
 
-a.
-
 sostanze nuove, prima di fornirle come tali o come componenti di prodotti
 od oggetti;
-
-b.
-
-vecchie sostanze, per le quali, su ordine del Dipartimento, ha proceduto ad
-accertamenti supplementari o alla valutazione secondo l’articolo 13 (art. 15);
 
 Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
 
@@ -526,9 +521,14 @@ Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
 
 814.013
 
-c.
-
 Protezione dell’equilibrio ecologico
+
+b.
+
+vecchie sostanze, per le quali, su ordine del Dipartimento, ha proceduto ad
+accertamenti supplementari o alla valutazione secondo l’articolo 13 (art. 15);
+
+c.
 
 sostanze già dichiarate. ma che è tenuto a valutare nuovamente (art. 18).
 
@@ -563,20 +563,18 @@ campioni della sostanza;
 
 d.28 le indicazioni che figurano sull’imballaggio nonché il materiale pubblicitario
 disponibile.
-5 Per le sostanze nuove o per quelle che devono essere sottoposte a nuova valutazione, che fornisce esclusivamente per l’impiego nella ricerca e nello sviluppo in quantità non superiori a una tonnellata all’anno, il fabbricante deve presentare unicamente le indicazioni che figurano sull’imballaggio.29 In casi giustificati, l’Ufficio
-federale può chiedere la documentazione completa.
+5 Per le sostanze nuove o per quelle che devono essere sottoposte a nuova valutazione, che fornisce esclusivamente per l’impiego nella ricerca e nello sviluppo in quantità non superiori a una tonnellata all’anno, il fabbricante deve presentare unicamente le indicazioni che figurano sull’imballaggio.29 In casi giustificati, l’Ufficio federale può chiedere la documentazione completa.
 
 Art. 20
 
 Sostanze non assoggettate all’obbligo di dichiarazione
 
-1 La dichiarazione non è necessaria per le sostanze nuove o per quelle da sottoporre a
+1 La dichiarazione non è necessaria per le sostanze nuove o per quelle da sottoporre
 
-nuova valutazione che:
-a. 30 di per sé o in quanto componenti di un prodotto o di un oggetto, già sottostanno all’obbligo d’autorizzazione in virtù dell’articolo 22 della presente
+a nuova valutazione che:
+a.30 di per sé o in quanto componenti di un prodotto o di un oggetto, già sottostanno all’obbligo d’autorizzazione in virtù dell’articolo 22 della presente
 ordinanza, in virtù dell’ordinanza del 10 gennaio 200131 sui concimi,
-dell’ordinanza del 26 gennaio 199432 sugli alimenti per animali o
-dell’ordinanza del 23 giugno 199933 sui prodotti fitosanitari34;
+dell’ordinanza del 26 gennaio 199432 sugli alimenti per animali o dell’ordinanza del 23 giugno 199933 sui prodotti fitosanitari34;
 
 27
 28
@@ -594,7 +592,7 @@ Nuovo testo giusta il n. I dell’O del 4 nov. 1998 (RU 1999 39 1362).
 Nuovo testo giusta il n. I dell’O del 4 nov. 1998 (RU 1999 39 1362).
 Nuovo testo giusta il n. I dell’O del 4 nov. 1998 (RU 1999 39 1362).
 Nuovo testo giusta il n. I dell’O del 26 gen. 1994 (RU 1994 678).
-RS 916.171. Nuova espressione giusta il n. 2 dell'all. all'O del 10 gen. 2001 sui concimi,
+RS 916.171. Nuova espressione giusta il n. 2 dell’all. all’O del 10 gen. 2001 sui concimi,
 in vigore dal 1° mar. 2001 (RS 916.171). Di detta modificazione è stato tenuto conto in
 tutto il presente testo.
 [RU 1994 708, 1999 303 n. I 18. RU 1999 1780 art. 29]. Vedi ora l’O del 26. mag. 1999
@@ -616,7 +614,7 @@ sono impiegate esclusivamente in prodotti farmaceutici;
 d.
 
 sono prodotti di polimerizzazione, di policondensazione o di poliaddizione
-superiore. costituiti per meno del 2% del peso da un monomero in forma legata considerato come sostanza nuova o composti dai soli elementi carbonio,
+superiore. costituiti per meno del 2 % del peso da un monomero in forma legata considerato come sostanza nuova o composti dai soli elementi carbonio,
 idrogeno, ossigeno e azoto;
 
 e.
@@ -637,56 +635,34 @@ Art. 21
 Dichiarazione dei prodotti e degli oggetti
 
 1 Prima di fornirli, il fabbricante deve dichiarare i seguenti prodotti e oggetti:
-
 Prodotto, oggetto
 
-a.
-
-... 37
-
-b.
-
-... 38
-
-Ufficio di dichiarazione
-
-....
-...
-
-c.39 i seguenti concimi40 nella misura in cui non Ufficio federale dell’agricoltura41
-vengono impiegati in agricoltura:
-1. composto proveniente da impianti che
-lavorano annualmente più di 100 t di
-materiale compostabile;
+a. e b. ...37
+c.38 i seguenti concimi39 nella
+misura in cui non vengono
+impiegati in agricoltura:
+1. composto proveniente da impianti che lavorano annualmente più di 100 t di materiale compostabile;
 2. prodotti ottenuti da scarti animali;
-3.
 
 35
 36
 37
 38
 39
+
 40
 
-41
+Ufficio di dichiarazione
 
-4.
+Ufficio federale dell’agricoltura40
+(UFAG)
 
-fanghi di depurazione provenienti da
-impianti centrali di depurazione e impiegati direttamente come fertilizzante
-o aggiunti al composto (fango di depurazione);
-concimi minerali;
-
-5.
-
-additivi per fertilizzanti;
-
-Nuovo testo giusta l’art. 440 n. 2 dell’O del 1° mar. 1995 sulle derrate alimentari, in vigore dal 1° lug. 1995 (RS 817.02).
+Nuovo testo giusta l’art. 440 n. 2 dell’O del 1° mar. 1995 sulle derrate alimentari,
+in vigore dal 1° lug. 1995 (RS 817.02).
 RS 817.02
-Abrogata dal n. I dell’O del 4 nov. 1998 (RU 1999 39 1362).
-Abrogata dal n. I dell’O del 4 nov. 1998 (RU 1999 39 1362).
+Abrogato dal n. I dell’O del 4 nov. 1998 (RU 1999 39 1362).
 Nuovo testo giusta il n. I dell’O del 16 set. 1992 (RU 1992 1749).
-Nuova espressione giusta il n. 2 dell'all. all'O del 10 gen. 2001 sui concimi, in vigore dal
+Nuova espressione giusta il n. 2 dell’all. all’O del 10 gen. 2001 sui concimi, in vigore dal
 1° mar. 2001 (RS 916.171). Di detta modificazione è stato tenuto conto in tutto il
 presente testo.
 Nuovo testo giusta il n. 2 dell’all. 5 dell’O del 28 nov. 1998 sulla protezione delle acque,
@@ -700,25 +676,29 @@ Protezione dell’equilibrio ecologico
 
 Prodotto, oggetto
 
+3.
+
+4.
+5.
 6.
+7.
+8.
 
 Ufficio di dichiarazione
 
+fanghi di depurazione provenienti da impianti centrali di
+depurazione e impiegati direttamente come fertilizzante o
+aggiunti al composto (fango
+di depurazione);
+concimi minerali;
+additivi per fertilizzanti;
 prodotti compostanti;
-
-7.
-
 prodotti per rettificare il terreno;
+prodotti che influiscono sui
+processi biologici dei terreni.
 
-8.
-
-prodotti che influiscono sui processi
-biologici dei terreni.
-
-1bis I prodotti secondo il capoverso 1 lettera c che in virtù dell’ordinanza del 10 gen-
-
-naio 200142 sui concimi non sottostanno all’obbligo di dichiarazione possono essere
-forniti senza dichiarazione.43
+1bis I prodotti secondo il capoverso 1 lettera c che in virtù dell’ordinanza del 10 gennaio 200141 sui concimi non sottostanno all’obbligo di dichiarazione possono essere
+forniti senza dichiarazione.42
 2 Nella dichiarazione il fabbricante deve indicare:
 
 a.
@@ -740,10 +720,10 @@ a.
 
 campioni del prodotto o dell’oggetto;
 
-b.44 le indicazioni che figurano sull’imballaggio, le istruzioni per l’uso nonché
+b.43 le indicazioni che figurano sull’imballaggio, le istruzioni per l’uso nonché
 l’eventuale scheda di dati di sicurezza e il materiale pubblicitario disponibile;
 4 La procedura di dichiarazione dei prodotti ai sensi del capoverso 1 lettera c è retta
-dall’ordinanza del 10 gennaio 2001 sui concimi.45
+dall’ordinanza del 10 gennaio 2001 sui concimi.44
 
 Art. 22
 
@@ -752,28 +732,11 @@ Autorizzazione di messa in commercio
 1 Il fabbricante può fornire i seguenti prodotti e oggetti solo se è titolare di un’auto-
 
 rizzazione di messa in commercio:
-Prodotto, oggetto
 
-a. Prodotti per la protezione del legno
-b.46 Prodotti fitosanitari47
-c.48 Vernici antivegetative
-(«Antifoulings»)
-
-Autorità che rilascia l’autorizzazione
-
-Ufficio federale
-Ufficio federale
-Ufficio federale
-
-2 Insieme alla domanda d’autorizzazione, il fabbricante deve fornire:49
+41
 42
 43
 44
-45
-46
-47
-48
-49
 
 10
 
@@ -782,31 +745,44 @@ Introdotto dal n. I dell’O del 16 set. 1992 (RU 1992 1749). Nuovo testo giusta
 dell’O del 26 gen. 1994 (RU 1994 678).
 Nuovo testo giusta il n. I dell’O del 4 nov. 1998 (RU 1999 39 1362).
 Nuovo testo giusta il n. I dell’O del 26 gen. 1994 (RU 1994 678).
-Nuovo testo giusta il n. II 1 dell’O del 29 gen. 1997, in vigore dal 1° mar. 1997 (RU 1997
-697).
-Nuova espressione giusta l’all. 2 n. 3 dell’O del 23 giu. 1999, in vigore dal 1° ago. 1999
-(RS 916.161). È stato tenuto conto di detta mod. in tutto il presente testo.
-Introdotta dal n. I dell’O dell’11 mag. 1988, in vigore dal 1° lug. 1988 (RU 1988 911).
-Nuovo testo giusta il n. I dell’O del 4 nov. 1998 (RU 1999 39 1362).
-
-Sostanze pericolose
 
 814.013
 
+Sostanze pericolose
+
+Prodotto, oggetto
+
 a.
 
-il nome con il quale intende fornire il prodotto o l’oggetto;.
+Autorità che rilascia l’autorizzazione
+
+Prodotti per la protezione del legno Ufficio federale
+
+b.45 Prodotti fitosanitari 46
+
+UFAG
+
+c.47 Vernici antivegetative
+(«Antifoulings»)
+
+Ufficio federale
+
+2 Insieme alla domanda d’autorizzazione, il fabbricante deve fornire:48
+
+a.
+
+il nome con il quale intende fornire il prodotto o l’oggetto;
 
 b.
 
 i dati completi sulla composizione e sulle proprietà del prodotto e dell’oggetto, sulle proprietà delle sostanze attive e di altri componenti significanti
 per l’ambiente come pure sugli impieghi e i modi di eliminazione previsti;
 
-c.50 la prova che le sostanze contenute sono idonee agli impieghi indicati sull’imballaggio e che, in caso di impiego e modi di eliminazione conformi alle indicazioni, esse non possono mettere in pericolo né l’ambiente né, attraverso
+c.49 la prova che le sostanze contenute sono idonee agli impieghi indicati sull’imballaggio e che, in caso di impiego e modi di eliminazione conformi alle indicazioni, esse non possono mettere in pericolo né l’ambiente né, attraverso
 esso, l’uomo;
-d.51 le indicazioni che figurano sull’imballaggio, le istruzioni per l’uso nonché
+d.50 le indicazioni che figurano sull’imballaggio, le istruzioni per l’uso nonché
 l’eventuale scheda di dati di sicurezza e il materiale pubblicitario disponibile;
-e.52 le schede di dati di sicurezza delle sostanze contenute, se sono prescritte (art.
+e.51 le schede di dati di sicurezza delle sostanze contenute, se sono prescritte (art.
 35 cpv. 2).
 3 Su richiesta dell’autorità che rilascia l’autorizzazione, il fabbricante è tenuto a pre-
 
@@ -823,31 +799,32 @@ c.
 
 campioni del prodotto o dell’oggetto;
 
-d.53 le indicazioni che figurano sull’imballaggio, le istruzioni per l’uso nonché
+d.52 le indicazioni che figurano sull’imballaggio, le istruzioni per l’uso nonché
 l’eventuale scheda di dati di sicurezza e il materiale pubblicitario disponibile;
-e.54 le schede di dati di sicurezza delle sostanze contenute, se sono prescritte (art.
-35 cpv. 2).
-4 Se i documenti presentati non sono sufficienti, l’autorità che rilascia l’autorizzazione può esigere che il fabbricante proceda ad esperimenti. prove e valutazioni supplementari e gliene comunichi i risultati.
-5 L’Ufficio federale, con l’approvazione della Stazione federale di ricerche d’economia e di genio rurale di Tänikon, accorda l’autorizzazione a mettere in commercio i
-prodotti per la protezione del legno destinati ad essere impiegati come rivestimento o
-verniciature nelle stalle, nelle dispense del latte e nei depositi di foraggio.
-6 L’autorità che rilascia l’autorizzazione può, con l’approvazione dell’Ufficio federale, esimere dall’obbligo d’autorizzazione determinati prodotti e oggetti, se sono forniti in quantità irrilevanti o solo per impieghi di minore importanza.
-7 L’autorizzazione di mettere in commercio i prodotti fitosanitari (cpv. 1 lett. b) destinati ad uso agricolo è integrata al controllo secondo gli articoli 158, 160, 161 e
-164 della legge sull’agricoltura55. La procedura è retta dall’ordinanza sui prodotti
+e.53 le schede di dati di sicurezza delle sostanze contenute, se sono prescritte
+(art. 35 cpv. 2).
 
+45
+46
+47
+48
+49
 50
 51
 52
 53
-54
-55
 
+Nuovo testo giusta il n. II dell’O del 29 gen. 1997, in vigoro dal 1° mar. 1997
+(RU 1997 697).
+Nouva espressione giusta l’all. 2 n. 3 dell’O del 23 giu. 1999, in vigore dal 1° ago. 1999
+(RS 916.161). È stato tenuto conto di detta mod. in tutto il presente testo.
+Introdotta dal n. I dell’O del 4 nov. 1998 (RU 1999 39 1362).
+Nuovo testo giusta il n. I dell’O del 4 nov. 1998 (RU 1999 39 1362).
 Nuovo testo giusta il n. I dell’O del 4 nov. 1998 (RU 1999 39 1362).
 Nuovo testo giusta il n. I dell’O del 4 nov. 1998 (RU 1999 39 1362).
 Nuovo testo giusta il n. I dell’O del 4 nov. 1998 (RU 1999 39 1362).
 Nuovo testo giusta il n. I dell’O del 4 nov. 1998 (RU 1999 39 1362).
 Introdotta dal n. I dell’O del 4 nov. 1998 (RU 1999 39 1362).
-RS 910.1
 
 11
 
@@ -855,7 +832,15 @@ RS 910.1
 
 Protezione dell’equilibrio ecologico
 
-fitosanitari del 23 giugno 199956.57 Per la valutazione della compatibilità con l’ambiente, il fabbricante deve fornire i dati secondo i capoversi 2 a 4 del presente articolo.
+4 Se i documenti presentati non sono sufficienti, l’autorità che rilascia l’autorizzazione può esigere che il fabbricante proceda ad esperimenti. prove e valutazioni supplementari e gliene comunichi i risultati.
+5 L’Ufficio federale, con l’approvazione della Stazione federale di ricerche d’economia e di genio rurale di Tänikon, accorda l’autorizzazione a mettere in commercio i
+prodotti per la protezione del legno destinati ad essere impiegati come rivestimento o
+verniciature nelle stalle, nelle dispense del latte e nei depositi di foraggio.
+6 L’autorità che rilascia l’autorizzazione può, con l’approvazione dell’Ufficio federale, esimere dall’obbligo d’autorizzazione determinati prodotti e oggetti, se sono forniti in quantità irrilevanti o solo per impieghi di minore importanza.
+7 L’autorizzazione di mettere in commercio i prodotti fitosanitari (cpv. 1 lett. b) destinati ad uso agricolo è integrata al controllo secondo gli articoli 158, 160, 161 e
+164 della legge sull’agricoltura54. La procedura è retta dall’ordinanza sui prodotti
+fitosanitari del 23 giugno 199955.56 Per la valutazione della compatibilità con l’ambiente, il fabbricante deve fornire i dati secondo i capoversi 2 a 4 del presente articolo.
+
 Art. 23
 
 Domicilio, succursale
@@ -881,6 +866,12 @@ commercio.
 2 L’ufficio di dichiarazione o l’autorità che rilascia l’autorizzazione può rinunciare ai
 dati del fabbricante successivo alla condizione che questi provi che:
 
+54
+55
+56
+
+12
+
 a.
 
 il fabbricante precedente lo autorizza a far uso dei suoi dati, o
@@ -889,9 +880,17 @@ b.
 
 sulla base di altri dati, si tratta della stessa identica sostanza, prodotto o oggetto.
 
-3 L’ufficio di dichiarazione o l’autorità che rilascia l’autorizzazione tiene conto d’uf-
+RS 910.1
+RS 916.161
+Nuovo testo della prima e seconda frase giusta l’all. 2 n. 3 dell’O del 23 giu. 1999,
+in vigore dal 1° ago. 1999 (RS 916.161).
 
-ficio dei fatti generalmente noti circa la sostanza, il prodotto o l’oggetto.
+Sostanze pericolose
+
+814.013
+
+3 L’ufficio di dichiarazione o l’autorità che rilascia l’autorizzazione tiene conto d’ufficio dei fatti generalmente noti circa la sostanza, il prodotto o l’oggetto.
+
 Art. 26
 
 Forma
@@ -904,27 +903,14 @@ Tutela del segreto d’affari
 Chi presenta la dichiarazione o la domanda di autorizzazione di messa in commercio.
 se, per motivi di tutela del segreto, non è a conoscenza di determinati dati, deve far
 in modo che il suo fornitore li presenti direttamente all’ufficio di dichiarazione o all’autorità che rilascia l’autorizzazione.
-
-56
-57
-
-12
-
-RS 916.161
-Nuovo testo della prima e seconda frase giusta l’all. 2 n. 3 dell’O del 23 giu. 1999, in vigore dal 1° ago. 1999 (RS 916.161).
-
-Sostanze pericolose
-
 Art. 28
-
-814.013
 
 Contenuto dell’autorizzazione di messa in commercio
 
 1 L’autorità rilascia l’autorizzazione di messa in commercio solo per impieghi deter-
 
 minati.
-2 Definisce nell’autorizzazione le indicazioni minime che devono figurare sull’imballaggio e nelle istruzioni per l’uso.58
+2 Definisce nell’autorizzazione le indicazioni minime che devono figurare sull’imballaggio e nelle istruzioni per l’uso.57
 3 Può limitare la durata di validità dell’autorizzazione di messa in commercio.
 
 Art. 29
@@ -955,12 +941,19 @@ Art. 30
 Modificazione e ritiro dell’autorizzazione di messa in commercio
 
 L’autorità subordina l’autorizzazione di messa in commercio a ulteriori oneri, la vincola a nuove condizioni. la limita nel tempo o la ritira, se:
-
-58
-
 a.
 
+57
+
 l’aveva accordata sulla base di dati fallaci da parte del fabbricante;
+
+Nuovo testo giusta il n. I dell’O del 4 nov. 1998 (RU 1999 39 1362).
+
+13
+
+814.013
+
+Protezione dell’equilibrio ecologico
 
 b.
 
@@ -975,20 +968,14 @@ d.
 
 esperienze scientifiche o pratiche in Svizzera dimostrano che, tutto considerato, nuove sostanze servono altrettanto bene allo scopo perseguito, pur essendo nettamente meno inquinanti.
 
-Nuovo testo giusta il n. I dell’O del 4 nov. 1998 (RU 1999 39 1362).
-
-13
-
-814.013
-
-Protezione dell’equilibrio ecologico
-
 Sezione 4: Svolgimento delle indagini
-Requisiti per esami e ricerche59
+Requisiti per esami e ricerche58
 
 Art. 31
 
-1 Il fabbricante deve garantire che il programma degli esami, lo svolgimento dei singoli esami e i metodi impiegati come pure la valutazione dei risultati degli esami corrispondono ai livelli attuali della scienza e della tecnica.
+1 Il fabbricante deve garantire che il programma degli esami, lo svolgimento dei sin-
+
+goli esami e i metodi impiegati come pure la valutazione dei risultati degli esami corrispondono ai livelli attuali della scienza e della tecnica.
 2 Chi, nell’ambito di una procedura di dichiarazione o di autorizzazione di messa in
 commercio, presenta a un’autorità i risultati di esami che sono stati eseguiti in laboratorio o in condizioni esterne al fine di acquisire dati sulle proprietà o sulla sicurezza di sostanze o prodotti, deve:
 
@@ -1001,7 +988,7 @@ b.
 
 presentare un elenco o un attestato delle autorità competenti, nazionali o
 estere, dal quale risulti che le installazioni nelle quali sono stati eseguiti gli
-esami rispettano i principi delle buone prassi di laboratorio.60
+esami rispettano i principi delle buone prassi di laboratorio.59
 
 3 Il capoverso 2 non si applica:
 
@@ -1011,9 +998,9 @@ agli esami di fertilizzanti soggetti a dichiarazione giusta l’articolo 21 capo
 
 b.
 
-agli esami dell’efficacia.61
+agli esami dell’efficacia.60
 
-Art. 3262
+Art. 3261
 
 Requisiti per le installazioni per le prove
 
@@ -1022,6 +1009,23 @@ Requisiti per le installazioni per le prove
 guiti esami in conformità ai principi delle buone prassi di laboratorio e che desidera
 essere iscritta con queste sue installazioni nell’elenco nazionale e ottenere un attestato deve farne richiesta all’Ufficio federale. L’iscrizione nell’elenco e la consegna
 dell’attestato vengono effettuate dopo che l’Ufficio federale ha controllato e confermato che le installazioni per le prove rispettano tali principi.
+
+58
+59
+60
+61
+
+14
+
+Nuovo testo giusta il n. I dell’O del 4 nov. 1998 (RU 1999 39 1362).
+Introdotto dal n. I dell’O del 4 nov. 1998 (RU 1999 39 1362).
+Introdotto dal n. I dell’O del 4 nov. 1998 (RU 1999 39 1362).
+Nuovo testo giusta il n. I dell’O del 4 nov. 1998 (RU 1999 39 1362).
+
+Sostanze pericolose
+
+814.013
+
 2 L’azienda deve informare immediatamente l’Ufficio federale se:
 
 a.
@@ -1036,13 +1040,6 @@ prassi di laboratorio.
 3 Il Dipartimento federale dell’interno (DFI), d’intesa con il Dipartimento e tenendo
 conto delle prescrizioni armonizzate a livello internazionale, disciplina:
 
-59
-60
-61
-62
-
-14
-
 a.
 
 i principi delle buone prassi di laboratorio;
@@ -1051,16 +1048,7 @@ b.
 
 le procedure per controllare il rispetto di tali principi;
 
-Nuovo testo giusta il n. I dell’O del 4 nov. 1998 (RU 1999 39 1362).
-Introdotto dal n. I dell’O del 4 nov. 1998 (RU 1999 39 1362).
-Introdotto dal n. I dell’O del 4 nov. 1998 (RU 1999 39 1362).
-Nuovo testo giusta il n. I dell’O del 4 nov. 1998 (RU 1999 39 1362).
-
-Sostanze pericolose
-
 c.
-
-814.013
 
 l’informazione sugli esiti dei controlli, segnatamente la loro iscrizione in un
 registro nazionale pubblico, il quale non deve contenere dati confidenziali,
@@ -1074,7 +1062,7 @@ Istruzioni dell’Ufficio federale
 
 Se necessario, l’Ufficio federale pubblica istruzioni sul controllo autonomo, sulla
 valutazione della compatibilità con l’ambiente nonché sulla redazione delle indicazioni che devono figurare sull’imballaggio, delle istruzioni per l’uso e della scheda
-di dati di sicurezza.63 Sente dapprima la commissione di esperti (art. 66) e le cerchie
+di dati di sicurezza.62 Sente dapprima la commissione di esperti (art. 66) e le cerchie
 interessate.
 Art. 34
 
@@ -1085,18 +1073,31 @@ Aggiornamento e conservazione dei documenti
 aggiornare i documenti disponibili completandoli con nuovi dati significanti sotto il
 profilo ecologico.
 2 Il fabbricante deve conservare, per almeno 10 anni dall’ultima fornitura, insieme al
+
 risultato, anche i documenti più importanti che hanno servito alla valutazione o
 provvedere perché siano disponibili. L’obbligo di conservare campioni e reperti dura
 fintanto che il loro stato ne permette la valutazione.
 
 Sezione 5: Informazione dell’acquirente.
-Art. 3564
+Art. 3563
 
 Principio
 
 1 Il fabbricante che intende fornire sostanze, prodotti o oggetti deve indicare il nome
 
 commerciale e il proprio nome sull’imballaggio o su un’etichetta apposta sull’imballaggio o sull’oggetto. Nel caso di prodotti deve aggiungere l’impiego per il quale
+62
+63
+
+Nuovo testo giusta il n. I dell’O del 4 nov. 1998 (RU 1999 39 1362).
+Nuovo testo giusta il n. I dell’O del 4 nov. 1998 (RU 1999 39 1362).
+
+15
+
+814.013
+
+Protezione dell’equilibrio ecologico
+
 sono destinati e le istruzioni per l’uso (art. 37). Se si tratta di prodotti soggetti ad
 autorizzazione, deve indicare anche il numero d’iscrizione a registro nonché il tenore
 e la denominazione delle sostanze attive.
@@ -1113,18 +1114,6 @@ se necessario, fornire una scheda di dati di sicurezza (art. 38).
 3 Nel caso di prodotti per i quali si prevedono utilizzazioni o modi di eliminazione
 
 che possono mettere in pericolo l’ambiente, il fabbricante deve indicare sull’imballaggio o su un’etichetta apposta sull’imballaggio i pericoli per l’ambiente e le misure
-63
-64
-
-Nuovo testo giusta il n. I dell’O del 4 nov. 1998 (RU 1999 39 1362).
-Nuovo testo giusta il n. I dell’O del 4 nov. 1998 (RU 1999 39 1362).
-
-15
-
-814.013
-
-Protezione dell’equilibrio ecologico
-
 protettive; tali indicazioni devono essere redatte in almeno due lingue ufficiali ed essere chiare e ben leggibili.
 4 Sull’imballaggio delle sostanze, dei prodotti o degli oggetti, il fabbricante può ag-
 
@@ -1139,7 +1128,7 @@ disposizioni sull’informazione dell’acquirente.
 
 delle sostanze, dei prodotti e degli oggetti sono considerate adempite se gli imballaggi interni sono etichettati conformemente alle stesse e quelli esterni (imballaggi
 per il trasporto) conformemente alle disposizioni dell’articolo 2 capoverso 4.
-Art. 3665
+Art. 3664
 
 Etichettatura di sostanze pericolose per l’ambiente
 
@@ -1163,7 +1152,18 @@ in almeno due lingue ufficiali, le diciture standard per indicare rischi specifi
 le indicazioni figurano su un’etichetta, questa deve essere apposta almeno su un lato
 dell’imballaggio e aderirvi fortemente, in modo che le indicazioni possano essere
 lette orizzontalmente quando l’imballaggio è posato in modo normale.
-3 Il capoverso 1 non si applica ai cosmetici giusta l’ordinanza del 1° marzo 199566
+
+64
+
+16
+
+Nuovo testo giusta il n. I dell’O del 4 nov. 1998 (RU 1999 39 1362).
+
+Sostanze pericolose
+
+814.013
+
+3 Il capoverso 1 non si applica ai cosmetici giusta l’ordinanza del 1° marzo 199565
 
 sugli oggetti d’uso e neppure agli agenti terapeutici.
 Art. 37
@@ -1171,11 +1171,6 @@ Art. 37
 Istruzioni per l’uso
 
 1 Le istruzioni per l’uso devono comportare segnatamente:
-
-65
-66
-
-16
 
 a.
 
@@ -1185,13 +1180,6 @@ b.
 
 indicazioni sull’immagazzinamento, sulla neutralizzazione e sull’eliminazione.
 
-Nuovo testo giusta il n. I dell’O del 4 nov. 1998 (RU 1999 39 1362).
-RS 817.04
-
-Sostanze pericolose
-
-814.013
-
 2 Le norme per il dosaggio devono indicare la quantità necessaria e sufficiente per
 
 ottenere l’effetto voluto. Se nell’uso, in casi isolati. il giusto dosaggio dipende da
@@ -1199,8 +1187,8 @@ circostanze particolari, le norme per il dosaggio devono menzionarlo e indicare 
 quantità massime e minime ammesse.
 3 Le indicazioni possono figurare direttamente sull’imballaggio o su un foglio alle-
 
-gato. Devono essere ben leggibili e redatte in almeno due lingue ufficiali.67
-Art. 3868
+gato. Devono essere ben leggibili e redatte in almeno due lingue ufficiali.66
+Art. 3867
 
 Scheda di dati di sicurezza
 
@@ -1218,13 +1206,29 @@ sicurezza i cui contenuti hanno subito modifiche importanti.
 4 La scheda di dati di sicurezza deve contenere le indicazioni necessarie per la prote-
 
 zione dell’ambiente. Contiene parimenti le indicazioni necessarie per la protezione
-della vita e della salute ai sensi dell’articolo 48b dell’ordinanza del 19 marzo 198369
+della vita e della salute ai sensi dell’articolo 48b dell’ordinanza del 19 marzo 198368
 sui veleni.
 5 Il DFI, d’intesa con il Dipartimento, definisce le indicazioni necessarie e la forma
 della scheda di dati di sicurezza. Tiene conto delle prescrizioni armonizzate a livello
 internazionale.
 
+65
+66
+67
+68
+
+RS 817.04
+Nuovo testo giusta il n. I dell’O del 4 nov. 1998 (RU 1999 39 1362).
+Nuovo testo giusta il n. I dell’O del 4 nov. 1998 (RU 1999 39 1362).
+RS 813.01
+
+17
+
+814.013
+
 Art. 39
+
+Protezione dell’equilibrio ecologico
 
 Pubblicità
 
@@ -1235,25 +1239,9 @@ trarre in inganno circa la compatibilità con l’ambiente o minimizzare i peric
 affermazioni non meglio precisate quali «degradabile», «ecologicamente innocuo»,
 «ecologico», «innocuo per le acque».
 2 È vietato fare pubblicità a sostanze classificate pericolose per l’ambiente giusta
-l’allegato 1.1 senza richiamare nel contempo l’attenzione sulla loro classificazione.70
+l’allegato 1.1 senza richiamare nel contempo l’attenzione sulla loro classificazione.69
 
-67
-68
-69
-70
-
-Nuovo testo giusta il n. I dell’O del 4 nov. 1998 (RU 1999 39 1362).
-Nuovo testo giusta il n. I dell’O del 4 nov. 1998 (RU 1999 39 1362).
-RS 813.01
-Introdotto dal n. I dell’O del 4 nov. 1998 (RU 1999 39 1362).
-
-17
-
-814.013
-
-Art. 4071
-
-Protezione dell’equilibrio ecologico
+Art. 4070
 
 Informazione dell’acquirente all’estero
 
@@ -1290,7 +1278,20 @@ Principio
 
 Il commerciante può propagandare o offrire sostanze, prodotti o oggetti solo per gli
 impieghi e i modi di eliminazione indicati dal fabbricante.
-Art. 42a72
+
+69
+70
+
+18
+
+Introdotto dal n. I dell’O del 4 nov. 1998 (RU 1999 39 1362).
+Nuovo testo giusta il n. I dell’O del 4 nov. 1998 (RU 1999 39 1362).
+
+Sostanze pericolose
+
+Art. 42a71
+
+814.013
 
 Scheda di dati di sicurezza
 
@@ -1301,33 +1302,19 @@ anche in occasione di ulteriori forniture (art. 8 cpv. 1) se tale scheda è nece
 giusta l’articolo 38.
 2 Per la fornitura valgono inoltre le disposizioni dell’articolo 38 capoversi 2 e 3.
 
-Art. 4373
+Art. 4372
 
 Informazione dell’acquirente
 
 1 Il commerciante non può modificare le indicazioni del fabbricante sull’imballaggio,
 
 nelle istruzioni per l’uso o nella scheda di dati di sicurezza.
-71
-72
-73
-
-18
-
-Nuovo testo giusta il n. I dell’O del 4 nov. 1998 (RU 1999 39 1362).
-Introdotto dal n. I dell’O del 4 nov. 1998 (RU 1999 39 1362).
-Nuovo testo giusta il n. I dell’O del 4 nov. 1998 (RU 1999 39 1362).
-
-Sostanze pericolose
-
-814.013
-
 2 Per l’etichettatura durante il trasporto valgono le prescrizioni dell’articolo 35 capo-
 
 verso 7.
 3 Per il resto sono applicabili per analogia gli articoli 35 a 41.
 
-Art. 4474
+Art. 4473
 
 Capitolo 5: Premesse particolari per l’impiego
 Art. 45
@@ -1336,7 +1323,7 @@ Autorizzazione speciale
 
 1 Le seguenti attività possono essere esercitate a titolo professionale o commerciale
 
-soltanto da persone qualificate o sotto la direzione di tali persone:75
+soltanto da persone qualificate o sotto la direzione di tali persone:74
 a.
 
 impiego di prodotti per la protezione del legno:
@@ -1344,25 +1331,39 @@ impiego di prodotti per la protezione del legno:
 2. per il risanamento di edifici, o
 3. per il legno depositato all’aperto;
 
-b.76 impiego di prodotti fitosanitari;
-c.77 impiego di prodotti refrigeranti nella fabbricazione, montaggio, manutenzione ed eliminazione di apparecchi o impianti che servono per la refrigerazione, la climatizzazione o l’ottenimento di calore.
-2 ... 78
+b.75 impiego di prodotti fitosanitari;
+c.76 impiego di prodotti refrigeranti nella fabbricazione, montaggio, manutenzione ed eliminazione di apparecchi o impianti che servono per la refrigerazione, la climatizzazione o l’ottenimento di calore.
+2 ...77
 3 Le persone qualificate devono essere titolari di un’autorizzazione speciale. Possono
-
 ottenere tale autorizzazione solo persone fisiche. L’autorizzazione viene rilasciata
-dal Cantone di domicilio e vale per tutta la Svizzera. Per le persone domiciliate all’estero, l’autorizzazione è rilasciata dal Cantone che accorda il permesso di lavoro;
-per il personale della Confederazione, dall’Ufficio federale.79
-4 Chi intende ottenere un’autorizzazione speciale, deve dimostrare, sottoponendosi
 
-ad un esame, di conoscere:
-
+71
+72
+73
 74
 75
 76
 77
-78
-79
 
+Introdotto dal n. I dell’O del 4 nov. 1998 (RU 1999 39 1362).
+Nuovo testo giusta il n. I dell’O del 4 nov. 1998 (RU 1999 39 1362).
+Abrogato dal n. I dell’O del 4 nov. 1998 (RU 1999 39 1362).
+Nuovo testo giusta il n. I dell’O del 4 nov. 1998 (RU 1999 39 1362).
+Nuovo testo giusta il n. I dell’O del 4 nov. 1998 (RU 1999 39 1362).
+Introdotta dal n. I dell’O del 14 ago. 1991, in vigore dal 1° ott. 1991 (RU 1991 1981).
+Abrogato dal n. I dell’O del 4 nov. 1998 (RU 1999 39 1362).
+
+19
+
+814.013
+
+Protezione dell’equilibrio ecologico
+
+dal Cantone di domicilio e vale per tutta la Svizzera. Per le persone domiciliate all’estero, l’autorizzazione è rilasciata dal Cantone che accorda il permesso di lavoro;
+per il personale della Confederazione, dall’Ufficio federale.78
+4 Chi intende ottenere un’autorizzazione speciale, deve dimostrare, sottoponendosi
+
+ad un esame, di conoscere:
 a.
 
 le basi dell’ecologia;
@@ -1382,58 +1383,57 @@ gli apparecchi che impiega;
 e.
 
 le misure per proteggere l’ambiente.
-Abrogato dal n. I dell’O del 4 nov. 1998 (RU 1999 39 1362).
-Nuovo testo giusta il n. I dell’O del 4 nov. 1998 (RU 1999 39 1362).
-Nuovo testo giusta il n. I dell’O del 4 nov. 1998 (RU 1999 39 1362).
-Introdotta dal n. I dell’O del 14 ago. 1991, in vigore dal 1° ott. 1991 (RU 1991 1981).
-Abrogato dal n. I dell’O del 4 nov. 1998 (RU 1999 39 1362).
-Nuovo testo giusta il n. I dell’O del 14 ago. 1991, in vigore dal 1° ott. 1991
-(RU 1991 1981).
-
-19
-
-814.013
-
-Protezione dell’equilibrio ecologico
 
 5 Il Dipartimento designa gli uffici incaricati degli esami e ne regola la procedura.
-
 Può riconoscere esami che sono stati eseguiti presso le scuole o nel quadro della formazione professionale.
 6 Per la preparazione dell’esame possono essere organizzati corsi. Il Dipartimento
+
 stabilisce l’organizzazione. il programma d’insegnamento e la durata dei corsi; nel
 farlo tiene conto delle infrastrutture didattiche esistenti.
-
 Art. 46
 
 Autorizzazione d’impiego
 
 1 Un’autorizzazione d’impiego è necessaria per:
-
 Impiego
-
-a.
-
-b.
 
 Autorità che rilascia l’autorizzazione
 
-L’impiego di prodotti per la lotta contro i Cantone; per impieghi su scala regionale o
-roditori nell’agricoltura, salvoché per il più vasta, con l’approvazione dell’Ufficio
-proprio fabbisogno privato
-federale e dell’Ufficio federale dell’agricoltura
-Lo spargimento e lo spruzzamento di so- Ufficio federale dell’aviazione civile con
-stanze, prodotti o oggetti dall’aria
-l’approvazione dell’Ufficio federale e
-dell’Ufficio federale dell’agricoltura
+a.
+
+L’impiego di prodotti per la lotta
+contro i roditori nell’agricoltura,
+salvoché per il proprio fabbisogno
+privato
+
+Cantone; per impieghi su scala regionale o più vasta, con l’approvazione
+dell’Ufficio federale e dell’UFAG
+
+b.
+
+Lo spargimento e lo spruzzamento
+di sostanze, prodotti o oggetti
+dall’aria
+
+Lo spargimento e lo spruzzamento di
+sostanze, prodotti o oggetti dall’aria
 
 2 L’autorizzazione d’impiego è accordata quando non c’è da temere che l’impiego
 previsto metta in pericolo l’ambiente. È di durata limitata e vale per uno spazio geografico determinato.
 3 Solo persone fisiche domiciliate in Svizzera o ditte con la sede in Svizzera possono
-
 presentare una domanda d’autorizzazione.
-4 Quando compete ad un’autorità federale rilasciare l’autorizzazione. prima di deci-
+4 Quando compete ad un’autorità federale rilasciare l’autorizzazione. prima di decidere essa sente l’autorità cantonale interessata e le comunica poi la sua decisione.
 
-dere essa sente l’autorità cantonale interessata e le comunica poi la sua decisione.
+78
+
+20
+
+Nuovo testo giusta il n. I dell’O del 14 ago. 1991, in vigore dal 1° ott. 1991
+(RU 1991 1981).
+
+Sostanze pericolose
+
+814.013
 
 Capitolo 6: Compiti delle autorità
 Sezione 1: Verifica del controllo autonomo, della dichiarazione e delle
@@ -1460,22 +1460,16 @@ le disposizioni sul modo di eseguire le indagini (art. 31 e 34) non sono state
 rispettate.
 
 2 Allo scopo l’Ufficio federale fissa un termine congruo.
-
-20
-
-Sostanze pericolose
-
-814.013
-
 3 Per i prodotti e gli oggetti sottoposti ad autorizzazione decide l’autorità che rilascia
+
 l’autorizzazione.
 4 L’autorità può vietare la fornitura della sostanza, del prodotto o dell’oggetto in
-questione, se il fabbricante non ottempera alla decisione entro il termine prescritto.
 
+questione, se il fabbricante non ottempera alla decisione entro il termine prescritto.
 5 Se verifica le schede di dati di sicurezza, l’Ufficio federale è tenuto a coordinare la
 
 sua attività, per quanto necessario, con l’Ufficio federale della sanità pubblica e con i
-Cantoni.80
+Cantoni.79
 Art. 48
 
 Verifica della dichiarazione di una sostanza
@@ -1489,11 +1483,28 @@ b.
 
 non esistono contraddizioni con risultati già noti di sostanze uguali o comparabili;
 
-c.81 il rapporto sulla compatibilità con l’ambiente corrisponde alla scheda di dati
+c.80 il rapporto sulla compatibilità con l’ambiente corrisponde alla scheda di dati
 di sicurezza che deve essere eventualmente redatta;
-d.82 le indicazioni che figurano sull’imballaggio e nella scheda di dati di sicurezza corrispondono ai risultati degli esami; e
-e.83 la classificazione e l’etichettatura sono corrette secondo i criteri dell’allegato 1.1.
+d.81 le indicazioni che figurano sull’imballaggio e nella scheda di dati di sicurezza corrispondono ai risultati degli esami; e
+e.82 la classificazione e l’etichettatura sono corrette secondo i criteri dell’allegato 1.1.
+
+79
+80
+81
+82
+
+Introdotto dal n. I dell’O del 4 nov. 1998 (RU 1999 39 1362).
+Nuovo testo giusta il n. I dell’O del 4 nov. 1998 (RU 1999 39 1362).
+Nuovo testo giusta il n. I dell’O del 4 nov. 1998 (RU 1999 39 1362).
+Introdotta dal n. I dell’O del 4 nov. 1998 (RU 1999 39 1362).
+
+21
+
+814.013
+
 Art. 49
+
+Protezione dell’equilibrio ecologico
 
 Verifica della dichiarazione di un prodotto o di un oggetto
 
@@ -1520,11 +1531,6 @@ prodotti e di oggetti
 
 a.
 
-80
-81
-82
-83
-
 i dati sugli impieghi e i modi di eliminazione previsti sono completi;
 
 b.
@@ -1534,21 +1540,11 @@ le esigenze dell’articolo 22 capoverso 2 sono adempiute e
 c.
 
 i provvedimenti indicati dal richiedente sono sufficienti per prevenire conseguenze deleterie per l’ambiente e, attraverso esso, per l’uomo.
-Introdotto dal n. I dell’O del 4 nov. 1998 (RU 1999 39 1362).
-Nuovo testo giusta il n. I dell’O del 4 nov. 1998 (RU 1999 39 1362).
-Nuovo testo giusta il n. I dell’O del 4 nov. 1998 (RU 1999 39 1362).
-Introdotta dal n. I dell’O del 4 nov. 1998 (RU 1999 39 1362).
-
-21
-
-814.013
-
-Protezione dell’equilibrio ecologico
 
 2 L’autorità che rilascia l’autorizzazione segue le istruzioni dell’Ufficio federale
 (art. 33). La collaborazione dell’Ufficio federale è retta dall’articolo 41 capoverso 2
-della legge sulla protezione dell’ambiente.84
-3 ...85
+della legge sulla protezione dell’ambiente.83
+3 ...84
 
 Art. 51
 
@@ -1569,55 +1565,43 @@ che effettuino una tale verifica.
 
 1bis In casi motivati, segnatamente quando i dati dell’esame sono di particolare im-
 
-portanza o sussistono dubbi in merito al rispetto dei principi delle buone prassi di
-laboratorio:
+portanza o sussistono dubbi in merito al rispetto dei principi delle buone prassi di laboratorio:
 a.
+
+83
+84
+
+22
 
 l’ufficio di dichiarazione o l’autorità che rilascia l’autorizzazione può esigere
 dalle autorità competenti, nazionali od estere, l’esecuzione di una verifica
 dell’esame (auditing) nell’istallazione per le prove;
 
+Nuovo testo giusta il n. II 9 dell’O del 2 feb. 2000 relativa alla LF sul coordinamento e la
+semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
+Abrogato dal n. II 9 dell’O del 2 feb. 2000 relativa alla LF sul coordinamento e la semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
+
+Sostanze pericolose
+
 b.
 
+814.013
+
 l’Ufficio federale esegue un auditing di propria iniziativa o su richiesta delle
-autorità competenti, nazionali o estere.86
+autorità competenti, nazionali o estere.85
 
 2 Su richiesta, il fabbricante e l’azienda presso la quale deve essere effettuato l’auditing devono mettere a disposizione dell’ufficio che procede alla verifica tutti i dati
 necessari alla valutazione della compatibilità con l’ambiente o del rispetto dei principi delle buone prassi di laboratorio e permettergli l’accesso ai locali nei quali sono
-effettuati e valutati gli esami.87
+effettuati e valutati gli esami.86
 3 Le spese possono essere messe a carico del fabbricante e dell’azienda presso la
 
-quale ha luogo la verifica, se dalla stessa risultano indicazioni erronee.88
-Art. 5289
+quale ha luogo la verifica, se dalla stessa risultano indicazioni erronee.87
+Art. 5288
 
 Competenze particolari
 
 Se una sostanza, un prodotto o un oggetto è sottoposto all’obbligo di dichiarazione o
-soggetto ad autorizzazione unicamente in base ad altri disposti legali, spetta agli uffici di dichiarazione rispettivamente alle autorità che rilasciano le autorizzazioni designati da detti disposti verificare se le disposizioni degli allegati 3 e 4 sono rispet-
-
-84
-85
-86
-87
-88
-89
-
-22
-
-Nuovo testo giusta il n. II 9 dell’O del 2 feb. 2000 relativa alla LF sul coordinamento e la
-semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
-Abrogato dal n. II 9 dell’O del 2 feb. 2000 relativa alla LF sul coordinamento e la semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
-Introdotto dal n. I dell’O del 4 nov. 1998 (RU 1999 39 1362).
-Nuovo testo giusta il n. I dell’O del 4 nov. 1998 (RU 1999 39 1362).
-Nuovo testo giusta il n. I dell’O del 4 nov. 1998 (RU 1999 39 1362).
-Nuovo testo giusta il n. II 9 dell’O del 2 feb. 2000 relativa alla LF sul coordinamento e la
-semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
-
-Sostanze pericolose
-
-814.013
-
-tate. La collaborazione dell’Ufficio federale è retta dall’articolo 41 capoverso 2 della
+soggetto ad autorizzazione unicamente in base ad altri disposti legali, spetta agli uffici di dichiarazione rispettivamente alle autorità che rilasciano le autorizzazioni designati da detti disposti verificare se le disposizioni degli allegati 3 e 4 sono rispettate. La collaborazione dell’Ufficio federale è retta dall’articolo 41 capoverso 2 della
 legge sulla protezione dell’ambiente.
 
 Sezione 2: Sorveglianza all’importazione e all’esportazione
@@ -1634,7 +1618,24 @@ Principio
 
 1 Le autorità cantonali controllano, prelevando campioni a caso, le sostanze, i pro-
 
-dotti e gli oggetti che si trovano sul mercato nonché, su richiesta dell’Ufficio federale, quelli che si trovano presso fabbricanti, commercianti e utilizzatori che li impiegano a titolo professionale o commerciale.90
+dotti e gli oggetti che si trovano sul mercato nonché, su richiesta dell’Ufficio fede85
+86
+87
+88
+
+Introdotto dal n. I dell’O del 4 nov. 1998 (RU 1999 39 1362).
+Nuovo testo giusta il n. I dell’O del 4 nov. 1998 (RU 1999 39 1362).
+Nuovo testo giusta il n. I dell’O del 4 nov. 1998 (RU 1999 39 1362).
+Nuovo testo giusta il n. II 9 dell’O del 2 feb. 2000 relativa alla LF sul coordinamento e la
+semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
+
+23
+
+814.013
+
+Protezione dell’equilibrio ecologico
+
+rale, quelli che si trovano presso fabbricanti, commercianti e utilizzatori che li impiegano a titolo professionale o commerciale.89
 2 L’Ufficio federale provvede ai controlli nelle unità amministrative della Confederazione.
 
 Art. 55
@@ -1648,12 +1649,8 @@ a.
 la composizione dei prodotti e degli oggetti non viola le disposizioni degli
 allegati 3 e 4;
 
-b.91 le disposizioni degli allegati 3 e 4 relative alle indicazioni che figurano sull’imballaggio, alle istruzioni per l’uso e alla scheda di dati di sicurezza sono
+b.90 le disposizioni degli allegati 3 e 4 relative alle indicazioni che figurano sull’imballaggio, alle istruzioni per l’uso e alla scheda di dati di sicurezza sono
 rispettate;
-
-90
-91
-
 c.
 
 le diciture e le altre indicazioni (art. 41) ordinate dall’Ufficio federale sono
@@ -1663,27 +1660,18 @@ d.
 
 le ulteriori esigenze degli allegati 3 e 4 relative a singoli componenti di prodotti e oggetti sono adempiute.
 
-Nuovo testo giusta il n. I dell’O del 4 nov. 1998 (RU 1999 39 1362).
-Nuovo testo giusta il n. I dell’O del 4 nov. 1998 (RU 1999 39 1362).
-
-23
-
-814.013
-
-Protezione dell’equilibrio ecologico
-
-e.92 le prescrizioni dell’articolo 39 sulla pubblicità sono rispettate.
+e.91 le prescrizioni dell’articolo 39 sulla pubblicità sono rispettate.
 2 Nella misura in cui la presente ordinanza non prevede disposizioni derogatorie. il
 
-prelevamento di campioni è retto dall’ordinanza del 4 giugno 198493 sul prelevamento di campioni di derrate alimentari e di oggetti d’uso e consumo.
+prelevamento di campioni è retto dall’ordinanza del 4 giugno 198492 sul prelevamento di campioni di derrate alimentari e di oggetti d’uso e consumo.
 3 Se il controllo dà adito a contestazioni, l’autorità di controllo ne informa l’Ufficio
-federale e l’autorità incaricata, in virtù dell’articolo 57, della decisione.
 
+federale e l’autorità incaricata, in virtù dell’articolo 57, della decisione.
 4 L’autorità di controllo informa l’Ufficio federale se, in casi non contemplati dagli
 
 allegati 3 e 4, constata che mancano indicazioni sull’imballaggio, nelle istruzioni per
 l’uso o nella scheda di dati di sicurezza o che tali indicazioni non sono conformi allo
-scopo oppure se il controllo dà altrimenti adito a osservazioni.94
+scopo oppure se il controllo dà altrimenti adito a osservazioni.93
 Art. 56
 
 Controlli particolari dell’autorità che rilascia l’autorizzazione
@@ -1691,12 +1679,34 @@ Controlli particolari dell’autorità che rilascia l’autorizzazione
 1 L’autorità che rilascia l’autorizzazione provvede affinché, sulla base di campioni
 
 presi a caso, si verifichi che le condizioni fissate nell’autorizzazione di messa in
-commercio siano adempite. In particolare occorre verificare:95
+commercio siano adempite. In particolare occorre verificare:94
 a.
 
 la composizione dei prodotti e degli oggetti e il loro tenore in componenti significanti sotto il profilo ecologico;
 
-b.96 le indicazioni che figurano sull’imballaggio, le istruzioni per l’uso e la scheda di dati di sicurezza.
+b.95 le indicazioni che figurano sull’imballaggio, le istruzioni per l’uso e la scheda di dati di sicurezza.
+89
+90
+91
+92
+93
+94
+95
+
+24
+
+Nuovo testo giusta il n. I dell’O del 4 nov. 1998 (RU 1999 39 1362).
+Nuovo testo giusta il n. I dell’O del 4 nov. 1998 (RU 1999 39 1362).
+Introdotta dal n. I dell’O del 4 nov. 1998 (RU 1999 39 1362).
+RS 817.94
+Nuovo testo giusta il n. I dell’O del 4 nov. 1998 (RU 1999 39 1362).
+Nuovo testo giusta il n. I dell’O del 4 nov. 1998 (RU 1999 39 1362).
+Nuovo testo giusta il n. I dell’O del 4 nov. 1998 (RU 1999 39 1362).
+
+Sostanze pericolose
+
+814.013
+
 2 Se il controllo dà adito a contestazioni, l’autorità che rilascia l’autorizzazione ne
 informa l’Ufficio federale e l’autorità competente del Cantone nel quale il fabbricante o il commerciante è domiciliato o ha la sua sede sociale.
 
@@ -1709,8 +1719,8 @@ Decisioni
 miciliato o ha la sua sede sociale decide i provvedimenti del caso, controllo risulta
 che disposizioni della presente ordinanza concernenti la fornitura sono state violate.
 2 Per i prodotti e gli oggetti sottoposti ad autorizzazione decide l’autorità che rilascia
-l’autorizzazione.
 
+l’autorizzazione.
 Art. 58
 
 Materiale per le prove e spese
@@ -1721,55 +1731,54 @@ sostanze, prodotti o oggetti necessari per le prove di controllo.
 2 Se dal controllo, risulta che disposizioni della presente ordinanza sono state viola-
 
 te, il responsabile ne sopporta le spese. L’autorità di controllo gli addebita direttamente le spese mediante fattura.
+3 L’autorità di controllo sostiene le spese per il controllo dei campioni che non dan-
 
-92
-93
-94
-95
-96
-
-24
-
-Introdotta dal n. I dell’O del 4 nov. 1998 (RU 1999 39 1362).
-RS 817.94
-Nuovo testo giusta il n. I dell’O del 4 nov. 1998 (RU 1999 39 1362).
-Nuovo testo giusta il n. I dell’O del 4 nov. 1998 (RU 1999 39 1362).
-Nuovo testo giusta il n. I dell’O del 4 nov. 1998 (RU 1999 39 1362).
-
-Sostanze pericolose
-
-814.013
-
-3 L’autorità di controllo sostiene le spese per il controllo dei campioni che non danno adito a contestazioni.
-
-Art. 5997
+no adito a contestazioni.
+Art. 5996
 
 Sorveglianza secondo la legislazione in materia di agricoltura
 
 I controlli sono eseguiti secondo:
 a.
 
-l’ordinanza del 10 gennaio 200198 sui concimi, per quanto riguarda i concimi
+l’ordinanza del 10 gennaio 200197 sui concimi, per quanto riguarda i concimi
 (art. 21 cpv. 1 lett. c);
 
-b.99 l’ordinanza sui prodotti fitosanitari del 23 giugno 1999100, per i prodotti fitosanitari (art. 22 cpv. 1 lett. b).
+b.98 l’ordinanza sui prodotti fitosanitari del 23 giugno 199999, per i prodotti fitosanitari (art. 22 cpv. 1 lett. b).
 
 Sezione 4: Ulteriori compiti dei Cantoni
-Art. 60101
+Art. 60100
 
 Promovimento e sorveglianza del comportamento ecologico
 
 1 I Cantoni promuovono il comportamento ecologico (art. 9 e 10). Provvedono af-
 
-finché sia offerta una consulenza tecnica per l’impiego dei concimi e dei prodotti
-fitosanitari; assicurano il finanziamento di detta consulenza.
+finché sia offerta una consulenza tecnica per l’impiego dei concimi e dei prodotti fitosanitari; assicurano il finanziamento di detta consulenza.
 2 I Cantoni sorvegliano il comportamento ecologico (art. 9 e 10) e provvedono af-
 
 finché le disposizioni sulle autorizzazioni speciali (art. 45) e sulle autorizzazioni
+96
+97
+98
+
+Nuovo testo giusta il n. I dell’O del 26 gen. 1994 (RU 1994 678).
+RS 916.171
+Nuovo testo giusta l’all. 2 n. 3 dell’O del 23 giu. 1999, in vigore dal 1° ago. 1999
+(RS 916.161).
+99
+RS 916.161
+100 Nuovo testo giusta il n. I dell’O del 16 set. 1992 (RU 1992 1749).
+
+25
+
+814.013
+
+Protezione dell’equilibrio ecologico
+
 d’impiego (art. 46) siano osservate, a meno che la competenza non spetti ad un ufficio federale.
 3 I Cantoni possono disporre che i detentori di aziende agricole, forestali o orticole
-
 situate in una regione inquinata:
+
 a.
 
 ricorrano alla consulenza tecnica per impiegare in modo ecologico i concimi
@@ -1790,26 +1799,7 @@ Sorveglianza delle disposizioni degli allegati 3 e 4
 
 gati 3 e 4 concernenti la fabbricazione, l’impiego e l’eliminazione siano osservate, a
 meno che la competenza non spetti a un ufficio federale.
-2 Inoltre i Cantoni eseguono i compiti che gli allegati 3 e 4 assegnano loro espres-
-
-samente.
-
-97
-98
-99
-
-Nuovo testo giusta il n. I dell’O del 26 gen. 1994 (RU 1994 678).
-RS 916.171
-Nuovo testo giusta l’all. 2 n. 3 dell’O del 23 giu. 1999, in vigore dal 1° ago. 1999
-(RS 916.161).
-100 RS 916.161
-101 Nuovo testo giusta il n. I dell’O del 16 set. 1992 (RU 1992 1749).
-
-25
-
-814.013
-
-Protezione dell’equilibrio ecologico
+2 Inoltre i Cantoni eseguono i compiti che gli allegati 3 e 4 assegnano loro espressamente.
 
 Sezione 5: Acquisizione, trattamento e comunicazione di dati
 Art. 62
@@ -1821,7 +1811,6 @@ Rilevazioni
 una determinata sostanza, prodotto o oggetto (art. 44 cpv. 1 e art. 46 cpv. 2 e 3 della
 legge sulla protezione dell’ambiente).
 2 Il fabbricante e il commerciante che in base al capoverso 1 o alle disposizioni degli
-
 allegati 3 e 4 devono fornire dati possono farli riunire da un ufficio centrale. L’Ufficio federale è autorizzato a prendere visione di ogni singola comunicazione.
 3 Il Dipartimento può rendere pubblici i dati rilevati, se:
 
@@ -1847,15 +1836,22 @@ fidenziale i dati che presentano un interesse degno di essere protetto.
 tutela del suo segreto d’affari o di fabbricazione.
 3 Chi invia documenti all’autorità deve indicare quali dati vuole che siano mantenuti
 segreti.
+
+26
+
+Sostanze pericolose
+
+814.013
+
 4 L’autorità esamina se l’interesse fatto valere è degno di essere protetto. qualora non
+
 intenda trattare in modo confidenziale dati per i quali è stato chiesto il segreto. Se la
 valutazione a cui giunge è in disaccordo con la richiesta presentata da chi ha fornito
 l’informazione, l’autorità gli comunica mediante decisione per quali dati non riconosce un interesse degno di essere protetto. L’autorità può rendere pubblici i dati in
 questione solo dopo che la decisione è passata in giudicato.
-
 5 I dati che figurano sulla scheda di dati di sicurezza non sono in nessun caso con-
 
-fidenziali.102
+fidenziali.101
 Art. 64
 
 Raccolta di dati della Confederazione; accesso e coordinazione
@@ -1864,37 +1860,45 @@ Raccolta di dati della Confederazione; accesso e coordinazione
 
 della presente ordinanza comunicano all’Ufficio federale i dati che hanno rilevato in
 base alla presente ordinanza.
-
-102
-
-26
-
-Nuovo testo giusta il n. I dell’O del 4 nov. 1998 (RU 1999 39 1362).
-
-Sostanze pericolose
-
-814.013
-
 2 L’Ufficio federale provvede al trattamento dei dati e coordina la sua raccolta di dati
 con quella del Centro di documentazione tossicologica (art. 18 della L del 21 mar.
-1969 sui veleni103.
+1969 sui veleni102.
 3 L’Ufficio federale può chiedere che gli vengano comunicati i seguenti dati su sostanze, prodotti e oggetti, se sono necessari per l’esecuzione della presente ordinanza:
 
 a.
 
 i dati rilevati dall’Ufficio federale della sanità pubblica in virtù della legislazione sui veleni;
 
-b.104 i dati rilevati dall’Ufficio federale e dalle Stazioni di ricerche agronomiche in
-virtù dell’ordinanza del 10 gennaio 2001105 sui concimi, dell’ordinanza del
-26 gennaio 1994106 sugli alimenti per animali e dell’ordinanza del 23 giugno
-1999107 sui prodotti fitosanitari;
+b.103 i dati rilevati dall’Ufficio federale e dalle Stazioni di ricerche agronomiche in
+virtù dell’ordinanza del 10 gennaio 2001104 sui concimi, dell’ordinanza del
+26 gennaio 1994105 sugli alimenti per animali e dell’ordinanza del 23 giugno
+1999106 sui prodotti fitosanitari;
 c.
 
 i dati sulle sostanze estranee e sui componenti nelle derrate alimentari e sulle
-sostanze negli oggetti d’uso rilevati dall’Ufficio federale della sanità pubblica e dall’Ufficio federale di veterinaria in virtù dell’ordinanza del 26 maggio
-1936108 sulle derrate alimentari e dell’ordinanza federale dell’11 ottobre
-1957109 concernente l’ispezione delle carni.
+sostanze negli oggetti d’uso rilevati dall’Ufficio federale della sanità pubblica e dall’Ufficio federale di veterinaria in virtù dell’ordinanza del 26 mag-
 
+101
+102
+103
+
+Nuovo testo giusta il n. I dell’O del 4 nov. 1998 (RU 1999 39 1362).
+RS 813.0
+Nuovo testo giusta il n. II 1 dell’O del 29 gen. 1997, in vigore dal 1° mar. 1997
+(RU 1997 697).
+104 RS 916.171
+105 [RU 1994 708, 1999 303 n. I 18. RU 1999 1780 art. 29]. Vedi ora l’O del 26. mag. 1999
+(RS 916.307).
+106 RS 916.161
+
+27
+
+814.013
+
+Protezione dell’equilibrio ecologico
+
+gio 1936107 sulle derrate alimentari e dell’ordinanza federale dell’11 ottobre
+1957108 concernente l’ispezione delle carni.
 4 Su richiesta, l’Ufficio federale comunica agli uffici federali e alle autorità cantonali
 competenti per l’esecuzione della presente ordinanza i dati di cui hanno bisogno nell’adempimento dei loro compiti d’esecuzione nel quadro della presente ordinanza.
 5 Su richiesta, l’Ufficio federale comunica agli organi federali di cui al capoverso 3 i
@@ -1905,42 +1909,9 @@ d’esecuzione.
 
 cernenti sostanze, prodotti e oggetti, se pensa che, pur avendone bisogno per l’adempimento dei loro compiti d’esecuzione, detti organi non ne sono ancora a conoscenza.
 7 L’Ufficio federale può comunicare ai sensi dei capoversi 5 o 6 dati che permettono
+
 illazioni su persone solo dopo aver sentito gli interessati.
-
-103
-104
-105
-106
-107
-108
-
-109
-
-RS 813.0
-Nuovo testo giusta il n. II 1 dell’O del 29 gen. 1997, in vigore dal 1° mar. 1997 (RU 1997
-697).
-RS 916.171
-[RU 1994 708, 1999 303 n. I 18. RU 1999 1780 art. 29]. Vedi ora l’O del 26. mag. 1999
-(RS 916.307).
-RS 916.161
-[CS 4 473; RU 1948 499, 1951 132, 1952 905, 1954 1415, 1957 953 art. 120 cpv. 2
-1009, 1960 318, 1963 1198, 1964 941 1476, 1965 411 1316, 1966 525, 1967 1565, 1969
-245, 1971 162, 1972 373 art. 91 1977, 1973 II 962, 1975 653 662 1436, 1976 1718,
-1978 1585, 1979 1760, 1980 216 1155 1514, 1981 1364 2004, 1982 1966 2304, 1983
-254, 1984 427 602 876, 1985 633, 1986 418 1924 n. II 1, 1987 530 art. 14 1727, 1988
-800 art. 89 n. 2 1345, 1989 2365 2498, 1991 370 allegato n. 71981 n. II 2, 1996 838
-art. 37. RU 1995 1491 art. 439 lett. a] . Vedi ora l’O del 1° mar. 1995 sulle derrate alimentari (RS 817.02).
-[RU 1957 953, 1964 59, 1970 159, 1985 43, 1987 820 n. II 2, 1988 800 art. 89 n. 3, 1991
-370 allegato n. 8, 1993 920 art. 29 n. 2 3373, 1995 1666 allegato 3 n. 1. RU 1997 1121
-n. III 1]
-
-27
-
-814.013
-
 Art. 65
-
-Protezione dell’equilibrio ecologico
 
 Elenco delle sostanze, dei prodotti e degli oggetti dichiarati
 e autorizzati
@@ -1954,10 +1925,30 @@ loro rispettivamente ch’essi hanno autorizzato.
 Sezione 6: Commissione di esperti in ecotossicologia
 Art. 66
 1 Il Dipartimento nomina una commissione di esperti in ecotossicologia della quale
-
 fanno parte esperti di uffici federali e cantonali. della scienza e delle cerchie interessate.
 2 La commissione di esperti consiglia l’Ufficio federale su questioni attinenti alla
 chimica ecologica e all’ecotossicologia come pure su questioni generali riguardanti
+
+107
+
+[CS 4 473; RU 1948 499, 1951 132, 1952 905, 1954 1415, 1957 953 art. 120 cpv. 2
+1009, 1960 318, 1963 1198, 1964 941 1476, 1965 411 1316, 1966 525, 1967 1565,
+1969 245, 1971 162, 1972 373 art. 91 1977, 1973 II 962, 1975 653 662 1436,
+1976 1718, 1978 1585, 1979 1760, 1980 216 1155 1514, 1981 1364 2004, 1982 1966
+2304, 1983 254, 1984 427 602 876, 1985 633, 1986 418 1924 n. II 1, 1987 530 art. 14
+1727, 1988 800 art. 89 n. 2 1345, 1989 2365 2498, 1991 370 allegato n. 71981 n. II 2,
+1996 838 art. 37. RU 1995 1491 art. 439 lett. a] . Vedi ora l’O del 1° mar. 1995 sulle
+derrate alimentari (RS 817.02).
+108 [RU 1957 953, 1964 59, 1970 159, 1985 43, 1987 820 n. II 2, 1988 800 art. 89 n. 3,
+1991 370 allegato n. 8, 1993 920 art. 29 n. 2 3373, 1995 1666 allegato 3 n. 1.
+RU 1997 1121 n. III 1]
+
+28
+
+Sostanze pericolose
+
+814.013
+
 l’acquisizione di dati sulle sostanze, sui prodotti e sugli oggetti nonché sulla loro
 valutazione.
 3 Dà il suo parere sulle istruzioni dell’Ufficio federale ai sensi dell’articolo 33.
@@ -1967,9 +1958,7 @@ Art. 67
 
 Emolumenti
 
-1 La riscossione degli
-
-emolumenti da parte dell’Ufficio federale è retta dall’alle-
+1 La riscossione degli emolumenti da parte dell’Ufficio federale è retta dall’alle-
 
 gato 5.
 2 Per la riscossione degli emolumenti da parte del Laboratorio federale di prova dei
@@ -1983,25 +1972,11 @@ Rimedi giuridici
 
 1 La procedura di ricorso contro le decisioni di uffici federali, fondate sulla presente
 
-ordinanza è retta dalla legge federale sulla procedura amministrativa110 e dalla legge
-federale sull’organizzazione giudiziaria111.
+ordinanza è retta dalla legge federale sulla procedura amministrativa109 e dalla legge
+federale sull’organizzazione giudiziaria110.
 2 Contro le decisioni dell’Amministrazione federale delle dogane, giusta l’articolo 53
 
-capoverso 1, può essere presentato ricorso al Dipartimento.112
-
-110
-111
-112
-
-28
-
-RS 172.021
-RS 173.110
-Nuovo testo giusta il n. I dell’O del 4 nov. 1998 (RU 1999 39 1362).
-
-Sostanze pericolose
-
-814.013
+capoverso 1, può essere presentato ricorso al Dipartimento.111
 
 Capitolo 7: Disposizioni finali
 Sezione 1: Abrogazione o modificazione del diritto vigente
@@ -2009,15 +1984,34 @@ Art. 69
 
 Abrogazione del diritto vigente
 
-L’ordinanza del 13 giugno 1977113 sui prodotti di lavatura, sciacquatura e pulitura
+L’ordinanza del 13 giugno 1977112 sui prodotti di lavatura, sciacquatura e pulitura
 (O sui detersivi) è abrogata.
 Art. 70
 
 Modificazione del diritto vigente
 
-1. L’ordinanza del 19 settembre 1983114 sui veleni è modificata come segue:
+1. L’ordinanza del 19 settembre 1983113 sui veleni è modificata come segue:
 Art. 11 cpv. 2
 ...
+
+109
+110
+111
+112
+113
+
+RS 172.021
+RS 173.110
+Nuovo testo giusta il n. I dell’O del 4 nov. 1998 (RU 1999 39 1362).
+[RU 1977 1138, 1985 872]
+RS 813.01. Le modificazioni qui appresso sono inserite nell’O menzionata.
+
+29
+
+814.013
+
+Protezione dell’equilibrio ecologico
+
 Art. 46 cpv. 4
 ...
 Art. 47 cpv. 3
@@ -2027,29 +2021,12 @@ Art. 62 cpv. 5
 Sezione 5: ...
 Art. 75a
 ...
-Art. 76 cpv. 1 lett. d115
+Art. 76 cpv. 1 lett. d114
 ...
-2. L’ordinanza del 4 febbraio 1955116 sulle materie ausiliarie dell’agricoltura è modificata come segue:
+2. L’ordinanza del 4 febbraio 1955115 sulle materie ausiliarie dell’agricoltura è modificata come segue:
 Art. 4 lett. e
 ...
-
-113
-114
-115
-116
-
-[RU 1977 1138, 1985 872]
-RS 813.01. Le modificazioni qui appresso sono inserite nell’O menzionata.
-Questo art. ha ora un nuovo testo.
-[RU 1955 155, 1968 1453, 1972 803, 1985 466, 1986 1254, 1992 1749. RU 1994 685]
-
-29
-
-814.013
-
-Protezione dell’equilibrio ecologico
-
-3. Il decreto del Consiglio federale del 16 ottobre 1956117 concernente la protezione
+3. Il decreto del Consiglio federale del 16 ottobre 1956116 concernente la protezione
 delle foreste è modificato come segue:
 Titolo
 ...
@@ -2057,6 +2034,22 @@ Ingresso
 ...
 Art. 4a
 ...
+
+114
+115
+116
+
+30
+
+Questo art. ha ora un nuovo testo.
+[RU 1955 155, 1968 1453, 1972 803, 1985 466, 1986 1254, 1992 1749. RU 1994 685]
+[RU 1956 1317, 1959 1680, 1977 2325 n. I 19, 1987 2538, 1989 1124 art. 2 n. 2,
+1992 1749 n. II 4 2538 art. 67 lett. d. RU 1993 104 art. 42 lett. a]
+
+Sostanze pericolose
+
+814.013
+
 Art. 4b
 ...
 Art. 4c
@@ -2070,9 +2063,8 @@ Controllo autonomo
 1 Il fabbricante può ancora fornire senza il controllo autonomo fino al 31 dicembre
 
 1987 le sostanze nuove e i prodotti e gli oggetti che ne contengono.
-2 Può ancora fornire senza il controllo autonomo fino al 31 dicembre 1989 le so-
+2 Può ancora fornire senza il controllo autonomo fino al 31 dicembre 1989 le sostanze vecchie e i prodotti e gli oggetti che contengono unicamente sostanze vecchie.
 
-stanze vecchie e i prodotti e gli oggetti che contengono unicamente sostanze vecchie.
 Art. 72
 
 Dichiarazione
@@ -2086,50 +2078,53 @@ ticolo 44, possono ancora fornire senza dichiarazione fino al 31 agosto 1987 i c
 cpv. 1 lett. c) che fornivano già prima dell’entrata in vigore della presente ordinanza.
 3 Il composto di impianti di compostaggio fornito prima del 1° ottobre 1992 potrà
 
-essere fornito a terzi senza dichiarazione anche dopo tale data.118
+essere fornito a terzi senza dichiarazione anche dopo tale data.117
+4 I fanghi di depurazione controllati prima del 1° ottobre 1992 conformemente all’articolo 13 dell’ordinanza dell’8 aprile 1981118 concernente i fanghi di depurazione
+sono considerati dichiarati.119
 
-117
-
-[RU 1956 1317, 1959 1680, 1977 2325 n. I 19, 1987 2538, 1989 1124 art. 2 n. 2, 1992
-1749 n. II 4 2538 art. 67 lett. d. RU 1993 104 art. 42 lett. a]
-118 Introdotto dal n. I dell’O del 16 set. 1992 (RU 1992 1749).
-
-30
-
-Sostanze pericolose
-
-814.013
-
-4 I fanghi di depurazione controllati prima del 1° ottobre 1992 conformemente all’ar-
-
-ticolo 13 dell’ordinanza dell’8 aprile 1981119 concernente i fanghi di depurazione
-sono considerati dichiarati.120
 Art. 73
 
 Autorizzazione di messa in commercio di prodotti per la protezione
-del legno e di prodotti fitosanitari121
+del legno e di prodotti fitosanitari120
 
 1 I fabbricanti, e i commercianti che in virtù dell’articolo 44 devono essere titolari di
 
-un’autorizzazione, possono continuare a fornire, per gli impieghi autorizzati, i prodotti fitosanitari e quelli per la protezione del legno autorizzati in virtù dell’ordinanza del 4 febbraio 1955122 sulle materie ausiliarie a patto che detti prodotti soddisfino
-le disposizioni degli allegati 3 e 4.3, rispettivamente 4.4. Se un prodotto non soddisfa dette disposizioni, l’autorità ritira l’autorizzazione di messa in commercio che
-aveva rilasciato; essa accorda un congruo termine di transizione.
-2 I prodotti fitosanitari per impieghi non agricoli e i prodotti per la protezione del
+un’autorizzazione, possono continuare a fornire, per gli impieghi autorizzati, i prodotti fitosanitari e quelli per la protezione del legno autorizzati in virtù dell’ordinanza del 4 febbraio 1955121 sulle materie ausiliarie a patto che detti prodotti soddisfino
+le disposizioni degli allegati 3 e 4.3, rispettivamente 4.4. Se un prodotto non soddi-
 
-legno che erano già forniti prima dell’entrata in vigore della presente ordinanza possono ancora essere forniti senza autorizzazione di messa in commercio fino al 31
+117
+118
+119
+120
+
+Introdotto dal n. I dell’O del 16 set. 1992 (RU 1992 1749).
+[RU 1981 408. RU 1992 1749 II n. 1]
+Introdotto dal n. I dell’O del 16 set. 1992 (RU 1992 1749).
+Nuovo testo giusta il n. I dell’O dell’11 mag. 1988, in vigore dal 1° lug. 1988
+(RU 1988 911).
+121 [RU 1955 155, 1968 1453, 1972 803, 1985 466, 1986 1254, 1992 1749. RU 1994 685]
+
+31
+
+814.013
+
+Protezione dell’equilibrio ecologico
+
+sfa dette disposizioni, l’autorità ritira l’autorizzazione di messa in commercio che
+aveva rilasciato; essa accorda un congruo termine di transizione.
+2 I prodotti fitosanitari per impieghi non agricoli e i prodotti per la protezione del legno che erano già forniti prima dell’entrata in vigore della presente ordinanza possono ancora essere forniti senza autorizzazione di messa in commercio fino al 31
 agosto 1988; detto termine di transizione non vale per il materiale di rivestimento e
 di verniciatura per le stalle, le dispense e i depositi per il foraggio.
 3 Chi intende fornire i suoi prodotti fitosanitari anche dopo il 31 agosto 1988, deve
-
 inoltrare una domanda d’autorizzazione entro il 31 agosto 1987; chi intende fornire
 prodotti perla protezione del legno anche dopo il 31 agosto 1988, deve inoltrare una
 domanda d’autorizzazione entro il 28 febbraio 1987.
 4 L’autorità che rilascia l’autorizzazione accorda un’autorizzazione di messa in commercio limitata nel tempo. Stabilisce la durata della validità e gli esami complementari necessari.
 5 Allo scadere dell’autorizzazione di messa in commercio o se questa viene ritirata in
+
 base al risultato degli esami, il prodotto fitosanitari, rispettivamente per la protezione
 del legno, può ancora essere fornito fino alla fine dell’anno civile che segue il pronunciamento della decisione.
-
-Art. 73a123
+Art. 73a122
 
 Autorizzazione di messa in commercio di vernici antivegetative
 («Antifoulings»)
@@ -2141,28 +2136,12 @@ prima del 1° luglio 1988.
 2 Se non può decidere su una domanda entro il 30 giugno 1989, l’autorità rilascia al
 
 richiedente un’autorizzazione provvisoria di messa in commercio.
-119
-120
-121
+3 Le vernici antivegetative per le quali non è stata presentata alcuna domanda di
 
-[RU 1981 408. RU 1992 1749 II n. 1]
-Introdotto dal n. I dell’O del 16 set. 1992 (RU 1992 1749).
-Nuovo testo giusta il n. I dell’O dell’11 mag. 1988, in vigore dal 1° lug. 1988
-(RU 1988 911).
-122 [RU 1955 155, 1968 1453, 1972 803, 1985 466, 1986 1254, 1992 1749. RU 1994 685]
-123 Introdotto dal n. I dell’O dell’11 mag. 1988, in vigore dal 1° lug. 1988 (RU 1988 911).
-
-31
-
-814.013
-
-Protezione dell’equilibrio ecologico
-
-3 Le vernici antivegetative per le quali non è stata presentata alcuna domanda di mes-
-
-sa in commercio o per le quali l’autorizzazione di messa in commercio è stata negata
-possono ancora essere fornite ai commercianti fino al 30 giugno 1989, e agli utilizzatori finali fino al 30 giugno 1990.
-Art. 74124
+messa in commercio o per le quali l’autorizzazione di messa in commercio è stata
+negata possono ancora essere fornite ai commercianti fino al 30 giugno 1989, e agli
+utilizzatori finali fino al 30 giugno 1990.
+Art. 74123
 
 Scheda di dati di sicurezza, imballaggio e pubblicità
 
@@ -2172,17 +2151,30 @@ stanze, prodotti e oggetti la cui la scheda di dati di sicurezza corrisponde all
 2 Il fabbricante o commerciante può ancora fornire fino al 30 novembre 1999 so-
 
 stanze, prodotti e oggetti la cui etichetta corrisponde alle prescrizioni del diritto previgente.
+
+122
+123
+
+32
+
+Introdotto dal n. I dell’O dell’11 mag. 1988, in vigore dal 1° lug. 1988 (RU 1988 911).
+Nuovo testo giusta il n. I dell’O del 4 nov. 1998 (RU 1999 39 1362).
+
+Sostanze pericolose
+
+814.013
+
 3 Il fabbricante o commerciante può ancora fare pubblicità a sostanze fino al 30 no-
 
 vembre 1999 senza ottemperare alle prescrizioni dell’articolo 39 capoverso 2.
-Art. 74a125
+Art. 74a124
 
 Buone prassi di laboratorio
 
 La prova ai sensi dell’articolo 31 capoverso 2 non dev’essere fornita per i risultati
 degli esami iniziati prima dell’entrata in vigore dell’ordinanza del DFI sulle buone
 prassi di laboratorio (art. 32 cpv. 3).
-Art. 75126
+Art. 75125
 
 Autorizzazione speciale
 
@@ -2199,119 +2191,10 @@ La presente ordinanza entra in vigore il 1° settembre 1986.
 
 124
 125
-126
 
-32
-
-Nuovo testo giusta il n. I dell’O del 4 nov. 1998 (RU 1999 39 1362).
 Introdotto dal n. I dell’O del 4 nov. 1998 (RU 1999 39 1362).
-Nuovo testo giusta il n. I dell’O del 14 ago. 1991, in vigore dal 1° ott. 1991 (RU 1991
-1981 2653).
-
-Sostanze pericolose
-
-814.013
-
-Allegati
-1127
-
-Pittogrammi e diciture sull’etichetta
-
-1.1
-
-Classificazione, etichettatura e consigli di sicurezza obbligatori
-
-1.2
-
-Etichettatura facoltativa
-
-2128
-
-Dai minimali per la dichiarazione delle sostanze e per la scheda
-tecnica di sicurezza
-
-3
-
-Ulteriori disposizioni per sostanze speciali
-
-3.1
-
-Composti organici alogenati
-
-3.2
-
-Mercurio
-
-3.3129
-
-Amianto
-
-3.4130
-
-Sostanze che portano al decremento della fascia di ozono
-
-4
-
-Ulteriori disposizioni per gruppi di prodotti e oggetti
-
-4.1
-
-Detersivi per tessili
-
-4.2
-
-Prodotti di pulizia
-
-4.3
-
-Prodotti fitosanitari
-
-4.4
-
-Prodotti per la protezione del legno
-
-4.5131
-
-Fertilizzanti e prodotti ad essi equiparati
-
-4.6
-
-Prodotti per la manutenzione in inverno delle infrastrutture per i trasporti
-
-4.7
-
-Additivi per combustibili
-
-4.8
-
-Condensatori e trasformatori
-
-4.9
-
-Confezioni spray
-
-4.10132 Pile e accumulatori
-4.11
-
-Materie plastiche
-
-4.12
-
-Oggetti trattati contro la corrosione
-
-127
-128
-129
-130
-131
-132
-
-Nuovo testo giusta il n. I dell’O del 4 nov. 1998 (RU 1999 39 1362).
-Nuovo testo giusta il n. I dell’O del 4 nov. 1998 (RU 1999 39 1362).
-Introdotto dal n. I dell’O dell’11 gen. 1989, in vigore dal 1° mar. 1989 (RU 1989 270).
-Introdotto dal n. I dell’O del 22 nov. 1989, in vigore dal 1° gen. 1990 (RU 1989 2420).
-Nuovo testo giusta il n. I dell’O del 16 set. 1992 (RU 1992 1749).
-Nuovo testo giusta il n. I dell’O del 1° lug. 1998, in vigore dal 1° ott. 1998 (RU 1998 2009).
+Nuovo testo giusta il n. I dell’O del 14 ago. 1991, in vigore dal 1° ott. 1991
+(RU 1991 1981 2653).
 
 33
 
@@ -2319,52 +2202,117 @@ Nuovo testo giusta il n. I dell’O del 1° lug. 1998, in vigore dal 1° ott. 19
 
 Protezione dell’equilibrio ecologico
 
-4.13133
+Allegati
+1126
 
+Pittogrammi e diciture sull’etichetta
+
+1.1
+1.2
+
+Classificazione, etichettatura e consigli di sicurezza obbligatori
+Etichettatura facoltativa
+
+2127
+
+Dai minimali per la dichiarazione delle sostanze e per la scheda tecnica
+di sicurezza
+
+3
+
+Ulteriori disposizioni per sostanze speciali
+
+3.1
+3.2
+3.3128
+3.4129
+
+Composti organici alogenati
+Mercurio
+Amianto
+Sostanze che portano al decremento della fascia di ozono
+
+4
+
+Ulteriori disposizioni per gruppi di prodotti e oggetti
+
+4.1
+4.2
+4.3
+4.4
+4.5130
+4.6
+4.7
+4.8
+4.9
+4.10131
+4.11
+4.12
+4.13132
+4.14133
+4.15134
+4.16135
+4.17136
+
+Detersivi per tessili
+Prodotti di pulizia
+Prodotti fitosanitari
+Prodotti per la protezione del legno
+Fertilizzanti e prodotti ad essi equiparati
+Prodotti per la manutenzione in inverno delle infrastrutture per i trasporti
+Additivi per combustibili
+Condensatori e trasformatori
+Confezioni spray
+Pile e accumulatori
+Materie plastiche
+Oggetti trattati contro la corrosione
 Vernici vegetative («Antifoulings»)
-
-4.14134
-
 Solventi
-
-4.15135
-
 Prodotti refrigeranti
-
-4.16136
-
 Prodotti estinguenti
-
-4.17137
-
 Capsule di bottiglie, contenenti piombo
 
 5
 
 Emolumenti per le prestazioni e le decisioni dell’Ufficio federale
 
-133
-134
-135
-136
-137
+126
+127
+128
+129
+130
+131
 
+Nuovo testo giusta il n. I dell’O del 4 nov. 1998 (RU 1999 39 1362).
+Nuovo testo giusta il n. I dell’O del 4 nov. 1998 (RU 1999 39 1362).
+Introdotto dal n. I dell’O dell’11 gen. 1989, in vigore dal 1° mar. 1989 (RU 1989 270).
+Introdotto dal n. I dell’O del 22 nov. 1989, in vigore dal 1° gen. 1990 (RU 1989 2420).
+Nuovo testo giusta il n. I dell’O del 16 set. 1992 (RU 1992 1749).
+Nuovo testo giusta il n. I dell’O del 1° lug. 1998, in vigore dal 1° ott. 1998
+(RU 1998 2009).
 Introdotto dal n. I dell’O dell’11 mag. 1988, in vigore dal 1° lug. 1988 (RU 1988 911).
 Introdotto dal n. I dell’O del 14 ago. 1991, in vigore dal 1° ott. 1991 (RU 1991 1981).
 Introdotto dal n. I dell’O del 14 ago. 1991, in vigore dal 1° ott. 1991 (RU 1991 1981).
 Introdotto dal n. I dell’O del 14 ago. 1991, in vigore dal 1° ott. 1991 (RU 1991 1981).
 Introdotto dal n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1996 (RU 1995 5505).
 
-34
+132
+133
+134
+135
+136
 
-814.013
+34
 
 Sostanze pericolose
 
-Allegato 1138
+814.013
+
+Allegato 1137
 (art. 36 cpv. 3)
 
 Pittogrammi, diciture e criteri di classificazione
+
 Allegato 1.1
 (art. 35 cpv. 2, art. 36)
 
@@ -2380,51 +2328,39 @@ determinate caratteristiche.
 
 pericolose per l’ambiente devono essere contrassegnate conformemente alla loro classificazione mediante diciture standard che indicano i rischi specifici (frasi R; cifra 2) nonché i consigli di sicurezza (frasi S; cifra 4) e nella misura del
 necessario mediante il pittogramma «N pericoloso per l’ambiente» (cifra 3).
+
 2
 
 Classificazione ed etichettatura di sostanze pericolose
-per l’ambiente
+er l’ambiente
 
 La classificazione e l’etichettatura con indicazione dei rischi (frasi R) vengono effettuate secondo i criteri giusta l’allegato VI cifra 5 in collegamento con l’allegato III
-della direttiva 67/548/CEE del 27 giugno 1967139 concernente il ravvicinamento
+della direttiva 67/548/CEE del 27 giugno 1967138 concernente il ravvicinamento
 delle disposizioni legislative, regolamentari e amministrative relative alla classificazione, all’imballaggio e all’etichettatura delle sostanze pericolose, nella versione
-della direttiva 92/32/CEE del Consiglio del 30 aprile 1992140 concernente la settima
-modifica della direttiva 67/548/CEE sul ravvicinamento delle disposizioni legislative, regolamentari e amministrative relative alla classificazione, all’imballaggio e
-all’etichettatura delle sostanze pericolose.
 
+137
 138
-139
 
 Nuovo testo giusta il n. I dell’O del 4 nov. 1998 (RU 1999 39 1362).
 GU n. L 196 del 16 agosto 1967, pag. 1 ss. Il testo della direttiva può essere ordinato
 presso l’EDMZ, 3000 Berna, per contrassegno.
-140 GU n. L 154 del 5. giugno 1992, pag. 1 modificata dalle direttive:
-– 92/37/CEE (GU n. L 154 del 5 giugno 1992, pag. 30);
-– 92/69/CEE (GU n. L 383 del 29 dicembre 1992, pag. 113);
-– 93/21/CEE (GU n. L 110 del 4 maggio 1993, pag. 20);
-– 93/72/CEE (GU n. L 258 del 16 ottobre 1993, pag. 1);
-– 93/101/CEE (GU n. L 13 del 15 gennaio 1994, pag. 1);
-– 93/105/CEE (GU n. L 294 del 30 novembre 1993, pag. 21);
-– 94/69/CE (GU n. L 381 del 31.12.1994, pag. 1);
-– 96/54/CE (GU n. L 248 del 30 settembre 1996, pag. 1);
-– 96/56/CE (GU n. L 236 del 18 settembre 1996, pag. 35);
-– 97/69/CE (GU n. L 343 del 31 dicembre 1997, pag. 19).
-Il testo di queste direttive può essere ordinato presso l’EDMZ, 3003 Berna,
-per contrassegno.
 
 35
 
 814.013
 
-3
-
 Protezione dell’equilibrio ecologico
+
+della direttiva 92/32/CEE del Consiglio del 30 aprile 1992139 concernente la settima
+modifica della direttiva 67/548/CEE sul ravvicinamento delle disposizioni legislative, regolamentari e amministrative relative alla classificazione, all’imballaggio e
+all’etichettatura delle sostanze pericolose.
+
+3
 
 Pittogramma «N pericoloso per l’ambiente»
 
 Le sostanze pericolose per l’ambiente devono essere contrassegnate con il seguente
 pittogramma conformemente alla loro classificazione secondo la cifra 2:
-N
 
 Pericoloso per l’ambiente
 
@@ -2434,21 +2370,41 @@ Consigli di sicurezza
 
 1 Le sostanze pericolose per l’ambiente devono eventualmente essere contrassegnate
 con uno o più consigli di sicurezza S35, S56, S57, S59, S60, S61 giusta l’allegato IV
-della direttiva 67/548/CEE del 27 giugno 1967141 concernente il ravvicinamento
+della direttiva 67/548/CEE del 27 giugno 1967140 concernente il ravvicinamento
 delle disposizioni legislative, regolamentari e amministrative relative alla classificazione, all’imballaggio e all’etichettatura delle sostanze pericolose, nella versione
-della direttiva 92/32/CEE del Consiglio del 30 aprile 1992142 concernente la settima
+
+139
+
+GU n. L 154 del 5. giugno 1992, pag. 1 modificata dalle direttive:
+– 2/37/CEE (GU n. L 154 del 5 giugno 1992, pag. 30);
+– 2/69/CEE (GU n. L 383 del 29 dicembre 1992, pag. 113);
+– 93/21/CEE (GU n. L 110 del 4 maggio 1993, pag. 20);
+– 3/72/CEE (GU n. L 258 del 16 ottobre 1993, pag. 1);
+– 93/101/CEE (GU n. L 13 del 15 gennaio 1994, pag. 1);
+– 93/105/CEE (GU n. L 294 del 30 novembre 1993, pag. 21);
+– 94/69/CE (GU n. L 381 del 31.12.1994, pag. 1);
+– 96/54/CE (GU n. L 248 del 30 settembre 1996, pag. 1);
+– 96/56/CE (GU n. L 236 del 18 settembre 1996, pag. 35);
+– 97/69/CE (GU n. L 343 del 31 dicembre 1997, pag. 19).
+Il testo di queste direttive può essere ordinato presso l’EDMZ, 3003 Berna,
+per contrassegno.
+140 GU n. L 196 del 16 agosto 1967, pagg. 1 ss. Il testo della direttiva può essere ordinato
+presso l’EDMZ, per contrassegno.
+
+36
+
+Sostanze pericolose
+
+814.013
+
+della direttiva 92/32/CEE del Consiglio del 30 aprile 1992141 concernente la settima
 modifica della direttiva 67/548/CEE sul ravvicinamento delle disposizioni legislative, regolamentari e amministrative relative alla classificazione, all’imballaggio e
 all’etichettatura delle sostanze pericolose.
 2 I criteri per l’assegnazione dei consigli di sicurezza sono retti dall’allegato VI cifra
 6 della direttiva menzionata nel capoverso 1.
 
 141
-142
 
-36
-
-GU n. L 196 del 16 agosto 1967, pagg. 1 ss. Il testo della direttiva può essere ordinato
-presso l’EDMZ, per contrassegno.
 GU n. L 154 del 5. giugno 1992, pag. 1 modificata dalle direttive:
 – 92/37/CEE (GU n. L 154 del 5 giugno 1992, pag. 30);
 – 92/69/CEE (GU n. L 383 del 29 dicembre 1992, pag. 113);
@@ -2463,9 +2419,11 @@ GU n. L 154 del 5. giugno 1992, pag. 1 modificata dalle direttive:
 Il testo di queste direttive può essere ordinato presso l’EDMZ, 3003 Berna,
 per contrassegno.
 
+37
+
 814.013
 
-Sostanze pericolose
+Protezione dell’equilibrio ecologico
 
 Allegato 1.2
 (art. 35 cpv. 4)
@@ -2477,6 +2435,8 @@ Cifra
 Indicazioni di pericolo per l’ambiente
 Pittogramma
 
+11
+
 Esempi di diciture
 
 Non spruzzare su fiori in boccio o sbocciati
@@ -2484,14 +2444,9 @@ Non trattare piante infestate da pidocchi
 Prudenza se le colture vicine sono in fiore o se
 sono frammiste a erbacce in fiore
 Impiegare soltanto in assenza di vento
-
-11
-
 Tossico per le api
-12
 
-Pericoloso per le acque
-sotterranee
+12
 
 Impiego vietato nelle zone di protezione S
 (S1, S2 e S3) di captazioni di sorgenti o di
@@ -2499,19 +2454,22 @@ acque sotterranee
 Non spandere su maggesi completi o parziali
 Non impiegare in zone carstiche o su suoli
 porosi
+Pericoloso per le acque
+sotterranee
+
+38
+
 Non impiegare nella manutenzione dei binari
 Deposito vietato nelle zone di protezione S
 (S1, S2 e S3) di captazioni di sorgenti o di
 acque sotterranee
 
-37
-
 814.013
+
+Sostanze pericolose
 
 2
 Cifra
-
-Protezione dell’equilibrio ecologico
 
 Indicazioni di misure protettive
 Pittogramma
@@ -2526,38 +2484,38 @@ al servizio di nettezza urbana
 Rifiuti urbani
 22
 
-Rifiuti speciali
-
-23
-
-Divieto di eliminazione
-attraverso le canalizzazioni
-
-38
-
 Consegnare come rifiuto speciale alla ditta ....
 Riconsegnare come rifiuto speciale al punto di
 vendita
 Riconsegnare come rifiuto speciale al centro
 di raccolta dei veleni
+Rifiuti speciali
+
 Consegnare come rifiuto speciale al centro di
 raccolta degli oli esausti
 Osservazione: la dicitura deve indicare il
 modo di eliminazione raccomandato
+
+23
+
 Non versare i residui nelle canalizzazioni o nel
-WC, ma consegnarli al servizio di nettezza
-urbana
+WC, ma consegnarli al servizio di nettezza urbana
 Non versare i residui nelle canalizzazioni o nel
 WC, ma riconsegnarli al punto di vendita o a
 un posto di raccolta dei rifiuti
+Divieto di eliminazione
+attraverso le canalizzazioni
+
 Osservazione: la dicitura deve indicare il
 modo di eliminazione raccomandato
 
+39
+
 814.013
 
-Sostanze pericolose
+Protezione dell’equilibrio ecologico
 
-Allegato 2143
+Allegato 2142
 (art. 19)
 
 Indicazioni minime per la dichiarazione di sostanze nuove
@@ -2566,7 +2524,6 @@ Nell’elenco in appresso sono indicati i dati minimali richiesti per la dichiar
 delle sostanze nuove. L’elenco vale anche per le sostanze vecchie, per le quali il Dipartimento ha ordinato una valutazione ai sensi dell’articolo 13.
 In casi motivati singoli dati riportati sull’elenco in appresso possono essere tralasciati o sostituiti con altri equivalenti o più idonei.
 Elenco dei dati minimali richiesti
-
 1
 
 Generalità
@@ -2593,17 +2550,17 @@ Composizione
 Metodi di accertamento e di determinazione
 – Metodo d’analisi o indicazione su chi ne dispone
 
-143
+142
+
+40
 
 Aggiornato giusta il n. I dell’O del 4 nov. 1998 (RU 1999 39 1362).
 
-39
-
-814.013
+Sostanze pericolose
 
 3
 
-Protezione dell’equilibrio ecologico
+814.013
 
 Fabbricazione e impiego
 Luogo di fabbricazione (sintesi chimica)
@@ -2635,19 +2592,18 @@ Caratteristiche fisico-chimiche
 – Tensione superficiale
 Ecologia
 – Degradabilità nell’acqua
-– Tossicità per i pesci144
+– Tossicità per i pesci143
 – Dafnie: galleggiabilità e riproduzione
 Potere mutageno
 – Test batteriologico con e senza attivazione del metabolismo
-– Test non batteriologici145
-Tossicità per i mammiferi146 147
+– Test non batteriologici144
+Tossicità per i mammiferi145 146
+Effetti indiretti a lungo termine sull’uomo noti
 
+143
 144
 145
 146
-147
-
-40
 
 Le disposizioni della legislazione sulla protezione degli animali devono essere rispettate.
 Le disposizioni della legislazione sulla protezione degli animali devono essere rispettate.
@@ -2655,45 +2611,37 @@ Le disposizioni della legislazione sulla protezione degli animali devono essere 
 La documentazione a sostegno di detti dati deve essere inviata all’Ufficio federale solo su
 richiesta.
 
-Sostanze pericolose
-
-814.013
-
-Effetti indiretti a lungo termine sull’uomo noti
-
-5
-
-Neutralizzazione ed eliminazione
-–
-–
-–
-
-Possibilità di riutilizzazione
-Possibilità di neutralizzazione
-Dati sull’eliminazione controllata
-
-–
-
-Breve valutazione riassuntiva sulla compatibilità con l’ambiente, come
-pure diciture previste e pittogrammi (allegato 1)
-Eliminazione raccomandata
-
-6
-
-Valutazione
-
-–
-
 41
 
 814.013
 
+42
+
 Protezione dell’equilibrio ecologico
+
+5
+
+Neutralizzazione ed eliminazione
+– Possibilità di riutilizzazione
+– Possibilità di neutralizzazione
+– Dati sull’eliminazione controllata
+
+6
+
+Valutazione
+– Breve valutazione riassuntiva sulla compatibilità con l’ambiente, come
+pure diciture previste e pittogrammi (allegato 1)
+– Eliminazione raccomandata
+
+814.013
+
+Sostanze pericolose
 
 Allegato 3
 
 Ulteriori disposizioni per sostanze speciali
-Allegato 3. 1148
+
+Allegato 3. 1147
 (art. 9, 11, 35 e 61)
 
 Composti organici alogenati
@@ -2725,9 +2673,7 @@ Eccezioni
 
 Il divieto non vale per:
 
-148
-
-42
+147
 
 a.
 
@@ -2745,17 +2691,22 @@ d.
 
 l’importazione di rifiuti contenenti composti organici alogenati in vista della
 loro eliminazione da parte di una ditta titolare di un’autorizzazione ai sensi
-dell’articolo 32 capoverso 2 lettera b della legge federale sulla protezione
-dell’ambiente.
 
 Aggiornato giusta il n. I dell’O del 29 nov. 1995 (RU 1995 5505) e n. 3 dell’all. 5 dell’O
 del 28 ott. 1998 sulla protezione delle acque, in vigore dal 1° gen. 1999 (RS 814.201).
 
-Sostanze pericolose
+43
+
+814.013
+
+Protezione dell’equilibrio ecologico
+
+dell’articolo 32 capoverso 2 lettera b della legge federale sulla protezione
+dell’ambiente.
 
 3
 
-814.013
+44
 
 Elenco dei composti organici alogenati vietati
 a.
@@ -2786,11 +2737,11 @@ d.
 
 Bifenili, terfenili, naftaline e diarilalcani alogenati
 – bifenili alogenati con formula C12HnX10-n;
-X = alogeno, 0 n 9
+X = alogeno, 0 ≤ n ≤ 9
 – terfenili alogenati con formula C18HnX14-n;
-X = alogeno, 0 n 13
+X = alogeno, 0 ≤ n ≤ 13
 – naftaline alogenate con formula C10HnX8-n;
-X = alogeno, 0 n 7
+X = alogeno, 0 ≤ n ≤ 7
 – Monometiltetraclorodifenilmetano (n. CAS 76253-60-6)
 – Monometildiclorodifenilmetano
 – Monometildibromodifenilmetano (n. CAS 99688-47-8).
@@ -2804,17 +2755,15 @@ DDT e composti simili
 – Metossicloro;
 – Pertano.
 
+Sostanze pericolose
+
+814.013
+
 f.
 
 Acido grassi triclorofenossici e loro derivati
 – Acido tricloro-2,4,5 fenossiacetico, i suoi sali e i composti tricoloro2,4,5 fenossiacetilici;
 – Acido 2-tricloro 2,4,5 fenossipropionico, i suoi sali e i composti 2-tricloro-2,4,5 fenossipropionici.
-
-43
-
-814.013
-
-Protezione dell’equilibrio ecologico
 
 g.
 
@@ -2887,21 +2836,25 @@ b.
 
 impiegati fino al 31 agosto 1989.
 
-4 Per le sostanze ai sensi dei capoversi 2 e 3 fornite come componenti di prodotti per
+45
 
+814.013
+
+Protezione dell’equilibrio ecologico
+
+4 Per le sostanze ai sensi dei capoversi 2 e 3 fornite come componenti di prodotti per
 il trattamento delle piante o di prodotti per la protezione del legno valgono i termini
 di transizione secondo l’articolo 73.
 5 Gli articoli di tessili e di cuoio contenenti sostanze ai sensi della cifra 3 possono
-
 ancora essere importati come merce commerciabile fino al 31 agosto 1989.
 
-44
+46
 
 814.013
 
 Sostanze pericolose
 
-Allegato 3.2149
+Allegato 3.2148
 (art. 9, 11, 35 e 61)
 
 Mercurio
@@ -2956,7 +2909,7 @@ antichità;
 
 e.
 
-prodotti cosmetici che, secondo l’ordinanza del 26 giugno 1995150 sui prodotti cosmetici, possono contenere mercurio.
+prodotti cosmetici che, secondo l’ordinanza del 26 giugno 1995149 sui prodotti cosmetici, possono contenere mercurio.
 
 2 Se la tecnica non conosce un surrogato senza mercurio e se non si impiega più
 
@@ -2970,6 +2923,18 @@ b.
 
 apparecchi da laboratorio;
 
+148
+
+Aggiornato giusta il n. I dell’O del 29 nov. 1995 (RU 1995 5505) e del 1° lug. 1998,
+in vigore dal 1° ott. 1998 (RU 1998 2009).
+149 RS 817.042.1
+
+47
+
+814.013
+
+Protezione dell’equilibrio ecologico
+
 c.
 
 corpi luminosi;
@@ -2982,24 +2947,11 @@ e.
 
 prodotti per l’otturazione di denti;
 
-149
-
-Aggiornato giusta il n. I dell’O del 29 nov. 1995 (RU 1995 5505) e del 1° lug. 1998, in
-vigore dal 1° ott. 1998 (RU 1998 2009).
-150 RS 817.042.1
-
-45
-
-814.013
-
 f.
-
-Protezione dell’equilibrio ecologico
 
 sostanze ausiliarie per processi di fabbricazione.
 
 3 Per la fornitura e l’importazione di pile e accumulatori contenenti mercurio vale
-
 l’allegato 4.10.
 
 32
@@ -3052,21 +3004,18 @@ non si impiega più mercurio di quanto sia necessario per lo scopo perseguito.
 Disposizioni transitorie
 
 1 I prodotti e gli oggetti mercuriali, di cui sono vietate in base al presente allegato la
-
 fornitura e l’importazione, possono ancora essere forniti o importati fino al 31 agosto
 1987.
-2 Il mercurio elementare, i composti del mercurio e i prodotti mercuriali, il cui im-
-
-piego è vietato in base al presente allegato, possono ancora essere impiegati fino al
+2 Il mercurio elementare, i composti del mercurio e i prodotti mercuriali, il cui impiego è vietato in base al presente allegato, possono ancora essere impiegati fino al
 31 agosto 1989.
 
-46
+48
 
 814.013
 
 Sostanze pericolose
 
-Allegato 3.3151
+Allegato 3.3150
 (art. 9, 11, 35 e 61)
 
 Amianto
@@ -3102,6 +3051,8 @@ tremolite.
 
 2 Sono considerati contenenti amianto:
 
+2
+
 a.
 
 i prodotti e gli oggetti che contengono amianto in altra forma che quella di
@@ -3110,8 +3061,6 @@ impurità inevitabile;
 b.
 
 i prodotti e gli oggetti come veicoli, macchine, apparecchi, strumenti e dispositivi, che comportano parti contenenti amianto.
-
-2
 
 Impiego dell’amianto
 
@@ -3127,33 +3076,14 @@ Prodotti e oggetti
 1 A partire dalla data indicata, i seguenti prodotti e oggetti contenenti amianto non
 
 possono più essere né forniti né importati come merce commerciabile:
-Prodotti, oggetti
 
-a.
-b.
-c.
-d.
-
-151
-
-Lastre d’amianto piane o ondulate, di grande formato
-Tubi per il drenaggio dell’acqua nelle case
-Condotte di pressione e canalizzazioni
-Guarnizioni d’attrito per veicoli a motore, macchine e impianti
-industriali
-
-Data
-
-1° gennaio 1991
-1° gennaio 1991
-1° gennaio 1995
-1° gennaio 1992
+150
 
 Introdotto dal n. I dell’O dell’11 gen. 1989 (RU 1989 270). Aggiornato giusta il n. 14
 dell’all. 1 all’O del 19 giu. 1995 conc. le esigenze tecniche per i veicoli stradali, in vigore
 dal 1° ott. 1995 (RS 741.41).
 
-47
+49
 
 814.013
 
@@ -3161,34 +3091,73 @@ Protezione dell’equilibrio ecologico
 
 Prodotti, oggetti
 
-e.
-
 Data
 
-Guarnizioni d’attrito di ricambio per veicoli a motore, veicoli
-ferroviari, macchine e impianti industriali con particolari caratteristiche tecniche
-Guarnizioni della testata per motori di vecchio tipo
-Giunti piatti statici e guarnizioni dinamiche per elementi sottoposti a forti sollecitazioni
-Filtri e mezzi ausiliari di filtraggio per la produzione di bevande
-Filtri ultrafini e per sterilizzazione per la produzione di bevande
-e di medicinali
-Diaframmi per processi di elettrolisi
+a.
+
+Lastre d’amianto piane o ondulate, di grande formato
+
+1° gennaio 1991
+
+b.
+
+Tubi per il drenaggio dell’acqua nelle case
+
+1° gennaio 1991
+
+c.
+
+Condotte di pressione e canalizzazioni
+
+1° gennaio 1995
+
+d.
+
+Guarnizioni d’attrito per veicoli a motore, macchine e
+impianti industriali
+
+1° gennaio 1992
+
+e.
+
+Guarnizioni d’attrito di ricambio per veicoli a motore,
+veicoli ferroviari, macchine e impianti industriali con
+particolari caratteristiche tecniche
+
+1° gennaio 1995
 
 f.
+
+Guarnizioni della testata per motori di vecchio tipo
+
+1° gennaio 1995
+
 g.
+
+Giunti piatti statici e guarnizioni dinamiche per elementi
+sottoposti a forti sollecitazioni
+
+1° gennaio 1995
+
+Filtri e mezzi ausiliari di filtraggio per la produzione di
+bevande
+
+1° gennaio 1991
+
+Filtri ultrafini e per sterilizzazione per la produzione di
+bevande e di medicinali
+
+1° gennaio 1995
+
+Diaframmi per processi di elettrolisi
+
+1° gennaio 1995
+
 h.
 i.
 k.
 
-1° gennaio 1995
-1° gennaio 1995
-1° gennaio 1995
-1° gennaio 1991
-1° gennaio 1995
-1° gennaio 1995
-
 2 Dal 1° marzo 1990 tutti gli altri prodotti e oggetti contenenti amianto non possono
-
 più essere né forniti né importati come merce commerciabile.
 
 32
@@ -3196,9 +3165,9 @@ più essere né forniti né importati come merce commerciabile.
 Eccezioni
 
 1 Su domanda motivata del fabbricante o del commerciante, l’Ufficio federale può
-
 permettere che determinati prodotti o oggetti vengano forniti o importati come merce
 commerciale anche dopo le date indicate alla cifra 31, se:
+
 a.
 
 la tecnica non conosce un surrogato dell’amianto e non si usa più amianto di
@@ -3208,11 +3177,22 @@ b.
 
 a causa delle particolari caratteristiche tecniche si possono impiegare soltanto pezzi di ricambio contenenti amianto.
 
-2 Prodotti e oggetti possono anche essere forniti o importati come merce commer-
+2 Prodotti e oggetti possono anche essere forniti o importati come merce commerciale anche dopo le date indicate alla cifra 31, nella misura in cui le disposizioni
+della direttiva n. 76/769 del Consiglio, del 27 settembre 1976151, concernenti il ravvicinamento delle disposizioni legislative, regolamentari e amministrative degli Stati
+membri relative alla limitazione dell’immissione nel mercato e dell’impiego di de-
 
-ciale anche dopo le date indicate alla cifra 31, nella misura in cui le disposizioni
-della direttiva n. 76/769 del Consiglio, del 27 settembre 1976152, concernenti il ravvicinamento delle disposizioni legislative, regolamentari e amministrative degli Stati
-membri relative alla limitazione dell’immissione nel mercato e dell’impiego di determinate sostanze e preparazioni pericolose che permettono l’impiego di crisotile
+151
+
+50
+
+GUCE n. L 262 del 27.9.1976, pag. 201 (per quanto concerne l’amianto,
+cfr. le modificazioni 83/478 , 85/610 (GUCE n. L 375 del 31.12.1985, pag. 1] e 91/659 ).
+
+814.013
+
+Sostanze pericolose
+
+terminate sostanze e preparazioni pericolose che permettono l’impiego di crisotile
 per i veicoli stradali.
 
 33
@@ -3220,13 +3200,8 @@ per i veicoli stradali.
 Etichetta
 
 1 Il fabbricante può fornire fusti o imballaggi per amianto o per prodotti o oggetti
-
 contenenti amianto come pure prodotti o oggetti non imballati contenenti amianto
 soltanto se sono muniti di un’etichetta recante le indicazioni seguenti:
-
-152
-
-48
 
 a.
 
@@ -3235,25 +3210,23 @@ il nome del fabbricante;
 b.
 
 una dicitura che indichi i pericoli per l’ambiente e le misure protettive, redatta nelle tre lingue ufficiali e conforme al modello seguente:
+Testa
 
-GUCE n. L 262 del 27.9.1976, pag. 201 (per quanto concerne l’amianto, cfr. le modificazioni 83/478 , 85/610 (GUCE n. L 375 del 31.12.1985, pag. 1] e 91/659 ).
-
-814.013
-
-Sostanze pericolose
+Colonna
 
 H = almeno 5 cm
 B = almeno 2,5 cm
 h1 = 40 % di H
 h2 = 60 % di H
-Testa: «a» bianco su
-Colonna fondo nero
+Testa:
+«a» bianco su
+fondo nero
 Colonna: testo nero o
-bianco su fondo rosso
-
-Testa
+bianco su
+fondo rosso
 
 2 Se la dicitura è stampata direttamente sul prodotto o sull’oggetto, per la testa e la
+
 colonna è sufficiente un solo colore, purché si stacchi nettamente dallo sfondo. Le
 colonne con il testo possono anche essere disposte, sotto un’unica testa, una accanto
 all’altra o una sotto l’altra.
@@ -3273,6 +3246,13 @@ Istruzioni per l’uso
 
 Se il prodotto o l’oggetto contenente amianto è sottoposto, nell’ambito del suo impiego previsto, ad una lavorazione che può liberare polvere fine, il fabbricante può
 fornirlo soltanto se le istruzioni per l’uso contengono, nelle tre lingue ufficiali:
+
+51
+
+814.013
+
+Protezione dell’equilibrio ecologico
+
 a.
 
 l’avviso che un impiego non conforme comporta il pericolo di malattie polmonari e un maggior rischio cancerogeno;
@@ -3286,32 +3266,26 @@ raccomandazioni sulle misure protettive.
 Eliminazione
 
 I rifiuti contenenti fibre di amianto libere o suscettibili di divenire tali possono essere
-consegnate soltanto ai titolari di un’autorizzazione ai sensi dell’articolo 17 dell’ordinanza del 12 novembre 1986153 sul traffico dei rifiuti speciali.
-
-153
-
-RS 814.610
-
-49
-
-814.013
+consegnate soltanto ai titolari di un’autorizzazione ai sensi dell’articolo 17 dell’ordinanza del 12 novembre 1986152 sul traffico dei rifiuti speciali.
 
 5
-
-Protezione dell’equilibrio ecologico
 
 Disposizione transitoria
 
 Il fabbricante può ancora fornire fusti o imballaggi per amianto o per prodotti o oggetti contenenti amianto come pure prodotti o oggetti non imballati contenenti
 amianto, che non siano conformi alle cifre 33 e 34, fino al 28 febbraio 1990.
 
-50
+152
+
+52
+
+RS 814.610
 
 814.013
 
 Sostanze pericolose
 
-Allegato 3.4154
+Allegato 3.4153
 (art. 9, 11, 35 e 61)
 
 Sostanze che impoveriscono lo strato di ozono
@@ -3364,36 +3338,36 @@ il bromometano.
 
 2 Sono equiparati alle sostanze che impoveriscono lo strato di ozono:
 
-154
-
 a.
+
+153
 
 le miscele semplici con sostanze secondo il capoverso 1;
 
+Introdotto dal n. I dell’O del 22 nov. 1989 (RU 1989 2420). Nuovo testo giusta il n. I
+dell’O del 14 ago. 1991 (RU 1991 1981). Aggiornato giusta il n. I dell’O
+del 29 nov. 1995, in vigore dal 1° gen. 1996 (RU 1995 5505).
+
+53
+
+814.013
+
 b.
+
+Protezione dell’equilibrio ecologico
 
 i prodotti con sostanze secondo il capoverso 1, nella misura in cui si trovano
 in contenitori che servono esclusivamente al trasporto o all’immagazzinamento di tali sostanze.
 
-Introdotto dal n. I dell’O del 22 nov. 1989 (RU 1989 2420). Nuovo testo giusta il n. I
-dell’O del 14 ago. 1991 (RU 1991 1981). Aggiornato giusta il n. I dell’O del 29 nov.
-1995, in vigore dal 1° gen. 1996 (RU 1995 5505).
-
-51
-
-814.013
-
 2
 21
-
-Protezione dell’equilibrio ecologico
 
 Divieti
 Impiego
 
 1 Le sostanze che impoveriscono lo strato di ozono non possono essere impiegate,
-
 tranne che:
+
 a.
 
 per la fabbricazione di prodotti od oggetti che in base alle disposizioni della
@@ -3410,7 +3384,7 @@ a scopo di ricerca.
 
 d.
 
-per la lotta contro i parassiti, previa autorizzazione secondo l’articolo 35 dell’ordinanza del 19 settembre 1983155 sui veleni.
+per la lotta contro i parassiti, previa autorizzazione secondo l’articolo 35 dell’ordinanza del 19 settembre 1983154 sui veleni.
 
 2 L’Ufficio federale può autorizzare deroghe di durata limitata per altri impieghi, se:
 
@@ -3439,30 +3413,31 @@ strato di ozono; è esclusa dal divieto la fabbricazione di sostanze che impover
 b.
 
 importare ed esportare sostanze che impoveriscono lo strato di ozono; il divieto non vale per le importazioni provenienti dagli Stati e per le esportazioni destinate agli Stati che si attengono alle disposizioni approvate dalla
-Svizzera nell’ambito del Protocollo di Montreal del 16 settembre 1987156
+Svizzera nell’ambito del Protocollo di Montreal del 16 settembre 1987155
 sulle sostanze che impoveriscono lo strato di ozono (Protocollo);
 
 2 ...
 
-23
-
-Elenchi
-
-L’Ufficio federale tiene degli elenchi di detti Stati, sostanze, prodotti e oggetti nonché degli impieghi consentiti. Gli elenchi sono pubblici e possono essere consultati
-liberamente.
+154
 155
-156
 
-52
+54
 
 RS 813.01
 RS 0.814.021
 
 Sostanze pericolose
 
-3
+23
 
 814.013
+
+Elenchi
+
+L’Ufficio federale tiene degli elenchi di detti Stati, sostanze, prodotti e oggetti nonché degli impieghi consentiti. Gli elenchi sono pubblici e possono essere consultati
+liberamente.
+
+3
 
 Obbligo di dichiarare per gli importatori e gli esportatori
 
@@ -3503,7 +3478,7 @@ vigore del relativo allegato del Protocollo.
 l’anno 1991. Nella misura in cui sono disponibili, devono comunicare anche i dati
 relativi agli anni 1989 e 1990.
 
-53
+55
 
 814.013
 
@@ -3512,7 +3487,8 @@ Protezione dell’equilibrio ecologico
 Allegato 4
 
 Ulteriori disposizioni per gruppi di prodotti e oggetti
-Allegato 4.1157
+
+Allegato 4.1156
 (art. 9, 11, 35 e 61)
 
 Detersivi per tessili
@@ -3521,9 +3497,8 @@ Detersivi per tessili
 Definizione
 
 1 Sono considerati detersivi per tessili i prodotti di lavatura e i prodotti ausiliari di
+lavatura per tessili che vengono eliminati insieme alle acque di scarico. Ne fanno segnatamente parte:
 
-lavatura per tessili che vengono eliminati insieme alle acque di scarico. Ne fanno
-segnatamente parte:
 a.
 
 i detersivi per il prelavaggio e i detersivi combinati;
@@ -3562,15 +3537,22 @@ I detersivi per tessili possono essere forniti a scopo commerciale, fabbricati p
 privato e importati come merce commerciabile solo se soddisfano le esigenze di cui
 alle cifre 22 a 24.
 
+156
+
+56
+
+Aggiornato giusta il n. I dell’O del 29 nov. 1995 (RU 1995 5505) e il n. I dell’O
+del 4 nov. 1998 (RU 1999 39 1362).
+
+Sostanze pericolose
+
 22
+
+814.013
 
 Composizione
 
 1 I detersivi per tessili non devono contenere:
-
-157
-
-54
 
 a.
 
@@ -3585,10 +3567,6 @@ c.
 acidi etilendiamminotetracetici (EDTA), acidi propilendiamminotetracetici
 (PDTA) o i loro sali o composti derivati in quantità superiori allo 0,5 per
 cento della massa (in totale);
-Aggiornato giusta il n. I dell’O del 29 nov. 1995 (RU 1995 5505) e il n. I dell’O del 4
-nov. 1998 (RU 1999 39 1362).
-
-Sostanze pericolose
 
 d.
 
@@ -3601,8 +3579,6 @@ fosfati;
 f.
 
 fosforo in quantità superiore allo 0,5 per cento della massa.
-
-814.013
 
 2 Il Dipartimento stabilisce quali esigenze in materia di degradabilità i tensioattivi
 
@@ -3673,19 +3649,24 @@ i policarbossilati.
 di percentuali:
 –
 
-inferiore al 5%,
+inferiore al 5 %,
 
 –
 
-dal 5% a meno del 15%,
+dal 5 % a meno del 15 %,
+57
+
+814.013
+
+Protezione dell’equilibrio ecologico
 
 –
 
-dal 15% a meno del 30%,
+dal 15 % a meno del 30 %,
 
 –
 
-superiore al 30%.
+superiore al 30 %.
 
 3 Indipendentemente dalla loro concentrazione e senza indicazioni sul loro tenore
 
@@ -3698,27 +3679,28 @@ b.
 
 i conservanti/disinfettanti.
 
-4 Le indicazioni devono figurare direttamente sull’imballaggio o su un’etichetta fissata all’imballaggio. Se il detersivo per tessili è fornito a un utilizzatore professiona-
-
-55
-
-814.013
-
-Protezione dell’equilibrio ecologico
-
-le o commerciale, le indicazioni possono essere comunicate in un’altra forma appropriata (p.es. scheda tecnica di dati, scheda di dati di sicurezza).
+4 Le indicazioni devono figurare direttamente sull’imballaggio o su un’etichetta fissata all’imballaggio. Se il detersivo per tessili è fornito a un utilizzatore professionale o commerciale, le indicazioni possono essere comunicate in un’altra forma appropriata (p.es. scheda tecnica di dati, scheda di dati di sicurezza).
 
 24
 
 Istruzioni per l’uso
 
 1 Nelle istruzioni per l’uso dei detersivi per tessili il dosaggio deve essere indicato in
-
 unità SI (millilitri o grammi). Un dosaggio dipendente dalla durezza dell’acqua deve
 essere commisurato alle seguenti estensioni di durezza (durezza totale):
-– inferiore a 15° df.
-– da 15° a 25° df,
-– superiore a 25° df.
+
+–
+
+inferiore a 15° df.
+
+–
+
+da 15° a 25° df,
+
+–
+
+superiore a 25° df.
+
 2 Il capoverso 1 non si applica se il detersivo per tessili è fornito a un utilizzatore
 
 professionale o commerciale.
@@ -3729,13 +3711,13 @@ Disposizione transitoria
 
 I detersivi per tessili che soddisfano le prescrizioni delle cifre 23 e 24 secondo il diritto previgente possono essere ancora forniti fino al 30 novembre 1999.
 
-56
-
-Sostanze pericolose
+58
 
 814.013
 
-Allegato 4.2158
+Sostanze pericolose
+
+Allegato 4.2157
 (art. 9, 11, 35 e 61)
 
 Prodotti di pulizia
@@ -3811,7 +3793,18 @@ I prodotti di pulizia possono essere forniti a scopo commerciale, fabbricati per
 privato e importati come merce commerciabile solo se soddisfano le esigenze di cui
 alle cifre 22 a 24.
 
+157
+
+Aggiornato giusta il n. I dell’O del 29 nov. 1995 (RU 1995 5505) e il n. I dell’O
+del 4 nov. 1998 (RU 1999 39 1362).
+
+59
+
+814.013
+
 22
+
+Protezione dell’equilibrio ecologico
 
 Composizione
 
@@ -3819,20 +3812,9 @@ Composizione
 
 a.
 
-158
-
 composti organici alogenati liquidi come il cloruro di metilene, il tricloroetilene e il percloroetilene;
 
-Aggiornato giusta il n. I dell’O del 29 nov. 1995 (RU 1995 5505) e il n. I dell’O del 4
-nov. 1998 (RU 1999 39 1362).
-
-57
-
-814.013
-
 b.
-
-Protezione dell’equilibrio ecologico
 
 acidi etilendiamminotetracetici (EDTA), acidi propilendiamminotetracetici
 (PDTA) o i loro sali o composti derivati in quantità superiori all’1 per cento
@@ -3856,9 +3838,8 @@ non si impiegano più composti organici alogenati liquidi di quanto sia necessar
 
 Etichettatura
 
-1 Per i prodotti di pulizia devono essere indicati i seguenti componenti, se sono con-
+1 Per i prodotti di pulizia devono essere indicati i seguenti componenti, se sono contenuti in misura superiore allo 0,2 per cento della massa:
 
-tenuti in misura superiore allo 0,2 per cento della massa:
 a.
 
 i fosfati;
@@ -3908,6 +3889,9 @@ l.
 gli zeoliti;
 
 m. gli idrocarburi aromatici;
+
+60
+
 n.
 
 gli idrocarburi alifatici;
@@ -3924,31 +3908,28 @@ q.
 
 il paradiclorobenzene.
 
-2 In tal caso il tenore dei componenti deve essere indicato secondo le seguenti classi
-
-di percentuali:
-
-58
-
-–
-
-inferiore al 5%,
-
-–
-
-dal 5% a meno del 15%,
-
-–
-
-dal 15% a meno del 30%,
-
 Sostanze pericolose
-
-–
 
 814.013
 
-superiore al 30%.
+2 In tal caso il tenore dei componenti deve essere indicato secondo le seguenti classi
+
+di percentuali:
+–
+
+inferiore al 5 %,
+
+–
+
+dal 5 % a meno del 15 %,
+
+–
+
+dal 15 % a meno del 30 %,
+
+–
+
+superiore al 30 %.
 
 3 Indipendentemente dalla loro concentrazione e senza indicazioni sul loro tenore
 
@@ -3980,17 +3961,17 @@ Disposizione transitoria
 I prodotti di pulizia che soddisfano le prescrizioni della cifra 23 secondo il diritto
 previgente possono essere ancora forniti fino al 30 novembre 1999.
 
-59
+61
 
 814.013
 
 Protezione dell’equilibrio ecologico
 
-Allegato 4.3159
+Allegato 4.3158
 (art. 9, 11, 35 e 61)
 
 Prodotti fitosanitari
-1.
+1
 
 Definizioni
 
@@ -4014,7 +3995,10 @@ i regolatori per lo sviluppo delle piante.
 sullo sviluppo delle piante ma non servono alla loro nutrizione.
 5 I prodotti per la conservazione delle scorte non sono considerati prodotti fitosanitari.
 
-2. Fornitura ed importazione
+2
+
+Fornitura ed importazione
+
 1 Salvo se destinati alla ricerca, i prodotti fitosanitari non possono essere forniti:
 
 a.
@@ -4038,21 +4022,16 @@ b.
 nelle foreste sul legno abbattuto.
 
 3 I prodotti fitosanitari possono essere importati solo se conformi alle prescrizioni
-
 svizzere in materia di fornitura. Ciò non concerne:
-
-159
-
-60
 
 a.
 
+158
+
+62
+
 i prodotti fitosanitari che dopo l’importazione vengono modificati o reimballati in modo da corrispondere alle prescrizioni in materia di fornitura o di
 esportazione;
-
-b.
-
-i prodotti fitosanitari per l’agricoltura figuranti nella lista valida dell’Ufficio federale dell’agricoltura secondo l’articolo 160 capoverso 7 della legge sull’agri-
 
 Nuovo testo giusta l’all. 2 n. 3 dell’O del 23 giu. 1999, in vigore dal 1° ago. 1999
 (RS 916.161).
@@ -4061,12 +4040,15 @@ Sostanze pericolose
 
 814.013
 
-coltura160 e nella lista valida dell’Ufficio federale della sanità pubblica secondo
-l’articolo 3a capoverso 1 della legge sui veleni del 21 marzo 1969161;
+b.
+
+i prodotti fitosanitari per l’agricoltura figuranti nella lista valida dell’UFAG secondo l’articolo 160 capoverso 7 della legge sull’agricoltura159 e nella lista valida dell’Ufficio federale della sanità pubblica secondo l’articolo 3a capoverso
+1 della legge sui veleni del 21 marzo 1969160;
+
 c.
 
 i prodotti fitosanitari per l’agricoltura omologati secondo l’articolo 22 capoverso 1 lettera b dell’ordinanza sui prodotti fitosanitari del 23 giugno
-1999162.
+1999161.
 
 4 Per l’importazione e la fornitura dei prodotti fitosanitari per l’agricoltura di cui al
 capoverso 3 lettere b e c è applicabile l’ordinanza sui prodotti fitosanitari.
@@ -4080,8 +4062,16 @@ l’autorizzazione può tollerare eccezioni.
 
 l’uso gli impieghi ammessi devono essere indicati in modo preciso ed esaustivo.
 
-3. Impiego ed eliminazione
+3
+
+Impiego ed eliminazione
+
 1 Fatti salvi i capoversi 4 e 5 i prodotti fitosanitari non possono essere impiegati:
+
+159
+160
+161
+162
 
 a.
 
@@ -4101,7 +4091,7 @@ nelle acque superficiali e in una fascia larga tre metri intorno alle acque supe
 
 e.
 
-nella zona di protezione delle acque sotterranee S1 (art. 29 cpv. 2 dell’ordinanza del 28 ottobre 1998163 sulla protezione delle acque; OPAc);
+nella zona di protezione delle acque sotterranee S1 (art. 29 cpv. 2 dell’ordinanza del 28 ottobre 1998162 sulla protezione delle acque; OPAc);
 
 f.
 
@@ -4109,28 +4099,23 @@ nella zona di protezione delle acque sotterranee S2 (art. 29 cpv. 2 OPAc), se
 l’autorità che rilascia l’autorizzazione per i prodotti fitosanitari che in virtù
 della loro mobilità e biodegradabilità possano raggiungere un punto di captazione dell’acqua potabile abbia posto un onere corrispondente.
 
-2 Inoltre i diserbanti e i regolatori per lo sviluppo delle piante non possono essere
-
-impiegati:
-a.
-
-160
-161
-162
-163
-
-sui tetti e sulle terrazze;
-
 RS 910.1
 RS 813.0
 RS 916.161
 RS 814.201
 
-61
+63
 
 814.013
 
 Protezione dell’equilibrio ecologico
+
+2 Inoltre i diserbanti e i regolatori per lo sviluppo delle piante non possono essere
+impiegati:
+
+a.
+
+sui tetti e sulle terrazze;
 
 b.
 
@@ -4150,9 +4135,7 @@ sfalcio regolare.
 
 3 Per l’impiego di prodotti fitosanitari nei settori d’alimentazione Zu e Zo (art. 29
 cpv. 1 lett. c e d OPAc) i Cantoni definiscono restrizioni oltre quanto sancito dai capoversi 1 e 2, sempre che necessario per la protezione delle acque. In particolare limitano l’impiego di un prodotto fitosanitario nel settore d’alimentazione Zu se questo è situato in un punto di captazione d’acqua potabile. Sono salvi i capoversi 4 e 5.
-4 Per l’impiego di prodotti fitosanitari nelle foreste è applicabile l’ordinanza sulle
-
-foreste del 30 novembre 1992164.
+4 Per l’impiego di prodotti fitosanitari nelle foreste è applicabile l’ordinanza sulle foreste del 30 novembre 1992163.
 5 L’impiego di prodotti fitosanitari su e ai bordi di impianti ferroviari nelle zone di
 protezione delle acque sotterranee S1 e S2 è proibito. Per l’impiego di prodotti fitosanitari su e ai bordi di impianti ferroviari fuori dalle zone S1 e S2 di zone di protezione delle acque sotterranee l’Ufficio federale dei trasporti d’intesa con l’Ufficio
 federale stabilisce le limitazioni e i divieti necessari per la protezione dell’ambiente.
@@ -4161,18 +4144,20 @@ Tiene conto della situazione locale e prima della decisione sente i Cantoni inte
 avevano fornito e che non sono più impiegati dal consumatore e ad eliminarli in
 modo adeguato; i prodotti fitosanitari venduti al dettaglio devono essere ripresi gratuitamente.
 
-4. Disposizioni transitorie
+4
+
+Disposizioni transitorie
+
 1 Fino al 31 dicembre 2000 l’autorità d’autorizzazione non può disporre oneri ai sensi del numero 3 capoverso 1 lettera f.
-2 Per l’impiego di diserbanti e regolatori per lo sviluppo delle piante è applicabile
-fino al 31 dicembre 2000 il numero 3 capoverso 2 lettera c nella versione del 30 novembre 1992; è salvo il numero 3 capoverso 4.
+2 Per l’impiego di diserbanti e regolatori per lo sviluppo delle piante è applicabile fi-
+
+no al 31 dicembre 2000 il numero 3 capoverso 2 lettera c nella versione del 30 novembre 1992; è salvo il numero 3 capoverso 4.
 3 I commercianti possono fornire i prodotti fitosanitari le cui etichette o istruzioni
 per l’uso non sono stati ancora adeguati alle esigenze per l’impiego nella zona di
-protezione delle acque sotterranee S2 (n. 3 cpv. 1 lett. f) al massimo per 3 mesi dopo
-che l’autorità d’autorizzazione ha posto un onere corrispondente. Detta autorità informa adeguatamente i commercianti in merito ai nuovi oneri di cui al numero 3 capoverso 1 lettera f concernenti prodotti fitosanitari già autorizzati.
 
-164
+163
 
-62
+64
 
 RS 921.01
 
@@ -4180,18 +4165,20 @@ Sostanze pericolose
 
 814.013
 
+protezione delle acque sotterranee S2 (n. 3 cpv. 1 lett. f) al massimo per 3 mesi dopo
+che l’autorità d’autorizzazione ha posto un onere corrispondente. Detta autorità informa adeguatamente i commercianti in merito ai nuovi oneri di cui al numero 3 capoverso 1 lettera f concernenti prodotti fitosanitari già autorizzati.
 4 I prodotti fitosanitari le cui etichette o istruzioni per l’uso non sono stati ancora
 
 adeguati alle esigenze per l’impiego nella zona di protezione delle acque sotterranee
 S2 (n. 3 cpv. 1 lett. f) possono continuare ad essere utilizzati in questa zona.
 
-63
+65
 
 814.013
 
 Protezione dell’equilibrio ecologico
 
-Allegato 4.4165
+Allegato 4.4164
 (art. 9, 11, 35 e 61)
 
 Prodotti per la protezione del legno
@@ -4199,29 +4186,79 @@ Prodotti per la protezione del legno
 
 Definizioni
 
-1 Sono considerati prodotti per la protezione del legno i prodotti e gli oggetti impie-
-
-gati per conservare il legno e che a tale fine contengono sia sostanze che combattono
+1 Sono considerati prodotti per la protezione del legno i prodotti e gli oggetti impiegati per conservare il legno e che a tale fine contengono sia sostanze che combattono
 gli organismi che attaccano il legno o che ne alterano il colore, sia sostanze che lo
 preservano dal fuoco o da qualsiasi altro danno.
-2 Sono esclusi i colori, le vernici e i mordenti che contengono sostanze attive unica-
-
-mente per la propria conservazione.
+2 Sono esclusi i colori, le vernici e i mordenti che contengono sostanze attive unicamente per la propria conservazione.
 3 I prodotti per il trattamento degli alberi contro i parassiti e le malattie e i prodotti
-
 impiegati nelle foreste sul legno abbattuto sono considerati prodotti fitosanitari (allegato 4.3).
 
 2
 
 Fornitura e importazione
 
-1 Salvo che siano destinati alla ricerca, i prodotti per la protezione del legno non
+1 Salvo che siano destinati alla ricerca, i prodotti per la protezione del legno possono
+essere forniti soltanto se:
 
-possono essere forniti, se contengono arsenico o composti dell’arsenico.
+a.
+
+non contengono arsenico o composti dell’arsenico;
+
+b.
+
+contengono un tenore di fenoli solubili o di benzo(a)pirene tanto basso
+quanto è dato dalle possibilità consentite dallo stato della tecnica, tuttavia al
+massimo:
+1. 30 grammi di fenoli solubili per chilogrammo;
+2. 50 milligrammi di benzo(a)pirene per chilogrammo.
+
 2 I prodotti per la protezione del legno possono essere importati in Svizzera solo se
 
 sono conformi alle prescrizioni svizzere in materia di fornitura; sono esclusi i prodotti per la protezione del legno che vengono modificati o reimballati in vista della
 loro fornitura o esportazione.
+2bis Il legno trattato con prodotti destinati alla sua protezione non può essere fornito
+
+se tali prodotti non adempiono alle esigenze di cui al capoverso 1 lettera b; fanno eccezione le traversine che un’impresa ferroviaria fornisce a un’altra impresa ferroviaria per l’utilizzazione nei binari ferroviari.
+2ter Il legno trattato con prodotti destinati alla sua protezione, contenenti benzo(a)pirene (in particolare olio di catrame), che non adempiono alle esigenze di cui
+al capoverso 1 lettera b può essere fornito soltanto se è utilizzato per:
+
+164
+
+66
+
+Aggiornato giusta il n. 3 dell’all. 5 dell’O del 28 ott. 1998 sulla protezione delle acque
+(RS 814.201) e il n. I dell’O del 15 giu. 2001, in vigore dal 1° ott. 2001 (RU 2001 1758).
+
+Sostanze pericolose
+
+814.013
+
+a.
+
+i binari ferroviari;
+
+b.
+
+le opere di consolidamento del terreno e di premunizione valangaria fuori
+dalle zone abitate;
+
+c.
+
+le pareti antirumore fuori dalle zone abitate;
+
+d.
+
+le opere di consolidamento di strade e sentieri fuori dalle zone abitate;
+
+e.
+
+le basi dei tralicci;
+
+f.
+
+altri impianti che hanno uno scopo analogo e che vengono costruiti fuori dai
+centri abitati; l’Ufficio federale emana direttive dopo aver consultato gli Uffici federali interessati.
+
 3 Il legno non può essere importato come merce commerciabile, se contiene sostanze
 
 che in Svizzera non sono autorizzate in un prodotto per la protezione del legno previsto per un analogo impiego. L’autorità che concede l’autorizzazione può tollerare
@@ -4243,20 +4280,8 @@ non può essere depositato legname trattato con prodotti per la protezione del
 legno.
 
 2 Chi intende impiegare prodotti per la protezione del legno o depositare legname
-trattato con tali prodotti in una zona di protezione delle acque sotterranee S3 o in
-vicinanza delle acque, deve adottare misure di costruzione per impedire la loro infiltrazione e il dilavamento dei prodotti.
 
-165
-
-64
-
-Aggiornato giusta il n. 3 dell’all. 5 dell’O del 28 ott. 1998 sulla protezione delle acque, in
-vigore dal 1° gen. 1999 (RS 814.201).
-
-Sostanze pericolose
-
-814.013
-
+trattato con tali prodotti in una zona di protezione delle acque sotterranee S3 o in vicinanza delle acque, deve adottare misure di costruzione per impedire la loro infiltrazione e il dilavamento dei prodotti.
 3 I fabbricanti e i commercianti sono tenuti a riprendere i prodotti per la protezione
 
 del legno che avevano fornito e che non sono più impiegati dal consumatore, e a
@@ -4266,16 +4291,21 @@ eliminarli in modo adeguato; i prodotti per la protezione del legno venduti al d
 
 Disposizione transitoria
 
-Il legno che non soddisfa le disposizioni di cui alla cifra 2 capoverso 3, può essere
-ancora importato fino al 31 agosto 1989.
+1 Il legno trattato con prodotti destinati alla sua protezione che non adempiono alle
 
-65
+esigenze di cui alla cifra 2 capoverso 1 lettera b può essere fornito per le utilizzazioni menzionate alla cifra 2 capoverso 2ter sino al 1° luglio 2005.
+2 Il
+
+legno trattato con prodotti destinati alla sua protezione, contenenti benzo(a)pirene (soprattutto olio di catrame), che adempiono alle esigenze di cui alla cifra 2 capoverso 1 lettera b può essere fornito per altre utilizzazioni rispetto a quelle
+menzionate alla cifra 2 capoverso 2ter sino al 1° gennaio 2002.
+
+67
 
 814.013
 
 Protezione dell’equilibrio ecologico
 
-Allegato 4.5166
+Allegato 4.5165
 (art. 9, 11, 35 e 61)
 
 Concimi
@@ -4285,6 +4315,10 @@ Definizioni
 
 1 I fertilizzanti servono al nutrimento delle piante.
 2 Sono considerati fertilizzanti ai sensi della presente ordinanza:
+
+165
+
+68
 
 a.
 
@@ -4326,27 +4360,22 @@ g.
 prodotti che influiscono sui processi biologici del terreno (prodotti che, mediante microrganismi presenti nel terreno, modificano i processi di sintesi
 degli elementi nutritivi o la loro liberazione).
 
-3 I fanghi di depurazione liquidi sono considerati igienizzati, se, nel momento in cui
-
-lasciano l’impianto di depurazione, non contengono né enterobatteriacee in quantità
-166
-
-66
-
 Nuovo testo giusta il n. I dell’O del 16 set. 1992 (RU 1992 1749). Aggiornato giusta
-l’art. 68 n. 4 dell’O del 30 nov. 1992 sulle foreste (RS 921.01), il n. IV 3 dell’O del 27
-ott. 1993 (RU 1993 3022), il n. 3 dell’all. 5 dell’O del 28 ott. 1998 sulla protezione delle
-acque (RS 814.201) e il n. 2 dell'all. all'O del 10 gen. 2001 sui concimi, in vigore dal 1°
-mar. 2001 (RS 916.171).
+l’art. 68 n. 4 dell’O del 30 nov. 1992 sulle foreste (RS 921.01), il n. IV 3 dell’O
+del 27 ott. 1993 (RU 1993 3022), il n. 3 dell’all. 5 dell’O del 28 ott. 1998 sulla protezione
+delle acque (RS 814.201) e il n. 2 dell’all. all’O del 10 gen. 2001 sui concimi, in vigore
+dal 1° mar. 2001 (RS 916.171).
 
 814.013
 
 Sostanze pericolose
 
-superiore a 100 unità per grammo né uova di vermi suscettibili di provocare infezioni.
-4 I fanghi
+3 I fanghi di depurazione liquidi sono considerati igienizzati, se, nel momento in cui
 
-di depurazione trattati (compostati, decalcificati, disidratati, ecc.) sono
+lasciano l’impianto di depurazione, non contengono né enterobatteriacee in quantità
+superiore a 100 unità per grammo né uova di vermi suscettibili di provocare infezioni.
+4 I fanghi di depurazione trattati (compostati, decalcificati, disidratati, ecc.) sono
+
 considerati igienizzati, se:
 a.
 
@@ -4400,8 +4429,6 @@ Molibdeno (Mo)
 Nichel (Ni)
 Piombo (Pb)
 Rame (Cu)
-Zinco (Zn)
-Composti organici alogenati assorbibili (AOX)
 
 Valore limite in grammi
 per tonnellata di materia secca
@@ -4417,7 +4444,6 @@ Fanghi di depurazione
 30
 120
 100
-400
 
 5
 60
@@ -4427,29 +4453,41 @@ Fanghi di depurazione
 80
 500
 600
+69
+
+814.013
+
+Protezione dell’equilibrio ecologico
+
+Sostanza nociva
+
+Valore limite in grammi
+per tonnellata di materia secca
+
+Zinco (Zn)
+Composti organici alogenati assorbibili
+(AOX)
+
+Composto
+
+Fanghi di depurazione
+
+400
+
 2000
 
 —
 
 500 (valore indicativo)
 
-67
-
-814.013
-
-Protezione dell’equilibrio ecologico
-
 2 Il composto al quale sono stati aggiunti fanghi di depurazione è da considerare co-
 
 me fango di depurazione, se il suo tenore di sostanze nocive supera i valori limite per
 il composto figuranti al capoverso 1.
-3 I fanghi di depurazione destinati a fertilizzare i campi coltivati a foraggio o a or-
-
-taggi devono essere igienizzati.
-4 Per poter essere trattati o aggiunti ad altri fertilizzanti, i fanghi di depurazione de-
-
-vono soddisfare le esigenze di cui al capoverso 1. Inoltre, se il trattamento non produce un effetto igienizzante sufficiente, devono essere sottoposti a igienizzazione.
+3 I fanghi di depurazione destinati a fertilizzare i campi coltivati a foraggio o a ortaggi devono essere igienizzati.
+4 Per poter essere trattati o aggiunti ad altri fertilizzanti, i fanghi di depurazione devono soddisfare le esigenze di cui al capoverso 1. Inoltre, se il trattamento non produce un effetto igienizzante sufficiente, devono essere sottoposti a igienizzazione.
 5 Al composto o ai fanghi di depurazione è vietato aggiungere prodotti fitosanitari o
+
 prodotti che influiscono sui processi biologici dei terreni.
 
 222
@@ -4457,15 +4495,14 @@ prodotti che influiscono sui processi biologici dei terreni.
 Concimi minerali e prodotti ottenuti da scarti animali
 
 1 Il tenore di sostanze nocive nei concimi minerali e nei prodotti ottenuti da scarti
-
 animali non deve superare i seguenti valori limite:
 Sostanza nociva
 
 Valore limite in grammi per tonnellata
 Materia secca
 
-Cadmio (Cd) nei fertilizzanti a base di fosforo con un
-tenore di fosforo superiore all’1 per cento
+Cadmio (Cd) nei fertilizzanti a base di fosforo
+con un tenore di fosforo superiore all’1 per cento
 Cromo (Cr)
 2000
 Vanadio (V)
@@ -4485,17 +4522,20 @@ Prodotti per rettificare il terreno
 
 Ai prodotti per rettificare il terreno è vietato aggiungere prodotti fitosanitari o prodotti che influiscono sui processi biologici dei terreni.
 
+70
+
+Sostanze pericolose
+
 23
+
+814.013
 
 Istruzioni per l’uso
 
 1 Nelle istruzioni per l’uso del composto, dei prodotti ottenuti da scarti animali, dei
-
 fanghi di depurazione, dei concimi minerali, dei prodotti per rettificare il terreno e
 dei prodotti che influiscono sui processi biologici dei terreni, oltre alle indicazioni di
 cui all’articolo 37, devono figurare:
-
-68
 
 a.
 
@@ -4505,10 +4545,6 @@ o nuocere alla qualità delle piante;
 b.
 
 gli impieghi vietati (n. 33).
-
-Sostanze pericolose
-
-814.013
 
 2 Per quanto riguarda il composto o i fanghi di depurazione, il bollettino di consegna
 
@@ -4543,7 +4579,8 @@ il tenore di azoto totale, di fosforo e di potassio.
 24
 241
 
-Compiti degli esercenti e dei gestori di impianti di compostaggio e di impianti centrali di depurazione
+Compiti degli esercenti e dei gestori di impianti
+di compostaggio e di impianti centrali di depurazione
 delle acque
 Bollettino di consegna
 
@@ -4568,6 +4605,12 @@ d.
 
 il tenore di fosforo, calcio e magnesio; per il composto anche il tenore di potassio e la conduttività elettrica (indicata in millisiemens per centimetro);
 
+71
+
+814.013
+
+Protezione dell’equilibrio ecologico
+
 e.
 
 il tenore di sostanze nocive (valutazione globale); per i fanghi di depurazione
@@ -4585,16 +4628,7 @@ dicazioni di cui al capoverso 1 lettere b–f devono figurare sui sacchi stessi:
 
 Registro
 
-1 I gestori degli impianti ai sensi del numero 241 capoverso 1 devono tenere un re-
-
-gistro degli acquirenti di composto e fanghi di depurazione. Per quanto concerne gli
-
-69
-
-814.013
-
-Protezione dell’equilibrio ecologico
-
+1 I gestori degli impianti ai sensi del numero 241 capoverso 1 devono tenere un registro degli acquirenti di composto e fanghi di depurazione. Per quanto concerne gli
 acquirenti di composto, essi devono essere iscritti nel registro soltanto se annualmente ritirano più di 10 t di composto (materia secca).
 2 Nel registro devono figurare almeno le seguenti indicazioni:
 
@@ -4616,7 +4650,8 @@ le altre indicazioni del bollettino di consegna.
 
 3 I gestori degli impianti devono conservare i registri per almeno 30 anni. Su doman-
 
-da, li mettono a disposizione dell’Ufficio federale dell’agricoltura (UFAG), dell’autorità cantonale o di terzi designati dall’UFAG.
+da, li mettono a disposizione dell’UFAG, dell’autorità cantonale o di terzi designati
+dall’UFAG.
 
 243
 
@@ -4633,7 +4668,13 @@ del bisogno). Gli acquirenti di composto sono tenuti a presentare la prova del b
 composto o fanghi di depurazione ad acquirenti che non li impiegano sui propri
 campi o su campi in affitto soltanto se possono dimostrare di possedere le conoscenze tecniche necessarie al loro impiego.
 
+72
+
+Sostanze pericolose
+
 244
+
+814.013
 
 Analisi
 
@@ -4651,8 +4692,6 @@ Compiti e competenze dell’UFAG
 
 1 I compiti e le competenze dell’UFAG sono i seguenti:
 
-70
-
 a.
 
 decidere la classificazione e la definizione dei concimi (n.1 cpv. 2 e 3);
@@ -4666,10 +4705,6 @@ c.
 
 riconoscere i laboratori chiamati a effettuare le analisi dei concimi ed offrire
 loro la consulenza tecnica;
-
-Sostanze pericolose
-
-814.013
 
 d.
 
@@ -4688,7 +4723,7 @@ provvedere affinché i prodotti che non soddisfano le esigenze di cui alle cifre
 
 g.
 
-riscuotere gli emolumenti previsti dall’ordinanza del 18 ottobre 2000167 concernente le tasse dell’Ufficio federale dell’agricoltura.
+riscuotere gli emolumenti previsti dall’ordinanza del 18 ottobre 2000166 concernente le tasse dell’UFAG.
 
 2 Per un periodo limitato, l’UFAG può autorizzare la fornitura di composto e fanghi
 
@@ -4709,8 +4744,18 @@ stesse autorità cantonali abbiano già ordinato le necessarie misure di risanam
 3 Se l’UFAG accorda un’autorizzazione ai sensi del capoverso 2, riduce la quantità
 di composto o di fanghi di depurazione che può essere fornita in modo che il carico
 in sostanze nocive del composto o dei fanghi di depurazione non sia superiore per
-ettaro a quello risultante se i valori limite di cui alla cifra 221 capoverso 1 fossero
-rispettati.
+ettaro a quello risultante se i valori limite di cui alla cifra 221 capoverso 1 fossero rispettati.
+
+166
+
+RS 910.11
+
+73
+
+814.013
+
+Protezione dell’equilibrio ecologico
+
 4 Se il valore indicativo degli AOX di cui alla cifra 221 capoverso 1 è superato,
 
 l’UFAG informa l’autorità cantonale ed esige che ne chiarisca il motivo. Provvede
@@ -4727,8 +4772,6 @@ Principio
 
 1 Chi impiega concimi deve tener conto:
 
-167
-
 a.
 
 delle sostanze nutritive presenti nel suolo e del fabbisogno delle piante in sostanze nutritive (Direttive sui fertilizzanti);
@@ -4740,15 +4783,8 @@ del luogo (vegetazione, topografia e natura del suolo);
 c.
 
 delle condizioni meteorologiche;
-RS 910.11
-
-71
-
-814.013
 
 d.
-
-Protezione dell’equilibrio ecologico
 
 delle limitazioni imposte o concordate in base alle legislazioni concernenti la
 protezione delle acque, la protezione della natura e del paesaggio e la protezione dell’ambiente.
@@ -4763,9 +4799,7 @@ cimi minerali soltanto se il concime aziendale non è sufficiente o non è adatt
 Limitazioni
 Concimi contenenti azoto e concimi liquidi
 
-1 I concimi contenenti azoto
-
-possono essere spanti soltanto nei periodi in cui le
+1 I concimi contenenti azoto possono essere spanti soltanto nei periodi in cui le
 piante sono in grado di assimilare l’azoto. Tuttavia, se esigenze particolari della coltivazione richiedono una concimazione fuori di tali periodi, detti concimi possono
 essere spanti, soltanto se non pregiudicano la qualità delle acque.
 2 I concimi liquidi possono essere spanti soltanto quando il suolo è in grado di rice-
@@ -4776,10 +4810,16 @@ verli e di assorbirli; di conseguenza non possono essere spanti quando il suolo 
 
 Composto e fanghi di depurazione
 
-1 Per ettaro di superficie e su un arco di 3 anni, la quantità spanta, espressa in materia
+1 Per ettaro di superficie e su un arco di 3 anni, la quantità spanta, espressa in mate-
 
-secca, può essere di 25 t al massimo per il composto oppure di 5 t al massimo per i
-fanghi di depurazione, purché il loro tenore di azoto e di fosforo lo permetta (n. 31
+ria secca, può essere di 25 t al massimo per il composto oppure di 5 t al massimo per
+i fanghi di depurazione, purché il loro tenore di azoto e di fosforo lo permetta (n. 31
+74
+
+Sostanze pericolose
+
+814.013
+
 cpv. 1 lett. a e b). Se si tratta di fanghi trattati, la presente limitazione si applica senza tenere conto delle sostanze aggiunte quali segatura, cortecce, paglia o calce.
 2 La limitazione di cui al capoverso 1 non vale per il composto utilizzato come retti-
 
@@ -4802,13 +4842,6 @@ Residui provenienti dai pozzi neri senza scarico
 re depositati nelle fosse per il colaticcio né essere spanti sui campi coltivati a foraggio o a ortaggi. Nelle regioni con infrastrutture viarie carenti l’autorità cantonale,
 sentiti i competenti servizi di controllo e di consulenza dell’economia lattiera, può
 accordare eccezioni per lo spandimento sui campi coltivati a foraggio.
-
-72
-
-Sostanze pericolose
-
-814.013
-
 2 Sulle superfici di terreno che non sono considerate campi coltivati a foraggio o a
 
 ortaggi, i residui ai sensi del capoverso 1 possono essere spanti a condizione che
@@ -4847,15 +4880,21 @@ nella zona S1 delle zone di protezione delle acque sotterranee (zona di captazio
 
 nelle zone di protezione delle acque sotterranee S2. Se il tipo di sfruttamento del
 suolo è tale da garantire che nessun germe patogeno possa pervenire nella captazione
-o nell’impianto di ravvenamento, i Cantoni possono autorizzare fino a tre concimazioni, ognuna di 20 m3 al massimo, per ettaro e per periodo vegetativo e a intervalli
-di tempo adeguati.
-3 Per l’impiego di concimi nei settori di alimentazione Z
+o nell’impianto di ravvenamento, i Cantoni possono autorizzare fino a tre concima-
 
-u e Zo (art. 29 cpv. 1 lett. c e
+75
+
+814.013
+
+Protezione dell’equilibrio ecologico
+
+zioni, ognuna di 20 m3 al massimo, per ettaro e per periodo vegetativo e a intervalli
+di tempo adeguati.
+3 Per l’impiego di concimi nei settori di alimentazione Zu e Zo (art. 29 cpv. 1 lett. c e
+
 d OPAc), i Cantoni fissano le limitazioni e i divieti che vanno oltre le esigenze dei
 capoversi 1 e 2 se ciò è necessario alla protezione delle acque.
-
-4 Per l’impiego in foresta di concimi vale l’ordinanza del 30 novembre 1992168 sulle
+4 Per l’impiego in foresta di concimi vale l’ordinanza del 30 novembre 1992167 sulle
 foreste.
 
 34
@@ -4870,42 +4909,30 @@ L’esportazione di concimi a base di rifiuti di origine vegetale e animale o ot
 dalla depurazione delle acque di scarico sottostà alle convenzioni e decisioni determinanti del diritto internazionale nonché alle prescrizioni nazionali concernenti il
 traffico transfrontaliero dei rifiuti.
 
-168
-
-RS 921.01
-
-73
-
-814.013
-
 4
-
-Protezione dell’equilibrio ecologico
 
 Disposizioni transitorie
 
 1 I concimi minerali nei quali il tenore di cadmio supera il valore limite secondo il
-
 numero 222 capoverso 1 possono essere ancora forniti fino al 31 dicembre 1992.
 2 I concimi minerali di cui al capoverso 1, che sono stati immagazzinati a titolo di
-
 scorte obbligatorie prima dell’entrata in vigore della presente modificazione, possono essere forniti anche dopo il 31 dicembre 1992.
-3 Il composto nel quale il tenore delle sostanze nocive non supera i valori limite fis-
-
-sati dal diritto precedente possono essere ancora forniti fino al 30 settembre 1995.
-4 I fanghi di depurazione non igienizzati provenienti dagli impianti centrali di depu-
-
-razione delle acque che producono annualmente meno di 100 t di fanghi di depurazione (materia secca), possono essere ancora forniti fino al 30 settembre 1997 per
+3 Il composto nel quale il tenore delle sostanze nocive non supera i valori limite fissati dal diritto precedente possono essere ancora forniti fino al 30 settembre 1995.
+4 I fanghi di depurazione non igienizzati provenienti dagli impianti centrali di depurazione delle acque che producono annualmente meno di 100 t di fanghi di depurazione (materia secca), possono essere ancora forniti fino al 30 settembre 1997 per
 concimare campi coltivati a foraggio; non possono però essere depositati nelle fosse
 per il colaticcio. L’autorità cantonale ordina termini più brevi soprattutto nelle regioni in cui viene prodotto formaggio a partire dal latte crudo.
 
-74
+167
+
+76
+
+RS 921.01
 
 Sostanze pericolose
 
 814.013
 
-Allegato 4.6169
+Allegato 4.6168
 (art. 9, 11, 35 e 61)
 
 Prodotti per la manutenzione m inverno delle infrastrutture
@@ -4963,26 +4990,27 @@ essere impiegati solo sugli aeroporti.
 4 L’Ufficio federale può autorizzare singoli utilizzatori ad impiegare prodotti per la
 
 manutenzione in inverno delle infrastrutture per i trasporti non conformi alla cifra 2,
-per effettuare prove di idoneità. Una tale autorizzazione è valida per tre mesi al massimo e può eccezionalmente essere prorogata di tre mesi al massimo.
 
-169
+168
 
 Aggiornato giusta il n. I dell’O del 4 nov. 1998 (RU 1999 39 1362).
 
-75
+77
 
 814.013
 
-32
-
 Protezione dell’equilibrio ecologico
+
+per effettuare prove di idoneità. Una tale autorizzazione è valida per tre mesi al massimo e può eccezionalmente essere prorogata di tre mesi al massimo.
+
+32
 
 Impiego per la manutenzione invernale delle strade ad
 opera dei servizi pubblici
 
 1 Per la manutenzione invernale delle strade ad opera dei servizi pubblici i prodotti
-
 per la manutenzione in inverno delle infrastrutture per i trasporti possono solo essere:
+
 a.
 
 impiegati quando gli altri mezzi, quali ghiaietta o sabbia, non sono adatti per
@@ -5012,12 +5040,10 @@ Spargitori per la manutenzione invernale delle strade ad
 opera dei servizi pubblici
 
 1 Gli spargitori di prodotti per la manutenzione in inverno delle infrastrutture per i
-
 trasporti possono essere impiegati per la manutenzione invernale delle strade, vie e
 piazze solo se la quantità che spandono per unità di superficie resta costante per tutta
 la superficie da trattare.
 2 Chi impiega tali macchinari deve controllare ad intervalli regolari che la quantità di
-
 prodotto consumata corrisponda al dosaggio scelto.
 
 4
@@ -5028,7 +5054,7 @@ Gli spargitori per prodotti per la manutenzione in inverno delle infrastrutture 
 trasporti che non soddisfano le disposizioni di cui alla cifra 33 capoverso 1 possono
 essere ancora impiegati fino al 31 dicembre 1995.
 
-76
+78
 
 Sostanze pericolose
 
@@ -5063,7 +5089,7 @@ sostanze come i composti del magnesio che falsano il risultato della misurazione
 
 Combustibili e carburanti
 
-Per i combustibili e i carburanti valgono le esigenze secondo l’allegato 5 dell’ordinanza del 16 dicembre 1985170 contro l’inquinamento atmosferico.
+Per i combustibili e i carburanti valgono le esigenze secondo l’allegato 5 dell’ordinanza del 16 dicembre 1985169 contro l’inquinamento atmosferico.
 
 4
 
@@ -5072,11 +5098,11 @@ Disposizione transitoria
 Gli additivi per combustibili contenenti composti alogenati, del magnesio o di metalli pesanti (tranne i composti del ferro) possono ancora essere forniti, senza la
 menzione di cui alla cifra 2 sull’etichetta, fino al 31 agosto 1987.
 
-170
+169
 
 RS 814.318.142.1
 
-77
+79
 
 814.013
 
@@ -5091,8 +5117,8 @@ Condensatori e trasformatori
 Definizioni
 
 1 I condensatori e i trasformatori sono considerati contenenti sostanze nocive quando
-
 contengono:
+
 a.
 
 composti aromatici alogenati, quali i bifenili policlorati (PCB), i diarilalcani
@@ -5100,20 +5126,17 @@ alogenati o i benzeni alogenati, oppure
 
 b.
 
-sostanze o prodotti che contengono a loro volta, come impurità, più di 500
-ppm di sostanze aromatiche monoalogenate o più di 50 ppm di sostanze
+sostanze o prodotti che contengono a loro volta, come impurità, più di
+500 ppm di sostanze aromatiche monoalogenate o più di 50 ppm di sostanze
 aromatiche polialogenate.
 
-2 I condensatori costruiti nel 1982 o prima sono considerati contenere sostanze no-
-
-cive, salvo che il proprietario si sia accertato del contrario.
+2 I condensatori costruiti nel 1982 o prima sono considerati contenere sostanze nocive, salvo che il proprietario si sia accertato del contrario.
 
 2
 
 Fornitura e importazione
 
 1 La fornitura e l’importazione di condensatori e di trasformatori contenenti sostanze
-
 nocive sono vietate.
 2 Fanno eccezione la fornitura o l’importazione a scopo di eliminazione ai sensi della
 
@@ -5125,10 +5148,10 @@ cifra 4.
 Apparecchi attualmente in servizio
 Avvertimento
 
-1 I proprietari di trasformatori contenenti sostanze nocive devono provvedere affin-
-
-ché sugli apparecchi figuri una scritta di avvertimento.
+1 I proprietari di trasformatori contenenti sostanze nocive devono provvedere affinché sugli apparecchi figuri una scritta di avvertimento.
 2 Sulla scritta di avvertimento devono figurare:
+
+80
 
 a.
 
@@ -5140,25 +5163,24 @@ b.
 l’esortazione ad avvisare l’autorità cantonale in caso di perdita per fuga o di
 surriscaldamento come pure in caso di messa fuori servizio.
 
+Sostanze pericolose
+
 32
+
+814.013
 
 Informazione generale all’autorità cantonale
 
 I proprietari di condensatori di peso totale superiore a 1 kg e contenenti sostanze nocive, come pure i proprietari di trasformatori contenenti sostanze nocive, devono annunciare all’autorità cantonale entro il 31 agosto 1987:
-
-78
-
 a.
+
+33
 
 l’ubicazione degli apparecchi;
 
 b.
 
 il tipo e il numero degli apparecchi;
-
-Sostanze pericolose
-
-33
 
 c.
 
@@ -5167,8 +5189,6 @@ la natura e la quantità del contenuto e
 d.
 
 il momento previsto per la messa fuori servizio e per l’eliminazione.
-
-814.013
 
 Controllo e procedura in caso di incidente
 
@@ -5196,7 +5216,9 @@ l’avvenuta messa fuori servizio e il modo in cui sono stati eliminati gli appa
 
 venienti da detti apparecchi devono essere eliminati conformemente alle prescrizioni
 sui rifiuti pericolosi (art. 30 cpv. 4 della L sulla protezione dell’ambiente). I condensatori di peso totale inferiore a 1 kg possono anche essere, in piccole quantità, consegnati a un posto di raccolta dei veleni.
-4 Il capoverso 3 non vale per i piccoli condensatori degli apparecchi radio e televisivi, dei tubi fluorescenti, degli elettrodomestici e di altri apparecchi simili.
+4 Il capoverso 3 non vale per i piccoli condensatori degli apparecchi radio e televi-
+
+sivi, dei tubi fluorescenti, degli elettrodomestici e di altri apparecchi simili.
 
 5
 
@@ -5204,13 +5226,13 @@ Compiti particolari dei Cantoni
 
 I Cantoni vegliano che le cifre 3 e 4 siano applicate.
 
-79
+81
 
 814.013
 
 Protezione dell’equilibrio ecologico
 
-Allegato 4.9171
+Allegato 4.9170
 (art. 9, 11, 35 e 61)
 
 Confezioni spray
@@ -5235,9 +5257,7 @@ impoveriscono lo strato di ozono (allegato 3.4).
 
 Eccezioni
 
-1 Il divieto non vale per i medicamenti, se la tecnica non conosce un prodotto alter-
-
-nativo esente da sostanze che impoveriscono lo strato di ozono e se la quantità impiegata di tali sostanze non supera quella necessaria tenendo conto dello stato della
+1 Il divieto non vale per i medicamenti, se la tecnica non conosce un prodotto alternativo esente da sostanze che impoveriscono lo strato di ozono e se la quantità impiegata di tali sostanze non supera quella necessaria tenendo conto dello stato della
 tecnica.
 2 Su domanda debitamente motivata l’Ufficio federale può accordare al fabbricante o
 all’importatore una deroga limitata nel tempo per altri impieghi delle confezioni
@@ -5254,25 +5274,25 @@ il carico che ne risulta per l’ambiente, considerato nella sua globalità, è 
 
 3 Il divieto non vale per l’importazione di confezioni spray per uso personale.
 
+170
+
+82
+
+Nuovo testo giusta il n. I dell’O del 14 ago. 1991, in vigore dal 1° ott. 1991
+(RU 1991 1981).
+
+Sostanze pericolose
+
 23
+
+814.013
 
 Etichetta
 
 La quantità dei clorofluorocarburi completamente alogenati (allegato 3.4), espressa
 in per cento del volume, deve figurare sull’etichetta delle confezioni spray che contengono tali sostanze.
 
-171
-
-80
-
-Nuovo testo giusta il n. I dell’O del 14 ago. 1991, in vigore dal 1° ott. 1991 (RU 1991
-1981).
-
-Sostanze pericolose
-
 3
-
-814.013
 
 Obbligo di dichiarare
 
@@ -5295,17 +5315,17 @@ prodotti per gli impieghi ai sensi della cifra 22, capoverso 2.
 
 Disposizioni transitorie
 
-1 Le confezioni spray di medicamenti che non soddisfano le esigenze secondo la cifra
+1 Le confezioni spray di medicamenti che non soddisfano le esigenze secondo la ci-
 
-22 capoverso 1 possono ancora essere fabbricate o importate fino al 31 dicembre
+fra 22 capoverso 1 possono ancora essere fabbricate o importate fino al 31 dicembre
 1992.
 2 Salvo restando le disposizioni della cifra 22, le confezioni spray che contengono
 
 clorofluorocarburi parzialmente alogenati o tricloroetano (allegato 3.4) possono ancora essere fabbricate o importate fino al 31 dicembre 1992.
 3 I fabbricanti che riempiono essi stessi le confezioni spray e gli importatori di con-
 
-fezioni spray devono dichiarare all’Ufficio federale, una volta all’anno, fino al 30
-giugno 1993:
+fezioni spray devono dichiarare all’Ufficio federale, una volta all’anno, fino al
+30 giugno 1993:
 a.
 
 le quantità di sostanze che impoveriscono lo strato di ozono impiegate (peso
@@ -5331,6 +5351,10 @@ b.
 
 cosmetici;
 
+83
+
+814.013
+
 c.
 
 economie domestiche;
@@ -5343,17 +5367,19 @@ e.
 
 altri impieghi.
 
+Protezione dell’equilibrio ecologico
+
 5 I fabbricanti che riempiono essi stessi le confezioni spray con sostanze che impo-
 
 veriscono lo strato di ozono e gli importatori di tali confezioni spray devono effettuare la prima dichiarazione ai sensi della cifra 3 per l’anno 1993.
 
-81
+84
 
 814.013
 
-Protezione dell’equilibrio ecologico
+Sostanze pericolose
 
-Allegato 4.10172
+Allegato 4.10171
 (art. 9, 11, 35 e 61)
 
 Pile e accumulatori
@@ -5407,25 +5433,32 @@ piego prolungato in condizioni estreme come temperature inferiori a 0°C o super
 a 50°C oppure esposizione a forti vibrazioni, vale un valore massimo di mercurio
 dello 0,05 in per cento del peso.
 3 I valori massimi secondo i capoversi 1 e 2 non sono applicabili alle pile alcaline al
+
 manganese del tipo a bottone.
 
-172
+171
 
-82
+Nuovo testo giusta il n. I dell’O del 1° lug. 1998, in vigore dal 1° ott. 1998
+(RU 1998 2009). Aggiornato giusta l’art. 22 cpv. 2 dell’O del 5 lug. 2000 sugli
+imballaggi per bevande, in vigore dal 1° gen. 2001 (RS 814.621).
 
-Nuovo testo giusta il n. I dell’O del 1° lug. 1998, in vigore dal 1° ott. 1998 (RU 1998
-2009). Aggiornato giusta l’art. 22 cpv. 2 dell’O del 5 lug. 2000 sugli imballaggi per bevande, in vigore dal 1° gen. 2001 (RS 814.621).
-
-Sostanze pericolose
-
-22
+85
 
 814.013
 
-Oggetti con pile o accumulatori incorporati in maniera definitiva
+22
+
+Protezione dell’equilibrio ecologico
+
+Oggetti con pile o accumulatori incorporati in maniera
+definitiva
 
 Gli oggetti con pile o accumulatori incorporati in maniera definitiva possono essere
 importati come merce commerciabile o forniti da un fabbricante soltanto se:
+
+3
+31
+
 a.
 
 la pila o l’accumulatore contiene in totale meno dello 0,001 per cento del peso di mercurio e cadmio e meno dello 0,1 per cento del peso di piombo;
@@ -5438,56 +5471,56 @@ oppure
 c.
 
 la protezione dell’utilizzatore o un interesse preminente al buon funzionamento dell’oggetto esigono pile e accumulatori incorporati in maniera definitiva e questi contengono, per quanto possibile, poco mercurio, cadmio e
-piombo. L’Ufficio federale emana direttive173 su tali deroghe, tenendo conto
+piombo. L’Ufficio federale emana direttive172 su tali deroghe, tenendo conto
 delle disposizioni dell’allegato 2 della Direttiva n. 91/157 del Consiglio delle
-Comunità europee del 18 marzo 1991174 relativa alle pile e agli accumulatori
+Comunità europee del 18 marzo 1991173 relativa alle pile e agli accumulatori
 contenenti sostanze pericolose.
-
-3
-31
 
 Informazione
 Etichetta e istruzioni per l’uso
 
 1 Le pile e gli accumulatori devono recare il nome del fabbricante o il marchio regi-
 
-strato giusta la legge del 28 agosto 1992175 sulla protezione dei marchi o l’accordo di
-Madrid del 14 luglio 1967176 sulla registrazione internazionale dei marchi.
+strato giusta la legge del 28 agosto 1992174 sulla protezione dei marchi o l’accordo di
+Madrid del 14 luglio 1967175 sulla registrazione internazionale dei marchi.
 2 Le pile e gli accumulatori che contengono più dello 0,025 per cento del peso di
 
 cadmio o più dello 0,4 per cento del peso di piombo o più di 25 milligrammi di mercurio per cellula devono essere muniti di indicazioni supplementari sul tenore di
-metalli pesanti e sullo smaltimento. In merito a tali indicazioni valgono le disposizioni della Direttiva n. 93/86 della Commissione delle Comunità europee del 4 ottobre 1993177 sull’adeguamento al progresso tecnico della Direttiva n. 91/157 del
-Consiglio delle Comunità europee del 18 marzo 1991178 relativa alle pile e agli accumulatori contenenti sostanze pericolose.
+metalli pesanti e sullo smaltimento. In merito a tali indicazioni valgono le disposizioni della Direttiva n. 93/86 della Commissione delle Comunità europee del 4 ottobre 1993176 sull’adeguamento al progresso tecnico della Direttiva n. 91/157 del
+Consiglio delle Comunità europee del 18 marzo 1991177 relativa alle pile e agli accumulatori contenenti sostanze pericolose.
 3 Le indicazioni richieste dai capoversi 1 e 2 non devono essere necessariamente applicate sulle pile e gli accumulatori del tipo a bottone forniti senza imballaggio. Se le
-pile e gli accumulatori del tipo a bottone vengono forniti in imballaggio, dette indicazioni devono essere applicate sull’imballaggio.
 
-173 Ottenibili presso l’Ufficio federale dell’ambiente, delle foreste e del paesaggio, 3003 Ber-
+172
+173
+174
+175
+176
+177
 
-na.
+86
 
-174 Gazzetta ufficiale CE (GU) n. L 78 del 26 marzo 1991, p. 38, ottenibile presso l’Ufficio
-
+Ottenibili presso l’Ufficio federale dell’ambiente, delle foreste e del paesaggio,
+3003 Berna.
+Gazzetta ufficiale CE (GU) n. L 78 del 26 marzo 1991, p. 38, ottenibile presso l’Ufficio
 federale dell’ambiente, delle foreste e del paesaggio, 3003 Berna.
-
-175 RS 232.11
-176 RS 0.232.112.3
-177 Gazzetta ufficiale CE (GU) n. L 264 del 23 ottobre 1993, p. 51, ottenibile presso l’Ufficio
-178
-
+RS 232.11
+RS 0.232.112.3
+Gazzetta ufficiale CE (GU) n. L 264 del 23 ottobre 1993, p. 51, ottenibile presso l’Ufficio
 federale dell’ambiente, delle foreste e del paesaggio, 3003 Berna.
 Gazzetta ufficiale CE (GU) n. L 78 del 26 marzo 1991, p. 38, ottenibile presso l’Ufficio
 federale dell’ambiente, delle foreste e del paesaggio, 3003 Berna.
 
-83
+Sostanze pericolose
 
 814.013
 
-Protezione dell’equilibrio ecologico
-
+pile e gli accumulatori del tipo a bottone vengono forniti in imballaggio, dette indicazioni devono essere applicate sull’imballaggio.
 4 Per le pile e gli accumulatori forniti in imballaggio, le indicazioni dei capoversi 1 e
+
 2 devono essere applicate anche sull’imballaggio; sono eccettuati gli imballaggi trasparenti attraverso i quali le indicazioni apposte sulle pile o sugli accumulatori sono
 perfettamente visibili e leggibili.
 5 Per gli oggetti con pile e accumulatori incorporati in maniera definitiva, indicazioni
+
 analoghe a quelle richieste dal capoverso 2 devono essere contenute nelle istruzioni
 per l’uso.
 6 Per le pile e gli accumulatori forniti per l’impiego esclusivo da parte dell’esercito o
@@ -5523,32 +5556,30 @@ smaltimento.
 Obbligo di riconsegna e di ripresa
 Obbligo di riconsegna
 
-I consumatori devono riconsegnare le pile e gli accumulatori usati a chi è tenuto a
-riprenderle o a un centro di raccolta per le pile e gli accumulatori usati o in occasione delle azioni di raccolta di pile e accumulatori.
+I consumatori devono riconsegnare le pile e gli accumulatori usati a chi è tenuto a riprenderle o a un centro di raccolta per le pile e gli accumulatori usati o in occasione
+delle azioni di raccolta di pile e accumulatori.
 
 42
 
 Obbligo di ripresa
 
-1 I commercianti che forniscono pile o accumulatori con un peso fino a un peso di 5
+1 I commercianti che forniscono pile o accumulatori con un peso fino a un peso di
 
-kg devono riprendere gratuitamente tutte le pile e gli accumulatori di questo tipo
+5 kg devono riprendere gratuitamente tutte le pile e gli accumulatori di questo tipo
 consegnate dai consumatori. La ripresa degli accumulatori al piombo è regolata dal
 capoverso 2.
+
+87
+
+814.013
+
+Protezione dell’equilibrio ecologico
+
 2 I commercianti che forniscono accumulatori al piombo oppure pile e accumulatori
 
 con un peso superiore a 5 kg devono riprendere le pile e gli accumulatori del tipo di
 quelli che figurano nel loro assortimento.
-
-84
-
-Sostanze pericolose
-
-814.013
-
-3 Per i fabbricanti valgono nei confronti dei commercianti e dei consumatori gli ob-
-
-blighi fissati nei capoversi 1 e 2.
+3 Per i fabbricanti valgono nei confronti dei commercianti e dei consumatori gli obblighi fissati nei capoversi 1 e 2.
 
 43
 
@@ -5564,8 +5595,8 @@ fra 31 capoverso 6 e provvedere al loro smaltimento.
 
 Prescrizioni particolari per i piccoli accumulatori
 al nichel-cadmio
-Determinazione di un obiettivo per la quantità di cadmio
-nei rifiuti urbani
+Determinazione di un obiettivo per la quantità
+di cadmionei rifiuti urbani
 
 51
 
@@ -5593,33 +5624,42 @@ capoverso 1, a partire dal 2002 il Dipartimento può ordinare ai fabbricanti e a
 
 a.
 
-l’ammontare del deposito si basa sul peso dei piccoli accumulatori al nichelcadmio:
-1.
-3 franchi fino a un peso di 50 g,
-2.
-5 franchi fino a un peso di 100 g,
-3. 10 franchi fino a un peso di 250 g,
-4. 20 franchi fino a un peso di 1 kg;
+88
 
-85
+l’ammontare del deposito si basa sul peso dei piccoli accumulatori al nichelcadmio:
+
+Sostanze pericolose
+
+1.
+2.
+3.
+4.
 
 814.013
 
+3 franchi fino a un peso di 50 g,
+5 franchi fino a un peso di 100 g,
+10 franchi fino a un peso di 250 g,
+20 franchi fino a un peso di 1 kg;
+
 b.
-c.
-
-d.
-e.
-
-Protezione dell’equilibrio ecologico
 
 i piccoli accumulatori al nichel-cadmio forniti per l’impiego esclusivo da
 parte dell’esercito non sono gravati di deposito;
+
+c.
+
 l’Ufficio federale può esentare per un certo periodo dall’obbligo di riscuotere
 un deposito i fabbricanti e commercianti che assicurano con altri provvedimenti un tasso di ripresa pari ad almeno l’80 per cento del peso; è eccettuato
 il settore del consumo;
+
+d.
+
 il deposito richiesto deve essere indicato sullo stesso piccolo accumulatore al
 nichel-cadmio o in un’altra forma adeguata;
+
+e.
+
 i fabbricanti e i commercianti che forniscono piccoli accumulatori al nichelcadmio gravati di deposito devono, al momento in cui li riprendono, restituire il deposito in tutti i punti di vendita nei quali forniscono tali accumulatori; se sospendono la fornitura di piccoli accumulatori al nichel-cadmio gravati di deposito, l’obbligo di restituzione sussiste ancora per cinque anni.
 
 3 Se
@@ -5628,6 +5668,10 @@ ordina la riscossione di un deposito, il Dipartimento può prescrivere che
 l’Ufficio federale incarichi un’organizzazione privata adeguata di tenere una cassa di
 compensazione dei depositi (cassa) sottoposta alla sua vigilanza. In tal caso prescrive
 anche che:
+
+6
+61
+
 a.
 
 i fabbricanti devono consegnare alla cassa le eventuali eccedenze risultanti
@@ -5648,16 +5692,21 @@ d.
 la cassa deve fornire all’Ufficio federale tutte le informazioni necessarie e
 garantirgli la consultazione degli atti.
 
-6
-61
-
 Tassa di smaltimento anticipata
 Obbligo della tassa
 
-1 I fabbricanti che forniscono pile, accumulatori o oggetti con pile o accumulatori
-incorporati in maniera definitiva devono versare per queste pile o accumulatori (pile
-e accumulatori assoggettati a tassa) una tassa di smaltimento anticipata (tassa) a
+1 I fabbricanti che forniscono pile, accumulatori o oggetti con pile o accumulatori in-
+
+corporati in maniera definitiva devono versare per queste pile o accumulatori (pile e
+accumulatori assoggettati a tassa) una tassa di smaltimento anticipata (tassa) a
 un’organizzazione privata (organizzazione) incaricata e sorvegliata dall’Ufficio federale.
+
+89
+
+814.013
+
+Protezione dell’equilibrio ecologico
+
 2 Sono esentati dalla tassa:
 
 a.
@@ -5674,13 +5723,7 @@ le pile e gli accumulatori impiegati esclusivamente dall’esercito.
 
 3 Gli assoggettati alla tassa devono annunciarsi presso l’organizzazione.
 
-86
-
-Sostanze pericolose
-
 62
-
-814.013
 
 Ammontare della tassa
 
@@ -5698,9 +5741,7 @@ scrizioni da essa emanate, la quantità di pile e di accumulatori assoggettati a
 forniti per ogni mese civile, suddivisi secondo i criteri determinanti per stabilire
 l’ammontare della tassa.
 2 Il termine di pagamento della tassa relativa alle pile e agli accumulatori assoggettati
-
-a tassa forniti nel corso di un mese civile scade alla fine dei due mesi seguenti. In
-caso di pagamento ritardato viene addebitato un interesse di mora.
+a tassa forniti nel corso di un mese civile scade alla fine dei due mesi seguenti. In caso di pagamento ritardato viene addebitato un interesse di mora.
 
 64
 
@@ -5733,20 +5774,19 @@ impiegare in totale il 25 per cento al massimo dell’introito annuo della tassa
 stabilire le indicazioni che devono figurare nella domanda.
 4 ...
 
+90
+
+Sostanze pericolose
+
 65
+
+814.013
 
 Organizzazione
 
 1 L’Ufficio federale incarica della riscossione, dell’amministrazione e dell’impiego
 della tassa un’organizzazione privata idonea. Detta organizzazione non deve avere
 interessi economici in relazione con la fabbricazione, l’importazione e lo smaltimento delle pile e degli accumulatori assoggettati a tassa.
-
-87
-
-814.013
-
-Protezione dell’equilibrio ecologico
-
 2 L’Ufficio federale stipula di volta in volta per un periodo massimo di cinque anni
 un contratto con l’organizzazione. Il contratto regola in particolare gli importi che
 l’organizzazione può utilizzare per il disbrigo delle proprie attività nonché le condizioni e le conseguenze di uno scioglimento anticipato del contratto.
@@ -5758,6 +5798,7 @@ svolte in maniera ragionevole, economica e valida per tutto il territorio.
 5 Deve verificare che le attività per le quali elargisce finanziamenti siano eseguite
 correttamente. A tale scopo può effettuare chiarimenti in particolare presso gli impianti di riciclaggio.
 6 Le dichiarazioni che le vengono fornite dagli assoggettati alla tassa sottostanno al
+
 segreto d’affari.
 
 66
@@ -5793,23 +5834,23 @@ nell’anno precedente nonché la quota di recupero di pile e accumulatori assog
 4 L’Ufficio federale pubblica il rapporto, se questo soddisfa le premesse secondo
 l’articolo 62 capoverso 3.
 
+91
+
+814.013
+
 66a
+
+Protezione dell’equilibrio ecologico
 
 Procedura e rimedi giuridici
 
 1 Sulle domande concernenti prestazioni a terzi giusta la cifra 64, l’organizzazione
-
 statuisce mediante decisione formale.
 2 Contro le decisioni dell’organizzazione può essere presentato ricorso al Diparti-
 
 mento.
-88
-
-Sostanze pericolose
 
 7
-
-814.013
 
 Obbligo di notifica
 
@@ -5818,10 +5859,8 @@ quantità di pile e di accumulatori assoggettati a tassa forniti per il consumo 
 nell’anno precedente (cifra 61 cpv. 1). Le notifiche devono essere strutturate secondo le direttive dell’Ufficio federale, in particolare secondo i tipi di pile, di accumulatori e di sostanze nocive. Quest’obbligo di notifica vale per analogia anche per
 le pile e gli accumulatori destinati all’impiego esclusivo da parte dell’esercito.
 2 I destinatari in possesso dell’autorizzazione all’accettazione di pile e accumulatori
-giusta l’articolo 16 capoverso 1 dell’ordinanza del 12 novembre 1986179 sul traffico
+giusta l’articolo 16 capoverso 1 dell’ordinanza del 12 novembre 1986178 sul traffico
 dei rifiuti speciali devono notificare ogni anno entro il 30 aprile:
-
-8
 
 a.
 
@@ -5832,6 +5871,8 @@ b.
 all’organizzazione, le quantità di pile e accumulatori assoggettati a tassa, da
 loro riciclate e esportate nell’anno precedente e da loro ancora custodite in
 deposito intermedio al 31 dicembre.
+
+8
 
 Compiti particolari dei Cantoni
 
@@ -5846,10 +5887,20 @@ Disposizioni transitorie
 versi 1-4 possono essere ancora importati come merce commerciabile o forniti da un
 fabbricante sino al 31 dicembre 1999.
 2 Gli oggetti contenenti pile o accumulatori incorporati in maniera definitiva che non
-
 soddisfano le esigenze di cui alle cifre 22 e 31 capoverso 5 possono essere ancora
 importati come merce commerciabile o forniti da un fabbricante fino al 31 dicembre
 1999.
+
+178
+
+92
+
+RS 814.610
+
+Sostanze pericolose
+
+814.013
+
 3 Le disposizioni sulla tassa di smaltimento anticipata (cifra 6) entrano in vigore
 
 contemporaneamente all’ordinanza del Dipartimento sull’ammontare della tassa secondo la cifra 62.
@@ -5858,17 +5909,14 @@ contemporaneamente all’ordinanza del Dipartimento sull’ammontare della tassa
 fra 6) i gestori degli impianti di riciclaggio devono notificare immediatamente le
 quantità di pile e di accumulatori depositati temporaneamente in quel momento nonché la quota per cui il riciclaggio è già stato rimborsato. Questa notifica deve essere
 aggiornata al 30 giugno e al 31 dicembre di ogni anno finché tutte le pile e gli accumulatori siano stati riciclati.
-179
 
-RS 814.610
-
-89
+93
 
 814.013
 
 Protezione dell’equilibrio ecologico
 
-Allegato 4.11180
+Allegato 4.11179
 (art. 9, 11 35 e 61)
 
 Materie plastiche
@@ -5877,11 +5925,9 @@ Materie plastiche
 Divieti
 
 1 Gli oggetti costituiti interamente o in parte da materie plastiche contenenti cadmio
-
 non possono né essere importati come merce commerciabile né essere forniti da un
 fabbricante.
 2 Le materie plastiche espanse che richiedono, per la loro fabbricazione, l’impiego di
-
 sostanze che impoveriscono lo strato di ozono (allegato 3.4) nonché gli oggetti contenenti tali materie plastiche espanse non possono essere né fabbricati né importati.
 3 Per la fabbricazione e l’importazione di confezioni spray destinate alla fabbricazione di materie plastiche espanse vale l’allegato 4.9.
 
@@ -5890,9 +5936,9 @@ sostanze che impoveriscono lo strato di ozono (allegato 3.4) nonché gli oggetti
 Eccezioni
 
 1 Su domanda debitamente motivata l’Ufficio federale può accordare al fabbricante o
-
 all’importatore una deroga limitata nel tempo al divieto secondo la cifra 1 capoverso
 1, se:
+
 a.
 
 la tecnica non conosce alternativa alla materia plastica contenente cadmio e il
@@ -5917,21 +5963,21 @@ bbis. per l’importazione di apparecchi frigoriferi, scaldacqua e boiler con ma
 plastiche espanse contenenti clorofluorocarburi parzialmente alogenati (allegato 3.4), se sono stati fabbricati prima del 1° gennaio 2000;
 c.
 
-180
+179
 
-90
+94
 
 per l’importazione sia di veicoli a motore contenenti materie plastiche espanse che sono state fabbricate con l’ausilio di clorofluorocarburi completamente alogenati (allegato 3.4), sia dei relativi pezzi di ricambio e accessori
-contenenti tali materie plastiche espanse, se sono stati fabbricati prima del 1°
-ottobre 1994;
 Nuovo testo giusta il n. I dell’O del 14 ago. 1991 (RU 1991 1981). Aggiornato giusta il
-n. I dell’O del 29 nov. 1995 (RU 1995 5505) e il n. I dell’O del 4 nov. 1998 (RU 1999 39
-1362).
+n. I dell’O del 29 nov. 1995 (RU 1995 5505) e il n. I dell’O del 4 nov. 1998
+(RU 1999 39 1362).
 
 814.013
 
 Sostanze pericolose
 
+contenenti tali materie plastiche espanse, se sono stati fabbricati prima del
+1° ottobre 1994;
 d.
 
 con riserva della lettera e, per la fabbricazione e l’importazione di materie
@@ -5941,8 +5987,7 @@ e.
 
 per la fabbricazione e l’importazione di materie plastiche espanse integrali
 che sono destinate ad essere impiegate in veicoli a motore e che sono state
-fabbricate con l’ausilio di clorofluorocarburi parzialmente alogenati (allegato
-3.4) e che servono alla sicurezza.
+fabbricate con l’ausilio di clorofluorocarburi parzialmente alogenati (allegato 3.4) e che servono alla sicurezza.
 
 3 Su domanda debitamente motivata l’Ufficio federale può accordare al fabbricante o
 all’importatore una deroga limitata nel tempo al divieto secondo la cifra 1 capoverso
@@ -5974,17 +6019,11 @@ Cloro
 Fluoro
 Piombo
 
-20
-10
-1000
-20
-20
-
-mg/kg
-mg/kg
-mg/kg
-mg/kg
-mg/kg
+20 mg/kg
+10 mg/kg
+1000 mg/kg
+20 mg/kg
+20 mg/kg
 
 2 I fabbricanti e i commercianti di apparecchi frigoriferi, scaldacqua e boiler con
 
@@ -5992,48 +6031,48 @@ materie plastiche espanse contenenti sostanze che impoveriscono lo strato di ozo
 (allegato 3.4) devono informare gli acquirenti, indicando sull’etichetta o in altro
 modo equivalente, che la materia plastica espansa che si trova nell’apparecchio contiene tali sostanze.
 
+95
+
+814.013
+
 4
+
+Protezione dell’equilibrio ecologico
 
 Disposizioni transitorie
 
 1 Gli oggetti costituiti interamente o in parte da materie plastiche contenenti cadmio
-
 possono ancora essere importati come merce commerciabile o forniti da un fabbricante fino al 31 dicembre 1991, se:
+
 a.
 
 la tecnica non conosce alternativa alla materia plastica contenente cadmio e
 
-91
-
-814.013
-
 b.
-
-Protezione dell’equilibrio ecologico
 
 il tenore in cadmio nella materia plastica non è più alto di quanto sia necessario per l’impiego al quale è destinato l’oggetto.
 
 2 ...
 3 Gli apparecchi frigoriferi, gli scaldacqua e i boiler con materie plastiche espanse
-
 contenenti clorofluorocarburi completamente alogenati (allegato 3.4), possono ancora essere fabbricati o importati fino al 31 dicembre 1993.
 3bis Gli apparecchi frigoriferi, gli scaldacqua e i boiler con materie plastiche espanse
+
 contenenti clorofluorocarburi parzialmente alogenati (allegato 3.4) possono ancora
 essere fabbricati o importati fino al 31 dicembre 1999.
 4 ...
-5 Le materie plastiche espanse, che sono state fabbricate con l’ausilio di clorofluorocarburi parzialmente alogenati (allegato 3.4), ma non contengono tali sostanze, e gli
+5 Le materie plastiche espanse, che sono state fabbricate con l’ausilio di clorofluoro-
+
+carburi parzialmente alogenati (allegato 3.4), ma non contengono tali sostanze, e gli
 oggetti contenenti tali materie plastiche espanse possono ancora essere fabbricati o
 importati fino al 31 dicembre 1992.
-5bis Le materie plastiche espanse contenenti clorofluorocarburi parzialmente alogenati
-(allegato 3.4) nonché gli oggetti contenenti tali materie plastiche espanse possono
-ancora essere fabbricati o importati fino al 31 dicembre 1999.
+5bis Le materie plastiche espanse contenenti clorofluorocarburi parzialmente aloge-
+
+nati (allegato 3.4) nonché gli oggetti contenenti tali materie plastiche espanse possono ancora essere fabbricati o importati fino al 31 dicembre 1999.
 6 Gli apparecchi frigoriferi, gli scaldacqua e i boiler che non soddisfano le esigenze
 
 secondo la cifra 3 capoverso 2, possono ancora essere forniti fino al 31 dicembre
 1991.
-7 Le materie plastiche espanse integrali che sono state fabbricate con l’ausilio di clo-
-
-rofluorocarburi parzialmente alogenati (allegato 3.4), e che servono alla sicurezza,
+7 Le materie plastiche espanse integrali che sono state fabbricate con l’ausilio di clorofluorocarburi parzialmente alogenati (allegato 3.4), e che servono alla sicurezza,
 possono ancora essere fabbricate o importate fino al 31 dicembre 1999, a meno che
 non vengano impiegate nei veicoli a motore.
 8 La dicitura «Eliminazione non pericolosa per l’ambiente», corrispondente al vec-
@@ -6041,7 +6080,7 @@ non vengano impiegate nei veicoli a motore.
 chio tenore della cifra 3 capoverso 1, può ancora figurare sui prodotti e sugli oggetti
 che contengono materie plastiche fino al 30 novembre 1999.
 
-92
+96
 
 814.013
 
@@ -6080,9 +6119,9 @@ Eccezioni
 
 1 Il divieto non vale per le antichità.
 2 Se la tecnica non conosce un surrogato non cadmiato e se non si usa più cadmio di
+
 quanto sia necessario per l’impiego al quale l’oggetto è destinato, il divieto non vale
 per:
-
 a.
 
 gli aeromobili, le armi teleguidate, i veicoli, i motori per battelli e le loro
@@ -6111,7 +6150,7 @@ c.
 
 non si usa più cadmio di quanto sia necessario per l’impiego al quale l’oggetto è destinato.
 
-93
+97
 
 814.013
 
@@ -6122,14 +6161,13 @@ Protezione dell’equilibrio ecologico
 Oggetti zincati
 
 1 I fabbricanti che procedono alla zincatura di oggetti devono vegliare che il tenore
-
 in cadmio dello zinco applicato non superi i valori massimi seguenti:
-
-Valore massimo in mg di cadmio per
-ogni kg di zinco
-
 Valevole
 dall’1.7.1987
+
+Valore massimo in mg di cadmio
+per ogni kg di zinco
+1000
 
 Valevole
 dall’1.1.1989
@@ -6137,40 +6175,32 @@ dall’1.1.1989
 Valevole
 dall’1.1.1991
 
-1000
-
 500
 
 250
 
 2 I valori massimi sono considerati rispettati se il tenore in cadmio della soluzione o
-
 della massa in fusione utilizzata per la zincatura non supera i rispettivi valori massimi.
 3 Gli oggetti zincati possono essere importati come merce commerciabile solo se il
-
 tenore in cadmio della zincatura non supera i valori massimi di cui al capoverso 1.
 
 3
 
 Disposizioni transitorie
 
-1 In deroga alle disposizioni del presente allegato gli oggetti cadmiati possono ancora
-
-essere importati o forniti fino al 31 agosto 1988.
-2 In deroga alle disposizioni del presente allegato gli oggetti comportanti parti cad-
-
-miate possono ancora essere importati o forniti fino al 31 agosto 1990. Su domanda
+1 In deroga alle disposizioni del presente allegato gli oggetti cadmiati possono ancora essere importati o forniti fino al 31 agosto 1988.
+2 In deroga alle disposizioni del presente allegato gli oggetti comportanti parti cadmiate possono ancora essere importati o forniti fino al 31 agosto 1990. Su domanda
 il Dipartimento può accordare al fabbricante un termine più lungo, se questi dimostra
 che l’adattamento della produzione entro detto termine non è sopportabile sotto il
 profilo economico.
 
-94
+98
 
 814.013
 
 Sostanze pericolose
 
-Allegato 4.13181
+Allegato 4.13180
 (art. 9, 11, 35 e 61)
 
 Vernici antivegetative («Antifoulings»)
@@ -6204,17 +6234,17 @@ Disposizioni transitorie
 
 professionale nella propria azienda, senza l’autorizzazione di messa in commercio.
 
-181
+180
 
 Introdotto dal n. I dell’O dell’11 mag. 1988, in vigore dal 1° lug. 1988 (RU 1988 911).
 
-95
+99
 
 814.013
 
 Protezione dell’equilibrio ecologico
 
-Allegato 4.14182
+Allegato 4.14181
 (art. 9, 11, 35 e 61)
 
 Solventi
@@ -6222,9 +6252,7 @@ Solventi
 
 Definizioni
 
-1 Sono considerati solventi le sostanze e i prodotti che vengono impiegati nei pro-
-
-cessi di pulitura oppure per dissolvere, mettere in emulsione o in sospensione sostanze senza modificarle chimicamente.
+1 Sono considerati solventi le sostanze e i prodotti che vengono impiegati nei processi di pulitura oppure per dissolvere, mettere in emulsione o in sospensione sostanze senza modificarle chimicamente.
 2 Sono considerati solventi alogenati i solventi che contengono in totale più dell’1
 
 per cento del peso delle seguenti sostanze:
@@ -6274,22 +6302,22 @@ L’Ufficio federale può accordare deroghe limitate nel tempo al divieto di cui
 Etichetta dei solventi alogenati
 
 Sull’etichetta dei contenitori che contengono più di 2,5 litri di solventi alogenati devono figurare i seguenti dati:
-a.
+181
 
-182
-
-96
-
-l’indicazione che il contenitore contiene solventi alogenati;
+100
 
 Introdotto dal n. I dell’O del 14 ago. 1991 (RU 1991 1981). Aggiornato giusta il n. I
 dell’O del 29 nov. 1995, in vigore dal 1° gen. 1996 (RU 1995 5505).
 
 Sostanze pericolose
 
-b.
-
 814.013
+
+a.
+
+l’indicazione che il contenitore contiene solventi alogenati;
+
+b.
 
 la denominazione chimica, il punto di ebollizione e il tenore (per cento del
 peso) di tutte le sostanze secondo la cifra 1 capoverso 2, presenti in quantità
@@ -6334,8 +6362,7 @@ parte di terzi, qualora il consumatore lo esiga.
 
 Ricupero
 
-Il Cantone può esigere dal detentore di resti di solventi alogenati e dalle ditte che
-accettano tali rifiuti per eliminarli che:
+Il Cantone può esigere dal detentore di resti di solventi alogenati e dalle ditte che accettano tali rifiuti per eliminarli che:
 a.
 
 accertino se esistono possibilità di ricupero o se è possibile crearle, e
@@ -6348,23 +6375,22 @@ c.
 
 provvedano al ricupero di tali rifiuti, se ciò è tecnicamente possibile e sopportabile sotto il profilo economico e non causa un consumo di energia sproporzionato.
 
+101
+
+814.013
+
 4
+
+Protezione dell’equilibrio ecologico
 
 Disposizioni transitorie
 
 1 Salvi restando i capoversi 2-4, il divieto secondo la cifra 2 entra in vigore il 1°
 
 gennaio 1993.
-2 Per pulire pezzi di precisione e le superfici metalliche che devono poi essere rive-
-
-stite o incollate, i solventi contenenti sostanze che impoveriscono lo strato di ozono
-97
-
-814.013
-
-Protezione dell’equilibrio ecologico
-
+2 Per pulire pezzi di precisione e le superfici metalliche che devono poi essere rivestite o incollate, i solventi contenenti sostanze che impoveriscono lo strato di ozono
 possono ancora essere impiegati fino al 31 dicembre 1994 e a tale scopo essere fabbricati, forniti e importati, se:
+
 a.
 
 la tecnica non conosce né sostanze né procedimenti alternativi e
@@ -6374,10 +6400,9 @@ b.
 sono stati presi gli accorgimenti disponibili, tenendo conto dello stato della
 tecnica, per ridurre le emissioni.
 
-3I
-
-solventi che contengono 1,1,1-tricloroetano possono ancora essere impiegati,
+3 I solventi che contengono 1,1,1-tricloroetano possono ancora essere impiegati,
 tranne che per la pulitura a secco dei tessili (cpv. 4), fino al 31 dicembre 1995 e come tali essere fabbricati, forniti e importati, se:
+
 a.
 
 l’impianto nel quale vengono impiegati è stato munito, entro il 31 dicembre
@@ -6389,9 +6414,9 @@ b.
 la tecnica non conosce alternativa e sono stati presi gli accorgimenti disponibili, tenendo conto dello stato della tecnica, per ridurre le emissioni.
 
 4 Per la pulitura a secco di tessili i solventi contenenti sostanze che impoveriscono lo
-
 strato di ozono possono ancora essere impiegati fino al 31 dicembre 1995 e a tale
 scopo essere fabbricati, forniti e importati, se:
+
 a.
 
 la tecnica non conosce né sostanze né procedimenti alternativi e,
@@ -6401,17 +6426,18 @@ b.
 entro il 31 dicembre 1991, sono stati presi gli accorgimenti disponibili, tenendo conto dello stato della tecnica, per ridurre le emissioni.
 
 5 I solventi che, per quanto concerne l’etichetta, non soddisfano le esigenze secondo
+
 la cifra 3a possono ancora essere importati o forniti da un fabbricante come merce
 commerciabile fino al 30 giugno 1996.
 6 Le disposizioni secondo la cifra 3b entrano in vigore il 1° luglio 1996.
 
-98
+102
 
 Sostanze pericolose
 
 814.013
 
-Allegato 4.15183
+Allegato 4.15182
 (art. 9, 11, 35 e 61)
 
 Prodotti refrigeranti
@@ -6436,6 +6462,8 @@ Gli apparecchi o gli impianti che contengono prodotti refrigeranti contenenti so
 Eccezioni
 
 1 Il divieto non vale per l’importazione e la fornitura di:
+
+182
 
 a.
 
@@ -6464,21 +6492,20 @@ e.
 apparecchi frigoriferi e congelatori per uso domestico che contengono un
 prodotto refrigerante a base di clorofluorocarburi parzialmente alogenati (allegato 3.4), se sono stati fabbricati prima del 1° gennaio 1996.
 
-2 Su domanda debitamente motivata l’Ufficio federale può accordare una deroga li-
-
-mitata nel tempo al divieto, se la tecnica non conosce alternativa e se la quantità impiegata di sostanze che impoveriscono lo strato di ozono non supera quella necessaria tenendo conto dello stato della tecnica.
-183
-
 Introdotto dal n. I dell’O del 14 ago. 1991 (RU 1991 1981). Aggiornato giusta il n. I
 dell’O del 29 nov. 1995, in vigore dal 1° gen. 1996 (RU 1995 5505).
 
-99
+103
 
 814.013
 
-23
-
 Protezione dell’equilibrio ecologico
+
+2 Su domanda debitamente motivata l’Ufficio federale può accordare una deroga li-
+
+mitata nel tempo al divieto, se la tecnica non conosce alternativa e se la quantità impiegata di sostanze che impoveriscono lo strato di ozono non supera quella necessaria tenendo conto dello stato della tecnica.
+
+23
 
 Informazione degli acquirenti
 
@@ -6490,46 +6517,39 @@ che si trova nell’apparecchio.
 Impiego e eliminazione
 
 1 Chiunque impiega prodotti refrigeranti contenenti sostanze che impoveriscono lo
-
 strato di ozono (allegato 3.4) o utilizza impianti con tali prodotti, deve provvedere
 affinché gli stessi non fuoriescano nell’ambiente.
-2 Chiunque prende in consegna per la demolizione impianti contenenti prodotti re-
-
-frigeranti contenenti a loro volta sostanze che impoveriscono lo strato di ozono deve
-provvedere al loro svuotamento; i prodotti devono essere trattati conformemente all’ordinanza del 12 novembre 1986184 sul traffico dei rifiuti speciali (OTRS) e all’ordinanza tecnica del 10 dicembre 1990185 sui rifiuti (OTR). L’Ufficio federale emana
-le direttive186 sul trattamento e l’eliminazione dei prodotti refrigeranti.
+2 Chiunque prende in consegna per la demolizione impianti contenenti prodotti refrigeranti contenenti a loro volta sostanze che impoveriscono lo strato di ozono deve
+provvedere al loro svuotamento; i prodotti devono essere trattati conformemente all’ordinanza del 12 novembre 1986183 sul traffico dei rifiuti speciali (OTRS) e all’ordinanza tecnica del 10 dicembre 1990184 sui rifiuti (OTR). L’Ufficio federale emana
+le direttive185 sul trattamento e l’eliminazione dei prodotti refrigeranti.
 
 4
 
 Disposizioni transitorie
 
-1 Fatti salvi i capoversi 2 e 3, il divieto secondo la cifra 21 entra in vigore il 1° gen-
-
-naio 2002 per gli apparecchi e impianti che contengono un prodotto refrigerante a
+1 Fatti salvi i capoversi 2 e 3, il divieto secondo la cifra 21 entra in vigore il 1° gennaio 2002 per gli apparecchi e impianti che contengono un prodotto refrigerante a
 base di clorofluorocarburi parzialmente alogenati (allegato 3.4).
-2 Per quanto concerne gli impianti di climatizzazione per veicoli a motore che con-
-
-tengono un prodotto refrigerante a base di clorofluorocarburi parzialmente alogenati
+2 Per quanto concerne gli impianti di climatizzazione per veicoli a motore che contengono un prodotto refrigerante a base di clorofluorocarburi parzialmente alogenati
 (allegato 3.4), il divieto secondo la cifra 21 entra in vigore il 1° gennaio 1996.
 3 Per quanto concerne gli apparecchi frigoriferi e congelatori per uso domestico che
-
 contengono un prodotto refrigerante a base di clorofluorocarburi parzialmente alogenati (allegato 3.4), il divieto secondo la cifra 21 entra in vigore il 1° gennaio 1996.
 
+183
 184
 185
-186
 
-100
+104
 
 RS 814.610
 RS 814.600
-Possono essere ordinate presso l’Ufficio federale dell’ambiente, delle foreste e del paesaggio.
+Possono essere ordinate presso l’Ufficio federale dell’ambiente, delle foreste e
+del paesaggio.
 
 814.013
 
 Sostanze pericolose
 
-Allegato 4.16187
+Allegato 4.16186
 (art. 9, 11, 35 e 61)
 
 Prodotti estinguenti
@@ -6541,6 +6561,7 @@ Definizioni
 
 dotti estinguenti che contengono sostanze che impoveriscono la fascia di ozono (allegato 3.4).
 2 Sono considerati prodotti estinguenti stabili nell’aria i prodotti estinguenti che
+
 contengono sostanze il cui tempo di dimezzamento nell’atmosfera è superiore a cinque anni, fatta eccezione per l’anidride carbonica, l’azoto e i gas nobili.
 3 È considerata come fornitura di un impianto stazionario anche la trasformazione di
 un impianto stazionario esistente.
@@ -6560,7 +6581,7 @@ Eccezioni
 
 Il divieto secondo la cifra 21 non vale:
 
-187
+186
 
 a.
 
@@ -6583,18 +6604,19 @@ e.
 
 quando la sicurezza delle persone negli aeroplani, nei veicoli a motore speciali dell’esercito o negli impianti nucleari, tenendo conto dello stato della
 tecnica in materia di prevenzione degli incendi, non è sufficientemente garantita senza l’impiego di prodotti estinguenti che impoveriscono la fascia di
-ozono o che sono stabili nell’aria; in casi analoghi l’Ufficio federale può accordare ai detentori di singoli oggetti deroghe limitate nel tempo.
 
 Introdotto dal n. I dell’O del 14 ago. 1991 (RU 1991 1981). Nuovo testo giusta il n. I
 dell’O del 29 nov. 1995, in vigore dal 1° gen. 1996 (RU 1995 5505).
 
-101
+105
 
 814.013
 
-23
-
 Protezione dell’equilibrio ecologico
+
+ozono o che sono stabili nell’aria; in casi analoghi l’Ufficio federale può accordare ai detentori di singoli oggetti deroghe limitate nel tempo.
+
+23
 
 Esportazione
 
@@ -6614,8 +6636,8 @@ naturale i prodotti estinguenti che impoveriscono la fascia di ozono o che sono 
 2 I detentori che non intendono più utilizzare i prodotti estinguenti usati che impo-
 
 veriscono la fascia di ozono o che sono stabili nell’aria (resti di prodotti estinguenti)
-devono farli eliminare conformemente alle prescrizioni dell’ordinanza del 12 novembre 1986188 sul traffico dei rifiuti speciali e dell’ordinanza tecnica del 10 dicembre
-1990189 sui rifiuti. I resti di prodotti estinguenti che impoveriscono la fascia di ozono
+devono farli eliminare conformemente alle prescrizioni dell’ordinanza del 12 novembre 1986187 sul traffico dei rifiuti speciali e dell’ordinanza tecnica del 10 dicembre
+1990188 sui rifiuti. I resti di prodotti estinguenti che impoveriscono la fascia di ozono
 possono essere esportati soltanto se sono destinati a essere neutralizzati o eliminati
 oppure se, dopo il trattamento, vengono reimportati.
 
@@ -6623,10 +6645,25 @@ oppure se, dopo il trattamento, vengono reimportati.
 
 Direttive
 
-L’Ufficio federale pubblica Direttive190 sull’esportazione e l’eliminazione corretta
+L’Ufficio federale pubblica Direttive189 sull’esportazione e l’eliminazione corretta
 dei prodotti estinguenti che impoveriscono la fascia di ozono.
 
+187
+188
+189
+
+106
+
+RS 814.610
+RS 814.600
+Ottenibili presso l’Ufficio federale dell’ambiente, delle foreste e del paesaggio,
+3003 Berna.
+
+Sostanze pericolose
+
 5
+
+814.013
 
 Apparecchi e impianti in funzione contenenti prodotti
 estinguenti che impoveriscono la fascia di ozono o che sono
@@ -6655,21 +6692,7 @@ d.
 
 la data dell’acquisto o dell’installazione dell’apparecchio o dell’impianto.
 
-188
-189
-190
-
-102
-
-RS 814.610
-RS 814.600
-Ottenibili presso l’Ufficio federale dell’ambiente, delle foreste e del paesaggio, 3003 Berna.
-
-Sostanze pericolose
-
 52
-
-814.013
 
 Manutenzione
 
@@ -6710,6 +6733,12 @@ c.
 
 la quantità dei prodotti estinguenti fornita per essere impiegata negli apparecchi o negli impianti;
 
+107
+
+814.013
+
+Protezione dell’equilibrio ecologico
+
 d.
 
 la quantità dei prodotti estinguenti presa in consegna in seguito alla messa
@@ -6742,37 +6771,27 @@ il tipo di trattamento.
 
 care all’Ufficio federale, al più tardi al momento dell’esportazione, le quantità esportate e la conferma ai sensi della cifra 23.
 
-103
-
-814.013
-
 7
-
-Protezione dell’equilibrio ecologico
 
 Disposizioni transitorie
 
 1 Il divieto di cui alla cifra 21 concernente i prodotti estinguenti stabili nell’aria entra
-
 in vigore il 1° gennaio 1996.
 2 Contrariamente alle disposizioni del presente allegato, i prodotti estinguenti che
-
 impoveriscono la fascia di ozono o che sono stabili nell’aria possono ancora essere
 forniti fino al 31 dicembre 2002 per il riempimento e la manutenzione di impianti
 stazionari esistenti.
 3 La prima notifica ai sensi della cifra 6 capoverso 1 lettera f deve riguardare l’anno
 1995, nella misura in cui i relativi documenti siano disponibili.
-4 La prima notifica ai sensi della cifra 6 concernente i prodotti estinguenti stabili nel-
+4 La prima notifica ai sensi della cifra 6 concernente i prodotti estinguenti stabili nell’aria o gli apparecchi e impianti che contengono tali prodotti estinguenti deve riguardare l’anno 1995, nella misura in cui i relativi documenti siano disponibili.
 
-l’aria o gli apparecchi e impianti che contengono tali prodotti estinguenti deve riguardare l’anno 1995, nella misura in cui i relativi documenti siano disponibili.
-
-104
+108
 
 Sostanze pericolose
 
 814.013
 
-Allegato 4.17191
+Allegato 4.17190
 (art. 9, 11, 35 e 61)
 
 Capsule di bottiglie, contenenti piombo
@@ -6795,24 +6814,23 @@ importate come merce commerciabile né fornite da un fabbricante.
 Eccezioni
 
 1 Il divieto non vale per le bottiglie che contengono vino di un’annata precedente al
-
 1996.
 2 Su domanda debitamente motivata, l’Ufficio federale può accordare a un importa-
 
 tore una deroga di durata limitata al divieto d’impiegare capsule di bottiglie contenenti piombo, qualora si tratti di piccole quantità provenienti da Paesi extraeuropei
 nei quali l’impiego di capsule senza piombo non è ancora usuale.
 
-191
+190
 
 Introdotto dal n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1996 (RU 1995 5505).
 
-105
+109
 
 814.013
 
 Protezione dell’equilibrio ecologico
 
-Allegato 5192
+Allegato 5191
 (art. 67)
 
 Emolumenti per le prestazioni e le decisioni dell’Ufficio federale
@@ -6823,18 +6841,14 @@ Soggezione agli emolumenti
 1 Chi richiede una prestazione o una decisione dell’Ufficio federale deve versare un
 
 emolumento. Gli sborsi sono calcolati a parte.
-2 Se l’emolumento chiesto per una prestazione è dovuto da più persone, queste ri-
-
-spondono solidalmente.
+2 Se l’emolumento chiesto per una prestazione è dovuto da più persone, queste rispondono solidalmente.
 
 2
 
 Calcolo degli emolumenti
 
 1 Gli emolumenti per le prestazioni sono di solito calcolati in base a un tariffario.
-2 Per le prestazioni che non figurano nel tariffario, gli emolumenti sono calcolati se-
-
-condo il tempo impiegato.
+2 Per le prestazioni che non figurano nel tariffario, gli emolumenti sono calcolati secondo il tempo impiegato.
 
 3
 
@@ -6843,7 +6857,7 @@ Sborsi
 Sono considerati sborsi le spese che si aggiungono alle singole prestazioni, segnatamente:
 a.
 
-gli onorari ai sensi dell’ordinanza del 1° ottobre 1973193 sulle indennità ai
+gli onorari ai sensi dell’ordinanza del 1° ottobre 1973192 sulle indennità ai
 membri delle commissioni, ai periti e agli incaricati;
 
 b.
@@ -6867,24 +6881,22 @@ le spese dei lavori che l’Ufficio federale affida a terzi.
 Decisione sugli emolumenti e rimedi giuridici
 
 1 Di regola l’Ufficio federale prende la decisione sugli emolumenti non appena la
-
 prestazione è stata fornita.
-2 Può chiedere il versamento degli emolumenti prima di comunicare il risultato delle
-
-sue prestazioni.
-192
+191
 
 Aggiornato giusta il n. I dell’O del 29 nov. 1995 (RU 1995 5505) e il n. I dell’O del 4
 nov. 1998 (RU 1999 39 1362).
-193 [RU 1973 1559, 1989 50, 1996 518 art. 72 n. 2. RU 1996 1651 art. 21 lett. b]. ]. Vedi ora
+192 [RU 1973 1559, 1989 50, 1996 518 art. 72 n. 2. RU 1996 1651 art. 21 lett. b]. ]. Vedi ora
 l’O del DFF del 22 dic. 1996 sulle diarie e indennità dei membri delle commissioni extraparlamentari (RS 172.311).
 
-106
+110
 
 Sostanze pericolose
 
 814.013
 
+2 Può chiedere il versamento degli emolumenti prima di comunicare il risultato delle
+sue prestazioni.
 3 La decisione sugli emolumenti può essere impugnata, entro 30 giorni, davanti al
 
 Dipartimento federale dell’interno. Sono applicabili le disposizioni della procedura
@@ -6947,12 +6959,14 @@ b.
 
 la tariffa per pagina per i lavori di dattilografia.
 
-3 Per l’esame di domande di riesame possono essere riscossi emolumenti che ammontano al massimo al 50 per cento di quelli fissati dal Dipartimento.
+3 Per l’esame di domande di riesame possono essere riscossi emolumenti che am-
 
-107
+montano al massimo al 50 per cento di quelli fissati dal Dipartimento.
+
+111
 
 814.013
 
-108
+112
 
 Protezione dell’equilibrio ecologico
