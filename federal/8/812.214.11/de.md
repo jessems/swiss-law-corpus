@@ -4,8 +4,8 @@ sr: "812.214.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/443"
 title: "Verordnung des Schweizerischen Heilmittelinstituts vom 9. November 2001 über den Erlass der Pharmakopöe und die Anerkennung von Arzneibüchern"
 lang: "de"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20030101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20030101-de-pdf-a.pdf"
+version: "2003-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20030401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20030401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,22 +15,28 @@ des Schweizerischen Heilmittelinstituts
 
 812.214.11
 
-vom 9. November 2001 (Stand am 10. Dezember 2002)
+vom 9. November 2001 (Stand am 11. März 2003)
 
 Das Schweizerische Heilmittelinstitut (Institut),
 gestützt auf Artikel 52 Absatz 1 des Heilmittelgesetzes vom 15. Dezember 20001
 (HMG)
 verordnet:
 
-Art. 1
+Art. 12
 
 Pharmakopöe
 
 Als Pharmakopöe gelten folgende Ausgaben:
-a.2 Pharmacopoea Europaea, 4. Ausgabe (Ph. Eur. 4), vom Mai 2001, Nachtrag
-4.1 zur Pharmacopoea Europaea vom Juli 2001, Nachtrag 4.2 zur Pharmacopoea Europaea vom November 2001 und Nachtrag 4.3 zur Pharmacopoea
-Europaea vom Januar 20023;
-b.4 Pharmaopoea Helvetica, 9. Ausgabe (Ph. Helv. 9), vom November 20025.
+a.
+
+Pharmacopoea Europaea, 4. Ausgabe (Ph. Eur. 4), vom Mai 2001, Nachtrag 4.1 zur Pharmacopoea Europaea vom Juli 2001, Nachtrag 4.2 zur Pharmacopoea Europaea vom November 2001, Nachtrag 4.3 zur Pharmacopoea
+Europaea vom Januar 2002 und Nachtrag 4.4 zur Pharmacopoea Europaea
+vom März 20023;
+
+b.
+
+Pharmacopoea Helvetica, 9. Ausgabe (Ph. Helv. 9), vom November 20024.
+
 Art. 2
 
 Inkrafttreten
@@ -41,19 +47,15 @@ AS 2001 3008
 1
 SR 812.21
 2
-Fassung gemäss Ziff. I der V des Instituts vom 28. Nov. 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3896).
+Fassung gemäss Ziff. I der V des Instituts vom 3. Febr. 2003, in Kraft seit 1. April 2003
+(AS 2003 403).
 3
-Sie werden im Original vom Europarat herausgegeben. Die französische Originalausgabe
-kann beim BBL Vertrieb Publikationen, 3003 Bern, zu den in der Gebührenverordnung
-der EDMZ vom 21. Dezember 1994 (SR 172.041.11) vorgesehenen Bedingungen
-bezogen werden. Bis zur Herausgabe der deutschen Fassung können einzelne Texte
-in deutscher Sprache als Druckfahnen beim Stabsbereich Pharmakopöe der Swissmedic,
-Schweizerisches Heilmittelinstitut bezogen werden.
+Sie werden im Original vom Europarat herausgegeben. Die französischen Originalausgaben können beim BBL Vertrieb Publikationen, 3003 Bern, zu den in der
+Gebührenverordnung der EDMZ vom 21. Dezember 1994 (SR 172.041.11) vorgesehenen
+Bedingungen bezogen werden. Bis zur Herausgabe der deutschen Fassung können
+einzelne Texte in deutscher Sprache als Druckfahnen beim Stabsbereich Pharmakopöe
+der Swissmedic, Schweizerisches Heilmittelinstitut bezogen werden.
 4
-Fassung gemäss Ziff. I der V des Instituts vom 28. Nov. 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3896).
-5
 Sie wird von Swissmedic, Schweizerisches Heilmittelinstitut, herausgegeben und kann
 beim BBL Vertrieb Publikationen, 3003 Bern, zu den in der Gebührenverordnung der
 EDMZ vom 21. Dezember 1994 (SR 172.041.11) vorgesehenen Bedingungen bezogen
