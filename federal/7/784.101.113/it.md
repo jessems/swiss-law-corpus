@@ -4,8 +4,8 @@ sr: "784.101.113"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/480_480_480"
 title: "Ordinanza dell'UFCOM del 9 dicembre 1997 sui servizi di telecomunicazione e gli elementi d'indirizzo"
 lang: "it"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20020101-it-pdf-a.pdf"
+version: "2002-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20020901/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20020901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 dell’Ufficio federale delle comunicazioni sui servizi
 di telecomunicazione e gli elementi d’indirizzo
-del 9 dicembre 1997 (Stato 18 dicembre 2001)
+del 9 dicembre 1997 (Stato 27 agosto 2002)
 
 L’Ufficio federale delle comunicazioni,
 visto l’articolo 28 della legge del 30 aprile 19971 sulle telecomunicazioni;
@@ -39,8 +39,8 @@ RS 784.101.1
 3
 RS 784.104
 4
-Nuovo testo delle ultime due frasi giusta il n. I dell’O dell’UFCOM del 20 nov. 2001, in
-vigore dal 1° gen. 2002 (RU 2001 3130).
+Nuovo testo delle ultime due frasi giusta il n. I dell’O dell’UFCOM del 20 nov. 2001,
+in vigore dal 1° gen. 2002 (RU 2001 3130).
 
 1
 
@@ -51,8 +51,8 @@ Telecomunicazioni
 Allegato 1
 (art. 1)
 
-Prescrizioni tecniche e amministrative relative ai servizi
-di telecomunicazione5
+Prescrizioni tecniche e amministrative relative
+ai servizi di telecomunicazione5
 
 5
 
@@ -72,7 +72,7 @@ Prescrizioni tecniche e amministrative relative alla qualità del servizio unive
 
 3.
 
-Prescrizioni tecniche e amministrative relative all’istradamento e alla localizzazione delle chiamate d’emergenza (5a edizione)
+Prescrizioni tecniche e amministrative relative all’istradamento e alla localizzazione delle chiamate d’emergenza (6a edizione)
 
 4.
 
@@ -88,9 +88,14 @@ Prescrizioni tecniche e amministrative relative al giustificativo delle tasse
 Prescrizioni tecniche e amministrative relative alle proprietà delle interfacce
 del servizio universale (1a edizione) 7
 
-Il testo delle prescrizioni tecniche e amministrative non è pubblicato nella RU.
-Può essere ottenuto presso l’UFCOM, Rue de l’Avenir 44, casella postale, 2501 Bienne
-(vedi RU 2001 3130).
+7.
+
+Prescrizioni tecniche e amministrative relative all’identificazione della linea
+chiamante (1a edizione)
+
+Il testo delle prescrizioni tecniche e amministrative non è pubblicato né nella RU né nella
+RS. È ottenibile presso l’Ufficio federale delle comunicazioni, rue de l’Avenir 44, casella
+postale, 2501 Bienne (RU 2001 3130, 2002 2673).
 Entra in vigore il 1° gen. 2003 (RU 2001 3130 n. III cpv. 2).
 Entra in vigore il 1° gen. 2003 (RU 2001 3130 n. III cpv. 2).
 
@@ -101,8 +106,8 @@ Servizi di telecomunicazione e elementi d’indirizzo
 Allegato 2
 (art. 2)
 
-Piani nazionali di numerazione e prescrizioni tecniche
-e amministrative relative agli elementi d’indirizzo8
+Piani nazionali di numerazione e prescrizioni tecniche e
+amministrative relative agli elementi d’indirizzo8
 1.
 
 Piano di numerazione E.164/1998 (3a edizione)9
@@ -146,9 +151,9 @@ chiamata senza attribuzione formale
 
 10. Prescrizioni tecniche e amministrative relative all’attribuzione di numeri individuali (3a edizione)
 11. Prescrizioni tecniche e amministrative relative all’introduzione del piano di
-numerazione E.164/2002 (2a edizione)
+numerazione E.164/2002 (3a edizione)
 12. Prescrizioni tecniche e amministrative relative ai numeri brevi dei servizi
-d’informazione sugli elenchi (1a edizione)
+d’informazione sugli elenchi (2a edizione)
 
 8
 
@@ -158,9 +163,9 @@ d’informazione sugli elenchi (1a edizione)
 12
 
 Il testo dei piani nazionali di numerazione e delle prescrizioni tecniche e amministrative
-non è pubblicato nella RU e nella RS. Può essere ottenuto presso l’UFCOM,
-Rue de l’Avenir 44, casella postale, 2501 Bienne (vedi RU 1999 600 2470 3589, 2000
-1056 2066 2229 3009, 2001 1024 2145 3130).
+non è pubblicato né nella RU né nella RS. È ottenibile presso l’Ufficio federale delle
+comunicazioni, rue de l’Avenir 44, casella postale, 2501 Bienne (vedi RU 1999 600 2470
+3589, 2000 1056 2066 2229 3009, 2001 1024 2145 3130, 2002 2673).
 Approvato dalla Commissione federale delle comunicazioni il 25 ottobre 1999.
 Approvato dalla Commissione federale delle comunicazioni il 20 giugno 2000.
 Approvato dalla Commissione federale delle comunicazioni il 9 dic. 1997.
