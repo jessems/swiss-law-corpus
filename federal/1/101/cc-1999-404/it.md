@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/404"
 title: "Costituzione federale della Confederazione Svizzera del 18 aprile 1999"
 short: "Cost."
 lang: "it"
-version: "2001-12-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/404/20011202/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-404-20011202-it-pdf-a.pdf"
+version: "2002-03-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/404/20020303/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-404-20020303-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Costituzione federale della Confederazione Svizzera
 
 101
 
-del 18 aprile 1999 (Stato 19 febbraio 2002)
+del 18 aprile 1999 (Stato 14 maggio 2002)
 
 Preambolo
 In nome di Dio Onnipotente,
@@ -55,7 +55,7 @@ dine internazionale giusto e pacifico.
 
 RU 1999 2556
 Accettata nella votazione popolare del 18 aprile 1999 (DF dell’11 ago. 1999 –
-RU 1999 2556- e DF del 18 dic. 1999; FF 1999 839 151, 1997 I 1, 1999 4968).
+RU 1999 2556 – e DF del 18 dic. 1999; FF 1999 839 151, 1997 I 1, 1999 4968).
 
 1
 
@@ -2061,11 +2061,9 @@ merci compete alla Confederazione.
 32
 
 Con disposizione transitoria.
-Il legislatore ha fatto uso di questa competenza: si veda in merito il decreto federale del
-20 marzo 1998 sull’aumento delle aliquote dell’imposta sul valore aggiunto a favore
-dell’AVS/AI/ (RU 1998 1803). A partire dal 1° gennaio 1999, le aliquote dell’imposta sul
-valore aggiunto sono: 7,5% (aliquota normale), 2,3% (aliquota ridotta) e 3,5% (aliquota
-speciale per le prestazioni del settore alberghiero).
+Il legislatore ha fatto uso di questa competenza: si veda in merito l’art. 36 cpv. 1-3 della L
+del 2 set. 1999 sull’IVA nel testo del 23 dic. 1999 (RS 641.20). A partire dal 1° gen.
+2001, le aliquote dell’imposta sul valore aggiunto ammontano a: 7,6% (aliquota normale), 2,4% (aliquota ridotta) e 3,6% (aliquota speciale per le prestazioni del settore alberghiero fino al 31 dic. 2003).
 Con disposizione transitoria.
 
 Della Confederazione Svizzera
@@ -2965,6 +2963,10 @@ Costituzione federale
 
 Capitolo 2: Disposizioni transitorie
 Art. 196
+
+Disposizioni transitorie secondo il decreto federale
+del 18 dicembre 1998 su una nuova Costituzione federale 10
+
 1. Disposizione transitoria dell’art. 84 (Transito alpino)
 Il trasferimento del trasporto merci di transito dalla strada alla ferrovia deve essere
 ultimato entro dieci anni dall’accettazione dell’iniziativa popolare per la protezione
@@ -3012,7 +3014,7 @@ costi del traffico stradale lo giustifichino.
 4 Inoltre, il Consiglio federale può, mediante ordinanza, adeguare la categoria tarif-
 
 fale dalle 12 tonnellate in poi secondo il capoverso 2 a eventuali modifiche delle
-categorie di peso nella legge sulla circolazione stradale10.
+categorie di peso nella legge sulla circolazione stradale11.
 5 Per i veicoli che non circolano in Svizzera tutto l’anno, il Consiglio federale gradua corrispondentemente l’ammontare della tassa; considera il dispendio causato
 dalla riscossione.
 6 Il Consiglio federale disciplina l’esecuzione. Per speciali categorie di veicoli può
@@ -3020,18 +3022,20 @@ dalla riscossione.
 stabilire le aliquote nel senso del capoverso 2, esentare dalla tassa determinati veicoli e emanare normative speciali segnatamente per i trasporti nella zona di confine.
 I veicoli immatricolati all’estero non vanno però privilegiati rispetto a quelli svizzeri. Il Consiglio federale può prevedere multe in caso di contravvenzione. I Cantoni
 riscuotono la tassa per i veicoli immatricolati in Svizzera.
-7 In via legislativa si potrà rinunciare interamente o parzialmente alla tassa.
-
 10
+11
 
 46
 
+Accettato nella votazione popolare del 3 mar. 2002 (DCF del 26 apr. 2002 – RU 2002
+885 – e DF del 5 ott. 2001 – FF 2001 5157, 2000 2204, 2001 1035, 2002 3320).
 RS 741.01
 
 Della Confederazione Svizzera
 
 101
 
+7 In via legislativa si potrà rinunciare interamente o parzialmente alla tassa.
 8 Il presente articolo ha effetto sino all’entrata in vigore della legge del 19 dicembre
 1997 concernente una tassa sul traffico pesante commisurata alle prestazioni.
 
@@ -3153,7 +3157,7 @@ Della Confederazione Svizzera
 
 2 Il giorno della festa nazionale non è computato nel numero dei giorni festivi se-
 
-condo l’articolo 18 capoverso 2 della legge sul lavoro11.
+condo l’articolo 18 capoverso 2 della legge sul lavoro12.
 10. Disposizione transitoria dell’art. 112 (Assicurazione per la vecchiaia,
 i superstiti e l’invalidità)
 Fintanto che l’assicurazione per la vecchiaia, i superstiti e l’invalidità non copre il
@@ -3162,7 +3166,7 @@ fabbisogno esistenziale, la Confederazione versa ai Cantoni contributi per il fi
 Gli assicurati che appartengono alla generazione d’entrata e che non dispongono
 pertanto di un periodo intero di contribuzione devono poter beneficiare della protezione minima prescritta dalla legge, a seconda dell’importo del loro reddito, entro
 10-20 anni dall’entrata in vigore di quest’ultima.
-12. ...12
+12. ...13
 13. Disposizione transitoria dell’art. 128 (Durata della riscossione dell’imposta)
 La facoltà di riscuotere l’imposta federale diretta decade alla fine del 2006 al più
 tardi.
@@ -3171,8 +3175,8 @@ tardi.
 disposizioni d’esecuzione sono emanate dal Consiglio federale. Per le disposizioni
 d’esecuzione valgono i principi seguenti:
 
-11
 12
+13
 
 a.
 
@@ -3295,14 +3299,14 @@ m. la sottrazione fiscale e la messa in pericolo dell’imposta sono punite anal
 n.
 
 la regolamentazione speciale relativa alla punibilità delle aziende, prevista
-nell’articolo 7 della legge federale sul diritto penale amministrativo13, può
+nell’articolo 7 della legge federale sul diritto penale amministrativo14, può
 essere applicata anche ai casi in cui entra in linea di conto una multa superiore ai 5000 franchi.
 
 2 Durante i primi 5 anni dall’introduzione dell’imposta sul valore aggiunto, il 5 per
 cento del gettito dell’imposta è impiegato ogni anno per ridurre i premi dell’assicurazione contro le malattie, a favore delle classi di reddito inferiori. L’Assemblea
 federale decide sulla destinazione di tale quota una volta scaduto detto termine.
 
-13
+14
 
 RS 313.0
 
@@ -3312,7 +3316,7 @@ RS 313.0
 
 Costituzione federale
 
-3 Per l’imposta sul valore aggiunto relativa a determinate prestazioni turistiche fornite sul territorio svizzero, la Confederazione può stabilire per legge un’aliquota inferiore, purché tali prestazioni siano consumate in larga misura da stranieri e la situazione concorrenziale lo esiga14.
+3 Per l’imposta sul valore aggiunto relativa a determinate prestazioni turistiche fornite sul territorio svizzero, la Confederazione può stabilire per legge un’aliquota inferiore, purché tali prestazioni siano consumate in larga misura da stranieri e la situazione concorrenziale lo esiga15.
 4 La facoltà di riscuotere l’imposta sul valore aggiunto decade alla fine del 2006.
 
 15. Disposizione transitoria dell’art. 131 (Imposta sulla birra)
@@ -3322,36 +3326,41 @@ all’imposta preventiva)
 Fino all’entrata in vigore del nuovo ordinamento della perequazione finanziaria, la
 quota cantonale di partecipazione al gettito dell’imposta preventiva è del 12 per
 cento. Se l’aliquota dell’imposta preventiva è di oltre il 30 per cento, la quota cantonale si riduce al 10 per cento.
-Data dell’entrata in vigore: 1 gennaio 200015
+Art. 19716
 
-14
+Disposizioni transitorie successive all’accettazione
+della Costituzione federale del 18 aprile 1999
+
+1. Adesione della Svizzera all’ONU
+1 La Svizzera aderisce all’Organizzazione delle Nazioni Unite.
+2 Il Consiglio federale è abilitato a rivolgere al Segretario generale dell’Organizzazione delle Nazioni Unite una richiesta della Svizzera ai fini dell’ammissione in
+seno a tale organizzazione e una dichiarazione di intenti per l’adempimento degli
+obblighi che risultano dallo Statuto delle Nazioni Unite.
+
+Data dell’entrata in vigore: 1 gennaio 200017
 
 15
 
+16
+17
+
 52
 
-Il legislatore ha fatto uso di questa competenza: si veda in merito l’art. 36 cpv. 2 della
-legge del 2 set. 1999 sull’IVA che istituisce un’aliquota speciale dell’imposta sul valore
-aggiunto per le prestazioni alberghiere (RS 641.20). Fino al 31 dic. 2003 l’aliquota speciale per le prestazioni alberghiere ammonta al 3,6%).
-[RS 1 3; RU 1949 1544 art. 2, 1951 619 art. 2, 1957 1065 art. 2, 1958 375 art. 2 804
-art. 2 806 art. 2, 1959 234 art. 2 933 art. 2, 1961 498 art. 2, 1962 803 art. 2 1717 art. 2
-1888, 1964 93 art. 2, 1966 1714 art. 2, 1969 1267 art. 2, 1970 1653 art. 2, 1971 329
-art. 2 905 art. 2 907 art. 2, 1972 1681 art. 2 1684 art. 2, 1973 429 art. 2 n. I a IV 1049
-art. 2 1455, 1974 721 art. 2 n. 1, 1975 1205 art. 2, 1976 713 715 2003, 1977 807 art. 2
-1849 2228 2230, 1978 212 484 1578 n. I e II, 1979 678, 1980 380, 1981 1243 1244,
-1982 138, 1983 240 444, 1984 290, 1985 150 151 658 659 1025 n. I e II, 1026 n. I e II
-1648, 1987 282 art. 2 cpv. 2 1125, 1988 art. 1, cpv. 2, 1991 246 247 art. 1, cpv. 2 1122
-1578, 1992 1579 art. 2, cpv. 2, 1993 3040 3041 art. 1, cpv. 2, 1994 258 n. I e II 263 n. I e
-II 265 267 n. II 1096 1097 1099 1101 art. 1, cpv. 2, 1995 1455, 1996 1490 a 1492 2502,
-1998 918 2031, 1999 741 743 1239 1341]
+Il legislatore ha fatto uso di questa competenza: si veda in merito l’art. 36 cpv. 2 della L
+del 2 set. 1999 sull’IVA, nel testo del 23 dic. 1999 che istituisce un’aliquota speciale
+dell’imposta sul valore aggiunto per le prestazioni alberghiere (RS 641.20). Fino al 31
+dic. 2003 l’aliquota speciale per le prestazioni alberghiere ammonta al 3,6%.
+Accettato nella votazione popolare del 3 mar. 2002 (DCF del 26 apr. 2002 – RU 2002
+885 – e DF del 5 ott. 2001 – FF 2001 5157, 2000 2204, 2001 1035, 2002 3320).
+DF del 28 set. 1999 (RU 1999 2555; FF 1999 6784)
 
 Della Confederazione Svizzera
 
 101
 
-Disposizioni finali del Decreto federale 18 dicembre 199816
+Disposizioni finali del Decreto federale 18 dicembre 1998
 II
-1 La Costituzione federale della Confederazione Svizzera del 29 maggio 1874 è
+1 La Costituzione federale della Confederazione Svizzera del 29 maggio 187418 è
 
 abrogata.
 2 Le seguenti disposizioni della Costituzione federale abrogata che devono essere
@@ -3359,14 +3368,14 @@ abrogata.
 trasposte a livello di legge rimangono nondimeno applicabili fino all’entrata in vigore delle pertinenti disposizioni legislative:
 a.
 
-Art. 32quater cpv. 617
+Art. 32quater cpv. 619
 Per le bevande spiritose sono vietati il commercio ambulante e ogni forma di
 vendita girovaga.
 
 b.
 
 Art. 36quinquies cpv. 1 primo periodo, 2 dal secondo all’ultimo periodo, e 4
-secondo periodo18
+secondo periodo20
 1 La Confederazione riscuote, per l’utilizzazione delle strade nazionali di
 
 prima e seconda classe, una tassa annuale di 40 franchi sui veicoli a motore e
@@ -3381,27 +3390,29 @@ che non sono assoggettati alla tassa sul traffico pesante.
 
 c.
 
-Art. 121bis cpv. 1, 2 e 3 primo e secondo periodo19
+Art. 121bis cpv. 1, 2 e 3 primo e secondo periodo21
 1 Se l’Assemblea federale adotta un controprogetto, ai votanti sono poste
 sulla stessa scheda tre domande. Ogni votante può dichiarare senza riserve:
 1. se preferisce l’iniziativa popolare al diritto vigente;
 2. se preferisce il controprogetto al diritto vigente;
-3. quale dei due testi dovrà entrare in vigore nel caso in cui Popolo e
-Cantoni li abbiano preferiti entrambi al diritto vigente.
-2 La maggioranza assoluta è accertata separatamente per ogni domanda. Non
 
-è tenuto conto delle domande lasciate senza risposta.
-3 Se risultano accettati sia l’iniziativa sia il controprogetto, è determinante
-
-l’esito della terza domanda. Entra in vigore il testo che, secondo le risposte a
-questa domanda, ha raccolto il maggior numero di voti del Popolo e dei
-Cantoni. ...
-16
-17
 18
-19
 
-DF del 28 set. 1999 (RU 1999 2555; FF 1999 6784)
+19
+20
+21
+
+[RS 1 3; RU 1949 1544 art. 2, 1951 619 art. 2, 1957 1065 art. 2, 1958 375 art. 2 804
+art. 2 806 art. 2, 1959 234 art. 2 933 art. 2, 1961 498 art. 2, 1962 803 art. 2 1717 art. 2
+1888, 1964 93 art. 2, 1966 1714 art. 2, 1969 1267 art. 2, 1970 1653 art. 2, 1971 329
+art. 2 905 art. 2 907 art. 2, 1972 1681 art. 2 1684 art. 2, 1973 429 art. 2 n. I a IV 1049
+art. 2 1455, 1974 721 art. 2 n. 1, 1975 1205 art. 2, 1976 713 715 2003, 1977 807 art. 2
+1849 2228 2230, 1978 212 484 1578 n. I e II, 1979 678, 1980 380, 1981 1243 1244,
+1982 138, 1983 240 444, 1984 290, 1985 150 151 658 659 1025 n. I e II, 1026 n. I e II
+1648, 1987 282 art. 2 cpv. 2 1125, 1988 art. 1, cpv. 2, 1991 246 247 art. 1, cpv. 2 1122
+1578, 1992 1579 art. 2, cpv. 2, 1993 3040 3041 art. 1, cpv. 2, 1994 258 n. I e II 263 n. I e
+II 265 267 n. II 1096 1097 1099 1101 art. 1, cpv. 2, 1995 1455, 1996 1490 a 1492 2502,
+1998 918 2031, 1999 741 743 1239 1341]
 Art. 105
 Art. 86 cpv. 2
 Art. 139 cpv. 6
@@ -3411,6 +3422,18 @@ Art. 139 cpv. 6
 101
 
 Costituzione federale
+
+3.
+
+quale dei due testi dovrà entrare in vigore nel caso in cui Popolo e
+Cantoni li abbiano preferiti entrambi al diritto vigente.
+
+2 La maggioranza assoluta è accertata separatamente per ogni domanda. Non
+è tenuto conto delle domande lasciate senza risposta.
+3 Se risultano accettati sia l’iniziativa sia il controprogetto, è determinante
+l’esito della terza domanda. Entra in vigore il testo che, secondo le risposte a
+questa domanda, ha raccolto il maggior numero di voti del Popolo e dei
+Cantoni. ...
 
 III
 L’Assemblea federale adeguerà formalmente alla nuova Costituzione federale le
@@ -3515,12 +3538,12 @@ Argovia 1
 Armi 107
 Armonizzazione
 – delle imposte dirette 129
-– di registri ufficiali 65
 
 55
 
 101
 
+– di registri ufficiali 65
 – fiscale 129
 Arte 69
 Asilo 121
@@ -3570,12 +3593,12 @@ Attuazione
 – del diritto federale 46, 49, 164, 173
 Autobus 196 n. 2
 Autonomia cantonale nell’ambito scolastico 62, 66
-Autonomia comunale 50, 189
 
 56
 
 Costituzione federale
 
+Autonomia comunale 50, 189
 Autonomia
 – dei Cantoni 3, 43, 47
 – nella concezione dei programmi radiotelevisivi 93
@@ -3621,10 +3644,10 @@ Caccia 79
 Calcolo
 – dell’imponibile 127
 – delle imposte 129
-Camere 148, 151
 
 Della Confederazione Svizzera
 
+Camere 148, 151
 Cancelleria federale 179
 Cancelliere federale, Cancelliera federale
 – durata del mandato 145
@@ -3673,11 +3696,11 @@ Chimica
 – sostanze 118
 Ciclo idrologico 76
 Cinematografia 71
-Circolazione stradale
-– competenza della Confederazione 82
 
 101
 
+Circolazione stradale
+– competenza della Confederazione 82
 – impiego delle tasse 86
 – spese 85, 86, 196 n. 2
 Circondario elettorale 149
@@ -3727,13 +3750,13 @@ Comunità
 – religiose 15, 72
 – sopranazionali 140
 Concessione
-– dei programmi 93
-– per casinò 106, 196 n. 8
 
 57
 
 101
 
+– dei programmi 93
+– per casinò 106, 196 n. 8
 Conciliazione, trattative di 28
 Conclusione di trattati internazionali 166
 Concorrenza
@@ -3785,13 +3808,13 @@ Consiglio nazionale
 – rielezione in caso di revisione totale della
 Costituzione federale 193
 – sistema bicamerale 148
-Consulenza, agricola 104
-Consumatori 97
 
 58
 
 Costituzione federale
 
+Consulenza, agricola 104
+Consumatori 97
 Consumo di alcol 105
 Consuntivo 167, 183
 Contrassegno autostradale 86, cifra II
@@ -3839,11 +3862,11 @@ Cure 41
 D
 Danni
 – all’ambiente 104
-– alla salute 59, 61
-– cagionati dai cataclismi 196 n. 8
 
 Della Confederazione Svizzera
 
+– alla salute 59, 61
+– cagionati dai cataclismi 196 n. 8
 – causati illecitamente dagli organi della
 Confederazione 146
 Dati
@@ -3892,11 +3915,11 @@ Dipartimenti 177–178
 Dipendenza, da sostanze 131
 Diritti
 – costituzionali, restrizione 164
-– costituzionali, violazione 189
-– dei Cantoni 3
 
 101
 
+– costituzionali, violazione 189
+– dei Cantoni 3
 – dei fanciulli e degli adolescenti 11
 – del Popolo 2
 – di difesa 32
@@ -3947,12 +3970,12 @@ Divieto
 Domanda di grazia 157, 173
 Domenica 110
 Domicilio 24, 30, 39, 115, 121
-Donazione di embrioni 119
 
 59
 
 101
 
+Donazione di embrioni 119
 Donna
 – assicurazione per la maternità 116
 – servizio militare 59
@@ -4000,13 +4023,13 @@ scopi d’utilità pubblica 108
 Entrata in Svizzera 24, 121
 Entrata in vigore
 – della Costituzione cifra IV
-– di leggi dichiarate urgenti 165
-– di revisioni della Costituzione 195
 
 60
 
 Costituzione federale
 
+– di leggi dichiarate urgenti 165
+– di revisioni della Costituzione 195
 Entrate 126
 Epidemie 118
 Equilibrio delle uscite e delle entrate 126
@@ -4054,13 +4077,13 @@ F
 Fabbisogno 112, 108, 196 n. 10
 – finanziario eccezionale 126, 159
 Fabbricazione
-– di distillati 105
-– di materiale bellico 107
 
 101
 
 Della Confederazione Svizzera
 
+– di distillati 105
+– di materiale bellico 107
 Famiglia 8, 14, 41, 108, 116
 Fanciulli
 – misure educative 123
@@ -4108,9 +4131,9 @@ Garanzie
 – cantonali 189
 – federali 51–53
 – procedurali 29
+
 Gas naturale, imposte su 131
 Generale, elezione del 168
-
 Generazione d’entrata 196 n. 11
 Generazioni future (Preambolo)
 Gestione finanziaria 126, 183
@@ -4159,13 +4182,13 @@ Impiego
 Importazione
 – di distillati 105
 – di materiale bellico 107
-Imposizione fiscale
-– esclusione 134
 
 61
 
 101
 
+Imposizione fiscale
+– esclusione 134
 – princìpi 127
 Imposizione secondo la capacità economica
 127
@@ -4416,6 +4439,7 @@ Obvaldo 1
 Occupazione del territorio 104
 Ognuno 6, 9
 Oli minerali, imposte 131, 196 n. 3
+ONU Adesione della Svizzera 197 n. 1
 Oociti 119
 Operazioni fondiarie e ipotecarie, tassazione 132
 Opere
