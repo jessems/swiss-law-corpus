@@ -4,8 +4,8 @@ sr: "818.101.22"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/150"
 title: "Ordinanza del 1° aprile 2003 concernente i provvedimenti dell'Ufficio federale della sanità pubblica per la prevenzione della Sindrome respiratoria acuta grave (SARS) (Ordinanza SARS)"
 lang: "it"
-version: "2003-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/150/20030401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-150-20030401-it-pdf-a.pdf"
+version: "2003-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/150/20030701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-150-20030701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ concernente i provvedimenti dell’Ufficio federale della
 sanità pubblica per la prevenzione della Sindrome
 respiratoria acuta grave (SARS)
 (Ordinanza SARS)
-del 1° aprile 2003 (Stato 22 aprile 2003)
+del 1° aprile 2003 (Stato 8 luglio 2003)
 
 Il Consiglio federale svizzero,
 visto l’articolo 10 della legge del 18 dicembre 19701 sulle epidemie,
@@ -39,12 +39,19 @@ Art. 3
 
 Entrata in vigore
 
-La presente ordinanza entra in vigore il 1° aprile 2003 e ha effetto fino al 30 giugno
-2003.
+1
+
+La presente ordinanza entra in vigore il 1° aprile 2003 e ha effetto fino al
+30 giugno 2003.
+2 La durata di validità della presente ordinanza è prorogata sino al 31 dicembre
+
+2003.2
 
 RU 2003 785
 1
 RS 818.101
+2
+Introdotto dal n. I dell’O del 25 giu. 2003 (RU 2003 1882).
 
 1
 
