@@ -4,8 +4,8 @@ sr: "331"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/495"
 title: "Ordonnance du 1<sup>er</sup> décembre 1999 sur le casier judiciaire informatisé"
 lang: "fr"
-version: "2004-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/495/20040401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-495-20040401-fr-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/495/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-495-20050101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sur le casier judiciaire informatisé
 
 331
 
-du 1er décembre 1999 (Etat le 30 décembre 2003)
+du 1er décembre 1999 (Etat le 7 décembre 2004)
 
 Le Conseil fédéral suisse,
 vu les art. 360bis, al. 6, et 397bis, al. 1, let. h, du code pénal suisse (CP)1,
@@ -30,7 +30,8 @@ Objet
 
 1 Le service compétent de l’Office fédéral de la justice (office) gère, en collaboration
 
-avec d’autres autorités fédérales et les cantons, un casier judiciaire informatisé (casier judiciaire).2
+avec d’autres autorités fédérales et les cantons, un casier judiciaire informatisé
+(casier judiciaire).2
 2 Sont enregistrées au casier judiciaire les données concernant:
 
 a.
@@ -44,8 +45,8 @@ condamnations prononcées à leur encontre;
 
 c.
 
-les demandes d’extrait du casier judiciaire déposées par les autorités judiciaires pénales dans le cadre d’une enquête pénale pour crime ou délit en cours
-en Suisse.
+les demandes d’extrait du casier judiciaire déposées par les autorités judiciaires pénales dans le cadre d’une enquête pénale pour crime ou délit en
+cours en Suisse.
 
 Art. 2
 
@@ -94,7 +95,7 @@ d’éloignement;
 f.
 
 appréciation de l’indignité éventuelle du requérant d’asile en raison d’actes
-répréhensibles, au sens de la loi du 28 juin 1998 sur l’asile5;
+répréhensibles, au sens de la loi du 26 juin 1998 sur l’asile5;
 
 g.
 
@@ -172,8 +173,8 @@ RS 142.20
 RS 142.31
 RS 741.01
 RS 431.01
-Introduite par le ch. 1 de l'annexe à l'O du 5 déc. 2003 sur la procédure d’admission au
-service civil ( RS 824.016).
+Introduite par le ch. 1 de l’annexe à l’O du 5 déc. 2003 sur la procédure d’admission au
+service civil (RS 824.016).
 RS 824.0
 
 informatisé
@@ -203,12 +204,11 @@ l’armée, de l’avancement et des mutations militaires;
 
 e.
 
-l’Office fédéral des réfugiés;
+l’Office fédéral des migrations13;
 
 f.
 
-l’Office fédéral de l’immigration, de l’intégration et de l’émigration
-(IMES)13;
+...14
 
 g.
 
@@ -221,9 +221,9 @@ les autorités cantonales chargées de la circulation routière;
 i.
 
 les autorités fédérales qui effectuent les contrôles de sécurité relatifs à des
-personnes visées à l’art. 2, al. 4, let. c, de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure14;
+personnes visées à l’art. 2, al. 4, let. c, de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure15;
 
-j.15 l’organe d’exécution du service civil.
+j.16 l’organe d’exécution du service civil.
 4 Dans l’accomplissement de leurs tâches légales, les autorités suivantes, non rac-
 
 cordées au casier judiciaire, peuvent demander un extrait du casier judiciaire auprès
@@ -236,6 +236,7 @@ de l’office ou du service de coordination de leur canton:
 13
 14
 15
+16
 
 a.
 
@@ -260,10 +261,12 @@ de travail du personnel du Tribunal pénal fédéral, en vigueur depuis le 1er a
 (RS 172.220.117).
 Nouvelle teneur selon le ch. I de l’O du 4 déc. 2000 (RO 2000 2964).
 Nouvelle teneur selon le ch. I de l’O du 4 déc. 2000 (RO 2000 2964).
-La désignation de l’unité administrative a été adaptée selon l’art. 4a de l’O du
-15 juin 1998 sur les publications officielles (RS 170.512.1).
+Nouvelle teneur selon le ch. 9 de l'annexe à l'O du 3 nov. 2004, en vigueur depuis le
+1er janv. 2005 (RO 2004 4813).
+Abrogée par le ch. 9 de l'annexe à l'O du 3 nov. 2004, avec effet au 1er janv. 2005
+(RO 2004 4813).
 RS 120
-Introduite par le ch. 1 de l'annexe à l'O du 5 déc. 2003 sur la procédure d’admission au
+Introduite par le ch. 1 de l’annexe à l’O du 5 déc. 2003 sur la procédure d’admission au
 service civil ( RS 824.016).
 
 3
@@ -284,9 +287,10 @@ grâce;
 
 g.
 
-les autorités cantonales compétentes pour la conduite de la procédure de naturalisation;
+les autorités cantonales compétentes pour la conduite de la procédure de
+naturalisation;
 
-h.16 le service de la Confédération compétent pour l’exécution de la section 5 de
+h.17 le service de la Confédération compétent pour l’exécution de la section 5 de
 la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de
 la sûreté intérieure.
 Art. 4
@@ -299,9 +303,9 @@ ciaire à la présente ordonnance et aux directives y relatives.
 2 Il coordonne ses activités avec celles des autorités fédérales participant au casier
 
 judiciaire et des services de coordination des cantons.
-3 Il délivre les droits individuels d’accès pour le traitement des données dans le ca-
+3 Il délivre les droits individuels d’accès pour le traitement des données dans le
 
-sier judiciaire.
+casier judiciaire.
 Art. 5
 
 Devoir de diligence des autorités participant au casier judiciaire
@@ -318,8 +322,8 @@ Tâches des services de coordination des cantons
 
 1 Les services de coordination des cantons:
 
-16
 17
+18
 
 4
 
@@ -327,8 +331,10 @@ a.
 
 contrôlent périodiquement les délais d’épreuve des jugements selon les
 art. 41, ch. 4, 49, ch. 4, et 96, ch. 4, CP ainsi que selon les art. 32, ch. 4, ou
-34, ch. 4, du code pénal militaire (CPM)17; établissent les demandes de radiation et enregistrent ensuite les décisions correspondantes. Pour les jugements assortis d’un délai d’épreuve prononcés par une autorité fédérale, la
-gestion des délais d’épreuve incombe à l’office;
+34, ch. 4, du code pénal militaire (CPM)18; établissent les demandes de
+radiation et enregistrent ensuite les décisions correspondantes. Pour les
+jugements assortis d’un délai d’épreuve prononcés par une autorité fédérale,
+la gestion des délais d’épreuve incombe à l’office;
 
 b.
 
@@ -363,15 +369,15 @@ Sécurité des données
 1 Dans le but d’assurer la sécurité des données, sont applicables l’ordonnance du
 
 10 juin 1991 concernant la protection des applications et des systèmes informatiques
-dans l’administration fédérale18, les directives y relatives de l’Office fédéral de
+dans l’administration fédérale19, les directives y relatives de l’Office fédéral de
 l’informatique, ainsi que l’ordonnance du 14 juin 1993 relative à la loi fédérale sur
-la protection de données19.
+la protection de données20.
 2 Les autorités raccordées adoptent, chacune dans leur domaine, les mesures organi-
 
 sationnelles et techniques nécessaires.
+3 L’office veille à ce que des contrôles du respect des mesures de sécurité informati-
 
-3 L’office veille à ce que des contrôles du respect des mesures de sécurité informatique soient effectués auprès des autorités raccordées.
-
+que soient effectués auprès des autorités raccordées.
 Art. 8
 
 Journalisation
@@ -389,9 +395,9 @@ Enregistrements et mutations
 
 Sont enregistrés au casier judiciaire:
 
-18
-
 19
+
+20
 
 a.
 
@@ -415,8 +421,8 @@ d.
 les communications provenant de l’étranger qui concernent des condamnations devant être inscrites en vertu du CP et de la présente ordonnance;
 
 [RO 1991 1288, 1993 1962 art. 36 ch. 2, 1999 704 ch. II 1. RO 2000 1227 annexe
-ch. I 2]. Voir actuellement l'O du 26 sept. 2003 sur l'informatique dans l'administration
-fédérale (RS 172.010.58 ).
+ch. I 2]. Voir actuellement l’O du 26 sept. 2003 sur l’informatique dans l’administration
+fédérale (RS 172.010.58).
 RS 235.11
 
 5
@@ -427,8 +433,9 @@ Casier judiciaire
 
 e.
 
-la mention qu’une condamnation a été prononcée avec sursis ou avec un délai d’épreuve pour la radiation de l’amende (art. 41, 49 et 96 CP, art. 32 et
-34 CPM20);
+la mention qu’une condamnation a été prononcée avec sursis ou avec un
+délai d’épreuve pour la radiation de l’amende (art. 41, 49 et 96 CP, art. 32 et
+34 CPM21);
 
 f.
 
@@ -458,30 +465,23 @@ CPM;
 
 h.
 
-les demandes d’extrait du casier judiciaire déposées par les autorités judiciaires pénales dans le cadre d’une enquête pénale pour crime ou délit qui est en
-cours en Suisse.
+les demandes d’extrait du casier judiciaire déposées par les autorités judiciaires pénales dans le cadre d’une enquête pénale pour crime ou délit qui est
+en cours en Suisse.
 
 Art. 10
 
 Enregistrement de condamnations
 
-1 L’enregistrement de la condamnation énonce les peines principales, les peines ac-
+1 L’enregistrement de la condamnation énonce les peines principales, les peines
 
-cessoires (art. 51, 53 à 56 CP, art. 36 à 38 et 40 CPM21), les mesures de sûreté (art.
-42 à 44 CP) et la mesure prévue à l’art. 100bis du CP.
+accessoires (art. 51, 53 à 56 CP, art. 36 à 38 et 40 CPM22), les mesures de sûreté
+(art. 42 à 44 CP) et la mesure prévue à l’art. 100bis du CP.
 2 Lorsque la condamnation comprend également des contraventions au droit fédéral
+
 qui ne donnent en principe pas lieu à enregistrement, celles-ci sont néanmoins enregistrées.
 
-Art. 11
-
-Enregistrement concernant les adolescents
-
-1 Sont aussi enregistrées au casier judiciaire les mesures prises et les peines pronon-
-
-cées à l’égard d’adolescents en raison d’un crime ou d’un délit, exception faite de la
-
-20
 21
+22
 
 6
 
@@ -492,12 +492,18 @@ RS 321.0
 
 informatisé
 
+Art. 11
+
+Enregistrement concernant les adolescents
+
+1 Sont aussi enregistrées au casier judiciaire les mesures prises et les peines pronon-
+
+cées à l’égard d’adolescents en raison d’un crime ou d’un délit, exception faite de la
 réprimande, de l’astreinte à un travail et de l’amende. Les enregistrements relatifs à
 un délit sont immédiatement radiés (art. 361 CP).
 2 L’ajournement des sanctions selon l’art. 97 du CP ne donne pas lieu à enregistre-
 
 ment.
-
 Art. 12
 
 Exclusion de l’enregistrement
@@ -509,7 +515,8 @@ les condamnations pour lesquelles il y a exemption de peine;
 
 b.
 
-les mesures prises et les punitions disciplinaires prononcées à l’égard des enfants;
+les mesures prises et les punitions disciplinaires prononcées à l’égard des
+enfants;
 
 c.
 
@@ -522,7 +529,7 @@ la conversion des amendes en arrêts;
 
 e.
 
-les peines disciplinaires prononcées en vertu du CPM22 ou d’autres dispositions du droit pénal militaire ainsi que l’astreinte au travail (art. 226 CPM);
+les peines disciplinaires prononcées en vertu du CPM23 ou d’autres dispositions du droit pénal militaire ainsi que l’astreinte au travail (art. 226 CPM);
 
 f.
 
@@ -540,9 +547,8 @@ Communication de jugements concernant des ressortissants
 1 L’office communique les jugements et les décisions ultérieures concernant des res-
 
 sortissants étrangers à l’Etat dont la personne condamnée est ressortissante, conformément à la Convention européenne d’entraide judiciaire en matière pénale du
-20 avril 195923 et aux traités internationaux. Le Département fédéral de justice et
+20 avril 195924 et aux traités internationaux. Le Département fédéral de justice et
 police (département) statue dans les cas douteux. Il peut en outre édicter des directives générales concernant la communication de jugements aux autorités étrangères.
-
 2 Si le pays d’origine d’une personne condamnée n’est pas connu, la condamnation
 
 et les décisions ultérieures sont uniquement enregistrées au casier judiciaire.
@@ -553,16 +559,8 @@ Elimination des enregistrements
 Sont éliminés du casier judiciaire les enregistrements concernant les personnes, les
 condamnations ou les procédures pénales pendantes suivantes:
 
-22
 23
-
-a.
-
-les personnes dont une autorité a annoncé le décès;
-
-b.
-
-les personnes qui ont atteint l’âge de 80 ans révolus;
+24
 
 RS 321.0
 RS 0.351.1
@@ -573,15 +571,24 @@ RS 0.351.1
 
 Casier judiciaire
 
+a.
+
+les personnes dont une autorité a annoncé le décès;
+
+b.
+
+les personnes qui ont atteint l’âge de 80 ans révolus;
+
 c.
 
 les condamnations à une peine privative de liberté de trois mois au plus ou à
 une amende, une année après leur radiation en vertu des art. 80 et 99 CP ou
-de l’art. 59 CPM24;
+de l’art. 59 CPM25;
 
 d.
 
-les condamnations à une peine privative de liberté de trois mois au plus, assorties d’un sursis, lorsque cinq ans se sont écoulés depuis la fin du délai
+les condamnations à une peine privative de liberté de trois mois au plus,
+assorties d’un sursis, lorsque cinq ans se sont écoulés depuis la fin du délai
 d’épreuve, et celles de plus de trois mois, mais de 18 mois au plus, assorties
 d’un sursis, lorsque dix ans se sont écoulés depuis la fin du délai d’épreuve,
 lorsque la radiation a été ordonnée en vertu des art. 41, ch. 4, ou 96 CP, ou
@@ -617,7 +624,6 @@ Radiation des condamnations prononcées à l’étranger
 1 Les cantons désignent l’autorité habilitée à ordonner la radiation de condamnations
 
 prononcées par des tribunaux étrangers contre leurs ressortissants.
-
 2 Cette autorité statue en appliquant par analogie les dispositions du CP relatives à la
 
 radiation.
@@ -632,7 +638,7 @@ Type de données
 
 1 Les données concernant les personnes sont les suivantes:
 
-24
+25
 
 8
 
@@ -644,6 +650,10 @@ b.
 
 nom, nom de naissance, prénom;
 
+RS 321.0
+
+informatisé
+
 c.
 
 date, lieu, pays de naissance;
@@ -652,10 +662,6 @@ d.
 
 sexe;
 
-RS 321.0
-
-informatisé
-
 e.
 
 lieu d’origine, nationalité;
@@ -663,6 +669,8 @@ lieu d’origine, nationalité;
 f.
 
 parents;
+
+331
 
 g.
 
@@ -679,8 +687,6 @@ mention d’un éventuel jugement;
 j.
 
 mention d’une éventuelle enquête pénale en cours;
-
-331
 
 k.
 
@@ -767,6 +773,11 @@ infraction, type d’infraction;
 i.
 
 taux d’alcoolémie;
+9
+
+331
+
+Casier judiciaire
 
 j.
 
@@ -775,12 +786,8 @@ date de l’infraction (date ou période);
 k.
 
 genre et durée de la peine principale;
-9
 
-331
 l.
-
-Casier judiciaire
 
 montant de l’amende, devise;
 
@@ -857,8 +864,9 @@ l.
 grâce;
 
 m. peine ultérieure selon l’art. 100ter CP.
-6 Les données concernant les demandes de casier judiciaire à l’étranger sont les suivantes:
+6 Les données concernant les demandes de casier judiciaire à l’étranger sont les sui-
 
+vantes:
 a.
 
 motif de la demande;
@@ -882,7 +890,6 @@ But du traitement des données
 1 Les autorités ne peuvent traiter que les données dont elles ont besoin pour accom-
 
 plir leurs tâches légales.
-
 2 Les autorisations de traiter les données enregistrées sont réglées en annexe.
 
 10
@@ -916,14 +923,15 @@ Communications des autorités fédérales et des autorités étrangères
 1 Le
 
 Tribunal pénal fédéral et les autorités administratives de la Confédération
-adressent leurs communications pour enregistrement directement à l’office.25
+adressent leurs communications pour enregistrement directement à l’office.26
+
 2 Les tribunaux militaires adressent leurs communications pour enregistrement à
 
 l’autorité compétente de la justice militaire. L’Office de l’auditeur en chef règle les
 détails.
 3 Les condamnations prononcées à l’étranger contre des ressortissants suisses sont
-communiquées à l’office conformément à la Convention européenne d’entraide judiciaire en matière pénale du 20 avril 195926 et aux traités internationaux.
 
+communiquées à l’office conformément à la Convention européenne d’entraide judiciaire en matière pénale du 20 avril 195927 et aux traités internationaux.
 Art. 21
 
 Vérification des communications
@@ -944,9 +952,9 @@ délai d’épreuve, elle en informe le juge qui avait accordé le sursis (art. 
 al. 3, 2e phrase, CP). Lors de jugements prononcés par des tribunaux militaires, le
 fait que la personne condamnée n’a pas subi l’épreuve jusqu’au bout est communiqué à l’Office de l’auditeur en chef.
 
-25
-
 26
+
+27
 
 Nouvelle teneur selon le ch. 7 de l’annexe à l’O du 26 sept. 2003 relative aux conditions
 de travail du personnel du Tribunal pénal fédéral, en vigueur depuis le 1er avril 2004
@@ -963,11 +971,10 @@ Casier judiciaire
 
 damnation à une peine privative de liberté prononcée à l’étranger, donnant lieu à
 enregistrement en vertu du CP ou de la présente ordonnance.
-
 3 Lorsque la personne condamnée, libérée conditionnellement ou à l’essai (art. 38,
 
 ch. 4, 45, ch. 3, 94, ch. 2, 94bis, 95, ch. 5, ou 100ter, ch. 1, CP ainsi que art. 31, ch. 4,
-CPM27), ne subit pas l’épreuve jusqu’au bout, l’autorité qui effectue l’enregistrement en informe l’autorité compétente. En cas de grâce conditionnelle, elle
+CPM28), ne subit pas l’épreuve jusqu’au bout, l’autorité qui effectue l’enregistrement en informe l’autorité compétente. En cas de grâce conditionnelle, elle
 informe l’autorité investie du droit de grâce de toute condamnation résultant d’une
 infraction commise durant le délai d’épreuve.
 Art. 23
@@ -975,7 +982,8 @@ Art. 23
 Obligation de renseigner des offices de l’état civil et des contrôles
 des habitants
 
-Les offices de l’état civil et les contrôles des habitants sont tenus de fournir aux autorités habilitées à traiter des données dans le casier judiciaire les renseignements
+Les offices de l’état civil et les contrôles des habitants sont tenus de fournir aux
+autorités habilitées à traiter des données dans le casier judiciaire les renseignements
 nécessaires à l’établissement de l’identité des personnes dont les données doivent
 être traitées. Ils ne peuvent prélever aucun émolument à ce titre.
 
@@ -1009,7 +1017,7 @@ l’accord écrit de la personne concernée.
 rieures qui ont été radiées, ni les demandes enregistrées concernant les procédures
 pénales en cours.
 
-27
+28
 
 12
 
@@ -1033,7 +1041,8 @@ Droits d’accès
 
 Art. 27
 1 Toute personne peut consulter auprès de l’office l’intégralité des enregistrements la
-concernant; l’art. 9 de la loi fédérale du 19 juin 1992 sur la protection des données28
+
+concernant; l’art. 9 de la loi fédérale du 19 juin 1992 sur la protection des données29
 est réservé.
 2 Elle doit justifier de son identité et présenter une demande écrite.
 3 Les renseignements sont fournis oralement. Aucun document écrit concernant les
@@ -1067,7 +1076,7 @@ Exigences techniques
 teurs de la Confédération.
 2 Le centre de calcul du département édicte les prescriptions de détail.
 
-28
+29
 
 RS 235.1
 
@@ -1087,7 +1096,7 @@ Principe
 
 Le traitement de données personnelles à des fins de recherche, de statistique ou de
 planification est régi par les dispositions de l’art. 22 de la loi fédérale du 19 juin
-1992 sur la protection des données29.
+1992 sur la protection des données30.
 Art. 31
 
 Communication de données à l’Office fédéral de la statistique
@@ -1107,13 +1116,13 @@ Art. 33
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 21 décembre 1973 sur le casier judiciaire30 est abrogée.
+L’ordonnance du 21 décembre 1973 sur le casier judiciaire31 est abrogée.
 Art. 34
 
 Modification du droit en vigueur
 
 L’ordonnance du 27 octobre 1976 réglant l’admission des personnes et des véhicules
-à la circulation routière31 est modifiée comme suit:
+à la circulation routière32 est modifiée comme suit:
 Art. 123, al. 1, let. c
 Abrogée
 Art. 35
@@ -1122,9 +1131,9 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2000.
 
-29
 30
 31
+32
 
 14
 
@@ -1134,33 +1143,27 @@ RS 741.51
 
 15
 
-32
+33
 
-POL
-FED
 GPA
 
-ODR
+ODMREF
 
-IMES
+ODMETR
 
 DPIO
 
 OESC
 
 A
-
-A
-
 A
 A
 A
 A
 A
 A
-
 A
-
+A
 A
 
 A
@@ -1312,6 +1315,28 @@ A
 A
 
 A
+
+Nouvelle teneur selon le ch. 9 de l'annexe à l'O du 3 nov. 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 4813).).
+
+1. Identités
+Numéro d’identité
+(no de système successif)
+Nom, nom de naissance,
+prénom
+Date, lieu, pays de naissance
+Sexe
+Lieu d’origine, nationalité
+Parents
+Etat civil, conjoint ou conjointe
+Adresse, domicile inconnu,
+sans domicile fixe
+Mention d’un éventuel
+jugement
+Mention d’une éventuelle
+enquête pénale en cours
+
+POL
+FED
 
 A
 
@@ -1332,40 +1357,25 @@ JP
 
 MPC
 
-OFJ-CJ OFP-IP IMESNAT
+OFJ-CJ OFP-IP ODMNAT
+
 JM
 
 Cantons
 
 Confédération
 
-Nouvelle teneur le ch. 1 de l'annexe à l'O du 5 déc. 2003 sur la procédure d’admission au service civil ( RS 824.016).
-
-1. Identités
-Numéro d’identité
-(no de système successif)
-Nom, nom de naissance,
-prénom
-Date, lieu, pays de naissance
-Sexe
-Lieu d’origine, nationalité
-Parents
-Etat civil, conjoint ou conjointe
-Adresse, domicile inconnu,
-sans domicile fixe
-Mention d’un éventuel
-jugement
-Mention d’une éventuelle
-enquête pénale en cours
+= consultation
+= enregistrement (enregistrement initial ou mutation)
 
 Nom du champ de données
 
-A = consultation
-E = enregistrement (enregistrement initial ou mutation)
+A
+E
 
 Autorisations de traitement des données dans le casier judiciaire
 
-Casier judiciaire
+informatisé
 
 A
 
@@ -1431,18 +1441,19 @@ A
 
 SERCO POLET OCR
 
-Annexe32
+Annexe33
 (art. 17, al. 2)
 
 331
 
-MPC
+POL
+FED
 
 GPA
 
-ODR
+ODMREF
 
-IMES
+ODMETR
 
 DPIO
 
@@ -1450,17 +1461,31 @@ OESC
 
 A
 A
-
 A
 
 A
 
+E
+
 A
-A
+
+E
+E
 
 2. Fausses identités
 Nom, prénom
 Date de naissance
+A
+A
+
+A
+
+A
+
+A
+
+–
+
 A
 A
 
@@ -1569,16 +1594,19 @@ A
 
 4. Jugements
 Numéro du jugement
-A
 (n° de système successif)
 Date du jugement, date de la
-E
 notification, autorité statuante
-Date du jugement de l’instance E
-précédente, instance précédente
+Date du jugement de l’instance
 A
 A
 A
+
+A
+
+E
+
+E
 
 A
 
@@ -1731,7 +1759,8 @@ E
 A
 E
 –
-Numéro du dossier de l’autorité A
+Numéro du dossier de l’autorité
+A
 A
 –
 E
@@ -1764,8 +1793,8 @@ A
 E
 –
 
-A
-A
+E
+E
 
 A
 
@@ -1782,8 +1811,8 @@ SERCO POLET OCR
 A
 A
 
-E
-E
+A
+A
 
 A
 
@@ -1801,61 +1830,48 @@ A
 A
 A
 
-A
-
-A
-
-E
-E
-
 –
 
-–
+E
+
+Cantons
+MPC
 
 JP
 
 JM
 
-Cantons
-
-OFJ-CJ OFP-IP IMESNAT
-
-POL
-FED
-
 Confédération
 
+OFJ-CJ OFP-IP ODMNAT
+
 Mention d’une éventuelle
-E
 remarque interne
 Mention d’une éventuelle
-A
 demande en suspens auprès
 d’un casier judiciaire à l’étranger
 Etat de séjour pour citoyens
-E
 étrangers
 Date de mutation
-A
 
 Nom du champ de données
 
-Informatisé
+Casier judiciaire
 
 17
 
+précédente, instance précédente
 Numéro du dossier de l’autorité
 qui a statué
 Canton d’exécution
-Contradictoire, par défaut,
-mandat pénal
-Jugement initial, jugement
-complémentaire, jugement
-partiellement complémentaire
+Contradictoire, par défaut, mandat
+pénal
+Jugement initial, jugement complémentaire, jugement partiellement
+complémentaire
 Infraction, type d’infraction
 Taux d’alcoolémie
-Date de l’infraction (date ou
-période)
+Date de l’infraction
+(date ou période)
 Genre et durée de la peine
 principale
 Montant de l’amende, devise
@@ -1865,49 +1881,36 @@ Durée de la détention
 préventive
 Mention d’une éventuelle
 règle de conduite
-Genre et durée de la peine
-accessoire, avec/sans sursis
-Règles de la fixation de
-la peine
 
 Nom du champ de données
 
-Casier judiciaire
+informatisé
 
-MPC
+POL
+FED
 
 GPA
 
-ODR
+ODMREF
 
-IMES
+ODMETR
 
 DPIO
 
 OESC
 
 A
-
 A
 A
-
 A
-
 A
 –
 A
-
-A
-
 A
 A
 A
 A
-
 A
-
-A
-
 A
 
 E
@@ -1929,14 +1932,6 @@ E
 E
 
 E
-
-E
-
-E
-
-A
-
-A
 
 A
 
@@ -1961,10 +1956,6 @@ A
 E
 
 E
-
-E
-
-E
 E
 E
 E
@@ -1981,10 +1972,6 @@ E
 E
 
 E
-
-A
-
-A
 
 A
 
@@ -2002,10 +1989,6 @@ A
 A
 
 A
-A
-
-A
-
 A
 
 A
@@ -2033,10 +2016,6 @@ A
 A
 
 A
-
-A
-
-A
 A
 A
 A
@@ -2050,34 +2029,6 @@ A
 A
 
 A
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-A
-A
-A
-
-A
-
-A
-–
-A
-
-A
-
-A
-A
-
-A
-
 A
 
 A
@@ -2105,6 +2056,22 @@ A
 A
 
 A
+A
+A
+A
+
+A
+
+A
+–
+A
+
+A
+
+A
+A
+
+A
 
 A
 
@@ -2129,10 +2096,6 @@ A
 A
 
 A
-
-A
-
-A
 A
 A
 A
@@ -2153,10 +2116,6 @@ A
 E
 
 E
-
-E
-
-E
 E
 E
 E
@@ -2173,23 +2132,17 @@ A
 E
 
 E
+
+Cantons
+MPC
 
 JP
 
 JM
 
-Cantons
-
-OFJ-CJ OFP-IP IMESNAT
-
-POL
-FED
-
 Confédération
 
-A
-
-A
+OFJ-CJ OFP-IP ODMNAT
 
 A
 
@@ -2216,10 +2169,6 @@ EP
 E
 
 E
-
-E
-
-E
 E
 E
 E
@@ -2236,10 +2185,6 @@ A
 E
 
 E
-
-A
-
-A
 
 A
 
@@ -2257,10 +2202,6 @@ A
 A
 
 A
-A
-
-A
-
 A
 
 A
@@ -2291,46 +2232,30 @@ SERCO POLET OCR
 
 18
 
-5. Décisions ultérieures
-Numéro de la décision
-(no de système successif)
-Date de la décision, date de la
-notification
-Autorité qui a statué
-Type de la décision
-Date de la libération
-Peine exécutée, non exécutée
-Expulsion du territoire
-exécutée, non exécutée
-Mesure
-Durée du délai d’épreuve,
-patronage
-Mention d’une éventuelle
-règle de conduite
-Imputation sur la peine
-suspendue
-Grâce
-Peine ultérieure selon
-l’art. 100ter CP
-
-Nom du champ de données
-
-Informatisé
-
-MPC
+POL
+FED
 
 GPA
 
-ODR
+ODMREF
 
-IMES
+ODMETR
 
 DPIO
 
 OESC
 
 A
-
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
 A
 
 A
@@ -2338,15 +2263,24 @@ A
 A
 A
 A
+A
+A
+A
+A
+A
+A
+A
 
 A
-A
 
 A
 
 A
 
+E
+
 A
+
 A
 
 A
@@ -2355,47 +2289,10 @@ E
 
 E
 E
-E
-E
-E
-
-E
-E
 
 E
 
 E
-
-E
-E
-
-A
-A
-
-A
-
-A
-
-A
-A
-
-A
-A
-A
-A
-A
-
-A
-
-A
-
-E
-E
-
-E
-
-E
-
 E
 E
 
@@ -2409,25 +2306,9 @@ E
 
 A
 
-A
-A
+E
 
-A
-
-A
-
-A
-A
-
-A
-A
-A
-A
-A
-
-A
-
-A
+E
 
 A
 A
@@ -2435,7 +2316,6 @@ A
 A
 
 A
-
 A
 A
 
@@ -2450,22 +2330,6 @@ A
 A
 
 A
-A
-
-A
-
-A
-
-A
-A
-
-A
-A
-A
-A
-A
-
-A
 
 A
 
@@ -2475,7 +2339,6 @@ A
 A
 
 A
-
 A
 A
 
@@ -2490,22 +2353,6 @@ A
 A
 
 A
-A
-
-A
-
-A
-
-A
-A
-
-A
-A
-A
-A
-A
-
-A
 
 A
 
@@ -2515,7 +2362,6 @@ A
 A
 
 A
-
 A
 A
 
@@ -2530,6 +2376,22 @@ A
 A
 
 A
+
+A
+
+A
+A
+
+A
+
+A
+A
+A
+
+A
+A
+A
+A
 A
 
 A
@@ -2537,12 +2399,72 @@ A
 A
 
 A
+
+A
+
+A
+A
+
+A
+
+A
+A
 A
 
 A
 A
 A
 A
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+A
+
+A
+
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+A
+
+A
+
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+
 A
 
 A
@@ -2555,7 +2477,6 @@ E
 E
 
 E
-
 E
 E
 
@@ -2568,19 +2489,63 @@ E
 E
 
 A
+
+E
+
+E
+
+Cantons
+MPC
 
 JP
 
 JM
 
-Cantons
-
-OFJ-CJ OFP-IP IMESNAT
-
-POL
-FED
-
 Confédération
+
+OFJ-CJ OFP-IP ODMNAT
+
+5. Décisions ultérieures
+Numéro de la décision
+A
+(no de système successif)
+Date de la décision, date de la
+E
+notification
+Autorité qui a statué
+E
+Type de la décision
+E
+Date de la libération
+E
+Peine exécutée, non exécutée
+E
+Expulsion du territoire
+E
+exécutée, non exécutée
+Mesure
+E
+Durée du délai d’épreuve, patronage E
+Mention d’une éventuelle
+E
+règle de conduite
+Imputation sur la peine
+E
+suspendue
+Grâce
+E
+E
+Peine ultérieure selon
+l’art. 100ter CP
+
+Genre et durée de la peine
+accessoire, avec/sans sursis
+Règles de la fixation de
+la peine
+
+Nom du champ de données
+
+Casier judiciaire
 
 A
 E
@@ -2588,7 +2553,6 @@ E
 E
 
 E
-
 E
 E
 
@@ -2599,6 +2563,10 @@ E
 E
 
 E
+
+A
+
+A
 
 A
 
@@ -2610,7 +2578,6 @@ E
 E
 
 E
-
 E
 E
 
@@ -2624,6 +2591,22 @@ E
 
 A
 
+E
+
+E
+
+A
+A
+
+A
+
+A
+A
+A
+
+A
+A
+A
 A
 A
 
@@ -2632,6 +2615,16 @@ A
 A
 
 A
+
+A
+
+A
+A
+
+A
+
+A
+A
 A
 
 A
@@ -2642,22 +2635,6 @@ A
 
 A
 
-A
-
-A
-A
-
-A
-
-A
-
-A
-A
-
-A
-A
-A
-A
 A
 
 A
@@ -2668,106 +2645,102 @@ SERCO POLET OCR
 
 331
 
-MPC
-
-GPA
-
-ODR
-
-IMES
-
-DPIO
-
-OESC
-
-E
-E
-
-A
-A
-
-A
-
-A
-
-A
-A
-
-A
-
-A
-
-A
-A
-
-–
-
-–
-
-–
-–
-
-E
-
-E
-
-E
-E
-
-E
-
-E
-
-E
-E
-
-A
-
-A
-
-A
-A
-
-–
-
-–
-
-–
-–
-
 19
 
 Abréviations:
 OFJ-CJ
-Office fédéral de la justice, Casier judiciaire
 OFP-IP
-Office fédéral de la police, Interpol
-IMES-NAT Office fédéral de l’immigration, de l’intégration et de l’émigration, Nationalité
+ODM-NAT
 JM
-Justice militaire
 MPC
-Ministère public de la Confédération
 POLFED
-Police fédérale
 GPA
-Groupe du personnel de l’armée
-ODR
-Office fédéral des réfugiés
-IMES
-Office fédéral de l’immigration, de l’intégration et de l’émigration
+ODM-REF
+ODM-ETR
 DPIO
-Division de la protection des informations et des objets / contrôles de sécurité relatifs à des personnes
 OESC
-Organe d’exécution du service civil
 JP
-Autorité cantonale de la justice pénale
 EP
-Autorité cantonale de l’exécution des peines
 SERCO
-Service de coordination du canton
 POLET
-Police cantonale des étrangers
 OCR
+
+POL
+FED
+
+GPA
+
+ODMREF
+
+ODMETR
+
+DPIO
+
+OESC
+
+E
+E
+
+A
+A
+
+A
+
+A
+
+A
+A
+
+A
+
+A
+
+A
+A
+
+–
+
+–
+
+–
+–
+
+E
+
+E
+
+E
+E
+
+E
+
+E
+
+E
+E
+
+A
+
+A
+
+A
+A
+
+Office fédéral de la justice, Casier judiciaire
+Office fédéral de la police, Interpol
+Office fédéral des migrations, Nationalité
+Justice militaire
+Ministère public de la Confédération
+Police fédérale
+Groupe du personnel de l’armée
+Office fédéral des migrations, domaine de l’asile
+Office fédéral des migrations, domaine des étrangers
+Division de la protection des informations et des objets / contrôles de sécurité relatifs à des personnes
+Organe d’exécution du service civil
+Autorité cantonale de la justice pénale
+Autorité cantonale de l’exécution des peines
+Service de coordination du canton
+Police cantonale des étrangers
 Office cantonal de la circulation routière
 
 E
@@ -2776,25 +2749,30 @@ E
 A
 A
 
-E
+–
+
+–
+
+–
+–
 
 E
 
 E
+
 E
+E
+
+Cantons
+MPC
 
 JP
 
 JM
 
-Cantons
-
-OFJ-CJ OFP-IP IMESNAT
-
-POL
-FED
-
 Confédération
+
+OFJ-CJ OFP-IP ODMNAT
 
 6. Demande de casier judiciaire à l’étranger
 Motif de la demande
@@ -2814,7 +2792,7 @@ A
 
 Nom du champ de données
 
-Casier judiciaire
+informatisé
 
 E
 
