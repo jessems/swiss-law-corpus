@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1986/1791_1791_1791"
 title: "Verordnung vom 6. Oktober 1986 über die Begrenzung der Zahl der Ausländer (BVO)"
 short: "BVO"
 lang: "de"
-version: "2001-06-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/1791_1791_1791/20010615/de/pdf-a/fedlex-data-admin-ch-eli-cc-1986-1791_1791_1791-20010615-de-pdf-a.pdf"
+version: "2001-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/1791_1791_1791/20011101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1986-1791_1791_1791-20011101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 823.21
 
 (BVO)
-vom 6. Oktober 1986 (Stand am 5. Juni 2001)
+vom 6. Oktober 1986 (Stand am 20. November 2001)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 18 Absatz 4 und 25 Absatz 1 des Bundesgesetzes vom
@@ -698,6 +698,7 @@ Kontingentsperiode.35
 32
 33
 34
+
 35
 
 10
@@ -964,6 +965,7 @@ hat und eine entsprechende Wohnsitzbescheinigung vorlegt.
 ihren Wohnort zurückkehren. Eine vorübergehende Tätigkeit ausserhalb der Grenz-
 
 46
+
 47
 48
 
@@ -1823,25 +1825,16 @@ und 5).
 Art. 12
 Aufgehoben
 
-99
-100
-101
-102
-103
-104
-105
-106
+99 Fassung gemäss Ziff. I der V vom 25. Febr. 1998 (AS 1998 860).
+100 [AS 1983 1446, 1985 1590, 1986 4 Ziff. I 7]
+101 [AS 1983 1463]
+102 [AS 1983 1438, 1984 1192]
+103 [AS 1972 200, 1986 4 Ziff. I 4]
+104 Eingefügt durch Ziff. I der V vom 18. Okt. 1989 (AS 1989 2234)
+105 [AS 1949 455]
+106 SR 142.201. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 
 26
-
-Fassung gemäss Ziff. I der V vom 25. Febr. 1998 (AS 1998 860).
-[AS 1983 1446, 1985 1590, 1986 4 Ziff. I 7]
-[AS 1983 1463]
-[AS 1983 1438, 1984 1192]
-[AS 1972 200, 1986 4 Ziff. I 4]
-Eingefügt durch Ziff. I der V vom 18. Okt. 1989 (AS 1989 2234)
-[AS 1949 455]
-SR 142.201. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 
 Begrenzung der Zahl der Ausländer
 
@@ -1865,11 +1858,8 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. November 1986 in Kraft.
 
-107
-108
-
-Fassung gemäss Ziff. I der V vom 18. Okt. 1989 (AS 1989 2234).
-Fassung gemäss Ziff. I der V vom 21. Okt. 1998 (AS 1998 2726).
+107 Fassung gemäss Ziff. I der V vom 18. Okt. 1989 (AS 1989 2234).
+108 Fassung gemäss Ziff. I der V vom 21. Okt. 1998 (AS 1998 2726).
 
 27
 
@@ -1881,8 +1871,10 @@ Anhang 1109
 (Art. 14 und 15)
 1 Die Höchstzahlen für erstmalige Jahresbewilligungen, die zu einer Erwerbstätigkeit
 
-berechtigen, werden insgesamt auf 22 000 festgesetzt:
-a. Höchstzahlen für die Kantone: 12 000
+berechtigen, werden insgesamt auf 19 000 festgesetzt:
+a.
+
+Höchstzahlen für die Kantone: 12 000
 Zürich
 Bern
 Luzern
@@ -1897,8 +1889,10 @@ Solothurn
 Basel-Stadt
 Basel-Landschaft
 
-2115
-1414
+b.
+
+2 115
+1 414
 609
 69
 213
@@ -1939,24 +1933,22 @@ Jura
 748
 115
 
-b. Höchstzahl für den Bund: 10 000
-2 Die Höchstzahlen gelten für die Zeit vom 1. November 2000 bis längstens 31. Ok-
+Höchstzahl für den Bund: 7000
 
-tober 2001.
-3 Die durch die Änderung vom 20. Oktober 1999110 der Verordnung des Bundesra-
+2 Die Höchstzahlen gelten für die Zeit vom 1. November 2001 bis längstens 31. Ok-
 
-tes freigegebenen, aber noch nicht ausgeschöpften Höchstzahlen können weiterhin
-beansprucht werden.
+tober 2002.
+3 Die durch die Änderung vom 18. Oktober 2000110 und 23. Mai 2001111 der Ver-
 
-109
+ordnung des Bundesrates freigegebenen, aber noch nicht ausgeschöpften Höchstzahlen können weiterhin beansprucht werden.
 
-Fassung gemäss Ziff. I der V vom 18. Okt. 2000 (AS 2000 2626). Diese Änd. tritt am
-1. Nov. 2000 in Kraft und gilt bis zum Inkrafttreten des Abk. vom 21. Juni 1999
+109 Fassung gemäss Ziff. I der V vom 24. Okt. 2001 (AS 2001 2731). Diese Änd. tritt am
+1. Nov. 2001 in Kraft und gilt bis zum Inkrafttreten des Abk. vom 21. Juni 1999
 zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der
-Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit, längstens aber
-bis zum 31. Okt. 2001 (siehe Ziff. II der genannten Änd.). Bereinigt gemäss Ziff. II 1 der
-V vom 23. Mai 2001 (AS 2001 1472).
-110 AS 1999 3139
+Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit (BBl 1999 7027),
+längstens aber bis zum 31. Okt. 2002 (siehe Ziff. II der genannten Änd.).
+110 AS 2000 2625
+111 AS 2001 1472
 
 28
 
@@ -1964,15 +1956,17 @@ V vom 23. Mai 2001 (AS 2001 1472).
 
 Begrenzung der Zahl der Ausländer
 
-Anhang 2111
+Anhang 2112
 (Art. 18 und 19)
-1 Der gesamtschweizerische Höchstbestand der Saisonniers, der zu keinem Zeit-
+1 Der gesamtschweizerische Höchstbestand der Saisonniers, der zu keinem Zeitpunkt überschritten werden soll, wird auf 110 000 festgesetzt.
+2 Die Höchstzahlen der Saisonbewilligungen werden insgesamt auf 140 000 fest-
 
-punkt überschritten werden soll, wird auf 110 000 festgesetzt.
-2 Die Höchstzahlen der Saisonbewilligungen werden insgesamt auf 140 000 festge-
+gesetzt:
+a.
 
-setzt:
-a. Höchstzahlen für die Kantone: 130 000
+Höchstzahlen für die Kantone: 130 000
+Von der Höchstzahl von 130 000 wird für die Kantone ein Anteil von
+80 000 freigegeben:
 Zürich
 Bern
 Luzern
@@ -1987,19 +1981,21 @@ Solothurn
 Basel-Stadt
 Basel-Landschaft
 
-7526
-9392
-3849
+b.
+
+7 526
+9 392
+3 849
 860
-1626
-1194
+1 626
+1 194
 653
 576
 781
-2206
-1127
-1173
-1217
+2 206
+1 127
+1 173
+1 217
 
 Schaffhausen
 Appenzell A.Rh.
@@ -2029,23 +2025,22 @@ Jura
 3 843
 571
 
-b. Höchstzahl für den Bund: 10 000
+Höchstzahl für den Bund: 10 000
 Von der Höchstzahl von 10 000 wird ein Anteil von 8000 freigegeben.
-3 Die Höchstzahlen gelten für die Zeit vom 1. November 2000 bis längstens 31. Ok-
 
-tober 2001.
-4 Bewilligungen an Saisonniers, die nach dem 31. Oktober 2000 einreisen, sind an
+3 Die Höchstzahlen gelten für die Zeit vom 1. November 2001 bis längstens 31. Ok-
 
-die Höchstzahlen für 2000/2001 anzurechnen, auch wenn die Gesuche schon früher
+tober 2002.
+4 Bewilligungen an Saisonniers, die nach dem 31. Oktober 2001 einreisen, sind an
+
+die Höchstzahlen für 2001/2002 anzurechnen, auch wenn die Gesuche schon früher
 eingereicht und behandelt worden sind.
 
-111
-
-Fassung gemäss Ziff. I der V vom 18. Okt. 2000 (AS 2000 2625). Diese Änd. tritt am
-1. Nov. 2000 in Kraft und gilt bis zum Inkrafttreten des Abk. vom 21. Juni 1999
+112 Fassung gemäss Ziff. I der V vom 24. Okt. 2001 (AS 2001 2731). Diese Änd. tritt am
+1. Nov. 2001 in Kraft und gilt bis zum Inkrafttreten des Abk. vom 21. Juni 1999
 zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der
-Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit, längstens aber
-bis zum 31. Okt. 2001 (siehe Ziff. II der genannten Änd.).
+Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit (BBl 1999 7027),
+längstens aber bis zum 31. Okt. 2002 (siehe Ziff. II der genannten Änd.).
 
 29
 
@@ -2053,12 +2048,14 @@ bis zum 31. Okt. 2001 (siehe Ziff. II der genannten Änd.).
 
 Arbeitsmarkt und Arbeitsbeschaffung
 
-Anhang 3112
+Anhang 3113
 (Art. 20 und 21)
 1 Die Höchstzahlen der Bewilligungen für Kurzaufenthalter werden insgesamt auf
-24 000 festgesetzt:
 
-a. Höchstzahlen für die Kantone: 11 000
+24 000 festgesetzt:
+a.
+
+Höchstzahlen für die Kantone: 11 000
 Zürich
 Bern
 Luzern
@@ -2073,8 +2070,10 @@ Solothurn
 Basel-Stadt
 Basel-Landschaft
 
-1939
-1314
+b.
+
+1 939
+1 314
 567
 64
 197
@@ -2115,22 +2114,21 @@ Jura
 681
 105
 
-b. Höchstzahl für den Bund: 13 000
-2 Die Höchstzahlen gelten für die Zeit vom 1. November 2000 bis längstens 31. Ok-
+Höchstzahl für den Bund: 13 000
 
-tober 2001.
-3 Die durch die Änderung vom 20. Oktober 1999113 der Verordnung des Bundesra-
+2 Die Höchstzahlen gelten für die Zeit vom 1. November 2001 bis längstens 31. Ok-
 
-tes festgesetzten, aber noch nicht ausgeschöpften Höchstzahlen verfallen am 31. Oktober 2000.
+tober 2002.
+3 Die durch die Änderung vom 18. Oktober 2000114 und 23. Mai 2001115 der Ver-
 
-112
+ordnung des Bundesrates festgesetzten, aber noch nicht ausgeschöpften Höchstzahlen verfallen am 31. Oktober 2001.
 
-Fassung gemäss Ziff. I der V vom 18. Okt. 2000 (AS 2000 2625). Diese Änd. tritt am
-1. Nov. 2000 in Kraft und gilt bis zum Inkrafttreten des Abk. vom 21. Juni 1999
+113 Fassung gemäss Ziff. I der V vom 24. Okt. 2001 (AS 2001 2731). Diese Änd. tritt am
+1. Nov. 2001 in Kraft und gilt bis zum Inkrafttreten des Abk. vom 21. Juni 1999
 zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der
-Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit, längstens aber
-bis zum 31. Okt. 2001 (siehe Ziff. II der genannten Änd.). Bereinigt gemäss Ziff. II 2 der
-V vom 23. Mai 2001 (AS 2001 1472).
-113 AS 1999 3139
+Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit (BBl 1999 7027),
+längstens aber bis zum 31. Okt. 2002 (siehe Ziff. II der genannten Änd.).
+114 AS 2000 2625
+115 AS 2001 1472
 
 30
