@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Ordinanza del 7 dicembre 1998 concernente l'importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr)"
 short: "OIAgr"
 lang: "it"
-version: "2002-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20020401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20020401-it-pdf-a.pdf"
+version: "2002-05-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20020503/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20020503-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’importazione di prodotti agricoli
 916.01
 
 (Ordinanza sulle importazioni agricole, OIAgr)
-del 7 dicembre 1998 (Stato 2 aprile 2002)
+del 7 dicembre 1998 (Stato 14 maggio 2002)
 
 Il Consiglio federale svizzero,
 visti gli articoli 20 capoversi 1-3, 21 capoversi 2 e 5, 24 capoverso 1, 177 e 185
@@ -6435,7 +6435,6 @@ doganale
 [1]
 
 [1] In corsivo e grassetto le indicazioni che divergono dalla tariffa generale
-
 31
 
 40
@@ -6445,8 +6444,9 @@ l’importazione di burro (RS 916.357.1), il n. II dell’O del 17 nov. 1999 (RU
 il n. I dell’O dell’UFAG del 18 set. 2000 (RU 2000 2378), il n. I dell’O dell’UFAG del
 17 ott. 2000 (RU 2000 2580), il n. I dell’O dell’UFAG del 6 nov. 2000 (RU 2000 2926),
 il n. I cpv. 2 dell’O del 10 gen. 2001 (RU 2001 299), il n. I dell’O del DFE del
-18 mag. 2001 (RU 2001 1474), il n. 14 dell’all. all’O del 3 lug. 2001 (RU 2001 2091)
-e il n. II cpv. 1 dell’O del 21 set. 2001, in vigore dal 1° gen. 2002 (RU 2001 2583).
+18 mag. 2001 (RU 2001 1474), il n. 14 dell’all. all’O del 3 lug. 2001 (RU 2001 2091),
+il n. II cpv. 1 dell’O del 21 set. 2001 (RU 2001 2583) e il n. I dell’O del 1° maggio 2002
+(RU 2002 934).
 
 916.01
 
@@ -7237,15 +7237,21 @@ Agricoltura
 
 7. Disciplinamento del mercato: patate, comprese patate
 da semina e prodotti a base di patate
-Numero del
-contingente
-doganale
-[1]
-
+Numero
 Prodotto
+del contingente
+doganale
 
 Voce/i
 di tariffa
+
+Contingente
+doganale
+(tonnellate)
+
+[1]
+
+[1]
 
 [1]
 
@@ -7257,14 +7263,6 @@ Patate, comprese patate da semina e
 prodotti a base di patate
 di cui:
 Patate, comprese patate da semina
-
-14.1
-14.1.1
-14.2
-
-Aumento temporaneo del contingente doganale
-per il 200132
-Prodotti a base di patate
 
 0701. 1010
 9010
@@ -7287,21 +7285,27 @@ Prodotti a base di patate
 9021
 9051
 
-[1] In corsivo e grassetto le indicazioni che divergono dalla tariffa generale
+18 250
+
+14.1
+14.1.1
+14.2
+
+Aumento temporaneo del contingente doganale
+per il 200232
+Prodotti a base di patate
+
+[1]
+
+In corsivo e grassetto le indicazioni che divergono dalla tariffa generale
 
 32
 
+Valido dal 3 maggio 2002.
+
 48
 
-Valido dal 28 maggio 2001.
-
-Contingente
-doganale
-(tonnellate)
-[1]
-
-18 250
-7 500
+2 500
 4 000
 
 916.01

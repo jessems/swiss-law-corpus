@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Allgemeine Verordnung vom 7. Dezember 1998 über die Einfuhr von landwirtschaftlichen Erzeugnissen (Agrareinfuhrverordnung, AEV)"
 short: "AEV"
 lang: "de"
-version: "2002-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20020401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20020401-de-pdf-a.pdf"
+version: "2002-05-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20020503/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20020503-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Allgemeine Verordnung
 über die Einfuhr von landwirtschaftlichen Erzeugnissen
 (Agrareinfuhrverordnung, AEV)
-vom 7. Dezember 1998 (Stand am 2. April 2002)
+vom 7. Dezember 1998 (Stand am 14. Mai 2002)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 20 Absätze 1–3, 21 Absätze 2 und 5, 24 Absatz 1,
@@ -6338,8 +6338,9 @@ Bereinigt gemäss Art. 8 der V des BLW vom 30. März 1999 über die Buttereinfuh
 vom 18. Sept. 2000 (AS 2000 2378), vom 17. Okt. 2000 (AS 2000 2580), vom
 6. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2926), Ziff. I Abs. 2 der V vom
 10. Jan. 2001 (AS 2001 299), Ziff. I der V vom 18. Mai 2001 (AS 2001 1474),
-Anhang Ziff. 4 der V vom 3. Juli 2001 (AS 2001 2091) und Ziff. II Abs. 1 der V vom
-21. Sept. 2001, in Kraft seit 1. Jan. 2002 (AS 2001 2583).
+Anhang Ziff. 4 der V vom 3. Juli 2001 (AS 2001 2091), Ziff. II Abs. 1 der V vom
+21. Sept. 2001 (AS 2001 2583) und Ziff. I der V des EVD vom 1. Mai 2002 (AS 2002
+934).
 
 39
 
@@ -7085,7 +7086,7 @@ sowie Kartoffelprodukte
 davon:
 Kartoffeln, inklusive Saatkartoffeln
 
-0701.1010
+0701. 1010
 9010
 
 18 250
@@ -7119,28 +7120,28 @@ Zollkontingentes
 
 14.1.1
 
-Vorübergehende Erhöhung des Zollkontingentes für 200130
+Vorübergehende Erhöhung des Zollkontingentes für 200230
 
-0701.1010
+0701. 1010
 9010
 
-7 500
+2 500
 
 14.2
 
 Kartoffelprodukte
 
-0710.1010
+0710. 1010
 9021
-0712.9021
-1105.1011
+0712. 9021
+1105. 1011
 2011
-2001.9031
-2004.1011
+2001. 9031
+2004. 1011
 1091
 9028
 9051
-2005.2021
+2005. 2021
 2022
 2092
 2093
@@ -7149,19 +7150,23 @@ Kartoffelprodukte
 
 4 000
 
-[1] Vom Generaltarif abweichende Angaben sind kursiv und fett gedruckt
+[1]
+
+Vom Generaltarif abweichende Angaben sind kursiv und fett gedruckt
 
 8. Marktordnung Gemüse
 Nummer des
 Zollkontingentes
 
+Erzeugnis
+
 15
+
+Gemüse
 
 30
 
-Erzeugnis
-
-Gemüse
+gültig ab 3. Mai 2002
 
 Tarifnummer(n)
 
@@ -7194,8 +7199,6 @@ Zollkontingentes
 
 166 076
 [2]
-
-gültig ab 28. Mai 2001
 
 47
 
