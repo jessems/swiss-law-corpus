@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/4"
 title: "Verordnung des VBS vom 9. Dezember 2003 über die persönliche Ausrüstung der Armeeangehörigen (VPAA-VBS)"
 short: "VPAA-VBS"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/4/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-4-20040101-de-pdf-a.pdf"
+version: "2005-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/4/20050401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-4-20050401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung des VBS
 über die persönliche Ausrüstung der Armeeangehörigen
 (VPAA-VBS)
-vom 9. Dezember 2003 (Stand am 13. Januar 2004)
+vom 9. Dezember 2003 (Stand am 29. März 2005)
 
 Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport,
 gestützt auf die Artikel 110 Absatz 2 und 114 Absatz 4 des Militärgesetzes vom
@@ -345,8 +345,7 @@ Grundsatz
 werden von zivilen Schuhmachern ausgeführt, die über eine entsprechende Bewilligung verfügen.
 2 Steht am Standort der Truppe oder in der Umgebung bis 20 km kein Bewilli-
 
-gungsinhaber zur Verfügung, so können ausnahmsweise andere Schuhmacher
-berücksichtigt werden, die Gewähr für eine fachgemässe Reparatur bieten.
+gungsinhaber zur Verfügung, so können ausnahmsweise andere Schuhmacher berücksichtigt werden, die Gewähr für eine fachgemässe Reparatur bieten.
 Art. 23
 
 Voraussetzungen
@@ -596,7 +595,7 @@ Schiessübungen auf den von den zuständigen kantonalen Militärbehörden anerka
 
 3
 
-SR 512.31
+SR 512.311
 
 9
 
@@ -638,8 +637,7 @@ dienstuntauglich erklärt werden;
 
 d.
 
-nach den Artikeln 21–24 des Militärgesetzes vom 3. Februar 1995 oder
-Artikel 37 des Militärstrafgesetzes vom 13. Juni 19274 von der Militärdienstleistung ausgeschlossen werden;
+nach den Artikeln 21–24 des Militärgesetzes vom 3. Februar 1995 oder Artikel 37 des Militärstrafgesetzes vom 13. Juni 19274 von der Militärdienstleistung ausgeschlossen werden;
 
 e.
 
@@ -652,13 +650,11 @@ als Doppelbürger den Nichteingeteilten zugewiesen werden;
 
 g.
 
-im Zeitpunkt der Entlassung aus der Militärdienstpflicht die Voraussetzungen für den Übergang der Ausrüstung in ihr persönliches Eigentum nicht
-erfüllen.
+im Zeitpunkt der Entlassung aus der Militärdienstpflicht die Voraussetzungen für den Übergang der Ausrüstung in ihr persönliches Eigentum nicht erfüllen.
 
-2 Die
+2 Die Ausrüstung verstorbener Angehöriger der Armee muss von deren Erben zu-
 
-Ausrüstung verstorbener Angehöriger der Armee muss von deren Erben
-zurückgegeben werden.
+rückgegeben werden.
 
 4
 
@@ -726,35 +722,37 @@ der Tarn- und der Kälteschutzanzug;
 
 c.
 
-das Sturmgewehr 90;
+...5
 
 d.
 
 die Taschenmunition;
 
-e.
-
-das Sturmgewehr 57 sowie die Pistole, sofern die Voraussetzungen nach den
+e.6 das Sturmgewehr sowie die Pistole, sofern die Voraussetzungen nach den
 Artikeln 11 und 12 der Verordnung vom 5. Dezember 2003 über die persönliche Ausrüstung der Armeeangehörigen nicht erfüllt sind.
-
 2 Nur einen Teil der Ausrüstungsgegenstände erhält, wer zum massgebenden Zeit-
 
 punkt nicht die gesamte Dienstpflicht erfüllt hat. Die LBA entscheidet in diesen
 Fällen über die nicht rückgabepflichtigen Ausrüstungsgegenstände und berücksichtigt dabei die geleisteten Diensttage.
+
+5
+6
+
+Aufgehoben durch Ziff. I der V des VBS vom 18. März 2005 (AS 2005 1479).
+Fassung gemäss Ziff. I der V des VBS vom 18. März 2005 (AS 2005 1479).
+
+11
+
+514.101
 Art. 48
+
+Ausrüstung
 
 Kauf von Ausrüstungsgegenständen
 
 1 Angehörige der Armee können jene Ausrüstungsgegenstände kaufen, welche sie
 
 mangels geleisteter Diensttage nicht zu Eigentum erhalten.
-
-11
-
-514.101
-
-Ausrüstung
-
 2 Ausgeschlossen ist der Verkauf der Hand- oder Faustfeuerwaffe an Angehörige der
 
 Armee, welche die Voraussetzungen für deren Übergang in ihr Eigentum nicht
@@ -768,8 +766,7 @@ Ausnahmen
 können solche auch nicht käuflich erwerben, wenn sie:
 a.
 
-nach den Artikeln 21–24 des Militärgesetzes vom 3. Februar 1995 oder
-Artikel 37 des Militärstrafgesetzes vom 13. Juni 19275 von der Militärdienstleistung ausgeschlossen worden sind;
+nach den Artikeln 21–24 des Militärgesetzes vom 3. Februar 1995 oder Artikel 37 des Militärstrafgesetzes vom 13. Juni 19277 von der Militärdienstleistung ausgeschlossen worden sind;
 
 b.
 
@@ -779,7 +776,7 @@ nach den Artikeln 12, 36 oder 81 Ziffer 2 des Militärstrafgesetzes vom
 2 Wer nach den Ziffern NM IV (R) oder NM 2460–2550, 2580–2621, 2691, 2700–
 
 2733, 2750, 2770, 2800–2902, 2940–2970, 3060–3074, 3910, 3920 und 3930 der
-Nosologia Militaris (NM)6, Dokumentation 59.10, dienstuntauglich erklärt worden
+Nosologia Militaris (NM)8, Dokumentation 59.10, dienstuntauglich erklärt worden
 ist, kann nicht Eigentümer einer persönlichen Waffe werden.
 
 9. Kapitel: Schlussbestimmungen
@@ -792,7 +789,7 @@ Art. 51
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung des VBS vom 31. Oktober 19957 über die persönlichen Ausrüstung
+Die Verordnung des VBS vom 31. Oktober 19959 über die persönlichen Ausrüstung
 (VPAus-VBS) wird aufgehoben.
 Art. 52
 
@@ -800,9 +797,9 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2004 in Kraft.
 
-5
-6
 7
+8
+9
 
 12
 
