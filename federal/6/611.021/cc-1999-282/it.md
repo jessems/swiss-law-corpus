@@ -4,8 +4,8 @@ sr: "611.021"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/282"
 title: "Ordinanza del 5 maggio 1999 sul Fondo sociale per la difesa e la protezione della popolazione"
 lang: "it"
-version: "1999-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/282/19990601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-282-19990601-it-pdf-a.pdf"
+version: "1999-10-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/282/19991012/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-282-19991012-it-pdf-a.pdf"
 format: "pdf"
 ---
 
