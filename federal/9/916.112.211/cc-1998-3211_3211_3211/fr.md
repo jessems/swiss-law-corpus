@@ -4,8 +4,8 @@ sr: "916.112.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/3211_3211_3211"
 title: "Ordonnance du 7 décembre 1998 sur la fixation de droits de douane et sur l'importation de céréales, de matières fourragères, de paille et de marchandises dont les déchets de transformation servent à l'alimentation des animaux (Ordonnance sur l'importation de céréales et de matières fourragères)"
 lang: "fr"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3211_3211_3211/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3211_3211_3211-20050101-fr-pdf-a.pdf"
+version: "2005-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3211_3211_3211/20050201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3211_3211_3211-20050201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ de céréales, de matières fourragères, de paille
 et de marchandises dont les déchets de transformation
 servent à l’alimentation des animaux
 (Ordonnance sur l’importation de céréales et de matières fourragères)1
-du 7 décembre 1998 (Etat le 27 juillet 2004)
+du 7 décembre 1998 (Etat le 1er février 2005)
 
 Le Conseil fédéral suisse,
 vu l’art. 177, al. 1, de la loi du 29 avril 1998 sur l’agriculture (LAgr)2;
@@ -333,9 +333,6 @@ Légumes à cosse, écossés, même décortiqués ou cassés:
 – – haricots des espèces Vigna mungo (L.) Hepper ou Vigna radiata (L.)
 Wilczek:
 – – – en grains entiers, non travaillés:
-– – – – pour l’alimentation des animaux
-– – – – pour usages techniques
-– – – – pour la fabrication de la bière
 
 0713.
 1011
@@ -349,9 +346,6 @@ Wilczek:
 2091
 2092
 
-3111
-3112
-3113
 17
 
 – – poudres et déchets de plumes ou de parties de plumes:
@@ -374,8 +368,10 @@ animaux
 
 Désignation de la marchandise
 
-Mise à jour selon le ch. I de l’O du 26 mai 1999 (RO 1999 1724) et le ch. 15 de l’annexe
-à l’O du 3 juillet 2001, en vigueur depuis le 1er janv. 2002 (RO 2001 2091).
+Mise à jour selon le ch. I de l’O du 26 mai 1999 (RO 1999 1724), le ch. 15 de l’annexe à
+l’O du 3 juillet 2001 (RO 2001 2091) le ch. 6 de l'annexe à l'O du 22 déc. 2004 sur la modification du tarif des douanes annexé à la loi sur le tarif des douanes ainsi que d’autres
+actes législatifs en relation avec l’accord du 26 octobre 2004 entre la Suisse et la CE sur
+les produits agricoles transformés, en vigueur depuis le 1er fév. 2005 (RO 2005 503).
 
 5
 
@@ -383,6 +379,9 @@ Mise à jour selon le ch. I de l’O du 26 mai 1999 (RO 1999 1724) et le ch. 15 
 
 Numéro du tarif
 
+3111
+3112
+3113
 3191
 3192
 
@@ -424,6 +423,9 @@ Agriculture
 
 Désignation de la marchandise
 
+– – – – pour l’alimentation des animaux
+– – – – pour usages techniques
+– – – – pour la fabrication de la bière
 – – – autres:
 – – – – pour l’alimentation des animaux
 – – – – pour la fabrication de la bière
@@ -1879,7 +1881,7 @@ Numéro du tarif
 
 0011
 0081
-0098
+0093
 1702.
 
 3021
@@ -2156,13 +2158,9 @@ Numéro du tarif
 
 1010
 2010
-3506.
-9910
 3809.
 
 1010
-3823.
-1110
 
 24
 
@@ -2211,56 +2209,34 @@ fécules, de dextrine ou d’autres amidons ou fécules modifiés:
 – – pour l’alimentation des animaux
 – colles:
 – – pour l’alimentation des animaux
-Colles et autres adhésifs préparés, non dénommés ni compris ailleurs,
-en récipients d’un poids supérieur à 1 kg:
-– – – pour l’alimentation des animaux
 Agents d’apprêt ou de finissage, accélérateurs de teinture ou de fixation de
 matières colorantes et autres produits et préparations (parements préparés et
 préparations pour le mordançage, par exemple), des types utilisés dans
 l’industrie textile, l’industrie du papier, l’industrie du cuir ou les industries
 similaires, à base de matières amylacées, non dénommés ni compris ailleurs:
 – – pour l’alimentation des animaux
-Acides gras monocarboxyliques industriels; huiles acides de raffinage:
-– acides gras monocarboxyliques industriels; huiles acides de raffinage:
-– – acide stéarique:
-– – – pour l’alimentation des animaux
 
 Importation de semences de céréales et de matières fourragères
 
 Numéro du tarif
 
+3823.
+1110
 1210
 1910
-3824.
-
-1010
-9091
-3825.
-
-9010
 
 916.112.211
 
 Désignation de la marchandise
 
+Acides gras monocarboxyliques industriels; huiles acides de raffinage:
+– acides gras monocarboxyliques industriels; huiles acides de raffinage:
+– – acide stéarique:
+– – – pour l’alimentation des animaux
 – – acide oléique:
 – – – pour l’alimentation des animaux
 – – autres (à l’exception de tall acides gras):
 – – – pour l’alimentation des animaux
-Liants préparés pour moules ou noyaux de fonderie; produits chimiques et
-préparations des industries chimiques ou des industries connexes (y compris
-celles consistant en mélanges de produits naturels), non dénommés ni compris
-ailleurs:
-– liants préparés pour moules ou noyaux de fonderie:
-– – pour l’alimentation des animaux
-– autres:
-– – autres
-– – – pour l’alimentation des animaux
-Produits résiduaires des industries chimiques ou des industries connexes, non
-dénommés ni compris ailleurs: déchets municipaux; boues d’épuration: autres
-déchets mentionnés dans la note 6 du présent Chapitre
-– autres
-– – pour l’alimentation des animaux
 
 25
 
