@@ -1,0 +1,73 @@
+---
+jurisdiction: "AG"
+number: "210.500"
+title: "Einführungsgesetz zum Bundesgesetz über den Erwerb von Grundstücken durch Personen im Ausland"
+lang: "de"
+version: "1988-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/210.500/versions/554/show_as_json"
+lexfind: "https://www.lexfind.ch/fe/de/tol/22"
+format: "lexwork"
+---
+
+210.500
+
+Einführungsgesetz zum Bundesgesetz über den Erwerb von Grundstücken durch Personen im Ausland
+
+(EG BewG)
+
+Vom 23.06.1987 (Stand 01.01.1988)
+
+Der Grosse Rat des Kantons Aargau,
+
+gestützt auf Art. 9, 15 und 36 des Bundesgesetzes über den Erwerb von Grundstücken durch Personen im Ausland (BewG) vom 16. Dezember 1983[^1],
+
+beschliesst:
+
+###### § 1 Kantonaler Bewilligungsgrund; Hauptwohnung
+
+<sup>1</sup> Der Erwerb eines Grundstückes durch Personen im Ausland wird bewilligt, wenn die erwerbende natürliche Person das entsprechende Grundstück als Hauptwohnung benützen wird. Die Bewilligung gilt für den Ort ihres rechtmässigen und tatsächlichen Wohnsitzes, solange dieser andauert (Art. 9 Abs. 1 lit. b BewG).
+
+###### § 2 Rechtsmittelinstanz
+
+<sup>1</sup> Kantonale Beschwerdeinstanz gemäss Art. 15 Abs. 1 lit. c BewG ist das Verwaltungsgericht.
+
+###### § 3 Kantonale Ausführungsbestimmungen
+
+<sup>1</sup> Der Regierungsrat legt die übrige Behördenorganisation und den Gebührenrahmen in einer Verordnung fest.
+
+###### § 4 Inkrafttreten
+
+<sup>1</sup> Dieses Gesetz wird nach der Annahme durch das Volk und nach der Genehmigung durch den Bundesrat vom Regierungsrat in Kraft gesetzt. Es ist in der Gesetzessammlung zu publizieren.
+
+Aarau, den 23. Juni 1987
+
+Präsident des Grossen Rates
+
+Würgler
+
+Staatsschreiber
+
+i.V. Salm
+
+*Angenommen in der Volksabstimmung vom 6. Dezember 1987.*
+
+*Vom Bundesrat genehmigt am 2. Dezember 1987.*
+
+*Inkrafttreten: 1. Januar 1988*[^2]
+
+Bd. 12 S. 493
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| 23.06.1987 | 01.01.1988 | Erlass | Erstfassung | Bd. 12 S. 493 |
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 23.06.1987 | 01.01.1988 | Erstfassung | Bd. 12 S. 493 |
+
+[^1]: SR 211.412.41
+[^2]: RRB vom 7. Dezember 1987 (AGS Bd. 12 S. 494).
