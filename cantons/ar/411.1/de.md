@@ -3,13 +3,13 @@ jurisdiction: "AR"
 number: "411.1"
 title: "Verordnung zum Gesetz über Schule und Bildung"
 lang: "de"
-version: "2004-10-01"
-source: "https://www.lexfind.ch/tolv/186962/de"
+version: "2005-01-01"
+source: "https://www.lexfind.ch/tolv/186963/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2183"
 format: "pdf"
 ---
 
-899
+872
 
 Ausserrhodische Gesetzessammlung
 
@@ -18,7 +18,7 @@ Ausserrhodische Gesetzessammlung
 Verordnung
 zum Gesetz über Schule und Bildung
 (Schulverordnung)
-Änderung vom 13. September 2004
+Änderung vom 14. Juni 2004
 Der Kantonsrat des Kantons Appenzell A.Rh.
 beschliesst:
 
@@ -26,22 +26,21 @@ I.
 Die Verordnung vom 26. März 2001 zum Gesetz über Schule und Bildung
 (Schulverordnung) wird wie folgt geändert:
 
-Art. 13
+Art. 46
+An die Träger der Musikschulen bezahlt der Kanton vertraglich vereinbarte,
+pauschale Betriebskostenbeiträge je Lernenden, differenziert nach Grundschul- und Instrumentalunterricht.
 1
 
-Das Leistungsangebot (Produktegruppen) der Kantonsschule besteht aus:
+Der Gesamtbeitrag soll etwa 10 % der Betriebskosten aller Musikschulen
+decken. Die Erziehungsberechtigten haben sich an den Kosten angemessen
+zu beteiligen. Der zulasten der Gemeinden gehende Betriebskostenbeitrag
+darf nicht kleiner sein als der Kantonsbeitrag.
 
-(lit. a unverändert)
-b) Berufsfachschule Wirtschaft und Berufsmaturität
-c) Fachmittelschule mit Fachmaturität
-d) Nebenbetrieb (Mensa)
-(Abs. 2, 3 und 5–7 unverändert)
-Die Lehrpläne halten sich beim Gymnasium an das eidgenössische Maturitätsanerkennungsreglement, bei der Berufsfachschule Wirtschaft und Berufsmaturität an den Rahmenlehrplan des Bundesamtes für Berufsbildung
-und Technologie und bei der Fachmittelschule an den Rahmenlehrplan der Erziehungsdirektorenkonferenz.
-4
+2
 
 II.
-Der Regierungsrat bestimmt das Inkrafttreten dieser Änderung.1)
+Der Regierungsrat bestimmt das Inkrafttreten.1)
+
 1)
 
-1. Oktober 2004 (RRB vom 14. September 2004)
+1. Januar 2005
