@@ -4,8 +4,8 @@ sr: "0.631.256.934.99"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/207_207_204"
 title: "Übereinkunft vom 31. Januar 1938 zwischen der Schweiz und Frankreich betreffend die grenznachbarlichen Verhältnisse und die Beaufsichtigung der Grenzwaldungen (mit Schlussprotokoll und Notenaustausch)"
 lang: "de"
-version: "1938-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/54/207_207_204/19380601/de/pdf-a/fedlex-data-admin-ch-eli-cc-54-207_207_204-19380601-de-pdf-a.pdf"
+version: "1963-08-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/54/207_207_204/19630828/de/pdf-a/fedlex-data-admin-ch-eli-cc-54-207_207_204-19630828-de-pdf-a.pdf"
 format: "pdf"
 ---
 
