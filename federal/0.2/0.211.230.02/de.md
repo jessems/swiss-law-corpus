@@ -4,8 +4,8 @@ sr: "0.211.230.02"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/1694_1694_1694"
 title: "Übereinkommen vom 25. Oktober 1980 über die zivilrechtlichen Aspekte internationaler Kindesentführung (mit Beilage und Verzeichnis)"
 lang: "de"
-version: "2003-10-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1694_1694_1694/20031009/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1694_1694_1694-20031009-de-pdf-a.pdf"
+version: "2004-04-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1694_1694_1694/20040428/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1694_1694_1694-20040428-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 21. Juni 19832
 Schweizerische Ratifikationsurkunde hinterlegt am 11. Oktober 1983
 In Kraft getreten für die Schweiz am 1. Januar 1984
 
-(Stand am 28. Oktober 2003)
+(Stand am 24. August 2004)
 
 Die Unterzeichnerstaaten dieses Übereinkommens,
 in der festen Überzeugung, dass das Wohl des Kindes in allen Angelegenheiten des
@@ -39,8 +39,7 @@ Art. 1
 Ziel dieses Übereinkommens ist es,
 a)
 
-die sofortige Rückgabe widerrechtlich in einen Vertragsstaat verbrachter
-oder dort zurückgehaltener Kinder sicherzustellen, und
+die sofortige Rückgabe widerrechtlich in einen Vertragsstaat verbrachter oder dort zurückgehaltener Kinder sicherzustellen, und
 
 b)
 
@@ -111,8 +110,7 @@ gerichtet werden können.
 
 2
 
-Anerkennung und Vollstreckung von Entscheidungen
-über das Sorgerecht für Kinder
+Zivilrechtliche Aspekte internationaler Kindesentführung
 
 0.211.230.02
 
@@ -232,8 +230,7 @@ des ersuchenden Staates oder gegebenenfalls dem Antragsteller.
 
 4
 
-Anerkennung und Vollstreckung von Entscheidungen
-über das Sorgerecht für Kinder
+Zivilrechtliche Aspekte internationaler Kindesentführung
 
 0.211.230.02
 
@@ -249,8 +246,7 @@ Hat das Gericht oder die Verwaltungsbehörde des ersuchten Staates Grund zu der
 Annahme, dass das Kind in einen anderen Staat verbracht worden ist, so kann das
 Verfahren ausgesetzt oder der Antrag auf Rückgabe des Kindes abgelehnt werden.
 Art. 13
-Ungeachtet des Artikels 12 ist das Gericht oder die Verwaltungsbehörde des ersuchten Staates nicht verpflichtet, die Rückgabe des Kindes anzuordnen, wenn die
-Person, Behörde oder sonstige Stelle, die sich der Rückgabe des Kindes widersetzt,
+Ungeachtet des Artikels 12 ist das Gericht oder die Verwaltungsbehörde des ersuchten Staates nicht verpflichtet, die Rückgabe des Kindes anzuordnen, wenn die Person, Behörde oder sonstige Stelle, die sich der Rückgabe des Kindes widersetzt,
 nachweist,
 a)
 
@@ -275,6 +271,7 @@ Haben die Gerichte oder Verwaltungsbehörden des ersuchten Staates festzustellen
 ob ein widerrechtliches Verbringen oder Zurückhalten im Sinn des Artikels 3 vorliegt, so können sie das im Staat des gewöhnlichen Aufenthalts des Kindes geltende
 Recht und die gerichtlichen oder behördlichen Entscheidungen, gleichviel ob sie
 dort förmlich anerkannt sind oder nicht, unmittelbar berücksichtigen; dabei brauchen
+
 5
 
 0.211.230.02
@@ -286,8 +283,8 @@ ausländischer Entscheidungen, die sonst einzuhalten wären, nicht zu beachten.
 Art. 15
 Bevor die Gerichte oder Verwaltungsbehörden eines Vertragsstaats die Rückgabe
 des Kindes anordnen, können sie vom Antragsteller die Vorlage einer Entscheidung
-oder sonstigen Bescheinigung der Behörden des Staates des gewöhnlichen Aufenthalts des Kindes verlangen, aus der hervorgeht, dass das Verbringen oder Zurückhalten widerrechtlich im Sinn des Artikels 3 war, sofern in dem betreffenden Staat
-eine derartige Entscheidung oder Bescheinigung erwirkt werden kann. Die zentralen
+oder sonstigen Bescheinigung der Behörden des Staates des gewöhnlichen Aufenthalts des Kindes verlangen, aus der hervorgeht, dass das Verbringen oder Zurückhalten widerrechtlich im Sinn des Artikels 3 war, sofern in dem betreffenden Staat eine
+derartige Entscheidung oder Bescheinigung erwirkt werden kann. Die zentralen
 Behörden der Vertragsstaaten haben den Antragsteller beim Erwirken einer derartigen Entscheidung oder Bescheinigung soweit wie möglich zu unterstützen.
 Art. 16
 Ist den Gerichten oder Verwaltungsbehörden des Vertragsstaats in den das Kind
@@ -314,8 +311,7 @@ und Grundfreiheiten unzulässig ist.
 
 6
 
-Anerkennung und Vollstreckung von Entscheidungen
-über das Sorgerecht für Kinder
+Zivilrechtliche Aspekte internationaler Kindesentführung
 
 0.211.230.02
 
@@ -396,8 +392,7 @@ oder einen Vertreter zu bestellen, der für ihn tätig wird.
 
 8
 
-Anerkennung und Vollstreckung von Entscheidungen
-über das Sorgerecht für Kinder
+Zivilrechtliche Aspekte internationaler Kindesentführung
 
 0.211.230.02
 
@@ -408,8 +403,7 @@ geltend machen, nicht daran, sich unmittelbar an die Gerichte oder Verwaltungsbe
 Art. 30
 Jeder Antrag, der nach diesem Übereinkommen an die zentralen Behörden oder
 unmittelbar an die Gerichte oder Verwaltungsbehörden eines Vertragsstaats gerichtet
-wird, sowie alle dem Antrag beigefügten oder von einer zentralen Behörde beschafften Schriftstücke und sonstigen Mitteilungen sind von den Gerichten oder
-Verwaltungsbehörden der Vertragsstaaten ohne weiteres entgegenzunehmen.
+wird, sowie alle dem Antrag beigefügten oder von einer zentralen Behörde beschafften Schriftstücke und sonstigen Mitteilungen sind von den Gerichten oder Verwaltungsbehörden der Vertragsstaaten ohne weiteres entgegenzunehmen.
 Art. 31
 Bestehen in einem Staat auf dem Gebiet des Sorgerechts für Kinder zwei oder mehr
 Rechtssysteme, die in verschiedenen Gebietseinheiten gelten, so ist
@@ -436,6 +430,7 @@ verpflichtet wäre.
 Art. 34
 Dieses Übereinkommen geht im Rahmen seines sachlichen Anwendungsbereichs
 dem Übereinkommen vom 5. Oktober 19613 über die Zuständigkeit der Behörden
+und das anzuwendende Recht auf dem Gebiet des Schutzes von Minderjährigen vor,
 3
 
 SR 0.211.231.01
@@ -446,7 +441,6 @@ SR 0.211.231.01
 
 Personen-, Familien-, Erb- und Sachenrecht
 
-und das anzuwendende Recht auf dem Gebiet des Schutzes von Minderjährigen vor,
 soweit die Staaten Vertragsparteien beider Übereinkommen sind. Im übrigen beschränkt dieses Übereinkommen weder die Anwendung anderer internationaler
 Übereinkünfte, die zwischen dem Ursprungsstaat und dem ersuchten Staat in Kraft
 sind, noch die Anwendung des nichtvertraglichen Rechts des ersuchten Staates,
@@ -474,12 +468,12 @@ Art. 38
 Jeder andere Staat kann dem Übereinkommen beitreten.
 Die Beitrittsurkunde wird beim Ministerium für Auswärtige Angelegenheiten des
 Königreichs der Niederlande hinterlegt.
-Das Übereinkommen tritt für den beitretenden Staat am ersten Tag des dritten Kalendermonats nach Hinterlegung seiner Beitrittsurkunde in Kraft.
+Das Übereinkommen tritt für den beitretenden Staat am ersten Tag des dritten
+Kalendermonats nach Hinterlegung seiner Beitrittsurkunde in Kraft.
 
 10
 
-Anerkennung und Vollstreckung von Entscheidungen
-über das Sorgerecht für Kinder
+Zivilrechtliche Aspekte internationaler Kindesentführung
 
 0.211.230.02
 
@@ -517,6 +511,7 @@ Einfluss auf die Aufteilung der Gewalt innerhalb dieses Staates.
 Art. 42
 Jeder Staat kann spätestens bei der Ratifikation, der Annahme, der Genehmigung
 oder dem Beitritt oder bei Abgabe einer Erklärung nach Artikel 39 oder 40 einen der
+
 11
 
 0.211.230.02
@@ -567,8 +562,7 @@ jede Unterzeichnung, Ratifikation, Annahme und Genehmigung nach Artikel 37;
 
 jeden Beitritt nach Artikel 38;
 
-Anerkennung und Vollstreckung von Entscheidungen
-über das Sorgerecht für Kinder
+Zivilrechtliche Aspekte internationaler Kindesentführung
 
 0.211.230.02
 
@@ -616,9 +610,9 @@ oder Antragsteller
 Ersuchte Behörde
 
 Betrifft das Kind
-,
 das am
 
+,
 19 . . das 16. Lebensjahr vollendet.
 
 Anmerkung:
@@ -663,8 +657,7 @@ Datum und Ort der Eheschliessung
 
 14
 
-Anerkennung und Vollstreckung von Entscheidungen
-über das Sorgerecht für Kinder
+Zivilrechtliche Aspekte internationaler Kindesentführung
 
 II.
 3
@@ -716,26 +709,25 @@ V.
 
 Tatsächliche oder rechtliche Gründe, die den Antrag rechtfertigen
 
-15
-
-0.211.230.02
-
 VI.
 
 Anhängige Zivilverfahren
 
+15
+
+0.211.230.02
+
 VII.
 a)
-
-Das Kind ist zurückzugeben an
-Name und Vornamen
-Geburtsdatum und -ort
-Anschrift
 
 b)
 
 Personen-, Familien-, Erb- und Sachenrecht
 
+Das Kind ist zurückzugeben an
+Name und Vornamen
+Geburtsdatum und -ort
+Anschrift
 Telefonnummer
 Vorschläge, wie die Rückgabe des Kindes
 durchgeführt werden soll
@@ -755,18 +747,15 @@ des Antragstellers
 
 16
 
-Z. B. beglaubigte Ausfertigung einer für die Sache erheblichen Entscheidung oder
-Vereinbarung über das Sorgerecht oder das Besuchsrecht; Bescheinigung oder
-eidesstattliche Erklärung (Affidavit) über das anzuwendende Recht; Auskunft über die
-soziale Lage des Kindes; Vollmacht für die zentrale Behörde, für den Antragsteller tätig
-zu werden.
+Z. B. beglaubigte Ausfertigung einer für die Sache erheblichen Entscheidung oder Vereinbarung über das Sorgerecht oder das Besuchsrecht; Bescheinigung oder eidesstattliche
+Erklärung (Affidavit) über das anzuwendende Recht; Auskunft über die soziale Lage des
+Kindes; Vollmacht für die zentrale Behörde, für den Antragsteller tätig zu werden.
 
-Anerkennung und Vollstreckung von Entscheidungen
-über das Sorgerecht für Kinder
+Zivilrechtliche Aspekte internationaler Kindesentführung
 
 0.211.230.02
 
-Verzeichnes der Zentralen Behörden, welche die ihr durch dieses
+Verzeichnis der Zentralen Behörden, welche die ihr durch dieses
 Übereinkommen übertragenen Aufgaben gemäss
 Artikel 6 wahrnehmen5
 Schweiz
@@ -784,7 +773,7 @@ http://www.hcch.net/e/authorities/caabduct.html eingesehen werden.
 
 Personen-, Familien-, Erb- und Sachenrecht
 
-Geltungsbereich des Übereinkommens am 9. Oktober 2003
+Geltungsbereich des Übereinkommens am 28. April 2004
 Vertragsstaaten
 
 Ratifikation
@@ -793,19 +782,21 @@ Nachfolgeerklärung (N)
 
 Argentinien
 Australien*
-Bahamas* a b
-Belarus* a b
-Belize* a b
+Bahamasa
+Belarus* a
+Belgien
+Belize* a
 Bosnien und Herzegowina
 Brasilien* a
-Burkina Fasoa b
-Chile* a b
-China-Hongkong*
-China-Macau*
-Costa Ricaa b
+Burkina Fasoa
+Chile* a
+China
+Hongkong*
+Macau*
+Costa Ricaa
 Dänemark*
 Deutschland*
-Ecuadora b
+Ecuadora
 Estland* a
 Fidschia
 Finnland*
@@ -813,36 +804,64 @@ Frankreich*
 Georgiena
 Griechenland*
 Guatemala* a
-Honduras* a b
+Honduras* a
 Irland
-Island* a b
+Island* a
 Israel*
 Italien
 Kanada*
-Kolumbiena b
+Kolumbiena
 Kroatien
 Lettlanda
 Luxemburg*
-Maltaa b
-Mauritius* a b
+Maltaa
+Mauritius* a
 Mazedonien
-Mexikoa b
-Monaco* a b
-Neuseeland* a b
-Niederlande*
-Norwegen*
-Österreich
-Panama* a b
+Mexikoa
+Monaco* a
+Neuseeland* a
 
 19. März
 29. Oktober
 1. Oktober
 12. Januar
+9. Februar
 22. Juni
 1. Oktober
 19. Oktober
 25. Mai
 23. Februar
+
+1991
+1986
+1993 B
+1998 B
+1999
+1989 B
+1993 N
+1999 B
+1992 B
+1994 B
+
+1. Juni
+1991
+1. Januar
+1987
+1. Oktober
+1994
+1. Februar
+2001
+1. Mai
+1999
+1. September 1992
+6. März
+1992
+1. November 2003
+1. Oktober
+1994
+1. Oktober
+1994
+
 16. Juni
 26. November
 9. November
@@ -872,24 +891,7 @@ Panama* a b
 20. Juni
 12. November
 31. Mai
-12. Juni
-9. Januar
-14. Juli
-2. Februar
 
-18
-
-In-Kraft-Treten
-
-1991
-1986
-1993 B
-1998 B
-1989 B
-1993 N
-1999 B
-1992 B
-1994 B
 1997
 1999
 1998 B
@@ -919,101 +921,59 @@ In-Kraft-Treten
 1991 B
 1992 B
 1991 B
-1990
-1989
-1988
-1994 B
 
-1. Juni
-1. Januar
-1. Oktober
+1. September 1997
+20. Dezember 1999
 1. Februar
-1. September
-6. März
-1. November
-1. Oktober
-1. Oktober
-1. September
-20. Dezember
-1. Februar
+2001
 1. Juli
-1. Dezember
-1. September
-1. November
-1. November
+1991
+1. Dezember 1990
+1. September 1992
+1. November 2003
+1. November 2003
 1. August
-1. Dezember
-1. November
+1994
+1. Dezember 1983
+1. November 2003
 1. Juni
-1. November
-1. Oktober
-1. Oktober
-1. Mai
-1. Dezember
-1. Mai
-1. Dezember
-1. Mai
-1. Dezember
-1. November
-1. Januar
-1. Februar
-1. Oktober
-1. Dezember
-1. September
-1. Oktober
-1. September
-1. September
-1. April
-1. Oktober
-1. Oktober
-
-1991
-1987
-1994
-2001
-1992
-1992
-2003
-1994
-1994
-1997
-1999
-2001
-1991
-1990
-1992
-2003
-2003
-1994
-1983
-2003
 1993
-2003
+1. November 2003
+1. Oktober
 1994
+1. Oktober
 1991
+1. Mai
 1997
-1991
+1. Dezember 1991
+1. Mai
 1995
-1983
+1. Dezember 1983
+1. Mai
 1997
-1991
-2003
+1. Dezember 1991
+1. November 2003
+1. Januar
 1987
+1. Februar
 2001
+1. Oktober
 1994
-1991
-1992
+1. Dezember 1991
+1. September 1992
+1. Oktober
 1994
-1992
-1990
-1989
-1988
-1994
+1. September 1992
 
-0.211.230.02
+6
 
-Anerkennung und Vollstreckung von Entscheidungen
-über das Sorgerecht für Kinder
+18
+
+In-Kraft-Treten6
+
+Datum des In-Kraft-Tretens zwischen der Schweiz und diesem Staat.
+
+Zivilrechtliche Aspekte internationaler Kindesentführung
 
 Vertragsstaaten
 
@@ -1021,28 +981,32 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Niederlande*
+Norwegen*
+Österreich
+Panama* a
 Paraguaya
 Peru
-Polena b
+Polena
 Portugal
-Rumäniena b
+Rumäniena
+St. Kitts und Nevis* a
 Schweden*
 Schweiz
 Serbien und Montenegro
-Simbabwe* a b
+Simbabwe* a
 Slowakei*
-Sloweniena b
+Sloweniena
 Spanien
 Sri Lanka* a
-St. Kitts und Nevis* a b
-Südafrika* a b
+Südafrika* a
 Thailand* a
 Tschechische Republik
 Türkei*
-Turkmenistana b
-Ungarna b
-Uruguaya b
-Usbekistan* a b
+Turkmenistana
+Ungarna
+Uruguaya
+Usbekistan* a
 Venezuela*
 Vereinigte Staaten*
 Vereinigtes Königreich*
@@ -1051,13 +1015,18 @@ Falklandinseln*
 Insel Man
 Kaimaninseln
 Montserrat
-Zyperna b
+Zyperna
 
+12. Juni
+9. Januar
+14. Juli
+2. Februar
 13. Mai
 28. Mai
 10. August
 29. September
 20. November
+31. Mai
 22. März
 11. Oktober
 26. April
@@ -1066,7 +1035,6 @@ Zyperna b
 22. März
 16. Juni
 28. September
-31. Mai
 8. Juli
 14. August
 15. Dezember
@@ -1089,15 +1057,20 @@ Zyperna b
 
 a
 
-b
+0.211.230.02
 
 In-Kraft-Treten
 
+1990
+1989
+1988
+1994 B
 1998 B
 2001 B
 1992 B
 1983
 1992 B
+1994 B
 1989
 1983
 2001 N
@@ -1106,7 +1079,6 @@ In-Kraft-Treten
 1994 B
 1987
 2001 B
-1994 B
 1997 B
 2002 B
 1997
@@ -1125,80 +1097,76 @@ In-Kraft-Treten
 1998
 1994 B
 
-1. November
-1. November
-1. Oktober
-1. Dezember
-1. Oktober
-1. Juni
-1. Januar
-1. Dezember
-1. Mai
-1. Februar
-1. Oktober
-1. September
-1. November
-1. Mai
-1. August
-1. November
-1. März
-1. August
-1. Februar
-1. September
-1. Februar
-1. Februar
-1. Januar
-1. Juli
-1. August
-1. März
-1. Juni
-1. September
-1. August
-1. März
-1. Mai
-
-2003
-2003
-1994
-1983
-1994
+1. September 1990
+1. April
 1989
-1984
-1991
-1997
-2001
-1994
-1987
-2003
-1997
-1998
-2003
-1998
-2000
-2001
-1992
-2001
-2001
-1997
+1. Oktober
 1988
+1. Oktober
+1994
+1. November 2003
+1. August
+2001
+1. Oktober
+1994
+1. Dezember 1983
+1. Oktober
+1994
+1. Mai
+1997
+1. Juni
+1989
+1. Januar
+1984
+1. Dezember 1991
+1. Mai
+1997
+1. Februar
+2001
+1. Oktober
+1994
+1. September 1987
+1. November 2003
+1. August
+1998
+1. November 2003
+1. März
+1998
+1. August
+2000
+1. Februar
+2001
+1. September 1992
+1. Februar
+2001
+1. Februar
+2001
+1. Januar
+1997
+1. Juli
+1988
+1. August
 1986
+1. März
 1999
+1. Juni
 1998
-1991
+1. September 1991
+1. August
 1998
+1. März
 1999
+1. Mai
 1997
 
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht.
-Die französischen und englischen Texte können auf der Internet-Seite der Haager
-Konferenz: www.hcch.net/f/status eingesehen oder bei der Direktion für Völkerrecht,
-Sektion Staatsverträge, 3003 Bern, bezogen werden.
-In Anwendung von Art. 38 wirkt der Beitritt nur im Verhältnis zwischen dem
-beitretenden Staat und den Vertragsstaaten, die ihre Zustimmung zum Beitritt erklärt
-haben.
-Datum des In-Kraft-Tretens zwischen der Schweiz und diesem Staat. Eine Übersicht der
-Vertragsbeziehungen zwischen der einzelnen Vertragsstaaten können auch auf der
-Internet- Seite der Haager Konferenz bezogen werden.
+Vorbehalte und Erklärungen siehe hiernach.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
+und englischen Texte können auf der Internet-Seite der Haager Konferenz:
+www.hcch.net./f/status eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+In Anwendung von Artikel 38 wirkt der Beitritt nur im Verhältnis zwischen dem beitretenden Staat und den Vertragsstaaten, die ihre Zustimmung zum Beitritt erklärt haben.
+Eine Übersicht der Vertragsbeziehungen zwischen den einzelnen Vertragsstaaten kann
+auf der Internet- Seite der Haager Konferenz bezogen werden
+http://www.hcch.net/f/status/stat28f.html.
 
 19
 
