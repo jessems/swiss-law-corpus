@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244"
 title: "Verordnung vom 7. Dezember 1998 über die Ein- und Ausfuhr von Gemüse, Obst und Gartenbauerzeugnissen (VEAGOG)"
 short: "VEAGOG"
 lang: "de"
-version: "2002-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244/20020601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3244_3244_3244-20020601-de-pdf-a.pdf"
+version: "2002-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244/20021001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3244_3244_3244-20021001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Obst und Gartenbauerzeugnissen
 916.121.10
 
 (VEAGOG)
-vom 7. Dezember 1998 (Stand am 14. Mai 2002)
+vom 7. Dezember 1998 (Stand am 6. August 2002)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 10, 21 Absätze 2 und 4, 177, 180 Absatz 3, 181 Absatz 3
@@ -54,8 +54,8 @@ SR 910.1
 2
 SR 946.201
 3
-Zweites Lemma eingefügt durch Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni
-2002 (AS 2002 936).
+Zweites Lemma eingefügt durch Ziff. I der V vom 8. März 2002, in Kraft seit
+1. Juni 2002 (AS 2002 936).
 4
 SR 632.421.0
 5
@@ -84,13 +84,16 @@ während der Periode, für die nach Anhang 1 des Zolltarifes6 kein Ausserkonting
 b.
 
 in den Perioden, für die nach Anhang 1 des Zolltarifes ein AKZA festgelegt
-wird (Bewirtschaftungsperiode), ab und bis zu den vom Bundesamt bestimmten Daten. Diese werden auf Grund des voraussichtlichen Angebots an
-gleichartiger Schweizer Ware handelsüblicher Qualität festgelegt. Als
+wird (Bewirtschaftungsperiode), ab und bis zu den vom Bundesamt
+bestimmten Daten. Diese werden auf Grund des voraussichtlichen Angebots
+an gleichartiger Schweizer Ware handelsüblicher Qualität festgelegt. Als
 gleichartig gelten ungeachtet der Art ihrer Verpackung Waren, die in der
 gleichen Tarifnummer und allenfalls statistischen Sonderausscheidung aufgeführt sind.
 
-2 Ausserhalb der Perioden nach Absatz 1 Buchstaben a und b können frisches Gemüse und frisches Obst zum KZA eingeführt werden, sofern das Bundesamt Zollkontingentsteilmengen freigibt.
+2 Ausserhalb
 
+der Perioden nach Absatz 1 Buchstaben a und b können frisches
+Gemüse und frisches Obst zum KZA eingeführt werden, sofern das Bundesamt Zollkontingentsteilmengen freigibt.
 Art. 5
 
 Freigabe von Zollkontingentsteilmengen
@@ -141,7 +144,10 @@ Verteilung der Zollkontingentsteilmengen
 
 Zollkontingentsteilmengen wie folgt:
 a.9 bei Tomaten, Salatgurken und Äpfeln: nach Massgabe der Marktanteile der
-Berechtigten. Als Marktanteil eines Berechtigten gilt sein Anteil an der gesamten Einfuhrmenge zum KZA und zum AKZA und den gesamten Inlandleistungen aller Berechtigten im Vorjahr. Der Berechtigte kann seine Inlandleistung innerhalb der vom Bundesamt festgelegten Frist anmelden.
+Berechtigten. Als Marktanteil eines Berechtigten gilt sein Anteil an der
+gesamten Einfuhrmenge zum KZA und zum AKZA und den gesamten
+Inlandleistungen aller Berechtigten im Vorjahr. Der Berechtigte kann seine
+Inlandleistung innerhalb der vom Bundesamt festgelegten Frist anmelden.
 b.
 
 bei Waren, die nicht unter den Buchstaben a und c aufgeführt sind: nach
@@ -176,7 +182,8 @@ b.
 am Tag nach dem in Artikel 4 Absatz 1 Buchstabe b festgelegten Datum
 oder
 
-c.12 am Tag nach Ablauf der zeitlich befristeten Freigabe ohne Zuteilung (Anhang 2 der VEAGOG-Freigabeverordnung vom 12. Jan. 200013).
+c.12 am Tag nach Ablauf der zeitlich befristeten Freigabe ohne Zuteilung
+(Anhang 2 der VEAGOG-Freigabeverordnung vom 12. Jan. 200013).
 2 Als verfügbar gelten Warenmengen, die im entsprechenden Zeitpunkt auf Handelsstufe vorhanden sind; nicht eingerechnet werden dabei Warenmengen, die sich im
 Verkaufsraum für den Endverbrauch von Detailgeschäften befinden, sowie Vorräte,
 9
@@ -187,8 +194,8 @@ Verkaufsraum für den Endverbrauch von Detailgeschäften befinden, sowie Vorrät
 
 Fassung gemäss Ziff. I der V vom 12. Jan. 2000, in Kraft seit 1. März 2000
 (AS 2000 392).
-Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
-936).
+Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002
+(AS 2002 936).
 Fassung gemäss Ziff. I der V vom 12. Jan. 2000, in Kraft seit 1. März 2000
 (AS 2000 392).
 Fassung gemäss Ziff. I der V vom 10. Jan. 2001, in Kraft seit 1. März 2001
@@ -201,7 +208,8 @@ SR 916.121.100
 
 Landwirtschaft
 
-die den Bedarf von höchstens zwei Tagen decken. Diese Vorräte müssen jedoch innerhalb von zwei Tagen aufgebraucht werden. Der Bedarf wird an den Einfuhren
+die den Bedarf von höchstens zwei Tagen decken. Diese Vorräte müssen jedoch
+innerhalb von zwei Tagen aufgebraucht werden. Der Bedarf wird an den Einfuhren
 gemessen, die innerhalb eines Zeitraumes von höchstens einem Monat vor dem entsprechenden Zeitpunkt getätigt worden sind.
 Art. 8
 
@@ -260,8 +268,8 @@ b.
 65 Prozent nach Massgabe der mittels Beleg nachgewiesenen oder auf
 Grund eines Verarbeitungsauftrags in den drei vorhergehenden Jahren getä-
 
-Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
-936).
+Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002
+(AS 2002 936).
 
 Ein- und Ausfuhr von Gemüse, Obst und Gartenbauerzeugnissen
 
@@ -314,14 +322,14 @@ der Periode vom 1. Mai bis zum 25. Oktober frei ausnützen.
 19
 
 SR 632.421.0
-Eingefügt durch Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
-936).
-Eingefügt durch Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
-936).
-Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
-936).
-Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
-936).
+Eingefügt durch Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002
+(AS 2002 936).
+Eingefügt durch Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002
+(AS 2002 936).
+Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002
+(AS 2002 936).
+Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002
+(AS 2002 936).
 
 5
 
@@ -333,9 +341,8 @@ Landwirtschaft
 
 25. Oktober zum ersten Mal Waren einführen wollen, einen Zollkontingentsanteil
 von jeweils 450 Kilogramm brutto zu.
-4 Die zusätzlichen Mengen nach Artikel 12 Absatz 3 werden nach Massgabe der In-
-
-landleistung verteilt. Das Bundesamt legt Verteilschlüssel für die Zollkontingentsanteile für die Periode, während der die Erhöhung des Zollkontingents zur
+4 Die zusätzlichen Mengen nach Artikel 12 Absatz 3 werden nach Massgabe der
+Inlandleistung verteilt. Das Bundesamt legt Verteilschlüssel für die Zollkontingentsanteile für die Periode, während der die Erhöhung des Zollkontingents zur
 Einfuhr freigegeben ist, sowie für Kaufverträge für Schweizer Ware fest. Die Kaufverträge müssen innerhalb einer vom Bundesamt festgelegten Frist bei diesem eintreffen.
 
 4. Abschnitt: Mostobst und Obsterzeugnisse
@@ -368,12 +375,12 @@ Nummer 29 und 31
 
 1 Die Zollkontingentsanteile am Zollkontingent Nummer 29 werden vom Bundesamt
 in der Reihenfolge der eingehenden Gesuche in Tranchen von bis zu 5 Tonnen pro
-Berechtigten und Gesuch zugeteilt. Der Inhaber einer Tranche kann ein weiteres Gesuch stellen, sobald die vorangehende Tranche importiert worden ist. Nicht verwendete Tranchen oder Restanteile verfallen mit Ablauf der gewährten Frist und können
-ein weiteres Mal zugeteilt werden.
+Berechtigten und Gesuch zugeteilt. Der Inhaber einer Tranche kann ein weiteres
+Gesuch stellen, sobald die vorangehende Tranche importiert worden ist. Nicht verwendete Tranchen oder Restanteile verfallen mit Ablauf der gewährten Frist und
+können ein weiteres Mal zugeteilt werden.
 2 Die Zollkontingentsanteile am Zollkontingent Nummer 31 werden vom Bundesamt
 nach Massgabe der Inlandleistung im Exportbereich zugeteilt.
-3 Zollkontingentsanteile am Zollkontingent Nummer 31 werden nur jenen Gesuchstellern zugeteilt, die vorgängig und auf eigene Rechnung die verlangten
-Ausgleichsexporte getätigt haben.
+3 Zollkontingentsanteile am Zollkontingent Nummer 31 werden nur jenen Gesuchstellern zugeteilt, die vorgängig und auf eigene Rechnung die verlangten Ausgleichsexporte getätigt haben.
 
 6
 
@@ -382,17 +389,15 @@ Ein- und Ausfuhr von Gemüse, Obst und Gartenbauerzeugnissen
 916.121.10
 
 5. Abschnitt: Obstgehölze
-Art. 18
-Stein- und Kernobstgehölze, die in der Schweiz nicht produziert werden, können
-zum reduzierten Zollansatz eingeführt werden.
-Art. 18a20
+Art. 1820
+Art. 18a21
 
 Einfuhren von Obstgehölzen im Rahmen des Zollkontingents
 Nummer 104
 
 1 Die Zollkontingentsanteile am Zollkontingent Nummer 104 nach Anhang 3 der
 
-Freihandelsverordnung vom 24. April 200221 werden vom Bundesamt in der Reihenfolge des Eingangs der Bewilligungsgesuche zugeteilt. Das Bundesamt bestimmt
+Freihandelsverordnung vom 24. April 200222 werden vom Bundesamt in der Reihenfolge des Eingangs der Bewilligungsgesuche zugeteilt. Das Bundesamt bestimmt
 eine Frist, innerhalb derer die Zollkontingentsanteile ausgenützt werden müssen.
 2 Es werden Zollkontingentsanteile von höchstens 3000 Pflanzen zugeteilt.
 3 Zollkontingentsanteilsberechtigte können ein weiteres Gesuch stellen, sobald sie
@@ -410,19 +415,20 @@ Art. 19
 
 Bundesamt für Landwirtschaft
 
-Das Bundesamt legt die Daten nach Artikel 4 Absatz 1 Buchstabe b, Artikel 6 Absatz 1 Buchstabe a und Artikel 14 Absatz 4 und die Zollkontingentsteilmengen nach
-Artikel 5 Absätze 1 und 3 Buchstabe b und Artikel 12 Absatz 3 in einer Verordnung
-fest.22 Es veröffentlicht den Inhalt dieser Verordnung und deren Änderungen in den
-Zollämtern. Es kann sie zusätzlich auf elektronischem Weg veröffentlichen. Der
-Text der jeweiligen Verordnungsänderungen wird in der Amtlichen Sammlung des
-Bundesrechts nicht veröffentlicht; auf die erfolgten Änderungen wird in der Amtlichen Sammlung monatlich hingewiesen. Der vollständige Text der Verordnungsänderungen kann beim Bundesamt eingesehen oder bezogen werden.
+Das Bundesamt legt die Daten nach Artikel 4 Absatz 1 Buchstabe b, Artikel 6
+Absatz 1 Buchstabe a und Artikel 14 Absatz 4 und die Zollkontingentsteilmengen
+nach Artikel 5 Absätze 1 und 3 Buchstabe b und Artikel 12 Absatz 3 in einer Verordnung fest.23 Es veröffentlicht den Inhalt dieser Verordnung und deren Änderungen in den Zollämtern. Es kann sie zusätzlich auf elektronischem Weg veröffentlichen. Der Text der jeweiligen Verordnungsänderungen wird in der Amtlichen
+Sammlung des Bundesrechts nicht veröffentlicht; auf die erfolgten Änderungen wird
+in der Amtlichen Sammlung monatlich hingewiesen. Der vollständige Text der Verordnungsänderungen kann beim Bundesamt eingesehen oder bezogen werden.
 
 20
 21
 22
+23
 
-Eingefügt durch Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
-936).
+Aufgehoben durch Ziff. I der V vom 26. Juni 2002 (AS 2002 2509).
+Eingefügt durch Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002
+(AS 2002 936).
 SR 632.421.0
 Fassung gemäss Ziff. I der V vom 10. Jan. 2001, in Kraft seit 1. März 2001
 (AS 2001 330).
@@ -439,7 +445,7 @@ Konformitätskontrollstelle
 
 1 Das Bundesamt beauftragt eine private Organisation mit der Kontrolle der Kon-
 
-formität mit den Normen der Europäischen Gemeinschaft.23
+formität mit den Normen der Europäischen Gemeinschaft.24
 2 Der Leistungsauftrag wird mittels Vertrag für einen Zeitraum von höchstens vier
 
 Jahren erteilt. Es besteht kein Rechtsanspruch auf ein Mandat für die Durchführung
@@ -459,7 +465,7 @@ Art. 21
 
 Datenerhebung
 
-Die Kantone sind für die Erhebung der Daten nach Artikel 28 der Agrareinfuhrverordnung vom 7. Dezember 199824 verantwortlich.
+Die Kantone sind für die Erhebung der Daten nach Artikel 28 der Agrareinfuhrverordnung vom 7. Dezember 199825 verantwortlich.
 Art. 22
 
 Koordinationsstellen
@@ -468,7 +474,7 @@ Koordinationsstellen
 
 tone nach Artikel 21 beauftragen und ihnen weitere Aufgaben zuteilen.
 2 Es kann die Koordinationsstellen mit der Erhebung der Daten nach Artikel 28 der
-Agrareinfuhrverordnung vom 7. Dezember 199825 beauftragen.
+Agrareinfuhrverordnung vom 7. Dezember 199826 beauftragen.
 3 Der Leistungsauftrag wird mittels Vertrag für einen Zeitraum von höchstens vier
 
 Jahren erteilt. Es besteht kein Rechtsanspruch auf den Abschluss eines Leistungsauftrages.
@@ -478,14 +484,14 @@ Jahren erteilt. Es besteht kein Rechtsanspruch auf den Abschluss eines Leistungs
 3. Abschnitt: Verwaltungsmassnahmen
 Art. 23
 Ein GEB-Inhaber, der die Auflagen nach Artikel 6 Absatz 2 und Artikel 7 nicht einhält, kann vorbehaltlich anderer Massnahmen dazu verpflichtet werden:
-23
 24
 25
+26
 
 8
 
-Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
-936).
+Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002
+(AS 2002 936).
 SR 916.01
 SR 916.01
 
@@ -515,7 +521,8 @@ Art. 25
 Für das Jahr 1999:
 a.
 
-verteilt das Bundesamt die Zollkontingentsteilmengen für Tomaten und Salatgurken nach Massgabe des Kriteriums nach Artikel 6 Absatz 1 Buchstabe c;
+verteilt das Bundesamt die Zollkontingentsteilmengen für Tomaten und
+Salatgurken nach Massgabe des Kriteriums nach Artikel 6 Absatz 1 Buchstabe c;
 
 b.
 
@@ -540,7 +547,7 @@ Diese Verordnung tritt am 1. Januar 1999 in Kraft.
 
 Landwirtschaft
 
-Anhang 126
+Anhang 127
 (Art. 1 und 2)
 Marktordnung
 Tarifnummer
@@ -569,6 +576,10 @@ Schnittblumen
 0603.1059
 0603.1061
 0603.1069
+
+27
+
+10
 
 Warenbezeichnung
 
@@ -613,121 +624,108 @@ anders behandelt:
 – – – – – verholzend
 – – – – – andere
 
+Bereinigt durch Ziff. II der V vom 10. Jan. 2001 (AS 2001 330), Anhang Ziff. 16
+der V vom 3. Juli 2001 (AS 2001 2091) und Ziff. II der V vom 26. Juni 2002, in Kraft
+seit 1. Okt. 2002 (AS 2002 2509).
+
+Ein- und Ausfuhr von Gemüse, Obst und Gartenbauerzeugnissen
+
+Marktordnung
+Tarifnummer
+
+916.121.10
+
+Warenbezeichnung
+
 Frisches Gemüse und frisches Obst
 0702.
 Tomaten, frisch oder gekühlt:
 0702.0010/0019
 – Cherry-Tomaten (Kirschentomaten)
-26
-
-10
-
-Bereinigt durch Ziff. II der V vom 10. Jan. 2001 (AS 2001 330) und Anhang Ziff. 16 der
-V vom 3. Juli 2001, in Kraft seit 1. Jan. 2002 (AS 2001 2091).
-
-Ein- und Ausfuhr von Gemüse, Obst und Gartenbauerzeugnissen
-
-916.121.10
-
-Marktordnung
-Tarifnummer
-
-Warenbezeichnung
-
 0702.0020/0029
-0702.0030/0039
-
 – Peretti-Tomaten (längliche Form)
+0702.0030/0039
 – andere Tomaten, mit einem Durchmesser von 80 mm und mehr
 (so genannte Fleischtomaten)
+0702.0090/0099
 – andere Tomaten
+0703.
 Speisezwiebeln, Lauch und andere Gemüse der Allium-Arten, frisch oder
 gekühlt:
 – Speisezwiebeln:
+0703.1011/1019
 – – Setzzwiebeln
 – – andere Speisezwiebeln:
+0703.1020/1029
 – – – weisse Speisezwiebeln, mit grünem Rohr (Cipollotte)
+0703.1030/1039
 – – – weisse, flache Speisezwiebeln, mit einem Durchmesser von
 35 mm oder weniger
+0703.1040/1049
 – – – Wildzwiebeln (Lampagioni)
+0703.1050/1059
 – – – Speisezwiebeln mit einem Durchmesser von 70 mm oder mehr
+0703.1060/1069
 – – – Speisezwiebeln mit einem Durchmesser von weniger als 70 mm,
 rote und weisse Sorten, andere als solche der
 Nrn 0703.1030/1039
+0703.1070/1079
 – – – andere (ohne Schalotten der Nr. 0703.1080)
 – Lauch und andere Gemüse der Allium-Arten:
+0703.9010/9019
 – – langschaftiger Lauch (höchstens 1/6 der Schaftlänge grün, wenn
 geschnitten nur weiss), zum Abpacken in Verkaufsschalen
+0703.9020/9029
 – – anderer Lauch
+0704.
 Kohl, Blumenkohl, Wirsingkohl, Kohlrabi und ähnliche essbare Kohlarten der Gattung Brassica, frisch oder gekühlt:
 – Blumenkohl, einschliesslich Winterblumenkohl:
+0704.1010/1019
 – – Cimone
+0704.1020/1029
 – – Romanesco
+0704.1090/1099
 – – anderer Blumenkohl
+0704.2010/2019
 – Rosenkohl
 – andere:
+0704.9011/9019
 – – Rotkohl
+0704.9020/9029
 – – Weisskohl
+0704.9030/9039
 – – Spitzkabis
+0704.9040/9049
 – – Wirsing
+0704.9050/9059
 – – Broccoli
+0704.9060/9062
 – – Chinakohl
+0704.9063/9069
 – – Pak-Choi
+0704.9070/9079
 – – Kohlrabi
+0704.9080/9089
 – – Federkohl
+0705.
 Salate (Lactuca sativa) und Zichorien (Cichorium spp.), frisch oder
 gekühlt:
 – Salate:
 – – Kopfsalate:
+0705.1111/1119
 – – – Eisbergsalate ohne Umblatt
+0705.1120/1129
 – – – Batavia und andere Eisbergsalate
+0705.1191/1199
 – – – andere
 – – andere:
+0705.1910/1919
 – – – Lattich
 – – – Lattughino:
-– – – – Eichenlaubsalat
-– – – – Lollo rot
-– – – – anderer Lollo
-– – – – anderer
-– – – andere
-– Zichorien:
-
-0702.0090/0099
-0703.
-0703.1011/1019
-0703.1020/1029
-0703.1030/1039
-0703.1040/1049
-0703.1050/1059
-0703.1060/1069
-0703.1070/1079
-0703.9010/9019
-0703.9020/9029
-0704.
-0704.1010/1019
-0704.1020/1029
-0704.1090/1099
-0704.2010/2019
-0704.9011/9019
-0704.9020/9029
-0704.9030/9039
-0704.9040/9049
-0704.9050/9059
-0704.9060/9062
-0704.9063/9069
-0704.9070/9079
-0704.9080/9089
-0705.
-
-0705.1111/1119
-0705.1120/1129
-0705.1191/1199
-0705.1910/1919
 0705.1920/1929
+– – – – Eichenlaubsalat
 0705.1930/1939
-0705.1940/1949
-0705.1950/1959
-0705.1990/1999
+– – – – Lollo rot
 
 11
 
@@ -740,8 +738,14 @@ Tarifnummer
 
 Warenbezeichnung
 
-0705.2110/2119
+0705.1940/1949
+0705.1950/1959
+0705.1990/1999
 
+– – – – anderer Lollo
+– – – – anderer
+– – – andere
+– Zichorien:
 – – Witloof-Zichorie (Cichorium intybus var. foliosum)
 – – andere:
 – – – Endiviensalat, glatt
@@ -793,11 +797,8 @@ Andere Gemüse, frisch oder gekühlt:
 – – grüner Stangensellerie
 – – gebleichter Stangensellerie
 – – anderer
-– Spinat, Neuseelandspinat (Tetragonia)
-– andere:
-– – Kardy
-– – Fenchel
 
+0705.2110/2119
 0705.2910/2919
 0705.2920/2929
 0705.2930/2939
@@ -835,9 +836,6 @@ Andere Gemüse, frisch oder gekühlt:
 0709.4010/4019
 0709.4020/4029
 0709.4090/4099
-0709.7010/7019
-0709.9011/9019
-0709.9020/9029
 
 12
 
@@ -850,13 +848,12 @@ Tarifnummer
 
 Warenbezeichnung
 
-0709.9030/9039
-0709.9040/9049
-0709.9050/9059
-0709.9060/9069
-0709.9070/9079
-0808.
+0709.7010/7019
 
+– Spinat, Neuseelandspinat (Tetragonia)
+– andere:
+– – Kardy
+– – Fenchel
 – – Rhabarber
 – – Petersilie
 – – Zucchetti (einschliesslich Zucchettiblüten)
@@ -889,6 +886,14 @@ Transports zu Mus gewordene Früchte:
 – Brombeeren
 – Johannisbeeren, einschliesslich Cassis
 
+0709.9011/9019
+0709.9020/9029
+0709.9030/9039
+0709.9040/9049
+0709.9050/9059
+0709.9060/9069
+0709.9070/9079
+0808.
 0808.1021/1029
 0808.1031/1039
 0808.2021/2029
@@ -930,14 +935,6 @@ Broccoli, Kohlrabi, Schwarzwurzeln, Mangold, Lattich, Lauch,
 Rhabarber, Sellerie, Speisezwiebeln oder Zucchetti, auch Kartoffeln
 enthaltend
 
-Mostobst und Obsterzeugnisse
-0808.
-Äpfel, Birnen und Quitten, frisch:
-– Äpfel:
-0808.1011/1019
-– – zu Most- und Brennzwecken
-– Birnen:
-
 13
 
 916.121.10
@@ -949,6 +946,13 @@ Landwirtschaft
 
 Warenbezeichnung
 
+Mostobst und Obsterzeugnisse
+0808.
+Äpfel, Birnen und Quitten, frisch:
+– Äpfel:
+0808.1011/1019
+– – zu Most- und Brennzwecken
+– Birnen:
 ex 0808.2011/2019 – – zu Most- und Brennzwecken
 1302.
 Pflanzensäfte und -auszüge; Pektinstoffe, Pektinate und Pektate;
@@ -967,15 +971,16 @@ auch modifiziert:
 Fruchtsäfte (einschliesslich Traubenmost) oder Gemüsesäfte, nicht
 gegoren, ohne Zusatz von Alkohol, auch mit Zusatz von Zucker oder
 anderen Süssstoffen:
-– Apfelsaft
+– Apfelsaft:
+– – mit einem Brix-Wert von nicht mehr als 20:
 2009.7111/7119
-– – nicht eingedickt, in Behältnissen mit einem Fassungsvermögen
-von mehr als 3 Liter
+– – – in Behältnissen mit einem Fassungsvermögen von mehr als
+3 Liter
 2009.7121/7129
-– – nicht eingedickt, in Behältnissen mit einem Fassungsvermögen
-von nicht mehr als 3 Liter
+– – – in Behältnissen mit einem Fassungsvermögen von nicht mehr als
+3 Liter
 2009.7910/7990
-– – eingedickt
+– – anderer
 – Birnensaft:
 2009.8028/8029
 – – nicht eingedickt, in Behältnissen mit einem Fassungsvermögen
@@ -1015,11 +1020,6 @@ Kohlensäure versetzt:
 nicht mehr als 2 Liter
 – – – andere, ausgenommen Gemüsesäfte:
 – – – – ohne Zusatz von Zucker oder anderen Süssstoffen:
-2202.9051/9059
-– – – – – Kernobstsaft und kernobstsafthaltige Mischungen
-– – – Gemüsesäfte:
-2202.9071/9079
-– – – – kernobstsafthaltige Mischungen
 
 14
 
@@ -1032,13 +1032,19 @@ Tarifnummer
 
 Warenbezeichnung
 
-2206.
+2202.9051/9059
 
+– – – – – Kernobstsaft und kernobstsafthaltige Mischungen
+– – – Gemüsesäfte:
+– – – – kernobstsafthaltige Mischungen
 Andere gegorene Getränke (z.B. Apfelwein, Birnenwein, Met);
 Mischungen von gegorenen Getränken sowie Mischungen von
 gegorenen Getränken und nichtalkoholischen Getränken, anderweitig
 weder genannt noch inbegriffen:
 – Apfel und Birnenwein
+
+2202.9071/9079
+2206.
 
 2206.0011/0019
 
@@ -1048,7 +1054,7 @@ weder genannt noch inbegriffen:
 
 Landwirtschaft
 
-Anhang 227
+Anhang 228
 (Art. 1 und 9)
 Marktordnung
 Tarifnummer
@@ -1058,7 +1064,8 @@ EG-Normen im Bereich frisches Gemüse und frisches Obst
 Frisches Gemüse und frisches Obst
 0702.0010/0099
 Verordnung (EG) Nr. 790/2000 der Kommission vom
-14. April 2000 zur Festlegung der Vermarktungsnorm für Tomaten/Paradeiser (ABl. L 95 15.04.00 S. 24)
+14. April 2000 zur Festlegung der Vermarktungsnorm für
+Tomaten/Paradeiser (ABl. L 95 15.04.00 S. 24)
 Zuletzt geändert durch die Verordnung Nr. 717/2001
 (ABl. L 100 11.04.2001 S. 11)
 0703.1020/1079
@@ -1072,7 +1079,8 @@ Verordnung (EG) Nr. 2288/97 der Kommission vom
 Knoblauch (ABl. L 315 19.11.97 S. 3)
 0703.9010/9029
 Verordnung (EG) Nr. 2396/2001 der Kommission vom
-7. Dezember 2001 zur Festlegung der Vermarktungsnorm für Porree/Lauch (ABl. L 325 08.12.01 S. 11)
+7. Dezember 2001 zur Festlegung der Vermarktungsnorm für
+Porree/Lauch (ABl. L 325 08.12.01 S. 11)
 0704.1010/1099 und Verordnung (EG) Nr. 963/98 der Kommission vom
 0709.1010/1019
 7. Mai 1998 zur Festlegung der Vermarktungsnormen für Blumenkohl/Karfiol und Artischocken
@@ -1080,7 +1088,8 @@ Verordnung (EG) Nr. 2396/2001 der Kommission vom
 Zuletzt geändert durch die Verordnung Nr. 1135/2001
 (ABl. L 154 09.06.01 S. 9)
 0704.9011/9049 und Verordnung (EWG) Nr. 1591/87 der Kommission vom
-0704.2010/2019 und 5. Juni 1987 zur Festsetzung von Qualitätsnormen für Kopfkohl, Ro0709.4010/4099 und senkohl, Bleichsellerie, Spinat und Pflaumen
+0704.2010/2019 und 5. Juni 1987 zur Festsetzung von Qualitätsnormen für Kopfkohl,
+0709.4010/4099 und Rosenkohl, Bleichsellerie, Spinat und Pflaumen
 0709.7010/7019
 (ABl. L 146 06.06.87 S. 36)
 Zuletzt geändert durch die Verordnung Nr. 1135/2001
@@ -1098,19 +1107,20 @@ Zuletzt geändert durch die Verordnung Nr. 1508/2001
 (ABl. L 200 25.07.01 S. 14)
 0706.1010/1029
 Verordnung (EG) Nr. 730/1999 der Kommission vom
-7. April 1999 zur Festsetzung der Vermarktungsnorm für Möhren/Karotten (ABl. L 93 08.04.99 S. 14)
+7. April 1999 zur Festsetzung der Vermarktungsnorm für
+Möhren/Karotten (ABl. L 93 08.04.99 S. 14)
 0707.0010/0049
 Verordnung (EWG) Nr. 1677/88 der Kommission vom
 15. Juni 1988 zur Festsetzung von Qualitätsnormen für
 Gurken (ABl. L 150 16.06.88 S. 21)
 Zuletzt geändert durch die Verordnung Nr. 888/97
 (ABl. L 126 17.05.97 S. 11)
-27
+28
 
 16
 
-Fassung gemäss Ziff. II der V vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS 2002
-936).
+Fassung gemäss Ziff. II der V vom 8. März 2002, in Kraft seit 1. Juni 2002
+(AS 2002 936).
 
 Ein- und Ausfuhr von Gemüse, Obst und Gartenbauerzeugnissen
 
@@ -1129,11 +1139,14 @@ Verordnung (EG) Nr. 2561/1999 der Kommission vom
 Zuletzt geändert durch die Verordnung Nr. 532/2001
 (ABl. L 79 17.03.01 S. 21)
 Verordnung (EG) Nr. 912/2001 der Kommission vom
-10. Mai 2001 zur Festlegung der Vermarktungsnorm für Bohnen/Fisolen (ABl. L 129 11.05.01 S. 4)
+10. Mai 2001 zur Festlegung der Vermarktungsnorm für
+Bohnen/Fisolen (ABl. L 129 11.05.01 S. 4)
 Verordnung (EG) Nr. 2377/1999 der Kommission vom
-9. November 1999 zur Festsetzung der Vermarktungsnorm für Spargel (ABl. L 287 10.11.99 S. 6)
+9. November 1999 zur Festsetzung der Vermarktungsnorm für
+Spargel (ABl. L 287 10.11.99 S. 6)
 Verordnung (EWG) Nr. 1292/81 der Kommission vom
-12. Mai 1981 zur Festsetzung von Qualitätsnormen für Lauch, Auberginen und Zucchini
+12. Mai 1981 zur Festsetzung von Qualitätsnormen für Lauch,
+Auberginen und Zucchini
 (ABl. L 129 15.05.81 S. 38)
 Zuletzt geändert durch die Verordnung Nr. 1135/2001
 (ABl. L 154 09.06.01 S. 9)
@@ -1151,7 +1164,8 @@ Verordnung (EG) Nr. 831/97 der Kommission vom
 Zuletzt geändert durch die Verordnung Nr. 1167/99
 (ABl. L 141 04.06.99 S. 4)
 Verordnung (EG) Nr. 2789/1999 der Kommission vom
-22. Dezember 1999 zur Festsetzung der Vermarktungsnorm für Tafeltrauben (ABl. L 336 29.12.99 S. 13)
+22. Dezember 1999 zur Festsetzung der Vermarktungsnorm für
+Tafeltrauben (ABl. L 336 29.12.99 S. 13)
 Zuletzt geändert durch die Verordnung Nr. 716/2001
 (ABl. L 100 11.04.01 S. 9)
 Verordnung (EG) Nr. 1093/97 der Kommission vom
@@ -1165,10 +1179,11 @@ und zur Änderung der Verordnung (EG)
 Nr. 1093/97 (ABl. L 214 08.08.01 S. 21)
 Verordnung (EG) Nr. 1619/2001 der Kommission vom
 6. August 2001 zur Festlegung der Vermarktungsnorm für Äpfel und
-Birnen und zur Änderung der Verordnung (EWG) Nr. 920/89 (ABl. L
-215 09.08.01 S. 3)
+Birnen und zur Änderung der Verordnung (EWG) Nr. 920/89
+(ABl. L 215 09.08.01 S. 3)
 Verordnung (EG) Nr. 851/2000 der Kommission vom
-27. April 2000 zur Festlegung der Vermarktungsnorm für Aprikosen/Marillen (ABl. L 103 28.04.00 S. 22)
+27. April 2000 zur Festlegung der Vermarktungsnorm für
+Aprikosen/Marillen (ABl. L 103 28.04.00 S. 22)
 
 0708.2021/2099
 0709.2010/2090
@@ -1210,7 +1225,8 @@ Kirschen und Erdbeeren (ABl. L 88 31.03.87 S. 17)
 Zuletzt geändert durch die Verordnung Nr. 888/97
 (ABl. L 126 17.05.97 S. 11)
 Verordnung (EG) Nr. 2335/1999 der Kommission vom
-3. November 1999 zur Festsetzung der Vermarktungsnorm für Pfirsiche und Nektarinen (ABl. L 281 04.11.99 S. 11)
+3. November 1999 zur Festsetzung der Vermarktungsnorm für
+Pfirsiche und Nektarinen (ABl. L 281 04.11.99 S. 11)
 Verordnung (EG) Nr. 1168/1999 der Kommission vom
 3. Juni 1999 zur Festsetzung der Vermarktungsnorm für Pflaumen
 (ABl. L 141 04.06.99 S. 5)
