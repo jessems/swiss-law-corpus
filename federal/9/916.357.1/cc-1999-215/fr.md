@@ -4,8 +4,8 @@ sr: "916.357.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/215"
 title: "Ordonnance de l'OFAG du 30 mars 1999 concernant l'importation de beurre"
 lang: "fr"
-version: "2000-07-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/215/20000715/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-215-20000715-fr-pdf-a.pdf"
+version: "2000-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/215/20001001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-215-20001001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ concernant l’importation de beurre
 
 916.357.1
 
-du 30 mars 1999 (Etat le 25 juillet 2000)
+du 30 mars 1999 (Etat le 3 octobre 2000)
 
 L’Office fédéral de l’agriculture,
 vu l’art. 42, al. 1 et 3, de la loi sur l’agriculture1,
@@ -104,8 +104,8 @@ comme suit:
 ...4
 Art. 95
 Disposition transitoire
-Les 2000 tonnes de l’augmentation du contingent tarifaire 07.41 du 15 juillet 2000
-sont attribuées aux producteurs de beurre conformément à l’art. 1, al. 3.
+Les 2000 tonnes de l’augmentation du contingent tarifaire 07.41 du 18 septembre
+2000 sont attribuées aux producteurs de beurre conformément à l’art. 1, al. 3.
 Art. 10
 
 Entrée en vigueur
@@ -120,4 +120,4 @@ La présente ordonnance entre en vigueur le 1er mai 1999.
 
 RS 916.01
 Ce numéro a actuellement une nouvelle teneur.
-Nouvelle teneur selon le ch. II de l'O de l'OFAG du 6 juillet 2000 (RO 2000 1885).
+Nouvelle teneur selon le ch. II de l'O de l'OFAG du 18 sept. 2000 (RO 2000 2378).
