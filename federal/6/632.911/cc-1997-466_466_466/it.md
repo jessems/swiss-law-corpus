@@ -4,8 +4,8 @@ sr: "632.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/466_466_466"
 title: "Ordinanza del 29 gennaio 1997 concernente le aliquote di dazio preferenziali a favore dei Paesi in sviluppo (Ordinanza sulle preferenze tariffali)"
 lang: "it"
-version: "2004-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/466_466_466/20041201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-466_466_466-20041201-it-pdf-a.pdf"
+version: "2005-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/466_466_466/20050201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-466_466_466-20050201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ a favore dei Paesi in sviluppo
 632.911
 
 (Ordinanza sulle preferenze tariffali)
-del 29 gennaio 1997 (Stato 30 novembre 2004)
+del 29 gennaio 1997 (Stato 1° febbraio 2005)
 
 Il Consiglio federale svizzero,
 visto il decreto del 9 ottobre 1981 sulle preferenze tariffali1,
@@ -28,14 +28,11 @@ Oggetto e campo di applicazione
 1 Per i prodotti originari provenienti da Paesi in sviluppo giusta l’allegato 2 vengono
 
 applicate le aliquote di dazio preferenziali giusta l’allegato 1.
-2 Ai
+2 Ai prodotti dei Paesi in sviluppo meno progrediti menzionati nell’allegato 2, par-
 
-prodotti dei Paesi in sviluppo meno progrediti menzionati nell’allegato 2,
-parte 2 (PMP), si applicano le aliquote di dazio preferenziali di cui nell’allegato 3.
-Se per determinate voci di tariffa le aliquote dell’allegato 1 sono superiori a quelle
-dell’allegato 3, per la corrispondente voce di tariffa sussiste l’attuale preferenza
-fissata nell’allegato 1.2
-
+te 2 (LDC, Least Developed Countries), si applicano le aliquote di dazio preferenziali di cui nell’allegato 3. Se per determinate voci di tariffa le aliquote dell’allegato 1
+sono superiori a quelle dell’allegato 3, per la corrispondente voce di tariffa sussiste
+l’attuale preferenza fissata nell’allegato 1.2
 3 ...3
 
 Art. 24
@@ -53,7 +50,7 @@ RU 1997 466
 RS 632.91
 2
 Introdotto dal n. I dell’O del 27 giu. 2001 (RU 2001 2387). Nuovo testo giusta il n. I
-dell’O del 5 mar. 2004 (RU 2004 1427).
+dell’O del 22 dic. 2004, in vigore dal 1° feb. 2005 (RU 2005 581).
 3
 Introdotto dal n. I dell’O del 27 giu. 2001 (RU 2001 2387). Abrogato dal n. I
 dell’O del 5 mar. 2004 (RU 2004 1427).
@@ -70,45 +67,40 @@ Voce di tariffa5
 
 Designazione della merce
 
-Quantità in
-tonnellate
-(peso netto) per
-anno civile
-
-Limitazione
-
 1701.1100
 
-Zucchero di canna greggio
+Zucchero di canna
+7000
+greggio
+Semi di soia, arachidi, 4000
+copra, semi di girasole
 
-70006
+1201,1202,
+1203,1206
 
-1201, 1202,
-1203, 1206
+ex 1507,1508,
+1512,1513
 
-Semi di soia, arachidi, copra, 4000
-semi di girasole
+Quantità in tonnella- Limitazione
+te (peso netto) per
+anno civile
 
-ex 1507,
-ex 1508,
-ex 1512,
-ex 1513
+Olio di soia, olio di
+1000
+arachidi, olio di girasole, olio di cocco
 
-Olio di soia, olio di arachidi, 1000
-olio di girasole, olio di cocco
-
-solo a uso commestibile, non
-per raffinazione
-solo dai Paesi meno progrediti
-(allegato 2, parte 2); solo a uso
-commestibile, grezzo o dopo
-lavorazione destinato alla
+solo a uso commestibile, non per
+raffinazione
+solo dai LDC (allegato 2, parte 2);
+solo a uso commestibile, grezzo o
+dopo lavorazione destinato alla
 vendita al dettaglio, in caso di
-trasformazione solo fabbricazione di olio a uso commestibile in imballaggi di vendita
-singoli fino a 5 litri
-fino a 5 litri solo dai Paesi meno progrediti (allegato 2,
-parte 2); solo a uso commestibile in imballaggi di vendita
-singoli fino a 5 litri
+trasformazione solo fabbricazione di
+olio a uso commestibile in imballaggi di vendita singoli fino a 5 litri
+fino a 5 litri solo dai LDC (allegato
+2, parte 2); solo a uso commestibile
+in imballaggi di vendita singoli fino
+a 5 litri. 6
 
 2 Se la situazione di mercato lo esige e dopo aver sentito il Dipartimento federale
 
@@ -139,6 +131,7 @@ Sdoganamento all’importazione
 
 Per lo sdoganamento all’importazione valgono le disposizioni procedurali della
 legislazione doganale.
+
 5
 6
 7
@@ -146,8 +139,8 @@ legislazione doganale.
 2
 
 RS 632.10 allegato
-Nuovo testo giusta il n. I dell’O del 31 gen. 2001, in vigore dal 1° apr. 2001
-(RU 2001 720).
+Nuovo testo giusta il n. I dell’O del 22 dic. 2004, in vigore dal 1° feb. 2005
+(RU 2005 581).
 Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997. Di detta
 modificazione è stato tenuto conto in tutto il presente testo.
 
@@ -174,7 +167,7 @@ dell’agricoltura e il Segretariato di Stato dell’economia stabiliscono crite
 3 Se le preferenze tariffali sono sospese in virtù del capoverso 1, l’aliquota preferen-
 
 ziale applicabile ai Paesi in sviluppo menzionati nell’allegato 2 si applica per la
-durata della sospensione a tutti i PMP per quanto concerne le linee tariffali interessate.
+durata della sospensione a tutti i LDC10 per quanto concerne le linee tariffali interessate.
 4 Nell’ambito del suo rapporto sulle misure tariffali il Consiglio federale presenta
 
 all’Assemblea federale un rendiconto delle misure prese in virtù del capoverso 1.
@@ -185,18 +178,18 @@ amministrativa
 
 1 Per le regole d’origine, l’assistenza amministrativa e la cooperazione amministra-
 
-tiva vale l’ordinanza del 17 aprile 199610 sulle regole d’origine.
+tiva vale l’ordinanza del 17 aprile 199611 sulle regole d’origine.
 2 Il Dipartimento federale dell’economia può sospendere tutte le preferenze tariffali
 
 concesse a un Paese beneficiario se tale Paese non fornisce la collaborazione amministrativa in materia di controllo delle prove dell’origine e di lotta contro le pratiche
-fraudolente prevista dall’ordinanza del 17 aprile 1996 sulle regole d’origine.11
+fraudolente prevista dall’ordinanza del 17 aprile 1996 sulle regole d’origine.12
 Art. 7
 
 Abrogazione e modifica del diritto vigente
 
-1. L’ordinanza del 26 maggio 198212 concernente le aliquote di dazio preferenziali a
+1. L’ordinanza del 26 maggio 198213 concernente le aliquote di dazio preferenziali a
 favore dei Paesi in sviluppo è abrogata.
-2. L’ordinanza del 18 ottobre 199513 concernente i contributi all’esportazione di
+2. L’ordinanza del 18 ottobre 199514 concernente i contributi all’esportazione di
 prodotti agricoli trasformati è modificata come segue:
 Art. 1 cpv. 2
 ...
@@ -207,14 +200,17 @@ Art. 1 cpv. 2
 11
 12
 13
+14
 
 Introdotto dal n. I dell’O del 27 giu. 2001, in vigore dal 1° gen. 2002 (RU 2001 2387).
 RS 632.91
+Nuova espr. giusta il n. I dell’O del 22 dic. 2004, in vigore dal 1° feb. 2005
+(RU 2005 581). Di detta modificazione è stato tenuto conto in tutto il presente testo.
 RS 946.39
 Introdotto dal n. I dell’O del 27 giu. 2001, in vigore dal 1° gen. 2002 (RU 2001 2387).
 [RU 1982 1050, 1987 279, 1992 1594, 1993 18 art. 5 n. 2 1482 art. 5 n. 2 2272 art. 5 n. 2,
 1995 2742 4932 art. 3 n. 11 5457]
-RS 632.111.723. Le modificazioni qui appresso sono inserite nell’O menzionata.
+[RU 1995 4817, 1996 963, 1998 1566 2305, 1999 1517 1655 3579. RU 2005 533 art. 21]
 
 3
 
@@ -223,13 +219,13 @@ Art. 8
 
 Ordinamento tariffale a favore dei Paesi in sviluppo
 
-Entrata in vigore14
+Entrata in vigore15
 
 1 La presente ordinanza entra in vigore il 1° marzo 1997.
-2 ...15
+2 ...16
 
-14
 15
+16
 
 4
 
@@ -237,26 +233,1988 @@ Nuovo testo giusta il n. I dell’O del 31 gen. 2001, in vigore dal 1° apr. 200
 (RU 2001 720).
 Abrogato dal n. I dell’O del 31 gen. 2001 (RU 2001 720).
 
+632.911
+
 Ordinanza sulle preferenze tariffali
 
-632.911
-Allegato 116
+Allegato 117
 
-16
+Elenco delle preferenze per merci provenienti da Paesi
+in sviluppo
+Voce di tariffa
 
-Questo all. (e le sue modificazioni) non è pubblicato nella RS. Per il suo testo,
-vedi RU 1997 469, 1998 1592 art. 4, 1999 314 art 7, 1514 art. 4, 3582 art. 1, 2001 2091
-all. n. 12, 2003 529 allegato n. 5. Le aliquote menzionate figurano parimente nella Tariffa
-delle dogane svizzere che può essere ottenuta presso la Direzione generale delle dogane,
-3003 Berna o presso l’UFCL, Distribuzioni pubblicazioni, 3003 Berna.
+0101. 1011
+1021
+9011/9021
+9091
+9095
+0102. 1010
+9011
+9091
+0103. 1010
+9110/9120
+9210/9220
+0104. 1010/1020
+2010/2020
+
+Aliquota di dazio preferenziale
+applicabile
+
+Aliquota normale
+meno
+
+Fr./pezzo
+
+Fr./pezzo
+
+esente
+LDC18: esente
+LDC: esente
+esente
+LDC: esente
+esente
+LDC: esente
+
+Fr./100 kg peso lordo
+
+0105. 9200/9300
+9900
+0106. 3910
+0201. 1011, 1091
+2011, 2091
+3011, 3091
+0202. 1011, 1091
+2011, 2091
+3011, 3091
+0203. 1110
+1191
+1210
+1291
+1910
+1981
+2110
+2191
+2210
+2291
+2910
+2981
+0204. 1010, 2110
+17
+18
+
+10.00
+10.00
+33.00
+10.00
+5.00
+3.00
+Fr./100 kg peso lordo
+
+LDC: esente
+esente
+LDC: esente
+9.00
+9.00
+9.00
+9.00
+9.00
+9.00
+esente
+esente
+esente
+esente
+esente
+esente
+
+13.00
+10.00
+10.00
+13.00
+10.00
+10.00
+10.00
+
+Nuovo testo giusta il n. II cpv. 1 dell’O del 22 dic. 2004, in vigore dal 1° feb. 2005
+(RU 2005 581).
+LDC = Least Developed Countries (Paesi in sviluppo meno progrediti)
 
 5
 
 632.911
 
+Voce di tariffa
+
 Ordinamento tariffale a favore dei Paesi in sviluppo
 
-Allegato 217
+Aliquota di dazio preferenziale
+applicabile
+
+2210, 2310
+3010, 4110
+4210, 4310
+5010
+0205. 0010
+0206. 1011, 1021
+1091
+2110, 2210
+2910
+3010
+3091
+4110
+4191
+4910
+4991
+8010
+9010
+0207. 1110
+1210
+1311, 1321
+1481, 1491
+2410, 2510
+2611, 2621
+2781
+2791
+3211, 3291
+3311, 3391
+3400
+3511, 3591
+3610
+3691
+0208. 1000/2000
+3000/5000
+9010
+9080
+0209. 0011, 0020
+0210. 1110
+1191
+1210
+1291
+1910
+1991
+2010
+9100/9912
+9920
+9931, 9941
+9951, 9961
+9971, 9981
+9990
+0301. 1000
+9200/9910
+0302. 1900, 6600
+
+6
+
+esente
+esente
+esente
+
+LDC: esente
+esente
+LDC: esente
+esente
+esente
+esente
+LDC: esente
+esente
+LDC: esente
+esente
+LDC: esente
+LDC: esente
+
+LDC: esente
+esente
+esente
+esente
+
+Aliquota normale
+meno
+
+10.00
+10.00
+10.00
+9.00
+9.00
+9.00
+9.00
+40.00
+40.00
+10.00
+30.00
+30.00
+9.00
+10.00
+LDC: 30.00 / altri: 6.00
+LDC: 30.00 / altri: 15.00
+LDC: 30.00
+LDC: 30.00 / altri: 15.00
+LDC: 30.00 / altri: 6.00
+LDC: 30.00
+LDC: 30.00 / altri: 15.00
+30.00
+LDC: 30.00 / altri: 6.00
+LDC: 30.00 / altri: 15.00
+altri: 22.50
+LDC: 30.00
+30.00
+altri: 15.00
+
+75.00
+LDC: 75.00
+75.00
+LDC: 75.00
+LDC: 30.00
+LDC: 30.00
+LDC: 30.00
+
+632.911
+
+Ordinanza sulle preferenze tariffali
+
+Voce di tariffa
+
+Aliquota di dazio preferenziale
+applicabile
+
+6910, 7000
+0303. 2900, 7600
+7910, 8000
+0304. 1020
+2010/2020
+0305. 2000
+3010, 4910
+5910, 6910
+0402. 2111
+9110
+0403. 1010/1020
+9031, 9041
+9049, 9061
+9072/9079
+0405. 2011, 2091
+0406. 1010
+1020
+1090
+2010/2090
+3090
+0407. 0010
+0408. 1110, 1910
+9110
+9910
+0409. 0000
+0503. 0020/0090
+0504. 0039
+0507. 1000
+0508. 0091
+0511. 1010
+0601. 1010
+1090/2099
+0602. 1000
+2011/4010
+4091/4099
+9011/9019
+9091
+9099
+
+esente
+LDC: esente
+esente
+esente
+LDC: esente
+LDC: esente
+LDC: esente
+LDC: esente / altri:23
+LDC: esente
+
+0603. 1031, 1041
+
+esente
+
+19
+20
+21
+22
+23
+
+Aliquota normale
+meno
+
+esente
+esente
+esente
+esente
+esente
+19
+20
+20
+
+25.00
+5.00
+esente + em21
+esente + em
+esente + em
+esente + em
+esente + em
+
+LDC: esente
+LDC: esente
+LDC: esente
+LDC: esente
+
+6.00
+8.00
+10.00
+16.00
+16.00
+altri: 3.00
+altri: 16.00
+altri: 8.00
+
+22
+
+esente
+esente
+esente
+10.00
+altri: 17.00
+
+altri: 20.00
+altri: 15.00
+
+ex 0305.2000: di pesci di mare, anguille e salmoni = esente
+ex 0305.3010, 4910, 5910, 6910: di anguille e salmoni = esente
+elemento mobile
+0409.0000: miele d’acacia = aliquota normale meno Fr. 30.00; altri, in vasi di ceramica
+fino a 1 kg = Fr. 19.00; altri = Fr. 38.00
+0602.9091: piante da ornamento = Fr. 2.00; altri = Fr. 15.00
+
+7
+
+632.911
+
+Voce di tariffa
+
+Ordinamento tariffale a favore dei Paesi in sviluppo
+
+Aliquota di dazio preferenziale
+applicabile
+
+1051/1059
+1071
+1091/1099
+9090
+0604. 1090, 9119
+9990
+0701. 1010
+9010
+0702. 0010
+0011
+0020
+0021
+0030
+0031
+0090
+0091
+0703. 1011/1013
+1020/1021
+1030/1031
+1040/1041
+1050/1051
+1060/1061
+1070/1071
+1080
+9010/9011
+9020/9021
+9090
+0704. 1010/1011
+1020/1021
+1090/1091
+2010/2011
+9011/9018
+9020/9021
+9030/9031
+9040/9041
+9050/9051
+9060/9061
+9063/9064
+9070/9071
+9080/9081
+9090
+0705. 1111/1118
+1120/1121
+1191/1198
+1910/1911
+1920/1921
+1930/1931
+1940/1941
+1950/1951
+1990/1991
+2110/2111
+2910/2911
+
+8
+
+LDC: esente / altri: 20.00
+LDC: esente
+LDC: esente
+esente
+esente
+esente
+esente
+LDC: esente
+esente
+LDC: esente
+esente
+LDC: esente
+esente
+LDC: esente
+esente
+LDC: esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+LDC: esente / altri: 5.00
+LDC: esente / altri: 5.00
+LDC: esente
+esente
+esente
+esente
+LDC: esente / altri: 5.00
+esente
+esente
+esente
+esente
+esente
+LDC: esente / altri: 5.00
+LDC: esente / altri: 5.00
+LDC: esente / altri: 5.00
+LDC: esente / altri: 5.00
+LDC: esente / altri: 5.00
+LDC: esente / altri: 3.50
+LDC: esente / altri: 3.50
+LDC: esente / altri: 5.00
+LDC: esente / altri: 5.00
+LDC: esente / altri: 5.00
+LDC: esente / altri: 5.00
+LDC: esente / altri: 5.00
+LDC: esente / altri: 5.00
+LDC: esente / altri: 5.00
+LDC: esente / altri: 3.50
+LDC: esente
+
+Aliquota normale
+meno
+
+altri: 3.00
+
+altri: 5.00
+
+632.911
+
+Ordinanza sulle preferenze tariffali
+
+Voce di tariffa
+
+Aliquota di dazio preferenziale
+applicabile
+
+2920/2921
+2930/2931
+2940/2941
+2950/2951
+2960/2961
+2970/2971
+2990
+0706. 1010/1011
+1020/1021
+1030/1031
+9011/9018
+9021/9028
+9030/9031
+9040/9041
+9050/9051
+9060/9061
+9090
+0707. 0010/0011
+0020/0021
+0708. 1010
+1011
+1020
+1021
+2010/2028
+2031/2038
+2041/2048
+2091/2098
+9010
+9080
+9081
+9090
+0709. 1010
+1011
+2090
+3010
+3011
+4010/4011
+4020/4021
+4090/4091
+5100/5900
+6011
+6012
+7010/7011
+7090
+9011/9018
+9020/9021
+9030/9031
+9040/9041
+9050/9051
+9060/9061
+9070/9071
+9080, 9099
+0710. 1010, 2110
+
+LDC: esente
+LDC: esente
+LDC: esente
+LDC: esente
+LDC: esente
+LDC: esente
+LDC: esente
+LDC: esente / altri: 2.00
+LDC: esente / altri: 2.00
+LDC: esente / altri: 2.00
+LDC: esente / altri: 2.00
+LDC: esente / altri: 3.50
+LDC: esente / altri: 5.00
+LDC: esente / altri: 5.00
+LDC: esente / altri: 5.00
+LDC: esente / altri: 5.00
+LDC: esente / altri: 5.00
+LDC: esente / altri: 5.00
+LDC: esente / altri: 5.00
+esente
+LDC: esente / altri: 5.00
+esente
+LDC: esente / altri: 5.00
+esente
+esente
+esente
+esente
+esente
+LDC: esente / altri: 5.00
+esente
+esente
+LDC: esente / altri: 5.00
+LDC: esente
+esente
+LDC: esente / altri: 5.00
+LDC: esente / altri: 5.00
+LDC: esente / altri: 5.00
+LDC: esente / altri: 5.00
+LDC: esente
+esente
+LDC: esente
+LDC: esente / altri: 5.00
+LDC: esente
+LDC: esente
+LDC: esente
+LDC: esente
+LDC: esente / altri: 5.00
+LDC: esente / altri: 5.00
+LDC: esente
+LDC: esente
+LDC: esente
+LDC: esente
+
+Aliquota normale
+meno
+
+10.00
+
+altri: 3.50
+
+altri: 5.00
+
+altri: 5.00
+
+9
+
+632.911
+
+Voce di tariffa
+
+Ordinamento tariffale a favore dei Paesi in sviluppo
+
+Aliquota di dazio preferenziale
+applicabile
+
+2210/2291
+2900/3011
+3090
+4000
+8011, 8090
+9011, 9021
+9090
+0711. 2000
+4000/9090
+0712. 2000
+9021
+9081/9089
+0713. 1011/1013
+1019
+1091/1092
+1099
+2091/2092
+2099
+3191/3192
+3199
+3211/3213
+3219
+3291/3292
+3299
+3311/3313
+3391/3392
+3399
+3911/3913
+3991/3992
+3999
+4091/4092
+5091/5092
+5099
+9091/9092
+9099
+0714. 1010/9090
+0801. 1100/1900
+0802. 2110/2120
+2190
+2210/2220
+2290
+3190, 3290
+9010/9090
+0803. 0000
+24
+25
+
+10
+
+Aliquota normale
+meno
+
+LDC: esente
+LDC: esente
+LDC: esente
+esente + em
+LDC: esente
+LDC: esente
+LDC: esente
+LDC: esente
+LDC: esente
+24
+
+24
+
+LDC: esente
+LDC: esente / altri: 25
+
+altri: 10.00
+altri:25
+LDC: 0.90
+
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+
+LDC: 4.50
+LDC: 4.50
+LDC: 4.50
+LDC: 0.90
+LDC: 4.50
+LDC: 0.90
+LDC: 4.50
+LDC: 0.90
+LDC: 4.50
+LDC: 4.50
+LDC: 4.50
+LDC: 4.50
+0.75
+
+esente
+LDC: esente
+LDC: esente
+esente
+esente
+
+LDC: 12.00
+LDC: 12.00
+
+LDC: esente
+
+0712.2000: dalla Cina = aliquota normale meno 50 %; dagli altri Paesi in sviluppo =
+esente
+ex 0712.9081/9089: aglio e pomodori, non mescolati: dalla Cina = aliquota normale
+meno 50 %; dagli altri Paesi in sviluppo = esente
+
+632.911
+
+Ordinanza sulle preferenze tariffali
+
+Voce di tariffa
+
+Aliquota di dazio preferenziale
+applicabile
+
+0804. 1000
+2020/5000
+0805. 1000/2000
+4000, 9000
+0806. 1011/1012
+1021
+0807. 1100/1900
+0808. 1011
+1021/1022
+1031/1032
+2011
+2021/2022
+2031/2032
+0809. 1011/1018
+1091/1098
+2010/2011
+3010/3020
+4012/4013
+4015/4093
+4095
+0810. 1010/1011
+2010/2011
+2020/2021
+2030/3011
+3020
+5000/9099
+0811. 1000
+2010
+2090
+9010
+9029/9090
+0812. 1000
+9010
+9080
+0813. 1000
+3000/4011
+4020
+4081
+4092
+4099
+5012
+5019
+5021
+26
+27
+28
+29
+30
+
+esente
+esente
+LDC: esente
+esente
+LDC: esente
+LDC: esente
+esente
+esente
+esente
+LDC: esente / altri: 2.50
+esente
+esente
+LDC: esente / altri: 2.50
+esente
+esente
+esente
+LDC: esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+LDC: esente
+LDC: esente
+LDC: esente
+esente
+esente
+LDC: esente
+esente
+LDC: esente
+LDC: esente
+LDC: esente
+LDC: esente
+LDC: esente
+LDC: esente
+
+Aliquota normale
+meno
+
+altri: 5.00
+
+altri: 22.50
+altri: 8.00
+altri: 22.50
+
+altri: 26
+altri: 50%
+LDC: 12.00 / altri:27
+LDC: 40.00 / altri:28
+altri:28
+LDC: 6.00 / altri:29
+altri:29
+LDC: 12.00 / altri:30
+
+0812.9080 fragole = aliquota normale meno Fr. 2.00; altri = aliquota normale meno
+Fr. 5.00
+ex 0813.4081: frutta tropicale = aliquota normale meno Fr. 2.00
+ex 0813.4092/4099: frutta tropicale = aliquota normale meno Fr. 8.00
+ex 0813.5012/5019: frutta tropicale = aliquota normale meno Fr. 1.00
+ex 0813.5021/5029: frutta tropicale = aliquota normale meno Fr. 2.00
+
+11
+
+632.911
+
+Voce di tariffa
+
+5029
+5089, 5099
+0901. 1200/2200
+9020
+0904. 1200, 2090
+0906. 2000
+0908. 1090, 2090
+3090
+0909. 1000/
+0910.9900
+1001. 1090
+1006. 1010/1020
+2010/2020
+3010/3020
+3090
+4010
+4020
+4090
+1007. 0090
+1102. 3029
+1103. 1931/1932
+1104. 3099
+1105. 1011
+2011
+1106. 1090
+2010
+3010
+1107. 1019, 2019
+1108. 1110/1120
+1190
+1210/1220
+1290
+1310/1320
+1390
+1410/1420
+1490
+1911/1912
+1919
+1991/1992
+1999
+2010/2020
+2090
+1201. 0099
+1202. 1099, 2099
+
+31
+32
+
+12
+
+Ordinamento tariffale a favore dei Paesi in sviluppo
+
+Aliquota di dazio preferenziale
+applicabile
+
+Aliquota normale
+meno
+
+LDC: esente
+LDC: esente
+46.75
+15.40
+esente
+esente
+esente
+esente
+
+altri:30
+
+esente
+esente
+
+esente
+
+0.60
+0.60
+3.00
+3.00
+
+31
+
+esente
+esente
+esente
+0.50
+esente
+LDC: esente
+LDC: esente
+esente
+
+1.00
+
+32
+
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+
+LDC: 10.00 / altri: 5.00
+LDC: 10.00 / altri: 5.00
+LDC: 6.00 / altri: 3.00
+LDC: 10.00 / altri: 6.00
+LDC: 6.00 / altri: 3.00
+LDC: 10.00 / altri: 5.00
+LDC: 10.00 / altri: 5.00
+
+ex 1006.4020: non denaturato = aliquota normale meno Fr. 3.00
+ex 1106.3010: farina di banane = aliquota normale meno Fr. 4.50
+
+632.911
+
+Ordinanza sulle preferenze tariffali
+
+Voce di tariffa
+
+Aliquota di dazio preferenziale
+applicabile
+
+1203. 0090
+1204. 0099
+1205. 1031/1039
+1061/1069
+9031/9039
+9061/9069
+1206. 0031/0039
+0061/0069
+1207. 1091/1099
+2091/2099
+3091/3099
+4091/4099
+5091/5099
+6091/6099
+9118/9119
+9927/9929
+9998/9999
+1208. 1090
+9010
+9090
+1209. 1010
+2970
+9911/9919
+1212. 2010
+1404. 2090
+1501. 0018/0019
+0028/0029
+1502. 0091/0099
+1504. 1098/1099
+2091/2099
+3091/3099
+1505. 0011
+0091
+0099
+1506. 0091/0099
+1508. 1090
+9018/9019
+9098/9099
+
+33
+
+34
+
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+LDC: esente
+
+Aliquota normale
+meno
+
+0.50
+LDC: 0.50
+LDC: 0.50
+0.50
+
+esente
+33
+33
+33
+33
+33
+33
+
+esente
+
+1.00
+10.00
+
+34
+33
+33
+33
+
+ex 1501.0018/0019, 0028/0029; ex 1502.0091/0099; ex 1504.1098/1099; 2091/2099,
+3091/3099; ex 1508.1090, 9018/9019, 9098/9099; ex 1509.1091/1099, 9091/9099;
+ex 1510.0091/0099; ex 1511.1090, 9018/9019, 9098/9099; ex 1512.1190, 1918/1919,
+1998/1999, 2190, 2991/2999; ex 1513.1190, 1918/1919, 1998/1999, 2190, 2918/2919,
+2998/2999; ex 1514.1190, 1991, 1999, 9190, 9991, 9999; ex 1515.2190, 2991/2999,
+3091/3099, 4091/4099, 5019, 5091/5099, 9013/9019, 9028/9029, 9098/9099;
+ex 1516.1091/1099, 2092/2098; ex 1518.0019: per usi tecnici = esente
+ex 1506.0091/0099: olio di piede di bue, grassi e oli di ossa, per usi tecnici = esente
+
+13
+
+632.911
+
+Voce di tariffa
+
+Ordinamento tariffale a favore dei Paesi in sviluppo
+
+Aliquota di dazio preferenziale
+applicabile
+
+1509. 1091/1099
+9091/9099
+1510. 0091/0099
+1511. 1090
+9018/9019
+9098/9099
+1512. 1190
+1918/1919
+1998/1999
+2190
+2991/2999
+1513. 1190
+1918/1919
+1998/1999
+2190
+2918/2919
+2998/2999
+1514. 1190, 1991
+1999, 9190
+9991, 9999
+1515. 2190
+2991/2999
+3091/3099
+4091/4099
+5019
+5091/5099
+9013/9019
+9028/9029
+9098/9099
+1516. 1091/1099
+2092/2098
+1517. 1062, 1067
+1072, 1077
+1082, 1087
+1092, 1097
+9062, 9067
+1518. 0011
+0019
+0081
+0089/0092
+0093
+0097
+1520. 0000
+1521. 9020
+1601. 0011
+0021, 0031
+0049
+
+14
+
+Aliquota normale
+meno
+
+33
+33
+33
+33
+33
+33
+33
+33
+33
+33
+33
+33
+33
+33
+33
+33
+33
+33
+33
+33
+33
+33
+33
+33
+33
+33
+33
+33
+33
+33
+33
+
+esente + em
+esente + em
+esente + em
+esente + em
+esente + em
+33
+
+esente
+esente
+esente
+esente
+LDC: esente
+
+2.00
+5.00
+40.00
+
+LDC: 60.00
+LDC: 75.00 / altri: 15.00
+altri: 15.00
+
+632.911
+
+Ordinanza sulle preferenze tariffali
+
+Voce di tariffa
+
+Aliquota di dazio preferenziale
+applicabile
+
+1602. 1010
+2010
+2071
+2089
+3110, 3210
+3910
+4111
+4191, 4210
+4910
+5011
+5091, 9011
+9089
+1604. 1290, 1390
+1490, 1590
+1690, 1999
+2090
+1701. 1100/1200
+9999
+1702. 1100/2010
+3029/3032
+3038/3048
+4019/4029
+5000
+6010/6021
+6028
+9019
+9022/9028
+9031/9038
+1703. 1010/9010
+9099
+1704. 1010/9031
+9032
+1704. 9041/9093
+1802. 0010
+1802. 0090/
+1805.0000
+1806. 1010/9069
+1901. 1011/9096
+9099
+1902. 1110/4090
+1903. 0000
+1904. 1010/9010
+9020
+9090
+
+35
+
+esente
+LDC: esente
+
+LDC: esente
+esente
+esente
+esente
+esente
+
+Aliquota normale
+meno
+
+LDC: 85.00 / altri:42.50
+LDC: 120.00
+LDC: 50.00 / altri: 25.00
+LDC: 50.00 / altri: 25.00
+LDC: 65.00 / altri: 52.00
+LDC: 50.00
+LDC: 50.00
+LDC: 40.00
+LDC: 50.00
+
+22.00
+
+35
+
+LDC: esente
+LDC: esente
+LDC: esente
+LDC: esente
+esente
+LDC: esente
+LDC: esente
+LDC: esente
+esente
+LDC: esente
+LDC: esente
+LDC: esente
+esente + em
+esente
+esente + em
+0.88
+esente
+esente + em
+esente + em
+esente
+esente + em
+esente
+esente + em
+esente
+esente + em
+
+ex 1701.9999: zucchero cristallizzato, non lavorato = aliquota normale meno Fr. 22.00
+
+15
+
+632.911
+
+Voce di tariffa
+
+Ordinamento tariffale a favore dei Paesi in sviluppo
+
+Aliquota di dazio preferenziale
+applicabile
+
+1905. 1010/4029
+9025/9039
+9040
+9071/9089
+2001. 9011
+9019
+9020
+9031, 9091
+9092
+9098
+2002. 1010/1020
+9010
+9029
+2003. 1000, 9000
+2004. 1012
+1013
+1014, 1092
+1093
+1094
+9011
+9013
+9018/9028
+9039
+9041
+9043
+9049/9051
+9069
+2005. 1000
+2021/2022
+2092/2093
+5110/5190
+6010
+6090
+9010/9021
+9040/9051
+2006. 0010
+0020
+0080
+2007. 1000
+9110/9120
+9911
+9919
+36
+37
+
+38
+39
+
+16
+
+esente + em
+esente + em
+esente
+esente + em
+esente
+LDC: esente
+esente + em
+LDC: esente
+LDC: esente
+LDC: esente / altri:36
+LDC: esente
+LDC: esente
+LDC: esente
+esente + em
+LDC: esente
+esente + em
+LDC: esente
+esente + em
+LDC: esente
+esente + em
+LDC: esente
+LDC: esente
+esente + em
+LDC: esente
+LDC: esente
+LDC: esente
+LDC: esente
+LDC: esente
+LDC: esente
+LDC: esente
+LDC: esente
+LDC: esente
+LDC: esente
+esente
+LDC: esente
+LDC: esente / altri:38
+LDC: esente / altri:39
+LDC: esente
+esente
+LDC: esente
+
+Aliquota normale
+meno
+
+37
+
+30 %
+
+altri: 30 %
+
+ex 2001.9098: capperi, in recipienti non eccedenti 5 kg = esente
+ex 2002.9010: polpe, puré e concentrati di pomodori, in recipienti ermeticamente chiusi,
+il cui tenore in estratto secco è di 25 % in peso o più, composti di pomodori e acqua,
+anche con aggiunta di sale o di altre sostanze di conservazione o di condimento; polpe,
+puré o concentrati di pomodori, in recipienti non ermeticamente chiusi = aliquota
+normale meno 30 %
+ex 2006.0080; ex 2007.9929: ananassi = esente
+ex 2007.1000: ananassi e frutta tropicale = esente
+
+632.911
+
+Ordinanza sulle preferenze tariffali
+
+Voce di tariffa
+
+Aliquota di dazio preferenziale
+applicabile
+
+9921
+9929
+2008. 1190/1910
+1990
+2000
+3010
+3090/8000
+9100/9211
+9299
+9911
+9919
+9991
+9996
+9997
+9998
+9999
+2009. 1110/1940
+2110
+2120, 2920
+3119
+3120
+3919
+3920
+4110/4920
+5000
+6111, 6122
+6910
+7111, 7121
+7910
+8010/8028
+8031, 8041
+8081
+8089
+8098
+8099
+9011, 9029
+9031, 9041
+9051
+9061
+9069
+9071, 9081
+9098
+9099
+2101. 1100
+1211
+1219
+1291
+40
+41
+42
+43
+
+esente
+LDC: esente / altri:38
+esente
+LDC: esente
+esente
+LDC: esente
+LDC: esente
+esente
+LDC: esente
+esente
+LDC: esente / altri:40
+LDC: esente
+esente
+LDC: esente
+esente + em
+LDC: esente
+LDC: esente
+LDC: esente
+LDC: esente
+LDC: esente / altri:41
+LDC: esente
+LDC: esente / altri:41
+LDC: esente
+esente
+LDC: esente
+LDC: esente
+LDC: esente / altri: 50.00
+LDC: esente
+LDC: esente
+LDC: esente
+LDC: esente
+esente
+LDC: esente / altri:42
+esente
+LDC: esente / altri:42
+LDC: esente
+LDC: esente
+LDC: esente
+esente
+LDC: esente / altri:43
+LDC: esente
+esente
+LDC: esente / altri:43
+LDC: esente / altri: 127.50
+esente + em
+LDC: esente / altri 127.50
+esente + em
+
+Aliquota normale
+meno
+
+altri: 7.50
+altri: 12.50
+
+altri: 14.00
+altri: 14.00
+
+altri:43
+altri:43
+
+ex 2008.9919: banane = esente
+ex 2009.3119, 3919: succo di limone, chiarificato, per usi tecnici = esente
+ex 2009.8089, 8099: succo di datteri = esente
+ex 2009.9069, 9099: a base di ananassi = aliquota normale meno 40 %, a base di datteri
+= esente
+
+17
+
+632.911
+
+Voce di tariffa
+
+Ordinamento tariffale a favore dei Paesi in sviluppo
+
+Aliquota di dazio preferenziale
+applicabile
+
+1299
+2011
+2019
+2091
+2099/3000
+2102. 1091
+1099
+2011
+2019
+2021
+2029/3000
+2103. 1000/2000
+3011
+3018/9000
+2104. 1000
+2000
+2105. 0010/0053
+2106. 1011
+1019/9010
+2106. 9021/9023
+9024
+9029/9030
+9040
+9050/9096
+9099
+2201. 1000
+2202. 1000
+9018, 9021
+9031, 9051
+9069, 9071
+9089
+9090
+2203. 0010/0039
+2204. 2150
+2941/2942
+2950
+3000
+2205. 1020, 9020
+2206. 0011, 0020
+0090
+2207. 1000/2000
+2208. 2011
+2021
+4010/4020
+5019
+6010/9010
+44
+45
+
+18
+
+Aliquota normale
+meno
+
+esente
+esente + em
+esente
+esente + em
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente + em
+esente + em
+esente + em
+esente
+
+10.00
+10.00
+10.00
+5.00
+
+44
+45
+
+esente
+esente + em
+esente + em
+esente
+esente
+esente
+LDC: esente
+LDC: esente
+LDC: esente
+LDC: esente
+esente
+LDC: esente
+esente
+esente
+esente
+LDC: esente
+LDC: esente
+esente
+esente
+esente
+LDC: esente
+esente
+esente
+
+17.50
+17.50
+
+ex 2106.9021/9023: diversi da quelli a base di frutta a granella = esente + em
+ex 2106.9024: diversi da quelli a base di frutta a granella = esente
+
+632.911
+
+Ordinanza sulle preferenze tariffali
+
+Voce di tariffa
+
+Aliquota di dazio preferenziale
+applicabile
+
+9021
+9022
+9099
+2309. 1021/1029
+2401. 1090, 2090
+3090
+2402. 1000
+2010/2020
+9000
+2403. 1000
+9100/9930
+2501. 0010/
+2706. 0000
+2708. 1000/2000
+2712. 1000/
+2851. 0000
+2903. 1100/
+2904. 9090
+2905. 1190, 1290
+1300, 1490
+1590, 1690
+1700, 1990
+2299
+2999/4200
+4300
+4400/5990
+2906. 1110/
+2908. 9099
+2909. 1100, 1999
+2099, 3099
+4100, 4290
+4390, 4490
+4999, 5099
+6090
+2910. 1000/
+3403. 1100
+3403. 9100
+3404. 1000/
+3407. 0000
+3503. 0000/
+3504. 0000
+3505. 1010, 2010
+
+46
+
+esente
+
+Aliquota normale
+meno
+
+29.00
+40.00
+50 %
+
+LDC: esente
+LDC: esente
+LDC: esente
+LDC: esente / altri:46
+LDC: esente
+LDC: esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente + em
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+LDC: 6.00 / altri: 1.80
+
+ex 2402.2010/2020: «Beedies» = esente
+
+19
+
+632.911
+
+Voce di tariffa
+
+Ordinamento tariffale a favore dei Paesi in sviluppo
+
+Aliquota di dazio preferenziale
+applicabile
+
+3506. 1000/9190
+9910
+9990
+3507. 1010/
+3603. 0000
+3604. 1000/9000
+3605. 0000/
+3808. 9000
+3809. 1010
+3809. 1090/
+3811. 2900
+3811. 9090/
+3813. 0000
+3814. 0090/
+3816. 0000
+3817. 0090/
+3822. 0000
+3823. 1110/1190
+1210
+1290/1300
+1910
+1990/7000
+3824. 1010
+1090/9019
+9091
+9098
+3825. 1000/6900
+9090
+3901. 1000/
+4911. 9900
+5004. 0010/
+5007. 9030
+5104. 0000/
+5109. 9000
+5110. 0010/0090
+5111. 1100/
+5112. 9090
+5113. 0000
+5204. 1100/
+5212. 2500
+5305. 9090/
+5311. 0000
+
+47
+
+20
+
+esente
+esente
+
+Aliquota normale
+meno
+
+6.00
+
+esente
+47
+
+47
+
+esente
+4.50
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+
+1.00
+0.50
+0.50
+1.50
+2.00
+
+esente
+LDC: esente
+
+altri: 50 %
+
+LDC: esente
+esente
+
+altri: 50 %
+
+LDC: esente
+esente
+
+altri: 50 %
+
+LDC: esente
+
+altri: 50 %
+
+esente
+
+3604.1000/9000: dalla Cina = aliquota normale meno 30%; dagli altri Paesi in sviluppo
+= esente
+
+632.911
+
+Ordinanza sulle preferenze tariffali
+
+Voce di tariffa
+
+5401. 1000/
+5606. 0090
+5607. 1010/2900
+5607. 4100/5000
+9010
+5607. 9090/
+5608. 1900
+5608 .9000
+5609. 0000/
+5702. 1000
+5702. 2000
+5702 .3100/
+5704. 9000
+5705. 0000
+5801. 1000/
+6304. 9990
+6305. 1000
+6305. 2000/
+6309. 0000
+6401. 1000/
+6507. 0000
+6601. 1000/9900
+6602. 0000/
+9706. 0000
+
+48
+49
+50
+
+Aliquota di dazio preferenziale
+applicabile
+
+Aliquota normale
+meno
+
+LDC: esente
+esente
+LDC: esente
+esente
+
+altri: 50 %
+altri: 50 %
+
+LDC: esente
+LDC: esente
+
+altri: 50 %
+altri:48
+
+LDC: esente
+esente
+
+altri: 50 %
+
+LDC: esente
+LDC: esente
+
+altri: 50 %
+altri:49
+
+LDC: esente
+esente
+
+altri: 50 %
+
+LDC: esente
+
+altri: 50 %
+
+esente
+50
+
+50
+
+esente
+
+5608.9000: di juta = aliquota normale meno 75 %; altri = aliquota normale meno 50 %
+5705.0000: di fibre di cocco = aliquota normale meno 75 %; altri = aliquota normale
+meno 50%
+6601.1000/9900: da Macao = aliquota normale meno 30 %; dagli altri Paesi in sviluppo
+= esente
+
+21
+
+632.911
+
+Ordinamento tariffale a favore dei Paesi in sviluppo
+
+Allegato 251
 
 Parte 1: Elenco dei Paesi e territori in sviluppo cui sono accordate
 le aliquote di dazio preferenziali
@@ -303,10 +2261,9 @@ Gabon
 Gambia
 Ghana
 Gibuti
+51
 
-17
-
-6
+22
 
 Guinea
 Guinea equatoriale
@@ -332,11 +2289,12 @@ São Tomé e Principe
 Senegal
 Seychelles
 
-Aggiornato giusta il n. I dell’O del 28 set. 1998 (RU 1998 2679), il n. I dell’O del
-14 giu. 1999 (RU 1999 1694), il n. I dell’O del 5 ott. 1998 (RU 1999 3584), il n. II dell’O
-del 31 gen. 2001 (RU 2001 720), il n. I dell’O del 21 nov. 2001 (RU 2001 3380), il n. III
-2 dell’O del 15 giugno 2001 (RU 2002 740), il n. II dell’O del 5 mar. 2004 (2004 1427) e
-il n. I dell’O del 28 apr. 2004, in vigore dal 1° dic. 2004 (RU 2004 4707).
+Aggiornato giusta i n. I dell’O del 28 set. 1998 (RU 1998 2679), del 14 giu. 1999 (RU
+1999 1694), del 5 ott. 1998 (RU 1999 3584), il n. II dell’O del 31 gen. 2001 (RU 2001
+720), il n. I dell’O del 21 nov. 2001 (RU 2001 3380), il n. III 2 dell’O del 15 giugno 2001
+(RU 2002 740), il n. II dell’O del 5 mar. 2004 (2004 1427), il n. I dell’O del 28 apr. 2004
+(RU 2004 4707) ed il n. II dell’O del 22 dic. 2004, in vigore dal 1° feb. 2005 (RU 2005
+581).
 
 632.911
 
@@ -363,7 +2321,7 @@ Bahrein
 Bangladesh
 Bhutan
 Cambogia
-Cinaa)18
+Cinaa)52
 Corea (Nord)b)
 Filippine
 India
@@ -408,8 +2366,7 @@ El Salvador
 Georgia del Sud e Isole Sandwich
 Giamaica
 Grenada
-Guatemala
-18
+52
 
 Guyana
 Haiti
@@ -433,12 +2390,13 @@ Vergini britanniche, Isole
 
 Note a piè di pagina vedi alla fine dell’allegato.
 
-7
+23
 
 632.911
 
 Ordinamento tariffale a favore dei Paesi in sviluppo
 
+Guatemala
 Australia e Oceania
 Cook, Isole
 Figi
@@ -462,7 +2420,7 @@ Tuvalu
 Vanuatu
 Wallis e Futuna, Isole
 
-Parte 2: Elenco dei Paesi in sviluppo meno progrediti (PMP)
+Parte 2: Elenco dei Paesi in sviluppo meno progrediti (LDC)
 Africa
 Angola
 Benin
@@ -509,7 +2467,7 @@ Laos
 America
 Haiti
 
-8
+24
 
 Maldive
 Myanmar
@@ -537,10 +2495,10 @@ c)
 
 d)
 
-19
+53
 
 Le aliquote di dazio preferenziali dei cap. da 50 a 64 della tariffa delle dogane
-svizzere19 (materie tessili, lavori di dette materie e calzature) e 9405.9912 (paralumi) non
+svizzere53 (materie tessili, lavori di dette materie e calzature) e 9405.9912 (paralumi) non
 sono applicabili ai prodotti provenienti da questo Paese, eccettuate le merci delle voci
 5001.0000, 5002.0000, ex 5007.2010 (pongées, hubutai, honan, shantung, corah e
 tessuti simili dell’Estremo Oriente, di seta pura non mista con borra di seta, con cascami
@@ -563,21 +2521,21 @@ provenienti da questo paese.
 
 RS 632.10 allegato
 
-9
+25
 
 632.911
 
 Ordinamento tariffale a favore dei Paesi in sviluppo
 
-Allegato 320
+Allegato 354
 (art. 1 cpv. 2)
 
-Preferenze supplementari in materia agricola concesse ai PMP
+Preferenze supplementari in materia agricola concesse ai LDC
 a partire dal 1° aprile 2004
 Designazione della merce
 
-Capitolo o voce della Concessioni accordate ai PMP a partire dal
-tariffa doganale21
+Capitolo o voce della Concessioni accordate ai LDC a partire dal
+tariffa doganale55
 1.4.2004 (rispetto all’aliquota normale)**
 
 Animali vivi e prodotti del regno
@@ -662,10 +2620,10 @@ all’aliquota normale
 55 % di riduzione rispetto
 all’aliquota normale
 
-20
-21
+54
+55
 
-10
+26
 
 12
 
@@ -682,7 +2640,7 @@ Ordinanza sulle preferenze tariffali
 
 Designazione della merce
 
-Capitolo o voce della Concessioni accordate ai PMP a partire dal
+Capitolo o voce della Concessioni accordate ai LDC a partire dal
 tariffa doganale
 1.4.2004 (rispetto all’aliquota normale)**
 
@@ -761,7 +2719,7 @@ allegato I, n. 13: 55 % di riduzione
 all’aliquota normale (più imposta
 sull’alcol)
 
-11
+27
 
 632.911
 
@@ -769,7 +2727,7 @@ Ordinamento tariffale a favore dei Paesi in sviluppo
 
 Designazione della merce
 
-Capitolo o voce della Concessioni accordate ai PMP a partire dal
+Capitolo o voce della Concessioni accordate ai LDC a partire dal
 tariffa doganale
 1.4.2004 (rispetto all’aliquota normale)**
 
@@ -794,4 +2752,4 @@ Per le linee di tariffa con contingenti doganali, si applica quale aliquota di r
 l’aliquota di dazio fuori contingente secondo la tariffa generale.
 ** Le concessioni più elevate accordate finora in alcune linee di tariffa rimangono invariate.
 
-12
+28
