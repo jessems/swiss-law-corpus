@@ -1,0 +1,160 @@
+---
+jurisdiction: "ZG"
+number: "944.2"
+title: "Gesetz über die Beherbergungsabgabe"
+lang: "de"
+version: "1999-01-01"
+source: "https://www.lexfind.ch/tolv/114568/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/21065"
+format: "pdf"
+---
+
+Kanton Zug
+
+944.2
+
+Gesetz
+über die Beherbergungsabgabe
+Vom 26. November 1998 (Stand 1. Januar 1999)
+
+Der Kantonsrat des Kantons Zug,
+gestützt auf § 41 Bst. b der Kantonsverfassung1),
+beschliesst:
+
+1. Beherbergungsabgabe
+§ 1
+Grundsatz
+1
+Die Gemeinden sind ermächtigt, eine Beherbergungsabgabe zu erheben.
+Sie können den Vollzug an eine lokale Tourismusorganisation (Verkehrsverein) übertragen.
+§ 2
+Abgabepflicht
+1
+Abgabepflichtig sind Gäste, die in Hotels, Motels, Gasthöfen, Pensionen,
+Jugendherbergen, Massenlagern, auf Zelt- und Campingplätzen sowie in Ferienwohnungen und -zimmern oder in anderer Weise gegen Entgelt beherbergt werden.
+2
+Die Abgabe wird von den Gästen durch Vermittlung der Inhaberinnen/Inhaber oder Betriebsleiterinnen/Betriebsleiter der in diesem Gesetz aufgelisteten Betriebe oder Einrichtungen, die gegen Entgelt Personen beherbergen,
+erhoben und abgeliefert.
+§ 3
+Befreiung von der Abgabepflicht
+1
+Personen, die sich in Anstalten des Bundes, des Kantons und der Gemeinden oder in Erziehungs-, Kranken- und Rehabilitationsanstalten aufhalten,
+sind von der Abgabepflicht befreit.
+
+1)
+
+BGS 111.1
+
+GS 26, 269
+
+1
+
+944.2
+2
+
+Der Gemeinderat entscheidet über Gesuche um Befreiung von der Abgabepflicht.
+§ 4
+Melde- und Auskunftspflicht
+1
+Wer einen Beherbergungsbetrieb oder eine Beherbergungseinrichtung besitzt oder betreibt, ist gegenüber der Gemeinde oder der von der Gemeindebezeichneten Stellen melde- und auskunftspflichtig.
+2
+Die Auskunftspflicht umfasst alle Angaben, die zur Erhebung und zum Bezug der Abgabe nötig sind.
+§ 5
+Reglement
+1
+Der Gemeinderat legt in einem Reglement fest:
+a) die Höhe der Abgabe im Rahmen dieses Gesetzes;
+b) wer die Abgabe im Rahmen dieses Gesetzes zu leisten hat;
+c) wie die Meldepflicht organisiert wird;
+d) wer die Kontrolle ausübt und wer dieser Kontrolle untersteht.
+2
+Das Reglement kann zulassen:
+a) Vergünstigungen für Kinder, Jugendliche, Dauergäste und Gruppen;
+b) Vereinbarungen über den pauschalen Bezug der Beherbergungsabgabe.
+§ 6
+Höhe der Beherbergungsabgabe
+1
+Die Beherbergungsabgabe je Gast und Nacht darf pro erwachsenen Gast
+höchstens Fr. 2.– betragen.
+§ 7
+Verwendung des Ertrags
+1
+Der Ertrag aus der Beherbergungsabgabe wird der lokalen Tourismusorganisation gutgeschrieben.
+2
+Er kann von den lokalen Tourismusorganisationen für Massnahmen und
+Einrichtungen, die überwiegend im Interesse der Abgabepflichtigen liegen,
+zur Finanzierung von Marktabklärungen und Marktbearbeitungen sowie zur
+Mitfinanzierung von Dienstleistungen und Angeboten der kantonalen Tourismusorganisation verwendet werden.
+
+2
+
+944.2
+2. Übergangs- und Schlussbestimmungen
+§ 8
+Rechtspflege
+1
+Die Rechtspflege richtet sich nach dem Gesetz über den Rechtsschutz in
+Verwaltungssachen (Verwaltungsrechtspflegegesetz)1).
+2
+Rechtskräftige Entscheide über die Beherbergungsabgabe sind vollstreckbaren Urteilen im Sinn von Art. 80 Abs. 2 Ziff. 3 des Bundesgesetzes über
+Schuldbetreibung und Konkurs2) gleichgestellt.
+§ 9
+Aufhebung bisherigen Rechts
+1
+Mit dem Inkrafttreten dieses Gesetzes wird das Gesetz über die Ermächtigung der Verkehrsvereine zur Erhebung von Kurtaxen vom 17. April 19753)
+aufgehoben.
+§ 10
+Inkrafttreten
+1
+Dieses Gesetz tritt unter Vorbehalt des Referendums am 1. Januar 1999 in
+Kraft.
+
+1)
+2)
+3)
+
+BGS 162.1
+SR 281.1
+GS 20, 567
+
+3
+
+944.2
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+26.11.1998
+
+4
+
+Inkrafttreten
+01.01.1999
+
+Element
+Erlass
+
+Änderung
+Erstfassung
+
+GS Fundstelle
+GS 26, 269
+
+944.2
+
+Änderungstabelle - Nach Artikel
+Element
+Erlass
+
+Beschluss
+26.11.1998
+
+Inkrafttreten
+01.01.1999
+
+Änderung
+Erstfassung
+
+GS Fundstelle
+GS 26, 269
+
+5
