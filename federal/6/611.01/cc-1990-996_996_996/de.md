@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1990/996_996_996"
 title: "Finanzhaushaltverordnung vom 11. Juni 1990 (FHV)"
 short: "FHV"
 lang: "de"
-version: "2003-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/996_996_996/20030401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1990-996_996_996-20030401-de-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/996_996_996/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1990-996_996_996-20050101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Finanzhaushaltverordnung
 611.01
 
 (FHV)
-vom 11. Juni 1990 (Stand am 25. März 2003)
+vom 11. Juni 1990 (Stand am 2. November 2004)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Bundesgesetz vom 6. Oktober 19891 über den eidgenössischen
@@ -58,9 +58,7 @@ Spezifikation
 
 des Kontenplans und, soweit zweckmässig, zusätzlich nach Massnahmen und Verwendungszweck gegliedert. Die Finanzverwaltung kann in Einzelfällen Ausnahmen
 anordnen.
-2 Ein Kredit darf nur für den Zweck verwendet werden, der bei der Bewilligung fest-
 
-gelegt wurde.
 AS 1990 996
 1
 SR 611.0
@@ -71,6 +69,9 @@ SR 611.0
 
 Finanzhaushalt
 
+2 Ein Kredit darf nur für den Zweck verwendet werden, der bei der Bewilligung fest-
+
+gelegt wurde.
 Art. 5
 
 Jährlichkeit
@@ -92,9 +93,9 @@ b.
 Ausgaben zu Lasten dieser Konten ausserhalb der Finanzrechnung zu tätigen.
 
 2 Die Finanzverwaltung erlässt im Einvernehmen mit der Finanzkontrolle Weisungen
-
 über die Führung der Depotkonten.
 3 Der den Depotkonten gutgeschriebene Gesamtbetrag darf in keinem Zeitpunkt den
+
 in den Weisungen der Finanzverwaltung festgelegten Höchstbetrag übersteigen.
 
 Zweites Kapitel: Staatsrechnung
@@ -144,19 +145,19 @@ nung gutgeschrieben werden.
 waltungseinheiten verbucht. Wo besondere Gründe vorliegen, kann die Finanzverwaltung die Verrechnung innerhalb der Ausgabenrubrik zulassen.4
 
 3. Abschnitt: Inventare und Abschreibungen
-Inventare, Bewertungen und Abschreibungen5
-
 Art. 9
+
+Inventare, Bewertungen und Abschreibungen5
 
 1 Es sind Sach- und Wertinventare zu führen.
 2 Das Sachinventar ist ein Verzeichnis aller Immobilien und Mobilien, die dem Bund
-
 gehören.
-3 Das Wertinventar hält den aktivierten Wert der zivilen Immobilien und der Immobilien des ETH-Bereiches, der Vorräte sowie der Lagerbestände am Bilanzstichtag
+3 Das Wertinventar hält den aktivierten Wert der zivilen Immobilien und der Immo-
+
+bilien des ETH-Bereiches, der Vorräte sowie der Lagerbestände am Bilanzstichtag
 fest. Über die aktivierten Mobilien wird in der Regel kein Wertinventar geführt. Die
 Finanzverwaltung kann für einzelne Kategorien von Mobilien die Führung eines
 Wertinventars vorschreiben.6
-
 Art. 107
 
 Immobilien und Mobilien
@@ -184,7 +185,6 @@ Maschinen, Einrichtungen, Apparate, Anlagen der elektronischen Datenverarbeitung
 c.
 
 Fahrzeuge, Flugzeuge und Schiffe;
-
 Fassung gemäss Ziff. I der V vom 12. Febr. 2003, in Kraft seit 1. April 2003
 (AS 2003 537).
 Fassung gemäss Ziff. I der V vom 12. Febr. 2003, in Kraft seit 1. April 2003
@@ -229,11 +229,12 @@ Bewertung des Finanzvermögens
 1 Das Finanzvermögen ist grundsätzlich zum Nominalwert bzw. Anschaffungswert
 
 zu bilanzieren.
-2 Die festverzinslichen Wertpapiere werden gesamthaft nach der Kursliste der Eidgenössischen Steuerverwaltung, höchstens aber zum Nominalwert bewertet.
+2 Die festverzinslichen Wertpapiere werden gesamthaft nach der Kursliste der Eidge-
+
+nössischen Steuerverwaltung, höchstens aber zum Nominalwert bewertet.
 3 Anlagen in Fremdwährung und Devisen werden nach dem Niederstwertprinzip be-
 
-wertet. Auf Fremdwährungsbeständen, für die mit Verwaltungseinheiten eine
-Kursabsicherung vereinbart worden ist, werden am Jahresende keine Bewertungskorrekturen vorgenommen, sofern der Buchkurs den vereinbarten Abrechnungskurs
+wertet. Auf Fremdwährungsbeständen, für die mit Verwaltungseinheiten eine Kursabsicherung vereinbart worden ist, werden am Jahresende keine Bewertungskorrekturen vorgenommen, sofern der Buchkurs den vereinbarten Abrechnungskurs
 nicht übersteigt.9
 4 Bei Gefährdung der Rückzahlung von Forderungen ist die Bewertung dem Risiko
 
@@ -241,22 +242,19 @@ anzupassen.
 Art. 13
 
 Bewertung des Verwaltungsvermögens, Abschreibungen
-(Art. 21 und 22 FHG) 10
+(Art. 21 und 22 FHG)10
 
-1 Die Bewertung des Verwaltungsvermögens ergibt sich einerseits aus der Aktivierung der Investitionsausgaben ohne die Investitionsbeiträge sowie der Aktivierung
+1 Die Bewertung des Verwaltungsvermögens ergibt sich einerseits aus der Aktivie-
+
+rung der Investitionsausgaben ohne die Investitionsbeiträge sowie der Aktivierung
 der grösseren Vorräte und Lagerbestände aus laufenden Beschaffungen, anderseits
 aus der Passivierung der Investitionseinnahmen, der Verminderung durch Abschreibungen sowie durch Wertberichtigungen.
-2 Für die Führung der Staatsrechnung des Bundes gelten folgende Bewertungsregeln:
-
-a.
 
 8
 9
 10
 
 4
-
-Die jährlichen direkten Abschreibungen erfolgen auf dem Restbuchwert.
 
 Fassung gemäss Ziff. I der V vom 12. Febr. 2003, in Kraft seit 1. April 2003
 (AS 2003 537).
@@ -266,9 +264,15 @@ Fassung gemäss Ziff. I der V vom 12. Febr. 2003, in Kraft seit 1. April 2003
 
 Verordnung
 
-b.
-
 611.01
+
+2 Für die Führung der Staatsrechnung des Bundes gelten folgende Bewertungsregeln:
+
+a.
+
+Die jährlichen direkten Abschreibungen erfolgen auf dem Restbuchwert.
+
+b.
 
 Sie betragen 5 Prozent auf den Immobilien und 30 Prozent auf den Mobilien;
 der Bodenwert wird nicht abgeschrieben.11
@@ -308,8 +312,6 @@ c.
 in den übrigen Fällen das Departement, in dessen Aufgabenbereich die Zuwendung fällt; die Departemente können die Zuständigkeit auf nachgeordnete Stellen übertragen.14
 
 3 ...15
-4 Fehlt eine Zweckbestimmung oder lässt sich diese nicht mehr verwirklichen, so
-entscheidet die zur Annahme zuständige Stelle über die Verwendung der Mittel.
 
 11
 12
@@ -335,6 +337,10 @@ Entscheidungsbefugnissen in der Bundesverwaltung (AS 1996 2243).
 611.01
 
 Finanzhaushalt
+
+4 Fehlt eine Zweckbestimmung oder lässt sich diese nicht mehr verwirklichen, so
+
+entscheidet die zur Annahme zuständige Stelle über die Verwendung der Mittel.
 
 Drittes Kapitel: Voranschlag
 1. Abschnitt: Allgemeine Bestimmungen
@@ -384,9 +390,17 @@ Prüfung der Eingaben
 Grundsätze der Gesetzmässigkeit, der Dringlichkeit, der Wirtschaftlichkeit und Sparsamkeit sowie die Weisungen nach Artikel 15 und die Anforderungen nach Artikel
 16 eingehalten sind. Sie zieht wenn nötig weitere Verwaltungseinheiten bei.
 2 Sie bereinigt Differenzen mit den Generalsekretariaten der Departemente oder mit
+
 den Verwaltungseinheiten soweit möglich direkt.
 3 Über verbleibende Differenzen entscheidet der Bundesrat, wenn möglich vor der
+
 Ausarbeitung des Botschaftsentwurfs.
+
+6
+
+611.01
+
+Verordnung
 
 Art. 18
 
@@ -396,13 +410,6 @@ Rechtliche Grundlagen; Sperrung bewilligter Kredite
 1 Beim Aufstellen des Voranschlages ist von den rechtlichen Grundlagen auszuge-
 
 hen, die im Zeitpunkt, zu dem der Bundesrat den Entwurf zum Voranschlag verabschiedet, in Kraft stehen.
-
-6
-
-611.01
-
-Verordnung
-
 2 Ausgaben
 
 für neue Vorhaben, die zu diesem Zeitpunkt noch keine rechtliche
@@ -443,17 +450,6 @@ in der Sommersession (Nachtrag I) oder in der Wintersession (Nachtrag II). Vorbe
 3 Dringliche Zahlungen werden vom Bundesrat mit Zustimmung der Finanzdelega-
 
 tion bewilligt (gewöhnlicher Vorschuss). Ausnahmsweise und bei besonderer Dringlichkeit kann der Bundesrat allein entscheiden (dringlicher Vorschuss).
-Art. 22
-
-Kreditübertragung
-(Art. 17 Abs. 2 FHG)
-
-1 Kreditübertragungen werden den eidgenössischen Räten zusammen mit den Nach-
-
-trägen unterbreitet. Sie können wenn nötig bevorschusst werden.
-2 Übersteigt der Mehrbedarf den im Vorjahr nicht beanspruchten Kreditrest, so ist
-
-für den ganzen Betrag ein Nachtragskredit zu beantragen.
 
 16
 
@@ -463,10 +459,20 @@ Fassung gemäss Ziff. I der V vom 12. Febr. 2003, in Kraft seit 1. April 2003
 7
 
 611.01
-
-Art. 23
+Art. 22
 
 Finanzhaushalt
+
+Kreditübertragung
+(Art. 17 Abs. 2 FHG)
+
+1 Kreditübertragungen werden den eidgenössischen Räten zusammen mit den Nach-
+
+trägen unterbreitet. Sie können wenn nötig bevorschusst werden.
+2 Übersteigt der Mehrbedarf den im Vorjahr nicht beanspruchten Kreditrest, so ist für
+
+den ganzen Betrag ein Nachtragskredit zu beantragen.
+Art. 23
 
 Kreditüberschreitung
 
@@ -507,8 +513,16 @@ Globalkredit; Kreditabtretung
 
 stimmung; er wird namentlich beantragt für die Abwicklung einer Vielzahl von Verpflichtungen, für die zentrale Materialbeschaffung durch Einkaufsstellen oder zur
 Erleichterung der Kreditbewirtschaftung.
-2 Der Bundesrat kann aus einem Globalkredit einzelnen Verwaltungseinheiten Kreditbeträge zuweisen (Kreditabtretung).
+2 Der Bundesrat kann aus einem Globalkredit einzelnen Verwaltungseinheiten Kre-
+
+ditbeträge zuweisen (Kreditabtretung).
 3 Er kann diese Befugnis einer von ihm bezeichneten Stelle übertragen.
+
+8
+
+611.01
+
+Verordnung
 
 Art. 26
 
@@ -519,18 +533,6 @@ Voranschlagskredite und Zahlungen für Mobilien
 für die Beschaffung von Mobilien, die den Betrag von
 100 000 Franken pro Einzelobjekt überschreiten, sind in der Regel bei den Investitionsausgaben einzustellen.17 18 Die Finanzverwaltung kann in Absprache mit der
 Finanzkontrolle die Abgrenzung der Investitionen für einzelne Ausgaben abweichend regeln.
-
-17
-18
-
-8
-
-Fassung gemäss Ziff. I der V vom 27. Juni 1995 (AS 1995 3204).
-Siehe jedoch die SchlB Änd. 27. 6. 1995 am Ende dieses Textes.
-
-611.01
-
-Verordnung
 
 2 Die
 
@@ -576,25 +578,20 @@ Bundeskanzlei und Finanzverwaltung sorgen gemeinsam für die sachliche und zeitl
 Legislaturperiode (Art. 45bis Abs. 3 des Geschäftsverkehrsgesetzes vom 23. März
 196219).
 
-Fünftes Kapitel: Verpflichtungskredite
-Art. 29
-
-Begriffe
-(Art. 25 und 31 FHG)
-
-1 Der Verpflichtungskredit gibt die Ermächtigung, für ein bestimmtes Vorhaben oder
-eine Gruppe gleichartiger Vorhaben bis zum bewilligten Höchstbetrag finanzielle
-Verpflichtungen einzugehen.
-2 Der Zusatzkredit ist die Ergänzung eines nicht ausreichenden Verpflichtungskredites.
-3 Der Objektkredit ist ein Verpflichtungskredit für bestimmte Bauvorhaben, Liegen-
-
-schaftskäufe oder Materialbeschaffungen.
-4 Der Sammelkredit ist ein Verpflichtungskredit in der Form des Gesamtkredites oder
-
-des Rahmenkredites.
+17
+18
 19
 
-SR 171.11
+Fassung gemäss Ziff. I der V vom 27. Juni 1995 (AS 1995 3204).
+Siehe jedoch die SchlB Änd. 27. 6. 1995 am Ende dieses Textes.
+[AS 1962 811, 1966 1375, 1970 1249, 1972 245 1514, 1974 1051 Ziff. II 1, 1978 688
+Art. 88 Ziff. 2, 1979 114 Art. 66 679 1318, 1984 768, 1985 452, 1986 1712, 1987 600
+Art. 16 Ziff. 3, 1989 257 260, 1990 1530 1642, 1991 857 Anhang Ziff. 1, 1992 641 2344,
+1994 360 2147, 1995 4840, 1996 1725 Anhang Ziff. I 2868, 1997 753 Ziff. II 760
+Art. 1 2022 Anhang Ziff. 4, 1998 646 1418 2847 Anhang Ziff. 8, 1999 468,
+2000 273 2093, 2001 114 Ziff. I 1, 2002 3371 Anhang Ziff. 1, 2003 2119. AS 2003 3543
+Anhang Ziff. I 3]. Siehe heute die Art. 50 und 51 des Parlamentsgesetzes vom
+13. Dez. 2002 (SR 171.10).
 
 9
 
@@ -602,15 +599,30 @@ SR 171.11
 
 Finanzhaushalt
 
+Fünftes Kapitel: Verpflichtungskredite
+Art. 29
+
+Begriffe
+(Art. 25 und 31 FHG)
+
+1 Der Verpflichtungskredit gibt die Ermächtigung, für ein bestimmtes Vorhaben oder
+
+eine Gruppe gleichartiger Vorhaben bis zum bewilligten Höchstbetrag finanzielle
+Verpflichtungen einzugehen.
+2 Der
+
+Zusatzkredit ist die Ergänzung eines nicht ausreichenden Verpflichtungskredites.
+
+3 Der Objektkredit ist ein Verpflichtungskredit für bestimmte Bauvorhaben, Liegenschaftskäufe oder Materialbeschaffungen.
+4 Der Sammelkredit ist ein Verpflichtungskredit in der Form des Gesamtkredites oder
+des Rahmenkredites.
 5 Der Gesamtkredit fasst mehrere, von den eidgenössischen Räten einzeln spezifi-
 
 zierte Verpflichtungskredite zusammen.
 6 Die Kreditverschiebung ist eine dem Bundesrat mit Bundesbeschluss ausdrücklich
 
 erteilte Befugnis, innerhalb eines Gesamtkredites einen Verpflichtungskredit zulasten eines andern geringfügig zu erhöhen.
-7 Der Rahmenkredit ist ein Verpflichtungskredit mit delegierter Spezifikationsbefug-
-
-nis, bei dem der Bundesrat oder die Verwaltungseinheit im Rahmen der von den eidgenössischen Räten allgemein umschriebenen Zwecksetzung bis zum bewilligten
+7 Der Rahmenkredit ist ein Verpflichtungskredit mit delegierter Spezifikationsbefugnis, bei dem der Bundesrat oder die Verwaltungseinheit im Rahmen der von den eidgenössischen Räten allgemein umschriebenen Zwecksetzung bis zum bewilligten
 Kreditbetrag einzelne Verpflichtungskredite ausscheiden kann.
 8 Der Jahreszusicherungskredit ist die mit dem Voranschlag erteilte Ermächtigung,
 
@@ -628,6 +640,23 @@ Immobilienmanagement und die Logistik des Bundes.22
 2 Fehlen Bestimmungen, so entscheidet die Finanzverwaltung nach Anhörung der
 
 betroffenen Verwaltungseinheit, ob die Voraussetzungen für einen Verpflichtungskredit erfüllt sind und in welcher Form dieser beantragt werden muss.
+
+20
+21
+22
+
+10
+
+[AS 1990 1013. AS 2004 3007 Art. 3]. Siehe heute die V der BVers vom 18. Juni 2004
+über die Verpflichtungskreditbegehren für Grundstücke und Bauten (SR 611.051).
+SR 172.010.21
+Fassung des Satzes gemäss Anhang Ziff. 5 der V vom 14. Dez. 1998 über das
+Immobilienmanagement und die Logistik des Bundes (SR 172.010.21).
+
+611.01
+
+Verordnung
+
 Art. 31
 
 Objektverzeichnisse, Kreditfreigaben
@@ -635,9 +664,10 @@ Objektverzeichnisse, Kreditfreigaben
 1 Zusammen mit dem Begehren um einen Gesamtkredit muss ein detailliertes Ob-
 
 jektverzeichnis nach einem von der Finanzverwaltung festgelegten Schema eingereicht werden.
-2 Über Kreditfreigaben aus den im Objektverzeichnis für unvorhergesehene Vorhaben enthaltenen Pauschalbeträgen entscheiden die Departemente, sofern in der Kreditbewilligung nicht ausdrücklich der Bundesrat für zuständig erklärt wurde. Die
-Departemente können die Zuständigkeit auf nachgeordnete Stellen übertragen.
+2 Über Kreditfreigaben aus den im Objektverzeichnis für unvorhergesehene Vorha-
 
+ben enthaltenen Pauschalbeträgen entscheiden die Departemente, sofern in der Kreditbewilligung nicht ausdrücklich der Bundesrat für zuständig erklärt wurde. Die
+Departemente können die Zuständigkeit auf nachgeordnete Stellen übertragen.
 Art. 32
 
 Zusatzkredite
@@ -647,21 +677,6 @@ Zusatzkredite
 
 und vor dem Eingehen der Verpflichtungen zu beantragen. Die Zahlungen dürfen in
 keinem Fall den bewilligten Verpflichtungskredit übersteigen.
-
-20
-21
-22
-
-10
-
-SR 611.017
-SR 172.010.21
-Fassung des Satzes gemäss Anhang Ziff. 5 der V vom 14. Dez. 1998 über das Immobilienmanagement und die Logistik des Bundes (SR 172.010.21).
-
-611.01
-
-Verordnung
-
 2 Zusatzkredite werden in der Regel nach dem gleichen verfahren wie der ursprüng-
 
 liche Verpflichtungskredit bewilligt.
@@ -669,7 +684,8 @@ liche Verpflichtungskredit bewilligt.
 
 kann der Bundesrat vor der Bewilligung des Zusatzkredites mit Zustimmung der
 Finanzdelegation das Eingehen der Verpflichtung bewilligen. Von dieser Zustimmung darf nur ausnahmsweise und bei besonderer Dringlichkeit abgesehen werden,
-wenn mit der Verpflichtung nicht bis zu einem Beschluss der Finanzdelegation zugewartet werden kann. Der Bundesrat holt nachträglich im ordentlichen Verfahren
+wenn mit der Verpflichtung nicht bis zu einem Beschluss der Finanzdelegation
+zugewartet werden kann. Der Bundesrat holt nachträglich im ordentlichen Verfahren
 die Genehmigung der eidgenössischen Räte ein.
 Art. 33
 
@@ -699,6 +715,13 @@ Kassendienst
 1 Die Finanzverwaltung bewilligt den Verwaltungseinheiten, eigene Kassen zu füh-
 
 ren, wenn ein reibungsloser Dienstbetrieb dies erfordert. Sie gewährt die erforderlichen Kassenvorschüsse.
+
+11
+
+611.01
+
+Finanzhaushalt
+
 2 Die Kassenbestände sind auf das Unentbehrliche zu beschränken. Alle Barmittel
 
 sind in einer Kasse sicher aufzubewahren.
@@ -713,21 +736,9 @@ Zahlungsdienst
 1 Der gesamte Zahlungsdienst des Bundes wird über die Finanzverwaltung abge-
 
 wickelt. Sie kann Ausnahmen bewilligen.23
-
-23
-
-Fassung gemäss Ziff. I der V vom 12. Febr. 2003, in Kraft seit 1. April 2003
-(AS 2003 537).
-
-11
-
-611.01
-
-Finanzhaushalt
-
 2 Alle Zahlungsaufträge müssen von der Finanzverwaltung mit Doppelunterschrift
-unterzeichnet werden. Dienststellen mit einer Ausnahmebewilligung der Finanzverwaltung unterzeichnen ihre Zahlungsaufträge mit Doppelunterschrift; bei den Auslandvertretungen genügt die Einzelunterschrift.24
 
+unterzeichnet werden. Dienststellen mit einer Ausnahmebewilligung der Finanzverwaltung unterzeichnen ihre Zahlungsaufträge mit Doppelunterschrift; bei den Auslandvertretungen genügt die Einzelunterschrift.24
 Art. 3625
 
 Buchhaltung des Bundes
@@ -751,29 +762,21 @@ verantwortlich. Sie wenden dabei das System der doppelten Buchhaltung an. Debito
 
 Regelung. Diese ist der Finanzverwaltung zuzustellen.
 3 Die Verwaltungseinheiten sind verpflichtet, ihre Buchhaltung aktuell zu halten und
+
 Kreditorenrechnungen fristgerecht zu begleichen.
-4 Alle Buchungen und Anweisungen basieren auf Belegen. Die Verwaltungseinheiten bewahren diese zusammen mit der Buchhaltung während zehn Jahren auf. Verwaltungseinheiten, deren Leistungen der Mehrwertsteuer unterliegen, bewahren Geschäftsunterlagen im Zusammenhang mit unbeweglichen Gegenständen während
-20 Jahren auf.
+4 Alle Buchungen und Anweisungen basieren auf Belegen. Die Verwaltungseinhei-
 
-Art. 3827
-
-Transfer in das zentrale Rechnungswesen
-
-1 Die Verwaltungseinheiten übermitteln der Finanzverwaltung die Buchungs- und
-
-Zahlungsanweisungen (Anweisungen) mindestens monatlich. Besteht eine automatisierte elektronische Schnittstelle zum zentralen Rechnungswesen, so werden die
-Anweisungen grundsätzlich täglich übermittelt.
-
+ten bewahren diese zusammen mit der Buchhaltung während zehn Jahren auf. Verwaltungseinheiten, deren Leistungen der Mehrwertsteuer unterliegen, bewahren
+23
 24
 25
 26
-27
 
 12
 
-Fassung gemäss Ziff. I der V vom 27. Juni 1995 (AS 1995 3204).
 Fassung gemäss Ziff. I der V vom 12. Febr. 2003, in Kraft seit 1. April 2003
 (AS 2003 537).
+Fassung gemäss Ziff. I der V vom 27. Juni 1995 (AS 1995 3204).
 Fassung gemäss Ziff. I der V vom 12. Febr. 2003, in Kraft seit 1. April 2003
 (AS 2003 537).
 Fassung gemäss Ziff. I der V vom 12. Febr. 2003, in Kraft seit 1. April 2003
@@ -783,6 +786,16 @@ Fassung gemäss Ziff. I der V vom 12. Febr. 2003, in Kraft seit 1. April 2003
 
 Verordnung
 
+Geschäftsunterlagen im Zusammenhang mit unbeweglichen Gegenständen während
+20 Jahren auf.
+Art. 3827
+
+Transfer in das zentrale Rechnungswesen
+
+1 Die Verwaltungseinheiten übermitteln der Finanzverwaltung die Buchungs- und
+
+Zahlungsanweisungen (Anweisungen) mindestens monatlich. Besteht eine automatisierte elektronische Schnittstelle zum zentralen Rechnungswesen, so werden die
+Anweisungen grundsätzlich täglich übermittelt.
 2 Sie überprüfen die Richtigkeit der Buchungen im Zentralbuch anhand der Belege,
 
 der Buchungsanzeigen und mittels monatlicher Gesamtabstimmung zwischen Zentralbuch und der eigenen Buchhaltung. Allfällige Differenzen sind sofort zu bereinigen.
@@ -821,26 +834,16 @@ Zuständigkeiten bei Belegen und Anweisungen
 1 Die Vorsteher der Verwaltungseinheiten bestimmen, wer zur Unterzeichnung von
 
 Belegen und Anweisungen zuständig ist. Namen und Unterschriften der Zeichnungsberechtigten sind der Finanzverwaltung zuzustellen.
-2 Die Unterzeichner von Belegen bestätigen deren formelle und materielle Richtigkeit, die Unterzeichner einer Anweisung nur deren formelle Richtigkeit.
+2 Die Unterzeichner von Belegen bestätigen deren formelle und materielle Richtig-
 
-Art. 41
+keit, die Unterzeichner einer Anweisung nur deren formelle Richtigkeit.
 
-Zahlungsfristen und Mahnungen
-
-1 In allen Rechnungen ist eine Zahlungsfrist, in der Regel von 30 Tagen, festzuset-
-
-zen.
-2 Nach unbenütztem Ablauf sind Verzugszinse einzufordern und ist dem Schuldner
-eine Nachfrist von in der Regel 20 Tagen anzusetzen.
-3 Nach unbenütztem Ablauf der Nachfrist ist der Schuldner mit eingeschriebenem
-
-Brief zu mahnen, die Schuld innert zehn Tagen zu begleichen, mit dem Hinweis,
-dass andernfalls die Zentrale Inkassostelle mit dem Eintreiben der Forderung beauftragt werde.
-4 Abweichende Bestimmungen in den Gebührenverordnungen bleiben vorbehalten.
-
+27
 28
 29
 
+Fassung gemäss Ziff. I der V vom 12. Febr. 2003, in Kraft seit 1. April 2003
+(AS 2003 537).
 Fassung gemäss Ziff. I der V vom 12. Febr. 2003, in Kraft seit 1. April 2003
 (AS 2003 537).
 Fassung gemäss Ziff. I der V vom 12. Febr. 2003, in Kraft seit 1. April 2003
@@ -852,6 +855,11 @@ Fassung gemäss Ziff. I der V vom 12. Febr. 2003, in Kraft seit 1. April 2003
 
 Finanzhaushalt
 
+Art. 4130
+
+Zahlungsfristen und Mahnungen
+
+Zahlungsfristen und Mahnungen richten sich nach Artikel 12 Absätze 2–4 der Allgemeinen Gebührenverordnung vom 8. September 200431.
 Art. 42
 
 Weisungen der Verwaltungseinheiten
@@ -859,9 +867,10 @@ Weisungen der Verwaltungseinheiten
 1 Die Verwaltungseinheiten können über ihren Kassen-, Zahlungs- und Buchhal-
 
 tungsdienst Weisungen erlassen.
-2 Diese sind der Finanzverwaltung und der Finanzkontrolle zuzustellen. Für Weisun-
+2 Diese sind der Finanzverwaltung und der Finanzkontrolle zuzustellen. Für Wei-
 
-gen über interne Kontrollmassnahmen ist die Genehmigung der Finanzkontrolle erforderlich. Die Weisungen der Oberzolldirektion sind von dieser Vorschrift ausgenommen.
+sungen über interne Kontrollmassnahmen ist die Genehmigung der Finanzkontrolle
+erforderlich. Die Weisungen der Oberzolldirektion sind von dieser Vorschrift ausgenommen.
 Art. 43
 
 Sicherstellungen
@@ -896,11 +905,14 @@ f.
 kotierte Frankenobligationen von inländischen Schuldnern sowie Kassenobligationen von schweizerischen Banken.
 
 3 Die Finanzverwaltung kann weitere Formen von Sicherstellungen gestatten.
-4 Sicherstellungen sind von der Verwaltungseinheit zu verlangen, in deren Aufgabenbereich das Geschäft fällt.
+4 Sicherstellungen
+
+sind von der Verwaltungseinheit zu verlangen, in deren Aufgabenbereich das Geschäft fällt.
+
 5 Die Finanzverwaltung erlässt Weisungen über die formellen Anforderungen an die
 
 Bestellung und Verwaltung der Sicherstellungen.
-Art. 43a30
+Art. 43a32
 
 Risikotragung und Schadenerledigung
 (Art. 34 Abs. 1 FHG)
@@ -908,11 +920,23 @@ Risikotragung und Schadenerledigung
 1 Der Bund trägt das Risiko für Schäden an seinen Vermögenswerten und für die
 
 haftpflichtrechtlichen Folgen seiner Tätigkeit grundsätzlich selbst.
-2 Das Eidgenössische Finanzdepartement erlässt Weisungen über:
 
 30
+31
+32
 
 14
+
+Fassung gemäss Art. 15 der Allgemeinen Gebührenverordnung vom 8. Sept. 2004,
+in Kraft seit 1. Jan. 2005 (SR 172.041.1).
+SR 172.041.1
+Eingefügt durch Ziff. I der V vom 25. Nov. 1996 (AS 1996 3043).
+
+611.01
+
+Verordnung
+
+2 Das Eidgenössische Finanzdepartement erlässt Weisungen über:
 
 a.
 
@@ -930,25 +954,18 @@ d.
 
 die finanzielle Erledigung von Sach- und Vermögensschäden.
 
-Eingefügt durch Ziff. I der V vom 25. Nov. 1996 (AS 1996 3043).
-
-611.01
-
-Verordnung
-
 3 Der ETH-Rat erlässt entsprechende Weisungen für den ETH-Bereich und seine
 
-Anstalten.31
-Art. 43b32
+Anstalten.33
+Art. 43b34
 
 Grossanlässe
 (Art. 16, 26 und 34 Abs. 1 FHG)
 
-1 Bei der Vorbereitung und
+1 Bei der Vorbereitung und Durchführung von Grossanlässen, für die der Bund selbst
 
-Durchführung von Grossanlässen, für die der Bund
-selbst verantwortlich zeichnet oder die er mit Beiträgen unterstützt, sorgen die zuständigen Verwaltungseinheiten für zuverlässige Kostenschätzungen, übersichtliche
-Projektstrukturen und ein wirksames Controlling.
+verantwortlich zeichnet oder die er mit Beiträgen unterstützt, sorgen die zuständigen
+Verwaltungseinheiten für zuverlässige Kostenschätzungen, übersichtliche Projektstrukturen und ein wirksames Controlling.
 2 Das Eidgenössische Finanzdepartement regelt die Einzelheiten in Weisungen.
 
 Art. 44
@@ -963,8 +980,8 @@ rungen auf dem Rechtswege und zur Verwertung von Verlustscheinen.
 
 aller Unterlagen die Zentrale Inkassostelle mit dem Eintreiben der Forderung.
 3 Die Finanzverwaltung erlässt die erforderlichen Weisungen und entscheidet über
-die Abschreibung uneinbringlicher Forderungen und von Verlustscheinen.
 
+die Abschreibung uneinbringlicher Forderungen und von Verlustscheinen.
 Art. 45
 
 Betreibungsrechtliche Vorkehren
@@ -978,6 +995,20 @@ des Bundes durchführen.
 2 Im übrigen sind die Vorkehren bei Betreibungen für und gegen den Bund Aufgabe
 
 der Finanzverwaltung.
+
+33
+34
+
+Eingefügt durch Art. 32 Ziff. 1 der V ETH-Bereich vom 6 Dez. 1999 [AS 2000 198].
+Eingefügt durch Ziff. I der V vom 12. Febr. 2003, in Kraft seit 1. April 2003
+(AS 2003 537).
+
+15
+
+611.01
+
+Finanzhaushalt
+
 Art. 46
 
 Geldbeschaffung und Verzinsung
@@ -988,21 +1019,7 @@ Geldbeschaffung und Verzinsung
 
 haben beim Bund, soweit sie nicht in Gesetzen, Verordnungen oder Verträgen festgelegt sind. Sie berücksichtigt dabei die Marktverhältnisse sowie die Art und die
 Dauer der Guthaben.
-
-31
-32
-
-Eingefügt durch Art. 32 Ziff. 1 der V ETH-Bereich vom 6 Dez. 1999 (SR 414.110.3).
-Eingefügt durch Ziff. I der V vom 12. Febr. 2003, in Kraft seit 1. April 2003
-(AS 2003 537).
-
-15
-
-611.01
-
-Finanzhaushalt
-
-Art. 46a33
+Art. 46a35
 
 Darlehen und Vorschüsse an Bundesbetriebe und Anstalten
 (Art. 35 Abs. 2 FHG)
@@ -1053,14 +1070,8 @@ Verjährte Anleihensschulden
 
 der Finanzverwaltung nachträglich noch einlösen, wenn er unverschuldet verhindert
 war, seine Rechte fristgemäss wahrzunehmen, oder dies aus entschuldbarer Unerfahrenheit unterliess.
-2 Titel und Zinscoupons müssen vorgelegt und die Rechtmässigkeit des Besitzes
 
-glaubhaft gemacht werden.
-3 Titel müssen jedoch innert zwanzig Jahren, Zinscoupons innert zehn Jahren nach
-
-Eintritt der Fälligkeit eingelöst werden.
-
-33
+35
 
 16
 
@@ -1070,6 +1081,12 @@ Eingefügt durch Ziff. I der V vom 25. Nov. 1996 (AS 1996 3043).
 
 Verordnung
 
+2 Titel und Zinscoupons müssen vorgelegt und die Rechtmässigkeit des Besitzes
+
+glaubhaft gemacht werden.
+3 Titel müssen jedoch innert zwanzig Jahren, Zinscoupons innert zehn Jahren nach
+
+Eintritt der Fälligkeit eingelöst werden.
 Art. 49
 
 Erträge aus Anlagen
@@ -1104,10 +1121,10 @@ erstklassigen Banken, Finanzgesellschaften und Industrieunternehmungen.
 3 Die Anlage in Obligationenfonds ist gestattet, wenn die Fondsaktiven ausschliess-
 
 lich bei Schuldnern im Sinne von Absatz 2 angelegt werden.
-4 ...34
+4 ...36
 
 Siebentes Kapitel: ...
-Art. 51–5235
+Art. 51–5237
 
 Achtes Kapitel: Schlussbestimmungen
 Art. 53
@@ -1115,80 +1132,157 @@ Art. 53
 Vollzug
 
 Die Finanzverwaltung vollzieht diese Verordnung.
-Art. 54
 
-Aufhebung bisherigen Rechts
-
-Die Finanzhaushaltverordnung vom 15. Januar 198636 wird aufgehoben.
-
-34
-35
 36
+37
 
 Aufgehoben durch Ziff. I der V vom 12. Febr. 2003 (AS 2003 537).
 Aufgehoben durch Anhang Ziff. 4 der Verordnung ETH-Bereich vom 13. Jan. 1993
 [AS 1993 820].
-[AS 1986 154]
 
 17
 
 611.01
-
-Art. 55
+Art. 54
 
 Finanzhaushalt
+
+Aufhebung bisherigen Rechts
+
+Die Finanzhaushaltverordnung vom 15. Januar 198638 wird aufgehoben.
+Art. 55
 
 Übergangsbestimmung und Inkrafttreten
 
 1 Die Staatsrechnung 1990 wird noch nach dem bisherigen Recht abgeschlossen.
 2 Diese Verordnung tritt am 1. Juli 1990 in Kraft.
 
-Schlussbestimmung der Änderung vom 27. Juni 199537
+Schlussbestimmung der Änderung vom 27. Juni 199539
 Für den Voranschlag 1996 und die Staatsrechnung 1996 erfolgt die Abgrenzung der
 Investitionsausgaben noch nach den bisherigen Bestimmungen von Artikel 26 Absatz 1.
-Art. 26 Absatz 1 in der Fassung vom 1. Juli 199038
+Art. 26 Abs. 1 in der Fassung vom 11. Juni 199040
 1 Voranschlagskredite für die Beschaffung von Mobilien, die den Betrag von 50 000
 
 Franken pro Einzelobjekt überschreiten, sind in der Regel bei den Investitionsausgaben einzustellen. ...
 
-37
 38
+39
+40
 
 18
 
+[AS 1986 154]
 AS 1995 3204
 AS 1990 996
 
-23 Verpflichtungen für
-Sonderrechnungen
+Anlagen
 
-24 Rückstellungen
-
-13 Transitorische
+Transitorische
 Aktiven
 
-Verwaltungsvermögen
-14 Investitionsgüter
+12
+
+13
 
 19
 
-39
+41
 
-35 Entschädigungen an
-Gemeinwesen
+25
 
-34 Anteile Dritter an
+15
+
+32
+
+31
+
+Transitorische
+Passiven
+
+Rückstellungen
+
+35
+
+34
+
+Verpflichtungen
+33
+für Sonderrechnungen
+
+Mittel- und langfristige Schulden
+
+Kurzfristige
+Schulden
+
+30
+
+3
+
+51
+
+50
+
+5
+
+Entschädigungen
+an Gemeinwesen
+
+Anteile Dritter an
 Bundeseinnahmen
 
-33 Passivzinsen
+Passivzinsen
 
-32 Rüstungsausgaben
+53
 
-31 Sachausgaben
+71
 
-30 Personalausgaben
+70
 
-3 Laufende Ausgaben
+7
+
+Entgelte
+
+75
+
+74
+
+Abgang von Darlehen und
+Beteiligungen
+(Passivierung)
+
+Abgang von
+Investitionsgütern
+(Passivierung)
+
+Ausgabenüberschuss der
+Finanzrechnung
+Abschreibungen
+auf dem Finanzvermögen
+Abschreibungen
+auf dem Verwaltungsvermögen
+
+Aufwand
+
+Erfolgsrechnung
+
+Vermögenserträge 72
+
+Regalien und
+Konzessionen
+
+Laufende
+Einnahmen
+Fiskaleinnahmen
+
+Einnahmen
+
+Rüstungsausgaben 52
+
+Sachausgaben
+
+Laufende
+Ausgaben
+Personalausgaben
 
 Ausgaben
 
@@ -1196,45 +1290,46 @@ Finanzrechnung
 
 Verwaltungsrechnung
 
-53 Entgelte
-
-51 Regalien und
-Konzessionen
-52 Vermögenserträge
-
-50 Fiskaleinnahmen
-
-5 Laufende Einnahmen
-
-Einnahmen
-
 Bereinigt durch Ziff. I der V vom 12. Febr. 2003, in Kraft seit 1. April 2003 (AS 2003 537).
 
-15 Darlehen
+Darlehen
 
-25 Transitorische
+24
+
+Verwaltungsvermögen
+14
+Investitionsgüter
+
+23
+
+22
+
+21
+
+Guthaben
+
+11
+
+Laufende
+Verpflichtungen
+
+20
+
+Flüssige Mittel
+
 Passiven
 
-21 Kurzfristige
-Schulden
-22 Mittel- und langfristige Schulden
+10
 
-11 Guthaben
-
-12 Anlagen
-
-20 Laufende
-Verpflichtungen
+2
 
 Fremdkapital
 
-2 Passiven
-
-10 Flüssige Mittel
+Aktiven
 
 Finanzvermögen
 
-1 Aktiven
+1
 
 Bestandesrechnung
 
@@ -1242,51 +1337,80 @@ Kontenrahmen des Bundes (Hauptgruppen)
 
 Verordnung
 
-74 Abgang von Investitionsgütern
-(Passivierung)
-75 Abgang von Darlehen und Beteiligungen (Passivierung)
+85
 
-71 Abschreibungen auf
-dem Finanzvermögen
-72 Abschreibungen auf
-dem Verwaltungsvermögen
+84
 
-70 Ausgabenüberschuss
-der Finanzrechnung
-
-7 Aufwand
-
-Erfolgsrechnung
-
-Ertrag
-
-84 Zuwachs von Investitionsgütern
-(Aktivierung)
-85 Zuwachs von Darlehen und Beteiligungen (Aktivierung)
-
-80 Einnahmenüberschuss der Finanzrechnung
+80
 
 8
 
-Anhang39
+Zuwachs von
+Investitionsgütern
+(Aktivierung)
+Zuwachs von
+Darlehen und
+Beteiligungen
+(Aktivierung)
+
+Einnahmenüberschuss der
+Finanzrechnung
+
+Ertrag
+
+Anhang41
 (Art. 6)
 
 611.01
 
-Übrige aktivierte
-Ausgaben
-Übrige aktivierte
-Ausgaben
+28
 
-17
+18
 
-(29) Eigenkapital
-
-(96) Ordnungskonten
+(96)
 
 (95) Ordnungskonten
 
 20
+
+(29)
+
+(19) Bilanzfehlbetrag
+
+Spezial
+finanzierungen
+
+Passiven
+
+Ordnungskonten
+
+Eigenkapital
+
+46
+
+Vorsorgliche Wert- 40
+berichtigungen auf
+Beteiligungen
+Spezial42
+finanzierungen
+
+4
+
+Einnahmenüberschuss
+
+Investitionsbeiträge
+
+Darlehen und
+Beteiligungen
+
+Beiträge an
+laufende
+Ausgaben
+Funktionsausgaben der mit
+Leistungsauftrag
+geführten Ämter
+Investitionsausgaben
+Investitionsgüter
 
 Ausgaben
 
@@ -1294,90 +1418,113 @@ Finanzrechnung
 
 Verwaltungsrechnung
 
-Einnahmenüberschuss
-
-46 Investitionsbeiträge
-
 Wertberichtigungen
-26 Vorsorgliche Wertbe- 36 Beiträge an laufende
-richtigungen auf DarAusgaben
-lehen
-39 Funktionsausgaben
-der mit Leistungsauftrag geführten
-Ämter
-4 Investitionsausgaben
-27 Vorsorgliche Wert40 Investitionsgüter
+26
+Vorsorgliche Wert- 36
 berichtigungen auf
-Beteiligungen
-(28) Spezialfinanzie42 Darlehen und Beteirungen
-ligungen
+Darlehen
+39
 
-2 Passiven
-
-(19) Bilanzfehlbetrag
-
-(18) Spezialfinanzierungen
+27
 
 Beteiligungen
 
 16
 
-1 Aktiven
+2
+
+Übrige aktivierte
+Ausgaben
+17
+Übrige aktivierte
+Ausgaben
+
+Aktiven
+
+1
 
 Bestandesrechnung
 
 Finanzhaushalt
 
-Ausgabenüberschuss
+64
 
-62 Rückzahlung von
-Darlehen und Beteiligungen
-64 Rückerstattung von
-Investitionsbeiträgen
+62
 
-Investitionseinnahmen
-60 Veräusserung von
-Investitionsgütern
+60
 
 6
 
-59 Einnahmen der mit
-Leistungsauftrag
-geführten Ämter
+59
+
+Ausgabenüberschuss
+
+Rückzahlung von
+Darlehen und
+Beteiligungen
+Rückerstattung
+von Investitionsbeiträgen
+
+Einnahmen der
+mit Leistungsauftrag geführten
+Ämter
+Investitions
+einnahmen
+Veräusserung von
+Investitionsgütern
 
 Einnahmen
 
-90 Finanzrechnung
-91 Erfolgsrechnung
-92 Bilanz
+Abschluss
+Finanzrechnung
+Erfolgsrechnung
+Bilanz
 
-9 Abschluss
+90
+91
+92
 
 Abschluss
 
 Reinertrag
 
-79 Übriger Aufwand
+Einlagen in
+Spezialfinanzierungen
+Übriger Aufwand
 
-78 Einlagen in Spezialfinanzierungen
+Einlagen in Rückstellungen
 
-77 Einlagen in Rückstellungen
+Aufwand
 
-7 Aufwand
+9
+
+79
+
+78
+
+77
+
+7
 
 Erfolgsrechnung
 
-Ertrag
+89
+
+88
+
+87
+
+8
 
 Reinaufwand
 
-88 Entnahmen aus
+Entnahmen aus
 Spezialfinanzierungen
-89 Übriger Ertrag
+Übriger Ertrag
 
-87 Entnahmen aus
+Entnahmen aus
 Rückstellungen
 
-8
+Ertrag
 
 611.01
