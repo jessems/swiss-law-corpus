@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "154.25"
 title: "Gesetz über die Entschädigung der nebenamtlichen Behördenmitglieder"
 lang: "de"
-version: "1995-01-01"
-source: "https://www.lexfind.ch/tolv/113501/de"
+version: "2005-01-01"
+source: "https://www.lexfind.ch/tolv/113504/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20961"
 format: "pdf"
 ---
@@ -33,14 +33,14 @@ anwendbar erklärt.
 GS 24, 375
 BGS 111.1
 3)
-Fassung gemäss Änderung durch § 74 Abs. 2 lit. f) Personalgesetz vom 1. September 1994 (GS 24, 535).
+Fassung gemäss Änderung durch § 74 Abs. 2 lit. f) Personalgesetz vom 1. Sept. 1994 (GS 24, 535).
 4)
 BGS 154.21
 1)
 2)
 
 1
-1. 8. 1997 - 6
+2. A. – 1. 1. 2007 – 0
 
 154.25
 II. Entschädigungen für die einzelnen Tätigkeiten
@@ -50,7 +50,7 @@ Verweis auf Bundesrecht
 1
 Die Mitglieder des Ständerates erhalten die gleiche feste Jahresentschädigung, für die Ratssitzungen das gleiche Taggeld und für die Sessionen
 die gleiche Reise-, Mahlzeiten- und Übernachtungsentschädigung wie die
-Mitglieder des Nationalrates. Im übrigen werden sie vom Bund wie die Mitglieder des Nationalrates entschädigt1).
+Mitglieder des Nationalrates. Im Übrigen werden sie vom Bund wie die Mitglieder des Nationalrates entschädigt1).
 2
 Die Vergütung der Reise-, Mahlzeiten- und Übernachtungskosten durch
 den Kanton entfällt, sofern der Bund ein Generalabonnement der SBB zur
@@ -83,7 +83,7 @@ Stunde Fr. 86.– vergütet.
 2
 
 SR 171.21 und 171.211
-Fassung gemäss Änderung durch § 74 Abs. 2 lit. f) Personalgesetz vom 1. September 1994 (GS 24, 535).
+Fassung gemäss Änderung durch § 74 Abs. 2 lit. f) Personalgesetz vom 1. Sept. 1994 (GS 24, 535).
 
 154.25
 C. Nebenamtliche Mitglieder der Gerichte
@@ -129,10 +129,10 @@ Teuerungsausgleich
 Die Entschädigungen basieren auf einem Landesindex der Konsumentenpreise von 100,28 Indexpunkten (Ende Mai 1993 = 100).
 3)
 
-Fassung gemäss Änderung durch § 74 Abs. 2 lit. f) Personalgesetz vom 1. September 1994 (GS 24, 535).
+Fassung gemäss Änderung durch § 74 Abs. 2 lit. f) Personalgesetz vom 1. Sept. 1994 (GS 24, 535).
 
 3
-1. 8. 1997 - 6
+2. A. – 1. 1. 2007 – 0
 
 154.25
 2
@@ -175,7 +175,7 @@ Stellenplanes in ein Arbeitsverhältnis gemäss den Bestimmungen des Personalges
 
 4
 
-Fassung gemäss Änderung durch § 74 Abs. 2 lit. f) Personalgesetz vom 1. September 1994 (GS 24, 535).
+Fassung gemäss Änderung durch § 74 Abs. 2 lit. f) Personalgesetz vom 1. Sept. 1994 (GS 24, 535).
 
 154.25
 5
@@ -214,7 +214,7 @@ ausgeschiedenen Mitgliedes des Regierungsrates hat für die Dauer ihres Witwenst
 a) im Falle des Todes eines amtierenden Regierungsrates die Hälfte desjenigen Ruhegehaltes, das der Verstorbene bei zurückgelegtem 20. Amtsjahr
 erhalten hätte;
 5
-1. 8. 1997 - 6
+2. A. – 1. 1. 2007 – 0
 
 154.25
 b) im Falle des Todes eines aus dem Amte ausgeschiedenen Regierungsrates
@@ -265,7 +265,7 @@ den Änderungen vom 29. Oktober 19812), 28. Januar 19823), 24. November
 Kantonsarzt-Adjunkten I vom 23. Mai 19916) aufgehoben; § 15 des Nebenamtsgesetzes in der Fassung vom 24. November 19884) bereits auf den 1. Januar 1994.
 
 GS 20, 595
-GS 22,179
+GS 22, 179
 3)
 GS 22, 225
 4)
@@ -278,4 +278,4 @@ GS 23, 773
 2)
 
 7
-1. 8. 1997 - 6
+2. A. – 1. 1. 2007 – 0
