@@ -4,8 +4,8 @@ sr: "818.141.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/144"
 title: "Ordonnance du 13 janvier 1999 sur la déclaration des maladies transmissibles de l'homme (Ordonnance sur la déclaration)"
 lang: "fr"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/144/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-144-20020101-fr-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/144/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-144-20040101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance
 sur la déclaration des maladies transmissibles de l’homme
 (Ordonnance sur la déclaration)
-du 13 janvier 1999 (Etat le 28 décembre 2001)
+du 13 janvier 1999 (Etat le 22 décembre 2003)
 
 Le Conseil fédéral suisse,
 vu l’art. 27 de la loi du 18 décembre 1970 sur les épidémies1 (loi),
@@ -31,6 +31,7 @@ Objet et but
 
 présente ordonnance régit la déclaration des maladies transmissibles de
 l’homme dues à des agents pathogènes.
+
 2 Les déclarations visent à la détection précoce des poussées de maladies, à la sur-
 
 veillance épidémiologique des maladies transmissibles et à l’évaluation continue des
@@ -88,10 +89,12 @@ Déclaration obligatoire
 
 1 Sont soumis à l’obligation de déclarer les médecins et les responsables de labora-
 
-toires privés ou publics, qui, dans l’exercice de leur profession, font des observations visées à l’al. 2. Les déclarations complémentaires, p. ex. typage ou test de résistance, incombent au laboratoire mandataire, ou, pour les contrats à l’étranger, au
-laboratoire mandant.
-2 Sont à déclarer des observations de maladies transmissibles concernant des personnes malades, des personnes infectées et des personnes exposées:
+toires privés ou publics, qui, dans l’exercice de leur profession, font des observations
+visées à l’al. 2. Les déclarations complémentaires, p. ex. typage ou test de résistance,
+incombent au laboratoire mandataire, ou, pour les contrats à l’étranger, au laboratoire mandant.
+2 Sont à déclarer des observations de maladies transmissibles concernant des person-
 
+nes malades, des personnes infectées et des personnes exposées:
 a.
 
 contre les conséquences desquelles il existe des mesures de prévention reconnues;
@@ -114,15 +117,15 @@ qui sont d’un genre nouveau ou inattendues.
 
 3 Le Département fédéral de l’intérieur (département) détermine les observations
 
-soumises à déclaration, les critères et les délais de déclaration. Il fixe en outre les
-observations soumises à déclaration pour lesquelles des déclarations complémentaires sont exigées ainsi que les déclarations qui, du fait des mesures touchant les personnes à prendre en vertu de la législation sur les épidémies, doivent permettre
-d’identifier la personne en cause.
+soumises à déclaration, les critères et les délais de déclaration. Il peut rendre la déclaration de résultats obligatoire, qu’ils soient positifs ou négatifs. Il fixe en outre les
+observations soumises à déclaration pour lesquelles des déclarations complémentaires sont exigées, et les déclarations qui doivent permettre d’identifier les personnes à
+l’encontre desquelles la législation sur les épidémies commande des mesures.2
 4 Les observations doivent être déclarées dès que les critères de déclaration sont
+
 remplis pour la première fois. Si deux observations portant sur une même personne
 sont faites dans un intervalle de plus d’une année, la seconde observation doit faire
 l’objet d’une nouvelle déclaration, sauf dans le cas du VIH, du sida, de l’hépatite B
 ou de l’hépatite C.
-
 Art. 4
 
 Voies de déclaration
@@ -135,26 +138,35 @@ domicile ou le lieu de séjour, le médecin cantonal du canton dans lequel l’o
 
 santé publique (office) et au médecin cantonal du canton dans lequel la personne
 examinée est domiciliée ou séjourne.
-3 Les déclarations par courrier électronique sont envoyées uniquement à l’office, qui
-les transmet aux médecins cantonaux dans le délai imparti pour la déclaration.
+2
 
 2
 
+Nouvelle teneur selon le ch. I de l'O du 15 déc. 2003 (RO 2003 4841).
+
 Maladies transmissibles de l’homme. Déclaration
 
-Art. 5
-
 818.141.1
+
+3 Les déclarations par courrier électronique sont envoyées uniquement à l’office, qui
+
+les transmet aux médecins cantonaux dans le délai imparti pour la déclaration.
+Art. 5
 
 Instruments de déclaration
 
 1 Les médecins et les laboratoires font les déclarations à l’aide d’un formulaire et, en
 
 cas de risque d’épidémie, également par téléphone. Les laboratoires peuvent transmettre leurs déclarations à l’aide d’un listing d’ordinateur ou par courrier électronique.
-2 L’office peut, après entente avec les médecins cantonaux intéressés, convenir
+2 L’office
+
+peut, après entente avec les médecins cantonaux intéressés, convenir
 d’utiliser le courrier électronique pour le recensement local des données et leur
 transmission.
-3 Les déclarations doivent être envoyées par des mesures techniques et d’organisation appropriées, pour assurer la protection des données. Ces mesures seront périodiquement vérifiées et adaptées à l’état de la technique.
+
+3 Les déclarations doivent être envoyées par des mesures techniques et d’organisa-
+
+tion appropriées, pour assurer la protection des données. Ces mesures seront périodiquement vérifiées et adaptées à l’état de la technique.
 
 Section 2
 
@@ -179,7 +191,7 @@ concernant la personne en cause:
 1. le sexe,
 2. la date de naissance,
 3. le domicile,
-4. le nom, l’adresse et le numéro de téléphone si l’ordonnance du 13 janvier 1999 sur les déclarations de médecin et de laboratoire2 l’exige en
+4. le nom, l’adresse et le numéro de téléphone si l’ordonnance du 13 janvier 1999 sur les déclarations de médecin et de laboratoire3 l’exige en
 raison de mesures touchant les personnes, sinon seulement les initiales;
 
 d.
@@ -196,33 +208,31 @@ Déclaration complémentaire de médecin
 1 En vue d’estimer le besoin d’agir et de compléter les données épidémiologiques
 
 concernant notamment le diagnostic, la protection vaccinale, les facteurs de risques
-et les voies de transmission, les médecins déclarants ou les médecins traitants doivent fournir, dans le délai imparti, une déclaration complémentaire au médecin cantonal qui en fait la demande.
-2 La déclaration complémentaire doit contenir les indications suivantes:
+et les voies de transmission, les médecins déclarants ou les médecins traitants doi-
 
-a.
-2
+3
 
-concernant l’observation soumise à déclaration:
 RS 818.141.11
 
 3
 
 818.141.1
 
-1.
-2.
-3.
-4.
-5.
-b.
-
 Lutte contre les maladies
 
-la description,
-la date du diagnostic ou la date du début de la maladie,
-les analyses de laboratoire effectuées,
-l’évolution,
-le status vaccinal;
+vent fournir, dans le délai imparti, une déclaration complémentaire au médecin cantonal qui en fait la demande.
+2 La déclaration complémentaire doit contenir les indications suivantes:
+
+a.
+
+concernant l’observation soumise à déclaration:
+1. la description,
+2. la date du diagnostic ou la date du début de la maladie,
+3. les analyses de laboratoire effectuées,
+4. l’évolution,
+5. le status vaccinal;
+
+b.
 
 concernant l’exposition:
 1. le lieu,
@@ -236,7 +246,7 @@ les mesures prises;
 d.
 
 concernant la personne en cause:
-1. le nom, l’adresse et le numéro de téléphone si l’ordonnance du 13 janvier 1999 sur les déclarations de médecin et de laboratoire3 l’exige en
+1. le nom, l’adresse et le numéro de téléphone si l’ordonnance du 13 janvier 1999 sur les déclarations de médecin et de laboratoire4 l’exige en
 raison de mesures touchant les personnes, sinon seulement les initiales;
 2. le sexe,
 3. la date de naissance,
@@ -256,15 +266,13 @@ Déclaration de laboratoire
 
 La déclaration de laboratoire doit contenir les indications suivantes:
 
-3
 4
 
 4
 
 a.
 
-le diagnostic de laboratoire avec le résultat du test et son interprétation
-éventuelle, tels qu’ils sont déclarés au médecin mandant;
+le diagnostic de laboratoire avec le résultat du test et son interprétation éventuelle, tels qu’ils sont déclarés au médecin mandant;
 
 b.
 
@@ -275,13 +283,18 @@ c.
 concernant la personne en cause:
 1. le sexe,
 2. la date de naissance,
-3. le domicile,
-4. le nom, l’adresse et le numéro de téléphone si l’ordonnance du 13 janvier 1999 sur les déclarations de médecin et de laboratoire4 l’exige en
-raison de mesures touchant les personnes, sinon seulement les initiales;
-RS 818.141.11
 RS 818.141.11
 
 Maladies transmissibles de l’homme. Déclaration
+
+3.
+4.
+
+818.141.1
+
+le domicile,
+le nom, l’adresse et le numéro de téléphone si l’ordonnance du 13 janvier 1999 sur les déclarations de médecin et de laboratoire5 l’exige en
+raison de mesures touchant les personnes, sinon seulement les initiales;
 
 d.
 
@@ -301,14 +314,16 @@ Art. 9
 
 Autres renseignements et déclarations
 
-818.141.1
-
 1 Tout médecin et tout laboratoire est tenu de fournir au médecin cantonal ou à
 
 l’office, à leur demande, les renseignements nécessaires aux investigations épidémiologiques.
 2 Si, dans l’exercice de leurs activités, ils constatent la poussée d’une maladie ou un
-nombre inattendu d’observations, ils les annoncent au médecin cantonal dans le délai imparti pour la déclaration, même si l’ordonnance du 13 janvier 1999 sur les déclarations de médecin et de laboratoire5 n’en exige pas la déclaration.
-3 Aux fins d’enquête plus approfondie sur certaines observations, l’office peut demander aux laboratoires de remettre aux médecins traitants un questionnaire spécial
+
+nombre inattendu d’observations, ils les annoncent au médecin cantonal dans le délai
+imparti pour la déclaration, même si l’ordonnance du 13 janvier 1999 sur les déclarations de médecin et de laboratoire6 n’en exige pas la déclaration.
+3 Aux fins d’enquête plus approfondie sur certaines observations, l’office peut de-
+
+mander aux laboratoires de remettre aux médecins traitants un questionnaire spécial
 joint au résultat de l’examen.
 
 Section 3
@@ -322,30 +337,34 @@ Coordination et transmission des déclarations
 1 Les médecins cantonaux sont compétents pour la réception et le premier traitement
 
 des déclarations visées aux art. 6, 7 et 8.
-2 Ils transmettent les déclarations dans le délai de déclaration à l’office et ils informent le médecin cantonal d’un autre canton ou l’autorité sanitaire régionale d’un
+2 Ils transmettent les déclarations dans le délai de déclaration à l’office et ils infor-
+
+ment le médecin cantonal d’un autre canton ou l’autorité sanitaire régionale d’un
 pays voisin lorsque cela est nécessaire pour lutter contre la propagation d’une maladie.
 3 Ils veillent, au sein de leur canton, à l’échange réciproque des informations avec le
+
 chimiste cantonal, le vétérinaire cantonal et le pharmacien cantonal.
 
-Art. 11
-
-Demande de renseignements et investigations en cas de poussées
-de maladies
-
-1 Les médecins cantonaux sont compétents pour demander des renseignements aux
-médecins et aux laboratoires (art. 9, al. 1). Ils informent l’office des renseignements
-obtenus.
-
 5
+6
 
+RS 818.141.11
 RS 818.141.11
 
 5
 
 818.141.1
+Art. 11
 
 Lutte contre les maladies
 
+Demande de renseignements et investigations en cas de poussées
+de maladies
+
+1 Les médecins cantonaux sont compétents pour demander des renseignements aux
+
+médecins et aux laboratoires (art. 9, al. 1). Ils informent l’office des renseignements
+obtenus.
 2 Ils sont compétents pour élucider les poussées de maladies. Ils peuvent faire appel
 
 à l’office.
@@ -361,22 +380,25 @@ Instruments de déclaration
 1 L’office fournit aux médecins cantonaux, aux médecins et aux laboratoires des
 
 formulaires de déclaration.
-2 L’office détermine le système de transmission électronique, le programme et
-l’équipement.
+2 L’office
 
+détermine le système de transmission électronique, le programme et
+l’équipement.
 Art. 13
 
 Contenu des déclarations, coordination et information
 
 1 Une fois par an, l’office vérifie, au besoin avec les médecins cantonaux et les so-
 
-ciétés spécialisées, les déclarations quant à leur nécessité et à leur opportunité. Il
-publie dans son Bulletin les annexes mises à jour de l’ordonnance du 13 janvier
-1999 sur les déclarations de médecin et de laboratoire6.
-2 Il coordonne avec l’Office vétérinaire fédéral la surveillance des infections provenant d’animaux ou de denrées alimentaires d’origine animale.
-3 Il traite les données déclarées, fournit sur support électronique des statistiques rendues anonymes et publie dans son Bulletin une statistique hebdomadaire anonyme; il
-commente les événements importants.
+ciétés spécialisées, les déclarations quant à leur nécessité et à leur opportunité. Il publie dans son Bulletin les annexes mises à jour de l’ordonnance du 13 janvier 1999
+sur les déclarations de médecin et de laboratoire7.
+2 Il coordonne avec l’Office vétérinaire fédéral la surveillance des infections prove-
 
+nant d’animaux ou de denrées alimentaires d’origine animale.
+3 Il traite les données déclarées, fournit sur support électronique des statistiques ren-
+
+dues anonymes et publie dans son Bulletin une statistique hebdomadaire anonyme; il
+commente les événements importants.
 Art. 14
 
 Transmission de déclarations à des autorités
@@ -391,30 +413,27 @@ Recherche de données statistiques
 L’office peut, de sa propre initiative ou à la demande d’un médecin cantonal, exiger
 des renseignements sur des maladies transmissibles ne permettant pas d’identifier les
 personnes en cause, notamment de la part:
+a.
 
-6
 7
 
 6
 
-a.
-
 de l’Office fédéral de la statistique: données démographiques, sur les causes
 de décès (statistique des décès et des causes de décès selon l’ordonnance du
-30 juin 1993 concernant l’exécution des relevés statistiques fédéraux7) et sur
-les hospitalisations (statistique des hôpitaux) imputables aux maladies
-transmissibles;
-
-b.
-
-de l’Office fédéral des assurances sociales: données démographiques et données cliniques sur les maladies transmissibles congénitales et invalidantes;
 
 RS 818.141.11
-RS 431.012.1
 
 Maladies transmissibles de l’homme. Déclaration
 
 818.141.1
+
+30 juin 1993 concernant l’exécution des relevés statistiques fédéraux8) et sur
+les hospitalisations (statistique des hôpitaux) imputables aux maladies
+transmissibles;
+b.
+
+de l’Office fédéral des assurances sociales: données démographiques et données cliniques sur les maladies transmissibles congénitales et invalidantes;
 
 c.
 
@@ -431,7 +450,7 @@ e.
 de la Croix-Rouge suisse: données sur les maladies transmissibles liées au
 sang, aux produits sanguins et aux organes;
 
-f.8
+f.9
 
 de l’Institut suisse des produits thérapeutiques: données sur les effets secondaires des vaccins et des immunoglobulines.
 
@@ -440,9 +459,11 @@ Art. 16
 Demandes de renseignements et investigations en cas de poussées
 de maladies
 
-1 L’office peut demander des renseignements aux médecins et aux laboratoires
-(art. 9, al. 1) de même qu’aux hôpitaux qui ont fourni des données aux offices et
-institutions (art. 15). Il informe les médecins cantonaux des renseignements obtenus.
+1 L’office
+
+peut demander des renseignements aux médecins et aux laboratoires
+(art. 9, al. 1) de même qu’aux hôpitaux qui ont fourni des données aux offices et institutions (art. 15). Il informe les médecins cantonaux des renseignements obtenus.
+
 2 L’office peut charger un canton d’enquêter sur la poussée d’une maladie.
 
 Art. 17
@@ -452,8 +473,7 @@ Décisions de l’office
 L’office peut décider:
 a.
 
-que les observations négatives seront déclarées si cela est nécessaire pour
-lutter contre la propagation d’une maladie;
+...10
 
 b.
 
@@ -476,28 +496,30 @@ personnes.
 2 Les formulaires de déclaration doivent être détruits après leur saisie par voie élec-
 
 tronique.
+8
+9
+10
+
+RS 431.012.1
+Nouvelle teneur selon le ch. II 12 de l’O du 17 oct. 2001, en vigueur depuis le 1er janv.
+2002 (RO 2001 3294).
+Abrogée par le ch. I de l'O du 15 déc. 2003 (RO 2003 4841).
+
+7
+
+818.141.1
 Art. 19
+
+Lutte contre les maladies
 
 Coordination avec l’armée
 
 1 L’obligation de déclarer incombant aux médecins militaires et aux laboratoires de
 
 l’armée ainsi que la procédure de déclaration sont régies par la présente ordonnance.
-
-8
-
-Nouvelle teneur selon le ch. II 12 de l’O du 17 oct. 2001, en vigueur depuis le 1er janv.
-2002 (RO 2001 3294).
-
-7
-
-818.141.1
-
-Lutte contre les maladies
-
 2 En cas de situations particulières (mobilisation, faits de guerre, catastrophes, etc.),
-le département peut, avec l’accord du Département fédéral de la défense, de la protection de la population et des sports, régler autrement l’obligation de déclarer incombant aux organes militaires et la procédure de déclaration.
 
+le département peut, avec l’accord du Département fédéral de la défense, de la protection de la population et des sports, régler autrement l’obligation de déclarer incombant aux organes militaires et la procédure de déclaration.
 Art. 20
 
 Recherche épidémiologique
@@ -517,10 +539,12 @@ Principes
 1 L’office peut convenir avec des médecins, des laboratoires, des hôpitaux, des clini-
 
 ques universitaires ou d’autres institutions qu’ils feront des déclarations de leur propre gré.
-2 Il traite les déclarations reçues. Il peut charger des tiers de l’évaluation. Il publie
-les résultats dans son Bulletin et les tient à la disposition des participants à la déclaration et des médecins cantonaux.
-3 Il fixe par écrit le programme d’enquête. A cet effet, il peut instituer une commission du programme.
+2 Il traite les déclarations reçues. Il peut charger des tiers de l’évaluation. Il publie les
+résultats dans son Bulletin et les tient à la disposition des participants à la déclaration
+et des médecins cantonaux.
+3 Il fixe par écrit le programme d’enquête. A cet effet, il peut instituer une commis-
 
+sion du programme.
 Art. 22
 
 Procédure et contenu des déclarations
@@ -529,8 +553,13 @@ Procédure et contenu des déclarations
 
 participe volontairement aux déclarations annonce les observations
 mentionnées dans le programme.
-2 Les déclarations ne peuvent contenir d’indication permettants d’établir l’identité
-des personnes en cause.
+
+2 Les déclarations ne peuvent contenir d’indication permettant d’établir l’identité des
+personnes en cause.
+
+8
+
+Maladies transmissibles de l’homme. Déclaration
 
 Section 6
 
@@ -540,15 +569,23 @@ Art. 23
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 21 septembre 1987 concernant la déclaration9 est abrogée.
+818.141.1
+
+L’ordonnance du 21 septembre 1987 concernant la déclaration11 est abrogée.
 Art. 24
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er mars 1999.
 
-9
-
-8
+11
 
 [RO 1987 1297 1421, 1993 967 art. 20 ch. 2, 1994 2265]
+
+9
+
+818.141.1
+
+10
+
+Lutte contre les maladies
