@@ -4,8 +4,8 @@ sr: "916.151"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/51"
 title: "Ordinanza del 7 dicembre 1998 concernente la produzione e la commercializzazione del materiale vegetale di moltiplicazione (Ordinanza sul materiale di moltiplicazione)"
 lang: "it"
-version: "2000-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/51/20000701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-51-20000701-it-pdf-a.pdf"
+version: "2001-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/51/20010301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-51-20010301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,10 +16,11 @@ del materiale vegetale di moltiplicazione
 916.151
 
 (Ordinanza sulle sementi)
-del 7 dicembre 1998 (Stato 27 giugno 2000)
+del 7 dicembre 1998 (Stato 20 febbraio 2001)
 
 Il Consiglio federale svizzero,
-visti gli articoli 160 capoversi 1 a 5, 161, 162, 164 e 177 della legge sull’agricoltura1,
+visti gli articoli 160 capoversi 1 a 5, 161, 162, 164 e 177 della legge del 29 aprile
+19981 sull’agricoltura,
 ordina:
 
 Sezione 1: Disposizioni generali
@@ -262,8 +263,8 @@ geneticamente modificata, è necessaria una nuova autorizzazione.
 4
 
 Introdotto dal n. 3 dell’all. 5 dell’O del 25 ago. 1999 sull’emissione deliberata
-nell'ambiente, in vigore dal 1° nov. 1999 (RS 814.911).
-Nuovo testo giusta il n. I dell'O del 5 giu. 2000 (RU 2000 1646).
+nell’ambiente, in vigore dal 1° nov. 1999 (RS 814.911).
+Nuovo testo giusta il n. I dell’O del 5 giu. 2000 (RU 2000 1646).
 
 916.151
 
@@ -274,7 +275,7 @@ O sulle sementi
 zato come varietà necessita parimenti di un’autorizzazione.5
 Art. 9b6
 
-Procedura d'autorizzazione per le varietà geneticamente
+Procedura d’autorizzazione per le varietà geneticamente
 modificate
 
 1 Le domande d’autorizzazione per le varietà geneticamente modificate devono es-
@@ -342,7 +343,7 @@ cializzazione a talune categorie.
 
 Nuovo testo giusta il n. I dell’O del 5 giu. 2000 (RU 2000 1646).
 Introdotto dal n. 3 dell’all. 5 dell’O del 25 ago. 1999 sull’emissione deliberata
-nell'ambiente, in vigore dal 1° nov. 1999 (RS 814.911).
+nell’ambiente, in vigore dal 1° nov. 1999 (RS 814.911).
 RS 814.911
 
 5
@@ -591,23 +592,28 @@ aperto, il sistema di chiusura o l’etichetta ufficiale siano danneggiati.
 
 zione, all’imballaggio e alla relativa chiusura. Per determinate specie, esso può prevedere deroghe concernenti l’imballaggio e la relativa chiusura.
 
-Sezione 4: Aiuti finanziari per la produzione di mais da seme
+Sezione 4: Aiuti finanziari per la produzione di sementi17
 Art. 18
-1 Al fine di garantire una produzione svizzera adeguata di mais da seme, l’Ufficio
-federale concede aiuti finanziari a organizzazioni idonee.
+1 Al fine di garantire una produzione svizzera adeguata di sementi di mais e piante
+foraggere, l’Ufficio federale concede aiuti finanziari a organizzazioni idonee.18
 
 13
 14
 15
 16
 
+17
+18
+
 RS 916. 161
-Nuovo testo giusta l’all. 2 n. 7 dell’ O del 23 giu. 1999 sui prodotti fitosanitari, in vigore
+Nuovo testo giusta l’all. 2 n. 7 dell’O del 23 giu. 1999 sui prodotti fitosanitari, in vigore
 dal 1° ago. 1999 (RS 916.161).
 X= nome dell’organismo geneticamente modificato.
-Introdotto dal n. 3 dell'all. 5 dell'O del 25 ago. 1999 sull'emissione deliberata
-nell'ambiente, in vigore dal 1° nov. 1999 (RS 814.911). Nuovo testo giusta il n. I dell'O
+Introdotto dal n. 3 dell’all. 5 dell’O del 25 ago. 1999 sull’emissione deliberata
+nell’ambiente, in vigore dal 1° nov. 1999 (RS 814.911). Nuovo testo giusta il n. I dell’O
 del 5 giu. 2000 (RU 2000 1646).
+Nuovo testo giusta il n. I dell’O del 10 gen. 2001, in vigore dal 1° mar. 2001 (RU 2001 333).
+Nuovo testo giusta il n. I dell’O del 10 gen. 2001, in vigore dal 1° mar. 2001 (RU 2001 333).
 
 9
 
@@ -616,7 +622,15 @@ del 5 giu. 2000 (RU 2000 1646).
 Agricoltura
 
 2 Esso decide, su domanda, in merito alla ripartizione degli aiuti finanziari fra le organizzazioni interessate, con le quali conclude un contratto che verte sulle prestazioni, le condizioni e gli oneri relativi all’aiuto finanziario.
-3 Gli aiuti finanziari ammontano al massimo a un milione di franchi l’anno.
+3 Gli aiuti finanziari ammontano al massimo l’anno a:
+
+a.
+
+1 milione di franchi per il mais;
+
+b.
+
+300 000 franchi per le piante foraggere.19
 
 Sezione 5: Statistica e procedura di opposizione
 Art. 19
@@ -653,16 +667,21 @@ assisterlo nei suoi compiti di controllo.
 3 Esso può nominare comitati tecnici composti di rappresentanti delle cerchie inte-
 
 ressate che lo consigliano nell’esecuzione della presente ordinanza e delle disposizioni emanate in virtù della stessa.
-4 Esso può prelevare, far prelevare o esigere campioni e analizzarli o farli analizzare
-a spese delle aziende che fanno certificare, producono o commercializzano il materiale.
-5 Esso può delegare determinati compiti di sua competenza ad organi indipendenti di
-controllo. Questi possono riscuotere tasse adeguate che coprano le loro spese.
+
+19
 
 10
+
+Nuovo testo giusta il n. I dell’O del 10 gen. 2001, in vigore dal 1° mar. 2001 (RU 2001 333).
 
 916.151
 
 O sulle sementi
+
+4 Esso può prelevare, far prelevare o esigere campioni e analizzarli o farli analizzare
+a spese delle aziende che fanno certificare, producono o commercializzano il materiale.
+5 Esso può delegare determinati compiti di sua competenza ad organi indipendenti di
+controllo. Questi possono riscuotere tasse adeguate che coprano le loro spese.
 
 Art. 23
 
