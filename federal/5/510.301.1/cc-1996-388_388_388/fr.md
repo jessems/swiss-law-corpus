@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/388_388_388"
 title: "Ordonnance du DDPS du 12 décembre 1995 sur l'administration de l'armée (OAA-DDPS)"
 short: "OAA-DDPS"
 lang: "fr"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/388_388_388/20030101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-388_388_388-20030101-fr-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/388_388_388/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-388_388_388-20040101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’administration de l’armée
 510.301.1
 
 (OAA–DDPS)
-du 12 décembre 1995 (Etat le 24 décembre 2002)
+du 12 décembre 1995 (Etat le 27 juillet 2004)
 
 Le Département fédéral de la défense, de la protection de la population et
 des sports,
@@ -26,85 +26,53 @@ après entente avec le Département fédéral des finances,
 arrête:
 
 Chapitre 1
-Art. 1
 
-Caisses
-Contribution à la caisse d’unité
-(art. 20, let. a, OAA)
+...
 
-La contribution par jour de solde, prélevée sur la caisse de service pour la caisse
-d’unité, est de:
-a.3 15 centimes dans les formations aux services de perfectionnement de la
-troupe;
-b. et c. ...4
-Art. 2
-
-Indemnité pour le matériel de bureau
-(art. 20, let. b, OAA)
-
-Pour le matériel de bureau acheté sur les fonds de la caisse d’unité, les indemnités
-ci-après peuvent être prélevées sur la caisse de service pour la caisse d’unité:
-Fr.
-
-a.
-
-b.
-
-états-majors de bataillon, de groupe, de groupe d’exploitation,
-du corps des pilotes de pointage, du service des avalanches de
-l’armée, pour chaque unité subordonnée pendant le service.
-
-100.—
-
-unités et détachements de toutes les armes
-
-75.—
-
-RO 1996 388
-1
-Nouvelle dénomination selon l’ACF du 19 nov. 1997 (non publié). Il a été tenu compte
-de cette modification dans tout le présent texte.
-2
-RS 510.301
-3
-Nouvelle teneur selon le ch. I de l’O du DDPS du 2 oct. 1996, en vigueur depuis
-le 1er janv. 1997 (RO 1997 2756).
-4
-Abrogées par le ch. I de l’O du DDPS du 6 déc. 1999 (RO 2000 67).
-
-1
-
-510.301.1
+Art. 1 et 23
 
 Chapitre 2
 Art. 3
-
-Organisation et administration
 
 Cas particuliers
 Frais d’inhumation
 (art. 58 OAA)
 
 1 Lorsqu’un militaire est décédé au service, les frais d’inhumation ci-après peuvent
-être couverts par la caisse de service:
 
+être couverts par la caisse de service:
 a.
 
 la couronne ou les fleurs;
 
 b.
 
-les avis mortuaires de la troupe dans les quotidiens, conformément aux
-usages locaux: en règle générale pas plus de trois et six au plus dans les cas
-exceptionnels dûment motivés;
+les avis mortuaires de la troupe dans les quotidiens, conformément aux usages locaux: en règle générale pas plus de trois et six au plus dans les cas exceptionnels dûment motivés;
 
 c.
 
-l’escorte militaire.5
+l’escorte militaire.4
 
 2 Le commandant certifie l’exactitude des pièces.
 
+RO 1996 388
+1
+Nouvelle dénomination selon l’ACF du 19 nov. 1997 (non publié). Il a été tenu compte de
+cette modification dans tout le présent texte.
+2
+RS 510.301
+3
+Abrogés par le ch. I de l’O du DDPS du 28 oct. 2003, avec effet au 1er janv. 2004
+(RO 2003 4059).
+4
+Nouvelle teneur selon le ch. I de l’O du DDPS du 6 déc. 1999 (RO 2000 67).
+
+1
+
+510.301.1
 Art. 4
+
+Organisation et administration
 
 Collaborateurs ecclésiastiques
 (art. 59 et 103 OAA)
@@ -114,40 +82,95 @@ pas aumôniers militaires, ainsi que les organistes et les sacristains sont inde
 selon l’usage local, sur les fonds de la caisse de service. Ils ont en outre droit au
 remboursement des frais de transport (billet de première classe).
 
-Chapitre 3
+Chapitre 2a5 Suppléments de solde
+(art. 40 OAA)
 
-Subsistance en nature
+Art. 4a
+1 Le montant du supplément de solde s’élève par jour, pour tous les militaires en
 
-Art. 56
+service d’instruction de base pour cadres, indépendamment du grade, à:
+a.
 
-Indemnité de service de table
-(art. 70 OAA)
+5 francs dans les écoles d’aspirants, les écoles de sous-officiers pour caporaux, les stages de formation de chefs de cuisine et les stages de formation
+de sous-officiers supérieurs;
 
-L’indemnité journalière de table (service, linge de table et condiments habituels)
-payée au cantinier qui sert l’ordinaire de la troupe est de 8 fr., par jour au plus, par
-officier ou sous-officier supérieur.
-Art. 6
+b.
 
-Subsistance service à des agents de la Confédération
-(art. 71, al. 1, let. b, OAA)
+10 francs dans les écoles de sous-officiers pour sergents chefs de groupe, les
+stages de formation technique de sergents-majors technique, les écoles
+d’aspirants officiers, les stages de formation d’officiers, les cours de cadres
+des stages pratiques ainsi que dans les stages pratiques en qualité de sous-officiers;
 
-Les agents de la Confédération en civil ou en uniforme qui prennent leurs repas avec
-la troupe paient une pension journalière de 30 francs (déjeuner 6 fr., dîner ou souper
-12 fr.). Ils paient 6 francs par subsistance intermédiaire fournie par la troupe.
+c.
+
+20 francs dans les cours de cadres des stages pratiques et les stages pratiques
+de sous-officiers supérieurs;
+
+d.
+
+25 francs dans les écoles d’officiers et les stages pratiques qu’elles comprennent;
+
+e.
+
+40 francs dans les cours de cadres des services pratiques et les services pratiques en qualité de caporal, de sergent, de sergent-major, de fourrier et de sergent-major chef;
+
+f.
+
+50 francs dans les cours de cadres des services pratiques et les services pratiques en qualité de lieutenant;
+
+g.
+
+80 francs dans les services d’instruction des sous-officiers supérieurs ou des
+officiers subalternes, pour l’accès aux fonctions de commandants d’unités ou
+d’aides de commandement à l’échelon corps de troupe.
+
+2 La fin de semaine entre deux services d’instruction consécutifs selon l’art. 13, al. 1,
+
+de l’ordonnance du 19 novembre 2003 concernant les obligations militaires
+(OOMi)6 donne droit au supplément de solde dû pour le service d’instruction qui
+suit.
 
 5
 6
 
 2
 
-Nouvelle teneur selon le ch. I de l’O du DDPS du 6 déc. 1999 (RO 2000 67).
-Nouvelle teneur selon le ch. I de l’O du DDPS du 6 déc. 1999 (RO 2000 67).
+Introduit par le ch. I de l'O du DDPS du 25 juin 2004, en vigueur depuis le 1er janv. 2004
+(RO 2004 3515).
+RS 512.21
 
 Administration de l’armée - O du DDPS
 
-Art. 7
-
 510.301.1
+
+3 Les congés généraux de plus longue durée selon l’art. 40 OOMi ne donnent pas
+
+droit au supplément de solde.
+
+Chapitre 3
+Art. 57
+
+Subsistance en nature
+Indemnité de service de table
+(art. 70 OAA)
+
+L’indemnité journalière de table (service, linge de table et condiments habituels)
+payée au cantinier qui sert l’ordinaire de la troupe est de 8 fr., par jour au plus, par
+officier ou sous-officier supérieur.
+Art. 68
+
+Subsistance fournie aux employés de l’administration fédérale
+(art. 71, al. 1, let. b, OAA)
+
+1 Les employés de l’administration fédérale et les militaires de métier, exceptés les
+
+militaires contractuels, qui prennent leurs repas avec la troupe paient une pension
+journalière de 50 francs (déjeuner 10 francs, dîner ou souper 20 francs). Ils paient
+10 francs par subsistance intermédiaire fournie par la troupe.
+2 La contribution pour le militaire contractuel s’élève au maximum à 60 % du mon-
+
+tant fixé à l’al. 1. La Base logistique de l’armée fixe le montant au cas par cas.
+Art. 7
 
 Préparation de la subsistance
 (art. 73, let. a, ch. 1, OAA)
@@ -155,34 +178,54 @@ Préparation de la subsistance
 1 L’indemnité payée au restaurateur ou au particulier pour la préparation des vivres,
 
 utilisation de la cuisine et combustible compris, est de:
-Fr.
-
 a.
 
-b.
+Fr.
 
 par personne et jour du subsistance
 (mais au maximum 20 personnes):
 (déjeuner Fr. 1.20, dîner ou souper chacun Fr. 2.40)
+
+b.
+
 dès 21 personnes par jour au maximum:
 (déjeuner Fr. 24.–, dîner ou souper chacun Fr. 48.–)
 
 6.–
 
-120.–.7
+120.–.9
 
 2 Dans des cas particuliers, l’Office fédéral des exploitations des Forces terrestres
 
 peut augmenter le taux de ces indemnités dans de justes proportions.
 
+7
+8
+9
+
+Nouvelle teneur selon le ch. I de l’O du DDPS du 6 déc. 1999 (RO 2000 67).
+Nouvelle teneur selon le ch. I de l’O du DDPS du 28 oct. 2003, en vigueur depuis le
+1er janv. 2004 (RO 2003 4059).
+Nouvelle teneur selon le I de l’O du DDPS du 22 nov. 2000, en vigueur depuis le
+1er janv. 2001 (RO 2000 2978).
+
+3
+
+510.301.1
+
+Organisation et administration
+
 Chapitre 4
 Section 1
-Art. 8
 
 Logement
 Cantonnements
+
+Art. 8
+
 Droit à la paille
-(art. 42, al. 2, AFAA8)
+
+(art. 42, al. 2, de l’AF du 30 mars 1949 concernant l’administration de l’armée (AFAA)10
 
 1 La troupe a droit aux quantités de paille suivantes:
 
@@ -207,10 +250,6 @@ Mise en compte
 (art. 42, al. 2, AFAA)
 
 La paille est facturée comme suit:
-
-7
-8
-
 a.
 
 en cas de logement en caserne: 100 % de la paille à la charge de la Confédération;
@@ -221,31 +260,34 @@ en cas de logement en cantonnement: 50 % de la paille à la charge de la
 Confédération et 50 % à la charge de la commune. Après utilisation, la paille
 reste la propriété de la commune.
 
-Fassung gemäss Ziff. I der V des VBS vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2978).
-RS 510.30
-
-3
-
-510.301.1
-
 Section 2
-Art. 10
-
-Organisation et administration
 
 Bivouacs
+
+Art. 10
+
 Droit à la paille pour les bivouacs
 (art. 42, al. 2, AFAA)
 
 1 Au bivouac, la troupe dispose normalement de la même quantité de paille qu’au
+
 cantonnement.
 2 La paille est à 100 % à la charge de la Confédération; après usage, la troupe la
 
 vend au meilleur prix possible. La recette est comptabilisée dans la caisse de service.
 
+10
+
+4
+
+RS 510.30. Actuellement «O de l’Ass. féd. (OAdma».
+
+Administration de l’armée - O du DDPS
+
 Section 3
 Art. 11
+
+510.301.1
 
 Cas particuliers
 Recours aux propriétaires de cabanes et de places de tir
@@ -264,42 +306,32 @@ Installations de tir
 1 Les indemnités payées aux communes et aux sociétés de tir pour l’usage des instal-
 
 lations de tir sont les suivantes:
-Fr.
-
 a.
 
-Indemnité forfaitaire
-Pour la préparation, la prise en charge et la remise de
-l’installation, si aucune indemnité horaire selon la lettre b n’est
+Fr.
+
+indemnité forfaitaire
+pour la préparation, la prise en charge et la remise de
+l’installation, si aucune indemnité horaire selon la let. b n’est
 demandée:
+
+b.11
+
+indemnité horaire
+pour la surveillance, pendant le tir, d’installations électriques de
+cibles-navette ou de cibles-duel ou encore de cibles à
+marquage électronique, par heure:
+
+c.
 
 50.—
 
-b.9 Indemnité horaire
-Pour la surveillance, pendant le tir, d’installations électriques de
-cibles-navette ou de cibles-duel ou encore de cibles à
-marquage électronique, par heure:
-c.
-
 25.—
 
-Indemnité par coup
-Pour l’utilisation de l’installation de tir, des cibles et du matériel
+indemnité par coup
+pour l’utilisation de l’installation de tir, des cibles et du matériel
 de marquage, collage de nouvelles cibles, colle, ronds de papier,
 courant électrique, etc. compris:
-
-9
-
-4
-
-Nouvelle teneur selon le ch. I de l’O du DDPS du 21 oct. 1997, en vigueur depuis le
-1er janv. 1998 (RO 1997 2623).
-
-Administration de l’armée - O du DDPS
-
-510.301.1
-Fr.
-
 – installations ordinaires (mouvement vertical de la cible),
 par coup:
 – installations électriques de cibles-navette ou de cibles-duel,
@@ -312,50 +344,53 @@ par coup:
 
 2 Le marquage et la sécurité sont du ressort de la troupe.
 
-Section 410 ...
+Section 412
+
+...
+
 Art. 13
 
-Chapitre 511 ...
+11
+12
+
+Nouvelle teneur selon le ch. I de l’O du DDPS du 21 oct. 1997, en vigueur depuis le
+1er janv. 1998 (RO 1997 2623).
+Abrogée par le ch. I de l’O du DDPS du 8 déc. 1998 (RO 1999 882).
+
+5
+
+510.301.1
+
+Organisation et administration
+
+Chapitre 513 ...
 Art. 14
 
 Chapitre 6
-Art. 15
 
 Service sanitaire
+
+Art. 15
+
 Indemnité pour inconvénients
 (art. 127 OAA)
 
 1 Lorsque du personnel des troupes sanitaires est en service dans des hôpitaux civils,
 
 l’indemnité pour inconvénients, par homme et par jour, est de:
-a.
-
-2 francs s’il s’agit d’un engagement technique, à l’occasion d’un service
-dans un corps de troupe, ordonné par le Groupe des affaires sanitaires de
+a.14 2 francs s’il s’agit d’un engagement technique, à l’occasion d’un service
+dans un corps de troupe, ordonné ou autorisé par l’Etat-major de conduite de
 l’armée;
-
 b.
 
 3 francs s’il s’agit de l’instruction technique de spécialistes des troupes sanitaires ou du service pratique dans un hôpital, accompli isolément pendant les
 écoles de recrues sanitaires.
 
 2 L’indemnité forfaitaire comprend les frais pour la mise à disposition des bureaux,
+
 le nettoyage des locaux de travail, le prêt, le blanchissage et la remise en état du
 linge d’hôpital, les autres frais accessoires, ainsi que, en général, l’assurance-responsabilité civile.
-
-10
-11
-
-Abrogée par le ch. I de l’O du DDPS du 8 déc. 1998 (RO 1999 882).
-Abrogé par le ch. I de l'O du DDPS du 21 nov. 2002 (RO 2002 4203).
-
-5
-
-510.301.1
-
-Art. 1612
-
-Organisation et administration
+Art. 1615
 
 Contribution des hôtes
 (art. 128 OAA)
@@ -365,18 +400,37 @@ pour la subsistance et le logement dans les camps de l’armée pour handicapés
 
 Chapitre 7
 Section 1
-Art. 17
 
 Animaux de l’armée
 Chevaux et mulets
+
+Art. 17
+
 Litière
 (art. 42, al. 2, AFAA)
 
 1 La litière est de 4 kg par jour et par cheval ou mulet et de 1 kg par tête de bétail de
+
 boucherie.
 2 Le jour du licenciement ou de l’abattage ne donne pas droit à la litière.
 
+13
+14
+15
+
+6
+
+Abrogé par le ch. I de l’O du DDPS du 21 nov. 2002 (RO 2002 4203).
+Nouvelle teneur selon le ch. I de l’O du DDPS du 28 oct. 2003, en vigueur depuis le
+1er janv. 2004 (RO 2003 4059).
+Nouvelle teneur selon le ch. I de l’O du DDPS du 29 oct. 2001, en vigueur depuis
+le 1er janv. 2002 (RO 2001 2708).
+
+Administration de l’armée - O du DDPS
+
 Art. 18
+
+510.301.1
 
 Mise en compte
 (42, al. 2, AFAA)
@@ -405,18 +459,6 @@ Subsistance
 
 La subsistance en nature ou en espèces pour les chiens militaires est de 5 francs par
 chien et par jour.
-
-12
-
-6
-
-Nouvelle teneur selon le ch. I de l’O du DDPS du 29 oct. 2001, en vigueur depuis
-le 1er janv. 2002 (RO 2001 2708).
-
-510.301.1
-
-Administration de l’armée - O du DDPS
-
 Art. 22
 
 Activités hors du service avec des chiens militaires
@@ -430,13 +472,16 @@ Chapitre 8
 
 Véhicules
 
-Art. 2313
+Art. 2316
 
 Indemnité kilométrique
 (art. 145 OAA)
 
 Les indemnités pour l’usage de véhicules à moteur privés sont, par kilomètre de
 voyage de service et indépendamment de la cylindrée, de:
+
+16
+
 a.
 
 60 centimes pour les voitures;
@@ -446,23 +491,34 @@ b.
 25 centimes pour les motocycles et les scooters (y compris les motocycles
 légers et les cyclomoteurs).
 
+Nouvelle teneur selon le ch. I de l’O du DDPS du 21 nov. 2002, en vigueur depuis le
+1er janv. 2003 (RO 2002 4203).
+
+7
+
+510.301.1
 Art. 24
+
+Organisation et administration
 
 Installations de garage
 
 1 Les indemnités suivantes sont payées pour l’utilisation des installations de garage
 
-privés:
+privées:
 Motocycle
 ou remorque
 de voiture
 tout terrain
 
 a.
+
+utilisation occasionnelle de la
+place de lavage, tuyau et eau
+compris
+
 b.
 
-utilisation occasionnelle de la place
-de lavage, tuyau et eau compris
 supplément pour:
 – utilisation de l’élévateur
 – utilisation de la pompe à eau à
@@ -502,22 +558,10 @@ Fr.
 
 Fr.
 
-2 La troupe n’indemnise pas l’utilisation des installations de graissage à haute pression ni des installations de jets de vapeur.
+2 La troupe n’indemnise pas l’utilisation des installations de graissage à haute pres-
 
-Art. 2514
-
-13
-14
-
-Nouvelle teneur selon le ch. I de l’O du DDPS du 21 nov. 2002, en vigueur depuis le
-1er janv. 2003 (RO 2002 4203).
-Abrogé par le ch. I de l’O du DDPS du 22 nov. 2000 (RO 2000 2798).
-
-7
-
-510.301.1
-
-Organisation et administration
+sion ni des installations de jets de vapeur.
+Art. 2517
 
 Chapitre 9
 
@@ -527,7 +571,7 @@ Art. 26
 
 Abrogation du droit en vigueur
 
-L’ordonnance du DDPS15 du 15 août 198616 sur l’administration de l’armée est
+L’ordonnance du DDPS18 du 15 août 198619 sur l’administration de l’armée est
 abrogée.
 Art. 27
 
@@ -535,10 +579,12 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1996.
 
-15
-16
+17
+18
+19
 
 8
 
+Abrogé par le ch. I de l’O du DDPS du 22 nov. 2000 (RO 2000 2798).
 Nouvelle abréviation selon l’ACF du 19 déc. 1997 (non publié).
 [RO 1986 1774, 1989 2501, 1990 1745, 1991 2578, 1992 2207, 1993 2827, 1994 2438]
