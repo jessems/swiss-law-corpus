@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244"
 title: "Verordnung vom 7. Dezember 1998 über die Ein- und Ausfuhr von Gemüse, Obst und Gartenbauerzeugnissen (VEAGOG)"
 short: "VEAGOG"
 lang: "de"
-version: "2000-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244/20000301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3244_3244_3244-20000301-de-pdf-a.pdf"
+version: "2001-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3244_3244_3244-20010101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,11 +17,11 @@ Obst und Gartenbauerzeugnissen
 916.121.10
 
 (VEAGOG)
-vom 7. Dezember 1998 (Stand am 22. Februar 2000)
+vom 7. Dezember 1998 (Stand am 19. Dezember 2000)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 10, 21 Absätze 2 und 4, 177, 180 Absatz 3, 181 Absatz 3
-und 185 Absatz 3 des Landwirtschaftsgesetzes1,
+und 185 Absatz 3 des Landwirtschaftsgesetzes vom 29. April 19981,
 verordnet:
 
 1. Kapitel: Allgemeine Bestimmungen
@@ -76,9 +76,8 @@ gleichartiger Schweizer Ware handelsüblicher Qualität festgelegt. Als
 gleichartig gelten ungeachtet der Art ihrer Verpackung Waren, die in der
 gleichen Tarifnummer und allenfalls statistischen Sonderausscheidung aufgeführt sind.
 
-2 Ausserhalb der Perioden nach Absatz 1 Buchstaben a und b können frisches Ge-
+2 Ausserhalb der Perioden nach Absatz 1 Buchstaben a und b können frisches Gemüse und frisches Obst zum KZA eingeführt werden, sofern das Bundesamt Zollkontingentsteilmengen freigibt.
 
-müse und frisches Obst zum KZA eingeführt werden, sofern das Bundesamt Zollkontingentsteilmengen freigibt.
 Art. 5
 
 Freigabe von Zollkontingentsteilmengen
@@ -94,8 +93,8 @@ Anhang 1 der Agrareinfuhrverordnung vom 7. Dezember 19983 zur Anwendung. Er
 kann vom Eidgenössischen Volkswirtschaftsdepartement (Departement) geändert
 werden.
 3 In Abweichung von Absatz 2 kann das Bundesamt Zollkontingentsteilmengen für
-
 die Einfuhr freigeben:
+
 a.
 
 wenn das Angebot an Schweizer Obst oder Schweizer Gemüse den Bedarf
@@ -104,7 +103,7 @@ der Verarbeitungsindustrie für die Herstellung von Produkten der Tarifnummern 0
 b.
 
 vom 1. April bis zum 14. Juni bis zu 2500 t Äpfel der Tarifnummern
-0808.1022 und 0808.1032, um die Angebotsvielfalt zu vergrössern. 4
+0808.1022 und 0808.1032, um die Angebotsvielfalt zu vergrössern.4
 
 Art. 6
 
@@ -145,10 +144,9 @@ bei Setzzwiebeln, Rosenkohl, Witloof-Zichorie, Grünspargeln und Auberginen: nac
 Inlandleistung. Das Bundesamt legt für die Periode, in der die Zollkontingentsteilmenge für die Einfuhr freigegeben ist, einen Verteilschlüssel für die
 Zollkontingentsanteile gemäss der Inlandleistung fest.
 
-2 Die nach Artikel 5 Absatz 3 für die Einfuhr freigegebenen Zollkontingentsteilmen-
-
-gen werden anteilsmässig auf Grund der beantragten Mengen zugeteilt. Das Bundesamt kann die Zuteilung der Zollkontingentsanteile an Auflagen binden, welche sicherstellen, dass die eingeführte Ware industriell verarbeitet wird. Gemäss der anteilsmässigen Verteilung auf Grund der beantragten Mengen getätigte Einfuhren
+2 Die nach Artikel 5 Absatz 3 für die Einfuhr freigegebenen Zollkontingentsteilmengen werden anteilsmässig auf Grund der beantragten Mengen zugeteilt. Das Bundesamt kann die Zuteilung der Zollkontingentsanteile an Auflagen binden, welche sicherstellen, dass die eingeführte Ware industriell verarbeitet wird. Gemäss der anteilsmässigen Verteilung auf Grund der beantragten Mengen getätigte Einfuhren
 werden bei der Verteilung nach den Kriterien von Absatz 1 nicht berücksichtigt.
+
 Art. 76
 
 Auflagen
@@ -186,13 +184,14 @@ Frische Früchte und frisches Gemüse dürfen ohne GEB und zum KZA in allen Verk
 
 Fassung gemäss Ziff. I der V vom 12. Jan. 2000, in Kraft seit 1. März 2000 (AS 2000
 392).
-[1998 3260, 1999 780 1346 1455 1456 1818 2083 2191 2621 2760 3046 3667.
+[AS 1998 3260, 1999 780 1346 1455 1456 1818 2083 2191 2621 2760 3046 3667.
 AS 2000 394 Art. 6]. Siehe heute die VEAGOG-Freigabeverordnung vom 12. Jan. 2000
 (SR 916.121.100).
 
 3
 
 916.121.10
+
 Art. 9
 
 Landwirtschaft
@@ -202,9 +201,7 @@ Qualitätskontrolle für die Ausfuhr
 1 Die Waren nach Anhang 2 unterstehen der Konformitätskontrolle gemäss den im
 
 selben Anhang aufgeführten Normen des Wirtschaftsausschusses der Vereinten Nationen für Europa (ECE/UNO).
-2 Das Bundesamt passt die Angaben im Anhang 2 dem letzten Stand der ECE/UNO-
-
-Normen an.
+2 Das Bundesamt passt die Angaben im Anhang 2 dem letzten Stand der ECE/UNONormen an.
 
 2. Abschnitt: Tiefkühlgemüse
 Art. 10
@@ -297,8 +294,8 @@ Versorgung des inländischen Marktes vorübergehend erhöhen.
 
 gen Marktbedürfnisse frei.
 3 Die Verteilung der zusätzlichen Mengen erfolgt nach denselben Kriterien wie bei
-
 den Zollkontingenten.
+
 Art. 16
 
 Zuteilung der Zollkontingentsanteile an den Zollkontingenten
@@ -312,6 +309,7 @@ zweiten Semesters zugeteilt. Das Zollkontingent Nummer 21 wird zu gleichen Teile
 5
 
 916.121.10
+
 Art. 17
 
 Landwirtschaft
@@ -320,16 +318,12 @@ Zuteilung der Zollkontingentsanteile an den Zollkontingenten
 Nummer 29 und 31
 
 1 Die Zollkontingentsanteile am Zollkontingent Nummer 29 werden vom Bundesamt
-
 in der Reihenfolge der eingehenden Gesuche in Tranchen von bis zu 5 Tonnen pro
 Berechtigten und Gesuch zugeteilt. Der Inhaber einer Tranche kann ein weiteres Gesuch stellen, sobald die vorangehende Tranche importiert worden ist. Nicht verwendete Tranchen oder Restanteile verfallen mit Ablauf der gewährten Frist und können
 ein weiteres Mal zugeteilt werden.
 2 Die Zollkontingentsanteile am Zollkontingent Nummer 31 werden vom Bundesamt
-
 nach Massgabe der Inlandleistung im Exportbereich zugeteilt.
-3 Zollkontingentsanteile am Zollkontingent Nummer 31 werden nur jenen Gesuch-
-
-stellern zugeteilt, die vorgängig und auf eigene Rechnung die verlangten Ausgleichsexporte getätigt haben.
+3 Zollkontingentsanteile am Zollkontingent Nummer 31 werden nur jenen Gesuchstellern zugeteilt, die vorgängig und auf eigene Rechnung die verlangten Ausgleichsexporte getätigt haben.
 
 5. Abschnitt: Obstgehölze
 Art. 18
@@ -343,7 +337,7 @@ Art. 19
 Bundesamt für Landwirtschaft
 
 Das Bundesamt legt die Daten nach Artikel 4 Absatz 1 Buchstabe b, Artikel 6 Absatz 1 Buchstabe a und Artikel 14 Absatz 4 und die Zollkontingentsteilmengen nach
-Artikel 5 Absätze 1 und 3 Buchstabe b in einer Verordnung fest. 8 Es veröffentlicht
+Artikel 5 Absätze 1 und 3 Buchstabe b in einer Verordnung fest.8 Es veröffentlicht
 den Inhalt dieser Verordnung und deren Änderungen in den Zollämtern. Es kann sie
 zusätzlich auf elektronischem Weg veröffentlichen. Der Text der jeweiligen Verordnungsänderungen wird in der Amtlichen Sammlung des Bundesrechts nicht veröffentlicht; auf die erfolgten Änderungen wird in der Amtlichen Sammlung monatlich
 hingewiesen. Der vollständige Text der Verordnungsänderungen kann beim Bundesamt eingesehen oder bezogen werden.
@@ -456,9 +450,9 @@ Diese Verordnung tritt am 1. Januar 1999 in Kraft.
 Ein- und Ausfuhr von Gemüse, Obst und Gartenbauerzeugnissen
 
 916.121.10
+
 Anhang 1
 (Art. 1 und 2)
-
 Marktordnung
 Tarifnummer
 
@@ -574,7 +568,7 @@ Nrn 0703.1030/1039
 – – langschaftiger Lauch (höchstens 1/6 der Schaftlänge grün, wenn
 geschnitten nur weiss), zum Abpacken in Verkaufsschalen
 – – anderer Lauch
-Kohl, Blumenkohl, Wirsingkohl, Kohlrabi und ähnliche essbare Kohlar ten der Gattung Brassica, frisch oder gekühlt:
+Kohl, Blumenkohl, Wirsingkohl, Kohlrabi und ähnliche essbare Kohlarten der Gattung Brassica, frisch oder gekühlt:
 – Blumenkohl, einschliesslich Winterblumenkohl:
 – – Cimone
 – – Romanesco
@@ -782,7 +776,7 @@ Warenbezeichnung
 – – andere Birnen und Quitten:
 – – – in offener Packung
 – – – in anderer Packung
-Aprikosen, Kirschen, Pfirsiche (einschliesslich Brugnolen und Nektari nen), Pflaumen (einschliesslich Zwetschgen), frisch, ausgenommen ein gestampfte oder zufolge des Transportes in Gärung übergegangene bzw.
+Aprikosen, Kirschen, Pfirsiche (einschliesslich Brugnolen und Nektarinen), Pflaumen (einschliesslich Zwetschgen), frisch, ausgenommen eingestampfte oder zufolge des Transportes in Gärung übergegangene bzw.
 zu Mus gewordene Früchte:
 – Aprikosen:
 – – in offener Packung
@@ -897,7 +891,7 @@ modifiziert:
 – – Pektin flüssig:
 – – – zum Amidieren, Hydrolisieren, Verseifen, Standardisieren
 – – – anderes
-Fruchtsäfte (einschliesslich Traubenmost) oder Gemüsesäfte, nicht ge goren, ohne Zusatz von Alkohol, auch mit Zusatz von Zucker oder ande ren Süssstoffen:
+Fruchtsäfte (einschliesslich Traubenmost) oder Gemüsesäfte, nicht gegoren, ohne Zusatz von Alkohol, auch mit Zusatz von Zucker oder anderen Süssstoffen:
 – Apfelsaft
 – – nicht eingedickt, in Behältnissen mit einem Fassungsvermögen
 von mehr als 3 Liter
@@ -935,7 +929,7 @@ nicht mehr als 2 Liter
 – – – – – Kernobstsaft und kernobstsafthaltige Mischungen
 – – – Gemüsesäfte:
 – – – – kernobstsafthaltige Mischungen
-Andere gegorene Getränke (z.B. Apfelwein, Birnenwein, Met); Mischun gen von gegorenen Getränken sowie Mischungen von gegorenen Ge tränken und nichtalkoholischen Getränken, anderweitig weder genannt
+Andere gegorene Getränke (z.B. Apfelwein, Birnenwein, Met); Mischungen von gegorenen Getränken sowie Mischungen von gegorenen Getränken und nichtalkoholischen Getränken, anderweitig weder genannt
 noch inbegriffen:
 – Apfel und Birnenwein
 
@@ -945,7 +939,7 @@ noch inbegriffen:
 
 Landwirtschaft
 
-Anhang 2
+Anhang 211
 (Art. 1 und 9)
 Marktordnung
 Tarifnummer
@@ -953,140 +947,135 @@ Tarifnummer
 ECE/UNO-Normen im Bereich frisches Gemüse und frisches Obst
 Ware
 
-Frische Gemüse und frisches Obst
-0702.0010/0099
-Tomaten
-0703.1020/1079
-Zwiebeln
-0703.9010/9029
-Lauch
-0704.1010/1099
-Blumenkohl
-0704.2010/2019
-Rosenkohl
-0704.9011/9049
-Kohl
-0704.9050/9059
-Broccoli
-0704.9060/9062
-Chinakohl
-0705.1111/1999
-Salate, Endiviensalate gekraust und glatt
-und
-0705.2910/2929
-0705.2110/2119
-Witloof-Zichorie (Cichorium intybus var.
-foliosum)
-0706.1010/1029
-Karotten
-0706.9021/9029
-Schwarzwurzeln
-0706.9050/9069
-Rettiche
-0707.0010/0049
-Gurken
-0708.1010/1029
-Erbsen
-0708.2021/2099
-Bohnen
-0709.2010/2090
-Spargeln
-0709.3010/3019
-Auberginen
-0709.4010/4099
-Stangensellerie
-0709.7010/7019
-Spinat
-0709.9020/9029
-Fenchel
-0709.9030/9039
-Rhabarber
-0709.9050/9059
-Zucchetti
-0808.1021/1039
-Äpfel und Birnen
-und
-0808.2021/2039
-0809.1011/1099
-Aprikosen
-0809.2010/2019
-Kirschen
-0809.4012/4094
-Pflaumen
-0810.1010/1019
-Erdbeeren
-0810.2010/2019
-Himbeeren
-
-14
-
 Nummer
 der Norm
 
-Letzte Revision
-
+Frische Gemüse und frisches Obst
+0702.0010/0099
+Tomaten
 FFV-36
+0703.1020/1079
+Zwiebeln
 FFV-25
+0703.9010/9029
+Lauch
 FFV-21
+0704.1010/1099
+Blumenkohl
 FFV-11
+0704.2010/2019
+Rosenkohl
 FFV-08
+0704.9011/9049
+Kohl
 FFV-09
+0704.9050/9059
+Broccoli
 FFV-48
+0704.9060/9062
+Chinakohl
 FFV-44
-FFV-22
-
-1997
-1988
-1991
-1996
-1988
-1988
-1998
-1991
-1991
-
-FFV-38
-
-1992
-
+0705.1111/1999 und
+0705.2910/2929
+Salate, Endiviensalate gekraust und glatt FFV-22
+0705.2110/2119
+Witloof-Zichorie (Cichorium intybus var. FFV-38
+foliosum)
+0706.1010/1029
+Karotten
 FFV-10
+0706.9021/9029
+Schwarzwurzeln
 FFV-33
+0706.9050/9069
+Rettiche
 FFV-43
+0707.0010/0049
+Gurken
 FFV-15
+0708.1010/1029
+Erbsen
 FFV-27
+0708.2021/2099
+Bohnen
 FFV-06
+0709.2010/2090
+Spargeln
 FFV-04
+0709.3010/3019
+Auberginen
 FFV-05
+0709.4010/4099
+Stangensellerie
 FFV-12
+0709.7010/7019
+Spinat
 FFV-34
+0709.9020/9029
+Fenchel
 FFV-16
+0709.9030/9039
+Rhabarber
 FFV-40
+0709.9050/9059
+Zucchetti
 FFV-41
+0808.1021/1039 und
+0808.2021/2039
+Äpfel und Birnen
 FFV-01
+0809.1011/1099
+Aprikosen
+FFV-02
+0809.2010/2019
+Kirschen
+FFV-13
+0809.4012/4094
+Pflaumen
+FFV-29
+0810.1010/1019
+Erdbeeren
+FFV-35
+0810.2010/2019
+Himbeeren
+FFV-32
 
+11
+
+14
+
+Letzte
+Revision
+
+2000
+1988
+1991
+2000
+1988
+2000
+1999
+1991
+1991
+1992
 1998
 1996
 1988
 1989
-1998
-1998
-1996
-1993
+2000
+2000
+1999
+2000
 1995
 1988
-1988
+2000
 1996
-1988
-1996
-
-FFV-02
-FFV-13
-FFV-29
-FFV-35
-FFV-32
-
+2000
+2000
 1992
 1988
-1998
+1999
 1992
 1988
+
+Fassung gemäss Ziff. I der V des BLW vom 24. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS
+2000 2928).
