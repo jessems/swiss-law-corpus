@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/28"
 title: "Ordinanza sull'energia del 7 dicembre 1998 (OEn)"
 short: "OEn"
 lang: "it"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/28/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-28-20020101-it-pdf-a.pdf"
+version: "2002-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/28/20021001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-28-20021001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza sull’energia
 730.01
 
 (OEn)
-del 7 dicembre 1998 (Stato 29 gennaio 2002)
+del 7 dicembre 1998 (Stato 24 settembre 2002)
 
 Il Consiglio federale svizzero,
 visto l’articolo 16 capoverso 1 della legge del 26 giugno 19981 sull’energia (legge,
@@ -68,6 +68,7 @@ RU 1999 207
 RS 730.0
 2
 RS 946.51
+2002-1540
 
 1
 
@@ -112,9 +113,9 @@ Esigenze generali
 
 in energia stabiliscono contrattualmente le condizioni di raccordo (p. es. i costi di
 raccordo, la retribuzione).
-2 Le condizioni di raccordo non devono discriminare i produttori indipendenti in pa-
+2 Le condizioni di raccordo non devono discriminare i produttori indipendenti in
 
-ragone con gli utenti senza propri impianti di produzione.
+paragone con gli utenti senza propri impianti di produzione.
 3 Determinando le condizioni di raccordo, occorre prendere in considerazione le
 
 condizioni temporali e l’affidabilità delle immissioni di energia di tutti i produttori
@@ -164,7 +165,8 @@ dell’approvvigionamento pubblico in energia avrebbe dovuto consentire per acqu
 2 Le prestazioni richieste dal sistema (in particolare la regolazione della rete, incluso
 
 l’adeguamento al consumo) devono essere indennizzate dal produttore indipendente.
-Se quest’ultimo immette corrente di bassa o media tensione, la sua retribuzione aumenta proporzionalmente alla spesa che l’azienda incaricata dell’approvvigionamento pubblico in energia può così evitare.
+Se quest’ultimo immette corrente di bassa o media tensione, la sua retribuzione
+aumenta proporzionalmente alla spesa che l’azienda incaricata dell’approvvigionamento pubblico in energia può così evitare.
 Art. 5
 
 Centrali idroelettriche
@@ -317,22 +319,29 @@ dell’ultimo esemplare.
 
 Art. 11
 
-Indicazione del consumo di energia
+Indicazione del consumo di energia e delle emissioni di CO27
 
 1 Chi offre o commercializza impianti, veicoli e apparecchi che soggiacciono alla
 
-procedura di omologazione energetica secondo l’articolo 7 capoverso 1 deve indicarne il consumo di energia.
-2 Il consumo di energia è indicato in modo uniforme e comparabile per i modi di
-funzionamento determinanti. I diversi valori sono comparabili se sono stati stabiliti
-secondo la stessa procedura di omologazione energetica.
-3 Le indicazioni estere sono riconosciute se sono comparabili con quelle indigene
-(art. 8 cpv. 2).
+procedura di omologazione energetica secondo l’articolo 7 capoverso 1 deve indicarne il consumo di energia. Per le automobili devono inoltre essere indicate le
+emissioni di CO2.8
+
+7
+8
+
+Nuovo testo giusta il n. I dell’O del 4 set. 2002 (RU 2002 3005).
+Nuovo testo giusta il n. I dell’O del 4 set. 2002 (RU 2002 3005).
 
 5
 
 730.01
 
 Energia
+
+2 Il consumo di energia e le emissioni di CO2 sono indicati in modo uniforme e
+comparabile per i modi di funzionamento determinanti.9 I diversi valori sono comparabili se sono stati stabiliti secondo la stessa procedura di omologazione energetica.
+3 Le indicazioni estere sono riconosciute se sono comparabili con quelle indigene
+(art. 8 cpv. 2).
 
 Capitolo 4: Promozione
 Sezione 1: Misure
@@ -375,9 +384,13 @@ b.
 per mezzo di attività (p. es. corsi, seminari specializzati) organizzate dall’Ufficio federale.
 
 2 In collaborazione con i Cantoni, le associazioni e le istituzioni d’istruzione a tutti i
-livelli, l’Ufficio sostiene la formazione professionale e il perfezionamento degli specialisti dell’energia, segnatamente con i mezzi seguenti:
 
+livelli, l’Ufficio sostiene la formazione professionale e il perfezionamento degli specialisti dell’energia, segnatamente con i mezzi seguenti:
 a.
+
+9
+
+6
 
 elaborazione di un offerta di corsi per la formazione e il perfezionamento;
 
@@ -393,6 +406,12 @@ d.
 
 sviluppo e gestione di un sistema d’informazione.
 
+Nuovo testo del per. giusta il n. I dell’O del 4 set. 2002 (RU 2002 3005).
+
+730.01
+
+Ordinanza
+
 3 La promozione della formazione del perfezionamento individuali (p. es. mediante
 
 borse di studio) è esclusa.
@@ -402,20 +421,10 @@ Ricerca, sviluppo e dimostrazione
 
 1 La promozione della ricerca fondamentale, della ricerca applicata e dello sviluppo
 
-affine alla ricerca di nuove tecnologie energetiche nel quadro di programmi pluriennali è retta dagli articoli 23-25 della legge federale del 7 ottobre 19837 sulla ricerca.
-7
-
-6
-
-RS 420.1
-
-730.01
-
-Ordinanza
-
+affine alla ricerca di nuove tecnologie energetiche nel quadro di programmi pluriennali è retta dagli articoli 23-25 della legge federale del 7 ottobre 198310 sulla ricerca.
 2 Gli impianti nonché i progetti pilota e di dimostrazione nel campo dell’energia
-vengono sostenuti, dopo aver sentito il Cantone di ubicazione, se:
 
+vengono sostenuti, dopo aver sentito il Cantone di ubicazione, se:
 a.
 
 favoriscono l’impiego parsimonioso e razionale dell’energia, o l’impiego di
@@ -478,19 +487,22 @@ non è redditizia senza sostegno.
 3 Il sostegno di misure per lo sfruttamento della forza idrica si limita alle centrali
 
 idroelettriche con una potenza lorda fino a 1 MW (art. 5 cpv. 1).
-4 L’impiego di legname a fini energetici beneficia di un sostegno alla preparazione,
-all’immagazzinamento e allo sfruttamento di legname di bosco, cascami di legname,
-legname già utilizzato e legname da formazioni arboree non boschive.
-5 Le misure di recupero del calore prodotto da processi chimici beneficiano di un so-
 
-stegno finanziario per tutti gli impianti tecnici necessari, ma non per gli elementi di
-sistema o d’impianto richiesti per il processo stesso.
+10
+
+RS 420.1
 
 7
 
 730.01
 
 Energia
+
+4 L’impiego di legname a fini energetici beneficia di un sostegno alla preparazione,
+all’immagazzinamento e allo sfruttamento di legname di bosco, cascami di legname,
+legname già utilizzato e legname da formazioni arboree non boschive.
+5 Le misure di recupero del calore prodotto da processi chimici beneficiano di un sostegno finanziario per tutti gli impianti tecnici necessari, ma non per gli elementi di
+sistema o d’impianto richiesti per il processo stesso.
 
 Sezione 2: Contributi finanziari
 Art. 16
@@ -528,10 +540,15 @@ c.
 
 non pone condizioni esageratamente severe all’autorizzazione di misure secondo l’articolo 13 della legge.
 
-2 ...8
+2 ...11
 3 Contributi globali sono accordati anche ai Cantoni che si associano ad altri nell’esecuzione di un programma comune.
 4 I Cantoni indirizzano all’Ufficio federale per il 31 marzo dell’anno seguente al più
-tardi, un rapporto sul programma eseguito.9 Danno informazioni appropriate su:
+tardi, un rapporto sul programma eseguito.12 Danno informazioni appropriate su:
+
+11
+12
+
+8
 
 a.
 
@@ -547,24 +564,18 @@ c.
 l’importo totale dei mezzi finanziari impiegati, suddivisi in quote della
 Confederazione e dei Cantoni nonché secondo gli ambiti di promozione e
 precisando l’importo medio degli aiuti finanziari versati;
-
-d.
-
-gli importi finanziari non utilizzati e l’eventuale riporto della quota rimanente della Confederazione all’anno seguente.
-
-5 All’Ufficio federale vanno messi a disposizione, su domanda, i necessari documenti relativi al rapporto.
-
-8
-9
-
-8
-
 Abrogato dal n. I dell’O del 7 dic. 2001 (RU 2002 181).
 Nuovo testo giusta il n. I dell’O del 7 dic. 2001 (RU 2002 181).
 
 730.01
 
 Ordinanza
+
+d.
+
+gli importi finanziari non utilizzati e l’eventuale riporto della quota rimanente della Confederazione all’anno seguente.
+
+5 All’Ufficio federale vanno messi a disposizione, su domanda, i necessari documenti relativi al rapporto.
 
 Sezione 3: Procedura
 Art. 18
@@ -599,7 +610,7 @@ a.
 una descrizione del programma promozionale cantonale e indicazione delle
 corrispondenti basi giuridiche;
 
-b.10 l’importo del credito cantonale autorizzato o proposto e del contributo globale atteso dalla Confederazione;
+b.13 l’importo del credito cantonale autorizzato o proposto e del contributo globale atteso dalla Confederazione;
 c.
 
 la cerchia dei beneficiari degli aiuti finanziari e importo della quota degli
@@ -617,13 +628,22 @@ Deposito delle richieste e parere dei Cantoni
 1 Le richieste di aiuti finanziari a destinazione vincolata vanno presentate all’Ufficio
 
 federale due mesi almeno prima dell’inizio della costruzione, rispettivamente dell’esecuzione del progetto.
-2 Le richieste di contributi globali vanno presentate all’Ufficio federale entro il 31
-
-ottobre dell’anno precedente al più tardi.
+2 Le richieste di contributi globali vanno presentate all’Ufficio federale entro il
+31 ottobre dell’anno precedente al più tardi.
 3 L’Ufficio federale sottopone per parere al Cantone di ubicazione interessato richieste di aiuti finanziari a destinazione vincolata importanti per i Cantoni dal punto di
 vista politico o tecnico.
 
+13
+
+Nuovo testo giusta il n. I dell’O del 7 dic. 2001 (RU 2002 181).
+
+9
+
+730.01
+
 Art. 20
+
+Energia
 
 Decisione
 
@@ -632,22 +652,10 @@ Decisione
 ziari a destinazione vincolata e di contributi globali entro un termine di due mesi
 dalla ricezione dei documenti completi che vi sono legati. Non vi è alcuna pretesa
 giuridica ad aiuti finanziari a destinazione vincolata e a contributi globali.
-
-10
-
-Nuovo testo giusta il n. I dell’O del 7 dic. 2001 (RU 2002 181).
-
-9
-
-730.01
-
-Energia
-
 2 Per valutare le richieste di aiuti finanziari a destinazione vincolata e di contributi
-
-globali, l’Ufficio federale può istituire una commissione consultiva e ricorrere a periti.
+globali, l’Ufficio federale può istituire una commissione consultiva e ricorrere a
+periti.
 3 La decisione determina i particolari del progetto, rispettivamente del programma
-
 promozionale da sostenere e menziona gli oneri e le condizioni alle quali è vincolata. Fissa la forma dell’aiuto finanziario, il tasso, l’importo massimo, i costi eventualmente computabili, il termine del pagamento e le eventuali modalità concernenti
 gli interessi e il rimborso.
 4 L’Ufficio federale notifica la decisione al richiedente e ne informa i Cantoni nel
@@ -672,15 +680,11 @@ Controlli successivi e provvedimenti
 
 1 L’Ufficio federale controlla se gli impianti e gli apparecchi commercializzati corri-
 
-spondono alle prescrizioni della presente ordinanza. Effettua a questo scopo indagini
-per campionatura e esamina le indicazioni fondate secondo le quali un impianto o un
-apparecchio non corrisponde alle prescrizioni.
+spondono alle prescrizioni della presente ordinanza. Effettua a questo scopo indagini per campionatura e esamina le indicazioni fondate secondo le quali un impianto o
+un apparecchio non corrisponde alle prescrizioni.
 2 L’Ufficio federale è autorizzato a domandare i documenti e le informazioni necessari per comprovare la conformità, a prelevare campioni e a ordinare test.
 3 L’Ufficio federale può ordinare un’omologazione energetica se una persona che
 commercializza impianti o apparecchi non presenta o presenta soltanto in parte i documenti richiesti entro il termine che esso ha stabilito. La persona che ha commercializzato il prodotto sostiene i costi.
-4 Se risulta dal controlli o dall’esame che sono state violate prescrizioni della presente ordinanza, l’Ufficio federale decide le misure adeguate. Può vietare l’ulteriore
-commercializzazione, ordinare il ritiro, il sequestro o la confisca nonché pubblicare
-le misure che ha preso.
 
 10
 
@@ -688,13 +692,17 @@ le misure che ha preso.
 
 Ordinanza
 
+4 Se risulta dal controlli o dall’esame che sono state violate prescrizioni della presente ordinanza, l’Ufficio federale decide le misure adeguate. Può vietare l’ulteriore
+commercializzazione, ordinare il ritiro, il sequestro o la confisca nonché pubblicare
+le misure che ha preso.
+
 Art. 23
 
 Organizzazioni private
 
-1 Le organizzazioni private chiamate, dopo aver sentito i Cantoni, a collaborare se-
+1 Le organizzazioni private chiamate, dopo aver sentito i Cantoni, a collaborare
 
-condo la legge e la presente ordinanza devono autofinanziarsi. Nei limiti delle sue
+secondo la legge e la presente ordinanza devono autofinanziarsi. Nei limiti delle sue
 competenze d’esecuzione, l’Ufficio federale può indennizzare totalmente o parzialmente le spese per determinati compiti convenuti. A tal fine si applicano le tariffe
 dell’Amministrazione federale per il ricorso a esperti e incaricati.
 2 Il ricorso a organizzazioni private deve procurare vantaggi segnatamente tecnici,
@@ -751,14 +759,6 @@ del mandato di prestazioni
 prestazioni fornite.
 2 Nell’esame del grado di conseguimento degli obiettivi, prende in considerazione la
 situazione congiunturale, l’evoluzione dei prezzi e l’effetto di altre misure.
-3 Le parti al contratto possono domandare entrambe un adeguamento del mandato di
-
-prestazioni, segnatamente degli obiettivi e dei termini, se in rapporto alle condizioni
-quadro secondo il capoverso 2 risultano considerevoli modifiche senza implicare la
-loro responsabilità.
-4 Se constata che i suoi obiettivi, per ragioni di cui sono responsabili le organizza-
-
-zioni private incaricate, non possono essere conseguiti entro il termine stabilito, il
 
 11
 
@@ -766,6 +766,13 @@ zioni private incaricate, non possono essere conseguiti entro il termine stabili
 
 Energia
 
+3 Le parti al contratto possono domandare entrambe un adeguamento del mandato di
+prestazioni, segnatamente degli obiettivi e dei termini, se in rapporto alle condizioni
+quadro secondo il capoverso 2 risultano considerevoli modifiche senza implicare la
+loro responsabilità.
+4 Se constata che i suoi obiettivi, per ragioni di cui sono responsabili le organizza-
+
+zioni private incaricate, non possono essere conseguiti entro il termine stabilito, il
 Dipartimento, previa diffida scritta senza successo, può denunciare senza preavviso
 il mandato di prestazioni.
 Art. 26
@@ -777,11 +784,8 @@ Analisi d’efficacia
 sulle ripercussioni delle misure promozionali, segnatamente dei contributi finanziari,
 proponendo, se necessario, i cambiamenti richiesti.
 2 L’Ufficio federale può affidare mandati a terzi, nel quadro dell’analisi d’efficacia
-
 delle misure della legge e delle disposizioni di esecuzione.
-3 I Cantoni, i Comuni e gli altri interessati mettono a disposizione i dati e i docu-
-
-menti necessari a questa analisi.
+3 I Cantoni, i Comuni e gli altri interessati mettono a disposizione i dati e i documenti necessari a questa analisi.
 
 Capitolo 6: Emolumenti e disposizione penale
 Art. 27
@@ -794,7 +798,7 @@ parecchi (art. 22), l’Ufficio federale riscuote un emolumento in funzione del 
 impiegato (90/120 fr./ora).
 2 Gli esborsi (spese, fotocopie, ecc.) vengono fatturati in più.
 
-Art. 2811
+Art. 2814
 
 Disposizione penale
 
@@ -803,9 +807,20 @@ a.
 
 commercializza illegalmente impianti e apparecchi (art. 10);
 
-b.
+b.15 trascura di indicare o indica in modo illecito il consumo di energia di impianti, di veicoli e di apparecchi e, per le automobili, le emissioni di CO2
+(art. 11).
 
-trascura di indicare o indica in modo illecito il consumo di energia di impianti, di veicoli e di apparecchi (art. 11).
+14
+15
+
+12
+
+Nuovo testo giusta il n. I dell’O del 7 dic. 2001 (RU 2002 181).
+Nuovo testo giusta il n. I dell’O del 4 set. 2002 (RU 2002 3005).
+
+730.01
+
+Ordinanza
 
 Capitolo 7: Disposizioni finali
 Art. 29
@@ -821,16 +836,6 @@ domandare un adeguamento del loro contratto alle esigenze dell’articolo 7 dell
 colata secondo l’articolo 16 se il progetto corrisponde alle esigenze dell’articolo 15
 e il Cantone di ubicazione interessato non riceve alcun contributo globale della
 Confederazione (art. 15 LEne).
-11
-
-12
-
-Nuovo testo giusta il n. I dell’O del 7 dic. 2001 (RU 2002 181).
-
-730.01
-
-Ordinanza
-
 Art. 30
 
 Diritto previgente: abrogazione
@@ -838,11 +843,11 @@ Diritto previgente: abrogazione
 Sono abrogate:
 a.
 
-l’ordinanza sull’energia del 22 gennaio 199212;
+l’ordinanza sull’energia del 22 gennaio 199216;
 
 b.
 
-l’ordinanza del 18 dicembre 199513 sulla riduzione del consumo specifico di
+l’ordinanza del 18 dicembre 199517 sulla riduzione del consumo specifico di
 carburante delle automobili.
 
 Art. 31
@@ -854,8 +859,8 @@ Entrata in vigore
 1999.
 2 L’articolo 17 entra in vigore il 1° gennaio 2000.
 
-12
-13
+16
+17
 
 [RU 1992 397, 1993 2366, 1994 1168 1839, 1995 2760, 1996 2243 n. I 64]
 [RU 1996 108, 1998 1796 art. 1 n. 10]
@@ -1033,7 +1038,6 @@ capacità nominale in litri;
 d.
 
 perdite di calore in kWh/24h.
-
 15
 
 730.01
@@ -1065,11 +1069,11 @@ garantisca che i dati degni di protezione siano tenuti segreti.
 
 7 Disciplinamento transitorio
 7.1 Gli impianti e apparecchi apparsi sul mercato prima dell’entrata in vigore della
-presente ordinanza devono rispondere alle esigenze e alla procedura di ammissione in virtù dell’ordinanza sull’energia del 22 gennaio 199214.
+presente ordinanza devono rispondere alle esigenze e alla procedura di ammissione in virtù dell’ordinanza sull’energia del 22 gennaio 199218.
 7.2 L’articolo 10 capoverso 2 non si applica agli impianti e apparecchi menzionati
 nel numero 1.1 per i quali è stata rilasciata un’ammissione conformemente all’ordinanza sull’energia del 22 gennaio 1992.
 
-14
+18
 
 16
 
@@ -1079,7 +1083,7 @@ nel numero 1.1 per i quali è stata rilasciata un’ammissione conformemente all
 
 Ordinanza
 
-Appendice 1.215
+Appendice 1.219
 (art. 7 cpv. 1 e 2, 8 cpv. 1 lett. c, 10 cpv. 1-4 e 11 cpv. 1)
 
 Esigenze per la commercializzazione di frigoriferi e congelatori
@@ -1091,14 +1095,14 @@ raccordo alla rete (detti qui di seguito refrigeranti e congelatori) e alle loro
 rientrano nel campo d’applicazione della presente appendice.
 2 Esigenze per la commercializzazione
 Le condizioni di commercializzazione corrispondono alla direttiva 96/57/CE del
-Parlamento europeo e del Consiglio del 3 settembre 199616 sui requisiti di rendimento energetico di frigoriferi, congelatori e loro combinazioni di uso domestico.
+Parlamento europeo e del Consiglio del 3 settembre 199620 sui requisiti di rendimento energetico di frigoriferi, congelatori e loro combinazioni di uso domestico.
 3 Procedura di omologazione energetica
 Il consumo d’energia degli apparecchi designati nel numero 1 è misurato conformemente alla norma europea EN 153.
 4 Dichiarazione di conformità
 La dichiarazione di conformità deve contenere le indicazioni seguenti:
 
-15
-16
+19
+20
 
 a.
 
@@ -1184,20 +1188,20 @@ garantisca che i dati degni di protezione siano tenuti segreti.
 7 Indicazione del consumo d’energia e caratterizzazione
 7.1 Il consumo di energia e la caratterizzazione sono indicati conformemente:
 
-17
+21
 
-18
+22
 
 18
 
 a.
 
-alla direttiva 92/75/CEE del Consiglio del 22 settembre 199217 concernente
+alla direttiva 92/75/CEE del Consiglio del 22 settembre 199221 concernente
 l’indicazione del consumo di energia e di altre risorse degli apparecchi domestici, mediante l’etichettatura ed informazioni uniformi relative ai prodotti; e
 
 b.
 
-la direttiva 94/2/CE della Commissione del 21 gennaio 199418 che stabilisce
+la direttiva 94/2/CE della Commissione del 21 gennaio 199422 che stabilisce
 modalità d’applicazione della direttiva 92/75/CEE per quanto riguarda
 l’etichettatura indicante il consumo d’energia dei frigoriferi elettrodomestici,
 dei congelatori elettrodomestici e delle relative combinazioni.
@@ -1227,79 +1231,23 @@ Gli apparecchi non conformi alla presente appendice devono essere ritirati dal m
 
 Energia
 
-Appendice 2.1
-(art. 7 cpv. 1 e 2, 9 cpv. 1 e 2)
+Appendice 2.123
 
-Valori limite di consumo per automobili
-1 Campo di applicazione
-1.1 Le automobili fino a 3500 kg di peso globale, fabbricate in serie, che dispongono al massimo di nove posti a sedere compreso il sedile del conducente, soggiacciono a una procedura di omologazione energetica.
-1.2 Le automobili che non consumano né benzina né carburante diesel o che sono
-mosse da più di un sistema di propulsione (p. es. i veicoli ibridi) non soggiacciono ad alcuna procedura di omologazione energetica.
-2 Definizione
-Consumo specifico medio di carburante del parco delle automobili nuove: il consumo complessivo in litri per 100 chilometri delle automobili neo-immatricolate in
-Svizzera in un anno civile, diviso per il loro numero.
-3 Valore limite di consumo
-Il consumo specifico medio di carburante del parco delle automobili nuove
-dev’essere diminuito del 15 per cento; anno di riferimento è il 1996.
-4 Termine
-Il valore limite di consumo di cui nel numero 3 non dovrà più essere superato dopo
-la fine del 2001.
-5 Procedura di omologazione energetica
-5.1 Il consumo di energia delle automobili di cui nel numero 1.1 viene misurato
-conformemente alla direttiva 80/1268/CEE19 del Consiglio, del 16 dicembre
-1980, per il ravvicinamento delle legislazioni degli Stati membri relative al consumo di carburante dei veicoli a motore e all’ordinanza del 19 giugno 199520
-concernente le esigenze tecniche per i veicoli stradali (OETV) e le relative disposizioni transitorie.
-5.2 Altre norme sul consumo sono riconosciute se la misurazione non deve essere
-effettuata conformemente alle disposizioni dell’OETV.
-
-19
+23
 
 20
 
-20
-
-GU L 375 del 31.12.1980, p. 36, modificata dalle direttive
-89/49/CEE (GU L 238 del 15.8.1989 p. 43) e
-93/116/CEE (GU L 329 del 30.12.1993 p. 39). Il testo di questa direttiva può essere ottenuto, conformemente all’O del 21 dic. 1994 sulle tasse dell’UCFSM, presso l’UFCL, diffusione delle pubblicazioni, 3003 Berna o presso il Centro informativo svizzero per le
-norme tecniche (switec), Mühlebachstrasse 54, 8008 Zurigo.
-RS 741.41
+Abrogato dal n. II cpv. 1 dell’O del 4 set. 2002 (RU 2002 3005).
 
 Ordinanza
 
 730.01
 
-6 Rapporti
-6.1 Il Dipartimento può incaricare terzi di valutare ogni anno l’evoluzione del consumo specifico di carburante del parco delle vetture nuove e di fare un rapporto
-in merito.
-6.2 Chiunque costruisce o importa in Svizzera automobili di cui nel numero 1.1 è
-tenuto a fornire all’ufficio designato dal Dipartimento, entro la metà di maggio
-del precedente anno civile, i seguenti dati relativi alle automobili neo-immatricolate:
-a.
+Appendice 2.2 e 2.324
 
-numero e categoria, per marca, tipo e modello;
+24
 
-b.
-
-genere di carburante (benzina/ carburante diesel);
-
-c.
-
-peso a vuoto, cilindrata e potenza;
-
-d.
-
-il consumo specifico di carburante, in litri per 100 km, arrotondato a una cifra dopo la virgola.
-
-6.3 Il Controllo federale dei veicoli del Dipartimento federale della difesa, della
-protezione della popolazione e dello sport comunica all’Ufficio designato dal
-Dipartimento, entro metà febbraio di ogni anno, il numero delle automobili nuove immatricolate nell’anno civile precedente, suddivise per marca, tipo e genere
-di carburante.
-6.4 L’Ufficio federale delle strade mette a disposizione dell’ufficio designato dal
-Dipartimento, sotto forma adeguata, i dati tecnici dell’approvazione del tipo necessari per completare la valutazione e per stendere il rapporto.
-6.5 L’Ufficio designato dal Dipartimento valuta i dati conformemente alle istruzioni
-dell’Ufficio federale dell’energia e fornisce i risultati a quest’ultimo.
-6.6 Esso pubblica ogni anno, d’intesa con l’Ufficio federale dell’energia, i risultati
-relativi all’evoluzione del consumo specifico di carburante del parco delle vetture nuove.
+Abrogate dal n. II cpv. 2 dell’O del 7 dic. 2001 (RU 2002 181).
 
 21
 
@@ -1307,19 +1255,7 @@ relativi all’evoluzione del consumo specifico di carburante del parco delle ve
 
 Energia
 
-Appendice 2.2 e 2.321
-
-21
-
-22
-
-Abrogate dal n. II cpv. 2 dell’O del 7 dic. 2001 (RU 2002 181).
-
-730.01
-
-Ordinanza
-
-Appendice 3.122
+Appendice 3.125
 (art. 7 cpv. 1 e 2, 11 cpv. 1)
 
 Indicazioni relative al consumo d’energia delle lavatrici
@@ -1345,24 +1281,26 @@ es. le macchine con doppio compartimento).
 2.1 Il consumo di energia e la caratterizzazione sono indicati conformemente:
 a.
 
-alla direttiva 92/75/CEE del Consiglio del 22 settembre 199223 concernente
+alla direttiva 92/75/CEE del Consiglio del 22 settembre 199226 concernente
 l’indicazione del consumo di energia e di altre risorse degli apparecchi domestici, mediante l’etichettatura ed indicazioni uniformi relative ai prodotti;
 e
 
 b.
 
-la direttiva 95/12/CE della Commissione del 23 maggio 199524 che stabilisce le modalità d’applicazione della direttiva 92/75/CEE per quanto riguarda
-l’etichettatura indicante il consumo di energia delle lavatrici ad uso domestico, modificata dalla direttiva 96/89/CE della Commissione del 17 dicembre 199625.
+la direttiva 95/12/CE della Commissione del 23 maggio 199527 che stabilisce le modalità d’applicazione della direttiva 92/75/CEE per quanto riguarda
+l’etichettatura indicante il consumo di energia delle lavatrici ad uso domestico, modificata dalla direttiva 96/89/CE della Commissione del 17 dicembre 199628.
 
 2.2 Chiunque commercializza lavatrici domestiche deve provvedere affinché
 l’etichetta energetica figuri sui modelli di esposizione di detti apparecchi,
 sull’imballaggio e sui documenti di vendita (prospetto, istruzioni per l’uso,
 ecc.).
 
-22
-23
-24
 25
+26
+27
+28
+
+22
 
 Introdotta dal n. II cpv. 1 dell’O del 7 dic. 2001 (RU 2002 181).
 GUCE n. L 297 del 13.10.1992, pag. 16.
@@ -1372,24 +1310,22 @@ Il testo delle direttive può essere domandato all’UFCL, diffusione delle pubb
 3003 Berna, alle condizioni previste dall’O del 21 dic. 1994 sulle tasse UCFSM (RS
 172.041.11) o al Centro svizzero d’informazioni sulle regole tecniche (switec), Mühlebachstrasse 54, 8008 Zurigo.
 
-23
+Ordinanza
 
 730.01
-
-Energia
 
 3 Omologazione energetica
 Il consumo di energia degli apparecchi designati nel numero 1 è misurato conformemente alla norma europea EN 153.
 4 Disposizione transitoria
 Gli apparecchi non conformi alla presente appendice devono essere ritirati dal mercato il 31 dicembre 2002 al più tardi.
 
-24
+23
 
 730.01
 
-Ordinanza
+Energia
 
-Appendice 3.226
+Appendice 3.229
 (art. 7 cpv. 1 e 2, 11 cpv. 1)
 
 Indicazione del consumo di energia delle asciugabiancheria
@@ -1402,12 +1338,12 @@ sono sottoposti ad alcuna procedura di omologazione energetica.
 2.1 Il consumo di energia e la caratterizzazione sono indicati conformemente:
 a.
 
-alla direttiva 92/75/CEE del Consiglio del 22 settembre 199227 concernente
+alla direttiva 92/75/CEE del Consiglio del 22 settembre 199230 concernente
 l’indicazione del consumo di energia e di altre risorse degli apparecchi domestici, mediante l’etichettatura ed informazioni uniformi relative ai prodotti; e
 
 b.
 
-alla direttiva 95/13/CE della Commissione del 23 maggio 199528 che stabilisce le modalità d’applicazione della direttiva 92/75/CEE per quanto riguarda
+alla direttiva 95/13/CE della Commissione del 23 maggio 199531 che stabilisce le modalità d’applicazione della direttiva 92/75/CEE per quanto riguarda
 l’etichettatura indicante il consumo di energia delle asciugabiancheria ad uso
 domestico.
 
@@ -1419,9 +1355,11 @@ Il consumo di energia degli apparecchi designati nel numero 1 è misurato confor
 4 Disposizione transitoria
 Gli apparecchi non conformi alla presente appendice devono essere ritirati dal mercato il 31 dicembre 2002 al più tardi.
 
-26
-27
-28
+29
+30
+31
+
+24
 
 Introdotta dal n. II cpv. 1 dell’O del 7 dic. 2001 (RU 2002 181).
 GUCE n. L 297 del 13.10.1992, pag. 16.
@@ -1430,13 +1368,11 @@ Il testo delle direttive può essere domandato all’UFCL, diffusione delle pubb
 3003 Berna, alle condizioni previste dall’O del 21 dic. 1994 sulle tasse UCFSM (RS
 172.041.11) o al Centro svizzero di informazioni sulle regole tecniche (switec), Mühlebachstrasse 54, 8008 Zurigo.
 
-25
-
 730.01
 
-Energia
+Ordinanza
 
-Appendice 3.329
+Appendice 3.332
 (art. 7 cpv. 1 e 2, 11 cpv. 1)
 
 Indicazioni relative al consumo di energia delle lampade
@@ -1477,14 +1413,11 @@ per esempio in quanto pezzo di ricambio, si applica la presente appendice.
 2.1 Il consumo di energia e la caratterizzazione sono indicati conformemente:
 a.
 
-29
-30
+32
+33
 
-26
-
-alla direttiva 92/75/ CEE del Consiglio del 22 settembre 199230 concernente
-l’indicazione del consumo di energia e di altre risorse degli apparecchi domestici mediante l’etichettatura ed informazioni uniformi relative ai prodotti;
-e
+alla direttiva 92/75/ CEE del Consiglio del 22 settembre 199233 concernente
+l’indicazione del consumo di energia e di altre risorse degli apparecchi domestici mediante l’etichettatura ed informazioni uniformi relative ai prodotti; e
 
 Introdotta dal n. II cpv. 1 dell’O del 7 dic. 2001 (RU 2002 181).
 GUCE n. L 297 del 13.10.1992, pag. 16.
@@ -1492,13 +1425,15 @@ Il testo della direttiva può essere domandato all’UFCL, diffusione delle pubb
 3003 Berna, alle condizioni previste dall’O del 21 dic. 1994 sulle tasse UCFSM (RS
 172.041.11) o al Centro svizzero d’informazioni sulle regole tecniche (switec), Mühlebachstrasse 54, 8008 Zurigo.
 
-Ordinanza
+25
 
 730.01
 
+Energia
+
 b.
 
-alla direttiva 98/11/CE della Commissione del 27 gennaio 199831 che
+alla direttiva 98/11/CE della Commissione del 27 gennaio 199834 che
 stabilisce le modalità d’applicazione della direttiva 92/75/CEE del Consiglio per quanto riguarda l’etichettatura indicante l’efficienza energetica delle lampade per uso domestico.
 
 2.2 Chiunque commercializza lampade domestiche deve provvedere affinché
@@ -1509,20 +1444,20 @@ Il consumo di energia degli apparecchi designati nel numero 1 è misurato confor
 Le lampade domestiche non conformi alla presente appendice devono essere ritirate
 dal mercato il 31 dicembre 2002 al più tardi.
 
-31
+34
+
+26
 
 GUCE n. L 071 del 10.3.1998, pag. 1.
 Il testo della direttiva può essere domandato all’UFCL, diffusione delle pubblicazioni,
 3003 Berna, alle condizioni previste dall’O del 21 dic. 1994 sulle tasse UCFSM (RS
 172.041.11) o al Centro svizzero di informazioni sulle regole tecniche (switec), Mühlebachstrasse 54, 8008 Zurigo.
 
-27
-
 730.01
 
-Energia
+Ordinanza
 
-Appendice 3.432
+Appendice 3.435
 (art. 7 cpv. 1 e 2, 11 cpv. 1)
 
 Indicazioni relative al consumo di energia
@@ -1534,10 +1469,10 @@ una procedura di omologazione energetica.
 di energia non sono sottoposti ad alcuna procedura di omologazione energetica.
 2 Indicazione del consumo di energia e caratterizzazione
 2.1 Il consumo di energia e la caratterizzazione sono indicate conformemente:
-a. alla direttiva 92/75/CEE del Consiglio del 22 settembre 199233 concernente l’indicazione del consumo di energia e di altre risorse degli apparecchi domestici, mediante l’etichettatura ed informazioni uniformi relative ai prodotti; e
-b. alla direttiva 97/17/CE della Commissione del 16 aprile 199734 che stabilisce le modalità di applicazione della direttiva 92/75/CEE per quanto
+a. alla direttiva 92/75/CEE del Consiglio del 22 settembre 199236 concernente l’indicazione del consumo di energia e di altre risorse degli apparecchi domestici, mediante l’etichettatura ed informazioni uniformi relative ai prodotti; e
+b. alla direttiva 97/17/CE della Commissione del 16 aprile 199737 che stabilisce le modalità di applicazione della direttiva 92/75/CEE per quanto
 riguarda l’etichettatura indicante il consumo di energia delle lavastoviglie ad uso domestico, modificata dalla direttiva 1999/9/CE della
-Commissione del 26 febbraio 199935.
+Commissione del 26 febbraio 199938.
 2.2 Chiunque commercializza lavastoviglie domestiche deve provvedere affinché
 l’etichetta energetica figuri sui modelli d’esposizione di detti apparecchi,
 sull’imballaggio e sui documenti di vendita (prospetto, istruzioni per l’uso,
@@ -1547,12 +1482,10 @@ Le norme applicabili alla procedura di omologazione energetica figurano nella di
 4 Disposizione transitoria
 Gli apparecchi non conformi alla presente appendice devono essere ritirati dal mercato il 31 dicembre 2002 al più tardi.
 
-32
-33
-34
 35
-
-28
+36
+37
+38
 
 Introdotta dal n. II cpv. 1 dell’O del 7 dic. 2001 (RU 2002 181).
 GUCE n. L 297 del 13.10.1992, pag. 16.
@@ -1562,11 +1495,13 @@ Il testo delle direttive può essere domandato all’UFCL, diffusione delle pubb
 3003 Berna, alle condizioni previste dall’O del 21 dic. 1994 sulle tasse UCFSM (RS
 172.041.11) o al Centro svizzero di informazioni sulle regole tecniche (switec), Mühlebachstrasse 54, 8008 Zurigo.
 
+27
+
 730.01
 
-Ordinanza
+Energia
 
-Appendice 3.536
+Appendice 3.539
 (art. 7 cpv. 1 e 2, 11 cpv. 1)
 
 Indicazioni relative al consumo d’energia delle lavasciugatrici
@@ -1580,12 +1515,12 @@ sono sottoposti ad alcuna procedura di omologazione energetica.
 2.1 Il consumo d’energia e la caratterizzazione sono indicati conformemente:
 a.
 
-alla direttiva 92/75/ CEE del Consiglio del 22 settembre 199237 concernente
+alla direttiva 92/75/ CEE del Consiglio del 22 settembre 199240 concernente
 l’indicazione del consumo di energia e di altre risorse degli apparecchi domestici, mediante l’etichettatura ed informazioni uniformi relative ai prodotti; e
 
 b.
 
-alla direttiva 96/60/CE della Commissione del 19 settembre 199638 recante
+alla direttiva 96/60/CE della Commissione del 19 settembre 199641 recante
 modalità d’applicazione della direttiva 92/75/CEE del Consiglio per quanto
 riguarda l’etichettatura indicante il consumo di energia delle lavasciuga
 biancheria domestiche.
@@ -1599,9 +1534,11 @@ Le norme applicabili alla procedura di omologazione energetica figurano nella di
 4 Disposizione transitoria
 Gli apparecchi non conformi alla presente appendice devono essere ritirati dal mercato il 31 dicembre 2002 al più tardi.
 
-36
-37
-38
+39
+40
+41
+
+28
 
 Introdotta dal n. II cpv. 1 dell’O del 7 dic. 2001 (RU 2002 181).
 GUCE n. L 297 del 13.10.1992, pag. 16.
@@ -1610,10 +1547,341 @@ Il testo delle direttive può essere domandato all’UFCL, diffusione delle pubb
 3003 Berna, alle condizioni previste dall’O del 21 dic. 1994 sulle tasse UCFSM (RS
 172.041.11) o al Centro svizzero di informazioni sulle regole tecniche (switec), Mühlebachstrasse 54, 8008 Zurigo.
 
+730.01
+
+Ordinanza
+
+Appendice 3.642
+(art. 7 cpv. 1 e 2; 11 cpv. 1 e 2)
+
+Indicazioni relative al consumo di carburante
+e alle emissioni di CO2 delle nuove automobili
+1
+
+Campo d’applicazione
+
+La presente appendice si applica alle automobili fabbricate in serie che:
+a.
+
+hanno un peso complessivo autorizzato fino a 3500 kg e dispongono al massimo di nove posti a sedere compreso il sedile del conducente; e
+
+b.
+
+possono funzionare esclusivamente con carburanti fossili.
+
+2
+
+Contenuto dei dati
+
+2.1
+
+Chi commercializza una nuova automobile deve indicare il consumo di
+carburante in litri per 100 chilometri e le emissioni di CO2 in grammi per
+chilometro conformemente agli allegati I e IV della direttiva 1999/94/CE del
+Parlamento europeo e del Consiglio, del 13 dicembre 199943, relativa alla
+disponibilità di informazioni sul risparmio di carburante e sulle emissioni di
+CO2 da fornire ai consumatori per quanto riguarda la commercializzazione
+di autovetture nuove (direttiva 1999/94/CE).
+
+2.2
+
+Deve inoltre essere indicata la categoria relativa al consumo di carburante.
+Quest’ultima è data da un coefficiente di valutazione. Il coefficiente di valutazione è calcolato come segue:
+
+coefficiente di valutazione =
+
+65 400 * C
+4000 + 9 * P
+
+di cui: C: consumo di carburante del veicolo in kg/100 km
+P: peso a vuoto del veicolo secondo l’articolo 7 capoverso 1 OETV44 in
+kg
+
+42
+43
+
+44
+
+Introdotto dal n. II cpv. 2 dell’O del 4 set. 2002 (RU 2002 3005).
+GU L12 del 18.1.2000, pag. 16.
+Il testo delle direttive può essere richiesto all’Euro Info Center Schweiz, OSEC,
+Stampfenbachstrasse 85, 8035 Zurigo (Internet: www.osec.ch/eics). Il testo può essere
+consultato sul sito della banca dati ufficiale UE www.europa.eu.int/eur-lex.
+RS 741.41
+
 29
 
 730.01
 
+Energia
+
+La suddivisione in categorie si presenta come segue:
+Categoria
+
+Coefficiente di valutazione
+
+A
+B
+C
+D
+E
+F
+G
+
+≤ 20.3
+> 20.3 e ≤ 22.1
+> 22.1 e ≤ 23.9
+> 23.9 e ≤ 25.7
+> 25.7 e ≤ 27.5
+> 27.5 e ≤ 29.3
+> 29.3
+
+La base per la determinazione della categoria D è costituita dal consumo
+medio di carburante in chilogrammi per 100 chilometri per peso a vuoto medio di tutte le automobili nuove commercializzate in Svizzera. In seguito, le
+categorie sono determinate in modo che non più di un settimo rientri nella
+categoria A. La concentrazione utilizzata per convertire i litri in chilogrammi
+a 15° C ammonta a 745 kg/m3 per la benzina45, 829 kg/m3 per il diesel46 o
+680 kg/m3 per il gas naturale47.
+
+3
+
+Forma e collocazione delle indicazioni
+
+3.1
+
+Le indicazioni di cui al numero 2 della presente appendice devono essere
+apposte in modo ben visibile sull’autovettura o nelle sue vicinanze. La figura 1 stabilisce l’impostazione e le dimensioni (297 × 210 mm) (DIN A4). Se
+le indicazioni devono essere integrate nei moduli già esistenti contenenti i
+dati e i prezzi o rappresentate su schermo, l’impostazione è data dalla figura 2. In tal caso, il consumo di carburante e le emissioni di CO2 devono presentare le stesse dimensioni del carattere utilizzato nella figura 1.
+
+3.2
+
+Nei testi promozionali, il consumo di carburante, le emissioni di CO2 e la
+categoria devono essere indicati conformemente al numero 2.2, qualora siano evidenziati il consumo o le prestazioni del veicolo. Tali indicazioni
+devono inoltre essere presentate sui listini dei prezzi specifici per Paese e
+sulle liste con informazioni tecniche.
+
+45
+46
+47
+
 30
 
+Misurazione effettuata nel 1998 dal Laboratorio federale di prova dei materiali per
+l’Ufficio dell’energia.
+Misurazione effettuata nel 1998 dal Laboratorio federale di prova dei materiali per
+l’Ufficio dell’energia 1998.
+Secondo la Società svizzera dell’industria del gas e delle acque (SSIGA).
+
+730.01
+
+Ordinanza
+
+4
+
+Procedura di omologazione energetica
+
+Il consumo di carburante e le emissioni di CO2 delle automobili sono determinati
+conformemente all’articolo 97 capoverso 5 OETV48.
+
+5
+
+Informazione fornita dall’Ufficio federale
+
+5.1
+
+L’Ufficio federale informa i consumatori in merito al consumo di carburante
+e alle emissioni di CO2 di cui al numero 2. L’allegato 2 della direttiva
+1999/94/CE49 si applica per analogia. Esso valuta inoltre annualmente il
+consumo specifico di carburante del parco delle automobili nuove e informa
+sulla relativa evoluzione. Può delegare tali compiti a terzi.
+
+5.2
+
+Chi commercializza automobili, è tenuto a fornire all’Ufficio federale o
+all’organo incaricato dall’Ufficio federale, entro il 15 maggio del precedente
+anno civile, i seguenti dati relativi alle automobili neo-immatricolate:
+a. numero e categoria, per marca, tipo e modello;
+b. genere di carburante;
+c. peso a vuoto, cilindrata e potenza;
+d. il consumo specifico di carburante, in litri per 100 km, arrotondato al
+primo decimale;
+e. emissioni di CO2 in grammi per chilometro.
+
+5.3
+
+Il Controllo federale dei veicoli del Dipartimento federale della difesa, della
+protezione della popolazione e dello sport comunica all’Ufficio federale o
+all’organo incaricato dall’Ufficio federale, entro il 15 febbraio di ogni anno,
+il numero delle automobili nuove immatricolate nell’anno civile precedente,
+suddivise per marca, tipo e genere di carburante.
+
+5.4
+
+L’Ufficio federale delle strade mette a disposizione dell’Ufficio federale o
+dell’organo incaricato dall’Ufficio federale, sotto forma adeguata, i dati tecnici dell’approvazione del tipo necessari per calcolare la dichiarazione delle
+merci e per completare la valutazione.
+
+6
+
+Disposizioni transitorie
+
+6.1
+
+Entro tre mesi al più tardi dall’entrata in vigore della presente appendice le
+nuove automobili devono essere munite delle indicazioni di cui al numero 2.
+
+6.2
+
+I testi promozionali menzionati nel numero 3.2 devono essere muniti delle
+indicazioni di cui al numero 2 al più tardi entro cinque mesi dall’entrata in
+vigore della presente appendice.
+
+48
+49
+
+RS 741.41
+GU L12 del 18.1.2000, pag. 16.
+
+31
+
+730.01
+
 Energia
+
+Figura 1
+
+Efficienza energetica del veicolo
+Marca
+Tipo
+
+XXX
+XXX
+
+Carburante
+Cambio
+Peso
+
+XXX
+XXX
+XXXX kg
+
+Consumo di carburante
+
+X,X litri/100 km
+
+Media: calcolata secondo le prescrizioni
+della direttiva 80/1268/CEE
+
+Emissioni di CO2
+
+XXX grammi/km
+
+Il CO2 è il composto gassoso a effetto
+serra, principale responsabile
+del surriscaldamento della terra
+
+Consumo relativo
+Consumo di carburante riferito a tutti
+i tipi di veicoli commercializzati
+A
+
+[verde scuro]
+
+B
+
+[verde chiaro]
+
+C
+
+[verde-giallo]
+
+D
+
+[giallo]
+
+E
+
+[giallo-arancione]
+
+F
+
+[arancione]
+
+G
+
+[rosso]
+
+[giallo-arancione]
+
+E
+
+Le informazioni relative al consumo di carburante e alle emissioni di CO2,
+compreso un elenco di tutte le nuove automobili commercializzate, sono
+disponibili gratuitamente presso tutti i punti di vendita oppure sul sito Internet
+www.energie-schweiz.ch.
+Il consumo di carburante e le emissioni di CO2 di un veicolo dipendono anche
+dallo stile di guida, come pure da altri fattori non tecnici.
+Validità della dichiarazione: 6. 2004
+
+32
+
+730.01
+
+Ordinanza
+
+Figura 2
+Parte in cui l’impostazione non è vincolante: informazioni generali, dati tecnici e prezzi.
+Deve contenere almeno il consumo di carburante, le emissioni di CO2 (secondo l’esempio) e il peso a vuoto.
+Consumo di carburante X,X litri / 100 km
+Media: calcolata secondo le prescrizioni della direttiva 80/1268/CEE
+Emissioni di CO2 XXX grammi/km
+Il CO2 è il composto gassoso a effetto serra, principale responsabile del
+surriscaldamento della terra
+
+Efficienza energetica del veicolo
+Consumo relativo
+Consumo di carburante riferito a tutti i tipi di veicoli commercializzati
+A
+
+[verde scuro]
+
+B
+
+[verde chiaro]
+
+C
+
+[verde-giallo]
+
+D
+
+[giallo]
+
+E
+
+[giallo-arancione]
+
+F
+
+[arancione]
+
+G
+
+[rosso]
+
+[giallo-arancione]
+
+E
+
+Le informazioni relative al consumo di carburante e alle emissioni di CO2,
+compreso un elenco di tutte le nuove automobili commercializzate, sono
+disponibili gratuitamente presso tutti i punti di vendita oppure sul sito Internet
+www.energie-schweiz.ch.
+Il consumo di carburante e le emissioni di CO2 di un veicolo dipendono anche
+dallo stile di guida, come pure da altri fattori non tecnici.
+Validità della dichiarazione: 6. 2004
+
+33
+
+34
