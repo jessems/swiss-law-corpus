@@ -4,8 +4,8 @@ sr: "784.101.113"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/480_480_480"
 title: "Ordinanza dell'UFCOM del 9 dicembre 1997 sui servizi di telecomunicazione e gli elementi d'indirizzo"
 lang: "it"
-version: "2003-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20031001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20031001-it-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20040101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 dell’Ufficio federale delle comunicazioni sui servizi
 di telecomunicazione e gli elementi d’indirizzo
-del 9 dicembre 1997 (Stato 9 settembre 2003)
+del 9 dicembre 1997 (Stato 22 dicembre 2003)
 
 L’Ufficio federale delle comunicazioni,
 visto l’articolo 28 della legge del 30 aprile 19971 sulle telecomunicazioni;
@@ -24,7 +24,6 @@ visti gli articoli 2 capoverso 1, 18 capoverso 1, 24a capoverso 1, 24b, 31a
 capoverso 4, 32 e 52 capoverso 1 dell’ordinanza del 6 ottobre 19973 concernente gli
 elementi d’indirizzo nel settore delle telecomunicazioni,4
 ordina:
-
 Art. 1
 La lista delle prescrizioni tecniche e amministrative relative ai servizi di telecomunicazione figura nell’allegato 1.
 Art. 2
@@ -91,14 +90,18 @@ del servizio universale (2a edizione)
 Prescrizioni tecniche e amministrative relative all’identificazione della linea
 chiamante (1a edizione)
 
+8.
+
+Prescrizioni tecniche e amministrative relative ai criteri qualitativi del
+servizio pubblico di telefonia vocale (1a edizione)
+
 Il testo delle prescrizioni tecniche e amministrative non è pubblicato né nella RU né nella
 RS. È ottenibile presso l’Ufficio federale delle comunicazioni, rue de l’Avenir 44,
-casella postale, 2501 Bienne (RU 2001 3130, 2002 2673 4226, RU 2003 3246).
+casella postale, 2501 Bienne (RU 2001 3130, 2002 2673 4226, 2003 3246 4769).
 
 Servizi di telecomunicazione e elementi d’indirizzo
 
 784.101.113
-
 Allegato 2
 (art. 2)
 
@@ -145,8 +148,7 @@ E.164 (8a edizione)
 Prescrizioni tecniche e amministrative relative all’utilizzazione di numeri di
 chiamata senza attribuzione formale
 
-10. Prescrizioni tecniche e amministrative relative all’attribuzione di numeri
-individuali (3a edizione)
+10. Prescrizioni tecniche e amministrative relative all’attribuzione di numeri individuali (3a edizione)
 11. Prescrizioni tecniche e amministrative relative alla migrazione dei numeri 01
 verso 044 (4a edizione)
 12. Prescrizioni tecniche e amministrative relative ai numeri brevi dei servizi
@@ -163,8 +165,8 @@ di nomi di dominio di secondo livello che dipendono dal dominio «.ch»
 Il testo dei piani nazionali di numerazione e delle prescrizioni tecniche e amministrative
 non è pubblicato né nella RU né nella RS. È ottenibile presso l’Ufficio federale delle
 comunicazioni, rue de l’Avenir 44, casella postale, 2501 Bienne (vedi RU 1999 600 2470
-3589, 2000 1056 2066 2229 3009, 2001 1024 2145 3130, 2002 2673,
-2003 276 368 3246).
+3589, 2000 1056 2066 2229 3009, 2001 1024 2145 3130, 2002 2673, 2003 276 368
+3246).
 Approvato dalla Commissione federale delle comunicazioni il 20 ago. 2003.
 Approvato dalla Commissione federale delle comunicazioni il 9 dic. 1997.
 Approvato dalla Commissione federale delle comunicazioni il 9 dic. 1997.
