@@ -4,8 +4,8 @@ sr: "172.221.105"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/307_307_307"
 title: "Verordnung vom 18. Dezember 1996 über die Besoldung der Beamten in der Überklasse"
 lang: "de"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/307_307_307/20000101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-307_307_307-20000101-de-pdf-a.pdf"
+version: "2001-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/307_307_307/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-307_307_307-20010101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Besoldung der Beamten
 in der Überklasse
-vom 18. Dezember 1996 (Stand am 8. Februar 2000)
+vom 18. Dezember 1996 (Stand am 28. Dezember 2000)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 36 Absatz 2 des Beamtengesetzes1,
@@ -95,17 +95,17 @@ Ordentliche Besoldungserhöhung
 Bis zum Erreichen des Höchstbetrages der Stufe beträgt die jährliche Besoldungserhöhung 5628 Franken.
 Art. 53
 
-Abweichungen für das Jahr 2000
+Abweichungen für das Jahr 2001
 
 1 Der Abzug nach Artikel 2 Absatz 1 Buchstabe a beträgt für Arbeitskräfte der allge-
 
-meinen Bundesverwaltung 20 262 Franken.
+meinen Bundesverwaltung 20 667 Franken.
 2 Die Erhöhung nach Artikel 2 Absatz 1 Buchstabe b beträgt für Arbeitskräfte der
 
-allgemeinen Bundesverwaltung 9473 Franken.
-3 Die ordentliche Besoldungserhöhung nach Artikel 4 beträgt für das Jahr 2000 für
+allgemeinen Bundesverwaltung 9663 Franken.
+3 Die ordentliche Besoldungserhöhung nach Artikel 4 beträgt für das Jahr 2001 für
 
-Arbeitskräfte der allgemeinen Bundesverwaltung 4276 Franken.
+Arbeitskräfte der allgemeinen Bundesverwaltung 4362 Franken.
 Art. 6
 
 Aufhebung bisherigen Rechts
@@ -122,5 +122,5 @@ Diese Verordnung tritt am 1. Januar 1997 in Kraft.
 
 2
 
-Fassung gemäss Ziff. I der V vom 20. Dez. 1999 (AS 2000 267).
+Fassung gemäss Ziff. I der V vom 11. Dez. 2000 (AS 2000 2959).
 [AS 1991 1407 1642]
