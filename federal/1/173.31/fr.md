@@ -4,8 +4,8 @@ sr: "173.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/879_879_879"
 title: "Ordonnance du 3 février 1993 concernant l'organisation et la procédure des commissions fédérales de recours et d'arbitrage"
 lang: "fr"
-version: "2004-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/879_879_879/20040701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-879_879_879-20040701-fr-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/879_879_879/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-879_879_879-20050101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ des commissions fédérales de recours et d’arbitrage
 
 173.31
 
-du 3 février 1993 (Etat le 4 mai 2004)
+du 3 février 1993 (Etat le 28 décembre 2004)
 
 Le Conseil fédéral suisse,
 vu les art. 71a à 71c de la loi fédérale du 20 décembre 1968
@@ -441,10 +441,6 @@ du gouvernement et de l’administration14, le président consulte les autorité
 compétente (art. 8, al. 1, PA).
 4 Lorsque la compétence de la commission est controversée, il incombe à la commission de trancher (art. 9, PA).
 
-5 Lorsqu’un recours, au demeurant recevable, ne satisfait pas aux conditions de
-
-représentation, de contenu ou de forme, le président prend, avant ou après avoir
-recueilli les observations responsives, les décisions incidentes nécessaires à sa régularisation (art. 11, 11a et 51 à 53 PA); il prend les décisions en matière de mesures
 13
 14
 15
@@ -460,6 +456,10 @@ Phrase introduite par le ch. I de l’O du 31 mai 1999, en vigueur depuis le 1er
 
 Autorités judiciaires fédérales
 
+5 Lorsqu’un recours, au demeurant recevable, ne satisfait pas aux conditions de
+
+représentation, de contenu ou de forme, le président prend, avant ou après avoir
+recueilli les observations responsives, les décisions incidentes nécessaires à sa régularisation (art. 11, 11a et 51 à 53 PA); il prend les décisions en matière de mesures
 provisionnelles, d’avances de frais et d’assistance judiciaire (art. 45, al. 2, let. g et h,
 55, 56, 63, al. 4, 65, al. 1 et 2, PA).
 Art. 21
@@ -509,8 +509,6 @@ l’homme et des libertés fondamentales, du 4 novembre 195016 et, dans ce cas, 
 la décision publiquement. Il peut ordonner le huis clos total ou partiel lorsque la
 sûreté de l’Etat, l’ordre public, les bonnes mœurs, ou l’intérêt d’une partie ou d’une
 personne en cause l’exigent.
-3 Les parties peuvent renoncer à des débats publics.
-
 16
 
 8
@@ -520,9 +518,11 @@ RS 0.101
 Organisation et procédure des commissions fédérales de recours
 et d’arbitrage
 
-Art. 24
-
 173.31
+
+3 Les parties peuvent renoncer à des débats publics.
+
+Art. 24
 
 Annonce des débats
 
@@ -628,6 +628,8 @@ survivants et invalidité
 Commission de recours en matière de liste des spécialités de l’assurance-maladie
 Commission de recours en matière d’assurance-accidents
 Commission de recours en matière de produits thérapeutiques
+Commission fédérale de recours en matière de formation et de perfectionnement
+médical
 Département fédéral de justice et police
 Commission de recours en matière de propriété intellectuelle
 Commission de recours en matière de maisons de jeu
@@ -646,8 +648,8 @@ sur l’accès au réseau ferroviaire (RS 742.122), le ch. I de l’O du 31 mai 
 24 oct. 2001 (RO 2001 2747), le ch. II 1 de l’O du 17 oct. 2001 (RO 2001 3294), le
 ch. I de l’O du 11 sept. 2002 (RO 2002 3635), l’art. 25 de l’O du 29 nov. 2002 sur
 l’activité d’intermédiaire en vue de l’adoption (RS 211.221.36), le ch. II 3 de l’O du
-25 juin 2003 (RO 2003 2122) et le ch. I de l’O du 5 mars 2004, en vigueur depuis le
-1er juillet 2004 (RO 2004 2155).
+25 juin 2003 (RO 2003 2122), le ch. I des O du 5 mars 2004 (RO 2004 2155) et du
+3 déc. 2004 (RO 2004 5267).
 
 11
 
@@ -753,7 +755,7 @@ et d’arbitrage
 Annexe 3
 
 Modification d’autres actes législatifs
-1. Loi fédérale sur la procédure administrative32
+1. Loi fédérale sur la procédure administrative du 20 décembre 196832
 Art. 1, al. 2, let. b
 …
 

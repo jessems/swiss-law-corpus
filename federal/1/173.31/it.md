@@ -4,8 +4,8 @@ sr: "173.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/879_879_879"
 title: "Ordinanza del 3 febbraio 1993 concernente l'organizzazione e la procedura delle commissioni federali di ricorso e di arbitrato"
 lang: "it"
-version: "2004-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/879_879_879/20040701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-879_879_879-20040701-it-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/879_879_879/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-879_879_879-20050101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,14 +15,14 @@ delle commissioni federali di ricorso e di arbitrato
 
 173.31
 
-del 3 febbraio 1993 (Stato 4 maggio 2004)
+del 3 febbraio 1993 (Stato 28 dicembre 2004)
 
 Il Consiglio federale svizzero,
 visti gli articoli 71a–71c della legge federale del 20 dicembre 19681 sulla procedura
 amministrativa (PA);
 visti il numero 1 capoverso 3 lettera a e il numero 2 capoverso 3 delle disposizioni
-finali relative alla modifica del 4 ottobre 1991 della legge federale
-sull’organizzazione giudiziaria2 (OG),
+finali relative alla modifica del 4 ottobre 1991 della legge federale del 16 dicembre
+19432 sull’organizzazione giudiziaria (OG),
 ordina:
 
 Sezione 1: Campo d’applicazione
@@ -77,9 +77,9 @@ Art. 4
 
 Incompatibilità
 
-1 La funzione di giudice di una commissione è incompatibile con un rapporto di ser-
+1 La funzione di giudice di una commissione è incompatibile con un rapporto di
 
-vizio retto dal diritto federale.
+servizio retto dal diritto federale.
 2 I giudici supplenti e il personale amministrativo del Tribunale federale e del Tribu-
 
 nale federale delle assicurazioni non possono far parte di una commissione che delibera in prima istanza. Possono far parte di un’altra commissione solo con il consenso
@@ -106,9 +106,9 @@ Appartenenza a più commissioni
 1 Un giudice può far parte di più commissioni nello stesso tempo, a condizione che
 
 egli soddisfi i requisiti di eleggibilità per ognuna di esse.
-2 A questa condizione, un giudice può far parte di più commissioni in qualità di pre-
+2 A questa condizione, un giudice può far parte di più commissioni in qualità di
 
-sidente o vicepresidente.
+presidente o vicepresidente.
 3 Ove possibile, è nominato un presidente comune per le commissioni aventi un
 
 campo d’attività affine, in particolare in materia di assicurazioni sociali e di contribuzioni.
@@ -185,9 +185,9 @@ Autorità giudiziarie federali
 4 Se un giudice a tempo pieno si dimette e viene nominato giudice a tempo parziale,
 
 la durata della carica a tempo pieno non è computata sul nuovo periodo amministrativo.
-5 Il Consiglio federale emana in istanza unica o in prima istanza le disposizioni con-
+5 Il Consiglio federale emana in istanza unica o in prima istanza le disposizioni
 
-cernenti il rapporto di servizio dei giudici.
+concernenti il rapporto di servizio dei giudici.
 Art. 9
 
 Camere
@@ -254,7 +254,8 @@ Commissioni federali di ricorso e di arbitrato. Organizzazione e procedura
 
 173.31
 
-interessata, indennizzare secondo le necessità un segretario giurista nonché altre persone della segreteria, nella misura in cui non sia possibile riunire la segreteria con
+interessata, indennizzare secondo le necessità un segretario giurista nonché altre
+persone della segreteria, nella misura in cui non sia possibile riunire la segreteria con
 quella di un’altra commissione.9
 Art. 12
 
@@ -275,9 +276,11 @@ c.
 gestione della documentazione, informazione dei giudici e trascrizione redazionale delle decisioni destinate alla pubblicazione.
 
 2 Nella fase istruttoria i giudici istruttori possono far capo ai segretari giuristi.
-3 I segretari giuristi hanno voto consultivo nelle deliberazioni di cui tengono il pro-
+3I
 
-cesso verbale.
+segretari giuristi hanno voto consultivo nelle deliberazioni di cui tengono il
+processo verbale.
+
 4 I segretari giuristi non possono far parte contemporaneamente di un’unità ammini-
 
 strativa della Confederazione la cui attività riguardi il campo di azione della commissione. È applicabile per analogia l’articolo 4 capoverso 4.
@@ -449,7 +452,8 @@ Autorità giudiziarie federali
 
 2 Se la commissione giudica nella composizione di tre o cinque giudici, il presidente
 
-designa i giudici che partecipano alla decisione e tra questi il giudice incaricato dell’istruzione.
+designa i giudici che partecipano alla decisione e tra questi il giudice incaricato
+dell’istruzione.
 3 Il presidente comunica la composizione alle parti. Impartisce loro un breve termine,
 
 entro il quale presentare un’eventuale domanda di ricusazione. La decisione in
@@ -489,8 +493,9 @@ Art. 24
 
 Avviso di dibattimento
 
-Le parti, le persone chiamate a fornire informazioni, i testimoni e i periti sono convocati per tempo e per scritto, sotto comminatoria delle conseguenze di un’assenza
-ingiustificata.
+Le parti, le persone chiamate a fornire informazioni, i testimoni e i periti sono
+convocati per tempo e per scritto, sotto comminatoria delle conseguenze di
+un’assenza ingiustificata.
 
 15
 
@@ -601,6 +606,7 @@ Commissione di ricorso in materia di elenco delle specialità dell’assicurazio
 malattia
 Commissione di ricorso in materia di assicurazione contro gli infortuni
 Commissione di ricorso in materia di agenti terapeutici
+Commissione federale di ricorso per la formazione medica e il perfezionamento
 Dipartimento federale di giustizia e polizia
 Commissione di ricorso in materia di proprietà intellettuale
 Commissione di ricorso delle case da gioco
@@ -608,8 +614,7 @@ Commissione di ricorso in materia di collocamento in vista d’adozione
 Dipartimento federale della difesa, della protezione della popolazione e dello sport
 Commissione di ricorso DDPS
 Commissione di ricorso in materia di protezione civile
-Dipartimento federale delle finanze
-Commissione di ricorso in materia di personale federale
+
 19
 
 Aggiornato giusta l’art. 72 n. 1 dell’O dell’11 dic. 1995 sugli acquisti pubblici
@@ -620,8 +625,8 @@ Aggiornato giusta l’art. 72 n. 1 dell’O dell’11 dic. 1995 sugli acquisti p
 responsabilità (RU 2000 2847), il n. I dell’O del 24 ott. 2001(RU 2001 2747), il n. II 1
 dell’O del 17 ott. 2001 (RU 2001 3294), il n. I dell’O dell’11 set. 2002 (RU 2002 3635),
 l’art. 25 dell’O del 29 nov. 2002 sul collocamento in vista d’adozione (RS 211.221.36),
-il n. II 3 dell’O del 25 giu. 2003 (RU 2003 2122) ed il n. I dell’O del 5 mar. 2004,
-in vigore dal 1° lug. 2004 (RU 2004 2155).
+il n. II 3 dell’O del 25 giu. 2003 (RU 2003 2122), i n. I dell’O del 5 mar. 2004 (RU 2004
+2155) e del 3 dic. 2004 (RU 2004 5267).
 
 11
 
@@ -629,6 +634,8 @@ in vigore dal 1° lug. 2004 (RU 2004 2155).
 
 Autorità giudiziarie federali
 
+Dipartimento federale delle finanze
+Commissione di ricorso in materia di personale federale
 Commissione di ricorso in materia di contribuzioni
 Commissione di ricorso in materia doganale
 Commissione di ricorso dell’alcool
@@ -723,7 +730,8 @@ Commissioni federali di ricorso e di arbitrato. Organizzazione e procedura
 Allegato 3
 
 Modificazione di altri atti legislativi
-1. Legge federale sulla procedura amministrativa31
+1. Legge federale del 20 dicembre 196831 sulla procedura
+amministrativa
 Art. 1 cpv. 2 lett. b
 ...
 
@@ -745,7 +753,6 @@ Art. 82
 ...
 Art. 83, 84 e 86 a 88
 Abrogati
-
 31
 32
 33
