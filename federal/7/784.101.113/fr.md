@@ -4,8 +4,8 @@ sr: "784.101.113"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/480_480_480"
 title: "Ordonnance de l'OFCOM du 9 décembre 1997 sur les services de télécommunication et les ressources d'adressage"
 lang: "fr"
-version: "2004-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20040301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20040301-fr-pdf-a.pdf"
+version: "2004-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20040401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20040401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -27,8 +27,7 @@ de l’ordonnance du 6 octobre 1997 sur les ressources d’adressage dans le dom
 des télécommunications3,4
 arrête:
 Art. 1
-La liste des prescriptions techniques et administratives relatives aux services de
-télécommunication figure à l’annexe 1.
+La liste des prescriptions techniques et administratives relatives aux services de télécommunication figure à l’annexe 1.
 Art. 2
 La liste des plans nationaux de numérotation et des prescriptions techniques et
 administratives relatives aux ressources d’adressage figure à l’annexe 2.
@@ -145,7 +144,7 @@ Prescriptions techniques et administratives concernant la gestion des paramètre
 8.
 
 Prescriptions techniques et administratives concernant la répartition des
-numéros E.164 (8e édition)
+numéros E.164 (9e édition)
 
 9
 
