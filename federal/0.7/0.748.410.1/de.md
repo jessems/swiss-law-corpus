@@ -4,13 +4,14 @@ sr: "0.748.410.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1963/665_664_685"
 title: "Protokoll vom 28. September 1955 zur Änderung des Abkommens zur Vereinheitlichung von Regeln über die Beförderung im internationalen Luftverkehr, unterzeichnet in Warschau am 12. Oktober 1929"
 lang: "de"
-version: "1998-06-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1963/665_664_685/19980614/de/pdf-a/fedlex-data-admin-ch-eli-cc-1963-665_664_685-19980614-de-pdf-a.pdf"
+version: "2004-05-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1963/665_664_685/20040512/de/pdf-a/fedlex-data-admin-ch-eli-cc-1963-665_664_685-20040512-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-0.748.410.1
 Übersetzung1
+
+0.748.410.1
 
 Protokoll zur Änderung des Abkommens zur
 Vereinheitlichung von Regeln über die Beförderung
@@ -20,9 +21,9 @@ Von der Bundesversammlung genehmigt am 20. September 19623
 Ratifikationsurkunde von der Schweiz hinterlegt am 19. Oktober 1962
 in Kraft getreten für die Schweiz am 1. August 1963
 
-(Stand am 21. Januar 2003)
+(Stand am 8. Juni 2004)
 
-Die unterzeichneten Regierungen,
+Die unterzeichneten Regierungen
 in der Erwägung, dass es wünschenswert ist, das Abkommen zur Vereinheitlichung
 von Regeln über die Beförderung im internationalen Luftverkehr, unterzeichnet in
 Warschau am 12. Oktober 19294, zu ändern,
@@ -44,15 +45,15 @@ Vertragschliessenden Teiles ohne eine solche Zwischenlandung gilt nicht als
 internationale Beförderung im Sinne dieses Abkommens.»
 b. Absatz 3 erhält folgende Fassung:
 «3 Ist eine Beförderung von mehreren aufeinanderfolgenden Luftfrachtführern auszuführen, so gilt sie bei der Anwendung dieses Abkommens als eine
+AS 1963 665; BBl 1962 I 1401
 1
-2
-3
-4
-
 Der französische Originaltext findet sich unter der gleichen Nummer in der
 entsprechenden Ausgabe dieser Sammlung.
-Siehe auch das Zusatzprot. Nr. 2 vom 25. Sept. 1975 (SR 0.748.410.4).
+2
+Siehe auch die Zusatzprot. Nr. 2 und 4 vom 25. Sept. 1975 (SR 0.748.410.4/.6).
+3
 AS 1963 663
+4
 SR 0.748.410
 
 1
@@ -62,10 +63,8 @@ SR 0.748.410
 Luftfahrt
 
 einzige Beförderung, sofern sie von den Parteien als einheitliche Leistung
-vereinbart worden ist. Hierbei macht es keinen Unterschied, ob der Beförderungsvertrag in der Form eines einzigen Vertrages oder einer Reihe von
-Verträgen geschlossen worden ist. Eine solche Beförderung verliert ihre Eigenschaft als internationale Beförderung nicht dadurch, dass ein Vertrag
-oder eine Reihe von Verträgen ausschliesslich im Gebiet ein und desselben
-Staates zu erfüllen ist.»
+vereinbart worden ist. Hierbei macht es keinen Unterschied, ob der Beförderungsvertrag in der Form eines einzigen Vertrages oder einer Reihe von Verträgen geschlossen worden ist. Eine solche Beförderung verliert ihre Eigenschaft als internationale Beförderung nicht dadurch, dass ein Vertrag oder
+eine Reihe von Verträgen ausschliesslich im Gebiet ein und desselben Staates zu erfüllen ist.»
 Art. II
 Zu Artikel 2 des Abkommens:
 Absatz 2 erhält folgende Fassung:
@@ -90,8 +89,8 @@ b. Absatz 2 erhält folgende Fassung:
 und die Bedingungen des Beförderungsvertrages. Auf den Bestand und die
 Wirksamkeit des Beförderungsvertrages ist es ohne Einfluss, wenn der Flugschein fehlt, nicht ordnungsgemäss ist oder in Verlust gerät; auch in diesen
 Fällen unterliegt der Vertrag den Vorschriften dieses Abkommens. Besteigt
-jedoch der Reisende mit Zustimmung des Luftfrachtführers das Luftfahrzeug, ohne dass ein Flugschein ausgestellt worden ist, oder enthält der Flugschein nicht den in Absatz 1 Buchstabe c vorgeschriebenen Hinweis, so
-kann sich der Luftfrachtführer nicht auf die Vorschriften des Artikels 22
+jedoch der Reisende mit Zustimmung des Luftfrachtführers das Luftfahrzeug, ohne dass ein Flugschein ausgestellt worden ist, oder enthält der Flugschein nicht den in Absatz 1 Buchstabe c vorgeschriebenen Hinweis, so kann
+sich der Luftfrachtführer nicht auf die Vorschriften des Artikels 22
 berufen.»
 
 2
@@ -166,7 +165,8 @@ Art. VIII
 Zu Artikel 10 des Abkommens:
 Absatz 2 erhält folgende Fassung:
 «2 Er haftet dem Luftfrachtführer für jeden Schaden, den dieser oder ein Dritter, dem
-der Luftfrachtführer verantwortlich ist, dadurch erleidet, dass diese Ausgabe und Erklärungen unrichtig, ungenau oder unvollständig sind.»
+der Luftfrachtführer verantwortlich ist, dadurch erleidet, dass diese Ausgabe und
+Erklärungen unrichtig, ungenau oder unvollständig sind.»
 Art. IX
 Zu Artikel 15 des Abkommens:
 Folgender Absatz wird hinzugefügt:
@@ -191,15 +191,13 @@ gegenüber nur bis zu einem Betrage von 250 000 Franken. Kann nach dem Recht
 des angerufenen Gerichtes die Entschädigung in Form einer Geldrente festgesetzt
 werden, so darf der Kapitalwert der Rente diesen Höchstbetrag nicht übersteigen.
 Der Reisende kann jedoch mit dem Luftfrachtführer eine höhere Haftsumme besonders vereinbaren.
-2
-
-a.
+2 a.
 
 Bei der Beförderung von aufgegebenem Reisegepäck und von Gütern haftet
 der Luftfrachtführer nur bis zu einem Betrage von 250 Franken für das Kilogramm. Diese Beschränkung gilt nicht, wenn der Absender bei der Aufgabe
 des Stückes das Interesse an der Lieferung besonders deklariert und den
-etwa vereinbarten Zuschlag entrichtet hat. In diesem Falle hat der Luftfrachtführer bis zur Höhe des deklarierten Betrages Ersatz zu leisten, sofern
-er nicht beweist, dass dieser höher ist als das tatsächliche Interesse des Absenders an der Lieferung.
+etwa vereinbarten Zuschlag entrichtet hat. In diesem Falle hat der Luftfrachtführer bis zur Höhe des deklarierten Betrages Ersatz zu leisten, sofern er
+nicht beweist, dass dieser höher ist als das tatsächliche Interesse des Absenders an der Lieferung.
 
 b.
 
@@ -210,22 +208,23 @@ Betracht. Beeinträchtigt jedoch der Verlust, die Beschädigung oder die Verspä
 eines darin enthaltenen Gegenstandes den Wert anderer auf demselben Fluggepäckschein oder demselben Luftfrachtbrief aufgeführter Stücke, so wird
 das Gesamtgewicht dieser Stücke für die Feststellung, bis zu welchem Betrag der Luftfrachtführer haftet, berücksichtigt.
 
-3 Die Haftung des Luftfrachtführers für Gegenstände, die der Reisende in seiner Ob-
+3 Die Haftung des Luftfrachtführers für Gegenstände, die der Reisende in seiner
 
-hut behält, ist auf einen Höchstbetrag von 5000 Franken gegenüber jedem Reisenden beschränkt.
+Obhut behält, ist auf einen Höchstbetrag von 5000 Franken gegenüber jedem Reisenden beschränkt.
 4 Die in diesem Artikel festgesetzten Haftungsbeschränkungen hindern das Gericht
 
-nicht, zusätzlich nach seinem Recht einen Betrag zuzusprechen, der ganz oder teilweise den vom Kläger aufgewendeten Gerichtskosten und sonstigen Ausgaben für
-den Rechtsstreit entspricht. Diese Bestimmung findet keine Anwendung, wenn der
-zugesprochene Schadenersatz, ohne Berücksichtigung der Gerichtskosten und der
-sonstigen Ausgaben für den Rechtsstreit, denjenigen Betrag nicht übersteigt, den der
-Luftfrachtführer dem Kläger schriftlich innerhalb einer Frist von sechs Monaten seit
-dem Ereignis, das den Schaden verursacht hat, oder, falls die Klage nach Ablauf dieser Frist erhoben worden ist, vor ihrer Erhebung angeboten hat.
+nicht, zusätzlich nach seinem Recht einen Betrag zuzusprechen, der ganz oder
+teilweise den vom Kläger aufgewendeten Gerichtskosten und sonstigen Ausgaben
+für den Rechtsstreit entspricht. Diese Bestimmung findet keine Anwendung, wenn
+der zugesprochene Schadenersatz, ohne Berücksichtigung der Gerichtskosten und
+der sonstigen Ausgaben für den Rechtsstreit, denjenigen Betrag nicht übersteigt, den
+der Luftfrachtführer dem Kläger schriftlich innerhalb einer Frist von sechs Monaten
+seit dem Ereignis, das den Schaden verursacht hat, oder, falls die Klage nach Ablauf
+dieser Frist erhoben worden ist, vor ihrer Erhebung angeboten hat.
 5 Die in diesem Artikel angegebenen Frankenbeträge beziehen sich auf eine Wäh-
 
 rungseinheit im Werte von 65½ Milligramm Gold von 900/1000 Feingehalt. Sie können in abgerundete Beträge einer jeden Landeswährung umgewandelt werden. Die
 Umwandlung dieser Beträge in andere Landeswährungen als Goldwährungen erfolgt
-
 5
 
 0.748.410.1
@@ -250,12 +249,13 @@ ihrer Verrichtungen gehandelt haben.»
 Art. XIV
 Nach Artikel 25 des Abkommens wird folgender Artikel eingefügt:
 «Art. 25 A
-1 Wird einer der Leute des Luftfrachtführers wegen eines Schadens in Anspruch ge-
+1 Wird einer der Leute des Luftfrachtführers wegen eines Schadens in Anspruch
 
-nommen, der unter dieses Abkommen fällt, so kann er sich auf die Haftungsbeschränkungen berufen, die nach Artikel 22 für den Luftfrachtführer gelten, sofern er
+genommen, der unter dieses Abkommen fällt, so kann er sich auf die Haftungsbeschränkungen berufen, die nach Artikel 22 für den Luftfrachtführer gelten, sofern er
 beweist, dass er in Ausführung seiner Verrichtungen gehandelt hat.
 2 Der Gesamtbetrag, der in diesem Falle von dem Luftfrachtführer und seinen Leuten als Ersatz zu leisten ist, darf die genannten Haftsummen nicht übersteigen.
 3 Die Vorschriften der Absätze 1 und 2 sind nicht anzuwenden, wenn nachgewiesen
+
 wird, dass der Schaden durch eine Handlung oder Unterlassung der Leute des Luftfrachtführers verursacht worden ist, die entweder in der Absicht, Schaden herbeizuführen, oder leichtfertig und in dem Bewusstsein begangen wurde, dass ein Schaden
 mit Wahrscheinlichkeit eintreten werde.»
 
@@ -320,10 +320,12 @@ Protokolls.
 3. Die Ratifikationsurkunden werden bei der Regierung der Volksrepublik Polen
 hinterlegt.
 Art. XXII
-1. Dieses Protokoll tritt, sobald es von dreissig Unterzeichnerstaaten ratifiziert worden ist, zwischen diesen Staaten am neunzigsten Tage nach der Hinterlegung der
+1. Dieses Protokoll tritt, sobald es von dreissig Unterzeichnerstaaten ratifiziert
+worden ist, zwischen diesen Staaten am neunzigsten Tage nach der Hinterlegung der
 dreissigsten Ratifikationsurkunde in Kraft. Für jeden Staat, der später ratifiziert, tritt
 es am neunzigsten Tage nach der Hinterlegung seiner Ratifikationsurkunde in Kraft.
-2. Die Regierung der Volksrepublik Polen lässt dieses Protokoll sogleich nach seinem Inkrafttreten bei den Vereinten Nationen registrieren.
+2. Die Regierung der Volksrepublik Polen lässt dieses Protokoll sogleich nach
+seinem Inkrafttreten bei den Vereinten Nationen registrieren.
 Art. XXIII
 1. Nach seinem Inkrafttreten liegt dieses Protokoll für alle Nichtunterzeichnerstaaten zum Beitritt auf.
 2. Der Beitritt eines Staates, der nicht Vertragsteil des Abkommens ist, zu diesem
@@ -346,13 +348,16 @@ Regierung der Volksrepublik Polen kündigen.
 Protokolls gilt zwischen den Vertragsteilen dieses Protokolls nicht als Kündigung
 des Abkommens in der Fassung dieses Protokolls.
 Art. XXV
-1. Dieses Protokoll findet auf alle Gebiete Anwendung, für deren auswärtige Beziehungen ein Vertragsteil dieses Protokolls verantwortlich ist, mit Ausnahme der Gebiete, für die eine Erklärung nach Absatz 2 abgegeben worden ist.
+1. Dieses Protokoll findet auf alle Gebiete Anwendung, für deren auswärtige Beziehungen ein Vertragsteil dieses Protokolls verantwortlich ist, mit Ausnahme der
+Gebiete, für die eine Erklärung nach Absatz 2 abgegeben worden ist.
 2. Jeder Staat kann bei der Hinterlegung seiner Ratifikations- oder Beitrittsurkunde
-erklären, dass die Annahme dieses Protokolls sich nicht auf eines oder mehrere Gebiete bezieht, für deren auswärtige Beziehungen er verantwortlich ist.
+erklären, dass die Annahme dieses Protokolls sich nicht auf eines oder mehrere
+Gebiete bezieht, für deren auswärtige Beziehungen er verantwortlich ist.
 3. Jeder Staat kann nachträglich der Regierung der Volksrepublik Polen schriftlich
 anzeigen, dass er dieses Protokoll auf eines oder mehrere Gebiete anwenden wird,
 auf die sich seine nach Absatz 2 abgegebene Erklärung bezogen hat. Diese Anzeige
-wird am neunzigsten Tage nach ihrem Empfang durch die genannte Regierung wirksam.
+wird am neunzigsten Tage nach ihrem Empfang durch die genannte Regierung
+wirksam.
 4. Jeder Vertragsteil dieses Protokolls kann es für alle oder jedes der Gebiete, für
 deren auswärtige Beziehungen er verantwortlich ist, nach den Bestimmungen des
 Artikels XXIV Absatz 1 gesondert kündigen.
@@ -361,8 +366,8 @@ Ein Vorbehalt zu diesem Protokoll ist nicht zulässig. Ein Staat kann jedoch dur
 schriftliche Anzeige an die Regierung der Volksrepublik Polen jederzeit erklären,
 dass das Abkommen in der Fassung dieses Protokolls nicht anzuwenden sei auf die
 Beförderung von Personen, Güter und Gepäck für seine Militärbehörden durch
-Luftfahrzeuge, die in diesem Staat eingetragen und und deren gesamter Laderaum
-von diesen Behörden oder für ihre Rechnung vorbehalten worden ist.
+Luftfahrzeuge, die in diesem Staat eingetragen und deren gesamter Laderaum von
+diesen Behörden oder für ihre Rechnung vorbehalten worden ist.
 Art. XXVII
 Die Regierung der Volksrepublik Polen wird unverzüglich den Regierungen aller
 Unterzeichnerstaaten des Abkommens oder dieses Protokolls, den Regierungen aller
@@ -372,7 +377,6 @@ Internationalen Zivilluftfahrtorganisation anzeigen:
 a.
 
 jede Unterzeichnung dieses Protokolls und den Zeitpunkt der Unterzeichnung;
-
 9
 
 0.748.410.1
@@ -410,7 +414,8 @@ Dieses Protokoll wird bei der Regierung der Volksrepublik Polen hinterlegt, bei 
 es nach den Bestimmungen des Artikels XX zur Unterzeichnung aufgelegt wird;
 diese Regierung übermittelt den Regierungen aller Unterzeichnerstaaten des Abkommens oder dieses Protokolls, aller Vertragsstaaten des Abkommens oder dieses
 Protokolls und aller Mitgliedstaaten der Internationalen Zivilluftfahrtorganisation
-oder der Vereinten Nationen sowie der Internationalen Zivilluftfahrtorganisation beglaubigte Abschriften dieses Protokolls.
+oder der Vereinten Nationen sowie der Internationalen Zivilluftfahrtorganisation
+beglaubigte Abschriften dieses Protokolls.
 (Es folgen die Unterschriften)
 
 10
@@ -420,208 +425,224 @@ oder der Vereinten Nationen sowie der Internationalen Zivilluftfahrtorganisation
 Vereinheitlichung von Regeln über die Beförderung
 im internationalen Luftverkehr – Prot.
 
-Geltungsbereich des Protokolls am 1. Mai 1989
+Geltungsbereich des Protokolls am 12. Mai 2004
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerkl. (N)
-
-Inkrafttreten
+Nachfolgeerklärung (N)
 
 Afghanistan
 Ägypten
 Algerien
+Angola
 Argentinien
+Aserbaidschan
 Australien
 Bahamas
+Bahrain
 Bangladesch
 Belarus
 Belgien
 Benin
-Braslien
+Bolivien
+Bosnien und Herzegowina
+Brasilien
 Bulgarien
 Chile
-China
+China*
+Hongkong
+Macau
 Costa Rica
-Côte d’Ivoire
+Côte d'Ivoire
 Dänemark
 Deutschland
 Dominikanische Republik
-Ekuador
+Ecuador
 El Salvador
+Estland
 Fidschi
 Finnland
 Frankreich
 Gabun
+Ghana
 Grenada
 Griechenland
 Guatemala
+Guinea
 Indien
 Irak
 Iran
-Irland
-Island
-Israel
-Italien
-Japan
-Jemen
-Jordanien
-Jugoslawien
-Kamerun
 
 20. Februar
-1969 B
 26. April
-1956
 2. Juni
-1964 B
+10. März
 12. Juni
-1969 B
+24. Januar
 23. Juni
-1959
 15. Mai
-1975 N
+12. März
 13. Februar
-1979 N
 17. Januar
-1961
 27. August
-1963
 9. Januar
-1962 N
+29. Dezember
+3. März
 16. Juni
-1964
-14. Dezember 1963 B
+14. Dezember
 2. März
-1979 B
 20. August
-1975 B
+16. Juni
+8. Oktober
 10. Mai
-1984 B
 7. Februar
-1962
 3. Mai
-1963
 27. Oktober
-1960
 25. Februar
-1972 B
-1. Dezember 1969 B
-17. September 1956
+1. Dezember
+17. September
+16. März
 25. Februar
-1972 N
 25. Mai
-1977 B
 19. Mai
-1959
 15. Februar
-1969 B
+11. August
 15. August
-1985 B
 23. Juni
-1965
 28. Juli
-1971 B
+9. Oktober
 14. Februar
-1973 B
 28. Juni
-1972 B
 8. Juli
-1975 B
-12. Oktober
+
+In-Kraft-Treten
+
+1969 B
+1956
+1964 B
+1998 B
+1969 B
+2000 B
 1959
-3. Mai
+1975 N
+1998 B
+1979 N
+1961
 1963
-5. August
+1962 N
+1998 B
+1995 N
 1964
-4. Mai
+1963 B
+1979 B
+1975 B
+1997
+1999
+1984 B
+1962 N
 1963
-10. August
-1967 B
-6. Mai
-1982 B
-15. November 1973 B
-16. April
+1960
+1972 B
+1969 B
+1956
+1998 B
+1972 N
+1977 B
 1959
-21. August
-1961 N
+1969 B
+1997 B
+1985 B
+1965
+1971 B
+1990 B
+1973 B
+1972 B
+1975 B
 
 21. Mai
-1969
 1. August
-1963
-17. Dezember 1964
-10. September 1969
+31. August
+8. Juni
+10. September
+23. April
 1. August
-1963
 10. Juli
-1973
+10. Juni
 26. März
-1971
 1. August
-1963
-25. November 1963
+25. November
 1. August
-1963
-14. September 1964
+29. März
+6. März
+14. September
 13. März
-1964
 31. Mai
-1979
-18. November 1975
-8. August
-1984
-1. August
-1963
-1. August
-1963
-1. August
-1963
-25. Mai
-1972
-1. März
-1970
-1. August
-1963
-10. Oktober
-1970
-23. August
-1977
-1. August
-1963
-16. Mai
-1969
-13. November 1985
-21. September 1965
-26. Oktober
-1971
+18. November
+1. Juli
 15. Mai
-1973
-26. September 1972
+8. August
+1. August
+1. August
+1. August
+25. Mai
+1. März
+1. August
+14. Juni
+10. Oktober
+23. August
+1. August
+16. Mai
+9. November
+13. November
+21. September
+26. Oktober
+7. Januar
+15. Mai
+26. September
 6. Oktober
+
+1969
+1963
+1964
+1998
+1969
+2000
+1963
+1973
+1998
+1971
+1963
+1963
+1963
+1999
+1992
+1964
+1964
+1979
 1975
-1. August
+1997
+1997
+1984
 1963
-1. August
 1963
-3. November 1964
-2. August
 1963
-8. November 1967
-4. August
-1982
-13. Februar
-1974
-1. August
+1972
+1970
 1963
-1. August
+1998
+1970
+1977
 1963
-
-*
-
-Vorbehalte und Erklärungen siehe hiernach.
-
+1969
+1997
+1985
+1965
+1971
+1991
+1973
+1972
+1975
 11
 
 0.748.410.1
@@ -632,210 +653,236 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerkl. (N)
+Nachfolgeerklärung (N)
 
-Inkrafttreten
-
+Irland
+Island
+Israel
+Italien
+Japan
+Jemen
+Jordanien
+Kambodscha
+Kamerun
 Kanada
+Kasachstan
 Katar
+Kenia
+Kirgisistan
 Kolumbien
-Kongo*
-Korea (Nord)
-Korea (Süd)
+Kongo (Brazzaville)*
+Korea (Nord-)
+Korea (Süd-)
+Kroatien
 Kuba
 Kuwait
 Laos
 Lesotho
+Lettland
 Libanon
 Libyen
 Liechtenstein
+Litauen
 Luxemburg
 Madagaskar
 Malawi
 Malaysia*
+Malediven
 Mali
 Marokko
+Mauritius
+Mazedonien
 Mexiko
+Moldova
 Monaco
 Nauru
 Nepal
-Neuseeland
+Neuseeland*
 Cook-Inseln
-Niederlande*
-Niger
-Nigeria
-Norwegen
-Oman
-Österreich
-Pakistan
-Papua-Neuguinea
-Paraguay
-Peru
-Philippinen
-Polen
-Portugal
-Rumänien
-Russland
-Salomon-Inseln
-Sambia
-Samoa
 
-18. April
-1964
-22. Dezember 1986 B
-15. August
-1966 B
-5. Januar
-1962 N
-4. November 1980 B
-13. Juli
-1967 B
-30. August
-1965 B
-11. August
-1975 B
-9. Mai
-1956
-17. Oktober
-1975 B
-10. Mai
-1978
-16. Mai
-1969 B
-3. Januar
-1966
-13. Februar
-1957
-17. August
-1962 N
-9. Juni
-1971 B
-20. September 1974 B
-30. Dezember 1963
-17. November 1975
-24. Mai
-1957
-9. April
-1979 B
-4. November 1970 N
-12. Februar
-1966 B
-16. März
-1967
-13. August
-1986 B
-21. September 1960
-20. Februar
-1962 N
-1. Juli
-1969 B
+12. Oktober
 3. Mai
-1963
-4. August
-1987 B
-26. März
-1971 B
-16. Januar
-1961
-6. November 1975 N
-28. August
-1969 B
-5. Juli
-1988 B
-30. November 1966 B
-23. April
-1956
-16. September 1963
-3. Dezember 1958
-25. März
-1957
-9. September 1981 N
-25. März
-1970 B
-16. Oktober
-1972 B
-
-17. Juli
-1964
-21. März
-1987
-13. November 1966
-1. August
-1963
-2. Februar
-1981
-11. Oktober
-1967
-28. November 1965
-9. November 1975
-1. August
-1963
-15. Januar
-1976
-8. August
-1978
-14. August
-1969
-3. April
-1966
-1. August
-1963
-1. August
-1963
-7. September 1971
-19. Dezember 1974
-29. März
-1964
-15. Februar
-1976
-1. August
-1963
-8. Juli
-1979
-31. Januar
-1968
-13. Mai
-1966
-14. Juni
-1967
-11. November 1986
-1. August
-1963
-1. August
-1963
-29. September 1969
-1. August
-1963
-2. November 1987
-24. Juni
-1971
-1. August
-1963
-16. September 1975
-26. November 1969
-3. Oktober
-1988
-28. Februar
-1967
-1. August
-1963
-14. Dezember 1963
-1. August
-1963
-1. August
-1963
-7. Juli
-1978
-23. Juni
-1970
-14. Januar
-1973
-
-*
+5. August
+4. Mai
+10. August
+6. Mai
+15. November
+12. Dezember
+21. August
+18. April
+30. August
+22. Dezember
+6. Juli
+9. Februar
+15. August
+5. Januar
+4. November
+13. Juli
+14. Juli
+30. August
+11. August
+9. Mai
+17. Oktober
+2. Oktober
+10. Mai
+16. Mai
+3. Januar
+21. November
+13. Februar
+17. August
+9. Juni
+20. September
+13. Oktober
+30. Dezember
+17. November
+17. Oktober
+1. September
+24. Mai
+20. März
+9. April
+4. November
+12. Februar
+16. März
+13. August
 
 12
 
-Vorbehalte und Erklärungen siehe hiernach.
+In-Kraft-Treten
+
+1959
+1963
+1964
+1963
+1967 B
+1982 B
+1973 B
+1996 B
+1961 N
+1964
+2002 B
+1986 B
+1999 B
+2000 B
+1966 B
+1962 N
+1980 B
+1967 B
+1993 N
+1965 B
+1975 B
+1956
+1975 B
+1998 B
+1978
+1969 B
+1966
+1996 B
+1957
+1962 N
+1971 B
+1974 B
+1995 B
+1963
+1975
+1989 B
+1994 N
+1957
+1997 B
+1979 B
+1970 N
+1966 B
+1967
+1986 B
+
+1. August
+1. August
+3. November
+2. August
+8. November
+4. August
+13. Februar
+12. März
+1. August
+17. Juli
+28. November
+22. März
+4. Oktober
+9. Mai
+13. November
+1. August
+2. Februar
+11. Oktober
+8. Oktober
+28. November
+9. November
+1. August
+15. Januar
+31. Dezember
+8. August
+14. August
+3. April
+19. Februar
+1. August
+1. August
+7. September
+19. Dezember
+11. Januar
+29. März
+15. Februar
+15. Januar
+17. September
+1. August
+19. Juni
+8. Juli
+31. Januar
+13. Mai
+14. Juni
+11. November
+
+1963
+1963
+1964
+1963
+1967
+1982
+1974
+1997
+1963
+1964
+2002
+1987
+1999
+2000
+1966
+1963
+1981
+1967
+1991
+1965
+1975
+1963
+1976
+1998
+1978
+1969
+1966
+1997
+1963
+1963
+1971
+1974
+1996
+1964
+1976
+1990
+1991
+1963
+1997
+1979
+1968
+1966
+1967
+1986
 
 0.748.410.1
 
@@ -846,18 +893,44 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerkl. (N)
+Nachfolgeerklärung (N)
 
-Inkrafttreten
+In-Kraft-Treten
 
+Niederlande
+Aruba
+Niederländische Antillen
+Niger
+Nigeria
+Norwegen
+Oman
+Österreich
+Pakistan
+Panama
+Papua-Neuguinea
+Paraguay
+Peru
+Philippinen
+Polen
+Portugal
+Ruanda
+Rumänien
+Russland
+Salomoninseln
+Sambia
+Samoa
 Saudi-Arabien
 Schweden
 Schweiz
 Senegal
-Seschellen
+Serbien und Montenegro
+Seychellen
 Simbabwe
 Singapur
+Slowakei
+Slowenien
 Spanien
+Sri Lanka
 Südafrika
 Sudan
 Swasiland
@@ -865,114 +938,270 @@ Syrien
 Togo
 Tonga
 Trinidad und Tobago
-Tschechoslowakei
+Tschechische Republik
 Tunesien
+
+21. September
+
+1960
+
+21. September
+20. Februar
+1. Juli
+3. Mai
+4. August
+26. März
+16. Januar
+12. November
+6. November
+28. August
+5. Juli
+30. November
+23. April
+16. September
+27. Dezember
+3. Dezember
+25. März
+9. September
+25. März
+16. Oktober
+27. Januar
+3. Mai
+19. Oktober
+19. Juni
+18. Juli
+24. Juni
+27. Oktober
+6. November
+24. März
+7. August
+6. Dezember
+21. Februar
+18. September
+11. Februar
+20. Juli
+2. März
+2. Juli
+21. Februar
+10. Mai
+29. November
+15. November
+
+1960
+1962 N
+1969 B
+1963
+1987 B
+1971 B
+1961
+1996 B
+1975 N
+1969 B
+1988 B
+1966
+1956
+1963
+1990 B
+1958
+1957
+1981 N
+1970 B
+1972 B
+1969 B
+1963
+1962
+1964 B
+2001 N
+1980 B
+1980 B
+1967 B
+1995 N
+1998 N
+1965 B
+1997 B
+1967 B
+1975 B
+1971 B
+1959 N
+1980 B
+1977 B
+1983 B
+1994 N
+1963 B
+
+1. August
+1. Januar
+1. August
+1. August
+29. September
+1. August
+2. November
+24. Juni
+1. August
+10. Februar
+16. September
+26. November
+3. Oktober
+28. Februar
+1. August
+15. Dezember
+27. März
+1. August
+1. August
+7. Juli
+23. Juni
+14. Januar
+27. April
+1. August
+1. August
+17. September
+27. April
+22. September
+25. Januar
+4. Februar
+1. Januar
+25. Juni
+6. März
+22. Mai
+17. Dezember
+12. Mai
+18. Oktober
+1. August
+30. September
+22. Mai
+8. August
+1. Januar
+13. Februar
+
+1963
+1986
+1963
+1963
+1969
+1963
+1987
+1971
+1963
+1997
+1975
+1969
+1988
+1967
+1963
+1963
+1991
+1963
+1963
+1978
+1970
+1973
+1969
+1963
+1963
+1964
+1992
+1980
+1981
+1968
+1993
+1991
+1966
+1997
+1967
+1975
+1971
+1963
+1980
+1977
+1983
+1993
+1964
+13
+
+0.748.410.1
+
+Luftfahrt
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
 Türkei
 Ukraine
 Ungarn
 Vanuatu
-Venezuela
+Venezuela*
+Vereinigte Arabische Emirate
+Vereinigte Staaten
 Vereinigtes Königreich*
 Vietnam
 Zypern
 
-27. Januar
-1969 B
-3. Mai
-1963
-19. Oktober
-1962
-19. Juni
-1964 B
-24. Juni
-1980 B
-27. Oktober
-1980 N
-6. November 1967 B
-6. Dezember 1965 B
-18. September 1967 B
-11. Februar
-1975 B
-20. Juli
-1971 B
-2. März
-1959 N
-2. Juli
-1980 B
-21. Februar
-1977 B
-10. Mai
-1983 B
-23. September 1957
-15. November 1963 B
 25. März
-1978 B
 23. Juni
-1960
 4. Oktober
-1957
 26. Oktober
-1981 B
 26. August
-1960
+18. Oktober
+15. September
 3. März
-1967
 11. Oktober
-1982 B
 23. Juli
+
+*
+
+In-Kraft-Treten
+
+1978 B
+1960
+1957
+1981 B
+1960
+1993 B
+2003
+1967
+1982 B
 1970 B
 
-27. April
-1969
-1. August
-1963
-1. August
-1963
-17. September 1964
-22. September 1980
-25. Januar
-1981
-4. Februar
-1968
-6. März
-1966
-17. Dezember 1967
-12. Mai
-1975
-18. Oktober
-1971
-1. August
-1963
-30. September 1980
-22. Mai
-1977
-8. August
-1983
-1. August
-1963
-13. Februar
-1964
 23. Juni
-1978
 1. August
-1963
 1. August
-1963
 24. Januar
-1982
 1. August
-1963
+17. Januar
+14. Dezember
 1. Juni
-1967
 9. Januar
-1983
 21. Oktober
+
+1978
+1963
+1963
+1982
+1963
+1994
+2003
+1967
+1983
 1970
 
+Vorbehalte und Erklärungen siehe hiernach.
+
 Vorbehalte und Erklärungen
+China
+Bis zum 30. Juni 1997 war das Protokoll auf Grund einer Ausdehnungserklärungs
+des Vereinigten Königreichs in Hongkong anwendbar. Seit 1. Juli 1997 bildet
+Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf
+Grund der chinesischen Erklärung vom 16. Juni 1997 ist das Protokoll seit 1. Juli
+1997 auch in der SAR Hongkong anwendbar.
+Auf Grund der Volksrepublik China vom 8. Oktober 1999 ist das Protokoll seit dem
+20. Dezember 1999 auf die Besondere Verwaltungsregion (SAR) Macau anwendbar.
 Kongo
 Die Regierung der Volksrepublik Kongo hat unter Bezugnahme auf das Zusatzprotokoll zu Artikel 2 des Abkommens von 19295 und Artikel XXVI des Haager
-Protokolls von 1955 erklärt, dass die betreffenden Bestimmungen weder auf die unmittelbar vom Staat ausgeführten internationalen Luftbeförderungen noch auf die
+Protokolls von 1955 erklärt, dass die betreffenden Bestimmungen weder auf die
+unmittelbar vom Staat ausgeführten internationalen Luftbeförderungen noch auf die
 Beförderung von Personen, Gütern und Gepäck durch ihre Militärbehörden an Bord
 von Luftfahrzeugen, die im Kongo eingetragen sind und deren gesamter Laderaum
 von diesen Behörden oder für ihre Rechnung reserviert worden ist, Anwendung
@@ -980,25 +1209,34 @@ finden.
 
 5
 
+14
+
 SR 0.748.410
 
-13
+Vereinheitlichung von Regeln über die Beförderung
+im internationalen Luftverkehr – Prot.
 
 0.748.410.1
-
-Luftfahrt
 
 Malaysia
 Nach Artikel XXVI dieses Protokolls ist das Abkommen zur Vereinheitlichung von
 Regeln über die Beförderung im internationalen Luftverkehr vom 12. Oktober 1929,
-in der Fassung dieses Protokolls, nicht anzuwenden auf die Beförderung von Personen, Gütern und Gepäck für die malaysischen Militärbehörden durch Luftfahrzeuge, die in Malaysia eingetragen sind oder deren gesamter Laderaum von diesen
-Behörden oder für ihre Rechnung vorbehalten ist.
-Niederlande
-Das Protokoll gilt auch für die Niederländischen Antillen und ab 1. Januar 1986 für
-Aruba.
+in der Fassung dieses Protokolls, nicht anzuwenden auf die Beförderung von Personen, Gütern und Gepäck für die malaysischen Militärbehörden durch Luftfahrzeuge,
+die in Malaysia eingetragen sind oder deren gesamter Laderaum von diesen Behörden oder für ihre Rechnung vorbehalten ist.
+Venezuela
+Die Regierung der Republik Venezuela hat unter Bezugnahme auf Artikel XXVI des
+Haager Protokolls erklärt, dass die betreffenden Bestimmungen weder auf die unmittelbar vom Staat ausgeführten internationalen Luftbeförderungen noch auf die
+Beförderung von Personen, Gütern und Gepäck durch ihre Militärbehörden an Bord
+von Luftfahrzeugen, die in Venezuela eingetragen sind und deren gesamter Laderaum von diesen Behörden oder für ihre Rechnung reserviert worden ist, Anwendung finden.
 Vereinigtes Königreich
 Laut Erklärung der Regierung des Vereinigten Königreiches gemäss Artikel XXV
 Absatz 2 findet das Protokoll keine Anwendung auf die Gebiete: Aden, Antigua,
 Brunei, Dominica, Grenada, Kamaran, Perim, das Protektorat Südarabien, St. Christopher, Nevis und Anguilla, St. Lucia, St. Vincent.
 
-14
+15
+
+0.748.410.1
+
+16
+
+Luftfahrt
