@@ -1,0 +1,256 @@
+---
+jurisdiction: "GR"
+number: "945.110"
+title: "Ausführungsbestimmungen zum Gastwirtschaftsgesetz"
+lang: "de"
+version: "1999-01-01"
+source: "https://www.lexfind.ch/tolv/39484/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/7720"
+format: "pdf"
+---
+
+945.110 Ausführungsbestimmungen zum Gastwirtschaftsgesetz
+Gestützt auf Artikel 24 des Gastwirtschaftsgesetzes für den Kanton Graubünden vom 7. Juni 1998 1
+von der Regierung erlassen am 22. Dezember 1998
+I.
+Art.
+
+Allgemeine Bestimmungen
+1
+
+Inhalt der Bewilligung
+
+Die Bewilligung gemäss Artikel 3 ff. des Gastwirtschaftsgesetzes hat mindestens folgende Angaben zu enthalten:
+a)
+
+Personalien und Adresse der berechtigten Person;
+
+b)
+
+genaue Bezeichnung des Betriebes oder Anlasses;
+
+c)
+
+genaue Bezeichnung der Nebenbetriebe;
+
+d)
+
+bei befristeten Bewilligungen deren Dauer.
+
+Art.
+
+2
+
+Nebenbetriebe
+
+Als Nebenbetriebe gelten Betriebe, die sich im oder in unmittelbarer Nähe des Hauptbetriebes befinden und in der
+Bewilligung als solche aufgeführt sind.
+II.
+Art.
+
+Beherbergung von Gästen
+3
+
+Geltungsbereich
+
+1 Wer gegen Entgelt Personen beherbergt, ist zur polizeilichen Meldung der Beherbergten verpflichtet.
+2 Als Beherbergen gilt auch das zur Verfügung stellen eines Grundstückes für vorübergehendes oder länger dauerndes
+
+Wohnen in Zelten, Wohnwagen oder ähnlichen Einrichtungen.
+Art.
+
+4
+
+Ausnahmen
+
+Keiner Meldepflicht unterliegen Spitäler, Alters- und Pflegeheime, stationäre Einrichtungen für vorschul- und
+schulpflichtige Kinder, stationäre Einrichtungen für Behinderte, stationäre Suchthilfeeinrichtungen sowie weitere ähnliche
+Einrichtungen.
+Art.
+
+5
+
+Meldeschein
+
+1 Die Meldung erfolgt auf einem amtlichen Meldeschein, welcher der beherbergenden Person durch Vermittlung der
+
+Gemeinde abgegeben wird.
+2 Besondere Meldescheine von Gemeinden und Privaten müssen bezüglich Form, Inhalt und Grösse dem amtlichen
+
+Meldeschein entsprechen.
+Art.
+
+6
+
+Ausweispflicht
+
+Ausländische Beherbergte haben sich bei der Ankunft durch Vorlage eines gültigen Identitätsausweises (Pass,
+Personalausweis oder anderes Passersatzpapier) auszuweisen.
+Art.
+
+7
+
+Ehepaare, Kinder
+
+1 Ehepaare müssen nur einen Meldeschein ausfüllen.
+2 Kinder in Begleitung einer erziehungsberechtigten Person können auf deren Meldeschein eingetragen werden.
+
+Art.
+
+8
+
+Gruppen
+
+1 Bei Gruppen von mehr als fünf Personen kann anstelle des Meldescheines eine Kollektivliste verwendet werden.
+2 Die Gruppenleitung hat einen amtlichen Meldeschein auszufüllen, auf welchem die Anzahl der Gruppenmitglieder
+
+anzugeben ist.
+Art.
+
+9
+
+Pflichten der beherbergenden Person
+
+1 Die beherbergende Person sorgt dafür, dass der Meldeschein vollständig ausgefüllt und von der beherbergten Person
+
+unterzeichnet wird.
+2 Bei ausländischen Beherbergten sind die Angaben anhand eines gültigen Identitätsausweises zu überprüfen; Art und
+
+Nummer des Identitätsausweises sind auf dem Meldeschein zu vermerken.
+Art.
+
+10
+
+Weiterleiten des Meldescheines
+
+Die beherbergende Person leitet das Original des Meldescheines und der Kollektivliste innert 24 Stunden an die örtlich
+zuständige Dienststelle der Kantonspolizei weiter.
+Art.
+
+11
+
+Aufbewahrung
+
+Die Kantonspolizei darf die Meldescheine elektronisch erfassen und die Daten und Meldescheine während maximal drei
+Jahren aufbewahren.
+III.
+Art.
+
+Kleinhandel mit gebrannten Wassern
+12
+
+Gesuche
+
+Gesuche um Erteilung einer Bewilligung für den Kleinhandel mit gebrannten Wassern sind rechtzeitig vor der Eröffnung
+oder Übernahme eines Betriebes oder der Durchführung eines Anlasses auf dem amtlichen Formular beim Amt für
+Wirtschaft und Tourismus (AWT) einzureichen.
+Art.
+
+13
+
+Formulare
+
+1 Das AWT stellt den Gemeinden amtliche Formulare zur Verfügung.
+2 Diese händigen sie spätestens zusammen mit der gestützt auf Artikel 3 Absatz 1 Gastwirtschaftsgesetz 2 erteilten
+
+Bewillligung der berechtigten Person aus.
+Art.
+
+14
+
+Meldungen
+
+1 Die Gemeinden haben die von ihnen erteilten Bewilligungen sowie Entscheide über den Entzug von Bewilligungen in
+
+Kopie dem AWT zuzustellen.
+2 Sie melden dem AWT unverzüglich, wenn ein Betrieb nicht mehr weitergeführt wird.
+
+Art.
+
+15
+
+Festsetzung der Abgabe
+
+1 Wer gebrannte Wasser abgibt, hat auf dem vom AWT zur Verfügung gestellten Formular genaue Angaben über deren
+
+Ankauf zu machen.
+2 Gestützt auf die Angaben der gesuchstellenden Person und nötigenfalls eigene Erhebungen setzt das Departement die
+
+Höhe der Abgabe in einem Zweijahresturnus fest.
+3 Die Abgabe wird in der Regel aufgrund des Jahresdurchschnittes der angekauften Menge in den vorangehenden zwei
+
+Jahren bemessen.
+4 Für Branntweinproduzenten und Betriebe, die auch eine Grosshandelsbewilligung besitzen, ist der im Kanton erzielte
+
+Kleinhandelsumsatz massgebend.
+Art.
+
+16
+
+Ermessenstaxation
+
+Bei neuen Bewilligungen, Betriebserweiterungen sowie –unterbrüchen oder wenn zuverlässige Unterlagen über die
+angekaufte Menge fehlen, wird die Abgabe aufgrund des mutmasslichen Umsatzes festgelegt.
+Art.
+
+17
+
+Aufbewahren der Belege; Inhalt
+
+1 Belege über die angekaufte Menge gebrannter Wasser sind während fünf Jahren geordnet im Betrieb aufzubewahren.
+2 Sie haben zu enthalten: Datum der Lieferung, Sortenbezeichnung, eingekaufte Menge, Adresse der Lieferfirma.
+3 Für Branntweinproduzenten und Betriebe, die auch eine Grosshandelsbewilligung besitzen, gilt diese Verpflichtung für
+
+den Kleinhandel im Kanton.
+Art.
+
+18
+
+Kontrolle
+
+1 Das AWT ist befugt, die erforderlichen Kontrollen durchzuführen.
+2 Es kann insbesondere in Unterlagen Einsicht nehmen und Vorräte prüfen, soweit diese für die Festsetzung der
+
+Abgaben gemäss Artikel 17 Gastwirtschaftsgesetz 3 von Bedeutung sind.
+IV.
+
+Schlussbestimmungen
+
+Art.
+
+19
+
+Aufhebung bisherigen Rechts
+
+Die Verordnung über die polizeiliche Meldung Beherbergter vom 20. August 19794 wird aufgehoben.
+Art.
+
+20
+
+Übergangsbestimmungen
+
+Vor dem 1. Januar 1999 für Betriebe befristet erteilte Bewilligungen für den Kleinhandel mit gebrannten Wassern sind
+unbefristet gültig, sofern die berechtigte Person den Betrieb im gleichen Rahmen weiterführt.
+Art.
+
+21
+
+Inkrafttreten
+
+Diese Ausführungsbestimmungen treten am 1. Januar 1999 in Kraft.
+Endnoten
+1
+
+BR 945.100
+
+2
+
+BR 945.100
+
+3
+
+BR 945.100
+
+4
+
+AGS 1979, 508
