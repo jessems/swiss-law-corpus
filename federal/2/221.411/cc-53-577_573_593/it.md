@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/53/577_573_593"
 title: "Ordinanza del 7 giugno 1937 sul registro di commercio (ORC)"
 short: "ORC"
 lang: "it"
-version: "2004-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/53/577_573_593/20040201/it/pdf-a/fedlex-data-admin-ch-eli-cc-53-577_573_593-20040201-it-pdf-a.pdf"
+version: "2004-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/53/577_573_593/20040701/it/pdf-a/fedlex-data-admin-ch-eli-cc-53-577_573_593-20040701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,10 +16,11 @@ sul registro di commercio
 221.411
 
 (ORC)1
-del 7 giugno 1937 (Stato 27 gennaio 2004)
+del 7 giugno 1937 (Stato 1° giugno 2004)
 
 Il Consiglio federale svizzero,
-in esecuzione degli articoli 929 e 936 del Codice delle obbligazioni2 (CO),
+visti gli articoli 929, 936 e 936a del Codice delle obbligazioni (CO)2,
+visto l’articolo 102 della legge del 3 ottobre 20033 sulla fusione (LFus),4
 ordina:
 
 I. Disposizioni generali
@@ -30,18 +31,17 @@ registro nei
 Cantoni
 
 1 In ogni Cantone si tiene un registro di commercio.
-2 I Cantoni hanno la facoltà di ordinare la tenuta del registro per di-
+2I
 
-stretti.
-3 Essi
+Cantoni hanno la facoltà di ordinare la tenuta del registro per
+distretti.
 
-designano gli ufficiali incaricati della tenuta del registro di
-commercio e i loro supplenti, come pure un’autorità incaricata della
-vigilanza sul registro stesso per tutto il territorio del Cantone.
+3 Essi designano gli ufficiali incaricati della tenuta del registro di com-
 
+mercio e i loro supplenti, come pure un’autorità incaricata della vigilanza sul registro stesso per tutto il territorio del Cantone.
 4 Le norme emanate dai Cantoni per l’esecuzione della legge o della
 
-presente ordinanza devono essere approvate dalla Confederazione3.
+presente ordinanza devono essere approvate dalla Confederazione5.
 Art. 2
 Competenza
 d’infliggere
@@ -52,15 +52,6 @@ coloro che, in modo colposo, contravvengono all’obbligo della notificazione pe
 Cantoni possono però delegare questa competenza in modo generale o
 per singoli casi all’ufficiale del registro; è riservato contro le decisioni
 di quest’ultimo il ricorso all’autorità di vigilanza.
-Art. 3
-
-Responsabilità.
-Vigilanza
-
-1 Gli ufficiali del registro, i loro supplenti e le autorità di vigilanza da
-
-cui dipendono sono responsabili, secondo l’articolo 928 del CO, del
-modo con cui adempiono le loro funzioni.
 
 RU 53 593 e CS 2 672
 1
@@ -69,9 +60,14 @@ Nuovo tit. giusta il n. I dell’O del 15 nov. 1989, in vigore dal 1° gen. 1990
 2
 RS 220
 3
-Espressione modificata dal n. III della LF del 15 dic. 1989 conc. l’approvazione di atti
-legislativi dei Cantoni da parte della Confederazione, in vigore dal 1° feb. 1991
-(RU 1991 362 369; FF 1988 II 1149).
+RS 221.301
+4
+Nuovo testo giusta il n. I dell’O del 21 apr. 2004, in vigore dal 1° lug. 2004
+(RU 2004 2669).
+5
+Espr. modificata dal n. III della LF del 15 dic. 1989 conc. l’approvazione di atti legislativi
+dei Cantoni da parte della Confederazione, in vigore dal 1° feb. 1991 (RU 1991 362 369;
+FF 1988 II 1149).
 
 1
 
@@ -79,26 +75,32 @@ legislativi dei Cantoni da parte della Confederazione, in vigore dal 1° feb. 19
 
 Disposizioni di complemento e d'applicazione del CO
 
+Art. 3
+Responsabilità.
+Vigilanza
+
+1 Gli ufficiali del registro, i loro supplenti e le autorità di vigilanza da
+
+cui dipendono sono responsabili, secondo l’articolo 928 del CO, del
+modo con cui adempiono le loro funzioni.
 2 L’autorità cantonale di vigilanza deve ispezionare ogni anno la tenuta
 
 del registro nel suo Cantone. Sul risultato delle ispezioni dev’essere
 presentato un rapporto al Dipartimento federale di giustizia e polizia.
-3 L’autorità
+3 L’autorità cantonale di vigilanza decide sui ricorsi che fossero pre-
 
-cantonale di vigilanza decide sui ricorsi che fossero
-presentati contro disposizioni od omissioni dell’ufficiale del registro.
-
+sentati contro disposizioni od omissioni dell’ufficiale del registro.
 4 I ricorsi contro le disposizioni dell’ufficiale del registro di commer-
 
 cio devono essere presentati entro quattordici giorni dalla notificazione
 delle stesse.
 4bis Se l’autorità cantonale di vigilanza non è un’autorità giudiziaria, le
 sue decisioni possono essere impugnate mediante ricorso al tribunale
-cantonale competente (art. 98a cpv. 1 della LF del 16 dic. 19434
-sull’organizzazione giudiziaria, OG).5
+cantonale competente (art. 98a cpv. 1 della LF del 16 dic. 19436
+sull’organizzazione giudiziaria, OG).7
 5 Le autorità cantonali di vigilanza comunicano le proprie decisioni
 
-all’Ufficio federale del registro di commercio. Sono eccettuate le semplici autorizzazioni.6
+all’Ufficio federale del registro di commercio. Sono eccettuate le semplici autorizzazioni.8
 Art. 4
 Vigilanza
 superiore
@@ -111,47 +113,44 @@ eseguire ispezioni.
 
 funzioni saranno, a domanda del Dipartimento, resi responsabili, in
 casi gravi, destituiti.
-3 L’Ufficio
+3 L’Ufficio federale del registro di commercio può impartire all’atten-
 
-federale del registro di commercio può impartire
-all’attenzione delle autorità cantonali istruzioni vincolanti di carattere
-generale in materia di registro di commercio.7
-Art. 58
-
+zione delle autorità cantonali istruzioni vincolanti di carattere generale
+in materia di registro di commercio.9
+Art. 510
 Rimedi di diritto
 
-4
-5
 6
 7
 8
 9
+10
 
 2
 
 1 Le
 
 decisioni delle autorità cantonali di ultima istanza nonché
-dell’Ufficio federale del registro di commercio possono essere impugnate mediante ricorso di diritto amministrativo (art. 97 e 98 lett. g
-OG9). È fatto salvo il ricorso alla Commissione federale di ricorso in
-materia di proprietà intellettuale contro le decisioni dell’Ufficio federale del registro di commercio relative all’inammissibilità di una
+dell’Ufficio federale del registro di commercio possono essere impu-
 
 RS 173.110
 Introdotto dal n. I dell’O del 29 set. 1997, in vigore dal 1°gen. 1998 (RU 1997 2230).
 Nuovo testo giusta il n. I dell’O del 29 set. 1997, in vigore dal 1°gen. 1998
 (RU 1997 2230).
-Nuovo testo giusta il n. 4 dell'all. all'O del 19 dic. 2003, in vigore dal 1° feb. 2004
+Nuovo testo giusta il n. 4 dell’all. all’O del 19 dic. 2003, in vigore dal 1° feb. 2004
 (RU 2004 433).
 Nuovo testo giusta il n. I dell’O del 29 set. 1997, in vigore dal 1° gen. 1998
 (RU 1997 2230).
-RS 173.110
 
 Registro di commercio
 
 221.411
 
+gnate mediante ricorso di diritto amministrativo (art. 97 e 98 lett. g
+OG11). È fatto salvo il ricorso alla Commissione federale di ricorso in
+materia di proprietà intellettuale contro le decisioni dell’Ufficio federale del registro di commercio relative all’inammissibilità di una
 denominazione dell’azienda o del nome di associazioni o fondazioni
-(art. 36 cpv. 2 della legge federale del 28 agosto 199210 sulla protezione dei marchi).
+(art. 36 cpv. 2 della LF del 28 ago. 199212 sulla protezione dei marchi).
 2 L’Ufficio federale di giustizia può ricorrere alle autorità cantonali
 
 competenti e al Tribunale federale (ricorso di diritto amministrativo)
@@ -165,19 +164,16 @@ ogni giorno feriale, nelle ore che saranno fissate dalle autorità cantonali.
 
 Lingua
 
-1 Le
+1 Le iscrizioni nel registro di commercio sono fatte in una lingua uffi-
 
-Art. 711
-iscrizioni nel registro di commercio sono fatte in una lingua
-ufficiale della Confederazione che vale secondo il diritto cantonale
-quale lingua ufficiale nel distretto di registro. Nel Canton Grigioni una
+Art. 713
+ciale della Confederazione che vale secondo il diritto cantonale quale
+lingua ufficiale nel distretto di registro. Nel Canton Grigioni una
 seconda iscrizione può essere fatta, su istanza, in romancio.
-
 2 Documenti giustificativi possono essere presentati in un’altra lingua.
 
 Se tuttavia la facoltà dei terzi di esaminare il registro dovesse esserne
-pregiudicata, l’ufficiale può richiedere una traduzione certificata
-conforme.
+pregiudicata, l’ufficiale può richiedere una traduzione certificata conforme.
 Art. 8
 Correttezza
 delle iscrizioni
@@ -192,20 +188,12 @@ cazioni devono essere vidimate.
 
 rettificati per mezzo di una nuova iscrizione, alla quale devesi far
 riferimento mediante nota marginale.
-Art. 9
-Pubblicità
 
-1 Il registro di commercio è pubblico; lo stesso dicasi dei documenti
-
-giustificativi delle iscrizioni.
-2 Verso
-
-pagamento delle tasse stabilite, l’ufficiale deve permettere
-l’esame del registro di commercio e dei documenti giustificativi. A chi
-
-10
 11
+12
+13
 
+RS 173.110
 RS 232.11
 Nuovo testo giusta il n. I dell’O del 15 nov. 1989, in vigore dal 1° gen. 1990
 (RU 1989 2380).
@@ -216,8 +204,19 @@ Nuovo testo giusta il n. I dell’O del 15 nov. 1989, in vigore dal 1° gen. 199
 
 Disposizioni di complemento e d'applicazione del CO
 
+Art. 9
+Pubblicità
+
+1 Il registro di commercio è pubblico; lo stesso dicasi dei documenti
+
+giustificativi delle iscrizioni.
+2 Verso
+
+pagamento delle tasse stabilite, l’ufficiale deve permettere
+l’esame del registro di commercio e dei documenti giustificativi. A chi
 ne fa domanda, egli deve rilasciare estratti del registro ed attestare che
-una determinata ditta non è iscritta in esso registro.12
+una determinata ditta non è iscritta in esso registro.14
+
 3 Gli estratti e le dichiarazioni a scopo ufficiale devono essere rilasciati
 
 gratuitamente.
@@ -238,7 +237,14 @@ Art. 10
 Contenuto del
 registro
 
-1 Il registro di commercio contiene le iscrizioni che concernono:13
+14
+15
+16
+17
+
+4
+
+1 Il registro di commercio contiene le iscrizioni che concernono:15
 
 a.
 
@@ -271,41 +277,33 @@ le società cooperative (titolo ventesimonono CO);
 
 h.
 
-le associazioni (art. 60 e segg. CC14);
+le associazioni (art. 60 e segg. CC16);
 
 i.
 
 le fondazioni (art. 80 e segg. CC);
 
-k.15 le imprese autonome di diritto pubblico;
-l.
+k.17
 
-le succursali (art. 935 CO);
-
-m.16 le procure non commerciali (art. 458 cpv. 3 CO);
-n.17 i rappresentanti di indivisioni (art. 341 cpv. 3 CC).
-12
-13
-14
-15
-16
-17
-
-4
+gli istituti di diritto pubblico (art. 2 lett. d LFus);
 
 Nuovo testo giusta il n. I del DCF del 20 dic. 1971 (RU 1971 1844).
 Nuovo testo giusta il n. I dell’O del 15 nov. 1989, in vigore dal 1° gen. 1990
 (RU 1989 2380).
 RS 210
-Nuovo testo giusta il n. I dell’O del 15 nov. 1989, in vigore dal 1° gen. 1990
-(RU 1989 2380).
-Introdotta dal n. I dell’O del 15 nov. 1989, in vigore dal 1° gen. 1990 (RU 1989 2380).
-Originaria lett. m.
-
-Registro di commercio
+Nuovo testo giusta il n. I dell’O del 21 apr. 2004, in vigore dal 1° lug. 2004
+(RU 2004 2669).
 
 221.411
 
+Registro di commercio
+
+l.
+
+le succursali (art. 935 CO);
+
+m.18 le procure non commerciali (art. 458 cpv. 3 CO);
+n.19 i rappresentanti di indivisioni (art. 341 cpv. 3 CC).
 2 Dove nella presente ordinanza è usato il termine «ditta» esso designa
 
 le ditte individuali, le società in nome collettivo, le società in accomandita, le persone giuridiche o il loro nome.
@@ -316,16 +314,16 @@ Le iscrizioni si fanno nel giornale e da questo sono riportate nel registro prin
 svizzero di commercio.
 
 Registro
-principale18
+principale20
 
-1 Il registro principale è tenuto in forma tabellare.19
+1 Il registro principale è tenuto in forma tabellare.21
 
 Art. 12
 2 Le tabelle devono potere raccogliere l’intiero contenuto, succinta-
 
 mente riassunto, dell’iscrizione di una costituzione, modificazione o
 cancellazione, come pure i riferimenti alle corrispondenti pubblicazioni del Foglio ufficiale svizzero di commercio. Sarà lasciato libero
-uno spazio sufficiente per le osservazioni.20
+uno spazio sufficiente per le osservazioni.22
 3 Quando una ditta iscritta debba essere cancellata, l’iscrizione sarà
 
 radiata tracciando delle linee diagonali in inchiostro rosso e una linea
@@ -339,21 +337,20 @@ Registro
 principale in
 forma di volume, quale una ditta è stata cancellata può essere utilizzato per un’altra, se
 utilizzazione
-questa presumibilmente non esigerà più dello spazio disponibile.22
+questa presumibilmente non esigerà più dello spazio disponibile.24
 dei fogli
-riporto21
-2 Ove l’iscrizione e le successive modificazioni della ditta richiedano
-
-più di un foglio, nel continuarle sopra un nuovo foglio si devono
-riportare tutte le iscrizioni ancora in vigore, facendo tanto sul nuovo
-quanto sul vecchio foglio un richiamo.
+riporto23
 
 18
 19
 20
 21
 22
+23
+24
 
+Introdotta dal n. I dell’O del 15 nov. 1989, in vigore dal 1° gen. 1990 (RU 1989 2380).
+Originaria lett. m.
 Nuovo testo giusta il n. I del DCF del 6 mag. 1970, in vigore dal 1° lug. 1970
 (RU 1970 733).
 Nuovo testo giusta il n. I del DCF del 6 mag. 1970, in vigore dal 1° lug. 1970
@@ -371,6 +368,11 @@ Nuovo testo giusta il n. I del DCF del 6 mag. 1970, in vigore dal 1° lug. 1970
 
 Disposizioni di complemento e d'applicazione del CO
 
+2 Ove l’iscrizione e le successive modificazioni della ditta richiedano
+
+più di un foglio, nel continuarle sopra un nuovo foglio si devono
+riportare tutte le iscrizioni ancora in vigore, facendo tanto sul nuovo
+quanto sul vecchio foglio un richiamo.
 Art. 14
 Indice
 alfabetico
@@ -381,8 +383,8 @@ te.
 2 L’indice alfabetico può essere omesso, quando il registro principale è
 
 tenuto in forma di schedario e quando le schede sono ordinate secondo
-l’ordine alfabetico delle ditte.23
-Art. 1524
+l’ordine alfabetico delle ditte.25
+Art. 1526
 Forma
 del giornale
 
@@ -390,7 +392,7 @@ Le iscrizioni nel giornale devono essere fatte su fogli sciolti, numerati
 in ordine progressivo, conservati ordinatamente e rilegati per annata.
 Se le iscrizioni annuali ammontano a meno di duecento, i fogli devono
 essere rilegati ogni cinque anni almeno.
-Art. 15a25
+Art. 15a27
 
 Forma
 del registro
@@ -403,10 +405,7 @@ schedario.
 2 Gli indici possono essere tenuti in forma di registrazione elettronica
 
 su supporto di dati, sempreché sia in ogni tempo possibile rendere
-leggibili e stampare le iscrizioni, comprese le modificazioni e le
-cancellazioni. Eccezionalmente, l’Ufficio federale del registro di
-commercio può, alle stesse condizioni, consentire la tenuta del registro
-principale mediante registrazione elettronica su supporto di dati.
+leggibili e stampare le iscrizioni, comprese le modificazioni e le cancellazioni. Eccezionalmente, l’Ufficio federale del registro di commercio può, alle stesse condizioni, consentire la tenuta del registro principale mediante registrazione elettronica su supporto di dati.
 Art. 16
 Volumi
 
@@ -420,21 +419,15 @@ Schedari
 1 La
 
 Art. 17
-tenuta del registro in forma di schede dev’essere autorizzata
-dall’Ufficio federale del registro di commercio.
 
-2 Se uno schedario non è tenuto in modo da dare ogni affidamento, il
-
-Dipartimento federale di giustizia e polizia può ordinare che sia sostituito da un registro in forma di volume.
-3 Le schede di cui è cancellato il contenuto devono essere conservate
-
-in ordine tale che possano essere consultate in ogni tempo.
-
-23
-24
 25
+26
+27
 
 6
+
+tenuta del registro in forma di schede dev’essere autorizzata
+dall’Ufficio federale del registro di commercio.
 
 Introdotto dal n. I del DCF del 6 mag. 1970, in vigore dal 1° lug. 1970 (RU 1970 733).
 Nuovo testo giusta il n. I dell’O del 15 nov. 1989, in vigore dal 1° gen. 1990
@@ -445,7 +438,13 @@ Registro di commercio
 
 221.411
 
-Art. 1826
+2 Se uno schedario non è tenuto in modo da dare ogni affidamento, il
+
+Dipartimento federale di giustizia e polizia può ordinare che sia sostituito da un registro in forma di volume.
+3 Le schede di cui è cancellato il contenuto devono essere conservate
+
+in ordine tale che possano essere consultate in ogni tempo.
+Art. 1828
 Moduli
 
 Per i fogli e le schede del registro principale, il Dipartimento federale
@@ -462,9 +461,7 @@ giornale
 all’Ufficio del registro di commercio.
 2 L’ufficiale deve fare l’iscrizione nel giornale, non appena ne esistano
 
-i requisiti. L’iscrizione dev’essere datata, provvista di un numero
-progressivo che ricomincia ogni anno, e firmata dall’ufficiale del
-registro.
+i requisiti. L’iscrizione dev’essere datata, provvista di un numero progressivo che ricomincia ogni anno, e firmata dall’ufficiale del registro.
 Art. 20
 Contenuto
 dell’iscrizione
@@ -481,23 +478,17 @@ dell’ufficiale del ti i requisiti secondo la legge e l’ordinanza.
 registro
 2 Per l’iscrizione di persone giuridiche dev’essere in modo particolare
 
-esaminato se lo statuto non contravvenga a norme coattive e se
-contenga quanto è richiesto dalla legge.
+esaminato se lo statuto non contravvenga a norme coattive e se contenga quanto è richiesto dalla legge.
 Art. 22
 Persone
 obbligate alla
 notificazione
 
+28
+
 1 La legge e l’ordinanza determinano a chi spetti l’obbligo di fare la
 
 notificazione per un’iscrizione nel registro di commercio.
-2 Se si tratta di persone giuridiche la notificazione è fatta dall’ammini-
-
-strazione. Se questa è composta di più persone, il presidente o chi ne fa
-le veci come pure il segretario o un secondo membro del consiglio
-d’amministrazione devono firmare la notificazione.
-
-26
 
 Nuovo testo giusta il n. I del DCF del 20 dic. 1971 (RU 1971 1844).
 
@@ -507,6 +498,11 @@ Nuovo testo giusta il n. I del DCF del 20 dic. 1971 (RU 1971 1844).
 
 Disposizioni di complemento e d'applicazione del CO
 
+2 Se si tratta di persone giuridiche la notificazione è fatta dall’ammini-
+
+strazione. Se questa è composta di più persone, il presidente o chi ne fa
+le veci come pure il segretario o un secondo membro del consiglio
+d’amministrazione devono firmare la notificazione.
 Art. 23
 Notificazione
 verbale e scritta.
@@ -525,7 +521,7 @@ loro autenticità.
 3 Se l’ufficiale del registro redige egli stesso il testo della notificazione
 
 scritta è autorizzato a riscuotere le tasse fissate all’uopo nella tariffa.
-Art. 2427
+Art. 2429
 Firma in casi
 speciali
 a. Eredi
@@ -546,28 +542,24 @@ personale
 
 Il cambiamento del locale (indirizzo), quando la sede rimane immutata, può essere notificato da ogni persona autorizzata a firmare per la
 ditta secondo l’iscrizione nel registro di commercio; la modificazione
-del nome, del luogo d’origine (cittadinanza) e del domicilio di una
-persona iscritta nel registro di commercio può essere notificata da
-questa.
-Art. 25a28
+del nome, del luogo d’origine (cittadinanza) e del domicilio di una persona iscritta nel registro di commercio può essere notificata da questa.
+Art. 25a30
 
 Cancellazione di
 una persona
 tenuta ad
 iscriversi
 
+29
+30
+
+8
+
 1 Se una persona giuridica non richiede la cancellazione di una persona
 
 iscritta uscita dall’amministrazione, l’interessato stesso può richiedere
 la sua cancellazione dopo 30 giorni dalla sua uscita. Deve presentare i
 giustificativi necessari.
-2 L’ufficiale del registro comunica immediatamente alla società la
-cancellazione.
-
-27
-28
-
-8
 
 Nuovo testo giusta il n. I dell’O del 15 nov. 1989, in vigore dal 1° gen. 1990
 (RU 1989 2380).
@@ -578,6 +570,9 @@ Registro di commercio
 
 221.411
 
+2 L’ufficiale del registro comunica immediatamente alla società la can-
+
+cellazione.
 Art. 26
 Firma della ditta
 
@@ -606,34 +601,33 @@ Se una ditta è adoperata in più lingue, alla notificazione va apposta una
 firma della ditta in ciascuna lingua. Se questo requisito è adempito, la
 persona autorizzata a firmare deve apporre una sol volta la sua firma
 autografa.
+Art. 2831
 
 Documenti
-giustificativi.
-Autenticazione
+giustificativi
 
 1 In calce dell’iscrizione si devono indicare i documenti giustificativi.
-
-Art. 28
 2 Se i fatti da iscrivere si riferiscono a deliberazioni o nomine di organi
 
 di una persona giuridica, occorre, in quanto la legge non prescriva un
-atto pubblico come documento giustificativo della notificazione, un
-estratto del processo verbale dell’organo stesso, certificato conforme
-da un pubblico ufficiale.
-3 Verso pagamento della tassa fissata dalla tariffa, l’ufficiale del regi-
+atto pubblico come documento giustificativo della notificazione, il
+processo verbale dell’organo stesso o un estratto del processo verbale.
+Il processo verbale o l’estratto devono recare la firma del presidente e
+del segretario dell’organo. In luogo dell’originale, possono essere
+prodotte fotocopie certificate conformi da un pubblico ufficiale.
+3 L’Ufficio del registro di commercio può certificare la conformità
 
-stro può certificare la concordanza dell’estratto coll’originale a lui
-prodotto od allestire egli stesso l’estratto.
-4 Per l’esemplare dello statuto d’una società cooperativa o di un’asso-
+dell’estratto con l’originale a lui prodotto o allestire egli stesso
+l’estratto o la copia.
+4 Per l’esemplare dello statuto di una società cooperativa o di un’asso-
 
 ciazione da produrre all’Ufficio del registro di commercio, basta la
-firma da parte del presidente e del segretario dell’assemblea generale.
-Non occorre che le firme siano autenticate, se esse sono note all’ufficiale del registro.
-5 Non
+firma del presidente e del segretario dell’assemblea generale.
 
-occorre che sia prodotto l’estratto certificato conforme del
-processo verbale dell’organo di una persona giuridica, allorquando
-tutti i membri di questo organo firmano l’iscrizione.
+31
+
+Nuovo testo giusta il n. I dell’O del 21 apr. 2004, in vigore dal 1° lug. 2004
+(RU 2004 2669).
 
 9
 
@@ -641,6 +635,11 @@ tutti i membri di questo organo firmano l’iscrizione.
 
 Disposizioni di complemento e d'applicazione del CO
 
+5 Non occorre che sia prodotto il processo verbale o un estratto del
+
+processo verbale dell’organo di una persona giuridica, allorquando
+tutti i membri di questo organo firmano l’iscrizione e questa decisione
+può essere presa per scritto.
 Art. 29
 Documenti
 comprovanti
@@ -648,9 +647,12 @@ l’esistenza di
 società commerciali e di persone
 giuridiche
 
-Per le società commerciali e le persone giuridiche che, fuori del distretto del registro nel quale hanno la loro sede, partecipano come accomandanti a una società in accomandita o come soci ad una società a
-garanzia limitata, deve essere prodotto un estratto del registro di commercio, e, qualora esso non si possa ottenere, un documento equivalente sulla loro esistenza legale.
-Art. 3029
+Per le società commerciali e le persone giuridiche che, fuori del
+distretto del registro nel quale hanno la loro sede, partecipano come
+accomandanti a una società in accomandita o come soci ad una società
+a garanzia limitata, deve essere prodotto un estratto del registro di
+commercio, e, qualora esso non si possa ottenere, un documento equivalente sulla loro esistenza legale.
+Art. 3032
 
 Atti pubblici
 fatti all’estero
@@ -684,18 +686,10 @@ che invochino norme che devono essere applicate d’ufficio dall’autorità del
 zione di diritto privato, l’ufficiale del registro di commercio deve assegnare all’opponente un termine congruo secondo la procedura cantonale per ottenere una misura provvisionale dal giudice. Se entro questo
 termine il giudice non vieta l’iscrizione, questa deve essere eseguita in
 quanto siano adempiti gli altri requisiti.
-Art. 33
-Cancellazioni
-e modificazioni
 
-29
+32
 
 10
-
-1 Le cancellazioni e le modificazioni vanno considerate come iscri-
-
-zioni nuove. Cancellandosi una ditta, dev’esserne indicato il motivo.
-Lo scioglimento di una società è considerato come una modificazione.
 
 Nuovo testo giusta il n. I del DCF del 6 mag. 1970, in vigore dal 1° lug. 1970
 (RU 1970 733).
@@ -704,6 +698,14 @@ Registro di commercio
 
 221.411
 
+Art. 33
+Cancellazioni
+e modificazioni
+
+1 Le cancellazioni e le modificazioni vanno considerate come iscri-
+
+zioni nuove. Cancellandosi una ditta, dev’esserne indicato il motivo.
+Lo scioglimento di una società è considerato come una modificazione.
 2 Se vengono cancellati procuratori o altri mandatari che non siano
 
 membri di organi di persone giuridiche, non va menzionato il motivo
@@ -736,7 +738,7 @@ I documenti riguardanti le deliberazioni dell’assemblea degli obbligazionisti 
 commercio. La loro presentazione dev’essere iscritta nel giornale e nel
 registro principale sotto la ditta del debitore, in quest’ultimo registro
 nella colonna «osservazioni», menzionando la data dell’arrivo.
-Art. 3630
+Art. 3633
 
 Conservazione
 dei registri e
@@ -756,14 +758,7 @@ le copie di quella uscita possono essere distrutte dopo 10 anni a contare dalla 
 archivi del suo ufficio. L’Ufficio federale del registro di commercio
 può autorizzare eccezioni.
 
-Art. 37
-Edizione di atti
-
-1 L’ufficiale del registro di commercio non deve spossessarsi dei libri e
-
-degli indici; egli può spossessarsi degli atti relativi ad una iscrizione
-solo per ordine del giudice o del Ministero pubblico, a richiesta
-30
+33
 
 Nuovo testo giusta il n. I del DCF del 20 dic. 1971 (RU 1971 1844).
 
@@ -773,6 +768,13 @@ Nuovo testo giusta il n. I del DCF del 20 dic. 1971 (RU 1971 1844).
 
 Disposizioni di complemento e d'applicazione del CO
 
+Art. 37
+Edizione di atti
+
+1 L’ufficiale del registro di commercio non deve spossessarsi dei libri e
+
+degli indici; egli può spossessarsi degli atti relativi ad una iscrizione
+solo per ordine del giudice o del Ministero pubblico, a richiesta
 dell’autorità cantonale di vigilanza o dell’Ufficio federale del registro
 di commercio, facendosi però rilasciare una ricevuta.
 2 Per agevolare l’esame di determinati atti da parte di un’autorità o di
@@ -793,22 +795,25 @@ pubblico.
 2 Se la mancanza di siffatti requisiti si rivela dopo eseguita l’iscrizione,
 
 questa dev’essere modificata o cancellata secondo la procedura prevista dall’articolo 60.
-Art. 3931
+Art. 3934
 Art. 40
 Dati personali
 
-Con riserva delle norme sulla formazione delle ditte, per tutte le
-persone da menzionarsi a qualsiasi titolo nel registro di commercio,
-vanno indicati, oltre il cognome, almeno uno dei nomi scritto per intiero, la cittadinanza (se si tratta di Svizzeri, il luogo d’origine) e il
-luogo di domicilio.
+Con riserva delle norme sulla formazione delle ditte, per tutte le persone da menzionarsi a qualsiasi titolo nel registro di commercio, vanno
+indicati, oltre il cognome, almeno uno dei nomi scritto per intiero, la
+cittadinanza (se si tratta di Svizzeri, il luogo d’origine) e il luogo di
+domicilio.
 Art. 41
 
 Società come
-membri di
-altre società o
-di loro organi
-e come
+membri di altre
+società o di loro
+organi e come
 rappresentanti
+
+34
+
+12
 
 Le società in nome collettivo e le società in accomandita come pure le
 persone giuridiche non possono partecipare come soci illimitatamente
@@ -816,19 +821,6 @@ responsabili a società in nome collettivo o in accomandita, né essere
 designate come membri dell’amministrazione di una persona giuridica
 o come rappresentanti autorizzati a firmare. Rimangono riservati gli
 articoli 811 e 815 capoverso 2 CO e la nomina a liquidatori.
-Art. 42
-
-Natura e locale
-dell’azienda
-
-31
-
-12
-
-1 Per le ditte individuali, le società in nome collettivo e quelle in
-
-accomandita si deve iscrivere, in modo conciso ma preciso, la natura
-dell’azienda e, per le persone giuridiche, il loro scopo.
 
 Abrogato dal n. I dell’O del 29 set. 1997 (RU 1997 2230).
 
@@ -836,6 +828,14 @@ Abrogato dal n. I dell’O del 29 set. 1997 (RU 1997 2230).
 
 Registro di commercio
 
+Art. 42
+Natura e locale
+dell’azienda
+
+1 Per le ditte individuali, le società in nome collettivo e quelle in
+
+accomandita si deve iscrivere, in modo conciso ma preciso, la natura
+dell’azienda e, per le persone giuridiche, il loro scopo.
 2 Inoltre
 
 in tutti i casi, dev’essere indicato nell’iscrizione il locale
@@ -853,7 +853,7 @@ questo luogo.
 
 del registro non può assumere, ufficialmente o no, il
 domicilio di una persona giuridica.
-Art. 4432
+Art. 4435
 
 Esame della ditta 1 L’ufficiale del registro di commercio esamina se la ditta o, trattane del nome
 
@@ -863,11 +863,14 @@ legali (art. 944 segg. CO o art. 38 cpv. 1 della presente ordinanza).
 2 In casi eccezionali può chiedere il parere di servizi amministrativi o
 
 di organismi privati.
-Art. 4533
+Art. 4536
 Formulazione
 determinante
 della ditta e del
 nome
+
+35
+36
 
 Determinante per l’iscrizione della ditta o del nome, in tutte le lingue,
 è la formulazione che figura:
@@ -889,23 +892,6 @@ d.
 nell’atto giuridico costitutivo, per le corporazioni e gli istituti
 di diritto pubblico.
 
-Art. 4634
-Ditta e nome in
-diverse lingue
-
-1 Se una ditta o un nome è redatto in diverse lingue, tutte le versioni
-devono essere iscritte nel registro di commercio; il loro contenuto deve
-concordare .
-2 Solo le versioni iscritte nel registro di commercio godono del diritto
-
-all’uso esclusivo.
-
-32
-33
-34
-
-Nuovo testo giusta il n. I dell’O del 29 set. 1997, in vigore dal 1° gen. 1998
-(RU 1997 2230).
 Nuovo testo giusta il n. I dell’O del 29 set. 1997, in vigore dal 1° gen. 1998
 (RU 1997 2230).
 Nuovo testo giusta il n. I dell’O del 29 set. 1997, in vigore dal 1° gen. 1998
@@ -917,14 +903,24 @@ Nuovo testo giusta il n. I dell’O del 29 set. 1997, in vigore dal 1° gen. 199
 
 Disposizioni di complemento e d'applicazione del CO
 
-Art. 4735
+Art. 4637
+Ditta e nome in
+diverse lingue
+
+1 Se una ditta o un nome è redatto in diverse lingue, tutte le versioni
+devono essere iscritte nel registro di commercio; il loro contenuto deve
+concordare .
+2 Solo le versioni iscritte nel registro di commercio godono del diritto
+
+all’uso esclusivo.
+Art. 4738
 Obbligo di
 utilizzare la ditta
 
 Le lettere, i talloncini di ordinazione, le fatture e le comunicazioni
 delle società devono indicare, in modo completo e senza modifiche, la
 ditta iscritta nel registro di commercio. È ammesso l’utilizzo complementare di abbreviazioni, simboli, nomi commerciali, insegne o indicazioni analoghe.
-Art. 4836
+Art. 4839
 
 Nome commerciale e insegna
 
@@ -932,7 +928,7 @@ Le designazioni speciali dell’impresa commerciale (nome commerciale) o del loc
 iscritte nel registro di commercio. L’iscrizione non conferisce alcun
 diritto all’uso esclusivo. Alla stessa si applicano le disposizioni degli
 articoli 38 capoverso 1, 61 e 67.
-Art. 4937
+Art. 4940
 
 Trasferimento
 della sede
@@ -959,20 +955,16 @@ del nuovo statuto.
 del registro della nuova sede trasmette una copia
 dell’iscrizione, entro il giorno seguente la stessa, all’ufficiale della
 sede precedente. Non appena possibile, gli comunica la data della
-pubblicazione. L’ufficiale del registro della sede precedente procede
-d’ufficio alla cancellazione, tosto ricevuta la comunicazione.
 
-4 L’ufficiale del registro della sede precedente trasmette i documenti
-
-giustificativi (art. 9 cpv. 1), come pure le eventuali comunicazioni
-(art. 91) o repertori (art. 94 e 99) all’ufficiale della nuova sede.
-
-35
-36
 37
+38
+39
+40
 
 14
 
+Nuovo testo giusta il n. I dell’O del 29 set. 1997, in vigore dal 1° gen. 1998
+(RU 1997 2230).
 Nuovo testo giusta il n. I dell’O del 29 set. 1997, in vigore dal 1° gen. 1998
 (RU 1997 2230).
 Nuovo testo giusta il n. I dell’O del 29 set. 1997, in vigore dal 1° gen. 1998
@@ -984,70 +976,65 @@ Nuovo testo giusta il n. I dell’O del 15 nov. 1989, in vigore dal 1° gen. 199
 
 Registro di commercio
 
-Art. 5038
+pubblicazione. L’ufficiale del registro della sede precedente procede
+d’ufficio alla cancellazione, tosto ricevuta la comunicazione.
+4 L’ufficiale del registro della sede precedente trasmette i documenti
+
+giustificativi (art. 9 cpv. 1), come pure le eventuali comunicazioni
+(art. 91) o repertori (art. 94 e 99) all’ufficiale della nuova sede.
+Art. 5041
 2. Dall’estero
 in Svizzera
 a. Condizioni
 generali
 
-1 La
+1 La società estera può, senza liquidazione né nuova costituzione, sot-
 
-società estera può, senza liquidazione né nuova costituzione,
-sottoporsi al diritto svizzero se il diritto estero lo consente, se essa
-medesima adempie le condizioni poste dal diritto estero e se l’adattamento a una forma prevista dal diritto svizzero è possibile ( 161 cpv. 1
-della LF del 18 dicembre 198739 sul diritto internazionale privato,
-LDIP).40
-2 Il
+toporsi al diritto svizzero se il diritto estero lo consente, se essa medesima adempie le condizioni poste dal diritto estero e se l’adattamento a
+una forma prevista dal diritto svizzero è possibile ( 161 cpv. 1 della LF
+del 18 dic. 198742 sul diritto internazionale privato, LDIP).43
+2 Il Dipartimento federale di giustizia e polizia può autorizzare la sot-
 
-Dipartimento federale di giustizia e polizia può autorizzare la
-sottomissione al diritto svizzero anche senza tener conto del diritto
-estero, segnatamente se interessi svizzeri rilevanti lo richiedono
-(art. 161 cpv. 1 LDIP).41
-
+tomissione al diritto svizzero anche senza tener conto del diritto estero,
+segnatamente se interessi svizzeri rilevanti lo richiedono (art. 161
+cpv. 1 LDIP).44
 3 La società tenuta a farsi iscrivere nel registro di commercio giusta il
 
-diritto svizzero è regolata da quest’ultimo appena provi che il suo
-centro di attività è stato trasferito in Svizzera e che essa si è adattata al
+diritto svizzero è regolata da quest’ultimo appena provi che il suo centro di attività è stato trasferito in Svizzera e che essa si è adattata al
 diritto svizzero.
-Art. 50a42
+Art. 50a45
 b. Documenti
 giustificativi
 supplementari
 
-38
-39
-40
-
 41
-
 42
+43
+
+44
+
+45
 
 I richiedenti devono inoltre produrre i seguenti documenti giustificativi:
-1.
+a.
 
 un documento che attesti l’esistenza legale all’estero della
 società;
 
-2.
+b.
 
 un’attestazione dell’autorità estera competente circa l’ammissibilità del trasferimento di sede all’estero o l’autorizzazione
 del Consiglio federale giusta l’articolo 50 capoverso 2;
 
-3.
+c.
 
-in quanto l’ufficiale del registro lo ritenga necessario, la dichiarazione di un’autorità o istituzione svizzera materialmente
-competente, attestante che l’adattamento alla forma societaria
-del diritto svizzero è possibile;
+la prova che l’adattamento a una forma societaria del diritto
+svizzero è possibile;
 
-4.
+d.
 
 la prova che la società ha trasferito il suo centro di attività in
 Svizzera;
-
-5.
-
-nel caso di una società di capitali, il rapporto di un ufficio di
-revisione abilitato a tal fine dal Consiglio federale, comprovante che il capitale sociale è coperto giusta il diritto svizzero.
 
 Nuovo testo giusta il n. I dell’O del 15 nov. 1989, in vigore dal 1° gen. 1990
 (RU 1989 2380).
@@ -1058,7 +1045,8 @@ competenze decisionali nell’Amministrazione federale, in vigore dal 1° ago. 1
 Nuovo testo giusta il n. I 36 dell’O del 26 giu. 1996 sulla nuova attribuzione delle
 competenze decisionali nell’Amministrazione federale, in vigore dal 1° ago. 1996
 (RU 1996 2243).
-Introdotto dal n. I dell’O del 15 nov. 1989, in vigore dal 1° gen. 1990 (RU 1989 2380).
+Introdotto dal n. I dell’O del 15 nov. 1989 (RU 1989 2380). Nuovo testo giusta il n. I
+dell’O del 21 apr. 2004, in vigore dal 1° lug. 2004 (RU 2004 2669).
 
 15
 
@@ -1066,29 +1054,93 @@ Introdotto dal n. I dell’O del 15 nov. 1989, in vigore dal 1° gen. 1990 (RU 1
 
 Disposizioni di complemento e d'applicazione del CO
 
-Art. 5143
-3. Dalla Svizzera 1 La società svizzera può, senza liquidazione né nuova costituzione,
-all’estero
+e.
 
-sottoporsi al diritto estero qualora provi che:
+nel caso di una società di capitali, il rapporto di un revisore
+particolarmente qualificato comprovante che il capitale sociale
+è coperto giusta il diritto svizzero.
+
+Art. 50b46
+c. Iscrizione nel
+registro di
+commercio
+
+1 Se una società straniera si sottopone al diritto svizzero senza liquida-
+
+zione né nuova costituzione, la sua iscrizione nel registro di commercio è retta dalla norme applicabili alla nuova iscrizione.
+2 Vengono inoltre iscritte:
+
 a.
 
-sono adempiute le condizioni poste dal diritto svizzero;
+la data della decisione con la quale la società si sottomette al
+diritto svizzero conformemente alle norme della LDIP47;
 
 b.
 
-continua ad esistere giusta il diritto estero e
+la ditta o il nome, la forma giuridica, la sede e l’organo competente per l’iscrizione prima che la società si sottomettesse al
+diritto svizzero.
+
+Art. 5148
+3. Dalla Svizzera 1 Una società svizzera può, senza liquidazione né nuova costituzione,
+all’estero.
+sottoporsi al diritto straniero se sono adempiute le condizioni poste dal
+a. Condizioni
+generali
+diritto svizzero e se continua a sussistere secondo il diritto straniero.
+2 La società diffida pubblicamente i creditori a far valere i loro crediti,
+
+facendo loro presente l’imminente modifica dello statuto societario.
+L’articolo 46 LFus si applica per analogia.
+3 La società può essere cancellata soltanto se il rapporto di un revisore
+
+particolarmente qualificato attesta che i creditori hanno ottenuto
+garanzie, sono stati soddisfatti conformemente all’articolo 46 LFus o
+consentono alla cancellazione (art. 164 LDIP49).
+Art. 51a50
+b. Iscrizione
+nel registro
+di commercio
+
+46
+47
+48
+49
+50
+51
+
+16
+
+Se una società svizzera si sottopone al diritto straniero senza liquidazione né nuova costituzione, l’iscrizione deve menzionare:
+a.
+
+la data della decisione con la quale la società si sottomette al
+diritto straniero conformemente alle norme della LDIP51;
+
+b.
+
+la ditta o il nome, la forma giuridica, la sede e l’organo competente per l’iscrizione dopo che la società si è sottomessa al
+diritto straniero;
+
+Introdotto dal n. I dell’O del 21 apr. 2004, in vigore dal 1° lug. 2004 (RU 2004 2669).
+RS 291
+Nuovo testo giusta il n. I dell’O del 21 apr. 2004, in vigore dal 1° lug. 2004
+(RU 2004 2669).
+RS 291
+Introdotto dal il n. I dell’O del 21 apr. 2004, in vigore dal 1° lug. 2004 (RU 2004 2669).
+RS 291
+
+Registro di commercio
+
+221.411
 
 c.
 
-ha diffidato pubblicamente i creditori ad annunciare le loro
-pretese, avvertendoli dell’imminente modificazione dello
-statuto societario.
+la data del rapporto di revisione attestante che sono state prese
+le necessarie disposizioni a tutela dei creditori;
 
-2 Le società che trasferiscono la loro sede all’estero possono essere
+d.
 
-cancellate soltanto ove sia reso verosimile che i creditori sono stati
-tacitati o che i loro crediti sono stati garantiti, ovvero qualora i creditori vi acconsentano.
+il fatto che la società viene cancellata.
 
 III. Obbligo d’iscrizione e procedura d’ufficio
 Art. 52
@@ -1107,59 +1159,61 @@ vità economica indipendente diretta a conseguire durevolmente un
 guadagno.
 Art. 53
 Specie delle
-imprese
-commerciali
-soggette
+imprese commerciali soggette
 all’obbligo
 dell’iscrizione
 
-43
+A. Come imprese commerciali vanno intesi specialmente:
+1.
 
-16
-
-A.
-
-Come imprese commerciali vanno intesi specialmente:
-1. L’acquisto di cose mobili e immobili di qualsiasi genere e
-la loro rivendita in forma variata o no.
+L’acquisto di cose mobili e immobili di qualsiasi genere e la
+loro rivendita in forma variata o no.
 Il commercio ambulante non è considerato come impresa
 commerciale.
-2. Le operazioni di denaro, di cambio, di effetti di commercio e di borsa, di incasso.
-3. L’attività come commissionario, agente o mediatore.
-4. Gli uffici fiduciari e di gerenza.
-5. Il trasporto di persone e di cose di qualsiasi genere e il
-deposito di merce commerciale.
 
-Nuovo testo giusta il n. I dell’O del 15 nov. 1989, in vigore dal 1° gen. 1990
-(RU 1989 2380).
+2.
+
+Le operazioni di denaro, di cambio, di effetti di commercio e
+di borsa, di incasso.
+
+3.
+
+L’attività come commissionario, agente o mediatore.
+
+4.
+
+Gli uffici fiduciari e di gerenza.
+
+5.
+
+Il trasporto di persone e di cose di qualsiasi genere e il deposito di merce commerciale.
+
+6.
+
+La trasmissione di notizie ed il servizio d’informazioni di qualsiasi genere e di qualsiasi forma.
+
+7.
+
+Le imprese di assicurazione.
+
+8.
+
+Le case editrici.
+
+B. Come imprese industriali vanno intese quelle che dalla lavorazione
+di materie prime e di altre merci con l’aiuto di macchine o d’altri
+mezzi tecnici ausiliari, traggono prodotti nuovi o perfezionati.
+C. Alle altre imprese esercitate in forma commerciale appartengono
+quelle che non sono imprese commerciali o industriali vere e proprie,
+ma che per la loro importanza e natura vogliono essere esercitate
+commercialmente e richiedono la tenuta di una contabilità regolare.
+17
 
 221.411
 
-Registro di commercio
+Disposizioni di complemento e d'applicazione del CO
 
-6.
-7.
-8.
-
-La trasmissione di notizie ed il servizio d’informazioni di
-qualsiasi genere e di qualsiasi forma.
-Le imprese di assicurazione.
-Le case editrici.
-
-B.
-
-Come imprese industriali vanno intese quelle che dalla lavorazione di materie prime e di altre merci con l’aiuto di macchine
-o d’altri mezzi tecnici ausiliari, traggono prodotti nuovi o
-perfezionati.
-
-C.
-
-Alle altre imprese esercitate in forma commerciale appartengono quelle che non sono imprese commerciali o industriali
-vere e proprie, ma che per la loro importanza e natura vogliono
-essere esercitate commercialmente e richiedono la tenuta di
-una contabilità regolare.
-
-Art. 5444
+Art. 5452
 Eccezioni
 all’obbligo
 dell’iscrizione.
@@ -1198,21 +1252,9 @@ coercitiva
 1 Chi è tenuto all’obbligo d’iscrizione nel registro di commercio in
 
 Art. 57
-
-44
-
 virtù dell’articolo 934 capoverso 1 del CO e degli articoli 52 a 56 della
 presente ordinanza, e non adempie siffatto obbligo, dev’essere diffidato dall’ufficiale del registro con richiamo alle prescrizioni, mediante
 lettera raccomandata o intimazione ufficiale, a fare la notificazione per
-
-Nuovo testo giusta il n. I del DCF del 20 dic. 1971 (RU 1971 1844).
-
-17
-
-221.411
-
-Disposizioni di complemento e d'applicazione del CO
-
 l’iscrizione entro dieci giorni o ad indicare per iscritto i motivi del
 rifiuto.
 2 L’iscrizione può essere chiesta anche da parte di un terzo. La doman-
@@ -1227,7 +1269,20 @@ libri commerciali.
 
 termine fissato, la notificazione non è stata fatta e il rifiuto non è stato
 motivato per iscritto. Simultaneamente, denuncia il caso all’autorità
-cantonale di vigilanza. Questa punisce il contravventore.45
+cantonale di vigilanza. Questa punisce il contravventore.53
+
+52
+53
+
+18
+
+Nuovo testo giusta il n. I del DCF del 20 dic. 1971 (RU 1971 1844).
+Nuovo testo giusta il n. I dell’O del 21 apr. 1982 (RU 1982 558).
+
+Registro di commercio
+
+221.411
+
 Art. 58
 Decisione
 dell’autorità
@@ -1238,9 +1293,9 @@ di vigilanza
 all’autorità cantonale di vigilanza. Questa esamina le circostanze e
 decide immediatamente. Comunica la decisione motivata agli obbligati
 alla notificazione, ai terzi che hanno chiesto l’iscrizione e all’Ufficio
-federale del registro di commercio.46 47
-2 ...48
-3 ...49
+federale del registro di commercio.54 55
+2 ...56
+3 ...57
 
 Art. 59
 Modificazioni
@@ -1259,47 +1314,48 @@ b. Modificazioni
 e cancellazioni
 in via coercitiva
 
-45
-46
-47
-48
-49
-
-18
-
 1 Se un’iscrizione nel registro di commercio non concorda più coi fatti,
 
 l’ufficiale diffida l’obbligato o gli obbligati alla notificazione mediante
-lettera raccomandata o intimazione ufficiale e con richiamo alle
+lettera raccomandata o intimazione ufficiale e con richiamo alle prescrizioni vigenti, a volere, entro un congruo termine, notificare il cambiamento o la cancellazione da eseguirsi.
+2 L’ufficiale del registro provvede d’ufficio al cambiamento o alla can-
 
-Nuovo testo giusta il n. I dell’O del 21 apr. 1982 (RU 1982 558).
-Nuovo testo del per. giusta il n. I dell’O del 29 set. 1997, in vigore dal 1° gen. 1998
-(RU 1997 2230).
-Nuovo testo giusta il n. I dell’O del 21 apr. 1982 (RU 1982 558).
-Abrogato dal il n. I dell’O del 29 set. 1997 (RU 1997 2230).
-Abrogato dal n. I del DCF del 20 dic. 1971 (RU 1971 1844).
-
-Registro di commercio
-
-221.411
-
-prescrizioni vigenti, a volere, entro un congruo termine, notificare il
-cambiamento o la cancellazione da eseguirsi.
-2 L’ufficiale
-
-del registro provvede d’ufficio al cambiamento o alla
-cancellazione se, entro il termine fissato, la notificazione non è stata
-fatta e il rifiuto non è stato motivato per iscritto. Simultaneamente,
-denuncia il caso all’autorità cantonale di vigilanza. Questa infligge
-un’ammenda al contravventore.50
-
+cellazione se, entro il termine fissato, la notificazione non è stata fatta
+e il rifiuto non è stato motivato per iscritto. Simultaneamente, denuncia
+il caso all’autorità cantonale di vigilanza. Questa infligge un’ammenda
+al contravventore.58
 3 Se il rifiuto è stato motivato, l’ufficiale del registro trasmette il caso
 
 all’autorità cantonale di vigilanza. Questa esamina le circostanze e
 decide senz’indugio. Comunica la decisione motivata agli obbligati
 alla notificazione, ai terzi che hanno chiesto la modificazione o la
-cancellazione e all’Ufficio federale del registro di commercio.51 52
-Art. 6153
+cancellazione e all’Ufficio federale del registro di commercio.59 60
+
+54
+55
+56
+57
+58
+59
+60
+
+Nuovo testo del per. giusta il n. I dell’O del 29 set. 1997, in vigore dal 1° gen. 1998
+(RU 1997 2230).
+Nuovo testo giusta il n. I dell’O del 21 apr. 1982 (RU 1982 558).
+Abrogato dal il n. I dell’O del 29 set. 1997 (RU 1997 2230).
+Abrogato dal n. I del DCF del 20 dic. 1971 (RU 1971 1844).
+Nuovo testo giusta il n. I dell’O del 21 apr. 1982 (RU 1982 558).
+Nuovo testo del per. giusta il n. I dell’O del 29 set. 1997, in vigore dal 1° gen. 1998
+(RU 1997 2230).
+Nuovo testo giusta il n. I dell’O del 21 apr. 1982 (RU 1982 558).
+
+19
+
+221.411
+
+Disposizioni di complemento e d'applicazione del CO
+
+Art. 6161
 Ditte non
 conformi alle
 prescrizioni
@@ -1333,30 +1389,12 @@ obbligati
 all’iscrizione e
 delle modificazioni sopravvenute
 
-50
-51
-52
-53
-
 1 L’ufficiale è tenuto a ricercare i titolari delle imprese obbligate ad
 
 iscriversi e a provocare la loro iscrizione.
 2 Inoltre egli deve vegliare a che le iscrizioni concordino sempre coi
 
 fatti.
-
-Nuovo testo giusta il n. I dell’O del 21 apr. 1982 (RU 1982 558).
-Nuovo testo del per. giusta il n. I dell’O del 29 set. 1997, in vigore dal 1° gen. 1998
-(RU 1997 2230).
-Nuovo testo giusta il n. I dell’O del 21 apr. 1982 (RU 1982 558).
-Nuovo testo giusta il n. I dell’O del 21 apr. 1982 (RU 1982 558).
-
-19
-
-221.411
-
-Disposizioni di complemento e d'applicazione del CO
-
 3 A questo scopo tanto i tribunali quanto le autorità comunali e distret-
 
 tuali sono tenuti a comunicare all’ufficiale le imprese obbligate
@@ -1364,11 +1402,23 @@ all’iscrizione come pure i fatti da cui nasce l’obbligo d’iscrizione, di
 modificazione o di cancellazione.
 4 Almeno una volta ogni tre anni, l’ufficiale deve inviare alle autorità
 
-comunali o distrettuali l’elenco delle iscrizioni concernenti la loro
-circoscrizione e invitarle a comunicargli le nuove imprese sorte e le
+comunali o distrettuali l’elenco delle iscrizioni concernenti la loro circoscrizione e invitarle a comunicargli le nuove imprese sorte e le
 modificazioni di fatti iscritti. L’autorità cantonale di vigilanza può
 ordinare anche un’altra procedura di accertamento che consegua lo
-stesso scopo.54
+stesso scopo.62
+
+61
+62
+
+20
+
+Nuovo testo giusta il n. I dell’O del 21 apr. 1982 (RU 1982 558).
+Nuovo testo giusta il n. I dell’O del 15 nov. 1989, in vigore dal 1° gen. 1990
+(RU 1989 2380).
+
+Registro di commercio
+
+221.411
 
 IV. Fallimenti e cancellazioni d’ufficio
 Art. 64
@@ -1387,11 +1437,9 @@ deve essere iscritta, sulla base della comunicazione dell’ufficio dei fallimen
 
 concordato giudiziario con abbandono dell’attivo è parimente
 iscritto. La commissione di liquidazione deve fare la notificazione per
-l’iscrizione e unire alla stessa un estratto certificato conforme del
-concordato e il dispositivo della sentenza. L’iscrizione deve indicare la
-data dell’omologazione del concordato, la composizione della
-commissione di liquidazione, i nomi dei rappresentanti e le modalità
-della firma.
+l’iscrizione e unire alla stessa un estratto certificato conforme del concordato e il dispositivo della sentenza. L’iscrizione deve indicare la
+data dell’omologazione del concordato, la composizione della commissione di liquidazione, i nomi dei rappresentanti e le modalità della
+firma.
 Art. 65
 
 b. Revoca o
@@ -1407,32 +1455,32 @@ c. Cancellazione
 1 La ditta individuale viene cancellata quando sia cessato l’esercizio
 
 Art. 66
-dell’azienda, al più tardi però quando sia chiusa la procedura fallimentare.55
-54
-55
-
-20
-
-Nuovo testo giusta il n. I dell’O del 15 nov. 1989, in vigore dal 1° gen. 1990
-(RU 1989 2380).
-Nuovo testo giusta il n. I dell’O del 15 nov. 1989, in vigore dal 1° gen. 1990
-(RU 1989 2380).
-
-Registro di commercio
-
-221.411
-
+dell’azienda, al più tardi però quando sia chiusa la procedura fallimentare.63
 2 La società è cancellata dopo la chiusura della procedura fallimentare,
 
 sulla base della comunicazione ufficiale di detta chiusura. Qualora la
 procedura fallimentare sia sospesa per mancanza di attivo, la cancellazione ha luogo quando entro tre mesi dalla pubblicazione dell’iscrizione della sospensione non sia stata fatta un’opposizione motivata
 contro la cancellazione. Se l’opposizione è giustificata, all’iscrizione
-della ditta deve essere aggiunta la menzione «in liquidazione». Terminata la liquidazione, la cancellazione deve aver luogo in ogni caso.56
+della ditta deve essere aggiunta la menzione «in liquidazione». Terminata la liquidazione, la cancellazione deve aver luogo in ogni caso.64
 3 Nei concordati con abbandono dell’attivo, la commissione di liqui-
 
 dazione deve fare la notificazione per la cancellazione dopo terminata
 la liquidazione.
-Art. 6757
+63
+64
+
+Nuovo testo giusta il n. I dell’O del 15 nov. 1989, in vigore dal 1° gen. 1990
+(RU 1989 2380).
+Nuovo testo giusta il n. I dell’O del 15 nov. 1989, in vigore dal 1° gen. 1990
+(RU 1989 2380).
+
+21
+
+221.411
+
+Disposizioni di complemento e d'applicazione del CO
+
+Art. 6765
 2. Decisione
 del giudice
 
@@ -1470,19 +1518,6 @@ i soci e non sia fatta opposizione motivata contro la cancellazione
 entro il termine fissato dall’ufficiale del registro nell’avviso a ciò
 relativo.
 
-56
-57
-
-Nuovo testo giusta il n. I dell’O del 15 nov. 1989, in vigore dal 1° gen. 1990
-(RU 1989 2380).
-Nuovo testo giusta il n. I. dell’O del 21 apr. 1982 (RU 1982 558).
-
-21
-
-221.411
-
-Disposizioni di complemento e d'applicazione del CO
-
 V. Succursali
 Art. 69
 Esercizio
@@ -1490,18 +1525,28 @@ dell’impresa
 come requisito
 dell’iscrizione
 
-Solo succursali di imprese possono essere iscritte nel registro di
-commercio.
+Solo succursali di imprese possono essere iscritte nel registro di commercio.
 Art. 70
-1 Le succursali devono avere la stessa ditta della sede principale; è
 
 Ditta
+
+1 Le succursali devono avere la stessa ditta della sede principale; è
 
 tuttavia lecito farvi aggiunte che si riferiscano alla sola succursale.
 2 La ditta della succursale di un’azienda, la cui sede principale trovasi
 
-all’estero, deve inoltre indicare la sede principale e la sede della
-succursale e contenere l’esplicata qualifica di succursale (art. 952 CO).
+all’estero, deve inoltre indicare la sede principale e la sede della succursale e contenere l’esplicata qualifica di succursale (art. 952 CO).
+
+65
+
+22
+
+Nuovo testo giusta il n. I. dell’O del 21 apr. 1982 (RU 1982 558).
+
+221.411
+
+Registro di commercio
+
 Art. 71
 Succursale
 di un’impresa
@@ -1533,26 +1578,22 @@ e.
 
 le disposizioni speciali che valessero solo per la succursale;
 
-f.58 i rappresentanti della succursale e le modalità della firma;
+f.66
+
+i rappresentanti della succursale e le modalità della firma;
+
 g.
 
 il locale.
 
-Art. 7259
+Art. 7267
 b. Notificazione
 di nuove
-iscrizioni60
-
-58
-59
-60
-61
-
-22
+iscrizioni68
 
 1 In caso di iscrizione di nuove succursali, la notificazione deve essere
 
-firmata:61
+firmata:69
 a.
 
 per le ditte individuali, dal titolare della ditta;
@@ -1562,21 +1603,8 @@ b.
 per le società in nome collettivo e in accomandita, da tutti i
 soci aventi la procura;
 
-Nuovo testo giusta il n. I dell’O del 15 nov. 1989, in vigore dal 1° gen. 1990
-(RU 1989 2380).
-Nuovo testo giusta il n. I del DCF del 20 dic. 1971 (RU 1971 1844).
-Nuovo testo giusta il n. I dell’O del 15 nov. 1989, in vigore dal 1° gen. 1990
-(RU 1989 2380).
-Nuovo testo giusta il n. I dell’O del 15 nov. 1989, in vigore dal 1° gen. 1990
-(RU 1989 2380).
-
-221.411
-
-Registro di commercio
-
-c.62 per le persone giuridiche, da un membro dell’amministrazione
-che ha la firma individuale o da due membri che hanno la
-firma collettiva; rimane riservata la firma giusta l’articolo 22
+c.70 per le persone giuridiche, da un membro dell’amministrazione
+che ha la firma individuale o da due membri che hanno la firma collettiva; rimane riservata la firma giusta l’articolo 22
 capoverso 2, nonché, per le società a garanzia limitata, la firma
 da parte di tutti i gerenti (art. 782 cpv. 2 CO).
 2 All’ufficio del registro deve essere prodotto un estratto del registro di
@@ -1585,13 +1613,37 @@ commercio dello stabilimento principale; inoltre, se si tratta di persone
 giuridiche, un esemplare, certificato conforme dall’ufficiale del registro della sede principale, dello statuto, come pure un esemplare certificato conforme del processo verbale del competente organo della
 società, contenente la deliberazione sulla costituzione della succursale,
 la designazione dei rappresentanti della stessa e le modalità della
-firma.63
-Art. 7364
+firma.71
+66
+67
+68
+69
+70
+71
+
+Nuovo testo giusta il n. I dell’O del 15 nov. 1989, in vigore dal 1° gen. 1990
+(RU 1989 2380).
+Nuovo testo giusta il n. I del DCF del 20 dic. 1971 (RU 1971 1844).
+Nuovo testo giusta il n. I dell’O del 15 nov. 1989, in vigore dal 1° gen. 1990
+(RU 1989 2380).
+Nuovo testo giusta il n. I dell’O del 15 nov. 1989, in vigore dal 1° gen. 1990
+(RU 1989 2380).
+Nuovo testo giusta il n. I dell’O del 15 nov. 1989, in vigore dal 1° gen. 1990
+(RU 1989 2380).
+Nuovo testo giusta il n. I dell’O del 15 nov. 1989, in vigore dal 1° gen. 1990
+(RU 1989 2380).
+
+23
+
+221.411
+
+Disposizioni di complemento e d'applicazione del CO
+
+Art. 7372
 c. Notificazione
 di modificazioni
 
-In caso di iscrizione di modificazioni, la notificazione deve essere
-firmata:
+In caso di iscrizione di modificazioni, la notificazione deve essere firmata:
 a.
 
 per le ditte individuali, dal titolare della ditta;
@@ -1609,7 +1661,7 @@ tutta l’impresa, sia da due persone che hanno la firma collettiva
 per tutta l’impresa; rimane riservata la firma da parte di tutti i
 gerenti della società a garanzia limitata (art. 782 cpv. 2 CO).
 
-Art. 7465
+Art. 7473
 d. Modificazioni
 concernenti la
 sede principale
@@ -1618,58 +1670,70 @@ comunicazione
 
 1 Qualora sia iscritta una modificazione concernente la sede principale
 
-implicante in pari tempo una modificazione nel registro di una succursale iscritta in un altro distretto, l’ufficiale del registro della sede principale comunica tale modificazione all’ufficio del registro della
-succursale.
+implicante in pari tempo una modificazione nel registro di una succursale iscritta in un altro distretto, l’ufficiale del registro della sede principale comunica tale modificazione all’ufficio del registro della succursale.
 2 In caso di modificazione dello statuto di persone giuridiche, all’uffi-
 
 ciale del registro della succursale deve essere trasmesso un esemplare,
 certificato conforme dall’ufficiale del registro della sede principale,
-dello statuto. La persona giuridica deve a tal fine mettere a disposi62
-63
-64
-65
+dello statuto. La persona giuridica deve a tal fine mettere a disposizione dell’ufficiale della sede principale un esemplare dello statuto.
+L’ufficiale del registro della succursale annota l’entrata dello statuto
+sia nel giornale, sia nel registro principale, in quanto gli atti non siano
+custoditi giusta l’articolo 34 capoverso 2.74
+Art. 74a75
+Fusione.
+Scissione.
+Trasformazione.
+Trasferimento
+di patrimonio
 
-Nuovo testo giusta il n. I dell’O del 15 nov. 1989, in vigore dal 1° gen. 1990
-(RU 1989 2380).
-Nuovo testo giusta il n. I dell’O del 15 nov. 1989, in vigore dal 1° gen. 1990
-(RU 1989 2380).
+1 In caso di fusione, scissione, trasformazione o trasferimento di patri-
+
+monio, le succursali di una società restano iscritte nel registro di commercio fintantoché non ne venga richiesta la cancellazione.
+2 Se una fusione, una scissione, una trasformazione o un trasferimento
+
+di patrimonio comporta la modifica di iscrizioni relative alle succursali, tali modifiche vanno notificate senza indugio all’Ufficio del registro
+di commercio. In caso di fusione o di scissione, la notificazione compete alla società assuntrice.
+72
+73
+74
+75
+
+24
+
 Nuovo testo giusta il n. I dell’O del 15 nov. 1989, in vigore dal 1° gen. 1990
 (RU 1989 2380).
 Abrogato dal n. I del DCF del 6 mag. 1970 (RU 1970 733). Nuovo testo giusta il n. I
 dell’O del 15 nov. 1989, in vigore dal 1° gen. 1990 (RU 1989 2380).
+Nuovo testo giusta il n. I dell’O del 15 nov. 1989, in vigore dal 1° gen. 1990
+(RU 1990 2380).
+Introdotto dal n. I dell’O del 21 apr. 2004, in vigore dal 1° lug. 2004 (RU 2004 2669).
 
-23
+Registro di commercio
 
 221.411
 
-Disposizioni di complemento e d'applicazione del CO
-
-zione dell’ufficiale della sede principale un esemplare dello statuto.
-L’ufficiale del registro della succursale annota l’entrata dello statuto
-sia nel giornale, sia nel registro principale, in quanto gli atti non siano
-custoditi giusta l’articolo 34 capoverso 2.66
 Art. 75
 Succursale di
 un’impresa
 estera
 a. Prima
-succursale67
+succursale76
 
 1 L’iscrizione della prima succursale svizzera di una ditta la cui sede
 
 principale si trova all’estero deve corrispondere, quanto alla forma e al
 contenuto, all’iscrizione di uno stabilimento principale svizzero, salve
-le deroghe rese necessarie dalla legislazione estera.68
-2 Qualora nel luogo della sede principale non esista un’istituzione
-corrispondente al registro di commercio, invece dell’estratto del registro di commercio va prodotta una prova ufficiale che la ditta nel luogo
+le deroghe rese necessarie dalla legislazione estera.77
+2 Qualora nel luogo della sede principale non esista un’istituzione cor-
+
+rispondente al registro di commercio, invece dell’estratto del registro
+di commercio va prodotta una prova ufficiale che la ditta nel luogo
 della sede principale ha esistenza legale secondo le disposizioni ivi
 vigenti.
 3 Per la firma della notificazione sono applicabili gli articoli 72 e 73.
 
-Iscritta la succursale, l’iscrizione di modificazioni concernenti la
-rappresentanza della stessa possono essere notificate dalle persone
-legittimate a conferire la facoltà di rappresentanza.69
-Art. 75a 70
+Iscritta la succursale, l’iscrizione di modificazioni concernenti la rappresentanza della stessa possono essere notificate dalle persone legittimate a conferire la facoltà di rappresentanza.78
+Art. 75a 79
 b. Altre
 succursali
 
@@ -1687,20 +1751,21 @@ all’ufficio
 del registro della
 sede principale
 
-66
-67
-68
-69
-70
-
-24
-
 1 L’ufficiale deve senza indugio trasmettere d’ufficio all’ufficiale del
 
 registro della sede principale un estratto della iscrizione, della cancellazione e del trasferimento di sede dentro il suo distretto del registro.
+L’ufficiale della sede principale deve, in conformità dell’estratto
+medesimo, annotare i dati corrispondenti.80
+2 L’ufficiale trasmette all’Ufficio federale del registro di commercio
 
-Nuovo testo giusta il n. I dell’O del 15 nov. 1989, in vigore dal 1° gen. 1990
-(RU 1990 2380).
+una copia dell’iscrizione nel giornale, per sua informazione; l’iscrizione non è pubblicata.
+
+76
+77
+78
+79
+80
+
 Nuovo testo giusta il n. I dell’O del 15 nov. 1989, in vigore dal 1° gen. 1990
 (RU 1989 2380).
 Nuovo testo giusta il n. I dell’O del 15 nov. 1989, in vigore dal 1° gen. 1990
@@ -1708,16 +1773,15 @@ Nuovo testo giusta il n. I dell’O del 15 nov. 1989, in vigore dal 1° gen. 199
 Nuovo testo giusta il n. I dell’O del 15 nov. 1989, in vigore dal 1° gen. 1990
 (RU 1990 2380).
 Introdotto dal n. I dell’O del 15 nov. 1989, in vigore dal 1° gen. 1990 (RU 1989 2380).
+Nuovo testo giusta il n. I del DCF del 6 mag. 1970, in vigore dal 1° lug. 1970
+(RU 1970 733).
+
+25
 
 221.411
 
-Registro di commercio
+Disposizioni di complemento e d'applicazione del CO
 
-L’ufficiale della sede principale deve, in conformità dell’estratto
-medesimo, annotare i dati corrispondenti.71
-2 L’ufficiale trasmette all’Ufficio federale del registro di commercio
-
-una copia dell’iscrizione nel giornale, per sua informazione; l’iscrizione non è pubblicata.
 Art. 77
 Cancellazione
 di succursali
@@ -1734,20 +1798,21 @@ se la sede principale si trova nella Svizzera, quando risulti da
 una comunicazione dell’ufficiale del registro di questa sede
 che lo stabilimento principale è stato cancellato;
 
-b.72 se la sede principale si trova all’estero, quando sia stabilito che
+b.81 se la sede principale si trova all’estero, quando sia stabilito che
 l’esercizio della succursale è cessato e che lo stabilimento
 principale non ha dato corso alla diffida dell’ufficiale del registro a cancellare la succursale o ha esso stesso cessato di esistere.
 
 VI. Disposizioni speciali concernenti le persone giuridiche
 1. Società anonime
-Art. 7873
+Art. 7882
 Costituzione
 a. Documenti
 giustificativi
 
-71
-72
-73
+81
+82
+
+26
 
 1 Alla notifica della costituzione di una società anonima (art. 629 segg.
 
@@ -1771,18 +1836,6 @@ d.
 il verbale della seduta costitutiva del consiglio d’amministrazione, che indichi in particolare l’elezione del presidente e
 l’attribuzione del diritto di firma;
 
-Nuovo testo giusta il n. I del DCF del 6 mag. 1970, in vigore dal 1° lug. 1970
-(RU 1970 733).
-Nuovo testo giusta il n. I dell’O del 15 nov. 1989, in vigore dal 1° gen. 1990
-(RU 1990 2380).
-Nuovo testo giusta il n. I dell’O del 9 giu. 1992 (RU 1992 1213).
-
-25
-
-221.411
-
-Disposizioni di complemento e d'applicazione del CO
-
 e.
 
 un’attestazione in cui figuri presso quale banca sono stati
@@ -1792,6 +1845,14 @@ f.
 
 una dichiarazione dei richiedenti secondo cui la società dispone di un ufficio all’indirizzo indicato, oppure, se ciò non è il
 caso, una dichiarazione del domiciliatario;
+
+Nuovo testo giusta il n. I dell’O del 15 nov. 1989, in vigore dal 1° gen. 1990
+(RU 1990 2380).
+Nuovo testo giusta il n. I dell’O del 9 giu. 1992 (RU 1992 1213).
+
+Registro di commercio
+
+221.411
 
 g.
 
@@ -1818,16 +1879,14 @@ contratti di assunzione di beni con i relativi allegati.
 
 3 Nell’atto pubblico le persone fisiche devono essere designate con il
 
-cognome, almeno un nome scritto per esteso, la nazionalità (per i
-cittadini svizzeri il luogo d’attinenza) e il domicilio; le persone giuridiche e le società commerciali saranno designate con il nome o la ditta,
-la forma giuridica e la sede.
-Art. 7974
+cognome, almeno un nome scritto per esteso, la nazionalità (per i cittadini svizzeri il luogo d’attinenza) e il domicilio; le persone giuridiche
+e le società commerciali saranno designate con il nome o la ditta, la
+forma giuridica e la sede.
+Art. 7983
 b. Atto
 costitutivo
 
-74
-
-26
+83
 
 1 L’ufficiale del registro di commercio verifica se l’atto costitutivo
 
@@ -1849,8 +1908,7 @@ d.
 la dichiarazione di ogni promotore circa il numero di azioni da
 lui sottoscritte, del loro valore nominale, specie, categoria e
 prezzo d’emissione, con l’impegno incondizionato di effettuare
-un conferimento in contanti corrispondente al prezzo
-d’emissione;
+un conferimento in contanti corrispondente al prezzo d’emissione;
 
 e.
 
@@ -1864,20 +1922,18 @@ g.
 
 la constatazione dei promotori che:
 1. tutte le azioni sono state validamente sottoscritte;
+2. i conferimenti promessi corrispondono al prezzo totale
+d’emissione;
+3. la prestazione dei conferimenti è conforme alle esigenze
+legali e statutarie;
 
 Nuovo testo giusta il n. I dell’O del 9 giu. 1992 (RU 1992 1213).
 
+27
+
 221.411
 
-Registro di commercio
-
-2.
-3.
-
-i conferimenti promessi corrispondono al prezzo totale
-d’emissione;
-la prestazione dei conferimenti è conforme alle esigenze
-legali e statutarie;
+Disposizioni di complemento e d'applicazione del CO
 
 h.
 
@@ -1891,7 +1947,7 @@ la firma dei promotori o dei loro rappresentanti.
 2 Verifica inoltre se le prescrizioni sulla nazionalità e il domicilio dei
 
 membri del consiglio d’amministrazione come pure quelle sul domicilio dei revisori sono rispettate.
-Art. 8075
+Art. 8084
 Aumento
 ordinario
 a. Documenti
@@ -1954,17 +2010,17 @@ decorrere dalla deliberazione dell’assemblea generale. Le notificazioni
 presentate dopo un termine di tre mesi (art. 650 cpv. 3 CO) devono
 essere respinte.
 
-75
+84
+
+28
 
 Nuovo testo giusta il n. I dell’O del 9 giu. 1992 (RU 1992 1213).
 
-27
-
 221.411
 
-Disposizioni di complemento e d'applicazione del CO
+Registro di commercio
 
-Art. 80a76
+Art. 80a85
 b. Atti pubblici
 
 1 L’ufficiale del registro verifica se l’atto pubblico concernente la deliberazione dell’assemblea generale contiene le seguenti indicazioni:
@@ -2024,28 +2080,28 @@ d.
 
 i documenti giustificativi, che devono essere menzionati singolarmente, sono stati esibiti al consiglio d’amministrazione.
 
-Art. 8177
-Aumenti autorizzati
+Art. 8186
+Aumenti
+autorizzati
 a. Autorizzazione
 
-76
-77
+85
+86
 
-28
+1 Alla notificazione della deliberazione dell’assemblea generale con-
 
-1 Alla
-
-notificazione della deliberazione dell’assemblea generale
-concernente un aumento di capitale autorizzato (art. 651 CO) occorre
+cernente un aumento di capitale autorizzato (art. 651 CO) occorre
 accludere, all’attenzione dell’ufficiale del registro, l’atto pubblico concernente la decisione d’autorizzazione e un esemplare autenticato degli
 statuti.
 
 Introdotto dal n. I dell’O del 9 giu. 1992 (RU 1992 1213).
 Nuovo testo giusta il n. I dell’O del 9 giu. 1992 (RU 1992 1213).
 
+29
+
 221.411
 
-Registro di commercio
+Disposizioni di complemento e d'applicazione del CO
 
 2 L’ufficiale
 
@@ -2074,9 +2130,10 @@ in caso di vantaggi speciali, il contenuto e il valore del vantaggio e il nome d
 
 f.
 
-la limitazione o la soppressione del diritto d’opzione, come pure l’utilizzazione di diritti d’opzione non esercitati o soppressi.
+la limitazione o la soppressione del diritto d’opzione, come
+pure l’utilizzazione di diritti d’opzione non esercitati o soppressi.
 
-Art. 81a78
+Art. 81a87
 b. Decisioni
 d’aumento del
 consiglio
@@ -2102,38 +2159,34 @@ il nome del conferente e le azioni che gli sono attribuite;
 
 e.
 
-in caso di assunzione di beni, il nome dell’alienante e la
-controprestazione della società.
+in caso di assunzione di beni, il nome dell’alienante e la controprestazione della società.
 
-Art. 81b79
+Art. 81b88
 c. Constatazioni 1 Alla notificazione della deliberazione del consiglio d’amministraziodel consiglio
-d’amministrazio- ne occorre accludere, all’attenzione dell’ufficiale del registro, i docune, modificazio- menti giustificativi menzionati all’articolo 80 capoverso 1, eccettuato
-ni
+ne occorre accludere, all’attenzione dell’ufficiale del registro, i docud’amministrazione, modifica- menti giustificativi menzionati all’articolo 80 capoverso 1, eccettuato
+zioni degli statuti
 l’atto pubblico concernente la deliberazione dell’assemblea generale;
-degli statuti e
-documenti
-al suo posto sarà prodotto l’atto pubblico concernente la decisione
+e documenti
 giustificativi
+al suo posto sarà prodotto l’atto pubblico concernente la decisione
 
 d’aumento del consiglio d’amministrazione.
 
-2 L’ufficiale
+87
+88
 
-del registro verifica se l’atto pubblico concernente le
-constatazioni del consiglio d’amministrazione e la modificazione degli
-
-78
-79
+30
 
 Introdotto dal n. I dell’O del 9 giu. 1992 (RU 1992 1213).
 Introdotto dal n. I dell’O del 9 giu. 1992 (RU 1992 1213).
-
-29
 
 221.411
 
-Disposizioni di complemento e d'applicazione del CO
+Registro di commercio
 
+2 L’ufficiale del registro verifica se l’atto pubblico concernente le con-
+
+statazioni del consiglio d’amministrazione e la modificazione degli
 statuti contiene, oltre alle indicazioni richieste dall’articolo 80a capoverso 2, la decisione del consiglio d’amministrazione sulla riduzione
 dell’ammontare del capitale autorizzato o alla soppressione delle
 disposizioni relative all’aumento autorizzato di capitale.
@@ -2141,15 +2194,17 @@ disposizioni relative all’aumento autorizzato di capitale.
 
 sia completamente notificato entro il termine fissato dalla decisione
 d’autorizzazione, ma al più tardi entro due anni, e se le decisioni del
-consiglio d’amministrazione corrispondono alla deliberazione dell’assemblea generale.
-Art. 8280
+consiglio d’amministrazione corrispondono alla deliberazione
+dell’assemblea generale.
+Art. 8289
 Aumento
 condizionale
 a. Base statutaria
 
 1 Alla notificazione di un aumento condizionale del capitale (art. 653
 
-CO) occorre accludere l’atto pubblico concernente la decisione dell’assemblea generale e un esemplare autenticato degli statuti modificati.
+CO) occorre accludere l’atto pubblico concernente la decisione
+dell’assemblea generale e un esemplare autenticato degli statuti modificati.
 2 L’ufficiale del registro verifica se gli statuti modificati dall’assem-
 
 blea generale contengono le seguenti indicazioni:
@@ -2179,11 +2234,14 @@ f.
 
 la limitazione della trasferibilità di nuove azioni nominative.
 
-Art. 82a81
+Art. 82a90
 b. Constatazioni 1 Alla notificazione della decisione di constatazione o di modificazione
 del consiglio
 d’amministrazio- degli statuti da parte del consiglio d’amministrazione occorre accludene e modificare i seguenti documenti giustificativi:
 zioni degli statuti
+
+89
+90
 
 a.
 
@@ -2197,24 +2255,19 @@ c.
 
 un esemplare autenticato degli statuti modificati.
 
-2 L’ufficiale
-
-del registro verifica se l’atto pubblico concernente le
-constatazioni del consiglio d’amministrazione e le modificazioni degli
-statuti contiene le seguenti indicazioni:
-
-80
-81
-
-30
-
 Nuovo testo giusta il n. I dell’O del 9 giu. 1992 (RU 1992 1213).
 Introdotto dal n. I dell’O del 9 giu. 1992 (RU 1992 1213).
 
-Registro di commercio
+31
 
 221.411
 
+Disposizioni di complemento e d'applicazione del CO
+
+2 L’ufficiale del registro verifica se l’atto pubblico concernente le con-
+
+statazioni del consiglio d’amministrazione e le modificazioni degli
+statuti contiene le seguenti indicazioni:
 a.
 
 le constatazioni del consiglio d’amministrazione circa:
@@ -2237,7 +2290,7 @@ la constatazione del pubblico ufficiale secondo cui l’attestazione di verifica
 
 limitazioni della trasferibilità delle nuove azioni non sono previsti
 nella decisione dell’assemblea generale.
-Art. 82b82
+Art. 82b91
 c. Abrogazione
 delle disposizioni statutarie
 
@@ -2261,7 +2314,9 @@ un esemplare autenticato degli statuti modificati.
 
 indicazioni:
 
-82
+91
+
+32
 
 a.
 
@@ -2276,13 +2331,11 @@ richieste.
 
 Introdotto dal n. I dell’O del 9 giu. 1992 (RU 1992 1213).
 
-31
-
 221.411
 
-Disposizioni di complemento e d'applicazione del CO
+Registro di commercio
 
-Art. 8383
+Art. 8392
 Liberazione
 ulteriore
 
@@ -2291,9 +2344,7 @@ capitale azionario (art. 634a CO) occorre accludere i seguenti documenti giustif
 
 a.
 
-l’atto pubblico concernente le decisioni del consiglio
-d’amministrazione circa la modificazione degli statuti e le sue
-constatazioni;
+l’atto pubblico concernente le decisioni del consiglio d’amministrazione circa la modificazione degli statuti e le sue constatazioni;
 
 b.
 
@@ -2307,9 +2358,7 @@ che la banca non sia menzionata nell’atto pubblico;
 
 d.
 
-in caso di liberazione mediante conferimenti in natura o
-compensazione, un rapporto del consiglio d’amministrazione
-firmato da un membro dello stesso, un’attestazione di verifica
+in caso di liberazione mediante conferimenti in natura o compensazione, un rapporto del consiglio d’amministrazione firmato da un membro dello stesso, un’attestazione di verifica
 senza riserve da parte di un revisore, come pure i contratti dei
 conferimenti in natura con gli allegati;
 
@@ -2342,9 +2391,7 @@ Art. 84
 Riduzione del
 capitale sociale
 
-83
-
-32
+92
 
 1 Per l’iscrizione di una riduzione del capitale sociale si deve produrre
 
@@ -2354,9 +2401,11 @@ revisione (art. 732 cpv. 2 CO).
 
 Nuovo testo giusta il n. I dell’O del 9 giu. 1992 (RU 1992 1213).
 
-Registro di commercio
+33
 
 221.411
+
+Disposizioni di complemento e d'applicazione del CO
 
 2 L’atto pubblico deve attestare che il termine assegnato ai creditori
 
@@ -2370,8 +2419,8 @@ perdite (art. 735 CO).
 
 zione del capitale dev’essere osservata e la riduzione del capitale
 sociale e del numero delle azioni deve essere iscritta anche quando una
-somma corrispondente sia stata inserita nel passivo del bilancio.84
-Art. 8585
+somma corrispondente sia stata inserita nel passivo del bilancio.93
+Art. 8594
 Pubblicazioni
 
 1 Nell’iscrizione vanno indicati i fogli pubblici nei quali saranno fatte
@@ -2385,19 +2434,17 @@ Foglio ufficiale svizzero di commercio (art. 931 cpv. 2 CO).
 Art. 86
 Nazionalità e
 domicilio dei
-membri del
-Consiglio
-d’amministrazione86
+membri del Consiglio d’amministrazione95
 
 1 L’Ufficio federale di giustizia consente eccezioni alle disposizioni
 
-sulla nazionalità e il domicilio ai membri del consiglio di amministrazione della società holding (art. 708 cpv. 1 CO).87
+sulla nazionalità e il domicilio ai membri del consiglio di amministrazione della società holding (art. 708 cpv. 1 CO).96
 1bis Qualora la composizione del consiglio d’amministrazione di una
 società anonima o il suo modo di rappresentanza non risponda più alle
 disposizioni dell’articolo 708 CO, l’ufficiale del registro diffida la
 società, mediante lettera raccomandata od intimazione ufficiale e sotto
 comminatoria di scioglimento, a porsi in consonanza alla legge entro
-un congruo termine, non inferiore a 30 giorni.88
+un congruo termine, non inferiore a 30 giorni.97
 2 Se, entro il termine assegnato, non è stato ottemperato alla diffida,
 
 l’ufficiale iscrive lo scioglimento della società e ne dà conoscenza alla
@@ -2408,11 +2455,13 @@ società nomini altri liquidatori.
 si è posta in consonanza alla legge mediante l’iscrizione a ciò relativa,
 può essere revocato lo scioglimento.
 
-84
-85
-86
-87
-88
+93
+94
+95
+96
+97
+
+34
 
 Nuovo testo giusta il n. I dell’O del 9 giu. 1992 (RU 1992 1213).
 Originario art. 82.
@@ -2421,13 +2470,11 @@ Introdotto dal n. I 36 dell’O del 26 giu. 1996 sulla nuova attribuzione delle 
 decisionali nell’Amministrazione federale, in vigore dal 1° ago. 1996 (RU 1996 2243).
 Originario cpv. 1.
 
-33
+Registro di commercio
 
 221.411
 
-Disposizioni di complemento e d'applicazione del CO
-
-Art. 86a89
+Art. 86a98
 Organo di
 revisione
 
@@ -2436,7 +2483,7 @@ revisione
 non gode dell’indipendenza prevista dall’articolo 727c del CO.
 2 I documenti prodotti dal consiglio d’amministrazione giusta l’arti-
 
-colo 3 dell’ordinanza del 15 giugno 199290 sui requisiti professionali
+colo 3 dell’ordinanza del 15 giugno 199299 sui requisiti professionali
 dei revisori particolarmente qualificati sono allegati ai documenti
 giustificativi.
 Art. 87
@@ -2456,8 +2503,7 @@ che questa revoca estingue la responsabilità illimitata dell’amministratore p
 modificata.
 Art. 88
 Notificazione
-dello
-scioglimento
+dello scioglimento
 
 Qualora l’amministrazione di una società anonima non sia in grado di
 notificare all’Ufficio del registro di commercio per l’iscrizione, lo
@@ -2471,30 +2517,28 @@ domicilio legale
 
 1 Se una persona giuridica non ha più il domicilio legale nel luogo
 
-Art. 88a91
-della sede statutaria, l’ufficiale le assegna, in quanto non sia applicabile l’articolo 89, mediante lettera raccomandata, notificazione
-ufficiale o, se necessario, per pubblico bando, comminandole lo scioglimento, un termine adeguato di almeno trenta giorni per porsi in
-consonanza alla legge.
+Art. 88a100
+della sede statutaria, l’ufficiale le assegna, in quanto non sia applicabile l’articolo 89, mediante lettera raccomandata, notificazione ufficiale o, se necessario, per pubblico bando, comminandole lo scioglimento, un termine adeguato di almeno trenta giorni per porsi in consonanza alla legge.
 2 Del rimanente è applicabile, per analogia, l’articolo 86 capoversi 2
 
 e 3.
 
-89
-90
-91
-
-34
+98
+99
+100
 
 Introdotto dal n. I dell’O del 9 giu. 1992 (RU 1992 1213).
 RS 221.302
 Originario art. 88bis. Introdotto dal n. I del DCF del 6 mag. 1970 (RU 1970 733).
 Nuovo testo giusta il n. I del DCF del 20 dic. 1971 (RU 1971 1844).
 
+35
+
 221.411
 
-Registro di commercio
+Disposizioni di complemento e d'applicazione del CO
 
-Art. 8992
+Art. 89101
 Cancellazione
 d’ufficio
 
@@ -2508,7 +2552,7 @@ alcun interesse giustificato al mantenimento dell’iscrizione, l’ufficiale
 del registro procede alla cancellazione d’ufficio della società. Altrimenti trasmette il caso all’autorità di vigilanza cantonale per decisione.
 
 2. Società a responsabilità limitata
-Art. 9093
+Art. 90102
 Applicazione di
 norme riguardanti la società
 anonima
@@ -2521,7 +2565,7 @@ designazione dei promotori (art. 78 cpv. 3);
 
 b.
 
-...94
+...103
 
 c.
 
@@ -2557,19 +2601,19 @@ mandata od intimazione ufficiale, alla produzione dell’elenco o della
 comunicazione entro dieci giorni; richiamerà loro le conseguenze di un
 rifiuto. Se non è stato ottemperato alla diffida, l’ufficiale sottopone il
 caso alla sua autorità di vigilanza. Questa assegna ai gerenti un nuovo
-92
-93
-94
+101
+102
+103
+
+36
 
 Nuovo testo giusta il n. I dell’O del 9 giu. 1992 (RU 1992 1213).
 Nuovo testo giusta il n. I dell’O del 9 giu. 1992 (RU 1992 1213).
 Abrogata dal n. I dell’O del 29 set. 1997 (RU 1997 2230).
 
-35
-
 221.411
 
-Disposizioni di complemento e d'applicazione del CO
+Registro di commercio
 
 termine, infliggendo loro un’ammenda e, ove occorra, rinnoverà
 questa procedura fino a che non sia ottemperato alla diffida.
@@ -2586,8 +2630,7 @@ iscrizione
 1 Non possono essere iscritte come società cooperative le corporazioni
 
 nelle quali ogni responsabilità personale è esclusa ed i cui membri non
-si propongono principalmente di dare incremento ai loro interessi
-economici o di salvaguardarli, mediante un’azione comune, con prestazioni pecuniarie o in altro modo.
+si propongono principalmente di dare incremento ai loro interessi economici o di salvaguardarli, mediante un’azione comune, con prestazioni pecuniarie o in altro modo.
 2 Possono invece essere iscritte società cooperative che si propongono
 
 uno scopo di pubblica utilità.
@@ -2618,8 +2661,7 @@ prestazioni;
 e.
 
 il modo in cui sono regolati la responsabilità individuale dei
-soci e, dato il caso, il loro obbligo di eseguire versamenti
-suppletivi;
+soci e, dato il caso, il loro obbligo di eseguire versamenti suppletivi;
 
 f.
 
@@ -2634,14 +2676,13 @@ si fa rappresentare.
 2 È pubblicato un estratto destinato a dare informazioni su la ditta, la
 
 sede, lo scopo, la forma delle pubblicazioni sociali, il valore nominale
-delle quote sociali, la responsabilità, le persone incaricate della
-rappresentanza e il modo di questa.
+delle quote sociali, la responsabilità, le persone incaricate della rappresentanza e il modo di questa.
 
-36
+37
 
 221.411
 
-Registro di commercio
+Disposizioni di complemento e d'applicazione del CO
 
 Art. 94
 Soci
@@ -2662,7 +2703,7 @@ dell’effettivo dei soci che gli sono notificate.
 
 d’origine e il domicilio dei soci e fa riferimento agli elenchi e alle loro
 aggiunte. È vietato designare più persone sotto una sola denominazione, a meno che si tratti di una società in nome collettivo, di una
-società in accomandita o di una persona giuridica.95
+società in accomandita o di una persona giuridica.104
 Art. 95
 b. Elenchi,
 aggiunte
@@ -2686,7 +2727,9 @@ Applicazione di
 norme riguardanti la società
 anonima
 
-95
+104
+
+38
 
 Alle società cooperative si applicano inoltre per analogia le norme
 seguenti della presente ordinanza:
@@ -2707,11 +2750,9 @@ articolo 89 riguardante la cancellazione d’ufficio.
 Nuovo testo giusta il n. I dell’O del 15 nov. 1989, in vigore dal 1° gen. 1990
 (RU 1989 2380).
 
-37
-
 221.411
 
-Disposizioni di complemento e d'applicazione del CO
+Registro di commercio
 
 4. Associazioni
 Art. 97
@@ -2758,7 +2799,7 @@ della firma;
 
 b.
 
-un esemplare dello statuto (art. 28 cpv. 496).
+un esemplare dello statuto (art. 28 cpv. 4105).
 
 Art. 99
 Soci personalmente responsabili
@@ -2779,20 +2820,19 @@ d’ufficio
 
 alle associazioni iscritte e obbligate a farsi iscrivere che sono cadute in
 fallimento.
-2 Le
+2 Le associazioni iscritte ma non obbligate a farsi iscrivere sono can-
 
-associazioni iscritte ma non obbligate a farsi iscrivere sono
-cancellate d’ufficio su comunicazione della dichiarazione di fallimento.
+cellate d’ufficio su comunicazione della dichiarazione di fallimento.
 
-96
-
-38
+105
 
 RU 53 692
 
+39
+
 221.411
 
-Registro di commercio
+Disposizioni di complemento e d'applicazione del CO
 
 3 Inoltre, l’associazione è cancellata d’ufficio per ordine dell’autorità
 
@@ -2836,7 +2876,7 @@ o copia autenticata, come pure, dato in caso, i regolamenti su l’organizzazion
 
 menti deve pure essere notificata all’ufficio del registro di commercio.
 Sono salve le modificazioni da iscrivere direttamente per ordine
-dell’autorità di vigilanza sulle fondazioni.97
+dell’autorità di vigilanza sulle fondazioni.106
 Art. 103
 Autorità di
 vigilanza
@@ -2847,74 +2887,891 @@ cata di vigilarla e le chiede di dichiarare se essa assume detta vigilanza. Ove 
 2 L’autorità di vigilanza designata è menzionata nel registro principale
 
 e comunicata all’Ufficio federale del registro di commercio.
-3 Quest’Ufficio
+3 Quest’Ufficio tiene un repertorio delle fondazioni ordinate per Can-
 
-tiene un repertorio delle fondazioni ordinate per
+tone.
 
-Cantone.
+106
 
-97
+40
 
 Nuovo testo giusta il n. I dell’O del 15 nov. 1989, in vigore dal 1° gen. 1990
 (RU 1989 2380).
 
-39
-
 221.411
 
-Disposizioni di complemento e d'applicazione del CO
+Registro di commercio
 
 Art. 104
 Cancellazione
 d’ufficio
 
 Le fondazioni soppresse sono cancellate d’ufficio su comunicazione
-dell’autorità competente o del giudice (art. 88 e 89 CC98).
+dell’autorità competente o del giudice (art. 88 e 89 CC107).
 
-VII. Procedure non commerciali e rappresentanti
-d’indivisioni
+VII.108 Fusione, scissione, trasformazione e trasferimento
+di patrimonio
+1. Fusione di società
 Art. 105
+a. Notificazione.
+Ufficio del
+registro di
+commercio
+competente
+
+1 Ognuna delle società partecipanti alla fusione deve chiedere l’iscri-
+
+zione dei fatti che la riguardano all’Ufficio del registro di commercio
+(art. 21 cpv. 1 LFus).
+2 Se le società partecipanti alla fusione non appartengono al medesimo
+
+distretto del registro, l’esame della fusione e di tutta la documentazione relativa compete all’Ufficio del registro di commercio della sede
+della società assuntrice. Questo informa gli Uffici del registro di
+commercio della sede delle società trasferenti in merito alle iscrizioni
+da operare e trasmette loro le notificazioni che li riguardano. Le società trasferenti vanno cancellate senza procedere a ulteriori verifiche.
+Art. 105a
+b. Documenti
+giustificativi
+
+107
+108
+
+1 Le società partecipanti devono corredare la domanda d’iscrizione
+
+della fusione dei seguenti documenti giustificativi:
+a.
+
+il contratto di fusione (art. 12 e 13 LFus);
+
+b.
+
+i bilanci di fusione delle società trasferenti e, se del caso, i
+bilanci intermedi (art. 11 LFus);
+
+c.
+
+le decisioni di fusione delle società partecipanti, se necessario
+risultanti da un atto pubblico (art. 18 LFus);
+
+d.
+
+i rapporti di revisione delle società partecipanti (art. 15 LFus);
+
+e.
+
+i documenti giustificativi relativi all’aumento di capitale, in
+caso di fusione mediante incorporazione (art. 9 e 21 cpv. 2
+LFus);
+
+f.
+
+in caso di fusione di una società in liquidazione, l’attestazione
+di cui all’articolo 5 capoverso 2 della legge sulla fusione, firmata da almeno un membro dell’organo superiore di direzione
+o di amministrazione;
+
+RS 210
+Nuovo testo giusta il n. I dell’O del 21 apr. 2004, in vigore dal 1° lug. 2004
+(RU 2004 2669).
+
+41
+
+221.411
+
+Disposizioni di complemento e d'applicazione del CO
+
+g.
+
+in caso di fusione di società con perdita di capitale o eccedenza
+di debiti, l’attestazione di cui all’articolo 6 capoverso 2 della
+legge sulla fusione;
+
+h.
+
+i documenti giustificativi relativi alla costituzione di una nuova
+società, in caso di fusione mediante combinazione (art. 10
+LFus).
+
+2 In caso di fusione di piccole e medie imprese, le società partecipanti
+
+alla fusione possono produrre, in luogo del documento giustificativo di
+cui al capoverso 1 lettera d, una dichiarazione firmata almeno da un
+membro dell’organo superiore di direzione o di amministrazione la
+quale prova che tutti i soci hanno rinunciato alla stesura del rapporto di
+fusione o alla verifica e che la società adempie le condizioni di cui
+all’articolo 2 lettera e LFus. La dichiarazione deve fare riferimento a
+documenti determinanti quali conti economici, bilanci, rapporti annuali, dichiarazioni di rinuncia o il verbale dell’assemblea generale.
+3 In caso di fusione agevolata di società di capitali (art. 23 LFus), le
+
+società partecipanti alla fusione devono produrre, in luogo dei documenti giustificativi di cui al capoverso 1 lettere c e d, gli estratti dei
+processi verbali degli organi superiori di direzione o di amministrazione relativi alla conclusione del contratto di fusione, a meno che detto
+contratto non rechi la firma di tutti i membri di tali organi. Devono
+inoltre provare che le società adempiono le condizioni di cui
+all’articolo 23 LFus, se ciò non risulta da altri documenti giustificativi.
+Art. 105b
+c. Iscrizione
+nel registro di
+commercio
+
+1 L’iscrizione della fusione deve indicare riguardo alla società assun-
+
+trice:
+a.
+
+la ditta o il nome, la sede e il numero d’identificazione delle
+società partecipanti alla fusione;
+
+b.
+
+la data del contratto di fusione e del bilancio di fusione;
+
+c.
+
+il valore complessivo degli attivi e dei passivi trasferiti;
+
+d.
+
+se del caso, le quote sociali o i diritti societari, come pure
+l’eventuale conguaglio riconosciuti ai soci della società trasferente (art. 7 LFus);
+
+e.
+
+se del caso, l’indennità (art. 8 LFus);
+
+f.
+
+se del caso, l’aumento di capitale derivante dalla fusione;
+
+g.
+
+in caso di fusione mediante combinazione, i dati necessari
+all’iscrizione della nuova società.
+
+2 L’iscrizione della fusione deve indicare riguardo alla società trasfe-
+
+rente:
+a.
+
+42
+
+la ditta o il nome, la sede e il numero d’identificazione delle
+società partecipanti alla fusione;
+
+Registro di commercio
+
+221.411
+
+b.
+
+che la società viene cancellata a seguito di fusione (art. 21
+cpv. 3 LFus).
+
+Art. 105c
+d. Momento
+delle iscrizioni
+
+Per tutte le società partecipanti, la fusione è iscritta nel giornale alla
+stessa data. Se le società partecipanti alla fusione non appartengono
+allo stesso distretto del registro, i diversi Uffici coordinano i tempi
+dell’iscrizione.
+Art. 105d
+
+e. Fusioni con
+obbligo di
+annuncio
+
+La fusione che adempie i requisiti di una concentrazione il cui annuncio è obbligatorio ai sensi dell’articolo 9 della legge del 6 ottobre
+1995109 sui cartelli può essere iscritta nel registro di commercio soltanto a condizione che siano soddisfatte le condizioni previste dalla
+legislazione sui cartelli (art. 22 cpv. 1 LFus).
+
+2. Scissione di società di capitali e società cooperative
+Art. 106
+a. Notificazione.
+Ufficio del
+registro di
+commercio
+competente
+
+1 Ognuna delle società partecipanti alla scissione deve chiedere l’iscri-
+
+zione dei fatti che la riguardano all’Ufficio del registro di commercio
+(art. 51 cpv. 1 LFus).
+2 Se le società partecipanti alla scissione non appartengono al medesi-
+
+mo distretto del registro, la verifica della scissione e di tutta la documentazione relativa compete all’Ufficio del registro di commercio
+della sede della società trasferente. Questo informa gli Uffici del
+registro di commercio della sede delle società assuntrici in merito alle
+iscrizioni da operare e trasmette loro le notificazioni che li riguardano
+e le copie autentiche dei documenti giustificativi rilevanti. La scissione
+delle società assuntrici va iscritta senza procedere ad ulteriori verifiche.
+Art. 106a
+b. Documenti
+giustificativi
+
+109
+
+1 Le società partecipanti devono corredare la domanda d’iscrizione
+
+della scissione dei seguenti documenti giustificativi:
+a.
+
+il contratto di scissione (art. 36 cpv. 1 e 37 LFus) o il progetto
+di scissione (art. 36 cpv. 2 e 37 LFus);
+
+b.
+
+le decisioni di scissione delle società partecipanti, risultanti da
+atto pubblico (art. 43 e 44 LFus);
+
+RS 251
+
+43
+
+221.411
+
+Disposizioni di complemento e d'applicazione del CO
+
+c.
+
+i rapporti di revisione delle società partecipanti (art. 40 LFus);
+
+d.
+
+se del caso, i documenti giustificativi relativi alla riduzione di
+capitale della società trasferente (art. 32 in relazione con
+art. 51 cpv. 2 LFus);
+
+e.
+
+se del caso, i documenti giustificativi relativi all’aumento di
+capitale della società assuntrice (art. 33 LFus);
+
+f.
+
+i documenti giustificativi relativi alla costituzione della società
+assuntrice (art. 34 LFus).
+
+2 In caso di scissione di piccole e medie imprese, le società partecipan-
+
+ti alla scissione possono produrre, in luogo del documento giustificativo di cui al capoverso 1 lettera c, una dichiarazione firmata almeno
+da un membro dell’organo superiore di direzione o di amministrazione
+la quale prova che tutti i soci hanno rinunciato alla stesura del rapporto
+di scissione o alla verifica e che la società adempie le condizioni di cui
+all’articolo 2 lettera e LFus. La dichiarazione deve fare riferimento a
+documenti determinanti quali conti economici, bilanci, rapporti annuali, dichiarazioni di rinuncia o il verbale dell’assemblea generale.
+Art. 106b
+c. Iscrizione
+nel registro
+di commercio.
+Divisione
+
+1 L’iscrizione della divisione deve indicare riguardo alle società assun-
+
+trici:
+a.
+
+la ditta, la sede e il numero d’identificazione delle società partecipanti alla scissione;
+
+b.
+
+la data del contratto o del progetto di scissione;
+
+c.
+
+il valore complessivo degli attivi e dei passivi trasferiti secondo l’inventario;
+
+d.
+
+le quote sociali o i diritti societari, come pure l’eventuale conguaglio riconosciuti ai soci della società trasferente (art. 37
+lett. c LFus);
+
+e.
+
+se del caso, l’aumento di capitale derivante dalla scissione;
+
+f.
+
+se del caso, i dati necessari all’iscrizione della nuova società.
+
+2 L’iscrizione della divisione deve indicare riguardo alla società trasfe-
+
+rente:
+
+44
+
+a.
+
+la ditta, la sede e il numero d’identificazione delle società partecipanti alla scissione;
+
+b.
+
+che la società viene cancellata a seguito di divisione (art. 51
+cpv. 3 LFus).
+
+221.411
+
+Registro di commercio
+
+Art. 106c
+Separazione
+
+1 Il contenuto dell’iscrizione della separazione è retto riguardo alla
+
+società assuntrice dall’articolo 106b capoverso 1.
+2 L’iscrizione relativa alla società trasferente deve indicare:
+
+a.
+
+la ditta, la sede e il numero d’identificazione delle società partecipanti alla separazione;
+
+b.
+
+se del caso, le informazioni relative alla riduzione del capitale.
+
+Art. 106d
+d. Momento
+delle iscrizioni
+
+Per tutte le società partecipanti, la scissione è iscritta nel giornale alla
+stessa data. Se le società partecipanti alla scissione non appartengono
+allo stesso distretto del registro, i diversi Uffici coordinano i tempi
+dell’iscrizione.
+Art. 106e
+
+e. Scissioni con
+obbligo di
+annuncio
+
+La scissione che adempie i requisiti di una concentrazione il cui
+annuncio è obbligatorio ai sensi dell’articolo 9 della legge del 6 ottobre 1995110 sui cartelli può essere iscritta nel registro di commercio
+soltanto a condizione che siano soddisfatte le condizioni previste dalla
+legislazione sui cartelli (art. 52 LFus).
+
+3. Trasformazione di società
+Art. 107
+a. Notificazione.
+Documenti
+giustificativi
+
+1 La società deve corredare la domanda d’iscrizione della trasforma-
+
+zione (art. 66 LFus) dei seguenti documenti giustificativi:
+a.
+
+il progetto di trasformazione (art. 59 e 60 LFus);
+
+b.
+
+il bilancio di trasformazione e, se del caso, il bilancio intermedio (art. 58 LFus);
+
+c.
+
+la decisione di trasformazione risultante da atto pubblico
+(art. 64 LFus);
+
+d.
+
+il rapporto di revisione (art. 62 LFus);
+
+e.
+
+se le circostanze lo richiedono, i documenti giustificativi relativi alla costituzione della nuova forma giuridica (art. 57
+LFus).
+
+2 In caso di trasformazione di piccole e medie imprese, l’organo supe-
+
+riore di direzione o di amministrazione può produrre, in luogo del
+documento giustificativo di cui al capoverso 1 lettera d, una dichiara110
+
+RS 251
+
+45
+
+221.411
+
+Disposizioni di complemento e d'applicazione del CO
+
+zione firmata almeno da uno dei suoi membri la quale prova che tutti i
+soci hanno rinunciato alla stesura del rapporto di trasformazione o alla
+verifica e che la società adempie le condizioni di cui all’articolo 2
+lettera e LFus. La dichiarazione deve fare riferimento a documenti
+determinanti quali conti economici, bilanci, rapporti annuali, dichiarazioni di rinuncia o il verbale dell’assemblea generale.
+Art. 107a
+b. Iscrizione
+nel registro
+di commercio
+
+L’iscrizione di una trasformazione deve indicare:
+a.
+
+la ditta o il nome della società, come pure la sua forma giuridica prima e dopo la trasformazione;
+
+b.
+
+nel caso di una persona giuridica, la data dei nuovi statuti;
+
+c.
+
+la data del progetto di trasformazione e del bilancio di trasformazione;
+
+d.
+
+il valore complessivo degli attivi e dei passivi;
+
+e.
+
+le quote sociali o i diritti societari riconosciuti ai soci;
+
+f.
+
+le altre informazioni necessarie concernenti la nuova forma
+giuridica.
+
+4. Trasferimento di patrimonio
+Art. 108
+a. Notificazione.
+Documenti
+giustificativi
+
+Il soggetto giuridico trasferente deve corredare la domanda d’iscrizione del trasferimento di patrimonio (art. 73 LFus) dei documenti
+giustificativi seguenti:
+a.
+
+il contratto di trasferimento (art. 71 LFus);
+
+b.
+
+gli estratti dei verbali degli organi superiori di direzione o di
+amministrazione dei soggetti giuridici interessati relativi alla
+conclusione del contratto di trasferimento (art. 70 cpv. 1
+LFus), a meno che il contratto di trasferimento di patrimonio
+non rechi la firma di tutti i membri di tali organi.
+
+Art. 108a
+b. Iscrizione
+nel registro
+di commercio
+
+46
+
+L’iscrizione del trasferimento di patrimonio deve indicare riguardo al
+soggetto giuridico trasferente:
+a.
+
+la ditta o il nome, la sede e il numero d’identificazione dei
+soggetti giuridici partecipanti al trasferimento di patrimonio;
+
+b.
+
+la data del contratto di trasferimento;
+
+Registro di commercio
+
+221.411
+
+c.
+
+il valore complessivo degli attivi e dei passivi trasferiti secondo l’inventario;
+
+d.
+
+l’eventuale controprestazione.
+
+Art. 108b
+c. Trasferimenti
+di patrimonio
+con obbligo di
+annuncio
+
+Il trasferimento di patrimonio che adempie i requisiti di una concentrazione il cui annuncio è obbligatorio ai sensi dell’articolo 9 della legge
+del 6 ottobre 1995111 sui cartelli può essere iscritto nel registro di
+commercio soltanto a condizione che siano soddisfatte le condizioni
+previste dalla legislazione sui cartelli (art. 52 LFus).
+
+5. Fusione e trasferimento di patrimonio di fondazioni
+Art. 109
+Fusione.
+Notificazione.
+Documenti
+giustificativi.
+Iscrizione nel
+registro di
+commercio
+
+1 L’autorità di vigilanza della fondazione trasferente deve presentare
+
+all’Ufficio del registro di commercio della sede della fondazione
+assuntrice la domanda di iscrizione della fusione (art. 83 cpv. 3 LFus),
+corredandola dei documenti giustificativi seguenti:
+a.
+
+la decisione di approvazione della fusione (art. 83 cpv. 3
+LFus);
+
+b.
+
+il contratto di fusione, se necessario risultanti da un atto pubblico (art. 79 LFus);
+
+c.
+
+i bilanci di fusione delle fondazioni trasferenti e, se del caso, i
+bilanci intermedi (art. 80 LFus);
+
+d.
+
+il rapporto di revisione (art. 81 LFus);
+
+e.
+
+in caso di fusione mediante combinazione, i documenti giustificativi relativi alla costituzione della nuova fondazione.
+
+2 In caso di fusione di fondazioni di famiglia e di fondazioni ecclesia-
+
+stiche, in luogo della decisione dell’autorità di vigilanza la fondazione
+assuntrice deve produrre le decisioni di fusione degli organi superiori
+delle fondazioni partecipanti (art. 84 cpv. 1 LFus).
+3 L’articolo 105b si applica per analogia all’iscrizione nel registro di
+commercio. L’iscrizione menziona inoltre la data della decisione
+dell’autorità di vigilanza che approva la fusione.
+
+111
+
+RS 251
+
+47
+
+221.411
+
+Disposizioni di complemento e d'applicazione del CO
+
+Art. 109a
+Trasferimento
+di patrimonio.
+Notificazione.
+Documenti
+giustificativi.
+Iscrizione nel
+registro di
+commercio
+
+1 L’autorità di vigilanza della fondazione trasferente deve corredare la
+
+domanda d’iscrizione del trasferimento di patrimonio (art. 87 cpv. 3
+LFus) dei documenti giustificativi seguenti:
+a.
+
+la decisione d’approvazione del trasferimento di patrimonio;
+
+b.
+
+il contratto di trasferimento.
+
+2 In caso di trasferimento del patrimonio di fondazioni di famiglia e di
+
+fondazioni ecclesiastiche, in luogo della decisione dell’autorità di
+vigilanza la fondazione trasferente deve produrre gli estratti dei verbali
+degli organi superiori di direzione o di amministrazione dei soggetti
+giuridici partecipanti relativi alla conclusione del contratto di trasferimento.
+3 L’articolo 108a si applica per analogia all’iscrizione del trasferimento di patrimonio nel registro di commercio. L’iscrizione menziona
+inoltre la data della decisione dell’autorità di vigilanza che approva il
+trasferimento di patrimonio.
+
+6. Fusione, trasformazione e trasferimento di patrimonio
+di istituti di previdenza
+Art. 109b
+Fusione.
+Notificazione.
+Documenti
+giustificativi.
+Iscrizione nel
+registro di
+commercio
+
+1 L’autorità
+
+di vigilanza dell’istituto di previdenza trasferente deve
+inoltrare all’Ufficio del registro di commercio della sede dell’istituto
+di previdenza assuntore la domanda di iscrizione della fusione (art. 95
+cpv. 4 LFus), corredandola dei documenti giustificativi seguenti:
+a.
+
+il contratto di fusione (art. 90 LFus);
+
+b.
+
+i bilanci di fusione degli istituti di previdenza trasferenti e, se
+del caso, i bilanci intermedi (art. 89 LFus);
+
+c.
+
+i rapporti di revisione degli istituti di previdenza partecipanti
+(art. 92 LFus);
+
+d.
+
+le decisioni di fusione degli istituti di previdenza partecipanti
+(art. 94 LFus);
+
+e.
+
+la decisione di approvazione della fusione ad opera dell’autorità di vigilanza (art. 95 cpv. 3 LFus);
+
+f.
+
+in caso di fusione mediante combinazione, i documenti giustificativi relativi alla costituzione della nuova società.
+
+2 L’articolo 105b si applica per analogia all’iscrizione nel registro di
+commercio. L’iscrizione menziona inoltre la data della decisione
+dell’autorità di vigilanza che approva la fusione.
+
+48
+
+221.411
+
+Registro di commercio
+
+Art. 109c
+Trasformazione.
+Notificazione.
+Documenti
+giustificativi.
+Iscrizione nel
+registro di
+commercio
+
+1 L’articolo 107 si applica per analogia alla domanda d’iscrizione della
+
+trasformazione di un istituto di previdenza ed ai documenti giustificativi. La domanda va inoltre corredata della decisione dell’autorità di
+vigilanza che approva la trasformazione.
+2 L’articolo 107a si applica per analogia all’iscrizione nel registro di
+commercio. L’iscrizione menziona inoltre la data della decisione
+dell’autorità di vigilanza che approva la trasformazione.
+
+Art. 109d
+Trasferimento
+di patrimonio.
+Notificazione.
+Documenti
+giustificativi.
+Iscrizione nel
+registro di
+commercio
+
+1 L’articolo 108 si applica per analogia alla domanda d’iscrizione del
+
+trasferimento di patrimonio di un istituto di previdenza e ai documenti
+giustificativi. La domanda va inoltre corredata della decisione
+dell’autorità di vigilanza che approva il trasferimento di patrimonio.
+2 L’articolo 108a si applica per analogia all’iscrizione nel registro di
+commercio. L’iscrizione menziona inoltre la data della decisione
+dell’autorità di vigilanza che approva il trasferimento di patrimonio.
+
+7. Fusione, trasformazione e trasferimento di patrimonio
+di istituti di diritto pubblico
+Art. 109e
+Notificazione.
+Documenti
+giustificativi.
+Iscrizione nel
+registro di
+commercio
+
+1 Le disposizioni della presente ordinanza si applicano per analogia
+
+alla fusione di soggetti giuridici di diritto privato con istituti di diritto
+pubblico, alla trasformazione di tali istituti in soggetti giuridici di
+diritto privato e a qualsiasi trasferimento di patrimonio cui partecipa
+un istituto di diritto pubblico.
+2 L’istituto di diritto pubblico deve allegare alla domanda d’iscrizione
+
+della fusione, della trasformazione e del trasferimento di patrimonio
+all’Ufficio del registro di commercio:
+a.
+
+i documenti giustificativi prescritti per la fusione, la trasformazione o il trasferimento di patrimonio, in quanto essi siano richiesti in virtù d’un’applicazione per analogia della legge
+sulla fusione (art. 100 cpv. 1 LFus);
+
+b.
+
+l’inventario (art. 100 cpv. 2 LFus);
+
+c.
+
+la decisione o le altre basi legali di diritto pubblico su cui poggia la fusione, la trasformazione o il trasferimento di patrimonio (art. 100 cpv. 3 LFus).
+
+3 L’iscrizione fa riferimento all’inventario, come pure alla decisione o
+
+alle altre basi legali.
+
+49
+
+221.411
+
+Disposizioni di complemento e d'applicazione del CO
+
+8. Fusione transfrontaliera
+Art. 110
+Notificazione.
+Documenti
+giustificativi.
+Iscrizione nel
+registro di
+commercio
+
+1 La domanda d’iscrizione di una fusione con una società svizzera
+
+(art. 163a LDIP112) va corredata, oltre che dei documenti giustificativi
+di cui all’articolo 105a, dei documenti seguenti:
+a.
+
+un documento che attesti l’esistenza legale all’estero della
+società trasferente;
+
+b.
+
+un attestato emesso dalla competente autorità straniera in ordine all’ammissibilità della fusione transfrontaliera secondo il
+diritto straniero;
+
+c.
+
+la prova che le società partecipanti alla fusione sono compatibili.
+
+2 In caso di fusione con una società straniera, la domanda di cancella-
+
+zione della società trasferente (art. 163b LDIP) va corredata, oltre che
+dei documenti di cui all’articolo 105a, dei documenti seguenti:
+a.
+
+un documento che attesti l’esistenza legale della società assuntrice all’estero;
+
+b.
+
+un attestato emesso dalla competente autorità straniera in ordine all’ammissibilità della fusione transfrontaliera secondo il
+diritto straniero;
+
+c.
+
+il rapporto, la prova e l’attestato di cui all’articolo 164 LDIP.
+
+3 L’iscrizione nel registro di commercio è retta dagli articoli 105b e
+
+105d. L’iscrizione indica inoltre che si tratta di una fusione transfrontaliera secondo la legge federale sul diritto internazionale privato.
+
+9. Scissione e trasferimento di patrimonio transfrontalieri
+Art. 110a
+Gli articoli 106–106e, 108–108b e 110 si applicano per analogia alla
+scissione e al trasferimento di patrimonio transfrontalieri.
+
+112
+
+50
+
+RS 291
+
+Registro di commercio
+
+221.411
+
+10. Esame da parte delle autorità del registro di commercio
+Art. 111
+1 Le autorità del registro di commercio esaminano le scissioni, le tras-
+
+formazioni e i trasferimenti di patrimonio conformemente all’articolo 21.
+2 In caso di scissione e di trasferimento di patrimonio, l’Ufficio del
+
+registro di commercio si rifiuta di operare l’iscrizione in particolare se
+è manifesto che i beni interessati non sono liberamente trasferibili.
+
+VIII.113 Numero di identificazione
+Art. 111a
+a. Principio
+
+Alle ditte individuali, alle società in nome collettivo, alle società in
+accomandita, alle società di capitali, alle società cooperative, alle
+associazioni, alle fondazioni e agli istituti di diritto pubblico iscritti nel
+registro di commercio è assegnato un numero di identificazione. Lo
+stesso vale per le succursali.
+Art. 111b
+
+b. Immutabilità
+
+1 In
+
+caso di fusione mediante incorporazione, il soggetto giuridico
+assuntore conserva il suo numero di identificazione. In caso di fusione
+mediante combinazione, al soggetto giuridico sorto dalla fusione è
+assegnato un nuovo numero di identificazione.
+
+2 In
+
+caso di scissione, le società assuntrici conservano i rispettivi
+numeri di identificazione. Lo stesso vale per la società trasferente in
+caso di separazione. Se dalla scissione nasce una nuova società, le
+viene assegnato un nuovo numero di identificazione.
+
+3 Se una società in nome collettivo o in accomandita continua l’attività
+
+come ditta individuale ai sensi dell’articolo 579 CO, il numero di
+identificazione resta invariato.
+4 I numeri di identificazione di soggetti giuridici cancellati non posso-
+
+no essere assegnati ad altri soggetti. Se il soggetto giuridico viene
+nuovamente iscritto nel registro di commercio, gli è assegnato il vecchio numero di identificazione.
+
+113
+
+Tit. originario avanti l’art. 110. Abrogato dal n. I del DCF del 6 mag. 1970
+(RU 1970 733). Nuovo testo giusta il n. I dell’O del 21 apr. 2004, in vigore dal
+1° lug. 2004 (RU 2004 2669).
+
+51
+
+221.411
+
+Disposizioni di complemento e d'applicazione del CO
+
+IX.114 Procure non commerciali e rappresentanti di
+indivisioni
+Art. 112
 Procura non
 commerciale
 a. Iscrizione
 
 1 Chi vuol nominare un procuratore (art. 458 cpv. 3 CO) per affari non
 
-soggetti all’iscrizione deve notificare all’ufficio del registro, per iscrizione, il conferimento della procura.99
-2 L’iscrizione deve indicare il nome del mandante e quello del procura-
+soggetti all’iscrizione deve notificare all’ufficio del registro, per iscrizione, il conferimento della procura.
+2 L’iscrizione deve indicare il nome del mandante e quello del procu-
 
-tore (art. 40100). Essa dev’essere sottoscritta dal mandante. Il procuratore deve aggiungere al nome del mandante la propria firma autografa con un’aggiunta che indichi la procura.
-Art. 106
+ratore (art. 40). Essa dev’essere sottoscritta dal mandante. Il procuratore deve aggiungere al nome del mandante la propria firma autografa
+con un’aggiunta che indichi la procura.
+Art. 112a
 b. Cancellazione
 d’ufficio
 
 L’iscrizione delle procure non commerciali è cancellata d’ufficio:
-1.
+a.
 
 quando il mandante cade in fallimento; la cancellazione è fatta
-non appena l’ufficiale ha notizia della dichiarazione di fallimento;
+non appena l’ufficio del registro di commercio ha notizia della
+dichiarazione di fallimento;
 
-2.
+b.
 
-dopo un anno dalla morte del mandante, ove gli eredi non
+dopo un anno dalla morte del mandante, qualora gli eredi non
 abbiano potuto essere diffidati a chiedere la cancellazione;
 
-3.
+c.
 
-nel caso di morte del procuratore, quando il mandante non
-possa essere diffidato a chiedere la cancellazione.
+nel caso di morte del procuratore, quando il mandante non possa essere diffidato a chiedere la cancellazione.
 
-Art. 107
+Art. 112b
 Rappresentanti
 d’indivisioni
 a. Iscrizione
 
-1 Se
+1 Se il capo dell’indivisione deve essere iscritto nel registro di com-
 
-il capo dell’indivisione deve essere iscritto nel registro di
-commercio (art. 341 cpv. 3 CC101) , egli è tenuto a fare la notificazione
-per l’iscrizione.
-
+mercio (art. 341 cpv. 3 CC115), egli è tenuto a fare la notificazione per
+l’iscrizione.
 2 L’iscrizione deve indicare la denominazione dell’indivisione, la data
 
 della sua costituzione, la sua sede, come pure il nome, la professione,
@@ -2922,43 +3779,40 @@ il luogo d’origine e il domicilio del capo dell’indivisione.
 3 Alla notificazione per l’iscrizione va unito un estratto certificato con-
 
 forme del contratto d’indivisione; l’estratto deve ragguagliare sulle
+persone che compongono l’indivisione, sul suo capo e sull’esclusione
+degli altri partecipanti dalla facoltà di rappresentanza.
 
-98
-99
+114
+115
 
+52
+
+Introdotto dal n. I dell’O del 21 apr. 2004, in vigore dal 1° lug. 2004 (RU 2004 2669).
 RS 210
-Nuovo testo giusta il n. I dell’O del 15 nov. 1989, in vigore dal 1° gen. 1990
-(RU 1989 2380).
-100 RU 53 692
-101 RS 210
-
-40
 
 Registro di commercio
 
 221.411
 
-persone che compongono l’indivisione, sul suo capo e sulla esclusione
-degli altri partecipanti dalla facoltà di rappresentanza.
-Art. 108
+Art. 112c
 b. Pubblicazione
 
 1 Le iscrizioni relative ai rappresentanti d’indivisioni devono essere
 
 pubblicate nei fogli che sono designati dai Cantoni.
-2 Se all’uopo è designato il Foglio ufficiale svizzero di commercio, la
+2 Se
 
-pubblicazione è fatta mediante pagamento di una tassa speciale.
-Art. 109
+come organo di pubblicazione è designato il Foglio ufficiale
+svizzero di commercio, la pubblicazione è fatta mediante pagamento di
+una tassa speciale.
+Art. 112d
+
 c. Cancellazione
 d’ufficio
 
-L’iscrizione dev’essere cancellata d’ufficio ove la facoltà di rappresentanza del capo sia estinta o l’indivisione sia sciolta.
+L’iscrizione dev’essere cancellata d’ufficio qualora la facoltà di rappresentanza del capo sia estinta o l’indivisione sia sciolta.
 
-VIII. Regime dei beni matrimoniali
-Art. 110 a 112102
-
-IX. Ufficio federale del registro di commercio
+X.116 Ufficio federale del registro di commercio
 Art. 113
 Pubblicazione
 delle iscrizioni
@@ -2979,44 +3833,42 @@ delle iscrizioni
 all’Ufficio
 federale
 
-1 L’ufficiale
+1 L’ufficiale deve trasmettere all’Ufficio federale del registro di com-
 
-deve trasmettere all’Ufficio federale del registro di
-commercio, al più tardi il giorno successivo a quello dell’iscrizione,
-una copia della stessa da lui sottoscritta: l’Ufficio federale del registro
-di commercio può autorizzare la trasmissione elettronica di tali dati.103
-
+mercio, al più tardi il giorno successivo a quello dell’iscrizione, una
+copia della stessa da lui sottoscritta: l’Ufficio federale del registro di
+commercio può autorizzare la trasmissione elettronica di tali dati.117
 2 Se si tratta di modificazioni o di cancellazioni, egli indica in tutti i
 
 casi, con concisione, la natura dell’impresa o, per le persone giuridiche, il loro scopo, a meno che la ditta sociale non dia di ciò ragguaglio.
-
-102
-103
-
-Abrogati dal n. I del DCF del 6 mag. 1970 (RU 1970 733).
-Nuovo testo giusta il n. I dell’O del 9 giu. 1992 (RU 1992 1213).
-
-41
-
-221.411
-
-Disposizioni di complemento e d'applicazione del CO
-
 Art. 115
 Approvazione
 delle iscrizioni
 da parte dell’Ufficio federale
 
+116
+117
+
 1 L’Ufficio federale esamina le iscrizioni e, trovatele conformi alle
 
 prescrizioni, ne ordina la pubblicazione se tutti i requisiti di questa
 sono adempiti.
+
+Originario n. IX.
+Nuovo testo giusta il n. I dell’O del 9 giu. 1992 (RU 1992 1213).
+
+53
+
+221.411
+
+Disposizioni di complemento e d'applicazione del CO
+
 2 Ogni iscrizione che dev’essere comunicata all’Ufficio federale non
 
 ha effetto che alla condizione d’essere approvata da esso Ufficio.
 Prima di questa approvazione, non può essere rilasciato alcun estratto
 del registro di commercio.
-Art. 116104
+Art. 116118
 Forma della
 pubblicazione
 
@@ -3062,9 +3914,13 @@ Registro centrale
 Art. 119
 le di tutte le ditte di persone giuridiche iscritte nel registro svizzero di
 commercio.
-104
+2 Per le fondazioni, esso tiene un registro speciale ordinato per Can-
 
-42
+tone.
+
+118
+
+54
 
 Nei testi tedesco e francese questo articolo consta d’un unico capoverso.
 
@@ -3072,9 +3928,6 @@ Registro di commercio
 
 221.411
 
-2 Per le fondazioni, esso tiene un registro speciale ordinato per Canto-
-
-ne.
 3 Il Dipartimento federale di giustizia e polizia può disporre che al
 
 registro centrale sia data una maggior estensione, ove se ne riveli il
@@ -3093,37 +3946,38 @@ commercio
 il Foglio ufficiale svizzero di commercio.
 2 Gli ufficiali ne conservano accuratamente la collezione e la fanno
 
-rilegare.105
+rilegare.119
 
-X. Disposizioni finali
-Art. 121–125106
+XI.120 Disposizioni finali
+Art. 121–125121
 Art. 126
 Entrata in vigore
 
 1 La presente ordinanza entra in vigore il 1° luglio 1937.
-2A
+2 A contare da questo giorno, sono abrogati il regolamento del 6 mag-
 
-contare da questo giorno, sono abrogati il regolamento del
-6 maggio 1890107 e le ordinanze completive I del 27 dicembre 1910108
-e II del 16 dicembre 1918109.
+gio 1890122 e le ordinanze completive I del 27 dicembre 1910123 e II
+del 16 dicembre 1918124.
 
-105
-106
-107
-108
-109
+119
+120
+121
+122
+123
+124
 
 Nuovo testo giusta il n. I dell’O del 15 nov. 1989, in vigore dal 1° gen. 1990
 (RU 1989 2380).
+Originario n. X.
 Abrogati dal n. I del DCF del 6 mag. 1970 (RU 1970 733).
 [RU 11 492]
 [RU 27 33]
 [RU 34 1444]
 
-43
+55
 
 221.411
 
-44
+56
 
 Disposizioni di complemento e d'applicazione del CO
