@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665"
 title: "Ordinanza del 26 ottobre 1995 sulle aliquote dei contributi all'esportazione dei prodotti agricoli di base"
 lang: "it"
-version: "2004-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665/20040401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4665_4665_4665-20040401-it-pdf-a.pdf"
+version: "2004-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665/20041001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4665_4665_4665-20041001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ dei prodotti agricoli di base
 
 632.111.723.1
 
-del 26 ottobre 1995 (Stato 30 marzo 2004)
+del 26 ottobre 1995 (Stato 5 ottobre 2004)
 
 Il Dipartimento federale delle finanze,
 visto l’articolo 3 dell’ordinanza del 18 ottobre 19951
@@ -46,15 +46,32 @@ ex
 2010/2090
 3020
 
-23.60
-24.80b
-216.70b
+23.40
+23.40b
+204.—b
 
+ex 0402. 1000
 ex
+2111/2119
+ex
+2111/2119
+ex
+2120
+ex
+9110/9910
+ex
+9110/9910
+
+346.90
+415.—
+409.60c
+682.90
+143.70
+141.80c
 
 0408. 1110/1190
 1910/1990
-9110/9190
+0408. 9110/9190
 ex
 9910/9990
 
@@ -63,35 +80,29 @@ ex
 156.73
 43.23
 
-ex 0402. 1000
-
-342.30
-
-ex
-ex
-ex
-ex
-ex
-
-396.60
-389.40c
-618.90
-137.30
-134.80c
-
 1101. 0029
 
-90.20
+91.10
 
 1102. 1029
 
-90.20
+91.10
 
 1103. 1199
 1919
 
-90.20
-90.20
+91.10
+91.10
+
+ex 0405. 1011/1019
+ex
+1091/1099
+ex
+9010/9090
+
+1115.10
+769.10
+809.70
 
 ex 1104. 1919
 ex
@@ -101,23 +112,10 @@ ex
 ex
 3089
 
-90.20
-90.20
-88.90e
-58.70f
-
-2111/2119
-2111/2119
-2120
-9110/9910
-9110/9910
-
-ex
-ex 0405. 1011/1019
-ex
-1091/1099
-ex
-9010/9090
+91.10
+91.10
+87.80e
+58.20f
 
 a
 b
@@ -127,9 +125,9 @@ d
 e
 f
 
-1077.80
-729.80
-765.—
+ex
+
+ex
 
 RS 632.10 annesso
 Per la fabbricazione di gelati commestibili:
@@ -141,15 +139,15 @@ Per le merci della voce 1904.10 di tariffa
 Per le altre merci dei capitoli 15–22
 
 Aliquota
-8.40
-65.70
+7.70
+59.—
 1.05
 
 RU 1995 4665
 1
 RS 632.111.723
 2
-Nuovo testo giusta il n. I dell’O del DFF del 17 mar. 2004 (RU 2004 1589).
+Nuovo testo giusta il n. I dell’O del DFF del 27 set. 2004 (RU 2004 4267).
 
 1
 
@@ -158,7 +156,7 @@ Nuovo testo giusta il n. I dell’O del DFF del 17 mar. 2004 (RU 2004 1589).
 Tariffa doganale svizzera
 
 Voce di tariffa
-delle doganea
+delle dogane
 
 g
 h
@@ -171,9 +169,9 @@ Fr.
 1200
 9999
 
-47.47g
-47.47g
-47.24g
+49.49g
+49.49g
+49.25g
 
 1702. 1100/1900
 1100/1900
@@ -191,7 +189,12 @@ Fr.
 14.65g
 15.95g, h
 18.89g
+
+Voce di tariffa
+delle dogane
+
 —.—
+
 15.40g
 61.61g
 18.89g
@@ -200,9 +203,6 @@ Fr.
 61.61g
 53.55g
 42.90g
-
-Voce di tariffa
-delle dogane
 
 Aliquota per 100 kg
 peso effettivo
@@ -224,13 +224,13 @@ Fr.
 18.89g
 53.55g
 11.—g
-47.47g
-25.96g
+49.49g
+29.98g
 18.89g
 18.89g
 53.55g
-32.29g
-16.28g
+33.83g
+17.82g
 11.—g
 11.—g
 

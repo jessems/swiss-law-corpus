@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665"
 title: "Verordnung vom 26. Oktober 1995 über die Ausfuhrbeitragsansätze für landwirtschaftliche Grundstoffe"
 lang: "de"
-version: "2004-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665/20040401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4665_4665_4665-20040401-de-pdf-a.pdf"
+version: "2004-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4665_4665_4665/20041001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4665_4665_4665-20041001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ für landwirtschaftliche Grundstoffe
 
 632.111.723.1
 
-vom 26. Oktober 1995 (Stand am 30. März 2004)
+vom 26. Oktober 1995 (Stand am 5. Oktober 2004)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf Artikel 3 der Verordnung vom 18. Oktober 19951
@@ -37,9 +37,9 @@ ex
 2010/2090
 3020
 
-23.60
-24.80b
-216.70b
+23.40
+23.40b
+204.—b
 
 ex 0402. 1000
 ex
@@ -53,12 +53,30 @@ ex
 ex
 9110/9910
 
-342.30
-396.60
-389.40c
-618.90
-137.30
-134.80c
+346.90
+415.—
+409.60c
+682.90
+143.70
+141.80c
+
+ex 0405. 1011/1019
+ex
+1091/1099
+ex
+9010/9090
+
+a
+b
+
+c
+d
+e
+f
+
+1115.10
+769.10
+809.70
 
 Zolltarifnummer
 
@@ -79,17 +97,17 @@ ex
 
 1101. 0029
 
-90.20
+91.10
 
 1102. 1029
 
-90.20
+91.10
 
 1103. 1199
 1919
 
-90.20
-90.20
+91.10
+91.10
 
 ex 1104. 1919
 ex
@@ -99,31 +117,14 @@ ex
 ex
 3089
 
-90.20
-90.20
-88.90e
-58.70f
+91.10
+91.10
+87.80e
+58.20f
 
 ex
 
 ex
-ex 0405. 1011/1019
-ex
-1091/1099
-ex
-9010/9090
-
-a
-b
-
-c
-d
-e
-f
-
-1077.80
-729.80
-765.—
 
 SR 632.10 Anhang
 Zur Herstellung von Speiseeis:
@@ -135,15 +136,15 @@ Für Waren der Tarif-Nr. 1904.10
 Für andere Waren der Kap. 15–22
 
 Ansatz
-8.40
-65.70
+7.70
+59.—
 1.05
 
 AS 1995 4665
 1
 SR 632.111.723
 2
-Fassung gemäss Ziff. I der V des EFD vom 17. März 2004 (AS 2004 1589).
+Fassung gemäss Ziff. I der V des EFD vom 27. Sept. 2004 (AS 2004 4267).
 
 1
 
@@ -164,9 +165,9 @@ Fr.
 1200
 9999
 
-47.47g
-47.47g
-47.24g
+49.49g
+49.49g
+49.25g
 
 1702. 1100/1900
 1100/1900
@@ -182,7 +183,7 @@ Fr.
 4029
 
 14.65g
-15.95g, h
+15.95g,h
 18.89g
 —.—
 15.40g
@@ -216,13 +217,13 @@ Fr.
 18.89g
 53.55g
 11.—g
-47.47g
-25.96g
+49.49g
+29.98g
 18.89g
 18.89g
 53.55g
-32.29g
-16.28g
+33.83g
+17.82g
 11.—g
 11.—g
 
@@ -245,8 +246,7 @@ Art. 2
 Beitragsansätze bei unterschiedlichem Milchfettgehalt
 
 Weist die bei Frischrahm, Vollmilchpulver, Rahmpulver, Kondensmilch oder Butter
-verwendete Qualität einen Milchfettgehalt auf, der von den unter Artikel 1 genannten Gehaltsangaben um mehr als 1 Prozent abweicht, so werden die Ausfuhrbeitragsansätze im Verhältnis der Differenz des Milchfettgehaltes, bezogen auf den
-In- und Auslandpreis, angepasst.
+verwendete Qualität einen Milchfettgehalt auf, der von den unter Artikel 1 genannten Gehaltsangaben um mehr als 1 Prozent abweicht, so werden die Ausfuhrbeitragsansätze im Verhältnis der Differenz des Milchfettgehaltes, bezogen auf den Inund Auslandpreis, angepasst.
 Art. 3
 
 Aufhebung bisherigen Rechts
