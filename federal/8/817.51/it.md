@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/1759_1759_1759"
 title: "Ordinanza del 1° marzo 1995 concernente gli emolumenti per il controllo delle derrate alimentari (OEDerr)"
 short: "OEDerr"
 lang: "it"
-version: "2002-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1759_1759_1759/20020501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1759_1759_1759-20020501-it-pdf-a.pdf"
+version: "2004-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1759_1759_1759/20040501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1759_1759_1759-20040501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ delle derrate alimentari
 817.51
 
 (OEDerr)
-del 1° marzo 1995 (Stato 30 aprile 2002)
+del 1° marzo 1995 (Stato 2 marzo 2004)
 
 Il Consiglio federale svizzero,
 visto l’articolo 45 capoverso 3 della legge del 9 ottobre 19921 sulle derrate
@@ -41,10 +41,8 @@ Campo d’applicazione
 
 delle competenti autorità federali.
 2 Le disposizioni della sezione 3 disciplinano la riscossione di emolumenti da parte
-
 dei Cantoni.
 3 La presente ordinanza non si applica alla riscossione di emolumenti per il controllo
-
 degli animali da macello e delle carni.
 
 Sezione 2: Emolumenti riscossi dalle autorità federali
@@ -64,10 +62,9 @@ RS 817.0
 1
 
 817.51
-
-Polizia delle derrate alimentari e degli oggetti d’uso e consumo
-
 Art. 4
+
+Polizia delle derrate alimentari e degli oggetti d'uso e consumo
 
 Esenzione dagli emolumenti
 
@@ -78,13 +75,13 @@ Art. 5
 
 Determinazione degli emolumenti
 
-1 Gli emolumenti per controlli e prestazioni sono determinati secondo le aliquote ri-
+1 Gli emolumenti per controlli e prestazioni sono determinati secondo le aliquote
 
-prodotte nell’allegato. Per principio essi sono calcolati, entro i limiti dell’aliquota, in
-funzione del lavoro richiesto, del grado di difficoltà e dell’importanza del controllo
-o della prestazione.
-2 Gli emolumenti per i controlli e le prestazioni per i quali non è stata fissata un’aliquota sono calcolati in funzione del tempo impiegato. Quest’ultimo non è conteggiato se è inferiore a un’ora. La tariffa non deve superare 300 franchi all’ora.
+riprodotte nell’allegato. Per principio essi sono calcolati, entro i limiti dell’aliquota,
+in funzione del lavoro richiesto, del grado di difficoltà e dell’importanza del controllo o della prestazione.
+2 Gli emolumenti per i controlli e le prestazioni per i quali non è stata fissata un’ali-
 
+quota sono calcolati in funzione del tempo impiegato. Quest’ultimo non è conteggiato se è inferiore a un’ora. La tariffa non deve superare 300 franchi all’ora.
 Art. 6
 
 Supplemento
@@ -117,39 +114,47 @@ le spese di viaggio e di trasporto;
 
 e.
 
-le spese relative a lavori che l’Ufficio federale affida a terzi.
+le spese relative a lavori che l’Ufficio federale della sanità pubblica affida a
+terzi.
 
 Art. 8
 
 Preventivo
 
-Per controlli o prestazioni onerosi, l’assoggettato è informato anticipatamente in merito all’ammontare presumibile degli emolumenti e disborsi.
-Art. 9
+Per controlli o prestazioni onerosi, l’assoggettato è informato anticipatamente in
+merito all’ammontare presumibile degli emolumenti e disborsi.
 
-Anticipazione
-
-Le autorità federali possono esigere dall’assoggettato una congrua anticipazione allorché circostanze particolari lo giustifichino (ad es. domicilio all’estero, arretrati
-ecc.).
 2
 
 2
 
-RS 172.32
+[RU 1973 1559, 1989 50, 1996 518 art. 72 n. 2. RU 1996 1651 art. 21 lett. b]. Vedi ora
+l’O 12 dic. 1996 sulle diarie e indennità dei membri delle commissioni extraparlamentari
+(RS 172.311).
 
 Emolumenti per il controllo delle derrate alimentari
 
-Art. 10
+Art. 9
 
 817.51
+
+Anticipazione
+
+Le autorità federali possono esigere dall’assoggettato una congrua anticipazione
+allorché circostanze particolari lo giustifichino (ad es. domicilio all’estero, arretrati
+ecc.).
+Art. 10
 
 Decisioni, rimedi giuridici
 
 1 Le autorità federali per principio decidono in merito agli emolumenti non appena
 
 siano stati effettuati i controlli o fornite le prestazioni.
-2 La decisione può essere impugnata con ricorso all’autorità di vigilanza entro 30
+2 La
 
-giorni dalla sua notificazione. Sono applicabili le disposizioni della procedura amministrativa federale.
+decisione può essere impugnata con ricorso all’autorità di vigilanza entro
+30 giorni dalla sua notificazione. Sono applicabili le disposizioni della procedura
+amministrativa federale.
 Art. 11
 
 Esigibilità
@@ -185,6 +190,7 @@ Prescrizione
 
 gibilità.
 2 La prescrizione è interrotta da qualsiasi atto amministrativo inteso a far valere il
+
 credito presso l’assoggettato.
 
 Sezione 3: Emolumenti riscossi dai Cantoni
@@ -192,6 +198,13 @@ Art. 15
 1 Per i controlli che hanno provocato contestazioni, i Cantoni possono riscuotere
 
 emolumenti fissati entro i limiti delle seguenti aliquote:
+
+3
+
+817.51
+
+Polizia delle derrate alimentari e degli oggetti d'uso e consumo
+
 a.
 
 per il prelievo di campioni: al massimo 200 franchi per ogni prelievo;
@@ -207,14 +220,8 @@ per l’analisi di campioni: al massimo 6000 franchi per ogni campione.
 2 Per determinare un emolumento occorre tener conto del tempo necessario, dell’ap-
 
 parecchiatura e del materiale utilizzati.
-
-3
-
-817.51
-
-Polizia delle derrate alimentari e degli oggetti d’uso e consumo
-
 3 Per le prestazioni speciali e per i controlli che non sono effettuati d’ufficio e
+
 richiedono un dispendio di mezzi o di lavoro che oltrepassa l’abituale attività di
 controllo, gli emolumenti sono calcolati in funzione del tempo necessario. La tariffa
 oraria è disciplinata dal diritto cantonale. ...3.
@@ -283,8 +290,7 @@ sulle derrate alimentari del 1° marzo 19956 (ODerr)
 
 Valutazione, determinazione della denominazione specifica e
 ammissione
-1.2 Autorizzazione per un test di mercato secondo l’articolo 4
-ODerr
+1.2 Autorizzazione per un test di mercato secondo l’articolo 4 ODerr
 
 200-2000
 
@@ -319,27 +325,32 @@ del 26 giugno 19958 concernente i funghi commestibili
 
 200-2000
 
+1.9 Autorizzazioni secondo l’articolo 2 dell’ordinanza del DFI
+del 27 marzo 20029 concernente le procedure e i trattamenti
+enologici ammessi
+
+200-2000
+
 5
 6
 7
 8
+9
 
-Aggiornato secondo il n. II dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
-(RU 2002 679).
+Aggiornato giusta il n. I dell’O del 27 mar. 2002 (RU 2002 679) e del 15 dic. 2003,
+in vigore dal 1° mag. 2004 (RU 2004 1115).
 RS 817.02
 RS 817.021.55
 RS 817.022.291
+RS 817.022.361
 
 5
 
 817.51
 
-Polizia delle derrate alimentari e degli oggetti d’uso e consumo
-
-1.9 Autorizzazioni secondo l’articolo 2 dell’ordinanza del DFI
-del 27 marzo 20029 concernente le procedure e i trattamenti
-enologici ammessi
 2
+
+Polizia delle derrate alimentari e degli oggetti d'uso e consumo
 
 Additivi
 
@@ -387,11 +398,9 @@ in quantità non inoffensive per la salute dei bambini
 Autorizzazione per i prodotti giusta l’articolo 16 capoverso 1
 dell’ordinanza sul tabacco del 1° marzo 199511
 
-9
 10
 11
 
-RS 817.022.361
 RS 817.04
 RS 817.06
 

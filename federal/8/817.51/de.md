@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/1759_1759_1759"
 title: "Verordnung vom 1. März 1995 über die Gebühren für die Lebensmittelkontrolle (VGLek)"
 short: "VGLek"
 lang: "de"
-version: "2002-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1759_1759_1759/20020501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1759_1759_1759-20020501-de-pdf-a.pdf"
+version: "2004-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1759_1759_1759/20040501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1759_1759_1759-20040501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 817.51
 
 (VGLek)
-vom 1. März 1995 (Stand am 30. April 2002)
+vom 1. März 1995 (Stand am 2. März 2004)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 45 Absatz 3 des Lebensmittelgesetzes1,
@@ -66,10 +66,9 @@ SR 817.0
 1
 
 817.51
+Art. 5
 
 Lebensmittelpolizei und Gebrauchsgegenstände
-
-Art. 5
 
 Gebührenbemessung
 
@@ -94,7 +93,8 @@ Auslagen
 Als Auslagen gelten die Kosten, die für die einzelnen Kontrollen oder Dienstleistungen zusätzlich anfallen, namentlich:
 a.
 
-Honorare nach der Verordnung vom 1. Oktober 19732 über Entschädigungen für Kommissionsmitglieder, Experten und Beauftragte;
+Honorare nach der Verordnung vom 1. Oktober 19732 über Entschädigungen
+für Kommissionsmitglieder, Experten und Beauftragte;
 
 b.
 
@@ -112,7 +112,8 @@ Reise- und Transportkosten;
 
 e.
 
-Kosten für Arbeiten, welche das Bundesamt durch Dritte ausführen lässt.
+Kosten für Arbeiten, welche das Bundesamt für Gesundheit durch Dritte
+ausführen lässt.
 
 Art. 8
 
@@ -127,24 +128,26 @@ Vorschuss
 Die Bundesbehörden können von den Gebührenpflichtigen in begründeten Fällen
 (z. B. Wohnsitz im Ausland, Zahlungsrückstände) einen angemessenen Vorschuss
 verlangen.
+
+2
+
+2
+
+[AS 1973 1559, 1989 50, 1996 518 Art. 72 Ziff. 2. AS 1996 1651 Art. 21 Bst. b]. Heute:
+die V des EFD vom 12. Dez. 1996 über die Taggelder und Vergütungen der Mitglieder
+ausserparlamentarischer Kommissionen (SR 172.311).
+
+Gebühren für die Lebensmittelkontrolle
+
 Art. 10
+
+817.51
 
 Gebührenverfügungen, Rechtsmittel
 
 1 Die Bundesbehörden verfügen die Gebühren in der Regel unmittelbar nachdem sie
 
 die Kontrollen durchgeführt oder die Dienstleistungen erbracht haben.
-
-2
-
-2
-
-SR 172.32
-
-Gebühren für die Lebensmittelkontrolle
-
-817.51
-
 2 Gegen die Gebührenverfügungen kann innert 30 Tagen nach Eröffnung Beschwer-
 
 de bei der Aufsichtsbehörde erhoben werden. Die Bestimmungen der Bundesverwaltungsrechtspflege sind anwendbar.
@@ -181,6 +184,7 @@ Verjährung
 
 1 Die Gebührenforderung verjährt fünf Jahre nach Eintritt der Fälligkeit.
 2 Die Verjährung wird durch jede Verwaltungshandlung unterbrochen, mit der die
+
 Gebührenforderung bei den Pflichtigen geltend gemacht wird.
 
 3. Abschnitt: Gebühren der Kantone
@@ -203,16 +207,6 @@ für Probenuntersuchungen: maximal 6000 Franken pro Probe.
 2 Bei der Festsetzung der einzelnen Gebühren ist dem Zeitaufwand, dem apparativen
 
 Aufwand sowie dem Materialaufwand Rechnung zu tragen.
-3 Für
-
-besondere Dienstleistungen und Kontrollen, die nicht von Amtes wegen
-durchgeführt werden und mit einem Aufwand verbunden sind, der über die übliche
-Kontrolltätigkeit hinausgeht, werden die Gebühren nach Zeitaufwand bemessen. Der
-Stundenansatz bestimmt sich nach kantonalem Recht. ...3
-
-3
-
-Letzter Satz aufgehoben durch Ziff. I der V vom 27. März (AS 2002 679).
 
 3
 
@@ -220,6 +214,10 @@ Letzter Satz aufgehoben durch Ziff. I der V vom 27. März (AS 2002 679).
 
 Lebensmittelpolizei und Gebrauchsgegenstände
 
+3 Für besondere Dienstleistungen und Kontrollen, die nicht von Amtes wegen durch-
+
+geführt werden und mit einem Aufwand verbunden sind, der über die übliche Kontrolltätigkeit hinausgeht, werden die Gebühren nach Zeitaufwand bemessen. Der
+Stundenansatz bestimmt sich nach kantonalem Recht. ...3
 4 Auslagen im Sinne von Artikel 7 können gesondert verrechnet werden.
 
 4. Abschnitt: Schlussbestimmungen
@@ -240,10 +238,12 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 1995 in Kraft.
 
+3
 4
 
 4
 
+Letzter Satz aufgehoben durch Ziff. I der V vom 27. März (AS 2002 679).
 [AS 1987 530, 1992 1117]
 
 817.51
@@ -294,27 +294,24 @@ vom 26. Juni 19957 (NwV)
 200–2000
 vom 26. Juni 19958 über Speisepilze (Pilzverordnung, VSp)
 1.9 Bewilligungen nach Artikel 2 der Verordnung des EDI
+200–2000
 vom 27. März 20029 über die zulässigen önologischen Verfahren
 und Behandlungen
 2
 Zusatzstoffe
 2.1 Neue Zusatzstoffe:
+200–2000
 Prüfung der Unterlagen hinsichtlich technologischer Notwendigkeit, Anwendungsbereich, Toxikologie und Analytik sowie
 Festlegung einer Höchstkonzentration
-2.2 Neue Anwendungsbereiche:
-Prüfung der Unterlagen hinsichtlich technologischer Notwendigkeit und Analytik
+
 5
 6
 7
 8
 9
 
-200–2000
-
-200–2000
-
-Bereinigt gemäss Ziff. II der V vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AS 2002 679).
+Bereinigt gemäss Ziff. II der V vom 27. März 2002 (AS 2002 679) und Ziff. I der V vom
+15. Dez. 2003, in Kraft seit 1. Mai 2004 (AS 2004 1115).
 SR 817.02
 SR 817.021.55
 SR 817.022.291
@@ -326,6 +323,13 @@ SR 817.022.361
 
 Lebensmittelpolizei und Gebrauchsgegenstände
 
+Franken
+
+2.2 Neue Anwendungsbereiche:
+Prüfung der Unterlagen hinsichtlich technologischer Notwendigkeit und Analytik
+
+200–2000
+
 3
 Gebrauchsgegenstände
 3.1 Versuchsbewilligung nach Artikel 4 der Verordnung vom 1. März 200–2000
@@ -336,7 +340,8 @@ Absatz 2 GebrV
 200–2000
 3.4 Bewilligung von Spielzeug, das Stoffe oder Zubereitungen in
 200–2000
-Mengen enthält, welche für Kinder gesundheitlich nicht unbedenklich sind
+Mengen enthält, welche für Kinder gesundheitlich nicht
+unbedenklich sind
 4
 
 10
@@ -345,7 +350,8 @@ Mengen enthält, welche für Kinder gesundheitlich nicht unbedenklich sind
 6
 
 Tabak und Tabakersatzstoffe
-Bewilligung von Erzeugnissen nach Artikel 16 Absatz 1 der Tabakverordnung vom 1. März 199511
+Bewilligung von Erzeugnissen nach Artikel 16 Absatz 1 der
+Tabakverordnung vom 1. März 199511
 
 SR 817.04
 SR 817.06

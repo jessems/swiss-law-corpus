@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/1759_1759_1759"
 title: "Ordonnance du 1<sup>er</sup> mars 1995 concernant les émoluments perçus pour le contrôle des denrées alimentaires (Oémol)"
 short: "Oémol"
 lang: "fr"
-version: "2002-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1759_1759_1759/20020501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1759_1759_1759-20020501-fr-pdf-a.pdf"
+version: "2004-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1759_1759_1759/20040501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1759_1759_1759-20040501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des denrées alimentaires
 817.51
 
 (Oémol)
-du 1er mars 1995 (Etat le 30 avril 2002)
+du 1er mars 1995 (Etat le 2 mars 2004)
 
 Le Conseil fédéral suisse,
 vu l’art. 45, al. 3, de la loi du 9 octobre 1992 sur les denrées alimentaires1 (LDAl),
@@ -43,8 +43,10 @@ Champ d’application
 
 autorités fédérales compétentes.
 2 Les dispositions de la section 3 réglementent la perception d’émoluments par les
+
 cantons.
 3 La présente ordonnance ne s’applique pas à la perception d’émoluments pour le
+
 contrôle des animaux avant l’abattage ou pour le contrôle de la viande après l’abattage.
 
 Section 2
@@ -69,7 +71,6 @@ RS 817.0
 1
 
 817.51
-
 Art. 4
 
 Police des denrées alimentaires et de divers objets usuels
@@ -107,8 +108,8 @@ Débours
 Sont réputés débours les frais supplémentaires afférant à un contrôle ou à une prestation donnée, notamment:
 a.
 
-les honoraires au sens de l’ordonnance du 1er octobre 19732 sur les indemnités versées aux membres des commissions, aux experts et aux personnes
-chargées d’assumer un autre mandat;
+les honoraires au sens de l’ordonnance du 1er octobre 1973 sur les indemnités versées aux membres des commissions, aux experts et aux personnes
+chargées d’assumer un autre mandat2;
 
 b.
 
@@ -125,7 +126,8 @@ les frais de déplacement et de transport;
 
 e.
 
-les frais afférant aux travaux que l’office confie à des tiers.
+les frais afférant aux travaux que l’Office fédéral de la santé publique confie
+à des tiers.
 
 Art. 8
 
@@ -161,7 +163,8 @@ Décisions et voies de droit
 sitôt les contrôles effectués ou les prestations fournies.
 2 Les décisions d’exiger des émoluments sont susceptibles d’opposition auprès de
 
-l’autorité de surveillance dans les 30 jours à partir de la notification. Les dispositions du droit de procédure administrative fédérale sont applicables.
+l’autorité de surveillance dans les 30 jours à partir de la notification. Les dispositions
+du droit de procédure administrative fédérale sont applicables.
 Art. 11
 
 Echéance
@@ -196,6 +199,7 @@ Prescription
 
 1 La créance d’émoluments se prescrit par cinq ans, à compter de l’échéance.
 2 La prescription est interrompue par tout acte administratif invoquant la créance
+
 auprès de l’assujetti.
 
 Section 3
@@ -210,17 +214,17 @@ a.
 
 pour le prélèvement d’échantillons: au maximum 200 francs par prélèvement;
 
-b.
-
-pour les inspections: au maximum 1000 francs par inspection;
-
 3
 
 817.51
 
-c.
-
 Police des denrées alimentaires et de divers objets usuels
+
+b.
+
+pour les inspections: au maximum 1000 francs par inspection;
+
+c.
 
 pour l’analyse d’échantillons: au maximum 6000 francs par échantillon.
 
@@ -229,8 +233,9 @@ pour l’analyse d’échantillons: au maximum 6000 francs par échantillon.
 reillage ainsi que du matériel utilisés.
 3 Pour les prestations spéciales et pour les contrôles qui ne sont pas effectués d’of-
 
-fice et qui occasionnent une mise en œuvre de moyens ou un surcroît de travail dépassant le cadre de l’activité ordinaire de contrôle, les émoluments sont calculés en
-fonction du temps consacré. Le tarif horaire est régi par le droit cantonal. ...3.
+fice et qui occasionnent une mise en œuvre de moyens ou un surcroît de travail
+dépassant le cadre de l’activité ordinaire de contrôle, les émoluments sont calculés
+en fonction du temps consacré. Le tarif horaire est régi par le droit cantonal. ...3.
 4 Les débours au sens de l’art. 7 peuvent être facturés à part.
 
 Section 4
@@ -260,7 +265,7 @@ La présente ordonnance entre en vigueur le 1er juillet 1995.
 
 4
 
-Phrase abrogée par le ch. I de l'O du 27 mars 2002 (RO 2002 679).
+Phrase abrogée par le ch. I de l’O du 27 mars 2002 (RO 2002 679).
 [RO 1987 530, 1992 1117]
 
 817.51
@@ -286,7 +291,7 @@ c.
 
 analyse d’échantillon: au maximum 6000 francs par échantillon.
 
-B. Emoluments perçus pour l'octroi d’une autorisation
+B. Emoluments perçus pour l’octroi d’une autorisation
 Francs
 
 1.
@@ -294,8 +299,8 @@ Francs
 Denrées alimentaires
 
 1.1 Denrées alimentaires au sens de l’art. 3, al. 2, de
-l’ordonnance du 1er mars 19956 sur les denrées alimentaires
-(ODAl)
+l’ordonnance du 1er mars 1995 sur les denrées alimentaires
+(ODAl)6
 Appréciation, fixation de la dénomination spécifique et
 autorisation de mise sur le marché
 
@@ -310,12 +315,14 @@ sens de l’art. 14 ODAl
 
 200 à 2000
 
-1.4 Autorisation de nouvelles adjonctions au sens de l'art. 184,
+1.4 Autorisation de nouvelles adjonctions au sens de l’art. 184,
 al. 7, ODAl
 
 200 à 2000
 
-Examen de la composition, autorisation de mise sur le marché; appréciation et autorisation de l’étiquetage et des textes publicitaires
+Examen de la composition, autorisation de mise sur le
+marché; appréciation et autorisation de l’étiquetage et des
+textes publicitaires
 
 200 à 2000
 
@@ -342,8 +349,8 @@ du 26 juin 1995 sur les champignons comestibles (OCh)8
 7
 8
 
-Mise à jour selon le ch. II de l'O du 27 mars 2002, en vigueur depuis le 1er mai 2002
-(RO 2002 679).
+Mise à jour selon le ch. II de l’O du 27 mars 2002 (RO 2002 679) et le ch. I de l’O du
+15 déc. 2003, en vigueur depuis le 1er mai 2004 (RO 2004 1115).
 RS 817.02
 RS 817.021.55
 RS 817.022.291
@@ -359,6 +366,8 @@ Francs
 1.9 Autorisations au sens de l’art. 2 de l’ordonnance du DFI
 du 27 mars 2002 sur les pratiques et traitements œnologiques autorisés9
 2.
+
+200–2000
 
 Additifs
 
@@ -380,8 +389,7 @@ technologique et des méthodes d’analyse
 Objets usuels
 
 3.1 Autorisation d’un test de marché au sens de l’art. 4 de
-l’ordonnance du 1er mars 199510 sur les objets usuels
-(OUs)
+l’ordonnance du 1er mars 1995 sur les objets usuels (OUs)10
 
 200 à 2000
 
@@ -390,12 +398,14 @@ art. 11, al. 2 et 15, al. 2 OUs
 
 200 à 2000
 
-3.3 Autorisation de l’emploi d’un gaz propulseur pour générateurs d’aérosols
+3.3 Autorisation de l’emploi d’un gaz propulseur pour
+générateurs d’aérosols
 
 200 à 2000
 
-3.4 Autorisation de mise sur le marché d’un jouet contenant
-des substances ou des préparations en quantités non inoffensives pour la santé de l’enfant
+3.4 Autorisation de mise sur le marché d’un jouet contenant des
+substances ou des préparations en quantités non
+inoffensives pour la santé de l’enfant
 
 200 à 2000
 
@@ -403,8 +413,8 @@ des substances ou des préparations en quantités non inoffensives pour la sant�
 
 Tabac et produits du tabac
 Autorisation de mise sur le marché des produits au sens de
-l’art. 16, al. 1, de l’ordonnance du 1er mars 199511 sur le
-tabac
+l’art. 16, al. 1, de l’ordonnance du 1er mars 1995 sur le
+tabac11
 
 9
 10
