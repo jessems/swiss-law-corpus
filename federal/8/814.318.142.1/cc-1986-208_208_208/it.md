@@ -5,27 +5,27 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1986/208_208_208"
 title: "Ordinanza del 16 dicembre 1985 contro l'inquinamento atmosferico (OIAt)"
 short: "OIAt"
 lang: "it"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20000101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20000101-it-pdf-a.pdf"
+version: "2000-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20000301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20000301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 Ordinanza
-contro l'inquinamento atmosferico
+contro l’inquinamento atmosferico
 
 814.318.142.1
 
 (OIAt)1
-del 16 dicembre 1985 (Stato 12 ottobre 1999)
+del 16 dicembre 1985 (Stato 28 marzo 2000)
 
 Il Consiglio federale svizzero,
-visti gli articoli 12, 13, 16 e 39 della legge del 7 ottobre 19832 sulla protezione dell'ambiente (legge),
+visti gli articoli 12, 13, 16 e 39 della legge del 7 ottobre 19832 sulla protezione dell’ambiente (legge),
 ordina:
 
 Capitolo 1: Disposizioni generali
 Art. 1
 
-Scopo e campo d'applicazione
+Scopo e campo d’applicazione
 
 1 Scopo della presente ordinanza è di proteggere l'uomo, la fauna, la flora, le loro
 
@@ -87,12 +87,11 @@ Introdotta dal n. I dell'O del 20 nov. 1991, in vigore dal 1° feb. 1992 (RU 199
 
 814.318.142.1
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
-3 Sono considerate infrastrutture per i trasporti le strade, gli aeroporti, le strade ferrate
+3 Sono considerate infrastrutture per i trasporti le strade, gli aeroporti, le strade fer-
 
-e gli altri impianti nei quali i gas di scarico dei veicoli sono immessi nell'ambiente
-come aria di scarico senza essere stati convogliati.
+rate e gli altri impianti nei quali i gas di scarico dei veicoli sono immessi nell’ambiente come aria di scarico senza essere stati convogliati.
 4 Sono considerati nuovi impianti anche quelli ristrutturati, ampliati o ripristinati,
 
 qualora:
@@ -139,6 +138,11 @@ Limitazione preventiva delle emissioni secondo gli allegati 1 a 4
 spettare le limitazioni d'emissione fissate nell'allegato 1.
 2 Per i seguenti impianti valgono esigenze completive o derogatorie:
 
+4
+5
+
+2
+
 a.
 
 per gli impianti speciali secondo l'allegato 2: le esigenze fissate in detto allegato;
@@ -149,32 +153,25 @@ per gli impianti a combustione: le esigenze secondo l'allegato 3;
 
 c.5
 
-per gli impianti a combustione ai sensi dell'articolo 20: le esigenze per la prova
-di omologazione secondo l'allegato 4.
+per gli impianti a combustione ai sensi dell'articolo 20: le esigenze per la
+prova di omologazione secondo l'allegato 4.
+
+Abrogato dal n. I dell’O del 25 ago. 1999 (RU 1999 2498).
+Nuovo testo giusta il n. I dell'O del 20 nov. 1991, in vigore dal 1° feb. 1992
+(RU 1992 124).
+
+Inquinamento atmosferico
 
 Art. 4
+
+814.318.142.1
 
 Limitazione preventiva delle emissioni da parte dell'autorità
 
 1 L'autorità limita preventivamente, nella maggior misura possibile dal punto di vista
 
 tecnico e dell'esercizio e sopportabile sotto il profilo economico, le emissioni per le
-
-4
-5
-
-2
-
-Abrogato dal n. I dell'O del 25 ago. 1999 (RU 1999 2498).
-Nuovo testo giusta il n. I dell'O del 20 nov. 1991, in vigore dal 1° feb. 1992
-(RU 1992 124).
-
-Inquinamento atmosferico
-
-814.318.142.1
-
-quali nella presente ordinanza un valore limite d'emissione non è fissato o è dichiarato
-inapplicabile.
+quali nella presente ordinanza un valore limite d'emissione non è fissato o è dichiarato inapplicabile.
 2 Sono possibili dal punto di vista tecnico e dell'esercizio i provvedimenti limitativi
 
 delle emissioni, che:
@@ -201,9 +198,9 @@ Limitazione più severa delle emissioni da parte dell'autorità
 
 se la limitazione preventiva delle emissioni è rispettata, l'autorità decide limitazioni
 completive o più severe delle emissioni.
-2 La limitazione delle emissioni è completata o resa più severa fino al punto in cui non
+2 La limitazione delle emissioni è completata o resa più severa fino al punto in cui
+non si producono più immissioni eccessive.
 
-si producono più immissioni eccessive.
 Art. 6
 
 Captazione ed evacuazione delle emissioni6
@@ -212,21 +209,14 @@ Captazione ed evacuazione delle emissioni6
 
 possibile al luogo della loro origine, ed evacuate in modo tale che non ne derivino
 immissioni eccessive.7
-2 Di regola le emissioni devono essere espulse al di sopra del tetto mediante camini o
+2 Di regola le emissioni devono essere espulse al di sopra del tetto mediante camini
 
-condotte di scarico.
+o condotte di scarico.
 3 Per i camini industriali vale l'allegato 6. Se la necessaria altezza di costruzione H
 
 non può essere realizzata o se il parametro Ho è superiore a 100 m, l'autorità, a titolo
-sostitutivo, rende più severe le limitazioni delle emissioni previste negli allegati 1 a 3.
-
-Sezione 2: Limitazione delle emissioni degli impianti stazionari esistenti
-Art. 7
-
-Limitazione preventiva delle emissioni
-
-Le disposizioni sulla limitazione preventiva delle emissioni degli impianti stazionari
-nuovi (art. 3, 4 e 6) valgono anche per gli impianti stazionari esistenti.
+sostitutivo, rende più severe le limitazioni delle emissioni previste negli allegati
+1 a 3.
 
 6
 7
@@ -239,9 +229,17 @@ Nuovo testo giusta il n. I dell'O del 20 nov. 1991, in vigore dal 1° feb. 1992
 3
 
 814.318.142.1
-Art. 8
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
+
+Sezione 2: Limitazione delle emissioni degli impianti stazionari esistenti
+Art. 7
+
+Limitazione preventiva delle emissioni
+
+Le disposizioni sulla limitazione preventiva delle emissioni degli impianti stazionari
+nuovi (art. 3, 4 e 6) valgono anche per gli impianti stazionari esistenti.
+Art. 8
 
 Obbligo di risanamento
 
@@ -261,17 +259,15 @@ Limitazione più severa delle emissioni
 1 Se è accertato che un impianto esistente provoca immissioni eccessive, anche se la
 
 limitazione preventiva delle emissioni è rispettata, l'autorità decide limitazioni completive o più severe.
-2 La limitazione delle emissioni è completata o resa più severa fino al punto in cui non
-
-si producono più immissioni eccessive.
+2 La limitazione delle emissioni è completata o resa più severa fino al punto in cui
+non si producono più immissioni eccessive.
 3 Le limitazioni completive o più severe delle emissioni sono ordinate mediante de-
 
 cisione di risanamento da attuare entro i termini previsti all'articolo 10 capoverso 2.
-Se necessario, l'autorità decide, per la durata del risanamento, la riduzione dell'attività
-o la disattivazione dell'impianto.
-4 Se le immissioni eccessive sono provocate da più impianti, la procedura è retta dagli
+Se necessario, l'autorità decide, per la durata del risanamento, la riduzione dell'attività o la disattivazione dell'impianto.
+4 Se le immissioni eccessive sono provocate da più impianti, la procedura è retta da-
 
-articoli 31 a 34.
+gli articoli 31 a 34.
 Art. 109
 
 Termini di risanamento
@@ -279,17 +275,32 @@ Termini di risanamento
 1 Il termine normale di risanamento è di 5 anni.
 2 Termini più brevi, ma di almeno 30 giorni, sono fissati, se:
 
+8
+9
+
+4
+
 a.
 
 il risanamento può essere eseguito senza importanti investimenti;
 
 b.
 
-le emissioni superano il triplo del valore limite stabilito per la limitazione preventiva delle emissioni, o
+le emissioni superano il triplo del valore limite stabilito per la limitazione
+preventiva delle emissioni, o
 
 c.
 
 le immissioni provocate dall'impianto sono eccessive.
+
+Per. 2 introdotto dal n. I dell'O del 20 nov. 1991, in vigore dal 1° feb. 1992
+(RU 1992 124).
+Vedi anche le disp. fin. della modificazione del 20 nov. 1991 (RU 1992 124)
+e del 15 dic. 1997 (RU 1998 223) alla fine del presente testo.
+
+Inquinamento atmosferico
+
+814.318.142.1
 
 3 Termini più lunghi, fino a un massimo di 10 anni, sono fissati se:
 
@@ -305,21 +316,7 @@ sono esclusi i casi secondo il capoverso 2 lettere a e c.
 
 4 Resta salva la decisione di termini di risanamento più brevi secondo l'articolo 32.
 
-8
-9
-
-4
-
-Per. 2 introdotto dal n. I dell'O del 20 nov. 1991, in vigore dal 1° feb. 1992
-(RU 1992 124).
-Vedi anche le disp. fin. della modificazione del 20 nov. 1991 (RU 1992 124)
-e del 15 dic. 1997 (RU 1998 223) alla fine del presente testo.
-
-Inquinamento atmosferico
-
 Art. 11
-
-814.318.142.1
 
 Agevolazioni
 
@@ -366,14 +363,9 @@ stessa a controlli e misurazioni delle emissioni o li fa eseguire.
 2 La prima misurazione o il primo controllo è effettuato, se possibile, entro 3 mesi, al
 
 più tardi però 12 mesi dopo l'entrata in funzione dell'impianto nuovo o risanato.
-3 Di regola la misurazione o il controllo sono da ripetere ogni due anni per gli impianti
+3 Di regola la misurazione o il controllo sono da ripetere ogni due anni per gli im-
 
-a combustione, ogni tre anni per gli altri impianti.11 Restano salve le disposizioni derogatorie degli allegati 2 e 3.12
-4 Per gli impianti dai quali possono uscire emissioni considerevoli, l'autorità ordina la
-
-misurazione e la registrazione continue delle emissioni o di un altro parametro
-d'esercizio che permetta il controllo delle emissioni.
-
+pianti a combustione, ogni tre anni per gli altri impianti.11 Restano salve le disposizioni derogatorie degli allegati 2 e 3.12
 10
 11
 12
@@ -387,9 +379,14 @@ Nuovo testo del per. 2 giusta il n. I dell'O del 20 nov. 1991, in vigore dal 1°
 5
 
 814.318.142.1
-Art. 14
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
+
+4 Per gli impianti dai quali possono uscire emissioni considerevoli, l'autorità ordina
+la misurazione e la registrazione continue delle emissioni o di un altro parametro
+d'esercizio che permetta il controllo delle emissioni.
+
+Art. 14
 
 Esecuzione delle misurazioni
 
@@ -441,16 +438,6 @@ nessun valore medio orario è superiore al doppio del valore limite.
 5 Le emissioni durante le fasi d'avviamento e di arresto dell'impianto sono valutate
 
 dall'autorità, tenendo conto delle circostanze particolari.
-Art. 16
-
-Condotte di aggiramento e disturbi d'esercizio
-
-1 Una condotta di aggiramento per la protezione degli impianti di depurazione dei gas
-
-di scarico può essere utilizzata solo con il consenso dell'autorità.
-2 Se l'impiego di condotte di aggiramento o disturbi d'esercizio possono provocare
-
-emissioni considerevoli, l'autorità stabilisce le misure da prendere.
 
 13
 
@@ -461,7 +448,18 @@ Nuovo testo del per. 2 giusta il n. I dell'O del 20 nov. 1991, in vigore dal 1°
 
 Inquinamento atmosferico
 
+Art. 16
+
 814.318.142.1
+
+Condotte di aggiramento e disturbi d’esercizio
+
+1 Una condotta di aggiramento per la protezione degli impianti di depurazione dei
+
+gas di scarico può essere utilizzata solo con il consenso dell'autorità.
+2 Se l'impiego di condotte di aggiramento o disturbi d'esercizio possono provocare
+
+emissioni considerevoli, l'autorità stabilisce le misure da prendere.
 
 Sezione 4: Emissioni da veicoli e da infrastrutture per i trasporti
 Art. 17
@@ -508,6 +506,17 @@ c.
 
 le caldaie ai sensi della lettera b con bruciatore ad aria soffiata in combinazione fissa (monoblocco) (Unit);
 
+Nuovo testo giusta il n. I dell'O del 20 nov. 1991, in vigore dal 1° feb. 1992
+(RU 1992 124).
+Vedi anche le disp. fin. della modificazione del 20 nov. 1991 alla fine del presente testo
+(RU 1992 124).
+
+7
+
+814.318.142.1
+
+Protezione dell’equilibrio ecologico
+
 d.
 
 le caldaie e i generatori di calore a circolazione con bruciatore atmosferico a
@@ -518,19 +527,8 @@ quest'ultima è limitata a 110 °C;
 e.
 
 le caldaie e i generatori di calore a circolazione ai sensi della lettera d con
-bruciatore a vaporizzazione d'olio alimentato con olio da riscaldamento «extra
-leggero»;
-
-Nuovo testo giusta il n. I dell'O del 20 nov. 1991, in vigore dal 1° feb. 1992
-(RU 1992 124).
-Vedi anche le disp. fin. della modificazione del 20 nov. 1991 alla fine del presente testo
-(RU 1992 124).
-
-7
-
-814.318.142.1
-
-Protezione dell'equilibrio ecologico
+bruciatore a vaporizzazione d'olio alimentato con olio da riscaldamento
+«extra leggero»;
 
 f.
 
@@ -542,19 +540,18 @@ g.
 i generatori di calore ad azione istantanea a gas, con una potenza termica da
 35 a 350 kW.16
 
-2 Per messa in commercio s’intende il trasferimento gratuito o contro pagamento degli
+2 Per messa in commercio s’intende il trasferimento gratuito o contro pagamento
 
-impianti. Alla messa in commercio è equiparata la prima messa in servizio da parte
-dell’utente finale.17
+degli impianti. Alla messa in commercio è equiparata la prima messa in servizio da
+parte dell’utente finale.17
 3 Le esigenze dell'esame sono rette dall'allegato 4.18
 4 La procedura della prova d'omologazione è retta dall'articolo 37.19
-5 In deroga al capoverso 1, i Cantoni possono autorizzare, per un periodo massimo di
+5 In deroga al capoverso 1, i Cantoni possono autorizzare, per un periodo massimo
 
-due anni, la prova pratica, in numero limitato, di impianti non ancora omologati. Gli
-impianti, che allo scadere di detto termine non hanno superato, così come sono, la
-prova di omologazione, devono essere messi fuori servizio.20
+di due anni, la prova pratica, in numero limitato, di impianti non ancora omologati.
+Gli impianti, che allo scadere di detto termine non hanno superato, così come sono,
+la prova di omologazione, devono essere messi fuori servizio.20
 6 I fabbricanti o gli importatori di bruciatori ai sensi del capoverso 1 lettera a e di
-
 caldaie ai sensi del capoverso 1 lettera b pubblicano raccomandazioni dalle quali risultano le combinazioni fra bruciatori e caldaie capaci di soddisfare le esigenze secondo l'allegato 3.21
 
 Sezione 6: Combustibili
@@ -563,21 +560,6 @@ Art. 21
 Esigenze
 
 Per i combustibili valgono le esigenze dell'allegato 5.
-Art. 22
-
-Dichiarazione
-
-Chi importa o offre combustibili a scopo commerciale deve fornire all'acquirente o al
-consumatore una dichiarazione sulla qualità del combustibile. All'importazione è
-tenuto a presentare una tale dichiarazione anche alle autorità doganali.
-Art. 23
-
-Obbligo di notifica
-
-1 Chi si procura combustibili di qualità B (allegato 5) per l'esercizio di un impianto a
-
-combustione o chi ne fornisce al gestore di un tale impianto è tenuto a notificarlo
-all'autorità del Cantone nel quale si trova l'impianto.
 
 16
 17
@@ -600,8 +582,23 @@ Originario cpv. 5. Introdotto dal n. I dell'O del 20 nov. 1991, in vigore dal 1�
 
 Inquinamento atmosferico
 
+Art. 22
+
 814.318.142.1
 
+Dichiarazione
+
+Chi importa o offre combustibili a scopo commerciale deve fornire all’acquirente o
+al consumatore una dichiarazione sulla qualità del combustibile. All'importazione è
+tenuto a presentare una tale dichiarazione anche alle autorità doganali.
+Art. 23
+
+Obbligo di notifica
+
+1 Chi si procura combustibili di qualità B (allegato 5) per l'esercizio di un impianto a
+
+combustione o chi ne fornisce al gestore di un tale impianto è tenuto a notificarlo
+all'autorità del Cantone nel quale si trova l'impianto.
 2 Devono essere indicati:
 
 a.
@@ -627,8 +624,7 @@ Art. 25
 Dichiarazione
 
 Chi importa o offre carburanti a scopo commerciale deve fornire all'acquirente o al
-consumatore una dichiarazione sulla qualità del carburante. All'importazione è tenuto
-a presentare una tale dichiarazione anche alle autorità doganali.
+consumatore una dichiarazione sulla qualità del carburante. All'importazione è tenuto a presentare una tale dichiarazione anche alle autorità doganali.
 Art. 26
 
 Impianti destinati alla benzina senza piombo per motori
@@ -636,10 +632,15 @@ Impianti destinati alla benzina senza piombo per motori
 1 Gli impianti destinati alla benzina senza piombo per motori, come serbatoi per il
 
 deposito e il trasporto, veicoli cisterna e pompe di distribuzione, devono essere chiaramente contrassegnati con la scritta «senza piombo».
-2 Se per la benzina senza piombo viene usato un impianto che aveva contenuto benzina
+2 Se per la benzina senza piombo viene usato un impianto che aveva contenuto ben-
 
-con piombo, il titolare deve dapprima procedere alla pulizia approfondita dell'impianto o, mediante altre misure, provvedere che non siano rimasti residui eccessivi
-di piombo.
+zina con piombo, il titolare deve dapprima procedere alla pulizia approfondita dell'impianto o, mediante altre misure, provvedere che non siano rimasti residui eccessivi di piombo.
+
+9
+
+814.318.142.1
+
+Protezione dell’equilibrio ecologico
 
 Sezione 8:22 Modalità per bruciare i rifiuti
 Art. 26a
@@ -648,8 +649,6 @@ Art. 26a
 impianti ai sensi dell’allegato 2 cifra 7.
 2 Fanno eccezione:
 
-22
-
 a.
 
 la combustione di rifiuti ai sensi dell’allegato 2 cifra 11;
@@ -657,19 +656,7 @@ la combustione di rifiuti ai sensi dell’allegato 2 cifra 11;
 b.
 
 i rifiuti naturali secchi provenienti da boschi, campi, giardini e orti. Possono
-essere bruciati all’aperto se producono solo poco fumo. In determinate regioni
-i Cantoni possono limitare o vietare tali fuochi all’aperto se sono prevedibili
-immissioni eccessive.
-
-Introdotta dal n. I dell'O del 20 nov. 1991, in vigore dal 1° feb. 1992 (RU 1992 124).
-Nuovo testo giusta il n. I dell'O del 15 dic. 1997, in vigore dal 1° mar. 1998
-(RU 1998 223).
-
-9
-
-814.318.142.1
-
-Protezione dell'equilibrio ecologico
+essere bruciati all’aperto se producono solo poco fumo. In determinate regioni i Cantoni possono limitare o vietare tali fuochi all’aperto se sono prevedibili immissioni eccessive.
 
 Capitolo 3: Immissioni
 Sezione 1: Determinazione e valutazione
@@ -689,14 +676,12 @@ Previsione delle immissioni
 
 1 Prima della costruzione o del risanamento di un impianto stazionario o di un'infra-
 
-struttura per i trasporti, suscettibili di produrre emissioni considerevoli, l'autorità può
-esigere dal titolare una previsione delle immissioni.
-2 La previsione deve indicare le immissioni presumibili, la loro entità, la loro fre-
-
-quenza e le regioni colpite.
+struttura per i trasporti, suscettibili di produrre emissioni considerevoli, l'autorità
+può esigere dal titolare una previsione delle immissioni.
+2 La previsione deve indicare le immissioni presumibili, la loro entità, la loro frequenza e le regioni colpite.
 3 Nella previsione devono essere indicati la natura e la quantità delle emissioni, le
-
 condizioni di diffusione e i metodi di calcolo.
+
 Art. 29
 
 Sorveglianza di singoli impianti
@@ -704,7 +689,20 @@ Sorveglianza di singoli impianti
 L'autorità può esigere dal titolare dell'impianto, dal quale provengono emissioni
 considerevoli, che sorvegli con adeguati metodi di misurazione le immissioni nella
 zona colpita.
+
+22
+
+10
+
+Introdotta dal n. I dell'O del 20 nov. 1991, in vigore dal 1° feb. 1992 (RU 1992 124).
+Nuovo testo giusta il n. I dell'O del 15 dic. 1997, in vigore dal 1° mar. 1998
+(RU 1998 223).
+
+Inquinamento atmosferico
+
 Art. 30
+
+814.318.142.1
 
 Valutazione delle immissioni
 
@@ -717,11 +715,6 @@ Allestimento di un piano dei provvedimenti
 
 L’autorità allestisce un piano dei provvedimenti giusta l’articolo 44a della legge se è
 accertato o se c’è da aspettarsi che, nonostante le limitazioni preventive delle emissioni, si producano immissioni eccessive provocate da:
-
-23
-
-10
-
 a.
 
 un’infrastruttura per i trasporti;
@@ -730,14 +723,7 @@ b.
 
 più impianti stazionari.
 
-Nuovo testo giusta il n. I dell'O del 15 dic. 1997, in vigore dal 1° mar. 1998
-(RU 1998 223).
-
-Inquinamento atmosferico
-
 Art. 3224
-
-814.318.142.1
 
 Contenuto del piano dei provvedimenti
 
@@ -775,8 +761,7 @@ le autorità competenti per l’esecuzione dei provvedimenti.
 
 a.
 
-per gli impianti stazionari: termini di risanamento più brevi oppure limitazioni
-completive o più severe delle emissioni;
+per gli impianti stazionari: termini di risanamento più brevi oppure limitazioni completive o più severe delle emissioni;
 
 b.
 
@@ -787,7 +772,27 @@ Art. 3325
 
 Attuazione del piano dei provvedimenti
 
-1 Di regola i provvedimenti indicati nel piano devono essere attuati entro cinque anni.
+1 Di regola i provvedimenti indicati nel piano devono essere attuati entro cinque
+
+anni.
+
+23
+24
+25
+
+Nuovo testo giusta il n. I dell'O del 15 dic. 1997, in vigore dal 1° mar. 1998
+(RU 1998 223).
+Nuovo testo giusta il n. I dell'O del 15 dic. 1997, in vigore dal 1° mar. 1998
+(RU 1998 223).
+Nuovo testo giusta il n. I dell'O del 15 dic. 1997, in vigore dal 1° mar. 1998
+(RU 1998 223).
+
+11
+
+814.318.142.1
+
+Protezione dell’equilibrio ecologico
+
 2 In prima urgenza l’autorità ordina i provvedimenti relativi agli impianti che provo-
 
 cano più del 10 per cento del carico ambientale totale.
@@ -800,28 +805,11 @@ Proposte dei Cantoni
 
 1 Se il piano cantonale prevede provvedimenti che sono di competenza della Confe-
 
-derazione, il Cantone presenta il piano al Consiglio federale e gli sottopone pertinenti
-proposte.
+derazione, il Cantone presenta il piano al Consiglio federale e gli sottopone pertinenti proposte.
 2 Se il piano cantonale presuppone la partecipazione di un altro Cantone, l'autorità
 
 cantonale glielo presenta e gli sottopone pertinenti proposte. Il Consiglio federale
 coordina, se necessario, i piani cantonali.26
-
-24
-25
-26
-
-Nuovo testo giusta il n. I dell'O del 15 dic. 1997, in vigore dal 1° mar. 1998
-(RU 1998 223).
-Nuovo testo giusta il n. I dell'O del 15 dic. 1997, in vigore dal 1° mar. 1998
-(RU 1998 223).
-RU 1986 835
-
-11
-
-814.318.142.1
-
-Protezione dell'equilibrio ecologico
 
 Capitolo 4: Disposizioni finali
 Sezione 1: Esecuzione
@@ -834,18 +822,25 @@ Art. 36
 
 Esecuzione da parte della Confederazione
 
-1 La Confederazione esegue le prescrizioni sulle prove di omologazione (art. 37) e sui
+1 La Confederazione esegue le prescrizioni sulle prove di omologazione (art. 37) e
 
-controlli dei combustibili e dei carburanti all'importazione (art. 38). Essa procede a
-rilevamenti sullo stato e sullo sviluppo dell'inquinamento atmosferico sull'insieme del
-territorio svizzero (art. 39).
-2 Nella misura in cui una legge federale assegna in un determinato campo l'esecuzione
-
-ad un'autorità federale, questa esegue anche le rispettive prescrizioni della presente
-ordinanza.
-3 Il Dipartimento federale dell'interno27 può emanare disposizioni esecutive e com-
+sui controlli dei combustibili e dei carburanti all'importazione (art. 38). Essa procede
+a rilevamenti sullo stato e sullo sviluppo dell'inquinamento atmosferico sull'insieme
+del territorio svizzero (art. 39).
+2 Nell’applicare altre leggi federali, accordi internazionali o decisioni internazionali
+concernenti punti disciplinati dalla presente ordinanza, le autorità federali eseguono
+in tal ambito anche la presente ordinanza. La collaborazione dell’Ufficio federale e
+dei Cantoni è retta dall’articolo 41 capoversi 2 e 4 della legge; sono salve le disposizioni legali sull’obbligo di tutela del segreto.27
+3 Il Dipartimento federale dell'interno28 può emanare disposizioni esecutive e com-
 
 pletive, in particolare su:
+
+26
+27
+28
+
+12
+
 a.
 
 i metodi di controllo, di misurazione e di calcolo;
@@ -858,7 +853,17 @@ c.
 
 i camini.
 
-Art. 3728
+RU 1986 835
+Nuovo testo giusta il n. II 13 dell’O del 2 feb. 2000 relativa alla LF sul coordinamento e la
+semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
+Ora "Dipartimento della protezione dell'ambiente, dei trasporti, dell'energia e delle
+comunicazioni"
+
+Inquinamento atmosferico
+
+Art. 3729
+
+814.318.142.1
 
 Prova di omologazione
 
@@ -877,48 +882,28 @@ per gli impianti a combustione alimentati a gas, la Società svizzera dell’ind
 
 risultati di altri uffici qualificati. Per ogni prova redigono un rapporto a destinazione
 dell’Ufficio federale.
-3 L’ufficio federale decide sulla base del rapporto se la prova di omologazione è su-
-
-perata. Comunica l’esito al fabbricante o all’importatore mediante una decisione
+3 L’ufficio federale decide sulla base del rapporto se la prova di omologazione è superata. Comunica l’esito al fabbricante o all’importatore mediante una decisione
 formale, per la quale riscuote una tassa di 500 franchi.
-4 Gli uffici preposti eseguono controlli per campionatura allo scopo di verificare se gli
+4 Gli uffici preposti eseguono controlli per campionatura allo scopo di verificare se
 
-impianti destinati ad essere messi in circolazione corrispondono al tipo omologato.
-Prendono in considerazione gli indizi fondati di non conformità dell’impianto
-
-27
-28
-
-12
-
-Ora "Dipartimento della protezione dell'ambiente, dei trasporti, dell'energia e delle
-comunicazioni"
-Nuovo testo giusta il n. I dell'O del 15 dic. 1997, in vigore dal 1° mar. 1998
-(RU 1998 223).
-
-Inquinamento atmosferico
-
-814.318.142.1
-
+gli impianti destinati ad essere messi in circolazione corrispondono al tipo omologato. Prendono in considerazione gli indizi fondati di non conformità dell’impianto
 corrisponde al tipo omologato. Comunicano l’esito del controllo al gestore
 dell’impianto e all’Ufficio federale.
 5 Se gli impianti controllati non sono conformi al tipo omologato, l’Ufficio federale
-
 ordina i necessari provvedimenti. In casi gravi, può vietare l’ulteriore offerta e messa
 in commercio degli impianti o esigere l’adeguamento di quelli già in commercio.
+
 Art. 38
 
 Combustibili e carburanti
 
 1 Le autorità doganali prelevano campioni di combustibili e di carburanti importati o
 
-forniti da raffinerie nazionali. Trasmettono tali campioni all’EMPA oppure li analizzano esse stesse.29
-2 Le autorità doganali o l’EMPA comunicano i risultati delle analisi all’Ufficio fede-
-
-rale.30
+forniti da raffinerie nazionali. Trasmettono tali campioni all’EMPA oppure li analizzano esse stesse.30
+2 Le autorità doganali o l’EMPA comunicano i risultati delle analisi all’Ufficio federale.31
 3 Se constata a più riprese che i combustibili o i carburanti di un importatore non
 
-soddisfano le esigenze di qualità, l’Ufficio federale notifica il fatto alle autorità doganali e all’autorità cantonale competente per l’azione penale.31
+soddisfano le esigenze di qualità, l’Ufficio federale notifica il fatto alle autorità doganali e all’autorità cantonale competente per l’azione penale.32
 Art. 39
 
 Rilevamenti sull’inquinamento atmosferico
@@ -926,77 +911,64 @@ Rilevamenti sull’inquinamento atmosferico
 1 L’Ufficio federale esegue i rilevamenti sullo stato e sullo sviluppo dell’inquina-
 
 mento atmosferico sull’insieme del territorio svizzero.
-2 L’EMPA gestisce, per incarico dell’Ufficio federale, la Rete nazionale d’osserva-
-
-zione degli inquinanti atmosferici (NABEL).
-
-Sezione 2: Modificazione e abrogazione del diritto vigente
-Art. 40
-
-Modificazione del diritto vigente
-
-L’ordinanza del 23 dicembre 197132 sul divieto di sostanze tossiche è modificata come
-segue:
-Art. 2 a cpv. 2 e 3
-2 ...
-3 Abrogato
 
 29
 30
 31
 32
 
+Nuovo testo giusta il n. I dell'O del 15 dic. 1997, in vigore dal 1° mar. 1998
+(RU 1998 223).
 Nuovo testo giusta il n. I dell'O del 25 ago. 1999, in vigore dal 1° gen. 2000 (RU 1999
 2498).
 Nuovo testo giusta il n. I dell'O del 25 ago. 1999, in vigore dal 1° gen. 2000 (RU 1999
 2498).
 Nuovo testo giusta il n. I dell'O del 20 nov. 1991, in vigore dal 1° feb. 1992
 (RU 1992 124).
-RS 813.39. Le modificazioni qui appresso sono inserite nell’O menzionata.
 
 13
 
 814.318.142.1
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
+
+2 L’EMPA gestisce, per incarico dell’Ufficio federale, la Rete nazionale d’osservazione degli inquinanti atmosferici (NABEL).
+
+Sezione 2: Modificazione e abrogazione del diritto vigente
+Art. 40
+
+Modificazione del diritto vigente
+
+L’ordinanza del 23 dicembre 197133 sul divieto di sostanze tossiche è modificata
+come segue:
+Art. 2 a cpv. 2 e 3
+2 ...
+3 Abrogato
 
 Art. 4 cpv. 2 lett. a
 2 ...
 
-Numero II (disposizioni transitorie della modificazione del 10 dicembre 198433)
+Numero II (disposizioni transitorie della modificazione del 10 dicembre 198434)
 Abrogato
 Art. 41
 
 Abrogazione del diritto vigente
 
-L’ordinanza del 10 dicembre 198434 sulla lotta contro l’inquinamento atmosferico
+L’ordinanza del 10 dicembre 198435 sulla lotta contro l’inquinamento atmosferico
 dovuto ai riscaldamenti è abrogata.
 
 Sezione 3: Disposizione transitoria
 Art. 42
-1 Gli impianti per i quali è necessaria l’autorizzazione di costruzione o l’approvazione
+1 Gli impianti per i quali è necessaria l’autorizzazione di costruzione o l’approva-
 
-dei piani sono considerati nuovi se, al momento dell’entrata in vigore della presente
-ordinanza, nessuna decisione avente autorità di cosa giudicata è stata presa in merito
-all’autorizzazione di costruzione o all’approvazione dei piani.
-2 L’autorità emana le decisioni di risanamento ai sensi degli articoli 8 e 9 entro 2 anni
-
-dall’entrata in vigore della presente ordinanza, se possibile per tutti gli impianti, in
-ogni caso però per i casi più urgenti.
+zione dei piani sono considerati nuovi se, al momento dell’entrata in vigore della
+presente ordinanza, nessuna decisione avente autorità di cosa giudicata è stata presa
+in merito all’autorizzazione di costruzione o all’approvazione dei piani.
+2 L’autorità emana le decisioni di risanamento ai sensi degli articoli 8 e 9 entro 2
+anni dall’entrata in vigore della presente ordinanza, se possibile per tutti gli impianti, in ogni caso però per i casi più urgenti.
 3 I piani dei provvedimenti ai sensi dell’articolo 31 concernenti immissioni eccessive
-
 già in atto devono essere allestiti entro 3 anni dall’entrata in vigore della presente
 ordinanza.
-
-Sezione 4: Entrata in vigore
-Art. 43
-La presente ordinanza entra in vigore il 1° marzo 1986.
-
-Disposizioni finali della modificazione del 20 novembre 199135
-1 Gli impianti per i quali è necessaria l’autorizzazione di costruzione o l’approvazione
-
-dei piani, e per i quali non esiste ancora una decisione in proposito passata in
-giudicato, devono adempire le esigenze del nuovo diritto.
 
 33
 34
@@ -1004,54 +976,54 @@ giudicato, devono adempire le esigenze del nuovo diritto.
 
 14
 
+RS 813.39. Le modificazioni qui appresso sono inserite nell’O menzionata.
 [RU 1984 1521]
 [RU 1984 1516]
-RU 1991 124
 
 Inquinamento atmosferico
 
 814.318.142.1
 
-2 In deroga all’articolo 10, l’autorità accorda un termine di risanamento di cinque a
+Sezione 4: Entrata in vigore
+Art. 43
+La presente ordinanza entra in vigore il 1° marzo 1986.
 
+Disposizioni finali della modificazione del 20 novembre 199136
+1 Gli impianti per i quali è necessaria l’autorizzazione di costruzione o l’approva-
+
+zione dei piani, e per i quali non esiste ancora una decisione in proposito passata in
+giudicato, devono adempire le esigenze del nuovo diritto.
+2 In deroga all’articolo 10, l’autorità accorda un termine di risanamento di cinque a
 dieci anni per gli impianti che devono essere risanati in virtù della modificazione del
 20 novembre 1991, ma che già rispettano le limitazioni preventive delle emissioni
-sulla base delle attuali disposizioni dell’ordinanza36. Restano salve le disposizioni
+sulla base delle attuali disposizioni dell’ordinanza37. Restano salve le disposizioni
 dell’articolo 10 capoverso 2 lettere a e c.
 3 Gli impianti ai sensi dell’articolo 20, che hanno superato la prova di omologazione
 
-sulla base delle attuali disposizioni dell’ordinanza37 , possono essere ancora messi in
+sulla base delle attuali disposizioni dell’ordinanza38 , possono essere ancora messi in
 commercio fino al 31 dicembre 1992.
 
-Disposizioni finali della modificazione del 15 dicembre 199738
-1 Gli impianti per i quali è necessaria l’autorizzazione di costruzione o l’approvazione
-
-dei piani devono adempire le esigenze del nuovo diritto se, al momento dell’entrata in
-vigore delle presente modifica, non esiste già una decisione in proposito passata in
-giudicato.
+Disposizioni finali della modificazione del 15 dicembre 199739
+1 Gli impianti per i quali è necessaria l’autorizzazione di costruzione o l’approvazione dei piani devono adempire le esigenze del nuovo diritto se, al momento
+dell’entrata in vigore delle presente modifica, non esiste già una decisione in proposito passata in giudicato.
 2 Per gli impianti per i quali in virtù della modifica del 15 dicembre 1997 nasce
 
 l’obbligo di risanamento, ma che adempiono già le limitazioni preventive delle
-emissioni secondo le attuali disposizioni dell’ordinanza, l’autorità concede, in deroga
-all’articolo 10, un termine di risanamento da cinque a dieci anni. Restano salve le
-disposizioni dell’articolo 10 capoverso 2 lettere a e c.
+emissioni secondo le attuali disposizioni dell’ordinanza, l’autorità concede, in deroga all’articolo 10, un termine di risanamento da cinque a dieci anni. Restano salve
+le disposizioni dell’articolo 10 capoverso 2 lettere a e c.
 
-Disposizioni finali della modificazione del 25 agosto 199939
+Disposizioni finali della modificazione del 25 agosto 199940
 1 La benzina per motori che soddisfa le attuali esigenze dell’ordinanza per quanto
-
 attiene al tenore di benzene può essere prodotta e messa in commercio in Svizzera
 sino al 30 giugno 2000.
-2 L’olio diesel e la benzina per motori senza piombo che soddisfano le attuali esigenze
-
-dell’ordinanza, possono essere messi in commercio, a partire dalle scorte ammesse,
-dalle scorte obbligatorie o dalle scorte di proprietà dell’esercito sino al 31 dicembre
-2004.
 
 36
 37
 38
 39
+40
 
+RU 1991 124
 RU 1986 208
 RU 1986 208
 RU 1998 223
@@ -1061,9 +1033,18 @@ RU 1999 2498
 
 814.318.142.1
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
-Allegato 140
+2 L’olio diesel e la benzina per motori senza piombo che soddisfano le attuali esigenze dell’ordinanza, possono essere messi in commercio, a partire dalle scorte ammesse, dalle scorte obbligatorie o dalle scorte di proprietà dell’esercito sino al 31
+dicembre 2004.
+
+16
+
+Inquinamento atmosferico
+
+814.318.142.1
+
+Allegato 141
 (art. 3 cpv. 1)
 
 Limitazione preventiva generale delle emissioni
@@ -1103,9 +1084,7 @@ Emissioni
 
 L’entità delle emissioni è espressa in:
 
-40
-
-16
+41
 
 a.
 
@@ -1131,45 +1110,44 @@ rapporto fra la massa emessa di un inquinante atmosferico e la massa di detto
 inquinante introdotta nell’impianto insieme al combustibile e alla sostanza di
 carica (p. es.: in per cento [% massa]);
 
-Aggiornato giusta il n. II dell'O del 20 nov. 1991 (RU 1992 124) e il n. II dell’O
+Aggiornato giusta il n. II dell’O del 20 nov. 1991 (RU 1992 124) e il n. II dell’O
 del 15 dic. 1997, in vigore dal 1° mar. 1998 (RU 1998 223).
 
-Inquinamento atmosferico
+17
+
+814.318.142.1
 
 e.
 
 23
 
-814.318.142.1
+Protezione dell’equilibrio ecologico
 
 indice di fuliggine:
-grado di annerimento di un filtro di carta prodotto dai gas di scarico. La scala
-di paragone da usare per la determinazione dell’indice di fuliggine (secondo
-Bacharach) comporta 10 gradi designati con le cifre 0 a 9.
+grado di annerimento di un filtro di carta prodotto dai gas di scarico. La
+scala di paragone da usare per la determinazione dell’indice di fuliggine (secondo Bacharach) comporta 10 gradi designati con le cifre 0 a 9.
 
 Grandezza di riferimento per le concentrazioni
 d’emissione
 
-1 I valori limite espressi in concentrazioni e i tenori in ossigeno espressi in grandezze
+1 I valori limite espressi in concentrazioni e i tenori in ossigeno espressi in gran-
 
-di riferimento si riferiscono al volume del gas di scarico rapportato alle condizioni
-standard (0 °C, 1013 mbar) dopo eliminazione dell’umidità (secco).
+dezze di riferimento si riferiscono al volume del gas di scarico rapportato alle condizioni standard (0 °C, 1013 mbar) dopo eliminazione dell’umidità (secco).
 2 I valori limite d’emissione espressi in concentrazioni si riferiscono alla quantità di
 
 gas di scarico non diluito più di quanto sia inevitabile dal punto di vista tecnico e
 dell’esercizio.
 3 Se per un impianto descritto negli allegati 2 a 4 è indicato come grandezza di rife-
 
-rimento il contenuto volumetrico di ossigeno, le concentrazioni d’emissione misurate
-devono essere convertite in tale grandezza.
+rimento il contenuto volumetrico di ossigeno, le concentrazioni d’emissione misurate devono essere convertite in tale grandezza.
 
 24
 
 Potenza termica
 
-La potenza termica indica l’energia termica fornita ad un impianto per unità di tempo.
-Viene calcolata moltiplicando il consumo di combustibile dell’impianto per il potere
-calorifico inferiore del combustibile.
+La potenza termica indica l’energia termica fornita ad un impianto per unità di
+tempo. Viene calcolata moltiplicando il consumo di combustibile dell’impianto per
+il potere calorifico inferiore del combustibile.
 
 3
 31
@@ -1204,11 +1182,12 @@ per le sostanze cancerogene: secondo la cifra 8.
 2 Le sostanze che non figurano nelle cifre 5 a 8 vengono assegnate alla categoria di
 
 sostanze con la quale hanno più somiglianze sotto il profilo dell’impatto sull’ambiente. Allo scopo si terrà particolarmente conto della capacità di dette sostanze a
-17
+
+18
+
+Inquinamento atmosferico
 
 814.318.142.1
-
-Protezione dell'equilibrio ecologico
 
 degradarsi o ad accumularsi, della loro tossicità, degli effetti dei processi di degradazione o dei prodotti secondari nonché dell’intensità degli odori.
 
@@ -1219,9 +1198,9 @@ caratteristiche tecniche dell’impianto
 
 1 Se ci sono più fonti d’emissione e se le esigenze in fatto di limitazione delle emis-
 
-sioni dipendono dalle caratteristiche tecniche dell’impianto (p. es.: potenza o flusso di
-massa), l’autorità stabilisce quali fonti d’emissione costituiscono insieme un unico
-impianto.
+sioni dipendono dalle caratteristiche tecniche dell’impianto (p. es.: potenza o flusso
+di massa), l’autorità stabilisce quali fonti d’emissione costituiscono insieme un
+unico impianto.
 2 Di regola, sono considerate un unico impianto le fonti d’emissione riunite in uno
 
 spazio ristretto e le cui emissioni:
@@ -1245,13 +1224,12 @@ sono validi solo se:
 
 a.
 
-detto flusso di massa è raggiunto o superato durante più di 5 ore alla settimana,
-o
+detto flusso di massa è raggiunto o superato durante più di 5 ore alla settimana, o
 
 b.
 
-durante un tempo più breve viene raggiunto o superato il doppio di detto flusso
-di massa.
+durante un tempo più breve viene raggiunto o superato il doppio di detto
+flusso di massa.
 
 Polvere
 Valore limite per la polvere totale
@@ -1267,13 +1245,13 @@ nella polvere
 Per la limitazione delle singole sostanze contenute nella polvere valgono le esigenze
 secondo le cifre 5, 7 e 8.
 
-18
+19
 
 814.318.142.1
 
-Inquinamento atmosferico
-
 43
+
+Protezione dell’equilibrio ecologico
 
 Misure applicabili a operazioni di trattamento,
 d’immagazzinamento, di trasbordo e di trasporto
@@ -1284,13 +1262,11 @@ frantumazione, classificazione o riempimento di prodotti suscettibili di produrr
 polvere e provocano emissioni di polvere considerevoli, i gas di scarico polverosi
 devono essere ricuperati e convogliati in un impianto per la captazione della polvere.
 2 In caso di immagazzinamento e di trasbordo all’aperto di prodotti suscettibili di
-
 produrre polvere si devono prendere provvedimenti per impedire emissioni considerevoli di polvere.
 3 In caso di trasporto di prodotti suscettibili di produrre polvere si devono usare di-
 
 spositivi di trasporto che impediscano l’insorgere di emissioni considerevoli di polvere.
 4 Se la circolazione sull’area industriale provoca emissioni considerevoli di polvere,
-
 le strade devono essere mantenute esenti da polvere.
 
 5
@@ -1326,9 +1302,9 @@ con flusso di massa pari o superiore a 25 g/h
 2 I valori limite valgono per la massa totale di una sostanza emessa, compresa la
 
 quantità nel gas di scarico sotto forma di gas e di vapore.
-3 Se il gas di scarico contiene più sostanze della stessa classe, il valore limite vale per
+3 Se il gas di scarico contiene più sostanze della stessa classe, il valore limite vale
 
-la somma di dette sostanze.
+per la somma di dette sostanze.
 
 52
 
@@ -1340,6 +1316,7 @@ Sostanza
 Antimonio1
 Arsenico1
 Cianuri2
+20
 
 e i suoi composti
 e i suoi composti tranne l’arsina
@@ -1356,11 +1333,10 @@ CN
 3
 2
 3
-19
 
 814.318.142.1
 
-Protezione dell'equilibrio ecologico
+Inquinamento atmosferico
 
 Sostanza
 
@@ -1459,8 +1435,6 @@ b.
 c.
 d.
 
-20
-
 sostanze della classe 1
 con flusso di massa pari o superiore a 10 g/h
 
@@ -1479,11 +1453,13 @@ con flusso di massa pari o superiore a 300 g/h
 sostanze della classe 4
 con flusso di massa pari o superiore a 2500 g/h 250 mg/m3
 
+21
+
 814.318.142.1
 
-Inquinamento atmosferico
-
 62
+
+Protezione dell’equilibrio ecologico
 
 Tabella delle sostanze inorganiche che si presentano
 sotto forma di gas o di vapore
@@ -1557,32 +1533,31 @@ con flusso di massa pari o superiore a 3,0 kg/h
 
 2 In deroga al capoverso 1, per le sostanze organiche delle classi 2 e 3, che si presen-
 
-tano sotto forma di particolato, valgono le prescrizioni in materia di limitazione della
-polvere secondo la cifra 41.
-3 Se il gas di scarico contiene più sostanze della stessa classe, il valore limite vale per
+tano sotto forma di particolato, valgono le prescrizioni in materia di limitazione
+della polvere secondo la cifra 41.
+3 Se il gas di scarico contiene più sostanze della stessa classe, il valore limite vale
 
-la somma di dette sostanze.
+per la somma di dette sostanze.
 4 Se il gas di scarico contiene sostanze di diverse classi, non solo devono essere ri-
 
 spettate le esigenze secondo i capoversi 1 e 2, ma, se il flusso di massa totale è pari o
 
-21
+22
 
 814.318.142.1
 
-Protezione dell'equilibrio ecologico
+Inquinamento atmosferico
 
 superiore a 3,0 kg/h, la somma di dette sostanze non deve superare il valore limite di
 150 mg/m3.
-5 Per le sostanze per le quali esiste il sospetto fondato di un effetto cancerogeno41, ma
+5 Per le sostanze per le quali esiste il sospetto fondato di un effetto cancerogeno42,
 
-che nella tabella della cifra 72 non figurano come appartenenti alla classe 1, le
+ma che nella tabella della cifra 72 non figurano come appartenenti alla classe 1, le
 emissioni devono essere limitate secondo il capoverso 1 lettera a.
-6 Per le sostanze che, secondo l’allegato 3.4 dell’ordinanza del 9 giugno 198642 sulle
+6 Per le sostanze che, secondo l’allegato 3.4 dell’ordinanza del 9 giugno 198643 sulle
 
-sostanze pericolose per l’ambiente, riducono lo strato di ozono e che nella tabella della
-cifra 72 non figurano come appartenenti alla classe 1, le emissioni devono essere
-limitate secondo il capoverso 1 lettera a. Restano salve le disposizioni della cifra 8.
+sostanze pericolose per l’ambiente, riducono lo strato di ozono e che nella tabella
+della cifra 72 non figurano come appartenenti alla classe 1, le emissioni devono essere limitate secondo il capoverso 1 lettera a. Restano salve le disposizioni della cifra 8.
 
 72
 
@@ -1634,12 +1609,9 @@ Bifenile
 Bromuro di metano
 Butilacetati
 2-butanone
-2-butossietanolo
-41
-
 42
 
-22
+43
 
 C4H8O
 C3H6O
@@ -1662,71 +1634,39 @@ C12H10
 CH3Br
 C6H12O2
 C4H8O
-C6H14O2
 
 1
 1
 3
 3
-2
 
 C5H6O6
 
-Sono segnatamente considerate sostanze per le quali esiste il sospetto fondato di un effetto
-cancerogeno le sostanze che figurano nella sezione III (Stoffe, die wegen möglicher
-krebserzeugender Wirkung beim Menschen Anlass zu Besorgnis geben, aber aufgrund
-unzureichender Informationen nicht endgültig beurteilt werden können) della lista "MAKund BAT-Werte-Liste" della "Deutsche Forschungsgemeinschaft".
+Sono segnatamente considerate sostanze per le quali esiste il sospetto fondato di un
+effetto cancerogeno le sostanze che figurano nella sezione III (Stoffe, die wegen
+möglicher krebserzeugender Wirkung beim Menschen Anlass zu Besorgnis geben, aber
+aufgrund unzureichender Informationen nicht endgültig beurteilt werden können) della
+lista "MAK- und BAT-Werte-Liste" della "Deutsche Forschungsgemeinschaft".
 Fonte: VCH Verlags - AG, Casella postale, 4020 Basilea.
 RS 814.013
 
+23
+
 814.318.142.1
 
-Inquinamento atmosferico
+Protezione dell’equilibrio ecologico
 
 Sostanza
-
-CFC, clorofluorocarburi,
-completamente alogenati, con fino a 3 atomi di C
-Cicloesanone
-Cloroacetaldeide
-Clorobenzolo
-2-cloro-1,3-butadiene
-Cloroetano
-Cloroformio (v. triclorometano)
-Clorometano
-2-cloroprene (v. 2-cloro-I,3-butadiene)
-2-cloropropano
-Cloruro di metilene (v. diclorometano)
-Composti alchilici di piombo
-Cresoli
-Cumolo (v. isopropilbenzolo)
-Di-(2-etilesil)-ftalato
-Diacetonalcool (v. 4-idrossi-4-metil-2-pentanone)
-Dibutiletere
-1,2-diclorobenzolo
-1,4-diclorobenzolo
-1,1-dicloroetano
-1,1-dicloroetilene
-1,2-dicloroetilene
-Diclorofenolo
-Diclorometano
-Dietanolammina
-Dietilammina
-Dietiletere
-Difenile (v. bifenile)
-Diisobutilchetone (v. 2,6-dimetileptano-4-one)
-Diisocianatotoluolo (v. 4-metil-m-fenilendiisocianato)
-Diisopropiletere
-Dimetilammina
-2,6-dimetileptano-4-one
-Dimetiletere
-N,N-dimetilformammide
-1,4-diossano
-Diottilftalato (v. di-(2-etilesil)-ftalato)
 
 Formula chimica
 
 Classe
+
+2-butossietanolo
+
+C6H14O2
+
+2
 
 C6H10O
 C2H3ClO
@@ -1796,24 +1736,62 @@ C4H8O2
 2
 1
 
-Estere butilico dell'acido acetico (v. butilacetato)
-Estere di-(2-etilesil) dell'acido ftalico (v. di-(2-etilesil)-ftalato)
-Estere diottilico dell'acido ftalico
+CFC, clorofluorocarburi,
+completamente alogenati, con fino a 3 atomi di C
+Cicloesanone
+Cloroacetaldeide
+Clorobenzolo
+2-cloro-1,3-butadiene
+Cloroetano
+Cloroformio (v. triclorometano)
+Clorometano
+2-cloroprene (v. 2-cloro-I,3-butadiene)
+2-cloropropano
+Cloruro di metilene (v. diclorometano)
+Composti alchilici di piombo
+Cresoli
+Cumolo (v. isopropilbenzolo)
+Di-(2-etilesil)-ftalato
+Diacetonalcool (v. 4-idrossi-4-metil-2-pentanone)
+Dibutiletere
+1,2-diclorobenzolo
+1,4-diclorobenzolo
+1,1-dicloroetano
+1,1-dicloroetilene
+1,2-dicloroetilene
+Diclorofenolo
+Diclorometano
+Dietanolammina
+Dietilammina
+Dietiletere
+Difenile (v. bifenile)
+Diisobutilchetone (v. 2,6-dimetileptano-4-one)
+Diisocianatotoluolo (v. 4-metil-m-fenilendiisocianato)
+Diisopropiletere
+Dimetilammina
+2,6-dimetileptano-4-one
+Dimetiletere
+N,N-dimetilformammide
+1,4-diossano
+Diottilftalato (v. di-(2-etilesil)-ftalato)
+Estere butilico dell’acido acetico (v. butilacetato)
+Estere di-(2-etilesil) dell’acido ftalico (v. di-(2-etilesil)-ftalato)
+Estere diottilico dell’acido ftalico
 (v. di-(2-etilesil)-ftalato)
-Estere etilico dell'acido acetico (v. etilacetato)
-23
+24
 
 814.318.142.1
 
-Sostanza
+Inquinamento atmosferico
 
-Protezione dell'equilibrio ecologico
+Sostanza
 
 Formula chimica
 
-Estere etilico dell'acido acrilico (v. etilacrilato)
-Estere metilico dell'acido acetico (v. metilacetato)
-Estere metilico dell'acido acrilico (v. metilacrilato)
+Estere etilico dell’acido acetico (v. etilacetato)
+Estere etilico dell’acido acrilico (v. etilacrilato)
+Estere metilico dell’acido acetico (v. metilacetato)
+Estere metilico dell’acido acrilico (v. metilacrilato)
 Estere metilico dell’acido benzoico (v. Metilbenzoato)
 Estere metilico dell'acido metacrilico (v. metilmeta-crilato)
 Estere vinilico dell'acido acetico (v. vinilacetato)
@@ -1847,8 +1825,6 @@ Glicole butilico (v. 2-butossietanolo)
 Glicole etilenico
 Glicole etilico (v. 2-etossietanolo)
 Glicole metilico (v. 2-metossietanolo)
-
-24
 
 3
 1
@@ -1884,7 +1860,6 @@ Idrocarburi paraffinici, tranne metano
 Isobutilmetilchetone (v. 4-metil-2-pentanone)
 Isopropenilbenzolo
 Isopropilbenzolo
-Mercaptani (v. tioalcooli)
 
 Classe
 
@@ -1902,10 +1877,11 @@ C9H12
 
 2
 2
+25
 
 814.318.142.1
 
-Inquinamento atmosferico
+Protezione dell’equilibrio ecologico
 
 Sostanza
 
@@ -1995,6 +1971,7 @@ C4H8O
 1
 1
 
+Mercaptani (v. tioalcooli)
 MetanoIo (v. alcooli alchilici)
 Metilacetato
 Metilacrilato
@@ -2027,11 +2004,11 @@ Polvere di legno, sotto forma respirabile (tranne polvere
 di faggio e di quercia)
 2-propenal
 
-25
+26
 
 814.318.142.1
 
-Protezione dell'equilibrio ecologico
+Inquinamento atmosferico
 
 Sostanza
 
@@ -2089,8 +2066,8 @@ C8H10
 Sostanze cancerogene
 Definizione
 
-Sono considerate cancerogene le sostanze designate come tali (K) nell'Elenco dei
-valori limite d'esposizione sui posti di lavoro43 dell'Istituto nazionale svizzero di assicurazione contro gli infortuni (INSAI).
+Sono considerate cancerogene le sostanze designate come tali (K) nell’Elenco dei
+valori limite d’esposizione sui posti di lavoro44 dell’Istituto nazionale svizzero di assicurazione contro gli infortuni (INSAI).
 
 82
 
@@ -2098,18 +2075,14 @@ Limitazione delle emissioni
 
 1 Le emissioni di sostanze cancerogene, indipendentemente dal rischio del carico
 
-cancerogeno da esse provocato, devono essere limitate nella maggior misura possibile
-dal punto di vista tecnico e dell'esercizio e sopportabile sotto il profilo economico.
+cancerogeno da esse provocato, devono essere limitate nella maggior misura possibile dal punto di vista tecnico e dell’esercizio e sopportabile sotto il profilo economico.
 2 La emissioni di sostanze cancerogene secondo la cifra 83 devono essere limitate
 
-almeno in modo tale che le concentrazioni d'emissione non superino i valori seguenti:
+almeno in modo tale che le concentrazioni d’emissione non superino i valori seguenti:
 a.
 b.
-c.
 
-43
-
-26
+44
 
 sostanze della classe 1
 con flusso di massa pari o superiore a 0,5 g/h
@@ -2121,21 +2094,25 @@ con flusso di massa pari o superiore a 5 g/h
 
 1 mg/m3
 
+Fonte: Istituto nazionale svizzero di assicurazione contro gli infortuni INSAI, Casella
+postale, 6002 Lucerna.
+
+27
+
+814.318.142.1
+
+c.
+
+Protezione dell’equilibrio ecologico
+
 sostanze della classe 3
 con flusso di massa pari o superiore a 25 g/h
 
 5 mg/m3
 
-Fonte: Istituto nazionale svizzero di assicurazione contro gli infortuni INSAI, Casella
-postale, 6002 Lucerna.
+3 Se il gas di scarico contiene più sostanze della stessa classe, il valore limite se-
 
-814.318.142.1
-
-Inquinamento atmosferico
-
-3 Se il gas di scarico contiene più sostanze della stessa classe, il valore limite secondo
-
-il capoverso 2 vale per la somma di dette sostanze.
+condo il capoverso 2 vale per la somma di dette sostanze.
 
 83
 
@@ -2145,11 +2122,14 @@ Sostanza
 
 Formula chimica
 
-Acrilnitrile
-C3H4N
-Triossido d’antimonio (in forma respirabile), indicato come Sb Sb
-
 Classe
+
+Acrilnitrile
+Triossido d’antimonio (in forma respirabile), indicato come
+Sb
+
+C3H4N
+Sb
 
 3
 2
@@ -2178,10 +2158,7 @@ C4H6
 3
 3
 
-Cadmio e i suoi composti cloruro di cadmio, ossido di cadmio,
-solfato di cadmio, solfuro di cadmio e altri composti presenti
-biologicamente (in forma respirabile), indicati come Cd
-Cd
+Cadmio e i suoi composti cloruro di cadmio, ossido di cadmio, solfato di cadmio, solfuro di cadmio e altri composti presenti biologicamente (in forma respirabile), indicati come Cd Cd
 1-cloro-2,3-epossipropano
 C3H5ClO
 alfa-clorotoluolo
@@ -2205,44 +2182,34 @@ Dibenzo(a,h)antracene
 Fuliggine di diesel
 Sulfato di dietilene
 Dimetilsolfato
-Epicloridrina (v. l-cloro-2,3-epossipropano)
-1,2-epossipropano
-Etilenimina
+
+28
 
 C22H14
 C2H4Br2
 C12H10N2Cl2
 C2H4Cl2
-
-1
-3
-3
-3
-3
-2
-2
-
 C4H10O4S
 C2H6O4S
 
 1
 3
+3
+3
+3
+2
+2
+1
+3
 2
 3
 3
 2
 2
-
-C3H6O
-C2H5N
-
-3
-2
-27
 
 814.318.142.1
 
-Protezione dell'equilibrio ecologico
+Inquinamento atmosferico
 
 Sostanza
 
@@ -2250,10 +2217,17 @@ Formula chimica
 
 Classe
 
+Epicloridrina (v. l-cloro-2,3-epossipropano)
+1,2-epossipropano
+Etilenimina
 Etilenossido
 
+C3H6O
+C2H5N
 C2H4O
 
+3
+2
 3
 
 Idrazina
@@ -2270,41 +2244,36 @@ indicato come nichel
 Ni
 2-nitrotoluolo
 C7H7NO2
-
-1
-
 o-toluidina
 C7H9N
 Tricloroetilene
 C2HCl3
 Polvere di legno di faggio, in forma respirabile
 Polvere di legno di quercia, in forma respirabile
-Triossido e pentossido d'arsenico, acido arsenioso e sali derivati, acido arsenico e sali derivati (in forma respirabile), indicati come As
+Triossido e pentossido d’arsenico, acido arsenioso e sali derivati, acido arsenico e sali derivati (in forma respirabile), indicati come As
 As
-
-3
-3
-3
-3
-
 N-Vinyl-2-pyrrolidon
-
-3
-
-28
 
 C6H9NO
 
+1
+
+2
+3
+3
+3
+3
+3
 2
 3
 
-2
+29
 
 814.318.142.1
 
-Inquinamento atmosferico
+Protezione dell’equilibrio ecologico
 
-Allegato 244
+Allegato 245
 (art. 3 cpv. 2 lett. a)
 
 Limitazioni completive o derogatorie delle emissioni
@@ -2380,9 +2349,9 @@ Forni per il trattamento termico
 Agricoltura e generi alimentari
 Allevamenti
 Impianti per affumicare
-Impianti per il trattamento di carcasse di animali e per l'essiccazione di materie
+Impianti per il trattamento di carcasse di animali e per l’essiccazione di materie
 fecali
-Impianti per l'essiccazione di foraggio fresco
+Impianti per l’essiccazione di foraggio fresco
 ...
 Impianti di torrefazione del caffè e del cacao.
 
@@ -2392,17 +2361,17 @@ Impianti di torrefazione del caffè e del cacao.
 Verniciatura e stampa
 Impianti per l'applicazione di vernici e per la stampa con sostanze organiche
 
-44
+45
 
 Aggiornato giusta il n. II dell'O del 20 nov. 1991 (RU 1992 124), il n. II dell’O
 del 15 dic. 1997 (RU 1998 223) e giusta l'all. 2 n. 5 dell'O del 23 giu. 1999, in vigore
 dal 1° ago. 1999 (RS 916.161).
 
-29
+30
+
+Inquinamento atmosferico
 
 814.318.142.1
-
-Protezione dell'equilibrio ecologico
 
 7
 71
@@ -2410,9 +2379,9 @@ Protezione dell'equilibrio ecologico
 73
 
 Rifuti
-Impianti d'incenerimento di rifiuti urbani e speciali
-Impianti d'incenerimento di legno, carta e rifiuti simili
-Impianti d'incenerimento della lisciva solfitica proveniente dalla produzione di
+Impianti d’incenerimento di rifiuti urbani e speciali
+Impianti d’incenerimento di legno, carta e rifiuti simili
+Impianti d’incenerimento della lisciva solfitica proveniente dalla produzione di
 cellulosa
 
 8
@@ -2447,71 +2416,67 @@ Forni per cemento e forni per klinker di calcio
 Combustibili e rifiuti
 
 1 La cifra 81 non è applicabile per i forni per cemento.
-2 I rifiuti possono essere riciclati o trattati nei forni per cemento soltanto se sulla base
+2 I rifiuti possono essere riciclati o trattati nei forni per cemento soltanto se sulla
 
-del loro tipo, della loro quantità e della loro composizione si prestano a tali operazioni.
-L’Ufficio federale emana direttive.
+base del loro tipo, della loro quantità e della loro composizione si prestano a tali
+operazioni. L’Ufficio federale emana direttive.
 
 112
 
-Ossidi d'azoto
+Ossidi d’azoto
 
-Le emissioni di ossidi d'azoto (monossido e diossido), indicati come diossido d'azoto,
-devono essere limitate nella maggior misura possibile dal punto di vista tecnico e
-dell'esercizio e sopportabile sotto il profilo economico, in ogni caso però almeno a
-800 mg/m3.
+Le emissioni di ossidi d'azoto (monossido e diossido), indicati come diossido
+d'azoto, devono essere limitate nella maggior misura possibile dal punto di vista tecnico e dell'esercizio e sopportabile sotto il profilo economico, in ogni caso però almeno a 800 mg/m3.
 
 113
 
 Ossidi di zolfo
 
-Le emissioni di ossidi di zolfo, indicati come anidride solforosa, non devono superare
-500 mg/m3.
+Le emissioni di ossidi di zolfo, indicati come anidride solforosa, non devono superare 500 mg/m3.
 
-30
+31
 
-Inquinamento atmosferico
+814.318.142.1
 
 12
 121
 
-814.318.142.1
+Protezione dell’equilibrio ecologico
 
 Impianti per la cottura di prodotti in ceramica a base di
 argilla
 Grandezza di riferimento
 
-I valori limite d'emissione si riferiscono ad un tenore in ossigeno dei gas di scarico del
-18 per cento (% vol).
+I valori limite d’emissione si riferiscono ad un tenore in ossigeno dei gas di scarico
+del 18 per cento (% vol).
 
 122
 
 Composti del fluoro
 
-1 I valori limite d'emissione di composti del fluoro secondo l'allegato 1 cifre 5 e 6 non
-
-valgono.
+1 I valori limite d’emissione di composti del fluoro secondo l’allegato 1 cifre 5 e 6
+non valgono.
 2 Le emissioni di composti del fluoro, indicati come acido fluoridrico, non devono
 
 superare 250 g/h.
 
 123
 
-Ossidi d'azoto
+Ossidi d’azoto
 
-Le emissioni di ossidi d'azoto (monossido e diossido), indicati come diossido d'azoto,
-devono essere limitate nella maggior misura possibile dal punto di vista tecnico e
-dell'esercizio e sopportabile sotto il profilo economico; se il flusso di massa è pari o
-superiore a 2000 g/h, dette emissioni non devono comunque superare 150 mg/m3.
+Le emissioni di ossidi d’azoto (monossido e diossido), indicati come diossido
+d’azoto, devono essere limitate nella maggior misura possibile dal punto di vista tecnico e dell'esercizio e sopportabile sotto il profilo economico; se il flusso di massa è
+pari o superiore a 2000 g/h, dette emissioni non devono comunque superare 150
+mg/m3.
 
 124
 
 Sostanze organiche
 
 1 Le limitazioni delle emissioni secondo l'allegato 1 cifra 7 non sono applicabili.
-2 Le emissioni di sostanze organiche sotto forma di gas o vapore vanno indicate come
+2 Le emissioni di sostanze organiche sotto forma di gas o vapore vanno indicate
 
-carbonio totale e non devono superare 100 mg/m3.
+come carbonio totale e non devono superare 100 mg/m3.
 
 125
 
@@ -2528,17 +2493,17 @@ Campo d'applicazione
 Le disposizioni della presente cifra valgono per gli impianti che producono più di 2
 tonnellate di vetro all'anno.
 
-31
+32
 
 814.318.142.1
 
-132
+Inquinamento atmosferico
 
-Protezione dell'equilibrio ecologico
+132
 
 Grandezze di riferimento
 
-I valori limite d'emissione si riferiscono al seguente tenore in ossigeno dei gas di
+I valori limite d’emissione si riferiscono al seguente tenore in ossigeno dei gas di
 scarico:
 a.
 
@@ -2554,13 +2519,13 @@ nei forni a crogioli riscaldati con fiamma
 
 133
 
-Ossidi d'azoto
+Ossidi d’azoto
 
-1 Le limitazioni delle emissioni secondo l'allegato 1 cifra 6 non sono applicabili.
+1 Le limitazioni delle emissioni secondo l’allegato 1 cifra 6 non sono applicabili.
 2 Le
 
-emissioni di ossidi d'azoto (monossido e diossido), indicati come diossido
-d'azoto, devono essere limitate nella maggior misura possibile dal punto di vista tecnico e dell'esercizio e sopportabile sotto il profilo economico; dette emissioni non
+emissioni di ossidi d’azoto (monossido e diossido), indicati come diossido
+d’azoto, devono essere limitate nella maggior misura possibile dal punto di vista tecnico e dell’esercizio e sopportabile sotto il profilo economico; dette emissioni non
 devono superare i valori seguenti:
 a.
 
@@ -2578,19 +2543,17 @@ altro vetro
 
 Polvere
 
-1 La limitazione delle emissioni totali di polvere secondo la cifra 41 dell'allegato non
-
+1 La limitazione delle emissioni totali di polvere secondo la cifra 41 dell’allegato non
 vale.
-2 Le emissioni totali sotto forma di polvere non devono superare 0,4 kg per tonnellata
+2 Le emissioni totali sotto forma di polvere non devono superare 0,4 kg per tonnella-
 
-di vetro prodotto.
+ta di vetro prodotto.
 
 135
 
 Ossidi di zolfo
 
-Le emissioni di ossidi di zolfo provenienti dalla materia prima e indicati come anidride
-solforosa non devono superare 500 mg/m3.
+Le emissioni di ossidi di zolfo provenienti dalla materia prima e indicati come anidride solforosa non devono superare 500 mg/m3.
 
 136
 
@@ -2598,19 +2561,19 @@ Applicabilità della cifra 81
 
 Le disposizioni della cifra 81 sono applicabili.
 
-32
+33
 
 814.318.142.1
-
-Inquinamento atmosferico
 
 2
 21
 211
 
+Protezione dell’equilibrio ecologico
+
 Chimica
 Impianti per la produzione di acido solforico
-Campo d'applicazione
+Campo d’applicazione
 
 Le disposizioni della presente cifra valgono per gli impianti che producono anidride
 solforosa, triossido di zolfo, acido solforico e oleum.
@@ -2619,12 +2582,12 @@ solforosa, triossido di zolfo, acido solforico e oleum.
 
 Anidride solforosa
 
-1 La limitazione delle emissioni di anidride solforosa secondo la cifra 6 dell'allegato 1
+1 La limitazione delle emissioni di anidride solforosa secondo la cifra 6 dell’allegato
 
-non vale.
-2 Le emissioni di anidride solforosa non devono superare 2,6 kg per tonnellata di acido
+1 non vale.
+2 Le emissioni di anidride solforosa non devono superare 2,6 kg per tonnellata di
 
-solforico al 100 per cento.
+acido solforico al 100 per cento.
 
 213
 
@@ -2639,7 +2602,7 @@ Le emissioni di triossido di zolfo non devono superare, in condizioni di gas cos
 Impianti di Claus
 Zolfo
 
-Il grado d'emissione per lo zolfo non deve superare i seguenti valori limite:
+Il grado d’emissione per lo zolfo non deve superare i seguenti valori limite:
 Negli impianti con una capacità
 di produzione di
 
@@ -2662,14 +2625,14 @@ Idrogeno solforato
 1 I gas di scarico devono essere sottoposti ad una postcombustione.
 2 Le emissioni di idrogeno solforato non devono superare 10 mg/m3.
 
-33
+34
 
-814.318.142.1
+Inquinamento atmosferico
 
 23
 231
 
-Protezione dell'equilibrio ecologico
+814.318.142.1
 
 Impianti per la produzione di cloro
 Cloro
@@ -2683,9 +2646,8 @@ sioni di cloro non devono superare 6 mg/m3.
 
 Mercurio
 
-Nell'elettrolisi cloroalcalina secondo il procedimento per amalgama, le emissioni di
-mercurio non devono superare il valore medio annuo di 1,5 g per tonnellata di capacità
-nominale di produzione di cloro.
+Nell’elettrolisi cloroalcalina secondo il procedimento per amalgama, le emissioni di
+mercurio non devono superare il valore medio annuo di 1,5 g per tonnellata di capacità nominale di produzione di cloro.
 
 24
 
@@ -2708,9 +2670,9 @@ Fabbricazione e confezione di prodotti fitosanitari
 1 Chi fabbrica o confeziona prodotti fitosanitari è tenuto a notificarlo all'Ufficio can-
 
 tonale della protezione dell'ambiente.
-2 L’autorità fissa le limitazioni preventive delle emissioni della polvere totale secondo
+2 L’autorità fissa le limitazioni preventive delle emissioni della polvere totale se-
 
-l’articolo 4; l’allegato 1 cifra 41 non è applicabile.
+condo l’articolo 4; l’allegato 1 cifra 41 non è applicabile.
 
 27
 
@@ -2718,21 +2680,20 @@ Impianti per la produzione di nerofumo
 
 Le emissioni totali sotto forma di polvere non devono superare 20 mg/m3.
 
-34
+35
 
-Inquinamento atmosferico
+814.318.142.1
 
 28
 281
 
-814.318.142.1
+Protezione dell’equilibrio ecologico
 
 Impianti per la produzione di carbonio (carbone
 artificiale) o elettrografite mediante combustione
 Sostanze organiche
 
 1 Le emissioni di sostanze organiche, indicate come carbonio totale, non possono
-
 superare le limitazioni delle emissioni secondo le cifre 282-284.
 2 Le limitazioni delle emissioni secondo l’allegato 1 cifra 7 non sono applicabili.
 
@@ -2740,16 +2701,14 @@ superare le limitazioni delle emissioni secondo le cifre 282-284.
 
 Miscelamento e formatura
 
-Le emissioni di sostanze organiche nei gas di scarico di impianti di miscelamento e di
-formatura, nei quali vengono trattati ad alta temperatura pece, catrame o altri prodotti
-leganti o diluenti volatili, non devono superare 100 mg/m3.
+Le emissioni di sostanze organiche nei gas di scarico di impianti di miscelamento e
+di formatura, nei quali vengono trattati ad alta temperatura pece, catrame o altri prodotti leganti o diluenti volatili, non devono superare 100 mg/m3.
 
 283
 
 Combustione
 
 1 Le emissioni di sostanze organiche nei gas di scarico di forni ad un focolare, a più
-
 focolari collegati o a tunnel non devono superare 50 mg/m3.
 2 Le emissioni di sostanze organiche gassose nei gas di scarico di forni anulari per la
 
@@ -2760,34 +2719,31 @@ devono superare 200 mg/m3.
 
 Impregnazione
 
-Le emissioni di sostanze organiche nei gas di scarico di impianti per l'impregnazione,
-nei quali sono usati prodotti impregnanti a base di catrame, non devono superare 50
-mg/m3.
+Le emissioni di sostanze organiche nei gas di scarico di impianti per l'impregnazione, nei quali sono usati prodotti impregnanti a base di catrame, non devono superare 50 mg/m3.
 
 285
 
 Applicabilità della cifra 81
 
-Per gli impianti nei quali si lavorano prodotti mettendoli direttamente in contatto con
-i gas di combustione valgono inoltre le disposizioni della cifra 81.
+Per gli impianti nei quali si lavorano prodotti mettendoli direttamente in contatto
+con i gas di combustione valgono inoltre le disposizioni della cifra 81.
 
-35
+36
 
-814.318.142.1
+Inquinamento atmosferico
 
 3
 31
 311
 
-Protezione dell'equilibrio ecologico
+814.318.142.1
 
 Industria petrolifera
 Raffinerie
-Definizione e campo d'applicazione
+Definizione e campo d’applicazione
 
 Le disposizioni della presente cifra valgono per gli impianti nei quali si procede alla
-distillazione o alla raffinazione di petroli o di prodotti petroliferi e per gli altri impianti
-nei quali si producono idrocarburi.
+distillazione o alla raffinazione di petroli o di prodotti petroliferi e per gli altri impianti nei quali si producono idrocarburi.
 
 312
 312.1
@@ -2795,8 +2751,7 @@ nei quali si producono idrocarburi.
 Forni di raffinerie
 Grandezze di riferimento
 
-1 I valori limite d'emissione si riferiscono ad un tenore di ossigeno nei gas di scarico
-
+1 I valori limite d’emissione si riferiscono ad un tenore di ossigeno nei gas di scarico
 del 3 per cento (% vol).
 2 Per le esigenze in materia di limitazione delle emissioni dei forni di raffinerie è
 
@@ -2806,8 +2761,7 @@ determinante la potenza termica totale della raffineria.
 
 Ossidi di zolfo
 
-Le emissioni di ossidi di zolfo, indicati come anidride solforosa, non devono superare
-le seguenti concentrazioni d'emissione:
+Le emissioni di ossidi di zolfo, indicati come anidride solforosa, non devono superare le seguenti concentrazioni d'emissione:
 a.
 
 350 mg/m3 per una potenza termica pari o inferiore a
@@ -2822,10 +2776,10 @@ b.
 
 312.3
 
-Ossidi d'azoto
+Ossidi d’azoto
 
-Le emissioni di ossidi d'azoto (monossido e diossido), indicati come diossido d'azoto,
-non devono superare 300 mg/m3.
+Le emissioni di ossidi d'azoto (monossido e diossido), indicati come diossido
+d'azoto, non devono superare 300 mg/m3.
 
 313
 
@@ -2833,39 +2787,36 @@ Deposito
 
 1 Per il deposito di petrolio greggio e di prodotti intermedi, che sviluppano, alla
 
-temperatura di 20 °C, una pressione di vapore superiore a 13 mbar, occorre prevedere
-serbatoi con tetto galleggiante, serbatoi con tetto fisso ma membrana galleggiante,
+temperatura di 20 °C, una pressione di vapore superiore a 13 mbar, occorre prevedere serbatoi con tetto galleggiante, serbatoi con tetto fisso ma membrana galleggiante,
 serbatoi con tetto fisso ma raccordo alla condotta del gas della raffineria o misure
 analoghe. I serbatoi con tetto galleggiante devono essere muniti di un'impermeabilizzazione efficace del bordo.
-
-36
-
-814.318.142.1
-
-Inquinamento atmosferico
-
 2 I serbatoi con tetto fisso devono essere muniti di un sistema di ricambio forzato dei
 
 gas; detti gas devono essere convogliati in un sistema di raccolta o in un impianto di
 postcombustione, se:
+37
+
+814.318.142.1
+
+Protezione dell’equilibrio ecologico
+
 a.
 
-i serbatoi contengono liquidi che, in condizioni di deposito, possono emettere
-sostanze della classe 1 ai sensi della cifra 7 dell'allegato 1 o sostanze ai sensi
-della cifra 8 dell'allegato 1 e
+i serbatoi contengono liquidi che, in condizioni di deposito, possono emettere sostanze della classe 1 ai sensi della cifra 7 dell’allegato 1 o sostanze ai
+sensi della cifra 8 dell’allegato 1 e
 
 b.
 
-le emissioni previste superano i flussi di massa indicati nell'allegato 1.
+le emissioni previste superano i flussi di massa indicati nell’allegato 1.
 
 314
 
-Altre fonti d'emissione
+Altre fonti d’emissione
 
 1 I gas e i vapori organici fuoriuscenti devono essere convogliati in un sistema di
 
-raccolta. Essi devono essere riutilizzati, depurati, postcombusti o bruciati (torcia). La
-presente prescrizione vale particolarmente per:
+raccolta. Essi devono essere riutilizzati, depurati, postcombusti o bruciati (torcia).
+La presente prescrizione vale particolarmente per:
 a.
 
 i dispositivi di scarico della pressione e di svuotamento;
@@ -2888,12 +2839,11 @@ la fase di avviamento e di arresto degli impianti;
 
 f.
 
-il travaso di prodotti greggi, intermedi o finiti che sviluppano, alla temperatura
-di 20 °C, una pressione di vapore superiore a 13 mbar.
+il travaso di prodotti greggi, intermedi o finiti che sviluppano, alla temperatura di 20 °C, una pressione di vapore superiore a 13 mbar.
 
-2 I dispositivi di scarico della pressione in caso di catastrofe o d'incendio non devono
+2 I dispositivi di scarico della pressione in caso di catastrofe o d'incendio non devo-
 
-essere raccordati a un sistema di raccolta dei gas.
+no essere raccordati a un sistema di raccolta dei gas.
 
 315
 
@@ -2927,29 +2877,28 @@ Acque di processo e acque di lavaggio reflue
 gassaggio prima della loro immissione in un sistema aperto.
 2 I gas così prodotti devono essere sottoposti a lavaggio o combustione.
 
-37
+38
 
-814.318.142.1
+Inquinamento atmosferico
 
 32
 321
 
-Protezione dell'equilibrio ecologico
+814.318.142.1
 
 Impianti con grandi serbatoi
-Definizione e campo d'applicazione
+Definizione e campo d’applicazione
 
-Le disposizioni della presente cifra valgono per i grandi impianti di deposito con una
-capacità superiore a 500 m3 per serbatoio, adibiti al deposito di prodotti con una
+Le disposizioni della presente cifra valgono per i grandi impianti di deposito con
+una capacità superiore a 500 m3 per serbatoio, adibiti al deposito di prodotti con una
 pressione di vapore superiore a 1 mbar alla temperatura di 20 °C.
 
 322
 
 Deposito
 
-Per il deposito si devono prevedere serbatoi con tetto fisso ma membrana galleggiante
-o serbatoi con tetto galleggiante e impermeabilizzazione efficace del bordo oppure
-misure analoghe atte a ridurre le emissioni.
+Per il deposito si devono prevedere serbatoi con tetto fisso ma membrana galleggiante o serbatoi con tetto galleggiante e impermeabilizzazione efficace del bordo
+oppure misure analoghe atte a ridurre le emissioni.
 
 33
 
@@ -2959,9 +2908,9 @@ Impianti per il travaso di benzina
 
 simili mediante benzina per autoveicoli o per aeromobili deve essere effettuato dal
 basso o mediante altri metodi ugualmente atti a ridurre le emissioni.
-2 Le limitazioni delle emissioni secondo l'allegato 1 cifre 7 e 8 non sono applicabili ai
+2 Le limitazioni delle emissioni secondo l'allegato 1 cifre 7 e 8 non sono applicabili
 
-distributori di benzina.
+ai distributori di benzina.
 3 I distributori di benzina devono essere equipaggiati e funzionare in modo tale che:
 
 a.
@@ -2974,44 +2923,42 @@ loro funzionamento normale;
 b.
 
 durante l'operazione di rifornimento degli autoveicoli muniti di bocchettone
-normalizzato45 del serbatoio vengano emesse al massimo il 10 per cento delle
-sostanze organiche contenute nell'aria compressa; tale esigenza è considerata
-adempita quando i risultati delle misurazioni effettuate da un organo ufficiale
-lo attestano e quando il sistema di ricupero dei vapori è stato installato e funziona conformemente alle norme.
+normalizzato46 del serbatoio vengano emesse al massimo il 10 per cento
+delle sostanze organiche contenute nell'aria compressa; tale esigenza è considerata adempita quando i risultati delle misurazioni effettuate da un organo
+ufficiale lo attestano e quando il sistema di ricupero dei vapori è stato installato e funziona conformemente alle norme.
 
 4 Le disposizioni del capoverso 3 lettera b non sono applicabili per il rifornimento
 
 mediante piccoli apparecchi di distribuzione.
 
-45
-
-38
+46
 
 Norma US SAE 1140
 Fonte: SAE European Office, 27-29 Knowl Piece, Wilbury Way, Hitchin, Herts SG4
 OSX, England.
 
-814.318.142.1
+39
 
-Inquinamento atmosferico
+814.318.142.1
 
 4
 41
 411
 
+Protezione dell’equilibrio ecologico
+
 Metalli
 Fonderie
 Ammine
 
-Le emissioni di ammine, che si producono durante la produzione di anime, non devono
-superare 5 mg/m3.
+Le emissioni di ammine, che si producono durante la produzione di anime, non devono superare 5 mg/m3.
 
 412
 
 Applicabilità della cifra 81
 
-Per gli impianti nei quali si lavorano prodotti mettendoli direttamente in contatto con
-i gas di combustione valgono inoltre le disposizioni della cifra 81.
+Per gli impianti nei quali si lavorano prodotti mettendoli direttamente in contatto
+con i gas di combustione valgono inoltre le disposizioni della cifra 81.
 
 42
 421
@@ -3019,9 +2966,8 @@ i gas di combustione valgono inoltre le disposizioni della cifra 81.
 Cubilotti
 Polvere
 
-1 La limitazione delle emissioni totali di polvere secondo la cifra 41 dell'allegato 1 non
-
-vale.
+1 La limitazione delle emissioni totali di polvere secondo la cifra 41 dell’allegato 1
+non vale.
 2 Le emissioni totali sotto forma di polvere non devono superare, per tonnellata di
 
 ferro fuso, i valori limite seguenti:
@@ -3050,21 +2996,19 @@ Applicabilità della cifra 81
 
 Le disposizioni della cifra 81 sono applicabili.
 
-39
+40
 
-814.318.142.1
+Inquinamento atmosferico
 
 43
 431
 
-Protezione dell'equilibrio ecologico
+814.318.142.1
 
 Impianti per la produzione di alluminio
 Composti del fluoro
 
-1 La limitazione delle emissioni di composti del fluoro secondo le cifre 5 e 6 dell'al-
-
-legato 1 non vale.
+1 La limitazione delle emissioni di composti del fluoro secondo le cifre 5 e 6 dell’allegato 1 non vale.
 2 Le emissioni di composti del fluoro, indicati come acido fluoridrico, non devono
 
 superare in totale 700 g per tonnellata di alluminio prodotto.
@@ -3076,7 +3020,7 @@ devono superare 250 g per tonnellata di alluminio prodotto.
 
 Valutazione delle emissioni
 
-Per valutare se i valori d'emissione sono rispettati si fa la media delle emissioni misurate durante un periodo d'esercizio di un mese.
+Per valutare se i valori d’emissione sono rispettati si fa la media delle emissioni misurate durante un periodo d’esercizio di un mese.
 
 44
 441
@@ -3084,7 +3028,7 @@ Per valutare se i valori d'emissione sono rispettati si fa la media delle emissi
 Impianti per la rifusione di metalli non ferrosi
 Sostanze organiche
 
-1 La limitazione delle emissioni secondo la cifra 7 dell'allegato 1 non vale.
+1 La limitazione delle emissioni secondo la cifra 7 dell’allegato 1 non vale.
 2 Le emissioni di sostanze organiche, indicate come carbonio totale, non devono su-
 
 perare 50 mg/m3.
@@ -3093,8 +3037,8 @@ perare 50 mg/m3.
 
 Applicabilità della cifra 81
 
-Per gli impianti nei quali si lavorano prodotti mettendoli direttamente in contatto con
-i gas di combustione valgono inoltre le disposizioni della cifra 81.
+Per gli impianti nei quali si lavorano prodotti mettendoli direttamente in contatto
+con i gas di combustione valgono inoltre le disposizioni della cifra 81.
 
 45
 451
@@ -3109,21 +3053,22 @@ Le emissioni totali sotto forma di polvere non devono superare 10 mg/m3.
 Disposizioni completive per gli impianti di zincatura a
 caldo
 
-1 I valori limite d'emissione si riferiscono ad una quantità d'aria espulsa di 3000 m 3
+1 I valori limite d'emissione si riferiscono ad una quantità d'aria espulsa di 3000 m3
 
 all'ora per ogni m2 di superficie del bagno di zinco.
-40
 
-Inquinamento atmosferico
+41
 
 814.318.142.1
 
-2 Le emissioni del bagno di zinco devono essere captate nella misura dell'80 per cento
+Protezione dell’equilibrio ecologico
 
-almeno, mediante campana, cappa, aspirazione sui bordi o mezzi analoghi.
-3 Le emissioni si misurano solo durante il periodo d'immersione. Il periodo d'immer-
+2 Le emissioni del bagno di zinco devono essere captate nella misura dell’80 per
 
-sione inizia al primo e finisce all'ultimo contatto del prodotto con il bagno di zinco.
+cento almeno, mediante campana, cappa, aspirazione sui bordi o mezzi analoghi.
+3 Le emissioni si misurano solo durante il periodo d’immersione. Il periodo d’immer-
+
+sione inizia al primo e finisce all’ultimo contatto del prodotto con il bagno di zinco.
 
 46
 461
@@ -3131,9 +3076,8 @@ sione inizia al primo e finisce all'ultimo contatto del prodotto con il bagno di
 Impianti per la produzione di accumulatori al piombo
 Piombo
 
-1 I gas di scarico degli impianti devono essere raccolti e convogliati in un impianto di
-
-depolverizzazione.
+1 I gas di scarico degli impianti devono essere raccolti e convogliati in un impianto
+di depolverizzazione.
 2 Le emissioni di piombo non devono superare 1 mg/m3.
 
 462
@@ -3143,16 +3087,17 @@ Vapori di acido solforico
 1 I vapori di acido solforico, che si sprigionano durante la formazione, devono essere
 
 raccolti e convogliati in un impianto di depurazione dei gas di scarico.
-2 Le emissioni di acido solforico, indicate come H SO , non devono superare 1 mg/m3.
-2
-4
+2 Le
+
+emissioni di acido solforico, indicate come H2SO4, non devono superare
+1 mg/m3.
 
 463
 
 Applicabilità della cifra 81
 
-Per gli impianti nei quali si lavorano prodotti mettendoli direttamente in contatto con
-i gas di combustione valgono inoltre le disposizioni della cifra 81.
+Per gli impianti nei quali si lavorano prodotti mettendoli direttamente in contatto
+con i gas di combustione valgono inoltre le disposizioni della cifra 81.
 
 47
 471
@@ -3168,28 +3113,28 @@ dell'allegato 5 cifra 4 lettere a–c.
 
 Grandezze di riferimento
 
-I valori limite d'emissione si riferiscono ad un tenore di ossigeno nei gas di scarico del
-5 per cento (% vol).
+I valori limite d'emissione si riferiscono ad un tenore di ossigeno nei gas di scarico
+del 5 per cento (% vol).
 
-41
+42
 
-814.318.142.1
+Inquinamento atmosferico
 
 473
 
-Protezione dell'equilibrio ecologico
+814.318.142.1
 
-Ossidi d'azoto
+Ossidi d’azoto
 
-Le emissioni di ossidi d'azoto, indicati come diossido d'azoto, non devono superare i
+Le emissioni di ossidi d’azoto, indicati come diossido d’azoto, non devono superare i
 valori secondo il diagramma seguente:
 
 474
 
 Misurazioni
 
-Le emissioni vanno misurate sia quando il carico corrisponde almeno all'80 per cento
-del carico nominale sia quando la temperatura d'esercizio è al massimo.
+Le emissioni vanno misurate sia quando il carico corrisponde almeno all’80 per
+cento del carico nominale sia quando la temperatura d'esercizio è al massimo.
 
 475
 
@@ -3197,21 +3142,21 @@ Applicabilità della cifra 81
 
 Le disposizioni della cifra 81 sono applicabili.
 
-42
+43
 
-Inquinamento atmosferico
+814.318.142.1
 
 5
 51
 511
 
-814.318.142.1
+Protezione dell’equilibrio ecologico
 
 Agricoltura e generi alimentari
 Allevamenti
-Campo d'applicazione
+Campo d’applicazione
 
-Le disposizioni della presente cifra valgono per gli impianti per l'allevamento tradizionale e per quelli per l'allevamento intensivo.
+Le disposizioni della presente cifra valgono per gli impianti per l’allevamento tradizionale e per quelli per l’allevamento intensivo.
 
 512
 
@@ -3219,10 +3164,8 @@ Distanze minime
 
 1 Gli impianti devono essere costruiti rispettando le distanze minime dalle zone abi-
 
-tate, conformemente alle regole riconosciute in zootecnia. Come tali valgono in particolare le raccomandazioni della Stazione di ricerche d'economia aziendale e di genio
-rurale46.
-2 Le distanze minime possono essere ridotte, se l'aria di scarico maleodorante viene
-
+tate, conformemente alle regole riconosciute in zootecnia. Come tali valgono in particolare le raccomandazioni della Stazione di ricerche d’economia aziendale e di genio rurale47.
+2 Le distanze minime possono essere ridotte, se l’aria di scarico maleodorante viene
 purificata.
 
 513
@@ -3231,13 +3174,13 @@ Impianti di ventilazione
 
 Gli impianti di ventilazione devono essere conformi alle regole tecniche riconosciute
 in materia di ventilazione. Come tali valgono in particolare le raccomandazioni delle
-Norme svizzere sul clima nelle stalle47.
+Norme svizzere sul clima nelle stalle48.
 
 52
 521
 
 Impianti per affumicare
-Campo d'applicazione
+Campo d’applicazione
 
 Le disposizioni della presente cifra valgono per gli impianti nei quali si affumicano
 carne, salumi e pesce.
@@ -3250,22 +3193,23 @@ Per la produzione di fumo la cifra 81 non è applicabile.
 
 523
 
-46
-47
-
 Sostanze organiche
 
-Ottenibile presso la Stazione federale di ricerche in economia e tecnologia agricola, 8355
-Tänikon.
-Ottenibile presso l’Istituto delle scienze degli animali da reddito, Centro PF, 8092 Zurigo.
+1 La limitazione delle emissioni secondo la cifra 7 dell'allegato 1 non vale.
 
-43
+47
+48
+
+44
+
+Ottenibile presso la Stazione federale di ricerche in economia e tecnologia agricola,
+8355 Tänikon.
+Ottenibile presso l’Istituto delle scienze degli animali da reddito, Centro PF, 8092 Zurigo.
 
 814.318.142.1
 
-Protezione dell'equilibrio ecologico
+Inquinamento atmosferico
 
-1 La limitazione delle emissioni secondo la cifra 7 dell'allegato 1 non vale.
 2 Le emissioni di sostanze organiche sono indicate come carbonio totale. Esse non
 
 devono superare i seguenti valori:
@@ -3273,7 +3217,7 @@ a.
 b.
 c.
 
-per l'affumicatura a caldo:
+per l’affumicatura a caldo:
 con un flusso di massa di 50 g/h o più
 
 50 mg/m3
@@ -3291,8 +3235,8 @@ con un flusso di massa superiore a 300 g/h
 53
 
 Impianti per il trattamento di carcasse di animali
-e per l'essicazione di materie fecali
-Definizione e campo d'applicazione
+e per l’essicazione di materie fecali
+Definizione e campo d’applicazione
 
 531
 
@@ -3303,9 +3247,7 @@ gli stabilimenti che trattano le carcasse di animali;
 
 b.
 
-le installazioni nelle quali le carcasse di animali, loro parti o prodotti di origine
-animale sono raccolti e depositati in vista del trattamento o dell'eliminazione
-in uno stabilimento che tratta le carcasse di animali;
+le installazioni nelle quali le carcasse di animali, loro parti o prodotti di origine animale sono raccolti e depositati in vista del trattamento o dell'eliminazione in uno stabilimento che tratta le carcasse di animali;
 
 c.
 
@@ -3321,7 +3263,7 @@ gli impianti per l'essiccazione di materie fecali.
 
 532
 
-Esigenze in materia di costruzione e d'esercizio
+Esigenze in materia di costruzione e d’esercizio
 
 1 Gli impianti di produzione e i depositi dai quali possono sprigionarsi odori devono
 
@@ -3335,20 +3277,20 @@ depurazione.
 
 Applicabilità della cifra 81
 
-Per gli impianti nei quali si lavorano prodotti mettendoli direttamente in contatto con
-i gas di combustione valgono inoltre le disposizioni della cifra 81.
+Per gli impianti nei quali si lavorano prodotti mettendoli direttamente in contatto
+con i gas di combustione valgono inoltre le disposizioni della cifra 81.
 
-44
+45
 
-Inquinamento atmosferico
+814.318.142.1
 
 54
 541
 
-814.318.142.1
+Protezione dell’equilibrio ecologico
 
-Impianti per l'essiccazione di foraggio fresco
-Campo d'applicazione
+Impianti per l’essiccazione di foraggio fresco
+Campo d’applicazione
 
 Le disposizioni della presente cifra valgono per gli impianti nei quali vengono essiccati erba, piante di mais e foraggi verdi simili, nonché vinacce, patate e fette di
 barbabietole da zucchero.
@@ -3365,8 +3307,8 @@ economico; non devono comunque superare 150 mg/m3.
 
 Applicabilità della cifra 81
 
-Per gli impianti nei quali si lavorano prodotti mettendoli direttamente in contatto con
-i gas di combustione valgono inoltre le disposizioni della cifra 81.
+Per gli impianti nei quali si lavorano prodotti mettendoli direttamente in contatto
+con i gas di combustione valgono inoltre le disposizioni della cifra 81.
 
 55
 
@@ -3378,11 +3320,11 @@ i gas di combustione valgono inoltre le disposizioni della cifra 81.
 Impianti di torrefazione del caffè e del cacao
 Sostanze organiche
 
-1 La limitazione delle emissioni secondo la cifra 7 dell'allegato 1 non vale.
-2 Le emissioni di sostanze organiche sotto forma di gas e di vapore sono indicate come
+1 La limitazione delle emissioni secondo la cifra 7 dell’allegato 1 non vale.
+2 Le emissioni di sostanze organiche sotto forma di gas e di vapore sono indicate
 
-carbonio totale. Negli impianti con una capacità di torrefazione superiore a 100 kg di
-prodotto greggio all'ora, le emissioni non devono superare i valori seguenti:
+come carbonio totale. Negli impianti con una capacità di torrefazione superiore a
+100 kg di prodotto greggio all'ora, le emissioni non devono superare i valori seguenti:
 a.
 
 impianti con una capacità di torrefazione fino a 750 kg/h
@@ -3399,37 +3341,37 @@ impianti con una capacità di torrefazione superiore a 750 kg/h
 
 Applicabilità della cifra 81
 
-Per gli impianti nei quali si lavorano prodotti mettendoli direttamente in contatto con
-i gas di combustione valgono inoltre le disposizioni della cifra 81.
+Per gli impianti nei quali si lavorano prodotti mettendoli direttamente in contatto
+con i gas di combustione valgono inoltre le disposizioni della cifra 81.
 
-45
+46
 
 814.318.142.1
+
+Inquinamento atmosferico
 
 6
 61
 611
 
-Protezione dell'equilibrio ecologico
-
 Verniciatura e stampa
-Impianti per l'applicazione di vernici e per la stampa
+Impianti per l’applicazione di vernici e per la stampa
 con sostanze organiche
-Campo d'applicazione
+Campo d’applicazione
 
 1 Le disposizioni della presente cifra valgono:
 
 a.
 
-per gli impianti per l'applicazione di vernici e per la stampa con sostanze organiche come colori, vernici o sostanze plastiche;
+per gli impianti per l’applicazione di vernici e per la stampa con sostanze organiche come colori, vernici o sostanze plastiche;
 
 b.
 
-gli impianti per l'impregnazione.
+gli impianti per l’impregnazione.
 
-2 Esse valgono sia per i reparti nei quali si procede all'applicazione e all'evaporazione
+2 Esse valgono sia per i reparti nei quali si procede all’applicazione e all’evapora-
 
-sia per i relativi impianti d'essiccazione e di cottura.
+zione sia per i relativi impianti d’essiccazione e di cottura.
 
 612
 
@@ -3452,32 +3394,27 @@ per la verniciatura a polverizzazione
 
 Emissioni dovute ai solventi
 
-1 La limitazione delle emissioni secondo la cifra 71 dell'allegato 1 non vale per le
-
+1 La limitazione delle emissioni secondo la cifra 71 dell’allegato 1 non vale per le
 emissioni di sostanze organiche, sotto forma di gas o di vapore, delle classi 2 e 3 ai
-sensi della cifra 72 dell'allegato 1.
+sensi della cifra 72 dell’allegato 1.
 2 Dette emissioni sono indicate come carbonio totale; per un flusso di massa pari o
 
 superiore a 3 kg/h non devono superare in totale 150 mg/m3.
 3 Se si impiegano colori contenenti come solvente acqua e unicamente etanolo in
 
-quantità non superiore al 15 per cento (% massa), le emissioni di etanolo non devono
-superare 300 mg/m3 per un flusso di massa pari o superiore a 3 kg/h.
+quantità non superiore al 15 per cento (% massa), le emissioni di etanolo non devono superare 300 mg/m3 per un flusso di massa pari o superiore a 3 kg/h.
 
 614
 
-Gas di scarico di impianti d'essiccazione e di cottura
+Gas di scarico di impianti d’essiccazione e di cottura
 
 1 Le limitazioni delle emissioni secondo l'allegato 1 cifra 7 non sono applicabili agli
 
-impianti nei quali l'essiccazione o la cottura avviene a temperature superiori a 120 °C.
-2 Per flussi di massa superiori a 250 g/h le emissioni di sostanze organiche sotto forma
+impianti nei quali l'essiccazione o la cottura avviene a temperature superiori a
+120 °C.
+2 Per flussi di massa superiori a 250 g/h le emissioni di sostanze organiche sotto
 
-di gas o di vapore, indicate come carbonio totale, non devono superare i valori
-seguenti:
-
-46
-
+forma di gas o di vapore, indicate come carbonio totale, non devono superare i valori seguenti:
 a.
 
 20 mg/m3 per le macchine tipografiche per stampa offset a rulli;
@@ -3485,17 +3422,18 @@ a.
 b.
 
 50 mg/m3 per le altre macchine.
-
-Inquinamento atmosferico
-
-615
+47
 
 814.318.142.1
 
+615
+
+Protezione dell’equilibrio ecologico
+
 Applicabilità della cifra 81
 
-Per gli impianti nei quali si lavorano prodotti mettendoli direttamente in contatto con
-i gas di combustione valgono inoltre le disposizioni della cifra 81.
+Per gli impianti nei quali si lavorano prodotti mettendoli direttamente in contatto
+con i gas di combustione valgono inoltre le disposizioni della cifra 81.
 
 7
 71
@@ -3510,9 +3448,10 @@ Campo d'applicazione e definizioni
 ciati o sottoposti a decomposizione termica i rifiuti urbani e quelli speciali. Sono
 esclusi gli impianti d’incenerimento di legno, carta e di rifiuti simili (cifra 72), gli
 impianti d’incenerimento della lisciva solfitica proveniente dalla produzione di cellulosa (cifra 73) e i forni per cemento (cifra 11).
-2 Sono considerati rifiuti urbani quelli provenienti dalle economie domestiche e quelli
+2 Sono
 
-loro assimilabili per composizione. Si tratta segnatamente di:
+considerati rifiuti urbani quelli provenienti dalle economie domestiche e
+quelli loro assimilabili per composizione. Si tratta segnatamente di:
 a.
 
 rifiuti di giardino;
@@ -3551,32 +3490,32 @@ rifiuti ai sensi dell'allegato 5 cifra 3 capoverso 2 lettera b.
 
 3 Sono considerati rifiuti speciali quelli che sono menzionati nell'ordinanza del 12
 
-novembre 198648 sul traffico dei rifiuti speciali (OTRS).
+novembre 198649 sul traffico dei rifiuti speciali (OTRS).
 
 712
 
 Applicabilità dell'allegato 1
 
-1 Le limitazioni delle emissioni secondo l'allegato 1 cifra 7 non sono applicabili.
-2 Nella misura in cui valgono le limitazioni delle emissioni secondo l'allegato 1, esse
+1 Le limitazioni delle emissioni secondo l’allegato 1 cifra 7 non sono applicabili.
+2 Nella misura in cui valgono le limitazioni delle emissioni secondo l’allegato 1, esse
 
 sono applicabili indipendentemente dai flussi di massa ivi fissati.
+
+49
 
 48
 
 RS 814.610
 
-47
-
 814.318.142.1
+
+Inquinamento atmosferico
 
 713
 
-Protezione dell'equilibrio ecologico
-
 Grandezze di riferimento e valutazione delle emissioni
 
-1 I valori limite d'emissione si riferiscono ai seguenti tenori di ossigeno nei gas di
+1 I valori limite d’emissione si riferiscono ai seguenti tenori di ossigeno nei gas di
 
 scarico:
 a.
@@ -3595,11 +3534,11 @@ insieme a rifiuti liquidi o gassosi.
 
 2 Per la valutazione delle emissioni sono determinanti le medie dei valori misurati su
 
-un periodo d'esercizio di parecchie ore.
+un periodo d’esercizio di parecchie ore.
 
 714
 
-Valori limite d'emissione
+Valori limite d’emissione
 
 1 Le emissioni non devono superare i valori seguenti:
 
@@ -3616,15 +3555,16 @@ indicati come metalli, in totale
 
 1 mg/m3
 
+c.
+
 Mercurio e cadmio nonché i loro composti,
 indicati come metalli, ciascuno
 
 0,1 mg/m3
 
-c.
 d.
 
-Ossidi di zolfo, indicati come anidride solforosa 50 mg/m3
+Ossidi di zolfo, indicati come anidride solforosa
 
 e.
 
@@ -3664,15 +3604,18 @@ h.
 i.
 k.
 
-2 Per gli impianti con un tenore di ossidi d'azoto (monossido e diossido), indicati come
+50 mg/m3
 
-diossido d'azoto, nel gas grezzo, pari o superiore a 1000 mg/m3, l'autorità può stabilire,
-in deroga al capoverso 1 lettera h, un valore limite d'emissione dell'ammoniaca e dei
-composti dell'ammoniaca meno severo.
+2 Per gli impianti con un tenore di ossidi d'azoto (monossido e diossido), indicati
 
-48
+come diossido d'azoto, nel gas grezzo, pari o superiore a 1000 mg/m3, l'autorità può
+stabilire, in deroga al capoverso 1 lettera h, un valore limite d'emissione dell'ammoniaca e dei composti dell'ammoniaca meno severo.
 
-Inquinamento atmosferico
+49
+
+814.318.142.1
+
+Protezione dell’equilibrio ecologico
 
 715
 
@@ -3682,8 +3625,6 @@ Inquinamento atmosferico
 
 Sorveglianza
 
-814.318.142.1
-
 1 Si devono continuamente misurare e registrare:
 
 a.
@@ -3692,23 +3633,22 @@ la temperatura dei gas di scarico sia nella zona di consunzione sia nel camino;
 
 b.
 
-il tenore di ossigeno nei gas di scarico all'uscita della zona di consunzione;
+il tenore di ossigeno nei gas di scarico all’uscita della zona di consunzione;
 
 c.
 
 il tenore di monossido di carbonio nei gas di scarico.
 
-2 Il funzionamento dell'impianto di depurazione dei gas di scarico deve essere sor-
+2 Il funzionamento dell’impianto di depurazione dei gas di scarico deve essere sor-
 
-vegliato in modo continuo mediante misurazione di un valore d'emissione o di un altro
-parametro idoneo dell'esercizio come la temperatura dei gas di scarico, la caduta di
-pressione o il flusso d'acqua del depuratore dei gas combusti.
+vegliato in modo continuo mediante misurazione di un valore d’emissione o di un
+altro parametro idoneo dell’esercizio come la temperatura dei gas di scarico, la caduta di pressione o il flusso d’acqua del depuratore dei gas combusti.
 
 717
 
 Deposito
 
-I rifiuti maleodoranti e i rifiuti che producono vapori pericolosi devono essere depositati in locali chiusi o in sili. L'aria di scarico deve essere aspirata e depurata.
+I rifiuti maleodoranti e i rifiuti che producono vapori pericolosi devono essere depositati in locali chiusi o in sili. L’aria di scarico deve essere aspirata e depurata.
 
 718
 
@@ -3725,7 +3665,7 @@ urbani.
 719
 
 Incenerimento di rifiuti particolarmente pericolosi
-per l'ambiente
+per l’ambiente
 
 1 Prima di bruciare rifiuti dai quali potrebbero sprigionarsi emissioni particolarmente
 
@@ -3736,25 +3676,25 @@ d'incenerimento su piccole quantità, le future emissioni e ne deve comunicare i
 allo stesso tempo altamente tossiche e difficilmente degradabili come gli idrocarburi
 aromatici polialogenati.
 
-49
+50
 
-814.318.142.1
+Inquinamento atmosferico
 
 72
 721
 
-Protezione dell'equilibrio ecologico
+814.318.142.1
 
-Impianti d'incenerimento di legno, carta e rifiuti simili
-Campo d'applicazione
+Impianti d’incenerimento di legno, carta e rifiuti simili
+Campo d’applicazione
 
 1 Le disposizioni della presente cifra valgono per gli impianti nei quali vengono bru-
 
 ciati o sottoposti a decomposizione termica rifiuti composti dalle seguenti sostanze,
-frammisti o meno a legna da ardere ai sensi dell'allegato 5:
+frammisti o meno a legna da ardere ai sensi dell’allegato 5:
 a.
 
-legname di scarto ai sensi dell'allegato 5 cifra 3 capoverso 2 lettera a;
+legname di scarto ai sensi dell’allegato 5 cifra 3 capoverso 2 lettera a;
 
 b.
 
@@ -3762,21 +3702,21 @@ carta e cartone:
 
 c.
 
-altri rifiuti della combustione dei quali si producono emissioni simili a quelle
-prodotte dai rifiuti secondo le lettere a e b.
+altri rifiuti della combustione dei quali si producono emissioni simili a
+quelle prodotte dai rifiuti secondo le lettere a e b.
 
 2 Se tali rifiuti sono bruciati insieme ai rifiuti di cui alla cifra 711, valgono le dispo-
 
 sizioni della cifra 71.
-3 Le disposizioni della presente cifra non sono applicabili per i forni per cemento (cifra
+3 Le disposizioni della presente cifra non sono applicabili per i forni per cemento
 
-11).
+(cifra 11).
 
 722
 
 Grandezze di riferimento
 
-I valori d'emissione si riferiscono ad un tenore di ossigeno nei gas di scarico dell'11
+I valori d’emissione si riferiscono ad un tenore di ossigeno nei gas di scarico dell’11
 per cento (% vol).
 
 723
@@ -3795,7 +3735,7 @@ Le emissioni di piombo e zinco, insieme, non devono superare 5 mg/m3.
 
 Sostanze organiche
 
-1 Le limitazioni d'emissione secondo l'allegato 1 cifra 7 non sono applicabili.
+1 Le limitazioni d’emissione secondo l’allegato 1 cifra 7 non sono applicabili.
 2 Le emissioni di sostanze organiche gassose, indicate come carbonio totale, non
 
 devono superare 50 mg/m3.
@@ -3805,17 +3745,17 @@ devono superare 50 mg/m3.
 Monossido di carbonio
 
 Le emissioni di monossido di carbonio non devono superare 250 mg/m3.
-50
-
-Inquinamento atmosferico
-
-727
+51
 
 814.318.142.1
 
+727
+
+Protezione dell’equilibrio ecologico
+
 Regolazione della combustione
 
-L'impianto deve funzionare con una regolazione automatica del sistema di comando
+L’impianto deve funzionare con una regolazione automatica del sistema di comando
 della combustione.
 
 728
@@ -3828,11 +3768,11 @@ potenza termica inferiore a 350 kW.
 73
 731
 
-Impianti d'incenerimento della lisciva solfitica
+Impianti d’incenerimento della lisciva solfitica
 proveniente dalla produzione di cellulosa
 Ossidi di zolfo
 
-1 La limitazione delle emissioni secondo la cifra 6 dell'allegato 1 non vale.
+1 La limitazione delle emissioni secondo la cifra 6 dell’allegato 1 non vale.
 2 Le emissioni di ossidi di zolfo, indicati come anidride solforosa, non devono supe-
 
 rare 4,0 kg per tonnellata di lisciva bruciata.
@@ -3841,8 +3781,7 @@ rare 4,0 kg per tonnellata di lisciva bruciata.
 
 Valutazione delle emissioni
 
-Per valutare se i valori limite d'emissione sono rispettati, si fa la media delle emissioni
-misurate durante un periodo d'esercizio di 24 ore.
+Per valutare se i valori limite d’emissione sono rispettati, si fa la media delle emissioni misurate durante un periodo d’esercizio di 24 ore.
 
 8
 81
@@ -3851,37 +3790,33 @@ Altri impianti
 Impianti nei quali il trattamento del prodotto avviene
 per contatto immediato con i gas di combustione
 
-1 Si possono impiegare solo i combustibili secondo l'allegato 5.
+1 Si possono impiegare solo i combustibili secondo l’allegato 5.
 
 2 Per le emissioni di ossidi di zolfo prodotte da combustibili l’allegato 1 cifra 6 non
-
-vale. Se si impiegano combustibili di qualità B, le emissioni di ossidi di zolfo, indicate
-come anidride solforosa, devono essere limitate in modo tale da non risultare superiori
-a quelle che si produrrebbero impiegando i rispettivi combustibili di qualità A, senza
-ridurne le emissioni.
+vale. Se si impiegano combustibili di qualità B, le emissioni di ossidi di zolfo, indicate come anidride solforosa, devono essere limitate in modo tale da non risultare
+superiori a quelle che si produrrebbero impiegando i rispettivi combustibili di qualità A, senza ridurne le emissioni.
 3 Per le emissioni di ossidi di zolfo prodotte da merci trattate vale l’allegato 1 cifra 6.
 
-51
+52
 
-814.318.142.1
+Inquinamento atmosferico
 
 82
 821
 
-Protezione dell'equilibrio ecologico
+814.318.142.1
 
 Motori a combustione stazionari
 Grandezze di riferimento
 
-I valori limite d'emissione si riferiscono ad un tenore di ossigeno nei gas di scarico del
-5 per cento (% vol).
+I valori limite d’emissione si riferiscono ad un tenore di ossigeno nei gas di scarico
+del 5 per cento (% vol).
 
 822
 
 Combustibili e carburanti
 
-I motori a combustione stazionari possono essere alimentati soltanto con combustibili
-e carburanti ai sensi dell’allegato 5.
+I motori a combustione stazionari possono essere alimentati soltanto con combustibili e carburanti ai sensi dell’allegato 5.
 
 823
 
@@ -3893,9 +3828,9 @@ Le emissioni sotto forma di polvere non devono superare 50 mg/m3.
 
 Ossidi d’azoto e monossido di carbonio
 
-1 Le emissioni dei motori a combustione stazionari con una potenza termica superiore
+1 Le emissioni dei motori a combustione stazionari con una potenza termica supe-
 
-a 100 kW non devono superare i seguenti valori limite:
+riore a 100 kW non devono superare i seguenti valori limite:
 a.
 
 per il monossido di carbonio
@@ -3915,7 +3850,6 @@ all’anno con tali sostanze
 250 mg/m3
 
 2 Per i motori a combustione di gruppi elettrogeni d’emergenza che vengono fatti
-
 funzionare al massimo per 50 ore all’anno, l’autorità fissa la limitazione preventiva
 delle emissioni secondo l’articolo 4. Il capoverso 1 e l’allegato 1 non sono applicabili.
 
@@ -3923,17 +3857,18 @@ delle emissioni secondo l’articolo 4. Il capoverso 1 e l’allegato 1 non sono
 
 Banchi di collaudo
 
-Per i banchi di collaudo sui quali i motori a combustione vengono sottoposti a prove,
-l’autorità fissa la limitazione preventiva delle emissioni secondo l’articolo 4; l’allegato 1 e l’allegato 2 cifre 821-824 non sono applicabili.
+Per i banchi di collaudo sui quali i motori a combustione vengono sottoposti a
+prove, l’autorità fissa la limitazione preventiva delle emissioni secondo l’articolo 4;
+l’allegato 1 e l’allegato 2 cifre 821-824 non sono applicabili.
 
-52
+53
 
 814.318.142.1
 
-Inquinamento atmosferico
-
 83
 831
+
+Protezione dell’equilibrio ecologico
 
 Turbine a gas
 Grandezza di riferimento
@@ -3992,28 +3927,29 @@ Per un flusso di massa pari o superiore a 2,5 kg/h le emissioni di ossidi di zol
 
 Ossidi d’azoto
 
-Le emissioni di ossidi di azoto (monossido e diossido), indicati come diossido d’azoto,
-non devono superare i seguenti valori limite:
+Le emissioni di ossidi di azoto (monossido e diossido), indicati come diossido
+d’azoto, non devono superare i seguenti valori limite:
 a.
 
 per una potenza termica pari o inferiore a 40 MW:
 1. in caso di alimentazione con combustibili gassosi ai sensi
 dell’allegato 5 cifra 41 lettere d ed e, se l’impianto è fatto
+funzionare per almeno l’80 per cento all’anno con tali sostanze
 
-53
+54
+
+150 mg/m3
 
 814.318.142.1
 
-Protezione dell'equilibrio ecologico
+Inquinamento atmosferico
 
-funzionare per almeno l’80 per cento all’anno con tali sostanze
+120 mg/m3
+
 2. in caso di alimentazione con altri combustibili
 b.
 
 837
-
-150 mg/m3
-120 mg/m3
 
 per una potenza termica superiore a 40 MW:
 1. in caso di alimentazione con combustibili gassosi ai sensi
@@ -4027,21 +3963,22 @@ dell’allegato 5 cifra 41
 
 Banchi di collaudo e gruppi elettrogeni d’emergenza
 
-1 Per i banchi di collaudo sui quali le turbine a gas sono sottoposte a prove, l’autorità
+1 Per
 
-fissa la limitazione preventiva delle emissioni secondo l’articolo 4; l’allegato 1 e
-l’allegato 2 cifre 831-836 non sono applicabili.
-2 Per le turbine a gas dei gruppi elettrogeni d’emergenza che vengono fatte funzionare
+i banchi di collaudo sui quali le turbine a gas sono sottoposte a prove,
+l’autorità fissa la limitazione preventiva delle emissioni secondo l’articolo 4;
+l’allegato 1 e l’allegato 2 cifre 831-836 non sono applicabili.
+2 Per le turbine a gas dei gruppi elettrogeni d’emergenza che vengono fatte funzio-
 
-al massimo per 50 ore all’anno, l’autorità fissa la limitazione preventiva delle
-emissioni secondo l’articolo 4; l’allegato 1 e l’allegato 2 cifre 833, 834 e 836 non sono
-applicabili.
+nare al massimo per 50 ore all’anno, l’autorità fissa la limitazione preventiva delle
+emissioni secondo l’articolo 4; l’allegato 1 e l’allegato 2 cifre 833, 834 e 836 non
+sono applicabili.
 
 84
 841
 
 Impianti per la produzione di truciolati
-Campo d'applicazione
+Campo d’applicazione
 
 Le disposizioni della presente cifra valgono per gli impianti nei quali i truciolati
 vengono prodotti con un procedimento a secco.
@@ -4071,31 +4008,29 @@ Sostanze organiche
 2 Le emissioni di sostanze organiche sotto forma di gas o di vapore, misurate a una
 
 temperatura di 150 °C, vanno indicate come carbonio totale.
-
-54
-
-Inquinamento atmosferico
-
-814.318.142.1
-
 3 Dette emissioni devono essere limitate nella maggior misura possibile dal punto di
 
 vista tecnico e dell'esercizio e sopportabile sotto il profilo economico; esse non devono comunque superare 350 g per tonnellata di legno impiegato (assolutamente
 secco).
 
+55
+
+814.318.142.1
+
 844
+
+Protezione dell’equilibrio ecologico
 
 Applicabilità della cifra 81
 
-Per gli impianti nei quali si lavorano prodotti mettendoli direttamente in contatto con
-i gas di combustione valgono inoltre le disposizioni della cifra 81.
+Per gli impianti nei quali si lavorano prodotti mettendoli direttamente in contatto
+con i gas di combustione valgono inoltre le disposizioni della cifra 81.
 
 85
 
 Pulitura di prodotti tessili
 
 1 Le disposizioni della presente cifra valgono per gli impianti di pulitura di prodotti
-
 tessili che utilizzano idrocarburi alogenati.
 2 Il portello di carico della macchina per la pulitura di prodotti tessili deve restare
 
@@ -4103,13 +4038,13 @@ bloccato, mediante un dispositivo automatico di sicurezza, fintanto che la conce
 dei 2 g/m3.
 3 La concentrazione di cui al capoverso 1, determinante per il bloccaggio della porta,
 
-deve essere sorvegliata in modo continuo, mediante un appropriato metodo di misurazione nei pressi della porta all'interno della macchina.
+deve essere sorvegliata in modo continuo, mediante un appropriato metodo di misurazione nei pressi della porta all’interno della macchina.
 4 Prima di essere levati dalla macchina, i capi di vestiario devono avere una tempe-
 
 ratura di almeno 35 °C.
-5 Se l'aria che si trova all'interno della macchina viene aspirata, occorre poi depurarla
+5 Se l'aria che si trova all'interno della macchina viene aspirata, occorre poi depurar-
 
-mediante un filtro a carbone attivo o un dispositivo equivalente.
+la mediante un filtro a carbone attivo o un dispositivo equivalente.
 6 L'aria dei locali d'esercizio va aspirata in modo che in detti locali esista continua-
 
 mente una depressione.
@@ -4131,13 +4066,13 @@ Monossido di carbonio
 
 Le emissioni di monossido di carbonio non devono superare 50 mg/m3.
 
-55
+56
 
-814.318.142.1
+Inquinamento atmosferico
 
 87
 
-Protezione dell'equilibrio ecologico
+814.318.142.1
 
 Impianti per il trattamento della superficie
 
@@ -4151,14 +4086,12 @@ presentano un punto di ebollizione inferiore a 150°C.
 funzionare come segue:
 a.
 
-gli oggetti e i prodotti devono essere trattati in una cappa che, fatta eccezione
-delle aperture che servono all’aspirazione dei gas di scarico, è chiusa;
+gli oggetti e i prodotti devono essere trattati in una cappa che, fatta eccezione delle aperture che servono all’aspirazione dei gas di scarico, è chiusa;
 
 b.
 
-un dispositivo automatico di bloccaggio deve impedire che si possano togliere
-gli oggetti e i prodotti prima che la concentrazione degli idrocarburi alogenati
-sia pari o inferiore a 1 g/m3 nell’area dalla quale vengono tolti;
+un dispositivo automatico di bloccaggio deve impedire che si possano togliere gli oggetti e i prodotti prima che la concentrazione degli idrocarburi
+alogenati sia pari o inferiore a 1 g/m3 nell’area dalla quale vengono tolti;
 
 c.
 
@@ -4170,14 +4103,12 @@ limitazioni delle emissioni secondo l’allegato 1 cifre 7 e 8 non sono applicab
 
 d.
 
-al momento di introdurre nell’impianto o di togliere da esso idrocarburi alogenati, le emissioni devono essere ridotte mediante un sistema di ricupero dei
-gas o provvedimenti equivalenti.
+al momento di introdurre nell’impianto o di togliere da esso idrocarburi alogenati, le emissioni devono essere ridotte mediante un sistema di ricupero
+dei gas o provvedimenti equivalenti.
 
 3 Se in un impianto le esigenze di cui al capoverso 2 lettere a e b non possono essere
 
-rispettate perché gli oggetti e i prodotti trattati sono ingombranti, le emissioni devono
-essere ridotte nella maggior misura possibile dal punto di vista tecnico e dell’esercizio
-e sopportabile sotto il profilo economico mediante provvedimenti come
+rispettate perché gli oggetti e i prodotti trattati sono ingombranti, le emissioni devono essere ridotte nella maggior misura possibile dal punto di vista tecnico e dell’esercizio e sopportabile sotto il profilo economico mediante provvedimenti come
 l’incapsulamento, la chiusura ermetica, la separazione dall’aria di scarico dell’impianto, camere di separazione o l’aspirazione.
 
 88
@@ -4186,46 +4117,44 @@ Cantieri edili
 
 1 Le emissioni provenienti da cantieri edili devono essere limitate nella maggior mi-
 
-sura possibile dal punto di vista tecnico e dell’esercizio e sopportabile sotto il profilo
-economico in particolare mediante limitazioni delle emissioni delle macchine e degli
-apparecchi impiegati nonché mediante un adeguato svolgimento delle operazioni. In
-tale contesto occorre considerare il tipo, la grandezza e l’ubicazione del cantiere
-nonché la durata dei lavori di costruzione. L’Ufficio federale emana direttive.
+sura possibile dal punto di vista tecnico e dell’esercizio e sopportabile sotto il profilo economico in particolare mediante limitazioni delle emissioni delle macchine e
+degli apparecchi impiegati nonché mediante un adeguato svolgimento delle operazioni. In tale contesto occorre considerare il tipo, la grandezza e l’ubicazione del
+cantiere nonché la durata dei lavori di costruzione. L’Ufficio federale emana direttive.
 2 I valori limite delle emissioni secondo l’allegato 1 non sono applicabili alle mac-
 
 chine di cantiere e ai cantieri edili.
-56
-
-Inquinamento atmosferico
-
-89
-
-814.318.142.1
-
-Strumenti di lavoro con motori a combustione
-
-1 Le emissioni provenienti da strumenti di lavoro quali seghe a catena o falciatrici
-
-devono essere ridotte nella maggior misura possibile dal punto di vista tecnico e
-dell’esercizio e sopportabile sotto il profilo economico mediante provvedimenti come
-interventi tecnici sui motori, l’impiego di carburanti adeguati e il trattamento dei gas
-di scarico. L’Ufficio federale emana direttive.
-2 Le limitazioni delle emissioni ai sensi dell’allegato 1 non sono applicabili.
 
 57
 
 814.318.142.1
 
-Protezione dell'equilibrio ecologico
+89
 
-Allegato 349
+Protezione dell’equilibrio ecologico
+
+Strumenti di lavoro con motori a combustione
+
+1 Le emissioni provenienti da strumenti di lavoro quali seghe a catena o falciatrici
+devono essere ridotte nella maggior misura possibile dal punto di vista tecnico e
+dell’esercizio e sopportabile sotto il profilo economico mediante provvedimenti
+come interventi tecnici sui motori, l’impiego di carburanti adeguati e il trattamento
+dei gas di scarico. L’Ufficio federale emana direttive.
+2 Le limitazioni delle emissioni ai sensi dell’allegato 1 non sono applicabili.
+
+58
+
+814.318.142.1
+
+Inquinamento atmosferico
+
+Allegato 350
 (art. 3 cpv. 2 lett. b)
 
 Limitazioni completive o derogatorie delle emissioni
 degli impianti a combustione
 1
 
-Campo d'applicazione
+Campo d’applicazione
 
 1 Le disposizioni del presente allegato valgono per gli impianti a combustione che
 
@@ -4257,7 +4186,7 @@ Disposizioni generali
 Combustibili
 
 Gli impianti a combustione ai sensi della cifra 1 possono essere alimentati soltanto
-con combustibili ai sensi dell'allegato 5.
+con combustibili ai sensi dell’allegato 5.
 
 22
 
@@ -4265,16 +4194,14 @@ Controllo degli impianti a combustione
 
 1 I seguenti impianti a combustione non sottostanno al controllo periodico ai sensi
 
-dell'articolo 13 capoverso 3:
+dell’articolo 13 capoverso 3:
 
-49
-
-58
+50
 
 a.
 
 gli impianti a combustione che vengono fatti funzionare per meno di 100 ore
-durante l'anno civile;
+durante l’anno civile;
 
 b.
 
@@ -4283,19 +4210,22 @@ che servono unicamente a riscaldare locali singoli;
 
 c.
 
-i generatori di calore ad azione istantanea per il riscaldamento dell'acqua potabile, con una potenza termica pari o inferiore a 35 kW;
+i generatori di calore ad azione istantanea per il riscaldamento dell’acqua potabile, con una potenza termica pari o inferiore a 35 kW;
 
 d.
 
-gli scaldacqua a gas ad accumulazione, con una capienza pari o inferiore a 30
-litri d'acqua, che servono esclusivamente alla preparazione dell'acqua calda;
+gli scaldacqua a gas ad accumulazione, con una capienza pari o inferiore a
+30 litri d’acqua, che servono esclusivamente alla preparazione dell’acqua
+calda;
 
-Nuovo testo giusta il n. II dell'O del 20 nov. 1991 (RU 1992 124). Aggiornato giusta il n.
-I dell'O del 15 dic. 1997, in vigore dal 1° mar. 1998 (RU 1998 223).
+Nuovo testo giusta il n. II dell’O del 20 nov. 1991 (RU 1992 124). Aggiornato giusta il
+n. I dell’O del 15 dic. 1997, in vigore dal 1° mar. 1998 (RU 1998 223).
 
-Inquinamento atmosferico
+59
 
 814.318.142.1
+
+Protezione dell’equilibrio ecologico
 
 e.
 
@@ -4304,13 +4234,14 @@ pari o inferiore a 70 kW;
 
 f.
 
-gli impianti a combustione alimentati con legna, con una potenza termica pari
-o inferiore a 70 kW, nella misura in cui si impieghi unicamente legna da ardere
-ai sensi dell'allegato 5 cifra 3 capoverso 1 lettera a o b.
+gli impianti a combustione alimentati con legna, con una potenza termica
+pari o inferiore a 70 kW, nella misura in cui si impieghi unicamente legna da
+ardere ai sensi dell’allegato 5 cifra 3 capoverso 1 lettera a o b.
 
-2 Negli impianti a combustione con una potenza termica pari o inferiore a 350 kW non
+2 Negli impianti a combustione con una potenza termica pari o inferiore a 350 kW
 
-è obbligatorio effettuare la misurazione periodica delle emissioni di ossidi d'azoto.
+non è obbligatorio effettuare la misurazione periodica delle emissioni di ossidi
+d'azoto.
 
 23
 
@@ -4318,14 +4249,12 @@ Misurazione e valutazione delle emissioni
 
 1 Per ogni singolo focolare, le emissioni vanno misurate, a funzionamento costante,
 
-per i vari carichi termici importanti ai fini della valutazione: di solito sono tali almeno
-il carico termico minimo e massimo nei quali l'impianto viene fatto funzionare in
+per i vari carichi termici importanti ai fini della valutazione: di solito sono tali almeno il carico termico minimo e massimo nei quali l'impianto viene fatto funzionare in
 condizioni normali d'esercizio.
-2 Negli impianti che vengono fatti funzionare con un ventilatore per la fuliggine o con
+2 Negli impianti che vengono fatti funzionare con un ventilatore per la fuliggine o
 
-analoghi dispositivi di depurazione le emissioni di polvere devono essere misurate e
-valutate su un periodo di trenta minuti. La misurazione deve comprendere la fase di
-depurazione.
+con analoghi dispositivi di depurazione le emissioni di polvere devono essere misurate e valutate su un periodo di trenta minuti. La misurazione deve comprendere la
+fase di depurazione.
 
 24
 
@@ -4341,8 +4270,7 @@ a più focolari
 
 1 Se più focolari formano un'unità d'esercizio, per la limitazione delle emissioni di
 
-ogni singolo focolare è determinante la potenza termica (allegato 1 cifra 24) dell'intera
-unità d'esercizio (potenza termica totale).
+ogni singolo focolare è determinante la potenza termica (allegato 1 cifra 24) dell'intera unità d'esercizio (potenza termica totale).
 2 La potenza termica totale risulta dalla somma delle potenze termiche dei singoli
 
 focolari dell'unità d'esercizio.
@@ -4350,23 +4278,24 @@ focolari dell'unità d'esercizio.
 
 a.
 
+60
+
 ai singoli focolari con una potenza termica pari o inferiore a 1 MW, nella
 misura in cui un altro o altri focolari della medesima unità d'esercizio siano
 alimentati con lo stesso combustibile;
 
+Inquinamento atmosferico
+
 b.
-
-ai singoli focolari con una potenza termica pari o inferiore a 5 MW, nella
-misura in cui nessun altro focolare della medesima unità d'esercizio sia alimentato con lo stesso combustibile.
-59
-
-814.318.142.1
 
 4
 41
 411
 
-Protezione dell'equilibrio ecologico
+814.318.142.1
+
+ai singoli focolari con una potenza termica pari o inferiore a 5 MW, nella
+misura in cui nessun altro focolare della medesima unità d'esercizio sia alimentato con lo stesso combustibile.
 
 Impianti a combustione alimentati con olio
 Impianti a combustione alimentati con olio «extra
@@ -4404,16 +4333,16 @@ b. impianti con una potenza termica superiore a 350 kW
 150 mg/m3
 30 mg/m3
 
-Osservazione: La presente limitazione delle emissioni concerne unicamente gli impianti muniti di un dispositivo di denitrificazione.
+Osservazione: La presente limitazione delle emissioni concerne unicamente gli impianti
+muniti di un dispositivo di denitrificazione.
 
 2 Per la limitazione delle emissioni di ossidi di zolfo sono applicabili i valori limite
 
-sul tenore di zolfo secondo l’allegato 5 cifra 11. Le limitazioni delle emissioni secondo
-l’allegato 1 cifra 6 non sono applicabili per gli ossidi di zolfo.
+sul tenore di zolfo secondo l’allegato 5 cifra 11. Le limitazioni delle emissioni secondo l’allegato 1 cifra 6 non sono applicabili per gli ossidi di zolfo.
 
 412
 
-Disposizioni completive sulle emissioni di ossidi d'azoto
+Disposizioni completive sulle emissioni di ossidi d’azoto
 
 1 I valori limite d'emissione di ossidi d'azoto valgono per gli impianti seguenti, sol-
 
@@ -4426,19 +4355,18 @@ b.
 
 impianti con una potenza termica da 350 kW a 1 MW.
 
-2 Qualora non fosse possibile rispettare il valore limite d'emissione di ossidi d'azoto
-
-di 150 mg/m3 conformemente alla cifra 411, sia per ragioni tecniche o d'esercizio sia
-per ragioni di sopportabilità economica, l'autorità può fissare un valore limite meno
-severo, per gli impianti nei quali il vettore calorico ha una temperatura superiore a 150
-°C. Le emissioni di ossidi d'azoto, indicati come diossido d'azoto, non devono
-comunque superare 250 mg/m3.
-60
+61
 
 814.318.142.1
 
-Inquinamento atmosferico
+Protezione dell’equilibrio ecologico
 
+2 Qualora non fosse possibile rispettare il valore limite d’emissione di ossidi d’azoto
+di 150 mg/m3 conformemente alla cifra 411, sia per ragioni tecniche o d’esercizio sia
+per ragioni di sopportabilità economica, l'autorità può fissare un valore limite meno
+severo, per gli impianti nei quali il vettore calorico ha una temperatura superiore a
+150 °C. Le emissioni di ossidi d'azoto, indicati come diossido d'azoto, non devono
+comunque superare 250 mg/m3.
 3 I valori limiti d'emissione degli ossidi d'azoto si riferiscono ad un tenore di azoto
 
 legato organicamente nel combustibile di 140 mg/kg. Se il tenore in azoto è più elevato, le emissioni di ossidi d'azoto, indicati come diossido d'azoto, possono essere
@@ -4448,17 +4376,16 @@ devono essere inferiori di 0,2 mg/m3 per ogni mg in meno di azoto nel combustibi
 
 413
 
-Particelle d'olio non completamente combuste
+Particelle d’olio non completamente combuste
 
-1 I gas di scarico degli impianti a combustione alimentati con olio «extra leggero» non
+1 I gas di scarico degli impianti a combustione alimentati con olio «extra leggero»
 
-devono contenere particelle d'olio non completamente combuste.
+non devono contenere particelle d'olio non completamente combuste.
 2 Normalmente i gas di scarico sono da considerare privi di particelle d'olio non
 
 completamente combuste, se nell'ambito dei controlli periodici dell'impianto i valori
 limite d'emissione del monossido di carbonio secondo la cifra 411 sono rispettati. In
-presenza di odori, l'autorità può procedere ad un test supplementare dell'olio mediante
-solventi.
+presenza di odori, l'autorità può procedere ad un test supplementare dell'olio mediante solventi.
 
 414
 
@@ -4492,9 +4419,14 @@ d'identificazione.
 1992.
 4 Qualora non fosse possibile adempiere le esigenze di cui al capoverso 1 sia per ra-
 
-gioni tecniche o d'esercizio sia per ragioni di sopportabilità economica, per le caldaie
-nelle quali la temperatura massima del termovettore è superiore a 110 °C, l'autorità
-può fissare valori limite meno severi.
+gioni tecniche o d'esercizio sia per ragioni di sopportabilità economica, per le caldaie nelle quali la temperatura massima del termovettore è superiore a 110 °C, l'autorità può fissare valori limite meno severi.
+
+62
+
+814.318.142.1
+
+Inquinamento atmosferico
+
 5 Nelle caldaie con bruciatore ad aria soffiata, che sono state messe in commercio
 
 prima del 1° gennaio 1993 e nelle quali la temperatura massima dell'acqua è limitata
@@ -4506,19 +4438,14 @@ impianti con una potenza termica pari o inferiore a 70 kW
 
 10 per cento
 
-61
-
-814.318.142.1
 b.
-
-42
-421
-
-Protezione dell'equilibrio ecologico
 
 impianti con una potenza termica superiore a 70 kW
 
 9 per cento
+
+42
+421
 
 Impianti a combustione alimentati con olio «medio»
 e «pesante»
@@ -4598,11 +4525,10 @@ mg/m3
 
 30
 
-1) Osservazione: La presente limitazione delle emissioni concerne unicamente gli impianti mu-
+1) Osservazione: La presente limitazione delle emissioni concerne unicamente gli impianti
 
-niti di un dispositivo di denitrificazione.
-
-2 Per quanto concerne gli ossidi di zolfo, il valore limite di emissione di 1700 mg/m 3
+muniti di un dispositivo di denitrificazione.
+2 Per quanto concerne gli ossidi di zolfo, il valore limite di emissione di 1700 mg/m3
 
 è considerato rispettato se nell'olio da riscaldamento impiegato il tenore di zolfo non
 supera l'1 per cento (% massa).
@@ -4614,20 +4540,19 @@ Impiego degli oli da riscaldamento «medio» e «pesante»
 Gli oli da riscaldamento «medio» e «pesante» non possono essere impiegati negli
 impianti o nelle unità d'esercizio che sviluppano una potenza termica inferiore a
 5 MW, se alimentati con tali combustibili.
-
-62
+63
 
 814.318.142.1
-
-Inquinamento atmosferico
 
 5
 51
 511
 
+Protezione dell’equilibrio ecologico
+
 Impianti a combustione alimentati con carbone o legna
 Impianti a combustione alimentati con carbone
-Valori limite d'emissione
+Valori limite d’emissione
 
 1 Le emissioni degli impianti a combustione alimentati con carbone, mattonelle di
 
@@ -4645,8 +4570,8 @@ mg/m3
 – Monossido di carbonio (CO) mg/m3
 – Ossidi di zolfo (SOx), indicati
 come anidride solforosa
-(SO2)
 mg/m3
+(SO2)
 – Tasso d'emissione dello zolfo
 – focolare a griglia/a carbone
 polverizzato
@@ -4755,45 +4680,37 @@ oltre
 Osservazioni:
 – Nella tabella, il trattino indica che non è prescritta alcuna limitazione, nè nell'allegato 3 nè
 nell'allegato 1.
-– Negli impianti per i quali è prescritta una limitazione del tasso d'emissione dello zolfo devono
-essere rispettati contemporaneamente sia il valore limite d'emissione degli ossidi
+– Negli impianti per i quali è prescritta una limitazione del tasso d'emissione dello zolfo devono essere rispettati contemporaneamente sia il valore limite d'emissione degli ossidi
 di zolfo, sia la limitazione del tasso d'emissione dello zolfo.
-1) Per gli impianti con una potenza termica pari o inferiore a 2,5 MW detto valore vale soltanto
-per il funzionamento a pieno carico.
+1) Per gli impianti con una potenza termica pari o inferiore a 2,5 MW detto valore vale soltanto per il funzionamento a pieno carico.
 2) La presente limitazione delle emissioni concerne unicamente gli impianti muniti di un dispositivo di denitrificazione.
 2 L’autorità fissa le limitazioni preventive delle emissioni di sostanze anorganiche
 
 prevalentemente sotto forma di polvere come i composti del cloro e del fluoro, secondo l’articolo 4; l’allegato 1 cifra 5 e le limitazioni delle emissioni di composti del
 cloro e del fluoro secondo l’allegato 1 cifra 6 non sono applicabili.
-3 Per quanto concerne gli ossidi di zolfo, il valore limite d'emissione di 2000 mg/m3 è
+3 Per quanto concerne gli ossidi di zolfo, il valore limite d'emissione di 2000 mg/m3
 
-considerato rispettato se l'impianto è alimentato con carbone, mattonelle di carbone o
-coke di qualità A ai sensi dell'allegato 5.
-
-63
+è considerato rispettato se l'impianto è alimentato con carbone, mattonelle di carbone o coke di qualità A ai sensi dell'allegato 5.
+64
 
 814.318.142.1
 
-512
+Inquinamento atmosferico
 
-Protezione dell'equilibrio ecologico
+512
 
 Controlli e misurazioni
 
-Negli impianti con una potenza termica pari o inferiore a 70 kW, di regola si considera
-che il valore limite d'emissione del monossido di carbonio è rispettato se l'impianto,
-per quanto riguarda il combustibile e le modalità di funzionamento, viene fatto
-funzionare in conformità alle istruzioni del fabbricante. Se esiste il sospetto che le
-immissioni, per quanto concerne il fumo o l'odore, siano eccessive, l'autorità può far
-procedere ad una misurazione complementare del monossido di carbonio.
+Negli impianti con una potenza termica pari o inferiore a 70 kW, di regola si considera che il valore limite d'emissione del monossido di carbonio è rispettato se l'impianto, per quanto riguarda il combustibile e le modalità di funzionamento, viene
+fatto funzionare in conformità alle istruzioni del fabbricante. Se esiste il sospetto che
+le immissioni, per quanto concerne il fumo o l'odore, siano eccessive, l'autorità può
+far procedere ad una misurazione complementare del monossido di carbonio.
 
 513
 
 Impiego di carbone di qualità B
 
-Il carbone, le mattonelle di carbone o il coke di qualità B non possono essere impiegati
-negli impianti o nelle unità d'esercizio che sviluppano una potenza termica inferiore a
-5 MW, se alimentati con tali combustibili.
+Il carbone, le mattonelle di carbone o il coke di qualità B non possono essere impiegati negli impianti o nelle unità d'esercizio che sviluppano una potenza termica inferiore a 5 MW, se alimentati con tali combustibili.
 
 52
 521
@@ -4801,17 +4718,17 @@ negli impianti o nelle unità d'esercizio che sviluppano una potenza termica inf
 Impianti a combustione alimentati con legna
 Tipi di impianto e di combustibile
 
-1 La legna da ardere ai sensi dell'allegato 5 cifra 3 capoverso 1 può alimentare soltanto
+1 La legna da ardere ai sensi dell'allegato 5 cifra 3 capoverso 1 può alimentare sol-
 
-gli impianti idonei al rispettivo tipo di legna.
+tanto gli impianti idonei al rispettivo tipo di legna.
 2 Negli impianti con una potenza termica pari o inferiore a 40 kW che si caricano a
 
-mano e nei caminetti si possono inoltre bruciare solo legna allo stato naturale, in pezzi,
-e i rami secchi e le pigne ai sensi dell'allegato 5 cifra 3 capoverso 1 lettera a.
+mano e nei caminetti si possono inoltre bruciare solo legna allo stato naturale, in
+pezzi, e i rami secchi e le pigne ai sensi dell'allegato 5 cifra 3 capoverso 1 lettera a.
 
 522
 
-Valori limite d'emissione
+Valori limite d’emissione
 
 1 Le emissioni degli impianti a combustione alimentati con legna da ardere ai sensi
 
@@ -4826,8 +4743,6 @@ i valori limite si riferiscono
 ad un tenore di ossigeno
 nei gas di scarico di
 – Particelle solide in totale
-
-64
 
 % vol
 mg/m3
@@ -4860,9 +4775,11 @@ oltre
 11
 50
 
+65
+
 814.318.142.1
 
-Inquinamento atmosferico
+Protezione dell’equilibrio ecologico
 
 Potenza termica
 da 20 a
@@ -4893,9 +4810,7 @@ da 1 a
 oltre
 5 MW
 
-mg/m3
-
-40001)
+mg/m3 40001)
 
 2000
 
@@ -4970,7 +4885,6 @@ nell'allegato 1.
 2) Si veda l'allegato l cifra 6, valore limite dell'ossido d'azoto.
 3) La presente limitazione delle emissioni concerne unicamente gli impianti muniti di un dispositivo di denitrificazione.
 2 Sono salve le esigenze particolari secondo la cifra 523 relative ai nuovi impianti a
-
 combustione da caricare a mano.
 3 L’autorità fissa le limitazioni preventive delle emissioni di composti del cloro e di
 
@@ -4983,54 +4897,49 @@ applicabili.
 Esigenze particolari relative agli impianti a combustione
 da caricare a mano
 
-Se funzionando al 30 per cento della potenza nominale non sono in grado di rispettare
-i valori limite d’emissione secondo la cifra 522, le nuove caldaie con carica manuale
-devono essere munite di un accumulatore di calore in grado di assorbire almeno la
-metà dell’energia termica fornita alla potenza nominale da ogni carica.
+Se funzionando al 30 per cento della potenza nominale non sono in grado di rispettare i valori limite d’emissione secondo la cifra 522, le nuove caldaie con carica manuale devono essere munite di un accumulatore di calore in grado di assorbire almeno la metà dell’energia termica fornita alla potenza nominale da ogni carica.
 
-65
+66
 
-814.318.142.1
+Inquinamento atmosferico
 
 524
 
-Protezione dell'equilibrio ecologico
+814.318.142.1
 
 Misurazioni e controlli
 
-1 Per gli impianti a combustione con una potenza termica pari o inferiore a 70 kW, di
+1 Per gli impianti a combustione con una potenza termica pari o inferiore a 70 kW,
 
-regola il valore limite d'emissione del monossido di carbonio è considerato rispettato,
-se è accertato che l'impianto vien fatto funzionare conformemente alle regole e viene
-alimentato esclusivamente con legna da ardere ai sensi dell'allegato 5 cifra 3
+di regola il valore limite d'emissione del monossido di carbonio è considerato rispettato, se è accertato che l'impianto vien fatto funzionare conformemente alle regole e
+viene alimentato esclusivamente con legna da ardere ai sensi dell'allegato 5 cifra 3
 capoverso 1 lettere a e b. Se esiste il sospetto che le immissioni, per quanto concerne
 il fumo o l'odore, siano eccessive, l'autorità può far procedere ad una misurazione
 complementare del monossido di carbonio.
-2 Per gli impianti a combustione con una potenza termica da 70 kW a 1 MW, di regola,
+2 Per gli impianti a combustione con una potenza termica da 70 kW a 1 MW, di re-
 
-nell'ambito dei controlli periodici, i valori limite della polvere sono considerati
-rispettati, se è accertato che il valore limite del monossido di carbonio è rispettato, che
-rispetto alla prima misurazione esistono condizioni d'esercizio paragonabili e che, in
-occasione della prima misurazione, sia il valore limite della polvere sia quello del
-monossido di carbonio erano rispettati.
+gola, nell'ambito dei controlli periodici, i valori limite della polvere sono considerati
+rispettati, se è accertato che il valore limite del monossido di carbonio è rispettato,
+che rispetto alla prima misurazione esistono condizioni d'esercizio paragonabili e
+che, in occasione della prima misurazione, sia il valore limite della polvere sia
+quello del monossido di carbonio erano rispettati.
 3 Le emissioni vanno misurate quando l'impianto ha raggiunto la temperatura d'eser-
 
 cizio. Di solito la misurazione inizia con la messa in funzione dell'alimentazione di
 combustibile.
-4 Nei focolari da caricare a mano, con combustione inferiore o superiore, in deroga al
+4 Nei focolari da caricare a mano, con combustione inferiore o superiore, in deroga
 
-capoverso 3, la misurazione deve iniziare cinque minuti dopo che la massima quantità
-di combustibile, indicata dal fabbricante, sia stata messa sopra uno strato di brace
-sufficiente per l'accensione.
+al capoverso 3, la misurazione deve iniziare cinque minuti dopo che la massima
+quantità di combustibile, indicata dal fabbricante, sia stata messa sopra uno strato di
+brace sufficiente per l'accensione.
 5 Determinante per la valutazione è la media delle emissioni misurate su un periodo
-
 di trenta minuti.
 
 6
 61
 
 Impianti a combustione alimentati con gas
-Valori limite d'emissione
+Valori limite d’emissione
 
 Le emissioni degli impianti a combustione alimentati con combustibili gassosi non
 devono superare i seguenti valori:
@@ -5038,13 +4947,11 @@ Impianti a combustione alimentati a gas
 – Grandezze di riferimento:
 i valori limite si riferiscono ad un tenore di ossigeno nei gas di scarico di
 – Monossido di carbonio (CO)
-– Ossidi d'azoto (NOx), indicati come diossido d'azoto (NO2):
+– Ossidi d’azoto (NOx), indicati come diossido d’azoto (NO2):
 a. negli impianti ai sensi dell'articolo 20 capoverso 1 lettere a–d
 – bruciatori atmosferici a gas con una potenza termica
 pari o inferiore a 12 kW
 – altri impianti
-
-66
 
 3 % vol
 100 mg/m3
@@ -5052,11 +4959,13 @@ pari o inferiore a 12 kW
 120 mg/m3
 80 mg/m3
 
+67
+
 814.318.142.1
 
-Inquinamento atmosferico
-
 b.
+
+Protezione dell’equilibrio ecologico
 
 negli impianti con una potenza termica superiore a 350 kW
 – con temperatura del vettore calorico fino a 110 °C
@@ -5067,36 +4976,35 @@ negli impianti con una potenza termica superiore a 350 kW
 110 mg/m3
 30 mg/m3
 
-1) Osservazione: La presente limitazione delle emissioni concerne unicamente gli impianti mu-
+1) Osservazione: La presente limitazione delle emissioni concerne unicamente gli impianti
 
-niti di un dispositivo di denitrificazione.
+muniti di un dispositivo di denitrificazione.
 
 62
 
 Disposizioni completive concernenti le emissioni
-di ossidi d'azoto
+di ossidi d’azoto
 
-1 Per i seguenti impianti i valori limite concernenti gli ossidi d'azoto valgono soltanto
+1 Per i seguenti impianti i valori limite concernenti gli ossidi d’azoto valgono soltanto per quelli messi in commercio dopo il 31 dicembre 1992:
 
-per quelli messi in commercio dopo il 31 dicembre 1992:
 a.
 
-impianti ai sensi dell'articolo 20;
+impianti ai sensi dell’articolo 20;
 
 b.
 
 impianti con una potenza termica compresa fra 350 kW e 1 MW.
 
-2 Qualora non fosse possibile rispettare il valore limite d'emissione di ossidi d'azoto
+2 Qualora non fosse possibile rispettare il valore limite d’emissione di ossidi d’azoto
 
 di 110 mg/m3, sia per ragioni tecniche o d'esercizio, sia per ragioni di sopportabilità
 economica, l'autorità può fissare un valore limite meno severo, per gli impianti nei
 quali la temperatura del vettore calorico è superiore a 150 °C. Le emissioni di ossidi
 d'azoto, indicati come diossido d'azoto, non devono comunque superare 200 mg/m3.
-3 In deroga alla cifra 61 e per quanto concerne gli ossidi d'azoto, per gli impianti a gas
+3 In deroga alla cifra 61 e per quanto concerne gli ossidi d'azoto, per gli impianti a
 
-alimentati con combustibili gassosi ai sensi dell'allegato 5 cifra 41 capoverso 1 lettere
-b, d ed e valgono valori limite d'emissione superiori di 10 mg/m3.
+gas alimentati con combustibili gassosi ai sensi dell'allegato 5 cifra 41 capoverso 1
+lettere b, d ed e valgono valori limite d'emissione superiori di 10 mg/m3.
 4 Per gli impianti ai sensi dell’articolo 20 capoverso 1 lettere f e g, non valgono le
 
 limitazioni delle emissioni di ossidi d’azoto secondo l’allegato 1 cifra 6 e secondo
@@ -5129,19 +5037,21 @@ con bruciatore a due velocità:
 
 2 I valori limite di perdita di calore attraverso i gas di scarico secondo il capoverso 1
 
-valgono per gli impianti che sono stati messi in commercio dopo il 31 dicembre 1992.
+valgono per gli impianti che sono stati messi in commercio dopo il 31 dicembre
+1992.
 
-67
+68
+
+Inquinamento atmosferico
 
 814.318.142.1
 
-Protezione dell'equilibrio ecologico
+3 Qualora non fosse possibile adempire le esigenze di cui al capoverso 1 sia per ra-
 
-3 Qualora non fosse possibile adempire le esigenze di cui al capoverso 1 sia per ragioni
-
-tecniche o d'esercizio sia per ragioni di sopportabilità economica, l'autorità può fissare
-valori limite meno severi, per le caldaie con bruciatore ad aria soffiata alimentato a
-gas, nelle quali la temperatura massima del termovettore è superiore a 110 °C.
+gioni tecniche o d'esercizio sia per ragioni di sopportabilità economica, l'autorità
+può fissare valori limite meno severi, per le caldaie con bruciatore ad aria soffiata
+alimentato a gas, nelle quali la temperatura massima del termovettore è superiore a
+110 °C.
 4 Nelle caldaie con bruciatore ad aria soffiata alimentato a gas, messe in commercio
 
 prima del 1° gennaio 1993 e nelle quali la temperatura massima dell'acqua è limitata
@@ -5166,17 +5076,16 @@ Caldaie con bruciatore atmosferico
 1 Nelle caldaie e nei generatori di calore a circolazione, di potenza termica pari o in-
 
 feriore a 350 kW e muniti di bruciatore atmosferico a gas, nei quali viene impiegata
-come vettore calorico acqua, la cui temperatura massima è limitata a 110 °C, le perdite
-di calore attraverso i gas di scarico non devono superare i valori seguenti:
+come vettore calorico acqua, la cui temperatura massima è limitata a 110 °C, le perdite di calore attraverso i gas di scarico non devono superare i valori seguenti:
 a.
 
-negli impianti che sono stati messi in commercio dopo il 31 dicembre 1992 il
-valore qA indicato sulla targhetta d'identificazione;
+negli impianti che sono stati messi in commercio dopo il 31 dicembre 1992
+il valore qA indicato sulla targhetta d'identificazione;
 
 b.
 
-in tutti gli altri impianti il valore qA = 14,5 – 2 log QNmax, ma al massimo 12,5
-per cento.
+in tutti gli altri impianti il valore qA = 14,5 – 2 log QNmax, ma al massimo
+12,5 per cento.
 
 dove:
 qA
@@ -5184,18 +5093,19 @@ qA
 = valore in per cento della massima perdita ammissibile di calore
 attraverso i gas di scarico
 
-log Qnmax = valore logaritmico della massima potenza nominale della caldaia
+log Qnmax
+
+= valore logaritmico della massima potenza nominale della caldaia
 espresso in kW.
+
 2 Per le caldaie e i generatori di calore a circolazione, di potenza termica superiore a
 
-350 kW e muniti di bruciatore atmosferico a gas, valgono le esigenze secondo la cifra
-631.
+350 kW e muniti di bruciatore atmosferico a gas, valgono le esigenze secondo la cifra 631.
 
 7
-liquidi
 
-Impianti a combustione alimentati con combustibili
-ai sensi dell'allegato 5 cifra 15
+Impianti a combustione alimentati con combustibili liquidi
+ai sensi dell’allegato 5 cifra 15
 
 1 Per gli impianti a combustione alimentati con combustibili liquidi ai sensi dell'al-
 
@@ -5204,13 +5114,13 @@ legato 5 cifra 15 valgono le esigenze secondo la cifra 41.
 
 mentati con combustibili ai sensi dell'allegato 5 cifra 15.
 
-68
+69
 
-Inquinamento atmosferico
+814.318.142.1
 
 8
 
-814.318.142.1
+Protezione dell’equilibrio ecologico
 
 Impianti a combustione alimentati con combustibili
 multipli o misti
@@ -5229,21 +5139,17 @@ Impianti a combustione alimentati con combustibili misti
 
 1 Per gli impianti a combustione alimentati contemporaneamente con combustibili
 
-diversi, le concentrazioni d'emissione non devono superare il valore limite di miscela
-per combustibili misti.
+diversi, le concentrazioni d'emissione non devono superare il valore limite di miscela per combustibili misti.
 2 Il valore limite di miscela per combustibili misti è calcolato mediante la formula
-
 seguente:
-Gm = G1 
-
-E1
-E2 ( 21 − B1 )
-En ( 21 − B1 )
-+ G2 
-+ ... + Gn 
+E
+E (21 − B1 )
+E (21 − B1 )
+Gm = G1 × 1 + G2 × 2
++ ... + Gn × n
 Etot
-Etot ( 21 − B2 )
-Etot ( 21 − Bn )
+Etot (21 − B2 )
+Etot (21 − Bn )
 
 dove:
 Gm
@@ -5256,7 +5162,7 @@ G1, G2 ... Gn
 
 =
 
-valore limite d'emissione dei diversi combustibili50
+valore limite d'emissione dei diversi combustibili51
 
 E1, E2 ... En
 
@@ -5274,18 +5180,20 @@ B1, B2 ... Bn
 
 =
 
-grandezze di riferimento (tenore in ossigeno al quale si riferisce il
-valore limite d'emissione del primo, del secondo e degli altri
+grandezze di riferimento (tenore in ossigeno al quale si riferisce
+il valore limite d'emissione del primo, del secondo e degli altri
 combustibili).
 
 3 Per calcolare il tasso d'emissione determinante dello zolfo, occorre procedere per
 
 analogia secondo il capoverso 2.
 
-50
+51
+
+70
 
 Osservazione:
-Come valori limite d'emissione per gli ossidi di zolfo valgono:
+Come valori limite d’emissione per gli ossidi di zolfo valgono:
 a. per l'olio da riscaldamento «extra leggero»:
 G = 330 mg/m3, riferito ad un tenore di ossigeno dei gas di scarico del 3 per cento
 (% vol);
@@ -5293,23 +5201,21 @@ b. per il gas:
 G = 38 mg/m3, riferito ad un tenore di ossigeno dei gas di scarico del 3 per cento
 (% vol).
 
-69
-
 814.318.142.1
 
-Protezione dell'equilibrio ecologico
+Inquinamento atmosferico
 
-Allegato 451
+Allegato 452
 (art. 3 cpv. 2 lett. c)
 
 Esigenze per la prova di omologazione degli impianti
 a combustione
 1
 
-Campo d'applicazione
+Campo d’applicazione
 
 Le disposizioni del presente allegato valgono per la prova di omologazione degli
-apparecchi ai sensi dell'articolo 20 capoverso 1 lettere a-g, che vengono omologati
+apparecchi ai sensi dell’articolo 20 capoverso 1 lettere a-g, che vengono omologati
 dopo il 30 giugno 1992.
 
 2
@@ -5318,15 +5224,14 @@ dopo il 30 giugno 1992.
 Definizioni
 Bruciatori ad aria soffiata
 
-1 Sono considerati bruciatori ad aria soffiata i bruciatori nei quali l'aria necessaria alla
-
-combustione viene soffiata mediante un ventilatore e nei quali il rapporto fra
+1 Sono considerati bruciatori ad aria soffiata i bruciatori nei quali l’aria necessaria
+alla combustione viene soffiata mediante un ventilatore e nei quali il rapporto fra
 combustibile ed aria può essere fatto variare in misura importante.
-2 Nei bruciatori ad aria soffiata la nebulazione dell'olio da riscaldamento può avvenire
+2 Nei bruciatori ad aria soffiata la nebulazione dell'olio da riscaldamento può avve-
 
-meccanicamente (p. es. mediante un ugello, mediante variazione della pressione o
-mediante un recipiente rotante) oppure mediante un medio ausiliare (p. es. aria, vapore
-o liquido).
+nire meccanicamente (p. es. mediante un ugello, mediante variazione della pressione
+o mediante un recipiente rotante) oppure mediante un medio ausiliare (p. es. aria,
+vapore o liquido).
 
 22
 
@@ -5335,60 +5240,59 @@ Bruciatori a vaporizzazione di olio
 1 Sono considerati bruciatori a vaporizzazione di olio i bruciatori nei quali l'olio da
 
 riscaldamento viene vaporizzato sotto l'effetto del calore.
-2 L'evacuazione dei gas di scarico può avvenire con o senza l'ausilio di un ventilatore.
+2 L'evacuazione dei gas di scarico può avvenire con o senza l'ausilio di un ventila-
+
+tore.
 
 23
 
 Bruciatori atmosferici a gas
 
 1 Sono considerati bruciatori atmosferici a gas i bruciatori nei quali l'aria necessaria
-
 alla combustione è aspirata grazie all'impulso del getto di gas che funge da combustibile o grazie alla forza ascensionale.
-2 Sono considerati tali anche i bruciatori atmosferici a gas muniti di un ventilatore per
+2 Sono considerati tali anche i bruciatori atmosferici a gas muniti di un ventilatore
 
-accelerare l'evacuazione dei gas di scarico.
-51
+per accelerare l'evacuazione dei gas di scarico.
+52
 
-70
+Nuovo testo giusta il n. II dell’O del 20 nov. 1991 (RU 1992 124). Aggiornato giusta il
+n. I dell’O del 15 dic. 1997, in vigore dal 1° mar. 1998 (RU 1998 223).
 
-Nuovo testo giusta il n. II dell'O del 20 nov. 1991 (RU 1992 124). Aggiornato giusta il n.
-I dell'O del 15 dic. 1997, in vigore dal 1° mar. 1998 (RU 1998 223).
-
-Inquinamento atmosferico
-
-24
+71
 
 814.318.142.1
 
+24
+
+Protezione dell’equilibrio ecologico
+
 Campo di potenza
 
-1 Il campo di potenza indica l'ambito, fissato dal fabbricante, entro il quale i vari
-
-bruciatori, caldaie, generatori di calore a circolazione o scaldacqua omologati soddisfano le esigenze poste sul piano energetico e dell'igiene dell'aria e possono essere
+1 Il campo di potenza indica l’ambito, fissato dal fabbricante, entro il quale i vari
+bruciatori, caldaie, generatori di calore a circolazione o scaldacqua omologati soddisfano le esigenze poste sul piano energetico e dell’igiene dell’aria e possono essere
 impiegati.
 2 La potenza è indicata come potenza termica ai sensi dell'allegato 1 cifra 24.
 
 25
 
 Grandezze di riferimento per le concentrazioni
-d'emissione
+d’emissione
 
 I valori limite d'emissione indicati come concentrazioni si riferiscono al volume dei
 gas di scarico in condizioni standard (0 °C, 1013 mbar) previa deduzione del tenore
-di umidità (secco) e a un tenore di ossigeno nei gas di scarico del 3 per cento (% vol).
+di umidità (secco) e a un tenore di ossigeno nei gas di scarico del 3 per cento
+(% vol).
 
 3
 31
 
 Esigenze per i bruciatori ad aria soffiata
-Valori limite d'emissione
+Valori limite d’emissione
 
 1 Nel campo di potenza del bruciatore ad aria soffiata le emissioni non devono supe-
 
 rare i valori seguenti:
 a.
-
-b.
 
 Indice di fuliggine:
 1 con olio da riscaldamento «extra leggero»
@@ -5421,60 +5325,58 @@ Sostanze organiche gassose, indicate come propano:
 30 mg/m3
 –
 
-2 Negli impianti muniti di un bruciatore che può funzionare con due combustibili, non
+b.
 
-devono essere superati i valori secondo il capoverso 1 per i bruciatori ad olio quando
-il bruciatore è alimentato con olio e i valori secondo il capoverso 1 per i bruciatori a
-gas quando il bruciatore è alimentato con gas.
+2 Negli impianti muniti di un bruciatore che può funzionare con due combustibili,
+
+non devono essere superati i valori secondo il capoverso 1 per i bruciatori ad olio
+quando il bruciatore è alimentato con olio e i valori secondo il capoverso 1 per i
+bruciatori a gas quando il bruciatore è alimentato con gas.
 3 Per quanto concerne i bruciatori ad olio, il valore limite d'emissione degli ossidi
 
 d'azoto si riferisce ad un tenore di azoto legato organicamente nell'olio da riscaldamento «extra leggero» di 140 mg/kg. Se il tenore in azoto è più elevato, le emissioni
-di ossidi d'azoto, indicati come diossido d'azoto, possono essere superiori di 0,2 mg/m3
-per ogni mg in più di azoto nel combustibile; se il tenore in azoto è meno elevato, le
-
-71
+di ossidi d'azoto, indicati come diossido d'azoto, possono essere superiori di 0,2
+mg/m3 per ogni mg in più di azoto nel combustibile; se il tenore in azoto è meno
+72
 
 814.318.142.1
 
-Protezione dell'equilibrio ecologico
+Inquinamento atmosferico
 
-emissioni di ossidi d'azoto, indicati come diossido d'azoto, devono essere inferiori di
-0,2 mg/m3 per ogni mg in meno di azoto nel combustibile.
+elevato, le emissioni di ossidi d’azoto, indicati come diossido d’azoto, devono essere
+inferiori di 0,2 mg/m3 per ogni mg in meno di azoto nel combustibile.
 
 32
 321
 
-Comportamento durante l'avviamento dei bruciatori
+Comportamento durante l’avviamento dei bruciatori
 ad olio
 Indice di fuliggine
 
-Durante la fase d'avviamento del bruciatore l'indice di fuliggine non deve superare il
+Durante la fase d’avviamento del bruciatore l’indice di fuliggine non deve superare il
 valore 3.
 
 322
 
 Altre esigenze
 
-1 Prima che venga data via libera all'alimentazione di combustibile, occorre assicurare
-
-l'aerazione della camera di combustione.
-2 In occasione della prova del comportamento durante l'avviamento del bruciatore, le
-
-oscillazioni di pressione nella camera di combustione, al termine della fase d'avvio,
+1 Prima che venga data via libera all’alimentazione di combustibile, occorre assicurare l’aerazione della camera di combustione.
+2 In occasione della prova del comportamento durante l’avviamento del bruciatore, le
+oscillazioni di pressione nella camera di combustione, al termine della fase d’avvio,
 devono essersi ridotte fino a raggiungere i valori ammissibili in condizione normale
-d'esercizio.
+d’esercizio.
 
 4
 41
 
 Esigenze per le caldaie con bruciatore ad aria soffiata
-Valori limite d'emissione
+Valori limite d’emissione
 
 1 Le emissioni di una caldaia con un bruciatore ad aria soffiata, omologato ai sensi
 
 della cifra 3, non devono superare, nel campo di potenza della caldaia, i valori limite
-d'emissione secondo la cifra 31.
-2 Il comportamento durante l'avviamento del bruciatore deve soddisfare le esigenze
+d’emissione secondo la cifra 31.
+2 Il comportamento durante l’avviamento del bruciatore deve soddisfare le esigenze
 
 secondo la cifra 32.
 
@@ -5485,11 +5387,8 @@ Esigenze energetiche
 Perdite di calore attraverso i gas di scarico (calore
 sensibile)
 
-Nel campo di potenza della caldaia, con una temperatura dell'acqua all'uscita di 80 °C,
-le perdite di calore attraverso i gas di scarico non devono superare i valori seguenti:
-
-72
-
+Nel campo di potenza della caldaia, con una temperatura dell’acqua all’uscita di
+80 °C, le perdite di calore attraverso i gas di scarico non devono superare i valori seguenti:
 a.
 
 con bruciatore a una velocità
@@ -5500,16 +5399,22 @@ b.
 
 con bruciatore a più velocità o modulare:
 1. alla potenza minima della caldaia
-2. alla potenza massima della caldaia
 
 6,0 per cento
-7,5 per cento
+
+73
 
 814.318.142.1
 
-Inquinamento atmosferico
+2.
 
 422
+
+Protezione dell’equilibrio ecologico
+
+alla potenza massima della caldaia
+
+7,5 per cento
 
 Dispersione di calore
 
@@ -5543,25 +5448,25 @@ Dispersione di calore delle caldaie con bruciatore ad aria soffiata
 
 caldaia e l'ambiente, alla potenza termica massima.
 
+74
+
+814.318.142.1
+
+Inquinamento atmosferico
+
 5
 
 Esigenze per le caldaie e i bruciatori ad aria soffiata
 in combinazione fissa (Units)
 
-73
-
-814.318.142.1
-
-Protezione dell'equilibrio ecologico
-
-Nel campo di potenza dell'impianto, le combinazioni fisse devono soddisfare sia le
+Nel campo di potenza dell’impianto, le combinazioni fisse devono soddisfare sia le
 esigenze della cifra 3 sia quelle della cifra 4.
 
 6
 
 Esigenze per le caldaie con bruciatore a vaporizzazione
-d'olio
-Valori limite d'emissione
+d’olio
+Valori limite d’emissione
 
 61
 
@@ -5580,8 +5485,8 @@ Indice di fuliggine:
 2,0
 1,0
 
-Ossidi d'azoto (NOx), indicati come diossido
-d'azoto (NO2)
+Ossidi d’azoto (NOx), indicati come diossido
+d’azoto (NO2)
 
 120 mg/m3
 
@@ -5589,16 +5494,16 @@ Monossido di carbonio (CO)
 
 150 mg/m3
 
-2 Le caldaie con una potenza termica superiore a 30 kW devono soddisfare le esigenze
+2 Le caldaie con una potenza termica superiore a 30 kW devono soddisfare le esi-
 
-secondo la cifra 5.
-3 Il valore limite d'emissione degli ossidi d'azoto si riferisce ad un tenore di azoto
+genze secondo la cifra 5.
+3 Il valore limite d’emissione degli ossidi d’azoto si riferisce ad un tenore di azoto
 
 legato organicamente nell'olio da riscaldamento «extra leggero» di 140 mg/kg. Se il
 tenore in azoto è più elevato, le emissioni di ossidi d'azoto, indicati come diossido
 d'azoto, possono essere superiori di 0,2 mg/m3 per ogni mg in più di azoto nel combustibile; se il tenore in azoto è meno elevato, le emissioni di ossidi d'azoto, indicati
-come diossido d'azoto, devono essere inferiori di 10,2 mg/m3 per ogni mg in meno di
-azoto nel combustibile.
+come diossido d'azoto, devono essere inferiori di 10,2 mg/m3 per ogni mg in meno
+di azoto nel combustibile.
 
 62
 
@@ -5607,19 +5512,20 @@ Esigenze energetiche
 Per quanto concerne le perdite di calore attraverso i gas di scarico e la dispersione di
 calore valgono le esigenze della cifra 712.
 
+75
+
+814.318.142.1
+
 7
 71
 711
-74
+
+Protezione dell’equilibrio ecologico
 
 Esigenze per i generatori di calore con bruciatore
 atmosferico a gas
 Caldaie e generatori di calore a circolazione
-Valori limite d'emissione
-
-814.318.142.1
-
-Inquinamento atmosferico
+Valori limite d’emissione
 
 Le emissioni delle caldaie e dei generatori di calore a circolazione nonché degli impianti combinati per scaldare l'acqua non devono superare, nel campo di potenza
 dell'impianto, i valori seguenti:
@@ -5654,8 +5560,8 @@ Esigenze energetiche
 
 1 Nelle caldaie e nei generatori di calore a circolazione nonché negli impianti com-
 
-binati per scaldare l'acqua, nel campo di potenza dell'impianto, la grandezza g, calcolata a partire dalle perdite di calore attraverso i gas di scarico e dalla dispersione di
-calore, non deve superare i valori seguenti:
+binati per scaldare l'acqua, nel campo di potenza dell'impianto, la grandezza g, calcolata a partire dalle perdite di calore attraverso i gas di scarico e dalla dispersione
+di calore, non deve superare i valori seguenti:
 Potenza termica massima
 
 fino a 12 kW
@@ -5673,24 +5579,23 @@ grandezza g
 
 11.322 – (1.306 log Qf)
 
+76
+
+814.318.142.1
+
+Inquinamento atmosferico
+
 Diagramma 2:
 Valore limite della grandezza g per le caldaie e per i generatori
 di calore con bruciatore atmosferico a gas
 
-75
-
-814.318.142.1
-
 72
 721
 
-Protezione dell'equilibrio ecologico
-
 Scaldacqua ad accumulazione
-Valori limite d'emissione
+Valori limite d’emissione
 
-Negli scaldacqua ad accumulazione le emissioni di monossido di carbonio non devono
-superare, nel campo di potenza dell'impianto, 100 mg/m3.
+Negli scaldacqua ad accumulazione le emissioni di monossido di carbonio non devono superare, nel campo di potenza dell’impianto, 100 mg/m3.
 
 722
 
@@ -5698,7 +5603,7 @@ Esigenze energetiche
 
 1 Negli scaldacqua ad accumulazione le perdite di calore attraverso i gas di scarico e
 
-la dispersione del calore non devono superare, nel campo di potenza dell'impianto, i
+la dispersione del calore non devono superare, nel campo di potenza dell’impianto, i
 valori seguenti:
 a.
 
@@ -5737,15 +5642,16 @@ Capacità d'acqua in litri
 
 700 e oltre
 
-Dispersione di calore in
-kWh ogni 24 ore
+Dispersione di calore
+in kWh ogni 24 ore
+
 1,90 3,04 4,04 5,12 6,46 7,19 7,90 8,75 9,36 9,81
 
-76
-
-Inquinamento atmosferico
+77
 
 814.318.142.1
+
+Protezione dell’equilibrio ecologico
 
 2 Per calcolare la dispersione di calore ammessa per un impianto la cui capacità
 
@@ -5761,22 +5667,23 @@ Scaldacqua ad azione istantanea per il riscaldamento
 dell’acqua potabile
 Valori limite d'emissione
 
-Negli scaldacqua ad azione istantanea per il riscaldamento dell'acqua potabile le
-emissioni di monossido di carbonio non devono superare, nel campo di potenza dell'impianto, 100 mg/m3.
+Negli scaldacqua ad azione istantanea per il riscaldamento dell’acqua potabile le
+emissioni di monossido di carbonio non devono superare, nel campo di potenza dell’impianto, 100 mg/m3.
 
 732
 
 Esigenze energetiche
 
-1 Negli scaldacqua ad azione istantanea per il riscaldamento dell'acqua potabile le
-
+1 Negli scaldacqua ad azione istantanea per il riscaldamento dell’acqua potabile le
 perdite di calore attraverso i gas di scarico e la dispersione di calore non devono superare i valori seguenti:
+
 qA = 12,5 – 2 log QF
-77
+
+78
+
+Inquinamento atmosferico
 
 814.318.142.1
-
-Protezione dell'equilibrio ecologico
 
 dove:
 qA
@@ -5788,7 +5695,7 @@ log QF
 
 = valore espresso su scala logaritmica della potenza termica in kW
 
-2 Gli apparecchi devono essere muniti di un dispositivo d'accensione automatica.
+2 Gli apparecchi devono essere muniti di un dispositivo d’accensione automatica.
 
 8
 
@@ -5796,33 +5703,31 @@ Contrassegno degli impianti omologati
 
 1 Ogni apparecchio omologato deve essere munito, in un posto ben visibile, di una
 
-targhetta d'identificazione sulla quale devono figurare almeno i dati seguenti:
+targhetta d’identificazione sulla quale devono figurare almeno i dati seguenti:
 a.
 
-il nome del fabbricante e la denominazione del tipo dell'apparecchio;
+il nome del fabbricante e la denominazione del tipo dell’apparecchio;
 
 b.
 
-il numero d'omologazione;
+il numero d’omologazione;
 
 c.
 
-il campo di potenza termica autorizzato secondo la prova d'omologazione;
+il campo di potenza termica autorizzato secondo la prova d’omologazione;
 
 d.
 
 per gli impianti a combustione alimentati con olio e muniti di un bruciatore a
-vaporizzazione d'olio così come per gli impianti a combustione alimentati con
-gas e muniti di un bruciatore atmosferico il valore qA della massima perdita
-ammissibile di calore attraverso i gas di scarico in funzione del valore g ai
-sensi della cifra 712 capoverso 1.
+vaporizzazione d'olio così come per gli impianti a combustione alimentati
+con gas e muniti di un bruciatore atmosferico il valore qA della massima perdita ammissibile di calore attraverso i gas di scarico in funzione del valore g
+ai sensi della cifra 712 capoverso 1.
 
-2 Il valore q
-
-A per la massima perdita ammissibile di calore attraverso i gas di scarico
+2 Il valore q per la massima perdita ammissibile di calore attraverso i gas di scarico
+A
 per gli impianti di cui al capoverso 1 lettera d viene calcolato come segue:
 
-qA = G – (2,5  qB) + f
+qA = G – (2,5 × qB) + f
 dove:
 qA
 
@@ -5851,13 +5756,13 @@ Principio
 La prova deve essere eseguita secondo le regole riconosciute della tecnica. L'Ufficio
 federale designa le procedure idonee.
 
-78
+79
 
-Inquinamento atmosferico
+814.318.142.1
 
 92
 
-814.318.142.1
+Protezione dell’equilibrio ecologico
 
 Valutazione dei risultati della prova
 
@@ -5898,13 +5803,13 @@ a 1 decimale
 
 valori così ottenuti supera il valore limite determinante.
 
-79
+80
+
+Inquinamento atmosferico
 
 814.318.142.1
 
-Protezione dell'equilibrio ecologico
-
-Allegato 552
+Allegato 553
 (art. 21 e 24)
 
 Esigenze in materia di combustibili e carburanti
@@ -5914,11 +5819,9 @@ Esigenze in materia di combustibili e carburanti
 Oli da riscaldamento e altri combustibili liquidi
 Tenore in zolfo degli oli da riscaldamento
 
-1 Il tenore in zolfo dell’olio da riscaldamento «extra leggero» non deve superare lo 0,2
-
-per cento (% massa).
+1 Il tenore in zolfo dell’olio da riscaldamento «extra leggero» non deve superare lo
+0,2 per cento (% massa).
 2 Il tenore in zolfo dell’olio da riscaldamento «medio» e «pesante» di qualità A non
-
 deve superare l’1,0 per cento (% massa).
 3 Il tenore in zolfo dell’olio da riscaldamento «medio» e «pesante» di qualità B non
 
@@ -5951,21 +5854,20 @@ come l'olio da riscaldamento «extra leggero» e che soddisfano le esigenze dell
 
 Esigenze
 
-1 Gli altri combustibili liquidi, bruciando, non devono produrre né emissioni
+1 Gli altri combustibili liquidi, bruciando, non devono produrre né emissioni più
 
-più
 elevate né emissioni di altre sostanze nocive rispetto alle emissioni prodotte dalla
 combustione dell'olio da riscaldamento «extra leggero».
-52
-
-80
+53
 
 Aggiornato giusta il n. II dell'O del 20 nov. 1991, in vigore dal 1° feb. 1992 (RU 1992
 124) e il n. I dell'O del 25 ago. 1999, in vigore dal 1° gen. 2000 (RU 1999 2498).
 
+81
+
 814.318.142.1
 
-Inquinamento atmosferico
+Protezione dell’equilibrio ecologico
 
 2 Il tenore di sostanze nocive nel combustibile non deve superare i valori seguenti:
 
@@ -5994,19 +5896,19 @@ Idrocarburi aromatici policlorurati
 
 Applicabilità dell'allegato 2, cifra 71
 
-Gli altri composti organici liquidi che non soddisfano le esigenze secondo la cifra 152
-sono considerati rifiuti speciali.
+Gli altri composti organici liquidi che non soddisfano le esigenze secondo la cifra
+152 sono considerati rifiuti speciali.
 
 2
 
 Carbone, mattonelle di carbone e coke
 
-1 Il tenore in zolfo del carbone, delle mattonelle di carbone e del coke di qualità A non
+1 Il tenore in zolfo del carbone, delle mattonelle di carbone e del coke di qualità A
 
-deve superare l’1,0 per cento (% massa).
-2 Il tenore in zolfo del carbone, delle mattonelle di carbone e del coke di qualità B non
+non deve superare l’1,0 per cento (% massa).
+2 Il tenore in zolfo del carbone, delle mattonelle di carbone e del coke di qualità B
 
-deve superare il 3,0 per cento (% massa).
+non deve superare il 3,0 per cento (% massa).
 
 3
 
@@ -6017,8 +5919,7 @@ Legna da ardere
 a.
 
 la legna allo stato naturale, in pezzi, compresa la corteccia che vi aderisce,
-p. es. sotto forma di ciocchi o di bricchette senza leganti, nonché i rami secchi
-e le pigne;
+p. es. sotto forma di ciocchi o di bricchette senza leganti, nonché i rami secchi e le pigne;
 
 b.
 
@@ -6028,26 +5929,26 @@ trucioli, segatura, polvere di levigatrice o sotto forma di corteccia;
 c.
 
 gli scarti di legno provenienti dall'industria della lavorazione del legno o da
-cantieri edili, alla condizione di non essere stati né impregnati con un procedimento a getto né ricoperti con un rivestimento contenente composti organoalogenati.
+cantieri edili, alla condizione di non essere stati né impregnati con un procedimento a getto né ricoperti con un rivestimento contenente composti organo-alogenati.
 
 2 Non sono considerati legna da ardere:
 
 a.
 
-il legname di scarto proveniente dalla demolizione, dalla ristrutturazione o dal
-rinnovamento di edifici, quello costituito da imballaggi o mobili di legno usati,
-come pure quello frammisto a legna da ardere ai sensi del capoverso 1;
+82
 
-81
+il legname di scarto proveniente dalla demolizione, dalla ristrutturazione o
+dal rinnovamento di edifici, quello costituito da imballaggi o mobili di legno
+usati, come pure quello frammisto a legna da ardere ai sensi del capoverso 1;
 
-814.318.142.1
+Inquinamento atmosferico
 
 b.
 
 4
 41
 
-Protezione dell'equilibrio ecologico
+814.318.142.1
 
 tutte le altre sostanze di legno, come:
 1. il legname di scarto impregnato con prodotti per la protezione del legno
@@ -6086,11 +5987,11 @@ e.
 i gas provenienti dalle discariche nella misura in cui il tenore in composti organici e inorganici del fluoro e del cloro, indicati come acido fluoridrico e
 acido cloridrico, non supera, insieme, 50 mg/m3.
 
-2 Tutti gli altri gas sono considerati rifiuti; la loro eliminazione mediante combustione
+2 Tutti gli altri gas sono considerati rifiuti; la loro eliminazione mediante combu-
 
-deve dunque rispettare le esigenze secondo la cifra 71 dell'allegato 2. Ciò vale
-segnatamente per i gas provenienti dalle discariche, qualora tali gas non soddisfano le
-esigenze di cui al capoverso 1 lettera e.
+stione deve dunque rispettare le esigenze secondo la cifra 71 dell'allegato 2. Ciò vale
+segnatamente per i gas provenienti dalle discariche, qualora tali gas non soddisfano
+le esigenze di cui al capoverso 1 lettera e.
 
 42
 
@@ -6099,46 +6000,61 @@ Esigenze
 Nei gas secondo la cifra 41 lettere a e b, il tenore in zolfo non deve superare il valore
 di 190 mg/kg.
 
-82
+83
 
 814.318.142.1
 
-Inquinamento atmosferico
-
 5
+
+Protezione dell’equilibrio ecologico
 
 Benzine
 
-1 Dal 1° gennaio 2000, la benzina per motori può essere importata a scopi commerciali
+1 Dal 1° gennaio 2000, la benzina per motori può essere importata a scopi commer-
 
-o messa in commercio soltanto se soddisfa le seguenti esigenze:
+ciali o messa in commercio soltanto se soddisfa le seguenti esigenze:
 Parametro
+
+Unità
 
 Benzina per motori
 – Numero di ottano ricerca (RON)
 – Indice di ottano motore (MON)
 – Tensione di vapore (metodo Reid):
 – periodo estivo
+kPa
 – Distillazione:
 – evaporato a 100°C
+% (vol)
 – evaporato a 150°C
 – Analisi degli idrocarburi:
 – olefinici
+% (vol)
 – aromatici
 – benzene
 – Tenore in ossigeno
+% (massa)
 – Ossigenati:
-– metanolo, con aggiunta obbligatoria degli agenti stabilizzanti
+– metanolo, con aggiunta obbligato- % (vol)
+ria degli agenti stabilizzanti
 – etanolo, se necessario con
+% (vol)
 aggiunta di agenti stabilizzanti
 – alcole isopropilico
+% (vol)
 – alcole butilico terziario
+% (vol)
 – alcole isobutilico
+% (vol)
 – eteri contenenti 5 o più atomi
+% (vol)
 di carbonio per molecola
 – Altri ossigenati 5
+% (vol)
 – Tenore in zolfo
+mg/kg
 – Tenore in piombo
+g/l
 
 Minimo 1
 
@@ -6153,26 +6069,19 @@ di misurazione 2
 –
 –
 
-kPa
-
-–
-
-60,0 4
-
 EN 25164
 EN 25163
 EN 12
 
-% (vol)
+–
+
+60,0 4
 
 46,0
 75,0
 
 –
 –
-
-% (vol)
-% (massa)
 
 –
 –
@@ -6184,22 +6093,13 @@ EN 12
 1,0
 2,7
 
-% (vol)
-
 –
 
 3
 
-% (vol)
-
 –
 
 5
-
-% (vol)
-% (vol)
-% (vol)
-% (vol)
 
 –
 –
@@ -6211,10 +6111,6 @@ EN 12
 10
 15
 
-% (vol)
-mg/kg
-g/l
-
 –
 –
 –
@@ -6222,8 +6118,6 @@ g/l
 10
 150
 0,005
-
-Unità
 
 EN-ISO 3405
 ASTM D1319
@@ -6244,25 +6138,25 @@ Norme (comuni) determinanti per la misurazione:
 – EN: norma del Comitato europeo di normalizzazione (CEN),
 – ISO: norma dell’Organizzazione internazionale per la standardizzazione (ISO),
 – ASTM: norma dell’American Society for Testing and Materials.
-Le norme succitate sono ottenibili presso l’Associazione svizzera di normalizzazione (SNV),
-Mühlebachstrasse 54, 8008 Zurigo.
+Le norme succitate sono ottenibili presso l’Associazione svizzera di normalizzazione
+(SNV), Mühlebachstrasse 54, 8008 Zurigo.
 3
 In deroga alla presente tabella, il valore RON per la benzina normale deve raggiungere almeno 91 e il valore MON almeno 81.
 4
 Vale per le benzine utilizzate dal 1° maggio al 30 settembre.
 5
-Altri monoalcoli, il cui punto di ebollizione non supera il punto finale d’ebollizione giusta la
-norma EN 228.
+Altri monoalcoli, il cui punto di ebollizione non supera il punto finale d’ebollizione giusta
+la norma EN 228.
 
-83
+84
 
 814.318.142.1
 
-Protezione dell'equilibrio ecologico
+Inquinamento atmosferico
 
-2 Dal 1° gennaio 2005, la benzina per motori può essere importata a scopi commerciali
+2 Dal 1° gennaio 2005, la benzina per motori può essere importata a scopi commer-
 
-o messa in commercio soltanto se soddisfa anche le seguenti esigenze:
+ciali o messa in commercio soltanto se soddisfa anche le seguenti esigenze:
 Parametro
 
 Unità
@@ -6300,31 +6194,21 @@ Norme (comuni) determinanti per la misurazione:
 – EN: norma del Comitato europeo di normalizzazione (CEN),
 – ISO: norma dell’Organizzazione internazionale per la standardizzazione (ISO),
 – ASTM: norma dell’American Society for Testing and Materials.
-Le norme succitate sono ottenibili presso l’Associazione svizzera di normalizzazione (SNV),
-Mühlebachstrasse 54, 8008 Zurigo.
-3 La benzina per aerei può essere importata a scopi commerciali o messa in commercio
+Le norme succitate sono ottenibili presso l’Associazione svizzera di normalizzazione
+(SNV), Mühlebachstrasse 54, 8008 Zurigo.
+3 La benzina per aerei può essere importata a scopi commerciali o messa in commer-
 
-soltanto se il tenore in piombo non supera il valore di 0,56 g/l e il tenore in benzene
-l’1 per cento (% vol). La benzina per aerei messa in commercio deve essere colorata
-di blu.
+cio soltanto se il tenore in piombo non supera il valore di 0,56 g/l e il tenore in benzene l’1 per cento (% vol). La benzina per aerei messa in commercio deve essere
+colorata di blu.
 
 6
 
 Olio diesel
 
-1 Dal 1° gennaio 2000, l’olio diesel può essere importato a scopi commerciali o messo
+1 Dal 1° gennaio 2000, l’olio diesel può essere importato a scopi commerciali o
 
-in commercio soltanto se soddisfa le seguenti esigenze:
+messo in commercio soltanto se soddisfa le seguenti esigenze:
 Parametro
-
-Unità
-
-Minimo1
-
-Massimo 1
-
-Metodo
-di misurazione 2
 
 Olio diesel
 – Numero di cetano
@@ -6333,10 +6217,19 @@ Olio diesel
 – Idrocarburi aromatici policiclici
 – Tenore in zolfo
 
+Unità
+
 kg/m3
 °C
 % (massa)
 mg/kg
+
+Minimo1
+
+Massimo 1
+
+Metodo
+di misurazione 2
 
 51,0 3
 –
@@ -6364,25 +6257,24 @@ dell’Organizzazione internazionale per la standardizzazione (ISO).
 Norme (comuni) determinanti per la misurazione:
 – IP: norma dell’Institute of Petroleum, Londra,
 
-84
+85
 
 814.318.142.1
 
-Inquinamento atmosferico
-
 3
+
+Protezione dell’equilibrio ecologico
 
 – EN: norma del Comitato europeo di normalizzazione (CEN),
 – ISO: norma dell’Organizzazione internazionale per la standardizzazione (ISO),
 – ASTM: norma dell’American Society for Testing and Materials.
-Le norme succitate sono ottenibili presso l’Associazione svizzera di normalizzazione (SNV),
-Mühlebachstrasse 54, 8008 Zurigo.
-In deroga alla presente tabella, il numero di cetano per le qualità invernali deve corrispondere
-almeno alle esigenze giusta le norme EN 590 e SN 181 160-1.
+Le norme succitate sono ottenibili presso l’Associazione svizzera di normalizzazione
+(SNV), Mühlebachstrasse 54, 8008 Zurigo.
+In deroga alla presente tabella, il numero di cetano per le qualità invernali deve corrispondere almeno alle esigenze giusta le norme EN 590 e SN 181 160-1.
 
-2 Dal 1° gennaio 2005, l’olio diesel può essere importato a scopi commerciali o messo
+2 Dal 1° gennaio 2005, l’olio diesel può essere importato a scopi commerciali o
 
-in commercio soltanto se soddisfa anche le seguenti esigenze:
+messo in commercio soltanto se soddisfa anche le seguenti esigenze:
 Parametro
 
 Unità
@@ -6413,25 +6305,25 @@ dell’Organizzazione internazionale per la standardizzazione (ISO).
 Norme (comuni) determinanti per la misurazione:
 – EN: norma del Comitato europeo di normalizzazione (CEN),
 – ISO: norma dell’Organizzazione internazionale per la standardizzazione (ISO).
-Le norme succitate sono ottenibili presso l’Associazione svizzera di normalizzazione (SNV),
-Mühlebachstrasse 54, 8008 Zurigo.
+Le norme succitate sono ottenibili presso l’Associazione svizzera di normalizzazione
+(SNV), Mühlebachstrasse 54, 8008 Zurigo.
 
-85
+86
+
+Inquinamento atmosferico
 
 814.318.142.1
 
-Protezione dell'equilibrio ecologico
-
-Allegato 653
+Allegato 654
 (art. 6 cpv. 3)
 
 Altezza minima dei camini industriali
 1
 
-Campo d'applicazione
+Campo d’applicazione
 
-Le disposizioni del presente allegato valgono per gli impianti nei quali il rapporto Q/S
-è superiore a 5, dove:
+Le disposizioni del presente allegato valgono per gli impianti nei quali il rapporto
+Q/S è superiore a 5, dove:
 Q
 
 =
@@ -6449,9 +6341,9 @@ valore secondo la cifra 9.
 Procedimento per il calcolo
 
 1 L'altezza del camino è calcolata secondo le cifre 3 a 6.
-2 Se sono emessi più inquinanti atmosferici, l'altezza del camino deve essere calcolata
+2 Se sono emessi più inquinanti atmosferici, l'altezza del camino deve essere calco-
 
-in base alla sostanza con il rapporto Q/S più alto.
+lata in base alla sostanza con il rapporto Q/S più alto.
 
 3
 31
@@ -6462,11 +6354,9 @@ Determinazione di H0 secondo il diagramma 1
 1 Il parametro H tiene conto degli influssi di breve durata di un inquinante atmo0
 
 sferico emesso da un singolo impianto. Viene determinato mediante il diagramma 1.
-
 2 I fattori Q e F dipendono dalle condizioni d'emissione dell'impianto. Per il calcolo
 
-di H0 si prendono i valori a pieno carico, assumendo per il combustibile e le emissioni
-le condizioni più sfavorevoli dal profilo della protezione dell'aria.
+di H0 si prendono i valori a pieno carico, assumendo per il combustibile e le emissioni le condizioni più sfavorevoli dal profilo della protezione dell'aria.
 3 Il fattore S limita ad un valore determinato (= valore S) le immissioni massime di
 
 breve durata provocate da un impianto. Per il calcolo di H0 si prendono i valori S
@@ -6480,25 +6370,27 @@ Determinazione di H0 nei singoli casi
 
 sciute per l'altezza dei camini e la diffusione dei gas di scarico, se:
 a.
-53
 
-86
+54
 
 i valori Q/S o F non sono compresi nel diagramma 1 oppure
+
 Aggiornato giusta il n. II dell’O del 15 dic. 1997, in vigore dal 1° mar. 1998
 (RU 1998 223).
 
-Inquinamento atmosferico
-
-b.
+87
 
 814.318.142.1
 
+b.
+
+Protezione dell’equilibrio ecologico
+
 la temperatura dei gas di scarico è inferiore a 55 °C.
 
-2 Anche se la temperatura dei gas di scarico è inferiore a 55 °C, il parametro H
+2 Anche se la temperatura dei gas di scarico è inferiore a 55 °C, il parametro H non
+0
 
-0 non
 può assumere un valore inferiore a quello indicato nel diagramma 1 per una temperatura di 55 °C.
 
 4
@@ -6507,7 +6399,7 @@ Altezza minima in una zona piana senza ostacoli
 
 1 L'altezza minima del camino in una zona piana senza ostacoli è:
 
-H1 = f  H0
+H1 = f × H0
 Il fattore di correzione f tiene conto degli influssi di lunga durata, dovuti all'incanalamento del vento.
 2 Ad f si attribuiscono valori compresi fra 1,0 e 1,5 secondo i criteri seguenti:
 
@@ -6527,12 +6419,12 @@ f =
 
 5
 
-Determinazione della maggiorazione dell'altezza
+Determinazione della maggiorazione dell’altezza
 nelle zone edificate e boschive
 
-Si deve tener conto degli ostacoli elevati (come costruzioni o boschi) in prossimità di
-camini industriali mediante una maggiorazione dell'altezza I1:
-I1 = g  I
+Si deve tener conto degli ostacoli elevati (come costruzioni o boschi) in prossimità
+di camini industriali mediante una maggiorazione dell'altezza I1:
+I1 = g × I
 dove:
 I =
 
@@ -6550,15 +6442,15 @@ diagramma 2.
 Altezza di costruzione del camino
 
 L'altezza di costruzione H del camino risulta dalla seguente formula:
-H = H1 + I 1
+H = H1 + I1
 
-87
+88
 
 814.318.142.1
 
-7
+Inquinamento atmosferico
 
-Protezione dell'equilibrio ecologico
+7
 
 Esigenze più severe
 
@@ -6644,19 +6536,15 @@ t (°C)
 
 temperatura del gas di scarico allo sbocco del camino
 
-t (°C)
+∆t (°C)
 
 =
 
 t–10 °C
 
-=
+F (m4/s3) =
 
-flusso ascensionale; F = 3,18  10-6  Rn  t
-
-F
-
-(m4/s3)
+flusso ascensionale; F = 3,18 × 10-6 × Rn × ∆t
 
 S (µg/m3) =
 
@@ -6671,11 +6559,10 @@ Sostanza nociva
 Polvere in sospensione (PM10)1)
 Acido cloridrico, indicato come HCl
 Cloro
-Acido fluoridrico e composti inorganici gassosi del fluoro,
-indicati come HF
+Acido fluoridrico e composti inorganici gassosi del fluoro, indicati
+come HF
 Monossido di carbonio
 Ossidi di zolfo, indicati come anidride solforosa
-88
 
 S(µg/m3)
 
@@ -6686,21 +6573,23 @@ S(µg/m3)
 8000
 100
 
+89
+
 814.318.142.1
 
-Inquinamento atmosferico
-
 Sostanza nociva
+
+Protezione dell’equilibrio ecologico
 
 S(µg/m3)
 
 Idrogeno solforato
-Ossidi d'azoto, indicati come diossido d'azoto
+Ossidi d’azoto, indicati come diossido d’azoto
 
 5
 100
 
-Sostanze secondo l'allegato 1 cifra 5:
+Sostanze secondo l’allegato 1 cifra 5:
 – della classe 1
 – della classe 2
 – della classe 3
@@ -6731,17 +6620,17 @@ Sostanze secondo l'allegato 1 cifra 8:
 
 inferiore a 10 µm.
 
-89
-
-814.318.142.1
-
 90
-
-Protezione dell'equilibrio ecologico
 
 Inquinamento atmosferico
 
 814.318.142.1
+
+91
+
+814.318.142.1
+
+Protezione dell’equilibrio ecologico
 
 Diagramma 2:
 Determinazione del fattore di correzione g in zone edificate e boschive
@@ -6752,16 +6641,16 @@ I
 
 H1 =
 
+92
+
 altezza del più alto fattore d’ostacolo determinante (cifra 5)
 altezza minima del camino in zona piana senza ostacoli (cifra 4)
 
-91
-
 814.318.142.1
 
-Protezione dell'equilibrio ecologico
+Inquinamento atmosferico
 
-Allegato 754
+Allegato 755
 (art. 2 cpv. 5)
 
 Valori limite d’immissione
@@ -6778,7 +6667,7 @@ Anidride solforosa (SO2)
 Valore annuo medio
 (media aritmetica)
 95% dei valori medi su ½ h
-di un anno  100 µg/m3
+di un anno ≤ 100 µg/m3
 Valore medio su 24 h; può
 essere superato al massimo
 una volta all’anno
@@ -6793,7 +6682,7 @@ Diossido d’azoto (NO2)
 Valore medio annuo
 (media aritmetica)
 95% dei valori medi su ½ h
-di un anno  100 µg/m3
+di un anno ≤ 100 µg/m3
 Valore medio su 24 h; può
 essere superato al massimo
 una volta all’anno
@@ -6821,7 +6710,7 @@ Valore medio su 24 h; può
 essere superato al massimo
 una volta all'anno
 98% dei valori medi su ½ h
-di un mese  100 µg/m3
+di un mese ≤ 100 µg/m3
 Valore medio su 1 h; può
 essere superato al massimo
 una volta all’anno
@@ -6851,16 +6740,14 @@ Valore medio annuo
 
 Ricaduta di polvere in totale
 
-200 mg/m2  giorno
+200 mg/m2 × giorno
 
 Piombo (Pb) nella ricaduta
 di polvere
 
-100 µg/m2  giorno
+100 µg/m2 × giorno
 
-54
-
-92
+55
 
 Valore medio annuo
 (media aritmetica)
@@ -6868,11 +6755,13 @@ Valore medio annuo
 Aggiornato giusta il n. II dell’O del 15 dic. 1997, in vigore dal 1° mar. 1998
 (RU 1998 223).
 
+93
+
 814.318.142.1
 
-Inquinamento atmosferico
-
 Sostanza nociva
+
+Protezione dell’equilibrio ecologico
 
 valore limite d’immissione
 
@@ -6881,7 +6770,7 @@ Definizione statistica
 Cadmio (Cd) nella ricaduta
 di polvere
 
-2 µg/m2  giorno
+2 µg/m2 × giorno
 
 Valore medio annuo
 (media aritmetica)
@@ -6889,7 +6778,7 @@ Valore medio annuo
 Zinco (Zn) nella ricaduta
 di polvere
 
-400 µg/m2  giorno
+400 µg/m2 × giorno
 
 Valore medio annuo
 (media aritmetica)
@@ -6899,22 +6788,15 @@ Valore medio annuo
 Tallio (Tl) nella ricaduta
 di polvere
 
-2 µg/m2  giorno
+2 µg/m2 × giorno
 
 Osservazioni:
 mg = milligrammo;
 1 mg = 0,001 g
 µg = microgrammo; 1 µg = 0,001 mg
-ng = nanogrammo;
-1 ng = 0,001 µg
-Il segno «» significa «inferiore o uguale».
+ng = nanogrammo; 1 ng = 0,001 µg
+Il segno «≤» significa «inferiore o uguale».
 1) RU 1988 1404
 2) Sostanze finemente disperse in sospensione con una velocità di caduta inferiore a 10 cm/s.
 
-93
-
-814.318.142.1
-
 94
-
-Protezione dell'equilibrio ecologico
