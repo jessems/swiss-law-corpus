@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1984/1164_1164_1164"
 title: "Ordonnance du 1<sup>er</sup> octobre 1984 sur l'acquisition d'immeubles par des personnes à l'étranger (OAIE)"
 short: "OAIE"
 lang: "fr"
-version: "2004-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1164_1164_1164/20040701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1164_1164_1164-20040701-fr-pdf-a.pdf"
+version: "2005-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1164_1164_1164/20050401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1164_1164_1164-20050401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ par des personnes à l’étranger
 211.412.411
 
 (OAIE)
-du 1er octobre 1984 (Etat le 1er juin 2004)
+du 1er octobre 1984 (Etat le 22 mars 2005)
 
 Le Conseil fédéral suisse,
 vu l’art. 36, al. 1, de la loi fédérale du 16 décembre 1983 sur l’acquisition
@@ -37,9 +37,9 @@ Acquisition d’immeubles
 a.2 la participation à la constitution ou, si par ceci l’acquéreur renforce sa position, à l’augmentation du capital de personnes morales dont le but réel est
 l’acquisition d’immeubles (art. 4, al. 1, let. e, LFAIE) qui n’est pas soustraite
 au régime de l’autorisation au sens de l’art. 2, al. 2, let. a, LFAIE;
-b.3 l’acquisition d’un immeuble qui n’est pas soustraite au régime de l’autorisation au sens de l’art. 2, al. 2, let. a, LFAIE, lors d’une reprise d’un patrimoine ou d’une entreprise (art. 181 CO4) ou lors d’une fusion, d’une scission, d’une transformation ou d’un transfert de patrimoine au sens de la loi
-du 3 octobre 2003 sur la fusion (LFus)5 si de ce fait les droits de l’acquéreur
-sur cet immeuble s’accroissent;
+b.3 l’acquisition d’un immeuble qui n’est pas soustraite au régime de l’autorisation au sens de l’art. 2, al. 2, let. a, LFAIE, lors d’une reprise d’un patrimoine ou d’une entreprise (art. 181 du code des obligations - CO4) ou lors
+d’une fusion, d’une scission, d’une transformation ou d’un transfert de patrimoine au sens de la loi du 3 octobre 2003 sur la fusion (LFus)5 si de ce fait
+les droits de l’acquéreur sur cet immeuble s’accroissent;
 c.
 
 l’acquisition de parts d’une société qui est propriétaire d’un appartement servant à l’acquéreur de résidence principale, secondaire ou de vacances.
@@ -307,12 +307,11 @@ Art. 11
 
 Conditions et charges
 
-1 Si une personne à l’étranger, son conjoint ou ses enfants de moins de 20 ans sont
+1 Si une personne à l’étranger, son conjoint ou ses enfants de moins de 18 ans sont
 
-déjà propriétaires d’une résidence secondaire au sens de l’art. 9, al. 1, let. c, LFAIE,
+déja propriétaires d’une résidence secondaire au sens de l’art. 9, al. 1, let. c, LFAIE,
 d’un logement de vacances ou d’un appartement dans un apparthôtel, elle ne peut
-acquérir un autre immeuble de ce genre qu’à condition d’aliéner d’abord le premier
-(art. 12, let. d, LFAIE).26
+acquérir un autre immeuble de ce genre qu’à la condition d’aliéner d’abord le premier (art. 12, let. d, LFAIE).26
 2 En règle générale, les autorisations doivent au moins être assorties des charges sui-
 
 vantes (art. 14 LFAIE) qui seront mentionnées au registre foncier;
@@ -333,8 +332,7 @@ Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er
 (RO 2003 1635).
 Nouvelle teneur selon le ch. I de l’O du 23 janv. 2002, en vigueur depuis le 1er juin 2002
 (RO 2002 1115).
-Nouvelle teneur selon le ch. I de l’O du 23 janv. 2002, en vigueur depuis le 1er juin 2002
-(RO 2002 1115).
+Nouvelle teneur selon le ch. I de l’O du 4 mars 2005 (RO 2005 1341).
 
 5
 
