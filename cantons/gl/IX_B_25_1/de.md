@@ -1,0 +1,602 @@
+---
+jurisdiction: "GL"
+number: "IX B/25/1"
+title: "Gesetz über die Handelspolizei"
+lang: "de"
+version: "1987-10-01"
+source: "https://www.lexfind.ch/tolv/35242/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/7084"
+format: "pdf"
+---
+
+Kanton Glarus
+1995
+
+IX B/25/1
+
+Gesetz über die Handelspolizei
+(Erlassen von der Landsgemeinde am 7. Mai 1922)
+
+A. Markt- und Hausierverkehr
+Art. 1*
+1 Jedermann ist befugt, an Märkten auf bestimmten Plätzen Waren jeder Art,
+soweit deren Verkauf nicht mit gesetzlichen Vorschriften in Widerspruch
+steht, gegen Lösung eines Patentes feilzubieten. Angehörigen fremder
+Staaten, welche kein Gegenrecht gewähren, wird kein Patent verabfolgt.
+2
+Ortsansässige Personen und Firmen haben kein Patent zu lösen. Alle
+andern Personen und Firmen bedürfen eines von der Polizeidirektion ausgestellten Marktpatentes, für welches folgende Tages-Taxen zu bezahlen sind:
+die Grundtaxe von 5 Franken;
+die Zusatztaxe von je 1–4 Franken pro Laufmeter, Platz oder Standlänge
+innert der bezeichneten Grenzen.
+3 Die Höhe der Zusatztaxe richtet sich je nach Anlass, Platz- und Witterungsverhältnissen.
+4
+Kantonseinwohner haben die Hälfte der Taxen zu entrichten.
+5
+Der Marktverkehr ist der Aufsicht der Ortspolizei unterstellt. Die Warenverkäufer haben sich den Anordnungen der Ortspolizei zu unterziehen und die
+von den Ortsbehörden festgesetzten Stand- oder Platzgelder zu bezahlen.
+6 Ausser den von der Landsgemeinde festgesetzten Markttagen gelten als
+Markttage der Kirchweihsonntag und -montag, ferner für Glarus der Landsgemeindetag und für Näfels der Fahrtstag und der Nachfahrtstag.
+Art. 2
+Unter den Begriff des Hausierverkehrs fallen:
+a. das Feilbieten von Waren durch Umherführen und Umhertragen in den
+Strassen und auf öffentlichen Plätzen oder von Haus zu Haus sowie das
+Kolportieren von Büchern, Zeitschriften und Bildern;
+b. der gewerbsmässige Kauf, Verkauf und Tausch im Umherziehen, von
+Knochen, Lumpen, Fellen, Bürsten, Haaren, altem Eisen und andern
+Metallen, alten Kleidern, Glas, Besen (letztere mit Vorbehalt der Bestimmungen von Art. 4 Bst. b) und dergleichen sowie das gewerbsmässige
+Einsammeln von Kleidern und Effekten zum Färben und Reinigen;
+c. der Betrieb eines Handwerkes im Umherziehen, wie Kessel- und Schirmflicken, Scherenschleifen, Sägenfeilen, Sieb- und Korbmachen, Glasen,
+Uhrmachen, Gravieren;
+d. die Ausübung künstlerischer Hausiergewerbe, wie Schauspieler, Sänger,
+Musikanten, Kunstreiter, Seiltänzer, Taschenspieler, Karussellhalter usw.,
+und die gewerbsmässige Schaustellung von Naturgegenständen und
+Kunstwerken in Panoramen, Menagerien und dergleichen, sofern diese
+Ausübung und Schaustellung im Umherziehen ausserhalb der Wohngemeinde stattfindet und dabei kein höheres wissenschaftliches oder
+Kunstinteresse obwaltet.
+1. 7.1995 – 20
+
+1
+
+IX B/25/1
+
+Handelspolizei – G
+
+Art. 3 *
+1
+
+Dem Hausierverkehr wird gleichgestellt:
+a. der freiwillige Ausverkauf mit Inbegriff der Reklameverkäufe (Art. 17);
+b. die aussergerichtlichen Versteigerungen von Handelswaren aller Art.
+c. Wer Waren auf dem Kanton gehörenden öffentlichen Strassen und Plätzen in bedeutender Menge auf Fahrzeugen, insbesondere Motorfahrzeugen, herumführt und sie den Konsumenten anbietet, ist verplichtet, ein
+Patent zu lösen. Die Patenttaxe wird durch den Kanton erhoben; sie
+beträgt für jedes Fahrzeug für je einen Monat und Gemeinde nach
+Warenwert 5 –100 Franken. Vom Ertrag der Patenttaxen fallen drei Viertel
+der betreffenden Gemeinde und ein Viertel dem Kanton zu.
+Bei der Festlegung der Haltestellen sind die betreffenden Gemeinden zur
+Vernehmlassung einzuladen.
+Beim Verkauf von Waren ab Motorfahrzeugen oder Fuhrwerken ist auf die
+Sicherheit des Strassenverkehrs Rücksicht zu nehmen. Insbesondere
+darf der Verkehr auf den Durchgangsstrassen durch fahrende Verkaufsläden nicht behindert werden.
+Die Benützung von Wagen oder Wagenzügen mit einem Leergewicht von
+über 2,5 Tonnen ist verboten.
+Bei Strassen und Plätzen, welche den Gemeinden gehören, bestimmt der
+betreffende Gemeinderat, ob und inwieweit dieselben von Inhabern des
+kantonalen Patentes, im Rahmen der vorstehenden Bestimmungen,
+benützt werden dürfen.
+Die Vorschriften der Gesetze über die öffentlichen Ruhetage1) und den
+Ladenschluss2) finden Anwendung.
+d. der Verschleiss von Waren durch Automaten, welche ausserhalb des
+Geschäftslokales zu Erwerbszwecken aufgestellt werden.
+2
+Für Aufstellung von automatischen Austeilern von Postwertzeichen, Eisenbahnfahrkarten sowie von Automaten, welche dem Publikum unentgeltlich
+zur Verfügung gestellt werden, kann die Bezahlung der daherigen Gebühr
+erlassen werden.
+Art. 4
+Ohne kantonales Patent darf hausiert werden:
+a. mit Lebensmitteln, ausgenommen Südfrüchte, unter Beobachtung der
+Bestimmungen der eidgenössischen Lebensmittelgesetzgebung. Für
+Südfrüchte ist ein Patent 2. Klasse zu lösen.
+Wer mit Lebensmitteln, ausgenommen Fleischwaren, hausieren will, hat
+jedes Jahr vorher im kantonalen Laboratorium eine Bewilligung einzuholen, die gegen eine Schreibgebühr von 50 Rappen erteilt wird, jedoch nur
+an Personen, die das 16. Altersjahr erfüllt haben.
+b. mit Sand, Birkenbesen und Streichhölzern.
+1)
+2)
+
+2
+
+GS IX B/21/1
+GS IX B/21/3 (an LG vom 7. Mai 2001 aufgehoben)
+
+Handelspolizei – G
+
+IX B/25/1
+
+Art. 5
+1
+
+Vom Hausier- und Marktverkehr sind ausgeschlossen:
+a. Juwelen, Gold- und Silberwaren, Uhren und Brillen;
+b. Arzneistoffe und Gifte;
+c. gebrannte Wasser;
+d. Schriften und Bilder unsittlicher Natur;
+e. Wertpapiere aller Art;
+f. Waren auf Abschlagszahlung mit Eigentumsvorbehalt;
+g. Artikel, welche offenbar auf Täuschung des Publikums berechnet sind.
+2 Tierführer, Drehorgelbesitzer und Inhaber von Hazardspielen dürfen sich im
+hiesigen Kanton nicht produzieren.
+3
+Gegen den Willen der Bewohner darf kein Hausierer ein Haus betreten.
+4
+An Sonn- und Feiertagen ist das Hausieren verboten. Das Hausieren an
+den Werktagen ist beschränkt von 07.00 Uhr bis 19.00 Uhr in den Monaten
+April bis September und von 08.00 Uhr bis 18.00 Uhr in den Monaten Oktober bis März.
+Art. 6
+1
+
+Keine Patente werden erteilt:
+a. an Personen, die das 18. Altersjahr nicht erfüllt haben;
+b. an Personen mit schlechtem Leumund und an Personen, die wegen
+Uebertretung dieses Gesetzes wiederholt bestraft worden sind;
+c. an epileptische und mit ekelhaften Krankheiten behaftete Personen;
+d. an Personen, die erfahrungsgemäss beim Hausieren das Publikum durch
+Bettel oder Zudringlichkeit belästigen.
+2 Angehörigen fremder Staaten darf ein Patent nur verabfolgt werden, sofern
+und soweit in ihrem Heimatstaate den Schweizerbürgern Gegenrecht gehalten wird und sie im Kanton Glarus seit einem Jahr ununterbrochen niedergelassen sind.
+3
+Vorbehalten bleiben die Vorschriften von Artikel 1 betreffend den Marktverkehr.
+Art. 7
+Wer sich um ein Patent bewirbt, hat sich hierfür bei der Regierungskanzlei1)
+anzumelden und derselben vorzuweisen:
+a. ein von der Gemeindebehörde des Wohnortes ausgefertigtes Leumundszeugnis, das auch das Geburtsdatum des Bewerbers enthalten muss.
+Personen, die unter Vormundschaft stehen, haben auch eine Erklärung
+der zuständigen Vormundschaftsbehörde vorzuweisen, wonach ihnen die
+Betreibung des Hausiergewerbes gestattet ist;
+
+1)
+
+Heute bei der Polizeidirektion (Pass- und Patentbüro)
+
+1. 7.1995 – 20
+
+3
+
+IX B/25/1
+
+Handelspolizei – G
+
+b. sofern die Patentbewerber nicht im Kanton Glarus wohnen, ausser dem
+Leumundszeugnis einen Heimatschein, Pass oder andere gleichwertige
+Ausweisschrift;
+c. sofern die Patentbewerber unter die Kategorie des Artikels 2 Buchstaben
+c und d fallen, die Bewilligung des Polizeivorstehers oder dessen Stellvertreters.
+Art. 8
+Das Patent soll enthalten:
+a. Name, Heimat- und Wohnort;
+b. für Nichtkantonseinwohner die Photographie (diese muss im Dopppel
+eingereicht werden);
+c. die genaue Bezeichnung der Ware, mit welcher hausiert werden will,
+eventuell die Bezeichnung des Gewerbes;
+d. die Dauer der Bewilligung, die bezahlte Patentgebühr und die Kontrollnummer;
+e. auf der Rückseite die über den Hausierverkehr geltenden Vorschriften.
+Art. 9
+Die Dauer der Hausierpatente beträgt drei Monate, sechs Monate oder ein
+Jahr. Alle Patente laufen mit 31. Dezember eines jeden Jahres ab.
+Art. 10
+1 Jedes Patent wird nur auf eine einzelne Person ausgestellt. Der Patent-
+
+inhaber darf seine Berechtigung nur in eigener Person ausüben und kann
+sie nicht auf eine andere übertragen oder durch Stellvertreter ausüben lassen. Gehilfen jeder Art müssen im Patent aufgetragen sein. Für jeden Gehilfen ist der gewöhnlichen Patenttaxe die Hälfte derselben zuzuschlagen.
+2
+Von dieser Bestimmung sind jedoch solche Gewerbe ausgenommen, welche nur von mehreren Personen gemeinsam betrieben werden können
+(Schauspieler, Sänger, Kunstreiter, Seiltänzer usw.). Ein Patent hiefür wird
+auf den Namen des Gesellschafts- oder Familienvorstandes ausgestellt;
+doch sind darin auch Zahl und Heimat der Mitglieder vorzumerken. Der
+Gesellschafts- und Familienvorstand hat für jedes Mitglied genügende
+Ausweisschriften auf Verlangen vorzulegen und ist für das Verhalten des
+gesamten Personals verantwortlich.
+3 Wenn der Inhaber eines Jahrespatentes im Jahreslaufe stirbt, so ist eine
+einmalige unentgeltliche Uebertragung des betreffenden Patentes auf den
+Geschäftsnachfolger aus der gleichen Familie gestattet.
+Art. 11
+Das Mitführen von Kindern unter 14 Jahren beim Hausieren sowie das Umherziehen von Kindern unter 16 Jahren mit Schaugegenständen ist gänzlich
+verboten.
+4
+
+Handelspolizei – G
+
+IX B/25/1
+
+Art. 12
+Armengenössigen Kantonsbürgern werden Jahrespatente in der III. Klasse
+zur halben Taxe verabfolgt, sofern die Patenttaxen von den zuständigen
+Fürsorgebehörden bezahlt werden und letztere den Hausierer zum Bezuge
+eines Armenpatentes schriftlich empfehlen.
+Art. 13 *
+1
+Die für die Patente zu leistenden Taxen sind im Gebührentarif zu diesem
+Gesetze enthalten.
+2 Patenterwerber, welche nicht im Kanton Glarus wohnen, haben für den
+Hausierverkehr immer die doppelte Taxe gemäss Gebührentarif zu bezahlen.
+3
+Invaliden Kantonseinwohnern, die sich um ein Hausierpatent bewerben,
+kann die Polizeidirektion auf schriftliches Gesuch hin die Patenttaxe teilweise oder ganz erlassen.
+
+Art. 14
+Gegenstände oder Gewerbe, die im Gesetz oder Tarif nicht ausdrücklich
+genannt sind, werden nach Weisung der Polizeidirektion in die Gebührenklassen des Tarifs eingereiht.
+Art. 15
+1
+
+Wer ohne Patent oder mit einem abgelaufenen oder nicht auf seinen
+Namen lautenden Patent betroffen wird, ist strafbar. Die Busse beträgt die
+doppelte Summe des Tarifsatzes, in den der fragliche Betrieb einzureihen
+ist. Der Fehlbare hat den Bussenbetrag der Polizei zu hinterlegen, eventuell
+soll Konfiskation der Ware erfolgen. In jedem Falle muss sofort Klage beim
+zuständigen Gericht eingereicht werden.
+2 Eltern und andere Personen, die Kinder beim Hausieren mitführen und
+zum gewerbsmässigen Herumziehen mit Schaugegenständen veranlassen
+(Art. 11), sind mit Bussen von 5 –100 Franken zu bestrafen.
+3 Ungebührliches Lärmen mit Instrumenten ist verboten. In der Nähe von
+Krankenanstalten, Asylen und Schulhäusern ist das Ausrufen verboten.
+4 Personen, die beim Hausieren das Publikum durch Bettel oder Zudringlichkeit belästigen, kann das Patent entzogen werden.
+B. Ausverkäufe
+Art. 16*
+1 Ausverkäufe und ähnliche Veranstaltungen im Sinne dieses Gesetzes sind
+
+Veranstaltungen des Detailverkaufs, bei denen dem Käufer durch öffentliche
+Ankündigung in Aussicht gestellt wird, dass ihm vorübergehend besondere,
+vom Verkäufer sonst nicht gewährte Vergünstigungen zukommen.
+1. 7.1995 – 20
+
+5
+
+IX B/25/1
+
+Handelspolizei – G
+
+2 Als öffentliche Ankündigung gelten Bekanntmachungen durch die Presse,
+
+durch Flugblätter, Zirkulare, Massenbriefe oder -karten, Kundenzeitungen,
+Kataloge, Prospekte, Plakate, Schaufensterausstellungen und andere
+zweckdienliche Mittel.
+Art. 17*
+1 Für
+
+die Durchführung von Ausverkäufen und ähnlichen Veranstaltungen
+gelten die Bestimmungen der bundesrätlichen Verordnung über Ausverkäufe und ähnliche Veranstaltungen (Ausverkaufsordnung) vom 16. April
+1947.
+2
+Der Regierungsrat ist befugt, im Rahmen von Artikel 26 der eidgenössischen Verordnung über Ausverkäufe und ähnlichen Veranstaltungen vom 16.
+April 1947 abweichende Vorschriften aufzustellen.
+Art. 18*
+Die Bewilligung zur Durchführung eines Ausverkaufs oder einer ähnlichen
+Veranstaltung erfolgt aufgrund eines schriftlichen Gesuches, welches mindestens acht Tage vorher bei der Polizeidirektion einzureichen ist. Das Gesuch muss folgende Angaben enthalten:
+a. Name oder Firma des Veranstalters;
+b. Art des Ausverkaufs oder der Veranstaltung;
+c. Beginn und Dauer des Ausverkaufs oder der Veranstaltung;
+d. Bezeichnung der Warengattungen, die in den Ausverkauf oder in die Veranstaltung einbezogen werden sollen, und Angabe des Gesamtwertes
+derselben (Inventarwert);
+e. Ort der Geschäftsräume, in denen die Veranstaltung durchgeführt wird.
+Art. 19 *
+1 Die
+
+Polizeidirektion hat das Recht, zur Ueberprüfung der Angaben des
+Gesuchstellers neutrale Sachverständige beizuziehen und das zum Verkauf
+kommende Warenlager durch Polizeiorgane kontrollieren zu lassen.
+2 . . . . . .**
+Art. 20*
+Die Ankündigung eines Ausverkaufes oder einer ähnlichen Veranstaltung
+darf erst erfolgen, wenn der Gesuchsteller im Besitze der Bewilligung ist.
+Art. 21*
+Während der Dauer der Schweizerwoche sind Ausverkäufe und ähnliche
+Veranstaltungen, mit Ausnahme von Totalausverkäufen infolge Todesfalls
+oder Aufgabe des Geschäftes, untersagt.
+** Aufgehoben LG 3. Mai 1987
+
+6
+
+Handelspolizei – G
+
+IX B/25/1
+
+Art. 22 *
+1
+
+Für Ausverkäufe und ähnliche Veranstaltungen werden folgende Gebühren
+erhoben:
+a. für Totalausverkäufe gemäss Artikel 2 Buchstabe a der Verordnung 1 Prozent vom Inventarwert des Warenlagers, mindestens aber 20 Franken;
+b. für Teilausverkäufe im Sinne von Artikel 2 Buchstabe b der Verordnung 1,5
+Prozent des Inventarwertes der zu verkaufenden Waren, mindestens aber
+25 Franken;
+c. für Saison- und Inventarausverkäufe gemäss Artikel 2 Buchstabe c der
+Verordnung 2 Prozent der zu verkaufenden Waren, mindestens aber 50
+Franken;
+d. für Ausnahmeverkäufe gemäss Artikel 2 Absatz 2 der Verordnung 2,5 Prozent vom Inventarwert der zu verkaufenden Waren, mindestens aber 75
+Franken.
+2 Die unter den Buchstaben a–d bestimmten Gebühren gelten für je einen
+Monat oder Bruchteile eines solchen.
+3 Totalausverkäufe bei Aufgabe des Geschäftes infolge Todesfalls sind
+gebührenfrei. Es muss hierfür bei der Polizeidirektion eine Bewilligung eingeholt werden.
+Art. 23 *
+Ein Geschäftsinhaber, welcher die Bewilligung für einen Totalausverkauf
+erhalten hat, darf während der Dauer von 1– 5 Jahren von der Beendigung
+des Totalausverkaufs an gerechnet in der Schweiz kein gleichartiges
+Geschäft mehr eröffnen. Die Sperrfrist wird dem Geschäftsinhaber bei der
+Erteilung der Bewilligung des Ausverkaufes bekanntgegeben.
+
+C. Unlauterer Wettbewerb
+Art. 24*
+1 Es ist bei der Ausübung des Handels verboten, in der Anpreisung des
+eigenen Geschäftes oder in der Aeusserung über Konkurrenten Mittel anzuwenden, die Treu und Glauben im Verkehr widersprechen oder einen
+schwindelhaften Charakter tragen. Insbesondere ist verboten, in öffentlichen Bekanntmachungen über geschäftliche Verhältnisse unrichtige Angaben zu machen, die den Anschein eines besonders günstigen Angebotes
+hervorrufen, oder besondere Vorteile (Prämien, freie Fahrt, aussergewöhnliche Rabatte und dgl.) zuzusichern.
+2
+Uebertretungen dieses Verbots werden mit einer Geldbusse von 100 – 500
+Franken bestraft.1)
+
+1) Vgl. dazu die Strafbestimmungen des Bundesrechtes über den unlauteren Wett-
+
+bewerb.
+
+1. 7.1987– 12
+
+7
+
+IX B/25/1
+
+Handelspolizei – G
+
+D. Versteigerungen, Wanderlager, Automaten1)
+Art. 25*
+1
+Die Versteigerung von Handelswaren aller Art und das vorübergehende
+Feilbieten eines Warenlagers sind bewilligungspflichtig.
+2 Gesuche um Durchführung einer solchen Veranstaltung sind unter Angabe
+des Veranstalters, des Zeitpunktes, der Dauer und des Ortes der Veranstaltung sowie des Wertes der zu versteigernden oder zu verkaufenden Waren
+mindestens eine Woche zum voraus bei der Polizeidirektion einzureichen.
+3
+Die Taxe beträgt 5 Prozent des Inventarwertes, mindestens aber 50 Franken je Tag und Ort.
+
+Art. 25a*
+1
+Veranstaltungen von Waren- und Modellausstellungen, Vorführungen,
+Modeschauen, die ausserhalb der gewohnten Geschäftslokale erfolgen,
+sind bewilligungspflichtig. Die Taxe beträgt 10 – 60 Franken pro Tag und pro
+Ausstellungslokal. Diese Veranstaltungen unterstehen den Bestimmungen
+des Gesetzes über die Sonntagsruhe und den Ladenschluss.
+2 Diesem Gesetz sind jedoch nicht unterstellt gemeinsame Ausstellungen
+mehrerer einheimischer Firmen und Gewerbetreibender, wie z.B. Weihnachts- und Gewerbeausstellungen, ebenso Warenverkäufe gemeinnütziger
+und kultureller Institutionen, ebenso Verkauf von Handarbeiten Kranker oder
+Invalider.
+
+Art. 26*
+1 Patentfrei sind:
+
+a. die betreibungs- und konkursrechtlichen Versteigerungen;
+b. die öffentliche Versteigerung von Hausrätlichkeiten, Feldgerätschaften
+und Werkzeug aus dem Nachlass von Verstorbenen, bei Aufhebung eines
+Haushaltes sowie in Fällen des Wegzuges von Kantonseinwohnern;
+c. die öffentliche Versteigerung von Handelswaren aus dem Nachlass
+von Verstorbenen, sofern das betreffende Geschäft nicht weitergeführt
+wird.
+2 In allen diesen Fällen muss auch keine Bewilligung eingeholt werden.
+Art. 27*
+Der Warenvertrieb durch Automaten ausserhalb des Geschäftslokales ist
+patentpflichtig. Es werden hierfür lediglich Jahrespatente zu einer Gebühr
+von 30–500 Franken je Automat erteilt.
+
+1)
+
+8
+
+Der ganze Abschnitt D wurde neu eingefügt.
+
+Handelspolizei – G
+
+IX B/25/1
+
+E. Allgemeine Bestimmungen
+Art. 28*
+Handwerker, die ihren Beruf oder ihr Gewerbe im Umherziehen im Sinne von
+Artikel 2 Buchstabe c dieses Gesetzes ausüben, haben folgende Patenttaxen zu entrichten:
+a. Kantonseinwohner die Hausierpatenttaxe III. Klasse;
+b. Nichtkantonseinwohner die 11/2 fache Hausierpatenttaxe III. Klasse.
+Art. 29*
+1 Herumziehende
+
+Besitzer von Kunstwerken sowie Musikanten, Artisten,
+Suggesteure, Vortragende usw., welche öffentlich auftreten und ein Eintrittsgeld verlangen, erhalten Tagespatente, die 4–10 Franken kosten; Nichtkantonseinwohner bezahlen die doppelte Taxe.
+2
+Vorträge, welche von Vereinen des Kantons veranstaltet werden, sind nicht
+patentpflichtig.
+3
+Die Besitzer von Wandermenagerien haben sich darüber auszuweisen,
+dass ihre Tiere und deren Käfige sich in gutem Zustande befinden.
+4
+Für jeden Tag, an dem eine Menagerie für das Publikum geöffnet ist,
+bezahlt der Besitzer oder Leiter eine Patenttaxe von 5–20 Franken.
+Art. 30 *
+1
+
+Der Regierungsrat ist mit dem Vollzug des Gesetzes beauftragt.
+Die vorher für längere Zeitdauer gelösten Patente gelten noch bis zum
+Ablauf derselben.
+3 Mit Annahme dieses Gesetzes tritt das Gesetz vom 12. Mai 1912 betreffend Handelspolizei des Kantons Glarus1) ausser Kraft.
+4 Für Vorstellungen von Wander-Lichtspielunternehmungen ist die Genehmigung der Ortspolizeibehörde (Gemeinderat) erforderlich; die Lichtspielvorführungen unterliegen der Aufsicht der Ortspolizei; es gelten hierfür die
+Bestimmungen der Verordnung über Einrichtung und Betrieb von Lichtspieltheatern.
+5 Die Patenttaxe für Wander-Lichtspielvorführungen beträgt 5–20 Franken im
+Tag.
+2
+
+Art. 30a
+1 Gegen Verfügungen von Gemeindebehörden kann binnen 30 Tagen bei der
+
+Polizeidirektion Beschwerde erhoben werden.
+2 Gegen Verfügungen der Polizeidirektion kann binnen 30 Tagen beim Regierungsrat Beschwerde erhoben werden.
+1)
+
+LB 2 33
+
+1. 7.1987– 12
+
+9
+
+IX B/25/1
+
+Handelspolizei – G
+
+3 Beschwerdeentscheide
+
+der Polizeidirektion sowie des Regierungsrates
+unterliegen nach Massgabe des Verwaltungsrechtspflegegesetzes1) der
+Beschwerde an das Verwaltungsgericht.
+Art. 31*
+Uebertretungen dieses Gesetzes werden vom zuständigen Richter mit Geldbussen von 20–200 Franken bestraft, sofern für die Uebertretungen einzelner Bestimmungen nicht besondere Bussenandrohungen bestehen2).
+Art. 323)
+......
+Aenderungen des Gesetzes:
+LG 4. Mai 1947
+(N 11 623)
+Art. (3 Bst. c)
+LG 2. Mai 1948
+(N 12 704)
+Art. 16–23 und 25 – 32. Art. 26 wird mit zwei Aenderungen zu Art. 24.
+Neu eingefügt Abschnitt «D» Versteigerungen, Wanderlager, Automaten
+LG 1. Mai 1949
+(N 13 753)
+Art. 1 Abs. 2
+LG 3. Mai 1953
+(N 17 910, 911)
+Art. 25a (n), 17 Abs. 2
+LG 4. Mai 1958
+(N 22 1304)
+Art. 3 Bst. c
+LG 6. Mai 1962
+(N 26 1654)
+Art. 13 Abs. 3 (n)
+LG 3. Mai 1987
+(SBE 3. Bd. Heft 3 S. 235)
+Art. 19 Abs. 2 (+), Art. 30a (n) in Kraft ab 1. Oktober 1987
+
+1) GS III G/1
+2)
+
+Vgl. dazu die Strafbestimmungen des Bundesrechtes über den unlauteren Wettbewerb.
+3)
+Text wurde weggelassen wegen Ungenauigkeit und weil er in Hauptsache das
+Inkrafttreten der 1948 geänderten Artikel regelte (Inkrafttreten mit Annahme durch die
+LG). Die Auskunft über die 1948 getroffenen Aenderungen geben wir im Anhang.
+
+10
+
+Handelspolizei – G
+
+1. 7.1995 – 20
+
+IX B/25/1
+
+11
+
+IX B/25/1
+
+Handelspolizei – G
+
+Tarif der Patentgebühren
+(Erlassen von der Lands-
+
+Gegenstände
+1. Klasse
+Seiden- und Bandwaren, Wolltuch und Kleider, fertige Hemden aller Art,
+Blusen, Arbeiterhosen, Hosenträger, Portemonnaies, Leinen-, ordinäre Wollund Baumwollwaren, Bettdecken, Bettfedern, Barchent, Teppiche, Wachstuch, Fensterrouleaux, Broderien, Spitzen und Spitzeneinsätze, feine Fransen, Floretseide, Hanf, Flachs, Porzellan- und Kristallwaren, Glas, Fayence,
+Messer, Christofle- und Quincailleriewaren, Spielwaren, optische Instrumente, Schreinerarbeiten: Tische, Stühle und andere Möbelwaren, roh, furniert und poliert; ferner Schuhwaren aller Art, Pantoffeln mit Ledersohle, mit
+Stramin und andern farbigen Garnen brodiert oder mit Plüsch überzogen
+und garniert, Handschuhe, Pelz- und Kürschnerwaren, seidene Regenund Sonnenschirme, Gewürz- und Spezereiwaren, Parfümerie, Toilettenseife, Hüte, Bein- und Holzschnitzwaren, Guttaperchawaren, Gipsfiguren,
+Muschelwaren
+
+2. Klasse
+Glocken, Sensen, ordinäre gestrickte Woll- und Baumwollwaren, Kappen,
+Tabak und Zigarren, Bücher und Kupferstiche, Bilder, Photographien, Stahlfedern, Bleistifte, Siegellack, Couverts, Papier, Tinte, Stöcke, nichtseidene
+Regenschirme, Schwämme und Waschleder, Bürstenwaren, Ansichtskarten
+
+3. Klasse
+Eisen- und Drahtstiften, Blechwaren, Sämereien, Geisselstöcke, Hahnen,
+Steingut- und gewöhnliche Töpferwaren, Nadeln, Wetzsteine, ordinäre
+Stroh-, Korb- und Holzwaren, Putzpulver, Fleckenseife, Gartenmöbel, Wollund Baumwollgarne, Baumwollstoffresten, nicht mehr als 3 m messsend,
+Endenschuhe, Oel, gewöhnliche Seife, Kerzen, Amlung, Wagenschmiere
+und Pech, Pantoffeln mit Tuch- oder Ledersohle aus gewöhnlichen Tuchstoffen oder Tuchabfällen, frei von jeder Broderie
+
+12
+
+IX B/25/1
+
+Handelspolizei – G
+
+zum Gesetz betreffend die Handelspolizei
+gemeinde am 7. Mai 1922)
+
+Taxen
+per 1⁄4 Jahr
+
+per 1⁄2 Jahr
+
+KantonsEinwohner
+Fr.
+
+NichtKantonsEinwohner
+Fr.
+
+30.–
+
+per Jahr
+
+KantonsEinwohner
+Fr.
+
+NichtKantonsEinwohner
+Fr.
+
+KantonsEinwohner
+Fr.
+
+NichtKantonsEinwohner
+Fr.
+
+60.–
+
+50.–
+
+100.–
+
+60.–
+
+120.–
+
+15.–
+
+30.–
+
+25.–
+
+50.–
+
+30.–
+
+60.–
+
+10.–
+
+20.–
+
+15.–
+
+30.–
+
+20.–
+
+40.–
+
+1. 7.1987–12
+
+13
