@@ -1,0 +1,1629 @@
+---
+jurisdiction: "CH"
+sr: "748.131.1"
+eli: "https://fedlex.data.admin.ch/eli/cc/1994/3050_3050_3050"
+title: "Ordinanza del 23 novembre 1994 sull'infrastruttura aeronautica (OSIA)"
+short: "OSIA"
+lang: "it"
+version: "2000-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/3050_3050_3050/20000301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-3050_3050_3050-20000301-it-pdf-a.pdf"
+format: "pdf"
+---
+
+Ordinanza
+sull’infrastruttura aeronautica
+
+748.131.1
+
+(OSIA)
+del 23 novembre 1994 (Stato 28 marzo 2000)
+
+Il Consiglio federale svizzero,
+visti gli articoli 3, 6a, 8, 12, 36, 40, 41, 42 e 111 della legge federale del 21 dicembre 19481 sulla navigazione aerea (LNA),
+ordina:
+
+Titolo primo: Disposizioni generali
+Art. 1
+
+Oggetto
+
+La presente ordinanza disciplina la costruzione di infrastrutture aeronautiche (aerodromi e impianti della navigazione aerea) e l’esercizio degli aerodromi. Contiene
+inoltre le disposizioni applicabili agli atterraggi esterni e agli ostacoli alla navigazione aerea.
+Art. 2
+
+Definizioni
+
+Aerodromo: Superficie definita su terra o sull’acqua, comprendente qualsiasi costruzione o installazione, denominate impianti d’aerodromo, destinata ad essere utilizzata per l’atterraggio, il decollo, lo stazionamento e la manutenzione di aeromobili, il
+traffico di passeggeri e il trasbordo di merci;
+Aeroporto: Aerodromo dove vige l’obbligo di ammettere utenti;
+Area d’atterraggio: Terreno utilizzato per effettuare atterraggi esterni;
+Area d’atterraggio in montagna: Area d’atterraggio, designata espressamente, situata
+ad un’altitudine superiore a 1100 m;
+Atterraggi esterni: Atterraggi e decolli fuori degli aerodromi;
+Campo d’aviazione: Aerodromo dove non vige l’obbligo di ammettere utenti;
+Capo d’aerodromo: Persona designata dall’esercente dell’aerodromo cui l’Ufficio federale dell’aviazione civile ha conferito determinati compiti di sorveglianza;
+Catasto di limitazione degli ostacoli: Piano delle superfici di limitazione degli ostacoli per un aerodromo, un impianto della navigazione aerea o una traiettoria di volo;
+Impianti accessori: Costruzioni e impianti che non fanno parte dell’aerodromo;
+
+RU 1994 3050
+1
+RS 748.0
+
+1
+
+748.131.1
+
+Aviazione
+
+Impianti d’aerodromo: Costruzioni e impianti che, dal punto di vista geografico e
+funzionale, fanno parte dell'aerodromo per quanto concerne la sua finalità e servono
+all'esercizio regolamentare e disciplinato;
+Impianti della navigazione aerea: Impianti radioelettrici di navigazione e telecomunicazione per la gestione e la sicurezza del traffico aereo;
+Obbligo di ammettere utenti: Obbligo per l'esercente di mettere l'aeroporto a disposizione di tutti gli aeromobili ammessi al traffico interno o internazionale in vista di
+un uso disciplinato, secondo le prescrizioni generali sulla navigazione aerea e le disposizioni particolari previste dalla concessione;
+Ostacoli alla navigazione aerea: Costruzioni, installazioni, comprese le gru, le funivie, le linee ad alta tensione, antenne, cavi e fili nonché piantagioni che possono
+ostacolare, mettere in pericolo o impedire la circolazione degli aeromobili o l'esercizio degli impianti della navigazione aerea;
+Piano settoriale dell’infrastruttura aeronautica: Secondo l’articolo 13 della legge
+del 22 giugno 19792 sulla pianificazione del territorio (LPT), piano settoriale
+dell’infrastruttura dell’aviazione civile svizzera che ha degli effetti sulla pianificazione del territorio;3
+Superficie di limitazione degli ostacoli: Superficie che delimita, in direzione del
+suolo, lo spazio aereo che deve restare libero da ostacoli affinché la sicurezza del
+traffico aereo sia garantita.
+Art. 3
+
+Esigenze specifiche della navigazione aerea
+
+1 Gli aerodromi devono essere configurati, organizzati e diretti in modo che l’eser-
+
+cizio sia disciplinato e che la sicurezza delle persone e delle cose sia sempre garantita durante le operazioni di preparazione degli aeromobili, d’imbarco, di sbarco, di
+carico e di scarico, di circolazione degli aeromobili e dei veicoli a terra, dei decolli e
+degli atterraggi come pure degli arrivi e delle partenze.4
+1bis Le norme e raccomandazioni dell'Organizzazione dell'aviazione civile interna-
+
+zionale (OACI) che figurano negli allegati 10 e 14 della Convenzione del 7 dicembre 19445 relativa all'aviazione civile internazionale, comprese le relative prescrizioni tecniche, sono direttamente applicabili agli aerodromi, agli ostacoli alla navigazione aerea e alla costruzione degli impianti della navigazione aerea. Sono salve le
+deroghe notificate dalla Svizzera in virtù dell'articolo 38 della Convenzione.6
+2 Le norme e raccomandazioni dell'Organizzazione europea per la sicurezza della
+
+navigazione aerea (EUROCONTROL) sono applicabili alla costruzione degli impianti della navigazione aerea.
+2
+3
+
+4
+5
+6
+
+2
+
+RS 700
+Nuova definizione introdotta dal n. II 6 dell’O del 2 feb. 2000 relativa alla legge federale
+sul coordinamento e la semplificazione delle procedure d’approvazione dei piani
+(RU 2000 703).
+Introdotta dal n. II 6 dell'O del 2 feb. 2000 relativa alla legge federale sul coordinamento
+e la semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
+RS 0.748.0
+Originario cpv. 1.
+
+Infrastruttura aeronautica
+
+748.131.1
+
+3 L'Ufficio federale dell'aviazione civile (qui di seguito: ufficio) può emanare istru-
+
+zioni e direttive complementari se circostanze particolari lo giustificano nonché autorizzare eccezioni nei singoli casi.
+4 Le norme e le raccomandazioni dell'OACI e dell'EUROCONTROL, nonché le re-
+
+lative prescrizioni tecniche non sono pubblicate nella Raccolta ufficiale. Possono
+essere consultate presso l'ufficio in francese ed inglese; non sono tradotte né in italiano né in tedesco7.
+5 Le modifiche delle norme, raccomandazioni e prescrizioni tecniche sono segnalate
+
+nella Pubblicazione di informazioni aeronautiche (AIP)8.
+Art. 3a9
+
+Piano settoriale dell’infrastruttura aeronautica
+
+1 Il Piano settoriale dell’infrastruttura aeronautica (PSIA) stabilisce in modo vinco-
+
+lante per le autorità gli obiettivi e le esigenze relativi all’infrastruttura dell’aviazione
+civile svizzera.
+2 Il PSIA definisce, per ogni installazione aeronautica che serve all’esercizio civile
+
+di aeromobili, in particolare l’obiettivo, l’area richiesta, le grandi linee di utilizzo, le
+infrastrutture e le condizioni d’esercizio generali. Descrive inoltre i suoi effetti sulla
+pianificazione del territorio e sull’ambiente.
+Art. 3b10
+
+Sorveglianza da parte dell’ufficio
+
+1 Per le installazioni dell’infrastruttura l’ufficio sorveglia o fa sorvegliare da terzi
+
+l’applicazione delle esigenze specifiche dell’aviazione, delle esigenze operative e
+della polizia edilizia come pure quelle della protezione dell’ambiente.
+2 Effettua, o fa effettuare da terzi, i controlli richiesti. Prende le misure necessarie a
+
+mantenere o ristabilire la situazione conforme al diritto.
+3 Per le prestazioni e le decisioni relative alla sorveglianza, l’esercente dell’aerodromo paga le tasse fissate nell’ordinanza del 25 settembre 198911 sulle tasse
+dell’Ufficio federale dell’aviazione civile (OTA) .
+
+7
+8
+9
+10
+11
+
+Questi documenti si possono ordinare o ottenere tramite abbonamento presso librerie o
+presso l’OACI.
+Questo documento è edito dall'ufficio (servizio centrale AIS) e può essere ottenuto in
+abbonamento.
+Introdotto dal n. II 6 dell'O del 2 feb. 2000 relativa alla legge federale sul coordinamento
+e la semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
+Introdotto dal n. II 6 dell'O del 2 feb. 2000 relativa alla legge federale sul coordinamento
+e la semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
+RS 748.112.11
+
+3
+
+748.131.1
+
+Aviazione
+
+Titolo secondo: Aerodromi
+Capitolo 1:12 Gestione e costruzione
+Sezione 1: Disposizioni comuni
+Art. 4
+
+Pubblicazione della domanda e coordinamento
+
+1 I Cantoni dispongono la pubblicazione della domanda negli organi ufficiali dei
+
+Cantoni e dei Comuni interessati.
+2 I Cantoni provvedono a coordinare i pareri dei loro servizi specializzati.
+
+Art. 5
+
+Modifiche del progetto
+
+Se sono apportate modifiche considerevoli al progetto iniziale in seguito ai pareri
+espressi durante una procedura di approvazione dei piani, di concessione o di autorizzazione, il progetto modificato dev’essere sottoposto nuovamente agli interessati
+perché esprimano un parere oppure, se del caso, dev’essere depositato pubblicamente.
+Art. 6
+
+Termini di trattazione
+
+Per trattare una domanda di approvazione dei piani o di approvazione di un regolamento d’esercizio come pure di rilascio di una concessione o di un’autorizzazione
+d’esercizio si applicano di regola i seguenti termini:
+a.
+
+dieci giorni lavorativi a partire dal ricevimento della domanda completa fino
+alla trasmissione ai Cantoni e alle autorità federali interessate oppure fino
+alla notificazione agli interessati;
+
+b.
+
+due mesi dalla conclusione della procedura di istruzione fino alla decisione.
+
+Art. 7
+
+Conclusione della procedura d'istruzione
+
+L’autorità che prende la decisione comunica alle parti la conclusione della procedura
+d’istruzione.
+Art. 8
+
+Capo dell'aerodromo
+
+1 L’esercente dell’aerodromo designa un capo dell’aerodromo. Diritti e doveri fon-
+
+damentali come pure i compiti affidatigli sono definiti in un mansionario emanato
+dall’ufficio.
+2 L’ufficio approva la nomina del capo dell’aerodromo se la persona prevista dispone delle conoscenze e dei requisiti necessari a soddisfare il mansionario
+nell’aerodromo in questione.
+
+12
+
+4
+
+Nuovo testo giusta il n. II 6 dell’O del 2 feb. 2000 relativa alla legge federale sul
+coordinamento e la semplificazione delle procedure d’approvazione dei piani (RU 2000
+703).
+
+Infrastruttura aeronautica
+
+Art. 9
+
+748.131.1
+
+Esame specifico della navigazione aerea
+
+1 Per ciascuna modifica edilizia e d’esercizio dell’aerodromo l’ufficio esamina il
+
+progetto dal profilo specifico della navigazione aerea. Verifica anche progetti e impianti accessori non soggetti a consenso.
+2 L’ufficio verifica se sono soddisfatte le esigenze specifiche della navigazione aerea
+ai sensi dell’articolo 3 e se sono garantite procedure d’esercizio razionali. Esso controlla segnatamente le distanze di sicurezza dalle piste, le vie di rullaggio e le aree di
+stazionamento nonché l’assenza di ostacoli, gli effetti relativi alle misure di sicurezza nella navigazione aerea e la necessità di inserire i dati nella Pubblicazione di
+informazioni aeronautiche (AIP).
+
+Sezione 2: Concessione per l’esercizio
+Art. 10
+
+Contenuto
+
+1 La concessione per l’esercizio conferisce il diritto di esercitare un aeroporto a ti-
+
+tolo commerciale conformemente agli obiettivi e alle esigenze del PSIA e, in particolare, di riscuotere tasse. Il concessionario ha l’obbligo di mettere l’aeroporto a
+disposizione di tutti gli aeromobili nel traffico nazionale e internazionale fatte salve
+le limitazioni fissate nel regolamento d’esercizio e di dotarlo dell’infrastruttura adeguata a garantire un esercizio sicuro e razionale.
+2 L’organizzazione dell’esercizio e dell’infrastruttura non sono oggetto della concessione per l’esercizio.
+
+Art. 11
+
+Domanda
+
+1 Chiunque voglia ottenere una concessione per l’esercizio deve presentare una do-
+
+manda al Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni (dipartimento) nel numero di esemplari richiesto. La domanda deve:
+a.
+
+indicare chi è responsabile degli impianti e dell’esercizio dell’aeroporto;
+
+b.
+
+giustificare che il richiedente dispone delle conoscenze e delle capacità necessarie per esercitare un aeroporto nel rispetto degli obblighi derivanti dalla
+concessione, dal regolamento d’esercizio e dalla legge;
+
+c.
+
+fornire la prova dell’iscrizione nel registro di commercio in Svizzera, salvo
+se si tratta di corporazioni o di un ente di diritto pubblico;
+
+d.
+
+comprendere un piano di finanziamento dell’esercizio;
+
+e.
+
+includere un progetto del regolamento d’esercizio.
+
+2 L’autorità che rilascia la concessione può chiedere dati dettagliati riguardanti la
+
+garanzia del finanziamento se sussistono dubbi fondati sulla capacità del richiedente
+di finanziare impianto ed esercizio dell’aeroporto.
+
+5
+
+748.131.1
+
+Art. 12
+
+Aviazione
+
+Condizioni per il rilascio della concessione
+
+1 La concessione per l’esercizio è rilasciata a condizione che:
+
+a.
+
+l’esercizio dell’impianto sia conforme agli obiettivi e alle esigenze del PSIA;
+
+b.
+
+il richiedente disponga delle capacità, delle conoscenze e dei mezzi necessari
+per adempiere gli obblighi derivanti dalla legge, dalla concessione e dal regolamento d’esercizio;
+
+c.
+
+il regolamento d’esercizio possa essere approvato.
+
+2 Il rilascio di una concessione per l’esercizio può essere rifiutato in particolare se il
+
+finanziamento dell’impianto e dell’esercizio dell’aeroporto sembra manifestamente a
+rischio.
+Art. 13
+
+Durata
+
+La concessione per l’esercizio è rilasciata per una durata di:
+a.
+
+50 anni per gli aeroporti nazionali;
+
+b.
+
+30 anni per gli aeroporti regionali.
+
+Art. 14
+
+Trasferimento e rinnovo
+
+1 Gli articoli 11 e 12 si applicano per analogia al trasferimento o al rinnovo della
+
+concessione.
+2 In caso di trasferimento o rinnovo della concessione il regolamento d’esercizio
+dev’essere controllato e, se necessario, modificato se sono previste o si attendono
+modifiche essenziali dell’esercizio. Sono fatti salvi gli adeguamenti del regolamento
+d’esercizio secondo l’articolo 26.
+
+Art. 15
+
+Trasferimento di determinati compiti
+
+1 Il trasferimento di determinati compiti a terzi da parte dell’esercente dell’aeroporto
+
+dev’essere comunicato all’ufficio. Quest’ultimo può chiedere dati supplementari o
+vietare il trasferimento se:
+a.
+
+il terzo non dispone manifestamente delle capacità, delle conoscenze e dei
+mezzi necessari per adempiere il compito;
+
+b.
+
+il concessionario, quando trasferisce singoli compiti, non si garantisce di
+poter imporre in ogni momento istruzioni ai terzi.
+
+2 L’ufficio perde il diritto di sollevare obiezioni se non si pronuncia in merito al trasferimento entro dieci giorni lavorativi.
+
+Art. 16
+
+Revoca
+
+1 Il Dipartimento revoca la concessione senza corrispondere indennità se:
+
+a.
+
+6
+
+le condizioni di un’utilizzazione sicura non sono più soddisfatte;
+
+Infrastruttura aeronautica
+
+b.
+
+748.131.1
+
+il concessionario non vuole più assumere i suoi obblighi o li ha violati ripetutamente in modo grave.
+
+2 Se la concessione è stata revocata, il dipartimento può ordinare le misure necessarie per continuare l’esercizio dell’aerodromo.
+
+Sezione 3: Autorizzazione d’esercizio
+Art. 17
+
+Contenuto
+
+1 L’autorizzazione contiene:
+
+a.
+
+il diritto di esercitare un campo d’aviazione conformemente agli obiettivi e
+alle esigenze del PSIA;
+
+b.
+
+l’obbligo per l’esercente di realizzare le condizioni per l’utilizzazione disciplinata del campo d’aviazione, secondo le disposizioni della legge e del regolamento d’autorizzazione d’esercizio.
+
+2 L’organizzazione dell’esercizio o l’utilizzazione delle costruzioni non sono oggetto dell’esercizio.
+
+Art. 18
+
+Domanda
+
+Chiunque voglia ottenere un’autorizzazione d’esercizio o una sua modifica deve
+presentare una domanda all’ufficio nel numero di esemplari richiesto. La domanda
+deve:
+a.
+
+indicare chi è responsabile degli impianti e dell’esercizio dell’aeroporto;
+
+b.
+
+giustificare che il richiedente dispone delle conoscenze e delle capacità necessarie per esercitare un aeroporto nel rispetto degli obblighi derivanti
+dall’autorizzazione, dal regolamento d’esercizio e dalla legge;
+
+c.
+
+dare indicazioni sui progetti di costruzione previsti;
+
+d.
+
+includere un progetto del regolamento d’esercizio.
+
+Art. 19
+
+Condizioni per il rilascio dell'autorizzazione
+
+L’autorizzazione d’esercizio è rilasciata, o la sua modifica autorizzata, a condizione
+che:
+a.
+
+il progetto sia conforme agli obiettivi e alle esigenze del PSIA;
+
+b.
+
+il richiedente disponga delle capacità, delle conoscenze e dei mezzi necessari
+per mantenere un esercizio conforme al diritto;
+
+c.
+
+il regolamento d’esercizio possa essere approvato.
+
+7
+
+748.131.1
+
+Art. 20
+
+Aviazione
+
+Obbligo limitato di ammettere utenti
+
+Il rilascio dell’autorizzazione può essere vincolato all’obbligo di ammettere i decolli
+e gli atterraggi di taluni altri aeromobili nella misura in cui sussista un interesse
+pubblico e sia conforme agli obiettivi e alle esigenze del PSIA.
+Art. 21
+
+Trasferimento
+
+1 L’autorizzazione
+
+d’esercizio può essere trasferita a un terzo con il consenso
+dell’ufficio. Gli articoli 18 e 19 si applicano per analogia.
+2 In caso di trasferimento il regolamento d’esercizio dev’essere controllato e, se necessario, modificato se sono previste o si attendono modifiche essenziali dell’esercizio. Sono fatti salvi gli adeguamenti del regolamento d’esercizio secondo l’articolo 26.
+
+Art. 22
+
+Modifica e revoca
+
+1 La durata dell’autorizzazione d’esercizio è illimitata. Tuttavia l’ufficio la può mo-
+
+dificare o revocare senza corrispondere indennità se:
+a.
+
+le condizioni per un’utilizzazione sicura non sono più soddisfatte;
+
+b.
+
+l’esercente ha violato ripetutamente in modo grave i suoi obblighi;
+
+c.
+
+l’esercizio non è più compatibile con le esigenze della protezione dell’ambiente;
+
+d.
+
+l’esercente non dispone più di un capo d’aerodromo la cui nomina è stata
+approvata dall’ufficio.
+
+2 Sono salve le misure secondo l’articolo 3b capoverso 2.
+
+Sezione 4: Regolamento d’esercizio
+Art. 23
+
+Contenuto
+
+Il regolamento d’esercizio disciplina l’esercizio dell’aerodromo in tutti i suoi aspetti.
+Contiene segnatamente prescrizioni su:
+a.
+
+l’organizzazione dell’aerodromo;
+
+b.
+
+gli orari d’esercizio;
+
+c.
+
+le procedure di avvicinamento e di decollo;
+
+d.
+
+l’utilizzazione degli impianti dell’aerodromo da parte dei passeggeri, degli
+aeromobili e dei veicoli terrestri nonché di altri utenti.
+
+Art. 24
+
+Domanda
+
+La domanda per ottenere l’approvazione iniziale o la modifica di un regolamento
+d’esercizio deve comprendere:
+
+8
+
+Infrastruttura aeronautica
+
+748.131.1
+
+a.
+
+un progetto del regolamento o della sua modifica completo di commento e
+motivazione;
+
+b.
+
+la descrizione degli effetti che il regolamento o la sua modifica ha sia
+sull’esercizio che sul territorio e sull’ambiente. In caso di modifiche sottoposte all’esame dell’impatto sull’ambiente, occorre presentare un rapporto
+relativo all’impatto ambientale e, per gli altri progetti, la prova che le prescrizioni sulla protezione dell’ambiente sono rispettate;
+
+c.
+
+nel caso di modifiche del regolamento d’esercizio che producono effetti
+sull’esercizio dell’aerodromo, tutti i dati necessari ad adeguare o determinare il catasto di limitazione degli ostacoli e il catasto d’esposizione al rumore;
+
+d.
+
+se del caso, i progetti volti a modificare le zone di sicurezza degli aeroporti.
+
+Art. 25
+
+Condizioni d'approvazione
+
+1 Il regolamento d’esercizio e le sue modifiche sono approvati se:
+
+a.
+
+il contenuto è conforme agli obiettivi e alle esigenze del PSIA;
+
+b.
+
+le esigenze della concessione o dell’autorizzazione d’esercizio e dell’approvazione dei piani sono attuate;
+
+c.
+
+le esigenze specifiche della navigazione aerea nonché quelle legate alla pianificazione del territorio e alla protezione dell’ambiente, della natura e del
+paesaggio sono adempiute;
+
+d.
+
+il catasto d’esposizione al rumore può essere stabilito;
+
+e.
+
+nel caso degli aeroporti, i piani delle zone di sicurezza sono esposti al pubblico o, nel caso dei campi d’aviazione, il catasto di limitazione degli ostacoli è stato allestito.
+
+2 Una volta approvato, il regolamento d’esercizio diventa vincolante. Le prescrizioni
+essenziali sull’utilizzazione sono pubblicate nell’AIP.
+
+Art. 26
+
+Adattamento da parte dell'ufficio
+
+Se i cambiamenti della situazione di diritto o di fatto lo esigono, l’ufficio dispone le
+modifiche del regolamento d’esercizio per adeguarlo alla situazione legale.
+
+Sezione 4: Regolamento d’esercizio
+Art. 27
+
+Deroghe temporanee al regolamento d’esercizio
+
+Il servizio del controllo della circolazione aerea o il capo dell’aerodromo possono
+prescrivere deroghe temporanee alle procedure operative pubblicate qualora circostanze particolari lo esigano, segnatamente la situazione del traffico o la sicurezza
+dell’aviazione.
+
+9
+
+748.131.1
+
+Aviazione
+
+Sezione 5: Procedura d’approvazione dei piani
+Art. 27a
+
+Domanda
+
+1 I documenti da allegare alla domanda d’approvazione dei piani devono essere pre-
+
+sentati all’autorità competente nel numero di esemplari richiesto. La domanda deve
+contenere segnatamente:
+a.
+
+il progetto di costruzione, compresi i documenti che, secondo l’uso locale,
+sono necessari per valutarlo; le prescrizioni cantonali concernenti la presentazione dei documenti richiesti possono essere prese in considerazione nella
+misura in cui siano compatibili con le particolarità dell’installazione dell’aerodromo;
+
+b.
+
+la motivazione del progetto;
+
+c.
+
+i dati relativi alla conformità del progetto alle esigenze della pianificazione
+del territorio;
+
+d.
+
+per progetti sottoposti all’esame dell’impatto sull’ambiente, il rapporto sulle
+ripercussioni ambientali e, per gli altri progetti, la prova che le prescrizioni
+in materia di protezione ambientale sono rispettate;
+
+e.
+
+i dati indicanti il modo in cui le esigenze derivanti da altre disposizioni federali e cantonali sono soddisfatte;
+
+f.
+
+i dati relativi agli effetti del progetto sull’esercizio dell’aerodromo;
+
+g.
+
+eventuali modifiche del regolamento d’esercizio che sono in relazione al
+progetto di costruzione;
+
+h.
+
+se del caso, i motivi per i quali è possibile rinunciare a una modinatura.
+
+2 Se necessario, la domanda dev’essere completata con i dati esatti relativi al biso-
+
+gno di fondi e di diritti reali, al modo in cui ottenerli e se è necessario procedere a
+espropriazioni. Devono essere allegati alla domanda:
+a.
+
+una lista dei fondi da acquistare con indicazione della loro ubicazione, superficie e caratteristiche, delle condizioni, dei loro proprietari e di altri
+aventi diritto; i piani di situazione in scala 1 : 1000 nonché gli estratti del registro fondiario;
+
+b.
+
+una panoramica sullo stato delle trattative con i proprietari e gli altri aventi
+diritto nonché sui contratti conclusi o previsti di compravendita, di scambio
+o di costituzione servitù;
+
+c.
+
+eventuali richieste relative a procedure di raggruppamento di terreni previste;
+
+d.
+
+un piano d’espropriazione secondo l’articolo 27 capoverso 2 della legge federale del 20 giugno 193013 sull’espropriazione.
+
+3 Le domande d’approvazione dei piani devono essere depositate dall’esercente
+dell’aerodromo o del relativo impianto della navigazione aerea.
+
+13
+
+10
+
+RS 711
+
+Infrastruttura aeronautica
+
+Art 27b
+
+748.131.1
+
+Modinatura
+
+Si deve rinunciare alla modinatura del progetto di costruzione sul terreno dell’aerodromo se i profili rischierebbero di pregiudicare l’esercizio dello stesso.
+Art. 27c
+
+Coordinamento della costruzione e dell’esercizio
+
+1 Se le condizioni d’esercizio di un aerodromo sono influenzate da un progetto di
+
+costruzione, esse devono essere esaminate nell’ambito della procedura d’approvazione dei piani.
+2 Se un impianto d’aerodromo per il quale è stata depositata una domanda d’approvazione dei piani può essere utilizzato ragionevolmente solo se è modificato anche il
+regolamento d’esercizio, la procedura d’approvazione di quest’ultimo dev’essere
+coordinata con quella d’approvazione dei piani.
+
+Art. 27d
+
+Condizioni per l’approvazione dei piani
+
+1 I piani sono approvati se il progetto:
+
+a.
+
+è conforme agli obiettivi e alle esigenze del PSIA;
+
+b.
+
+soddisfa le esigenze del diritto federale, segnatamente le esigenze specifiche
+della navigazione aerea e tecniche nonché quelle legate alla pianificazione
+del territorio e alla protezione dell’ambiente, della natura e del paesaggio.
+
+2 Le domande formulate in base al diritto cantonale si devono prendere in considera-
+
+zione sempreché l’esercizio o la costruzione dell’aerodromo non ne siano limitati in
+modo sproporzionato.
+Art. 27e
+
+Approvazione dei piani
+
+L’autorità incaricata di approvare i piani valuta i pareri di Cantoni e servizi specializzati e decide in merito alle opposizioni. La decisione d’approvazione dei piani
+contiene inoltre:
+a.
+
+il permesso di eseguire un progetto di costruzione conformemente ai piani
+approvati;
+
+b.
+
+le condizioni e gli oneri in materia di esigenze legate alla pianificazione del
+territorio e alla protezione dell’ambiente, della natura e del paesaggio nonché quelle specifiche della navigazione aerea;
+
+c.
+
+gli altri oneri derivanti dal diritto federale;
+
+d.
+
+gli oneri fondati sul diritto cantonale;
+
+e.
+
+gli oneri legati all’esercizio;
+
+f.
+
+gli oneri relativi all’inizio dei lavori, al controllo dell’esecuzione e alla
+messa in servizio degli impianti.
+
+11
+
+748.131.1
+
+Art. 27f
+
+Aviazione
+
+Inizio dei lavori e prolungamento della validità
+
+1 Un progetto di costruzione si considera iniziato con la modinatura o, in assenza
+
+della modinatura, con l’inizio dei lavori o con l’avvio di altre misure che necessitano
+singolarmente di un’approvazione dei piani.
+2 La validità di un progetto iniziato entro i termini previsti e interrotto per oltre un
+anno deve essere prolungata se sono trascorsi oltre cinque anni dalla decisione di
+approvazione dei piani.
+3 Le domande di prolungamento devono essere presentate all’autorità incaricata di
+
+approvare i piani al più tardi tre mesi prima della scadenza della validità specificando i motivi. L’autorità decide entro un mese.
+Art. 27g
+
+Esecuzione
+
+1 L’ufficio controlla, o fa controllare da terzi, che il progetto sia stato eseguito in
+
+conformità alla legge. L’esercente dell’aerodromo si assume le spese.
+2 Nel caso di costruzioni prive di autorizzazione e di violazione a posteriori di prescrizioni edili, condizioni e oneri, l’ufficio ordina il ripristino della situazione conforme al diritto.
+
+Art. 27h
+
+Zone riservate
+
+1 Le domande intese a stabilire zone riservate devono:
+
+a.
+
+comprendere i piani con la descrizione esatta delle zone riservate;
+
+b.
+
+giustificare gli obiettivi e la durata per cui il fondo dev’essere disponibile;
+
+c.
+
+precisare se vi sono interessi che sarebbero toccati dalla zona riservata, quali
+sono questi interessi e come lo stabilimento della zona è coordinato con le
+esigenze della pianificazione del territorio.
+
+2 Le zone riservate sono stabilite se soddisfano gli obiettivi e le esigenze del PSIA e
+se l’interesse di lasciar libero un fondo per installarvi un aerodromo prevale su tutti
+gli altri interessi.
+
+Sezione 6:
+Progetti di costruzione e impianti accessori non soggetti
+ad approvazione
+Art. 28
+
+Progetti di costruzione
+
+1 Non necessitano di un’approvazione dei piani:
+
+12
+
+a.
+
+baracche, laboratori e depositi che servono al cantiere e che saranno smantellati dopo i lavori;
+
+b.
+
+adattamenti edili di poca importanza per installazioni quali impianti elettrici,
+condotte, impianti di riscaldamento e di raffreddamento che non hanno alcun
+rapporto con costruzioni soggette ad approvazione;
+
+Infrastruttura aeronautica
+
+748.131.1
+
+c.
+
+modifiche del terreno che non sono connesse con altre costruzioni o impianti
+sottoposti ad autorizzazione e che non superano né il metro di altezza né i
+900 m2 di superficie;
+
+d.
+
+muri, recinzioni e siepi fino a 2 metri;
+
+e.
+
+impianti di importanza minima, non visibili dall’esterno, quali impianti elettrici e sanitari, raccordi idraulici ed elettrici e dispositivi di protezione contro
+vento e neve;
+
+f.
+
+antenne riceventi che non oltrepassano 2 metri in nessuna direzione;
+
+g.
+
+lavori usuali di manutenzione e riparazione degli edifici e degli impianti
+nonché trasformazioni di minima importanza all’interno degli edifici;
+
+h.
+
+deroghe di minore importanza ai piani adottati a condizione che sia sicuro
+che non tocchino interessi di terzi e che non esistano conflitti con la pianificazione del territorio e con le esigenze legate alla protezione dell’ambiente,
+della natura e del paesaggio.
+
+2 Tutti i progetti devono essere portati a conoscenza dell’ufficio prima dell’inizio dei
+lavori. Se l’ufficio non si pronuncia in merito entro dieci giorni lavorativi, il progetto può essere eseguito.
+
+Art. 29
+
+Impianti accessori
+
+Agli impianti accessori si applica la procedura cantonale di autorizzazione di costruzione. Il servizio cantonale competente porta la domanda di costruzione a conoscenza dell’ufficio. Questo controlla se si tratta di un impianto d’aerodromo o di un
+impianto accessorio, sottopone il progetto a un esame specifico della navigazione
+aerea e ne comunica il risultato all’autorità cantonale entro dieci giorni lavorativi
+dopo aver ricevuto la documentazione.
+
+Capitolo 2:14 Uso civile di aerodromi militari
+Art. 30
+
+Coutenza di un aerodromo militare a fini civili
+
+1 L’uso regolare di un aerodromo militare a fini civili richiede un accordo tra la
+
+Confederazione, rappresentata dall’Ufficio federale degli esercizi delle forze aeree
+(UFEFA), e l’esercente civile dell’aerodromo.
+2 L’esercente civile è tenuto a emanare un regolamento d’esercizio dell’aerodromo
+per l’uso civile. Il regolamento e le sue ulteriori modifiche devono essere approvati
+dall’ufficio e dall’UFEFA. Le disposizioni relative ai regolamenti d’esercizio per gli
+aerodromi civili si applicano per analogia all’esercizio civile.
+
+14
+
+Originariamente avanti l’art. 29. Nuovo testo giusta il n. II 6 dell’O del 2 feb. 2000
+relativa alla legge federale sul coordinamento e la semplificazione delle procedure
+d’approvazione dei piani (RU 2000 703).
+
+13
+
+748.131.1
+
+Aviazione
+
+3 Le disposizioni relative agli aerodromi civili si applicano per analogia alle costruzioni erette esclusivamente ad uso civile di un aerodromo militare. È necessario
+inoltre l’accordo dell’UFEFA.
+
+Art. 31
+
+Cambiamento d’uso di aerodromi militari in aerodromi civili
+
+1 L’uso a fini civili degli impianti di un ex aerodromo militare o di una parte di esso
+
+necessita di un’autorizzazione o di una concessione d’esercizio. Eventuali modifiche
+edili o cambiamenti d’uso di costruzioni, inoltre, sono soggetti alla procedura d’approvazione dei piani.
+2 Il rilascio di un’autorizzazione o di una concessione d’esercizio presuppone che il
+
+Dipartimento federale della difesa, della protezione della popolazione e dello sport
+(DDPS) confermi che non vi sono conflitti d’interesse tra la difesa nazionale e
+l’esercizio dell’aerodromo a fini civili.
+
+Capitolo 3: Tasse aeroportuali
+Art. 32
+
+Esigenze
+
+1 L'esercente dell'aeroporto tiene una contabilità separata per i diversi elementi ta-
+
+riffali quali tasse d'atterraggio, tasse per le merci, tasse sui carburanti e tasse per le
+prestazioni aeroportuali. Le tasse per la sicurezza dell'aviazione non sono considerate tasse aeroportuali.
+2 Nella determinazione delle tasse, gli aeromobili a basso livello di emissioni benefi-
+
+ciano di un trattamento di favore.
+Art. 33
+
+Vigilanza
+
+1 L'ufficio sorveglia la determinazione e l'applicazione delle tasse aeroportuali. Ap-
+
+plica per analogia le disposizioni della legge federale del 20 dicembre 198515 sulla
+sorveglianza dei prezzi.
+2 L'esercente dell'aeroporto assiste l'ufficio e gli accorda in ogni momento il diritto
+
+di consultare la contabilità d'esercizio.
+Art. 34
+
+Pubblicazione
+
+L'esercente dell'aeroporto fa pubblicare nell'AIP le tariffe e le tasse che le compongono.
+
+15
+
+14
+
+RS 942.20
+
+Infrastruttura aeronautica
+
+Art. 3516
+
+748.131.1
+
+Modifica
+
+1 I progetti di modifica del sistema o dell’importo delle tasse aeroportuali devono
+
+essere pubblicati nella circolare d’informazione aeronautica (AIC) con l’indicazione
+che gli utenti dell’aeroporto possono prender visione della documentazione relativa
+presso l’esercente ed esprimere il loro parere entro il termine di due mesi.
+2 Se alla scadenza del termine di consultazione l’esercente dell’aeroporto decide la
+modifica, questa dev’essere comunicata agli utenti dell’aeroporto e all’ufficio. La
+modifica entra in vigore al più presto due mesi dopo la sua notificazione.
+
+Capitolo 4: Lotta contro il rumore
+Sezione 1: Disposizioni generali
+Art. 36
+
+Quote di volo
+
+Il servizio del controllo della circolazione aerea assegna le quote di volo in modo da
+evitare, nella misura del possibile, il rumore, soprattutto di notte. Tiene inoltre conto
+della sicurezza dell'aviazione e della scorrevolezza del traffico.
+Art. 37
+
+Domeniche e giorni festivi
+
+Il regolamento d'esercizio può prevedere restrizioni applicabili ai voli di circuito, di
+traino, di controllo e di diporto nonché ai voli per il lancio di paracadutisti, effettuati
+di domenica e nei giorni festivi.
+Art. 38
+
+Voli di diporto
+
+1 Il regolamento d'esercizio può prescrivere una durata minima per i voli di diporto.
+2 Nel limite del possibile, occorre fissare diverse traiettorie di volo in prossimità del-
+
+l'aerodromo. Esse vanno utilizzate alternativamente.
+
+Sezione 2: Regolamentazione applicabile ai voli notturni
+Art. 39
+
+Voli notturni (dalle ore 22 alle ore 6)
+
+1 I decolli e gli atterraggi di aeromobili a motore fra le ore 22 e le ore 6 vanno auto-
+
+rizzati con il massimo riserbo, qualunque sia il numero totale di movimenti.17
+2 Sono ammessi:
+
+a.
+
+16
+
+17
+
+senza autorizzazione speciale:
+
+Nuovo testo giusta il n. II 6 dell’O del 2 feb. 2000 relativa alla legge federale sul
+coordinamento e la semplificazione delle procedure d’approvazione dei piani (RU 2000
+703).
+RU 2000 186
+
+15
+
+748.131.1
+
+Aviazione
+
+1.
+
+i voli del traffico di linea effettuati secondo gli orari approvati dall’ufficio,
+i voli di ricerca e di salvataggio,
+i voli di aeromobili militari svizzeri;
+
+2.
+3.
+b.
+
+con l’autorizzazione dell’ufficio:
+1. i voli commerciali del traffico fuori linea,
+2. i voli di aeromobili di Stato o quelli adibiti a compiti di polizia o sorveglianza,
+
+c.
+
+con l’autorizzazione del capo dell’aerodromo:
+1. i voli privati verso o da un altro aerodromo svizzero, sempreché il capo
+di questo aerodromo li abbia autorizzati,
+2. i voli privati a destinazione o in provenienza dall'estero,
+3. i voli di controllo urgenti,
+4. i voli di allenamento, purché il regolamento d'esercizio dell'aerodromo
+non li escluda di notte.
+
+3 Sono salve le regolamentazioni applicabili ai voli notturni che figurano nelle con-
+
+cessioni degli aeroporti e le altre restrizioni previste nei regolamenti approvati ufficialmente che disciplinano l'esercizio degli aerodromi.
+4 Il numero di decolli e di atterraggi notturni deve figurare nella statistica degli ae-
+
+rodromi.
+
+Sezione 3: Zone di rumore
+Art. 40
+
+Principi
+
+1 Per ogni aeroporto in Svizzera, l'esercente deve stabilire zone di rumore. Per l'ae-
+
+roporto di Basilea-Mulhouse, le zone di rumore vengono stabilite, se necessario,
+dall'ufficio.
+2 Occorre consultare i governi dei Cantoni interessati, l'ufficio e l'Ufficio federale
+
+dell'ambiente, delle foreste e del paesaggio (UFAFP).
+3 Il deposito pubblico dei piani, la procedura di opposizione, l'approvazione e la
+
+pubblicazione dei piani di zona nonché l'indennizzo dei proprietari fondiari lesi sono
+disciplinati dagli articoli 43 e 44 della legge sulla navigazione aerea.
+4 Qualora la situazione cambiasse fondamentalmente, in particolare a seguito di mo-
+
+difiche all'esercizio di un aeroporto o grazie ad innovazioni tecniche, il dipartimento
+ordina di ridefinire le zone di rumore e fissa un termine per l'esecuzione.
+Art. 41
+
+Esposizione al rumore
+
+1 Le zone di rumore A, B e C sono fissate secondo l'esposizione al rumore nei din-
+
+torni di ogni aeroporto.
+
+16
+
+748.131.1
+
+Infrastruttura aeronautica
+
+2 D’intesa con il Dipartimento federale dell’interno, il dipartimento emana prescrizioni sul modo di determinare l’esposizione al rumore e stabilisce i valori limite per
+le diverse zone.
+3 Per determinare l’esposizione al rumore in vista di stabilire le zone di rumore, occorre tener conto dello sviluppo prevedibile delle costruzioni e dell’esercizio dell’aeroporto.
+
+Art. 42
+
+Utilizzazione ammissibile
+
+1 Nelle zone di rumore sono ammesse le seguenti utilizzazioni:
+
+Zona A:
+
+Zona B:
+
+Zona C:
+
+1.
+
+agricoltura
+
+2.
+
+depositi
+
+3.
+
+costruzioni e installazioni militari
+
+4.
+
+edifici aeroportuali
+
+1.
+
+utilizzazione secondo la zona A
+
+2.
+
+costruzioni industriali e artigianali
+
+3.
+
+edifici commerciali e uffici insonorizzati
+
+4.
+
+alloggi insonorizzati per i custodi
+
+1.
+
+utilizzazione secondo le zone A e B
+
+2.
+
+edifici commerciali e uffici
+
+3.
+
+case d’abitazione insonorizzate
+
+4.
+
+edifici scolastici insonorizzati
+
+2 Nelle zone di rumore è vietato costruire o ampliare considerevolmente ospedali e
+
+case di cura.
+3 Nelle zone di rumore, le autorità competenti in virtù del diritto cantonale non pos-
+
+sono stabilire nuove zone edificabili riservate alla costruzione di case d'abitazione.
+4 D'intesa con l'UFAFP, l'ufficio può, in singoli casi e per motivi importanti, permet-
+
+tere modi di utilizzazione in deroga ai capoversi 1 e 2.
+5 Un edificio che è stato costruito in una zona di rumore prima dell'esposizione pub-
+
+blica dei piani può continuare ad essere utilizzato allo stesso modo.
+Art. 43
+
+Limiti delle zone
+
+Nell'interesse di una pianificazione locale adeguata, i limiti delle diverse zone seguono in modo appropriato i contorni del terreno (strade, corsi d'acqua, margini di
+boschi, limiti di terreni); tuttavia, non bisogna distanziarsi sensibilmente dalle curve
+di valore del rumore calcolate.
+Art. 44
+
+Insonorizzazione
+
+D'intesa con il Dipartimento federale dell'interno, il dipartimento stabilisce le esigenze minime che devono soddisfare gli edifici insonorizzati.
+17
+
+748.131.1
+
+Art. 45
+
+Aviazione
+
+Autorizzazione di costruzione
+
+L'autorità competente di polizia edilizia può rilasciare l'autorizzazione di costruzione per un edificio che si trova in una zona di rumore soltanto se:
+a.
+
+l'edificio è ammesso nella zona di rumore in questione;
+
+b.
+
+i provvedimenti di insonorizzazione prescritti sono realizzati.
+
+Art. 46
+
+Trasformazione di edifici e modifica della destinazione
+
+1 Se, secondo il diritto cantonale, è necessaria un'autorizzazione per la trasformazio-
+
+ne di edifici, l'articolo 45 è applicabile per analogia.
+2 Nelle zone di rumore, gli edifici o parti di essi possono essere destinati ad un altro
+
+uso solo se la nuova destinazione è autorizzata.
+Art. 47
+
+Deposito pubblico dei piani
+
+Il piano di zona è depositato pubblicamente nei Comuni interessati. Per i nuovi aeroporti, il deposito dei piani ha luogo prima dell'inizio dei lavori di costruzione,
+sulla base di una stima del livello probabile di esposizione al rumore approvata dall'ufficio e dall'UFAFP.
+
+Titolo terzo: 18...
+Art. 48 e 49
+
+Titolo quarto: Atterraggi esterni
+Capitolo 1: Disposizioni generali
+Art. 50
+
+Autorizzazione per effettuare atterraggi esterni
+
+1 Fatti salvi gli articoli 54-57, gli atterraggi esterni di aeromobili richiedono un'au-
+
+torizzazione, che è concessa caso per caso o per una durata determinata. L'autorizzazione è rilasciata dall'ufficio.
+2 L'autorizzazione per effettuare atterraggi esterni d'istruzione è concessa unicamente
+
+caso per caso. L'autorizzazione è rilasciata dall'istruttore di volo.
+3 L'ufficio non è tenuto a verificare se il terreno previsto per gli atterraggi esterni sia
+
+utilizzabile. È riservata l'autorizzazione per manifestazioni aeronautiche pubbliche al
+di fuori degli aerodromi.
+4 L'ufficio può emanare direttive sull'utilizzazione delle aree d'atterraggio esterno.
+
+18
+
+18
+
+Abrogato dal n. II 6 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento e
+la semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
+
+Infrastruttura aeronautica
+
+Art. 51
+
+748.131.1
+
+Casi particolari
+
+1 Gli atterraggi su distese d’acqua pubbliche sono autorizzati solo se il richiedente
+
+può fornire la prova che l'autorità cantonale competente non solleva nessuna obiezione.
+2 Gli atterraggi esterni su aree escluse dalla linea doganale sono autorizzati unica-
+
+mente dopo aver consultato la Direzione generale delle dogane.
+Art. 52
+
+Protezione delle zone residenziali
+
+L'autorizzazione contempla le istruzioni necessarie a garantire la sicurezza dell'aviazione e a proteggere le zone residenziali. Le traiettorie e le quote di volo vanno fissate in modo tale da non creare inconvenienti troppo gravi per le zone residenziali,
+gli ospedali, le scuole e gli stabilimenti analoghi.
+Art. 53
+
+Protezione della natura
+
+1 In collaborazione con l'UFAFP, l'ufficio partecipa all'elaborazione di norme d'eser-
+
+cizio facoltative, intese a proteggere la natura ed applicabili a determinate categorie
+di aeromobili.
+2 Allo scopo di proteggere la natura, il dipartimento può prescrivere, per determinate
+
+categorie di aeromobili, restrizioni d’atterraggio, di decollo e di sorvolo in zone definite con precisione.19
+
+Capitolo 2: Aree d’atterraggio in montagna
+Art. 54
+
+Designazione
+
+1 Le aree d’atterraggio situate a un’altitudine superiore a 1100 metri, impiegate a
+
+scopo d’istruzione, d’esercizio o di sport o per il trasporto di persone a scopi turistici, sono designate come tali dal dipartimento, d’intesa con il DDPS e le autorità
+cantonali competenti.20
+2 Prima di designare tali aree, occorre consultare la Commissione federale per la
+
+protezione della natura e del paesaggio, il Club alpino svizzero e gli enti turistici
+interessati.
+3 Il numero massimo delle aree di atterraggio in montagna è fissato a 48. Gli aero-
+
+dromi situati ad un'altitudine superiore a 1100 m e autorizzati dopo l'entrata in vigore della presente ordinanza sono compresi in questo numero, a meno che non servano esclusivamente al servizio di rifornimento o ritiro di merci.
+
+19
+
+20
+
+Nuovo testo giusta il n. II 6 dell’O del 2 feb. 2000 relativa alla legge federale sul
+coordinamento e la semplificazione delle procedure d’approvazione dei piani (RU 2000
+703).
+Nuovo testo giusta il n. II 6 dell'O del 2 feb. 2000 relativa alla legge federale sul
+coordinamento e la semplificazione delle procedure d’approvazione dei piani (RU 2000
+703).
+
+19
+
+748.131.1
+
+Art. 55
+
+Aviazione
+
+Atterraggi fuori delle aeree di atterraggio in montagna
+
+1 Atterraggi esterni a scopo d’istruzione sono autorizzati anche fuori delle aeree di
+
+atterraggio in montagna:
+a.
+
+fino ad un’altitudine di 2000 m;
+
+b.
+
+ad un’altitudine superiore a 2000 m, per l’istruzione di piloti d’elicotteri,
+nelle aree che sono state designate dal dipartimento.
+
+2 Tali atterraggi possono essere eseguiti unicamente da allievi piloti che adempiono
+
+le condizioni fissate dal dipartimento nel regolamento del 25 marzo 197521 concernente le licenze del personale aeronavigante (RPA). Non è permesso trasportare passeggeri a pagamento.
+3 Per perfezionare l'istruzione di persone al servizio di organizzazioni di salvataggio,
+
+l'ufficio può autorizzare atterraggi al di fuori delle suddette aree per un periodo determinato. A questi voli sono ammesse solo persone istruite per partecipare a operazioni di soccorso.
+
+Capitolo 3: Eccezioni e legislazione fatta salva
+Art. 56
+
+Operazioni di soccorso
+
+1 Gli atterraggi esterni per operazioni di soccorso, segnatamente di salvataggio e ri-
+
+cerca, possono essere effettuati senza autorizzazione dell'ufficio.
+2 Gli eliporti in prossimità degli ospedali sono aree di atterraggio esterne destinate
+
+alle operazioni di soccorso. Possono essere sistemate ed utilizzate senza autorizzazione dell'ufficio. L'ufficio può emanare direttive sulla costruzione e l'utilizzazione
+di tali aree.
+Art. 57
+
+Eccezioni per determinati aeromobili
+
+Non soggiacciono ad autorizzazione:
+a.
+
+gli atterraggi di alianti;
+
+b.
+
+le ascensioni e gli atterraggi di palloni liberi e dirigibili con occupanti;
+
+c.
+
+i decolli e gli atterraggi di alianti da pendio e i lanci con paracadute.
+
+Art. 58
+
+Diritto privato
+
+È fatto salvo in tutti i casi il diritto dei possessori di fondi di difendersi dalle turbative del possesso e di chiedere il risarcimento dei danni.
+
+21
+
+20
+
+RS 748.222.1
+
+Infrastruttura aeronautica
+
+748.131.1
+
+Titolo quinto: Ostacoli alla navigazione aerea
+Capitolo 1: Disposizioni generali
+Art. 59
+
+Servizio cantonale
+
+I Cantoni designano i servizi cantonali incaricati di ricevere le notifiche concernenti
+gli ostacoli alla navigazione aerea e di trasmetterli all’ufficio.
+Art. 60
+
+Lista
+
+1 L’ufficio tiene una lista degli ostacoli notificati o costatati.
+2 Le autorità cantonali e comunali nonché i proprietari di ostacoli assistono l'ufficio
+
+mettendo a sua disposizione tutti i documenti e le informazioni necessari.
+Art. 61
+
+Pubblicazione
+
+L'ufficio pubblica periodicamente, in collaborazione con l'UFAEM:
+a.
+
+una carta aeronautica OACI 1:500 000, con l'indicazione di tutti gli ostacoli
+conosciuti di altezza di 100 m dal suolo o più, nonché gli ostacoli marcati o
+segnalati;
+
+b.
+
+una carta degli ostacoli alla navigazione aerea 1:100 000, con tutti gli ostacoli che figurano nella lista;
+
+c.
+
+comunicazioni relative a nuovi ostacoli o a quelli rimossi.
+
+Art. 62
+
+Catasto di limitazione degli ostacoli
+
+1 Per tutti gli aerodromi e, se necessario, per gli impianti della navigazione aerea e le
+
+traiettorie di volo, l'ufficio fissa nei catasti le superfici di limitazione degli ostacoli
+conformi alle prescrizioni internazionali.
+2 Oltre alle superfici, i catasti contengono le quote intese a definire e valutare gli
+
+ostacoli alla navigazione aerea.
+3 L'ufficio trasmette i catasti ai Cantoni e ai Comuni. Questi ultimi ne tengono conto
+
+nel loro regolamento di utilizzazione e designano gli impianti che soggiacciono all'obbligo di notifica.
+
+Capitolo 2: Obbligo di notifica
+Art. 63
+
+Costruzione e modifica di ostacoli
+
+1 La costruzione o
+
+la modifica di edifici, impianti e piantagioni va notificata se
+
+l'opera:
+a.
+
+raggiunge un'altezza o una distanza dal suolo, misurata perpendicolarmente,
+di 60 m e oltre in una zona edificata;
+
+21
+
+748.131.1
+
+Aviazione
+
+b.
+
+raggiunge un’altezza o una distanza dal suolo, misurata perpendicolarmente,
+di 25 m e oltre in un’altra regione;
+
+c.
+
+attraversa una superficie determinante del catasto di limitazione degli ostacoli.
+
+2 Il progetto, unitamente ai piani e ai documenti, va notificato al servizio cantonale.
+
+Art. 64
+
+Costruzione e modifica di linee ad alta tensione
+
+La costruzione e i progetti di modifica relativi a linee ad alta tensione vanno notificati all’UFAEM tramite l’Ispettorato federale degli impianti a corrente forte, all’indirizzo dell’ufficio.
+Art. 65
+
+Alienazione o soppressione di ostacoli
+
+1 Il proprietario di un ostacolo alla navigazione aerea deve informare direttamente
+
+l’ufficio dell’alienazione o della soppressione di tale ostacolo.
+2 Gli ostacoli eretti per un periodo determinato vanno rimossi entro il termine pre-
+
+scritto e la rimozione annunciata all’ufficio.
+
+Capitolo 3: Procedura
+Art. 66
+
+Esame e decisione
+
+1 L’ufficio esamina il progetto. Entro 30 giorni dalla ricezione della notifica, comu-
+
+nica all'autorità cantonale competente, d'intesa con l'UFAEM:
+a.
+
+se l'edificio, l'impianto o la piantagione costituiscono un ostacolo e se possono essere costruiti;
+
+b.
+
+se occorre adottare misure di sicurezza e, se del caso quali, per agevolare la
+navigazione aerea (modifica del progetto, pubblicazione, marcatura, segnalazione luminosa).
+
+2 L'ufficio trasmette una copia della decisione di cui al capoverso 1 all'autorità can-
+
+tonale competente, all'indirizzo del proprietario.
+3 I lavori non devono iniziare prima che l'ufficio abbia preso la sua decisione.
+
+Art. 67
+
+Adeguamento degli impianti
+
+1 L'ufficio ordina l'adeguamento di un edificio, di un impianto o di piantagioni esi-
+
+stenti se risulta successivamente che essi rappresentano un ostacolo alla navigazione
+aerea.
+2 Se si rivela necessario sopprimere del tutto o in parte un impianto, il dipartimento
+
+può far uso del diritto di espropriazione o trasferirlo a terzi.
+
+22
+
+Infrastruttura aeronautica
+
+Art. 68
+
+748.131.1
+
+Ostacoli non più utilizzati
+
+Gli ostacoli, segnatamente ciminiere, funivie, condotte, antenne, cavi e fili che non
+sono più utilizzati vanno rimossi e la rimozione annunciata all'ufficio.
+Art. 69
+
+Manutenzione
+
+Il proprietario di un ostacolo è responsabile dello stato impeccabile della marcatura
+prescritta e del buon funzionamento dei segnali luminosi.
+Art. 70
+
+Spese
+
+Le spese di marcatura, segnalazione e manutenzione di ostacoli nonché le spese di
+rimozione degli impianti fuori servizio sono assunte dal proprietario.
+
+Capitolo 4: Zone di sicurezza
+Art. 71
+
+Determinazione
+
+1 Per ogni aeroporto deve essere fissata una zona di sicurezza. Per gli impianti della
+
+navigazione aerea e le traiettorie di volo, l'ufficio decide caso per caso se è necessario fissare una zona di sicurezza.
+2 Il piano delle zone di sicurezza è stabilito:
+
+a.
+
+per gli aeroporti, dall'esercente;
+
+b.
+
+per aeroporti situati all'estero, gli impianti della navigazione aerea o le
+traiettorie di volo, dall'ufficio.
+
+3 I catasti di limitazione degli ostacoli sono determinanti per stabilire le zone di sicu-
+
+rezza.
+Art. 72
+
+Piano delle zone di sicurezza
+
+La zona di sicurezza dev'essere rappresentata in un piano di zona che indichi le limitazioni della proprietà in superficie e in altezza.
+Art. 73
+
+Procedura
+
+1 Il piano delle zone di sicurezza è depositato pubblicamente nei Comuni con un
+
+termine di opposizione di 30 giorni:
+a.
+
+per gli aeroporti, dall'esercente;
+
+b.
+
+per gli aeroporti situati all'estero, gli impianti della navigazione aerea o le
+traiettorie di volo, dall'ufficio.
+
+2 A partire dal deposito del piano, nessuno può, senza l'accordo del richiedente, di-
+
+sporre del fondo assoggettato ad un piano delle zone di sicurezza.
+3 In caso di opposizione, è esperita una procedura di conciliazione. Se non è possi-
+
+bile un'intesa, la decisione spetta al dipartimento.
+23
+
+748.131.1
+
+Aviazione
+
+4 Il dipartimento approva il piano della zona di sicurezza che gli è stato trasmesso
+
+dall'esercente dell'aeroporto o dall'ufficio.
+5 I piani delle zone di sicurezza approvati entrano in vigore non appena pubblicati
+
+negli organi ufficiali cantonali.
+
+Titolo sesto: Disposizioni finali
+Art. 74
+
+Diritto vigente: modificazione
+
+L'ordinanza del 19 ottobre 198822 concernente l'esame dell'impatto sull'ambiente
+(OEIA) è modificata come segue:
+Allegato n. 14.1, 14.2 e 14.3
+...
+Art. 74a23
+
+Disposizioni transitorie
+
+1 Le procedure di autorizzazione, approvazione e concessione pendenti al momento
+
+dell’entrata in vigore della modifica sono rette dal nuovo diritto.
+2 In occasione del primo rinnovo della concessione d’esercizio degli aeroporti nazionali (Ginevra e Zurigo) nel 2001 devono essere riesaminati tutti i disciplinamenti
+del regolamento d’esercizio. Dev’essere effettuato uno studio d’impatto sull’ambiente.
+
+Art. 75
+
+Entrata in vigore
+
+La presente ordinanza entra in vigore il 1° gennaio 1995.
+
+22
+23
+
+24
+
+RS 814.011. Le modificazioni qui appresso sono inserite nell’O menzionata.
+Introdotto dal n. II 6 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento
+e la semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
