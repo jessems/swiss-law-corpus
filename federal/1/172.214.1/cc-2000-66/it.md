@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/66"
 title: "Ordinanza del 13 dicembre 1999 sull'organizzazione del Dipartimento federale della difesa della protezione della popolazione e dello sport (OOrg-DDPS)"
 short: "Org-DDPS"
 lang: "it"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/66/20010101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-66-20010101-it-pdf-a.pdf"
+version: "2002-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/66/20020501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-66-20020501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,12 +15,12 @@ Ordinanza
 sull’organizzazione del Dipartimento federale della difesa,
 della protezione della popolazione e dello sport
 (OOrg-DDPS)
-del 13 dicembre 1999 (Stato 23 gennaio 2001)
+del 13 dicembre 1999 (Stato 7 maggio 2002)
 
 Il Consiglio federale svizzero,
 visti gli articoli 41 capoverso 1, 43 capoversi 2 e 4 e 47 capoverso 2 della legge del
 21 marzo 19971 sull’organizzazione del Governo e dell’Amministrazione (LOGA);
-visti gli articoli 21 capoverso 3, 22 capoverso 3, 23 capoverso 4 della legge federale
+visti gli articoli 21 capoerso 3, 22 capoverso 3, 23 capoverso 4 della legge federale
 militare del 3 febbraio 19952 (LM);
 e l’articolo 195 capoverso 3 del Codice penale militare3 (CPM);
 in applicazione dell’articolo 28 dell’ordinanza del 25 novembre 19984 sull’organizzazione del Governo e dell’Amministrazione (OLOGA),
@@ -259,28 +259,32 @@ Allo Stato maggiore generale sono subordinati con le funzioni e competenze segue
 a.
 
 il Gruppo del personale dell’esercito:
-1. amministra le risorse dell’esercito in materia di personale ed è responsabile per la gestione dell’intero processo dal reclutamento delle singole
-persone soggette all’obbligo di prestare servizio militare fino al loro licenziamento dall’esercito,
+1.6 amministra le risorse dell’esercito in materia di personale ed è responsabile per la gestione dell’intero processo dal reclutamento delle persone soggette all’obbligo di leva e delle persone che si annunciano volontariamente per prestare servizio militare fino al loro licenziamento
+dall’esercito,
 2. è competente per le decisioni concernenti le esclusioni dal servizio militare e le riammissioni secondo gli articoli 21-23 LM,
 3. esercita il potere disciplinare presso le truppe federali conformemente
 all’articolo 195 capoverso 2 CPM;
 
-b.6 il Servizio informazioni militare:
+b.7 il Servizio informazioni militare:
 assicura il servizio informazioni a livello operativo e tattico;
-c.
 
 6
+7
 
 4
 
-il Gruppo operazioni:
-pianifica gli impieghi dell’esercito, assicura la condotta operativa e la prontezza dell’esercito;
+Nuovo testo giusta il n. 1 dell’’all. 2 all’O del 10 apr. 2002 sul reclutamento (RS 511.11).
 Nuovo testo giusta l’art. 12 cpv. 1 dell’O del 4 dic. 2000 sul servizio informazioni
 (RS 510.291).
 
 Organizzazione del DDPS
 
 172.214.1
+
+c.
+
+il Gruppo operazioni:
+pianifica gli impieghi dell’esercito, assicura la condotta operativa e la prontezza dell’esercito;
 
 d.
 
@@ -348,19 +352,17 @@ istruiscono i quadri superiori dell’esercito;
 c.
 
 assicurano la prontezza del materiale dell’esercito (senza il materiale speciale delle Forze aeree);
-
-d.
-
-definiscono le opzioni in materia d’istruzione per i servizi di perfezionamento della truppa.
-
 5
 
 172.214.1
+
+d.
 
 Art. 9
 
 Cancelleria federale e Dipartimenti federali
 
+definiscono le opzioni in materia d’istruzione per i servizi di perfezionamento della truppa.
 Unità amministrative subordinate e loro funzioni
 
 Alle Forze terrestri sono subordinati con le funzioni seguenti:
@@ -435,7 +437,7 @@ Art. 11
 Unità amministrative subordinate e le loro funzioni
 
 Alle Forze aeree sono subordinati con le funzioni seguenti:
-a.7 il Gruppo operazioni delle Forze aeree:
+a.8 il Gruppo operazioni delle Forze aeree:
 assicura la prontezza e l’impiego delle Forze aeree nonché il relativo servizio informazioni;
 b.
 
@@ -457,7 +459,7 @@ Obiettivi e funzioni
 zioni dello Stato maggiore generale, una dotazione di materiale e di costruzioni militari destinate alla difesa, all’esercizio e all’istruzione, tempestiva e basata su principi economici.
 2 Per tale scopo, assume le funzioni seguenti:
 
-7
+8
 
 a.
 
@@ -623,41 +625,40 @@ Diritto previgente: abrogazione e modifica
 
 a.
 
-l’ordinanza sull’organizzazione militare del 18 ottobre 19958 (OOM);
+l’ordinanza sull’organizzazione militare del 18 ottobre 19959 (OOM);
 
 b.
 
-l’ordinanza del DDPS sull’organizzazione militare del 27 ottobre 19959
+l’ordinanza del DDPS sull’organizzazione militare del 27 ottobre 199510
 (OOM-DDPS);
 
 c.
 
-l’ordinanza del 24 ottobre 199010 concernente l’Ufficio federale delle
-aziende d’armamento;
+l’ordinanza del 24 ottobre 199011 concernente l’Ufficio federale delle aziende d’armamento;
 
 d.
 
-il decreto del Consiglio federale del 3 marzo 195011 concernente il Foglio
+il decreto del Consiglio federale del 3 marzo 195012 concernente il Foglio
 ufficiale militare;
 
 e.
 
-l’ordinanza del 25 novembre 199112 concernente il cambiamento della denominazione «Direzione dell’amministrazione militare federale» in «Segreteria generale del DMF»;
+l’ordinanza del 25 novembre 199113 concernente il cambiamento della denominazione «Direzione dell’amministrazione militare federale» in «Segreteria generale del DMF»;
 
 f.
 
-l’ordinanza del 10 maggio 197213 sui compiti del Servizio topografico federale;
+l’ordinanza del 10 maggio 197214 sui compiti del Servizio topografico federale;
 
 g.
 
-l’ordinanza del DFI dell’11 gennaio 198914 concernente l’organizzazione e i
+l’ordinanza del DFI dell’11 gennaio 198915 concernente l’organizzazione e i
 compiti della Scuola federale dello sport di Macolin;
 
 h.
 
-l’ordinanza del 19 dicembre 199715 concernente la subordinazione dell’Ufficio centrale della difesa e della Centrale nazionale d’allarme.
+l’ordinanza del 19 dicembre 199716 concernente la subordinazione dell’Ufficio centrale della difesa e della Centrale nazionale d’allarme.
 
-2 L’ordinanza del 9 maggio 197916 sui compiti dei dipartimenti, dei gruppi e degli
+2 L’ordinanza del 9 maggio 197917 sui compiti dei dipartimenti, dei gruppi e degli
 uffici è modificata come segue:
 
 Art. 8 e 9
@@ -671,7 +672,6 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2000.
 
-8
 9
 10
 11
@@ -680,6 +680,7 @@ La presente ordinanza entra in vigore il 1° gennaio 2000.
 14
 15
 16
+17
 
 10
 
@@ -691,16 +692,18 @@ La presente ordinanza entra in vigore il 1° gennaio 2000.
 [RU 1972 721, 1991 920 art. 3]
 [RU 1989 196, 1996 3116, 1998 1503]
 [RU 1998 668]
-RS 172.010.15
+[RU 1979 684, 1983 1051, 1990 606 art. 30 n. 1 1535 1611, 1992 2 art. 2 lett. b 366 art.
+31 cpv. 2, 1994 1080, 1998 650, 1999 909 2179 art. 17 cpv. 2, 2000 243 allegato n. 3
+291 allegato n. II 2 1239 art. 12 n. 1 1837 art. 19 n. 1. RU 2001 267 art. 32 lett. a]
 
 Organizzazione del DDPS
 
 172.214.1
 
 Allegato
-...17
+...18
 
-17
+18
 
 Testo inserito nell’OLOGA (RS 172.010.1).
 
