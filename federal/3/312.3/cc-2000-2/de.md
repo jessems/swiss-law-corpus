@@ -4,8 +4,8 @@ sr: "312.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/2"
 title: "Verordnung vom 1. Dezember 1999 über die Mitteilung kantonaler Strafentscheide (Mitteilungsverordnung)"
 lang: "de"
-version: "2000-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/2/20001001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-2-20001001-de-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/2/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-2-20020101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 312.3
 
 (Mitteilungsverordnung)
-vom 1. Dezember 1999 (Stand am 29. August 2000)
+vom 1. Dezember 1999 (Stand am 28. Dezember 2001)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 265 Absatz 1 des Bundesstrafrechtspflegegesetzes (BStP)
@@ -162,8 +162,8 @@ Tierschutzgesetz vom 9. März 1978 (SR 455): Einsendung an das Bundesamt für Ve
 12. Bundesgesetz vom 14. Dezember 1990 über die direkte Bundessteuer, soweit sie die Artikel 186 bis 188 betreffen (SR 642.11): Einsendung an die
 Eidgenössische Steuerverwaltung;
 13. Alkoholgesetz vom 21. Juni 1932 (SR 680), soweit es sich um Handelsverbote gemäss Artikel 41 handelt: Einsendung an die Eidgenössische Alkoholverwaltung;
-14. Pharmakopöegesetz vom 6. Oktober 1989 (SR 812.21): Einsendung an das
-Bundesamt für Gesundheit;
+14.6 Heilmittelgesetz vom 15. Dezember 2000 (SR 812.21): Einsendung an das
+Schweizerische Heilmittelinstitut;
 15. Umweltschutzgesetz vom 7. Oktober 1983 (SR 814.01): Einsendung an das
 Bundesamt für Umwelt, Wald und Landschaft;
 16. Gewässerschutzgesetz vom 24. Januar 1991 (SR 814.20): Einsendung an das
@@ -177,22 +177,28 @@ Bundesamt für Gesundheit;
 Staatssekretariat für Wirtschaft;
 21. Arbeitsvermittlungsgesetz vom 6. Oktober 1989 (SR 823.11): Einsendung
 an das Staatssekretariat für Wirtschaft;
-22. Bundesgesetz vom 25. Juni 1982 über die berufliche Alters-, Hinterlassenenund Invalidenvorsorge (SR 831.40): Einsendung an das Bundesamt für Sozialversicherung;
-23. Arbeitslosenversicherungsgesetz vom 25. Juni 1982 (SR 837.0): Einsendung
-an das Staatssekretariat für Wirtschaft;
+
+6
+
+Fassung gemäss Ziff. II 2 der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002 (AS 2001
+3294).
+
 3
 
 312.3
 
 Bundesstrafprozess
 
+22. Bundesgesetz vom 25. Juni 1982 über die berufliche Alters-, Hinterlassenenund Invalidenvorsorge (SR 831.40): Einsendung an das Bundesamt für Sozialversicherung;
+23. Arbeitslosenversicherungsgesetz vom 25. Juni 1982 (SR 837.0): Einsendung
+an das Staatssekretariat für Wirtschaft;
 24. Tierseuchengesetz vom 1. Juli 1966 (SR 916.40): Einsendung an das Bundesamt für Veterinärwesen;
 25. Waldgesetz vom 4. Oktober 1991 (SR 921.0): Einsendung an das Bundesamt für Umwelt, Wald und Landschaft;
 26. Jagdgesetz vom 20. Juni 1986 (SR 922.0): Einsendung an das Bundesamt
 für Umwelt, Wald und Landschaft;
 27. Bundesgesetz vom 21. Juni 1991 über die Fischerei (SR 923.0): Einsendung
 an das Bundesamt für Umwelt, Wald und Landschaft;
-28. Bundesgesetz vom 9. Juni 1977 über das Messwesen (SR 941.20): Einsendung an das Eidgenössische Amt für Messwesen;
+28. Bundesgesetz vom 9. Juni 1977 über das Messwesen (SR 941.20): Einsendung an das Bundesamt für Metrologie und Akkreditierung7;
 29. Edelmetallkontrollgesetz vom 20. Juni 1933 (SR 941.31): Einsendung an die
 Eidgenössische Zollverwaltung;
 30. Sprengstoffgesetz vom 25. März 1977 (SR 941.41): Einsendung an das Bundesamt für Polizei;
@@ -211,26 +217,37 @@ Art. 5
 Mitteilung der Entscheide
 
 Alle Strafentscheide sind ohne Verzug nach ihrem Erlass in vollständiger Ausfertigung unentgeltlich jener Stelle der Bundesverwaltung mitzuteilen, deren Geschäftskreis sie betreffen.
+
+7
+
+4
+
+Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 4a der Publikationsverordnung vom 15. Juni 1998 (SR 170.512.1) angepasst.
+
+Mitteilungsverordnung
+
 Art. 6
+
+312.3
 
 Schlussbestimmungen
 
 1 Für Strafentscheide, die nach dem 1. Januar 2000 aufgrund von Erlassen ergehen,
 
-die in der Mitteilungsverordnung vom 28. November 19946 genannt sind und während deren Geltungsdauer revidiert wurden, gilt das alte Recht.
+die in der Mitteilungsverordnung vom 28. November 19948 genannt sind und während deren Geltungsdauer revidiert wurden, gilt das alte Recht.
 2 Diese Verordnung tritt am 1. Januar 2000 in Kraft und gilt bis zum 31. Dezember
 
 2004.
 
-6
-
-4
+8
 
 [AS 1995 92 1211, 1996 1861 Art. 9, 1997 808 Art. 9]
 
+5
+
 312.3
 
-Mitteilungsverordnung
+Bundesstrafprozess
 
 Anhang
 
@@ -285,7 +302,7 @@ Schutzbautengesetz vom 4. Oktober 1963, Artikel 17 Absatz 2 (SR 520.2);
 (SR 531);
 11. Eisenbahngesetz vom 20. Dezember 1957, Artikel 88 Absatz 4
 (SR 742.101);
-12. Seeschiffahrtsgesetz vom 23. September 1953, Artikel 15 Absatz 3
+12. Seeschifffahrtsgesetz vom 23. September 1953, Artikel 15 Absatz 3
 (SR 747.30);
 13. Betäubungsmittelgesetz vom 3. Oktober 1951, Artikel 28 Absatz 2
 (SR 812.121);
@@ -295,20 +312,30 @@ in Verbindung mit Artikel 90 Absatz 2 AHVG (SR 831.20);
 16. Bundesgesetz vom 19. März 1965 über Ergänzungsleistungen zur Alters-,
 Hinterlassenen- und Invalidenversicherung, Artikel 16 Absatz 3 in Verbindung mit Artikel 90 Absatz 2 AHVG (SR 831.30);
 
-5
+6
+
+Mitteilungsverordnung
 
 312.3
-
-Bundesstrafprozess
 
 17. Erwerbsersatzgesetz vom 25. September 1952, Artikel 25 in Verbindung mit
 Artikel 90 Absatz 2 AHVG (SR 834.1);
 18. Bundesgesetz vom 20. Juni 1952 über die Familienzulagen in der Landwirtschaft, Artikel 23 in Verbindung mit Artikel 90 Absatz 2 AHVG (SR 836.1);
 19. Landwirtschaftsgesetz vom 29. April 1998, Artikel 166 Absatz 4
 (SR 910.1);
-20. Bundesgesetz vom 8. Juni 1923 betreffend die Lotterien und die gewerbsmässigen Wetten, Artikel 52 Absatz 1 (SR 935.51): Einsendung an das Bundesamt für Polizei;
+20. Bundesgesetz vom 8. Juni 1923 betreffend die Lotterien und die gewerbsmässigen Wetten, Artikel 52 Absatz 1 (SR 935.51): Einsendung an das Bundesamt für Justiz9;
 21. Bundesgesetz vom 4. Oktober 1930 über die Handelsreisenden, Artikel 17
 Absatz 3 (SR 943.1);
 22. Bundesgesetz vom 26. September 1958 über die Exportrisikogarantie, Artikel 16 Absatz 5 (SR 946.11).
 
-6
+9
+
+Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 4a der Publikationsverordnung vom 15. Juni 1998 (SR 170.512.1) angepasst.
+
+7
+
+312.3
+
+8
+
+Bundesstrafprozess
