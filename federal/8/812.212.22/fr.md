@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/517"
 title: "Ordonnance de l'Institut suisse des produits thérapeutiques du 9 novembre 2001 sur les exigences relatives à l'autorisation de mise sur le marché des médicaments (Ordonnance sur les exigences relatives aux médicaments, OEMéd)"
 short: "OEMéd"
 lang: "fr"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/517/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-517-20020101-fr-pdf-a.pdf"
+version: "2002-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/517/20020701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-517-20020701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ de l’Institut suisse des produits thérapeutiques
 sur les exigences relatives à l’autorisation de mise
 sur le marché des médicaments
 (Ordonnance sur les exigences relatives aux médicaments, OEMéd)
-du 9 novembre 2001 (Etat le 28 décembre 2001)
+du 9 novembre 2001 (Etat le 6 août 2002)
 
 L’Institut suisse des produits thérapeutiques (institut),
 vu les art. 11, al. 3, 17, al. 2, 60 et 82, al. 2, de la loi du 15 décembre 2000
@@ -574,7 +574,7 @@ immunologiques à usage humain distribués par ses soins en Suisse.
 
 Section 6
 
-Dispositions finales
+Disposition transitoire et dispositions finales4
 
 Art. 23
 
@@ -585,7 +585,74 @@ Inspections
 juge nécessaire.
 2 Les inspections à l’étranger et les attributions des inspecteurs sont définies aux
 art. 42, al. 2 et 3, et 43 de l’ordonnance du 17 octobre 2001 sur les autorisations
-dans le domaine des médicaments4.
+dans le domaine des médicaments5.
+
+Art. 23a6
+
+Disposition transitoire
+
+1 Quiconque sollicite, durant le délai transitoire prévu par l’art. 95, al. 1, LPTh, une
+
+autorisation initiale pour un médicament enregistré auprès de l’Office intercantonal
+de contrôle des médicaments ou auprès de l’Office fédéral de la santé publique, doit,
+avant l’échéance de l’enregistrement, avancer les preuves que son médicament ré4
+5
+6
+
+8
+
+Nouvelle teneur selon le ch. I de l’O de l’institut du 3 juin 2002 (RO 2002 2502).
+RS 812.212.1
+Introduit par le ch. I de l’O de l’institut du 3 juin 2002 (RO 2002 2502).
+
+Exigences relatives aux médicaments
+
+812.212.22
+
+pond non seulement aux conditions de prolongation au sens de l’art. 9, al. 2, de
+l’ordonnance du 17 octobre 2001 sur les médicaments7, mais aussi aux nouvelles
+conditions instaurées par la LPTh et les ordonnances d’application afférentes.
+2 L’institut perçoit les émoluments suivants pour les médicaments à usage humain:
+
+a.
+
+500 francs pour l’examen des documents requis par l’art. 9, al. 2, de l’ordonnance du 17 octobre 2001 sur les médicaments;
+
+b.
+
+200 francs pour l’examen des éléments d’emballage;
+
+c.
+
+300 francs pour l’examen de l’information destinée aux patients;
+
+d.
+
+500 francs pour l’examen de l’information professionnelle de génériques;
+
+e.
+
+800 francs pour l’examen de l’information professionnelle de préparations
+originales.
+
+3 L’institut perçoit les émoluments suivants pour les médicaments à usage vétérinaire:
+
+a.
+
+250 francs pour l’examen des documents requis par l’art. 9, al. 2, de l’ordonnance du 17 octobre 2001 sur les médicaments;
+
+b.
+
+100 francs pour l’examen des éléments d’emballage;
+
+c.
+
+250 francs pour l’examen de l’information professionnelle de génériques;
+
+d.
+
+400 francs pour l’examen de l’information professionnelle de préparations
+originales.
 
 Art. 24
 
@@ -593,15 +660,15 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2002
 
-4
+7
 
-8
+RS 812.212.21
 
-RS 812.212.1
-
-Exigences relatives aux médicaments
+9
 
 812.212.22
+
+Substances thérapeutiques
 
 Annexe 1
 (art. 12, al. 1)
@@ -662,11 +729,11 @@ son statut (p. ex. «titulaire de l’autorisation:», «distribué par:», «di
 3 Lorsque les informations devant figurer sur les récipients destinés à être remis au
 consommateur ne peuvent pas être mentionnées in extenso pour des motifs d’ordre
 
-9
+10
+
+Exigences relatives aux médicaments
 
 812.212.22
-
-Substances thérapeutiques
 
 technique, il y a lieu de prévoir un emballage extérieur (p. ex. cartonnage) muni des
 informations exigées au ch. 1, al. 1.
@@ -689,11 +756,11 @@ Etiquetage de la catégorie de remise
 ou, à défaut, sur le récipient.
 2 La catégorie de remise doit figurer sur chaque emballage individuel.
 
-10
+11
 
 812.212.22
 
-Exigences relatives aux médicaments
+Substances thérapeutiques
 
 Annexe 2
 (art. 12, al. 2)
@@ -764,6 +831,9 @@ posologie: en ml.
 2 Préparations conditionnées en flacons compte-gouttes ou en flacons à pipette gra-
 
 duée:
+
+12
+
 a.
 
 teneur en alcool: doit être limitée au minimum galéniquement justifié;
@@ -772,11 +842,9 @@ b.
 
 contenu du flacon: maximum 200 ml;
 
-11
+Exigences relatives aux médicaments
 
 812.212.22
-
-Substances thérapeutiques
 
 c.
 
@@ -838,9 +906,6 @@ Par ailleurs, les mises en garde suivantes doivent être apposées:
 1 Pour les préparations dont la dose simple maximale contient, selon la posologie,
 
 entre 0,5 et 3,0 g d’éthanol:
-
-12
-
 a.
 
 sur l’emballage extérieur et le récipient: «observer les instructions de la notice jointe à l’emballage»;
@@ -855,10 +920,11 @@ de traumatismes crâniens, ainsi que chez les femmes enceintes ou en période
 d’allaitement de même que chez les enfants lorsque la dose spéciale pour
 enfants est dépassée. L’effet d’autres médicaments peut être diminué ou
 renforcé.»;
-
-Exigences relatives aux médicaments
+13
 
 812.212.22
+
+Substances thérapeutiques
 
 c.
 
@@ -917,11 +983,11 @@ Remarque dans l’information professionnelle
 
 Pour les préparations parentérales, la quantité d’alcool administrée par dose sera indiquée en g sous la rubrique «Remarques particulières».
 
-13
+14
 
 812.212.22
 
-Substances thérapeutiques
+Exigences relatives aux médicaments
 
 Annexe 3
 (art. 12, al. 3)
@@ -985,8 +1051,6 @@ E autres excipients
 1
 2
 3
-
-14
 
 étendue
 
@@ -1061,11 +1125,11 @@ d’après les listes de colorants de la Pharmacopée.
 les faibles quantités d’acides ou de bases servant à l’ajustement du pH des solutions
 injectables ne seront pas déclarées.
 
-Exigences relatives aux médicaments
-
-2
+15
 
 812.212.22
+
+2
 
 Excipients à déclarer dans les médicaments
 à usage humain
@@ -1139,6 +1203,10 @@ Vanillinum
 
 23
 
+16
+
+Substances thérapeutiques
+
 A déclarer dans les ophtalmiques et les médicaments
 appliqués sur la peau et les muqueuses
 –
@@ -1164,11 +1232,8 @@ Alcoholes adipis lanae (Lanolin alcohols NF)
 –
 
 Lauraminopropionas (pour tous les sels)
-15
 
-812.212.22
-
-16
+Exigences relatives aux médicaments
 
 –
 
@@ -1222,11 +1287,13 @@ Macrogolum 900
 
 Propylenglycolum
 
-Substances thérapeutiques
+812.212.22
 
-Exigences relatives aux médicaments
+17
 
 812.212.22
+
+Substances thérapeutiques
 
 Annexe 4
 (art. 13)
@@ -1289,11 +1356,11 @@ Posologie/mode d’emploi
 
 Contre-indications (contre-indications absolues)
 
-17
+18
+
+Exigences relatives aux médicaments
 
 812.212.22
-
-Substances thérapeutiques
 
 Ordre
 Rubrique/titre/contenu
@@ -1368,11 +1435,11 @@ Titulaire de l’autorisation (mention du fabricant facultative)
 
 Mise à jour de l’information
 
-18
-
-Exigences relatives aux médicaments
+19
 
 812.212.22
+
+Substances thérapeutiques
 
 Annexe 5.1
 (art. 14)
@@ -1421,11 +1488,11 @@ leur santé.
 Conservez cette notice d’emballage pour pouvoir la relire plus tard si
 nécessaire.»
 
-19
+20
+
+Exigences relatives aux médicaments
 
 812.212.22
-
-Substances thérapeutiques
 
 Ordre
 Titre/texte obligatoire
@@ -1472,11 +1539,11 @@ peut en principe être supprimée pour les produits dermatologiques.
 «Si le médicament est utilisé conformément à l’usage auquel il est
 destiné, aucune précaution particulière n’est requise.»
 
-20
-
-Exigences relatives aux médicaments
+21
 
 812.212.22
+
+Substances thérapeutiques
 
 Ordre
 Titre/texte obligatoire
@@ -1520,11 +1587,11 @@ votre médecin ou votre pharmacien.»
 – Si aucun effet secondaire n’est connu:
 «Aucun effet secondaire n’a été constaté à ce jour.»
 
-21
+22
+
+Exigences relatives aux médicaments
 
 812.212.22
-
-Substances thérapeutiques
 
 Ordre
 Titre/texte obligatoire
@@ -1580,11 +1647,11 @@ marché?»
 «Cette notice d’emballage a été contrôlée par l’autorité de contrôle
 des médicaments le ... (mois/année).»
 
-22
-
-Exigences relatives aux médicaments
+23
 
 812.212.22
+
+Substances thérapeutiques
 
 Annexe 5.2
 (art. 14)
@@ -1632,11 +1699,11 @@ d’emballage ou, le cas échéant, aux indications du médecin ou du pharmacien
 Conservez cette notice d’emballage pour pouvoir la relire plus tard si
 nécessaire.»
 
-23
+24
+
+Exigences relatives aux médicaments
 
 812.212.22
-
-Substances thérapeutiques
 
 Ordre
 Titre/texte obligatoire
@@ -1687,11 +1754,11 @@ est utilisé conformément à l’usage auquel il est destiné, aucune précauti
 (même en automédication)!»
 * seulement pour les préparations de la catégorie de remise D
 
-24
-
-Exigences relatives aux médicaments
+25
 
 812.212.22
+
+Substances thérapeutiques
 
 Ordre
 Titre/texte obligatoire
@@ -1734,11 +1801,11 @@ cessez le traitement avec... et informez-en votre médecin, votre pharmacien (ou
 après la mention «EXP» sur le récipient.» Cette remarque peut être
 supprimée lorsque la mention «à utiliser jusqu’à ...» figure sur le récipient.
 
-25
+26
+
+Exigences relatives aux médicaments
 
 812.212.22
-
-Substances thérapeutiques
 
 Ordre
 Titre/texte obligatoire
@@ -1782,11 +1849,11 @@ marché?»
 «Cette notice d’emballage a été contrôlée par l’autorité de contrôle
 des médicaments le ... (mois/année).»
 
-26
-
-Exigences relatives aux médicaments
+27
 
 812.212.22
+
+Substances thérapeutiques
 
 Annexe 5.3
 (art. 14)
@@ -1822,13 +1889,13 @@ Publication
 Dans la mesure où l’institut ne publie pas lui-même l’information destinée aux patients, il incombe au requérant d’en assurer la publication et de le confirmer à
 l’institut avec mention du lieu et de la date.
 
-27
+28
 
-812.212.22
+Exigences relatives aux médicaments
 
 4
 
-Substances thérapeutiques
+812.212.22
 
 Exigences
 
@@ -1886,11 +1953,11 @@ suit:
 
 «Quand ... ne doit-il pas être utilisé ou seulement avec précaution?»
 
-28
-
-Exigences relatives aux médicaments
+29
 
 812.212.22
+
+Substances thérapeutiques
 
 Ordre
 Titre/texte obligatoire
@@ -1927,11 +1994,11 @@ l’efficacité du médicament est trop faible ou au contraire trop forte,
 veuillez vous adresser à votre médecin, à votre pharmacien [ou à votre droguiste*).»
 * seulement pour les préparations de la catégorie de remise D
 
-29
+30
+
+Exigences relatives aux médicaments
 
 812.212.22
-
-Substances thérapeutiques
 
 Ordre
 Titre/texte obligatoire
@@ -1975,13 +2042,13 @@ les excipients soumis à la déclaration obligatoire, classés en rubriques faci
 
 12.
 
-30
-
 (Estampille)
 
-Exigences relatives aux médicaments
+31
 
 812.212.22
+
+Substances thérapeutiques
 
 Ordre
 Titre/texte obligatoire
@@ -2009,11 +2076,11 @@ marché?»
 «Cette notice d’emballage a été contrôlée par l’autorité de contrôle
 des médicaments le ... (mois/année).»
 
-31
+32
+
+Exigences relatives aux médicaments
 
 812.212.22
-
-Substances thérapeutiques
 
 Annexe 6
 (art. 15)
@@ -2081,11 +2148,11 @@ Propriétés/effets
 
 Pharmacocinétique
 
-32
-
-Exigences relatives aux médicaments
+33
 
 812.212.22
+
+Substances thérapeutiques
 
 Ordre
 Rubrique/titre/contenu
@@ -2138,10 +2205,4 @@ Titulaire de l’autorisation (mention du fabricant facultative)
 
 Mise à jour de l’information
 
-33
-
-812.212.22
-
 34
-
-Substances thérapeutiques
