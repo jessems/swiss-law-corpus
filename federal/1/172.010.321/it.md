@@ -1,0 +1,694 @@
+---
+jurisdiction: "CH"
+sr: "172.010.321"
+eli: "https://fedlex.data.admin.ch/eli/cc/1996/2772_2772_2772"
+title: "Ordinanza del 30 settembre 1996 sullo statuto del personale dell'Istituto federale della proprietà intellettuale (OPer-IPI)"
+short: "OPer-IPI"
+lang: "it"
+version: "2002-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2772_2772_2772/20021001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2772_2772_2772-20021001-it-pdf-a.pdf"
+format: "pdf"
+---
+
+172.010.321
+Ordinanza
+sullo statuto del personale
+dell’Istituto federale della proprietà intellettuale
+(OPer-IPI)
+del 30 settembre 1996 (Stato 23 luglio 2002)
+
+Il Consiglio federale svizzero,
+visto l’articolo 8 capoverso 1 della legge federale del 24 marzo 19951
+sullo statuto e sui compiti dell’Istituto federale della proprietà intellettuale (LIPI),
+ordina:
+
+Capitolo 1: Assunzione
+Art. 1
+
+Forma del rapporto d’impiego
+
+Il rapporto d’impiego è retto da un contratto d’assunzione scritto, di diritto pubblico,
+concluso tra l’Istituto federale della proprietà intellettuale (Istituto) e i suoi impiegati.
+Art. 2
+
+Competenza per l’assunzione
+
+1 L’assunzione del
+
+personale è di competenza della direzione o degli impiegati
+dell’Istituto da questa designati.
+2 L’assunzione dei membri della direzione è di competenza del Consiglio dell’isti-
+
+tuto.
+
+Capitolo 2: Tenore del rapporto d’impiego
+Sezione 1: Ambiti disciplinati dal contratto d’assunzione
+Art. 3
+1 Il contratto d’assunzione disciplina almeno i punti seguenti:
+
+a.
+
+compiti e portata degli obblighi;
+
+b.
+
+ammontare, versamento nonché godimento ulteriore del salario;
+
+c.
+
+assegni, agevolazioni, gratificazioni per anzianità di servizio;
+
+d.
+
+prestazioni sociali;
+
+e.
+
+spese;
+
+RU 1996 2772
+1
+RS 172.010.31
+
+1
+
+172.010.321
+
+Organizzazione dell’Amministrazione federale
+
+f.
+
+durata del lavoro e del riposo, vacanze, congedi e giorni di riposo;
+
+g.
+
+dovere di diligenza e di fedeltà degli impiegati;
+
+h.
+
+diritto ai risultati dell’attività;
+
+i.
+
+modalità di disdetta del rapporto d’impiego.
+
+2 L’Istituto elabora uno o più contratti quadro; in via straordinaria è possibile dero-
+
+gare agli stessi.
+3 In quanto il contratto d’assunzione e la presente ordinanza non prevedano un
+
+disciplinamento, si applica il Codice delle obbligazioni2 quale diritto pubblico della
+Confederazione.
+
+Sezione 2: Struttura del salario
+Art. 4
+
+Componenti salariali
+
+1 I contratti prevedono una componente di base per i salari degli impiegati e, sem-
+
+preché siano adempiute le relative premesse, le componenti seguenti:
+a.
+
+componente della qualificazione;
+
+b.
+
+componente delle prestazioni;
+
+c.
+
+indennità di funzione.
+
+2 La somma delle componenti secondo il capoverso 1 ammonta a 280 000 franchi al
+
+massimo (stato gen. 2002). L’importo si adegua al rincaro preso in considerazione
+dall’Istituto in virtù dell’articolo 9 capoverso 2.3
+3 Il
+
+salario degli apprendisti tiene conto delle raccomandazioni delle rispettive
+organizzazioni professionali, nonché della prassi regionale. L’Istituto può derogarvi
+in favore degli apprendisti.
+4 Agli assegni per i figli si applicano per analogia le disposizioni della Confederazione. L’Istituto può anche pagare importi superiori.
+
+Art. 5
+
+Componente di base
+
+1 La componente di base è commisurata al profilo oggettivo dei requisiti propri della
+
+funzione che entra in linea di conto.
+2 La direzione fissa la componente di base previa consultazione dei rispettivi superiori. Essa provvede alla parità di trattamento nella valutazione di funzioni equivalenti.
+
+2
+3
+
+2
+
+RS 220
+Nuovo testo giusta il n. I dell’O del 29 mag. 2002, in vigore dal 1° ott. 2002
+(RU 2002 1889).
+
+Statuto del personale dell'Istituto federale della proprietà intellettuale
+
+Art. 6
+
+172.010.321
+
+Componente della qualificazione
+
+1 La componente della qualificazione si determina a norma della qualificazione per-
+
+sonale degli impiegati rispetto alla funzione in questione; sono determinanti segnatamente la formazione, le attitudini, nonché il grado d’esperienza.
+2 La direzione designa la persona abilitata a fissare nei singoli casi la componente
+
+della qualificazione. Essa provvede alla parità di trattamento nella valutazione di
+qualificazioni equivalenti.
+3 La componente della qualificazione non può eccedere il 40 per cento della componente di base.
+
+Art. 7
+
+Componente delle prestazioni
+
+1 La componente delle prestazioni si determina a norma delle prestazioni dei singoli
+
+impiegati o dell’unità organizzativa interessata, o di entrambe. Essa è versata nel
+corso del primo trimestre successivo alla chiusura dell’esercizio annuale.4
+2 La direzione designa la persona abilitata a fissare nei singoli casi la componente
+
+delle prestazioni. Essa provvede alla parità di trattamento nella valutazione di prestazioni equivalenti e affinché sia tenuto adeguatamente conto di tutti i livelli.
+3 La componente delle prestazioni ammonta al massimo:
+
+a.
+
+al 20 per cento della componente di base per i quadri superiori nonché per i
+membri della direzione;
+
+b.
+
+al 15 per cento della componente di base per gli altri quadri nonché per gli
+impiegati chiamati a soddisfare esigenze più elevate;
+
+c.
+
+al 10 per cento della componente di base per tutti gli altri impiegati.
+
+4 L’importo globale annuo delle componenti delle prestazioni varia tra il 5 e il 10
+
+per cento dell’importo globale delle componenti di base. Il Consiglio dell’istituto
+fissa ogni anno tale tasso percentuale in funzione dell’andamento degli affari
+dell’Istituto.
+Art. 8
+
+Indennità di funzione
+
+1 Un’indennità
+
+di funzione si può convenire e corrispondere all’impiegato che
+assume temporaneamente compiti suppletivi.5
+2 L’ammontare dell’indennità è determinato a norma del profilo oggettivo dei requisiti nonché delle qualificazioni personali degli impiegati chiamati alla funzione suppletiva.
+3 La direzione designa la persona abilitata a fissare nei singoli casi l’indennità di
+
+funzione. Essa provvede alla parità di trattamento nella valutazione di funzioni e
+qualificazioni equivalenti.
+4
+5
+
+Nuovo testo giusta il n. I dell’O del 29 mag. 2002, in vigore dal 1° ott. 2002
+(RU 2002 1889).
+Nuovo testo giusta il n. I dell’O del 29 mag. 2002, in vigore dal 1° ott. 2002
+(RU 2002 1889).
+
+3
+
+172.010.321
+
+Art. 9
+
+Organizzazione dell’Amministrazione federale
+
+Nuove valutazioni
+
+1 Nei contratti va prevista una riserva per le seguenti rivalutazioni delle singole
+
+componenti salariali:
+a.
+
+componente di base e componente della qualificazione, per lo meno ogni
+due anni, ma in ogni caso in occasione del cambiamento di funzione;
+
+b.
+
+componente delle prestazioni, una volta l’anno fondandosi sulla valutazione
+delle prestazioni (art. 25).
+
+2 La componente di base è inoltre adeguata congruamente al rincaro annuale.
+
+Sezione 3: Assicurazioni sociali
+Art. 10
+1 Gli impiegati dell’Istituto sono assicurati presso la Cassa pensioni della Confederazione.
+2 Se le condizioni quadro aziendali dell’Istituto lo richiedono, la direzione, previa
+
+approvazione del Consiglio federale e della maggioranza dei due terzi dei voti del
+personale espressi per scritto, può decidere di affiliare l’Istituto a un’altra cassa pensione.
+
+Sezione 4: Fine del rapporto d’impiego
+Art. 11
+
+Principio
+
+1 Il rapporto d’impiego cessa per effetto di accordo tra le parti, alla scadenza di un
+
+termine pattuito, mediante disdetta del rapporto d’impiego o pensionamento, invalidità o morte dell’impiegato.
+2 La disdetta va motivata per scritto.
+
+Art. 12
+
+Disdetta ordinaria
+
+1 Nel periodo di prova convenuto, il termine di disdetta è di almeno sette giorni; il
+
+rapporto d’impiego cessa alla fine di una settimana civile.
+2 Scaduto il periodo di prova, per il rapporto d’impiego concluso a tempo indetermi-
+
+nato valgono almeno i termini di disdetta seguenti:
+a.
+
+un mese nel 1° anno d’impiego;
+
+b.
+
+due mesi dal 2° al 5° anno d’impiego;
+
+c.
+
+tre mesi dal 6° anno d’impiego in poi.
+
+3 Il rapporto d’impiego disdetto cessa alla fine di un mese civile.
+
+4
+
+Statuto del personale dell'Istituto federale della proprietà intellettuale
+
+Art. 13
+
+172.010.321
+
+Disdetta straordinaria
+
+1 Entrambe le parti possono recedere immediatamente dal rapporto d’impiego per
+
+cause gravi. Si considera causa grave ogni circostanza che non permetta per ragioni
+di buona fede di esigere la continuazione del contratto da chi dà la disdetta.
+2 Nel caso di disdetta straordinaria ingiustificata:
+
+a.
+
+l’Istituto, se ha dato la disdetta, è tenuto a versare il salario dovuto sino alla
+fine ordinaria del contratto; sono fatte salve le entrate che l’impiegato ha
+conseguito o ha intenzionalmente omesso di conseguire in altro modo;
+
+b.
+
+l’impiegato che ha dato la disdetta deve pieno risarcimento del danno comprovato dall’Istituto e cagionato dalla disdetta.
+
+3 Nel caso di licenziamento ingiustificato gli impiegati hanno inoltre facoltà di chie-
+
+dere per via giudiziaria il versamento di un’indennità. L’ammontare di quest’ultima
+non può eccedere l’equivalente del salario annuo dovuto per il periodo di calcolo in
+corso. È fatta salva la riassunzione in seno ad altra unità amministrativa della Confederazione.
+4 Sono fatte salve le pretese di risarcimento dei danni derivanti da altri titoli giuri-
+
+dici.
+Art. 14
+
+Prescrizione e perenzione
+
+1 Indipendentemente dalla data di cessazione del rapporto d’impiego, i crediti deri-
+
+vanti dal rapporto d’impiego si prescrivono:
+a.
+
+in generale, decorsi cinque anni dall’esigibilità della pretesa;
+
+b.
+
+secondo le disposizioni del diritto penale, in quanto la pretesa si fondi su
+una fattispecie penale per la quale è prevista una prescrizione più lunga.
+
+2 Le pretese di cui agli articoli 13 capoverso 3 e 22 capoverso 3 decadono se non
+
+sono fatte valere entro sei mesi dalla fine del rapporto d’impiego.
+
+Capitolo 3: Protezione minima
+Sezione 1: Continuazione del versamento del salario
+Art. 15
+
+Principio
+
+1 Agli impiegati che per motivi inerenti alla loro persona sono impediti di lavorare
+
+senza loro colpa, l’Istituto deve continuare a versare il salario nei periodi di tempo
+seguenti:
+a.
+
+tre mesi nel 1° anno d’impiego;
+
+b.
+
+sei mesi nel 2° e 3° anno d’impiego;
+
+c.
+
+dodici mesi a contare dal 4° anno d’impiego.
+
+2 Per impedimenti non imputabili all’impiegato s’intendono segnatamente malattia,
+infortunio, adempimento di obblighi legali, servizio militare volontario nell’esercito
+
+5
+
+172.010.321
+
+Organizzazione dell’Amministrazione federale
+
+svizzero o servizio volontario di protezione civile, servizio nella Croce Rossa o
+adempimento di una funzione pubblica. Le durate di più impedimenti al lavoro nel
+corso di un anno d’impiego vanno sommate, eccettuata quella dell’adempimento del
+servizio militare svizzero.
+3 Il salario da versare nel periodo d’impedimento al lavoro intervenuto senza colpa
+dell’impiegato comprende la componente di base e la componente della qualificazione; di regola la componente delle prestazioni è versata in funzione delle prestazioni sino ad allora fornite.
+
+Art. 16
+
+Eccezione
+
+Le prestazioni legali obbligatorie d’assicurazione sono computate sul salario il cui
+versamento va continuato.
+
+Sezione 2: Durata del lavoro e del riposo; vacanze; congedo maternità
+Art. 17
+
+Durata normale del lavoro
+
+La durata settimanale del lavoro è normalmente di 41 ore.
+Art. 18
+
+Ore supplementari
+
+1 Le ore supplementari devono, di regola, essere compensate con un periodo di tem-
+
+po libero di durata equivalente; le ore supplementari ordinate per scritto sono moltiplicate per il fattore 1,25.
+2 In via straordinaria e in casi singoli, per le ore supplementari le parti possono convenire il versamento di un’indennità in contanti.
+
+Art. 19
+
+Lavoro domenicale e notturno
+
+1 Il lavoro domenicale e notturno ordinato è moltiplicato per il fattore 1,25 e com-
+
+pensato con un periodo di tempo libero.
+2 Per lavoro notturno s’intende il lavoro prestato dalle ore 22 alle ore 6.
+
+Art. 20
+
+Vacanze
+
+1 Nel caso di durata normale del lavoro, l’impiegato ha diritto a quattro settimane di
+
+vacanza per anno civile.
+2 Sino alla fine e compreso l’anno civile in cui l’impiegato compie 20 anni nonché a
+contare dall’inizio dell’anno civile in cui ne compie 50, il diritto alle vacanze è di
+cinque settimane; nell’anno civile in cui compie 60 anni, tale diritto sale a sei settimane per anno civile.
+
+6
+
+Statuto del personale dell'Istituto federale della proprietà intellettuale
+
+Art. 21
+
+172.010.321
+
+Congedo maternità
+
+L’impiegata ha diritto a due mesi di congedo maternità pagato, rispettivamente a
+quattro mesi dal 3° anno d’impiego; determinante è la data del parto. Immediatamente prima del parto l’impiegata può prendere al massimo un mese del suo congedo.
+
+Sezione 3: Protezione dalla disdetta
+Art. 22
+
+Disdetta abusiva
+
+1 Nel caso di disdetta abusiva, la controparte può fare opposizione per scritto all’al-
+
+tra parte entro la scadenza del termine di disdetta.
+2 La disdetta è abusiva segnatamente se pronunciata:
+
+a.
+
+per ragioni intrinseche alla personalità dell’impiegato, in quanto tali ragioni
+non abbiano connessioni con il rapporto d’impiego e non lo pregiudichino in
+modo sostanziale;
+
+b.
+
+perché l’impiegato esercita un diritto costituzionale, in quanto l’esercizio di
+tale diritto non leda alcun obbligo dell’impiegato e non pregiudichi in modo
+essenziale la collaborazione;
+
+c.
+
+perché l’impiegato adempie un obbligo legale, un servizio militare volontario nell’esercito svizzero, un servizio volontario nella protezione civile o un
+servizio nella Croce Rossa;
+
+d.
+
+per appartenenza o non appartenenza dell’impiegato a un’associazione del
+personale o per legittimo esercizio di un’attività sindacale;
+
+e.
+
+senza motivo giustificato durante il periodo nel quale l’impiegato è nominato rappresentante di un organo aziendale o di un’istituzione legata
+all’Istituto;
+
+f.
+
+soltanto per vanificare l’insorgere di pretese della controparte derivanti dal
+rapporto d’impiego;
+
+g.
+
+perché la controparte fa valere in buona fede pretese derivanti dal rapporto
+d’impiego.
+
+3 Se le parti non si accordano, il destinatario della disdetta può richiedere in via giudiziaria il versamento di un’indennità. L’ammontare di quest’ultima non può eccedere l’equivalente del salario annuo dovuto per il periodo di calcolo in corso. È fatta
+salva la riassunzione in seno ad altra unità amministrativa della Confederazione.
+4 Sono fatte salve altre pretese di risarcimento dei danni derivanti da altri titoli giuri-
+
+dici.
+
+7
+
+172.010.321
+
+Art. 23
+
+Organizzazione dell’Amministrazione federale
+
+Disdetta in tempo inopportuno
+
+1 La disdetta data durante uno dei periodi di divieto è nulla; se è data anteriormente,
+
+il termine è sospeso durante il periodo di divieto e si protrae sino alla fine del mese
+nel quale giunge a scadenza.
+2 Periodi di divieto di disdetta sussistono:
+
+a.
+
+nel caso di adempimento di obblighi legali, di servizio militare volontario
+nell’esercito svizzero, di servizio volontario di protezione civile o di servizio
+nella Croce Rossa: durante il periodo dell’impedimento al lavoro nonché
+qualora tale periodo duri più di due settimane lavorative, nelle quattro settimane precedenti e seguenti;
+
+b.
+
+nel caso di malattia o d’infortunio non imputabile all’impiegato: durante tre
+mesi sino al quinto anno d’impiego compreso, e per sei mesi in seguito;
+
+c.
+
+nel caso di gravidanza: durante la gravidanza nonché nelle 16 settimane successive al parto;
+
+d.
+
+nel caso di servizio nell’ambito dell’aiuto all’estero autorizzato dall’Istituto:
+durante la durata dell’impedimento al lavoro.
+
+Sezione 4: Promovimento del personale
+Art. 24
+
+Personalità degli impiegati
+
+L’Istituto promuove lo sviluppo della personalità dei suoi impiegati segnatamente
+con i mezzi seguenti:
+a.
+
+allestisce l’ambiente di lavoro tenendo conto nel limite del possibile delle
+moderne cognizioni acquisite in materia;
+
+b.
+
+garantisce una formazione nonché un aggiornamento continui;
+
+c.
+
+si adopera in favore della parità professionale tra uomo e donna;
+
+d.
+
+provvede alla protezione dei dati concernenti il personale;
+
+e.
+
+provvede nel limite del possibile al reinserimento professionale di impiegati
+colpiti temporaneamente da incapacità lavorativa totale o parziale.
+
+Art. 25
+
+Valutazione delle prestazioni lavorative
+
+1 Almeno una volta l’anno le prestazioni lavorative degli impiegati sono sottoposte a
+
+valutazione.
+2 La direzione fissa la procedura di valutazione.
+3 In caso di divergenze gli impiegati hanno diritto di ricorrere presso la direzione.
+
+8
+
+Statuto del personale dell'Istituto federale della proprietà intellettuale
+
+172.010.321
+
+Capitolo 4:
+Rapporti con la Confederazione e con terzi; rappresentanza
+del personale
+Sezione 1:
+Rapporto degli impiegati con la Confederazione e con terzi
+Art. 26
+
+Obbligo del segreto e di fedeltà
+
+In virtù dei contratti d’assunzione, gli impiegati sono tenuti nei confronti della Confederazione al segreto e alla fedeltà secondo gli articoli 22 e 25 a 28 dell’ordinamento dei funzionari6.
+Art. 27
+
+Responsabilità civile e perseguimento penale
+
+1 Responsabilità civile e perseguimento penale sono disciplinati dalla legge sulla
+
+responsabilità7.
+2 Occorre un’autorizzazione del Dipartimento federale di giustizia e polizia qualora
+l’Istituto fosse obbligato a sporgere denuncia penale.
+
+Sezione 2: Rapporto annuale dell’Istituto
+Art. 28
+Il rapporto annuale sull’attività dell’Istituto, prescritto dall’articolo 5 capoverso 2
+LIPI, contiene una sezione speciale sul personale.
+
+Sezione 3: Rappresentanza del personale
+Art. 29
+
+Commissione del personale
+
+1 La commissione del personale difende gli interessi del personale. Un regolamento
+
+ne disciplina composizione e compiti.
+2 Il regolamento è emanato da un consiglio che decide a maggioranza dei due terzi
+
+degli aventi diritti di voto. Il consiglio si compone di tre rappresentanti nominati dal
+personale e di tre rappresentanti nominati dalla direzione; il consiglio elegge nel suo
+seno un presidente.
+3 Sino all’entrata in vigore del regolamento, per la commissione del personale fa
+stato l’ordinanza del 3 settembre 19758 concernente le commissioni del personale
+nell’Amministrazione generale della Confederazione; il regolamento permane applicabile sino all’entrata in vigore di un nuovo regolamento riveduto.
+
+6
+7
+8
+
+RS 172.221.10
+RS 170.32
+[RU 1975 1695, 1984 334, 1993 2772. RU 2001 2197 all. n. I 25]
+
+9
+
+172.010.321
+
+Art. 30
+
+Organizzazione dell’Amministrazione federale
+
+Associazioni del personale
+
+1 Le associazioni del personale difendono gli interessi fondamentali del personale
+
+dell’Istituto; quest’ultimo può istituire a tal fine un organo adeguato.
+2 Le associazioni del personale sono autorizzate a rappresentare i loro membri per
+
+quanto attiene alla difesa degli interessi individuali.
+3 I contratti quadro secondo l’articolo 3 capoverso 2 sono sottoposti per parere alle
+
+associazioni del personale.
+4 Se la componente di base non può adeguarsi al rincaro annuale a ragione dell’andamento degli affari o per altri motivi, le associazioni del personale vanno consultate.
+
+Capitolo 5: Protezione giuridica e procedura
+Art. 31
+1 Se nei casi litigiosi le parti non si accordano, l’Istituto decide in merito. La dire-
+
+zione è competente per il personale; il Consiglio dell’istituto, per i membri della
+direzione.
+2 La decisione soggiace a ricorso; le istanze ricorsuali, ove sia ammissibile il ricorso
+di diritto amministrativo, sono la commissione di ricorso in materia di personale e il
+Tribunale federale; negli altri casi, il Dipartimento federale di giustizia e polizia.
+Competenza e procedura sono disciplinate dagli articoli 58 e 59 capoverso 1
+dell’ordinamento dei funzionari9, nonché dalle disposizioni generali della giurisdizione amministrativa.
+
+Capitolo 6: Disposizioni finali
+Art. 32
+
+Disposizioni transitorie
+
+1 Le pretese derivanti dal diritto previgente non sono toccate dalla subordinazione
+
+alla presente ordinanza, secondo l’articolo 18 capoverso 3 LIPI, dei rapporti d’impiego esistenti.
+2 Se per gli impiegati già assunti dall’Istituto prima dell’entrata in vigore della presente ordinanza la somma delle componenti salariali, secondo gli articoli 5 a 7, fosse
+inferiore al salario nominale del 1996, la differenza sarà compensata sino
+
+alla scadenza del quarto anno d’esercizio completo, calcolato a decorrere dall’entrata in vigore della presente ordinanza. Il periodo di confronto è nel limite del
+possibile di dodici mesi ogni volta; sarà tenuto conto delle modifiche subentrate nel
+grado d’occupazione.
+
+9
+
+10
+
+RS 172.221.10
+
+Statuto del personale dell'Istituto federale della proprietà intellettuale
+
+172.010.321
+
+3 La garanzia del salario secondo il capoverso 2 decade in caso di cambiamento di
+
+funzione dopo l’entrata in vigore della presente ordinanza.
+Art. 33
+
+Entrata in vigore
+
+La presente ordinanza entra in vigore il 1° gennaio 1997.
+
+11
+
+172.010.321
+
+12
+
+Organizzazione dell’Amministrazione federale
