@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/706_706_706"
 title: "Ordonnance du 16 novembre 1994 sur l'organisation de l'armée (OOA)"
 short: "OOA"
 lang: "fr"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/706_706_706/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-706_706_706-20020101-fr-pdf-a.pdf"
+version: "2002-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/706_706_706/20020501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-706_706_706-20020501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’organisation de l’armée
 513.11
 
 (OOA)
-du 16 novembre 1994 (Etat le 28 décembre 2001)
+du 16 novembre 1994 (Etat le 7 mai 2002)
 
 Le Conseil fédéral suisse,
 vu les articles 3, 3e alinéa, 6, 60, 3e alinéa, 95, 3e alinéa, 104, 3e alinéa, 150,
@@ -912,9 +912,9 @@ Groupement de l’état-major général
 1 L’Etat-major général surveille la planification et la gestion de l’effectif de l’ar-
 
 mée.31
-2 Le Groupe du personnel de l’armée de l’Etat-major général (Gr Pers A) planifie
+2 Le Groupe du personnel de l’armée de l’Etat-major général (Grpa) planifie
+l’effectif et crée les bases de sa gestion.32 Il a notamment pour tâches:33
 
-l’effectif et crée les bases de sa gestion. Il a notamment pour tâches:32
 a.
 
 d’observer et d’enregistrer les facteurs influant sur l’effectif nécessaire prescrit pour toute l’armée et pour les diverses formations;
@@ -933,8 +933,8 @@ d.
 
 de procéder régulièrement à un recensement de l’effectif de toutes les formations et de la réserve de personnel;
 
-e.33 d’ordonner chaque année, en accord avec les cantons concernés, les réincorporations destinées à rééquilibrer l’effectif et à exploiter au mieux les connaissances que les militaires ont acquises dans la vie civile ou dans l’armée;
-f.34 de déterminer chaque année, en collaboration avec les cantons et d’autres organismes militaires de la Confédération intéressés et en fonction de l’évolution constatée, les personnes à recruter dans les zones ou arrondissements de
+e.34 d’ordonner chaque année, en accord avec les cantons concernés, les réincorporations destinées à rééquilibrer l’effectif et à exploiter au mieux les connaissances que les militaires ont acquises dans la vie civile ou dans l’armée;
+
 31
 32
 33
@@ -942,8 +942,8 @@ f.34 de déterminer chaque année, en collaboration avec les cantons et d’autr
 
 Nouvelle teneur selon le ch. I de l’O du 22 nov. 1995, en vigueur depuis le 1er janv. 1996
 (RO 1996 163).
-Nouvelle teneur selon le ch. I de l’O du 22 nov. 1995, en vigueur depuis le 1er janv. 1996
-(RO 1996 163).
+Nouvelle teneur selon le ch. 5 de l'appendice 2 à l'O du 10 avril 2002 sur le recrutement
+(RS 511.11).
 Nouvelle teneur selon le ch. I de l’O du 22 nov. 1995, en vigueur depuis le 1er janv. 1996
 (RO 1996 163).
 Nouvelle teneur selon le ch. I de l’O du 22 nov. 1995, en vigueur depuis le 1er janv. 1996
@@ -955,7 +955,7 @@ Nouvelle teneur selon le ch. I de l’O du 22 nov. 1995, en vigueur depuis le 1e
 
 Organisation de l'armée
 
-recrutement et dans les cantons pour chacune des fonctions (cahier des contingents).
+f.35 de déterminer chaque année, les personnes à recruter dans les centres de recrutement, pour chacune des fonctions (cahier des contingents).
 Art. 36
 
 Services d’administration et de contrôle
@@ -964,7 +964,7 @@ Services d’administration et de contrôle
 
 dement surveillent également l’effectif des formations dont l’administration et le
 contrôle leur ont été confiés.
-2 Les services d’administration et de contrôle appliquent les décisions de planification et de gestion prises par le Gr Pers A35.
+2 Les services d’administration et de contrôle appliquent les décisions de planification et de gestion prises par le Gr Pers A36.
 
 Section 3:
 
@@ -978,7 +978,7 @@ Principes
 1 Les données acquises et utilisées pour remplir le mandat légal d’équilibrage de
 
 l’effectif (art. 95, 5e al., LAAM) ne peuvent être traitées que dans la mesure où elles
-sont nécessaires à la planification et à la gestion de l’effectif de l’armée.36
+sont nécessaires à la planification et à la gestion de l’effectif de l’armée.37
 2 Si les données personnelles ne sont pas absolument nécessaires à cette fin, il y a
 
 lieu de se procurer et d’utiliser des données anonymes.
@@ -1002,14 +1002,17 @@ d’interrogation à distance (p. ex.: transfert électronique des données), le
 dispose, par le biais du système de conduite et d’information pour l’organisation de
 l’armée (art. 44 FISAO), de toutes les données PISA ne pouvant être traitées que de
 façon anonyme. Des évaluations sont en outre effectuées dans ce domaine au moyen
-de PISA.37
+de PISA.38
 
 35
 36
 37
+38
 
 14
 
+Nouvelle teneur selon le ch. 5 de l'appendice 2 à l'O du 10 avril 2002 sur le recrutement
+(RS 511.11).
 Nouveau terme selon le ch. I de l’O du 22 nov. 1995, en vigueur depuis le 1er janv. 1996
 (RO 1996 163). Il a été tenu compte de cette modification dans tout le présent texte.
 Nouvelle teneur selon le ch. I de l’O du 22 nov. 1995, en vigueur depuis le 1er janv. 1996
@@ -1021,9 +1024,9 @@ Nouvelle teneur selon le ch. I de l’O du 22 nov. 1995, en vigueur depuis le 1e
 
 Ordonnance
 
-2 Pour atteindre les objectifs visés à l’al. 1, il est possible de traiter, au lieu de données anonymes, des données personnelles issues de PISA si elles n’indiquent que:38
+2 Pour atteindre les objectifs visés à l’al. 1, il est possible de traiter, au lieu de données anonymes, des données personnelles issues de PISA si elles n’indiquent que:39
 
-a.39 le numéro AVS et la langue maternelle;
+a.40 le numéro AVS et la langue maternelle;
 b.
 
 le métier exercé et les diplômes d’études ou professionnels;
@@ -1045,7 +1048,7 @@ a.
 
 qu’elles ne figurent pas dans PISA;
 
-b.40 qu’elles n’indiquent que le numéro AVS, la langue maternelle, le métier ou
+b.41 qu’elles n’indiquent que le numéro AVS, la langue maternelle, le métier ou
 les diplômes de fin d’études et les diplômes professionnels de la personne
 concernée;
 c.
@@ -1071,9 +1074,9 @@ Communication des données
 vent à la planification ainsi qu’à la gestion ne peuvent être communiquées qu’à
 PISA et aux organes chargés de l’administration et du contrôle à condition que:
 
-38
 39
 40
+41
 
 a.
 
@@ -1227,12 +1230,12 @@ Art. 47
 
 Disposition générale
 
-Les dispositions fédérales générales concernant la protection et la sécurité des données sont applicables, notamment la loi fédérale du 19 juin 199241 sur la protection
+Les dispositions fédérales générales concernant la protection et la sécurité des données sont applicables, notamment la loi fédérale du 19 juin 199242 sur la protection
 des données et ses dispositions d’exécution, l’ordonnance du DDPS du 1er mai
-199042 concernant la protection des informations militaires, ainsi que les prescriptions complémentaires sur la protection des informations.
+199043 concernant la protection des informations militaires, ainsi que les prescriptions complémentaires sur la protection des informations.
 
-41
 42
+43
 
 RS 235.1
 RS 510.411
@@ -1241,7 +1244,7 @@ RS 510.411
 
 513.11
 
-Art. 4843
+Art. 4844
 
 Organisation de l'armée
 
@@ -1252,7 +1255,7 @@ Art. 49
 
 Contrôle
 
-Les préposés du DDPS et de l’Etat-major général44 à la protection des données contrôlent régulièrement par sondage le traitement des données personnelles de FISAO
+Les préposés du DDPS et de l’Etat-major général45 à la protection des données contrôlent régulièrement par sondage le traitement des données personnelles de FISAO
 et le respect des dispositions sur la communication et l’échange des données. A cet
 effet, ils peuvent consulter les données et les systèmes.
 Art. 50
@@ -1272,11 +1275,11 @@ Art. 51
 1 Le DDPS édicte les dispositions d’exécution nécessaires.
 2 Le DDPS est chargé de l’exécution de la présente ordonnance; la Chancellerie fé-
 
-dérale et le Département fédéral de justice et police sont compétents pour son exécution dans les états-majors du Conseil fédéral.45
+dérale et le Département fédéral de justice et police sont compétents pour son exécution dans les états-majors du Conseil fédéral.46
 
-43
 44
 45
+46
 
 18
 
@@ -1299,22 +1302,22 @@ Art. 52
 Sont abrogés:
 a.
 
-l’arrêté du Conseil fédéral du 28 mars 196146 concernant l’organisation des
+l’arrêté du Conseil fédéral du 28 mars 196147 concernant l’organisation des
 états-majors et des troupes (OEMT 61);
 
 b.
 
-l’ordre de bataille du Conseil fédéral47;
+l’ordre de bataille du Conseil fédéral48;
 
 c.
 
-l’ordonnance du 3 juillet 198548 sur le Service féminin de l’armée (OSFA).
+l’ordonnance du 3 juillet 198549 sur le Service féminin de l’armée (OSFA).
 
 Section 3:
 
 Dispositions transitoires
 
-Art. 53 à 5549
+Art. 53 à 5550
 Art. 56
 
 Service féminin de l’armée
@@ -1322,7 +1325,7 @@ Service féminin de l’armée
 Les militaires féminins qui se sont inscrits au Service féminin de l’armée avant l’entrée en vigueur de la présente ordonnance et qui déclarent par écrit ne pas vouloir
 être assujettis au nouveau statut juridique (chap. 4), restent soumis aux dispositions
 du droit antérieur jusqu’au moment de leur libération.
-Art. 56a50
+Art. 56a51
 
 Passage du Service de la Croix-Rouge dans l’armée
 
@@ -1345,11 +1348,11 @@ Remplacement de la BTRP par les BCA
 
 La BTRP sera remplacée par les BCA dès que toutes les applications BTRP auront
 été transposées dans les BCA.
-46
 47
 48
 49
 50
+51
 
 [RO 1993 2031 art. 12 ch. 1 2040]
 Non publié au RO.
@@ -1364,7 +1367,7 @@ Introduit par le ch. I de l’O du 24 nov. 1999, en vigueur depuis le 1er janv. 
 
 Organisation de l'armée
 
-Art. 58 et 5951
+Art. 58 et 5952
 Art. 60
 
 Volontaires selon le droit antérieur
@@ -1379,12 +1382,12 @@ Entrée en vigueur
 
 Art. 61
 1 La présente ordonnance, à l’exception de la section X (Mobilisation) figurant dans
-l’appendice 252, entre en vigueur le 1er janvier 1995.
+l’appendice 253, entre en vigueur le 1er janvier 1995.
 2 La section X (Mobilisation) figurant dans l’appendice 2 entre en vigueur le
 1er janvier 1997.
 
-51
 52
+53
 
 20
 
@@ -1395,7 +1398,7 @@ Non publié au RO.
 
 Ordonnance
 
-Appendice 153
+Appendice 154
 (art. 2)
 
 Définitions
@@ -1468,10 +1471,10 @@ Formations:
 
 Etats-majors et unités de troupe.
 
-53
+54
 
-Nouvelle teneur selon le ch. II de l’O du 24 nov. 1999, en vigueur depuis le 1er janv.
-2000 (RO 2000 85).
+Nouvelle teneur selon le ch. II de l’O du 24 nov. 1999, en vigueur depuis le
+1er janv. 2000 (RO 2000 85).
 
 21
 
@@ -1594,9 +1597,9 @@ Fraction de l’état-major de l’armée, compagnie, batterie, colonne, escadri
 
 Organisation de l'armée
 
-Appendice 254
+Appendice 255
 
-54
+55
 
 24
 
