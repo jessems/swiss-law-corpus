@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/25"
 title: "Accord intercantonal du 25 novembre 1994/15 mars 2001 sur les marches publics (AIMP)"
 short: "AIMP"
 lang: "fr"
-version: "2003-01-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/25/20030128/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-25-20030128-fr-pdf-a.pdf"
+version: "2003-05-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/25/20030506/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-25-20030506-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les marchés publics
 172.056.5
 
 (AIMP)
-des 25 novembre 1994/15 mars 2001 (Etat le 28 janvier 2003)
+des 25 novembre 1994/15 mars 2001 (Etat le 6 mai 2003)
 Selon décision de l’autorité intercantonale (AiMp), avec accord des membres
 de la Conférence suisse des directeurs des travaux publics, de l’aménagement du territoire
 et de la protection de l’environnement (DTAP) du 15 mars 2001
@@ -225,9 +225,9 @@ l’annexe 1.
 tionnés dans l’annexe 2.
 1ter La taxe sur la valeur ajoutée n’est pas prise en considération pour l’estimation de
 la valeur du marché.
-2 Si un adjudicateur adjuge plusieurs marchés de construction soumis aux traités in-
+2 Si un adjudicateur adjuge plusieurs marchés de construction soumis aux traités
 
-ternationaux pour la réalisation d’un ouvrage, la valeur totale des travaux de bâtiment et de génie civil est déterminante. Les marchés de construction soumis aux
+internationaux pour la réalisation d’un ouvrage, la valeur totale des travaux de bâtiment et de génie civil est déterminante. Les marchés de construction soumis aux
 traités internationaux qui n’atteignent pas séparément la valeur de deux millions de
 francs et, calculés ensemble, ne dépassent pas 20 pour cent de la valeur totale de
 8
@@ -355,8 +355,7 @@ procédure spéciale;
 
 e.
 
-à l’acquisition d’armes, de munitions ou de matériel de guerre et à la réalisation d’infrastructures de combat et de commandement pour la défense
-générale et l’armée.
+à l’acquisition d’armes, de munitions ou de matériel de guerre et à la réalisation d’infrastructures de combat et de commandement pour la défense générale et l’armée.
 
 2 L’adjudicateur n’est pas tenu d’adjuger un marché selon les dispositions du présent
 accord:
@@ -436,11 +435,10 @@ b.
 
 la procédure sélective: l’adjudicateur lance un appel d’offres public pour le
 marché prévu.
-Chaque candidat peut présenter une demande de participation. L’adjudicateur détermine, en fonction de critères d’aptitude, les candidats qui
-peuvent présenter une offre. Il peut limiter le nombre de candidats invités à
-présenter une offre s’il n’est pas compatible avec un fonctionnement efficace
-du mécanisme d’adjudication des marchés. Une concurrence réelle doit
-cependant être garantie;
+Chaque candidat peut présenter une demande de participation. L’adjudicateur détermine, en fonction de critères d’aptitude, les candidats qui peuvent
+présenter une offre. Il peut limiter le nombre de candidats invités à présenter
+une offre s’il n’est pas compatible avec un fonctionnement efficace du mécanisme d’adjudication des marchés. Une concurrence réelle doit cependant
+être garantie;
 
 bbis. la procédure sur invitation: l’adjudicateur invite des soumissionnaires à présenter une offre dans un délai donné, sans publication. L’adjudicateur doit si
 possible demander au moins trois offres.
@@ -536,8 +534,7 @@ de recours et, en cas de recours, que si l’autorité juridictionnelle cantonal
 accordé au recours l’effet suspensif.
 2 Si une procédure de recours est en cours sans que l’effet suspensif ait été pro-
 
-noncé, l’adjudicateur informe immédiatement l’autorité juridictionnelle de la
-conclusion du contrat.
+noncé, l’adjudicateur informe immédiatement l’autorité juridictionnelle de la conclusion du contrat.
 
 Section 5
 
@@ -649,9 +646,8 @@ Vérification et sanctions
 
 cateurs, des dispositions en matière de marchés publics, tant durant la procédure de
 passation qu’après l’adjudication.
-2 Chaque canton détermine les sanctions encourues en cas de violation des dispo-
+2 Chaque canton détermine les sanctions encourues en cas de violation des dispositions en matière de marchés publics.
 
-sitions en matière de marchés publics.
 8
 
 Marchés publics - Ac. intercantonal de 2001
@@ -670,8 +666,7 @@ Adhésion et dénonciation
 
 l’autorité intercantonale qui la communique à la Confédération.
 2 Le présent accord peut être dénoncé pour la fin d’une année civile moyennant un
-préavis de six mois adressé à l’autorité intercantonale. Celle-ci communique la
-dénonciation à la Confédération.
+préavis de six mois adressé à l’autorité intercantonale. Celle-ci communique la dénonciation à la Confédération.
 
 Art. 21
 
@@ -717,11 +712,13 @@ Adhésion
 Berne
 Fribourg
 Bâle-Ville
+Schaffhouse
 Saint-Gall
 
 1er janvier
 1er janvier
 1er janvier
+15 avril
 1er janvier
 
 Entrée en vigueur
@@ -730,20 +727,24 @@ Entrée en vigueur
 2002
 2003
 2003
-
-28 janvier
-28 janvier
-28 janvier
-28 janvier
-
-2003
-2003
-2003
 2003
 
-Annexes21
+28 janvier
+28 janvier
+28 janvier
+06 mai
+28 janvier
+
+2003
+2003
+2003
+200321
+2003
+
+Annexes22
 
 21
+22
 
 10
 
@@ -756,6 +757,7 @@ Valeurs-seuils selon les dispositions des traités internationaux
 Valeurs seuils et procédures applicables aux marchés non soumis aux traités
 internationaux
 
+RO 2003 939
 Nouvelle teneur selon décision de l’autorité intercantonale du 15 mars 2001.
 
 172.056.5
@@ -767,7 +769,7 @@ Annexe 1
 Valeurs-seuils selon les dispositions des traités internationaux
 a.
 
-Accord relatif aux marchés publics22 (OMC)
+Accord relatif aux marchés publics23 (OMC)
 
 Adjudicateurs
 
@@ -809,7 +811,7 @@ l’énergie, des transports et de télécommunications
 
 b.
 
-En vertu de l’accord entre la Communauté européenne et la Confédération23,
+En vertu de l’accord entre la Communauté européenne et la Confédération24,
 les adjudicateurs suivants sont également soumis aux dispositions des traités
 internationaux:
 
@@ -853,12 +855,12 @@ du transport (y compris les téléphériques et les remonte-pentes)
 (480 000)
 
 Entreprises publiques ou privées
-ayant des droits spéciaux ou exclusifs dans le secteur du transport
-ferroviaire et dans le secteur énergétique (approvisionnement en gaz
-et en chaleur)
-
 8 000 000
-(5 000 000)
+ayant des droits spéciaux ou exclu- (5 000 000)
+sifs dans le secteur du transport
+ferroviaire et dans le secteur
+énergétique (approvisionnement en
+gaz et en chaleur)
 
 640 000
 (400 000)
@@ -869,17 +871,17 @@ et en chaleur)
 Entreprises publiques ou privées
 ayant des droits spéciaux ou exclusifs dans le secteur des télécommunications
 
+960 000
+(600 000)
+
+960 000
+(600 000)
+
+23
+24
+
 8 000 000
 (5 000 000)
-
-960 000
-(600 000)
-
-960 000
-(600 000)
-
-22
-23
 
 RS 0.632.231.422
 RS 0.172.052.68

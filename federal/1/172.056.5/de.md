@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/25"
 title: "Interkantonale Vereinbarung vom 25. November 1994/15. März 2001 über das öffentliche Beschaffungswesen (IVöB)"
 short: "IVöB"
 lang: "de"
-version: "2003-01-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/25/20030128/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-25-20030128-de-pdf-a.pdf"
+version: "2003-05-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/25/20030506/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-25-20030506-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Interkantonale Vereinbarung
 172.056.5
 
 (IVöB)
-vom 25. November 1994/15. März 2001 (Stand am 28. Januar 2003)
+vom 25. November 1994/15. März 2001 (Stand am 6. Mai 2003)
 Gemäss Beschluss des Interkantonalen Organs (InöB) und mit Zustimmung der Mitglieder
 der Schweizerischen Bau-, Planungs- und Umweltschutzdirektoren-Konferenz (BPUK)
 vom 15. März 2001
@@ -32,9 +32,9 @@ fungen der Kantone, Gemeinden und anderer Träger kantonaler oder kommunaler
 Aufgaben. Sie bezieht dabei auch Dritte ein, soweit diese durch internationale Verträge verpflichtet werden.
 2 Sie will die Vergaberegeln durch gemeinsam bestimmte Grundsätze harmonisieren,
 
-sowie die Verpflichtungen insbesondere aus dem Government Procurement Agreement (GPA) und dem Abkommen zwischen der Europäischen Gemeinschaft und der
-Schweizerischen Eidgenossenschaft über bestimmte Aspekte des öffentlichen
-Beschaffungswesens ins kantonale Recht umsetzen.
+sowie die Verpflichtungen insbesondere aus dem Government Procurement Agreement2 (GPA) und dem Abkommen zwischen der Europäischen Gemeinschaft und
+der Schweizerischen Eidgenossenschaft über bestimmte Aspekte des öffentlichen
+Beschaffungswesens3 ins kantonale Recht umsetzen.
 3 Ihre Ziele sind insbesondere:
 
 a.
@@ -56,7 +56,7 @@ wirtschaftliche Verwendung öffentlicher Mittel.
 
 Art. 2
 
-Vorbehalt anderer Vereinbarungen2
+Vorbehalt anderer Vereinbarungen4
 
 Die beteiligten Kantone behalten sich das Recht vor:
 a.
@@ -72,6 +72,10 @@ AS 2003 196
 1
 Fassung gemäss Beschluss des InöB vom 15. März 2001.
 2
+SR 0.632.231.422
+3
+SR 0.172.052.68
+4
 Fassung gemäss Beschluss des InöB vom 15. März 2001.
 
 1
@@ -80,15 +84,15 @@ Fassung gemäss Beschluss des InöB vom 15. März 2001.
 
 Weisungen an die Verwaltung
 
-Durchführung3
+Durchführung5
 
 Art. 3
 
 Die zuständigen Behörden jedes Kantons erlassen Ausführungsbestimmungen, die
 der Vereinbarung entsprechen müssen.
 
-2. Abschnitt: (...)4
-Interkantonales Organ5
+2. Abschnitt: (...)6
+Interkantonales Organ7
 
 Art. 4
 
@@ -138,9 +142,9 @@ Jeder beteiligte Kanton hat eine Stimme, die von einem Mitglied der Kantonsregie
 4 Das Interkantonale Organ arbeitet mit den Konferenzen der Vorsteherinnen und
 Vorsteher der betroffenen kantonalen Direktionen und mit dem Bund zusammen.
 
-3
-4
 5
+6
+7
 
 2
 
@@ -152,14 +156,14 @@ Fassung gemäss Beschluss des InöB vom 15. März 2001.
 
 172.056.5
 
-(...)6
+(...)8
 
 Art. 5
 
 3. Abschnitt: Anwendungsbereich
 Art. 5bis
 
-Abgrenzung7
+Abgrenzung9
 
 1 Es wird zwischen einem Staatsvertragsbereich und einem von Staatsverträgen nicht
 erfassten Bereich unterschieden.
@@ -170,7 +174,7 @@ trägen ins kantonale Recht umgesetzt.
 
 Art. 6
 
-Auftragsarten8
+Auftragsarten10
 
 1 Im Staatsvertragsbereich findet diese Vereinbarung Anwendung auf die in den
 
@@ -193,7 +197,7 @@ Dienstleistungsaufträge.
 dung auf alle Arten von öffentlichen Aufträgen.
 Art. 7
 
-Schwellenwerte9
+Schwellenwerte11
 
 1 Die Schwellenwerte im Staatsvertragsbereich sind im Anhang 1 aufgeführt.
 1bis Die
@@ -208,10 +212,10 @@ sichtigt
 im Staatsvertragsbereich der Gesamtwert der Hoch- und Tiefbauarbeiten massgebend. Bauaufträge im Staatsvertragsbereich, die je einzeln den Wert von zwei Millionen Franken nicht erreichen und zusammengerechnet 20 Prozent des Wertes des
 gesamten Bauwerkes nicht überschreiten, müssen mindestens nach den Bestimmungen des von Staatsverträgen nicht erfassten Bereiches vergeben werden (Bagatellklausel).
 
-6
-7
 8
 9
+10
+11
 
 Aufgehoben durch Beschluss des InöB vom 15. März 2001.
 Fassung gemäss Beschluss des InöB vom 15. März 2001.
@@ -224,7 +228,7 @@ Fassung gemäss Beschluss des InöB vom 15. März 2001.
 
 Weisungen an die Verwaltung
 
-Auftraggeberin und Auftraggeber10
+Auftraggeberin und Auftraggeber12
 
 Art. 8
 
@@ -274,15 +278,15 @@ Vereinbarungen bleiben vorbehalten.
 deren Ausführung nicht im Rechtsgebiet ihres Sitzes erfolgt, unterstehen dem Recht
 am Ort des Sitzes der Auftraggeberin oder des Auftraggebers oder am Ort des
 Schwergewichts der Tätigkeit.
-Anbieterin und Anbieter; Gegenrecht11
+Anbieterin und Anbieter; Gegenrecht13
 
 Art. 9
 
 Diese Vereinbarung ist anwendbar auf Angebote von Anbieterinnen und Anbietern,
 die ihren Sitz oder Wohnsitz haben:
 
-10
-11
+12
+13
 
 4
 
@@ -307,7 +311,7 @@ Art. 10
 
 172.056.5
 
-Ausnahmen12
+Ausnahmen14
 
 1 Die Vereinbarung findet keine Anwendung auf:
 
@@ -361,7 +365,7 @@ Allgemeine Grundsätze
 Bei der Vergabe von Aufträgen werden folgende Grundsätze eingehalten:
 a.
 
-12
+14
 
 Nichtdiskriminierung und Gleichbehandlung der Anbieterinnen und Anbieter;
 
@@ -398,7 +402,7 @@ Fassung gemäss Beschluss des InöB vom 15. März 2001.
 
 Weisungen an die Verwaltung
 
-Verfahrensarten13
+Verfahrensarten15
 
 Art. 12
 
@@ -432,7 +436,7 @@ gegen die Grundsätze dieser Vereinbarung verstossen.
 
 Art. 12bis
 
-Wahl der Verfahren14
+Wahl der Verfahren16
 
 1 Aufträge im Staatsvertragsbereich können wahlweise im offenen oder selektiven
 
@@ -447,8 +451,8 @@ Schwellenwerten im Anhang 2 überdies im Einladungs- oder im freihändigen Verfa
 fahren tiefere Schwellenwerte ansetzen. Daraus dürfen keine Gegenrechtsvorbehalte
 abgeleitet werden.
 
-13
-14
+15
+16
 
 6
 
@@ -461,7 +465,7 @@ Art. 13
 
 172.056.5
 
-Kantonale Ausführungsbestimmungen15
+Kantonale Ausführungsbestimmungen17
 
 Die Ausführungsbestimmungen gewährleisten:
 a.
@@ -523,15 +527,15 @@ umgehend der Beschwerdeinstanz mit.
 5. Abschnitt: Rechtsschutz
 Art. 15
 
-Beschwerderecht und Frist16
+Beschwerderecht und Frist18
 
 1 Gegen Verfügungen der Auftraggeberin oder des Auftraggebers ist die Beschwerde
 
 an eine unabhängige kantonale Instanz zulässig. Diese entscheidet endgültig.
 1bis Als durch Beschwerde selbständig anfechtbare Verfügungen gelten:
 
-15
-16
+17
+18
 
 a.
 
@@ -649,7 +653,7 @@ dem Interkantonalen Organ übergibt, das sie dem Bund mitteilt.
 im voraus dem Interkantonalen Organ anzuzeigen, das den Austritt dem Bund mitteilt.
 Art. 21
 
-Inkrafttreten17
+Inkrafttreten19
 
 1 Die Vereinbarung tritt, sobald ihr zwei Kantone beigetreten sind, durch Veröffent-
 
@@ -658,7 +662,7 @@ mit der Veröffentlichung ihres Beitrittes im gleichen Organ in Kraft.
 2 Gleiches gilt für Ergänzungen und Änderungen der Vereinbarung.
 3 Im Verhältnis zu den Kantonen, welche die vorliegend geänderten Bestimmungen
 
-vom 15. März 2001 nicht übernommen haben, gilt weiterhin die unveränderte Vereinbarung vom 25. November 199418.
+vom 15. März 2001 nicht übernommen haben, gilt weiterhin die unveränderte Vereinbarung vom 25. November 199420.
 Art. 22
 
 Übergangsrecht
@@ -670,8 +674,8 @@ der Vereinbarung ausgeschrieben oder vergeben wurden.
 
 vor dem Ende des Kalenderjahres, auf das der Austritt wirksam wird, ausgeschrieben werden.
 
-17
-18
+19
+20
 
 Fassung gemäss Beschluss des InöB vom 15. März 2001.
 SR 172.056.4
@@ -683,6 +687,7 @@ SR 172.056.4
 Weisungen an die Verwaltung
 
 Dem Konkordat sind folgende Kantone beigetreten:
+(Stand 6. Mai 2003)
 Kanton
 
 Beitritt
@@ -690,11 +695,13 @@ Beitritt
 Bern
 Freiburg
 Basel-Stadt
+Schaffhausen
 St. Gallen
 
 1. Januar
 1. Januar
 1. Januar
+15. April
 1. Januar
 
 Inkrafttreten
@@ -703,15 +710,24 @@ Inkrafttreten
 2002
 2003
 2003
+2003
 
 28. Januar
 28. Januar
 28. Januar
+6. Mai
 28. Januar
 
-Anhänge19
+2003
+2003
+2003
+200321
+2003
 
-19
+Anhänge22
+
+21
+22
 
 10
 
@@ -724,12 +740,8 @@ Schwellenwerte im Staatsvertragsbereich
 Schwellenwerte und Verfahren im von Staatsverträgen nicht erfassten
 Bereich
 
+AS 2003 939
 Fassung gemäss Beschluss des InöB vom 15. März 2001.
-
-2003
-2003
-2003
-2003
 
 Öffentliches Beschaffungswesen - Interkant. Vereinb. von 2001
 
@@ -740,8 +752,8 @@ Anhang 1
 Schwellenwerte im Staatsvertragsbereich
 a.
 
-Government Procurement Agreement GPA (WTO-Übereinkommen über das
-öffentliche Beschaffungswesen)
+Government Procurement Agreement GPA23 (WTO-Übereinkommen über
+das öffentliche Beschaffungswesen)
 
 Auftraggeberin
 Auftraggeber
@@ -781,7 +793,7 @@ Energie, Verkehr und Telekommunikation
 b.
 
 Gemäss Bilateralem Abkommen zwischen der Europäischen Gemeinschaft
-und der Schweizerischen Eidgenossenschaft sind auch folgende Auftraggeberinnen und Auftraggeber dem Staatsvertragsbereich unterstellt:
+und der Schweizerischen Eidgenossenschaft24 sind auch folgende Auftraggeberinnen und Auftraggeber dem Staatsvertragsbereich unterstellt:
 
 Auftraggeberin
 Auftraggeber
@@ -843,6 +855,12 @@ im Bereich der Telekommunikation
 
 960 000
 (600 000)
+
+23
+24
+
+SR 0.632.231.422
+SR 0.172.052.68
 
 11
 
