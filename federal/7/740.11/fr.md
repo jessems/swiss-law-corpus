@@ -4,8 +4,8 @@ sr: "740.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/496"
 title: "Ordonnance du 1<sup>er</sup> novembre 2000 concernant les contingents de camions de 40 tonnes et de véhicules circulant à vide ou chargés de produits légers (Ordonnance sur les contingents relatifs aux courses de camions)"
 lang: "fr"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/496/20030101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-496-20030101-fr-pdf-a.pdf"
+version: "2004-11-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/496/20041111/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-496-20041111-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de produits légers
 740.11
 
 (Ordonnance sur les contingents relatifs aux courses de camions)
-du 1er novembre 2000 (Etat le 14 janvier 2003)
+du 1er novembre 2000 (Etat le 16 novembre 2004)
 
 Le Conseil fédéral suisse,
 vu les art. 4 et 5 de la loi du 8 octobre 1999 sur le transfert du trafic1,
@@ -66,12 +66,11 @@ RO 2000 2870
 1
 RS 740.1
 2
-FF 1999 6266
+RS 0.740.72
 
 1
 
 740.11
-
 Art. 3
 
 Trafic combiné
@@ -83,17 +82,25 @@ immatriculés en Suisse
 
 immatriculés en Suisse se monte à 300 000 autorisations pour chacune des années
 2001 et 2002, et à 400 000 autorisations pour chacune des années 2003 et 2004.
-2 De 2001
+2 De
 
-à 2004, le contingent de courses effectuées au moyen de véhicules
+2001 à 2004, le contingent de courses effectuées au moyen de véhicules
 immatriculés en Suisse et circulant à vide ou chargés de produits légers se monte à
 22 000 autorisations par an.
 
 3 La Confédération et les cantons se répartissent par moitié les autorisations fixées à
+
 l’al. 1 pour les années 2001 et 2002; pour chacune des années 2003 et 2004, la
 Confédération recevra 150 000 autorisations pour le transport international, les
 cantons 250 000 autorisations pour le transport intérieur. La part fédérale sera utilisée pour les autorisations concernant les courses internationales (transit, importations, exportations), celle des cantons sera employée pour les transports intérieurs.3
-4 L’octroi des autorisations visées à l’al. 2 est du ressort exclusif de la
+3bis Pour l’année 2004, la part des autorisations de transport intérieur octroyées aux
+cantons augmente du nombre d’autorisations pour le transport international non
+utilisées. Les cantons ne peuvent octroyer les autorisations supplémentaires qu’avec
+l’agrément du Département fédéral de l’environnement, des transports, de l’énergie
+et de la communication.4
+4 L’octroi
+
+des autorisations visées à l’al. 2 est du ressort exclusif de la
 Confédération.
 
 Chapitre 2
@@ -114,10 +121,11 @@ marchandises par route l’autorisation d’effectuer des courses de camions de 
 2 Les demandes d’autorisation doivent être adressées à l’autorité de distribution et
 lui parvenir au moins deux jours ouvrables avant le début du transport, au moyen du
 formulaire de l’office prévu à cet effet et dûment rempli.
-3 L’office peut limiter le nombre d’autorisations par mois afin d’assurer une
+3 L’office
+
+peut limiter le nombre d’autorisations par mois afin d’assurer une
 répartition annuelle adéquate de ces dernières. Il peut aussi définir la date à partir de
 laquelle les autorisations pour un mois déterminé peuvent être demandées.
-
 Art. 5
 
 Validité de l’autorisation
@@ -126,19 +134,24 @@ Validité de l’autorisation
 
 est valable pour une opération de transit ou pour un transport
 d’exportation ou d’importation.
-2 Les autorisations deviennent caduques deux mois après leur délivrance.
-3 Lors d’un changement d’année, les autorisations délivrées l’année précédente
-perdent leur validité au plus tard le 10 janvier de la nouvelle année.
 
 3
+4
 
 2
 
-Nouvelle teneur selon le ch. I de l'O du 18 déc. 2002 (RO 2003 23).
+Nouvelle teneur selon le ch. I de l’O du 18 déc. 2002 (RO 2003 23).
+Introduit par le ch. I de l'O du 10 nov. 2004 (RO 2004 4567).
 
 Contingents relatifs aux courses de camions
 
 740.11
+
+2 Les autorisations deviennent caduques deux mois après leur délivrance.
+3 Lors
+
+d’un changement d’année, les autorisations délivrées l’année précédente
+perdent leur validité au plus tard le 10 janvier de la nouvelle année.
 
 Section 2
 Autorisations pour les courses de véhicules circulant à vide ou chargés
@@ -158,9 +171,13 @@ Validité de l’autorisation
 1 L’autorisation est délivrée uniquement pour des opérations de transit par les Alpes
 
 suisses.
-2 Les demandes d’autorisation doivent être présentées conformément aux prescriptions de l’art. 4.
+2 Les demandes d’autorisation doivent être présentées conformément aux prescrip-
+
+tions de l’art. 4.
 3 Les autorisations deviennent caduques deux mois après leur délivrance.
-4 Lors d’un changement d’année, les autorisations délivrées l’année précédente
+4 Lors
+
+d’un changement d’année, les autorisations délivrées l’année précédente
 perdent leur validité au plus tard le 10 janvier de la nouvelle année.
 
 Chapitre 3
@@ -190,22 +207,27 @@ forme de cartes journalières, les autorisations dont ils disposent.
 
 de manière autonome les critères d’octroi des autorisations cantonales et la
 procédure à suivre en la matière.
-3 Les autorisations, sous forme de carte journalière, sont délivrées par le canton dans
-
-lequel est immatriculé le véhicule ou l’ensemble de véhicules effectuant le transport.
-
 3
 
 740.11
 
-Art. 10
-
 Trafic combiné
+
+3 Les autorisations, sous forme de carte journalière, sont délivrées par le canton dans
+lequel est immatriculé le véhicule ou l’ensemble de véhicules effectuant le transport.
+
+Art. 10
 
 Validité de la carte journalière
 
-Une carte journalière équivaut à trois autorisations et donne droit à un ou plusieurs
+1 Une carte journalière équivaut à trois autorisations et donne droit à un ou plusieurs
+
 transports effectués le même jour avec le même véhicule sur le territoire suisse.
+2 Le Département fédéral de l’environnement, des transports, de l’énergie et de la
+
+communication peut décider qu’une carte journalière n’équivaut plus qu’à deux
+autorisations si les besoins ne peuvent être couverts avant la fin de 2004 même avec
+les autorisations de transport intérieur supplémentaires selon l’art. 3, al. 3bis.5
 
 Chapitre 4 Redevances
 Section 1
@@ -219,6 +241,7 @@ Calcul et montant de la redevance
 prestations (RPLP) calculée sur le poids maximal de 34 t, ainsi que d’une redevance
 moyenne supplémentaire (RMS) fixe.
 2 La part RPLP de la redevance est due pour l’ensemble du trajet sur territoire suisse
+
 couvert par l’autorisation ou la carte journalière, en fonction des kilomètres
 parcourus.
 3 Pour une autorisation ou une carte journalière, la RMS s’élève à:
@@ -235,41 +258,41 @@ en 2003
 en 2004
 
 4 La non-utilisation d’autorisations ou de cartes journalières ne donne pas droit au
-remboursement de la RMS.
 
+remboursement de la RMS.
 Art. 12
 
 Perception de la redevance pour les véhicules immatriculés
 à l’étranger
 
 1 La RMS est payée au comptant lors du premier passage de la frontière.
-2 Pour la part RPLP de la redevance, les art. 26 à 29 de l’ordonnance du 6 mars
-2000 relative à une redevance sur le trafic des poids lourds (ORPL)4 s’appliquent
-par analogie.
+2 Pour la part RPLP de la redevance, les art. 26 à 29 de l’ordonnance du 6 mars 2000
+
+relative à une redevance sur le trafic des poids lourds (ORPL)6 s’appliquent par
+analogie.
+
+5
+6
+
+4
+
+Introduit par le ch. I de l'O du 10 nov. 2004 (RO 2004 4567).
+RS 641.811
+
+Contingents relatifs aux courses de camions
 
 Art. 13
 
+740.11
+
 Perception de la redevance pour les véhicules immatriculés en Suisse
 
-1 Les art. 15 à 25 ORPL5 s’appliquent par analogie.
+1 Les art. 15 à 25 ORPL7 s’appliquent par analogie.
 2 L’autorité fédérale de distribution et les cantons établissent conformément aux
 
 prescriptions de l’office une facture pour la RMS qu’ils envoient à l’ayant droit en
 même temps que l’autorisation ou la carte journalière. Pour cette facture, l’ayant
 droit peut exiger de l’office une décision sujette à recours dans un délai de 30 jours.
-
-4
-5
-
-4
-
-RS 641.811
-RS 641.811
-
-Contingents relatifs aux courses de camions
-
-740.11
-
 3 Le montant de la facture doit être payé dans un délai de 60 jours à compter de la
 
 date de la délivrance de l’autorisation ou de la carte journalière.
@@ -300,7 +323,7 @@ Art. 15
 Perception de la redevance pour les véhicules immatriculés
 à l’étranger
 
-L’art. 29 ORPL6 s’applique par analogie, seul l’argent comptant étant accepté pour
+L’art. 29 ORPL8 s’applique par analogie, seul l’argent comptant étant accepté pour
 le paiement de la redevance.
 Art. 16
 
@@ -313,14 +336,19 @@ l’office dans un délai de 30 jours une décision sujette à recours.
 2 Le montant de la facture doit être payé dans un délai de 60 jours à compter de la
 
 délivrance de l’autorisation.
-3 La non-utilisation d’autorisations ne donne pas droit au remboursement de la
+3 La
+
+non-utilisation d’autorisations ne donne pas droit au remboursement de la
 redevance.
+
 4 L’ayant droit peut exiger le remboursement forfaitaire de la RPLP correspondant à
+
 l’opération de transit effectuée sous le couvert d’une autorisation au sens de l’art. 6.
 A cette fin, il doit apporter la preuve que l’opération de transit a eu lieu.
+7
+8
 
-6
-
+RS 641.811
 RS 641.811
 
 5
@@ -345,14 +373,16 @@ n’est pas confiée à la Confédération ou que des lois fédérales spéciale
 restreignent pas la souveraineté des cantons.
 2 Les cantons édictent les dispositions d’exécution nécessaires en la matière.
 
-Art. 187
+Art. 189
 
 Exécution par la Confédération
 
 Le Département fédéral de l’environnement, des transports, de l’énergie et de la
 communication et le Département fédéral des finances édictent, en accord avec les
-cantons, les dispositions d’exécution nécessaires pour leurs domaines de compétence respectifs. Le Département fédéral des finances, après consultation du Département fédéral de l’environnement, des transports, de l’énergie et de la communication, règle en particulier l’indemnisation des cantons pour l’octroi des autorisations
-relatives aux courses de camion.
+cantons, les dispositions d’exécution nécessaires pour leurs domaines de compétence
+respectifs. Le Département fédéral des finances, après consultation du Département
+fédéral de l’environnement, des transports, de l’énergie et de la communication,
+règle en particulier l’indemnisation des cantons pour l’octroi des autorisations relatives aux courses de camion.
 
 Section 2
 
@@ -362,7 +392,7 @@ Art. 19
 La présente ordonnance entre en vigueur le 1er janvier 2001 et s’applique jusqu’au
 31 décembre 2004.
 
-7
+9
 
 6
 
@@ -373,7 +403,7 @@ Nouvelle teneur selon le ch. I de l’O du 5 juin 2001, en vigueur depuis le 1er
 
 Contingents relatifs aux courses de camions
 
-Annexe 18
+Annexe 110
 (art. 8, al. 1)
 
 Répartition entre les cantons des courses de contingent de 40 t
@@ -407,7 +437,7 @@ VD
 VS
 NE
 
-8
+10
 
 Part en %
 
@@ -554,7 +584,7 @@ arrondie
 11 860
 4 418
 
-Nouvelle teneur selon l'O du 18 déc. 2002 (RO 2003 23).
+Nouvelle teneur selon l’O du 18 déc. 2002 (RO 2003 23).
 
 7
 
