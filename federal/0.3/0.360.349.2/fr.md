@@ -4,8 +4,8 @@ sr: "0.360.349.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/212"
 title: "Accord du 28 mai 2003 entre la Confédération suisse et la République française relatif à la coopération entre les deux Etats à l'occasion du Sommet d'Evian (avec annexes)"
 lang: "fr"
-version: "2003-04-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/212/20030408/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-212-20030408-fr-pdf-a.pdf"
+version: "2003-05-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/212/20030528/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-212-20030528-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,9 +19,9 @@ relatif à la coopération entre les deux Etats à l’occasion
 du Sommet d’Evian
 Conclu le 8 avril 2003
 Approuvé par l’Assemblée fédérale le 20 mars 20031
-Entré en vigueur à titre provisoire le 8 avril 2003
+Entré en vigueur à titre provisoire le 8 avril 20032
 
-(Etat le 27 mai 2003)
+(Etat le 28 mai 2003)
 
 La Confédération suisse,
 d’une part,
@@ -33,40 +33,41 @@ d’Evian, qui se déroulera du 1er au 3 juin 2003,
 soucieuses à cette fin de mettre en place un cadre juridique approprié pour la coopération entre les deux Etats,
 vu l’Accord entre le Conseil fédéral suisse et le Gouvernement de la République
 française relatif à la coopération transfrontalière en matière judiciaire, policière et
-douanière du 11 mai 19982 (ci-après: l’Accord de coopération policière),
-vu le Protocole additionnel à l’Accord du 11 mai 1998 entre le Conseil fédéral
-suisse et le Gouvernement de la République française relatif à la coopération transfrontalière en matière judiciaire, policière et douanière3 (ci-après: le Protocole additionnel),
+douanière du 11 mai 19983 (ci-après: l’Accord de coopération policière),
+vu le Protocole additionnel à l’Accord du 11 mai 1998 entre le Conseil fédéral suisse
+et le Gouvernement de la République française relatif à la coopération transfrontalière en matière judiciaire, policière et douanière4 (ci-après: le Protocole additionnel),
 vu la Convention du 19 juin 1995 entre les Etats parties au Traité de l’Atlantique
 Nord et les autres Etats participant au Partenariat pour la Paix sur le statut de leurs
 forces et le Protocole additionnel du 19 juin 1995 à la Convention entre les Etats
 parties au Traité de l’Atlantique Nord et les autres Etats participant au Partenariat
-pour la Paix sur le statut de leurs forces4,
+pour la Paix sur le statut de leurs forces5,
 sont convenues des dispositions suivantes:
 
 RO 2003 1209; FF 2003 2250
 1
 RO 2003 1208
 2
-RS 0.360.349.1
+Entré en vigueur définitivement le 28 mai 2003, en vertu de l’art. 15 al. 1 de l’échange de
+notes des 10 avril/26 mai 2003 (RO 2003 1550)
 3
-RS 0.360.349.11
+RS 0.360.349.1
 4
-La Convention et le Protocole additionnel entreront en vigueur pour la Suisse le
-9 mai 2003.
+RS 0.360.349.11
+5
+La Conv. et le Prot. additionnel entreront en vigueur pour la Suisse le 9 mai 2003.
 
 1
 
 0.360.349.2
-
 Art. 1
 
-Coopération entre les autorités de police
+Coopération entre les autorités de police avec des Etats individuels
 
 Objectif
 
-Le présent Accord a pour objectif de fixer le cadre juridique de la coopération
-entre les deux Etats à l’occasion du Sommet d’Evian, qui se déroulera du 1er au
-3 juin 2003.
+Le présent Accord a pour objectif de fixer le cadre juridique de la coopération entre
+les deux Etats à l’occasion du Sommet d’Evian, qui se déroulera du 1er au 3 juin
+2003.
 Art. 2
 
 Applicabilité des accords existants
@@ -122,7 +123,7 @@ sécurité des délégations participant au Sommet d’Evian, des populations ci
 des manifestants.
 2
 
-Coopération à l'occasion du Sommet d'Evian - Ac. avec la France
+Coopération à l’occasion du Sommet d’Evian. Ac. avec la France
 
 0.360.349.2
 
@@ -136,7 +137,8 @@ Coopération militaire
 transfrontalier.
 2. L’Annexe II du présent Accord définit les modalités de la coopération militaire
 entre les deux Etats.
-3. Les autorités compétentes des deux Etats, définies à l’Annexe II du présent Accord, déterminent d’un commun accord les mesures d’exécution pour la mise en
+3. Les autorités compétentes des deux Etats, définies à l’Annexe II du présent
+Accord, déterminent d’un commun accord les mesures d’exécution pour la mise en
 œuvre de la coopération militaire.
 Art. 8
 
@@ -154,8 +156,9 @@ Clauses financières
 par les deux ministres des affaires étrangères, la République française participe aux
 frais encourus par la Confédération suisse du fait de l’organisation du Sommet
 d’Evian. A cette fin, les deux Etats s’engagent, dans le respect de leurs procédures
-internes, à déterminer dans les meilleurs délais le montant de cette participation, selon une clé de répartition à définir tenant compte de la responsabilité principale de la
-République française en tant que pays hôte du Sommet. La participation française
+internes, à déterminer dans les meilleurs délais le montant de cette participation,
+selon une clé de répartition à définir tenant compte de la responsabilité principale de
+la République française en tant que pays hôte du Sommet. La participation française
 sera établie sur présentation par la Confédération suisse d’un décompte détaillé des
 dépenses à l’issue du Sommet d’Evian et dans la limite d’un plafond fixé à 12 millions d’euros.
 2. La République française prend à sa charge les frais de transport et d’hébergement
@@ -175,16 +178,15 @@ personnes et aux biens se trouvant sur son territoire national.
 3
 
 0.360.349.2
-
 Art. 11
 
-Coopération entre les autorités de police
+Coopération entre les autorités de police avec des Etats individuels
 
 Immunités
 
 Les membres des délégations officielles qui prennent part au Sommet d’Evian sont
 mis au bénéfice, pour la durée de leur séjour en Suisse, des privilèges et immunités
-tels que prévus dans la Convention du 8 décembre 1969 sur les missions spéciales5.
+tels que prévus dans la Convention du 8 décembre 1969 sur les missions spéciales6.
 Art. 12
 
 Annexes
@@ -197,7 +199,8 @@ Organe commun
 1. Les deux Etats instituent un Comité directeur bilatéral franco-suisse, composé de
 représentants des comités directeurs suisse et français et dénommé ci-après le
 «COBI».
-2. Le COBI assure la coordination de la coopération entre les deux Etats. Il est associé à la définition des structures de conduite, notamment en cas de situation de
+2. Le COBI assure la coordination de la coopération entre les deux Etats. Il est
+associé à la définition des structures de conduite, notamment en cas de situation de
 crise, à mettre en place en vue du Sommet d’Evian.
 Art. 14
 
@@ -221,25 +224,25 @@ Entrée en vigueur et application de l’Accord
 
 1. Le présent Accord est ratifié ou approuvé par les deux Etats selon les procédures
 qui leur sont propres. Les deux Etats se notifient l’accomplissement des procédures
-internes nécessaires à l’entrée en vigueur du présent Accord. L’Accord entre en vigueur le jour suivant le jour de réception de la seconde notification.
+internes nécessaires à l’entrée en vigueur du présent Accord. L’Accord entre en
+vigueur le jour suivant le jour de réception de la seconde notification.
 2. Le présent Accord est provisoirement applicable dès la date de sa signature.
 3. Le présent Accord cesse d’avoir des effets au 10 juin 2003 pour ce qui concerne
 la coopération policière et douanière et la coopération militaire, ainsi que le statut
 juridique et les immunités.
-5
+6
 
 4
 
 RS 0.191.2
 
-Coopération à l'occasion du Sommet d'Evian - Ac. avec la France
-
 0.360.349.2
+
+Coopération à l’occasion du Sommet d’Evian. Ac. avec la France
 
 4. S’agissant des clauses financières et du règlement des différends, le présent
 Accord cesse d’avoir des effets lorsque les questions financières ou d’éventuels
 différends auront été réglés.
-
 Fait à Berne, le 8 avril 2003, en double exemplaire, en langue française.
 
 Pour la
@@ -256,17 +259,18 @@ Jacques Rummelhardt
 
 0.360.349.2
 
-Coopération entre les autorités de police
+Coopération entre les autorités de police avec des Etats individuels
 
 Annexe I
+(art. 5 et 6 de l’Accord)
 
 Coopération policière et douanière
-(art. 5 et 6 de l’Accord)
 Art. 1
 
 Services compétents
 
-Les services compétents aux fins de la présente Annexe sont, chacun dans leurs domaines de compétences propres, et conformément à l’art. 1 de l’Accord de coopération policière:
+Les services compétents aux fins de la présente Annexe sont, chacun dans leurs
+domaines de compétences propres, et conformément à l’art. 1 de l’Accord de coopération policière:
 pour la Confédération suisse
 –
 
@@ -308,8 +312,7 @@ procéder, conformément aux art. 5 et 6 de l’Accord de coopération policièr
 Sommet d’Evian. Cet échange d’informations s’effectue en association avec
 le Centre de coopération policière et douanière de Genève-Cointrin (CCPD);
 les organes de coordination des services compétents déterminent le rôle
-exact du CCPD dans ce cadre, d’entente avec le Conseil de direction de
-celui-ci;
+exact du CCPD dans ce cadre, d’entente avec le Conseil de direction de celui-ci;
 
 –
 
@@ -326,12 +329,12 @@ art. 10, 16 et 25 de l’Accord de coopération policière ainsi qu’aux dispos
 fonction de conseil et de soutien. Les fonctionnaires détachés peuvent être
 utilisés notamment pour former des patrouilles communes ou pour assurer la
 sécurité des personnes qui jouissent d’une protection découlant du droit
-international public, y compris des diplomates. Ils ne sont pas autorisés à
 
-Coopération à l'occasion du Sommet d'Evian - Ac. avec la France
+Coopération à l’occasion du Sommet d’Evian. Ac. avec la France
 
 0.360.349.2
 
+international public, y compris des diplomates. Ils ne sont pas autorisés à
 exécuter sur le territoire de l’autre Etat, des actes de souveraineté relevant de
 la police et des douanes. Les fonctionnaires détachés ont le droit de porter
 leur uniforme, leur arme de service et d’autres équipements personnels de
@@ -361,8 +364,7 @@ nécessaires;
 
 élaborer périodiquement des schémas d’intervention communs conformément à l’art. 20 de l’Accord de coopération policière et à développer une
 stratégie harmonisée en matière de communication, notamment à l’égard des
-autorités des pays voisins, du public et des médias. L’information des autorités allemandes, italiennes, autrichiennes, slovènes et du Liechtenstein
-intervient dans le cadre du Partenariat des pays alpins en matière de sécurité
+autorités des pays voisins, du public et des médias. L’information des autorités allemandes, italiennes, autrichiennes, slovènes et du Liechtenstein intervient dans le cadre du Partenariat des pays alpins en matière de sécurité
 (PAS).
 
 Art. 3
@@ -374,8 +376,8 @@ Engagement transfrontalier sur le lac Léman
 Les services compétents des deux Etats peuvent utiliser, sur l’ensemble du
 lac Léman, des bateaux de la police dûment signalisés pour des missions
 d’escorte et de surveillance conformément aux art. 10, 18 et 19 de l’Accord
-de coopération policière. Les agents détachés sont soumis aux mêmes dispositions régissant la police de la navigation que les fonctionnaires de police
-de l’Etat sur le territoire duquel se déroule le transport.
+de coopération policière. Les agents détachés sont soumis aux mêmes dispositions régissant la police de la navigation que les fonctionnaires de police de
+l’Etat sur le territoire duquel se déroule le transport.
 
 –
 
@@ -391,10 +393,9 @@ Les transports en bateau font l’objet d’une annonce préalable.
 7
 
 0.360.349.2
-
 Art. 4
 
-Coopération entre les autorités de police
+Coopération entre les autorités de police avec des Etats individuels
 
 Facilités douanières
 
@@ -420,15 +421,13 @@ L’art. 30 de l’Accord de coopération policière s’applique dans le cadre 
 
 8
 
-Coopération à l'occasion du Sommet d'Evian - Ac. avec la France
+Coopération à l’occasion du Sommet d’Evian. Ac. avec la France
 
 0.360.349.2
-
 Annexe II
-
-Coopération militaire
 (art. 7 de l’Accord)
 
+Coopération militaire
 I. Dispositions générales
 Art. 1
 
@@ -462,8 +461,9 @@ fait l’objet d’un arrangement technique précisant les conditions d’emploi
 Echange et protection des informations
 
 1. La protection des informations se fonde sur les prescriptions nationales des deux
-Etats concernant la sauvegarde du secret et sur la Convention des 22 et 23 mars
-1972 relative à la protection du secret de défense nationale/défense nationale militaire entre la Confédération helvétique et la République française6.
+Etats concernant la sauvegarde du secret et sur la Convention des 22 et 23 mars 1972
+relative à la protection du secret de défense nationale/défense nationale militaire
+entre la Confédération helvétique et la République française7.
 2. Les deux Etats s’échangent tous les renseignements et informations d’ordre opérationnel susceptibles d’enrichir la connaissance de chacun, notamment sur la situation aérienne générale, dans les zones définies à l’art. 4 du présent Accord.
 Art. 4
 
@@ -472,7 +472,8 @@ Franchissement de la frontière
 1. Les éléments des forces d’un Etat peuvent dans le cadre de la mission qui leur est
 dévolue par le présent Accord circuler sur le territoire de l’autre Etat en conservant
 leurs armes et munitions.
-6
+
+7
 
 Non publiée au RO.
 
@@ -480,7 +481,7 @@ Non publiée au RO.
 
 0.360.349.2
 
-Coopération entre les autorités de police
+Coopération entre les autorités de police avec des Etats individuels
 
 2. Les autorités militaires des deux Etats prêtent assistance aux forces suisses et
 françaises dans toutes les démarches administratives et techniques nécessaires au
@@ -492,7 +493,8 @@ Sûreté et sécurité des personnes et des biens
 1. La sûreté du matériel, des armes, des munitions, des véhicules et des aéronefs est
 assurée par l’Etat d’origine.
 2. La sécurité est assurée par l’Etat de séjour. Le commandant et le personnel
-de l’unité de l’Etat d’origine coopèrent avec l’Etat de séjour dans sa mission de sécurité.
+de l’unité de l’Etat d’origine coopèrent avec l’Etat de séjour dans sa mission de
+sécurité.
 3. Sur le territoire de l’Etat de séjour, l’Etat d’origine n’a pas le droit d’effectuer de
 garde armée et ne dispose pas du pouvoir de police à l’égard de tiers.
 Art. 6
@@ -530,7 +532,7 @@ et aux dispositions de la présente Annexe.
 
 10
 
-Coopération à l'occasion du Sommet d'Evian - Ac. avec la France
+Coopération à l’occasion du Sommet d’Evian. Ac. avec la France
 
 0.360.349.2
 
@@ -594,22 +596,18 @@ l’embarquement de personnel ou/et d’équipages des deux Etats à bord
 d’aéronefs de l’Etat de séjour dès lors que leur présence est justifiée par une
 raison opérationnelle,
 
-11
-
-0.360.349.2
-
-Coopération entre les autorités de police
-
 –
 
 la réalisation de missions réelles de recherche et de sauvetage par des aéronefs de l’un des deux Etats dans l’espace aérien de l’autre Etat,
+11
 
+0.360.349.2
 –
-
-les mesures de sûreté aérienne définies à l’art. 14 de la présente Annexe.
-
 Art. 14
 
+Coopération entre les autorités de police avec des Etats individuels
+
+les mesures de sûreté aérienne définies à l’art. 14 de la présente Annexe.
 Sûreté aérienne
 
 1. Par mesure de sûreté aérienne, il faut entendre la reconnaissance, la surveillance,
@@ -661,19 +659,19 @@ de séjour les questions de soutien en matière logistique et technique requis p
 besoins de l’opération.
 2. Les conditions de soutien font l’objet d’un arrangement technique tel que prévu à
 l’art. 9 de la présente Annexe.
-
-12
-
-Coopération à l'occasion du Sommet d'Evian - Ac. avec la France
-
 Art. 17
-
-0.360.349.2
 
 Enquête en cas d’accidents aériens
 
 En cas d’accident aérien ou d’événement grave dans l’espace aérien d’un Etat dans
 lequel est impliqué un aéronef de l’autre Etat, les experts militaires de ce dernier
+
+12
+
+Coopération à l’occasion du Sommet d’Evian. Ac. avec la France
+
+0.360.349.2
+
 Etat sont autorisés à siéger dans la commission d’enquête de l’Etat où l’accident ou
 l’événement a eu lieu.
 
@@ -683,4 +681,4 @@ l’événement a eu lieu.
 
 14
 
-Coopération entre les autorités de police
+Coopération entre les autorités de police avec des Etats individuels
