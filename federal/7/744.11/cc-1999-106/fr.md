@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/106"
 title: "Ordonnance du 25 novembre 1998 sur les concessions pour le transport des voyageurs (OCTV)"
 short: "OCTV"
 lang: "fr"
-version: "1999-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/106/19990101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-106-19990101-fr-pdf-a.pdf"
+version: "2000-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/106/20001001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-106-20001001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les concessions pour le transport des voyageurs
 744.11
 
 (OCTV)
-du 25 novembre 1998 (Etat le 16 février 1999)
+du 25 novembre 1998 (Etat le 29 août 2000)
 
 Le Conseil fédéral suisse,
 vu les art. 3 et 21 de la loi du 18 juin 1993 sur le transport de voyageurs1;
@@ -30,9 +30,8 @@ Art. 1
 Objet
 
 La présente ordonnance régit l’octroi de concessions et d’autorisations pour les
-transports réguliers de voyageurs effectués à titre professionnel au moyen de chemins
-de fer et d’autres moyens de transport guidés, de trolleybus, d’automobiles et de
-bateaux. Elle régit également les dérogations à la régale du transport des personnes.
+transports réguliers de voyageurs effectués à titre professionnel au moyen de chemins de fer et d’autres moyens de transport guidés, de trolleybus, d’automobiles et
+de bateaux. Elle régit également les dérogations à la régale du transport des personnes.
 Art. 2
 
 Régularité
@@ -41,19 +40,16 @@ Régularité
 
 entre les mêmes lieux à des intervalles de quinze jours au plus.
 2 Dans le trafic international, les courses sont réputées régulières lorsqu’elles sont
-
 effectuées à des intervalles reconnaissables.
+
 Art. 3
 
 Transport à titre professionnel
 
 1 Agit à titre professionnel celui qui transporte des voyageurs pour en retirer un gain.
 2 Est réputé gain toute acceptation d’argent ou de prestations en nature ou l'obtention
-
 d’autres avantages commerciaux.
-3 Même si elles ne sont pas publiques, les courses sont considérées comme effectuées
-
-à titre professionnel.
+3 Même si elles ne sont pas publiques, les courses sont considérées comme effectuées à titre professionnel.
 
 RO 1999 721
 1
@@ -79,15 +75,13 @@ Principe
 
 conféré par des concessions ou des autorisations à des personnes physiques ou morales.
 2 La concession ou l’autorisation est octroyée pour une ou plusieurs lignes. Sont
-
 considérées comme lignes toutes les courses directes ayant le même point de départ
-et d’arrivée, y compris les courses de renfort, du matin et du soir sur certaines sections.
-Sont aussi considérés comme point de départ et d’arrivée les nœuds et les points où la
-fonction de desserte se modifie. Les offres ayant diverses fonctions de desserte sur le
-même tronçon sont chacune considérées comme une ligne à part entière.
-3 Des concessions et des autorisations de zone peuvent être octroyées pour le transport
+et d’arrivée, y compris les courses de renfort, du matin et du soir sur certaines sections. Sont aussi considérés comme point de départ et d’arrivée les nœuds et les
+points où la fonction de desserte se modifie. Les offres ayant diverses fonctions de
+desserte sur le même tronçon sont chacune considérées comme une ligne à part entière.
+3 Des concessions et des autorisations de zone peuvent être octroyées pour le trans-
 
-régulier et professionnel de voyageurs à l’intérieur d’une zone déterminée.
+port régulier et professionnel de voyageurs à l’intérieur d’une zone déterminée.
 4 La concession ou l’autorisation détermine les moyens de transport autorisés et,
 
 lorsque l’offre complète des concessions déjà existantes, elle définit les heures prévues pour le transport des voyageurs.
@@ -95,10 +89,8 @@ Art. 5
 
 Concession obligatoire
 
-Une concession est nécessaire pour le service de ligne, les services de ligne spécialisés
-et les courses assimilées au service de ligne, lorsqu’ils ne sont pas soumis à autorisation et qu’ils ne sont pas soustraits à la régale du transport des voyageurs. Une
-concession peut aussi être octroyée pour des courses lorsqu’il existe un intérêt public
-de soumettre l’offre aux obligations fondamentales visées à l’art. 23.
+Une concession est nécessaire pour le service de ligne, les services de ligne spécialisés et les courses assimilées au service de ligne, lorsqu’ils ne sont pas soumis à autorisation et qu’ils ne sont pas soustraits à la régale du transport des voyageurs. Une
+concession peut aussi être octroyée pour des courses lorsqu’il existe un intérêt public de soumettre l’offre aux obligations fondamentales visées à l’art. 23.
 Art. 6
 
 Autorisation obligatoire
@@ -187,8 +179,8 @@ e.
 les transports de voyageurs au moyen de véhicules et de bateaux non motorisés.
 
 2 Dans le trafic exclusivement international, sont également soustraits à la régale du
-
 transport des voyageurs:
+
 a.
 
 les services de ligne spécialisés;
@@ -197,11 +189,10 @@ b.
 
 les courses transportant moins de neuf passagers.
 
-3 Les al. 1 et 2 ne s’appliquent pas aux courses qui sont
-
-comparables aux courses ou
+3 Les al. 1 et 2 ne s’appliquent pas aux courses qui sont comparables aux courses ou
 aux courses en correspondance existantes du service de ligne et qui s’adressent aux
 mêmes usagers.
+
 Art. 8
 
 Application de la régale
@@ -214,18 +205,18 @@ Art. 9
 
 Service de ligne
 
-1 Est réputé service de ligne la liaison régulière assurée selon un horaire entre un point
+1 Est réputé service de ligne la liaison régulière assurée selon un horaire entre un
 
-de départ et un point d’arrivée déterminés, les passagers pouvant descendre ou être
-pris en charge à des arrêts fixés dans l’horaire. Les services conditionnels sont
+point de départ et un point d’arrivée déterminés, les passagers pouvant descendre ou
+être pris en charge à des arrêts fixés dans l’horaire. Les services conditionnels sont
 également considérés comme service de ligne.
 2 Les services conditionnels sont des services de ligne dont les courses annoncées
-
 publiquement ne sont effectuées qu’en cas de demande suffisante.
 
 3
 
 744.11
+
 Art. 10
 
 Entreprises de transport par automobiles
@@ -234,16 +225,15 @@ Courses assimilées au service de ligne
 
 1 Sont assimilées au service de ligne les courses pour lesquelles l’entrepreneur ras-
 
-semble des voyageurs ou annonce des lieux de destination déterminés, notamment les
-courses effectuées sur demande et les courses collectives.
-2 Les courses sur demande sont effectuées à l’intérieur d’une zone définie sur un trajet
-
-choisi librement, sans se conformer à un horaire et uniquement à la demande expresse
-des voyageurs.
+semble des voyageurs ou annonce des lieux de destination déterminés, notamment
+les courses effectuées sur demande et les courses collectives.
+2 Les courses sur demande sont effectuées à l’intérieur d’une zone définie sur un
+trajet choisi librement, sans se conformer à un horaire et uniquement à la demande
+expresse des voyageurs.
 3 Les courses collectives sont effectuées à l’intérieur d’une zone définie à des heures
+fixes annoncées publiquement, en reliant un arrêt déterminé au lieu de destination
+des voyageurs ou le lieu de départ de ceux-ci à un arrêt déterminé.
 
-fixes annoncées publiquement, en reliant un arrêt déterminé au lieu de destination des
-voyageurs ou le lieu de départ de ceux-ci à un arrêt déterminé.
 Art. 11
 
 Services de ligne spécialisés
@@ -255,8 +245,8 @@ catégories de passagers, à l’exclusion d’autres passagers. En font partie:
 
 a.
 
-le transport d’écoliers: transport des écoliers et des étudiants entre leur lieu de
-domicile et leur établissement scolaire;
+le transport d’écoliers: transport des écoliers et des étudiants entre leur lieu
+de domicile et leur établissement scolaire;
 
 b.
 
@@ -270,10 +260,9 @@ personnel et de ses propres véhicules;
 
 d.
 
-les courses effectuées dans le cadre d’un service auxiliaire: courses effectuées
-par une entreprise ne s’occupant pas de transport ou celles qui sont effectuées
-pour son compte ou à sa demande, à l’intention de ses clients, de son
-personnel, de ses membres ou de ses visiteurs;
+les courses effectuées dans le cadre d’un service auxiliaire: courses effectuées par une entreprise ne s’occupant pas de transport ou celles qui sont
+effectuées pour son compte ou à sa demande, à l’intention de ses clients, de
+son personnel, de ses membres ou de ses visiteurs;
 
 e.
 
@@ -297,11 +286,11 @@ i.
 
 les services de navette avec hébergement: courses du trafic touristique par
 lesquelles des groupes de passagers préalablement constitués sont déposés à
-un lieu de destination commun et ramenés à leur point de départ commun par
-une course ultérieure effectuée par la même entreprise, pour autant qu’un
-arrangement forfaitaire prévoie, en plus du transport, l’hébergement au lieu de
-destination de 4/5 des passagers au moins pour une durée minimale de deux
-nuits.
+un lieu de destination commun et ramenés à leur point de départ commun
+par une course ultérieure effectuée par la même entreprise, pour autant qu’un
+arrangement forfaitaire prévoie, en plus du transport, l’hébergement au lieu
+de destination de 4/5 des passagers au moins pour une durée minimale de
+deux nuits.
 
 Concessions pour le transport des voyageurs
 
@@ -313,13 +302,10 @@ Services occasionnels
 
 1 Le service occasionnel comprend les courses circulaires ainsi que toutes les autres
 
-courses régulières effectuées à titre professionnel qui ne correspondent pas au service
-de ligne, ni au service qui lui est assimilé ou au service de ligne spécialisé, et qui sont
-destinées à des groupes de passagers préalablement constitués sur l’initiative d’un
-mandant ou de l’entreprise de transport.
-2 Les courses circulaires transportent un ou plusieurs groupes de passagers préala-
-
-blement constitués et les ramènent à leur lieu de départ au moyen du même véhicule.
+courses régulières effectuées à titre professionnel qui ne correspondent pas au service de ligne, ni au service qui lui est assimilé ou au service de ligne spécialisé, et
+qui sont destinées à des groupes de passagers préalablement constitués sur
+l’initiative d’un mandant ou de l’entreprise de transport.
+2 Les courses circulaires transportent un ou plusieurs groupes de passagers préalablement constitués et les ramènent à leur lieu de départ au moyen du même véhicule.
 
 Chapitre 3: Concessions
 Section 1: Dispositions générales
@@ -349,14 +335,11 @@ ou d’investissements des pouvoirs publics soient sensiblement concurrencées; 
 pas approuvé par la Confédération et les cantons.
 
 3 Si la création d’une nouvelle ligne n’établissant pas de nouvelle liaison importante
-
 entraîne l’augmentation des indemnités nécessaires pour une ligne existante, celle-ci
 peut lui demander une compensation annuelle.
 4 L’entreprise requérante doit disposer des concessions et autorisations requises pour
-
 l’utilisation des voies de communication. Elle doit garantir l'application des dispositions légales.
 5 La coordination à l’intérieur des transports publics doit être prise en compte lors de
-
 l’octroi de la concession.
 
 5
@@ -366,6 +349,7 @@ RS 743.11
 5
 
 744.11
+
 Art. 14
 
 Entreprises de transport par automobiles
@@ -383,11 +367,9 @@ Transfert et contrat d’exploitation
 
 naire, être transférée à un tiers.
 2 Certains droits et obligations, en particulier l’exécution des courses, peuvent être
-
 transférés à un tiers par un contrat d’exploitation. L’entreprise concessionnaire continue de répondre envers la Confédération de l’exécution des obligations.
-3 Les contrats d’exploitation doivent être envoyés à l’office fédéral pour son infor-
+3 Les contrats d’exploitation doivent être envoyés à l’office fédéral pour son information.
 
-mation.
 Art. 16
 
 Modification
@@ -396,19 +378,18 @@ Modification
 
 pendant la durée de sa validité. L’intérêt public est réputé important, notamment
 lorsqu’il s’agit de satisfaire les besoins de transport de manière appropriée et économique.
-2 Lorsqu’une concession est modifiée pour des motifs non imputables à l’intéressé, la
+2 Lorsqu’une concession est modifiée pour des motifs non imputables à l’intéressé,
+la Confédération doit verser une indemnité appropriée pour les dommages attestés
+dus à l’annulation de droits existants. Elle peut se retourner contre les tiers à
+l’origine de la modification.
+3 Lorsque l’entreprise concessionnaire désire que sa concession soit modifiée, elle
 
-Confédération doit verser une indemnité appropriée pour les dommages attestés dus à
-l’annulation de droits existants. Elle peut se retourner contre les tiers à l’origine de la
-modification.
-3 Lorsque l’entreprise concessionnaire désire que sa concession soit modifiée, elle doit
-
-formuler une demande motivée.
+doit formuler une demande motivée.
 4 L’art. 13 est applicable par analogie.
 5 La concession ou l’autorisation n’a pas besoin d’être modifiée si, durant une année
-
 au plus, la totalité ou une partie de la prestation de transport est assurée à l’aide d’un
 autre moyen de transport que celui qu’elle prévoit. L’office fédéral doit en être informé.
+
 Art. 17
 
 Renonciation
@@ -437,8 +418,7 @@ Concessions pour le transport des voyageurs
 
 c.
 
-l’entreprise n’exerce pas les droits qui lui sont conférés, ou seulement certains
-d’entre eux;
+l’entreprise n’exerce pas les droits qui lui sont conférés, ou seulement certains d’entre eux;
 
 d.
 
@@ -446,10 +426,8 @@ l’entreprise manque gravement ou de manière réitérée à ses obligations.
 
 2 L’intérêt public est réputé important, notamment lorsqu’il s’agit de satisfaire les
 
-besoins de transport de manière appropriée et économique, par exemple en transférant
-une ligne à une autre entreprise dans le cadre de la procédure de commande prévue
-par l’ordonnance du 18 décembre 1995 sur les indemnités6 ou d’une procédure
-équivalente, ou en créant des entreprises de transport régionales.
+besoins de transport de manière appropriée et économique, par exemple en transférant une ligne à une autre entreprise dans le cadre de la procédure de commande
+prévue par l’ordonnance du 18 décembre 1995 sur les indemnités6 ou d’une procédure équivalente, ou en créant des entreprises de transport régionales.
 3 Lorsqu’une concession est retirée pour des motifs non imputables à l’intéressé, la
 
 Confédération verse une indemnité appropriée pour les dommages attestés. Elle peut
@@ -460,8 +438,8 @@ Art. 19
 
 Désignation officielle
 
-Après avoir consulté l’entreprise, l’office fédéral choisit la désignation officielle et le
-sigle. Ceux-ci doivent être repris lors de la publication des horaires et des tarifs.
+Après avoir consulté l’entreprise, l’office fédéral choisit la désignation officielle et
+le sigle. Ceux-ci doivent être repris lors de la publication des horaires et des tarifs.
 
 Section 2: Procédure
 Art. 20
@@ -474,21 +452,19 @@ cession doivent être adressées, en cinq exemplaires, à l’office fédéral a
 mois avant que les courses commencent ou soient poursuivies, et au plus tard trois
 mois avant cette date (quatre mois pour les courses internationales) .
 2 Les demandes doivent comprendre les indications mentionnées dans l’annexe.
-3 L’office fédéral peut renoncer à certains documents pour les demandes de renou-
-
-vellement.
-4 Les dispositions procédurales de l’ordonnance du 25 novembre 1998 sur l’octroi de
-
-concessions pour les infrastructures ferroviaires7 sont applicables lorsque la concession est demandée par une entreprise pour transporter des voyageurs sur une infrastructure ferroviaire pour laquelle une concession sera octroyée et sur laquelle
+3 L’office fédéral peut renoncer à certains documents pour les demandes de renouvellement.
+4 Les dispositions procédurales de l’ordonnance du 25 novembre 1998 sur l’octroi
+de concessions pour les infrastructures ferroviaires7 sont applicables lorsque la concession est demandée par une entreprise pour transporter des voyageurs sur une infrastructure ferroviaire pour laquelle une concession sera octroyée et sur laquelle
 l'accès au réseau ne doit pas être accordé.
+
 Art. 21
 
 Procédure de consultation
 
 1 Avant l’octroi d’une concession, les cantons concernés, les communautés de trans-
 
-port et les entreprises de transports publics – y compris les gestionnaires de l'infrastructure – seront entendus. Ils le seront également en cas de transfert, de modification,
-de renouvellement et de retrait de la concession, ou en cas de renonciation à celle-ci.
+port et les entreprises de transports publics – y compris les gestionnaires de l'infrastructure – seront entendus. Ils le seront également en cas de transfert, de modifica-
+
 6
 7
 
@@ -501,9 +477,10 @@ RS 742.121
 
 Entreprises de transport par automobiles
 
-2 Il appartient aux cantons d’entendre d’autres autorités ou d’autres milieux intéressés
+tion, de renouvellement et de retrait de la concession, ou en cas de renonciation à
+celle-ci.
+2 Il appartient aux cantons d’entendre d’autres autorités ou d’autres milieux intéressés à l’intérieur du canton.
 
-à l’intérieur du canton.
 Art. 22
 
 Début de l’exploitation
@@ -511,7 +488,7 @@ Début de l’exploitation
 L’exploitation ne peut pas commencer avant que la concession et les autorisations
 cantonales requises n’aient été octroyées.
 
-Section 3: Statut juridique de l'entreprise
+Section 3: Statut juridique de l’entreprise
 Art. 23
 
 Obligations fondamentales
@@ -520,16 +497,15 @@ Obligations fondamentales
 
 durant toute la durée de validité.
 2 L’obligation de transporter, ainsi que celle de publier les horaires et les tarifs sont
-
 régies par la loi du 4 octobre 1985 sur le transport public8 et par l’ordonnance du 25
 novembre 1998 sur les horaires9.
+
 Art. 24
 
 Comptabilité et devoir d’informer
 
 L’entreprise est tenue de rédiger, chaque année, un rapport de gestion conformément
-aux dispositions sur les sociétés anonymes, et d’établir selon les instructions de l'office
-fédéral un compte d’exploitation et les données statistiques concernant l’activité
+aux dispositions sur les sociétés anonymes, et d’établir selon les instructions de l'office fédéral un compte d’exploitation et les données statistiques concernant l’activité
 commerciale qu’elle exerce dans le cadre de sa concession, et de les soumettre à
 l’office fédéral.
 
@@ -547,10 +523,6 @@ Admission et caractère opérationnel des véhicules
 1 Les véhicules ne peuvent être mis en service qu’au moment où l’office fédéral les a
 
 contrôlés et a confirmé par écrit qu’ils étaient en état d’être utilisés.
-2 L’entreprise
-
-concessionnaire doit toujours disposer des véhicules opérationnels
-nécessaires à l’exécution des obligations découlant de la concession.
 
 8
 9
@@ -564,29 +536,29 @@ Concessions pour le transport des voyageurs
 
 744.11
 
-3 Elle doit disposer du nombre nécessaire de véhicules de réserve. Plusieurs entrepri-
+2 L’entreprise concessionnaire doit toujours disposer des véhicules opérationnels
+nécessaires à l’exécution des obligations découlant de la concession.
+3 Elle doit disposer du nombre nécessaire de véhicules de réserve. Plusieurs entreprises concessionnaires peuvent mettre en commun des véhicules de réserve.
 
-ses concessionnaires peuvent mettre en commun des véhicules de réserve.
 Art. 27
 
 Vérification, entretien et contrôle des véhicules
 
-1 Tous les véhicules utilisés dans l’exploitation de l’entreprise concessionnaire doivent
+1 Tous les véhicules utilisés dans l’exploitation de l’entreprise concessionnaire doi-
 
-être constamment maintenus dans un état conforme aux prescriptions et à la sécurité
-de l’exploitation. Ils sont soumis au contrôle périodique obligatoire selon
+vent être constamment maintenus dans un état conforme aux prescriptions et à la
+sécurité de l’exploitation. Ils sont soumis au contrôle périodique obligatoire selon
 l’ordonnance du 19 juin 1995 concernant les exigences techniques requises pour les
 véhicules routiers10.
 2 Si l’entreprise concessionnaire néglige de contrôler et d’entretenir les véhicules,
+l’office fédéral peut ordonner des révisions et des réparations exceptionnelles aux
+frais de l’entreprise.
 
-l’office fédéral peut ordonner des révisions et des réparations exceptionnelles aux frais
-de l’entreprise.
 Art. 28
 
 Echange, transformations et constatation de défauts
 
-Lorsqu’un véhicule est échangé contre un autre ou transformé, ou lorsque des défauts
-sont constatés par la police, l’office fédéral doit en être immédiatement informé.
+Lorsqu’un véhicule est échangé contre un autre ou transformé, ou lorsque des défauts sont constatés par la police, l’office fédéral doit en être immédiatement informé.
 Art. 29
 
 Transformation des véhicules après réception
@@ -622,22 +594,21 @@ d’application ou les annule;
 c.
 
 surveille l’exploitation et la gestion des entreprises concessionnaires;
-
-d.
-
-décide de l’arrêt de l’exploitation (art. 17).
-
 RS 741.41
 
 9
 
 744.11
 
+d.
+
 Entreprises de transport par automobiles
 
-2 Pour les véhicules routiers, l’office fédéral peut confier les contrôles réglementaires
+décide de l’arrêt de l’exploitation (art. 17).
 
-à des institutions, à des entreprises ou à des organisations qui en garantissent
+2 Pour les véhicules routiers, l’office fédéral peut confier les contrôles réglementai-
+
+res à des institutions, à des entreprises ou à des organisations qui en garantissent
 l’exécution conforme aux prescriptions. Celles-ci en rendent compte à l’office fédéral.
 
 Chapitre 4: Autorisations cantonales
@@ -658,8 +629,7 @@ d’investissement des pouvoirs publics n’est sensiblement concurrencée;
 
 c.
 
-aucun intérêt essentiel lié à l’environnement ou à l’aménagement du territoire
-ne s’y oppose, et que
+aucun intérêt essentiel lié à l’environnement ou à l’aménagement du territoire ne s’y oppose, et que
 
 d.
 
@@ -667,8 +637,7 @@ le respect des dispositions applicables en la matière est garanti.
 
 2 Pour les courses qui franchissent les frontières cantonales, l’autorisation doit être
 
-octroyée par le canton où se trouve leur lieu de départ. Les cantons concernés doivent
-être entendus. L’office fédéral statue en cas de litige.
+octroyée par le canton où se trouve leur lieu de départ. Les cantons concernés doivent être entendus. L’office fédéral statue en cas de litige.
 Art. 33
 
 Durée
@@ -679,9 +648,9 @@ Art. 34
 Transfert, modification et renonciation
 
 1 Une autorisation peut être transférée ou modifiée à la demande du titulaire.
-2 Le titulaire peut en tout temps renoncer à l’autorisation à condition d’en informer le
+2 Le titulaire peut en tout temps renoncer à l’autorisation à condition d’en informer
+le canton.
 
-canton.
 Art. 35
 
 Retrait
@@ -726,8 +695,8 @@ les courses internationales assimilées au service de ligne;
 
 c.
 
-les services de navette internationaux lorsque l’hébergement de 4/5 des passagers au moins au lieu de destination pour une durée minimale de deux nuits
-n’est pas prévu.
+les services de navette internationaux lorsque l’hébergement de 4/5 des passagers au moins au lieu de destination pour une durée minimale de deux
+nuits n’est pas prévu.
 
 Art. 38
 
@@ -740,12 +709,10 @@ Feuille de course pour le trafic routier
 
 1 Pour les services de navette internationaux avec hébergement et pour les services
 
-occasionnels internationaux au moyen de véhicules routiers, le chauffeur doit disposer
-d’une feuille de route accompagnée du recueil des traductions pertinentes. Cette
+occasionnels internationaux au moyen de véhicules routiers, le chauffeur doit disposer d’une feuille de route accompagnée du recueil des traductions pertinentes. Cette
 feuille de route doit être remplie avant le départ.
-2 La feuille de route est établie par l’office fédéral et contient au moins les indications
+2 La feuille de route est établie par l’office fédéral et contient au moins les indications suivantes:
 
-suivantes:
 a.
 
 type de service;
@@ -756,8 +723,8 @@ itinéraire principal;
 
 c.
 
-pour les services de navette avec hébergement: la durée du séjour, les dates de
-départ et de retour et les lieux de départ et de destination;
+pour les services de navette avec hébergement: la durée du séjour, les dates
+de départ et de retour et les lieux de départ et de destination;
 
 d.
 
@@ -775,32 +742,29 @@ le respect des dispositions applicables en la matière est garanti;
 
 b.
 
-le service de transport ne compromet pas directement l’existence des services
-de ligne déjà autorisés, sauf s’il s’agit de services de ligne du trafic routier qui
-ne sont exploités que par une seule entreprise de transport ou par un seul
-groupe d’entreprises;
+le service de transport ne compromet pas directement l’existence des services de ligne déjà autorisés, sauf s’il s’agit de services de ligne du trafic routier qui ne sont exploités que par une seule entreprise de transport ou par un
+seul groupe d’entreprises;
 
 c.
 
-le service de transport ne concurrence pas sérieusement un service ferroviaire
-comparable sur les lignes ou les sections de ligne concernés;
+le service de transport ne concurrence pas sérieusement un service ferroviaire comparable sur les lignes ou les sections de ligne concernés;
 
 d.
 
 le service en question n’assure pas uniquement les liaisons les plus lucratives;
 
-e.
-
-les courses sont effectuées au moyen de véhicules à la disposition directe de
-l’entreprise.
 11
 
 744.11
 
+e.
+
 Entreprises de transport par automobiles
 
-2 L’autorité qui délivre l’autorisation peut exiger une garantie bancaire d’un montant
+les courses sont effectuées au moyen de véhicules à la disposition directe de
+l’entreprise.
 
+2 L’autorité qui délivre l’autorisation peut exiger une garantie bancaire d’un montant
 maximal de 50 000 francs. Celle-ci vise à couvrir les éventuelles prétentions des
 voyageurs ou de l’office fédéral.
 3 L’art. 20 s’applique par analogie à la procédure.
@@ -826,13 +790,15 @@ Art. 44
 Renonciation
 
 1 Le titulaire d’une autorisation peut renoncer en tout temps à celle-ci.
-2 Pour le service de ligne, la renonciation prend effet trois mois après réception de son
+2 Pour le service de ligne, la renonciation prend effet trois mois après réception de
 
-annonce par l’autorité qui a délivré l’autorisation.
-3 Le délai est d’un mois si la renonciation est motivée par l’insuffisance de la demande.
-4 Pour le service de navette sans hébergement, la renonciation prend effet à la date que
+son annonce par l’autorité qui a délivré l’autorisation.
+3 Le délai est d’un mois si la renonciation est motivée par l’insuffisance de la de-
 
-le titulaire de l’autorisation indique à l’autorité qui a délivré cette dernière.
+mande.
+4 Pour le service de navette sans hébergement, la renonciation prend effet à la date
+
+que le titulaire de l’autorisation indique à l’autorité qui a délivré cette dernière.
 Art. 45
 
 Retrait
@@ -852,26 +818,23 @@ Art. 46
 Obligations fondamentales, comptabilité et devoir d'informer
 
 Les art. 23 et 24 s'appliquent par analogie au statut juridique de l'entreprise.
+
+12
+
+Concessions pour le transport des voyageurs
+
 Art. 47
+
+744.11
 
 Compétences et procédure
 
 1 A moins que des accords internationaux n’en disposent autrement, le département
 
 est compétent pour délivrer ou retirer une autorisation.
-
-12
-
-Concessions pour le transport des voyageurs
-
-744.11
-
 2 A moins que des accords internationaux n’en disposent autrement, l’office fédéral
-
 est compétent pour renouveler, modifier ou compléter une autorisation.
-3 Avant l’octroi d’une autorisation, l’office fédéral peut consulter les cantons inté-
-
-ressés, les communautés de transport et les entreprises de transports publics (y compris les gestionnaires de l’infrastructure).
+3 Avant l’octroi d’une autorisation, l’office fédéral peut consulter les cantons intéressés, les communautés de transport et les entreprises de transports publics (y compris les gestionnaires de l’infrastructure).
 
 Chapitre 6: Participation et registre
 Art. 48
@@ -882,11 +845,10 @@ Obligation d’informer, droit d’accès, obligation d’annoncer
 
 fournir des renseignements sur son service à l’office fédéral.
 2 Il autorise en tout temps les représentants de l’office fédéral à circuler gratuitement
-
 et à accéder aux installations, aux équipements, aux véhicules et aux bateaux.
-3 Pour les courses soumises à la régale du transport des personnes, tout accident en-
+3 Pour le reste, l'ordonnance du 28 juin 2000 sur les enquêtes en cas d'accident des
 
-traînant des lésions corporelles ou des morts doit être annoncé à l’office fédéral.
+transports publics11 est applicable.12
 Art. 49
 
 Registre, publication
@@ -898,21 +860,20 @@ registres des autorisations cantonales sont publics.
 
 d’autorisations et précisent la teneur et la durée de chaque concession ou autorisation.
 3 Les données relatives à la production et aux prestations, les valeurs financières, et,
-
 pour les offres bénéficiant d'indemnités des pouvoirs publics, les valeurs financières
 détaillées peuvent être publiées par ligne ou par concession.
 
 Chapitre 7: Poursuite pénale
 Art. 50
 1 Si les dispositions de la régale du transport des personnes ont été enfreintes ou si
-
-aucune autorisation n’a été demandée, l’office fédéral est compétent pour la poursuite
-et le jugement.
-2 La procédure est régie par la loi fédérale sur le droit pénal administratif11.
+aucune autorisation n’a été demandée, l’office fédéral est compétent pour la poursuite et le jugement.
 
 11
+12
 
-RS 313.0
+RS 742.161
+Nouvelle teneur selon le ch. II 5 de l'annexe à l'O du 28 juin 2000 sur les enquêtes en cas
+d'accident des transports publics, en vigueur depuis le 1er oct. 2000 (RS 742.161).
 
 13
 
@@ -920,10 +881,11 @@ RS 313.0
 
 Entreprises de transport par automobiles
 
+2 La procédure est régie par la loi fédérale sur le droit pénal administratif13.
+
 Chapitre 8: Emoluments
 Art. 51
-Le montant des émoluments est défini conformément à l’ordonnance du 25 novembre
-199812.
+Le montant des émoluments est défini conformément à l’ordonnance du 25 novembre 199814.
 
 Chapitre 9: Dispositions finales
 Art. 52
@@ -934,20 +896,20 @@ Abrogation et modification du droit en vigueur
 
 a.
 
-l’ordonnance du 18 décembre 1995 sur les concessions de transport par automobiles13;
+l’ordonnance du 18 décembre 1995 sur les concessions de transport par automobiles15;
 
 b.
 
 l’ordonnance du 9 août 1972 concernant la navigation soumise à concession
-ou à autorisation14.
+ou à autorisation16.
 
-2 L’ordonnance du 6 juillet 1951 sur les trolleybus15 est modifiée comme suit:
+2 L’ordonnance du 6 juillet 1951 sur les trolleybus17 est modifiée comme suit:
 
 Art. 1 et 2
 Abrogés
-3 L’ordonnance du 14 mars 1994 sur la construction des bateaux16 est modifiée comme
+3 L’ordonnance du 14 mars 1994 sur la construction des bateaux18 est modifiée
 
-suit:
+comme suit:
 Art. 2, al. 1
 ...
 Art. 53
@@ -956,27 +918,23 @@ Dispositions transitoires
 
 1 Les concessions pour automobiles II existantes demeurent en vigueur. Si leurs ti-
 
-tulaires demandent de les modifier ou de les transférer, elles seront remplacées par des
-concessions ou des autorisations selon le nouveau droit.
-2 Les concessions ferroviaires existantes demeurent en vigueur. Si leurs titulaires
+tulaires demandent de les modifier ou de les transférer, elles seront remplacées par
+des concessions ou des autorisations selon le nouveau droit.
 
-demandent de les modifier ou de les transférer, elles seront remplacées par des concessions selon le nouveau droit.
-3 Les autorisations existantes pour la navigation demeurent en vigueur. Les cantons
-
-peuvent les retirer, si les conditions auxquelles elles doivent satisfaire en vertu de l’art.
-32 ne sont plus remplies. Si leurs titulaires demandent de les modifier ou de les
-12
 13
 14
 15
 16
+17
+18
 
 14
 
+RS 313.0
 RS 742.102
 [RO 1996 470]
-[RO 1972 1719, 1974 1976, 1981 872, 1996 146 ch. I 8; RS 742.102 art. 52 let. d, 742.311
-art. 42 al. 2, 747.201.7 art. 56 ch. 1]
+[RO 1972 1719, 1974 1976, 1981 872, 1996 146 ch. I 8; RS 742.102 art. 52 let. d,
+742.311 art. 42 al. 2, 747.201.7 art. 56 ch. 1]
 RS 744.211
 RS 747.201.7. La modification mentionnée ci-après est insérée dans ladite ordonnance.
 
@@ -984,20 +942,21 @@ Concessions pour le transport des voyageurs
 
 744.11
 
+2 Les concessions ferroviaires existantes demeurent en vigueur. Si leurs titulaires
+demandent de les modifier ou de les transférer, elles seront remplacées par des concessions selon le nouveau droit.
+3 Les autorisations existantes pour la navigation demeurent en vigueur. Les cantons
+peuvent les retirer, si les conditions auxquelles elles doivent satisfaire en vertu de
+l’art. 32 ne sont plus remplies. Si leurs titulaires demandent de les modifier ou de les
 transférer, elles seront remplacées par des autorisations cantonales selon le nouveau
 droit.
-4 Les autres concessions et autorisations existantes demeurent en vigueur. Les dispo-
-
-sitions de la présente ordonnance s’appliquent à leur transfert, à leur modification et
+4 Les autres concessions et autorisations existantes demeurent en vigueur. Les dispositions de la présente ordonnance s’appliquent à leur transfert, à leur modification et
 à leur retrait.
 5 La présente ordonnance s’applique à la procédure pour les demandes de concession
-
 en cours lors de son entrée en vigueur.
 6 Les cantons édictent d’ici au 31 décembre 1999 les prescriptions d’exécution ap-
 
 plicables à l’octroi des autorisations cantonales. Tant qu’ils n’ont pas désigné les
-autorités compétentes et spécifié la procédure, l’office fédéral octroie les autorisations
-conformément à l’art. 32. La compétence incombe aux cantons dès que les
+autorités compétentes et spécifié la procédure, l’office fédéral octroie les autorisations conformément à l’art. 32. La compétence incombe aux cantons dès que les
 prescriptions d’exécution sont promulguées.
 Art. 54
 
@@ -1026,9 +985,9 @@ b.
 
 c.
 
-être motivées et comprendre notamment des indications sur le caractère approprié et économique de la prestation de transport sollicitée ainsi que sur ses
-liens avec les conceptions, les plans sectoriels, les plans directeurs et les plans
-d'affectation;
+être motivées et comprendre notamment des indications sur le caractère approprié et économique de la prestation de transport sollicitée ainsi que sur
+ses liens avec les conceptions, les plans sectoriels, les plans directeurs et les
+plans d'affectation;
 
 d.
 
@@ -1036,7 +995,8 @@ indiquer les lignes prévues, les arrêts et la distance qui les sépare;
 
 e.
 
-comprendre une carte topographique indiquant l’itinéraire et les points d’arrêt;
+comprendre une carte topographique indiquant l’itinéraire et les points
+d’arrêt;
 
 f.
 
@@ -1067,15 +1027,15 @@ dont dépend le personnel roulant;
 
 l.
 
-indiquer dans quelle mesure les besoins des personnes à mobilité réduite sont
-pris en compte;
+indiquer dans quelle mesure les besoins des personnes à mobilité réduite
+sont pris en compte;
 
 m. comprendre, pour les concessions de zone, l’acte attestant que les cantons et
 les communes concernés ont donné leur accord.
+
 II
 Les demandes de concession de transport par automobiles doivent comprendre, en
-plus des informations visées au ch. 1, des indications sur la désignation des véhicules
-de ligne et de réserve ainsi que des remorques pour passagers destinés à l’usage
+plus des informations visées au ch. 1, des indications sur la désignation des véhicules de ligne et de réserve ainsi que des remorques pour passagers destinés à l’usage
 (marque, type, année de construction, nombre de places offertes) si ces véhicules ne
 sont pas déjà utilisés dans un service au bénéfice d’une concession.
 
@@ -1090,8 +1050,8 @@ Les demandes de concession de trolleybus comprendront en plus des informations
 visées au ch. 1:
 a.
 
-un rapport technique contenant notamment des renseignements sur le type des
-installations électriques fixes et sur celui des véhicules;
+un rapport technique contenant notamment des renseignements sur le type
+des installations électriques fixes et sur celui des véhicules;
 
 b.
 
@@ -1105,18 +1065,19 @@ pose des installations électriques.
 
 IV
 Les demandes de concession pour la navigation comprendront, en plus des informations visées au ch. 1, des renseignements sur les bateaux, leur désignation, leurs caractéristiques techniques et leur capacité.
-V
-Les demandes de concession ferroviaire doivent, en plus des informations visées au
-ch. 1:
 
-17
-18
+V
+Les demandes de concession ferroviaire doivent, en plus des informations visées
+au ch. 1:
+
+19
+20
 
 a.
 
-être accompagnées de l’attestation du droit d’utiliser l’infrastructure ferroviaire selon l’art. 5 de la loi du 20 décembre 1957 sur les chemins de fer17ou
+être accompagnées de l’attestation du droit d’utiliser l’infrastructure ferroviaire selon l’art. 5 de la loi du 20 décembre 1957 sur les chemins de fer19ou
 selon l’art. 3 de l’ordonnance du 25 novembre 1998 sur l’accès au réseau
-ferroviaire18;
+ferroviaire20;
 
 b.
 
