@@ -4,8 +4,8 @@ sr: "0.101.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/255"
 title: "Accord européen du 5 mars 1996 concernant les personnes participant aux procédures devant la Cour européenne des droits de l'homme"
 lang: "fr"
-version: "1999-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/255/19990101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-255-19990101-fr-pdf-a.pdf"
+version: "2002-07-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/255/20020722/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-255-20020722-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Conclu à Strasbourg le 5 mars 1996
 Signé par la Suisse le 27 août 19981
 Entré en vigueur pour la Suisse le 1er janvier 1999
 
-(Etat le 4 juillet 2000)
+(Etat le 29 juillet 2003)
 
 Les Etats membres du Conseil de l’Europe,
 signataires du présent Accord,
@@ -255,154 +255,253 @@ l’Europe. Le Secrétaire général du Conseil de l’Europe en communiquera co
 
 Droits de l'homme et libertés fondamentales
 
-Champ d’application de l’accord le 1er mai 2000
+Champ d’application de l’accord le 17 juillet 2003
 Etats parties
 
 Ratification
 Signature sans réserve
 de ratification (Si)
 
-Entrée en vigueur
-
+Albanie
+Allemagne
 Andorre
+Autriche
+Belgique
+Bulgarie*
 Chypre
 Croatie*
 Danemark
+Espagne*
 Finlande
 France*
+Géorgie*
 Hongrie*
 Irlande
 Islande
 Italie*
 Liechtenstein*
+Lituanie
 Luxembourg
-Pays-Bas**
+Moldova*
+Norvège
+Pays-Bas*
+Antilles néerlandaises
+Aruba
+République tchèque*
 Roumanie
+Royaume-Uni
+Slovaquie*
+Slovénie
 Suède
 Suisse*
-République tchèque*
 
+26 février
+11 septembre
 24 novembre
+10 janvier
+29 juin
+31 mai
 9 février
 2 décembre
 28 août
+19 janvier
 23 décembre
 17 novembre
+10 mai
 1er avril
 7 mai
 4 novembre
 6 mars
 21 janvier
+18 février
 12 mars
+8 novembre
+12 décembre
 21 janvier
+21 janvier
+21 janvier
+24 juin
 9 avril
+9 novembre
+21 mai
+29 novembre
 30 septembre
 27 août
-24 juin
 
-1er janvier
-1er avril
-1er février
-1er janvier
-1er février
-1er janvier
-1er janvier
-1er juillet
-1er janvier
-1er janvier
-1er mars
-1er mai
-1er janvier
-1er juin
-1er janvier
-1er janvier
-1er janvier
+*
 
+6
+
+Réserves et déclarations, voir ci-après.
+
+Entrée en vigueur
+
+2003
+2001
 1998
+2001
+2000
+2001
 2000
 1999
 1998
+2001
 1998
 1998
+2001 Si
 1998
 1999
 1998
 1998
 1999 Si
+2003
 1999
+2001
+2001 Si
 1997
+1997
+1997
+1998
 1999
+2001
+2003
+2001
 1998
 1998 Si
-1998
 
+1er avril
+1er novembre
+1er janvier
+1er mars
+1er août
+1er juillet
+1er avril
+1er février
+1er janvier
+1er mars
+1er février
+1er janvier
+1er juillet
+1er janvier
+1er juillet
+1er janvier
+1er janvier
+1er mars
+1er avril
+1er mai
+1er janvier
+1er février
+1er janvier
+1er janvier
+1er janvier
+1er janvier
+1er juin
+1er janvier
+1er juillet
+1er janvier
+1er janvier
+1er janvier
+
+2003
+2001
 1999
+2001
+2000
+2001
 2000
 2000
 1999
+2001
+1999
+1999
+2001
 1999
 1999
 1999
 1999
 1999
+2003
+1999
+2002
+2002
 1999
 1999
 1999
 1999
 1999
+2002
+2003
+2002
 1999
 1999
-1999
-
-Réserves et déclarations
-Croatie
-Conformément à l'art. 4, par. 2, al. b, de l'accord, la Croatie déclare que les dispositions de l'art. 4, par. 2, al. a, ne s'appliquent pas aux ressortissants croates.
-France
-La France déclare qu’elle interprète le par. 1 (a) de l’art. 4 comme ne s’appliquant
-pas aux personnes détenues.
-Pour l’application du par. 1 de l’art. 4, les ressortissants étrangers visés au par. 1 de
-l’art. 1 de l’accord devront être munis des documents de circulations requis pour
-l’entrée en France et obtenir s’il y a lieu le visa nécessaire. Un visa dit «visa spécial»
-devra en outre être obtenu par les étrangers expulsés du territoire français. Ces visas
-seront délivrés dans les délais les plus brefs par les représentants consulaires français
-compétents, sous réserve des dispositions du par. 1 (b) de l’art. 4 de l’accord.
-
-*
-**
-
-6
-
-Réserves et déclarations, voir ci-après.
-L’accord s’applique au Royaume en Europe, aux Antilles néerlandaises et à Aruba.
 
 Personnes participant aux procédures devant la Cour européenne
 des droits de l'homme - ac. européen
 
 0.101.3
 
-La France déclare que compte tenu des termes du par. 4 de l’art. 4, elle interprète le
-par. 2 (a) de cet article comme ne s’appliquant pas sur le territoire français aux personnes résidant habituellement en France.
+Réserves et déclarations
+Bulgarie
+La République de Bulgarie déclare que les dispositions de l’art. 4, par. 2, let. a, de
+l’accord ne s’appliqueront pas à ses propres ressortissants.
+Croatie
+Conformément à l’art. 4, par. 2, let. b, de l’accord, la République de Croatie déclare
+que les dispositions de l’art. 4, par. 2, let. a, ne s’appliquent pas aux ressortissants
+croates.
+Espagne
+Conformément aux dispositions de l’art. 4, par. 2, let. b, de l’accord, le Royaume de
+l’Espagne déclare que les dispositions de l’art. 4, par. 2, let. a, de l’accord ne
+s’appliqueront pas à ses propres ressortissants.
+France
+Au moment de ratifier l’accord, la République française déclare qu’elle interprète le
+par. 1a de l’art. 4 comme ne s’appliquant pas aux personnes détenues.
+Pour l’application du par. 1 de l’art. 4, les ressortissants étrangers visés au par. 1 de
+l’art. 1 de l’accord devront être munis des documents de circulation requis pour
+l’entrée en France et obtenir s’il y a lieu le visa nécessaire. Un visa dit «visa spécial»
+devra en outre être obtenu par les étrangers expulsés du territoire français. Ces visas
+seront délivrés dans les délais les plus brefs par les représentants consulaires français
+compétents, sous réserve des dispositions du par. 1, let. b, de l’art. 4 de l’accord.
+La République française déclare que, compte tenu des termes du par. 4 de l’art. 4,
+elle interprète le par. 2, let. a, de cet article comme ne s’appliquant pas sur le territoire français aux personnes résidant habituellement en France.
+Géorgie
+Conformément à l’art. 4, par. 2, let. b, de l’accord, le Gouvernement de la Géorgie
+déclare que les dispositions de l’art. 4, par. 2, let. a, ne s’appliqueront pas aux citoyens de la Géorgie.
 Hongrie
-La Hongrie déclare par la présente, conformément à l’art. 4, par. 2 (b), de l’accord,
-qu’elle se réserve le droit de ne pas appliquer les dispositions du par. 2 (a), de cet
-article, à ses propres ressortissants.
+La République de Hongrie déclare par la présente, conformément à l’art. 4, par. 2,
+let. b, de l’accord, qu’elle se réserve le droit de ne pas appliquer les dispositions du
+par. 2, let. a, de cet article, à ses propres ressortissants.
 Italie
-Au sens de l’art. 4, par. 2 (b) de l’accord, l’Italie déclare que les dispositions du
+Au sens de l’art. 4, par. 2, let. b, de l’accord, l’Italie déclare que les dispositions du
 par. 2 ne s’appliqueront pas à ses propres ressortissants.
-Liechtenstein
-Le Liechtenstein déclare que les dispositions de l’art. 4, par. 2 (a), de l’accord ne
-s’appliqueront pas aux ressortissants liechtensteinois.
-Suisse
-Les dispositions du par. 2 (a) de l’art. 4 de l’accord ne s’appliqueront pas aux ressortissants suisses poursuivis ou condamnés en Suisse pour un crime grave contre
-l’Etat, la défense nationale ou la puissance défensive du pays.
-République tchèque
-La République tchèque déclare que les dispositions de l’art. 4, par. 2 (b), de l’accord
-ne s’appliquent pas à l’égard des ressortissants de la République tchèque.
 
 7
 
 0.101.3
 
-8
-
 Droits de l'homme et libertés fondamentales
+
+Liechtenstein
+La Principauté de Liechtenstein déclare que les dispositions de l’art. 4, par. 2, let. a,
+de l’accord ne s’appliqueront pas aux ressortissants liechtensteinois.
+Moldova
+Sur la base de l’art. 4, par. 2, let. b, la République de Moldova déclare que les dispositions de l’art. 4, par. 2, let. a, ne s’appliquent à ses ressortissants.
+La République de Moldova déclare que l’accord ne s’applique pas au territoire actuellement contrôlé par les autorités de la République autoproclamée transniestrienne jusqu’au règlement final du conflit dans cette région.
+La République de Moldova se réserve le droit de ne pas appliquer les dispositions de
+l’art. 4, par. 1, let. a, aux personnes détenues.
+Pays-Bas
+Le Royaume des Pays-Bas accepte ledit accord pour le Royaume en Europe, les Antilles néerlandaises et Aruba.
+République tchèque
+Le Gouvernement de la République tchèque déclare que les dispositions de l’art. 4,
+par. 2, let. a, de l’accord ne s’appliquent pas à l’égard des ressortissants de la République tchèque.
+Slovaquie
+La République slovaque déclare que les dispositions de l’art. 4, par. 2, let. a, ne
+s’appliquent pas à l’égard des citoyens de la République slovaque.
+Suisse
+En raison d’une erreur de transmission, la signature dudit Accord n’a pas pu être
+assortie de la déclaration suivante du Conseil fédéral suisse, qui devrait être dûment
+reflétée dans le procès-verbal de signature.
+«Les dispositions du par. 2, let. a, de l’art. 4, de l’accord ne s’appliqueront pas aux
+ressortissants suisses poursuivis ou condamnés en Suisse pour un crime grave contre
+l’Etat, la défense nationale ou la puissance défensive du pays.»
+
+8
