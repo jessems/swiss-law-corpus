@@ -4,8 +4,8 @@ sr: "919.117.71"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/70"
 title: "Ordonnance du 7 décembre 1998 sur le relevé et le traitement de données agricoles (Ordonnance sur les données agricoles)"
 lang: "fr"
-version: "2000-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/70/20000401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-70-20000401-fr-pdf-a.pdf"
+version: "2000-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/70/20000701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-70-20000701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur le relevé et le traitement de données agricoles
 919.117.71
 
 (Ordonnance sur les données agricoles)
-du 7 décembre 1998 (Etat le 16 mai 2000)
+du 7 décembre 1998 (Etat le 20 juin 2000)
 
 Le Conseil fédéral suisse,
 vu les art. 177, al. 1, et 185, al. 2 et 3, de la loi sur l’agriculture1;
@@ -81,9 +81,8 @@ Agriculture
 
 b.
 
-servant à l’exécution de la loi sur l’agriculture, notamment les données relatives à l’octroi de contributions (annexe 2, nos VIII à XVII), à
-l’administration du contingentement laitier (annexe 2, n° VII) ainsi qu’aux
-améliorations structurelles et à l’aide versée aux exploitations au titre de mesures d’accompagnement social (annexe 2, nos XX et XXI);
+servant à l’exécution de la loi sur l’agriculture, notamment les données relatives à l’octroi de contributions (annexe 2, nos VIII à XVII), à l’administration du contingentement laitier (annexe 2, n° VII) ainsi qu’aux améliorations structurelles et à l’aide versée aux exploitations au titre de mesures
+d’accompagnement social (annexe 2, nos XX et XXI);
 
 c.
 
@@ -318,8 +317,7 @@ mation. Il coordonne son activité avec les organes chargés des relevés et ave
 destinataires des données.
 2 Le SAAL est responsable du développement et de l’exploitation du système d'information de son domaine de compétences. Il coordonne ses activités avec les destinataires des données.
 3 L’Office fédéral de l’informatique et de la télécommunication offre à l’office une
-assistance technique pour le développement et l’exploitation des systèmes
-d’information.7
+assistance technique pour le développement et l’exploitation des systèmes d’information.7
 
 Art. 12
 
@@ -415,19 +413,11 @@ I à IX) et sur le stockage de fruits et de produits de fruits (annexe 2, n°
 
 RS 916.350.2
 
-919.117.71
-
 Données agricoles
 
-XIX), pour la planification des mesures
-l’approvisionnement en produits alimentaires;
+919.117.71
 
-destinées
-
-à
-
-assurer
-
+XIX), pour la planification des mesures destinées à assurer l’approvisionnement en produits alimentaires;
 c.
 
 à la Régie fédérale des alcools : les données relatives à l’identification des
@@ -449,32 +439,31 @@ l’estivage, aux surfaces cultivées et au versement des contributions (annexe
 de produits de fruits, pour l’évaluation et l’élaboration des mesures;
 f.
 
-à l’Office vétérinaire fédéral, à l’Institut de virologie et
-d’immunoprophylaxie ainsi qu’aux offices vétérinaires cantonaux : les données relatives à l'identification des exploitations et des personnes, à l’effectif
-de bétail et à l’estivage (annexe 2, nos I à IV), en rapport avec les mesures
-relevant du droit vétérinaire;
+à l’Office vétérinaire fédéral, à l’Institut de virologie et d’immunoprophylaxie ainsi qu’aux offices vétérinaires cantonaux : les données relatives à l'identification des exploitations et des personnes, à l’effectif de bétail
+et à l’estivage (annexe 2, nos I à IV), en rapport avec les mesures relevant du
+droit vétérinaire;
 
 g.
 
-à l’Office fédéral des assurances sociales : les données relatives à
-l’identification des exploitations et des personnes (annexe 2, nos I et II ), en
-vue de l’exécution de la loi fédérale du 20 juin 1952 sur les allocations familiales dans l’agriculture10;
+à l’Office fédéral des assurances sociales : les données relatives à l’identification des exploitations et des personnes (annexe 2, nos I et II ), en vue de
+l’exécution de la loi fédérale du 20 juin 1952 sur les allocations familiales
+dans l’agriculture10;
 
 h.
 
-aux SACL : les données relatives à l’identification des exploitations et des
+aux SACL: les données relatives à l’identification des exploitations et des
 personnes, à l’effectif de bétail, à l’estivage et aux surfaces cultivées (annexe
 2, nos I à V et VII), en vue de l’exécution du contingentement laitier;
 
 i.
 
-aux stations fédérales de recherches agronomiques : l’ensemble des données
+aux stations fédérales de recherches agronomiques: l’ensemble des données
 contenues dans le systèmes d’information, sauf celles qui portent sur l'identification des personnes (annexe 2, no II), en vue de la recherche;
 
 j.11 aux services cantonaux de l’agriculture: les données relatives à l’identification des exploitations et des personnes ainsi que celles concernant le contingentement laitier (annexe 2, partie 1, nos I, II et VII) en vue de l’exécution
 des paiements directs, de même que les données relatives aux peuplements
 des cultures fruitières (annexe 2, partie 1, no XVIII) en vue de l’exécution
-des mesures liées à la culture fruitière.
+des mesures liées à la culture fruitière;
 9
 10
 11
@@ -491,6 +480,11 @@ Introduite par le ch. I de l’O du 12 janv. 2000, en vigueur depuis le 1er mars
 
 Agriculture
 
+k.12 à l’OCBIO: les données relatives à l’identification des exploitations et des
+personnes, à l’effectif de bétail, aux surfaces cultivées, au contingentement
+laitier, aux surfaces de compensation écologique, ainsi qu’au versement des
+contributions écologiques et des contributions d’estivage (annexe 2, partie 1,
+nos I à V, VII, IX, XI et XVI), pour l’exécution des contrôles dans les exploitations biologiques.
 2 L’Office fédéral de l’environnement, des forêts et du paysage et les stations fédérales de recherches agronomiques ne peuvent utiliser ces données qu’à des fins ne se
 rapportant pas à des personnes.
 3 Les destinataires mentionnés à l’al. 1 sont chargés de la protection des données
@@ -518,12 +512,30 @@ Rectification de données inexactes
 
 Les organes chargés des relevés ou les organes fédéraux compétents sont tenus de
 rectifier les données inexactes.
-Art. 1912
+Art. 1913
 
 Sécurité des données
 
 La sécurité des données est régie par l’ordonnance du 14 juin 1993 relative à la loi
-fédérale sur la protection des données13 et le chapitre 3 de l’ordonnance du 23 février 2000 sur l'informatique dans l’administration fédérale (OIAF)14.
+fédérale sur la protection des données14 et le chapitre 3 de l’ordonnance du 23 février 2000 sur l'informatique dans l’administration fédérale (OIAF)15.
+
+12
+13
+14
+15
+
+8
+
+Introduite par le ch. I de l’O du 31 mai 2000, en vigueur depuis le 1er juillet 2000 (RO
+2000 1492).
+Nouvelle teneur selon le ch. II 16 de l'annexe à l'O du 23 fév. 2000 sur l'informatique
+dans l'administration fédérale, en vigueur depuis le 1er avril 2000 (RS 172.010.58).
+RS 235.11
+RS 172.010.58
+
+Données agricoles
+
+919.117.71
 
 Chapitre 5: Dispositions finales
 Art. 20
@@ -537,22 +549,7 @@ n’en dispose pas autrement.
 3 Les frais liés aux mesures s’imposant suite à des indications fausses ou incomplètes
 incombent à l’auteur de ces indications.
 
-12
-13
-14
-
-8
-
-Nouvelle teneur selon le ch. II 16 de l'annexe à l'O du 23 fév. 2000 sur l'informatique
-dans l'administration fédérale, en vigueur depuis le 1er avril 2000 (RS 172.010.58).
-RS 235.11
-RS 172.010.58
-
-Données agricoles
-
 Art. 21
-
-919.117.71
 
 Entrée en vigueur
 
@@ -565,26 +562,29 @@ La présente ordonnance entre en vigueur le 1er janvier 1999.
 Agriculture
 
 Annexe 1
-
 1
-
-Institutions concernées par le système d’information
-
 DGD
 IVI
 OA
 OCA
 OCBIO
-
+OFAG
+OFEFP
+OFS
+OVC
+OVF
+RFA
+SAAL
 SACL
 SR
 
+Institutions concernées par le système d’information
 Direction générale des douanes
 Institut de virologie et d’immunoprophylaxie
 Office de l’alimentation
 Offices cantonaux de l’agriculture
 Organismes de certification accrédités visés à l’art. 28 de
-l’ordonnance du 22 septembre 1997 sur l’agriculture biologique15
+l’ordonnance du 22 septembre 1997 sur l’agriculture biologique16
 Office fédéral de l’agriculture
 Office fédéral de l’environnement, des forêts et du paysage
 Office fédéral de la statistique
@@ -596,20 +596,10 @@ Services administratifs chargés du contingentement laitier
 Stations fédérales de recherches agronomiques
 
 2
-
-Transmission des données à d’autres systèmes
-
-OFAG
-OFEFP
-OFS
-OVC
-OVF
-RFA
-SAAL
-
 DGD
 FAT
 
+Transmission des données à d’autres systèmes
 Système d’information de la DGD.
 Système d’information de la Station fédérale de recherches en économie et technologie agricoles (FAT).
 Recensements Banque de données concernant les recensements, exploitée par
@@ -622,15 +612,12 @@ l’OFS.
 SMSA
 Stratégie pour le maintien de la sécurité alimentaire: système
 d’information de l’OA.
-
 3
-
-Autorisation d’accès
-
 A
 B
 C
 
+Autorisation d’accès
 Accès direct (lecture, modification, effacement, archivage)
 Notification des modifications par courrier électronique
 Destinataires recevant des données par échange de supports de données (disquettes, bandes magnétiques, cassettes, listes sur papier ou
@@ -641,7 +628,7 @@ ou formulaires) ou par courrier électronique
 
 D
 
-15
+16
 
 10
 
@@ -650,9 +637,6 @@ RS 910.18
 Données agricoles
 
 4
-
-Diverses abréviations
-
 SAU
 SCE
 UGB
@@ -662,6 +646,9 @@ ZI
 ZIE
 ZM
 
+919.117.71
+
+Diverses abréviations
 Surface agricole utile
 Surfaces de compensation écologique
 Unité de gros bétail
@@ -671,13 +658,11 @@ Zone intermédiaire
 Zone intermédiaire élargie
 Zone de montagne
 
-919.117.71
-
 11
 
 12
 
-16
+17
 
 II
 
@@ -851,7 +836,7 @@ OFEFP OVF
 IVI
 OVC
 
-Nouvelle teneur selon le ch. II de l'O du 12 janv. 2000, en vigueur depuis le 1er mars 2000 (RO 2000 646).
+Nouvelle teneur selon le ch. II de l'O du 31 mai 2000, en vigueur depuis le 1er juillet 2000 (RO 2000 1492).
 
 numéro personnel
 nom et adresse de la
@@ -895,8 +880,8 @@ forme d’organisation
 données de base de
 l’exploitation
 zone contiguë d’élevage données portant sur
-région
-l’identification des ex(plaine/montagne)
+région (plaine/
+l’identification des exmontagne)
 ploitations
 orientation de la production
 type d’exploitation
@@ -909,7 +894,7 @@ N°
 
 Contenu et accès aux systèmes d’information, 1re partie
 
-919.117.71
+Agriculture
 
 C,D
 
@@ -987,11 +972,33 @@ C
 C
 C
 
+C
+
+C
+
+C
+
+C
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+C
+
 SAAL DGD OCBIO
 
-Annexe 216
+Annexe 217
 
-Agriculture
+919.117.71
+
+13
 
 V
 
@@ -1002,8 +1009,11 @@ III
 N°
 
 nombre et catégories
+genres d’animaux et
 d’animaux estivés
+durée de l’estivage
 surface des pâturages
+selon questionnaires
 d’estivage
 type d’exploitation des
 surfaces
@@ -1013,30 +1023,23 @@ surfaces
 –
 –
 –
+–
 
 –
 
 surface de l’exploitation
 forêt
 surfaces improductives
+surfaces dont l’affectation principale n’est pas
 
 durée d’estivage
 
 –
 
-Genres d’animaux
-selon questionnaires
-
-Remarques
-
 Recensements OFS
 
 Transmission
 à d’autres systèmes
-
-genres d’animaux et
-durée de l’estivage
-selon questionnaires
 
 DGD
 
@@ -1052,7 +1055,7 @@ FAT
 chèvres
 indiqué que s’il
 autres herbivores
-dépasse de plus de10% SMSA
+dépasse de plus de 10% SMSA
 porcs
 celui qui a été
 volaille de rente
@@ -1061,6 +1064,11 @@ DGD
 autres animaux
 de référence.
 effectif moyen de bétail
+
+Genres d’animaux
+selon questionnaires
+
+Remarques
 
 –
 
@@ -1095,7 +1103,6 @@ Données agricoles
 A
 A
 A
-
 A
 
 A
@@ -1105,6 +1112,8 @@ A
 A
 
 A
+
+A
 A
 A
 A
@@ -1119,6 +1128,7 @@ A
 A
 A
 
+C
 C
 C
 C
@@ -1144,6 +1154,7 @@ C
 
 OFAG SR
 
+C
 C
 C
 C
@@ -1173,6 +1184,7 @@ B,C
 
 OFS
 
+C
 C
 C
 C
@@ -1217,6 +1229,7 @@ C
 
 RFA
 
+C
 C
 C
 C
@@ -1268,6 +1281,7 @@ OVC
 D
 D
 D
+D
 
 D
 
@@ -1294,6 +1308,7 @@ C,D
 
 OCA
 
+C
 C
 C
 C
@@ -1326,7 +1341,6 @@ SACL
 C
 C
 C
-
 C
 
 C
@@ -1336,6 +1350,8 @@ C
 C
 
 C
+
+C
 C
 C
 C
@@ -1348,21 +1364,44 @@ C
 
 C
 C
+C
+
+C
+
+C
+
+C
+
+C
+C
+C
+C
+C
+C
+C
+C
+
 C
 
 SAAL DGD OCBIO
 
-13
-
 919.117.71
 
 14
+
+VI
 
 N°
 
 –
 
 –
+
+–
+
+–
+
+–
 –
 
 –
@@ -1374,8 +1413,6 @@ N°
 –
 
 –
-–
-
 –
 
 Remarques
@@ -1383,7 +1420,16 @@ Remarques
 Transmission
 à d’autres systèmes
 
-surfaces dont l’affectation principale n’est pas
+Nombre d’agriculteurs
+chefs d’exploitation
+Nombre d’agricultrices
+chefs d’exploitation
+(travaux de ménage non
+compris)
+époux et autres
+unités de main-d’œuvre Recensemembres de la famille selon formulaire de
+ments OFS
+
 l’exploitation agricole
 surface agricole utile
 terres ouvertes subdiviRecensesées selon les cultures
@@ -1409,12 +1455,7 @@ l’étranger
 
 Description du contenu
 
-919.117.71
-
-A
-
-A
-A
+Agriculture
 
 A
 
@@ -1428,6 +1469,21 @@ A
 A
 
 A
+
+A
+
+A
+
+A
+
+A
+A
+
+C
+
+C
+
+C
 
 C
 
@@ -1443,8 +1499,6 @@ C
 C
 
 C
-C
-
 C
 
 OFAG SR
@@ -1452,6 +1506,12 @@ OFAG SR
 C
 
 C
+
+C
+
+C
+
+C
 C
 
 C
@@ -1463,8 +1523,6 @@ C
 C
 
 C
-C
-
 C
 
 OFS
@@ -1472,6 +1530,12 @@ OFS
 C
 
 C
+
+C
+
+C
+
+C
 C
 
 C
@@ -1483,11 +1547,15 @@ C
 C
 
 C
-C
-
 C
 
 OA
+
+C
+
+C
+
+C
 
 C
 
@@ -1520,8 +1588,6 @@ C
 C
 C
 
-C
-
 OFEFP OVF
 IVI
 OVC
@@ -1529,6 +1595,12 @@ OVC
 D
 
 D
+
+D
+
+D
+
+D
 D
 
 D
@@ -1540,8 +1612,6 @@ D
 D
 
 D
-D
-
 D
 
 OCA
@@ -1560,8 +1630,6 @@ C
 C
 
 C
-C
-
 C
 
 SACL
@@ -1584,12 +1652,35 @@ C
 
 C
 
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+C
+
 SAAL DGD OCBIO
 
-Agriculture
+919.117.71
+
+15
 
 VII
 
+N°
+
+–
+
+–
+
+–
+–
 –
 –
 
@@ -1598,6 +1689,9 @@ VII
 
 –
 –
+
+–
+–
 –
 
 –
@@ -1605,14 +1699,6 @@ VII
 –
 
 –
-
-–
-
-–
-
-–
-
-VI
 
 Remarques
 
@@ -1632,15 +1718,16 @@ les motifs
 lait commercialisé en kg
 taxe pour dépassement
 du contingent
+numéro du contingent
+statut du contingent
+transfert de contingent
+contingent selon
+décompte
+lait commercialisé en
+vente directe
+composition du lait
+(protéine, matière
 
-agriculteur chef
-d’exploitation
-agricultrice chef
-d’exploitation (travaux
-de ménage non compris)
-époux et autres
-unités de main-d’œuvre Recensemembres de la famille selon formulaire de
-ments OFS
 masculins travaillant
 base et demande de
 FAT
@@ -1659,11 +1746,15 @@ de ménage non compris)
 
 Description du contenu
 
-N°
-
 Données agricoles
 
 A
+
+A
+
+A
+A
+A
 A
 
 A
@@ -1671,12 +1762,9 @@ A
 
 A
 A
-A
 
 A
-
 A
-
 A
 
 A
@@ -1686,6 +1774,12 @@ A
 A
 
 C
+
+C
+
+C
+C
+C
 C
 
 C
@@ -1693,12 +1787,9 @@ C
 
 C
 C
-C
 
 C
-
 C
-
 C
 
 C
@@ -1710,6 +1801,12 @@ C
 OFAG SR
 
 C
+
+C
+
+C
+C
+C
 C
 
 C
@@ -1717,12 +1814,9 @@ C
 
 C
 C
-C
 
 C
-
 C
-
 C
 
 C
@@ -1748,19 +1842,7 @@ C
 
 C
 
-C
-
-C
-
-C
-
 OA
-
-C
-
-C
-
-C
 
 C
 
@@ -1774,11 +1856,9 @@ OFEFP OVF
 IVI
 OVC
 
-D
+C
 
-D
-
-D
+C
 
 D
 
@@ -1787,6 +1867,15 @@ D
 D
 
 OCA
+
+D
+
+D
+
+C
+D
+D
+D
 
 D
 D
@@ -1800,21 +1889,19 @@ D
 
 SACL
 
-SAAL DGD OCBIO
+C
 
-15
+C
+
+C
+
+C
+C
+
+SAAL DGD OCBIO
 
 919.117.71
 
-–
-
-–
-
-–
-
-–
-–
-–
 –
 
 16
@@ -1825,7 +1912,18 @@ SCE donnant droit à la contribution:
 –
 prairies extensives, subdivisées selon les différentes catégories
 –
-surfaces à litière, subdi-
+surfaces à litière, subdivisées selon les différentes catégories
+–
+haies et bosquets champêtres, subdivisés selon
+les différentes catégories
+–
+prairies peu intensives,
+subdivisées selon les
+différentes catégories
+–
+jachères florales
+–
+jachères tournantes
 
 –
 
@@ -1846,15 +1944,6 @@ réduction pour dépassement des limites
 de revenu et de fortune
 montant versé
 
-numéro du contingent
-statut du contingent
-transfert de contingent
-contingent selon
-décompte
-lait commercialisé en
-vente directe
-composition du lait
-(protéine, matière
 grasse)
 statut s’agissant de
 l’ensilage
@@ -1865,7 +1954,7 @@ VIII –
 
 N°
 
-919.117.71
+Agriculture
 
 FAT
 
@@ -1874,7 +1963,15 @@ Transmission
 
 C
 C
+C
+C
+C
+C
 
+A
+A
+A
+A
 A
 
 C
@@ -1887,15 +1984,6 @@ C
 
 C
 
-C
-
-C
-
-C
-C
-C
-C
-
 A
 
 A
@@ -1906,21 +1994,11 @@ A
 
 A
 
-A
-
-A
-
-A
-
-A
-A
-A
 A
 
 OFAG SR
 
 C
-
 C
 
 C
@@ -1938,8 +2016,7 @@ C
 C
 
 C
-C
-C
+
 C
 
 OFS
@@ -1947,6 +2024,13 @@ OFS
 OA
 
 RFA
+
+C
+C
+
+C
+
+C
 
 C
 
@@ -1957,7 +2041,6 @@ IVI
 OVC
 
 D
-
 D
 
 D
@@ -1968,28 +2051,36 @@ D
 
 D
 
-C
+D
 
-C
+D
+
+D
+
+D
 
 OCA
 
 D
 
-D
-
-D
+SACL
 
 C
-D
-D
-D
+C
 
-SACL
+C
+
+C
+
+C
+
+C
 
 SAAL DGD OCBIO
 
-Agriculture
+919.117.71
+
+17
 
 N°
 
@@ -2016,24 +2107,22 @@ adaptés au site (1 arbre
 haies et bosquets champêtres
 –
 fossés humides, mares,
+étangs
+–
+surfaces rudérales, tas
+d’épierrage et affleurements rocheux
+–
+murs de pierres sèches
+–
+chemins naturels non
+stabilisés
+–
+surfaces viticoles à haute
+diversité biologique
+–
+autres surfaces de compensation écologique
 
 –
-
-–
-–
-
-–
-
-–
-
-visées selon les différentes catégories
-haies et bosquets champêtres, subdivisés selon
-les différentes catégories
-prairies peu intensives,
-subdivisées selon les
-différentes catégories
-jachères florales
-jachères tournantes
 
 Description du contenu
 
@@ -2047,23 +2136,19 @@ Transmission
 C
 C
 C
+C
+C
+C
+C
+C
 
 A
 A
-
-C
-
 A
-
-C
-
 A
-
-C
-
-C
-C
-C
+A
+A
+A
 
 C
 
@@ -2071,10 +2156,17 @@ A
 
 C
 
+A
+
+C
+
+C
 C
 C
 
 C
+
+A
 
 C
 
@@ -2085,20 +2177,6 @@ A
 A
 
 C
-
-C
-C
-
-C
-
-C
-
-A
-
-A
-A
-
-A
 
 A
 
@@ -2113,9 +2191,6 @@ C
 C
 
 C
-
-C
-C
 C
 
 C
@@ -2125,6 +2200,11 @@ C
 C
 
 C
+
+C
+C
+C
+
 C
 
 C
@@ -2140,9 +2220,6 @@ D
 D
 
 D
-
-D
-D
 D
 
 D
@@ -2152,6 +2229,11 @@ D
 D
 
 D
+
+D
+D
+D
+
 D
 
 D
@@ -2162,9 +2244,32 @@ OCA
 
 SACL
 
-SAAL DGD OCBIO
+C
 
-17
+C
+
+C
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+C
+C
+
+C
+
+C
+
+C
+
+SAAL DGD OCBIO
 
 919.117.71
 
@@ -2187,11 +2292,15 @@ XI
 –
 
 –
-–
-
-–
 
 Remarques
+
+nombre de porcs donnant droit à la contribution, en UGB
+nombre de volailles
+donnant droit à la contribution, en UGB
+contribution totale pour
+les systèmes de stabulation particulièrement
+respectueux des animaux
 
 nombre de bovins de
 rente donnant droit à la
@@ -2211,15 +2320,6 @@ la culture biologique
 versement des contributions écologiques
 (culture biologique)
 
-étangs
-surfaces rudérales, tas
-d’épierrage et affleurements rocheux
-murs de pierres sèches
-chemins naturels non
-stabilisés
-surfaces viticoles à haute
-diversité biologique
-autres surfaces de compensation écologique
 compensation écologique, surface totale ne
 donnant pas droit à la
 contribution (II)
@@ -2231,7 +2331,9 @@ X
 
 N°
 
-919.117.71
+Agriculture
+
+FAT
 
 FAT
 
@@ -2253,9 +2355,12 @@ A
 A
 
 A
-A
 
-A
+C
+
+C
+
+C
 
 C
 
@@ -2282,9 +2387,6 @@ C
 C
 
 C
-C
-
-C
 
 OFS
 
@@ -2300,11 +2402,6 @@ C
 
 C
 
-C
-
-C
-
-C
 C
 
 C
@@ -2328,21 +2425,28 @@ D
 D
 
 D
-D
-
-D
 
 OCA
 
 SACL
 
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
 SAAL DGD OCBIO
 
-Agriculture
-
-XII
-
-N°
+919.117.71
 
 –
 
@@ -2355,6 +2459,8 @@ N°
 –
 
 –
+
+19
 
 –
 
@@ -2364,22 +2470,22 @@ N°
 
 Remarques
 
-montant versé total
-
-FAT
+Montant total des con- FAT
+tributions écologiques
 
 Transmission
 à d’autres systèmes
 
-Montant total des con- FAT
-tributions écologiques
+nombre d’UGBFG
+nombre d’UGBFG donnant droit aux contributions, selon les différentes catégories
+nombre d’UGBFG
+données relatives au
+selon la limite d’octroi versement de contribunombre d’UGBFG esti- tions pour herbivores FAT
+vées
+contingent laitier
 
-nombre de porcs donnant droit à la contribution, en UGB
-nombre de volailles
-donnant droit à la contribution, en UGB
-contribution totale pour
-les systèmes de stabulation particulièrement
-respectueux des animaux
+montant versé total
+
 nombre de bovins de
 rente donnant droit à la
 contribution, en UGB
@@ -2397,6 +2503,13 @@ plein air
 
 Description du contenu
 
+XIII –
+–
+
+XII
+
+N°
+
 Données agricoles
 
 A
@@ -2406,6 +2519,9 @@ A
 A
 
 A
+A
+
+A
 
 A
 
@@ -2421,6 +2537,9 @@ C
 
 C
 
+C
+
+C
 C
 
 C
@@ -2441,6 +2560,9 @@ C
 
 C
 
+C
+
+C
 C
 
 C
@@ -2468,6 +2590,11 @@ C
 C
 
 C
+C
+
+C
+
+C
 
 C
 
@@ -2481,6 +2608,9 @@ D
 
 D
 
+D
+
+D
 D
 
 D
@@ -2499,11 +2629,21 @@ OCA
 
 SACL
 
+C
+
+C
+
+C
+
+C
+
 SAAL DGD OCBIO
 
-19
-
 919.117.71
+
+–
+
+–
 
 20
 
@@ -2517,14 +2657,6 @@ XV
 
 –
 
-XIV –
-–
-
-–
-
-–
-–
-
 –
 
 –
@@ -2535,7 +2667,15 @@ Transmission
 à d’autres systèmes
 
 cultures des champs en
-pente, selon les diffé-
+pente, selon les différentes catégories
+cultures des champs en
+forte pente, selon les
+différentes catégories
+vignobles en forte pente données relatives au
+(30 à 50 %) selon les
+versement des contridifférentes catégories
+butions pour les cultures des champs et les
+vignobles en pente
 
 nombre d’UGBFG
 nombre d’UGBFG don- données relatives au
@@ -2548,25 +2688,17 @@ conditions de producréduction pour dépasse- tion difficiles
 ment des limites de revenu et de fortune
 montant versé des contributions
 
-montant versé des contributions
-
-nombre d’UGBFG
-nombre d’UGBFG donnant droit aux contributions, selon les différentes catégories
-nombre d’UGBFG
-données relatives au
-selon la limite d’octroi versement de contribunombre d’UGBFG esti- tions pour herbivores FAT
-vées
-contingent laitier
 réduction pour dépassement des limites de revenu et de fortune
+montant versé des contributions
 
 Description du contenu
 
-XIII –
+XIV –
 –
 
 N°
 
-919.117.71
+Agriculture
 
 A
 
@@ -2577,7 +2709,6 @@ A
 A
 
 A
-A
 
 A
 
@@ -2586,9 +2717,6 @@ A
 
 A
 
-A
-
-A
 A
 
 C
@@ -2600,7 +2728,6 @@ C
 C
 
 C
-C
 
 C
 
@@ -2609,9 +2736,6 @@ C
 
 C
 
-C
-
-C
 C
 
 OFAG SR
@@ -2625,7 +2749,6 @@ C
 C
 
 C
-C
 
 C
 
@@ -2634,9 +2757,6 @@ C
 
 C
 
-C
-
-C
 C
 
 OFS
@@ -2644,11 +2764,6 @@ OFS
 OA
 
 RFA
-
-C
-
-C
-C
 
 C
 
@@ -2672,7 +2787,6 @@ D
 D
 
 D
-D
 
 D
 
@@ -2681,9 +2795,6 @@ D
 
 D
 
-D
-
-D
 D
 
 OCA
@@ -2692,7 +2803,7 @@ SACL
 
 SAAL DGD OCBIO
 
-Agriculture
+919.117.71
 
 –
 
@@ -2704,30 +2815,11 @@ Agriculture
 
 –
 
-–
-
-–
-
-Remarques
-
-Transmission
-à d’autres systèmes
-
-rentes catégories
-cultures des champs en
-forte pente, selon les
-différentes catégories
-vignobles en forte pente données relatives au
-(30 à 50%) selon les
-versement des contridifférentes catégories
-butions pour les cultures des champs et les
-vignobles en pente
 vignobles en forte pente
-FAT
-(50% et davantage),
+(50 % et davantage),
 selon les différentes catégories
 vignobles en terrasse (à
-partir de 30%), selon les
+partir de 30 %), selon les
 différentes catégories
 réduction pour dépassement des limites de revenu et de fortune
 montant versé pour les
@@ -2738,6 +2830,8 @@ vignobles en pente
 
 Description du contenu
 
+21
+
 XVI Exploitations de pâturages
 communautaires
 –
@@ -2745,36 +2839,46 @@ nombre de vaches, chèvres et brebis laitières
 –
 autres bovins, équidés
 –
-autres moutons et chè-
+autres moutons et chèvres
+–
+vaches traites dans
+l’exploitation d’estivage
+et de pâturage
+–
+vaches sur les pâturages
+communautaires attenants
 
 N°
 
 Données agricoles
 
-C
-C
-C
+Remarques
 
-A
-A
+FAT
 
-C
+Transmission
+à d’autres systèmes
 
 C
-
 C
-
 C
-
 C
-
-C
-
 C
 
 A
-
 A
+A
+A
+
+C
+
+C
+
+C
+
+C
+
+C
 
 A
 
@@ -2791,10 +2895,10 @@ A
 OFAG SR
 
 C
-C
 
 C
 
+C
 C
 
 C
@@ -2816,10 +2920,10 @@ OA
 RFA
 
 C
-C
 
 C
 
+C
 C
 
 C
@@ -2833,10 +2937,10 @@ IVI
 OVC
 
 D
-D
 
 D
 
+D
 D
 
 D
@@ -2855,33 +2959,36 @@ OCA
 
 SACL
 
-SAAL DGD OCBIO
+C
 
-21
+C
+
+C
+C
+
+C
+
+SAAL DGD OCBIO
 
 919.117.71
 
+–
+
+–
+–
+
+–
+
+–
+
+–
+–
+
+–
+
+–
+
 22
-
-N°
-
-–
-
-–
-–
-
-–
-
-–
-
-–
-–
-
-–
-
-–
-
-–
 
 –
 
@@ -2890,12 +2997,14 @@ Remarques
 Transmission
 à d’autres systèmes
 
-vres
-vaches traites dans
-l’exploitation d’estivage
-et de pâturage
-vaches sur les pâturages
-communautaires attenants
+surfaces affectées au
+colza, au soja, au tournesol et au chanvre
+(oléagineux)
+surfaces affectées aux
+féveroles et aux pois
+protéagineux fourragers
+(légumineuses à graines)
+
 taureaux d’élevage de
 plus d’un an et vaches
 allaitantes, nourricières
@@ -2919,19 +3028,11 @@ montant versé
 
 Description du contenu
 
-919.117.71
+XVII –
 
-A
+N°
 
-A
-A
-
-A
-
-A
-
-A
-A
+Agriculture
 
 A
 
@@ -2940,6 +3041,22 @@ A
 A
 
 A
+A
+
+A
+
+A
+
+A
+A
+
+A
+
+A
+
+C
+
+C
 
 C
 
@@ -2951,10 +3068,6 @@ C
 C
 
 C
-C
-
-C
-
 C
 
 C
@@ -2966,6 +3079,10 @@ OFAG SR
 C
 
 C
+
+C
+
+C
 C
 
 C
@@ -2973,10 +3090,6 @@ C
 C
 
 C
-C
-
-C
-
 C
 
 C
@@ -2996,10 +3109,10 @@ C
 C
 
 C
-C
 
 C
 
+C
 C
 
 C
@@ -3013,6 +3126,10 @@ OVC
 D
 
 D
+
+D
+
+D
 D
 
 D
@@ -3020,10 +3137,6 @@ D
 D
 
 D
-D
-
-D
-
 D
 
 D
@@ -3034,9 +3147,22 @@ OCA
 
 SACL
 
+C
+
+C
+
+C
+
+C
+C
+
+C
+
+C
+
 SAAL DGD OCBIO
 
-Agriculture
+919.117.71
 
 –
 
@@ -3052,19 +3178,38 @@ Agriculture
 
 –
 
+–
+
+23
+
+–
 –
 
 –
 
 Remarques
 
-surfaces affectées au
-colza, au soja, au tournesol et au chanvre
-(oléagineux)
-surfaces affectées aux
-féveroles et aux pois
-protéagineux fourragers
-(légumineuses à graines)
+FAT
+
+Transmission
+à d’autres systèmes
+
+effectifs cultures fruitiè- données du recensement Recenseres (nombre d’arbres,
+annuel des cultures
+ments OFS
+surfaces)
+fruitières en Suisse
+échantillon rendement rendement et utilisation
+par variété
+des cultures de pommes
+et de poires en Suisse
+échantillon utilisation
+échantillon charge et
+évaluation du rendement
+calibre des fruits
+des cultures de pommes
+et de poires en Suisse
+
 surfaces affectées aux données relatives au
 plantes à fibres sauf
 versement des contrichanvre, subdivisées
@@ -3090,17 +3235,13 @@ contributions à la culture
 
 Description du contenu
 
-XVII –
+XVIII –
 
 N°
 
 Données agricoles
 
-FAT
-
-Transmission
-à d’autres systèmes
-
+A
 A
 
 A
@@ -3121,7 +3262,7 @@ A
 
 A
 
-C
+A
 
 C
 
@@ -3161,8 +3302,6 @@ C
 
 C
 
-C
-
 OFS
 
 OA
@@ -3173,17 +3312,11 @@ C
 
 C
 
-C
-
-C
-
 OFEFP OVF
 IVI
 OVC
 
-D
-
-D
+D, C
 
 D
 
@@ -3207,17 +3340,26 @@ SACL
 
 SAAL DGD OCBIO
 
-23
-
 919.117.71
+
+Description du contenu
+
+frais d’investissement
+totaux
+dépenses donnant droit
+au subside
+
+aide aux exploitations
+paysannes
+
+–
+
+XXI –
 
 24
 
-XX
-
-–
-
-–
+description technique
+du genre d’amélioration
 
 –
 
@@ -3226,11 +3368,13 @@ des fins statistiques et
 au versement des contributions pour la mise
 en valeur des fruits
 
-description technique
-du genre d’amélioration
+Remarques
+
+données relatives à
+l’aide aux exploitations
 
 données relatives au
-versement des contributions pour les amélio-
+versement des contributions pour les améliorations structurelles
 
 entrées, transformation,
 sorties et stocks de produits de pommes et de
@@ -3241,114 +3385,24 @@ produits de fruits
 l’approvisionnement en
 produits alimentaires
 
+–
+
+XX
+
+–
+
+–
+
 XIX Comptabilité relative aux
 fruits à pépins
 –
 provenance, transformation et sorties de
 pommes et de poires
 
-–
-–
-
-–
-
-Remarques
-
-Transmission
-à d’autres systèmes
-
-effectifs cultures fruitiè- données du recensement Recenseres (nombre d’arbres,
-annuel des cultures
-ments OFS
-surfaces)
-fruitières en Suisse
-échantillon rendement rendement et utilisation
-par variété
-des cultures de pommes
-et de poires en Suisse
-échantillon utilisation
-échantillon charge et
-évaluation du rendecalibre des fruits
-ment des cultures de
-pommes et de poires en
-Suisse
-
-Description du contenu
-
-XVIII –
-
 N°
-
-919.117.71
-
-C,D
-
-A
-
-A
-
-A
-A
-
-A
-
-A
-
-C
-
-OFAG SR
-
-C
-
-OFS
-
-C
-
-OA
-
-RFA
-
-OFEFP OVF
-IVI
-OVC
-
-D, C
-
-OCA
-
-SACL
-
-SAAL DGD OCBIO
 
 Agriculture
 
-aide aux exploitations
-paysannes
-
-XXI –
-
-–
-
-frais d’investissement
-totaux
-dépenses donnant droit
-au subside
-
-Description du contenu
-
-–
-
-N°
-
-Données agricoles
-
-données relatives à
-l’aide aux exploitations
-
-rations structurelles
-
-Remarques
-
 Transmission
 à d’autres systèmes
 
@@ -3358,9 +3412,17 @@ C,D
 
 C,D
 
+C,D
+
+A
+
+A
+
 OFAG SR
 
 OFS
+
+C
 
 OA
 
@@ -3376,11 +3438,9 @@ SACL
 
 SAAL DGD OCBIO
 
-25
-
 919.117.71
 
-26
+25
 
 III
 
@@ -3411,7 +3471,7 @@ entrée de matières pre- SMSA
 mières
 –
 quantité achetée
-supplément de non-ensilage
+supplément de nonensilage
 – dont centrifugé
 
 –
@@ -3454,10 +3514,6 @@ Description du contenu
 
 N°
 
-Contenu et accès aux systèmes d’information, 2e partie
-
-919.117.71
-
 C
 C
 
@@ -3504,6 +3560,10 @@ C
 C
 
 OFAG SR
+
+Contenu et accès aux systèmes d’information, 2e partie
+
+Données agricoles
 
 C
 
@@ -3578,7 +3638,9 @@ O
 
 Annexe 3
 
-Agriculture
+919.117.71
+
+26
 
 IV
 
@@ -3599,6 +3661,9 @@ quantité de lait bactofugé et transformé en
 fromage
 –
 quantité de lait centrifugé et transformé en
+fromage
+–
+quantité de lait traité
 
 – crème produite
 – lait écrémé produit
@@ -3629,7 +3694,7 @@ poudre de lait écrémé
 
 Description du contenu
 
-Données agricoles
+Agriculture
 
 Transmission
 à d’autres systèmes
@@ -3641,7 +3706,9 @@ fromage
 Remarques
 
 C
+C
 
+C
 C
 
 C
@@ -3694,6 +3761,8 @@ OFAG SR
 C
 
 C
+
+C
 C
 C
 C
@@ -3729,6 +3798,8 @@ SACL
 D
 
 D
+
+D
 D
 D
 D
@@ -3754,14 +3825,24 @@ SAAL DGD
 OCBI
 O
 
-27
-
 919.117.71
 
-28
+27
 
-fromage
-quantité de lait traité
+V
+
+N°
+
+–
+–
+
+lait
+crème
+
+Fabrication de glaces
+Matières premières et
+produits semi-finis utilisés
+
 selon d’autres procédés
 et transformé en fromage
 Matières premières issues
@@ -3795,11 +3876,20 @@ teneur en matière sèche
 date de la production
 Montant de l’aide versée
 
-–
+Description du contenu
+
+Données agricoles
 
 Transmission
 à d’autres systèmes
 
+aide pour la matière
+SMSA
+grasse du lait contenue
+dans les glaces
+
+Remarques
+
 C
 
 C
@@ -3807,19 +3897,7 @@ C
 C
 C
 C
-C
 
-C
-C
-C
-C
-C
-
-C
-C
-C
-C
-C
 C
 
 C
@@ -3829,14 +3907,35 @@ C
 C
 D
 
+C
+C
+
+C
+
+C
+
+C
+C
+
+C
+C
+C
+C
+
 OFS
 
+C
+C
+C
 C
 
 OFAG SR
 
 C
 C
+
+C
+C
 C
 C
 C
@@ -3848,8 +3947,6 @@ C
 C
 C
 C
-C
-
 C
 
 OA
@@ -3866,6 +3963,9 @@ SACL
 
 D
 D
+
+D
+D
 D
 D
 D
@@ -3877,8 +3977,6 @@ D
 D
 D
 D
-D
-
 D
 
 SAAL DGD
@@ -3886,41 +3984,45 @@ SAAL DGD
 OCBI
 O
 
-Remarques
-
-N°
-
-Description du contenu
-
-Agriculture
-
 919.117.71
 
-Fabrication de glaces
-Matières premières et
-produits semi-finis utilisés
-
-V
-
-Transmission
-à d’autres systèmes
+28
 
 Fabrication de conserves de
 lait
 Matières premières et
+aides pour l’utilisation SMSA
 produits semi-finis utilisés
+de certaines matières
 –
 lait
+premières
 –
 lait écrémé
-
-VII
+–
+babeurre
+–
+petit-lait
+–
+crème
+–
+poudre de lait écrémé
+–
+poudre de lait entier
+Produits fabriqués
+–
+Produits
+–
+teneur en matière grasse
 
 SMSA
 
-aides pour l’utilisation SMSA
-de certaines matières
-premières
+Transmission
+à d’autres systèmes
+
+VII
+
+Remarques
 
 Fabrication de beurre
 Matières premières et
@@ -3939,19 +4041,6 @@ recette
 teneur en matière grasse
 Montant de l’aide versée
 
-aide pour la matière
-SMSA
-grasse du lait contenue
-dans les glaces
-
-Remarques
-
-VI
-
-–
-lait
-–
-crème
 –
 beurre
 Produits fabriqués
@@ -3967,9 +4056,21 @@ Montant de l’aide versée
 
 Description du contenu
 
+VI
+
 N°
 
-Données agricoles
+Agriculture
+
+C
+C
+C
+C
+C
+C
+C
+C
+C
 
 C
 C
@@ -3985,6 +4086,11 @@ D
 
 C
 C
+C
+C
+C
+C
+C
 
 C
 C
@@ -4003,14 +4109,10 @@ D
 C
 C
 
-C
-C
 C
 
 OFS
 
-C
-C
 C
 
 OFAG SR
@@ -4019,6 +4121,14 @@ C
 C
 
 C
+C
+C
+C
+C
+C
+C
+
+C
 
 C
 
@@ -4030,8 +4140,6 @@ C
 C
 C
 
-C
-C
 C
 
 OA
@@ -4052,6 +4160,14 @@ D
 D
 D
 D
+D
+D
+D
+D
+
+D
+D
+D
 
 D
 D
@@ -4061,8 +4177,6 @@ D
 D
 D
 
-D
-D
 D
 
 SAAL DGD
@@ -4070,21 +4184,34 @@ SAAL DGD
 OCBI
 O
 
-29
-
 919.117.71
 
-30
+teneur en protéines
+recette
+quantité fabriquée par
+produit
+Montant de l’aide versée
 
-C
-C
-C
-C
-C
-C
-C
+–
+–
+–
 
-SMSA
+Description du contenu
+
+29
+
+IX
+
+Remarques
+
+Exportation de lait et de produits laitiers
+–
+Date de la déclaration Aides à l’exportation
+d’exportation délivrée
+par l’autorité douanière
+suisse
+–
+Numéro de la déclaration d’exportation
 
 VIII Production de lait et fabrication de produits laitiers frais
 Matières premières et produits
@@ -4103,12 +4230,34 @@ babeurre
 poudre de lait écrémé
 –
 poudre de lait entier
+Produits fabriqués
+–
+produits
+–
+teneur en matière grasse
+–
+teneur en protéines
+–
+recette
+–
+quantité fabriquée par
+produit
+
+N°
+
+Données agricoles
+
+DGD
+
+SMSA
+
+Transmission
+à d’autres systèmes
+
 C
+
 C
-C
-C
-C
-C
+
 C
 
 C
@@ -4122,10 +4271,17 @@ C
 C
 C
 C
-D
+
+C
 
 C
 C
+C
+C
+C
+C
+C
+
 C
 C
 C
@@ -4137,35 +4293,22 @@ C
 C
 C
 C
+C
+C
+
+D
+
+C
+C
+C
 
 OFAG SR
 
-–
-babeurre
-–
-petit-lait
-–
-crème
-–
-poudre de lait écrémé
-–
-poudre de lait entier
-Produits fabriqués
-–
-Produits
-–
-teneur en matière grasse
-–
-teneur en protéines
-–
-recette
-–
-quantité fabriquée par
-produit
-Montant de l’aide versée
+C
 
-Transmission
-à d’autres systèmes
+C
+C
+C
 
 C
 C
@@ -4177,14 +4320,6 @@ C
 
 C
 
-C
-C
-C
-
-C
-C
-C
-C
 C
 
 OA
@@ -4200,11 +4335,7 @@ OCA
 SACL
 
 D
-D
-D
-D
-D
-D
+
 D
 
 D
@@ -4218,37 +4349,42 @@ D
 D
 D
 D
+D
+D
+
+D
+D
+D
+
+C
+
+C
 
 SAAL DGD
 
 OCBI
 O
 
-Remarques
-
-N°
-
-Description du contenu
-
-Agriculture
-
 919.117.71
 
-IX
+30
+
+X
 
 N°
 
-Remarques
+Ordonnance sur l’agriculture
+biologique
+–
+nom et adresse de
+l’entreprise
+–
+type d’activité et de produits
+–
+ensemble des parcelles,
+date de la dernière utilisation de moyens non
+autorisés
 
-Exportation de lait et de produits laitiers
-–
-Date de la déclaration Aides à l’exportation
-d’exportation délivrée
-par l’autorité douanière
-suisse
-–
-Numéro de la déclaration d’exportation
-–
 Destination (pays
 d’importation)
 –
@@ -4267,199 +4403,101 @@ exporté
 équivalents lipido-protéiques exportés
 Montant de l’aide versée
 
-Produits fabriqués
 –
-produits
-–
-teneur en matière grasse
-–
-teneur en protéines
-–
-recette
-–
-quantité fabriquée par
-produit
 
 Description du contenu
 
-Données agricoles
-
-DGD
-
-Transmission
-à d’autres systèmes
-
-C
-C
-C
-C
-C
-C
-C
-C
-C
-
-C
-C
-C
-C
-C
-C
-C
-C
-C
-D
-
-C
-
-C
-C
-C
-C
-C
-
-OFS
-
-C
-
-C
-C
-C
-C
-C
-
-OFAG SR
-
-C
-
-C
-C
-C
-C
-
-C
-
-C
-C
-C
-
-OA
-
-RFA
-
-OFEFP OVF
-IVI
-OVC
-
-OCA
-
-SACL
-
-D
-
-D
-D
-D
-D
-D
-
-D
-
-D
-
-D
-
-D
-
-D
-D
-D
-D
-D
-
-C
-
-C
-C
-C
-C
-C
-
-C
-
-C
-
-C
-
-C
-
-SAAL DGD
-
-OCBI
-O
-
-31
-
-919.117.71
-
-32
-
-D
-
-SAAL DGD
-
-C
-
-SACL
-
-D
-
-OCA
-
-C
-
-OFEFP OVF
-IVI
-OVC
-
-D
-
-RFA
-
-C
-
-OA
-
-Ordonnance sur l’agriculture
-biologique
-–
-nom et adresse de
-l’entreprise
-–
-type d’activité et de produits
-–
-ensemble des parcelles,
-date de la dernière utilisation de moyens non
-autorisés
-
-OFS
-
-X
-
-OFAG SR
-
-OCBI
-O
-
-Transmission
-à d’autres systèmes
-
-Description du contenu
-
-N°
+Agriculture
 
 Remarques
 
-Agriculture
+Transmission
+à d’autres systèmes
+
+C
+C
+C
+C
+C
+C
+C
+
+C
+C
+C
+C
+C
+C
+C
+
+D
+
+D
+D
+D
+D
+D
+
+D
+
+D
+
+C
+
+C
+C
+C
+C
+C
+
+C
+
+C
+
+SAAL DGD
+
+OCBI
+O
+
+D
+
+SACL
+
+C
+
+OCA
+
+D
+
+OFEFP OVF
+IVI
+OVC
+
+C
+
+RFA
+
+D
+
+C
+
+C
+C
+C
+C
+
+OA
+
+C
+
+D
+
+C
+
+OFS
+
+C
+
+OFAG SR
 
 919.117.71

@@ -4,8 +4,8 @@ sr: "919.117.71"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/70"
 title: "Verordnung vom 7. Dezember 1998 über die Erhebung und Bearbeitung von landwirtschaftlichen Daten (Landwirtschaftliche Datenverordnung)"
 lang: "de"
-version: "2000-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/70/20000401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-70-20000401-de-pdf-a.pdf"
+version: "2000-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/70/20000701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-70-20000701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,10 +16,11 @@ von landwirtschaftlichen Daten
 919.117.71
 
 (Landwirtschaftliche Datenverordnung)
-vom 7. Dezember 1998 (Stand am 16. Mai 2000)
+vom 7. Dezember 1998 (Stand am 20. Juni 2000)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 177 Absatz 1 und 185 Absätze 2 und 3 des Landwirtschaftsgesetzes1
+gestützt auf die Artikel 177 Absatz 1 und 185 Absätze 2 und 3
+des Landwirtschaftsgesetzes1
 sowie Artikel 25 des Bundesstatistikgesetzes vom 9. Oktober 19922,
 verordnet:
 
@@ -477,27 +478,34 @@ j. 12 an die kantonalen Landwirtschaftsämter: Daten zur Betriebsidentifikation,
 zur Personenidentifikation und zur Milchkontingentierung (Anhang 2,
 Teil 1, Nummern I, II und VII) für den Vollzug der Direktzahlungen sowie
 Daten zum Bestand Obstkulturen (Anhang 2, Teil 1, Nummer XVIII) für
-den Vollzug obstwirtschaftlicher Massnahmen.
-2 Das
-
-Bundesamt für Umwelt, Wald und Landschaft sowie die eidgenössischen
-landwirtschaftlichen Forschungsanstalten dürfen die Daten nur für nicht personenbezogene Zwecke verwenden.
-
-10
+den Vollzug obstwirtschaftlicher Massnahmen;
+k.13 an die ZSBIO: Daten zur Betriebsidentifikation, zur Personenidentifikation,
+zum Tierbestand, zu den Anbauflächen, zur Milchkontingentierung, zu den
+Öko-Ausgleichsflächen, zur Auszahlung von Öko-Beiträgen und Sömmer10
 11
 12
+13
 
 Fassung gemäss Ziff. I der V vom 12. Januar 2000, in Kraft seit 1. März 2000
 (AS 2000 646).
 SR 836.1
 Eingefügt durch Ziff. I der V vom 12. Januar 2000, in Kraft seit 1. März 2000
 (AS 2000 646).
+Eingefügt durch Ziff. I der V vom 31. Mai 2000, in Kraft seit 1. Juli 2000 (AS 2000
+1492).
 
 7
 
 919.117.71
 
 Landwirtschaft
+
+ungbeiträgen (Anhang 2, Teil 1, Nummern I–V, VII, IX, XI und XVI) für
+den Vollzug der Kontrolle von Bio-Betrieben.
+2 Das
+
+Bundesamt für Umwelt, Wald und Landschaft sowie die eidgenössischen
+landwirtschaftlichen Forschungsanstalten dürfen die Daten nur für nicht personenbezogene Zwecke verwenden.
 
 3 Die Datenempfänger nach Absatz 1 sind in ihrem Aufgabenbereich für den Daten-
 
@@ -523,13 +531,13 @@ Berichtigung falscher Daten
 
 Unrichtige Daten sind von den zuständigen Erhebungs- oder Bundesorganen zu
 berichtigen.
-Art. 1913
+Art. 1914
 
 Datensicherheit
 
 Für die Datensicherheit gelten die Bestimmungen der Verordnung vom 14. Juni
-199314 zum Bundesgesetz über den Datenschutz und des Abschnitts über die
-Informatiksicherheit in der Bundesinformatikverordnung vom 23. Februar 200015.
+199315 zum Bundesgesetz über den Datenschutz und des Abschnitts über die
+Informatiksicherheit in der Bundesinformatikverordnung vom 23. Februar 200016.
 
 5. Kapitel: Schlussbestimmungen
 Art. 20
@@ -540,18 +548,10 @@ Vollzug
 
 beauftragt sind.
 2 Es beaufsichtigt die Erhebungsorgane.
-3 Kosten für Massnahmen, welche infolge falscher oder fehlender Angaben anfallen,
-gehen zu Lasten der Verursacher.
 
-Art. 21
-
-Inkrafttreten
-
-Diese Verordnung tritt am 1. Januar 1999 in Kraft.
-
-13
 14
 15
+16
 
 8
 
@@ -563,6 +563,21 @@ SR 172.010.58
 Landwirtschaftliche Datenverordnung
 
 919.117.71
+
+3 Kosten für Massnahmen, welche infolge falscher oder fehlender Angaben anfallen,
+gehen zu Lasten der Verursacher.
+
+Art. 21
+
+Inkrafttreten
+
+Diese Verordnung tritt am 1. Januar 1999 in Kraft.
+
+9
+
+919.117.71
+
+Landwirtschaft
 
 Anhang 1
 
@@ -598,7 +613,7 @@ Institut für Viruskrankheiten und Immunprophylaxe
 Kantonale Landwirtschaftsämter
 Kantonale Veterinärämter
 Oberzolldirektion
-akkreditierte Zertifizierungsstellen nach Artikel 28 der BioVerordnung vom 22. September 199716
+akkreditierte Zertifizierungsstellen nach Artikel 28 der BioVerordnung vom 22. September 199717
 
 2
 
@@ -644,15 +659,15 @@ C
 Datenempfänger: Beschaffung der Daten mittels Datenträgertausch
 (Floppydisks, Magnetbänder, Kassetten, Papierlisten oder Formulare) oder elektronischem Mailing
 
-16
+17
+
+10
 
 SR 910.18
 
-9
+Landwirtschaftliche Datenverordnung
 
 919.117.71
-
-Landwirtschaft
 
 D
 
@@ -679,11 +694,11 @@ Hügelzone
 Landwirtschaftliche Nutzfläche
 Übergangszone
 
-10
-
 11
 
-17
+12
+
+18
 
 II
 
@@ -697,8 +712,6 @@ Rechtsform
 Funktion
 
 Personenidentifikation
-
-BLW
 
 A
 
@@ -729,8 +742,8 @@ A
 BUR-AGR A
 A
 
-Weitergabe
-an andere
+Weitergabe an BLW
+andere
 Systeme
 
 C
@@ -774,7 +787,7 @@ B, C
 
 BFS
 
-Fassung gemäss Ziff. II der V vom 12. Jan. 2000, in Kraft seit 1. März 2000 (AS 2000 646).
+Fassung gemäss Ziff. II der V vom 31. Mai 2000, in Kraft seit 1. Juli 2000 (AS 2000 1492).
 
 –
 –
@@ -824,7 +837,7 @@ Nr.
 
 Inhalt und Zugriff auf die Informationssysteme, Teil 1
 
-Landwirtschaftliche Datenverordnung
+Landwirtschaft
 
 C
 
@@ -958,24 +971,45 @@ BVET KLA
 IVI
 KVA
 
+C
+C
+
+C
+
+C
+C
+C
+C
+
+C
+
+C
+
+C
+C
+
 ZSBIO
 
-Anhang 217
+Anhang 218
 
 919.117.71
 
-12
+13
 
 V
 
 IV
 
+Tierkategorien gemäss
+Fragebogen
+
+Bemerkungen
+
 Anzahl und Kategorien der Tierkategorien und
 gesömmerten Tiere
 Sömmerungsdauer
 Fläche Sömmerungsweiden gemäss Fragebogen
-Bewirtschaftungsart
-Flächen
+Bewirtschaftungsart Flächen
 
 –
 
@@ -1003,13 +1037,11 @@ Nutzungsart
 Sömmerungsdauer
 
 –
+
+–
 –
 
 BFSZählungen
-
-Weitergabe
-an andere
-Systeme
 
 BFSZählungen
 FAT
@@ -1018,6 +1050,39 @@ ESSA
 OZD
 
 BFSZählungen
+
+A
+
+A
+
+A
+
+A
+A
+A
+A
+
+A
+A
+
+A
+
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+
+Weitergabe an BLW
+andere
+Systeme
 
 Tiere der Pferdegattung
 Der durchschnittliche
@@ -1034,62 +1099,25 @@ OZD
 Andere Tiere
 Durchschnittlicher Bestand
 
-–
-
-–
-–
-–
-–
-–
-–
-–
-–
-
-Anzahl Tiere folgender Tierkate- Tierkategorien gemäss
-gorien:
-Fragebogen
+Anzahl Tiere folgender Tierkategorien:
 – Rindvieh
 
 III
 
-Bemerkungen
+–
+–
+–
+–
+–
+–
+–
+–
 
 Beschreibung Inhalt
 
 Nr.
 
-Landwirtschaft
-
-A
-
-A
-
-A
-
-A
-A
-A
-A
-
-A
-A
-
-A
-
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-
-BLW
+Landwirtschaftliche Datenverordnung
 
 C
 
@@ -1347,20 +1375,38 @@ C
 
 ASMK ASMB OZD
 
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+C
+C
+C
+C
+C
+C
+C
+
+C
+
 ZSBIO
 
 919.117.71
 
-13
-
-VII
+14
 
 VI
 
 Nr.
-
-–
-–
 
 –
 
@@ -1385,15 +1431,6 @@ Nr.
 –
 
 Bemerkungen
-
-Weitergabe
-an andere
-Systeme
-
-Kontingentstyp
-Grundkontingent
-
-Daten gemäss jährlicher
 
 Anzahl Betriebsleiter
 Anzahl Betriebsleiterin
@@ -1417,6 +1454,32 @@ ESSA
 
 BFSZählungen
 
+A
+
+A
+
+A
+
+A
+
+A
+A
+
+A
+
+A
+A
+
+A
+
+A
+
+A
+
+Weitergabe an BLW
+andere
+Systeme
+
 Dauerkulturen, aufgeteilt
 Flächenangaben gemäss
 nach Kulturen
@@ -1437,37 +1500,7 @@ im Ausland
 
 Beschreibung Inhalt
 
-Landwirtschaftliche Datenverordnung
-
-A
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-A
-
-A
-
-A
-A
-
-A
-
-A
-
-A
-
-BLW
-
-C
-C
+Landwirtschaft
 
 C
 
@@ -1494,9 +1527,6 @@ C
 FA
 
 C
-C
-
-C
 
 C
 
@@ -1519,9 +1549,6 @@ C
 C
 
 BFS
-
-C
-C
 
 C
 
@@ -1581,8 +1608,6 @@ C
 
 BUWAL
 
-C
-
 D
 
 D
@@ -1609,9 +1634,6 @@ BVET KLA
 IVI
 KVA
 
-D
-D
-
 C
 
 C
@@ -1636,17 +1658,114 @@ C
 
 ASMK ASMB OZD
 
+C
+
+C
+
+C
+
+C
+
+C
+
 ZSBIO
 
 919.117.71
 
-14
+15
 
 IX
 
-VIII
+Beitragsberechtigte ÖkoAusgleichsflächen:
+– Extensiv genutzte Wiesen,
+aufgeteilt nach Beitragskategorien
+– Streueflächen, aufgeteilt
+nach Beitragskategorien
 
-Nr.
+–
+
+–
+–
+
+–
+FAT
+
+C
+C
+
+A
+
+C
+
+C
+C
+
+C
+
+C
+C
+C
+C
+C
+C
+C
+C
+C
+
+C
+C
+
+C
+C
+C
+
+FA
+
+A
+
+A
+
+A
+A
+
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+
+A
+A
+A
+
+Weitergabe an BLW
+andere
+Systeme
+
+Daten gemäss jährlicher
+Erhebung durch die
+FAT
+Administrationsstellen
+Milchkontingentierung ESSA
+
+Bemerkungen
+
+Beitragsberechtigte Nutzfläche nach Flächenkategorien
+Flächenbeitrag
+Auszahlungsdaten für
+Abzug infolge Überschrei- den Flächenbeitrag
+tung der Einkommens- und
+Vermögensgrenze
+Auszahlungsbetrag
 
 Sonderkontingent
 Kontingentsanpassungen
@@ -1664,44 +1783,17 @@ Status Silagefütterung
 –
 –
 
-–
+VIII
 
-–
-
-–
-
-–
-
-–
-
-–
-–
-
-–
-
-Beitragsberechtigte ÖkoAusgleichsflächen:
-Extensiv genutzte Wiesen,
-aufgeteilt nach Beitragskategorien
-Streueflächen, aufgeteilt
-nach Beitragskategorien
-Hecken und Feldgehölze,
-aufgeteilt nach
-
-Beitragsberechtigte Nutzfläche nach Flächenkategorien
-Flächenbeitrag
-Auszahlungsdaten für
-Abzug infolge Überschrei- den Flächenbeitrag
-tung der Einkommens- und
-Vermögensgrenze
-Auszahlungsbetrag
-
-Erhebung durch die
-Administrationsstellen
-Milchkontingentierung
-
+Kontingentstyp
+Grundkontingent
 Zusatzkontingent
 
 –
+–
+–
+
+VII
 
 –
 –
@@ -1712,54 +1804,12 @@ Zusatzkontingent
 –
 –
 –
-
-Bemerkungen
 
 Beschreibung Inhalt
 
-Landwirtschaft
+Nr.
 
-FAT
-
-ESSA
-
-FAT
-
-Weitergabe
-an andere
-Systeme
-
-A
-
-A
-
-A
-
-A
-
-A
-A
-
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-
-A
-
-BLW
-
-C
+Landwirtschaftliche Datenverordnung
 
 C
 
@@ -1786,35 +1836,7 @@ C
 C
 
 C
-
-FA
-
 C
-
-C
-
-C
-
-C
-
-C
-C
-
-C
-
-C
-C
-C
-C
-C
-C
-C
-C
-C
-
-C
-C
-
 C
 
 BFS
@@ -1825,12 +1847,12 @@ C
 C
 
 C
+C
+C
 
 EA
 
 EAV
-
-C
 
 C
 
@@ -1845,8 +1867,6 @@ D
 D
 
 D
-
-D
 D
 
 D
@@ -1858,6 +1878,7 @@ C
 
 C
 
+C
 C
 
 BVET KLA
@@ -1878,23 +1899,105 @@ D
 D
 
 D
+D
+D
 
 ASMK ASMB OZD
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+C
 
 ZSBIO
 
 919.117.71
 
-15
+16
 
 Nr.
 
 Bemerkungen
 
-–
+C
+C
+C
+C
+C
+C
 
+A
+A
+A
+A
+A
+A
+
+C
+
+C
+
+C
+
+A
+
+C
+C
+C
+C
+
+A
+
+C
+C
+C
+C
+
+A
+A
+A
+A
+
+C
+
+C
+C
+C
+
+C
+
+A
+
+C
+
+BFS
+
+A
+A
+A
+
+C
+
+FA
+
+A
+
+Weitergabe an BLW
+andere
+Systeme
+
+Hecken und Feldgehölze,
+aufgeteilt nach
 Beitragskategorien
-Wenig intensiv genutzte
+– Wenig intensiv genutzte
 Wiesen, aufgeteilt nach
 Beitragskategorien
 – Buntbrachen
@@ -1903,8 +2006,8 @@ Beitragskategorien
 – Hochstamm-Feldobstbäume
 (1 Stück = 1 Are)
 – Total Flächen beitragsberechtigte Elemente (I)
-Nicht beitragsberechtigte, aber Öko-Ausgleichsanrechenbare Öko-Ausgleichs- flächen
-flächen
+Nicht beitragsberechtigte, aber Oeko-Ausgleichsflächen FAT
+anrechenbare Öko-Ausgleichsflächen
 – Extensiv genutzte Weiden
 – Waldweiden
 – Hochstamm-Feldobstbäume
@@ -1921,81 +2024,12 @@ und -wälle
 Wege
 – Rebflächen mit hoher
 Artenvielfalt
-– Weitere ökologische
-Ausgleichsflächen
-– Total Flächen nicht beitrags-
+
+–
 
 Beschreibung Inhalt
 
-Landwirtschaftliche Datenverordnung
-
-FAT
-
-Weitergabe
-an andere
-Systeme
-
-C
-C
-C
-C
-C
-C
-C
-C
-C
-
-A
-A
-A
-A
-A
-A
-A
-A
-
-C
-
-A
-
-C
-
-A
-
-C
-C
-C
-C
-
-C
-C
-C
-
-C
-C
-C
-C
-
-A
-A
-A
-A
-
-C
-
-BFS
-
-A
-A
-A
-
-C
-
-FA
-
-A
-
-BLW
+Landwirtschaft
 
 EA
 
@@ -2004,10 +2038,6 @@ EAV
 C
 
 C
-
-C
-
-C
 C
 
 C
@@ -2026,6 +2056,8 @@ C
 C
 C
 C
+C
+
 C
 
 C
@@ -2035,10 +2067,6 @@ BUWAL
 D
 
 D
-
-D
-
-D
 D
 
 D
@@ -2057,6 +2085,8 @@ D
 D
 D
 D
+D
+
 D
 
 D
@@ -2067,11 +2097,38 @@ KVA
 
 ASMK ASMB OZD
 
+C
+
+C
+C
+
+C
+
+C
+C
+
+C
+
+C
+C
+C
+
+C
+
+C
+C
+C
+C
+
+C
+
+C
+
 ZSBIO
 
 919.117.71
 
-16
+17
 
 –
 
@@ -2099,8 +2156,32 @@ XI
 
 –
 
-Weitergabe
-an andere
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+Weitergabe an BLW
+andere
 Systeme
 
 Auszahlungsdaten für
@@ -2128,19 +2209,18 @@ Anzahl beitragsberechtigte
 Nutztiere der Rindergattung
 in GVE
 Anzahl beitragsberechtigte Auszahlungsdaten für
-übrige rauhfutterverzehÖko-Beiträge: Regelmäsrende Nutztiere und
-siger Auslauf im Freien
-Kaninchen
+übrige rauhfutterverzehrende Öko-Beiträge: RegelNutztiere und Kaninchen
+mässiger Auslauf im
+Freien
 Anzahl beitragsberechtigte
 Schweine in GVE
-Anzahl beitragsberechtigte
-Geflügel in GVE
-Beitrag total für regelmäs-
 
 Beitrag total für den
 Bio-Landbau
 
-berechtigte Elemente (II)
+Weitere ökologische
+Ausgleichsflächen
+Total Flächen nicht beitragsberechtigte Elemente (II)
 Total Öko-Ausgleichsflächen (I + II)
 
 Beschreibung Inhalt
@@ -2149,37 +2229,7 @@ X
 
 Nr.
 
-Landwirtschaft
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-BLW
-
-C
-
-C
+Landwirtschaftliche Datenverordnung
 
 C
 
@@ -2251,6 +2301,8 @@ C
 
 C
 
+C
+
 BUWAL
 
 D
@@ -2283,13 +2335,33 @@ KVA
 
 ASMK ASMB OZD
 
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
 ZSBIO
 
 919.117.71
 
-17
-
-XV
+18
 
 XIV
 
@@ -2301,15 +2373,6 @@ XIII
 –
 
 –
-
-–
-
-–
-–
-
-–
-–
-
 –
 
 –
@@ -2318,17 +2381,17 @@ XIII
 –
 
 –
+–
 
 –
 
-Weitergabe
-an andere
-Systeme
+–
 
-Fläche in Hanglagen im
-Ackerbau nach Beitragskategorien
-Fläche in Steillagen im
-Ackerbau nach Beitragskategorien
+–
+
+–
+
+–
 
 Anzahl RGVE
 Anzahl beitragsberechtigte Auszahlungsdaten für die
@@ -2338,32 +2401,61 @@ Bruttobetrag Beiträge
 unter erschwerten
 FAT
 Abzug infolge Überschrei- Produktionsbedingungen
-tung von Einkommensund Vermögensgrenze
+tung von Einkommens- und
+Vermögensgrenze
 Auszahlungsbetrag Beiträge
+A
 
-FAT
+A
+A
 
-Totalbetrag Ökobeiträge FAT
+A
+A
+
+A
+
+A
+A
+
+A
+
+A
+
+A
+A
+
+A
+
+A
+
+A
+
+Weitergabe an BLW
+andere
+Systeme
+
+Totalbetrag Oekobeiträge FAT
 
 Bemerkungen
 
 Anzahl RGVE
 Anzahl beitragsberechtigte
 RGVE nach Beitragskategorien
-Anzahl RGVE nach Förder- Auszahlungsdaten für
+Anzahl RGVE nach Förder- Auszahlungsdaten für die
 limite
-die Haltung
-Anzahl gesömmerte
-rauhfutterverzehrender
-RGVE
+Haltung
+Anzahl gesömmerte RGVE rauhfutterverzehrender FAT
 Nutztiere
 Milchkontingent
-Abzug infolge Überschreitung von Einkommensund Vermögensgrenze
+Abzug infolge Überschreitung von Einkommens- und
+Vermögensgrenze
 Auszahlungsbetrag Beiträge
 
 Auszahlungsbetrag total
 
-sigen Auslauf im Freien
+Anzahl beitragsberechtigte
+Geflügel in GVE
+Beitrag total für regelmässigen Auslauf im Freien
 
 Beschreibung Inhalt
 
@@ -2371,39 +2463,7 @@ XII
 
 Nr.
 
-Landwirtschaftliche Datenverordnung
-
-A
-
-A
-
-A
-
-A
-A
-
-A
-A
-
-A
-
-A
-A
-
-A
-
-A
-
-A
-A
-
-A
-
-BLW
-
-C
-
-C
+Landwirtschaft
 
 C
 
@@ -2423,6 +2483,10 @@ C
 C
 
 C
+C
+
+C
+
 C
 
 C
@@ -2432,10 +2496,6 @@ FA
 C
 
 C
-
-C
-
-C
 C
 
 C
@@ -2451,6 +2511,10 @@ C
 C
 
 C
+C
+
+C
+
 C
 
 C
@@ -2462,10 +2526,6 @@ EA
 EAV
 
 C
-
-C
-
-C
 C
 
 C
@@ -2475,6 +2535,8 @@ C
 C
 
 C
+C
+
 C
 
 BUWAL
@@ -2482,10 +2544,6 @@ BUWAL
 D
 
 D
-
-D
-
-D
 D
 
 D
@@ -2501,6 +2559,10 @@ D
 D
 
 D
+D
+
+D
+
 D
 
 D
@@ -2511,22 +2573,101 @@ KVA
 
 ASMK ASMB OZD
 
+C
+
 ZSBIO
 
 919.117.71
 
-18
+19
 
 XVI
 
-Nr.
+Für Gemeinschaftsweidebetriebe:
+– Anzahl Kühe, Milchziegen
+und -schafe
+– Übriges Rindvieh, Pferde
+– Übrige Schafe und Ziegen
+– Gemolkene Kühe auf
+Sömmerungs- und Hirtenbetrieben
+– Kühe auf angrenzenden
+Gemeinschaftsweiden
 
-Weitergabe
-an andere
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+XV
+
+Bemerkungen
+
+C
+C
+C
+C
+C
+
+A
+A
+A
+A
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+FA
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+Weitergabe an BLW
+andere
 Systeme
 
-FAT
-
+Fläche in Hanglagen im
+Ackerbau nach Beitragskategorien
+Fläche in Steillagen im
+Ackerbau nach Beitragskategorien
 Fläche in Steillagen
 Auszahlungsdaten für
 (30-50%) im Rebbau nach Hangbeiträge im AckerBeitragskategorien
@@ -2538,62 +2679,18 @@ Beitragskategorien
 Flächen in Terrassenlagen
 (ab 30%) im Rebbau nach
 Beitragskategorien
-Abzug infolge Überschreitung von Einkommensund Vermögensgrenze
+Abzug infolge Überschreitung von Einkommens- und
+Vermögensgrenze
 Auszahlungsbetrag
 Hangbeiträge im Ackerbau
 Auszahlungsbetrag
 Hangbeiträge im Rebbau
 
-Bemerkungen
-
-Für Gemeinschaftsweidebetriebe:
-– Anzahl Kühe, Milchziegen
-und -schafe
-– Übriges Rindvieh, Pferde
-– Übrige Schafe und Ziegen
-– Gemolkene Kühe auf
-Sömmerungs- und Hirtenbetrieben
-– Kühe auf angrenzenden
-Gemeinschaftsweiden
-– Zuchtstiere über einjährig,
-Mutter-, Ammen- und
-Galtkühe
-– Rinder und Ochsen,
-Auszahlungsdaten für
-1- bis 3-jährig
-Sömmerungsbeiträge
-– Kälber 0,5- bis 1-jährig
-– Pferde, Maulesel und -tiere
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
 Beschreibung Inhalt
 
-Landwirtschaft
+Nr.
 
-C
-C
-
-C
-
-A
-
-A
-A
-
-C
-
-A
+Landwirtschaftliche Datenverordnung
 
 C
 
@@ -2601,55 +2698,8 @@ C
 C
 C
 
-A
-A
-A
-
-A
-
 C
 
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-FA
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-BLW
-
-C
-C
-
-C
-
-C
-
-C
-
-C
-C
 C
 
 C
@@ -2673,16 +2723,13 @@ EA
 EAV
 
 C
+
+C
+C
 C
 
 C
 
-C
-
-C
-
-C
-C
 C
 
 C
@@ -2696,16 +2743,13 @@ C
 BUWAL
 
 D
+
+D
+D
 D
 
 D
 
-D
-
-D
-
-D
-D
 D
 
 D
@@ -2728,6 +2772,14 @@ KVA
 
 ASMK ASMB OZD
 
+C
+
+C
+C
+C
+
+C
+
 ZSBIO
 
 919.117.71
@@ -2741,13 +2793,14 @@ ZSBIO
 
 –
 
-19
-
+–
 –
 
 –
 
 –
+
+20
 
 –
 
@@ -2770,24 +2823,28 @@ Kulturen
 Flächen mit Hafer, Gerste,
 Triticale, Emmer, Einkorn
 und Mischel (Futtergetreide)
-Auszahlungsbetrag
-Ölsaaten
-Auszahlungsbetrag
-Körnerleguminosen
-Auszahlungsbetrag
-Faserpflanzen
-Auszahlungsbetrag Futtergetreide
+Auszahlungsbetrag Ölsaaten
 
+Zuchtstiere über einjährig,
+Mutter-, Ammen- und
+Galtkühe
+Rinder und Ochsen,
+Auszahlungsdaten für
+1- bis 3-jährig
+Sömmerungsbeiträge
+Kälber 0,5- bis 1-jährig
+Pferde, Maulesel und -tiere
 über 3-jährig
 Pferde, Maulesel, -tiere bis
 3-jährig und Esel
 Milchziegen und übrige
 Ziegen
 Schafe
-Abzug infolge ungenügender Rauhfuttergrundlage
-oder verkürzter
-Sömmerungsdauer
-Auszahlungsbetrag Sömmerungsbeiträge
+Abzug infolge ungenügender
+Rauhfuttergrundlage oder
+verkürzter Sömmerungsdauer
+Auszahlungsbetrag
+Sömmerungsbeiträge
 
 Beschreibung Inhalt
 
@@ -2795,41 +2852,42 @@ XVII –
 
 Nr.
 
-Landwirtschaftliche Datenverordnung
+Landwirtschaft
 
 FAT
 
-Weitergabe
-an andere
+FAT
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+A
+
+A
+
+A
+
+A
+A
+
+A
+
+A
+
+Weitergabe an BLW
+andere
 Systeme
 
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-A
-
-A
-
-A
-
-BLW
-
 C
 
 C
@@ -2842,6 +2900,7 @@ C
 
 C
 
+C
 C
 
 C
@@ -2869,6 +2928,7 @@ C
 
 C
 
+C
 C
 
 C
@@ -2902,6 +2962,13 @@ C
 
 C
 
+C
+C
+
+C
+
+C
+
 BUWAL
 
 D
@@ -2916,6 +2983,7 @@ D
 
 D
 
+D
 D
 
 D
@@ -2935,6 +3003,19 @@ KVA
 
 ASMK ASMB OZD
 
+C
+
+C
+
+C
+
+C
+C
+
+C
+
+C
+
 ZSBIO
 
 919.117.71
@@ -2943,38 +3024,50 @@ ZSBIO
 
 –
 
-20
+–
 
-XX
+–
+
+–
+
+21
 
 XIX
 
-Stichprobe
-Ertragsverwendung
+Stichprobe Ertragsverwendung
 Stichprobe Behangsdichte
 und Fruchtdurchmesser
 
 –
 
-–
-
-–
-
-–
-
-Technische Beschreibung
-bez. Verbesserungsart
-Gesamtinvestitionskosten
-
-Lagerhaltung von Obst
-und Obstprodukten
-
-Weitergabe
-an andere
-Systeme
-
 Schätzung des Ertrages
 der Apfel- und Birnenkulturen der Schweiz
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+Weitergabe an BLW
+andere
+Systeme
 
 Jährliche Erhebung über BFSdie Obstkulturen in der Zählungen
 Schweiz
@@ -2982,12 +3075,6 @@ Ertrag und Verwendung
 der Apfel- und Birnenkulturen der Schweiz
 
 Bemerkungen
-
-Auszahlungsdaten für
-Strukturverbesserungen
-
-Planung der
-Ernährungssicherung
 
 Kernobstbuchführung:
 – Herkunft, Verarbeitung und Statistische Zwecke und
@@ -3006,6 +3093,11 @@ Stichprobe Sortenerträge
 
 Bestand Obstkulturen
 
+Auszahlungsbetrag
+Körnerleguminosen
+Auszahlungsbetrag
+Faserpflanzen
+Auszahlungsbetrag Futtergetreide
 Anbauflächen und Kulturen
 im Ausland
 Auszahlungsbetrag total für
@@ -3017,103 +3109,33 @@ XVIII –
 
 Nr.
 
-Landwirtschaft
-
-C, D
-
-C, D
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-BLW
-
-C
-
-C
-
-C
-
-FA
-
-C
-
-C
-
-C
-
-BFS
-
-C
-
-EA
-
-EAV
-
-BUWAL
-
-C, D
-
-D
-
-D
-
-BVET KLA
-IVI
-KVA
-
-ASMK ASMB OZD
-
-ZSBIO
-
-919.117.71
-
-21
-
-XXI
-
-Nr.
-
-–
-
-–
-
-Betriebshilfe
-
-Beitragsberechtigte Kosten
-
-Beschreibung Inhalt
-
 Landwirtschaftliche Datenverordnung
 
-Betriebshilfedaten
+C
 
-Bemerkungen
+C
 
-Weitergabe
-an andere
-Systeme
+C
 
-C, D
+C
 
-C, D
+C
 
-BLW
+C
 
 FA
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
 
 BFS
 
@@ -3122,6 +3144,18 @@ EA
 EAV
 
 BUWAL
+
+C, D
+
+D
+
+D
+
+D
+
+D
+
+D
 
 BVET KLA
 IVI
@@ -3134,6 +3168,78 @@ ZSBIO
 919.117.71
 
 22
+
+XXI
+
+XX
+
+Nr.
+
+–
+
+–
+–
+
+–
+
+Planung der
+Ernährungssicherung
+
+–
+
+Betriebshilfe
+
+Betriebshilfedaten
+
+Technische Beschreibung Auszahlungsdaten für
+bez. Verbesserungsart
+Strukturverbesserungen
+Gesamtinvestitionskosten
+Beitragsberechtigte Kosten
+
+Lagerhaltung von Obst
+und Obstprodukten
+
+Bemerkungen
+
+Beschreibung Inhalt
+
+Landwirtschaft
+
+C, D
+
+C, D
+C, D
+
+C, D
+
+Weitergabe an BLW
+andere
+Systeme
+
+FA
+
+BFS
+
+C
+
+EA
+
+EAV
+
+BUWAL
+
+BVET KLA
+IVI
+KVA
+
+ASMK ASMB OZD
+
+ZSBIO
+
+919.117.71
+
+23
 
 Rohstoffzukauf
 Milch aus Produktion ohne
@@ -3262,7 +3368,7 @@ andere Systeme
 
 Inhalt und Zugriff auf die Informationssysteme, Teil 2
 
-Landwirtschaft
+Landwirtschaftliche Datenverordnung
 
 C
 C
@@ -3337,7 +3443,7 @@ Anhang 3
 
 919.117.71
 
-23
+24
 
 IV
 
@@ -3446,7 +3552,7 @@ Zugekaufte Produkte und Halbfabrikate
 
 Beschreibung Inhalt
 
-Landwirtschaftliche Datenverordnung
+Landwirtschaft
 
 C
 
@@ -3522,7 +3628,7 @@ Halbfabrikate
 
 VI
 
-24
+25
 
 Herstellung von Speiseeis
 Verwendete Rohstoffe und
@@ -3560,7 +3666,7 @@ V
 
 Nr.
 
-Landwirtschaft
+Landwirtschaftliche Datenverordnung
 
 Beihilfe für Butter
 
@@ -3691,7 +3797,7 @@ Halbfabrikate
 
 VIII
 
-25
+26
 
 Herstellung von
 Dauermilchwaren
@@ -3727,7 +3833,7 @@ VII
 
 Nr.
 
-Landwirtschaftliche Datenverordnung
+Landwirtschaft
 
 Beihilfen für die
 Verwendung
@@ -3845,7 +3951,7 @@ ZSBIO
 
 919.117.71
 
-26
+27
 
 IX
 
@@ -3886,7 +3992,7 @@ Produkt
 
 Beschreibung Inhalt
 
-Landwirtschaft
+Landwirtschaftliche Datenverordnung
 
 OZD
 C
@@ -4032,13 +4138,13 @@ Erzeugnisse
 
 X
 
-27
+28
 
 Beschreibung Inhalt
 
 Nr.
 
-Landwirtschaftliche Datenverordnung
+Landwirtschaft
 
 Bemerkungen
 
@@ -4077,8 +4183,14 @@ andere Systeme
 
 919.117.71
 
+29
+
+Landwirtschaftliche Datenverordnung
+
 919.117.71
 
-28
+919.117.71
+
+30
 
 Landwirtschaft
