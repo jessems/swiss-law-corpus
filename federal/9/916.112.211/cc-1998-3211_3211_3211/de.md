@@ -4,8 +4,8 @@ sr: "916.112.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/3211_3211_3211"
 title: "Verordnung vom 7. Dezember 1998 über die Festlegung von Zollansätzen und die Einfuhr von Getreide, Futtermitteln, Stroh und Waren, bei deren Verarbeitung Futtermittel anfallen (Einfuhrverordnung Getreide und Futtermittel)"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3211_3211_3211/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3211_3211_3211-20040101-de-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3211_3211_3211/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3211_3211_3211-20050101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 die Einfuhr von Getreide, Futtermitteln, Stroh und
 Waren, bei deren Verarbeitung Futtermittel anfallen
 (Einfuhrverordnung Getreide und Futtermittel)1
-vom 7. Dezember 1998 (Stand am 30. Dezember 2003)
+vom 7. Dezember 1998 (Stand am 27. Juli 2004)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 177 Absatz 1 des Landwirtschaftsgesetzes vom 29. April 19982
@@ -82,8 +82,7 @@ d.
 
 Landwirtschaft
 
-Gewähr dafür bieten, dass bei üblicher Ausbeute Produkte hergestellt
-werden, die sich zur menschlichen Ernährung eignen;
+Gewähr dafür bieten, dass bei üblicher Ausbeute Produkte hergestellt werden, die sich zur menschlichen Ernährung eignen;
 
 e.5 sich verpflichten, die Zolldifferenz nachzuzahlen, sofern die festgelegten
 Ausbeuteziffern nicht erreicht werden; und
@@ -98,31 +97,41 @@ verwenden.
 gung.
 Art. 2a7
 
-Zollkontingent Hartweizen
+Zollkontingent Brotgetreide
 
-1 Beim Zollkontingent Nr. 26 (Hartweizen) wird auf eine Regelung zur Verteilung
+1 Zollkontingentsanteile
 
-verzichtet.
-2 Zur Einfuhr von Hartweizen zum Zollkontingentsansatz ist berechtigt, wer über
+am Zollkontingent Brotgetreide (Zollkontingent Nr. 27)
+werden in der Reihenfolge der Annahme der Einfuhrdeklarationen zugeteilt.
+2 Zollkontingentanteilsberechtigt ist, wer über eine Generaleinfuhrbewilligung der
 
-eine Generaleinfuhrbewilligung der réservesuisse nach Artikel 8 des Landesversorgungsgesetzes vom 8. Oktober 19828 verfügt.9
-3 Aus dem zum Zollkontingentsansatz eingeführten Hartweizen müssen im Durch-
+réservesuisse nach Artikel 8 des Landesversorgungsgesetzes vom 8. Oktober 19828
+verfügt.
+3 Das Bundesamt kann das Zollkontingent durch Verordnung in mehreren Tranchen
 
-schnitt eines Kalenderquartals mindestens zu 64 Prozent Mahlprodukte hergestellt
-werden. Die Mahlprodukte müssen als Kochgriess zur menschlichen Ernährung oder
-als Dunst zur Herstellung von Teigwaren verwendet werden; der Dunst muss im
-Durchschnitt eines Kalenderquartals zu mindestens 96 Prozent zur Teigwarenherstellung verwendet werden.
-4 Die Importeure und alle Abnehmer dürfen zum Zollkontingentsansatz eingeführten
-
-Hartweizen nur an Personen weiter liefern, die sich gegenüber der Zollverwaltung
-zur Einhaltung der Anforderungen nach Absatz 3 verpflichtet haben.
-Art. 2b10
+zeitlich gestaffelt freigeben. Es hört die interessierten Kreise vorgängig an.
+Art. 2b9
 
 Zollkontingent Brotgetreide
 
-1 Das Zollkontingent Brotgetreide (Zollkontingent Nr. 27) wird durch Versteigerung
+1 Zollkontingentsanteile
 
-zugeteilt.
+am Zollkontingent Brotgetreide (Zollkontingent Nr. 27)
+werden in der Reihenfolge der Annahme der Einfuhrdeklarationen zugeteilt.
+2 Zollkontingentanteilsberechtigt ist, wer über eine Generaleinfuhrbewilligung der
+
+réservesuisse nach Artikel 8 des Landesversorgungsgesetzes vom 8. Oktober 198210
+verfügt.
+3 Das Bundesamt kann das Zollkontingent durch Verordnung in mehreren Tranchen
+
+zeitlich gestaffelt freigeben. Es hört die interessierten Kreise vorgängig an.
+Art. 3
+
+Zollbegünstigung
+
+1 Die im Anhang aufgeführten Waren können zollfrei eingeführt werden, wenn sie
+
+an die folgenden Tiere verfüttert werden:
 
 5
 6
@@ -133,39 +142,6 @@ zugeteilt.
 
 2
 
-Fassung gemäss Ziff. I der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003 (AS 2002
-4060).
-Eingefügt durch Ziff. I der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003 (AS 2002
-4060).
-Eingefügt durch Ziff. I der V vom 10. Jan. 2001, in Kraft seit 1. Juli 2001
-(AS 2001 326).
-SR 531
-Fassung gemäss Anhang Ziff. 11 der V vom 2. Juli 2003 über die Vorbereitungsmassnahmen der wirtschaftlichen Landesversorgung (SR 531.12).
-Eingefügt durch Ziff. I der V vom 10. Jan. 2001, in Kraft seit 1. Juli 2001
-(AS 2001 326).
-
-Einfuhrverordnung Saatgetreide und Futtermittel
-
-916.112.211
-
-2 Zur Teilnahme an der Versteigerung und zur Einfuhr von Brotgetreide ist berech-
-
-tigt, wer über eine Generaleinfuhrbewilligung der réservesuisse nach Artikel 8 des
-Landesversorgungsgesetzes vom 8. Oktober 198211 verfügt.12
-3 Das Bundesamt kann das Zollkontingent in mehreren Tranchen zeitlich gestaffelt
-
-versteigern.
-4 ...13
-5 Das Bundesamt bestimmt die Periode, in der das zugeteilte Brotgetreide eingeführt
-
-werden kann.
-Art. 3
-
-Zollbegünstigung
-
-1 Die im Anhang aufgeführten Waren können zollfrei eingeführt werden, wenn sie
-
-an die folgenden Tiere verfüttert werden:
 a.
 
 Tiere, die in zoologischen Gärten oder Zirkussen gehalten werden;
@@ -173,6 +149,20 @@ Tiere, die in zoologischen Gärten oder Zirkussen gehalten werden;
 b.
 
 Tiere, die wissenschaftlichen oder technischen Zwecken dienen;
+
+Fassung gemäss Ziff. I der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 4060).
+Eingefügt durch Ziff. I der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 4060).
+Eingefügt durch Ziff. I der V vom 10. Jan. 2001, in Kraft seit 1. Juli 2001 (AS 2001 326).
+SR 531
+Eingefügt durch Ziff. I der V vom 10. Jan. 2001 (AS 2001 326). Fassung gemäss Ziff. I
+der V vom 23. Juni 2004, in Kraft seit 1. Jan. 2005 (AS 2004 3531).
+SR 531
+
+Einfuhrverordnung Saatgetreide und Futtermittel
+
+916.112.211
 
 c.
 
@@ -192,7 +182,7 @@ Art. 4
 
 Zollnachzahlung
 
-1 Werden die im Anhang 1 der Agrareinfuhrverordnung vom 7. Dezember 199814
+1 Werden die im Anhang 1 der Agrareinfuhrverordnung vom 7. Dezember 199811
 
 aufgeführten Waren bei der Verzollung nicht zu Futterzwecken deklariert, so dürfen
 im Durchschnitt eines Kalenderjahres je ganze 100 kg brutto Importware maximal
@@ -201,28 +191,10 @@ im Durchschnitt eines Kalenderjahres je ganze 100 kg brutto Importware maximal
 ist auf der Differenzmenge der massgebende Zoll nachzuzahlen.
 1bis Hält ein Verarbeitungsbetrieb die in Artikel 2 Absatz 2 Buchstabe f und in Artikel 2a Absatz 3 festgelegten Ausbeuten nicht ein, so ist der Zoll auf der Differenz
 zur Mindestausbeute zu dem im Zeitpunkt der Entstehung der Zollschuld gültig
-
-11
-12
-13
-14
-
-SR 531
-Fassung gemäss Anhang Ziff. 11 der V vom 2. Juli 2003 über die Vorbereitungsmassnahmen der wirtschaftlichen Landesversorgung (SR 531.12).
-Aufgehoben durch Ziff. I der V vom 26. Nov. 2003, mit Wirkung auf 1. Jan. 2004
-(AS 2003 5417).
-SR 916.01
-
-3
-
-916.112.211
-
-Landwirtschaft
-
 gewesenen Ausserkontingentszollansatz nachzuzahlen. Ist dieser Zeitpunkt nicht
-feststellbar, gelangt der höchste der im entsprechenden Kalenderquartal gültig gewesenen Zollansätze zur Anwendung.15
+feststellbar, gelangt der höchste der im entsprechenden Kalenderquartal gültig gewesenen Zollansätze zur Anwendung.12
 1ter Erreicht ein Verarbeitungsbetrieb die in Artikel 2a Absatz 3 festgelegten Ausbeuten aus qualitativen Gründen nicht, so ist der Zoll auf der Differenz zur Mindestausbeute zu dem im Zeitpunkt der Entstehung der Zollschuld gültig gewesenen
-Zollansatz der Tarif-Nr. 1101.0031 nachzuzahlen. Ist dieser Zeitpunkt nicht feststellbar, gelangt der höchste der im entsprechenden Kalenderquartal gültig gewesenen Zollansätze zur Anwendung.16
+Zollansatz der Tarif-Nr. 1101.0031 nachzuzahlen. Ist dieser Zeitpunkt nicht feststellbar, gelangt der höchste der im entsprechenden Kalenderquartal gültig gewesenen Zollansätze zur Anwendung.13
 2 Die Eidgenössische Zollverwaltung entscheidet über die Nachzahlung auf Grund
 
 der Meldungen der Verarbeitungsbetriebe oder der von ihr veranlassten Kontrollen
@@ -233,17 +205,31 @@ Vorbehalt für Zollnachzahlung
 
 Entsteht bei der Verarbeitung ein Minderwert, so wird die Zollnachzahlungspflicht
 entsprechend dem Minderwert des Futtermittels reduziert.
+11
+12
+13
+
+SR 916.01
+Eingefügt durch Ziff. I der V vom 10. Jan. 2001 (AS 2001 326). Fassung gemäss Ziff. I
+der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 4060).
+Eingefügt durch Ziff. I der V vom 10. Jan. 2001, in Kraft seit 1. Juli 2001
+(AS 2001 326).
+
+3
+
+916.112.211
 Art. 6
+
+Landwirtschaft
 
 Vollzug
 
 1 Das Bundesamt vollzieht diese Verordnung, soweit damit nicht andere Behörden
 
 betraut sind.
-2 Die
+2 Die Eidgenössische Zollverwaltung vollzieht die Verordnung des EVD vom 7. De-
 
-Eidgenössische Zollverwaltung vollzieht die Verordnung des EVD vom
-7. Dezember 199817 über die Zollbegünstigung für Futtermittel und Ölsaaten.
+zember 199814 über die Zollbegünstigung für Futtermittel und Ölsaaten.
 Art. 7
 
 Übergangsbestimmung
@@ -251,7 +237,7 @@ Art. 7
 Für verzollte Waren, die vor dem 1. Juli 1995 auf Pflichtlager gelegt wurden, sind
 die nicht bezahlten Preiszuschläge im Zeitpunkt der Reduktion zu entrichten. Der
 Betrag entspricht dem im Zeitpunkt der Reduktion gültigen Zollansatz.
-Art. 7a18
+Art. 7a15
 
 Übergangsbestimmung zur Änderung vom 10. Januar 2001
 
@@ -263,17 +249,11 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1999 in Kraft.
 
+14
 15
-16
-17
-18
 
 4
 
-Eingefügt durch Ziff. I der V vom 10. Jan. 2001 (AS 2001 326). Fassung gemäss Ziff. I
-der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 4060).
-Eingefügt durch Ziff. I der V vom 10. Jan. 2001, in Kraft seit 1. Juli 2001
-(AS 2001 326).
 SR 916.112.231
 Eingefügt durch Ziff. I der V vom 15. Juni 2001 (AS 2001 1658).
 
@@ -281,7 +261,7 @@ Eingefügt durch Ziff. I der V vom 15. Juni 2001 (AS 2001 1658).
 
 Einfuhrverordnung Saatgetreide und Futtermittel
 
-Anhang19
+Anhang16
 (Art. 1 Abs. 1, Art. 3 Abs. 1 und 2)
 
 Unterstellte Waren
@@ -322,7 +302,7 @@ Trockene Hülsenfrüchte, ausgelöste, auch geschält oder zerkleinert:
 – – – zur Herstellung von Bier
 – – andere:
 – – – zu Futterzwecken
-– – – zur Herstellung von Bier
+– – zur Herstellung von Bier
 – Bohnen (Vigna spp., Phaseolus spp.):
 – – Bohnen der Arten Vigna mungo (L.) Hepper oder Vigna radiata (L.)
 Wilczek:
@@ -349,8 +329,7 @@ Wilczek:
 
 3111
 3112
-
-19
+16
 
 – – Mehl und Abfälle von Federn oder Federteilen:
 – – – zu Futterzwecken
@@ -687,7 +666,6 @@ Reis:
 – Reis, geschält (Cargo-Reis oder Braunreis):
 – – zur Herstellung von Braumalz oder Bier
 – – zu Futterzwecken
-– Reis, geschliffen oder halbgeschliffen, auch poliert oder glasiert:
 
 Einfuhrverordnung Saatgetreide und Futtermittel
 
@@ -732,6 +710,7 @@ Zolltarif-Nummer
 
 Warenbezeichnung
 
+– Reis, geschliffen oder halbgeschliffen, auch poliert oder glasiert:
 – – zur Herstellung von Braumalz oder Bier
 – – zu Futterzwecken
 – Bruchreis:
@@ -784,8 +763,6 @@ Mehl von Getreide, anderes als von Weizen oder Mengkorn:
 – – – – zu Futterzwecken
 – – denaturiert:
 – – – zu Futterzwecken
-– Mehl von Mais:
-– – nicht denaturiert:
 
 9
 
@@ -830,6 +807,8 @@ Landwirtschaft
 
 Warenbezeichnung
 
+– Mehl von Mais:
+– – nicht denaturiert:
 – – – zu Futterzwecken
 – – denaturiert:
 – – – zu Futterzwecken
@@ -919,7 +898,6 @@ Zolltarif-Nummer
 3081
 3091
 3093
-1105.
 
 916.112.211
 
@@ -978,9 +956,6 @@ technischen Zwecken:
 – – – andere:
 – – – – zur Herstellung von Braumalz oder Bier
 – – – – zu Futterzwecken
-Mehl, Griess, Pulver, Flocken, Granulat und Agglomerate in Form von
-Pellets, von Kartoffeln:
-– Mehl, Griess und Pulver:
 
 11
 
@@ -988,6 +963,7 @@ Pellets, von Kartoffeln:
 
 Zolltarif-Nummer
 
+1105.
 1021
 2021
 1106.
@@ -1026,6 +1002,9 @@ Landwirtschaft
 
 Warenbezeichnung
 
+Mehl, Griess, Pulver, Flocken, Granulat und Agglomerate in Form von
+Pellets, von Kartoffeln:
+– Mehl, Griess und Pulver:
 – – zu Futterzwecken
 – Flocken, Granulat und Agglomerate in Form von Pellets:
 – – zu Futterzwecken
@@ -1224,6 +1203,7 @@ Zolltarif-Nummer
 1024
 1026
 1027
+2010
 
 14
 
@@ -1286,12 +1266,12 @@ Andere Ölsaaten und ölhaltige Früchte, auch geschrotet:
 – – – – durch Extraktion
 – – – – durch Pressen
 – Baumwollsamen:
+– – zu Futterzwecken, andere als solche zur Ölgewinnung
 
 Einfuhrverordnung Saatgetreide und Futtermittel
 
 Zolltarif-Nummer
 
-2010
 2021
 2023
 2024
@@ -1324,12 +1304,12 @@ Zolltarif-Nummer
 9111
 9113
 9114
+9115
 
 916.112.211
 
 Warenbezeichnung
 
-– – zu Futterzwecken, andere als solche zur Ölgewinnung
 – – zur Ölgewinnung:
 – – – zu Futterzwecken
 – – – zur Herstellung von Speiseöl:
@@ -1385,6 +1365,7 @@ Warenbezeichnung
 – – – – zu Futterzwecken
 – – – – zur Herstellung von Speiseöl:
 – – – – – durch Extraktion
+– – – – – durch Pressen
 
 15
 
@@ -1392,7 +1373,6 @@ Warenbezeichnung
 
 Zolltarif-Nummer
 
-9115
 9116
 9117
 9921
@@ -1435,6 +1415,7 @@ ex
 1212.
 
 1091
+2010
 
 16
 
@@ -1442,7 +1423,6 @@ Landwirtschaft
 
 Warenbezeichnung
 
-– – – – – durch Pressen
 – – – – andere:
 – – – – – durch Extraktion
 – – – – – durch Pressen
@@ -1495,12 +1475,12 @@ inbegriffen:
 – – andere:
 – – – zu Futterzwecken
 – Algen:
+– – Mehl, zu Futterzwecken
 
 Einfuhrverordnung Saatgetreide und Futtermittel
 
 Zolltarif-Nummer
 
-2010
 9110
 9911
 9991
@@ -1538,7 +1518,6 @@ Zolltarif-Nummer
 
 Warenbezeichnung
 
-– – Mehl, zu Futterzwecken
 – andere:
 – – Zuckerrüben:
 – – – zu Futterzwecken
@@ -1627,7 +1606,6 @@ Zolltarif-Nummer
 
 9011
 9091
-1512.
 
 18
 
@@ -1687,12 +1665,12 @@ Palmöls liegt:
 – – – zu Futterzwecken
 – – andere:
 – – – zu Futterzwecken
-Sonnenblumenöl, Safloröl oder Baumwollsamenöl und ihre Fraktionen,
-auch raffiniert, aber nicht chemisch modifiziert:
 
 Einfuhrverordnung Saatgetreide und Futtermittel
 
 Zolltarif-Nummer
+
+1512.
 
 1110
 
@@ -1726,6 +1704,8 @@ Zolltarif-Nummer
 
 Warenbezeichnung
 
+Sonnenblumenöl, Safloröl oder Baumwollsamenöl und ihre Fraktionen,
+auch raffiniert, aber nicht chemisch modifiziert:
 – Sonnenblumenöl oder Safloröl und ihre Fraktionen:
 – – rohe Öle:
 – – – zu Futterzwecken
@@ -1851,7 +1831,7 @@ Fette oder Öle dieses Kapitels, ausgenommen geniessbare Fette und Öle
 und ihre Fraktionen der Nr. 1516:
 – Margarine, ausgenommen flüssige Margarine
 – – zu Futterzwecken
-– vandere:
+– andere:
 – – zu Futterzwecken
 Tierische oder pflanzliche Fette und Öle und ihre Fraktionen, gekocht,
 oxidiert, dehydratisiert, geschwefelt, geblasen, durch Hitze im Vakuum
@@ -1871,7 +1851,6 @@ und Fructose (Lävulose), fest; Zuckersirupe ohne Zusatz von Aroma- oder
 Farbstoffen;
 Kunsthonig, auch mit natürlichem Honig vermischt; Zucker und
 Melassen, karamelisiert:
-– Glucose und Glucosesirup, keine Fructose enthaltend oder mit einem
 
 Einfuhrverordnung Saatgetreide und Futtermittel
 
@@ -1911,6 +1890,7 @@ Zolltarif-Nummer
 
 Warenbezeichnung
 
+– Glucose und Glucosesirup, keine Fructose enthaltend oder mit einem
 Gehalt an Fructose, auf die Trockensubstanz bezogen, von weniger als
 20 Gewichtsprozent:
 – – fest:
@@ -2204,7 +2184,7 @@ Technische einbasische Fettsäuren; saure Öle aus der Raffination:
 – – – zu Futterzwecken
 – – andere (ausgenommen Tallölfettsäuren):
 – – – zu Futterzwecken
-Zubereitete Bindemittel für Giessereiformen oder –kerne; chemische
+Zubereitete Bindemittel für Giessereiformen oder -kerne; chemische
 Erzeugnisse und Zubereitungen der chemischen Industrie oder verwandter
 Industrien (einschliesslich Mischungen von Naturprodukten), anderweit
 weder genannt noch inbegriffen:
