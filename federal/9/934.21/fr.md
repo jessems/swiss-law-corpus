@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/1202_1202_1202"
 title: "Loi fédérale du 10 octobre 1997 sur les entreprises d'armement de la Confédération (LEAC)"
 short: "LEAC"
 lang: "fr"
-version: "2001-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1202_1202_1202/20010701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1202_1202_1202-20010701-fr-pdf-a.pdf"
+version: "2003-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1202_1202_1202/20030201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1202_1202_1202-20030201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les entreprises d’armement de la Confédération
 934.21
 
 (LEAC)
-du 10 octobre 1997 (Etat le 26 juin 2001)
+du 10 octobre 1997 (Etat le 28 janvier 2003)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 64 de la constitution fédérale1;2
@@ -45,10 +45,10 @@ Société de participation financière
 1 Une société de participation financière sous forme de société anonyme gère les
 
 participations de la Confédération aux sociétés anonymes.
-2 Après
+2 Le Conseil fédéral désigne le département qui exerce les droits de la Confédération
 
-la fondation de cette société, les droits de la Confédération en tant
-qu’actionnaire sont exercés par le DDPS; celui-ci respecte la stratégie du Conseil fédéral fondée sur le rapport de propriété.
+en tant qu’actionnaire après la fondation de cette société; ce département respecte la
+stratégie du Conseil fédéral fondée sur le rapport de propriété.5
 3 La cession de la majorité du capital ou des voix de la Confédération à des tiers est
 
 soumise à l’approbation de l’Assemblée fédérale.
@@ -65,6 +65,10 @@ FF 1997 III 708
 4
 Nouvelle dénomination selon le ch. I de l’ACF du 19 déc. 1997 (non publié). Il a été tenu
 compte de cette modification dans tout le présent texte.
+5
+Nouvelle teneur selon le ch. II 12 de l'annexe à la LF du 22 mars 2002 sur l’adaptation de
+dispositions du droit fédéral en matière d’organisation, en vigueur depuis le 1er fév. 2003
+(RO 2003 187 188; FF 2001 3657).
 
 1
 
@@ -92,18 +96,18 @@ mées en sociétés anonymes de droit privé.
 2 Les actifs et les passifs ainsi que les droits et les obligations contractuels des entreprises d’armement actuelles sont transférés dans ces sociétés anonymes dans le respect des principes d’évaluation reconnus.
 3 Le Conseil fédéral règle les modalités.
 
-Art. 5a5
+Art. 5a6
 
 Recapitalisation
 
 1 La Confédération assure la dotation appropriée en capital propre des entreprises
 
 d’armement actuelles lors de leur transformation en sociétés anonymes.
-2 Le Conseil fédéral fixe les modalités, le calendrier et le montant de la recapitali-
+2 Le Conseil fédéral fixe les modalités, le calendrier et le montant de la recapitalisa-
 
-sation nécessaire. La charge qui en résulte pour la Confédération est portée au
-compte capital et amortie sur plusieurs exercices dans le compte de résultats.
-Art. 5b6
+tion nécessaire. La charge qui en résulte pour la Confédération est portée au compte
+capital et amortie sur plusieurs exercices dans le compte de résultats.
+Art. 5b7
 
 Augmentation ultérieure du capital de couverture
 
@@ -122,8 +126,8 @@ la recapitalisation nécessaire.
 
 pital et amortie sur plusieurs exercices dans le compte de résultats.
 
-5
 6
+7
 
 2
 
@@ -151,22 +155,22 @@ Art. 7
 
 Modification du droit en vigueur
 
-1. La loi sur l’organisation de l’administration7 est modifiée comme suit:
+1. La loi sur l’organisation de l’administration8 est modifiée comme suit:
 Art. 58, al. 1, let. C
 ...
-2. La loi sur l’armée et l’administration militaire8 est modifiée comme suit:
+2. La loi sur l’armée et l’administration militaire9 est modifiée comme suit:
 Art. 123, al. 2, let. a
 ...
-3. La loi fédérale sur les finances de la Confédération9 est modifiée comme suit:
+3. La loi fédérale sur les finances de la Confédération10 est modifiée comme suit:
 Art. 37, titre médian
 Abrogé
 Art. 38
 Abrogé
 
-7
-
 8
+
 9
+10
 
 [RO 1979 114, 1983 170 931 art. 59 ch. 2, 1985 699, 1987 226 ch. II 2 808, 1989 2116,
 1990 3 art. 1er 1530 ch. II 1 1587 art. 1er, 1991 362, 1992 2 art. 1er 288 annexe ch. 2 510
@@ -188,9 +192,9 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er mai 199810
+Date de l’entrée en vigueur: 1er mai 199811
 
-10
+11
 
 4
 
