@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/159"
 title: "Ordonnance du 6 mars 2000 sur le Fonds de gestion des déchets radioactifs provenant des centrales nucléaires (Ordonnance sur le fonds de gestion, OFGes)"
 short: "OFGes"
 lang: "fr"
-version: "2000-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/159/20000401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-159-20000401-fr-pdf-a.pdf"
+version: "2001-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/159/20010101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-159-20010101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 

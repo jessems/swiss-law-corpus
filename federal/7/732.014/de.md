@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/159"
 title: "Verordnung vom 6. März 2000 über den Entsorgungsfonds für Kernkraftwerke (Entsorgungsfondsverordnung, EntsFV)"
 short: "EntsFV"
 lang: "de"
-version: "2000-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/159/20000401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-159-20000401-de-pdf-a.pdf"
+version: "2001-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/159/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-159-20010101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
