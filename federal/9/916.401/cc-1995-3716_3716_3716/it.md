@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/3716_3716_3716"
 title: "Ordinanza del 27 giugno 1995 sulle epizoozie (OFE)"
 short: "OFE"
 lang: "it"
-version: "2004-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3716_3716_3716/20040701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3716_3716_3716-20040701-it-pdf-a.pdf"
+version: "2004-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3716_3716_3716/20040901/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3716_3716_3716-20040901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle epizoozie
 916.401
 
 (OFE)
-del 27 giugno 1995 (Stato 29 giugno 2004)
+del 27 giugno 1995 (Stato 7 settembre 2004)
 
 Il Consiglio federale svizzero,
 visto l’articolo 53 capoverso 1 della legge sulle epizoozie del 1° luglio 19661
@@ -428,7 +428,7 @@ Introdotta dal n. I dell’O del 28 mar. 2001 (RU 2001 1337).
 Nuovo testo giusta il n. I dell’O del 15 mar. 1999, in vigore dal 1° lug. 1999
 (RU 1999 1523).
 Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
-Nuovo testo giusta il n. I dell'O del 23 giu. 2004 (RU 2004 3065).
+Nuovo testo giusta il n. I dell’O del 23 giu. 2004 (RU 2004 3065).
 RS 916.441.22
 
 Ordinanza sulle epizoozie
@@ -486,7 +486,7 @@ alla lettera t.
 13
 14
 
-Nuovo testo giusta il n. I dell'O del 23 giu. 2004 (RU 2004 3065).
+Nuovo testo giusta il n. I dell’O del 23 giu. 2004 (RU 2004 3065).
 Nuovo testo giusta il n. I dell’O del 28 mar. 2001 (RU 2001 1337).
 Introdotta dal n. I dell’O del 28 mar. 2001 (RU 2001 1337).
 
@@ -637,7 +637,7 @@ controllo ufficiale o altrimenti contrassegnati in modo inequivocabile.
 24
 
 Introdotta dal n. I dell’O del 28 mar. 2001 (RU 2001 1337).
-Introdotto dal n. I dell'O del 23 giu. 2004 (RU 2004 3065).
+Introdotto dal n. I dell’O del 23 giu. 2004 (RU 2004 3065).
 
 7
 
@@ -1168,10 +1168,10 @@ mali con rifiuti provenienti dall’economia domestica privata del detentore.
 50
 51
 
-Nuovo testo giusta il n. I dell'O del 23 giu. 2004 (RU 2004 3065).
-Nuovo testo giusta il n. I dell'O del 23 giu. 2004 (RU 2004 3065).
+Nuovo testo giusta il n. I dell’O del 23 giu. 2004 (RU 2004 3065).
+Nuovo testo giusta il n. I dell’O del 23 giu. 2004 (RU 2004 3065).
 RS 916.441.22
-Nuovo testo giusta il n. I dell'O del 23 giu. 2004 (RU 2004 3065).
+Nuovo testo giusta il n. I dell’O del 23 giu. 2004 (RU 2004 3065).
 
 15
 
@@ -2026,21 +2026,27 @@ Nuovo testo giusta il n. I dell’O del 28 mar. 2001 (RU 2001 1337).
 
 916.401
 
-e.
-
 Agricoltura
+
+Fr.
+
+e.
 
 suini
 
 1300.—
 
-ebis.62 camelidi del nuovo mondo e selvaggina dell’ordine
+ebis.62 camelidi
+
+1500.—
+
+del nuovo mondo e selvaggina dell’ordine
 degli artiodattili tenuta in parchi
+
 f.
 
 volatili (esclusi i tacchini)
 
-1500.—
 35.—
 
 g.
@@ -2059,11 +2065,12 @@ i.
 
 colonie di api
 
+100.—
+
 k.
 
 pesci
 
-100.—
 5.— al kg
 
 4 Il Dipartimento può aumentare o ridurre le aliquote massime del 20 per cento
@@ -2621,7 +2628,7 @@ animale della categoria 2 ai sensi dell’articolo 5 OESPA.
 
 RS 817.02
 RS 916.441.22
-Nuova espressione giusta il n. I dell'O del 23 giu. 2004 (RU 2004 3065). Di detta modificazione è stato tenuto conto in tutto il presente testo.
+Nuova espressione giusta il n. I dell’O del 23 giu. 2004 (RU 2004 3065). Di detta modificazione è stato tenuto conto in tutto il presente testo.
 
 35
 
@@ -3189,9 +3196,9 @@ nizzate per tutte le epizoozie elencate nel presente capitolo.
 80
 81
 
-Nuovo testo giusta il n. I dell'O del 23 giu. 2004 (RU 2004 3065).
-Nuovo testo giusta il n. I dell'O del 23 giu. 2004 (RU 2004 3065).
-Nuovo testo giusta il n. I dell'O del 23 giu. 2004 (RU 2004 3065).
+Nuovo testo giusta il n. I dell’O del 23 giu. 2004 (RU 2004 3065).
+Nuovo testo giusta il n. I dell’O del 23 giu. 2004 (RU 2004 3065).
+Nuovo testo giusta il n. I dell’O del 23 giu. 2004 (RU 2004 3065).
 Nuovo testo giusta il n. I dell’O del 28 mar. 2001 (RU 2001 1337).
 
 43
@@ -3632,7 +3639,7 @@ b.
 
 85
 
-Nuovo testo giusta il n. I dell'O del 23 giu. 2004 (RU 2004 3065).
+Nuovo testo giusta il n. I dell’O del 23 giu. 2004 (RU 2004 3065).
 
 49
 
@@ -4094,7 +4101,7 @@ ovina e caprina.
 
 91
 
-Nuovo testo giusta il n. I dell'O del 23 giu. 2004 (RU 2004 3065).
+Nuovo testo giusta il n. I dell’O del 23 giu. 2004 (RU 2004 3065).
 
 55
 
@@ -5646,7 +5653,7 @@ occorre prelevare un campione per confermare la diagnosi.
 76
 
 Introdotto dal n. I dell’O del 9 apr. 2003 (RU 2003 956).
-Nuovo testo giusta il n. I dell'O del 23 giu. 2004 (RU 2004 3065).
+Nuovo testo giusta il n. I dell’O del 23 giu. 2004 (RU 2004 3065).
 Introdotto dal n. I dell’O del 9 apr. 2003 (RU 2003 956).
 Introdotto dal n. I dell’O del 9 apr. 2003 (RU 2003 956).
 
@@ -5728,7 +5735,7 @@ alcun agente patogeno o quando il risultato dell’analisi sierologica è negati
 104
 105
 
-Nuovo testo giusta il n. I dell'O del 23 giu. 2004 (RU 2004 3065).
+Nuovo testo giusta il n. I dell’O del 23 giu. 2004 (RU 2004 3065).
 Introdotto dal n. I dell’O del 9 apr. 2003 (RU 2003 956).
 Introdotto dal n. I dell’O del 9 apr. 2003 (RU 2003 956).
 
@@ -5806,8 +5813,8 @@ d.
 78
 
 Introdotto dal n. I dell’O del 9 apr. 2003 (RU 2003 956).
-Nuovo testo giusta il n. I dell'O del 23 giu. 2004 (RU 2004 3065).
-Abrogata dal n. I dell'O del 23 giu. 2004 (RU 2004 3065).
+Nuovo testo giusta il n. I dell’O del 23 giu. 2004 (RU 2004 3065).
+Abrogata dal n. I dell’O del 23 giu. 2004 (RU 2004 3065).
 
 Ordinanza sulle epizoozie
 
@@ -6402,7 +6409,7 @@ L’Ufficio federale emana prescrizioni tecniche sul prelievo di campioni e sull
 
 Per. introdotto dal n. I dell’O del 15 mar. 1999, in vigore dal 1° lug. 1999
 (RU 1999 1523).
-116 Introdotto dal n. I dell'O del 23 giu. 2004 (RU 2004 3065).
+116 Introdotto dal n. I dell’O del 23 giu. 2004 (RU 2004 3065).
 
 86
 
@@ -6680,9 +6687,9 @@ organi di polizia.
 90
 
 Introdotto dal n. I dell’O del 28 mar. 2001 (RU 2001 1337).
-Introdotto dal n. I dell'O del 23 giu. 2004 (RU 2004 3065).
-Introdotto dal n. I dell'O del 23 giu. 2004 (RU 2004 3065).
-Introdotto dal n. I dell'O del 23 giu. 2004 (RU 2004 3065).
+Introdotto dal n. I dell’O del 23 giu. 2004 (RU 2004 3065).
+Introdotto dal n. I dell’O del 23 giu. 2004 (RU 2004 3065).
+Introdotto dal n. I dell’O del 23 giu. 2004 (RU 2004 3065).
 
 Ordinanza sulle epizoozie
 
@@ -6744,7 +6751,7 @@ cbis.125stila modelli di documenti e istruzioni all’attenzione dei Cantoni per
 124
 125
 
-Nuovo tersto giusta il n. I dell'O del 23 giu. 2004 (RU 2004 3065).
+Nuovo tersto giusta il n. I dell’O del 23 giu. 2004 (RU 2004 3065).
 Introdotta dal n. I dell’O del 15 mar. 1999, in vigore dal 1° lug. 1999 (RU 1999 1523).
 
 91
@@ -6924,8 +6931,7 @@ sulle derrate alimentari;
 
 c.
 
-relativi al controllo delle registrazioni della somministrazione di antibiotici
-giusta l’articolo 160 capoverso 8 della legge del 29 aprile 1998130 sull’agricoltura.131
+... 130. 131
 
 4 Può essere nominato veterinario ufficiale il veterinario che ha seguito con successo
 
@@ -6982,27 +6988,28 @@ carne nonché igiene delle derrate alimentari di origine animale.
 
 4 I Cantoni provvedono a versare un’adeguata indennità ai partecipanti ai corsi.
 
-129
-130
-131
-
-94
-
-RS 817.0
-RS 910.1
-Nuovo testo giusta il n. I dell’O del 28 mar. 2001 (RU 2001 1337).
-
-Ordinanza sulle epizoozie
-
 Art. 304
-
-916.401
 
 Veterinario di controllo
 
 1 Il Cantone designa un veterinario di controllo per ogni azienda con animali ad
 
 unghia fessa o più di 50 polli.
+
+129
+130
+
+RS 817.0
+Abrogata dal n. 3 dell'all. 3 all'O del 18 ago. 2004 sui medicamenti veterinari
+(RS 812.212.27)
+131 Nuovo testo giusta il n. I dell’O del 28 mar. 2001 (RU 2001 1337).
+
+94
+
+Ordinanza sulle epizoozie
+
+916.401
+
 2 Il veterinario di controllo effettua le analisi nel quadro della sorveglianza degli
 
 effettivi dal punto di vista della polizia epizootica. Esegue inoltre i compiti affidatigli dal veterinario cantonale e dal veterinario ufficiale.
@@ -7051,6 +7058,9 @@ Formazione e attestato di capacità degli ispettori degli apiari
 1 I Cantoni organizzano, in collaborazione con la Sezione apiaria, corsi d’istruzione
 
 e complementari per la formazione degli ispettori degli apiari e i loro supplenti.
+2 Alla fine dei corsi d’istruzione, un attestato cantonale di capacità è rilasciato agli
+
+ispettori degli apiari e ai loro supplenti che in un esame abbiano dimostrato sufficienti conoscenze nelle materie seguenti:
 
 132
 
@@ -7066,9 +7076,6 @@ Nuovo testo giusta il n. I dell’O del 15 mar. 1999, in vigore dal 1° lug. 199
 916.401
 
 Agricoltura
-
-2 Alla fine dei corsi d’istruzione, un attestato cantonale di capacità è rilasciato agli
-ispettori degli apiari e ai loro supplenti che in un esame abbiano dimostrato sufficienti conoscenze nelle materie seguenti:
 
 a.
 
@@ -7117,6 +7124,9 @@ partecipano agli esperimenti in comune effettuati dai laboratori di riferimento.
 3 L’Ufficio federale e il veterinario cantonale possono designare i laboratori nei
 
 quali devono essere inviati i campioni per determinate analisi.
+4 I laboratori riconosciuti provvedono a collegarsi alla banca dati di laboratorio
+
+gestita dall’Ufficio federale al quale inviano regolarmente le indicazioni sulla prove-
 
 136
 137
@@ -7130,7 +7140,7 @@ quali devono essere inviati i campioni per determinate analisi.
 
 Nuovo testo giusta il n. I dell’O del 15 mar. 1999, in vigore dal 1° lug. 1999
 (RU 1999 1523).
-Nuovo testo giusta il n. I dell'O del 23 giu. 2004 (RU 2004 3065).
+Nuovo testo giusta il n. I dell’O del 23 giu. 2004 (RU 2004 3065).
 Nuovo testo giusta il n. I dell’O del 28 mar. 2001 (RU 2001 1337).
 RS 814.912
 Nuovo testo giusta il n. I dell’O del 20 dic. 2000 (RU 2001 259).
@@ -7141,9 +7151,7 @@ Ordinanza sulle epizoozie
 
 916.401
 
-4 I laboratori riconosciuti provvedono a collegarsi alla banca dati di laboratorio
-
-gestita dall’Ufficio federale al quale inviano regolarmente le indicazioni sulla provenienza e i risultati di tutti i campioni analizzati per accertare la presenza di epizoozie
+nienza e i risultati di tutti i campioni analizzati per accertare la presenza di epizoozie
 soggette all’obbligo di notifica.143
 4bis L’Ufficio federale può richiedere informazioni in merito a risultati di analisi
 inaspettatamente frequenti concernenti un nuovo tipo di epizoozie, non soggette
@@ -7186,7 +7194,7 @@ l’esportazione di animali e prodotti animali è modificata come segue:
 
 Nuovo testo giusta il n. I dell’O del 28 mar. 2001 (RU 2001 1337). Vedi anche l’art. 315d
 qui appresso.
-Introdotto dal n. I dell'O del 23 giu. 2004 (RU 2004 3065).
+Introdotto dal n. I dell’O del 23 giu. 2004 (RU 2004 3065).
 Nuovo testo giusta il n. I dell’O del 20 dic. 2000 (RU 2001 259).
 Introdotto dal n. I dell’O del 20 dic. 2000 (RU 2001 259). Nuovo testo giusta il n. I dell’O
 del 28 mar. 2001 (RU 2001 1337).
@@ -7400,7 +7408,7 @@ all’articolo 16 capoverso 2, non devono essere nuovamente contrassegnati a con
 100
 
 Introdotto dal n. I dell’O del 9 apr. 2003 (RU 2003 956).
-Introdotto dal n. I dell'O del 23 giu. 2004 (RU 2004 3065).
+Introdotto dal n. I dell’O del 23 giu. 2004 (RU 2004 3065).
 
 Ordinanza sulle epizoozie
 
