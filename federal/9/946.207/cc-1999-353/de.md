@@ -4,8 +4,8 @@ sr: "946.207"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/353"
 title: "Verordnung vom 23. Juni 1999 über Massnahmen gegenüber bestimmten Personen aus der ehemaligen Bundesrepublik Jugoslawien"
 lang: "de"
-version: "2002-11-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/353/20021129/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-353-20021129-de-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/353/20030101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-353-20030101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,8 @@ der Bundesrepublik Jugoslawien
 vom 23. Juni 19991 (Stand am 10. Dezember 2002)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 102 Ziffer 8 der Bundesverfassung2,3
+gestützt auf Artikel 2 des Bundesgesetzes vom 22. März 20022 über die
+Durchsetzung von internationalen Sanktionen (Embargogesetz),3
 verordnet:
 Art. 14
 Art. 25
@@ -48,16 +49,15 @@ Pfandbriefe, Derivate; Zinserträge, Dividenden oder andere Einkünfte oder
 Wertzuwächse aus Vermögenswerten; Kredite, Rechte auf Verrechnung,
 Bürgschaften, Vertragserfüllungsgarantien oder andere finanzielle Zusagen;
 Akkreditive, Konnossemente, Sicherungsübereignungen, Dokumente zur
-Verbriefung von Anteilen an Fondsvermögen oder anderen Finanzressourcen und jedes andere Finanzierungsinstrument für Exporte;
 
 AS 1999 224
 1
 Inkraftsetzung durch Präsidialbeschluss vom 15. Juli 1999
 2
-[BS I 3]. Der genannten Bestimmung entspricht Art. 184 Abs. 3 der BV vom
-18. April 1999 (SR 101).
+SR 946.231
 3
-Fassung gemäss Ziff. I der V vom 27. Nov. 2000 (AS 2001 110).
+Fassung gemäss Ziff. I der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003 (AS 2002
+3961).
 4
 Aufgehoben durch Ziff. I der V vom 19. Dez. 2001 (AS 2002 238).
 5
@@ -73,6 +73,7 @@ Aufgehoben durch Ziff. I der V vom 27. Nov. 2000 (AS 2001 110).
 
 Ein- und Ausfuhr
 
+Verbriefung von Anteilen an Fondsvermögen oder anderen Finanzressourcen und jedes andere Finanzierungsinstrument für Exporte;
 d.
 
 Sperrung von Geldern: die Verhinderung jeder Handlung, welche die Verwaltung oder die Nutzung der Gelder ermöglicht; ausgenommen sind normale Verwaltungshandlungen von Finanzinstituten;
@@ -93,33 +94,27 @@ sie unter die Sperre nach Artikel 2 Absatz 1 fallen, müssen diese dem seco unve
 2 Die Meldungen haben die Namen der Begünstigten sowie Gegenstand und Höhe
 der gesperrten Gelder zu enthalten.
 
-Art. 7
+Art. 6a11
+
+Kontrolle
+
+1 Das seco führt die Kontrollen durch.
+2 Die Kontrolle an der Grenze obliegt der Eidgenössischen Zollverwaltung.
+
+Art. 712
 
 Strafbestimmungen
 
-1 Wer vorsätzlich gegen eine Bestimmung dieser Verordnung verstösst, wird mit
+1 Wer gegen Artikel 2 dieser Verordnung verstösst, wird nach Artikel 9 des Embar-
 
-Haft oder Busse bis zu 500 000 Franken bestraft.
-2 Bei Fahrlässigkeit beträgt die Busse bis zu 50 000 Franken.
-3 Der Versuch ist strafbar.
-4 Die Strafverfolgung verjährt in fünf Jahren.
-5 Das Verwaltungsstrafrechtsgesetz11 findet Anwendung. Verstösse werden unter
+gogesetzes bestraft.
+2 Wer gegen Artikel 6 dieser Verordnung verstösst, wird nach Artikel 10 des Em-
 
-Vorbehalt von Artikel 21 Absätze 1 und 3 dieses Gesetzes vom seco verfolgt und
-beurteilt.
-6 - 7 ...12
+bargogesetzes bestraft.
+3 Verstösse nach den Artikeln 9 und 10 des Embargogesetzes werden vom seco
 
-Art. 8
-
-Zusammenarbeit mit ausländischen Behörden und
-den Vereinten Nationen
-
-1 Die für Vollzug, Kontrolle, Verhütung und Strafverfolgung zuständigen Behörden
-
-können mit den ausländischen Behörden und den Vereinten Nationen zusammenarbeiten.
-2 Sie können die ausländischen Behörden sowie die Vereinten Nationen namentlich
-um Herausgabe der erforderlichen Daten ersuchen. Zu diesem Zweck können sie
-diesen Daten bekannt geben über Beschaffenheit, Menge, Bestimmungs- und Verwendungsort, Verwendungszweck, Empfänger der Güter, Bestandteile und Techno-
+verfolgt und beurteilt; dieses kann Beschlagnahmungen oder Einziehungen anordnen.
+4 Vorbehalten bleiben die Artikel 11 und 14 Absatz 2 des Embargogesetzes.
 
 8
 9
@@ -132,121 +127,61 @@ diesen Daten bekannt geben über Beschaffenheit, Menge, Bestimmungs- und Verwend
 Aufgehoben durch Ziff. I der V vom 27. Nov. 2000 (AS 2001 110).
 Aufgehoben durch Ziff. I der V vom 10. Okt. 2000 (AS 2000 2589).
 Fassung gemäss Ziff. I der V vom 27. Nov. 2000 (AS 2001 110).
-SR 313.0
-Aufgehoben durch Ziff. I der V vom 19. Dez. 2001 (AS 2002 238).
+Eingefügt durch Ziff. I der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003 (AS 2002
+3961).
+Fassung gemäss Ziff. I der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003 (AS 2002
+3961).
 
 Massnahmen gegenüber der Bundesrepublik Jugoslawien
 
 946.207
 
-logien sowie an deren Herstellung, Lieferung oder Vermittlung beteiligte Personen,
-wenn die ausländischen Behörden oder die Vereinten Nationen:
-a.
-
-an das Amtsgeheimnis gebunden sind;
-
-b.
-
-zusichern, dass die Daten ausschliesslich zur Beschaffung der gewünschten
-Informationen verwendet werden.
-
-Art. 9
-
-Amtshilfe zu Gunsten ausländischer Behörden und
-der Vereinten Nationen
-
-1 Die für Vollzug, Kontrolle, Verhütung und Strafverfolgung zuständigen Behörden
-
-können den ausländischen Behörden oder den Vereinten Nationen die Daten nach
-Artikel 8 Absatz 2 auch bekannt geben, wenn die ersuchende Stelle:
-a.
-
-die Daten im Zusammenhang mit der Verhütung oder Verfolgung von strafbaren Handlungen benötigt;
-
-b.
-
-an das Amtsgeheimnis gebunden ist;
-
-c.
-
-bestätigt, dass die Daten nur dann in einem Strafverfahren verwendet werden, wenn die Rechtshilfe in Strafsachen nicht ausgeschlossen wäre; das
-seco entscheidet im Einvernehmen mit dem Bundesamt für Polizeiwesen;
-
-d.
-
-zusichert, dass die Daten ausschliesslich für Massnahmen nach dieser Verordnung verwendet und nicht weitergeleitet werden; und
-
-e.
-
-Gegenrecht hält.
-
-2 Das Rechtshilfegesetz13 bleibt vorbehalten. Embargoverletzungen gelten nicht als
-
-währungs-, handels- oder wirtschaftspolitische Delikte im Sinne von Artikel 3 Absatz 3 des Rechtshilfegesetzes.
-Art. 10
-
-Verwendung von Daten
-
-Die schweizerischen Behörden dürfen die Daten, die im Zusammenhang mit dieser
-Verordnung anfallen, nur zum Vollzug dieser Verordnung verwenden. Vorbehalten
-bleibt die Verwendung in einem anderen Strafverfahren, sofern konkrete Anhaltspunkte bestehen, dass die Daten in diesem Verfahren Aufschluss geben können.
+Art. 8–1013
 Art. 11
 
 Aufhebung bisherigen Rechts
 
 Die Verordnung vom 1. Juli 199814 über Massnahmen gegenüber der Bundesrepublik Jugoslawien wird aufgehoben.
+Art. 11a15
+Art. 12
+
+Inkrafttreten16
+
+1 Diese Verordnung tritt am 16. Juli 1999 um 12 Uhr in Kraft.
+2 ...17
 
 13
 14
+15
+16
+17
 
-SR 351.1
+Aufgehoben durch Ziff. I der V vom 30. Okt. 2002 (AS 2002 3961).
 [AS 1998 1845 2696, 1999 1793]
+Eingefügt durch Z. I der V vom 10. Okt. 2000 (AS 2000 2589). Aufgehoben durch Ziff. I
+der V vom 30. Okt. 2002 (AS 2002 3961).
+Fassung gemäss Ziff. I der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003 (AS 2002
+3961).
+Eingefügt durch Ziff. I der V vom 27. Nov. 2000 (AS 2001 110). Aufgehoben durch Ziff.
+I der V vom 30. Okt. 2002 (AS 2002 3961).
 
 3
 
 946.207
 
-Art. 11a15
-
 Ein- und Ausfuhr
-
-Nachführung von Anhang 2
-
-Das Eidgenössische Volkswirtschaftsdepartement kann den Anhang 2 nach Rücksprache mit dem Eidgenössischen Departement für auswärtige Angelegenheiten sowie dem Eidgenössischen Justiz- und Polizeidepartement nachführen.
-Art. 12
-
-Inkrafttreten und Geltungsdauer16
-
-1 Diese Verordnung tritt am 16. Juli 1999 um 12 Uhr in Kraft.
-2 Sie gilt bis zum 31. Dezember 2002.17
-
-15
-16
-17
-
-4
-
-Eingefügt durch Z. I der V vom 10 Okt. 2000 (AS 2000 2589). Fassung gemäss Ziff. I
-der V vom 19. Dez. 2001 (AS 2002 238).
-Fassung gemäss Ziff. I der V vom 27. Nov. 2000 (AS 2001 110).
-Eingefügt durch Ziff. I der V vom 27. Nov. 2000 (AS 2001 110). Fassung gemäss Ziff. I
-der V vom 20. Nov. 2002 (AS 2002 3963).
-
-Massnahmen gegenüber der Bundesrepublik Jugoslawien
-
-946.207
 
 Anhang 118
 
 18
 
-Aufgehoben durch Ziff. II der V vom 19. Dez. 2001 (AS 2002 238).
+4
 
-5
+Aufgehoben durch Ziff. II der V vom 19. Dez. 2001 (AS 2002 238).
 
 946.207
 
-Ein- und Ausfuhr
+Massnahmen gegenüber der Bundesrepublik Jugoslawien
 
 Anhang 219
 (Art. 2 Abs. 1 und Art. 6)
@@ -318,24 +253,18 @@ von Zabljak, Republik Montenegro
 
 19
 
-6
-
 Fassung gemäss Ziff. II der V vom 19. Dez. 2001 (AS 2002 238).
 
-Massnahmen gegenüber der Bundesrepublik Jugoslawien
+5
 
 946.207
+
+Ein- und Ausfuhr
 
 Anhang 320
 
 20
 
+6
+
 Aufgehoben durch Ziff. I der V vom 10. Okt. 2000 (AS 2000 2589).
-
-7
-
-946.207
-
-8
-
-Ein- und Ausfuhr
