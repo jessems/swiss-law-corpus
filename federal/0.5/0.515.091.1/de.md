@@ -1,0 +1,435 @@
+---
+jurisdiction: "CH"
+sr: "0.515.091.1"
+eli: "https://fedlex.data.admin.ch/eli/cc/2003/608"
+title: "Zusatzprotokoll vom 13. Oktober 1995 zu dem Übereinkommen über das Verbot oder die Beschränkung des Einsatzes bestimmter konventioneller Waffen, die übermässige Leiden verursachen oder unterschiedslos wirken können. Protokoll über blindmachende Laserwaffen (Protokoll IV)"
+lang: "de"
+version: "1998-09-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/608/19980924/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-608-19980924-de-pdf-a.pdf"
+format: "pdf"
+---
+
+0.515.091.1
+
+Übersetzung1
+
+Zusatzprotokoll
+zu dem Übereinkommen über das Verbot oder die Beschränkung
+des Einsatzes bestimmter konventioneller Waffen, die übermässige
+Leiden verursachen oder unterschiedslos wirken können
+Abgeschlossen in Genf am 13. Oktober 1995
+Von der Bundesversammlung genehmigt am 8. Dezember 19972
+Ratifikationsurkunde von der Schweiz hinterlegt am 24. März 1998
+In Kraft getreten für die Schweiz am 24. September 1998
+
+(Stand am 25. November 2003)
+
+Art. 1
+
+Zusatzprotokoll
+
+Das folgende Protokoll wird dem Übereinkommen vom 10. Oktober 19803 über das
+Verbot oder die Beschränkung des Einsatzes bestimmter konventioneller Waffen,
+die übermässige Leiden verursachen oder unterschiedslos wirken können («Übereinkommen») als Protokoll IV angefügt:
+
+«Protokoll über Blindmachende Laserwaffen (Protokoll IV)
+Art. 1
+Es ist verboten, Laserwaffen einzusetzen, die eigens dazu entworfen sind, sei es als
+ihre einzige Kampfaufgabe oder als eine ihrer Kampfaufgaben, die dauerhafte Erblindung des unbewehrten Auges, d.h. des blossen Auges oder des Auges mit Sehhilfe, zu verursachen. Die Hohen Vertragsparteien geben solche Waffen weder an
+einen Staat noch an eine nichtstaatliche Einrichtung weiter.
+Art. 2
+Beim Einsatz von Lasersystemen treffen die Hohen Vertragsparteien alle praktisch
+möglichen Vorsichtsmassnahmen, um eine dauerhafte Erblindung des unbewehrten
+Auges zu vermeiden. Zu solchen Vorsichtsmassnahmen gehören die Ausbildung
+ihrer Streitkräfte und andere praktische Massnahmen.
+
+AS 2003 4087; BBl 1997 IV 1
+1
+Der Originaltext fndet sich unter der gleichen Nummer in der französischen Ausgabe
+dieser Sammlung.
+2
+Art. 2 Abs. 1 des BB vom 8. Dez. 1997 (AS 2003 4085)
+3
+SR 0.515.091
+
+1
+
+0.515.091.1
+
+Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
+
+Art. 3
+Erblindung als Neben- oder Begleitwirkung des rechtmässigen militärischen Einsatzes von Lasersystemen einschliesslich der Lasersysteme, die gegen optische Ausrüstung eingesetzt werden, ist vom Verbot dieses Protokolls nicht erfasst.
+Art. 4
+Im Sinne dieses Protokolls bedeutet «dauerhafte Erblindung» den unumkehrbaren
+und nicht korrigierbaren Verlust des Sehvermögens, der ohne Aussicht auf Wiederherstellung schwer behindert. Eine schwere Behinderung liegt vor bei einer unter
+Verwendung beider Augen gemessenen Sehschärfe von weniger als 20/200 Snellen.»
+Art. 2
+
+Inkrafttreten
+
+Dieses Protokoll tritt nach Artikel 5 Absatz 3 und 4 des Übereinkommens4 in Kraft.
+(Es folgen die Unterschriften)
+
+4
+
+2
+
+SR 0.515.091
+
+Blindmachende Laserwaffen – Zusatzprot.
+
+0.515.091.1
+
+Geltungsbereich des Protokolls am 26. August 2003
+Vertragsstaaten
+
+Ratifikation
+
+In-Kraft-Treten
+
+Albanien
+Argentinien
+Australien*
+Bangladesch
+Belarus
+Belgien*
+Bolivien
+Bosnien und Herzegowina
+Brasilien
+Bulgarien
+China
+Costa Rica
+Dänemark
+Deutschland*
+El Salvador
+Estland
+Finnland
+Frankreich
+Griechenland*
+Guatemala
+Heiliger Stuhl
+Indien
+Irland*
+Israel*
+Italien*
+Japan
+Kambodscha
+Kanada*
+Kap Verde
+Kolumbien
+Kroatien
+Lettland
+Liechtenstein*
+Litauen
+Luxemburg
+Malediven
+Mali
+Marokko
+Mauritius
+Mexiko
+Moldau
+Mongolei
+Nauru
+Neuseeland
+
+28. August
+2002
+21. Oktober
+1998
+22. August
+1997
+6. September2000
+13. September 2000
+10. März
+1999
+21. September 2001
+11. Oktober
+2001
+4. Oktober 1999
+3. Dezember 1998
+4. November1998
+17. Dezember 1998
+30. April
+1997
+27. Juni
+1997
+26. Januar
+2000
+20. April
+2000
+11. Januar
+1996
+30. Juni
+1998
+5. August 1997
+30. August
+2002
+22. Juli
+1997
+2. September1999
+27. März
+1997
+30. Oktober
+2000
+13. Januar
+1999
+10. Juni
+1997
+25. März
+1997
+5. Januar
+1998
+16. September 1997
+6. März
+2000
+25. April
+2002
+11. März
+1998
+19. November 1997
+3. Juni
+1998
+5. August 1999
+7. September2000
+24. Oktober
+2001
+19. März
+2002
+24. Dezember 2002
+10. März
+1998
+8. September2000
+6. April
+1999
+12. November 2001
+8. Januar
+1998
+
+28. Februar
+2003
+21. April
+1999
+30. Juli
+1998
+6. März
+2001
+13. März
+2001
+10. September 1999
+21. März
+2002
+11. April
+2002
+4. April
+2000
+3. Juni
+1999
+4. Mai
+1999
+17. Juni
+1999
+30. Juli
+1998
+30. Juli
+1998
+26. Juli
+2000
+20. Oktober
+2000
+30. Juli
+1998
+30. Dezember 1998
+30. Juli
+1998
+28. Februar
+2003
+30. Juli
+1998
+2. März
+2000
+30. Juli
+1998
+30. April
+2001
+13. Juli
+1999
+30. Juli
+1998
+30. Juli
+1998
+30. Juli
+1998
+30. Juli
+1998
+6. September2000
+25. Oktober
+2002
+11. September 1998
+30. Juli
+1998
+3. Dezember 1998
+5. Februar 2000
+7. März
+2001
+24. April
+2002
+19. September 2002
+24. Juni
+2003
+10. September 1998
+8. März
+2001
+6. Oktober 1999
+12. Mai
+2002
+30. Juli
+1998
+3
+
+0.515.091.1
+
+Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
+
+Vertragsstaaten
+
+Ratifikation
+
+In-Kraft-Treten
+
+Nicaragua
+Niederlande*
+Norwegen
+Österreich*
+Pakistan
+Panama
+Peru
+Philippinen
+Portugal
+Russland
+Schweden*
+Schweiz*
+Serbien und Montenegro
+Seychellen
+Slowakei
+Slowenien
+Spanien
+Südafrika*
+Tadschikistan
+Tschechische Republik
+Ukraine
+Ungarn
+Uruguay
+Usbekistan
+Vereinigtes Königreich*
+Zypern
+
+5. Dezember 2000
+25. März
+1999
+20. April
+1998
+27. Juli
+1998
+5. Dezember 2000
+26. März
+1997
+3. Juli
+1997
+12. Juni
+1997
+12. November 2001
+9. September1999
+15. Januar
+1997
+24. März
+1998
+12. August
+2003
+8. Juni
+2000
+30. November 1999
+3. Dezember 2002
+19. Januar
+1998
+26. Juni
+1998
+12. Oktober
+1999
+10. August
+1998
+28. Mai
+2003
+30. Januar
+1998
+18. September 1998
+29. September 1997
+11. Februar
+1999
+22. Juli
+2003
+
+5. Juni
+2001
+25. September 1999
+20. Oktober
+1998
+27. Januar
+1999
+5. Juni
+2001
+30. Juli
+1998
+30. Juli
+1998
+30. Juli
+1998
+12. Mai
+2002
+9. März
+2000
+30. Juli
+1998
+24. September 1998
+12. Februar
+2004
+8. Dezember 2000
+30. Mai
+2000
+3. Juni
+2003
+30. Juli
+1998
+26. Dezember 1998
+12. April
+2000
+10. Februar
+1999
+28. November 2003
+30. Juli
+1998
+18. März
+1999
+30. Juli
+1998
+11. August
+1999
+22. Januar
+2004
+
+*
+
+Die Vorbehalte und Erklärungen, mit Ausnahme der schweizerischen Erklärung, werden
+in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der
+Internet-Seite der Vereinten Nationen: http://untreaty.un.org/ eingesehen oder bei der
+Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+
+Schweizerische Erklärung5
+Die Schweiz erklärt, dass sie das Protokoll IV über blindmachende Laserwaffen
+jederzeit anwenden wird.
+
+5
+
+4
+
+Art. 2 Abs. 1 des BB vom 8. Dez. 1997 (AS 2003 4085)
