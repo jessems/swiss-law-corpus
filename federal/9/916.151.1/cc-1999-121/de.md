@@ -4,8 +4,8 @@ sr: "916.151.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/121"
 title: "Verordnung des WBF vom 7. Dezember 1998 über Vermehrungsmaterial von Ackerpflanzen-, Futterpflanzen- und Gemüsearten (WBF-Vermehrungsmaterialverordnung Acker- und Futterpflanzen)"
 lang: "de"
-version: "2000-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/121/20000201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-121-20000201-de-pdf-a.pdf"
+version: "2002-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/121/20020601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-121-20020601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Futterpflanzenarten
 916.151.1
 
 (Saat- und Pflanzgut-Verordnung des EVD)
-vom 7. Dezember 1998 (Stand am 29. Februar 2000)
+vom 7. Dezember 1998 (Stand am 25. Juni 2002)
 
 Das Eidgenössische Volkswirtschaftsdepartement,
 gestützt auf Artikel 21 Absatz 1 der Saatgutverordnung vom 7. Dezember 19981,
@@ -90,28 +90,26 @@ Erzeugung einer Linienmischung bestimmt ist.
 
 ponenten der gleichen Art, die besondere Eigenschaften in Bezug auf ihre Anbauund Verwendungseignung aufweist.
 4 Als Lokalsorte von Getreide gilt ein Formenkreis von Pflanzen derselben Art, die
-
 aus einer natürlichen Massenzüchtung im Rahmen einer traditionellen Landwirtschaft in einer bestimmten Gegend hervorgegangen sind. Lokalsorten können aus
 mehreren morphologisch oder physiologisch voneinander abweichenden Pflanzentypen zusammengesetzt sein.
 5 Als alte Sorte gilt eine Sorte, die seit mehr als fünf Jahren aus dem Katalog gestri-
 
 chen ist, oder bei Kartoffeln eine Sorte, die mit traditionellen Methoden in einer bestimmten Gegend angebaut worden ist.
 6 Als Landsorte von Futterpflanzen gilt ein Formenkreis von Pflanzen derselben Art,
-
 die aus einer natürlichen Massenzüchtung im Rahmen einer traditionellen Landwirtschaft in einer bestimmten Gegend hervorgegangen sind und von denen eine Sortenbeschreibung für die Anerkennung besteht.
 7 Als Ökotypus von Futterpflanzen gilt ein Formenkreis von Pflanzen derselben Art,
-
 die aus einer natürlichen Züchtung unter den einer bestimmten Gegend eigenen
 ökologischen Bedingungen hervorgegangen sind. Ein Ökotypus ist aus mehreren
 morphologisch oder physiologisch voneinander abweichenden Pflanzentypen zusammengesetzt.
 8
 
-Als monözische Hanfsorte gilt eine Pflanze, die am gleichen Stock sowohl
-männliche als auch weibliche Blüten aufweist.3
+Als monözische Hanfsorte gilt eine Pflanze, die am gleichen Stock sowohl männliche als auch weibliche Blüten aufweist.3
+
 9
 
 Als diözische Hanfsorte gilt eine Pflanze, deren Stöcke entweder ganz männlich
 oder ganz weiblich sind.4
+
 10
 
 Als Monogermsaatgut von Betarüben gilt genetisch einkeimiges Saatgut.5
@@ -119,7 +117,7 @@ Als Monogermsaatgut von Betarüben gilt genetisch einkeimiges Saatgut.5
 11
 
 Als Präzisionssaatgut von Betarüben gilt Saatgut, das zur Aussaat mit Präzisionsgeräten bestimmt ist, und das entsprechend den Vorschriften im Anhang 4, Kapitel
-E, Ziffer 3, Buchstabe b und c, nur einen einzigen Keimling entwickelt. 6
+E, Ziffer 3, Buchstabe b und c, nur einen einzigen Keimling entwickelt.6
 3
 4
 5
@@ -143,7 +141,7 @@ Art. 3
 916.151.1
 
 Prebasissaatgut von Getreide, Öl- und Faserpflanzen, Futterpflanzen
-und Betarüben 7
+und Betarüben7
 
 Als Prebasissaatgut gilt Vermehrungssaatgut:
 a.
@@ -167,7 +165,7 @@ ist.
 Art. 4
 
 Basissaatgut von Getreide, Öl- und Faserpflanzen, Futterpflanzen
-und Betarüben 8
+und Betarüben8
 
 1 Als Basissaatgut gilt Vermehrungssaatgut, das:
 
@@ -247,7 +245,7 @@ h.12 zur Erzeugung von Dreiweg-Hybriden oder von Doppel-Hybriden bei Saatgut von
 Art. 5
 
 Zertifiziertes Saatgut von Getreide, Öl- und Faserpflanzen,
-Futterpflanzen und Betarüben 13
+Futterpflanzen und Betarüben13
 
 1 Als zertifiziertes Saatgut von Kanariengras, Roggen, Sorghum, Sudangras, Mais
 und Hybriden von Hafer, Gerste, Weizen, Dinkel und Triticale gilt Saatgut, das:
@@ -272,8 +270,7 @@ nach den Regeln dieser Verordnung produziert und anerkannt worden ist.
 
 2 Als zertifiziertes Saatgut der ersten Vermehrung von Hafer, Gerste, Weizen, Din-
 
-kel und Triticale ausser deren Hybriden, sowie von Lupine, Futtererbse, Wicke,
-Luzerne, monözischem Hanf, Faserlein, Öllein und Soja gilt Vermehrungssaatgut,
+kel und Triticale ausser deren Hybriden, sowie von Lupine, Futtererbse, Wicke, Luzerne, monözischem Hanf, Faserlein, Öllein und Soja gilt Vermehrungssaatgut,
 das:14
 
 11
@@ -554,7 +551,7 @@ für Basispflanzgut entspricht.
 Art. 10
 
 Saatgutposten, Zuchtgartensaatgut und Vermehrungssaatgut von
-Getreide, Öl- und Faserpflanzen, Futterpflanzen und Betarüben 18
+Getreide, Öl- und Faserpflanzen, Futterpflanzen und Betarüben18
 
 1 Als Saatgutposten gilt eine homogene Saatgutmenge mit einem beschränkten Gewicht, die in Bezug auf die Aufbereitung, Bemusterung und Bezeichnung im Hinblick auf das Inverkehrbringen und gegebenenfalls die Anerkennung eine Einheit
 darstellt.
@@ -572,7 +569,6 @@ Einheit, von der aus sämtliches Saatgut der Sorte in einer oder mehreren Genera
 tion von Saatgut bestimmt ist und das den in den Anhängen 3 und 4 für ihre Kategorie vorgesehenen Bedingungen entspricht. Als Vermehrungssaatgut gilt nur Saatgut
 einer einheitlichen Abstammung.
 6 Als Vermehrungssaatgut von Getreide sowie Öl- und Faserpflanzen im Sinne von
-
 Absatz 5 kann nur verwendet werden:
 
 18
@@ -597,20 +593,18 @@ Fassung gemäss Ziff. I des EVD vom 22. Dez. 1999, in Kraft seit 1. Febr. 2000
 
 Landwirtschaft
 
-deren Hybriden, bzw. für die Sorten von Lupine, Futtererbse, Wicke,
-Luzerne, monözischem Hanf, Faserlein, Öllein und Soja. 19
-7 Als Vermehrungssaatgut von Futterpflanzen im Sinne von Absatz 5 darf für Futterpflanzensorten ausser Lupine, Futtererbse, Wicke und Luzerne nur Prebasis- und
-Basissaatgut verwendet werden.20
+deren Hybriden, bzw. für die Sorten von Lupine, Futtererbse, Wicke, Luzerne, monözischem Hanf, Faserlein, Öllein und Soja.19
+7 Als Vermehrungssaatgut von Futterpflanzen im Sinne von Absatz 5 darf für Fut-
 
+terpflanzensorten ausser Lupine, Futtererbse, Wicke und Luzerne nur Prebasis- und
+Basissaatgut verwendet werden.20
 Art. 1121
 
 Kleinpackungen
 
 1
 
-Als Futterpflanzen-Kleinpackungen EG B gelten Packungen mit Basissaatgut, zertifiziertem Saatgut, Handelssaatgut oder mit einer Mischung von Saatgut bis zu
-einem Nettogewicht von 10 kg, ausschliesslich etwa verwendeter granulierter
-Schädlingsbekämpfungsmittel, Hüllmasse oder sonstiger fester Zusätze.
+Als Futterpflanzen-Kleinpackungen EG B gelten Packungen mit Basissaatgut, zertifiziertem Saatgut, Handelssaatgut oder mit einer Mischung von Saatgut bis zu einem Nettogewicht von 10 kg, ausschliesslich etwa verwendeter granulierter Schädlingsbekämpfungsmittel, Hüllmasse oder sonstiger fester Zusätze.
 
 2
 Als Kleinpackungen EG von Betarüben gelten Packungen mit folgendem zertifiziertem Saatgut:
@@ -634,14 +628,10 @@ Pflanzgutposten und Ausgangsmaterial von Kartoffeln
 die Aufbereitung, Bemusterung und Bezeichnung im Hinblick auf die Anerkennung
 und das Inverkehrbringen eine Einheit dar.
 2 Ein Pflanzgutposten darf nur aus Knollen einer Sorte und einer Klasse bestehen
-
 und muss durch einen einzigen Produzenten in einer einzigen Parzelle produziert
 worden sein.
-3 Auf Gesuch hin kann das Bundesamt einen Mischposten von Pflanzgut einer ein-
-
-zigen Sorte und Klasse zur Anerkennung zulassen, das vom gleichen Produzenten in
-verschiedenen Parzellen produziert wird. Falls ein Teil des Mischpostens die Anforderungen der vorgesehenen Klasse nicht erfüllt, wird die entsprechende tiefere
-Klasse für die Bezeichnung des gesamten Mischpostens verwendet.
+3 Auf Gesuch hin kann das Bundesamt einen Mischposten von Pflanzgut einer einzigen Sorte und Klasse zur Anerkennung zulassen, das vom gleichen Produzenten in
+verschiedenen Parzellen produziert wird. Falls ein Teil des Mischpostens die Anforderungen der vorgesehenen Klasse nicht erfüllt, wird die entsprechende tiefere Klasse für die Bezeichnung des gesamten Mischpostens verwendet.
 4 Als Ausgangsmaterial gilt die kleinste für die Erhaltung einer Sorte verwendete
 
 Einheit, von der aus sämtliches Pflanzgut der Sorte in einer oder mehreren Generationen erzeugt wird. Es umfasst die verschiedenen In-Vitro-Stadien.
@@ -736,13 +726,13 @@ Offizielle Prüfung der Anbau- und Verwendungseignung
 1 Die offizielle Prüfung der Anbau- und Verwendungseignung wird vom Bundesamt
 
 durchgeführt.
-2 Die offizielle Prüfung dauert je nach Art zwei bis vier Jahre. Ist aufgrund ausser-
-
-gewöhnlicher Umstände (insbesondere wegen der Wetterbedingungen oder schlechten Auflaufs) eine genügende Beurteilung der Anbau- und Verwendungseignung
+2 Die offizielle Prüfung dauert je nach Art zwei bis vier Jahre. Ist aufgrund aussergewöhnlicher Umstände (insbesondere wegen der Wetterbedingungen oder schlechten Auflaufs) eine genügende Beurteilung der Anbau- und Verwendungseignung
 nicht möglich, kann das Bundesamt die offizielle Prüfung um ein Jahr verlängern.
+
 Art. 18
 
-Offizielle Prüfung der Unterscheidbarkeit, Homogenität und Beständigkeit
+Offizielle Prüfung der Unterscheidbarkeit, Homogenität und
+Beständigkeit
 
 1 Die offiziellen Prüfungen der Unterscheidbarkeit, Homogenität und Beständigkeit
 
@@ -760,9 +750,8 @@ b.
 der ausländische Dienst darin einwilligt, dass diese Resultate im Verfahren
 für die Aufnahme in den Sortenkatalog verwendet werden.
 
-3 Auf Gesuch des Züchters oder seines Vertreters hin wahrt das Bundesamt die Ver-
+3 Auf Gesuch des Züchters oder seines Vertreters hin wahrt das Bundesamt die Vertraulichkeit der Prüfungsergebnisse und der Beschreibung der genealogischen Komponenten.
 
-traulichkeit der Prüfungsergebnisse und der Beschreibung der genealogischen Komponenten.
 Art. 19
 
 Einspracheverfahren
@@ -776,26 +765,33 @@ Art. 20
 Allgemeines
 
 Produziert und anerkannt werden darf nur Saat- und Pflanzgut:
+a.22 von einer im Sortenkatalog nach Artikel 13 oder im gemeinsamen Sortenkatalog der Europäischen Gemeinschaft23 aufgenommenen Sorte, mit Aus-
+
+22
+23
 
 10
 
-a.
-
-von einer in den Sortenkatalog aufgenommenen Sorte oder von einer Kandidatensorte;
-
-b.
-
-das direkt von Vermehrungssaatgut gemäss den Regeln nach den Artikeln
-3 - 5 oder von Vermehrungspflanzgut gemäss den Abstammungsregeln nach
-den Artikeln 7 - 9 stammt;
-
-c.
-
-das von zugelassenen Produzenten produziert wird;
+Fassung gemäss Ziff. I der V des EVD vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS
+2002 1489).
+Gemeinsamer Sortenkatalog für landwirtschaftliche Pflanzenarten, 21. Gesamtausgabe,
+ABL. C 321 A vom 9.11.1999, S.1, zuletzt geändert durch die 11. Ergänzung, ABL. C 51
+A vom 26.2.2002.
 
 Saat- und Pflanzgut-Verordnung des EVD
 
 916.151.1
+
+nahme von gentechnisch veränderten Sorten, oder von einer Kandidatensorte;
+b.
+
+das direkt von Vermehrungssaatgut gemäss den Regeln nach den Artikeln
+3–5 oder von Vermehrungspflanzgut gemäss den Abstammungsregeln nach
+den Artikeln 7–9 stammt;
+
+c.
+
+das von zugelassenen Produzenten produziert wird;
 
 d.
 
@@ -829,9 +825,8 @@ b.
 alles vorzukehren, um die Sortenreinheit der Kulturen von Saat- und Pflanzgut zu gewährleisten und den Gesundheits- und Kulturzustand des Feldes zu
 verbessern.
 
-3 Die Produzenten werden für ein Jahr zugelassen; die Zulassung wird stillschwei-
+3 Die Produzenten werden für ein Jahr zugelassen; die Zulassung wird stillschweigend von Jahr zu Jahr verlängert, sofern die Bedingungen erfüllt sind und die Qualität des Saat- und Pflanzgutes zufriedenstellend ist.
 
-gend von Jahr zu Jahr verlängert, sofern die Bedingungen erfüllt sind und die Qualität des Saat- und Pflanzgutes zufriedenstellend ist.
 Art. 22
 
 Zulassung von Vermehrungsorganisationen
@@ -865,14 +860,21 @@ a.
 
 Vermehrungsverträge nur mit zugelassenen Produzenten abzuschliessen;
 
+11
+
+916.151.1
+
+Landwirtschaft
+
 b.
 
 die Parzellen für die offizielle Feldbesichtigung anzumelden;
 
 c.
 
-die offiziellen Feldbesichtigungen zu organisieren und zu begleiten.
+die offiziellen Feldbesichtigungen zu organisieren und zu begleiten;
 
+d.24 auf Verlangen des Bundesamtes eine offizielle Beschreibung der Sorten, deren Saatgut anerkannt werden soll, zur Verfügung zu stellen.
 Art. 23
 
 Genehmigung der Parzellen und offizielle Feldbesichtigungen
@@ -880,32 +882,23 @@ Genehmigung der Parzellen und offizielle Feldbesichtigungen
 1 Um zur Produktion von anerkanntem Saat- und Pflanzgut genehmigt zu werden,
 
 müssen die Parzellen den im Anhang 3 festgelegten Anforderungen genügen.
-11
-
-916.151.1
-
-Landwirtschaft
-
 2 Die Vermehrungsorganisation muss dem Bundesamt jede Parzelle innerhalb der
-
 von ihm festgelegten Frist melden.
 3 Das Bundesamt kann die Einschreibung einer Parzelle für die offizielle Feldbe-
 
 sichtigung verweigern, falls aus den gemachten Angaben hervorgeht, dass sie die
 Genehmigungsbedingungen nicht erfüllt.
 4 Die Parzellen werden von einem zugelassenen offiziellen Kontrolleur besichtigt.
-
 Die Anzahl der Feldbesichtigungen ist im Anhang 3 festgelegt.
 5 Der Kontrolleur kann bei unbefriedigendem Befund eine zusätzliche Besichtigung
 
 innerhalb einer festgelegten Frist durchführen, sofern der Produzent dies wünscht
 und die bei der ersten Besichtigung angeordneten Massnahmen in der Zwischenzeit
 getroffen worden sind.
-6 Bei Ablehnung der Parzelle kann der Produzent innerhalb einer Frist von drei Ar-
-
-beitstagen nach ihrer Mitteilung schriftlich beim Bundesamt Einsprache erheben.
+6 Bei Ablehnung der Parzelle kann der Produzent innerhalb einer Frist von drei Arbeitstagen nach ihrer Mitteilung schriftlich beim Bundesamt Einsprache erheben.
 Das Bundesamt ist verpflichtet, innerhalb von sieben Tagen nach Eingang der Einsprache eine Gegenexpertise durchzuführen. Innerhalb dieser Frist dürfen keine
 Veränderungen am Zustand der Kulturen vorgenommen werden.
+
 Art. 24
 
 Anerkennung von Saatgutposten
@@ -922,13 +915,23 @@ b.
 gemäss der Kontrolle eines offiziellen Musters den Anforderungen nach Anhang 4 für die betroffene Kategorie entspricht.
 
 2 Die offiziellen Muster werden unmittelbar nach beendeter Reinigung der einzelnen
-
 Posten durch eine vom Bundesamt zugelassene Person gezogen und an das offizielle
 Laboratorium geschickt. Die Vermehrungsorganisationen behalten während mindestens einem Jahr ein Doppel von jedem offiziellen Muster. Die Posten- und Mustergrössen sind in Anhang 4 festgelegt.
 3 Abgewiesene Posten können nach einer zusätzlichen Aufbereitung (Trocknung,
 
 Nachreinigung usw.) erneut zur Anerkennung vorgelegt werden. Zu diesem Zweck
 muss ein neues offizielles Muster gezogen werden.
+24
+
+12
+
+Eingefügt durch Ziff. I der V des EVD vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS
+2002 1489).
+
+Saat- und Pflanzgut-Verordnung des EVD
+
+916.151.1
+
 4 Die Anerkennung eines Postens gilt nur für die unmittelbar auf die Prüfung des
 
 Musters folgende Saatperiode. Für überlagertes Saatgut muss die Anerkennung neu
@@ -939,13 +942,6 @@ visorisch anerkennen und ihr Inverkehrbringen bis zum ersten Abnehmer bewilligen
 Ein offizielles Muster wird sofort nach der Aufbereitung des Postens gezogen und
 an ein offizielles Labor gesandt. Das Inverkehrbringen muss sofort gestoppt werden,
 wenn das offizielle Muster gemäss den Ergebnissen der Untersuchung den in Anhang 4 festgelegten Anforderungen nicht entspricht.
-
-12
-
-Saat- und Pflanzgut-Verordnung des EVD
-
-916.151.1
-
 6 In Abweichung von Absatz 1 und von Artikel 20 Buchstabe f kann auch Prebasis-
 
 und Basissaatgut anerkannt werden, dessen Keimfähigkeit den in Anhang 4 festgelegten Anforderungen nicht entspricht. Der Lieferant deklariert die Keimfähigkeit
@@ -983,6 +979,12 @@ Pflanzgutes verfügen und einen Ausbildungskurs des Bundesamtes besucht haben.
 amtes zu besuchen und sich in der Ausübung ihres Amtes an seine Weisungen zu
 halten.
 
+13
+
+916.151.1
+
+Landwirtschaft
+
 5. Abschnitt: Inverkehrbringen
 Art. 27
 
@@ -994,35 +996,22 @@ a.
 
 anerkannt worden ist; und
 
-b.
-
-von einer in den Sortenkatalog aufgenommenen Sorte stammt.
-
-2 Nach Ablauf der Aufnahme einer Sorte in den Sortenkatalog kann das entspre-
-
-chende Saat- und Pflanzgut noch während einer Übergangsfrist von zwei Jahren
+b.25 von einer Sorte stammt, die im Sortenkatalog nach Artikel 13 oder die, mit
+Ausnahme von gentechnisch veränderten Sorten, im gemeinsamen Sortenkatalog der europäischen Gemeinschaft26 aufgenommen ist.
+2 Nach Ablauf der Aufnahme einer Sorte in den Sortenkatalog kann das entsprechende Saat- und Pflanzgut noch während einer Übergangsfrist von zwei Jahren
 verkauft werden.
 3 Saat- und Pflanzgut darf nur in homogenen Posten in gemäss den Anforderungen
 
-nach Artikel 25 oder einem als gleichwertig anerkannten System offiziell verschlos-
-
-13
-
-916.151.1
-
-Landwirtschaft
-
-senen und mit einer offiziellen Etikette versehenen Verpackungen in Verkehr gebracht werden.
+nach Artikel 25 oder einem als gleichwertig anerkannten System offiziell verschlossenen und mit einer offiziellen Etikette versehenen Verpackungen in Verkehr gebracht werden.
 4 Bei vorübergehenden generellen Versorgungsschwierigkeiten kann das Bundesamt
 
 gestatten, dass Aushilfssaat- oder -pflanzgut, das den Anforderungen nach Artikel 20 nicht entspricht, in Verkehr gebracht wird. Das Bundesamt verfügt die Anforderungen an das Aushilfssaat- oder -pflanzgut von Fall zu Fall.
 5 Zu Forschungszwecken kann das Bundesamt das Inverkehrbringen kleiner Mengen
-
 von Saat- und Pflanzgut gestatten, das den Anforderungen nach Artikel 20 nicht entspricht.
 6 Sofern es der Gesundheitszustand des Saat- und Pflanzgutes erfordert, kann das
-
 Bundesamt anordnen, dass dieses, wenn es in Verkehr gebracht werden soll, mit einer Methode behandelt wird, die eine wirksame Bekämpfung der durch Saat- und
 Pflanzgut übertragbaren Krankheiten und Schädlinge erlaubt.
+
 Art. 28
 
 Etiketten
@@ -1030,6 +1019,12 @@ Etiketten
 Die Verpackungen sind auf der Aussenseite mit einer den Anforderungen nach Anhang 5 entsprechenden offiziellen Etikette zu versehen. Die Etikette muss entweder
 auf die Verpackung geklebt oder im Verschlusssystem integriert und unzerreissbar
 sein. Die Farbe der Etikette ist:
+
+25
+26
+
+14
+
 a.
 
 weiss mit einem violetten diagonalen Streifen für Prebasissaat- und pflanzgut;
@@ -1041,6 +1036,15 @@ weiss für Basissaat- und -pflanzgut;
 c.
 
 blau für zertifiziertes Saat- und Pflanzgut oder Saatgut der ersten Vermehrung;
+Fassung gemäss Ziff. I der V des EVD vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS
+2002 1489).
+Gemeinsamer Sortenkatalog für landwirtschaftliche Pflanzenarten, 21. Gesamtausgabe,
+ABL. C 321 A vom 9.11.1999, S.1, zuletzt geändert durch die 11. Ergänzung, ABL. C 51
+A vom 26.2.2002.
+
+Saat- und Pflanzgut-Verordnung des EVD
+
+916.151.1
 
 d.
 
@@ -1075,18 +1079,12 @@ und die mit dem Vermerk «nicht zertifiziertes Material, Lokalsorte, Inverkehrbr
 2 Das Bundesamt kann Anforderungen an die Beschreibung der Lokalsorte und das
 
 Referenzmuster festlegen. Es kann die Höchstmenge an Saatgut festlegen, die pro
-14
-
-Saat- und Pflanzgut-Verordnung des EVD
-
-916.151.1
-
 Lokalsorte in Verkehr gebracht werden darf. Zu diesem Zweck führen die Produzenten von Lokalsorten-Saatgut zu Handen des Bundesamtes über die in Verkehr gebrachten Mengen an solchem Saatgut Buch.
 3 Die Absätze 1 und 2 sind ebenfalls auf Saat- oder Pflanzgut von alten Sorten sowie
-
 auf Ökotypen und anderes Vermehrungsmaterial anwendbar, das mit dem Ziel der
 Erhaltung und Nutzung der phytogenetischen Ressourcen für Landwirtschaft und
 Ernährung in Verkehr gebracht wird.
+
 Art. 30
 
 Kandidatensorten
@@ -1114,6 +1112,12 @@ Erstes Inverkehrbringen
 In der Schweiz produziertes anerkanntes Saat- und Pflanzgut darf nur von zugelassenen Vermehrungsorganisationen nach Artikel 22 erstmals in Verkehr gebracht
 werden.
 
+15
+
+916.151.1
+
+Landwirtschaft
+
 2. Kapitel: Besondere Bestimmungen
 1. Abschnitt: Getreide
 Art. 32
@@ -1123,23 +1127,12 @@ Aufnahme in den Sortenkatalog
 1 Die Sortenkomponenten und Linienmischungen sind im Sortenkatalog nach Arti-
 
 kel 13 als solche bezeichnet. Die Zusammensetzung der Linienmischungen ist vorbestimmt.
-2 In Abweichung von den Bestimmungen nach Artikel 5 Absatz 1 der Saatgutver-
+2 In Abweichung von den Bestimmungen nach Artikel 5 Absatz 1 der Saatgutverordnung vom 7. Dezember 199827 wird:
 
-ordnung vom 7. Dezember 199822 wird:
 a.
-
-22
 
 für die Aufnahme von Sortenkomponenten auf jegliche Anforderung in Bezug auf ihre Anbau- und Verwendungseignung und die Bezeichnung der
 Sorte verzichtet;
-
-SR 916.151
-
-15
-
-916.151.1
-
-Landwirtschaft
 
 b.
 
@@ -1166,9 +1159,9 @@ worden ist, auf die im betreffenden Land durchgeführten Prüfungen, sofern
 diese unter agronomischen und klimatischen Bedingungen stattgefunden haben, die vom Bundesamt als mit den schweizerischen Verhältnissen vergleichbar anerkannt werden.
 
 4 Das Bundesamt kann ein Aufnahmegesuch ablehnen, wenn aus den gemachten
-
 Angaben hervorgeht, dass eines der beobachteten Merkmale der betreffenden Sorte
 den Ausscheidungswert nach Anhang 2 erreicht.
+
 Art. 33
 
 Anerkennung eines Versuchsnetzes für die Vorprüfung
@@ -1177,9 +1170,18 @@ Anerkennung eines Versuchsnetzes für die Vorprüfung
 
 sorten sind an das Bundesamt jährlich, innerhalb der von ihm bestimmten Fristen
 und gemäss seinen Weisungen zu richten.
-2 Der Gesuchsteller hat dem Bundsamt ein Referenzmuster von jeder im Versuchs-
+2 Der Gesuchsteller hat dem Bundsamt ein Referenzmuster von jeder im Versuchsnetz angelegten Sorte zu liefern und ihm einen permanenten Zutritt zum Versuchsnetz zu gewährleisten.
 
-netz angelegten Sorte zu liefern und ihm einen permanenten Zutritt zum Versuchsnetz zu gewährleisten.
+27
+
+16
+
+SR 916.151
+
+Saat- und Pflanzgut-Verordnung des EVD
+
+916.151.1
+
 3 Die Vorprüfung dauert mindestens ein Jahr.
 4 Ein Versuchsnetz wird anerkannt, wenn:
 
@@ -1201,12 +1203,6 @@ Art. 34
 Vermehrungsorganisationen
 
 1 Die Vermehrungsorganisationen sind verpflichtet:
-
-16
-
-Saat- und Pflanzgut-Verordnung des EVD
-
-916.151.1
 
 a.
 
@@ -1247,19 +1243,6 @@ Vorprüfungen von Sorten
 
 Aufnahmegesuch eingereicht worden ist, in einer Vorprüfung während zweier Jahre
 durch das Bundesamt geprüft.
-2 Bei Sorten, die bereits in einen Sortenkatalog eines anderen Landes aufgenommen
-
-worden sind, das über ein gleichwertiges Aufnahmeverfahren verfügt, kann das
-Bundesamt auf Ersuchen des Gesuchstellers auf die Durchführung des zweiten Vorprüfungsjahres verzichten. Gegebenenfalls muss der Gesuchsteller Angaben zur Anbau- und Verwendungseignung auf der Grundlage der Ergebnisse der Aufnahmeprüfungen für den ausländischen Sortenkatalog liefern. Diese Resultate werden berücksichtigt, sofern die agronomischen und klimatischen Verhältnisse vom Bundesamt als mit den schweizerischen Verhältnissen vergleichbar anerkannt werden.
-3 Das Bundesamt kann ein Aufnahmegesuch ablehnen, wenn die Ergebnisse der
-
-Vorversuche zeigen, dass die Sorte die in Anhang 2 festgelegten Anforderungen
-nicht erfüllt.
-Art. 37
-
-Vermehrungsorganisationen
-
-Die Vermehrungsorganisationen sind verpflichtet:
 
 17
 
@@ -1267,6 +1250,18 @@ Die Vermehrungsorganisationen sind verpflichtet:
 
 Landwirtschaft
 
+2 Bei Sorten, die bereits in einen Sortenkatalog eines anderen Landes aufgenommen
+worden sind, das über ein gleichwertiges Aufnahmeverfahren verfügt, kann das
+Bundesamt auf Ersuchen des Gesuchstellers auf die Durchführung des zweiten Vorprüfungsjahres verzichten. Gegebenenfalls muss der Gesuchsteller Angaben zur Anbau- und Verwendungseignung auf der Grundlage der Ergebnisse der Aufnahmeprüfungen für den ausländischen Sortenkatalog liefern. Diese Resultate werden berücksichtigt, sofern die agronomischen und klimatischen Verhältnisse vom Bundesamt als mit den schweizerischen Verhältnissen vergleichbar anerkannt werden.
+3 Das Bundesamt kann ein Aufnahmegesuch ablehnen, wenn die Ergebnisse der
+Vorversuche zeigen, dass die Sorte die in Anhang 2 festgelegten Anforderungen
+nicht erfüllt.
+
+Art. 37
+
+Vermehrungsorganisationen
+
+Die Vermehrungsorganisationen sind verpflichtet:
 a.
 
 dem Bundesamt die an die zugelassenen Produzenten abgegebenen Vermehrungsposten gemäss seinen Weisungen zu melden;
@@ -1297,22 +1292,24 @@ Klasse E
 Klasse E
 Klasse A
 2 Auf Gesuch hin und sofern die Abstammung und die Anforderungen an die Posten
-
 von importiertem Pflanzgut jenen einer Klasse nach Artikel 8 entsprechen, kann das
 Bundesamt von Fall zu Fall bestimmen, dass die zur Produktion zugelassene Klasse
 die entsprechende tiefere Klassenbezeichnung erhält.
 3 Das Bundsamt legt von Fall zu Fall spezifische Anforderungen an die Produktion
-
 von Ausgangsmaterial fest.
-4 Eine
-
-Parzelle, welche den Anforderungen der angemeldeten Klasse nicht entspricht, kann für die Produktion einer tieferen Klasse genehmigt werden, wenn sie
+4 Eine Parzelle, welche den Anforderungen der angemeldeten Klasse nicht entspricht, kann für die Produktion einer tieferen Klasse genehmigt werden, wenn sie
 die entsprechenden Bedingungen erfüllt.
-
 5 Verpackungen nach Artikel 25 müssen neu und die Behältnisse sauber und frei von
 
 Rückständen von Keimhemmungsmitteln sein.
+
+18
+
+Saat- und Pflanzgut-Verordnung des EVD
+
 Art. 39
+
+916.151.1
 
 Anerkennung von Pflanzgutposten von Kartoffeln
 
@@ -1346,13 +1343,6 @@ der Überprüfung des sortierten Postens.
 3 Die offiziellen Muster werden von einer zugelassenen Person gezogen und an das
 
 Laboratorium des Bundesamtes geschickt.
-
-18
-
-Saat- und Pflanzgut-Verordnung des EVD
-
-916.151.1
-
 4 Pflanzgutposten werden nach der Sortierung durch einen zugelassenen Kontrolleur
 
 überprüft.
@@ -1370,16 +1360,20 @@ Inverkehrbringen
 1 Das Bundesamt kann die Gleichwertigkeit der Klassen von im Ausland produzier-
 
 tem Pflanzgut mit den in den Artikeln 7 - 9 festgelegten Klassen ermitteln.
-2 Mit keimhemmenden Präparaten behandeltes Pflanzgut darf nicht in Verkehr ge-
-
-bracht werden.
+2 Mit keimhemmenden Präparaten behandeltes Pflanzgut darf nicht in Verkehr gebracht werden.
 3 Das Bundesamt kann Pflanzgutmuster ziehen und sie kontrollieren lassen, um ihre
 
 Übereinstimmung mit den Anforderungen dieser Verordnung, insbesondere jenen
 nach Anhang 6, zu überprüfen.
 
-3. Abschnitt: Futter-, Öl- und Faserpflanzen 23
-Art. 40a24
+19
+
+916.151.1
+
+Landwirtschaft
+
+3. Abschnitt: Futter-, Öl- und Faserpflanzen28
+Art. 40a29
 
 Aufnahme in den Sortenkatalog
 
@@ -1395,50 +1389,37 @@ b.
 
 falls die Sorte schon in einen ausländischen Sortenkatalog aufgenommen
 worden ist, auf die im betreffenden Land durchgeführten Prüfungen, sofern
-diese unter agronomischen und klimatischen Bedingungen stattgefunden
-haben, die vom Bundesamt als mit den schweizerischen Verhältnissen vergleichbar anerkannt werden.
+diese unter agronomischen und klimatischen Bedingungen stattgefunden haben, die vom Bundesamt als mit den schweizerischen Verhältnissen vergleichbar anerkannt werden.
 
 2 Bei Futterpflanzen wird die Vorprüfung nur für Ackerbohnen, Futtererbsen und
+
 Lupinen durchgeführt.
 3 Das Bundesamt kann ein Aufnahmegesuch ablehnen, wenn aus den gemachten
 
 Angaben hervorgeht, dass eines der beobachteten Merkmale der betreffenden Sorte
 den Ausscheidungswert nach Anhang 2 erreicht.
-
-23
-24
-
-Ursprünglich vor Art. 41. Fassung gemäss Ziff. I des EVD vom 22. Dez. 1999, in Kraft
-seit 1. Febr. 2000 (AS 2000 513).
-Eingefügt durch Ziff. I des EVD vom 22. Dez. 1999, in Kraft seit 1. Febr. 2000 (AS 2000
-513).
-
-19
-
-916.151.1
-
-Art. 40b25
-
-Landwirtschaft
+Art. 40b30
 
 Vorprüfungen
 
 1 Die Vorprüfungen müssen mindestens ein Jahr dauern und wenigstens zwei Ver-
 
-suchsorte in der Schweiz oder im Ausland bei vergleichbaren agronomischen
-Bedingungen umfassen.
+suchsorte in der Schweiz oder im Ausland bei vergleichbaren agronomischen Bedingungen umfassen.
 2 Die Resultate müssen eine statistische Auswertung erlauben.
 
 Art. 41
 
 Produktion von anerkanntem Saatgut
 
-1 In Abweichung von den Bestimmungen nach Artikel 20 Buchstabe a lässt das
-
-Bundesamt auch die in der Sortenliste der OECD aufgeführten Sorten von Futterpflanzen, mit Ausnahme der gentechnisch veränderten Sorten, zur Produktion und
-Anerkennung zu.26 In solchen Fällen muss der Züchter oder sein Vertreter dem
-Bundesamt eine offizielle Beschreibung der Sorte liefern.
+1 ... 31
 2 Die Vermehrungsorganisationen sind verpflichtet:
+
+28
+29
+30
+31
+
+20
 
 a.
 
@@ -1453,9 +1434,22 @@ dem Bundesamt das an die zugelassenen Produzenten abgegebene Vermehrungssaatgut 
 c.
 
 dem Bundesamt genaue Aufzeichnungen über die Mengen von anerkanntem
-Saatgut, das abgeliefert, aufbereitet und in Verkehr gebracht worden ist, sowie über die Anzahl verwendeter offizieller Etiketten zur Verfügung zu
-stellen.
+Saatgut, das abgeliefert, aufbereitet und in Verkehr gebracht worden ist, so-
 
+Ursprünglich vor Art. 41. Fassung gemäss Ziff. I des EVD vom 22. Dez. 1999, in Kraft
+seit 1. Febr. 2000 (AS 2000 513).
+Eingefügt durch Ziff. I des EVD vom 22. Dez. 1999, in Kraft seit 1. Febr. 2000 (AS 2000
+513).
+Eingefügt durch Ziff. I des EVD vom 22. Dez. 1999, in Kraft seit 1. Febr. 2000 (AS 2000
+513).
+Aufgehoben durch Ziff. I der V des EVD vom 8. März 2002 (AS 2002 1489).
+
+Saat- und Pflanzgut-Verordnung des EVD
+
+916.151.1
+
+wie über die Anzahl verwendeter offizieller Etiketten zur Verfügung zu
+stellen.
 3 Eine Vermehrungsorganisation kann eine oder mehrere durch das Bundesamt zu-
 
 gelassene Reinigungsstellen betreiben. Jede Reinigungsstelle muss die Bedingungen
@@ -1467,12 +1461,6 @@ Produktion und Zulassung von Handelssaatgut
 1 In Abweichung von den Artikeln 20 - 24 lässt das Bundesamt einen Saatgutposten
 
 als Handelssaatgut zu, sofern:
-
-25
-26
-
-20
-
 a.
 
 er unter der Verantwortung einer zugelassenen Vermehrungsorganisation
@@ -1485,15 +1473,6 @@ er die Anforderungen nach Anhang 4 für Handelssaatgut gemäss der Kontrolle ein
 c.
 
 das Saatgut artenecht ist.
-
-Eingefügt durch Ziff. I des EVD vom 22. Dez. 1999, in Kraft seit 1. Febr. 2000 (AS 2000
-513).
-Fassung gemäss Ziff. I des EVD vom 22. Dez. 1999, in Kraft seit 1. Febr. 2000
-(AS 2000 513).
-
-Saat- und Pflanzgut-Verordnung des EVD
-
-916.151.1
 
 2 Die offiziellen Muster werden unmittelbar nach beendeter Reinigung der einzelnen
 
@@ -1538,12 +1517,17 @@ von ihnen aufbereiteten Saatgutes zu garantieren;
 b.
 
 dem Bundesamt eine Buchführung über die Mengen von anerkanntem Saatgut und Handelssaatgut, das eingeführt, in der Schweiz gekauft, abgeliefert,
+
+21
+
+916.151.1
+
+Landwirtschaft
+
 aufbereitet und in Verkehr gebracht wird, sowie über die Anzahl verwendeter offizieller Etiketten oder Lieferanten-Etiketten zur Verfügung zu stellen.
-
-4 Eine Aufbereitungsorganisation kann eine oder mehrere durch das Bundesamt zu-
-
-gelassene Aufbereitungszentralen betreiben. Jede Aufbereitungszentrale muss die
+4 Eine Aufbereitungsorganisation kann eine oder mehrere durch das Bundesamt zugelassene Aufbereitungszentralen betreiben. Jede Aufbereitungszentrale muss die
 Bedingungen nach Absatz 1 Buchstaben a und b erfüllen.
+
 Art. 44
 
 Aufbereitung in Kleinpackungen
@@ -1553,30 +1537,16 @@ Aufbereitung in Kleinpackungen
 zugelassene Aufbereitungsorganisationen dürfen Futterpflanzensaatgut in
 Kleinpackungen aufbereiten.
 2 Futterpflanzensaatgut kann in Kleinpackungen EG B aufbereitet werden. Dieser
-
 Vorgang ist den Vorschriften nach Artikel 25 unterstellt, wobei die offizielle Etikette durch eine den Anforderungen nach Anhang 5 entsprechende Etikette zu ersetzen ist.
 3 Kleinpackungen werden vom Bundesamt mit einer Seriennummer versehen. Diese
-
 Nummer kann auf der Etikette des Lieferanten angebracht werden.
-21
-
-916.151.1
 
 Art. 45
 
-Landwirtschaft
-
 Inverkehrbringen
 
-1 In Abweichung von Artikel 27 Absatz 1 Buchstabe b kann auch Saatgut von Fut-
-
-terpflanzen einer in der Sortenliste der OECD aufgeführten Sorte in Verkehr
-gebracht werden; ausgenommen sind gentechnisch veränderte Sorten.27
-1bis In Abweichung von Artikel 27 Absatz 1 Buchstabe b und mit Ausnahme von
-
-Sojasorten und gentechnisch veränderten Sorten kann auch Saatgut von Öl- und
-Faserpflanzen der im Gemeinsamen Sortenkatalog der Europäischen Gemeinschaft28
-aufgeführten Sorten in Verkehr gebracht werden.29
+1 ...32
+1bis ...33
 2 In Abweichung von Artikel 27 Absatz 1 Buchstabe a können auch homogene Saatgutposten der Kategorie «Handelssaatgut» der folgenden Arten in Verkehr gebracht werden:
 
 Antyllis vulneraria
@@ -1593,8 +1563,21 @@ Phalaris aquatica L.
 Poa annua L.
 Sinapis alba L.
 Trigonella foenum-graecum L.
+32
+33
+
+22
+
+Aufgehoben durch Ziff. I der V des EVD vom 8. März 2002 (AS 2002 1489).
+Eingefügt durch Ziff. I des EVD vom 22. Dez. 1999 (AS 2000 513). Aufgehoben durch
+Ziff. I der V des EVD vom 8. März 2002 (AS 2002 1489).
+
+Saat- und Pflanzgut-Verordnung des EVD
+
+916.151.1
+
 Vicia faba L. (partim)
-Vicia pannonica Crantz.30
+Vicia pannonica Crantz.34
 3 Das Bundesamt kann das Inverkehrbringen von Ökotypen von nicht unter Absatz 2
 aufgeführten Arten mit dem Ziel der Nutzung und Erhaltung der phytogenetischen
 Ressourcen erlauben; es legt entsprechende Bedingungen fest.
@@ -1602,31 +1585,12 @@ Ressourcen erlauben; es legt entsprechende Bedingungen fest.
 
 gut von Futterpflanzen mit einer den Anforderungen nach Anhang 5 entsprechenden
 Etikette des Lieferanten versehen sein.
-27
-28
-29
-30
-
-22
-
-Fassung gemäss Ziff. I des EVD vom 22. Dez. 1999, in Kraft seit 1. Febr. 2000
-(AS 2000 513).
-Amtsblatt der Europäischen Gemeinschaften, Gemeinsamer Sortenkatalog für landwirtschaftliche Pflanzenarten, 20. Gesamtausgabe, C 264 A, 30.08.97, 1. Ergänzung C 63 A, 05.03.99.
-Eingefügt durch Ziff. I des EVD vom 22. Dez. 1999, in Kraft seit 1. Febr. 2000
-(AS 2000 513).
-Fassung gemäss Ziff. I des EVD vom 22. Dez. 1999, in Kraft seit 1. Febr. 2000
-(AS 2000 513).
-
-Saat- und Pflanzgut-Verordnung des EVD
-
-916.151.1
-
 5 Das erste Inverkehrbringen von in der Schweiz produziertem Handelssaatgut darf
 
 nur durch zugelassene Vermehrungsorganisationen nach Artikel 22 erfolgen.
 6 Das erste Inverkehrbringen von in der Schweiz produzierten Saatgutmischungen
 
-und Kleinpackungen von Futterpflanzen ist den zugelassenen Aufbereitungsorganisationen nach Artikel 43 vorbehalten.31
+und Kleinpackungen von Futterpflanzen ist den zugelassenen Aufbereitungsorganisationen nach Artikel 43 vorbehalten.35
 Art. 46
 
 Saatgutmischungen
@@ -1638,7 +1602,7 @@ a.
 die einzelnen Bestandteile der Mischung vor ihrer Vermischung den auf sie
 anwendbaren Regeln für das Inverkehrbringen entsprechen;
 
-b.32 die Mischung nur Gattungen und Arten nach Anhang 1 sowie Gemüse enthält; ausgenommen sind nicht für Futterzwecke bestimmte Futterpflanzensorten;
+b.36 die Mischung nur Gattungen und Arten nach Anhang 1 sowie Gemüse enthält; ausgenommen sind nicht für Futterzwecke bestimmte Futterpflanzensorten;
 c.
 
 die Zusammensetzung der Mischung dem Bundesamt gemeldet wird;
@@ -1649,6 +1613,10 @@ die Mischung durch eine vom Bundesamt zugelassene Aufbereitungsorganisation aufb
 
 2 In Abweichung von Absatz 1 Buchstabe b:
 
+34
+35
+36
+
 a.
 
 können als Mischungen mit Wiesenblumenzusatz gekennzeichnete Mischungen von Futterpflanzensaatgut Arten enthalten, die nicht unter Anhang 1 aufgeführt sind;
@@ -1656,23 +1624,6 @@ können als Mischungen mit Wiesenblumenzusatz gekennzeichnete Mischungen von Fut
 b.
 
 können Saatgutmischungen, die für eine andere Verwendung als für Futterzwecke und Rasen bestimmt sind (z.B. Buntbrache, Blumenwiesen und Skipistenbegrünungen) und entsprechend gekennzeichet sind, Saatgut von Arten enthalten, die nicht in Anhang 1 aufgeführt sind.
-
-4. Abschnitt:33 Betarüben
-Art. 47
-
-Aufnahme in den Sortenkatalog
-
-1 Die Angaben über die Anbau- und Verwendungseignung nach Artikel 16 Absatz 2
-
-Buchstabe a stützen sich auf die im Ausland durchgeführten Prüfungen, sofern diese
-unter agronomischen und klimatischen Bedingungen stattgefunden haben, die vom
-Bundesamt als mit den schweizerischen Verhältnissen vergleichbar anerkannt werden.
-2 Das Bundesamt kann ein Aufnahmegesuch ablehnen, wenn aus den gemachten
-Angaben hervorgeht, dass die betreffende Sorte offensichtlich die im Anhang 2 festgelegten Anforderungen nicht erfüllt.
-
-31
-32
-33
 
 Fassung gemäss Ziff. I des EVD vom 22. Dez. 1999, in Kraft seit 1. Febr. 2000
 (AS 2000 513).
@@ -1685,13 +1636,22 @@ Fassung gemäss Ziff. I des EVD vom 22. Dez. 1999, in Kraft seit 1. Febr. 2000
 
 916.151.1
 
-Art. 48
-
 Landwirtschaft
 
-Inverkehrbringen
+4. Abschnitt:37 Betarüben
+Art. 47
 
-In Abweichung von Artikel 27 Absatz 1 Buchstabe b kann auch Saatgut von Betarüben einer im Gemeinsamen Sortenkatalog der Europäischen Gemeinschaft34 aufgeführten Sorte in Verkehr gebracht werden; ausgenommen sind gentechnisch veränderte Sorten.
+Aufnahme in den Sortenkatalog
+
+1 Die Angaben über die Anbau- und Verwendungseignung nach Artikel 16 Absatz 2
+
+Buchstabe a stützen sich auf die im Ausland durchgeführten Prüfungen, sofern diese
+unter agronomischen und klimatischen Bedingungen stattgefunden haben, die vom
+Bundesamt als mit den schweizerischen Verhältnissen vergleichbar anerkannt werden.
+2 Das Bundesamt kann ein Aufnahmegesuch ablehnen, wenn aus den gemachten
+Angaben hervorgeht, dass die betreffende Sorte offensichtlich die im Anhang 2 festgelegten Anforderungen nicht erfüllt.
+
+Art. 4838
 Art. 49
 ...
 
@@ -1700,17 +1660,48 @@ Art. 50
 
 Vollzug
 
-Das Bundesamt vollzieht diese Verordnung; es kann die erforderlichen Vollzugsbestimmungen erlassen.
-Art. 50a35
+1 Das Bundesamt vollzieht diese Verordnung; es kann die erforderlichen Vollzugs-
+
+bestimmungen erlassen.
+2 Es gibt die Anpassungen des gemeinsamen Sortenkatalogs der Europäischen Ge-
+
+meinschaft4 für die Verweise in den Artikeln 20 und 27 bekannt.39
+Art. 50a40
 
 Änderung bisherigen Rechts
 
-Das landwirtschaftliche Hilfsstoffbuch, Sämereienbuch vom 6. Juni 197436 wird wie
+Das landwirtschaftliche Hilfsstoffbuch, Sämereienbuch vom 6. Juni 197441 wird wie
 folgt geändert:
 Art. 25 Abs.1 Ziff. 5, 27 Abs. 1 Ziff. 4, 8, 10, 11, 13 und 14 und Art. 29 Abs. 1 Ziff. 1
 und 2
 Aufgehoben
+37
+38
+4
+
+39
+40
+41
+
+24
+
+Fassung gemäss Ziff. I des EVD vom 22. Dez. 1999, in Kraft seit 1. Febr. 2000
+(AS 2000 513).
+Aufgehoben durch Ziff. I der V des EVD vom 8. März 2002 (AS 2002 1489).
+Gemeinsamer Sortenkatalog für landwirtschaftliche Pflanzenarten, 21. Gesamtausgabe,
+ABL. C 321 A vom 9.11.1999, S.1, zuletzt geändert durch die 11. Ergänzung, ABL. C 51
+A vom 26.2.2002.
+Eingefügt durch Ziff. I der V des EVD vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS
+2002 1489).
+Eingefügt durch Ziff. I des EVD vom 22. Dez. 1999, in Kraft seit 1. Febr. 2000
+(AS 2000 513).
+SR 916.052
+
+Saat- und Pflanzgut-Verordnung des EVD
+
 Art. 51
+
+916.151.1
 
 Übergangsbestimmungen
 
@@ -1732,24 +1723,6 @@ bis zum 1. Februar 2003 für Sorten, die vor dem 1. Februar 1995 aufgenommen wur
 2 Kartoffelsorten, die vor Inkrafttreten dieser Verordnung in der offiziellen Sortenli-
 
 ste eingetragen waren, werden provisorisch in den Sortenkatalog aufgenommen. Der
-34
-
-35
-36
-
-24
-
-Amtsblatt der Europäischen Gemeinschaften, Gemeinsamer Sortenkatalog für
-landwirtschaftliche Pflanzenarten, 20. Gesamtausgabe, C 264 A, 30.08.97, 1. Ergänzung
-C 63 A, 05.03.99
-Eingefügt durch Ziff. I des EVD vom 22. Dez. 1999, in Kraft seit 1. Febr. 2000
-(AS 2000 513).
-SR 916.052
-
-Saat- und Pflanzgut-Verordnung des EVD
-
-916.151.1
-
 Züchter muss den Nachweis erbringen, dass die in dieser Verordnung festgelegten
 Aufnahmebedingungen bezüglich Unterscheidbarkeit, Homogenität und Stabilität
 eingehalten werden:
@@ -1784,22 +1757,6 @@ Inverkehrbringen von Pflanzgut der Klasse AS ist bis zum 30. Juni 2002 erlaubt.
 Das Bundesamt ist ermächtigt, die Dauer dieser Übergangsbestimmung für bestimmte Sorten zu beschränken, wenn die in der Schweiz produzierte Menge von
 Vorstufen- und Basispflanzgut in genügend grosser Menge produziert wird und dadurch die Produktion von zertifiziertem Pflanzgut die Bedürfnisse des Marktes
 deckt.
-7 Die bei Inkrafttreten dieser Verordnung im Bereich der Produktion von Futter-
-
-pflanzensaatgut tätigen Produzenten, Vermehrungs- und Aufbereitungsorganisationen sind zugelassen.
-Art. 51a37
-
-Übergangsbestimmungen zur Änderung vom 22. Dezember 1999
-
-1 Öl- und Faserpflanzensorten sowie Betarübensorten, die vor dem Inkrafttreten der
-
-Änderung dieser Verordnung vom 22. Dezember 1999 in der Schweiz in Verkehr
-gebracht wurden, werden provisorisch in den Sortenkatalog aufgenommen. Sie werden nach fünf Jahren ab Inkrafttreten dieser Verordnungsänderung aus dem Sortenkatalog gestrichen, wenn der Züchter oder sein Vertreter nicht innerhalb dieser Frist
-
-37
-
-Eingefügt durch Ziff. I des EVD vom 22. Dez. 1999, in Kraft seit 1. Febr. 2000
-(AS 2000 513).
 
 25
 
@@ -1807,6 +1764,16 @@ Eingefügt durch Ziff. I des EVD vom 22. Dez. 1999, in Kraft seit 1. Febr. 2000
 
 Landwirtschaft
 
+7 Die bei Inkrafttreten dieser Verordnung im Bereich der Produktion von Futterpflanzensaatgut tätigen Produzenten, Vermehrungs- und Aufbereitungsorganisationen sind zugelassen.
+
+Art. 51a42
+
+Übergangsbestimmungen zur Änderung vom 22. Dezember 1999
+
+1 Öl- und Faserpflanzensorten sowie Betarübensorten, die vor dem Inkrafttreten der
+
+Änderung dieser Verordnung vom 22. Dezember 1999 in der Schweiz in Verkehr
+gebracht wurden, werden provisorisch in den Sortenkatalog aufgenommen. Sie werden nach fünf Jahren ab Inkrafttreten dieser Verordnungsänderung aus dem Sortenkatalog gestrichen, wenn der Züchter oder sein Vertreter nicht innerhalb dieser Frist
 den Nachweis erbringt, dass die betreffende Sorte die Aufnahmebedingungen des
 Sortenkatalogs bezüglich Unterscheidbarkeit, Homogenität und Stabilität einhalten.
 2 Öl- und Faserpflanzensorten sowie Betarübensorten, die sich bei Inkrafttreten der
@@ -1815,19 +1782,39 @@ Sortenkatalogs bezüglich Unterscheidbarkeit, Homogenität und Stabilität einha
 befinden, können provisorisch in den Sortenkatalog aufgenommen werden. Sie werden nach fünf Jahren ab Inkrafttreten dieser Verordnungsänderung aus dem Sortenkatalog gestrichen, wenn der Züchter oder sein Vertreter nicht innerhalb dieser Frist
 den Nachweis erbringt, dass die betreffende Sorte die Aufnahmebedingungen des
 Sortenkatalogs bezüglich Unterscheidbarkeit, Homogenität und Stabilität einhalten.
+Art. 51b43
+
+Übergangsbestimmungen zur Änderung vom 8. März 2002
+
+Futterpflanzensorten, die vor Inkrafttreten der Änderung dieser Verordnung in der
+Schweiz in Verkehr gebracht wurden, die nicht im Sortenkatalog oder im gemeinsamen Sortenkatalog der Europäischen Gemeinschaft44 aufgenommen sind, die aber
+in der Sortenliste der OECD aufgeführt sind, können während einer Frist von fünf
+Jahren nach Inkrafttreten dieser Änderung in Verkehr gebracht werden.
 Art. 52
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1999 in Kraft.
 
+42
+43
+44
+
 26
+
+Eingefügt durch Ziff. I des EVD vom 22. Dez. 1999, in Kraft seit 1. Febr. 2000
+(AS 2000 513).
+Eingefügt durch Ziff. I der V des EVD vom 8. März 2002, in Kraft seit 1. Juni 2002 (AS
+2002 1489).
+Gemeinsamer Sortenkatalog für landwirtschaftliche Pflanzenarten, 21. Gesamtausgabe,
+ABL. C 321 A vom 9.11.1999, S.1, zuletzt geändert durch die 11. Ergänzung, ABL. C 51
+A vom 26.2.2002.
 
 916.151.1
 
 Saat- und Pflanzgut-Verordnung des EVD
 
-Anhang 138
+Anhang 145
 (Art. 1, 13, 46)
 
 Liste der Gattungen und Arten
@@ -1835,7 +1822,9 @@ Kapitel A:
 Gattungen und Arten, für welche ein Sortenkatalog erlassen werden
 kann
 1
+
 Getreide
+
 Avena sativa L.
 Hordeum vulgare L.
 Phalaris canariensis L.
@@ -1874,8 +1863,7 @@ Cynosurus cristatus
 Dactylis glomerata L.
 Festuca arundinacea Schreber
 Festuca ovina L.
-Festuca pratensis Hudson
-38
+45
 
 Hafer
 Gerste
@@ -1904,7 +1892,6 @@ Kammgras
 Knaulgras
 Rohrschwingel
 Schafschwingel
-Wiesenschwingel
 
 Bereinigt gemäss Ziff. II des EVD vom 22. Dez. 1999, in Kraft seit 1. Febr. 2000
 (AS 2000 513).
@@ -1913,6 +1900,7 @@ Bereinigt gemäss Ziff. II des EVD vom 22. Dez. 1999, in Kraft seit 1. Febr. 200
 
 916.151.1
 
+Festuca pratensis Hudson
 Festuca rubra L.
 Lolium multiflorum Lam.
 Lolium perenne L.
@@ -1929,7 +1917,26 @@ Trisetum flavescens (L.) P.Beauv.
 x Festulolium braunii
 (K. Richt.) A. Camus
 3.2
+
+Wiesenschwingel
+Rotschwingel
+Einjähriges und welsches Weidelgras
+(Italienisches und Westerw. Raigras)
+Deutsches od. Englisches Weidelgras (Raigras)
+Bastardweidelgras (Raigras)
+Knolliges Glanzgras (Wasser Glanzgras)
+Zwiebellieschgras
+Wiesenlieschgras (Timothe)
+Einjährige Rispe
+Hainrispe
+Sumpfrispe
+Wiesenrispe
+Gemeine Rispe
+Goldhafer
+Festulolium
+
 Leguminosen
+
 Anthyllis vulneraria
 Hedysarum coronarium L.
 Lotus corniculatus L.
@@ -1959,23 +1966,6 @@ Vicia villosa Roth
 28
 
 Landwirtschaft
-
-Rotschwingel
-Einjähriges und welsches Weidelgras
-(Italienisches und Westerw. Raigras)
-Deutsches od. Englisches Weidelgras
-(Raigras)
-Bastardweidelgras (Raigras)
-Knolliges Glanzgras (Wasser Glanzgras)
-Zwiebellieschgras
-Wiesenlieschgras (Timothe)
-Einjährige Rispe
-Hainrispe
-Sumpfrispe
-Wiesenrispe
-Gemeine Rispe
-Goldhafer
-Festulolium
 
 Wundklee
 Spanische Esparsette
@@ -2008,19 +1998,26 @@ Zottelwicke
 Saat- und Pflanzgut-Verordnung des EVD
 
 3.3
+
 Andere Arten von Futterpflanzen
-Brassica napus L. var. napobrassica Kohlrübe, Futterraps
+
+Brassica napus L. var. napobrassica
 (L.) Rchb.
 Brassica oleracea L. convar.
-Futterkohl
 acephala (DC) Alef. var. medullosa
 Thell + var. viridis L.
 Phacelia tanacetifolia Benth.
-Phazelie
-Raphanus sativus L. var. oleiformis Ölrettich
+Raphanus sativus L. var. oleiformis
 Pers.
 4
+
+Kohlrübe, Futterraps
+Futterkohl
+Phazelie
+Ölrettich
+
 Öl- und Faserpflanzen
+
 Brassica juncea (L.) und Czernj. Cosson
 Brassica napus L. (partim)
 Brassica rapa L. var. silvestris (Lam.) Briggs
@@ -2030,8 +2027,6 @@ Helianthus annuus L.
 Linum usitatissimum L.
 Sinapis alba L.
 5
-Betarüben
-Beta vulgaris L.
 
 Sareptasenf
 Raps
@@ -2042,6 +2037,10 @@ Sonnenblume
 Faserlein, Öllein
 Weisser Senf
 
+Betarüben
+
+Beta vulgaris L.
+
 Betarüben: Zucker- und
 Futterrüben
 
@@ -2051,7 +2050,7 @@ Futterrüben
 
 Landwirtschaft
 
-Anhang 2 39
+Anhang 246
 (Art. 14, 32, 36, 49)
 
 Anforderungen in Bezug auf die Anbau- und Verwendungseignung
@@ -2114,7 +2113,7 @@ für die offiziellen Versuche.
 Als Ausscheidungswert für die Vorversuche beim Mais gilt ein Gesamtindex von
 < – 1.
 
-39
+46
 
 30
 
@@ -2153,14 +2152,20 @@ Der Gesamt-Sortenwert wird nach einem Gesamtindex berechnet. Die Formel zur
 Berechnung des Gesamtindexes sowie die für diese Berechnung erforderlichen
 Merkmale sind unter Ziffer 2.7 in diesem Kapitel aufgeführt.
 1.5
-Minimale Gesamt-Sortenwerte für die Aufnahme in den Sortenkatalog
 Hafer:
-> 103
 Gerste:
-> 103
 Roggen:
-> 103
 Weizen:
+
+Dinkel:
+Triticale:
+Mais:
+1.6
+
+Minimale Gesamt-Sortenwerte für die Aufnahme in den Sortenkatalog
+> 103
+> 103
+> 103
 mit einer sehr guten Backqualität
 > 95
 mit einer guten Backqualität
@@ -2170,19 +2175,13 @@ mit einer mittleren bis schwachen Backqualität
 mit einer schlechten Backqualität und Futterweizen > 120
 Biskuitweizen
 > 110
-Dinkel:
 > 103
-Triticale:
 > 103
-Mais:
 Der Gesamtindex muss mindestens den Wert von 0 erreichen für die
 Aufnahme einer Maissorte in den Sortenkatalog.
-1.6
-
 Technologische Qualität des Weizens
 
 Die technologische Qualität des Brotweizens wird aufgrund des «Bewertungsschemas 90» (Saurer und al.; 1991; Landwirtschaft Schweiz 4 (1–2); 55–57) bestimmt.
-
 31
 
 916.151.1
@@ -2327,30 +2326,28 @@ Neben-Merkmale
 Überwinterung
 (Winter-Hafer)
 
-Werte für die
-Vorversuche
-
 Nötige Unterschiede im Vergleich mit dem Durchschnitt
 der Standarde für den Erhalt
 eines Bonus oder Malus
 
-Mittelwerte der
+Werte für die Vor- Mittelwerte der
 Bonus (+1)
+versuche
 2-jährigen offiziellen Sortenprüfung
-
-Malus (-1)
 
 in dt/ha
 Note (1–9)
 > 5 (AW)
-Ährenschieben
-Std ± Tage
+Ährenschieben Std ± Tage
 kg
 < 48 (AW)
 Note (1–9)
 > 6 (AW)
 Prozent
 < 9 (AW)
+Note (1–9)
+
+Malus (-1)
 
 < -5 (Ertr. Std)
 ≥ 2 (Std)
@@ -2370,8 +2367,6 @@ Prozent
 
 ≤ -2
 ≥+1
-
-Note (1–9)
 
 > 3 (Std)
 
@@ -2427,14 +2422,21 @@ Allgemeiner Gesundheitszustand*
 (Winter-Gerste)
 Abreife
 
-Werte für die
-Vorversuche
+Nötige Unterschiede im Vergleich mit dem Durchschnitt
+der Standarde für den Erhalt
+eines Bonus oder Malus
+
+Werte für die Vor- Mittelwerte der
+Bonus (+1)
+versuche
+2-jährigen offiziellen Sortenprüfung
+
+Malus (-1)
 
 in dt/ha
 Note (1–9)
 > 5 (AW)
-Ährenschieben
-Std ± Tage
+Ährenschieben Std ± Tage
 kg
 < 63 (AW)
 kg
@@ -2449,16 +2451,6 @@ Prozent
 < 9 (AW)
 Prozent
 < 9 (AW)
-
-Nötige Unterschiede im Vergleich mit dem Durchschnitt
-der Standarde für den Erhalt
-eines Bonus oder Malus
-
-Mittelwerte der
-Bonus (+1)
-2-jährigen offiziellen Sortenprüfung
-
-Malus (-1)
 
 < -5 (Ertr.Std)
 > 1 (Std)
@@ -2540,8 +2532,8 @@ Ausscheidungswerte
 
 Nötige Unterschiede im
 Vergleich mit dem Durchschnitt der Standarde für
-den Erhalt eines Bonus oder
-Malus
+den Erhalt eines Bonus
+oder Malus
 
 Werte für die
 Vorversuche
@@ -2557,8 +2549,7 @@ Malus (-1)
 in dt/ha
 Note (1–9)
 > 7 (AW)
-Ährenschieben
-Std ± Tage
+Ährenschieben Std ± Tage
 kg
 < 69 (AW)
 Note (1–9)
@@ -2655,8 +2646,7 @@ Vorversuche
 in dt/ha
 Note (1–9)
 > 5 (AW)
-Ährenschieben
-Std ± Tage
+Ährenschieben Std ± Tage
 kg
 < 72 (AW)
 Note (1–9)
@@ -2707,35 +2697,25 @@ Malus (-1,5)
 > 5 (Std)
 
 < 72 (AW)
-≥ +1 (Std)
+≥ +1 (Std) ≤ –2 (Std)
 ≥ 6 (AW)
-≤ 3 (AW)
+≤ 3 (AW) ≥ 4,5 (AW)
 ≥ 6 (AW)
-≤ 3 (AW)
+≤ 3 (AW) ≥ 4,5 (AW)
 ≥ 6 (AW)
-≤ 3 (AW)
+≤ 3 (AW) ≥ 4,5 (AW)
 > 25 (Std)
-≤ –15 (Std)
-> 40 (Std) und ≤ –10 (Std)
+≤ –15 (Std) ≥+15 (Std)
+> 40 (Std) und ≤ –10 (Std) ≥+20 (Std)
 > 125 (AW)
 > 25 (Std)
-≤ –15 (Std)
+≤ –15 (Std) ≥+15 (Std)
 > 7 (AW)
-< 4 (AW)
+< 4 (AW) > 6 (AW)
 < 20 (AW)
 < 10 (AW)
 nicht
 backfähig
-
-≤ –2 (Std)
-≥ 4,5 (AW)
-≥ 4,5 (AW)
-≥ 4,5 (AW)
-≥+15 (Std)
-≥+20 (Std)
-≥+15 (Std)
-> 6 (AW)
-
 > 6 (AW)
 > 2 (Std)
 
@@ -2785,44 +2765,6 @@ Kornertrag
 (15 % H2O)
 Standfestigkeit
 Frühreife
-
-Werte für die
-Vorversuche
-
-Protein
-
-in dt/ha
-Note (1–9)
-> 6 (AW)
-Ährenschieben
-Std ± Tage
-kg
-< 36 (AW)
-g
-< 8 (AW)
-Note (1–9)
-> 6 (AW)
-Note (1–9)
-> 5 (AW)
-Note (1–9)
-> 6 (AW)
-Index
-Index
-Note (1–9)
-Note (1–9)
-Note (1–9)
-< 20 (AW)
-> 45 (AW)
-Prozent
-< 12 (AW)
-
-Neben-Merkmale
-Überwinterung
-Spelzenbräune
-
-Note (1–9)
-Note (1–9)
-
 HLG
 HFG
 Mehltau
@@ -2835,15 +2777,33 @@ Spindelbruch
 Anteil nackte Körner
 Zeleny
 
+in dt/ha
+Note (1–9)
+Ährenschieben
+Std ± Tage
+kg
+g
+Note (1–9)
+Note (1–9)
+Note (1–9)
+Index
+Index
+Note (1–9)
+Note (1–9)
+Note (1–9)
+
 Nötige Unterschiede im Vergleich mit dem Durchschnitt
 der Standarde für den Erhalt
 eines Bonus oder Malus
+
+Werte für die
+Vorversuche
 
 Mittelwerte der
 Bonus (+1)
 2-jährigen offiziellen Sortenprüfung
 
-Malus (-1)
+> 6 (AW)
 
 < –5 (Ertr. Std)
 > 1 (Std)
@@ -2890,7 +2850,30 @@ Malus (-1)
 
 ≥+2
 
+< 36 (AW)
+< 8 (AW)
+> 6 (AW)
+> 5 (AW)
+> 6 (AW)
+
+Protein
+
+Prozent
+
+< 20 (AW)
+> 45 (AW)
+< 12 (AW)
+
+Neben-Merkmale
+Überwinterung
+Spelzenbräune
+
+Note (1–9)
+Note (1–9)
+
 > 7 (AW)
+
+Malus (-1)
 
 Andere Beobachtungen
 Pflanzenlänge
@@ -2929,31 +2912,64 @@ Auswuchs
 Mehltau
 Spelzenbräune
 
+in dt/ha
+Note (1–9)
+Ährenschieben
+Std ± Tage
+kg
+Note (1–9)
+Note (1–9)
+Index
+Index
+
+Andere Beobachtungen
+Pflanzenlänge
+cm
+TKG
+g
+HB
+Note (1–9)
+Ähren-Fusariose
+Note (1–9)
+
+38
+
+Werte für die
+Vorversuche
+
 Mittelwerte der
 Bonus (+1)
 2-jährigen offiziellen Sortenprüfung
 
-Malus (-1)
-
-in dt/ha
-Note (1–9)
 > 5 (AW)
-Ährenschieben
-Std ± Tage
-kg
-< 62 (AW)
-Note (1–9)
-> 5 (AW)
-Note (1–9)
-> 6 (AW)
-Index
-Index
 
 < –5 (Ertr. Std)
 > 2 (Std)
 ≤ –1
 > 5 (Std)
 ≤ –2
+
+< 62 (AW)
+> 5 (AW)
+> 6 (AW)
+
+Note (1–9)
+Note (1–9)
+Note (1–9)
+Note (1–9)
+
+Nötige Unterschiede im Vergleich mit dem Durchschnitt
+der Standarde für den Erhalt
+eines Bonus oder Malus
+
+> 3 (AW)
+> 7 (AW)
+
+Malus (-1)
+
+≥+1
+≥+3
+
 < 62 (AW)
 ≥ 5 (AW)
 ≥ 6 (AW)
@@ -2972,9 +2988,6 @@ Index
 ≥ +15
 ≥ +15
 
-Note (1–9)
-Note (1–9)
-
 > 7 (AW)
 > 3 (Std)
 
@@ -2984,35 +2997,7 @@ Note (1–9)
 ≥+2
 ≥+2
 
-Note (1–9)
-Note (1–9)
-
-Andere Beobachtungen
-Pflanzenlänge
-cm
-TKG
-g
-HB
-Note (1–9)
-Ähren-Fusariose
-Note (1–9)
-
-38
-
-Werte für die
-Vorversuche
-
-Nötige Unterschiede im Vergleich mit dem Durchschnitt
-der Standarde für den Erhalt
-eines Bonus oder Malus
-
 > 3 (AW)
-> 7 (AW)
-
-> 3 (AW)
-
-≥+1
-≥+3
 
 916.151.1
 
@@ -3025,6 +3010,16 @@ Mais
 2.7.1
 
 Beobachtete Merkmale beim Mais
+Körnermais
+
+Silomais
+
+x
+x
+x
+
+x
+x
 
 Hauptmerkmale
 Anzahl vorhandene Pflanzen
@@ -3034,12 +3029,45 @@ Trockensubstanzertrag (MS) ganze Pflanze
 Trockensubstanzgehalt Körner bei der Ernte
 Trockensubstanzgehalt ganze Pflanze bei der Ernte
 Gehalt an verdaulicher organischer Substanz (VOS) (g/kg TS)
+
+x
+x
+x
+x
+
 Neben-Merkmale
 Wurzellagerung während der Vegetation
 Wurzellagerung bei der Ernte
 Stengelbruch bei der Ernte
 Befall mit Beulenbrand
 Stengelfäulebefall
+
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+
 Andere Beobachtungen
 Wurzelverankerung (Note aus Stosstest)
 Pflanzenlänge
@@ -3053,46 +3081,6 @@ Blattkrankheiten (Rost, Helminthosporium)
 Blühdatum der weiblichen Blüten
 Stärkegehalt
 
-Körnermais
-
-Silomais
-
-x
-x
-x
-
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
 x
 x
 x
@@ -3120,10 +3108,13 @@ Körnerertrag
 Index – Reife (B)
 TS-Gehalt (%)
 
-Leistung der Mittelwert Gewichtungs- Berechnungsformel der Indexe
-Sorte in der der 2 besten faktor
+Leistung der Mittelwert GewichSorte in der der 2 besten tungsfaktor
 Prüfung
 Standardsorten
+
+Berechnungsformel der Indexe
+
+(a − a2) × 100
 
 a1
 
@@ -3131,7 +3122,8 @@ a2
 
 1,0
 
-{(aa1 2− a2) × 100 }×1,0=A
+{ a1 2
+
 (b1 − b2) × 2,5 = B
 
 b1
@@ -3190,6 +3182,8 @@ Gesamtindex für Körnermais = A + B + C + D + E
 
 40
 
+}×1,0=A
+
 (e2 − e1) × 1,0 = E
 
 916.151.1
@@ -3203,18 +3197,16 @@ Indexberechnung für Silomais
 Benützte Merkmale für die
 Berechnung der Indexe
 
-Leistung der Mittelwert Gewichtungs- Berechnungsformel der Indexe
-Sorte in der der 2 besten faktor
+Leistung der Mittelwert GewichSorte in der der 2 besten tungsfaktor
 Prüfung
 Standardsorten
 
 Index – Ökonomischer Wert (A)Ertrag (A)
 TS-Ertrag (dt/ha)
 a1
+a2
 VOS-Gehalt (g/kg TS)
 a3
-
-a2
 a4
 
 0,5
@@ -3260,6 +3252,8 @@ e2
 
 1,0
 
+Berechnungsformel der Indexe
+
 (a1 − a2) × 0,5
 + (a3 − a4) × 0,4
 = A
@@ -3303,57 +3297,81 @@ Für die Prüfung der Anbau- und Verwendungseignung im Hinblick auf die
 Aufnahme der Sorten in den Sortenkatalog.
 
 1.2
+
 Berechnung des Gesamt-Sortenwertes
-A. Für jedes berücksichtigte Merkmal wird aufgrund der in Ziffer 4 dieses Kapitels dargestellten Formel ein spezifischer Wert errechnet. Dabei gilt:
+
+A.
+
+Für jedes berücksichtigte Merkmal wird aufgrund der in Ziffer 4 dieses Kapitels dargestellten Formel ein spezifischer Wert errechnet. Dabei gilt:
 a. Ergebnis der geprüften Sorte;
 b. Ergebnis der Standardsorte für die Prüfung der Anbaueignung;
 c. Durchschnittswert der Standardsorten für die Anbaueignung;
 d. Ergebnis der Standardsorte für die Prüfung der Verwendungseignung.
-B. Der Gesamtsortenwert entspricht der Summe der spezifischen Werte, nach
+
+B.
+
+Der Gesamtsortenwert entspricht der Summe der spezifischen Werte, nach
 Buchstabe A.
+
 1.3
+
 Beobachtete Merkmale
-A. Die beobachteten Merkmale für die Berechnung des Gesamt-Sortenwertes sind
-in Ziffer 4 dieses Kapitels festgelegt.
+
+A.
+
+Die beobachteten Merkmale für die Berechnung des Gesamt-Sortenwertes
+sind in Ziffer 4 dieses Kapitels festgelegt.
 1. Für die in Prozenten oder mit einem Index ausgedrückten Merkmale
 wird das Ergebnis der Beobachtungen in Noten von 1 bis 9 nach dem
 Logarithmus der Prozent- oder Indexwerte umgesetzt.
 2. Die Note betreffend die zusätzlichen Beobachtungen wird aufgrund der
 folgenden beobachteten Merkmale zugeteilt: Wachstumsrisse, Durchwusch, Missförmigkeit, leichte Virosen, wässriger Nabelteil, Nabelinfektion, Empfindlichkeit auf Grünverfärbung der Schale, schwammiges,
 weiches, glasiges Knollenfleisch, Tracheïdenverfärbung.
-B. Anlässlich der Prüfung der Anbau- und Verwendungseignung werden auch folgende Merkmale beobachtet (diese Merkmale werden für den Gesamtsortenwert nicht berücksichtigt): Knollenform, Augenlage, Gleichförmigkeit der
-Knollen, Fleisch- und Schalenfarbe, Stolonenlänge, Anzahl Knollen pro Pflanze, Kochtyp, Reifegruppe.
+
+B.
+
+Anlässlich der Prüfung der Anbau- und Verwendungseignung werden auch
+folgende Merkmale beobachtet (diese Merkmale werden für den Gesamtsortenwert nicht berücksichtigt): Knollenform, Augenlage, Gleichförmigkeit
+der Knollen, Fleisch- und Schalenfarbe, Stolonenlänge, Anzahl Knollen pro
+Pflanze, Kochtyp, Reifegruppe.
 
 42
 
 Saat- und Pflanzgut-Verordnung des EVD
 
 2
-A.
-
-B.
-
-3
-A.
-
-B.
 
 916.151.1
 
 Bedingungen bezüglich der Aufnahmegesuche
-Ein Aufnahmegesuch kann zurückgewiesen werden, wenn die Ergebnisse der
-Vorprüfungen oder jene eines Dossiers betreffend die Aufnahme in einen ausländischen Sortenkatalog aufzeigen, dass:
+
+A.
+
+Ein Aufnahmegesuch kann zurückgewiesen werden, wenn die Ergebnisse
+der Vorprüfungen oder jene eines Dossiers betreffend die Aufnahme in
+einen ausländischen Sortenkatalog aufzeigen, dass:
 1. für ein Merkmal der Ausscheidungswert erreicht ist und/oder
 2. der minimale Gesamt-Sortenwert nicht erreicht ist.
+
+B.
+
 Der minimale Gesamt-Sortenwert beträgt:
 1. 100 für Sorten, die für die industrielle Verarbeitung bestimmt sind;
 2. 115 für Konsumsorten.
 
+3
+
 Bedingungen für die Aufnahme einer Sorte in den
 Sortenkatalog
+
+A.
+
 Eine Sorte wird in den Sortenkatalog aufgenommen, wenn:
 1. für jedes Merkmal der Ausscheidungswert nicht erreicht ist und
 2. der minimale Gesamt-Sortenwert erreicht ist.
+
+B.
+
 Der minimale Gesamt-Sortenwert beträgt:
 1. 105 für Sorten, die für die industrielle Verarbeitung bestimmt sind;
 2. 120 für Konsumsorten.
@@ -3405,8 +3423,7 @@ b–a
 1.5
 1.5
 
-Entwicklung und Feldkrankheiten
-parasitärer Art
+Entwicklung und Feldkrankheiten parasitärer Art
 Regelmässigkeit des Auflaufens (Note)
 Krautfäule (Note)
 Viruskrankheiten – Mosaik (Y) %
@@ -3435,8 +3452,7 @@ c–a
 1.0
 1.0
 
-Krankheiten parasitärer Art nach
-Lagerung (% und Index)
+Krankheiten parasitärer Art nach Lagerung (% und Index)
 Braunfäule
 Fäulnis, anderer Art
 Pfropfenbildung
@@ -3496,8 +3512,7 @@ Hohl- und Schwarzherzigkeit
 Blau- od. Schwarzfleckigkeit (Note)
 Schwarzverfärbung nach dem Kochen
 ((Note + Index + % Index >30)/3)
-Eignung zur Herstellung von
-Verarbeitungsprodukten
+Eignung zur Herstellung von Verarbeitungsprodukten
 Stärke (%)
 – für Herstellung von Chips
 – für Herstellung von Frites
@@ -3509,7 +3524,6 @@ Note für Sorten, die für die Herstellung
 von Frites bestimmt sind:
 – Eignung für Herstellung von Chips
 – Eignung für Herstellung von Frites
-Zusätzliche Beobachtungen (Note )
 
 44
 
@@ -3573,15 +3587,30 @@ a–d
 0.5
 10.0
 
-b–a
-
-1.0
-
-1.0
+916.151.1
 
 Saat- und Pflanzgut-Verordnung des EVD
 
-916.151.1
+Merkmale
+
+Formel
+
+Vorprüfung
+Koeffizient
+
+Zusätzliche Beobachtungen (Note)
+
+b–a
+
+Offizielle Prüfung
+
+Ausschei- Koeffidungswerte zient
+
+1.0
+
+Ausscheidungswerte
+
+1.0
 
 Kapitel C:
 Anforderungen bezüglich der Anbau- und Verwendungseignung
@@ -3606,13 +3635,13 @@ Eigenschaften mit weniger Bedeutung mit Priorität B.
 b.
 
 Neben-Merkmale:
+Diese werden beobachtet, sofern es die Bedingungen erlauben.
 
 c.
 
 Andere Beobachtungen:
-
-Diese werden beobachtet, sofern es die Bedingungen erlauben.
 Es handelt sich um zusätzliche Informationen und die Beobachtung von speziellen Problemen. Diese Merkmale sind nicht prüfungsrelevant.
+
 1.3
 
 Ausscheidungswerte
@@ -3637,7 +3666,14 @@ Der Ausscheidungswert für jedes wichtige beobachtete Merkmal in den offiziellen
 Versuchen beträgt -1,5 Punkte, in Bezug auf das Mittel der Ergebnisse aufgrund der
 beobachteten Merkmale der Standardsorten.
 Bei Weissklee ist der Ausscheidungswert für Blausäure erreicht, wenn der Säuregehalt höher ist als jener der vom Bundesamt bezeichneten Standardsorte.
+
+45
+
+916.151.1
+
 1.3.2
+
+Landwirtschaft
 
 Ackerbohnen, Futtererbsen und Lupinen
 
@@ -3647,13 +3683,7 @@ in der Tabelle 2 dieses Kapitels festgehalten.
 
 Gesamt-Sortenwert
 
-Der Gesamt-Sortenwert ist das Ergebnis der Vorversuche und der offiziellen Versuche einer Sorte. Dieser muss grösser sein als der minimale Gesamt-Sortenwert, da45
-
-916.151.1
-
-Landwirtschaft
-
-mit ein Aufnahmegesuch gutgeheissen oder eine Sorte im Sorten-Katalog aufgenommen werden kann.
+Der Gesamt-Sortenwert ist das Ergebnis der Vorversuche und der offiziellen Versuche einer Sorte. Dieser muss grösser sein als der minimale Gesamt-Sortenwert, damit ein Aufnahmegesuch gutgeheissen oder eine Sorte im Sorten-Katalog aufgenommen werden kann.
 Der Gesamt-Sortenwert wird nach dem Durchschnitt der Ergebnisse der Versuche
 berechnet.
 1.4.1
@@ -3679,53 +3709,66 @@ werden.
 Beobachtete Merkmale und Bonitierung
 
 1.5.1
+
 Gräserarten, Leguminosen und andere Arten
-a. Die beobachteten Merkmale, die für die Berechnung des Gesamtsortenwertes
-verwendet werden, sowie ihre Priorität sind für jede Art in der Tabelle 1 dieses
-Kapitels festgehalten.
-b. Die Notenbewertung der Bonitierung beträgt 1 bis 9; 1 ist die beste Note und 9
-die schlechteste.
-c. Die Notenzuteilung verläuft gemäss dem nachstehenden Notensystem:
+
+a.
+
+Die beobachteten Merkmale, die für die Berechnung des
+Gesamtsortenwertes verwendet werden, sowie ihre Priorität sind für jede Art
+in der Tabelle 1 dieses Kapitels festgehalten.
+
+b.
+
+Die Notenbewertung der Bonitierung beträgt 1 bis 9; 1 ist die beste Note
+und 9 die schlechteste.
+
+c.
+
+Die Notenzuteilung verläuft gemäss dem nachstehenden Notensystem:
 1. Nach Varianzanalyse:
 Wert im Verhältnis zu dem Versuchsmittel
-Note
 (oder Standard)
 Positive Differenz:
+
+46
+
+Note
+
 > KGD (p = 0,01)
 1
 > KGD (p = 0,05)
 2
 > 2/3 KGD (p = 0,05) 3
 > 1/3 KGD (p = 0,05) 4
+
+916.151.1
+
+Saat- und Pflanzgut-Verordnung des EVD
+
 Gleich wie Versuchsmittel (oder Standard):
-5
 Negative Differenz:
+
+5
 > 1/3 KGD (p = 0,05) 6
 > 2/3 KGD (p = 0,05) 7
 > KGD (p = 0,05)
 8
 > KGD (p = 0,01)
 9
+
 KGD = kleinst gesicherte Differenz
 2. Nach Bonituren:
-
-46
-
-916.151.1
-
-Saat- und Pflanzgut-Verordnung des EVD
-
 Note
 
-Jugendentwicklung
+Jugendentwicklung Nachwuchsvermögen Krankheitsresistenz1
+
 Konkurrenzkraft
-Nachwuchsvermögen Krank- (100-Anteil in %) der Sorte/
-heitsresistenz1
+(100-Anteil in %) der Sorte/
 10 = Konkurrenzzahl
 
 Beschaffenheit Ausdauer FehlBlatt
-stellen in % der
-gesamten Bodenbedeckung
+stellen in % der gesamten Bodenbedeckung
 
 1
 2
@@ -3747,12 +3790,6 @@ gering
 gering bis sehr gering
 sehr gering
 
-sehr fein
-
-1
-
-1.5.2
-
 (100 – 90 %) = 10/10 = 1
 (100 – 80 %) = 20/10 = 2
 3
@@ -3762,6 +3799,12 @@ sehr fein
 7
 8
 (100 – 10 %) = 90/10 = 9
+
+sehr fein
+
+1
+
+1.5.2
 
 sehr grob
 
@@ -3818,7 +3861,15 @@ b.
 
 der minimale Gesamtsortenwert 100 beträgt.
 
+47
+
+916.151.1
+
 2.2.2
+
+48
+
+Landwirtschaft
 
 Eine Sorte wird in den Sortenkatalog aufgenommen:
 
@@ -3831,33 +3882,66 @@ b.
 wenn der minimale Gesamtsortenwert 103 beträgt, oder wenn der Gesamtsortenwert der geprüften Sorte 5 Punkte mehr als der Gesamtsortenwert der
 schlechtesten Standardsorte beträgt.
 
-47
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
 
-916.151.1
+2
 
-Landwirtschaft
+1
 
-Tabelle 1
-
-Gräserarten, Leguminosen und andere Arten
-Art
-
-Ertrag
+A
+A
+B
+B
+B
+A
+A
+B
+A
+B
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+B
+B
+B
 
 Entwicklungsphasen
 
-Nachwuchs- Konkurgüte allg.
-renzkraft
-Eindruck
+Ertrag
 
-Ausdauer Resistenz gegen Krankheiten
+49
 
-Vertraulichkeit
-(VOS)
-
-Kleekrebs Blattkrank- Schnee- Bakterienheit/Rost
-fäule
-welke
+A = Priorität A: wichtige Eigenschaft
+B = Priorität B: Sorteneigenschaft mit weniger Bedeutung
 
 Luzerne
 Rotklee
@@ -3883,160 +3967,193 @@ Fromental
 Goldhafer
 Floringras
 
+Art
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+2
+
+B
+B
+B
+A
+B
+A
+A
+B
+A
+A
+A
+A
+A
+B
+A
+B
+A
+A
+
+B
+B
+
+2
+
+Nachwuchs- Konkurgüte allg.
+renzkraft
+Eindruck
+
+Gräserarten, Leguminosen und andere Arten
+
+Landwirtscaft
+
+A
+A
+A/B
+B
+A
+A
+A
+A
+
+A/B
+A
+A
+A
+A/B
+A/B
+A
+A
+
+2
+
+Ausdauer
+
+B
+
+B
+B
+B
+B
+A
+B
+B
+
+B
+B
+B
+B
+
+B
+
+2
+
+1 gemäss Varianzanalyse
+2 gemäss Bonitierung
+
+A
+A
+
+2
+
+A
+
+A
+A
+A
+
+B
+
+2
+
+A
+A
+A
+
+A
+
+A
+
+2
+
+Kleekrebs Blattkrank- Schnee- Bakterienheit/Rost
+fäule
+welke
+
+Resistenz gegen Krankheiten
+
+A
+A
+B
+B
+B
+
+B
+
+A
+
+A
+
+B
+
 1
 
-2
-
-2
-
-A
-A
-B
-B
-B
-A
-A
-B
-A
-B
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-B
-B
-B
-
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
+Vertraulichkeit
+(VOS)
 
 A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
 
-A = Priorität A: wichtige Eigenschaft
-B = Priorität B: Sorteneigenschaft mit weniger Bedeutung
-
-48
-
-2
-
-2
-
-2
-
-2
-
-B
-B
-
-A/B
-A
-A
-A
-A/B
-A/B
-A
-A
-
-A
-A
-
-B
-
-B
-B
-B
-A
-B
-A
-A
-B
-A
-A
-A
-A
-A
-B
-A
-B
-A
-A
-
-A
-A
-A/B
-B
-A
-A
-A
-A
-
-2
-
-Beschaffenheit
+1
 
 Stengel
 
+A
+
+2
+
 Blatt
-2
 
-2
+Beschaffenheit
 
-1
+A
+A
 
-1
+B
+
+A
+A
+B
+
+A
+A
 
 A
 
 B
+
+B
+
+2
 
 A
 
@@ -4045,89 +4162,22 @@ Blausäure
 in höheren
 Lagen
 
-2
-
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-A
-B
-B
-
-A
-A
-B
-A
-A
-A
-
-A
-
-A
-A
-A
-
-A
-A
-A
-
-B
-A
-A
-B
-B
-B
-
-B
-
-1 gemäss Varianzanalyse
-2 gemäss Bonitierung
-
-A
-A
-
-A
-A
-B
-B
-A
-A
-
-A
+Tabelle 1
 
 916.151.1
 
-Saat- und Pflanzgut-Verordnung des EVD
+916.151.1
+
+Landwirtschaft
 
 Tabelle 2
 
 Ackerbohnen, Futtererbsen und Lupinen
 Eigenschaften
 
-Hauptmerkmale
-Körnerertrag
-Tausendkorngewicht
-Futtererbsen
-Ackerbohnen, Lupinen
-Eiweissgehalt
-Futtererbsen
-Ackerbohnen, Lupinen
-Ölgehalt: Lupinen
-
 Formel
 
 Einheit
-
-(a/b)*100 %
-b–a
-g
 
 Ausscheidungswerte
 Vorversuche
@@ -4141,6 +4191,20 @@ Versuche
 
 Bonus-Werte
 (berechnete Werte)
+
+Hauptmerkmale
+Körnerertrag
+Tausendkorngewicht
+Futtererbsen
+Ackerbohnen, Lupinen
+Eiweissgehalt
+Futtererbsen
+Ackerbohnen, Lupinen
+Ölgehalt: Lupinen
+
+(a/b)*100 %
+b–a
+g
 
 1 Punkt / 20 g
 1 Punkt / 30 g
@@ -4170,11 +4234,7 @@ Note
 
 <−5
 
-Andere Beobachtungen
-Überwinterung
 b–a
-Hemmstoffe:
-Ackerbohnen
 
 Note
 
@@ -4183,18 +4243,23 @@ mehr
 1 Punkt pro Einheit
 mehr
 
-20 Punkte,
-wenn Gehalt tief
-(weisse Blüte)
+Andere Beobachtungen
+Überwinterung
+Hemmstoffe:
+Ackerbohnen
 
 a: Ergebnis der geprüften Sorten
 b: Durchschnitt der Standardsorten
 
-49
+50
+
+20 Punkte,
+wenn Gehalt tief
+(weisse Blüte)
+
+Saat- und Pflanzgut-Verordnung des EVD
 
 916.151.1
-
-Landwirtschaft
 
 Kapitel D:
 Anforderungen in Bezug auf die Anbau- und Verwendungseignung
@@ -4203,8 +4268,7 @@ für Öl- und Faserpflanzen
 
 Allgemeines
 
-Die Prüfung unterscheidet zwischen Ölsaatkulturen der Arten Winter- und Sommerraps, Sonnenblume und Lein, Sojakulturen, Gründüngungskulturen der Arten
-Sareptasenf, Weisser Senf und Rübsen sowie Hanfkulturen.
+Die Prüfung unterscheidet zwischen Ölsaatkulturen der Arten Winter- und Sommerraps, Sonnenblume und Lein, Sojakulturen, Gründüngungskulturen der Arten Sareptasenf, Weisser Senf und Rübsen sowie Hanfkulturen.
 1.1
 
 Beobachtete Merkmale
@@ -4246,20 +4310,18 @@ Sie sind in den Tabellen 1, 2, 3 und 4 dieses Kapitels aufgeführt.
 Gesamt-Sortenwert
 
 Der Gesamt-Sortenwert ist das Ergebnis der offiziellen Prüfung einer Sorte.
-Der Gesamt-Sortenwert wird aufgrund der in den Tabellen 1, 2, 3 und 4 dieses
-Kapitels definierten Methoden, nach dem Durchschnitt der Ergebnisse von zwei
-Jahresversuchen berechnet.
+Der Gesamt-Sortenwert wird aufgrund der in den Tabellen 1, 2, 3 und 4 dieses Kapitels definierten Methoden, nach dem Durchschnitt der Ergebnisse von zwei Jahresversuchen berechnet.
 1.4
 
 Beobachtete Merkmale und Bonitierung
 
 Die beobachteten Merkmale, die zur Berechnung des Gesamt-Sortenwertes hinzugezogen werden, sind in den Tabellen 1, 2, 3 und 4 dieses Kapitels aufgeführt.
 
-50
-
-Saat- und Pflanzgut-Verordnung des EVD
+51
 
 916.151.1
+
+Landwirtschaft
 
 2
 
@@ -4281,6 +4343,8 @@ der minimale Gesamt-Sortenwert von 100 erreicht ist.
 
 2.2
 
+52
+
 Eine Sorte wird in den Sortenkatalog aufgenommen:
 
 a.
@@ -4294,11 +4358,9 @@ wenn der Gesamtsortenwert von 103 erreicht ist, oder wenn der GesamtSortenwert d
 der schlechtesten, vergleichbare agronomische Eigenschaften aufweisenden
 Standardsorte beträgt.
 
-51
-
 916.151.1
 
-Landwirtschaft
+Saat- und Pflanzgut-Verordnung des EVD
 
 Tabelle 1
 Winter- und Sommerraps, Sonnenblume und Öllein
@@ -4367,6 +4429,11 @@ Sclerotinia sclerotiorum-Toleranz (E)
 Phoma lingam-Toleranz (F)
 Gesundheitszustand bei der Ernte (G)2
 
+<–3
+<–3
+<–3
+<–3
+
 Andere Merkmale
 Frühreife bei der Blüte
 Kräftigkeit Ende Herbst3
@@ -4382,16 +4449,11 @@ Gesamtwert für Sonnenblumen und Öllein = A + B + C + D + G
 3 Betrifft nur winterharte Kulturen
 Note: 1 = sehr gut, 3 = gut, 5 = genügend, 7 = schlecht, 9 = sehr schlecht
 
-52
-
-<–3
-<–3
-<–3
-<–3
+53
 
 916.151.1
 
-Saat- und Pflanzgut-Verordnung des EVD
+Landwirtschaft
 
 Tabelle 2
 Soja
@@ -4477,11 +4539,11 @@ Ergebnis auf eine Einheit gerundet
 Note: 1 = sehr gut, 3 = gut, 5 = genügend, 7 = schlecht, 9 = sehr schlecht
 Gesamtwert = Körnerertrag + Punkt(e) des Bonuswertes
 
-53
+54
 
 916.151.1
 
-Landwirtschaft
+Saat- und Pflanzgut-Verordnung des EVD
 
 Tabelle 3
 Sareptasenf, Weisser Senf und Rübsen
@@ -4551,11 +4613,11 @@ b: Durchschnitt der Resultate der Standardsorten
 Gesamwert = 100 + A + B + C + D
 Note: 1 = sehr gut, 3 = gut, 5 = genügend, 7 = schlecht, 9 = sehr schlecht
 
-54
+55
 
 916.151.1
 
-Saat- und Pflanzgut-Verordnung des EVD
+Landwirtschaft
 
 Tabelle 4
 Hanf
@@ -4584,11 +4646,11 @@ Note (1–9)
 Note: 1 = sehr gut, 3 = gut, 5 = genügend, 7 = schlecht, 9 = sehr schlecht
 CBD = Cannabidiol
 
-55
+56
+
+Saat- und Pflanzgut-Verordnung des EVD
 
 916.151.1
-
-Landwirtschaft
 
 Kapitel E:
 Anforderungen in Bezug auf die Anbau- und Verwendungseignung
@@ -4644,11 +4706,11 @@ Die beobachteten Merkmale, die für die Berechnung des Gesamt-Sortenwertes und
 für die Bonitierung verwendet werden, sind in den Tabellen 1 und 2 dieses Kapitels
 festgehalten.
 
-56
-
-Saat- und Pflanzgut-Verordnung des EVD
+57
 
 916.151.1
+
+Landwirtschaft
 
 2
 
@@ -4670,6 +4732,8 @@ der minimale Gesamt-Sortenwert von 100 erreicht ist.
 
 2.2
 
+58
+
 Eine Sorte wird in den Sortenkatalog aufgenommen:
 
 a.
@@ -4682,11 +4746,9 @@ wenn der Gesamtsortenwert von 103 erreicht ist, oder wenn der GesamtSortenwert d
 der schlechtesten, vergleichbare agronomische Eigenschaften aufweisenden
 Standardsorte beträgt.
 
-57
-
 916.151.1
 
-Landwirtschaft
+Saat- und Pflanzgut-Verordnung des EVD
 
 Tabelle 1
 Betarüben
@@ -4706,6 +4768,13 @@ Versuche
 Unterschiedsstufe
 
 Hauptmerkmale
+Ertrag raffinierter Zucker
+Ertrag Rüben
+Zuckergehalt
+Ausbeute-Verlust
+Erdanhang
+Feldaufgang
+
 (a/b)*100
 a–b
 a–b
@@ -4739,31 +4808,17 @@ Note (1–9)
 >1%
 >5%
 
-Extraktionsgrad
 a–b
-K
 a–b
-Na
 a–b
-Am-N
 a–b
-Andere agronomische
 b–a
-Merkmale (pro beobachtetes
-Merkmal)
 
 %2
 %2
 %2
 %2
 Note (1–9)
-
-Ertrag raffinierter Zucker
-Ertrag Rüben
-Zuckergehalt
-Ausbeute-Verlust
-Erdanhang
-Feldaufgang
 
 1%
 0,5 %
@@ -4781,6 +4836,12 @@ Doppelkeimer
 1
 
 Andere Merkmale
+Extraktionsgrad
+K
+Na
+Am-N
+Andere agronomische
+Merkmale (pro beobachtetes Merkmal)
 
 a: Ergebnis der geprüften Sorte
 b: Durchschnitt der Resultate der Standardsorten
@@ -4789,11 +4850,11 @@ b: Durchschnitt der Resultate der Standardsorten
 Note: 1 = sehr gut, 3 = gut, 5 = genügend, 7 = schlecht, 9 = sehr schlecht
 Gesamtwert = Ertrag raffinierter Zucker + Punkt(e) des Bonuswertes
 
-58
+59
 
 916.151.1
 
-Saat- und Pflanzgut-Verordnung des EVD
+Landwirtschaft
 
 Tabelle 2
 B. Futterrüben
@@ -4864,13 +4925,13 @@ Ergebnis auf eine Einheit gerundet
 Note: 1 = sehr gut, 3 = gut, 5 = genügend, 7 = schlecht, 9 = sehr schlecht
 Gesamtwert = Trockensubstanzertrag + Punkt(e) des Bonuswertes
 
-59
+60
 
 916.151.1
 
-Landwirtschaft
+Saat- und Pflanzgut-Verordnung des EVD
 
-Anhang 340
+Anhang 347
 (Art. 3 - 5, 7 - 10, 23 und 38)
 
 Feldbesichtigung und Anforderungen an die Kulturen
@@ -4898,6 +4959,9 @@ Mindestens eine Besichtigung zwischen Blüte und Gelbreife.
 Beurteilungs- und Anerkennungsgrenzen
 
 Folgende Kriterien werden beurteilt:
+
+47
+
 –
 
 Allgemeiner Stand
@@ -4922,23 +4986,21 @@ Unkräuter
 
 Samenübertragbare Krankheiten
 
+Bereinigt gemäss Ziff. II des EVD vom 22. Dez. 1999, in Kraft seit 1. Febr. 2000
+(AS 2000 513).
+
+61
+
+916.151.1
+
 2.1
+
+Landwirtschaft
 
 Allgemeiner Stand
 
 Die Bestände werden nach folgender Notenskala bewertet:
 1 = sehr gut
-40
-
-60
-
-Bereinigt gemäss Ziff. II des EVD vom 22. Dez. 1999, in Kraft seit 1. Febr. 2000
-(AS 2000 513).
-
-Saat- und Pflanzgut-Verordnung des EVD
-
-916.151.1
-
 3 = gut
 5 = genügend
 7 = schlecht
@@ -4976,21 +5038,24 @@ nicht der angemeldeten Sorte entsprechen, werden abgewiesen.
 Abweicher sind alle Pflanzen der gleichen Art, die nicht dem typischen Sortenbild
 entsprechen.
 Hybriden, Inzuchtlinien und offen abblühende Sorten von Mais
-a. Der Anteil Abweicher darf folgende Prozentzahlen nicht überschreiten:
+a.
+
+Der Anteil Abweicher darf folgende Prozentzahlen nicht überschreiten:
 Prozent
 
 1.
+2.
 
 b.
 
-Für die Produktion von Basissaatgut:
+62
 
-Inzuchtlinien
+Für die Produktion von Basissaatgut: Inzuchtlinien
 0,1
 Einfachhybriden
 0,1
 offen abblühende Sorten 0,5
-2. Für die Produktion von zertifiziertem Komponenten von HybriSaatgut:
+Für die Produktion von zertifiziertem Komponenten von HybriSaatgut:
 den
 – Inzuchtlinien
 0,2
@@ -4998,49 +5063,72 @@ den
 0,2
 – offen abblühende Sorten 1,0
 Offen abblühende Sorten 1,0
-Bei der Hybridproduktion müssen während der Befruchtungslenkung folgende
-Normen erfüllt werden:
+Bei der Hybridproduktion müssen während der Befruchtungslenkung
+folgende Normen erfüllt werden:
 1. Zum Zeitpunkt der Empfängnisfähigkeit der Narben des weiblichen
 Elternteils sind genügend Pflanzen des männlichen Elternteils mit ausreichender Pollenabgabe vorhanden (Synchronisation).
-2. Zum Zeitpunkt, in dem mehr als 5 Prozent der Pflanzen des weiblichen
-Elternteils empfangsfähige Narben aufweist, darf im Bestand der Anteil
-der Pflanzen des weiblichen Elternteils, die Pollen abgeben, höchstens
-betragen:
-61
 
 916.151.1
 
+Saat- und Pflanzgut-Verordnung des EVD
+
+2.
+
+Zum Zeitpunkt, in dem mehr als 5 Prozent der Pflanzen des weiblichen
+Elternteils empfangsfähige Narben aufweist, darf im Bestand der Anteil
+der Pflanzen des weiblichen Elternteils, die Pollen abgeben, höchstens
+betragen:
+– bei einer Feldbesichtigung 0,5 %
+– bei allen Feldbesichtigungen 1,0 %
+
 c.
+
+Eine Pflanze wird als stäubend betrachtet, wenn 5 cm oder mehr der Fahne
+Pollen ausscheiden.
+
 d.
+
+Ein Bestand zur Erzeugung von zertifiziertem Saatgut bei Verwendung der
+männlichen Sterilität, in dem der männliche Elternteil die Fertilität des weiblichen Elternteils nicht wiederherstellt, muss in einem angepassten
+Verhältnis auch männlich fertile Pflanzen des weiblichen Elternteils
+enthalten. Dies gilt nicht, wenn nach der Ernte Saatgut des männlich sterilen
+und männlich fertilen weiblichen Elternteils in einem angepassten Verhältnis
+gemischt wird.
 
 e.
 
-Landwirtschaft
-
-– bei einer Feldbesichtigung 0,5 %
-– bei allen Feldbesichtigungen 1,0 %
-Eine Pflanze wird als stäubend betrachtet, wenn 5 cm oder mehr der Fahne
-Pollen ausscheiden.
-Ein Bestand zur Erzeugung von zertifiziertem Saatgut bei Verwendung der
-männlichen Sterilität, in dem der männliche Elternteil die Fertilität des weiblichen Elternteils nicht wiederherstellt, muss in einem angepassten Verhältnis
-auch männlich fertile Pflanzen des weiblichen Elternteils enthalten. Dies gilt
-nicht, wenn nach der Ernte Saatgut des männlich sterilen und männlich fertilen
-weiblichen Elternteils in einem angepassten Verhältnis gemischt wird.
 Die Kolbenkontrolle erfolgt nach der Ernte. Der Anteil Kolben, die den
 sortentypischen Merkmalen nicht entsprechen, darf 0,1 Prozent nicht überschreiten; der Anteil Kolben, die Körner enthalten, die den sortentypischen
 Merkmalen nicht entsprechen, darf 0,2 Prozent nicht überschreiten.
 
 Hybriden von Roggen und offen abblühender Roggen
-a. Die Anzahl Abweicher darf folgende Zahlen nicht überschreiten:
-1. Für die Produktion von Basissaatgut:
+a.
+1.
+2.
+
+Die Anzahl Abweicher darf folgende Zahlen nicht überschreiten:
+Für die Produktion von Basissaatgut:
 1 je 30 m2
-2. Für die Produktion von zertifiziertem Saatgut: 1 je 10 m2
-b. Bei der Produktion von zertifiziertem Saatgut von Hybridroggen gilt die angegebene Norm ausschliesslich für die weibliche Komponente.
-c. Bei Verwendung der männlichen Sterilität muss die männlich sterile Komponente einen Sterilitätsgrad von mindestens 98 Prozent aufweisen. Dieser wird
-in Kontrollparzellen untersucht.
-d. Das zertifizierte Saatgut von Hybridroggen wird im gemischten Anbau von einer männlich sterilen weiblichen Komponente mit einer die männliche Fertilität
-wiederherstellenden männlichen Komponente erzeugt. Der Anteil der beigemischten männlichen Komponente ist sortenspezifisch und darf den vom
-Züchter angegebenen Anteil nicht überschreiten.
+Für die Produktion von zertifiziertem Saatgut: 1 je 10 m2
+
+b.
+
+Bei der Produktion von zertifiziertem Saatgut von Hybridroggen gilt die
+angegebene Norm ausschliesslich für die weibliche Komponente.
+
+c.
+
+Bei Verwendung der männlichen Sterilität muss die männlich sterile
+Komponente einen Sterilitätsgrad von mindestens 98 Prozent aufweisen.
+Dieser wird in Kontrollparzellen untersucht.
+
+d.
+
+Das zertifizierte Saatgut von Hybridroggen wird im gemischten Anbau von
+einer männlich sterilen weiblichen Komponente mit einer die männliche Fertilität wiederherstellenden männlichen Komponente erzeugt. Der Anteil der
+beigemischten männlichen Komponente ist sortenspezifisch und darf den
+vom Züchter angegebenen Anteil nicht überschreiten.
+
 Triticale
 Bei selbstbefruchtenden Triticale-Sorten wird die folgende minimale Sortenreinheit
 verlangt:
@@ -5056,6 +5144,12 @@ Zertifiziertes Saatgut der 2. Vermehrung
 99,0
 98,0
 
+63
+
+916.151.1
+
+Landwirtschaft
+
 Hafer, Gerste, Weizen, Dinkel
 Es wird die folgende minimale Sortenreinheit verlangt:
 Kategorie
@@ -5063,22 +5157,14 @@ Kategorie
 Minimale Sortenreinheit (%)
 
 Basissaatgut
-
-99,9
-
-62
-
-916.151.1
-
-Saat- und Pflanzgut-Verordnung des EVD
-
 Zertifiziertes Saatgut der 1. Vermehrung
 Zertifiziertes Saatgut der 2. Vermehrung
 
-2.3
-
+99,9
 99,7
 99,0
+
+2.3
 
 Isolationsabstand
 
@@ -5088,23 +5174,31 @@ Kultur
 Minimaler Abstand
 
 Mais
+
+n200 m
+
 Hybriden von Roggen-Basissaatgut
 – mit männlicher Sterilität
 – ohne männliche Sterilität
+
+1000 m
+n600 m
+
 Hybriden von Roggen-zertifiziertem Saatgut
+
+n500 m
+
 Roggen (offen abblühende Sorten)
 – für Basissaatgutproduktion
 – für Produktion von zertifiziertem Saatgut
+
+n300 m
+n250 m
+
 Triticale (selbstbefruchtende Sorten)
 – für Basissaatgutproduktion
 – für Produktion von zertifiziertem Saatgut
 
-n200 m
-1000 m
-n600 m
-n500 m
-n300 m
-n250 m
 nn50 m
 nn20 m
 
@@ -5122,26 +5216,23 @@ Fremde Getreidearten
 Der Anteil an fremden Getreidearten darf folgende Anzahl nicht überschreiten:
 –
 
+64
+
 5 Saatgutähren oder Rispen pro 100 m2 für die Produktion von Vermeh
 rungs saatgut,
 
+Saat- und Pflanzgut-Verordnung des EVD
+
 –
-
-50 Ähren oder Rispen pro 100 m2 für die Produktion von zertifiziertem
-Saatgut und von zertifiziertem Saatgut der zweiten Vermehrung.
-
 2.5
-
-Unkräuter
-
-Es werden ausschliesslich die Arten bewertet, die den Saatgutwert der entsprechenden Kulturart beeinträchtigen können. Dies v.a., weil diese Unkräuter besonders
-
-63
 
 916.151.1
 
-Landwirtschaft
+50 Ähren oder Rispen pro 100 m2 für die Produktion von zertifiziertem
+Saatgut und von zertifiziertem Saatgut der zweiten Vermehrung.
+Unkräuter
 
+Es werden ausschliesslich die Arten bewertet, die den Saatgutwert der entsprechenden Kulturart beeinträchtigen können. Dies v.a., weil diese Unkräuter besonders
 schädlich sind oder weil die Samen dieser Unkräuter schwierig von Samen der Kulturart zu trennen sind oder weil sie bei der Reinigung schwierig zu entfernen sind.
 Klebern, Hederich, Wicken
 Der Besatz darf den Wert von 20 Pflanzen einer dieser Arten pro 100 m2 nicht überschreiten.
@@ -5160,24 +5251,24 @@ Samenübertragbare Krankheiten
 Flugbrand, Zwergbrand, Stinkbrand
 Die Anzahl befallene Ähren oder Rispen dürfen folgende Zahlen nicht überschreiten:
 – Produktion von Vermehrungssaatgut
-2 pro 100 m 2
+2 pro 100 m2
 – Produktion von zertifiziertem Saatgut und von zertifziertem
 Saatgut der zweiten Vermehrung
-5 pro 100 m 2
+5 pro 100 m2
 Befallene Ähren oder Rispen dürfen nicht vor der Feldbesichtigung entfernt werden.
 Streifenkrankheit
 Die Anzahl befallener Pflanzen darf folgende Zahlen nicht überschreiten:
 – Produktion von Vermehrungssaatgut
-5 pro 100 m 2
+5 pro 100 m2
 – Produktion von zertifiziertem Saatgut und von zertifziertem
 Saatgut der zweiten Vermehrung
-10 pro 100 m 2
+10 pro 100 m2
 
-64
+65
 
 916.151.1
 
-Saat- und Pflanzgut-Verordnung des EVD
+Landwirtschaft
 
 Kapitel B:
 Anforderungen an die Kulturen von Kartoffelpflanzgut
@@ -5185,11 +5276,16 @@ Anforderungen an die Kulturen von Kartoffelpflanzgut
 
 Bedingungen für die Anbaufläche
 
-1.1 Die Anbaufläche ist frei von:
+1.1
+
+Die Anbaufläche ist frei von:
 a. Globodera rostochiensis (Wollweber): Kartoffelälchen
 b. Globodera pallida (Stone) Behrens: Weisser Kartoffelnematode
 c. Ditylenchus destructor Thorne: Älchenkrätze der Kartoffel
-1.2 Folgende Isolationsabstände sind gegenüber einer unerwünschten Nachbarkultur einzuhalten:
+
+1.2
+
+Folgende Isolationsabstände sind gegenüber einer unerwünschten Nachbarkultur einzuhalten:
 Kultur eingeschrieben für die Produk- Minimale Isolationsabstände gegenüber einer Kultur bestimmt
 tion von
 für die Produktion von
@@ -5223,16 +5319,32 @@ Ein Pflanzkartoffelbestand unterliegt nicht den Anforderungen bezüglich der Iso
 ausgepflanzt worden ist wie die Klasse des zu besichtigenden Pflanzkartoffelbestandes. Die Parzelle muss gemäss den Anforderungen gesäubert werden, wie sie für das
 zu produzierende Pflanzgut vorgesehen sind.
 
-1.3 In Anbauflächen von Pflanzkartoffeln unterschiedlicher Sorten der gleichen
+1.3
+
+In Anbauflächen von Pflanzkartoffeln unterschiedlicher Sorten der gleichen
 Klasse muss ein Furchenabstand von mindestens 60 cm zwischen den Sorten
-frei gehalten werden. Dieser Abstand gilt auch als Isolationsabstand zwischen
-Vorstufenpflanzgut und Basispflanzgutkulturen.
-1.4 Bei zwei nebeneinander liegenden unterschiedlichen Sorten sind Querfurchen
-nicht zulässig.
-1.5 Die Anbauparzellen von Pflanzkartoffeln sind dort anzulegen, wo während
+frei gehalten werden. Dieser Abstand gilt auch als Isolationsabstand
+zwischen Vorstufenpflanzgut und Basispflanzgutkulturen.
+
+1.4
+
+Bei zwei nebeneinander
+Querfurchen nicht zulässig.
+
+1.5
+
+Die Anbauparzellen von Pflanzkartoffeln sind dort anzulegen, wo während
 mindestens 3 vorhergehenden Jahren keine Kartoffeln angebaut wurden.
 
 2
+
+liegenden
+
+unterschiedlichen
+
+Sorten
+
+sind
 
 Anzahl der offiziellen Feldbesichtigungen
 Die Anzahl der offiziellen Feldbesichtigungen beträgt:
@@ -5240,13 +5352,13 @@ a. drei auf Kulturen, die für die Produktion von Vorstufenpflanzgut bestimmt si
 b. zwei auf Kulturen, die für die Produktion von Basis- und zertifiziertem
 Pflanzgut bestimmt sind.
 
-65
+66
 
 916.151.1
 
-3
+Saat- und Pflanzgut-Verordnung des EVD
 
-Landwirtschaft
+3
 
 Krautvernichtung
 
@@ -5257,15 +5369,20 @@ muss bis zum Erntezeitpunkt gewährleistet werden.
 
 Bedingungen für die Kulturen
 
-4.1 Die Kultur ist frei von:
+4.1
+
+Die Kultur ist frei von:
 a. Synchytrium endobioticum (Schilbersky) Percival: Kartoffelkrebs
 b. Clavibacter michiganensis spp. sepedonicus (Spieck. und Kotth.)
 Skapt. und Burkh.: Bakterienringfäule
 c. Pseudomonas solanacearum (Smith) Smith: Schleimkrankeit der Kartoffel
 d. Mycoplasmen von Stolbur: Stolburkrankheit
 e. tomato spotted wilt virus: Bronzefleckenkrankheit
-4.2 Anlässlich der offiziellen Feldbesichtigung dürfen die nachstehenden Grenzwerte sowie die Note über den allgemeinen Kulturzustand nicht überschritten
-werden:
+
+4.2
+
+Anlässlich der offiziellen Feldbesichtigung dürfen die nachstehenden Grenzwerte sowie die Note über den allgemeinen Kulturzustand nicht
+überschritten werden:
 Kategorie
 
 Ausgangsmaterial
@@ -5283,8 +5400,6 @@ Zertifiziert
 2
 3
 4
-
-66
 
 Klasse
 
@@ -5395,21 +5510,25 @@ Die Kulturen werden nach folgender Skala benotet:
 7 = schlecht
 9 = sehr schlecht
 
-Saat- und Pflanzgut-Verordnung des EVD
-
-916.151.1
-
-4.3 Bestände können ausgeschlossen werden, wenn eine zuverlässige Beurteilung
-der Krankheiten nicht möglich ist, zum Beispiel infolge üppiger Entwicklung
-wegen zu hoher Stickstoffdüngung organischer oder anorganischer Herkunft,
-Hagel, Frost oder Blattdeformation wegen Anwendung von Herbiziden sowie
-anderen chemischen Präparaten.
-
 67
 
 916.151.1
 
+4.3
+
+68
+
 Landwirtschaft
+
+Bestände können ausgeschlossen werden, wenn eine zuverlässige
+Beurteilung der Krankheiten nicht möglich ist, zum Beispiel infolge üppiger
+Entwicklung wegen zu hoher Stickstoffdüngung organischer oder
+anorganischer Herkunft, Hagel, Frost oder Blattdeformation wegen
+Anwendung von Herbiziden sowie anderen chemischen Präparaten.
+
+Saat- und Pflanzgut-Verordnung des EVD
+
+916.151.1
 
 Kapitel C:
 Feldbesichtigung und Anforderung an die Kulturen von Futterpflanzensaatgut
@@ -5472,14 +5591,15 @@ Die Bestände werden nach folgender Notenskala bewertet:
 7 = schlecht
 9 = sehr schlecht
 Bei einer Note unter 5 wird der Bestand abgewiesen.
-Bestände zur Produktion von Saatgut müssen normal entwickelt und gesund sein.
-Beim Auftreten von einem oder mehreren unten aufgelisteten Mängel kann die Beurteilung weiterer Merkmale (z.B. Sortenreinheit) beeinträchtigt werden.
-68
+
+69
 
 916.151.1
 
-Saat- und Pflanzgut-Verordnung des EVD
+Landwirtschaft
 
+Bestände zur Produktion von Saatgut müssen normal entwickelt und gesund sein.
+Beim Auftreten von einem oder mehreren unten aufgelisteten Mängel kann die Beurteilung weiterer Merkmale (z.B. Sortenreinheit) beeinträchtigt werden.
 Die Notengebung trägt der Beurteilbarkeit der Saatgutbestände sowie der Pflege dieser Bestände Rechnung. Folgende Kriterien werden bewertet:
 a.
 
@@ -5571,11 +5691,11 @@ Vermehrung
 * betrifft nur die in Anhang 1, Ziff. 3.2 und 3.3 aufgelisteten Arten von Pisum, Vicia und
 Brassica spp.
 
-69
+70
 
 916.151.1
 
-Landwirtschaft
+Saat- und Pflanzgut-Verordnung des EVD
 
 Pflanzen aus Ausfallsamen
 Maximale Anzahl generativer Pflanzen mit triebbildenden Halmen pro m2
@@ -5628,7 +5748,8 @@ als 2 ha
 
 50 m
 
-Alle Arten (ausser 200 m
+Alle Arten (ausser
+200 m
 Brassica, Phacelia,
 Pisum, Vicia und
 Poa pratensis, apomiktische monoklonale Sorte)
@@ -5641,18 +5762,18 @@ Brassica und Phacelia spp.
 Diese Abstände brauchen nicht eingehalten zu werden, sofern eine ausreichende Abschirmung (z.B. Wald, Hecke oder zeitlich verschobene Blüte) gegen eine unerwünschte Fremdbestäubung vorhanden ist.
 4.3.2
 
-70
-
 Die Parzellen zur Produktion von Saatgut selbstbefruchtender Arten
 (Pisum sativum, Vicia faba) oder Sorten von Poa pratensis registriert als
 apomiktisch monoklonal müssen eindeutig von allen anderen Kulturen
 getrennt sein.
 
+71
+
 916.151.1
 
-Saat- und Pflanzgut-Verordnung des EVD
-
 4.4
+
+Landwirtschaft
 
 Andere unerwünschte Arten
 Maximale tolerierte Anzahl Pflanzen
@@ -5676,7 +5797,6 @@ Cuscuta spp. (Kleeseide)
 Rumex obtusifolius,
 Rumex crispus (breit
 blättriger Ampfer)
-andere Lolium spp.
 
 4 pro Are
 
@@ -5687,37 +5807,42 @@ andere Lolium spp.
 
 0
 20 pro ha
+
+Lolium spp. oder andere Lolium spp.
+x Festulolium spp.
 
 2 pro Are
 
 10 pro Are
 
-4 pro Are
-10 pro ha
-
-20 pro Are
-20 pro ha
-
-4 pro Are
-
-10 pro Are
-
-4 pro Are
-
-20 pro Are
-
-Lolium spp. oder
-x Festulolium spp.
 Gramineen
+
 andere Gramineen (**)
 Rumex obtusifolius
 Rumex crispus
 (breitblättriger Ampfer)
 Alopecurus myosuroides
 und Bromus spp.
-Pisum und Vicia andere Pisum, Vicia spp.
-spp.
+
+4 pro Are
+10 pro ha
+
+20 pro Are
+20 pro ha
+
+4 pro Are
+
+10 pro Are
+
+andere Pisum, Vicia spp.
 und Raphanus spp.
+
+4 pro Are
+
+20 pro Are
+
+Pisum und Vicia
+spp.
 
 (*) ausser: Trifolium repens in Trifolium pratense
 (**) ausser Windhalm (Apera spica venti) bei allen Arten; Rispengrasarten (Poa spp.) bei allen Arten ausser bei anderen Rispengrasarten; Phleum spp. bei allen Arten ausser bei anderen Phleum spp.
@@ -5726,9 +5851,12 @@ und Raphanus spp.
 
 Samenübertragbare Krankheiten
 Maximaler Anteil befallener Pflanzen
-Krankheiten
 
 Pisum spp.
+
+72
+
+Krankheiten
 
 Prebasis- und Basissaatgut Zertifiziertes Saatgut
 
@@ -5738,18 +5866,14 @@ Virosen
 
 10 %
 
-Welkenkrankheit
-(Fusarium oxysporum)
+Welkenkrankheit (Fusa- 0 %
+rium oxysporum)
 
 0%
 
-0%
-
-71
+Saat- und Pflanzgut-Verordnung des EVD
 
 916.151.1
-
-Landwirtschaft
 
 Kapitel D:
 Feldbesichtigung und Anforderungen an die Kulturen von Sojasaatgut
@@ -5797,13 +5921,9 @@ Die Bestände werden nach folgender Notenskala bewertet:
 7 = schlecht
 9 = sehr schlecht
 Bei einer Note unter 5 wird der Bestand abgewiesen.
-Zur Produktion von Saatgut bestimmte Kulturen müssen normal entwickelt und
-gesund sein. Das Auftreten eines oder mehrerer der unten aufgelisteten Mängel kann
+Zur Produktion von Saatgut bestimmte Kulturen müssen normal entwickelt und gesund sein. Das Auftreten eines oder mehrerer der unten aufgelisteten Mängel kann
 sich auf die Beurteilung weiterer Merkmale (z.B. Sortenreinheit) auswirken.
 Die Notengebung trägt der Beurteilbarkeit der Saatgutbestände sowie der Pflege dieser Bestände Rechnung. Folgende Kriterien werden bewertet:
-
-72
-
 a.
 
 Unausgeglichenheit;
@@ -5819,12 +5939,13 @@ Befall durch Krankheiten und tierische Schädlinge;
 d.
 
 Lagerung.
+73
 
 916.151.1
 
-Saat- und Pflanzgut-Verordnung des EVD
-
 3.2
+
+Landwirtschaft
 
 Sortenechtheit und Sortenreinheit
 
@@ -5862,13 +5983,13 @@ Das Vorhandensein von Schadorganismen, die die Verwendungseignung beeinträchtig
 Diaporthe phaseolorum var. caulivora und var. sojae, Phialophora gregata
 und Phytophthora megasperma f.sp. glycinea.
 
-73
+74
 
 916.151.1
 
-Landwirtschaft
+Saat- und Pflanzgut-Verordnung des EVD
 
-Anhang 441
+Anhang 448
 (Art. 3 - 10, 20, 24, 29, 35, 38, 39 und 42)
 
 Bemusterung, Postengrösse und Anforderungen
@@ -5883,37 +6004,32 @@ Es gelten die folgenden Posten- und Mustergrössen. Die maximalen Postengrössen
 dürfen die angegebenen Zahlen höchstens um 5 Prozent überschreiten.
 Art
 
-Maximale
-Postengrösse
-(t)
-
-Minimale
-Mustergrösse
+Maximale Po- Minimale Mu- Minimale Musterstengrösse
+stergrösse
+grösse für die Be(t)
 (g)
-
-Minimale Mustergrösse für die Bestimmung der
-fremden Samen
+stimmung der fremden Samen
 (g)
 
 Kanariengras
-Hafer, Gerste, Weizen, Dinkel, Roggen,
-Triticale
+10
+Hafer, Gerste, Weizen, Dinkel, Roggen, Triticale
+25
 Sorghum spp.
+10
 Mais, Basissaatgut von Inzuchtlinien
+40
 Mais, Basissaatgut (ausser Inzuchtlinien)
 und zertifiziertes Saatgut
-Sorten- und Artenmischungen ausser
-Kanariengras und Sorghum spp.
+40
+Sorten- und Artenmischungen ausser Kanariengras und Sorghum spp.
+25
 
-10
+48
 
 400
 
 200
-
-25
-10
-40
 
 1000
 1000
@@ -5923,211 +6039,194 @@ Kanariengras und Sorghum spp.
 900
 250
 
-40
-
 1000
 
 1000
-
-25
 
 1000
 
 500
 
-41
-
-74
-
 Bereinigt gemäss Ziff. II des EVD vom 22. Dez. 1999, in Kraft seit 1. Febr. 2000
 (AS 2000 513).
 
-916.151.1
+75
 
-Saat- und Pflanzgut-Verordnung des EVD
+98
 
-2
+905
 
-Anforderungen an das Saatgut
+76
 
-Art und Saatgutkategorie
+98
 
-KeimReinheit1 Feuchtigkeitsgehalt
-fähigkeit
-in
-%
-in %
-in %
-Wintergetreide2
+80
 
-Sommergetreide
+Mais
 
-Höchstbesatz an fremden Arten in 500 g3
+98
+98
+98
+98
+98
 
-insgesamt
+85
+85
 
-andere
-Getreidearten
-
-4
-10
-
-17
-5
-
-andere Arten
-als Getreide
-
-Avena fatua,
-A.sterilis, A.
-ludoviciana,
-Lolium
-temulentum6
-
-Raphanus
-raphanistrum,
-Agrostemma
-githago,
-Galium aparine,
-Vicia spp.
-
-Mutterkornsklerotien
-
-Kanariengras
+Roggen
 Basissaatgut
 Zertifiziertes Saatgut
 
-75
-75
+99
+98
+98
 
-98
-98
+80
+80
+80
+
+85
+85
+85
 
 Hafer, Gerste, Weizen, Korn
 Basissaatgut
 Zertifiziertes Saatgut 1. Vermehr.
 Zertifiziertes Saatgut 2. Vermehr.
 
-85
-85
-85
-
-99
 98
 98
-
-16
-16
-16
-
-15
-15
-15
-
-4
-10
-10
-
-17
-3
-7
-
-3
-7
-7
-
-0
-0
-0
-
-1
-3
-3
-
-1
-3
-3
-
-Roggen
-Basissaatgut
-Zertifiziertes Saatgut
-
-85
-85
-
-98
-98
-
-16
-16
-
-15
-15
-
-4
-10
-
-17
-7
-
-3
-7
-
-0
-0
-
-1
-3
-
-1
-34
 
 Triticale
 Basissaatgut
 Zertifiziertes Saatgut 1. Vermehr.
 Zertifiziertes Saatgut 2. Vermehr.
 Sorghum spp.
-Mais
 
-80
-80
-80
-80
-905
+75
+75
 
-98
-98
-98
-98
-98
+Kanariengras
+Basissaatgut
+Zertifiziertes Saatgut
 
 16
 16
 16
 
-15
-15
-15
+16
+16
+
+16
+16
+16
+
+Wintergetreide2
+
 14
+
 14
+
+15
+15
+15
+
+15
+15
+
+15
+15
+15
+
+Sommergetreide
+
+KeimReinheit1 Feuchtigkeitsgehalt
+fähigkeit
+in %
+in %
+in %
+
+Anforderungen an das Saatgut
+
+Art und Saatgutkategorie
+
+2
+
+Landwirtschaft
+
+0
+
+0
 
 4
 10
 10
-0
-0
+
+4
+10
+
+4
+10
+10
+
+4
+10
+
+insgesamt
 
 17
 3
 7
 
+17
+7
+
+17
+3
+7
+
+17
+5
+
 3
 7
 7
 
+3
+7
+
+3
+7
+7
+
+andere Getrei- andere Arten
+dearten
+als Getreide
+
+Höchstbesatz an fremden Arten in 500 g3
+
 0
 0
 0
+
+0
+0
+
+0
+0
+0
+
+Avena fatua,
+A.sterilis, A.
+ludoviciana,
+Lolium temulentum6
+
+1
+3
+3
+
+1
+3
 
 1
 3
@@ -6137,11 +6236,23 @@ Mais
 3
 3
 
-75
+1
+34
 
-Landwirtschaft
+1
+3
+3
+
+Raphanus raphani- Mutterkornstrum, Agrostem- sklerotien
+ma githago,
+Galium aparine,
+Vicia spp.
 
 916.151.1
+
+916.151.1
+
+77
 
 Bemerkungen:
 1
@@ -6162,11 +6273,11 @@ eine zweite Probe mit demselben Gewicht keine Körner dieser Arten enthält
 7
 Ein zweites Korn gilt nicht als Unreinheit, wenn eine zweite Probe mit demselben Gewicht keine Körner anderer Getreidearten enthält.
 
-76
-
 Saat- und Pflanzgut-Verordnung des EVD
 
 916.151.1
+
+Landwirtschaft
 
 Kapitel B:
 Anforderungen an die Kartoffel-Pflanzgutposten
@@ -6204,15 +6315,15 @@ Qualität der Posten von Pflanzkartoffeln
 2.1
 
 Es gelten folgende Toleranzen:
-a. Anhaftende Erde und Fremdstoffe
 2 % des Gewichtes
+a. Anhaftende Erde und Fremdstoffe
 b. Nass- oder Trockenfäule, soweit diese nicht
 1 % des Gewichtes
 durch Synchytrium endobioticum, Corynebacterium sepedonicum oder Pseudomonas solanacearum verursacht werden
 c. Äussere Fehler (z.B. missgestaltete oder beschä- 3 % des Gewichtes
 digte Knollen)
-5 % des Gewichtes
 d. Kartoffelschorf: Knollen, die auf einer
+5 % des Gewichtes
 Oberfläche von mehr als 1/3 befallen sind
 e. Gesamttoleranz für die Buchstaben b. bis d.
 6 % des Gewichtes
@@ -6225,9 +6336,11 @@ f. Posten von Vorstufen- und Basispflanzgut dürfen nicht mehr als
 Die Pflanzkartoffeln sind frei von Globodera rostochiensis, Synchytrium
 endobioticum, Clavibacter michiganensis spp. sepedonicus und Pseudomonas solanacearum.
 
-77
+78
 
 916.151.1
+
+Saat- und Pflanzgut-Verordnung des EVD
 
 2.3
 
@@ -6252,10 +6365,6 @@ Zertifiziert
 3
 4
 
-78
-
-Landwirtschaft
-
 Klasse
 
 F0
@@ -6271,10 +6380,8 @@ E
 A
 
 Befallene Knollen (in %)
-Schwere
-Virose4
-
-Leichte
+Schwere Viro- Leichte
+se4
 Virose4
 
 Erwinia spp.
@@ -6295,18 +6402,18 @@ Erwinia spp.
 0
 0
 0
+0
+
+0
+0
+0
+0
 0,5
 12
 32
 32
 32
 42, 3
-
-0
-0
-0
-0
-0
 
 davon höchstens 1% Virus Y (PVY)
 Tests nur je Bedarf
@@ -6320,13 +6427,14 @@ Virosen:
 – Kartoffelvirus X (PVX)
 – Kartoffelvirus Y (PVY)
 
+79
+
 916.151.1
 
-Saat- und Pflanzgut-Verordnung des EVD
+Landwirtschaft
 
 Kapitel C:
-Bemusterung, Postengrösse und Anforderungen an das
-Futterpflanzensaatgut
+Bemusterung, Postengrösse und Anforderungen an das Futterpflanzensaatgut
 1
 
 Posten- und Mustergrössen
@@ -6335,56 +6443,24 @@ Es gelten die folgenden Posten- und Mustergrössen.
 Die maximalen Postengrössen dürfen die angegebenen Zahlen höchstens um 5 Prozent überschreiten.
 Art
 
+1
+
 Höchstgewicht
 eines Postens
 (in Tonnen)
 
 Mindestgewicht
-einer aus einem
-Posten zu ziehenden Probe
+einer aus einem Posten zu ziehenden Probe
 (in Gramm)
 
 Minimale Mustergrösse für die Bestimmung der fremden Samen
 (in Gramm)
-
-1
 
 2
 
 3
 
 4
-
-Gramineae
-Agrostis canina
-Agrostis gigantea
-Agrostis stolonifera
-Agrostis capillaris
-Alopecurus pratensis
-Arrhenatherum elatius
-Bromus catharticus
-Bromus sitchensis
-Bromus stamineus
-Cynodon dactylon
-Cynosurus cristatus
-Dactylis glomerata
-Festuca arundinacea
-Festuca ovinia
-Festuca pratensis
-Festuca rubra
-x Festulolium
-Lolium multiflorum
-Lolium perenne
-Lolium x boucheanum
-Phalaris aquatica
-Phleum bertolonii
-Phleum pratense
-Poa annua
-Poa nemoralis
-Poa palustris
-Poa pratensis
-Poa trivialis
-Trisetum flavescens
 
 10
 10
@@ -6476,60 +6552,59 @@ Trisetum flavescens
 5
 5
 
-79
+Gramineae
+Agrostis canina
+Agrostis gigantea
+Agrostis stolonifera
+Agrostis capillaris
+Alopecurus pratensis
+Arrhenatherum elatius
+Bromus catharticus
+Bromus sitchensis
+Bromus stamineus
+Cynodon dactylon
+Cynosurus cristatus
+Dactylis glomerata
+Festuca arundinacea
+Festuca ovinia
+Festuca pratensis
+Festuca rubra
+x Festulolium
+Lolium multiflorum
+Lolium perenne
+Lolium x boucheanum
+Phalaris aquatica
+Phleum bertolonii
+Phleum pratense
+Poa annua
+Poa nemoralis
+Poa palustris
+Poa pratensis
+Poa trivialis
+Trisetum flavescens
+
+80
 
 916.151.1
 
-Art
+Saat- und Pflanzgut-Verordnung des EVD
 
-Landwirtschaft
+Art
 
 (in Tonnen)
 
 Mindestgewicht
-einer aus einem
-Posten zu ziehenden Probe
+einer aus einem Posten zu ziehenden Probe
 (in Gramm)
 
 Minimale Mustergrösse für die Bestimmung der fremden Samen
 (in Gramm)
-
-1
 
 2
 
 3
 
 4
-
-Leguminosae
-Anthyllis vulneraria
-Hedysarum coronarium -Frucht
-Hedysarum coronarium -Samen
-Lotus corniculatus
-Lotus uliginosus
-Lupinus albus
-Lupinus angustifolius
-Lupinus luteus
-Medicago lupulina
-Medicago sativa
-Medicago x varia
-Melilotus alba
-Melilotus officinalis
-Onobrychis viciifolia -Frucht
-Onobrychis viciifolia -Samen
-Pisum sativum
-Trifolium alexandrinum
-Trifolium hybridum
-Trifolium incarnatum
-Trifolium pratense
-Trifolium repens
-Trifolium resupinatum
-Trigonella foenum-graecum
-Vicia faba
-Vicia pannonica
-Vicia sativa
-Vicia villosa
 
 10
 10
@@ -6615,7 +6690,6 @@ Vicia villosa
 1000
 1000
 
-Andere Arten
 Brassica napus var.napobrassica
 10
 Brassica oleracea convar. acephala 10
@@ -6634,16 +6708,48 @@ Raphanus sativus var. oleiformis
 40
 300
 
-80
+1
 
 Höchstgewicht
 eines Postens
 
-Saat- und Pflanzgut-Verordnung des EVD
+Leguminosae
+Anthyllis vulneraria
+Hedysarum coronarium -Frucht
+Hedysarum coronarium -Samen
+Lotus corniculatus
+Lotus uliginosus
+Lupinus albus
+Lupinus angustifolius
+Lupinus luteus
+Medicago lupulina
+Medicago sativa
+Medicago x varia
+Melilotus alba
+Melilotus officinalis
+Onobrychis viciifolia -Frucht
+Onobrychis viciifolia -Samen
+Pisum sativum
+Trifolium alexandrinum
+Trifolium hybridum
+Trifolium incarnatum
+Trifolium pratense
+Trifolium repens
+Trifolium resupinatum
+Trigonella foenum-graecum
+Vicia faba
+Vicia pannonica
+Vicia sativa
+Vicia villosa
+Andere Arten
+
+81
+
+916.151.1
 
 2
 
-916.151.1
+Landwirtschaft
 
 Lieferungstermine der offiziellen Muster für
 Vermehrungssaatgut
@@ -6657,17 +6763,37 @@ Anforderungen an das Saatgut
 
 Das Saatgut muss folgende Normen und sonstige Voraussetzungen erfüllen:
 
-81
+82
 
-916.151.1
+83
 
-Landwirtschaft
+75
+80
+75
+75
+70
+75
+75
+75
+75
+70
+80
+80
+80
+75
+80
+75
+75
+75
+80
+75
+75
+80
+80
 
-3.1
+1*)
 
-Zertifiziertes Saatgut der ersten Vermehrung
-
-Art
+2*)
 
 Keimfähig- Maximaler
 keit
@@ -6677,7 +6803,168 @@ harter
 Samen
 in %
 
-1*)
+90
+90
+90
+90
+75
+90
+97
+97
+97
+90
+95
+90
+95
+85
+95
+90
+96
+96
+96
+96
+96
+96
+96
+
+Technische Mindestreinheit
+in %
+
+13
+13
+13
+13
+13
+13
+13
+13
+13
+13
+13
+13
+13
+13
+13
+13
+13
+13
+13
+13
+13
+13
+13
+
+2.0
+2.0
+2.0
+2.0
+2.5
+3.0
+1.5
+1.5
+1.5
+2.0
+1.5
+1.5
+1.5
+2.0
+1.5
+1.5
+1.5
+1.5
+1.5
+1.5
+1.5
+1.5
+1.5
+
+1.0
+1.0
+1.0
+1.0
+1.0
+1.0
+1.0
+1.0
+1.0
+1.0
+1.0
+1.0
+1.0
+1.0
+1.0
+1.0
+1.0
+1.0
+1.0
+1.0
+1.0
+1.0
+1.0
+
+insgesamt eine
+einzelne
+Art
+
+0.3
+0.3
+0.3
+0.3
+0.3
+0.5
+0.5
+0.5
+0.5
+0.3
+0.3
+0.3
+0.5
+0.5
+0.5
+0.5
+0.5
+0.5
+0.5
+0.5
+0.3
+0.3
+0.3
+
+0.3
+0.3
+0.3
+0.3
+0.3
+0.3
+0.3
+0.3
+0.3
+0.3
+0.3
+0.3
+0.3
+0.3
+0.3
+0.3
+0.3
+0.3
+0.3
+0.3
+0.3
+0.3
+0.3
+
+Agro- Alopecu- Melilotus Raphanus Sinapis
+pyron rus myos- spp.
+raphanis- arvensis
+repens uroides
+trum
+
+Feuchtig- Höchstanteil an Körnern fremder Arten in Gewichtsprozent 3*)
+keitsgehalt
+in %
+
+Zertifiziertes Saatgut der ersten Vermehrung
 
 Gramineae
 Agrostis canina
@@ -6704,289 +6991,97 @@ Phalaris aquatica
 Phleum bertolonii
 Phleum pratense
 
-82
+Art
 
-75
-80
-75
-75
-70
-75
-75
-75
-75
-70
-80
-80
-80
-75
-80
-75
-75
-75
-80
-75
-75
-80
-80
+3.1
 
-Technische Mindestreinheit
-in %
+Saat- und Pflanzgut-Verordnung des EVD
 
-Feuchtig- Höchstanteil an Körnern fremder Arten in Gewichtsprozent 3 *)
-keitsgehalt
-in %
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
 
-2*)
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
 
-90
-90
-90
-90
-75
-90
-97
-97
-97
-90
-95
-90
-95
-85
-95
-90
-96
-96
-96
-96
-96
-96
-96
+Avena Cuscuta
+fatua spp.
+4*)
 
-13
-13
-13
-13
-13
-13
-13
-13
-13
-13
-13
-13
-13
-13
-13
-13
-13
-13
-13
-13
-13
-13
-13
+2
+2
+2
+2
+5
+5
+10
+10
+10
+2
+2
+5
+5
+5
+5
+5
+5
+5
+5
+5
+5
+5
+5
+
+Rumex
+spp.
+5*)
 
 Höchstanteil an Körnern
 fremder Arten in einem
 Muster nach Ziffer 1,
 Spalte 4
 (Gesamtzahl je Spalte)
-
-insgesamt eine
-einzelne
-Art
-
-Agro- Alopecu- Melilotus Raphanus Sinapis
-pyron rus myos- spp.
-raphanis- arvensis
-repens uroides
-trum
-
-Avena Cuscuta
-fatua spp.
-4*)
-
-Rumex
-spp.
-5*)
-
-2.0
-2.0
-2.0
-2.0
-2.5
-3.0
-1.5
-1.5
-1.5
-2.0
-1.5
-1.5
-1.5
-2.0
-1.5
-1.5
-1.5
-1.5
-1.5
-1.5
-1.5
-1.5
-1.5
-
-0.3
-0.3
-0.3
-0.3
-0.3
-0.5
-0.5
-0.5
-0.5
-0.3
-0.3
-0.3
-0.5
-0.5
-0.5
-0.5
-0.5
-0.5
-0.5
-0.5
-0.3
-0.3
-0.3
-
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-
-2
-2
-2
-2
-5
-5
-10
-10
-10
-2
-2
-5
-5
-5
-5
-5
-5
-5
-5
-5
-5
-5
-5
-
-1.0
-1.0
-1.0
-1.0
-1.0
-1.0
-1.0
-1.0
-1.0
-1.0
-1.0
-1.0
-1.0
-1.0
-1.0
-1.0
-1.0
-1.0
-1.0
-1.0
-1.0
-1.0
-1.0
-
-0.3
-0.3
-0.3
-0.3
-0.3
-0.3
-0.3
-0.3
-0.3
-0.3
-0.3
-0.3
-0.3
-0.3
-0.3
-0.3
-0.3
-0.3
-0.3
-0.3
-0.3
-0.3
-0.3
-
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-
-Bemerkungen *)
-= Erklärender
-Text unter Bemerkungen zum
-zertifizierten
-Saatgut der ersten
-Vermehrung
-
-*)
 
 12
 12
@@ -7012,35 +7107,35 @@ Vermehrung
 12
 12
 
+Bemerkungen *)
+= Erklärender
+Text unter Bemerkungen zum
+zertifizierten
+Saatgut der ersten
+Vermehrung
+*)
+
 916.151.1
 
-Saat- und Pflanzgut-Verordnung des EVD
-
-Art
-
-Keimfähig- Maximaler
-keit
-Anteil
-in %
-harter
-Samen
-in %
-
-1*)
-
-Poa annua
-Poa nemoralis
-Poa palustris
-Poa pratensis
-Poa trivialis
-Trisetum flavescens
-
 75
 75
 75
+80
 75
+80
+80
+80
+80
+80
+80
 75
-70
+80
+80
+80
+75
+80
+80
+80
 
 Leguminosae
 Hedysarum coronarium
@@ -7063,36 +7158,23 @@ Trifolium pratense
 Trifolium repens
 Trifolium resupinatum
 
-75
-75
-75
-80
-75
-80
-80
-80
-80
-80
-80
-75
-80
-80
-80
-75
-80
-80
-80
+84
 
-83
+75
+75
+75
+75
+75
+70
 
-Technische Mindestreinheit
-in %
+1*)
 
-Feuchtig- Höchstanteil an Körnern fremder Arten in Gewichtsprozent 3 *)
-keitsgehalt
-in %
-
-2*)
+20
+20
+20
+20
+40
+20
 
 30
 40
@@ -7106,299 +7188,8 @@ in %
 40
 40
 20
-20
-20
-20
-20
-40
-20
 
-Höchstanteil an Körnern
-fremder Arten in einem
-Muster nach Ziffer 1,
-Spalte 4
-(Gesamtzahl je Spalte)
-
-Bemerkungen *)
-= Erklärender
-Text unter Bemerkungen zum
-zertifizierten
-Saatgut der ersten
-Vermehrung
-
-*)
-
-insgesamt eine
-einzelne
-Art
-
-Agro- Alopecu- Melilotus Raphanus Sinapis
-pyron rus myos- spp.
-raphanis- arvensis
-repens uroides
-trum
-
-Avena Cuscuta
-fatua spp.
-4*)
-
-Rumex
-spp.
-5*)
-
-0.3
-0.3
-0.3
-0.3
-0.3
-0.3
-
-0
-0
-0
-0
-0
-0
-
-0
-0
-0
-0
-0
-0
-
-5
-2
-2
-2
-2
-2
-
-6,12
-6,12
-6,12
-6,12
-6,12
-9,11,12
-
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-
-5
-10
-10
-5
-5
-5
-10
-10
-10
-10
-10
-5
-5
-10
-10
-10
-10
-10
-10
-
-12
-7,13,14
-7,13,14
-8,15,16
-8,15,16
-8,15,16
-13,14
-13,14
-13,14
-13,14
-13,14
-
-85
-85
-85
-85
-85
-75
-
-13
-13
-13
-13
-13
-13
-
-2.0
-2.0
-2.0
-2.0
-2.0
-3.0
-
-1.0
-1.0
-1.0
-1.0
-1.0
-1.0
-
-95
-95
-95
-98
-98
-98
-97
-97
-97
-97
-97
-95
-98
-97
-97
-97
-97
-97
-97
-
-11
-11
-11
-11
-11
-11
-11
-11
-11
-11
-11
-11
-15
-11
-11
-11
-11
-11
-11
-
-2.5
-1.8
-1.8
-0.5
-0.5
-0.5
-1.5
-1.5
-1.5
-1.5
-1.5
-2.5
-0.5
-1.5
-1.5
-1.5
-1.5
-1.5
-1.5
-
-1.0
-1.0
-1.0
-0.3
-0.3
-0.3
-1.0
-1.0
-1.0
-1.0
-1.0
-1.0
-0.3
-1.0
-1.0
-1.0
-1.0
-1.0
-1.0
-
-0.3
-0.3
-0.3
-0.3
-0.3
-0.3
-0.3
-0.3
-0.3
-0.3
-0.3
-0.3
-0.3
-0.3
-0.3
-–
-–
-0.3
-0.3
-0.3
-0.3
-0.3
-0.3
-0.3
-0.3
-
-13,14
-13,14
-13,14
-13,14
-13,14
-13,14
-
-916.151.1
-
-Landwirtschaft
-
-Art
+2*)
 
 Keimfähig- Maximaler
 keit
@@ -7408,13 +7199,306 @@ harter
 Samen
 in %
 
-1*)
+Poa annua
+Poa nemoralis
+Poa palustris
+Poa pratensis
+Poa trivialis
+Trisetum flavescens
 
-Trigonella foenumgraecum
-Vicia faba
-Vicia pannonica
-Vicia sativa
-Vicia villosa
+Art
+
+Landwirtschaft
+
+95
+95
+95
+98
+98
+98
+97
+97
+97
+97
+97
+95
+98
+97
+97
+97
+97
+97
+97
+
+85
+85
+85
+85
+85
+75
+
+Technische Mindestreinheit
+in %
+
+11
+11
+11
+11
+11
+11
+11
+11
+11
+11
+11
+11
+15
+11
+11
+11
+11
+11
+11
+
+13
+13
+13
+13
+13
+13
+2.5
+1.8
+1.8
+0.5
+0.5
+0.5
+1.5
+1.5
+1.5
+1.5
+1.5
+2.5
+0.5
+1.5
+1.5
+1.5
+1.5
+1.5
+1.5
+
+2.0
+2.0
+2.0
+2.0
+2.0
+3.0
+1.0
+1.0
+1.0
+0.3
+0.3
+0.3
+1.0
+1.0
+1.0
+1.0
+1.0
+1.0
+0.3
+1.0
+1.0
+1.0
+1.0
+1.0
+1.0
+
+1.0
+1.0
+1.0
+1.0
+1.0
+1.0
+
+insgesamt eine
+einzelne
+Art
+
+0.3
+0.3
+0.3
+0.3
+0.3
+0.3
+
+0.3
+0.3
+0.3
+0.3
+0.3
+0.3
+0.3
+0.3
+0.3
+0.3
+0.3
+0.3
+0.3
+0.3
+0.3
+–
+–
+0.3
+0.3
+0.3
+0.3
+0.3
+0.3
+0.3
+0.3
+
+Agro- Alopecu- Melilotus Raphanus Sinapis
+pyron rus myos- spp.
+raphanis- arvensis
+repens uroides
+trum
+
+Feuchtig- Höchstanteil an Körnern fremder Arten in Gewichtsprozent 3*)
+keitsgehalt
+in %
+
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+0
+0
+0
+0
+0
+0
+
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+0
+0
+0
+0
+0
+0
+
+Avena Cuscuta
+fatua spp.
+4*)
+
+5
+10
+10
+5
+5
+5
+10
+10
+10
+10
+10
+5
+5
+10
+10
+10
+10
+10
+10
+
+5
+2
+2
+2
+2
+2
+
+Rumex
+spp.
+5*)
+
+Höchstanteil an Körnern
+fremder Arten in einem
+Muster nach Ziffer 1,
+Spalte 4
+(Gesamtzahl je Spalte)
+
+13,14
+13,14
+13,14
+13,14
+13,14
+13,14
+
+12
+7,13,14
+7,13,14
+8,15,16
+8,15,16
+8,15,16
+13,14
+13,14
+13,14
+13,14
+13,14
+
+6,12
+6,12
+6,12
+6,12
+6,12
+9,11,12
+
+Bemerkungen *)
+= Erklärender
+Text unter Bemerkungen zum
+zertifizierten
+Saatgut der ersten
+Vermehrung
+*)
+
+916.151.1
+
+85
+
 Andere Arten
 Brassica napus
 var.napobrassica
@@ -7424,108 +7508,22 @@ Phacelia tanacetifolia
 Raphanus sativus var.
 oleiformis
 
-84
+Trigonella foenumgraecum
+Vicia faba
+Vicia pannonica
+Vicia sativa
+Vicia villosa
 
-80
-85
-85
-85
-85
-
-Technische Mindestreinheit
-in %
-
-Feuchtig- Höchstanteil an Körnern fremder Arten in Gewichtsprozent 3 *)
-keitsgehalt
-in %
-
-2*)
-
-insgesamt eine
-einzelne
 Art
 
-Agro- Alopecu- Melilotus Raphanus Sinapis
-pyron rus myos- spp.
-raphanis- arvensis
-repens uroides
-trum
+98
+96
+97
 
-Avena Cuscuta
-fatua spp.
-4*)
+75
+80
 
-Bemerkungen *)
-= Erklärender
-Text unter Bemerkungen zum
-zertifizierten
-Saatgut der ersten
-Vermehrung
-
-*)
-
-Rumex
-spp.
-5*)
-
-0
-
-0
-
-0
-0
-0
-0
-
-0
-0
-0
-0
-
-5
-5
-5
-5
-5
-
-8
-8
-8
-
-0.3
-
-0
-
-0
-
-5
-
-12
-
-0.3
-
-0.3
-
-0
-0
-
-0
-0
-
-10
-
-12
-12
-
-0.3
-
-0.3
-
-0
-
-0
-
-5
+80
 
 95
 98
@@ -7533,65 +7531,156 @@ spp.
 98
 98
 
-11
-15
-15
-15
-15
-
-1.0
-0.5
-1.0
-1.0
-1.0
-
-0.5
-0.3
-0.5
-0.5
-0.5
-
-80
-
 98
-
-11
-
-1.0
-
-0.5
-
-0.3
-
-75
-80
-
-98
-96
-
-11
-11
-
-1.0
-1.0
-
-0.5
-0.5
-
-80
-
-97
-
-11
-
-1.0
-
-0.5
 
 5
 20
 20
 20
+
+2*)
+
+Technische Mindestreinheit
+in %
+
+80
+
+80
+85
+85
+85
+85
+
+1*)
+
+Keimfähig- Maximaler
+keit
+Anteil
+in %
+harter
+Samen
+in %
+
+Saat- und Pflanzgut-Verordnung des EVD
+
+11
+
+11
+11
+
+11
+
+11
+15
+15
+15
+15
+
+1.0
+
+1.0
+1.0
+
+1.0
+
+1.0
+0.5
+1.0
+1.0
+1.0
+
+0.5
+
+0.5
+0.5
+
+0.5
+
+0.5
+0.3
+0.5
+0.5
+0.5
+
+insgesamt eine
+einzelne
+Art
+
+0.3
+0.3
+0.3
+0.3
+0.3
+
+0.3
+
+0.3
+
+0.3
+
+0.3
+
+0.3
+
+0.3
+
+Agro- Alopecu- Melilotus Raphanus Sinapis
+pyron rus myos- spp.
+raphanis- arvensis
+repens uroides
+trum
+
+Feuchtig- Höchstanteil an Körnern fremder Arten in Gewichtsprozent 3*)
+keitsgehalt
+in %
+
+0
+
+0
+0
+
+0
+
+0
+0
+0
+0
+
+0
+
+0
+
+0
+0
+
+0
+
+0
+0
+0
+0
+
+0
+
+Avena Cuscuta
+fatua spp.
+4*)
+
+5
+
+10
+
+5
+
+5
+5
+5
+5
+5
+
+Rumex
+spp.
+5*)
 
 Höchstanteil an Körnern
 fremder Arten in einem
@@ -7599,15 +7688,28 @@ Muster nach Ziffer 1,
 Spalte 4
 (Gesamtzahl je Spalte)
 
-0.3
-0.3
-0.3
-0.3
-0.3
+12
+12
 
-Saat- und Pflanzgut-Verordnung des EVD
+12
+
+8
+8
+8
+
+Bemerkungen *)
+= Erklärender
+Text unter Bemerkungen zum
+zertifizierten
+Saatgut der ersten
+Vermehrung
+*)
 
 916.151.1
+
+916.151.1
+
+Landwirtschaft
 
 Bemerkungen zum zertifizierten Saatgut der ersten Vermehrung
 1
@@ -7621,6 +7723,7 @@ Bemerkungen zum zertifizierten Saatgut der ersten Vermehrung
 
 9
 10
+
 11
 12
 13
@@ -7629,55 +7732,130 @@ Bemerkungen zum zertifizierten Saatgut der ersten Vermehrung
 
 16
 
-85
+86
 
-Alle frischen und gesunden, nach Vorbehandlung nicht gekeimten Körner gelten als gekeimt.
+Alle frischen und gesunden, nach Vorbehandlung nicht gekeimten Körner gelten als
+gekeimt.
 Hartschalige Körner gelten bis zum genannten Höchstanteil als keimfähige Körner.
 Das Vorhandensein von Schadorganismen, die den Saatwert beeinträchtigen (z.B.
 Sklerotien von Claviceps spp.), ist auf ein Mindestmass beschränkt.
 Auch Avena ludoviciana und Avena sterilis sind zu berücksichtigen.
 Alle Rumex spp. ausser Rumex acetosella und Rumex maritimus sind zu berücksichtigen.
-Ein Höchstanteil von 0,8 Prozent des Gewichtes an Körnern anderer Poa-Arten insgesamt
-gilt nicht als Unreinheit.
+Ein Höchstanteil von 0,8 Prozent des Gewichtes an Körnern anderer Poa-Arten
+insgesamt gilt nicht als Unreinheit.
 Ein Höchstanteil von 1 Prozent des Gewichtes an Körnern von Trifolium pratense gilt
 nicht als Unreinheit.
-Ein Höchstanteil von 0,5 Prozent des Gewichtes an Körnern von Lupinus albus, Lupinus
-angustifolius, Lupinus luteus, Pisum sativum, Vicia faba, Vicia pannonica, Vicia sativa
-oder Vicia villosa insgesamt – ausser der jeweils betroffenen Art – gilt nicht als Unreinheit.
+Ein Höchstanteil von 0,5 Prozent des Gewichtes an Körnern von Lupinus albus,
+Lupinus angustifolius, Lupinus luteus, Pisum sativum, Vicia faba, Vicia pannonica,
+Vicia sativa oder Vicia villosa insgesamt – ausser der jeweils betroffenen Art – gilt
+nicht als Unreinheit.
 Der vorgeschriebene gewichtsmässige Höchstanteil an Körnern einer einzelnen Art gilt
 nicht für Körner von Poa spp.
-Ein Höchstanteil von zwei Körnern von Avena fatua, Avena ludoviciana oder Avena sterilis insgesamt gilt in einer Probe mit dem vorgeschriebenen Gewicht nicht als Unreinheit, wenn eine zweite Probe mit demselben Gewicht frei von Körnern dieser Arten ist.
-Ein Korn von Avena fatua, Avena ludoviciana oder Avena sterilis gilt in einer Probe mit
-dem vorgeschriebenen Gewicht nicht als Unreinheit, wenn eine zweite Probe mit dem
-doppelten vorgeschriebenen Gewicht frei von Körner dieser Arten ist.
-Ein Korn von Cuscuta spp. gilt in einer Probe mit dem vorgeschriebenen Gewicht nicht
-als Unreinheit, wenn eine zweite Probe mit demselben Gewicht frei von Cuscuta spp. ist.
-Die Bestimmung der Anzahl Cuscuta spp. erfolgt in einem doppelt so schweren Muster
-wie normal vorgeschrieben.
-Ein Korn von Cuscuta spp. gilt in einer Probe mit dem vorgeschriebenen Gewicht nicht
-als Unreinheit, wenn eine zweite Probe mit dem doppelten des vorgeschriebenen Gewichtes frei von Cuscuta spp. ist.
+Ein Höchstanteil von zwei Körnern von Avena fatua, Avena ludoviciana oder Avena
+sterilis insgesamt gilt in einer Probe mit dem vorgeschriebenen Gewicht nicht als
+Unreinheit, wenn eine zweite Probe mit demselben Gewicht frei von Körnern dieser
+Arten ist.
+Ein Korn von Avena fatua, Avena ludoviciana oder Avena sterilis gilt in einer Probe
+mit dem vorgeschriebenen Gewicht nicht als Unreinheit, wenn eine zweite Probe mit
+dem doppelten vorgeschriebenen Gewicht frei von Körner dieser Arten ist.
+Ein Korn von Cuscuta spp. gilt in einer Probe mit dem vorgeschriebenen Gewicht
+nicht als Unreinheit, wenn eine zweite Probe mit demselben Gewicht frei von Cuscuta
+spp. ist.
+Die Bestimmung der Anzahl Cuscuta spp. erfolgt in einem doppelt so schweren
+Muster wie normal vorgeschrieben.
+Ein Korn von Cuscuta spp. gilt in einer Probe mit dem vorgeschriebenen Gewicht
+nicht als Unreinheit, wenn eine zweite Probe mit dem doppelten des vorgeschriebenen
+Gewichtes frei von Cuscuta spp. ist.
 Der zahlenmässige Anteil an Körnern von Lupinen anderer Farbe überschreitet nicht:
 a. 2 Prozent bei Bitterlupinen;
 b. 1 Prozent bei anderen Lupinen als Bitterlupinen.
-Der zahlenmässige Anteil an Körnern von Bitterlupinen überschreitet in bitterstoffarmen
-Lupinensorten nicht 2,5 Prozent.
+Der zahlenmässige Anteil an Körnern von Bitterlupinen überschreitet in
+bitterstoffarmen Lupinensorten nicht 2,5 Prozent.
 
-916.151.1
+87
 
-Landwirtschaft
+75
+80
+75
+75
+70
+75
+75
+75
+75
+70
+80
+80
+80
+75
+80
+75
+75
+75
+80
+75
+75
+80
+80
 
-3.2
+1*)
 
-Prebasis- und Basissaatgut
+2*)
 
-Art
+90
+90
+90
+90
+75
+90
+97
+97
+97
+90
+95
+90
+95
+85
+95
+90
+96
+96
+96
+96
+96
+96
+96
 
-Keimfä- Maxima- Techni- Feuchhigkeit in ler Anteil sche
-tigkeitsProzent harter
-Mindest- gehalt in
+13
+13
+13
+13
+13
+13
+13
+13
+13
+13
+13
+13
+13
+13
+13
+13
+13
+13
+13
+13
+13
+13
+13
+
+Keimfä- Maxima- Techni- Feuchhigkeit in ler Anteil sche Min- tigkeitsProzent harter
+destgehalt in
 Samen in reinheit Prozent
 Prozent in Prozent
-1*)
+
+Prebasis- und Basissaatgut
 
 Gramineae
 Agrostis canina
@@ -7704,110 +7882,222 @@ Phalaris aquatica
 Phleum bertolonii
 Phleum pratense
 
-86
+Art
 
-75
-80
-75
-75
-70
-75
-75
-75
-75
-70
-80
-80
-80
-75
-80
-75
-75
-75
-80
-75
-75
-80
-80
+3.2
+
+Saat- und Pflanzgut-Verordnung des EVD
+
+0.3
+0.3
+0.3
+0.3
+0.3
+0.3
+0.4
+0.4
+0.4
+0.3
+0.3
+0.3
+0.3
+0.3
+0.3
+0.3
+0.3
+0.3
+0.3
+0.3
+0.3
+0.3
+0.3
 
 Höchstanteil
 an Körnern
 fremder Arten
 in Gewichtsprozent
 
-2*)
+20
+20
+20
+20
+20
+20
+20
+20
+20
+20
+20
+20
+20
+20
+20
+20
+20
+20
+20
+20
+20
+20
+20
 
-90
-90
-90
-90
-75
-90
-97
-97
-97
-90
-95
-90
-95
-85
-95
-90
-96
-96
-96
-96
-96
-96
-96
+1
+1
+1
+1
+2
+2
+5
+5
+5
+1
+5
+2
+2
+2
+2
+2
+2
+2
+2
+2
+2
+2
+2
 
-13
-13
-13
-13
-13
-13
-13
-13
-13
-13
-13
-13
-13
-13
-13
-13
-13
-13
-13
-13
-13
-13
-13
+eine ein- Rumex
+zelne Art spp.
+5*)
 
-0.3
-0.3
-0.3
-0.3
-0.3
-0.3
-0.4
-0.4
-0.4
-0.3
-0.3
-0.3
-0.3
-0.3
-0.3
-0.3
-0.3
-0.3
-0.3
-0.3
-0.3
-0.3
-0.3
+1
+1
+1
+1
+5
+5
+5
+5
+5
+1
+5
+5
+5
+5
+5
+5
+5
+5
+5
+5
+5
+1
+1
+
+Agropyron
+repens
+
+1
+1
+1
+1
+5
+5
+5
+5
+5
+1
+5
+5
+5
+5
+5
+5
+5
+5
+5
+5
+5
+1
+1
+
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+Alopecu- Melilotus Avena
+rus myo- spp.
+fatua
+suroides
+4 *)
+
+Höchstanteil an Körnern fremder Arten in einem Muster nach
+Ziffer 1, Spalte 4
+3 *)
+(Gesamtzahl je Spalte)
+
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+Cuscuta
+spp.
+
+6
+6
+6
+6
+6
+6
+6
+6
+6
+
+6
+6,10
+10
+10
+10
+6
 
 Bemerkungen*)
 *)
@@ -7816,215 +8106,28 @@ Text unter Bemerkungen zum
 Prebasis- und
 Basissaatgut
 
-Höchstanteil an Körnern fremder Arten in einem Muster nach
-Ziffer 1, Spalte 4
-3 *)
-(Gesamtzahl je Spalte)
-
-eine
-einzelne
-Art
-
-Rumex
-spp.
-5*)
-
-Agropyron Alopecu- Melilotus Avena
-repens
-rus myo- spp.
-fatua
-suroides
-4 *)
-
-Cuscuta
-spp.
-
-20
-20
-20
-20
-20
-20
-20
-20
-20
-20
-20
-20
-20
-20
-20
-20
-20
-20
-20
-20
-20
-20
-20
-
-1
-1
-1
-1
-2
-2
-5
-5
-5
-1
-5
-2
-2
-2
-2
-2
-2
-2
-2
-2
-2
-2
-2
-
-1
-1
-1
-1
-5
-5
-5
-5
-5
-1
-5
-5
-5
-5
-5
-5
-5
-5
-5
-5
-5
-1
-1
-
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-
-1
-1
-1
-1
-5
-5
-5
-5
-5
-1
-5
-5
-5
-5
-5
-5
-5
-5
-5
-5
-5
-1
-1
-
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-
-6
-6,10
-10
-10
-10
-6
-6
-6
-6
-6
-6
-6
-6
-6
-6
-
 916.151.1
 
-Saat- und Pflanzgut-Verordnung des EVD
-
-Art
-
-Keimfä- Maxima- Techni- Feuchhigkeit in ler Anteil sche
-tigkeitsProzent harter
-Mindest- gehalt in
-Samen in reinheit Prozent
-Prozent in Prozent
-1*)
-
-Poa annua
-Poa nemoralis
-Poa palustris
-Poa pratensis
-Poa trivialis
-Trisetum flavescens
-
 75
 75
 75
+80
 75
+80
+80
+80
+80
+80
+80
 75
-70
+80
+80
+80
+75
+80
+80
+80
+80
 
 Leguminosae
 Hedysarum coronarium
@@ -8048,35 +8151,23 @@ Trifolium repens
 Trifolium resupinatum
 Trigonella foenum-graecum
 
-75
-75
-75
-80
-75
-80
-80
-80
-80
-80
-80
-75
-80
-80
-80
-75
-80
-80
-80
-80
+88
 
-87
+75
+75
+75
+75
+75
+70
 
-Höchstanteil
-an Körnern
-fremder Arten
-in Gewichtsprozent
+1*)
 
-2*)
+20
+20
+20
+20
+40
+20
 
 30
 40
@@ -8090,63 +8181,295 @@ in Gewichtsprozent
 40
 40
 20
+
+2*)
+
+95
+95
+95
+98
+98
+98
+97
+97
+97
+97
+97
+95
+98
+97
+97
+97
+97
+97
+97
+95
+
+85
+85
+85
+85
+85
+75
+11
+11
+11
+11
+11
+11
+11
+11
+11
+11
+11
+11
+15
+11
+11
+11
+11
+11
+11
+11
+
+13
+13
+13
+13
+13
+13
+
+Keimfä- Maxima- Techni- Feuchhigkeit in ler Anteil sche Min- tigkeitsProzent harter
+destgehalt in
+Samen in reinheit Prozent
+Prozent in Prozent
+
+Poa annua
+Poa nemoralis
+Poa palustris
+Poa pratensis
+Poa trivialis
+Trisetum flavescens
+
+Art
+
+Landwirtschaft
+
+0.3
+0.3
+0.3
+0.3
+0.3
+0.3
+0.3
+0.3
+0.3
+0.3
+0.3
+0.3
+0.3
+0.3
+0.3
+0.3
+0.3
+0.3
+0.3
+0.3
+
+0.3
+0.3
+0.3
+0.3
+0.3
+0.3
+
+Höchstanteil
+an Körnern
+fremder Arten
+in Gewichtsprozent
+
 20
 20
 20
 20
-40
 20
+20
+20
+20
+20
+20
+20
+20
+20
+20
+20
+20
+20
+20
+20
+20
+
+20
+20
+20
+20
+20
+20
+2
+3
+3
+2
+2
+2
+5
+3
+3
+3
+3
+2
+2
+3
+3
+3
+5
+5
+3
+2
+
+1
+1
+1
+1
+1
+1
+
+eine ein- Rumex
+zelne Art spp.
+5*)
+
+1
+1
+1
+1
+1
+1
+
+Agropyron
+repens
+
+1
+1
+1
+1
+1
+1
+0
+0
+0
+0
+0
+0
+0
+0
+0
+–
+–
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+0
+0
+0
+0
+0
+0
+
+Alopecu- Melilotus Avena
+rus myo- spp.
+fatua
+suroides
+4 *)
 
 Höchstanteil an Körnern fremder Arten in einem Muster nach
 Ziffer 1, Spalte 4
 3 *)
 (Gesamtzahl je Spalte)
 
-Bemerkungen*)
-*)
-= Erklärender
-Text unter Bemerkungen zum
-Prebasis- und
-Basissaatgut
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
 
-eine
-einzelne
-Art
-
-Rumex
-spp.
-5*)
-
-Agropyron Alopecu- Melilotus Avena
-repens
-rus myo- spp.
-fatua
-suroides
-4 *)
+0
+0
+0
+0
+0
+0
 
 Cuscuta
 spp.
 
-1
-1
-1
-1
-1
-1
+9,12
+9,12
+9,12
+9,12
+9,12
+9,12
 
-0
-0
-0
-0
-0
-0
-
-0
-0
-0
-0
-0
-0
+9
+9
+9
+13
+13
+13
+9
+9,12
+9,12
 
 7
 7
@@ -8155,261 +8478,19 @@ spp.
 7
 8,11
 
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-
-9
-9
-9
-13
-13
-13
-9
-9,12
-9,12
-
-85
-85
-85
-85
-85
-75
-
-13
-13
-13
-13
-13
-13
-
-0.3
-0.3
-0.3
-0.3
-0.3
-0.3
-
-20
-20
-20
-20
-20
-20
-
-1
-1
-1
-1
-1
-1
-
-95
-95
-95
-98
-98
-98
-97
-97
-97
-97
-97
-95
-98
-97
-97
-97
-97
-97
-97
-95
-
-11
-11
-11
-11
-11
-11
-11
-11
-11
-11
-11
-11
-15
-11
-11
-11
-11
-11
-11
-11
-
-0.3
-0.3
-0.3
-0.3
-0.3
-0.3
-0.3
-0.3
-0.3
-0.3
-0.3
-0.3
-0.3
-0.3
-0.3
-0.3
-0.3
-0.3
-0.3
-0.3
-
-20
-20
-20
-20
-20
-20
-20
-20
-20
-20
-20
-20
-20
-20
-20
-20
-20
-20
-20
-20
-
-2
-3
-3
-2
-2
-2
-5
-3
-3
-3
-3
-2
-2
-3
-3
-3
-5
-5
-3
-2
-
-1
-1
-1
-1
-1
-1
-0
-0
-0
-0
-0
-0
-0
-0
-0
-–
-–
-0
-0
-0
-0
-0
-0
-0
-0
-0
-
-9,12
-9,12
-9,12
-9,12
-9,12
-9,12
+Bemerkungen*)
+*)
+= Erklärender
+Text unter Bemerkungen zum
+Prebasis- und
+Basissaatgut
 
 916.151.1
 
-Landwirtschaft
-
-Art
-
-Keimfä- Maxima- Techni- Feuchhigkeit in ler Anteil sche
-tigkeitsProzent harter
-Mindest- gehalt in
-Samen in reinheit Prozent
-Prozent in Prozent
-1*)
-
-2*)
-
-Vicia faba
-Vicia pannonica
-Vicia sativa
-Vicia villosa
-
-85
-85
-85
-85
-
-5
-20
-20
-20
+80
+75
+80
+80
 
 Andere Arten
 Brassica napus var. napobrassica
@@ -8417,91 +8498,135 @@ Brassica oleracea convar. acephala
 Phacelia tanacetifolia
 Raphanus sativus var. oleiformis
 
-80
-75
-80
-80
+89
 
-88
+85
+85
+85
+85
 
-Höchstanteil
-an Körnern
-fremder Arten
-in Gewichtsprozent
+1*)
 
-Höchstanteil an Körnern fremder Arten in einem Muster nach
-Ziffer 1, Spalte 4
-3 *)
-(Gesamtzahl je Spalte)
-
-eine
-einzelne
-Art
-
-Rumex
-spp.
-5*)
-
-98
-98
-98
-98
-
-15
-15
-15
-15
-
-0.3
-0.3
-0.3
-0.3
-
-20
+5
 20
 20
 20
 
-2
-2
-2
-2
+2*)
 
 98
 98
 96
 97
 
+98
+98
+98
+98
 11
 11
 11
 11
+
+15
+15
+15
+15
+
+Keimfä- Maxima- Techni- Feuchhigkeit in ler Anteil sche Min- tigkeitsProzent harter
+destgehalt in
+Samen in reinheit Prozent
+Prozent in Prozent
+
+Vicia faba
+Vicia pannonica
+Vicia sativa
+Vicia villosa
+
+Art
+
+Saat- und Pflanzgut-Verordnung des EVD
 
 0.3
 0.3
 0.3
 0.3
 
+0.3
+0.3
+0.3
+0.3
+
+Höchstanteil
+an Körnern
+fremder Arten
+in Gewichtsprozent
+
 20
 20
 20
 20
+
+20
+20
+20
+20
+
+2
 
 2
 3
+
+2
+2
+2
 2
 
-Agropyron Alopecu- Melilotus Avena
+eine ein- Rumex
+zelne Art spp.
+5*)
+
+Agropyron
 repens
+
+0
+0
+0
+0
+
+0
+0
+0
+0
+
+0
+0
+0
+0
+
+Alopecu- Melilotus Avena
 rus myo- spp.
 fatua
 suroides
 4 *)
 
+Höchstanteil an Körnern fremder Arten in einem Muster nach
+Ziffer 1, Spalte 4
+3 *)
+(Gesamtzahl je Spalte)
+
 0
 0
 0
 0
+
+0
+0
+0
+0
+
+Cuscuta
+spp.
 
 Bemerkungen*)
 *)
@@ -8509,32 +8634,12 @@ Bemerkungen*)
 Text unter Bemerkungen zum
 Prebasis- und
 Basissaatgut
-Cuscuta
-spp.
-
-0
-0
-0
-0
-
-0
-0
-0
-0
-
-0
-0
-0
-0
-
-0
-0
-0
-0
-
-Saat- und Pflanzgut-Verordnung des EVD
 
 916.151.1
+
+916.151.1
+
+Landwirtschaft
 
 Bemerkungen zum Prebasis- und Basis-Saatgut
 1
@@ -8547,62 +8652,54 @@ Bemerkungen zum Prebasis- und Basis-Saatgut
 8
 9
 10
+
 11
 12
 13
 
-89
+90
 
-Alle frischen und gesunden, nach Vorbehandlung nicht gekeimten Körner gelten als gekeimt.
+Alle frischen und gesunden, nach Vorbehandlung nicht gekeimten Körner gelten als
+gekeimt.
 Hartschalige Körner gelten bis zum genannten Höchstanteil als keimfähige Körner.
 Das Vorhandensein von Schadorganismen, die den Saatwert beeinträchtigen (z.B.
 Sklerotien von Claviceps spp.), ist auf ein Mindestmass beschränkt.
 Auch Avena ludoviciana und Avena sterilis sind zu berücksichtigen.
-Alle Rumex spp. ausser Rumex acetosella und Rumex maritimus sind zu berücksichtigen.
+Alle Rumex spp. ausser Rumex acetosella und Rumex maritimus sind zu
+berücksichtigen.
 Ein Höchstanteil von 80 Körnern von Poa spp. insgesamt gilt nicht als Unreinheit.
 Bei Poa spp. maximal ein Korn einer anderen Poa spp. in einer Probe von 500 Samen.
 Ein Höchstanteil von 20 Körnern von Poa spp. insgesamt gilt nicht als Unreinheit.
-Ein Korn von Melilot us spp. gilt in einer Probe mit dem vorgeschriebenen Gewicht nicht
-als Unreinheit, wenn eine zweite Probe mit dem Doppelten des vorgeschriebenen Gewichtes frei von Melilotus spp. ist.
-Ein Höchstanteil von zwei Körnern von Avena fatua, Avena ludoviciana oder Avena sterilis insgesamt gilt in einer Probe mit dem vorgeschriebenen Gewicht nicht als Unreinheit, wenn eine zweite Probe mit demselben Gewicht frei von Körnern dieser Arten ist.
-Ein Korn von Avena fatua, Avena ludoviciana oder Avena sterilis gilt in einer Probe mit
-dem vorgeschriebenen Gewicht nicht als Unreinheit, wenn eine zweite Probe mit dem
-doppelten vorgeschriebenen Gewicht frei von Körnern dieser Arten ist.
-Die Bestimmung der Anzahl Cuscuta spp. erfolgt in einem doppelt so schweren Muster
-wie normal vorgeschrieben.
+Ein Korn von Melilot us spp. gilt in einer Probe mit dem vorgeschriebenen Gewicht
+nicht als Unreinheit, wenn eine zweite Probe mit dem Doppelten des vorgeschriebenen
+Gewichtes frei von Melilotus spp. ist.
+Ein Höchstanteil von zwei Körnern von Avena fatua, Avena ludoviciana oder Avena
+sterilis insgesamt gilt in einer Probe mit dem vorgeschriebenen Gewicht nicht als Unreinheit, wenn eine zweite Probe mit demselben Gewicht frei von Körnern dieser Arten
+ist.
+Ein Korn von Avena fatua, Avena ludoviciana oder Avena sterilis gilt in einer Probe
+mit dem vorgeschriebenen Gewicht nicht als Unreinheit, wenn eine zweite Probe mit
+dem doppelten vorgeschriebenen Gewicht frei von Körnern dieser Arten ist.
+Die Bestimmung der Anzahl Cuscuta spp. erfolgt in einem doppelt so schweren
+Muster wie normal vorgeschrieben.
 Bei bitterstoffarmen Lupinensorten überschreitet der zahlenmässige Anteil an bitteren
 Körnern nicht 1 Prozent.
 
-916.151.1
-
-Landwirtschaft
-
-3.3
-
 Handelssaatgut
 
-Art
+91
 
-Keimfä- Maxima- Techni- FeuchHöchstanteil an Körnern fremder Arten in Gewichtsprozent
-higkeit in ler Anteil sche Min- tigkeitsProzent harter
-destrein- gehalt in
-Samen in heit in
-Prozent
-Prozent Prozent
-1*)
+5
+20
 
-Gramineae
-Bromus stamineus
-Cynodon dactylon
-Cynosurus cristatus
-Phalaris aquatica
-Poa annua
-
-75
-70
-80
-75
-75
+95
+95
+95
+97
+97
+95
+95
+98
+97
 
 Leguminosae
 Anthyllus vulneraria
@@ -8623,118 +8720,14 @@ Vicia faba
 Vicia pannonica
 85
 
-90
+30
+30
+40
+40
+40
+20
 
 2*)
-
-30
-30
-40
-40
-40
-20
-5
-20
-
-3 *)
-
-Höchstanteil an Körnern
-Bemerkungen*)
-fremder Arten in einem Muster *) = Erklärender
-Text unter Benach Ziffer 1, Spalte 4
-merkungen zum
-Handelssaatgut
-(Gesamtzahl je Spalte)
-
-insgesamt
-
-eine
-einzelne
-Art
-
-AgropyronAlopecu- Melilotus Raphanus Sinapis
-repens
-rus myo- spp.
-raphanis- arvensis
-suroides
-trum
-
-Avena
-fatua
-4*)
-
-Cuscuta
-spp.
-
-Rumex
-spp.
-5*)
-
-0.5
-0.3
-0.3
-0.3
-0.3
-
-0
-0
-0
-0
-0
-
-0
-0
-0
-0
-0
-
-10
-2
-2
-5
-5
-
-7, 8
-8
-8
-8
-6, 8
-
-0
-0
-0
-0
-0
-0
-0
-0
-0
-
-0
-0
-0
-0
-0
-0
-0
-0
-0
-
-10
-5
-10
-10
-10
-5
-5
-5
-5
-
-8
-8
-9,10
-9,10
-9,10
 
 97
 90
@@ -8742,33 +8735,7 @@ spp.
 96
 85
 
-13
-13
-13
-13
-13
-
-2.5
-3.0
-2.5
-2.5
-3.0
-
-2.0
-2.0
-2.0
-2.0
-2.0
-
-95
-95
-95
-97
-97
-95
-95
-98
-97
+1*)
 
 11
 11
@@ -8780,6 +8747,11 @@ spp.
 15
 15
 
+13
+13
+13
+13
+13
 2.5
 3.5
 2.8
@@ -8789,6 +8761,14 @@ spp.
 2.0
 1.5
 2.0
+
+2.5
+3.0
+2.5
+2.5
+3.0
+
+insgesamt
 
 2.0
 2.0
@@ -8800,52 +8780,190 @@ spp.
 1.3
 1.5
 
+2.0
+2.0
+2.0
+2.0
+2.0
+
+0.5
+0.3
+0.3
+0.3
+0.3
+
+eine ein- Agropyzelne Art ron
+repens
+
+3*)
+
 0.3
 0.3
 0.3
 0.3
 0.3
+
+0.3
+0.3
+0.3
+0.3
+
 0.3
 1.0
 0.3
-0.3
-0.3
-0.3
-0.3
 
-11
-11
+Alopecu- Melilotus Raphanus Sinapis
+rus myo- spp.
+raphanis- arvensis
+suroides
+trum
+
+Keimfä- Maxima- Techni- FeuchHöchstanteil an Körnern fremder Arten in Gewichtsprozent
+higkeit in ler Anteil sche Min- tigkeitsProzent harter
+destrein- gehalt in
+Samen in heit in
+Prozent
+Prozent Prozent
+
+75
+70
+80
+75
+75
+
+Gramineae
+Bromus stamineus
+Cynodon dactylon
+Cynosurus cristatus
+Phalaris aquatica
+Poa annua
+
+Art
+
+3.3
 
 Saat- und Pflanzgut-Verordnung des EVD
 
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+0
+0
+0
+0
+0
+
+Avena
+fatua
+4*)
+
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+0
+0
+0
+0
+0
+
+Cuscuta
+spp.
+
+10
+5
+10
+10
+10
+5
+5
+5
+5
+
+10
+2
+2
+5
+5
+
+Rumex
+spp.
+5*)
+
+11
+11
+
+8
+8
+9,10
+9,10
+9,10
+
+7, 8
+8
+8
+8
+6, 8
+
+Höchstanteil an Körnern frem- Bemerkungen*)
+der Arten in einem Muster nach *) = Erklärender
+Ziffer 1, Spalte 4
+Text unter Bemerkungen zum
+(Gesamtzahl je Spalte)
+Handelssaatgut
+
 916.151.1
+
+916.151.1
+
+Landwirtschaft
 
 Bemerkungen zum Handels-Saatgut
 1
 
-Alle frischen und gesunden, nach Vorbehandlung nicht gekeimten Körner gelten als gekeimt.
+Alle frischen und gesunden, nach Vorbehandlung nicht gekeimten Körner gelten als
+gekeimt.
 2 Hartschalige Körner gelten bis zum genannten Höchstanteil als keimfähige Körner.
-3 Das Vorhandensein von Schadorganismen, die den Saatwert beeinträchtigen (z.B. Sklerotien von Claviceps spp.), ist auf ein Mindestmass beschränkt.
+3 Das Vorhandensein von Schadorganismen, die den Saatwert beeinträchtigen (z.B.
+Sklerotien von Claviceps spp.), ist auf ein Mindestmass beschränkt.
 4 Auch Avena ludoviciana und Avena sterilis sind zu berücksichtigen.
 5 Alle Rumex spp. ausser Rumex acetosella und Rumex maritimus sind zu berücksichtigen.
 6 Ein Höchstanteil von 3 Prozent des Gewichtes an Körnern anderer Poa spp. insgesamt
 gilt nicht als Unreinheit. Bei Poa annua gelten 10 Prozent des Gewichtes von Körnern
 anderer Poa spp. insgesamt nicht als Unreinheit.
-7 Ein Höchstanteil von zwei Körnern von Avena fatua, Avena ludoviciana oder Avena sterilis insgesamt gilt in einer Probe mit dem vorgeschriebenen Gewicht nicht als Unreinheit, wenn eine zweite Probe mit demselben Gewicht frei von Körnern dieser Arten ist.
-8 Ein Korn von Cuscuta spp. gilt in einer Probe mit dem vorgeschriebenen Gewicht nicht
-als Unreinheit, wenn eine zweite Probe mit demselben Gewicht frei von Cuscuta spp. ist.
-9 Die Bestimmung der Anzahl Cuscuta spp. erfolgt in einem doppelt so schweren Muster,
-wie normal vorgeschrieben.
-10 Ein Korn von Cuscuta spp. gilt in einer Probe mit dem vorgeschriebenen Gewicht nicht
-als Unreinheit, wenn eine zweite Probe mit dem Doppelten des vorgeschriebenen Gewichtes frei von Cuscuta spp. ist.
-11 Bei Vicia spp. gilt ein Höchstanteil von 6 Prozent des Gewichtes an Körnern von Vicia
-pannonica, Vicia villosa oder verwandter Kulturarten insgesamt – ausser der jeweils betroffenen Art – nicht als Unreinheit.
+7 Ein Höchstanteil von zwei Körnern von Avena fatua, Avena ludoviciana oder Avena
+sterilis insgesamt gilt in einer Probe mit dem vorgeschriebenen Gewicht nicht als Unreinheit, wenn eine zweite Probe mit demselben Gewicht frei von Körnern dieser Arten
+ist.
+8 Ein Korn von Cuscuta spp. gilt in einer Probe mit dem vorgeschriebenen Gewicht
+nicht als Unreinheit, wenn eine zweite Probe mit demselben Gewicht frei von Cuscuta
+spp. ist.
+9 Die Bestimmung der Anzahl Cuscuta spp. erfolgt in einem doppelt so schweren
+Muster, wie normal vorgeschrieben.
+10 Ein Korn von Cuscuta spp. gilt in einer Probe mit dem vorgeschriebenen Gewicht
+nicht als Unreinheit, wenn eine zweite Probe mit dem Doppelten des vorgeschriebenen
+Gewichtes frei von Cuscuta spp. ist.
+11 Bei Vicia spp. gilt ein Höchstanteil von 6 Prozent des Gewichtes an Körnern von
+Vicia pannonica, Vicia villosa oder verwandter Kulturarten insgesamt – ausser der
+jeweils betroffenen Art – nicht als Unreinheit.
 
-91
+92
 
 916.151.1
 
-Landwirtschaft
+Saat- und Pflanzgut-Verordnung des EVD
 
 Kapitel D:
 Bemusterung, Postengrösse und Anforderungen an Öl- und
@@ -8862,8 +8980,8 @@ Höchstgewicht eines Postens Minimale Mustergrösse
 (in Tonnen)
 (in Gramm)
 
-Minimale Mustergrösse für
-die zahlenmässige
+Minimale Mustergrösse
+für die zahlenmässige
 Bestimmung der fremden
 Samen
 (in Gramm)
@@ -8947,43 +9065,45 @@ Vermehrung
 
 Das Saatgut muss folgende Normen und Voraussetzungen erfüllen:
 
+93
+
+11
+11
+10
+10
+11
+11
+11
+11
+14
+
 92
+85
 
-916.151.1
+85
+85
+80
 
-Saat- und Pflanzgut-Verordnung des EVD
+2
 
-Basissaatgut und zertifiziertes Saatgut
-Art und Kategorie
+Feuchtigkeitsgehalt
+(in %)
+
+85
+85
+75
+85
+
+1
 
 Mindestkeimfähigkeit
 (in % der
 reinen
 Körner)
 
-Feuchtigkeitsgehalt
-(in %)
+94
 
-Technische Reinheit
-(in % des Gewichtes)
-
-Höchstanteil an Körnern fremder Arten in einem Muster nach Ziffer 1, Spalte 4
-(Gesamtzahl je Spalte)
-
-Technische Höchstanteil Insgesamt Avena fatua,
-Cuscuta spp. Raphanus Rumex spp. Alopecurus Lolium
-Mindestan Körnern
-Avena ludoviraphanis- ausser
-myoremotum
-(a) ciana, Avena
-reinheit
-anderer
-trum
-Rumex
-suroides
-Pflanzensterilis
-acetosella
-arten
+Diese Normen gelten auch für Handelssaatgut.
 
 Brassica spp:
 – Basissaatgut
@@ -8998,149 +9118,161 @@ Sinapis alba:
 – Zertifiziertes Saatgut
 Glycine max.
 
-1
+Art und Kategorie
 
-2
+Basissaatgut und zertifiziertes Saatgut
+
+Landwirtschaft
+
+Höchstanteil an Körnern fremder Arten in einem Muster nach Ziffer 1, Spalte 4
+(Gesamtzahl je Spalte)
+
+98
+98
+98
+
+99
+99
+
+98
+98
+98
+98
 
 3
 
+0,3
+0,3
+–
+
+–
+–
+
+0,3
+0,3
+–
+–
+
 4
 
+–
+–
 5
 
-6
-
-7
-
-8
-
-9
-
-85
-85
-75
-85
-
-11
-11
-10
-10
-
-98
-98
-98
-98
-
-0,3
-0,3
-–
-–
+15
+15
 
 –
 –
 30 (b)
 5
 
+5
+
+0
+0
+0
+
+0
+0
+
 0
 0
 0
 0
+
+6
+
+0 (c) (d)
+0 (c) (d)
+0 (c)
+
+0 (c) (d)
+0 (c) (d)
 
 0 (c) (d)
 0 (c) (d)
 0 (c)
 0 (c)
 
+7
+
 10
 10
+
+10
+10
+
+8
 
 2
 5
 
-92
-85
-
-11
-11
-
-99
-99
-
-–
-–
-
-15
-15
-
-0
-0
-
-0 (c) (d)
-0 (c) (d)
-
-85
-85
-80
-
-11
-11
-14
-
-98
-98
-98
-
-0,3
-0,3
-–
-
-–
-–
+2
 5
 
-0
-0
-0
+9
 
-0 (c) (d)
-0 (c) (d)
-0 (c)
-
-Diese Normen gelten auch für Handelssaatgut.
-
-93
+4
+4
 
 10
 
+2
+2
+
 11
+
+Technische Höchstanteil Insgesamt Avena fatua, Cuscuta spp. Raphanus Rumex spp. Alopecurus Lolium
+Mindestan Körnern
+Avena ludoviraphanis- ausser
+myoremotum
+(a) ciana, Avena
+reinheit
+anderer
+trum
+Rumex
+suroides
+Pflanzensterilis
+acetosella
+arten
+
+Technische Reinheit
+(in % des Gewichtes)
+
+(e)
+
+12
 
 Anforderungen
 hinsichtlich des
-Anteils an
-Körnern von
+Anteils an Körnern von
 Orobanche
-12
-
-(e)
-4
-4
-10
-10
-
-2
-5
-
-2
-2
 
 916.151.1
 
-Landwirtschaft
+916.151.1
 
-Bemerkungen zu den Normen für Basissaatgut und zertifiziertes
+Saat- und Pflanzgut-Verordnung des EVD
+
+Bemerkungen
 Saatgut
 
 3
+
+zu
+
+den
+
+Normen
+
+für
+
+Basissaatgut
+
+und
+
+zertifiziertes
 
 a.
 
@@ -9150,8 +9282,7 @@ die in den Spalten 6–11 angegebenen Arten.
 b.
 
 Die zahlenmässige Bestimmung des Gesamtanteils an Körnern anderer
-Pflanzenarten ist nur erforderlich, wenn Zweifel bestehen, ob die
-Anforderungen nach Spalte 5 erfüllt sind.
+Pflanzenarten ist nur erforderlich, wenn Zweifel bestehen, ob die Anforderungen nach Spalte 5 erfüllt sind.
 
 c.
 
@@ -9161,14 +9292,12 @@ sind.
 d.
 
 Ein Korn von Cuscuta spp. gilt in einer Probe mit dem vorgeschriebenen
-Gewicht nicht als Unreinheit, wenn eine zweite Probe mit demselben
-Gewicht frei von Cuscuta spp. ist.
+Gewicht nicht als Unreinheit, wenn eine zweite Probe mit demselben Gewicht frei von Cuscuta spp. ist.
 
 e.
 
 Das Saatgut ist frei von Orobanche spp.; ein Korn von Orobanche spp. gilt
-in einer Probe von 100 g jedoch nicht als Unreinheit, wenn eine zweite
-Probe von 200 g frei von Orobanche spp. ist.
+in einer Probe von 100 g jedoch nicht als Unreinheit, wenn eine zweite Probe von 200 g frei von Orobanche spp. ist.
 
 Das Vorhandensein von Schadorganismen, die die Verwendungseignung
 beeinträchtigen, ist auf ein Mindestmass zu beschränken. Insbesondere
@@ -9186,10 +9315,8 @@ Ascochyta linicola
 Colletotrichum lini,
 Fusarium spp.
 
-Sclerotinia sclerotiorum (Höchstanteil an Sklerotien oder
-Bruchstücken von Sklerotien in
-einer Probe mit dem in Ziffer 1,
-Spalte 4
+Sclerotinia sclerotiorum (Höchstanteil an Sklerotien oder Bruchstücken von Sklerotien in einer
+Probe mit dem in Ziffer 1, Spalte 4
 angegebenen Gewicht)
 
 1
@@ -9207,8 +9334,6 @@ Helianthus annuus
 Linum usitatissimum
 Sinapis alba
 
-94
-
 10 (b)
 5 (b)
 5
@@ -9219,9 +9344,11 @@ Sinapis alba
 5 (a)
 5 (b)
 
-Saat- und Pflanzgut-Verordnung des EVD
+95
 
 916.151.1
+
+Landwirtschaft
 
 Bemerkungen zu den Normen für Schadorganismen
 a.
@@ -9236,15 +9363,16 @@ Sklerotien von Sclerotinia sclerotiorum ist nur erforderlich, wenn Zweifel
 bestehen, ob die Anforderungen nach Spalte 4 erfüllt sind.
 
 Besondere Normen oder sonstige Anforderungen für Glycine max.
+
+96
+
 1.
 
 Ein Befall mit Pseudomonas syringae pv. glycinea darf im Rahmen einer in
 fünf Unterstichproben unterteilten Stichprobe von mindestens 5000 Körnern
 je Partie nur bei höchstens vier Unterstichproben festgestellt werden.
 Werden in allen fünf Unterstichproben verdächtige Kolonien festgestellt, so
-können geeignete biochemische Tests der auf einem besonderen
-Kulturmedium isolierten verdächtigen Kolonien einer jeden Unterstichprobe
-durchgeführt werden, um die Einhaltung vorstehender Normen oder Voraussetzungen zu kontrollieren.
+können geeignete biochemische Tests der auf einem besonderen Kulturmedium isolierten verdächtigen Kolonien einer jeden Unterstichprobe durchgeführt werden, um die Einhaltung vorstehender Normen oder Voraussetzungen zu kontrollieren.
 
 2.
 
@@ -9257,11 +9385,9 @@ Der gewichtsmässige Anteil an unschädlichen Verunreinigungen, der nach
 international üblichen Testmethoden bestimmt wird, überschreitet nicht 0,3
 Prozent.
 
-95
-
 916.151.1
 
-Landwirtschaft
+Saat- und Pflanzgut-Verordnung des EVD
 
 Kapitel E:
 Bemusterung, Postengrösse und Anforderungen an Betarübensaatgut
@@ -9351,13 +9477,15 @@ Der gewichtsmässige Anteil an Samen anderer Pflanzen überschreitet nicht 0,3 P
 Ausschliesslich etwa verwendeter granulierter Schädlingsbekämpfungsmittel,
 Hüllmasse oder sonstiger fester Zusätze.
 
-96
+97
 
-Saat- und Pflanzgut-Verordnung des EVD
+916.151.1
 
 3
 
-916.151.1
+98
+
+Landwirtschaft
 
 Zusätzliche Anforderungen für Monogermsaatgut und
 Präzisionssaatgut
@@ -9379,7 +9507,7 @@ einziger Keimling. Der Anteil an Knäueln mit drei und mehr Keimlingen
 c.
 
 Präzisionssaatgut von Futterrüben:
-Bei Sorten, bei denen der Anteil an Diploiden 85 Prozent übersteigt, entwikkelt sich aus mindestens 58 Prozent und bei allem übrigen Saatgut aus mindestens 63 Prozent der gekeimten Knäuel nur ein einziger Keimling. Der
+Bei Sorten, bei denen der Anteil an Diploiden 85 Prozent übersteigt, entwickelt sich aus mindestens 58 Prozent und bei allem übrigen Saatgut aus mindestens 63 Prozent der gekeimten Knäuel nur ein einziger Keimling. Der
 Anteil an Knäueln mit drei und mehr Keimlingen überschreitet nicht 5 Prozent der gekeimten Knäuel.
 
 d.
@@ -9391,20 +9519,23 @@ der Kategorie ©zertifiziertes Saatgutª überschreitet dieser Anteil nicht
 zerkleinert), jedoch noch nicht umhüllt worden ist; vorbehalten bleibt die
 amtliche Prüfung der Mindestanalysenreinheit des umhüllten Saatguts.
 
-97
-
 916.151.1
 
-Landwirtschaft
+Saat- und Pflanzgut-Verordnung des EVD
 
-Anhang 5 42
+Anhang 549
 (Art. 28, 44 und 45)
 
 Etikettierung
 Kapitel A: Etikettierung für Getreidesaatgut
 1. Die minimale Grösse einer Etikette beträgt 110 mm × 67 mm.
 2. Folgende Angaben müssen auf den Etiketten enthalten sein:
-a. Für alle Kategorien ausser Saatgutmischungen
+
+49
+
+a.
+
+Für alle Kategorien ausser Saatgutmischungen
 1. Etikettennummer
 2. Eintragung «EG-Norm»
 3. Anerkennungsstelle und Land («CH» oder «Schweiz»)
@@ -9426,30 +9557,27 @@ Komponente mit dem Wortlaut «Komponente» ergänzt
 13. Im Falle von überlagertem Saatgut kann der Text der Etikette mit dem
 Wortlaut «neu analysiert am .... (Monat, Jahr)» ergänzt werden. Dabei
 kann eine amtliche Klebeetikette, die auf die ursprüngliche Etikette befestigt wird, verwendet werden. Diese Etikette muss die folgende Angabe enthalten: Datum der Probennahme für die Nachzertifizierung.
-b. Für Saatgutmischungen
+
+b.
+
+Für Saatgutmischungen
 1. Mischung (Arten und Sorten)
 2. Anerkennungsstelle und Land («CH» oder «Schweiz»)
 3. Postennummer
-4. Monat und Jahr des Verschlusses mit dem Wortlaut: «Verschluss am ....
-(Monat und Jahr)
-42
-
-98
 
 Bereinigt gemäss Ziff. II des EVD vom 22. Dez. 1999, in Kraft seit 1. Febr. 2000
 (AS 2000 513).
 
-Saat- und Pflanzgut-Verordnung des EVD
-
-5.
-6.
-7.
-8.
-
-9.
+99
 
 916.151.1
 
+Landwirtschaft
+
+4.
+
+Monat und Jahr des Verschlusses mit dem Wortlaut: «Verschluss am ....
+(Monat und Jahr)
 Art, Sorte, Saatgutkategorie, Produktionsland und Gewichtsanteil in
 Prozent jeder Komponente
 Etikettennummer
@@ -9461,11 +9589,18 @@ Im Falle von überlagertem Saatgut kann der Text der Etikette mit dem
 Wortlaut «neu analysiert am .... (Monat, Jahr)» ergänzt werden. Dabei
 kann eine amtliche Klebeetikette, die auf die ursprüngliche Etikette befestigt wird, verwendet werden. Diese Etikette muss die folgende Angabe enthalten: Datum der Probennahme für die Nachzertifizierung.
 
-99
+5.
+6.
+7.
+8.
+
+9.
+
+100
+
+Saat- und Pflanzgut-Verordnung des EVD
 
 916.151.1
-
-Landwirtschaft
 
 Kapitel B: Etikettierung für Pflanzkartoffeln
 A. Vorgeschriebene Angaben
@@ -9512,16 +9647,21 @@ Sortierung;
 B. Mindestgrössen
 Die minimale Grösse einer Etikette beträgt 110 mm × 67 mm.
 
-100
-
-Saat- und Pflanzgut-Verordnung des EVD
+101
 
 916.151.1
 
+Landwirtschaft
+
 Kapitel C: Etikettierung für Futterpflanzensaatgut
 1. Amtliches Etikett
-1.1 Vorgeschriebene Angaben
-a. Bei Basissaatgut und zertifiziertem Saatgut:
+1.1
+
+Vorgeschriebene Angaben
+
+a.
+
+Bei Basissaatgut und zertifiziertem Saatgut:
 1. Etikettennummer
 2. Eintragung «EG-Norm»
 3. Anerkennungsstelle und Land
@@ -9547,7 +9687,10 @@ Wortlaut «neu analysiert am ... (Monat, Jahr)» ergänzt werden. Dabei
 kann eine amtliche Klebeetikette, die auf die ursprüngliche Etikette
 befestigt wird, verwendet werden. Diese Etikette muss die folgende
 Angabe enthalten: Datum der Probenahme für die Nachzertifizierung».
-b. Bei Handelssaatgut:
+
+b.
+
+Bei Handelssaatgut:
 1. Etikettennummer
 2. Eintragung «EG-Norm»
 3. «Handelssaatgut (nicht nach der Sorte anerkannt)»
@@ -9557,11 +9700,11 @@ b. Bei Handelssaatgut:
 ....» (Monat und Jahr)
 oder
 
-101
+102
+
+Saat- und Pflanzgut-Verordnung des EVD
 
 916.151.1
-
-Landwirtschaft
 
 Monat und Jahr der letzten für die Entscheidung über die Zulassung als
 Handelssaatgut bestimmten amtlichen Probenahmen, ausgedrückt durch
@@ -9577,7 +9720,11 @@ Wortlaut «neu analysiert am ... (Monat, Jahr)» ergänzt werden. Dabei
 kann eine amtliche Klebeetikette, die auf die ursprüngliche Etikette
 befestigt wird, verwendet werden. Diese Etikette muss die folgende
 Angabe enthalten: Datum der Probenahme für die Nachzertifizierung».
-c. Für Saatgutmischungen:
+c.
+
+1.2
+
+Für Saatgutmischungen:
 1. «Saatgutmischung für ... (Verwendungszweck)»
 2. Verschliessungsstelle und Land
 3. Referenznummer
@@ -9593,19 +9740,21 @@ deren Gewichtsanteil deklariert
 8. Im Falle von überlagerter Saatgutmischung kann der Text der Etikette
 mit dem Wortlaut «neu analysiert am ... (Monat, Jahr)» ergänzt werden.
 Dabei kann eine amtliche Klebeetikette, die auf die ursprüngliche Etikette befestigt wird, verwendet werden. Diese Etikette muss die folgende Angabe enthalten: Datum der Probenahme für die Nachzertifizierung».
-1.2 Mindestgrösse
+Mindestgrösse
 110 mm × 67 mm
 
-102
-
-Saat- und Pflanzgut-Verordnung des EVD
+103
 
 916.151.1
+
+Landwirtschaft
 
 2. Lieferantenetikett oder Anschrift auf der Packung
 (Kleinpackung EG)
 Vorgeschriebene Angaben
-a. Bei zertifiziertem Saatgut:
+a.
+
+Bei zertifiziertem Saatgut:
 1. «Kleinpackung EG B»
 2. Name und Anschrift des für die Kennzeichnung verantwortlichen Lieferanten oder sein Zeichen
 3. Amtlich zugeteilte Kennnummer
@@ -9619,7 +9768,10 @@ a. Bei zertifiziertem Saatgut:
 Schädlingsbekämpfungsmitteln, Hüllmasse oder sonstigen festen Zusätzen die Art des Zusatzes sowie das ungefähre Verhältnis zwischen dem
 Gewicht der reinen Körner und dem Gesamtgewicht
 11. Bei Saatgut von Gräsersorten, bei denen keine Prüfung des landeskulturellen Wertes: «nicht zur Nutzung als Futterpflanze bestimmt».
-b. Bei Handelsaatgut:
+
+b.
+
+Bei Handelsaatgut:
 1. «Kleinpackung EG B»
 2. Name und Anschrift des für die Kennzeichnung verantwortlichen Lieferanten oder sein Zeichen
 3. Amtlich zugeteilte Kennnummer
@@ -9631,18 +9783,28 @@ b. Bei Handelsaatgut:
 9. Bei Angabe des Gewichtes und bei Verwendung von granulierten
 Schädlingsbekämpfungsmitteln, Hüllmasse oder sonstigen festen Zusätzen die Art des Zusatzes sowie das ungefähre Verhältnis zwischen dem
 Gewicht der reinen Körner und dem Gesamtgewicht.
-c. Bei Mischungen von Saatgut:
+
+c.
+
+Bei Mischungen von Saatgut:
 1. «Kleinpackung EG B»
 2. Name und Anschrift des für die Kennzeichnung verantwortlichen Lieferanten oder sein Zeichen
 3. Kleinpackung EG B: amtlich zugeteilte Kennnummer
 
-103
+104
 
-916.151.1
-
-Landwirtschaft
+Saat- und Pflanzgut-Verordnung des EVD
 
 4.
+5.
+
+6.
+7.
+8.
+
+9.
+
+916.151.1
 
 Kleinpackung EG B: Dienststelle, welche die amtliche Kennnummer
 zugeteilt hat und Angabe des Landes oder eines Kurzzeichens
@@ -9658,19 +9820,11 @@ von den Mitgliedstaaten für auf ihrem Gebiet abgepackte Kleinpackungen geforder
 wenn das Gewichtsverhältnis dem Erwerber auf Anfrage zur Kenntnis
 gegeben werden kann und bei einer amtlichen Stelle niedergelegt ist.
 
-5.
-
-6.
-7.
-8.
-
-9.
-
-104
-
-Saat- und Pflanzgut-Verordnung des EVD
+105
 
 916.151.1
+
+Landwirtschaft
 
 Kapitel D: Etikettierung von Öl- und Faserpflanzensaatgut
 1
@@ -9702,10 +9856,7 @@ Bei Basissaatgut von Hybriden wird die Bezeichnung der Linie, der
 Einfachhybride oder der Komponente mit dem Wortlaut ©Komponente»
 ergänzt.
 13. Im Falle von überlagertem Saatgut kann der Text der Etikette mit dem
-Wortlaut ©neu analysiert am ...» (Monat und Jahr) ergänzt werden.
-Dabei kann eine amtliche Klebeetikette verwendet werden, die auf der
-ursprünglichen Etikette befestigt wird. Diese Etikette muss folgende
-Angabe enthalten: Datum der Probennahme für die Nachzertifizierung.
+Wortlaut ©neu analysiert am ...» (Monat und Jahr) ergänzt werden. Dabei kann eine amtliche Klebeetikette verwendet werden, die auf der ursprünglichen Etikette befestigt wird. Diese Etikette muss folgende Angabe enthalten: Datum der Probennahme für die Nachzertifizierung.
 
 b.
 
@@ -9718,11 +9869,12 @@ Bei Handelssaatgut:
 6. Monat und Jahr der Verschliessung, ausgedrückt durch den Vermerk:
 ©Verschliessung ....» (Monat und Jahr)
 oder
-105
+
+106
+
+Saat- und Pflanzgut-Verordnung des EVD
 
 916.151.1
-
-Landwirtschaft
 
 Monat und Jahr der letzten für die Entscheidung über die Zulassung als
 Handelssaatgut bestimmten amtlichen Probenahme, ausgedrückt durch
@@ -9733,19 +9885,17 @@ den Vermerk: «Probenahme ....» (Monat und Jahr)
 10. Sofern granulierte Schädlingsbekämpfungsmittel, Substanzen zur Saatgutpillierung oder andere solide Zusatzmittel verwendet werden, werden die entsprechenden Stoffe und deren Gewichtsanteil deklariert.
 11. Im Falle von überlagertem Saatgut kann der Text der Etikette mit dem
 Wortlaut «neu analysiert am ... (Monat Jahr)» ergänzt werden. Dabei
-kann eine amtliche Klebeetikette verwendet werden, die auf der
-ursprünglichen Etikette befestigt wird. Diese Etikette muss folgende
-Angabe enthalten: Datum der Probenahme für die Nachprüfung.
+kann eine amtliche Klebeetikette verwendet werden, die auf der ursprünglichen Etikette befestigt wird. Diese Etikette muss folgende Angabe enthalten: Datum der Probenahme für die Nachprüfung.
 2
 
 Mindestgrösse
 110 mm × 67 mm
 
-106
-
-Saat- und Pflanzgut-Verordnung des EVD
+107
 
 916.151.1
+
+Landwirtschaft
 
 Kapitel E: Etikettierung für Betarübensaatgut
 1
@@ -9774,12 +9924,9 @@ Postennummer
 
 5.
 
-Monat und Jahr der Verschliessung, ausgedrückt durch den Vermerk:
-«Verschliessung ....» (Monat und Jahr)
+Monat und Jahr der Verschliessung, ausgedrückt durch den Vermerk: «Verschliessung ....» (Monat und Jahr)
 oder
-Monat und Jahr der letzten für die Entscheidung über die Anerkennung
-bestimmten amtlichen Probenahme, ausgedrückt durch den Vermerk:
-«Probenahme ....» (Monat und Jahr)
+Monat und Jahr der letzten für die Entscheidung über die Anerkennung bestimmten amtlichen Probenahme, ausgedrückt durch den Vermerk: «Probenahme ....» (Monat und Jahr)
 
 6.
 
@@ -9798,8 +9945,7 @@ Kategorie
 
 Erzeugerland
 
-10. Netto- oder Bruttogewicht bzw. Zahl der Knäuel oder reinen Körner
-(einschliesslich der entsprechenden Vermerke)
+10. Netto- oder Bruttogewicht bzw. Zahl der Knäuel oder reinen Körner (einschliesslich der entsprechenden Vermerke)
 11. Sofern granulierte Schädlingsbekämpfungsmittel, Substanzen zur Saatgutpillierung oder andere solide Zusatzmittel verwendet werden, werden die
 entsprechenden Stoffe und deren Gewichtsanteil deklariert.
 12. Bei Monogermsaatgut: Zusatz ©Monogermsaatgut»
@@ -9807,20 +9953,19 @@ entsprechenden Stoffe und deren Gewichtsanteil deklariert.
 14. Im Falle von überlagertem Saatgut kann der Text der Etikette mit dem
 Wortlaut «neu analysiert am ... (Monat Jahr)» ergänzt werden. Dabei kann
 eine amtliche Klebeetikette verwendet werden, die auf der ursprünglichen
-Etikette befestigt wird. Diese Etikette muss folgende Angabe enthalten:
-Datum der Probenahme für die Nachzertifizierung.
+Etikette befestigt wird. Diese Etikette muss folgende Angabe enthalten: Datum der Probenahme für die Nachzertifizierung.
 1.2
 
 Mindestgrösse
 110 mm × 67 mm
 
-107
+108
 
-916.151.1
+Saat- und Pflanzgut-Verordnung des EVD
 
 2
 
-Landwirtschaft
+916.151.1
 
 Lieferantenetikett oder Aufschrift auf der Packung
 (Kleinpackung EG)
@@ -9861,24 +10006,24 @@ Saatgut-Kategorie
 
 9.
 
-Netto- oder Bruttogewicht bzw. Zahl der Knäuel oder reinen Körner
-(einschliesslich der entsprechenden Vermerke)
+Netto- oder Bruttogewicht bzw. Zahl der Knäuel oder reinen Körner (einschliesslich der entsprechenden Vermerke)
 
 10. Sofern granulierte Schädlingsbekämpfungsmittel, Substanzen zur Saatgutpillierung oder andere solide Zusatzmittel verwendet werden, werden die
 entsprechenden Stoffe und deren Gewichtsanteil deklariert
 11. Bei Monogermsaatgut: Zusatz ©Monogermsaatgut»
 12. Bei Präzisionssaatgut: Zusatz ©Präzisionssaatgut»
 
-108
-
-Saat- und Pflanzgut-Verordnung des EVD
+109
 
 916.151.1
+
+Landwirtschaft
 
 Anhang 6
 (Art. 40)
 
-Bedingungen für Kulturen, die direkt von Pflanzkartoffeln abstammen
+Bedingungen für Kulturen, die direkt von Pflanzkartoffeln
+abstammen
 1
 
 Sortenechtheit
@@ -9901,10 +10046,4 @@ Bei der in Punkt 1 aufgeführten Beurteilung einer Sorte, die chronisch mit
 einem Virus befallen ist, bleiben die durch diesen Virus verursachten
 leichten Anzeichen unberücksichtigt.
 
-109
-
-916.151.1
-
 110
-
-Landwirtschaft
