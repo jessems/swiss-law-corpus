@@ -3,35 +3,46 @@ jurisdiction: "SO"
 number: "414.113.42"
 title: "Zahl der Parallelen an der Lehrerbildungsanstalt und Führung von Sonder- und Umschulungskursen"
 lang: "de"
-version: "1987-11-12"
-source: "https://www.lexfind.ch/tolv/78646/de"
+version: "1989-08-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/414.113.42/versions/3511/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15792"
-format: "pdf"
+format: "lexwork"
 ---
 
 414.113.42
-Zahl der Parallelen an der
-Lehrerbildungsanstalt und Führung von
-Sonder- und Umschulungskursen
-RRB vom 30. Juni 1976
 
-1
+Zahl der Parallelen an der Lehrerbildungsanstalt und Führung von Sonder- und Umschulungskursen
 
-1. ... )
-2. Der Regierungsrat behält sich vor, Sonderkurse zur Ausbildung von
-Inhabern eines Maturitätsausweises oder Umschulungskurse für Berufsleute zu führen. Deren Dauer wird in einem besonderen Beschluss geregelt.
-Ob ein Kurs durchgeführt wird, entscheidet der Regierungsrat spätestens
-bis 31. Dezember des vorangehenden Jahres.
-3. Der Regierungsratsbeschluss vom 18. Mai 1973 wird aufgehoben.
-4. Dieser Beschluss tritt mit der Publikation im Amtsblatt in Kraft.
-Inkrafttreten am 8. Juli 1976
+Vom 30.06.1976 (Stand 01.08.1989)
 
-________________
-1
+###### § 1\* …
 
-)
+###### § 2
 
-Ziff. 1 aufgehoben durch § 20 Ziff. 10 Schuljahrverordnung vom 27. Oktober
-1987. GS 90, 994;
+<sup>1</sup> Der Regierungsrat behält sich vor, Sonderkurse zur Ausbildung von Inhabern eines Maturitätsausweises oder Umschulungskurse für Berufsleute zu führen. Deren Dauer wird in einem besonderen Beschluss geregelt. Ob ein Kurs durchgeführt wird, entscheidet der Regierungsrat spätestens bis 31. Dezember des vorangehenden Jahres.
 
-1
+###### § 3
+
+<sup>1</sup> Der Regierungsratsbeschluss vom 18. Mai 1973 wird aufgehoben.
+
+###### § 4
+
+<sup>1</sup> Dieser Beschluss tritt mit der Publikation im Amtsblatt in Kraft.
+
+Inkrafttreten am 8. Juli 1976.
+
+GS 87, 85
+
+# \* Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 30.06.1976 | 08.07.1976 | Erlass | Erstfassung | GS 87, 85 |
+| 27.10.1987 | 12.11.1987 | § 1 | aufgehoben | - |
+
+# \* Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 30.06.1976 | 08.07.1976 | Erstfassung | GS 87, 85 |
+| § 1 | 27.10.1987 | 12.11.1987 | aufgehoben | - |
