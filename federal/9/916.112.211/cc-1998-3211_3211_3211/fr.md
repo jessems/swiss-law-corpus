@@ -4,8 +4,8 @@ sr: "916.112.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/3211_3211_3211"
 title: "Ordonnance du 7 décembre 1998 sur la fixation de droits de douane et sur l'importation de céréales, de matières fourragères, de paille et de marchandises dont les déchets de transformation servent à l'alimentation des animaux (Ordonnance sur l'importation de céréales et de matières fourragères)"
 lang: "fr"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3211_3211_3211/20030101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3211_3211_3211-20030101-fr-pdf-a.pdf"
+version: "2003-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3211_3211_3211/20030801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3211_3211_3211-20030801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ de céréales, de matières fourragères, de paille
 et de marchandises dont les déchets de transformation
 servent à l’alimentation des animaux
 (Ordonnance sur l’importation de céréales et de matières fourragères)1
-du 7 décembre 1998 (Etat le 17 décembre 2002)
+du 7 décembre 1998 (Etat le 22 juillet 2003)
 
 Le Conseil fédéral suisse,
 vu l’art. 177, al. 1, de la loi du 29 avril 1998 sur l’agriculture (LAgr)2;
@@ -81,8 +81,7 @@ importent pour leur propre compte et à leurs risques et périls de la marchandi
 
 b.
 
-disposent dans leur propre entreprise des installations de transformation
-nécessaires;
+disposent dans leur propre entreprise des installations de transformation nécessaires;
 
 c.
 
@@ -108,11 +107,10 @@ Art. 2a7
 Contingent tarifaire de blé dur
 
 1 La répartition du contingent tarifaire no 26 (blé dur) n’est pas réglementée.
-2 Seules ont le droit d’importer du blé dur au taux du contingent, les personnes
-morales et physiques qui, selon l’art. 8 de la loi du 8 octobre 1982 sur l’approvisionnement du pays8, disposent d’un permis général d’importation délivré par l’Office
-fiduciaire des détenteurs suisses de stocks obligatoires de céréales (OSSOC).
+2 Seules ont le droit d’importer du blé dur au taux du contingent, les personnes morales et physiques qui, selon l’art. 8 de la loi du 8 octobre 1982 sur
+l’approvisionnement du pays8, disposent d’un permis général d’importation délivré
+par la réservesuisse.9
 3 Le blé dur importé au taux du contingent doit servir à fabriquer en moyenne, au
-
 cours d’un trimestre civil, au moins 64 % de produits de la mouture. Ces derniers
 doivent être utilisés comme semoule de cuisine pour l’alimentation de l’homme ou
 comme fins finots pour la fabrication de pâtes alimentaires; les fins finots doivent
@@ -121,13 +119,6 @@ confection de pâtes alimentaires.
 4 Les importateurs et tous les preneurs ne sont autorisés à livrer du blé dur importé
 
 au taux du contingent qu’à des personnes qui se sont engagées envers l’Administration fédérale des douanes à respecter les exigences de l’al. 3.
-Art. 2b9
-
-Contingent tarifaire de blé panifiable
-
-1 Le contingent tarifaire de blé panifiable (contingent tarifaire no 27) est attribué par
-
-mise aux enchères.
 
 5
 6
@@ -144,16 +135,24 @@ Introduite par le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er janv.
 Introduit par le ch. I de l’O du 10 janv. 2001, en vigueur depuis le 1er juillet 2001
 (RO 2001 326).
 RS 531
-Introduit par le ch. I de l’O du 10 janv. 2001, en vigueur depuis le 1er juillet 2001
-(RO 2001 326).
+Nouvelle teneur selon le ch. 11 de l'annexe à l'O du 2 juillet 2003 sur les préparatifs en
+matière d’approvisionnement économique du pays (RS 531.12).
 
 Importation de semences de céréales et de matières fourragères
 
+Art. 2b10
+
 916.112.211
 
+Contingent tarifaire de blé panifiable
+
+1 Le contingent tarifaire de blé panifiable (contingent tarifaire no 27) est attribué par
+
+mise aux enchères.
 2 Seules ont le droit d’enchérir et d’importer du blé panifiable les personnes morales
+
 et physiques qui, selon l’art. 8 de la loi du 8 octobre 1982 sur l’approvisionnement
-du pays10, sont titulaires d’un permis général d’importation délivré par l’OSSOC.
+du pays11, sont titulaires d’un permis général d’importation délivré par la réservesuisse.12
 3 L’office peut mettre aux enchères le contingent tarifaire en plusieurs tranches,
 échelonnées dans le temps.
 4 La part de contingent tarifaire attribuée à un enchérisseur se monte au maximum à
@@ -187,8 +186,7 @@ d’aliments. Font exception: les animaux des espèces chevaline, bovine, porcin
 
 2 Les marchandises figurant dans l’annexe, dont la teneur énergétique établie par la
 
-Station fédérale de recherches en production animale est inférieure à 0,5 % des
-besoins alimentaires quotidiens d’un animal, ne sont pas assujetties à des droits de
+Station fédérale de recherches en production animale est inférieure à 0,5 % des besoins alimentaires quotidiens d’un animal, ne sont pas assujetties à des droits de
 douane.
 Art. 4
 
@@ -196,19 +194,21 @@ Paiement ultérieur de droits de douane
 
 1 Les marchandises figurant dans l’annexe 1 de l’ordonnance générale du 7 décem-
 
-bre 1998 sur l’importation de produits agricoles11 qui ne sont pas déclarées comme
+bre 1998 sur l’importation de produits agricoles13 qui ne sont pas déclarées comme
 étant destinées à l’alimentation des animaux lors du dédouanement peuvent être utilisées pour l’affouragement de ces derniers, en moyenne d’une année civile, à raison
 de 10 kg au maximum pour 100 kg brut de marchandise; sont exclus, les produits
 transformés pour lesquels le DFE a fixé des valeurs de rendement. Si la quantité
-maximale est dépassée, les droits de douane prévus doivent être payés sur la différence.
-1bis L’entreprise qui ne respecte pas les rendements prévus à l’art. 2, al. 2, let. f et à
-l’art. 2a, al. 3, est tenue de s’acquitter des droits de douane sur le rendement minimal au taux hors contingent applicable au moment de la naissance de l’obligation de
-payer la somme due à titre de droits de douane. Si ce moment ne peut être déter-
 
 10
 11
+12
+13
 
+Introduit par le ch. I de l’O du 10 janv. 2001, en vigueur depuis le 1er juillet 2001
+(RO 2001 326).
 RS 531
+Nouvelle teneur selon le ch. 11 de l'annexe à l'O du 2 juillet 2003 sur les préparatifs en
+matière d’approvisionnement économique du pays (RS 531.12).
 RS 916.01
 
 3
@@ -217,14 +217,17 @@ RS 916.01
 
 Agriculture
 
-miné, on prélève alors les droits de douane les plus élevés applicables au cours du
-trimestre civil concerné.12
+maximale est dépassée, les droits de douane prévus doivent être payés sur la différence.
+1bis L’entreprise qui ne respecte pas les rendements prévus à l’art. 2, al. 2, let. f et à
+l’art. 2a, al. 3, est tenue de s’acquitter des droits de douane sur le rendement minimal au taux hors contingent applicable au moment de la naissance de l’obligation de
+payer la somme due à titre de droits de douane. Si ce moment ne peut être déterminé, on prélève alors les droits de douane les plus élevés applicables au cours du
+trimestre civil concerné.14
 1ter L’entreprise qui ne respecte pas, pour des raisons qualitatives, les rendements
 prévus à l’art. 2a, al. 3, est tenue de s’acquitter des droits de douane sur la différence
 par rapport au rendement minimal, numéro de tarif 1101.0031, au taux applicable au
 moment de la naissance de l’obligation de payer la somme due à titre de droits de
 douane. Si ce moment ne peut être déterminé, on prélève alors les droits de douane
-les plus élevés applicables au cours du trimestre civil concerné.13
+les plus élevés applicables au cours du trimestre civil concerné.15
 2 L’Administration fédérale des douanes décide du paiement ultérieur sur la base des
 avis des entreprises de transformation ou des contrôles qu’elle y a effectués.
 
@@ -242,7 +245,7 @@ Exécution
 
 n’en dispose pas autrement.
 2 L’exécution de l’ordonnance du DFE du 7 décembre 1998 sur le régime douanier
-préférentiel accordé aux aliments pour animaux et aux oléagineux14 incombe à
+préférentiel accordé aux aliments pour animaux et aux oléagineux16 incombe à
 l’Administration fédérale des douanes.
 
 Art. 7
@@ -251,7 +254,24 @@ Disposition transitoire
 
 En ce qui concerne les marchandises dédouanées, entreposées comme réserves obligatoires avant le 1er juillet 1995, les suppléments de prix non acquittés doivent l’être
 au moment de la réduction. Le montant est calculé selon les droits de douane applicables à la date de la réduction.
-Art. 7a15
+
+14
+15
+16
+
+4
+
+Introduit par le ch. I de l’O du 10 janv. 2001 (RO 2001 326). Nouvelle teneur selon
+le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 4060).
+Introduit par le ch. I de l’O du 10 janv. 2001, en vigueur depuis le 1er juillet 2001
+(RO 2001 326).
+RS 916.112.231
+
+Importation de semences de céréales et de matières fourragères
+
+Art. 7a17
+
+916.112.211
 
 Disposition transitoire de la modification du 10 janvier 2001
 
@@ -263,25 +283,17 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1999.
 
-12
-13
-14
-15
+17
 
-4
-
-Introduit par le ch. I de l’O du 10 janv. 2001 (RO 2001 326). Nouvelle teneur selon
-le ch. I de l'O du 30 oct. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 4060).
-Introduit par le ch. I de l’O du 10 janv. 2001, en vigueur depuis le 1er juillet 2001
-(RO 2001 326).
-RS 916.112.231
 Introduit par le ch. I de l’O du 15 juin 2001 (RO 2001 1658).
 
-Importation de semences de céréales et de matières fourragères
+5
 
 916.112.211
 
-Annexe16
+Agriculture
+
+Annexe18
 (art. 1, al. 1, 3, al. 1 et 2)
 
 Produits relevant de l’ordonnance
@@ -336,18 +348,18 @@ Wilczek:
 3111 – – – – pour l’alimentation des animaux
 3112 – – – – pour usages techniques
 3113 – – – – pour la fabrication de la bière
-16
+18
+
+6
 
 Mise à jour selon le ch. I de l’O du 26 mai 1999 (RO 1999 1724) et le ch. 15 de l’annexe
 à l’O du 3 juillet 2001, en vigueur depuis le 1er janv. 2002 (RO 2001 2091).
 
-5
-
-916.112.211
+Importation de semences de céréales et de matières fourragères
 
 Numéro du tarif
 
-Agriculture
+916.112.211
 
 Désignation de la marchandise
 
@@ -405,9 +417,9 @@ Minor):
 9091 – – – pour l’alimentation des animaux
 9092 – – – pour la fabrication de la bière
 
-6
+7
 
-Importation de semences de céréales et de matières fourragères
+916.112.211
 
 Numéro du tarif
 
@@ -440,7 +452,9 @@ Numéro du tarif
 1011
 1021
 
-916.112.211
+8
+
+Agriculture
 
 Désignation de la marchandise
 
@@ -500,13 +514,11 @@ Froment (blé) et méteil:
 – – pour la fabrication du malt à brasser ou de la bière
 – – – dénaturé:
 
-7
-
-916.112.211
+Importation de semences de céréales et de matières fourragères
 
 Numéro du tarif
 
-Agriculture
+916.112.211
 
 Désignation de la marchandise
 
@@ -570,13 +582,13 @@ Riz:
 – riz semi-blanchi ou blanchi, même poli ou glacé:
 3010 – – pour la fabrication du malt à brasser ou de la bière
 
-8
+9
 
-Importation de semences de céréales et de matières fourragères
+916.112.211
 
 Numéro du tarif
 
-916.112.211
+Agriculture
 
 Désignation de la marchandise
 
@@ -640,13 +652,13 @@ Farines de céréales autres que de froment (blé) ou de méteil:
 2012 – – – pour l’alimentation des animaux
 – – dénaturée:
 
-9
+10
 
-916.112.211
+Importation de semences de céréales et de matières fourragères
 
 Numéro du tarif
 
-Agriculture
+916.112.211
 
 Désignation de la marchandise
 
@@ -709,13 +721,13 @@ de céréales, entiers, aplatis, en flocons ou moulus:
 – – d’avoine:
 1210 – – – pour la fabrication du malt à brasser ou de la bière
 
-10
+11
 
-Importation de semences de céréales et de matières fourragères
+916.112.211
 
 Numéro du tarif
 
-916.112.211
+Agriculture
 
 Désignation de la marchandise
 
@@ -778,13 +790,13 @@ Farines, semoules et poudre de légumes à cosse secs du no 0713, de sagou ou
 des racines ou tubercules du no 0714 et des produits du chapitre 8:
 – des légumes à cosse secs du no 0713:
 
-11
+12
 
-916.112.211
+Importation de semences de céréales et de matières fourragères
 
 Numéro du tarif
 
-Agriculture
+916.112.211
 
 Désignation de la marchandise
 
@@ -848,13 +860,13 @@ d’huile
 – – autres:
 0026 – – – par extraction
 
-12
+13
 
-Importation de semences de céréales et de matières fourragères
+916.112.211
 
 Numéro du tarif
 
-916.112.211
+Agriculture
 
 Désignation de la marchandise
 
@@ -917,13 +929,13 @@ Graines de navette ou de colza, même concassées:
 d’huile
 – – – pour la fabrication d’huile:
 
-13
+14
 
-916.112.211
+Importation de semences de céréales et de matières fourragères
 
 Numéro du tarif
 
-Agriculture
+916.112.211
 
 Désignation de la marchandise
 
@@ -985,13 +997,13 @@ d’huile
 0040 – – pour l’alimentation des animaux, autres que celles pour la fabrication
 d’huile
 
-14
+15
 
-Importation de semences de céréales et de matières fourragères
+916.112.211
 
 Numéro du tarif
 
-916.112.211
+Agriculture
 
 Désignation de la marchandise
 
@@ -1053,13 +1065,13 @@ d’huile
 5010 – – pour l’alimentation des animaux, autres que celles pour la fabrication
 d’huile
 
-15
+16
 
-916.112.211
+Importation de semences de céréales et de matières fourragères
 
 Numéro du tarif
 
-Agriculture
+916.112.211
 
 Désignation de la marchandise
 
@@ -1127,13 +1139,13 @@ Farines de graines ou de fruits oléagineux, autres que la farine de moutarde:
 – de fèves de soja:
 1010 – – pour l’alimentation des animaux
 
-16
+17
 
-Importation de semences de céréales et de matières fourragères
+916.112.211
 
 Numéro du tarif
 
-916.112.211
+Agriculture
 
 Désignation de la marchandise
 
@@ -1194,9 +1206,9 @@ Produits végétaux non dénommés ni compris ailleurs:
 9010 – – noyaux de dattes, leurs produits et déchets ainsi que les brisures de
 guarée pour l’alimentation des animaux
 
-17
+18
 
-916.112.211
+Importation de semences de céréales et de matières fourragères
 
 Numéro du tarif
 
@@ -1230,9 +1242,7 @@ Numéro du tarif
 9011
 9091
 
-18
-
-Agriculture
+916.112.211
 
 Désignation de la marchandise
 
@@ -1289,7 +1299,9 @@ soja:
 – – autres:
 – – – pour l’alimentation des animaux
 
-Importation de semences de céréales et de matières fourragères
+19
+
+916.112.211
 
 Numéro du tarif
 
@@ -1320,7 +1332,9 @@ Numéro du tarif
 
 1110
 
-916.112.211
+20
+
+Agriculture
 
 Désignation de la marchandise
 
@@ -1378,13 +1392,11 @@ même raffinées, mais non chimiquement modifiées:
 – – – fractions ayant un point de fusion situé au-dessus de celui de l’huile de
 coco (coprah):
 
-19
-
-916.112.211
+Importation de semences de céréales et de matières fourragères
 
 Numéro du tarif
 
-Agriculture
+916.112.211
 
 Désignation de la marchandise
 
@@ -1444,9 +1456,9 @@ fractions, fixes, même raffinées, mais non chimiquement modifiées:
 – – autres:
 9091 – – – pour l’alimentation des animaux
 
-20
+21
 
-Importation de semences de céréales et de matières fourragères
+916.112.211
 
 Numéro du tarif
 
@@ -1475,7 +1487,9 @@ Numéro du tarif
 
 9011
 
-916.112.211
+22
+
+Agriculture
 
 Désignation de la marchandise
 
@@ -1534,9 +1548,7 @@ de sucres contenant en poids à l’état sec 50 % de fructose:
 – – – sucre inverti (ou interverti):
 – – – – pour l’alimentation des animaux
 
-21
-
-916.112.211
+Importation de semences de céréales et de matières fourragères
 
 Numéro du tarif
 
@@ -1567,9 +1579,7 @@ Numéro du tarif
 3021
 3022
 
-22
-
-Agriculture
+916.112.211
 
 Désignation de la marchandise
 
@@ -1628,7 +1638,9 @@ légumineuses:
 – – – dénaturés
 – – – non dénaturés
 
-Importation de semences de céréales et de matières fourragères
+23
+
+916.112.211
 
 Numéro du tarif
 
@@ -1662,7 +1674,9 @@ Numéro du tarif
 0020
 0030
 
-916.112.211
+24
+
+Agriculture
 
 Désignation de la marchandise
 
@@ -1722,9 +1736,7 @@ des animaux, non dénommés ni compris ailleurs:
 – – glands de chêne et marrons d’Inde
 – – marcs de raisins, de pommes et de poires
 
-23
-
-916.112.211
+Importation de semences de céréales et de matières fourragères
 
 Numéro du tarif
 
@@ -1759,9 +1771,7 @@ Numéro du tarif
 1010
 9091
 
-24
-
-Agriculture
+916.112.211
 
 Désignation de la marchandise
 
@@ -1819,13 +1829,17 @@ ailleurs:
 – – autres
 – – – pour l’alimentation des animaux
 
-Importation de semences de céréales et de matières fourragères
+25
+
+916.112.211
 
 Numéro du tarif
 
 3825.
 
-916.112.211
+26
+
+Agriculture
 
 Désignation de la marchandise
 
@@ -1834,11 +1848,3 @@ dénommés ni compris ailleurs: déchets municipaux; boues d’épuration: autre
 déchets mentionnés dans la note 6 du présent Chapitre
 – autres
 9010 – – pour l’alimentation des animaux
-
-25
-
-916.112.211
-
-26
-
-Agriculture

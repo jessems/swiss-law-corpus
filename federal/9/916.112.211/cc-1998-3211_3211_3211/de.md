@@ -4,8 +4,8 @@ sr: "916.112.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/3211_3211_3211"
 title: "Verordnung vom 7. Dezember 1998 über die Festlegung von Zollansätzen und die Einfuhr von Getreide, Futtermitteln, Stroh und Waren, bei deren Verarbeitung Futtermittel anfallen (Einfuhrverordnung Getreide und Futtermittel)"
 lang: "de"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3211_3211_3211/20030101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3211_3211_3211-20030101-de-pdf-a.pdf"
+version: "2003-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3211_3211_3211/20030801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3211_3211_3211-20030801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 die Einfuhr von Getreide, Futtermitteln, Stroh und
 Waren, bei deren Verarbeitung Futtermittel anfallen
 (Einfuhrverordnung Getreide und Futtermittel)1
-vom 7. Dezember 1998 (Stand am 17. Dezember 2002)
+vom 7. Dezember 1998 (Stand am 22. Juli 2003)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 177 Absatz 1 des Landwirtschaftsgesetzes vom 29. April 19982
@@ -106,7 +106,7 @@ Zollkontingent Hartweizen
 verzichtet.
 2 Zur Einfuhr von Hartweizen zum Zollkontingentsansatz ist berechtigt, wer über
 
-eine Generaleinfuhrbewilligung der Treuhandstelle der Schweizerischen Getreidepflichtlagerhalter (TSG) nach Artikel 8 des Landesversorgungsgesetzes vom 8. Oktober 19828 verfügt.
+eine Generaleinfuhrbewilligung der réservesuisse nach Artikel 8 des Landesversorgungsgesetzes vom 8. Oktober 19828 verfügt.9
 3 Aus dem zum Zollkontingentsansatz eingeführten Hartweizen müssen im Durch-
 
 schnitt eines Kalenderquartals mindestens zu 64 Prozent Mahlprodukte hergestellt
@@ -117,14 +117,13 @@ Durchschnitt eines Kalenderquartals zu mindestens 96 Prozent zur Teigwarenherste
 
 Hartweizen nur an Personen weiter liefern, die sich gegenüber der Zollverwaltung
 zur Einhaltung der Anforderungen nach Absatz 3 verpflichtet haben.
-Art. 2b9
+Art. 2b10
 
 Zollkontingent Brotgetreide
 
 1 Das Zollkontingent Brotgetreide (Zollkontingent Nr. 27) wird durch Versteigerung
 
 zugeteilt.
-2 Zur Teilnahme an der Versteigerung und zur Einfuhr von Brotgetreide ist berechtigt, wer über eine Generaleinfuhrbewilligung der TSG nach Artikel 8 des Landesversorgungsgesetzes vom 8. Oktober 198210 verfügt.
 
 5
 6
@@ -142,16 +141,19 @@ Eingefügt durch Ziff. I der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003 (AS
 Eingefügt durch Ziff. I der V vom 10. Jan. 2001, in Kraft seit 1. Juli 2001
 (AS 2001 326).
 SR 531
+Fassung gemäss Anhang Ziff. 11 der V vom 2. Juli 2003 über die Vorbereitungsmassnahmen der wirtschaftlichen Landesversorgung (SR 531.12).
 Eingefügt durch Ziff. I der V vom 10. Jan. 2001, in Kraft seit 1. Juli 2001
 (AS 2001 326).
-SR 531
 
 Einfuhrverordnung Saatgetreide und Futtermittel
 
 916.112.211
 
-3 Das Bundesamt kann das Zollkontingent in mehreren Tranchen zeitlich gestaffelt
+2 Zur Teilnahme an der Versteigerung und zur Einfuhr von Brotgetreide ist berech-
 
+tigt, wer über eine Generaleinfuhrbewilligung der réservesuisse nach Artikel 8 des
+Landesversorgungsgesetzes vom 8. Oktober 198211 verfügt.12
+3 Das Bundesamt kann das Zollkontingent in mehreren Tranchen zeitlich gestaffelt
 versteigern.
 4 Der Zollkontingentsanteil pro Bieter oder Bieterin darf höchstens 20 Prozent der
 
@@ -192,7 +194,7 @@ Art. 4
 
 Zollnachzahlung
 
-1 Werden die im Anhang 1 der Agrareinfuhrverordnung vom 7. Dezember 199811
+1 Werden die im Anhang 1 der Agrareinfuhrverordnung vom 7. Dezember 199813
 
 aufgeführten Waren bei der Verzollung nicht zu Futterzwecken deklariert, so dürfen
 im Durchschnitt eines Kalenderjahres je ganze 100 kg brutto Importware maximal
@@ -204,15 +206,13 @@ nachzuzahlen.
 kel 2a Absatz 3 festgelegten Ausbeuten nicht ein, so ist der Zoll auf der Differenz
 zur Mindestausbeute zu dem im Zeitpunkt der Entstehung der Zollschuld gültig
 gewesenen Ausserkontingentszollansatz nachzuzahlen. Ist dieser Zeitpunkt nicht
-feststellbar, gelangt der höchste der im entsprechenden Kalenderquartal gültig gewesenen Zollansätze zur Anwendung.12
-1ter Erreicht ein Verarbeitungsbetrieb die in Artikel 2a Absatz 3 festgelegten Aus-
-
-beuten aus qualitativen Gründen nicht, so ist der Zoll auf der Differenz zur Min11
+11
 12
+13
 
+SR 531
+Fassung gemäss Anhang Ziff. 11 der V vom 2. Juli 2003 über die Vorbereitungsmassnahmen der wirtschaftlichen Landesversorgung (SR 531.12).
 SR 916.01
-Eingefügt durch Ziff. I der V vom 10. Jan. 2001 (AS 2001 326). Fassung gemäss Ziff. I
-der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 4060).
 
 3
 
@@ -220,8 +220,11 @@ der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 4060).
 
 Landwirtschaft
 
-destausbeute zu dem im Zeitpunkt der Entstehung der Zollschuld gültig gewesenen
-Zollansatz der Tarif-Nr. 1101.0031 nachzuzahlen. Ist dieser Zeitpunkt nicht feststellbar, gelangt der höchste der im entsprechenden Kalenderquartal gültig gewesenen Zollansätze zur Anwendung.13
+feststellbar, gelangt der höchste der im entsprechenden Kalenderquartal gültig gewesenen Zollansätze zur Anwendung.14
+1ter Erreicht ein Verarbeitungsbetrieb die in Artikel 2a Absatz 3 festgelegten Aus-
+
+beuten aus qualitativen Gründen nicht, so ist der Zoll auf der Differenz zur Mindestausbeute zu dem im Zeitpunkt der Entstehung der Zollschuld gültig gewesenen
+Zollansatz der Tarif-Nr. 1101.0031 nachzuzahlen. Ist dieser Zeitpunkt nicht feststellbar, gelangt der höchste der im entsprechenden Kalenderquartal gültig gewesenen Zollansätze zur Anwendung.15
 2 Die Eidgenössische Zollverwaltung entscheidet über die Nachzahlung auf Grund
 
 der Meldungen der Verarbeitungsbetriebe oder der von ihr veranlassten Kontrollen
@@ -239,9 +242,11 @@ Vollzug
 1 Das Bundesamt vollzieht diese Verordnung, soweit damit nicht andere Behörden
 
 betraut sind.
-2 Die Eidgenössische Zollverwaltung vollzieht die Verordnung des EVD vom 7. De-
+2 Die
 
-zember 199814 über die Zollbegünstigung für Futtermittel und Ölsaaten.
+Eidgenössische Zollverwaltung vollzieht die Verordnung des EVD vom
+7. Dezember 199816 über die Zollbegünstigung für Futtermittel und Ölsaaten.
+
 Art. 7
 
 Übergangsbestimmung
@@ -249,7 +254,7 @@ Art. 7
 Für verzollte Waren, die vor dem 1. Juli 1995 auf Pflichtlager gelegt wurden, sind
 die nicht bezahlten Preiszuschläge im Zeitpunkt der Reduktion zu entrichten. Der
 Betrag entspricht dem im Zeitpunkt der Reduktion gültigen Zollansatz.
-Art. 7a15
+Art. 7a17
 
 Übergangsbestimmung zur Änderung vom 10. Januar 2001
 
@@ -261,12 +266,15 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1999 in Kraft.
 
-13
 14
 15
+16
+17
 
 4
 
+Eingefügt durch Ziff. I der V vom 10. Jan. 2001 (AS 2001 326). Fassung gemäss Ziff. I
+der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 4060).
 Eingefügt durch Ziff. I der V vom 10. Jan. 2001, in Kraft seit 1. Juli 2001
 (AS 2001 326).
 SR 916.112.231
@@ -276,7 +284,7 @@ Eingefügt durch Ziff. I der V vom 15. Juni 2001 (AS 2001 1658).
 
 Einfuhrverordnung Saatgetreide und Futtermittel
 
-Anhang16
+Anhang18
 (Art. 1 Abs. 1, Art. 3 Abs. 1 und 2)
 
 Unterstellte Waren
@@ -366,7 +374,7 @@ Wilczek:
 3111
 3112
 
-16
+18
 
 Bereinigt gemäss Ziff. I der V vom 26. Mai 1999 (AS 1999 1724) und Anhang Ziff. 15
 der V vom 3. Juli 2001, in Kraft seit 1. Jan. 2002 (AS 2001 2091).
