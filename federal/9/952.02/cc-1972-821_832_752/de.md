@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1972/821_832_752"
 title: "Verordnung vom 17. Mai 1972 über die Banken und Sparkassen (Bankenverordnung, BankV)"
 short: "BankV"
 lang: "de"
-version: "2003-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/821_832_752/20031201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1972-821_832_752-20031201-de-pdf-a.pdf"
+version: "2004-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/821_832_752/20040701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1972-821_832_752-20040701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 952.02
 
 (Bankenverordnung, BankV1)2
-vom 17. Mai 1972 (Stand am 25. November 2003)
+vom 17. Mai 1972 (Stand am 8. Juni 2004)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 3 Absatz 2 Buchstabe b, 4 Absatz 2, 4bis Absatz 2,
@@ -450,8 +450,8 @@ e.
 bei Privatbankiers (Einzelfirmen, Kollektiv- und Kommanditgesellschaften)
 zusätzlich:
 1. die Kapitalkonten, und
-2. die Guthaben der unbeschränkt haftenden Gesellschafter, sofern aus
-einer schriftlichen Erklärung hervorgeht, dass sie unwiderruflich im Falle der Liquidation, des Konkurses oder Nachlassvertrages den FordeFassung gemäss Ziff. I der V vom 8. Dez. 1997 (AS 1998 16).
+
+Fassung gemäss Ziff. I der V vom 8. Dez. 1997 (AS 1998 16).
 Eingefügt durch Ziff. I der V vom 12. Dez. 1994, in Kraft seit 1. Febr. 1995
 (AS 1995 253).
 
@@ -461,9 +461,9 @@ Eingefügt durch Ziff. I der V vom 12. Dez. 1994, in Kraft seit 1. Febr. 1995
 
 Kredit
 
-rungen aller übrigen Gläubiger im Rang nachgehen und dass sie weder
-mit Forderungen der Bank verrechnet noch aus Vermögenswerten der
-Bank sichergestellt werden.
+2.28 die Guthaben der unbeschränkt haftenden Gesellschafter, sofern aus
+einer schriftlichen Erklärung hervorgeht, dass sie unwiderruflich im Falle der Liquidation, des Konkurses oder Sanierungsverfahrens den Forderungen aller übrigen Gläubiger im Rang nachgehen und dass sie weder mit Forderungen der Bank verrechnet noch aus Vermögenswerten
+der Bank sichergestellt werden.
 2 Die Guthaben nach Absatz 1 Buchstabe e Ziffern 1 und 2 können nur angerechnet
 
 werden, wenn aus einer bei der Revisionsstelle hinterlegten schriftlichen Erklärung
@@ -472,7 +472,7 @@ vorgängige Zustimmung der Revisionsstelle soweit herabzusetzen, dass die Grenze
 von 120 Prozent der erforderlichen eigenen Mittel unterschritten wird.
 3 Vom Kernkapital sind abzuziehen:
 
-a.28 die nach Artikel 12h berechnete Netto-Longposition der nicht im Handelsbuch (Art. 14 Bst. e) gehaltenen eigenen Aktien und anderen von der Bank
+a.29 die nach Artikel 12h berechnete Netto-Longposition der nicht im Handelsbuch (Art. 14 Bst. e) gehaltenen eigenen Aktien und anderen von der Bank
 selbst ausgegebenen Beteiligungstiteln in direktem oder indirektem Eigenbesitz;
 b.
 
@@ -487,11 +487,17 @@ d.
 
 die keiner Aktivposition direkt zurechenbaren Kapitalaufrechnungsdifferenzen (Goodwill).
 
-Art. 11b29
+Art. 11b30
 
 Ergänzendes Kapital
 
 1 Als oberes ergänzendes Kapital gelten:
+
+28
+29
+30
+
+8
 
 a.
 
@@ -509,16 +515,9 @@ ist.
 b.
 
 die in der Position Wertberichtigungen und Rückstellungen enthaltenen stillen Reserven, sofern sie auf einem besonderen Konto ausgeschieden und als
-eigene Mittel gekennzeichnet werden. Ihre Anrechenbarkeit als ergänzendes
-Kapital ist im Revisionsbericht zu bestätigen. Sie sind den Steuerbehörden
-unaufgefordert bekanntzugeben;
 
-c.30 Schwankungsreserve für Kreditrisiken: maximal 1,25 Prozent der risikogewichteten Positionen nach Artikel 12 Absatz 2;
-28
-29
-
-8
-
+Fassung gemäss Ziff. I der V vom 31. März 2004, in Kraft seit 1. Juli 2004
+(AS 2004 2777).
 Fassung gemäss Ziff. I der V vom 8. Dez. 1997 (AS 1998 16).
 Eingefügt durch Ziff. I der V vom 12. Dez. 1994, in Kraft seit 1. Febr. 1995
 (AS 1995 253).
@@ -527,18 +526,24 @@ Banken und Sparkassen – V
 
 952.02
 
-d.31 stille Reserven im Anlagevermögen: maximal die Differenz zwischen dem
-Höchstwert nach Artikel 665 des Obligationenrechts32 und dem Buchwert,
+eigene Mittel gekennzeichnet werden. Ihre Anrechenbarkeit als ergänzendes
+Kapital ist im Revisionsbericht zu bestätigen. Sie sind den Steuerbehörden
+unaufgefordert bekanntzugeben;
+c.31 Schwankungsreserve für Kreditrisiken: maximal 1,25 Prozent der risikogewichteten Positionen nach Artikel 12 Absatz 2;
+d.32 stille Reserven im Anlagevermögen: maximal die Differenz zwischen dem
+Höchstwert nach Artikel 665 des Obligationenrechts33 und dem Buchwert,
 wobei der anrechenbare Betrag 45 Prozent der Differenz zwischen dem
 Marktwert und dem Buchwert nicht übersteigen darf. Ihre Anrechenbarkeit
 als ergänzendes Kapital ist im Revisionsbericht zu bestätigen. Sie sind den
 Steuerbehörden unaufgefordert bekanntzugeben.
 2 Als unteres ergänzendes Kapital gelten:
 
-a.33 der Bank gewährte Darlehen einschliesslich Obligationenanleihen mit einer
+a.34 der Bank gewährte Darlehen einschliesslich Obligationenanleihen mit einer
 ursprünglichen Laufzeit von mindestens fünf Jahren, wenn aus einer schriftlichen Erklärung hervorgeht, dass sie unwiderruflich im Fall der Liquidation,
-des Konkurses oder Nachlassvertrages den Forderungen aller übrigen Gläubiger im Rang nachgehen und dass sie weder mit Forderungen der Bank verrechnet noch aus Vermögenswerten der Bank sichergestellt werden. In den
-letzten fünf Jahren vor der Rückzahlung wird ihre Anrechnung um einen
+des Konkurses oder Sanierungsverfahrens den Forderungen aller übrigen
+Gläubiger im Rang nachgehen und dass sie weder mit Forderungen der Bank
+verrechnet noch aus Vermögenswerten der Bank sichergestellt werden. In
+den letzten fünf Jahren vor der Rückzahlung wird ihre Anrechnung um einen
 kumulativen Abzug von jährlich je 20 Prozent des ursprünglichen Nominalbetrages vermindert. Bei einer allfälligen Kündigungsmöglichkeit durch den
 Gläubiger gilt die frühestmögliche Fälligkeit als massgebendes Ende der
 Laufzeit;
@@ -549,7 +554,7 @@ betreffenden der Bank gewährten nachrangigen Darlehen zufolge Verzicht
 des Gläubigers oder auf andere Art nicht durch eine Staatsgarantie gedeckt
 sind;
 
-c.34 bei Genossenschaften: 50 Prozent der Summe der auf einen bestimmten
+c.35 bei Genossenschaften: 50 Prozent der Summe der auf einen bestimmten
 Betrag lautenden Nachschusspflicht pro Kopf, sofern eine unwiderrufliche
 schriftliche Verpflichtung des Genossenschafters nach Artikel 840 Absatz 2
 des Obligationenrechts vorliegt.
@@ -557,19 +562,31 @@ des Obligationenrechts vorliegt.
 
 wenn ihre als unteres ergänzendes Eigenkapital angerechneten Mittel nach Absatz 2
 Buchstaben a und b 25 Prozent des Kernkapitals übersteigen.
-Art. 11c35
 
-Zusatzkapital
-
-Als Zusatzkapital gelten Verbindlichkeiten, die
-
-30
 31
 32
 33
 34
 35
 
+Fassung gemäss Ziff. I der V vom 8. Dez. 1997 (AS 1998 16).
+Eingefügt durch Ziff. I der V vom 8. Dez. 1997 (AS 1998 16).
+SR 220
+Fassung gemäss Ziff. I der V vom 31. März 2004, in Kraft seit 1. Juli 2004
+(AS 2004 2777).
+Siehe auch die SchlB Änd. 12. Dez. 1994 am Ende dieser V.
+
+9
+
+952.02
+
+Kredit
+
+Art. 11c36
+
+Zusatzkapital
+
+Als Zusatzkapital gelten Verbindlichkeiten, die
 a.
 
 ungesichert, nachrangig und vollständig eingezahlt sind;
@@ -583,25 +600,12 @@ c.
 nicht ohne die Zustimmung der Bankenkommission vor dem vereinbarten
 Tilgungsdatum rückzahlbar sind;
 
-Fassung gemäss Ziff. I der V vom 8. Dez. 1997 (AS 1998 16).
-Eingefügt durch Ziff. I der V vom 8. Dez. 1997 (AS 1998 16).
-SR 220
-Siehe auch die SchlB Änd. 12. Dez. 1994 am Ende dieser V.
-Siehe auch die SchlB Änd. 12. Dez. 1994 am Ende dieser V.
-Eingefügt durch Ziff. I der V vom 12. Dez. 1994 (AS 1995 253). Fassung gemäss Ziff. I
-der V vom 8. Dez. 1997 (AS 1998 16).
-
-9
-
-952.02
 d.
-
-Kredit
 
 eine Sperrklausel enthalten, wonach – selbst bei Fälligkeit – weder Zinsnoch Tilgungszahlungen geleistet werden dürfen, wenn dadurch die Eigenkapitalausstattung der Bank unter das erforderliche Minimum sinken oder
 unterhalb dieser Grenze bleiben würde.
 
-Art. 11d36
+Art. 11d37
 
 Abzüge
 
@@ -622,7 +626,7 @@ c.
 der als ergänzendes Kapital und der als Zusatzkapital angerechneten, von der
 Bank selbst ausgegebenen nachrangigen Schuldtitel ausserhalb des Handelsbuches (Art. 14 Bst. e) in direktem oder indirektem Eigenbesitz.
 
-Art. 1237
+Art. 1238
 
 Eigenmittelanforderungen
 
@@ -630,12 +634,13 @@ Eigenmittelanforderungen
 
 destens der Summe aus 8 Prozent der risikogewichteten Positionen nach Absatz 2
 und den nicht risikogewichteten erforderlichen Eigenmitteln zur Unterlegung von
-Marktrisiken nach Absatz 5 entsprechen, vermindert um die Abzüge nach Artikel 13.38
+Marktrisiken nach Absatz 5 entsprechen, vermindert um die Abzüge nach Artikel 13.39
 2 Als risikogewichtete Positionen gelten:
 
 36
 37
 38
+39
 
 10
 
@@ -650,6 +655,16 @@ nicht gegenparteibezogene Aktiven nach Artikel 12b;
 c.
 
 in ihr Kreditäquivalent umgerechnete Ausserbilanzgeschäfte nach den Artikeln 12c–12f;
+Eingefügt durch Ziff. I der V vom 12. Dez. 1994 (AS 1995 253). Fassung gemäss Ziff. I
+der V vom 8. Dez. 1997 (AS 1998 16).
+Eingefügt durch Ziff. I der V vom 8. Dez. 1997 (AS 1998 16).
+Fassung gemäss Ziff. I der V vom 12. Dezember 1994, in Kraft seit 1. Febr. 1995
+(AS 1995 253).
+Fassung gemäss Ziff. I der V vom 8. Dez. 1997 (AS 1998 16).
+
+Banken und Sparkassen – V
+
+952.02
 
 d.
 
@@ -666,18 +681,9 @@ f.
 Nettopositionen in Beteiligungstiteln und Zinsinstrumenten im Handelsbuch
 (Art. 14 Bst. e) nach Artikel 12l Absatz 2 in Verbindung mit Artikel 12i;
 
-Eingefügt durch Ziff. I der V vom 8. Dez. 1997 (AS 1998 16).
-Fassung gemäss Ziff. I der V vom 12. Dezember 1994, in Kraft seit 1. Febr. 1995
-(AS 1995 253).
-Fassung gemäss Ziff. I der V vom 8. Dez. 1997 (AS 1998 16).
-
-Banken und Sparkassen – V
-
 g.
 
-952.02
-
-Nettopositionen in eigenen Titeln und qualifizierten Beteiligungen im Handelsbuch (Art. 14 Bst. e) nach Artikel 12k.39
+Nettopositionen in eigenen Titeln und qualifizierten Beteiligungen im Handelsbuch (Art. 14 Bst. e) nach Artikel 12k.40
 
 3 Grundsätzlich ist bei einer Gegenpartei unabhängig der Geschäftsart der gleiche
 
@@ -686,7 +692,7 @@ für Terminkontrakte und Optionen. Ist eine Bank nicht in der Lage, eine Positio
 nach Gegenparteien aufzugliedern, ist diese Position mit 100 Prozent zu gewichten.
 4 Nicht in den Aktiven erfasste Forderungen aus Verpflichtungskrediten sind wie
 
-Forderungen nach Artikel 12a zu unterlegen.40
+Forderungen nach Artikel 12a zu unterlegen.41
 5 Die
 
 erforderlichen Eigenmittel zur Unterlegung von Marktrisiken setzen sich
@@ -706,9 +712,9 @@ c.
 
 den nach dem Modellverfahren nach Artikel 12o ermittelten Eigenmitteln für
 Zinsinstrumente und Beteiligungstitel im Handelsbuch (Art. 14 Bst. e) sowie
-für Devisen, Gold und Rohstoffe in der gesamten Bank.41
+für Devisen, Gold und Rohstoffe in der gesamten Bank.42
 
-Art. 12a42
+Art. 12a43
 
 Risikogewichtung von Forderungen nach Gegenpartei
 
@@ -721,20 +727,11 @@ Risikogewichtung von Forderungen nach Gegenpartei
 1.1 Flüssige Mittel;
 1.2 Forderungen gegenüber Zentralregierungen und Zentralbanken in OECDLändern;
 1.3 Forderungen gegenüber den Europäischen Gemeinschaften und dem Europäischen Währungsinstitut;
-1.4 Forderungen gedeckt durch bei der Bank verpfändete oder mindestens
-gleichwertig sichergestellte Bareinlagen;
-1.5 Forderungen gedeckt durch Kassenobligationen, Anleihensobligationen und
-andere nicht-nachrangige Schuldtitel, die von der Bank selbst ausgegeben
-und bei ihr verpfändet oder mindestens gleichwertig sichergestellt sind;
-2
 
-25 Prozent
-
-2.1 Forderungen gegenüber der Bank für Internationalen Zahlungsausgleich;
-39
 40
 41
 42
+43
 
 Fassung gemäss Ziff. I der V vom 8. Dez. 1997 (AS 1998 16).
 Fassung gemäss Ziff. I der V vom 8. Dez. 1997 (AS 1998 16).
@@ -748,6 +745,16 @@ Eingefügt durch Ziff. I der V vom 12. Dez. 1994, in Kraft seit 1. Febr. 1995
 
 Kredit
 
+1.4 Forderungen gedeckt durch bei der Bank verpfändete oder mindestens
+gleichwertig sichergestellte Bareinlagen;
+1.5 Forderungen gedeckt durch Kassenobligationen, Anleihensobligationen und
+andere nicht-nachrangige Schuldtitel, die von der Bank selbst ausgegeben
+und bei ihr verpfändet oder mindestens gleichwertig sichergestellt sind;
+2
+
+25 Prozent
+
+2.1 Forderungen gegenüber der Bank für Internationalen Zahlungsausgleich;
 2.2 Forderungen gegenüber multilateralen Entwicklungsbanken nach Artikel 14
 Buchstabe b;
 2.3 Forderungen gegenüber übrigen öffentlich-rechtlichen Körperschaften in
@@ -780,18 +787,21 @@ OECD-Ländern;
 
 4.1 direkt und indirekt grundpfandgesicherte Forderungen auf:
 a. Wohnliegenschaften in OECD-Ländern über zwei Dritteln des Verkehrswertes,
-b. Bauland, Büro- und Geschäftshäusern und multifunktionalen Gewerbeobjekten in OECD-Ländern bis zur Hälfte des Verkehrswertes,
-c. grossgewerblichen und industriellen Objekten in OECD-Ländern bis zu
-einem Drittel des Verkehrswertes;
-4.2 Forderungen mit einer Restlaufzeit über drei Jahren gegenüber Banken mit
-Hauptsitz in OECD-Ländern;
-
 12
 
 Banken und Sparkassen – V
 
+b.
+c.
+
 952.02
 
+Bauland, Büro- und Geschäftshäusern und multifunktionalen Gewerbeobjekten in OECD-Ländern bis zur Hälfte des Verkehrswertes,
+grossgewerblichen und industriellen Objekten in OECD-Ländern bis zu
+einem Drittel des Verkehrswertes;
+
+4.2 Forderungen mit einer Restlaufzeit über drei Jahren gegenüber Banken mit
+Hauptsitz in OECD-Ländern;
 4.3 Lombardkredite, die durch ein diversifiziertes Portfolio aus banküblichen, an
 einer anerkannten Börse oder an einem repräsentativen Markt nach Artikel 14 Buchstabe d gehandelten beweglichen Vermögenswerten, Bareinlagen
 oder Treuhandanlagen gedeckt sind und bei denen eine wöchentliche Marktbewertung, bei aussergewöhnlichen Marktverhältnissen täglich, stattfindet,
@@ -818,7 +828,7 @@ kann der gleiche Risikogewichtungssatz angewendet werden wie bei direkten Forder
 3 An einer anerkannten Börse gehandelte Schuldtitel von Banken mit Hauptsitz in
 
 OECD-Ländern im Handelsbestand gelten unabhängig der Restlaufzeit als unterjährige Forderungen.
-Art. 12b43
+Art. 12b44
 
 Risikogewichtung für nicht gegenparteibezogene Aktiven
 
@@ -827,19 +837,12 @@ Nicht gegenparteibezogene Aktiven sind wie folgt zu gewichten:
 
 0 Prozent
 
-1.1 ...44
+1.1 ...45
 1.2 unter den Sonstigen Aktiven bilanzierter Aktivsaldo des Ausgleichskontos;
-245 250 Prozent
-2.1 Bankgebäude sowie Beteiligungen an entsprechenden Immobiliengesellschaften;
-3
-
-375 Prozent
-
-3.1 andere Liegenschaften sowie Beteiligungen an entsprechenden Immobiliengesellschaften;
-
-43
+246 250 Prozent
 44
 45
+46
 
 Eingefügt durch Ziff. I der V vom 12. Dez. 1994, in Kraft seit 1. Febr. 1995
 (AS 1995 253).
@@ -849,21 +852,28 @@ Fassung gemäss Ziff. I der V vom 8. Dez. 1997 (AS 1998 16).
 13
 
 952.02
-4
 
 Kredit
 
+2.1 Bankgebäude sowie Beteiligungen an entsprechenden Immobiliengesellschaften;
+3
+
+375 Prozent
+
+3.1 andere Liegenschaften sowie Beteiligungen an entsprechenden Immobiliengesellschaften;
+4
+
 625 Prozent
 
-4.146 übrige Sachanlagen und immaterielle Anlagewerte, ohne Goodwill, sowie
+4.147 übrige Sachanlagen und immaterielle Anlagewerte, ohne Goodwill, sowie
 unter den Sonstigen Aktiven bilanzierte abschreibungspflichtige Aktivierungen.
-Art. 12c47
+Art. 12c48
 
 Ausserbilanzgeschäfte
 
 Ausserbilanzgeschäfte sind in ihr Kreditäquivalent umzurechnen und anschliessend
 mit den in Artikel 12a je nach Gegenpartei aufgeführten Sätzen zu gewichten.
-Art. 12d48
+Art. 12d49
 
 Eventualverpflichtungen und unwiderrufliche Zusagen
 
@@ -891,16 +901,9 @@ credit), die nicht zur Abdeckung des Delkredererisikos dienen;
 2.3 Nicht in Anspruch genommene, ungedeckte unwiderrufliche Kreditzusagen
 einschliesslich note issuance facilities, revolving underwriting facilities und
 ähnliche Instrumente mit fester Verpflichtung von über einem Jahr Restlaufzeit;
-2.4 Leistungsbezogene Anzahlungsgarantien;
-3
-
-1
-
-3.1 Aval-, Bürgschafts- und Garantieverpflichtungen sowie unwiderrufliche Kreditsicherungsgarantien mittels Akkreditiv (standby letters of credit) zur
-Abdeckung des Delkredererisikos;
-46
 47
 48
+49
 
 14
 
@@ -912,9 +915,16 @@ Eingefügt durch Ziff. I der V vom 12. Dez. 1994, in Kraft seit 1. Febr. 1995
 
 Banken und Sparkassen – V
 
-4
-
 952.02
+
+2.4 Leistungsbezogene Anzahlungsgarantien;
+3
+
+1
+
+3.1 Aval-, Bürgschafts- und Garantieverpflichtungen sowie unwiderrufliche Kreditsicherungsgarantien mittels Akkreditiv (standby letters of credit) zur
+Abdeckung des Delkredererisikos;
+4
 
 1,25
 
@@ -934,7 +944,7 @@ bilanzierten Aktien und anderen Beteiligungstiteln;
 
 können im Umfang der Unterbeteiligung wie direkte Forderungen gegenüber den
 jeweiligen Unterbeteiligten gewichtet werden.
-Art. 12e49
+Art. 12e50
 
 Terminkontrakte und gekaufte Optionen
 
@@ -958,7 +968,7 @@ Multiplikation des Nennwerts des jeweiligen Kontrakts mit dessen Kreditumrechnun
 
 ons und Kreditumrechnungsfaktoren:
 
-49
+50
 
 Eingefügt durch Ziff. I der V vom 12. Dez. 1994, in Kraft seit 1. Febr. 1995
 (AS 1995 253).
@@ -981,7 +991,7 @@ Aktien
 Aktienindizes
 Edelmetalle
 (ohne Gold)
-übrige Rohstoffe50
+übrige Rohstoffe51
 
 Ursprungsrisikomethode
 (Kreditumrechnungsfaktoren in Prozenten)
@@ -1071,7 +1081,7 @@ bei Optionen analog wie bei den übrigen Termingeschäften, jedoch mit entsprech
 
 7 Auf ein Add-on kann verzichtet werden bei:
 
-50
+51
 
 16
 
@@ -1097,7 +1107,7 @@ Banken und Sparkassen – V
 2.
 3.
 
-Art. 12f 51
+Art. 12f 52
 
 952.02
 
@@ -1131,7 +1141,7 @@ um die Aufrechnung zu bewirken.
 
 2 Die Aufrechnung ist in folgenden Fällen zulässig:
 
-51
+52
 
 a.
 
@@ -1169,23 +1179,23 @@ Aufrechnung nach Absatz 2 ist unzulässig, wenn die Vereinbarung eine
 Bestimmung enthält, welche der nicht säumigen Partei erlaubt, nur beschränkte oder
 gar keine Zahlungen an die säumige Partei zu leisten, auch wenn letztere per Saldo
 eine Gläubigerin ist (Ausstiegsklausel; Walk-away-clause).
-Art. 12g52
+Art. 12g53
 
-Darlehens- und Repo-Geschäfte mit Effekten und Rohstoffen53
+Darlehens- und Repo-Geschäfte mit Effekten und Rohstoffen54
 
 Bei Darlehens- und Repo-Geschäften mit Effekten und Rohstoffen ist bezüglich der
 Unterlegung des Kreditrisikos nur die Differenz zwischen der Deckung und der
 Effekten- oder Rohstoffposition mit eigenen Mitteln zu unterlegen, wenn sämtliche
-der folgenden Voraussetzungen erfüllt sind:54
-a.55 Die Deckung besteht aus verpfändeten oder mindestens gleichwertig sichergestellten Bareinlagen, an einer anerkannten Börse oder an einem repräsentativen Markt gehandelten Effekten und Rohstoffen.
-b.56 Sowohl die Deckung als auch die Effekten- oder Rohstoffposition werden
+der folgenden Voraussetzungen erfüllt sind:55
+a.56 Die Deckung besteht aus verpfändeten oder mindestens gleichwertig sichergestellten Bareinlagen, an einer anerkannten Börse oder an einem repräsentativen Markt gehandelten Effekten und Rohstoffen.
+b.57 Sowohl die Deckung als auch die Effekten- oder Rohstoffposition werden
 täglich neu zu Marktkursen bewertet.
 c.
 
 Allfällige Über- und Unterdeckungen gegenüber der ursprünglich vereinbarten Sicherstellung werden durch tägliche Margenausgleichszahlungen oder
 Veränderungen der Hinterlagen bereinigt. Bei Nichterfüllung der Nachschusspflicht werden die Geschäfte im Rahmen des bei Optionen- und Futures-Börsen üblichen Zeitraumes liquidiert.
 
-Art. 12h57
+Art. 12h58
 
 Berechnung der Nettoposition
 
@@ -1203,12 +1213,12 @@ nicht erfüllte Kassa- und Terminkäufe
 nicht erfüllte Kassa- und Terminverkäufe
 (inkl. Financial Futures und Swaps)
 
-52
 53
 54
 55
 56
 57
+58
 
 18
 
@@ -1253,7 +1263,7 @@ Betrag ist von der Nettoposition abzuziehen.
 3 Bei Positionen ausserhalb des Handelsbuches (Art. 14 Bst. e) ist der physische
 
 Bestand zum Buchwert zu berücksichtigen.
-Art. 12i58
+Art. 12i59
 
 Risikogewichtung von Nettopositionen ausserhalb
 des Handelsbuches und im Handelsbuch nach Artikel 12l Absatz 2
@@ -1292,7 +1302,7 @@ Schweiz nicht zum öffentlichen Vertrieb zugelassen sind oder deren Reglement ke
 
 3.1 nicht zu konsolidierende Beteiligungen ohne Beteiligungen im Bank- und
 Finanzbereich;
-58
+59
 
 Eingefügt durch Ziff. I der V vom 12. Dez. 1994 (AS 1995 253). Fassung gemäss Ziff. I
 der V vom 8. Dez. 1997 (AS 1998 16).
@@ -1306,7 +1316,7 @@ Kredit
 3.2 Aktien und andere Beteiligungstitel in den Finanzanlagen, sofern sie allein
 oder zusammen mit den unter den Beteiligungen bilanzierten Titeln oder den
 Titeln im Handelsbuch (Art. 14 Bst. e) eine qualifizierte Beteiligung im Sinne von Artikel 3 Absatz 2 Buchstabe cbis des Gesetzes darstellen.
-Art. 12k59
+Art. 12k60
 
 Eigene Titel und qualifizierte Beteiligungen im Handelsbuch
 
@@ -1329,7 +1339,7 @@ Nettopositionen in Aktien und anderen Beteiligungstiteln im Handelsbuch
 mit den unter den Finanzanlagen oder unter den Beteiligungen bilanzierten Titeln
 eine qualifizierte Beteiligung im Sinne von Artikel 3 Absatz 2 Buchstabe cbis des
 Gesetzes darstellen.
-Art. 12l60
+Art. 12l61
 
 Marktrisikopositionen
 
@@ -1343,7 +1353,7 @@ Standardverfahren oder nach dem Modellverfahren.
 gungstitel im Handelsbuch (Art. 14 Bst. e) nach den Artikeln 12a–12k berechnen,
 wenn die in den Richtlinien der Bankenkommission festgelegten Grenzwerte nicht
 überschritten werden («De-Minimis-Regel»).
-Art. 12m61
+Art. 12m62
 
 Marktrisiko-Standardverfahren für Zinsinstrumente
 und Beteiligungstitel im Handelsbuch
@@ -1362,9 +1372,9 @@ pro Emittent mit den folgenden Sätzen:
 Zinsinstrumente von Emittenten nach Artikel 12a Absatz 1 Ziffern 1.2 und
 1.3;
 
-59
 60
 61
+62
 
 20
 
@@ -1403,7 +1413,7 @@ Aktienindexkontrakte 2 Prozent.
 5 Die erforderlichen Eigenmittel für das allgemeine Marktrisiko von Beteiligungsti-
 
 teln entsprechen 8 Prozent der Nettoposition pro nationalen Markt oder pro einheitlichen Währungsraum.
-Art. 12n62
+Art. 12n63
 
 Marktrisiko-Standardverfahren für Devisen, Gold und Rohstoffe
 
@@ -1418,7 +1428,7 @@ position.
 
 20 Prozent der Nettoposition pro Rohstoff-Gruppe und 3 Prozent der Bruttoposition
 pro Rohstoff-Gruppe (Summe der absoluten Werte der Long- und der Shortpositionen).
-Art. 12o63
+Art. 12o64
 
 Marktrisiko-Modellverfahren
 
@@ -1431,8 +1441,8 @@ ren der folgenden Beträge: dem Value-at-Risk des Vortages einerseits oder dem
 Durchschnitt der täglichen Value-at-Risk der vorangegangenen sechzig Handelstage
 multipliziert mit dem von der Bankenkommission festgelegten institutsspezifischen
 Multiplikationsfaktor andererseits. Der Multiplikationsfaktor beträgt mindestens drei
-62
 63
+64
 
 Eingefügt durch Ziff. I der V vom 8. Dez. 1997 (AS 1998 16).
 Eingefügt durch Ziff. I der V vom 8. Dez. 1997 (AS 1998 16).
@@ -1445,24 +1455,24 @@ Kredit
 
 und hängt von der Erfüllung der Mindestanforderungen und der Prognosegenauigkeit
 des institutsspezifischen Risikoaggregationsmodells ab.
-Art. 12p64
+Art. 12p65
 
 Richtlinien der Bankenkommission
 
 Bei der Bestimmung der erforderlichen Eigenmittel zur Unterlegung von Marktrisiken nach dem Standard- und dem Modellverfahren sowie der konsolidierten erforderlichen Eigenmittel sind die Richtlinien der Bankenkommission zu befolgen.
-Art. 1365
+Art. 1366
 
 Abzüge von den erforderlichen Eigenmitteln
 
 Die Summe der erforderlichen eigenen Mittel vermindert sich:
-a.66 bei allen Banken um 6 Prozent der in den Passiven bilanzierten Wertberichtigungen und Rückstellungen, abzüglich der nach Artikel 11b Absatz 1 Buchstabe b angerechneten stillen Reserven und abzüglich der bei der Berechnung
+a.67 bei allen Banken um 6 Prozent der in den Passiven bilanzierten Wertberichtigungen und Rückstellungen, abzüglich der nach Artikel 11b Absatz 1 Buchstabe b angerechneten stillen Reserven und abzüglich der bei der Berechnung
 der Nettoposition nach Artikel 12h Absatz 2 einbezogenen passivierten
 Wertberichtigungen, zur Abdeckung von Positionen, für welche eigene Mittel verlangt werden;
 b.
 
 bei den Kantonalbanken, für deren sämtliche nicht nachrangige Verbindlichkeiten der Kanton haftet, um höchstens weitere 12,5 Prozent der erforderlichen eigenen Mittel, soweit diesen nicht nach Artikel 11b Absatz 2 Buchstabe b angerechnete nachrangige Verbindlichkeiten gegenüberstehen.
 
-Art. 13a67
+Art. 13a68
 
 Eigenmittel-Konsolidierung
 
@@ -1482,10 +1492,10 @@ gesamthaft im Verhältnis zur Bank oder aufgrund ihrer eigenen Grösse und
 Geschäftstätigkeit für die Einhaltung der Eigenmittelvorschriften unwesentlich, kann
 mit Zustimmung der Revisionsstelle auf ihren Einbezug in die Konsolidierung
 beziehungsweise auf die Erstellung einer konsolidierten Eigenmittel-Berechnung
-64
 65
 66
 67
+68
 
 22
 
@@ -1528,13 +1538,13 @@ die übrigen Aktionäre oder Gesellschafter im Umfang ihrer Quote zum Beistand v
 
 Banken von der Erfüllung der Eigenmittelvorschriften auf Einzelbasis ganz oder
 teilweise befreien, namentlich sofern bei einer zentralen Organisation die Voraussetzungen nach Artikel 4 Absatz 3 erfüllt sind.
-Art. 13b68
+Art. 13b69
 
 Eigenmittelausweis
 
 1 Der Eigenmittelausweis ist nach einem von der Bankenkommission festgelegten
 
-Formular jeweils innert zwei Monaten wie folgt zu erstellen und der Schweizerischen Nationalbank einzureichen:69
+Formular jeweils innert zwei Monaten wie folgt zu erstellen und der Schweizerischen Nationalbank einzureichen:70
 a.
 
 auf Einzelbasis vierteljährlich;
@@ -1547,8 +1557,8 @@ auf konsolidierter Basis halbjährlich.
 
 Eigenmittelanforderungen nicht erfüllt.
 
-68
 69
+70
 
 Eingefügt durch Ziff. I der V vom 12. Dez. 1994, in Kraft seit 1. Febr. 1995
 (AS 1995 253).
@@ -1564,26 +1574,25 @@ Kredit
 
 Buchstabe c zusätzlich eine Berechnung der nach den geltenden Mindeststandards
 des Basler Ausschusses für Bankenaufsicht auf konsolidierter Basis anrechenbaren
-und erforderlichen eigenen Mittel verlangen.70
-Art. 1471
+und erforderlichen eigenen Mittel verlangen.71
+Art. 1472
 
 Begriffe
 
 In den Artikeln 12–13b gelten als:
-a.72 OECD-Länder:
+a.73 OECD-Länder:
 1. Länder, die Vollmitglieder der Organisation für wirtschaftliche Zusammenarbeit und Entwicklung sind;
 2. Länder, die mit dem Internationalen Währungsfonds in Verbindung mit
 dessen Allgemeinen Kreditvereinbarungen besondere Kreditvereinbarungen abgeschlossen haben;
-unter Ausschluss der Länder, welche ihre externen Schulden in den vorangegangenen fünf Jahren umgeschuldet haben, sowie derjenigen Länder, deren
-Rating für langfristige Verbindlichkeiten in Fremdwährungen nach einer von
-der Bankenkommission anerkannten Rating-Agentur tiefer als «InvestmentGrade» ist oder die über kein Rating verfügen und deren Verfallsrendite und
-Restlaufzeit nicht mit jenen von langfristigen Verbindlichkeiten mit einem
-Investment-Grade-Rating vergleichbar sind;
+unter Ausschluss der Länder, welche ihre externen Schulden in den vorangegangenen fünf Jahren umgeschuldet haben, sowie derjenigen Länder,
+deren Rating für langfristige Verbindlichkeiten in Fremdwährungen nach
+einer von der Bankenkommission anerkannten Rating-Agentur tiefer als
+«Investment-Grade» ist oder die über kein Rating verfügen und deren Verfallsrendite und Restlaufzeit nicht mit jenen von langfristigen Verbindlichkeiten mit einem Investment-Grade-Rating vergleichbar sind;
 b.
 
-70
 71
 72
+73
 
 24
 
@@ -1625,7 +1634,7 @@ repräsentativer Markt:
 ein organisierter Markt mit regelmässiger Kurspublikation, an welchem mindestens drei voneinander unabhängige Market-Maker normalerweise täglich
 Kurse stellen.
 
-e.73 Handelsbuch:
+e.74 Handelsbuch:
 Das Handelsbuch besteht aus Positionen, bei denen sämtliche der folgenden
 Bedingungen erfüllt sind:
 1. Die Positionen werden aktiv bewirtschaftet und von der Bank mit der
@@ -1634,7 +1643,7 @@ Absicht gehalten, von Marktpreisschwankungen zu profitieren,
 3. die Positionsrisiken können an einer anerkannten Börse oder an einem
 repräsentativen Markt gehandelt werden,
 4. die Positionen werden täglich zu Marktpreisen bewertet;
-f.74 qualifizierte Zinsinstrumente:
+f.75 qualifizierte Zinsinstrumente:
 Zinsinstrumente, die eines der folgenden Kriterien erfüllen:
 1. Investment-Grade-Rating oder höher von mindestens zwei von der Bankenkommission anerkannten Rating-Agenturen, oder
 2. Investment-Grade-Rating oder höher von einer von der Bankenkommission anerkannten Rating-Agentur, ohne dass ein tieferes Rating einer
@@ -1643,16 +1652,16 @@ von der Bankenkommission anerkannten Rating-Agentur vorliegt, oder
 mit jenen von Titeln mit einem Investment-Grade-Rating vergleichbar
 sind, und Handel eines Titels dieses Emittenten an einer anerkannten
 Börse oder an einem repräsentativen Markt nach Artikel 14 Buchstabe d;
-g.75 High Yield – Zinsinstrumente:
+g.76 High Yield – Zinsinstrumente:
 Zinsinstrumente, die eines der folgenden Kriterien erfüllen:
 1. Rating wie «Caa», «CCC» oder tiefer für langfristige Zinsinstrumente
 beziehungsweise ein entsprechendes Rating für kurzfristige Zinsinstrumente von einer von der Bankenkommission anerkannten RatingAgentur, oder
 2. ohne Rating, aber mit einer Verfallsrendite und einer Restlaufzeit, die
 mit jenen von Titeln mit einem Rating wie «Caa», «CCC» oder tiefer
 für langfristige beziehungsweise einem entsprechenden Rating für kurzfristige Zinsinstrumente vergleichbar sind;
-73
 74
 75
+76
 
 Eingefügt durch Ziff. I der V vom 8. Dez. 1997 (AS 1998 16).
 Eingefügt durch Ziff. I der V vom 8. Dez. 1997 (AS 1998 16).
@@ -1664,12 +1673,12 @@ Eingefügt durch Ziff. I der V vom 8. Dez. 1997 (AS 1998 16).
 
 Kredit
 
-h.76 Diversifizierte und liquide Aktienportfolios:
+h.77 Diversifizierte und liquide Aktienportfolios:
 Ein Portfolio gilt als diversifiziert und liquide, wenn:
 1. keine Position in Titeln eines einzelnen Emittenten 5 Prozent des
 gesamten Portfolios übersteigt, und
 2. die Aktien börsenkotiert sind.
-Art. 14a77
+Art. 14a78
 Artikel 4 Absatz 2bis des Gesetzes ist nicht anwendbar, wenn:
 a.
 
@@ -1689,7 +1698,7 @@ ist.
 Art. 15
 Als greifbare Mittel im Sinne von Artikel 4 des Gesetzes gelten Kasse, Giro- und
 Postscheckguthaben.
-Art. 1678
+Art. 1679
 1 Als leicht verwertbare Aktiven im sinne von Artikel 4 des Gesetzes gelten zum
 
 Buchwert:
@@ -1708,12 +1717,12 @@ c.
 Wertpapiere, die im Land einer ausländischen Zweigniederlassung bei der
 Zentralbank diskontfähig oder verpfändbar sind;
 
-d.79 Obligationen, Reskriptionen und andere Schuldverschreibungen ausländischer Staaten und übriger öffentlich-rechtlicher Körperschaften, wenn sie an
+d.80 Obligationen, Reskriptionen und andere Schuldverschreibungen ausländischer Staaten und übriger öffentlich-rechtlicher Körperschaften, wenn sie an
 einem repräsentativen Markt gehandelt werden;
 
-76
 77
 78
+79
 
 26
 
@@ -1757,7 +1766,7 @@ in die Schweiz gesichert ist.
 3 Verpfändete leicht verwertbare Aktiven müssen abgezogen werden, soweit sie ein-
 
 schliesslich der Deckungsmarge für bestehende Verpflichtungen haften.
-Art. 16a80
+Art. 16a81
 Als zu verrechnende leicht verwertbare Aktiven gelten, wenn sie innerhalb eines
 Monats fällig werden:
 a.
@@ -1778,12 +1787,12 @@ d.
 
 unter den sonstigen Aktiven bilanzierte Guthaben.
 
-Art. 1781
+Art. 1782
 Als kurzfristige Verbindlichkeiten im Sinne von Artikel 4 des Gesetzes gelten:
 
-79
 80
 81
+82
 
 a.
 
@@ -1812,7 +1821,7 @@ Kredit
 15 Prozent der Einlagen auf Spar-, Depositen- und Einlageheften und
 -konten sowie ähnlichen Konten mit Rückzugsbeschränkung (ohne gebundene Vorsorgegelder).
 
-Art. 17a82
+Art. 17a83
 1 Als
 
 zu verrechnende kurzfristige Verbindlichkeiten gelten, wenn sie innerhalb
@@ -1846,7 +1855,7 @@ unter den sonstigen Passiven bilanzierte Verbindlichkeiten.
 
 Verbindlichkeiten (Art. 16 Abs. 3) dürfen vorweg abgezogen werden und fallen nicht
 in die Verrechnung.
-Art. 1883
+Art. 1884
 1 Die greifbaren Mittel müssen zusammen mit den leicht verwertbaren Aktiven stän-
 
 dig mindestens 33 Prozent der kurzfristigen Verbindlichkeiten betragen.
@@ -1861,8 +1870,8 @@ werden als Einheit behandelt.
 
 Artikel 12 Absatz 2 zu sorgen.
 
-82
 83
+84
 
 28
 
@@ -1875,10 +1884,10 @@ Banken und Sparkassen – V
 
 952.02
 
-Art. 1984
+Art. 1985
 1 Die greifbaren Mittel in Schweizerfranken müssen im Monatsdurchschnitt (je vom
 
-20. eines Monats bis zum 19. des Folgemonats) mindestens einen Prozentsatz85 folgender auf Schweizerfranken lautender Verbindlichkeiten betragen:
+20. eines Monats bis zum 19. des Folgemonats) mindestens einen Prozentsatz86 folgender auf Schweizerfranken lautender Verbindlichkeiten betragen:
 a.
 
 der Bankenkreditoren (ohne Edelmetallverpflichtungen), die auf Sicht lauten
@@ -1904,27 +1913,26 @@ sendwerte vor der Unterlegungsperiode.
 4 Die Bankenkommission zieht die Nationalbank zur Überwachung der Liquidität
 
 nach Absatz 1 bei.
-Art. 2086
+Art. 2087
 Die Banken haben die folgenden Liquiditätsausweise nach den Formularen im
 Anhang 1 zu erstellen:
 a.
 
-monatlich87 für die Kassenliquidität (Art. 19);
+monatlich88 für die Kassenliquidität (Art. 19);
 
 b.
 
-vierteljährlich88 für die Gesamtliquidität (Art. 18).
+vierteljährlich89 für die Gesamtliquidität (Art. 18).
 
-6.89 90 Risikoverteilung
+6.90 91 Risikoverteilung
 Art. 21
 
 Meldung von Klumpenrisiken
 
 1 Ein Klumpenrisiko liegt vor, wenn die nach Artikel 21d berechnete Risikoposition
 
-gegenüber einer Gegenpartei 10 Prozent der nach den Artikeln 11–11d anrechenbaren eigenen Mittel der Bank erreicht oder überschreitet.91
+gegenüber einer Gegenpartei 10 Prozent der nach den Artikeln 11–11d anrechenbaren eigenen Mittel der Bank erreicht oder überschreitet.92
 
-84
 85
 86
 87
@@ -1932,6 +1940,7 @@ gegenüber einer Gegenpartei 10 Prozent der nach den Artikeln 11–11d anrechenb
 89
 90
 91
+92
 
 Fassung gemäss Ziff. I der V vom 25. Nov. 1987, in Kraft seit 1. Jan. 1988
 (AS 1988 106).
@@ -1976,7 +1985,7 @@ Obergrenze für Klumpenrisiken
 
 1 Eine Risikoposition darf 25 Prozent der anrechenbaren eigenen Mittel der Bank
 
-nach den Artikeln 11–11d nicht überschreiten.92
+nach den Artikeln 11–11d nicht überschreiten.93
 2 Wenn
 
 die Bank einem Bank- oder Finanzkonzern angehört, welcher einer als
@@ -2001,7 +2010,7 @@ hängiger Gegenparteien oder einer Verbindung der Bank mit anderen Unternehmunge
 werden, wenn und soweit die Überschreitung vollständig durch freie anrechenbare
 eigene Mittel gedeckt ist. Eine derartige Beanspruchung freier anrechenbarer eigener
 Mittel ist im Eigenmittelausweis nach Artikel 13b aufzuführen.
-92
+93
 
 30
 
@@ -2017,7 +2026,7 @@ Obergrenze für die Gesamtheit der Klumpenrisiken
 
 1 Die Gesamtheit der Klumpenrisiken nach Artikel 21 darf 800 Prozent der anre-
 
-chenbaren eigenen Mittel der Bank nach den Artikeln 11–11d nicht überschreiten.93
+chenbaren eigenen Mittel der Bank nach den Artikeln 11–11d nicht überschreiten.94
 2 Folgende Positionen müssen nicht in die Berechnung nach Absatz 1 einbezogen
 
 werden:
@@ -2075,7 +2084,7 @@ als verbundene Gegenparteien betrachtet, wenn die öffentlichrechtliche Körpers
 für die Verbindlichkeiten der Unternehmung nicht haftet oder wenn es sich um eine
 Bank mit Hauptsitz in einem OECD-Land handelt.
 
-93
+94
 
 Fassung gemäss Ziff. I der V vom 8. Dez. 1997 (AS 1998 16).
 
@@ -2112,7 +2121,7 @@ die nach Artikel 21k berechneten Netto-Longpositionen in Effekten.
 2 Beteiligungs- und nachrangige Schuldtitel, die vom Kernkapital oder vom Total der
 
 eigenen Mittel abgezogen oder mit 1250 Prozent gewichtet sind (Art. 11a Abs. 3
-Bst. a, 11d und 12k Abs. 1), werden nicht in die Risikoposition einbezogen.94
+Bst. a, 11d und 12k Abs. 1), werden nicht in die Risikoposition einbezogen.95
 3 Jede Verpflichtung einer Gegenpartei gegenüber der Bank muss in Höhe der vom
 
 zuständigen Organ bewilligten und ohne weiteren Kreditentscheid benutzbaren
@@ -2144,7 +2153,7 @@ Deckung entsprechende Risikogewichtungssatz nach Artikel 12a Absatz 1 anzuwenden
 2 Wenn eine Position durch Schuldtitel von Dritten beziehungsweise Treuhandanla-
 
 gen bei Dritten gedeckt oder durch diese garantiert ist, muss die Bank den gedeckten
-Teil in die Risikoposition derjenigen Partei einbeziehen, auf die beim Kreditent94
+Teil in die Risikoposition derjenigen Partei einbeziehen, auf die beim Kreditent95
 
 32
 
@@ -2234,11 +2243,11 @@ tenten mit gleicher Risikogewichtung inner- und ausserhalb des Handelsbuches
 (Art. 14 Bst. e) berechnet sich nach Artikel 12h und ist nach den Artikeln 12i Absatz
 2 und 12k Absatz 2 zu gewichten. Für nicht zu konsolidierende Beteiligungen nach
 Artikel 12i Absatz 2 Ziffer 3.1 gilt in Abweichung davon ein Risikogewichtungssatz
-von 1662/3 Prozent.95
+von 1662/3 Prozent.96
 2 Bei der Berechnung der Nettoposition nach Artikel 12h können die festen Über-
 
 nahmezusagen aus Emissionen, abzüglich abgegebene Unterbeteiligungen und
-abzüglich feste Zeichnungen, sofern sie das Preisrisiko der Bank beseitigen, mit folgenden Kreditumrechnungsfaktoren multipliziert werden:96
+abzüglich feste Zeichnungen, sofern sie das Preisrisiko der Bank beseitigen, mit folgenden Kreditumrechnungsfaktoren multipliziert werden:97
 a.
 
 0,05 ab und mit dem Tag, an dem die feste Übernahmezusage unwiderruflich
@@ -2280,8 +2289,8 @@ Eigenmittelanforderungen auf konsolidierter Ebene einzuhalten. Die Meldung nach
 Artikel 21 Absatz 2 muss auf konsolidierter Basis halbjährlich innert zwei Monaten
 erfolgen.
 
-95
 96
+97
 
 34
 
@@ -2331,7 +2340,7 @@ f.
 
 Obergrenzen für die von einer Bank gehaltenen Liegenschaften vorschreiben.
 
-7.97 Jahresrechnungen
+7.98 Jahresrechnungen
 Art. 23
 
 Inhalt
@@ -2358,7 +2367,7 @@ erstellen.
 
 zernrechnungslegung erstellt.
 
-97
+98
 
 Fassung gemäss Ziff. I der V vom 12. Dezember 1994, in Kraft seit 1. Febr. 1995
 (AS 1995 253).
@@ -2498,9 +2507,6 @@ Gliederung der Bilanz
 1 Im Einzelabschluss ist die Bilanz mindestens wie folgt zu gliedern:
 
 1
-
-Aktiven
-
 1.1
 1.2
 1.3
@@ -2517,6 +2523,7 @@ Aktiven
 1.13.1
 1.13.2
 
+Aktiven
 Flüssige Mittel
 Forderungen aus Geldmarktpapieren
 Forderungen gegenüber Banken
@@ -2553,12 +2560,12 @@ Passiven
 2.7
 2.8
 2.9
-2.1098
+2.1099
 2.11
 2.12
 2.13
 2.14
-2.1599
+2.15100
 2.16
 2.17
 
@@ -2619,8 +2626,8 @@ zusätzlich auszuweisen. Positionen ohne Saldo können weggelassen werden. Unwes
 können wahlweise in der entsprechenden Position auf der Aktivseite direkt verrechnet oder auf der Passivseite unter der Position Wertberichtigungen und Rückstellungen nach Absatz 1 Ziffer 2.9 ausgewiesen werden. Die gewählte Methode ist stetig
 anzuwenden und unter den Bewertungsgrundsätzen im Anhang anzugeben. Die
 direkt verrechneten Wertberichtigungen sind ebenfalls im Anhang auszuweisen.
-98
 99
+100
 
 38
 
@@ -3058,7 +3065,7 @@ und Aufwänden sowie zu wesentlichen Auflösungen von stillen Reserven, Reserven
 
 5.6
 
-Aufwertungen im Anlagevermögen bis höchstens zum Anschaffungswert (Artikel 665–665a des Obligationenrechts100); die Aufwertungen
+Aufwertungen im Anlagevermögen bis höchstens zum Anschaffungswert (Artikel 665–665a des Obligationenrechts101); die Aufwertungen
 sind zu begründen;
 
 5.7
@@ -3103,7 +3110,7 @@ Falle einer Mehrheitsbeteiligung oder einer Beherrschung auf andere Weise könne
 sie vollkonsolidiert werden. In beiden Fällen sind wesentliche Einflüsse auf einzelne
 Positionen der Jahresrechnung im Anhang aufzuzeigen.
 
-100
+101
 
 44
 
@@ -3260,9 +3267,9 @@ sind die Richtlinien der Bankenkommission zu befolgen.
 2 Die
 
 Bankenkommission kann in ihren Richtlinien eine von den vorstehenden
-Bestimmungen abweichende Rechnungslegung zulassen, wenn diese nach anerkannten internationalen Standards erfolgt, welche eine mindestens gleichwertige Information des Publikums gewährleisten.101
+Bestimmungen abweichende Rechnungslegung zulassen, wenn diese nach anerkannten internationalen Standards erfolgt, welche eine mindestens gleichwertige Information des Publikums gewährleisten.102
 
-8.102 ...
+8.103 ...
 Art. 29
 
 9. Besondere Bestimmungen für Genossenschaftsbanken
@@ -3272,12 +3279,12 @@ Absatz 1 des Gesetzes bestimmten Frist zurückbezahlt werden, wenn gleichzeitig 
 mindestens denselben Betrag andere Anteilscheine gezeichnet und voll einbezahlt
 werden.
 
-10.103 ...
+10.104 ...
 Art. 31–32
 
-101
 102
 103
+104
 
 Eingefügt durch Ziff. I der V vom 8. Dez. 1997 (AS 1998 16).
 Aufgehoben durch Ziff. I der V vom 12. Dez. 1994 (AS 1995 253).
@@ -3310,22 +3317,22 @@ dafür zu sorgen, dass gegenüber ihrem Schuldner keine höheren Forderungen
 begründet werden, als sie ihm gegenüber selber hat.
 
 12. Revisionsstellen und Revisionsverfahren
-Art. 34104
+Art. 34105
 Art. 35
 1 Als Revisionsstellen nach Artikel 20 des Gesetzes können nur anerkannt werden:
 
-a.105 Revisionsverbände, denen wenigstens zwölf Banken angeschlossen sind, und
+a.106 Revisionsverbände, denen wenigstens zwölf Banken angeschlossen sind, und
 die sich über eigene Mittel oder ein im Sinne von Artikel 870 Absatz 1 des
-Obligationenrechts106 durch besondere Urkunden ihrer Mitglieder verbrieftes, bedingungsloses Garantiekapital von wenigstens 1 Million Franken ausweisen oder eine Kaution von 1 Million Franken leisten; sie müssen über ein
+Obligationenrechts107 durch besondere Urkunden ihrer Mitglieder verbrieftes, bedingungsloses Garantiekapital von wenigstens 1 Million Franken ausweisen oder eine Kaution von 1 Million Franken leisten; sie müssen über ein
 organisatorisch selbständiges Inspektorat verfügen;
-b.107 Treuhand- und Revisionsgesellschaften in Form juristischer Personen, welche ein einbezahltes Grund- oder Stammkapital von wenigstens 1 Million
-Franken ausweisen; Gesellschaften mit beschränkter Haftung müssen überdies wenigstens vier Gesellschafter zählen.108
+b.108 Treuhand- und Revisionsgesellschaften in Form juristischer Personen, welche ein einbezahltes Grund- oder Stammkapital von wenigstens 1 Million
+Franken ausweisen; Gesellschaften mit beschränkter Haftung müssen überdies wenigstens vier Gesellschafter zählen.109
 
-104
 105
 106
 107
 108
+109
 
 48
 
@@ -3348,10 +3355,10 @@ a.
 Die Organisation ihres Betriebes muss die sachgemässe und dauernde Erfüllung der Revisionsaufträge gewährleisten; sie ist in den Statuten bzw. dem
 Gesellschaftsvertrag oder in einem Reglement genau zu umschreiben.
 
-b.109 Die Mitglieder der Geschäftsführung müssen einen guten Ruf besitzen und
+b.110 Die Mitglieder der Geschäftsführung müssen einen guten Ruf besitzen und
 mehrheitlich über gründliche Kenntnisse im Revisions-, Bank-, Finanz- oder
 Rechtswesen verfügen.
-c.110 Die leitenden Revisoren müssen einen guten Ruf besitzen und sich durch ein
+c.111 Die leitenden Revisoren müssen einen guten Ruf besitzen und sich durch ein
 eidgenössisches Bücherexpertendiplom, ein gleichwertiges ausländisches
 Diplom oder auf andere Weise über eine gründliche Kenntnis des Bankgeschäfts und der Bankrevision ausweisen.
 d.
@@ -3366,7 +3373,7 @@ Die Revisionsstelle muss nachweisen, dass sie Revisionsaufträge von mindestens 
 300 Millionen Franken aufweisen, erhalten wird. Die Bankenkommission
 setzt für die Erfüllung dieser Bedingung eine angemessene Frist.
 
-f.111 Die Revisionsstelle muss über eine ihrer Geschäftstätigkeit angemessene
+f.112 Die Revisionsstelle muss über eine ihrer Geschäftstätigkeit angemessene
 Berufshaftpflichtversicherung verfügen.
 3 Über
 
@@ -3384,16 +3391,16 @@ Art. 36
 
 einer Treuhandgesellschaft oder des Inspektorates eines Revisionsverbandes müssen
 von der zu prüfenden Bank und den mit ihr verbundenen Gesellschaften unabhängig
-sein.112
-109
+sein.113
+110
 
 Fassung gemäss Ziff. I der V vom 12. Dezember 1994, in Kraft seit 1. Febr. 1995
 (AS 1995 253).
-110 Fassung gemäss Ziff. I der V vom 12. Dezember 1994, in Kraft seit 1. Febr. 1995
+111 Fassung gemäss Ziff. I der V vom 12. Dezember 1994, in Kraft seit 1. Febr. 1995
 (AS 1995 253).
-111 Eingefügt durch Ziff. I der V vom 12. Dez. 1994, in Kraft seit 1. Febr. 1995
+112 Eingefügt durch Ziff. I der V vom 12. Dez. 1994, in Kraft seit 1. Febr. 1995
 (AS 1995 253).
-112 Fassung gemäss Ziff. I der V vom 12. Dezember 1994, in Kraft seit 1. Febr. 1995
+113 Fassung gemäss Ziff. I der V vom 12. Dezember 1994, in Kraft seit 1. Febr. 1995
 (AS 1995 253).
 
 49
@@ -3402,7 +3409,7 @@ Fassung gemäss Ziff. I der V vom 12. Dezember 1994, in Kraft seit 1. Febr. 1995
 
 Kredit
 
-2 ...113
+2 ...114
 3 Die Revisionsstelle darf weder Verwaltungs- und Buchführungsaufträge der zu
 
 prüfenden Bank noch sonstige Aufgaben übernehmen, die mit dem Prüfungsauftrag
@@ -3410,7 +3417,7 @@ unvereinbar sind.
 4 Die aus den Aufträgen einer Bank und der mit ihr verbundenen Unternehmungen
 
 unter normalen Verhältnissen zu erwartenden jährlichen Honorareinnahmen dürfen
-nicht mehr als 10 Prozent der gesamten jährlichen Honorareinnahmen der Revisionsstelle ausmachen; die Bankenkommission kann Ausnahmen bewilligen.114
+nicht mehr als 10 Prozent der gesamten jährlichen Honorareinnahmen der Revisionsstelle ausmachen; die Bankenkommission kann Ausnahmen bewilligen.115
 Art. 37
 1 Dem schriftlichen Gesuch um die Anerkennung als Revisionsstelle sind alle Unter-
 
@@ -3450,8 +3457,8 @@ sionsstelle mit der Prüfung der Jahresrechnung zu beauftragen.
 
 Revisionsstelle bezeichnet oder eine neue Revisionsstelle beauftragt. Die Bankenkommission verweigert die Zustimmung, wenn die vorgesehene Revisionsstelle
 
-113
 114
+115
 
 50
 
@@ -3462,19 +3469,19 @@ Banken und Sparkassen – V
 
 952.02
 
-unter den gegebenen Verhältnissen nicht Gewähr für eine ordnungsgemässe Revision bietet.115
+unter den gegebenen Verhältnissen nicht Gewähr für eine ordnungsgemässe Revision bietet.116
 3 Beabsichtigt die Bank, ihre Revisionsstelle zu wechseln, so hat sie die Gründe der
 
-Bankenkommission mitzuteilen.116
+Bankenkommission mitzuteilen.117
 4 Nimmt eine Revisionsstelle die Revision einer Bank nicht ordnungsgemäss vor, so
 
-kann die Bankenkommission von der Bank verlangen, dass sie zu Beginn des folgenden Rechnungsjahres eine andere Revisionsstelle mit der Prüfung ihrer Jahresrechnung beauftragt.117
+kann die Bankenkommission von der Bank verlangen, dass sie zu Beginn des folgenden Rechnungsjahres eine andere Revisionsstelle mit der Prüfung ihrer Jahresrechnung beauftragt.118
 5 Bei einem Wechsel der Revisionsstelle hat die Bank der neu gewählten Revisions-
 
-stelle den letzten Revisionsbericht zur Verfügung zu stellen.118
-Art. 40119
+stelle den letzten Revisionsbericht zur Verfügung zu stellen.119
+Art. 40120
 Die Revisionsstelle führt im Laufe des Rechnungsjahres unangemeldet Zwischenrevisionen durch.
-Art. 40a120
+Art. 40a121
 1 Die interne Revision der Bank unterbreitet der Revisionsstelle ihre Berichte und
 
 erteilt ihr alle Auskünfte, die diese zur Erfüllung der Prüfungspflicht benötigt.
@@ -3496,11 +3503,11 @@ Art. 42
 1 Gesuche um Änderung der Revisionskostentarife sind durch einen Berufsverband
 
 des Revisionsgewerbes schriftlich und begründet der Bankenkommission einzureichen. Anzustreben sind einheitliche Tarife für die ganze Schweiz, wobei für kleinere
-115
 116
 117
 118
 119
+120
 
 Fassung gemäss Ziff. I der V vom 14. Jan. 1976, in Kraft seit 1. April 1976 (AS 1976 91).
 Fassung gemäss Ziff. I der V vom 14. Jan. 1976, in Kraft seit 1. April 1976 (AS 1976 91).
@@ -3508,7 +3515,7 @@ Eingefügt durch Ziff. I der V vom 14. Jan. 1976, in Kraft seit 1. April 1976 (A
 Eingefügt durch Ziff. I der V vom 14. Jan. 1976, in Kraft seit 1. April 1976 (AS 1976 91).
 Fassung gemäss Art. 57 Ziff. 1 der Börsenverordnung vom 2. Dez. 1996, in Kraft seit
 1. Febr. 1997 (SR 954.11).
-120 Eingefügt durch Art. 57 Ziff. 1 der Börsenverordnung vom 2. Dez. 1996, in Kraft seit
+121 Eingefügt durch Art. 57 Ziff. 1 der Börsenverordnung vom 2. Dez. 1996, in Kraft seit
 1. Febr. 1997 (SR 954.11).
 
 51
@@ -3551,13 +3558,13 @@ a.
 
 Einhaltung der Voraussetzungen für die Bewilligung;
 
-b.121 Ordnungsmässigkeit
+b.122 Ordnungsmässigkeit
 
 der Jahres- und Konzernrechnung nach Form und
 
 Inhalt;
 
-121
+122
 
 52
 
@@ -3587,10 +3594,10 @@ f.
 
 Risiken aus festen Termingeschäften;
 
-g.122 Umfang und ordnungsgemässe Behandlung der Treuhandgeschäfte; Angemessenheit des Schutzes der Treugeber vor dem Risiko der Verrechnung
+g.123 Umfang und ordnungsgemässe Behandlung der Treuhandgeschäfte; Angemessenheit des Schutzes der Treugeber vor dem Risiko der Verrechnung
 ihrer Guthaben mit Forderungen des Empfängers des Treuhandgeschäftes
 gegen die Bank;
-h.123 Einhaltung der Risikoverteilungsvorschriften;
+h.124 Einhaltung der Risikoverteilungsvorschriften;
 i.
 
 Kredite, die den Anforderungen von Artikel 4ter des Gesetzes nicht entsprechen;
@@ -3599,7 +3606,7 @@ k.
 
 Einhaltung des Mindestverhältnisses zwischen eigenen Mitteln und Verbindlichkeiten;
 
-l.124 Einhaltung der Mindestliquidität: Verpflichtungen, welche die Grenze nach
+l.125 Einhaltung der Mindestliquidität: Verpflichtungen, welche die Grenze nach
 Artikel 18 Absatz 2 übersteigen, sowie deren Angemessenheit im Hinblick
 auf die Risikoverteilung bei den kurzfristigen Verbindlichkeiten; Angemessenheit der Liquiditätsvorsorge im Konzern (Art. 18 Abs. 3);
 m. Einhaltung der gesetzlichen und statutarischen Vorschriften über die Zuweisungen an Reserven;
@@ -3632,17 +3639,17 @@ Einhaltung der Bestimmungen von Artikel 8 des Gesetzes über die Kapitalausfuhr;
 
 s.
 
-...125
+...126
 
-122
 123
 124
+125
 
 Fassung gemäss Ziff. I der V vom 4. Dez. 1989 (AS 1989 2542).
 Fassung gemäss Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1996 (AS 1996 45).
 Fassung gemäss Ziff. I der V vom 25. Nov. 1987, in Kraft seit 1. Jan. 1988
 (AS 1988 106).
-125 Aufgehoben durch Ziff. I der V vom 30. Okt. 1996 (AS 1996 3094).
+126 Aufgehoben durch Ziff. I der V vom 30. Okt. 1996 (AS 1996 3094).
 
 53
 
@@ -3745,7 +3752,7 @@ bei Kollektiv- und Kommanditgesellschaften einem der unbeschränkt haftenden Ges
 
 Artikel 21 Absatz 3 des Gesetzes zu erstatten, so hat sie den letzten Revisionsbericht
 beizulegen.
-Art. 47a126
+Art. 47a127
 1 Die
 
 Bankenkommission verlangt im Wechsel die Einsendung der Revisionsberichte.
@@ -3756,7 +3763,7 @@ berichte einzufordern.
 Art. 48
 1 Bei Banken mit eigener Rechtspersönlichkeit ist der Revisionsbericht unter den
 
-Mitgliedern des Organs für die Oberleitung, Aufsicht und Kontrolle sowie gegebenenfalls der obligationenrechtlichen127 Kontrollstelle in Umlauf zu setzen oder für
+Mitgliedern des Organs für die Oberleitung, Aufsicht und Kontrolle sowie gegebenenfalls der obligationenrechtlichen128 Kontrollstelle in Umlauf zu setzen oder für
 diese Organe zur Einsicht aufzulegen. Jedes Mitglied dieser Organe hat die Einsichtnahme unterschriftlich zu bestätigen. Der Revisionsbericht ist in einer Sitzung
 des Organs für die Oberleitung, Aufsicht und Kontrolle unter Protokollaufnahme zu
 besprechen.
@@ -3769,8 +3776,8 @@ vor, so haben die Mitglieder der genannten Organe auch von diesem Bericht Kenntn
 3 Bei Kollektiv- und Kommanditgesellschaften darf ein Reingewinn aufgrund der
 
 Jahresrechnung erst verteilt werden, wenn alle unbeschränkt haftenden Gesellschafter vom Revisionsbericht über die vorhergehende Jahresrechnung Kenntnis genommen haben.
-126
 127
+128
 
 Eingefügt durch Ziff. I der V vom 14. Jan. 1976, in Kraft seit 1. April 1976 (AS 1976 91).
 SR 220
@@ -3794,7 +3801,7 @@ Revisionsstelle bezeichnen. In diesem Fall hat die Bank auf Verlangen einen Kost
 14. Eidgenössische Bankenkommission
 Art. 50
 
-Kommissionsmitglieder128
+Kommissionsmitglieder129
 
 1 Die
 
@@ -3804,33 +3811,33 @@ Amtsdauer der Mitglieder der Eidgenössischen Bankenkommission beträgt
 2 Der Präsident, die Vizepräsidenten und die übrigen Kommissionsmitglieder bezie-
 
 hen Entschädigungen, deren Höhe vom Bundesrat festgesetzt wird. Die Höhe der
-Entschädigungen trägt der Verantwortung und der Arbeitslast der Kommissionsmitglieder Rechnung. Daneben erhalten die Kommissionmitglieder Taggelder und Reiseentschädigungen nach der jeweils geltenden Verordnung.129
-Art. 50a130
+Entschädigungen trägt der Verantwortung und der Arbeitslast der Kommissionsmitglieder Rechnung. Daneben erhalten die Kommissionmitglieder Taggelder und Reiseentschädigungen nach der jeweils geltenden Verordnung.130
+Art. 50a131
 
-Kommissionspräsident131
+Kommissionspräsident132
 
 1 Der Präsident befasst sich mit den allgemeinen Fragen der Aufsicht. Er pflegt zu
 
 diesem Zweck die Beziehungen zu den Behörden des In- und Auslandes sowie zu
 den Gruppierungen der Banken, der Anlagefonds, der Börsen, der Effektenhändler
-und der Revisionsstellen.132
+und der Revisionsstellen.133
 2 Der
 
 Präsident leitet die Verhandlungen der Kommission und beaufsichtigt die
 Geschäftsführung des Sekretariates, ohne in der Regel in die Behandlung von Einzelfällen einzugreifen.
 Art. 51
 
-Personal des Sekretariats133
+Personal des Sekretariats134
 
 1 Der Bundesrat wählt nach Anhörung der Bankenkommission den Direktor und den
 
-stellvertretenden Direktor des Sekretariats der Bankenkommission.134
+stellvertretenden Direktor des Sekretariats der Bankenkommission.135
 
-128
 129
 130
 131
 132
+133
 
 Eingefügt durch Ziff. I der V vom 4. Okt. 1999 (AS 1999 2891).
 Fassung gemäss Ziff. I der V vom 4. Okt. 1999 (AS 1999 2891).
@@ -3838,8 +3845,8 @@ Eingefügt durch Ziff. I der V vom 14. Jan. 1976, in Kraft seit 1. April 1976 (A
 Eingefügt durch Ziff. I der V vom 4. Okt. 1999 (AS 1999 2891).
 Fassung gemäss Art. 57 Ziff. 1 der Börsenverordnung vom 2. Dez. 1996, in Kraft seit
 1. Febr. 1997 (SR 954.11).
-133 Eingefügt durch Ziff. I der V vom 4. Okt. 1999 (AS 1999 2891).
-134 Fassung gemäss Ziff. I der V vom 4. Okt. 1999 (AS 1999 2891).
+134 Eingefügt durch Ziff. I der V vom 4. Okt. 1999 (AS 1999 2891).
+135 Fassung gemäss Ziff. I der V vom 4. Okt. 1999 (AS 1999 2891).
 
 56
 
@@ -3850,7 +3857,7 @@ Banken und Sparkassen – V
 2 Die Bankenkommission stellt das übrige Personal des Sekretariats an. Sie ist für die
 
 Begründung und Auflösung des Dienstverhältnisses der Angestellten zuständig. Die
-Bankenkommission kann ihre Befugnisse an das Sekretariat delegieren.135
+Bankenkommission kann ihre Befugnisse an das Sekretariat delegieren.136
 3 Das Dienstverhältnis des Personals des Sekretariats richtet sich nach der Personal-
 
 gesetzgebung des Bundes.
@@ -3858,17 +3865,17 @@ gesetzgebung des Bundes.
 
 fiziertem Personal mit Einwilligung des Eidgenössischen Finanzdepartements für
 einzelne Personen von der Klassifizierung einer Stelle abweichen und die Beförderung sowie das Anfangsgehalt frei festlegen, soweit die Arbeitsmarktverhältnisse
-dies erfordern. In diesen Fällen kommt die Verordnung vom 9. Dezember 1996136
+dies erfordern. In diesen Fällen kommt die Verordnung vom 9. Dezember 1996137
 über den öffentlichrechtlichen Arbeitsvertrag in der allgemeinen Bundesverwaltung
-zur Anwendung.137
+zur Anwendung.138
 5 Die
 
 Bankenkommission untersteht nicht den plafonierten Personalbezügen des
-Bundes.138
+Bundes.139
 
-Art. 51a139
+Art. 51a140
 
-Aufgaben des Sekretariats140
+Aufgaben des Sekretariats141
 
 1 Das Sekretariat bereitet die Geschäfte der Kommission vor, stellt ihr Antrag und
 
@@ -3880,16 +3887,15 @@ Fällen an ihrer Stelle Verfügungen zu erlassen.
 
 Revisionsgesellschaften, den Fondsleitungen und Depotbanken sowie sonst Beteiligten direkt. Es führt das ganze Verwaltungsverfahren. Nötigenfalls führt es selbst
 Erhebungen bei Personen durch, denen das Bundesgesetz über die Banken und
-Sparkassen, das Börsengesetz vom 24. März 1995141 oder das Anlagefondsgesetzes
-vom 18. März 1994142 Pflichten auferlegt.143
-Art. 51b144
+Sparkassen, das Börsengesetz vom 24. März 1995142 oder das Anlagefondsgesetzes
+vom 18. März 1994143 Pflichten auferlegt.144
+Art. 51b145
 
-Zeugeneinvernahmen145
+Zeugeneinvernahmen146
 
 Zur Einvernahme von Zeugen im Verwaltungsverfahren sind die dafür geeigneten
 Beamten des Sekretariates und die Mitglieder der Bankenkommission ermächtigt.
 
-135
 136
 137
 138
@@ -3898,6 +3904,7 @@ Beamten des Sekretariates und die Mitglieder der Bankenkommission ermächtigt.
 141
 142
 143
+144
 
 Fassung gemäss Ziff. I der V vom 4. Okt. 1999 (AS 1999 2891).
 [AS 1997 3. AS 2001 2197 Anhang Ziff. I 9]
@@ -3909,13 +3916,13 @@ SR 954.1
 SR 951.31
 Fassung gemäss Art. 57 Ziff. 1 der Börsenverordnung vom 2. Dez. 1996, in Kraft seit
 1. Febr. 1997 (SR 954.11).
-144 Eingefügt durch Ziff. I der V vom 14. Jan. 1976, in Kraft seit 1. April 1976 (AS 1976 91).
-145 Eingefügt durch Ziff. I der V vom 4. Okt. 1999 (AS 1999 2891).
+145 Eingefügt durch Ziff. I der V vom 14. Jan. 1976, in Kraft seit 1. April 1976 (AS 1976 91).
+146 Eingefügt durch Ziff. I der V vom 4. Okt. 1999 (AS 1999 2891).
 
 57
 
 952.02
-Art. 52146
+Art. 52147
 
 Kredit
 
@@ -3927,18 +3934,18 @@ einen Jahresbericht. Der Bundesrat und das Eidgenössische Finanzdepartement
 können zusätzliche Spezialberichte verlangen.
 Art. 53
 
-Rechnungswesen147
+Rechnungswesen148
 
 1 Für das Rechnungswesen der Bankenkommission und ihres Sekretariats gelten die
 
 Erlasse über den Finanzhaushalt des Bundes.
 2 Die Bankenkommission kann in ihrem Budget einen Globalkredit nach Artikel 25
 
-Absatz 1 der Finanzhaushaltverordnung vom 11. Juni 1990148 einstellen. Diesem
-darf sie Sach- und Personalausgaben belasten.149
-Art. 54150
+Absatz 1 der Finanzhaushaltverordnung vom 11. Juni 1990149 einstellen. Diesem
+darf sie Sach- und Personalausgaben belasten.150
+Art. 54151
 
-Datenaustausch151
+Datenaustausch152
 
 1 Die Bankenkommission und die Schweizerische Nationalbank sind befugt, die von
 
@@ -3955,17 +3962,14 @@ Schweizerischen Nationalbank betreffen, dürfen nicht ausgetauscht werden.
 umfassender Informationsaustausch, welcher auch Daten im Sinne von
 Absatz 2 einschliesst, ist zulässig, sofern dies zur Bewältigung einer Krise des Finanzmarktes oder eines einzelnen Instituts erforderlich ist.
 
-15. Fälligkeitsaufschub und Stundung
-Art. 55
-Fälligkeitsaufschub und Stundung werden durch das Schweizerische Handelsamtsblatt und die kantonalen Amtsblätter der Kantone öffentlich bekanntgemacht, in
-denen sich Niederlassungen der Bank befinden oder bei Eröffnung des Verfahrens
-befunden haben.
+15.153 ...
+Art. 55–61
 
-146
 147
 148
 149
 150
+151
 
 Fassung gemäss Ziff. I der V vom 4. Okt. 1999 (AS 1999 2891).
 Eingefügt durch Ziff. I der V vom 4. Okt. 1999 (AS 1999 2891).
@@ -3974,73 +3978,15 @@ Eingefügt durch Ziff. I der V vom 4. Okt. 1999 (AS 1999 2891).
 Aufgehoben durch Art. 17 Abs. 2 der V vom 4. Dez. 1978 über die Gebühren für die
 Beaufsichtigung der Banken und Anlagefonds [AS 1978 1902]. Fassung gemäss Ziff. I der
 V vom 21. Okt. 1998, in Kraft seit 1. Dez. 1998 (AS 1998 2646).
-151 Eingefügt durch Ziff. I der V vom 4. Okt. 1999 (AS 1999 2891).
+152 Eingefügt durch Ziff. I der V vom 4. Okt. 1999 (AS 1999 2891).
+153 Aufgehoben durch Ziff. I der V vom 31. März 2004, mit Wirkung seit 1. Juli 2004
+(AS 2004 2777).
 
 58
 
 Banken und Sparkassen – V
 
 952.02
-
-Art. 56
-Das Stundungsgericht hat über die Bewilligung einer Stundung, die Bestellung des
-Kommissärs und die dabei zu treffenden Massnahmen die Bankenkommission und
-die Schweizerische Nationalbank anzuhören.
-Art. 57
-1 Die
-
-Entschädigung des Kommissärs wird vom Stundungsgericht in der Regel
-halbjährlich festgesetzt. Sie ist von der Bank sicherzustellen. Höhe und Form der
-Sicherstellung werden vom Stundungsgericht bei der Bewilligung der Stundung
-bestimmt.
-
-2 Der Kommissär ist befugt, Sachverständige beizuziehen und Personal entweder
-
-selbst anzustellen oder sich von der Bank zuteilen zu lassen.
-3 Der Kommissär ist befugt, im Dienst der Bank stehende Personen in ihrer Tätigkeit
-
-vorübergehend einzustellen oder endgültig zu entlassen.
-Art. 58
-1 Der Kommissär kann für die Anordnung von Auszahlungen nach Artikel 32 Ab-
-
-satz 2 des Gesetzes eine Weisung des Stundungsgerichtes einholen.
-2 Als kleine Gläubiger sind in der Regel Gläubiger mit Forderungen von weniger als
-
-fünftausend Franken zu betrachten.
-Art. 59
-Hat der Kommissär ein Gutachten über eine aussergerichtliche Sanierung oder einen
-Nachlassvertrag erstattet (Art. 33 des Gesetzes), so ist dieses während zwanzig
-Tagen beim Stundungsgericht und an sämtlichen Orten, in denen sich Niederlassungen der Bank befinden oder bei Eröffnung des Verfahrens befunden haben, zur
-Einsicht der Gesellschafter und Gläubiger aufzulegen. Ort und Zeit der Auflage sind
-öffentlich bekanntzugeben.
-Art. 60
-Eine Gläubigerversammlung gemäss den Artikeln 1 157ff. des Obligationenrechtes152 ist vom Kommissär oder von der Konkursverwaltung einzuberufen und zu leiten.
-Art. 61
-1 Die pfandgedeckten Forderungen der Pfandbriefzentralen sind vom Fälligkeitsauf-
-
-schub nach Artikel 25 des Gesetzes und von der Stundung nach Artikel 29 des
-Gesetzes ausgenommen; ferner können sie nicht gemäss Artikel 37 Absatz 7 des
-Gesetzes gestundet werden.
-
-152
-
-SR 220
-
-59
-
-952.02
-
-Kredit
-
-2 Die Bestimmungen der Artikel 42 und 43 des Bundesgesetzes vom 25. Juni 1930153
-
-über die Ausgabe von Pfandbriefen bleiben vorbehalten.
-3 Hat eine Pfandbriefzentrale eine Forderung ausserhalb des Konkursverfahrens gel-
-
-tend zu machen, so trifft der Bundesrat gemäss Artikel 42154 des Bundesgesetzes
-über die Ausgabe von Pfandbriefen Anordnungen, durch die den Forderungen der
-Zentrale ein dem Artikel 28 dieses Gesetzes sinngemäss entsprechendes Vorrecht
-eingeräumt wird.
 
 16. Übergangs- und Schlussbestimmungen
 Art. 62
@@ -4072,28 +4018,26 @@ der Verordnung geforderten eigenen Mittel verfügen.
 8 Die Bankenkommission kann die Fristen der Absätze 6 und 7 auf rechtzeitiges und
 begründetes Gesuch hin verlängern.
 
-153
-154
-
-60
-
-SR 211.423.4. Heute: die Art. 40 und 41 des Pfandbriefgesetzes.
-Heute: gemäss Art. 40 des Pfandbriefgesetzes.
-
-Banken und Sparkassen – V
-
-952.02
-
 Art. 63
 1 Diese Verordnung tritt am 1. Juli 1972 in Kraft.
-2 Mit dem Inkrafttreten wird die Vollziehungsverordnung vom 30. August 1961155
+2 Mit dem Inkrafttreten wird die Vollziehungsverordnung vom 30. August 1961154
 
 zum Bundesgesetz über die Banken und Sparkassen aufgehoben, vorbehältlich der
 Bestimmungen über das Konkurs- und Nachlassverfahren (Art. 49 Abs. 2 und
 Art. 50–54); diese bleiben bis zum Erlass bundesgerichtlicher Vorschriften gemäss
 den Artikeln 36 Absatz 5 und 37 Absatz 9 des Gesetzes in Kraft.
 
-Schlussbestimmungen der Änderung vom 23. August 1989156
+154
+
+SR 952.821
+
+59
+
+952.02
+
+Kredit
+
+Schlussbestimmungen der Änderung vom 23. August 1989155
 1 Unternehmen, die aufgrund dieser Verordnungsänderung neu dem Gesetz unter-
 
 stehen, haben sich innert sechs Monaten nach Inkrafttreten bei der Bankenkommission zu melden und innert drei Jahren nach Inkrafttreten den Anforderungen des
@@ -4117,7 +4061,7 @@ nicht bereit, so ordnet die Bankenkommission seine Liquidation an. Vorbehalten
 bleiben geeignete andere Massnahmen, wenn einzig das Gegenrechtserfordernis
 nicht erfüllt ist.
 
-Schlussbestimmungen der Änderung vom 4. Dezember 1989157
+Schlussbestimmungen der Änderung vom 4. Dezember 1989156
 1 Der Eigenmittelausweis, die Bilanz und der Revisionsbericht sind erstmals per
 
 31. Dezember 1989 nach dieser Verordnung zu erstellen.
@@ -4125,34 +4069,33 @@ Schlussbestimmungen der Änderung vom 4. Dezember 1989157
 
 nicht, hat sie ihre eigenen Mittel bis am 31. Dezember 1991 auf den geforderten
 Stand zu bringen. Bis zu diesem Zeitpunkt dürfen ihre nach bisherigem Recht angerechneten eigenen Mittel jedoch nicht unter den nach bisherigem Recht geforderten
-
-155
-156
-157
-
-SR 952.821
-AS 1989 1772
-AS 1989 2542
-
-61
-
-952.02
-
-Kredit
-
 Stand sinken. Die Bankenkommission kann die Frist zur Anpassung in besonderen
 Fällen verlängern.
 
-Schlussbestimmungen der Änderung vom 12. Dezember 1994158
+Schlussbestimmungen der Änderung vom 12. Dezember 1994157
 1 Bestehende
 
 Banken, deren Mindest- oder Kernkapital bei Inkrafttreten dieser
 Änderung nicht den in Artikel 4 genannten Betrag erreicht, dürfen ihre Tätigkeit fortsetzen. Ihre Eigenmittel dürfen jedoch nicht geringer werden, als sie laut Eigenmittelausweis per 31. Dezember 1994 waren.
 
+155
+156
+157
+
+60
+
+AS 1989 1772
+AS 1989 2542
+AS 1995 253
+
+Banken und Sparkassen – V
+
+952.02
+
 2 Die Bankenkommission kann verlangen, dass eine Kantonalbank bereits vor Ablauf
 
 der in Absatz 4 der Schlussbestimmungen der Gesetzesänderung vom 18. März
-1994159 festgelegten Frist durch eine bankengesetzliche Revisionsstelle im Sinne von
+1994158 festgelegten Frist durch eine bankengesetzliche Revisionsstelle im Sinne von
 Artikel 20 des Gesetzes revidiert wird, wenn sie feststellt, dass die interne Revision
 durch Personen ausgeübt wird, die nicht sachkundig oder von der Geschäftsleitung
 nicht unabhängig sind.
@@ -4184,19 +4127,6 @@ tralen Organisation angeschlossene Banken in der Rechtsform der Genossenschaft
 die Nachschusspflicht nach Artikel 11b Absatz 2 Buchstabe c im Umfang des
 gesamten Kernkapitals und zusätzlich nachrangige Darlehen nach Artikel 11b
 Absatz 2 Buchstabe a im Umfang der Hälfte des gesamten Kernkapitals anrechnen.
-
-158
-159
-
-62
-
-AS 1995 253
-AS 1995 246
-
-Banken und Sparkassen – V
-
-952.02
-
 Die Summe des ergänzenden Kapitals darf jedoch insgesamt 150 Prozent des Kernkapitals nicht übersteigen. Die Bankenkommission kann diese Frist verlängern.
 9 Die Jahresrechnungen sind erstmals per 31. Dezember 1996 nach dieser Verord-
 
@@ -4204,10 +4134,21 @@ nung zu erstellen. Eine Anwendung bereits auf die Jahresrechnung 1994 beziehungs
 10 Ein Zwischenabschluss nach den geänderten Vorschriften ist erstmals nach Vorliegen einer entsprechenden Jahresrechnung zu erstellen.
 11 Als eigene Mittel angerechnete stille Reserven können mit der Umstellung auf die
 neuen Rechnungslegungsvorschriften direkt entweder in die Reserven für allgemeine
+
+158
+
+AS 1995 246
+
+61
+
+952.02
+
+Kredit
+
 Bankrisiken nach Artikel 25 Absatz 1 Ziffer 2.10 oder in die Anderen Reserven nach
 Artikel 25 Absatz 1 Ziffer 2.15 umgebucht werden.
 
-Schlussbestimmungen der Änderung vom 29. November 1995160
+Schlussbestimmungen der Änderung vom 29. November 1995159
 1 Die geänderten Risikoverteilungsvorschriften müssen ab 1. Januar 1998 angewen-
 
 det werden.
@@ -4217,32 +4158,33 @@ det werden.
 die Umstellung gilt. In diesen Fällen ist eine Bank für den Zeitraum bis zum
 31. Dezember 1997 von der Pflicht zur Meldung der Klumpenrisiken nach den Artikeln 21 Absatz 2 und 21m befreit. Trotz Befreiung müssen aber die Obergrenzen
 nach den Artikeln 21a und 21b eingehalten werden.
-3 Solange eine Bank die bisherigen Risikoverteilungsvorschriften161 anwendet, darf
+3 Solange eine Bank die bisherigen Risikoverteilungsvorschriften160 anwendet, darf
+
 sie für die Risikoverteilung die anrechenbaren eigenen Mittel gemäss den vor dem
 1. Februar 1995 geltenden Vorschriften berechnen.
 4 Bis zum 31. Dezember 2000 müssen alle vor dem 1. Januar 1998 entstandenen
 
 Positionen auf die in den Artikeln 21a und 21b vorgesehenen Obergrenzen zurückgeführt werden. Die Bankenkommission kann diese Frist in besonderen Fällen verlängern.
 
-Schlussbestimmungen der Änderung vom 8. Dezember 1997162
+Schlussbestimmungen der Änderung vom 8. Dezember 1997161
 Die geänderten Eigenmittelvorschriften sind spätestens am 31. Dezember 1999
 anzuwenden. Die Bankenkommission kann diese Frist in besonderen Fällen verlängern.
 
+159
 160
 161
-162
+
+62
 
 AS 1996 45
 Siehe AS 1972 821
 AS 1998 16
 
-63
-
 952.02
 
-Kredit
+Banken und Sparkassen – V
 
-Anhang I163
+Anhang I162
 Bank
 Unterl.-Periode
 
@@ -4269,7 +4211,7 @@ c. Kreditoren auf Zeit, die innerhalb dreier Monate fällig werden
 d. 20 % der Einlagen auf Spar-, Depositen- und Einlageheften und -konten
 (ohne gebundene Vorsorgegelder)
 Zusammen (Pos. 01–04)
-gefordert sind ...% 164 von Pos. 05)
+gefordert sind ...% 163 von Pos. 05)
 II. Greifbare Mittel in Schweizerfranken
 (nach Art. 19)
 (Durchschnitte aus Tageswerten der Unterlegungsperiode)
@@ -4293,14 +4235,6 @@ d. Guthaben unter den sonstigen Aktiven, die innerhalb eines Monats fällig
 werden
 Zusammen (Pos. 01–04)
 
-163
-
-Fassung gemäss Ziff. II der V vom 25. Nov. 1987, in Kraft seit 1. Jan. 1988
-(AS 1988 106).
-164 Vom Eidgenössischen Finanzdepartement festgelegter Prozentsatz (SR 952.025)
-
-64
-
 01
 02
 03
@@ -4322,9 +4256,17 @@ Fassung gemäss Ziff. II der V vom 25. Nov. 1987, in Kraft seit 1. Jan. 1988
 04
 05
 
+162
+
+Fassung gemäss Ziff. II der V vom 25. Nov. 1987, in Kraft seit 1. Jan. 1988
+(AS 1988 106).
+163 Vom Eidgenössischen Finanzdepartement festgelegter Prozentsatz (SR 952.025)
+
+63
+
 952.02
 
-Banken und Sparkassen – V
+Kredit
 
 Liquiditätsausweis I
 
@@ -4339,14 +4281,7 @@ II. Zu verrechnende kurzfristige Verbindlichkeiten
 a. Bankenkreditoren, die auf Sicht lauten oder innerhalb eines Monats fällig
 werden
 b. Kreditoren auf Zeit, die innerhalb eines Monats fällig werden
-
-06
-07
-
 c. Gebundene Vorsorgegelder, die innerhalb eines Monats fällig werden
-
-08
-
 d. Obligationen, Kassenobligationen und Kassenscheine, die innerhalbeines
 Monats fällig werden
 e. Edelmetallverpflichtungen, die innerhalb eines Monats fällig werden,
@@ -4385,6 +4320,11 @@ d. Obligationen, Reskriptionen und andere Schuldverschreibungen ausländischer S
 sie an einem organisierten Markt mit regelmässiger Kurspublikation
 gehandelt werden
 
+64
+
+06
+07
+08
 09
 10
 11
@@ -4408,11 +4348,9 @@ gehandelt werden
 
 26
 
-65
-
 952.02
 
-Kredit
+Banken und Sparkassen – V
 
 Liquiditätsausweis I
 
@@ -4437,38 +4375,30 @@ Zusammen (Pos. 22–30)
 abzüglich verpfändete leicht verwertbare Aktiven, soweit sie für bestehende
 Verpflichtungen haften, einschliesslich Deckungsmarge
 Greifbare Mittel und leicht verwertbare Aktiven
-
-32
-33
-
 V. Gesamtliquidität
 Überdeckung (Pos. 33 abzügl. Pos. 21) oder
 Unterdeckung (Pos. 21 abzügl. Pos. 33)
-
-34
-35
-
-66
 
 27
 28
 29
 30
 31
+32
+33
+34
+35
 
-Banken und Sparkassen – V
-
-952.02
-Anhang II165
-
-165
-
-Aufgehoben durch Ziff. I der V vom 12. Dez. 1994 (AS 1995 253).
-
-67
+65
 
 952.02
-
-68
 
 Kredit
+
+Anhang II164
+
+164
+
+66
+
+Aufgehoben durch Ziff. I der V vom 12. Dez. 1994 (AS 1995 253).
