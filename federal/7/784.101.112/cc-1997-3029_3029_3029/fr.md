@@ -4,8 +4,8 @@ sr: "784.101.112"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/3029_3029_3029"
 title: "Ordonnance de la Commission fédérale de la communication du 17 novembre 1997 relative à la loi sur les télécommunications"
 lang: "fr"
-version: "2001-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/3029_3029_3029/20011101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-3029_3029_3029-20011101-fr-pdf-a.pdf"
+version: "2003-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/3029_3029_3029/20031001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-3029_3029_3029-20031001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ relative à la loi sur les télécommunications
 
 784.101.112
 
-du 17 novembre 1997 (Etat le 9 octobre 2001)
+du 17 novembre 1997 (Etat le 9 septembre 2003)
 
 La Commission fédérale de la communication,
 vu les art. 5, al. 2, et 28, al. 4, de la loi du 30 avril 19971
@@ -282,13 +282,13 @@ des numéros entre fournisseurs de services de télécommunication
 Annexe 2
 
 Prescriptions techniques et administratives concernant le libre choix
-du fournisseur des liaisons nationales et internationales (4e édition)
+du fournisseur des liaisons nationales et internationales (5e édition)
 
 9
 
 Les annexes 1 et 2 et leurs modifications ne sont pas publiées au RO. Elles peuvent être
 obtenues auprès de l’Office fédéral de la communication, rue de l’Avenir 44,
-case postale 1003, 2501 Bienne (voir RO 2001 1652 2432).
+case postale 1003, 2501 Bienne (voir RO 2001 2432, 2003 3244).
 
 5
 
