@@ -4,8 +4,8 @@ sr: "0.916.026.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/323"
 title: "Accordo del 21 giugno 1999 tra la Confederazione Svizzera e la Comunità europea sul commercio di prodotti agricoli (con allegati e atto finale)"
 lang: "it"
-version: "2004-12-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/323/20041209/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-323-20041209-it-pdf-a.pdf"
+version: "2005-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/323/20050301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-323-20050301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale l’8 ottobre 19991
 Ratificato con strumenti depositati il 16 ottobre 2000
 Entrato in vigore il 1° giugno 2002
 
-(Stato 21 febbraio 2006)
+(Stato 6 settembre 2005)
 
 La Confederazione Svizzera,
 di seguito denominata « la Svizzera», da un lato, e
@@ -19794,6 +19794,7 @@ Commercio di prodotti agricoli - Acc. con la CE
 
 Appendice 144
 
+Appendice 1
 Misure di lotta/notifica delle malattie
 I. Afta epizootica
 A. Legislazioni
@@ -19801,41 +19802,61 @@ Comunità europea
 
 Svizzera
 
-1. Direttiva 2003/85/CE del Consiglio,
-del 29 settembre 2003, relativa a
-misure comunitarie di lotta contro
-l’afta epizootica, che abroga la direttiva 85/511/CEE e le decisioni
-84/531/CEE e 91/665/CEE e recante
-modifica della direttiva 92/46/CEE
-(GU L 306 del 22.11.2003, pag. 1)
+1. Direttiva 85/511/CEE del Consiglio,
+del 18 novembre 1985, che stabilisce
+misure comunitarie di lotta contro l’afta
+epizootica (GU L 315 del 26.11.1985,
+pag. 11), modificata da ultimo dall’atto
+di adesione dell’Austria, della Finlandia
+e della Svezia
 
-1. Legge del 1° luglio 1966 sulle epizoozie (LFE), modificata da ultimo il
-20 giugno 2003 (RS 916.40), in particolare gli articoli 1, 1a e 9a (misura
-contro le epizoozie molto contagiose,
-scopi della lotta) e 57 (disposizioni
-d’esecuzione di carattere tecnico,
+1. Legge del 1° luglio 1966 sulle
+epizoozie (LFE), modificata da ultimo il
+15 dicembre 2000 (RS 916.40), in
+particolare gli articoli 1, 1a e 9a (misure
+contro le epizoozie fortemente contagiose, scopi della lotta) e 57 (disposizioni
+di esecuzione di carattere tecnico,
 collaborazione internazionale)
+
+2. Direttiva 90/423/CEE del Consiglio,
+del 26 giugno 1990, che modifica la
+direttiva 85/511/CEE che stabilisce
+misure comunitarie di lotta contro l’afta
+epizootica, la direttiva 64/432/CEE
+relativa a problemi di polizia sanitaria in
+materia di scambi intracomunitari di
+animali delle specie bovina e suina e la
+direttiva 72/462/CEE relativa ai
+problemi sanitari e di polizia sanitaria
+all’importazione di animali delle specie
+bovina e suina, di carni fresche o di
+prodotti a base di carne provenienti dai
+paesi terzi (GU L 224 del 18.8.1990,
+pag.13)
+
 2. Ordinanza del 27 giugno 1995 sulle
-epizoozie (OFE), modificata da ultimo il 23 giugno 2004 (RS 916.401),
-in particolare gli articoli 2 (epizoozie
-molto contagiose), 49 (manipolazione di microrganismi patogeni per
-l’animale), 73 e 74 (pulizia e disinfezione), 77-98 (disposizioni comuni
-riguardanti le epizoozie molto contagiose), 99-103 (misure specifiche
-riguardanti la lotta contro l’afta
-epizootica)
-3. Ordinanza del 14 giugno 1999
-sull’organizzazione del Dipartimento
-federale dell’economia, modificata
-da ultimo il 5 dicembre 2003
-(RS 172.216.1), in particolare
-l’articolo 8 (laboratorio di riferimento, registrazione, controllo e messa a
-disposizione di vaccino contro l’afta
-epizootica)
+epizoozie (OFE), modificata da ultimo il
+17 ottobre 2001 (RS 916.401), in particolare gli articoli 2 (epizoozie altamente
+contagiose), 49 (manipolazione di
+microorganismi patogeni per gli
+animali), 73 e 74 (pulizia e disinfezione), 77–98 (disposizioni comuni
+riguardanti le epizoozie altamente
+contagiose), 99–103 (misure specifiche
+riguardanti la lotta contro l’afta epizootica)
 
 44
 
-Nuovo testo giusta l’art. 1 della Dec. n. 2/2004 del Comitato misto veterinario
-del 9 dic. 2004 (RU 2006 675).
+3. Ordinanza del 14 giugno 1999
+concernente l’organizzazione del
+Dipartimento federale dell’economia
+(RS 172.216.1), in particolare
+l’articolo 8 (laboratorio di riferimento,
+registrazione, controllo e messa a
+disposizione di vaccini contro l’afta
+epizootica)
+
+Nuovo testo giusta l’art. 1 della Dec. n. 2/2003 del 25 nov. 2003 del Comitato
+(RU 2004 2255).
 
 275
 
@@ -19844,16 +19865,18 @@ del 9 dic. 2004 (RU 2006 675).
 Agricoltura
 
 B. Modalità di applicazione particolari
-1. Di norma, la Commissione e l’Ufficio federale di veterinaria si notificano l’intenzione di procedere ad una vaccinazione d’emergenza. Nei casi di estrema urgenza, la
-notifica riguarda la decisione adottata e le relative modalità di attuazione. In ogni
-caso, si tengono quanto prima consultazioni nell’ambito del Comitato misto veterinario.
-2. In applicazione dell’articolo 97 dell’ordinanza sulle epizoozie, la Svizzera dispone di un piano di allarme. Tale piano è oggetto della disposizione d’esecuzione
-tecnica n. 95/65, emessa dall’Ufficio federale di veterinaria.
+1. Di norma, la Commissione e l’Ufficio federale di veterinaria si notificano
+l’intenzione di procedere ad una vaccinazione di emergenza. Nei casi di estrema
+urgenza, la notifica riguarda la decisione presa e le relative modalità di attuazione. In
+ogni caso, si tengono quanto prima consultazioni nell’ambito del Comitato misto
+veterinario.
+2. In applicazione dell’articolo 97 dell’ordinanza sulle epizoozie, la Svizzera dispone di un piano di allarme. Questo piano di allarme è oggetto della disposizione di
+esecuzione tecnica n. 95/65, emessa dall’Ufficio federale di veterinaria.
 3. Il laboratorio comune di riferimento per l’identificazione del virus dell’afta
-epizootica è: The Institute for Animal Health Pirbright Laboratory, Regno Unito. La
+epizootica è: The Institute for Animal Health Pirbright Laboratory, England. La
 Svizzera si fa carico delle spese ad essa imputabili per le operazioni derivanti da
-questa designazione. Le funzioni e i compiti di suddetto laboratorio sono quelli
-previsti dall’allegato XVI della direttiva 2003/85/CE.
+questa designazione. La funzione e l’incarico di questo laboratorio sono quelli
+previsti dalla decisione 89/531/CEE (GU L 279 del 28.9.1989, pag. 32).
 
 II. Peste suina classica
 A. Legislazioni
@@ -19861,47 +19884,32 @@ Comunità europea
 
 Svizzera
 
-Direttiva 2001/89/CE del Consiglio,
-del 23 ottobre 2001, relativa a misure
-comunitarie di lotta contro la peste
-suina classica (GU L 316
-dell’1.12.2001, pag. 5), modificata da
-ultimo dall’atto relativo alle condizioni
-di adesione all’Unione europea della
-Repubblica ceca, della Repubblica di
-Estonia, della Repubblica di Cipro,
-della Repubblica di Lettonia, della
-Repubblica di Lituania, della Repubblica di Ungheria, della Repubblica di
-Malta, della Repubblica di Polonia,
-della Repubblica di Slovenia e della
-Repubblica slovacca e agli adattamenti
-dei trattati sui quali si fonda l’Unione
-europea – Allegato II: Elenco di cui
-all’articolo 20 dell’Atto di adesione –
-6. Agricoltura – B. Normativa veterinaria e fitosanitaria – I. Normativa veterinaria (GU L 236 del 23.9.2003,
-pag. 381)
+Direttiva 2001/89/CE del Consiglio, del
+23 ottobre 2001, che stabilisce misure
+comunitarie di lotta contro la peste suina
+classica (GU L 316 del 1.12.2001,
+pag. 5)
 
 1. Legge del 1° luglio 1966 sulle epizoozie (LFE), modificata da ultimo il
-20 giugno 2003 (RS 916.40), in particolare gli articoli 1, 1a e 9a (misura
-contro le epizoozie molto contagiose,
-scopi della lotta) e 57 (disposizioni
-esecutive di carattere tecnico, collaborazione internazionale)
+15 dicembre 2000 (RS 916.40), in
+particolare gli articoli 1, 1a e 9a (misura
+contro le epizoozie fortemente contagiose, scopi della lotta) e 57 (disposizioni
+esecutive di carattere tecnico,
+collaborazione internazionale)
+2. Ordinanza del 27 giugno 1995 sulle
+epizoozie (OFE), modificata da ultimo il
+17 ottobre 2001 (RS 916.401), in particolare gli articoli 2 (epizoozie altamente
+contagiose), 40–47 (eliminazione e
+valorizzazione dei rifiuti), 49 (manipolazione di microorganismi patogeni
+per gli animali), 73 e 74 (pulizia e
+disinfezione), 77–98 (disposizioni
+comuni riguardanti le epizoozie molto
+contagiose), 116–121 (constatazione
+della peste suina alla macellazione,
+misure specifiche riguardanti la lotta
+contro la peste suina)
 
 276
-
-2. Ordinanza del 27 giugno 1995 sulle
-epizoozie (OFE), modificata da ultimo il 23 giugno 2004 (RS 916.401),
-in particolare gli articoli 2 (epizoozie
-molto contagiose), 40–47 (eliminazione e valorizzazione dei rifiuti),
-49 (manipolazione di microrganismi
-patogeni per l’animale), 73 e 74
-(pulizia e disinfezione), 77–98
-(disposizioni comuni riguardanti le
-epizoozie molto contagiose),
-116–121 (constatazione della peste
-suina alla macellazione, misure
-specifiche riguardanti la lotta contro
-la peste suina)
 
 0.916.026.81
 
@@ -19912,38 +19920,41 @@ Comunità europea
 Svizzera
 
 3. Ordinanza del 14 giugno 1999
-sull’organizzazione del Dipartimento
-federale dell’economia, modificata
-da ultimo il 5 dicembre 2003
+concernente l’organizzazione del
+Dipartimento federale dell’economia
 (RS 172.216.1), in particolare
-l’articolo 8 (laboratorio di
-riferimento)
-4. Ordinanza del 23 giugno 2004 concernente l’eliminazione dei sottoprodotti di origine animale (OESPA),
+l’articolo 8 (laboratorio di riferimento)
+4. Ordinanza del 3 febbraio 1993
+concernente l’eliminazione dei rifiuti di
+origine animale (OERA), modificata da
+ultimo il 20 novembre 2002
 (RS 916.441.22)
-
 B. Modalità di applicazione particolari
 1. La Commissione e l’Ufficio federale di veterinaria si notificano l’intenzione di
-procedere ad una vaccinazione d’emergenza. Si tengono quanto prima consultazioni
+procedere ad una vaccinazione di emergenza. Si tengono quanto prima consultazioni
 nell’ambito del Comitato misto veterinario.
-2. Se necessario e in applicazione dell’articolo 117, paragrafo 5, dell’ordinanza
-sulle epizoozie, l’Ufficio federale di veterinaria decreterà disposizioni di esecuzione
-a carattere tecnico per quanto riguarda la marcatura e il trattamento delle carni che
+2. Se necessario e in applicazione dell’articolo 117 capoverso 5 dell’ordinanza sulle
+epizoozie, l’Ufficio federale di veterinaria decreta disposizioni di esecuzione a
+carattere tecnico per quanto riguarda la marcatura e il trattamento delle carni che
 provengono dalle zone di protezione e di sorveglianza.
-3. In applicazione dell’articolo 121 dell’ordinanza sulle epizoozie, la Svizzera
-s’impegna ad attuare un piano di eradicazione della peste suina classica dei suini
+3. In applicazione dell’articolo 121 dell’ordinanza sulle epizoozie, la Svizzera si
+impegna ad attuare un piano di eradicazione della peste suina classica dei maiali
 selvatici in conformità degli articoli 15 e 16 della direttiva 2001/89/CE. Si tengono
 quanto prima consultazioni nell’ambito del Comitato misto veterinario.
-4. In applicazione dell’articolo 97 dell’ordinanza sulle epizoozie, la Svizzera dispone di un piano d’allarme. Tale piano è oggetto della disposizione d’esecuzione
-tecnica n. 95/65, emessa dall’Ufficio federale di veterinaria.
+4. In applicazione dell’articolo 97 dell’ordinanza sulle epizoozie, la Svizzera dispone di un piano di allarme. Questo piano di allarme è oggetto della disposizione di
+esecuzione tecnica n. 95/65, emessa dall’Ufficio federale di veterinaria.
 5. L’esecuzione dei controlli in loco è di competenza del Comitato misto veterinario, segnatamente in base all’articolo 21 della direttiva 2001/89/CE e all’articolo 57
 della legge sulle epizoozie.
-6. Se necessario, in applicazione dell’articolo 89, paragrafo 2, dell’ordinanza sulle
-epizoozie, l’Ufficio federale di veterinaria decreterà disposizioni d’esecuzione a
-carattere tecnico per quanto riguarda il controllo sierologico dei suini nelle zone di
+6. Se necessario, in applicazione dell’articolo 89 capoverso 2 dell’ordinanza sulle
+epizoozie, l’Ufficio federale di veterinaria decreta disposizioni di esecuzione a
+carattere tecnico per quanto riguarda il controllo sierologico dei maiali nelle zone di
 protezione e di sorveglianza in conformità con il capitolo IV dell’allegato della
 decisione 2002/106/CE (GU L 39 del 9.2.2002, pag. 71).
 7. Il laboratorio comune di riferimento per la peste suina classica è: Institut für
-Virologie der Tierärztlichen Hochschule Hannover, Bünteweg 17, D-30559 Hannover, Germania. La Svizzera si fa carico delle spese ad essa imputabili per le operazioni derivanti da questa designazione. La funzione e i compiti di suddetto laboratorio sono quelli previsti dall’allegato IV della direttiva 2001/89/CE.
+Virologie der Tierärztlichen Hochschule Hannover, Bünteweg 17, D-30559 Hannover, Deutschland. La Svizzera si fa carico delle spese ad essa imputabili per le
+operazioni derivanti da questa designazione. La funzione e l’incarico di questo
+laboratorio sono quelli previsti dall’allegato IV della direttiva 2001/89/CE.
+
 277
 
 0.916.026.81
@@ -19956,67 +19967,58 @@ Comunità europea
 
 Svizzera
 
-Direttiva 92/35/CEE del Consiglio, del 1. Legge del 1° luglio 1966 sulle epizoozie (LFE), modificata da ultimo il
+Direttiva 92/35/CEE del Consiglio, del
 29 aprile 1992, che fissa le norme di
-20 giugno 2003 (RS 916.40), in parcontrollo e le misure di lotta contro la
-ticolare gli articoli 1, 1a e 9a (misura
+controllo e le misure di lotta contro la
 peste equina (GU L 157 del 10.6.1992,
-contro le epizoozie molto contagiose,
 pag. 19), modificata da ultimo dall’atto
-scopi della lotta) e 57 (disposizioni
-relativo alle condizioni di adesione
-d’esecuzione di carattere tecnico,
-all’Unione europea della Repubblica
-collaborazione internazionale)
-ceca, della Repubblica di Estonia, della
-Repubblica di Cipro, della Repubblica
+di adesione dell’Austria, della Finlandia
+e della Svezia
+
+1. Legge del 1° luglio 1966 sulle
+epizoozie (LFE), modificata da ultimo il
+15 dicembre 2000 (RS 916.40), in
+particolare gli articoli 1, 1a e 9a (misura
+contro le epizoozie fortemente
+contagiose, scopi della lotta) e 57
+(disposizioni di esecuzione di carattere
+tecnico, collaborazione internazionale)
 2. Ordinanza del 27 giugno 1995 sulle
-di Lettonia, della Repubblica di Lituaepizoozie (OFE), modificata da ultinia, della Repubblica di Ungheria, della
-mo il 23 giugno 2004 (RS 916.401),
-Repubblica di Malta, della Repubblica
-in particolare gli articoli 2 (epizoozie
-di Polonia, della Repubblica di Slovemolto contagiose), 49 (manipolazionia e della Repubblica slovacca e agli
-ne di microrganismi patogeni per
-adattamenti dei trattati sui quali si
-l’animale), 73 e 74 (pulizia e disinfonda l’Unione europea – Allegato II:
-fezione), 77–98 (disposizioni comuni
-Elenco di cui all’articolo 20 dell’Atto di
-riguardanti le epizoozie molto contaadesione –
-giose), 112–115 (misure specifiche
-6. Agricoltura – B. Normativa veteririguardanti la lotta contro la peste
-naria e fitosanitaria – I. Normativa
+epizoozie (OFE), modificata da ultimo il
+17 ottobre 2001 (RS 916.401), in particolare gli articoli 2 (epizoozie altamente
+contagiose), 49 (manipolazione di
+microorganismi patogeni per gli
+animali), 73 e 74 (pulizia e disinfezione), 77–98 (disposizioni comuni
+riguardanti le epizoozie altamente
+contagiose), 112–115 (misure specifiche
+riguardanti la lotta contro la peste
 equina)
-veterinaria (GU L 236 del 23.9.2003,
-3.
-Ordinanza
-del 14 giugno 1999
-pag. 381)
-sull’organizzazione del Dipartimento
-federale dell’economia, modificata
-da ultimo il 5 dicembre 2003
-(RS 172.216.1), in particolare l’articolo 8 (laboratorio di riferimento)
+3. Ordinanza del 14 giugno 1999
+concernente l’organizzazione del
+Dipartimento federale dell’economia
+(RS 172.216.1), in particolare
+l’articolo 8 (laboratorio di riferimento)
 
 B. Modalità di applicazione particolari
 1. Qualora si sviluppi in Svizzera un’epizoozia di gravità eccezionale, il Comitato
 misto veterinario si riunisce al fine di procedere ad un esame della situazione. Le
-competenti autorità svizzere s’impegnano ad adottare le misure necessarie alla luce
+competenti autorità svizzere si impegnano ad adottare le misure necessarie alla luce
 dei risultati di quest’esame.
 2. Il laboratorio comune di riferimento per la peste equina è: Laboratorio de Sanidad
-y Producción Animal, Ministerio de Agricultura, Pesca y Alimentación, M-28110
-Algete, Madrid, Spagna. La Svizzera si fa carico delle spese ad essa imputabili per le
-operazioni derivanti da questa designazione. La funzione e i compiti di suddetto
+y Producción Animal, Ministerio de Agricultura, Pesca y Alimentación, 28110
+Algete, Madrid, España. La Svizzera si fa carico delle spese ad essa imputabili per le
+operazioni derivanti da questa designazione. La funzione e l’incarico di questo
 laboratorio sono quelli previsti dall’allegato III della direttiva 92/35/CEE.
-
+3. L’esecuzione dei controlli in loco è di competenza del Comitato misto veterinario, segnatamente in base all’articolo 16 della direttiva 92/35/CEE e all’articolo 57
+della legge sulle epizoozie.
 278
 
 0.916.026.81
 
 Commercio di prodotti agricoli - Acc. con la CE
 
-3. L’esecuzione dei controlli in loco è di competenza del Comitato misto veterinario, segnatamente in base all’articolo 16 della direttiva 92/35/CEE e all’articolo 57
-della legge sulle epizoozie.
-4. In applicazione dell’articolo 97 dell’ordinanza sulle epizoozie, la Svizzera dispone di un piano d’intervento. Tale piano è oggetto della disposizione d’esecuzione
-tecnica n. 95/65, emessa dall’Ufficio federale di veterinaria.
+4. In applicazione dell’articolo 97 dell’ordinanza sulle epizoozie, la Svizzera dispone di un piano di intervento. Questo piano di intervento è oggetto della disposizione
+di esecuzione tecnica n. 95/65, emessa dall’Ufficio federale di veterinaria.
 
 IV. Influenza aviaria
 A. Legislazioni
@@ -20024,44 +20026,43 @@ Comunità europea
 
 Svizzera
 
-Direttiva 92/40/CEE del Consiglio,
-del 19 maggio 1992, che istituisce delle
-misure comunitarie di lotta contro
-l’influenza aviaria (GU L 167 del
-22.6.1992, pag. 1), modificata da ultimo dall’atto relativo alle condizioni di
-adesione all’Unione europea della
-Repubblica ceca, della Repubblica di
-Estonia, della Repubblica di Cipro,
-della Repubblica di Lettonia, della
-Repubblica di Lituania, della Repubblica di Ungheria, della Repubblica di
-Malta, della Repubblica di Polonia,
-della Repubblica di Slovenia e della
-Repubblica slovacca e agli adattamenti
-dei trattati sui quali si fonda l’Unione
-europea – Allegato II: Elenco di cui
-all’articolo 20 dell’Atto di adesione –
-6. Agricoltura – B. Normativa veterinaria e fitosanitaria – I. Normativa veterinaria (GU L 236 del 23.9.2003,
-pag. 381)
+Direttiva 92/40/CEE del Consiglio, del
+19 maggio 1992, che istituisce misure
+comunitarie di lotta contro l’influenza
+aviaria (GU L 167 del 22.6.1992,
+pag. 1), modificata da ultimo dall’atto di
+adesione dell’Austria, della Finlandia e
+della Svezia
 
-1. Legge del 1° luglio 1966 sulle epizoozie (LFE), modificata da ultimo il
-20 giugno 2003 (RS 916.40), in particolare gli articoli 1, 1a e 9a (misura
-contro le epizoozie molto contagiose,
-scopi della lotta) e 57 (disposizioni
-d’esecuzione di carattere tecnico,
+1. Legge del 1° luglio 1966 sulle
+epizoozie (LFE), modificata da ultimo il
+15 dicembre 2000 (RS 916.40), in
+particolare gli articoli 1, 1a e 9a (misura
+contro le epizoozie fortemente contagiose, scopi della lotta) e 57 (disposizioni
+di esecuzione di carattere tecnico,
 collaborazione internazionale)
 2. Ordinanza del 27 giugno 1995 sulle
-epizoozie (OFE), modificata da ultimo il 23 giugno 2004 (RS 916.401),
-in particolare gli articoli 2 (epizoozie
-molto contagiose), 49 (manipolazione di microrganismi patogeni per
-l’animale), 73 e 74 (pulizia e disinfezione), 77–98 (disposizioni comuni
-riguardanti le epizoozie molto contagiose), 122–125 (misure specifiche
-riguardanti la lotta contro l’influenza
-aviaria)
+epizoozie (OFE), modificata da ultimo il
+17 ottobre 2001 (RS 916.401), in particolare gli articoli 2 (epizoozie altamente
+contagiose), 49 (manipolazione di
+microrganismi patogeni per gli animali),
+73 e 74 (pulizia e disinfezione), 77–98
+(disposizioni comuni riguardanti le
+epizoozie molto contagiose), 122–125
+(misure specifiche riguardanti la lotta
+contro la peste aviare)
 3. Ordinanza del 14 giugno 1999
-sull’organizzazione del Dipartimento
-federale dell’economia, modificata
-da ultimo il 5 dicembre 2003
-(RS 172.216.1), in particolare l’articolo 8 (laboratorio di riferimento)
+concernente l’organizzazione del
+Dipartimento federale dell’economia
+(RS 172.216.1), in particolare
+l’articolo 8 (laboratorio di riferimento)
+
+B. Modalità di applicazione particolari
+1. Il laboratorio comune di riferimento per l’influenza aviaria è: Central Veterinary
+Laboratory, New Haw, Weybridge, Surrey KT15 3NB, United Kingdom. La Svizzera si fa carico delle spese ad essa imputabili per le operazioni derivanti da questa
+designazione. La funzione e l’incarico di questo laboratorio sono quelli previsti
+dall’allegato V della direttiva 92/40/CEE.
+2. In applicazione dell’articolo 97 dell’ordinanza sulle epizoozie, la Svizzera dispone di un piano di emergenza. Questo piano di emergenza è oggetto della disposizione di esecuzione tecnica n. 95/65, emessa dall’Ufficio federale di veterinaria.
 
 279
 
@@ -20069,13 +20070,6 @@ da ultimo il 5 dicembre 2003
 
 Agricoltura
 
-B. Modalità di applicazione particolari
-1. Il laboratorio comune di riferimento per l’influenza aviaria è: Central Veterinary
-Laboratory, New Haw, Weybridge, Surrey KT15 3NB, Regno Unito. La Svizzera si
-fa carico delle spese ad essa imputabili per le operazioni derivanti da questa designazione. La funzione e i compiti di suddetto laboratorio sono quelli previsti
-dall’allegato V della direttiva 92/40/CEE.
-2. In applicazione dell’articolo 97 dell’ordinanza sulle epizoozie, la Svizzera dispone di un piano d’emergenza. Tale piano è oggetto della disposizione d’esecuzione
-tecnica n. 95/65, emessa dall’Ufficio federale di veterinaria.
 3. L’esecuzione dei controlli in loco è di competenza del Comitato misto veterinario, segnatamente in base all’articolo 18 della direttiva 92/40/CEE e all’articolo 57
 della legge sulle epizoozie.
 
@@ -20085,40 +20079,47 @@ Comunità europea
 
 Svizzera
 
-Direttiva 92/66/CEE del Consiglio, del 1. Legge del 1° luglio 1966 sulle epizoozie (LFE), modificata da ultimo il
-14 luglio 1992, che istituisce misure
-20 giugno 2003 (RS 916.40), in parcomunitarie di lotta contro la malattia
-ticolare gli articoli 1, 1a e 9a (misura
-di Newcastle (GU L 260 del 5.9.1992,
-contro le epizoozie molto contagiose,
-pag. 1), modificata da ultimo dall’atto
-scopi della lotta) e 57 (disposizioni
-relativo alle condizioni di adesione
-d’esecuzione di carattere tecnico,
-all’Unione europea della Repubblica
+Direttiva 92/66/CEE del Consiglio, del
+14 luglio 1992, che istituisce le misure
+comunitarie di lotta contro la malattia di
+Newcastle (GU L 260 del 5.9.1992,
+pag. 1), modificata da ultimo dall’atto di
+adesione dell’Austria, della Finlandia e
+della Svezia
+
+1. Legge del 1° luglio 1966 sulle
+epizoozie (LFE), modificata da ultimo il
+15 dicembre 2000 (RS 916.40), in
+particolare gli articoli 1, 1a e 9a (misura
+contro le epizoozie fortemente contagiose, scopi della lotta) e 57 (disposizioni
+di esecuzione di carattere tecnico,
 collaborazione internazionale)
-ceca, della Repubblica di Estonia, della
-Repubblica di Cipro, della Repubblica
 2. Ordinanza del 27 giugno 1995 sulle
-di Lettonia, della Repubblica di Lituaepizoozie (OFE), modificata da ultinia, della Repubblica di Ungheria, della
-mo il 23 giugno 2004 (RS 916.401),
-Repubblica di Malta, della Repubblica
-in particolare gli articoli 2 (epizoozie
-di Polonia, della Repubblica di Slovemolto contagiose), 40–47 (eliminania e della Repubblica slovacca e agli
-zione e valorizzazione dei rifiuti),
-adattamenti dei trattati sui quali si
-49 (manipolazione di microrganismi
-fonda l’Unione europea – Allegato II:
-patogeni per l’animale), 73 e 74
-Elenco di cui all’articolo 20 dell’Atto di
-(pulizia e disinfezione), 77–98
-adesione –
-(disposizioni comuni riguardanti le
-6. Agricoltura – B. Normativa veterinaepizoozie molto contagiose),
-ria e fitosanitaria – I. Normativa vete122–125 (misure specifiche riguarrinaria (GU L 236 del 23.9.2003,
-danti la lotta contro la malattia di
-pag. 381)
-Newcastle)
+epizoozie (OFE), modificata da ultimo il
+17 ottobre 2001 (RS 916.401), in particolare gli articoli 2 (epizoozie altamente
+contagiose), 40–47 (eliminazione e
+valorizzazione dei rifiuti), 49 (manipolazione di microorganismi patogeni
+per gli animali), 73 e 74 (pulizia e
+disinfezione), 77–98 (disposizioni
+comuni riguardanti le epizoozie
+altamente contagiose), 122–125 (misure
+specifiche riguardanti la lotta contro la
+malattia di Newcastle)
+3. Ordinanza del 14 giugno 1999
+concernente l’organizzazione del
+Dipartimento federale dell’economia
+(RS 172.216.1), in particolare
+l’articolo 8 (laboratorio di riferimento)
+4. Istruzione (direttiva tecnica)
+dell’Ufficio federale di veterinaria del
+20 giugno 1989 concernente la lotta
+contro la paramyxovirosi dei piccioni
+(Bollettino dell’Ufficio federale di
+veterinaria 90 [13] pag. 113
+[vaccinazione ecc.])
+5. Ordinanza del 3 febbraio 1993
+concernente l’eliminazione dei rifiuti di
+origine animale (OERA), modificata da
 
 280
 
@@ -20130,39 +20131,18 @@ Comunità europea
 
 Svizzera
 
-3. Ordinanza del 14 giugno 1999
-sull’organizzazione del Dipartimento
-federale dell’economia, modificata
-da ultimo il 5 dicembre 2003
-(RS 172.216.1), in particolare l’articolo 8 (laboratorio di riferimento)
-4. Istruzione (direttiva tecnica)
-dell’Ufficio federale di veterinaria
-del 20 giugno 1989 concernente la
-lotta contro la paramyxovirosi dei
-piccioni (Bollettino dell’Ufficio
-federale di veterinaria n. 90 (13)
-pag. 113 (vaccinazione ecc.))
-5. Ordinanza del 23 giugno 2004 concernente l’eliminazione dei sottoprodotti di origine animale (OESPA),
+ultimo il 20 novembre 2002
 (RS 916.441.22)
-
 B. Modalità di applicazione particolari
 1. Il laboratorio comune di riferimento per la malattia di Newcastle è: Central
-Veterinary Laboratory, New Haw, Weybridge, Surrey KT15 3NB, Regno Unito. La
-Svizzera si fa carico delle spese ad essa imputabili per le operazioni derivanti da
-questa designazione. La funzione e i compiti di suddetto laboratorio sono quelli
-previsti dall’allegato V della direttiva 92/66/CEE.
-2. In applicazione dell’articolo 97 dell’ordinanza sulle epizoozie, la Svizzera dispone di un piano d’emergenza. Tale piano è oggetto della disposizione d’esecuzione
-tecnica n. 95/65, emessa dall’Ufficio federale di veterinaria.
+Veterinary Laboratory, New Haw, Weybridge, Surrey KT15 3NB, United Kingdom.
+La Svizzera si fa carico delle spese ad essa imputabili per le operazioni derivanti da
+questa designazione. La funzione e l’incarico di questo laboratorio sono quelli previsti dall’allegato V della direttiva 92/66/CEE.
+2. In applicazione dell’articolo 97 dell’ordinanza sulle epizoozie, la Svizzera dispone di un piano di emergenza. Questo piano di emergenza è oggetto della disposizione di esecuzione tecnica n. 95/65, emessa dall’Ufficio federale di veterinaria.
 3. Le informazioni di cui agli articoli 17 e 19 della direttiva 92/66/CEE sono di
 competenza del Comitato misto veterinario.
 4. L’esecuzione dei controlli in loco è di competenza del Comitato misto veterinario, segnatamente in base all’articolo 22 della direttiva 92/66/CEE e all’articolo 57
 della legge sulle epizoozie.
-
-281
-
-0.916.026.81
-
-Agricoltura
 
 VI. Malattie dei pesci
 A. Legislazioni
@@ -20174,56 +20154,56 @@ Direttiva 93/53/CEE del Consiglio, del
 24 giugno 1993, recante misure comunitarie minime di lotta contro talune
 malattie dei pesci (GU L 175 del
 19.7.1993, pag. 23), modificata da
-ultimo dall’atto relativo alle condizioni
-di adesione all’Unione europea della
-Repubblica ceca, della Repubblica di
-Estonia, della Repubblica di Cipro,
-della Repubblica di Lettonia, della
-Repubblica di Lituania, della Repubblica di Ungheria, della Repubblica di
-Malta, della Repubblica di Polonia,
-della Repubblica di Slovenia e della
-Repubblica slovacca e agli adattamenti
-dei trattati sui quali si fonda l’Unione
-europea – Allegato II: Elenco di cui
-all’articolo 20 dell’Atto di adesione –
-6. Agricoltura – B. Normativa veterinaria e fitosanitaria – I. Normativa veterinaria (GU L 236 del 23.9.2003,
-pag. 381)
+ultimo dalla decisione 2001/288/CE
+della Commissione, del 3 aprile 2001,
+che modifica la direttiva 93/53/CEE del
+Consiglio recante misure comunitarie
+minime di lotta contro talune malattie
+dei pesci, in relazione all’elenco dei
+laboratori nazionali di riferimento per le
+malattie dei pesci (GU L 99 del
+10.4.2001, pag. 11).
 
-1. Legge del 1° luglio 1966 sulle epizoozie (LFE), modificata da ultimo il
-20 giugno 2003 (RS 916.40), in particolare gli articoli 1, 1a e 10 (misura
-contro le epizoozie) e 57 (disposizioni di esecuzione di carattere tecnico, collaborazione internazionale)
+1. Legge del 1° luglio 1966 sulle
+epizoozie (LFE), modificata da ultimo il
+15 dicembre 2000 (RS 916.40), in
+particolare gli articoli 1, 1a e 10 (misura
+contro le epizoozie) e 57 (disposizioni di
+esecuzione di carattere tecnico,
+collaborazione internazionale)
 2. Ordinanza del 27 giugno 1995 sulle
-epizoozie (OFE), modificata da ultimo il 23 giugno 2004 (RS 916.401),
-in particolare gli articoli 3 e 4 (epizoozie considerate), 61 (obblighi degli appaltatori di un diritto di pesca e
-degli organi incaricati di sorvegliare
-la pesca), 62–76 (misure di lotta in
-generale), 275–290 (misure specifiche riguardanti le malattie dei
+epizoozie (OFE), modificata da ultimo il
+17 ottobre 2001 (RS 916.401), in particolare gli articoli 3 e 4 (epizoozie
+considerate), 61 (obblighi degli affittuari
+di diritti di pesca e degli organi di
+vigilanza sulla pesca), 62–76 (misure di
+lotta in generale), 275–290 (misure
+specifiche riguardanti le malattie dei
 pesci, laboratorio di diagnosi)
 
-B. Modalità di applicazione particolari
-1. Attualmente l’allevamento del salmone non è autorizzato e la specie non è presente in Svizzera. In Svizzera l’anemia contagiosa del salmone è classificata come
-una malattia da eradicare, in virtù della modifica I dell’ordinanza sulle epizoozie
-(OFE) del 28 marzo 2001 (RO 2001 1337). La situazione sarà riesaminata
-nell’ambito del Comitato misto veterinario un anno dopo l’entrata in vigore del
-presente allegato.
-2. Attualmente l’allevamento delle ostriche piatte non è praticato in Svizzera. In
-caso di comparsa di bonamiosi o marteiliosi, l’Ufficio federale di veterinaria
-s’impegna ad adottare le misure d’emergenza necessarie, conformi alla normativa
-comunitaria, sulla base dell’articolo 57 della legge sulle epizoozie.
-3. Nei casi di cui all’articolo 7 della direttiva 93/53/CEE, l’informazione avrà luogo
-nell’ambito del Comitato misto veterinario.
-4. Il laboratorio comune di riferimento per le malattie dei pesci è: Statens Veterinære Serumlaboratorium, Landbrugsministeriet, Hangövej 2, DK-8200 Århus,
-282
+281
 
 0.916.026.81
 
-Commercio di prodotti agricoli - Acc. con la CE
+Agricoltura
 
-Danimarca. La Svizzera si fa carico delle spese ad essa imputabili per le operazioni
-derivanti da questa designazione. La funzione e i compiti di suddetto laboratorio
-sono quelli previsti dall’allegato C della direttiva 93/53/CEE.
-5. In applicazione dell’articolo 97 dell’ordinanza sulle epizoozie, la Svizzera dispone di un piano d’intervento. Tale piano è oggetto della disposizione d’esecuzione
-tecnica n. 95/65, emessa dall’Ufficio federale di veterinaria.
+B. Modalità di applicazione particolari
+1. Attualmente l’allevamento del salmone non è autorizzato e la specie non è presente in Svizzera. In Svizzera l’anemia infettiva dei salmonidi è classificata come
+un’epizoozia da eradicare, in virtù della modifica I dell’ordinanza sulle epizoozie
+(OFE) del 28 marzo 2001 (RU 2001 1337). La situazione sarà riesaminata nell’ambito del Comitato misto veterinario un anno dopo l’entrata in vigore del presente
+allegato.
+2. Attualmente l’allevamento delle ostriche piatte non è praticato in Svizzera. In
+caso di comparsa di bonamiosi o marteiliosi, l’Ufficio federale di veterinaria si
+impegna ad adottare le misure di emergenza necessarie, conformi alla normativa
+comunitaria, sulla base dell’articolo 57 della legge sulle epizoozie.
+3. Nei casi di cui all’articolo 7 della direttiva 93/53/CEE, l’informazione ha luogo
+nell’ambito del Comitato misto veterinario.
+4. Il laboratorio comune di riferimento per le malattie dei pesci è: Statens Veterinære Serumlaboratorium, Landbrugsministeriet, Hangövej 2, 8200 Århus, Danmark. La
+Svizzera si fa carico delle spese ad essa imputabili per le operazioni derivanti da
+questa designazione. La funzione e l’incarico di questo laboratorio sono quelli
+previsti dall’allegato C della direttiva 93/53/CEE.
+5. In applicazione dell’articolo 97 dell’ordinanza sulle epizoozie, la Svizzera dispone di un piano di intervento. Questo piano di intervento è oggetto della disposizione
+di esecuzione tecnica n. 95/65, emessa dall’Ufficio federale di veterinaria.
 6. L’esecuzione dei controlli in loco è di competenza del Comitato misto veterinario, segnatamente in base all’articolo 16 della direttiva 93/53/CEE e all’articolo 57
 della legge sulle epizoozie.
 
@@ -20233,43 +20213,83 @@ Comunità europea
 
 Svizzera
 
-1. Ordinanza del 27 maggio 1981 sulla
 Regolamento (CE) n. 999/2001 del
-protezione degli animali (OPAn),
 Parlamento europeo e del Consiglio, del
-modificata da ultimo il 27 giugno
 22 maggio 2001, recante disposizioni
-2001 (RS 455.1), in particolare
 per la prevenzione, il controllo e
-l’articolo 64f (procedimenti di
 l’eradicazione di alcune encefalopatie
-stordimento)
-spongiformi trasmissibili (GU L 147
-del 31.5.2001, pag. 1), modificato da
-2. Ordinanza del 20 aprile 1988 conultimo dal regolamento (CE)
-cernente l’importazione, il transito e
-n. 876/2004 della Commissione, del
-l’esportazione di animali e prodotti
-29 aprile 2004, che modifica l’allegato
-animali (OITE), modificata da ultimo
-VIII del regolamento (CE) n. 999/2001
-il 23 giugno 2004 (RS 916.443.11),
-del Parlamento europeo e del Consiglio
-in particolare gli articoli 3 (Ufficio
-concernente gli scambi di ovini e caprifederale di veterinaria), 25–58 (imni da riproduzione (GU L 162 del
-portazione) e 64–77 (esportazione)
-30.4.2004, pag. 52)
-3. Ordinanza (1/90) del 13 giugno 1990
-concernente un divieto temporaneo
-all’importazione di ruminanti e di
-prodotti derivanti da tali animali
-provenienti dalla Gran Bretagna
-(RS 916.443.39)
-4. Legge del 9 ottobre 1992 sulle derrate alimentari (LDerr), modificata da
-ultimo il 21 marzo 2003 (RS 817.0),
-in particolare gli articoli 24 (ispezione e campionatura) e 40 (controllo
-delle derrate alimentari)
+spongiformi trasmissibili (GU L 147 del
+31.5.2001, pag. 1), modificato da ultimo
+dal regolamento (CE) n. 1234/2003
+della Commissione, del 10 luglio 2003,
+che modifica gli allegati I, IV e XI del
+regolamento (CE) n. 999/2001 del
+Parlamento europeo e del Consiglio e
+regolamento (CE) n. 1326/2001 relativo
 
+1. Ordinanza del 27 maggio 1981 sulla
+protezione degli animali (OPAn),
+modificata da ultimo il 27 giugno 2001
+(RS 455.1), in particolare l’articolo 64f
+(procedimenti di stordimento)
+
+282
+
+2. Ordinanza del 20 aprile 1988 concernente l’importazione, il transito e
+l’esportazione di animali e prodotti
+animali (OITE), modificata da ultimo
+l’8 marzo 2002 (RS 916.443.11), in
+particolare gli articoli 3 (Ufficio federale
+di veterinaria), 25–58 (importazione) e
+64–77 (esportazione)
+
+0.916.026.81
+
+Commercio di prodotti agricoli - Acc. con la CE
+
+Comunità europea
+
+alle encefalopatie spongiformi trasmissibili e all’alimentazione degli animali
+(GU L 173 dell’11.7.2003, pag. 6)
+
+Svizzera
+
+3. Ordinanza (1/90) del 13 giugno 1990
+concernente un divieto d’importazione
+temporaneo per ruminanti nonché per
+prodotti derivanti da tali animali provenienti dalla Gran Bretagna
+(RS 916.443.39)
+4. Legge federale del 9 ottobre 1992
+sulle derrate alimentari (LDerr), modificata da ultimo il 15 dicembre 2000
+(RS 817.0), in particolare gli articoli 24
+(ispezione e campionatura) e 40
+(controllo delle derrate alimentari)
+5. Ordinanza del 1° marzo 1995
+sull’igiene delle carni (OIgC), modificata da ultimo il 28 marzo 2001
+(RS 817.190), in particolare gli
+articoli 31–33 (controllo degli animali
+da macello), 48 (Compiti degli ispettori
+delle carni), e 49–54 (compiti dei
+controllori delle carni)
+6. Ordinanza del 1° marzo 1995 sulle
+derrate alimentari (ODerr), modificata
+da ultimo il 27 marzo 2002 (RS 817.02),
+e in particolare l’articolo 122 (parti del
+corpo di animali improprie al consumo)
+7. Ordinanza del 27 giugno 1995 sulle
+epizoozie (OFE), modificata da ultimo il
+17 ottobre 2001 (RS 916.401), in particolare gli articoli 6 (definizioni e
+abbreviature), 36 (patente), 61 (obbligo
+di notifica), 130 (sorveglianza del
+bestiame svizzero), da 175 a 185
+(encefalopatie spongiformi trasmissibili), 297 (esecuzione all’interno
+del Paese), 301 (compiti del veterinario
+cantonale), 303 (formazione e perfezionamento dei veterinari ufficiali) e 312
+(laboratori di diagnostica)
+8. Ordinanza del 10 giugno 1999 sul
+libro dei prodotti destinati all’alimentazione degli animali, (OLAIA),
+modificata da ultimo il 17 ottobre 2002
+(RS 916.307.1), in particolare
 283
 
 0.916.026.81
@@ -20280,42 +20300,42 @@ Agricoltura
 
 Svizzera
 
-5. Ordinanza del 1° marzo 1995
-sull’igiene delle carni (OIgC) (RU
-1995 1666), modificata da ultimo il
-23 giugno 2004 (RU 2004 3079), in
-particolare gli articoli 31–33 (controllo degli animali da macello), 48
-(compiti degli ispettori delle carni) e
-49–54 (compiti dei controllori delle
-carni)
-6. Ordinanza del 1° marzo 1995 sulle
-derrate alimentari (ODerr) (RU 1995
-1491), modificata da ultimo il
-23 giugno 2004 (RU 2004 3065), e
-in particolare l’articolo 122 (parti
-della carcassa improprie al consumo)
-7. Ordinanza del 27 giugno 1995 sulle
-epizoozie (OFE), modificata da ultimo il 23 giugno 2004 (RS 916.401),
-in particolare gli articoli 6 (definizioni e abbreviature), 36 (patente),
-61 (obbligo di notifica), 130 (sorveglianza del bestiame svizzero),
-175–185 (encefalopatie spongiformi
-trasmissibili), 297 (esecuzione
-all’interno del Paese), 301 (compiti
-del veterinario cantonale), 303
-(formazione e perfezionamento dei
-veterinari ufficiali) e 312 (laboratori
-di diagnostica)
-8. Ordinanza del 10 giugno 1999 sul
-libro dei prodotti destinati all’alimentazione degli animali, (OLA1A),
-modificata da ultimo il 15 dicembre
-2003 (RS 916.307.1), in particolare
-l’articolo 28 (trasporto di alimenti
-per animali da reddito), l’allegato 1,
-parte 9 (prodotti di animali terrestri),
-parte 10 (pesci, altri animali marini,
-relativi prodotti e sottoprodotti) e
-l’allegato 4 (elenco delle sostanze
-vietate)
+l’articolo 28 (trasporto di alimenti per
+animali da reddito), l’allegato 1 parte 9
+(prodotti di animali terrestri), parte 10
+(pesci, altri animali marini, relativi
+prodotti e sottoprodotti), e l’allegato 4
+(lista delle sostanze vietate)
+B. Modalità di applicazione particolari
+1. Il laboratorio comune di riferimento per l’encefalopatia spongiforme bovina
+(BSE) è: Veterinary Laboratories Agency, Woodham Lane New Haw, Addlestone,
+Surrey KT15 3NB, United Kingdom. La Svizzera si fa carico delle spese ad essa
+imputabili per le operazioni derivanti da questa designazione. La funzione e
+l’incarico di questo laboratorio sono quelli previsti dall’allegato X capitolo B del
+regolamento (CE) n. 999/2001.
+2. In applicazione dell’articolo 57 della legge sulle epizoozie, la Svizzera dispone di
+un piano di emergenza per l’esecuzione delle misure di lotta contro la BSE.
+3. In applicazione dell’articolo 12 del regolamento (CE) n. 999/2001, negli Stati
+membri della Comunità, gli animali nei quali si sospetta la presenza di infezione da
+encefalopatia spongiforme trasmissibile sono sottoposti ad una limitazione ufficiale
+di movimento in attesa dei risultati di un’indagine clinica ed epidemiologica effettuata dall’autorità competente, oppure sono uccisi per essere esaminati in laboratorio
+sotto sorveglianza ufficiale.
+In applicazione dell’articolo 177 dell’ordinanza sulle epizoozie, la Svizzera vieta la
+macellazione dell’animale in caso di sospetto di BSE. L’animale sospetto deve
+essere ucciso in modo incruento e la sua carcassa deve essere incenerita; il cervello
+dell’animale deve essere inviato al laboratorio svizzero di riferimento per la BSE.
+In applicazione dell’articolo 10 dell’ordinanza sulle epizoozie, l’identificazione dei
+bovini in Svizzera si effettua tramite un sistema di identificazione permanente che
+consente di risalire alla fattrice e alla mandria di origine e di constatare che non sono
+nati da femmine per le quali si sospetta o è confermata la presenza di encefalopatia
+spongiforme bovina.
+In applicazione degli articoli 178 e 179 dell’ordinanza sulle epizoozie, in caso di
+diagnosi di BSE, in Svizzera vengono uccisi tanto gli animali infetti quanto i loro
+discendenti diretti. Dal 1° luglio 1999, si procede ugualmente all’uccisione dell’intera coorte (l’uccisione della mandria è stata in uso dal 14 dicembre 1996 al
+30 giugno 1999).
+4. In applicazione dell’articolo 7 del regolamento (CE) n. 999/2001, gli Stati membri della Comunità vietano la somministrazione di proteine animali trasformate ad
+animali d’allevamento che sono tenuti, ingrassati o allevati per la produzione di
+alimenti. Gli Stati membri della Comunità applicano un divieto totale di somministrare proteine derivate da animali ai ruminanti.
 
 284
 
@@ -20323,88 +20343,48 @@ Commercio di prodotti agricoli - Acc. con la CE
 
 0.916.026.81
 
-B. Modalità di applicazione particolari
-1. Il laboratorio comune di riferimento per l’encefalopatia spongiforme bovina
-(BSE) è: Veterinary Laboratories Agency, Woodham Lane New Haw, Addlestone,
-Surrey KT15 3NB, Regno Unito. La Svizzera si fa carico delle spese ad essa imputabili per le operazioni derivanti da questa designazione. La funzione e i compiti di
-suddetto laboratorio sono quelli previsti dall’allegato X, capitolo B, del regolamento
-(CE) n. 999/2001.
-2. In applicazione dell’articolo 57 della legge sulle epizoozie, la Svizzera dispone di
-un piano d’emergenza per l’esecuzione delle misure di lotta contro la BSE.
-3. In applicazione dell’articolo 12 del regolamento (CE) n. 999/2001, negli Stati
-membri della Comunità, gli animali nei quali si sospetta la presenza d’infezione da
-encefalopatia spongiforme trasmissibile sono sottoposti ad una limitazione ufficiale
-di movimento in attesa dei risultati di un’indagine clinica ed epidemiologica effettuata dall’autorità competente, oppure sono abbattuti per essere esaminati in laboratorio sotto sorveglianza ufficiale.
-In applicazione dell’articolo 177 dell’ordinanza sulle epizoozie, la Svizzera vieta la
-macellazione dell’animale in caso di sospetto di BSE. L’animale sospetto deve
-essere abbattuto in modo incruento, la carcassa incenerita e il cervello inviato al
-laboratorio svizzero di riferimento per la BSE.
-In applicazione dell’articolo 10 dell’ordinanza sulle epizoozie, l’identificazione dei
-bovini in Svizzera si effettua tramite un sistema di identificazione permanente che
-consente di risalire alla fattrice e alla mandria d’origine e di constatare che non sono
-nati da femmine per le quali si sospetta o è confermata la presenza di encefalopatia
-spongiforme bovina.
-In applicazione degli articoli 178 e 179 dell’ordinanza sulle epizoozie, in caso di
-diagnosi di BSE, in Svizzera vengono abbattuti sia gli animali infetti sia i loro
-discendenti diretti. Dal 1° luglio 1999, si procede ugualmente all’abbattimento
-dell’intera coorte (l’abbattimento della mandria è stato in uso dal 14 dicembre 1996
-al 30 giugno 1999).
-4. In applicazione dell’articolo 7 del regolamento (CE) n. 999/2001, gli Stati membri della Comunità vietano la somministrazione di proteine animali trasformate ad
-animali d’allevamento che sono tenuti, ingrassati o allevati per la produzione di
-alimenti. Negli Stati membri della Comunità vige il divieto totale di somministrare
-proteine derivate da animali ai ruminanti.
-In applicazione dell’articolo 183 dell’ordinanza sulle epizoozie, la Svizzera ha
-adottato, con entrata in vigore il 1° gennaio 2001, il divieto totale di somministrare
-proteine animali agli animali di allevamento.
-5. In applicazione dell’articolo 6 del regolamento (CE) n. 999/2001 e conformemente all’allegato III, capitolo A, del medesimo regolamento, gli Stati membri della
-Comunità istituiscono un programma annuale di sorveglianza della BSE. Il programma prevede test diagnostici rapidi da effettuare su tutti i bovini di età superiore
-ai 24 mesi abbattuti d’urgenza, sui bovini morti nell’azienda o risultati contagiati a
-
+Ai sensi dell’articolo 183 dell’ordinanza sulle epizoozie, la Svizzera ha adottato, con
+entrata in vigore il 1° gennaio 2001, il divieto totale di somministrazione di proteine
+animali agli animali di allevamento.
+5. In applicazione dell’articolo 6 del regolamento (CE) n. 999/2001 e conformemente all’allegato III capitolo A del medesimo regolamento, gli Stati membri
+della Comunità attuano un programma annuale per la sorveglianza della BSE. Il
+programma prevede test diagnostici rapidi da effettuare su tutti i bovini di età superiore ai 24 mesi macellati d’urgenza, sui bovini morti nell’azienda o risultati contagiati a seguito di un’ispezione ante mortem e su tutti i bovini di età superiore ai
+30 mesi macellati ai fini del consumo umano.
+I test diagnostici rapidi per la BSE utilizzati dalla Svizzera sono elencati all’allegato
+X capitolo C del regolamento (CE) n. 999/2001.
+In applicazione dell’articolo 175a dell’ordinanza sulle epizoozie, la Svizzera sottopone obbligatoriamente a test diagnostici rapidi per la BSE tutti i bovini di età
+superiore ai 30 mesi macellati d’urgenza, i bovini morti nell’azienda o risultati
+contagiati a seguito di un’ispezione ante mortem, nonché un campione di bovini di
+età superiore ai 30 mesi macellati ai fini del consumo umano. È inoltre previsto un
+programma di controllo dei bovini di età superiore ai 20 mesi macellati ai fini del
+consumo umano, a discrezione degli operatori.
+6. Il Comitato misto veterinario è destinatario delle informazioni di cui all’articolo 6, al capitolo B dell’allegato III e all’allegato IV (3.II) del regolamento (CE)
+n. 999/2001.
+7. L’esecuzione dei controlli in loco è di competenza del Comitato misto veterinario, segnatamente ai sensi dell’articolo 21 del regolamento (CE) n. 999/2001 e
+dell’articolo 57 della legge sulle epizoozie.
+C. Informazioni complementari
+1. Dal 1° gennaio 2003, in applicazione dell’ordinanza del 20 novembre 2002
+concernente l’assegnazione di contributi ai costi per l’eliminazione dei rifiuti di
+origine animale nel 2003 (RS 916.406), la Svizzera ha introdotto incentivi finanziari
+a favore degli allevamenti in cui sono nati i bovini e dei macelli in cui questi ultimi
+sono macellati, sempreché essi rispettino le procedure di dichiarazione dei movimenti di bestiame previste dalla legislazione in vigore.
+2. In applicazione dell’articolo 8 del regolamento (CE) n. 999/2001 e conformemente all’allegato XI punto 1 del medesimo regolamento, gli Stati membri della
+Comunità rimuovono e distruggono i materiali specifici a rischio (MSR). La colonna
+vertebrale dei bovini di età superiore ai 12 mesi è annoverata tra detti materiali.
+In applicazione degli articoli 181 e 182 dell’ordinanza sulle epizoozie e dell’articolo 122 dell’ordinanza sulle derrate alimentari, la Svizzera ha adottato una politica di
+rimozione dei MSR dalla catena alimentare animale e umana. La colonna vertebrale
+dei bovini di età superiore ai 30 mesi è annoverata tra gli MSR.
+3. Il regolamento (CE) n. 1774/2002 del Parlamento europeo e del Consiglio definisce le norme sanitarie relative ai sottoprodotti di origine animale non destinati al
+consumo umano applicabili agli Stati membri della Comunità.
 285
 
 0.916.026.81
 
 Agricoltura
 
-seguito di un’ispezione ante mortem e su tutti i bovini di età superiore ai 30 mesi
-macellati ai fini del consumo umano.
-I test diagnostici rapidi per la BSE utilizzati dalla Svizzera sono elencati all’allegato X, capitolo C, del regolamento (CE) n. 999/2001.
-In applicazione dell’articolo 175a dell’ordinanza sulle epizoozie, la Svizzera sottopone obbligatoriamente a test diagnostici rapidi tutti i bovini di età superiore ai
-30 mesi abbattuti d’urgenza, i bovini morti nell’azienda o risultati contagiati a seguito di un’ispezione ante mortem, nonché un campione di bovini di età superiore ai
-30 mesi macellati ai fini del consumo umano. È inoltre previsto un programma di
-controllo dei bovini di età superiore ai 20 mesi macellati ai fini del consumo umano,
-a discrezione degli operatori.
-6. Spetta al Comitato misto veterinario fornire le informazioni di cui all’articolo 6 e
-al capitolo B dell’allegato III e all’allegato IV (3.II) del regolamento (CE)
-n. 999/2001.
-7. L’esecuzione dei controlli in loco è di competenza del Comitato misto veterinario, segnatamente a titolo dell’articolo 21 del regolamento (CE) n. 999/2001 e
-dell’articolo 57 della legge sulle epizoozie.
-
-C. Informazioni supplementari
-1. Dal 1° gennaio 2003, in applicazione dell’ordinanza del 20 novembre 2002
-concernente l’assegnazione di contributi ai costi per l’eliminazione dei rifiuti
-d’origine animale nel 2003 (RU 2002 4325), la Svizzera ha introdotto incentivi
-finanziari a favore degli allevamenti in cui sono nati i bovini e dei macelli in cui
-questi ultimi sono macellati, sempreché essi rispettino le procedure di dichiarazione
-dei movimenti di bestiame previste dalla legislazione in vigore.
-2. In applicazione dell’articolo 8 del regolamento (CE) n. 999/2001 e conformemente all’allegato XI, punto 1, del medesimo regolamento, gli Stati membri della
-Comunità rimuovono e distruggono i materiali specifici a rischio (MSR). La colonna
-vertebrale dei bovini di età superiore ai 12 mesi è annoverata tra gli MSR.
-In applicazione degli articoli 181 e 182 dell’ordinanza sulle epizoozie e dell’articolo 122 dell’ordinanza sulle derrate alimentari, la Svizzera ha adottato una politica
-di rimozione dei MSR dalla catena alimentare animale e umana. La colonna vertebrale dei bovini di età superiore ai 30 mesi è annoverata tra gli MSR.
-3. Il regolamento (CE) n. 1774/2002 del Parlamento europeo e del Consiglio (GU L
-273 del 10.10.2002, pag. 1) definisce le norme sanitarie relative ai sottoprodotti
-d’origine animale non destinati al consumo umano applicabili agli Stati membri
-della Comunità.
-In applicazione dell’articolo 13 dell’ordinanza concernente l’eliminazione dei sottoprodotti d’origine animale, in Svizzera sono inceneriti i sottoprodotti d’origine
-animale di categoria 1, compresi i materiali specifici a rischio e gli animali morti
-nell’azienda.
-
-286
-
-0.916.026.81
-
-Commercio di prodotti agricoli - Acc. con la CE
+In applicazione dell’articolo 4a dell’ordinanza concernente l’eliminazione dei rifiuti
+di origine animale, in Svizzera devono essere inceneriti i sottoprodotti di origine
+animale, compresi i materiali specifici a rischio e gli animali morti nell’azienda.
 
 VIII. Altre malattie
 A. Legislazioni
@@ -20412,66 +20392,63 @@ Comunità europea
 
 Svizzera
 
-1. Legge del 1° luglio 1966 sulle epizoDirettiva 92/119/CEE del Consiglio,
-ozie (LFE), modificata da ultimo il
-del 17 dicembre 1992, che introduce
-20 giugno 2003 (RS 916.40), in parmisure generali di lotta contro alcune
-ticolare gli articoli 1, 1a e 9a (misure
-malattie degli animali nonché misure
-contro le epizoozie molto contagiose,
-specifiche per la malattia vescicolare
-scopi della lotta) e 57 (disposizioni
-dei suini (GU L 62 del 15.3.1993,
-di esecuzione di carattere tecnico,
-pag. 69), modificata da ultimo dall’atto
+Direttiva 92/119/CEE del Consiglio, del
+17 dicembre 1992, che introduce misure
+generali di lotta contro alcune malattie
+degli animali nonché misure specifiche
+per la malattia vescicolare dei suini
+(GU L 62 del 15.3.1993, pag. 69),
+modificata da ultimo dalla direttiva
+2002/60/CE del Consiglio,
+del 27 giugno 2002, recante disposizioni
+specifiche per la lotta contro la peste
+suina africana e recante modifica della
+direttiva 92/119/CEE per quanto
+riguarda la malattia di Teschen e la peste
+suina africana (GU L 192 del 20.7.2002,
+pag. 27)
+
+1. Legge del 1° luglio 1966 sulle
+epizoozie (LFE), modificata da ultimo il
+15 dicembre 2000 (RS 916.40), in
+particolare gli articoli 1, 1a e 9a (misure
+contro le epizoozie fortemente
+contagiose) e 57 (disposizioni di
+esecuzione di carattere tecnico,
 collaborazione internazionale)
-relativo alle condizioni di adesione
-all’Unione europea della Repubblica
 2. Ordinanza del 27 giugno 1995 sulle
-ceca, della Repubblica di Estonia, della
-epizoozie (OFE), modificata da ultiRepubblica di Cipro, della Repubblica
-mo il 23 giugno 2004 (RS 916.401),
-di Lettonia, della Repubblica di Lituain particolare gli articoli 2 (epizoozie
-nia, della Repubblica di Ungheria, della
-molto contagiose), 49 (manipolazioRepubblica di Malta, della Repubblica
-ne di microrganismi patogeni per
-di Polonia, della Repubblica di Slovel’animale), 73 e 74 (pulizia e disinfenia e della Repubblica slovacca e agli
-zione), 77–98 (disposizioni comuni
-adattamenti dei trattati sui quali si
-riguardanti le epizoozie molto contafonda l’Unione europea – Allegato II:
-giose), 103–105 (misure specifiche
-Elenco di cui all’articolo 20 dell’Atto di
-riguardanti la lotta contro la malattia
-adesione –
-vescicolare dei suini)
-6. Agricoltura – B. Normativa veteri3.
-Ordinanza
-del 14 giugno 1999
-naria e fitosanitaria – I. Normativa
+epizoozie (OFE), modificata da ultimo il
+17 ottobre 2001 (RS 916.401), in particolare gli articoli 2 (epizoozie altamente
+contagiose), 49 (manipolazione di
+microrganismi patogeni per gli animali),
+73 e 74 (pulizia, disinfezione e
+disinfestazione), 77–98 (disposizioni
+comuni riguardanti le epizoozie
+altamente contagiose), 103–105
+(disposizioni specifiche riguardanti la
+lotta contro la malattia vescicolare dei
+suini)
+3. Ordinanza del 14 giugno 1999
 sull’organizzazione del Dipartimento
-veterinaria (GU L 236 del 23.9.2003,
-federale dell’economia, modificata
-pag. 381)
-da ultimo il 5 dicembre 2003
-(RS 172.216.1), in particolare l’articolo 8 (laboratorio di riferimento)
+federale dell’economia (Org-DFE)
+(RS 172.216.1), in particolare
+l’articolo 8 (laboratorio di riferimento)
 
 B. Modalità di applicazione particolari
-1. Nei casi di cui all’articolo 6 della direttiva 92/119/CEE, l’informazione avrà
-luogo nell’ambito del Comitato misto veterinario.
+1. Nei casi di cui all’articolo 6 della direttiva 92/119/CEE, lo scambio di informazioni avviene nell’ambito del Comitato misto veterinario.
 2. Il laboratorio comune di riferimento per la malattia vescicolare dei suini è: AFR
 Institute for Animal Health, Pirbright Laboratory, Ash Road, Pirbright, Woking
-Surrey, GU240NF, Regno Unito. La Svizzera si fa carico delle spese ad essa imputabili per le operazioni derivanti da questa designazione. La funzione e i compiti di
-suddetto laboratorio sono quelli previsti dall’allegato III della direttiva 92/119/CEE.
-3. In applicazione dell’articolo 97 dell’ordinanza sulle epizoozie, la Svizzera dispone di un piano d’emergenza. Tale piano è oggetto della disposizione d’esecuzione
-tecnica n. 95/65, emessa dall’Ufficio federale di veterinaria.
-287
+Surrey, GU240NF, United Kingdom. La Svizzera si fa carico delle spese ad essa
+imputabili per le operazioni derivanti da questa designazione. La funzione e l’incari286
 
 0.916.026.81
 
-Agricoltura
+Commercio di prodotti agricoli - Acc. con la CE
 
-4. L’esecuzione dei controlli in loco è di competenza del Comitato misto veterinario, segnatamente in base all’articolo 22 della direttiva 92/119/CEE e all’articolo 57
-della legge sulle epizoozie.
+co di questo laboratorio sono quelli previsti dall’allegato III della direttiva
+92/119/CEE.
+3. In applicazione dell’articolo 97 dell’ordinanza sulle epizoozie, la Svizzera dispone di un piano di emergenza. Questo piano di emergenza è oggetto della disposizione di esecuzione tecnica n. 95/65, emessa dall’Ufficio federale di veterinaria.
+4. L’esecuzione dei controlli in loco è di competenza del Comitato misto veterinario, segnatamente ai sensi dell’articolo 22 della direttiva 92/119/CEE e dell’articolo 57 della legge sulle epizoozie.
 
 IX. Notifica delle malattie
 A. Legislazioni
@@ -20479,44 +20456,44 @@ Comunità europea
 
 Svizzera
 
-Direttiva 82/894/CEE del Consiglio,
-del 21 dicembre 1982, concernente la
+Direttiva 82/894/CEE del Consiglio, del
+21 dicembre 1982, concernente la
 notifica delle malattie degli animali
 nella Comunità (GU L 378 del
 31.12.1982, pag. 58), modificata da
-ultimo dalla decisione 2004/216/CE
-della Commissione, del 1° marzo 2004,
+ultimo dalla decisione 2002/788/CE
+della Commissione, del 10 ottobre 2002,
 che modifica la direttiva 82/894/CEE
-del Consiglio concernente la notifica
-delle malattie degli animali nella
-Comunità al fine di includere talune
-malattie degli equidi e talune malattie
-delle api nell’elenco delle malattie
-soggette a denuncia (GU L 67 del
-5.3.2004, pag. 27)
+del Consiglio, del 21 dicembre 1982,
+concernente la notifica delle malattie
+degli animali nella Comunità (GU L 274
+dell’11.10.2002, pag. 33)
 
-1. Legge del 1° luglio 1966 sulle epizoozie (LFE), modificata da ultimo il
-20 giugno 2003 (RS 916.40), in particolare gli articoli 11 (denuncia e
-dichiarazione delle malattie) e 57
-(disposizioni di esecuzione di
-carattere tecnico, collaborazione
-internazionale)
+1. Legge del 1° luglio 1966 sulle
+epizoozie (LFE), modificata da ultimo il
+15 dicembre 2000 (RS 916.40),
+in particolare gli articoli 11 (annuncio e
+notificazione delle malattie) e 57
+(disposizioni di esecuzione di carattere
+tecnico, collaborazione internazionale)
 2. Ordinanza del 27 giugno 1995 sulle
-epizoozie (OFE), modificata da ultimo il 23 giugno 2004 (RS 916.401),
-in particolare gli articoli 2–5 (malattie considerate), 59–65 e 291 (obbligo di denuncia, notifica), 292–299
-(sorveglianza, esecuzione, assistenza
-amministrativa)
+epizoozie (OFE), modificata da ultimo il
+17 ottobre 2001 (RS 916.401),
+in particolare gli articoli 2–5 (epizoozie
+considerate), 59–65 e 291 (obblighi di
+denuncia, notifica), 292–299 (vigilanza,
+esecuzione, assistenza amministrativa)
 
 B. Modalità di applicazione particolari
-La Commissione, in collaborazione con l’Ufficio federale di veterinaria, include la
-Svizzera nel sistema di notifica delle malattie degli animali previsto dalla direttiva
+La Commissione, in collaborazione con l’Ufficio federale di veterinaria, incorpora la
+Svizzera al sistema di notifica delle malattie degli animali previsto dalla direttiva
 82/894/CEE.
 
-288
+287
 
 0.916.026.81
 
-Commercio di prodotti agricoli - Acc. con la CE
+Agricoltura
 
 Appendice 245
 
@@ -20527,66 +20504,64 @@ Comunità europea
 
 Svizzera
 
-Direttiva 64/432/CEE del Consiglio,
-del 26 giugno 1964, relativa a problemi
-di polizia sanitaria in materia di scambi
+Direttiva 64/432/CEE del Consiglio, del
+26 giugno 1964, relativa a problemi di
+polizia sanitaria in materia di scambi
 intracomunitari di animali delle specie
-bovina e suina (GU 121 del 29.7.1964,
-pag. 1977/64), modificata da ultimo
-dal regolamento (CE) n. 21/2004 del
-Consiglio, del 17 dicembre 2003, che
-istituisce un sistema di identificazione
-e di registrazione degli animali delle
-specie ovina e caprina e che modifica il
-regolamento (CE) n. 1782/2003 e le
-direttive 92/102/CEE e 64/432/CEE
-(GU L 5 del 9.1.2004, pag. 8)
+bovina e suina (GU L 121 del
+29.7.1964, pag. 1977/64), modificata
+da ultimo dal regolamento (CE)
+n. 1226/2002 della Commissione,
+dell’8 luglio 2002, che modifica
+l’allegato B della direttiva 64/432/CEE
+del Consiglio (GU L 179 del 9.7.2002,
+pag. 13)
 
 1. Ordinanza del 27 giugno 1995 sulle
-epizoozie (OFE), modificata da
-ultimo il 23 giugno 2004
-(RS 916.401), in particolare gli articoli 27–31 (mercati, esposizioni),
-34–37 (commercio), 73 e 74 (pulizia
-e disinfezione), 116–121 (peste suina africana), 135–141 (malattia di
-Aujeszky), 150–157 (brucellosi
-bovina), 158–165 (tubercolosi),
-166–169 (leucosi bovina enzootica),
-170–174 (IBR/IPV), 175–195 (encefalopatie spongiformi), 186–189
-(infezioni genitali bovine), 207–211
-(brucellosi suina), 297 (riconoscimento dei mercati, centri di raccolta,
-stazioni di disinfezione)
-2. Ordinanza del 20 aprile 1988 concernente l’importazione, il transito e
-l’esportazione di animali e di prodotti animali (OITE), modificata da
-ultimo il 23 giugno 2004
-(RS 916.443.11)
+epizoozie (OFE), modificata da ultimo il
+17 ottobre 2001 (RS 916.401), in particolare gli articoli 27–31 (mercati, esposizioni), 34–37 (commercio), 73 e 74
+(pulizia e disinfezione), 116–121 (peste
+suina africana), 135–141 (malattia di
+Aujeszky), 150–157 brucellosi bovina),
+158–165 (tubercolosi), 166–169 (leucosi
+bovina enzootica), 170–174 (IBR / IPV),
+175–195 (encefalopatie spongiformi),
+186–189 (infezioni genitali bovine),
+207–211 (brucellosi suina), 297 (riconoscimento dei mercati, centri di raccolta,
+impianti di disinfezione)
+2. Ordinanza del 20 aprile 1988
+concernente l’importazione, il transito e
+l’esportazione di animali e prodotti
+animali, modificata da ultimo l’8 marzo
+2002 (RS 916.443.11)
 
 B. Modalità di applicazione particolari
-1. In applicazione dell’articolo 297, primo comma, dell’ordinanza sulle epizoozie,
-l’Ufficio federale di veterinaria procederà al riconoscimento dei centri di raccolta
-definiti all’articolo 2 della direttiva 64/432/CEE. Ai fini dell’applicazione del presente allegato, in conformità con le disposizioni degli articoli 11, 12 e 13 della
-direttiva 64/432/CEE, la Svizzera istituisce l’elenco dei centri di raccolta riconosciuti, dei trasportatori e dei commercianti.
+1. In applicazione dell’articolo 297 capoverso 1 dell’ordinanza sulle epizoozie,
+l’Ufficio federale di veterinaria procede al riconoscimento dei centri di raccolta
+definiti all’articolo 2 della direttiva 64/432/CEE.
+2. L’informazione di cui all’articolo 11 paragrafo 3 della direttiva 64/432/CEE ha
+luogo nell’ambito del Comitato misto veterinario.
+3. Ai fini del presente allegato si riconosce che la Svizzera soddisfa le condizioni di
+cui all’allegato A parte II paragrafo 7 della direttiva 64/432/CEE per quanto riguarda
+la brucellosi bovina. Ai fini del mantenimento della qualifica, per il bestiame bovi-
+
 45
 
-Nuovo testo giusta l’art. 1 della Dec. n. 2/2004 del Comitato misto veterinario
-del 9 dic. 2004 (RU 2006 675).
+288
 
-289
+Nuovo testo giusta l’art. 1 della Dec. n. 2/2003 del 25 nov. 2003 del Comitato
+(RU 2004 2255).
+
+Commercio di prodotti agricoli - Acc. con la CE
 
 0.916.026.81
 
-Agricoltura
-
-2. L’informazione di cui all’articolo 11, paragrafo 3, della direttiva 64/432/CEE ha
-luogo nell’ambito del Comitato misto veterinario.
-3. Ai fini del presente allegato si riconosce che la Svizzera soddisfa le condizioni di
-cui all’allegato A, parte II, paragrafo 7, della direttiva 64/432/CEE per quanto
-riguarda la brucellosi bovina. Ai fini del mantenimento della qualifica, per il bestiame bovino, di ufficialmente indenne da brucellosi, la Svizzera s’impegna a soddisfare le condizioni seguenti:
+no, di ufficialmente indenne da brucellosi, la Svizzera si impegna a soddisfare le
+condizioni seguenti:
 a)
 
-ogni animale della specie bovina sospetto di essere infetto da brucellosi deve
-essere notificato alle autorità competenti e sottoposto alle prove ufficiali di
-ricerca della brucellosi, che comprendono almeno due prove sierologiche
-con fissazione del complemento, nonché un esame microbiologico di campioni adeguati prelevati in caso di aborto;
+qualunque animale della specie bovina sospetto di essere infetto da brucellosi deve essere notificato alle autorità competenti e sottoposto alle prove ufficiali di ricerca della brucellosi, che comprendono almeno due prove sierologiche con fissazione del complemento nonché un esame microbiologico di
+campioni adeguati prelevati in caso di aborto;
 
 b)
 
@@ -20596,17 +20571,19 @@ indenne da brucellosi è sospesa per la mandria di cui fa (fanno) parte
 l’animale (o gli animali) sospetto(i) della specie bovina.
 
 Informazioni dettagliate sul bestiame sieropositivo sono comunicate al Comitato
-misto veterinario unitamente ad una relazione epidemiologica. Se una delle condizioni di cui all’allegato A, parte II, paragrafo 7, primo comma, della direttiva
-64/432/CEE non è più soddisfatta dalla Svizzera, l’Ufficio federale di veterinaria ne
+misto veterinario unitamente ad una relazione epidemiologica. Se una delle condizioni di cui all’allegato A parte II paragrafo 7 primo comma della direttiva
+64/432/CEE non è più soddisfatta dalla Svizzera, l’Ufficio veterinario federale ne
 informa immediatamente la Commissione. La situazione viene esaminata nell’ambito del Comitato misto veterinario al fine di rivedere le disposizioni del presente
 paragrafo.
 4. Ai fini del presente allegato si riconosce che la Svizzera soddisfa le condizioni di
-cui all’allegato A, parte I, paragrafo 4, della direttiva 64/432/CEE per quanto riguarda la tubercolosi bovina. Ai fini del mantenimento della qualifica, per il bestiame
-bovino, di ufficialmente indenne da tubercolosi, la Svizzera s’impegna a soddisfare
+cui all’allegato A parte I paragrafo 4 della direttiva 64/432/CEE per quanto riguarda
+la tubercolosi bovina. Ai fini del mantenimento della qualifica, per il bestiame
+bovino, di ufficialmente indenne da tubercolosi, la Svizzera si impegna a soddisfare
 le condizioni seguenti:
 a)
 
-è istituito un sistema d’identificazione che permetta, per ogni bovino, di risalire alla mandria d’origine;
+è istituito un sistema di identificazione che permetta, per ogni bovino, di
+risalire alla mandria di origine;
 
 b)
 
@@ -20621,48 +20598,45 @@ essere notificato alle autorità competenti;
 d)
 
 in ogni caso, le autorità competenti procedono alle indagini necessarie per
-smentire o confermare il sospetto, comprese le ricerche a valle per le mandrie d’origine e di transito; se vengono scoperte lesioni sospette di tubercolosi al momento dell’autopsia o della macellazione, le autorità competenti
-sottopongono tali lesioni ad un esame di laboratorio;
+smentire o confermare il sospetto, comprese le ricerche a valle per le mandrie di origine e di transito. Se vengono scoperte lesioni sospette di tubercolosi al momento dell’autopsia o della macellazione, le autorità competenti
+sottopongono queste lesioni ad un esame di laboratorio;
 
 e)
 
-la qualifica di ufficialmente indenne da tubercolosi per le mandrie d’origine
+la qualifica di ufficialmente indenne da tubercolosi per le mandrie di origine
 e di transito dei bovini sospetti è sospesa fino a che gli esami clinici o di
 laboratorio o le prove alla tubercolina abbiano escluso l’esistenza della
 tubercolosi bovina;
-
-290
-
-Commercio di prodotti agricoli - Acc. con la CE
-
-0.916.026.81
 
 f)
 
 quando il sospetto di tubercolosi è confermato dalle prove alla tubercolina,
 dagli esami clinici o di laboratorio, la qualifica di bestiame ufficialmente
-indenne da tubercolosi per le mandrie d’origine e di transito viene ritirata;
+indenne da tubercolosi per le mandrie di origine e di transito viene ritirata;
 
 g)
 
 la qualifica di ufficialmente indenne da tubercolosi non è riconosciuta finché
-tutti gli animali considerati infetti siano stati eliminati dalla mandria, i locali
-e l’attrezzatura disinfettati e tutti gli animali rimanenti, di età superiore a sei
-settimane, abbiano reagito negativamente ad almeno due iniezioni ufficiali
-di tubercolina per via intradermica, effettuate conformemente all’allegato B
-della direttiva 64/432/CEE, di cui la prima effettuata almeno sei mesi dopo
-che l’animale infetto ha lasciato la mandria e la seconda almeno sei mesi
-dopo la prima.
+tutti gli animali considerati infetti sono stati eliminati dalla mandria, i locali
+289
 
+0.916.026.81
+
+Agricoltura
+
+e l’attrezzatura sono stati disinfettati e tutti gli animali rimanenti, di età superiore a sei settimane, hanno reagito negativamente ad almeno due iniezioni
+ufficiali di tubercolina per via intradermica, effettuate conformemente
+all’allegato B della direttiva 64/432/CEE, di cui la prima effettuata almeno
+sei mesi dopo che l’animale infetto ha lasciato la mandria e la seconda almeno sei mesi dopo la prima.
 Informazioni dettagliate sul bestiame contaminato sono comunicate al Comitato
-misto veterinario unitamente ad una relazione epidemiologica. Se una delle condizioni di cui all’allegato A, parte I, paragrafo 4, primo comma, della direttiva
+misto veterinario unitamente ad una relazione epidemiologica. Se una delle condizioni di cui all’allegato A parte I paragrafo 4 primo comma della direttiva
 64/432/CEE non è più soddisfatta dalla Svizzera, l’Ufficio federale di veterinaria ne
 informa immediatamente la Commissione. La situazione viene esaminata nell’ambito del Comitato misto veterinario al fine di rivedere le disposizioni del presente
 paragrafo.
 5. Ai fini del presente allegato si riconosce che la Svizzera soddisfa le condizioni
-previste all’allegato D, capitolo I (F) della direttiva 64/432/CEE per quanto riguarda
+previste all’allegato D capitolo I (F) della direttiva 64/432/CEE per quanto riguarda
 la leucosi bovina enzootica. Ai fini del mantenimento della qualifica, per il bestiame
-bovino, di ufficialmente indenne da leucosi bovina enzootica, la Svizzera s’impegna
+bovino, di ufficialmente indenne da leucosi bovina enzootica, la Svizzera si impegna
 a soddisfare le condizioni seguenti:
 a)
 
@@ -20684,38 +20658,37 @@ del controllo delle carni deve essere notificato alle autorità competenti;
 d)
 
 in caso di sospetto o di accertamento di leucosi bovina enzootica, la qualifica
-di ufficialmente indenne è sospesa per il bestiame interessato fino alla revoca del sequestro;
+di ufficialmente indenne è sospesa per il bestiame interessato fino all’abolizione del sequestro;
 
 e)
 
-il sequestro è revocato se, dopo l’eliminazione degli animali contaminati e,
-se necessario, della loro prole, due esami sierologici effettuati ad almeno
+il sequestro è abolito se, dopo l’eliminazione degli animali contaminati e, se
+necessario, della loro prole, due esami sierologici effettuati ad almeno
 90 giorni di intervallo hanno dato risultato negativo.
 
 Se la leucosi bovina enzootica è stata accertata nello 0,2 % delle mandrie, l’Ufficio
 federale di veterinaria ne informa immediatamente la Commissione. La situazione
 viene esaminata nell’ambito del Comitato misto veterinario al fine di rivedere le
 disposizioni del presente paragrafo.
-
-291
-
-0.916.026.81
-
-Agricoltura
-
 6. Ai fini dell’applicazione del presente allegato si riconosce che la Svizzera è
 ufficialmente indenne da rinotracheite contagiosa bovina. Ai fini del mantenimento
-di questa qualifica, la Svizzera s’impegna a soddisfare le condizioni seguenti:
+di questa qualifica, la Svizzera si impegna a soddisfare le condizioni seguenti:
 a)
+
+290
 
 il bestiame svizzero è sorvegliato tramite un controllo per sondaggio; il
 volume del campionamento è determinato in modo da affermare, con
-un’affidabilità del 99 %, che meno dello 0,2 % delle mandrie è contaminato
+un’affidabilità del 99 %, che meno dello 0,1 % delle mandrie è contaminato
 dalla rinotracheite contagiosa bovina;
+
+Commercio di prodotti agricoli - Acc. con la CE
+
+0.916.026.81
 
 b)
 
-i tori d’allevamento d’età superiore a 24 mesi devono essere sottoposti
+i tori di allevamento di età superiore a 24 mesi devono essere sottoposti
 annualmente ad un esame sierologico;
 
 c)
@@ -20728,25 +20701,26 @@ d)
 
 in caso di sospetto o di accertamento di rinotracheite contagiosa bovina, la
 qualifica di ufficialmente indenne è sospesa per il bestiame interessato fino
-alla revoca del sequestro;
+all’abolizione del sequestro;
 
 e)
 
-il sequestro è revocato se un esame sierologico effettuato almeno 30 giorni
+il sequestro è abolito se un esame sierologico effettuato almeno 30 giorni
 dopo l’eliminazione degli animali contaminati ha dato risultato negativo.
 
 Dato il riconoscimento della qualifica della Svizzera, le disposizioni della decisione
-2004/558/CE (GU L 249 del 23.7.2004, pag. 20) si applicano mutatis mutandis.
-L’Ufficio federale di veterinaria informa immediatamente la Commissione di qualsiasi modifica delle condizioni che hanno motivato il riconoscimento di tale qualifica. La situazione viene esaminata nell’ambito del Comitato misto veterinario, al
-fine di rivedere le disposizioni del presente paragrafo.
+93/24/CEE, modificata da ultimo dalla decisione 2000/502/CE (GU L 200
+dell’8.8.2000, pag. 62) si applicano mutatis mutandis.
+L’Ufficio federale di veterinaria informa immediatamente la Commissione di qualsiasi modifica delle condizioni che hanno motivato il riconoscimento di tale qualifica. La situazione viene esaminata nell’ambito del Comitato misto veterinario, al fine
+di rivedere le disposizioni del presente paragrafo.
 7. Ai fini dell’applicazione del presente allegato si riconosce che la Svizzera è
 ufficialmente indenne dalla malattia di Aujeszky. Ai fini del mantenimento di questa
-qualifica, la Svizzera s’impegna a soddisfare le condizioni seguenti:
+qualifica, la Svizzera si impegna a soddisfare le condizioni seguenti:
 a)
 
 il bestiame svizzero è sorvegliato tramite un controllo per sondaggio; il
 volume del campionamento è determinato in modo da affermare, con
-un’affidabilità del 99 %, che meno dello 0,2 % delle mandrie è contaminato
+un’affidabilità del 99 %, che meno dello 0,1 % delle mandrie è contaminato
 dalla malattia di Aujeszky;
 
 b)
@@ -20757,14 +20731,72 @@ alle prove ufficiali di ricerca della malattia di Aujeszky tra cui prove virolog
 c)
 
 in caso di sospetto o di accertamento della malattia di Aujeszky, la qualifica
-di ufficialmente indenne è sospesa per il bestiame interessato fino alla revoca del sequestro;
+di ufficialmente indenne è sospesa per il bestiame interessato fino all’abolizione del sequestro;
 
 d)
 
-il sequestro è revocato se, dopo l’eliminazione degli animali contaminati,
-due esami sierologici effettuati ad almeno 21 giorni di intervallo su tutti gli
-animali riproduttori e su un numero rappresentativo di animali da ingrasso
-hanno dato un risultato negativo.
+il sequestro è abolito se, dopo l’eliminazione degli animali contaminati, due
+esami sierologici effettuati su tutti gli animali riproduttori e su un numero
+rappresentativo di animali da ingrasso ad almeno 21 giorni di intervallo hanno dato un risultato negativo.
+
+Dato il riconoscimento della qualifica della Svizzera, le disposizioni della decisione
+2001/618/CE (GU L 215 del 9.8.2001, pag. 48), modificata da ultimo dalla decisione
+2002/270/CE (GU L 93 del 10.4.2002, pag. 7), si applicano mutatis mutandis.
+L’Ufficio federale di veterinaria informa immediatamente la Commissione di qualsiasi modifica delle condizioni che hanno motivato il riconoscimento di tale qualifica. La situazione viene esaminata nell’ambito del Comitato misto veterinario, al fine
+di rivedere le disposizioni del presente paragrafo.
+
+291
+
+0.916.026.81
+
+Agricoltura
+
+8. Per quanto riguarda la gastroenterite trasmissible del maiale (GET) e la sindrome
+respiratoria e riproduttiva dei suini (SRRS), la questione di eventuali garanzie supplementari è esaminata non appena possibile dal Comitato misto veterinario. La
+Commissione informa l’Ufficio federale di veterinaria dello sviluppo della questione.
+9. In Svizzera, l’Istituto di batteriologia veterinaria dell’Università di Berna è incaricato del controllo ufficiale delle tubercoline ai sensi dell’allegato B punto 4 della
+direttiva 64/432/CEE.
+10. In Svizzera, l’Istituto di batteriologia veterinaria dell’Università di Berna è
+incaricato del controllo ufficiale degli antigeni (brucellosi) ai sensi dell’Allegato C
+parte A punto 4 della direttiva 64/432/CEE.
+11. I bovini e i suini che sono oggetto di scambi tra gli Stati Membri della Comunità
+e la Svizzera devono essere accompagnati da certificati sanitari conformi ai modelli
+che figurano nell’allegato F della direttiva 64/432/CEE. Si applicano gli adattamenti
+seguenti:
+per il modello 1:
+–
+
+al primo capoverso, le parole «Stato di origine: Svizzera (13) o» sono inserite prima delle parole «Stato membro»;
+
+–
+
+nella sezione A, le certificazioni sono adattate come segue:
+– al quarto capoverso, le parole «in Svizzera o» sono inserite dopo la
+parola «raccolta»;
+– al punto 2, le parole «in Svizzera o» sono inserite dopo la parola
+«situato»;
+– quando il documento è compilato dalle autorità svizzere, ai punti 2(a) e
+2(b) le parole «Decisione …/…/CE della Commissione» sono sostituite
+dalle parole «per la Svizzera, dall’Accordo tra la Comunità europea e la
+Svizzera del 21 giugno 1999 (allegato 11 appendice 2 punto I)»;
+
+–
+
+nella sezione C, le certificazioni sono adattate come segue:
+– al secondo capoverso, le parole «in Svizzera o» sono inserite prima delle parole «nello Stato membro» e, nell’indirizzo, le parole «o Svizzera»
+sono inserite dopo le parole «Stato membro»;
+– al punto 4, relativo alle garanzie addizionali, i trattini sono completati
+come segue:
+«– malattia: rinotracheite bovina infettiva,
+– conformemente alla decisione 93/42/CEE della Commissione, le
+cui disposizioni si applicano mutatis mutandis;
+– conformemente all’Accordo tra la Comunità europea e la Svizzera
+del 21 giugno 1999 (allegato 11 appendice 2 punto I)»;
+
+–
+
+nella nota 4 del modello 1, dopo la parola «Commissione» sono inserite le
+parole «o, per la Svizzera, dall’Accordo tra la Comunità europea e la Svizzera del 21 giugno 1999 (allegato 11 appendice 2 punto I)»;
 
 292
 
@@ -20772,65 +20804,83 @@ Commercio di prodotti agricoli - Acc. con la CE
 
 0.916.026.81
 
-Dato il riconoscimento della qualifica della Svizzera, le disposizioni della decisione
-2001/618/CE (GU L 215 del 9.8.2001, pag. 48), modificata da ultimo dalla decisione
-2004/320/CE (GU L 102 del 7.4.2004, pag. 75), si applicano mutatis mutandis.
-L’Ufficio federale di veterinaria informa immediatamente la Commissione di qualsiasi modifica delle condizioni che hanno motivato il riconoscimento di tale qualifica. La situazione viene esaminata nell’ambito del Comitato misto veterinario, al fine
-di rivedere le disposizioni del presente paragrafo.
-8. Per quanto riguarda la gastroenterite trasmissibile del maiale (GET) e la sindrome
-disgenesica e respiratoria del maiale (SDRP), la questione di eventuali garanzie
-supplementari sarà esaminata non appena possibile dal Comitato misto veterinario.
-La Commissione informa l’Ufficio federale di veterinaria dello sviluppo della questione.
-9. In Svizzera, l’Istituto di batteriologia veterinaria dell’Università di Berna è incaricato del controllo ufficiale delle tubercoline a norma dell’allegato B, punto 4, della
-direttiva 64/432/CEE.
-10. In Svizzera, l’Istituto di batteriologia veterinaria dell’Università di Berna è
-incaricato del controllo ufficiale degli antigeni (brucellosi) a norma dell’allegato C,
-parte A, punto 4, della direttiva 64/432/CEE.
-11. I bovini e i suini che sono oggetto di scambi tra gli Stati membri della Comunità
-e la Svizzera devono essere accompagnati da certificati sanitari conformi ai modelli
-che figurano nell’allegato F della direttiva 64/432/CEE. Si applicano gli adeguamenti seguenti:
-per il modello 1:
-–
-
-nella sezione C, le certificazioni sono modificate come segue:
-– al punto 4, relativo alle garanzie addizionali, i trattini sono completati
-come segue:
-‹– malattia: rinotracheite bovina infettiva,
-– conformemente alla decisione 2004/558/CE della Commissione, le
-cui disposizioni si applicano mutatis mutandis;›;
-
 per il modello 2:
 –
 
-nella sezione C, le certificazioni sono modificate come segue:
+al primo capoverso, le parole «Stato di origine: Svizzera (9) o» sono inserite
+prima delle parole «Stato membro»;
+
+–
+
+nella sezione A, al quarto capoverso, le parole «in Svizzera o» sono inserite
+dopo la parola «raccolta»;
+
+–
+
+nella sezione C, le certificazioni sono adattate come segue:
+– al secondo capoverso, le parole «in Svizzera o» sono inserite prima delle parole «nello Stato membro» e, nell’indirizzo, le parole «o Svizzera»
+sono inserite dopo le parole «Stato membro»;
 – al punto 4, relativo alle garanzie addizionali, i trattini sono completati
 come segue:
-‹– malattia: di Aujeszky
+«– malattia: di Aujeszky;
 – conformemente alla decisione 2001/618/CE della Commissione, le
-cui disposizioni si applicano mutatis mutandis;›;
+cui disposizioni si applicano mutatis mutandis;
+– conformemente all’Accordo tra la Comunità europea e la Svizzera
+del 21 giugno 1999 (allegato 11 appendice 2 punto I)»;
+
+per i modelli 1 e 2:
+–
+
+quando i documenti sono compilati dalle autorità svizzere, le parole «veterinario ufficiale o riconosciuto» e «veterinario ufficiale» sono sostituite dalle
+parole «veterinario di controllo delle esportazioni»;
+
+–
+
+quando i documenti sono compilati dalle autorità svizzere, nella nota (*)
+relativa alla firma alla fine della sezione B dei modelli 1 e 2,
+– le parole «o la Svizzera» sono inserite dopo la parola «speditore»;
+– le parole «in base alla decisione …/…/CE della Commissione» sono
+sostituite dalle parole «per la Svizzera, dall’Accordo tra la Comunità
+europea e la Svizzera del 21 giugno 1999 (allegato 11 appendice 2 punto I)»;
+
+–
+
+quando i documenti sono compilati dalle autorità svizzere, nella nota (*)
+relativa alla firma alla fine della sezione C dei modelli 1 e 2, si tratterà della
+Svizzera («in Svizzera», «verso la Svizzera»);
+
+–
+
+al punto 2 delle Informazioni supplementari, le parole «in Svizzera o» sono
+inserite prima delle parole «nello Stato di origine»;
+
+–
+
+nelle note 4 e 5 del modello 2 e nelle note 7 e 8 del modello 1 sono aggiunte
+le parole «e, per la Svizzera, dal veterinario di controllo delle esportazioni»;
+
+–
+
+sono aggiunte una nota 9 nel modello 2 e una nota 13 nel modello 1, formulate come segue: «Per la Svizzera, secondo la RU 2002 2147 e l’Accordo tra
+la Comunità europea e la Svizzera del 21 giugno 1999.».
 
 12. Ai fini dell’applicazione del presente allegato, i bovini oggetto di scambi tra gli
 Stati membri della Comunità e la Svizzera devono essere muniti di certificati sanitari
 complementari recanti le seguenti attestazioni sanitarie:
-‹–
 
-I bovini:
-– sono identificati tramite un sistema d’identificazione permanente che
-consente di risalire alla fattrice e alla mandria d’origine e di constatare
 293
 
 0.916.026.81
 
-–
-–
-
 Agricoltura
 
+«– I bovini:
+– sono identificati tramite un sistema di identificazione permanente che
+consente di risalire alla fattrice e alla mandria di origine e di constatare
 che non sono nati da femmine per le quali si sospetta o è confermata la
 presenza di encefalopatia spongiforme bovina, nate nei due anni precedenti la diagnosi;
-non provengono da mandrie in cui sono in corso accertamenti relativi a
-casi sospetti di encefalopatia spongiforme bovina;
-sono nati dopo il 1° giugno 2001.›.
+– non provengono da allevamenti in cui sono in corso accertamenti relativi a casi sospetti di encefalopatia spongiforme bovina;
+– sono nati dopo il 1° giugno 2001.»
 
 II. Ovini e caprini
 A. Legislazioni
@@ -20839,54 +20889,126 @@ Comunità europea
 Svizzera
 
 Direttiva 91/68/CEE del Consiglio, del
-28 gennaio 1991, relativa alle condizioni di polizia sanitaria da applicare
-negli scambi intracomunitari di ovini e
-caprini (GU L 46 del 19.2.1991,
-pag. 19), modificata da ultimo dalla
-decisione 2004/554/CE della Commissione, del 9 luglio 2004, che modifica
-l’allegato E della direttiva 91/68/CEE
-del Consiglio e l’allegato I della decisione 79/542/CEE del Consiglio per
-quanto riguarda l’aggiornamento dei
-modelli di certificati sanitari relativi
-agli ovini e ai caprini (GU L 248 del
-22.7.2004, pag. 1)
+28 gennaio 1991, relativa alle condizioni
+di polizia sanitaria da applicare negli
+scambi intracomunitari di ovini e caprini
+(GU L 46 del 19.2.1991, pag. 19),
+modificata da ultimo dalla decisione
+2002/261/CE della Commissione, del
+25 marzo 2002, che modifica la
+decisione 93/198/CEE relativa alle
+condizioni di polizia sanitaria e alla
+certificazione veterinaria cui è
+subordinata l’importazione da paesi terzi
+di animali domestici delle specie ovina e
+caprina e che modifica l’allegato E della
+direttiva 91/68/CEE del Consiglio
+relativa alle condizioni di polizia
+sanitaria da applicare negli scambi
+intracomunitari di ovini e caprini
+(GU L 91 del 6.4.2002, pag. 31)
 
 1. Ordinanza del 27 giugno 1995 sulle
-epizoozie (OFE), modificata da ultimo il 23 giugno 2004 (RS 916.401),
-in particolare gli articoli 27–31 (mercati, esposizioni), 34-37 (commercio), 73–74 (pulizia e disinfezione),
-142–149 (rabbia), 158–165 (tubercolosi), 166–169 (scrapie), 190–195
-(brucellosi ovina e caprina), 196–199
-(agalassia contagiosa), 200–203
-(artrite/encefalite caprina), 233–235
-(brucellosi del montone), 297
-(approvazione dei mercati, centri di
-raccolta, stazioni di disinfezione)
-2. Ordinanza del 20 aprile 1988 concernente l’importazione, il transito e
-l’esportazione di animali e di prodotti animali (OITE), modificata da
-ultimo il 23 giugno 2004
-(RS 916.443.11)
+epizoozie (OFE), modificata da ultimo il
+17 ottobre 2001 (RS 916.401), in particolare gli articoli 27–31 (mercati,
+esposizioni), 34–37 (commercio), 73–74
+(pulizia e disinfezione), 142–149
+(rabbia), 158–165 (tubercolosi),
+166–169 (scrapie), 190–195 (brucellosi
+ovina e caprina), 196–199 (agalassia
+contagiosa), 200–203 (artrite/encefalite
+caprina), 233–235 (epididimite
+contagiosa degli arieti), 297
+(riconoscimento dei mercati, centri di
+raccolta, impianti di disinfezione)
+2. Ordinanza del 20 aprile 1988
+concernente l’importazione, il transito e
+l’esportazione di animali e prodotti
+animali (OITE), modificata da ultimo
+l’8 marzo 2002 (RS 916.443.11)
 
 B. Modalità di applicazione particolari
-1. Ai fini dell’applicazione dell’articolo 3, paragrafo 2, secondo comma, della
-direttiva 91/68/CEE, l’informazione ha luogo nell’ambito del Comitato misto veterinario.
+1. Ai fini dell’applicazione dell’articolo 3 paragrafo 2 secondo comma della direttiva 91/68/CEE, l’informazione ha luogo nell’ambito del Comitato misto veterinario.
 2. L’esecuzione dei controlli in loco è di competenza del Comitato misto veterinario, segnatamente in base all’articolo 11 della direttiva 91/68/CEE e all’articolo 57
 della legge sulle epizoozie.
 
 294
 
-0.916.026.81
-
 Commercio di prodotti agricoli - Acc. con la CE
+
+0.916.026.81
 
 3. Ai fini dell’applicazione del presente allegato, si riconosce che la Svizzera è
 ufficialmente indenne da brucellosi ovina e caprina. Ai fini del mantenimento di
-questa qualifica, la Svizzera s’impegna ad attuare le misure previste all’allegato A,
-capitolo I, punto II.2. della direttiva 91/68/CEE.
-In caso d’insorgenza o di recrudescenza della brucellosi ovina e caprina, la Svizzera
+questa qualifica, la Svizzera si impegna ad attuare le misure previste all’allegato A
+capitolo I punto II.2. della direttiva 91/68/CEE.
+In caso di insorgenza o di recrudescenza della brucellosi ovina e caprina, la Svizzera
 ne informa il Comitato misto veterinario, affinché siano adottati i provvedimenti
 necessari in funzione dell’evolversi della situazione.
-4. Gli ovini e i caprini che sono oggetto di scambi tra gli Stati membri della Comunità e la Svizzera devono essere accompagnati da certificati sanitari conformi ai
-modelli che figurano nell’allegato E della direttiva 91/68/CEE.
+4. Per un periodo di un anno a decorrere dall’entrata in vigore del presente allegato,
+i caprini da ingrasso e da allevamento destinati alla Svizzera devono rispondere alle
+seguenti condizioni:
+–
+
+i caprini dell’allevamento d’origine, di oltre sei mesi d’età, devono aver
+subito un esame sierologico per l’artrite-encefalite virale caprina con esito
+negativo tre volte nel corso degli ultimi tre anni, con un intervallo di dodici
+mesi;
+
+–
+
+i caprini devono aver subito un esame sierologico per l’artrite-encefalite
+virale caprina con esito negativo nei trenta giorni precedenti la spedizione.
+
+Le disposizioni del presente paragrafo saranno riesaminate nell’ambito del Comitato
+misto veterinario entro un anno dall’entrata in vigore del presente allegato.
+5. Gli ovini e i caprini che sono oggetto di scambi tra gli Stati Membri della Comunità e la Svizzera devono essere accompagnati da certificati sanitari conformi ai
+modelli che figurano nell’allegato E della direttiva 91/68/CEE. Si applicano gli
+adattamenti seguenti:
+–
+
+nei titoli, le parole «e la Svizzera (6)» sono inserite dopo la parola «europea»;
+
+–
+
+al primo capoverso, le parole «Stato di origine: Svizzera o» sono inserite
+prima delle parole «Stato membro»;
+
+–
+
+al punto III(a), sono aggiunte le parole «o della Svizzera»;
+
+–
+
+al punto III(b), secondo trattino, le parole «in Svizzera o» sono inserite dopo
+le parole «trenta giorni»;
+
+–
+
+al punto IV, le parole «o Svizzera» sono inserite dopo le parole «Stato
+membro»;
+
+–
+
+al punto V, E(iii) del modello III, le parole «alla Svizzera» sono inserite
+dopo la parola «destinati»;
+
+–
+
+al punto VI, le parole «o del veterinario di controllo delle esportazioni» sono
+inserite dopo le parole «veterinario ufficiale»;
+
+–
+
+è aggiunta una nota 6, formulata come segue: «Per la Svizzera, secondo la
+RU 2002 2147 e l’Accordo tra la Comunità europea e la Svizzera del
+21 giugno 1999.».
+
+295
+
+0.916.026.81
+
+Agricoltura
 
 III. Equidi
 A. Legislazioni
@@ -20894,43 +21016,74 @@ Comunità europea
 
 Svizzera
 
-Direttiva 90/426/CEE del Consiglio,
-del 26 giugno 1990, relativa alle condizioni di polizia sanitaria che disciplinano i movimenti di equidi e le importazioni di equidi in provenienza dai Paesi
-terzi (GU L 224 del 18.8.1990,
-pag. 42), modificata da ultimo dalla
-direttiva 2004/68/CE, del 26 aprile
-2004, che stabilisce norme di polizia
-sanitaria per le importazioni e il transito
-nella Comunità di determinati ungulati
-vivi, che modifica le direttive
-90/426/CEE e 92/65/CEE e che abroga
-la direttiva 72/462/CEE (GU L 139
-del 30.4.2004, pag. 320)
+Direttiva 90/426/CEE del Consiglio, del
+26 giugno 1990, relativa alle condizioni
+di polizia sanitaria che disciplinano i
+movimenti di equidi e le importazioni di
+equidi in provenienza dai paesi terzi
+(GU L 224 del 18.8.1990, pag. 42),
+modificata da ultimo dalla decisione
+2002/160/CE della Commissione, del
+21 febbraio 2002, recante modifica
+dell’allegato D della direttiva
+90/426/CEE del Consiglio in ordine alle
+prove per la diagnosi della peste equina
+(GU L 53 del 23.2.2002, pag. 37)
 
 1. Ordinanza del 27 giugno 1995 sulle
-epizoozie (OFE), modificata da
-ultimo il 23 giugno 2004 (RS
-916.401), in particolare gli articoli
-112–115 (peste equina), 204–206
-(morbo coitale maligno, encefalomielite, anemia contagiosa, morva),
-240–244 (metrite contagiosa equina)
-2. Ordinanza del 20 aprile 1988 concernente l’importazione, il transito e
-l’esportazione di animali e di prodotti animali (OITE), modificata da
-ultimo il 23 giugno 2004
-(RS 916.443.11)
+epizoozie (OFE), modificata da ultimo il
+17 ottobre 2001 (RS 916.401), in particolare gli articoli 112–115 (peste
+equina), 204–206 (durina, encefalomielite, anemia infettiva, morva), 240–244
+(metrite contagiosa equina)
+2. Ordinanza del 20 aprile 1988
+concernente l’importazione, il transito e
+l’esportazione di animali e prodotti
+animali (OITE), modificata da ultimo
+l’8 marzo 2002 (RS 916.443.11)
 
 B. Modalità di applicazione particolari
 1. Ai fini dell’applicazione dell’articolo 3 della direttiva 90/426/CEE, l’informazione ha luogo nell’ambito del Comitato misto veterinario.
 2. Ai fini dell’applicazione dell’articolo 6 della direttiva 90/426/CEE, l’informazione ha luogo nell’ambito del Comitato misto veterinario.
 3. L’esecuzione dei controlli in loco è di competenza del Comitato misto veterinario, segnatamente in base all’articolo 10 della direttiva 90/426/CEE e all’articolo 57
 della legge sulle epizoozie.
-4. Le disposizioni degli allegati B e C della direttiva 90/426/CEE si applicano
-mutatis mutandis alla Svizzera.
-295
+4. a)
+
+Le disposizioni dell’allegato B della direttiva 90/426/CEE si applicano
+mutatis mutandis alla Svizzera, con i seguenti adattamenti:
+– alla lettera b), le parole «o in Svizzera (f)» sono inserite dopo le parole
+«Stato membro»;
+– alla lettera c), le parole «della Svizzera o» sono inserite dopo la parola
+«territorio»;
+– nella tabella in calce, si tratta, per la Svizzera, del timbro e della firma
+del veterinario di controllo delle esportazioni;
+– è aggiunta una nota f), formulata come segue: «Per la Svizzera, secondo
+la RU 2002 2147 e l’Accordo tra la Comunità europea e la Svizzera del
+21 giugno 1999.».
+
+b)
+
+Le disposizioni dell’allegato C della direttiva 90/426/CEE si applicano
+mutatis mutandis alla Svizzera, con i seguenti adattamenti:
+– nel titolo, sono aggiunte le parole «e la Svizzera (e)»;
+– al secondo capoverso, le parole «Stato speditore: Svizzera o» sono inserite prima delle parole «Stato membro»;
+
+296
 
 0.916.026.81
 
-Agricoltura
+Commercio di prodotti agricoli - Acc. con la CE
+
+–
+–
+–
+–
+
+al punto III, le parole «o Svizzera» sono inserite dopo le parole «Stato
+membro»;
+al punto IV(2), le parole «in Svizzera o» sono inserite prima delle parole «nello Stato membro»;
+nella nota c) in calce, si tratta, per la Svizzera, del veterinario di controllo delle esportazioni;
+è aggiunta una nota e), formulata come segue: «Per la Svizzera, secondo la RU 2002 2147 e l’Accordo tra la Comunità europea e la Svizzera
+del 21 giugno 1999.».
 
 IV. Pollame e uova da cova
 A. Legislazioni
@@ -20938,39 +21091,32 @@ Comunità europea
 
 Svizzera
 
-Direttiva 90/539/CEE del Consiglio,
-del 15 ottobre 1990, relativa alle norme
-di polizia sanitaria per gli scambi intracomunitari e le importazioni in provenienza dai Paesi terzi di pollame e
-uova da cova (GU L 303 del
-31.10.1990, pag. 6), modificata da
-ultimo dall’atto relativo alle condizioni
-di adesione all’Unione europea della
-Repubblica ceca, della Repubblica di
-Estonia, della Repubblica di Cipro,
-della Repubblica di Lettonia, della
-Repubblica di Lituania, della Repubblica di Ungheria, della Repubblica di
-Malta, della Repubblica di Polonia,
-della Repubblica di Slovenia e della
-Repubblica slovacca e agli adattamenti
-dei trattati sui quali si fonda l’Unione
-europea – Allegato II: Elenco di cui
-all’articolo 20 dell’Atto di adesione –
-6. Agricoltura – B. Normativa veterinaria e fitosanitaria – I. Normativa
-veterinaria (GU L 236 del 23.9.2003,
-pag. 381)
+Direttiva 90/539/CEE del Consiglio, del
+15 ottobre 1990, relativa alle norme di
+polizia sanitaria per gli scambi intracomunitari e le importazioni in provenienza dai paesi terzi di pollame e uova
+da cova (GU L 303 del 31.10.1990, pag.
+6), modificata da ultimo dalla direttiva
+2001/867/CE della Commissione, del 3
+dicembre 2001, recante modifica della
+direttiva 90/539/CEE del Consiglio in
+ordine ai certificati sanitari per gli
+scambi intracomunitari di pollame e
+uova da cova (GU L 323 del 7.12.2001,
+pag. 29)
 
 1. Ordinanza del 27 giugno 1995 sulle
-epizoozie (OFE), modificata da ultimo il 23 giugno 2004
-(RS 916.401), in particolare gli articoli 25 (trasporto), 122–125 (peste
-aviaria e malattia di Newcastle),
-255–261 (salmonella enteritidis),
-262–265 (laringotracheite contagiosa aviaria)
-2. Ordinanza del 20 aprile 1988 concernente l’importazione, il transito e
+epizoozie (OFE), modificata da ultimo il
+17 ottobre 2001 (RS 916.401), in particolare gli articoli 25 (trasporto),
+122–125 (peste aviare e malattia di
+Newcastle), 255–261 (Salmonella
+enteritidis), 262–265 (laringotracheite
+infettiva aviaria)
+2. Ordinanza del 20 aprile 1988
+concernente l’importazione, il transito e
 l’esportazione di animali e prodotti
-animali (OITE), modificata da ultimo il 23 giugno 2004
-(RS 916.443.11), in particolare
-l’articolo 64a (riconoscimento degli
-stabilimenti di esportazione)
+animali (OITE), modificata da ultimo
+l’8 marzo 2002 (RS 916.443.11),
+in particolare l’articolo 64a (riconoscimento delle imprese d’esportazione)
 
 B. Modalità di applicazione particolari
 1. Ai fini dell’applicazione dell’articolo 3 della direttiva 90/539/CEE, la Svizzera
@@ -20979,129 +21125,233 @@ mettere in atto per il riconoscimento dei suoi stabilimenti.
 2. Ai sensi dell’articolo 4 della direttiva 90/539/CEE, il laboratorio nazionale di
 riferimento per la Svizzera è l’Istituto di batteriologia veterinaria dell’Università di
 Berna.
-3. All’articolo 7, paragrafo 1, primo trattino, della direttiva 90/539/CEE, la condizione relativa al soggiorno si applica mutatis mutandis alla Svizzera.
-4. In caso di spedizioni di uova da cova verso la Comunità, le autorità svizzere
-s’impegnano a rispettare le norme di marcatura previste dal regolamento (CEE)
-n. 1868/77 della Commissione. La sigla adottata per la Svizzera è ‹CH›.
-
-296
+3. All’articolo 7 paragrafo 1 primo trattino della direttiva 90/539/CEE, la condizione relativa al soggiorno si applica mutatis mutandis alla Svizzera.
+4. In caso di spedizioni di uova da cova verso la Comunità, le autorità svizzere si
+impegnano a rispettare le norme di marcatura previste dal regolamento (CEE)
+n. 1868/77 della Commissione. La sigla adottata per la Svizzera è «CH».
+297
 
 0.916.026.81
 
+Agricoltura
+
+5. All’articolo 9 lettera a) della direttiva 90/539/CEE, la condizione relativa al
+soggiorno si applica mutatis mutandis alla Svizzera.
+6. All’articolo 10 lettera a) della direttiva 90/539/CEE, la condizione relativa al
+soggiorno si applica mutatis mutandis alla Svizzera.
+7. All’articolo 11 paragrafo 2 primo trattino della direttiva 90/539/CEE, la condizione relativa al soggiorno si applica mutatis mutandis alla Svizzera.
+8. Ai fini del presente allegato, si riconosce che la Svizzera soddisfa le condizioni
+dell’articolo 12 paragrafo 2 della direttiva 90/539/CEE per quanto riguarda la malattia di Newcastle e di conseguenza possiede la qualifica di paese «che non pratica la
+vaccinazione contro la malattia di Newcastle». L’Ufficio federale di veterinaria
+informa immediatamente la Commissione di qualsiasi modifica delle condizioni che
+hanno motivato il riconoscimento di tale qualifica. La situazione viene esaminata
+nell’ambito del Comitato misto veterinario, al fine di rivedere le disposizioni del
+presente paragrafo.
+9. Per un periodo di un anno a decorrere dall’entrata in vigore del presente allegato,
+il pollame da allevamento e da reddito destinato alla Svizzera deve rispondere alle
+seguenti condizioni:
+–
+
+non dev’essere stato diagnosticato alcun caso di laringotracheite infettiva
+aviaria nell’allevamento d’origine o nel centro d’incubazione almeno nei sei
+mesi precedenti la spedizione;
+
+–
+
+il pollame in questione non dev’essere stato vaccinato contro la laringotracheite infettiva aviaria.
+
+Le disposizioni del presente paragrafo saranno riesaminate nell’ambito del Comitato
+misto veterinario entro un anno dall’entrata in vigore del presente allegato.
+10. All’articolo 15, i riferimenti al nome dello Stato membro si applicano mutatis
+mutandis alla Svizzera.
+11. a) Per le spedizioni dalla Comunità europea verso la Svizzera, i certificati
+sanitari sono quelli previsti all’allegato IV della direttiva 90/539/CEE, adattati nel modo seguente:
+– alla rubrica 7 dei modelli 1, 3, 4 e 5, le parole «Stato membro di destinazione» sono sostituite con «Stato di destinazione: Svizzera (5)»;
+– alla rubrica 9 del modello 2, le parole «Stato membro di destinazione:»
+sono sostituite con: «Stato di destinazione: Svizzera (6)»;
+– alla rubrica 12 del modello 3 e alla rubrica 13 del modello 2, le parole
+«della(e) decisione(i) …/…/CE della Commissione relativa(e) a garanzie complementari in merito a … [precisare la(e) malattia(e)]» sono
+sostituite dalle parole «dell’Accordo tra la Comunità europea e la Svizzera del 21 giugno 1999 (Allegato 11, appendice 2, punto IV)»;
+– nella nota 3 dei modelli 1, 3, 4 e 5 e nella nota 4 del modello 2, le parole «o per le spedizioni verso la Svizzera» sono inserite dopo la parola
+«Svezia»;
+
+298
+
 Commercio di prodotti agricoli - Acc. con la CE
 
-5. All’articolo 9, lettera a), della direttiva 90/539/CEE, la condizione relativa al
-soggiorno si applica mutatis mutandis alla Svizzera.
-6. All’articolo 10, lettera a), della direttiva 90/539/CEE, la condizione relativa al
-soggiorno si applica mutatis mutandis alla Svizzera.
-7. All’articolo 11, paragrafo 2, primo trattino, della direttiva 90/539/CEE, la condizione relativa al soggiorno si applica mutatis mutandis alla Svizzera.
-8. Ai fini del presente allegato, si riconosce che la Svizzera soddisfa le condizioni
-dell’articolo 12, paragrafo 2, della direttiva 90/539/CEE per quanto riguarda la
-malattia di Newcastle e di conseguenza possiede la qualifica di Paese ‹che non
-pratica la vaccinazione contro la malattia di Newcastle›. L’Ufficio federale di veterinaria informa immediatamente la Commissione di qualsiasi modifica delle condizioni che hanno motivato il riconoscimento di tale qualifica. La situazione viene
-esaminata nell’ambito del Comitato misto veterinario, al fine di rivedere le disposizioni del presente paragrafo.
-9. All’articolo 15, i riferimenti al nome dello Stato membro si applicano mutatis
-mutandis alla Svizzera.
-10. Il pollame e le uova da cova che sono oggetto di scambi tra gli Stati membri
-della Comunità e la Svizzera devono essere accompagnati da certificati sanitari
-conformi ai modelli che figurano nell’allegato IV della direttiva 90/539/CEE.
-11. In caso di spedizioni dalla Svizzera verso la Finlandia o la Svezia, le autorità
-svizzere s’impegnano a fornire, in materia di salmonelle, le garanzie previste dalla
+–
+
+b)
+
+0.916.026.81
+
+sono aggiunte una nota 5 nei modelli 1, 3, 4 e 5 e una nota 6 nel modello 2, formulate come segue: «Per la Svizzera, secondo la RU 2002 2147
+e l’Accordo tra la Comunità europea e la Svizzera del 21 giugno
+1999.».
+
+Per le spedizioni dalla Svizzera verso la Comunità europea, i certificati sanitari sono quelli previsti all’allegato IV della direttiva 90/539/CEE, adattati
+nel modo seguente:
+– nell’intestazione, le parole «Comunità europea» sono sostituite con
+«Svizzera»;
+– alla rubrica 2, le parole «Stato membro di origine» sono sostituite con
+«Stato di origine: Svizzera»;
+– alla rubrica 12 del modello 3 e alla rubrica 13 dei modelli 1, 2, 4, 5 e 6,
+le parole «veterinario ufficiale» sono sostituite dalle parole «veterinario
+di controllo delle esportazioni» e le certificazioni di cui alla lettera a)
+sono sostituite da:
+Modello 1:
+«Le uova di cui sopra sono conformi alle disposizioni dell’Accordo tra
+la Comunità europea e la Svizzera del 21 giugno 1999 (Allegato 11,
+appendice 2, punto IV)»;
+Modello 2:
+«I pulcini di cui sopra sono conformi alle disposizioni dell’Accordo tra
+la Comunità europea e la Svizzera del 21 giugno 1999 (Allegato 11,
+appendice 2, punto IV)»;
+Modello 3:
+«Il pollame di cui sopra è conforme alle disposizioni dell’Accordo tra la
+Comunità europea e la Svizzera del 21 giugno 1999 (Allegato 11,
+appendice 2, punto IV)»;
+Modello 4:
+«Il pollame o le uova di cui sopra sono conformi alle disposizioni
+dell’Accordo tra la Comunità europea e la Svizzera del 21 giugno 1999
+(Allegato 11, appendice 2, punto IV)»;
+Modello 5:
+«Il pollame di cui sopra è conforme alle disposizioni dell’Accordo tra la
+Comunità europea e la Svizzera del 21 giugno 1999 (Allegato 11,
+appendice 2, punto IV)»;
+
+–
+
+Modello 6:
+«Il pollame di cui sopra è conforme alle disposizioni dell’Accordo tra la
+Comunità europea e la Svizzera del 21 giugno 1999 (Allegato 11,
+appendice 2, punto IV)»;
+In calce si tratta, per la Svizzera, del timbro e della firma del veterinario
+di controllo delle esportazioni.
+299
+
+0.916.026.81
+
+Agricoltura
+
+12. In caso di spedizioni dalla Svizzera verso la Finlandia o la Svezia, le autorità
+svizzere si impegnano a fornire, in materia di salmonelle, le garanzie previste dalla
 normativa comunitaria.
 
-V. Animali e prodotti d’acquacoltura
+V. Animali e prodotti di acquacoltura
 A. Legislazioni
 Comunità europea
 
 Svizzera
 
-Direttiva 91/67/CEE del Consiglio,
-del 28 gennaio 1991, che stabilisce le
-norme di polizia sanitaria per la commercializzazione di animali e prodotti
-d’acquacoltura (GU L 46 del
-19.2.1991, pag. 1), modificata da
-ultimo dal regolamento (CE)
-n. 806/2003 del Consiglio, del
-14 aprile 2003, recante adeguamento
-alla decisione 1999/468/CE delle
-disposizioni relative ai comitati che
-assistono la Commissione
-nell’esercizio delle sue competenze di
-esecuzione previste negli atti del
+Direttiva 91/67/CEE del Consiglio, del
+28 gennaio 1991, che stabilisce le norme
+di polizia sanitaria per la commercializzazione di animali e prodotti
+d’acquacoltura (GU L 46 del 19.2.1991,
+pag. 1), modificata da ultimo dalla
+direttiva 98/45/CE del Consiglio, del
+24 giugno 1998, che modifica la direttiva 91/67/CEE che stabilisce le norme di
+polizia sanitaria per la commercializzazione di animali e prodotti d’acquacoltura (GU L 91, del 3.7.1998, pag. 12)
 
 1. Ordinanza del 27 giugno 1995 sulle
-epizoozie (OFE), modificata da ultimo il 23 giugno 2004
-(RS 916.401), in particolare gli articoli 275–290 (malattie dei pesci e
-dei crostacei) e 297 (riconoscimento
-degli stabilimenti, delle zone e dei
-laboratori)
+epizoozie (OFE), modificata da ultimo il
+17 ottobre 2001 (RS 916.401), in particolare gli articoli 275–290 (malattie dei
+pesci e dei crostacei) e 297 (riconoscimento degli stabilimenti, delle zone e
+dei laboratori)
 2. Ordinanza del 20 aprile 1988 concernente l’importazione, il transito e
 l’esportazione di animali e prodotti
-animali (OITE), modificata da ultimo il 23 giugno 2004
-
-297
-
-0.916.026.81
-Consiglio adottati secondo la procedura di consultazione (GU L 122 del
-16.5.2003, pag. 1)
-
-Agricoltura
-
-(RS 916.443.11), in particolare
-l’articolo 64a (riconoscimento degli
-stabilimenti di esportazione)
+animali (OITE), modificata da ultimo
+l’8 marzo 2002 (RS 916.443.11), in
+particolare l’articolo 64a (riconoscimento delle imprese d’esportazione)
 
 B. Modalità di applicazione particolari
-1. L’informazione di cui all’articolo 4 della direttiva 91/67/CEE ha luogo nell’ambito del Comitato misto veterinario.
+1. L’informazione di cui all’articolo 4 della direttiva 91/67/CEE ha luogo
+nell’ambito del Comitato misto veterinario.
 2. L’eventuale applicazione degli articoli 5, 6 e 10 della direttiva 91/67/CEE alla
 Svizzera è di competenza del Comitato misto veterinario.
 3. L’eventuale applicazione degli articoli 12 e 13 della direttiva 91/67/CEE alla
 Svizzera è di competenza del Comitato misto veterinario.
 4. Ai fini dell’applicazione dell’articolo 15 della direttiva 91/67/CEE, le autorità
-svizzere s’impegnano ad attuare i piani di campionamento e i metodi di diagnosi
+svizzere si impegnano ad attuare i piani di campionamento e i metodi di diagnosi
 conformi alla normativa comunitaria.
 5. L’esecuzione dei controlli in loco è di competenza del Comitato misto veterinario, segnatamente in base all’articolo 17 della direttiva 91/67/CEE e all’articolo 57
 della legge sulle epizoozie.
 6. a)
 
-Per l’immissione sul mercato di pesci vivi, uova e gameti provenienti da una
-zona riconosciuta, il modello di documento di trasporto figura all’allegato E,
-capitolo 1, della direttiva 91/67/CEE.
+300
 
-b)
+In occasione dell’immissione sul mercato di pesci vivi, uova e gameti provenienti da una zona riconosciuta, il modello di documento di trasporto figura all’allegato E capitolo I della direttiva 91/67/CEE.
 
-Per l’immissione sul mercato di pesci vivi, uova e gameti provenienti da
-un’azienda riconosciuta, il modello di documento di trasporto figura all’allegato E, capitolo 2, della direttiva 91/67/CEE.
-
-c)
-
-Per l’immissione sul mercato di molluschi provenienti da una zona litorale
-riconosciuta, il modello di documento di trasporto figura all’allegato E capitolo 3 della direttiva 91/67/CEE.
-
-d)
-
-Per l’immissione sul mercato di molluschi provenienti da un’azienda riconosciuta, il modello di documento di trasporto figura all’allegato E capitolo 4
-della direttiva 91/67/CEE.
-
-e)
-
-Per l’immissione sul mercato di pesci, molluschi o crostacei di allevamento,
-nonché delle relative uova e gameti, non appartenenti alle specie sensibili,
-secondo i casi, alla IHN, alla SHV, alla bonamiosi o alla marteiliosi, il
-modello di documento di trasporto figura all’allegato I della decisione
-2003/390/CE della Commissione.
-
-f)
-
-Per l’immissione sul mercato di pesci, molluschi o crostacei selvatici vivi,
-nonché delle relative uova e gameti, il modello di documento di trasporto
-figura all’allegato I della decisione 2003/390/CE della Commissione.
-
-298
+Commercio di prodotti agricoli - Acc. con la CE
 
 0.916.026.81
 
-Commercio di prodotti agricoli - Acc. con la CE
+Quando questo documento è emesso dalle autorità svizzere, al punto VI le
+parole «della direttiva 91/67/CEE» sono sostituite con «dell’Accordo tra la
+Comunità europea e la Svizzera del 21 giugno 1999 (Allegato 11, appendice 2, punto V)».
+b)
+
+In occasione dell’immissione sul mercato di pesci vivi, uova e gameti provenienti da una zona riconosciuta, il modello di documento di trasporto figura all’allegato E capitolo I della direttiva 91/67/CEE.
+Quando questo documento è emesso dalle autorità svizzere, al punto VI le
+parole «della direttiva 91/67/CEE» sono sostituite con «dell’Accordo tra la
+Comunità europea e la Svizzera del 21 giugno 1999 (Allegato 11, appendice 2, punto V)».
+
+c)
+
+In occasione dell’immissione sul mercato di molluschi provenienti da una
+zona litorale riconosciuta, il modello di documento di trasporto figura
+all’allegato E capitolo 3 della direttiva 91/67/CEE.
+
+d)
+
+In occasione dell’immissione sul mercato di molluschi provenienti da
+un’azienda riconosciuta, il modello di documento di trasporto figura all’allegato E capitolo 4 della direttiva 91/67/CEE.
+
+e)
+
+In occasione dell’immissione sul mercato di pesci, molluschi o crostacei di
+allevamento, nonché le relative uova e gameti, non appartenenti alle specie
+sensibili, secondo i casi, alla IHN, alla VHS, alla bonamiosi o alla marteiliosi, il modello di documento di trasporto figura all’allegato I della decisione
+93/22/CEE della Commissione. Questo documento si applica con le seguenti
+modifiche:
+– quando questo documento è emesso dalle autorità svizzere, al punto I le
+parole «Stato membro di origine:» sono sostituite con «Stato di origine:
+Svizzera (6)»;
+– al punto III, le parole «Stato membro di destinazione» sono sostituite
+con «Stato di destinazione: Svizzera»;
+– nella nota 1, le parole «dello Stato di destinazione o» sono inserite dopo
+la parola «lingue»;
+– è aggiunta una nota 6, formulata come segue: «Per la Svizzera, secondo
+la RU 2002 2147 e l’Accordo tra la Comunità europea e la Svizzera del
+21 giugno 1999.».
+Quando questo documento è emesso dalle autorità svizzere, al punto V.c) le
+parole «di cui all’allegato A colonna 2 degli elenchi I e II della direttiva
+91/67/CEE» sono sostituite con le parole: «secondo i casi, la IHN, la VHS,
+la bonamiosi o la marteiliosi».
+
+f)
+
+In occasione dell’immissione sul mercato di pesci, molluschi o crostacei selvatici vivi, nonché le relative uova e gameti, il modello di documento di trasporto figura all’allegato II della decisione 93/22/CEE della Commissione.
+Questo documento si applica con le seguenti modifiche:
+– quando questo documento è emesso dalle autorità svizzere, al punto I le
+parole «Stato membro di origine:» sono sostituite con «Stato di origine:
+Svizzera (5)»;
+301
+
+0.916.026.81
+–
+–
+–
+
+Agricoltura
+
+al punto III, le parole «Stato membro di destinazione:» sono sostituite
+con «Stato di destinazione: Svizzera»;
+nella nota 1, le parole «dello Stato di destinazione o» sono inserite dopo
+la parola «lingue»;
+è aggiunta una nota 5, formulata come segue: «Per la Svizzera, secondo
+la RU 2002 2147 e l’Accordo tra la Comunità europea e la Svizzera del
+21 giugno 1999.».
 
 VI. Embrioni bovini
 A. Legislazioni
@@ -21109,52 +21359,69 @@ Comunità europea
 
 Svizzera
 
-Direttiva 89/556/CEE del Consiglio,
-del 25 settembre 1989, che stabilisce le
+Direttiva 89/556/CEE del Consiglio, del
+25 settembre 1989, che stabilisce le
 condizioni di polizia sanitaria per gli
-scambi intracomunitari e le importazioni da Paesi terzi di embrioni di
-animali domestici della specie bovina
+scambi intracomunitari e le importazioni
+da paesi terzi di embrioni di animali
+domestici della specie bovina
 (GU L 302 del 19.10.1989, pag. 1),
-modificata da ultimo dal regolamento
-(CE) n. 806/2003 del Consiglio, del
-14 aprile 2003, recante adeguamento
-alla decisione 1999/468/CE delle disposizioni relative ai comitati che assistono
-la Commissione nell’esercizio delle sue
-competenze di esecuzione previste
-negli atti del Consiglio adottati secondo
-la procedura di consultazione (maggioranza qualificata) (GU L 122 del
-16.5.2003, pag. 1)
+modificata da ultimo con decisione
+94/113/CE della Commissione
+(GU L 53 del 24.2.1994, pag. 23)
 
 1. Ordinanza del 27 giugno 1995 sulle
-epizoozie (OFE), modificata da ultimo il 23 giugno 2004 (RS 916.401),
-in particolare gli articoli 56–58 (trasferimento di embrioni)
-2. Ordinanza del 20 aprile 1988 concernente l’importazione, il transito e
-l’esportazione di animali e
-prodotti animali (OITE), modificata
-da ultimo il 23 giugno 2004
-(RS 916.443.11), in particolare gli
-articoli 64a e 76 (riconoscimento
-degli stabilimenti di esportazione)
+epizoozie (OFE), modificata da ultimo il
+17 ottobre 2001 (RS 916.401), in particolare gli articoli 56–58 (trasferimento
+di embrioni)
+2. Ordinanza del 20 aprile 1988
+concernente l’importazione, il transito e
+l’esportazione di animali e prodotti
+animali (OITE), modificata da ultimo
+l’8 marzo 2002 (RS 916.443.11), in
+particolare gli articoli 64a e 76 (riconoscimento delle imprese d’esportazione)
 
 B. Modalità di applicazione particolari
 1. L’esecuzione dei controlli in loco è di competenza del Comitato misto veterinario, segnatamente in base all’articolo 15 della direttiva 89/556/CEE e all’articolo 57
 della legge sulle epizoozie.
 2. a)
 
-Gli embrioni bovini che sono oggetto di scambi tra gli Stati membri della
-Comunità e la Svizzera devono essere accompagnati da certificati sanitari
-conformi al modello che figura all’allegato C della direttiva 89/556/CEE.
+Per le spedizioni dalla Comunità europea verso la Svizzera, il certificato
+sanitario è quello previsto all’allegato C della direttiva 89/556/CEE, adattato
+nel modo seguente:
+– alla rubrica 9, le parole «Stato membro di destinazione:» sono sostituite
+con: «Stato di destinazione: Svizzera (3).»;
+– è aggiunta una nota 3, formulata come segue: «Per la Svizzera, secondo
+la RU 2002 2147 e l’Accordo tra la Comunità europea e la Svizzera del
+21 giugno 1999.».
 
 b)
 
-Per gli embrioni bovini oggetto di scambi tra gli Stati membri della Comunità e la Svizzera non è richiesta alcuna modalità di applicazione particolare
-relativa all’encefalopatia spongiforme bovina.
+Per le spedizioni dalla Svizzera verso la Comunità europea, il certificato
+sanitario è quello previsto all’allegato C della direttiva 89/556/CEE, adattato
+nel modo seguente:
+– alla rubrica 2, le parole «Stato Membro di raccolta:» sono sostituite
+con: «Stato di raccolta: Svizzera»;
 
-299
+302
 
 0.916.026.81
 
-Agricoltura
+Commercio di prodotti agricoli - Acc. con la CE
+
+–
+–
+
+c)
+
+alla rubrica 13, le parole «veterinario ufficiale» sono sostituite con:
+«veterinario di controllo delle esportazioni»;
+alla rubrica 13, lettere a) e b), le parole «la direttiva 89/556/CEE» sono
+sostituite con «l’Accordo tra la Comunità europea e la Svizzera del
+21 giugno 1999 (Allegato 11, appendice 2, punto VI)».
+
+Per gli embrioni bovini oggetto di scambi tra gli Stati membri della Comunità e la Svizzera non è richiesta alcuna modalità di applicazione particolare
+relativa all’encefalopatia spongiforme bovina.
 
 VII. Sperma bovino
 A. Legislazioni
@@ -21162,55 +21429,61 @@ Comunità europea
 
 Svizzera
 
-Direttiva 88/407/CEE del Consiglio,
-del 14 giugno 1988, che stabilisce le
+Direttiva 88/407/CEE del Consiglio, del
+14 giugno 1988, che stabilisce le
 esigenze di polizia sanitaria applicabili
 agli scambi intracomunitari ed alle
 importazioni di sperma surgelato di
 animali della specie bovina (GU L 194
 del 22.7.1988, pag. 10), modificata da
-ultimo dalla decisione 2004/101/CE
-della Commissione, del 6 gennaio
-2004, che modifica l’allegato D della
-direttiva 88/407/CEE del Consiglio con
-riguardo ai certificati sanitari applicabili agli scambi intracomunitari di
-sperma di animali della specie bovina
-(GU L 30 del 4.2.2004, pag. 15)
+ultimo dall’atto di adesione dell’Austria,
+della Finlandia e della Svezia
 
 1. Ordinanza del 27 giugno 1995 sulle
-epizoozie (OFE), modificata da ultimo il 23 giugno 2004 (RS 916.401),
-in particolare gli articoli 51–55
-(inseminazione artificiale)
-2. Ordinanza del 20 aprile 1988 concernente l’importazione, il transito e
+epizoozie (OFE), modificata da ultimo il
+17 ottobre 2001 (RS 916.401), in particolare gli articoli 51–55 (inseminazione
+artificiale)
+2. Ordinanza del 20 aprile 1988
+concernente l’importazione, il transito e
 l’esportazione di animali e prodotti
 animali (OITE), modificata da ultimo
-il 23 giugno 2004 (RS 916.443.11),
-in particolare gli articoli 64a e 76
-(riconoscimento dei centri di inseminazione come impresa di esportazione)
+l’8 marzo 2002 (RS 916.443.11),
+in particolare gli articoli 64a e 76 (riconoscimento dei centri di inseminazione
+come impresa di esportazione)
 
 B. Modalità di applicazione particolari
-1. Ai fini dell’applicazione dell’articolo 4, paragrafo 2, della direttiva 88/407/CEE,
-si rileva che in Svizzera tutti i centri comprendono soltanto animali che reagiscono
+1. Ai fini dell’applicazione dell’articolo 4 paragrafo 2 della direttiva 88/407/CEE, si
+rileva che in Svizzera tutti i centri comprendono soltanto animali che reagiscono
 negativamente alla prova della sieroneutralizzazione o alla prova Elisa.
-2. L’informazione di cui all’articolo 5, paragrafo 2, della direttiva 88/407/CEE ha
+2. L’informazione di cui all’articolo 5 paragrafo 2 della direttiva 88/407/CEE ha
 luogo nell’ambito del Comitato misto veterinario.
 3. L’esecuzione dei controlli in loco è di competenza del Comitato misto veterinario, segnatamente in base all’articolo 16 della direttiva 88/407/CEE e all’articolo 57
 della legge sulle epizoozie.
 4. a)
 
-Lo sperma bovino che è oggetto di scambi tra gli Stati membri della Comunità e la Svizzera deve essere accompagnato da certificati sanitari conformi
-al modello che figura all’allegato D della direttiva 88/407/CEE.
+Per le spedizioni dalla Comunità europea verso la Svizzera, il certificato
+sanitario è quello previsto all’allegato D della direttiva 88/407/CEE.
 
 b)
 
-Per lo sperma bovino oggetto di scambi tra gli Stati membri della Comunità
-e la Svizzera non è richiesta alcuna modalità di applicazione particolare relativa all’encefalopatia spongiforme bovina.
-
-300
+Per le spedizioni dalla Svizzera verso la Comunità europea, il certificato
+sanitario previsto all’allegato D della direttiva 88/407/CEE è adattato nel
+modo seguente:
+303
 
 0.916.026.81
+–
 
-Commercio di prodotti agricoli - Acc. con la CE
+c)
+
+Agricoltura
+
+alla rubrica IV e nella nota 2, i riferimenti alla direttiva 88/407/CEE
+sono sostituiti con «l’Accordo tra la Comunità europea e la Svizzera del
+21 giugno 1999 (Allegato 11 appendice 2 punto VII)».
+
+Per lo sperma bovino oggetto di scambi tra gli Stati membri della Comunità
+e la Svizzera non è richiesta alcuna modalità di applicazione particolare relativa all’encefalopatia spongiforme bovina.
 
 VIII. Sperma suino
 A. Legislazioni
@@ -21218,48 +21491,69 @@ Comunità europea
 
 Svizzera
 
-Direttiva 90/429/CEE del Consiglio,
-del 26 giugno 1990, che stabilisce le
+Direttiva 90/429/CEE del Consiglio, del
+26 giugno 1990, che stabilisce le
 esigenze di polizia sanitaria applicabili
 agli scambi intracomunitari ed alle
 importazioni di sperma di animali della
 specie suina (GU L 224 del 18.8.1990,
-pag. 62), modificata da ultimo dal
-regolamento (CE) n. 806/2003 del
-Consiglio, del 14 aprile 2003, recante
-adeguamento alla decisione
-1999/468/CE delle disposizioni relative
-ai comitati che assistono la Commissione nell’esercizio delle sue competenze di esecuzione previste negli atti
-del Consiglio adottati secondo la procedura di consultazione (maggioranza
-qualificata) (GU L 122 del 16.5.2003,
-pag. 1)
+pag. 62), modificata da ultimo dalla
+decisione 2000/39/CE della Commissione, del 16 dicembre 1999, che modifica
+l’allegato B della direttiva 90/429/CEE
+del Consiglio che stabilisce le esigenze
+di polizia sanitaria applicabili agli
+scambi intracomunitari ed alle importazioni di sperma di animali della specie
+suina (GU L 13 del 19.1.2000, pag. 21)
 
 1. Ordinanza del 27 giugno 1995 sulle
-epizoozie (OFE), modificata da ultimo il 23 giugno 2004 (RS 916.401),
-in particolare gli articoli 51–55
-(inseminazione artificiale)
-2. Ordinanza del 20 aprile 1988 concernente l’importazione, il transito e
-l’esportazione di animali e di prodotti animali (OITE), modificata da
-ultimo il 23 giugno 2004
-(RS 916.443.11), in particolare gli
-articoli 64a e 76 (riconoscimento dei
-centri d’inseminazione come impresa
-d’esportazione)
+epizoozie (OFE), modificata da ultimo il
+17 ottobre 2001 (RS 916.401), in particolare gli articoli 51–55 (inseminazione
+artificiale)
+2. Ordinanza del 20 aprile 1988
+concernente l’importazione, il transito e
+l’esportazione di animali e prodotti
+animali (OITE), modificata da ultimo
+l’8 marzo 2002 (RS 916.443.11),
+in particolare gli articoli 64a e 76 (riconoscimento dei centri di inseminazione
+come impresa di esportazione)
 
 B. Modalità di applicazione particolari
-1. L’informazione di cui all’articolo 5, paragrafo 2, della direttiva 90/429/CEE ha
+1. L’informazione di cui all’articolo 5 paragrafo 2 della direttiva 90/429/CEE ha
 luogo nell’ambito del Comitato misto veterinario.
 2. L’esecuzione dei controlli in loco è di competenza del Comitato misto veterinario, segnatamente in base all’articolo 16 della direttiva 90/429/CEE e all’articolo 57
 della legge sulle epizoozie.
-3. Lo sperma suino che è oggetto di scambi tra gli Stati membri della Comunità e la
-Svizzera deve essere accompagnato da certificati sanitari conformi al modello che
-figura all’allegato D della direttiva 90/429/CEE.
+3. a)
 
-301
+304
+
+Per le spedizioni dalla Comunità europea verso la Svizzera, il certificato
+sanitario è quello previsto all’allegato D della direttiva 90/429/CEE, con gli
+adattamenti seguenti:
+– alla rubrica 9, le parole «Stato membro di destinazione:» sono sostituite
+con: «Stato di destinazione: Svizzera (3)».
+– è aggiunta una nota 3, formulata come segue: «Per la Svizzera, secondo
+la RU 2002 2147 e l’Accordo tra la Comunità europea e la Svizzera del
+21 giugno 1999.».
 
 0.916.026.81
 
-Agricoltura
+Commercio di prodotti agricoli - Acc. con la CE
+
+b)
+
+Per le spedizioni dalla Svizzera verso la Comunità europea, il certificato
+sanitario previsto all’allegato D della direttiva 90/429/CEE è adattato nel
+modo seguente:
+– alla rubrica 2, le parole «Stato Membro di raccolta» sono sostituite con:
+«Stato di raccolta: Svizzera»;
+– alla rubrica 13, le parole «veterinario ufficiale» sono sostituite con:
+«veterinario di controllo delle esportazioni»;
+– alla rubrica 13, i riferimenti alla direttiva 90/429/CEE sono sostituiti
+con «l’Accordo tra la Comunità europea e la Svizzera del 21 giugno
+1999 (Allegato 11, appendice 2, punto VIII)»;
+– nella nota 2, le parole «; per la Svizzera, secondo la RU 2002 2147 e
+l’Accordo tra la Comunità europea e la Svizzera del 21 giugno 1999.»
+sono inserite dopo il riferimento alla direttiva 90/429/CEE.
 
 IX. Altre specie
 A. Legislazioni
@@ -21269,112 +21563,356 @@ Svizzera
 
 Direttiva 92/65/CEE del Consiglio, del
 13 luglio 1992, che stabilisce norme
-sanitarie per gli scambi e le importazioni nella Comunità di animali, sperma, ovuli e embrioni non soggetti, per
-quanto riguarda le condizioni di polizia
+sanitarie per gli scambi e le importazioni
+nella Comunità di animali, sperma, ovuli
+e embrioni non soggetti, per quanto
+riguarda le condizioni di polizia sanitaria, alle normative comunitarie specifiche di cui all’allegato A sezione I della
+direttiva 90/425/CEE (GU L 268 del
+14.9.1992, pag. 54), modificata da
+ultimo dal regolamento (CE) n.
+1802/2002 della Commissione, del
+10 ottobre 2002, che rettifica il regolamento (CE) n. 1282/2002 recante
+modifica degli allegati della direttiva
+92/65/CEE che stabilisce norme
+sanitarie per gli scambi e le importazioni
+nella Comunità di animali, sperma, ovuli
+ed embrioni non soggetti, per quanto
+riguarda le condizioni di polizia
 sanitaria, alle normative comunitarie
-specifiche di cui all’allegato A, sezione
-I, della direttiva 90/425/CEE (GU L
-268 del 14.9.1992, pag. 54), modificata
-da ultimo dalla direttiva 2004/68/CE
-del Consiglio, del 26 aprile 2004, che
-stabilisce norme di polizia sanitaria per
-le importazioni e il transito nella
-Comunità di determinati ungulati vivi,
-che modifica le direttive 90/426/CEE e
-92/65/CEE e che abroga la direttiva
-72/462/CEE) (GU L 139 del 30.4.2004,
-pag. 320)
+specifiche di cui all’allegato A sezione I
+della direttiva 0/425/CEE (GU L 274
+dell’11.10.2002, pag. 21)
 
 1. Ordinanza del 27 giugno 1995 sulle
-epizoozie (OFE), modificata da ultimo il 23 giugno 2004 (RS 916.401),
-in particolare gli articoli 51–55
-(inseminazione artificiale) e 56–58
-(trasferimento di embrioni)
-2. Ordinanza del 20 aprile 1988 concernente l’importazione, il transito e
-l’esportazione di animali e di prodotti animali (OITE), modificata da
-ultimo il 23 giugno 2004
-(RS 916.443.11), in particolare gli
-articoli 25–30 (importazione di cani
-e gatti e di altri animali), 64 (condizioni d’esportazione), 64a e 76 (riconoscimento dei centri d’inseminazione e dei gruppi di raccolta come
-impresa d’esportazione)
+epizoozie (OFE), modificata da ultimo il
+17 ottobre 2001 (RS 916.401), in particolare gli articoli 51–55 (inseminazione
+artificiale) e 56–58 (trasferimento di
+embrioni)
+2. Ordinanza del 20 aprile 1988
+concernente l’importazione, il transito e
+l’esportazione di animali e di prodotti
+animali (OITE), modificata da ultimo
+l’8 marzo 2002 (RS 916.443.11),
+in particolare gli articoli 25–30 (importazione di cani e gatti e di altri animali),
+64 (condizioni di esportazione), 64a e
+76 (riconoscimento dei centri di inseminazione e dei gruppi di raccolta come
+impresa di esportazione)
+
+305
+
+0.916.026.81
+
+Agricoltura
 
 B. Modalità di applicazione particolari
 1. Ai fini del presente allegato, il presente capitolo verte sugli scambi di animali
-vivi non soggetti alle disposizioni dei capitoli I–V, nonché di sperma, di ovuli e di
+vivi non soggetti alle disposizioni dei punti I–V, nonché di sperma, di ovuli e di
 embrioni non soggetti alle disposizioni dei punti VI–VIII.
-2. La Comunità europea e la Svizzera s’impegnano affinché gli scambi di animali
+2. La Comunità europea e la Svizzera si impegnano affinché gli scambi di animali
 vivi, di sperma, di ovuli e di embrioni menzionati al punto 1 non siano vietati o
 limitati per motivi di polizia sanitaria diversi da quelli risultanti dall’applicazione del
 presente allegato e in particolare delle misure di salvaguardia eventualmente adottate
 ai sensi dell’articolo 20.
-3. Gli ungulati di specie diverse da quelle contemplate ai punti I, II e III e oggetto di
-scambi tra gli Stati membri della Comunità europea e la Svizzera devono essere
-accompagnati da certificati sanitari conformi al modello che figura nella prima parte
-dell’allegato E della direttiva 92/65/CEE.
-4. I lagomorfi oggetto di scambi tra gli Stati membri della Comunità europea e la
-Svizzera devono essere accompagnati da certificati sanitari conformi al modello che
-figura nella prima parte dell’allegato E della direttiva 92/65/CEE, eventualmente
-completati dall’attestato di cui all’articolo 9, paragrafo 2, secondo comma, della
-direttiva 92/65/CEE.
+3. a)
 
-302
+Per le spedizioni dalla Comunità europea verso la Svizzera di ungulati di
+specie diverse da quelle considerate ai punti I, II e III, si applica il certificato
+sanitario previsto nella prima parte dell’allegato E della direttiva 92/65/CEE,
+con gli adattamenti seguenti:
+– alla rubrica 7, le parole «Stato membro di destinazione:» sono sostituite
+con: «Stato di destinazione: Svizzera (11)»;
+– nella rubrica 14.5, le parole «dall’Accordo tra la Comunità europea e la
+Svizzera del 21 giugno 1999 (allegato 11 appendice 2 punto IX) o»
+sono inserite dopo la parola «richieste»;
+– la nota 8 è modificata come segue: «Su domanda di uno Stato membro
+o della Svizzera, che beneficiano di garanzie supplementari in virtù della normativa comunitaria o dell’Accordo tra la Comunità europea e la
+Svizzera del 21 giugno 1999 (allegato 11 appendice 2 punto IX).»;
+– è aggiunta una nota 11, formulata come segue: «Per la Svizzera, secondo la RU 2002 2147 e l’Accordo tra la Comunità europea e la Svizzera
+del 21 giugno 1999.».
+
+b)
+
+Per le spedizioni dalla Svizzera verso la Comunità europea, si applica il certificato sanitario previsto nella prima parte dell’allegato E della direttiva
+92/65/CEE, con gli adattamenti seguenti:
+– alla rubrica 1, le parole «Stato membro di origine:» sono sostituite con
+«Stato di origine: Svizzera (11)»;
+– alle rubriche 14, 17 e 18, le parole «veterinario ufficiale» e «veterinario
+ufficiale/riconosciuto» sono sostituite con: «veterinario di controllo delle esportazioni»;
+– la nota 8 è modificata come segue: «Su domanda di uno Stato membro
+o della Svizzera, che beneficiano di garanzie supplementari in virtù della normativa comunitaria o dell’Accordo tra la Comunità europea e la
+Svizzera del 21 giugno 1999 (allegato 11 appendice 2 punto IX).»;
+– è aggiunta una nota 11, formulata come segue: «Per la Svizzera, secondo la RU 2002 2147 e l’Accordo tra la Comunità europea e la Svizzera
+del 21 giugno 1999.».
+
+306
 
 Commercio di prodotti agricoli - Acc. con la CE
 
 0.916.026.81
 
-Tale attestato può essere adattato dalle autorità svizzere al fine di riprendere per
+4. a)
+
+Per le spedizioni dalla Comunità europea verso la Svizzera di lagomorfi, si
+applica il certificato sanitario previsto nella prima parte dell’allegato E della
+direttiva 92/65/CEE, eventualmente completato dall’attestato di cui all’articolo 9 paragrafo 2, secondo comma, della direttiva 92/65/CEE, con gli adattamenti seguenti:
+– alla rubrica 7, le parole «Stato membro di destinazione:» sono sostituite
+con: «Stato di destinazione: Svizzera (11)»;
+– nella rubrica 14.5, le parole «dall’Accordo tra la Comunità europea e la
+Svizzera del 21 giugno 1999 (allegato 11 appendice 2 punto IX) o»
+sono inserite dopo la parola «richieste»;
+– la nota 8 è modificata come segue: «Su domanda di uno Stato membro
+o della Svizzera, che beneficiano di garanzie supplementari in virtù della normativa comunitaria o dell’Accordo tra la Comunità europea e la
+Svizzera del 21 giugno 1999 (allegato 11 appendice 2 punto IX).»;
+– è aggiunta una nota 11, formulata come segue: «Per la Svizzera, secondo la RU 2002 2147 e l’Accordo tra la Comunità europea e la Svizzera
+del 21 giugno 1999.».
+
+b)
+
+Per le spedizioni dalla Svizzera verso la Comunità europea di lagomorfi, si
+applica il certificato sanitario previsto nella prima parte dell’allegato E della
+direttiva 92/65/CEE, eventualmente completato dall’attestato di cui all’articolo 9 paragrafo 2, secondo comma, della direttiva 92/65/CEE, con gli adattamenti seguenti:
+– alla rubrica 7, le parole «Stato membro di destinazione:» sono sostituite
+con: «Stato di destinazione: Svizzera (11)»;
+– nella rubrica 14.5, le parole «dall’Accordo tra la Comunità europea e la
+Svizzera del 21 giugno 1999 (allegato 11 appendice 2 punto IX) o»
+sono inserite dopo la parola «richieste»;
+– la nota 8 è modificata come segue: «Su domanda di uno Stato membro
+o della Svizzera, che beneficiano di garanzie supplementari in virtù della normativa comunitaria o dell’Accordo tra la Comunità europea e la
+Svizzera del 21 giugno 1999 (allegato 11 appendice 2 punto IX).»;
+– è aggiunta una nota 11, formulata come segue: «Per la Svizzera, secondo la RU 2002 2147 e l’Accordo tra la Comunità europea e la Svizzera
+del 21 giugno 1999.».
+
+Questo attestato può essere adattato dalle autorità svizzere al fine di riprendere per
 esteso le disposizioni dell’articolo 9 della direttiva 92/65/CEE.
-5. L’informazione di cui all’articolo 9, paragrafo 2, quarto comma, della direttiva
+5. L’informazione di cui all’articolo 9 paragrafo 2, quarto comma, della direttiva
 92/65/CEE ha luogo nell’ambito del Comitato misto veterinario.
 6. a)
 
 Le spedizioni dalla Comunità europea verso la Svizzera di cani e gatti sono
-soggette alle disposizioni dell’articolo 10, paragrafo 2, della direttiva
+soggette alle disposizioni dell’articolo 10 paragrafo 2 della direttiva
 92/65/CEE.
 
 b)
 
 Le spedizioni di cani e gatti dalla Svizzera verso gli Stati membri della
-Comunità europea, eccetto il Regno Unito, l’Irlanda, Malta e la Svezia, sono
-soggette alle disposizioni dell’articolo 10, paragrafo 2, della direttiva
-92/65/CEE.
+Comunità europea, eccetto il Regno Unito, l’Irlanda e la Svezia, sono soggette alle disposizioni dell’articolo 10 paragrafo 2 della direttiva 92/65/CEE.
+307
 
+0.916.026.81
+
+Agricoltura
+
+Le autorità svizzere possono adattare l’attestato previsto all’articolo 10 paragrafo 2 lettera a) quinto trattino, al fine di riprendere per esteso le disposizioni dell’articolo 10 paragrafo 2 lettere a) e b) e paragrafo 3 lettera b) della
+direttiva 92/65/CEE.
 c)
 
-Le spedizioni di cani e gatti dalla Svizzera verso il Regno Unito, l’Irlanda,
-Malta e la Svezia sono soggette alle disposizioni dell’articolo 10, paragrafo 3, della direttiva 92/65/CEE.
+Le spedizioni di cani e gatti dalla Svizzera verso il Regno Unito, l’Irlanda e
+la Svezia sono soggette alle disposizioni dell’articolo 10 paragrafo 3 della
+direttiva 92/65/CEE. Il sistema di identificazione è quello previsto dalla
+decisione 94/274/CE della Commissione. Il certificato da utilizzare è quello
+previsto dalla decisione 94/273/CE della Commissione, con gli adattamenti
+seguenti:
+– le parole «Stato membro di spedizione:» sono sostituite con «Stato di
+spedizione: Svizzera (6)»;
+– dopo la firma, le parole «veterinario ufficiale» sono sostituite con
+«veterinario di controllo delle esportazioni»;
+– è aggiunta una nota 6, formulata come segue: «Per la Svizzera, secondo
+la RU 2002 2147 e l’Accordo tra la Comunità europea e la Svizzera del
+21 giugno 1999.».
 
-d)
+7. a)
 
-Il sistema d’identificazione è quello previsto dal regolamento (CE)
-n. 998/2003 del Parlamento europeo e del Consiglio, del 26 maggio 2003
-(GU L 146 del 13.6.2003, pag. 1), modificato da ultimo dalla decisione
-2004/557/CE della Commissione, del 2 luglio 2004 (GU L 249 del
-23.7.2004, pag. 18). Il passaporto da utilizzare è quello previsto dalla decisione 2003/803/CE della Commissione (GU L 312 del 27.11.2003, pag. 1).
+Per le spedizioni di sperma, di ovuli e di embrioni delle specie ovina e
+caprina dalla Comunità europea verso la Svizzera, i certificati previsti dalla
+decisione 95/388/CE si applicano con gli adattamenti seguenti:
+– nei titoli, le parole «o con la Svizzera (2)» sono inserite dopo la parola
+«intracomunitario»;
+– alla rubrica 9, le parole «Stato membro di destinazione:» sono sostituite
+con «Stato di destinazione: Svizzera»;
+– è aggiunta una nota 2, formulata come segue: «Per la Svizzera, secondo
+la RU 2002 2147 e l’Accordo tra la Comunità europea e la Svizzera del
+21 giugno 1999.».
 
-7. Lo sperma, gli ovuli e gli embrioni delle specie ovina e caprina oggetto di scambi
-tra gli Stati membri della Comunità europea e la Svizzera devono essere accompagnati dai certificati previsti dalla decisione 95/388/CE (GU L 234 del 3.10.1995,
-pag. 30).
-8. Lo sperma della specie equina oggetto di scambi tra gli Stati membri della
-Comunità europea e la Svizzera deve essere accompagnato dal certificato previsto
-dalla decisione 95/307/CE (GU L 185 del 4.8.1995, pag. 58).
-9. Gli ovuli e gli embrioni della specie equina oggetto di scambi tra gli Stati membri
-della Comunità europea e la Svizzera devono essere accompagnati dai certificati
-previsti dalla decisione 95/294/CE (GU L 182 del 2.8.1995, pag. 27).
-10. Gli ovuli e gli embrioni della specie suina oggetto di scambi tra gli Stati membri
-della Comunità europea e la Svizzera devono essere accompagnati dai certificati
-previsti dalla decisione 95/483/CE (GU L 275 del 18.11.1995, pag. 30).
+b)
+
+Per le spedizioni di sperma, di ovuli e di embrioni delle specie ovina e caprina dalla Svizzera verso la Comunità europea, i certificati previsti dalla decisione 95/388/CE della Commissione si applicano con gli adattamenti
+seguenti:
+– nei titoli, le parole «o con la Svizzera (2)» sono inserite dopo la parola
+«intracomunitario»;
+– alla rubrica 2, le parole «Stato membro di raccolta:» sono sostituite con
+«Stato di raccolta: Svizzera»;
+– alla rubrica 13, le parole «di controllo delle esportazioni» sono inserite
+dopo «veterinario»;
+– alla rubrica 13, le autorità svizzere possono riprendere per esteso le
+disposizioni che vi sono citate;
+– è aggiunta una nota 2, formulata come segue: «Per la Svizzera, secondo
+la RU 2002 2147 e l’Accordo tra la Comunità europea e la Svizzera del
+21 giugno 1999.»;
+– le parole «veterinario ufficiale» sono sostituite con «veterinario di controllo delle esportazioni».
+
+308
+
+Commercio di prodotti agricoli - Acc. con la CE
+
+0.916.026.81
+
+8. a)
+
+Per le spedizioni di sperma della specie equina dalla Comunità europea
+verso la Svizzera, il certificato previsto dalla decisione 95/307/CE della
+Commissione si applica con gli adattamenti seguenti:
+– alla rubrica 9, le parole «Stato membro di destinazione:» sono sostituite
+con: «Stato di destinazione: Svizzera (6)»;
+– è aggiunta una nota 6, formulata come segue: «Per la Svizzera, secondo
+la RU 2002 2147 e l’Accordo tra la Comunità europea e la Svizzera del
+21 giugno 1999.».
+
+b)
+
+Per le spedizioni di sperma della specie equina dalla Svizzera verso la
+Comunità europea, il certificato previsto dalla decisione 95/307/CE della
+Commissione si applica con gli adattamenti seguenti:
+– alla rubrica 2, le parole «Stato membro di raccolta:» sono sostituite con
+«Stato di raccolta: Svizzera (6)»;
+– alla rubrica 13 e dopo la firma, le parole «veterinario ufficiale» sono
+sostituite con: «veterinario di controllo delle esportazioni»;
+– alla rubrica 13.1.2., le parole «di uno Stato membro» sono sostituite con
+«della Svizzera»;
+– è aggiunta una nota 6, formulata come segue: «Per la Svizzera, secondo
+la RU 2002 2147 e l’Accordo tra la Comunità europea e la Svizzera del
+21 giugno 1999.».
+
+9. a)
+
+Per le spedizioni di ovuli e di embrioni della specie equina dalla Comunità
+europea verso la Svizzera, il certificato previsto dalla decisione 95/294/CE
+della Commissione si applica con gli adattamenti seguenti:
+– alla rubrica 9, le parole «Stato membro di destinazione:» sono sostituite
+con: «Stato di destinazione: Svizzera (5)»;
+– è aggiunta una nota 5, formulata come segue: «Per la Svizzera, secondo
+la RU 2002 2147 e l’Accordo tra la Comunità europea e la Svizzera del
+21 giugno 1999.».
+
+b)
+
+Per le spedizioni di ovuli e di embrioni della specie equina dalla Svizzera
+verso la Comunità europea, il certificato previsto dalla decisione 95/294/CE
+della Commissione si applica con gli adattamenti seguenti:
+– alla rubrica 2, le parole «Stato membro di raccolta:» sono sostituite con
+«Stato di raccolta: Svizzera (5)»;
+– alla rubrica 13, le parole «veterinario ufficiale» sono sostituite con:
+«veterinario di controllo delle esportazioni»;
+– alla rubrica 13.1.2., le parole «di uno Stato membro» sono sostituite con
+«della Svizzera»;
+– è aggiunta una nota 5, formulata come segue: «Per la Svizzera, secondo
+la RU 2002 2147 e l’Accordo tra la Comunità europea e la Svizzera del
+21 giugno 1999.».
+
+10. a) Per le spedizioni di ovuli e di embrioni della specie suina dalla Comunità
+europea verso la Svizzera, il certificato previsto dalla decisione 95/483/CE
+della Commissione si applica con gli adattamenti seguenti:
+309
+
+0.916.026.81
+–
+–
+–
+
+b)
+
+Agricoltura
+
+nel titolo, le parole «o con la Svizzera (3)» sono inserite dopo la parola
+«intracomunitario»;
+alla rubrica 9, le parole «Stato membro di destinazione:» sono sostituite
+con «Stato di destinazione: Svizzera»;
+è aggiunta una nota 3, formulata come segue: «Per la Svizzera, secondo
+la RU 2002 2147 e l’Accordo tra la Comunità europea e la Svizzera del
+21 giugno 1999.».
+
+Per le spedizioni di ovuli e di embrioni della specie suina dalla Svizzera verso la Comunità europea, il certificato previsto dalla decisione 95/483/CE
+della Commissione si applica con gli adattamenti seguenti:
+– nel titolo, le parole «o con la Svizzera (3)» sono inserite dopo la parola
+«intracomunitario»;
+– alla rubrica 2, le parole «Stato membro di raccolta:» sono sostituite con
+«Stato di raccolta: Svizzera»;
+– alla rubrica 13, le parole «di controllo delle esportazioni» sono inserite
+dopo «veterinario»;
+– è aggiunta una nota 3, formulata come segue: «Per la Svizzera, secondo
+la RU 2002 2147 e l’Accordo tra la Comunità europea e la Svizzera del
+21 giugno 1999.»;
+– le parole «veterinario ufficiale» sono sostituite con «veterinario di controllo delle esportazioni».
+
 11. Ai fini dell’applicazione dell’articolo 24 della direttiva 92/65/CEE, l’informazione prevista al paragrafo 2 ha luogo nell’ambito del Comitato misto veterinario.
-12. Per gli scambi tra la Comunità europea e la Svizzera degli animali vivi di cui al
-punto 1, i certificati previsti nella seconda e nella terza parte dell’allegato E della
-direttiva 92/65/CEE si applicano mutatis mutandis.
-13. Gli animali di cui all’articolo 2, lettera b), della direttiva 92/65/CEE, che hanno
-subito una quarantena in un centro riconosciuto e che sono oggetto di scambi tra gli
-Stati membri della Comunità e la Svizzera devono essere accompagnati da certificati
-sanitari conformi ai modelli previsti dalla direttiva 92/65/CEE.
+12. Per gli scambi tra la Comunità europea e la Svizzera degli animali vivi considerati al punto 1, i certificati previsti nella seconda e nella terza parte dell’allegato E
+della direttiva 92/65/CEE si applicano mutatis mutandis con gli adattamenti seguenti:
+per il certificato della seconda parte:
+–
 
-303
+alla rubrica 1, le parole «Stato di origine: Svizzera (8) o» sono inserite prima
+delle parole «Stato membro»;
+
+–
+
+alla rubrica 7, le parole «Stato di destinazione: Svizzera o» sono inserite
+prima delle parole «Stato membro»;
+
+–
+
+quando questo documento è emesso dalle autorità svizzere, alle rubriche 16
+e 17 le parole «veterinario ufficiale» e «veterinario ufficiale/riconosciuto»
+sono sostituite con «veterinario di controllo delle esportazioni»;
+
+–
+
+la nota 5 è modificata come segue: «Su domanda di uno Stato membro o della Svizzera, che beneficiano di garanzie supplementari in virtù della normativa comunitaria o dell’Accordo tra la Comunità europea e la Svizzera del
+21 giugno 1999 (allegato 11 appendice 2 punto IX).»;
+
+–
+
+è aggiunta una nota 8, formulata come segue: «Per la Svizzera, secondo la
+RU 2002 2147 e l’Accordo tra la Comunità europea e la Svizzera del
+21 giugno 1999.»;
+
+310
+
+Commercio di prodotti agricoli - Acc. con la CE
+
+0.916.026.81
+
+per il certificato della terza parte:
+–
+
+alla rubrica 1, le parole «Stato di origine: Svizzera (10) o» sono inserite prima delle parole «Stato membro»;
+
+–
+
+alla rubrica 7, le parole «Stato di destinazione: Svizzera o» sono inserite
+prima delle parole «Stato membro»;
+
+–
+
+alla rubrica 14, le parole «o, per la Svizzera, veterinario di controllo delle
+esportazioni» sono inserite dopo «autorità competente,»;
+
+–
+
+quando questo documento è emesso dalle autorità svizzere, alle rubriche 17
+e 18 le parole «veterinario ufficiale» e «veterinario ufficiale/riconosciuto»
+sono sostituite con «veterinario di controllo delle esportazioni»;
+
+–
+
+la nota 7 è modificata come segue: «Su domanda di uno Stato membro o della Svizzera, che beneficiano di garanzie supplementari in virtù della normativa comunitaria o dell’Accordo tra la Comunità europea e la Svizzera del
+21 giugno 1999 (allegato 11 appendice 2 punto IX).»;
+
+–
+
+è aggiunta una nota 10, formulata come segue: «Per la Svizzera, secondo la
+RU 2002 2147 e l’Accordo tra la Comunità europea e la Svizzera del
+21 giugno 1999.».
+
+311
 
 0.916.026.81
 
@@ -21383,220 +21921,177 @@ Agricoltura
 Appendice 346
 
 Importazione di animali vivi e di taluni prodotti animali
-dai Paesi terzi
-I. Comunita europea – Legislazione
+dai paesi terzi
+I. Comunità europea – Legislazione
 A. Bovini, suini, ovini e caprini
-Direttiva 72/462/CEE del Consiglio, del 12 dicembre 1972, relativa a problemi sanitari e di polizia sanitaria all’importazione di animali delle specie bovina, suina,
+Direttiva 72/462/CEE del Consiglio, del 12 dicembre 1972, relativa a problemi
+sanitari e di polizia sanitaria all’importazione di animali delle specie bovina, suina,
 ovina e caprina, di carni fresche o di prodotti a base di carne in provenienza dai
-Paesi terzi (GU L 302 del 31.12.1972, pag. 28), modificata da ultimo dalla direttiva
-2004/68/CE del Consiglio (GU L 139 del 30.4.2004, pag. 320).
+paesi terzi (GU L 302 del 31.12.1972, pag. 28), modificata da ultimo dal regolamento (CE) n. 1452/2001 del Consiglio (GU L 198 del 21.7.2001, pag. 11)
 B. Equidi
 Direttiva 90/426/CEE del Consiglio, del 26 giugno 1990, relativa alle condizioni di
 polizia sanitaria che disciplinano i movimenti di equidi e le importazioni di equidi in
-provenienza dai Paesi terzi (GU L 224 del 18.8.1990, pag. 42), modificata da ultimo
-dalla direttiva 2004/68/CE del Consiglio (GU L 139 del 30.4.2004, pag. 320).
+provenienza dai paesi terzi (GU L 224 del 18.8.1990, pag. 42), modificata da ultimo
+dalla decisione 2002/160/CE della Commissione (GU L 53 del 23.2.2002, pag. 37)
 C. Pollame e uova da cova
 Direttiva 90/539/CEE del Consiglio, del 15 ottobre 1990, relativa alle norme di
 polizia sanitaria per gli scambi intracomunitari e le importazioni in provenienza dai
-Paesi terzi di pollame e uova da cova (GU L 303 del 31.10.1990, pag. 6), modificata
-da ultimo dall’atto relativo alle condizioni di adesione all’Unione europea della
-Repubblica ceca, della Repubblica d’Estonia, della Repubblica di Cipro, della
-Repubblica di Lettonia, della Repubblica di Lituania, della Repubblica di Ungheria,
-della Repubblica di Malta, della Repubblica di Polonia, della Repubblica di Slovenia
-e della Repubblica slovacca e agli adattamenti dei trattati sui quali si fonda l’Unione
-europea (GU L 236 del 23.9.2003, pag. 381).
+paesi terzi di pollame e uova da cova (GU L 303 del 31.10.1990, pag. 6), modificata
+da ultimo dalla decisione 2001/867/CE del Consiglio (GU L 323 del 7.12.2001,
+pag. 29)
 D. Animali di acquacoltura
 Direttiva 91/67/CEE del Consiglio, del 28 gennaio 1991, che stabilisce le norme di
 polizia sanitaria per la commercializzazione di animali e prodotti d’acquacoltura
-(GU L 46 del 19.2.1991, pag. 1), modificata da ultimo dal regolamento (CE)
-n. 806/2003 del Consiglio (GU L 122 del 16.5.2003, pag. 1).
+(GU L 46 del 19.2.1991, pag. 1), modificata da ultimo dalla direttiva 98/45/CE del
+Consiglio (GU L 189, del 3.7.1998, pag. 12)
 E. Molluschi
 Direttiva 91/492/CEE del Consiglio, del 15 luglio 1991, che fissa le norme che
-disciplinano la produzione e l’immissione sul mercato di molluschi bivalvi vivi
-(GU L 268 del 24.9.1991, pag. 1), modificata da ultimo dal regolamento (CE)
-n. 806/2003 del Consiglio (GU L 122 del 16.5.2003, pag. 1).
+disciplinano la produzione e l’immissione sul mercato di molluschi bivalvi vivi (GU
+n. L 268 del 24.9.1991, pag. 1), modificata da ultimo dalla decisione 2002/226/CE
+della Commissione (GU L 75 del 16.3.2002, pag. 65)
+F. Embrioni bovini
+Direttiva 89/556/CEE del Consiglio, del 25 settembre 1989, che stabilisce le condizioni di polizia sanitaria per gli scambi intracomunitari e le importazioni dai paesi
 46
 
-304
+312
 
-Nuovo testo giusta l’art. 1 della Dec. n. 2/2004 del Comitato misto veterinario
-del 9 dic. 2004 (RU 2006 675).
+Nuovo testo giusta l’art. 1 della Dec. n. 2/2003 del 25 nov. 2003 del Comitato
+(RU 2004 2255).
 
 Commercio di prodotti agricoli - Acc. con la CE
 
 0.916.026.81
 
-F. Embrioni bovini
-Direttiva 89/556/CEE del Consiglio, del 25 settembre 1989, che stabilisce le condizioni di polizia sanitaria per gli scambi intracomunitari e le importazioni da Paesi
 terzi di embrioni di animali domestici della specie bovina (GU L 302 del
-19.10.1989, pag. 1), modificata da ultimo dal regolamento (CE) n. 806/2003 del
-Consiglio (GU L 122 del 16.5.2003, pag. 1).
+19.10.1989, pag. 1), modificata da ultimo dalla decisione 94/113/CE della Commissione (GU L 53 del 24.2.1994, pag. 23)
 G. Sperma bovino
-Direttiva 88/407/CEE del Consiglio, del 14.6.1988, che stabilisce le esigenze di
-polizia sanitaria applicabili agli scambi intracomunitari ed alle importazioni di
-sperma surgelato di animali della specie bovina (GU L 194 del 22.07.1988, pag. 10),
-modificata da ultimo dalla decisione 2004/101/CE della Commissione, del 6 gennaio
-2004 (GU L 30 del 4.2.2004, pag. 15).
+Direttiva 88/407/CEE del Consiglio, del 14 giugno 1988, che stabilisce le esigenze
+di polizia sanitaria applicabili agli scambi intracomunitari ed alle importazioni di
+sperma surgelato di animali della specie bovina (GU L 194 del 22.7.1988, pag. 10),
+modificata da ultimo dall’atto di adesione dell’Austria, della Finlandia e della Svezia
 H. Sperma suino
 Direttiva 90/429/CEE del Consiglio, del 26 giugno 1990, che stabilisce le esigenze
 di polizia sanitaria applicabili agli scambi intracomunitari ed alle importazioni di
 sperma surgelato di animali della specie suina (GU L 224 del 18.8.1990, pag. 62),
-modificata da ultimo dal regolamento (CE) n. 806/2003 del Consiglio (GU L 122 del
-16.5.2003, pag. 1).
+modificata da ultimo dalla decisione 2000/39/CE della Commissione (GU L 13 del
+19.1.2000, pag. 21)
 I. Altri animali vivi
 Direttiva 92/65/CEE del Consiglio, del 13 luglio 1992, che stabilisce norme sanitarie
-per gli scambi e le importazioni nella Comunità di animali, sperma, ovuli e embrioni
-non soggetti, per quanto riguarda le condizioni di polizia sanitaria, alle normative
-comunitarie specifiche di cui all’Allegato A, sezione I, della direttiva 90/425/CEE
-(GU L 268 del 14.9.1992, pag. 54), modificata da ultimo dalla direttiva 2004/68/CE
-del Consiglio (GU L 139 del 30.4.2004, pag. 320).
+per gli scambi e le importazioni nella Comunità di animali, sperma, ovuli ed
+embrioni non soggetti, per quanto riguarda le condizioni di polizia sanitaria, ai
+regolamenti comunitari di cui all’allegato A sezione I della direttiva 90/425/CEE
+(GU L 268 del 14.9.1992, pag. 54), modificata da ultimo dal regolamento (CE)
+n. 1802/2002 della Commissione (GU L 274 dell’11.10.2002, pag. 21)
 
 II. Svizzera – Legislazione
 Ordinanza del 20 aprile 1988 concernente l’importazione, il transito e l’esportazione
-di animali e di prodotti animali (OITE), modificata da ultimo il 23 giugno 2004
-(RS 916.443.11).
-Agli effetti dell’applicazione del presente allegato, per quanto riguarda la Svizzera,
-lo zoo di Zurigo è approvato come centro autorizzato, in applicazione delle disposizioni dell’allegato C della direttiva 92/65/CEE.
+di animali e di prodotti animali (OITE), modificata da ultimo il 16 ottobre 2002
+(RS 916.443.11)
 
-305
+III. Norme di applicazione
+Di norma, l’Ufficio federale di veterinaria applica le stesse disposizioni di cui al
+punto I della presente appendice. Tuttavia, l’Ufficio federale di veterinaria può
+adottare misure più restrittive e chiedere garanzie supplementari. In questo caso, a
+prescindere dalla possibilità di applicazione immediata di tali misure, si terranno
+consultazioni nell’ambito del Comitato misto veterinario per cercare soluzioni
+adeguate. Qualora l’Ufficio federale di veterinaria desideri attuare misure meno
+restrittive, ne informa anzitutto i servizi competenti della Commissione. In questo
+caso si terranno consultazioni nell’ambito del Comitato misto veterinario per cercare
+soluzioni adeguate. Nell’attesa di tali soluzioni, le autorità svizzere non mettono in
+atto le misure progettate.
+
+313
 
 0.916.026.81
 
 Agricoltura
 
-III. Norme di applicazione
-Di norma, l’Ufficio federale di veterinaria applicherà le stesse disposizioni di cui al
-punto I della presente appendice. Tuttavia, l’Ufficio federale di veterinaria può
-adottare misure più restrittive e chiedere garanzie supplementari. In questo caso, a
-prescindere dalla possibilità di applicazione immediata di tali misure, si terranno
-consultazioni nell’ambito del Comitato misto veterinario per cercare soluzioni adeguate. Qualora l’Ufficio federale di veterinaria desideri attuare misure meno restrittive, ne informa in via preliminare i servizi competenti della Commissione. In questo
-caso si terranno consultazioni nell’ambito del Comitato misto veterinario per cercare
-soluzioni adeguate. Nell’attesa di tali soluzioni, le autorità svizzere non mettono in
-atto le misure progettate.
-
-306
-
-Commercio di prodotti agricoli - Acc. con la CE
-
-0.916.026.81
 Appendice 447
 
-Zootecnia, ivi compresa l’importazione da Paesi terzi
-I. Comunita europea – Legislazione
+Zootecnia, compresa l’importazione da paesi terzi
+I. Comunità europea – Legislazione
 A. Bovini
 Direttiva 77/504/CEE del Consiglio, del 25 luglio 1977, relativa agli animali della
-specie bovina riproduttori di razza pura (GU L 206 del 12.8.1977, pag. 8), modificata da ultimo dal regolamento (CE) n. 807/2003 del Consiglio (GU L 122 del
-16.5.2003, pag. 36).
+specie bovina riproduttori di razza pura (GU L 206 del 12.8.1977, pag. 8), modificata da ultimo dalla direttiva 94/28/CE del Consiglio (GU L 178 del 12.7.1994,
+pag. 66)
 B. Suini
 Direttiva 88/661/CEE del Consiglio, del 19 dicembre 1988, relativa alle norme
 zootecniche applicabili agli animali riproduttori della specie suina (GU L 382 del
-31.12.1988, pag. 36), modificata da ultimo dal regolamento (CE) n. 806/2003 del
-Consiglio (GU L 122 del 16.5.2003, pag. 1).
+31.12.1988, pag. 36), modificata da ultimo dall’atto di adesione dell’Austria, della
+Finlandia e della Svezia
 C. Ovini, caprini
 Direttiva 89/361/CEE del Consiglio, del 30 maggio 1989, relativa agli animali delle
-specie ovina e caprina riproduttori di razza pura (GU L 153 del 6.6.1989, pag. 30).
+specie ovina e caprina riproduttori di razza pura (GU L 153 del 6.6.1989, pag. 30)
 D. Equidi
 a)
 
 Direttiva 90/427/CEE del Consiglio, del 26 giugno 1990, relativa alle norme
 zootecniche e genealogiche che disciplinano gli scambi intracomunitari di
-equidi (GU L 224 del 18.8.1990, pag. 55).
+equidi (GU L 224 del 18.8.1990, pag. 55)
 
 b)
 
-Direttiva 90/428/CEE del Consiglio, del 26 giugno 1990, relativa agli scambi di equini destinati a concorsi e alla fissazione delle condizioni di partecipazione a tali concorsi (GU L 224 del 18.8.1990, pag. 60).
+Direttiva 90/428/CEE del Consiglio del 26 giugno 1990, relativa agli scambi
+di equini destinati a concorsi e alla fissazione delle condizioni di partecipazione a tali concorsi (GU L 224 del 18.8.1990, pag. 60)
 
 E. Animali di razza pura
 Direttiva 91/174/CEE del Consiglio, del 25 marzo 1991, relativa alle condizioni
 zootecniche e genealogiche che disciplinano la commercializzazione degli animali di
 razza e che modifica le direttive 77/504/CEE e 90/425/CEE (GU L 85 del 5.4.1991,
-pag. 37).
-F. Importazione dai Paesi terzi
+pag. 37)
+F. Importazione dai paesi terzi
 Direttiva 94/28/CE del Consiglio, del 23 giugno 1994, che fissa i principi relativi
 alle condizioni zootecniche e genealogiche applicabili all’importazione di animali,
-sperma, ovuli ed embrioni provenienti da Paesi terzi e che modifica la direttiva
+sperma, ovuli ed embrioni provenienti da paesi terzi e che modifica la direttiva
 
 47
 
-Nuovo testo giusta l’art. 1 della Dec. n. 2/2004 del Comitato misto veterinario
-del 9 dic. 2004 (RU 2006 675).
+314
 
-307
+Nuovo testo giusta l’art. 1 della Dec. n. 2/2003 del 25 nov. 2003 del Comitato
+(RU 2004 2255).
+
+Commercio di prodotti agricoli - Acc. con la CE
+
+0.916.026.81
+
+77/504/CEE relativa agli animali della specie bovina riproduttori di razza pura
+(GU L 178 del 12 7.1994, pag. 66)
+
+II. Svizzera – Legislazione
+Ordinanza del 7 dicembre 1998 concernente l’allevamento di animali, modificata da
+ultimo il 18 ottobre 2000 (RS 916.310). Le disposizioni della presente appendice
+saranno rivedute non appena possibile, alla luce delle nuove disposizioni adottate
+dalle autorità svizzere.
+
+III. Disposizioni transitorie
+Fatte salve le disposizioni relative ai controlli zootecnici di cui alle appendici 5 e 6,
+le autorità svizzere si impegnano a garantire che le spedizioni di animali, di sperma,
+di ovuli e di embrioni siano effettuate conformemente alle disposizioni della direttiva 94/28/CE del Consiglio.
+In caso di difficoltà negli scambi, il Comitato misto veterinario è adito su richiesta di
+una delle parti.
+
+315
 
 0.916.026.81
 
 Agricoltura
-
-77/504/CEE relativa agli animali della specie bovina riproduttori di razza pura (GU
-L 178 del 12 7.1994, pag. 66).
-
-II. Svizzera – Legislazione
-Ordinanza del 7 dicembre 1998 concernente l’allevamento di animali, modificata da
-ultimo il 26 novembre 2003 (RS 916.310).
-
-III. Norme di applicazione
-Lasciando impregiudicate disposizioni relative ai controlli zootecnici che figurano
-alle appendici 5 e 6, le autorità svizzere si impegnano a far sì che, per quanto riguarda le sue importazioni, la Svizzera applichi le disposizioni contemplate dalla direttiva 94/28/CE del Consiglio.
-In caso di difficoltà negli scambi, il Comitato misto veterinario è adito su richiesta di
-una delle parti.
-
-308
-
-0.916.026.81
-
-Commercio di prodotti agricoli - Acc. con la CE
 
 Appendice 548
 
 Controlli e canoni
 Capitolo 1
 Scambi tra la Comunità europea e la Svizzera
-I. Sistema TRACES
-A. Legislazioni
-Comunità europea
-
-Svizzera
-
-Decisione 2004/292/CE della Commissione, del 30 marzo 2004, relativa
-all’applicazione del sistema TRACES e
-recante modifica della decisione
-92/486/CEE (GU L 94 del 31.3.2004,
-pag. 63)
-
-Ordinanza del 27 giugno 1995 sulle
-epizoozie (OFE), modificata da ultimo
-il 23 giugno 2004 (RS 916.401)
-
-B. Modalità di applicazione particolari
+I. Sistema ANIMO
 La Commissione, in collaborazione con l’Ufficio federale di veterinaria, inserisce la
-Svizzera nel sistema TRACES, come previsto dalla decisione 2004/292/CE della
-Commissione.
-Per gli scambi di animali vivi, del loro sperma, dei loro ovuli e embrioni, tra la
-Comunità europea e la Svizzera, i certificati sanitari sono quelli previsti dal presente
-allegato e disponibili nel sistema TRACES, in applicazione delle disposizioni del
-regolamento (CE) n. 599/2004 della Commissione, del 30 marzo 2004, concernente
-l’adozione di un modello armonizzato di certificato e di verbale d’ispezione relativi
-agli scambi intracomunitari di animali e di prodotti d’origine animale (GU L 94 del
-31.3.2004, pag. 44).
-Se necessario, vengono definite misure transitorie nell’ambito del Comitato misto
-veterinario.
+Svizzera nel sistema informatico ANIMO. Se necessario, vengono definite misure
+transitorie nell’ambito del Comitato misto veterinario.
 
 II. Norme per gli equini
 I controlli relativi agli scambi tra la Comunità europea e la Svizzera sono effettuati
 conformemente alle disposizioni della direttiva 90/425/CEE del Consiglio, del
 26 giugno 1990, relativa ai controlli veterinari e zootecnici applicabili negli scambi
 intracomunitari di taluni animali vivi e prodotti di origine animale, nella prospettiva
-48
-
-Nuovo testo giusta l’art. 1 della Dec. n. 2/2004 del 9 dic. 2004 del Comitato
-(RU 2006 675).
-
-309
-
-0.916.026.81
-
-Agricoltura
-
 della realizzazione del mercato interno (GU L 224 del 18.8.1990, pag. 29), modificata da ultimo dalla direttiva 2002/33/CE del Parlamento europeo e del Consiglio
 (GU L 315 del 19.11.2002, pag. 14).
 L’attuazione delle disposizioni degli articoli 9 e 22 è di competenza del Comitato
@@ -21619,14 +22114,24 @@ membro o in Svizzera.
 
 2. Per il pascolo tra gli Stati membri e la Svizzera, si applicano mutatis mutandis le
 disposizioni della decisione 2001/672/CE della Commissione, del 20 agosto 2001,
-che stabilisce regole specifiche applicabili ai movimenti di bovini destinati al pascolo estivo in zone di montagna (GU L 235 del 4.9.2001, pag. 23), modificata da
-ultimo dalla decisione 2004/318/CE (GU L 102 del 7.4.2004, pag. 71).
+che stabilisce regole specifiche applicabili ai movimenti di bovini destinati al pascolo estivo in zone di montagna (GU L 235 del 4.9.2001, pag. 23).
+48
+
+316
+
+Nuovo testo giusta l’art. 1 della Dec. n. 2/2003 del 25 nov. 2003 del Comitato
+(RU 2004 2255). Aggiornato dall’all. 1 alla Dec. n. 1/2004 del 28 apr. 2004 del Comitato
+(RU 2004 5239).
+
+Commercio di prodotti agricoli - Acc. con la CE
+
+0.916.026.81
+
 Tuttavia, ai fini del presente allegato, l’articolo 1 della decisione 2001/672/CE si
 applica con gli adattamenti seguenti:
 –
 
-il riferimento al periodo compreso tra il 1° maggio e il 15 ottobre è sostituito
-dai termini ‹l’anno civile›;
+l’espressione «il periodo compreso tra il 1° maggio e il 15 ottobre» è sostituita dai termini «l’anno civile»;
 
 –
 
@@ -21645,13 +22150,6 @@ Cantone di Zugo
 Cantone di Friburgo
 Cantone di Soletta
 Cantone di Basilea Città
-
-310
-
-Commercio di prodotti agricoli - Acc. con la CE
-
-0.916.026.81
-
 Cantone di Basilea Campagna
 Cantone di Sciaffusa
 Cantone di Appenzello Esterno
@@ -21666,15 +22164,24 @@ Cantone del Vallese
 Cantone di Neuchâtel
 Cantone di Ginevra
 Cantone del Giura
-In applicazione dell’ordinanza del 27 giugno 1995 sulle epizoozie (OFE), modificata
-da ultimo il 23 giugno 2004 (RS 916.401), in particolare l’articolo 7 (registrazione),
-e dell’ordinanza del 18 agosto 1999 concernente la banca dati sul traffico di animali
-(RU 1999 2622), modificata da ultimo il 20 novembre 2002 (RU 2002 4321), in
-particolare l’articolo 2 (contenuto della banca dati), la Svizzera attribuisce ad ogni
-pascolo un codice di registrazione specifico che deve essere registrato nella banca
-dati nazionale relativa ai bovini.
-3. Per il pascolo tra gli Stati membri e la Svizzera, il veterinario ufficiale del Paese
+Principato del Liechtenstein
+
+In applicazione dell’ordinanza sulle epizoozie (OFE) del 27 giugno 1995, modificata
+da ultimo il 9 aprile 2003 (RS 916.401), in particolare l’articolo 7 (registrazione), e
+dell’ordinanza del 18 agosto 1999 concernente la banca dati sul traffico di animali,
+modificata da ultimo il 20 novembre 2002 (RS 916.404), in particolare l’articolo 2
+(contenuto della banca dati), la Svizzera attribuisce ad ogni pascolo un codice di
+registrazione specifico che deve essere registrato nella banca dati nazionale relativa
+ai bovini.
+3. Per il pascolo tra gli Stati membri e la Svizzera, il veterinario ufficiale del paese
 di spedizione:
+
+317
+
+0.916.026.81
+
+Agricoltura
+
 a)
 
 notifica la spedizione degli animali all’autorità competente del luogo di
@@ -21685,14 +22192,15 @@ previsto all’articolo 20 della direttiva 90/425/CEE;
 
 b)
 
-procede all’esame degli animali entro le 48 ore che precedono la partenza
-per il pascolo; gli animali devono essere debitamente identificati;
+procede all’esame degli animali entro le 48 ore che precedono la partenza al
+pascolo; gli animali devono essere debitamente identificati;
 
 c)
 
 rilascia un certificato conforme al modello che figura al punto 11.
 
-4. Il veterinario ufficiale del Paese di destinazione procede al controllo degli animali al momento della loro introduzione nel territorio di detto Paese, allo scopo di verificarne la conformità alle norme del presente Allegato.
+4. Il veterinario ufficiale del paese di destinazione procede al controllo degli animali
+al momento della loro introduzione nel territorio di detto paese, allo scopo di verificarne la conformità alle norme del presente allegato.
 5. Per tutta la durata del pascolo, gli animali devono rimanere sotto controllo doganale.
 6. Il detentore degli animali:
 a)
@@ -21700,11 +22208,6 @@ a)
 deve dichiarare per iscritto che accetta di conformarsi a tutte le misure adottate in virtù del presente allegato, come pure a qualsiasi altra misura adottata
 a livello locale, alla stessa stregua di un detentore originario di uno Stato
 membro o della Svizzera;
-311
-
-0.916.026.81
-
-Agricoltura
 
 b)
 
@@ -21713,27 +22216,27 @@ presente allegato;
 
 c)
 
-offre la propria piena collaborazione per l’espletamento dei controlli doganali o veterinari richiesti dalle autorità ufficiali del Paese di spedizione o del
-Paese di destinazione.
+offre la propria piena collaborazione per l’espletamento dei controlli doganali o veterinari richiesti dalle autorità ufficiali del paese di spedizione o del
+paese di destinazione.
 
 7. Al ritorno degli animali alla fine della stagione di pascolo o in caso di ritorno
-anticipato, il veterinario ufficiale del Paese del luogo di pascolo:
+anticipato, il veterinario ufficiale del paese del luogo di pascolo:
 a)
 
 notifica la spedizione degli animali all’autorità competente del luogo di
 destinazione (unità veterinaria locale), alla data di rilascio del certificato ed
 entro le 24 ore che precedono la data prevista di arrivo degli animali,
 mediante il sistema informatizzato di collegamento tra autorità veterinarie
-previsto all’articolo 20 della direttiva 90/425/CEE;
+previsto all’articolo 20 della direttiva 90/425/CEE ;
 
 b)
 
-procede all’esame degli animali entro le 48 ore che precedono la partenza
-per il pascolo; gli animali devono essere debitamente identificati;
+procede all’esame degli animali entro le 48 ore che precedono la partenza al
+pascolo; gli animali devono essere debitamente identificati;
 
 c)
 
-rilascia un certificato conforme al modello che figura al punto 11.
+rilascia un certificato conforme al modello che figura al punto 12.
 
 8. In caso d’insorgenza di malattie, le competenti autorità veterinarie prendono di
 comune accordo le misure che si rendono necessarie.
@@ -21742,8 +22245,14 @@ Le suddette autorità esaminano altresì la questione delle eventuali spese da s
 pascolo giornaliero tra gli Stati membri e la Svizzera:
 a)
 
+318
+
 gli animali non devono entrare in contatto con animali provenienti da altre
 aziende;
+
+0.916.026.81
+
+Commercio di prodotti agricoli - Acc. con la CE
 
 b)
 
@@ -21773,156 +22282,451 @@ f)
 il detentore degli animali s’impegna a comunicare all’autorità veterinaria
 competente la fine del periodo di pascolo.
 
-10. In deroga alle disposizioni previste per i canoni all’appendice 5, capitolo 3,
-punto VI, lettera D, per il pascolo giornaliero tra gli Stati membri e la Svizzera i
+10. In deroga alle disposizioni previste per i canoni all’appendice 5 capitolo 3
+punto VI lettera D, per il pascolo giornaliero tra gli Stati membri e la Svizzera i
 canoni previsti sono riscossi una sola volta per anno civile.
+11. Modello di certificato sanitario per gli animali della specie bovina destinati al
+pascolo frontaliero.
 
-312
+Certificato sanitario per il pascolo frontalieroa o per il pascolo
+giornalieroa degli animali delle specie bovine
+Stato di origine: Svizzeraa, d o Stato membro di originea
+.......................................................................................................................................
+Numero del certificatob
+Regione di origine: ........................................................................................................
+Nome e indirizzo dello speditore:..................................................................................
+.......................................................................................................................................
+Nome e indirizzo dell’azienda di origine: .....................................................................
+.......................................................................................................................................
+.......................................................................................................................................
+Informazioni sanitarie
+Certifico che ciascun animale della partita descritta in appresso:
+1. proviene da un’azienda d’origine e da un’area che, conformemente alla normativa comunitaria o alla legislazione nazionale, non sono soggette ad alcun divieto o
+restrizioni connessi con malattie degli animali che colpiscono i bovini;
 
-Commercio di prodotti agricoli - Acc. con la CE
-
-0.916.026.81
-
-11. Modello di certificato sanitario per il pascolo frontaliero, o il pascolo giornaliero, di animali delle specie bovine, e per il rientro dal pascolo frontaliero di animali
-delle specie bovine (rientro normale o anticipato).
-
-313
+319
 
 0.916.026.81
 
 Agricoltura
 
-Comunita europea
-II.
+2. proviene da un allevamento d’origine, situato in Svizzera o in uno Stato membro
+o in una parte del suo territorio:
+a)
 
-Parte II: Certificato
+che ha attuato una rete di sorveglianza approvata con la decisione .../.../CE
+della Commissione, per la Svizzera, dall’Accordo tra la Comunità europea e
+la Svizzera del 21 giugno 1999 (allegato 11 appendice 2 punto I)a;
 
-A.*
+b)
 
-314
+riconosciuto come ufficialmente indenne da leucosi, tubercolosi e brucellosi;
 
-Informazioni sanitarie (1);(2)
+3. è un animale da allevamentoa o da produzionea che:
+–
 
-Certificato intracomunitario
-II.a. Numero di
-riferimento del
-certificato
+ha trascorso, per quanto è possibile verificare, gli ultimi 30 giorni o, se di età
+inferiore a 30 giorni, è vissuto sin dalla nascita nell’azienda d’origine e che
+nessun animale importato da un paese terzo è stato introdotto in detta azienda nel periodo in questione, a meno di non essere stato isolato da tutti gli
+altri animali dell’azienda;
 
-II.b. Numero di
-riferimento locale
+–
 
-Certificato sanitario per il pascolo frontaliero (3) o per il pascolo giornaliero (3) (4) degli animali delle specie bovine
-Il sottoscritto, veterinario ufficiale, certifica che:
-ogni animale della partita di cui sopra
-A.1. proviene da un’azienda d’origine e da un’area che, conformemente alla
-normativa comunitaria o alla legislazione nazionale, non sono soggette ad
-alcun divieto o restrizione connessi con malattie degli animali che colpiscono
-i bovini;
-A.2. proviene da un allevamento d’origine sito in uno Stato membro o parte del
-suo territorio:
-a) in cui è stata istituita una rete di sorveglianza, approvata tramite la
-decisione .../.../CE della Commissione; e – nel caso della Svizzera –
-tramite l’accordo tra la Comunità europea e la Svizzera del
-21 giugno 1999 (allegato 11, appendice 2, punto I),
-b) riconosciuto come ufficialmente indenne da leucosi, tubercolosi,
-brucellosi;
-A.3. è un animale d’allevamento (3) o da produzione (3) che:
-a) ha trascorso, per quanto è possibile verificare, gli ultimi 30 giorni o, se di
-età inferiore a 30 giorni, è vissuto sin dalla nascita nell’azienda d’origine
-e che nessun animale importato da un Paese terzo è stato introdotto in
-detta azienda nel periodo in questione, a meno di non essere stato isolato
-da tutti gli altri animali dell’azienda;
-b) non è stato in contatto negli ultimi 30 giorni con animali i cui
-allevamenti non soddisfano i requisiti di cui al punto 2.
-E che:
-A.4. in data ........ (inserire la data) i suddetti animali, nelle 48 ore precedenti la
-partenza prevista, sono stati oggetto di un’ispezione e non hanno manifestato
-alcun segno di malattia infettiva o contagiosa;
-A.5. l’azienda d’origine e, se del caso, il centro di raccolta riconosciuto e l’area in
-cui essi sono situati non sono soggetti, conformemente alla normativa
-comunitaria o alla legislazione nazionale, ad alcun divieto o restrizione
-connessi con malattie degli animali che colpiscono i bovini;
-A.6. sono soddisfatte tutte le pertinenti disposizioni della direttiva 64/432/CEE
-del Consiglio;
-A.7. gli animali di cui sopra soddisfano le garanzie addizionali per l’IBR/IPV,
-conformemente alla decisione 2004/558/CE della Commissione, le cui
-disposizioni si applicano, mutatis mutandis, conformemente all’accordo tra la
-Comunità europea e la Svizzera del 21 giugno 1999;
-A.8. al momento dell’ispezione, gli animali di cui sopra erano idonei ad essere
-trasportati lungo il tragitto previsto, conformemente alle disposizioni della
-direttiva 91/628/CEE (5).
-A.9. Data d’arrivo al pascolo (6): ..........
-A.10. Data di partenza dal pascolo prevista: ..........
+non è stato in contatto negli ultimi trenta giorni con animali i cui allevamenti
+non soddisfano i requisiti di cui al punto 2.
+
+Descrizione della partita
+Data di partenza : ...........................................................................................................
+Numero totale di animali: ..............................................................................................
+Identificazione dell’animale/degli animali:
+Numero
+
+Identificazione ufficiale (marchio auricolare)
+
+1.
+
+........................................................................................................
+
+2.
+
+........................................................................................................
+
+3.
+
+........................................................................................................
+
+4.
+
+........................................................................................................
+
+5.
+
+........................................................................................................
+
+6.
+
+........................................................................................................
+
+7.
+
+........................................................................................................
+
+8.
+
+........................................................................................................
+
+9.
+
+........................................................................................................
+
+10.
+
+........................................................................................................
+
+11.
+
+........................................................................................................
+
+320
 
 Commercio di prodotti agricoli - Acc. con la CE
 
-B.*
+0.916.026.81
 
-B.1.
+12.
 
-B.2.
+........................................................................................................
+
+13.
+
+........................................................................................................
+
+14.
+
+........................................................................................................
+
+15.
+
+........................................................................................................
+
+16.
+
+........................................................................................................
+
+17.
+
+........................................................................................................
+
+18.
+
+........................................................................................................
+
+19.
+
+........................................................................................................
+
+20.
+
+........................................................................................................
+
+21.
+
+........................................................................................................
+
+Numero
+
+Identificazione ufficiale (marchio auricolare)
+
+22.
+
+........................................................................................................
+
+23.
+
+........................................................................................................
+
+24.
+
+........................................................................................................
+
+25.
+
+........................................................................................................
+
+Se del caso allegare un elenco supplementare, recante la firma e il timbro del veterinario
+ufficiale o riconosciutob.
+
+Numero di registrazione del trasportatore (se la distanza da percorrere è superiore a
+50 km):...........................................................................................................................
+Mezzo di trasporto: .............................. Numero d’immatricolazione:.........................
+Nome e indirizzo del destinatario (responsabile del luogo di pascolo):........................
+.......................................................................................................................................
+Indirizzo dell’azienda di destinazione in Svizzera o nello Stato membro di destinazionea (compilare in stampatello):
+Luogo/Luoghi di pascolo:..............................................................................................
+Codice di registrazione del pascolo:..............................................................................
+Contea/Provincia: ..........................................................................................................
+Codice postale: .......................... Stato membro: ........................................o Svizzeraa
+Data di arrivo al pascolo:...............................................................................................
+Data prevista di partenza dal pascolo: ...........................................................................
+321
 
 0.916.026.81
 
-Certificato sanitario per il rientro dal pascolo frontaliero degli animali
-delle specie bovine (ritorno normale o anticipato)
+Agricoltura
+
+Previa indagine regolamentare certifico che:
+1. in data ……. (inserire la data) i suddetti animali sono, nelle 48 ore precedenti la
+partenza prevista, stati oggetto di un’ispezione e non hanno manifestato alcun segno
+di malattia infettiva o contagiosa;
+2. l’azienda di origine e, se del caso, il centro di raccolta riconosciuto e l’area in cui
+essi sono situati non sono soggetti, conformemente alla normativa comunitaria o alla
+legislazione nazionale, ad alcun divieto o restrizione connessi con malattie degli
+animali che colpiscono i bovini;
+3. sono soddisfatte tutte le pertinenti disposizioni della direttiva 64/432/CEE del
+Consiglio;
+4. gli animali di cui sopra soddisfano le garanzie addizionali per l’IBR/IPV, conformemente alla decisione 93/42/CEE della Commissione, le cui disposizioni si
+applicano, mutatis mutandis, conformemente all’accordo tra la Comunità europea e
+la Svizzera del 21 giugno 1999;
+5. al momento dell’ispezione, gli animali di cui sopra erano idonei ad essere trasportati secondo il percorso previsto, conformemente alle disposizioni della direttiva
+91/628/CEE.c
+Certificazioneb
+Timbro ufficiale
+
+Luogo
+
+Data
+
+Firmab
+
+Nome e qualifica in lettere maiuscole: ..........................................................................
+.......................................................................................................................................
+Indirizzo del veterinario che firma il certificato: ...........................................................
+.......................................................................................................................................
+Informazioni complementari
+1. Il presente certificato deve recare il timbro e la firma in colore diverso dalla
+stampa.
+2. Il presente certificato è valido 10 giorni a decorrere dalla data dell’esame sanitario effettuato in Svizzera o nello Stato membro di origine. Per il pascolo giornaliero
+il presente certificato è valido per l’intero periodo di pascolo.
+
+322
+
+Commercio di prodotti agricoli - Acc. con la CE
+
+0.916.026.81
+
+3. I dati richiesti con il presente certificato devono essere inseriti nel sistema informatizzato di collegamento tra autorità veterinarie previsto all’articolo 20 della
+direttiva 90/425/CEE, il giorno del rilascio del certificato o almeno entro le 24 ore
+che precedono la data prevista di arrivo degli animali.
+a
+b
+c
+
+d
+
+Cancellare le diciture non pertinenti.
+Deve essere compilato dal veterinario ufficiale dello Stato membro di origine, per la
+Svizzera, dal veterinario preposto al controllo all’esportazione.
+La presente dichiarazione non esenta i trasportatori dagli obblighi che incombono loro in
+virtù delle disposizioni comunitarie vigenti, in particolare per quanto riguarda l’idoneità
+degli animali da trasportare.
+Per la Svizzera, secondo la RU 2002 2147 e l’Accordo tra la Comunità europea e la
+Svizzera del 21 giugno 1999.
+
+12. Modello di certificato sanitario per gli animali della specie bovina che ritornano
+dal pascolo frontaliero.
+
+Certificato sanitario per il ritorno dal pascolo frontaliero
+degli animali delle specie bovine (ritorno normale o anticipato)
+Numero del certificatoa
+Numero del
+certificato di riferimentob
+A) Descrizione della Partita
+Data di partenza: ...........................................................................................................
+Elenco degli animali al momento del ritorno anticipatoc
+o
+Elenco degli animali che figurano sul certificato sanitario di riferimentoc, d
+Numero totale di animali: ..............................................................................................
+Identificazione dell’animale/degli animali:
+Numero
+
+Identificazione ufficiale (marchio auricolare)
+
+1.
+
+........................................................................................................
+
+2.
+
+........................................................................................................
+
+3.
+
+........................................................................................................
+
+4.
+
+........................................................................................................
+
+5.
+
+........................................................................................................
+
+323
+
+0.916.026.81
+
+Agricoltura
+
+6.
+
+........................................................................................................
+
+7.
+
+........................................................................................................
+
+8.
+
+........................................................................................................
+
+9.
+
+........................................................................................................
+
+10.
+
+........................................................................................................
+
+11.
+
+........................................................................................................
+
+12.
+
+........................................................................................................
+
+13.
+
+........................................................................................................
+
+14.
+
+........................................................................................................
+
+15.
+
+........................................................................................................
+
+16.
+
+........................................................................................................
+
+17.
+
+........................................................................................................
+
+18.
+
+........................................................................................................
+
+19.
+
+........................................................................................................
+
+20.
+
+........................................................................................................
+
+21.
+
+........................................................................................................
+
+22.
+
+........................................................................................................
+
+23.
+
+........................................................................................................
+
+24.
+
+........................................................................................................
+
+25.
+
+........................................................................................................
+
+Se del caso allegare un elenco supplementare, recante la firma e il timbro del veterinario
+ufficiale o riconosciutoe.
+
+324
+
+0.916.026.81
+
+Commercio di prodotti agricoli - Acc. con la CE
+
+B) Destinazione degli animali
+Indirizzo dell’azienda di destinazione in Svizzera o nello Stato membro di destinazionec (compilare in stampatello):
+Nome: ............................................................................................................................
+Via: ................................................................................................................................
+Contea/Provincia: ..........................................................................................................
+Codice postale: .......................... Stato membro: ........................................o Svizzerac
+C) Mezzo di trasporto
+Numero di registrazione del trasportatore (se la distanza da percorrere è superiore a
+50 km):...........................................................................................................................
+Mezzo di trasporto: .............................. Numero d’immatricolazione:.........................
+D) Informazioni sanitarie
 Il sottoscritto, veterinario ufficiale, certifica che:
-in data ........ (data delle operazioni di carico degli animali o 48 ore prima della
-partenza) gli animali di cui sopra (elenco degli animali in caso di ritorno
-anticipato (3) o elenco degli animali che figurano sul certificato originale
-corrispondente (3);(7);(8)) sono stati oggetto di un’ispezione e non hanno
-manifestato alcun segno di malattia infettiva o contagiosa;
-l’area di pascolo nella quale gli animali hanno soggiornato non è soggetta ad
-alcun divieto o restrizione connessi con malattie degli animali che colpiscono
-i bovini, conformemente alla normativa comunitaria o alla legislazione
-nazionale e in particolare non è stato constatato alcun caso di tubercolosi,
-brucellosi o leucosi nel corso del periodo di pascolo.
+1. in data ……. (inserire la data) i suddetti animali sono, al momento del carico o
+nelle 48 ore precedenti la partenza prevista, stati oggetto di un’ispezione e non
+hanno manifestato nessun segno di malattia infettiva o contagiosa;
+2. l’area di pascolo nella quale gli animali hanno soggiornato non è soggetta ad
+alcun divieto o restrizione connessi con malattie degli animali che colpiscono i
+bovini, conformemente alla normativa comunitaria o nazionale e in particolare non è
+stato constatato alcun caso di tubercolosi, brucellosi o leucosi nel corso del periodo
+di pascolo.
+Certificazionee
+Timbro ufficiale
 
-*
+Luogo
 
-Parte A da compilare per l’andata al pascolo frontaliero o per il pascolo
-giornaliero, parte B da compilare per il ritorno dal pascolo frontaliero
-(1) I dati richiesti con il presente certificato devono essere inseriti nel sistema
-informatizzato di collegamento tra autorità veterinarie previsto all’articolo 20
-della direttiva 90/425/CEE, il giorno dell’emissione del certificato o almeno entro
-le 24 ore che precedono la data prevista dell’arrivo degli animali.
-(2) Il presente certificato è valido 10 giorni a decorrere dalla data dell’esame sanitario
-effettuato in Svizzera o nello Stato membro d’origine. Per il pascolo giornaliero il
-presente certificato è valido per l’intero periodo di pascolo.
-(3) Depennare la menzione non pertinente.
-(4) Per il pascolo giornaliero il presente certificato è valido per l’intero periodo di
+Data
+
+Firma
+
+Nome e qualifica in lettere maiuscole: ..........................................................................
+.......................................................................................................................................
+Informazioni complementari
+1. Il presente certificato deve recare il timbro e la firma in colore diverso dalla
+stampa.
+2. Il presente certificato è valido 10 giorni a decorrere dalla data dell’esame sanitario effettuato in Svizzera o nello Stato membro di origine.
+
+325
+
+0.916.026.81
+
+Agricoltura
+
+3. I dati richiesti con il presente certificato devono essere inseriti nel sistema informatizzato di collegamento tra autorità veterinarie previsto all’articolo 20 della
+direttiva 90/425/CEE, il giorno del rilascio del certificato o almeno entro le 24 ore
+che precedono la data prevista di arrivo degli animali.
+a
+b
+c
+d
+
+e
+
+Numero attribuito dall’autorità competente.
+Numero del certificato sanitario utilizzato per il movimento di entrata nella zona di
 pascolo.
-(5) La presente dichiarazione non esenta i trasportatori dagli obblighi che incombono
-loro in virtù delle disposizioni comunitarie vigenti, in particolare per quanto
-riguarda l’idoneità degli animali al trasporto.
-(6) Il codice di registrazione del pascolo è indicato nella parte I.13 (numero di
-autorizzazione) del presente certificato.
-(7) Qualora uno o più animali siano ritornati nell’azienda di origine per motivi
-sanitari durante il periodo di pascolo, accompagnati da un certificato sanitario,
-occorre depennare i relativi dati identificativi dall’elenco iniziale, che deve
-quindi essere convalidato dal veterinario ufficiale.
-(8) Il numero del certificato sanitario utilizzato per l’ingresso degli animali nell’area
-di pascolo è indicato nella parte I.6 del presente certificato.
-Veterinario ufficiale o ispettore ufficiale
-Nome (in lettere maiuscole):...................... Qualifica e titolo:.......................................
-...................................................................
-Unità veterinaria locale (U.V.L.): .............. N. dell’U.V.L.: ..........................................
-...................................................................
-Data:...........................................................
-Firma: ........................................................
-Timbro
-
-315
-
-0.916.026.81
-
-316
-
-Agricoltura
-
-Commercio di prodotti agricoli - Acc. con la CE
-
-0.916.026.81
+Cancellare le diciture non pertinenti.
+Qualora uno o più animali siano ritornati nell’azienda di origine per motivi sanitari durante
+il periodo di pascolo, accompagnati da un certificato sanitario, occorre depennare i relativi
+dati identificativi dall’elenco iniziale, che deve quindi essere convalidato dal veterinario
+ufficiale.
+Deve essere compilato dal veterinario ufficiale.»
 
 IV. Norme specifiche
 A. Gli animali da macello destinati al mattatoio di Basilea saranno soggetti unicamente ad un controllo documentale ad uno dei punti di entrata in territorio svizzero.
@@ -21931,9 +22735,9 @@ dei Landkreise Lörrach, Waldshut, Breisgau-Hochschwarzwald e della città di
 Friburgo i.B. Tale disposizione potrà essere estesa ad altri macelli situati lungo la
 frontiera tra la CE e la Svizzera.
 B. Gli animali destinati all’enclave doganale di Livigno saranno soggetti unicamente ad un controllo documentale a Ponte Gallo. Questa norma si applica soltanto agli
-animali originari del Cantone dei Grigioni. Tale disposizione potrà essere estesa ad
+animali originari del cantone dei Grigioni. Tale disposizione potrà essere estesa ad
 altre zone sotto controllo doganale situate lungo la frontiera tra la CE e la Svizzera.
-C. Gli animali destinati al Cantone dei Grigioni saranno soggetti unicamente ad un
+C. Gli animali destinati al cantone dei Grigioni saranno soggetti unicamente ad un
 controllo documentale a La Drossa. Questa norma si applica soltanto agli animali
 originari dell’enclave doganale di Livigno. Tale disposizione potrà essere estesa ad
 altre zone situate lungo la frontiera tra la CE e la Svizzera.
@@ -21942,23 +22746,24 @@ del territorio della CE per essere scaricati in un altro punto del territorio de
 transitanti sul territorio della Svizzera, è richiesto unicamente un preavviso notificato alle autorità veterinarie svizzere. Questa norma si applica soltanto ai treni la cui
 composizione non è modificata durante il tragitto.
 
-V. Norme per gli animali in transito sul territorio della Comunità
-o della Svizzera
+V. Norme per gli animali in transito sul territorio della Comunità o
+della Svizzera
 A. Gli animali vivi originari della Comunità che devono attraversare il territorio
 svizzero sono soggetti unicamente ad un controllo documentale da parte delle autorità svizzere. In caso di sospetto, queste ultime possono procedere a tutti i controlli
 necessari.
+
+326
+
+Commercio di prodotti agricoli - Acc. con la CE
+
+0.916.026.81
+
 B. Gli animali vivi originari della Svizzera che devono attraversare il territorio della
 Comunità sono soggetti unicamente ad un controllo documentale da parte delle
 autorità comunitarie. In caso di sospetto, queste ultime possono procedere a tutti i
 controlli necessari. Le autorità svizzere garantiscono che gli animali di cui trattasi
 sono scortati da un certificato di accettazione rilasciato dalle autorità del primo
-Paese terzo destinatario.
-
-317
-
-0.916.026.81
-
-Agricoltura
+paese terzo destinatario.
 
 VI. Disposizioni generali
 Le seguenti disposizioni si applicano in tutti i casi non contemplati ai precedenti
@@ -21968,12 +22773,9 @@ A. Gli animali vivi originari della Comunità o della Svizzera destinati all’i
 
 controlli documentali.
 
-B. Gli animali vivi originari di paesi diversi da quelli di cui al presente allegato, già
-sottoposti ai controlli previsti dalla direttiva 91/496/CEE, modificata da ultimo
-dall’atto relativo alle condizioni di adesione all’Unione europea della Repubblica
-ceca, della Repubblica di Estonia, della Repubblica di Cipro, della Repubblica di
-Lettonia, della Repubblica di Lituania, della Repubblica di Ungheria, della Repubblica di Malta, della Repubblica di Polonia, della Repubblica di Slovenia e della
-Repubblica slovacca e agli adattamenti dei trattati sui quali si fonda l’Unione europea (GU L 236 del 23.9.2003, pag. 381), sono soggetti ai seguenti controlli:
+B. Gli animali vivi originari di paesi terzi diversi da quelli di cui al presente allegato, già sottoposti ai controlli previsti dalla direttiva 91/496/CEE, modificata da
+ultimo dalla direttiva 96/43/CE del Consiglio (GU L 162 del 1.7.1996, pag. 1), sono
+soggetti ai seguenti controlli:
 –
 
 controlli documentali.
@@ -21982,315 +22784,301 @@ VII. Punti di entrata – Scambi tra la Comunità europea e la Svizzera
 A. Per la Comunità:
 Per la Germania:
 – Konstanz Strasse
-
-strada
-
 – Weil am Rhein/Mannheim
 
-ferrovia, strada;
-
-Per la Francia:
-– Saint Julien/Bardonnex
-
 strada
+ferrovia, strada
 
+per la Francia:
+– Saint Julien/Bardonnex
 – Ferney-Voltaire/Ginevra
-
-aereo
-
 – Saint-Louis/Basilea
 
-aereo, strada;
+strada
+aereo
+aereo, strada
 
 Per l’Italia:
 – Campocologno
-
-ferrovia
-
 – Chiasso
-
-strada, ferrovia
-
 – Grand San Bernardo-Pollein
 
-strada;
+ferrovia
+strada, ferrovia
+strada
 
 Per l’Austria:
 – Feldkirch-Tisis
-
-strada
-
 – Höchst
-
-strada
-
 – Feldkirch-Buchs
 
-ferrovia.
-
-318
-
-Commercio di prodotti agricoli - Acc. con la CE
-
-0.916.026.81
-
-B. Per la Svizzera:
-Con la Germania:
-– Thayngen
-
 strada
-
-– Kreuzlingen
-
 strada
-
-– Basilea
-
-strada/ferrovia/aereo;
-
-Con la Francia:
-– Bardonnex
-
-strada
-
-– Basilea
-
-strada/aereo
-
-– Ginevra
-
-aereo;
-
-Con l’Italia:
-– Campocologno
-
 ferrovia
 
-– Chiasso
-
-strada/ferrovia
-
-– Martigny
-
-strada;
-
-Con l’Austria:
-– Schaanwald
-
-strada
-
-– St. Margrethen
-
-strada
-
-– Feldkirch-Buchs
-
-ferrovia.
-
-Capitolo 2
-Importazioni dai Paesi terzi
-I. Legislazione
-I controlli relativi alle importazioni dai Paesi terzi sono effettuati conformemente
-alle disposizioni previste dalla direttiva 91/496/CEE del Consiglio, del 15 luglio
-1991, che fissa i principi relativi all’organizzazione dei controlli veterinari per gli
-animali che provengono dai Paesi terzi e che sono introdotti nella Comunità e che
-modifica le direttive 89/662/CEE, 90/425/CEE e 90/675/CEE (GU L 268 del
-24.4.1991, pag. 56), modificata da ultimo dall’atto relativo alle condizioni di adesione all’Unione europea della Repubblica ceca, della Repubblica di Estonia, della
-Repubblica di Cipro, della Repubblica di Lettonia, della Repubblica di Lituania,
-della Repubblica di Ungheria, della Repubblica di Malta, della Repubblica di Polonia, della Repubblica di Slovenia e della Repubblica slovacca, e agli adattamenti dei
-trattati sui quali si fonda l’Unione europea (GU L 236 del 23.9.2003, pag. 381).
-
-319
+327
 
 0.916.026.81
 
 Agricoltura
 
+B. Per la Svizzera:
+con la Germania:
+
+Thayngen
+Kreuzlingen
+Basilea
+
+strada
+strada
+strada/ferrovia/aereo
+
+con la Francia:
+
+Bardonnex
+Basilea
+Ginevra
+
+strada
+strada/aereo
+aereo
+
+con l’Italia:
+
+Campocologno
+Chiasso
+Martigny
+
+ferrovia
+strada/ferrovia
+strada
+
+con l’Austria:
+
+Schaanwald
+St. Margrethen
+Feldkirch-Buchs
+
+strada
+strada
+ferrovia
+
+Capitolo 2
+Importazioni dai paesi terzi
+I. Legislazione
+I controlli relativi alle importazioni dai paesi terzi sono effettuati conformemente
+alle disposizioni della direttiva 91/496/CEE del Consiglio, del 15 luglio 1991, che
+fissa i principi relativi all’organizzazione dei controlli veterinari per gli animali che
+provengono dai paesi terzi e che sono introdotti nella Comunità e che modifica le
+direttive 89/662/CEE, 90/425/CEE e 90/675/CEE (GU L 268 del 24.4.1991,
+pag. 56), modificata da ultimo dalla direttiva 96/43/CE del Consiglio (GU L 162 del
+1.7.1996, pag. 1).
+
 II. Modalità di applicazione
 A. Ai fini dell’applicazione dell’articolo 6 della direttiva 91/496/CEE, i posti
-d’ispezione frontalieri sono situati a Basilea-Mulhouse aeroporto, FerneyVoltaire/Ginevra aeroporto e Zurigo aeroporto. Le ulteriori modifiche sono di competenza del Comitato misto veterinario.
+d’ispezione frontalieri sono situati presso gli aeroporti di Basilea-Mulhouse, di
+Ferney-Voltaire/Ginevra e di Zurigo. Le ulteriori modifiche sono di competenza del
+Comitato misto veterinario.
 B. L’esecuzione dei controlli in loco è di competenza del Comitato misto veterinario, segnatamente in base all’articolo 19 della direttiva 91/496/CEE e all’articolo 57
 della legge sulle epizoozie.
 
 Capitolo 3
 Disposizioni specifiche
-Per la Francia, i casi di Ferney-Voltaire/Ginevra aeroporto e St. Louis/Basilea aeroporto saranno oggetto di consultazioni nell’ambito del Comitato misto veterinario.
-Per la Svizzera, i casi di Ginevra-Cointrin aeroporto e Basilea-Mulhouse aeroporto
-saranno oggetto di consultazioni nell’ambito del Comitato misto veterinario.
+–
+
+328
+
+Per la Francia, i casi di Ferney-Voltaire/aeroporto di Ginevra e St. Louis/
+aeroporto di Basilea saranno oggetto di consultazioni nell’ambito del Comitato misto veterinario.
+
+0.916.026.81
+
+Commercio di prodotti agricoli - Acc. con la CE
+
+–
+
+Per la Svizzera, i casi degli aeroporti di Ginevra-Cointrin e di BasileaMulhouse saranno oggetto di consultazioni nell’ambito del Comitato misto
+veterinario.
 
 I. Mutua assistenza
-A. Legislazioni
+A. Legislazione
 Comunità europea
 
 Svizzera
 
-Direttiva 89/608/CEE del Consiglio,
-del 21 novembre 1989, relativa alla
-mutua assistenza tra le autorità amministrative degli Stati membri e alla collaborazione tra queste e la Commissione
-per assicurare la corretta applicazione
-delle legislazioni veterinaria e zootecnica (GU L 351 del 2.12.1989, pag. 34)
+Direttiva 89/608/CEE del Consiglio, del
+21 novembre 1989, relativa alla mutua
+assistenza tra le autorità amministrative
+degli Stati membri e alla collaborazione
+tra queste e la Commissione per
+assicurare la corretta applicazione delle
+legislazioni veterinaria e zootecnica
+(GU L 351 del 2.12.1989, pag. 34)
 
-Legge del 1° luglio 1966 sulle epizoozie (LFE), modificata da ultimo il
-20 giugno 2003 (RS 916.40), in particolare l’articolo 57
+Legge del 1° luglio 1966 sulle epizoozie
+(LFE), modificata da ultimo il
+15 dicembre 2000 (RS 916.40),
+in particolare l’articolo 57
 
 B. Modalità di applicazione particolari
 L’applicazione degli articoli 10, 11 e 16 della direttiva 89/608/CEE è di competenza
 del Comitato misto veterinario.
 
-320
+II. Identificazione degli animali
+A. Legislazione
+Comunità europea
+
+Svizzera
+
+1. Direttiva 92/102/CEE del Consiglio,
+del 27 novembre 1992, relativa
+all’identificazione e alla registrazione
+degli animali (GU L 355 del 5.12.1992,
+pag. 32), modificata dall’atto di
+adesione dell’Austria, della Finlandia e
+della Svezia
+
+1. Ordinanza del 27 giugno 1995 sulle
+epizoozie (OFE), modificata da ultimo il
+17 ottobre 2001 (RS 916.401), in
+particolare gli articoli 7–22
+(registrazione e identificazione)
+
+2. Regolamento (CE) n. 1760/2000 del
+Parlamento europeo e del Consiglio, del
+17 luglio 2000, che istituisce un sistema
+di identificazione e di registrazione dei
+bovini e relativo all’etichettatura delle
+carni bovine e dei prodotti a base di
+carni bovine, e che abroga il
+regolamento (CE) n. 820/97 del
+
+2. Ordinanza del 18 agosto 1999
+concernente la banca dati sul traffico di
+animali, modificata da ultimo il
+20 novembre 2002 (RS 916.404)
+
+329
+
+0.916.026.81
+
+Comunità europea
+
+Agricoltura
+
+Svizzera
+
+Consiglio (GU L 204 dell’11.8.2000,
+pag. 1), modificato dal regolamento
+(CE) n. 1825/2000 della Commissione,
+del 25 agosto 2000, recante modalità di
+applicazione del regolamento (CE)
+n. 1760/2000 del Parlamento europeo e
+del Consiglio per quanto riguarda
+l’etichettatura delle carni bovine e dei
+prodotti a base di carni bovine
+(GU L 216 del 26.8.2000, pag. 8)
+B. Modalità di applicazione particolari
+1. L’applicazione dell’articolo 3 paragrafo 2, dell’articolo 4 paragrafo 1 lettera a)
+quinto comma e dell’articolo 4 paragrafo 2 della direttiva 92/102/CEE è di competenza del Comitato misto veterinario.
+2. Per i movimenti interni in Svizzera di suini, di ovini e di caprini, la data da prendere in considerazione ai sensi dell’articolo 5 paragrafo 3, è il 1° luglio 1999.
+3. Nel quadro dell’articolo 10 della direttiva 92/102/CEE, il coordinamento per
+l’eventuale impiego di dispositivi elettronici di identificazione è di competenza del
+Comitato misto veterinario.
+
+III. Sistema shift
+A. Legislazione
+Comunità europea
+
+Svizzera
+
+Decisione 92/438/CEE del Consiglio,
+del 13 luglio 1992, relativa all’ informatizzazione delle procedure veterinarie
+per l’importazione (progetto SHIFT) e
+recante modifica delle direttive
+90/675/CEE, 91/496/CEE e 91/628/CEE
+e della decisione 90/424/CEE, nonché
+abrogazione della decisione 88/192/CEE
+(GU L 243 del 25.8.1992 pag. 27),
+modificata da ultimo dall’atto di
+adesione dell’Austria, la Finlandia e la
+Svezia
+
+Ordinanza del 27 giugno 1995 sulle
+epizoozie (OFE), modificata da ultimo il
+17 ottobre 2001 (RS 916.401)
+
+330
 
 0.916.026.81
 
 Commercio di prodotti agricoli - Acc. con la CE
 
-II. Identificazione degli animali
-A. Legislazioni
-Comunità europea
-
-Svizzera
-
-1. Direttiva 92/102/CEE del Consiglio, 1. Ordinanza del 27 giugno 1995 sulle
-epizoozie (OFE), modificata da ultidel 27 novembre 1992, relativa
-mo il 23 giugno 2004 (RS 916.401),
-all’identificazione e alla registrazioin particolare gli articoli 7–22
-ne degli animali (GU L 355 del
-(registrazione e identificazione)
-5.12.1992, pag. 32), modificata dal
-regolamento (CE) n. 21/2004 del
-Consiglio, del 17 dicembre 2003, che
-istituisce un sistema di identificazione e di registrazione degli animali
-della specie ovina e caprina e che
-modifica il regolamento (CE)
-n. 1782/2003 e le direttive
-92/102/CEE e 64/432/CEE (GU L 5
-del 9.1.2004, pag. 8)
-2. Regolamento (CE) n. 1760/2000 del
-Parlamento europeo e del Consiglio,
-del 17 luglio 2000, che istituisce un
-sistema di identificazione e di registrazione dei bovini e relativo
-all’etichettatura delle carni bovine e
-dei prodotti a base di carni bovine, e
-che abroga il regolamento (CE)
-n. 820/97 del Consiglio (GU L 204
-del 11.8.2000, pag. 1), modificato
-dall’atto relativo alle condizioni di
-adesione all’Unione europea della
-Repubblica ceca, della Repubblica di
-Estonia, della Repubblica di Cipro,
-della Repubblica di Lettonia, della
-Repubblica di Lituania, della Repubblica di Ungheria, della Repubblica
-di Malta, della Repubblica di Polonia, della Repubblica di Slovenia e
-della Repubblica slovacca, e agli
-adattamenti dei trattati sui quali si
-fonda l’Unione europea – Allegato
-II: Elenco di cui all’articolo 20
-dell’Atto di adesione. 6. Agricoltura
-– B. Normativa veterinaria e fitosanitaria – I. Normativa veterinaria
-(GU L 236 del 23.9.2003, pag. 381)
-
-2. Ordinanza del 18 agosto 1999 (RU
-1999 2622) concernente la banca dati
-sul traffico di animali, modificata da
-ultimo il 20 novembre 2002 (RU
-2002 4321)
-
-321
-
-0.916.026.81
-
-Agricoltura
-
 B. Modalità di applicazione particolari
-1. L’applicazione dell’articolo 3, paragrafo 2, dell’articolo 4, paragrafo 1, lettera a),
-quinto comma e dell’articolo 4, paragrafo 2, della direttiva 92/102/CEE è di competenza del Comitato misto veterinario.
-2. Per i movimenti interni in Svizzera di suini, di ovini e di caprini, la data da prendere in considerazione ai sensi dell’articolo 5, paragrafo 3, è il 1° luglio 1999.
-3. Nel quadro dell’articolo 10 della direttiva 92/102/CEE, il coordinamento per
-l’eventuale impiego di dispositivi elettronici di identificazione è di competenza del
-Comitato misto veterinario.
+La Commissione, in collaborazione con l’Ufficio federale di veterinaria, inserisce la
+Svizzera nel sistema SHIFT, come previsto dalla decisione 92/438/CEE del Consiglio.
 
-III. Protezione degli animali
-A. Legislazioni
+IV. Protezione degli animali
+A. Legislazione
 Comunità europea
 
 Svizzera
 
 1. Direttiva 91/628/CEE del Consiglio,
-del 19 novembre 1991, relativa alla
-protezione degli animali durante il
-trasporto e recante modifica delle
-direttive 90/425/CEE e 91/496/CEE
-(GU L 340 del 11.12.1991, pag. 17),
-modificata da ultimo dal regolamento (CE) n. 806/2003 del Consiglio,
-del 14 aprile 2003, recante adeguamento alla decisione 1999/468/CE
-delle disposizioni relative ai comitati
-che assistono la Commissione
-nell’esercizio delle sue competenze
-di esecuzione previste negli atti del
-Consiglio adottati secondo la procedura di consultazione (maggioranza
-qualificata) (GU L 122 del
-16.5.2003, pag. 1)
+del 19 novembre 1991, relativa alla protezione degli animali durante il trasporto
+e recante modifica delle direttive
+90/425/CEE e 91/496/CEE (GU L 340
+dell’11.12.1991, pag.17), modificata da
+ultimo dalla direttiva 95/29/CE del
+Consiglio (GU L 148 del 30.6.1995,
+pag. 52)
 
 1. Ordinanza del 27 maggio 1981 sulla
-protezione degli animali, modificata
-da ultimo il 27 giugno 2001
-(RS 455.1)
+protezione degli animali, modificata da
+ultimo il 27 giugno 2001 (RS 455.1)
 
 2. Regolamento (CE) n. 1255/97 del
-Consiglio, del 25 giugno 1997,
-riguardante i criteri comunitari per i
-punti di sosta e che adatta il ruolino
-di marcia previsto dall’allegato della
-direttiva 91/628/CEE (GU L 174 del
-2.7.1997, pag. 1), modificato da
-ultimo dal regolamento (CE)
-n. 1040/2003 del Consiglio,
-dell’11 giugno 2003, che modifica il
+Consiglio, del 25 giugno 1997, riguardante i criteri comunitari per i punti di
+sosta e che adatta il ruolino di marcia
+previsto dall’allegato della direttiva
+91/628/CEE (GU L 174 del 2.7.1997,
+pag. 1)
 
-2. Ordinanza del 20 aprile 1988 concernente l’importazione, il transito e
-l’esportazione di animali e di prodotti animali (OITE), modificata da
-ultimo il 23 giugno 2004
-(RS 916.443.11)
-
-322
-
-0.916.026.81
-
-Commercio di prodotti agricoli - Acc. con la CE
-
-Comunità europea
-
-Svizzera
-
-regolamento (CE) n. 1255/97 per
-quanto concerne l’utilizzo dei punti
-di sosta (GU L 151 del 19.6.2003,
-pag. 21)
+2. Ordinanza del 20 aprile 1988
+concernente l’importazione, il transito e
+l’esportazione di animali e prodotti
+animali, modificata da ultimo il
+16 ottobre 2002 (RS 916.443.11)
 
 B. Modalità di applicazione particolari
 1. Le autorità svizzere si impegnano a rispettare le disposizioni della direttiva
-91/628/CE per gli scambi tra la Svizzera e la Comunità europea e per le importazioni dai Paesi terzi.
-2. L’informazione di cui all’articolo 8, quarto comma, della direttiva 91/628/CEE
-ha luogo nell’ambito del Comitato misto veterinario.
-3. L’esecuzione dei controlli in loco è di competenza del Comitato misto veterinario, segnatamente in base all’articolo 10 della direttiva 91/628/CEE e all’articolo 65 dell’ordinanza del 20 aprile 1988 concernente l’importazione, il transito e
-l’esportazione di animali e prodotti animali, modificata da ultimo il 23 giugno 2004
+91/628/CE per gli scambi tra la Svizzera e la Comunità europea e per le importazioni dai paesi terzi.
+2. L’informazione di cui all’articolo 8 quarto comma della direttiva 91/628/CEE ha
+luogo nell’ambito del Comitato misto veterinario.
+3. L’esecuzione dei controlli in loco è di competenza del Comitato misto veterinario, segnatamente in base all’articolo 10 della direttiva 91/628/CEE e all’articolo 65
+dell’ordinanza del 20 aprile 1988 concernente l’importazione, il transito e l’esportazione di animali e prodotti animali, modificata da ultimo il 16 ottobre 2002
 (RS 916.443.11).
-4. L’informazione di cui all’articolo 18, paragrafo 3, secondo comma, della direttiva
+4. L’informazione di cui all’articolo 18 paragrafo 3 secondo comma della direttiva
 91/628/CEE ha luogo nell’ambito del Comitato misto veterinario.
 
-IV. Sperma, ovuli ed embrioni
-Le disposizioni del capitolo 1, punto VI e del capitolo 2 della presente appendice si
+331
+
+0.916.026.81
+
+Agricoltura
+
+V. Sperma, ovuli ed embrioni
+Le disposizioni del capitolo 1 punto VI e del capitolo 2 della presente appendice si
 applicano mutatis mutandis.
 
-V. Canoni
-A. Per i controlli degli animali vivi provenienti da Paesi terzi diversi da quelli di cui
-al presente allegato, le autorità svizzere s’impegnano a riscuotere canoni almeno
-equivalenti a quelli previsti nell’allegato C, capitolo 2, della direttiva 96/43/CE
-(GU L 162 dell’1.7.1996, pag. 1).
+VI. Canoni
+A. Per i controlli degli animali vivi provenienti da paesi terzi diversi da quelli di cui
+al presente allegato, le autorità svizzere si impegnano a riscuotere canoni almeno
+equivalenti a quelli previsti nell’allegato C capitolo 2 della direttiva 96/43/CE.
 B. Per gli animali vivi originari della Comunità o della Svizzera, destinati all’importazione nella Comunità o nella Svizzera, vengono riscossi i seguenti canoni:
 –
 
-2,5 EUR/t, entro un minimo di 15 EUR ed un massimo di 175 EUR per
-partita.
+2,5 EUR/t, entro un minimo di 15 EUR ed un massimo di 175 EUR per partita.
 
 C. Non viene riscosso alcun canone:
 –
@@ -22303,12 +23091,7 @@ per gli animali destinati all’enclave doganale di Livigno;
 
 –
 
-per gli animali destinati al Cantone dei Grigioni;
-323
-
-0.916.026.81
-
-Agricoltura
+per gli animali destinati al cantone dei Grigioni;
 
 –
 
@@ -22328,44 +23111,103 @@ Comunità;
 
 per gli equidi.
 
-D. Per gli animali destinati al pascolo frontaliero, vengono riscossi i seguenti
-canoni:
+D. Per gli animali destinati al pascolo frontaliero, vengono riscossi i seguenti canoni:
 –
 
-1 EUR/capo per il Paese di spedizione e 1 EUR/capo per il Paese di destinazione, entro un minimo di 10 EUR ed un massimo di 100 EUR per partita.
+1 EUR/capo per il paese di spedizione e 1 EUR/capo per il paese di destinazione, entro un minimo di 10 EUR ed un massimo di 100 EUR per partita.
 
-E. Ai fini del presente capitolo, s’intende per ‹partita› un quantitativo omogeneo di
+E. Ai fini del presente capitolo, s’intende per «partita» un quantitativo omogeneo di
 animali dello stesso tipo, scortati dal medesimo certificato o documento sanitario,
-convogliati con lo stesso mezzo di trasporto, spediti da un unico speditore, provenienti dallo stesso Paese o dalla stessa regione d’esportazione ed aventi la medesima
+convogliati con lo stesso mezzo di trasporto, spediti da un unico speditore, provenienti dallo stesso paese o dalla stessa regione d’esportazione ed aventi la medesima
 destinazione.
 
-324
+332
 
-325
+333
 
-Ordinanza del 7 dicembre 1998 sull’assicurazione della
-qualità e il controllo di qualità nell’economia lattiera
-(Ordinanza sulla qualità del latte, OQL), modificata da ultimo
-l’8 marzo 2002 (RS 916.351.0)
-Ordinanza del DFE del 13 aprile 1999 concernente
-l’assicurazione della qualità nella produzione lattiera (RU
-1999 1930), modificata da ultimo il 20 dicembre 2002 (RU
-2003 343)
-Ordinanza del DFE del 13 aprile 1999 concernente
-l’assicurazione della qualità nella trasformazione industriale
-del latte, modificata da ultimo il 20 dicembre 2002
-(RS 916.351.021.2)
+Ordinanza del 7 dicembre 1998
+sì
+concernente l’assicurazione della
+qualità e il controllo di qualità
+nell’economia lattiera (Ordinanza
+sulla qualità del latte, OQL),
+modificata da ultimo l’8 marzo
+2002 (RS 916.351.0)
 
-Ordinanza del 27 giugno 1995 sulle epizoozie (OFE),
-modificata da ultimo il 23 giuno 2004 (RS 916.401),
-in particolare gli articoli 47, 61, 65, 101, 155, 163, 169, 173,
-177, 224 e 295
+Ordinanza del 27 giugno 1995
+sì
+sulle epizoozie (OFE), modificata
+da ultimo il 17 ottobre 2001
+(RS 916.401), in particolare gli
+articoli 47, 61, 65, 101, 155, 163,
+169, 173, 177, 224 e 295
 
 Norme svizzere
 
-Sì
+Equivalenza
 
-Sì
+Norme CE
+
+Ordinanza del 7 dicembre 1998
+92/46/CEE
+concernente l’assicurazione della 92/118/CEE
+qualità e il controllo di qualità
+nell’economia lattiera (Ordinanza
+sulla qualità del latte, OQL),
+modificata da ultimo l’8 marzo
+2002 (RS 916.351.0)
+
+Ordinanza del 27 giugno 1995
+64/432/CEE
+sulle epizoozie (OFE), modificata 92/46/CEE
+da ultimo il 17 ottobre 2001
+92/118/CEE
+(RS 916.401), in particolare gli
+articoli 47, 61, 65, 101, 155, 163,
+169, 173, 177, 224 e 295
+
+Norme svizzere
+
+Condizioni commerciali
+
+Esportazioni dalla Svizzera verso la Comunità europea
+
+Nuovo testo giusta l’art. 1 della Dec. n. 2/2003 del 25 nov. 2003 del Comitato (RU 2004 2255).
+
+92/46/CEE
+92/118/CEE
+
+Sanità pubblica
+
+49
+
+64/432/CEE
+92/46/CEE
+92/118/CEE
+
+Sanità animale
+– Bovini
+
+Norme CE
+
+Condizioni commerciali
+
+Esportazioni dalla Comunità europea verso la Svizzera
+
+Latte e prodotti lattiero-caseari della specie bovina non destinati al consumo umano
+
+Prodotti: Latte e prodotti lattiero-caseari della specie bovina destinati al consumo umano
+
+Capitolo I
+Settori in cui l’equivalenza è reciprocamente riconosciuta
+
+Prodotti animali
+
+Commercio di prodotti agricoli - Acc. con la CE
+
+sì
+
+sì
 
 Equivalenza
 
@@ -22373,111 +23215,136 @@ Appendice 649
 
 0.916.026.81
 
-Il latte e i prodotti lattiero-caseari della specie
-bovina destinati al consumo umano, oggetto di
-scambi tra gli Stati membri della Comunità e la
-Svizzera, devono essere accompagnati dai soli
-documenti d’accompagnamento commerciali
-previsti dal capitolo II della direttiva 92/46/CEE.
-In conformità con l’articolo 10 della direttiva
-92/46/CEE, la Svizzera compila l’elenco degli
-stabilimenti di trasformazione e degli stabilimenti
-di trattamento da essa riconosciuti e l’elenco dei
-centri di raccolta e di normalizzazione
-riconosciuti.
-
-Condizioni particolari
-
-Nuovo testo giusta l’art. 1 della Dec. n. 2/2004 del Comitato misto veterinario del 9 dic. 2004 (RU 2006 675).
-
-92/46/CEE
-
-Sanità
-pubblica
-
-49
-
-64/432/CEE
-92/46/CEE
-
-Sanità
-animale
-– bovini
-
-Norme CE
-
-Condizioni commerciali
-
-Esportazioni dalla Comunità europea verso la Svizzera e Esportazioni dalla Svizzera verso la Comunità europea
-
-Latte e prodotti lattiero-caseari della specie bovina destinati al consumo umano
-
-Capitolo 1
-Settori in cui l’equivalenza è reciprocamente riconosciuta
-
-Prodotti di origine animale
-
-Commercio di prodotti agricoli - Acc. con la CE
-
-326
+334
 
 0.916.026.81
 
 Norme CE
 
-Ordinanza del DFE del 13 aprile 1999 concernente
-l’assicurazione della qualità nella trasformazione artigianale
-del latte, modificata da ultimo il 20 dicembre 2002
+Ordinanza del 13 aprile 1999
+concernente l’assicurazione della
+qualità nella trasformazione
+industriale del latte, modificata da
+ultimo il 20 dicembre 2002
+(RS 916.351.021.2)
+Ordinanza del 13 aprile 1999
+concernente l’assicurazione della
+qualità nella produzione lattiera,
+modificata da ultimo il
+20 dicembre 2002
+(RS 916.351.021.1)
+Ordinanza del 13 aprile 1999
+concernente l’assicurazione della
+qualità nella trasformazione
+artigianale del latte, modificata da
+ultimo il 20 dicembre 2002
 (RS 916.351.021.3)
-Ordinanza del DFE del 13 aprile 1999 concernente
-l’assicurazione della qualità nella stagionatura e nel
-preimballaggio del formaggio, modificata da ultimo il
-20 dicembre 2002 (RS 916.351.021.4)
+Ordinanza del 13 aprile 1999
+concernente l’assicurazione della
+qualità nella stagionatura e nel
+preimballaggio del formaggio,
+modificata da ultimo il
+20 dicembre 2002
+(RS 916.351.021.4)
+
+Ordinanza del 13 aprile 1999
+concernente l’assicurazione della
+qualità nella trasformazione
+industriale del latte, modificata da
+ultimo il 20 dicembre 2002
+(RS 916.351.021.2)
+Ordinanza del 13 aprile 1999
+concernente l’assicurazione della
+qualità nella produzione lattiera,
+modificata da ultimo il
+20 dicembre 2002
+(RS 916.351.021.1)
+Ordinanza del 13 aprile 1999
+concernente l’assicurazione della
+qualità nella trasformazione
+artigianale del latte, modificata da
+ultimo il 20 dicembre 2002
+(RS 916.351.021.3)
+Ordinanza del 13 aprile 1999
+concernente l’assicurazione della
+qualità nella stagionatura e nel
+preimballaggio del formaggio,
+modificata da ultimo il
+20 dicembre 2002
+(RS 916.351.021.4)
+
+Condizioni commerciali
+Norme CE
+
+Esportazioni dalla Svizzera verso la Comunità europea
+
+Norme svizzere
+
+Equivalenza
 
 Norme svizzere
 
 Condizioni commerciali
 
-Equivalenza
+Esportazioni dalla Comunità europea verso la Svizzera
 
-Esportazioni dalla Comunità europea verso la Svizzera e Esportazioni dalla Svizzera verso la Comunità europea
-Condizioni particolari
+Equivalenza
 
 Agricoltura
 
-Ordinanza del 1° marzo 1995 (RU 1995 1666)
-sull’igiene delle carni (OIgC), modificata da
-ultimo il 23 giugno 2004 (RU 2004 3079)
-Ordinanza del 27 giugno 1995 sulle epizoozie
-(OFE), modificata da ultimo il 23 giugno 2004
-(RS 916.401)
-Ordinanza del 20 aprile 1988 concernente
-l’importazione, il transito e l’esportazione di
-animali e prodotti animali (OITE), modificata
-da ultimo il 23 giugno 2004 (RS 916.443.11),
-in particolare gli articoli 51, 64a, 76 e 77
-(riconoscimento come stabilimento di
-esportazione, condizioni di importazione e di
-esportazione dei sottoprodotti animali)
-Ordinanza del 23 giugno 2004 concernente
-l’eliminazione dei sottoprodotti di origine
-animale (OESPA) (RS 916.441.22)
+Ordinanza del
+3 febbraio 1993
+concernente
+l’eliminazione dei
+rifiuti di origine
+animale (OERA),
+modificata da ultimo
+il 20 novembre 2002
+(RS 916.441.22)
+Ordinanza del 20
+aprile 1988 concernente l’importazione,
+il transito e
+l’esportazione di
+animali e prodotti
+animali (OITE),
+modificata da ultimo
+il 16 ottobre 2002
+(RS 916.443.11), in
+particolare gli articoli 64a, 76 e 77 (riconoscimento delle
+imprese di esportazione, condizioni di
+esportazione dei
+rifiuti di origine
+animale)
+Nell’ambito della
+presente appendice e
 
-Regolamento (CE) n. 1774/2002 del
-Parlamento europeo e del Consiglio, del
-3 ottobre 2002, recante norme sanitarie relative
-ai sottoprodotti di origine animale non destinati
-al consumo umano (GU L 273 del 10.10.2002,
-pag. 1), modificato da ultimo dal regolamento
-(CE) n. 780/2004 della Commissione, del
-26 aprile 2004, recante misure transitorie a
-norma del regolamento (CE) n. 1774/2002 del
-Parlamento europeo e del Consiglio, relative
-all’importazione e al transito di alcuni prodotti
-provenienti da alcuni Paesi terzi (GU L 123 del
-27.4.2004, pag. 64)
+Regolamento (CE)
+n. 1774/2002 del
+Parlamento europeo e del Consiglio, del 3 ottobre
+2002, recante
+norme sanitarie
+relative ai sottoprodotti di origine
+animale non
+destinati al consumo umano
+(GU L 273 del
+10.10.2002,
+pag. 1), modificato
+da ultimo dal
+regolamento (CE)
+n. 808/2003 della
+Commissione, del
+12 maggio 2003,
+che modifica il
+regolamento (CE)
+n. 1774/2002 del
+Parlamento europeo e del Consiglio
+recante norme
+sanitarie relative ai
+sottoprodotti di
+origine animale
+non destinati al
 
-327
+335
 
 Norme svizzere
 
@@ -22485,46 +23352,181 @@ Norme CE
 
 Condizioni commerciali
 
-Esportazioni dalla Comunità europea verso la Svizzera e Esportazioni dalla Svizzera verso la Comunità europea
+Esportazioni dalla Comunità europea verso la Svizzera
 
-Sì
+Prodotti: Rifiuti di origine animale
+
+sì
 
 Equivalenza
 
-Sottoprodotti di origine animale non destinati al consumo umano,
-ivi compresi latte e prodotti lattiero-caseari della specie bovina non destinati al consumo umano
+Commercio di prodotti agricoli - Acc. con la CE
+
+Sono vietati gli
+scambi di materiali
+ad alto rischio. La
+questione sarà
+riesaminata
+nell’ambito del
+Comitato misto
+veterinario
+
+Condizioni speciali
+
+Ordinanza del
+3 febbraio 1993
+concernente
+l’eliminazione dei
+rifiuti di origine
+animale (OERA),
+modificata da ultimo
+il 20 novembre 2002
+(RS 916.441.22)
+Ordinanza del 20
+aprile 1988 concernente l’importazione,
+il transito e
+l’esportazione di
+animali e prodotti
+animali (OITE),
+modificata da ultimo
+il 16 ottobre 2002
+(RS 916.443.11), in
+particolare gli articoli 64a, 76 e 77 (riconoscimento delle
+imprese di esportazione, condizioni di
+esportazione dei
+rifiuti di origine
+animale)
+Nell’ambito della
+presente appendice e
+
+Norme svizzere
+
+Condizioni commerciali
+
+Equivalenza
+
+Regolamento (CE) sì
+n. 1774/2002 del
+Parlamento europeo e del Consiglio, del
+3 ottobre 2002,
+recante norme
+sanitarie relative ai
+sottoprodotti di
+origine animale
+non destinati al
+consumo umano
+(GU L 273
+del 10.10.2002,
+pag. 1), modificato
+da ultimo dal
+regolamento (CE)
+n. 808/2003 della
+Commissione, del
+12 maggio 2003,
+che modifica il
+regolamento (CE)
+n. 1774/2002 del
+Parlamento europeo e del Consiglio
+recante norme
+sanitarie relative ai
+sottoprodotti di
+origine animale
+non destinati al
+
+Norme CE
+
+Esportazioni dalla Svizzera verso la Comunità europea
+
+Sono vietati gli
+scambi di materiali ad alto rischio.
+La questione sarà
+riesaminata
+nell’ambito del
+Comitato misto
+veterinario.
+
+Condizioni speciali
+
+0.916.026.81
+
+336
+
+Norme svizzere
+
+tenuto conto
+dell’evoluzione della
+legislazione comunitaria in materia, le
+autorità svizzere si
+impegnano a modificare la legislazione
+nazionale affinché
+vengano adottate
+norme equivalenti ai
+fini commerciali. Le
+autorità svizzere
+hanno messo a punto
+e sottoposto a consultazione un progetto di
+ordinanza che prevede una revisione
+radicale
+dell’ordinanza del
+3 febbraio 1993
+concernente
+l’eliminazione dei
+rifiuti di origine
+animale.
+
+Norme CE
+
+consumo umano
+(GU L 117 del
+13.5.2003, pag. 1)
+
+Condizioni commerciali
+
+Esportazioni dalla Comunità europea verso la Svizzera
+
+0.916.026.81
+
+Equivalenza
+
+Condizioni speciali
+Norme CE
+
+tenuto conto dell’evo- consumo umano
+luzione della legisla- (GU L 117 del
+zione comunitaria in 13.5.2003, pag. 1)
+materia, le autorità
+svizzere si impegnano a modificare la
+legislazione nazionale
+affinché vengano
+adottate norme
+equivalenti ai fini
+commerciali. Le
+autorità svizzere
+hanno messo a punto
+e sottoposto a consultazione un progetto di
+ordinanza che prevede una revisione
+radicale
+dell’ordinanza del
+3 febbraio 1993
+concernente
+l’eliminazione dei
+rifiuti di origine
+animale.
+
+Norme svizzere
+
+Condizioni commerciali
+
+Esportazioni dalla Svizzera verso la Comunità europea
+Equivalenza
+
+Condizioni speciali
+
+Agricoltura
 
 Commercio di prodotti agricoli - Acc. con la CE
 
-Per le sue importazioni, la Svizzera applica le
-stesse disposizioni di cui agli allegati VII,
-VIII, X (certificati) e XI (paesi), conformemente all’articolo 29 del regolamento (CE)
-n. 1774/2002.
-È proibito lo scambio di materiali delle
-categorie 1 e 2, salvo talune applicazioni
-tecniche previste dal regolamento (CE)
-n. 1774/2002 (misure transitorie fissate dal
-regolamento (CE) n. 878/2004 della
-Commissione).
-I materiali della categoria 3, oggetto di scambi
-commerciali tra gli Stati membri della
-Comunità e la Svizzera devono essere
-accompagnati dai documenti commerciali e
-certificati sanitari previsti dal capitolo III
-dell’allegato II, conformemente agli articoli 7 e
-8 del regolamento (CE) n. 1774/2002.
-In conformità con il capitolo III del
-regolamento (CE) n. 1774/2002, la Svizzera
-compila l’elenco degli stabilimenti
-corrispondenti.
-
-Condizioni particolari
-
 0.916.026.81
-
-0.916.026.81
-
-Agricoltura
 
 Capitolo II
 Settori diversi da quelli contemplati al capitolo I
@@ -22532,7 +23534,7 @@ I. Esportazioni dalla Comunità verso la Svizzera
 Queste esportazioni saranno effettuate alle condizioni previste per gli scambi intracomunitari. Tuttavia, in tutti i casi, le autorità competenti rilasceranno un certificato
 attestante il rispetto di tali condizioni, il quale accompagnerà ciascuna partita di
 merci.
-Ove necessario, i modelli di certificato verranno discussi nell’ambito del Comitato
+I modelli di certificato verranno discussi, se del caso, nell’ambito del Comitato
 misto veterinario.
 
 II. Esportazioni dalla Svizzera verso la Comunità
@@ -22544,16 +23546,17 @@ uso.
 
 Capitolo III
 Passaggio di un settore del capitolo II al capitolo I
-Non appena la Svizzera avrà adottato una normativa a suo avviso equivalente a
+Non appena la Svizzera avrà adottato una normativa che essa riterrà equivalente a
 quella comunitaria, la questione sarà sottoposta al Comitato misto veterinario. Il
 capitolo I della presente appendice verrà completato quanto prima possibile alla luce
 dei risultati dell’esame effettuato.
 
-328
-
-Commercio di prodotti agricoli - Acc. con la CE
+337
 
 0.916.026.81
+
+Agricoltura
+
 Appendice 7
 
 Autorità competenti
@@ -22593,22 +23596,22 @@ certificati sanitari attestanti il rispetto delle norme e delle condizioni veter
 la Commissione europea è competente per il coordinamento generale, le
 ispezioni e la supervisione dei sistemi d’ispezione, nonché l’azione legislativa finalizzata all’applicazione uniforme delle norme e delle condizioni veterinarie nell’ambito del mercato unico europeo.
 
-329
+338
+
+Commercio di prodotti agricoli - Acc. con la CE
 
 0.916.026.81
-
-Agricoltura
-
 Appendice 8
 
 Adeguamento alle condizioni regionali
 Nessuno
 
-330
-
-Commercio di prodotti agricoli - Acc. con la CE
+339
 
 0.916.026.81
+
+Agricoltura
+
 Appendice 9
 
 Elementi procedurali per l’esecuzione delle verifiche
@@ -22680,11 +23683,12 @@ fatte salve le disposizioni in materia di libertà d’informazione, il verifica
 
 il rispetto delle norme in materia di igiene e sicurezza professionali e dei
 diritti dell’operatore.
-331
+
+340
+
+Commercio di prodotti agricoli - Acc. con la CE
 
 0.916.026.81
-
-Agricoltura
 
 Questo piano viene riesaminato in via preliminare con rappresentanti del
 soggetto verificato.
@@ -22742,20 +23746,19 @@ delle importazioni e delle esportazioni della merce in questione, i mutamenti
 di carattere infrastrutturale e la fisionomia dei sistemi nazionali d’ispezione
 e di certificazione.
 
-332
-
-Commercio di prodotti agricoli - Acc. con la CE
+341
 
 0.916.026.81
 
 4.3.2
 
+4.4
+
+Agricoltura
+
 Nell’ambito dei sopralluoghi, possono essere visitati impianti di produzione
 e di trasformazione, unità di condizionamento o d’immagazzinamento di
 prodotti alimentari, laboratori di analisi, allo scopo di controllare la rispondenza alle informazioni contenute nel materiale documentale di cui al punto 4.2.
-
-4.4
-
 Verifica a posteriori
 Qualora sia necessario condurre ulteriori verifiche per accertare che le
 imperfezioni siano state corrette, basterà esaminare i soli aspetti manchevoli
@@ -22794,11 +23797,11 @@ Il verificatore trasmette quanto prima possibile al verificato la bozza di
 relazione sulla verifica. Il verificato formula le proprie osservazioni entro un
 termine di un mese. Queste vengono inserite nella relazione definitiva.
 
-333
+342
 
 0.916.026.81
 
-Agricoltura
+Commercio di prodotti agricoli - Acc. con la CE
 
 Appendice 10
 
@@ -22860,21 +23863,23 @@ canoni:
 Le disposizioni della presente rubrica saranno riesaminate nell’ambito del Comitato
 misto veterinario un anno dopo l’entrata in vigore del presente Allegato.
 
-334
-
-Commercio di prodotti agricoli - Acc. con la CE
+343
 
 0.916.026.81
+
+Agricoltura
+
 Appendice 1150
 
 Punti di contatto
-Per la Comunità europea
+– Per la Comunità europea
 Direttore
-Sicurezza alimentare; fitosanitaria, sanità e benessere degli animali, questioni internazionali
-Direzione generale ‹Salute e tutela dei consumatori› (DG SANCO)
+Sicurezza alimentare; sanità dei vegetali, sanità e benessere degli animali, questioni internazionali
+Direzione generale «Salute e tutela dei consumatori» (DG SANCO)
 Commissione europea
-Rue Froissart 101
+Rue Froissart, 101
 B-1049 Bruxelles
+Belgio
 Altri contatti importanti:
 Direttore
 Ufficio alimentare e veterinario
@@ -22882,32 +23887,44 @@ Grange
 Irlanda
 Capo Unità
 Questioni internazionali in materia alimentare, veterinaria e fitosanitaria
-Direzione generale ‹Salute e tutela dei consumatori› (DG SANCO)
+Direzione generale «Salute e tutela dei consumatori» (DG SANCO)
 Commissione europea
-Rue Froissart 101
+Rue Froissart, 101
 B-1049 Bruxelles
-Per la Svizzera:
+Belgio
+– Per la Svizzera
 Ufficio federale di veterinaria
 CH-3003 Berna
-Telefono: (41-31) 323 85 01/02
-Fax: (41-31) 324 82 56
+Svizzera
+Telefono: 41 (0)31 323 85 01/02
+Telefax: 41 (0)31 324 82 56
 Altri contatti importanti:
 Ufficio federale della sanità pubblica
 Unità principale sicurezza delle derrate alimentari
 CH-3003 Berna
-Telefono: (41-31) 322 95 55
-Fax: (41-31) 322 95 74
-Centrale del Servizio d’ispezione e di consultazione del settore lattiero-caseario
-Schwarzenburgstrasse 161
-CH-3097 Liebefeld-Berna
-Telefono: (41-31) 323 81 03
-Fax: (41-31) 323 82 27
+Svizzera
+Telefono: 41 (0)31 322 95 55
+Telefax: 41 (0)31 322 95 74
+
 50
 
-Nuovo testo giusta l’art. 1 della Dec. n. 2/2004 del Comitato misto veterinario
-del 9 dic. 2004 (RU 2006 675).
+344
 
-335
+Nuovo testo giusta l’art. 1 della Dec. n. 2/2003 del 25 nov. 2003 del Comitato
+(RU 2004 2255).
+
+Commercio di prodotti agricoli - Acc. con la CE
+
+0.916.026.81
+
+Centrale del Servizio d’ispezione e di consulenza per l’economia lattiera
+Schwarzenburgstrasse 161
+CH-3097 Liebefeld-Berna
+Svizzera
+Telefono: 41 (0)31 323 81 03
+Telefax: 41 (0)31 323 82 27
+
+345
 
 0.916.026.81
 
@@ -22948,7 +23965,7 @@ finale:
 Dichiarazione della Comunità concernente le preparazioni denominate «fondute»
 Dichiarazione della Svizzera concernente la grappa
 
-336
+346
 
 0.916.026.81
 
@@ -22971,7 +23988,7 @@ Joseph Deiss
 Joschka Fischer
 Hans van den Broek
 
-337
+347
 
 0.916.026.81
 
@@ -23011,7 +24028,7 @@ prosciutto di Parma e San Daniele, 50 tonnellate/peso netto di prosciutto Serran
 170 tonnellate/peso netto di bresaola.
 Sono applicabili le regole di origine del regime non preferenziale.
 
-338
+348
 
 Commercio di prodotti agricoli - Acc. con la CE
 
@@ -23053,7 +24070,7 @@ Per favorire l’adozione di normative aventi effetti equivalenti dal punto di v
 protezione contro l’introduzione e la propagazione di organismi nocivi ai vegetali o
 ai prodotti vegetali, le Parti si impegnano a svolgere consultazioni tecniche.
 
-339
+349
 
 0.916.026.81
 
@@ -23106,7 +24123,7 @@ Vitis L.
 
 51
 
-340
+350
 
 Fatte salve le disposizioni speciali progettate per la lotta contro il virus della Sharka.
 
@@ -23170,7 +24187,7 @@ Araceae
 Marantaceae
 Musaceae
 
-341
+351
 
 0.916.026.81
 
@@ -23231,7 +24248,7 @@ Murraya Koenig ex L.
 Palmae
 Poncirus Raf.
 
-342
+352
 
 Commercio di prodotti agricoli - Acc. con la CE
 
@@ -23298,7 +24315,7 @@ Annona L.
 Cydonia Mill.
 Diospyros L.
 Malus Mill.
-343
+353
 
 0.916.026.81
 
@@ -23361,7 +24378,7 @@ Legno grezzo, anche scortecciato, privato dell’alburno o squadrato:
 conservazione
 – di Quercus L.
 
-344
+354
 
 Commercio di prodotti agricoli - Acc. con la CE
 
@@ -23434,7 +24451,7 @@ in parte delle materie di cui alla lettera a), oppure costituito in tutto o in p
 di torba o di qualsiasi altro materiale inorganico solido destinato a mantenere
 in vita i vegetali.
 
-345
+355
 
 0.916.026.81
 
@@ -23504,7 +24521,7 @@ Decisione 93/359/CEE della Commissione, del 28 maggio 1993, che autorizza gli St
 del Consiglio per quanto riguarda il legname di Thuja L. originario degli
 Stati Uniti d’America
 
-346
+356
 
 Commercio di prodotti agricoli - Acc. con la CE
 
@@ -23570,7 +24587,7 @@ modificata da ultimo dalla decisione 96/724/CE della Commissione del
 
 Direttiva 93/85/CEE del Consiglio, del 4 ottobre 1993, concernente la lotta
 contro il marciume anulare della patata
-347
+357
 
 0.916.026.81
 
@@ -23620,7 +24637,7 @@ destinate alla piantagione, tranne le sementi, originarie dell’Argentina
 Direttiva 98/22/CE della Commissione, del 15 aprile 1998, che fissa le condizioni minime per l’esecuzione di controlli fitosanitari nella Comunità,
 presso posti d’ispezione diversi da quelli del luogo di destinazione, per vegetali, prodotti vegetali ed altre voci in provenienza da paesi terzi
 
-348
+358
 
 Commercio di prodotti agricoli - Acc. con la CE
 
@@ -23669,7 +24686,7 @@ FIN - 00501 Helsinki
 Tél.: +358-0-134-211
 Fax: +358-0-13421499
 
-349
+359
 
 0.916.026.81
 Ministère de l’Agriculture, de la Pêche et de l’Alimentation
@@ -23714,7 +24731,7 @@ L - 1019 Luxembourg
 Tél.: +352-457172-218
 Fax: +352-457172-340
 
-350
+360
 
 Agricoltura
 
@@ -23736,7 +24753,7 @@ UK - York YO1 2PX
 Tél.: +44-1904-455161
 Fax: +44-1904-455163
 
-351
+361
 
 0.916.026.81
 
@@ -23804,7 +24821,7 @@ alcuni allegati della direttiva 77/93/CEE del Consiglio concernenti le misure
 di protezione contro l’introduzione nella Comunità di organismi nocivi ai
 vegetali o ai prodotti vegetali e contro la loro diffusione nella Comunità
 
-352
+362
 
 Commercio di prodotti agricoli - Acc. con la CE
 
@@ -23863,7 +24880,7 @@ relative alla definizione, designazione e presentazione delle bevande spiritose 
 bevande aromatizzate a base di vino.
 Non appena la Svizzera avrà adottato disposizioni legislative giudicate da entrambe
 le Parti equivalenti alla normativa comunitaria, la Comunità europea e la Svizzera
-353
+363
 
 0.916.026.81
 
@@ -23905,7 +24922,7 @@ La Comunità europea e la Confederazione Svizzera dichiarano che intendono avvia
 l’aggiornamento del protocollo n. 2 dell’accordo di libero scambio del 1972 e la
 partecipazione svizzera a determinati programmi comunitari per la formazione, la
 
-354
+364
 
 Commercio di prodotti agricoli - Acc. con la CE
 
@@ -23944,7 +24961,7 @@ svizzero.
 Dichiarazione relativa alla partecipazione della Svizzera ai comitati
 Il Consiglio accetta che i rappresentanti della Svizzera partecipino in veste di osservatori, per i punti che li riguardano, alle riunioni dei seguenti comitati e gruppi di
 esperti:
-355
+365
 
 0.916.026.81
 
@@ -23976,6 +24993,6 @@ conformità dell’articolo 100 dell’Accordo SEE52.
 
 52
 
-356
+366
 
 FF 1992 IV 481
