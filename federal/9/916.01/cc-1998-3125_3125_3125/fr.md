@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Ordonnance générale du 7 décembre 1998 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2001-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20010401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20010401-fr-pdf-a.pdf"
+version: "2001-05-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20010528/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20010528-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,15 +16,15 @@ sur l’importation de produits agricoles
 916.01
 
 (Ordonnance sur les importations agricoles, OIAgr)
-du 7 décembre 1998 (Etat le 3 avril 2001)
+du 7 décembre 1998 (Etat le 5 juin 2001)
 
 Le Conseil fédéral suisse,
-vu les art. 20, al. 1 à 3, 21, al. 2 et 5, 24, al. 1, 177 et 185, al. 3, de la loi sur
-l’agriculture (LAgr)1,
+vu les art. 20, al. 1 à 3, 21, al. 2 et 5, 24, al. 1, 177 et 185, al. 3, de la loi du 29 avril
+1998 sur l’agriculture (LAgr)1,
 vu l’art. 4 de la loi fédérale du 4 octobre 19742 instituant des mesures destinées
 à améliorer les finances fédérales,
-vu l’art. 142, al. 2, de la loi fédérale sur les douanes3,
-et l’art. 10, al. 1, de la loi fédérale sur le tarif des douanes4,
+vu l’art. 142, al. 2, de la loi fédérale du 1er octobre 1925 sur les douanes3,
+et l’art. 10, al. 1, de la loi fédérale du 9 octobre 1986 sur le tarif des douanes4,
 arrête:
 
 Chapitre 1: Dispositions générales
@@ -403,10 +403,10 @@ b.
 
 admises au TC, selon annexe 6, sans être imputées au contingent.
 
-2 L’art. 9a, al. 1, let. a, de l’ordonnance du 10 juillet 19269 relative à la loi sur les
+2 L’art. 9a, al. 1, let. a, de l’ordonnance du 10 juillet 19269 relative à la loi du 1er
 
-douanes et l’art. 1 de l’arrêté du Conseil fédéral du 9 mai 196710 concernant les allégements en matière de redevances dans le trafic des voyageurs ne s’appliquent pas
-aux quantités assujetties au taux hors contingent.
+octobre 1925 sur les douanes et l’art. 1 de l’arrêté du Conseil fédéral du 9 mai
+196710 concernant les allégements en matière de redevances dans le trafic des voyageurs ne s’appliquent pas aux quantités assujetties au taux hors contingent.
 Art. 27
 
 Modification des annexes
@@ -6343,11 +6343,10 @@ Les indications qui s’écartent du tarif général sont imprimées en caractè
 18
 
 Mise à jour selon l’art. 8 de l’O de l’OFAG du 30 mars 1999 concernant l’importation de
-beurre (RS 916.357.1), le ch. II de l’O du 17 nov. 1999 (RO 1999 3628), le ch. I de l’O
-du DFE du 14 fév. 2000 (RO 2000 620), des O de l’OFAG du 18 sept. 2000 (RO 2000
-2378), du 17 oct. 2000 (RO 2000 2580), le ch. II al. 2 de l’O du 1er nov. 2000 (RO 2000
-2838), le ch. I de l’O de l’OFAG du 6 nov. 2000 (RO 2000 2926) et le ch. I al. 2 de l’O
-du 10 janv. 2001 (RO 2001 299).
+beurre (RS 916.357.1), le ch. II de l’O du 17 nov. 1999 (RO 1999 3628), le ch. I des O de
+l’OFAG du 18 sept. 2000 (RO 2000 2378), du 17 oct. 2000 (RO 2000 2580), du 6 nov.
+2000 (RO 2000 2926), le ch. I al. 2 de l’O du 10 janv. 2001 (RO 2001 299) et le ch. I de
+l’O du DFE du 18 mai 2001 (RO 2001 1474).
 
 50
 
@@ -7129,8 +7128,8 @@ tarifaire
 
 Importations agricoles
 
-7. Organisation de marché: pommes de terre, y compris pommes de terre
-de semence et produits à base de pommes de terre
+7. Organisation de marché: pommes de terre, y compris plants de pommes de
+terre et produits à base de pommes de terre
 Numéro du
 contingent
 tarifaire
@@ -7143,6 +7142,8 @@ tarifaire
 
 [1]
 
+a
+
 Désignation de la marchandise
 
 Numéro(s)
@@ -7152,13 +7153,12 @@ du tarif
 
 [1]
 
-Pommes de terre, y compris pommes
-de terre de semence et produits à base
+Pommes de terre, y compris plants de pommes de terre et produits à base
 de pommes de terre, dont:
-Pommes de terre y compris
-pommes de terre de semence
+Pommes de terre y compris plants de
+pommes de terre
 Augmentation temporaire du contingent
-tarifaire pour 20001)
+tarifaire pour 2001a
 Produits à base de pommes de terre
 
 Contingent
@@ -7168,7 +7168,7 @@ tarifaire
 
 0701.1010 18 250
 9010
-0701.1010 25 750
+0701.1010 7 500
 9010
 0710.1010 4 000
 9021
@@ -7189,6 +7189,8 @@ tarifaire
 
 Les indications qui s’écartent du tarif général sont imprimées en caractères
 italiques gras
+
+Valable à partir du 28 mai 2001
 
 61
 
