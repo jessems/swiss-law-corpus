@@ -4,8 +4,8 @@ sr: "818.123.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/2324_2324_2324"
 title: "Ordinanza del 26 giugno 1996 concernente i laboratori di microbiologia e sierologia"
 lang: "it"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2324_2324_2324/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2324_2324_2324-20040101-it-pdf-a.pdf"
+version: "2004-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2324_2324_2324/20040901/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2324_2324_2324-20040901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ e sierologia
 
 818.123.1
 
-del 26 giugno 1996 (Stato 22 dicembre 2003)
+del 26 giugno 1996 (Stato 7 settembre 2004)
 
 Il Consiglio federale svizzero,
 visto l’articolo 5 della legge del 18 dicembre 19701 sulle epidemie;
@@ -47,6 +47,13 @@ di base giusta l’articolo 62 dell’ordinanza del 27 giugno 19955 sull’assic
 malattie, non rientrano nella presente ordinanza, salvo che queste analisi comprendano attività soggette ad autorizzazione secondo l’articolo 5 capoverso 1bis della
 legge del 18 dicembre 1970 sulle epidemie.
 
+Sezione 2: Condizioni per l’autorizzazione e il riconoscimento
+Art. 2
+
+Direzione del laboratorio
+
+A capo di ogni laboratorio deve esservi un dirigente responsabile (dirigente di laboratorio) che eserciti la sorveglianza diretta.
+
 RU 1996 2324
 1
 RS 818.101
@@ -62,16 +69,9 @@ RS 832.102
 1
 
 818.123.1
+Art. 3
 
 Lotta contro le malattie
-
-Sezione 2: Condizioni per l’autorizzazione e il riconoscimento
-Art. 2
-
-Direzione del laboratorio
-
-A capo di ogni laboratorio deve esservi un dirigente responsabile (dirigente di laboratorio) che eserciti la sorveglianza diretta.
-Art. 3
 
 Formazione professionale del dirigente di laboratorio
 
@@ -133,16 +133,17 @@ chiature e degli impianti necessari.
 2 Il laboratorio deve essere situato in locali separati da reparti in cui si svolgono altre
 
 attività.
+
 6
 
 2
 
-[RU 1979 1687, 1985 660 n. I 21, 1987 600 art. 17 n. 3, 1991 857 allegato n. 4, 1992 288
-allegato n. 17 2521 art. 55 n. 1, 1996 2588 art. 25 cpv. 2 e allegato n. 1, 1998 1822 art. 2,
-1999 2374 n. I 2, 2003 187 allegato n. II 2. RU 2003 4557 allegato n. I 1]. Vedi ora la LF
-del 13 dic. 2002 (RS 412.10).
+[RU 1979 1687, 1985 660 n. I 21, 1987 600 art. 17 n. 3, 1991 857 all. n. 4, 1992 288 all.
+n. 17 2521 art. 55 n. 1, 1996 2588 art. 25 cpv. 2 e all. n. 1, 1998 1822 art. 2, 1999 2374 n.
+I 2, 2003 187 all. n. II 2. RU 2003 4557 all. n. I 1]. Vedi ora la LF del 13 dic. 2002 (RS
+412.10).
 
-Laboratori di microbiologia e sierologia
+Laboratori di microbiologia e sierologia. O
 
 818.123.1
 
@@ -208,7 +209,7 @@ d.
 un elenco delle analisi previste.
 
 Nuova denominazione giusta il n. II 11 dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002
-(RU 2001 3294). Di detta modificazione è stato tenuto conto in tutto il presente testo.
+(RU 2001 3294). Di detta mod. è tenuto conto in tutto il presente testo.
 RS 818.141.1
 Nuovo testo giusta il n. II 11 dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002 (RU 2001
 3294).
@@ -288,7 +289,7 @@ Nuovo testo giusta il n. II 11 dell’O del 17 ott. 2001, in vigore dal 1° gen.
 3294).
 RS 311.0
 
-Laboratori di microbiologia e sierologia
+Laboratori di microbiologia e sierologia. O
 
 c.
 
@@ -427,7 +428,7 @@ La presente ordinanza entra in vigore il 1° agosto 1996.
 Nuova demominazione giusta il DCF non pubblicato del 19 dic. 1997.
 [RU 1974 1103, 1991 370 all. n. 11]
 
-Laboratori di microbiologia e sierologia
+Laboratori di microbiologia e sierologia. O
 
 818.123.1
 Allegato 117
@@ -475,7 +476,8 @@ analisi.
 
 17
 
-Aggiornato giusta il n. I dell'O del 15 dic. 2003 (RU 2003 4835).
+Aggiornato giusta il n. I dell’O del 15 dic. 2003 (RU 2003 4835) e il n. II cpv. 1 dell’O
+del 18 ago. 2004 (RU 2004 4037).
 
 7
 
@@ -535,7 +537,7 @@ L’informazione ai collaboratori deve essere fornita per iscritto.
 
 8
 
-Laboratori di microbiologia e sierologia
+Laboratori di microbiologia e sierologia. O
 
 224
 
@@ -653,7 +655,7 @@ documentare le loro analisi e i reperti delle analisi.
 
 10
 
-Laboratori di microbiologia e sierologia
+Laboratori di microbiologia e sierologia. O
 
 432
 
@@ -686,31 +688,45 @@ deve essere garantita in qualsiasi momento.
 
 45
 
-Materiali e sistemi di analisi
+Materiale e analisi dei sistemi
+
+Possono essere utilizzati soltanto kit per analisi, apparecchi e reagenti conformi
+all’ordinanza del 17 ottobre 200118 relativi ai dispositivi medici. Se simili prodotti
+non sono disponibili e se devono essere utilizzati prodotti fabbricati in laboratorio,
+per la fabbricazione di tali prodotti occorre rispettare i requisiti essenziali e, se del
+caso, le specifiche tecniche armonizzate (art. 3 e 5 cpv. 3 della direttiva 98/79/CE19
+relativa ai dispositivi medico-diagnostici in vitro).
+Le prestazioni dei prodotti utilizzati devono corrispondere allo stato della scienza e
+della tecnica.
+I prodotti destinati ad usi generici di laboratorio secondo l’articolo 1 capoverso 2
+lettera b terzo paragrafo della direttiva menzionata non sono considerati dispositivi
+medico-diagnostici in vitro.
 
 451
 
 Reagenti e materiale di consumo
 
 Bisogna garantire la qualità di reagenti e materiali di consumo.
-I reagenti, mezzi colturali, materiali per controlli di qualità, calibratori e materiali di
-consumo devono essere muniti di etichette con i dati necessari, contrassegnati con
-l’indicazione della data d’arrivo e di quella di scadenza, ed essere immagazzinati a
-regola d’arte. Per ogni sistema di analisi si deve tenere un protocollo di questi dati.
-Per le analisi di malattie infettive possono essere usati soltanto kit per analisi conformi all’ordinanza del 24 febbraio 199318 concernente le diagnosi in vitro.
-
 18
+19
 
-[RU 1993 967 1350, 1996 2348. RU 2001 3487 art. 28 lett. b]. Vedi ora l’O del 17 ott.
-2001 (RS 812.213).
+RS 812.213
+Il testo della direttiva 98/79/CE può essere ottenuto presso il Centro svizzero
+d’informazione sulle regole tecniche, Bürglistr. 29, 8400 Winterthur o consultato
+all’indirizzo Internet http://europa.eu.int/eur-lex/it/index.html.
 
 11
 
 818.123.1
 
-451.1
-
 Lotta contro le malattie
+
+I reagenti, mezzi colturali, materiali per controlli di qualità, calibratori e materiali di
+consumo devono essere muniti di etichette con i dati necessari, contrassegnati con
+l’indicazione della data d’arrivo e di quella di scadenza, ed essere immagazzinati a
+regola d’arte. Per ogni sistema di analisi si deve tenere un protocollo di questi dati.
+
+451.1
 
 Controllo di substrati nutritivi, reagenti, soluzioni
 colorantie sieri diagnostici; controllo dell’efficacia di
@@ -747,18 +763,17 @@ Manutenzione del sistema di analisi
 
 Si deve controllare la funzionalità di ciascun sistema di analisi mediante la manutenzione e mediante controlli periodici.
 Bisogna attenersi alle istruzioni del fabbricante.
+12
+
+Laboratori di microbiologia e sierologia. O
+
+818.123.1
+
 Per sistemi modificati o messi a punto in laboratorio valgono le esigenze stabilite per
 iscritto dal laboratorio.
 Per ciascun sistema d’analisi si deve tenere un protocollo sulla manutenzione e sul
 controllo del funzionamento. Esso dovrà contenere numero d’inventario, assistenza e
 controllo, ditta incaricata dell’assistenza, esami tecnici riguardanti la sicurezza e
-
-12
-
-Laboratori di microbiologia e sierologia
-
-818.123.1
-
 controlli di funzionamento. Gli altri apparecchi quali microscopi, centrifughe, apparecchiature per dosaggio e inoculazione, devono essere puliti o disinfettati, controllati e verificati tecnicamente sotto l’aspetto della sicurezza in base ad istruzioni
 scritte. I controlli devono essere documentati. I protocolli conterranno: la descrizione
 delle misure di controllo, la data, il nome dell’esecutore del controllo, il risultato ed
@@ -795,7 +810,13 @@ Manuale tecnico
 Il personale lavora secondo procedimenti stabiliti per iscritto, che sono raccolti in un
 manuale tecnico e disponibili in ogni momento.
 
+13
+
+818.123.1
+
 461
+
+Lotta contro le malattie
 
 Programma di analisi
 
@@ -811,12 +832,6 @@ tipo e qualità del campione, condizioni di magazzinaggio e misure da adottare s
 –
 
 reagenti (purezza, preparazione, conservazione, ecc.);
-
-13
-
-818.123.1
-
-Lotta contro le malattie
 
 –
 
@@ -876,15 +891,17 @@ vaccinazione contro l’epatite B, ecc. Le vaccinazioni durante la gravidanza
 devono essere disciplinate con regole apposite.
 
 463.1
+–
 
 14
 
 Igiene e sicurezza personale
-
-–
-
 L’uso di indumenti protettivi, guanti, occhiali di protezione ecc. deve essere
 stabilito in base alle esigenze della relativa attività.
+
+Laboratori di microbiologia e sierologia. O
+
+818.123.1
 
 –
 
@@ -895,11 +912,7 @@ stabilito in base alle esigenze della relativa attività.
 È vietato mangiare e bere nei laboratori. È vietato depositare cibi e bevande,
 medicinali personali, ecc. nell’ambito del laboratorio.
 
-Laboratori di microbiologia e sierologia
-
 463.2
-
-818.123.1
 
 Igiene e sicurezza aziendale
 
@@ -946,7 +959,13 @@ di controllo in base ai valori limite stabiliti. Si effettua inoltre una valutaz
 Per ciascun sistema d’analisi si tiene un protocollo dei controlli analitici di qualità.
 Per i controlli di qualità virologici, batteriologici, micologici, parassitologici e immunosierologici è necessario tenere una raccolta base (ceppi di riferimento).
 
+15
+
+818.123.1
+
 48
+
+Lotta contro le malattie
 
 Misure correttive
 
@@ -955,11 +974,6 @@ misure da prendere nel caso in cui:
 –
 
 il sistema d’analisi si discosti dalle sue specificazioni;
-15
-
-818.123.1
-
-Lotta contro le malattie
 
 –
 
@@ -1012,7 +1026,13 @@ Collaborazione con le ditte fornitrici
 Il laboratorio riceve dalle ditte fornitrici le descrizioni e le istruzioni d’uso dei rispettivi prodotti e servizi. Informa la ditta fornitrice di discordanze e di problemi
 inerenti all’uso.
 
+16
+
+Laboratori di microbiologia e sierologia. O
+
 411
+
+818.123.1
 
 Collaborazione con altri laboratori
 
@@ -1021,13 +1041,8 @@ sistema di analisi usato, comunica i risultati del controllo di qualità e conse
 committente, dietro richiesta, una perizia tecnica sul posto.
 Come committente il laboratorio si rende garante della garanzia di qualità del commissionario, all’occorrenza mediante perizia tecnica sul posto. Nella relazione sulle
 analisi cita il commissionario e il sistema di analisi usato.
-16
-
-Laboratori di microbiologia e sierologia
 
 5
-
-818.123.1
 
 Controllo esterno di qualità
 
@@ -1052,17 +1067,17 @@ la garanzia di qualità.
 
 Lotta contro le malattie
 
-Allegato 219
+Allegato 220
 (art. 6)
 
 Buona Prassi in laboratori di microbiologia e sierologia
 Norma europea EN ISO/IEC 17025: 2000 (Requisiti generali per la competenza dei
-laboratori di prova e di taratura) ed EA-04/10: 2002 (Accreditation for Microbiological Laboratories).20
+laboratori di prova e di taratura) ed EA-04/10: 2002 (Accreditation for Microbiological Laboratories).21
 
-19
 20
+21
 
 18
 
-Aggiornato giusta il n. I dell'O del 15 dic. 2003 (RU 2003 4835).
+Aggiornato giusta il n. I dell’O del 15 dic. 2003 (RU 2003 4835).
 Le norme possono essere consultate presso l’Istituto svizzero degli agenti terapeutici (Swissmedic), Erlachstrasse 8, 3000 Berna 9 e ottenute presso l’Associazione svizzera di normazione, Bürglistrasse 29, 8400 Winterthur.
