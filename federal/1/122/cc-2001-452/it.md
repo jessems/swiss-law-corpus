@@ -4,8 +4,8 @@ sr: "122"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/452"
 title: "Ordinanza del 7 novembre 2001 che vieta il gruppo «Al-Qaïda» e le organizzazioni associate"
 lang: "it"
-version: "2002-05-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/452/20020502/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-452-20020502-it-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/452/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-452-20040101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,20 +14,19 @@ e le organizzazioni associate1
 
 122
 
-del 7 novembre 2001 (Stato 9 luglio 2002)
+del 7 novembre 2001 (Stato 22 dicembre 2003)
 
 Il Consiglio federale svizzero,
 in base agli articoli 184 capoverso 3 e 185 capoverso 3 della Costituzione federale2,
 ordina:
-
 Art. 1
 
 Divieto del gruppo
 
 1 Il gruppo «Al-Qaïda» è vietato.
-2 Il divieto si riferisce anche ai gruppi che gli succedono o che operano sotto un no-
+2 Il divieto si riferisce anche ai gruppi che gli succedono o che operano sotto un
 
-me di copertura nonché alle organizzazioni o ai gruppi che, per quanto riguarda
+nome di copertura nonché alle organizzazioni o ai gruppi che, per quanto riguarda
 condotta, obiettivi e mezzi, corrispondono ad «Al-Qaïda» od operano su suo mandato.
 Art. 2
 
@@ -36,10 +35,11 @@ Disposizioni penali
 1 Chiunque, sul territorio svizzero partecipa a uno dei gruppi vietati secondo l’arti-
 
 colo 1, lo sostiene personalmente o materialmente, organizza azioni propagandistiche a sostegno dei suoi obiettivi, recluta o promuove in altro modo le sue attività, è
-punito con la detenzione o con la multa, nella misura in cui non siano applicabili disposizioni penali più severe.
+punito con la detenzione o con la multa, nella misura in cui non siano applicabili
+disposizioni penali più severe.
 2 È punibile anche chi commette il reato all’estero, se è arrestato in Svizzera e non è
-estradato. È applicabile l’articolo 6 comma 2 del Codice penale3.
 
+estradato. È applicabile l’articolo 6 comma 2 del Codice penale3.
 Art. 3
 
 Confisca di valori patrimoniali
@@ -54,7 +54,7 @@ le sentenze, decisioni di carattere penale e decisioni di non luogo a procedere.
 
 RU 2001 3040
 1
-Nuovo testo giusta il n. II dell'O del 1° mag. 2002 (RU 2002 1646).
+Nuovo testo giusta il n. II dell’O del 1° mag. 2002 (RU 2002 1646).
 2
 RS 101
 3
@@ -66,12 +66,20 @@ RS 311.0
 
 122
 
-Art. 5
-
 Sicurezza della Confederazione
+
+Art. 5
 
 Entrata in vigore e durata di validità
 
-La presente ordinanza entra in vigore l’8 novembre 2001 ed è valida fino al 31 dicembre 2003.
+1 La presente ordinanza entra in vigore l’8 novembre 2001 ed è valida fino al 31 di-
+
+cembre 2003.
+
+2 La validità della presente ordinanza è prorogata fino al 31 dicembre 2005.5
+
+5
 
 2
+
+Introdotto dal n. I dell'O del 5 dic. 2003 (RU 2003 4485).

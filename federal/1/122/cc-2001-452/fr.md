@@ -4,8 +4,8 @@ sr: "122"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/452"
 title: "Ordonnance du 7 novembre 2001 interdisant le groupe «Al-Qaïda» et les organisations apparentées"
 lang: "fr"
-version: "2002-05-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/452/20020502/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-452-20020502-fr-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/452/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-452-20040101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,12 +15,11 @@ et les organisations apparentées1
 
 122
 
-du 7 novembre 2001 (Etat le 9 juillet 2002)
+du 7 novembre 2001 (Etat le 22 décembre 2003)
 
 Le Conseil fédéral suisse,
 vu les art. 184, al. 3, et 185, al. 3, de la Constitution2,
 arrête:
-
 Art. 1
 
 Interdiction du groupe
@@ -39,9 +38,10 @@ Dispositions pénales
 met à sa disposition des ressources humaines ou matérielles, organise des actions de
 propagande en faveur du groupe ou de ses objectifs, recrute des adeptes ou encourage ses activités de toute autre manière sera puni de l’emprisonnement ou de
 l’amende, sous réserve de dispositions pénales plus sévères.4
-2 Est aussi punissable quiconque commet l’infraction à l’étranger, s’il est arrêté en
-Suisse et n’est pas extradé. L’art. 6, ch. 2, du code pénal5 est applicable.
 
+2 Est aussi punissable quiconque commet l’infraction à l’étranger, s’il est arrêté en
+
+Suisse et n’est pas extradé. L’art. 6, ch. 2, du code pénal5 est applicable.
 Art. 3
 
 Confiscation de valeurs patrimoniales
@@ -74,13 +74,20 @@ RS 311.0
 
 122
 
-Art. 5
-
 Sécurité de la Confédération
+
+Art. 5
 
 Entrée en vigueur et durée de validité
 
-La présente ordonnance entre en vigueur le 8 novembre 2001 et a effet jusqu’au
+1 La présente ordonnance entre en vigueur le 8 novembre 2001 et a effet jusqu’au
+
 31 décembre 2003.
 
+2 Sa durée de validité est prorogée jusqu’au 31 décembre 2005.7
+
+7
+
 2
+
+Introduit par le ch. I de l'O du 5 déc. 2003 (RO 2003 4485).
