@@ -4,8 +4,8 @@ sr: "0.632.401.22"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/177"
 title: "Accordo in forma di scambio di lettere del 17 marzo 2000 tra la Confederazione Svizzera, da una parte, e la Comunità europea dall'altra, riguardante il Protocollo n. 2 dell'Accordo tra la Confederazione Svizzera e la Comunità economica europea (con verbale concordato)"
 lang: "it"
-version: "2002-11-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/177/20021127/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-177-20021127-it-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/177/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-177-20040101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 15 dicembre 20001
 Ratificato dalla Svizzera con strumenti depositati il 20 dicembre 2000
 Entrato in vigore per la Svizzera il 20 dicembre 2000
 
-(Stato 28 ottobre 2003)
+(Stato 17 agosto 2004)
 
 Traduzione2
 Missione svizzera presso
@@ -37,7 +37,7 @@ Mi pregio di comunicarle di aver ricevuto in data odierna la Sua lettera così r
 concordato» allegato alla presente riguardante una serie di adeguamenti ai
 regimi di importazione applicati rispettivamente dalla Comunità e dalla
 Confederazione Svizzera a taluni prodotti agricoli trasformati che rientrano,
-in parte, nell’ambito di applicazione del Protocollo n. 23 dell’accordo di
+in parte, nell’ambito di applicazione del Protocollo n. 2 3 dell’accordo di
 libero scambio del 19724. Tali modifiche precedono una completa revisione
 del Protocollo n. 2, che sarà avviata entro breve termine.
 La prego di confermarmi se il Governo della Confederazione Svizzera è
@@ -51,8 +51,8 @@ RU 2001 1291; FF 2000 4324
 1
 RU 2001 1290
 2
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della presente
+Raccolta.
 3
 RS 0.632.401.2
 4
@@ -76,11 +76,12 @@ In seguito a tali riunioni è stato convenuto di presentare alle rispettive auto
 approvazione, una serie di adeguamenti ai regimi di importazione applicati rispettivamente dalla Comunità e dalla Confederazione Svizzera ai prodotti agricoli
 trasformati che rientrano, in parte, nell’ambito di applicazione del Protocollo n. 25
 dell’accordo di libero scambio del 19726.
-Tali adeguamenti entrano in vigore il 1° aprile 2000. Per quanto riguarda la Svizzera, in attesa che siano completate le procedure interne di ratifica, l’accordo è
+Tali adeguamenti entrano in vigore il 1° aprile 2000. Per quanto riguarda la Svizzera,
+in attesa che siano completate le procedure interne di ratifica, l’accordo è
 applicato in via provvisoria a decorrere dal 1° aprile 2000.
 In merito alle bibite rinfrescanti, le due parti hanno facoltà di decidere, entro la fine
-del secondo anno a partire dalla data di entrata in vigore dell’accordo, di prorogare
-le misure ivi previste, sulla base delle disposizioni dell’accordo di libero scambio.7
+del secondo anno a partire dalla data di entrata in vigore dell’accordo, di prorogare le
+misure ivi previste, sulla base delle disposizioni dell’accordo di libero scambio.7
 II
 
 Regime di importazione svizzero
@@ -94,8 +95,7 @@ Designazione delle merci
 
 Volume dei contingenti
 
-Dazi
-doganali
+Dazi doganali
 applicabili
 
 0505.1090
@@ -147,7 +147,8 @@ Esente
 RS 0.632.401.2
 RS 0.632.401
 Giusta la Dec. del Comitato misto del 27 nov. 2002 le misure sono prorogate fino al
-31 dic. 2003 (RU 2003 3793).
+31 dic. 2003 (RU 2003 3793). Giusta la Dec. del Comitato misto dell'11 dic. 2003 le misure
+sono prorogate fino al 31 dic. 2004 (RU 2004 3787).
 
 Protocollo n. 2 - Acc. in forma di scambio di lettere con la CEE
 
@@ -194,8 +195,7 @@ o fecola
 
 Volume dei contingenti
 
-Dazi
-doganali
+Dazi doganali
 applicabili
 
 Esente
