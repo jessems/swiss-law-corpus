@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/1162_1162_1162"
 title: "Bundesgesetz vom 18. März 1988 über Bezüge und Infrastruktur der Mitglieder der eidgenössischen Räte und über die Beiträge an die Fraktionen (Parlamentsressourcengesetz, PRG)"
 short: "PRG"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1162_1162_1162/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1162_1162_1162-20040101-de-pdf-a.pdf"
+version: "2005-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1162_1162_1162/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1162_1162_1162-20050101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 der eidgenössischen Räte und über die Beiträge an die
 Fraktionen
 (Parlamentsressourcengesetz, PRG)1
-vom 18. März 1988 (Stand am 30. Dezember 2003)
+vom 18. März 1988 (Stand am 8. Februar 2005)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 79 und 83 der Bundesverfassung2,
@@ -77,12 +77,12 @@ Bundesversammlung
 
 nehmen, so hat es Anspruch auf einen angemessenen Ersatz für das entgangene
 Taggeld.7
-
 3 Während
 
 eines Mutterschaftsurlaubs wird der Parlamentarierin das entgangene
 Taggeld ausbezahlt. Für die Bemessung eines Mutterschaftsurlaubs ist Artikel 35a
 des Arbeitsgesetzes vom 13. März 19648 sinngemäss anwendbar.9
+
 Art. 3a10
 
 Jahresentschädigung für Personal- und Sachausgaben
@@ -139,25 +139,33 @@ Art. 713
 
 171.21
 
-Vorsorgeentschädigung
+Vorsorge
 
-1 Die Ratsmitglieder erhalten bis zum vollendeten 65. Altersjahr:
+1 Die Ratsmitglieder erhalten bis zum vollendeten 65. Altersjahr einen Beitrag an die
+
+Vorsorge für Alter, Invalidität und Tod.
+2 Der Bund entrichtet die Vorsorgeentschädigung:
 
 a.
 
-einen Beitrag an die Vorsorge für das Alter;
+an eine vom Ratsmitglied bezeichnete Vorsorgeeinrichtung im Sinne des
+Bundesgesetzes vom 25. Juni 198214 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge; oder
 
 b.
 
-Leistungen im Invaliditäts- und Todesfall, sofern sie keine gleichwertigen
-Leistungen aus anderen Vorsorgeeinrichtungen der beruflichen Vorsorge
-oder anerkannter Formen der gebundenen Selbstvorsorge (Säule 3a) im Falle
-von Selbstständigerwerbenden beziehen können.
+an eine Einrichtung der gebundenen Selbstvorsorge.
 
-2 Die
+3 Kann die Vorsorgeentschädigung eines Ratsmitgliedes nicht oder nicht vollständig
 
-Verordnung der Bundesversammlung zum Parlamentsressourcengesetz
-(VPRG)14 regelt die Einzelheiten.
+in eine Einrichtung nach Absatz 2 eingebracht werden, so wird der entsprechende
+Teil der Vorsorgeentschädigung auf ein vom Parlament bezeichnetes Vorsorgewerk
+bei einer nicht registrierten Vorsorgeeinrichtung überwiesen.
+4 Die Ratsmitglieder erhalten Leistungen im Invaliditäts- und Todesfall, sofern sie
+keine gleichwertigen Leistungen aus anderen Vorsorgeeinrichtungen der beruflichen
+Vorsorge oder anerkannter Formen der gebundenen Selbstvorsorge im Falle von
+Selbständigerwerbenden beziehen können.
+5 Die Verordnung der Bundesversammlung regelt die Einzelheiten.
+
 Art. 815
 
 Kranken- und Unfallversicherung
@@ -171,12 +179,18 @@ Tätigkeit in der Schweiz ist Sache des Ratsmitgliedes.
 
 Ausland erleidet, werden die Kosten vom Bund übernommen, soweit sie nicht von
 der persönlichen Kranken- und Unfallversicherung des Ratsmitgliedes getragen
-werden. Die VPRG16 regelt die Einzelheiten.
+werden. Die Verordnung der Bundesversammlung vom 18. März 198816 zum Parlamentsressourcengesetz regelt die Einzelheiten.
 Art. 8a17
 
 Überbrückungshilfe
 
 1 Ein Ratsmitglied kann eine Überbrückungshilfe geltend machen, wenn es:
+
+13
+14
+15
+16
+17
 
 a.
 
@@ -187,33 +201,9 @@ b.
 
 bedürftig ist.
 
-2 Die Überbrückungshilfe, die als Ersatz für das Einkommen als Ratsmitglied ent-
-
-richtet wird, kann höchstens während zwei Jahren ausbezahlt werden.
-
-3 Zuständig für die Prüfung der Gesuche ist die Verwaltungsdelegation der Bundes-
-
-versammlung.
-Art. 9
-
-Entschädigungen für Kommissionspräsidenten und Berichterstatter
-
-1 Die
-
-Ratsmitglieder, die den Vorsitz einer Kommission, einer Delegation, einer
-Sektion, einer Unterkommission oder einer Arbeitsgruppe führen, erhalten das doppelte Taggeld. Ausgenommen sind kurze Beratungen während der Sessionen.
-
-13
-
-14
-15
-16
-17
-
-Fassung gemäss Ziff. I des BG vom 13. Dez. 2002, in Kraft seit 1. Dez. 2003
-(AS 2003 3661 3663; BBl 2002 7082 7102). Siehe auch die SchlB dieser Änd. am Ende
-dieses Textes.
-SR 171.211
+Fassung gemäss Ziff. I des BG vom 8. Okt. 2004, in Kraft seit 1. Jan. 2005
+(AS 2005 711 712; BBl 2004 1485 1497).
+SR 831.40
 Fassung gemäss Ziff. I des BG vom 13. Dez. 2002, in Kraft seit 1. Dez. 2003
 (AS 2003 3661 3663; BBl 2002 7082 7102).
 SR 171.211
@@ -226,6 +216,21 @@ Eingefügt durch Ziff. I des BG vom 13. Dez. 2002, in Kraft seit 1. Dez. 2003
 
 Bundesversammlung
 
+2 Die Überbrückungshilfe, die als Ersatz für das Einkommen als Ratsmitglied ent-
+
+richtet wird, kann höchstens während zwei Jahren ausbezahlt werden.
+3 Zuständig für die Prüfung der Gesuche ist die Verwaltungsdelegation der Bundes-
+
+versammlung.
+Art. 9
+
+Entschädigungen für Kommissionspräsidenten und Berichterstatter
+
+1 Die
+
+Ratsmitglieder, die den Vorsitz einer Kommission, einer Delegation, einer
+Sektion, einer Unterkommission oder einer Arbeitsgruppe führen, erhalten das doppelte Taggeld. Ausgenommen sind kurze Beratungen während der Sessionen.
+
 2 Die Ratsmitglieder, die im Auftrag einer Kommission im Rat Bericht erstatten,
 
 erhalten für jeden mündlichen Bericht ein halbes Taggeld.
@@ -237,7 +242,6 @@ Sonderentschädigung
 
 Ratspräsidenten, des Büros oder einer Kommission eine Sonderaufgabe erfüllen
 (Untersuchung von Einzelfragen, Prüfung umfangreicher Akten usw.).
-
 2 Über die Gewährung dieser Sonderentschädigung und deren Höhe entscheidet das
 
 Büro des Rates, dem das Mitglied angehört.
@@ -267,6 +271,18 @@ Ausführung des Gesetzes
 1 Die Ausführung dieses Gesetzes wird durch eine Verordnung der Bundesversamm-
 
 lung geregelt.
+
+18
+
+4
+
+Fassung gemäss Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Dez. 2002
+(AS 2002 3629 3631; BBl 2002 4001 4006).
+
+Parlamentsressourcengesetz
+
+171.21
+
 2 Zu Beginn jeder Legislaturperiode des Nationalrates wird mit einer Verordnung der
 
 Bundesversammlung auf den Einkommen, Entschädigungen und Beiträgen gemäss
@@ -280,18 +296,7 @@ Art. 15
 Aufhebung des bisherigen Rechts
 
 Das Bundesgesetz vom 17. März 197219 über die Bezüge der Mitglieder der eidgenössischen Räte und der Bundesbeschluss vom 28. Juni 197220 zum Taggeldergesetz werden aufgehoben.
-18
-
-4
-
-Fassung gemäss Ziff. I des BG vom 21. Juni 2002, in Kraft seit 1. Dez. 2002
-(AS 2002 3629 3631; BBl 2002 4001 4006).
-
-Parlamentsressourcengesetz
-
 Art. 15a21
-
-171.21
 
 Übergangsbestimmung zu Artikel 2
 
@@ -305,8 +310,8 @@ Referendum und Inkrafttreten
 2 Es tritt am 1. Juli 1988 in Kraft.
 
 Schlussbestimmung der Änderung vom 13. Dezember 200222
-Ratsmitglieder, die gemäss Artikel 7 des Parlamentsressourcengesetzes vom
-18. März 1988 in der Fassung vom 4. Oktober 199623 Anspruch auf einen Beitrag an
+Ratsmitglieder, die gemäss Artikel 723 des Parlamentsressourcengesetzes vom
+18. März 1988 in der Fassung vom 4. Oktober 199624 Anspruch auf einen Beitrag an
 ihre private Vorsorge haben, erhalten diesen Beitrag nach Inkrafttreten dieser Gesetzesänderung weiter bis zum Ende ihrer ununterbrochenen parlamentarischen Tätigkeit, auch wenn sie das 65. Altersjahr vollendet haben. Diese Beträge sind als Einkommen zu versteuern.
 
 19
@@ -314,12 +319,14 @@ ihre private Vorsorge haben, erhalten diesen Beitrag nach Inkrafttreten dieser G
 21
 22
 23
+24
 
 [AS 1972 1488, 1981 1602, 1983 1940]
 [AS 1972 1492, 1983 1442 1940 Ziff. II]
 Eingefügt durch Ziff. I des BG vom 19. Dez. 2003, in Kraft seit 1. Jan. 2004 bis 31. Dez.
 2007 (AS 2003 5007; BBl 2003 5615).
 AS 2003 3661 3663; BBl 2002 7082 7102
+Diese Bestimmung hat heute eine neue Fassung.
 AS 1997 539 540; BBl 1996 III 129 140
 
 5
