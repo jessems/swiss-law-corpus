@@ -3,154 +3,132 @@ jurisdiction: "AR"
 number: "833.11"
 title: "Gesetz über die Einführung des Bundesgesetzes vom 13. Juni 1911 über die Kranken- und Unfallversicherung (KUVG)"
 lang: "de"
-version: "1988-08-01"
-source: "https://www.lexfind.ch/tolv/6669/de"
+version: "1996-04-28"
+source: "https://ar.clex.ch/api/de/texts_of_law/833.11/versions/1109/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1828"
-format: "pdf"
+format: "lexwork"
 ---
 
-692
-
-Ausserrhodische Gesetzessammlung
-
 833.11
 
-Gesetz über die Einführung des Bundesgesetzes vom 13. Juni 19111) über die
-Kranken- und Unfallversicherung (KUVG)
+Gesetz<br>über die Einführung des Bundesgesetzes vom 13. Juni 1911 über die Kranken- und Unfallversicherung (KUVG)
+
 (EG zum KUVG)
-vom 30. April 19672)
+
+vom 30.04.1967 (Stand 28.04.1996)
 
 Die Landsgemeinde des Kantons Appenzell A.Rh.,
-gestützt auf das Bundesgesetz vom 13. Juni 1911 über die Kranken- und Unfallversicherung (KUVG)1),
+
+gestützt auf das Bundesgesetz vom 13. Juni 1911 über die Kranken- und Unfallversicherung[^1],
+
 beschliesst:
 
-A. Versicherungspflicht
+# (1.) A. Versicherungspflicht
 
-Art. 1 …3)
+###### Art. 1–10 \* …
 
-Art. 2 …3)
+# (2.) B. Freiwillige Versicherung
 
-Art. 3 …3)
+###### Art. 11 \* …
 
-Art. 4 …3)
+# (3.) C. Staatliche Unterstützung der Krankenversicherung
 
-Art. 5 …3)
+###### Art. 12–15 \* …
 
-Bereinigte Fassung; Stand 1. August 1988
-1)
-SR 832.01; Heute BG vom 20. März 1981 über die Unfallversicherung (SR 832.20)
-2)
+# (4.) D. Rechtspflege
+
+###### Art. 16 \* …
+
+###### Art. 16a \* Beschwerde
+
+<sup>1</sup> Gegen Einspracheentscheide, die sich auf das Unfallversicherungsgesetz stützen, kann innert der gesetzlichen Frist Beschwerde an das Obergericht erhoben werden.
+
+<sup>2</sup> Die bundesrechtlichen Verfahrensgrundsätze sind direkt anwendbar.
+
+###### Art. 17 \* Gesetzliches Schiedsgericht
+
+<sup>1</sup> Das Schiedsgericht beurteilt Streitigkeiten zwischen Versicherern und Medizinalpersonen, Laboratorien oder Heil- und Kuranstalten.
+
+<sup>2</sup> Das Schiedsgericht besteht aus dem Präsidenten oder der Präsidentin des Obergerichts und je einem von jeder Partei aus ihrer Berufsgruppe zu bezeichnenden fachkundigen Schiedsrichter.
+
+<sup>3</sup> Unterlässt es eine Partei, fristgerecht einen Schiedsrichter zu bezeichnen, der diesen Anforderungen entspricht, so wird ein solcher vom Präsidenten oder von der Präsidentin der Justizaufsichtskommission ernannt.
+
+###### Art. 17a \* Verfahren vor dem Schiedsgericht
+
+<sup>1</sup> Falls nicht schon eine vertragliche Schlichtungsstelle eine Vermittlung zwischen den Parteien versucht hat, lädt sie der Präsident oder die Präsidentin des Obergerichts unter Mitteilung des Klagebegehrens zu einer Vermittlungsverhandlung ein.
+
+<sup>2</sup> Erscheint eine Partei nicht, oder kommt keine Einigung zustande, so wird das Schiedsgericht bestellt.
+
+<sup>3</sup> Das Schiedsverfahren wird nach den Bestimmungen über das Beschwerdeverfahren in Sozialversicherungssachen durchgeführt.
+
+# (5.) E. Vollzugsbestimmungen
+
+###### Art. 18–21 \* …
+
 Vom Bundesrat genehmigt am 23. Juni 1967
-3)
-Aufgehoben am 28. April 1996 (lf. Nr. 598)
 
-1
+Lf. Nr. / Abl. 692
 
-833.11
+# Änderungstabelle - Nach Beschluss
 
-Kranken- und Unfallversicherung
+| Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| 30.04.1967 | 23.06.1967 | Erlass | Erstfassung | 692 |
+| 25.04.1993 | 01.01.1995 | Art. 16a | eingefügt | 444 / 1994, S. 299 |
+| 25.04.1993 | 01.01.1995 | Art. 17 | totalrevidiert | 444 / 1994, S. 299 |
+| 25.04.1993 | 01.01.1995 | Art. 17a | eingefügt | 444 / 1994, S. 299 |
+| 28.04.1996 | 28.04.1996 | Art. 1 | aufgehoben | 598 / 1995, S. 980 |
+| 28.04.1996 | 28.04.1996 | Art. 2 | aufgehoben | 598 / 1995, S. 980 |
+| 28.04.1996 | 28.04.1996 | Art. 3 | aufgehoben | 598 / 1995, S. 980 |
+| 28.04.1996 | 28.04.1996 | Art. 4 | aufgehoben | 598 / 1995, S. 980 |
+| 28.04.1996 | 28.04.1996 | Art. 5 | aufgehoben | 598 / 1995, S. 980 |
+| 28.04.1996 | 28.04.1996 | Art. 6 | aufgehoben | 598 / 1995, S. 980 |
+| 28.04.1996 | 28.04.1996 | Art. 7 | aufgehoben | 598 / 1995, S. 980 |
+| 28.04.1996 | 28.04.1996 | Art. 8 | aufgehoben | 598 / 1995, S. 980 |
+| 28.04.1996 | 28.04.1996 | Art. 9 | aufgehoben | 598 / 1995, S. 980 |
+| 28.04.1996 | 28.04.1996 | Art. 10 | aufgehoben | 598 / 1995, S. 980 |
+| 28.04.1996 | 28.04.1996 | Art. 11 | aufgehoben | 598 / 1995, S. 980 |
+| 28.04.1996 | 28.04.1996 | Art. 12 | aufgehoben | 598 / 1995, S. 980 |
+| 28.04.1996 | 28.04.1996 | Art. 13 | aufgehoben | 598 / 1995, S. 980 |
+| 28.04.1996 | 28.04.1996 | Art. 14 | aufgehoben | 598 / 1995, S. 980 |
+| 28.04.1996 | 28.04.1996 | Art. 15 | aufgehoben | 598 / 1995, S. 980 |
+| 28.04.1996 | 28.04.1996 | Art. 16 | aufgehoben | 598 / 1995, S. 980 |
+| 28.04.1996 | 28.04.1996 | Art. 16a | totalrevidiert | 598 / 1995, S. 980 |
+| 28.04.1996 | 28.04.1996 | Art. 17 | totalrevidiert | 598 / 1995, S. 980 |
+| 28.04.1996 | 28.04.1996 | Art. 18 | aufgehoben | 598 / 1995, S. 980 |
+| 28.04.1996 | 28.04.1996 | Art. 19 | aufgehoben | 598 / 1995, S. 980 |
+| 28.04.1996 | 28.04.1996 | Art. 20 | aufgehoben | 598 / 1995, S. 980 |
+| 28.04.1996 | 28.04.1996 | Art. 21 | aufgehoben | 598 / 1995, S. 980 |
 
-Art. 6 …1)
+# Änderungstabelle - Nach Artikel
 
-Art. 7 …1)
+| Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| Erlass | 30.04.1967 | 23.06.1967 | Erstfassung | 692 |
+| Art. 1 | 28.04.1996 | 28.04.1996 | aufgehoben | 598 / 1995, S. 980 |
+| Art. 2 | 28.04.1996 | 28.04.1996 | aufgehoben | 598 / 1995, S. 980 |
+| Art. 3 | 28.04.1996 | 28.04.1996 | aufgehoben | 598 / 1995, S. 980 |
+| Art. 4 | 28.04.1996 | 28.04.1996 | aufgehoben | 598 / 1995, S. 980 |
+| Art. 5 | 28.04.1996 | 28.04.1996 | aufgehoben | 598 / 1995, S. 980 |
+| Art. 6 | 28.04.1996 | 28.04.1996 | aufgehoben | 598 / 1995, S. 980 |
+| Art. 7 | 28.04.1996 | 28.04.1996 | aufgehoben | 598 / 1995, S. 980 |
+| Art. 8 | 28.04.1996 | 28.04.1996 | aufgehoben | 598 / 1995, S. 980 |
+| Art. 9 | 28.04.1996 | 28.04.1996 | aufgehoben | 598 / 1995, S. 980 |
+| Art. 10 | 28.04.1996 | 28.04.1996 | aufgehoben | 598 / 1995, S. 980 |
+| Art. 11 | 28.04.1996 | 28.04.1996 | aufgehoben | 598 / 1995, S. 980 |
+| Art. 12 | 28.04.1996 | 28.04.1996 | aufgehoben | 598 / 1995, S. 980 |
+| Art. 13 | 28.04.1996 | 28.04.1996 | aufgehoben | 598 / 1995, S. 980 |
+| Art. 14 | 28.04.1996 | 28.04.1996 | aufgehoben | 598 / 1995, S. 980 |
+| Art. 15 | 28.04.1996 | 28.04.1996 | aufgehoben | 598 / 1995, S. 980 |
+| Art. 16 | 28.04.1996 | 28.04.1996 | aufgehoben | 598 / 1995, S. 980 |
+| Art. 16a | 25.04.1993 | 01.01.1995 | eingefügt | 444 / 1994, S. 299 |
+| Art. 16a | 28.04.1996 | 28.04.1996 | totalrevidiert | 598 / 1995, S. 980 |
+| Art. 17 | 25.04.1993 | 01.01.1995 | totalrevidiert | 444 / 1994, S. 299 |
+| Art. 17 | 28.04.1996 | 28.04.1996 | totalrevidiert | 598 / 1995, S. 980 |
+| Art. 17a | 25.04.1993 | 01.01.1995 | eingefügt | 444 / 1994, S. 299 |
+| Art. 18 | 28.04.1996 | 28.04.1996 | aufgehoben | 598 / 1995, S. 980 |
+| Art. 19 | 28.04.1996 | 28.04.1996 | aufgehoben | 598 / 1995, S. 980 |
+| Art. 20 | 28.04.1996 | 28.04.1996 | aufgehoben | 598 / 1995, S. 980 |
+| Art. 21 | 28.04.1996 | 28.04.1996 | aufgehoben | 598 / 1995, S. 980 |
 
-Art. 8 …1)
-
-Art. 9 …1)
-
-Art. 10 …1)
-
-B. Freiwillige Versicherung
-
-Art. 11 …1)
-
-C. Staatliche Unterstützung der Krankenversicherung
-
-Art. 12 …1)
-
-Art. 13 …1)
-
-Art. 14 …1)
-
-Art. 15 …1)
-
-D. Rechtspflege
-
-Art. 16 …1)
-1)
-
-2
-
-Aufgehoben am 28. April 1996 (lf. Nr. 598)
-
-692
-
-692
-
-Kranken- und Unfallversicherung
-
-833.11
-
-Art. 16a1) Beschwerde
-1
-Gegen Einspracheentscheide, die sich auf das Unfallversicherungsgesetz
-stützen, kann innert der gesetzlichen Frist Beschwerde an das Verwaltungsgericht erhoben werden.
-2
-Die bundesrechtlichen Verfahrensgrundsätze sind direkt anwendbar.
-
-Art. 172)
-
-Gesetzliches Schiedsgericht
-
-Das Schiedsgericht beurteilt Streitigkeiten zwischen Versicherern und Medizinalpersonen, Laboratorien oder Heil- und Kuranstalten.
-2
-Das Schiedsgericht besteht aus dem Präsidenten oder der Präsidentin des
-Verwaltungsgerichts und je einem von jeder Partei aus ihrer Berufsgruppe zu
-bezeichnenden fachkundigen Schiedsrichter.
-3
-Unterlässt es eine Partei, fristgerecht einen Schiedsrichter zu bezeichnen,
-der diesen Anforderungen entspricht, so wird ein solcher vom Präsidenten
-oder von der Präsidentin der Justizaufsichtskommission ernannt.
-1
-
-Art. 17a3) Verfahren vor dem Schiedsgericht
-Falls nicht schon eine vertragliche Schlichtungsstelle eine Vermittlung zwischen den Parteien versucht hat, lädt sie der Präsident oder die Präsidentin
-des Verwaltungsgerichtes unter Mitteilung des Klagebegehrens zu einer Vermittlungsverhandlung ein.
-2
-Erscheint eine Partei nicht, oder kommt keine Einigung zustande, so wird
-das Schiedsgericht bestellt.
-3
-Das Schiedsverfahren wird nach den Bestimmungen über das Beschwerdeverfahren in Sozialversicherungssachen durchgeführt.
-1
-
-1)
-2)
-3)
-
-Eingefügt am 25. April 1993 (lf. Nr. 444); geändert am 28. April 1996 (lf. Nr. 598)
-Geändert am 25. April 1993 (lf. Nr. 444) und am 28. April 1996 (lf. Nr. 598)
-Eingefügt am 25. April 1993 (lf. Nr. 444)
-
-3
-
-833.11
-
-Kranken- und Unfallversicherung
-
-E. Vollzugsbestimmungen
-
-Art. 18 …1)
-
-Art. 19 …1)
-
-Art. 20 …1)
-
-Art. 21 …1)
-
-1)
-
-4
-
-Aufgehoben am 28. April 1996 (lf. Nr. 598)
-
-692
+[^1]: KUVG (SR 832.01); Heute BG über die Unfallversicherung (SR 832.20)
