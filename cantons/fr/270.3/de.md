@@ -1,0 +1,54 @@
+---
+jurisdiction: "FR"
+number: "270.3"
+title: "Gesetz betreffend den Ablauf von Fristen"
+lang: "de"
+version: "1996-07-01"
+source: "https://www.lexfind.ch/tolv/21836/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/4983"
+format: "pdf"
+---
+
+270.3
+Gesetz
+vom 11. Februar 1965
+
+betreffend den Ablauf von Fristen
+
+Der Grosse Rat des Kantons Freiburg
+gestützt auf die Botschaft des Staatsrates, vom 3. November 1964;
+auf Antrag dieser Behörde,
+
+beschliesst:
+Art. 1
+Für die Berechnung von Fristen, deren Einhaltung dem einer
+Gerichtsbarkeit Unterstellten, einem Bürger im Verhältnis zur Verwaltung
+oder einem Aktivbürger obliegt, werden folgende Tage den vom
+kantonalen Recht anerkannten Feiertagen gleichgestellt:
+a) der Samstag;
+b) der Nachtag von Neujahr, Ostern, Pfingsten und Weihnachten;
+c) im katholischen Kantonsteil: der Karfreitag;
+d) im reformierten Kantonsteil:
+der Fronleichnamstag;
+der 15. August;
+der 1. November;
+der 8. Dezember.
+Art. 2
+Die Bestimmung des Artikels 1 ist nicht anwendbar:
+a) auf sehr kurze Fristen (bis zu drei Tagen), die sich aus der Natur der
+betreffenden Sachen ergeben;
+b) auf Fristen, die auf einen bezeichneten Wochentag fallen.
+
+1
+
+270.3
+Art. 3
+Der Artikel 40 der Zivilprozessordnung vom 28. April 1953 wird durch
+einen zweiten Absatz wie folgt ergänzt:
+…
+Art. 4
+Der Staatsrat ist mit der Ausführung dieses Gesetzes beauftragt, dessen
+Inkrafttreten er festsetzt. 1)
+1) Promulgierung durch Beschluss vom 19.3.1965.
+
+2
