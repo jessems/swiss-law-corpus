@@ -4,8 +4,8 @@ sr: "916.151.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/52"
 title: "Ordonnance de l'OFAG du 7 décembre 1998 sur le catalogue des variétés de céréales, de pommes de terre, de plantes fourragères, de plantes oléagineuses et à fibres ainsi que de betteraves (Ordonnance sur le catalogue des variétés)"
 lang: "fr"
-version: "2001-07-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/52/20010715/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-52-20010715-fr-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/52/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-52-20020101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ sur le catalogue des variétés de céréales, de pommes de terre,
 de plantes fourragères, de plantes oléagineuses et à fibres
 ainsi que de betteraves1
 (Ordonnance sur le catalogue des variétés)
-du 7 décembre 1998 (Etat le 24 juillet 2001)
+du 7 décembre 1998 (Etat le 15 janvier 2002)
 
 L’Office fédéral de l’agriculture,
 vu l’art. 4, al. 3, de l’ordonnance du 7 décembre 1998 sur les semences2,
@@ -1110,7 +1110,7 @@ KWS, Einbeck, D
 KWS, Einbeck, D
 Pioneer Overseas, USA
 Verneuil Recherche,
-Verneuil-l'Etang, F
+Verneuil-l’Etang, F
 RAGT, Rodez, F
 SICA L.G. Services,
 Riom, F
@@ -1397,6 +1397,8 @@ Responsable de la sélection conservatrice
 
 Pommes de terre/Solanum tuberosum
 Variétés précoces :
+Agata
+2001
 Amandine
 1999
 Charlotte
@@ -1424,12 +1426,16 @@ Désirée
 1961
 Ditta
 1998
+Fontane
+2001
 Granola
 1982
 Matilda
 1991
 Miriam
 1998
+Naturella
+2001
 Nicola
 1981
 Ratte
@@ -1474,6 +1480,7 @@ Saturna
 
 6
 
+Agrico, NL
 Germicopa, F
 Unicopa et Sté L. Clause, F
 Ragis, D
@@ -1487,9 +1494,11 @@ ZPV B.V., NL
 K.L. de Vries, NL
 ZPC, NL
 Niederösterreichische Saatbaugeno., A
+Svalöf Weibull, NL
 Saka GbR, D
 Svalöf AB, S
 Nordkartoffel, D
+Bretagne Plants, F
 Saatzucht Soltau Bergen eG, D
 DSP, Delley, CH
 Uniplanta, D
@@ -1508,7 +1517,7 @@ Böhm KG, D
 Van Rijn, NL
 Agricol, NL
 
-Nouvelle teneur selon le ch. I de l’O de l’OFAG du 6 fév. 2001 (RO 2001 941).
+Nouvelle teneur selon le ch. I de l’O de l’OFAG du 10 déc. 2001 (RO 2002 75).
 
 9
 
@@ -2628,52 +2637,54 @@ Annexe 48
 (art. 4)
 
 Catalogue des variétés de plantes oléagineuses et à fibres
+Dénomination de la variété
+
 Enregistrement
 
-Teneur en THC (∆ 9-Tetrahydrocannabinol)
-en pour-cent
+Teneur en THC
+(∆ 9-Tetrahydrocannabinol)
 
+1. Chanvre / Cannabis sativa
 Beniko
+1999
 Fasamo
+1998
 Fédora 19
+1998
 Fédrina 74
+1999
 Félina 34
+1998
 Férimon 12
+1999
 Futura 77
+1998
 FxT
+1998
 HelvetiCA CH 03
+1998
 Kompolti
+1998
 Lovrin 110
+1999
 Uniko-B
+1998
 USO 31
-
-1999
-1998
-1998
-1999
-1998
-1999
-1998
-1998
-1998
-1998
-1999
-1998
 1999
 
-< 0,3
-< 0,3
-< 0,3
-< 0,3
-< 0,3
-< 0,3
-< 0,3
-< 0,3
-< 0,3
-< 0,3
-< 0,3
-< 0,3
-< 0,3
+< 0,3 %
+< 0,3 %
+< 0,3 %
+< 0,3.%
+< 0,3 %
+< 0,3 %
+< 0,3 %
+< 0,3 %
+< 0,3 %
+< 0,3 %
+< 0,3 %
+< 0,3 %
+< 0,3 %
 
 Dénomination de la variété
 
@@ -2681,71 +2692,67 @@ Enregistrement
 
 Responsable de la sélection conservatrice
 
-2000
-2000
-2000
-2000
-2000
-2000
-2000
-2000
-2000
-2000
-2000
-2000
-2000
-2000
-2000
-2000
-2000
-2000
-
-DSP, CH
-DSP, CH
-DSP, CH
-DSP, CH
-DSP, CH
-DSP, CH
-DSP, CH
-DSP, CH
-Rustica, F
-CFIAHPD, CAN
-DSP, CH
-DSP, CH
-DSP, CH
-Rustica, F
-Asgrow I, USA
-Rustica, F
-DSP, CH
-DSP, CH
-
-Dénomination de la variété
-
-1. Chanvre/Cannabis sativa
-
-2. Soja/Glycine max.
+2. Soja / Glycine max.
+Amphor
 Batida
 Ceresia
 CH21415
-CH21432
 CH21507
 CH21509
 CH21511
 CH21539
 Essor
+Estel
 Maple Arrow
 OAC Erin
 Paradis
 Poya
 Pronto
 Quito
-RPS702
 Sierra
 Silvia
 
+2000
+2000
+2000
+2000
+2000
+2000
+2000
+2000
+2000
+2000
+2000
+2000
+2000
+2000
+2000
+2000
+2000
+2000
+
+Rustica, F
+DSP, CH
+DSP, CH
+DSP, CH
+DSP, CH
+DSP, CH
+DSP, CH
+DSP, CH
+Rustica, F
+DSP, CH
+CFIAHPD, CAN
+DSP, CH
+DSP, CH
+DSP, CH
+Rustica, F
+Asgrow I, USA
+DSP, CH
+DSP, CH
+
 8
 
-Nouvelle teneur selon le ch. I de l’O de l’OFAG du 6 fév. 2001 (RO 2001 941).
+Nouvelle teneur selon le ch. I de l’O de l’OFAG du 10 déc. 2001 (RO 2002 75).
 
 19
 
@@ -2757,22 +2764,21 @@ Agriculture
 
 Enregistrement
 
-Responsable de la sélection conservatrice
-
-3. Colza/Brassica napus L. (partim)
+3. Colza / Brassica napus L. (partim)
 Constant
+2001
 Elan
+2001
 Elektra
+2001
 Jockey
-Orlando
-WRG 175
-
-2001
-2001
-2001
 2000
+Orlando
 2001
+WRG 175
 2001
+
+Responsable de la sélection conservatrice
 
 Dekalb, F
 NPZ, D
@@ -2781,14 +2787,12 @@ CPB Twyford, GB
 Raps Gbr, D
 DSV, D
 
-4. Navette/Brassica rapa L. var. silvestris (Lam.) Briggs
+4. Navette / Brassica rapa L. var. silvestris (Lam.) Briggs
 Saturna
+2000
+Freudenberger, D
 
 20
-
-2000
-
-Freudenberger, D
 
 916.151.6
 
@@ -2805,19 +2809,22 @@ Enregistrement
 Responsable de la sélection conservatrice
 
 Betterave sucrière/Beta vulgaris L.
+Belinda
 Rayo
 Risana
 
 9
 
+2001
 2000
 2000
 
+KWS, Einbeck, D
 Strube-Dieckmann, D
 Hilleshög, S
 
-Introduite par le ch. II de l’O de l’OFAG du 18 fév. 2000 (RO 2000 626). Nouvelle
-teteneur selon le ch. I de l’O de l’OFAG du 6 fév. 2001 (RO 2001 941).
+Introduite par le ch. II de l’O de l’OFAG du 18 fév. 2000 (RO 2000 626). Nouvelle teneur
+selon le ch. I de l’O de l’OFAG du 10 déc. 2001 (RO 2002 75).
 
 21
 

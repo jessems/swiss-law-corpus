@@ -4,8 +4,8 @@ sr: "916.151.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/52"
 title: "Ordinanza dell'UFAG del 7 dicembre 1998 concernente il catalogo delle varietà di cereali, patate, piante foraggere, piante oleaginose e da fibra nonché di barbabietole (Ordinanza sul catalogo delle varietà)"
 lang: "it"
-version: "2001-07-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/52/20010715/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-52-20010715-it-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/52/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-52-20020101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e da fibra nonché di barbabietole1
 916.151.6
 
 (Ordinanza sul catalogo delle varietà)
-del 7 dicembre 1998 (Stato 24 luglio 2001)
+del 7 dicembre 1998 (Stato 15 gennaio 2002)
 
 L’Ufficio federale dell’agricoltura,
 visto l’articolo 4 capoverso 3 dell’ordinanza del 7 dicembre 19982 sulle sementi,
@@ -1278,23 +1278,20 @@ per la conservazione delle varietà
 
 Patate / Solanum tuberosum
 Varietà precoci:
+Agata
+2001
 Amandine
 1999
 Charlotte
-Christa
-Iroise
-Ostara
-Sirtema
-
-varietà per l’orto
-familiare
-
 1984
+Christa
 1978
+Iroise
 1994
+Ostara
 1964
+Sirtema
 1952
-
 Varietà semiprecoci:
 Agria
 1988
@@ -1310,38 +1307,56 @@ Désirée
 1961
 Ditta
 1998
+Fontane
 Granola
-1982
 Matilda
-1991
 Miriam
-1998
+Naturella
 Nicola
-1981
 Ratte
-1997
 Sempra
 Stella
-
-2000
-1977
-
 Urgenta
 Victoria
 
+2001
+1982
+1991
+1998
+2001
+1981
+1997
+2000
+1977
 1951
 2000
 
+Agrico, NL
+varietà per l’orto familiare Germicopa, F
 Unicopa et Sté L. Clause, F
 Ragis, D
 Féd. des syndicats bretons, F
 H. Offereins, NL
 J.C. Dorst, NL
-
-varietà per l’orto
-familiare
-varietà per l’orto
-familiare
+Böhm KG, D
+Svalöf AB, S
+Uniplanta, D
+ZPV B.V., NL
+K.L. de Vries, NL
+ZPC, NL
+Niederösterreichische Saatbaugeno.,
+A
+Svalöf Weibull, NL
+Saka GbR, D
+Svalöf AB, S
+Nordkartoffel, D
+Bretagne Plants, F
+Saatzucht Soltau Bergen eG, D
+varietà per l’orto familiare DSP, Delley, CH
+Uniplanta, D
+varietà per l’orto familiare H. Demesmay, F
+J.C. Dorst, NL
+ZPC, NL
 
 Varietà da semitardive a tardive:
 Eba
@@ -1371,24 +1386,6 @@ Saturna
 
 10
 
-Germicopa, F
-
-Böhm KG, D
-Svalöf AB, S
-Uniplanta, D
-ZPV B.V., NL
-K.L. de Vries, NL
-ZPC, NL
-Niederösterreichische Saatbaugeno., A
-Saka GbR, D
-Svalöf AB, S
-Nordkartoffel, D
-Saatzucht Soltau Bergen eG, D
-DSP, Delley, CH
-Uniplanta, D
-H. Demesmay, F
-J.C. Dorst, NL
-ZPC, NL
 Agrico, NL
 Ragis, D
 Agrico, NL
@@ -1401,7 +1398,7 @@ Böhm KG, D
 Van Rijn, NL
 Agricol, NL
 
-Nuovo testo giusta il n. I dell’O dell’UFAG del 6 feb. 2001 (RU 2001 941).
+Nuovo testo giusta il n. I dell’O dell’UFAG del 10 dic. 2001 (RU 2002 75).
 
 916.151.6
 
@@ -2575,23 +2572,24 @@ Responsabile della selezione per la
 conservazione delle varietà
 
 2. Soia / Glycine max.
+Amphor
 Batida
 Ceresia
 CH21415
-CH21432
 CH21507
 CH21509
 CH21511
 CH21539
 Essor
+Estel
 Maple Arrow
 OAC Erin
 Paradis
 Poya
 Pronto
 Quito
-RPS702
 Sierra
+Silvia
 
 2000
 2000
@@ -2610,8 +2608,9 @@ Sierra
 2000
 2000
 2000
+2000
 
-DSP, CH
+Rustica, F
 DSP, CH
 DSP, CH
 DSP, CH
@@ -2620,20 +2619,21 @@ DSP, CH
 DSP, CH
 DSP, CH
 Rustica, F
+DSP, CH
 CFIAHPD, CAN
 DSP, CH
 DSP, CH
 DSP, CH
 Rustica, F
 Asgrow I, USA
-Rustica, F
+DSP, CH
 DSP, CH
 
 8
 
 20
 
-Nuovo testo giusta il n. I dell’O dell’UFAG del 6 feb. 2001 (RU 2001 941).
+Nuovo testo giusta il n. I dell’O dell’UFAG del 10 dic. 2001 (RU 2002 75).
 
 916.151.6
 
@@ -2642,15 +2642,6 @@ O dell'UFAG sul catalogo delle varietà
 Designazione delle varietà
 
 Ammissione
-
-Responsabile della selezione per la
-conservazione delle varietà
-
-Silvia
-
-2000
-
-DSP, CH
 
 3. Colza / Brassica napus L. (partim)
 Constant
@@ -2665,6 +2656,9 @@ Orlando
 2001
 WRG 175
 2001
+
+Responsabile della selezione per la
+conservazione delle varietà
 
 Dekalb, F
 NPZ, D
@@ -2696,6 +2690,7 @@ Responsabile della selezione per la
 conservazione delle varietà
 
 Barbabietole da zucchero / Beta vulgaris L.
+Belinda
 Rayo
 Risana
 
@@ -2703,11 +2698,13 @@ Risana
 
 22
 
+2001
 2000
 2000
 
+KWS, Einbeck, D
 Strube-Dieckmann, D
 Hilleshög, S
 
 Introdotto dal n. II dell’O dell’UFAG del 18 feb. 2000 (RU 2000 626). Nuovo testo giusta
-il n. I dell’O dell’UFAG del 6 feb. 2001 (RU 2001 941).
+il n. I dell’O dell’UFAG del 10 dic. 2001 (RU 2002 75).
