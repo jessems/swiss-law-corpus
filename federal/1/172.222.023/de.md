@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/58"
 title: "Verordnung vom 18. Dezember 2002 über den Unterstützungsfonds für das Bundespersonal (VUFB)"
 short: "VUFB"
 lang: "de"
-version: "2003-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/58/20030601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-58-20030601-de-pdf-a.pdf"
+version: "2003-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/58/20031101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-58-20031101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über den Unterstützungsfonds für das Bundespersonal
 (VUFB)
-vom 18. Dezember 2002 (Stand am 18. Februar 2003)
+vom 18. Dezember 2002 (Stand am 14. Oktober 2003)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 4 Absatz 5 des Bundesgesetzes vom 23. Juni 20001
@@ -63,8 +63,6 @@ SR 172.220.1
 SR 611.0
 4
 SR 172.010.1
-5
-SR 171.11
 
 1
 
@@ -72,15 +70,12 @@ SR 171.11
 
 Bundespersonal
 
-c.
-
-eidgenössische Schieds- und Rekurskommissionen nach den Artikeln 71a–
-71c des Bundesgesetzes vom 20. Dezember 19686 über das Verwaltungsverfahren;
-
+c.6 des Bundesstrafgerichts nach dem Strafgerichtsgesetz vom 4. Oktober 20027
+sowie der eidgenössische Schieds- und Rekurskommissionen nach den Artikeln 71a–71c des Bundesgesetzes vom 20. Dezember 19688 über das Verwaltungsverfahren;
 d.
 
 Bundesgericht nach dem Bundesrechtspflegegesetz vom 16. Dezember
-19437;
+19439;
 
 e.
 
@@ -96,10 +91,10 @@ Leistungsvoraussetzungen und Leistungen
 Unterstützungsfonds kann den Destinatären und Destinatärinnen subsidiär
 finanzielle Hilfe leisten, wenn sie keine gesetzlichen oder vertraglichen Leistungen
 in Anspruch nehmen können oder diese nicht ausreichen.
-2 Leistungen werden nur an Destinatäre
 
-oder Destinatärinnen mit Kooperationsbereitschaft und nur nach vorausgehender professioneller Beratung ausgerichtet.
+2 Leistungen
 
+werden nur an Destinatäre oder Destinatärinnen mit Kooperationsbereitschaft und nur nach vorausgehender professioneller Beratung ausgerichtet.
 3 Die Leistungen bestehen aus:
 
 a.
@@ -120,7 +115,33 @@ zweckgebundenen Darlehen und Beiträgen an Hilfswerke des Bundespersonals, ausge
 
 4 Es besteht kein Rechtsanspruch auf Leistungen des Unterstützungsfonds.
 
+5
+
+6
+7
+8
+9
+
+2
+
+[AS 1962 773, 1966 1325, 1970 1253, 1972 241 1486, 1974 1051 Ziff. I, II 1, 1978 688
+Art. 88 Ziff. 2, 1979 114 Art. 66 679 1318, 1984 768, 1985 452, 1986 1712, 1987 600
+Art. 16 Ziff. 3, 1989 257 260, 1990 1530 1642, 1991 857 Anhang Ziff. I, 1992 641 2344,
+1994 360 2147, 1995 4840, 1996 1725 Anhang Ziff. I 2868, 1997 753 Ziff. II 760 Art. 1
+2022 Anhang Ziff. 4, 1998 646 Ziff. I, II, 1418 2847 Anhang Ziff. 8, 1999 468,
+2000 273 2093, 2001 114 Ziff. I 1, 2002 3371 Anhang Ziff. 1, 2003 2119. AS 2003 3543
+Anhang Ziff. I 3]. Heute: das Parlamentsgesetz vom 13. Dez. 2002 (SR 171.10).
+Fassung gemäss Anhang Ziff. 5 der V vom 26. Sept. 2003 über die Arbeitsverhältnisse
+des Personals, in Kraft seit 1. Nov. 2003 (SR 172.220.117).
+SR 173.71
+SR 172.021
+SR 173.110
+
+Unterstützungsfonds
+
 Art. 5
+
+172.222.023
 
 Grundsätze
 
@@ -149,18 +170,6 @@ Hilfswerke des Bundespersonals finanzielle Mittel nach Artikel 4
 Absatz 3 Buchstabe c, so sind sie verpflichtet, die Grundsätze nach Absatz 1 und
 Artikel 4 Absatz 2 sinngemäss einzuhalten.
 
-6
-7
-
-2
-
-SR 172.021
-SR 173.110
-
-Unterstützungsfonds
-
-172.222.023
-
 3. Abschnitt: Finanzielle Mittel und Verwaltung
 Art. 6
 
@@ -187,7 +196,7 @@ Zinserträge und Kapitalgewinne aus der Anlage seines Vermögens;
 
 e.
 
-Bussen nach Artikel 99 Absatz 3 Buchstabe b der Bundespersonalverordnung vom 3. Juli 20018;
+Bussen nach Artikel 99 Absatz 3 Buchstabe b der Bundespersonalverordnung vom 3. Juli 200110;
 
 f.
 
@@ -196,18 +205,33 @@ Erlöse aus dem Verkauf von Fundgegenständen.
 2 Soweit die Mittel nach Absatz 1 für die Erbringung von unverzichtbaren Leistun-
 
 gen nach Artikel 4 Absatz 3 Buchstaben a und b nicht ausreichen, stellt das EPA in
-seinem Voranschlag auf Antrag des Fondsrates (Art. 10 ff.) jährlich einen Kredit
-ein, welcher dem Unterstützungsfonds zur Verfügung gestellt wird.
+seinem Voranschlag auf Antrag des Fondsrates (Art. 10 ff.) jährlich einen Kredit ein,
+welcher dem Unterstützungsfonds zur Verfügung gestellt wird.
 Art. 7
 
 Vermögensverwaltung
 
 1 Das Vermögen des Unterstützungsfonds nach Artikel 6 wird von der Eidgenössi-
 
-schen Finanzverwaltung separat verwaltet (Art. 35 Abs. 1 FHG9).
+schen Finanzverwaltung separat verwaltet (Art. 35 Abs. 1 FHG11).
 2 Die Verzinsung des Vermögens des Unterstützungsfonds richtet sich nach Arti-
 
-kel 46 Absatz 2 der Finanzhaushaltverordnung vom 11. Juni 199010.
+kel 46 Absatz 2 der Finanzhaushaltverordnung vom 11. Juni 199012.
+
+10
+11
+12
+
+SR 172.220.111.3
+SR 611.0
+SR 611.01
+
+3
+
+172.222.023
+
+Bundespersonal
+
 3 Die Kapitalgewinne, Zinserträge und die übrigen Erlöse werden dem Unterstüt-
 
 zungsfonds jährlich zur Verfügung gestellt.
@@ -223,11 +247,6 @@ Art. 9
 Organe
 
 Die Organe des Unterstützungsfonds sind:
-
-8
-9
-10
-
 a.
 
 der Fondsrat;
@@ -236,21 +255,14 @@ b.
 
 die Geschäftsstelle.
 
-SR 172.220.111.3
-SR 611.0
-SR 611.01
-
-3
-
-172.222.023
-
 Art. 10
-
-Bundespersonal
 
 Aufgaben und Zuständigkeiten des Fondsrats
 
 Der Fondsrat:
+
+4
+
 a.
 
 legt die Kriterien und das Verfahren zur Beurteilung und zum Entscheid von
@@ -270,8 +282,8 @@ erlässt eine Geschäftsordnung für sich und seine Ausschüsse;
 
 e.
 
-entscheidet endgültig über Gesuche nach Artikel 4 Absatz 3 Buchstabe a
-und b, die einen in der Geschäftsordnung festgelegten Betrag überschreiten,
+entscheidet endgültig über Gesuche nach Artikel 4 Absatz 3 Buchstabe a und
+b, die einen in der Geschäftsordnung festgelegten Betrag überschreiten,
 sowie über Gesuche nach Artikel 4 Absatz 3 Buchstabe c;
 
 f.
@@ -305,7 +317,11 @@ l.
 
 beantragt dem EPA den Kredit nach Artikel 6 Absatz 2.
 
+Unterstützungsfonds
+
 Art. 11
+
+172.222.023
 
 Zusammensetzung und Konstitution des Fondsrats
 
@@ -331,18 +347,15 @@ rates.
 schaft.
 3 Die Amtsdauer beträgt vier Jahre. Die Amtszeit ist auf zwölf Jahre beschränkt.
 
-4
-
-Unterstützungsfonds
-
 Art. 13
-
-172.222.023
 
 Zusammentreten, Beschlussfähigkeit
 
 1 Der Fondsrat tritt in der Regel zwei Mal jährlich zusammen.
-2 Der Fondsrat ist beschlussfähig, wenn mindestens je drei Vertreterinnen oder Vertreter der Arbeitgeberschaft und der Arbeitnehmerschaft anwesend sind. Die
+2 Der
+
+Fondsrat ist beschlussfähig, wenn mindestens je drei Vertreterinnen oder
+Vertreter der Arbeitgeberschaft und der Arbeitnehmerschaft anwesend sind. Die
 Beschlüsse werden mit einfachem Mehr gefasst. Bei Stimmengleichheit entscheidet
 der oder die Vorsitzende.
 3 Beschlüsse können auch auf dem Zirkularweg gefasst werden. Sie kommen zustande, wenn drei Viertel der Mitglieder einem Antrag zustimmen. Derartige Beschlüsse
@@ -370,7 +383,14 @@ führt das Sekretariat des Fondsrates.
 2 Die Geschäftsstelle des Unterstützungsfonds wird durch die Personal- und Sozial-
 
 beratung für die Bundesverwaltung (PSB) im EPA geführt.
+
+5
+
+172.222.023
+
 Art. 15
+
+Bundespersonal
 
 Beschwerdeverfahren
 
@@ -397,16 +417,12 @@ den Leitlinien des Unterstützungsfonds und dem Leistungsreglement entsprechen;
 
 b.
 
-kann Einsicht in alle erforderlichen Unterlagen nehmen und bei den Organen des Unterstützungsfonds mündliche und schriftliche Auskünfte einholen;
+kann Einsicht in alle erforderlichen Unterlagen nehmen und bei den Organen
+des Unterstützungsfonds mündliche und schriftliche Auskünfte einholen;
 
 c.
 
 berichtet dem Fondsrat und der Aufsichtsbehörde jährlich über die Ergebnisse der Überprüfung nach Buchstabe a.
-5
-
-172.222.023
-
-Bundespersonal
 
 6. Abschnitt: Aufsichtsbehörde des Unterstützungsfonds
 Art. 18
