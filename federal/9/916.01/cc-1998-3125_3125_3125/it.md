@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Ordinanza del 7 dicembre 1998 concernente l'importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr)"
 short: "OIAgr"
 lang: "it"
-version: "2000-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20000801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20000801-it-pdf-a.pdf"
+version: "2000-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20000901/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20000901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’importazione di prodotti agricoli
 916.01
 
 (Ordinanza sulle importazioni agricole, OIAgr)
-del 7 dicembre 1998 (Stato 15 agosto 2000)
+del 7 dicembre 1998 (Stato 19 settembre 2000)
 
 Il Consiglio federale svizzero,
 visti gli articoli 20 capoversi 1-3, 21 capoversi 2 e 5, 24 capoverso 1, 177 e 185
@@ -547,8 +547,8 @@ che divergono dalla tariffa generale
 10
 
 Nuovo testo giusta il n. II dell'O del 17 nov. 1999, in vigore dal 1° gen. 2000 (RU 1999
-3628). Aggiornato giusta il n. I dell'O del 13 dic. 1999 (RU 1999 3622)e il n. I dell'O
-dell'UFAG del 24 lug. 2000 (RU 2000 2032).
+3628). Aggiornato giusta il n. I dell'O del 13 dic. 1999 (RU 1999 3622) e il n. I dell'O
+dell'UFAG del 25 ago. 2000 (RU 2000 2234).
 
 Importazione di prodotti agricoli
 
@@ -2986,7 +2986,7 @@ generale
 
 Agricoltura
 
-13. Disciplinamenti del mercato cereali da semina, alimenti per animali
+13. Disciplinamenti del mercato: cereali da semina, alimenti per animali
 e semi oleosi
 Voce di
 tariffa
@@ -3042,7 +3042,6 @@ tariffa
 1106.2010
 1107.1091
 1107.2091
-1108.1210
 
 26
 
@@ -3087,10 +3086,10 @@ tariffa
 28.35 1008.9031
 28.00 1008.9071
 35.00 1102.1031
-17.00 1102.3021
+19.00 * 1102.3021
 33.00 1103.1111
 32.00 1103.1210
-30.00 * 1103.1410
+30.00 1103.1410
 36.00 1103.1991
 32.00 1103.2911
 36.00 1104.1110
@@ -3104,7 +3103,6 @@ tariffa
 28.00 1106.3010
 10.35 1107.1094
 10.35 1107.2094
-10.35 1108.1220
 
 Aliquota
 di dazio
@@ -3138,7 +3136,7 @@ tariffa
 26.00 1003.0080
 9.50 1004.0039
 49.00 1005.9010
-25.00 * 1005.9040
+25.00 1005.9040
 0.95 1006.2020
 3.35 1006.4020
 0.65 1008.1010
@@ -3147,7 +3145,7 @@ tariffa
 27.00 1008.9032
 0.85 1101.0012
 32.00 1102.2012
-17.00 1102.9012
+19.00 * 1102.9012
 4.85 1103.1112
 10.35 1103.1220
 4.85 1103.1420
@@ -3164,7 +3162,6 @@ tariffa
 22.00 1107.1011
 25.00 1107.2011
 27.00 1108.1110
-12.00 1108.1310
 
 Aliquota
 di dazio
@@ -3173,8 +3170,12 @@ di dazio
 Voce di
 tariffa
 
+Aliquota
+di dazio
+[1]
+
 0.00 0511.9911
-25.00 * 0712.9070
+25.00 0712.9070
 1.25 0713.1091
 2.20 0713.2013
 21.00 0713.3112
@@ -3198,25 +3199,25 @@ tariffa
 3.90 1004.0010
 43.40 1004.0040
 0.85 1005.9021
-2.50 * 1006.1010
+2.50 1006.1010
 11.00 1006.3010
-14.00 1007.0010
+16.00 * 1007.0010
 0.95 1008.1030
 11.00 1008.2040
 0.65 1008.9013
 2.70 1008.9041
 31.00 1101.0031
-28.00 * 1102.2021
+28.00 1102.2021
 30.00 1102.9021
 32.00 1103.1191
 26.00 1103.1310
-18.00 1103.1911
+20.00 * 1103.1911
 36.00 1103.2110
 36.00 1103.2991
 31.00 1104.1210
 32.00 1104.1991
 27.00 1104.2210
-30.00 * 1104.2911
+30.00 1104.2911
 13.00 1104.2991
 77.70 1104.3021
 27.50 1104.3091
@@ -3224,14 +3225,9 @@ tariffa
 1.85 1107.1013
 1.85 1107.2013
 10.35 1108.1120
-6.35 1108.1320
-
-Aliquota
-di dazio
-[1]
 
 0.00
-25.00 *
+25.00
 22.00
 0.35
 2.10
@@ -3254,7 +3250,7 @@ di dazio
 14.80
 51.00
 19.00
-11.25 *
+11.25
 0.95
 3.35
 0.95
@@ -3263,7 +3259,7 @@ di dazio
 65.00
 0.95
 29.00
-28.00 *
+28.00
 33.00
 38.00
 4.85
@@ -3281,7 +3277,6 @@ di dazio
 24.00
 26.00
 10.00
-0.00
 
 916.01
 
@@ -3290,6 +3285,7 @@ Importazione di prodotti agricoli
 Voce di
 tariffa
 
+1108.1210
 1108.1410
 1108.1991
 1201.0010
@@ -3344,8 +3340,6 @@ tariffa
 2102.2011
 2301.1019
 2302.2019
-2302.4022
-2303.1018
 
 Aliquota
 di dazio
@@ -3354,6 +3348,7 @@ di dazio
 Voce di
 tariffa
 
+10.35 1108.1220
 10.35 1108.1420
 10.35 1108.1992
 19.00 1201.0021
@@ -3388,11 +3383,11 @@ tariffa
 28.00 1212.1091
 20.00 1212.9991
 19.00 1214.9011
-21.00 1501.0013
-6.80 1502.0012
+16.00 * 1501.0013
+6.20 * 1502.0012
 10.00 1504.2010
 24.00 1506.0011
-7.00 * 1507.9011
+7.00 1507.9011
 40.00 1508.9091
 0.00 1511.1010
 0.00 1512.1911
@@ -3408,8 +3403,6 @@ tariffa
 0.00 2102.2021
 24.00 2301.2010
 22.00 2302.3021
-23.00 2302.5010
-12.00 2303.2010
 
 Aliquota
 di dazio
@@ -3418,6 +3411,7 @@ di dazio
 Voce di
 tariffa
 
+12.00 1108.1310
 8.00 1108.1911
 10.00 1108.2010
 1.75 1201.0023
@@ -3452,11 +3446,11 @@ tariffa
 2.00 1212.2010
 23.00 1213.0091
 15.00 1214.9019
-42.00 1501.0022
-14.00 1502.0019
+37.00 * 1501.0022
+10.00 * 1502.0019
 10.00 1504.3010
 0.00 1506.0012
-52.00 * 1507.9091
+52.00 1507.9091
 16.00 1509.1010
 6.00 1511.9011
 26.00 1512.1991
@@ -3472,8 +3466,6 @@ tariffa
 2.00 2103.3011
 0.00 2302.1010
 23.00 2302.3022
-23.00 2303.1011
-23.00 2303.3010
 
 Aliquota
 di dazio
@@ -3482,10 +3474,7 @@ di dazio
 Voce di
 tariffa
 
-Aliquota
-di dazio
-[1]
-
+6.35 1108.1320
 6.35 1108.1912
 10.35 1108.2020
 26.25 1201.0024
@@ -3520,11 +3509,11 @@ di dazio
 10.00 1212.9110
 0.00 1213.0099
 12.00 1404.9010
-21.00 1501.0023
-35.00 1503.0010
+16.00 * 1501.0023
+31.00 * 1503.0010
 10.00 1505.1010
 18.00 1506.0019
-28.00 * 1508.1010
+28.00 1508.1010
 0.00 1509.9010
 39.00 1511.9091
 2.00 1512.2110
@@ -3540,9 +3529,12 @@ di dazio
 23.00 2301.1011
 23.00 2302.2011
 23.00 2302.4021
-0.00 2303.1012
-31.00 2304.0010
 
+Aliquota
+di dazio
+[1]
+
+0.00
 10.00
 11.00
 20.55
@@ -3577,7 +3569,7 @@ di dazio
 16.00
 7.00
 11.00
-42.00
+37.00 *
 25.00
 3.00
 39.00
@@ -3597,16 +3589,32 @@ di dazio
 8.00
 21.00
 23.00
-25.00
-15.00
 
 27
 
 916.01
 
+Agricoltura
+
 Voce di
 tariffa
 
+Aliquota
+di dazio
+[1]
+
+Voce di
+tariffa
+
+Aliquota
+di dazio
+[1]
+
+Voce di
+tariffa
+
+2302.4022
+2303.1018
 2305.0010
 2306.4010
 2306.9010
@@ -3616,42 +3624,29 @@ tariffa
 3823.1210
 3824.9091
 
-Agricoltura
-
-Aliquota
-di dazio
-[1]
-
-Voce di
-tariffa
-
-Aliquota
-di dazio
-[1]
-
-Voce di
-tariffa
-
-Aliquota
-di dazio
-[1]
-
-Voce di
-tariffa
-
-Aliquota
-di dazio
-[1]
-
-15.00 2306.1010
-15.00 2306.5010
-6.00 2308.1010
-18.00 * 2308.9028
-188.00 2309.9082
-31.00 3506.9910
-22.00 3823.1910
+23.00
+12.00
+15.00
+15.00
+6.00
+18.00
+188.00
+31.00
+22.00
 34.00
 
+2302.5010
+2303.2010
+2306.1010
+2306.5010
+2308.1010
+2308.9028
+2309.9082
+3506.9910
+3823.1910
+
+23.00
+23.00
 5.00
 17.00
 19.00
@@ -3660,6 +3655,8 @@ di dazio
 31.00
 26.00
 
+2303.1011
+2303.3010
 2306.2010
 2306.6010
 2308.9011
@@ -3668,33 +3665,40 @@ di dazio
 3809.1010
 3824.1010
 
-17.00
-19.00
-2.00
-28.00
-28.00
-37.00
-34.00
+[1] Le nuove aliquote di dazio sono contrassegnate con «*»
 
-2306.3010
-2306.7010
-2308.9021
-2309.9041
-3505.1010
-3823.1110
-3824.9021
+28
 
+Aliquota
+di dazio
+[1]
+
+Voce di
+tariffa
+
+0.00 2303.1012
+31.00 2304.0010
+17.00 2306.3010
+19.00 2306.7010
+11.00 * 2308.9021
+28.00 2309.9041
+28.00 3505.1010
+37.00 3823.1110
+34.00 3824.9021
+
+Aliquota
+di dazio
+[1]
+
+25.00
+15.00
 17.00
 20.00
 16.00
 0.00
-6.00
+2.00 *
 22.00
 32.00
-
-[1] Le nuove aliquote di dazio sono contrassegnate con «*»
-
-28
 
 Importazione di prodotti agricoli
 
@@ -6026,9 +6030,10 @@ doganale
 
 48
 
-Aggiornato giusta il n. II dell’O del 17 nov. 1999 (RU 1999 3628), il n. I dell’O del DFE
-del 14 feb. 2000 (RU 2000 620), il n. I dell’O del 31 mag. 2000 (RU 2000 1488) e il n. I
-dell’O dell’UFAG del 6 lug. 2000 (RU 2000 1885).
+Aggiornato giusta l’O dell’UFAG del 30 marzo 1999 concernente l’importazione di burro
+(RS 916.357.1), il n. II dell'O del 17 nov. 1999 (RU 1999 3628), il n. I dell'O del DFE del
+14 feb. 2000 (RU 2000 620), il n. I dell'O del 31 mag. 2000 (RU 2000 1488) e il n. I
+dell'O dell'UFAG del 6 lug. 2000 (RU 2000 1885).
 
 916.01
 
@@ -6173,8 +6178,7 @@ Carne halal di animali della specie bovina
 
 50
 
-Contingent
-e
+Contingente
 doganale
 (tonnellate
 )
@@ -6274,8 +6278,7 @@ Altri:
 0205.
 0206.
 
-Contingent
-e
+Contingente
 doganale
 (tonnellate
 )
@@ -6393,8 +6396,7 @@ Di cui il rimanente:
 0202.
 0206.
 
-Contingent
-e
+Contingente
 doganale
 (tonnellate
 )
@@ -6518,8 +6520,7 @@ di pollame
 di maiale, inclusi pâté, granulato di carne
 e maiali da macello (zone franche)
 
-Contingent
-e
+Contingente
 doganale
 (tonnellate
 )
@@ -6611,8 +6612,7 @@ tariffa
 
 54
 
-Contingent
-e
+Contingente
 doganale
 (tonnellate
 )
@@ -6699,6 +6699,15 @@ Latticini diversi
 9091
 9081
 2010
+1011
+1091
+1011
+1091
+9010
+
+1100
+
+07.42
 
 Burro
 fresco, non salato
@@ -6708,28 +6717,18 @@ Altro
 Aumento temporaneo del contingente doganale 0405.
 per il 2000
 0405.
+altre materie grasse del latte
+0405.
 
-1011
-1091
-1011
-1091
-
-1100
-
-07.42
 07.5
 
-altre materie grasse del latte
 "Contingente Fontal"
 
-0405.
 0406.
 
-9010
 9051
 9059
 
-10
 2624
 [7]
 
@@ -6781,6 +6780,7 @@ Altri latticini
 [4]
 
 2000
+10
 
 55
 
@@ -6944,8 +6944,7 @@ Fiori recisi
 
 58
 
-Contingent
-e
+Contingente
 doganale
 (tonnellate
 )
