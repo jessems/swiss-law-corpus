@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972"
 title: "Ordonnance du 12 novembre 1997 sur la taxe d'incitation sur les composés organiques volatils (OCOV)"
 short: "OCOV"
 lang: "fr"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2972_2972_2972-20020101-fr-pdf-a.pdf"
+version: "2002-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972/20021201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2972_2972_2972-20021201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur la taxe d’incitation sur les composés organiques volatils
 (OCOV)
-du 12 novembre 1997 (Etat le 27 novembre 2001)
+du 12 novembre 1997 (Etat le 8 octobre 2002)
 
 Le Conseil fédéral suisse,
 vu les art. 35a et 35c de la loi fédérale du 7 octobre 19831 sur la protection
@@ -106,7 +106,10 @@ Contrôles
 
 ment préalable, en particulier auprès des assujettis à la taxe et des personnes tenues
 d’établir un bilan de COV ou qui soumettent une demande de remboursement.
-2 Tous les renseignements et documents nécessaires à l’exécution de la présente ordonnance doivent être fournis aux autorités d’exécution lorsqu’elles en font la demande.
+2 Tous les renseignements et documents nécessaires à l’exécution de la présente
+
+ordonnance doivent être fournis aux autorités d’exécution lorsqu’elles en font la
+demande.
 
 Section 33
 
@@ -186,8 +189,8 @@ b.
 
 jusqu’au 31 décembre 2008 si, grâce aux mesures prises, la quantité annuelle
 des émissions de COV provenant de ces installations est inférieure d’au
-moins 50 % à la quantité maximale d’émissions admise pour un même volume de production en vertu de la limitation préventive des émissions prévue
-aux art. 3 et 4 OPair.
+moins 50 % à la quantité maximale d’émissions admise pour un même
+volume de production en vertu de la limitation préventive des émissions prévue aux art. 3 et 4 OPair.
 
 2 Les COV ne sont exonérés de la taxe que si les émissions sont captées et évacuées
 conformément à l’art. 6 OPair.
@@ -241,9 +244,9 @@ les émissions restantes.
 4 Le bilan de COV doit être établi sur un formulaire officiel. La Direction générale
 
 des douanes est habilitée à accepter d’autres formes.
-5 Si les frais liés à l’établissement des bilans de COV sont disproportionnés, la Di-
+5 Si les frais liés à l’établissement des bilans de COV sont disproportionnés, la
 
-rection générale des douanes peut accorder des exceptions aux al. 1 et 2.
+Direction générale des douanes peut accorder des exceptions aux al. 1 et 2.
 
 Section 5
 
@@ -276,8 +279,8 @@ Déclaration de taxe
 
 1 Les producteurs qui mettent dans le commerce ou utilisent eux-mêmes des COV,
 
-ainsi que les personnes qui pratiquent le commerce de gros de COV et qui sont autorisées à acquérir des COV temporairement non soumis à la taxe (art. 21, al. 2) doivent remettre une déclaration de taxe à la Direction générale des douanes jusqu’au
-15 du mois suivant le jour où naît la créance fiscale.6
+ainsi que les personnes qui pratiquent le commerce de gros de COV et qui sont autorisées à acquérir des COV temporairement non soumis à la taxe (art. 21, al. 2)
+doivent remettre une déclaration de taxe à la Direction générale des douanes jusqu’au 15 du mois suivant le jour où naît la créance fiscale.6
 2 Les personnes qui sont astreintes à s’acquitter ultérieurement de la taxe selon
 
 l’art. 22, al. 2, doivent remettre une déclaration de taxe à l’autorité cantonale compétente dans les six mois qui suivent la clôture de l’exercice.
@@ -436,19 +439,21 @@ Autorisation
 
 1 La Direction générale des douanes peut autoriser des personnes à acquérir des
 
-COV temporairement non soumis à la taxe si celles-ci s’engagent:
+COV temporairement non soumis à la taxe si celles-ci s’engagent, pour au moins
+50 t de COV par an au total:
 a.
 
-à utiliser ou traiter d’une façon telle qu’ils ne puissent pénétrer dans l’environnement; ou
+à les utiliser ou à les traiter d’une façon telle qu’ils ne puissent pénétrer dans
+l’environnement; ou
 
 b.
 
-à exporter,
+à les exporter.10
 
-au total 200 t de COV au moins par an.
-1a Elle peut aussi accorder cette autorisation à des personnes utilisant pour l'essentiel
+1a Elle
 
-uniquement:
+peut aussi accorder cette autorisation à des personnes utilisant pour
+l’essentiel uniquement:
 a.
 
 du styrène, lorsqu’elles attestent qu’elles utilisent au moins une tonne de
@@ -459,14 +464,10 @@ b.
 une autre substance selon l’annexe 1 de la présente ordonnance, lorsqu’elles
 attestent qu’elles utilisent au moins une tonne de cette substance par an et
 que celle-ci ne peut pénétrer dans l’environnement à la suite de la transformation chimique due aux procédés d’utilisation qu’à raison de 2 % au plus
-en moyenne.10
-
+en moyenne.11
 2 L’autorisation peut aussi être accordée aux personnes qui pratiquent le commerce
-de gros de COV et qui attestent qu’elles possèdent un stock moyen d’au moins 200 t
-de COV.
-3 La déclaration d’engagement ou l’attestation doit être déposée auprès de la Direc-
-
-tion générale des douanes.
+de gros de COV et qui attestent qu’elles possèdent un stock moyen d’au moins 50 t
+de COV.12
 Art. 22
 
 Décompte
@@ -483,16 +484,21 @@ doit acquitter la taxe, majorée d’un intérêt moratoire, sur tous les COV qu
 été temporairement exonérés.
 4 Les documents relatifs à la procédure d’acquisition de COV temporairement non
 soumis à la taxe doivent être conservés durant les cinq ans qui suivent la remise du
-bilan de COV.11
-
+bilan de COV.13
 8
 9
 10
 11
+12
+13
 
 Nouvelle teneur selon le ch. I de l’O du 14 déc. 1998 (RO 1999 604).
 Nouvelle teneur selon le ch. I de l’O du 14 déc. 1998 (RO 1999 604).
+Nouvelle teneur selon le ch. I de l’O du 26 juin 2002, en vigueur depuis le 1er déc. 2002
+(RO 2002 3117).
 Introduit par le ch. I de l’O du 4 déc. 2000 (RO 2000 3049).
+Nouvelle teneur selon le ch. I de l’O du 26 juin 2002, en vigueur depuis le 1er déc. 2002
+(RO 2002 3117).
 Nouvelle teneur selon le ch. I de l’O du 14 déc. 1998 (RO 1999 604).
 
 7
@@ -505,19 +511,28 @@ Protection de l’équilibre écologique
 
 Répartition du produit de la taxe
 
-Art. 23
+Art. 2314
 1 Les assureurs pratiquant l’assurance-maladie obligatoire selon la loi fédérale du
 
-18 mars 1994 sur l’assurance-maladie12 redistribuent le produit de la taxe à la population sur mandat et sous surveillance de l’office. Ils sont indemnisés pour cette
-tâche. La répartition du produit annuel correspondant aux recettes au 31 décembre,
-intérêts compris, a lieu l’année suivante; elle a lieu la première fois en l’an 2002.13
-2 Les assureurs versent à chaque destinataire le montant qui lui revient au plus tard
+18 mars 1994 sur l’assurance-maladie (LAMal)15 redistribuent le produit de la taxe à
+la population sur mandat et sous surveillance de l’office. Le produit de la taxe est
+redistribué chaque année comme produit annuel correspondant aux recettes au
+31 décembre, intérêts compris. La redistribution a lieu deux ans après (année de
+redistribution). Pour les années 2000 et 2001, elle a lieu en 2003.
+2 Les assureurs redistribuent le produit annuel en le déduisant de la prime des assurés. Ils en informent les assurés en même temps qu’ils leur communiquent le montant de la nouvelle prime pour l’année de redistribution. Ils redistribuent le produit
+annuel de manière égale entre toutes les personnes qui, le 1er janvier de l’année de
+redistribution:
+a.
 
-le 31 décembre de l’année du versement et l’informent de la somme créditée. Le
-produit de la taxe est réparti également entre toutes les personnes soumises à l’obligation de s’assurer contre la maladie qui étaient domiciliées en Suisse et assurées au
-1er janvier de l’année du versement.
-3 Les assureurs informent l’office du nombre de destinataires jusqu’au 30 mars de
-l’année du versement.
+sont tenues de s’assurer conformément à la LAMal, et
+
+b. sont domiciliées ou résident habituellement en Suisse.
+3 Les assureurs informent l’Office fédéral des assurances sociales du nombre de personnes remplissant les conditions fixées à l’al. 2, avant le 20 mars de l’année de
+redistribution.
+4 Le produit de la taxe est versé aux assureurs de manière proportionnelle, avant le
+30 avril de l’année de redistribution. Les assureurs sont indemnisés pour leurs
+dépenses par les intérêts dont ils bénéficient du fait du versement anticipé de leur
+part du produit de la taxe.
 
 Section 9
 
@@ -535,28 +550,29 @@ Art. 25
 Entrée en vigueur et première perception de la taxe d’incitation
 
 1 La présente ordonnance entre en vigueur le 1er janvier 1998.
-2 La taxe d’incitation est perçue pour la première fois le 1er janvier 2000.14
+2 La taxe d’incitation est perçue pour la première fois le 1er janvier 2000.16
 
-12
-13
 14
+15
+16
 
 8
 
+Nouvelle teneur selon le ch. I de l’O du 26 juin 2002, en vigueur depuis le 1er déc. 2002
+(RO 2002 3117).
 RS 832.10
-Nouvelle teneur de la phrase selon le ch. I de l’O du 14 déc. 1998 (RO 1999 604).
 Nouvelle teneur selon le ch. I de l’O du 14 déc. 1998 (RO 1999 604).
 
 Taxe d’incitation sur les composés organiques volatils
 
 814.018
 
-Annexe 115
+Annexe 117
 (art. 2, let. a)
 
 Liste positive des substances (composés organiques volatils
 [COV], soumis à la taxe)
-No du tarif16
+No du tarif18
 
 COV
 
@@ -657,10 +673,9 @@ ex 2902.9099 + ex 3805.9000
 
 ex 2909.1999
 ex 2909.1999
+17
 
-15
-
-16
+18
 
 No-CAS
 
@@ -675,7 +690,7 @@ RS 632.10 annexe
 
 Protection de l’équilibre écologique
 
-No du tarif
+No du tarif18
 
 COV
 
@@ -809,7 +824,7 @@ No-CAS
 
 Taxe d’incitation sur les composés organiques volatils
 
-No du tarif
+No du tarif18
 
 2711.1390 + ex 2901.1019
 ex 2933.7900
@@ -905,11 +920,10 @@ fractions dont le point d’ébullition ne dépasse pas 240°C
 
 Protection de l’équilibre écologique
 
-Annexe 217
+Annexe 219
 (art. 2, let. b)
 
-Liste positive des produits (mélanges et objets importés
-contenant des COV soumis à la taxe)
+Liste positive des produits (mélanges et objets importés contenant des COV soumis à la taxe)
 No du tarif
 
 Produit(s)/Groupe(s) de produits
@@ -945,7 +959,9 @@ autres dérivés:
 – extrait de quebracho
 – extrait de mimosa
 – autres
-Produits tannants organiques synthétiques; produits tannants inorganiques; préparations tannantes, même contenant des produits tannants
+Produits tannants organiques synthétiques; produits tannants
+inorganiques; préparations tannantes, même contenant des produits
+tannants
 naturels; préparations enzymatiques pour le pré-tannage:
 – produits tannants organiques synthétiques
 – autres
@@ -972,6 +988,7 @@ ex 2208.
 20 00
 90 00
 3202.
+
 10 00
 90 00
 3203.
@@ -979,7 +996,7 @@ ex 2208.
 00 10
 00 90
 
-17
+19
 
 12
 
@@ -1062,7 +1079,8 @@ Laques colorantes; préparations visées à la Note 3 du présent Chapitre,
 à base de laques colorantes
 Autres matières colorantes; préparations visées à la Note 3 du présent
 Chapitre, autres que celles des nos 3203, 3204 ou 3205; produits
-inorganiques des types utilisés comme luminophores, même de constitution chimique définie:
+inorganiques des types utilisés comme luminophores, même de
+constitution chimique définie:
 – pigments et préparations à base de dioxyde de titane:
 – – contenant en poids 80 % ou plus de dioxyde de titane, calculé sur
 matière sèche
@@ -1223,8 +1241,9 @@ ex 3402.
 814.018
 
 Parfums et eaux de toilette
-Produits de beauté ou de maquillage préparés et préparations pour l’entretien ou les soins de la peau, autres que les médicaments, y compris les
-préparations antisolaires et les préparations pour bronzer; préparations
+Produits de beauté ou de maquillage préparés et préparations pour
+l’entretien ou les soins de la peau, autres que les médicaments, y compris
+les préparations antisolaires et les préparations pour bronzer; préparations
 pour manucures ou pédicures:
 – produits de maquillage pour les lèvres
 – produits de maquillage pour les yeux
@@ -1269,10 +1288,11 @@ enduits ou recouverts de savon ou de détergents:
 – produits et préparations organiques tensio-actifs destinés au lavage
 de la peau, sous forme de liquide ou de crème, conditionnés pour la
 vente au détail, même contenant du savon
-Agents de surface organiques (autres que les savons); préparations tensioactives, préparations pour lessives (y compris les préparations auxiliaires
-de lavage) et préparations de nettoyage, même contenant du savon, autres
-que celles du no 3401; à l’exception des lessives prêtes à l’emploi portant
-les numéros de tarif 3402.2000/9000.
+Agents de surface organiques (autres que les savons); préparations
+tensio-actives, préparations pour lessives (y compris les préparations
+auxiliaires de lavage) et préparations de nettoyage, même contenant du
+savon, autres que celles du no 3401; à l’exception des lessives prêtes à
+l’emploi portant les numéros de tarif 3402.2000/9000.
 
 15
 
@@ -1425,10 +1445,11 @@ bisulfite et autres paracymènes bruts; huile de pin contenant l’alphaterpiné
 – essences de térébenthine, de bois de pin ou de papeterie au sulfate
 – huile de pin
 – autres
-Insecticides, antirongeurs, fongicides, herbicides, inhibiteurs de germination et régulateurs de croissance pour plantes, désinfectants et produits
-similaires, présentés dans des formes ou emballages de vente au détail ou
-à l’état de préparations ou sous forme d’articles tels que rubans, mèches et
-bougies soufrés et papier tue-mouches:
+Insecticides, antirongeurs, fongicides, herbicides, inhibiteurs de
+germination et régulateurs de croissance pour plantes, désinfectants et
+produits similaires, présentés dans des formes ou emballages de vente au
+détail ou à l’état de préparations ou sous forme d’articles tels que rubans,
+mèches et bougies soufrés et papier tue-mouches:
 – insecticides:
 – – à base de soufre ou de composés cupriques
 – – autres
