@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/517_517_517"
 title: "Ordonnance du 29 février 1988 sur la chasse et la protection des mammifères et oiseaux sauvages (Ordonnance sur la chasse, OChP)"
 short: "OChP"
 lang: "fr"
-version: "2000-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/517_517_517/20000501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-517_517_517-20000501-fr-pdf-a.pdf"
+version: "2001-04-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/517_517_517/20010415/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-517_517_517-20010415-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ et oiseaux sauvages
 922.01
 
 (Ordonnance sur la chasse, OChP)
-du 29 février 1988 (Etat le 25 avril 2000)
+du 29 février 1988 (Etat le 10 avril 2001)
 
 Le Conseil fédéral suisse,
 vu l’article 24 de la loi du 20 juin 19861 sur la chasse (loi),
@@ -68,8 +68,8 @@ RO 1988 517
 1
 RS 922.0
 2
-[RO 1973 107. RO 1998 794 art. 44]. Voir actuellement la LF du 13 déc. 1996 (RS
-514.51).
+[RO 1973 107. RO 1998 794 art. 44]. Voir actuellement la LF du 13 déc. 1996
+(RS 514.51).
 
 1
 
@@ -168,9 +168,10 @@ Art. 4
 
 Régulation de populations d’espèces protégées
 
-1 Les cantons peuvent, avec l’autorisation de l’Office fédéral, prendre des mesures
+1 Les cantons peuvent, avec l’assentiment préalable de l’Office fédéral, prendre des
 
-temporaires visant la régulation de populations d’animaux protégés, lorsque des animaux d’une espèce déterminée:
+mesures temporaires visant la régulation de populations d’animaux protégés, lorsque
+des animaux d’une espèce déterminée:6
 a.
 
 Portent atteinte à leur habitat;
@@ -191,7 +192,7 @@ e.
 
 Répandent des épizooties.
 
-2 Dans leur demande, les cantons indiquent à l’Office fédéral
+2 Dans leur proposition, les cantons indiquent à l’Office fédéral7
 
 a.
 
@@ -226,13 +227,14 @@ trouvés morts ou ont été tués ou capturés en vertu d’une autorisation can
 2 Celui qui souhaite naturaliser des animaux protégés doit se faire enregistrer dans
 
 son canton.
-3 Celui qui souhaite naturaliser un animal des espèces suivantes doit le déclarer à
-
-l’administration de la chasse du canton de provenance de l’animal en question:
 5
+6
+7
 
 Introduit par le ch. I de l’O du 15 déc. 1997, en vigueur depuis le 1er avril 1998
 (RO 1998 708).
+Nouvelle teneur selon le ch. I de l'O du 28 mars 2001 (RO 2001 1005).
+Nouvelle teneur selon le ch. I de l'O du 28 mars 2001 (RO 2001 1005).
 
 3
 
@@ -240,6 +242,9 @@ Introduit par le ch. I de l’O du 15 déc. 1997, en vigueur depuis le 1er avril
 
 Chasse
 
+3 Celui qui souhaite naturaliser un animal des espèces suivantes doit le déclarer à
+
+l’administration de la chasse du canton de provenance de l’animal en question:
 a.
 
 Tous les mammifères protégés;
@@ -318,18 +323,15 @@ Commerce d’animaux protégés
 
 gées. Font exception les animaux qui sont nés en captivité et pour lesquels il existe
 une attestation d’élevage, ou qui portent une marque distinctive correspondante, ainsi que les bouquetins qui ont été capturés en vertu de l’article 4, 4e alinéa.
-2 Les dispositions de l’ordonnance du 19 août 19816 sur la conservation des espèces
-relatives à l’importation, au transit et à l’exportation restent réservées.
-
-6
 
 4
-
-RS 453
 
 922.01
 
 Ordonnance
+
+2 Les dispositions de l’ordonnance du 19 août 19818 sur la conservation des espèces
+relatives à l’importation, au transit et à l’exportation restent réservées.
 
 Art. 8
 
@@ -373,9 +375,9 @@ perdrix rouge
 
 tion des animaux énumérés au 1er alinéa et qui seraient retournés à l’état sauvage.
 3 Le Département peut, avec l’approbation des cantons concernés, autoriser le lâcher
+
 d’animaux qui faisaient autrefois partie de l’ensemble des espèces indigènes mais
 qu’on ne rencontre plus en Suisse. Pour ce faire, il faut qu’il soit prouvé
-
 a.
 
 Qu’il existe des biotopes de grandeur suffisante spécifiques à l’espèce;
@@ -395,6 +397,16 @@ appartenant à des espèces protégées qu’on rencontre déjà en Suisse et qu
 sont remplies.
 5 Celui qui veut lâcher des animaux doit les marquer et les annoncer (art. 13, 4e al.).
 
+8
+
+RS 453
+
+5
+
+922.01
+
+Chasse
+
 Chapitre 3: Dommages causés par la faune sauvage
 Art. 9
 
@@ -404,37 +416,43 @@ appartenant à des espèces protégées
 1 Des mesures individuelles de protection peuvent être prises contre les animaux ap-
 
 partenant aux espèces suivantes:
-5
-
-922.01
-
-Chasse
-
 le moineau friquet et le moineau domestique, l’étourneau, la grive litorne et le merle
 noir.
 2 Les cantons désignent les moyens et engins autorisés et déterminent qui peut prendre des mesures individuelles de protection, dans quelle région et à quel moment.
 
-Art. 10
+Art. 109
 
 Indemnisation et prévention des dégâts
 
-1 La Confédération verse aux cantons des indemnités s’élevant à 80 % des frais
+1 La
 
-d’indemnisation pour les dégâts causés par des lynx, des castors, des loutres, des aigles, des ours et des loups.7
-2 Les cantons déterminent le montant du dégât et sa cause.
+Confédération verse aux cantons les indemnités suivantes pour des dégâts
+causés par la faune sauvage:
+a.
+
+80 % des frais d’indemnisation pour les dégâts causés par des lynx, des ours
+et des loups;
+
+b.
+
+50 % des frais d’indemnisation pour les dégâts causés par des castors, des
+loutres et des aigles.
+
+2 Les cantons déterminent le montant du dégât et ses causes.
 3 La Confédération ne verse l’indemnité que si le canton prend à sa charge les frais
+
 restants.
+4 La Confédération peut encourager des mesures prises dans le cadre de projets
 
-3bis La Confédération peut contribuer financièrement aux mesures de prévention, tel-
+régionaux pour prévenir des dégâts causés par des lynx, des ours ou des loups.
+5 L’Office fédéral peut autoriser exceptionnellement le tir ou la capture de lynx, de
 
-les que l’engagement de bergers ou l’utilisation de chiens de garde, dans les régions
-où sévissent de grands prédateurs.8
-4 L’Office fédéral peut autoriser exceptionnellement le tir ou la capture de lynx,
-castors, loutres, aigles, ours et loups causant des dégâts insupportables.9
-5 L'Office fédéral établit des conceptions applicables aux espèces animales énumé-
-
-rées au 1er alinéa. Celles-ci contiennent notamment des principes régissant la protection, le tir ou la capture des animaux, la prévention et la constatation des dégâts
-ainsi que le versement d'indemnités pour les mesures de prévention.10
+castors, de loutres, d’aigles, d’ours et de loups causant des dégâts insupportables.
+L’art. 21, al. 3, est réservé.
+6 L’Office fédéral établit des conceptions applicables aux espèces animales
+énumérées au 1er alinéa. Celles-ci contiennent notamment des principes régissant la
+protection, le tir ou la capture des animaux, la prévention et la constatation des
+dégâts ainsi que le versement d’indemnités pour les mesures de prévention.
 
 Chapitre 4: Recherche
 Art. 11
@@ -445,30 +463,20 @@ Recherche sur les mammifères et oiseaux sauvages
 
 des institutions d’importance nationale pour l’activité qu’ils déploient dans l’intérêt
 public. Cette aide peut être liée à des conditions.
-2 Dans le cadre des crédits qui lui sont alloués, l’Office fédéral soutient la recherche
-en matière de biologie de la faune sauvage et d’ornithologie, orientée vers la pratique, en particulier les recherches sur la protection des espèces, les atteintes portées
-aux biotopes, les dégâts dus au gibier et les maladies des animaux sauvages.
 
-7
-8
 9
-10
 
 6
 
-Nouvelle teneur selon l’art. 20 ch. 1 de l’O du 29 mars 2000 sur les contributions
-d’estivage, en vigueur depuis le 1er mai 2000 (RS 910.133).
-Introduit par l’art. 20 ch. 1 de l’O du 29 mars 2000 sur les contributions d’estivage, en
-vigueur depuis le 1er mai 2000 (RS 910.133).
-Nouvelle teneur selon le ch. I de l’O du 26 juin 1996, en vigueur depuis le 1er août 1996
-(RO 1996 2153).
-Introduit par le ch. I de l'O du 26 juin 1996, en vigueur depuis le 1er août 1996
-(RO 1996 2153).
+Nouvelle teneur selon le ch. I de l’O du 28 mars 2001 (RO 2001 1005).
 
 922.01
 
 Ordonnance
 
+2 Dans le cadre des crédits qui lui sont alloués, l’Office fédéral soutient la recherche
+en matière de biologie de la faune sauvage et d’ornithologie, orientée vers la pratique, en particulier les recherches sur la protection des espèces, les atteintes portées
+aux biotopes, les dégâts dus au gibier et les maladies des animaux sauvages.
 3 Pour le soutien de recherches scientifiques, l’Office fédéral peut, avec l’accord des
 autorités cantonales de la chasse, faire appel à des organes de surveillance de la
 chasse ou à des titulaires d’une autorisation de chasser.
@@ -516,7 +524,7 @@ de l’entrée en vigueur de la loi.
 
 922.01
 
-Art. 15a11
+Art. 15a10
 
 Chasse
 
@@ -524,7 +532,7 @@ Exécution de la loi par la Confédération
 
 Lorsque les autorités fédérales appliquent d’autres lois fédérales, des accords internationaux ou des décisions internationales qui touchent des objets relevant de la présente ordonnance, elles exécutent également la présente ordonnance. Elles consultent
 les cantons avant de rendre leur décision. La collaboration de l’Office fédéral est régie par les art. 62a et 62b de la loi fédérale du 21 mars 1997 sur l’organisation du
-gouvernement et de l’administration12.
+gouvernement et de l’administration11.
 Art. 16
 
 Statistique fédérale de la chasse
@@ -547,35 +555,35 @@ L’Office fédéral remet chaque année aux cantons une liste des personnes aux
 l’autorisation de chasser a été retirée en vertu de l’article 20, 1er alinéa, de la loi.
 Art. 18
 
-Office fédéral13
+Office fédéral12
 
 1 La surveillance de l’exécution de la loi incombe à l’Office fédéral.
-2 Il prend les décisions citées aux articles 10, 1er et 3e alinéas, et 11, 1er alinéa.14
+2 Il prend les décisions citées aux articles 10, 1er et 3e alinéas, et 11, 1er alinéa.13
 
 Chapitre 7: Dispositions finales
 Art. 19
 
 Abrogation du droit en vigueur
 
-L’ordonnance d’exécution de la loi fédérale du 7 juin 197115 sur la chasse et la protection des oiseaux est abrogée.
+L’ordonnance d’exécution de la loi fédérale du 7 juin 197114 sur la chasse et la protection des oiseaux est abrogée.
+10
 11
 12
+
 13
 
 14
 
-15
-
 8
 
-Introduit par le ch. II 19 de l'O du 2 fév. 2000 relative à la loi fédérale sur la coordination
+Introduit par le ch. II 19 de l’O du 2 fév. 2000 relative à la loi fédérale sur la coordination
 et la simplification des procédures de décision (RO 2000 703).
 RS 172.010
-Nouvelle teneur selon le ch. I 28 de l'O du 26 juin 1996 sur l'attribution de nouvelles
-compétences de décision dans l'administration fédérale, en vigueur depuis le 1er août
+Nouvelle teneur selon le ch. I 28 de l’O du 26 juin 1996 sur l’attribution de nouvelles
+compétences de décision dans l’administration fédérale, en vigueur depuis le 1er août
 1996 (RO 1996 2243).
-Introduit par le ch. I 28 de l'O du 26 juin 1996 sur l'attribution de nouvelles compétences
-de décision dans l'administration fédérale, en vigueur depuis le 1er août 1996
+Introduit par le ch. I 28 de l’O du 26 juin 1996 sur l’attribution de nouvelles compétences
+de décision dans l’administration fédérale, en vigueur depuis le 1er août 1996
 (RO 1996 2243).
 [RO 1971 850]
 
@@ -587,9 +595,9 @@ Art. 20
 
 Modification du droit en vigueur
 
-1. L’ordonnance du 19 août 198116 sur la conservation des espèces est modifiée
+1. L’ordonnance du 19 août 198115 sur la conservation des espèces est modifiée
 comme il suit:
-Préambule, 3e point17
+Préambule, 3e point16
 ...
 Art. 1er, 1er al., phrase introductive, let. c, et 2e al.
 ...
@@ -597,10 +605,10 @@ Art. 5, let. d à f
 ...
 Art. 7
 ...
-Art. 7a18
+Art. 7a17
 ...
-2. ....19
-3. L’ordonnance du 19 août 198120 concernant les districts francs fédéraux est modifiée comme il suit:
+2. ....18
+3. L’ordonnance du 19 août 198119 concernant les districts francs fédéraux est modifiée comme il suit:
 Art. 1er, 2e al.
 ...
 Art. 21
@@ -612,11 +620,11 @@ Législation transitoire
 Aussi longtemps qu’un canton n’a pas mis en vigueur les dispositions d’exécution
 de la loi,
 
+15
 16
 17
 18
 19
-20
 
 a.
 
@@ -648,7 +656,14 @@ Chasse
 Les gardes-frontière pour autant que leur service n’a pas à en souffrir;
 sont tenus de surveiller l’exercice de la chasse.
 
-La chasse à la perdrix est interdite jusqu’au 1er avril 2008.21
+La chasse à la perdrix est interdite jusqu’au 1er avril 2008.20
+
+3 A titre d’essai, les cantons peuvent autoriser, jusqu’à l’entrée en vigueur de la
+révision correspondante de la loi du 20 juin 1986 sur la chasse21, mais au plus tard
+jusqu’au 31 décembre 2003, les mesures prévues à l’art. 10, al. 5, pour des lynx, des
+ours et des loups. Ils informent l’Office fédéral des autorisations délivrées et
+effectuent, en collaboration avec celui-ci, un contrôle de l’efficacité des mesures
+prises.22
 
 Art. 22
 
@@ -656,9 +671,13 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er avril 1988.
 
+20
 21
+22
 
 10
 
 Introduit par le ch. I de l’O du 15 déc. 1997, en vigueur depuis le 1er avril 1998
 (RO 1998 708).
+RS 922.0
+Introduit par le ch. I de l'O du 28 mars 2001 (RO 2001 1005).
