@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964"
 title: "Ordonnance du DFI du 29 septembre 1995 sur les prestations dans l'assurance obligatoire des soins en cas de maladie (Ordonnance sur les prestations de l'assurance des soins, OPAS)"
 short: "OPAS"
 lang: "fr"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20040101-fr-pdf-a.pdf"
+version: "2004-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20040401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20040401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ obligatoire des soins en cas de maladie
 
 (Ordonnance sur les prestations de l’assurance
 des soins, OPAS)1
-du 29 septembre 1995 (Etat le 30 décembre 2003)
+du 29 septembre 1995 (Etat le 6 avril 2004)
 
 Le Département fédéral de l’intérieur,
 vu les art. 33, 38, al. 2, 44, al. 1, let. a, 54, al. 2 à 4, 59a, 62, 65, al. 3, 71, al. 4, 75 et
@@ -797,7 +797,7 @@ consigné
 
 e.
 
-côlonoscopie
+colonoscopie
 
 en cas de cancer du côlon familial
 (au moins trois parents du premier
@@ -961,7 +961,7 @@ Nouvelle teneur selon le ch. I de l’O du DFI du 17 nov. 2003, en vigueur depui
 Nouvelle teneur selon le ch. I de l’O du DFI du 17 nov. 2003, en vigueur depuis le
 1er janv. 2004 (RO 2003 5283).
 Ces lignes directrices peuvent être consultées à l’Office fédéral de la santé publique,
-Effingerstrasse 20, 3003 Berne.
+3003 Berne.
 
 832.112.31
 
@@ -993,14 +993,14 @@ q.46 prophylaxie du rachitisme
 chez les enfants pendant leur première
 année
 
-r.47 Ecographie par sonographie selon la
-méthode de Graf de la dysplasie de
-la hanche des nouveaux-nés
+r.47 Écographie par sonographie selon
+la méthode de Graf de la dysplasie
+de la hanche des nouveaux-nés
 
 entre 0 et 6 semaines, examen effectué
-par un médecin spécialement formé à
-cette méthode. Cette réglementation est
-valable jusqu’au 31 mars 2004
+par un médecin spécialement formé
+à cette méthode. Cette réglementation
+est valable jusqu’au 30 juin 2004.
 
 s.48 Test de contracture musculaire in
 vitro concernant la détection d’une
@@ -1036,7 +1036,7 @@ Introduite par le ch. I de l’O du DFI du 13 déc. 1996 (RO 1997 564). Nouvelle
 selon le ch. I de l’O du DFI du 9 déc. 2002 (RO 2002 4253).
 Introduite par le ch. I de l’O du DFI du 13 déc. 1996 (RO 1997 564).
 Introduite par le ch. I de l’O du DFI du 13 déc. 1996 (RO 1997 564). Nouvelle teneur
-selon le ch. I de l’O du DFI du 9 déc. 2002 (RO 2002 4253).
+selon le ch. I de l’O du DFI du 29 mars 2004 (RO 2004 1713).
 Introduite par le ch. I de l’O du DFI du 10 juillet 2000 (RO 2000 2546).
 Introduite par le ch. I de l’O du DFI du 2 juillet 2002 (RO 2002 3013).
 
@@ -1206,7 +1206,7 @@ contrôle post-partum un examen
 
 entre la sixième et la dixième semaine
 post-partum: anamnèse intermédiaire,
-status gynécologique et clinique y compris l’octroi de conseils.
+statut gynécologique et clinique y compris l’octroi de conseils.
 
 Art. 14
 
@@ -1499,7 +1499,7 @@ malformations vertébrales congénitales (vertèbres très fortement cunéïform
 10. arthromyodysplasie congénitale (arthrogrypose);
 11. dystrophie musculaire progressive et autres myopathies congénitales;
 12. Myosite ossifiante progressive congénitale;
-13. cheilo-gnatho-palatoschisis (fissure labiale, maxillaire, divison palatine);
+13. cheilo-gnatho-palatoschisis (fissure labiale, maxillaire, division palatine);
 14. fissures faciales, médianes, obliques et transverses;
 15. fistules congénitales du nez et des lèvres;
 16.68proboscis lateralis;
@@ -1639,9 +1639,9 @@ Art. 21
 Annonce
 
 Les demandes qui ont pour objet l’admission de nouveaux moyens et appareils sur la
-liste ou le montant du remboursement doivent être adressées à l’Office fédéral des
-assurances sociales (OFAS). L’OFAS examine chaque demande et la présente à la
-commission fédéral des moyens et appareils.73
+liste ou le montant du remboursement doivent être adressées à l’OFSP73. L’OFSP
+examine chaque demande et la présente à la commission fédéral des moyens et
+appareils.74
 Art. 22
 
 Conditions limitatives
@@ -1675,12 +1675,15 @@ règle générale, loués.
 l’annexe 2, remis prêts à l’utilisation. Lorsqu’ils sont vendus, un remboursement des
 frais d’entretien et d’adaptation nécessaires peut être prévu sur la liste. Les frais
 d’entretien et d’adaptation sont compris dans le prix de location.
-
 72
 73
 
+74
+
 Nouvelle teneur selon le ch. I de l’O du DFI du 9 juillet 1998, en vigueur depuis le
 1er janv. 1999 (RO 1998 2923).
+La désignation de l’unité administrative a été adaptée selon l’art. 4a de l’O du 15 juin
+1998 sur les publications officielles (RS 170.512.1). Il a été tenu compte de cette modification dans tout le présent texte.
 Nouvelle teneur de la phrase selon le ch. I de l’O du DFI du 9 juillet 1998, en vigueur
 depuis le 1er janv. 1999 (RO 1998 2923).
 
@@ -1724,19 +1727,19 @@ Section 1
 Analyses et médicaments
 Liste des analyses
 
-Art. 2874
-1 La liste mentionnée à l’art. 52, al. 1, let. a, ch. 1, LAMal75, fait partie intégrante de
+Art. 2875
+1 La liste mentionnée à l’art. 52, al. 1, let. a, ch. 1, LAMal76, fait partie intégrante de
 la présente ordonnance, dont elle constitue l’annexe 3 intitulée «Liste des analyses»
-(«LAna»).76
+(«LAna»).77
 2 La Liste des analyses n’est pas publiée dans le Recueil officiel des lois fédérales
 
 (RO) ni dans le Recueil systématique du droit fédéral (RS). Elle paraît en principe
-une fois par et peut être commandée à l’Office fédéral des constructions et de la logistique, (OFCL), Diffusion des publications, CH-3003 Berne.77
+une fois par et peut être commandée à l’Office fédéral des constructions et de la logistique, (OFCL), Diffusion des publications, CH-3003 Berne.78
 
-74
 75
 76
 77
+78
 
 26
 
@@ -1754,13 +1757,13 @@ Section 2
 
 Liste des médicaments avec tarif
 
-Art. 2978
-1 La liste prévue à l’art. 52, al. 1, let. a, ch. 2, LAMal79, fait partie intégrante de la
+Art. 2979
+1 La liste prévue à l’art. 52, al. 1, let. a, ch. 2, LAMal80, fait partie intégrante de la
 présente ordonnance dont elle constitue l’annexe 4 portant le titre Liste des médicaments avec tarif (abrégé «LMT»).
 2 La liste des médicaments avec tarif n’est pas publiée dans le Recueil officiel des
 
 lois fédérales (RO) ni dans le Recueil systématique du droit fédéral (RS). Elle paraît
-en principe une fois par an et peut être commandée à l’Office fédéral des constructions et de la logistique (OFCL), Diffusion des publications, CH-3003 Berne.80
+en principe une fois par an et peut être commandée à l’Office fédéral des constructions et de la logistique (OFCL), Diffusion des publications, CH-3003 Berne.81
 
 Section 3
 
@@ -1770,20 +1773,19 @@ Art. 30
 
 Principe
 
-1 Un médicament peut être admis sur la liste des spécialités:81
+1 Un médicament peut être admis sur la liste des spécialités:82
 
-a.82 lorsque la preuve de son efficacité, de sa valeur thérapeutique et de son caractère économique est établie;
-b.83 lorsqu’il est autorisé par l’Institut suisse des produits thérapeutiques,
-Swissmédic.
-2 ...84
+a.83 lorsque la preuve de son efficacité, de sa valeur thérapeutique et de son caractère économique est établie;
+b.84 lorsqu’il est autorisé par l’Institut suisse des produits thérapeutiques,
+Swissmedic.
+2 ...85
 
-Art. 30a85
+Art. 30a86
 
 Demande d’admission
 
 1 Une demande d’admission dans la liste des spécialités doit notamment contenir:
 
-78
 79
 80
 81
@@ -1791,6 +1793,7 @@ Demande d’admission
 83
 84
 85
+86
 
 a.
 
@@ -1846,11 +1849,11 @@ l’art. 67, al. 2ter, OAMal.
 doit être fournie en même temps que la décision d’autorisation et l’attestation de
 l’autorisation.
 
-Art. 3186
+Art. 3187
 
 Procédure d’admission
 
-1 En règle générale, l’OFAS soumet les demandes concernant la liste des spécialités
+1 En règle générale, l’OFSP soumet les demandes concernant la liste des spécialités
 
 à la Commission fédérale des médicaments (Commission) de ses séances.
 2 La Commission classe chaque médicament dans l’une des catégories suivantes:
@@ -1885,7 +1888,7 @@ b.
 
 les médicaments ayant fait l’objet d’une demande d’un deuxième requérant
 auprès de Swissmedic au sens de l’art. 12 de la loi du 15 décembre 2000 sur
-les produits thérapeutiques87, si la préparation originale figure déjà sur la
+les produits thérapeutiques88, si la préparation originale figure déjà sur la
 liste des spécialités;
 
 c.
@@ -1896,17 +1899,16 @@ la liste des spécialités.
 4 Si
 
 Swissmedic a accepté une procédure rapide d’autorisation conformément à
-l’art. 5 de l’ordonnance du 17 octobre 2001 sur les médicaments88, l’OFAS entreprend une procédure rapide d’admission. Dans la procédure rapide d’admission, une
+l’art. 5 de l’ordonnance du 17 octobre 2001 sur les médicaments89, l’OFSP entreprend une procédure rapide d’admission. Dans la procédure rapide d’admission, une
 demande peut être déposée au plus tard 20 jours avant la séance de la Commission
 durant laquelle elle doit être traitée.
-
 5 Si l’attestation de l’autorisation a été délivrée et que la Commission a propose
 
-l’admission, l’OFAS rend en général dans les 30 jours.
+l’admission, l’OFSP rend en général dans les 30 jours.
 
-86
 87
 88
+89
 
 28
 
@@ -1916,13 +1918,13 @@ RS 812.212.21
 
 Prestations de l'assurance des soins
 
-Art. 31a89
+Art. 31a90
 
 832.112.31
 
 Admission
 
-L’OFAS peut décider en l’assortissant de l’obligation de fournir, au plus tard dans
+L’OFSP peut décider en l’assortissant de l’obligation de fournir, au plus tard dans
 les 18 mois suivant l’admission, les indications ci-dessous:
 a.
 
@@ -1931,17 +1933,17 @@ les prix dans tous les pays de référence visés à l’art. 35;
 b.
 
 la quantité d’emballages vendus depuis l’admission, attestée par l’organe de
-révision de l’entreprise chargée de la distribution qui aura été choisi conformément au codes des obligations90 ou par une fiduciaire reconnue par
-l’OFAS.
+révision de l’entreprise chargée de la distribution qui aura été choisi conformément au codes des obligations91 ou par une fiduciaire reconnue par
+l’OFSP.
 
-Art. 3291
+Art. 3292
 
 Efficacité
 
-Pour juger de l’efficacité d’un médicament, l’OFAS s’appuie sur les documents qui
+Pour juger de l’efficacité d’un médicament, l’OFSP s’appuie sur les documents qui
 ont fondé l’autorisation accordée par Swissmedic. Il peut exiger des documents
 supplémentaires.
-Art. 3392
+Art. 3393
 
 Valeur thérapeutique
 
@@ -1949,10 +1951,10 @@ Valeur thérapeutique
 
 examinée du point de vue clinico-pharmacologique et galénique; l’examen porte
 également sur les effets secondaires et le danger d’un usage abusif.
-2 Pour juger de la valeur thérapeutique d’un médicament, l’OFAS s’appuie sur les
+2 Pour juger de la valeur thérapeutique d’un médicament, l’OFSP s’appuie sur les
 
 documents qui ont fondé l’autorisation accordée par Swissmedic. Il peut exiger des
-documents supplémentaires.93
+documents supplémentaires.94
 Art. 34
 
 Caractère économique
@@ -1960,13 +1962,13 @@ Caractère économique
 1 Un médicament est considéré comme économique lorsqu’il produit l’effet théra-
 
 peutique recherché à un coût aussi réduit que possible.
-2 Pour juger du caractère économique d’un médicament, l’OFAS prend en compte:
+2 Pour juger du caractère économique d’un médicament, l’OFSP prend en compte:
 
-89
 90
 91
 92
 93
+94
 
 a.
 
@@ -1997,35 +1999,35 @@ Assurance-maladie
 
 une prime à l’innovation pour une période de quinze ans au maximum lorsqu’il s’agit d’un médicament d’une catégorie visée à l’art. 31, al. 2, let. a et
 b; les frais de recherche et de développement sont pris en considération dans
-cette prime de manière équitable.94
+cette prime de manière équitable.95
 
-Art. 3595
+Art. 3596
 
 Comparaison avec le prix à l’étranger
 
 1 En règle générale, le prix de fabrique d’un médicament ne dépasse pas, après dé-
 
 duction de la taxe sur la valeur ajoutée, la moyenne des prix de fabrique pratiqués
-dans des pays dont le secteur pharmaceutique a des structures économiques comparables. L’OFAS prend pour référence des pays dans lesquels le prix de fabrique est
+dans des pays dont le secteur pharmaceutique a des structures économiques comparables. L’OFSP prend pour référence des pays dans lesquels le prix de fabrique est
 défini avec précision par des dispositions émises par les autorités compétentes ou par
 des associations.
 2 La comparaison est établie avec l’Allemagne, le Danemark, la Grande-Bretagne et
 
 les Pays-Bas. Les pays subsidiaires sont la France, l’Autriche et l’Italie; les prix pratiqués dans ces pays peuvent tenir lieu d’indicateurs généraux. La comparaison peut
 être établie avec d’autres pays.
-3 Le prix de fabrique dans les pays mentionnés est communiqué à l’OFAS par
+3 Le prix de fabrique dans les pays mentionnés est communiqué à l’OFSP par
 
 l’entreprise qui distribue le médicament. Celle-ci le calcule en se basant sur les règlements formulés par les autorités compétentes ou par les associations, et le fait
 attester par une autorité compétente ou par une association. Elle le convertit en
-francs suisses au cours de change moyen calculé par l’OFAS sur six mois.
-Art. 35a96
+francs suisses au cours de change moyen calculé par l’OFSP sur six mois.
+Art. 35a97
 
 Part relative à la distribution
 
 1 La part relative à la distribution pour les médicaments qui ne sont remis que sur
 
 prescription, selon la classification de Swissmedic, se compose d’une prime fixée en
-fonction du prix de fabrique (prime relative au prix) et d’une prime par emballage.97
+fonction du prix de fabrique (prime relative au prix) et d’une prime par emballage.98
 2 La prime relative au prix selon l’al. 1 prend notamment en compte les coûts en ca-
 
 pitaux résultant de la gestion des stocks et des avoirs non recouvrés.
@@ -2038,13 +2040,13 @@ d’infrastructure et de personnel. Elle peut être échelonnée selon le prix d
 
 cription, selon la classification de Swissmedic, se compose d’une prime fixée en
 fonction du prix de fabrique (prime relative au prix). Celle-ci prend en compte tous
-les coûts rémunérés par la part relative à la distribution.98
+les coûts rémunérés par la part relative à la distribution.99
 
-94
 95
 96
 97
 98
+99
 
 30
 
@@ -2059,20 +2061,20 @@ Prestations de l'assurance des soins
 
 832.112.31
 
-5 L’OFAS peut fixer la part relative à la distribution selon les fournisseurs de presta-
+5 L’OFSP peut fixer la part relative à la distribution selon les fournisseurs de presta-
 
-tions et les catégories de remise. Il peut en outre tenir compte de situations de distribution particulières. Il entend les associations concernées avant de fixer la part relative à la distribution.99
-Art. 35b100
+tions et les catégories de remise. Il peut en outre tenir compte de situations de distribution particulières. Il entend les associations concernées avant de fixer la part relative à la distribution.100
+Art. 35b101
 
 Réexamen dans les 24 mois suivant l’admission
 
-1 Afin de vérifier si les conditions sont toujours remplies, l’OFAS procède à un ré-
+1 Afin de vérifier si les conditions sont toujours remplies, l’OFSP procède à un ré-
 
 examen des médicaments dans les 24 mois qui suivent leur admission.
 2 Pour le réexamen du caractère économique, la comparaison est établie en règle gé-
 
 nérale avec les mêmes médicaments que lors de l’admission.
-3 S’il résulte de ce réexamen que le prix est trop élevé, l’OFAS en décide la baisse. Il
+3 S’il résulte de ce réexamen que le prix est trop élevé, l’OFSP en décide la baisse. Il
 
 examine en outre si un excédent de recettes au sens de l’art. 67, al. 2ter, OAMal, a été
 réalisé.
@@ -2092,20 +2094,20 @@ b.
 cette différence de prix est ensuite multipliée par le nombre d’emballages
 vendus entre le moment de l’admission et celui de la baisse de prix.
 
-6 L’OFAS décide du montant de l’excédent de recettes et du délai dans lequel cette
-somme doit être versée à l’institution commune.
+6 L’OFSP décide du montant de l’excédent de recettes et du délai dans lequel cette
 
+somme doit être versée à l’institution commune.
 Art. 36
 
 Réexamen des médicaments au cours des quinze ans qui suivent
 l’admission sur la liste des spécialités
 
-1 L’OFAS soumet les médicaments qui font l’objet d’une demande d’augmentation
+1 L’OFSP soumet les médicaments qui font l’objet d’une demande d’augmentation
 
 de prix à un réexamen destiné à vérifier que les conditions d’admission fixées aux
 art. 32 à 35 sont toujours remplies.
-2 Si ce réexamen révèle que le prix requis est trop élevé, l’OFAS rejette la demande.
-3 La commission des médicaments peut demander à l’OFAS de supprimer complè-
+2 Si ce réexamen révèle que le prix requis est trop élevé, l’OFSP rejette la demande.
+3 La commission des médicaments peut demander à l’OFSP de supprimer complè-
 
 tement ou en partie la prime à l’innovation si les conditions qui en avaient déterminé
 l’octroi ne sont plus remplies.
@@ -2115,12 +2117,12 @@ Réexamen après quinze ans
 
 1 A l’expiration de la protection du brevet, mais quinze ans au plus après l’admission
 
-des médicaments dans la liste des spécialités, l’OFAS réexamine s’ils remplissent les
-99
+des médicaments dans la liste des spécialités, l’OFSP réexamine s’ils remplissent les
+100
 
 Nouvelle teneur selon le ch. I de l’O du DFI du 17 nov. 2003, en vigueur depuis le
 1er janv. 2004 (RO 2003 5283).
-100 Introduit par le ch. I de l’O du DFI du 2 juillet 2002 (RO 2002 3013).
+101 Introduit par le ch. I de l’O du DFI du 2 juillet 2002 (RO 2002 3013).
 
 31
 
@@ -2129,17 +2131,17 @@ Nouvelle teneur selon le ch. I de l’O du DFI du 17 nov. 2003, en vigueur depui
 Assurance-maladie
 
 conditions d’admission fixées aux art. 32 à 35a. Les brevets de procédé ne sont pas
-pris en considération lors de ce réexamen.101
-2 Si ce réexamen révèle que le prix est trop élevé, l’OFAS en décide la diminution.
+pris en considération lors de ce réexamen.102
+2 Si ce réexamen révèle que le prix est trop élevé, l’OFSP en décide la diminution.
 
 3 Les médicaments qui ont été admis simultanément dans la liste des spécialités sont
 
-également réexaminés simultanément.102
+également réexaminés simultanément.103
 4 La date de la première inscription d’une taille d’emballage, d’un dosage ou d’une
 
 forme galénique est déterminante pour l’appréciation d’un médicament. Lorsqu’une
 forme est réexaminée, toutes les autres formes contenant la même substance active
-sont également réexaminées.103
+sont également réexaminées.104
 Art. 38
 
 Emoluments
@@ -2148,14 +2150,14 @@ Emoluments
 
 faisant l’objet d’une première demande. Si la demande concerne un médicament
 ayant fait l’objet d’une procédure rapide d’autorisation et qu’elle doive aussi être
-traitée de manière rapide par l’OFAS, l’émolument s’élève à 2400 francs.104
+traitée de manière rapide par l’OFSP, l’émolument s’élève à 2400 francs.105
 2 Un émolument de 400 francs par forme galénique est dû pour toute demande
 
 d’augmentation de prix, d’extension de la limitation, de modification du dosage de la
-substance active ou de la taille de l’emballage, ainsi que pour toute demande de réexamen.105
+substance active ou de la taille de l’emballage, ainsi que pour toute demande de réexamen.106
 3 Un émolument, variant de 100 à 1600 francs en fonction des frais, est perçu pour
 
-toute autre décision de l’OFAS.
+toute autre décision de l’OFSP.
 4 Les frais extraordinaires, notamment lorsqu’ils sont dus à des expertises complé-
 
 mentaires, peuvent être facturés en plus.
@@ -2165,15 +2167,15 @@ pour tout emballage figurant sur la liste des spécialités.
 
 Titre 2
 Conditions du droit de fournir des prestations
-Chapitre 1106 ...
+Chapitre 1107 ...
 Art. 39
 
-101
 102
 103
 104
 105
 106
+107
 
 32
 
@@ -2255,10 +2257,10 @@ l.
 Western States Chiropractic College
 2900 N.E. 132nd Avenue, Portland, Oregon 97230, USA.
 
-Chapitre 3107 ...
+Chapitre 3108 ...
 Art. 41
 
-107
+108
 
 Abrogé par le ch. I de l’O du DFI du 29 juin 1999 (RO 1999 2517).
 
@@ -2294,7 +2296,7 @@ FAMH.
 
 une formation postgraduée ne répondant pas aux exigences de l’al. 3 à effectuer
 certaines analyses spéciales. Il définit ces analyses spéciales.
-Art. 43108
+Art. 43109
 
 Exigences supplémentaires en matière de génétique médicale
 
@@ -2309,7 +2311,7 @@ vent aussi être effectuées dans des laboratoires dont le chef peut justifier d
 Département fédéral de l’intérieur, et comprenant la génétique médicale. Les exigences relatives à la formation postgraduée sont définies dans la liste des analyses pour
 chaque analyse (suffixe).
 
-108
+109
 
 34
 
@@ -2331,7 +2333,6 @@ Abrogation du droit en vigueur
 
 Sont abrogées:
 
-109
 110
 111
 112
@@ -2341,54 +2342,55 @@ Sont abrogées:
 116
 117
 118
+119
 
 a.
 
-l’ordonnance 2 du DFI du 16 février 1965109 sur l’assurance-maladie fixant
+l’ordonnance 2 du DFI du 16 février 1965110 sur l’assurance-maladie fixant
 les contributions des assureurs aux frais de diagnostic et de traitement de la
 tuberculose;
 
 b.
 
-l’ordonnance 3 du DFI du 5 mai 1965110 sur l’assurance-maladie concernant
+l’ordonnance 3 du DFI du 5 mai 1965111 sur l’assurance-maladie concernant
 l’exercice du droit aux subsides fédéraux pour soins médicaux et pharmaceutiques des invalides;
 
 c.
 
-l’ordonnance 4 du DFI du 30 juillet 1965111 sur l’assurance-maladie concernant la reconnaissance et la surveillance des préventoriums admis à recevoir
+l’ordonnance 4 du DFI du 30 juillet 1965112 sur l’assurance-maladie concernant la reconnaissance et la surveillance des préventoriums admis à recevoir
 des assurés mineurs;
 
 d.
 
-l’ordonnance 6 du DFI du 10 décembre 1965112 sur l’assurance-maladie concernant les instituts de chiropratique reconnus;
+l’ordonnance 6 du DFI du 10 décembre 1965113 sur l’assurance-maladie concernant les instituts de chiropratique reconnus;
 
 e.
 
-l’ordonnance 7 du DFI du 13 décembre 1965113 sur l’assurance-maladie concernant les traitements scientifiquement reconnus devant être pris en charge
+l’ordonnance 7 du DFI du 13 décembre 1965114 sur l’assurance-maladie concernant les traitements scientifiquement reconnus devant être pris en charge
 par les caisses-maladie reconnues;
 
 f.
 
-l’ordonnance 8 du DFI du 20 décembre 1985114 sur l’assurance-maladie concernant les traitements psychothérapeutiques à la charge des caisses-maladie
+l’ordonnance 8 du DFI du 20 décembre 1985115 sur l’assurance-maladie concernant les traitements psychothérapeutiques à la charge des caisses-maladie
 reconnues;
 
 g.
 
-l’ordonnance 9 du DFI du 18 décembre 1990115 sur l’assurance-maladie concernant certaines mesures diagnostiques ou thérapeutiques à la charge des
+l’ordonnance 9 du DFI du 18 décembre 1990116 sur l’assurance-maladie concernant certaines mesures diagnostiques ou thérapeutiques à la charge des
 caisses-maladie reconnues;
 
 h.
 
-l’ordonnance 10 du DFI du 19 novembre 1968116 sur l’assurance-maladie
+l’ordonnance 10 du DFI du 19 novembre 1968117 sur l’assurance-maladie
 concernant l’admission des médicaments sur la liste des spécialités;
 
 i.
 
-l’ordonnance du DFI du 28 décembre 1989117 sur les médicaments obligatoirement pris en charge par les caisses-maladie reconnues;
+l’ordonnance du DFI du 28 décembre 1989118 sur les médicaments obligatoirement pris en charge par les caisses-maladie reconnues;
 
 k.
 
-l’ordonnance du DFI du 23 décembre 1988118 sur les analyses obligatoirement prises en charge par les caisses-maladie reconnues.
+l’ordonnance du DFI du 23 décembre 1988119 sur les analyses obligatoirement prises en charge par les caisses-maladie reconnues.
 
 [RO 1965 131, 1970 949, 1971 1719, 1986 1487 ch. II]
 [RO 1965 429, 1968 1052, 1974 688, 1986 891]
@@ -2408,29 +2410,29 @@ l’ordonnance du DFI du 23 décembre 1988118 sur les analyses obligatoirement p
 
 Assurance-maladie
 
-Art. 45119
+Art. 45120
 Art. 46
 
-Entrée en vigueur120
+Entrée en vigueur121
 
 1 La présente ordonnance entre en vigueur le 1er janvier 1996.
-2 ...121
-3 ...122
+2 ...122
+3 ...123
 
-Disposition transitoire de la modification du 17 novembre 2003123
+Disposition transitoire de la modification du 17 novembre 2003124
 Les laboratoires dont le chef a achevé une formation postgraduée reconnue par la
 FAMH, mais ne comprenant pas la génétique médicale, et qui, avant l’entrée en vigueur de la présente modification d’ordonnance, effectuaient déjà des analyses visées à l’art. 43, al. 2, peuvent continuer à pratiquer ces analyses à condition que la
 FAMH ait décerné au chef de laboratoire une attestation confirmant son expérience
 en génétique médicale, conformément au point 8.4 des dispositions transitoires du
 règlement et du programme de formation postgraduée pour spécialiste FAMH en
-analyses de laboratoire médical dans sa version du 1er mars 2001 (complément «diagnostic ADN/ARN»).124
+analyses de laboratoire médical dans sa version du 1er mars 2001 (complément «diagnostic ADN/ARN»)125.
 
-119
 120
 121
 122
 123
 124
+125
 
 36
 
@@ -2446,7 +2448,7 @@ sociales, Effingerstrasse 20, 3003 Berne.
 Prestations de l'assurance des soins
 
 832.112.31
-Annexe 1125
+Annexe 1126
 (art. 1)
 
 Prise en charge par l’assurance obligatoire
@@ -2456,7 +2458,7 @@ La présente annexe se fonde sur l’art. 1 OPAS. Elle ne contient pas une énum
 exhaustive des prestations fournies par les médecins, à la charge ou non de
 l’assurance-maladie. Elle indique:
 
-125
+126
 
 –
 
@@ -4099,8 +4101,7 @@ d’un service de neuro-psychologie, du
 savoir-faire chirurgical et thérapeutique
 et de possibilités de suivi du traitement.
 Tenue d’un registre d’évaluation
-uniforme fondé sur des données
-quantitatives et une statistique des coûts.
+uniforme fondé sur des données quantitatives et une statistique des coûts.
 
 Opération au laser
 Non
@@ -4808,11 +4809,10 @@ Oui
 
 Réduction des prestations possible en cas
 de faute grave de l’assuré
-1. Respect des dispositions, directives et 1.1.2001
+1. Respect des dispositions, directives et
 recommandations suivantes:
-a. concernant le traitement avec
-prescription de méthadone: rapport
-sur la méthadone «Utilisation d’un
+a. concernant le traitement avec prescription de méthadone: rapport sur
+la méthadone «Utilisation d’un
 succédané opiacé dans le traitement des héroïnomanes en Suisse»
 (troisième édition), 1995;
 b. concernant le traitement avec prescription de buprénorphine:
@@ -4838,6 +4838,8 @@ groupe thérapeutique (IT) approuvé
 par Swissmedic.
 3. Le traitement de substitution comprend les prestations suivantes:
 a. prestations médicales:
+
+1.1.2001
 
 59
 
@@ -5517,12 +5519,12 @@ réduite à 2 ou 3 semaines.
 
 Assurance-maladie
 
-Annexe 2126
+Annexe 2127
 (art. 20)
 
 Liste des moyens et appareils (LiMA)
 
-126
+127
 
 68
 
@@ -5532,12 +5534,12 @@ Non publiée au RO, cette annexe est applicable dans sa teneur du 1er janv. 2004
 Prestations de l'assurance des soins
 
 832.112.31
-Annexe 3127
+Annexe 3128
 (art. 28)
 
 Liste des analyses
 
-127
+128
 
 Non publiée au RO, cette annexe est applicable dans sa teneur du 1er janv. 2004
 (voir RO 2003 5283 ch. III al. 3).
@@ -5548,12 +5550,12 @@ Non publiée au RO, cette annexe est applicable dans sa teneur du 1er janv. 2004
 
 Assurance-maladie
 
-Annexe 4128
+Annexe 4129
 (art. 29)
 
 Liste des médicaments avec tarif
 
-128
+129
 
 70
 
