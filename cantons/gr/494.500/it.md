@@ -1,0 +1,68 @@
+---
+jurisdiction: "GR"
+number: "494.500"
+title: "Erhöhung des jährlichen Kantonsbeitrages an die Ligia Romontscha/Lia Rumantscha und die Vereinigung Pro Grigioni Italiano"
+lang: "it"
+version: "2003-09-27"
+source: "https://www.lexfind.ch/tolv/46155/it"
+lexfind: "https://www.lexfind.ch/fe/de/tol/8639"
+format: "pdf"
+---
+
+494.500 Aumento del sussidio annuale cantonale alla Ligia Romontscha/Lia Rumantscha e all'associazione Pro
+Grigioni Italiano
+deciso dal Gran Consiglio il 27 settembre 1983 1
+2 Si accorda un sussidio annuale cantonale di al massimo 400 000 franchi alla Ligia Romontscha/Lia Rumantscha
+
+1.
+
+(LR) per la sua attività a favore della conservazione e promozione della lingua e cultura retoromancia.
+3 Si accorda un sussidio annuale cantonale di al massimo 100 000 franchi all'associazione Pro Grigioni Italiano
+
+2.
+
+(PGI) per la sua attività a favore della conservazione e promozione della lingua e cultura italiana.
+3.
+
+La LR e la PGI sottopongono al Governo, anche all'attenzione del Dipartimento federale dell'interno, ogni volta il
+programma delle attività e il preventivo per l'anno successivo al più tardi entro la metà di dicembre, come pure il
+rapporto e il conto dell'anno trascorso al più tardi entro la fine di aprile dell'anno successivo.
+
+4.
+
+Il Governo può chiamare a consulto dei periti.
+
+5.
+
+Le finanze della LR e della PGI devono conformarsi per analogia alla regolamentazione cantonale vigente. Il
+preventivo, il programma delle attività e il conto annuale necessitano dell'approvazione del Governo; i preventivi
+approvati sono vincolanti. La classificazione del personale della LR e della PGI deve avvenire secondo il piano
+delle classificazioni; gli stipendi e le indennità sociali non possono superare le aliquote vigenti dell'ordinanza
+cantonale sul personale.
+
+6.
+
+Il presente decreto entra in vigore il 1° gennaio 1984 e sostituisce il decreto del Gran Consiglio del 24 maggio
+1969. 4
+
+7.
+
+Il decreto ai sensi della cifra 1 è soggetto giusta l'articolo 2 capoverso 2 cifra 6 lettera b) della costituzione
+cantonale al referendum finanziario facoltativo.
+
+Note finali
+1
+
+M 20 giu. 1983, 100; PGC 1983/84, 188
+
+2
+
+Testo giusta DGC del 27 set. 2003; M pagina A71 del preventivo 1999; PGC 1998/99, 359
+
+3
+
+Testo giusta DGC del 27 set. 2003; M pagina A71 del preventivo 1999; PGC 1998/99, 359
+
+4
+
+RC 1969, 128
