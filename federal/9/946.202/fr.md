@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/1697_1697_1697"
 title: "Loi fédérale du 13 décembre 1996 sur le contrôle des biens utilisables à des fins civiles et militaires, des biens militaires spécifiques et des biens stratégiques (Loi sur le contrôle des biens, LCB)"
 short: "LCB"
 lang: "fr"
-version: "2002-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1697_1697_1697/20020301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1697_1697_1697-20020301-fr-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1697_1697_1697/20030101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1697_1697_1697-20030101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ et militaires et des biens militaires spécifiques
 946.202
 
 (Loi sur le contrôle des biens, LCB)
-du 13 décembre 1996 (Etat le 19 février 2002)
+du 13 décembre 1996 (Etat le 26 novembre 2002)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu la compétence de la Confédération en matière de relations extérieures1;
@@ -51,9 +51,9 @@ point de vue du droit international, relèvent de la présente loi.
 
 RO 1997 1697
 1
-Cette compétence correspond à l'art. 54, al. 1 de la cst. du 18 avril 1999 (RS 101).
+Cette compétence correspond à l’art. 54, al. 1 de la cst. du 18 avril 1999 (RS 101).
 2
-[RS 1 3]. A la disposition mentionnée correspond actuellement l'art. 123 de la cst. du
+[RS 1 3]. A la disposition mentionnée correspond actuellement l’art. 123 de la cst. du
 18 avril 1999 (RS 101).
 3
 Nouvelle teneur selon le ch. I 4 de la LF du 22 juin 2001 relative à la coordination de la
@@ -62,7 +62,7 @@ biens, en vigueur depuis le 1er mars 2002 (RO 2002 248 257; FF 2000 3151).
 4
 FF 1995 II 1251
 5
-RS 514.51; FF 1996 V 966
+RS 514.51
 6
 RS 732.0
 
@@ -155,23 +155,27 @@ Art. 6
 
 Refus du permis
 
-1 Le permis est refusé si l’activité envisagée contrevient:
+1 L’octroi du permis est exclu si:
 
 a.
 
-à des accords internationaux;
+l’activité envisagée contrevient à des accords internationaux;
 
 b.
 
-aux mesures de contrôle internationales non obligatoires du point de vue du
-droit international soutenues par la Suisse.
+l’activité envisagée contrevient aux mesures de contrôle internationales non
+obligatoires du point de vue du droit international soutenues par la Suisse;
+
+c.
+
+des mesures de coercition fondées sur la loi du 22 mars 2002 sur les embargos8 ont été édictées.9
 
 1bis Le permis est en outre refusé s’il y a une raison de croire que l’activité envisagée
-favorise des groupes terroristes ou la criminalité organisée.8
+favorise des groupes terroristes ou la criminalité organisée.10
 2 Les permis concernant les biens militaires spécifiques sont en outre refusés lorsque
 
 les Nations Unies ou certains Etats qui, comme la Suisse, participent à des mesures
-internationales de contrôle des exportations9, interdisent l’exportation de tels biens,
+internationales de contrôle des exportations11, interdisent l’exportation de tels biens,
 et si les principaux partenaires commerciaux de la Suisse s’associent à ces mesures
 d’interdiction.
 Art. 7
@@ -194,6 +198,13 @@ permis ne sera délivré pour certains pays de destination.
 2 Le Conseil fédéral peut prévoir des allégements ou des exceptions aux mesures de
 
 contrôle à l’égard de certains pays de destination, notamment pour:
+
+8
+9
+10
+
+11
+
 a.
 
 les parties contractantes des accords internationaux; ou
@@ -201,6 +212,20 @@ les parties contractantes des accords internationaux; ou
 b.
 
 les pays qui participent aux mesures de contrôle internationales non obligatoires du point de vue du droit international soutenues par la Suisse.
+
+RS 946.231
+Nouvelle teneur selon l’art. 17 ch. 2 de la loi du 22 mai 2002 sur les embargos, en vigueur
+depuis le 1er janv. 2003 (RS 946.231).
+Introduit par le ch. I 4 de la LF du 22 juin 2001 relative à la coordination de la législation
+sur les armes, sur le matériel de guerre, sur les explosifs et sur le contrôle des biens, en
+vigueur depuis le 1er mars 2002 (RO 2002 248 257; FF 2000 3151).
+Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC - RS 171.11).
+
+3
+
+946.202
+
+Commerce extérieur
 
 Section 3
 
@@ -217,22 +242,7 @@ l’appréciation globale d’un cas ou à un contrôle.
 2 Est tenu à la même obligation quiconque est assujetti d’une autre manière aux me-
 
 sures de contrôle prévues par la présente loi.
-8
-
-9
-
-Introduit par le ch. I 4 de la LF du 22 juin 2001 relative à la coordination de la législation
-sur les armes, sur le matériel de guerre, sur les explosifs et sur le contrôle des biens, en
-vigueur depuis le 1er mars 2002 (RO 2002 248 257; FF 2000 3151).
-Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC - RS 171.11).
-
-3
-
-946.202
-
 Art. 10
-
-Commerce extérieur
 
 Attributions des organes de contrôle
 
@@ -266,20 +276,13 @@ Compétence et procédure
 
 Le Conseil fédéral désigne les services compétents et règle le détail de la procédure.
 Le contrôle à la frontière incombe aux organes de douane.
-Art. 1210
+Art. 1212
 
 Voies de droit
 
 En cas de recours déposé contre une décision prise en vertu de la présente loi, les
 dispositions générales de la procédure administrative fédérale sont applicables.
-Art. 13
-
-Rapport
-
-Le Conseil fédéral renseigne l’Assemblée fédérale sur l’application de la présente loi
-par le biais des rapports sur la politique économique extérieure.
-
-10
+12
 
 4
 
@@ -289,6 +292,15 @@ biens, en vigueur depuis le 1er mars 2002 (RO 2002 248 257; FF 2000 3151).
 
 Loi sur le contrôle des biens
 
+Art. 13
+
+946.202
+
+Rapport
+
+Le Conseil fédéral renseigne l’Assemblée fédérale sur l’application de la présente loi
+par le biais des rapports sur la politique économique extérieure.
+
 Section 5
 
 Dispositions pénales
@@ -296,8 +308,6 @@ Dispositions pénales
 Art. 14
 
 Crimes et délits
-
-946.202
 
 1 Sera puni de l’emprisonnement ou d’une amende de 1 million de francs au plus
 
@@ -357,20 +367,21 @@ commerciaux prévus par les art. 9 et 10, al. 1, ou fait de fausses déclaration
 b.
 
 contrevient d’une autre manière à la présente loi, à l’une de ses dispositions
-d’exécution dont la violation est déclarée punissable, ou encore à une décision se référant aux dispositions pénales du présent art., sans que son comportement soit punissable en vertu d’une autre infraction.
-
-2 La tentative et la complicité sont punissables.
-3 Si l’auteur agit par négligence, la peine sera une amende de 40 000 francs au plus.
-4 L’action pénale se prescrit par cinq ans. En cas d’interruption de la prescription, ce
-délai ne peut être dépassé de plus de la moitié.
+d’exécution dont la violation est déclarée punissable, ou encore à une déci-
 
 5
 
 946.202
 
-Art. 15a11
-
 Commerce extérieur
+
+sion se référant aux dispositions pénales du présent art., sans que son comportement soit punissable en vertu d’une autre infraction.
+2 La tentative et la complicité sont punissables.
+3 Si l’auteur agit par négligence, la peine sera une amende de 40 000 francs au plus.
+4 L’action pénale se prescrit par cinq ans. En cas d’interruption de la prescription, ce
+délai ne peut être dépassé de plus de la moitié.
+
+Art. 15a13
 
 Inobservation de prescriptions d’ordre
 
@@ -393,7 +404,7 @@ Art. 16
 Infractions dans les entreprises
 
 En cas d’infraction commise dans une entreprise, l’art. 6 de la loi fédérale du
-22 mars 1974 sur le droit pénal administratif12 est applicable.
+22 mars 1974 sur le droit pénal administratif14 est applicable.
 Art. 17
 
 Confiscation de matériel
@@ -408,23 +419,18 @@ Juridiction, obligation de dénoncer
 
 1 La poursuite et le jugement des infractions visées aux art. 14 et 15 relèvent de la
 
-juridiction pénale fédérale.13
-1bis La loi fédérale du 22 mars 1974 sur le droit pénal administratif14 est applicable à
+juridiction pénale fédérale.15
+1bis La loi fédérale du 22 mars 1974 sur le droit pénal administratif16 est applicable à
 
-la poursuite et au jugement des infractions visées à l’art. 15a.15
-2 Les autorités habilitées à délivrer les permis et chargées du contrôle, les organes de
+la poursuite et au jugement des infractions visées à l’art. 15a.17
 
-police des cantons et des communes, ainsi que les organes des douanes sont tenus de
-dénoncer au Ministère public de la Confédération les infractions à la présente loi
-qu’ils ont découvertes ou dont ils ont eu connaissance dans l’exercice de leurs fonctions.
-
-11
-
-12
 13
 
 14
 15
+
+16
+17
 
 6
 
@@ -442,6 +448,13 @@ vigueur depuis le 1er mars 2002 (RO 2002 248 257; FF 2000 3151).
 
 Loi sur le contrôle des biens
 
+946.202
+
+2 Les autorités habilitées à délivrer les permis et chargées du contrôle, les organes de
+police des cantons et des communes, ainsi que les organes des douanes sont tenus de
+dénoncer au Ministère public de la Confédération les infractions à la présente loi
+qu’ils ont découvertes ou dont ils ont eu connaissance dans l’exercice de leurs fonctions.
+
 Section 6
 
 Collaboration entre autorités
@@ -449,8 +462,6 @@ Collaboration entre autorités
 Art. 19
 
 Entraide administrative en Suisse
-
-946.202
 
 Les autorités compétentes de la Confédération et les organes de police des cantons et
 des communes peuvent se communiquer entre eux et faire connaître aux autorités de
@@ -507,18 +518,18 @@ judiciaire internationale.
 4 Les autorités fédérales mentionnées au premier alinéa peuvent également commu-
 
 niquer les données en question à des organisations internationales ou à des enceintes
+7
+
+946.202
+
+Commerce extérieur
+
 internationales si les conditions prévues à l’al. 3 sont réunies, nonobstant l’exigence
 de réciprocité.
 5 Les dispositions relatives à l’entraide judiciaire internationale en matière pénale
 sont réservées.
 
-7
-
-946.202
-
-Art. 2116
-
-Commerce extérieur
+Art. 2118
 
 Service d’information
 
@@ -534,7 +545,7 @@ Art. 22
 Exécution
 
 1 Le Conseil fédéral arrête les dispositions d’exécution.
-2 Le Département fédéral de l’économie17 peut adapter les listes que le Conseil fédéral établit en application de l’art. 2, al. 1 et 2, et de l’art. 8, al. 2, let. b.
+2 Le Département fédéral de l’économie19 peut adapter les listes que le Conseil fédéral établit en application de l’art. 2, al. 1 et 2, et de l’art. 8, al. 2, let. b.
 
 Art. 23
 
@@ -543,17 +554,17 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er octobre 199718
+Date de l’entrée en vigueur: 1er octobre 199720
 
-16
-
-17
 18
+
+19
+20
 
 8
 
 Nouvelle teneur selon le ch. I 4 de la LF du 22 juin 2001 relative à la coordination de la
 législation sur les armes, sur le matériel de guerre, sur les explosifs et sur le contrôle des
 biens, en vigueur depuis le 1er mars 2002 (RO 2002 248 257; FF 2000 3151).
-Nouvelle dénomination selon l'ACF du 19 déc. 1997 (non publié).
+Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
 ACF du 25 juin 1997 (RO 1997 1703)
