@@ -1,0 +1,615 @@
+---
+jurisdiction: "TI"
+number: "781.110"
+title: "Regolamento della legge cantonale d’ applicazione alla legge federale 3 ottobre 1975 sulla navigazione interna del 22 novembre 1982"
+lang: "it"
+version: "2002-07-12"
+source: "https://www.lexfind.ch/tolv/123659/it"
+lexfind: "https://www.lexfind.ch/fe/de/tol/22247"
+format: "pdf"
+---
+
+7.4.5.1.1
+Regolamento
+della legge cantonale d’ applicazione
+alla legge federale 3 ottobre 1975 sulla navigazione interna
+del 22 novembre 1982
+(del 31 marzo 1993)
+IL CONSIGLIO DI STATO
+DELLA REPUBBLICA E CANTONE TICINO
+richiamata la legge cantonale d’ applicazione alla legge federale 3 ottobre 1975 sulla navigazione interna
+del 22 novembre 1982,
+d e c r e t a :
+TITOLO I
+Navigazione
+Autorità competente per la vigilanza sulla navigazione sui porti
+e pontili
+1Il Dipartimento delle istituzioni è l’ autorità competente per l’ esecuzione delle norme legali
+Art. 1
+concernenti la navigazione. Riservate le competenze demandategli dal presente regolamento, procede per
+il tramite della Sezione della circolazione (in seguito Sezione circolazione).
+2La vigilanza sui porti e pontili di approdo adibiti a servizio: pubblico è esercitata dalla Sezione circolazione
+in unione con il Dipartimento del territorio, Sezione economico-amministrativa.
+3A questi porti e pontili sono applicabili le norme dell’ Ordinanza federale 9 agosto 1972 concernente la
+navigazione sottoposta a concessione o a permesso.
+Laghi e corsi d’ acqua
+1Nelle acque svizzere del Ceresio e del Verbano è ammessa la navigazione di tutti i natanti, con
+Art. 2
+le riserve stabilite dal presente regolamento.
+2Sugli altri laghi nonché sui laghi artiﬁciali del Cantone la navigazione può essere autorizzata dalla Sezione
+circolazione.
+3Sui ﬁumi e corsi d’ acqua naturali è ammessa unicamente la navigazione di natanti destinati a tale scopo,
+come canoe, caiachi e riverrafting.
+Zona rivierasca interna
+1Nelle acque svizzere del Ceresio e del Verbano viene costituita la zona rivierasca interna della
+Art. 3
+larghezza di 150 m, nella quale i natanti a motore non possono navigare, a meno che vogliano approdare,
+partire, stazionare o attraversare passaggi stretti; queste manovre vanno eseguite seguendo la via più
+breve, ad una velocità massima di 10 km/h.
+2Nella zona rivierasca interna, in deroga al cpv. 1, è autorizzato l’ uso di barche a motore per esercitare la
+pesca alla traina.
+Segnaletica
+1Per la decisione di posa o rimozione della segnaletica è competente la Sezione circolazione.
+Art. 4
+2Le spese per l’ acquisto, la posa e la manutenzione della segnaletica di utilità pubblica sono a carico del
+Dipartimento del territorio, quelle di prevalente utilità privata sono a carico degli interessati.
+Punti pericolosi norme particolari di navigazione
+1La navigazione, data la pericolosità dei luoghi, deve svolgersi con particolare cautela nei
+Art. 5
+seguenti punti:
+Lago Ceresio: Ponte di Melide; stretto di Lavena;
+Lago Verbano: Isole di Brissago.
+2Sotto il ponte di Melide, il passaggio dei natanti appartenenti a imprese titolari di una concessione federale
+avviene sotto l’ arcata N. 3; quello degli altri natanti deve essere fatto sotto le arcate 1 (Bissone), 2 e 4.
+3Al ponte di Melide la precedenza in caso di contemporaneo arrivo di due natanti, provenienti da opposte
+direzioni, spetta al natante che naviga verso sud (arcata N. 1); nello stretto di Lavena ha la precedenza il
+natante diretto a Ponte Tresa, riservati tuttavia gli artt. 43 e 44 cpv. 1 lett. a) dell’ Ordinanza sulla
+navigazione nelle acque svizzere (in seguito O.N.I.).
+
+Limitazioni alla navigazione
+Art. 6
+Restano riservate ulteriori limitazioni alla navigazione dovute a esigenze in materia di protezione
+dell’ ambiente.
+Zone vietate
+1
+Art. 71)
+La pratica dello sci nautico e del kite surﬁng (tavola ad aquilone) come pure l’ impiego di altre
+attrezzature analoghe è vietato nei luoghi e nelle aree seguenti:
+Lago Ceresio: golfo di Lugano tra Paradiso (Conca d’ oro) e Castagnola (Villa Favorita): lago di Ponte
+Tresa;
+Lago Maggiore: golfo di Locarno tra il porto comunale (Lanca degli Stornazzi) e Minusio (Chiesa San
+Quirico); golfo di Ascona tra la punta San Michele ed il lido.
+2
+La pratica del kite surﬁng è inoltre vietata su tutte le rotte dei natanti di linea e a meno di 150 mt. dai pontili
+pubblici, dalle entrate dei porti e dalle arcate del ponte di Melide, come pure nello stretto di Lavena.
+Pratica dello sport della tavola a vela (Windsurfing)
+1La pratica dello sport della tavola a vela (Windsurﬁng) è autorizzata solo di giorno e con buona
+Art. 8
+visibilità.
+2È vietata a meno di 50 m dai pontili pubblici ed entrate dei porti; è pure vietata in vicinanza e sotto le arcate
+del ponte di Melide e nello stretto di Lavena.
+Manifestazioni, feste nautiche e sportive
+1L’ organizzazione di manifestazioni, feste nautiche o gare è subordinata all’ autorizzazione
+Art. 9
+preventiva della Sezione circolazione secondo l’ art. 72 dell’ O.N.I.
+2La domanda da presentare almeno 30 giorni prima della data scelta, deve indicare giorno, genere e luogo
+della manifestazione, festa nautica o gara, e essere corredata da una planimetria.
+3Contemporaneamente all’ autorizzazione possono essere concesse deroghe alle disposizioni dell’ O.N.I. e
+del presente regolamento, a condizione che la sicurezza della navigazione non ne sia compromessa.
+Licenza di navigazione e targhe
+1L’ ottenimento di una licenza di navigazione e delle relative targhe uﬃciali è subordinato al
+Art. 10
+possesso di un luogo di stazionamento autorizzato.
+Domanda e allegati
+2La domanda da formulare tramite l’ apposito formulario alla Sezione circolazione, dev’ essere corredata:
+a) di un attestato di assicurazione per le conseguenze derivanti dalla responsabilità civile, nei limiti ﬁssati
+dall’ art. 155 dell’ O.N.I., riservate le eccezioni previste dall’ art. 153 cpv. 2 dell’ O.N.I.;
+b) di un documento con il quale l’ istante comprova di possedere un luogo di stanziamento autorizzato;
+c) per i natanti o i motori provenienti dall’ estero, di un documento doganale o certificato equivalente;
+d) per i natanti destinati al trasporto professionale delle persone o delle merci, relativamente al detentore,
+di un certiﬁcato di buona condotta, dell’ estratto del casellario giudiziale, del preavviso delle autorità
+comunali, e di una descrizione delle particolarità del servizio (luogo d’ imbarco e sbarco, ecc.).
+Luogo di applicazione delle targhe
+Art. 11
+Le targhe uﬃciali devono essere applicate in modo ben visibile verso prua e sui due lati esterni
+dello scafo.
+Targhe autocollanti
+Art. 12
+Sui natanti possono essere applicate targhe ufficiali autocollanti.
+Riconsegna delle targhe
+Art. 13
+Le targhe uﬃciali che non sono più usate devono essere riconsegnate alla Sezione circolazione,
+entro il 30 aprile di ogni anno.
+Turisti confederati
+Art. 14
+I natanti immatricolati in altri Cantoni e temporaneamente utilizzati in Ticino, devono essere
+muniti, prima della messa in navigazione, di un contrassegno da richiedersi alla Sezione circolazione.
+Locazione di natanti
+1La locazione di natanti di qualsiasi genere, deve essere notiﬁcata dal locatore alla Sezione
+Art. 15
+circolazione, con l’ indicazione dei suoi dati personali, il genere ed il numero dei natanti, l’ area in cui viene
+esercitata l’ attività; vanno allegati l’ attestato di assicurazione per le conseguenze derivanti dalla
+responsabilità civile, nei limiti ﬁssati dall’ art. 155 dell’ O.N.I., nonché l’ attestato comunale che autorizza la
+necessaria occupazione dell’ area pubblica.
+
+2La Sezione circolazione interviene quando l’ ubicazione dell’ area di noleggio pregiudica la sicurezza o la
+
+fluidità della navigazione.
+3La cessazione dell’ attività deve essere notificata alla Sezione circolazione.
+Scuola di vela, tavola a vela (windsurfing),
+sci nautico, ecc.
+1L’ apertura di una scuola di vela, tavola a vela, sci nautico o altre, necessita dell’ autorizzazione
+Art. 16
+della Sezione circolazione.
+2L’ autorizzazione ha una durata di un anno, è sempre rinnovabile e va richiesta alla Sezione circolazione
+con l’ invio dei documenti di cui all’ art. 15.
+Lavori di manutenzione, rifornimenti carburante
+e acque luride
+1È vietata, ai natanti stazionati sulle acque, l’ esecuzione di tutti i lavori di manutenzione e di
+Art. 17
+riparazione che possono provocare inquinamenti; sono segnatamente proibiti i travasi di carburante al di
+fuori delle zone appositamente autorizzate (stazioni di rifornimento), nonché l’ esecuzione di cambi di olio
+del motore o di altri aggregati e la pulizia dei natanti con detergenti o sostanze chimiche.
+2Lo scarico diretto delle acque oleose di sentina è vietato; queste vanno raccolte in appositi contenitori e
+successivamente eliminate facendo capo al Servizio organizzato dal Dipartimento del territorio (artt. 71 e 72
+LALIA).
+3Le acque residuali provenienti da installazioni sanitarie (WC, lavelli), come pure i residui di WC chimici o
+simili, vanno raccolte in appositi contenitori, ed eliminate in luoghi autorizzati dall’ autorità competente.
+4I difetti ai natanti che provocano perdite di olio o di carburante sono da eliminare immediatamente.
+Tasse
+1La Sezione circolazione riscuote le tasse stabilite dal presente regolamento.
+Art. 18
+a) principio
+2Per la mancata presentazione senza alcuna giustiﬁcazione agli esami di condurre, al collaudo, al controllo
+e agli esami successivi dei natanti è riscosso un importo pari al 50% della tassa dovuta.
+b) tariffario
+Art. 19
+1.
+Esame di conduttore
+a)
+Esame teorico scritto comprese eventuali ripetizioni
+b)
+Esame pratico:
+1. cat. natanti motorizzati, natanti a vela, natanti di
+costruzione particolare comprese eventuali ripetizioni
+2. cat. natanti a vela motorizzati comprese eventuali
+ripetizioni
+3. cat. battelli per passeggeri, natanti motorizzati per il
+trasporto di merci, battelli di spinta e rimorchiatori
+comprese eventuali ripetizioni
+2. Permesso di condurre
+a) Rilascio:
+1. del permesso di condurre o del certificato internazionale
+di capacità per conducenti di imbarcazioni da diporto
+2. del permesso di condurre in sostituzione di un permesso
+di altri Cantoni o federale
+b) Sostituzione o emissione di un duplicato del permesso di
+condurre o del certificato internazionale di capacità
+c) Modifica del permesso di condurre o del certificato
+internazionale di capacità ad eccezione del cambiamento d’
+indirizzo
+3. Ispezione dei natanti
+a) Prima immatricolazione di natanti omologati e a beneficio
+dell’attestazione di conformità
+b) Ispezione di collaudo:
+1. natanti non motorizzati
+2. natanti a vela:
+- con deriva
+
+fr.
+
+30.--
+
+fr.
+
+50.--
+
+fr.
+
+40.--
+
+fr.
+
+80.--
+
+fr.
+
+40.--
+
+fr.
+
+30.--
+
+fr.
+
+30.--
+
+fr.
+
+10.--
+
+fr.
+
+30.--
+
+fr.
+
+30.--
+
+fr.
+
+60.--
+
+4)
+
+5)
+
+6)
+
+- con chiglia
+3. natanti motorizzati:
+- con potenza propulsiva fino a 6 kw
+- con potenza propulsiva sup. a 6 kw
+c) Ispezioni periodiche, speciali o d’ ufficio:
+1. natanti non motorizzati
+2. natanti a vela:
+- con deriva
+- con chiglia
+3. natanti motorizzati:
+- con potenza propulsiva fino a 6 kW
+- con potenza propulsiva sup. a 6 kW
+d)
+Ispezioni di natanti non sdoganati
+e)
+Misurazione dei rumori, dei gas di scarico, altre perizie e
+controlli diversi, secondo il genere del natante, le
+apparecchiature utilizzate ed il tempo consacrato
+da
+a
+Targhe
+a)
+Rilascio:
+1.
+di targhe o relativa ristampa
+2.
+di targhe turistiche
+3.
+di targhe depositate
+b)
+Esame e decisione concernente il sequestro di targhe
+Licenze di navigazione
+a)
+Rilascio:
+1.
+della licenza di navigazione per natanti motorizzati o a
+vela, della licenza di navigazione collettiva o della
+licenza di navigazione per natanti non sdoganati
+2.
+della licenza di navigazione per natanti non motorizzati
+b)
+Sostituzione o emissione di un duplicato:
+1.
+della licenza di navigazione per natanti motorizzati o a
+vela, della licenza di navigazione collettiva o della
+licenza di navigazione per natanti non sdoganati
+2.
+della licenza di navigazione per natanti non motorizzati
+c)
+Modiﬁca della licenza di navigazione, della licenza collettiva
+o della licenza di navigazione per natanti non sdoganati
+Tasse diverse
+a)
+Esame e decisione concernente una manifestazione
+sportiva o altro, soggetta ad autorizzazione secondo l’ art.
+27 LNI
+da
+a
+b)
+Autorizzazione per la messa in esercizio di natanti esteri ai
+sensi dell’ art. 105 ONI:
+1.
+natanti a motore con potenza propulsiva:
+- fino a 6 kW
+- sup. a 6 kW fino a 30 kW
+- sup. a 30 kW
+2.
+natanti a vela e natanti non motorizzati
+c)
+Altre autorizzazioni e loro rinnovi
+da
+a
+d)
+Esame e decisione concernente il rilascio di una licenza di
+navigazione collettiva
+e)
+Dichiarazioni ed attestazioni diverse
+
+Delega
+Art. 20
+
+fr.
+
+80.--
+
+fr.
+fr.
+
+60.-80.--
+
+fr.
+
+20.--
+
+fr.
+fr.
+
+45.-60.--
+
+fr.
+fr.
+fr.
+
+45.-60.-30.--
+
+fr.
+fr.
+
+20.-500.--
+
+fr.
+fr.
+fr.
+fr.
+
+30.-10.-15.-100.--
+
+fr.
+
+40.--
+
+fr.
+
+20.--
+
+fr.
+
+30.--
+
+fr.
+fr.
+
+15.-10.--
+
+fr.
+fr.
+
+50.-1000.--
+
+fr.
+fr.
+fr.
+fr.
+
+50.-70.-100.-40.--
+
+fr.
+fr.
+fr.
+
+20.-500.-100.--
+
+fr.
+fr.
+
+10.-100.--
+
+Il Dipartimento delle istituzioni, previa consultazione, ha la facoltà di delegare ai Comuni o ad altri
+
+enti pubblici o privati, competenze conferitegli dalla legislazione federale e cantonale. Esso ne stabilisce le
+condizioni e la procedura.
+TITOLO II
+Stanziamento dei natanti
+Principio
+1Lo stazionamento dei natanti sul demanio pubblico è ammesso solo negli impianti autorizzati.
+Art. 21
+2Sono ammesse la sosta e l’ ancoraggio per poche ore dove non è vietato da altre disposizioni e purché ciò
+non sia in conﬂitto con le esigenze di sicurezza, della protezione dell’ ambiente, della pesca o con altri
+interessi degni di protezione.
+Obbligo di contrassegni
+1I natanti stazionati sul demanio pubblico devono essere provvisti di regolari contrassegni.
+Art. 22
+2Fanno eccezione i natanti appartenenti alle categorie elencate nell’ art. 16 cpv. 2 lett. b), c) e d) dell’ O.N.I..
+Messa in acqua
+1I natanti possono essere messi in acqua o a terra solo negli appositi impianti autorizzati o nei
+Art. 23
+luoghi designati a tale scopo dalla Sezione economico-amministrativa.
+2Fanno eccezione i natanti appartenenti alle categorie elencate nell’ art. 16 cpv. 2 lett. b), c) e d) dell’ O.N.I.
+Impianti di stazionamento
+Art. 24
+Sono considerati impianti di stazionamento di natanti: porti, darsene, pontili, binari, rampe, boe,
+anelli, posteggi sulla riva bianca o altri manufatti simili.
+Impianti collettivi
+1Di principio, autorizzazioni vengono rilasciate solo per impianti collettivi che, di regola,
+Art. 25
+comprendono almeno 15 posti d’ attracco, sono gestiti e sorvegliati da una persona responsabile e
+dispongono di un accesso pubblico e di un sufficiente numero di posteggi.
+2La loro ubicazione, costruzione, sistemazione e gestione devono essere conformi agli interessi pubblici; in
+particolare alle esigenze di sicurezza della protezione dell’ ambiente, della pesca, della navigazione
+pubblica e della pianificazione del territorio.
+3L’ amministrazione e l’ uso di un impianto collettivo sono disciplinati da un regolamento d’ esercizio.
+Campi di boe
+1Sono pure considerati impianti collettivi i campi di boe delimitati e gestiti dalla Sezione
+Art. 26
+economico-amministrativa.
+2Essi hanno funzione transitoria e saranno eliminati con la realizzazione di impianti portuali.
+3L’ assegnazione e l’ uso delle boe sono disciplinati dalla Sezione economico-amministrativa.
+Gestione degli impianti
+1L’ aﬃtto o la vendita di impianti per lo stazionamento di natanti o di singoli posti d’ attracco
+Art. 27
+situati su area di demanio pubblico sono ammessi solo con il consenso della Sezione economicoamministrativa.
+2L’ attribuzione di posti d’ aﬃtto deve essere conforme al principio di parità di trattamento; preferenze
+possono essere riconosciute per natanti ﬁnora stazionati in impianti singoli o in campi di boe da eliminare,
+altre preferenze devono essere oggettivamente fondate.
+3I canoni d’ aﬃtto si calcolano in base agli eﬀettivi costi per la costruzione e la gestione dell’ impianto,
+considerando un’ adeguata corresponsione d’ interessi.
+4Il concessionario è obbligato ad informare gli aﬃttuari sul contenuto della concessione e risponde di fronte
+all’ autorità per la sua osservanza.
+Autorizzazioni
+1La costruzione e la modiﬁca di impianti per lo stazionamento di natanti richiedono un’
+Art. 28
+autorizzazione del Dipartimento del territorio, Sezione pianiﬁcazione urbanistica e inoltre, se situati su area
+di demanio pubblico, un permesso rilasciato in virtù della legge sul demanio pubblico.
+2La domanda per l’ autorizzazione di un impianto collettivo deve essere corredata, oltre che dalla
+documentazione tecnica, dal regolamento d’ esercizio, dal contratto d’ aﬃtto tipo e dal piano di
+ﬁnanziamento comprendente il calcolo dei canoni d’ aﬃtto; questi atti fanno parte integrante dell’
+autorizzazione.
+
+3Su richiesta delle autorità competenti, il beneﬁciario dell’ autorizzazione è obbligato a presentare tutte le
+
+pezze giustiﬁcative necessarie per il controllo dell’ adempimento del presente regolamento e dell’
+autorizzazione.
+Revoca
+Art. 29
+Un interesse pubblico per la revoca di una concessione è dato in particolare quando esiste la
+possibilità di riordinare attracchi singoli o boe in impianti collettivi o quando essi compromettono la
+realizzazione e l’ uso di opere di interesse pubblico.
+TITOLO III
+Salvataggio, ricerca e ricupero
+Competenza
+Art. 30
+L’ organizzazione ed il coordinamento delle operazioni di ricerca e ricupero nelle acque del
+Cantone compete al Comando della Polizia cantonale.
+Allarme
+1La Polizia cantonale, quando riceve direttamente l’ allarme, decide, previo rapido esame di tutte
+Art. 31
+le circostanze, se è necessario chiamare la Società di salvataggio competente ad intervenire sul luogo ove
+si è prodotto l’ evento.
+2La Società di salvataggio che riceve direttamente l’ allarme, può immediatamente recarsi sul luogo dell’
+incidente ma deve nel contempo avvisare il Comando della Polizia cantonale.
+Organizzazione e direzione delle operazioni in caso di
+intervento congiunto
+1La Polizia cantonale, appena giunta sul luogo dell’ incidente, assume l’ organizzazione e la
+Art. 32
+direzione delle operazioni di ricerca e di ricupero delle persone e delle cose scomparse.
+2Essa in particolare decide se le operazioni di ricerca e ricupero necessitano o meno della collaborazione e
+dell’ aiuto delle Società di salvataggio già presenti in loco.
+Collaborazione
+1Il responsabile dei sommozzatori delle Società di salvataggio chiamate a collaborare con la
+Art. 33
+Polizia cantonale è interpellato sulle ulteriori fasi e modalità d’ esecuzione delle ricerche e del ricupero.
+2Il responsabile delle Società di salvataggio, ricevute le istruzioni, dirige egli stesso i suoi sommozzatori.
+Intervento di una o più Società di salvataggio; procedura
+1Se le operazioni di ricerca sono state aﬃdate esclusivamente ad una o più Società di
+Art. 34
+salvataggio, la Polizia cantonale deve essere avvisata del ritrovamento delle persone o delle cose
+scomparse.
+2Il ricupero di regola può avvenire unicamente previa autorizzazione della Polizia cantonale.
+Obblighi delle Società di salvataggio
+Art. 35
+Tutte le operazioni di ricerca o di ricupero eseguite dalle Società di salvataggio devono essere
+notificate alla Polizia cantonale.
+Interruzione delle operazioni di ricerca e di ricupero
+Art. 36
+Il Comando, in caso di insuccesso delle operazioni di ricerca e ricupero, decide sulla interruzione
+delle operazioni stesse dopo aver sentito, se del caso, l’ avviso degli esperti.
+Indennità
+1Ritenuto che gli interventi atti a salvare la vita di una o più persone sono forniti dalle Società di
+Art. 37
+salvataggio a titolo gratuito, le indennità applicabili nelle operazioni di ricerca e ricupero vengono così
+stabilite:
+a) indennità oraria per persona al momento dell’ allarme o dopo il ricupero della o delle vittime fr. 25.-- all’
+ora;
+b) indennità per pasto (pranzo o cena) fr. 20.-c) indennità per natante di pronto intervento senza personale fr. 80.-- all’ ora;
+d) indennità per natante di lavoro senza personale fr. 80.-- all’ ora;
+e) indennità per materiale per ogni intervento o giorno fr. 70.--;
+f) indennità per veicoli di appoggio fr. 2.-- al km.
+2Tali indennità vincolano le Società di salvataggio ﬁnché è in atto la collaborazione con la Polizia cantonale.
+
+Fatture
+Art. 38
+Le fatture, stilate dalle Società di salvataggio al termine di un intervento di ricerca e ricupero,
+devono essere vistate dal capo ricerche e ricupero della Polizia cantonale e quindi trasmesse al Comando
+della Polizia cantonale tramite il Delegato di polizia del settore ove si è verificata l’ operazione.
+Spese
+Art. 39
+Le spese per le ricerche e i ricuperi sono garantite dallo Stato, riservato il diritto di regresso di
+quest’ ultimo verso chi è obbligato a rispondere.
+Addetti alle operazioni;
+a) assicurazione
+1Le Sezioni ticinesi della Società di salvataggio e le Associazioni analoghe sono obbligate ad
+Art. 40
+assicurare contro gli infortuni i loro membri addetti alle azioni di prevenzione, soccorso, ricerca e ricupero.
+2Il contratto d’ assicurazione deve prevedere le seguenti prestazioni minime:
+fr.
+150’000.-in caso di morte;
+fr.
+250’000.-in caso di invalidità;
+fr.
+80.-indennità giornaliera;
+importo illimitato durante un periodo di 2 anni per spese di cura.
+b) sussidi
+1Alle Sezioni ticinesi della Società svizzera di salvataggio è concesso un sussidio annuo, da
+Art. 41
+prelevare dal fondo lotteria intercantonale.
+2Il Consiglio di Stato, su proposta del Dipartimento dell’ istruzione e della cultura 2), stabilisce di anno in
+anno, in sede di preventivo, l’ importo del sussidio, in considerazione dell’ attività di prevenzione e d’
+istruzione e delle relative spese di organizzazione; l’ aiuto ﬁnanziario è versato dopo l’ esame del
+consuntivo e del rapporto di attività.
+3In caso di comprovata necessità possono pure essere concessi dei sussidi, sino a un massimo del 50%
+della spesa riconosciuta sussidiabile, per l’ acquisto di natanti di soccorso o per l’ eventuale sostituzione di
+pezzi o parti degli stessi, di compressori e di apparecchiature tecniche di comunicazione; sono escluse dal
+sussidiamento le spese per la manutenzione ordinaria.3)
+Delega
+Art. 42
+Alle Sezioni ticinesi della Società di salvataggio e alle altre Associazioni analoghe, la Sezione
+circolazione può in particolare delegare:
+a) la tenuta di corsi e dimostrazioni di salvataggio e soccorso;
+b) l’ istruzione del pubblico sui provvedimenti prudenziali da prendere dai bagnanti e sul modo di prestare
+i primi soccorsi;
+c) l’ organizzazione di servizi temporanei o permanenti di pronto intervento;
+d) la posa di cartelli segnaletici.
+TITOLO IV
+Provvedimenti amministrativi e penali
+Competenze
+Art. 43
+Le infrazioni alle norme delle leggi federale e cantonale, del presente regolamento o a quelle
+della Convenzione e del regolamento internazionali sono perseguite, secondo l’ art . 8 della legge, dalla
+Sezione circolazione.
+Denuncia all’ autorità federale
+Art. 44
+La Sezione circolazione denuncia all’ autorità federale competente le infrazioni commesse dalle
+imprese titolari di una concessione federale.
+TITOLO V
+Norme finali
+Concessioni e autorizzazioni vigenti
+Art. 45
+Concessioni e autorizzazioni rilasciate prima dell’ entrata in vigore del presente regolamento
+mantengono la loro validità fino alla loro scadenza o fino alla revoca.
+Abrogazione
+Art. 46
+Sono abrogati il Regolamento della legge cantonale d’ applicazione alla legge federale 3 ottobre
+1975 sulla navigazione interna del 14 maggio 1985 e il Decreto esecutivo sulla procedura per infrazioni
+
+commesse con la pratica della canoa del 2 luglio 1985.
+Entrata in vigore
+Art. 47
+Il presente Regolamento è pubblicato nel Bollettino uﬃciale delle leggi e degli atti esecutivi ed
+entra immediatamente in vigore.4)
+
+Pubblicato nel BU 1993, 131.
+
+Note:
+1)
+
+Art. modificato dal R 28.5.2002; in vigore dal 31.5.2002 - BU 2002, 121.
+
+2)
+Denominazione modiﬁcata in “Dipartimento dell’ educazione, della cultura e dello sport” DE del
+9.7.2002 in vigore dal 12.7.2002 - BU 2002, 195.
+3)
+
+Cpv. modificato dal R 28.1.1997; in vigore dal 4.2.1997 - BU 1997, 58.
+
+4)
+
+Entrata in vigore: 6 aprile 1993 - BU 1993, 131.
