@@ -4,26 +4,28 @@ sr: "0.747.363.321"
 eli: "https://fedlex.data.admin.ch/eli/cc/1977/1084_1084_1084"
 title: "Übereinkommen vom 20. Oktober 1972 über die internationalen Regeln zur Verhütung von Zusammenstössen auf See von 1972 (mit Seestrassenordnung und Anhängen)"
 lang: "de"
-version: "1995-11-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1084_1084_1084/19951104/de/xml/fedlex-data-admin-ch-eli-cc-1977-1084_1084_1084-19951104-de-xml-2.xml"
+version: "2003-11-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1084_1084_1084/20031129/de/xml/fedlex-data-admin-ch-eli-cc-1977-1084_1084_1084-20031129-de-xml.xml"
 format: "akn"
 ---
 
 0.747.363.321
 
-[^1]as Übersetzung
+AS**1977** 1084; BBl**1975** I 929
+
+Übersetzung
 
 Übereinkommen <br>über die internationalen Regeln zur Verhütung <br>von Zusammenstössen auf See von 1972
 
-Abgeschlossen in London am 20. Oktober 1972 <br>Von der Bundesversammlung genehmigt am 24. September 1975[^2] <br>Schweizerische Ratifikationsurkunde hinterlegt am 30. Dezember 1975 <br>In Kraft getreten für die Schweiz am 15. Juli 1977
+Abgeschlossen in London am 20. Oktober 1972 <br>Von der Bundesversammlung genehmigt am 24. September 1975[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 30. Dezember 1975 <br>In Kraft getreten für die Schweiz am 15. Juli 1977
 
-(Stand am 4. November 1995)
+(Stand am 29. November 2003)
 
 Die vertragsschliessenden Parteien dieses Übereinkommens
 
 vom Wunsche geleitet, ein hohes Mass von Sicherheit auf dem Meere zu gewährleisten,
 
-im Bewusstsein der Notwendigkeit einer Revision und Anpassung der Internationalen Regeln zur Verhütung von Zusammenstössen auf See, welche der Schlussakte der Internationalen Konferenz über die Sicherheit des menschlichen Lebens auf See von 1960[^3] beigegeben sind, und
+im Bewusstsein der Notwendigkeit einer Revision und Anpassung der Internationalen Regeln zur Verhütung von Zusammenstössen auf See, welche der Schlussakte der Internationalen Konferenz über die Sicherheit des menschlichen Lebens auf See von 1960[^2] beigegeben sind, und
 
 nach Prüfung dieser Regeln im Lichte der seit ihrer Annahme eingetretenen Entwicklung,
 
@@ -42,7 +44,7 @@ Die Vertragsparteien dieses Übereinkommens verpflichten sich, den ihm beigefüg
 Mitgliedstaaten der Vereinten Nationen, einer ihrer Spezialorganisationen oder der Internationalen Atomenergie-Agentur, sowie Vertragsparteien des Statuts des Internationalen Gerichtshofes können Vertragsparteien dieses Übereinkommens werden durch:
 
 - a) Unterzeichnung ohne Vorbehalt hinsichtlich Ratifikation, Annahme oder Genehmigung;
-- b) Unterzeichnung unter Vorbehalt der Ratifikation, Annahme oder Genehmigung, gefolgt von Ratifikation, Annahme oder Genehmigung, oder
+- b) Unterzeichnung unter Vorbehalt der Ratifikation, Annahme oder Genehmigung, gefolgt von Ratifikation, Annahme oder Genehmigung; oder
 - c) Beitritt.
 
 <sup>3.</sup> Ratifikation, Annahme, Genehmigung oder Beitritt erfolgen durch die Hinterlegung einer Urkunde bei der Zwischenstaatlichen beratenden Seeschifffahrtsorganisation (nachstehend «Organisation» genannt). Diese verständigt die Regierungen der Staaten, welche dieses Übereinkommen unterzeichnet haben oder ihm beigetreten sind, von der Hinterlegung jeder Urkunde, unter Angabe des Zeitpunktes, in dem sie erfolgt ist.
@@ -68,7 +70,7 @@ Mitgliedstaaten der Vereinten Nationen, einer ihrer Spezialorganisationen oder d
 
 <sup>4.</sup> Nach dem Tage des Inkrafttretens einer Änderung dieses Übereinkommens gemäss Artikel VI Absatz 4, bezieht sich jede Ratifikation, Annahme und Genehmigung, sowie jeder Beitritt auf den geänderten Wortlaut des Übereinkommens.
 
-<sup>5.</sup> Am Tage des Inkrafttretens dieses Übereinkommens ersetzen die Regeln die Internationalen Regeln über die Verhütung von Zusammenstössen auf See von 1960[^4], die damit aufgehoben sind.
+<sup>5.</sup> Am Tage des Inkrafttretens dieses Übereinkommens ersetzen die Regeln die Internationalen Regeln über die Verhütung von Zusammenstössen auf See von 1960[^3], die damit aufgehoben sind.
 
 <sup>6.</sup> Der Generalsekretär gibt den Regierungen der Staaten, welche dieses Übereinkommen unterzeichnet haben oder ihm beigetreten sind, den Tag seines Inkrafttretens bekannt.
 
@@ -104,7 +106,7 @@ Mitgliedstaaten der Vereinten Nationen, einer ihrer Spezialorganisationen oder d
 
 <sup>1.</sup> Dieses Übereinkommen und die Regeln werden bei der Organisation hinterlegt; der Generalsekretär übermittelt den Regierungen aller Staaten, die dieses Übereinkommen unterzeichnet haben oder ihm beigetreten sind, beglaubigte Abschriften.
 
-<sup>2.</sup> Bei Inkrafttreten dieses Übereinkommens übermittelt der Generalsekretär den Text dem Sekretariat der Vereinten Nationen zur Eintragung und Veröffentlichung gemäss Artikel 102 der Charta der Vereinten Nationen[^5].
+<sup>2.</sup> Bei Inkrafttreten dieses Übereinkommens übermittelt der Generalsekretär den Text dem Sekretariat der Vereinten Nationen zur Eintragung und Veröffentlichung gemäss Artikel 102 der Charta der Vereinten Nationen[^4].
 
 ###### Art. IX Sprachen
 
@@ -124,9 +126,9 @@ zur Verhütung von Zusammenstössen auf See, 1972
 
 - a) Diese Regeln finden auf alle Fahrzeuge auf Hoher See und auf den mit dieser zusammenhängenden, von Seeschiffen befahrbaren Gewässern Anwendung.
 - b) Diese Regeln berühren keine von einer örtlichen Behörde ordnungsgemäss erlassenen Sondervorschriften über Reeden, Häfen, Flüsse, Seen oder Binnengewässer, die mit der Hohen See zusammenhängen und von Seeschiffen befahrbar sind. Solche Sondervorschriften müssen mit diesen Regeln soweit wie möglich übereinstimmen.
-- c)[^6] Diese Regeln berühren nicht die von der Regierung eines Staates erlassenen Sondervorschriften über zusätzliche Positions- oder Signallichter, Signalkörper oder Schallsignale für Kriegsschiffe und Fahrzeuge im Geleit oder über zusätzliche Positions- oder Signallichter oder Signalkörper für fischende Fahrzeuge in einer Fangflotte. Diese zusätzlichen Positions- oder Signallichter, Signalkörper oder Schallsignale müssen nach Möglichkeit so beschaffen sein, dass sie nicht mit einem anderen, nach diesen Regeln zulässigen Licht, Signalkörper oder Schallsignal verwechselt werden können.
+- c)[^5] Diese Regeln berühren nicht die von der Regierung eines Staates erlassenen Sondervorschriften über zusätzliche Positions- oder Signallichter, Signalkörper oder Schallsignale für Kriegsschiffe und Fahrzeuge im Geleit oder über zusätzliche Positions- oder Signallichter oder Signalkörper für fischende Fahrzeuge in einer Fangflotte. Diese zusätzlichen Positions- oder Signallichter, Signalkörper oder Schallsignale müssen nach Möglichkeit so beschaffen sein, dass sie nicht mit einem anderen, nach diesen Regeln zulässigen Licht, Signalkörper oder Schallsignal verwechselt werden können.
 - d) Verkehrstrennungsgebiete können zur Durchführung dieser Regeln von der Organisation angenommen werden.
-- e)[^7] In allen Fällen, in denen eine Regierung feststellt, dass ein Fahrzeug besonderer Bauart oder Verwendung eine Regel über Anzahl, Anbringung, Tragweite oder Sichtbereich von Lichtern oder Signalkörpern sowie über Anordnung und Eigenschaften von Schallsignalanlagen nicht in vollem Umfang befolgen kann, muss das Fahrzeug diejenigen sonstigen Bestimmungen über Anzahl, Anbringung, Tragweite oder Sichtbereich von Lichtern oder Signalkörpern sowie über die Anordnung und Eigenschaften von Schallsignalanlagen befolgen, die nach Auffassung der betreffenden Regierung diesen Regeln am nächsten kommen.
+- e)[^6] In allen Fällen, in denen eine Regierung feststellt, dass ein Fahrzeug besonderer Bauart oder Verwendung eine Regel über Anzahl, Anbringung, Tragweite oder Sichtbereich von Lichtern oder Signalkörpern sowie über Anordnung und Eigenschaften von Schallsignalanlagen nicht in vollem Umfang befolgen kann, muss das Fahrzeug diejenigen sonstigen Bestimmungen über Anzahl, Anbringung, Tragweite oder Sichtbereich von Lichtern oder Signalkörpern sowie über die Anordnung und Eigenschaften von Schallsignalanlagen befolgen, die nach Auffassung der betreffenden Regierung diesen Regeln am nächsten kommen.
 
 ## Regel 2Verantwortlichkeit
 
@@ -137,7 +139,7 @@ zur Verhütung von Zusammenstössen auf See, 1972
 
 Soweit sich aus dem Zusammenhang nicht etwas anderes ergibt, gilt für diese Regeln folgendes:
 
-- a) Der Ausdruck «Fahrzeug» bezeichnet ein Wasserfahrzeug einschliesslich eines nicht wasserverdrängenden Fahrzeugs und Wasserflugzeugs, das als Beförderungsmittel auf dem Wasser verwendet wird oder verwendet werden kann.
+- a)[^7] Der Ausdruck «Fahrzeug» bezeichnet alle Wasserfahrzeuge einschliesslich nicht wasserverdrängender Fahrzeuge, Bodeneffektfahrzeuge und Wasserflugzeuge, die als Beförderungsmittel auf dem Wasser verwendet werden oder verwendet werden können.
 - b) Der Ausdruck «Maschinenfahrzeug» bezeichnet ein Fahrzeug mit Maschinenkraft.
 - c) Der Ausdruck «Segelfahrzeug» bezeichnet ein Fahrzeug unter Segel, dessen Maschinenkraft, falls vorhanden, nicht benutzt wird.
 - d) Der Ausdruck «fischendes Fahrzeug» bezeichnet ein Fahrzeug, das mit Netzen, Leinen, Schleppnetzen oder anderen Fanggeräten fischt, welche die Manövrierfähigkeit einschränken, jedoch nicht ein Fahrzeug, das mit Schleppangeln oder anderen Fanggeräten fischt, welche die Manövrierfähigkeit nicht einschränken.
@@ -156,6 +158,7 @@ Soweit sich aus dem Zusammenhang nicht etwas anderes ergibt, gilt für diese Reg
 - j) Die Ausdrücke «Länge» und «Breite» eines Fahrzeugs bedeuten die Länge über alles und die grösste Breite.
 - k) Fahrzeuge gelten nur dann als einander in Sicht befindlich, wenn eines vom anderen optisch gesichtet werden kann.
 - l) Der Ausdruck «verminderte Sicht» bezeichnet jeden Umstand, durch den die Sicht durch Nebel, dickes Wetter, Schneefall, heftige Regengüsse, Sandstürme oder ähnliche Fälle eingeschränkt ist.
+- m)[^11] Der Ausdruck «Bodeneffektfahrzeug» bezeichnet ein in verschiedenen Betriebsweisen einsetzbares Fahrzeug, das in seiner Hauptbetriebsweise unter Ausnutzung des Bodeneffekts in nächster Nähe zur Oberfläche fliegt.
 
 # Teil B – Ausweich- und Fahrregeln
 
@@ -198,14 +201,14 @@ b) Von einer vorhandenen und betriebsfähigen Radaranlage muss gehöriger Gebrau
 
 c) Annahmen dürfen nicht auf der Grundlage unzulänglicher Informationen insbesondere unzulänglicher Radarinformationen gemacht werden.
 
-d) Bei der Feststellung, ob die Gefahr eines Zusammenstosses besteht, müssen u. a. folgende Erwägungen in Betracht gezogen werden;
+d) Bei der Feststellung, ob die Gefahr eines Zusammenstosses besteht, müssen u. a. folgende Erwägungen in Betracht gezogen werden:
 
-- i) eine solche Gefahr ist als bestehend anzusehen, wenn sich die Kompasspeilung eines sich nähernden Fahrzeugs nicht merklich ändert:
+- i) eine solche Gefahr ist als bestehend anzusehen, wenn sich die Kompasspeilung eines sich nähernden Fahrzeugs nicht merklich ändert;
 - ii) eine solche Gefahr kann manchmal selbst dann bestehen, wenn eine merkliche Änderung der Peilung offenkundig ist, insbesondere bei der Annäherung an ein sehr grosser Fahrzeug oder einen Schleppzug oder an ein Fahrzeug in nächster Entfernung.
 
 ### Regel 8Manöver zur Vermeidung von Zusammenstössen
 
-a) Jedes Manöver zur Vermeidung eines Zusammenstosses muss, wenn es die Umstände des Falles zulassen, entschlossen, rechtzeitig und so ausgeführt werden, wie gute Seemannschaft es erfordert.
+a)[^12] Jedes Manöver zur Vermeidung eines Zusammenstosses muss in Übereinstimmung mit den Regeln dieses Teils erfolgen und, wenn es die Umstände zulassen, entschlossen, rechtzeitig und so ausgeführt werden, wie gute Seemannschaft es erfordert.
 
 b) eine Änderung des Kurses und/oder der Geschwindigkeit zur Vermeidung eines Zusammenstosses muss, wenn es die Umstände des Falles zulassen, so gross sein, dass sie ein anderes Fahrzeug optisch oder durch Radar schnell erkennen kann; eine Folge von geringen Kurs- und/oder Geschwindigkeitsänderungen sind zu vermeiden.
 
@@ -215,7 +218,7 @@ d) Manöver zur Vermeidung eines Zusammenstosses mit einem anderen Schiff müsse
 
 e) Ein Fahrzeug muss nötigenfalls seine Geschwindigkeit vermindern oder durch Stoppen oder Umsteuern seines Antriebs jegliche Fahrt aus dem Schiff nehmen, um einen Zusammenstoss zu vermeiden oder mehr Zeit zur Einschätzung der Lage zur Verfügung zu haben.
 
-- f)[^11] i) Ein Fahrzeug, das auf Grund einer dieser Regeln verpflichtet ist, die Durchfahrt oder die sichere Durchfahrt eines anderen Fahrzeugs nicht zu behindern, muss, wenn es die Umstände erfordern, frühzeitig Massnahmen ergreifen, um genügend Raum für die sichere Durchfahrt des anderen Fahrzeugs zu lassen.
+- f)[^13] i) Ein Fahrzeug, das auf Grund einer dieser Regeln verpflichtet ist, die Durchfahrt oder die sichere Durchfahrt eines anderen Fahrzeugs nicht zu behindern, muss, wenn es die Umstände erfordern, frühzeitig Massnahmen ergreifen, um genügend Raum für die sichere Durchfahrt des anderen Fahrzeugs zu lassen.
 - ii) Ein Fahrzeug, das verpflichtet ist, die Durchfahrt oder die sichere Durchfahrt eines anderen Fahrzeugs nicht zu behindern, ist von dieser Verpflichtung nicht befreit, wenn es sich dem anderen Fahrzeug so nähert, dass die Möglichkeit der Gefahr eines Zusammenstosses besteht, und muss, wenn es Massnahmen ergreift, in vollem Umfang die Massnahmen berücksichtigen, die nach den Regeln dieses Teiles vorgeschrieben sind.
 - iii) Ein Fahrzeug, dessen Durchfahrt nicht behindert werden darf, bleibt in vollem Umfang verpflichtet, die Regeln dieses Teiles einzuhalten, wenn die beiden Fahrzeuge sich einander so nähern, dass die Möglichkeit der Gefahr eines Zusammenstosses besteht.
 
@@ -238,7 +241,7 @@ g) Jedes Fahrzeug muss, wenn es die Umstände des Falles zulassen, das Ankern in
 
 ### Regel 10Verkehrstrennungsgebiete
 
-a)[^12] Diese Regel gilt in Verkehrstrennungsgebieten, die von der Organisation festgelegt worden sind; sie befreit ein Fahrzeug nicht von seiner Verpflichtung auf Grund einer anderen Regel.
+a)[^14] Diese Regel gilt in Verkehrstrennungsgebieten, die von der Organisation festgelegt worden sind; sie befreit ein Fahrzeug nicht von seiner Verpflichtung auf Grund einer anderen Regel.
 
 b) Ein Fahrzeug, das ein Verkehrstrennungsgebiet benutzt, muss:
 
@@ -246,12 +249,12 @@ b) Ein Fahrzeug, das ein Verkehrstrennungsgebiet benutzt, muss:
 - ii) sich so weit wie möglich klar von der Trennlinie oder Trennzone halten;
 - iii) normalerweise nur am Ende des Einbahnweges in diesen einlaufen oder verlassen; falls das Einlaufen oder Verlassen von der Seite erfolgt, muss dies in einem kleinen Winkel zur allgemeinen Verkehrsrichtung geschehen.
 
-c)[^13] ein Fahrzeug muss soweit wie möglich das Queren von Einbahnwegen vermeiden; ist es jedoch zum Queren gezwungen, so muss dies möglichst mit der Kielrichtung im rechten Winkel zur allgemeinen Verkehrsrichtung erfolgen.
+c)[^15] ein Fahrzeug muss soweit wie möglich das Queren von Einbahnwegen vermeiden; ist es jedoch zum Queren gezwungen, so muss dies möglichst mit der Kielrichtung im rechten Winkel zur allgemeinen Verkehrsrichtung erfolgen.
 
-- d)[^14] i) Ein Fahrzeug darf eine Küstenverkehrszone nicht benutzen, wenn es den entsprechenden Einbahnweg des angrenzenden Verkehrstrennungsgebiets sicher befahren kann. Fahrzeuge von weniger als 20 Meter Länge, Segelfahrzeuge und fischende Fahrzeuge dürfen die Küstenverkehrszone jedoch benutzen.
+- d)[^16] i) Ein Fahrzeug darf eine Küstenverkehrszone nicht benutzen, wenn es den entsprechenden Einbahnweg des angrenzenden Verkehrstrennungsgebiets sicher befahren kann. Fahrzeuge von weniger als 20 Meter Länge, Segelfahrzeuge und fischende Fahrzeuge dürfen die Küstenverkehrszone jedoch benutzen.
 - ii) Ungeachtet der Ziffer i darf ein Fahrzeug eine Küstenverkehrszone benutzen, wenn es sich auf dem Weg zu oder von einem Hafen, einer Einrichtung oder einem Bauwerk vor der Küste, einer Lotsenstation oder einem sonstigen innerhalb der Küstenverkehrszone gelegenen Ort befindet, oder zur Abwendung einer unmittelbaren Gefahr.
 
-e) Ausser beim Queren oder beim Einlaufen in einen Einbahnweg oder beim Verlassen eines Einbahnwegs darf ein Fahrzeug in der Regel[^15] nicht in eine Trennzone einfahren oder eine Trennlinie überfahren, ausser
+e) Ausser beim Queren oder beim Einlaufen in einen Einbahnweg oder beim Verlassen eines Einbahnwegs darf ein Fahrzeug in der Regel[^17] nicht in eine Trennzone einfahren oder eine Trennlinie überfahren, ausser:
 
 - i) in Notfällen zur Abwendung einer unmittelbaren Gefahr;
 - ii) beim Fischen innerhalb einer Trennzone.
@@ -266,9 +269,9 @@ i) Ein fischendes Fahrzeug darf die Durchfahrt eines dem Einbahnweg folgenden Fa
 
 j) Ein Fahrzeug von weniger als 20 m Länge oder ein Segelfahrzeug darf die sichere Durchfahrt eines dem Einbahnweg folgenden Maschinenfahrzeugs nicht behindern.
 
-k)[^16] Ein manövrierbehindertes Fahrzeug, das in einem Verkehrstrennungsgebiet Arbeiten zur Aufrechterhaltung der Sicherheit der Schifffahrt durchführt, ist von der Befolgung dieser Regel befreit, soweit dies zur Ausführung der Arbeiten erforderlich ist.
+k)[^18] Ein manövrierbehindertes Fahrzeug, das in einem Verkehrstrennungsgebiet Arbeiten zur Aufrechterhaltung der Sicherheit der Schifffahrt durchführt, ist von der Befolgung dieser Regel befreit, soweit dies zur Ausführung der Arbeiten erforderlich ist.
 
-l)[^17] Ein manövrierbehindertes Fahrzeug, das in einem Verkehrstrennungsgebiet Unterwasserkabel auslegt, versorgt oder aufnimmt, ist von der Befolgung dieser Regel befreit, soweit dies zur Ausführung der Arbeiten erforderlich ist.
+l)[^19] Ein manövrierbehindertes Fahrzeug, das in einem Verkehrstrennungsgebiet Unterwasserkabel auslegt, versorgt oder aufnimmt, ist von der Befolgung dieser Regel befreit, soweit dies zur Ausführung der Arbeiten erforderlich ist.
 
 ## Abschnitt II – Verhalten von Fahrzeugen in Sicht voneinander
 
@@ -288,7 +291,7 @@ b) Im Sinne dieser Regel ist die Luvseite diejenige Seite, die dem gesetzten Gro
 
 ### Regel 13Überholen
 
-a) Ungeachtet der Regeln des Teiles B Abschnitte I und II[^18] muss jedes Fahrzeug beim Überholen dem anderen ausweichen.
+a) Ungeachtet der Regeln des Teiles B Abschnitte I und II[^20] muss jedes Fahrzeug beim Überholen dem anderen ausweichen.
 
 b) Ein Fahrzeug gilt als überholendes Fahrzeug, wenn es sich einem anderen aus einer Richtung von mehr als 22,5° achterlicher als querab nähert, d. h. aus einer Richtung, in der es bei Nacht nur das Hecklicht, aber nicht die Seitenlichter des anderen sehen kann.
 
@@ -348,6 +351,9 @@ c) Ein fischendes Fahrzeug in Fahrt muss soweit wie möglich ausweichen:
 - ii) Ein durch seinen Tiefgang behindertes Fahrzeug muss unter Berücksichtigung seines besonderen Zustandes mit besonderer Vorsicht navigieren.
 
 e) Ein Wasserflugzeug auf dem Wasser muss sich im allgemeinen von allen Fahrzeugen klarhalten und vermeiden, sie zu behindern. Im Falle der Gefahr eines Zusammenstosses muss es jedoch die Regeln dieses Teiles befolgen.
+
+- f)[^21] i) Ein Bodeneffektfahrzeug muss sich bei Start, Landung und oberflächennahem Flug von allen Fahrzeugen gut klar halten und vermeiden, deren Manöver zu behindern.
+- ii) Ein Bodeneffektfahrzeug, das auf der Wasseroberfläche betrieben wird, muss die Regeln dieses Teils für Maschinenfahrzeuge erfüllen.
 
 Abschnitt III
 
@@ -424,7 +430,7 @@ c) Fahrzeuge von weniger als 12 m Länge:
 - – ein Schlepplicht, 2 sm;
 - – ein weisses, rotes, grünes oder gelbes Rundumlicht, 2 sm.
 
-d)[^19] Auf schwer erkennbaren, teilweise getauchten Fahrzeugen oder Gegenständen, die geschleppt werden:
+d)[^22] Auf schwer erkennbaren, teilweise getauchten Fahrzeugen oder Gegenständen, die geschleppt werden:
 
 - – weisses Rundumlicht, 3 Seemeilen.
 
@@ -439,7 +445,9 @@ a) Ein Maschinenfahrzeug in Fahrt muss führen:
 
 b) Ein über dem Wasser schwebendes Luftkissenfahrzeug in Fahrt muss ausser den in Buchstabe a) dieser Regel vorgeschriebenen Lichtern ein gelbes rundum sichtbares Funkellicht führen.
 
-- c)[^20] i) Ein Maschinenfahrzeug von weniger als 12 Meter Länge darf an Stelle der unter Buchstabe a) vorgeschriebenen Lichter ein weisses Rundumlicht und Seitenlichter führen;
+c)[^23] Bei Start, Landung und oberflächennahem Flug muss ein Bodeneffektfahrzeug zusätzlich zu den in Buchstabe a) dieser Regel vorgeschriebenen Lichtern ein leistungsstarkes rotes Rundumlicht als Funkellicht führen.
+
+- d)[^24] i) Ein Maschinenfahrzeug von weniger als 12 Meter Länge darf an Stelle der unter Buchstabe a) vorgeschriebenen Lichter ein weisses Rundumlicht und Seitenlichter führen;
 - ii) ein Maschinenfahrzeug von weniger als 7 Meter Länge, dessen Höchstgeschwindigkeit 7 Knoten nicht übersteigt, darf an Stelle der unter Buchstabe a) vorgeschriebenen Lichter ein weisses Rundumlicht und muss, wenn möglich, ausserdem Seitenlichter führen;
 - iii) das Topplicht oder das weisse Rundumlicht auf einem Maschinenfahrzeug von weniger als 12 Meter Länge darf ausserhalb der Längsachse des Fahrzeugs geführt werden, wenn die Anbringung über der Längsachse nicht möglich ist, vorausgesetzt, dass die Seitenlichter in einer Zweifarbenlaterne über der Längsachse des Fahrzeugs geführt oder so nahe wie möglich in derselben Längsachse wie das Topplicht oder das weisse Rundumlicht angebracht werden.
 
@@ -447,7 +455,7 @@ b) Ein über dem Wasser schwebendes Luftkissenfahrzeug in Fahrt muss ausser den 
 
 a) Ein schleppendes Maschinenfahrzeug muss führen:
 
-- i) anstelle des in Regel 23 Buchstabe a) Ziffer i) oder ii)[^21] vorgeschriebenen Lichtes…[^22] zwei Topplichter senkrecht übereinander. Ist der Schleppverband vom Heck des schleppenden Fahrzeugs bis zum äussersten Ende des Schleppverbandes länger als 200 m, 3 solche Lichter senkrecht übereinander;
+- i) anstelle des in Regel 23 Buchstabe a) Ziffer i) oder ii)[^25] vorgeschriebenen Lichtes…[^26] zwei Topplichter senkrecht übereinander. Ist der Schleppverband vom Heck des schleppenden Fahrzeugs bis zum äussersten Ende des Schleppverbandes länger als 200 m, 3 solche Lichter senkrecht übereinander;
 - ii) Seitenlichter;
 - iii) ein Hecklicht;
 - iv) ein Schlepplicht senkrecht über dem Hecklicht;
@@ -461,29 +469,29 @@ c) Ein schiebendes oder längsseits schleppendes Maschinenfahrzeug muss, ausgeno
 - ii) Seitenlichter;
 - iii) ein Hecklicht.
 
-d) ein Maschinenfahrzeug, auf das Buchstabe a) oder[^23] c) dieser Regel Anwendung findet, muss auch Regel 23 Buchstabe a) Ziffer ii) befolgen.
+d) ein Maschinenfahrzeug, auf das Buchstabe a) oder[^27] c) dieser Regel Anwendung findet, muss auch Regel 23 Buchstabe a) Ziffer ii) befolgen.
 
-e) ein geschlepptes Fahrzeug oder ein geschleppter Gegenstand mit Ausnahme der unter Buchstabe g) genannten[^24] muss führen:
+e) ein geschlepptes Fahrzeug oder ein geschleppter Gegenstand mit Ausnahme der unter Buchstabe g) genannten[^28] muss führen:
 
 - i) Seitenlichter;
 - ii) ein Hecklicht;
 - iii) ist der Schleppverband länger als 200 m, einen rhombusförmigen Signalkörper dort, wo er am besten gesehen werden kann.
 
-f) eine beliebige Anzahl in einer Gruppe längsseits geschleppter oder geschobener Fahrzeuge muss die Lichter wie ein Fahrzeug führen.
+f) eine beliebige Anzahl in einer Gruppe längsseits geschleppter oder geschobener Fahrzeuge muss die Lichter wie ein Fahrzeug führen:
 
 - i) ein geschobenes Fahrzeug, das nicht ein Teil einer zusammengesetzten Einheit ist, muss vorn Seitenlichter führen;
 - ii) ein längsseits geschlepptes Fahrzeug muss ein Hecklicht und vorn Seitenlichter führen.
 
-g)[^25] Ein schwer erkennbares, teilweise getauchtes geschlepptes Fahrzeug oder ein schwer erkennbarer, teilweise getauchter geschleppter Gegenstand oder eine Kombination solcher Fahrzeuge oder Gegenstände muss führen:
+g)[^29] Ein schwer erkennbares, teilweise getauchtes geschlepptes Fahrzeug oder ein schwer erkennbarer, teilweise getauchter geschleppter Gegenstand oder eine Kombination solcher Fahrzeuge oder Gegenstände muss führen:
 
 - i) bei einer Breite von weniger als 25 Meter je ein weisses Rundumlicht an oder nahe dem vorderen und hinteren Ende, wobei Transportschläuche das vordere Licht nicht zu führen brauchen;
 - ii) bei einer Breite von 25 und mehr Meter zwei zusätzliche weisse Rundumlichter an oder nahe den Aussenseiten;
 - iii) bei einer Länge von mehr als 100 Meter zusätzliche weisse Rundumlichter zwischen den unter den Ziffern i) und ii) vorgeschriebenen Lichtern, so dass der Abstand zwischen den Lichtern nicht mehr als 100 Meter beträgt;
 - iv) einen rhombusförmigen Signalkörper an oder nahe dem äussersten Ende des letzten geschleppten Fahrzeugs oder Gegenstands und, wenn der Schleppzug länger als 200 Meter ist, zusätzlich einen rhombusförmigen Signalkörper dort, wo er am besten gesehen werden kann, und so weit vorn wie möglich.
 
-h)[^26] Kann ein geschlepptes Fahrzeug oder ein geschleppter Gegenstand die unter Buchstabe e) oder g) vorgeschriebenen Lichter oder Signalkörper aus einem vertretbaren Grund nicht führen, so müssen alle möglichen Massnahmen getroffen werden, um das geschleppte Fahrzeug oder den geschleppten Gegenstand zu beleuchten oder die Anwesenheit eines solchen Fahrzeugs oder Gegenstands zumindest erkennbar zu machen.
+h)[^30] Kann ein geschlepptes Fahrzeug oder ein geschleppter Gegenstand die unter Buchstabe e) oder g) vorgeschriebenen Lichter oder Signalkörper aus einem vertretbaren Grund nicht führen, so müssen alle möglichen Massnahmen getroffen werden, um das geschleppte Fahrzeug oder den geschleppten Gegenstand zu beleuchten oder die Anwesenheit eines solchen Fahrzeugs oder Gegenstands zumindest erkennbar zu machen.
 
-i)[^27] Kann ein üblicherweise nicht bei Schleppvorgängen eingesetztes Fahrzeug aus einem vertretbaren Grund die unter Buchstabe a) oder c) vorgeschriebenen Lichter nicht zeigen, so braucht es diese Lichter nicht zu führen, wenn es ein anderes Fahrzeug schleppt, das sich in Not befindet oder aus anderen Gründen Hilfe benötigt. Es müssen alle nach Regel 36 zulässigen möglichen Massnahmen getroffen werden, um die Art der Verbindung zwischen dem schleppenden Fahrzeug und dem geschleppten Fahrzeug erkennbar zu machen, insbesondere durch Anleuchten der Schleppleine.
+i)[^31] Kann ein üblicherweise nicht bei Schleppvorgängen eingesetztes Fahrzeug aus einem vertretbaren Grund die unter Buchstabe a) oder c) vorgeschriebenen Lichter nicht zeigen, so braucht es diese Lichter nicht zu führen, wenn es ein anderes Fahrzeug schleppt, das sich in Not befindet oder aus anderen Gründen Hilfe benötigt. Es müssen alle nach Regel 36 zulässigen möglichen Massnahmen getroffen werden, um die Art der Verbindung zwischen dem schleppenden Fahrzeug und dem geschleppten Fahrzeug erkennbar zu machen, insbesondere durch Anleuchten der Schleppleine.
 
 ## Regel 25Segelfahrzeuge in Fahrt und Fahrzeuge unter Ruder
 
@@ -492,7 +500,7 @@ a) Ein Segelfahrzeug in Fahrt muss führen:
 - i) Seitenlichter;
 - ii) ein Hecklicht.
 
-b) Auf einem Segelfahrzeug von weniger als 20 m[^28] Länge dürfen die im Buchstaben a) dieser Regel vorgeschriebenen Lichter in einer dreifarbigen Laterne geführt werden, die an der Mastspitze oder in ihrer Nähe, wo sie am besten gesehen werden kann, angebracht ist.
+b) Auf einem Segelfahrzeug von weniger als 20 m[^32] Länge dürfen die im Buchstaben a) dieser Regel vorgeschriebenen Lichter in einer dreifarbigen Laterne geführt werden, die an der Mastspitze oder in ihrer Nähe, wo sie am besten gesehen werden kann, angebracht ist.
 
 c) Ein Segelfahrzeug in Fahrt darf zusätzlich zu den im Buchstaben a) dieser Regel vorgeschriebenen Lichtern an der Mastspitze oder in ihrer Nähe, wo sie am besten gesehen werden können, zwei Rundumlichter senkrecht übereinander führen, und zwar das obere rot und das untere grün; diese Lichter dürfen jedoch nicht zusammen mit der im Buchstaben b) dieser Regel vorgesehenen dreifarbigen Laterne geführt werden.
 
@@ -507,17 +515,17 @@ a) Fischende Fahrzeuge in Fahrt oder vor Anker dürfen nur die in dieser Regel v
 
 b) Ein Trawler, d. h. ein Fahrzeug, das mit einem Schleppnetz oder einem anderen zum Fischfang verwendeten Fanggerät fischt, muss führen:
 
-- i) Zwei Rundumlichter senkrecht übereinander, das obere grün und das untere weiss oder ein Stundenglas; …[^29];
+- i) Zwei Rundumlichter senkrecht übereinander, das obere grün und das untere weiss oder ein Stundenglas; …[^33];
 - ii) ein Topplicht hinter und über dem grünen Rundumlicht; dies gilt nicht für ein Fahrzeug von weniger als 50 m Länge, es darf aber ein solches Licht führen;
 - iii) bei Fahrt durchs Wasser zusätzlich zu den in diesen Buchstaben vorgeschriebenen Lichtern Seitenlichter und ein Hecklicht.
 
 c) Nicht trawlende Fischereifahrzeuge müssen beim Fischen führen:
 
-- i) Zwei Rundumlichter senkrecht übereinander, das obere rot und das untere weiss oder ein Stundenglas; …[^30];
+- i) Zwei Rundumlichter senkrecht übereinander, das obere rot und das untere weiss oder ein Stundenglas; …[^34];
 - ii) bei ausgebrachtem Fanggerät, das waagrecht mehr als 150 m ins Wasser reicht, ein weisses Rundumlicht oder einen Kegel – Spitze oben – in Richtung des Fanggerätes;
 - iii) bei Fahrt durchs Wasser zusätzlich zu den in diesem Buchstaben vorgeschriebenen Lichtern Seitenlichter und ein Hecklicht.
 
-d)[^31] Die zusätzlich zu diesen Regeln in Anhang II beschriebenen Signale gelten für ein fischendes Fahrzeug, das sich in nächster Nähe anderer fischender Fahrzeuge befindet.
+d)[^35] Die zusätzlich zu diesen Regeln in Anhang II beschriebenen Signale gelten für ein fischendes Fahrzeug, das sich in nächster Nähe anderer fischender Fahrzeuge befindet.
 
 e) Ein nicht fischendes Fahrzeug darf nicht die in dieser Regel vorgeschriebenen, sondern nur die für ein Fahrzeug gleicher Länge vorgeschriebenen Lichter oder Signalkörper führen.
 
@@ -529,29 +537,29 @@ a) Ein manövrierunfähiges Fahrzeug muss führen:
 - ii) zwei Bälle oder ähnliche Signalkörper senkrecht übereinander dort, wo sie am besten gesehen werden können;
 - iii) bei Fahrt durchs Wasser zusätzlich zu den in diesem Buchstaben vorgeschriebenen Lichtern Seitenlichter und ein Hecklicht.
 
-b) Ein manövrierbehindertes Fahrzeug, mit Ausnahme eines Fahrzeugs beim Minenräumen[^32], muss führen:
+b) Ein manövrierbehindertes Fahrzeug, mit Ausnahme eines Fahrzeugs beim Minenräumen[^36], muss führen:
 
 - i) drei Rundumlichter senkrecht übereinander dort, wo sie am besten gesehen werden können. Das obere und das untere Licht müssen rot, das mittlere muss weiss sein;
 - ii) drei Signalkörper senkrecht übereinander dort, wo sie am besten gesehen werden können. Der obere und der untere Signalkörper müssen Bälle und der mittlere ein Rhombus sein;
-- iii) bei Fahrt durchs Wasser zusätzlich zu den in Ziffer i) vorgeschriebenen Lichtern ein Topplicht oder mehrere Topplichter sowie[^33] Seitenlichter und ein Hecklicht;
+- iii) bei Fahrt durchs Wasser zusätzlich zu den in Ziffer i) vorgeschriebenen Lichtern ein Topplicht oder mehrere Topplichter sowie[^37] Seitenlichter und ein Hecklicht;
 - iv) vor Anker zusätzlich zu den in den Ziffern i) und ii) vorgeschriebenen Lichtern oder Signalkörpern das Licht, die Lichter oder Signalkörper nach Regel 30.
 
-c)[^34] Ein schleppendes Maschinenfahrzeug muss während eines Schleppvorgangs, bei dem das schleppende Fahrzeug und sein Anhang erheblich behindert sind, vom Kurs abzuweichen, zusätzlich zu den in Regel 24 Buchstabe a) vorgeschriebenen Lichtern oder Signalkörpern die unter Buchstabe b) Ziffern i) und ii) dieser Regel vorgeschriebenen Lichter oder Signalkörper führen.
+c)[^38] Ein schleppendes Maschinenfahrzeug muss während eines Schleppvorgangs, bei dem das schleppende Fahrzeug und sein Anhang erheblich behindert sind, vom Kurs abzuweichen, zusätzlich zu den in Regel 24 Buchstabe a) vorgeschriebenen Lichtern oder Signalkörpern die unter Buchstabe b) Ziffern i) und ii) dieser Regel vorgeschriebenen Lichter oder Signalkörper führen.
 
-d) Ein manövrierbehindertes Fahrzeug, das baggert oder Unterwasserarbeiten ausführt, muss die im Buchstaben b) Ziffern i), ii) und iii)[^35] dieser Regel vorgeschriebenen Lichter und Signalkörper führen und bei Behinderung zusätzlich führen:
+d) Ein manövrierbehindertes Fahrzeug, das baggert oder Unterwasserarbeiten ausführt, muss die im Buchstaben b) Ziffern i), ii) und iii)[^39] dieser Regel vorgeschriebenen Lichter und Signalkörper führen und bei Behinderung zusätzlich führen:
 
 - i) Zwei rote Rundumlichter oder zwei Bälle senkrecht übereinander, die die Seite anzeigen, auf der die Behinderung besteht;
 - ii) zwei grüne Rundumlichter oder zwei Rhomben senkrecht übereinander, die die Passierseite für ein anderes Fahrzeug anzeigen;
-- iii)[^36] vor Anker an Stelle der Lichter oder des Signalkörpers nach Regel 30 die unter diesem Buchstaben vorgeschriebenen Lichter oder Signalkörper.
+- iii)[^40] vor Anker an Stelle der Lichter oder des Signalkörpers nach Regel 30 die unter diesem Buchstaben vorgeschriebenen Lichter oder Signalkörper.
 
-e)[^37] Macht die Grösse eines Fahrzeugs bei Taucherarbeiten es unmöglich, alle unter Buchstabe d) vorgeschriebenen Lichter und Signalkörper zu führen, so sind zu führen:
+e)[^41] Macht die Grösse eines Fahrzeugs bei Taucherarbeiten es unmöglich, alle unter Buchstabe d) vorgeschriebenen Lichter und Signalkörper zu führen, so sind zu führen:
 
 - i) drei Rundumlichter senkrecht übereinander dort, wo sie am besten gesehen werden können. Das obere und das untere Licht müssen rot, das mittlere muss weiss sein;
 - ii) die Flagge «A» des Internationalen Signalbuchs als Tafel von mindestens 1 Meter Höhe. Ihre Rundumsichtbarkeit muss sichergestellt sein.
 
-f)[^38] Ein Fahrzeug beim Minenräumen muss zusätzlich zu den in Regel 23 vorgeschriebenen Lichtern für Maschinenfahrzeuge oder zu den Lichtern oder dem Signalkörper nach Regel 30 für ein Fahrzeug vor Anker drei grüne Rundumlichter oder drei Bälle führen. Eines dieser Lichter oder einer dieser Signalkörper muss nahe dem Vormasttopp und eines oder einer an jedem Ende der vorderen Rah geführt werden. Diese Lichter oder Signalkörper zeigen an, dass es für andere Fahrzeuge gefährlich ist, sich dem Minenräumfahrzeug auf weniger als 1000 Meter zu nähern.
+f)[^42] Ein Fahrzeug beim Minenräumen muss zusätzlich zu den in Regel 23 vorgeschriebenen Lichtern für Maschinenfahrzeuge oder zu den Lichtern oder dem Signalkörper nach Regel 30 für ein Fahrzeug vor Anker drei grüne Rundumlichter oder drei Bälle führen. Eines dieser Lichter oder einer dieser Signalkörper muss nahe dem Vormasttopp und eines oder einer an jedem Ende der vorderen Rah geführt werden. Diese Lichter oder Signalkörper zeigen an, dass es für andere Fahrzeuge gefährlich ist, sich dem Minenräumfahrzeug auf weniger als 1000 Meter zu nähern.
 
-g)[^39] Fahrzeuge von weniger als 12 Meter Länge, mit Ausnahme solcher Fahrzeuge, die Taucherarbeiten durchführen, brauchen die in dieser Regel vorgeschriebenen Lichter und Signalkörper nicht zu führen.
+g)[^43] Fahrzeuge von weniger als 12 Meter Länge, mit Ausnahme solcher Fahrzeuge, die Taucherarbeiten durchführen, brauchen die in dieser Regel vorgeschriebenen Lichter und Signalkörper nicht zu führen.
 
 h) Die in dieser Regel vorgeschriebenen Signale sind keine Notsignale, durch die Hilfeleistung verlangt wird. Solche Signale sind im Anhang IV dieser Regelung enthalten.
 
@@ -565,7 +573,7 @@ a) Ein Fahrzeug im Lotsendienst muss führen:
 
 - i) An der Mastspitze oder in ihrer Nähe zwei Rundumlichter senkrecht übereinander, das obere weiss und das untere rot;
 - ii) in Fahrt zusätzlich Seitenlichter und ein Hecklicht;
-- iii)[^40] vor Anker zusätzlich zu den unter Ziffer i) vorgeschriebenen Lichtern das Licht oder die Lichter oder den Signalkörper, die in Regel 30 für Fahrzeuge vor Anker vorgeschrieben sind.
+- iii)[^44] vor Anker zusätzlich zu den unter Ziffer i) vorgeschriebenen Lichtern das Licht oder die Lichter oder den Signalkörper, die in Regel 30 für Fahrzeuge vor Anker vorgeschrieben sind.
 
 b) Ein nicht im Lotsendienst eingesetztes Lotsenfahrzeug muss die Lichter oder Signalkörper eines vergleichbaren Fahrzeugs gleicher Länge führen.
 
@@ -585,13 +593,13 @@ d) Ein auf Grund sitzendes Fahrzeug muss die im Buchstaben a) oder b) dieser Reg
 - i) zwei rote Rundumlichter senkrecht übereinander;
 - ii) drei Bälle senkrecht übereinander.
 
-e) Ein vor Anker liegendes…[^41] Fahrzeug von weniger als 7 m Länge, das sich nicht in einem engen Fahrwasser, Fahrrinne oder auf einer Reede oder in der Nähe davon oder dort befindet, wo andere Fahrzeuge in der Regel fahren, braucht nicht die in Buchstaben a) und b) vorgeschriebenen Lichter oder den dort vorgeschriebenen Signalkörper[^42] zu führen.
+e) Ein vor Anker liegendes…[^45] Fahrzeug von weniger als 7 m Länge, das sich nicht in einem engen Fahrwasser, Fahrrinne oder auf einer Reede oder in der Nähe davon oder dort befindet, wo andere Fahrzeuge in der Regel fahren, braucht nicht die in Buchstaben a) und b) vorgeschriebenen Lichter oder den dort vorgeschriebenen Signalkörper[^46] zu führen.
 
-f)[^43] Ein Fahrzeug von weniger als 12 Meter Länge auf Grund braucht nicht die unter Buchstabe d) Ziffern i) und ii) vorgeschriebenen Lichter oder Signalkörper zu führen.
+f)[^47] Ein Fahrzeug von weniger als 12 Meter Länge auf Grund braucht nicht die unter Buchstabe d) Ziffern i) und ii) vorgeschriebenen Lichter oder Signalkörper zu führen.
 
-## Regel 31Wasserflugzeuge
+## Regel 31[^48]Wasserflugzeuge
 
-Ist es für ein Wasserflugzeug undurchführbar, Lichter und Signalkörper mit den Eigenschaften oder in der Anordnung zu führen, wie sie in den Regeln dieses Teils vorgeschrieben sind, muss es hinsichtlich der Eigenschaften und der Anordnung möglichst ähnliche Lichter und Signalkörper führen.
+Kann ein Wasserflugzeug oder ein Bodeneffektfahrzeug keine Lichter oder Signalkörper führen, deren Eigenschaften oder Anordnung den Regeln dieses Teils entsprechen, so muss es Lichter und Signalkörper führen, deren Eigenschaften und Anordnung diesen so weit wie möglich vergleichbar sind.
 
 # Teil D – Schall- und Lichtsignale
 
@@ -605,7 +613,7 @@ c) Der Ausdruck «langer Ton» bezeichnet einen Ton von 4 bis 6 Sekunden Dauer.
 
 ## Regel 33Ausrüstung für die Abgabe von Schallsignalen
 
-a) Ein Fahrzeug von 12 m Länge oder mehr muss mit einer Pfeife und einer Glocke und ein Fahrzeug von 100 m Länge oder mehr zusätzlich mit einem Gong versehen sein, dessen Ton und Klang nicht mit dem der Glocke verwechselt werden kann. Die Pfeife, die Glocke und der Gong müssen den Anforderungen im Anhang III zu diesen Regeln entsprechen. Die Glocke und der Gong oder beide können durch eine andere Einrichtung ersetzt werden, die die entsprechenden Schalleigenschaften besitzt, vorausgesetzt, dass die Abgabe der erforderlichen Signale von Hand immer möglich ist.
+a)[^49] Ein Fahrzeug von 12 m Länge oder mehr muss mit einer Pfeife, ein Fahrzeug von 20 m Länge oder mehr zusätzlich zur Pfeife mit einer Glocke und ein Fahrzeug von 100 m Länge oder mehr zusätzlich mit einem Gong versehen sein, dessen Ton und Klang nicht mit dem der Glocke verwechselt werden kann. Die Pfeife, die Glocke und der Gong müssen den Anforderungen im Anhang III zu diesen Regeln entsprechen. Die Glocke und der Gong oder beide können durch eine andere Einrichtung ersetzt werden, die die entsprechenden Schalleigenschaften besitzt, vorausgesetzt, dass die Abgabe der erforderlichen Signale von Hand immer möglich ist.
 
 b) Ein Fahrzeug von weniger als 12 m Länge braucht die im Buchstaben a) dieser Regel vorgeschriebenen Schallsignalanlagen nicht mitzuführen, muss in diesem Fall aber mit anderen Möglichkeiten zum Geben eines kräftigen Schallsignales versehen sein.
 
@@ -623,8 +631,8 @@ b) Ein Fahrzeug darf die im Buchstaben a) vorgeschriebenen Schallsignale zusätz
   Diese Lichtsignale müssen folgende Bedeutung haben:
   - – ein Blitz bedeutet: «Ich ändere meinen Kurs nach Steuerbord»;
   - – zwei Blitze bedeuten: «Ich ändere meinen Kurs nach Backbord»;
-  - – drei Blitze bedeuten: «Ich lasse meinen Antrieb rückwärts laufen»;
-- ii) Die Dauer eines Blitzes muss etwa eine Sekunde betragen, die Pause zwischen den Blitzen etwa eine Sekunde und die Pause zwischen aufeinanderfolgenden Signalen nicht weniger als 10 Sekunden;
+  - – drei Blitze bedeuten: «Ich lasse meinen Antrieb rückwärts laufen».
+- ii) Die Dauer eines Blitzes muss etwa eine Sekunde betragen, die Pause zwischen den Blitzen etwa eine Sekunde und die Pause zwischen aufeinanderfolgenden Signalen nicht weniger als 10 Sekunden.
 - iii) Das für dieses Signal verwendete Licht muss, wenn es geführt wird, ein weisses Rundumlicht sein, das mindestens 5 Meilen sichtbar ist, und muss den Vorschriften des Anhanges I entsprechen.
 
 c) Haben Fahrzeuge in einem engen Kanal oder Fahrwasser einander in Sicht:
@@ -653,33 +661,35 @@ b) Ein Maschinenfahrzeug in Fahrt, das seine Maschine gestoppt hat und keine Fah
 
 c) Ein manövrierunfähiges Fahrzeug, ein manövrierbehindertes Fahrzeug, ein durch seinen Tiefgang behindertes Fahrzeug, ein Segelfahrzeug, ein fischendes Fahrzeug und ein Fahrzeug, das ein anderes Fahrzeug schleppt oder schiebt, müssen anstelle der in den Buchstaben a) oder b) dieser Regel vorgeschriebenen Signale mindestens alle 2 Minuten drei aufeinanderfolgende Töne – lang, kurz, kurz – geben.
 
-d)[^44] Ein fischendes Fahrzeug vor Anker und ein manövrierbehindertes Fahrzeug, das bei der Ausführung seiner Arbeiten vor Anker liegt, müssen an Stelle der unter Buchstabe g) vorgeschriebenen Signale das unter Buchstabe c) vorgeschriebene Signal geben.
+d)[^50] Ein fischendes Fahrzeug vor Anker und ein manövrierbehindertes Fahrzeug, das bei der Ausführung seiner Arbeiten vor Anker liegt, müssen an Stelle der unter Buchstabe g) vorgeschriebenen Signale das unter Buchstabe c) vorgeschriebene Signal geben.
 
-e)[^45] Ein geschlepptes Fahrzeug oder das letzte bemannte Fahrzeug eines Schleppzugs muss mindestens alle 2 Minuten vier aufeinanderfolgende Töne – lang, kurz, kurz, kurz – geben. Dieses Signal muss möglichst unmittelbar nach dem Signal des schleppenden Fahrzeugs gegeben werden.
+e)[^51] Ein geschlepptes Fahrzeug oder das letzte bemannte Fahrzeug eines Schleppzugs muss mindestens alle 2 Minuten vier aufeinanderfolgende Töne – lang, kurz, kurz, kurz – geben. Dieses Signal muss möglichst unmittelbar nach dem Signal des schleppenden Fahrzeugs gegeben werden.
 
-f)[^46] Wenn ein schiebendes und ein davor geschobenes Fahrzeug starr miteinander zu einer zusammengesetzten Einheit verbunden sind, gelten sie als ein Maschinenfahrzeug und müssen die in den Buchstaben a) oder b) dieser Regel vorgeschriebenen Signale geben.
+f)[^52] Wenn ein schiebendes und ein davor geschobenes Fahrzeug starr miteinander zu einer zusammengesetzten Einheit verbunden sind, gelten sie als ein Maschinenfahrzeug und müssen die in den Buchstaben a) oder b) dieser Regel vorgeschriebenen Signale geben.
 
-g)[^47] Ein Fahrzeug vor Anker muss mindesten jede Minute ungefähr 5 Sekunden lang rasch die Glocke läuten. Ein Fahrzeug von 100 m Länge oder mehr muss die Glocke auf dem Vorschiff läuten und unmittelbar danach auf dem Achterschiff ungefähr 5 Sekunden lang den Gong schlagen. Ein Fahrzeug vor Anker darf ausserdem drei aufeinanderfolgende Töne – kurz, lang, kurz – geben, um einem sich nähernden Fahrzeug seinen Standort anzuzeigen und es vor einem möglichen Zusammenstoss zu warnen.
+g)[^53] Ein Fahrzeug vor Anker muss mindesten jede Minute ungefähr 5 Sekunden lang rasch die Glocke läuten. Ein Fahrzeug von 100 m Länge oder mehr muss die Glocke auf dem Vorschiff läuten und unmittelbar danach auf dem Achterschiff ungefähr 5 Sekunden lang den Gong schlagen. Ein Fahrzeug vor Anker darf ausserdem drei aufeinanderfolgende Töne – kurz, lang, kurz – geben, um einem sich nähernden Fahrzeug seinen Standort anzuzeigen und es vor einem möglichen Zusammenstoss zu warnen.
 
-h)[^48] Ein auf Grund sitzendes Fahrzeug muss das Glockensignal und erforderlichenfalls das Gongsignal entsprechend Buchstabe g)[^49] dieser Regel geben, sowie ferner unmittelbar vor und nach dem Glockenläuten drei scharf voneinander getrennte Glockenschläge. Ein auf Grund sitzendes Fahrzeug darf zusätzlich ein geeignetes Pfeifsignal geben.
+h)[^54] Ein auf Grund sitzendes Fahrzeug muss das Glockensignal und erforderlichenfalls das Gongsignal entsprechend Buchstabe g)[^55] dieser Regel geben, sowie ferner unmittelbar vor und nach dem Glockenläuten drei scharf voneinander getrennte Glockenschläge. Ein auf Grund sitzendes Fahrzeug darf zusätzlich ein geeignetes Pfeifsignal geben.
 
-i)[^50] Ein Fahrzeug von weniger als 12 m Länge braucht die oben erwähnten Signale nicht zu geben, muss dann aber mindestens alle 2 Minuten ein anderes kräftiges Schallsignal geben.
+i) [^56] Ein Fahrzeug von 12 m Länge oder mehr, aber weniger als 20 m Länge muss die in den Buchstaben g) und h) dieser Regel vorgeschriebenen Glockensignale nicht geben. Es muss dann allerdings mindestens alle 2 Minuten ein anderes kräftiges Schallsignal geben.
 
-j)[^51] Ein Lotsenfahrzeug im Lotsendienst darf zusätzlich zu den in den Buchstaben a), b) oder g)[^52] dieser Regel vorgeschriebenen Signalen ein Erkennungssignal von vier kurzen Tönen geben.
+j)[^57] Ein Fahrzeug von weniger als 12 m Länge braucht die oben erwähnten Signale nicht zu geben, muss dann aber mindestens alle 2 Minuten ein anderes kräftiges Schallsignal geben.
+
+k)[^58] Ein Lotsenfahrzeug im Lotsendienst darf zusätzlich zu den in den Buchstaben a), b) oder g)[^59] dieser Regel vorgeschriebenen Signalen ein Erkennungssignal von vier kurzen Tönen geben.
 
 ## Regel 36Hinweissignale
 
-Ein Fahrzeug darf, wenn es erforderlich ist, um die Aufmerksamkeit eines anderen Fahrzeugs zu erregen, Licht- oder Schallsignale geben, die nicht mit anderen in diesen Regeln vorgesehenen Signalen verwechselt werden können, oder darf seinen Scheinwerfer direkt auf die Gefahr richten, ohne dadurch das andere Fahrzeug zu verwirren. Jedes Licht, das die Aufmerksamkeit eines anderen Fahrzeugs erregen soll, muss so beschaffen sein, dass es nicht mit einem Schifffahrtszeichen verwechselt werden kann. Für die Zwecke dieser Regel ist die Verwendung von hoher Lichtstärke bei unterbrochenen Lichtern oder Drehlichtern, zum Beispiel Lichter mit umlaufender Blendscharte, zu vermeiden.[^53]
+Ein Fahrzeug darf, wenn es erforderlich ist, um die Aufmerksamkeit eines anderen Fahrzeugs zu erregen, Licht- oder Schallsignale geben, die nicht mit anderen in diesen Regeln vorgesehenen Signalen verwechselt werden können, oder darf seinen Scheinwerfer direkt auf die Gefahr richten, ohne dadurch das andere Fahrzeug zu verwirren. Jedes Licht, das die Aufmerksamkeit eines anderen Fahrzeugs erregen soll, muss so beschaffen sein, dass es nicht mit einem Schifffahrtszeichen verwechselt werden kann. Für die Zwecke dieser Regel ist die Verwendung von hoher Lichtstärke bei unterbrochenen Lichtern oder Drehlichtern, zum Beispiel Lichter mit umlaufender Blendscharte, zu vermeiden.[^60]
 
 ## Regel 37Notzeichen
 
-Ein in Not befindliches Fahrzeug, das Hilfe anfordert, muss die im Anhang IV dieser Regel beschriebenen[^54] Signale benutzen oder zeigen.
+Ein in Not befindliches Fahrzeug, das Hilfe anfordert, muss die im Anhang IV dieser Regel beschriebenen[^61] Signale benutzen oder zeigen.
 
 # Teil E – Befreiungen
 
 ## Regel 38Befreiungen
 
-Ein Fahrzeug (oder eine Fahrzeugklasse), das vor dem Inkrafttreten dieser Regelung auf Kiel gelegt wurde oder sich in einem entsprechenden Bauzustand befand, kann unter der Voraussetzung, dass es den Erfordernissen der Internationalen Regeln zur Verhütung von Zusammenstössen auf See, 1960[^55] entspricht, von der Befolgung der vorliegenden Regelung wie folgt befreit werden:
+Ein Fahrzeug (oder eine Fahrzeugklasse), das vor dem Inkrafttreten dieser Regelung auf Kiel gelegt wurde oder sich in einem entsprechenden Bauzustand befand, kann unter der Voraussetzung, dass es den Erfordernissen der Internationalen Regeln zur Verhütung von Zusammenstössen auf See, 1960[^62] entspricht, von der Befolgung der vorliegenden Regelung wie folgt befreit werden:
 
 a) Die Anbringung der Lichter mit den in Regel 22 vorgeschriebenen Tragweiten innerhalb von 4 Jahren nach dem Tage des Inkrafttretens dieser Regelung.
 
@@ -696,19 +706,19 @@ f) Die Anbringung der Seitenlichter aufgrund der Vorschriften des Abschnittes 2 
 
 g) Die im Anhang III vorgeschriebenen Anforderungen an Schallsignalanlagen innerhalb von 9 Jahren nach dem Tage des Inkrafttretens dieser Regelung.
 
-h)[^56] Dauernde Befreiung von der Versetzung der Rundumlichter nach den Vorschriften des Abschnitts 9 Buchstabe b) des Anhanges I.
+h)[^63] Dauernde Befreiung von der Versetzung der Rundumlichter nach den Vorschriften des Abschnitts 9 Buchstabe b) des Anhanges I.
 
 Anhang I
 
 # Anordnung und technische Einzelheiten <br>der Lichter und Signalkörper
 
-1. Begriffsbestimmung
+## 1. Begriffsbestimmung
 
 Der Ausdruck « Höhe über dem Schiffskörper» bezeichnet die Höhe über dem obersten durchlaufenden Deck. Diese Höhe ist von einem Punkt aus zu messen, der senkrecht unter dem Anbringungsort des Lichtes liegt.
 
-2. Senkrechte Anordnung und senkrechter Abstand der Lichter
+## 2. Senkrechte Anordnung und senkrechter Abstand der Lichter
 
-a) Auf einem Maschinenfahrzeug von 20 m Länge oder mehr müssen die Topplichter wie folgt angebracht sein.
+a) Auf einem Maschinenfahrzeug von 20 m Länge oder mehr müssen die Topplichter wie folgt angebracht sein:
 
 - i) Das vordere Topplicht oder, wenn nur ein Topplicht vorhanden ist, dieses Licht, in einer Höhe von mindestens 6 m über dem Schiffskörper und, wenn das Fahrzeug breiter als 6 m ist, in einer der Breite des Fahrzeugs mindestens gleichkommenden Höhe; es braucht jedoch nicht höher als 12 m über dem Schiffskörper angebracht zu sein.
 - ii) Wenn zwei Topplichter geführt werden, muss das hintere Topplicht mindestens 4,5 m höher als das vordere Topplicht angebracht sein.
@@ -738,7 +748,7 @@ j) Das untere der beiden Rundumlichter, die für fischende Fahrzeuge vorgeschrie
 
 k) Wenn zwei Ankerlichter geführt werden, muss sich das in Regel 30 Buchstabe a) Ziffer i) vordere mindestens 4,5 m über dem hinteren befinden. Auf einem Fahrzeug von mehr als 50 m Länge muss sich das vordere Ankerlicht mindestens 6 m über dem Schiffskörper befinden.
 
-3. Waagerechte Anordnung und waagerechter Abstand der Lichter
+## 3. Waagerechte Anordnung und waagerechter Abstand der Lichter
 
 a) Sind zwei Topplichter für ein Maschinenfahrzeug vorgeschrieben, muss der waagerechte Abstand zwischen den Lichtern mindesten der halben Fahrzeuglänge entsprechen, braucht jedoch nicht mehr als 100 m zu betragen. Das vordere Topplicht darf nicht weiter vom Vordersteven entfernt angebracht sein als ein Viertel der Fahrzeuglänge.
 
@@ -748,17 +758,17 @@ c) Wenn die in Regel 27 Buchstabe b) Ziffer i) oder Regel 28 vorgeschriebenen Li
 
 d) Ist für ein Maschinenfahrzeug nur ein Topplicht vorgeschrieben, so ist dieses Licht vorlicher als mittschiffs anzubringen; ein Fahrzeug von weniger als 20 Meter Länge braucht dieses Licht jedoch nicht vorlicher als mittschiffs anzubringen, muss es aber möglichst weit vorn führen.
 
-4. Einzelheiten der Anordnung von richtungsanzeigenden Lichtern <br>für Fischereifahrzeuge und Fahrzeuge, die Bagger- und Unterwasserarbeiten ausführen
+## 4. Einzelheiten der Anordnung von richtungsanzeigenden Lichtern <br>für Fischereifahrzeuge und Fahrzeuge, die Bagger- und Unterwasserarbeiten ausführen
 
 a) Das Licht, das die Richtung des von einem fischenden Fahrzeug entsprechend Regel 26 Buchstabe c) Ziffer ii) ausgelegten Fanggerätes anzeigt, muss in einem waagerechten Abstand von mindestens 2 m und nicht mehr als 6 m von beiden roten und weissen Rundumlichtern angebracht sein. Dieses Licht darf nicht früher als das in Regel 26 Buchstabe c) Ziffer i) vorgeschriebene weisse Rundumlicht und nicht tiefer als die Seitenlichter angebracht sein.
 
 b) Die Lichter und Signalkörper eines Fahrzeugs, das baggert oder Unterwasserarbeiten ausführt, die entsprechend Regel 27 Buchstabe d) Ziffer i) und ii) die behinderte Seite und/oder die Passierseite anzeigen, müssen im grösstmöglichen waagerechten Abstand von den in Regel 27 Buchstabe b) Ziffern i) und ii) vorgeschriebenen Lichtern oder Signalkörpern, keinesfalls jedoch in einem Abstand von weniger als 2 m, angebracht sein. In keinem Fall darf das obere dieser Lichter oder Signalkörper höher als das untere der drei in Regel 27 Buchstabe b) Ziffern i) und ii) vorgeschriebenen Lichter oder Signalkörper angebracht sein.
 
-5. Abschirmungen für Seitenlichter
+## 5. Abschirmungen für Seitenlichter
 
 Die Seitenlichter von Schiffen von 20 und mehr Meter Länge müssen an der Binnenbordseite mit mattschwarz gestrichenen Abschirmungen versehen sein und den Anforderungen des Abschnittes 9 dieses Anhanges entsprechen. Auf Schiffen von weniger als 20 Meter Länge müssen die Seitenlichter an der Binnenbordseite mit mattschwarz gestrichenen Abschirmungen versehen sein, wenn dies zur Erfüllung der Vorschriften des Abschnitts 9 erforderlich ist. Doppelfarbige Laternen mit einer vertikalen Wendel und einer sehr schmalen Trennung der grünen und roten Ausstrahlungsbereiche brauchen nicht mit äusseren Abschirmungen versehen sein.
 
-6. Signalkörper
+## 6. Signalkörper
 
 a) Signalkörper müssen schwarz sein und die folgenden Abmessungen besitzen:
 
@@ -771,7 +781,7 @@ b) Der waagerechte Abstand zwischen Signalkörpern muss mindestens 1,5 m betrage
 
 c) Auf einem Fahrzeug von weniger als 20 m Länge dürfen Signalkörper geringerer Abmessungen, die im Verhältnis zur Grösse des Fahrzeugs angemessen sind, verwendet und der Abstand zwischen ihnen entsprechend verringert werden.
 
-7. Festlegung der Farbe der Lichter
+## 7. Festlegung der Farbe der Lichter
 
 Die Farbart aller Navigationslichter muss den folgenden Normwerten entsprechen, die innerhalb der Grenzen der Bereiche, die für jede Farbe von der Internationalen Beleuchtungskommission (CIE) in der Farbtafel festgelegt worden sind.
 
@@ -791,7 +801,7 @@ Die Grenzen der einzelnen Farbbereiche werden durch die nachstehend aufgeführte
 |  | x | 0.612 | 0.618 | 0.575 | 0.575 |  |  |
 |  | y | 0.382 | 0.382 | 0.425 | 0.406 |  |  |
 
-8. Lichtstärke der Lichter
+## 8. Lichtstärke der Lichter
 
 a) Die Mindestlichtstärke der Lichter wird durch folgende Gleichung bestimmt:
 
@@ -806,7 +816,7 @@ darin bedeutet
 | D | = | die Tragweite in sm |
 | K | = | den Sichtwert<br>Für die vorgeschriebenen Lichter ist K = 0,8, entsprechend einer meteorologischen Sichtweite von ungefähr 13 sm |
 
-b) Eine Auswahl von Werten, die nach dieser Gleichung berechnet sind, ist in der folgenden Tabelle wiedergegeben
+b) Eine Auswahl von Werten, die nach dieser Gleichung berechnet sind, ist in der folgenden Tabelle wiedergegeben:
 
 | Tragweite in sm <br><br>D | Lichtstärke in Candela <br>K = 0,8 <br>I |
 |---|---|
@@ -818,40 +828,51 @@ b) Eine Auswahl von Werten, die nach dieser Gleichung berechnet sind, ist in d
 | 6 | 94 |
 | *Anmerkung:* die grösste Lichtstärke der Navigationslichter sollte begrenzt sein, um <br>unerwünschte Blendungen zu vermeiden. Dies darf nicht durch eine variable Steuerung der Lichtstärke bewirkt werden. |  |
 
-9. Waagerechte Lichtverteilung
+## 9. Waagerechte Lichtverteilung
 
 - a) i) Nach voraus müssen die auf dem Fahrzeug angebrachten Seitenlichter die geforderten Mindestlichtstärken besitzen. Die Lichtstärken müssen in einem Bereich zwischen 1° und 3° ausserhalb des vorgeschriebenen Ausstrahlungswinkels auf nahezu Null abfallen.
 - ii) Für Heck- und Topplichter und für Seitenlichter 22,5° achterlicher als querab müssen die geforderten Mindestlichtstärken über einen Horizontbogen bis zu 5° innerhalb des in Regel 21 vorgeschriebenen Ausstrahlungsbereiches erhalten bleiben. Von 5° ab innerhalb des vorgeschriebenen Ausstrahlungsbereiches darf die Lichtstärke um 50% bis zu den vorgeschriebenen Grenzen abnehmen; sie muss ständig abnehmen, um schliesslich bei nicht mehr als 5° ausserhalb des vorgeschriebenen Ausstrahlungswinkels nahezu Null zu erreichen.
 - b) i) Rundumlichter müssen so angebracht sein, dass sie nicht durch Masten, Mastverlängerungen oder Bauteile innerhalb eines Ausstrahlungsbereiches von mehr als 6° verdeckt werden, und zwar mit Ausnahme der Ankerlichter nach Regel 30, die nicht in einer Höhe über dem Schiffskörper angebracht zu werden brauchen, soweit es unausführbar ist.
 - ii) Ist die Einhaltung der Ziffer i durch Führen nur eines Rundumlichtes nicht möglich, so sind zwei in geeigneter Weise angebrachte oder abgeschirmte Rundumlichter zu verwenden, so dass sie aus einer Entfernung von einer Seemeile möglichst als ein Licht erscheinen.
 
-10. Senkrechte Lichtverteilung
+## 10. Senkrechte Lichtverteilung
 
-a) Die senkrechten Ausstrahlungsbereiche angebrachter elektrisch betriebener Lichter müssen mit Ausnahme der Lichter von Segelfahrzeugen in Fahrt sicherstellen, dass
+a) Die senkrechten Ausstrahlungsbereiche angebrachter elektrisch betriebener Lichter müssen mit Ausnahme der Lichter von Segelfahrzeugen in Fahrt sicherstellen, dass:
 
-- i) mindestens die erforderliche Mindestlichtstärke im Bereich von 5° über bis 5° unter der Waagerechten erhalten bleibt.
+- i) mindestens die erforderliche Mindestlichtstärke im Bereich von 5° über bis 5° unter der Waagerechten erhalten bleibt;
 - ii) mindestens 60 % der erforderlichen Mindestlichtstärke im Bereich von 7,5° über bis 7,5° unter der Waagerechten erhalten bleibt.
 
-b) Bei Segelfahrzeugen in Fahrt müssen die senkrechten Ausstrahlungsbereiche angebrachter elektrisch betriebener Lichter sicherstellen, dass
+b) Bei Segelfahrzeugen in Fahrt müssen die senkrechten Ausstrahlungsbereiche angebrachter elektrisch betriebener Lichter sicherstellen, dass:
 
 - i) mindestens die erforderliche Mindestlichtstärke im Bereich von 5° über bis 5° unter der Waagerechten erhalten bleibt;
 - ii) mindestens 50% der erforderlichen Mindestlichtstärke im Bereich von 25° über bis 25° unter der Waagerechten erhalten bleibt.
 
 c) Bei anderen als elektrisch betriebenen Lichtern muss diesen Anforderungen so weit wie möglich entsprochen werden.
 
-11. Lichtstärke nicht elektrisch betriebener Lichter
+## 11. Lichtstärke nicht elektrisch betriebener Lichter
 
 Nicht elektrisch betriebene Lichter müssen so weit wie möglich den Mindestlichtstärken entsprechen, die in der Tabelle in Abschnitt 8 dieses Anhanges enthalten sind.
 
-12. Manöverlichter
+## 12. Manöverlichter
 
 Ungeachtet der Vorschriften des Abschnittes 2 Buchstabe f) dieses Anhanges muss das in Regel 34 Buchstabe b) beschriebene Manöverlicht in derselben vorderen und hinteren Vertikalebene wie das Topplicht oder die Topplichter angebracht sein, und zwar, soweit durchführbar, in einer Mindesthöhe von 2 m senkrecht über dem vorderen Topplicht, vorausgesetzt, dass das Manöverlicht mindestens 2 m senkrecht über oder unter dem hinteren Topplicht geführt werden muss. Auf Fahrzeugen mit nur einem Topplicht muss das Manöverlicht wenn es geführt wird, in einem senkrechten Abstand von mindestens 2 m vom Topplicht dort geführt werden, wo es am besten gesehen werden kann.
 
-13. Hochgeschwindigkeitsfahrzeuge
+## 13. Hochgeschwindigkeitsfahrzeuge[^64]
 
-Das Topplicht eines Hochgeschwindigkeitsfahrzeugs kann in niedrigerer Höhe im Verhältnis zur Breite des Fahrzeugs angebracht werden als unter Abschnitt 2 Buchstabe a Ziffer i vorgeschrieben; allerdings darf der Basiswinkel des gleichschenkligen Dreiecks, das durch die Seitenlichter und das Topplicht gebildet wird, in Vorderansicht nicht weniger als 27° betragen.
+a) Das Topplicht eines Hochgeschwindigkeitsfahrzeugs kann in niedrigerer Höhe im Verhältnis zur Breite des Fahrzeugs angebracht werden als in Abschnitt 2 Buchstabe a) Ziffer i) vorgeschrieben; allerdings darf der Basiswinkel des gleichschenkligen Dreiecks, das durch die Seitenlichter und das Topplicht gebildet wird, in Vorderansicht nicht weniger als 27° betragen.
 
-14. Genehmigung
+b) Bei Hochgeschwindigkeitsfahrzeugen von 50 m Länge und mehr kann der in Abschnitt 2 Buchstabe a) Ziffer ii) vorgeschriebene senkrechte Abstand zwischen Fockmast- und Hauptmastlicht von 4,5 m verändert werden, sofern ein solcher Abstand nicht unter dem durch die folgende Formel ermittelten Wert liegt:
+
+y=(a+ 17ψ)C1000+2
+
+Dabei gilt:
+
+- y ist die Höhe des Hauptmastlichtes über dem Fockmastlicht in Metern;
+- a ist die Höhe des Fockmastlichtes über der Wasseroberfläche unter Betriebsbedingungen in Metern;
+- ψ ist der Trimm unter Betriebsbedingungen in Grad;
+- C ist der waagerechte Abstand der Topplichter in Metern.
+
+## 14. Genehmigung
 
 Die Konstruktion der Lichter und Signalkörper sowie die Anbringung der Lichter an Bord müssen den Anforderungen der zuständigen Behörde des Staates entsprechen, dessen Flagge das Fahrzeug zu führen berechtigt ist.
 
@@ -859,11 +880,11 @@ Anhang II
 
 # Zusätzliche Signale für in nächster Nähe <br>fischende Fischereifahrzeuge
 
-1. Allgemeines
+## 1. Allgemeines
 
 Die hier aufgeführten Lichter müssen, wenn sie in Übereinstimmung mit Regel 26 Buchstabe d) gezeigt werden, dort angebracht sein, wo sie am besten gesehen werden können. Sie müssen mindestens in einem Abstand von 0,9 m, jedoch niedriger als die Lichter angebracht sein, die in Regel 26 Buchstabe b) Ziffer i) und Buchstabe c) Ziffer i) vorgeschrieben sind. Die Lichter müssen über den ganzen Horizont in einer Entfernung von mindestens 1 sm sichtbar sein, jedoch in einer geringeren Entfernung als die Lichter, die in diesen Regeln für fischende Fahrzeuge vorgeschrieben sind.
 
-2. Signale für Trawler
+## 2. Signale für Trawler
 
 a) Fahrzeuge von 20 oder mehr Meter Länge zeigen beim Trawlen, gleichviel ob mit pelagischen Netzen oder mit Grundschleppnetzen:
 
@@ -878,7 +899,7 @@ b) Jedes Fahrzeug von 20 oder mehr Meter Länge, das im Gespann trawlt, zeigt:
 
 c) Ein Fahrzeug von weniger als 20 Meter Länge darf beim Trawlen, gleichviel ob es ein pelagisches Netz oder ein Grundschleppnetz verwendet oder im Gespann trawlt, die nach den Buchstaben a oder b vorgeschriebenen Lichter führen.
 
-3. Signale für die Fischerei mit Ringwaden
+## 3. Signale für die Fischerei mit Ringwaden
 
 Fahrzeuge, die mit Ringwaden fischen, dürfen zwei gelbe Lichter senkrecht übereinander zeigen. Diese Lichter müssen abwechselnd jede Sekunde derart blinken, dass das obere an ist, wenn das untere aus ist und umgekehrt. Diese Lichter dürfen nur gezeigt werden, solange das Fahrzeug durch sein Fanggerät behindert ist.
 
@@ -886,13 +907,11 @@ Anhang III
 
 # Technische Einzelheiten von Schallsignalanlagen
 
-1. Pfeifen
+## 1. Pfeifen
 
 a) Frequenzen und Hörweiten
 
-Die Grundfrequenz des Signals muss im Bereich von 70–700 Hz liegen.
-
-Die Hörweite eines Pfeifensignals muss aus denjenigen Frequenzen bestimmt werden, die die Grundfrequenz und/oder eine oder mehrere höhere Frequenzen einschliessen können, welche im Bereich von 180-700 Hz (±1%) liegen und die den im unterstehenden Abschnitt 1 Buchstabe c) angegebenen Schalldruckpegel erreichen.
+Die Grundfrequenz des Signals muss im Bereich von 70–700 Hz liegen. Die Hörweite eines Pfeifensignals muss aus denjenigen Frequenzen bestimmt werden, welche die Grundfrequenz und/oder eine oder mehrere höhere Frequenzen einschliessen können, die im Bereich von 180–700 Hz (± 1 %) für ein Schiff von 20 m Länge und mehr oder von 180–2100 Hz (± 1 %) für ein Schiff von weniger als 20 m Länge liegen und die unter Buchstabe c) angegebenen Schalldruckpegel erreichen.
 
 b) Grenzen der Grundfrequenzen
 
@@ -904,24 +923,26 @@ Um eine grosse Verschiedenheit der Eigenschaften von Pfeifen sicherzustellen, mu
 
 c) Stärke und Hörweite der Schallsignale
 
-Eine auf einem Schiff angebrachte Pfeife muss in der Richtung ihrer grössten Stärke und in einer Entfernung von 1 m von ihr einen Schalldruckpegel von mindestens einem Terzband innerhalb des Frequenzbereichs von 180-700 Hz (±1 %) erreichen, der mindestens dem in der folgenden Tabelle angegebenen Wert entspricht.
+Eine auf einem Schiff angebrachte Pfeife muss in der Richtung ihrer grössten Stärke und in einer Entfernung von 1 m von ihr einen Schalldruckpegel von mindestens einem Terzband innerhalb des Frequenzbereichs von 180–700 Hz (± 1 %) bei Schiffen von 20 m Länge und mehr oder von 180–2100 Hz (± 1 %) bei Schiffen von weniger als 20 m Länge erreichen, der mindestens dem in der folgenden Tabelle angegebenen Wert entspricht.
 
-| Länge des Fahrzeugs in m | Terzbandpegel in <br>1 m Abstand in dB, <br>bezogen auf <br>2 × 10<sup>–5</sup>N/m<sup>2</sup> | Hörweite <br>in sm |
+| Länge des Fahrzeugs in m | Terzbandpegel<br>in 1 m Abstand in dB, <br>bezogen auf <br>2 × 10<sup>–5</sup> N/m<sup>2</sup> | Hörweite<br>in Seemeilen |
 |---|---|---|
 | 200 oder mehr | 143 | 2 |
-| 75 jedoch weniger als 200 | 138 | 1,5 |
-| 20 jedoch weniger als 75 | 130 | 1 |
-| weniger als 20 | 120 | 0,5 |
+| mindestens 75, aber weniger als 200 | 138 | 1,5 |
+| mindestens 20, aber weniger als 75 | 130 | 1 |
+|  | 120<sup>*1</sup> |  |
+| weniger als 20 | 115<sup>*2</sup> | 0,5 |
+|  | 111<sup>*3</sup> |  |
 
-Die Hörweite in der vorstehenden Tabelle dient der Unterrichtung und stellt annähernd den Bereich dar, in dem eine Pfeife in ihrer Vorausrichtung mit 90 % Wahrscheinlichkeit bei ruhigem Wetter an Bord eines Fahrzeugs gehört werden kann, auf dem ein mittlerer Geräuschpegel an den Hörstellen herrscht (als mittlerer Geräuschpegel werden 68 dB in dem Oktavband mit 250 Hz als Mittenfrequenz und 63 dB in dem Oktavband mit 500 Hz als Mittenfrequenz angenommen).
+*<sup>1</sup> Wenn die gemessenen Frequenzen innerhalb des Bereichs von 180–450 Hz liegen.
 
-In der Praxis ist der Bereich, in dem eine Pfeife gehört werden kann, ausser-ordentlich veränderlich und hängt entscheidend von den Witterungsbedingungen ab; die angegebenen Werte können als typisch angesehen werden, doch kann der Bereich durch starken Wind oder einen hohen Geräuschpegel an der Hörstelle erheblich vermindert werden.
+*<sup>2</sup> Wenn die gemessenen Frequenzen innerhalb des Bereichs von 400–800 Hz liegen.
+
+*<sup>3</sup> Wenn die gemessenen Frequenzen innerhalb des Bereichs von 300–2100 Hz liegen.
 
 d) Richteigenschaften
 
-Der Schalldruckpegel einer gerichtet aussendenden Pfeife darf in jeder Richtung der Horizontalebene innerhalb von ± 45° zur Achse nicht als 4 dB unter dem vorgeschriebenen Schalldruckpegel in Achsrichtung liegen. Der Schalldruckpegel in jeder anderen Richtung der Horizontalebene darf nicht mehr als 10 DB unter dem vorgeschriebenen Schalldruckpegel in Achsrichtung liegen, so dass die Hörweite in jeder Richtung mindestens der halben Hörweite in Richtung der vorderen Achse entspricht.
-
-Der Schalldruckpegel muss in demjenigen Terzband gemessen werden, das die Hörweite bestimmt.
+Der Schalldruckpegel einer gerichtet aussendenden Pfeife darf in jeder Richtung der Horizontalebene innerhalb von ± 45° zur Achse nicht als 4 dB unter dem vorgeschriebenen Schalldruckpegel in Achsrichtung liegen. Der Schalldruckpegel in jeder anderen Richtung der Horizontalebene darf nicht mehr als 10 DB unter dem vorgeschriebenen Schalldruckpegel in Achsrichtung liegen, so dass die Hörweite in jeder Richtung mindestens der halben Hörweite in Richtung der vorderen Achse entspricht. Der Schalldruckpegel muss in demjenigen Terzband gemessen werden, das die Hörweite bestimmt.
 
 e) Anordnung der Pfeifen
 
@@ -937,7 +958,7 @@ g) Zusammengesetzte Pfeifensysteme
 
 Wenn infolge des Vorhandenseins von Hindernissen das Schallfeld einer einzigen Pfeife oder einer der oben im Abschnitt 1 Buchstabe f) erwähnten Pfeifen wahrscheinlich eine Zone stark verminderten Signalpegels aufweist, wird empfohlen, ein zusammengesetztes Pfeifensystem anzubringen, um diese Verminderung auszuschliessen. Im Sinne dieser Regel ist ein zusammengesetztes Pfeifensystem als eine Pfeife anzusehen. Die Pfeifen eines zusammengesetzten Systems müssen in einem Abstand von nicht mehr als 100 m voneinander angebracht und so geschaltet werden, dass sie gleichzeitig tönen. Die Frequenz jeder einzelnen Pfeife muss sich von der Frequenz anderer Pfeifen um mindestens 10 Hz unterscheiden.
 
-2. Glocke oder Gong
+## 2. Glocke oder Gong
 
 a) Stärke des Signals
 
@@ -945,9 +966,9 @@ Eine Glocke oder ein Gong oder eine andere Vorrichtung mit ähnlichen Schalleige
 
 b) Bauart
 
-Glocken und Gongs müssen aus korrosionsfestem Material und so hergestellt werden, dass sie einen klaren Ton abgeben. Der Durchmesser des Glockenmunds muss für Schiffe von 20 und mehr Meter Länge mindestens 300 Millimeter und für Schiffe von 12 und mehr, jedoch weniger als 20 Meter Länge mindestens 200 Millimeter betragen. Soweit durchführbar, wird ein mechanisch angetriebener Glockenklöppel empfohlen, um eine gleichmässige Kraft sicherzustellen, jedoch muss Handbetrieb möglich sein. Die Masse des Klöppels muss mindestens 3 % der Masse der Glocke betragen.
+Glocken und Gongs müssen aus korrosionsfestem Material und so hergestellt werden, dass sie einen klaren Ton abgeben. Der Durchmesser des Glockenmunds muss für Schiffe von 20 und mehr Meter Länge mindestens 300 Millimeter betragen. Soweit durchführbar, wird ein mechanisch angetriebener Glockenklöppel empfohlen, um eine gleichmässige Kraft sicherzustellen, jedoch muss Handbetrieb möglich sein. Die Masse des Klöppels muss mindestens 3 % der Masse der Glocke betragen.
 
-3. Genehmigung
+## 3. Genehmigung
 
 Die Bauart von Schallsignalanlagen, ihre Ausführung und ihre Anbringung an Bord des Fahrzeugs müssen mit Zustimmung der zuständigen Behörde des Staates erfolgen, dessen Flagge das Fahrzeug zu führen berechtigt ist.
 
@@ -1111,59 +1132,67 @@ Die kanadische Regierung bemerkt, dass es keine Ausnahmen zu den Buchstaben b), 
 
 Die kanadische Regierung ist daher nicht der Auffassung, dass es ihr untersagt ist, die obligatorische Benützung von Verkehrstrennungsgebieten anzuordnen oder Ausnahmen zu den Buchstaben b), c), e), h) der Regel 10 vorzusehen.
 
-[^1]: AS 1977 1084; BBl 1975 I 929
-[^2]: Art. 1 Bst. A des BB vom 24. Sept. 1975 (AS 1977 1074)
+[^1]: Art. 1 Bst. A des BB vom 24. Sept. 1975 (AS 1977 1074)
+[^2]: [AS 1965 695]
 [^3]: [AS 1965 695]
-[^4]: [AS 1965 695]
-[^5]: SR 0.120
-[^6]: Geänderte Fassung vom 19. Nov. 1981, in Kraft für die Schweiz seit 1. Juni 1983 (AS 1983 876).
-[^7]: Geänderte Fassung vom 19. Nov. 1987, in Kraft für die Schweiz seit 19. Nov. 1989 (AS 1989 1763).
+[^4]: SR 0.120
+[^5]: Geänderte Fassung vom 19. Nov. 1981, in Kraft für die Schweiz seit 1. Juni 1983 (AS 1983 876).
+[^6]: Geänderte Fassung vom 19. Nov. 1987, in Kraft für die Schweiz seit 19. Nov. 1989 (AS 1989 1763).
+[^7]: Fassung gemäss Beschluss der Generalversammlung der Internationalen Seeschifffahrtsorganisation vom 29. Nov. 2001, in Kraft für die Schweiz seit 29. Nov. 2003 (AS 2025 322).
 [^8]: Fassung von Satz 2 geändert am 19. Nov. 1981, in Kraft für die Schweiz seit 1. Juni 1983 (AS 1983 876).
 [^9]: Fassung dieses Wortes geändert am 19. Nov. 1981, in Kraft für die Schweiz seit 1. Juni 1983 (AS 1983 876).
 [^10]: Geänderte Fassung vom 19. Nov. 1987, in Kraft für die Schweiz seit 19. Nov. 1989 (AS 1989 1763).
-[^11]: Eingefügt am 19. Nov. 1987, in Kraft für die Schweiz seit 19. Nov. 1989 (AS 1989 1763).
-[^12]: Geänderte Fassung vom 19. Nov. 1987, in Kraft für die Schweiz seit 19. Nov. 1989 (AS 1989 1763).
-[^13]: Geänderte Fassung vom 19. Nov. 1987; in Kraft für die Schweiz seit 19. Nov. 1989 (AS 1989 1763).
-[^14]: Geänderte Fassung vom 19. Okt. 1989, in Kraft für die Schweiz seit 19. April 1991 (AS 1991 1346).
-[^15]: Fassung dieses Satzteiles geändert am 19. Nov. 1981, in Kraft für die Schweiz seit 1. Juni 1983 (AS 1983 876).
-[^16]: Eingefügt am 19. Nov. 1981, in Kraft für die Schweiz seit 1. Juni 1983 (AS 1983 876).
-[^17]: Eingefügt am 19. Nov. 1981, in Kraft für die Schweiz seit 1. Juni 1983 (AS 1983 876).
-[^18]: Fassung dieses Satzteiles geändert am 19. Nov. 1981, in Kraft für die Schweiz seit 1. Juni 1983 (AS 1983 876).
+[^11]: Eingefügt durch Beschluss der Generalversammlung der Internationalen Seeschifffahrtsorganisation vom 29. Nov. 2001, in Kraft für die Schweiz seit 29. Nov. 2003 (AS 2025 322).
+[^12]: Fassung gemäss Beschluss der Generalversammlung der Internationalen Seeschifffahrtsorganisation vom 29. Nov. 2001, in Kraft für die Schweiz seit 29. Nov. 2003 (AS 2025 322).
+[^13]: Eingefügt am 19. Nov. 1987, in Kraft für die Schweiz seit 19. Nov. 1989 (AS 1989 1763).
+[^14]: Geänderte Fassung vom 19. Nov. 1987, in Kraft für die Schweiz seit 19. Nov. 1989 (AS 1989 1763).
+[^15]: Geänderte Fassung vom 19. Nov. 1987; in Kraft für die Schweiz seit 19. Nov. 1989 (AS 1989 1763).
+[^16]: Geänderte Fassung vom 19. Okt. 1989, in Kraft für die Schweiz seit 19. April 1991 (AS 1991 1346).
+[^17]: Fassung dieses Satzteiles geändert am 19. Nov. 1981, in Kraft für die Schweiz seit 1. Juni 1983 (AS 1983 876).
+[^18]: Eingefügt am 19. Nov. 1981, in Kraft für die Schweiz seit 1. Juni 1983 (AS 1983 876).
 [^19]: Eingefügt am 19. Nov. 1981, in Kraft für die Schweiz seit 1. Juni 1983 (AS 1983 876).
-[^20]: Geänderte Fassung vom 19. Nov. 1981, in Kraft für die Schweiz seit 1. Juni 1983 (AS 1983 876).
-[^21]: Ausdruck eingefügt am 19. Nov. 1981, in Kraft für die Schweiz seit 1. Juni 1983 (AS 1983 876).
-[^22]: Wort gestrichen am 19. Nov. 1981, mit Wirkung für die Schweiz seit 1. Juni 1983 (AS 1983 876).
-[^23]: Fassung dieses Wortes geändert am 19. Nov. 1981, in Kraft für die Schweiz seit 1. Juni 1983 (AS 1983 876).
-[^24]: Satzteil eingefügt am 19. Nov. 1981, in Kraft für die Schweiz seit 1. Juni 1983 (AS 1983 876).
-[^25]: Eingefügt am 19. Nov. 1981, in Kraft für die Schweiz seit 1. Juni 1983 (AS 1983 876).
-[^26]: Ursprünglich Bst. g. Geänderte Fassung vom 19. Nov. 1981, in Kraft für die Schweiz seit 1. Juni 1983 (AS 1983 876).
-[^27]: Eingefügt am 19. Nov. 1981, in Kraft für die Schweiz seit 1. Juni 1983 (AS 1983 876).
-[^28]: Fassung dieses Ausdruckes geändert am 19. Nov. 1981, in Kraft für die Schweiz seit 1. Juni 1983 (AS 1983 876).
-[^29]: Worte gestrichen am 4. Nov. 1993, mit Wirkung für die Schweiz seit 4. Nov. 1995 (AS 2012 6273).
-[^30]: Worte gestrichen am 4. Nov. 1993, mit Wirkung für die Schweiz seit 4. Nov. 1995 (AS 2012 6273).
-[^31]: Fassung vom 4. Nov. 1993, in Kraft für die Schweiz seit 4. Nov. 1995 (AS 2012 6273).
-[^32]: Fassung dieses Wortes geändert am 19. Nov. 1981, in Kraft für die Schweiz seit 1. Juni 1983 (AS 1983 876).
-[^33]: Fassung dieses Satzteiles geändert am 19. Nov. 1981, in Kraft für die Schweiz seit 1. Juni 1983 (AS 1983 876).
-[^34]: Geänderte Fassung vom 19. Nov. 1981, in Kraft für die Schweiz seit 1. Juni 1983 (AS 1983 876).
-[^35]: Fassung dieser Wörter geändert am 19. Nov. 1981, in Kraft für die Schweiz seit 1. Juni 1983 (AS 1983 876).
-[^36]: Ursprünglich Ziffer iv). Geänderte Fassung vom 19. Nov. 1981, in Kraft für die Schweiz seit 1. Juni 1983 (AS 1983 876).
-[^37]: Geänderte Fassung vom 19. Nov. 1981, in Kraft für die Schweiz seit 1. Juni 1983 (AS 1983 876).
+[^20]: Fassung dieses Satzteiles geändert am 19. Nov. 1981, in Kraft für die Schweiz seit 1. Juni 1983 (AS 1983 876).
+[^21]: Eingefügt durch Beschluss der Generalversammlung der Internationalen Seeschifffahrtsorganisation vom 29. Nov. 2001, in Kraft für die Schweiz seit 29. Nov. 2003 (AS 2025 322).
+[^22]: Eingefügt am 19. Nov. 1981, in Kraft für die Schweiz seit 1. Juni 1983 (AS 1983 876).
+[^23]: Eingefügt durch Beschluss der Generalversammlung der Internationalen Seeschifffahrtsorganisation vom 29. Nov. 2001, in Kraft für die Schweiz seit 29. Nov. 2003 (AS 2025 322).
+[^24]: Ursprünglich Bst. c. Geänderte Fassung vom 19. Nov. 1981, in Kraft für die Schweiz seit 1. Juni 1983 (AS 1983 876).
+[^25]: Ausdruck eingefügt am 19. Nov. 1981, in Kraft für die Schweiz seit 1. Juni 1983 (AS 1983 876).
+[^26]: Wort gestrichen am 19. Nov. 1981, mit Wirkung für die Schweiz seit 1. Juni 1983 (AS 1983 876).
+[^27]: Fassung dieses Wortes geändert am 19. Nov. 1981, in Kraft für die Schweiz seit 1. Juni 1983 (AS 1983 876).
+[^28]: Satzteil eingefügt am 19. Nov. 1981, in Kraft für die Schweiz seit 1. Juni 1983 (AS 1983 876).
+[^29]: Eingefügt am 19. Nov. 1981, in Kraft für die Schweiz seit 1. Juni 1983 (AS 1983 876).
+[^30]: Ursprünglich Bst. g. Geänderte Fassung vom 19. Nov. 1981, in Kraft für die Schweiz seit 1. Juni 1983 (AS 1983 876).
+[^31]: Eingefügt am 19. Nov. 1981, in Kraft für die Schweiz seit 1. Juni 1983 (AS 1983 876).
+[^32]: Fassung dieses Ausdruckes geändert am 19. Nov. 1981, in Kraft für die Schweiz seit 1. Juni 1983 (AS 1983 876).
+[^33]: Worte gestrichen am 4. Nov. 1993, mit Wirkung für die Schweiz seit 4. Nov. 1995 (AS 2012 6273).
+[^34]: Worte gestrichen am 4. Nov. 1993, mit Wirkung für die Schweiz seit 4. Nov. 1995 (AS 2012 6273).
+[^35]: Fassung vom 4. Nov. 1993, in Kraft für die Schweiz seit 4. Nov. 1995 (AS 2012 6273).
+[^36]: Fassung dieses Wortes geändert am 19. Nov. 1981, in Kraft für die Schweiz seit 1. Juni 1983 (AS 1983 876).
+[^37]: Fassung dieses Satzteiles geändert am 19. Nov. 1981, in Kraft für die Schweiz seit 1. Juni 1983 (AS 1983 876).
 [^38]: Geänderte Fassung vom 19. Nov. 1981, in Kraft für die Schweiz seit 1. Juni 1983 (AS 1983 876).
-[^39]: Geänderte Fassung vom 19. Nov. 1981, in Kraft für die Schweiz seit 1. Juni 1983 (AS 1983 876).
-[^40]: Geänderte Fassung vom 19. Nov. 1981, in Kraft für die Schweiz seit 1. Juni 1983 (AS 1983 876).
-[^41]: Wörter gestrichen am 19. Nov. 1981, mit Wirkung für die Schweiz seit 1. Juni 1983 (AS 1983 876)
-[^42]: Fassung dieses Satzteiles geändert am 19. Nov. 1981, in Kraft für die Schweiz seit 1. Juni 1983 (AS 1983 876).
-[^43]: Eingefügt am 19. Nov. 1981, in Kraft für die Schweiz seit 1. Juni 1983 (AS 1983 876).
-[^44]: Eingefügt am 19. Nov. 1981, in Kraft für die Schweiz seit 1. Juni 1983 (AS 1983 876).
-[^45]: Ursprünglich Bst. d.
-[^46]: Ursprünglich Bst. e.
-[^47]: Ursprünglich Bst. f.
-[^48]: Ursprünglich Bst. g.
-[^49]: Verweis geändert am 19. Nov. 1981, in Kraft für die Schweiz seit 1. Juni 1983 (AS 1983 876).
-[^50]: Ursprünglich Bst. h.
-[^51]: Ursprünglich Bst. i.
-[^52]: Verweis geändert am 19. Nov. 1981, in Kraft für die Schweiz seit 1. Juni 1983 (AS 1983 876).
-[^53]: Sätze 2 und 3 eingefügt am 19. Nov. 1981, in Kraft für die Schweiz seit 1. Juni 1983 (AS 1983 876).
-[^54]: Fassung dieses Wortes geändert am 19. Nov. 1981, in Kraft für die Schweiz seit 1. Juni 1983 (AS 1983 876).
-[^55]: (AS 1965 695)
-[^56]: Eingefügt am 19. Nov. 1981, in Kraft für die Schweiz seit 1. Juni 1983 (AS 1983 876).
+[^39]: Fassung dieser Wörter geändert am 19. Nov. 1981, in Kraft für die Schweiz seit 1. Juni 1983 (AS 1983 876).
+[^40]: Ursprünglich Ziffer iv). Geänderte Fassung vom 19. Nov. 1981, in Kraft für die Schweiz seit 1. Juni 1983 (AS 1983 876).
+[^41]: Geänderte Fassung vom 19. Nov. 1981, in Kraft für die Schweiz seit 1. Juni 1983 (AS 1983 876).
+[^42]: Geänderte Fassung vom 19. Nov. 1981, in Kraft für die Schweiz seit 1. Juni 1983 (AS 1983 876).
+[^43]: Geänderte Fassung vom 19. Nov. 1981, in Kraft für die Schweiz seit 1. Juni 1983 (AS 1983 876).
+[^44]: Geänderte Fassung vom 19. Nov. 1981, in Kraft für die Schweiz seit 1. Juni 1983 (AS 1983 876).
+[^45]: Wörter gestrichen am 19. Nov. 1981, mit Wirkung für die Schweiz seit 1. Juni 1983 (AS 1983 876)
+[^46]: Fassung dieses Satzteiles geändert am 19. Nov. 1981, in Kraft für die Schweiz seit 1. Juni 1983 (AS 1983 876).
+[^47]: Eingefügt am 19. Nov. 1981, in Kraft für die Schweiz seit 1. Juni 1983 (AS 1983 876).
+[^48]: Fassung gemäss Beschluss der Generalversammlung der Internationalen Seeschifffahrtsorganisation vom 29. Nov. 2001, in Kraft für die Schweiz seit 29. Nov. 2003 (AS 2025 322).
+[^49]: Fassung gemäss Beschluss der Generalversammlung der Internationalen Seeschifffahrtsorganisation vom 29. Nov. 2001, in Kraft für die Schweiz seit 29. Nov. 2003 (AS 2025 322).
+[^50]: Eingefügt am 19. Nov. 1981, in Kraft für die Schweiz seit 1. Juni 1983 (AS 1983 876).
+[^51]: Ursprünglich Bst. d.
+[^52]: Ursprünglich Bst. e.
+[^53]: Ursprünglich Bst. f.
+[^54]: Ursprünglich Bst. g.
+[^55]: Verweis geändert am 19. Nov. 1981, in Kraft für die Schweiz seit 1. Juni 1983 (AS 1983 876).
+[^56]: Eingefügt durch Beschluss der Generalversammlung der Internationalen Seeschifffahrtsorganisation vom 29. Nov. 2001, in Kraft für die Schweiz seit 29. Nov. 2003 (AS 2025 322).
+[^57]: Ursprünglich Bst. h dann i.
+[^58]: Ursprünglich Bst. i dann j.
+[^59]: Verweis geändert am 19. Nov. 1981, in Kraft für die Schweiz seit 1. Juni 1983 (AS 1983 876).
+[^60]: Sätze 2 und 3 eingefügt am 19. Nov. 1981, in Kraft für die Schweiz seit 1. Juni 1983 (AS 1983 876).
+[^61]: Fassung dieses Wortes geändert am 19. Nov. 1981, in Kraft für die Schweiz seit 1. Juni 1983 (AS 1983 876).
+[^62]: (AS 1965 695)
+[^63]: Eingefügt am 19. Nov. 1981, in Kraft für die Schweiz seit 1. Juni 1983 (AS 1983 876).
+[^64]: Es wird auf den Internationalen Code für die Sicherheit von Hochgeschwindigkeitsfahrzeugen von 1994 und auf den Internationalen Code für die Sicherheit von Hochgeschwindigkeitsfahrzeugen von 2000 verwiesen.
