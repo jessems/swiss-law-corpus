@@ -4,21 +4,19 @@ sr: "916.351.021.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/314"
 title: "Ordinanza del DFE del 13 aprile 1999 concernente l'assicurazione della qualità nella trasformazione artigianale del latte"
 lang: "it"
-version: "2000-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/314/20001101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-314-20001101-it-pdf-a.pdf"
+version: "2003-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/314/20030201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-314-20030201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Ordinanza
-concernente l’assicurazione della qualità
-nella trasformazione artigianale del latte
-
 916.351.021.3
-
-del 13 aprile 1999 (Stato 28 novembre 2000)
+Ordinanza
+del DFE concernente l’assicurazione della qualità
+nella trasformazione artigianale del latte1
+del 13 aprile 1999 (Stato 18 febbraio 2003)
 
 Il Dipartimento federale dell’economia
-visto l’articolo 4 dell’ordinanza del 7 dicembre 19981 sulla qualità del latte,
+visto l’articolo 4 dell’ordinanza del 7 dicembre 19982 sulla qualità del latte,
 ordina:
 
 Capitolo 1: Disposizioni generali
@@ -57,18 +55,21 @@ anno trasformano più di 200’000 kg di latte o ne acquistano più di 10’000 
 considerate aziende artigianali.
 4 La presente ordinanza si applica alle aziende che trattano e trasformano latte di
 
-vacca. Per le aziende che trasformano latte di capra o di pecora fa stato l’articolo 5
-capoverso 4 dell’ordinanza 7 dicembre 19982 sulla qualità del latte.
-Art. 3
+vacca. Per le aziende che trasformano latte di bufala, di capra o di pecora fa stato
+l’articolo 5 capoverso 5 dell’ordinanza del 7 dicembre 19983 sulla qualità del latte.4
 
-Termini e abbreviazioni
-
-I seguenti termini sono definiti come segue:
 RU 1999 1973
 1
-RS 916.351.0
+Nuovo testo giusta il n. I dell’O del DFE del 20 dic. 2002, in vigore dal 1° feb. 2003
+(RU 2003 350).
 2
+3
+4
+
 RS 916.351.0
+RS 916.351.0
+Nuovo testo giusta il n. I dell’O del DFE del 20 dic. 2002, in vigore dal 1° feb. 2003
+(RU 2003 350).
 
 1
 
@@ -76,18 +77,30 @@ RS 916.351.0
 
 Agricoltura
 
+5 Restano salve le disposizioni degli elenchi degli obblighi per i formaggi, la cui
+denominazione è protetta giusta l’ordinanza del 28 maggio 19975 sulla protezione
+delle denominazioni di origine e delle indicazioni geografiche dei prodotti agricoli e
+dei prodotti agricoli trasformati.6
+
+Art. 3
+
+Termini e abbreviazioni
+
+I seguenti termini sono definiti come segue:
 a.
 
 FAM: Stazione federale di ricerche lattiere;
 
 b.
 
-concetto HACCP: analisi dei rischi mediante il controllo di punti critici (Hazard Analysis Critical Control Point), ossia un concetto di sorveglianza sistematica dei parametri critici del procedimento utilizzato;
+concetto HACCP: analisi dei rischi mediante il controllo di punti critici (Hazard Analysis Critical Control Point), ossia un concetto di sorveglianza
+sistematica dei parametri critici del procedimento utilizzato;
 
 c.
 
 identificazione e trasparenza: processo volto a garantire con mezzi idonei
-l’origine o la provenienza del prodotto, a partire dall’accettazione delle materie prime, attraverso tutte le fasi di trasformazione, immagazzinamento e fornitura, fino al consumatore finale;
+l’origine o la provenienza del prodotto, a partire dall’accettazione delle materie prime, attraverso tutte le fasi di trasformazione, immagazzinamento e
+fornitura, fino al consumatore finale;
 
 d.
 
@@ -129,23 +142,35 @@ l’assicurazione della qualità;
 
 l.
 
-latte crudo: latte non riscaldato a una temperatura superiore a 40 °C né sottoposto a un trattamento avente un effetto equivalente;
+latte crudo: latte non riscaldato a una temperatura superiore a 40 °C né
+sottoposto a un trattamento avente un effetto equivalente;
 
 m. concetto di sicurezza: concetto per la sorveglianza sistematica dei parametri
 del procedimento importanti per la sicurezza dell’igiene con CP; rispetto al
 concetto HACCP non sono presenti i CCP;
+
+5
+6
+
+2
+
+RS 910.12
+Introdotto dal n. I dell’O del DFE del 20 dic. 2002, in vigore dal 1° feb. 2003
+(RU 2003 350).
+
+Assicurazione della qualità nella trasformazione artigianale del latte
+
 n.
+
+916.351.021.3
 
 latte trattato termicamente: latte depurato sottoposto a trattamento termico
 avente come effetto, immediatamente dopo la sua applicazione, una reazione
 negativa al test della fosfatasi;
 
-o.
-
-latte industriale: latte (latte crudo, termizzato o pastorizzato) che ha lasciato
-il settore di responsabilità del produttore e la cui composizione può essere
-modificata solo con l’aggiunta o la detrazione di costituenti naturali del latte.
-
+o. 7 latte industriale: latte di vacca, di bufala, di capra o di pecora (latte crudo o
+termizzato o pastorizzato), che ha lasciato la sfera di responsabilità del produttore e la cui composizione è immutata o è modificata soltanto tramite
+aggiunta o detrazione di costituenti naturali del latte.
 Art. 4
 
 Ammissione dell’azienda
@@ -153,24 +178,21 @@ Ammissione dell’azienda
 1 Le aziende artigianali di trattamento e di trasformazione del latte necessitano in
 
 ogni caso di un’ammissione.
+2 Le aziende d’estivazione necessitano di un’ammissione solo se in un anno trasfor-
 
-2
-
-Assicurazione della qualità nella trasformazione artigianale del latte
-
-916.351.021.3
-
-2 Le aziende d’estivazione necessitano di un’ammissione solo se producono latticini
-
-e li mettono in commercio.
-3 Le aziende agricole di trasformazione del latte necessitano di un’ammissione se in
-un anno trasformano in latticini più di 10’000 kg di latte e li mettono in commercio.
+mano in latticini più di 3000 kg di latte e li mettono in commercio.8
+3 Le aziende agricole di trasformazione del latte necessitano di un’ammissione solo
+se forniscono latticini a rivenditori o a economie domestiche collettive oppure se in
+un anno trasformano in latticini più di 10 000 kg di latte e li mettono in commercio.9
+3bis I centri di raccolta del latte dove avviene anche la trasformazione di quest’ultimo
+necessitano di un’ammissione per la trasformazione del latte solo se forniscono latticini a rivenditori o a economie domestiche collettive oppure se in un anno trasformano in latticini più di 10 000 kg di latte e li mettono in commercio.10
 4 Le domande per l’ammissione dell’azienda vanno inoltrate al servizio d’ispezione.
 5 Il servizio d’ispezione esamina se:
 
 a.
 
-le esigenze della presente ordinanza in merito ai locali e alle installazioni sono adempiute;
+le esigenze della presente ordinanza in merito ai locali e alle installazioni
+sono adempiute;
 
 b.
 
@@ -180,6 +202,33 @@ l’azienda è in grado di dimostrare che dispone di un sistema efficace di assi
 dell’Ufficio federale di veterinaria. Questo accorda l’ammissione se l’azienda soddisfa le esigenze della presente ordinanza.
 7 L’ammissione accordata alle aziende d’estivazione si applica solamente alla commercializzazione dei latticini all’interno del Paese. Su richiesta, l’Ufficio federale di
 veterinaria può concedere un’ammissione valida anche per l’esportazione, sempreché le ulteriori esigenze della presente ordinanza siano soddisfatte.
+8 Le aziende ammesse devono annunciare al servizio d’ispezione le essenziali modi-
+
+fiche architettoniche o aziendali, concernenti in particolare l’offerta di prodotti, la
+7
+8
+9
+10
+
+Nuovo testo giusta il n. I dell’O del DFE del 20 dic. 2002, in vigore dal 1° feb. 2003
+(RU 2003 350).
+Nuovo testo giusta il n. I dell’O del DFE del 20 dic. 2002, in vigore dal 1° feb. 2003
+(RU 2003 350).
+Nuovo testo giusta il n. I dell’O del DFE del 20 dic. 2002, in vigore dal 1° feb. 2003
+(RU 2003 350).
+Introdotto dal n. I dell’O del DFE del 20 dic. 2002, in vigore dal 1° feb. 2003
+(RU 2003 350).
+
+3
+
+916.351.021.3
+
+Agricoltura
+
+suddivisione dei locali o l’utilizzazione di questi ultimi. Al termine dei lavori di
+modifica, la documentazione utile deve essere inoltrata immediatamente. Il servizio
+d’ispezione esamina se le condizioni per l’ammissione dell’azienda sono ancora
+adempite.11
 
 Capitolo 2:
 Aziende artigianali di trattamento e di trasformazione del latte
@@ -193,9 +242,10 @@ Responsabilità
 tamento e di trasformazione del latte. Qualora le dimensioni dell’azienda lo esigano,
 egli deve definire i principi relativi alle competenze, alle responsabilità e alla rappresentanza.
 2 Egli provvede a informare costantemente i suoi collaboratori sugli aspetti legati
-
 all’assicurazione della qualità e a istruire gli stessi in funzione delle loro mansioni.
-3 Se i risultati di laboratorio o altre constatazioni permettono di riconoscere l’esistenza di un pericolo per la salute umana, gli organi preposti al controllo delle derrate alimentari e il servizio d’ispezione devono essere immediatamente informati.
+3 Se i risultati di laboratorio o altre constatazioni permettono di riconoscere
+l’esistenza di un pericolo per la salute umana, gli organi preposti al controllo delle
+derrate alimentari e il servizio d’ispezione devono essere immediatamente informati.
 4 Se sussiste un pericolo per la salute umana, vanno adottati i provvedimenti necessari affinché tutti i prodotti fabbricati alle stesse condizioni tecniche vengano ritirati
 dal commercio. Per tale motivo, i singoli lotti di produzione devono essere muniti di
 un elemento di identificazione.
@@ -207,24 +257,35 @@ Documentazione relativa al sistema di assicurazione della qualità
 1 Il capoazienda è responsabile della gestione della documentazione relativa al siste-
 
 ma di assicurazione della qualità.
-
-3
-
-916.351.021.3
-
-Agricoltura
-
 2 La documentazione deve essere completa e aggiornata.
 
 Art. 7
 
 Registrazioni attinenti alla qualità
 
-1 Le registrazioni attinenti alla qualità devono essere conservate per scritto o in ma-
+1 Le registrazioni attinenti alla qualità devono essere conservate per scritto o in
 
-niera indelebile. Per i prodotti a lunga conservazione esse devono essere custodite
+maniera indelebile. Per i prodotti a lunga conservazione esse devono essere custodite
 per almeno due anni e per i prodotti freschi per due mesi a decorrere dalla data limite
 per il consumo.
+1bis I risultati dei controlli microbiologici dei prodotti finiti vanno conservati per
+
+almeno due anni.12
+
+11
+12
+
+4
+
+Introdotto dal n. I dell’O del DFE del 20 dic. 2002, in vigore dal 1° feb. 2003
+(RU 2003 350).
+Introdotto dal n. I dell’O del DFE del 20 dic. 2002, in vigore dal 1° feb. 2003
+(RU 2003 350).
+
+Assicurazione della qualità nella trasformazione artigianale del latte
+
+916.351.021.3
+
 2 Le registrazioni attinenti alla qualità devono essere custodite in modo da essere
 
 inaccessibili alle persone non autorizzate.
@@ -234,53 +295,27 @@ Art. 8
 
 Presa in consegna del latte
 
-1 Il latte va preso in consegna due volte al giorno. Deroghe a tale principio devono
-
-essere concordate per scritto tra l’azienda di trattamento o di trasformazione del latte
-e l’azienda di produzione o l’organizzazione dei produttori. Le autorizzazioni del
-SICL valide finora sono equiparate ad accordi scritti.
+1 ...13
 2 Nel caso di presa in consegna bigiornaliera, il latte deve poter essere efficacemente
 raffreddato, nella fattoria, in qualsiasi periodo dell’anno. Il capoazienda può stabilire
 deroghe.
-3 Il latte deve essere preso in consegna:
+3 Il latte trattato per produrre latte di consumo o trasformato in prodotti a base di
 
-a.
-
-prima che siano trascorse più di 22 ore dalla prima mungitura, se è destinato
-alla produzione di formaggio a base di latte non trattato termicamente oppure
-a uno stabilimento locale di centrifugazione;
-
-b.
-
-prima che siano trascorse più di 48 ore dalla prima mungitura se non è destinato alla trasformazione o al trattamento secondo i canali precitati.
-
-4 Se il latte non viene preso in consegna entro due ore dal termine della mungitura, la
-temperatura di consegna all’azienda di trattamento o di trasformazione non deve superare i 10 °C. Per il latte di caseificio, il capoazienda può fissare una temperatura
-diversa, in ogni caso non superiore a 18 °C, e il latte deve essere trasformato entro
-18 ore dalla prima mungitura.
-
+latte trattato termicamente, deve essere preso in consegna al più tardi entro 48 ore
+dalla prima mungitura. Se il latte è destinato alla fabbricazione di prodotti a base di
+latte non trattato termicamente, il capoazienda stabilisce il momento della presa in
+consegna in modo che il latte possa essere trasformato al più tardi entro 48 ore dalla
+prima mungitura.14
 Art. 9
 
 Controlli di qualità al momento della presa in consegna del latte
 
-1 L’osservanza delle norme qualitative è controllata al momento della presa in con-
+1 L’osservanza
 
-segna del latte crudo nell’azienda, oppure al momento del ritiro del latte, conformemente alle disposizioni dell’ordinanza del 7 dicembre 19983 sulla qualità del latte. Il
-latte delle aziende di produzione colpite da divieto di fornitura non può essere accettato.
-
-3
-
-4
-
-RS 916.351.0
-
-Assicurazione della qualità nella trasformazione artigianale del latte
-
-916.351.021.3
-
-2 Al momento della presa in consegna, il latte deve essere esaminato secondo un pia-
-
-no dei controlli definito. Devono essere osservati i metodi di esecuzione comprovati
+delle norme qualitative è controllata al momento della presa in
+consegna del latte di vacca nell’azienda, oppure al momento del ritiro del latte, conformemente alle disposizioni dell’ordinanza del 7 dicembre 199815. Il latte delle
+aziende di produzione colpite da divieto di fornitura non può essere accettato.16
+2 Al momento della presa in consegna, il latte deve essere esaminato secondo un piano dei controlli definito. Devono essere osservati i metodi di esecuzione comprovati
 ed i limiti di contestazione di procedure riconosciute. I risultati delle prove eseguite
 devono poter essere documentati.
 3 Nel caso di gravi carenze nel tipo di lavorazione previsto o nel caso di carenze che
@@ -293,28 +328,49 @@ trasformazione. Dalla relativa azienda di produzione il latte potrà essere nuov
 preso in consegna quando il produttore potrà dimostrare tramite analisi che il latte è
 esente da sostanze inibitrici oppure garantire per scritto di aver trovato le cause
 dell’infezione, di aver eliminato le carenze e di avere disinfettato gli utensili.
+
+13
+14
+15
+16
+
+Abrogato dal n. I dell’O del DFE del 20 dic. 2002 (RU 2003 350).
+Nuovo testo giusta il n. I dell’O del DFE del 20 dic. 2002, in vigore dal 1° feb. 2003
+(RU 2003 350).
+RS 916.351.0
+Nuovo testo giusta il n. I dell’O del DFE del 20 dic. 2002, in vigore dal 1° feb. 2003
+(RU 2003 350).
+
+5
+
+916.351.021.3
+
 Art. 10
+
+Agricoltura
 
 Provenienza del latte industriale
 
 1 Il latte industriale può essere preso in consegna solo se proveniente da aziende di
 
-produzione, di trattamento e di trasformazione del latte che soddisfano i requisiti legali.
+produzione, di trattamento e di trasformazione del latte che soddisfano i requisiti
+legali.
 2 Deve essere garantita la possibilità di seguire a ritroso il percorso del latte industriale fino alle aziende di produzione.
 3 I documenti di accompagnamento sono necessari qualora il latte industriale sia tra-
 
 sportato da un’azienda di trattamento a un’azienda di trasformazione.
-4 In caso di dubbio circa la provenienza del latte, la documentazione relativa ai pro-
+4 In caso di dubbio circa la provenienza del latte, la documentazione relativa ai
+prodotti con esso fabbricati va presentata, su richiesta, al servizio d’ispezione. La
+documentazione deve permettere di determinare le aziende di provenienza e di produzione del latte.
 
-dotti con esso fabbricati va presentata, su richiesta, al servizio d’ispezione. La documentazione deve permettere di determinare le aziende di provenienza e di produzione del latte.
 Art. 11
 
-Requisiti del latte industriale
+Requisiti del latte17
 
-1 Il numero di germi presenti nel latte crudo, prima del trattamento termico, non deve
+1 Il numero di germi presenti nel latte di vacca crudo, prima del trattamento termico,
 
-essere superiore a 300 000 UfC/ml (unità formanti colonia) dopo l’incubazione a
-30 °C.
+non deve essere superiore a 300 000 UFC/ml (unità formanti colonia per ml) dopo
+l’incubazione a 30 °C.18
 2 Per il latte industriale termizzato valgono i seguenti requisiti:
 
 a.
@@ -326,20 +382,11 @@ b.
 
 reazione positiva al test della fosfatasi;
 
-c.4 il numero di germi presenti nel latte industriale termizzato, prima del secondo trattamento termico, non deve essere superiore a 100 000 UfC/ml dopo l’incubazione a 30 °C qualora venga utilizzato per la fabbricazione di
-latte di consumo pastorizzato, uperizzato o sterilizzato.
+c. 19 il numero di germi presenti nel latte di vacca termizzato, prima del secondo
+trattamento termico non deve essere superiore a 100 000 UFC/ml dopo
+l’incubazione a 30 °C, qualora venga utilizzato per la fabbricazione di latte
+di consumo pastorizzato, uperizzato o sterilizzato.
 3 Per il latte industriale pastorizzato valgono i seguenti requisiti:
-
-4
-
-Nuovo testo giusta il n. I dell’O del DFE del 28 set. 2000, in vigore dal 1° nov. 2000
-(RU 2000 2710).
-
-5
-
-916.351.021.3
-
-Agricoltura
 
 a.
 
@@ -353,21 +400,50 @@ reazione negativa al test della fosfatasi; reazione positiva al test della peros
 4 Il latte industriale destinato alla fabbricazione di prodotti che non si ottengono per
 
 fermentazione di acido lattico deve essere analizzato con mezzi idonei per controllare la presenza di sostanze inibitrici.
-5 Il latte industriale destinato alla fabbricazione di latticini e di formaggio a base di
+5 Il latte industriale utilizzato nella produzione di formaggio di latte non trattato ter-
 
-latte non trattato termicamente e la cui durata di stagionatura è inferiore a 60 giorni
-deve soddisfare i requisiti relativi allo staphylococcus aureus di cui all’allegato 1.
-6 Per il latte di capra e di pecora i requisiti e le misure sono fissate dal capoazienda
-che le comunica al servizio d’ispezione.
+micamente, con una durata di stagionatura inferiore a 60 giorni, e nella produzione
+17
+18
+19
+
+6
+
+Nuovo testo giusta il n. I dell’O del DFE del 20 dic. 2002, in vigore dal 1° feb. 2003
+(RU 2003 350).
+Nuovo testo giusta il n. I dell’O del DFE del 20 dic. 2002, in vigore dal 1° feb. 2003
+(RU 2003 350).
+Nuovo testo giusta il n. I dell’O del DFE del 20 dic. 2002, in vigore dal 1° feb. 2003
+(RU 2003 350).
+
+Assicurazione della qualità nella trasformazione artigianale del latte
+
+916.351.021.3
+
+di latticini a base di latte non trattato termicamente deve soddisfare i requisiti minimi
+conformemente all’allegato 1 numero 3.20
+6 Per il latte di capra, di pecora o di bufala il numero di germi, dopo l’incubazione a
+30 °C, non può essere superiore ai valori seguenti:
+
+a.
+
+1 500 000 UFC/ml, se il latte è destinato alla fabbricazione di prodotti trattati
+termicamente o di latte di consumo;
+
+b.
+
+500 000 UFC/ml, se il latte è destinato alla produzione di latticini a base di
+latte non trattato termicamente.21
 
 Art. 12
 
-Immagazzinamento del latte industriale nell’azienda
+Immagazzinamento del latte nell’azienda22
 
 1 Il processo di raffreddamento presso l’azienda deve permettere di raggiungere la
 
 temperatura stabilita entro due ore dal termine della presa in consegna del latte.
 2 Per l’immagazzinamento del latte industriale fanno stato le seguenti condizioni:
+
 durata massima di immagazzinamento
 
 temperatura massima
@@ -381,12 +457,38 @@ temperatura massima
 4 °C
 
 * solo per la trasformazione in formaggio
-3 Il latte crudo che viene trattato per produrre latte di consumo può presentare, im-
+2bis Il latte industriale destinato alla fabbricazione di prodotti a base di latte non trat-
 
-mediatamente prima del trattamento termico, un numero di germi non superiore a
-300 000 UfC/ml dopo l’incubazione a 30 °C; se il latte non viene trattato entro 36
-ore dalla sua fornitura occorre sempre controllare che il numero di germi non superi
-questo valore.5
+tato termicamente, deve essere trasformato al più tardi entro 48 ore dalla prima mungitura.23
+3 Il latte di vacca crudo che viene trattato per produrre latte di consumo può presen-
+
+tare, immediatamente prima del trattamento termico, un numero di germi non
+superiore a 300 000 UFC/ml dopo l’incubazione a 30 °C; se il latte non viene trattato
+entro 36 ore dalla sua fornitura occorre sempre controllare che il numero di germi
+non superi questo valore.24
+
+20
+21
+22
+23
+24
+
+Nuovo testo giusta il n. I dell’O del DFE del 20 dic. 2002, in vigore dal 1° feb. 2003
+(RU 2003 350).
+Nuovo testo giusta il n. I dell’O del DFE del 20 dic. 2002, in vigore dal 1° feb. 2003
+(RU 2003 350).
+Nuovo testo giusta il n. I dell’O del DFE del 20 dic. 2002, in vigore dal 1° feb. 2003
+(RU 2003 350).
+Introdotto dal n. I dell’O del DFE del 20 dic. 2002, in vigore dal 1° feb. 2003
+(RU 2003 350).
+Nuovo testo giusta il n. I dell’O del DFE del 20 dic. 2002, in vigore dal 1° feb. 2003
+(RU 2003 350).
+
+7
+
+916.351.021.3
+
+Agricoltura
 
 Sezione 3: Additivi, materiale ausiliario e d’esercizio
 Art. 13
@@ -397,18 +499,6 @@ Immagazzinamento di sostanze tossiche
 
 vanno conservati in un locale o in un armadio speciale.
 2 Le sostanze delle classi di tossicità 1 e 2 devono inoltre essere tenute sotto chiave.
-
-5
-
-6
-
-Nuovo testo giusta il n. I dell’O del DFE del 28 set. 2000, in vigore dal 1° nov. 2000
-(RU 2000 2710).
-
-Assicurazione della qualità nella trasformazione artigianale del latte
-
-916.351.021.3
-
 3 I prodotti menzionati devono essere utilizzati in modo da escludere la contamina-
 
 zione del latte e dei latticini.
@@ -420,19 +510,19 @@ Acqua
 
 operazioni di cui al capoverso 2.
 2 Per la produzione di vapore, per la lotta antincendio e per il raffreddamento degli
-
 impianti è permesso usare acqua non potabile a condizione che le condutture adibite
 al trasporto non permettano l’impiego di quest’acqua per altri usi e che si possa
 escludere la contaminazione del latte e dei latticini. Le condutture per l’acqua non
 potabile devono distinguersi nettamente da quelle dell’acqua potabile.
-3 L’acqua, qualsiasi ne sia la provenienza, deve essere sottoposta ad analisi batteriologica almeno una volta l’anno. L’acqua dell’azienda prelevata dalla rete di erogazione deve soddisfare i requisiti batteriologici della legislazione sulle derrate alimentari.
+3 L’acqua, qualsiasi ne sia la provenienza, deve essere sottoposta ad analisi batteriologica almeno una volta l’anno. L’acqua dell’azienda prelevata dalla rete di erogazione deve soddisfare i requisiti batteriologici della legislazione sulle derrate
+alimentari.
 4 Se i requisiti batteriologici non sono soddisfatti – e fino a che la qualità dell’acqua
 non è ristabilita – dovrà essere impiegata, per la fabbricazione dei latticini e per la
 pulizia, solo acqua purificata batteriologicamente mediante un apposito procedimento.
 5 Nella produzione di formaggi a pasta dura o semidura occorre assicurarsi che gli
-
 sporipari anaerobici nell’acqua impiegata non superino i limiti fissati dalla FAM.
 L’analisi deve essere eseguita almeno una volta l’anno.
+
 Art. 15
 
 Sale
@@ -445,21 +535,21 @@ Materiale da imballaggio
 1 Gli involucri e gli imballaggi devono essere igienicamente ineccepibili e sufficien-
 
 temente stabili per garantire una protezione efficace dei latticini.
-2 Il materiale da imballaggio pulito deve essere depositato in locali o luoghi dell’a-
+2 Il materiale da imballaggio pulito deve essere depositato in locali o luoghi
+dell’azienda esenti da polvere e da parassiti e al riparo dagli spruzzi d’acqua. Esso
+non deve essere posato direttamente sul pavimento.
 
-zienda esenti da polvere e da parassiti e al riparo dagli spruzzi d’acqua. Esso non
-deve essere posato direttamente sul pavimento.
+8
+
+Assicurazione della qualità nella trasformazione artigianale del latte
+
+916.351.021.3
+
 3 Il materiale da imballaggio riutilizzabile deve essere pulito a fondo e disinfettato
 
 prima di essere reimpiegato. Ai fini dell’immagazzinamento, il materiale sporco va
 diviso dagli involucri e dagli imballaggi puliti.
 4 Gli involucri e gli imballaggi monouso non devono essere riutilizzati.
-
-7
-
-916.351.021.3
-
-Agricoltura
 
 Sezione 4: Attrezzature e utensili
 Art. 17
@@ -468,7 +558,8 @@ Principi
 
 In linea di principio, le attrezzature e gli utensili possono essere utilizzati solo per il
 trattamento del latte e dei latticini. Essi possono tuttavia essere adibiti anche alla
-fabbricazione di altre derrate alimentari destinate al consumo o di altri prodotti a base di latte qualitativamente equivalenti alle derrate alimentari ma non destinati al
+fabbricazione di altre derrate alimentari destinate al consumo o di altri prodotti a
+base di latte qualitativamente equivalenti alle derrate alimentari ma non destinati al
 consumo se:
 a.
 
@@ -494,8 +585,11 @@ dei latticini liquidi. La potenza degli impianti di raffreddamento deve essere r
 in modo che, due ore dopo la mungitura, il latte possa essere raffreddato a una temperatura di 3-5 °C.
 2 Recipienti per l’immagazzinamento del latte industriale, attrezzature di standardiz-
 
-zazione e recipienti per la conservazione del latte standardizzato devono essere disponibili se i relativi processi di lavorazione si svolgono nell’azienda.
-3 Per il trattamento termico del siero e degli altri sottoprodotti liquidi della trasformazione del latte è indispensabile disporre di un impianto quale, ad esempio, una
+zazione e recipienti per la conservazione del latte standardizzato devono essere
+disponibili se i relativi processi di lavorazione si svolgono nell’azienda.
+3 Per il trattamento termico del siero e degli altri sottoprodotti liquidi della trasfor-
+
+mazione del latte è indispensabile disporre di un impianto quale, ad esempio, una
 caldaia per il formaggio.
 4 Nei servizi igienici dell’azienda e almeno nel locale di produzione delle aziende di
 trattamento e trasformazione devono essere disponibili dispositivi per la pulizia e la
@@ -503,7 +597,13 @@ disinfezione delle mani con acqua corrente fredda e calda, o acqua premiscelata 
 temperatura appropriata. Questi rubinetti non devono poter essere azionabili manualmente. Devono inoltre essere disponibili saponi, disinfettanti e mezzi igienici
 per asciugarsi le mani, quali salviette o rotoli di carta.
 
+9
+
+916.351.021.3
+
 Art. 19
+
+Agricoltura
 
 Impianti di trattamento termico
 
@@ -513,17 +613,10 @@ lazione automatica della temperatura, di un dispositivo che rilevi e indichi con
 un riscaldamento insufficiente. Dal profilo tecnico, l’impianto deve essere in grado
 di rispettare le combinazioni temperatura/tempo prescritte dalla legge per i trattamenti termici. Nel processo UHT deve essere ridotta al minimo la possibilità di un
 riscaldamento ripetuto.
-
-8
-
-Assicurazione della qualità nella trasformazione artigianale del latte
-
-916.351.021.3
-
 2 Gli impianti di trattamento termico destinati al trattamento del latte e della panna di
-
 consumo, devono disporre di sufficienti dispositivi di sicurezza che impediscano la
-miscelazione del latte trattato termicamente con altro latte non sufficientemente riscaldato nonché di un dispositivo per l’indicazione continua dei valori di sicurezza.
+miscelazione del latte trattato termicamente con altro latte non sufficientemente
+riscaldato nonché di un dispositivo per l’indicazione continua dei valori di sicurezza.
 Questa prescrizione non fa stato per i sistemi a doppia piastra e per gli impianti nei
 quali l’acqua funge da mezzo tecnico di trasmissione termica.
 3 Impianti diversi da questi sono autorizzati se offrono prestazioni e garanzie igieni-
@@ -539,42 +632,45 @@ latticini devono essere costruiti con materiali adatti alle derrate alimentari, 
 2 Le celle o i magazzini frigoriferi devono essere dotati di termometri indipendenti
 dal dispositivo di comando delle apparecchiature.
 3 Fatte salve le disposizioni applicabili agli impianti di trattamento termico figuranti
-
 all’articolo 19, nel processo di produzione devono essere impiegati esclusivamente
 termometri elettronici o di sicurezza.
-4 Le cisterne adibite al trasporto del latte devono portare un contrassegno da cui ri-
-
-sulti con chiarezza che possono essere impiegate esclusivamente per le derrate alimentari.
+4 Le cisterne adibite al trasporto del latte devono portare un contrassegno da cui
+risulti con chiarezza che possono essere impiegate esclusivamente per le derrate
+alimentari.
 5 La capacità di raffreddamento o di surgelamento degli impianti deve essere suffi-
 
-ciente per immagazzinare i prodotti di base e i prodotti finiti alla temperatura prescritta.
-6 I recipienti e le condutture destinati al trasporto di prodotti non destinati al con-
+ciente per immagazzinare i prodotti di base e i prodotti finiti alla temperatura
+prescritta.
+6 I recipienti e le condutture destinati al trasporto di prodotti non destinati al
+consumo quali il siero, devono essere di materiale inalterabile e costruiti in modo da
+ridurre al minimo il pericolo di contaminazione dei prodotti di base e dei latticini.
 
-sumo quali il siero, devono essere di materiale inalterabile e costruiti in modo da ridurre al minimo il pericolo di contaminazione dei prodotti di base e dei latticini.
 Art. 21
 
 Apparecchi di misura
 
 Uno degli apparecchi di misura deve essere contrassegnato in maniera particolare e
 utilizzato come apparecchio di riferimento interno.
+
+10
+
+Assicurazione della qualità nella trasformazione artigianale del latte
+
 Art. 22
+
+916.351.021.3
 
 Manutenzione
 
 1 Le aziende di trattamento e trasformazione devono stabilire un piano di manuten-
 
-zione degli impianti. Tutti i dispositivi e gli utensili di lavoro sottoposti a usura elevata come i tubi flessibili per il latte, l’acqua e il siero devono essere sottoposti a
+zione degli impianti. Tutti i dispositivi e gli utensili di lavoro sottoposti a usura
+elevata come i tubi flessibili per il latte, l’acqua e il siero devono essere sottoposti a
 controllo a intervalli prestabiliti e, se difettosi, sostituiti. I lavori di manutenzione
 devono essere documentati.
 2 Se non è possibile escludere una contaminazione dei prodotti di base o dei latticini,
 
 occorre utilizzare lubrificanti adatti alle derrate alimentari.
-
-9
-
-916.351.021.3
-
-Agricoltura
 
 Sezione 5: Locali di produzione
 Art. 23
@@ -593,12 +689,14 @@ dotti occorre garantire che la possibilità di contaminazione (contaminazione in
 3 Occorre disporre di aree di lavoro sufficientemente ampie così da permettere lo
 
 svolgimento delle singole fasi di lavorazione in condizioni igieniche ineccepibili.
-4 Occorre ridurre al minimo le contaminazioni reciproche trasmesse dalle attrezzature, dalla ventilazione o dal personale nel corso dei diversi processi di lavorazione.
+4 Occorre ridurre al minimo le contaminazioni reciproche trasmesse dalle attrezza-
+
+ture, dalla ventilazione o dal personale nel corso dei diversi processi di lavorazione.
 Se necessario, i locali di produzione devono essere suddivisi in zone bagnate e zone
 asciutte per le quali valgono disposizioni d’esercizio specifiche.
 5 Occorre garantire il trasporto in buone condizioni igieniche e la protezione dei
-prodotti di base e dei prodotti finiti non imballati o confezionati durante le operazioni di carico e scarico.
 
+prodotti di base e dei prodotti finiti non imballati o confezionati durante le operazioni di carico e scarico.
 Art. 24
 
 Infrastruttura particolare
@@ -607,9 +705,19 @@ Infrastruttura particolare
 
 di pulizia e di manutenzione e immagazzinare i prodotti di pulizia, di disinfezione e
 di manutenzione.
-2 Le aziende di trattamento e di trasformazione devono disporre di almeno uno spogliatoio e di servizi igienici con pareti e pavimenti levigati e lavabili, dotati di lavandini e di gabinetti con sciacquone. I servizi igienici non devono comunicare direttamente coi locali di produzione. Il locale degli impiegati può essere adibito a spogliatoio. Le aziende che svolgono altre attività produttive diverse dalla fabbricazione
-di derrate alimentari, per esempio la custodia di suini, devono disporre di uno spogliatoio. Gli appositi abiti devono essere tenuti separati in modo da evitare qualsiasi
-contaminazione.
+2 Le aziende di trattamento e di trasformazione devono disporre di
+
+almeno uno
+spogliatoio e di servizi igienici con pareti e pavimenti levigati e lavabili, dotati di lavandini e di gabinetti con sciacquone. I servizi igienici non devono comunicare direttamente coi locali di produzione. Il locale degli impiegati può essere adibito a
+spogliatoio. Le aziende che svolgono altre attività produttive diverse dalla fabbricazione di derrate alimentari, per esempio la custodia di suini, devono disporre di uno
+spogliatoio. Gli appositi abiti devono essere tenuti separati in modo da evitare
+qualsiasi contaminazione.
+11
+
+916.351.021.3
+
+Agricoltura
+
 3 Le attività di laboratorio devono essere svolte esclusivamente nell’area prevista a
 
 tal fine. Il capoazienda deve definire quest’area.
@@ -622,24 +730,20 @@ Esigenze edilizie
 essere evitata adottando le seguenti misure:
 a.
 
-10
-
-il settore di vendita e il settore di accettazione devono essere separati dai locali di produzione. In caso contrario, le zone accessibili a persone estranee
+il settore di vendita e il settore di accettazione devono essere separati dai
+locali di produzione. In caso contrario, le zone accessibili a persone estranee
 all’azienda devono essere chiaramente segnalate;
 
-Assicurazione della qualità nella trasformazione artigianale del latte
-
 b.
-
-916.351.021.3
 
 le possibilità di accesso ai locali di produzione da parte di persone estranee
 all’azienda devono essere limitate nel tempo.
 
-2 I pavimenti dei locali di produzione devono essere costituiti di materiale imperme-
+2 I pavimenti dei locali di produzione devono essere costituiti di materiale impermeabile, solido, di facile pulizia e disinfezione. Devono permettere un facile deflusso
+dell’acqua e disporre di un sistema di scolo rispondente alle norme di igiene. Le
+superfici devono essere lisce e resistenti all’azione degli acidi e degli alcali. Sono
+ammesse le seguenti deroghe:
 
-abile, solido, di facile pulizia e disinfezione. Devono permettere un facile deflusso
-dell’acqua e disporre di un sistema di scolo rispondente alle norme di igiene. Le superfici devono essere lisce e resistenti all’azione degli acidi e degli alcali. Sono ammesse le seguenti deroghe:
 a.
 
 non è necessario che i pavimenti delle cantine di stagionatura siano lisci;
@@ -659,22 +763,23 @@ nelle cantine del formaggio senza sistema di deflusso occorre garantire
 l’eliminazione dell’acqua di scolo.
 
 3 Le pareti dei locali di produzione devono avere una superficie levigata, di facile
-
 pulizia, meccanicamente resistente e impermeabile, con rivestimento a tinta chiara.
 Queste disposizioni non si applicano alle cantine di salatura, di stagionatura e di
 immagazzinamento.
-4 I soffitti dei locali in cui vengono trattati, preparati o trasformati latticini non im-
-
-pacchettati e dunque contaminabili devono poter essere facili da pulire. Queste disposizioni non si applicano alle cantine di salatura, di stagionatura e di immagazzinamento.
+4 I soffitti dei locali in cui vengono trattati, preparati o trasformati latticini non impacchettati e dunque contaminabili devono poter essere facili da pulire. Queste
+disposizioni non si applicano alle cantine di salatura, di stagionatura e di immagazzinamento.
 5 Le porte e le finestre devono essere di materiale inalterabile e di facile pulizia. Le
-
 superfici devono essere lisce, resistenti alle sollecitazioni meccaniche e alle intemperie.
-6 Se si ha formazione visibile di muffa sulle pareti o sul soffitto, le superfici interes-
-
-sate devono essere pulite e ricoperte di vernice antimuffa.
+6 Se si ha formazione visibile di muffa sulle pareti o sul soffitto, le superfici interessate devono essere pulite e ricoperte di vernice antimuffa.
 7 I materiali non devono immettere sostanze nocive nell’ambiente.
 
+12
+
+Assicurazione della qualità nella trasformazione artigianale del latte
+
 Art. 26
+
+916.351.021.3
 
 Illuminazione e aerazione
 
@@ -689,13 +794,6 @@ Misure contro gli animali
 2 I locali di produzione devono essere dotati di dispositivi adeguati contro l’intrusione di roditori, insetti e altri parassiti. Le finestre e le altre aperture devono essere
 munite di retine contro le mosche.
 3 I roditori, gli insetti e gli altri parassiti devono essere combattuti efficacemente.
-
-11
-
-916.351.021.3
-
-Agricoltura
-
 4 A titolo profilattico, si può ricorrere alla posa di barriere antiparassitarie ad azione
 
 prolungata. Se necessario, si devono installare dispositivi acchiappamosche efficaci.
@@ -718,6 +816,7 @@ Attrezzatura
 
 latticini, devono essere utilizzati esclusivamente prodotti riconosciuti dalla FAM.
 2 Devono essere disponibili dispositivi adeguati per la pulizia e la disinfezione degli
+
 utensili, delle attrezzature e degli impianti.
 3 Gli attrezzi di pulizia quali spazzole, spazzoloni e secchi devono essere mantenuti
 
@@ -730,9 +829,18 @@ Programma di pulizia
 
 stilare e osservare un programma, in modo da impedire che operazioni di pulizia
 inadatte possano costituire un rischio di contaminazione per il latte e i latticini.
-2 La temperatura e la concentrazione della soluzione detergente devono essere verificate a ogni operazione di pulizia o di disinfezione.
+2 La temperatura e la concentrazione della soluzione detergente devono essere verifi-
+
+cate a ogni operazione di pulizia o di disinfezione.
 3 Occorre stabilire l’intervallo per la verifica della concentrazione delle soluzioni
 detergenti immagazzinate.
+
+13
+
+916.351.021.3
+
+Agricoltura
+
 4 Le autocisterne per il trasporto del latte e le attrezzature necessarie alla produzione
 
 devono, di norma, essere pulite e, se necessario, disinfettate al termine di ogni fase
@@ -749,14 +857,8 @@ Controllo dell’efficacia della pulizia e della disinfezione
 
 Nelle aziende di trattamento o di trasformazione del latte, fatta eccezione per i centri
 di raccolta e gli stabilimenti di centrifugazione, l’efficacia dei metodi di pulizia e di
-
-12
-
-Assicurazione della qualità nella trasformazione artigianale del latte
-
-916.351.021.3
-
-disinfezione impiegati deve essere verificata e documentata mediante controlli graduali da svolgersi a intervalli prestabiliti.
+disinfezione impiegati deve essere verificata e documentata mediante controlli
+graduali da svolgersi a intervalli prestabiliti.
 Art. 32
 
 Scarti
@@ -769,18 +871,12 @@ Art. 33
 
 Stato di salute del personale
 
-1 All’atto dell’assunzione del personale preposto alla trasformazione o al trattamento
-
-di latte o di latticini, bisogna esigere un certificato medico il quale attesti che, dal
-profilo sanitario, nulla osta alla sua assunzione. Occorre effettuare un esame delle
-feci o uno striscio rettale per rilevare l’eventuale presenza di salmonelle e di campylobacter.
+1 ...25
 2 Il personale deve immediatamente informare il capoazienda di ogni sintomo di
-
 malattia rilevante dal profilo igienico.
-3 Le persone portatrici di germi di infezioni, che possono venire trasmesse alle der-
-
-rate alimentari e che in tal modo ne pregiudicano la sicurezza, durante il periodo di
-escrezione dei germi possono eseguire solamente lavori che escludono ogni contaminazione.
+3 Le persone portatrici di germi di infezioni, che possono venire trasmesse alle
+derrate alimentari e che in tal modo ne pregiudicano la sicurezza, durante il periodo
+di escrezione dei germi possono eseguire solamente lavori che escludono ogni contaminazione.
 4 Le lesioni cutanee devono essere coperte da una fasciatura impermeabile.
 
 Art. 34
@@ -793,9 +889,19 @@ affinché il personale non qualificato possa acquisire le cognizioni necessarie 
 produzione conforme alle esigenze d’igiene. L’istruzione del personale in materia di
 igiene va documentata.
 2 Il personale ausiliario e quello impiegato a tempo parziale senza formazione di base
-
 saranno assistiti da una persona qualificata.
+
+25
+
+14
+
+Abrogato dal n. I dell’O del DFE del 20 dic. 2002 (RU 2003 350).
+
+Assicurazione della qualità nella trasformazione artigianale del latte
+
 Art. 35
+
+916.351.021.3
 
 Norme generali d’igiene
 
@@ -812,13 +918,6 @@ Abiti da lavoro
 1 Il personale delle aziende di trattamento e di trasformazione deve indossare abiti da
 
 lavoro idonei e puliti e un copricapo che raccolga i capelli.
-
-13
-
-916.351.021.3
-
-Agricoltura
-
 2 Le persone estranee all’azienda che accedono ai locali di produzione durante il
 processo produttivo devono essere muniti di abiti di protezione e di un copricapo.
 
@@ -839,10 +938,12 @@ b.
 permettere il riconoscimento e una facile verifica dell’avvenuta apertura.
 
 2 Il riempimento con latte trattato termicamente o con latticini liquidi, la chiusura e
+
 l’imballaggio di bottiglie o di altri recipienti devono avvenire in buone condizioni
 d’igiene.
-3 La chiusura dei recipienti deve essere effettuata immediatamente dopo il riempimento.
+3 La chiusura dei recipienti deve essere effettuata immediatamente dopo il riempi-
 
+mento.
 Art. 38
 
 Imballaggio
@@ -850,8 +951,9 @@ Imballaggio
 1 Il confezionamento e l’imballaggio hanno luogo in maniera igienicamente inecce-
 
 pibile nei locali previsti a tale scopo.
-2 I prodotti possono essere fabbricati e imballati nello stesso locale se tutte le condizioni d’igiene sono soddisfatte.
+2 I prodotti possono essere fabbricati e imballati nello stesso locale se tutte le condi-
 
+zioni d’igiene sono soddisfatte.
 Art. 39
 
 Immagazzinamento del latte e dei latticini, raffreddamento della panna di latte
@@ -860,25 +962,26 @@ Immagazzinamento del latte e dei latticini, raffreddamento della panna di latte
 
 nei locali frigoriferi previsti a tale scopo. La temperatura di raffreddamento va controllata a intervalli di tempo definiti.
 2 Occorre assicurarsi che i prodotti vengano portati alla temperatura necessaria nel
+
 più breve tempo possibile.
-3 Il latte trattato o non trattato termicamente, i latticini e il materiale ausiliario devono essere immagazzinati in modo da escludere qualsiasi contaminazione reciproca.
-4 L’immagazzinamento adeguato dei prodotti finiti e semifiniti deve essere garantito
-assicurando la continuità della catena del freddo ed escludendo le emissioni maleodoranti.
-5 La panna di latte raccolta quotidianamente deve essere raffreddata, dopo il prelievo, almeno a una temperatura di 8 °C; se gli intervalli fra una raccolta e l’altra sono
-maggiori, la temperatura non deve superare i 6 °C.
 
-14
-
-Assicurazione della qualità nella trasformazione artigianale del latte
-
-Art. 40
+15
 
 916.351.021.3
 
+Agricoltura
+
+3 Il latte trattato o non trattato termicamente, i latticini e il materiale ausiliario devono essere immagazzinati in modo da escludere qualsiasi contaminazione reciproca.
+4 L’immagazzinamento adeguato dei prodotti finiti e semifiniti deve essere garantito
+assicurando la continuità della catena del freddo ed escludendo le emissioni maleodoranti.
+5 La panna di latte raccolta quotidianamente deve essere raffreddata, dopo il prelievo, almeno a una temperatura di 10 °C; se gli intervalli fra una raccolta e l’altra sono
+maggiori, la temperatura non deve superare gli 8 °C.26
+
+Art. 40
+
 Trasporto
 
-Il latte e i latticini devono essere spediti in modo da risultare protetti da qualsiasi
-influsso negativo sull’igiene e sulla qualità.
+Il latte e i latticini devono essere spediti in modo da risultare protetti da qualsiasi influsso negativo sull’igiene e sulla qualità.
 
 Sezione 9: Sorveglianza
 Art. 41
@@ -895,7 +998,8 @@ HACCP o nel concetto di sicurezza. L’efficacia delle misure previste nei conce
 comprovata sulla base delle analisi dei prodotti finiti.
 3 Immediatamente dopo la fabbricazione, ogni lotto deve essere identificato con il
 numero di ammissione dell’azienda nonché con un numero progressivo dei lotti o
-con la data di fabbricazione. Per l’apposizione del numero di ammissione dell’azienda fa stato l’allegato 2.
+con la data di fabbricazione. Per l’apposizione del numero di ammissione
+dell’azienda fa stato l’allegato 2.
 
 Art. 42
 
@@ -905,6 +1009,11 @@ Interventi correttivi e controllo dei prodotti difettosi
 
 un CCP o di un CP dal valore nominale superano il livello di tolleranza, il capoazienda deve mettere in atto gli interventi correttivi appropriati. In particolare deve
 assicurarsi che:
+
+26
+
+16
+
 a.
 
 i prodotti in questione vengano contrassegnati e ne sia impedita la vendita;
@@ -914,6 +1023,13 @@ b.
 prima della messa in commercio dei prodotti, siano effettuati le necessarie
 verifiche complementari o i controlli dei prodotti finiti;
 
+Nuovo testo giusta il n. I dell’O del DFE del 20 dic. 2002, in vigore dal 1° feb. 2003
+(RU 2003 350).
+
+Assicurazione della qualità nella trasformazione artigianale del latte
+
+916.351.021.3
+
 c.
 
 i prodotti non conformi che potrebbero nuocere alla salute non siano messi
@@ -921,7 +1037,8 @@ in commercio;
 
 d.
 
-vengano accertate le cause delle irregolarità e adottati i provvedimenti correttivi necessari.
+vengano accertate le cause delle irregolarità e adottati i provvedimenti
+correttivi necessari.
 
 2 Gli interventi correttivi e modificativi applicati al processo di fabbricazione devono
 
@@ -934,13 +1051,7 @@ livello di tolleranza.
 disponibile il risultato del controllo dei prodotti finiti e se i requisiti microbiologici
 di cui all’allegato 1 sono soddisfatti.
 
-15
-
-916.351.021.3
-
 Art. 43
-
-Agricoltura
 
 Prodotti a base di latte contenente sostanze inibitrici
 
@@ -958,9 +1069,12 @@ Responsabilità
 che trasformano il latte.
 2 Egli deve garantire che la persona responsabile della trasformazione del latte abbia
 
-seguito una formazione nel settore dell’igiene o un corso di casaro alpestre ed è pertanto in grado di soddisfare le specifiche esigenze per una trasformazione igienica
-del latte. I dipendenti o il personale ausiliario che non hanno seguito un corso di casaro alpestre devono essere assistiti da una persona qualificata.
-3 Se i risultati di laboratorio o altre constatazioni permettono di riconoscere l’esistenza di un pericolo per la salute umana, gli organi preposti al controllo delle derrate alimentari e il servizio d’ispezione devono essere immediatamente informati.
+seguito una formazione nel settore dell’igiene o un corso di casaro alpestre ed è
+pertanto in grado di soddisfare le specifiche esigenze per una trasformazione igienica
+del latte. I dipendenti o il personale ausiliario che non hanno seguito un corso di
+casaro alpestre devono essere assistiti da una persona qualificata.
+3 Se i risultati di laboratorio o altre constatazioni permettono di riconoscere l’esistenza di un pericolo per la salute umana, gli organi preposti al controllo delle
+derrate alimentari e il servizio d’ispezione devono essere immediatamente informati.
 4 Se sussiste un pericolo per la salute umana, vanno adottati i provvedimenti necessari affinché tutti i prodotti fabbricati alle stesse condizioni tecniche vengano ritirati
 dal commercio. Per tale motivo, i singoli lotti di produzione devono essere muniti di
 un elemento di identificazione.
@@ -969,36 +1083,41 @@ Art. 45
 
 Concetti relativi all’assicurazione della qualità
 
-Il gestore garantisce che nell’azienda d’estivazione vengano applicati concetti moderni sull’assicurazione della qualità. Vanno inoltre effettuate registrazioni attinenti
-all’assicurazione della qualità nonché al tipo e alla quantità dei prodotti fabbricati.
+Il gestore garantisce che nell’azienda d’estivazione vengano applicati concetti
+moderni sull’assicurazione della qualità. Vanno inoltre effettuate registrazioni
+attinenti all’assicurazione della qualità nonché al tipo e alla quantità dei prodotti
+fabbricati.
+17
+
+916.351.021.3
+
 Art. 46
+
+Agricoltura
 
 Conservazione delle registrazioni
 
-Tutte le registrazioni nonché i risultati delle analisi devono essere conservati in maniera indelebile e custoditi per almeno due anni.
+Tutte le registrazioni nonché i risultati delle analisi devono essere conservati in
+maniera indelebile e custoditi per almeno due anni.
 Art. 47
 
 Ispezione dell’azienda d’estivazione
 
 1 Per ispezione dell’azienda d’estivazione si intendono tutte le attività del servizio
 
-d’ispezione che non sono state esplicitamente pretese dal gestore dell’azienda a titolo di consulenza.
+d’ispezione che non sono state esplicitamente pretese dal gestore dell’azienda a
+titolo di consulenza.
 2 Il servizio d’ispezione verifica l’osservanza delle prescrizioni. Controlla in particolare:
 
 a.
 
-16
-
 la pulizia dei locali, delle installazioni e degli utensili nonché l’igiene del
 personale nei settori della trasformazione e dell’immagazzinamento;
 
-Assicurazione della qualità nella trasformazione artigianale del latte
-
 b.
 
-916.351.021.3
-
-l’efficacia della sorveglianza del processo di produzione da parte dell’azienda;
+l’efficacia della sorveglianza del processo di produzione da parte
+dell’azienda;
 
 c.
 
@@ -1010,10 +1129,11 @@ il confezionamento e l’identificazione dei prodotti trasformati;
 
 e.
 
-eventuali altre misure che il servizio d’ispezione competente ha ritenuto necessarie per garantire l’osservanza delle prescrizioni.
+eventuali altre misure che il servizio d’ispezione competente ha ritenuto
+necessarie per garantire l’osservanza delle prescrizioni.
 
 Sezione 2: Materia prima latte
-Art. 486
+Art. 4827
 
 Provenienza del latte
 
@@ -1023,11 +1143,22 @@ Art. 49
 
 Immagazzinamento e raffreddamento del latte
 
-Immediatamente dopo la mungitura il latte deve essere efficacemente raffreddato e
-immagazzinato per non più di 48 ore dopo la prima mungitura. Il latte destinato alla
-fabbricazione di formaggio a base di latte non trattato termicamente non può essere
-immagazzinato per più di 36 ore. Per l’immagazzinamento fanno stato le seguenti
-condizioni:
+Immediatamente dopo la mungitura il latte deve essere efficacemente raffreddato. Il
+latte industriale destinato alla fabbricazione di prodotti a base di latte non trattato
+termicamente, deve essere immagazzinato per non più di 48 ore dopo la prima mungitura. Per l’immagazzinamento fanno stato le seguenti condizioni:28
+
+27
+28
+
+18
+
+Nuovo testo giusta il n. I dell’O del DFE del 28 set. 200, in vigore dal 1° nov. 2000 (RU
+2000 2710).
+Nuovo testo giusta il n. I dell’O del DFE del 20 dic. 2002, in vigore dal 1° feb. 2003 (RU
+2003 350).
+
+Assicurazione della qualità nella trasformazione artigianale del latte
+
 durata massima di immagazzinamento
 
 temperatura massima
@@ -1042,6 +1173,8 @@ temperatura massima
 10 °C
 4 °C
 
+916.351.021.3
+
 * solo per la trasformazione in formaggio a pasta dura
 
 Art. 50
@@ -1051,21 +1184,11 @@ Requisiti qualitativi
 1 Per il latte pastorizzato e termizzato valgono i requisiti di cui all’articolo 11 capo-
 
 versi 2 e 3.
-2 Nelle aziende ammesse all’esportazione occorre dimostrare che il latte crudo desti-
-
-nato alla fabbricazione di formaggio a base di latte non trattato termicamente e la cui
-durata di stagionatura è inferiore a 60 giorni, soddisfa i requisiti relativi allo staphylococcus aureus di cui all’allegato 1.
-
-6
-
-Nuovo testo giusta il n. I dell’O del DFE del 28 set. 2000, in vigore dal 1° nov. 2000
-(RU 2000 2710).
-
-17
-
-916.351.021.3
-
-Agricoltura
+2 Nelle aziende ammesse all’esportazione occorre dimostrare che il latte industriale
+destinato alla fabbricazione di formaggio a base di latte non trattato termicamente e
+la cui durata di stagionatura è inferiore a 60 giorni soddisfa i requisiti di cui
+all’allegato 1 numero 3.29
+3 Per il latte di capra, di pecora o di bufala vale l’articolo 11 capoverso 6.30
 
 Sezione 3: Additivi, materiale ausiliario e d’esercizio
 Art. 51
@@ -1091,9 +1214,23 @@ utensili che entrano in contatto diretto con il latte e i latticini.
 2 L’acqua proveniente dalle condutture deve essere sottoposta ad analisi batteriologica perlomeno una volta ogni tre anni. Nella produzione di formaggi a pasta dura si
 devono inoltre analizzare i campioni di sporipari anaerobici.
 3 Se i requisiti batteriologici non sono soddisfatti oppure se i risultati delle analisi
-non sono disponibili, per la fabbricazione di latticini e per la pulizia si può utilizzare
-solo acqua disinfettata mediante bollitura o un altro metodo adeguato. All’occorrenza, si devono sanare l’impianto di captazione e le condutture dell’acqua.
 
+non sono disponibili, per la fabbricazione di latticini e per la pulizia si può utilizzare
+29
+30
+
+Nuovo testo giusta il n. I dell’O del DFE del 20 dic. 2002, in vigore dal 1° feb. 2003
+(RU 2003 350).
+Introdotto dal n. I dell’O del DFE del 20 dic. 2002, in vigore dal 1° feb. 2003
+(RU 2003 350).
+
+19
+
+916.351.021.3
+
+Agricoltura
+
+solo acqua disinfettata mediante bollitura o un altro metodo adeguato. All’occorrenza, si devono sanare l’impianto di captazione e le condutture dell’acqua.
 Art. 53
 
 Sale
@@ -1112,17 +1249,12 @@ Materiale da imballaggio
 1 Gli involucri e gli imballaggi devono essere igienicamente ineccepibili e sufficien-
 
 temente stabili per garantire una protezione efficace dei latticini.
-2 Il materiale da imballaggio pulito deve essere depositato in locali o luoghi dell’azienda esenti da polvere e da parassiti e al riparo dagli spruzzi d’acqua. Esso non
-deve essere posato direttamente sul pavimento.
+2 Il materiale da imballaggio pulito deve essere depositato in locali o luoghi
+dell’azienda esenti da polvere e da parassiti e al riparo dagli spruzzi d’acqua. Esso
+non deve essere posato direttamente sul pavimento.
 3 Il materiale da imballaggio riutilizzabile deve essere pulito e disinfettato prima di
 essere reimpiegato.
 4 Gli involucri e gli imballaggi monouso non devono essere riutilizzati.
-
-18
-
-Assicurazione della qualità nella trasformazione artigianale del latte
-
-916.351.021.3
 
 Sezione 4: Attrezzature e utensili
 Art. 56
@@ -1154,7 +1286,14 @@ Esigenze tecniche
 
 1 I dispositivi e gli utensili che entrano in contatto diretto con i prodotti di base e i
 
-latticini devono essere costruiti con materiali adatti alle derrate alimentari, ossia anticorrosivi, inalterabili, facili da pulire e da disinfettare. L’utilizzazione di attrezzature e utensili tradizionali in legno è consentita se sono in uno stato ineccepibile.
+latticini devono essere costruiti con materiali adatti alle derrate alimentari, ossia
+anticorrosivi, inalterabili, facili da pulire e da disinfettare. L’utilizzazione di attrezzature e utensili tradizionali in legno è consentita se sono in uno stato ineccepibile.
+20
+
+Assicurazione della qualità nella trasformazione artigianale del latte
+
+916.351.021.3
+
 2 Se non è possibile escludere una contaminazione dei prodotti di base o dei latticini,
 
 occorre utilizzare lubrificanti adatti alle derrate alimentari.
@@ -1178,13 +1317,8 @@ dotti occorre garantire che la possibilità di contaminazione sia ridotta al min
 
 mento e alla trasformazione di latte e latticini. È eccettuato da questa disposizione il
 locale di trasformazione nel quale, tradizionalmente, si può anche cucinare e mangiare. In questo caso occorre tuttavia dividere chiaramente il settore per la trasformazione del latte da quello utilizzato per cucinare e mangiare differenziando nettamente
-anche le attrezzature usate per mangiare e cucinare da quelle impiegate per la tra19
-
-916.351.021.3
-
-Agricoltura
-
-sformazione del latte. Questa eccezione non è applicabile alle aziende ammesse
+anche le attrezzature usate per mangiare e cucinare da quelle impiegate per la
+trasformazione del latte. Questa eccezione non è applicabile alle aziende ammesse
 all’esportazione che trasformano più di 500 000 kg di latte per periodo di estivazione.
 Art. 60
 
@@ -1192,27 +1326,35 @@ Esigenze edilizie
 
 1 Il locale di trasformazione deve disporre di porte, pavimenti e pareti in materiale
 
-solido, facile da pulire e da disinfettare. Le superfici dei materiali non devono immettere sostanze nocive nell’ambiente.
+solido, facile da pulire e da disinfettare. Le superfici dei materiali non devono
+immettere sostanze nocive nell’ambiente.
 2 Nei locali destinati tradizionalmente all’immagazzinamento dei latticini (cantina o
 
 deposito) i pavimenti possono essere costituiti da materiali non solidi. L’eliminazione igienica dell’acqua di scolo deve essere garantita.
 3 La tradizionale fabbricazione in caldaie sospese su fuoco aperto e l’accatastamento
 di legna da ardere nel locale di trasformazione sono consentiti. Le pareti, i soffitti e i
 pavimenti in legno devono essere in buono stato.
-4 Se si ha formazione visibile di muffa sulle pareti o sul soffitto, le superfici interessate devono essere pulite e all’occorrenza ricoperte di vernice antimuffa.
+4 Se si ha formazione visibile di muffa sulle pareti o sul soffitto, le superfici interes-
 
+sate devono essere pulite e all’occorrenza ricoperte di vernice antimuffa.
 Art. 61
 
 Illuminazione e aerazione
 
 I locali di produzione devono disporre di una sufficiente aerazione e di una sufficiente illuminazione naturale o artificiale.
+21
+
+916.351.021.3
+
 Art. 62
+
+Agricoltura
 
 Misure contro gli animali
 
-1 Gli animali non hanno accesso ai locali durante la trasformazione del latte e, in ge-
+1 Gli animali non hanno accesso ai locali durante la trasformazione del latte e, in
 
-nerale, ai locali in cui sono immagazzinati il latte e i latticini.
+generale, ai locali in cui sono immagazzinati il latte e i latticini.
 2 Nelle aziende ammesse all’esportazione che trasformano più di 500 000 kg di latte
 per periodo di estivazione, gli animali non hanno in alcun momento accesso ai locali
 di produzione.
@@ -1226,25 +1368,18 @@ Principio
 1 Le attrezzature e gli utensili che entrano in contatto con i prodotti di base o i latti-
 
 cini devono essere tenuti puliti e devono essere puliti e disinfettati dopo ogni utilizzazione.
-2 Dopo ogni pulizia e dopo ogni disinfezione chimica, gli impianti e gli utensili devono essere risciacquati con acqua potabile.
+2 Dopo ogni pulizia e dopo ogni disinfezione chimica, gli impianti e gli utensili
+devono essere risciacquati con acqua potabile.
 3 I locali di produzione devono essere tenuti puliti.
 
-20
-
-Assicurazione della qualità nella trasformazione artigianale del latte
-
 Art. 64
-
-916.351.021.3
 
 Attrezzatura
 
 1 Per la pulizia e la disinfezione delle superfici che entrano in contatto con il latte o i
 
 latticini devono essere utilizzati esclusivamente prodotti riconosciuti dalla FAM.
-2 Devono
-
-essere disponibili dispositivi adeguati per la pulizia e la disinfezione
+2 Devono essere disponibili dispositivi adeguati per la pulizia e la disinfezione
 dell’attrezzatura e degli utensili.
 3 Gli attrezzi di pulizia quali spazzole, spazzoloni, secchi e simili devono essere
 
@@ -1264,15 +1399,18 @@ Stato di salute
 1 Il personale deve immediatamente informare il gestore di ogni sintomo di malattia
 
 rilevante dal profilo igienico.
-2 Le persone portatrici di germi di infezioni, che possono venire trasmesse alle der-
+2 Le persone portatrici di germi di infezioni, che possono venire trasmesse alle
+derrate alimentari e che in tal modo ne pregiudicano la sicurezza, durante il periodo
 
-rate alimentari e che in tal modo ne pregiudicano la sicurezza, durante il periodo di
-escrezione dei germi possono eseguire solamente lavori che escludono ogni contaminazione.
+22
+
+Assicurazione della qualità nella trasformazione artigianale del latte
+
+916.351.021.3
+
+di escrezione dei germi possono eseguire solamente lavori che escludono ogni contaminazione.
 3 Le lesioni cutanee devono essere coperte con una fasciatura impermeabile.
-4 Nelle aziende ammesse all’esportazione che trasformano più di 500’000 kg di latte
-per periodo d’estivazione, all’atto dell’assunzione del personale preposto alla trasformazione del latte, bisogna esigere un certificato medico il quale attesti che, dal
-profilo sanitario, nulla osta alla sua assunzione. Occorre effettuare un esame delle
-feci o uno striscio rettale per rilevare l’eventuale presenza di salmonelle e di campyobacter.
+4 ...31
 
 Art. 67
 
@@ -1290,13 +1428,7 @@ latticini, non si deve fumare, bere, mangiare né sputare.
 4 Le persone estranee all’azienda che accedono ai locali di produzione durante il
 processo di trasformazione, non devono toccare le attrezzature, gli utensili e i prodotti.
 
-21
-
-916.351.021.3
-
 Art. 68
-
-Agricoltura
 
 Abiti da lavoro
 
@@ -1312,8 +1444,10 @@ Art. 69
 
 Raffreddamento della panna di latte
 
-La panna di latte destinata alla fornitura deve essere raffreddata, dopo la produzione,
-ad almeno 8 °C in caso di fornitura giornaliera, e ad almeno 6 °C, in caso di intervalli di fornitura più lunghi.
+La panna di latte destinata alla fornitura e che viene raccolta quotidianamente, deve
+essere raffreddata, dopo il prelievo, almeno ad una temperatura di 10 °C; se gli
+intervalli fra una raccolta e l’altra sono maggiori, la temperatura non deve superare
+gli 8°C.32
 Art. 70
 
 Trasporto di latticini
@@ -1323,6 +1457,20 @@ Trasporto di latticini
 In occasione del carico, del trasporto e dello scarico dei latticini occorre accertarsi
 che essi siano protetti dal vento e dagli altri agenti atmosferici e che non subiscano
 influssi nocivi dal profilo dell’igiene e della qualità.
+
+31
+32
+
+Abrogato dal n. I dell’O del DFE del 20 dic. 2002 (RU 2003 350).
+Nuovo testo giusta il n. I dell’O del DFE del 20 dic. 2002, in vigore dal 1° feb. 2003
+(RU 2003 350).
+
+23
+
+916.351.021.3
+
+Agricoltura
+
 2
 
 I latticini possono essere trasportati soltanto con veicoli e installazioni igienicamente ineccepibili.
@@ -1348,14 +1496,7 @@ ammissione dell’azienda fa stato l’allegato 2.
 4 Per la produzione di formaggio a pasta dura e a pasta semidura nonché di formag-
 
 gio bianco delle Alpi occorre applicare il concetto di sicurezza giusta l’allegato 3.
-
-22
-
-Assicurazione della qualità nella trasformazione artigianale del latte
-
 Art. 72
-
-916.351.021.3
 
 Interventi correttivi e controllo di prodotti difettosi
 
@@ -1381,7 +1522,6 @@ d.
 vengano accertate le cause delle irregolarità e messi in atto gli interventi correttivi necessari.
 
 2 Gli interventi correttivi e modificativi applicati al processo di fabbricazione devono
-
 essere registrati in modo indelebile.
 3 Prodotti difettosi o vietati possono essere rimessi in commercio soltanto quando è
 disponibile il risultato del controllo dei prodotti finiti e se i requisiti microbiologici
@@ -1393,6 +1533,12 @@ Prodotti a base di latte contenente sostanze inibitrici
 
 I prodotti a base di latte contenente sostanze inibitrici non possono essere messi in
 commercio.
+
+24
+
+Assicurazione della qualità nella trasformazione artigianale del latte
+
+916.351.021.3
 
 Capitolo 4: Aziende agricole di trasformazione del latte
 Sezione 1: Responsabilità e assicurazione della qualità
@@ -1416,13 +1562,7 @@ derrate alimentari e il servizio d’ispezione devono essere immediatamente info
 dal commercio. Per tale motivo, i singoli lotti di produzione devono essere muniti di
 un elemento di identificazione.
 
-23
-
-916.351.021.3
-
 Art. 75
-
-Agricoltura
 
 Concetti relativi all’assicurazione della qualità
 
@@ -1433,13 +1573,19 @@ Conservazione delle registrazioni
 
 Tutte le registrazioni nonché i risultati delle analisi devono essere conservati in maniera indelebile e custoditi per almeno due anni.
 
+25
+
+916.351.021.3
+
+Agricoltura
+
 Sezione 2: Materia prima latte
 Art. 77
 
 Immagazzinamento e raffreddamento del latte
 
-Entro due ore dalla mungitura il latte deve essere efficacemente raffreddato alla temperatura prevista e non può essere immagazzinato per più di 48 ore dopo la prima
-mungitura. Per l’immagazzinamento fanno stato le seguenti condizioni:
+Entro due ore dalla mungitura il latte deve essere efficacemente raffreddato alla temperatura prevista. Il latte industriale destinato alla fabbricazione di prodotti a base di
+latte non trattato termicamente, deve essere immagazzinato per non più di 48 ore dopo la prima mungitura. Per l’immagazzinamento fanno stato le seguenti condizioni:33
 durata massima di immagazzinamento
 
 temperatura massima
@@ -1462,28 +1608,35 @@ Requisiti qualitativi
 
 a.
 
-per il latte di vacca fanno stato le esigenze degli articoli 18 e 19 dell’ordinanza del 7 dicembre 19987 sulla qualità del latte. I campioni di controllo
+per il latte di vacca fanno stato le esigenze degli articoli 18 e 19 dell’ordinanza del 7 dicembre 199834 sulla qualità del latte. I campioni di controllo
 vanno certificati;
 
-b.
-
-per il latte di capra e di pecora, il capoazienda fissa le esigenze e le misure e
-le comunica al servizio d’ispezione;
-
+b.35 per il latte di bufala, di capra o di pecora vale l’articolo 11 capoverso 6;
 c.
 
 a seconda del tipo di utilizzazione, il latte va controllato sulla base di ulteriori criteri.
 
 2 Per il latte pastorizzato valgono i requisiti di cui all’articolo 11 capoverso 3.
-3 Il latte destinato alla fabbricazione di latticini a base di latte non pastorizzato e di
+3 Il latte industriale utilizzato nella produzione di formaggio di latte non trattato ter-
 
-formaggio con una durata di stagionatura inferiore a 60 giorni deve soddisfare i requisiti relativi allo staphylococcus aureus di cui all’allegato 1.
+micamente, con una durata di stagionatura inferiore a 60 giorni, e nella produzione
+di latticini a base di latte non trattato termicamente deve soddisfare i requisiti minimi
+conformemente all’allegato 1 numero 3.36
 
-7
+33
+34
+35
+36
 
-24
+26
 
+Nuovo testo giusta il n. I dell’O del DFE del 20 dic. 2002, in vigore dal 1° feb. 2003 (RU
+2003 350).
 RS 916.351.0
+Nuovo testo giusta il n. I dell’O del DFE del 20 dic. 2002, in vigore dal 1° feb. 2003 (RU
+2003 350).
+Nuovo testo giusta il n. I dell’O del DFE del 20 dic. 2002, in vigore dal 1° feb. 2003 (RU
+2003 350).
 
 Assicurazione della qualità nella trasformazione artigianale del latte
 
@@ -1539,7 +1692,7 @@ non deve essere posato direttamente sul pavimento.
 essere reimpiegato.
 4 Gli involucri e gli imballaggi monouso non devono essere riutilizzati.
 
-25
+27
 
 916.351.021.3
 
@@ -1603,7 +1756,7 @@ Principi
 1 Occorre disporre di aree di lavoro sufficientemente ampie così da permettere lo
 
 svolgimento delle singole fasi di lavorazione nelle migliori condizioni igieniche.
-26
+28
 
 Assicurazione della qualità nella trasformazione artigianale del latte
 
@@ -1656,7 +1809,7 @@ larmente verificate.
 locali di produzione devono essere risciacquati con acqua potabile.
 5 I locali di produzione devono essere tenuti puliti.
 
-27
+29
 
 916.351.021.3
 
@@ -1668,8 +1821,7 @@ Attrezzatura
 
 1 Per la pulizia e la disinfezione delle superfici che entrano in contatto con il latte o i
 
-latticini devono essere utilizzati esclusivamente prodotti detergenti e disinfettanti
-riconosciuti dalla FAM.
+latticini devono essere utilizzati esclusivamente prodotti detergenti e disinfettanti riconosciuti dalla FAM.
 2 Devono essere disponibili dispositivi adeguati per la pulizia e la disinfezione
 dell’attrezzatura e degli utensili.
 3 Gli attrezzi di pulizia quali spazzole, spazzoloni, secchi e simili devono essere
@@ -1687,11 +1839,7 @@ Art. 94
 
 Stato di salute
 
-1 All’atto dell’assunzione del persone preposto alla trasformazione o al trattamento
-
-di latte o di latticini, bisogna esigere un certificato medico il quale attesti che, dal
-profilo sanitario, nulla osta alla sua assunzione. Occorre effettuare un esame delle
-feci o uno striscio rettale per rilevare l’eventuale presenza di salmonelle e di campylobacter.
+1 ...37
 2 Il personale deve immediatamente informare il capoazienda di ogni sintomo di
 malattia rilevante dal profilo igienico.
 3 Le persone portatrici di germi di infezioni, che possono venire trasmesse alle derrate alimentari e che in tal modo ne pregiudicano la sicurezza, durante il periodo di
@@ -1713,7 +1861,11 @@ latticini non si deve fumare, bere, mangiare né sputare.
 4 Le persone estranee all’azienda che accedono ai locali di produzione durante il
 processo di trasformazione non devono toccare le attrezzature, gli utensili né i prodotti.
 
-28
+37
+
+30
+
+Abrogato dal n. I dell’O del DFE del 20 dic. 2002 (RU 2003 350).
 
 Assicurazione della qualità nella trasformazione artigianale del latte
 
@@ -1768,17 +1920,23 @@ più breve tempo possibile.
 no essere immagazzinati in modo da escludere qualsiasi contaminazione reciproca.
 4 L’immagazzinamento adeguato dei prodotti finiti e semifiniti deve essere garantito
 assicurando la continuità della catena del freddo ed escludendo le emissioni maleodoranti.
-5 La panna di latte raccolta quotidianamente deve essere raffreddata, dopo il prelievo, almeno a una temperatura di 8 °C; se gli intervalli fra una raccolta e l’altra sono
-maggiori, la temperatura non deve superare i 6 °C.
-6 Il latte e i latticini devono essere spediti in modo da risultare protetti da qualsiasi
+5 La panna di latte destinata alla fornitura e che viene raccolta quotidianamente, deve
+essere raffreddata, dopo il prelievo, almeno ad una temperatura di 10 °C; se gli intervalli fra una raccolta e l’altra sono maggiori, la temperatura non deve superare
+gli 8 °C.38
 
-influsso negativo sull’igiene o sulla qualità.
+38
 
-29
+Nuovo testo giusta il n. I dell’O del DFE del 20 dic. 2002, in vigore dal 1° feb. 2003 (RU
+2003 350).
+
+31
 
 916.351.021.3
 
 Agricoltura
+
+6 Il latte e i latticini devono essere spediti in modo da risultare protetti da qualsiasi
+influsso negativo sull’igiene o sulla qualità.
 
 Sezione 9: Sorveglianza
 Art. 99
@@ -1831,17 +1989,20 @@ Prodotti a base di latte contenente sostanze inibitrici
 I prodotti a base di latte contenente sostanze inibitrici non possono essere messi in
 commercio.
 
+32
+
+Assicurazione della qualità nella trasformazione artigianale del latte
+
+916.351.021.3
+
 Capitolo 5: Disposizioni finali
 Art. 102
 
 Disposizioni transitorie
 
-1 Dal 1° gennaio 2000 fino al 31 ottobre 2001, per la panna di latte fanno stato le
+1 Dal 1° gennaio 2000 fino al 31 ottobre 2001, per la panna di latte fanno stato le se-
 
-seguenti temperature massime
-
-30
-
+guenti temperature massime
 a.
 
 se la raccolta è quotidiana: 10 °C;
@@ -1850,10 +2011,6 @@ b.
 
 se gli intervalli fra una raccolta e l’altra sono superiori: 8 °C;
 
-Assicurazione della qualità nella trasformazione artigianale del latte
-
-916.351.021.3
-
 2 Le esigenze circa la caratterizzazione dei prodotti ai sensi dell’allegato 2 devono
 
 essere soddisfatte al più tardi a partire dal 1° novembre 2001.
@@ -1861,25 +2018,25 @@ Art. 103
 
 Entrata in vigore
 
-1 Fatta eccezione per gli articoli 39 capoverso 5, 69 e 98 capoverso 5, la presente
+1 Fatta eccezione per gli articoli 39 capoverso 5, 69 e 98 capoverso 5, la presente or-
 
-ordinanza entra in vigore il 1° maggio 1999.
+dinanza entra in vigore il 1° maggio 1999.
 2 Gli articoli 39 capoverso 5, 69 e 98 capoverso 5 entrano in vigore il 1° novembre
 
 2001.
 
-31
+33
 
 916.351.021.3
 
 Agricoltura
 
-Allegato 1
+Allegato 139
 (art. 11 cpv. 5, 42 cpv. 4, 50 cpv. 2, 72 cpv. 3, 78 cpv. 3, 100 cpv. 3)
 
 Requisiti microbiologici
 1. I requisiti per i germi menzionati corrispondono a quelli dell’ordinanza del 26
-giugno 19958 sui requisiti igienici. Essi tengono inoltre conto delle norme che occorre osservare per mantenere la capacità di esportazione dei latticini.
+giugno 199540 sui requisiti igienici. Essi tengono inoltre conto delle norme che occorre osservare per mantenere la capacità di esportazione dei latticini.
 2. Spiegazione:
 I parametri «m», «M», «n» e «c» sono definiti come segue:
 m=
@@ -1900,10 +2057,10 @@ c =
 numero dei campioni con numero di germi compreso fra «m» e «M»; il risultato è considerato accettabile se il numero di germi degli altri campioni non
 supera il valore «m».
 
-3. Latte crudo per la fabbricazione di prodotti non pastorizzati
-Requisiti relativi al latte crudo destinato alla fabbricazione di latticini e formaggio a
-base di latte non pastorizzato e la cui durata di stagionatura è inferiore a 60 giorni:
-Staphylococcus aureus:
+3. Latte industriale per la fabbricazione di prodotti non trattati termicamente
+Requisiti relativi al latte industriale destinato alla fabbricazione di latticini e formaggio a base di latte non trattato termicamente e la cui durata di stagionatura è inferiore
+a 60 giorni:
+Stafilococchi a coagulasi positiva:
 
 m = 500 UfC/ml M = 2000 UfC/ml
 n =5
@@ -1921,25 +2078,23 @@ Valori limite UfC/ml o g
 
 Listeria monocytogenes
 Salmonella spp.
-Escherichia coli
-Staphylococcus aureus
+...
+...
 
 tutti*
 tutti
-tutti
-tutti
 
 non dimostrabile/25
 non dimostrabile/25
-10 000
-10 000
 
 * compresa la corrispondente parte di superficie del formaggio
+39
+40
 
-8
+34
 
-32
-
+Aggiornato dai n. I e II dell’O del DFE del 20 dic. 2002, in vigore dal 1° feb. 2003
+(RU 2003 350).
 RS 817.051
 
 Assicurazione della qualità nella trasformazione artigianale del latte
@@ -1955,7 +2110,8 @@ Prodotti
 
 Tipi di germi
 
-Requisiti UfC/ml o g
+Requisiti3)
+UfC/ml o g
 
 Latte pastorizzato
 
@@ -1975,6 +2131,66 @@ n = 5, c = 2
 m = 10
 m = 10
 m = 100
+
+Latticello, siero di latte, bevande
+a base di latte, di latticello e
+di siero di latte
+Latte acidulato, yogurt
+(con o senza ingredienti)
+Kefir
+Panna liquida (past.)
+Formaggio extra duro e duro
+(incl. in forma grattugiata)
+Formaggio semiduro
+(incl. in forma grattugiata)
+Formaggio a pasta molle
+di latte crudo o latte
+termizzato (incl. la parte
+di crosta commestibile)
+
+Enterobacteriaceae
+Germi aerobi, mesofili1)
+Enterobacteriaceae
+Enterobacteriaceae
+Lieviti
+Enterobacteriaceae
+Germi aerobi, mesofili
+Enterobacteriaceae
+Escherichia coli
+Stafilococchi a coagulasi
+positiva
+Escherichia coli
+Stafilococchi a coagulasi
+positivas
+Escherichia coli
+Stafilococchi a coagulasi
+positiva
+Escherichia coli
+
+Formaggio a pasta molle
+di latte pastorizzato
+(incl. la parte di crosta commesti- Stafilococchi a coagulasi
+bile)
+positiva
+Formaggio fresco
+Enterobacteriaceae
+
+Burro da panna pastorizzata
+Burro da panna
+non pastorizzata
+
+Stafilococchi a coagulasi
+positiva
+Germi aerobi, mesofili2)
+Escherichia coli
+Lieviti
+Germi aerobi, mesofili
+Escherichia coli
+Stafilococchi a coagulasi
+positiva
+
+m = 1000
+m = 1000
 m = 1000
 m = 1000
 m = 100, M = 1000
@@ -1991,54 +2207,25 @@ m = 1 000 000
 m = 10
 m = 100
 
-Latticello, siero di latte, bevande
-a base di latte, di latticello e
-di siero di latte
-Latte acidulato, yogurt
-(con o senza ingredienti)
-Kefir
-Panna liquida (past.)
-Formaggio extra duro e duro
-(incl. in forma grattugiata)
-Formaggio semiduro
-(incl. in forma grattugiata)
-Formaggio a pasta molle
-(incl. la parte di crosta
-commestibile)
-Formaggio fresco
-Burro da panna pastorizzata
-Burro da panna
-non pastorizzata
+35
+
+916.351.021.3
+
+Agricoltura
+
+Prodotti
+
+Tipi di germi
+
+Requisiti3)
+UfC/ml o g
 
 Prodotti gelati a base di latte
 (compresi i gelati e le creme
 gelate)
 
-Enterobacteriaceae
-Germi aerobi, mesofili1)
-Enterobacteriaceae
-Enterobacteriaceae
-Lieviti
-Enterobacteriaceae
 Germi aerobi, mesofili
 Enterobacteriaceae
-Escherichia coli
-Staph. aureus
-Escherichia coli
-Staph. aureus
-Escherichia coli
-Staph. aureus
-Enterobacteriaceae
-Staph. aureus
-Germi aerobi, mesofili2)
-Escherichia coli
-Lieviti
-Germi aerobi, mesofili
-Escherichia coli
-Staph. aureus
-Germi aerobi, mesofili
-Enterobacteriaceae
-Staph. aureus
 
 m = 100 000
 m = 10, M = 100
@@ -2046,14 +2233,11 @@ n = 5, c = 2
 m = 10, M = 100
 n = 5, c = 2
 
+Stafilococchi a coagulasi
+positiva
 1) non applicabile ai prodotti fermentati
 2) non applicabile al burro da panna acida
-
-33
-
-916.351.021.3
-
-Agricoltura
+3) Si vedano le definizioni di cui sopra
 
 Misure:
 In caso di superamento delle norme, dev’essere comunque verificata l’esecuzione
@@ -2063,30 +2247,32 @@ Il servizio d’ispezione deve essere informato dei miglioramenti apportati al s
 di sorveglianza della produzione allo scopo di evitare un nuovo superamento delle
 norme.
 Per il formaggio a pasta molle il cui numero di germi supera il valore «M» occorre
-inoltre verificare, con un metodo prestabilito, se si è in presenza di germi di Staphylocococcus aureus che producono enterotossine o di germi d’Escherichia coli patogeni e, all’occorrenza, se sussistono tossine da stafilococchi.
+inoltre verificare, con un metodo prestabilito, se si è in presenza di germi di Stafilococchi a coagulasi positiva che producono enterotossine o di germi d’Escherichia
+coli patogeni e, all’occorrenza, se sussistono tossine da stafilococchi.
 I lotti nei quali sono riscontrati i germi o le tossine di cui sopra devono essere ritirati
 dal mercato. In tal caso l’autorità preposta al controllo delle derrate alimentari e il
 servizio d’ispezione devono essere informati dei risultati ottenuti e delle misure
 adottate per il ritiro dei lotti incriminati dal mercato nonché dei miglioramenti apportati al sistema di sorveglianza della produzione.
 
-34
+36
 
 916.351.021.3
 
 Assicurazione della qualità nella trasformazione artigianale del latte
 
-Allegato 29
+Allegato 241
 (art. 41 cpv. 3, 71 cpv. 3, 99 cpv. 3)
 
 Caratterizzazione dei prodotti con il numero di ammissione
 dell’azienda
-1. I prodotti devono portare un contrassegno con il numero di ammissione dell’azienda di fabbricazione. Da tale obbligo è escluso il latte crudo venduto direttamente
-dall’azienda produttrice. Tale contrassegno deve essere apposto al momento della
-fabbricazione o immediatamente dopo la fabbricazione in un punto visibile e deve
-essere ben leggibile, indelebile e facilmente decifrabile. Il contrassegno può essere
-applicato sul prodotto stesso, sul suo involucro o sull’etichetta di tale involucro. Nel
-caso di piccoli prodotti avvolti singolarmente e in seguito imballati assieme o nel
-caso di piccole porzioni avvolte singolarmente e così fornite ai consumatori, il contrassegno deve essere apposto soltanto sull’imballaggio comune.
+1. I prodotti devono portare un contrassegno con il numero di ammissione
+dell’azienda di fabbricazione. Tale contrassegno deve essere apposto al momento
+della fabbricazione o immediatamente dopo la fabbricazione in azienda, in un punto
+visibile e deve essere ben leggibile, indelebile e facilmente decifrabile. Il contrassegno può essere applicato sul prodotto stesso, sul suo involucro o sull’etichetta di tale
+involucro. Nel caso di piccoli prodotti avvolti singolarmente e in seguito imballati
+assieme o nel caso di piccole porzioni avvolte singolarmente e così fornite ai consumatori, il contrassegno deve essere apposto soltanto sull’imballaggio comune. Il latte
+crudo sfuso e le porzioni di formaggio tagliate dalla forma e vendute direttamente ai
+consumatori non devono essere contrassegnati.
 2. Se i prodotti provvisti di un contrassegno vengono in seguito imballati, anche
 questo sovraimballaggio deve essere munito di un contrassegno.
 3. Il contrassegno deve contenere, in un campo ovale, le lettere di identificazione
@@ -2100,53 +2286,37 @@ Modelli per tutte le aziende ammesse all’esportazione:
 
 CH 0000
 
+41
+
 o
 
 CH
 0000
+
+Aggiornato giusta il n. II delle O del DFE del 28 set. 2000 (RU 2000 2710) e del 20 dic.
+2002, in vigore dal 1° feb. 2003 (RU 2003 350).
+
+37
+
+916.351.021.3
+
+Agricoltura
 
 Modello per le aziende d’estivazione non ammesse all’esportazione:
 
 CH
 S 0000
 
-9
-
-Aggiornato giusta il n. II dell’O del DFE del 28 set. 2000, in vigore dal 1° nov. 2000
-(RU 2000 2710).
-
-35
+38
 
 Acidificazione
 Colture
 
 4.
 
-36
+39
 
-Acidificazione
-finale
-
-Riscaldamento
-
-3.
-
-2.
-
-Filtrazione
-del latte
-Immagazzinamento
-del latte
-
-1.
-
-CP
-
-1 Formaggi a pasta dura
-
-Concetti di sicurezza
-
-Agricoltura
+42
 
 Grado di acidità definito; test
 organolettico
@@ -2156,10 +2326,6 @@ La misurazione del pH può essere
 sostituita dalla determinazione del grado
 di acidità del siero all’uscita dopo 20 h o
 del siero acidificato dopo 20 h, oltre che
-dall’apprezzamento dell’aspetto e del
-grado di essiccazione del formaggio
-dopo 20 h. Devono esistere valori
-normativi appropriati.
 
 Più di 18h (mass. 36h): a meno di 10 °C
 fino a 18h: a meno di 18 °C (fino a 15h
@@ -2186,12 +2352,38 @@ Ogni giorno
 
 Controllo
 
-P: seguire l’evoluzione dell'acidificazione; controllare i
+Aggiornato dal n. I dell’O del DFE del 20 dic. 2002, in vigore dal 1° feb. 2003
+(RU 2003 350).
+
+Acidificazione
+finale
+
+Riscaldamento
+
+3.
+
+2.
+
+Filtrazione
+del latte
+Immagazzinamento
+del latte
+
+1.
+
+CP
+
+1 Formaggi a pasta dura
+
+Concetti di sicurezza
+
+Assicurazione della qualità nella trasformazione artigianale del latte
+
+P: seguire l’evoluzione dell’acidificazione; controllare i
 termometri (temperatura di riscaldamento), controllo
 delle sostanze inibitrici nel latte di caldaia, eliminare
 l’annacquamento tecnico del latte; controllare il lavaggio della cagliata.
 M: controllare il valore pH dopo uno e tre giorni;
-valore pH <5.40 o controllo del prodotto finito
 
 P: controllare la preparazione delle colture
 
@@ -2206,7 +2398,7 @@ locali
 
 Correzione (C); Prevenzione (P); Misura (M)
 
-Allegato 3
+Allegato 342
 (art. 71 cpv. 4)
 
 916.351.021.3
@@ -2219,25 +2411,28 @@ finito
 Per le aziende d’esportazione: nessuna
 Listeria (in superficie)
 
+Una volta a
+settimana
+
+dall’apprezzamento dell’aspetto e del
+grado di essiccazione del formaggio
+dopo 20 h. Devono esistere valori
+normativi appropriati.
 Temperatura delle cantine superiore
 a 10 °C; tempo di stagionatura superiore
 a 60 giorni; identificazione: data,
 ev. lotto, ev. certificato del formaggio
 Controllo della qualità delle produzioni
 giornaliere
-
-Requisiti / criteri
-
 Nel momento
 in cui il prodotto
 lascia l’azienda
 Almeno una volta
 per stagione
 
-Una volta a
-settimana
-
 Controllo
+
+Requisiti / criteri
 
 M: raschiare la superficie e ricontrollare
 
@@ -2246,20 +2441,17 @@ norma non possono essere messi in commercio
 
 C: prolungare la stagionatura del formaggio;
 
+valore pH <5.40 o controllo del prodotto finito
+
 Correzione (C); Prevenzione (P); Misura (M)
 
 916.351.021.3
 
 Riscaldamento
 
-Acidificazione
-Colture
-
 3.
 
-4.
-
-37
+40
 
 2.
 
@@ -2271,9 +2463,6 @@ Immagazzinamento del latte
 
 CP
 
-Grado di acidità definito; test
-organolettico
-
 Più di 18h (mass. 36h): a meno di 10 °C
 fino a 18h: a meno di 18 °C
 La temperatura è misurata alla fine
@@ -2281,13 +2470,10 @@ dell’immagazzinamento
 Ad almeno 39 °C;
 gli scarti specifici al tipo
 di formaggio devono
-essere registrati
 
 Tutto il latte è filtrato
 
 Requisiti / criteri
-
-Ogni giorno
 
 A ogni
 fabbricazione
@@ -2300,8 +2486,6 @@ Controllo
 
 2. Formaggi a pasta semidura (tempo di stagionatura superiore a 60 giorni)
 
-P: controllare la preparazione di colture
-
 P: riparare l’installazione; garantire l’approvvigionamento di energia; controllare i termometri; garantire la
 disponibilità di un termometro di riserva
 
@@ -2313,7 +2497,7 @@ l’aerazione dei locali
 
 Correzione (C); Prevenzione (P); Misura (M)
 
-Se un CP non è rispettato si rende necessario un controllo batteriologico del prodotto finito (Staph. aureus, E. coli). Gli interventi correttivi adottati e il divieto di vendita (art. 72) devono essere documentati.
+Se un CP non è rispettato si rende necessario un controllo batteriologico del prodotto finito (Stafilococchi a coagulasi positiva, E. coli). Gli interventi correttivi adottati e il divieto di vendita (art. 72) devono essere documentati.
 
 Stagionatura
 
@@ -2321,7 +2505,7 @@ Stagionatura
 
 CP
 
-Assicurazione della qualità nella trasformazione artigianale del latte
+Agricoltura
 
 Maturazione
 
@@ -2331,8 +2515,59 @@ Controllo del prodotto finito
 
 7.
 
+41
+
+Bagno di sale
+
+Acidificazione
+finale
+
+Acidificazione
+Colture
+
+5.
+
+4.
+
+CP
+
 Per le aziende d’esportazione: nessuna
 Listeria (superficie)
+
+Valori indicativi del pH:
+dopo 24h: < 5.40
+La misurazione del pH può essere
+sostituita dalla determinazione del grado
+di acidità del siero all’uscita dopo 20 h
+o del siero acidificato dopo 20 h, oltre
+che dall’apprezzamento dell’aspetto
+e del grado di essiccazione del formaggio
+dopo 20 h. Devono esistere valori
+normativi appropriati.
+Valori normativi del bagno di sale:
+Soluzione satura (deposito di sale sul
+fondo, mescolare); durata di immersione
+almeno 12h; temperatura fra 10 e 20 °C;
+i tempi di immersione specifici al tipo
+di formaggio devono essere registrati nel
+concetto di sicurezza
+Temperatura delle cantine superiore a 10
+°C; tempo di stagionatura superiore
+a 60 giorni; identificazione: data,
+ev. lotto, ev. certificato del formaggio
+Controllo della qualità delle produzioni
+giornaliere
+
+Grado di acidità definito; test
+organolettico
+
+essere registrati
+
+Requisiti / criteri
+
+Assicurazione della qualità nella trasformazione artigianale del latte
+
+P: controllare la preparazione di colture
 
 Correzione (C); Prevenzione (P); Misura (M)
 
@@ -2372,51 +2607,13 @@ l’annacquamento tecnico del latte; controllare il lavaggio della cagliata.
 M: controllare il valore pH dopo uno e tre giorni;
 valore pH < 5.40 o controllo del prodotto finito
 
+Ogni giorno
+
 Controllo
 
 916.351.021.3
 
-38
-
-Se un CP non è rispettato si rende necessario un controllo batteriologico del prodotto finito (Staph. aureus, E. coli). Gli interventi correttivi e il
-divieto di vendita (art. 72) devono essere documentati.
-
-Bagno di sale
-
-Valori indicativi del pH:
-dopo 24h: < 5.40
-La misurazione del pH può essere
-sostituita dalla determinazione del grado
-di acidità del siero all’uscita dopo 20 h
-o del siero acidificato dopo 20 h, oltre
-che dall’apprezzamento dell’aspetto
-e del grado di essiccazione del formaggio
-dopo 20 h. Devono esistere valori
-normativi appropriati.
-Valori normativi del bagno di sale:
-Soluzione satura (deposito di sale sul
-fondo, mescolare); durata di immersione
-almeno 12h; temperatura fra 10 e 20 °C;
-i tempi di immersione specifici al tipo
-di formaggio devono essere registrati nel
-concetto di sicurezza
-Temperatura delle cantine superiore a 10
-°C; tempo di stagionatura superiore
-a 60 giorni; identificazione: data,
-ev. lotto, ev. certificato del formaggio
-Controllo della qualità delle produzioni
-giornaliere
-
-Acidificazione
-finale
-
-5.
-
-Requisiti / criteri
-
-CP
-
-Agricoltura
+916.351.021.3
 
 Immagazzinamento del latte
 
@@ -2458,10 +2655,6 @@ Ogni giorno
 
 Controllo
 
-39
-
-916.351.021.3
-
 M: il prodotto va eliminato se sa di bruciato e nel caso di
 prematura coagulazione del latte magro.
 P: controllare la preparazione delle colture
@@ -2475,6 +2668,8 @@ locali
 
 Correzione (C); Prevenzione (P); Misura (M)
 
+42
+
 Se un CP non è rispettato gli interventi correttivi devono essere documentati e comunicati all’acquirente del prodotto.
 
 Filtrazione del latte
@@ -2485,10 +2680,6 @@ CP
 
 3. Formaggio bianco delle Alpi
 
-Assicurazione della qualità nella trasformazione artigianale del latte
+Se un CP non è rispettato si rende necessario un controllo batteriologico del prodotto finito (Stafilococchi a coagulasi positiva, E. coli). Gli interventi correttivi e il divieto di vendita (art. 72) devono essere documentati.
 
 Agricoltura
-
-40
-
-916.351.021.3
