@@ -4,32 +4,31 @@ sr: "0.921.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/1206_1206_1206"
 title: "Accordo internazionale 1994 del 26 gennaio 1994 sui legni tropicali (con All.)"
 lang: "it"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1206_1206_1206/20010101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1206_1206_1206-20010101-it-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1206_1206_1206/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1206_1206_1206-20040101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 Traduzione1
 
-Accordo internazionale del 1994
-sui legni tropicali
-
 0.921.11
 
+Accordo internazionale del 1994
+sui legni tropicali
 Concluso a Ginevra il 26 gennaio 1994
 Approvato dall’Assemblea federale il 14 marzo 19962
 Ratificato dalla Svizzera con strumento depositato il 10 giugno 1996
 Entrato in vigore per la Svizzera a titolo provvisorio il 1° gennaio 1997
 
-(Stato 5 agosto 2003)
+(Stato 6 luglio 2004)
 
 Preambolo
 Le Parti contraenti,
 richiamandosi alla dichiarazione e al programma d’azione concernente l’instaurazione di un nuovo ordine economico internazionale, al programma integrato per i
 prodotti di base, al testo intitolato «Nuova compartecipazione per lo sviluppo: l’impegno di Cartagena» e ai pertinenti obiettivi che figurano nello «Spirito di Cartagena»,
-richiamandosi all’accordo internazionale del 19833 sui legni tropicali e riconoscendo il lavoro dell’Organizzazione internazionale dei legni tropicali, nonché i risultati
-da essa conseguiti dalla sua istituzione, che comprendono una strategia volta al
-commercio internazionale dei legni tropicali provenienti da fonti gestite in modo
+richiamandosi all’accordo internazionale del 19833 sui legni tropicali e riconoscendo
+il lavoro dell’Organizzazione internazionale dei legni tropicali, nonché i risultati da
+essa conseguiti dalla sua istituzione, che comprendono una strategia volta al commercio internazionale dei legni tropicali provenienti da fonti gestite in modo
 sostenibile,
 richiamandosi inoltre alla dichiarazione di Rio sull’ambiente e lo sviluppo, alla
 dichiarazione di principio, non vincolante sotto il profilo giuridico ma facente fede,
@@ -40,13 +39,11 @@ cambiamento climatico4 e alla convenzione sulla biodiversità5,
 riconoscendo l’importanza del legno d’opera per l’economia dei Paesi che possiedono foreste produttrici di tale legno,
 riconoscendo inoltre la necessità di favorire ed applicare direttive e criteri comparabili e adeguati per la gestione, la conservazione e lo sfruttamento ecologicamente
 sostenibile di tutti i tipi di foreste produttrici di legno d’opera,
-tenendo conto delle relazioni tra il commercio dei legni tropicali e il mercato internazionale del legno, nonché dell’esigenza di collocarsi in una prospettiva globale
-per rendere più trasparente il mercato internazionale del legno,
-
+tenendo conto delle relazioni tra il commercio dei legni tropicali e il mercato internazionale del legno, nonché dell’esigenza di collocarsi in una prospettiva globale per
+rendere più trasparente il mercato internazionale del legno,
 RU 1998 1206; FF 1996 I 581
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc.della
-presente Raccolta.
+Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc.della presente Raccolta.
 2
 RU 1998 1205
 3
@@ -89,14 +86,16 @@ Finalità
 Riconoscendo il diritto sovrano dei membri sulle loro risorse naturali, quale definito
 nel principio 1 a) della dichiarazione di principio, non vincolante sotto il profilo
 giuridico ma facente fede, per un consenso mondiale sulla gestione, la conservazione
-e lo sfruttamento ecologicamente sostenibile di tutti i tipi di foreste, l’accordo internazionale del 1994 sui legni tropicali (in appresso denominato «il presente accordo») persegue i seguenti obiettivi:
+e lo sfruttamento ecologicamente sostenibile di tutti i tipi di foreste, l’accordo internazionale del 1994 sui legni tropicali (in appresso denominato «il presente accordo»)
+persegue i seguenti obiettivi:
 
 2
 
 a)
 
-offrire una sede adeguata per le consultazioni, la cooperazione internazionale e l’elaborazione di politiche tra tutti i membri per quanto riguarda tutti
-gli aspetti pertinenti dell’economia mondiale del legno;
+offrire una sede adeguata per le consultazioni, la cooperazione internazionale
+e l’elaborazione di politiche tra tutti i membri per quanto riguarda tutti gli
+aspetti pertinenti dell’economia mondiale del legno;
 
 b)
 
@@ -155,8 +154,8 @@ j)
 
 incoraggiare i membri a sostenere e a sviluppare attività di rimboschimento
 con legni d’opera tropicali e di gestione forestale, nonché il riassestamento
-dei terreni forestali degradati, tenendo debitamente conto degli interessi
-delle comunità locali che dipendono dalle risorse forestali;
+dei terreni forestali degradati, tenendo debitamente conto degli interessi delle
+comunità locali che dipendono dalle risorse forestali;
 
 k)
 
@@ -210,23 +209,21 @@ accordo e che il Consiglio, con il benestare di detto Paese, dichiari membro
 produttore;
 5. per «membro consumatore» si intende qualsiasi Paese citato all’allegato B
 che diventi parte del presente accordo oppure qualsiasi Paese non citato
-all’allegato B che diventi parte del presente accordo e che il Consiglio, con
-il benestare di detto Paese, dichiari membro consumatore;
+all’allegato B che diventi parte del presente accordo e che il Consiglio, con il
+benestare di detto Paese, dichiari membro consumatore;
 6. per «Organizzazione» si intende l’Organizzazione internazionale dei legni
 tropicali, istituita a norma dell’articolo 3;
-7. per «Consiglio» si intende il Consiglio internazionale dei legni tropicali,
-istituito a norma dell’articolo 6;
+7. per «Consiglio» si intende il Consiglio internazionale dei legni tropicali, istituito a norma dell’articolo 6;
 8. per «voto speciale» si intende un voto che richiede almeno i 2/3 dei suffragi
 espressi dai membri produttori presenti e votanti e almeno il 60 per cento dei
 suffragi espressi dai membri consumatori presenti e votanti, conteggiati
-separatamente, sempre che detti suffragi siano espressi da almeno la metà dei
-membri produttori presenti e votanti e da almeno la metà dei membri
+separatamente, sempre che detti suffragi siano espressi da almeno la metà
+dei membri produttori presenti e votanti e da almeno la metà dei membri
 consumatori presenti e votanti;
 9. per «voto a maggioranza semplice ripartita» si intende un voto per il quale si
 richiede almeno la metà più uno dei suffragi espressi dai membri produttori
 presenti e votanti e almeno la metà più uno dei suffragi espressi dai membri
 consumatori presenti e votanti, conteggiati separatamente;
-
 4
 
 Legni tropicali - Acc.
@@ -275,13 +272,10 @@ Partecipazione di organizzazioni intergovernative
 
 1. Qualsiasi riferimento a «governi» contenuto nel presente accordo vale altresì per
 la Comunità europea e per qualsiasi altra organizzazione intergovernativa cui siano
-attribuite responsabilità ai fini del negoziato, della conclusione e dell’applicazione
-di accordi internazionali, in particolare di accordi sui prodotti di base. Pertanto,
-qualsiasi menzione, nel presente accordo, della firma, della ratifica, dell’accettazione, dell’approvazione, della notifica di applicazione a titolo provvisorio oppure
-dell’adesione è da considerarsi, nel caso di dette organizzazioni intergovernative,
-comprensiva della firma, della ratifica, dell’accettazione, dell’approvazione, della
-notifica di applicazione a titolo temporaneo o dell’adesione da parte di dette organizzazioni intergovernative.
-
+attribuite responsabilità ai fini del negoziato, della conclusione e dell’applicazione di
+accordi internazionali, in particolare di accordi sui prodotti di base. Pertanto, qualsiasi menzione, nel presente accordo, della firma, della ratifica, dell’accettazione,
+dell’approvazione, della notifica di applicazione a titolo provvisorio oppure dell’adesione è da considerarsi, nel caso di dette organizzazioni intergovernative, comprensiva della firma, della ratifica, dell’accettazione, dell’approvazione, della notifica di applicazione a titolo temporaneo o dell’adesione da parte di dette
+organizzazioni intergovernative.
 6
 
 [RU 1991 1827]
@@ -318,8 +312,8 @@ adempimento.
 2. Il Consiglio approva con voto speciale i regolamenti necessari ai fini dell’applicazione delle disposizioni del presente accordo, segnatamente il regolamento interno, le norme di gestione finanziaria e lo statuto del personale dell’Organizzazione.
 Le norme di gestione finanziaria disciplinano in particolare le entrate e le uscite di
 fondi del conto amministrativo, del conto speciale e del fondo per il partenariato di
-Bali. Il Consiglio può predisporre nel proprio regolamento interno una procedura
-che gli consenta di deliberare su questioni specifiche senza doversi riunire.
+Bali. Il Consiglio può predisporre nel proprio regolamento interno una procedura che
+gli consenta di deliberare su questioni specifiche senza doversi riunire.
 3. Il Consiglio conserva la documentazione necessaria all’assolvimento delle sue
 funzioni a norma del presente accordo.
 Art. 8
@@ -392,19 +386,22 @@ produttori;
 c)
 
 300 voti sono ripartiti tra i membri produttori proporzionalmente al valore
-medio delle loro esportazioni nette di legni tropicali durante l’ultimo triennio per il quale siano disponibili cifre definitive.
+medio delle loro esportazioni nette di legni tropicali durante l’ultimo triennio
+per il quale siano disponibili cifre definitive.
 
 3. Fatto salvo il disposto del paragrafo 2 del presente articolo, i voti complessivamente assegnati ai membri produttori della regione Africa e calcolati in conformità
 del paragrafo 2 del presente articolo sono ripartiti in parti eguali fra tutti i membri
-produttori di detta regione. I voti eventualmente rimanenti sono assegnati ad un
+
 7
 
 0.921.11
 
 Foreste
 
+produttori di detta regione. I voti eventualmente rimanenti sono assegnati ad un
 membro produttore della regione Africa: il primo voto al membro produttore che
-detiene il maggior numero di voti calcolati a norma del paragrafo 2 del presente articolo, il secondo al membro produttore che occupa il secondo posto per numero di
+detiene il maggior numero di voti calcolati a norma del paragrafo 2 del presente
+articolo, il secondo al membro produttore che occupa il secondo posto per numero di
 voti, e così di seguito fino a quando siano stati ripartiti tutti i voti rimanenti.
 4. Al fine della ripartizione dei voti in conformità del paragrafo 2, lettera b), del
 presente articolo, per «risorse delle foreste tropicali» vanno intese le formazioni
@@ -439,9 +436,9 @@ Art. 12
 
 Decisioni e raccomandazioni del Consiglio
 
-1. Il Consiglio si adopera affinché tutte le decisioni e raccomandazioni siano adottate attraverso la procedura del consenso. Se il consenso non può essere raggiunto,
-tutte le decisioni e raccomandazioni del Consiglio sono adottate con voto a maggioranza semplice ripartita, salvo i casi per cui il presente accordo prevede un voto
-speciale.
+1. Il Consiglio si adopera affinché tutte le decisioni e raccomandazioni siano adottate
+attraverso la procedura del consenso. Se il consenso non può essere raggiunto, tutte
+le decisioni e raccomandazioni del Consiglio sono adottate con voto a maggioranza
 
 8
 
@@ -449,6 +446,8 @@ Legni tropicali - Acc.
 
 0.921.11
 
+semplice ripartita, salvo i casi per cui il presente accordo prevede un voto
+speciale.
 2. Quando un membro di avvale del disposto dell’articolo 11, paragrafo 2, e i suoi
 voti sono espressi in una seduta del Consiglio, tale membro è considerato presente e
 votante agli effetti del paragrafo 1 del presente articolo.
@@ -491,8 +490,6 @@ Art. 16
 Direttore esecutivo e personale
 
 1. Il Consiglio nomina, con voto speciale, il direttore esecutivo.
-2. Le modalità e le condizioni inerenti alla nomina del direttore esecutivo sono
-determinate dal Consiglio.
 
 7
 8
@@ -506,11 +503,14 @@ RS 0.453
 
 Foreste
 
+2. Le modalità e le condizioni inerenti alla nomina del direttore esecutivo sono
+determinate dal Consiglio.
 3. Il direttore esecutivo è il funzionario di grado più elevato dell’Organizzazione ed
 è responsabile di fronte al Consiglio dell’amministrazione e del funzionamento del
 presente accordo in conformità delle decisioni del Consiglio.
 4. Il direttore esecutivo nomina il personale in conformità dello statuto che deve
-essere stabilito dal Consiglio. Il Consiglio determina, con voto speciale, quadri direttivi ed amministrativi che il direttore esecutivo e autorizzato a nominare. Qualsiasi modifica di detti organici è decisa dal Consiglio con voto speciale. Il personale
+essere stabilito dal Consiglio. Il Consiglio determina, con voto speciale, quadri
+direttivi ed amministrativi che il direttore esecutivo e autorizzato a nominare. Qualsiasi modifica di detti organici è decisa dal Consiglio con voto speciale. Il personale
 dell’Organizzazione è responsabile nei confronti del direttore esecutivo.
 5. Né il direttore esecutivo né alcun membro del personale possono avere interessi
 finanziari nell’industria o nel commercio dei legni, oppure in attività commerciali
@@ -537,8 +537,8 @@ di sede tra il governo giapponese e l’Organizzazione internazionale dei legni 
 eventualmente necessari ai fini di una corretta applicazione del presente accordo.
 3. L’Organizzazione può altresì concludere, con uno o più paesi, accordi, che devono essere approvati dal Consiglio, in merito ai poteri, ai privilegi e alle immunità
 necessari ai fini di una corretta applicazione del presente accordo.
-4. Qualora la sede dell’Organizzazione venga trasferita in un altro paese, quest’ultimo concluderà con l’Organizzazione, non appena possibile, un accordo di sede,
-che dovrà essere approvato dal Consiglio. In attesa della conclusione di tale accordo,
+4. Qualora la sede dell’Organizzazione venga trasferita in un altro paese, quest’ultimo concluderà con l’Organizzazione, non appena possibile, un accordo di sede, che
+dovrà essere approvato dal Consiglio. In attesa della conclusione di tale accordo,
 l’Organizzazione chiede al governo ospite l’esonero fiscale, nei limiti consentiti
 dalla legge nazionale, per gli emolumenti corrisposti dall’Organizzazione al personale nonché per gli averi, redditi e altri beni dell’Organizzazione stessa.
 
@@ -596,11 +596,12 @@ delle rispettive procedure costituzionali o istituzionali, e calcolati in confor
 paragrafi 3, 4 e 5 del presente articolo.
 2. Le spese delle delegazioni in seno al Consiglio, ai comitati e a qualsiasi altro
 organo ausiliario del Consiglio di cui all’articolo 26 sono a carico dei membri interessati. Quando un membro richiede servizi particolari all’Organizzazione, il Consiglio invita tale membro ad assumerne le spese.
-3. Prima della chiusura di ciascun esercizio, il Consiglio adotta il bilancio amministrativo dell’Organizzazione per l’esercizio successivo e fissa il contributo di ciascun membro a tale bilancio.
-4. Per ciascun esercizio, il contributo dei singoli membri al bilancio amministrativo
-è proporzionale al rapporto esistente, al momento dell’adozione del bilancio amministrativo di detto esercizio, tra il numero di voti del membro di cui trattasi e il totale
-dei voti dell’insieme dei membri. Ai fini della determinazione dei contributi, i voti
-di ciascun membro vengono conteggiati senza tener conto della sospensione dei
+3. Prima della chiusura di ciascun esercizio, il Consiglio adotta il bilancio amministrativo dell’Organizzazione per l’esercizio successivo e fissa il contributo di ciascun
+membro a tale bilancio.
+4. Per ciascun esercizio, il contributo dei singoli membri al bilancio amministrativo è
+proporzionale al rapporto esistente, al momento dell’adozione del bilancio amministrativo di detto esercizio, tra il numero di voti del membro di cui trattasi e il totale
+dei voti dell’insieme dei membri. Ai fini della determinazione dei contributi, i voti di
+ciascun membro vengono conteggiati senza tener conto della sospensione dei
 diritti di voto di un determinato membro, né della nuova ripartizione dei voti che ne
 risulta.
 
@@ -658,7 +659,8 @@ i contributi volontari.
 
 3. Le risorse del conto speciale vengono utilizzate unicamente per progetti già
 approvati o per attività preliminari ai progetti.
-4. Se i progetti sono in seguito approvati e finanziati, tutte le spese iscritte nel sottoconto «attività preliminari ai progetti» vengono rimborsate imputandole al sottoconto «progetti». Se, nei sei mesi successivi all’entrata in vigore del presente accordo, il Consiglio non ha ricevuto i fondi per il sottoconto «attività preliminari ai
+4. Se i progetti sono in seguito approvati e finanziati, tutte le spese iscritte nel sottoconto «attività preliminari ai progetti» vengono rimborsate imputandole al sottoconto «progetti». Se, nei sei mesi successivi all’entrata in vigore del presente accordo, il
+Consiglio non ha ricevuto i fondi per il sottoconto «attività preliminari ai
 progetti», esso riesamina la situazione e prende le decisioni del caso.
 
 12
@@ -676,9 +678,10 @@ tutti gli obblighi e responsabilità inerenti a tali prestiti. L’Organizzazion
 7. Il Consiglio può designare e patrocinare qualsiasi entità, compreso un membro o
 un gruppo di membri, previo accordo di quest’ultima, affinché riceva prestiti per il
 finanziamento di progetti già approvati e assuma tutti i conseguenti obblighi, fermo
-restando che l’Organizzazione si riserva il diritto di controllare l’impiego delle risorse e di seguire l’esecuzione dei progetti così finanziati. Tuttavia, l’Organizzazione
-non è responsabile delle garanzie fornite volontariamente da membri individuali o
-da altre entità.
+restando che l’Organizzazione si riserva il diritto di controllare l’impiego delle
+risorse e di seguire l’esecuzione dei progetti così finanziati. Tuttavia,
+l’Organizzazione non è responsabile delle garanzie fornite volontariamente da
+membri individuali o da altre entità.
 8. L’appartenenza all’Organizzazione non comporta alcuna responsabilità per i
 membri quanto agli obblighi inerenti a mutui contratti o prestiti concessi da altri
 membri o entità in relazione ad altri progetti.
@@ -725,9 +728,10 @@ articolo e che sono stati approvati conformemente all’articolo 25.
 4. Ai fini dello stanziamento delle risorse, il Consiglio tiene conto:
 a)
 
-delle particolari esigenze dei membri per i quali il contributo del settore
-delle foreste e del legname all’economia è ridotto dall’esecuzione della strategia intesa a far sì che entro il 2000 le esportazioni di legno tropicale e di
-prodotti derivati provengano da fonti gestite in maniera sostenibile;
+delle particolari esigenze dei membri per i quali il contributo del settore delle
+foreste e del legname all’economia è ridotto dall’esecuzione della strategia
+intesa a far sì che entro il 2000 le esportazioni di legno tropicale e di prodotti
+derivati provengano da fonti gestite in maniera sostenibile;
 
 b)
 
@@ -749,7 +753,8 @@ Modi di pagamento
 
 1. I contributi al conto amministrativo possono essere pagati in monete liberamente
 utilizzabili e non sono soggetti a restrizioni valutarie.
-2. I contributi finanziari al conto speciale e al Fondo per il partenariato di Bali possono essere pagati in monete liberamente utilizzabili e non sono soggetti a restrizioni valutarie.
+2. I contributi finanziari al conto speciale e al Fondo per il partenariato di Bali possono essere pagati in monete liberamente utilizzabili e non sono soggetti a restrizioni
+valutarie.
 3. Il Consiglio può altresì accettare contributi al conto speciale o al Fondo per il
 partenariato di Bali sotto altre forme, ad esempio sotto forma di materiale o personale scientifico o tecnico, per rispondere alle esigenze dei progetti approvati.
 Art. 23
@@ -775,7 +780,8 @@ Art. 24
 Attività concernenti la politica generale dell’Organizzazione
 
 Al fine di realizzare gli obiettivi di cui all’articolo 1, l’Organizzazione intraprende
-attività relative alla politica generale e ai progetti nei settori dell’informazione economica e di mercato, del rimboschimento, della gestione forestale e dell’industria
+attività relative alla politica generale e ai progetti nei settori dell’informazione
+economica e di mercato, del rimboschimento, della gestione forestale e dell’industria
 forestale, operando in maniera equilibrata e integrando quanto più possibile i lavori
 attinenti alla politica generale e le attività relative ai progetti.
 Art. 25
@@ -819,20 +825,21 @@ la necessità di evitare una sovrapposizione delle iniziative.
 
 3. Il Consiglio istituisce un programma e una serie di procedure per la presentazione,
 lo studio e la classificazione in ordine di priorità dei progetti e delle attività preliminari per i quali si richiede un finanziamento dell’Organizzazione; nonché per la loro
-esecuzione, per il controllo e per la valutazione. Il Consiglio si pronuncia
-sull’approvazione delle attività preliminari e dei progetti destinati ad essere finanziati o patrocinati conformemente agli articoli 20 e 21.
+esecuzione, per il controllo e per la valutazione. Il Consiglio si pronuncia sull’approvazione delle attività preliminari e dei progetti destinati ad essere finanziati o patrocinati conformemente agli articoli 20 e 21.
 4. Il direttore esecutivo può sospendere l’erogazione dei fondi dell’Organizzazione
 per un progetto o un’attività preliminare se tali fondi non vengono utilizzati conformemente alla descrizione del progetto o in casi di abuso di fiducia, di sprechi, di
-negligenza o di cattiva gestione. Alla sessione successiva il direttore esecutivo presenta una relazione al Consiglio, che la esamina. Il Consiglio prende le decisioni del
-caso.
-5. Il Consiglio può revocare, con voto speciale, il proprio patrocinio ad un determinato progetto o attività preliminare.
+negligenza o di cattiva gestione. Alla sessione successiva il direttore esecutivo
+presenta una relazione al Consiglio, che la esamina. Il Consiglio prende le decisioni
+del caso.
+
 15
 
 0.921.11
 
-Art. 26
-
 Foreste
+
+5. Il Consiglio può revocare, con voto speciale, il proprio patrocinio ad un determinato progetto o attività preliminare.
+Art. 26
 
 Istituzione di comitati
 
@@ -853,11 +860,13 @@ d)
 
 comitato finanziario e amministrativo.
 
-2. Il Consiglio può istituire, con voto speciale, tutti gli altri comitati e organi ausiliari che ritenga utili e necessari.
+2. Il Consiglio può istituire, con voto speciale, tutti gli altri comitati e organi ausiliari
+che ritenga utili e necessari.
 3. Tutti i membri possono far parte dei comitati. Il Consiglio adotta il regolamento
 interno dei comitati.
 4. I comitati e organi ausiliari di cui ai paragrafi 1 e 2 del presente articolo sono
-responsabili di fronte al Consiglio ed operano sotto la direzione generale dello stesso. Le riunioni dei comitati e degli organi ausiliari sono convocate dal Consiglio.
+responsabili di fronte al Consiglio ed operano sotto la direzione generale dello
+stesso. Le riunioni dei comitati e degli organi ausiliari sono convocate dal Consiglio.
 Art. 27
 
 Funzioni dei comitati
@@ -907,27 +916,46 @@ Legni tropicali - Acc.
 
 2. Il comitato per il rimboschimento e la gestione forestale svolge le funzioni
 seguenti:
-a) promuovere la cooperazione tra i membri in quanto partner nello sviluppo
+a)
+
+promuovere la cooperazione tra i membri in quanto partner nello sviluppo
 delle attività forestali nei Paesi membri, con particolare riguardo ai settori
 seguenti:
 i) rimboschimento;
 ii) ripristino;
 iii) gestione forestale;
-b) favorire l’intensificazione dell’assistenza tecnica e del trasferimento di tecnologie verso i Paesi in via di sviluppo nei settori del rimboschimento e
-della gestione forestale;
-c) seguire le attività in corso nei settori citati; determinare ed esaminare gli
-eventuali problemi e le possibili soluzioni in collaborazione con le organizzazioni competenti;
-d) esaminare regolarmente il futuro fabbisogno del commercio internazionale
+
+b)
+
+favorire l’intensificazione dell’assistenza tecnica e del trasferimento di tecnologie verso i Paesi in via di sviluppo nei settori del rimboschimento e della
+gestione forestale;
+
+c)
+
+seguire le attività in corso nei settori citati; determinare ed esaminare gli eventuali problemi e le possibili soluzioni in collaborazione con le organizzazioni competenti;
+
+d)
+
+esaminare regolarmente il futuro fabbisogno del commercio internazionale
 di legni tropicali d’opera ed elaborare di conseguenza le misure e i piani
 opportuni e fattibili nei settori del rimboschimento, del ripristino e della
 gestione forestale;
-e) favorire, con il concorso delle organizzazioni competenti, il trasferimento di
+
+e)
+
+favorire, con il concorso delle organizzazioni competenti, il trasferimento di
 conoscenze in materia di rimboschimento e di gestione forestale;
-f) coordinare e armonizzare tali attività con quelle svolte nel settore del rimboschimento e della gestione forestale da altre organizzazioni quali l’Organizzazione delle Nazioni Unite per l’alimentazione e l’agricoltura (FAO), il
+
+f)
+
+coordinare e armonizzare tali attività con quelle svolte nel settore del rimboschimento e della gestione forestale da altre organizzazioni quali l’Organizzazione delle Nazioni Unite per l’alimentazione e l’agricoltura (FAO), il
 Programma delle Nazioni Unite per l’ambiente (UNEP), la Banca mondiale,
 il Programma delle Nazioni Unite per lo sviluppo (UNDP), le banche regionali di sviluppo e altri organismi competenti.
+
 3. Il comitato per l’industria forestale svolge le funzioni seguenti:
-a) promuovere la cooperazione tra Paesi membri cointeressati allo sviluppo
+a)
+
+promuovere la cooperazione tra Paesi membri cointeressati allo sviluppo
 delle attività di trasformazione esercitate nei Paesi membri produttori, con
 particolare riguardo ai settori seguenti:
 i) sviluppo di prodotti mediante trasferimento di tecnologie;
@@ -935,8 +963,12 @@ ii) valorizzazione delle risorse umane e formazione;
 iii) normalizzazione della nomenclatura dei legni tropicali;
 iv) armonizzazione delle specifiche relative ai prodotti trasformati;
 v) incentivazione degli investimene e delle imprese in compartecipazione;
-vi) commercializzazione, inclusa la promozione delle essenze meno conosciute e meno utilizzate;
-b) favorire lo scambio di informazioni per facilitare i mutamenti strutturali
+vi) commercializzazione, inclusa la promozione delle essenze meno
+conosciute e meno utilizzate;
+
+b)
+
+favorire lo scambio di informazioni per facilitare i mutamenti strutturali
 conseguenti ad attività di trasformazione più intensive e più perfezionate,
 nell’interesse di tutti i Paesi membri e in particolare di quelli in via di sviluppo;
 
@@ -944,19 +976,20 @@ nell’interesse di tutti i Paesi membri e in particolare di quelli in via di sv
 
 0.921.11
 
+Foreste
+
 c)
+
+seguire le attività in corso nel settore, nonché individuare ed esaminare i problemi e le loro eventuali soluzioni, di concerto con le organizzazioni
+competenti;
 
 d)
 
-Foreste
-
-seguire le attività in corso nel settore, nonché individuare ed esaminare i
-problemi e le loro eventuali soluzioni, di concerto con le organizzazioni
-competenti;
 incentivare la cooperazione tecnica per la trasformazione dei legni d’opera
 tropicali a beneficio dei Paesi membri produttori.
 
-4. Ai fini di uno svolgimento equilibrato delle attività dell’Organizzazione in materia di politica generale e di progetti, il comitato per l’informazione economica e di
+4. Ai fini di uno svolgimento equilibrato delle attività dell’Organizzazione in materia
+di politica generale e di progetti, il comitato per l’informazione economica e di
 mercato, il comitato per il rimboschimento e la gestione forestale e il comitato per
 l’industria forestale sono investiti delle seguenti funzioni comuni:
 a)
@@ -996,8 +1029,7 @@ risorse umane nei Paesi membri;
 
 h)
 
-svolgere tutti gli altri compiti loro affidati dal Consiglio in relazione agli
-obiettivi del presente accordo.
+svolgere tutti gli altri compiti loro affidati dal Consiglio in relazione agli obiettivi del presente accordo.
 
 5. La ricerca e lo sviluppo costituiscono una funzione comune dei comitati di cui ai
 paragrafi 1, 2 e 3 del presente articolo.
@@ -1060,21 +1092,22 @@ governative e non governative competenti, al fine di favorire la disponibilità 
 di informazioni recenti e attendibili sul commercio dei legni tropicali, nonché di dati
 relativi ai legni non tropicali e alla gestione sostenibile delle foreste produttrici di
 legno d’opera. L’Organizzazione, in collaborazione con le organizzazioni suddette,
-raccoglie, classifica e, se del caso, pubblica le statistiche necessarie al funzionamento del presente accordo per quanto riguarda la produzione, l’offerta, il commercio, le scorte, il consumo e i prezzi di mercato dei legni, le risorse di legno d’opera e
-la gestione delle foreste produttrici di legno d’opera.
+raccoglie, classifica e, se del caso, pubblica le statistiche necessarie al funzionamento del presente accordo per quanto riguarda la produzione, l’offerta, il commercio, le
+scorte, il consumo e i prezzi di mercato dei legni, le risorse di legno d’opera e la
+gestione delle foreste produttrici di legno d’opera.
 2. I membri comunicano, compatibilmente con le rispettive leggi nazionali ed entro
 un termine ragionevole, le statistiche e le informazioni sui legni tropicali, sul loro
 commercio e sulle attività intese a favorire una gestione sostenibile delle foreste
 produttrici di legno d’opera, nonché eventuali altre informazioni richieste dal Consiglio. Il Consiglio stabilisce il genere di informazioni da fornire in applicazione del
 presente paragrafo e le modalità della loro presentazione.
 3. Il Consiglio commissiona periodicamente gli studi che ritiene necessari sulle
-tendenze e sui problemi a breve e a lungo termine dei mercati internazionali dei legni tropicali nonché sui progressi compiuti in materia di gestione sostenibile delle
+tendenze e sui problemi a breve e a lungo termine dei mercati internazionali dei
+legni tropicali nonché sui progressi compiuti in materia di gestione sostenibile delle
 foreste produttrici di legno d’opera.
 
 19
 
 0.921.11
-
 Art. 30
 
 Foreste
@@ -1091,7 +1124,8 @@ la situazione internazionale del legno d’opera;
 
 b)
 
-gli altri fattori, problemi ed aspetti pertinenti alla realizzazione degli obiettivi del presente accordo.
+gli altri fattori, problemi ed aspetti pertinenti alla realizzazione degli obiettivi
+del presente accordo.
 
 3. L’esame si effettua sulla base degli elementi seguenti:
 a)
@@ -1174,10 +1208,13 @@ Misure differenziate e correttive e misure speciali
 effetto di misure prese in applicazione del presente accordo possono chiedere al
 Consiglio l’adozione di adeguate misure differenziate e correttive. Il Consiglio può
 prendere le misure adeguate in conformità della sezione III, paragrafi 3 e 4, della
-risoluzione 93 (IV) della Conferenza delle Nazioni Unite per il commercio e lo sviluppo.
-2. I membri che rientrano nella categoria dei Paesi meno sviluppati secondo la definizione delle Nazioni Unite possono chiedere al Consiglio di beneficiare di misure
-speciali in conformità della sezione III, paragrafo 4 della risoluzione 93 (IV) e dei
-paragrafi 56 e 57 della Dichiarazione di Parigi e del programma d’azione per gli
+risoluzione 93 (IV) della Conferenza delle Nazioni Unite per il commercio e lo
+sviluppo.
+2. I membri che rientrano nella categoria dei Paesi meno sviluppati secondo la
+definizione delle Nazioni Unite possono chiedere al Consiglio di beneficiare di
+misure speciali in conformità della sezione III, paragrafo 4 della risoluzione 93 (IV)
+e dei paragrafi 56 e 57 della Dichiarazione di Parigi e del programma d’azione per
+gli
 anni ’90 in favore dei Paesi meno sviluppati.
 Art. 35
 
@@ -1211,7 +1248,8 @@ Art. 38
 Firma. Ratifica. Accettazione e approvazione
 
 1. Il presente accordo può essere firmato dai governi invitati alla Conferenza delle
-Nazioni Unite per il negoziato di un accordo destinato a succedere all’accordo internazionale del 19839 sui legni tropicali, presso la sede dell’Organizzazione delle
+Nazioni Unite per il negoziato di un accordo destinato a succedere all’accordo
+internazionale del 19839 sui legni tropicali, presso la sede dell’Organizzazione delle
 Nazioni Unite, a partire dal 1° aprile 1994 fino al mese successivo alla data della sua
 entrata in vigore.
 2. Qualsiasi governo di cui al paragrafo 1 del presente articolo può:
@@ -1229,20 +1267,19 @@ Art. 39
 
 Adesione
 
-1. I governi di tutti gli Stati possono aderire al presente accordo alle condizioni fissate dal Consiglio, comprendenti un termine ultimo per il deposito degli strumenti di
-adesione. Il Consiglio può tuttavia concedere una proroga ai governi che non siano
-in grado di aderire entro il termine fissato.
+1. I governi di tutti gli Stati possono aderire al presente accordo alle condizioni
+fissate dal Consiglio, comprendenti un termine ultimo per il deposito degli strumenti
+di adesione. Il Consiglio può tuttavia concedere una proroga ai governi che non
+siano in grado di aderire entro il termine fissato.
 2. L’adesione avviene mediante deposito dello strumento di adesione presso il depositario.
 Art. 40
 
 Notifica di applicazione provvisoria
 
 I governi firmatari che intendono ratificare, accettare o approvare il presente
-accordo, o per i quali il Consiglio abbia fissato le condizioni di adesione, ma che
-non siano ancora in grado di depositare il proprio strumento, possono, in qualsiasi
-momento, notificare al depositario che applicheranno il presente accordo a titolo
-temporaneo, a decorrere dalla data di entrata in vigore, in conformità dell’articolo
-41, oppure, qualora sia già in vigore, a partire da una data determinata.
+accordo, o per i quali il Consiglio abbia fissato le condizioni di adesione, ma che non
+siano ancora in grado di depositare il proprio strumento, possono, in qualsiasi momento, notificare al depositario che applicheranno il presente accordo a titolo temporaneo, a decorrere dalla data di entrata in vigore, in conformità dell’articolo 41,
+oppure, qualora sia già in vigore, a partire da una data determinata.
 Art. 41
 
 Entrata in vigore
@@ -1250,6 +1287,7 @@ Entrata in vigore
 1. Il presente accordo entra in vigore a titolo definitivo il 1° febbraio 1995 o ad una
 data successiva se 12 governi di Paesi produttori, detentori di almeno il 55 per cento
 del totale dei voti assegnati in conformità dell’allegato A del presente accordo, e 16
+governi di Paesi consumatori, detentori di almeno il 70 per cento del totale dei voti
 9
 
 22
@@ -1260,7 +1298,6 @@ Legni tropicali - Acc.
 
 0.921.11
 
-governi di Paesi consumatori, detentori di almeno il 70 per cento del totale dei voti
 assegnati in conformità dell’allegato B del presente accordo, hanno firmato definitivamente il presente accordo o lo hanno ratificato, accettato o approvato, oppure vi
 hanno aderito, in conformità dell’articolo 38, paragrafo 2 o dell’articolo 39.
 2. Se il presente accordo non entra in vigore a titolo definitivo il 1° febbraio 1995,
@@ -1274,7 +1311,8 @@ hanno notificato al depositario, in conformità dell’articolo 40, che appliche
 presente accordo a titolo temporaneo.
 3. Se le condizioni per l’entrata in vigore previste al paragrafo 1 o al paragrafo 2 del
 presente articolo non sono soddisfatte entro il 1° settembre 1995, il segretario generale dell’Organizzazione delle Nazioni Unite invita i governi che hanno firmato
-definitivamente il presente accordo oppure lo hanno ratificato, accettato o approvato, in conformità dell’articolo 38, paragrafo 2, oppure hanno notificato al depositario
+definitivamente il presente accordo oppure lo hanno ratificato, accettato o approvato,
+in conformità dell’articolo 38, paragrafo 2, oppure hanno notificato al depositario
 che applicheranno il presente accordo a titolo temporaneo, a riunirsi quanto prima
 per decidere se il presente accordo debba entrare in vigore a titolo temporaneo o
 definitivo, interamente o in parte. I governi che decidono di far entrare in vigore il
@@ -1282,9 +1320,11 @@ presente accordo a titolo temporaneo nei loro reciproci rapporti possono riunirs
 tanto in tanto per riconsiderare la situazione e decidere se il presente accordo debba
 entrare in vigore a titolo definitivo.
 4. Per qualsiasi governo che non abbia notificato al depositario, in conformità
-dell’articolo 40, che applicherà il presente accordo a titolo temporaneo e che depositi il proprio strumento di ratifica, di approvazione o di adesione dopo l’entrata in
+dell’articolo 40, che applicherà il presente accordo a titolo temporaneo e che depositi
+il proprio strumento di ratifica, di approvazione o di adesione dopo l’entrata in
 vigore del presente accordo, quest’ultimo entra in vigore alla data di detto deposito.
-5. Il direttore esecutivo dell’Organizzazione convoca il Consiglio nel più breve tempo possibile dopo l’entrata in vigore del presente accordo.
+5. Il direttore esecutivo dell’Organizzazione convoca il Consiglio nel più breve
+tempo possibile dopo l’entrata in vigore del presente accordo.
 Art. 42
 
 Modifiche
@@ -1310,7 +1350,8 @@ della modifica, a condizione che detta notifica sia fatta prima dell’entrata i
 della modifica.
 5. Il membro che non abbia notificato l’accettazione di una modifica entro la data
 d’entrata in vigore della stessa cessa di far parte del presente accordo a decorrere da
-tale data, a meno che non abbia dimostrato al Consiglio di non avere potuto accettare la modifica nei tempi previsti a causa di difficoltà che hanno ostacolato l’assolvimento della procedura costituzionale o istituzionale, e a meno che il Consiglio non
+tale data, a meno che non abbia dimostrato al Consiglio di non avere potuto accettare
+la modifica nei tempi previsti a causa di difficoltà che hanno ostacolato l’assolvimento della procedura costituzionale o istituzionale, e a meno che il Consiglio non
 decida di prorogare per detto membro il termine di accettazione. Il membro in questione non è vincolato dalla modifica fintantoché non ne avrà notificata l’accettazione.
 6. Qualora le condizioni per l’entrata in vigore della modifica non siano soddisfatte
 entro la data fissata dal Consiglio in conformità del paragrafo 2 del presente articolo,
@@ -1329,7 +1370,8 @@ Art. 44
 Esclusione
 
 Ove il Consiglio ritenga che un membro è venuto meno agli obblighi ad esso incombenti in forza del presente accordo, e sia inoltre d’avviso che tale inadempienza
-intralci seriamente il funzionamento dello stesso, esso può, con voto speciale, escludere tale membro dal presente accordo. Il Consiglio ne dà immediata notifica al depositario. Il membro in questione cessa di far parte del presente accordo sei mesi
+intralci seriamente il funzionamento dello stesso, esso può, con voto speciale, escludere tale membro dal presente accordo. Il Consiglio ne dà immediata notifica al
+depositario. Il membro in questione cessa di far parte del presente accordo sei mesi
 dopo la data della decisione del Consiglio.
 Art. 45
 
@@ -1402,12 +1444,12 @@ del presente accordo.
 10
 
 Il presente Acc. é stato prorogato fino al 31 dic. 2003 dalla Dec. 4 del Consiglio del
-30 mag. 2000 (RU 2003 1452).
+30 mag. 2000 e fino al 31 dic. 2004 dalla Dec. 9 del Consiglio del 4 nov. 2003 (RU 2004
+3297).
 
 25
 
 0.921.11
-
 Art. 48
 
 Foreste
@@ -1539,7 +1581,7 @@ Norvegia
 Nuova Zelanda
 Repubblica di Corea
 Slovacchia
-Stati Uniti d’America
+Stati Uniti
 Svezia
 Svizzera
 Comunità europea
@@ -1596,23 +1638,23 @@ Totale 1000
 
 Legni tropicali - Acc.
 
-Campo d’applicazione dell’accordo il 1 gennaio 199812
+Campo d’applicazione dell’accordo il 17 marzo 200412
 Durante una riunione convocata il 13 settembre 1996 a Ginevra dalla Segreteria
 generale dell’Organizzazione delle Nazioni Unite, l’organizzazione intergovernativa
 e i Governi seguenti hanno deciso di mettere in vigore l’accordo a titolo provvisorio
 e integralmente, a contare dal 1° gennaio 1997:
 Australia
-Austria13
+Austria14
 Belgio
 Brasile15
 Cambogia
 Camerun
 Canada
-Centrafricana, Repubblica16
+Centrafricana, Repubblica17
 Cina
 Colombia
 Congo
-Congo, Repubblica democratica18
+Congo, Repubblica democratica21
 Corea del Sud
 Costa d’Avorio
 Danimarca
@@ -1624,6 +1666,9 @@ Finlandia
 Francia
 Gabon
 Germania
+Ghana
+Giappone
+Grecia23
 
 12
 13
@@ -1632,17 +1677,23 @@ Germania
 16
 17
 18
+19
+20
+21
+22
+23
 
-Ghana
-Giappone
-Grecia14
+Guatemala13
 Honduras
 India
 Indonesia
+Irlanda16
 Lussemburgo
 Malaysia
+Messico18
 Myanmar
-Nepal17
+Nepal19
+Nigeria20
 Norvegia
 Nuova Zelanda
 Paesi Bassi
@@ -1655,16 +1706,22 @@ Stati Uniti
 Svezia
 Svizzera
 Thailandia
+Vanuatu22
 CE
 
 Il campo d’applicazione dettagliato sarà pubblicato al momento dell’entrata in vigore a
 titolo definitivo dell’accordo.
-Entrato in vigore a titolo provvisorio il 16 maggio 1997.
-Entrato in vigore a titolo provvisorio il 13 ottobre 1997.
-Entrato in vigore a titolo provvisorio il 28 novembre 1997.
-Entrato in vigore a titolo provvisorio il 23 maggio 1997.
-Entrato in vigore a titolo provvisorio il 23 maggio 1997.
-Entrato in vigore a titolo provvisorio il 27 marzo 1997.
+Entrato in vigore, a titolo provvisorio, il 3 mag. 2001
+Entrato in vigore, a titolo provvisorio, il 16 mag. 1997.
+Entrato in vigore, a titolo provvisorio, il 28 nov. 1997.
+Entrato in vigore, a titolo provvisorio, il 18 ago. 2000.
+Entrato in vigore, a titolo provvisorio, il 23 mag. 1997.
+Entrato in vigore, a titolo provvisorio, il 11 mar. 2004.
+Entrato in vigore, a titolo provvisorio, il 23 mag. 1997.
+Entrato in vigore, a titolo provvisorio, il 28 feb. 2002.
+Entrato in vigore, a titolo provvisorio, il 27 mar. 1997.
+Entrato in vigore, a titolo provvisorio, il 19 mag. 2000.
+Entrato in vigore, a titolo provvisorio, il 13 ott. 1997.
 
 29
 
