@@ -4,8 +4,8 @@ sr: "0.916.026.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/323"
 title: "Accordo del 21 giugno 1999 tra la Confederazione Svizzera e la Comunità europea sul commercio di prodotti agricoli (con allegati e atto finale)"
 lang: "it"
-version: "2004-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/323/20041001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-323-20041001-it-pdf-a.pdf"
+version: "2004-12-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/323/20041209/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-323-20041209-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale l’8 ottobre 19991
 Ratificato con strumenti depositati il 16 ottobre 2000
 Entrato in vigore il 1° giugno 2002
 
-(Stato 11 aprile 2006)
+(Stato 21 febbraio 2006)
 
 La Confederazione Svizzera,
 di seguito denominata « la Svizzera», da un lato, e
@@ -2670,8 +2670,8 @@ Solanum L. e relativi ibridi
 19
 
 Introdotta dall’art. 1 della Dec. n. 1/2004 del Comitato misto per l’agricoltura
-dell’8 mar. 2004 (RU 2004 2227). Aggiornata dall’art. 1 della Dec. N. 2/2005 del
-Comitato misto per l’agricoltura del 1° mar. 2005 (RU 2005 4451).
+dell’8 mar. 2004 (RU 2004 2227). Aggiornata dall'art. 1 della Dec. N. 2/2005 del
+Comitato misto per l'agricoltura del 1° mar. 2005 (RU 2005 4451).
 
 33
 
@@ -3338,8 +3338,8 @@ Canada
 Decisione 93/365/CEE della Commissione, del 2 giugno 1993, che autorizza
 gli Stati membri a derogare a talune norme della direttiva 77/93/CEE del
 Introdotta dall’art. 1 della Dec. n. 1/2004 del Comitato misto per l’agricoltura
-dell’8 mar. 2004 (RU 2004 2227). Aggiornata dall’art. 1 della Dec. N. 2/2005 del
-Comitato misto per l’agricoltura del 1° mar. 2005 (RU 2005 4451).
+dell’8 mar. 2004 (RU 2004 2227). Aggiornata dall'art. 1 della Dec. N. 2/2005 del
+Comitato misto per l'agricoltura del 1° mar. 2005 (RU 2005 4451).
 
 Commercio di prodotti agricoli – Acc. con la CE
 
@@ -3564,8 +3564,8 @@ Reinsburgstrasse 107
 D-70197 Stuttgart
 
 Introdotta dall’art. 1 della Dec. n. 1/2004 del Comitato misto per l’agricoltura
-dell’8 mar. 2004 (RU 2004 2227). Nuovo testo giusta l’art. 2 della Dec. N. 2/2005 del
-Comitato misto per l’agricoltura del 1° mar. 2005 (RU 2005 4451).
+dell’8 mar. 2004 (RU 2004 2227). Nuovo testo giusta l'art. 2 della Dec. N. 2/2005 del
+Comitato misto per l'agricoltura del 1° mar. 2005 (RU 2005 4451).
 
 Commercio di prodotti agricoli – Acc. con la CE
 
@@ -4310,8 +4310,8 @@ Ordinanza del 28 febbraio 2001 sulla protezione dei vegetali, allegato 4, parte 
 62
 
 Introdotta dall’art. 1 della Dec. n. 1/2004 del Comitato misto per l’agricoltura
-dell’8 mar. 2004 (RU 2004 2227). Nuovo testo giusta l’art. 2 della Dec. N. 2/2005 del
-Comitato misto per l’agricoltura del 1° mar. 2005 (RU 2005 4451).
+dell’8 mar. 2004 (RU 2004 2227). Nuovo testo giusta l'art. 2 della Dec. N. 2/2005 del
+Comitato misto per l'agricoltura del 1° mar. 2005 (RU 2005 4451).
 
 Commercio di prodotti agricoli – Acc. con la CE
 
@@ -5653,7 +5653,7 @@ Norvegia si applica l’accordo sullo Spazio economico europeo.
 
 Agricoltura
 
-Allegato 729
+Allegato 7
 
 Relativo al commercio dei prodotti vitivinicoli
 Art. 1
@@ -5664,12 +5664,12 @@ Art. 2
 Il presente Allegato si applica ai prodotti vitivinicoli quali definiti:
 –
 
-per la Comunità: dal regolamento (CEE) n. 822/87 del Consiglio30, modificato da ultimo dal regolamento (CEE) n. 1627/9831, e classificati sotto i
+per la Comunità: dal regolamento (CEE) n. 822/87 del Consiglio29, modificato da ultimo dal regolamento (CEE) n. 1627/9830, e classificati sotto i
 codici NC 2009 60 e 2204;
 
 –
 
-per la Svizzera: dal capitolo 36 dell’ordinanza del 1° marzo 199532 sulle derrate alimentari e classificati sotto i numeri della tariffa doganale svizzera
+per la Svizzera: dal capitolo 36 dell’ordinanza del 1° marzo 199531 sulle derrate alimentari e classificati sotto i numeri della tariffa doganale svizzera
 2009.60 e 2204.
 
 Art. 3
@@ -5679,7 +5679,6 @@ Ai fini del presente Allegato e fatte salve disposizioni contrarie previste dall
 30
 31
 32
-33
 
 90
 
@@ -5691,7 +5690,7 @@ della suddetta Parte ed ottenuto da uve raccolte esclusivamente su tale territor
 
 b)
 
-«indicazione geografica»: un’indicazione, inclusa la denominazione d’origine, ai sensi dell’articolo 22 dell’Accordo sugli aspetti dei diritti di proprietà intellettuale che interessano il commercio Allegato all’Accordo che istituisce l’Organizzazione mondiale del commercio33 (denominato in appresso
+«indicazione geografica»: un’indicazione, inclusa la denominazione d’origine, ai sensi dell’articolo 22 dell’Accordo sugli aspetti dei diritti di proprietà intellettuale che interessano il commercio Allegato all’Accordo che istituisce l’Organizzazione mondiale del commercio32 (denominato in appresso
 Accordo ADPIC), che è riconosciuta dalle disposizioni legislative o regolamentari di una delle Parti per la designazione e la presentazione di un prodotto vitivinicolo di cui all’articolo 2, originario del suo territorio;
 
 c)
@@ -5701,8 +5700,6 @@ di un prodotto vitivinicolo di cui all’articolo 2 e che è riconosciuta dalle
 disposizioni legislative e regolamentari di una Parte per la designazione e la
 presentazione di tale prodotto originario del territorio di detta Parte;
 
-Aggiornato dall'art. 1 della Dec. n. 1/2005 del 25 feb. 2005, in vigore per la Svizzera il
-1° ott. 2004 (RU 2006 1201).
 GU L 84 del 27.3.1987, pag. 1.
 GU L 210 del 28.7.1998, pag. 8.
 RU 1995 1491
@@ -6339,10 +6336,10 @@ misure di cui al paragrafo 3 può adottare gli opportuni provvedimenti cautelari
 consentire l’applicazione del presente Allegato.
 Art. 30
 L’applicazione dello scambio di lettere tra la Comunità e la Svizzera, relativo alla
-cooperazione in materia di controllo ufficiale dei vini, firmato il 15 ottobre 198434 a
+cooperazione in materia di controllo ufficiale dei vini, firmato il 15 ottobre 198433 a
 Bruxelles, è sospesa finché sarà in vigore il presente Allegato.
 
-34
+33
 
 102
 
@@ -6357,9 +6354,9 @@ Elenco degli atti di cui all’articolo 4, relativi ai prodotti vitivinicoli
 
 A. Atti applicabili all’importazione e alla commercializzazione in
 Svizzera dei prodotti vitivinicoli originari della Comunità
-Atti ai quali si fa riferimento35
+Atti ai quali si fa riferimento34
 
-35
+34
 
 1.
 
@@ -6642,7 +6639,7 @@ Le Parti prendono atto del contenuto dei seguenti atti:
 
 B. Atti applicabili all’importazione e alla commercializzazione nella
 Comunità dei prodotti vitivinicoli originari della Svizzera
-Atti ai quali si fa riferimento36
+Atti ai quali si fa riferimento35
 1. Legge federale del 29 aprile 1998 sull’agricoltura (RU 1998 3033).
 2. Ordinanza del 7 dicembre 1998 concernente la viticoltura e l’importazione di
 vino (Ordinanza sul vino) (RU 1999 86).
@@ -6656,7 +6653,7 @@ ultimo il 7 dicembre 1998 (RU 1999 303).
 Ai fini del presente Allegato, l’ordinanza è adattata come segue:
 a)
 
-36
+35
 
 in applicazione degli articoli da 11 a 16, le pratiche e i trattamenti enologici
 autorizzati sono i seguenti:
@@ -6924,8 +6921,8 @@ A. Denominazioni protette per i prodotti vitivinicoli originari della
 Comunità
 I. Termini tradizionali specifici comunitari
 1.1 I termini in appresso, che figurano all’articolo 1 del regolamento (CEE)
-n. 823/87 del Consiglio37, modificato da ultimo dal regolamento (CE)
-n. 1426/9638, che stabilisce disposizioni particolari per i vini di qualità prodotti in regioni determinate:
+n. 823/87 del Consiglio36, modificato da ultimo dal regolamento (CE)
+n. 1426/9637, che stabilisce disposizioni particolari per i vini di qualità prodotti in regioni determinate:
 (i) la dicitura «vini di qualità prodotti in regioni determinate» e la relativa
 abbreviazione «v.q.p.r.d.», nonché le diciture e le abbreviazioni equivalenti nelle altre lingue comunitarie;
 (ii) la dicitura «vini spumanti di qualità prodotti in regioni determinate» e
@@ -6936,7 +6933,7 @@ relativa abbreviazione «v.f.q.p.r.d.», nonché le diciture e le abbreviazioni 
 (iv) la dicitura «vini liquorosi di qualità prodotti in regioni determinate» e
 la relativa abbreviazione «v.l.q.p.r.d.», nonché le diciture e le abbreviazioni equivalenti nelle altre lingue comunitarie.
 1.2 I termini in appresso, che figurano nel regolamento (CEE) n. 4252/88 del
-Consiglio39, modificato da ultimo dal regolamento (CE) n. 1629/98 del Consiglio40, relativo all’elaborazione e alla commercializzazione dei vini liquorosi prodotti nella Comunità:
+Consiglio38, modificato da ultimo dal regolamento (CE) n. 1629/98 del Consiglio39, relativo all’elaborazione e alla commercializzazione dei vini liquorosi prodotti nella Comunità:
 – «οινοϕ ϕυσικοϕ γλυκυϕ» («vino dolce naturale»);
 – «vino generoso»;
 – «vino generoso de licor»;
@@ -6946,10 +6943,10 @@ Consiglio39, modificato da ultimo dal regolamento (CE) n. 1629/98 del Consiglio4
 – «vinho doce natural»;
 – «vin doux naturel».
 1.3 Il termine «Crémant».
+36
 37
 38
 39
-40
 
 GU L 84 del 27.3.1987, pag. 59.
 GU L 184 del 24.7.1996, pag. 1.
@@ -18364,7 +18361,7 @@ austriaca, della Repubblica finlandese e del Regno di Svezia,
 – per la Svizzera, dal capitolo 39 dell’ordinanza sulle derrate alimentari,
 modificata da ultimo il 7 dicembre 1998 (RU 1999 303)
 e classificati sotto il codice 2208 della Convenzione internazionale sul
-sistema armonizzato di designazione e codificazione delle merci41;
+sistema armonizzato di designazione e codificazione delle merci40;
 
 b)
 
@@ -18392,7 +18389,7 @@ b)
 una delle Parti: una bevanda aromatizzata che figura nelle appendici 3 e 4,
 elaborata sul territorio della suddetta Parte;
 
-41
+40
 
 242
 
@@ -18478,7 +18475,7 @@ Agricoltura
 
 3. Fatti salvi gli articoli 22 e 23 dell’Accordo sugli aspetti dei diritti di proprietà
 intellettuale che riguardano gli scambi, di cui all’Allegato 1C dell’Accordo che
-istituisce l’Organizzazione mondiale del commercio42 (denominato in appresso
+istituisce l’Organizzazione mondiale del commercio41 (denominato in appresso
 Accordo ADPIC), le Parti adottano tutte le misure necessarie, a norma del presente
 Allegato, per garantire la protezione reciproca delle denominazioni di cui all’articolo
 4 utilizzate per designare le bevande spiritose o le bevande aromatizzate originarie
@@ -18508,7 +18505,7 @@ Nessuna disposizione del presente Allegato obbliga una Parte a proteggere una
 denominazione dell’altra Parte che non è protetta o che non è più protetta nel paese
 d’origine o che è caduta in disuso in tale paese.
 
-42
+41
 
 244
 
@@ -19386,13 +19383,13 @@ l’appendice del presente Allegato.
 Commercio di prodotti agricoli - Acc. con la CE
 
 0.916.026.81
-Appendice dell’allegato 1043
+Appendice dell’allegato 1042
 
 Organismi di controllo svizzeri autorizzati a rilasciare il certificato di
 controllo di cui all’articolo 3 dell’allegato 10:
 1.
 
-43
+42
 
 Qualiservice
 Kapellenstrasse 5
@@ -19471,7 +19468,7 @@ Obblighi multilaterali
 Il presente titolo non inficia in alcun modo i diritti e gli obblighi spettanti alle Parti
 in virtù dell’Accordo istitutivo dell’Organizzazione mondiale del commercio e dei
 relativi allegati, in particolare dell’Accordo sull’applicazione di misure sanitarie e
-fitosanitarie44 (SPS).
+fitosanitarie43 (SPS).
 Art. 9
 
 Campo d’applicazione
@@ -19490,7 +19487,7 @@ Definizioni
 
 Ai fini del presente titolo, si applicano le seguenti definizioni:
 
-44
+43
 
 a)
 
@@ -19795,7 +19792,7 @@ essere adito da una delle due Parti.
 
 Commercio di prodotti agricoli - Acc. con la CE
 
-Appendice 145
+Appendice 144
 
 Misure di lotta/notifica delle malattie
 I. Afta epizootica
@@ -19835,7 +19832,7 @@ l’articolo 8 (laboratorio di riferimento, registrazione, controllo e messa a
 disposizione di vaccino contro l’afta
 epizootica)
 
-45
+44
 
 Nuovo testo giusta l’art. 1 della Dec. n. 2/2004 del Comitato misto veterinario
 del 9 dic. 2004 (RU 2006 675).
@@ -20521,7 +20518,7 @@ Svizzera nel sistema di notifica delle malattie degli animali previsto dalla dir
 
 Commercio di prodotti agricoli - Acc. con la CE
 
-Appendice 246
+Appendice 245
 
 Polizia sanitaria: scambi e immissione sul mercato
 I. Bovini e suini
@@ -20568,7 +20565,7 @@ B. Modalità di applicazione particolari
 l’Ufficio federale di veterinaria procederà al riconoscimento dei centri di raccolta
 definiti all’articolo 2 della direttiva 64/432/CEE. Ai fini dell’applicazione del presente allegato, in conformità con le disposizioni degli articoli 11, 12 e 13 della
 direttiva 64/432/CEE, la Svizzera istituisce l’elenco dei centri di raccolta riconosciuti, dei trasportatori e dei commercianti.
-46
+45
 
 Nuovo testo giusta l’art. 1 della Dec. n. 2/2004 del Comitato misto veterinario
 del 9 dic. 2004 (RU 2006 675).
@@ -21383,7 +21380,7 @@ sanitari conformi ai modelli previsti dalla direttiva 92/65/CEE.
 
 Agricoltura
 
-Appendice 347
+Appendice 346
 
 Importazione di animali vivi e di taluni prodotti animali
 dai Paesi terzi
@@ -21418,7 +21415,7 @@ Direttiva 91/492/CEE del Consiglio, del 15 luglio 1991, che fissa le norme che
 disciplinano la produzione e l’immissione sul mercato di molluschi bivalvi vivi
 (GU L 268 del 24.9.1991, pag. 1), modificata da ultimo dal regolamento (CE)
 n. 806/2003 del Consiglio (GU L 122 del 16.5.2003, pag. 1).
-47
+46
 
 304
 
@@ -21482,7 +21479,7 @@ atto le misure progettate.
 Commercio di prodotti agricoli - Acc. con la CE
 
 0.916.026.81
-Appendice 448
+Appendice 447
 
 Zootecnia, ivi compresa l’importazione da Paesi terzi
 I. Comunita europea – Legislazione
@@ -21519,7 +21516,7 @@ Direttiva 94/28/CE del Consiglio, del 23 giugno 1994, che fissa i principi relat
 alle condizioni zootecniche e genealogiche applicabili all’importazione di animali,
 sperma, ovuli ed embrioni provenienti da Paesi terzi e che modifica la direttiva
 
-48
+47
 
 Nuovo testo giusta l’art. 1 della Dec. n. 2/2004 del Comitato misto veterinario
 del 9 dic. 2004 (RU 2006 675).
@@ -21549,7 +21546,7 @@ una delle parti.
 
 Commercio di prodotti agricoli - Acc. con la CE
 
-Appendice 549
+Appendice 548
 
 Controlli e canoni
 Capitolo 1
@@ -21589,7 +21586,7 @@ I controlli relativi agli scambi tra la Comunità europea e la Svizzera sono eff
 conformemente alle disposizioni della direttiva 90/425/CEE del Consiglio, del
 26 giugno 1990, relativa ai controlli veterinari e zootecnici applicabili negli scambi
 intracomunitari di taluni animali vivi e prodotti di origine animale, nella prospettiva
-49
+48
 
 Nuovo testo giusta l’art. 1 della Dec. n. 2/2004 del 9 dic. 2004 del Comitato
 (RU 2006 675).
@@ -22372,7 +22369,7 @@ Sì
 
 Equivalenza
 
-Appendice 650
+Appendice 649
 
 0.916.026.81
 
@@ -22398,7 +22395,7 @@ Nuovo testo giusta l’art. 1 della Dec. n. 2/2004 del Comitato misto veterinari
 Sanità
 pubblica
 
-50
+49
 
 64/432/CEE
 92/46/CEE
@@ -22868,7 +22865,7 @@ misto veterinario un anno dopo l’entrata in vigore del presente Allegato.
 Commercio di prodotti agricoli - Acc. con la CE
 
 0.916.026.81
-Appendice 1151
+Appendice 1150
 
 Punti di contatto
 Per la Comunità europea
@@ -22905,7 +22902,7 @@ Schwarzenburgstrasse 161
 CH-3097 Liebefeld-Berna
 Telefono: (41-31) 323 81 03
 Fax: (41-31) 323 82 27
-51
+50
 
 Nuovo testo giusta l’art. 1 della Dec. n. 2/2004 del Comitato misto veterinario
 del 9 dic. 2004 (RU 2006 675).
@@ -23079,7 +23076,7 @@ Vegetali destinati all’impianto, escluse le sementi
 
 Beta vulgaris L.
 Humulus lupulus L.
-Prunus L.52
+Prunus L.51
 1.2
 
 Parti di vegetali diverse dai frutti e dalle sementi, contenenti polline
@@ -23107,7 +23104,7 @@ Vegetali, esclusi frutti e sementi
 
 Vitis L.
 
-52
+51
 
 340
 
@@ -23975,9 +23972,9 @@ I rappresentanti della Svizzera non presenziano alle votazioni dei comitati.
 Per quanto riguarda gli altri comitati che si occupano dei settori contemplati dei
 presenti Accordi, per i quali la Svizzera ha ripreso l’«acquis comunitario» o lo
 applica per equivalenza, la Commissione consulterà gli esperti della Svizzera in
-conformità dell’articolo 100 dell’Accordo SEE53.
+conformità dell’articolo 100 dell’Accordo SEE52.
 
-53
+52
 
 356
 
