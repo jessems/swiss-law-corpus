@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/388_388_388"
 title: "Verordnung des VBS vom 12. Dezember 1995 über die Verwaltung der Armee (VVA-VBS)"
 short: "VVA-VBS"
 lang: "de"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/388_388_388/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-388_388_388-20010101-de-pdf-a.pdf"
+version: "2002-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/388_388_388/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-388_388_388-20020101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,14 +15,12 @@ Verordnung des VBS1
 
 510.301.1
 
-(VVA-VBS )
-VBS
-
-vom 12. Dezember 1995 (Stand am 28. Dezember 2000)
+(VVA-VBS)
+vom 12. Dezember 1995 (Stand am 20. November 2001)
 
 Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport,
-gestützt auf Artikel 171 der Verordnung vom 29. November 19952 über die
-Verwaltung der Armee (VVA),
+gestützt auf Artikel 171 der Verordnung vom 29. November 19952
+über die Verwaltung der Armee (VVA),
 mit Zustimmung des Eidgenössischen Finanzdepartementes,
 verordnet:
 
@@ -34,7 +32,7 @@ Truppenkassenbeitrag
 
 Zu Lasten der Dienstkasse kann pro Soldtag folgender Beitrag zugunsten der Truppenkasse verrechnet werden:
 a.3 15 Rappen für Formationen in Fortblidungsdiensten der Truppe;
-b.-c. ...4
+b.–c. ...4
 Art. 2
 
 Entschädigung für Büromaterial
@@ -46,13 +44,13 @@ Fr.
 
 a.
 
-b.
-
 Stäbe der Bataillone, Abteilungen, Betriebsgruppen,
 Zielfliegerkorps, Armeelawinendienste für jede während
 des Dienstes unterstellte Einheit:
 
 100.—
+
+b.
 
 Einheiten und Detachemente aller Truppengattungen:
 
@@ -65,8 +63,8 @@ ganzen Erlass berücksichtigt.
 2
 SR 510.301
 3
-Fassung gemäss Ziff. I der V des VBS vom 2. Okt. 1996, in Kraft seit 1. Jan. 1996 (AS
-1996 2756).
+Fassung gemäss Ziff. I der V des VBS vom 2. Okt. 1996, in Kraft seit 1. Jan. 1996
+(AS 1996 2756).
 4
 Aufgehoben durch Ziff. I der V des VBS vom 6. Dez. 1999 (AS 2000 67).
 
@@ -147,17 +145,15 @@ Verpflegungszubereitung
 1 Für die Zubereitung der Verpflegung durch Gaststätten oder Private beträgt die
 
 Entschädigung inklusive Küchenbenützung und Brennmaterial:
-
 Franken
 
 a.
+b.
 
 pro Person und Verpflegungstag (bis 20 Personen):
 (Frühstück Fr. 1.20, Mittag- und Nachtessen je Fr. 2.40)
 
 6.–
-
-b.
 
 Ab 21 Personen jedoch höchstens pro Tag:
 (Frühstück Fr. 24.–, Mittag- und Nachtessen je Fr. 48.–)
@@ -186,7 +182,6 @@ b.
 8 kg je Person für drei bis fünf Nächte.
 
 2 Erstreckt sich die Einquartierung am gleichen Ort über eine längere Zeit, so kann
-
 für je weitere fünf Nächte oder einen Bruchteil davon ein Zuschuss von 2,5 kg je
 Person bezogen werden. Frühestens nach 20 Nächten kann das Stroh erneuert werden, wenn keine Standortveränderung in Aussicht steht. Die Anfangsration beträgt
 wieder 8 kg.
@@ -213,8 +208,8 @@ b.
 bei Kantonnementen: Stroh zu je 50 Prozent zu Lasten des Bundes und der
 Gemeinde. Nach Verwendung bleibt das Stroh Eigentum der Gemeinde.
 
-Fassung gemäss Ziff. I der V des VBS vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS
-2000 2978).
+Fassung gemäss Ziff. I der V des VBS vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2978).
 SR 510.30
 
 3
@@ -232,9 +227,7 @@ Strohberechtigung bei Biwaks
 1 Für das Biwak wird der Truppe normalerweise die gleiche Strohmenge abgegeben
 
 wie für das Kantonnement.
-2 Das Stroh geht zu 100 Prozent zu Lasten des Bundes; die Truppe hat es nach Ge-
-
-brauch bestmöglich zu verwerten. Der Erlös ist in der Dienstkasse zu verbuchen.
+2 Das Stroh geht zu 100 Prozent zu Lasten des Bundes; die Truppe hat es nach Gebrauch bestmöglich zu verwerten. Der Erlös ist in der Dienstkasse zu verbuchen.
 
 3. Abschnitt: Besondere Fälle
 Art. 11
@@ -259,23 +252,20 @@ Fr.
 a.
 
 Einmalige Entschädigung
-
-50.—
-
-b.9
-
 für Bereitstellung, Übernahme und Übergabe der Anlage,
 sofern keine Stundenentschädigung nach Buchstabe b
 gefordert wird
-Stundenentschädigung
 
-25.—
+50.—
 
-c.
-
+b.9 Stundenentschädigung
 für die Aufsicht während des Schiessens auf elektrischen
 Transportscheiben- und Duellanlagen sowie elektronischen
 Trefferanzeigeanlagen pro Stunde
+c.
+
+25.—
+
 Schussentschädigung
 für die Benützung der Schiessanlage, des Scheiben- und
 Zeigermaterials inkl. Aufziehen von neuen Scheibenbildern,
@@ -285,23 +275,18 @@ Verbrauch an Kleister, Schusslochkleber, Strom usw.
 
 4
 
-Fassung gemäss Ziff. I der V des VBS vom 21. Okt. 1997, in Kraft seit 1. Jan. 1998 (AS
-1997 2623).
+Fassung gemäss Ziff. I der V des VBS vom 21. Okt. 1997, in Kraft seit 1. Jan. 1998
+(AS 1997 2623).
 
 Verwaltung der Armee - V des VBS
 
 510.301.1
-
 Fr.
 
-–
-–
-–
-
-bei einfachen Schiessanlagen (Zugscheiben), pro Schuss
-bei elektrischen Transportscheiben- und Duellanlagen,
+– bei einfachen Schiessanlagen (Zugscheiben), pro Schuss
+– bei elektrischen Transportscheiben- und Duellanlagen,
 pro Schuss
-bei elektronischen Trefferanzeigeanlagen, pro Schuss
+– bei elektronischen Trefferanzeigeanlagen, pro Schuss
 
 –.12
 –.20
@@ -309,7 +294,7 @@ bei elektronischen Trefferanzeigeanlagen, pro Schuss
 
 2 Der Zeiger- und Sicherungsdienst hat durch die Truppe selbst zu erfolgen.
 
-4. Abschnitt: 10 ...
+4. Abschnitt:10 ...
 Art. 13
 
 5. Kapitel: Reisen und Transporte
@@ -328,8 +313,9 @@ Art. 15
 Inkonvenienzentschädigung
 (Art. 127 VVA)
 
-1 Für die Inkonvenienzen beim Einsatz von Angehörigen der Sanitätstruppen in Zivilspitälern wird folgende Pauschalentschädigung pro Person und Tag bezahlt:
+1 Für die Inkonvenienzen beim Einsatz von Angehörigen der Sanitätstruppen in
 
+Zivilspitälern wird folgende Pauschalentschädigung pro Person und Tag bezahlt:
 a.
 
 2 Franken, wenn der fachtechnische Einsatz bei Dienstleistungen im Truppenverband durch die UG Sanität angeordnet bzw. bewilligt wird;
@@ -339,9 +325,7 @@ b.
 3 Franken bei Fachausbildung zu Spezialisten der Sanitätstruppen und bei
 Spitalpraktika während den Sanitätsrekrutenschulen (Einzeldienstleistungen).
 
-2 In der Pauschalentschädigung sind die Kosten für Bereitstellung der Büros, Reini-
-
-gung der verschiedenen Arbeitsräume, Abgabe, Reinigung und Instandstellung der
+2 In der Pauschalentschädigung sind die Kosten für Bereitstellung der Büros, Reinigung der verschiedenen Arbeitsräume, Abgabe, Reinigung und Instandstellung der
 Spitalwäsche und sonstige Nebenauslagen sowie in der Regel die Haftpflichtversicherung inbegriffen.
 
 10
@@ -352,15 +336,15 @@ Aufgehoben durch Ziff. I der V des VBS vom 8. Dez. 1998 (AS 1999 882).
 
 510.301.1
 
-Art. 16
+Art. 1611
 
 Organisation und Verwaltung
 
-Invalidenbeitrag
+Gästebeitrag
 (Art. 128 VVA)
 
-Der vom Bund verlangte Beitrag für Verpflegung und Unterkunft in Invalidenlagern
-beträgt 13 Franken pro Person und Tag.
+Der vom Bund verlangte Beitrag für Verpflegung und Unterkunft im Armeelager für
+Behinderte beträgt 18 Franken pro Person und Tag.
 
 7. Kapitel: Armeetiere
 1. Abschnitt: Pferde und Maultiere
@@ -404,7 +388,12 @@ Futter
 Die Natural- und Geldverpflegung für Militärhunde beträgt je Tier und Tag
 5 Franken.
 
+11
+
 6
+
+Fassung gemäss Ziff. I der V des VBS vom 29. Okt. 2001, in Kraft seit 1. Jan. 2002
+(AS 2001 2708).
 
 510.301.1
 
@@ -440,15 +429,13 @@ Garageeinrichtungen
 1 Für die Benützung von privaten Garageeinrichtungen werden bezahlt:
 
 a.
+b.
 
 einmalige Benützung von Waschplatz inkl. Schlauchmaterial und
 Wasser
 Zuschlag für:
 – Benützung des Liftes
-– Verwendung einer
-Hochdruckwasserpumpe
-
-b.
+– Verwendung einer Hochdruckwasserpumpe
 
 Motorrad
 Motorfahrzeug
@@ -482,13 +469,12 @@ Gesamtgewicht
 
 Fr.
 
-2 Die
+2 Die Benützung von Hochdruckschmieranlagen sowie von Abdampfgeräten darf
 
-Benützung von Hochdruckschmieranlagen sowie von Abdampfgeräten darf
 von der Truppe nicht entschädigt werden.
-Art. 2511
+Art. 2512
 
-11
+12
 
 Aufgehoben durch Ziff. I der V des VBS vom 22. Nov. 2000 (AS 2000 2978).
 
@@ -503,7 +489,7 @@ Art. 26
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung des EMD vom 15. August 198612 über die Verwaltung der Armee
+Die Verordnung des EMD vom 15. August 198613 über die Verwaltung der Armee
 wird aufgehoben.
 Art. 27
 
@@ -511,7 +497,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1996 in Kraft.
 
-12
+13
 
 8
 
