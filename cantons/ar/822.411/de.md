@@ -3,36 +3,36 @@ jurisdiction: "AR"
 number: "822.411"
 title: "Verordnung zum Gesetz über die Kinderzulagen"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/187087/de"
+version: "2004-01-01"
+source: "https://www.lexfind.ch/tolv/187086/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1861"
 format: "pdf"
 ---
 
-801
+848
 
 Ausserrhodische Gesetzessammlung
 
 822.411
 
 Verordnung
-zum Gesetz über die Kinderzulagen (KZV)
-Änderung vom 2. Dezember 2002
+zum Gesetz1) über die Kinderzulagen (KZV)
+Änderung vom 1. Dezember 2003
 Der Kantonsrat des Kantons Appenzell A.Rh.
 beschliesst:
 
 I.
-Die Verordnung vom 29. Oktober 1984 zum Gesetz über die Kinderzulagen
+Die Verordnung vom 29. Oktober 1984 zum Gesetz1) über die Kinderzulagen
 (KZV) wird wie folgt geändert:
-Art. 11
-Für die Unterscheidung zwischen Arbeitnehmern und Selbständigerwerbenden wird auf die Bestimmungen der Bundesgesetzgebung über den Allgemeinen Teil des Sozialversicherungsrechts1) verwiesen.
-Art. 16
-Die Familienausgleichskassen entscheiden über den Anspruch mit schriftlicher Verfügung.
+Art. 4
+
+Mindesthöhe (Art. 3 Abs. 1 KZG)
+
+Die Kinderzulage beträgt mindestens 190 Franken im Monat.
 
 II.
-Diese Änderung tritt am 1. Januar 2003 in Kraft.
+Diese Änderung tritt am 1. Januar 2004 in Kraft.
 
 1)
 
-Art. 10 und 12 des BG über den Allgemeinen Teil des Sozialversicherungsrechts
-(SR 830.1)
+bGS 822.41
