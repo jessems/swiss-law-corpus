@@ -3,13 +3,13 @@ jurisdiction: "AR"
 number: "525.11"
 title: "Verordnung zum Hundegesetz vom 27. April 1969"
 lang: "de"
-version: "1995-01-01"
-source: "https://www.lexfind.ch/tolv/186993/de"
+version: "2001-05-29"
+source: "https://www.lexfind.ch/tolv/186992/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2085"
 format: "pdf"
 ---
 
-487
+756
 
 Ausserrhodische Gesetzessammlung
 
@@ -17,45 +17,62 @@ Ausserrhodische Gesetzessammlung
 
 Verordnung
 zum Hundegesetz vom 27. April 1969
-Änderung vom 31. Mai 1994
+Änderung vom 29. Mai 2001
 Der Regierungsrat des Kantons Appenzell A.Rh.
 beschliesst:
+
 I.
 Die Verordnung vom 24. November 1969 zum Hundegesetz vom 27. April
 1969 wird wie folgt geändert:
-Art. 1
+Art. 7
 
-Vollzug
-
-Die Aufsicht über den Vollzug des Hundegesetzes1) obliegt der Verwaltungspolizei.
-Art. 2
-
-Hundekontrolle
+Hundehaltung
 
 1
 
-Die Gemeinden haben der Verwaltungspolizei ...
-
+Hunde sind jederzeit so zu halten, dass keine Menschen, Tiere oder fremden Sachen gefährdet werden und öffentliche Strassen, Plätze und Wege
+ohne Belästigung benützt werden können. Sie dürfen in der Öffentlichkeit nur
+von Personen geführt werden, die Gewähr für eine sichere Führung des Tieres bieten.
 2
+Wo die Umstände zur Vorsicht mahnen, namentlich auf Kinderspielplätzen,
+Schularealen und in öffentlichen Verkehrsmitteln, sind Hunde an die Leine zu
+nehmen. Sie sind von Viehtränken fernzuhalten, es sei denn, der Berechtigte
+gestatte deren Benützung.
+3
+Der Hundehalter hat für eine artgerechte Erziehung und Haltung des Tieres
+zu sorgen.
+Art. 7a
+1
 
-Die Verwaltungspolizei erlässt ... Sie gibt ...
+Gefährliche Hunde
 
-Art. 4
+Gefährliche, insbesondere gegen Mensch oder Tier abgerichtete Hunde
+dürfen nur aus anerkennungswürdigen Interessen gehalten werden. Kann der
+Halter kein solches Interesse nachweisen, ist der Gemeinderat befugt, die
+entschädigungslose Fremdplatzierung oder Beseitigung des Tieres anzuordnen.
+2
+Bei der Abrichtung sind tierschutzrechtlich unbedenkliche Methoden anzuwenden.
 
-Steuerbefreiung
+525.11
+Art. 7b
 
-Die Verwaltungspolizei entscheidet ...
-Art. 6
+Vollzug des Hundegesetzes
 
-Staatsanteil
+756
 
-Der dem Staat zufallende Anteil an Steuern und Gebühren ist der
-Verwaltungspolizei ...
+Massnahmen zum Schutz der öffentlichen Ordnung
+
+1
+
+Halter, deren Hunde die öffentliche Ordnung bedrohen oder stören, werden
+vom Gemeinderat schriftlich aufgefordert, für Abhilfe zu sorgen. Bei Nichtbefolgen verfügt der Gemeinderat die notwendigen Massnahmen. Er kann insbesondere auf Kosten des Hundehalters eine Begutachtung des Tieres durch
+einen Sachverständigen anordnen und den Hundehalter zum Besuch eines
+Kurses über Erziehung und Haltung des Tieres verpflichten. Kann der Bedrohung oder Störung nicht anders begegnet werden, verfügt er die entschädigungslose Fremdplatzierung oder Beseitigung des Tieres.
+2
+Im Rahmen der unmittelbaren Gefahrenabwehr sind auch sämtliche Polizeiorgane befugt, Hunde entschädigungslos zu beseitigen.
+3
+Verstösst ein Hundehalter wiederholt in erheblicher Weise gegen Vorschriften über die Hundehaltung und bietet er keine Aussicht auf Besserung, kann
+ihm der Gemeinderat das Halten von Hunden verbieten.
 
 II.
-Die Änderung tritt am 1. Januar 1995 in Kraft.
-
-————————————
-1)
-
-bGS 525.1
+Die Änderungen treten sofort in Kraft.
