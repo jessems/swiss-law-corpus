@@ -4,8 +4,8 @@ sr: "747.224.114.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1989/2025_2025_2025"
 title: "Prescriptions du 19 mai 1989 relatives à l'installation et au contrôle de fonctionnement d'appareils radar de navigation et d'indicateurs de vitesse de giration pour la navigation rhénane"
 lang: "fr"
-version: "2003-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/2025_2025_2025/20030401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1989-2025_2025_2025-20030401-fr-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/2025_2025_2025/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1989-2025_2025_2025-20040101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -267,23 +267,37 @@ compétente ou la société spécialisée agréée délivre une attestation suiv
 ci-joint (annexe). Cette attestation doit se trouver en permanence à bord. En cas de
 non satisfaction aux conditions d’essai, une liste des défauts est établie. Toute attestation éventuellement subsistante est retirée ou adressée par la société agréée à
 l’autorité compétente.
+Art. 1112
 
+Prescriptions de caractère temporaire
+
+La Commission Centrale pour la Navigation du Rhin pourra adopter des prescriptions de caractère temporaire lorsqu’il apparaîtra nécessaire, pour tenir compte de
+l’évolution technique de la navigation intérieure, de prendre des mesures pour
+apporter des modifications urgentes aux présentes prescriptions ou pour permettre
 11
+12
 
 4
 
 Introduit par le ch. I de l’O du DETEC du 7 juin 2002, en vigueur depuis le
 1er avril 2003 (RO 2003 472).
+Introduit par le ch. I de l’O du DETEC du 29 janv. 2003, en vigueur depuis le
+1er janv. 2004 (RO 2003 378).
 
 Appareils radar de navigation et d’indicateurs de vitesse de giration.
 Installation et contrôle de fonctionnement
 
 747.224.114.3
 
+des essais sans nuire à la sécurité ni au bon ordre de la navigation. Ces prescriptions,
+qui seront publiées par l’autorité compétente, auront une durée de validité de trois
+ans au maximum. Elles seront mises en vigueur dans tous les Etats riverains du Rhin
+et en Belgique en même temps et abrogées dans les mêmes conditions.
+
 II
 Dispositions transitoires
 1. Pour les bâtiments équipés au 1er janvier 1990 d’appareils radar et d’indicateurs
-de vitesse de giration selon la résolution 1969–II–1812 ne sont applicables que les
+de vitesse de giration selon la résolution 1969–II–1813 ne sont applicables que les
 art. 8 et 9 des présentes prescriptions. Toutefois, ces bâtiments doivent être munis de
 l’attestation visée à l’art. 9 le 1er janvier 1995 au plus tard.
 2. Les bâtiments équipés de types d’appareils radar de navigation et de types
@@ -294,7 +308,7 @@ que les dispositions des art. 8 et 9 des présentes prescriptions sont remplies.
 III
 Les présentes prescriptions entrent en vigueur le 1er janvier 1990.
 
-12
+13
 
 [RO 1974 1263 1273, 1989 2031 art. 3 let. a et b]
 
