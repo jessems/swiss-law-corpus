@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1992/2538_2538_2538"
 title: "Verordnung vom 30. November 1992 über den Wald (Waldverordnung, WaV)"
 short: "WaV"
 lang: "de"
-version: "2000-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2538_2538_2538/20000301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2538_2538_2538-20000301-de-pdf-a.pdf"
+version: "2001-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2538_2538_2538/20010301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2538_2538_2538-20010301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 921.01
 
 (Waldverordnung, WaV)
-vom 30. November 1992 (Stand am 28. März 2000)
+vom 30. November 1992 (Stand am 6. März 2001)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 49 des Waldgesetzes vom 4. Oktober 19911 (WaG)
@@ -62,16 +62,13 @@ Einrichtungen zur Stauhaltung und Vorgelände
 1 Einrichtungen zur Stauhaltung sind Bauwerke, die Wasser an seinem natürlichen
 
 Abfluss hindern und einen Rückstau verursachen.
-2 Als unmittelbares Vorgelände einer Einrichtung zur Stauhaltung gilt das Gelände,
 
-das luftseitig an die Einrichtung angrenzt. Es umfasst in der Regel einen Streifen
-von 10 m Breite.
+AS 1992 2538
 1
-2
-3
-
 SR 921.0
+2
 SR 814.01
+3
 Die Hinweise nach den Sachüberschriften beziehungsweise Gliederungstiteln beziehen
 sich auf die entsprechenden Art. des WaG.
 
@@ -80,6 +77,10 @@ sich auf die entsprechenden Art. des WaG.
 921.01
 
 Forstwesen
+
+2 Als unmittelbares Vorgelände einer Einrichtung zur Stauhaltung gilt das Gelände,
+das luftseitig an die Einrichtung angrenzt. Es umfasst in der Regel einen Streifen
+von 10 m Breite.
 
 2. Kapitel: Schutz des Waldes vor Eingriffen
 1. Abschnitt: Rodung
@@ -123,6 +124,13 @@ die Bundesbehörden bei der Abklärung des Sachverhalts.
 2 Zur Rodungsfläche, nach der sich die Pflicht zur Anhörung des Bundesamtes (Art.
 
 6 Abs. 2 WaG) bestimmt, sind alle Rodungen zu rechnen, die:
+
+4
+5
+6
+
+2
+
 a.
 
 mit dem Rodungsgesuch anbegehrt werden;
@@ -132,6 +140,14 @@ b.
 in den letzten 15 Jahren vor der Einreichung des Rodungsgesuchs für das
 gleiche Werk ausgeführt wurden oder noch ausgeführt werden dürfen.
 
+SR 700
+Fassung gemäss Ziff. II 17 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
+Fassung gemäss Ziff. II 17 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
+
+921.01
+
+Waldverordnung
+
 Art. 7
 
 Rodungsentscheid
@@ -140,23 +156,8 @@ Rodungsentscheid
 
 a.
 
-4
-5
-6
-
-2
-
 die Flächen der bewilligten und der verweigerten Rodungen sowie über die
 davon betroffenen Grundstücke mit Angabe der Koordinaten;
-SR 700
-Fassung gemäss Ziff. II 17 der V vom 2. Febr. 2000 zum Bundesgesetz über die
-Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
-Fassung gemäss Ziff. II 17 der V vom 2. Febr. 2000 zum Bundesgesetz über die
-Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
-
-921.01
-
-Waldverordnung
 
 b.
 
@@ -213,27 +214,25 @@ sind.
 
 3 Landschaftlich wertvoll sind insbesondere:
 
-a.
-
 7
 8
 9
-10
-
-Objekte, die nach der Verordnung vom 10. August 197710 über das Bundesinventar der Landschaften und Naturdenkmäler von nationaler Bedeutung
-sind;
 
 Eingefügt durch Ziff. II 17 der V vom 2. Febr. 2000 zum BG über die Koordination und
 Vereinfachung von Entscheidverfahren (AS 2000 703).
 SR 451
 SR 700
-SR 451.11
 
 3
 
 921.01
 
 Forstwesen
+
+a.
+
+Objekte, die nach der Verordnung vom 10. August 197710 über das Bundesinventar der Landschaften und Naturdenkmäler von nationaler Bedeutung
+sind;
 
 b.
 
@@ -284,10 +283,18 @@ Art. 13
 1 Waldstrassen dürfen zu folgenden Zwecken mit Motorfahrzeugen befahren wer-
 
 den:
-
+10
 11
 
 4
+
+SR 451.11
+[BS 1 3; AS 1988 352]. Der genannten Bestimmung entspricht heute Art. 147 der BV
+vom 18. April 1999 (SR 101).
+
+921.01
+
+Waldverordnung
 
 a.
 
@@ -300,18 +307,15 @@ zu Polizeikontrollen;
 c.
 
 zu militärischen Übungen;
-[BS 1 3; AS 1988 352]. Der genannten Bestimmung entspricht heute Art. 147 der BV
-vom 18. April 1999 (SR 101).
-
-921.01
-
-Waldverordnung
 
 d.
 
 zur Durchführung von Massnahmen zum Schutz vor Naturereignissen;
 
-e.12 zum Unterhalt von Leitungsnetzen der Anbieterinnen von Fernmeldediensten.
+e.12
+
+zum Unterhalt von Leitungsnetzen der Anbieterinnen von Fernmeldediensten.
+
 2 Der übrige Wald darf nur mit Motorfahrzeugen befahren werden, wenn dies zur
 
 Erfüllung eines Zweckes nach Absatz 1 unumgänglich ist.
@@ -353,9 +357,6 @@ Frühwarndienste
 1 Wo es der Schutz von Menschen oder erheblichen Sachwerten erfordert, errichten
 
 die Kantone Frühwarndienste. Sie sorgen für den Aufbau sowie den Betrieb der dazugehörigen Messstellen und Informationssysteme.
-2 Bei der Errichtung und beim Betrieb der Frühwarndienste berücksichtigen sie die
-
-von den Fachstellen des Bundes durchgeführten Arbeiten und aufgestellten technischen Richtlinien.
 
 12
 13
@@ -370,6 +371,9 @@ SR 700
 
 Forstwesen
 
+2 Bei der Errichtung und beim Betrieb der Frühwarndienste berücksichtigen sie die
+
+von den Fachstellen des Bundes durchgeführten Arbeiten und aufgestellten technischen Richtlinien.
 Art. 17
 
 Sicherung von Gefahrengebieten
@@ -451,18 +455,18 @@ die periodische Überprüfung der Pläne.
 2 In den forstlichen Planungsdokumenten sind mindestens die Standortverhältnisse
 
 sowie die Waldfunktionen und deren Gewichtung festzuhalten.
+6
+
+921.01
+
+Waldverordnung
+
 3 Die Kantone sorgen bei Planungen von überbetrieblicher Bedeutung dafür, dass
 
 die Bevölkerung:
 a.
 
-6
-
 über deren Ziele und Ablauf unterrichtet wird;
-
-921.01
-
-Waldverordnung
 
 b.
 
@@ -529,6 +533,12 @@ erhebliche nachteilige Wirkungen für den Standort oder die Nachbarbestände ver
 
 jüngung nur der alte Bestand geräumt wird.
 
+7
+
+921.01
+
+Forstwesen
+
 2. Abschnitt: Forstliches Vermehrungsgut
 Art. 21
 
@@ -538,13 +548,6 @@ Gewinnung und Verwendung
 1 Die Kantone stellen die Versorgung mit geeignetem forstlichem Vermehrungsgut
 
 sicher.
-
-7
-
-921.01
-
-Forstwesen
-
 2 Die zuständige kantonale Forstbehörde wählt die Waldbestände aus,
 
 aus denen
@@ -606,6 +609,12 @@ gut in Angeboten, auf Waren und in Rechnungen über dessen Kategorie und Herkunf
 3 Das Bundesamt kontrolliert die Betriebsführung. Es kann dafür die Kantone bei-
 
 ziehen.
+8
+
+921.01
+
+Waldverordnung
+
 Art. 24
 
 Technische Bestimmungen
@@ -613,13 +622,6 @@ Technische Bestimmungen
 1 Das Departement erlässt eine Verordnung über die Ausführung der Bestimmungen
 
 dieses Abschnittes.
-
-8
-
-921.01
-
-Waldverordnung
-
 2 Es kann vorsehen, dass für wissenschaftliche Zwecke forstliches Vermehrungsgut
 
 eingeführt und verwendet werden darf, dessen Eignung und Herkunft nicht nachgewiesen sind.
@@ -666,16 +668,6 @@ b.
 für die Behandlung von geschlagenem Holz auf dazu geeigneten Plätzen, sofern es nicht rechtzeitig abgeführt werden kann und diese Plätze nicht im
 Fassungsbereich (Zone S1 von Grundwasserschutzzonen) oder in der engeren Schutzzone von Grundwasserfassungen (Zone S2 von Grundwasserschutzzonen) liegen;
 
-c.
-
-für forstliche Pflanzgärten ausserhalb der Zonen S1 und S2 von Grundwasserschutzzonen;
-
-d.
-
-zur Behebung von Wildschäden in natürlichen Verjüngungen sowie bei
-Wieder- oder Neuanpflanzungen, wenn dies für die Erhaltung des Waldes
-unerlässlich ist.
-
 SR 814.013
 Fassung gemäss Anhang 2 Ziff. 8 der Pflanzenschutzmittel-V vom 23. Juni 1999, in
 Kraft seit 1. Aug. 1999 (SR 916.161).
@@ -688,6 +680,16 @@ Kraft seit 1. Aug. 1999 (SR 916.161).
 921.01
 
 Forstwesen
+
+c.
+
+für forstliche Pflanzgärten ausserhalb der Zonen S1 und S2 von Grundwasserschutzzonen;
+
+d.
+
+zur Behebung von Wildschäden in natürlichen Verjüngungen sowie bei
+Wieder- oder Neuanpflanzungen, wenn dies für die Erhaltung des Waldes
+unerlässlich ist.
 
 2 Die Verwendung von Unkrautvertilgungsmitteln nach Anhang 4.3 der Stoffverord-
 
@@ -719,10 +721,15 @@ Art. 27
 Dünger
 (Art. 18)
 
-1 Die Verwendung von Düngern und diesen gleichgestellten Erzeugnissen nach An-
-
-hang 4.5 der Stoffverordnung vom 9. Juni 198620 ist im Wald verboten.
+1 Die Verwendung von Düngern20 nach Anhang 4.5 der Stoffverordnung vom 9. Juni 198621 ist im Wald verboten.
 2 Bewilligt wird jedoch:
+
+18
+19
+20
+21
+
+10
 
 a.
 
@@ -737,13 +744,19 @@ b.
 
 das Ausbringen von Hofdünger, Kompost und nicht stickstoffhaltigem Mineraldünger auf bestockten Weiden.
 
+Fassung gemäss Anhang 2 Ziff. 8 der Pflanzenschutzmittel-V vom 23. Juni 1999, in
+Kraft seit 1. Aug. 1999 (SR 916.161).
+[AS 1981 1644, 1993 3022 Ziff. IV 6. AS 1998 2019 Art.24 Bst. a]. Siehe heute die V
+vom 1. Juli 1998 (SR 814.202).
+Ausdruck gemäss Anhang Ziff. 6 der Dünger-Verordnung vom 10. Jan. 2001, in Kraft
+seit 1. März 2001 (SR 916.171).
+SR 814.013
+
+921.01
+
+Waldverordnung
+
 3 Keine Bewilligung wird erteilt für die Verwendung von Düngern nach Absatz 2:
-
-18
-19
-20
-
-10
 
 a.
 
@@ -761,15 +774,6 @@ an oberirdischen Gewässern;
 d.
 
 in den Zonen S1 und S2 von Grundwasserschutzzonen.
-
-Fassung gemäss Anhang 2 Ziff. 8 der Pflanzenschutzmittel-V vom 23. Juni 1999, in
-Kraft seit 1. Aug. 1999 (SR 916.161).
-[AS 1981 1644, 1993 3022 Ziff. IV 6. SR 814.202 Art. 24 Bst. a]
-SR 814.013
-
-921.01
-
-Waldverordnung
 
 4. Abschnitt: Verhütung und Behebung von Waldschäden
 Art. 28
@@ -831,6 +835,12 @@ Koordination, Information und Beratung
 1 Das Bundesamt koordiniert die Massnahmen der Kantone zur Verhütung und Be-
 
 hebung von Waldschäden.
+11
+
+921.01
+
+Forstwesen
+
 2 Die Eidgenössische Forschungsanstalt für Wald, Schnee und Landschaft (WSL)
 
 hat folgende Aufgaben:
@@ -849,14 +859,7 @@ c.
 sie berät die kantonalen Forstdienste in Forstschutzfragen.
 
 3 Die WSL arbeitet mit dem Eidgenössischen Pflanzenschutzdienst zusammen.
-
-11
-
-921.01
-
-Forstwesen
-
-4 Ausserdem gelten die Bestimmungen der Verordnung vom 30. November 199221
+4 Ausserdem gelten die Bestimmungen der Verordnung vom 30. November 199222
 
 über den forstlichen Pflanzenschutz im Zusammenhang mit dem grenzüberschreitenden Warenverkehr (Forstliche Pflanzenschutzverordnung).
 
@@ -888,6 +891,17 @@ zu neuen Abschlüssen führen (Weiterbildung).
 Organisationen, Institutionen und Berufsverbänden für die Aufrechterhaltung der im
 Studium erworbenen Kenntnisse und Fähigkeiten sowie für die Einführung von
 theoretischen und praktischen Neuerungen (Fortbildung).
+
+22
+
+12
+
+SR 921.541
+
+921.01
+
+Waldverordnung
+
 Art. 33
 
 Forstpersonal
@@ -900,16 +914,6 @@ erlässt die Reglemente über die Ausbildung und die Lehrabschlussprüfung für 
 2 Die
 
 Berufsverbände erstellen die Reglemente der Berufsprüfung für ForstwartVorarbeiterinnen und -Vorarbeiter und der höheren Fachprüfung für Forstwart-Meisterinnen und -Meister. Sie ziehen dazu die Kantone und die forstlichen Organisationen bei. Das Departement genehmigt die Reglemente.
-
-21
-
-12
-
-SR 921.541
-
-921.01
-
-Waldverordnung
 
 3 Die Kantone sorgen für die Ausbildung der Försterinnen und Förster und führen
 
@@ -957,12 +961,16 @@ a.
 ein erfolgreich abgeschlossenes Forstingenieurstudium an den ETH oder an
 einer vom Departement anerkannten ausländischen Hochschule;
 
+13
+
+921.01
+
 b.
-
-ein erfolgreich abgeschlossenes forstliches Praktikum.
-
 Art. 37
 
+Forstwesen
+
+ein erfolgreich abgeschlossenes forstliches Praktikum.
 Forstliches Praktikum
 
 1 Das
@@ -972,12 +980,6 @@ durchführt sowie die beruflichen Fähigkeiten der Absolventinnen und Absolvente
 beurteilt.
 
 2 Es erlässt ein Reglement über:
-
-13
-
-921.01
-
-Forstwesen
 
 a.
 
@@ -1035,9 +1037,15 @@ Besondere Voraussetzungen
 
 a.
 
+14
+
 die Massnahmen der forstlichen Planung entsprechen, notwendig und
 zweckmässig sind, den technischen, wirtschaftlichen und ökologischen Anforderungen genügen und die übrigen Voraussetzungen des Bundesrechts
 und des kantonalen Rechts erfüllen;
+
+921.01
+
+Waldverordnung
 
 b.
 
@@ -1046,16 +1054,9 @@ der weitere Unterhalt gesichert ist.
 2 Abgeltungen werden nur geleistet, wenn die Massnahmen vom Kanton angeordnet
 
 wurden und das Bundesamt vorgängig einer Beteiligung des Bundes zugestimmt hat.
-
-14
-
-921.01
-
-Waldverordnung
-
 3 Das Bundesamt erlässt Richtlinien über die technische, wirtschaftliche und ökolo-
 
-gischen Anforderungen an Projekte und Massnahmen.22
+gischen Anforderungen an Projekte und Massnahmen.23
 Art. 40
 
 Bemessung der Beiträge
@@ -1114,12 +1115,8 @@ Schutz vor Naturereignissen
 1 Massnahmen zur Sicherung von Gefahrengebieten nach Artikel 17 Absatz 1 wer-
 
 den nach Tabelle 1 des Anhangs abgegolten. Die Abgeltung wird zugesichert, wenn:
-a.
 
-22
-
-aus einem Gefahrenkataster, einer Gefahrenkarte oder einer Gefahrenzone
-hervorgeht, dass im betreffenden Gebiet Menschen oder erhebliche Sachwerte gefährdet sind;
+23
 
 Fassung gemäss Ziff. I 27 der V vom 26. Juni 1996 über die Neuzuordnung von
 Entscheidungsbefugnissen in der Bundesverwaltung, in Kraft seit 1. Aug. 1996
@@ -1129,9 +1126,14 @@ Entscheidungsbefugnissen in der Bundesverwaltung, in Kraft seit 1. Aug. 1996
 
 921.01
 
-b.
-
 Forstwesen
+
+a.
+
+aus einem Gefahrenkataster, einer Gefahrenkarte oder einer Gefahrenzone
+hervorgeht, dass im betreffenden Gebiet Menschen oder erhebliche Sachwerte gefährdet sind;
+
+b.
 
 ein vom Kanton genehmigtes Projekt mit Kostenvoranschlag und Finanzierungsausweis vorliegt.
 
@@ -1181,6 +1183,13 @@ tung wird zugesichert, wenn ein vom Kanton genehmigtes Projekt mit Kostenvoransc
 3 Die Bundesbeiträge werden dem Kanton gestützt auf die jährlich ausgewiesenen
 
 Kosten ausgerichtet.
+
+16
+
+921.01
+
+Waldverordnung
+
 Art. 45
 
 Behebung von Waldschäden und Zwangsnutzungen
@@ -1189,13 +1198,6 @@ Behebung von Waldschäden und Zwangsnutzungen
 1 Die Behebung von flächenhaft auftretenden Waldschäden nach Artikel 29 und die
 
 damit verbundenen Zwangsnutzungen werden nach Tabelle 2 des Anhangs abgegolten.
-
-16
-
-921.01
-
-Waldverordnung
-
 2 Die Abgeltung wird nach den Gesamtkosten (Art. 41 Abs. 2) berechnet. Ein markt-
 
 gerechter Holzpreis ist davon abzuziehen.
@@ -1254,6 +1256,11 @@ Bewirtschaftungsbedingungen
 a.
 
 die Erstellung oder Wiederinstandstellung von ortsfesten Erschliessungsanlagen und Holzlagermöglichkeiten der Waldwirtschaft;
+17
+
+921.01
+
+Forstwesen
 
 b.
 
@@ -1263,13 +1270,7 @@ c.
 
 die Verbesserung der Eigentumsstruktur, die Schaffung von Bewirtschaftungsgemeinschaften sowie andere Massnahmen zur Verbesserung der Bewirtschaftungsbedingungen;
 
-17
-
-921.01
-
 d.
-
-Forstwesen
 
 die Regelung des Weidganges.
 
@@ -1330,24 +1331,20 @@ Förderung der Ausbildung
 1 An die Ausbildung der Lehrkräfte für das forstliche Praktikum nach Artikel 37 und
 
 an deren Entschädigung sowie an die praktikumsbegleitenden Kurse wird Finanzhilfe nach Tabelle 2 des Anhangs geleistet.
-2 An die Ausbildung des Forstpersonals und die dafür notwendigen Bauten und Ein-
-
-richtungen wird Finanzhilfe nach der Verordnung vom 7. November 197923 über die
-Berufsbildung (BBV) geleistet.
-
-23
 
 18
-
-SR 412.101
 
 921.01
 
 Waldverordnung
 
+2 An die Ausbildung des Forstpersonals und die dafür notwendigen Bauten und Ein-
+
+richtungen wird Finanzhilfe nach der Verordnung vom 7. November 197924 über die
+Berufsbildung (BBV) geleistet.
 3 Zusätzlich zu den Beiträgen nach BBV leistet der Bund als Ausgleich für die be-
 
-rufsspezifischen Kosten der ortsgebundenen praktischen Ausbildung des Forstpersonals eine Finanzhilfe in der Form einer Pauschale von 10 Prozent. Berechnungsgrundlagen bilden die vom Bundesamt für Berufsbildung und Technologie24 anerkannten Ausbildungskosten der Försterschulen und Kurse. Das Verfahren richtet
+rufsspezifischen Kosten der ortsgebundenen praktischen Ausbildung des Forstpersonals eine Finanzhilfe in der Form einer Pauschale von 10 Prozent. Berechnungsgrundlagen bilden die vom Bundesamt für Berufsbildung und Technologie25 anerkannten Ausbildungskosten der Försterschulen und Kurse. Das Verfahren richtet
 sich nach BBV.
 4 An die Schaffung von Lehrmitteln für das Forstpersonal leistet der Bund Finanz-
 
@@ -1388,16 +1385,11 @@ schöpfung der übrigen Finanzierungsmöglichkeiten.
 3 Er leitet die Gesuche unter Vorbehalt von Artikel 59 Absatz 4 mit einem begrün-
 
 deten Antrag, den bereits vorliegenden kantonalen Bewilligungen und dem kantonalen Beitragsbeschluss an das Bundesamt weiter.
-Art. 54
 
-Festlegung und Ausrichtung der Bundesbeiträge
-
-1 Finanzhilfen und Abgeltungen werden nach Aufwand festgelegt.
-2 Bestimmen die Kantone für die Bemessung der Kosten Pauschalansätze, so sind
-
-diese, sofern sie vom Bundesamt genehmigt sind, auch für die Festlegung der Bundesbeiträge verbindlich.
 24
+25
 
+SR 412.101
 Ausdruck gemäss Art. 24 Abs. 1 Bst. f der V vom 22 Juni 1998, in Kraft seit
 1. Aug. 1998 (AS 1998 1822).
 
@@ -1407,6 +1399,14 @@ Ausdruck gemäss Art. 24 Abs. 1 Bst. f der V vom 22 Juni 1998, in Kraft seit
 
 Forstwesen
 
+Art. 54
+
+Festlegung und Ausrichtung der Bundesbeiträge
+
+1 Finanzhilfen und Abgeltungen werden nach Aufwand festgelegt.
+2 Bestimmen die Kantone für die Bemessung der Kosten Pauschalansätze, so sind
+
+diese, sofern sie vom Bundesamt genehmigt sind, auch für die Festlegung der Bundesbeiträge verbindlich.
 3 Grundlage für die Ausrichtung von Finanzhilfen oder Abgeltungen mit Kantonsbe-
 
 teiligung ist eine vom Kanton genehmigte Abrechnung.
@@ -1416,7 +1416,7 @@ gen, so wird der Bundesanteil entsprechend gekürzt.
 5 Bundesbeiträge unter 10 Prozent der anerkannten Kosten werden nicht ausgerich-
 
 tet.
-Art. 5525
+Art. 5526
 
 Kompetenz zur Beitragsbewilligung
 
@@ -1451,6 +1451,19 @@ Kontrolle durch den Bund
 
 Das Bundesamt kontrolliert stichprobenweise die Ausführung der Massnahmen und
 die Verwendung der ausgerichteten Bundesmittel.
+
+26
+
+20
+
+Fassung gemäss Ziff. I 27 der V vom 26. Juni 1996 über die Neuzuordnung von
+Entscheidungsbefugnissen in der Bundesverwaltung, in Kraft seit 1. Aug. 1996
+(AS 1996 2243).
+
+921.01
+
+Waldverordnung
+
 Art. 58
 
 Mangelhafte Erfüllung oder Nichterfüllung von Aufgaben;
@@ -1460,27 +1473,12 @@ Zweckentfremdung
 1 Bei Finanzhilfen richten sich die Folgen einer mangelhaften Erfüllung oder Nicht-
 
 erfüllung von Aufgaben oder einer Zweckentfremdung durch die Empfängerin oder
-den Empfänger nach dem Subventionsgesetz vom 5. Oktober 199026.
+den Empfänger nach dem Subventionsgesetz vom 5. Oktober 199027.
 2 Werden
 
 Massnahmen, an die Abgeltung geleistet wird, nicht oder mangelhaft
 durchgeführt, so kann das Bundesamt unter Ansetzung einer Frist vom Kanton deren
 fachgerechte Durchführung verlangen.
-
-25
-
-26
-
-20
-
-Fassung gemäss Ziff. I 27 der V vom 26. Juni 1996 über die Neuzuordnung von
-Entscheidungsbefugnissen in der Bundesverwaltung, in Kraft seit 1. Aug. 1996
-(AS 1996 2243).
-SR 616.1
-
-921.01
-
-Waldverordnung
 
 3 Werden
 
@@ -1519,6 +1517,8 @@ Voraussetzungen
 
 1 Investitionskredite werden gewährt, wenn:
 
+27
+
 a.
 
 die Investition für den Schutz vor Naturereignissen oder für die Pflege und
@@ -1527,6 +1527,14 @@ Nutzung des Waldes notwendig und geeignet ist; und
 b.
 
 es die finanzielle Lage der Gesuchstellerin oder des Gesuchstellers erfordert.
+
+SR 616.1
+
+21
+
+921.01
+
+Forstwesen
 
 2 Die entstehende Gesamtbelastung muss für die Gesuchstellerin oder den Gesuchs-
 
@@ -1537,20 +1545,9 @@ keiten auszuschöpfen und von Dritten erhältliche Beiträge geltend zu machen.
 4 Investitionskredite
 
 dürfen nicht mit Krediten nach dem Bundesgesetz vom
-23. März 196227 über Investitionskredite und Betriebshilfen in der Landwirtschaft
+23. März 196228 über Investitionskredite und Betriebshilfen in der Landwirtschaft
+oder nach dem Bundesgesetz vom 28. Juni 197429 über Investitionshilfe für Berggebiete kumuliert werden.
 
-27
-
-[AS 1962 1273, 1972 2699, 1977 2249 Ziff. I 961, 1991 362 Ziff. II 52, 1992 288
-Anhang Ziff. 47 2104; SR 616.1 Anhang Ziff. 27. SR 910.1 Anhang Bst. f]
-
-21
-
-921.01
-
-Forstwesen
-
-oder nach dem Bundesgesetz vom 28. Juni 197428 über Investitionshilfe für Berggebiete kumuliert werden.
 5 Für ihre eigenen Investitionen erhalten die Kantone keine Kredite.
 6 Die Artikel 39 Absatz 3 und 41 Absatz 1 sind anwendbar.
 
@@ -1599,7 +1596,21 @@ Höhe und Verzinsung
 
 a.
 
+28
+29
+
+22
+
 als Baukredite bis zu 80 Prozent der Baukosten;
+
+[AS 1962 1273, 1972 2699, 1977 2249 Ziff. I 961, 1991 362 Ziff. II 52 857 Anhang Ziff.
+27, 1992 288 Anhang Ziff. 47 2104. AS 1998 3033 Anhang Bst. f]]
+[AS 1975 392, 1980 1798, 1985 387, 1991 857 Anhang Ziff. 24, 1992 288 Anhang Ziff.
+43. AS 1997 2995 Art. 25]. Siehe heute das BG vom 21. März 1997 (SR 901.1).
+
+921.01
+
+Waldverordnung
 
 b.
 
@@ -1618,17 +1629,6 @@ zur Erstellung forstbetrieblicher Anlagen bis zu 80 Prozent der Kosten.
 
 der Gesuchstellerin oder des Gesuchstellers jedoch zu, wird ein angemessener Zins
 verlangt.
-28
-
-22
-
-[AS 1975 392, 1980 1798, 1985 387, 1992 288 Anhang Ziff. 43; SR 616.1
-Anhang Ziff. 24. SR 901.1 Art. 25]. Siehe heute das BG vom 21. März 1997 (SR 901.1).
-
-921.01
-
-Waldverordnung
-
 3 Unter 10 000 Franken werden keine Darlehen gewährt.
 
 Art. 64
@@ -1677,20 +1677,14 @@ zug des WaG ermächtigt.
 2 Wenden Bundesbehörden andere Bundesgesetze oder völkerrechtliche Vereinba-
 
 rungen oder Beschlüsse an, die Gegenstände dieser Verordnung betreffen, so vollziehen sie dabei auch diese Verordnung. Für die Mitwirkung des Bundesamtes und
-der Kantone gilt Artikel 49 Absatz 2 WaG; gesetzliche Geheimhaltungspflichten
-bleiben vorbehalten.29
-
-29
-
-Eingefügt durch Ziff. II 17 der V vom 2. Febr. 2000 zum BG über die Koordination und
-Vereinfachung von Entscheidverfahren (AS 2000 703).
-
 23
 
 921.01
 
 Forstwesen
 
+der Kantone gilt Artikel 49 Absatz 2 WaG; gesetzliche Geheimhaltungspflichten
+bleiben vorbehalten.30
 Art. 66
 
 Vollzug durch die Kantone
@@ -1699,7 +1693,7 @@ Vollzug durch die Kantone
 1 Die Kantone erlassen die Ausführungsbestimmungen zum WaG und zu dieser Ver-
 
 ordnung innert fünf Jahren nach Inkrafttreten des Gesetzes.
-2 Sie teilen dem Bundesamt Verfügungen und Entscheide über Rodungen mit.30
+2 Sie teilen dem Bundesamt Verfügungen und Entscheide über Rodungen mit.31
 
 2. Abschnitt: Aufhebung und Änderung bisherigen Rechts
 Art. 67
@@ -1707,38 +1701,6 @@ Art. 67
 Aufhebung bisherigen Rechts
 
 Es werden aufgehoben:
-a.
-
-die Verordnung vom 1. Oktober 196531 betreffend die eidgenössische Oberaufsicht über die Forstpolizei;
-
-b.
-
-die Verordnung vom 23. Mai 197332 über die Wählbarkeit höherer Forstbeamter;
-
-c.
-
-die Verordnung vom 28. November 198833 über ausserordentliche Massnahmen zur Walderhaltung;
-
-d.
-
-die Artikel 2–5 der Verordnung vom 16. Oktober 195634 über den forstlichen Pflanzenschutz;
-
-e.
-
-den Bundesratsbeschluss vom 16. Oktober 195635 betreffend Herkunft und
-Verwendung von forstlichem Saatgut und Forstpflanzen;
-
-f.
-
-die Verordnung vom 22. Juni 197036 über Investitionskredite für die Forstwirtschaft im Berggebiet.
-
-Art. 68
-
-Änderung bisherigen Rechts
-
-1. Die Delegationsverordnung vom 28. März 199037 wird wie folgt geändert:
-Art. 5 Bst. A
-Aufgehoben
 
 30
 31
@@ -1751,29 +1713,62 @@ Aufgehoben
 
 24
 
+a.
+
+die Verordnung vom 1. Oktober 196532 betreffend die eidgenössische Oberaufsicht über die Forstpolizei;
+
+b.
+
+die Verordnung vom 23. Mai 197333 über die Wählbarkeit höherer Forstbeamter;
+
+c.
+
+die Verordnung vom 28. November 198834 über ausserordentliche Massnahmen zur Walderhaltung;
+
+d.
+
+die Artikel 2–5 der Verordnung vom 16. Oktober 195635 über den forstlichen Pflanzenschutz;
+
+e.
+
+den Bundesratsbeschluss vom 16. Oktober 195636 betreffend Herkunft und
+Verwendung von forstlichem Saatgut und Forstpflanzen;
+
+f.
+
+die Verordnung vom 22. Juni 197037 über Investitionskredite für die Forstwirtschaft im Berggebiet.
+
+Eingefügt durch Ziff. II 17 der V vom 2. Febr. 2000 zum BG über die Koordination und
+Vereinfachung von Entscheidverfahren (AS 2000 703).
 Eingefügt durch Ziff. II 17 der V vom 2. Febr. 2000 zum BG über die Koordination und
 Vereinfachung von Entscheidverfahren (AS 2000 703).
 [AS 1965 861, 1971 1192, 1977 2273 Ziff. I 18.1, 1985 670 Ziff. I 3 685 Ziff. I 6 2022]
 [AS 1973 964, 1987 608 Art. 16 Abs. 1 Bst. e]
 [AS 1988 2057, 1990 874]
-[AS 1956 1220, 1959 1626, 1977 2325 Ziff I 19, 1987 2529, 1989 1124 Art. 2 Ziff. 2,
-1992 1749 Ziff. II 4; SR 814.013 Art. 70 Ziff. 3. SR 921.541 Art. 42 Bst. a]
+[AS 1956 1220, 1959 1626, 1977 2325 Ziff. I 19, 1986 1254 Art. 70 Ziff. 3, 1987 2529,
+1989 1124 Art. 2 Ziff. 2, 1992 1749 Ziff. II 4. AS 1993 104 Art. 42 Bst. a]
 [AS 1956 1227, 1959 1628, 1975 402 Ziff. I 15, 1987 2531]
 [AS 1970 765, 1978 1819]
-SR 172.011
-
-Waldverordnung
 
 921.01
 
-2. Die Mitteilungsverordnung vom 1. November 198938 wird wie folgt geändert:
+Waldverordnung
+
+Art. 68
+
+Änderung bisherigen Rechts
+
+1. Die Delegationsverordnung vom 28. März 199038 wird wie folgt geändert:
+Art. 5 Bst. A
+Aufgehoben
+2. Die Mitteilungsverordnung vom 1. November 198939 wird wie folgt geändert:
 Art. 3 Ziff. 24
 ...
-3. Die Verordnung vom 19. Oktober 198839 über die Umweltverträglichkeitsprüfung
+3. Die Verordnung vom 19. Oktober 198840 über die Umweltverträglichkeitsprüfung
 wird wie folgt geändert:
 Art. 21 Abs. 1 Bst. a
 ...
-4. Die Stoffverordnung vom 9. Juni 198640 wird wie folgt geändert:
+4. Die Stoffverordnung vom 9. Juni 198641 wird wie folgt geändert:
 Anhang 4.3, Ziff. 3, Abs. 3
 ...
 Anhang 4.5, Ziff. 33, Abs. 3
@@ -1786,24 +1781,37 @@ Art. 69
 1. Januar 1993 in Kraft.
 2 Die Artikel 60–64 und 67 Buchstabe f treten am 1. Januar 1994 in Kraft.
 
-Schlussbestimmung der Änderung vom 2. Februar 200041
-Rodungsgesuche für Werke in kantonaler Zuständigkeit, die am 1. Januar 2000 hängig sind, werden nach altem Recht beurteilt.
-
 38
+
 39
 40
 41
 
+[AS 1990 606, 1996 2239, 1998 660, 1999 913 2179 Art. 17 Abs. 3, 2000 243 Anhang
+Ziff. 4 291 Anhang Ziff. II 3 1239 Art. 12 Ziff. 2 1837 Art. 19 Ziff. 2. AS 2001 267 Art.
+32 Bst. c]
 [AS 1989 2328, 1990 574 Art. 5 Abs. 2, 1992 23 Art. 16, 1993 2045 Art. 9]
 SR 814.011. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
 SR 814.013. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-AS 2000 703
 
 25
 
 921.01
 
 Forstwesen
+
+Schlussbestimmung der Änderung vom 2. Februar 200042
+Rodungsgesuche für Werke in kantonaler Zuständigkeit, die am 1. Januar 2000 hängig sind, werden nach altem Recht beurteilt.
+
+42
+
+26
+
+AS 2000 703
+
+921.01
+
+Waldverordnung
 
 Anhang
 
@@ -1902,11 +1910,11 @@ Kanton
 
 50%
 
-20%42
+20%43
 
 30%
 
-12%43
+12%44
 
 UR = Referenzwert Bund bei Finanzkraft 120
 OR = Referenzwert Bund bei Finanzkraft 60
@@ -1915,19 +1923,27 @@ Hinweis zu den Tabellen 1–2
 Diese Tabellen sind Grundlage für die Berechnung der Beitragssätze des Bundes bei
 gegebener Finanzkraft des Kantons.
 Die in den Tabellen angegebenen Referenzwerte bedeuten:
+
+43
+44
+
 a.
 
 beim Bund: den höchsten Beitragssatz, der in einem Kanton mit gegebener
 Finanzkraft ausgerichtet wird.
 
 b.
+
 beim Kanton: den Beitragssatz, mit dem bei gegebener Finanzkraft beim
 Bund der höchste Beitragssatz ausgelöst wird
 
-42
-43
-
-26
-
 AS 1994 292
 AS 1994 292
+
+27
+
+921.01
+
+28
+
+Forstwesen
