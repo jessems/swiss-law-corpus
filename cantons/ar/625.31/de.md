@@ -1,0 +1,68 @@
+---
+jurisdiction: "AR"
+number: "625.31"
+title: "Verordnung zum Bundesgesetz über die Wehrpflichtersatzabgabe"
+lang: "de"
+version: "2004-04-06"
+source: "https://ar.clex.ch/api/de/texts_of_law/625.31/versions/372/show_as_json"
+lexfind: "https://www.lexfind.ch/fe/de/tol/2425"
+format: "lexwork"
+---
+
+625.31
+
+Verordnung<br>zum Bundesgesetz über die Wehrpflichtersatzabgabe
+
+vom 06.04.2004 (Stand 06.04.2004)
+
+Der Regierungsrat des Kantons Appenzell A.Rh.,
+
+gestützt auf Art. 22 Abs. 4 und 33 Abs. 2 des Bundesgesetzes vom 12. Juni 1959 über den Wehrpflichtersatz (WPEG)[^1] und Art. 87 Abs. 3 der Kantonsverfassung[^2],
+
+verordnet:
+
+###### Art. 1 Kantonale Behörde für die Wehrpflichtersatzabgabe
+
+<sup>1</sup> Zuständig für die Veranlagung und den Bezug der Wehrpflichtersatzabgabe ist das Amt für Militär und Bevölkerungsschutz. Es wird durch die Sektionschefinnen und Sektionschefs unterstützt.
+
+###### Art. 2 Sektionschefinnen und Sektionschefs
+
+<sup>1</sup> Die Sektionschefinnen und Sektionschefs sind insbesondere zuständig für:
+
+- a) Meldung von Zuzug und Wegzug von Ersatzpflichtigen;
+- b) Mithilfe beim Bezug und Erlass.
+
+###### Art. 3 Kantonale Steuerverwaltung
+
+<sup>1</sup> Die kantonale Steuerverwaltung übermittelt dem Amt für Militär und Bevölkerungsschutz die zweckdienlichen Mitteilungen, erteilt die benötigten Auskünfte und gewährt Einsicht in die Akten[^3].
+
+###### Art. 4 Rekurskommission[^4]
+
+<sup>1</sup> Als Rekurskommission wird das Verwaltungsgericht eingesetzt.
+
+###### Art. 5 Gebühr für die zweite Mahnung
+
+<sup>1</sup> Für die zweite Mahnung wird eine Gebühr von Fr. 50.– erhoben.
+
+###### Art. 6 Inkrafttreten
+
+<sup>1</sup> Die Verordnung tritt am 6. April 2004 in Kraft.
+
+Lf. Nr. / Abl. 864
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| 06.04.2004 | 06.04.2004 | Erlass | Erstfassung | 864 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| Erlass | 06.04.2004 | 06.04.2004 | Erstfassung | 864 |
+
+[^1]: SR 661
+[^2]: bGS 111.1
+[^3]: Art. 24 Abs. 2 WPEG (SR 661)
+[^4]: Art. 22 Abs. 3 WPEG (SR 661)
