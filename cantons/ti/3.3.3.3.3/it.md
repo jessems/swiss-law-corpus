@@ -1,0 +1,42 @@
+---
+jurisdiction: "TI"
+number: "3.3.3.3.3"
+title: "Decreto legislativo concernente l' adesione del Cantone Ticino al Concordato sull' assistenza giudiziaria e la cooperazione intercantonale in materia penale"
+lang: "it"
+version: "1996-09-03"
+source: "https://www.lexfind.ch/tolv/121353/it"
+lexfind: "https://www.lexfind.ch/fe/de/tol/21942"
+format: "pdf"
+---
+
+3.3.3.3.3: DL conc. l’ adesione del Cantone Ticino al Concordato sull’ assistenza giudiziaria e la
+cooperazione intercantonale in materia penale - 25 giugno 1996
+
+3.3.3.3.3
+Decreto legislativo
+concernente l' adesione del Cantone Ticino al Concordato
+sull' assistenza giudiziaria e la cooperazione intercantonale
+in materia penale
+(del 25 giugno 1996)
+IL GRAN CONSIGLIO
+DELLA REPUBBLICA E CANTONE DEL TICINO
+visto il messaggio 3 ottobre 1995 n. 4442 del Consiglio di Stato,
+d e c r e t a :
+Art. 1
+È data adesione al Concordato sull' assistenza giudiziaria e la cooperazione intercantonale in
+materia penale.
+Art. 2
+L' Autorità unica, prevista dall' art. 24 del Concordato, per l' autorizzazione e l' esecuzione degli
+atti di procedura che sono ordinati o richiesti dalle Autorità giudiziarie di altri Cantoni e per ricevere le
+comunicazioni, è il Ministero pubblico.
+Art. 3
+Trascorsi i termini per l' esercizio del diritto di referendum, il presente decreto legislativo è
+pubblicato nel Bollettino uﬃciale delle leggi e degli atti esecutivi del Cantone Ticino. Il Consiglio di Stato ne
+[1]
+stabilisce l' entrata in vigore.
+
+Pubblicato nel BU 1996, 337.
+
+[1]
+
+Entrata in vigore: 3 settembre 1996.
