@@ -4,8 +4,8 @@ sr: "811.112.42"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/382"
 title: "Verordnung vom 4. Oktober 2001 über die Erprobung eines besonderen Ausbildungs- und Prüfungsmodells an der medizinischen Fakultät der Universität Basel"
 lang: "de"
-version: "2001-10-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/382/20011004/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-382-20011004-de-pdf-a.pdf"
+version: "2004-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/382/20041101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-382-20041101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung
 über die Erprobung eines besonderen Ausbildungsund Prüfungsmodells an der medizinischen Fakultät
 der Universität Basel
-vom 4. Oktober 2001 (Stand am 6. November 2001)
+vom 4. Oktober 2001 (Stand am 2. November 2004)
 
 Das Eidgenössische Departement des Innern,
 gestützt auf Artikel 46a der Allgemeinen Medizinalprüfungsverordnung vom
@@ -67,11 +67,16 @@ SR 811.112.2
 
 Medizinalpersonen
 
-3 Im zweiten Studienjahr werden die natur- und die humanwissenschaftlichen
-Grundlagen erweitert und namentlich mit Inhalten von Anatomie, Physiologie, Biochemie, und Biologie des menschlichen Körpers sowie Mikrobiologie in vernetzter
-Weise vermittelt.
-4 Das dritte und vierte Studienjahr bilden eine Einheit. Sie bauen auf den ersten beiden Studienjahren auf und vermitteln die klinischen Grundlagen des Arztberufs inklusive psychosoziale Medizin und öffentliche Gesundheit.
+3 Im
 
+zweiten Studienjahr werden die natur- und die humanwissenschaftlichen
+Grundlagen erweitert und namentlich mit Inhalten von Anatomie, Physiologie,
+Biochemie, und Biologie des menschlichen Körpers sowie Mikrobiologie in vernetzter Weise vermittelt.
+
+4 Das dritte und vierte Studienjahr bilden eine Einheit. Sie bauen auf den ersten
+
+beiden Studienjahren auf und vermitteln die klinischen Grundlagen des Arztberufs
+inklusive psychosoziale Medizin und öffentliche Gesundheit.
 Art. 4
 
 Praktikum in Krankenpflege
@@ -100,24 +105,24 @@ c.
 für die Lehreinheiten des dritten Studienjahres: während und am Ende des
 Studienjahres mit insgesamt vier Prüfungen und zwei ergänzenden Beurteilungen;
 
-d.
-
-für die Lehreinheiten des vierten Studienjahres: während und am Ende des
-Studienjahres mit insgesamt drei Prüfungen und einer ergänzenden Beurteilung.
-
+d.4 für die Lehreinheiten des vierten Studienjahres: während und am Ende des
+Studienjahres mit insgesamt vier Prüfungen und einer ergänzenden Beurteilung.
 Art. 6
 
 Kreditpunktesystem und Promotion
 
-1 Für
+1 Für das erfolgreiche Absolvieren der einzelnen Beurteilungen werden Kreditpunk-
 
-das erfolgreiche Absolvieren der einzelnen Beurteilungen werden Kreditpunkte vergeben.
-2 In jedem Studienjahr sind sämtliche möglichen 60 Kreditpunkte zu erwerben, da-
+te vergeben.
+2 In
 
-mit das entsprechende Studienjahr erfolgreich abgeschlossen werden kann.
+jedem Studienjahr sind sämtliche möglichen 60 Kreditpunkte zu erwerben,
+damit das entsprechende Studienjahr erfolgreich abgeschlossen werden kann.
+
 3 Es gelten folgende Voraussetzungen für den Übertritt in das nächste Studienjahr:
 
 3
+4
 
 2
 
@@ -130,9 +135,12 @@ b.
 für den Übertritt ins dritte Studienjahr: 60 Kreditpunkte;
 
 SR 811.112.2
+Fassung gemäss Art. 16 der V des EDI vom 21. Okt. 2004 über die Erprobung eines
+besonderen Ausbildungs- und Prüfungsmodells der ersten beiden Studienjahre an der
+medizinischen Fakultät der Universität Zürich (SR 811.112.243).
 
 Erprobung eines besonderen Ausbildungs- und Prüfungsmodells
-an der medizinischen Fakultät der Universität Basel
+an der Universität Basel
 
 811.112.42
 
@@ -155,7 +163,8 @@ die Prüfungen und ergänzenden Beurteilungen des dritten und vierten Studienjah
 sind zwei Wiederholungen möglich.
 2 Die Prüfungen und ergänzenden Beurteilungen können einzeln wiederholt werden.
 
-Das gesamte Studienjahr mit seinen sämtlichen Beurteilungen muss wiederholt werden, wenn:
+Das gesamte Studienjahr mit seinen sämtlichen Beurteilungen muss wiederholt
+werden, wenn:
 a.
 
 gesamthaft weniger als 45 Kreditpunkte erreicht worden sind; oder
@@ -165,9 +174,9 @@ b.
 es sich um eine zweite Wiederholung im Rahmen des dritten oder vierten
 Studienjahres handelt.
 
-3 Die Wiederholung der Beurteilungen des ersten und zweiten Studienjahres vor Be-
+3 Die Wiederholung der Beurteilungen des ersten und zweiten Studienjahres vor
 
-ginn des folgenden Studienjahres ist nur für Studierende möglich, die mindestens
+Beginn des folgenden Studienjahres ist nur für Studierende möglich, die mindestens
 45 Kreditpunkte erreicht haben.
 
 4. Abschnitt: Allgemeines Prüfungsverfahren
@@ -191,7 +200,8 @@ den Zeitpunkt der einzelnen Prüfungen oder ergänzenden Beurteilungen;
 
 d.
 
-die für die einzelnen Beurteilungen massgebenden Lehreinheiten sowie deren Ausbildungsziele;
+die für die einzelnen Beurteilungen massgebenden Lehreinheiten sowie
+deren Ausbildungsziele;
 
 e.
 
@@ -213,11 +223,9 @@ die geforderte Mindestpräsenz in den Ausbildungsveranstaltungen;
 i.
 
 Wiederholungsmöglichkeiten des ersten und zweiten Studienjahres.
-
 3
 
 811.112.42
-
 Art. 9
 
 Medizinalpersonen
@@ -238,13 +246,13 @@ Examinatorinnen und Examinatoren, Bewertung
 1 Als Examinatorinnen und Examinatoren werden Personen beigezogen, die an der
 
 Lehre im Rahmen des Modells mitgewirkt haben. Der Leitende Ausschuss bezeichnet die Examinatorinnen und Examinatoren auf Vorschlag der Fakultät.
-2 Die Fakultät bestimmt pro Studienjahr eine verantwortliche Examinatorin oder ei-
+2 Die Fakultät bestimmt pro Studienjahr eine verantwortliche Examinatorin oder
 
-nen verantwortlichen Examinator und teilt diese Person dem Leitenden Ausschuss
+einen verantwortlichen Examinator und teilt diese Person dem Leitenden Ausschuss
 mit.
-3 Für die Bewertung von schriftlichen Prüfungen ist eine Examinatorin oder ein Ex-
+3 Für die Bewertung von schriftlichen Prüfungen ist eine Examinatorin oder ein
 
-aminator allein verantwortlich. Prüfungen nach anderen Verfahren werden in der
+Examinator allein verantwortlich. Prüfungen nach anderen Verfahren werden in der
 Regel von zwei Examinatorinnen oder Examinatoren abgenommen und bewertet.
 4 Bei mündlichen Prüfungen ist zusätzlich eine Prüfungsvorsitzende oder ein Prü-
 
@@ -268,16 +276,16 @@ Art. 13
 
 Beschwerdeverfahren
 
-Das Beschwerdeverfahren richtet sich nach Artikel 46 AMV und nach den Bestimmungen des Bundesgesetzes vom 20. Dezember 19684 über das Verwaltungsverfahren.
+Das Beschwerdeverfahren richtet sich nach Artikel 46 AMV und nach den Bestimmungen des Bundesgesetzes vom 20. Dezember 19685 über das Verwaltungsverfahren.
 
-4
+5
 
 4
 
 SR 172.021
 
 Erprobung eines besonderen Ausbildungs- und Prüfungsmodells
-an der medizinischen Fakultät der Universität Basel
+an der Universität Basel
 
 Art. 14
 
@@ -286,7 +294,7 @@ Art. 14
 Spezielle Beurteilungsverfahren
 
 Die Fakultät wendet im Rahmen des Modells zusätzlich zu den Prüfungsverfahren
-nach AMV und der Verordnung vom 30. Juni 19835 über Einzelheiten des Verfahrens bei den eidgenössischen Medizinalprüfungen folgende spezielle Verfahren an:
+nach AMV und der Verordnung vom 30. Juni 19836 über Einzelheiten des Verfahrens bei den eidgenössischen Medizinalprüfungen folgende spezielle Verfahren an:
 a.
 
 objektiv strukturiertes klinisches Examen (OSCE);
@@ -296,12 +304,10 @@ b.
 ergänzende Beurteilung (Lernbericht).
 
 Art. 15
-1 Das
 
 OSCE
 
-OSCE dient der Überprüfung praktischer Fertigkeiten der Studierenden.
-
+1 Das OSCE dient der Überprüfung praktischer Fertigkeiten der Studierenden.
 2 Es umfasst aufeinander folgende einzelne Stationen und dauert nicht länger als vier
 
 Stunden.
@@ -322,9 +328,7 @@ Lernbericht
 
 dafür von der Fakultät bezeichneten Lehreinheit in Form einer strukturierten Berichterstattung.
 2 Bewertet wird die schriftliche Berichterstattung.
-3 Die Berichterstattung wird von zwei Examinatorinnen oder Examinatoren beur-
-
-teilt.
+3 Die Berichterstattung wird von zwei Examinatorinnen oder Examinatoren beurteilt.
 
 5. Abschnitt: Gebühren und Entschädigungen
 Art. 17
@@ -334,7 +338,7 @@ Gebühren
 Für die Beurteilung der Studierenden werden folgende Gebühren erhoben:
 Franken
 
-5
+6
 
 a.
 
@@ -365,23 +369,23 @@ SR 811.112.18
 5
 
 811.112.42
-
 Art. 18
 
 Medizinalpersonen
 
 Entschädigung für Freipraktizierende
 
-Frei praktizierende Ärztinnen und Ärzte erhalten auf die Entschädigungsansätze,
-die in den Artikeln 7 und 11 der Verordnung vom 12. November 19846 über die
-Gebühren und Entschädigungen bei den eidgenössischen Medizinalprüfungen festgelegt sind, einen Zuschlag von 200 Prozent.
+Frei praktizierende Ärztinnen und Ärzte erhalten auf die Entschädigungsansätze, die
+in den Artikeln 7 und 11 der Verordnung vom 12. November 19847 über die Gebühren und Entschädigungen bei den eidgenössischen Medizinalprüfungen festgelegt
+sind, einen Zuschlag von 200 Prozent.
 
 6. Abschnitt: Schlussbestimmungen
 Art. 19
 
 Auswertung
 
-Die Erfahrungen mit dem Modell, insbesondere diejenigen mit den ergänzenden Beurteilungen, werden laufend ausgewertet.
+Die Erfahrungen mit dem Modell, insbesondere diejenigen mit den ergänzenden
+Beurteilungen, werden laufend ausgewertet.
 Art. 20
 
 Bekanntgabe von Änderungen
@@ -392,9 +396,8 @@ Art. 21
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 1. November 19997 über die Erprobung eines besonderen
-Ausbildungs- und Prüfungsmodells an der medizinischen Fakultät der Universität
-Basel wird aufgehoben.
+Die Verordnung vom 1. November 19998 über die Erprobung eines besonderen Ausbildungs- und Prüfungsmodells an der medizinischen Fakultät der Universität Basel
+wird aufgehoben.
 Art. 22
 
 Übergangsbestimmungen
@@ -432,8 +435,8 @@ die Prüfungen des dritten und vierten Studienjahres:
 und Beurteilungen aus Modellstudiengängen oder herkömmlichen medizinischen
 Studiengängen anderer Fakultäten auf die Beurteilungen nach dem Modell entscheidet der Leitende Ausschuss auf Vorschlag der Fakultät.
 
-6
 7
+8
 
 6
 
@@ -441,7 +444,7 @@ SR 811.112.11
 [AS 1999 2875]
 
 Erprobung eines besonderen Ausbildungs- und Prüfungsmodells
-an der medizinischen Fakultät der Universität Basel
+an der Universität Basel
 
 Art. 23
 

@@ -4,8 +4,8 @@ sr: "811.112.42"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/382"
 title: "Ordinanza del 4 ottobre 2001 concernente la sperimentazione di un modulo speciale di insegnamento e di esame alla facoltà di medicina dell'Università di Basilea"
 lang: "it"
-version: "2001-10-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/382/20011004/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-382-20011004-it-pdf-a.pdf"
+version: "2004-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/382/20041101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-382-20041101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,8 +13,8 @@ format: "pdf"
 Ordinanza
 concernente la sperimentazione di un modulo speciale
 di insegnamento e di esame alla facoltà di medicina
-dell'Università di Basilea
-del 4 ottobre 2001 (Stato 6 novembre 2001)
+dell’Università di Basilea
+del 4 ottobre 2001 (Stato 2 novembre 2004)
 
 Il Dipartimento federale dell’interno,
 visto l’articolo 46a dell’ordinanza generale del 19 novembre 19801 sugli esami federali per le professioni mediche (OPMed),
@@ -25,7 +25,8 @@ Art. 1
 
 Oggetto
 
-La presente ordinanza disciplina il modello speciale di formazione e di esame (modulo) presso la facoltà di medicina dell’Università di Basilea (Facoltà).
+La presente ordinanza disciplina il modello speciale di formazione e di esame
+(modulo) presso la facoltà di medicina dell’Università di Basilea (Facoltà).
 Art. 2
 
 Campo d’applicazione
@@ -34,10 +35,8 @@ Campo d’applicazione
 
 anno di studio, e agli studenti di medicina dentaria del primo e del secondo anno di
 studio.
-2 Fatte salve le deroghe previste dalla presente ordinanza, si applicano le disposi-
-
-zioni dell’OPMed nonché dell’ordinanza del 19 novembre 19802 sugli esami dei
-medici.
+2 Fatte salve le deroghe previste dalla presente ordinanza, si applicano le disposizioni
+dell’OPMed nonché dell’ordinanza del 19 novembre 19802 sugli esami dei medici.
 
 Sezione 2:
 Programmi d’insegnamento e corso pratico nelle cure mediche
@@ -45,14 +44,15 @@ Art. 3
 
 Programmi d’insegnamento
 
-1 L’insegnamento nell’ambito del modello è suddiviso in unità. Per ogni unità la fa-
+1 L’insegnamento nell’ambito del modello è suddiviso in unità. Per ogni unità la
 
-coltà formula obiettivi di insegnamento.
+facoltà formula obiettivi di insegnamento.
 2 Nel primo anno di studio sono trasmesse le basi di scienze naturali e di comunica-
 
 zione della professione di medico come fondamento per la comprensione della
 struttura e delle funzioni del corpo umano e della sua struttura molecolare fino
 all’intero organismo.
+
 RU 2001 2558
 1
 RS 811.112.1
@@ -65,11 +65,14 @@ RS 811.112.2
 
 Professioni sanitarie
 
-3 Nel secondo anno di studio le basi delle scienze umane e naturali sono estese e trasmesse in forma ramificata con programmi che comprendono l’anatomia, la psicologia, la biochimica e la biologia del corpo umano nonché la microbiologia.
-4 Il terzo e il quarto anno di studio costituiscono un’unità. Sono il seguito dei primi
-due anni di studio e trasmettono le basi cliniche della professione di medico, inclusa
-la medicina sociale e la sanità pubblica.
+3 Nel secondo anno di studio le basi delle scienze umane e naturali sono estese e
 
+trasmesse in forma ramificata con programmi che comprendono l’anatomia, la
+psicologia, la biochimica e la biologia del corpo umano nonché la microbiologia.
+4 Il terzo e il quarto anno di studio costituiscono un’unità. Sono il seguito dei primi
+
+due anni di studio e trasmettono le basi cliniche della professione di medico, inclusa la
+medicina sociale e la sanità pubblica.
 Art. 4
 
 Corso pratico nelle cure mediche
@@ -100,11 +103,9 @@ per le unità di insegnamento del terzo anno di studio: durante e al termine
 dell’anno di studio, con quattro esami e due apprezzamenti completivi in
 totale;
 
-d.
-
-per le unità di insegnamento del quarto anno di studio: durante e al termine
-dell’anno di studio, con tre esami e un apprezzamento completivo in totale.
-
+d.4 per le unità di insegnamento del quarto anno di studio: durante e al termine
+dell’anno di studio, con quattro esami e un apprezzamento completivo in
+totale.
 Art. 6
 
 Sistema di crediti formativi e promozione
@@ -113,10 +114,14 @@ Sistema di crediti formativi e promozione
 
 tiviti.
 2 In ogni anno di studio devono essere ottenuti tutti i 60 punti di credito formativo
+
 attribuibili per superare il corrispondente anno.
-3 Per il passaggio all’anno di studio successivo devono essere soddisfatte le tre seguenti condizioni:
+3 Per il passaggio all’anno di studio successivo devono essere soddisfatte le tre
+
+seguenti condizioni:
 
 3
+4
 
 2
 
@@ -128,29 +133,35 @@ b.
 
 per il passaggio al terzo anno: 60 punti di credito formativo;
 
-c.
-
-per il passaggio al quarto anno: nonostante il non superamento degli apprezzamenti del terzo anno di studio, il passaggio è possibile se globalmente sono stati raggiunti 45 punti di credito formativo;
 RS 811.112.2
+Nuovo testo giusta l'art. 16 dell'O del DFI del 21 ott. 2004 concernente la sperimentazione
+di un modulo speciale d'insegnamento e d'esame per i primi due anni di studio presso la
+facoltà di medicina dell'Università di Zurigo (RS 811.112.243).
 
 Sperimentazione di un modulo speciale di insegnamento
 e di esame alla facoltà di medicina di Basilea
 
+811.112.42
+
+c.
+
+per il passaggio al quarto anno: nonostante il non superamento degli apprezzamenti del terzo anno di studio, il passaggio è possibile se globalmente sono
+stati raggiunti 45 punti di credito formativo;
+
 d.
+
+per il passaggio al quinto anno di studio (anno di studi opzionali): 60 punti di
+credito formativo del terzo e 60 punti di credito formativi del quarto anno di
+studio.
 
 Art. 7
 
-811.112.42
-
-per il passaggio al quinto anno di studio (anno di studi opzionali): 60 punti
-di credito formativo del terzo e 60 punti di credito formativi del quarto anno
-di studio.
 Ripetizioni
 
-1 Per gli esami del primo e del secondo anno di studio è ammessa una ripetizione,
+1 Per gli esami del primo e del secondo anno di studio è ammessa una ripetizione, per
 
-per gli esami e gli apprezzamenti completivi del terzo e del quarto anno di studio
-sono ammesse due ripetizioni.
+gli esami e gli apprezzamenti completivi del terzo e del quarto anno di studio sono
+ammesse due ripetizioni.
 2 Gli esami e gli apprezzamenti completivi possono essere ripetuti singolarmente.
 
 L’intero anno di studio con tutti gli apprezzamenti deve essere ripetuto quando:
@@ -194,7 +205,8 @@ loro obiettivi d’insegnamento;
 
 e.
 
-in caso di apprezzamenti che concernono più unità d’insegnamento, la ponderazione delle singole parti nell’apprezzamento globale;
+in caso di apprezzamenti che concernono più unità d’insegnamento, la
+ponderazione delle singole parti nell’apprezzamento globale;
 
 f.
 
@@ -211,25 +223,22 @@ la presenza minima richiesta ai corsi d’insegnamento;
 i.
 
 la possibilità di ripetizione del primo e del secondo anno.
-
 3
 
 811.112.42
-
 Art. 9
 
 Professioni sanitarie
 
 Condizioni d’ammissione
 
-1 È ammesso agli apprezzamenti del pertinente anno di studio lo studente che ha fre-
+1 È ammesso agli apprezzamenti del pertinente anno di studio lo studente che ha
 
-quentato i corsi d’insegnamento dichiarati obbligatori dalla facoltà, che ha compiuto
-i test che si svolgono in concomitanza con l’insegnamento e che si è iscritto agli
+frequentato i corsi d’insegnamento dichiarati obbligatori dalla facoltà, che ha compiuto i test che si svolgono in concomitanza con l’insegnamento e che si è iscritto agli
 esami conformemente alla procedura stabilita.
 2 La facoltà comunica alla Giunta direttiva degli esami per le professioni mediche
-(Giunta direttiva) il nome degli studenti che non soddisfano i requisiti di cui al capoverso 1.
 
+(Giunta direttiva) il nome degli studenti che non soddisfano i requisiti di cui al capoverso 1.
 Art. 10
 
 Esaminatori, valutazione
@@ -239,38 +248,41 @@ Esaminatori, valutazione
 nell’ambito del modulo. Sono nominati dalla Giunta direttiva su proposta della facoltà.
 2 La Facoltà designa per ogni anno di studio un esaminatore responsabile e ne comunica il nome alla Giunta direttiva.
 3 Gli esami scritti sono valutati da un unico esaminatore. Gli esami svolti secondo
-altre modalità sono condotti e valutati da due esaminatori.
-4 Agli esami orali è presente inoltre un presidente d’esame (presidente locale o un
 
-suo rappresentante). Gli esami pratici sono sorvegliati da un presidente d’esame.
+altre modalità sono condotti e valutati da due esaminatori.
+4 Agli esami orali è presente inoltre un presidente d’esame (presidente locale o un suo
+
+rappresentante). Gli esami pratici sono sorvegliati da un presidente d’esame.
 Art. 11
 
 Comunicazione dei risultati degli esami
 
 1 La facoltà comunica i risultati degli esami al presidente locale.
-2 Il presidente locale comunica il risultato di ogni esame agli studenti a mezzo di decisione formale.
+2 Il presidente locale comunica il risultato di ogni esame agli studenti a mezzo di
 
+decisione formale.
 Art. 12
 
 Esclusione definitiva
 
-La bocciatura definitiva del modulo comporta l’esclusione definitiva da ogni ulteriore esame comparabile nelle professioni mediche (corso di studi secondo il modulo
+La bocciatura definitiva del modulo comporta l’esclusione definitiva da ogni ulteriore
+esame comparabile nelle professioni mediche (corso di studi secondo il modulo
 speciale o corso di studi tradizionale in medicina in altre facoltà).
 Art. 13
 
 Procedura di ricorso
 
-La procedura di ricorso è retta dall’articolo 46 OPMed e dalle disposizioni della
-legge federale del 20 dicembre 19684 sulla procedura amministrativa.
+La procedura di ricorso è retta dall’articolo 46 OPMed e dalle disposizioni della legge
+federale del 20 dicembre 19685 sulla procedura amministrativa.
 Art. 14
 
 Procedura di valutazione applicabile
 
 La facoltà nell’ambito del modulo speciale, oltre la procedura d’esame secondo
-l’OPMed e quella secondo l’ordinanza del 30 giugno 19835 che disciplina le parti-
+l’OPMed e quella secondo l’ordinanza del 30 giugno 19836 che disciplina le parti-
 
-4
 5
+6
 
 4
 
@@ -282,7 +294,8 @@ e di esame alla facoltà di medicina di Basilea
 
 811.112.42
 
-colarità della procedura degli esami federali per le professioni mediche, può applicare le seguenti procedure speciali:
+colarità della procedura degli esami federali per le professioni mediche, può applicare
+le seguenti procedure speciali:
 a.
 
 esame clinico oggettivamente strutturato (ECOS);
@@ -300,9 +313,9 @@ ECOS
 
 più di quattro ore.
 3 Per ogni ECOS vi è un esaminatore globalmente responsabile.
-4 Le prestazioni degli studenti in una singola stazione sono valutate da un esamina-
+4 Le prestazioni degli studenti in una singola stazione sono valutate da un esaminatore
 
-tore in base a criteri precedentemente stabiliti.
+in base a criteri precedentemente stabiliti.
 5 La facoltà stabilisce i criteri per la valutazione delle prestazioni degli studenti nelle
 
 singole stazioni e globalmente per l’ECOS.
@@ -314,7 +327,9 @@ Rapporto sull’apprendimento
 
 rienze d’apprendimento in un’unità d’insegnamento designata appositamente dalla
 facoltà in forma di un resoconto strutturato.
-2 Oggetto della valutazione sono la partecipazione all’unità d’insegnamento e il resoconto scritto.
+2 Oggetto della valutazione sono la partecipazione all’unità d’insegnamento e il re-
+
+soconto scritto.
 3 Il resoconto scritto è valutato da due esaminatori.
 
 Sezione 5: Tasse e indennità
@@ -343,9 +358,9 @@ nel quarto anno di studio:
 
 Indennità per medici liberi professionisti
 
-I medici liberi professionisti ricevono un supplemento del 200 per cento sulle indennità disciplinate agli articoli 7 e 11 dell’ordinanza del 12 novembre 19846 che
-
-6
+I medici liberi professionisti ricevono un supplemento del 200 per cento sulle
+indennità disciplinate agli articoli 7 e 11 dell’ordinanza del 12 novembre 19847 che
+7
 
 RS 811.112.11
 
@@ -355,7 +370,8 @@ RS 811.112.11
 
 Professioni sanitarie
 
-stabilisce le tasse e le indennità riguardanti gli esami federali per le professioni mediche.
+stabilisce le tasse e le indennità riguardanti gli esami federali per le professioni
+mediche.
 
 Sezione 6: Disposizioni finali
 Art. 19
@@ -373,24 +389,25 @@ Art. 21
 
 Abrogazione del diritto attuale
 
-L’ordinanza del 1° novembre 19997 concernente la sperimentazione di un modulo
+L’ordinanza del 1° novembre 19998 concernente la sperimentazione di un modulo
 speciale di insegnamento e di esame presso la facoltà di medicina dell’Università di
 Basilea è abrogata.
 Art. 22
 
 Disposizioni transitorie
 
-1 Il presente modulo speciale si applica agli studenti del primo anno di studio a par-
+1 Il presente modulo speciale si applica agli studenti del primo anno di studio a partire
 
-tire dall’anno 2001/2002 e del secondo anno a partire dall’anno 2002/2003. Le disposizioni concernenti il terzo e il quarto anno di studio si applicano subito anche
+dall’anno 2001/2002 e del secondo anno a partire dall’anno 2002/2003. Le
+disposizioni concernenti il terzo e il quarto anno di studio si applicano subito anche
 agli studenti che soggiacciono al diritto anteriore.
 2 La facoltà può prevedere annualmente per gli esami che soggiacciono al diritto
 
 anteriore ancora solo una sessione d’esame, se nello stesso anno, parallelamente, gli
 apprezzamenti del pertinente anno di studio si svolgono secondo il modulo speciale.
-3 Gli esami secondo il diritto anteriore si svolgono per l’ultima volta negli anni se-
+3 Gli esami secondo il diritto anteriore si svolgono per l’ultima volta negli anni
+seguenti:
 
-guenti:
 a.
 b.
 c.
@@ -403,15 +420,16 @@ esami del terzo e del quarto anno di studio:
 2004
 2002
 
-4 La decisione concernente il computo di esami secondo il diritto anteriore negli apprezzamenti secondo il modulo spetta alla Giunta direttiva su proposta della Facoltà.
+4 La decisione concernente il computo di esami secondo il diritto anteriore negli ap-
 
+prezzamenti secondo il modulo spetta alla Giunta direttiva su proposta della Facoltà.
 Art. 23
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 4 ottobre 2001.
 
-7
+8
 
 6
 
