@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/461"
 title: "Ordinanza del 4 ottobre 1999 concernente il servizio di volo presso il Dipartimento federale dell'ambiente, dei trasporti, dell'energia e delle comunicazioni (Ordinanza sul servizio di volo, OSVo)"
 short: "OSVo"
 lang: "it"
-version: "1999-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/461/19991001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-461-19991001-it-pdf-a.pdf"
+version: "2003-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/461/20030201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-461-20030201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,10 +18,11 @@ dei trasporti, dell’energia e delle comunicazioni
 172.217.2
 
 (Ordinanza sul servizio di volo, OSVo)
-del 4 ottobre 1999 (Stato 14 dicembre 1999)
+del 4 ottobre 1999 (Stato 4 febbraio 2003)
 
 Il Consiglio federale svizzero,
-visti gli articoli 11 e 44 dell’ordinamento dei funzionari del 30 giugno 1927 1,
+visti gli articoli 4 capoverso 2 e 18 capoverso 2 della legge del 24 marzo 20001 sul
+personale federale,2
 ordina:
 
 Art. 1
@@ -39,7 +40,8 @@ Assegnazione al servizio di volo
 eseguire voli di servizio se:
 a.
 
-per adempiere i loro compiti devono esercitare un’attività aeronautica o disporre di esperienza recente in questo campo, e
+per adempiere i loro compiti devono esercitare un’attività aeronautica o
+disporre di esperienza recente in questo campo, e
 
 b.
 
@@ -72,23 +74,25 @@ c.
 
 che servono all’esame ufficiale del materiale aeronautico;
 
-d.
-
-per i viaggi di servizio, nonché i voli d’allenamento e d’istruzione volti a
-mantenere o a migliorare il livello di formazione richiesto per svolgere l’attività professionale.
-
 RU 1999 3016
 1
-RS 172.221.10
+RS 172.220.1
+2
+Nuovo testo giusta il n. I dell’O del 15 gen. 2003 (RU 2003 239).
 
 1
 
 172.217.2
 
+d.
+
 Art. 4
 
 Cancelleria federale e Dipartimenti federali
 
+per i viaggi di servizio, nonché i voli d’allenamento e d’istruzione volti a
+mantenere o a migliorare il livello di formazione richiesto per svolgere
+l’attività professionale.
 Formazione e perfezionamento professionali
 
 1 L’UFAC è autorizzato a conferire ai propri istruttori di volo il compito di formare
@@ -110,7 +114,7 @@ Scioglimento del rapporto di servizio
 Se piloti la cui principale attività aeronautica consiste nell’effettuare voli di servizio
 giusta l’articolo 3 lettere a e b devono abbandonare il servizio di volo per motivi
 medico-aeronautici e non è possibile affidare loro un altro compito ragionevolmente
-esigibile, si applicano gli articoli 38 segg. dell’ordinanza del 24 agosto 19942 concernente la Cassa pensioni della Confederazione.
+esigibile, si applicano gli articoli 38 segg. dell’ordinanza del 24 agosto 19943 concernente la Cassa pensioni della Confederazione.
 Art. 7
 
 Indennità e assunzione dei costi
@@ -130,20 +134,11 @@ Materiale aeronautico
 
 zio. La responsabilità dell’esercente incombe all’UFAC; per taluni aeromobili, essa
 può essere conferita all’UIIA.
-2 L’UFAC e l’UIIA allestiscono un piano pluriennale affinché la flotta degli aero-
-
-mobili resti moderna e conforme alle necessità.
+2 L’UFAC e l’UIIA allestiscono un piano pluriennale affinché la flotta degli aeromobili resti moderna e conforme alle necessità.
 3 L’UFAC e l’UIIA possono locare presso terzi il materiale aeronautico di cui non
-
 dispongono al momento.
-Art. 9
 
-Regolamento relativo al servizio di volo
-
-L’UFAC e l’UIIA emanano un regolamento comune relativo al servizio di volo. Tale
-regolamento disciplina l’organizzazione del servizio, le operazioni di volo, l’impiego dei mezzi, le condizioni per prendere a bordo passeggeri, l’assegnazione di
-
-2
+3
 
 2
 
@@ -151,16 +146,22 @@ RS 172.222.1
 
 Ordinanza sul servizio di volo
 
+Art. 9
+
 172.217.2
 
+Regolamento relativo al servizio di volo
+
+L’UFAC e l’UIIA emanano un regolamento comune relativo al servizio di volo. Tale
+regolamento disciplina l’organizzazione del servizio, le operazioni di volo, l’impiego dei mezzi, le condizioni per prendere a bordo passeggeri, l’assegnazione di
 crediti destinati alla formazione e al perfezionamento, nonché i controlli del servizio
 di volo.
 Art. 10
 
 Diritto previgente: abrogazione
 
-Il decreto del Consiglio federale del 19 maggio 19713 sul servizio di volo presso il
-Dipartimento federale dell'ambiente, dei trasporti, dell'energia e delle comunicazioni4 è abrogato.
+Il decreto del Consiglio federale del 19 maggio 19714 sul servizio di volo presso il
+Dipartimento federale dei trasporti, delle comunicazioni e dell’energia è abrogato.
 Art. 11
 
 Modifica del diritto vigente
@@ -174,13 +175,11 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore retroattivamente il 1° ottobre 1999.
 
-3
 4
 5
 
 Non pubblicato nella RU.
-Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
-RS 510.24. La modificazione qui appresso è inserita nell'O menzionata.
+RS 510.24. La modificazione qui appresso è inserita nell’O menzionata.
 
 3
 
