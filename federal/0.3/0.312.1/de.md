@@ -4,8 +4,8 @@ sr: "0.312.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/586"
 title: "Römer Statut des Internationalen Strafgerichtshofs vom 17. Juli 1998"
 lang: "de"
-version: "2002-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/586/20020701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-586-20020701-de-pdf-a.pdf"
+version: "2004-06-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/586/20040607/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-586-20040607-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 22. Juni 20013
 Ratifikationsurkunde durch die Schweiz hinterlegt am 12. Oktober 2001
 In Kraft getreten für die Schweiz am 1. Juli 2002
 
-(Stand am 3. Dezember 2002)
+(Stand am 24. August 2004)
 
 Präambel
 Die Vertragsstaaten dieses Statuts –
@@ -32,7 +32,8 @@ Menschheit zutiefst erschüttern,
 in der Erkenntnis, dass solche schweren Verbrechen den Frieden, die Sicherheit und
 das Wohl der Welt bedrohen,
 bekräftigend, dass die schwersten Verbrechen, welche die internationale Gemeinschaft als Ganzes berühren, nicht unbestraft bleiben dürfen und dass ihre wirksame
-Verfolgung durch Massnahmen auf einzelstaatlicher Ebene und durch verstärkte internationale Zusammenarbeit gewährleistet werden muss,
+Verfolgung durch Massnahmen auf einzelstaatlicher Ebene und durch verstärkte
+internationale Zusammenarbeit gewährleistet werden muss,
 entschlossen, der Straflosigkeit der Täter ein Ende zu setzen und so zur Verhütung
 solcher Verbrechen beizutragen,
 daran erinnernd, dass es die Pflicht eines jeden Staates ist, seine Strafgerichtsbarkeit
@@ -48,13 +49,11 @@ Der Originaltext findet sich unter der gleichen Nummer in der französischen Aus
 dieser Sammlung.
 2
 Der Titel der abgestimmten deutschen Übersetzung dieses Vertrags lautet: «Römisches
-Statut des Internationalen Strafgerichtshofs». Es wurde Einvernehmen unter den
-Beteiligten erzielt, dass jede Seite in innerstaatlichen Dokumenten die Bezeichnung
-«Römer Statut des Internationalen Strafgerichtshofs» verwenden kann.
+Statut des Internationalen Strafgerichtshofs». Es wurde Einvernehmen unter den Beteiligten erzielt, dass jede Seite in innerstaatlichen Dokumenten die Bezeichnung «Römer Statut des Internationalen Strafgerichtshofs» verwenden kann.
 3
 Art. 1 Abs. 1 des BRB vom 22. Juni 2001 (AS 2002 3741)
 4
-SR 0.120; BBl 2001 1234
+SR 0.120
 
 1
 
@@ -77,8 +76,11 @@ Art. 1
 
 Der Gerichtshof
 
-Hiermit wird der Internationale Strafgerichtshof («Gerichtshof») errichtet. Der Gerichtshof ist eine ständige Einrichtung und ist befugt, seine Gerichtsbarkeit über Personen wegen der in diesem Statut genannten schwersten Verbrechen von internationalem Belang auszuüben; er ergänzt die innerstaatliche Strafgerichtsbarkeit. Die
-Zuständigkeit und die Arbeitsweise des Gerichtshofs werden durch dieses Statut geregelt.
+Hiermit wird der Internationale Strafgerichtshof («Gerichtshof») errichtet. Der
+Gerichtshof ist eine ständige Einrichtung und ist befugt, seine Gerichtsbarkeit über
+Personen wegen der in diesem Statut genannten schwersten Verbrechen von internationalem Belang auszuüben; er ergänzt die innerstaatliche Strafgerichtsbarkeit. Die
+Zuständigkeit und die Arbeitsweise des Gerichtshofs werden durch dieses Statut
+geregelt.
 Art. 2
 
 Verhältnis des Gerichtshofs zu den Vereinten Nationen
@@ -89,7 +91,9 @@ Art. 3
 Sitz des Gerichtshofs
 
 1. Sitz des Gerichtshofs ist Den Haag in den Niederlanden («Gaststaat»).
-2. Der Gerichtshof schliesst mit dem Gaststaat ein Sitzabkommen, das von der Versammlung der Vertragsstaaten zu genehmigen und danach vom Präsidenten des Gerichtshofs in dessen Namen zu schliessen ist.
+2. Der Gerichtshof schliesst mit dem Gaststaat ein Sitzabkommen, das von der
+Versammlung der Vertragsstaaten zu genehmigen und danach vom Präsidenten des
+Gerichtshofs in dessen Namen zu schliessen ist.
 3. Der Gerichtshof kann, wie in diesem Statut vorgesehen, an einem anderen Ort
 tagen, wenn er dies für wünschenswert hält.
 
@@ -106,7 +110,9 @@ Rechtsstellung und Befugnisse des Gerichtshofs
 1. Der Gerichtshof besitzt Völkerrechtspersönlichkeit. Er besitzt ausserdem die
 Rechts- und Geschäftsfähigkeit, die zur Wahrnehmung seiner Aufgaben und zur
 Verwirklichung seiner Ziele erforderlich ist.
-2. Der Gerichtshof kann seine Aufgaben und Befugnisse, wie in diesem Statut vorgesehen, im Hoheitsgebiet eines jeden Vertragsstaats und nach Massgabe einer besonderen Übereinkunft im Hoheitsgebiet eines jeden anderen Staates wahrnehmen.
+2. Der Gerichtshof kann seine Aufgaben und Befugnisse, wie in diesem Statut
+vorgesehen, im Hoheitsgebiet eines jeden Vertragsstaats und nach Massgabe einer
+besonderen Übereinkunft im Hoheitsgebiet eines jeden anderen Staates wahrnehmen.
 
 Teil 2: Gerichtsbarkeit, Zulässigkeit und anwendbares Recht
 Art. 5
@@ -132,21 +138,20 @@ d)
 das Verbrechen der Aggression.
 
 2. Der Gerichtshof übt die Gerichtsbarkeit über das Verbrechen der Aggression aus,
-sobald in Übereinstimmung mit den Artikeln 121 und 123 eine Bestimmung angenommen worden ist, die das Verbrechen definiert und die Bedingungen für die Ausübung der Gerichtsbarkeit im Hinblick auf dieses Verbrechen festlegt. Diese Bestimmung muss mit den einschlägigen Bestimmungen der Charta der Vereinten
-Nationen5 vereinbar sein.
+sobald in Übereinstimmung mit den Artikeln 121 und 123 eine Bestimmung angenommen worden ist, die das Verbrechen definiert und die Bedingungen für die
+Ausübung der Gerichtsbarkeit im Hinblick auf dieses Verbrechen festlegt. Diese
+Bestimmung muss mit den einschlägigen Bestimmungen der Charta der Vereinten
+Nationen vereinbar sein.
 Art. 6
 
 Völkermord
 
 Im Sinne dieses Statuts bedeutet «Völkermord» jede der folgenden Handlungen, die
 in der Absicht begangen wird, eine nationale, ethnische, rassische oder religiöse
-Gruppe als solche ganz oder teilweise zu vernichten6:
+Gruppe als solche ganz oder teilweise zu vernichten5:
 
 5
 6
-7
-8
-9
 
 a)
 
@@ -154,25 +159,21 @@ Tötung von Mitgliedern der Gruppe;
 
 b)
 
-Verursachung7 von schwerem körperlichem oder seelischem Schaden an
+Verursachung6 von schwerem körperlichem oder seelischem Schaden an
 Mitgliedern der Gruppe;
 
-c)
-
-vorsätzliche Auferlegung von Lebensbedingungen für die Gruppe, die geeignet sind, ihre körperliche Vernichtung8 ganz oder teilweise herbeizuführen;9
-
-SR 0.120; BBl 2001 1234
 Österreich (A): Zufügung
 A: Zufügung
-Deutschland (D), A: Zerstörung
-A: vorsätzliche Unterwerfung der Gruppe unter Lebensbedingungen mit dem Ziel,
-ihre körperliche Zerstörung ganz oder teilweise herbeizuführen
 
 3
 
 0.312.1
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
+
+c)
+
+vorsätzliche Auferlegung von Lebensbedingungen für die Gruppe, die geeignet sind, ihre körperliche Vernichtung7 ganz oder teilweise herbeizuführen;8
 
 d)
 
@@ -223,8 +224,7 @@ Schwangerschaft, Zwangssterilisation oder jede andere Form sexueller Gewalt von 
 h)
 
 Verfolgung einer identifizierbaren Gruppe oder Gemeinschaft aus politischen, rassischen, nationalen, ethnischen, kulturellen oder religiösen Gründen, Gründen des Geschlechts im Sinne des Absatzes 3 oder aus anderen
-nach dem Völkerrecht universell als unzulässig anerkannten Gründen im
-Zusammenhang mit einer in diesem Absatz genannten Handlung oder einem
+nach dem Völkerrecht universell als unzulässig anerkannten Gründen im Zusammenhang mit einer in diesem Absatz genannten Handlung oder einem
 der Gerichtsbarkeit des Gerichtshofs unterliegenden Verbrechen;
 
 i)
@@ -242,12 +242,12 @@ Leiden oder eine schwere Beeinträchtigung der körperlichen Unversehrtheit
 oder der geistigen oder körperlichen Gesundheit verursacht werden.
 
 2. Im Sinne des Absatzes 1
+a)
 
-10
+7
+8
 
 4
-
-a)
 
 bedeutet «Angriff gegen die Zivilbevölkerung» eine Verhaltensweise, die
 mit der mehrfachen Begehung der in Absatz 1 genannten Handlungen gegen
@@ -255,22 +255,22 @@ eine Zivilbevölkerung verbunden ist, in Ausführung oder zur Unterstützung
 der Politik eines Staates oder einer Organisation, die einen solchen Angriff
 zum Ziel hat;
 
-b)
-
-umfasst «Ausrottung» die vorsätzliche Auferlegung von Lebensbedingungen10 – unter anderem das Vorenthalten des Zugangs zu Nahrungsmitteln
-
-A: die vorsätzliche Unterwerfung unter Lebensbedingungen
+Deutschland (D), A: Zerstörung
+A: vorsätzliche Unterwerfung der Gruppe unter Lebensbedingungen mit dem Ziel,
+ihre körperliche Zerstörung ganz oder teilweise herbeizuführen
 
 Römer Statut des Internationalen Strafgerichtshofs
 
 0.312.1
 
-und Medikamenten –, die geeignet sind11, die Vernichtung eines Teiles der
-Bevölkerung herbeizuführen;
+b)
+
+umfasst «Ausrottung» die vorsätzliche Auferlegung von Lebensbedingungen9 – unter anderem das Vorenthalten des Zugangs zu Nahrungsmitteln und
+Medikamenten –, die geeignet sind10, die Vernichtung eines Teiles der Bevölkerung herbeizuführen;
+
 c)
 
-bedeutet «Versklavung» die Ausübung aller oder einzelner mit einem Eigentumsrecht an einer Person verbundenen Befugnisse und umfasst die
-Ausübung dieser Befugnisse im Rahmen des Handels mit Menschen, insbesondere mit Frauen und Kindern;
+bedeutet «Versklavung» die Ausübung aller oder einzelner mit einem Eigentumsrecht an einer Person verbundenen Befugnisse und umfasst die Ausübung dieser Befugnisse im Rahmen des Handels mit Menschen, insbesondere mit Frauen und Kindern;
 
 d)
 
@@ -315,15 +315,15 @@ Zeit dem Schutz des Gesetzes zu entziehen.
 
 3. Im Sinne dieses Statuts bezieht sich der Ausdruck «Geschlecht» auf beide Geschlechter, das männliche und das weibliche, im gesellschaftlichen Zusammenhang.
 Er hat keine andere als die vorgenannte Bedeutung.
+9
+10
 
-11
-
+A: die vorsätzliche Unterwerfung unter Lebensbedingungen
 A: mit dem Ziel
 
 5
 
 0.312.1
-
 Art. 8
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
@@ -334,31 +334,29 @@ Kriegsverbrechen
 solcher Verbrechen in grossem Umfang verübt werden.
 2. Im Sinne dieses Statuts bedeutet «Kriegsverbrechen»
 
+11
 12
 13
-14
-15
 
 6
 
 a)
 
-schwere Verletzungen der Genfer Abkommen vom 12. August 194912, nämlich jede der folgenden Handlungen gegen die nach dem jeweiligen Genfer
+schwere Verletzungen der Genfer Abkommen vom 12. August 194911, nämlich jede der folgenden Handlungen gegen die nach dem jeweiligen Genfer
 Abkommen geschützten Personen oder Güter:
 i)
 vorsätzliche Tötung;
 ii) Folter oder unmenschliche Behandlung einschliesslich biologischer
 Versuche;
 iii) vorsätzliche Verursachung grosser Leiden oder schwere Beeinträchtigung der körperlichen Unversehrtheit oder der Gesundheit;
-iv) Zerstörung und Aneignung von Gut13 in grossem Ausmass, die durch
+iv) Zerstörung und Aneignung von Gut12 in grossem Ausmass, die durch
 militärische Erfordernisse nicht gerechtfertigt sind und rechtswidrig
 und willkürlich vorgenommen werden;
 v)
 Nötigung eines Kriegsgefangenen oder einer anderen geschützten Person zur Dienstleistung in den Streitkräften einer feindlichen Macht;
 vi) vorsätzlicher Entzug des Rechts eines Kriegsgefangenen oder einer
 anderen geschützten Person auf ein unparteiisches ordentliches Gerichtsverfahren;
-vii) rechtswidrige Vertreibung oder Überführung14 oder rechtswidrige
-Gefangenhaltung;
+vii) rechtswidrige Vertreibung oder Überführung13 oder rechtswidrige Gefangenhaltung;
 viii) Geiselnahme;
 
 b)
@@ -371,74 +369,54 @@ teilnehmen;
 ii) vorsätzliche Angriffe auf zivile Objekte, das heisst auf Objekte, die
 nicht militärische Ziele sind;
 iii) vorsätzliche Angriffe auf Personal, Einrichtungen, Material, Einheiten
-oder Fahrzeuge, die an einer humanitären Hilfsmission oder friedenserhaltenden Mission in Übereinstimmung mit der Charta der Vereinten Nationen15 beteiligt sind, solange sie Anspruch auf den Schutz
+oder Fahrzeuge, die an einer humanitären Hilfsmission oder friedenserhaltenden Mission in Übereinstimmung mit der Charta der Vereinten Nationen beteiligt sind, solange sie Anspruch auf den Schutz
 haben, der Zivilpersonen oder zivilen Objekten nach dem internationalen Recht des bewaffneten Konflikts gewährt wird;
+iv) vorsätzliches Führen eines Angriffs in der Kenntnis, dass dieser auch
+Verluste an Menschenleben, die Verwundung von Zivilpersonen, die
 
 SR 0.518.12; 0.518.23; 0.518.42; 0.518.51
 D, A: Eigentum
 A: Verschleppung oder Versetzung
-SR 0.120; BBl 2001 1234
 
 Römer Statut des Internationalen Strafgerichtshofs
 
-iv)
-
-v)
-
-vi)
-
-vii)
-
-viii)
-
-ix)
-
-x)
-
-xi)
-xii)
-xiii)
-xiv)
-
-xv)
-
-16
-
 0.312.1
 
-vorsätzliches Führen eines Angriffs in der Kenntnis, dass dieser auch
-Verluste an Menschenleben, die Verwundung von Zivilpersonen, die
 Beschädigung ziviler Objekte oder weit reichende, langfristige und
 schwere Schäden an der natürlichen Umwelt verursachen wird, die
 eindeutig in keinem Verhältnis zu dem insgesamt erwarteten konkreten und unmittelbaren militärischen Vorteil stehen;
+v)
 der Angriff auf unverteidigte Städte, Dörfer, Wohnstätten oder Gebäude, die nicht militärische Ziele sind, oder deren Beschiessung, gleichviel mit welchen Mitteln;
-die Tötung oder Verwundung eines die Waffen streckenden oder
+vi) die Tötung oder Verwundung eines die Waffen streckenden oder
 wehrlosen Kombattanten, der sich auf Gnade oder Ungnade ergeben
 hat;
-der Missbrauch der Parlamentärflagge, der Flagge oder der militärischen Abzeichen oder der Uniform des Feindes oder der Vereinten
+vii) der Missbrauch der Parlamentärflagge, der Flagge oder der militärischen Abzeichen oder der Uniform des Feindes oder der Vereinten
 Nationen sowie der Schutzzeichen der Genfer Abkommen, wodurch
 Tod oder schwere Verletzungen verursacht werden;
-die unmittelbare oder mittelbare Überführung durch die Besatzungsmacht eines Teiles ihrer eigenen Zivilbevölkerung in das von ihr besetzte Gebiet oder die Vertreibung oder Überführung der Gesamtheit
+viii) die unmittelbare oder mittelbare Überführung durch die Besatzungsmacht eines Teiles ihrer eigenen Zivilbevölkerung in das von ihr besetzte Gebiet oder die Vertreibung oder Überführung der Gesamtheit
 oder eines Teiles der Bevölkerung des besetzten Gebiets innerhalb
 desselben oder aus diesem Gebiet;
-vorsätzliche Angriffe auf Gebäude, die dem Gottesdienst, der Erziehung, der Kunst, der Wissenschaft oder der Wohltätigkeit gewidmet
+ix) vorsätzliche Angriffe auf Gebäude, die dem Gottesdienst, der Erziehung, der Kunst, der Wissenschaft oder der Wohltätigkeit gewidmet
 sind, auf geschichtliche Denkmäler, Krankenhäuser und Sammelplätze
 für Kranke und Verwundete, sofern es nicht militärische Ziele sind;
+x)
 die körperliche Verstümmelung von Personen, die sich in der Gewalt
 einer gegnerischen Partei befinden, oder die Vornahme medizinischer
 oder wissenschaftlicher Versuche jeder Art an diesen Personen, die
 nicht durch deren ärztliche, zahnärztliche oder Krankenhausbehandlung gerechtfertigt sind oder in ihrem Interesse durchgeführt werden
 und die zu ihrem Tod führen oder ihre Gesundheit ernsthaft gefährden;
-die meuchlerische Tötung oder Verwundung von Angehörigen des
+xi) die meuchlerische Tötung oder Verwundung von Angehörigen des
 feindlichen Volkes oder Heeres;
-die Erklärung, dass kein Pardon gegeben wird;
-die Zerstörung oder Beschlagnahme feindlichen Guts16, sofern diese
+xii) die Erklärung, dass kein Pardon gegeben wird;
+xiii) die Zerstörung oder Beschlagnahme feindlichen Guts14, sofern diese
 nicht durch die Erfordernisse des Krieges zwingend geboten ist;
-die Erklärung, dass Rechte und Forderungen von Angehörigen der
-Gegenpartei aufgehoben, zeitweilig ausgesetzt oder vor Gericht nicht
+xiv) die Erklärung, dass Rechte und Forderungen von Angehörigen der Gegenpartei aufgehoben, zeitweilig ausgesetzt oder vor Gericht nicht
 einklagbar sind;
-der Zwang gegen Angehörige der Gegenpartei, an den Kriegshandlungen gegen ihr eigenes Land teilzunehmen, selbst wenn sie bereits vor
+xv) der Zwang gegen Angehörige der Gegenpartei, an den Kriegshandlungen gegen ihr eigenes Land teilzunehmen, selbst wenn sie bereits vor
 Ausbruch des Krieges im Dienst des Kriegführenden standen;
+xvi) die Plünderung einer Stadt oder Ansiedlung, selbst wenn sie im Sturm
+genommen wurde;
+14
 
 D, A: Eigentums
 
@@ -448,8 +426,6 @@ D, A: Eigentums
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
-xvi) die Plünderung einer Stadt oder Ansiedlung, selbst wenn sie im Sturm
-genommen wurde;
 xvii) die Verwendung von Gift oder vergifteten Waffen;
 xviii) die Verwendung erstickender, giftiger oder gleichartiger Gase sowie
 aller ähnlichen Flüssigkeiten, Stoffe oder Vorrichtungen;
@@ -481,12 +457,13 @@ c)
 im Fall eines bewaffneten Konflikts, der keinen internationalen Charakter
 hat, schwere Verstösse gegen den gemeinsamen Artikel 3 der vier Genfer
 Abkommen vom 12. August 1949, nämlich die Verübung jeder der folgenden Handlungen gegen Personen, die nicht unmittelbar an den Feindseligkeiten teilnehmen, einschliesslich der Angehörigen der Streitkräfte, welche
+die Waffen gestreckt haben, und der Personen, die durch Krankheit, Ver-
 
 Römer Statut des Internationalen Strafgerichtshofs
 
 0.312.1
 
-die Waffen gestreckt haben, und der Personen, die durch Krankheit, Verwundung, Gefangennahme oder eine andere Ursache ausser Gefecht befindlich sind:
+wundung, Gefangennahme oder eine andere Ursache ausser Gefecht befindlich sind:
 i)
 Angriffe auf Leib und Leben, insbesondere vorsätzliche Tötung jeder
 Art, Verstümmelung, grausame Behandlung und Folter;
@@ -513,8 +490,8 @@ vorsätzliche Angriffe auf Gebäude, Material, Sanitätseinheiten, Sanitätstran
 Völkerrecht mit den Schutzzeichen der Genfer Abkommen versehen
 sind;
 iii) vorsätzliche Angriffe auf Personal, Einrichtungen, Material, Einheiten
-oder Fahrzeuge, die an einer humanitären Hilfsmission oder friedenserhaltenden Mission in Übereinstimmung mit der Charta der Vereinten Nationen beteiligt sind, solange sie Anspruch auf den Schutz haben, der Zivilpersonen oder zivilen Objekten nach dem
-internationalen Recht des bewaffneten Konflikts gewährt wird;
+oder Fahrzeuge, die an einer humanitären Hilfsmission oder friedenserhaltenden Mission in Übereinstimmung mit der Charta der Vereinten Nationen beteiligt sind, solange sie Anspruch auf den Schutz haben, der Zivilpersonen oder zivilen Objekten nach dem internationalen
+Recht des bewaffneten Konflikts gewährt wird;
 iv) vorsätzliche Angriffe auf Gebäude, die dem Gottesdienst, der Erziehung, der Kunst, der Wissenschaft oder der Wohltätigkeit gewidmet
 sind, auf geschichtliche Denkmäler, Krankenhäuser und Sammelplätze
 für Kranke und Verwundete, sofern es nicht militärische Ziele sind;
@@ -545,14 +522,12 @@ einer anderen Konfliktpartei befinden, oder die Vornahme medizinischer oder wiss
 die nicht durch deren ärztliche, zahnärztliche oder Krankenhausbehandlung gerechtfertigt sind oder in ihrem Interesse durchgeführt
 werden und die zu ihrem Tod führen oder ihre Gesundheit ernsthaft
 gefährden;
-xii) die Zerstörung oder Beschlagnahme gegnerischen Guts17, sofern diese
+xii) die Zerstörung oder Beschlagnahme gegnerischen Guts15, sofern diese
 nicht durch die Erfordernisse des Konflikts zwingend geboten ist;
 f)
 
 Absatz 2 Buchstabe e findet Anwendung auf bewaffnete Konflikte, die keinen internationalen Charakter haben, und somit nicht auf Fälle innerer Unruhen und Spannungen wie Tumulte, vereinzelt auftretende Gewalttaten oder
-andere ähnliche Handlungen. Er findet Anwendung auf bewaffnete Konflikte, die im Hoheitsgebiet eines Staates stattfinden, wenn zwischen den
-staatlichen Behörden und organisierten bewaffneten Gruppen oder zwischen
-solchen Gruppen ein lang anhaltender bewaffneter Konflikt besteht.
+andere ähnliche Handlungen. Er findet Anwendung auf bewaffnete Konflikte, die im Hoheitsgebiet eines Staates stattfinden, wenn zwischen den staatlichen Behörden und organisierten bewaffneten Gruppen oder zwischen solchen Gruppen ein lang anhaltender bewaffneter Konflikt besteht.
 
 3. Absatz 2 Buchstaben c und e berührt nicht die Verantwortung einer Regierung,
 die öffentliche Ordnung im Staat aufrechtzuerhalten oder wiederherzustellen oder
@@ -561,8 +536,8 @@ Art. 9
 
 «Verbrechenselemente»
 
-1. Die «Verbrechenselemente» helfen dem Gerichtshof bei der Auslegung und Anwendung der Artikel 6, 7 und 8. Sie werden von den Mitgliedern der Versammlung
-der Vertragsstaaten mit Zweidrittelmehrheit angenommen.
+1. Die «Verbrechenselemente» helfen dem Gerichtshof bei der Auslegung und
+Anwendung der Artikel 6, 7 und 8. Sie werden von den Mitgliedern der Versammlung der Vertragsstaaten mit Zweidrittelmehrheit angenommen.
 2. Änderungen der «Verbrechenselemente» können vorgeschlagen werden von
 a)
 
@@ -577,7 +552,7 @@ c)
 dem Ankläger.
 
 Diese Änderungen werden von den Mitgliedern der Versammlung der Vertragsstaaten mit Zweidrittelmehrheit angenommen.
-17
+15
 
 10
 
@@ -607,7 +582,9 @@ Art. 12
 Voraussetzungen für die Ausübung der Gerichtsbarkeit
 
 1. Ein Staat, der Vertragspartei dieses Statuts wird, erkennt damit die Gerichtsbarkeit des Gerichtshofs für die in Artikel 5 bezeichneten Verbrechen an.
-2. Im Fall des Artikels 13 Buchstabe a oder c kann der Gerichtshof seine Gerichtsbarkeit ausüben, wenn einer oder mehrere der folgenden Staaten Vertragspartei dieses Statuts sind oder in Übereinstimmung mit Absatz 3 die Gerichtsbarkeit des Gerichtshofs anerkannt haben:
+2. Im Fall des Artikels 13 Buchstabe a oder c kann der Gerichtshof seine Gerichtsbarkeit ausüben, wenn einer oder mehrere der folgenden Staaten Vertragspartei
+dieses Statuts sind oder in Übereinstimmung mit Absatz 3 die Gerichtsbarkeit des
+Gerichtshofs anerkannt haben:
 a)
 
 der Staat, in dessen Hoheitsgebiet das fragliche Verhalten stattgefunden hat,
@@ -642,12 +619,13 @@ b)
 
 eine Situation, in der es den Anschein hat, dass eines oder mehrere dieser
 Verbrechen begangen wurden, vom Sicherheitsrat, der nach Kapitel VII der
-Charta der Vereinten Nationen18 tätig wird, dem Ankläger unterbreitet wird,
+Charta der Vereinten Nationen tätig wird, dem Ankläger unterbreitet wird,
 oder
 
 c)
 
-der Ankläger nach Artikel 15 Ermittlungen in Bezug auf eines dieser Verbrechen eingeleitet hat.
+der Ankläger nach Artikel 15 Ermittlungen in Bezug auf eines dieser
+Verbrechen eingeleitet hat.
 
 Art. 14
 
@@ -655,7 +633,8 @@ Unterbreitung einer Situation durch einen Vertragsstaat
 
 1. Ein Vertragsstaat kann eine Situation, in der es den Anschein hat, dass ein oder
 mehrere der Gerichtsbarkeit des Gerichtshofs unterliegende Verbrechen begangen
-wurden, dem Ankläger unterbreiten und diesen ersuchen, die Situation zu untersuchen, um festzustellen, ob eine oder mehrere bestimmte Personen angeklagt werden sollen, diese Verbrechen begangen zu haben.
+wurden, dem Ankläger unterbreiten und diesen ersuchen, die Situation zu untersuchen, um festzustellen, ob eine oder mehrere bestimmte Personen angeklagt
+werden sollen, diese Verbrechen begangen zu haben.
 2. Soweit möglich, sind in der Unterbreitung die massgeblichen Umstände anzugeben und diejenigen Unterlagen zur Begründung beizufügen, über die der unterbreitende Staat verfügt.
 Art. 15
 
@@ -676,22 +655,17 @@ seiner Begründung der Auffassung, dass eine hinreichende Grundlage für die Auf
 Gerichtshofs zu fallen scheint, so erteilt sie die Genehmigung zur Einleitung der
 Ermittlungen, unbeschadet späterer Entscheidungen des Gerichtshofs betreffend die
 Gerichtsbarkeit für eine Sache und ihre Zulässigkeit.
-5. Verweigert die Vorverfahrenskammer die Genehmigung zur Aufnahme von Ermittlungen, so schliesst dies einen auf neue Tatsachen oder Beweismittel gestützten
-späteren Antrag des Anklägers in Bezug auf dieselbe Situation nicht aus.
-
-18
-
+5. Verweigert die Vorverfahrenskammer die Genehmigung zur Aufnahme von
+Ermittlungen, so schliesst dies einen auf neue Tatsachen oder Beweismittel gestützten späteren Antrag des Anklägers in Bezug auf dieselbe Situation nicht aus.
+6. Gelangt der Ankläger nach der in den Absätzen 1 und 2 genannten Vorprüfung
+zu dem Schluss, dass die zur Verfügung gestellten Informationen keine hinreichende
+Grundlage für Ermittlungen darstellen, so teilt er dies den Informanten mit. Dies
 12
-
-SR 0.120; BBl 2001 1234
 
 Römer Statut des Internationalen Strafgerichtshofs
 
 0.312.1
 
-6. Gelangt der Ankläger nach der in den Absätzen 1 und 2 genannten Vorprüfung
-zu dem Schluss, dass die zur Verfügung gestellten Informationen keine hinreichende
-Grundlage für Ermittlungen darstellen, so teilt er dies den Informanten mit. Dies
 schliesst nicht aus, dass der Ankläger im Licht neuer Tatsachen oder Beweismittel
 weitere Informationen prüft, die ihm in Bezug auf dieselbe Situation zur Verfügung
 gestellt werden.
@@ -699,8 +673,9 @@ Art. 16
 
 Aufschub der Ermittlungen oder der Strafverfolgung
 
-Richtet der Sicherheitsrat in einer nach Kapitel VII der Charta der Vereinten Nationen19 angenommenen Resolution ein entsprechendes Ersuchen an den Gerichtshof,
-so dürfen für einen Zeitraum von 12 Monaten keine Ermittlungen und keine Strafverfolgung auf Grund dieses Statuts eingeleitet oder fortgeführt werden; das Ersuchen kann vom Sicherheitsrat unter denselben Bedingungen erneuert werden.
+Richtet der Sicherheitsrat in einer nach Kapitel VII der Charta der Vereinten Nationen angenommenen Resolution ein entsprechendes Ersuchen an den Gerichtshof, so
+dürfen für einen Zeitraum von 12 Monaten keine Ermittlungen und keine Strafverfolgung auf Grund dieses Statuts eingeleitet oder fortgeführt werden; das Ersuchen
+kann vom Sicherheitsrat unter denselben Bedingungen erneuert werden.
 Art. 17
 
 Fragen der Zulässigkeit
@@ -715,10 +690,9 @@ nicht willens oder nicht in der Lage, die Ermittlungen oder die Strafverfolgung 
 b)
 
 in der Sache von einem Staat, der Gerichtsbarkeit darüber hat, Ermittlungen
-durchgeführt worden sind und der Staat entschieden hat, die betreffende
-Person nicht strafrechtlich zu verfolgen, es sei denn, die Entscheidung war
-das Ergebnis des mangelnden Willens oder des Unvermögens des Staates,
-eine Strafverfolgung ernsthaft durchzuführen;
+durchgeführt worden sind und der Staat entschieden hat, die betreffende Person nicht strafrechtlich zu verfolgen, es sei denn, die Entscheidung war das
+Ergebnis des mangelnden Willens oder des Unvermögens des Staates, eine
+Strafverfolgung ernsthaft durchzuführen;
 
 c)
 
@@ -728,23 +702,14 @@ d)
 
 die Sache nicht schwer wiegend genug ist, um weitere Massnahmen des Gerichtshofs zu rechtfertigen.
 
-2. Zur Feststellung des mangelnden Willens in einem bestimmten Fall prüft der Gerichtshof unter Berücksichtigung der völkerrechtlich anerkannten Grundsätze eines
-ordnungsgemässen Verfahrens, ob gegebenenfalls eine oder mehrere der folgenden
-Voraussetzungen vorliegen:
+2. Zur Feststellung des mangelnden Willens in einem bestimmten Fall prüft der
+Gerichtshof unter Berücksichtigung der völkerrechtlich anerkannten Grundsätze
+eines ordnungsgemässen Verfahrens, ob gegebenenfalls eine oder mehrere der
+folgenden Voraussetzungen vorliegen:
 a)
-
-19
 
 Das Verfahren wurde oder wird geführt oder die staatliche Entscheidung
 wurde getroffen, um die betreffende Person vor strafrechtlicher Verantwortlichkeit für die in Artikel 5 bezeichneten, der Gerichtsbarkeit des Gerichtshofs unterliegenden Verbrechen zu schützen;
-
-SR 0.120; BBl 2001 1234
-
-13
-
-0.312.1
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
 
 b)
 
@@ -758,6 +723,12 @@ das Verfahren war oder ist nicht unabhängig oder unparteiisch und wurde
 oder wird in einer Weise geführt, die unter den gegebenen Umständen mit
 der Absicht unvereinbar ist, die betreffende Person vor Gericht zu stellen.
 
+13
+
+0.312.1
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
+
 3. Zur Feststellung des Unvermögens in einem bestimmten Fall prüft der Gerichtshof, ob der Staat wegen des völligen oder weit gehenden Zusammenbruchs oder der
 mangelnden Verfügbarkeit seines innerstaatlichen Justizsystems nicht in der Lage
 ist, des Beschuldigten habhaft zu werden oder die erforderlichen Beweismittel und
@@ -769,27 +740,31 @@ Vorläufige Entscheidungen betreffend die Zulässigkeit
 
 1. Wurde eine Situation nach Artikel 13 Buchstabe a dem Gerichtshof unterbreitet
 und hat der Ankläger festgestellt, dass eine hinreichende Grundlage für die Einleitung von Ermittlungen bestünde, oder leitet der Ankläger Ermittlungen nach Artikel 13 Buchstabe c und Artikel 15 ein, so benachrichtigt der Ankläger förmlich alle
-Vertragsstaaten und diejenigen Staaten, die unter Berücksichtigung der zur Verfügung stehenden Informationen im Regelfall die Gerichtsbarkeit über die betreffenden Verbrechen ausüben würden. Der Ankläger kann diese Staaten vertraulich benachrichtigen und, sofern er dies für notwendig hält, um Personen zu schützen, die
+Vertragsstaaten und diejenigen Staaten, die unter Berücksichtigung der zur Verfügung stehenden Informationen im Regelfall die Gerichtsbarkeit über die betreffenden Verbrechen ausüben würden. Der Ankläger kann diese Staaten vertraulich
+benachrichtigen und, sofern er dies für notwendig hält, um Personen zu schützen, die
 Vernichtung von Beweismitteln oder die Flucht von Personen zu verhindern, den
 Umfang der den Staaten zur Verfügung gestellten Informationen begrenzen.
 2. Binnen eines Monats nach Eingang dieser förmlichen Benachrichtigung kann ein
 Staat den Gerichtshof davon in Kenntnis setzen, dass er gegen seine Staatsangehörigen oder andere Personen unter seiner Hoheitsgewalt in Bezug auf Straftaten ermittelt oder ermittelt hat, die möglicherweise den Tatbestand der in Artikel 5 bezeichneten Verbrechen erfüllen und die mit den Informationen in Zusammenhang stehen,
-welche in der an die Staaten gerichteten Benachrichtigung enthalten sind. Auf Ersuchen des betreffenden Staates stellt der Ankläger die Ermittlungen gegen diese Personen zu Gunsten der Ermittlungen des Staates zurück, es sei denn, die Vorverfahrenskammer beschliesst auf Antrag des Anklägers, diesen zu den Ermittlungen zu
+welche in der an die Staaten gerichteten Benachrichtigung enthalten sind. Auf Ersuchen des betreffenden Staates stellt der Ankläger die Ermittlungen gegen diese
+Personen zu Gunsten der Ermittlungen des Staates zurück, es sei denn, die Vorverfahrenskammer beschliesst auf Antrag des Anklägers, diesen zu den Ermittlungen zu
 ermächtigen.
-3. Die Zurückstellung der Ermittlungen durch den Ankläger zu Gunsten der Ermittlungen eines Staates kann vom Ankläger sechs Monate nach dem Zeitpunkt der Zurückstellung oder jederzeit überprüft werden, wenn sich auf Grund des mangelnden
-Willens oder des Unvermögens des betreffenden Staates zur ernsthaften Durchführung von Ermittlungen die Sachlage wesentlich geändert hat.
+3. Die Zurückstellung der Ermittlungen durch den Ankläger zu Gunsten der Ermittlungen eines Staates kann vom Ankläger sechs Monate nach dem Zeitpunkt der
+Zurückstellung oder jederzeit überprüft werden, wenn sich auf Grund des mangelnden Willens oder des Unvermögens des betreffenden Staates zur ernsthaften Durchführung von Ermittlungen die Sachlage wesentlich geändert hat.
 4. Der betreffende Staat oder der Ankläger kann nach Artikel 82 gegen eine Entscheidung der Vorverfahrenskammer bei der Berufungskammer Beschwerde einlegen. Die Beschwerde kann beschleunigt behandelt werden.
-5. Hat der Ankläger nach Absatz 2 Ermittlungen zurückgestellt, so kann er den betreffenden Staat ersuchen, ihn regelmässig über den Fortgang seiner Ermittlungen
-
+5. Hat der Ankläger nach Absatz 2 Ermittlungen zurückgestellt, so kann er den
+betreffenden Staat ersuchen, ihn regelmässig über den Fortgang seiner Ermittlungen
+und jede anschliessende Strafverfolgung zu unterrichten. Die Vertragsstaaten kommen einem solchen Ersuchen ohne unangemessene Verzögerung nach.
+6. Bis zu einer Entscheidung der Vorverfahrenskammer oder jederzeit, nachdem der
+Ankläger nach diesem Artikel Ermittlungen zurückgestellt hat, kann er ausnahmsweise die Vorverfahrenskammer um die Ermächtigung zu notwendigen Ermittlungsmassnahmen zum Zweck der Sicherung von Beweismitteln ersuchen, wenn
+eine einmalige Gelegenheit zur Beschaffung wichtiger Beweismittel oder eine
 14
 
 Römer Statut des Internationalen Strafgerichtshofs
 
 0.312.1
 
-und jede anschliessende Strafverfolgung zu unterrichten. Die Vertragsstaaten kommen einem solchen Ersuchen ohne unangemessene Verzögerung nach.
-6. Bis zu einer Entscheidung der Vorverfahrenskammer oder jederzeit, nachdem der
-Ankläger nach diesem Artikel Ermittlungen zurückgestellt hat, kann er ausnahmsweise die Vorverfahrenskammer um die Ermächtigung zu notwendigen Ermittlungsmassnahmen zum Zweck der Sicherung von Beweismitteln ersuchen, wenn eine einmalige Gelegenheit zur Beschaffung wichtiger Beweismittel oder eine erhebliche Gefahr besteht, dass diese Beweismittel später nicht verfügbar sein werden.
+erhebliche Gefahr besteht, dass diese Beweismittel später nicht verfügbar sein werden.
 7. Ein Staat, der eine Entscheidung der Vorverfahrenskammer nach diesem Artikel
 angefochten hat, kann die Zulässigkeit einer Sache nach Artikel 19 auf Grund zusätzlicher wesentlicher Tatsachen oder einer wesentlichen Änderung der Sachlage
 anfechten.
@@ -799,13 +774,14 @@ Anfechtung der Gerichtsbarkeit des Gerichtshofs
 oder der Zulässigkeit einer Sache
 
 1. Der Gerichtshof vergewissert sich, dass er in jeder bei ihm anhängig gemachten
-Sache Gerichtsbarkeit hat. Der Gerichtshof kann aus eigener Initiative über die Zulässigkeit einer Sache nach Artikel 17 entscheiden.
+Sache Gerichtsbarkeit hat. Der Gerichtshof kann aus eigener Initiative über die
+Zulässigkeit einer Sache nach Artikel 17 entscheiden.
 2. Sowohl die Zulässigkeit einer Sache aus den in Artikel 17 genannten Gründen als
 auch die Gerichtsbarkeit des Gerichtshofs können angefochten werden von
 a)
 
 einem Angeklagten oder einer Person, gegen die ein Haftbefehl oder eine
-Vorladung20 nach Artikel 58 ergangen ist,
+Vorladung16 nach Artikel 58 ergangen ist,
 
 b)
 
@@ -823,12 +799,17 @@ die Zulässigkeit können beim Gerichtshof auch diejenigen, welche ihm die Situa
 nach Artikel 13 unterbreitet haben, sowie die Opfer Stellungnahmen abgeben.
 4. Die Zulässigkeit einer Sache oder die Gerichtsbarkeit des Gerichtshofs kann von
 jeder in Absatz 2 bezeichneten Person oder jedem dort bezeichneten Staat nur einmal angefochten werden. Die Anfechtung erfolgt vor oder bei Eröffnung des Hauptverfahrens. Unter aussergewöhnlichen Umständen kann der Gerichtshof gestatten,
-eine Anfechtung mehr als einmal oder erst nach Eröffnung des Hauptverfahrens vorzubringen. Anfechtungen der Zulässigkeit einer Sache, die bei oder, sofern der Gerichtshof dies gestattet, nach Eröffnung des Hauptverfahrens vorgebracht werden,
+eine Anfechtung mehr als einmal oder erst nach Eröffnung des Hauptverfahrens
+vorzubringen. Anfechtungen der Zulässigkeit einer Sache, die bei oder, sofern der
+Gerichtshof dies gestattet, nach Eröffnung des Hauptverfahrens vorgebracht werden,
 können nur auf Artikel 17 Absatz 1 Buchstabe c gestützt werden.
 5. Ein in Absatz 2 Buchstaben b und c bezeichneter Staat bringt eine Anfechtung
 bei frühestmöglicher Gelegenheit vor.
+6. Vor Bestätigung der Anklage werden Anfechtungen der Zulässigkeit einer Sache
+oder Anfechtungen der Gerichtsbarkeit des Gerichtshofs an die Vorverfahrenskammer verwiesen. Nach Bestätigung der Anklage werden sie an die Hauptverfahrenskammer verwiesen. Gegen Entscheidungen über die Gerichtsbarkeit oder die Zulässigkeit kann nach Artikel 82 bei der Berufungskammer Beschwerde eingelegt
+werden.
 
-20
+16
 
 D, A: Ladung
 
@@ -838,9 +819,6 @@ D, A: Ladung
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
-6. Vor Bestätigung der Anklage werden Anfechtungen der Zulässigkeit einer Sache
-oder Anfechtungen der Gerichtsbarkeit des Gerichtshofs an die Vorverfahrenskammer verwiesen. Nach Bestätigung der Anklage werden sie an die Hauptverfahrenskammer verwiesen. Gegen Entscheidungen über die Gerichtsbarkeit oder die Zulässigkeit kann nach Artikel 82 bei der Berufungskammer Beschwerde eingelegt
-werden.
 7. Bringt ein in Absatz 2 Buchstabe b oder c bezeichneter Staat eine Anfechtung
 vor, so setzt der Ankläger die Ermittlungen so lange aus, bis der Gerichtshof eine
 Entscheidung nach Artikel 17 getroffen hat.
@@ -869,38 +847,39 @@ des Gerichtshofs.
 so kann der Ankläger eine Überprüfung der Entscheidung beantragen, wenn seiner
 vollen Überzeugung nach infolge neuer Tatsachen die Grundlage entfällt, derentwegen die Sache zuvor nach Artikel 17 für unzulässig befunden worden war.
 11. Stellt der Ankläger unter Berücksichtigung der in Artikel 17 genannten Angelegenheiten Ermittlungen zurück, so kann er den betreffenden Staat ersuchen, ihm
-Informationen über das Verfahren zur Verfügung zu stellen. Auf Ersuchen des betreffenden Staates sind diese Informationen vertraulich. Beschliesst der Ankläger
+Informationen über das Verfahren zur Verfügung zu stellen. Auf Ersuchen des
+betreffenden Staates sind diese Informationen vertraulich. Beschliesst der Ankläger
 danach die Fortführung der Ermittlungen, so benachrichtigt er den Staat, zu dessen
 Gunsten das Verfahren zurückgestellt wurde.
 Art. 20
 
 Ne bis in idem
 
-1. Sofern in diesem Statut nichts anderes bestimmt ist, darf niemand wegen eines Verhaltens vor den Gerichtshof gestellt werden, das den Tatbestand der Verbrechen erfüllt,
-derentwegen er bereits vom Gerichtshof verurteilt oder freigesprochen wurde.
+1. Sofern in diesem Statut nichts anderes bestimmt ist, darf niemand wegen eines
+Verhaltens vor den Gerichtshof gestellt werden, das den Tatbestand der Verbrechen
+erfüllt, derentwegen er bereits vom Gerichtshof verurteilt oder freigesprochen wurde.
 2. Niemand darf wegen eines in Artikel 5 bezeichneten Verbrechens, dessentwegen
-er vom Gerichtshof bereits verurteilt oder freigesprochen wurde, vor ein anderes Gericht gestellt werden.
+er vom Gerichtshof bereits verurteilt oder freigesprochen wurde, vor ein anderes
+Gericht gestellt werden.
 3. Niemand, der wegen eines auch nach Artikel 6, 7 oder 8 verbotenen Verhaltens
 vor ein anderes Gericht gestellt wurde, darf vom Gerichtshof für dasselbe Verhalten
 belangt werden, es sei denn, das Verfahren vor dem anderen Gericht
-16
-
-Römer Statut des Internationalen Strafgerichtshofs
-
-0.312.1
-
 a)
+
+16
 
 diente dem Zweck, ihn vor strafrechtlicher Verantwortlichkeit für der Gerichtsbarkeit des Gerichtshofs unterliegende Verbrechen zu schützen, oder
 
-b)
+Römer Statut des Internationalen Strafgerichtshofs
 
-war in sonstiger Hinsicht nicht unabhängig oder unparteiisch entsprechend
-den völkerrechtlich anerkannten Grundsätzen eines ordnungsgemässen
-Verfahrens und wurde in einer Weise geführt, die unter den gegebenen Umständen mit der Absicht, die betreffende Person vor Gericht zu stellen, unvereinbar war.
+b)
 
 Art. 21
 
+0.312.1
+
+war in sonstiger Hinsicht nicht unabhängig oder unparteiisch entsprechend
+den völkerrechtlich anerkannten Grundsätzen eines ordnungsgemässen Verfahrens und wurde in einer Weise geführt, die unter den gegebenen Umständen mit der Absicht, die betreffende Person vor Gericht zu stellen, unvereinbar war.
 Anwendbares Recht
 
 1. Der Gerichtshof wendet Folgendes an:
@@ -938,15 +917,14 @@ Gerichtshofs unterliegenden Verbrechens erfüllt.
 2. Die Begriffsbestimmung eines Verbrechens ist eng auszulegen und darf nicht
 durch Analogie erweitert werden. Im Zweifelsfall ist die Begriffsbestimmung zu
 Gunsten der Person auszulegen, gegen die sich die Ermittlungen, die Strafverfolgung oder das Urteil richten.
+3. Dieser Artikel bedeutet nicht, dass ein Verhalten nicht unabhängig von diesem
+Statut als nach dem Völkerrecht strafbar beurteilt werden kann.
 17
 
 0.312.1
+Art. 23
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
-
-3. Dieser Artikel bedeutet nicht, dass ein Verhalten nicht unabhängig von diesem
-Statut als nach dem Völkerrecht strafbar beurteilt werden kann.
-Art. 23
 
 Nulla poena sine lege
 
@@ -964,9 +942,11 @@ Art. 25
 
 Individuelle strafrechtliche Verantwortlichkeit
 
-1. Der Gerichtshof hat auf Grund dieses Statuts Gerichtsbarkeit über natürliche Personen.
+1. Der Gerichtshof hat auf Grund dieses Statuts Gerichtsbarkeit über natürliche
+Personen.
 2. Wer ein der Gerichtsbarkeit des Gerichtshofs unterliegendes Verbrechen begeht,
-ist dafür in Übereinstimmung mit diesem Statut individuell verantwortlich und strafbar.
+ist dafür in Übereinstimmung mit diesem Statut individuell verantwortlich und
+strafbar.
 3. In Übereinstimmung mit diesem Statut ist für ein der Gerichtsbarkeit des Gerichtshofs unterliegendes Verbrechen strafrechtlich verantwortlich und strafbar, wer
 
 18
@@ -992,26 +972,26 @@ Personen beiträgt. Ein derartiger Beitrag muss vorsätzlich sein und entweder
 i) mit dem Ziel geleistet werden, die kriminelle Tätigkeit oder die strafbare Absicht der Gruppe zu fördern, soweit sich diese auf die Begehung
 eines der Gerichtsbarkeit des Gerichtshofs unterliegenden Verbrechens
 beziehen, oder
-ii) in Kenntnis des Vorsatzes der Gruppe, das Verbrechen zu begehen,
-geleistet werden;
+ii) in Kenntnis des Vorsatzes der Gruppe, das Verbrechen zu begehen, geleistet werden;
 
 e)
 
 in Bezug auf das Verbrechen des Völkermords andere unmittelbar und öffentlich zur Begehung von Völkermord aufstachelt;
 
-Römer Statut des Internationalen Strafgerichtshofs
-
 f)
+
+versucht, ein solches Verbrechen zu begehen, indem er eine Handlung vornimmt, die einen wesentlichen Schritt zum Beginn seiner Ausführung darstellt, wobei es jedoch auf Grund von Umständen, die vom Willen des Täters
+
+Römer Statut des Internationalen Strafgerichtshofs
 
 0.312.1
 
-versucht, ein solches Verbrechen zu begehen, indem er eine Handlung vornimmt, die einen wesentlichen Schritt zum Beginn seiner Ausführung darstellt, wobei es jedoch auf Grund von Umständen, die vom Willen des Täters
 unabhängig sind, nicht zur Tatausführung kommt. Wer jedoch die weitere
 Ausführung des Verbrechens aufgibt oder dessen Vollendung auf andere
 Weise verhindert, ist auf Grund dieses Statuts für den Versuch des Verbrechens nicht strafbar, wenn er das strafbare Ziel vollständig und freiwillig
 aufgegeben hat.
-
-4. Die Bestimmungen dieses Statuts betreffend die individuelle strafrechtliche Verantwortlichkeit berühren nicht die Verantwortung der Staaten nach dem Völkerrecht.
+4. Die Bestimmungen dieses Statuts betreffend die individuelle strafrechtliche
+Verantwortlichkeit berühren nicht die Verantwortung der Staaten nach dem Völkerrecht.
 Art. 26
 
 Ausschluss der Gerichtsbarkeit über Personen unter 18 Jahren
@@ -1023,10 +1003,12 @@ Art. 27
 Unerheblichkeit der amtlichen Eigenschaft
 
 1. Dieses Statut gilt gleichermassen für alle Personen, ohne jeden Unterschied nach
-amtlicher Eigenschaft. Insbesondere enthebt die amtliche Eigenschaft als Staatsoder Regierungschef, als Mitglied einer Regierung oder eines Parlaments, als gewählter Vertreter oder als Amtsträger einer Regierung eine Person nicht der strafrechtlichen Verantwortlichkeit nach diesem Statut und stellt für sich genommen keinen Strafmilderungsgrund dar.
+amtlicher Eigenschaft. Insbesondere enthebt die amtliche Eigenschaft als Staatsoder Regierungschef, als Mitglied einer Regierung oder eines Parlaments, als gewählter Vertreter oder als Amtsträger einer Regierung eine Person nicht der strafrechtlichen Verantwortlichkeit nach diesem Statut und stellt für sich genommen
+keinen Strafmilderungsgrund dar.
 2. Immunitäten oder besondere Verfahrensregeln, die nach innerstaatlichem Recht
 oder nach dem Völkerrecht mit der amtlichen Eigenschaft einer Person verbunden
-sind, hindern den Gerichtshof nicht an der Ausübung seiner Gerichtsbarkeit über eine solche Person.
+sind, hindern den Gerichtshof nicht an der Ausübung seiner Gerichtsbarkeit über
+eine solche Person.
 Art. 28
 
 Verantwortlichkeit militärischer Befehlshaber
@@ -1042,28 +1024,25 @@ wurden, eine ordnungsgemässe Kontrolle über diese Truppen auszuüben,
 wenn
 i) der betreffende militärische Befehlshaber oder die betreffende Person
 wusste oder auf Grund der zu der Zeit gegebenen Umstände hätte wissen müssen, dass die Truppen diese Verbrechen begingen oder zu begehen im Begriff waren, und
-19
+ii) der betreffende militärische Befehlshaber oder die betreffende Person
+nicht alle in seiner oder ihrer Macht stehenden erforderlichen und an19
 
 0.312.1
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
-ii)
-
+gemessenen Massnahmen ergriff, um ihre Begehung zu verhindern oder
+zu unterbinden oder die Angelegenheit den zuständigen Behörden zur
+Untersuchung und Strafverfolgung vorzulegen.
 b)
 
 Art. 29
 
-der betreffende militärische Befehlshaber oder die betreffende Person
-nicht alle in seiner oder ihrer Macht stehenden erforderlichen und angemessenen Massnahmen ergriff, um ihre Begehung zu verhindern oder
-zu unterbinden oder die Angelegenheit den zuständigen Behörden zur
-Untersuchung und Strafverfolgung vorzulegen.
-
 In Bezug auf unter Buchstabe a nicht beschriebene Vorgesetzten- und Untergebenenverhältnisse ist ein Vorgesetzter strafrechtlich verantwortlich für
-der Gerichtsbarkeit des Gerichtshofs unterliegende Verbrechen, die von
-Untergebenen unter seiner tatsächlichen Führungsgewalt und Kontrolle als
-Folge seines Versäumnisses begangen wurden, eine ordnungsgemässe Kontrolle über diese Untergebenen auszuüben, wenn
-i) der Vorgesetzte entweder wusste, dass die Untergebenen solche Verbrechen begingen oder zu begehen im Begriff waren, oder eindeutig
+der Gerichtsbarkeit des Gerichtshofs unterliegende Verbrechen, die von Untergebenen unter seiner tatsächlichen Führungsgewalt und Kontrolle als Folge seines Versäumnisses begangen wurden, eine ordnungsgemässe Kontrolle
+über diese Untergebenen auszuüben, wenn
+i) der Vorgesetzte entweder wusste, dass die Untergebenen solche
+Verbrechen begingen oder zu begehen im Begriff waren, oder eindeutig
 darauf hinweisende Informationen bewusst ausser Acht liess;
 ii) die Verbrechen Tätigkeiten betrafen, die unter die tatsächliche Verantwortung und Kontrolle des Vorgesetzten fielen, und
 iii) der Vorgesetzte nicht alle in seiner Macht stehenden erforderlichen und
@@ -1079,7 +1058,8 @@ Subjektive Tatbestandsmerkmale
 
 1. Sofern nichts anderes bestimmt ist, ist eine Person für ein der Gerichtsbarkeit des
 Gerichtshofs unterliegendes Verbrechen nur dann strafrechtlich verantwortlich und
-strafbar, wenn die objektiven Tatbestandsmerkmale vorsätzlich und wissentlich verwirklicht werden.
+strafbar, wenn die objektiven Tatbestandsmerkmale vorsätzlich und wissentlich
+verwirklicht werden.
 2. «Vorsatz» im Sinne dieses Artikels liegt vor, wenn die betreffende Person
 a)
 
@@ -1100,17 +1080,16 @@ Gründe für den Ausschluss der strafrechtlichen Verantwortlichkeit
 1. Neben anderen in diesem Statut vorgesehenen Gründen für den Ausschluss der
 strafrechtlichen Verantwortlichkeit ist strafrechtlich nicht verantwortlich, wer zur
 Zeit des fraglichen Verhaltens
+a)
 
 20
+
+wegen einer seelischen Krankheit oder Störung unfähig ist, die Rechtswidrigkeit oder Art seines Verhaltens zu erkennen oder dieses so zu steuern,
+dass es den gesetzlichen Anforderungen entspricht;
 
 Römer Statut des Internationalen Strafgerichtshofs
 
 0.312.1
-
-a)
-
-wegen einer seelischen Krankheit oder Störung unfähig ist, die Rechtswidrigkeit oder Art seines Verhaltens zu erkennen oder dieses so zu steuern,
-dass es den gesetzlichen Anforderungen entspricht;
 
 b)
 
@@ -1121,31 +1100,36 @@ c)
 
 in angemessener Weise handelt, um sich oder einen anderen oder, im Fall
 von Kriegsverbrechen, für sich oder einen anderen lebensnotwendiges oder
-für die Ausführung eines militärischen Einsatzes unverzichtbares Gut21 vor
+für die Ausführung eines militärischen Einsatzes unverzichtbares Gut17 vor
 einer unmittelbar drohenden und rechtswidrigen Anwendung von Gewalt in
-einer Weise zu verteidigen, die in einem angemessenen Verhältnis zum
-Umfang der ihm, dem anderen oder dem geschützten Gut22 drohenden Gefahr steht. Die Teilnahme an einem von Truppen durchgeführten Verteidigungseinsatz stellt für sich genommen keinen Grund für den Ausschluss der
-strafrechtlichen Verantwortlichkeit nach diesem Buchstaben dar;
+einer Weise zu verteidigen, die in einem angemessenen Verhältnis zum Umfang der ihm, dem anderen oder dem geschützten Gut18 drohenden Gefahr
+steht. Die Teilnahme an einem von Truppen durchgeführten Verteidigungseinsatz stellt für sich genommen keinen Grund für den Ausschluss der strafrechtlichen Verantwortlichkeit nach diesem Buchstaben dar;
 
 d)
 
 wegen einer ihm selbst oder einem anderen unmittelbar drohenden Gefahr
 für das Leben oder einer dauernden oder unmittelbar drohenden Gefahr
-schweren körperlichen Schadens zu einem Verhalten genötigt ist, das angeblich den Tatbestand eines der Gerichtsbarkeit des Gerichtshofs unterliegenden Verbrechens erfüllt, und in notwendiger und angemessener Weise
-handelt, um diese Gefahr abzuwenden, sofern er nicht grösseren Schaden
-zuzufügen beabsichtigt als den, den er abzuwenden trachtet. Eine solche
-Gefahr kann entweder
+schweren körperlichen Schadens zu einem Verhalten genötigt ist, das angeblich den Tatbestand eines der Gerichtsbarkeit des Gerichtshofs unterliegenden Verbrechens erfüllt, und in notwendiger und angemessener Weise handelt, um diese Gefahr abzuwenden, sofern er nicht grösseren Schaden
+zuzufügen beabsichtigt als den, den er abzuwenden trachtet. Eine solche Gefahr kann entweder
 i) von anderen Personen ausgehen oder
 ii) durch andere Umstände bedingt sein, die von ihm nicht zu vertreten
 sind.
 
 2. Der Gerichtshof entscheidet über die Anwendbarkeit der in diesem Statut vorgesehenen Gründe für den Ausschluss der strafrechtlichen Verantwortlichkeit auf die
 anhängige Sache.
-3. Bei der Verhandlung kann der Gerichtshof einen anderen als die in Absatz 1 genannten Gründe für den Ausschluss der strafrechtlichen Verantwortlichkeit in Betracht ziehen, sofern dieser aus dem anwendbaren Recht nach Artikel 21 abgeleitet
-ist. Das entsprechende Verfahren ist in der Verfahrens- und Beweisordnung festzulegen.
+3. Bei der Verhandlung kann der Gerichtshof einen anderen als die in Absatz 1
+genannten Gründe für den Ausschluss der strafrechtlichen Verantwortlichkeit in
+Betracht ziehen, sofern dieser aus dem anwendbaren Recht nach Artikel 21 abgeleitet ist. Das entsprechende Verfahren ist in der Verfahrens- und Beweisordnung
+festzulegen.
+Art. 32
 
-21
-22
+Tat- oder Rechtsirrtum
+
+1. Ein Tatirrtum ist nur dann ein Grund für den Ausschluss der strafrechtlichen
+Verantwortlichkeit, wenn er die für den Verbrechenstatbestand erforderlichen subjektiven Tatbestandsmerkmale aufhebt.
+
+17
+18
 
 D: Eigentum
 D: Eigentum
@@ -1154,14 +1138,8 @@ D: Eigentum
 
 0.312.1
 
-Art. 32
-
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
-Tat- oder Rechtsirrtum
-
-1. Ein Tatirrtum ist nur dann ein Grund für den Ausschluss der strafrechtlichen
-Verantwortlichkeit, wenn er die für den Verbrechenstatbestand erforderlichen subjektiven Tatbestandsmerkmale aufhebt.
 2. Ein Rechtsirrtum im Hinblick auf die Frage, ob ein bestimmtes Verhalten den
 Tatbestand eines der Gerichtsbarkeit des Gerichtshofs unterliegenden Verbrechens
 erfüllt, ist kein Grund für den Ausschluss der strafrechtlichen Verantwortlichkeit.
@@ -1173,10 +1151,13 @@ Art. 33
 
 Anordnungen Vorgesetzter und gesetzliche Vorschriften
 
-1. Die Tatsache, dass ein der Gerichtsbarkeit des Gerichtshofs unterliegendes Verbrechen auf Anordnung einer Regierung oder eines militärischen oder zivilen Vorgesetzten begangen wurde, enthebt den Täter nicht der strafrechtlichen Verantwortlichkeit, es sei denn
+1. Die Tatsache, dass ein der Gerichtsbarkeit des Gerichtshofs unterliegendes
+Verbrechen auf Anordnung einer Regierung oder eines militärischen oder zivilen
+Vorgesetzten begangen wurde, enthebt den Täter nicht der strafrechtlichen Verantwortlichkeit, es sei denn
 a)
 
-der Täter war gesetzlich verpflichtet, den Anordnungen der betreffenden Regierung oder des betreffenden Vorgesetzten Folge zu leisten,
+der Täter war gesetzlich verpflichtet, den Anordnungen der betreffenden
+Regierung oder des betreffenden Vorgesetzten Folge zu leisten,
 
 b)
 
@@ -1215,9 +1196,14 @@ Art. 35
 
 Richteramt
 
-1. Alle Richter werden als hauptamtliche Mitglieder des Gerichtshofs gewählt und stehen als solche mit Beginn ihrer Amtszeit zur Ausübung ihres Amtes zur Verfügung.
+1. Alle Richter werden als hauptamtliche Mitglieder des Gerichtshofs gewählt und
+stehen als solche mit Beginn ihrer Amtszeit zur Ausübung ihres Amtes zur Verfügung.
 2. Die Richter, die das Präsidium bilden, üben ihr Amt hauptamtlich aus, sobald sie
 gewählt worden sind.
+3. Das Präsidium kann von Zeit zu Zeit auf der Grundlage des Arbeitsanfalls des
+Gerichtshofs und nach Rücksprache mit seinen Mitgliedern entscheiden, inwieweit
+die übrigen Richter ihr Amt hauptamtlich auszuüben haben. Eine solche Regelung
+erfolgt unbeschadet des Artikels 40.
 
 22
 
@@ -1225,10 +1211,6 @@ Römer Statut des Internationalen Strafgerichtshofs
 
 0.312.1
 
-3. Das Präsidium kann von Zeit zu Zeit auf der Grundlage des Arbeitsanfalls des
-Gerichtshofs und nach Rücksprache mit seinen Mitgliedern entscheiden, inwieweit
-die übrigen Richter ihr Amt hauptamtlich auszuüben haben. Eine solche Regelung
-erfolgt unbeschadet des Artikels 40.
 4. Die finanziellen Regelungen für Richter, die ihr Amt nicht hauptamtlich auszuüben brauchen, werden nach Artikel 49 getroffen.
 Art. 36
 
@@ -1260,8 +1242,7 @@ steht es dem Präsidium jederzeit danach frei, wenn der Arbeitsanfall
 des Gerichtshofs dies rechtfertigt, eine Verringerung der Anzahl der
 Richter vorzuschlagen; diese darf jedoch die in Absatz 1 festgelegte
 Anzahl nicht unterschreiten. Der Vorschlag wird nach dem unter den
-Buchstaben a und b festgelegten Verfahren behandelt. Wird der Vorschlag angenommen, so wird die Anzahl der Richter mit dem Auslaufen
-der Amtszeiten der amtierenden Richter so lange schrittweise verringert, bis die notwendige Anzahl erreicht ist.
+Buchstaben a und b festgelegten Verfahren behandelt. Wird der Vorschlag angenommen, so wird die Anzahl der Richter mit dem Auslaufen der Amtszeiten der amtierenden Richter so lange schrittweise verringert, bis die notwendige Anzahl erreicht ist.
 
 3. a)
 
@@ -1277,13 +1258,14 @@ Strafverfahrensrechts sowie über die notwendige einschlägige Erfahrung als Ric
 Strafverfahren oder
 ii) über nachweisliche Fachkenntnisse in einschlägigen Bereichen des
 Völkerrechts, wie etwa des humanitären Völkerrechts und der Menschenrechte, sowie über weitreichende Erfahrung in einem Rechtsberuf,
+der für die richterliche Arbeit des Gerichtshofs von Bedeutung ist, verfügen.
+
 23
 
 0.312.1
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
-der für die richterliche Arbeit des Gerichtshofs von Bedeutung ist, verfügen.
 c)
 
 Jeder Kandidat für die Wahl zum Gerichtshof muss über ausgezeichnete
@@ -1308,8 +1290,10 @@ jedoch Staatsangehöriger eines Vertragsstaats sein muss.
 
 c)
 
-Die Versammlung der Vertragsstaaten kann beschliessen, gegebenenfalls einen Beratenden Ausschuss für Benennungen einzusetzen. In diesem Fall bestimmt die Versammlung der Vertragsstaaten die Zusammensetzung und das
-Mandat des Ausschusses.
+Die Versammlung der Vertragsstaaten kann beschliessen, gegebenenfalls
+einen Beratenden Ausschuss für Benennungen einzusetzen. In diesem Fall
+bestimmt die Versammlung der Vertragsstaaten die Zusammensetzung und
+das Mandat des Ausschusses.
 
 5. Für die Zwecke der Wahl werden zwei Kandidatenlisten aufgestellt:
 –
@@ -1322,10 +1306,11 @@ Ziffer i genannten Voraussetzungen, und
 Liste B enthält die Namen der Kandidaten mit den in Absatz 3 Buchstabe b
 Ziffer ii genannten Voraussetzungen.
 
-Kandidaten, die über hinreichende Voraussetzungen für beide Listen verfügen, können wählen, auf welche Liste sie gesetzt werden möchten. Bei der ersten Wahl zum
-Gerichtshof werden mindestens neun Richter aus der Liste A und mindestens fünf
-Richter aus der Liste B gewählt. Darauf folgende Wahlen sind so zu gestalten, dass
-das zahlenmässige Verhältnis der Richter im Gerichtshof, welche die Voraussetzungen für die jeweilige Liste erfüllen, gewahrt bleibt.
+Kandidaten, die über hinreichende Voraussetzungen für beide Listen verfügen,
+können wählen, auf welche Liste sie gesetzt werden möchten. Bei der ersten Wahl
+zum Gerichtshof werden mindestens neun Richter aus der Liste A und mindestens
+fünf Richter aus der Liste B gewählt. Darauf folgende Wahlen sind so zu gestalten,
+dass das zahlenmässige Verhältnis der Richter im Gerichtshof, welche die Voraussetzungen für die jeweilige Liste erfüllen, gewahrt bleibt.
 6. a)
 
 Die Richter werden in geheimer Abstimmung auf einer zu diesem Zweck
@@ -1338,15 +1323,16 @@ b)
 Wird im ersten Wahlgang nicht die ausreichende Anzahl der Richter gewählt, so finden so lange weitere Wahlgänge nach dem Verfahren unter
 Buchstabe a statt, bis die verbleibenden Sitze besetzt sind.
 
+7. Nicht mehr als ein Richter darf Staatsangehöriger desselben Staates sein. Wer im
+Hinblick auf die Mitgliedschaft beim Gerichtshof als Staatsangehöriger mehr als
+eines Staates angesehen werden kann, gilt als Staatsangehöriger des Staates, in dem
+er gewöhnlich seine bürgerlichen und politischen Rechte ausübt.
 24
 
 Römer Statut des Internationalen Strafgerichtshofs
 
 0.312.1
 
-7. Nicht mehr als ein Richter darf Staatsangehöriger desselben Staates sein. Wer im
-Hinblick auf die Mitgliedschaft beim Gerichtshof als Staatsangehöriger mehr als eines Staates angesehen werden kann, gilt als Staatsangehöriger des Staates, in dem er
-gewöhnlich seine bürgerlichen und politischen Rechte ausübt.
 8. a)
 
 Bei der Auswahl der Richter berücksichtigen die Vertragsstaaten die Notwendigkeit, in der Mitgliedschaft des Gerichtshofs Folgendes zu gewährleisten:
@@ -1377,7 +1363,8 @@ Ein Richter, dessen Amtszeit nach Buchstabe b auf drei Jahre festgelegt
 wurde, kann für eine volle Amtszeit wieder gewählt werden.
 
 10. Ungeachtet des Absatzes 9 bleibt ein Richter, der nach Artikel 39 einer Hauptverfahrens- oder einer Berufungskammer zugeteilt wurde, so lange im Amt, bis alle
-Haupt- oder Rechtsmittelverfahren abgeschlossen sind, deren Verhandlung vor dieser Kammer bereits begonnen hat.
+Haupt- oder Rechtsmittelverfahren abgeschlossen sind, deren Verhandlung vor
+dieser Kammer bereits begonnen hat.
 Art. 37
 
 Frei gewordene Sitze
@@ -1393,7 +1380,13 @@ Präsidium
 
 1. Der Präsident sowie der Erste und der Zweite Vizepräsident werden von den
 Richtern mit absoluter Mehrheit gewählt. Sie üben ihr Amt für die Dauer von drei
-Jahren beziehungsweise bis zum Ende ihrer jeweiligen Amtszeit als Richter aus, sofern dieser Zeitpunkt früher liegt. Ihre einmalige Wiederwahl ist zulässig.
+Jahren beziehungsweise bis zum Ende ihrer jeweiligen Amtszeit als Richter aus,
+sofern dieser Zeitpunkt früher liegt. Ihre einmalige Wiederwahl ist zulässig.
+2. Der Erste Vizepräsident tritt an die Stelle des Präsidenten, wenn dieser verhindert
+ist oder ausgeschlossen wurde. Der Zweite Vizepräsident tritt an die Stelle des
+Präsidenten, wenn sowohl der Präsident als auch der Erste Vizepräsident verhindert
+sind oder ausgeschlossen wurden.
+3. Der Präsident sowie der Erste und der Zweite Vizepräsident bilden das Präsidium, dem Folgendes obliegt:
 
 25
 
@@ -1401,10 +1394,6 @@ Jahren beziehungsweise bis zum Ende ihrer jeweiligen Amtszeit als Richter aus, s
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
-2. Der Erste Vizepräsident tritt an die Stelle des Präsidenten, wenn dieser verhindert
-ist oder ausgeschlossen wurde. Der Zweite Vizepräsident tritt an die Stelle des Präsidenten, wenn sowohl der Präsident als auch der Erste Vizepräsident verhindert
-sind oder ausgeschlossen wurden.
-3. Der Präsident sowie der Erste und der Zweite Vizepräsident bilden das Präsidium, dem Folgendes obliegt:
 a)
 
 die ordnungsgemässe Verwaltung des Gerichtshofs mit Ausnahme der Anklagebehörde und
@@ -1420,9 +1409,12 @@ Art. 39
 
 Kammern
 
-1. Nach der Wahl der Richter bildet der Gerichtshof so bald wie möglich die in Artikel 34 Buchstabe b genannten Abteilungen. Die Berufungsabteilung setzt sich aus
-dem Präsidenten und vier weiteren Richtern, die Hauptverfahrensabteilung aus mindestens sechs Richtern und die Vorverfahrensabteilung aus mindestens sechs Richtern zusammen. Die Zuteilung der Richter zu den Abteilungen richtet sich nach der
-Art der von jeder Abteilung wahrzunehmenden Aufgaben sowie nach der Befähigung und der Erfahrung der in den Gerichtshof gewählten Richter, sodass in jeder
+1. Nach der Wahl der Richter bildet der Gerichtshof so bald wie möglich die in
+Artikel 34 Buchstabe b genannten Abteilungen. Die Berufungsabteilung setzt sich
+aus dem Präsidenten und vier weiteren Richtern, die Hauptverfahrensabteilung aus
+mindestens sechs Richtern und die Vorverfahrensabteilung aus mindestens sechs
+Richtern zusammen. Die Zuteilung der Richter zu den Abteilungen richtet sich nach
+der Art der von jeder Abteilung wahrzunehmenden Aufgaben sowie nach der Befähigung und der Erfahrung der in den Gerichtshof gewählten Richter, sodass in jeder
 Abteilung eine angemessene Mischung von Fachwissen auf dem Gebiet des Strafund des Strafverfahrensrechts sowie des Völkerrechts vorhanden ist. Die Hauptverfahrensabteilung und die Vorverfahrensabteilung sollen überwiegend aus Richtern
 mit Erfahrung auf dem Gebiet der Verhandlung von Strafsachen bestehen.
 2. a)
@@ -1434,17 +1426,6 @@ b)
 
 i)
 
-c)
-
-dieser Absatz schliesst die gleichzeitige Bildung von mehr als einer Hauptverfahrenskammer oder Vorverfahrenskammer nicht aus, wenn die wirksame
-Erledigung der beim Gerichtshof anfallenden Arbeit dies verlangt.
-
-3. a)
-
-Die der Hauptverfahrensabteilung und der Vorverfahrensabteilung zugeteilten Richter üben ihr Amt in diesen Abteilungen für die Dauer von drei Jahren aus und danach so lange, bis jede Sache abgeschlossen ist, deren Verhandlung in der betreffenden Abteilung bereits begonnen hat.
-
-26
-
 Die Berufungskammer setzt sich aus allen Richtern der Berufungsabteilung zusammen;
 ii) die Aufgaben der Hauptverfahrenskammer werden von drei Richtern
 der Hauptverfahrensabteilung wahrgenommen;
@@ -1452,11 +1433,15 @@ iii) die Aufgaben der Vorverfahrenskammer werden entweder von drei
 Richtern der Vorverfahrensabteilung oder in Übereinstimmung mit diesem Statut sowie mit der Verfahrens- und Beweisordnung von einem
 einzelnen Richter dieser Abteilung wahrgenommen;
 
-Römer Statut des Internationalen Strafgerichtshofs
+c)
+
+dieser Absatz schliesst die gleichzeitige Bildung von mehr als einer Hauptverfahrenskammer oder Vorverfahrenskammer nicht aus, wenn die wirksame Erledigung der beim Gerichtshof anfallenden Arbeit dies verlangt.
+
+3. a)
+
+Die der Hauptverfahrensabteilung und der Vorverfahrensabteilung zugeteilten Richter üben ihr Amt in diesen Abteilungen für die Dauer von drei Jahren aus und danach so lange, bis jede Sache abgeschlossen ist, deren Verhandlung in der betreffenden Abteilung bereits begonnen hat.
 
 b)
-
-0.312.1
 
 Die der Berufungsabteilung zugeteilten Richter üben ihr Amt in dieser Abteilung für die gesamte Dauer ihrer Amtszeit aus.
 
@@ -1465,6 +1450,12 @@ dieser Abteilung aus. Dieser Artikel schliesst jedoch die zeitweilige Zuteilung 
 Richtern der Hauptverfahrensabteilung zur Vorverfahrensabteilung oder umgekehrt
 nicht aus, wenn das Präsidium dies im Interesse der wirksamen Erledigung der beim
 Gerichtshof anfallenden Arbeit für erforderlich hält; allerdings darf ein Richter, der
+26
+
+Römer Statut des Internationalen Strafgerichtshofs
+
+0.312.1
+
 am Vorverfahren in einer Sache mitgewirkt hat, unter keinen Umständen der Hauptverfahrenskammer angehören, die in dieser Sache verhandelt.
 Art. 40
 
@@ -1480,7 +1471,8 @@ Art. 41
 Freistellung und Ausschluss von Richtern
 
 1. Das Präsidium kann einen Richter auf dessen Ersuchen in Übereinstimmung mit
-der Verfahrens- und Beweisordnung von der Wahrnehmung einer Aufgabe nach diesem Statut freistellen.
+der Verfahrens- und Beweisordnung von der Wahrnehmung einer Aufgabe nach
+diesem Statut freistellen.
 2. a)
 
 Ein Richter nimmt an einer Sache nicht teil, wenn aus irgendeinem Grund
@@ -1488,7 +1480,8 @@ berechtigte Zweifel an seiner Unparteilichkeit geltend gemacht werden
 könnten. Ein Richter wird unter anderem dann von einer Sache in Übereinstimmung mit diesem Absatz ausgeschlossen, wenn er zuvor in irgendeiner
 Eigenschaft an dieser beim Gerichtshof anhängigen Sache oder einer damit
 zusammenhängenden Strafsache auf einzelstaatlicher Ebene beteiligt war,
-welche die Person betraf, gegen die sich die Ermittlungen oder die Strafverfolgung richten. Ein Richter kann auch aus anderen in der Verfahrensund Beweisordnung vorgesehenen Gründen ausgeschlossen werden.
+welche die Person betraf, gegen die sich die Ermittlungen oder die Strafverfolgung richten. Ein Richter kann auch aus anderen in der Verfahrens- und
+Beweisordnung vorgesehenen Gründen ausgeschlossen werden.
 
 b)
 
@@ -1502,13 +1495,7 @@ Jede Frage betreffend den Ausschluss eines Richters wird von den Richtern
 mit absoluter Mehrheit entschieden. Der Richter, dessen Ausschluss beantragt wird, hat Anspruch darauf, zu der Angelegenheit Stellung zu nehmen,
 nimmt jedoch an der Entscheidung nicht teil.
 
-27
-
-0.312.1
-
 Art. 42
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
 
 Anklagebehörde
 
@@ -1516,34 +1503,39 @@ Anklagebehörde
 Gerichtsbarkeit des Gerichtshofs unterliegende Verbrechen entgegenzunehmen und
 zu prüfen sowie die Ermittlungen durchzuführen und vor dem Gerichtshof die Anklage zu vertreten. Ein Mitglied der Anklagebehörde darf Weisungen von einer
 Stelle ausserhalb des Gerichtshofs weder einholen noch befolgen.
+
+27
+
+0.312.1
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
+
 2. Der Ankläger ist Leiter der Anklagebehörde. Er besitzt die volle Dienstaufsicht
 über Führung und Verwaltung der Behörde einschliesslich ihres Personals, ihrer
 Einrichtungen und sonstigen Mittel. Dem Ankläger stehen ein oder mehrere Stellvertretende Ankläger zur Seite, die zur Ausführung aller Handlungen befugt sind,
 welche nach diesem Statut dem Ankläger obliegen. Der Ankläger und die Stellvertretenden Ankläger müssen unterschiedliche Staatsangehörigkeit besitzen. Sie üben
 ihr Amt hauptamtlich aus.
-3. Der Ankläger und die Stellvertretenden Ankläger müssen ein hohes sittliches Ansehen geniessen sowie ein Höchstmass an Sachverstand und umfangreiche praktische Erfahrung in der Strafverfolgung oder der Verhandlung von Strafsachen besitzen. Sie müssen über ausgezeichnete Kenntnisse mindestens einer der
-Arbeitssprachen des Gerichtshofs verfügen und diese fliessend sprechen.
+3. Der Ankläger und die Stellvertretenden Ankläger müssen ein hohes sittliches
+Ansehen geniessen sowie ein Höchstmass an Sachverstand und umfangreiche praktische Erfahrung in der Strafverfolgung oder der Verhandlung von Strafsachen besitzen. Sie müssen über ausgezeichnete Kenntnisse mindestens einer der Arbeitssprachen des Gerichtshofs verfügen und diese fliessend sprechen.
 4. Der Ankläger wird in geheimer Abstimmung von der absoluten Mehrheit der
 Mitglieder der Versammlung der Vertragsstaaten gewählt. Die Stellvertretenden
 Ankläger werden in derselben Weise aus einer vom Ankläger vorgelegten Kandidatenliste gewählt. Der Ankläger benennt drei Kandidaten für jede zu besetzende
-Stelle eines Stellvertretenden Anklägers. Sofern nicht zum Zeitpunkt ihrer Wahl eine kürzere Amtszeit beschlossen wird, werden der Ankläger und die Stellvertretenden Ankläger für die Dauer von neun Jahren gewählt; ihre Wiederwahl ist nicht zulässig.
+Stelle eines Stellvertretenden Anklägers. Sofern nicht zum Zeitpunkt ihrer Wahl eine
+kürzere Amtszeit beschlossen wird, werden der Ankläger und die Stellvertretenden
+Ankläger für die Dauer von neun Jahren gewählt; ihre Wiederwahl ist nicht zulässig.
 5. Weder der Ankläger noch die Stellvertretenden Ankläger dürfen eine Tätigkeit
 ausüben, die sich auf ihre Aufgaben bei der Strafverfolgung auswirken oder das
-Vertrauen in ihre Unabhängigkeit beeinträchtigen könnte. Sie dürfen sich keiner anderen Beschäftigung beruflicher Art widmen.
-6. Das Präsidium kann den Ankläger oder einen Stellvertretenden Ankläger auf dessen Ersuchen von einem Tätigwerden in einer bestimmten Sache freistellen.
+Vertrauen in ihre Unabhängigkeit beeinträchtigen könnte. Sie dürfen sich keiner
+anderen Beschäftigung beruflicher Art widmen.
+6. Das Präsidium kann den Ankläger oder einen Stellvertretenden Ankläger auf
+dessen Ersuchen von einem Tätigwerden in einer bestimmten Sache freistellen.
 7. Der Ankläger oder ein Stellvertretender Ankläger nimmt an einer Angelegenheit
 nicht teil, wenn aus irgendeinem Grund berechtigte Zweifel an seiner Unparteilichkeit geltend gemacht werden könnten. Er wird unter anderem dann von einer Sache
-in Übereinstimmung mit diesem Absatz ausgeschlossen, wenn er zuvor in irgendeiner Eigenschaft an dieser beim Gerichtshof anhängigen Sache oder einer damit zusammenhängenden Strafsache auf einzelstaatlicher Ebene beteiligt war, welche die
-Person betraf, gegen die sich die Ermittlungen oder die Strafverfolgung richten.
+in Übereinstimmung mit diesem Absatz ausgeschlossen, wenn er zuvor in irgendeiner Eigenschaft an dieser beim Gerichtshof anhängigen Sache oder einer damit
+zusammenhängenden Strafsache auf einzelstaatlicher Ebene beteiligt war, welche
+die Person betraf, gegen die sich die Ermittlungen oder die Strafverfolgung richten.
 8. Jede Frage betreffend den Ausschluss des Anklägers oder eines Stellvertretenden
 Anklägers wird von der Berufungskammer entschieden.
-
-28
-
-Römer Statut des Internationalen Strafgerichtshofs
-
-0.312.1
-
 a)
 
 Die Person, gegen die sich die Ermittlungen oder die Strafverfolgung richten, kann jederzeit den Ausschluss des Anklägers oder eines Stellvertretenden Anklägers aus den in diesem Artikel festgelegten Gründen beantragen.
@@ -1556,17 +1548,25 @@ darauf, zu der Angelegenheit Stellung zu nehmen.
 9. Der Ankläger ernennt Berater mit juristischen Fachkenntnissen auf bestimmten
 Gebieten, insbesondere, jedoch nicht ausschliesslich, auf dem Gebiet der sexuellen
 und geschlechtsspezifischen Gewalt sowie der Gewalt gegen Kinder.
+
+28
+
+Römer Statut des Internationalen Strafgerichtshofs
+
 Art. 43
+
+0.312.1
 
 Kanzlei
 
 1. Der Kanzlei obliegen die nicht mit der Rechtsprechung zusammenhängenden
-Aspekte der Verwaltung und der Betreuung des Gerichtshofs, unbeschadet der Aufgaben und Befugnisse des Anklägers nach Artikel 42.
+Aspekte der Verwaltung und der Betreuung des Gerichtshofs, unbeschadet der
+Aufgaben und Befugnisse des Anklägers nach Artikel 42.
 2. Der Kanzler ist Leiter der Kanzlei und höchster Verwaltungsbeamter des Gerichtshofs. Er nimmt seine Aufgaben unter der Aufsicht des Präsidenten des Gerichtshofs wahr.
 3. Der Kanzler und der Stellvertretende Kanzler müssen ein hohes sittliches Ansehen geniessen sowie ein Höchstmass an Sachverstand und ausgezeichnete Kenntnisse mindestens einer der Arbeitssprachen des Gerichtshofs besitzen und diese fliessend sprechen.
 4. Die Richter wählen den Kanzler in geheimer Abstimmung mit absoluter Mehrheit
-unter Berücksichtigung etwaiger Empfehlungen der Versammlung der Vertragsstaaten. Bei Bedarf wählen die Richter auf Empfehlung des Kanzlers in derselben
-Weise einen Stellvertretenden Kanzler.
+unter Berücksichtigung etwaiger Empfehlungen der Versammlung der Vertragsstaaten. Bei Bedarf wählen die Richter auf Empfehlung des Kanzlers in derselben Weise
+einen Stellvertretenden Kanzler.
 5. Der Kanzler wird für die Dauer von fünf Jahren gewählt; seine einmalige Wiederwahl ist zulässig; er übt sein Amt hauptamtlich aus. Der Stellvertretende Kanzler
 wird für die Dauer von fünf Jahren oder für eine von den Richtern mit absoluter
 Mehrheit beschlossene kürzere Zeit gewählt; er kann auch mit der Massgabe gewählt werden, dass er sein Amt nach Bedarf ausübt.
@@ -1582,20 +1582,19 @@ Personal
 
 1. Der Ankläger und der Kanzler ernennen für ihre jeweilige Behörde das notwendige fachlich befähigte Personal. Im Fall des Anklägers schliesst dies die Ernennung
 von Ermittlern ein.
-
+2. Bei der Einstellung des Personals stellen der Ankläger und der Kanzler ein
+Höchstmass an Leistungsfähigkeit, fachlichem Können und Ehrenhaftigkeit sicher
+und berücksichtigen sinngemäss die in Artikel 36 Absatz 8 enthaltenen Kriterien.
+3. Der Kanzler schlägt mit Zustimmung des Präsidiums und des Anklägers ein
+Personalstatut vor, das die Bedingungen für die Ernennung, Besoldung und Entlassung des Personals des Gerichtshofs enthält. Das Personalstatut wird von der Versammlung der Vertragsstaaten genehmigt.
+4. In Ausnahmefällen kann der Gerichtshof die Fachkenntnisse von Personal heranziehen, das ihm von Vertragsstaaten, von zwischenstaatlichen oder nichtstaatlichen
+Organisationen unentgeltlich zur Verfügung gestellt wird, um ein Organ des Gerichtshofs bei seiner Arbeit zu unterstützen. Der Ankläger kann ein solches Angebot
 29
 
 0.312.1
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
-2. Bei der Einstellung des Personals stellen der Ankläger und der Kanzler ein
-Höchstmass an Leistungsfähigkeit, fachlichem Können und Ehrenhaftigkeit sicher
-und berücksichtigen sinngemäss die in Artikel 36 Absatz 8 enthaltenen Kriterien.
-3. Der Kanzler schlägt mit Zustimmung des Präsidiums und des Anklägers ein Personalstatut vor, das die Bedingungen für die Ernennung, Besoldung und Entlassung
-des Personals des Gerichtshofs enthält. Das Personalstatut wird von der Versammlung der Vertragsstaaten genehmigt.
-4. In Ausnahmefällen kann der Gerichtshof die Fachkenntnisse von Personal heranziehen, das ihm von Vertragsstaaten, von zwischenstaatlichen oder nichtstaatlichen
-Organisationen unentgeltlich zur Verfügung gestellt wird, um ein Organ des Gerichtshofs bei seiner Arbeit zu unterstützen. Der Ankläger kann ein solches Angebot
 im Namen der Anklagebehörde annehmen. Dieses Personal wird in Übereinstimmung mit Richtlinien beschäftigt, die von der Versammlung der Vertragsstaaten
 aufzustellen sind.
 Art. 45
@@ -1640,19 +1639,19 @@ Vertragsstaaten auf Empfehlung des Anklägers.
 
 3. Die Amtsenthebung des Kanzlers oder des Stellvertretenden Kanzlers wird von
 den Richtern mit absoluter Mehrheit beschlossen.
-
-30
-
-Römer Statut des Internationalen Strafgerichtshofs
-
-0.312.1
-
 4. Ein Richter, Ankläger, Stellvertretender Ankläger, Kanzler oder Stellvertretender
 Kanzler, dessen Verhalten oder Fähigkeit zur Wahrnehmung der ihm nach diesem
 Statut obliegenden dienstlichen Aufgaben nach diesem Artikel in Frage gestellt
 wird, erhält uneingeschränkt Gelegenheit, in Übereinstimmung mit der Verfahrensund Beweisordnung Beweismittel vorzulegen und entgegenzunehmen und Stellungnahmen abzugeben. An der Erörterung der Angelegenheit darf er im Übrigen nicht
 teilnehmen.
+
+30
+
+Römer Statut des Internationalen Strafgerichtshofs
+
 Art. 47
+
+0.312.1
 
 Disziplinarmassnahmen
 
@@ -1663,12 +1662,14 @@ Art. 48
 Vorrechte und Immunitäten
 
 1. Der Gerichtshof geniesst im Hoheitsgebiet jedes Vertragsstaats die für die Erfüllung seiner Ziele notwendigen Vorrechte und Immunitäten.
-2. Die Richter, der Ankläger, die Stellvertretenden Ankläger und der Kanzler geniessen bei der Wahrnehmung der Geschäfte des Gerichtshofs oder in Bezug auf diese
-die gleichen Vorrechte und Immunitäten wie Chefs diplomatischer Missionen; nach
-Ablauf ihrer Amtszeit wird ihnen weiterhin Immunität von der Gerichtsbarkeit in
-Bezug auf ihre in amtlicher Eigenschaft vorgenommenen Handlungen, einschliesslich ihrer mündlichen oder schriftlichen Äusserungen, gewährt.
+2. Die Richter, der Ankläger, die Stellvertretenden Ankläger und der Kanzler geniessen bei der Wahrnehmung der Geschäfte des Gerichtshofs oder in Bezug auf
+diese die gleichen Vorrechte und Immunitäten wie Chefs diplomatischer Missionen;
+nach Ablauf ihrer Amtszeit wird ihnen weiterhin Immunität von der Gerichtsbarkeit
+in Bezug auf ihre in amtlicher Eigenschaft vorgenommenen Handlungen, einschliesslich ihrer mündlichen oder schriftlichen Äusserungen, gewährt.
 3. Der Stellvertretende Kanzler, das Personal der Anklagebehörde und das Personal
-der Kanzlei geniessen in Übereinstimmung mit dem Übereinkommen über die Vorrechte und Immunitäten des Gerichtshofs die zur Erfüllung ihrer Aufgaben notwendigen Vorrechte, Immunitäten und Erleichterungen.
+der Kanzlei geniessen in Übereinstimmung mit dem Übereinkommen über die
+Vorrechte und Immunitäten des Gerichtshofs die zur Erfüllung ihrer Aufgaben
+notwendigen Vorrechte, Immunitäten und Erleichterungen.
 4. Beratern, Sachverständigen, Zeugen und allen anderen Personen, deren Anwesenheit am Sitz des Gerichtshofs erforderlich ist, wird in Übereinstimmung mit dem
 Übereinkommen über die Vorrechte und Immunitäten des Gerichtshofs die Stellung
 eingeräumt, die für die ordnungsgemässe Arbeit des Gerichtshofs erforderlich ist.
@@ -1691,20 +1692,21 @@ d)
 des Stellvertretenden Kanzlers und des Personals der Kanzlei können vom
 Kanzler aufgehoben werden.
 
-31
-
-0.312.1
-
 Art. 49
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
 
 Gehälter, Zulagen und Aufwandsentschädigung
 
 Die Richter, der Ankläger, die Stellvertretenden Ankläger, der Kanzler und der
-Stellvertretende Kanzler erhalten die von der Versammlung der Vertragsstaaten beschlossenen Gehälter, Zulagen und Aufwandsentschädigungen. Diese Gehälter und
-Zulagen werden während ihrer Amtszeit nicht herabgesetzt.
+Stellvertretende Kanzler erhalten die von der Versammlung der Vertragsstaaten
+beschlossenen Gehälter, Zulagen und Aufwandsentschädigungen. Diese Gehälter
+und Zulagen werden während ihrer Amtszeit nicht herabgesetzt.
+
+31
+
+0.312.1
 Art. 50
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
 
 Amts- und Arbeitssprachen
 
@@ -1715,7 +1717,8 @@ Sinne dieses Absatzes angesehen werden können.
 2. Die Arbeitssprachen des Gerichtshofs sind Englisch und Französisch. Die Verfahrens- und Beweisordnung bestimmt die Fälle, in denen andere Amtssprachen als
 Arbeitssprachen benutzt werden können.
 3. Auf Ersuchen einer Partei eines Verfahrens oder eines zur Teilnahme an einem
-Verfahren zugelassenen Staates gestattet der Gerichtshof die Benutzung einer anderen als der englischen oder französischen Sprache, sofern er dies als ausreichend gerechtfertigt erachtet.
+Verfahren zugelassenen Staates gestattet der Gerichtshof die Benutzung einer anderen als der englischen oder französischen Sprache, sofern er dies als ausreichend
+gerechtfertigt erachtet.
 Art. 51
 
 Verfahrens- und Beweisordnung
@@ -1742,16 +1745,18 @@ die Verfahrens- und Beweisordnung nicht erfasst ist, mit Zweidrittelmehrheit vor
 der nächsten ordentlichen oder ausserordentlichen Tagung der Versammlung der
 Vertragsstaaten Anwendung finden.
 4. Die Verfahrens- und Beweisordnung, ihre Änderungen und jede vorläufige Regel
-müssen mit diesem Statut vereinbar sein. Änderungen der Verfahrens- und Beweisordnung sowie vorläufige Regeln werden nicht rückwirkend zum Nachteil der Person angewandt, gegen die sich die Ermittlungen, die Strafverfolgung oder das Urteil
-richten.
+müssen mit diesem Statut vereinbar sein. Änderungen der Verfahrens- und Beweisordnung sowie vorläufige Regeln werden nicht rückwirkend zum Nachteil der
+Person angewandt, gegen die sich die Ermittlungen, die Strafverfolgung oder das
+Urteil richten.
+5. Im Fall eines Widerspruchs zwischen dem Statut und der Verfahrens- und Beweisordnung hat das Statut Vorrang.
+
 32
 
 Römer Statut des Internationalen Strafgerichtshofs
 
-0.312.1
-
-5. Im Fall eines Widerspruchs zwischen dem Statut und der Verfahrens- und Beweisordnung hat das Statut Vorrang.
 Art. 52
+
+0.312.1
 
 Geschäftsordnung des Gerichtshofs
 
@@ -1759,17 +1764,18 @@ Geschäftsordnung des Gerichtshofs
 2. Der Ankläger und der Kanzler sind bei der Ausarbeitung der Geschäftsordnung
 und aller Änderungen zu konsultieren.
 3. Sofern die Richter nichts anderes beschliessen, treten die Geschäftsordnung und
-alle Änderungen mit ihrer jeweiligen Annahme in Kraft. Unmittelbar nach ihrer Annahme werden sie den Vertragsstaaten zur Stellungnahme zugeleitet. Liegen binnen
-sechs Monaten keine Einwände seitens der Mehrheit der Vertragsstaaten vor, so
-bleiben sie in Kraft.
+alle Änderungen mit ihrer jeweiligen Annahme in Kraft. Unmittelbar nach ihrer
+Annahme werden sie den Vertragsstaaten zur Stellungnahme zugeleitet. Liegen
+binnen sechs Monaten keine Einwände seitens der Mehrheit der Vertragsstaaten vor,
+so bleiben sie in Kraft.
 
 Teil 5: Ermittlungen und Strafverfolgung
 Art. 53
 
 Einleitung von Ermittlungen
 
-1. Nach Auswertung der ihm zur Verfügung gestellten Informationen leitet der Ankläger Ermittlungen ein, sofern er nicht feststellt, dass es für die Verfahrenseinleitung nach diesem Statut keine hinreichende Grundlage gibt. Bei seiner Entscheidung
-über die Einleitung von Ermittlungen prüft der Ankläger,
+1. Nach Auswertung der ihm zur Verfügung gestellten Informationen leitet der
+Ankläger Ermittlungen ein, sofern er nicht feststellt, dass es für die Verfahrenseinleitung nach diesem Statut keine hinreichende Grundlage gibt. Bei seiner Entscheidung über die Einleitung von Ermittlungen prüft der Ankläger,
 a)
 
 ob die ihm vorliegenden Informationen hinreichende Verdachtsgründe dafür
@@ -1791,12 +1797,12 @@ unterrichtet er die Vorverfahrenskammer.
 2. Gelangt der Ankläger nach den Ermittlungen zu dem Schluss, dass es für eine
 Strafverfolgung keine hinreichende Grundlage gibt, weil
 
-23
+19
 
 a)
 
 keine hinreichende rechtliche oder sachliche Grundlage für die Beantragung
-eines Haftbefehls oder einer Vorladung23 nach Artikel 58 besteht,
+eines Haftbefehls oder einer Vorladung19 nach Artikel 58 besteht,
 
 b)
 
@@ -1806,6 +1812,7 @@ c)
 
 eine Strafverfolgung unter Berücksichtigung aller Umstände, einschliesslich
 der Schwere des Verbrechens, der Interessen der Opfer, des Alters oder der
+Gebrechlichkeit des angeblichen Täters sowie seiner Rolle bei dem angeblichen Verbrechen, nicht im Interesse der Gerechtigkeit liegt,
 
 D, A: Ladung
 
@@ -1815,13 +1822,13 @@ D, A: Ladung
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
-Gebrechlichkeit des angeblichen Täters sowie seiner Rolle bei dem angeblichen Verbrechen, nicht im Interesse der Gerechtigkeit liegt,
-so unterrichtet der Ankläger die Vorverfahrenskammer und den nach Artikel 14 unterbreitenden Staat oder den Sicherheitsrat im Fall des Artikels 13 Buchstabe b von
-seiner Schlussfolgerung und den Gründen dafür.
+so unterrichtet der Ankläger die Vorverfahrenskammer und den nach Artikel 14
+unterbreitenden Staat oder den Sicherheitsrat im Fall des Artikels 13 Buchstabe b
+von seiner Schlussfolgerung und den Gründen dafür.
 3. a)
 
-Auf Ersuchen des nach Artikel 14 unterbreitenden Staates oder des Sicherheitsrats im Fall des Artikels 13 Buchstabe b kann die Vorverfahrenskammer
-eine Entscheidung des Anklägers nach Absatz 1 oder 2, nicht weiter vorzugehen, nachprüfen und den Ankläger ersuchen, sie zu überprüfen.
+Auf Ersuchen des nach Artikel 14 unterbreitenden Staates oder des Sicherheitsrats im Fall des Artikels 13 Buchstabe b kann die Vorverfahrenskammer eine Entscheidung des Anklägers nach Absatz 1 oder 2, nicht weiter
+vorzugehen, nachprüfen und den Ankläger ersuchen, sie zu überprüfen.
 
 b)
 
@@ -1866,20 +1873,25 @@ auf Grund einer Ermächtigung der Vorverfahrenskammer nach Artikel 57
 Absatz 3 Buchstabe d.
 
 3. Der Ankläger kann
-a)
+
+20
 
 34
 
+a)
+
 Beweismittel sammeln und prüfen,
-
-Römer Statut des Internationalen Strafgerichtshofs
-
-0.312.1
 
 b)
 
 die Anwesenheit von Personen, gegen die ermittelt wird, von Opfern und
-von Zeugen verlangen und diese einvernehmen24,
+von Zeugen verlangen und diese einvernehmen20,
+
+D, A: vernehmen
+
+Römer Statut des Internationalen Strafgerichtshofs
+
+0.312.1
 
 c)
 
@@ -1888,7 +1900,8 @@ Zusammenarbeit ersuchen,
 
 d)
 
-alle diesem Statut nicht entgegenstehenden Abmachungen und Übereinkünfte eingehen, die notwendig sind, um einem Staat, einer zwischenstaatlichen Organisation oder einer Person die Zusammenarbeit zu erleichtern,
+alle diesem Statut nicht entgegenstehenden Abmachungen und Übereinkünfte eingehen, die notwendig sind, um einem Staat, einer zwischenstaatlichen
+Organisation oder einer Person die Zusammenarbeit zu erleichtern,
 
 e)
 
@@ -1919,26 +1932,34 @@ oder Strafe unterworfen werden;
 
 c)
 
-werden einer Person, deren Einvernahme25 in einer Sprache erfolgt, die sie
+werden einer Person, deren Einvernahme21 in einer Sprache erfolgt, die sie
 nicht vollständig versteht und spricht, unentgeltlich ein sachkundiger Dolmetscher und die Übersetzungen zur Verfügung gestellt, die erforderlich
 sind, um dem Gebot der Fairness Genüge zu tun, und
 
 d)
 
-darf eine Person nicht willkürlich festgenommen oder in Haft gehalten werden und darf einer Person die Freiheit nur aus Gründen und in Übereinstimmung mit Verfahren entzogen werden, die in diesem Statut vorgesehen
-sind.
+darf eine Person nicht willkürlich festgenommen oder in Haft gehalten werden und darf einer Person die Freiheit nur aus Gründen und in Übereinstimmung mit Verfahren entzogen werden, die in diesem Statut vorgesehen sind.
 
-2. Bestehen Verdachtsgründe, dass eine Person ein der Gerichtsbarkeit des Gerichtshofs unterliegendes Verbrechen begangen hat, und steht ihre Einvernahme26
+2. Bestehen Verdachtsgründe, dass eine Person ein der Gerichtsbarkeit des Gerichtshofs unterliegendes Verbrechen begangen hat, und steht ihre Einvernahme22
 entweder durch den Ankläger oder durch einzelstaatliche Behörden entsprechend
-einem Ersuchen nach Teil 9 unmittelbar bevor, so hat sie ausserdem folgende
-Rechte, über die sie vor der Einvernahme27 zu belehren ist:
+einem Ersuchen nach Teil 9 unmittelbar bevor, so hat sie ausserdem folgende Rechte, über die sie vor der Einvernahme23 zu belehren ist:
 
+21
+22
+23
 24
-25
-26
-27
 
-D, A: vernehmen
+a)
+
+das Recht, vor der Einvernahme24 darüber belehrt zu werden, dass Verdachtsgründe bestehen, wonach sie ein der Gerichtsbarkeit des Gerichtshofs
+unterliegendes Verbrechen begangen hat;
+
+b)
+
+das Recht, zu schweigen, ohne dass dieses Schweigen bei der Feststellung
+von Schuld oder Unschuld in Betracht gezogen wird;
+
+D, A: Vernehmung
 D, A: Vernehmung
 D, A: Vernehmung
 D, A: Vernehmung
@@ -1949,16 +1970,6 @@ D, A: Vernehmung
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
-a)
-
-das Recht, vor der Einvernahme28 darüber belehrt zu werden, dass Verdachtsgründe bestehen, wonach sie ein der Gerichtsbarkeit des Gerichtshofs
-unterliegendes Verbrechen begangen hat;
-
-b)
-
-das Recht, zu schweigen, ohne dass dieses Schweigen bei der Feststellung
-von Schuld oder Unschuld in Betracht gezogen wird;
-
 c)
 
 das Recht, sich durch einen Verteidiger ihrer Wahl verteidigen zu lassen
@@ -1968,7 +1979,7 @@ zur Bezahlung eines Verteidigers, so ist ihr in einem solchen Fall ein Verteidig
 
 d)
 
-das Recht, in Anwesenheit eines Rechtsbeistands einvernommen29 zu werden, sofern sie nicht freiwillig auf ihr Recht auf Rechtsbeistand verzichtet
+das Recht, in Anwesenheit eines Rechtsbeistands einvernommen25 zu werden, sofern sie nicht freiwillig auf ihr Recht auf Rechtsbeistand verzichtet
 hat.
 
 Art. 56
@@ -1991,16 +2002,16 @@ Verteidigung zu wahren.
 
 c)
 
-Sofern die Vorverfahrenskammer nichts anderes anordnet, stellt der Ankläger der festgenommenen oder der nach Vorladung30 im Zusammenhang mit
+Sofern die Vorverfahrenskammer nichts anderes anordnet, stellt der Ankläger der festgenommenen oder der nach Vorladung26 im Zusammenhang mit
 den unter Buchstabe a genannten Ermittlungen erschienenen Person die
 sachdienlichen Informationen zur Verfügung, damit sie in der Angelegenheit
 gehört werden kann.
 
 2. Die in Absatz 1 Buchstabe b genannten Massnahmen können Folgendes umfassen:
 
-28
-29
-30
+25
+26
+27
 
 36
 
@@ -2016,27 +2027,27 @@ c)
 
 die Bestellung eines Sachverständigen zur Unterstützung;
 
-D, A: Vernehmung
+d)
+
+die Ermächtigung des Rechtsbeistands einer festgenommenen oder einer
+nach Vorladung27 vor dem Gerichtshof erschienenen Person zur Teilnahme
+oder, falls eine Festnahme noch nicht erfolgt ist, die Person noch nicht erschienen ist oder kein Rechtsbeistand benannt wurde, die Bestellung eines
+anderen Rechtsbeistands, der die Interessen der Verteidigung wahrnimmt
+und vertritt;
+
 D, A: vernommen
+D, A: Ladung
 D, A: Ladung
 
 Römer Statut des Internationalen Strafgerichtshofs
 
 0.312.1
 
-d)
-
-die Ermächtigung des Rechtsbeistands einer festgenommenen oder einer
-nach Vorladung31 vor dem Gerichtshof erschienenen Person zur Teilnahme
-oder, falls eine Festnahme noch nicht erfolgt ist, die Person noch nicht erschienen ist oder kein Rechtsbeistand benannt wurde, die Bestellung eines
-anderen Rechtsbeistands, der die Interessen der Verteidigung wahrnimmt
-und vertritt;
-
 e)
 
 die Benennung eines ihrer Mitglieder oder erforderlichenfalls eines anderen
 verfügbaren Richters der Vorverfahrensabteilung oder der Hauptverfahrensabteilung, der hinsichtlich der Sammlung und Sicherung von Beweismitteln
-und der Einvernahme32 von Personen als Beobachter tätig wird und Empfehlungen abgibt oder Anordnungen erlässt;
+und der Einvernahme28 von Personen als Beobachter tätig wird und Empfehlungen abgibt oder Anordnungen erlässt;
 
 f)
 
@@ -2077,10 +2088,13 @@ In allen anderen Fällen kann ein einzelner Richter der Vorverfahrenskammer
 die in diesem Statut vorgesehenen Aufgaben wahrnehmen, sofern in der
 Verfahrens- und Beweisordnung oder durch Stimmenmehrheit der Vorverfahrenskammer nichts anderes bestimmt wird.
 
-31
-32
+3. Neben ihren anderen Aufgaben auf Grund dieses Statuts kann die Vorverfahrenskammer
+a)
 
-D, A: Ladung
+28
+
+auf Antrag des Anklägers die für die Zwecke der Ermittlungen erforderlichen Anordnungen und Befehle erlassen;
+
 D, A: Vernehmung
 
 37
@@ -2089,14 +2103,9 @@ D, A: Vernehmung
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
-3. Neben ihren anderen Aufgaben auf Grund dieses Statuts kann die Vorverfahrenskammer
-a)
-
-auf Antrag des Anklägers die für die Zwecke der Ermittlungen erforderlichen Anordnungen und Befehle erlassen;
-
 b)
 
-auf Antrag einer festgenommenen oder einer auf Grund einer Vorladung33
+auf Antrag einer festgenommenen oder einer auf Grund einer Vorladung29
 nach Artikel 58 erschienenen Person die notwendigen Anordnungen erlassen, einschliesslich der in Artikel 56 beschriebenen Massnahmen, und sich
 um die notwendige Zusammenarbeit nach Teil 9 bemühen, um ihr bei der
 Vorbereitung ihrer Verteidigung behilflich zu sein;
@@ -2104,14 +2113,13 @@ Vorbereitung ihrer Verteidigung behilflich zu sein;
 c)
 
 erforderlichenfalls für den Schutz von Opfern und Zeugen und die Wahrung
-ihrer Privatsphäre, die Sicherung von Beweismitteln, den Schutz der festgenommenen oder auf Grund einer Vorladung34 erschienenen Personen sowie den Schutz von Informationen, welche die nationale Sicherheit betreffen, Sorge tragen;
+ihrer Privatsphäre, die Sicherung von Beweismitteln, den Schutz der festgenommenen oder auf Grund einer Vorladung30 erschienenen Personen sowie den Schutz von Informationen, welche die nationale Sicherheit betreffen, Sorge tragen;
 
 d)
 
 den Ankläger ermächtigen, bestimmte Ermittlungsmassnahmen im Hoheitsgebiet eines Vertragsstaats vorzunehmen, ohne sich der Zusammenarbeit
 dieses Staates nach Teil 9 versichert zu haben, wenn die Vorverfahrenskammer, nach Möglichkeit unter Berücksichtigung der Auffassungen des
-betreffenden Staates, in dieser Sache entschieden hat, dass der Staat eindeutig nicht in der Lage ist, ein Ersuchen um Zusammenarbeit nach Teil 9 zu
-erledigen, weil keine zuständige Behörde beziehungsweise kein zuständiger
+betreffenden Staates, in dieser Sache entschieden hat, dass der Staat eindeutig nicht in der Lage ist, ein Ersuchen um Zusammenarbeit nach Teil 9 zu erledigen, weil keine zuständige Behörde beziehungsweise kein zuständiger
 Teil seines Justizsystems für die Erledigung eines solchen Ersuchens zur
 Verfügung steht;
 
@@ -2119,23 +2127,22 @@ e)
 
 die Staaten nach Artikel 93 Absatz 1 Buchstabe k um ihre Zusammenarbeit
 im Hinblick auf vorsorgliche Massnahmen für die Zwecke der Einziehung
-ersuchen, insbesondere zum letztendlichen Nutzen der Opfer, wenn nach
-Artikel 58 ein Haftbefehl oder eine Vorladung35 ergangen ist und unter gebührender Berücksichtigung der Beweiskraft der Beweismittel und der
-Rechte der betroffenen Parteien, wie in diesem Statut und der Verfahrensund Beweisordnung vorgesehen.
+ersuchen, insbesondere zum letztendlichen Nutzen der Opfer, wenn nach Artikel 58 ein Haftbefehl oder eine Vorladung31 ergangen ist und unter gebührender Berücksichtigung der Beweiskraft der Beweismittel und der Rechte
+der betroffenen Parteien, wie in diesem Statut und der Verfahrens- und Beweisordnung vorgesehen.
 
 Art. 58
 
-Erlass eines Haftbefehls oder einer Vorladung36 durch die
+Erlass eines Haftbefehls oder einer Vorladung32 durch die
 Vorverfahrenskammer
 
 1. Jederzeit nach Einleitung der Ermittlungen erlässt die Vorverfahrenskammer auf
 Antrag des Anklägers einen Haftbefehl gegen eine Person, wenn sie nach Prüfung
 des Antrags und der Beweismittel oder anderer vom Ankläger beigebrachter Informationen zu der Überzeugung gelangt ist,
 
-33
-34
-35
-36
+29
+30
+31
+32
 
 38
 
@@ -2147,6 +2154,8 @@ des Gerichtshofs unterliegendes Verbrechen begangen hat, und
 b)
 
 dass die Festnahme der Person notwendig erscheint,
+i) um sicherzustellen, dass sie zur Verhandlung erscheint,
+ii) um sicherzustellen, dass sie die Ermittlungen oder das Gerichtsverfahren nicht behindert oder gefährdet, oder
 
 D, A: Ladung
 D, A: Ladung
@@ -2157,16 +2166,10 @@ Römer Statut des Internationalen Strafgerichtshofs
 
 0.312.1
 
-i)
-ii)
-
-um sicherzustellen, dass sie zur Verhandlung erscheint,
-um sicherzustellen, dass sie die Ermittlungen oder das Gerichtsverfahren nicht behindert oder gefährdet, oder
 iii) um sie gegebenenfalls an der weiteren Begehung dieses Verbrechens
 oder eines damit im Zusammenhang stehenden, der Gerichtsbarkeit des
 Gerichtshofs unterliegenden Verbrechens zu hindern, das sich aus den
 gleichen Umständen ergibt.
-
 2. Der Antrag des Anklägers enthält
 a)
 
@@ -2209,16 +2212,21 @@ eine knappe Darstellung des Sachverhalts, der angeblich die Tatbestandsmerkmale 
 
 4. Der Haftbefehl bleibt bis zu einer anders lautenden Anordnung des Gerichtshofs
 in Kraft.
-5. Auf der Grundlage des Haftbefehls kann der Gerichtshof um die vorläufige Festnahme oder die Festnahme und Überstellung der Person nach Teil 9 ersuchen.
+5. Auf der Grundlage des Haftbefehls kann der Gerichtshof um die vorläufige
+Festnahme oder die Festnahme und Überstellung der Person nach Teil 9 ersuchen.
 6. Der Ankläger kann bei der Vorverfahrenskammer die Änderung des Haftbefehls
 durch Änderung der darin aufgeführten Verbrechen oder Aufnahme zusätzlicher
 Verbrechen beantragen. Die Vorverfahrenskammer ändert den Haftbefehl entsprechend, wenn ihrer Überzeugung nach begründeter Verdacht besteht, dass die Person
 diese anderen oder zusätzlichen Verbrechen begangen hat.
-7. An Stelle eines Haftbefehls kann der Ankläger beantragen, dass die Vorverfahrenskammer die Person vorlädt37. Besteht nach Überzeugung der Vorverfahrenskammer begründeter Verdacht, dass die Person das ihr zur Last gelegte Verbrechen
-
-37
+7. An Stelle eines Haftbefehls kann der Ankläger beantragen, dass die Vorverfahrenskammer die Person vorlädt33. Besteht nach Überzeugung der Vorverfahrenskammer begründeter Verdacht, dass die Person das ihr zur Last gelegte Verbrechen
+begangen hat und dass eine Vorladung34 ausreicht, um ihr Erscheinen vor dem
+Gerichtshof sicherzustellen, so erlässt sie die Vorladung35, mit der freiheits33
+34
+35
 
 D, A: lädt
+D, A: Ladung
+D, A: Ladung
 
 39
 
@@ -2226,8 +2234,8 @@ D, A: lädt
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
-begangen hat und dass eine Vorladung38 ausreicht, um ihr Erscheinen vor dem Gerichtshof sicherzustellen, so erlässt sie die Vorladung39, mit der freiheitsbeschränkende Bedingungen (ausser Freiheitsentzug) verknüpft sein können, wenn
-das einzelstaatliche Recht dies vorsieht. Die Vorladung40 enthält
+beschränkende Bedingungen (ausser Freiheitsentzug) verknüpft sein können, wenn
+das einzelstaatliche Recht dies vorsieht. Die Vorladung36 enthält
 a)
 
 den Namen der Person und alle anderen sachdienlichen Angaben zu ihrer
@@ -2245,7 +2253,7 @@ d)
 
 eine knappe Darstellung des Sachverhalts, der angeblich die Tatbestandsmerkmale des Verbrechens erfüllt.
 
-Die Vorladung41 ist der Person zuzustellen.
+Die Vorladung37 ist der Person zuzustellen.
 Art. 59
 
 Festnahmeverfahren im Gewahrsamsstaat
@@ -2276,16 +2284,14 @@ es nicht frei, zu prüfen, ob der Haftbefehl nach Artikel 58 Absatz 1 Buchstaben
 und b ordnungsgemäss erlassen wurde.
 5. Die Vorverfahrenskammer wird von jedem Antrag auf vorläufige Haftentlassung
 in Kenntnis gesetzt und erteilt der zuständigen Behörde im Gewahrsamsstaat Empfehlungen. Diese zieht die Empfehlungen, einschliesslich etwaiger Empfehlungen
+betreffend Massnahmen zur Verhütung der Flucht, vollständig in Betracht, bevor sie
+ihre Entscheidung fällt.
+6. Wird der Person vorläufige Haftentlassung gewährt, so kann die Vorverfahrenskammer hierzu regelmässige Berichte verlangen.
+36
+37
 
-38
-39
 40
-41
 
-40
-
-D, A: Ladung
-D, A: Ladung
 D, A: Ladung
 D, A: Ladung
 
@@ -2293,9 +2299,6 @@ Römer Statut des Internationalen Strafgerichtshofs
 
 0.312.1
 
-betreffend Massnahmen zur Verhütung der Flucht, vollständig in Betracht, bevor sie
-ihre Entscheidung fällt.
-6. Wird der Person vorläufige Haftentlassung gewährt, so kann die Vorverfahrenskammer hierzu regelmässige Berichte verlangen.
 7. Sobald eine Anordnung auf Überstellung der Person getroffen wurde, ist diese
 vom Gewahrsamsstaat so bald wie möglich an den Gerichtshof zu überstellen.
 Art. 60
@@ -2303,37 +2306,47 @@ Art. 60
 Einleitende Verfahrensschritte vor dem Gerichtshof
 
 1. Nach Überstellung einer Person an den Gerichtshof oder ihrem freiwilligen oder
-auf Grund einer Vorladung42 erfolgten Erscheinen vor dem Gerichtshof überzeugt
+auf Grund einer Vorladung38 erfolgten Erscheinen vor dem Gerichtshof überzeugt
 sich die Vorverfahrenskammer davon, dass die Person über die ihr zur Last gelegten
-Verbrechen sowie über ihre Rechte auf Grund dieses Statuts belehrt worden ist, einschliesslich des Rechts, ihre vorläufige Haftentlassung bis zum Hauptverfahren zu
-beantragen.
-2. Eine Person, gegen die ein Haftbefehl ergangen ist, kann ihre vorläufige Haftentlassung bis zum Hauptverfahren beantragen. Liegen nach Überzeugung der Vorverfahrenskammer die in Artikel 58 Absatz 1 genannten Voraussetzungen vor, so
-bleibt die Person weiterhin in Haft. Andernfalls wird sie mit oder ohne Auflagen43
-auf freien Fuss gesetzt.
+Verbrechen sowie über ihre Rechte auf Grund dieses Statuts belehrt worden ist,
+einschliesslich des Rechts, ihre vorläufige Haftentlassung bis zum Hauptverfahren
+zu beantragen.
+2. Eine Person, gegen die ein Haftbefehl ergangen ist, kann ihre vorläufige Haftentlassung bis zum Hauptverfahren beantragen. Liegen nach Überzeugung der
+Vorverfahrenskammer die in Artikel 58 Absatz 1 genannten Voraussetzungen vor,
+so bleibt die Person weiterhin in Haft. Andernfalls wird sie mit oder ohne Auflagen39 auf freien Fuss gesetzt.
 3. Die Vorverfahrenskammer überprüft regelmässig ihre Entscheidung über die
 Haftentlassung der Person oder die Aufrechterhaltung der Haft; sie kann dies jederzeit auf Antrag des Anklägers oder der Person tun. Nach dieser Überprüfung kann
 sie ihre Entscheidung über die Aufrechterhaltung der Haft, die Haftentlassung oder
-Auflagen44 für die Haftentlassung ändern, wenn sie überzeugt ist, dass veränderte
+Auflagen40 für die Haftentlassung ändern, wenn sie überzeugt ist, dass veränderte
 Umstände dies erfordern.
-4. Die Vorverfahrenskammer stellt sicher, dass eine Person nicht wegen unentschuldbarer Verzögerungen seitens des Anklägers unangemessen lange in Untersuchungshaft gehalten wird. Tritt eine solche Verzögerung ein, so erwägt der Gerichtshof die Haftentlassung der Person mit oder ohne Auflagen45.
+4. Die Vorverfahrenskammer stellt sicher, dass eine Person nicht wegen unentschuldbarer Verzögerungen seitens des Anklägers unangemessen lange in Untersuchungshaft gehalten wird. Tritt eine solche Verzögerung ein, so erwägt der Gerichtshof die Haftentlassung der Person mit oder ohne Auflagen41.
 5. Bei Bedarf kann die Vorverfahrenskammer einen Haftbefehl erlassen, um die
 Anwesenheit einer auf freien Fuss gesetzten Person sicherzustellen.
 Art. 61
 
 Bestätigung der Anklage vor dem Hauptverfahren
 
-1. Vorbehaltlich des Absatzes 2 hält die Vorverfahrenskammer innerhalb einer angemessenen Frist nach Überstellung der Person oder ihrem freiwilligen Erscheinen
-vor dem Gerichtshof eine mündliche Verhandlung ab, um die Anklagepunkte zu bestätigen, die der Ankläger zum Gegenstand des Hauptverfahrens zu machen beab-
+1. Vorbehaltlich des Absatzes 2 hält die Vorverfahrenskammer innerhalb einer
+angemessenen Frist nach Überstellung der Person oder ihrem freiwilligen Erscheinen vor dem Gerichtshof eine mündliche Verhandlung ab, um die Anklagepunkte zu
+bestätigen, die der Ankläger zum Gegenstand des Hauptverfahrens zu machen
+beabsichtigt. Die mündliche Verhandlung findet in Anwesenheit des Anklägers und
+des Angeschuldigten42 sowie seines Rechtsbeistands statt.
+2. Die Vorverfahrenskammer kann auf Ersuchen des Anklägers oder aus eigener
+Initiative in Abwesenheit des Angeschuldigten43 eine mündliche Verhandlung
 
+38
+39
+40
+41
 42
 43
-44
-45
 
 D, A: Ladung
 A: Anwendung gelinderer Mittel
 A: Anwendung gelinderer Mittel
 A: Anwendung gelinderer Mittel
+A: Beschuldigten
+A: Beschuldigten
 
 41
 
@@ -2341,11 +2354,8 @@ A: Anwendung gelinderer Mittel
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
-sichtigt. Die mündliche Verhandlung findet in Anwesenheit des Anklägers und des
-Angeschuldigten46 sowie seines Rechtsbeistands statt.
-2. Die Vorverfahrenskammer kann auf Ersuchen des Anklägers oder aus eigener
-Initiative in Abwesenheit des Angeschuldigten47 eine mündliche Verhandlung abhalten, um die Anklagepunkte zu bestätigen, die der Ankläger zum Gegenstand des
-Hauptverfahrens zu machen beabsichtigt, wenn der Angeschuldigte48
+abhalten, um die Anklagepunkte zu bestätigen, die der Ankläger zum Gegenstand
+des Hauptverfahrens zu machen beabsichtigt, wenn der Angeschuldigte44
 a)
 
 auf sein Anwesenheitsrecht verzichtet hat oder
@@ -2354,57 +2364,46 @@ b)
 
 flüchtig oder unauffindbar ist und alle angemessenen Massnahmen ergriffen
 worden sind, um sein Erscheinen vor dem Gerichtshof sicherzustellen und
-ihn über die Anklagepunkte sowie über die bevorstehende Verhandlung betreffend deren Bestätigung zu unterrichten.
+ihn über die Anklagepunkte sowie über die bevorstehende Verhandlung
+betreffend deren Bestätigung zu unterrichten.
 
-In diesem Fall wird der Angeschuldigte49 durch einen Rechtsbeistand vertreten,
+In diesem Fall wird der Angeschuldigte45 durch einen Rechtsbeistand vertreten,
 wenn die Vorverfahrenskammer entscheidet, dass dies im Interesse der Rechtspflege
 liegt.
 3. Innerhalb einer angemessenen Frist vor der mündlichen Verhandlung
 a)
 
-erhält der Angeschuldigte50 eine Abschrift des Schriftstücks, aus dem die
+erhält der Angeschuldigte46 eine Abschrift des Schriftstücks, aus dem die
 Anklagepunkte hervorgehen, die der Ankläger zum Gegenstand des Hauptverfahrens zu machen beabsichtigt, und
 
 b)
 
-wird der Angeschuldigte51 von den Beweismitteln in Kenntnis gesetzt, auf
+wird der Angeschuldigte47 von den Beweismitteln in Kenntnis gesetzt, auf
 die sich der Ankläger bei der mündlichen Verhandlung zu stützen beabsichtigt.
 
 Die Vorverfahrenskammer kann die Offenlegung von Informationen für die Zwecke
 der Verhandlung anordnen.
 4. Vor der mündlichen Verhandlung kann der Ankläger die Ermittlungen fortsetzen,
-und er kann Anklagepunkte ändern oder zurücknehmen. Der Angeschuldigte52 wird
+und er kann Anklagepunkte ändern oder zurücknehmen. Der Angeschuldigte48 wird
 unter Wahrung einer angemessenen Frist vor der mündlichen Verhandlung von der
-Änderung oder Rücknahme von Anklagepunkten in Kenntnis gesetzt. Werden Anklagepunkte zurückgenommen, so teilt der Ankläger der Vorverfahrenskammer die
-Gründe dafür mit.
+Änderung oder Rücknahme von Anklagepunkten in Kenntnis gesetzt. Werden
+Anklagepunkte zurückgenommen, so teilt der Ankläger der Vorverfahrenskammer
+die Gründe dafür mit.
 5. Bei der mündlichen Verhandlung belegt der Ankläger jeden Anklagepunkt durch
-ausreichende Beweise, um den dringenden Verdacht zu begründen, dass der Angeschuldigte53 das ihm zur Last gelegte Verbrechen begangen hat. Der Ankläger kann
+ausreichende Beweise, um den dringenden Verdacht zu begründen, dass der Angeschuldigte49 das ihm zur Last gelegte Verbrechen begangen hat. Der Ankläger kann
 sich auf schriftliche oder summarische Beweise stützen und ist nicht gehalten, die
 Zeugen aufzurufen, deren Aussage bei dem Verfahren erwartet wird.
-6. Bei der Verhandlung kann der Angeschuldigte54
+6. Bei der Verhandlung kann der Angeschuldigte50
+
+44
+45
 46
 47
 48
 49
 50
-51
-52
-53
-54
 
 42
-
-A: Beschuldigten
-A: Beschuldigten
-A: Beschuldigte
-A. Beschuldigte
-A: Beschuldigte
-A: Beschuldigte
-A: Beschuldigte
-A: Beschuldigte
-A: Beschuldigte
-
-Römer Statut des Internationalen Strafgerichtshofs
 
 a)
 
@@ -2418,15 +2417,28 @@ c)
 
 Beweismittel beibringen.
 
+A: Beschuldigte
+A. Beschuldigte
+A: Beschuldigte
+A: Beschuldigte
+A: Beschuldigte
+A: Beschuldigte
+A: Beschuldigte
+
+Römer Statut des Internationalen Strafgerichtshofs
+
 0.312.1
 
 7. Die Vorverfahrenskammer stellt auf der Grundlage der mündlichen Verhandlung
-fest, ob ausreichende Beweise für den dringenden Verdacht vorliegen, dass der Angeschuldigte55 jedes der ihm zur Last gelegten Verbrechen begangen hat. Auf der
+fest, ob ausreichende Beweise für den dringenden Verdacht vorliegen, dass der
+Angeschuldigte51 jedes der ihm zur Last gelegten Verbrechen begangen hat. Auf der
 Grundlage ihrer Feststellungen
 a)
 
-bestätigt die Vorverfahrenskammer diejenigen Anklagepunkte, bezüglich deren sie entschieden hat, dass ausreichende Beweise vorliegen, und weist den
-Angeschuldigten56 einer Hauptverfahrenskammer zu, die das Hauptverfahren hinsichtlich der bestätigten Anklagepunkte durchführt;
+bestätigt die Vorverfahrenskammer diejenigen Anklagepunkte, bezüglich
+deren sie entschieden hat, dass ausreichende Beweise vorliegen, und weist
+den Angeschuldigten52 einer Hauptverfahrenskammer zu, die das
+Hauptverfahren hinsichtlich der bestätigten Anklagepunkte durchführt;
 
 b)
 
@@ -2445,7 +2457,8 @@ den Nachweis für die Begehung eines anderen der Gerichtsbarkeit des
 Gerichtshofs unterliegenden Verbrechens zu erbringen scheinen.
 
 8. Lehnt die Vorverfahrenskammer die Bestätigung eines Anklagepunkts ab, so
-schliesst dies nicht aus, dass der Ankläger später dessen Bestätigung auf Grund zusätzlicher Beweismittel beantragt.
+schliesst dies nicht aus, dass der Ankläger später dessen Bestätigung auf Grund
+zusätzlicher Beweismittel beantragt.
 9. Nach Bestätigung der Anklagepunkte und vor Beginn der Hauptverhandlung
 kann der Ankläger mit Genehmigung der Vorverfahrenskammer und nach Benachrichtigung des Angeklagten die Anklagepunkte ändern. Beabsichtigt der Ankläger,
 weitere Anklagepunkte hinzuzufügen oder bestehende Anklagepunkte durch schwerer wiegende zu ersetzen, so muss zu deren Bestätigung eine mündliche Verhandlung nach diesem Artikel stattfinden. Nach Beginn der Hauptverhandlung kann der
@@ -2455,8 +2468,9 @@ die von der Vorverfahrenskammer nicht bestätigt oder vom Ankläger zurückgenom
 11. Nach Bestätigung der Anklagepunkte in Übereinstimmung mit diesem Artikel
 setzt das Präsidium eine Hauptverfahrenskammer ein, die vorbehaltlich des Absatzes 9 und des Artikels 64 Absatz 4 für die Durchführung des anschliessenden Verfahrens zuständig ist und jede Aufgabe der Vorverfahrenskammer wahrnehmen
 kann, die in diesem Verfahren von Belang ist und zur Anwendung kommen kann.
-55
-56
+
+51
+52
 
 A: Beschuldigte
 A: Beschuldigte
@@ -2472,7 +2486,8 @@ Art. 62
 
 Ort des Hauptverfahrens
 
-Sofern nichts anderes beschlossen wird, findet das Hauptverfahren am Sitz des Gerichtshofs statt.
+Sofern nichts anderes beschlossen wird, findet das Hauptverfahren am Sitz des
+Gerichtshofs statt.
 Art. 63
 
 Verhandlung in Anwesenheit des Angeklagten
@@ -2493,7 +2508,8 @@ Beweisordnung wahrgenommen.
 2. Die Hauptverfahrenskammer stellt sicher, dass das Hauptverfahren fair und zügig
 verläuft und unter voller Beachtung der Rechte des Angeklagten und gebührender
 Berücksichtigung des Schutzes der Opfer und Zeugen geführt wird.
-3. Die Hauptverfahrenskammer, der in Übereinstimmung mit diesem Statut eine Sache für das Hauptverfahren zugewiesen worden ist,
+3. Die Hauptverfahrenskammer, der in Übereinstimmung mit diesem Statut eine
+Sache für das Hauptverfahren zugewiesen worden ist,
 a)
 
 berät sich mit den Parteien und beschliesst die Verfahren, die erforderlich
@@ -2547,11 +2563,13 @@ f)
 alle sonstigen Angelegenheiten entscheiden, die von Belang sind.
 
 7. Die Verhandlung ist öffentlich. Die Hauptverfahrenskammer kann jedoch feststellen, dass auf Grund besonderer Umstände bestimmte Teile der Verhandlung für
-die in Artikel 68 genannten Zwecke oder zum Schutz vertraulicher oder schutzwürdiger Informationen, die im Zuge der Beweiserhebung vorgelegt werden, unter Ausschluss der Öffentlichkeit stattfinden müssen.
+die in Artikel 68 genannten Zwecke oder zum Schutz vertraulicher oder schutzwürdiger Informationen, die im Zuge der Beweiserhebung vorgelegt werden, unter
+Ausschluss der Öffentlichkeit stattfinden müssen.
 8. a)
 
-Zu Beginn der Verhandlung lässt die Hauptverfahrenskammer dem Angeklagten die zuvor von der Vorverfahrenskammer bestätigte Anklage vorlesen. Die Hauptverfahrenskammer überzeugt sich davon, dass der Angeklagte die Art der gegen ihn erhobenen Anklage versteht. Sie gibt ihm Gelegenheit, ein Geständnis in Übereinstimmung mit Artikel 65 abzulegen oder
-sich für nicht schuldig zu erklären.
+Zu Beginn der Verhandlung lässt die Hauptverfahrenskammer dem Angeklagten die zuvor von der Vorverfahrenskammer bestätigte Anklage vorlesen. Die Hauptverfahrenskammer überzeugt sich davon, dass der Angeklagte die Art der gegen ihn erhobenen Anklage versteht. Sie gibt ihm
+Gelegenheit, ein Geständnis in Übereinstimmung mit Artikel 65 abzulegen
+oder sich für nicht schuldig zu erklären.
 
 b)
 
@@ -2572,18 +2590,18 @@ alle erforderlichen Massnahmen zur Aufrechterhaltung der Ordnung während der Ve
 
 10. Die Hauptverfahrenskammer stellt sicher, dass ein vollständiges Verhandlungsprotokoll, welches das Verfahren korrekt wiedergibt, erstellt und vom Kanzler
 geführt und aufbewahrt wird.
+
+45
+
+0.312.1
 Art. 65
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
 
 Verfahren nach einem Geständnis
 
 1. Legt der Angeklagte ein Geständnis nach Artikel 64 Absatz 8 Buchstabe a ab, so
 stellt die Hauptverfahrenskammer fest, ob
-45
-
-0.312.1
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
-
 a)
 
 der Angeklagte die Art und die Folgen des Geständnisses versteht,
@@ -2604,11 +2622,12 @@ Ankläger oder vom Angeklagten beigebracht werden.
 2. Ist die Hauptverfahrenskammer davon überzeugt, dass die in Absatz 1 genannten
 Umstände erwiesen sind, so erachtet sie den gesamten Tatbestand des Verbrechens,
 auf das sich das Geständnis bezieht, als durch das Geständnis und etwaige zusätzlich
-beigebrachte Beweismittel erwiesen; sie kann den Angeklagten wegen dieses Verbrechens verurteilen.
-3. Ist die Hauptverfahrenskammer nicht davon überzeugt, dass die in Absatz 1 genannten Umstände erwiesen sind, so erachtet sie das Geständnis als nicht abgelegt;
-in diesem Fall ordnet sie die Fortsetzung des Hauptverfahrens nach dem in diesem
-Statut vorgesehenen gewöhnlichen Verfahren an; sie kann die Sache an eine andere
-Hauptverfahrenskammer verweisen.
+beigebrachte Beweismittel erwiesen; sie kann den Angeklagten wegen dieses
+Verbrechens verurteilen.
+3. Ist die Hauptverfahrenskammer nicht davon überzeugt, dass die in Absatz 1
+genannten Umstände erwiesen sind, so erachtet sie das Geständnis als nicht abgelegt; in diesem Fall ordnet sie die Fortsetzung des Hauptverfahrens nach dem in
+diesem Statut vorgesehenen gewöhnlichen Verfahren an; sie kann die Sache an eine
+andere Hauptverfahrenskammer verweisen.
 4. Ist die Hauptverfahrenskammer der Auffassung, dass im Interesse der Gerechtigkeit, insbesondere im Interesse der Opfer, eine vollständigere Tatsachendarstellung
 erforderlich ist, so kann die Hauptverfahrenskammer
 a)
@@ -2629,16 +2648,16 @@ Unschuldsvermutung
 1. Jeder gilt als unschuldig, solange seine Schuld nicht in Übereinstimmung mit
 dem anwendbaren Recht vor dem Gerichtshof nachgewiesen ist.
 2. Die Beweislast für die Schuld des Angeklagten liegt beim Ankläger.
-3. Für eine Verurteilung des Angeklagten muss der Gerichtshof von der Schuld des
-Angeklagten so überzeugt sein, dass kein vernünftiger Zweifel besteht.
 
 46
 
 Römer Statut des Internationalen Strafgerichtshofs
 
-Art. 67
-
 0.312.1
+
+3. Für eine Verurteilung des Angeklagten muss der Gerichtshof von der Schuld des
+Angeklagten so überzeugt sein, dass kein vernünftiger Zweifel besteht.
+Art. 67
 
 Rechte des Angeklagten
 
@@ -2671,7 +2690,7 @@ zur Bezahlung eines Verteidigers fehlen,
 e)
 
 er darf Fragen an die Belastungszeugen stellen oder stellen lassen und das
-Erscheinen und die Einvernahme57 der Entlastungszeugen unter den für die
+Erscheinen und die Einvernahme53 der Entlastungszeugen unter den für die
 Belastungszeugen geltenden Bedingungen erwirken. Er darf auch Gründe,
 welche die Strafbarkeit ausschliessen, geltend machen und sonstige auf
 Grund dieses Statuts zulässige Beweismittel beibringen,
@@ -2697,9 +2716,7 @@ i)
 es darf ihm weder eine Umkehr der Beweislast noch eine Widerlegungspflicht auferlegt werden.
 
 2. Neben anderen in diesem Statut vorgesehenen Offenlegungen legt der Ankläger,
-so bald wie möglich, der Verteidigung die in seinem Besitz oder seiner Verfügungsgewalt befindlichen Beweismittel offen, die seiner Überzeugung nach die Unschuld
-des Angeklagten beweisen oder zu beweisen geeignet sind, dessen Schuld mildern
-oder die Glaubwürdigkeit der vom Ankläger beigebrachten Beweismittel beein57
+so bald wie möglich, der Verteidigung die in seinem Besitz oder seiner Verfügungs53
 
 D, A: Vernehmung
 
@@ -2709,57 +2726,71 @@ D, A: Vernehmung
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
-trächtigen können. Bei Zweifeln hinsichtlich der Anwendung dieses Absatzes entscheidet der Gerichtshof.
+gewalt befindlichen Beweismittel offen, die seiner Überzeugung nach die Unschuld
+des Angeklagten beweisen oder zu beweisen geeignet sind, dessen Schuld mildern
+oder die Glaubwürdigkeit der vom Ankläger beigebrachten Beweismittel beeinträchtigen können. Bei Zweifeln hinsichtlich der Anwendung dieses Absatzes entscheidet
+der Gerichtshof.
 Art. 68
 
 Schutz der Opfer und Zeugen und ihre Teilnahme am Verfahren
 
 1. Der Gerichtshof trifft geeignete Massnahmen zum Schutz der Sicherheit, des
 körperlichen und seelischen Wohles, der Würde und der Privatsphäre der Opfer und
-Zeugen. Dabei zieht der Gerichtshof alle massgeblichen Umstände in Betracht, namentlich Alter, Geschlecht im Sinne des Artikels 7 Absatz 3 und Gesundheitszustand sowie die Art des Verbrechens, insbesondere, jedoch nicht ausschliesslich,
-soweit es mit sexueller oder geschlechtsspezifischer Gewalt oder Gewalt gegen Kinder zusammenhängt. Der Ankläger trifft diese Massnahmen insbesondere während
-der Ermittlungen und der Strafverfolgung solcher Verbrechen. Diese Massnahmen
-dürfen die Rechte des Angeklagten sowie die Fairness und Unparteilichkeit des
-Verfahrens nicht beeinträchtigen oder damit unvereinbar sein.
+Zeugen. Dabei zieht der Gerichtshof alle massgeblichen Umstände in Betracht,
+namentlich Alter, Geschlecht im Sinne des Artikels 7 Absatz 3 und Gesundheitszustand sowie die Art des Verbrechens, insbesondere, jedoch nicht ausschliesslich,
+soweit es mit sexueller oder geschlechtsspezifischer Gewalt oder Gewalt gegen
+Kinder zusammenhängt. Der Ankläger trifft diese Massnahmen insbesondere während der Ermittlungen und der Strafverfolgung solcher Verbrechen. Diese Massnahmen dürfen die Rechte des Angeklagten sowie die Fairness und Unparteilichkeit
+des Verfahrens nicht beeinträchtigen oder damit unvereinbar sein.
 2. Als Ausnahme vom Grundsatz der öffentlichen Verhandlung nach Artikel 67
 können die Kammern des Gerichtshofs zum Schutz der Opfer und Zeugen oder des
 Angeklagten einen Teil des Verfahrens unter Ausschluss der Öffentlichkeit führen
 oder die Vorlage von Beweisen mittels elektronischer oder sonstiger besonderer
-Mittel gestatten. Diese Massnahmen werden insbesondere im Fall eines Opfers sexueller Gewalt oder eines Kindes getroffen, das Opfer oder Zeuge ist, es sei denn,
+Mittel gestatten. Diese Massnahmen werden insbesondere im Fall eines Opfers
+sexueller Gewalt oder eines Kindes getroffen, das Opfer oder Zeuge ist, es sei denn,
 der Gerichtshof ordnet unter Berücksichtigung aller Umstände, insbesondere der
 Auffassungen der Opfer oder Zeugen, etwas anderes an.
 3. Sind die persönlichen Interessen der Opfer betroffen, so gestattet der Gerichtshof,
 dass ihre Auffassungen und Anliegen in von ihm für geeignet befundenen Verfahrensabschnitten in einer Weise vorgetragen und behandelt werden, welche die
 Rechte des Angeklagten sowie die Fairness und Unparteilichkeit des Verfahrens
 nicht beeinträchtigt oder damit unvereinbar ist. Diese Auffassungen und Anliegen
-können in Übereinstimmung mit der Verfahrens- und Beweisordnung von den gesetzlichen Vertretern der Opfer vorgetragen werden, wenn der Gerichtshof dies für
-angebracht hält.
+können in Übereinstimmung mit der Verfahrens- und Beweisordnung von den
+gesetzlichen Vertretern der Opfer vorgetragen werden, wenn der Gerichtshof dies
+für angebracht hält.
 4. Die Abteilung für Opfer und Zeugen kann den Ankläger und den Gerichtshof im
 Hinblick auf angemessene Schutzmassnahmen, Sicherheitsvorkehrungen, Beratung
 und Hilfe nach Artikel 43 Absatz 6 beraten.
 5. Kann die Offenlegung von Beweismitteln oder Informationen auf Grund dieses
 Statuts zu einer ernsten Gefährdung der Sicherheit eines Zeugen oder seiner Familie
-führen, so kann der Ankläger diese für die Zwecke jedes vor Eröffnung des Hauptverfahrens geführten Verfahrens zurückhalten und stattdessen eine Zusammenfassung vorlegen. Diese Massnahmen müssen in einer Weise angewendet werden, welche die Rechte des Angeklagten sowie die Fairness und Unparteilichkeit des
+führen, so kann der Ankläger diese für die Zwecke jedes vor Eröffnung des Hauptverfahrens geführten Verfahrens zurückhalten und stattdessen eine Zusammenfassung vorlegen. Diese Massnahmen müssen in einer Weise angewendet werden,
+welche die Rechte des Angeklagten sowie die Fairness und Unparteilichkeit des
 Verfahrens nicht beeinträchtigt oder damit unvereinbar ist.
-6. Ein Staat kann darum ersuchen, dass die notwendigen Massnahmen zum Schutz
-seiner Bediensteten oder Vertreter sowie vertraulicher oder schutzwürdiger Informationen getroffen werden.
 
 48
 
 Römer Statut des Internationalen Strafgerichtshofs
 
-Art. 69
-
 0.312.1
+
+6. Ein Staat kann darum ersuchen, dass die notwendigen Massnahmen zum Schutz
+seiner Bediensteten oder Vertreter sowie vertraulicher oder schutzwürdiger Informationen getroffen werden.
+Art. 69
 
 Beweismittel
 
 1. Vor seiner Aussage verpflichtet sich jeder Zeuge in Übereinstimmung mit der
 Verfahrens- und Beweisordnung, in seinem Zeugnis die Wahrheit zu sagen.
-2. Ein Zeuge muss für sein Zeugnis in der Verhandlung persönlich erscheinen, vorbehaltlich der in Artikel 68 oder in der Verfahrens- und Beweisordnung vorgesehenen Massnahmen. Der Gerichtshof kann auch nach Massgabe dieses Statuts und in
-Übereinstimmung mit der Verfahrens- und Beweisordnung das mit Hilfe der Videooder Audiotechnik direkt übertragene (mündliche) oder aufgezeichnete Zeugnis eines Zeugen sowie die Vorlage von Schriftstücken oder schriftlichen Wortprotokollen gestatten. Diese Massnahmen dürfen die Rechte des Angeklagten nicht beeinträchtigen oder mit ihnen unvereinbar sein.
-3. Die Parteien können in Übereinstimmung mit Artikel 64 die Beweismittel beibringen, die für die Sache erheblich sind. Der Gerichtshof ist befugt, die Beibringung sämtlicher Beweismittel zu verlangen, die er für die Wahrheitsfindung für erforderlich hält.
-4. Der Gerichtshof kann in Übereinstimmung mit der Verfahrens- und Beweisordnung über die Erheblichkeit oder Zulässigkeit jedes Beweismittels entscheiden, wobei er unter anderem die Beweiskraft des Beweismittels und alle Nachteile in Betracht zieht, die sich für ein faires Verfahren oder für eine faire Bewertung des
+2. Ein Zeuge muss für sein Zeugnis in der Verhandlung persönlich erscheinen,
+vorbehaltlich der in Artikel 68 oder in der Verfahrens- und Beweisordnung vorgesehenen Massnahmen. Der Gerichtshof kann auch nach Massgabe dieses Statuts und
+in Übereinstimmung mit der Verfahrens- und Beweisordnung das mit Hilfe der
+Video- oder Audiotechnik direkt übertragene (mündliche) oder aufgezeichnete
+Zeugnis eines Zeugen sowie die Vorlage von Schriftstücken oder schriftlichen
+Wortprotokollen gestatten. Diese Massnahmen dürfen die Rechte des Angeklagten
+nicht beeinträchtigen oder mit ihnen unvereinbar sein.
+3. Die Parteien können in Übereinstimmung mit Artikel 64 die Beweismittel beibringen, die für die Sache erheblich sind. Der Gerichtshof ist befugt, die Beibringung sämtlicher Beweismittel zu verlangen, die er für die Wahrheitsfindung für
+erforderlich hält.
+4. Der Gerichtshof kann in Übereinstimmung mit der Verfahrens- und Beweisordnung über die Erheblichkeit oder Zulässigkeit jedes Beweismittels entscheiden,
+wobei er unter anderem die Beweiskraft des Beweismittels und alle Nachteile in
+Betracht zieht, die sich für ein faires Verfahren oder für eine faire Bewertung des
 Zeugnisses eines Zeugen möglicherweise daraus ergeben.
 5. Der Gerichtshof achtet und wahrt die in der Verfahrens- und Beweisordnung
 vorgesehenen Rechte in Bezug auf Vertraulichkeit.
@@ -2784,20 +2815,17 @@ Art. 70
 Straftaten gegen die Rechtspflege
 
 1. Der Gerichtshof hat Gerichtsbarkeit über folgende Straftaten gegen seine Rechtspflege, wenn diese vorsätzlich verübt werden:
-a)
-
-58
-
-Falschaussage58, wenn nach Artikel 69 Absatz 1 die Verpflichtung bestand,
-die Wahrheit zu sagen;
-
-A: falsche Beweisaussage
 
 49
 
 0.312.1
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
+
+a)
+
+Falschaussage54, wenn nach Artikel 69 Absatz 1 die Verpflichtung bestand,
+die Wahrheit zu sagen;
 
 b)
 
@@ -2811,8 +2839,8 @@ oder Fälschung von Beweismitteln oder Störung der Beweisaufnahme;
 
 d)
 
-Behinderung oder Einschüchterung eines Bediensteten des Gerichtshofs
-oder Beeinflussung desselben durch Vorteilsgewährung mit dem Ziel, ihn zu
+Behinderung oder Einschüchterung eines Bediensteten des Gerichtshofs oder
+Beeinflussung desselben durch Vorteilsgewährung mit dem Ziel, ihn zu
 zwingen oder zu veranlassen, seine Pflichten gar nicht oder nicht ordnungsgemäss wahrzunehmen;
 
 e)
@@ -2834,10 +2862,10 @@ richten sich nach dem innerstaatlichen Recht des ersuchten Staates.
 Beweisordnung oder beides verhängen.
 4. a)
 
-Jeder Vertragsstaat dehnt seine Strafgesetze, durch die Straftaten gegen seine
-eigenen Ermittlungs- oder Gerichtsverfahren unter Strafe gestellt werden,
-auf die in diesem Artikel genannten Straftaten gegen die Rechtspflege aus,
-die in seinem Hoheitsgebiet oder von einem seiner Staatsangehörigen begangen werden.
+Jeder Vertragsstaat dehnt seine Strafgesetze, durch die Straftaten gegen
+seine eigenen Ermittlungs- oder Gerichtsverfahren unter Strafe gestellt werden, auf die in diesem Artikel genannten Straftaten gegen die Rechtspflege
+aus, die in seinem Hoheitsgebiet oder von einem seiner Staatsangehörigen
+begangen werden.
 
 b)
 
@@ -2851,37 +2879,45 @@ Strafmassnahmen wegen ordnungswidrigen Verhaltens vor Gericht
 1. Der Gerichtshof kann vor ihm anwesende Personen, die sich ordnungswidrig
 verhalten, etwa durch Störung seines Verfahrens oder vorsätzliche Weigerung, seine
 Anordnungen zu befolgen, durch Ordnungsmittel wie vorübergehende oder dauernde Entfernung aus dem Gerichtssaal, Geldstrafe oder andere ähnliche in der Verfahrens- und Beweisordnung vorgesehene Massnahmen, nicht jedoch durch Freiheitsstrafe, bestrafen.
-2. Die in Absatz 1 enthaltenen Massnahmen werden nach den in der Verfahrensund Beweisordnung vorgesehenen Verfahren verhängt.
+54
 
 50
 
-Römer Statut des Internationalen Strafgerichtshofs
+A: falsche Beweisaussage
 
-Art. 72
+Römer Statut des Internationalen Strafgerichtshofs
 
 0.312.1
 
+2. Die in Absatz 1 enthaltenen Massnahmen werden nach den in der Verfahrensund Beweisordnung vorgesehenen Verfahren verhängt.
+Art. 72
+
 Schutz von Informationen betreffend die nationale Sicherheit
 
-1. Dieser Artikel findet in jedem Fall Anwendung, in dem die Offenlegung von Informationen oder Schriftstücken eines Staates nach dessen Auffassung seine nationalen Sicherheitsinteressen beeinträchtigen würde. Dazu gehören die Fälle, die in
-den Geltungsbereich des Artikels 56 Absätze 2 und 3, des Artikels 61 Absatz 3, des
-Artikels 64 Absatz 3, des Artikels 67 Absatz 2, des Artikels 68 Absatz 6, des Artikels 87 Absatz 6 und des Artikels 93 fallen, sowie die Fälle, die in einem sonstigen
-Verfahrensabschnitt auftreten, in dem sich die Frage einer solchen Offenlegung
+1. Dieser Artikel findet in jedem Fall Anwendung, in dem die Offenlegung von
+Informationen oder Schriftstücken eines Staates nach dessen Auffassung seine
+nationalen Sicherheitsinteressen beeinträchtigen würde. Dazu gehören die Fälle, die
+in den Geltungsbereich des Artikels 56 Absätze 2 und 3, des Artikels 61 Absatz 3,
+des Artikels 64 Absatz 3, des Artikels 67 Absatz 2, des Artikels 68 Absatz 6, des
+Artikels 87 Absatz 6 und des Artikels 93 fallen, sowie die Fälle, die in einem sonstigen Verfahrensabschnitt auftreten, in dem sich die Frage einer solchen Offenlegung
 stellen kann.
 2. Dieser Artikel findet auch Anwendung, wenn eine Person, die zur Beibringung
-von Informationen oder Beweismitteln aufgefordert wurde, diese verweigert oder die
-Angelegenheit aus dem Grund an den Staat verwiesen hat, dass eine Offenlegung die
-nationalen Sicherheitsinteressen dieses Staates beeinträchtigen würde, und der
-betreffende Staat bestätigt, dass eine Offenlegung seiner Auffassung nach seine nationalen Sicherheitsinteressen beeinträchtigen würde.
+von Informationen oder Beweismitteln aufgefordert wurde, diese verweigert oder
+die Angelegenheit aus dem Grund an den Staat verwiesen hat, dass eine Offenlegung
+die nationalen Sicherheitsinteressen dieses Staates beeinträchtigen würde, und der
+betreffende Staat bestätigt, dass eine Offenlegung seiner Auffassung nach seine
+nationalen Sicherheitsinteressen beeinträchtigen würde.
 3. Dieser Artikel lässt die Erfordernisse der Vertraulichkeit nach Artikel 54 Absatz 3 Buchstaben e und f und die Anwendung des Artikels 73 unberührt.
 4. Erfährt ein Staat, dass Informationen oder Unterlagen dieses Staates in irgendeinem Abschnitt des Verfahrens offen gelegt werden oder wahrscheinlich offen gelegt
-werden sollen, und ist er der Auffassung, dass die Offenlegung seine nationalen Sicherheitsinteressen beeinträchtigen würde, so hat er das Recht, dem Verfahren beizutreten, um eine Regelung dieser Frage in Übereinstimmung mit diesem Artikel
+werden sollen, und ist er der Auffassung, dass die Offenlegung seine nationalen
+Sicherheitsinteressen beeinträchtigen würde, so hat er das Recht, dem Verfahren
+beizutreten, um eine Regelung dieser Frage in Übereinstimmung mit diesem Artikel
 herbeizuführen.
 5. Würde die Offenlegung von Informationen nach Auffassung eines Staates dessen
-nationale Sicherheitsinteressen beeinträchtigen, so unternimmt dieser Staat alle angemessenen Schritte, um gemeinsam mit dem Ankläger, der Verteidigung oder der
-Vorverfahrenskammer beziehungsweise der Hauptverfahrenskammer zu versuchen,
-die Angelegenheit auf dem Weg der Zusammenarbeit zu regeln. Dabei kann es sich
-insbesondere um folgende Schritte handeln:
+nationale Sicherheitsinteressen beeinträchtigen, so unternimmt dieser Staat alle
+angemessenen Schritte, um gemeinsam mit dem Ankläger, der Verteidigung oder
+der Vorverfahrenskammer beziehungsweise der Hauptverfahrenskammer zu versuchen, die Angelegenheit auf dem Weg der Zusammenarbeit zu regeln. Dabei kann
+es sich insbesondere um folgende Schritte handeln:
 a)
 
 Änderung oder Klarstellung des Ersuchens,
@@ -2889,8 +2925,8 @@ a)
 b)
 
 eine Entscheidung des Gerichtshofs über die Erheblichkeit der verlangten
-Informationen oder Beweismittel oder eine Entscheidung, ob die Beweismittel, obzwar erheblich, nicht von einer anderen Stelle als dem ersuchten
-Staat erlangt werden könnten oder wurden,
+Informationen oder Beweismittel oder eine Entscheidung, ob die Beweismittel, obzwar erheblich, nicht von einer anderen Stelle als dem ersuchten Staat
+erlangt werden könnten oder wurden,
 
 c)
 
@@ -2902,23 +2938,23 @@ d)
 Einigung über die Bedingungen, unter denen die verlangte Hilfe gewährt
 werden könnte, so unter anderem durch die Beibringung von Zusammenfassungen oder redigierten Textfassungen, Beschränkung der Offenlegung,
 Verfahren unter Ausschluss der Öffentlichkeit oder der Gegenpartei oder
-sonstige auf Grund des Statuts und der Verfahrens- und Beweisordnung zulässige Schutzmassnahmen.
-
-6. Wurden alle angemessenen Schritte unternommen, um die Angelegenheit auf
-dem Weg der Zusammenarbeit zu regeln, und gibt es nach Auffassung des Staates
 51
 
 0.312.1
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
+sonstige auf Grund des Statuts und der Verfahrens- und Beweisordnung zulässige Schutzmassnahmen.
+6. Wurden alle angemessenen Schritte unternommen, um die Angelegenheit auf
+dem Weg der Zusammenarbeit zu regeln, und gibt es nach Auffassung des Staates
 keine Möglichkeiten oder Voraussetzungen für die Bereitstellung oder Offenlegung
 der Informationen oder Unterlagen, ohne dass seine nationalen Sicherheitsinteressen
 beeinträchtigt werden, so teilt er dem Ankläger oder dem Gerichtshof die konkreten
 Gründe für seine Entscheidung mit, sofern nicht die konkrete Darlegung der Gründe
 selbst zwangsläufig zu einer Beeinträchtigung der nationalen Sicherheitsinteressen
 dieses Staates führen würde.
-7. Danach kann der Gerichtshof, sofern er entscheidet, dass die Beweismittel erheblich und für den Nachweis der Schuld oder Unschuld des Angeklagten erforderlich sind, folgende Massnahmen ergreifen:
+7. Danach kann der Gerichtshof, sofern er entscheidet, dass die Beweismittel erheblich und für den Nachweis der Schuld oder Unschuld des Angeklagten erforderlich
+sind, folgende Massnahmen ergreifen:
 a)
 
 Wird die Offenlegung der Informationen oder der Unterlage auf Grund eines Ersuchens um Zusammenarbeit nach Teil 9 oder unter den in Absatz 2 beschriebenen Umständen verlangt und hat der Staat den in Artikel 93
@@ -2946,18 +2982,19 @@ Informationen oder Unterlagen von Dritten
 
 Wird ein Vertragsstaat vom Gerichtshof ersucht, Unterlagen oder Informationen zur
 Verfügung zu stellen, die sich in seinem Gewahrsam, in seinem Besitz oder unter
-seiner Verfügungsgewalt befinden und die ihm von einem Staat, einer zwischenstaatlichen oder internationalen Organisation unter dem Vorbehalt der Vertraulicheit
-offengelegt worden sind, so ersucht er den Urheber um seine Zustimmung zu deren
-Offenlegung. Ist der Urheber ein Vertragsstaat, so gibt er entweder die Zustimmung
-zur Offenlegung der Informationen oder Unterlagen oder verpflichtet sich, vorbehaltlich des Artikels 72 die Frage der Offenlegung mit dem Gerichtshof zu regeln.
-Ist der Urheber kein Vertragsstaat und verweigert er die Zustimmung zur Offenlegung, so teilt der ersuchte Staat dem Gerichtshof mit, dass er wegen einer gegen52
+seiner Verfügungsgewalt befinden und die ihm von einem Staat, einer zwischenstaatlichen oder internationalen Organisation unter dem Vorbehalt der Vertraulichkeit offen gelegt worden sind, so ersucht er den Urheber um seine Zustimmung zu
+52
 
 Römer Statut des Internationalen Strafgerichtshofs
 
 0.312.1
 
-über dem Urheber zuvor eingegangenen Verpflichtung zur Geheimhaltung nicht in
-der Lage ist, die Unterlagen oder Informationen zur Verfügung zu stellen.
+deren Offenlegung. Ist der Urheber ein Vertragsstaat, so gibt er entweder die Zustimmung zur Offenlegung der Informationen oder Unterlagen oder verpflichtet
+sich, vorbehaltlich des Artikels 72 die Frage der Offenlegung mit dem Gerichtshof
+zu regeln. Ist der Urheber kein Vertragsstaat und verweigert er die Zustimmung zur
+Offenlegung, so teilt der ersuchte Staat dem Gerichtshof mit, dass er wegen einer
+gegenüber dem Urheber zuvor eingegangenen Verpflichtung zur Geheimhaltung
+nicht in der Lage ist, die Unterlagen oder Informationen zur Verfügung zu stellen.
 Art. 74
 
 Anforderungen an das Urteil
@@ -2968,13 +3005,15 @@ fallweise, soweit verfügbar, einen oder mehrere Ersatzrichter bestimmen, die de
 Verhandlung in jeder Phase beiwohnen und an die Stelle eines Mitglieds der Hauptverfahrenskammer treten, wenn dieses nicht in der Lage ist, weiter anwesend zu
 sein.
 2. Das Urteil der Hauptverfahrenskammer gründet sich auf ihre Beweiswürdigung
-und das gesamte Verfahren. Das Urteil darf nicht über die in der Anklage dargestellten Tatsachen und Umstände und etwaige Änderungen der Anklage hinausgehen. Der Gerichtshof darf seinem Urteil lediglich die Beweismittel zu Grunde legen, die während der Verhandlung beigebracht und vor ihm erörtert wurden.
+und das gesamte Verfahren. Das Urteil darf nicht über die in der Anklage dargestellten Tatsachen und Umstände und etwaige Änderungen der Anklage hinausgehen. Der Gerichtshof darf seinem Urteil lediglich die Beweismittel zu Grunde
+legen, die während der Verhandlung beigebracht und vor ihm erörtert wurden.
 3. Die Richter bemühen sich, ihr Urteil einstimmig zu fällen; gelingt dies nicht, so
 ergeht das Urteil durch die Mehrheit der Richter.
 4. Die Beratungen der Hauptverfahrenskammer bleiben geheim.
 5. Das Urteil ergeht schriftlich und enthält eine vollständige und begründete Darstellung der Ergebnisse der Beweiswürdigung und der Schlussfolgerungen der
-Hauptverfahrenskammer. Die Hauptverfahrenskammer erlässt ein einheitliches Urteil. Besteht keine Einstimmigkeit, so enthält das Urteil der Hauptverfahrenskammer
-die Auffassungen der Mehrheit und die der Minderheit. Das Urteil oder eine Zusammenfassung des Urteils wird in öffentlicher Sitzung verkündet.
+Hauptverfahrenskammer. Die Hauptverfahrenskammer erlässt ein einheitliches
+Urteil. Besteht keine Einstimmigkeit, so enthält das Urteil der Hauptverfahrenskammer die Auffassungen der Mehrheit und die der Minderheit. Das Urteil oder eine
+Zusammenfassung des Urteils wird in öffentlicher Sitzung verkündet.
 Art. 75
 
 Wiedergutmachung für die Opfer
@@ -2988,9 +3027,6 @@ Grundsätze nennt, auf Grund deren er tätig wird.
 2. Der Gerichtshof kann eine Anordnung unmittelbar gegen den Verurteilten erlassen, in der er die den Opfern oder in Bezug auf die Opfer zu leistende angemessene
 Wiedergutmachung, wie Rückerstattung, Entschädigung und Rehabilitierung, im
 Einzelnen festlegt.
-Gegebenenfalls kann der Gerichtshof anordnen, dass die zuerkannte Wiedergutmachung über den in Artikel 79 vorgesehenen Treuhandfonds erfolgt.
-3. Vor Erlass einer Anordnung nach diesem Artikel kann der Gerichtshof zu Eingaben seitens oder zu Gunsten des Verurteilten, der Opfer, anderer interessierter
-Personen oder interessierter Staaten auffordern, die er berücksichtigt.
 
 53
 
@@ -2998,6 +3034,9 @@ Personen oder interessierter Staaten auffordern, die er berücksichtigt.
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
+Gegebenenfalls kann der Gerichtshof anordnen, dass die zuerkannte Wiedergutmachung über den in Artikel 79 vorgesehenen Treuhandfonds erfolgt.
+3. Vor Erlass einer Anordnung nach diesem Artikel kann der Gerichtshof zu Eingaben seitens oder zu Gunsten des Verurteilten, der Opfer, anderer interessierter
+Personen oder interessierter Staaten auffordern, die er berücksichtigt.
 4. In Wahrnehmung seiner Befugnis nach diesem Artikel kann der Gerichtshof,
 nachdem eine Person wegen eines der Gerichtsbarkeit des Gerichtshofs unterliegenden Verbrechens verurteilt worden ist, entscheiden, ob es notwendig ist, Massnahmen nach Artikel 93 Absatz 1 treffen zu lassen, um eine von ihm nach dem vorliegenden Artikel erlassene Anordnung in Kraft zu setzen.
 5. Ein Vertragsstaat setzt eine nach diesem Artikel ergangene Entscheidung in
@@ -3012,10 +3051,12 @@ Strafspruch
 angemessene Strafe und berücksichtigt dabei die während der Verhandlung beigebrachten Beweismittel und die Anträge, die für den Strafspruch von Bedeutung sind.
 2. Sofern nicht Artikel 65 Anwendung findet und vor Abschluss der Verhandlung
 kann die Hauptverfahrenskammer aus eigener Initiative beziehungsweise muss sie
-auf Antrag des Anklägers oder des Angeklagten in Übereinstimmung mit der Verfahrens- und Beweisordnung eine weitere mündliche Verhandlung abhalten, um zusätzliche Beweismittel oder Anträge entgegenzunehmen, die für den Strafspruch von
-Bedeutung sind.
-3. Findet Absatz 2 Anwendung, so werden Eingaben nach Artikel 75 bei der in Absatz 2 genannten weiteren mündlichen Verhandlung und erforderlichenfalls bei jeder
-zusätzlichen mündlichen Verhandlung entgegengenommen.
+auf Antrag des Anklägers oder des Angeklagten in Übereinstimmung mit der Verfahrens- und Beweisordnung eine weitere mündliche Verhandlung abhalten, um
+zusätzliche Beweismittel oder Anträge entgegenzunehmen, die für den Strafspruch
+von Bedeutung sind.
+3. Findet Absatz 2 Anwendung, so werden Eingaben nach Artikel 75 bei der in
+Absatz 2 genannten weiteren mündlichen Verhandlung und erforderlichenfalls bei
+jeder zusätzlichen mündlichen Verhandlung entgegengenommen.
 4. Die Strafe wird in öffentlicher Sitzung und soweit möglich in Anwesenheit des
 Angeklagten verkündet.
 
@@ -3029,36 +3070,39 @@ eines in Artikel 5 dieses Statuts genannten Verbrechens verurteilt worden ist, e
 der folgenden Strafen verhängen:
 a)
 
-eine zeitlich begrenzte Freiheitsstrafe bis zu einer Höchstdauer von
-30 Jahren;
-
-b)
-
-eine lebenslange Freiheitsstrafe, wenn dies durch die aussergewöhnliche
-Schwere des Verbrechens und die persönlichen Verhältnisse des Verurteilten gerechtfertigt ist.
-
-2. Neben der Freiheitsstrafe kann der Gerichtshof Folgendes anordnen:
-a)
-
 54
 
-eine Geldstrafe nach den in der Verfahrens- und Beweisordnung enthaltenen
-Kriterien;
+eine zeitlich begrenzte Freiheitsstrafe bis zu einer Höchstdauer von
+30 Jahren;
 
 Römer Statut des Internationalen Strafgerichtshofs
 
 b)
 
-Art. 78
-
 0.312.1
+
+eine lebenslange Freiheitsstrafe, wenn dies durch die aussergewöhnliche
+Schwere des Verbrechens und die persönlichen Verhältnisse des Verurteilten
+gerechtfertigt ist.
+
+2. Neben der Freiheitsstrafe kann der Gerichtshof Folgendes anordnen:
+a)
+
+eine Geldstrafe nach den in der Verfahrens- und Beweisordnung enthaltenen
+Kriterien;
+
+b)
 
 die Einziehung des Erlöses, des Eigentums und der Vermögensgegenstände,
 die unmittelbar oder mittelbar aus diesem Verbrechen stammen, unbeschadet
 der Rechte gutgläubiger Dritter.
+
+Art. 78
+
 Festsetzung der Strafe
 
-1. Bei der Festsetzung der Strafe berücksichtigt der Gerichtshof in Übereinstimmung mit der Verfahrens- und Beweisordnung Faktoren wie die Schwere des Verbrechens und die persönlichen Verhältnisse des Verurteilten.
+1. Bei der Festsetzung der Strafe berücksichtigt der Gerichtshof in Übereinstimmung mit der Verfahrens- und Beweisordnung Faktoren wie die Schwere des
+Verbrechens und die persönlichen Verhältnisse des Verurteilten.
 2. Bei der Verhängung einer Freiheitsstrafe rechnet der Gerichtshof die auf Grund
 seiner Anordnung zuvor in Haft verbrachte Zeit an. Der Gerichtshof kann alle sonst
 im Zusammenhang mit dem Verhalten, das dem Verbrechen zu Grunde liegt, in Haft
@@ -3072,7 +3116,8 @@ Art. 79
 Treuhandfonds
 
 1. Auf Beschluss der Versammlung der Vertragsstaaten wird zu Gunsten der Opfer
-von Verbrechen, die der Gerichtsbarkeit des Gerichtshofs unterliegen, und der Angehörigen der Opfer ein Treuhandfonds errichtet.
+von Verbrechen, die der Gerichtsbarkeit des Gerichtshofs unterliegen, und der
+Angehörigen der Opfer ein Treuhandfonds errichtet.
 2. Der Gerichtshof kann anordnen, dass durch Geldstrafen oder Einziehung erlangte
 Gelder und sonstiges Eigentum auf Anordnung des Gerichtshofs an den Treuhandfonds überwiesen werden.
 3. Der Treuhandfonds wird nach Kriterien verwaltet, die von der Versammlung der
@@ -3086,6 +3131,12 @@ Dieser Teil lässt die Anwendung der in den einzelstaatlichen Rechtsvorschriften
 vorgesehenen Strafen durch die Staaten ebenso unberührt wie die Rechtsvorschriften
 von Staaten, welche die in diesem Teil vorgesehenen Strafen nicht kennen.
 
+55
+
+0.312.1
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
+
 Teil 8: Berufung und Wiederaufnahme
 Art. 81
 
@@ -3095,15 +3146,10 @@ Berufung gegen Frei- oder Schuldspruch oder gegen den Strafspruch
 a)
 
 Der Ankläger kann aus einem der folgenden Gründe Berufung einlegen:
-55
-
-0.312.1
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
-
 i) Verfahrensfehler,
 ii) fehlerhafte Tatsachenfeststellung oder
 iii) fehlerhafte Rechtsanwendung.
+
 b)
 
 Der Verurteilte oder zu seinen Gunsten der Ankläger kann aus einem der
@@ -3119,11 +3165,10 @@ Gegen den Strafspruch kann der Ankläger oder der Verurteilte in Übereinstimmun
 
 b)
 
-Gelangt der Gerichtshof aus Anlass einer Berufung gegen den Strafspruch zu
-der Auffassung, dass Gründe für eine vollständige oder teilweise Aufhebung
-des Schuldspruchs vorliegen, so kann er den Ankläger und den Verurteilten
-auffordern, Gründe nach Absatz 1 Buchstabe a oder b vorzubringen; er kann
-in Übereinstimmung mit Artikel 83 eine Entscheidung über den Schuldspruch fällen.
+Gelangt der Gerichtshof aus Anlass einer Berufung gegen den Strafspruch
+zu der Auffassung, dass Gründe für eine vollständige oder teilweise Aufhebung des Schuldspruchs vorliegen, so kann er den Ankläger und den Verurteilten auffordern, Gründe nach Absatz 1 Buchstabe a oder b vorzubringen;
+er kann in Übereinstimmung mit Artikel 83 eine Entscheidung über den
+Schuldspruch fällen.
 
 c)
 
@@ -3134,14 +3179,13 @@ Buchstabe a vorliegen.
 
 3. a)
 
-Soweit die Hauptverfahrenskammer nichts anderes anordnet, bleibt ein Verurteilter während des Berufungsverfahrens in Haft.
+Soweit die Hauptverfahrenskammer nichts anderes anordnet, bleibt ein
+Verurteilter während des Berufungsverfahrens in Haft.
 
 b)
 
 Überschreitet die Haftzeit eines Verurteilten die verhängte Freiheitsstrafe, so
-wird er freigelassen; hat indessen der Ankläger ebenfalls Berufung eingelegt,
-so kann die Haftentlassung nach Massgabe der unter Buchstabe c genannten
-Bedingungen erfolgen.
+wird er freigelassen; hat indessen der Ankläger ebenfalls Berufung eingelegt, so kann die Haftentlassung nach Massgabe der unter Buchstabe c genannten Bedingungen erfolgen.
 
 c)
 
@@ -3149,20 +3193,23 @@ Im Fall eines Freispruchs wird der Angeklagte vorbehaltlich der folgenden
 Bestimmungen sofort freigelassen:
 i) unter aussergewöhnlichen Umständen und mit Rücksicht unter anderem
 auf die konkrete Fluchtgefahr, die Schwere der zur Last gelegten Straftat und die Wahrscheinlichkeit eines erfolgreichen Ausgangs der Berufung kann die Hauptverfahrenskammer auf Antrag des Anklägers den
-Freigesprochenen während des Berufungsverfahrens weiterhin in Haft
-halten;
-ii) gegen eine Entscheidung der Hauptverfahrenskammer nach Buchstabe c Ziffer i kann in Übereinstimmung mit der Verfahrens- und Beweisordnung Beschwerde eingelegt werden.
 
-4. Vorbehaltlich des Absatzes 3 Buchstaben a und b wird die Vollstreckung des
-Urteils beziehungsweise der Strafe während der zulässigen Berufungsfrist und für
-die Dauer des Berufungsverfahrens ausgesetzt.
 56
 
 Römer Statut des Internationalen Strafgerichtshofs
 
-Art. 82
+ii)
 
 0.312.1
+
+Freigesprochenen während des Berufungsverfahrens weiterhin in Haft
+halten;
+gegen eine Entscheidung der Hauptverfahrenskammer nach Buchstabe c Ziffer i kann in Übereinstimmung mit der Verfahrens- und Beweisordnung Beschwerde eingelegt werden.
+
+4. Vorbehaltlich des Absatzes 3 Buchstaben a und b wird die Vollstreckung des
+Urteils beziehungsweise der Strafe während der zulässigen Berufungsfrist und für
+die Dauer des Berufungsverfahrens ausgesetzt.
+Art. 82
 
 Beschwerde gegen sonstige Entscheidungen
 
@@ -3183,9 +3230,9 @@ eigener Initiative tätig zu werden;
 
 d)
 
-eine Entscheidung betreffend eine Frage, welche die faire und zügige
-Durchführung des Verfahrens oder das Ergebnis des Hauptverfahrens massgeblich beeinflussen würde und deren sofortige Regelung durch die Berufungskammer das Verfahren nach Auffassung der Vorverfahrenskammer
-oder der Hauptverfahrenskammer wesentlich voranbringen kann.
+eine Entscheidung betreffend eine Frage, welche die faire und zügige Durchführung des Verfahrens oder das Ergebnis des Hauptverfahrens massgeblich
+beeinflussen würde und deren sofortige Regelung durch die Berufungskammer das Verfahren nach Auffassung der Vorverfahrenskammer oder der
+Hauptverfahrenskammer wesentlich voranbringen kann.
 
 2. Gegen eine Entscheidung der Vorverfahrenskammer nach Artikel 57 Absatz 3
 Buchstabe d kann der betroffene Staat beziehungsweise der Ankläger mit Zustimmung der Vorverfahrenskammer Beschwerde einlegen. Über die Beschwerde wird
@@ -3200,8 +3247,16 @@ Berufungsverfahren
 
 1. Für die Zwecke eines Verfahrens nach Artikel 81 und diesem Artikel verfügt die
 Berufungskammer über alle Befugnisse der Hauptverfahrenskammer.
-2. Befindet die Berufungskammer, dass es dem Verfahren, gegen das Berufung eingelegt wurde, in einer Weise an Fairness mangelte, dass die Verlässlichkeit des Urteils oder des Strafspruchs beeinträchtigt wurde, oder dass das Urteil oder der
-Strafspruch, gegen die Berufung eingelegt wurde, durch fehlerhafte Tatsachenfeststellung, fehlerhafte Rechtsanwendung oder Verfahrensfehler wesentlich beeinträchtigt wurde, so kann sie
+2. Befindet die Berufungskammer, dass es dem Verfahren, gegen das Berufung
+eingelegt wurde, in einer Weise an Fairness mangelte, dass die Verlässlichkeit des
+Urteils oder des Strafspruchs beeinträchtigt wurde, oder dass das Urteil oder der
+Strafspruch, gegen die Berufung eingelegt wurde, durch fehlerhafte Tatsachenfest57
+
+0.312.1
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
+
+stellung, fehlerhafte Rechtsanwendung oder Verfahrensfehler wesentlich beeinträchtigt wurde, so kann sie
 a)
 
 das Urteil oder den Strafspruch aufheben oder abändern oder
@@ -3211,22 +3266,15 @@ b)
 eine neue Verhandlung vor einer anderen Hauptverfahrenskammer anordnen.
 
 Zu diesem Zweck kann die Berufungskammer eine Tatsachenfrage an die ursprüngliche Hauptverfahrenskammer zur Entscheidung und entsprechenden Berichterstattung zurückverweisen, oder sie kann selbst Beweis erheben, um die Frage zu entscheiden. Wenn nur der Verurteilte oder zu seinen Gunsten der Ankläger Berufung
-
-57
-
-0.312.1
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
-
-gegen das Urteil oder den Strafspruch eingelegt hat, kann das Urteil oder der
-Strafspruch nicht zum Nachteil des Verurteilten abgeändert werden.
+gegen das Urteil oder den Strafspruch eingelegt hat, kann das Urteil oder der Strafspruch nicht zum Nachteil des Verurteilten abgeändert werden.
 3. Stellt die Berufungskammer bei einer Berufung gegen den Strafspruch fest, dass
 das Strafmass in keinem Verhältnis zum Verbrechen steht, so kann sie das Strafmass
 in Übereinstimmung mit Teil 7 abändern.
 4. Das Urteil der Berufungskammer ergeht mit der Stimmenmehrheit der Richter; es
 wird in öffentlicher Sitzung verkündet. Das Urteil enthält eine Urteilsbegründung.
 Besteht keine Einstimmigkeit, so enthält das Urteil die Auffassungen der Mehrheit
-und die der Minderheit, doch können die Richter auch persönliche oder abweichende Meinungen zu Rechtsfragen abgeben.
+und die der Minderheit, doch können die Richter auch persönliche oder abweichende
+Meinungen zu Rechtsfragen abgeben.
 5. Die Berufungskammer kann ihr Urteil in Abwesenheit des Freigesprochenen oder
 des Verurteilten verkünden.
 Art. 84
@@ -3240,6 +3288,9 @@ ausdrücklich schriftliche Anweisungen erhalten hat, einen solchen Antrag zu ste
 oder zu Gunsten des Verurteilten der Ankläger können bei der Berufungskammer
 einen Antrag auf Wiederaufnahme des Verfahrens hinsichtlich des rechtskräftigen
 Schuldspruchs oder Strafspruchs stellen mit der Begründung, dass
+
+58
+
 a)
 
 neue Beweismittel bekannt geworden sind, die
@@ -3258,7 +3309,12 @@ ein oder mehrere an dem Schuldspruch oder der Bestätigung der Anklage
 beteiligte Richter in dieser Sache eine so schwere Verfehlung oder Amtspflichtverletzung begangen haben, dass ihre Amtsenthebung nach Artikel 46
 gerechtfertigt ist.
 
-2. Die Berufungskammer verwirft den Wiederaufnahmeantrag, wenn sie ihn für unbegründet hält. Erachtet sie den Antrag als begründet, so kann sie je nach Sachlage
+Römer Statut des Internationalen Strafgerichtshofs
+
+0.312.1
+
+2. Die Berufungskammer verwirft den Wiederaufnahmeantrag, wenn sie ihn für
+unbegründet hält. Erachtet sie den Antrag als begründet, so kann sie je nach Sachlage
 a)
 
 die ursprüngliche Hauptverfahrenskammer wieder einberufen;
@@ -3272,26 +3328,22 @@ c)
 selbst die Zuständigkeit für die Angelegenheit behalten,
 
 mit dem Ziel, nach Anhörung der Parteien in einer der Verfahrens- und Beweisordnung entsprechenden Weise zu entscheiden, ob das Urteil revidiert werden soll.
-
-58
-
-Römer Statut des Internationalen Strafgerichtshofs
-
 Art. 85
-
-0.312.1
 
 Entschädigung an Festgenommene oder Verurteilte
 
-1. Jeder, der unrechtmässig festgenommen oder in Haft gehalten worden ist, hat einen Anspruch auf Entschädigung.
+1. Jeder, der unrechtmässig festgenommen oder in Haft gehalten worden ist, hat
+einen Anspruch auf Entschädigung.
 2. Ist jemand wegen einer strafbaren Handlung rechtskräftig verurteilt und ist das
 Urteil später aufgehoben worden, weil eine neue oder neu bekannt gewordene Tatsache schlüssig beweist, dass ein Fehlurteil vorlag, so ist derjenige, der auf Grund
-eines solchen Urteils eine Strafe verbüsst hat, nach rechtlichen Vorschriften zu entschädigen, sofern nicht nachgewiesen wird, dass das nicht rechtzeitige Bekanntwerden der betreffenden Tatsache ganz oder teilweise ihm zuzuschreiben ist.
+eines solchen Urteils eine Strafe verbüsst hat, nach rechtlichen Vorschriften zu
+entschädigen, sofern nicht nachgewiesen wird, dass das nicht rechtzeitige Bekanntwerden der betreffenden Tatsache ganz oder teilweise ihm zuzuschreiben ist.
 3. Unter aussergewöhnlichen Umständen kann der Gerichtshof, wenn er schlüssige
 Tatsachen feststellt, aus denen hervorgeht, dass es zu einem schwer wiegenden und
 offenkundigen Fehlurteil gekommen ist, nach eigenem Ermessen in Übereinstimmung mit den in der Verfahrens- und Beweisordnung vorgesehenen Kriterien einer
 Person Entschädigung zuerkennen, die nach einem rechtskräftigen Freispruch oder
-einer aus diesem Grund erfolgten Verfahrenseinstellung aus der Haft entlassen worden ist.
+einer aus diesem Grund erfolgten Verfahrenseinstellung aus der Haft entlassen
+worden ist.
 
 Teil 9: Internationale Zusammenarbeit und Rechtshilfe
 Art. 86
@@ -3307,33 +3359,35 @@ Ersuchen um Zusammenarbeit: Allgemeine Bestimmungen
 
 1. a)
 
-Der Gerichtshof ist befugt, die Vertragsstaaten um Zusammenarbeit zu ersuchen. Diese Ersuchen werden auf diplomatischem oder jedem sonstigen geeigneten Weg übermittelt, den die Vertragsstaaten bei der Ratifikation, Annahme oder Genehmigung des Statuts oder dem Beitritt dazu festlegen.
+Der Gerichtshof ist befugt, die Vertragsstaaten um Zusammenarbeit zu
+ersuchen. Diese Ersuchen werden auf diplomatischem oder jedem sonstigen
+geeigneten Weg übermittelt, den die Vertragsstaaten bei der Ratifikation,
+Annahme oder Genehmigung des Statuts oder dem Beitritt dazu festlegen.
 Spätere Änderungen der Festlegung werden von jedem Vertragsstaat in
 Übereinstimmung mit der Verfahrens- und Beweisordnung vorgenommen.
-
-b)
-
-Gegebenenfalls können unbeschadet des Buchstabens a die Ersuchen auch
-über die Internationale Kriminalpolizeiliche Organisation oder eine geeignete Regionalorganisation übermittelt werden.
-
-2. Ersuchen um Zusammenarbeit und alle zu ihrer Begründung beigefügten Unterlagen werden in einer Amtssprache des ersuchten Staates oder einer der Arbeitssprachen des Gerichtshofs abgefasst, oder sie werden von einer Übersetzung in eine dieser Sprachen begleitet, entsprechend der Wahl, die der Staat bei der Ratifikation,
-Annahme oder Genehmigung des Statuts oder dem Beitritt dazu getroffen hat.
-Spätere Änderungen dieser Wahl werden in Übereinstimmung mit der Verfahrensund Beweisordnung vorgenommen.
 
 59
 
 0.312.1
+b)
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
+Gegebenenfalls können unbeschadet des Buchstabens a die Ersuchen auch
+über die Internationale Kriminalpolizeiliche Organisation oder eine geeignete Regionalorganisation übermittelt werden.
+
+2. Ersuchen um Zusammenarbeit und alle zu ihrer Begründung beigefügten Unterlagen werden in einer Amtssprache des ersuchten Staates oder einer der Arbeitssprachen des Gerichtshofs abgefasst, oder sie werden von einer Übersetzung in eine
+dieser Sprachen begleitet, entsprechend der Wahl, die der Staat bei der Ratifikation,
+Annahme oder Genehmigung des Statuts oder dem Beitritt dazu getroffen hat.
+Spätere Änderungen dieser Wahl werden in Übereinstimmung mit der Verfahrensund Beweisordnung vorgenommen.
 3. Der ersuchte Staat behandelt ein Ersuchen um Zusammenarbeit und alle zu seiner
 Begründung beigefügten Unterlagen vertraulich, soweit eine Offenlegung nicht für
 die Erledigung des Ersuchens erforderlich ist.
 4. In Bezug auf die nach diesem Teil gestellten Rechtshilfeersuchen kann der Gerichtshof alle notwendigen Massnahmen treffen, einschliesslich Massnahmen zum
 Schutz von Informationen, um die Sicherheit oder das körperliche oder seelische
 Wohl der Opfer, möglichen Zeugen und deren Angehörigen zu gewährleisten. Der
-Gerichtshof kann darum ersuchen, dass alle nach diesem Teil zur Verfügung gestellten Informationen in einer Weise bereitgestellt und gehandhabt werden, welche
-die Sicherheit und das körperliche oder seelische Wohl der Opfer, möglicher Zeugen
+Gerichtshof kann darum ersuchen, dass alle nach diesem Teil zur Verfügung gestellten Informationen in einer Weise bereitgestellt und gehandhabt werden, welche die
+Sicherheit und das körperliche oder seelische Wohl der Opfer, möglicher Zeugen
 und deren Angehöriger schützt.
 5. a)
 
@@ -3354,7 +3408,14 @@ Wahrnehmung seiner Aufgaben und Befugnisse auf Grund dieses Statuts, so kann
 der Gerichtshof eine entsprechende Feststellung treffen und die Angelegenheit der
 Versammlung der Vertragsstaaten oder, wenn der Sicherheitsrat die Angelegenheit
 dem Gerichtshof unterbreitet hat, dem Sicherheitsrat übergeben.
+
+60
+
+Römer Statut des Internationalen Strafgerichtshofs
+
 Art. 88
+
+0.312.1
 
 Nach innerstaatlichem Recht zur Verfügung stehende Verfahren
 
@@ -3365,21 +3426,16 @@ Art. 89
 
 Überstellung von Personen an den Gerichtshof
 
-1. Der Gerichtshof kann jedem Staat, in dessen Hoheitsgebiet sich eine Person vermutlich befindet, ein Ersuchen um Festnahme und Überstellung dieser Person samt
-den in Artikel 91 genannten zu seiner Begründung beigefügten Unterlagen übermitteln und diesen Staat um Zusammenarbeit bei der Festnahme und Überstellung der
-Person ersuchen. Die Vertragsstaaten leisten Ersuchen um Festnahme und Über-
-
-60
-
-Römer Statut des Internationalen Strafgerichtshofs
-
-0.312.1
-
-stellung in Übereinstimmung mit diesem Teil und den in ihrem innerstaatlichen
+1. Der Gerichtshof kann jedem Staat, in dessen Hoheitsgebiet sich eine Person
+vermutlich befindet, ein Ersuchen um Festnahme und Überstellung dieser Person
+samt den in Artikel 91 genannten zu seiner Begründung beigefügten Unterlagen
+übermitteln und diesen Staat um Zusammenarbeit bei der Festnahme und Überstellung der Person ersuchen. Die Vertragsstaaten leisten Ersuchen um Festnahme und
+Überstellung in Übereinstimmung mit diesem Teil und den in ihrem innerstaatlichen
 Recht vorgesehenen Verfahren Folge.
 2. Ficht die Person, um deren Überstellung ersucht wurde, vor einem innerstaatlichen Gericht auf der Grundlage des in Artikel 20 festgelegten Grundsatzes ne bis in
 idem die Überstellung an, so konsultiert der ersuchte Staat sofort den Gerichtshof,
-um festzustellen, ob eine entsprechende Entscheidung über die Zulässigkeit ergangen ist. Ist die Sache zulässig, so fährt der ersuchte Staat mit der Erledigung des Ersuchens fort. Steht eine Zulässigkeitsentscheidung noch aus, so kann der ersuchte
+um festzustellen, ob eine entsprechende Entscheidung über die Zulässigkeit ergangen ist. Ist die Sache zulässig, so fährt der ersuchte Staat mit der Erledigung des
+Ersuchens fort. Steht eine Zulässigkeitsentscheidung noch aus, so kann der ersuchte
 Staat die Erledigung des Ersuchens um Überstellung so lange aufschieben, bis der
 Gerichtshof eine Entscheidung über die Zulässigkeit fällt.
 3. a)
@@ -3412,15 +3468,6 @@ Kommt es zu einer unvorhergesehenen Zwischenlandung im Hoheitsgebiet
 des Durchbeförderungsstaats, so kann dieser Staat den Gerichtshof um ein
 Durchbeförderungsersuchen nach Buchstabe b ersuchen. Der Durchbeförderungsstaat hält die beförderte Person so lange in Haft, bis das Durchbeförderungsersuchen eingetroffen und die Durchbeförderung erfolgt ist; die Haft
 im Sinne dieses Buchstabens darf 96 Stunden von der unvorhergesehenen
-Zwischenlandung an nicht überschreiten, es sei denn, das Ersuchen geht innerhalb dieser Frist ein.
-
-4. Wird im ersuchten Staat gegen die gesuchte Person gerichtlich vorgegangen oder
-verbüsst sie dort eine Strafe wegen eines anderen Verbrechens als desjenigen, dessentwegen die Überstellung an den Gerichtshof verlangt wird, so konsultiert der ersuchte Staat den Gerichtshof, nachdem er beschlossen hat, dem Ersuchen stattzugeben.
-Art. 90
-
-Konkurrierende Ersuchen
-
-1. Ein Vertragsstaat, der ein Ersuchen des Gerichtshofs um Überstellung einer Person nach Artikel 89 und ausserdem von einem anderen Staat ein Ersuchen um Auslieferung derselben Person wegen desselben Verhaltens erhält, das die Grundlage für
 
 61
 
@@ -3428,7 +3475,18 @@ Konkurrierende Ersuchen
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
-das Verbrechen bildet, dessentwegen der Gerichtshof um die Überstellung der Person ersucht, teilt dies dem Gerichtshof und dem ersuchenden Staat mit.
+Zwischenlandung an nicht überschreiten, es sei denn, das Ersuchen geht innerhalb dieser Frist ein.
+4. Wird im ersuchten Staat gegen die gesuchte Person gerichtlich vorgegangen oder
+verbüsst sie dort eine Strafe wegen eines anderen Verbrechens als desjenigen, dessentwegen die Überstellung an den Gerichtshof verlangt wird, so konsultiert der
+ersuchte Staat den Gerichtshof, nachdem er beschlossen hat, dem Ersuchen stattzugeben.
+Art. 90
+
+Konkurrierende Ersuchen
+
+1. Ein Vertragsstaat, der ein Ersuchen des Gerichtshofs um Überstellung einer
+Person nach Artikel 89 und ausserdem von einem anderen Staat ein Ersuchen um
+Auslieferung derselben Person wegen desselben Verhaltens erhält, das die Grundlage für das Verbrechen bildet, dessentwegen der Gerichtshof um die Überstellung der
+Person ersucht, teilt dies dem Gerichtshof und dem ersuchenden Staat mit.
 2. Ist der ersuchende Staat ein Vertragsstaat, so räumt der ersuchte Staat dem Ersuchen des Gerichtshofs Vorrang ein, wenn
 a)
 
@@ -3440,21 +3498,28 @@ b)
 der Gerichtshof die unter Buchstabe a beschriebene Entscheidung auf Grund
 der Mitteilung des ersuchten Staates nach Absatz 1 trifft.
 
-3. Wurde keine Entscheidung nach Absatz 2 Buchstabe a getroffen, so kann der ersuchte Staat nach eigenem Ermessen bis zur Entscheidung des Gerichtshofs nach
+3. Wurde keine Entscheidung nach Absatz 2 Buchstabe a getroffen, so kann der
+ersuchte Staat nach eigenem Ermessen bis zur Entscheidung des Gerichtshofs nach
 Absatz 2 Buchstabe b das Auslieferungsersuchen des ersuchenden Staates weiterbehandeln, liefert die Person jedoch nicht aus, bis der Gerichtshof entschieden hat,
 dass die Sache unzulässig ist. Die Entscheidung des Gerichtshofs wird beschleunigt
 gefällt.
 4. Handelt es sich beim ersuchenden Staat um einen Staat, der nicht Vertragspartei
 dieses Statuts ist, so räumt der ersuchte Staat, sofern er nicht völkerrechtlich verpflichtet ist, die Person an den ersuchenden Staat auszuliefern, dem Überstellungsersuchen des Gerichtshofs Vorrang ein, wenn der Gerichtshof entschieden hat, dass
 die Sache zulässig ist.
-5. Hat der Gerichtshof nicht entschieden, dass eine Sache nach Absatz 4 zulässig
-ist, so kann der ersuchte Staat nach eigenem Ermessen das Auslieferungsersuchen
-des ersuchenden Staates weiterbehandeln.
-6. Findet Absatz 4 Anwendung, ist der ersuchte Staat jedoch völkerrechtlich verpflichtet, die Person an den ersuchenden Staat, der nicht Vertragspartei dieses Statuts ist, auszuliefern, so entscheidet der ersuchte Staat, ob er die Person an den Gerichtshof überstellt oder an den ersuchenden Staat ausliefert. Bei seiner
-Entscheidung berücksichtigt der ersuchte Staat alle massgeblichen Umstände, insbesondere, jedoch nicht ausschliesslich,
+5. Hat der Gerichtshof nicht entschieden, dass eine Sache nach Absatz 4 zulässig ist,
+so kann der ersuchte Staat nach eigenem Ermessen das Auslieferungsersuchen des
+ersuchenden Staates weiterbehandeln.
+6. Findet Absatz 4 Anwendung, ist der ersuchte Staat jedoch völkerrechtlich verpflichtet, die Person an den ersuchenden Staat, der nicht Vertragspartei dieses Statuts ist, auszuliefern, so entscheidet der ersuchte Staat, ob er die Person an den
+Gerichtshof überstellt oder an den ersuchenden Staat ausliefert. Bei seiner Entscheidung berücksichtigt der ersuchte Staat alle massgeblichen Umstände, insbesondere,
+jedoch nicht ausschliesslich,
 a)
+62
 
 das jeweilige Datum der Ersuchen,
+
+Römer Statut des Internationalen Strafgerichtshofs
+
+0.312.1
 
 b)
 
@@ -3467,19 +3532,15 @@ die Möglichkeit einer späteren Überstellung der Person zwischen dem Gerichtsh
 
 7. Erhält ein Vertragsstaat vom Gerichtshof ein Ersuchen um Überstellung einer
 Person und ausserdem von einem Staat ein Ersuchen um Auslieferung derselben
-Person wegen eines anderen Verhaltens als desjenigen, das den Tatbestand des Verbrechens erfüllt, dessentwegen der Gerichtshof die Überstellung der Person verlangt,
+Person wegen eines anderen Verhaltens als desjenigen, das den Tatbestand des
+Verbrechens erfüllt, dessentwegen der Gerichtshof die Überstellung der Person
+verlangt,
 a)
-
-62
 
 so räumt der ersuchte Staat, soweit er nicht völkerrechtlich verpflichtet ist,
 die Person an den ersuchenden Staat auszuliefern, dem Ersuchen des Gerichtshofs Vorrang ein;
 
-Römer Statut des Internationalen Strafgerichtshofs
-
 b)
-
-0.312.1
 
 so entscheidet der ersuchte Staat, sofern er völkerrechtlich verpflichtet ist,
 die Person an den ersuchenden Staat auszuliefern, ob er die Person an den
@@ -3517,6 +3578,12 @@ zu tun; diese Vorschriften sollen jedoch keine grössere Belastung als die auf
 Auslieferungsersuchen auf Grund von Verträgen oder Vereinbarungen zwischen dem ersuchten Staat und anderen Staaten anwendbaren Vorschriften
 darstellen; sie sollen vielmehr unter Berücksichtigung des besonderen Charakters des Gerichtshofs möglichst eine geringere Belastung darstellen.
 
+63
+
+0.312.1
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
+
 3. Ein Ersuchen um Festnahme und Überstellung eines bereits Verurteilten enthält
 beziehungsweise wird begleitet durch
 a)
@@ -3541,13 +3608,6 @@ bereits verbüsste und die noch zu verbüssende Freiheitsstrafe.
 4. Auf Ersuchen des Gerichtshofs konsultiert ein Vertragsstaat den Gerichtshof
 entweder allgemein oder in Bezug auf eine bestimmte Angelegenheit hinsichtlich
 aller Vorschriften seines innerstaatlichen Rechts, die nach Absatz 2 Buchstabe c
-
-63
-
-0.312.1
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
-
 Anwendung finden können. Dabei setzt der Vertragsstaat den Gerichtshof von den
 besonderen Vorschriften seines innerstaatlichen Rechts in Kenntnis.
 Art. 92
@@ -3579,19 +3639,24 @@ eine Erklärung, dass ein Überstellungsersuchen nachgereicht werden wird.
 
 3. Eine vorläufig festgenommene Person kann aus der Haft entlassen werden, wenn
 der ersuchte Staat das Überstellungsersuchen und die in Artikel 91 genannten Unterlagen nicht innerhalb der in der Verfahrens- und Beweisordnung vorgesehenen Fristen
-erhalten hat. Die Person kann jedoch vor Ablauf dieser Frist der Überstellung zustimmen, wenn das Recht des ersuchten Staates dies zulässt. In diesem Fall nimmt der ersuchte Staat ihre Überstellung an den Gerichtshof so bald wie möglich vor.
+erhalten hat. Die Person kann jedoch vor Ablauf dieser Frist der Überstellung zustimmen, wenn das Recht des ersuchten Staates dies zulässt. In diesem Fall nimmt der
+ersuchte Staat ihre Überstellung an den Gerichtshof so bald wie möglich vor.
 4. Die Tatsache, dass die gesuchte Person nach Absatz 3 aus der Haft entlassen
 wurde, schliesst ihre spätere Festnahme und Überstellung nicht aus, wenn das Überstellungsersuchen und die beigefügten Unterlagen zu einem späteren Zeitpunkt
 übermittelt werden.
+
+64
+
+Römer Statut des Internationalen Strafgerichtshofs
+
 Art. 93
+
+0.312.1
 
 Andere Formen der Zusammenarbeit
 
 1. Die Vertragsstaaten entsprechen in Übereinstimmung mit diesem Teil und nach
 den im innerstaatlichen Recht vorgesehenen Verfahren den Ersuchen des Gerichtshofs um die nachstehenden Formen der Rechtshilfe im Zusammenhang mit Ermittlungen oder Strafverfolgungen:
-
-64
-
 a)
 
 Identifizierung und Feststellung des Verbleibs von Personen oder Lokalisierung von Gegenständen,
@@ -3600,13 +3665,9 @@ b)
 
 Beweisaufnahme, einschliesslich beeideter Zeugenaussagen, und Beibringung von Beweismitteln, einschliesslich Sachverständigengutachten und Berichten, die der Gerichtshof benötigt,
 
-Römer Statut des Internationalen Strafgerichtshofs
-
-0.312.1
-
 c)
 
-Einvernahme59 von Personen, gegen die ermittelt wird oder die strafrechtlich
+Einvernahme55 von Personen, gegen die ermittelt wird oder die strafrechtlich
 verfolgt werden,
 
 d)
@@ -3624,8 +3685,7 @@ zeitweilige Übergabe von Personen nach Absatz 7,
 
 g)
 
-Untersuchung von Orten oder Stätten, einschliesslich Exhumierung und
-Untersuchung von Grabstätten,
+Untersuchung von Orten oder Stätten, einschliesslich Exhumierung und Untersuchung von Grabstätten,
 
 h)
 
@@ -3654,10 +3714,22 @@ die der Gerichtsbarkeit des Gerichtshofs unterliegen, und deren strafrechtliche 
 
 2. Der Gerichtshof ist befugt, einem vor dem Gerichtshof erscheinenden Zeugen
 oder Sachverständigen die Zusicherung zu geben, dass er wegen einer Handlung
-oder Unterlassung, die vor seiner Abreise aus dem ersuchten Staat erfolgte, vom Gerichtshof nicht strafrechtlich verfolgt, in Haft genommen oder einer sonstigen Einschränkung seiner persönlichen Freiheit unterworfen wird.
+oder Unterlassung, die vor seiner Abreise aus dem ersuchten Staat erfolgte, vom
+Gerichtshof nicht strafrechtlich verfolgt, in Haft genommen oder einer sonstigen
+Einschränkung seiner persönlichen Freiheit unterworfen wird.
 3. Ist die Durchführung einer in einem Ersuchen nach Absatz 1 genannten besonderen Rechtshilfemassnahme im ersuchten Staat auf Grund eines bestehenden, allgemein gültigen wesentlichen Rechtsgrundsatzes verboten, so konsultiert der ersuchte
 Staat umgehend den Gerichtshof, um zu versuchen, die Angelegenheit zu regeln.
-Dabei sollte geprüft werden, ob die Rechtshilfe auf andere Weise oder unter bestimmten Bedingungen geleistet werden kann. Kann die Angelegenheit auch nach
+Dabei sollte geprüft werden, ob die Rechtshilfe auf andere Weise oder unter be55
+
+D, A: Vernehmung
+
+65
+
+0.312.1
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
+
+stimmten Bedingungen geleistet werden kann. Kann die Angelegenheit auch nach
 den Konsultationen nicht geregelt werden, so ändert der Gerichtshof das Ersuchen
 soweit erforderlich ab.
 4. Ein Vertragsstaat kann ein Rechtshilfeersuchen nur dann nach Artikel 72 ganz
@@ -3668,23 +3740,13 @@ ersuchte Staat, ob die Rechtshilfe unter bestimmten Bedingungen oder zu einem
 späteren Zeitpunkt oder auf andere Art und Weise geleistet werden kann; nimmt der
 Gerichtshof oder der Ankläger jedoch die Rechtshilfe unter diesen Bedingungen an,
 so muss sich der Gerichtshof oder der Ankläger an diese Bedingungen halten.
-59
-
-D, A: Vernehmung
-
-65
-
-0.312.1
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
-
 6. Wird ein Rechtshilfeersuchen abgelehnt, so setzt der ersuchte Vertragsstaat den
 Gerichtshof oder den Ankläger umgehend von den Gründen für die Ablehnung in
 Kenntnis.
 7. a)
 
 Der Gerichtshof kann um zeitweilige Übergabe eines Häftlings zum Zweck
-der Identifizierung, der Einvernahme60 oder einer sonstigen Form der
+der Identifizierung, der Einvernahme56 oder einer sonstigen Form der
 Rechtshilfe ersuchen. Der Häftling kann unter den folgenden Bedingungen
 übergeben werden:
 i) er gibt aus freien Stücken in Kenntnis sämtlicher Umstände seine Zustimmung zur Übergabe, und
@@ -3714,17 +3776,24 @@ der Offenlegung dieser Unterlagen oder Informationen zustimmen. Sie können soda
 
 9. a)
 
+56
+
+66
+
 i)
+
+Erhält ein Vertragsstaat vom Gerichtshof und im Rahmen einer völkerrechtlichen Verpflichtung von einem anderen Staat konkurrierende Ersuchen zu einem anderen Zweck als zur Überstellung oder Auslieferung, so bemüht sich der Vertragsstaat nach Rücksprache mit dem
+Gerichtshof und dem anderen Staat, beiden Ersuchen nachzukommen,
+
+D, A: Vernehmung
+
+Römer Statut des Internationalen Strafgerichtshofs
 
 ii)
 b)
 
-60
+0.312.1
 
-66
-
-Erhält ein Vertragsstaat vom Gerichtshof und im Rahmen einer völkerrechtlichen Verpflichtung von einem anderen Staat konkurrierende Ersuchen zu einem anderen Zweck als zur Überstellung oder Auslieferung, so bemüht sich der Vertragsstaat nach Rücksprache mit dem
-Gerichtshof und dem anderen Staat, beiden Ersuchen nachzukommen,
 indem er, soweit erforderlich, das eine oder das andere Ersuchen zurückstellt oder Bedingungen damit verknüpft.
 Andernfalls werden konkurrierende Ersuchen nach den in Artikel 90
 festgelegten Grundsätzen geregelt.
@@ -3732,12 +3801,6 @@ festgelegten Grundsätzen geregelt.
 Betrifft das Ersuchen des Gerichtshofs jedoch Informationen, Eigentum oder
 Personen, die auf Grund einer internationalen Übereinkunft der Verfügungsgewalt eines Drittstaats oder einer internationalen Organisation unterliegen,
 so setzt der ersuchte Staat den Gerichtshof davon in Kenntnis; der Gerichtshof richtet sein Ersuchen dann an den Drittstaat oder die internationale Organisation.
-
-D, A: Vernehmung
-
-Römer Statut des Internationalen Strafgerichtshofs
-
-0.312.1
 
 10. a) Der Gerichtshof kann auf entsprechendes Ersuchen mit einem Vertragsstaat
 zusammenarbeiten und ihm Rechtshilfe leisten, wenn dieser Staat Ermittlungen oder ein Verfahren durchführt wegen eines Verhaltens, das den Tatbestand eines der Gerichtsbarkeit des Gerichtshofs unterliegenden Verbrechens oder eines schweren Verbrechens nach dem innerstaatlichen Recht des
@@ -3749,10 +3812,8 @@ i)
 ii)
 
 Die nach Buchstabe a geleistete Rechtshilfe umfasst unter anderem
-a. die Übermittlung von Erklärungen, Unterlagen oder sonstigen
-Beweismitteln, die im Lauf der Ermittlungen oder des Verfahrens
-erlangt worden sind, welche der Gerichtshof durchgeführt hat, und
-b. die Einvernahme61 einer auf Anordnung des Gerichtshofs inhaftierten Person;
+a. die Übermittlung von Erklärungen, Unterlagen oder sonstigen Beweismitteln, die im Lauf der Ermittlungen oder des Verfahrens erlangt worden sind, welche der Gerichtshof durchgeführt hat, und
+b. die Einvernahme57 einer auf Anordnung des Gerichtshofs inhaftierten Person;
 im Fall der Rechtshilfe nach Ziffer i Unterabsatz a gilt Folgendes:
 a. Wurden die Unterlagen oder sonstigen Beweismittel mit Hilfe eines Staates erlangt, so bedarf die Übermittlung seiner Zustimmung;
 b. wurden die Erklärungen, Unterlagen oder sonstigen Beweismittel
@@ -3772,20 +3833,12 @@ wegen laufender Ermittlungen oder laufender Strafverfolgung
 
 1. Würde die sofortige Erledigung eines Ersuchens die laufenden Ermittlungen oder
 die laufende Strafverfolgung in einer anderen Sache als derjenigen beeinträchtigen,
-auf die sich das Ersuchen bezieht, so kann der ersuchte Staat die Erledigung des Ersuchens um eine mit dem Gerichtshof vereinbarte Zeitspanne aufschieben. Der Aufschub darf jedoch nicht länger dauern, als notwendig ist, um die entsprechenden
+auf die sich das Ersuchen bezieht, so kann der ersuchte Staat die Erledigung des
+Ersuchens um eine mit dem Gerichtshof vereinbarte Zeitspanne aufschieben. Der
+Aufschub darf jedoch nicht länger dauern, als notwendig ist, um die entsprechenden
 Ermittlungen oder die Strafverfolgung im ersuchten Staat zum Abschluss zu bringen. Vor der Entscheidung über den Aufschub soll der ersuchte Staat prüfen, ob die
 erbetene Rechtshilfe unter bestimmten Bedingungen sofort geleistet werden kann.
-2. Wird nach Absatz 1 ein Aufschub beschlossen, so kann der Ankläger dennoch
-nach Artikel 93 Absatz 1 Buchstabe j um Massnahmen zur Beweissicherung ersuchen.
-Art. 95
-
-Aufschub der Erledigung eines Ersuchens wegen Anfechtung
-der Zulässigkeit
-
-Prüft der Gerichtshof eine Anfechtung der Zulässigkeit nach Artikel 18 oder 19, so
-kann der ersuchte Staat die Erledigung eines Ersuchens nach diesem Teil bis zu einer Entscheidung durch den Gerichtshof aufschieben, sofern der Gerichtshof nicht
-
-61
+57
 
 D, A: Vernehmung
 
@@ -3795,6 +3848,16 @@ D, A: Vernehmung
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
+2. Wird nach Absatz 1 ein Aufschub beschlossen, so kann der Ankläger dennoch
+nach Artikel 93 Absatz 1 Buchstabe j um Massnahmen zur Beweissicherung ersuchen.
+Art. 95
+
+Aufschub der Erledigung eines Ersuchens wegen Anfechtung
+der Zulässigkeit
+
+Prüft der Gerichtshof eine Anfechtung der Zulässigkeit nach Artikel 18 oder 19, so
+kann der ersuchte Staat die Erledigung eines Ersuchens nach diesem Teil bis zu
+einer Entscheidung durch den Gerichtshof aufschieben, sofern der Gerichtshof nicht
 ausdrücklich angeordnet hat, dass der Ankläger die Beweisaufnahme nach Artikel 18 oder 19 fortsetzen kann.
 Art. 96
 
@@ -3802,9 +3865,9 @@ Inhalt eines Ersuchens um andere Formen der Rechtshilfe
 nach Artikel 93
 
 1. Ein Ersuchen um die in Artikel 93 genannten anderen Formen der Rechtshilfe
-erfolgt schriftlich. In dringenden Fällen kann ein Ersuchen über jedes Medium erfolgen, das in der Lage ist, eine schriftliche Aufzeichnung zu hinterlassen; allerdings
-muss das Ersuchen auf dem in Artikel 87 Absatz 1 Buchstabe a vorgesehenen Weg
-bestätigt werden.
+erfolgt schriftlich. In dringenden Fällen kann ein Ersuchen über jedes Medium
+erfolgen, das in der Lage ist, eine schriftliche Aufzeichnung zu hinterlassen; allerdings muss das Ersuchen auf dem in Artikel 87 Absatz 1 Buchstabe a vorgesehenen
+Weg bestätigt werden.
 2. Das Ersuchen enthält beziehungsweise wird begleitet durch, soweit anwendbar,
 a)
 
@@ -3813,9 +3876,7 @@ Rechtshilfe, einschliesslich der Rechtsgrundlage und der Gründe für das Ersuch
 
 b)
 
-möglichst ausführliche Informationen über den Aufenthaltsort oder die
-Identifizierung von Personen oder die Orte, die gefunden oder identifiziert
-werden müssen, damit die erbetene Rechtshilfe geleistet werden kann,
+möglichst ausführliche Informationen über den Aufenthaltsort oder die Identifizierung von Personen oder die Orte, die gefunden oder identifiziert werden müssen, damit die erbetene Rechtshilfe geleistet werden kann,
 
 c)
 
@@ -3844,15 +3905,20 @@ Anwendung finden können. Dabei setzt der Vertragsstaat den Gerichtshof von den
 besonderen Vorschriften seines innerstaatlichen Rechts in Kenntnis.
 4. Dieser Artikel findet gegebenenfalls auch auf ein an den Gerichtshof gerichtetes
 Rechtshilfeersuchen Anwendung.
+
+68
+
+Römer Statut des Internationalen Strafgerichtshofs
+
 Art. 97
+
+0.312.1
 
 Konsultationen
 
 Erhält ein Vertragsstaat ein Ersuchen auf Grund dieses Teiles, in dessen Zusammenhang er Probleme feststellt, welche die Erledigung des Ersuchens be- oder verhindern können, so konsultiert der Vertragsstaat unverzüglich den Gerichtshof, um die
-Angelegenheit zu regeln. Bei diesen Problemen kann es sich unter anderem um Folgendes handeln:
-
-68
-
+Angelegenheit zu regeln. Bei diesen Problemen kann es sich unter anderem um
+Folgendes handeln:
 a)
 
 unzureichende Informationen für die Erledigung des Ersuchens,
@@ -3861,13 +3927,8 @@ b)
 
 im Fall eines Überstellungsersuchens der Umstand, dass die gesuchte Person
 trotz aller Anstrengungen nicht ausfindig gemacht werden kann oder dass
+die Ermittlungen ergeben haben, dass die im ersuchten Staat befindliche Person eindeutig nicht die im Haftbefehl genannte Person ist, oder
 
-Römer Statut des Internationalen Strafgerichtshofs
-
-0.312.1
-
-die Ermittlungen ergeben haben, dass die im ersuchten Staat befindliche
-Person eindeutig nicht die im Haftbefehl genannte Person ist, oder
 c)
 
 der Umstand, dass die Erledigung des Ersuchens in seiner derzeitigen Form
@@ -3899,6 +3960,12 @@ Beweismittel auf Ersuchen des Gerichtshofs beschleunigt versandt.
 übermittelt.
 4. Unbeschadet anderer Artikel dieses Teiles kann der Ankläger, sofern dies für die
 erfolgreiche Erledigung eines Ersuchens notwendig ist, das ohne Zwangsmassnahmen erledigt werden kann – so insbesondere auch die Befragung einer Person oder
+69
+
+0.312.1
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
+
 die Beweiserhebung von ihr auf freiwilliger Grundlage, einschliesslich einer solchen
 Vorgehensweise in Abwesenheit der Behörden des ersuchten Vertragsstaats, falls
 dies für die Erledigung des Ersuchens entscheidend ist, und die nicht mit der Vornahme von Veränderungen verbundene Untersuchung einer öffentlichen Stätte oder
@@ -3909,15 +3976,9 @@ a)
 Wenn der ersuchte Vertragsstaat der Staat ist, in dessen Hoheitsgebiet das
 Verbrechen begangen worden sein soll, und nach Artikel 18 oder 19 eine
 Entscheidung ergangen ist, dass die Sache zulässig ist, kann der Ankläger
-
-69
-
-0.312.1
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
-
 das Ersuchen nach sämtlichen möglichen Konsultationen mit dem ersuchten
 Vertragsstaat unmittelbar erledigen;
+
 b)
 
 in anderen Fällen kann der Ankläger das Ersuchen nach Konsultationen mit
@@ -3927,14 +3988,21 @@ Probleme bei der Erledigung eines Ersuchens nach diesem Buchstaben fest,
 so konsultiert er unverzüglich den Gerichtshof, um die Angelegenheit zu regeln.
 
 5. Die Bestimmungen, auf Grund deren es einer vom Gerichtshof angehörten oder
-einvernommenen62 Person nach Artikel 72 gestattet ist, Einschränkungen geltend zu
-machen, um die Offenlegung vertraulicher Informationen im Zusammenhang mit der
-nationalen Sicherheit zu verhindern, finden auch auf die Erledigung von Rechtshilfeersuchen nach diesem Artikel Anwendung.
+einvernommenen58 Person nach Artikel 72 gestattet ist, Einschränkungen geltend zu
+machen, um die Offenlegung vertraulicher Informationen im Zusammenhang mit
+der nationalen Sicherheit zu verhindern, finden auch auf die Erledigung von Rechtshilfeersuchen nach diesem Artikel Anwendung.
 Art. 100
 
 Kosten
 
-1. Die gewöhnlichen Kosten der Erledigung von Ersuchen im Hoheitsgebiet des ersuchten Staates gehen zu dessen Lasten, mit Ausnahme folgender Kosten, die zu Lasten des Gerichtshofs gehen:
+1. Die gewöhnlichen Kosten der Erledigung von Ersuchen im Hoheitsgebiet des
+ersuchten Staates gehen zu dessen Lasten, mit Ausnahme folgender Kosten, die zu
+Lasten des Gerichtshofs gehen:
+
+58
+
+70
+
 a)
 
 Kosten im Zusammenhang mit den Reisen und der Sicherheit von Zeugen
@@ -3961,6 +4029,12 @@ f)
 
 nach Konsultationen alle aussergewöhnlichen Kosten, die sich aus der Erledigung eines Ersuchens ergeben können.
 
+D, A: vernommenen
+
+Römer Statut des Internationalen Strafgerichtshofs
+
+0.312.1
+
 2. Absatz 1 gilt entsprechend auch für Ersuchen, die von Vertragsstaaten an den
 Gerichtshof gerichtet werden. In diesem Fall trägt der Gerichtshof die gewöhnlichen
 Kosten der Erledigung.
@@ -3971,16 +4045,6 @@ Grundsatz der Spezialität
 1. Eine Person, die auf Grund dieses Statuts an den Gerichtshof überstellt wird, darf
 nicht wegen eines anderen vor der Überstellung begangenen Verhaltens strafrechtlich verfolgt, bestraft oder in Haft genommen werden als desjenigen Verhaltens oder
 derjenigen Verhaltensweise, welche die Grundlage der Verbrechen bildet, derentwegen sie überstellt wird.
-62
-
-70
-
-D, A: vernommenen
-
-Römer Statut des Internationalen Strafgerichtshofs
-
-0.312.1
-
 2. Der Gerichtshof kann den Staat, der die Person an den Gerichtshof überstellt hat,
 darum ersuchen, ihn von den Anforderungen des Absatzes 1 zu befreien; der Gerichtshof bringt bei Bedarf zusätzliche Informationen nach Artikel 91 bei. Die Vertragsstaaten sind befugt und sollen sich bemühen, dem Gerichtshof diese Befreiung
 zu gewähren.
@@ -4007,7 +4071,8 @@ Rolle der Staaten bei der Vollstreckung von Freiheitsstrafen
 
 1. a)
 
-Eine Freiheitsstrafe wird in einem Staat verbüsst, der vom Gerichtshof anhand einer Liste von Staaten bestimmt wird, die dem Gerichtshof ihre Bereitschaft bekundet haben, Verurteilte zu übernehmen.
+Eine Freiheitsstrafe wird in einem Staat verbüsst, der vom Gerichtshof
+anhand einer Liste von Staaten bestimmt wird, die dem Gerichtshof ihre Bereitschaft bekundet haben, Verurteilte zu übernehmen.
 
 b)
 
@@ -4023,16 +4088,21 @@ anerkennt.
 
 2. a)
 
-Der Vollstreckungsstaat teilt dem Gerichtshof alle Umstände mit, namentlich
-die Anwendung von nach Absatz 1 vereinbarten Bedingungen, die sich wesentlich auf die Bedingungen oder die Länge der Freiheitsstrafe auswirken
-könnten. Solche bekannten oder vorhersehbaren Umstände sind dem Gerichtshof mindestens 45 Tage im Voraus mitzuteilen. Während dieser Frist
-ergreift der Vollstreckungsstaat keine Massnahmen, die zu seinen Verpflichtungen nach Artikel 110 im Widerspruch stehen könnten.
+Der Vollstreckungsstaat teilt dem Gerichtshof alle Umstände mit, namentlich die Anwendung von nach Absatz 1 vereinbarten Bedingungen, die sich
+wesentlich auf die Bedingungen oder die Länge der Freiheitsstrafe auswirken könnten. Solche bekannten oder vorhersehbaren Umstände sind dem
+Gerichtshof mindestens 45 Tage im Voraus mitzuteilen. Während dieser
+71
 
+0.312.1
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
+
+Frist ergreift der Vollstreckungsstaat keine Massnahmen, die zu seinen Verpflichtungen nach Artikel 110 im Widerspruch stehen könnten.
 b)
 
 Kann sich der Gerichtshof mit den unter Buchstabe a genannten Umständen
-nicht einverstanden erklären, so teilt er dies dem Vollstreckungsstaat mit
-und verfährt in Übereinstimmung mit Artikel 104 Absatz 1.
+nicht einverstanden erklären, so teilt er dies dem Vollstreckungsstaat mit und
+verfährt in Übereinstimmung mit Artikel 104 Absatz 1.
 
 3. In Ausübung seines Ermessens bei der Bestimmung eines Vollstreckungsstaats
 nach Absatz 1 berücksichtigt der Gerichtshof
@@ -4041,11 +4111,6 @@ a)
 den Grundsatz, dass die Vertragsstaaten sich in Übereinstimmung mit den in
 der Verfahrens- und Beweisordnung vorgesehenen Grundsätzen der ausgewogenen Verteilung die Verantwortung für die Strafvollstreckung teilen
 sollen,
-71
-
-0.312.1
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
 
 b)
 
@@ -4088,11 +4153,18 @@ Art. 106
 Aufsicht über die Strafvollstreckung und Haftbedingungen
 
 1. Die Vollstreckung einer Freiheitsstrafe unterliegt der Aufsicht des Gerichtshofs;
-sie steht im Einklang mit den allgemein anerkannten Normen völkerrechtlicher Verträge betreffend die Behandlung von Strafgefangenen.
+sie steht im Einklang mit den allgemein anerkannten Normen völkerrechtlicher
+Verträge betreffend die Behandlung von Strafgefangenen.
+72
+
+Römer Statut des Internationalen Strafgerichtshofs
+
+0.312.1
+
 2. Die Haftbedingungen werden durch das Recht des Vollstreckungsstaats geregelt;
 sie stehen im Einklang mit den allgemein anerkannten Normen völkerrechtlicher
 Verträge betreffend die Behandlung von Strafgefangenen; sie dürfen keinesfalls
-günstiger oder ungünstiger sein als diejenigen für Strafgefangene, die im Vollstrekkungsstaat wegen ähnlicher Straftaten verurteilt wurden.
+günstiger oder ungünstiger sein als diejenigen für Strafgefangene, die im Vollstreckungsstaat wegen ähnlicher Straftaten verurteilt wurden.
 3. Der Verkehr zwischen einem Verurteilten und dem Gerichtshof ist ungehindert
 und vertraulich.
 Art. 107
@@ -4101,12 +4173,6 @@ Verbringung einer Person nach verbüsster Strafe
 
 1. Eine Person, die nicht Staatsangehörige des Vollstreckungsstaats ist, kann nach
 verbüsster Strafe, sofern der Vollstreckungsstaat der Person nicht den Verbleib in
-72
-
-Römer Statut des Internationalen Strafgerichtshofs
-
-0.312.1
-
 seinem Hoheitsgebiet gestattet, in Übereinstimmung mit dem Recht des Vollstreckungsstaats in einen Staat verbracht werden, der zu ihrer Aufnahme verpflichtet ist,
 oder in einen anderen Staat, der in ihre Aufnahme einwilligt, wobei die Wünsche der
 in diesen Staat zu verbringenden Person mit berücksichtigt werden.
@@ -4137,37 +4203,40 @@ Vollstreckung von Geldstrafen und Einziehungsanordnungen
 
 1. Die Vertragsstaaten vollstrecken Geldstrafen oder eine Einziehung, die der Gerichtshof nach Teil 7 angeordnet hat, unbeschadet der Rechte gutgläubiger Dritter
 und in Übereinstimmung mit dem Verfahren ihres innerstaatlichen Rechts.
-2. Ist ein Vertragsstaat nicht in der Lage, eine angeordnete Einziehung zu vollstrekken, so trifft er Massnahmen zur Eintreibung des Gegenwerts der Erlöse, des Eigentums oder der Vermögensgegenstände, deren Einziehung der Gerichtshof angeordnet hatte, unbeschadet der Rechte gutgläubiger Dritter.
-3. Eigentum oder die Erlöse aus dem Verkauf von Grundeigentum oder gegebenenfalls dem Verkauf anderen Eigentums, die ein Vertragsstaat durch die Vollstreckung eines Urteils des Gerichtshofs erlangt, werden auf den Gerichtshof übertragen.
-Art. 110
-
-Überprüfung einer Herabsetzung des Strafmasses
-durch den Gerichtshof
-
-1. Der Vollstreckungsstaat entlässt den Verurteilten nicht vor Ablauf der vom Gerichtshof verhängten Strafe aus dem Strafvollzug.
-
+2. Ist ein Vertragsstaat nicht in der Lage, eine angeordnete Einziehung zu vollstrecken, so trifft er Massnahmen zur Eintreibung des Gegenwerts der Erlöse, des Eigentums oder der Vermögensgegenstände, deren Einziehung der Gerichtshof angeordnet hatte, unbeschadet der Rechte gutgläubiger Dritter.
 73
 
 0.312.1
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
+3. Eigentum oder die Erlöse aus dem Verkauf von Grundeigentum oder gegebenenfalls dem Verkauf anderen Eigentums, die ein Vertragsstaat durch die Vollstreckung
+eines Urteils des Gerichtshofs erlangt, werden auf den Gerichtshof übertragen.
+Art. 110
+
+Überprüfung einer Herabsetzung des Strafmasses
+durch den Gerichtshof
+
+1. Der Vollstreckungsstaat entlässt den Verurteilten nicht vor Ablauf der vom
+Gerichtshof verhängten Strafe aus dem Strafvollzug.
 2. Der Gerichtshof allein hat das Recht, über eine Herabsetzung des Strafmasses zu
 entscheiden; er trifft seine Entscheidung in der Angelegenheit nach Anhörung des
 Verurteilten.
 3. Hat der Verurteilte zwei Drittel seiner Strafe oder bei lebenslanger Freiheitsstrafe
 25 Jahre verbüsst, so überprüft der Gerichtshof die Strafe, um zu entscheiden, ob sie
 herabgesetzt werden soll. Diese Überprüfung findet nicht vor dem genannten Zeitpunkt statt.
-4. Bei seiner Überprüfung nach Absatz 3 kann der Gerichtshof das Strafmass herabsetzen, wenn er feststellt, dass einer oder mehrere der nachstehenden Faktoren gegeben sind:
+4. Bei seiner Überprüfung nach Absatz 3 kann der Gerichtshof das Strafmass herabsetzen, wenn er feststellt, dass einer oder mehrere der nachstehenden Faktoren
+gegeben sind:
 a)
 
 die frühzeitige und fortgesetzte Bereitschaft des Verurteilten, mit dem Gerichtshof bei seinen Ermittlungen und Strafverfolgungen zusammenzuarbeiten,
 
 b)
 
-die freiwillige Hilfe des Verurteilten bei der Durchsetzung von Entscheidungen und Anordnungen des Gerichtshofs in anderen Sachen, insbesondere
-die Hilfe bei der Lokalisierung von Vermögensgegenständen, hinsichtlich
-deren eine Geldstrafe, eine Einziehung oder eine Wiedergutmachung angeordnet wurde und die zu Gunsten der Opfer verwendet werden können, oder
+die freiwillige Hilfe des Verurteilten bei der Durchsetzung von Entscheidungen und Anordnungen des Gerichtshofs in anderen Sachen, insbesondere die
+Hilfe bei der Lokalisierung von Vermögensgegenständen, hinsichtlich deren
+eine Geldstrafe, eine Einziehung oder eine Wiedergutmachung angeordnet
+wurde und die zu Gunsten der Opfer verwendet werden können, oder
 
 c)
 
@@ -4189,6 +4258,12 @@ Flüchtige aufhält, auf Grund bestehender zweiseitiger oder mehrseitiger Übere
 kann verfügen, dass der Flüchtige in den Staat, in dem er die Strafe verbüsste, oder
 in einen anderen vom Gerichtshof bestimmten Staat verbracht wird.
 
+74
+
+Römer Statut des Internationalen Strafgerichtshofs
+
+0.312.1
+
 Teil 11: Versammlung der Vertragsstaaten
 Art. 112
 
@@ -4198,13 +4273,6 @@ Versammlung der Vertragsstaaten
 Vertragsstaat hat einen Vertreter in der Versammlung, der von Stellvertretern und
 Beratern begleitet sein kann. Andere Staaten, die dieses Statut oder die Schlussakte
 unterzeichnet haben, können als Beobachter an der Versammlung teilnehmen.
-
-74
-
-Römer Statut des Internationalen Strafgerichtshofs
-
-0.312.1
-
 2. Die Versammlung
 a)
 
@@ -4249,28 +4317,32 @@ Vertretung der hauptsächlichen Rechtssysteme der Welt.
 
 c)
 
-Das Büro tritt so oft wie nötig, mindestens jedoch einmal im Jahr zusammen.
-Es hilft der Versammlung bei der Wahrnehmung ihrer Aufgaben.
+Das Büro tritt so oft wie nötig, mindestens jedoch einmal im Jahr zusammen. Es hilft der Versammlung bei der Wahrnehmung ihrer Aufgaben.
 
-4. Die Versammlung kann Nebenorgane einsetzen, soweit dies erforderlich ist, einschliesslich einer unabhängigen Aufsichtsinstanz für die Inspektion, Bewertung und
-Überprüfung des Gerichtshofs, mit dem Ziel, seine Leistungsfähigkeit und Wirtschaftlichkeit zu erhöhen.
+4. Die Versammlung kann Nebenorgane einsetzen, soweit dies erforderlich ist,
+einschliesslich einer unabhängigen Aufsichtsinstanz für die Inspektion, Bewertung
+und Überprüfung des Gerichtshofs, mit dem Ziel, seine Leistungsfähigkeit und
+Wirtschaftlichkeit zu erhöhen.
 5. Der Präsident des Gerichtshofs, der Ankläger und der Kanzler oder ihre Stellvertreter können nach Bedarf an den Sitzungen der Versammlung und des Büros teilnehmen.
 6. Die Versammlung tritt einmal im Jahr am Sitz des Gerichtshofs oder am Sitz der
-Vereinten Nationen zusammen; wenn die Umstände es erfordern, hält sie ausserordentliche Tagungen ab. Soweit dieses Statut nichts anderes bestimmt, beruft das Büro die ausserordentlichen Tagungen entweder von sich aus oder auf Ersuchen eines
-Drittels der Vertragsstaaten ein.
-7. Jeder Vertragsstaat hat eine Stimme. Es werden alle Anstrengungen unternommen, um Entscheidungen in der Versammlung und im Büro durch Konsens zu treffen. Wenn kein Konsens erzielt werden kann und das Statut nichts anderes bestimmt,
+Vereinten Nationen zusammen; wenn die Umstände es erfordern, hält sie ausserordentliche Tagungen ab. Soweit dieses Statut nichts anderes bestimmt, beruft das
+Büro die ausserordentlichen Tagungen entweder von sich aus oder auf Ersuchen
+eines Drittels der Vertragsstaaten ein.
+75
+
+0.312.1
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
+
+7. Jeder Vertragsstaat hat eine Stimme. Es werden alle Anstrengungen unternommen, um Entscheidungen in der Versammlung und im Büro durch Konsens zu
+treffen. Wenn kein Konsens erzielt werden kann und das Statut nichts anderes bestimmt,
 a)
 
 müssen Beschlüsse über Sachfragen von der Zweidrittelmehrheit der Anwesenden und Abstimmenden angenommen werden, wobei die Versammlung
 beschlussfähig ist, wenn die absolute Mehrheit der Vertragsstaaten vertreten
 ist;
-75
-
-0.312.1
 
 b)
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
 
 werden Beschlüsse über Verfahrensfragen von der einfachen Mehrheit der
 anwesenden und abstimmenden Vertragsstaaten gefasst.
@@ -4297,16 +4369,22 @@ Art. 114
 
 Kostenregelung
 
-Die Kosten des Gerichtshofs und der Versammlung der Vertragsstaaten einschliesslich ihres Büros und ihrer Nebenorgane werden aus den finanziellen Mitteln des Gerichtshofs bestritten.
+Die Kosten des Gerichtshofs und der Versammlung der Vertragsstaaten einschliesslich ihres Büros und ihrer Nebenorgane werden aus den finanziellen Mitteln des
+Gerichtshofs bestritten.
 Art. 115
 
 Finanzielle Mittel des Gerichtshofs und der Versammlung
 der Vertragsstaaten
 
-Die Kosten des Gerichtshofs und der Versammlung der Vertragsstaaten einschliesslich ihres Büros und ihrer Nebenorgane, die in dem von der Versammlung der Vertragsstaaten beschlossenen Haushalt vorgesehen sind, werden aus folgenden Quellen
-bestritten:
+Die Kosten des Gerichtshofs und der Versammlung der Vertragsstaaten einschliesslich ihres Büros und ihrer Nebenorgane, die in dem von der Versammlung der
+Vertragsstaaten beschlossenen Haushalt vorgesehen sind, werden aus folgenden
+Quellen bestritten:
 
 76
+
+Römer Statut des Internationalen Strafgerichtshofs
+
+0.312.1
 
 a)
 
@@ -4316,11 +4394,7 @@ b)
 
 den von den Vereinten Nationen vorbehaltlich der Zustimmung der Generalversammlung bereitgestellten finanziellen Mitteln, insbesondere im Zusammenhang mit den Kosten, die infolge von durch den Sicherheitsrat unterbreiteten Situationen entstanden sind.
 
-Römer Statut des Internationalen Strafgerichtshofs
-
 Art. 116
-
-0.312.1
 
 Freiwillige Beiträge
 
@@ -4332,7 +4406,8 @@ Art. 117
 Beitragsberechnung
 
 Die Beiträge der Vertragsstaaten werden nach einem vereinbarten Beitragsschlüssel
-berechnet, dem der von den Vereinten Nationen für ihren ordentlichen Haushalt beschlossene Beitragsschlüssel zu Grunde liegt und der in Übereinstimmung mit den
+berechnet, dem der von den Vereinten Nationen für ihren ordentlichen Haushalt
+beschlossene Beitragsschlüssel zu Grunde liegt und der in Übereinstimmung mit den
 Grundsätzen angepasst wird, auf denen dieser Beitragsschlüssel beruht.
 Art. 118
 
@@ -4345,10 +4420,12 @@ Art. 119
 
 Beilegung von Streitigkeiten
 
-1. Streitigkeiten über die richterlichen Aufgaben des Gerichtshofs werden durch eine Entscheidung des Gerichtshofs beigelegt.
+1. Streitigkeiten über die richterlichen Aufgaben des Gerichtshofs werden durch
+eine Entscheidung des Gerichtshofs beigelegt.
 2. Jede andere Streitigkeit zwischen zwei oder mehr Vertragsstaaten über die Auslegung oder Anwendung dieses Statuts, die nicht binnen drei Monaten nach ihrem
-Beginn durch Verhandlung beigelegt wird, wird der Versammlung der Vertragsstaaten vorgelegt. Die Versammlung selbst kann die Streitigkeit beizulegen versuchen oder weitere Mittel der Streitbeilegung empfehlen, einschliesslich der Vorlage
-an den Internationalen Gerichtshof in Übereinstimmung mit dessen Statut.
+Beginn durch Verhandlung beigelegt wird, wird der Versammlung der Vertragsstaaten vorgelegt. Die Versammlung selbst kann die Streitigkeit beizulegen versuchen
+oder weitere Mittel der Streitbeilegung empfehlen, einschliesslich der Vorlage an
+den Internationalen Gerichtshof in Übereinstimmung mit dessen Statut.
 Art. 120
 
 Vorbehalte
@@ -4358,16 +4435,17 @@ Art. 121
 
 Änderungen
 
-1. Nach Ablauf von sieben Jahren nach Inkrafttreten dieses Statuts kann jeder Vertragsstaat Änderungen des Statuts vorschlagen. Der Wortlaut jedes Änderungsvorschlags wird dem Generalsekretär der Vereinten Nationen unterbreitet, der ihn umgehend an alle Vertragsstaaten weiterleitet.
-2. Frühestens drei Monate nach dem Zeitpunkt der Notifikation beschliesst die
-nächste Versammlung der Vertragsstaaten auf ihrer nächsten Sitzung mit der Mehrheit der Anwesenden und Abstimmenden, ob der Vorschlag behandelt werden soll.
-
-77
+1. Nach Ablauf von sieben Jahren nach Inkrafttreten dieses Statuts kann jeder
+Vertragsstaat Änderungen des Statuts vorschlagen. Der Wortlaut jedes Änderungs77
 
 0.312.1
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
+vorschlags wird dem Generalsekretär der Vereinten Nationen unterbreitet, der ihn
+umgehend an alle Vertragsstaaten weiterleitet.
+2. Frühestens drei Monate nach dem Zeitpunkt der Notifikation beschliesst die
+nächste Versammlung der Vertragsstaaten auf ihrer nächsten Sitzung mit der Mehrheit der Anwesenden und Abstimmenden, ob der Vorschlag behandelt werden soll.
 Die Versammlung kann sich mit dem Vorschlag unmittelbar befassen oder eine
 Überprüfungskonferenz einberufen, wenn die Angelegenheit dies rechtfertigt.
 3. Die Annahme einer Änderung, über die auf einer Sitzung der Versammlung der
@@ -4377,44 +4455,49 @@ kann, bedarf der Zweidrittelmehrheit der Vertragsstaaten.
 Vertragsstaaten ein Jahr nach dem Zeitpunkt in Kraft, zu dem sieben Achtel der
 Vertragsstaaten ihre Ratifikations- oder Annahmeurkunden beim Generalsekretär
 der Vereinen Nationen hinterlegt haben.
-5. Eine Änderung der Artikel 5, 6, 7 und 8 dieses Statuts tritt für die Vertragsstaaten, welche die Änderung angenommen haben, ein Jahr nach Hinterlegung ihrer Ratifikations- oder Annahmeurkunde in Kraft. Hinsichtlich eines Vertragsstaats, der
+5. Eine Änderung der Artikel 5, 6, 7 und 8 dieses Statuts tritt für die Vertragsstaaten, welche die Änderung angenommen haben, ein Jahr nach Hinterlegung ihrer
+Ratifikations- oder Annahmeurkunde in Kraft. Hinsichtlich eines Vertragsstaats, der
 die Änderung nicht angenommen hat, übt der Gerichtshof seine Gerichtsbarkeit über
 ein von der Änderung erfasstes Verbrechen nicht aus, wenn das Verbrechen von
-Staatsangehörigen des betreffenden Vertragsstaats oder in dessen Hoheitsgebiet begangen wurde.
+Staatsangehörigen des betreffenden Vertragsstaats oder in dessen Hoheitsgebiet
+begangen wurde.
 6. Ist eine Änderung in Übereinstimmung mit Absatz 4 von sieben Achteln der
 Vertragsstaaten angenommen worden, so kann ein Vertragsstaat, der die Änderung
 nicht angenommen hat, ungeachtet des Artikels 127 Absatz 1, jedoch vorbehaltlich
 des Artikels 127 Absatz 2 durch Kündigung spätestens ein Jahr nach Inkrafttreten
 der Änderung mit sofortiger Wirkung von dem Statut zurücktreten.
-7. Der Generalsekretär der Vereinten Nationen leitet eine auf einer Sitzung der Versammlung der Vertragsstaaten oder einer Überprüfungskonferenz angenommene
+7. Der Generalsekretär der Vereinten Nationen leitet eine auf einer Sitzung der
+Versammlung der Vertragsstaaten oder einer Überprüfungskonferenz angenommene
 Änderung an alle Vertragsstaaten weiter.
 Art. 122
 
 Änderungen der institutionellen Bestimmungen
 
 1. Änderungen der Bestimmungen des Statuts, die ausschliesslich institutioneller
-Art sind, nämlich Artikel 35, Artikel 36 Absätze 8 und 9, Artikel 37, Artikel 38, Artikel 39 Absätze 1 (Sätze 1 und 2), 2 und 4, Artikel 42 Absätze 4 bis 9, Artikel 43
+Art sind, nämlich Artikel 35, Artikel 36 Absätze 8 und 9, Artikel 37, Artikel 38,
+Artikel 39 Absätze 1 (Sätze 1 und 2), 2 und 4, Artikel 42 Absätze 4 bis 9, Artikel 43
 Absätze 2 und 3 und die Artikel 44, 46, 47 und 49 können ungeachtet des Artikels 121 Absatz 1 jederzeit von einem Vertragsstaat vorgeschlagen werden. Der
 Wortlaut eines Änderungsvorschlags wird dem Generalsekretär der Vereinten Nationen oder einer von der Versammlung der Vertragsstaaten bestimmten anderen
 Person unterbreitet; diese oder der Generalsekretär leitet sie umgehend an alle Vertragsstaaten und die anderen Teilnehmer der Versammlung weiter.
 2. Änderungen auf Grund dieses Artikels, über die kein Konsens erzielt werden
-kann, werden von der Versammlung der Vertragsstaaten oder von einer Überprüfungskonferenz mit Zweidrittelmehrheit der Vertragsstaaten angenommen. Die Änderungen treten für alle Vertragsstaaten sechs Monate nach ihrer Annahme durch die
-Versammlung oder durch die Konferenz in Kraft.
+kann, werden von der Versammlung der Vertragsstaaten oder von einer Überprüfungskonferenz mit Zweidrittelmehrheit der Vertragsstaaten angenommen. Die
 
 78
 
 Römer Statut des Internationalen Strafgerichtshofs
 
-Art. 123
-
 0.312.1
+
+Änderungen treten für alle Vertragsstaaten sechs Monate nach ihrer Annahme durch
+die Versammlung oder durch die Konferenz in Kraft.
+Art. 123
 
 Überprüfung des Statuts
 
-1. Sieben Jahre nach Inkrafttreten dieses Statuts beruft der Generalsekretär der Vereinten Nationen eine Überprüfungskonferenz zur Prüfung etwaiger Änderungen des
-Statuts ein. Eine solche Überprüfung kann insbesondere, jedoch nicht ausschliesslich, die in Artikel 5 enthaltene Liste der Verbrechen umfassen. Die Konferenz steht
-allen Teilnehmern der Versammlung der Vertragsstaaten zu denselben Bedingungen
-offen.
+1. Sieben Jahre nach Inkrafttreten dieses Statuts beruft der Generalsekretär der
+Vereinten Nationen eine Überprüfungskonferenz zur Prüfung etwaiger Änderungen
+des Statuts ein. Eine solche Überprüfung kann insbesondere, jedoch nicht ausschliesslich, die in Artikel 5 enthaltene Liste der Verbrechen umfassen. Die Konferenz steht allen Teilnehmern der Versammlung der Vertragsstaaten zu denselben
+Bedingungen offen.
 2. Jederzeit danach beruft der Generalsekretär der Vereinten Nationen auf Ersuchen
 eines Vertragsstaats und für den in Absatz 1 genannten Zweck nach Genehmigung
 der Mehrheit der Vertragsstaaten eine Überprüfungskonferenz ein.
@@ -4435,9 +4518,8 @@ Unterzeichnung, Ratifikation, Annahme, Genehmigung oder Beitritt
 
 1. Dieses Statut liegt am 17. Juli 1998 für alle Staaten am Sitz der Ernährungs- und
 Landwirtschaftsorganisation der Vereinten Nationen in Rom zur Unterzeichnung
-auf. Danach liegt es bis zum 17. Oktober 1998 im Ministerium für auswärtige Angelegenheiten Italiens in Rom zur Unterzeichnung auf. Nach diesem Zeitpunkt liegt
-es bis zum 31. Dezember 2000 am Sitz der Vereinten Nationen in New York zur
-Unterzeichnung auf.
+auf. Danach liegt es bis zum 17. Oktober 1998 im Ministerium für auswärtige Angelegenheiten Italiens in Rom zur Unterzeichnung auf. Nach diesem Zeitpunkt liegt es
+bis zum 31. Dezember 2000 am Sitz der Vereinten Nationen in New York zur Unterzeichnung auf.
 2. Dieses Statut bedarf der Ratifikation, Annahme oder Genehmigung durch die
 Unterzeichnerstaaten. Die Ratifikations-, Annahme- oder Genehmigungsurkunden
 werden beim Generalsekretär der Vereinten Nationen hinterlegt.
@@ -4450,16 +4532,17 @@ Inkrafttreten
 1. Dieses Statut tritt am ersten Tag des Monats in Kraft, der auf den sechzigsten Tag
 nach Hinterlegung der sechzigsten Ratifikations-, Annahme-, Genehmigungs- oder
 Beitrittsurkunde beim Generalsekretär der Vereinten Nationen folgt.
-2. Für jeden Staat, der das Statut nach Hinterlegung der sechzigsten Ratifikations-,
-Annahme-, Genehmigungs- oder Beitrittsurkunde ratifiziert, annimmt, genehmigt
-oder ihm beitritt, tritt es am ersten Tag des Monats in Kraft, der auf den sechzigsten
 79
 
 0.312.1
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
-Tag nach Hinterlegung seiner Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde folgt.
+2. Für jeden Staat, der das Statut nach Hinterlegung der sechzigsten Ratifikations-,
+Annahme-, Genehmigungs- oder Beitrittsurkunde ratifiziert, annimmt, genehmigt
+oder ihm beitritt, tritt es am ersten Tag des Monats in Kraft, der auf den sechzigsten
+Tag nach Hinterlegung seiner Ratifikations-, Annahme-, Genehmigungs- oder
+Beitrittsurkunde folgt.
 Art. 127
 
 Rücktritt
@@ -4468,7 +4551,8 @@ Rücktritt
 gerichtete schriftliche Notifikation von diesem Statut zurücktreten. Der Rücktritt
 wird ein Jahr nach Eingang der Notifikation wirksam, sofern in der Notifikation
 nicht ein späterer Zeitpunkt angegeben ist.
-2. Der Rücktritt entbindet einen Staat nicht von den Verpflichtungen, einschliesslich etwaiger finanzieller Verpflichtungen, die ihm als Vertragspartei dieses Statuts
+2. Der Rücktritt entbindet einen Staat nicht von den Verpflichtungen, einschliesslich
+etwaiger finanzieller Verpflichtungen, die ihm als Vertragspartei dieses Statuts
 erwachsen sind. Sein Rücktritt berührt nicht eine etwaige Zusammenarbeit mit dem
 Gerichtshof im Zusammenhang mit strafrechtlichen Ermittlungen und Verfahren, bei
 denen der zurücktretende Staat zur Zusammenarbeit verpflichtet war und die begonnen wurden, bevor der Rücktritt wirksam wurde; er berührt auch nicht die weitere
@@ -4490,145 +4574,156 @@ Geschehen zu Rom am 17. Juli 1998.
 
 Römer Statut des Internationalen Strafgerichtshofs
 
-Geltungsbereich des Statuts am 1. September 2002
+Geltungsbereich des Statuts am 7. Juni 2004
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
-In-Kraft-Treten
-
+Afghanistan
+Albanien
 Andorra*
 Antigua und Barbuda
 Argentinien*
 Australien*
+Barbados
 Belgien*
 Belize*
 Benin
 Bolivien
 Bosnien und Herzegowina
-Botswana
+Botsuana
 Brasilien*
 Bulgarien
+Burkina Faso
 Costa Rica
 Dänemark* a
-Deutschland*
+Deutschland* **
 Dominica
+Dschibuti
 Ecuador
 Estland*
 Fidschi
-Finnland*
+Finnland* **
 Frankreich*
 Gabun
 Gambia*
+Georgien*
 Ghana
-Griechenland
+Griechenland*
+Guinea
 Honduras
 Irland
 Island
-Italien
+Italien*
 Jordanien*
-Jugoslawien
 Kambodscha
 Kanada
 Kolumbien*
+Kongo (Brazzaville)
 Kongo (Kinshasa)*
-Kroatien
-Lesotho
-Lettland*
-Liechtenstein*
-Luxemburg
-Mali
-Marshallinseln
-Mauritius
 
+10. Februar
+31. Januar
 30. April
-2001
 18. Juni
-2001
 8. Februar
-2001
 1. Juli
-2002
+10. Dezember
 28. Juni
-2000
 5. April
-2000
 22. Januar
-2002
 27. Juni
-2002
 11. April
-2002
-8. September 2000
+8. September
 20. Juni
-2002
 11. April
-2002
+16. April
 7. Juni
-2001
 21. Juni
-2001
-11. Dezember 2000
+11. Dezember
 12. Februar
-2001 B
+5. November
 5. Februar
-2002
 30. Januar
-2002
-29. November 1999
-29. Dezember 2000
+29. November
+29. Dezember
 9. Juni
-2000
-20. September 2000
+20. September
 28. Juni
-2002
-20. Dezember 1999
+5. September
+20. Dezember
 15. Mai
-2002
+14. Juli
 1. Juli
-2002
 11. April
-2002
 25. Mai
-2000
 26. Juli
-1999
 11. April
-2002
-6. September 2001
 11. April
-2002
 7. Juli
-2000
 5. August
-2002
+3. Mai
 11. April
-2002
-21. Mai
+
+In-Kraft-Treten
+
+2003 B
+2003
 2001
-6. September 2000
-28. Juni
-2002
-2. Oktober
 2001
-8. September 2000
-16. August
+2001
+2002
+2002
 2000
-7. Dezember 2000
-5. März
+2000
+2002
+2002
+2002
+2000
+2002
+2002
+2004
+2001
+2001
+2000
+2001 B
+2002
+2002
+2002
+1999
+2000
+2000
+2000
+2002
+2003
+1999
+2002
+2003
+2002
+2002
+2000
+1999
+2002
+2002
+2000
+2002
+2004
 2002
 
+1. Mai
+1. Mai
+1. Juli
+1. Juli
+1. Juli
+1. September
+1. März
 1. Juli
 1. Juli
 1. Juli
 1. September
 1. Juli
 1. Juli
-1. Juli
-1. September
-1. Juli
-1. Juli
 1. September
 1. Juli
 1. Juli
@@ -4636,16 +4731,19 @@ Mauritius
 1. Juli
 1. Juli
 1. Juli
+1. Februar
+1. Juli
 1. Juli
 1. Juli
 1. Juli
 1. Juli
 1. Juli
 1. September
+1. Dezember
 1. Juli
 1. August
+1. Oktober
 1. September
-1. Juli
 1. Juli
 1. Juli
 1. Juli
@@ -4653,16 +4751,16 @@ Mauritius
 1. Juli
 1. Juli
 1. November
-1. Juli
-1. Juli
-1. Juli
-1. September
-1. Juli
-1. Juli
-1. Juli
-1. Juli
+1. August
 1. Juli
 
+2003
+2003
+2002
+2002
+2002
+2002
+2003
 2002
 2002
 2002
@@ -4671,6 +4769,23 @@ Mauritius
 2002
 2002
 2002
+2004
+2002
+2002
+2002
+2002
+2003
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2003
+2002
+2002
+2003
 2002
 2002
 2002
@@ -4679,33 +4794,9 @@ Mauritius
 2002
 2002
 2002
+2004
 2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
+
 81
 
 0.312.1
@@ -4717,37 +4808,247 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
+Korea (Süd-)
+13. November
+Kroatien
+21. Mai
+6. September
+Lesotho*
+Lettland*
+28. Juni
+2. Oktober
+Liechtenstein*
+Litauen*
+12. Mai
+Luxemburg*
+8. September
+Malawi
+19. September
+Mali
+16. August
+Malta*
+29. November
+7. Dezember
+Marshallinseln*
+Mauritius
+5. März
+Mazedonien
+6. März
+Mongolei
+11. April
+Namibia*
+25. Juni
+Nauru
+12. November
+Neuseeland* b
+7. September
+Niederlande* **
+17. Juli
+Aruba
+17. Juli
+Niederländische Antillen
+17. Juli
+Niger
+11. April
+Nigeria
+27. September
+Norwegen*
+16. Februar
+Österreich*
+28. Dezember
+Panama
+21. März
+Paraguay
+14. Mai
+Peru*
+10. November
+Polen*
+12. November
+Portugal*
+5. Februar
+Rumänien*
+11. April
+Sambia
+13. November
+Samoa*
+16. September
+San Marino
+13. Mai
+Schweden* **
+28. Juni
+Schweiz*
+12. Oktober
+Senegal
+2. Februar
+Serbien und Montenegro
+6. September
+Sierra Leone*
+15. September
+Slowakei*
+11. April
+Slowenien
+31. Dezember
+Spanien*
+24. Oktober
+St. Vincent und die Grenadinen 3. Dezember
+Südafrika
+27. November
+Tadschikistan
+5. Mai
+Tansania
+20. August
+82
+
 In-Kraft-Treten
 
-Mazedonien
-Mongolei
-Namibia
-Nauru
-Neuseeland* b
-Niederlande
-Aruba
-Niederländische Antillen
-Niger
-Nigeria
-Norwegen*
-Österreich*
-Panama
-Paraguay
-Peru
-Polen*
-Portugal*
-Rumänien*
-San Marino
-Schweden*
-Schweiz*
-Senegal
-Sierra Leone
-Slowakei*
-Slowenien
-Spanien*
-Südafrika
-Tadschikistan
-Tansania
+2002
+2001
+2000
+2002
+2001
+2003
+2000
+2002
+2000
+2002
+2000
+2002
+2002
+2002
+2002
+2001
+2000
+2001
+2001
+2001
+2002
+2001
+2000
+2000
+2002
+2001
+2001
+2001
+2002
+2002
+2002
+2002
+1999
+2001
+2001
+1999
+2001
+2000
+2002
+2001
+2000
+2002 B
+2000
+2000
+2002
+
+1. Februar
+1. Juli
+1. Juli
+1. September
+1. Juli
+1. August
+1. Juli
+1. Dezember
+1. Juli
+1. Februar
+1. Juli
+1. Juli
+1. Juli
+1. Juli
+1. September
+1. Juli
+1. Juli
+1. Juli
+1. Juli
+1. Juli
+1. Juli
+1. Juli
+1. Juli
+1. Juli
+1. Juli
+1. Juli
+1. Juli
+1. Juli
+1. Juli
+1. Juli
+1. Februar
+1. Dezember
+1. Juli
+1. Juli
+1. Juli
+1. Juli
+1. Juli
+1. Juli
+1. Juli
+1. Juli
+1. Juli
+1. März
+1. Juli
+1. Juli
+1. November
+
+2003
+2002
+2002
+2002
+2002
+2003
+2002
+2002
+2002
+2003
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2003
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2003
+2002
+2002
+2002
+
+0.312.1
+
+Römer Statut des Internationalen Strafgerichtshofs
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Timor-Leste
 Trinidad und Tobago
 Uganda
 Ungarn*
@@ -4757,114 +5058,43 @@ Vereinigtes Königreich*
 Zentralafrikanische Republik
 Zypern*
 
-6. März
-2002
-11. April
-2002
-25. Juni
-2002
-12. November 2001
-7. September 2000
-17. Juli
-2001
-17. Juli
-2001
-17. Juli
-2001
-11. April
-2002
-27. September 2001
-16. Februar
-2000
-28. Dezember 2000
-21. März
-2002
-14. Mai
-2001
-10. November 2001
-12. November 2001
-5. Februar
-2002
-11. April
-2002
-13. Mai
-1999
-28. Juni
-2001
-12. Oktober
-2001
-2. Februar
-1999
-15. September 2000
-11. April
-2002
-31. Dezember 2001
-24. Oktober
-2000
-27. November 2000
-5. Mai
-2000
-20. August
-2002
+6. September
 6. April
-1999
 14. Juni
-2002
-30. November 2001
+30. November
 28. Juni
-2002
 7. Juni
-2000
 4. Oktober
-2001
 3. Oktober
-2001
 7. März
-2002
-
-1. Juli
-1. Juli
-1. September
-1. Juli
-1. Juli
-1. Juli
-1. Juli
-1. Juli
-1. Juli
-1. Juli
-1. Juli
-1. Juli
-1. Juli
-1. Juli
-1. Juli
-1. Juli
-1. Juli
-1. Juli
-1. Juli
-1. Juli
-1. Juli
-1. Juli
-1. Juli
-1. Juli
-1. Juli
-1. Juli
-1. Juli
-1. Juli
-1. November
-1. Juli
-1. September
-1. Juli
-1. September
-1. Juli
-1. Juli
-1. Juli
-1. Juli
 
 *
+**
+
 a
 b
 
-82
+In-Kraft-Treten
+
+2002 B
+1999
+2002
+2001
+2002
+2000
+2001
+2001
+2002
+
+1. Dezember
+1. Juli
+1. September
+1. Juli
+1. September
+1. Juli
+1. Juli
+1. Juli
+1. Juli
 
 2002
 2002
@@ -4875,75 +5105,16 @@ b
 2002
 2002
 2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
 
-Erklärungen siehe hiernach.
+Vorbehalte und Erklärungen siehe hiernach.
+Einwendungen siehe hiernach.
+Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht,
+mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der
+Internet-Seite der Vereinten Nationen: http://untreaty.un.org/ eingesehen oder bei der
+Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 Das Statut gilt nicht für die Färöer-Inseln.
-Diese Ratifikation wird erst auf Tokelau angewandt, wenn die neuseeländische Regierung eine entsprechende Erklärung beim Depositar hinterlegt hat.
-
-Römer Statut des Internationalen Strafgerichtshofs
-
-0.312.1
-
-Erklärungen auf Grund des Artikels 87 Absätze 1 und 2
-Andorra
-Hinsichtlich Artikel 87 Absatz 1 des Statuts erklärt das Fürstentum Andorra, dass
-alle Ersuchen des Gerichtshofs um Zusammenarbeit in Übereinstimmung mit Teil 9
-des Statuts auf diplomatischem Weg übermittelt werden müssen.
-Hinsichtlich Artikel 87 Absatz 2 des Statuts erklärt das Fürstentum Andorra, dass
-alle Ersuchen des Gerichtshofs um Zusammenarbeit und die zu ihrer Begründung
-beigefügten Unterlagen, die ihm zugehen, in Übereinstimmung mit Artikel 50 des
-Statuts, in dem Arabisch, Chinesisch, Englisch, Französisch, Russisch und Spanisch
-als Amtssprachen bestimmt werden, in französischer oder spanischer Sprache abgefasst sein müssen oder ihnen erforderlichenfalls eine Übersetzung in eine dieser
-Sprachen beiliegen muss.
-Argentinien
-Bezüglich Artikel 87 Absatz 2 des Statuts erklärt die Argentinische Republik, dass
-Ersuchen des Gerichtshofs um Zusammenarbeit und alle zu ihrer Begründung beigefügten Unterlagen, die ihr zugehen, in spanischer Sprache abgefasst sein müssen
-oder ihnen eine Übersetzung in das Spanische beiliegen muss.
-Belgien
-Unter Verweis auf Artikel 87 Absatz 1 des Statuts erklärt das Königreich Belgien,
-dass das Justizministerium die für die Entgegennahme von Ersuchen um Zusammenarbeit zuständige Stelle ist.
-Unter Verweis auf Artikel 87 Absatz 2 des Statuts erklärt das Königreich Belgien,
-dass Ersuchen des Gerichtshofs um Zusammenarbeit und alle zu ihrer Begründung
-beigefügten Unterlagen in einer der Amtssprachen des Königreichs abzufassen sind.
-Belize
-Nach Artikel 87 Absatz 1 Buchstabe a des Statuts erklärt Belize, dass alle nach
-Teil 9 formulierten Ersuchen auf diplomatischem Weg übermittelt werden müssen.
-Brasilien
-Hinsichtlich Artikel 87 Absatz 2 des erwähnten Statuts erklärt die Föderative Republik Brasilien, dass ihre Amtssprache Portugiesisch ist und alle Anträge auf Zusammenarbeit sowie alle diesbezüglichen vom Gerichtshof unterbreiteten Belege in
-portugiesischer Sprache abgefasst oder von einer Übersetzung ins Portugiesische
-begleitet sein müssen.
-Dänemark
-In Übereinstimmung mit den Bestimmungen von Artikel 87 Absatz 1 des Statuts erklärt Dänemark, dass Ersuchen des Gerichtshofs entweder auf diplomatischem Weg
-oder direkt an das Justizministerium zu übermitteln sind, welches befugt ist, solche
-Ersuchen entgegenzunehmen.
+Diese Ratifikation wird erst auf Tokelau angewandt, wenn die neuseeländische Regierung
+eine entsprechende Erklärung beim Depositar hinterlegt hat.
 
 83
 
@@ -4951,114 +5122,8 @@ Ersuchen entgegenzunehmen.
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
-In Übereinstimmung mit den Bestimmungen des Artikels 87 Absatz 2 des Statuts erklärt Dänemark, dass Ersuchen des Gerichtshofs um Zusammenarbeit und alle zu ihrer Begründung beigefügten Unterlagen entweder in Dänisch, der Amtssprache Dänemarks, oder in Englisch, einer der Arbeitssprachen des Gerichtshofs, abzufassen
-sind.
-Deutschland
-Die Bundesrepublik Deutschland erklärt in Übereinstimmung mit Artikel 87 Absatz 1 des Statuts, dass Ersuchen des Gerichtshofs auch direkt an das Bundesministerium der Justiz oder in bestimmten Fällen an eine von dem Ministerium bezeichnete Stelle übermittelt werden können. Die an den Gerichtshof gerichteten Ersuchen
-können vom Bundesministerium der Justiz oder, im Einvernehmen mit diesem, von
-jeder anderen zuständigen Stelle direkt an den Gerichtshof übermittelt werden.
-Die Bundesrepublik Deutschland erklärt des Weiteren in Übereinstimmung mit Artikel 87 Absatz 2 des Statuts, dass die an Deutschland gerichteten Ersuchen um Zusammenarbeit und die zu ihrer Begründung beigefügten Unterlagen von einer Übersetzung in das Deutsche begleitet werden müssen.
-Estland
-In Übereinstimmung mit Artikel 87 Absatz 1 des Statuts erklärt die Republik Estland, dass Ersuchen des Gerichtshofs entweder auf diplomatischem Weg oder direkt
-an die Staatsanwaltschaft zu übermitteln sind, welche befugt ist, solche Ersuchen
-entgegenzunehmen.
-In Übereinstimmung mit Artikel 87 Absatz 2 des Statuts erklärt die Republik Estland, dass Ersuchen des Gerichtshofs und alle zu ihrer Begründung beigefügten
-Unterlagen entweder in Estnisch, der Amtssprache der Republik Estland, oder in
-Englisch, einer der Arbeitssprachen des Gerichtshofs, abgefasst sein müssen.
-Finnland
-In Übereinstimmung mit Artikel 87 Absatz 1 Buchstabe a des Statuts erklärt die Republik Finnland, dass Ersuchen um Zusammenarbeit entweder auf diplomatischem
-Weg oder direkt an das Justizministerium, welches für die Entgegennahme solcher
-Ersuchen zuständig ist, zu übermitteln sind. Der Gerichtshof kann sich erforderlichenfalls auch unmittelbar mit anderen zuständigen Stellen in Finnland in Verbindung setzen. Im Falle von Ersuchen um Überstellung ist ausschliesslich das Justizministerium zuständig.
-In Übereinstimmung mit Artikel 87 Absatz 2 des Statuts erklärt die Republik Finnland, dass Ersuchen des Gerichtshofs und alle zu ihrer Begründung beigefügten
-Unterlagen entweder in Finnisch oder Schwedisch, den Amtssprachen Finnlands,
-oder in Englisch, einer der Arbeitssprachen des Gerichtshofs, abzufassen sind.
-Frankreich
-Nach Artikel 87 Absatz 2 des Statuts erklärt die Französische Republik, dass Ersuchen um Zusammenarbeit und alle zu ihrer Begründung beigefügten Unterlagen, die
-der Gerichtshof an sie richtet, in französischer Sprache abgefasst sein müssen.
-
-84
-
-Römer Statut des Internationalen Strafgerichtshofs
-
-0.312.1
-
-Gambia
-In Anwendung von Artikel 87 Absatz 1 des Statuts erklärt die Republik Gambia,
-dass die Anträge des Gerichtshofs ihr auf dem diplomatischen Wege zuzustellen
-oder direkt an die Generalstaatsanwaltschaft und das Justizministerium zu richten
-sind, welches die zuständige Behörde zur Entgegennahme dieser Anträge ist.
-In Anwendung von Artikel 87 Absatz 2 erklärt die Republik Gambia, dass die Anträge des Gerichtshofs und alle diesbezüglichen Belege in englischer Sprache abzufassen sind, da Englisch eine der Arbeitssprachen des Gerichtshofs und gleichzeitig
-die Amtssprache der Republik Gambia ist.
-Kolumbien
-In Übereinstimmung mit Artikel 87 Absatz 1 a und dem ersten Unterabsatz von Absatz 2 des Statuts erklärt die kolumbianische Regierung, dass Ersuchen um Zusammenarbeit und Unterstützung auf diplomatischem Weg übermittelt werden und in
-spanischer Sprache abgefasst oder von einer Übersetzung in diese Sprache begleitet
-sein müssen.
-Kongo (Kinshasa)
-In Übereinstimmung mit Artikel 87 Absatz 1 Buchstabe a des Statuts sind Ersuchen
-des Gerichtshofs um Zusammenarbeit an die Staatsanwaltschaft der Demokratischen
-Republik Kongo zu übermitteln.
-Ersuchen um Zusammenarbeit im Sinne des Artikels 87 Absatz 2 des Statuts sind in
-der Amtssprache Französisch abzufassen.
-Lettland
-In Anwendung von Artikel 87 Absatz 2 des Statuts erklärt die Republik Lettland,
-dass die Anträge auf Zusammenarbeit und die diesbezüglichen Belege in lettischer
-Sprache abzufassen sind oder dass ihnen eine Übersetzung in diese Sprache beizufügen ist.
-Liechtenstein
-Die nach Artikel 87 Absatz 1 a des Statuts gestellten Ersuchen des Gerichtshofs
-werden an die für die Zusammenarbeit mit dem Gerichtshof zentrale Behörde übermittelt, nämlich das Justizministerium der Regierung des Fürstentums Liechtenstein.
-Nach Artikel 87 Absatz 1 a des Statuts kann der Gerichtshof seine Entscheide sowie
-sonstige Unterlagen und Schriftstücke den Empfängern im Fürstentum Liechtenstein
-direkt per Post zustellen. Der Vorladung, vor dem Gerichtshof als Zeuge oder Sachverständiger zu erscheinen, liegt der Artikel der Verfahrens- und Beweisordnung
-bei, in welchem festgelegt ist, dass niemand gezwungen werden darf, gegen sich
-selbst als Zeuge auszusagen. Über diesen Artikel wird der oder die Betreffende in
-einer ihm oder ihr verständlichen Sprache unterrichtet.
-Amtssprache im Sinne von Artikel 87 Absatz 2 ist das Deutsche. Ersuchen um Zusammenarbeit und alle zu ihrer Begründung beigefügten Unterlagen sind in der
-Amtssprache des Fürstentums Liechtenstein, dem Deutschen, abzufassen oder in das
-Deutsche zu übersetzen.
-85
-
-0.312.1
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
-
-Norwegen
-1. Unter Bezugnahme auf Artikel 87 Absatz 1 a erklärt das Königreich Norwegen
-hiermit, dass Ersuchen des Gerichtshofs an das Königliche Justizministerium zu
-übermitteln sind.
-2. Unter Bezugnahme auf Artikel 87 Absatz 2 erklärt das Königreich Norwegen
-hiermit, dass Ersuchen des Gerichtshofs und alle zu ihrer Begründung beigefügten
-Unterlagen in Englisch, einer der Arbeitssprachen des Gerichtshofs, abzufassen sind.
-Österreich
-Nach Artikel 87 Absatz 2 des Statuts erklärt die Republik Österreich, dass Ersuchen
-um Zusammenarbeit und alle zu ihrer Begründung beigefügten Unterlagen in deutscher Sprache abgefasst oder von einer Übersetzung in das Deutsche begleitet sein
-müssen.
-Polen
-Nach Artikel 87 Absatz 2 des Statuts erklärt die Republik Polen, dass Ersuchen des
-Gerichtshofs um Zusammenarbeit und alle zu ihrer Begründung beigefügten Unterlagen in polnischer Sprache abgefasst sein müssen.
-Portugal
-Hinsichtlich Artikel 87 Absatz 2 des Statuts erklärt die Portugiesische Republik,
-dass alle Ersuchen des Gerichtshofs um Zusammenarbeit und die zu ihrer Begründung beigefügten Unterlagen in portugiesischer Sprache abgefasst oder von einer
-Übersetzung ins Portugiesische begleitet sein müssen.
-Rumänien
-1. Unter Bezugnahme auf Artikel 87 Absatz 1 a des Statuts ist das rumänische Justizministerium dafür zuständig, Ersuchen des Gerichtshofs entgegenzunehmen, sie
-unverzüglich an die zuständigen rumänischen Rechtsprechungsorgane zu übermitteln und dem Gerichtshof die diesbezüglichen Schriftstücke zur Verfügung zu stellen.
-2. Unter Bezugnahme auf Artikel 87 Absatz 2 des Statuts sind Ersuchen des Gerichtshofs und die zu ihrer Begründung beigefügten Unterlagen in Englisch oder mit
-einer amtlichen Übersetzung in diese Sprache zu übermitteln.
-Schweden
-Hinsichtlich Artikel 87 Absatz 1 des Statuts erklärt das Königreich Schweden, dass
-Ersuchen des Gerichtshofs um Zusammenarbeit nach Teil 9 des Statuts über das
-schwedische Justizministerium zu übermitteln sind.
-Hinsichtlich Artikel 87 Absatz 2 des Statuts erklärt das Königreich Schweden, dass
-Ersuchen des Gerichtshofs um Zusammenarbeit und alle zu ihrer Begründung beigefügten Unterlagen in Englisch oder Schwedisch abgefasst sein müssen oder ihnen
-gegebenenfalls eine Übersetzung in eine der beiden Sprachen beiliegen muss.
-
-86
-
-Römer Statut des Internationalen Strafgerichtshofs
-
-0.312.1
-
-Schweiz63
+Erklärungen auf Grund des Artikels 87 Absätze 1 und 2
+Schweiz59
 Die Ersuchen des Gerichtshofs nach Artikel 87 Absatz 1 Buchstabe a des Statuts
 sind der Zentralstelle für die Zusammenarbeit mit dem Gerichtshof im Bundesamt
 für Justiz zu übermitteln.
@@ -5068,257 +5133,17 @@ Der Gerichtshof kann seine Entscheide und andere Prozessakten oder Schriftstück
 der Empfängerin oder dem Empfänger in der Schweiz direkt per Post zustellen. Der
 Vorladung zum Erscheinen vor dem Gerichtshof als Zeuge oder Sachverständiger
 muss die Verfahrens- und Beweisregel des Gerichtshofs über die Selbstinkriminierung beigelegt werden; diese muss der betroffenen Person in einer Sprache abgegeben werden, die sie versteht.
-Slowakei
-Nach Artikel 87 Absatz 2 des Statuts erklärt die Slowakische Republik, dass Ersuchen um Zusammenarbeit, die sie vom Gerichtshof erhält, sowie die zu ihrer Begründung beigefügten Unterlagen in Englisch unterbreitet werden müssen, das eine
-der Arbeitssprachen des Gerichtshofs ist, und von einer Übersetzung in das Slowakische begleitet sein müssen, das die Amtssprache der Slowakischen Republik ist.
-Spanien
-Unter Bezugnahme auf Artikel 87 Absatz 1 des Statuts erklärt das Königreich Spanien, dass – unbeschadet der Zuständigkeit des Ministeriums für auswärtige Angelegenheiten – das Justizministerium die für die Entgegennahme von Ersuchen des Gerichtshofs um Zusammenarbeit sowie für an den Gerichtshof gerichtete Ersuchen
-zuständig ist.
-Unter Bezugnahme auf Artikel 87 Absatz 2 des Statuts erklärt das Königreich Spanien, dass Ersuchen des Gerichtshofs um Zusammenarbeit sowie alle zu ihrer Begründung beigefügten Unterlagen in spanischer Sprache abgefasst sein müssen oder
-ihnen eine Übersetzung in diese Sprache beiliegen muss.
-Ungarn
-Ersuchen des Gerichtshofs um Zusammenarbeit werden der ungarischen Regierung
-auf diplomatischem Weg übermittelt. Diese Ersuchen sowie alle zu ihrer Begründung beigefügten Unterlagen sind in englischer Sprache abzufassen.
-Uruguay
-Gemäss den Bestimmungen von Artikel 87 Absatz 2 des Statuts möchte die Regierung der Republik Uruguay den Generalsekretär davon unterrichten, dass die Anträge auf Zusammenarbeit und die diesbezüglichen Belege auf Spanisch abzufassen
-sind oder dass ihnen eine spanische Übersetzung beizufügen ist.
-
-63
-
-Art. 1 Abs. 3 des BRB vom 22. Juni 2001 (AS 2002 3741)
-
-87
-
-0.312.1
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
-
-Vereinigtes Königreich
-Das Vereinigte Königreich erklärt in Übereinstimmung mit Artikel 87 Absatz 2 des
-Statuts, dass Ersuchen des Gerichtshofs um Zusammenarbeit und alle zu ihrer Begründung beigefügten Unterlagen in englischer Sprache abgefasst werden müssen.
-Zypern
-1. In Übereinstimmung mit Artikel 87 Absatz 1 des Statuts erklärt die Republik Zypern, dass Ersuchen des Gerichtshofs auch direkt an das Ministerium für Justiz und
-öffentliche Ordnung übermittelt werden können.
-2. In Übereinstimmung mit Artikel 87 Absatz 2 des Statuts erklärt die Republik Zypern, dass ihr Ersuchen des Gerichtshofs um Zusammenarbeit und alle zu ihrer Begründung beigefügten Unterlagen auch in Englisch unterbreitet werden müssen, das
-eine der Arbeitssprachen des Gerichtshofs ist.
 
 Erklärungen auf Grund des Artikels 103 Absatz 1
-Andorra
-Hinsichtlich Artikel 103 Absatz 1 Buchstaben a und b des Statuts erklärt das Fürstentum Andorra, dass es bereit ist, gegebenenfalls andorranische Staatsangehörige,
-die vom Gerichtshof verurteilt worden sind, zu übernehmen, sofern die verhängte
-Strafe in Übereinstimmung mit den gesetzlichen Vorschriften Andorras bezüglich
-der Höchstdauer von Strafen vollstreckt wird.
-Liechtenstein
-In Übereinstimmung mit Artikel 103 Absatz 1 des Statuts erklärt das Fürstentum
-Liechtenstein seine Bereitschaft, vom Gerichtshof zu einer Freiheitsstrafe verurteilte
-Personen zu übernehmen, um die Strafe zu vollstrecken, sofern diese Personen
-liechtensteinische Staatsangehörige sind oder im Fürstentum Liechtenstein ihren
-gewöhnlichen Aufenthalt haben.
-Schweiz64
+Schweiz60
 Die Schweiz erklärt ihre Bereitschaft, nach Artikel 103 Absatz 1 des Statuts Personen, die vom Gerichtshof zu einer Freiheitsstrafe verurteilt wurden, zum Vollzug der
 Strafe zu übernehmen, sofern diese Personen Schweizer Bürgerinnen oder Bürger
 sind oder in der Schweiz ihren gewöhnlichen Aufenthalt haben.
-Slowakei
-In Übereinstimmung mit Artikel 103 Absatz 1 Buchstabe b des Statuts erklärt die
-Slowakische Republik, dass sie bereit ist, gegebenenfalls vom Gerichtshof verurteilte Personen zwecks Vollstreckung der Freiheitsstrafe zu übernehmen, sofern es
-sich um slowakische Staatsbürger oder um Personen handelt, die auf ihrem Staats-
 
-64
+59
+60
 
-88
+84
 
 Art. 1 Abs. 3 des BRB vom 22. Juni 2001 (AS 2002 3741)
-
-Römer Statut des Internationalen Strafgerichtshofs
-
-0.312.1
-
-gebiet ihren ständigen Wohnsitz haben, und dass sie zugleich den Grundsatz der
-Umwandlung der vom Gerichtshof verhängten Strafe anwenden wird.
-Spanien
-Spanien erklärt, dass es zu gegebener Zeit bereit sein wird, vom Gerichtshof verurteilte Personen zu übernehmen, sofern die Dauer der verhängten Strafe die von der
-spanischen Gesetzgebung vorgesehene Höchstdauer nicht überschreitet.
-
-Andere Erklärungen
-Australien
-Nach erfolgter Prüfung des Statuts ratifiziert die australische Regierung dieses hiermit für und im Namen von Australien mit folgender Erklärung, der in Australien
-volle Rechtswirkung zukommt und die keinen Vorbehalt darstellt:
-Australien nimmt zur Kenntnis, dass der Gerichtshof auf einen Fall nicht eintreten
-wird, wenn dieser Gegenstand einer Untersuchung oder Strafverfolgung seitens eines Staates bildet. Australien bestätigt aufs neue den Vorrang seiner strafrechtlichen
-Zuständigkeit im Falle von Verbrechen, die in die Zuständigkeit des Gerichtshofs
-fallen. Um Australien zu gestatten, seine Zuständigkeit erfolgreich auszuüben, und
-um gleichzeitig die ihm aufgrund des Statuts des Gerichtshofs zukommenden
-Pflichten voll und ganz zu erfüllen, wird Australien niemand dem Gerichtshof übergeben, bevor es nicht selbst alle Möglichkeiten erschöpft hat, eine Untersuchung
-über die der betreffenden Person vorgeworfenen Verbrechen durchzuführen oder eine Strafverfolgung in die Wege zu leiten. Zu diesem Zweck bestimmt der australische Text über die Umsetzung des Statuts des Gerichtshofs, dass niemand dem Gerichtshof übergeben werden darf, bevor der Generalstaatsanwalt nicht eine
-entsprechende schriftliche Genehmigung erteilt hat. Die australische Gesetzgebung
-bestimmt ferner, dass niemand aufgrund eines Haftbefehls des Gerichtshofs festgenommen werden darf, bevor der Generalstaatsanwalt nicht eine entsprechende
-schriftliche Genehmigung ausgestellt hat.
-Australien erklärt ferner, dass die in den Artikeln 6, 7 und 8 umschriebenen Übertretungen in einer Weise ausgelegt und angewendet werden, die mit jener übereinstimmt, wie sie im entsprechenden australischen Landesrecht Anwendung findet.
-Belgien
-Erklärung betreffend Artikel 31 Absatz 1 c:
-Nach Artikel 21 Absatz 1 b des Statuts und im Hinblick auf die Bestimmungen des
-humanitären Völkerrechts, die keine Ausnahmeregelung zulassen, ist die belgische
-Regierung der Auffassung, dass Artikel 31 Absatz 1 c des Statuts nur in Übereinstimmung mit diesen Bestimmungen angewandt und ausgelegt werden kann.
-
-89
-
-0.312.1
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
-
-Frankreich
-Auslegende Erklärungen:
-1. Die Bestimmungen des Statuts schränken Frankreich nicht in der Ausübung seines naturgegebenen Rechts zur Selbstverteidigung in Übereinstimmung mit Artikel 51 der Charta65 ein.
-2. Die Bestimmungen des Artikels 8 des Statuts, insbesondere die Bestimmungen
-des Absatzes 2 b, betreffen ausschliesslich konventionelle Waffen; sie regeln oder
-verbieten in keiner Weise den allfälligen Einsatz von Atomwaffen noch schränken
-sie andere völkerrechtliche Regelungen ein, die für andere Waffen gelten, welche
-Frankreich für die Ausübung seines naturgegebenen Rechts zur Selbstverteidigung
-benötigt, sofern nicht Atomwaffen oder diese anderen Waffen künftig Gegenstand
-eines allgemeinen Verbots werden und auf dem Wege einer Änderung nach den Bestimmungen der Artikel 121 und 123 in einem Anhang des Statuts aufgeführt werden.
-3. Die Regierung der Französischen Republik ist der Auffassung, dass der Begriff
-«bewaffneter Konflikt» in Artikel 8 Absatz 2 b und c an sich und in diesem Zusammenhang auf eine Art von Situation verweist, die die Verübung von gewöhnlichen
-Verbrechen einschliesslich kollektiver oder isolierter Terrorakte nicht umfasst.
-4. Die Situation, auf die sich die Bestimmungen des Artikels 8 Absatz 2 b xxiii des
-Statuts beziehen, stellt kein Hindernis für Angriffe Frankreichs auf Ziele dar, die im
-Sinne des humanitären Völkerrechts als militärische Ziele zu betrachten sind.
-5. Die Regierung der Französischen Republik erklärt, dass der Begriff «militärischer Vorteil» in Artikel 8 Absatz 2 b iv den Vorteil bezeichnet, der von dem gesamten Angriff und nicht nur von einzelnen oder bestimmten Teilen des Angriffs
-erwartet wird.
-6. Die Regierung der Französischen Republik erklärt, dass ein bestimmtes Gebiet
-als «militärisches Ziel» im Sinne des gesamten Artikels 8 Absatz 2 b betrachtet werden kann, wenn es aufgrund seiner Situation oder seiner Gegebenheiten, seiner Nutzung oder seiner Lage, seiner vollständigen oder teilweisen Zerstörung, seiner Besetzung oder Neutralisierung aufgrund der derzeitigen Umstände einen
-entscheidenden militärischen Vorteil bietet.
-Die Regierung der Französischen Republik ist der Auffassung, dass die Bestimmungen des Artikels 8 Absatz 2 b ii und v die durch Angriffe auf militärische Ziele entstandenen allfälligen Kollateralschäden nicht betreffen.
-7. Die Regierung der Französischen Republik ist der Auffassung, dass die Gefahr
-von Schäden an der natürlichen Umwelt infolge des Einsatzes von Methoden und
-Mitteln des Krieges, die Gegenstand von Artikel 8 Absatz 2 b iv ist, auf der Grundlage der zum betreffenden Zeitpunkt verfügbaren Informationen objektiv geprüft
-werden muss.
-
-65
-
-90
-
-SR 0.120; BBl 2001 1234
-
-Römer Statut des Internationalen Strafgerichtshofs
-
-0.312.1
-
-Erklärung nach Artikel 124:
-Nach Artikel 124 des Statuts erklärt die Französische Republik, dass sie die Gerichtsbarkeit des Gerichtshofs für die Kategorie der in Artikel 8 bezeichneten Verbrechen nicht anerkennt, wenn angeblich ein Verbrechen in ihrem Hoheitsgebiet
-oder von ihren Staatsangehörigen begangen worden ist.
-Jordanien
-Auslegende Erklärung:
-Die Regierung des Haschemitischen Königreichs Jordanien erklärt hiermit, dass es
-in ihrer nationalen Rechtsordnung einschliesslich der Verfassung keine Bestimmung
-gibt, die mit dem Statut nicht zu vereinbaren ist. Sie legt dieses nationale Recht somit dahingehend aus, dass das Statut volle Anwendung findet und die sich hieraus
-ergebende Gerichtsbarkeit voll ausgeübt werden kann.
-Kolumbien
-1. Keine Bestimmung des Statuts betreffend die Ausübung der Zuständigkeiten des
-Gerichtshofs hindert die Republik Kolumbien daran, eine Amnestie zu erlassen,
-einen Straferlass oder eine Strafumwandlung zu gewähren oder im Falle politischer
-Straftaten einem Gnadengesuch stattzugeben, unter der Voraussetzung, dass diese
-Massnahme verfassungsgemäss ist und im Einklang mit den von Kolumbien angenommenen völkerrechtlichen Prinzipien und Normen steht.
-Kolumbien erklärt, dass die im Statut niedergelegten Normen in Übereinstimmung
-mit den Bestimmungen des humanitären Völkerrechts anzuwenden und auszulegen
-sind und dass infolgedessen keine Bestimmung des Statuts die vom humanitären
-Völkerrecht sanktionierten Rechte und Pflichten beeinträchtigt, namentlich die
-Rechte und Pflichten, die in dem gemeinsamen Artikel 3 der vier Genfer Konventionen66 sowie in den dazugehörigen Fakultativprotokollen I67 und II68 genannt sind.
-Desgleichen muss in dem Fall, dass der Gerichtshof gegen einen Staatsbürger
-Kolumbiens ermittelt oder ihn unter Anklage stellt, die Auslegung und Anwendung
-des Statuts im Einklang stehen mit den Prinzipien und Normen des humanitären
-Völkerrechts und des internationalen Rechts der Menschenrechte.
-
-2. Unter Bezugnahme auf Artikel 61 Absatz 2 b und Artikel 67 Absatz 1 d des Statuts erklärt Kolumbien, dass es im Interesse der Rechtspflege liegt, dass kolumbianische Staatsangehörige vollumfänglich in den Genuss der Rechte des Angeklagten
-kommen, insbesondere des Rechts auf Rechtsbeistand während der Ermittlungen
-und des Verfahrens vor dem Gerichtshof.
-3. Unter Bezugnahme auf Artikel 17 Absatz 3 des Statuts erklärt Kolumbien, dass
-die im fraglichen Absatz verwendete Formulierung «aus anderen Gründen», die dazu
-dient festzustellen, ob der Staat nicht in der Lage ist, die Ermittlungen oder die
-Strafverfolgung durchzuführen, sich auf die Tatsache bezieht, dass die für eine
-
-66
-67
-68
-
-SR 0.518.12; 0.518.23; 0.518.42; 0.518.51
-SR 0.518.521
-SR 0.518.522
-
-91
-
-0.312.1
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
-
-Durchführung der Strafverfolgung erforderlichen objektiven Bedingungen offensichtlich nicht gegeben sind.
-4. Angesichts der Tatsache, dass sich das Statut ausschliesslich auf die komplementäre Zuständigkeit des Gerichtshofs und auf die Zusammenarbeit der staatlichen
-Behörden mit dem Gerichtshof bezieht, erklärt Kolumbien, dass keine der Bestimmungen des Statuts die einzelstaatlichen Rechtsvorschriften verändert, welche von
-den kolumbianischen Justizbehörden in Ausübung der ihnen im Hoheitsgebiet
-der Republik Kolumbien zukommenden nationalen Zuständigkeiten angewandt
-werden.
-5. Die kolumbianische Regierung macht Gebrauch von der in Artikel 124 des Statuts gebotenen Möglichkeit und erklärt in Übereinstimmung mit den in diesem Artikel genannten Bedingungen, dass sie die Gerichtsbarkeit des Gerichtshofs für die
-Kategorie der in Artikel 8 bezeichneten Verbrechen nicht anerkennt, wenn angeblich
-eines dieser Verbrechen von kolumbianischen Staatsangehörigen oder in kolumbianischem Hoheitsgebiet begangen worden ist.
-Neuseeland
-1. Die Regierung Neuseelands weist darauf hin, dass die Mehrzahl der in Artikel 8
-des Statuts aufgeführten Kriegsverbrechen, insbesondere die in Artikel 8 Absatz 2 b
-i bis v und 2 e i bis iv genannten (die verschiedene Arten von Angriffen auf zivile
-Objekte betreffen), nicht die Waffentypen nennen, die zur Verübung dieser Verbrechen benutzt werden. Die Regierung Neuseelands erinnert daran, dass das fundamentale Prinzip, auf dem das humanitäre Völkerrecht aufbaut, die humanitär motivierte Linderung und Begrenzung der Grausamkeit des Krieges ist und dass dieser
-Zweig des Rechts angesichts der Tatsache, dass er nicht auf die Waffen der Vergangenheit beschränkt ist, sich entwickelt hat und weiter entwickelt, um den Umständen
-der Gegenwart gerecht zu werden. Daher ist die Regierung Neuseelands der Auffassung, dass eine Einschränkung des Geltungsbereichs des Artikels 8 und insbesondere von dessen Absatz 2 b auf Fälle, bei denen es ausschliesslich um den Einsatz
-konventioneller Waffen geht, nicht vereinbar wäre mit den Prinzipien des humanitären Völkerrechts.
-2. Die Regierung Neuseelands sieht sich in dieser Auffassung bestätigt durch das
-Gutachten des Internationalen Gerichtshofs über die Zulässigkeit der Androhung
-oder des Einsatzes von Nuklearwaffen (1996) und macht insbesondere aufmerksam
-auf Absatz 86 des Gutachtens, worin der Gerichtshof erklärt, die Auffassung, wonach das humanitäre Recht nicht für solche Waffen gelte, «verkenne den zutiefst
-humanitären Charakter der betreffenden Rechtsgrundsätze, die das gesamte Recht
-der bewaffneten Konflikte prägen und die für alle Arten von Krieg sowie für alle
-Waffen gelten – die der Vergangenheit, die der Gegenwart und die der Zukunft».
-3. Die Regierung Neuseelands weist ferner darauf hin, dass das humanitäre Völkerrecht gleichermassen für den angreifenden und den sich verteidigenden Staat gilt
-und dass seine Anwendung in einem bestimmten Fall nicht davon abhängt, ob ein
-Land sich im Stand der Notwehr befindet oder nicht. In diesem Zusammenhang
-verweist sie auf die Absätze 40 bis 42 des Gutachtens zur Frage der Nuklearwaffen.
-
-92
-
-Römer Statut des Internationalen Strafgerichtshofs
-
-0.312.1
-
-Portugal
-Die Portugiesische Republik erklärt ihre Absicht, in Bezug auf alle Personen, die
-sich auf dem Staatsgebiet Portugals befinden und die angeklagt sind, eines der in
-Artikel 5 Absatz 1 des Statuts genannten Verbrechen begangen zu haben, entsprechend dem portugiesischen Strafrecht ihre Gerichtsbarkeit auszuüben.
-Schweden
-Anlässlich der Hinterlegung ihrer Ratifikationsurkunde und im Hinblick auf die in
-Artikel 8 des Statuts, der sich mit Methoden der Kriegführung befasst, genannten
-Kriegsverbrechen erinnert die Regierung des Königreichs Schweden an das Gutachten des Internationalen Gerichtshofs vom 8. Juli 1996 über die Zulässigkeit der
-Androhung oder des Einsatzes von Nuklearwaffen und insbesondere an die Absätze 85 bis 87, in denen der Gerichtshof erklärt, es bestünden keinerlei Zweifel an der
-Anwendbarkeit des humanitären Rechts auf Nuklearwaffen.
-Uruguay
-In seiner Eigenschaft als Mitgliedstaat des Statuts wird die Republik Uruguay über
-die Umsetzung des Statuts wachen, indem es die dem Staat aufgrund seiner verschiedenen Kompetenzen zustehenden Rechte unter genauester Einhaltung der Bestimmungen der Verfassung ausübt.
-In Übereinstimmung mit den Vorschriften von Teil 9 des Statuts unter dem Titel
-«Internationale Zusammenarbeit und Rechtshilfe» wird die Exekutive der gesetzgebenden Gewalt innerhalb von sechs Monaten einen Gesetzesentwurf vorlegen, der
-darauf abzielt, Anwendungsverfahren für das Statut festzulegen.
-Vereinigtes Königreich
-Das Vereinigte Königreich von Grossbritannien und Nordirland ist der Auffassung,
-dass die Formulierung «feststehender Rahmen des Völkerrechts», wie sie in Artikel 8 Absatz 2 b und e verwendet wird, in Übereinstimmung mit der Praxis der
-Staaten und der opinio iuris das Völkergewohnheitsrecht umfasst. In diesem Zusammenhang bekräftigt das Vereinigte Königreich die Gesichtspunkte, die es unter
-anderem in seinen Erklärungen anlässlich der Ratifizierung der einschlägigen
-völkerrechtlichen Instrumente vertreten hat, insbesondere am 8. Juni 1977 bei der
-Annahme des Zusatzprotokolls zu den Genfer Abkommen vom 12. August 1949
-über den Schutz der Opfer internationaler bewaffneter Konflikte (Protokoll I) 69, und
-lenkt die Aufmerksamkeit des Gerichtshofs auf diese Gesichtspunkte.
-
-69
-
-SR 0.518.521
-
-93
-
-0.312.1
-
-94
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
+Art. 1 Abs. 3 des BRB vom 22. Juni 2001 (AS 2002 3741)
