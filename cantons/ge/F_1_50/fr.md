@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 50"
 title: "Loi sur l'organisation et le personnel de la prison"
 lang: "fr"
-version: "2001-12-22"
-source: "https://www.lexfind.ch/tolv/171056/fr"
+version: "2002-03-01"
+source: "https://www.lexfind.ch/tolv/171057/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31004"
 format: "pdf"
 ---
@@ -46,7 +46,7 @@ b) ainsi que le nombre nécessaire de fonctionnaires chargés de tâches adminis
 2 Lorsque les circonstances le justifient, le Conseil d'Etat est habilité à augmenter l'effectif des fonctionnaires de la prison d'un dixième au plus.
 3 Le nombre des personnes gradées est fixé par le département, compte tenu des besoins. Il ne peut dépasser le tiers de l'effectif total des fonctionnaires de la prison.
 Art. 4 Attributions du directeur
-1 Le directeur est chargé de l'administration et de la direction de la prison, conformément à la présente loi et aux instructions du département de justice, police et sécurité (ci-après : le
+1 Le directeur est chargé de l'administration et de la direction de la prison, conformément à la présente loi et aux instructions du département des institutions (ci-après : le
 département).(11)
 2 Il décide de l'affectation du personnel selon les aptitudes et les besoins.
 Art. 5 Conseil de direction
@@ -278,8 +278,6 @@ Entrée en vigueur
 
 25.08.1984
 
-20/4-5) 20/3; n.t. : 1/3
-
 24.11.1988
 22.06.1989
 14.09.1989
@@ -289,6 +287,8 @@ Entrée en vigueur
 12.12.1996
 04.12.1997
 11.06.1999
+05.10.2001
+02.11.2001
 
 21.01.1989
 19.08.1989
@@ -299,12 +299,6 @@ Entrée en vigueur
 08.02.1997
 01.03.1998
 01.01.2000
-
-8B) 8A; n.t. : 2, 4/1, 8/1
-
-05.10.2001
-02.11.2001
-
 01.03.2002
 22.12.2001
 
@@ -317,8 +311,6 @@ Modifications :
 6. n.t. : dénomination du département (2)
 7. n. : 8A; n.t. : 2, 6, 12
 8. n.t. : 1/2
-9. n. : (d. : 20/3-4
+9. n. : (d. : 20/3-420/4-5) 20/3; n.t. : 1/3
 10. n.t. : 9
-11. n. : (d. : 8A
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+11. n. : (d. : 8A8B) 8A; n.t. : 2, 4/1, 8/1
