@@ -1,0 +1,54 @@
+---
+jurisdiction: "GE"
+number: "C 1 33.0"
+title: "Loi autorisant le Conseil d'Etat à adhérer au concordat intercantonal de coordination universitaire du 9 décembre 1999"
+lang: "fr"
+version: "2001-01-20"
+source: "https://www.lexfind.ch/tolv/171354/fr"
+lexfind: "https://www.lexfind.ch/fe/de/tol/31028"
+format: "pdf"
+---
+
+Loi autorisant le Conseil d'Etat à adhérer au
+concordat intercantonal de coordination
+universitaire du 9 décembre 1999
+
+C 1 33.0
+
+Tableau historique
+du 30 novembre 2000
+(Entrée en vigueur : 20 janvier 2001)
+
+Le GRAND CONSEIL de la République et canton de Genève,
+vu l'article 99 de la constitution de la République et canton de Genève, du 24 mai 1847,
+décrète ce qui suit :
+Art. 1 Adhésion
+1 Le Conseil d'Etat est autorisé à adhérer, au nom de la République et canton de Genève, au concordat intercantonal de coordination universitaire, adopté par la conférence
+universitaire suisse, le 9 décembre 1999, dont le texte est annexé à la présente loi.
+2 L'adhésion est valable jusqu'au 31 décembre 2007.
+Art. 2 Exécution et autorisation
+1 Le Conseil d'Etat ainsi que le département de l'instruction publique dans l'exercice des compétences que lui confèrent les lois et règlements sur l'université sont chargés de l'exécution
+du concordat.
+2 Le Conseil d'Etat est autorisé à signer la convention de coopération mentionnée à l'article 4, alinéa 1, du concordat et à instituer avec la Confédération l'organe indépendant
+d'accréditation et d'assurance de la qualité mentionné à l'article 7, alinéa 2, du concordat.
+
+RSG
+
+Intitulé
+
+Date d'adoption
+
+Entrée en vigueur
+
+C 1 33.0
+
+L autorisant le Conseil d'Etat à adhérer au concordat intercantonal de coordination universitaire du 9
+décembre 1999
+
+30.11.2000
+
+20.01.2001
+
+Modification : néant
+
+Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
