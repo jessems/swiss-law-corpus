@@ -1,0 +1,64 @@
+---
+jurisdiction: "NE"
+number: "802.113"
+title: "Arrêté approuvant la convention relative à la prise en charge partielle des frais relatifs au traitement des patients neuchâtelois au Centre suisse pour paraplégiques de Bâle"
+lang: "fr"
+version: "1986-01-01"
+source: "https://www.lexfind.ch/tolv/57993/fr"
+lexfind: "https://www.lexfind.ch/fe/de/tol/10973"
+format: "pdf"
+---
+
+802.113
+12
+novembre
+1986
+
+Arrêté
+approuvant la convention relative
+à la prise en charge partielle des frais relatifs
+au traitement des patients neuchâtelois
+au Centre suisse pour paraplégiques de Bâle
+
+Le Conseil d'Etat de la République et Canton de Neuchâtel,
+vu la loi sur l'aide hospitalière, du 22 novembre 19671), notamment son
+article 27, alinéa 2;
+considérant que des patients neuchâtelois doivent être hospitalisés et
+traités au Centre suisse pour paraplégiques de l'Hôpital des Bourgeois de
+Bâle;
+vu le projet de convention concernant la prise en charge partielle des frais
+relatifs au traitement des patients neuchâtelois au Centre suisse pour
+paraplégiques de Bâle;
+vu le préavis du service de la santé publique;
+sur la proposition du conseiller d'Etat, chef du département de l'Intérieur,
+arrête:
+
+Article premier La convention relative à la prise en charge partielle des
+frais relatifs au traitement des patients neuchâtelois au Centre suisse pour
+paraplégiques de Bâle, est approuvée.
+
+Art. 2 La participation financière annuelle qui en découle, fondée sur le
+nombre de journées de patients domiciliés dans le canton de Neuchâtel et
+hospitalisés au Centre suisse pour paraplégiques de Bâle, sera prélevée
+sur le compte des "subsides d'hospitalisation en cas de force majeure hors
+du canton".
+
+Art. 3 Le conseiller d'Etat, chef du département de l'Intérieur, est autorisé
+à signer la convention prévue à l'article premier.
+
+RLN XII 151
+1)
+RLN III 869; actuellement L du 25 mars 1996 (RSN 802.10)
+
+1
+
+802.113
+
+Art. 4 Le présent arrêté entre en vigueur avec effet rétroactif au 1er
+janvier 1986.
+
+Art. 5 Le département de l'Intérieur est chargé de l'exécution du présent
+arrêté qui sera publié dans la Feuille officielle et inséré au Recueil de la
+législation neuchâteloise.
+
+2
