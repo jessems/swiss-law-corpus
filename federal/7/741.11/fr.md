@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1962/1364_1409_1420"
 title: "Ordonnance du 13 novembre 1962 sur les règles de la circulation routière (OCR)"
 short: "OCR"
 lang: "fr"
-version: "2002-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1364_1409_1420/20020801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1962-1364_1409_1420-20020801-fr-pdf-a.pdf"
+version: "2002-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1364_1409_1420/20021201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1962-1364_1409_1420-20021201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les règles de la circulation routière
 741.11
 
 (OCR)1
-du 13 novembre 1962 (Etat le 23 juillet 2002)
+du 13 novembre 1962 (Etat le 19 novembre 2002)
 
 Le Conseil fédéral suisse,
 vu les art. 57 et 106, al. 1, de la loi fédérale du 19 décembre 1958 sur la circulation
@@ -386,10 +386,8 @@ Adaptation de la vitesse
 
 distance à laquelle porte sa visibilité; lorsque le croisement est malaisé, il doit pouvoir s’arrêter sur la moitié de cette distance.
 2 Il circulera lentement lorsque la route est recouverte de neige, de glace, de feuilles
-
 humides ou de gravillon, surtout si le véhicule tire une remorque.
 3 Il doit réduire sa vitesse et s’arrêter au besoin lorsque des enfants non attentifs à la
-
 circulation se trouvent sur la route ou à ses abords.*
 4 Il doit conduire de manière à ne pas effrayer les animaux, attelés ou non, qu’il rencontre.
 5 Il est tenu de ne pas diminuer la fluidité du trafic en circulant, sans raison impé-
@@ -844,7 +842,6 @@ doit pas utiliser la partie de la chaussée réservée à la circulation venant 
 inverse. Toutefois, sur les routes à trois voies marquées ou non, il peut utiliser la
 voie centrale en prenant les précautions nécessaires.
 3 Sur les tronçons qui servent à la présélection, il est interdit de changer de voie pour
-
 effectuer un dépassement, à moins que les lieux de destination indiqués sur les voies
 empruntées par le véhicule dépassé et le véhicule qui dépasse soient les mêmes.74
 4 En obliquant à gauche à une intersection, le conducteur ne prendra pas le virage à
@@ -1035,11 +1032,8 @@ b.
 
 Aux endroits resserrés et à côté d’un obstacle se trouvant sur la chaussée;
 
-c.85
-
-Sur les tronçons servant à la présélection ainsi qu’à côté des lignes de sécurité, des lignes longitudinales continues et des lignes doubles lorsqu’il ne
+c.85 Sur les tronçons servant à la présélection ainsi qu’à côté des lignes de sécurité, des lignes longitudinales continues et des lignes doubles lorsqu’il ne
 reste pas un passage d’une largeur de 3 m au moins;
-
 d.86 Aux intersections, ainsi qu’avant et après les intersections à moins de 5 m de
 la chaussée transversale;
 e.87 Sur les passages pour piétons et, dans leur prolongement, sur la surface contiguë ainsi que, lorsque aucune ligne interdisant l’arrêt n’est marquée, à
@@ -1057,15 +1051,14 @@ Devant un signal que le véhicule pourrait masquer.
 devant des locaux et magasins du service du feu, l’arrêt n’est autorisé que pour permettre à des passagers de monter dans le véhicule ou d’en descendre; les transports
 publics et les services du feu ne doivent pas être gênés. Aux arrêts des transports
 publics, il est interdit de s’arrêter sur le trottoir contigu.88
-4 A côté d’un véhicule parqué le long du bord de la chaussée, l’arrêt pour charger ou
-décharger des marchandises n’est autorisé que si la circulation n’en est pas entravée.
+*
+
+En ce qui concerne l’arrêt près des voies de tramway ou de chemin de fer
+routier, voir également l’art. 25 al. 5 et, en ce qui concerne l’arrêt dans
+les tunnels, voir l’art. 39 al. 3.
 
 83
 84
-85
-86
-87
-88
 
 Nouvelle teneur selon le ch. I de l’O du 7 avril 1982 (RO 1982 531).
 Nouvelle teneur de la 2e phrase selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis
@@ -1075,18 +1068,20 @@ Nouvelle teneur selon le ch. I de l’O du 22 déc. 1976 (RO 1976 2810).
 Nouvelle teneur selon le ch. II de l’O du 7 mars 1994(RO 1994 1103).
 Phrase introduite par le ch. II de l’O du 7 mars 1994(RO 1994 1103).
 
+85
+86
+87
+88
+
 15
 
 741.11
 
 Circulation routière
 
+4 A côté d’un véhicule parqué le long du bord de la chaussée, l’arrêt pour charger ou
+décharger des marchandises n’est autorisé que si la circulation n’en est pas entravée.
 Sur demande, le conducteur devra immédiatement rendre possible le départ du véhicule parqué.
-*
-
-En ce qui concerne l’arrêt près des voies de tramway ou de chemin de fer
-routier, voir également l’art. 25 al. 5 et, en ce qui concerne l’arrêt dans
-les tunnels, voir l’art. 39 al. 3.
 
 Art. 19
 
@@ -1094,6 +1089,7 @@ Parcage en général
 (art. 37, al. 2, LCR)
 
 1 Le parcage du véhicule est un stationnement qui ne sert pas uniquement à laisser
+
 monter ou descendre des passagers ou à charger ou décharger des marchandises.
 2 Il est interdit de parquer:
 
@@ -2600,7 +2596,6 @@ transports effectués par la police.
 5 Lorsqu’un véhicule automobile, un tramway ou un chemin de fer routier est en
 marche, il est interdit d’y monter, d’en descendre ou de se pencher au-dehors.
 6 Le conducteur et les passagers ne tiendront ou ne jetteront aucun objet hors du
-
 véhicule, sauf lors de cortèges sur parcours gardé.
 
 181
@@ -2701,7 +2696,6 @@ Circulation routière
 ils ne prendront pas place sur les timons, sur des planches dépassant le gabarit du
 véhicule, etc.
 3 Ils se placeront de manière à ne courir aucun danger lors des croisements ou des
-
 dépassements de véhicules ou lorsqu’il s’agit de contourner un obstacle. Des passagers ne seront admis sur la plate-forme d’un véhicule tracteur que si ce dernier ne
 tire pas de remorque.
 4 Les enfants n’ayant pas 7 ans révolus doivent être surveillés par un passager de
@@ -2755,9 +2749,9 @@ depuis le 1er oct. 1995 (RS 741.41).
 Nouvelle teneur selon le ch. I de l’O du 7 mars 1994 (RO 1994 816).
 Introduit par le ch. I de l’O du 7 mars 1994 (RO 1994 816).
 
-Règles de circulation – O
-
 741.11
+
+Règles de circulation – O
 
 III. Dimensions et poids
 Art. 64200
@@ -2783,24 +2777,8 @@ Art. 65204
 Longueur
 (art. 9, al. 2, LCR205)
 
-1 La longueur des véhicules automobiles et des remorques, semi-remorques excep-
-
-tées, chargement non compris, ne dépassera pas 12,00 m, celle des bus à plate-forme
-pivotante ne dépassera pas 18,00 m.
-2 La longueur des ensembles de véhicules, chargement non compris, ne dépassera
-
-pas:
-a.
-
-16,50 m pour les véhicules articulés;
-
-b.206 18,75 m pour les trains routiers.
-3 Lorsqu’il s’agit de véhicules spécialement équipés pour le transport de véhicules
-
-automobiles à voies multiples, les dispositifs d’appui servant à maintenir en place les
-véhicules transportés peuvent dépasser la longueur autorisée de 1,10 m au plus à
-l’arrière et de 0,50 m au plus à l’avant, dans les limites admises pour le porte-à-faux
-(art. 73, al. 3).
+1 La longueur des véhicules, chargement non compris, peut atteindre au maximum:
+Mètres
 
 200
 201
@@ -2811,6 +2789,48 @@ l’arrière et de 0,50 m au plus à l’avant, dans les limites admises pour le
 
 205
 206
+
+a.
+
+voitures automobiles, autocars exceptés
+
+12,00
+
+b.
+
+remorques, semi-remorques exceptées
+
+12,00
+
+c.
+
+autocars à deux essieux
+
+13,50
+
+d.
+
+autocars ayant plus de deux essieux
+
+15,00
+
+e.
+
+véhicules articulés
+
+16,50
+
+f.
+
+trains routiers
+
+18,75
+
+g.
+
+bus à plate-forme pivotante
+
+18,75206
 
 Nouvelle teneur selon le ch. I de l’O du 7 mars 1994 (RO 1994 816).
 Introduit par le ch. II 4 de l’annexe 1 à l’O du 19 juin 1995 concernant les exigences
@@ -2823,7 +2843,8 @@ exigences techniques requises pour les véhicules routiers, en vigueur depuis
 le 1er oct. 1995 (RS 741.41).
 Nouvelle teneur selon le ch. I de l’O du 15 nov. 2000, en vigueur depuis le 1er janv. 2001
 (RO 2000 2883).
-Nouvelle teneur selon le ch. I de l’O du 6 mai 1998 (RO 1998 1465).
+Nouvelle teneur selon le ch. I de l'O du 16 oct. 2002, en vigueur depuis le 1er déc. 2002
+(RO 2002 3565).
 
 41
 
@@ -2831,7 +2852,17 @@ Nouvelle teneur selon le ch. I de l’O du 6 mai 1998 (RO 1998 1465).
 
 Circulation routière
 
-Art. 65a207
+2 La longueur des bus à plate-forme pivotante et des autres autocars, y compris les
+
+accessoires amovibles, tels que les coffres à skis, ne doit pas dépasser la longueur
+maximale prescrite à l’al. 1.207
+3 Lorsqu’il s’agit de véhicules spécialement équipés pour le transport de véhicules
+
+automobiles à voies multiples, les dispositifs d’appui servant à maintenir en place les
+véhicules transportés peuvent dépasser la longueur autorisée de 1,10 m au plus à
+l’arrière et de 0,50 m au plus à l’avant, dans les limites admises pour le porte-à-faux
+(art. 73, al. 3).
+Art. 65a208
 
 Mouvement giratoire
 
@@ -2839,18 +2870,18 @@ Les voitures automobiles et les ensembles de véhicules en mouvement doivent pou
 et d’un diamètre intérieur de 10 m 60, sans que la projection d’une partie du véhicule sur la chaussée (à l’exception des miroirs rétroviseurs et des clignoteurs de
 direction avant) soit située hors de la surface de l’anneau. Cette réglementation ne
 s’applique ni aux véhicules automobiles agricoles, ni aux ensembles de véhicules
-agricoles.208
+agricoles.209
 Art. 66
 
 Hauteur
-(art. 9, al. 2, LCR209)
+(art. 9, al. 2, LCR210)
 
 La hauteur
-4 m. ...210.
+4 m. ...211.
 
 des
 
-Art. 67211
+Art. 67212
 
 Poids
 
@@ -2868,25 +2899,42 @@ pas
 
 excéder
 
-(art. 9, al. 5 et 6, LCR)
-1 Le poids effectif des véhicules et des ensembles de véhicules ne doit pas excé-
-
-der:212
-a.213 34,00 t pour les trains routiers et les véhicules articulés;
-b.214 32,00 t pour les véhicules automobiles ayant plus de trois essieux;
+(art. 9, al. 5 et 6,213 LCR)
+1 Le poids effectif des véhicules et des ensembles de véhicules ne doit pas excéder:214
 
 207
 208
 209
 210
 211
-
 212
+
 213
 214
 
 42
 
+Nouvelle teneur selon le ch. I de l’O du 16 oct. 2002, en vigueur depuis le 1er déc. 2002
+(RO 2002 3565).
+Introduit par le ch. I de l’O du 7 mars 1994 (RO 1994 816).
+Phrase introduite par le ch. I de l’O du 15 nov. 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2883).
+Nouvelle teneur selon le ch. I de l’O du 15 nov. 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2883).
+Phrase abrogée par le ch. I de l’O du 7 mars 1994 (RO 1994 816).
+Nouvelle teneur selon le ch. II 4 de l’annexe 1 à l’O du 19 juin 1995 concernant les
+exigences techniques requises pour les véhicules routiers, en vigueur depuis
+le 1er oct. 1995 (RS 741.41).
+Actuellement " art. 9 al. 1 et 2".
+Nouvelle teneur selon le ch. I de l’O du 1er nov. 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2882).
+
+741.11
+
+Règles de circulation – O
+
+a.215 34,00 t pour les trains routiers et les véhicules articulés;
+b.216 32,00 t pour les véhicules automobiles ayant plus de trois essieux;
 c.
 
 28,00 t pour les bus à plate-forme pivotante à trois essieux;
@@ -2905,26 +2953,6 @@ e.
 f.
 
 24,00 t pour les remorques à trois essieux ou plus;
-
-Introduit par le ch. I de l’O du 7 mars 1994 (RO 1994 816).
-Phrase introduite par le ch. I de l’O du 15 nov. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2883).
-Nouvelle teneur selon le ch. I de l’O du 15 nov. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2883).
-Phrase abrogée par le ch. I de l’O du 7 mars 1994 (RO 1994 816).
-Nouvelle teneur selon le ch. II 4 de l’annexe 1 à l’O du 19 juin 1995 concernant les
-exigences techniques requises pour les véhicules routiers, en vigueur depuis
-le 1er oct. 1995 (RS 741.41).
-Nouvelle teneur selon le ch. I de l’O du 1er nov. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2882).
-Nouvelle teneur selon le ch. I de l’O du 1er nov. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2882).
-Nouvelle teneur selon le ch. I de l’O du 1er nov. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2882).
-
-741.11
-
-Règles de circulation – O
 
 g.
 
@@ -2976,7 +3004,7 @@ f.
 
 Pour un essieu double dont l’empattement est compris entre 1,30 m et moins de 1,80 m, si l’essieu
 moteur est équipé de pneus jumelés et d’une suspension pneumatique ou d’une suspension reconnue
-équivalente selon l’article 57 OETV215 ou si chacun
+équivalente selon l’article 57 OETV217 ou si chacun
 des essieux moteurs est équipé de pneus jumelés et si la charge maximale autorisée par essieu
 n’excède pas 9,50 t.
 
@@ -2987,6 +3015,22 @@ g.
 Pour un essieu double de remorque dont l’empattement est de 1,80 m ou plus
 
 20,00
+
+215
+
+Nouvelle teneur selon le ch. I de l’O du 1er nov. 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2882).
+216 Nouvelle teneur selon le ch. I de l’O du 1er nov. 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2882).
+217 RS 741.41
+
+43
+
+741.11
+
+Circulation routière
+
+en tonnes
 
 h.
 
@@ -3011,40 +3055,41 @@ Pour un essieu triple de remorque dont l’empattement est supérieur à 1,40 m.
 
 maximales indiquées au al. 1, 2, 6 et 7, lesdites valeurs ne doivent pas être dépassées.
 4 Le poids reposant sur les essieux moteurs d’un véhicule ou d’un ensemble de véhicules dont la vitesse maximale peut dépasser 40 km/h ne doit pas être inférieur à
-25 % du poids effectif (poids minimal d’adhérence).216
-
-215
-216
-
-RS 741.41
-Nouvelle teneur selon le ch. 1 de l’annexe 1 à l’O du 2 sept. 1998 (RO 1998 2352).
-
-43
-
-741.11
-
-Circulation routière
-
+25 % du poids effectif (poids minimal d’adhérence).218
 5 Le poids effectif de la remorque ne doit pas dépasser la charge remorquable inscrite
-
 dans le permis de circulation du véhicule tracteur.
-6 Pour les véhicules automobiles immatriculés pour la première fois avant le 1er oc-
-
-tobre 1997, la charge maximale autorisée par essieu, selon le al. 2, let. b et c, ch. 1,
+6 Pour les véhicules automobiles immatriculés pour la première fois avant le 1er octobre 1997, la charge maximale autorisée par essieu, selon le al. 2, let. b et c, ch. 1,
 est de 12,00 t.
 7 Pour les véhicules automobiles immatriculés pour la première fois avant le 1er octobre 1997, la charge maximale autorisée par essieu, selon le al. 2e, let. f, est de
 20,00 t, si la charge maximale autorisée de 10,00 t par essieu n’est pas dépassée.
 8 Les dépassements n’excédant pas 5 %, des poids autorisés aux al. 1 et 3 pour les
 véhicules et les ensembles de véhicules ainsi que des poids autorisés pour les motocycles et n’excédant pas 2 %, des charges admises par essieu, selon le al. 2, mais en
-tout cas égaux ou inférieurs à 100 kg, ne feront pas l’objet d’une sanction.217
-9 L’Office fédéral des routes (OFROU)218 peut établir des instructions concernant le
+tout cas égaux ou inférieurs à 100 kg, ne feront pas l’objet d’une sanction.219
+9 L’Office fédéral des routes (OFROU)220 peut établir des instructions concernant le
 
 calcul du poids des marchandises livrées par volume, ainsi que les charges maximales autorisées par essieu et le poids minimal d’adhérence pour les véhicules et
 transports spéciaux.
 
+218
+219
+220
+
+44
+
+Nouvelle teneur selon le ch. 1 de l’annexe 1 à l’O du 2 sept. 1998 (RO 1998 2352).
+Nouvelle teneur selon le ch. I de l’O du 22 oct. 1997 (RO 1997 2404).
+Nouvelle dénomination selon le ch. 6 de l’annexe à l’O du 6 déc. 1999 sur l’organisation
+du Département fédéral de l’environnement, des transports, de l’énergie et de la
+communication (RS 172.217.1). Il a été tenu compte de cette modification dans tout le
+présent texte.
+
+Règles de circulation – O
+
+741.11
+
 IV. Attelage de remorques, remorquage
 (art. 30, al. 3, LCR)
-Art. 68219
+Art. 68221
 
 Remorques attelées à des voitures automobiles
 
@@ -3068,40 +3113,42 @@ remorques industrielles à un ou plusieurs essieux.
 3 Deux remorques agricoles peuvent être attelées aux tracteurs agricoles et aux cha-
 
 riots à moteur agricoles, ainsi qu’aux monoaxes agricoles lorsque l’essieu de la première est entraîné par le moteur. Pour les courses à caractère agricole, une remorque
-non chargée ou une remorque de travail légère peut être ajoutée au train routier agricole.220
-217
-218
-
-Nouvelle teneur selon le ch. I de l’O du 22 oct. 1997 (RO 1997 2404).
-Nouvelle dénomination selon le ch. 6 de l’annexe à l’O du 6 déc. 1999 sur l’organisation
-du Département fédéral de l’environnement, des transports, de l’énergie et de la
-communication (RS 172.217.1). Il a été tenu compte de cette modification dans tout le
-présent texte.
-219 Nouvelle teneur selon le ch. I de l’O du 7 mars 1994 (RO 1994 816).
-220 Nouvelle teneur de la phrase selon le ch. 1 de l’annexe 1 à l’O du 2 sept. 1998
-(RO 1998 2352).
-
-44
-
-Règles de circulation – O
-
-741.11
-
+non chargée ou une remorque de travail légère peut être ajoutée au train routier agricole.222
 4 Les remorques affectées au transport de personnes ne peuvent être utilisées qu’en
 trafic régional exploité selon un horaire par des entreprises de transport concessionnaires. Les autocars ne peuvent tirer qu’une remorque à bagages, d’un poids total
-n’excédant pas 3,50 t.221
+n’excédant pas 3,50 t.223
 5 Les semi-remorques ne peuvent être accouplées à des tracteurs à sellette légers que
-si le poids de l’ensemble, mentionné dans le permis de circulation, n’est pas dépassé.222
+si le poids de l’ensemble, mentionné dans le permis de circulation, n’est pas dépassé.224
 6 En cas de sinistre et pour les exercices assimilés, il est permis d’atteler à une voi-
 
 ture automobile deux remorques du service du feu ou de la protection civile, ou deux
-engins à traction manuelle ou animale.223
+engins à traction manuelle ou animale.225
 *
 
 Voir l’art. 76 en ce qui concerne les remorques attelées à des autocars du
 trafic de ligne.
 
-Art. 69224
+221
+222
+
+Nouvelle teneur selon le ch. I de l’O du 7 mars 1994 (RO 1994 816).
+Nouvelle teneur de la phrase selon le ch. 1 de l’annexe 1 à l’O du 2 sept. 1998
+(RO 1998 2352).
+223 Nouvelle teneur selon le ch. 1 de l’annexe 1 à l’O du 2 sept. 1998 (RO 1998 2352).
+224 Nouvelle teneur selon le ch. II 4 de l’annexe 1 à l’O du 19 juin 1995 concernant les
+exigences techniques requises pour les véhicules routiers, en vigueur depuis
+le 1er oct. 1995 (RS 741.41).
+225 Introduit par le ch. II 4 de l’annexe 1 à l’O du 19 juin 1995 concernant les exigences
+techniques requises pour les véhicules routiers, en vigueur depuis le 1er oct. 1995
+(RS 741.41).
+
+45
+
+741.11
+
+Art. 69226
+
+Circulation routière
 
 Remorques attelées à d’autres véhicules
 
@@ -3125,41 +3172,10 @@ peuvent se heurter.
 2 Au besoin, le conducteur et ses aides doivent prendre les mesures de sécurité
 nécessaires; ils actionneront notamment le dispositif de direction de la remorque
 lorsqu’ils doivent s’engager dans un tournant étroit avec une remorque ne pouvant
-braquer facilement.225
-3 ...226
-221
-222
-
-223
-
-224
-
-225
-
-226
-
-Nouvelle teneur selon le ch. 1 de l’annexe 1 à l’O du 2 sept. 1998 (RO 1998 2352).
-Nouvelle teneur selon le ch. II 4 de l’annexe 1 à l’O du 19 juin 1995 concernant les
-exigences techniques requises pour les véhicules routiers, en vigueur depuis
-le 1er oct. 1995 (RS 741.41).
-Introduit par le ch. II 4 de l’annexe 1 à l’O du 19 juin 1995 concernant les exigences
-techniques requises pour les véhicules routiers, en vigueur depuis le 1er oct. 1995
-(RS 741.41).
-Nouvelle teneur selon le ch. II 4 de l’annexe 1 à l’O du 19 juin 1995 concernant les
-exigences techniques requises pour les véhicules routiers, en vigueur depuis
-le 1er oct. 1995 (RS 741.41).
-Nouvelle teneur selon l’art. 36 ch. I de l’ACF du 27 août 1969 groupant les dispositions
-administratives prises en application de la loi sur la circulation routière, en vigueur depuis
-le 1er oct. 1969 (RO 1969 813).
-Abrogé par le ch. I de l’O du 7 mars 1994 (RO 1994 816).
-
-45
-
-741.11
+braquer facilement.227
+3 ...228
 
 Art. 71
-
-Circulation routière
 
 Pousser et remorquer, généralités
 
@@ -3172,12 +3188,28 @@ des animaux. Les cyclistes adultes peuvent toutefois, en prenant les précaution
 
 semblables sur des routes dépourvues de revêtement ou couvertes de neige ainsi que
 le remorquage de skieurs dans les régions où se pratiquent les sports d’hiver.
-3 Les véhicules automobiles peuvent pousser un autre véhicule automobile (à l’exclusion d’un motocycle) pour mettre le moteur en marche ou pour effectuer de courtes manœuvres.227 Le conducteur de la voiture poussée doit être également titulaire
-d’un permis de conduire; le conducteur du véhicule qui le pousse restera en communication visuelle avec lui.
-
 *
 
+226
+
 En ce qui concerne les cycles, voir également l’art. 46 al. 4 LCR.
+
+Nouvelle teneur selon le ch. II 4 de l’annexe 1 à l’O du 19 juin 1995 concernant les
+exigences techniques requises pour les véhicules routiers, en vigueur depuis
+le 1er oct. 1995 (RS 741.41).
+227 Nouvelle teneur selon l’art. 36 ch. I de l’ACF du 27 août 1969 groupant les dispositions
+administratives prises en application de la loi sur la circulation routière, en vigueur depuis
+le 1er oct. 1969 (RO 1969 813).
+228 Abrogé par le ch. I de l’O du 7 mars 1994 (RO 1994 816).
+
+46
+
+Règles de circulation – O
+
+741.11
+
+3 Les véhicules automobiles peuvent pousser un autre véhicule automobile (à l’exclusion d’un motocycle) pour mettre le moteur en marche ou pour effectuer de courtes manœuvres.229 Le conducteur de la voiture poussée doit être également titulaire
+d’un permis de conduire; le conducteur du véhicule qui le pousse restera en communication visuelle avec lui.
 
 Art. 72
 
@@ -3188,19 +3220,21 @@ Remorquage de véhicules automobiles
 quer plus d’un autre véhicule automobile sans remorque, les motocycles plus d’un
 autre motocycle. Le remorquage de véhicules à pédales en état de fonctionner est
 interdit. L’autorité cantonale peut autoriser le remorquage de deux tracteurs ou de
-deux véhicules automobiles légers – à l’exclusion des motocycles.228
+deux véhicules automobiles légers – à l’exclusion des motocycles.230
 2 Seul titulaire d’un permis peut conduire un véhicule qui est remorqué au moyen
 d’un dispositif n’assurant pas la direction. Personne ne doit prendre place dans un
 véhicule automobile remorqué au moyen d’une grue ou placé sur un essieu de
-remorquage.229
+remorquage.231
 3 Les véhicules automobiles qui ne peuvent être freinés par leurs propres moyens
 
-doivent être rigidement accouplés au véhicule tracteur dont ils n’excéderont généralement pas le poids effectif.230
-4 Les motocycles peuvent être remorqués, leur avant reposant sur un véhicule automobile, motocycle sans side-car excepté.231 Dans ce cas, personne ne prendra place
-
-227
-
-228
+doivent être rigidement accouplés au véhicule tracteur dont ils n’excéderont généralement pas le poids effectif.232
+4 Les motocycles peuvent être remorqués, leur avant reposant sur un véhicule automobile, motocycle sans side-car excepté.233 Dans ce cas, personne ne prendra place
+sur le véhicule remorqué; celui-ci ne devra pas pouvoir se détacher ou se renverser.
+Une corde ne sera utilisée que pour remorquer un motocycle tombé en panne; son
+conducteur doit pouvoir lâcher immédiatement la corde en cas de besoin.
+5 La longueur maximale d’une barre de remorquage sera de 5 m, celle d’une corde,
+de 8 m. La corde sera signalée à son milieu, de façon bien visible. L’emploi d’une
+chaîne est interdit; de même l’emploi d’un câble pour remorquer un motocycle.
 
 229
 
@@ -3208,7 +3242,9 @@ doivent être rigidement accouplés au véhicule tracteur dont ils n’excédero
 
 231
 
-46
+232
+
+233
 
 Nouvelle teneur selon le ch. II 4 de l’annexe 1 à l’O du 19 juin 1995 concernant les
 exigences techniques requises pour les véhicules routiers, en vigueur depuis
@@ -3226,16 +3262,11 @@ Nouvelle teneur selon le ch. II 4 de l’annexe 1 à l’O du 19 juin 1995 conce
 exigences techniques requises pour les véhicules routiers, en vigueur depuis
 le 1er oct. 1995 (RS 741.41).
 
-Règles de circulation – O
+47
 
 741.11
 
-sur le véhicule remorqué; celui-ci ne devra pas pouvoir se détacher ou se renverser.
-Une corde ne sera utilisée que pour remorquer un motocycle tombé en panne; son
-conducteur doit pouvoir lâcher immédiatement la corde en cas de besoin.
-5 La longueur maximale d’une barre de remorquage sera de 5 m, celle d’une corde,
-de 8 m. La corde sera signalée à son milieu, de façon bien visible. L’emploi d’une
-chaîne est interdit; de même l’emploi d’un câble pour remorquer un motocycle.
+Circulation routière
 
 V. Chargement
 Art. 73
@@ -3246,33 +3277,43 @@ Chargement en général
 1 Le chargement doit être placé de manière que les essieux directeurs supportent au
 
 moins 20 pour cent du poids effectif et, s’il s’agit de remorques à essieu central, que
-le centre de gravité se trouve en avant de l’essieu.232
+le centre de gravité se trouve en avant de l’essieu.234
 2 Le chargement ne doit pas dépasser latéralement les véhicules automobiles à voies
-multiples ni leur remorque.233 Sont applicables les exceptions suivantes:234
+multiples ni leur remorque.235 Sont applicables les exceptions suivantes:236
 
-a.235 Les engins de sport indivisibles d’une largeur maximale de 2 m 55 transportés sur des remorques pour engins de sport;
-b.236 Les transports agricoles de balles de foin ou de balles de paille, ou de charges analogues qui ne dépassent pas 2 m 55 de largeur;
+a.237 Les engins de sport indivisibles d’une largeur maximale de 2 m 55 transportés sur des remorques pour engins de sport;
+b.238 Les transports agricoles de balles de foin ou de balles de paille, ou de charges analogues qui ne dépassent pas 2 m 55 de largeur;
 c.
 
 Les transports agricoles de foin ou de paille non pressé, ou de charges analogues, à condition qu’aucun objet solide ne dépasse le flanc du véhicule;
 
-d.237 les cycles, accrochés à l’arrière des véhicules automobiles, à condition que le
+d.239 les cycles, accrochés à l’arrière des véhicules automobiles, à condition que le
 porte-à-faux n’excède pas 20 cm de part et d’autre (art. 38, al. 1bis,
-OETV238), et que la largeur totale ne dépasse pas 2 m.239
+OETV240), et que la largeur totale ne dépasse pas 2 m.241
 3 Sur les véhicules automobiles, le chargement ne doit pas dépasser de plus de
 3,00 m à l’avant, à compter du centre du dispositif de direction; sur les véhicules
 automobiles et les remorques, le chargement ne doit pas dépasser de plus de 5,00 m
-
-232
-
-233
+à l’arrière, à compter du centre de l’essieu arrière ou de l’axe de rotation des essieux
+arrière, s’il dépasse la surface de charge.242
+4 Les marchandises transportées au moyen d’un véhicule automobile ne seront placées que sur une surface de charge. Pour des raisons impérieuses, le canton peut autoriser exceptionnellement le transport de marchandises spéciales au moyen de
+grues, de fourches élévatrices, etc. Il ordonnera les mesures de sécurité nécessaires.
+5 ...243
 
 234
+
 235
+
 236
 237
 238
 239
+240
+241
+242
+
+243
+
+48
 
 Nouvelle teneur selon le ch. II 4 de l’annexe 1 à l’O du 19 juin 1995 concernant les
 exigences techniques requises pour les véhicules routiers, en vigueur depuis
@@ -3288,23 +3329,22 @@ Introduite par le ch. I de l’O du 15 nov. 2000, en vigueur depuis le 1er janv.
 RS 741.41
 Nouvelle teneur selon le ch. II de l’O du 19 fév. 1992, en vigueur depuis le 1er avril 1992
 (RO 1992 536).
+Nouvelle teneur selon le ch. II 4 de l’annexe 1 à l’O du 19 juin 1995 concernant les
+exigences techniques requises pour les véhicules routiers, en vigueur depuis
+le 1er oct. 1995 (RS 741.41).
+Abrogé par le ch. I de l’O du 7 mars 1994 (RO 1994 816).
 
-47
+Règles de circulation – O
 
 741.11
 
-Circulation routière
+6 Seuls peuvent être transportés, sur une surface de charge située devant le conduc-
 
-à l’arrière, à compter du centre de l’essieu arrière ou de l’axe de rotation des essieux
-arrière, s’il dépasse la surface de charge.240
-4 Les marchandises transportées au moyen d’un véhicule automobile ne seront placées que sur une surface de charge. Pour des raisons impérieuses, le canton peut autoriser exceptionnellement le transport de marchandises spéciales au moyen de
-grues, de fourches élévatrices, etc. Il ordonnera les mesures de sécurité nécessaires.
-5 ...241
-6 Seuls peuvent être transportés, sur une surface de charge située devant le conducteur ou à côté de lui, des objets qui ne gênent pas la visibilité.
+teur ou à côté de lui, des objets qui ne gênent pas la visibilité.
 7 Lorsqu’il y a danger de verglas, il ne faut transporter aucun chargement imprégné
 d’eau, tel que du gravier, du sable, etc., qui pourrait s’égoutter sur la voie publique.
 
-Art. 74242
+Art. 74244
 
 Transport d’animaux
 (art. 30, al. 4, LCR)
@@ -3315,49 +3355,14 @@ besoin, le sol sera recouvert d’un matériau suffisamment absorbant.
 2 Des véhicules automobiles et des remorques ne seront utilisés pour des transports
 
 réguliers d’animaux à onglons que si une mention figurant dans le permis de circulation atteste qu’ils ont été expertisés et reconnus propres à de tels transports (art. 93
-OETV243); l’étanchéité du sol et des parois jusqu’à la hauteur prescrite doit être suffisante pour empêcher l’écoulement de toute déjection.244
+OETV245); l’étanchéité du sol et des parois jusqu’à la hauteur prescrite doit être suffisante pour empêcher l’écoulement de toute déjection.246
 3 Sur les motocycles et les cycles, des animaux ne seront transportés que dans des
 
 cages ou des corbeilles.
-4 Sont réservées les dispositions de l’ordonnance du 15 décembre 1967245 sur les
+4 Sont réservées les dispositions de l’ordonnance du 15 décembre 1967247 sur les
 
-épizooties et de l’ordonnance du 27 mai 1981246 sur la protection des animaux.
-
-240
-
-241
-242
-243
-244
-
-245
-
-246
-
-48
-
-Nouvelle teneur selon le ch. II 4 de l’annexe 1 à l’O du 19 juin 1995 concernant les
-exigences techniques requises pour les véhicules routiers, en vigueur depuis
-le 1er oct. 1995 (RS 741.41).
-Abrogé par le ch. I de l’O du 7 mars 1994 (RO 1994 816).
-Nouvelle teneur selon l’art. 72 ch. 2 de l’O du 27 mai 1981 sur la protection des animaux,
-en vigueur depuis le 1er juillet 1981 (RS 455.1).
-RS 741.41
-Nouvelle teneur selon le ch. II 4 de l’annexe 1 à l’O du 19 juin 1995 concernant les
-exigences techniques requises pour les véhicules routiers, en vigueur depuis
-le 1er oct. 1995 (RS 741.41).
-[RO 1967 2086, 1971 371, 1973 2266, 1974 840, 1976 1136, 1977 1194 art. 84 al. 1,
-1978 325, 1980 1064, 1981 572 art. 72 ch. 4, 1982 1300, 1984 1039, 1985 1346,
-1988 206 800 art. 89 ch. 4, 1990 375, 1991 370 annexe ch. 22 1333, 1993 920 art. 29
-ch. 4 3373. RO 1995 3716 art. 314 ch. 1]. Voir actuellement l’O du 27 juin 1995
-(RS 916.401).
-RS 455.1
-
-Règles de circulation – O
-
+épizooties et de l’ordonnance du 27 mai 1981248 sur la protection des animaux.
 Art. 75
-
-741.11
 
 Transport de cadavres de personnes
 (art. 57, al. 1, LCR)
@@ -3369,8 +3374,31 @@ excepté.
 2 L’autorité cantonale peut permettre l’utilisation d’un autre véhicule lorsqu’il est
 certain que le transport se fera avec décence et dans des conditions d’hygiène irréprochables.
 
+244
+
+Nouvelle teneur selon l’art. 72 ch. 2 de l’O du 27 mai 1981 sur la protection des animaux,
+en vigueur depuis le 1er juillet 1981 (RS 455.1).
+RS 741.41
+Nouvelle teneur selon le ch. II 4 de l’annexe 1 à l’O du 19 juin 1995 concernant les
+exigences techniques requises pour les véhicules routiers, en vigueur depuis
+le 1er oct. 1995 (RS 741.41).
+247 [RO 1967 2086, 1971 371, 1973 2266, 1974 840, 1976 1136, 1977 1194 art. 84 al. 1,
+1978 325, 1980 1064, 1981 572 art. 72 ch. 4, 1982 1300, 1984 1039, 1985 1346,
+1988 206 800 art. 89 ch. 4, 1990 375, 1991 370 annexe ch. 22 1333, 1993 920 art. 29
+ch. 4 3373. RO 1995 3716 art. 314 ch. 1]. Voir actuellement l’O du 27 juin 1995
+(RS 916.401).
+248 RS 455.1
+245
+246
+
+49
+
+741.11
+
+Circulation routière
+
 VI. Cas particuliers
-Art. 76247
+Art. 76249
 
 Trafic de ligne
 
@@ -3404,27 +3432,15 @@ a.
 
 pour un bus à plate-forme pivotante;
 
-b.248 18 m 75 pour un véhicule articulé avec remorque à bagages;
+b.250 18 m 75 pour un véhicule articulé avec remorque à bagages;
 c.
-
-247
-248
 
 25 m
 
 pour un autocar avec remorque affectée au transport
 de personnes;
 
-Nouvelle teneur selon le ch. I de l’O du 22 oct. 1997 (RO 1997 2404).
-Nouvelle teneur selon le ch. I de l’O du 6 mai 1998 (RO 1998 1465).
-
-49
-
-741.11
-
 d.
-
-Circulation routière
 
 28 m
 
@@ -3432,13 +3448,11 @@ pour un autocar tirant une remorque affectée au
 transport de personnes et une remorque à bagages,
 et pour un bus à plate-forme pivotante avec remorque à bagages.
 
-5 Ils peuvent autoriser, pour les autocars affectés au trafic national et international
+5 ...251
 
-exploité selon l’horaire par des entreprises de transport concessionnaires, une longueur maximale de 15 m, sur l’ensemble du trajet (aller et retour) effectué en
-Suisse.249
 Art. 77
 
-Voitures automobiles de travail; traîneaux; conteneurs250
+Voitures automobiles de travail; traîneaux; conteneurs252
 (art. 57, al. 1, LCR)
 
 1 Les
@@ -3446,19 +3460,7 @@ Voitures automobiles de travail; traîneaux; conteneurs250
 voitures automobiles de travail et leurs remorques ne peuvent transporter
 aucune marchandise, sauf les carburants, combustibles et accessoires nécessaires à la
 machine ainsi que les outils et appareils de travail; cette disposition ne s’applique
-pas aux véhicules du service du feu et de la protection civile.251
-2 L’autorité cantonale peut permettre le transport de marchandises s’il s’agit du trafic
-interne d’une entreprise qui emprunte la voie publique, du transbordement de marchandises entre les stations voisines d’entreprises de transport publiques ou encore
-s’il s’agit de transports de terre à travers la route et le long d’un chantier au moyen
-de véhicules munis d’une benne.
-3 Le remorquage de traîneaux servant au transport de personnes ou de marchandises
-
-par des tracteurs ou des voitures automobiles ayant toutes les roues motrices peut
-être autorisé, conformément aux instructions de l’OFROU, sur des tronçons
-déterminés, par l’autorité compétente pour délivrer des autorisations exceptionnelles
-(art. 79).252
-4 Avec l’autorisation du canton sur le territoire duquel les courses ont lieu, les conteneurs montés sur roues peuvent être remorqués au moyen de véhicules tracteurs
-appropriés de ou à destination de la gare de transbordement. L’autorisation est établie pour le véhicule tracteur et limitée à certains genres de conteneurs.253
+pas aux véhicules du service du feu et de la protection civile.253
 
 249
 250
@@ -3468,15 +3470,27 @@ appropriés de ou à destination de la gare de transbordement. L’autorisation 
 
 50
 
+Nouvelle teneur selon le ch. I de l’O du 22 oct. 1997 (RO 1997 2404).
 Nouvelle teneur selon le ch. I de l’O du 6 mai 1998 (RO 1998 1465).
+Abrogé par le ch. I de l’O du 16 oct. 2002 (RO 2002 3565).
 Nouvelle teneur selon le ch. I de l’O du 7 mars 1994 (RO 1994 816).
 Nouvelle teneur selon le ch. I de l’O du 7 mars 1994 (RO 1994 816).
-Nouvelle teneur selon le ch. I de l’O du 7 mars 1994 (RO 1994 816).
-Introduit par le ch. I de l’O du 7 mars 1994 (RO 1994 816).
 
 Règles de circulation – O
 
 741.11
+
+2 L’autorité cantonale peut permettre le transport de marchandises s’il s’agit du trafic
+interne d’une entreprise qui emprunte la voie publique, du transbordement de marchandises entre les stations voisines d’entreprises de transport publiques ou encore
+s’il s’agit de transports de terre à travers la route et le long d’un chantier au moyen
+de véhicules munis d’une benne.
+3 Le remorquage de traîneaux servant au transport de personnes ou de marchandises
+par des tracteurs ou des voitures automobiles ayant toutes les roues motrices peut
+être autorisé, conformément aux instructions de l’OFROU, sur des tronçons
+déterminés, par l’autorité compétente pour délivrer des autorisations exceptionnelles
+(art. 79).254
+4 Avec l’autorisation du canton sur le territoire duquel les courses ont lieu, les conteneurs montés sur roues peuvent être remorqués au moyen de véhicules tracteurs
+appropriés de ou à destination de la gare de transbordement. L’autorisation est établie pour le véhicule tracteur et limitée à certains genres de conteneurs.255
 
 Chapitre deuxième:
 Véhicules spéciaux et transports spéciaux
@@ -3488,8 +3502,8 @@ Autorisations
 1 Les véhicules qui, en raison de leur chargement, ne répondent pas aux prescriptions
 
 concernant les dimensions et le poids, ainsi que les véhicules spéciaux (art. 25
-OETV254), ne peuvent circuler sur la voie publique qu’en vertu d’une autorisation
-écrite. Des autorisations uniques sont délivrées pour une ou plusieurs courses déterminées et des autorisations durables pour un nombre de courses illimité.255 256
+OETV256), ne peuvent circuler sur la voie publique qu’en vertu d’une autorisation
+écrite. Des autorisations uniques sont délivrées pour une ou plusieurs courses déterminées et des autorisations durables pour un nombre de courses illimité.257 258
 2 Seules des autorisations uniques sont admises pour les dépassements de la largeur
 maximale, de la hauteur maximale ou du poids maximal. Des autorisations durables
 peuvent toutefois être octroyées dans les cas suivants:
@@ -3509,6 +3523,26 @@ c.
 pour l’utilisation de dameuses de pistes; lorsqu’un domaine skiable touche
 plusieurs cantons, des autorisations durables peuvent être délivrées moyennant l’accord des cantons concernés;
 
+254
+255
+256
+257
+
+Nouvelle teneur selon le ch. I de l’O du 7 mars 1994 (RO 1994 816).
+Introduit par le ch. I de l’O du 7 mars 1994 (RO 1994 816).
+RS 741.41
+Phrase introduite par le ch. I de l’O du 15 nov. 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2883).
+258 Nouvelle teneur selon le ch. II 4 de l’annexe 1 à l’O du 19 juin 1995 concernant les
+exigences techniques requises pour les véhicules routiers, en vigueur depuis
+le 1er oct. 1995 (RS 741.41).
+
+51
+
+741.11
+
+Circulation routière
+
 d.
 
 pour le transport de marchandises indivisibles à l’intérieur du territoire cantonal;
@@ -3518,39 +3552,16 @@ e.
 pour le transport de wagons de chemin de fer et d’unités de chargement en
 trafic combiné non accompagné (art. 83) à l’intérieur du territoire cantonal
 et, moyennant l’accord des cantons concernés, également sur des parcours
-situés à l’extérieur de celui-ci; le poids effectif peut atteindre 44 tonnes.257
+situés à l’extérieur de celui-ci; le poids effectif peut atteindre 44 tonnes.259
 
 2bis Pour les voitures automobiles de travail dont le porte-à-faux avant n’excède pas
 4 m et pour les véhicules agricoles équipés de pneus larges (ann. 3, ch. 3, OETV),
 l’autorisation durable peut être inscrite dans le permis de circulation en tant que
 décision de l’autorité, pour autant que les autres prescriptions concernant les poids et
-dimensions soient respectées.258
-
-254
-255
-
-RS 741.41
-Phrase introduite par le ch. I de l’O du 15 nov. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2883).
-256 Nouvelle teneur selon le ch. II 4 de l’annexe 1 à l’O du 19 juin 1995 concernant les
-exigences techniques requises pour les véhicules routiers, en vigueur depuis
-le 1er oct. 1995 (RS 741.41).
-257 Nouvelle teneur selon le ch. I de l’O du 15 nov. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2883).
-258 Introduit par le ch. I de l’O du 15 nov. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2883).
-
-51
-
-741.11
-
-Circulation routière
-
-3 Une copie des autorisations uniques délivrées pour plusieurs courses et des auto-
-
-risations durables sera envoyée à l’OFROU259); une copie sera également adressée
+dimensions soient respectées.260
+3 Une copie des autorisations uniques délivrées pour plusieurs courses et des autorisations durables sera envoyée à l’OFROU261); une copie sera également adressée
 aux cantons concernés, chaque fois qu’à l’occasion d’une course empruntant le territoire de plusieurs cantons, les normes légales concernant le poids et les dimensions
-seront dépassés (art. 79, al. 2).260
+seront dépassés (art. 79, al. 2).262
 4 L’autorisation peut être retirée en tout temps, notamment si des abus ont été commis, si le véhicule a causé des difficultés dans la circulation ou si les courses autorisées ne sont plus nécessaires.
 
 Art. 79
@@ -3561,10 +3572,21 @@ Compétences
 
 la course soumise à autorisation délivre cette dernière pour toute la Suisse. Le canton
 du lieu de stationnement n’est toutefois pas compétent lorsque son territoire n’est
-pas emprunté.261
+pas emprunté.263
 2 Lorsque le poids et les dimensions dépassent le maximum légal, l’autorisation pour
 
 un parcours situé hors du canton ne peut être délivrée qu’aux conditions suivantes:
+
+259
+260
+261
+
+262
+263
+264
+
+52
+
 a.
 
 Les véhicules et les ensembles de véhicules n’excéderont pas 30 m de longueur, 3 m de largeur, 4 m de hauteur, ainsi que 40 t de poids effectif. La
@@ -3574,31 +3596,12 @@ charge d’un essieu simple n’excédera pas 12 t et celle d’un essieu double
 b.
 
 Ne seront empruntés que les routes de grand transit au sens des annexes 1 et
-2, lettres A et B, de l’ordonnance du 18 décembre 1991262 concernant les
-routes de grand transit, ainsi que le réseau routier des localités touchées par
-lesdites routes.263
+2, lettres A et B, de l’ordonnance du 18 décembre 1991264 concernant les
 
-3 Pour les véhicules au service de la Confédération et les véhicules effectuant des
-courses d’importation et de transit en circulation internationale, les autorisations sont
-délivrées par l’OFROU, le cas échéant après consultation des cantons.264 Font
-exception les autorisations mentionnées à l’art. 83.265 Cet office peut donner aux
-bureaux de douane la compétence d’autoriser des courses dans la zone proche de la
-frontière (art. 80, al. 4).266
-4 ...267.
-
-259
-
-260
-261
-262
-263
-264
-265
-266
-267
-
-52
-
+Nouvelle teneur selon le ch. I de l’O du 15 nov. 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2883).
+Introduit par le ch. I de l’O du 15 nov. 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2883).
 Nouvelle abréviation selon le ch. 6 de l’annexe à l’O du 6 déc. 1999 sur l’organisation du
 Département fédéral de l’environnement, des transports, de l’énergie et de la
 communication (RS 172.217.1). Il a été tenu compte de cette modification dans tout le
@@ -3606,78 +3609,72 @@ présent texte.
 Nouvelle teneur selon le ch. I de l’O du 7 mars 1994 (RO 1994 816).
 Nouvelle teneur selon le ch. I de l’O du 7 mars 1994 (RO 1994 816).
 RS 741.272
-Nouvelle teneur selon le ch. I de l’O du 7 mars 1994 (RO 1994 816).
-Nouvelle teneur selon le ch. I de l’O du 22 oct. 1997 (RO 1997 2404).
-Phrase introduite par le ch. I de l’O du 22 oct. 1997 (RO 1997 2404).
-Nouvelle teneur selon le ch. I de l’O du 7 mars 1994 (RO 1994 816).
-Introduit par le ch. I de l’O du 1er juillet 1992 (RO 1993 1142). Abrogé par le ch. I de l’O
-du 15 juin 2001 (RO 2002 1180).
 
 Règles de circulation – O
 
-Art. 80
-
 741.11
+
+routes de grand transit, ainsi que le réseau routier des localités touchées par
+lesdites routes.265
+3 Pour les véhicules au service de la Confédération et les véhicules effectuant des
+courses d’importation et de transit en circulation internationale, les autorisations sont
+délivrées par l’OFROU, le cas échéant après consultation des cantons.266 Font
+exception les autorisations mentionnées à l’art. 83.267 Cet office peut donner aux
+bureaux de douane la compétence d’autoriser des courses dans la zone proche de la
+frontière (art. 80, al. 4).268
+4 ...269.
+
+Art. 80
 
 Poids et dimensions exceptionnels
 
 1 Des exceptions aux normes légales
 
 sur les dimensions et les poids maximaux
-(art. 64 à 67) seront accordées seulement:268
+(art. 64 à 67) seront accordées seulement:270
 a.
 
 Pour les transferts ou l’emploi de véhicules spéciaux, notamment de véhicules de travail qui, en raison de l’usage auquel ils sont destinés, ne peuvent
 être adaptés aux prescriptions;
 
-b.269 Pour le transport d’une marchandise indivisible lorsque, malgré l’emploi
+b.271 Pour le transport d’une marchandise indivisible lorsque, malgré l’emploi
 d’un véhicule approprié, les prescriptions ne peuvent pas être respectées; aux
 fins d’éviter un deuxième transport, il pourra être dérogé à cette règle lorsqu’une voiture automobile de travail transporte ses propres parties intégrantes, par exemple des flèches de grue.
 2 Lorsque la circulation risque d’être considérablement gênée, l’autorisation sera
 
 refusée, sauf si l’utilisation d’un autre moyen de transport ne peut raisonnablement
 être exigée, compte tenu de la nature de la marchandise, de l’urgence du transport,
-de la distance à parcourir, des possibilités de transbordement, etc.270
+de la distance à parcourir, des possibilités de transbordement, etc.272
 3 Dans les limites du territoire cantonal, l’autorité cantonale peut autoriser les déplacements avec des véhicules plus larges, sur des routes dont la signalisation indique
-une largeur maximale donnée, si les conditions de la route le permettent.271
+une largeur maximale donnée, si les conditions de la route le permettent.273
 4 En circulation internationale (art. 79, al. 3), une autorisation permettant d’entrer en
 
 Suisse ou d’en sortir avec des véhicules dont les dimensions ou le poids sont admis à
 l’étranger peut être délivrée pour le trajet compris entre la frontière et un dépôt ou
 entrepôt (p. ex. un terminal de ferroutage, un port franc) situé dans une zone proche
 de la frontière dont les limites sont fixées par le Département fédéral de
-l’environnement, des transports, de l’énergie et de la communication. Une surveillance suffisante doit être exercée par la police.272
-Art. 81273
-Art. 82274
-
-Conditions auxquelles sont soumises les remorques spéciales
-
-1 Le poids effectif des remorques spéciales est limité conformément à l’art. 67, al. 5,
-
-ou selon le poids de l’ensemble indiqué dans l’autorisation exceptionnelle selon
-l’art. 78.275
-2 Aucune autre remorque ne peut être attelée à un convoi dont fait partie une remor-
-
-que spéciale. Lorsque cela se justifie, l’autorité peut toutefois permettre d’atteler
+265
+266
+267
 268
 269
 270
 271
 272
 273
-274
-275
 
+Nouvelle teneur selon le ch. I de l’O du 7 mars 1994 (RO 1994 816).
+Nouvelle teneur selon le ch. I de l’O du 22 oct. 1997 (RO 1997 2404).
+Phrase introduite par le ch. I de l’O du 22 oct. 1997 (RO 1997 2404).
+Nouvelle teneur selon le ch. I de l’O du 7 mars 1994 (RO 1994 816).
+Introduit par le ch. I de l’O du 1er juillet 1992 (RO 1993 1142). Abrogé par le ch. I de l’O
+du 15 juin 2001 (RO 2002 1180).
 Nouvelle teneur selon le ch. I de l’O du 7 mars 1994 (RO 1994 816).
 Nouvelle teneur selon le ch. I de l’O du 7 mars 1994 (RO 1994 816).
 Nouvelle teneur selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989
 (RO 1989 410).
 Nouvelle teneur selon le ch. I de l’O du 3 déc. 1990 en vigueur depuis le 1er fév. 1991
 (RO 1991 78).
-Nouvelle teneur selon le ch. I de l’O du 7 mars 1994 (RO 1994 816).
-Abrogé par le ch. I de l’O du 7 mars 1994 (RO 1994 816).
-Nouvelle teneur selon le ch. I de l’O du 7 mars 1994 (RO 1994 816).
-Nouvelle teneur selon le ch. I de l’O du 22 oct. 1997 (RO 1997 2404).
 
 53
 
@@ -3685,14 +3682,27 @@ Nouvelle teneur selon le ch. I de l’O du 22 oct. 1997 (RO 1997 2404).
 
 Circulation routière
 
-deux remorques spéciales au plus à un tracteur ou un camion et deux petits conteneurs montés sur roues à un autre véhicule automobile – motocycles exceptés.276
+l’environnement, des transports, de l’énergie et de la communication. Une surveillance suffisante doit être exercée par la police.274
+Art. 81275
+Art. 82276
+
+Conditions auxquelles sont soumises les remorques spéciales
+
+1 Le poids effectif des remorques spéciales est limité conformément à l’art. 67, al. 5,
+
+ou selon le poids de l’ensemble indiqué dans l’autorisation exceptionnelle selon
+l’art. 78.277
+2 Aucune autre remorque ne peut être attelée à un convoi dont fait partie une remor-
+
+que spéciale. Lorsque cela se justifie, l’autorité peut toutefois permettre d’atteler
+deux remorques spéciales au plus à un tracteur ou un camion et deux petits conteneurs montés sur roues à un autre véhicule automobile – motocycles exceptés.278
 L’attelage de deux roulottes de forains peut être autorisé même si la longueur du
 train routier dépasse la longueur maximale prévue par les dispositions légales.
 3 L’autorisation exceptionnelle sera établie, sauf s’il s’agit de conteneurs montés sur
 roues (art. 77, al. 4), pour la remorque spéciale, mais ne sera valable que pour des
 véhicules tracteurs déterminés.
 
-Art. 83277
+Art. 83279
 
 Transport de wagons de chemin de fer et d’unités de chargement en
 transport combiné non accompagné
@@ -3710,7 +3720,30 @@ frontière (art. 80, al. 4) ainsi qu’aux courses de et vers les gares de trans
 4 Le lieu de destination (destinataire) et l’itinéraire précis seront indiqués dans tous
 
 les cas sur l’autorisation.
+
+274
+275
+276
+277
+278
+
+Nouvelle teneur selon le ch. I de l’O du 7 mars 1994 (RO 1994 816).
+Abrogé par le ch. I de l’O du 7 mars 1994 (RO 1994 816).
+Nouvelle teneur selon le ch. I de l’O du 7 mars 1994 (RO 1994 816).
+Nouvelle teneur selon le ch. I de l’O du 22 oct. 1997 (RO 1997 2404).
+Nouvelle teneur de la phrase selon le ch. II 4 de l’annexe 1 à l’O du 19 juin 1995
+concernant les exigences techniques requises pour les véhicules routiers, en vigueur
+depuis le 1er oct. 1995 (RS 741.41).
+279 Nouvelle teneur selon l’art. 59 ch. 1 de l’O du 6 mars 2000 relative à une redevance sur le
+trafic des poids lourds, en vigueur depuis le 1er janv. 2001 (RS 641.811).
+
+54
+
+Règles de circulation – O
+
 Art. 84
+
+741.11
 
 Mesures préventives
 
@@ -3733,25 +3766,10 @@ Comportement dans la circulation
 
 usagers de la route. Ils faciliteront les croisements et les dépassements aux autres
 véhicules, au besoin en s’arrêtant hors de la chaussée.
-
-276
-
-Nouvelle teneur de la phrase selon le ch. II 4 de l’annexe 1 à l’O du 19 juin 1995
-concernant les exigences techniques requises pour les véhicules routiers, en vigueur
-depuis le 1er oct. 1995 (RS 741.41).
-277 Nouvelle teneur selon l’art. 59 ch. 1 de l’O du 6 mars 2000 relative à une redevance sur le
-trafic des poids lourds, en vigueur depuis le 1er janv. 2001 (RS 641.811).
-
-54
-
-Règles de circulation – O
-
-741.11
-
 2 Lorsque les dimensions excèdent le maximum prescrit à l’art. 79, al. 2, let. a, ou
 lorsque la vitesse est limitée à 30 km/h ou moins, les véhicules spéciaux ne doivent
 pas circuler, ni les transports spéciaux être effectués aux heures suivantes, dans les
-localités de plus de 15 000 habitants:278
+localités de plus de 15 000 habitants:280
 
 a.
 
@@ -3765,7 +3783,7 @@ c.
 
 De 17 h. 00 à 19 h. 00.
 
-Les autorités locales peuvent permettre des dérogations.279
+Les autorités locales peuvent permettre des dérogations.281
 3 Pour de justes motifs et à condition d’observer des mesures de sécurité suffisantes,
 les conducteurs de véhicules spéciaux et de transports exceptionnels peuvent déroger
 aux règles de circulation, ainsi qu’aux obligations indiquées par des signaux ou des
@@ -3784,8 +3802,20 @@ agricoles, ne peuvent circuler sur la voie publique que pour effectuer des cours
 caractère agricole, c’est-à-dire:
 a.
 
+280
+281
+
 Des courses de transport de marchandises en rapport avec les besoins d’une
 exploitation agricole;
+
+Nouvelle teneur selon le ch. I de l’O du 22 oct. 1997 (RO 1997 2404).
+Nouvelle teneur selon le ch. I de l’O du 7 mars 1994 (RO 1994 816).
+
+55
+
+741.11
+
+Circulation routière
 
 b.
 
@@ -3813,27 +3843,13 @@ les jardineries;
 
 d.
 
-les exploitations d’apiculture.280
+les exploitations d’apiculture.282
 
 3 Les véhicules agricoles peuvent aussi effectuer des courses de caractère agricole
 pour des tiers, même contre rémunération. Les personnes qui n’ont pas qualité
 d’agriculteur peuvent être détentrices de véhicules agricoles, à la condition qu’elles
-
-278
-279
-280
-
-Nouvelle teneur selon le ch. I de l’O du 22 oct. 1997 (RO 1997 2404).
-Nouvelle teneur selon le ch. I de l’O du 7 mars 1994 (RO 1994 816).
-Nouvelle teneur selon le ch. I de l’O du 22 oct. 1997 (RO 1997 2404).
-
-55
-
-741.11
-
-Circulation routière
-
 s’en servent uniquement pour effectuer, à l’intention de tiers, des courses et des travaux de caractère agricole.
+
 Art. 87
 
 Courses en relation avec les besoins d’une exploitation agricole
@@ -3872,9 +3888,18 @@ l’exploitation agricole à titre d’entreprise accessoire.
 tion agricole:
 a.
 
+282
+
+56
+
 Les transports en relation avec des améliorations foncières ou des formations
 de nouvelles terres, des remaniements parcellaires et des défrichements
 effectués en vue de l’utilisation agricole du terrain;
+Nouvelle teneur selon le ch. I de l’O du 22 oct. 1997 (RO 1997 2404).
+
+Règles de circulation – O
+
+741.11
 
 b.
 
@@ -3885,27 +3910,12 @@ c.
 
 Les transports en relation avec les travaux communaux et les corvées auxquels le détenteur du véhicule est tenu de participer à l’égard de communautés;
 
-d.281 Les transports de bois de feu et de bois provenant de forêts bourgeoisiales,
+d.283 Les transports de bois de feu et de bois provenant de forêts bourgeoisiales,
 effectués de la forêt jusque chez le premier acquéreur;
-e.282 Les courses en relation avec le service du feu ou la protection civile;
-f.283 Les courses gratuites qui visent des buts d’utilité publique ou la conservation
+e.284 Les courses en relation avec le service du feu ou la protection civile;
+f.285 Les courses gratuites qui visent des buts d’utilité publique ou la conservation
 de véhicules agricoles anciens en tant que biens culturels techniques.
-
-281
-
-Nouvelle teneur selon le ch. I de l’O du 15 nov. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2883).
-282 Introduite par le ch. I de l’O du 7 avril 1982 (RO 1982 531).
-283 Introduite par le ch. I de l’O du 7 mars 1994 (RO 1994 816). Nouvelle teneur selon
-le ch. I de l’O du 15 nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2883).
-
-56
-
-Règles de circulation – O
-
 Art. 88
-
-741.11
 
 Courses interdites
 
@@ -3943,7 +3953,21 @@ Autorisations exceptionnelles
 
 1 L’autorité cantonale peut permettre l’emploi industriel d’un véhicule agricole:
 
-a.284 Pour des courses à effectuer au service de l’Etat ou d’une commune, notamment pour la construction et l’entretien des routes et des chemins, pour
+283
+
+Nouvelle teneur selon le ch. I de l’O du 15 nov. 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2883).
+284 Introduite par le ch. I de l’O du 7 avril 1982 (RO 1982 531).
+285 Introduite par le ch. I de l’O du 7 mars 1994 (RO 1994 816). Nouvelle teneur selon
+le ch. I de l’O du 15 nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2883).
+
+57
+
+741.11
+
+Circulation routière
+
+a.286 Pour des courses à effectuer au service de l’Etat ou d’une commune, notamment pour la construction et l’entretien des routes et des chemins, pour
 l’enlèvement des ordures ou de la neige;
 b.
 
@@ -3959,17 +3983,6 @@ peut être révoquée en tout temps.
 
 pour des cortèges populaires; elle ordonne, au besoin, les mesures de sécurité à
 prendre. En ce qui concerne l’assurance, l’art. 61, al. 5, s’applique par analogie.
-
-284
-
-Nouvelle teneur selon le ch. I de l’O du 7 avril 1982 (RO 1982 531).
-
-57
-
-741.11
-
-Circulation routière
-
 4 Une copie de chaque autorisation sera remise à l’assureur du véhicule ainsi qu’à
 
 l’OFROU à l’intention des services fédéraux intéressés.
@@ -3979,7 +3992,7 @@ Chapitre premier:
 Interdiction de circuler le dimanche et de nuit*
 (art. 2, al. 2, LCR)
 
-...285
+...287
 
 *
 
@@ -3992,31 +4005,38 @@ Principe
 fériés suivants: Nouvel An, Vendredi saint, lundi de Pâques, Ascension, lundi de
 Pentecôte, 1er août, Noël et le 26 décembre lorsque Noël ne tombe pas un lundi ou
 un vendredi. Si dans un canton ou dans une partie du canton un de ces jours n’est
-pas férié, l’interdiction de circuler le dimanche ne s’y applique pas.286
-2 Il est interdit de circuler de nuit entre 22 heures et 5 heures.287
+pas férié, l’interdiction de circuler le dimanche ne s’y applique pas.288
+2 Il est interdit de circuler de nuit entre 22 heures et 5 heures.289
 3 Sont soumis à l’interdiction de circuler le dimanche et de nuit:
 
-a.288 Les voitures automobiles lourdes (art. 10, al. 2, OETV289);
+a.290 Les voitures automobiles lourdes (art. 10, al. 2, OETV291);
 b.
-
-Les tracteurs industriels et les voitures automobiles de travail;
-
-c.290 Les véhicules articulés lorsque le poids autorisé de l’ensemble (art. 7, al. 6,
-OETV) est supérieur à 5 t;
-d.291 Les véhicules qui tirent une remorque dont le poids total autorisé (art. 7,
-al. 4, OETV) est supérieur à 3,5 t.292
-4 Ne tombent pas sous l’interdiction de circuler le dimanche et de nuit:
-
-285
 286
 287
 288
-289
-290
-291
-292
+
+Les tracteurs industriels et les voitures automobiles de travail;
+
+Nouvelle teneur selon le ch. I de l’O du 7 avril 1982 (RO 1982 531).
+Note abrogée par le ch. I de l’O du 7 mars 1994 (RO 1994 816).
+Nouvelle teneur selon l’art. 4 de l’O du 30 mai 1994 sur la fête nationale, en vigueur
+depuis le 1er juillet 1994 (RS 116).
+289 Nouvelle teneur selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989
+(RO 1989 410).
+290 Nouvelle teneur selon le ch. I de l’O du 22 oct. 1997 (RO 1997 2404).
+291 RS 741.41
 
 58
+
+Règles de circulation – O
+
+741.11
+
+c.292 Les véhicules articulés lorsque le poids autorisé de l’ensemble (art. 7, al. 6,
+OETV) est supérieur à 5 t;
+d.293 Les véhicules qui tirent une remorque dont le poids total autorisé (art. 7,
+al. 4, OETV) est supérieur à 3,5 t.294
+4 Ne tombent pas sous l’interdiction de circuler le dimanche et de nuit:
 
 a.
 
@@ -4031,36 +4051,20 @@ c.
 les véhicules qui tirent une remorque articulée dont la carrosserie sert
 d’habitation;
 
-Note abrogée par le ch. I de l’O du 7 mars 1994 (RO 1994 816).
-Nouvelle teneur selon l’art. 4 de l’O du 30 mai 1994 sur la fête nationale, en vigueur
-depuis le 1er juillet 1994 (RS 116).
-Nouvelle teneur selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989
-(RO 1989 410).
-Nouvelle teneur selon le ch. I de l’O du 22 oct. 1997 (RO 1997 2404).
-RS 741.41
-Nouvelle teneur selon le ch. I de l’O du 22 oct. 1997 (RO 1997 2404).
-Introduite par le ch. I de l’O du 22 oct. 1997 (RO 1997 2404).
-Nouvelle teneur selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989
-(RO 1989 410).
-
-Règles de circulation – O
-
-741.11
-
-d.293 les courses effectuées par les véhicules du service du feu, de la protection
+d.295 les courses effectuées par les véhicules du service du feu, de la protection
 civile, du service de santé, de la police, de l’armée et de la Poste Suisse, ainsi
 que celles visant à porter secours en cas de catastrophe;
-e.294 les tracteurs industriels, les chariots à moteur et les chariots de travail, ainsi
+e.296 les tracteurs industriels, les chariots à moteur et les chariots de travail, ainsi
 que leurs remorques, lorsque ces véhicules sont utilisés exclusivement pour
 des courses agricoles durant les heures d’interdiction de circuler (art. 86
-ss).295
+ss).297
 5 De plus, sont admises les courses effectuées pour assurer les premiers secours en
 
 cas d’accident ainsi qu’en cas de panne de véhicule, ou d’accident d’exploitation
 notamment dans les entreprises de transports publics et dans le trafic aérien. Pour les
 courses qui se poursuivent hors du rayon local, le conducteur doit se munir d’une
 attestation du poste de police le plus proche.
-6 ...296
+6 ...298
 7 Celui qui est autorisé à circuler durant les heures interdites doit éviter tout ce qui
 pourrait troubler la tranquillité, par exemple les manœuvres inutiles.
 
@@ -4076,12 +4080,8 @@ mesures d’organisation ou moyens de transport.
 
 canton de stationnement ou le canton où commence la course délivre
 l’autorisation exceptionnelle qui est valable pour toute la Suisse. Le canton de stationnement n’est toutefois pas compétent lorsque son territoire ne sera pas emprunté.
-S’il s’agit d’un véhicule de la Confédération, l’autorisation est délivrée par
-l’OFROU, qui peut aussi se prononcer sur des demandes émanant de l’étranger.
-3 Des autorisations de circuler la nuit seront accordées aux conditions énoncées à
 
-l’al. 1:
-
+292
 293
 294
 295
@@ -4089,10 +4089,32 @@ l’al. 1:
 297
 298
 
+Nouvelle teneur selon le ch. I de l’O du 22 oct. 1997 (RO 1997 2404).
+Introduite par le ch. I de l’O du 22 oct. 1997 (RO 1997 2404).
+Nouvelle teneur selon le ch. I de l’O du 25 janv. 1989, en vigueur depuis le 1er mai 1989
+(RO 1989 410).
+Nouvelle teneur selon le ch. II 44 de l’O du 1er déc. 1997, en vigueur depuis
+le 1er janv. 1998 (RO 1997 2779).
+Introduite par le ch. I de l’O du 15 nov. 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2883).
+Nouvelle teneur selon le ch. I de l’O du 22 oct. 1997 (RO 1997 2404).
+Abrogé par le ch. I de l’O du 15 nov. 2000 (RO 2000 2883).
+
+59
+
+741.11
+
+Circulation routière
+
+S’il s’agit d’un véhicule de la Confédération, l’autorisation est délivrée par
+l’OFROU, qui peut aussi se prononcer sur des demandes émanant de l’étranger.
+3 Des autorisations de circuler la nuit seront accordées aux conditions énoncées à
+
+l’al. 1:
 a.
 
-pour le transport des denrées alimentaires (art. 3 de la loi fédérale du 9 octobre 1992 sur les denrées alimentaires et les objets usuels, LDAl297) non surgelées, ni chauffées à ultra-haute température ou stérilisées (art. 11 et 13 de
-l’ordonnance du 1er mars 1995 sur les denrées alimentaires, ODAl298), et
+pour le transport des denrées alimentaires (art. 3 de la loi fédérale du 9 octobre 1992 sur les denrées alimentaires et les objets usuels, LDAl299) non surgelées, ni chauffées à ultra-haute température ou stérilisées (art. 11 et 13 de
+l’ordonnance du 1er mars 1995 sur les denrées alimentaires, ODAl300), et
 dont la période de consommation est limitée (art. 25 et 26 ODAl) à 30 jours
 au maximum;
 
@@ -4103,21 +4125,6 @@ pour le transport des animaux d’abattage et des chevaux de sport;
 c.
 
 pour le transport des fleurs coupées;
-
-Nouvelle teneur selon le ch. II 44 de l’O du 1er déc. 1997, en vigueur depuis
-le 1er janv. 1998 (RO 1997 2779).
-Introduite par le ch. I de l’O du 15 nov. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2883).
-Nouvelle teneur selon le ch. I de l’O du 22 oct. 1997 (RO 1997 2404).
-Abrogé par le ch. I de l’O du 15 nov. 2000 (RO 2000 2883).
-RS 817.0
-RS 817.02
-
-59
-
-741.11
-
-Circulation routière
 
 d.
 
@@ -4139,22 +4146,40 @@ d’eau, des lignes électriques ou de télécommunication);
 g.
 
 pour des déplacements de véhicules ou de transports spéciaux qui entravent
-la circulation.299
+la circulation.301
 
 4 Des autorisations de circuler le dimanche peuvent être délivrées pour des motifs
 impérieux s’il s’agit de courses mentionnées au al. 3, ainsi que pour des courses
 urgentes en rapport avec des manifestations comme le transport de produits alimentaires et de boissons. Lorsque deux jours consécutifs tombent sous le coup de
 l’interdiction de circuler le dimanche (art. 91, al. 1), une autorisation peut être
 accordée pour le transport de denrées alimentaires (al. 3, let. a) durant le second
-jour.300
+jour.302
 5 Pour d’autres courses, des autorisations exceptionnelles ne peuvent être délivrées
 sans l’assentiment de l’OFROU. En cas d’urgence, le canton peut, de son propre
 chef, autoriser une course indispensable; il en informera l’OFROU.
 6 L’autorisation est établie pour effectuer le transport sur le parcours le plus direct et,
 s’il le faut, une course à vide sur une courte distance.
+
+299
+300
+301
+
+RS 817.0
+RS 817.02
+Nouvelle teneur selon le ch. I de l’O du 15 nov. 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2883).
+302 Phrase introduite par le ch. I de l’O du 15 nov. 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2883).
+
+60
+
+Règles de circulation – O
+
+741.11
+
 7 Pour chaque transport autorisé, le quart du volume de chargement peut être occupé
 
-par d’autres marchandises.301
+par d’autres marchandises.303
 Art. 93
 
 Délivrance d’autorisations
@@ -4163,26 +4188,10 @@ Délivrance d’autorisations
 
 déterminées et des autorisations durables pour n’importe quel nombre de courses.
 Les autorisations durables seront limitées à douze mois au plus; lorsque les circonstances n’ont pas changé, la durée de validité peut être prolongée trois fois au plus.
-Une copie des autorisations uniques délivrées pour plusieurs courses et des nouvelles autorisations durables sera envoyée à l’OFROU; une copie sera également adressée aux cantons intéressés lorsqu’il s’agit de courses empruntant le territoire de plusieurs cantons.302
+Une copie des autorisations uniques délivrées pour plusieurs courses et des nouvelles autorisations durables sera envoyée à l’OFROU; une copie sera également adressée aux cantons intéressés lorsqu’il s’agit de courses empruntant le territoire de plusieurs cantons.304
 2 L’autorisation indiquera la nature de la marchandise transportée, le lieu de chargement, le lieu de destination, l’itinéraire, le jour et l’heure du transport; elle sera établie sur la formule «Autorisation spéciale» (art. 150, al. 2, let. f, de l’O du 27 oct.
-299
-
-Nouvelle teneur selon le ch. I de l’O du 15 nov. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2883).
-300 Phrase introduite par le ch. I de l’O du 15 nov. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2883).
-301 Introduit par le ch. I de l’O du 15 nov. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2883).
-302 Nouvelle teneur selon le ch. I de l’O du 22 déc. 1976 (RO 1976 2810).
-
-60
-
-Règles de circulation – O
-
-741.11
-
 1976 réglant l’admission des personnes et des véhicules à la circulation routière,
-OAC303).304 305
+OAC305).306 307
 3 En cas de refus d’une autorisation, recours peut être formé dans les trente jours
 auprès du Département fédéral de l’environnement, des transports, de l’énergie et de
 la communication contre la décision rendue en dernière instance cantonale. Si une
@@ -4203,6 +4212,27 @@ empruntant de manière répétée et ininterrompue un parcours délimité, si de
 2 Sont également interdites les manifestations dont le règlement prévoit que les parti-
 
 cipants s’efforceront d’éliminer leurs concurrents en endommageant leur véhicule
+
+303
+304
+305
+306
+307
+
+Introduit par le ch. I de l’O du 15 nov. 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2883).
+Nouvelle teneur selon le ch. I de l’O du 22 déc. 1976 (RO 1976 2810).
+RS 741.51
+Nouvelle teneur de la phrase selon le ch. I de l’O du 15 nov. 2000, en vigueur depuis le
+1er janv. 2001 (RO 2000 2883).
+Nouvelle teneur selon le ch. I de l’O du 7 mars 1994 (RO 1994 816).
+
+61
+
+741.11
+
+Circulation routière
+
 (courses dites de stock-car, etc.) de même que les rallyes-ballons où le classement se
 fait sur la base du temps le plus court.
 3 Sont admises toutefois, avec l’autorisation des cantons, les courses de motocycles
@@ -4221,21 +4251,6 @@ joints à la demande le projet du règlement, un plan exact du parcours et un ho
 ainsi que les indications sur les mesures de sécurité prévues, l’organisation du service sanitaire et le nombre approximatif des participants.*
 2 Les organisateurs n’ont aucun droit à l’autorisation. Celle-ci doit être refusée
 notamment lorsque la manifestation risquerait de causer un bruit excessif ou persistant qui serait incommodant. Elle sera également refusée si la manifestation doit se
-
-303
-304
-
-RS 741.51
-Nouvelle teneur de la phrase selon le ch. I de l’O du 15 nov. 2000, en vigueur depuis le
-1er janv. 2001 (RO 2000 2883).
-305 Nouvelle teneur selon le ch. I de l’O du 7 mars 1994 (RO 1994 816).
-
-61
-
-741.11
-
-Circulation routière
-
 dérouler sur une piste dont l’exploitation normale, quoique non soumise à autorisation, va à l’encontre des buts visés par l’éducation routière et la lutte contre le bruit.
 3 Les rallyes-papier, les courses d’orientation, etc., ne seront autorisés que si le clas-
 
@@ -4248,7 +4263,7 @@ pris en considération lors du classement.
 *
 
 En ce qui concerne l’attestation d’assurance, voir les art. 30 et 31 de l’O
-du 20 nov. 1959306 sur l’assurance des véhicules.
+du 20 nov. 1959308 sur l’assurance des véhicules.
 
 Chapitre troisième: Disposition pénale
 Art. 96
@@ -4257,6 +4272,16 @@ Art. 96
 
 Celui qui aura violé une prescription de la présente ordonnance sera puni des arrêts
 ou de l’amende si aucune autre disposition pénale n’est applicable.
+
+308
+
+62
+
+RS 741.31
+
+Règles de circulation – O
+
+741.11
 
 Chapitre quatrième:
 Dispositions transitoires et finales
@@ -4268,32 +4293,16 @@ Instructions;exceptions
 1 Le Département fédéral de l’environnement, des transports, de l’énergie et de la
 
 communication peut régler des détails techniques et édicter des instructions concernant l’application de la présente ordonnance. Dans des cas particuliers, l’OFROU
-peut autoriser des dérogations à certaines dispositions, notamment en ce qui concerne l’usage des véhicules.307 308
+peut autoriser des dérogations à certaines dispositions, notamment en ce qui concerne l’usage des véhicules.309 310
 2 Sont réservées les prescriptions spéciales concernant la circulation routière mili-
 
 taire.
-
-306
-307
-
-RS 741.31
-Nouvelle teneur de la phrase selon le ch. 6 de l’annexe à l’O du 6 déc. 1999 sur
-l’organisation du Département fédéral de l’environnement, des transports, de l’énergie et
-de la communication (RS 172.217.1).
-308 Nouvelle teneur selon le ch. I de l’O du 7 mars 1994 (RO 1994 816).
-
-62
-
-Règles de circulation – O
-
-Art. 98309
-
-741.11
+Art. 98311
 
 Disposition transitoire de la modification du 15 mai 2002
 
 Les véhicules déjà en circulation, qui répondent à la définition du cycle valable avant
-le 1er août 2002 conformément à l’art. 24, al. 1, OETV310 et satisfont à toutes les
+le 1er août 2002 conformément à l’art. 24, al. 1, OETV312 et satisfont à toutes les
 exigences techniques requises pour les cycles, peuvent être utilisés comme des cycles
 jusqu’au 31 décembre 2003, à condition d’être munis d’une vignette pour cycle.
 Art. 99
@@ -4304,30 +4313,30 @@ Entrée en vigueur, abrogation de dispositions antérieures
 1 La présente ordonnance entre en vigueur le 1er janvier 1963.
 2 Le même jour entrent en vigueur les dispositions de la loi fédérale du 19 décembre
 
-1958311 sur la circulation routière qui n’étaient pas encore applicables ainsi que la
-loi fédérale du 23 juin 1961312 modifiant la loi fédérale sur la circulation routière.
+1958313 sur la circulation routière qui n’étaient pas encore applicables ainsi que la
+loi fédérale du 23 juin 1961314 modifiant la loi fédérale sur la circulation routière.
 L’art. 12 de la loi sur la circulation routière ne sera toutefois pas applicable aux
 véhicules automobiles et aux remorques avant que le Conseil fédéral ait édicté les
 dispositions d’exécution nécessaires.
-3 Cessent d’être applicables la loi fédérale du 15 mars 1932313 sur la circulation des
+3 Cessent d’être applicables la loi fédérale du 15 mars 1932315 sur la circulation des
 véhicules automobiles et des cycles, toutes les dispositions antérieures relatives aux
-règles de circulation, et l’arrêté du Conseil fédéral du 14 février 1939314 concernant
+règles de circulation, et l’arrêté du Conseil fédéral du 14 février 1939316 concernant
 les véhicules automobiles employés au transport des animaux vivants.
-4 A l’exception des règles de circulation, les ordonnances et arrêtés du Conseil fédé-
-
-ral édictés en application de la loi fédérale du 15 mars 1932315 sur la circulation des
-véhicules automobiles et des cycles restent en vigueur jusqu’à nouvel ordre, dans la
-mesure où ils ne sont pas contraires à la loi fédérale du 19 décembre 1958 sur la circulation routière ainsi qu’aux prescriptions d’exécution de celle-ci. Le Département
-fédéral de l’environnement, des transports, de l’énergie et de la communication établit une liste des dispositions restant en vigueur.
 
 309
+
 310
 311
 312
 313
 314
 315
+316
 
+Nouvelle teneur de la phrase selon le ch. 6 de l’annexe à l’O du 6 déc. 1999 sur
+l’organisation du Département fédéral de l’environnement, des transports, de l’énergie et
+de la communication (RS 172.217.1).
+Nouvelle teneur selon le ch. I de l’O du 7 mars 1994 (RO 1994 816).
 Abrogé par le ch. I de l’O du 10 juillet 1972 (RO 1972 1605). Nouvelle teneur selon le
 ch. I de l'O du 15 mai 2002, en vigueur depuis le 1er août 2002 (RO 2002 1931).
 RS 741.41
@@ -4336,8 +4345,6 @@ RS 741.01 art. 33 al. 1 et 2, 49 al. 2.
 [RS 7 593 611; RO 1948 519, 1949 II 1595 art. 4, 1959 705 art. 107 al. 3,
 1960 1209 art. 28 al. 1 ch. 1 1365 art. 4 al. 6]
 [RS 9 354]
-[RS 7 593 611; RO 1948 519, 1949 II 1595 art. 4, 1959 705 art. 107 al. 3,
-1960 1209 art. 28 al. 1 ch. 1 1365 art. 4 al. 6]
 
 63
 
@@ -4345,37 +4352,43 @@ RS 741.01 art. 33 al. 1 et 2, 49 al. 2.
 
 Circulation routière
 
-Dispositions finales de la modification du 25 janvier 1989316
+4 A l’exception des règles de circulation, les ordonnances et arrêtés du Conseil fédé-
+
+ral édictés en application de la loi fédérale du 15 mars 1932317 sur la circulation des
+véhicules automobiles et des cycles restent en vigueur jusqu’à nouvel ordre, dans la
+mesure où ils ne sont pas contraires à la loi fédérale du 19 décembre 1958 sur la circulation routière ainsi qu’aux prescriptions d’exécution de celle-ci. Le Département
+fédéral de l’environnement, des transports, de l’énergie et de la communication établit une liste des dispositions restant en vigueur.
+
+Dispositions finales de la modification du 25 janvier 1989318
 Ad art. 3b, al. 3
 L’obligation pour les cyclomotoristes de porter le casque est valable à partir du
 1er janvier 1990.
 Ad art. 41 al. 1 et 1bis
 L’art. 41, al. 1 et 1bis , est applicable dès le 1er juillet 1989.
 
-Dispositions finales de la modification du 22 décembre 1993317
+Dispositions finales de la modification du 22 décembre 1993319
 Ad art. 59a
 1 Le détenteur de toute voiture automobile immatriculée avant le 1er juillet 1994 qui
 est équipée d’un moteur à allumage par compression (à l’exception des voitures
 automobiles de travail et des voitures automobiles agricoles) doit se procurer une
 fiche d’entretien du système antipollution et faire effectuer le premier service antipollution d’ici au 1er mars 1995.
 2 Le détenteur de toute voiture automobile de travail ou voiture automobile agricole
-
 immatriculée avant le 1er juillet 1994 qui est équipée d’un moteur à allumage par
 compression doit se procurer une fiche d’entretien du système antipollution et faire
 effectuer le premier service antipollution d’ici au 1er juillet 1995.
 3 Pour les véhicules dispensés de l’homologation et immatriculés avant le 1er mars
 1995 à la suite d’un contrôle individuel, la mesure de la fumée peut être effectuée
-conformément à la version antérieure de l’annexe 3 OCE318.
-4 Lorsqu’il s’agit de véhicules mis pour la première fois en circulation entre le
-1er juillet 1994 et le 28 février 1995, on peut renoncer à une mesure de la fumée lors
-du contrôle subséquent des gaz d’échappement précédant la première immatriculation.
+conformément à la version antérieure de l’annexe 3 OCE320.
 
-316
 317
 318
+319
+320
 
 64
 
+[RS 7 593 611; RO 1948 519, 1949 II 1595 art. 4, 1959 705 art. 107 al. 3,
+1960 1209 art. 28 al. 1 ch. 1 1365 art. 4 al. 6]
 RO 1989 410
 RO 1994 167
 [RO 1969 841, 1972 1609, 1975 541 ch. II 2, 1976 2611 2867, 1979 1922,
@@ -4389,12 +4402,16 @@ Règles de circulation – O
 
 741.11
 
-Disposition finale de la modification du 22 octobre 1997319
+4 Lorsqu’il s’agit de véhicules mis pour la première fois en circulation entre le
+1er juillet 1994 et le 28 février 1995, on peut renoncer à une mesure de la fumée lors
+du contrôle subséquent des gaz d’échappement précédant la première immatriculation.
+
+Disposition finale de la modification du 22 octobre 1997321
 Les vêtements conformes à l’art. 48, al. 3, OCR, qui ne répondent toutefois pas aux
 exigences de la norme suisse SN 640 710, peuvent encore être utilisés jusqu’au
 31 décembre 2000.
 
-319
+321
 
 RO 1997 2404
 
@@ -4404,9 +4421,9 @@ RO 1997 2404
 
 Circulation routière
 
-Annexe I320
+Annexe I322
 
-320
+322
 
 66
 
@@ -4416,9 +4433,9 @@ Abrogée par le ch. I de l’O du 7 mars 1994 (RO 1994 816).
 
 Règles de circulation – O
 
-Annexe II321
+Annexe II323
 
-321
+323
 
 Abrogée par l’art. 72 ch. 2 de l’O du 27 mai 1981 sur la protection des animaux
 (RS 455.1).
