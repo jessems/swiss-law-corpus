@@ -4,13 +4,14 @@ sr: "0.946.526.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/276"
 title: "Abkommen vom 21. Juni 1999 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die gegenseitige Anerkennung von Konformitätsbewertungen (mit Anhängen und Schlussakte)"
 lang: "de"
-version: "2003-01-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/276/20030108/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-276-20030108-de-pdf-a.pdf"
+version: "2005-03-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/276/20050316/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-276-20050316-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-0.946.526.81
 Originaltext
+
+0.946.526.81
 
 Abkommen
 zwischen der Schweizerischen Eidgenossenschaft und
@@ -21,7 +22,7 @@ Von der Bundesversammlung genehmigt am 8. Oktober 19991
 Schweizerische Ratifikationsurkunde hinterlegt am 16. Oktober 2000
 In Kraft getreten am 1. Juni 2002
 
-(Stand am 17. August 2004)
+(Stand am 16. Mai 2006)
 
 Die Schweizerische Eidgenossenschaft, im Folgenden «Schweiz» genannt,
 und
@@ -33,14 +34,16 @@ in dem Wunsch, ein Abkommen zu schliessen, das die gegenseitige Anerkennung
 der Ergebnisse der für den Zugang zu den Märkten der Vertragsparteien verbindlich
 vorgeschriebenen Konformitätsbewertungsverfahren ermöglicht,
 in der Erwägung, dass die gegenseitige Anerkennung von Konformitätsbewertungen
-den Handel zwischen den Vertragsparteien unter gleichzeitiger Wahrung des Gesundheitsschutzes, der Sicherheit, des Umwelt- und des Verbraucherschutzes erleichtert,
+den Handel zwischen den Vertragsparteien unter gleichzeitiger Wahrung des
+Gesundheitsschutzes, der Sicherheit, des Umwelt- und des Verbraucherschutzes
+erleichtert,
 in der Erwägung, dass eine Angleichung der Rechtsvorschriften die gegenseitige
 Anerkennung erleichtert,
 eingedenk ihrer Verpflichtungen als Vertragsparteien des Abkommens über die
 Errichtung der Welthandelsorganisation und insbesondere des Abkommens über
 technische Handelshemmnisse, das die Aushandlung von Abkommen über gegenseitige Anerkennung begünstigt,
-in der Erwägung, dass die Abkommen über gegenseitige Anerkennung zur internationalen Harmonisierung der technischen Vorschriften, Normen und Grundsätze für
-die Durchführung der Konformitätsbewertungsverfahren beitragen,
+in der Erwägung, dass die Abkommen über gegenseitige Anerkennung zur internationalen Harmonisierung der technischen Vorschriften, Normen und Grundsätze
+für die Durchführung der Konformitätsbewertungsverfahren beitragen,
 
 AS 2002 1803; BBl 1999 6128
 1
@@ -136,9 +139,9 @@ den in Absatz 2 genannten Staaten geltenden nichtpräferentiellen Ursprungsregel
 bestimmt. Im Falle voneinander abweichender Regeln gelten die Regeln der Vertragspartei, in deren Gebiet die Waren in Verkehr gebracht werden.
 (4) Der Ursprungsnachweis kann durch Vorlage eines Ursprungszeugnisses erbracht
 werden. Dieses Zeugnis ist nicht erforderlich bei der Einfuhr von Waren, die entweder durch eine Warenverkehrsbescheinigung EUR 1 oder durch eine Erklärung auf
-der Rechnung gemäss Protokoll 33 des Freihandelsabkommens zwischen
-der Schweiz und der EWG vom 22. Juli 1972 abgedeckt sind, wenn darin als Ursprungsland eine der Vertragsparteien oder ein Staat angegeben ist, der gleichzeitig
-EFTA- und EWR-Mitglied ist.
+der Rechnung gemäss Protokoll 33 des Freihandelsabkommens zwischen der
+Schweiz und der EWG vom 22. Juli 1972 abgedeckt sind, wenn darin als
+Ursprungsland eine der Vertragsparteien oder ein Staat angegeben ist, der gleichzeitig EFTA- und EWR-Mitglied ist.
 
 3
 
@@ -160,11 +163,12 @@ Art. 6
 Benennende Behörden
 
 (1) Die Vertragsparteien tragen dafür Sorge, dass ihre benennenden Behörden über
-die erforderlichen Befugnisse und die erforderliche fachliche Kompetenz zur Benennung oder zur Rücknahme der Benennung, zur Aussetzung oder zum Widerruf
-der Aussetzung der Benennung der in Anhang 1 aufgeführten Stellen verfügen. Bei
-der Benennung der Konformitätsbewertungsstellen befolgen die Behörden, vorbehaltlich der Abschnitte IV des Anhangs 1, die allgemeinen Benennungsgrundsätze
-des Anhangs 2. Für die Rücknahme der Benennung, die Aussetzung und den Widerruf der Aussetzung der Benennung richten sich diese Behörden nach denselben
-Grundsätzen.
+die erforderlichen Befugnisse und die erforderliche fachliche Kompetenz zur
+Benennung oder zur Rücknahme der Benennung, zur Aussetzung oder zum Widerruf der Aussetzung der Benennung der in Anhang 1 aufgeführten Stellen verfügen.
+Bei der Benennung der Konformitätsbewertungsstellen befolgen die Behörden,
+vorbehaltlich der Abschnitte IV des Anhangs 1, die allgemeinen Benennungsgrundsätze des Anhangs 2. Für die Rücknahme der Benennung, die Aussetzung und
+den Widerruf der Aussetzung der Benennung richten sich diese Behörden nach
+denselben Grundsätzen.
 (2) Über die Aufnahme einer Konformitätsbewertungsstelle in Anhang 1 und ihre
 Streichung aus diesem Anhang wird auf Vorschlag einer Vertragspartei nach dem
 Verfahren des Artikels 11 entschieden.
@@ -185,18 +189,19 @@ entsprechen. Die in den Gebieten der Vertragsparteien bestehenden Systeme zur
 Akkreditierung von Konformitätsbewertungsstellen können für diesen Vergleich
 herangezogen werden.
 (3) Die Überprüfung erfolgt nach dem Verfahren, das vom Ausschuss nach Artikel 10 festgelegt wird.
+
+4
+
+Gegenseitige Anerkennung von Konformitätsbewertungen -Abk. mit der EG
+
 Art. 8
+
+0.946.526.81
 
 Überprüfung der Konformitätsbewertungsstellen
 
 (1) Jede Vertragspartei hat das Recht, in Ausnahmefällen die fachliche Kompetenz
 der von der anderen Vertragspartei vorgeschlagenen oder in Anhang 1 aufgeführten
-4
-
-Gegenseitige Anerkennung von Konformitätsbewertungen -Abk. mit der EG
-
-0.946.526.81
-
 und der Zuständigkeit dieser Vertragspartei unterstellten Konformitätsbewertungsstellen anzufechten.
 Eine solche Anfechtung ist in einem an die andere Vertragspartei und an den Vorsitzenden des Ausschusses gerichteten Schreiben mit objektiven und sachdienlichen
 Argumenten zu begründen.
@@ -218,7 +223,8 @@ Durchführung des Abkommens
 (1) Die Vertragsparteien arbeiten mit dem Ziel zusammen, eine zufrieden stellende
 Anwendung der Rechts- und Verwaltungsvorschriften nach Anhang 1 sicherzustellen.
 (2) Die benennenden Behörden vergewissern sich mit geeigneten Mitteln, dass die
-in Anhang 2 enthaltenen allgemeinen Grundsätze für die Benennung der ihrer Zuständigkeit unterstellten und in Anhang 1 aufgeführten Konformitätsbewertungsstellen vorbehaltlich der Bestimmungen der Abschnitte IV des Anhangs 1 beachtet
+in Anhang 2 enthaltenen allgemeinen Grundsätze für die Benennung der ihrer
+Zuständigkeit unterstellten und in Anhang 1 aufgeführten Konformitätsbewertungsstellen vorbehaltlich der Bestimmungen der Abschnitte IV des Anhangs 1 beachtet
 werden.
 (3) Im Hinblick auf eine einheitliche Anwendung der Konformitätsbewertungsverfahren, die in den in diesem Abkommen aufgeführten Rechtsvorschriften der
 Vertragsparteien vorgesehen sind, beteiligen sich die in Anhang 1 aufgeführten
@@ -231,14 +237,15 @@ Ausschuss
 (1) Ein aus Vertretern der Vertragsparteien bestehender Ausschuss für gegenseitige
 Anerkennung der Konformitätsbewertung, nachstehend «Ausschuss» genannt, wird
 eingesetzt, der mit der Verwaltung dieses Abkommens betraut wird und für dessen
-ordnungsgemässes Funktionieren sorgt. Zu diesem Zweck gibt er Empfehlungen ab
-und fasst in den in diesem Abkommen vorgesehenen Fällen Beschlüsse. Er beschliesst einvernehmlich.
 5
 
 0.946.526.81
 
 Aussenhandel
 
+ordnungsgemässes Funktionieren sorgt. Zu diesem Zweck gibt er Empfehlungen ab
+und fasst in den in diesem Abkommen vorgesehenen Fällen Beschlüsse. Er
+beschliesst einvernehmlich.
 (2) Der Ausschuss gibt sich eine Geschäftsordnung, die unter anderem die Modalitäten für die Einberufung der Sitzungen, die Ernennung des Vorsitzenden und die
 Festlegung seines Mandats enthält.
 (3) Der Ausschuss tritt bei Bedarf, mindestens jedoch einmal jährlich zusammen.
@@ -299,20 +306,19 @@ d)
 
 Der Vorsitzende des Ausschusses notifiziert den Vertragsparteien unverzüglich alle Beschlüsse des Ausschusses. Diese treten zu dem darin festgesetzten Zeitpunkt in Kraft.
 
+Gegenseitige Anerkennung von Konformitätsbewertungen -Abk. mit der EG
+
 e)
 
-Beschliesst der Ausschuss die Aufnahme einer Konformitätsbewertungsstelle in Anhang 1, so anerkennen die Vertragsparteien die von dieser Stelle
-ausgestellten Berichte, Bescheinigungen, Zulassungen und Konformitätskennzeichen ab dem Zeitpunkt des Inkrafttretens dieses Beschlusses. Be-
-
-Gegenseitige Anerkennung von Konformitätsbewertungen -Abk. mit der EG
+Art. 12
 
 0.946.526.81
 
-schliesst der Ausschuss die Streichung einer Konformitätsbewertungsstelle
-aus Anhang 1, so anerkennen sie die von dieser Stelle ausgestellten Berichte,
-Bescheinigungen, Zulassungen und Konformitätskennzeichen bis zum Zeitpunkt des Inkrafttretens dieses Beschlusses.
-Art. 12
-
+Beschliesst der Ausschuss die Aufnahme einer Konformitätsbewertungsstelle in Anhang 1, so anerkennen die Vertragsparteien die von dieser Stelle
+ausgestellten Berichte, Bescheinigungen, Zulassungen und Konformitätskennzeichen ab dem Zeitpunkt des Inkrafttretens dieses Beschlusses.
+Beschliesst der Ausschuss die Streichung einer Konformitätsbewertungsstelle aus Anhang 1, so anerkennen sie die von dieser Stelle ausgestellten
+Berichte, Bescheinigungen, Zulassungen und Konformitätskennzeichen bis
+zum Zeitpunkt des Inkrafttretens dieses Beschlusses.
 Informationsaustausch
 
 (1) Die Vertragsparteien tauschen alle zweckdienlichen Informationen über die
@@ -321,7 +327,8 @@ Umsetzung und Anwendung der in Anhang 1 aufgeführten Rechts- und Verwaltungsvor
 Änderungen der Rechts- und Verwaltungsvorschriften, die für dieses Abkommen
 von Bedeutung sind, und notifiziert der anderen Vertragspartei die neuen Bestimmungen spätestens sechzig Tage vor deren Inkrafttreten.
 (3) Sofern die Rechtsvorschriften einer Vertragspartei vorsehen, dass bestimmte
-Informationen von einer in ihrem Gebiet ansässigen Person für die zuständige Behörde zur Verfügung gehalten werden müssen, kann die zuständige Behörde sich
+Informationen von einer in ihrem Gebiet ansässigen Person für die zuständige
+Behörde zur Verfügung gehalten werden müssen, kann die zuständige Behörde sich
 auch an die zuständige Behörde der anderen Vertragspartei oder direkt an den Hersteller oder gegebenenfalls an seinen im Gebiet der anderen Vertragspartei ansässigen Bevollmächtigten wenden, um diese Informationen zu erhalten.
 (4) Jede Vertragspartei unterrichtet unverzüglich die andere Vertragspartei über die
 in ihrem Gebiet getroffenen Schutzmassnahmen.
@@ -331,7 +338,8 @@ Vertraulichkeit
 
 Die Vertreter, Sachverständigen und sonstigen Bevollmächtigten der Vertragsparteien sind, auch nach Beendigung ihrer Amtstätigkeit, verpflichtet, im Rahmen
 dieses Abkommens erhaltene Informationen, die unter das Berufsgeheimnis fallen,
-nicht preiszugeben. Diese dürfen nicht für andere Zwecke als die in diesem Abkommen vorgesehenen verwendet werden.
+nicht preiszugeben. Diese dürfen nicht für andere Zwecke als die in diesem
+Abkommen vorgesehenen verwendet werden.
 Art. 14
 
 Streitbeilegung
@@ -342,18 +350,18 @@ der Streitigkeiten. Dem Ausschuss werden alle zweckdienlichen Informationen zur
 Verfügung gestellt, die für eine eingehende Prüfung der Angelegenheit im Hinblick
 auf eine annehmbare Lösung erforderlich sind. Zu diesem Zweck prüft der Ausschuss alle Möglichkeiten, die es erlauben, ein ordnungsgemässes Funktionieren
 dieses Abkommens aufrechtzuerhalten.
+
+7
+
+0.946.526.81
 Art. 15
+
+Aussenhandel
 
 Abkommen mit Drittländern
 
 Die Vertragsparteien vereinbaren, dass die Abkommen über gegenseitige Anerkennung, die von einer Vertragspartei mit einem Land geschlossen werden, das nicht
 Vertragspartei dieses Abkommens ist, für die andere Vertragspartei keinerlei Verpflichtung zur Anerkennung der Konformitätserklärungen des Herstellers sowie der
-7
-
-0.946.526.81
-
-Aussenhandel
-
 Berichte, Bescheinigungen und Kennzeichen einer Konformitätsbewertungsstelle
 dieses Drittlandes mit sich bringt, ausgenommen in den Fällen, in denen zwischen
 den Vertragsparteien eine ausdrückliche Vereinbarung hierüber getroffen wurde.
@@ -400,15 +408,15 @@ Inkrafttreten und Geltungsdauer
 
 (1) Dieses Abkommen bedarf der Ratifikation oder Genehmigung durch die Vertragsparteien gemäss ihren eigenen Verfahren. Es tritt am ersten Tag des zweiten
 Monats in Kraft, der auf die letzte Notifikation der Hinterlegung der Ratifikationsoder Genehmigungsurkunden aller nachstehenden sieben Abkommen folgt:
-–
-
 8
-
-Abkommen über die gegenseitige Anerkennung von Konformitätsbewertungen,
 
 Gegenseitige Anerkennung von Konformitätsbewertungen -Abk. mit der EG
 
 0.946.526.81
+
+–
+
+Abkommen über die gegenseitige Anerkennung von Konformitätsbewertungen,
 
 –
 
@@ -550,7 +558,10 @@ Zertifizierung der Chargen
 10
 
 Bereinigt gemäss Art. 1 des Beschlusses Nr. 2/2002 des mit dem Abk. eingesetzten
-Ausschusses vom 8. Jan. 2003 (AS 2004 3795).
+Ausschusses vom 8. Jan. 2003 (AS 2004 3795) sowie Ziff. 1 des Beschlusses Nr. 1/2005
+vom 7. März 2005 über die Aufnahme einer Konformitätsbewertungsstelle in das
+sektorale Kapitel Geräte und Schutzsysteme zur Verwendung in explosionsgefährdeten
+Bereichen (AS 2006 1907).
 
 Gegenseitige Anerkennung von Konformitätsbewertungen -Abk. mit der EG
 
@@ -579,7 +590,7 @@ Einrichtungen und Geräten (AS 1995 2770), zuletzt geändert am
 27. März 2002 (AS 2002 853)
 Verordnung vom 12. Juni 1995 über die Verfahren der
 Konformitätsbewertung von technischen Einrichtungen und
-Geräten (AS 1995 2783).
+Geräten (AS 1995 2783)
 
 Abschnitt II
 Konformitätsbewertungsstellen
@@ -634,7 +645,7 @@ Sosiaali- ja terveysministeriö/Social- och hälsovårdsministeriet
 Unter Aufsicht der schwedischen Regierung:
 Styrelsen för ackreditering och teknisk kontroll (SWEDAC)
 Department of Trade and Industry
-Staatssekretariat für Wirtschaft.
+Staatssekretariat für Wirtschaft
 
 Abschnitt IV
 Besondere Grundsätze für die Benennung
@@ -646,7 +657,8 @@ Anhangs VII der Richtlinie 98/37/EG.
 Abschnitt V
 Zusätzliche Bestimmungen
 1. Gebrauchtmaschinen*
-Die Rechts- und Verwaltungsvorschriften nach Abschnitt I gelten nicht für Gebrauchtmaschinen.
+Die Rechts- und Verwaltungsvorschriften nach Abschnitt I gelten nicht für
+Gebrauchtmaschinen.
 Der Grundsatz des Artikels 1 Absatz 2 dieses Abkommens gilt jedoch für Maschinen, die im Gebiet einer Vertragspartei rechtmässig in Verkehr gebracht und/oder in
 Betrieb genommen wurden und als Gebrauchtmaschinen auf den Markt der anderen
 Vertragspartei ausgeführt werden.
@@ -657,7 +669,7 @@ geltenden Bestimmungen über die Sicherheit am Arbeitsplatz, bleiben unberührt.
 
 12
 
-Schweizerischer Ausdruck: Occasionsmaschinen
+Schweizerischer Ausdruck: Occasionsmaschinen.
 
 Gegenseitige Anerkennung von Konformitätsbewertungen -Abk. mit der EG
 
@@ -686,7 +698,7 @@ Einrichtungen und Geräten (AS 1995 2770), zuletzt geändert am
 27. März 2002 (AS 2002 853)
 Verordnung vom 12. Juni 1995 über die Verfahren der
 Konformitätsbewertung von technischen Einrichtungen und
-Geräten (AS 1995 2783).
+Geräten (AS 1995 2783)
 
 Abschnitt II
 Konformitätsbewertungsstellen
@@ -745,7 +757,7 @@ Instituto Português da Qualidade
 Unter Aufsicht der schwedischen Regierung:
 Styrelsen för ackreditering och teknisk kontroll (SWEDAC)
 Department of Trade and Industry
-Staatssekretariat für Wirtschaft.
+Staatssekretariat für Wirtschaft
 
 Abschnitt IV
 Besondere Grundsätze für die Benennung
@@ -761,10 +773,10 @@ Rechts- und Verwaltungsvorschriften
 1. Teil: Bestimmungen des Artikels 1 Absatz 1
 Europäische Gemeinschaft
 
-Richtlinie des Rates vom 3. Mai 1988 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten
-über die Sicherheit von Spielzeug (88/378/EWG)
-(ABl. L 187 vom 16.7.1988, S. 1) und spätere
-Änderungen
+Richtlinie des Rates vom 3. Mai 1988 zur
+Angleichung der Rechtsvorschriften der Mitgliedstaaten über die Sicherheit von Spielzeug
+(88/378/EWG) (ABl. L 187 vom 16.7.1988, S. 1) und
+spätere Änderungen
 
 Schweiz
 
@@ -772,15 +784,15 @@ Bundesgesetz vom 9. Oktober 1992 über Lebensmittel
 und Gebrauchsgegenstände (SR 817.0) und spätere
 Änderungen
 Verordnung vom 1. März 1995 über Gebrauchsgegenstände (SR 817.04) und spätere Änderungen
+Verordnung vom 26. Juni 1995 über die Sicherheit
+von Spielzeug (SR 817.044.1) und spätere
+Änderungen
 
 14
 
 Gegenseitige Anerkennung von Konformitätsbewertungen -Abk. mit der EG
 
 0.946.526.81
-
-Verordnung vom 26. Juni 1995 über die Sicherheit
-von Spielzeug (SR 817.044.1) und spätere Änderungen
 
 Abschnitt II
 Konformitätsbewertungsstellen
@@ -846,11 +858,12 @@ Medizinprodukte (AS 2001 2790)
 Bundesgesetz vom 24. Juni 1902 betreffend die elektrischen
 Schwach- und Starkstromanlagen (BS 19 252 und BS 4 798),
 zuletzt geändert am 18. Juni 1999 (AS 1999 3071)
-Bundesgesetz vom 9. Juni 1977 über das Messwesen (AS 1977
-2394), zuletzt geändert am 18. Juni 1993 (AS 1993 3149)
+Bundesgesetz vom 9. Juni 1977 über das Messwesen
+(AS 1977 2394), zuletzt geändert am 18. Juni 1993
+(AS 1993 3149)
 Strahlenschutzgesetz vom 22. März 1991 (AS 1994 1933)
-Medizinprodukteverordnung vom 17. Oktober 2001 (AS 2001
-3487).
+Medizinprodukteverordnung vom 17. Oktober 2001
+(AS 2001 3487)
 
 Abschnitt II
 Konformitätsbewertungsstellen
@@ -913,7 +926,7 @@ Sosiaali- ja terveysministeriö/Social- och hälsovårdsministeriet
 Unter Aufsicht der schwedischen Regierung:
 Styrelsen för ackreditering och teknisk kontroll (SWEDAC)
 Department of Health, Medical Devices Agency
-Swissmedic, Schweizerisches Heilmittelinstitut.
+Swissmedic, Schweizerisches Heilmittelinstitut
 
 Abschnitt IV
 Besondere Grundsätze für die Benennung der in Abschnitt II
@@ -999,7 +1012,7 @@ Einrichtungen und Geräten (AS 1995 2770), zuletzt geändert am
 27. März 2002 (AS 2002 853)
 Verordnung vom 12. Juni 1995 über die Verfahren der
 Konformitätsbewertung von technischen Einrichtungen und
-Geräten (AS 1995 2783).
+Geräten (AS 1995 2783)
 
 Abschnitt II
 Konformitätsbewertungsstellen
@@ -1041,7 +1054,7 @@ Aussenhandel
 Økonomi- og Erhvervsministeriet; Danmarks Gasmateriel
 Prøvning
 Bundesministerium für Arbeit und Sozialordung
-Υπουργείο Аνάπτυξης. Γενική. Γραµµατεία Βιοµηχανίας (Ministry
+Υπουργείο Аνάπτυξης. Γενική. Γραμματεία Βιομηχανίας (Ministry
 of Development. General Secretariat of Industry)
 Ministerio de Ciencia y Tecnología
 Ministère de l’Economie, des Finances et de l’Industrie, Direction
@@ -1062,7 +1075,7 @@ Food & Rural Affairs
 Bestimmungen des Artikels 1 Absatz 1
 Bundesamt für Umwelt, Wald und Landschaft
 Bestimmungen des Artikels 1 Absatz 2
-Staatssekretariat für Wirtschaft.
+Staatssekretariat für Wirtschaft
 
 Abschnitt IV
 Besondere Grundsätze für die Benennung
@@ -1117,7 +1130,7 @@ Bundesgesetz vom 20. März 1981 über die Unfallversicherung
 (SR 832.20) und spätere Änderungen
 Verordnung vom 19. März 1938 betreffend Aufstellung und
 Betrieb von Druckbehältern (SR 832.312.12) und spätere
-Änderungen.
+Änderungen
 
 Abschnitt II
 Konformitätsbewertungsstellen
@@ -1172,7 +1185,7 @@ Kauppa- ja teollisuusministeriö/Handels- och industriministeriet
 Unter Aufsicht der schwedischen Regierung:
 Styrelsen för ackreditering och teknisk kontroll (SWEDAC)
 Department of Trade and Industry
-Staatssekretariat für Wirtschaft.
+Staatssekretariat für Wirtschaft
 
 Abschnitt IV
 Besondere Grundsätze für die Benennung der
@@ -1250,7 +1263,7 @@ Liste der im Bundesblatt veröffentlichten technischen Normen mit
 Überschriften und Referenzen, zuletzt geändert am 24. April 2001
 Verordnung vom 31. Oktober 2001 über Fernmeldedienste
 (AS 2001 2759), zuletzt geändert am 19. Dezember 2001
-(AS 2002 271).
+(AS 2002 271)
 
 Abschnitt II
 Konformitätsbewertungsstellen
@@ -1308,7 +1321,7 @@ Liikenne- ja viestintäministeriö/Kommunikationsministeriet
 Unter Aufsicht der schwedischen Regierung:
 Styrelsen för ackreditering och teknisk kontrol (SWEDAC)
 Department of Trade and Industry
-Bundesamt für Kommunikation.
+Bundesamt für Kommunikation
 
 Abschnitt IV
 Besondere Grundsätze für die Benennung der
@@ -1320,7 +1333,8 @@ Anhangs VI der Richtlinie 1999/5/EG.
 Abschnitt V
 Zusätzliche Bestimmungen
 1. TCAM
-Die Schweiz nimmt an den Arbeiten des TCAM und seiner Untergruppen als Beobachter teil.
+Die Schweiz nimmt an den Arbeiten des TCAM und seiner Untergruppen als
+Beobachter teil.
 2. Marktüberwachung
 Jede Vertragspartei notifiziert der anderen Vertragspartei die Behörden in ihrem
 Gebiet, die für die Überwachung der Anwendung ihrer in Abschnitt I aufgeführten
@@ -1458,7 +1472,7 @@ Einrichtungen und Geräten (AS 1995 2770), zuletzt geändert am
 27. März 2002 (AS 2002 853)
 Verordnung vom 12. Juni 1995 über die Verfahren der
 Konformitätsbewertung von technischen Einrichtungen und
-Geräten (AS 1995 2783).
+Geräten (AS 1995 2783)
 
 28
 
@@ -1501,7 +1515,7 @@ Für elektrische Aspekte:
 Für mechanische Aspekte:
 Arbejdsministeriet, Arbejdstilsynet
 Bundesministerium für Arbeit und Sozialordnung
-Υπουργείο Аνάπτυξης. Γενική. Γραµµατεία Βιοµηχανίας (Ministry
+Υπουργείο Аνάπτυξης. Γενική. Γραμματεία Βιομηχανίας (Ministry
 of Development. General Secretariat of Industry)
 Ministerio de Ciencia y Tecnología
 Ministère de l’Economie, des Finances et de l’Industrie, Direction
@@ -1509,7 +1523,7 @@ de l’Action Régionale et de la Petite et Moyenne Industrie
 (DARPMI), Sous-direction de la sécurité industrielle
 Department of Enterprise and Employment
 Ministero dell’Industria, del Commercio e dell’Artigianato
-Ministère de l’Economie - Service de l’Energie de l’Etat
+Ministère de l’Economie – Service de l’Energie de l’Etat
 Ministerie van Sociale Zaken en Werkgelegenheid
 Bundesministerium für Wirtschaft und Arbeit
 Unter Aufsicht der portugiesischen Regierung:
@@ -1518,8 +1532,13 @@ Kauppa- ja teollisuusministeriö/Handels- och industriministeriet
 Unter Aufsicht der schwedischen Regierung:
 Styrelsen för ackreditering och teknisk kontroll (SWEDAC)
 Department of Trade and Industry
-Bundesamt für Energie.
-
+Bundesamt für Energie
+QS SCHAFFHAUSEN AG
+Wiesengasse, 20
+8222 Beringen
+Schweiz
+Telefon: (41) 52 687 20 10
+Fax: (41) 52 682 18 02
 29
 
 0.946.526.81
@@ -1537,7 +1556,8 @@ Abschnitt V
 Zusätzliche Bestimmungen
 1. Informationsaustausch
 Die Konformitätsbewertungsstellen in Abschnitt II übermitteln die Informationen
-nach Artikel 9 Absatz 2 der Richtlinie 76/117/EWG den Mitgliedstaaten, den zuständigen schweizerischen Behörden und/oder den anderen Konformitätsbewertungsstellen.
+nach Artikel 9 Absatz 2 der Richtlinie 76/117/EWG den Mitgliedstaaten, den
+zuständigen schweizerischen Behörden und/oder den anderen Konformitätsbewertungsstellen.
 2. Technische Unterlagen
 Hinsichtlich der von den nationalen Behörden zu Kontrollzwecken benötigten technischen Unterlagen genügt es, wenn die Hersteller, ihre Bevollmächtigten oder die
 für das Inverkehrbringen verantwortlichen Personen diese Unterlagen mindestens
@@ -1583,7 +1603,7 @@ Verordnung vom 9. April 1997 über elektrische Starkstromanlagen
 Verordnung vom 9. April 1997 über elektromagnetische Verträglichkeit (AS 1997 1008), zuletzt geändert am 4. Dezember 2000
 (AS 2000 3014)
 Verordnung vom 14. Juni 2002 über Fernmeldeanlagen (FAV);
-(AS 2002 2086).
+(AS 2002 2086)
 
 Abschnitt II
 Konformitätsbewertungsstellen
@@ -1612,7 +1632,7 @@ Für elektrische Aspekte:
 Bundesministerium für Arbeit und Sozialordung
 Für EMV-Aspekte:
 Bundesministerium für Wirtschaft und Technologie
-Υπουργείο Аνάπτυξης. Γενική. Γραµµατεία Βιοµηχανίας (Ministry
+Υπουργείο Аνάπτυξης. Γενική. Γραμματεία Βιομηχανίας (Ministry
 of Development. General Secretariat of Industry)
 31
 
@@ -1658,7 +1678,7 @@ Unter Aufsicht der schwedischen Regierung:
 Styrelsen för ackreditering och teknisk kontrol (SWEDAC)
 Department of Trade and Industry
 Bundesamt für Energie
-Bundesamt für Kommunikation (EMV-Aspekte der Fernmeldeund Funkanlagen).
+Bundesamt für Kommunikation (EMV-Aspekte der Fernmeldeund Funkanlagen)
 
 Abschnitt IV
 Besondere Grundsätze für die Benennung
@@ -1713,7 +1733,7 @@ zur Verwendung im Freien vorgesehenen Geräten und Maschinen
 
 Schweiz:
 
-Keine Rechtsvorschriften.
+Keine Rechtsvorschriften
 
 Abschnitt II
 Konformitätsbewertungsstellen
@@ -1761,7 +1781,7 @@ Für Richtlinie 2000/14/EG, unter Aufsicht der schwedischen
 Regierung:
 Styrelsen för ackreditering och teknisk kontroll
 Department of Trade and Industry
-Bundesamt für Umwelt, Wald und Landschaft.
+Bundesamt für Umwelt, Wald und Landschaft
 
 Abschnitt IV
 Besondere Grundsätze für die Benennung der
@@ -1858,7 +1878,7 @@ Verordnung des EJPD vom 2. November 1999 über Raummasse
 Verordnung vom 17. Dezember 1984 über die Qualifizierung von
 Messmitteln (SR 941.210) und spätere Änderungen
 Wiegegeräteverordnung vom 15. August 1986 (SR 941.221.1) und
-spätere Änderungen.
+spätere Änderungen
 
 Bestimmungen des Artikels 1 Absatz 2
 Europäische
@@ -1891,8 +1911,8 @@ zylindrische Gewichtsstücke der mittleren Fehlergrenzenklasse von
 Richtlinie des Rates vom 26. Juli 1971 zur Angleichung der
 Rechtsvorschriften der Mitgliedstaaten über Volumengaszähler
 (71/318/EWG), zuletzt geändert durch die Richtlinie 82/623/EWG
-der Kommission vom 1. Juli 1982 (ABl. L 252 vom 27.8.1982, S.
-5)
+der Kommission vom 1. Juli 1982 (ABl. L 252 vom 27.8.1982,
+S. 5)
 Richtlinie des Rates vom 26. Juli 1971, zur Angleichung der
 Rechtsvorschriften der Mitgliedstaaten über Zahler für Flüssigkeiten (ausser Wasser) (71/319/EWG) (ABl. L 202 vom 6.9.1971,
 S. 32)
@@ -1947,7 +1967,7 @@ Gewichtsstücke-Verordnung vom 15. August 1986
 Gasmengenmessgeräte-Verordnung vom 4. August 1986
 (AS 1986 1491)
 Verordnung vom 4. August 1986 über Messapparate für elektrische
-Energie und Leistung (AS 1986 1496).
+Energie und Leistung (AS 1986 1496)
 
 Abschnitt II
 Konformitätsbewertungsstellen
@@ -2008,7 +2028,7 @@ Styrelsen för ackreditering och teknisk kontroll
 Für Richtlinie 75/33/EWG und Richtlinie 79/830/EWG, Boverket
 Für Richtlinie 77/95/EWG, Vägverket
 Department of Trade and Industry
-Bundesamt für Metrologie und Akkreditierung.
+Bundesamt für Metrologie und Akkreditierung
 
 Bestimmungen des Artikels 1 Absatz 2
 Europäische Gemeinschaft:
@@ -2023,6 +2043,7 @@ Italien:
 Luxemburg:
 Niederlande:
 Österreich:
+Portugal:
 
 Ministère des Affaires Economiques/ Ministerie van Economische
 Zaken
@@ -2032,11 +2053,11 @@ Ministerio de Fomento
 
 Minister van Economische Zaken
 Bundesministerium für Wirtschaft und Arbeit
+
 39
 
 0.946.526.81
 
-Portugal:
 Finnland:
 Schweden:
 
@@ -2052,7 +2073,7 @@ Styrelsen för ackreditering och teknisk kontroll
 Für Richtlinie 75/33/EWG und Richtlinie 79/830/EWG, Boverket
 Für Richtlinie 77/95/EWG, Vägverket
 Department of Trade and Industry
-Bundesamt für Metrologie und Akkreditierung.
+Bundesamt für Metrologie und Akkreditierung
 
 Abschnitt IV
 Besondere Grundsätze für die Benennung
@@ -2081,13 +2102,15 @@ Mengenangaben auf industriellen Fertigpackungen (SR 941.281.1) der in den
 Anhängen II der Richtlinie 75/106/EWG und der Richtlinie 76/211/EWG, geändert
 durch die Richtlinie 78/891/EWG, festgelegten Methode der Gemeinschaft als
 gleichwertig an. Die schweizerischen Hersteller, deren Fertigpackungen mit den
+Gemeinschaftsvorschriften übereinstimmen und auf der Grundlage der schweizeri-
+
 40
 
 Gegenseitige Anerkennung von Konformitätsbewertungen -Abk. mit der EG
 
 0.946.526.81
 
-Gemeinschaftsvorschriften übereinstimmen und auf der Grundlage der schweizerischen Methode kontrolliert wurden, bringen das Kennzeichen «e» auf ihren in die
+schen Methode kontrolliert wurden, bringen das Kennzeichen «e» auf ihren in die
 EG ausgeführten Waren an.
 3. Kennzeichnung
 3.1.
@@ -2119,17 +2142,15 @@ im Sinne des Artikels 1 Absatz 2 dieses Abkommens als gleichwertig beurteilt wer
 Kennzeichen des Mitgliedstaats der Europäischen Gemeinschaft gemäss
 Anhang I Nummer 3.1 erster Gedankenstrich und gemäss Anhang II Nummer 3.1.1.1 erster Gedankenstrich der Richtlinie 71/316/EWG des Rates als
 Kennzeichnung anzubringen.
-
 Sofern es sich um Messinstrumente handelt, die den Rechtsvorschriften nach
 Artikel 1 Absatz 1 dieses Abkommens unterliegen, ist das schweizerische
 Kennzeichen nach Ziffer l (Zulassungszeichen) beziehungsweise Ziffer 21
 (Eichstempel) des Anhangs der Verordnung über die Qualifizierung der
 Messinstrumente (SR 941.210) zusammen mit der CE-Kennzeichnung
-beziehungsweise dem nationalen Kennzeichen des Mitgliedstaates der
-Europäischen Gemeinschaft gemäss Anhang I Nummer 3.1 erster
-Gedankenstrich und gemäss Anhang II Nummer 3.1.1.1 erster
-Gedankenstrich der Richtlinie 71/316/EWG des Rates als Kennzeichnung
-anzubringen.
+beziehungsweise dem nationalen Kennzeichen des Mitgliedstaates der Europäischen Gemeinschaft gemäss Anhang I Nummer 3.1 erster Gedankenstrich
+und gemäss Anhang II Nummer 3.1.1.1 erster Gedankenstrich der Richtlinie
+71/316/EWG des Rates als Kennzeichnung anzubringen.
+
 4. Waagen
 Abweichend von Artikel l Absatz 2 dieses Abkommens erkennt die Schweiz die
 Bescheinigungen über die Konformität der Waagen mit der Richtlinie 90/384/EG an.
@@ -2272,7 +2293,7 @@ Rechtsvorschriften der Mitgliedstaaten über die Verankerungen der
 Sicherheitsgurte in Kraftfahrzeugen (76/115/EWG), zuletzt
 geändert durch die Richtlinie 96/38/EG der Kommission vom
 17. Juni 1996 (ABl. L 187 vom 26.7.1996, S. 95) und Berichtigung
-(ABl. L 76 vom 18.3.1997,5. 35).
+(ABl. L 76 vom 18.3.1997,5. 35)
 
 44
 
@@ -2593,7 +2614,7 @@ Naturvardsverk (für Emissionsaspekte: Richtlinien 70/220/EWG,
 72/306/EWG, 88/77/EWG, 77/537/EWG und 2000/2 5/EG)
 Department for Transport, Vehicle Certification Agency
 Bundesamt für Strassen (ASTRA), Worblentalstrasse 68,
-CH-3003 Ittigen/Bern, Schweiz.
+CH-3003 Ittigen/Bern, Schweiz
 
 Abschnitt IV
 Besondere Grundsätze für die Benennung
@@ -2711,15 +2732,16 @@ oder
 –
 
 im Fall einer Mehrstufen-Typgenehmigung die Nichtübereinstimmung eines
-vervollständigten Fahrzeugs ausschliesslich durch die Nichtübereinstimmung eines Systems, eines Bauteils oder einer selbständigen technischen Einheit, das oder die Bestandteil des unvollständigen Fahrzeugs ist,
-oder des unvollständigen Fahrzeugs selbst verursacht wird,
+vervollständigten Fahrzeugs ausschliesslich durch die Nichtübereinstimmung eines Systems, eines Bauteils oder einer selbständigen technischen
+Einheit, das oder die Bestandteil des unvollständigen Fahrzeugs ist, oder des
+unvollständigen Fahrzeugs selbst verursacht wird,
 
 so fordert die für die Erteilung der Genehmigung zuständige Behörde den (die)
 Mitgliedstaaten(en) oder die Schweiz, der bzw. die die Genehmigung für das betreffende System, das Bauteil, die selbständige technische Einheit oder das unvollständige Fahrzeug erteilt hat (haben) auf, die notwendigen Massnahmen zu treffen, um
 sicherzustellen, dass die hergestellten Fahrzeuge wieder mit dem genehmigten Typ
 übereinstimmen. Die notwendigen Massnahmen sind möglichst bald, auf jeden Fall
-aber innerhalb einer Frist von sechs Monaten ab Antragsdatum zu treffen, erforderlichenfalls unter Mitwirkung des Mitgliedstaats/der Schweiz, der bzw. die den Antrag
-gestellt hat.
+aber innerhalb einer Frist von sechs Monaten ab Antragsdatum zu treffen, erforderlichenfalls unter Mitwirkung des Mitgliedstaats/der Schweiz, der bzw. die den
+Antrag gestellt hat.
 Wird eine Nichtübereinstimmung festgestellt, so treffen die Genehmigungsbehörden
 des Mitgliedstaats oder der Schweiz, der bzw. die die Typgenehmigung für das
 System, das Bauteil, die selbständige technische Einheit oder das unvollständige
@@ -2839,21 +2861,10 @@ land- oder forstwirtschaftlichen Zugmaschinen auf Rädern
 Kommission vom 7. Juni 1999 (ABl. L 148 vom 15.6.1999, S. 35)
 Richtlinie des Rates vom 17. Oktober 1978 zur Angleichung der
 Rechtsvorschriften der Mitgliedstaaten über den Anbau der
-Beleuchtungs- und Lichtsignaleinrichtungen für land- oder
-forstwirtschaftliche Zugmaschinen auf Rädern (78/933/EWG),
-zuletzt geändert durch die Richtlinie 99/56/EG der Kommission
-vom
-3.
-Juni 1999
-146 vom
-11.6.1999,
-31)
-Richtlinie
-des(ABl.
-RatesLvom
-17. Mai
-1979 zurS.Angleichung
-der
+Beleuchtungs- und Lichtsignaleinrichtungen für land- oder forstwirtschaftliche Zugmaschinen auf Rädern (78/933/EWG), zuletzt
+geändert durch die Richtlinie 99/56/EG der Kommission vom
+3. Juni 1999 (ABl. L 146 vom 11.6.1999, S. 31)
+Richtlinie des Rates vom 17. Mai 1979 zur Angleichung der
 Rechtsvorschriften der Mitgliedstaaten über die Bauartgenehmigung der Beleuchtungs- und Lichtsignaleinrichtungen
 für land- oder forstwirtschaftliche Zugmaschinen auf Rädern
 (79/532/EWG), zuletzt geändert durch die Richtlinie 97/54/EG des
@@ -2921,7 +2932,7 @@ landwirtschaftliche Traktoren (AS 1995 4171), zuletzt geändert am
 21. August 2002 (AS 2002 3182)
 Verordnung vom 19. Juni 1995 über die Typengenehmigung von
 Strassenfahrzeugen (AS 1995 3997), zuletzt geändert am
-6. September 2000 (AS 2000 2291).
+6. September 2000 (AS 2000 2291)
 
 Abschnitt II
 Konformitätsbewertungsstellen
@@ -2985,7 +2996,7 @@ Naturvardsverk (für Emissionsaspekte: Richtlinien 70/220/EWG,
 72/306/EWG, 88/77/EWG und 77/537/EWG)
 Vehicle Certification Agency
 Bundesamt für Strassen (ASTRA), Worblentalstrasse 68, CH-3003
-Ittigen/Bern, Schweiz.
+Ittigen/Bern, Schweiz
 
 Abschnitt IV
 Besondere Grundsätze für die Benennung
@@ -3138,7 +3149,7 @@ der Mitgliedstaaten über kosmetische Mittel (93/35/EWG)
 
 Schweiz:
 
-Keine einschlägige GLP-Gesetzgebung.
+Keine einschlägige GLP-Gesetzgebung
 
 Bestimmungen des Artikels 1 Absatz 2
 Europäische
@@ -3217,7 +3228,7 @@ Verordnung vom 23. Juni 1999 über die Zulassung von Pflanzenschutzmitteln (AS 1
 Bundesgesetz vom 15. Dezember 2000 über Arzneimittel und
 Medizinprodukte (AS 2001 2790)
 Verordnung vom 17. Oktober 2001 über die Arzneimittel
-(AS 2001 3420).
+(AS 2001 3420)
 
 Abschnitt II
 Konformitätsbewertungsstellen
@@ -3304,7 +3315,7 @@ Gesundheitsprüfung von Arzneimitteln:
 Swissmedic, Schweizerisches Heilmittelinstitut, CH-3003 Bern 9
 Gesundheitsprüfung aller Produkte mit Ausnahme von Arzneimitteln:
 Bundesamt für Gesundheit, Abteilung Chemikalien,
-CH-3003 Bern.
+CH-3003 Bern
 
 Abschnitt IV
 Besondere Grundsätze für die Benennung der
@@ -3362,7 +3373,7 @@ Verordnung vom 17. Oktober 2001 über die Arzneimittel
 (AS 2001 3420)
 Verordnung vom 2. Februar 2000 über die Gute Laborpraxis
 (AS 2000 548), zuletzt geändert am 16. November 2001
-(AS 2001 3165).
+(AS 2001 3165)
 
 67
 
@@ -3486,9 +3497,6 @@ Ferner wird darin erklärt, dass die Aufzeichnungen über die Herstellung und Ve
 wird von der für die Freigabe der Charge zum Verkauf oder zur Auslieferung verantwortlichen Person unterzeichnet, bei der es sich in der Europäischen Gemeinschaft um die in Artikel 48 der Richtlinie 2001/83/EG und in Artikel 52 der Richtlinie 2001/82/EG genannte «sachkundige Person» und in der Schweiz um die in den
 Artikeln 5 und 10 der Verordnung über die Bewilligungen im Arzneimittelbereich
 genannte verantwortliche Person handelt.
-Behördliche Freigabe der Chargen
-Wird ein behördliches Verfahren zur Freigabe der Chargen angewandt, so wird die
-behördliche Freigabe der Charge durch eine (in Abschnitt II aufgeführte) Behörde
 
 70
 
@@ -3496,6 +3504,9 @@ Gegenseitige Anerkennung von Konformitätsbewertungen -Abk. mit der EG
 
 0.946.526.81
 
+Behördliche Freigabe der Chargen
+Wird ein behördliches Verfahren zur Freigabe der Chargen angewandt, so wird die
+behördliche Freigabe der Charge durch eine (in Abschnitt II aufgeführte) Behörde
 der ausführenden Vertragspartei von der anderen Vertragspartei anerkannt. Der
 Hersteller legt das Zertifikat über die behördliche Freigabe der Charge vor.
 Für die Europäische Gemeinschaft ist das behördliche Chargenfreigabeverfahren in
@@ -3527,6 +3538,13 @@ Anwendung beim Menschen bestimmte Arzneimittel
 (91/356/EWG) (ABl. L 193 vom 17.7.1991,5. 30)
 Richtlinie 91/412/EWG der Kommission vom 23. Juli 1991 zur
 Festlegung der Grundsätze und Leitlinien der Guten Herstellungspraxis für Tierarzneimittel (ABl. L 228 vom 17.8.1991, S. 70)
+
+71
+
+0.946.526.81
+
+Aussenhandel
+
 Verordnung (EWG) Nr. 2309/93 des Rates vom 22. Juli 1993 zur
 Festlegung von Gemeinschaftsverfahren für die Genehmigung und
 Überwachung von Human- und Tierarzneimitteln und zur
@@ -3536,12 +3554,6 @@ Nr. 649/98 der Kommission vom 23. März 1998 (ABl. L 88 vom
 24.3.1998, S. 7)
 Leitlinien für die Gute Vertriebspraxis von Humanarzneimitteln
 (94/C 63/03)
-71
-
-0.946.526.81
-
-Aussenhandel
-
 Leitlinien für die Gute Herstellungspraxis, Band IV der Arzneimittelregelungen der Europäischen Gemeinschaft
 Schweiz:
 
@@ -3551,7 +3563,7 @@ Verordnung vom 17. Oktober 2001 über die Bewilligungen im
 Arzneimittelbereich (AS 2001 3399)
 Verordnung des Schweizerischen Heilmittelinstituts vom
 9. November 2001 über die Anforderungen an die Zulassung von
-Arzneimitteln (AS 2001 3437).
+Arzneimitteln (AS 2001 3437)
 
 Abschnitt II
 Konformitätsbewertungsstellen
@@ -3569,12 +3581,6 @@ Paul-Ehrlich-Str. 51–59
 D-63225 Langen
 Tel.: (49-6103) 77 10 10
 Fax: (49-6103) 77 12 34
-Österreich:
-Bundesministerium für soziale Sicherheit und Generationen
-Radetzkystrasse 2
-A-1030 Wien
-Tel.: (43-1) 711 724 642
-Fax: (43-1) 714 92 22
 
 11
 
@@ -3587,6 +3593,12 @@ Gegenseitige Anerkennung von Konformitätsbewertungen -Abk. mit der EG
 
 0.946.526.81
 
+Österreich:
+Bundesministerium für soziale Sicherheit und Generationen
+Radetzkystrasse 2
+A-1030 Wien
+Tel.: (43-1) 711 724 642
+Fax: (43-1) 714 92 22
 Belgien:
 Inspection générale de la Pharmacie/Algemene Farmaceutische Inspectie
 Vesaliusgebouw V309
@@ -3619,6 +3631,10 @@ Agence Française de Sécurité Sanitaire des Produits de Santé
 F-93285 Saint-Denis Cedex
 Tel.: (33-1) 55 87 30 00
 Fax: (33-1) 55 87 37 20
+
+73
+
+0.946.526.81
 Tierarzneimittel:
 Agence Française de Sécurité Sanitaire des
 du Médicament Vétérinaire (AFSSA – ANMV)
@@ -3627,13 +3643,10 @@ F-3 5 302 Fougères
 Tel.: (33-2) 99 94 78
 Fax: (33-2) 99 94 78 99
 
+Aussenhandel
+
 Aliments/Agence
 
-Nationale
-
-73
-
-0.946.526.81
 Griechenland:
 National Organization for Medicines (E.O.F)
 284 Mesogion Avenue
@@ -3664,6 +3677,15 @@ Piazzale G Marconi 25
 1-00144 Roma
 Tel.: (39-06) 59 94 39 46
 Fax: (39-06) 59 94 33 17
+
+74
+
+Nationale
+
+Gegenseitige Anerkennung von Konformitätsbewertungen -Abk. mit der EG
+
+0.946.526.81
+
 Luxemburg:
 Direction de la Santé
 Villa Louvigny
@@ -3671,15 +3693,6 @@ Allée Marconi
 L-2120 Luxembourg
 Tel.: (352) 478 55 90 93
 Fax.: (352) 22 44 58
-
-74
-
-Aussenhandel
-
-Gegenseitige Anerkennung von Konformitätsbewertungen -Abk. mit der EG
-
-0.946.526.81
-
 Niederlande:
 Staatstoezicht op de volksgezondheid – Inspectie voor de Gezondheidszorg
 Postbus 16119
@@ -3711,13 +3724,6 @@ Surrey KT15 3LS
 Vereinigtes Königreich
 Tel.: (44-1932) 33 69 11
 Fax: (44-1932) 33 66 18
-Schweden:
-Läkemedelsverket (Medical Products Agency)
-Husargatan 8
-PO Box 26
-S-751 03 Uppsala
-Tel.: (46-18) 17 46 00
-Fax: (46-18) 54 85 66
 
 75
 
@@ -3725,6 +3731,13 @@ Fax: (46-18) 54 85 66
 
 Aussenhandel
 
+Schweden:
+Läkemedelsverket (Medical Products Agency)
+Husargatan 8
+PO Box 26
+S-751 03 Uppsala
+Tel.: (46-18) 17 46 00
+Fax: (46-18) 54 85 66
 Schweiz
 Schweizerisches Heilmittelinstitut, Swissmedic
 Erlachstrasse 8
@@ -3754,10 +3767,14 @@ wird, wenn eine neue Inspektion durchgeführt wird.
 Ein «vollständiger» Inspektionsbericht umfasst die (vom Hersteller oder Inspektorat
 zusammengestellten) Stammdaten der Anlage («Site Master File») und einen Bericht
 des Inspektorats. Ein «ausführlicher Bericht» beantwortet die von der anderen Vertragspartei gestellten spezifischen Fragen zu einem Unternehmen.
-3. Bezugs-GMP
 
 76
 
+Gegenseitige Anerkennung von Konformitätsbewertungen -Abk. mit der EG
+
+0.946.526.81
+
+3. Bezugs-GMP
 a)
 
 Die Hersteller werden anhand der geltenden GMP der ausführenden Vertragspartei kontrolliert (siehe Abschnitt I).
@@ -3767,13 +3784,9 @@ b)
 Bei Arzneimitteln, die nur unter die Arzneimittelvorschriften der einführenden Vertragspartei, nicht jedoch der ausführenden Vertragspartei fallen, kontrolliert das örtlich zuständige Inspektorat, das sich zur Inspektion der betreffenden Herstellungsvorgänge bereit erklärt, anhand der eigenen GMP oder,
 in Ermangelung spezifischer GMP-Anforderungen, anhand der geltenden
 GMP der einführenden Vertragspartei.
-
-Gegenseitige Anerkennung von Konformitätsbewertungen -Abk. mit der EG
-
-0.946.526.81
-
 Für bestimmte Produkte oder Produktklassen (z. B. Arzneimittel für klinische Versuche, Ausgangsstoffe, und zwar nicht nur pharmazeutische Wirkstoffe) wird die Gleichwertigkeit der GMP-Anforderungen nach einem vom
 Ausschuss festgelegten Verfahren bestimmt.
+
 4. Art der Inspektionen
 a)
 
@@ -3784,35 +3797,33 @@ regelmässige, periodische oder laufende Inspektionen) bezeichnet.
 b)
 
 «Produkt- oder verfahrensorientierte» Inspektionen (in bestimmten Fällen
-handelt es sich hierbei auch um Inspektionen vor dem Inverkehrbringen) befassen sich gezielt mit der Herstellung eines oder einer Reihe von Produkten
-oder mit einem oder einer Reihe von Verfahren und umfassen eine Bewertung der Validierung von und der Konformität mit bestimmten Verfahrensoder Kontrollaspekten, die in der Genehmigung für das Inverkehrbringen
-festgelegt sind. Bei Bedarf wird die betreffende Produktinformation (die die
-Qualität betreffenden Unterlagen eines Antrags/einer Zulassung) dem Inspektorat auf Vertrauensbasis zur Verfügung gestellt.
+handelt es sich hierbei auch um Inspektionen vor dem Inverkehrbringen)
+befassen sich gezielt mit der Herstellung eines oder einer Reihe von Produkten oder mit einem oder einer Reihe von Verfahren und umfassen eine Bewertung der Validierung von und der Konformität mit bestimmten Verfahrens- oder Kontrollaspekten, die in der Genehmigung für das Inverkehrbringen festgelegt sind. Bei Bedarf wird die betreffende Produktinformation (die die Qualität betreffenden Unterlagen eines Antrags/einer
+Zulassung) dem Inspektorat auf Vertrauensbasis zur Verfügung gestellt.
 
 5. Gebühren
 Die Regelung für die Inspektions-/Bearbeitungsgebühren ist vom Standort des
 Herstellers abhängig. Von den im Gebiet der anderen Vertragspartei niedergelassenen Herstellern werden keine Inspektions-/Bearbeitungsgebühren erhoben.
 6. Schutzklausel für Inspektionen
-Jede Vertragspartei behält sich das Recht vor, aus Gründen, die der anderen Vertragspartei darzulegen sind, eigene Inspektionen durchführen zu lassen. Diese Inspektionen sind der anderen Vertragspartei im Voraus zu notifizieren und werden
+Jede Vertragspartei behält sich das Recht vor, aus Gründen, die der anderen Vertragspartei darzulegen sind, eigene Inspektionen durchführen zu lassen. Diese
+Inspektionen sind der anderen Vertragspartei im Voraus zu notifizieren und werden
 gemäss Artikel 8 dieses Abkommens gemeinsam von den zuständigen Behörden der
 beiden Vertragsparteien durchgeführt. Diese Schutzklausel sollte nur in Ausnahmefällen in Anspruch genommen werden.
 7. Informationsaustausch zwischen den Behörden und Angleichung
 der Qualitätsanforderungen
 Im Einklang mit den allgemeinen Bestimmungen des Abkommens tauschen die
 Vertragsparteien alle für die gegenseitige Anerkennung der Informationen erforderlichen Informationen aus.
-Ferner unterrichten die betreffenden Behörden in der Schweiz und in der Europäischen Gemeinschaft einander über alle neuen technischen Anweisungen oder neue
-Inspektionsverfahren. Die Vertragsparteien konsultieren einander vor der Annahme
-solcher Richtlinien oder Inspektionsverfahren und bemühen sich um deren Angleichung.
-8. Ausbildung der Inspektoren
-Gemäss Artikel 9 des Abkommens sind die von den Behörden veranstalteten Ausbildungslehrgänge für Inspektoren auch für die Inspektoren der anderen Vertragspar-
-
 77
 
 0.946.526.81
 
 Aussenhandel
 
-tei zugänglich. Die Vertragsparteien des Abkommens unterrichten einander über die
+Ferner unterrichten die betreffenden Behörden in der Schweiz und in der Europäischen Gemeinschaft einander über alle neuen technischen Anweisungen oder neue
+Inspektionsverfahren. Die Vertragsparteien konsultieren einander vor der Annahme
+solcher Richtlinien oder Inspektionsverfahren und bemühen sich um deren Angleichung.
+8. Ausbildung der Inspektoren
+Gemäss Artikel 9 des Abkommens sind die von den Behörden veranstalteten Ausbildungslehrgänge für Inspektoren auch für die Inspektoren der anderen Vertragspartei zugänglich. Die Vertragsparteien des Abkommens unterrichten einander über die
 Durchführung dieser Lehrgänge.
 9. Gemeinsame Inspektionen
 Gemäss Artikel 12 dieses Abkommens und im gegenseitigen Einvernehmen der
@@ -3835,15 +3846,23 @@ Europäische Gemeinschaft:
 Direktor der Europäischen Agentur für die Beurteilung von Arzneimitteln
 Schweiz:
 Amtliche GMP-Inspektorate nach Abschnitt II
-12. Meinungsverschiedenheiten
-Die Vertragsparteien bemühen sich nach besten Kräften, Meinungsverschiedenheiten, unter anderem hinsichtlich der Erfüllung der Anforderungen durch die Hersteller und der Schlussfolgerungen der Inspektionsberichte, auszuräumen. Ungelöste
-Meinungsverschiedenheiten werden dem mit Artikel 10 dieses Abkommens eingesetzten Ausschuss unterbreitet.
 
 78
 
 Gegenseitige Anerkennung von Konformitätsbewertungen -Abk. mit der EG
 
 0.946.526.81
+
+12. Meinungsverschiedenheiten
+Die Vertragsparteien bemühen sich nach besten Kräften, Meinungsverschiedenheiten, unter anderem hinsichtlich der Erfüllung der Anforderungen durch die Hersteller und der Schlussfolgerungen der Inspektionsberichte, auszuräumen. Ungelöste
+Meinungsverschiedenheiten werden dem mit Artikel 10 dieses Abkommens eingesetzten Ausschuss unterbreitet.
+
+79
+
+0.946.526.81
+
+Aussenhandel
+
 Anhang 2
 
 Allgemeine Grundsätze für die Benennung
@@ -3852,7 +3871,8 @@ A. Allgemeine Bedingungen und Anforderungen
 1. Im Rahmen dieses Abkommens tragen die benennenden Behörden die alleinige
 Verantwortung für die fachliche Kompetenz und Leistungsfähigkeit der von ihnen
 benannten Stellen und benennen nur solche Stellen, die ihrer Zuständigkeit unterstellt sind und Rechtspersönlichkeit besitzen.
-2. Die benennenden Behörden benennen Konformitätsbewertungsstellen, die anhand objektiver Beweise darlegen können, dass sie die Anforderungen und die
+2. Die benennenden Behörden benennen Konformitätsbewertungsstellen, die
+anhand objektiver Beweise darlegen können, dass sie die Anforderungen und die
 Zertifizierungsverfahren, die in den Rechts- und Verwaltungsvorschriften nach
 Anhang 1 für das jeweilige Produkt, die Produktkategorie oder den Sektor, für die
 sie benannt werden, vorgesehen sind, verstehen und die für deren Anwendung
@@ -3860,7 +3880,8 @@ erforderliche Erfahrung und fachliche Kompetenz besitzen.
 3. Der Nachweis der fachlichen Kompetenz umfasst:
 –
 
-die technologische Kenntnis der Produktkategorien, Verfahren oder Dienstleistungen, zu deren Überprüfung die Konformitätsbewertungsstelle sich bereit erklärt hat;
+die technologische Kenntnis der Produktkategorien, Verfahren oder Dienstleistungen, zu deren Überprüfung die Konformitätsbewertungsstelle sich
+bereit erklärt hat;
 
 –
 
@@ -3877,8 +3898,8 @@ die angemessene Verwaltung dieser Aufgabe und
 
 –
 
-etwaige andere Elemente, anhand deren sichergestellt werden kann, dass eine Konformitätsbewertungsaufgabe unter allen Umständen ordnungsgemäss
-erfüllt wird.
+etwaige andere Elemente, anhand deren sichergestellt werden kann, dass
+eine Konformitätsbewertungsaufgabe unter allen Umständen ordnungsgemäss erfüllt wird.
 
 4. Die Kriterien der fachlichen Kompetenz stützen sich so weit wie möglich auf
 international anerkannte Dokumente, insbesondere auf die Normenreihe EN 45000
@@ -3893,11 +3914,11 @@ sowie Sitzungen von Ad-hoc-Arbeitsgruppen. Ferner ermutigen die Vertragsparteien
 die Akkreditierungsstellen zur Teilnahme an Vereinbarungen über gegenseitige
 Anerkennung.
 
-79
+80
+
+Gegenseitige Anerkennung von Konformitätsbewertungen -Abk. mit der EG
 
 0.946.526.81
-
-Aussenhandel
 
 B. System zur Überprüfung der fachlichen Kompetenz
 der Konformitätsbewertungsstellen
@@ -3916,12 +3937,14 @@ ISO/IEC-Leitfäden) beachten und
 
 –
 
-multilaterale Vereinbarungen unterzeichnet haben, in deren Rahmen sie einer so genannten «peer evaluation» (Gutachterprüfung) unterliegen oder
+multilaterale Vereinbarungen unterzeichnet haben, in deren Rahmen sie
+einer so genannten «peer evaluation» (Gutachterprüfung) unterliegen oder
 
 –
 
 unter der Aufsicht einer benennenden Behörde nach festzulegenden Modalitäten an Programmen zum Vergleich und Austausch der fachlichen Erfahrung teilnehmen, damit das Vertrauen in die fachliche Kompetenz der Akkreditierungsstellen und der Konformitätsbewertungsstellen aufrechterhalten
-bleibt. Diese Programme können gemeinsame Evaluierungen, spezielle Kooperationsprogramme oder Konformitätsbewertungen umfassen.
+bleibt. Diese Programme können gemeinsame Evaluierungen, spezielle
+Kooperationsprogramme oder Konformitätsbewertungen umfassen.
 
 Sofern die für die Konformitätsbewertungsstellen geltenden Kriterien die Bewertung
 der Konformität des Produkts, des Verfahrens oder der Dienstleistung unmittelbar
@@ -3939,18 +3962,19 @@ seiner Verwendung usw.) zulassen, die Übereinstimmung des Produkts mit diesen
 wesentlichen Anforderungen zu bewerten. Die Benennung erstreckt sich lediglich
 auf diese Aufgaben der Konformitätsbewertungsstelle.
 
-80
-
-Gegenseitige Anerkennung von Konformitätsbewertungen -Abk. mit der EG
+81
 
 0.946.526.81
+
+Aussenhandel
 
 b) Sonstige Mittel
 In Ermangelung eines Akkreditierungssytems oder aus anderen Gründen verlangen
 die verantwortlichen Behörden von den Konformitätsbewertungsstellen die Erbringung des Nachweises ihrer fachlichen Kompetenz durch andere Mittel wie z. B.
 –
 
-die Teilnahme an regionalen oder internationalen Vereinbarungen über gegenseitige Anerkennung oder an Zertifizierungssystemen;
+die Teilnahme an regionalen oder internationalen Vereinbarungen über
+gegenseitige Anerkennung oder an Zertifizierungssystemen;
 
 –
 
@@ -3974,6 +3998,9 @@ den Konformitätsbewertungsstellen selbst.
 D. Förmliche Benennung
 8. Die Vertragsparteien unterbreiten dem Ausschuss ihre Vorschläge für die Aufnahme von Konformitätsbewertungsstellen in die Anhänge; dabei sind für jede
 Stelle folgende Informationen anzugeben:
+
+82
+
 a)
 
 Name;
@@ -3998,11 +4025,9 @@ f)
 
 verwendete Mittel zur Feststellung der fachlichen Kompetenz der Stelle.
 
-81
+Gegenseitige Anerkennung von Konformitätsbewertungen -Abk. mit der EG
 
 0.946.526.81
-
-Aussenhandel
 
 Schlussakte
 
@@ -4034,11 +4059,11 @@ Joseph Deiss
 Joschka Fischer
 Hans van den Broek
 
-82
-
-Gegenseitige Anerkennung von Konformitätsbewertungen -Abk. mit der EG
+83
 
 0.946.526.81
+
+Aussenhandel
 
 Gemeinsame Erklärung zur Revision des Artikels 4
 Die Vertragsparteien verpflichten sich zu einer Revision des Artikels 4 des Abkommens über die gegenseitige Anerkennung von Konformitätsbewertungen, insbesondere um Ursprungserzeugnisse anderer Länder einzubeziehen, sobald sie Abkommen über die gegenseitige Anerkennung von Konformitätsbewertungen mit diesen
@@ -4072,13 +4097,13 @@ von Abkommen in Bereichen von gemeinsamem Interesse wie der Aktualisierung
 des Protokolls 212 des Freihandelsabkommens von 1972 und der Beteiligung der
 12
 
+84
+
 SR 0.632.401.2
 
-83
+Gegenseitige Anerkennung von Konformitätsbewertungen -Abk. mit der EG
 
 0.946.526.81
-
-Aussenhandel
 
 Schweiz an bestimmten Gemeinschaftsprogrammen in den Bereichen Bildung,
 Jugend, Medien, Statistik und Umwelt. Diese Verhandlungen sollten bald nach
@@ -4092,11 +4117,18 @@ Verwaltungskommission für die soziale Sicherheit der Wanderarbeitnehmer
 Koordinierungsgruppe für die Anerkennung der Hochschuldiplome
 Beratende Ausschüsse über Flugstrecken und die Anwendung der Wettbewerbsregeln im Luftverkehr.
 Diese Ausschüsse treten ohne die Vertreter der Schweiz zu Abstimmungen zusammen.
-Was die übrigen Ausschüsse betrifft, die Bereiche behandeln, die unter diese Abkommen fallen und in denen die Schweiz den gemeinschaftlichen Besitzstand übernommen hat oder gleichwertige Rechtsvorschriften anwendet, so wird die Kommission die schweizerischen Sachverständigen gemäss der Regelung des
-Artikels 100 EWR-Abkommen13 konsultieren.
+Was die übrigen Ausschüsse betrifft, die Bereiche behandeln, die unter diese
+Abkommen fallen und in denen die Schweiz den gemeinschaftlichen Besitzstand
+übernommen hat oder gleichwertige Rechtsvorschriften anwendet, so wird die Kommission die schweizerischen Sachverständigen gemäss der Regelung des Artikels 100 EWR-Abkommen13 konsultieren.
 
 13
 
-84
-
 BBl 1992 IV 668
+
+85
+
+0.946.526.81
+
+86
+
+Aussenhandel
