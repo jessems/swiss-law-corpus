@@ -4,8 +4,8 @@ sr: "784.101.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/311"
 title: "Ordonnance de l'Office fédéral de la communication du 14 juin 2002 sur les installations de télécommunication"
 lang: "fr"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20040101-fr-pdf-a.pdf"
+version: "2005-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20050201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20050201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur les installations de télécommunication
 
 784.101.21
 
-du 14 juin 2002 (Etat le 30 décembre 2003)
+du 14 juin 2002 (Etat le 1er février 2005)
 
 L’Office fédéral de la communication,
 vu l’art. 31, al. 2 et 5, de la loi du 30 avril 1997 sur les télécommunications (LTC)1,
@@ -345,13 +345,14 @@ intérieure/ art. 6, al. 3, let. e,
 OIT
 
 PTA 02
-Ed. 2
+Ed. 3
 
 PTA 03
 Ed. 2
 PTA 04
 
 8
+
 9
 
 6
@@ -367,7 +368,8 @@ d’identification automatique
 (AIS)/art. 6, al. 3, let. e, OIT
 
 Nouvelle teneur selon le ch. II al. 1 de l’O de l’OFCOM du 15 déc. 2003
-(RO 2003 5193).
+(RO 2003 5193). Mise à jour selon le ch. I de l'O de l'OFCOM du 20 janv. 2005
+(RO 2005 681).
 JO no L46 du 17.2.1997. Le texte de cette directive peut être obtenu auprès de l’Office
 fédéral de la communication, 44, rue de l’Avenir, case postale, 2501 Bienne.
 
@@ -415,7 +417,6 @@ RIR1011
 RIR1012
 RIR1013
 RIR1020
-RIR1021
 
 Guide des prescriptions techniques d’interface
 Communication aéronautique
@@ -425,26 +426,20 @@ Emetteurs de radiodiffusion terrestre
 Installations auxiliaires à la radiodiffusion (ENG/OB et SAP/SAB)
 Faisceaux hertziens point à multipoint
 Faisceaux hertziens point à point
-2
 Téléphonie digitale cellulaire
 Téléphones sans fil
 Equipements radio pour services d’urgence
 Installations de recherche de personnes (pager)
 Installations de radiocommunication PMR / PAMR
-2
 Terminaux pour le système global de détresse et de sûreté maritime
-2
 Communication maritime
-2
 Navigation maritime
 Radars météorologiques
 Stations terriennes fixes de communication par satellite
 Stations terriennes mobiles de communication par satellite
-2
 Systèmes d’alarme (SRD)
 Applications ferroviaires (SRD)
 Détection de victimes d’avalanche (SRD)
-2
 Détection de mouvement (SRD)
 Applications inductives (SRD)
 Implants médicaux (SRD)
@@ -453,33 +448,61 @@ Applications à courte portée non spécifiques
 Microphones sans fil (SRD)
 Réseaux locaux sans fil (SRD)
 Identification par fréquence radio (SRD)
-2
 Télématique des transports et du trafic routiers (SRD)
 Applications audio sans fil (SRD)
 Transmission vidéo sans fil (SRD)
-Télécommande, transmission de données et télémétrie à puissance élevée
 
 10
 
 Edition
 
+2
+2
+2
+3
+2
+
+3
+2
+3
+
+2
+3
+2
+2
+2
+2
+2
+2
+2
+2
+3
+2
+
 Nouvelle teneur selon le ch. II al. 1 de l’O de l’OFCOM du 19 mai 2003 (RO 2003 1490).
-Mise à jour selon le ch. II al. 2 de l’O de l’OFCOM du 15 déc. 2003 (RO 2003 5193).
+Mise à jour selon le ch. II al. 2 de l’O de l’OFCOM du 15 déc. 2003 (RO 2003 5193) et le
+ch. I de l'O de l'OFCOM du 20 janv. 2005 (RO 2005 681).
 
 7
 
 784.101.21
 
+Télécommunications
+
 Nº
 
 Titre du document
 
-RIR1022 Applications de biotélémétrie (SRD)
-RIR1101 Equipements radio amateurs
-RIR1102 Equipements radio CB
+RIR1021
+RIR1022
+RIR1101
+RIR1102
+
+Télécommande, transmission de données et télémétrie à puissance élevée
+Applications de biotélémétrie (SRD)
+Equipements radio amateurs
+Equipements radio CB
 
 8
-
-Télécommunications
 
 Edition

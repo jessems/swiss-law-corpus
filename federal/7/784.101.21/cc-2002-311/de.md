@@ -4,8 +4,8 @@ sr: "784.101.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/311"
 title: "Verordnung des Bundesamtes für Kommunikation vom 14. Juni 2002 über Fernmeldeanlagen"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20040101-de-pdf-a.pdf"
+version: "2005-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20050201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20050201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ des Bundesamtes für Kommunikation
 
 784.101.21
 
-vom 14. Juni 2002 (Stand am 30. Dezember 2003)
+vom 14. Juni 2002 (Stand am 1. Februar 2005)
 
 Das Bundesamt für Kommunikation,
 gestützt auf Artikel 31 Absätze 2 und 5 des Fernmeldegesetzes vom
@@ -282,12 +282,7 @@ Fernmeldeanlagen, sofern keine gegenteilige Regelung vorliegt, innerhalb eines
 Jahres seit dem Inkrafttreten der Entscheidung noch angeboten und in Verkehr
 gebracht werden, auch wenn sie die neuen grundlegenden Anforderungen nicht
 erfüllen.
-Art. 9
 
-Aufhebung bisherigen Rechts
-
-Die Verordnung des Bundesamtes für Kommunikation vom 9. Dezember 19977 über
-Fernmeldeanlagen wird aufgehoben.
 5
 6
 
@@ -298,9 +293,15 @@ Eingefügt durch Ziff. I der V des BAKOM vom 15. Dez. 2003 (AS 2003 5193).
 
 Fernmeldeanlagen - V des BAKOM
 
-Art. 10
+Art. 9
 
 784.101.21
+
+Aufhebung bisherigen Rechts
+
+Die Verordnung des Bundesamtes für Kommunikation vom 9. Dezember 19977 über
+Fernmeldeanlagen wird aufgehoben.
+Art. 10
 
 Inkrafttreten
 
@@ -356,7 +357,7 @@ Funkanlagen für die Binnenschifffahrt/Art. 6 Abs. 3
 Bst. e FAV
 
 PTA 02
-Ed. 2
+Ed. 3
 
 PTA 03
 Ed. 2
@@ -376,7 +377,8 @@ Funkanlagen des automatischen Schiffsidentifizierungssystems (AIS)/Art. 6 Abs. 3
 Bst. e FAV
 
 Fassung gemäss Ziff. II Abs. 1 der V des BAKOM vom 15. Dez. 2003 (AS 2003 5193).
-Abl. Nr. L 46 vom 17. Febr. 1997. Der Text der Richtlinie kann beim Bundesamt für
+Bereinigt durch Ziff. I der V des BAKOM vom 20. Jan. 2005 (AS 2005 681).
+Abl. Nr. L 46 vom 17. 2.1997. Der Text der Richtlinie kann beim Bundesamt für
 Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel, bezogen werden.
 
 Fernmeldeanlagen - V des BAKOM
@@ -422,7 +424,6 @@ RIR1010
 RIR1011
 RIR1012
 RIR1013
-RIR1020
 
 Leitfaden zu den technischen Schnittstellenanforderungen
 Bodenfunkstellen des Flugfunkdienstes
@@ -432,11 +433,11 @@ Terrestrische Rundfunksender
 Zusatzanlagen für Rundfunksender (ENG/OB und SAP/SAB)
 Punkt-zu-Multipunkt-Richtfunkanlagen
 Punkt-zu-Punkt-Richtfunkanlagen
-Digitale zellulare Telefonie
+Digitale zellulare Telephonie
 Drahtlose Telefone
 Funkanlagen für Notfalldienste
 Personensuchanlagen (Pager)
-Betriebsfunkanlagen PMR / PAMR
+Betriebsfunkanlagen PMR/PAMR
 Endgeräte für das weltweite Seenot- und Sicherheitsfunksystem
 Maritime Kommunikation
 Maritime Navigation
@@ -456,26 +457,37 @@ Drahtlose lokale Netze (SRD)
 Hochfrequenz-Identifikationsanlagen (SRD)
 Strassentransport-und Verkehrstelematik (SRD)
 Drahtlose Audioanlagen (SRD)
-Drahtlose Videoübertragung (SRD)
 
 10
 
 Ausgabe
 
 2
-
 2
 2
-2
-
+3
 2
 
+3
 2
+3
 
+2
+3
+2
+2
+2
+2
+2
+2
+2
+2
+3
 2
 
 Fassung gemäss Ziff. II der V des BAKOM vom 19. Mai 2003 (AS 2003 1490). Bereinigt
-durch Ziff. II Abs. 2 der V des BAKOM vom 15. Dez. 2003 (AS 2003 5193).
+durch Ziff. II Abs. 2 der V des BAKOM vom 15. Dez. 2003 (AS 2003 5193) und Ziff. I
+der V des BAKOM vom 20. Jan. 2005 (AS 2005 681).
 
 7
 
@@ -485,6 +497,7 @@ Nr
 
 Titel der technischen Anforderung
 
+RIR1020 Drahtlose Videoübertragung (SRD)
 RIR1021 Fernsteuerung, Fernmessung und Datenübertragung mit höheren
 Leistungen
 RIR1022 Biotelemetrie-Anwendungen (SRD)
