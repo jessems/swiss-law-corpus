@@ -4,8 +4,8 @@ sr: "414.132.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/316"
 title: "Ordonnance générale du 10 août 1999 sur le contrôle des études à l'Ecole polytechnique fédérale de Lausanne (Ordonnance sur le contrôle des études à l'EPFL)"
 lang: "fr"
-version: "2001-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/316/20011001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-316-20011001-fr-pdf-a.pdf"
+version: "2001-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/316/20011101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-316-20011101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance générale
 sur le contrôle des études à l’Ecole polytechnique fédérale
 de Lausanne
 (Ordonnance sur le contrôle des études à l’EPFL)
-du 10 août 1999 (Etat le 9 octobre 2001)
+du 10 août 1999 (Etat le 12 mars 2002)
 
 La Direction de l’Ecole polytechnique fédérale de Lausanne,
 vu l’art. 28, al. 4, let. a, de la loi du 4 octobre 1991 sur les EPF1;
@@ -174,38 +174,47 @@ sessions, les modalités d’inscription et établit les horaires qu’il porte 
 3 Il communique la période d’inscription aux examens ainsi que la date limite pour
 le retrait des candidatures.
 
-Art. 8
+Art. 83
 
 Interruption des examens et absence
 
-1 Lorsque la session a débuté, l’étudiant ne peut l’interrompre que pour un motif im-
+1 L’inscription aux diverses épreuves d’une session devient définitive dix jours avant
 
-portant et dûment justifié, notamment une maladie ou un accident attestés par un
-certificat médical. Il doit aviser immédiatement le directeur des affaires académiques
-et lui présenter les pièces justificatives nécessaires, au plus tard dans les trois jours
-qui suivent la survenance du motif d’interruption.
-2 Le directeur des affaires académiques décide de la validité du motif invoqué.
-3 Les notes des branches examinées restent acquises si le directeur des affaires académiques considère l’interruption justifiée.
-4 Le fait de ne pas terminer un examen équivaut à un échec.
-5 L’étudiant qui, sans motif important et dûment justifié, ne se présente pas à une
-
+le début de ladite session et l’étudiant ne peut plus la modifier. Seuls les
+résultats obtenus aux épreuves auxquelles l’étudiant était inscrit définitivement sont
+pris en considération.
+2 Lorsque la session a débuté, l’étudiant ne peut l’interrompre que pour un motif
+important et dûment justifié, notamment une maladie ou un accident attestés par un
+certificat médical. Il doit aviser immédiatement le doyen des affaires académiques et
+lui présenter les pièces justificatives nécessaires, au plus tard dans les trois jours qui
+suivent la survenance du motif d’interruption.
+3 Le doyen des affaires académiques décide de la validité du motif invoqué.
+4 Les notes des branches examinées restent acquises si le doyen des affaires académiques considère l’interruption justifiée.
+5 Le fait de ne pas terminer un examen équivaut à un échec.
+6 L’étudiant qui, sans motif important et dûment justifié, ne se présente pas à une
 épreuve à laquelle il était inscrit reçoit la note zéro.
-6 L’invocation de motifs personnels ou la présentation d’un certificat médical après
 
+3
+
+Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 8 oct. 2001
+(RO 2002 310).
+
+3
+
+414.132.2
+
+Haute école
+
+7 L’invocation de motifs personnels ou la présentation d’un certificat médical après
 la session ne justifient pas l’annulation d’une note.
+
 Art. 9
 
 Langue des examens
 
 Les examens se déroulent en français. Des dérogations peuvent être accordées par le
 directeur des affaires académiques.
-3
-
-414.132.2
-
 Art. 10
-
-Haute école
 
 Enseignants
 
@@ -263,8 +272,15 @@ Consultation des travaux
 1 L’étudiant peut consulter ses travaux auprès de l’enseignant dans les six mois qui
 
 suivent l’examen.
+
+4
+
+Contrôle des études à l'EPFL
+
+414.132.2
+
 2 La consultation des travaux est réglée à l’art. 26 de la loi fédérale du 20 décembre
-1968 sur la procédure administrative3.
+1968 sur la procédure administrative4.
 
 Art. 13
 
@@ -274,16 +290,6 @@ Commissions d’examen
 
 mestre. L’évaluation des travaux se fait alors sur la base d’une présentation orale par
 l’étudiant.
-3
-
-4
-
-RS 172.021
-
-Contrôle des études à l'EPFL
-
-414.132.2
-
 2 Outre l’enseignant et l’expert, les commissions d’examen peuvent comprendre les
 assistants et les chargés de cours qui ont participé à l’enseignement, ainsi que
 d’autres professeurs.
@@ -317,7 +323,7 @@ Fraude
 non méritée.
 2 La fraude, la participation à la fraude ou la tentative de fraude sont sanctionnées
 par l’ordonnance du 17 septembre 1986 sur la discipline à l’Ecole polytechnique
-fédérale de Lausanne4.
+fédérale de Lausanne5.
 
 Art. 17
 
@@ -328,7 +334,19 @@ Communication des résultats
 ou d’échec aux examens ou au travail pratique de diplôme.
 2 La décision fait mention des notes obtenues et des crédits acquis au 2e cycle.
 
+4
+5
+
+RS 172.021
+RS 414.138.2
+
+5
+
+414.132.2
+
 Art. 18
+
+Haute école
 
 Demande de nouvelle appréciation et recours administratif
 
@@ -339,16 +357,6 @@ jours qui suivent sa notification.
 2 Elle peut également faire l’objet d’un recours administratif auprès du Conseil des
 Ecoles polytechniques fédérales dans les 30 jours qui suivent sa notification.
 3 Les délais prévus aux al. 1 et 2 courent simultanément.
-
-4
-
-RS 414.138.2
-
-5
-
-414.132.2
-
-Haute école
 
 Chapitre 2
 
@@ -400,6 +408,13 @@ Art. 22
 Moyennes
 
 Les moyennes définies dans les règlements d’application sont calculées en pondérant chaque note par son coefficient.
+
+6
+
+414.132.2
+
+Contrôle des études à l'EPFL
+
 Art. 23
 
 Conditions de réussite
@@ -418,14 +433,9 @@ Répétition
 1 Si un étudiant a échoué à l’un des examens propédeutiques, il peut le présenter une
 
 seconde et dernière fois, dans le délai d’une année.
+2 Si l’étudiant est en mesure de justifier un motif d’empêchement important, le di-
 
-6
-
-414.132.2
-
-Contrôle des études à l'EPFL
-
-2 Si l’étudiant est en mesure de justifier un motif d’empêchement important, le directeur des affaires académiques peut prolonger ce délai à titre exceptionnel.
+recteur des affaires académiques peut prolonger ce délai à titre exceptionnel.
 3 Les règlements d’application du contrôle des études peuvent prévoir qu’une
 moyenne suffisante dans le groupe des branches d’examen ou dans celui des branches de semestre reste acquise en cas de répétition.
 4 Lorsque, dans les branches de semestre, une note ou une moyenne égale ou supérieure à 4 est une condition de réussite et que celle-ci n’est pas remplie, l’étudiant
@@ -453,32 +463,26 @@ d’une année. Les crédits sont attribués lorsque la note obtenue dans la bra
 égale ou supérieure à 4.
 4 Lorsque les conditions de réussite ne sont pas remplies, les branches pour lesquelles les notes sont inférieures à 4 peuvent être représentées conformément à l’art. 33.
 
+7
+
+414.132.2
+
 Art. 26
+
+Haute école
 
 Blocs
 
 1 Un bloc regroupe plusieurs branches. Pour chaque bloc, la totalité des crédits est
 
 accordée si la moyenne de ce bloc, calculée en pondérant chaque note par le nombre
-de crédits correspondants, est égale ou supérieure à 4.5
+de crédits correspondants, est égale ou supérieure à 4.6
 2 Si, pour un bloc, les conditions d’attribution de la totalité des crédits correspondants ne sont pas réalisées, les branches dont la note est inférieure à 4 peuvent être
 représentées conformément à l’art. 33. Les crédits correspondant aux branches dont
 la note est égale ou supérieure à 4 restent acquis.
 3 Une branche ne peut faire partie que d’un seul bloc.
 4 Le nombre de blocs est limité à six sur l’ensemble du 2e cycle.
-
-5
-
-Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 22 mai 2000, en
-vigueur depuis le 1er oct. 2000 (RO 2000 2857).
-
-7
-
-414.132.2
-
-Haute école
-
-5 La moyenne est exigée pour chaque bloc. Aucune compensation entre les moyennes obtenues pour chaque bloc n'est admise.6
+5 La moyenne est exigée pour chaque bloc. Aucune compensation entre les moyennes obtenues pour chaque bloc n’est admise.7
 
 Art. 27
 
@@ -514,7 +518,21 @@ Règlements d’application du contrôle des études
 Les règlements d’application publiés par la direction de l’EPFL définissent:
 a.
 
+6
+7
+
+8
+
 les branches d’examen, les branches de semestre et les branches de diplôme;
+
+Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 22 mai 2000, en
+vigueur depuis le 1er oct. 2000 (RO 2000 2857).
+Introduit par le ch. I de l’O de la Direction de l’EPFL du 21 mai 2001, en vigueur depuis
+le 1er oct. 2001 (RO 2001 2408).
+
+Contrôle des études à l'EPFL
+
+414.132.2
 
 b.
 
@@ -547,18 +565,7 @@ Livrets des cours
 Les livrets des cours publiés par les départements indiquent:
 a.
 
-6
-
-8
-
 le contenu de chaque matière;
-
-Introduit par le ch. I de l’O de la Direction de l’EPFL du 21 mai 2001, en vigueur depuis
-le 1er oct. 2001 (RO 2001 2408).
-
-Contrôle des études à l'EPFL
-
-414.132.2
 
 b.
 
@@ -607,11 +614,15 @@ Rattrapage
 
 de rattrapage, organisée par le président de la commission d’enseignement de la section concernée:
 
-7
+9
+
+414.132.2
+
+Haute école
 
 a.
 
-...7
+...8
 
 b.
 
@@ -633,14 +644,6 @@ d’application pour pouvoir présenter les branches de diplôme;
 f.
 
 s’il a échoué dans les branches de diplôme.
-
-Abrogée par le ch. I de l’O de la Direction de l’EPFL du 22 mai 2000 (RO 2000 2857).
-
-9
-
-414.132.2
-
-Haute école
 
 2 Une branche peut être examinée une seule fois en session de rattrapage.
 3 Le président de la commission d’enseignement propose les branches pouvant faire
@@ -685,6 +688,15 @@ Répétition
 
 1 En cas d’échec, un nouveau travail pratique de diplôme peut être présenté.
 2 Un second échec est éliminatoire.
+8
+
+10
+
+Abrogée par le ch. I de l’O de la Direction de l’EPFL du 22 mai 2000 (RO 2000 2857).
+
+414.132.2
+
+Contrôle des études à l'EPFL
 
 Art. 39
 
@@ -699,13 +711,6 @@ Diplôme et titre
 
 travail lui-même reçoit, en plus de la décision mentionnée à l’art. 17, un diplôme
 muni du sceau de l’EPFL.
-
-10
-
-414.132.2
-
-Contrôle des études à l'EPFL
-
 2 Le diplôme mentionne le nom du diplômé, le titre décerné ainsi qu’une éventuelle
 orientation particulière; il est signé par le président de l’EPFL, par le vice-président
 et directeur de la formation de l’EPFL, ainsi que par le chef du département ou le
@@ -734,6 +739,9 @@ ingénieur électricien (ing. él. dipl. EPF)
 
 en Systèmes de communication ingénieur en systèmes de communication
 (ing. sys. com. dipl. EPF)
+
+9
+
 en Physique
 
 ingénieur physicien (ing. phys. dipl. EPF)
@@ -741,7 +749,7 @@ ingénieur physicien (ing. phys. dipl. EPF)
 en Chimie
 
 ingénieur chimiste (ing. chim. dipl. EPF)
-chimiste (chim. dipl. EPF)8
+chimiste (chim. dipl. EPF)9
 
 en Mathématiques
 
@@ -760,6 +768,15 @@ en Architecture
 
 architecte (arch. dipl. EPF)
 
+Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 21 mai 2001, en
+vigueur depuis le 1er oct. 2001 (RO 2001 2408).
+
+11
+
+414.132.2
+
+Haute école
+
 Chapitre 5
 
 Dispositions finales
@@ -768,7 +785,7 @@ Art. 41
 
 Abrogation du droit en vigueur
 
-L’ordonnance générale du 16 juin 1997 sur le contrôle des études à l’Ecole polytechnique fédérale de Lausanne9 est abrogée.
+L’ordonnance générale du 16 juin 1997 sur le contrôle des études à l’Ecole polytechnique fédérale de Lausanne10 est abrogée.
 Art. 42
 
 Dispositions transitoires
@@ -776,24 +793,14 @@ Dispositions transitoires
 Les étudiants qui se présentent à la session extraordinaire des examens propédeutiques au printemps 1999 et les étudiants qui accomplissent leur travail pratique de
 diplôme lors de l’année académique 1998-1999 sont notés selon le barème de 10, la
 moyenne étant de 6.
-
-8
-9
-
-Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 21 mai 2001, en vigueur
-depuis le 1er oct. 2001 (RO 2001 2408).
-Non publiée au RO.
-
-11
-
-414.132.2
-
 Art. 43
-
-Haute école
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 15 août 1999.
 
+10
+
 12
+
+Non publiée au RO.
