@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "101"
 title: "Constitution de la République et Canton du Jura"
 lang: "fr"
-version: "2004-09-26"
-source: "https://www.lexfind.ch/tolv/45286/fr"
+version: "2005-01-01"
+source: "https://www.lexfind.ch/tolv/45288/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8442"
 format: "pdf"
 ---
@@ -66,6 +66,7 @@ Elle s'efforce d'assurer une coopération étroite avec ses voisins.
 
 Elle est ouverte au monde et coopère avec les peuples soucieux de
 solidarité.
+
 Armoiries
 
 Art. 5 Les armoiries de la République et Canton du Jura sont les suivantes :
@@ -125,12 +126,10 @@ Toute partie doit être entendue avant qu'il soit statué sur sa cause.
 
 Chacun a le droit de consulter le dossier de sa cause, sauf dans les cas
 prévus par la loi.
-
 4
 
 Les parties dépourvues des ressources nécessaires ont droit à l'assistance
 judiciaire gratuite selon la loi.
-
 Protection
 juridique en
 matière pénale
@@ -140,7 +139,6 @@ Art. 10 1 Toute personne arrêtée doit être déférée au juge dans les vingtq
 
 Elle peut, dès lors, être assistée d'un avocat, hormis les cas exceptionnels
 prévus par la loi.
-
 3
 
 Toute personne arrêtée à tort obtient réparation du préjudice subi.
@@ -149,7 +147,6 @@ Toute personne arrêtée à tort obtient réparation du préjudice subi.
 
 Les arrestations, perquisitions et saisies ne peuvent être opérées que dans
 les cas et les formes prévus par la loi.
-
 Censure
 
 Art. 11 La censure est interdite.
@@ -227,6 +224,7 @@ sociale.
 
 Ils protègent en particulier les personnes qui ont besoin d'aide en raison de
 leur âge, de leur santé et de leur situation économique ou sociale.
+
 3
 
 Droit au travail
@@ -241,6 +239,10 @@ emploi.
 4
 
 101
+
+Protection des
+travailleurs
+
 3
 
 Chaque travailleur a droit au salaire qui lui assure un niveau de vie décent.
@@ -253,21 +255,7 @@ L'Etat encourage le reclassement professionnel.
 
 Il favorise l'intégration économique et sociale des handicapés.
 
-Protection des
-travailleurs
-
 Art. 20 Pour assurer la protection des travailleurs, l'Etat :
-
-Paix sociale
-
-Art. 21 L'Etat instaure un organe cantonal de conciliation et d'arbitrage
-chargé d'intervenir dans les conflits sociaux.
-
-Droit au
-logement
-
-Art. 22 1 Le droit au logement est reconnu.
-
 a) organise l'assurance chômage obligatoire;
 b) institue la médecine du travail;
 c) légifère sur les conditions de travail;
@@ -278,6 +266,15 @@ f) veille à l'application du principe "à travail égal, salaire égal";
 g) reconnaît le droit de grève; la loi détermine les services publics où il peut
 être réglementé.
 
+Paix sociale
+
+Art. 21 L'Etat instaure un organe cantonal de conciliation et d'arbitrage
+chargé d'intervenir dans les conflits sociaux.
+
+Droit au
+logement
+
+Art. 22 1 Le droit au logement est reconnu.
 2
 
 L'Etat et les communes veillent à ce que toute personne obtienne, à des
@@ -321,11 +318,16 @@ donner des soins aux malades et aux handicapés.
 
 3
 
-L'Etat règle et contrôle l'exercice des professions médicales et
+L'Etat règle et
 paramédicales.
+
 Organisation du
 système
 hospitalier
+
+contrôle l'exercice des professions médicales
+
+et
 
 Art. 264) 1 L'Etat organise et coordonne l'ensemble du système hospitalier et
 des services médicaux annexes.
@@ -353,6 +355,7 @@ maternité.
 
 L'Etat favorise la prise en charge du coût des soins dentaires par l'assurance
 maladie.
+
 Sport
 
 Art. 30 L'Etat encourage la pratique générale du sport.
@@ -414,7 +417,6 @@ de commerce sont du ressort de l'Etat.
 
 Dans certains cas, la formation professionnelle peut être confiée à des
 institutions privées.
-
 4
 
 L'Etat assume la formation initiale et permanente du corps enseignant.
@@ -455,6 +457,7 @@ Art. 40 1 Le droit à la formation est reconnu.
 
 L'Etat et les communes facilitent la fréquentation des écoles et des
 universités, ainsi que la formation professionnelle en général.
+
 Conseil scolaire
 
 Art. 41 1 L'Etat institue le Conseil scolaire.
@@ -472,6 +475,7 @@ domaine de la création, de la recherche, de l'animation et de la diffusion.
 
 Ils veillent et contribuent à la conservation, à l'enrichissement et à la mise en
 valeur du patrimoine jurassien, notamment du patois.
+
 3
 
 Education des
@@ -548,7 +552,6 @@ compte des besoins des régions et veille à la diversification des activités.
 Il peut, à cet effet, créer des services et soutenir des institutions, notamment
 un Conseil économique et social consultatif et un Office de développement
 économique.
-
 Constructions et
 routes
 
@@ -649,7 +652,6 @@ gratuit.
 
 Il peut instituer un organe indépendant de médiation en matière
 administrative.
-
 Fonctions
 incompatibles
 
@@ -717,6 +719,7 @@ Les membres du Gouvernement ne sont rééligibles que trois fois.
 
 Les présidents et vice-présidents du Parlement, du Gouvernement et du
 Tribunal cantonal ne sont pas immédiatement rééligibles en la même qualité.
+
 4
 
 Les membres des autres autorités de l'Etat et des districts sont librement
@@ -736,7 +739,6 @@ activité.
 
 Elles publient les projets importants de manière à permettre la discussion
 publique.
-
 Siège des
 autorités
 
@@ -745,6 +747,7 @@ Art. 69 1 Le Parlement et le Gouvernement ont leur siège à Delémont.
 
 Le Tribunal cantonal et le Tribunal de première instance ont leur siège à
 Porrentruy.5)
+
 3
 
 L'administration cantonale est décentralisée.
@@ -768,15 +771,18 @@ dans le Canton.
 Sont électeurs en matière communale tout homme et toute femme
 possédant la citoyenneté suisse, âgés de dix-huit ans au moins et domiciliés
 dans la commune.
-
 4
-
-La loi règle les cas dans lesquels un électeur est privé de ses droits politiques.
 
 Contenu des
 droits politiques
 
+La loi règle les cas dans lesquels un électeur est privé de ses droits politiques.
+
 Art. 71 Tout électeur a le droit :
+a) de prendre part aux élections et votes populaires;
+b) d'être élu à une fonction publique aux conditions prévues par la
+Constitution et la loi;
+c) de signer les initiatives et les référendums.
 
 Jurassiens de
 l'extérieur
@@ -793,12 +799,6 @@ Elections
 populaires
 
 Art. 74 1 Les électeurs du Canton élisent :
-
-a) de prendre part aux élections et votes populaires;
-b) d'être élu à une fonction publique aux conditions prévues par la
-Constitution et la loi;
-c) de signer les initiatives et les référendums.
-
 a) les députés au Parlement et les suppléants;
 b) les membres du Gouvernement;
 c) les députés au Conseil des Etats.
@@ -822,7 +822,6 @@ Les élections populaires ont lieu au scrutin secret.
 
 Les députés au Conseil des Etats, les députés au Parlement et les membres
 des conseils généraux sont élus au scrutin proportionnel.
-
 6
 
 Les membres du Gouvernement et les maires sont élus au scrutin
@@ -837,18 +836,19 @@ populaire
 cantonale :
 conditions
 
-Art. 75 1 Deux mille électeurs ou huit communes peuvent demander en
-termes généraux l'adoption, la modification ou l'abrogation de dispositions
-constitutionnelles ou de lois.
+Art. 75 1 Deux mille électeurs ou huit communes peuvent demander, par une
+initiative populaire conçue en termes généraux ou rédigée de toutes pièces,
+l'adoption, la modification ou l'abrogation de dispositions constitutionnelles ou
+de lois.7)
 2
 
 Cinq mille électeurs peuvent demander en termes généraux que le
-Parlement exerce le doit d'initiative de l'Etat en matière fédérale.
+Parlement exerce le droit d'initiative de l'Etat en matière fédérale.
 3
 
-L'initiative doit être conforme au droit fédéral, ne concerner qu'un seul
+L'initiative doit être conforme au droit supérieur, ne concerner qu'un seul
 domaine et n'être pas impossible, faute de quoi le Parlement l'écarte pour
-cause de nullité.
+cause de nullité.7)
 
 4
 
@@ -860,19 +860,22 @@ procédure
 L'initiative peut être retirée aux conditions fixées par la loi.
 
 Art. 76 1 Le Parlement décide si les dispositions qu'il adopte ou modifie à la
-suite d'une initiative figureront dans la Constitution ou dans la loi.
+suite d'une initiative conçue en termes généraux figurent dans la Constitution
+ou dans la loi.7)
 2
 
 Si le Parlement décide de ne pas donner suite à une initiative valable ou n'y
 satisfait pas dans un délai de deux ans, elle est présentée au vote populaire.
+
 3
 
 Le Parlement peut opposer un contre-projet à toute initiative.
 
 4
 
-Si le peuple accepte l'initiative, le Parlement doit y satisfaire dans un délai
-de deux ans.
+Si le peuple accepte une initiative conçue en termes généraux, le Parlement
+doit y satisfaire dans un délai de deux ans.7)
+
 5
 
 Si le peuple accepte à la fois l'initiative et le contre-projet, est adopté le
@@ -892,14 +895,13 @@ budget ou d'une dépense périodique supérieure à cinq millièmes du même
 montant;
 e) les lois et arrêtés qui entraînent des dépenses soumises au référendum
 obligatoire;
-f) les traités, concordats et autres conventions de droit public qui dérogent à
-la Constitution, la complètent ou entraînent des dépenses soumises au
-référendum obligatoire.
 
 14
 
 101
-
+f) les traités, concordats et autres conventions de droit public qui dérogent à
+la Constitution, la complètent ou entraînent des dépenses soumises au
+référendum obligatoire.
 Référendum
 facultatif
 
@@ -954,6 +956,10 @@ Il exerce le pouvoir législatif, sous réserve des droits du peuple.
 Il exerce la haute surveillance sur le Gouvernement, l'administration et les
 autorités judiciaires.
 
+15
+
+101
+
 Compétence
 législative
 
@@ -961,26 +967,20 @@ Art. 83 1 Le Parlement :
 a) élabore les dispositions constitutionnelles en cas de revision partielle de la
 Constitution;
 b) édicte les lois, notamment celles qui règlent l'introduction du droit fédéral.
-15
-
-101
 2
 
 Il édicte les décrets qui mettent en application les dispositions d'exécution
 importantes du droit fédéral et des lois cantonales.
+
 3
 
 Les projets de dispositions constitutionnelles, de lois et de décrets font
 l'objet de deux lectures.
+
 Autres
 compétences
 
 Art. 84 Sous réserve des droits du peuple, le Parlement :
-
-Composition
-
-Art. 85 1 Le Parlement compte soixante députés.
-
 a) élit les membres du Tribunal cantonal, le procureur et les membres des
 autres autorités désignées par la loi;
 b) approuve les traités, concordats et autres conventions de droit public qui
@@ -1012,16 +1012,18 @@ extraordinaire de l'Assemblée fédérale et la présentation au vote populaire
 d'une loi fédérale ou d'un arrêté fédéral;
 q) exerce toute autre compétence qui lui est attribuée par la Constitution ou
 la loi.
-
-2
-
-La loi règle l'élection de suppléants.
-
 16
 
 101
 
+Composition
+
+Art. 85 1 Le Parlement compte soixante députés.
+2
+
 Election
+
+La loi règle l'élection de suppléants.
 
 1
 Art. 86
@@ -1031,7 +1033,6 @@ circonscription.
 
 Trois sièges sont attribués d'office à chaque circonscription, les autres étant
 ensuite répartis proportionnellement à la population.
-
 Convocation
 
 Art. 87 Le Parlement se réunit, sur convocation du président :
@@ -1074,6 +1075,10 @@ proposer au Parlement toute disposition constitutionnelle, loi ou décret.
 Sous réserve de la compétence du Parlement, il édicte les ordonnances qui
 mettent à exécution le droit fédéral, les lois et les décrets cantonaux.
 
+17
+
+101
+
 Droit d'urgence
 
 Art. 91 1 En cas d'urgence, le Gouvernement peut édicter des ordonnances
@@ -1083,9 +1088,6 @@ et prendre des mesures qui dérogent aux arrêtés, décrets ou lois.
 Ces ordonnances et mesures restent en vigueur tant que les dispositions
 nécessaires n'ont pu être prises conformément à la Constitution, mais un an
 au plus.
-17
-
-101
 
 Autres
 compétences
@@ -1128,18 +1130,18 @@ Composition et
 élection
 
 Art. 93 1 Le Gouvernement se compose de cinq membres.
-2
-
-Président et viceprésident
-
-Pour l'élection du Gouvernement, le Canton forme une seule circonscription.
-
-Art. 94 Le président et le vice-président du Gouvernement sont élus par le
-Parlement.
 
 18
 
 101
+2
+
+Pour l'élection du Gouvernement, le Canton forme une seule circonscription.
+
+Président et viceprésident
+
+Art. 94 Le président et le vice-président du Gouvernement sont élus par le
+Parlement.
 
 Collège
 
@@ -1200,15 +1202,14 @@ territoire cantonal par :
 a) le juge civil, le Conseil de prud'hommes et le Tribunal des baux à loyer et
 à ferme;
 b) le juge pénal et le Tribunal correctionnel;
+19
+
+101
 c) le juge administratif.
 2
 
 Le Tribunal cantonal statue en première instance dans les cas prévus par la
 loi.
-
-19
-
-101
 
 Tribunal cantonal
 
@@ -1267,7 +1268,6 @@ Le ministère public est exercé par le procureur ou ses substituts.
 
 Art. 107 La loi règle l'organisation et les compétences des autorités
 judiciaires ainsi que la procédure.
-
 20
 
 101
@@ -1320,7 +1320,6 @@ Gouvernement.
 Le Gouvernement surveille en particulier leur gestion financière et
 l'exécution des tâches qui leur sont déférées par la Confédération et le
 Canton.
-
 3
 
 S'il constate des irrégularités, le Gouvernement prend les mesures prévues
@@ -1334,7 +1333,6 @@ par la loi.
 
 Dans les cas graves, il peut suspendre les organes de la commune et les
 remplacer par une administration extraordinaire.
-
 5
 
 Lorsque les organes de la commune ne peuvent être constitués, le
@@ -1356,7 +1354,6 @@ L'Etat facilite les fusions de communes.
 Aux conditions et dans les cas exceptionnels prévus par la loi, le Parlement
 peut décider la fusion de deux ou plusieurs communes, ou la modification des
 limites entre communes.
-
 Syndicats de
 communes
 
@@ -1367,10 +1364,12 @@ extérieures au Canton.
 
 L'acte constitutif et le règlement du syndicat doivent être adoptés par les
 communes en cause et approuvés par le Gouvernement.
+
 3
 
 Le Gouvernement exerce sur les syndicats de communes la même
 surveillance que sur les communes.
+
 4
 
 Dans les cas prévus par la loi, le Gouvernement peut décider la fondation
@@ -1396,7 +1395,6 @@ Gouvernement.
 
 Le Gouvernement donne son approbation si le règlement est conforme à la
 Constitution et à la loi.
-
 Organes
 
 Art. 116 La commune municipale doit avoir les organes suivants :
@@ -1483,6 +1481,7 @@ d'économie.
 
 L'Etat gère ses finances en considérant les besoins de l'ensemble du
 Canton.
+
 3
 
 Etat et communes établissent des plans financiers fondés sur une
@@ -1513,6 +1512,7 @@ financière
 
 Art. 126 L'Etat prend des mesures pour atténuer les inégalités entre
 communes de capacité économique et financière différente.
+
 24
 
 101
@@ -1551,7 +1551,6 @@ Canton sont reconnues collectivités de droit public.
 
 Le Parlement peut reconnaître comme telles d'autres Eglises importantes et
 durables.
-
 3
 
 Autonomie
@@ -1563,7 +1562,6 @@ Art. 131 1 Les Eglises reconnues s'organisent de façon autonome.
 
 Chaque Eglise reconnue se donne une Constitution ecclésiastique, qui doit
 être adoptée par ses membres et approuvée par le Gouvernement.
-
 3
 
 Le Gouvernement doit approuver la Constitution ecclésiastique si elle est
@@ -1584,7 +1582,6 @@ s'il remplit les conditions qu'elle exige.
 
 Tout membre d'une Eglise reconnue peut en sortir par une déclaration
 écrite.
-
 Paroisses
 
 Art. 133 1 Les Eglises reconnues aménagent le territoire cantonal en
@@ -1606,6 +1603,7 @@ par l'entremise de leurs services administratifs.
 Les décisions des Eglises reconnues ou de leurs paroisses en matière
 d'impôts sont susceptibles de recours auprès de la Cour administrative du
 Tribunal cantonal.
+
 4
 
 La loi règle les cas dans lesquels l'Etat verse des subsides aux Eglises.
@@ -1666,7 +1664,6 @@ n'y est pas contraire et pour autant qu'elle n'ait pas été modifiée selon une
 La législation devient celle de la République et Canton du Jura et le restera
 tant qu'elle n'aura pas été modifiée dans les formes prévues par la
 Constitution.
-
 Art. 4 1 L'Assemblée constituante tient lieu de parlement jusqu'au jour où le
 parlement jurassien est constitué.
 2
@@ -1679,7 +1676,6 @@ jusqu'au jour où le gouvernement jurassien est constitué.
 
 Il en exerce les pouvoirs, à l'exception de ceux prévus à l'article 92, lettre a,
 de la Constitution.
-
 3
 
 L'Assemblée constituante définit les tâches du Bureau.
@@ -1695,12 +1691,12 @@ constitutionnelles y relatives.
 
 Le Parlement se constitue le troisième lundi après son élection et le
 Gouvernement, le lendemain.
+
 3
 
 Les contestations sur l'exercice des droits politiques, l'organisation des
 élections et la constatation des résultats sont jugées par une commission de
 l'Assemblée constituante créée à cet effet.
-
 Art. 7 Les députés au Conseil des Etats sont élus pour une période qui prend
 fin en même temps que la législature du Conseil national.
 Art. 8 En dérogation à l'article 62, alinéa 5, de la Constitution, aucun membre
@@ -1721,17 +1717,20 @@ Le Bureau de l'Assemblée constituante, puis le Gouvernement, peuvent
 passer des accords avec le canton de Berne pour que certaines affaires
 pendantes s'achèvent devant les autorités bernoises, le consentement des
 personnes en cause étant réservé.
+
 Art. 115) 1 Le Gouvernement fixe l'entrée en vigueur de la présente
 modification.
 2
 
 La loi peut prévoir une période transitoire pour la mise en place de la
 nouvelle organisation judiciaire.
+
 3
 
 Pour la période allant de l'entrée en vigueur de la présente modification à
 2002, le Parlement élit les juges du Tribunal de première instance et les juges
 d'instruction.
+
 4
 
 Jusqu'à l'entrée en vigueur de la modification de la loi d'organisation
@@ -1740,7 +1739,11 @@ d'ordonnance.
 28
 
 101
+
 Art. 126)
+Le Gouvernement fixe l'entrée en vigueur de la présente
+modification.
+Art. 137)
 Le Gouvernement fixe l'entrée en vigueur de la présente
 modification.
 Delémont, le 3 février 1977
@@ -1752,15 +1755,16 @@ Le secrétaire général : Joseph Boinay
 
 1)
 
-Adoptée par l'Assemblée constituante de la République et Canton du Jura le 3 février 1977.
+Adoptée par l'Assemblée constituante de la République et Canton du Jura le 3 février
+1977.
 
 Acceptée par le peuple jurassien le 20 mars 1977, par 27 061 voix contre 5 749.
 Garantie par l'Assemblée fédérale le 28 septembre 1977, à l'exception de l'article 138 et sous
 réserve que les articles 1er et 80 de la Constitution fédérale soient modifiés, que la
 séparation du futur canton d'avec le canton de Berne, ainsi que son organisation soient
 assurées par le droit fédéral et que les articles 1er, 4, 5 et 10 des dispositions finales et
-transitoires soient appliqués conformément au droit transitoire à établir par la
-Confédération (FF 1977 II 259, III 266).
+transitoires soient appliqués conformément au droit transitoire à établir par la Confédération
+(FF 1977 II 259, III 266).
 2)
 
 L'article 138 n'a pas obtenu la garantie fédérale.
@@ -1778,6 +1782,10 @@ Modification de l'article 26 (organisation du système hospitalier).
 
 Acceptée en votation populaire le 28 novembre 1993.
 Garantie fédérale accordée le 3 juin/16 septembre 1996.
+
+29
+
+101
 5)
 
 Modification des articles 69, 70, 74, 102 et 108; introduction de l'article 11 des dispositions
@@ -1785,17 +1793,21 @@ finales et transitoires (réforme de l'organisation judiciaire).
 
 Acceptées en votation populaire le 29 novembre 1998.
 Garantie fédérale accordée le 5 juin/14 juin 2000.
-
-29
-
-101
 6)
 
 Modification de l'article 26, alinéa 2; introduction de l'article 12 des dispositions finales et
 transitoires (transfert des charges de la santé à l'Etat).
 
 Acceptées en votation populaire le 26 septembre 2004.
-Garantie fédérale accordée le 5 octobre/6 octobre 2005
+Garantie fédérale accordée le 5 octobre/6 octobre 2005.
+7)
+
+Modification des articles 75, alinéas 1 et 3, et 76, alinéas 1 et 4; introduction de l'article 13
+des dispositions finales et transitoires (introduction de l'initiative populaire rédigée de
+toutes pièces).
+
+Acceptées en votation populaire le 26 septembre 2004.
+Garantie fédérale accordée le 5 octobre/6 octobre 2005.
 
 30
 
