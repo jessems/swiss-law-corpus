@@ -1,0 +1,30 @@
+---
+jurisdiction: "CH"
+sr: "747.224.123"
+eli: "https://fedlex.data.admin.ch/eli/cc/1999/235-2"
+title: "Regolamento del 4 marzo 1999 concernente il rilascio delle patenti radar"
+lang: "it"
+version: "2000-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/235-2/20000101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-235-2-20000101-it-pdf-a.pdf"
+format: "pdf"
+---
+
+Regolamento
+concernente il rilascio delle patenti radar1
+
+747.224.123
+
+del 4 marzo 1999 (Stato 23 novembre 1999)
+
+1
+
+Il testo del regolamento non è pubblicato nè nella RU nè nella RS. Copie possono essere
+chieste all’EDMZ, 3003 Berna (vedi RU 1999 2746).
+
+1
+
+747.224.123
+
+2
+
+Navigazione sul Reno
