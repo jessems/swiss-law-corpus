@@ -4,8 +4,8 @@ sr: "0.451.45"
 eli: "https://fedlex.data.admin.ch/eli/cc/1976/1139_1139_1139"
 title: "Übereinkommen vom 2. Februar 1971 über Feuchtgebiete, insbesondere als Lebensraum für Wasser- und Watvögel, von internationaler Bedeutung"
 lang: "de"
-version: "2004-03-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1139_1139_1139/20040319/de/pdf-a/fedlex-data-admin-ch-eli-cc-1976-1139_1139_1139-20040319-de-pdf-a.pdf"
+version: "2005-03-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1139_1139_1139/20050304/de/pdf-a/fedlex-data-admin-ch-eli-cc-1976-1139_1139_1139-20050304-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 19. Juni 19751
 Schweizerische Ratifikationsurkunde hinterlegt am 16. Januar 1976
 In Kraft getreten für die Schweiz am 16. Mai 1976
 
-(Stand am 6. Juli 2004)
+(Stand am 29. März 2005)
 
 Die Vertragsparteien,
 in der Erkenntnis der wechselseitigen Abhängigkeit des Menschen und seiner Umwelt;
@@ -84,7 +84,7 @@ wohlausgewogene Nutzung der übrigen Feuchtgebiete innerhalb ihres Hoheitsgebiet
 2. Jede Vertragspartei trägt dafür Sorge, dass sie so schnell wie möglich unterrichtet
 wird, wenn die ökologischen Verhältnisse eines in die Liste aufgenommenen
 Feuchtgebiets innerhalb ihres Hoheitsgebiets sich infolge technologischer Entwicklungen, Umweltverschmutzung oder anderer menschlicher Eingriffe geändert haben,
-ändern oder wahrscheinlich ändern werden. Die Informationen über solche Verände-
+ändern oder wahrscheinlich ändern werden. Die Informationen über solche Ver-
 
 2
 
@@ -92,7 +92,8 @@ Feuchtgebiete als Lebensraum für Wasser- und Watvögel
 
 0.451.45
 
-rungen werden an die nach Artikel 8 für die laufenden Sekretariatsgeschäfte zuständige Organisation oder Regierung unverzüglich weitergeleitet.
+änderungen werden an die nach Artikel 8 für die laufenden Sekretariatsgeschäfte
+zuständige Organisation oder Regierung unverzüglich weitergeleitet.
 Art. 4
 1. Jede Vertragspartei fördert die Erhaltung von Feuchtgebieten sowie von Watund Wasservögeln dadurch, dass Feuchtgebiete – gleichviel ob sie in der Liste
 geführt werden oder nicht – zu Schutzgebieten erklärt werden und in angemessenem
@@ -272,7 +273,7 @@ Absatz 2 Parteien dieses Übereinkommens geworden sind, in Kraft.
 2. Danach tritt dieses Übereinkommen für jede Vertragspartei vier Monate nach
 dem Tag der Unterzeichnung ohne Vorbehalt der Ratifikation oder der Hinterlegung
 der Ratifikations- oder Beitrittsurkunde in Kraft.
-Art. 10bis 10
+Art. 10bis10
 1. Dieses Übereinkommen kann auf einer zu diesem Zweck gemäss diesem Artikel
 anberaumten Sitzung der Vertragsparteien geändert werden.
 2. Jede Vertragspartei kann Änderungen vorschlagen.
@@ -353,7 +354,7 @@ Schweiz seit 1. Okt. 1986 (SR 0.451.451).
 
 Natur- und Heimatschutz
 
-Geltungsbereich des Übereinkommens am 19. März 2004
+Geltungsbereich am 4. März 2005
 Vertragsstaaten
 
 Ratifikation
@@ -386,12 +387,12 @@ Chile
 China
 Hongkonga
 Costa Rica
-Côte d'Ivoire
+Côte d’Ivoire
 Dänemark
 Deutschland
 Dominikanische Republik
 Dschibuti
-Ekuador
+Ecuador
 El Salvador
 Estland
 Finnland
@@ -603,6 +604,7 @@ Kongo (Brazzaville)
 Kongo (Kinshasa)
 Korea (Süd-)
 Kroatien
+Lesotho
 Lettland
 Liberia
 Libyen
@@ -615,6 +617,7 @@ Malaysia
 Mali
 Malta
 Marokko
+Marshallinseln
 Mauretanien
 Mauritius
 Mazedonien
@@ -622,10 +625,9 @@ Mexiko
 Moldau
 Monaco
 Mongolei
+Mosambik
+Myanmar
 Namibia
-Nepal
-Neuseeland
-Nicaragua
 
 8. April
 23. Juni
@@ -645,6 +647,7 @@ Nicaragua
 18. Januar
 28. März
 19. November
+1. Juli
 25. Juli
 2. Juli
 5. April
@@ -657,6 +660,7 @@ Nicaragua
 25. Mai
 30. September
 20. Juni
+13. Juli
 22. Oktober
 30. Mai
 4. April
@@ -664,10 +668,9 @@ Nicaragua
 20. Juni
 20. August
 8. Dezember
+3. August
+17. November
 23. August
-17. Dezember
-13. August
-30. Juli
 
 In-Kraft-Treten
 
@@ -689,6 +692,7 @@ In-Kraft-Treten
 1996 B
 1997 B
 1992 N
+2004 B
 1995 B
 2003 B
 2000 B
@@ -701,6 +705,7 @@ In-Kraft-Treten
 1987 B
 1988 B
 1980 U
+2004 B
 1982 B
 2001
 1995 N
@@ -708,10 +713,9 @@ In-Kraft-Treten
 2000 B
 1997
 1997 B
+2004 B
+2004 B
 1995 B
-1987 B
-1976 U
-1997 B
 
 8. August
 21. Dezember
@@ -731,6 +735,7 @@ In-Kraft-Treten
 18. Mai
 28. Juli
 8. Oktober
+1. November
 25. November
 2. November
 5. August
@@ -743,6 +748,7 @@ In-Kraft-Treten
 25. September
 30. September
 20. Oktober
+13. November
 22. Februar
 30. September
 17. September
@@ -750,10 +756,9 @@ In-Kraft-Treten
 20. Oktober
 20. Dezember
 8. April
+3. Dezember
+17. März
 23. Dezember
-17. April
-13. Dezember
-30. November
 
 1992
 1975
@@ -773,6 +778,7 @@ In-Kraft-Treten
 1996
 1997
 1991
+2004
 1995
 2003
 2000
@@ -785,6 +791,7 @@ In-Kraft-Treten
 1987
 1988
 1980
+2004
 1983
 2001
 1991
@@ -792,11 +799,9 @@ In-Kraft-Treten
 2000
 1997
 1998
+2004
+2005
 1995
-1988
-1976
-1997
-
 9
 
 0.451.45
@@ -812,6 +817,9 @@ Unterzeichnet ohne
 Ratifikationsvorbehalt
 (U)
 
+Nepal
+Neuseeland
+Nicaragua
 Niederlande
 Aruba
 Niederländische Antillen
@@ -830,8 +838,9 @@ Polen
 Portugal
 Rumänien
 Russland
-Sambia
 St. Lucia
+Sambia
+Samoa
 Schweden
 Schweiz
 Senegal
@@ -850,11 +859,10 @@ Thailand
 Togo
 Trinidad und Tobago
 Tschad
-Tschechische Republik
-Tunesien
-Türkei
-Uganda
 
+17. Dezember
+13. August
+30. Juli
 23. Mai
 1. Januar
 23. Mai
@@ -873,8 +881,9 @@ Uganda
 24. November
 21. Mai
 11. Oktober
-28. August
 19. Februar
+28. August
+6. Oktober
 5. Dezember
 16. Januar
 11. Juli
@@ -893,15 +902,14 @@ Uganda
 4. Juli
 21. Dezember
 13. Juni
-26. März
-24. November
-13. Juli
-4. März
 
 10
 
 In-Kraft-Treten
 
+1987 B
+1976 U
+1997 B
 1980
 1986
 1980
@@ -920,8 +928,9 @@ In-Kraft-Treten
 1980
 1991 B
 1976
-1991 B
 2002 B
+1991 B
+2004 B
 1974 U
 1976
 1977 B
@@ -940,11 +949,10 @@ In-Kraft-Treten
 1995 B
 1992 B
 1990 B
-1993 N
-1980 B
-1994 B
-1988
 
+17. April
+13. Dezember
+30. November
 23. September
 1. Januar
 23. September
@@ -963,8 +971,9 @@ In-Kraft-Treten
 24. März
 21. September
 11. Februar
-28. Dezember
 19. Juni
+28. Dezember
+6. Februar
 21. Dezember
 16. Mai
 11. November
@@ -983,11 +992,10 @@ In-Kraft-Treten
 4. November
 21. April
 13. Oktober
-1. Januar
-24. März
-13. November
-4. Juli
 
+1988
+1976
+1997
 1980
 1986
 1980
@@ -1006,8 +1014,9 @@ In-Kraft-Treten
 1981
 1991
 1977
-1991
 2002
+1991
+2005
 1975
 1976
 1977
@@ -1026,10 +1035,6 @@ In-Kraft-Treten
 1995
 1993
 1990
-1993
-1981
-1994
-1988
 
 0.451.45
 
@@ -1044,6 +1049,14 @@ Unterzeichnet ohne
 Ratifikationsvorbehalt
 (U)
 
+Tschechische Republik
+26. März
+Tunesien
+24. November
+Türkei
+13. Juli
+Uganda
+4. März
 Ungarn
 11. April
 Uruguay
@@ -1063,11 +1076,10 @@ Bermudas
 Britische Jungferninseln
 15. Februar
 Britisches Territorium im
-8. September
 Indischen Ozean
-Falkland-Inseln und
-abhängige Gebiete (Südgeorgien und Südliche
-Sandwich-Inseln)
+8. September
+Falkland-Inseln und abhängige Gebiete (Südgeorgien
+und Südliche SandwichInseln)
 5. Januar
 Gibraltar
 5. Januar
@@ -1082,8 +1094,8 @@ Kaimaninseln
 Montserrat
 5. Januar
 Pitcairn-Inseln (Ducie, Oeno,
-5. Januar
 Henderson und Pitcairn)
+5. Januar
 St. Helena und Nebengebiete
 (Ascension und Tristan da
 Cunha)
@@ -1098,6 +1110,10 @@ a
 
 In-Kraft-Treten
 
+1993 N
+1980 B
+1994 B
+1988
 1979 B
 1984 B
 2001 B
@@ -1108,6 +1124,10 @@ In-Kraft-Treten
 1976
 1991
 
+1. Januar
+24. März
+13. November
+4. Juli
 11. August
 22. September
 8. Februar
@@ -1118,6 +1138,10 @@ In-Kraft-Treten
 5. Mai
 15. Juni
 
+1993
+1981
+1994
+1988
 1979
 1984
 2002
@@ -1188,190 +1212,6 @@ China. Auf Grund der chinesischen Erklärung vom 1. Juli 1997 ist das Übereink.
 
 0.451.45
 
-Natur- und Heimatschutz
-
-Geltungsbereich der Änderungen am 1. Oktober 1994
-Vertragsstaaten
-
-Annahme
-
-Armenien
-Australien
-Bangladesch
-Bulgarien
-Dänemark
-Deutschland
-Finnland
-Frankreich
-Griechenland
-Grossbritannien
-Jersey, Bermudas,
-Cayman-Inseln, FalklandInseln und Nebengebiete,
-Gibraltar, Hong Kong,
-Montserrat, Pitcairn-,
-Henderson-, Ducie- und
-Oeno-Inseln, St. Helena
-und Nebengebiete, Turksund Caicos-Inseln
-Indonesien
-Irland
-Island
-Japan
-Jordanien
-Kanada
-Liechtenstein
-Litauen
-Mexiko
-Neuseeland
-Niederlande
-Norwegen
-Österreich
-Pakistan
-Polen
-Russland
-Schweden
-Schweiz
-Senegal
-Südafrika
-Trinidad und Tobago
-Tunesien
-Ungarn
-
-6. Juli
-25. Juli
-21. Mai
-21. Juni
-3. Januar
-20. Juni
-27. März
-1. Juli
-22. Mai
-27. Juni
-
 12
 
-Inkrafttreten
-
-1993
-1990
-1992
-1990
-1994
-1990
-1990
-1994
-1992
-1990
-
-27. Juni
-1990
-8. April
-1992
-28. August
-1990
-18. Juni
-1993
-2. Juni
-1988
-27. August
-1993
-8. November 1988
-6. August
-1991
-20. August
-1993
-2. November 1992
-7. Juli
-1993
-19. November 1991
-20. Januar
-1989
-18. Dezember 1992
-20. September 1988
-19. August
-1993
-11. Februar
-1992
-6. April
-1989
-8. Juni
-1989
-1. April
-1994
-14. Februar
-1992
-21. Dezember 1992
-26. Januar
-1993
-20. September 1990
-
-1. Mai
-1. Mai
-1. Mai
-1. Mai
-1. Mai
-1. Mai
-1. Mai
-1. November
-1. Mai
-1. Mai
-
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-
-1. Mai
-1. Mai
-1. Mai
-1. Mai
-1. Mai
-1. Mai
-1. Mai
-1. Mai
-1. Mai
-1. Mai
-1. Mai
-1. Mai
-1. Mai
-1. Mai
-1. Mai
-1. Mai
-1. Mai
-1. Mai
-1. Mai
-1. August
-1. Mai
-1. Mai
-1. Mai
-1. Mai
-
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
+Natur- und Heimatschutz

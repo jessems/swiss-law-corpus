@@ -4,8 +4,8 @@ sr: "0.451.45"
 eli: "https://fedlex.data.admin.ch/eli/cc/1976/1139_1139_1139"
 title: "Convenzione del 2 febbraio 1971 sulle zone umide d'importanza internazionale segnatamente come habitat degli uccelli acquatici e palustri"
 lang: "it"
-version: "2004-03-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1139_1139_1139/20040319/it/pdf-a/fedlex-data-admin-ch-eli-cc-1976-1139_1139_1139-20040319-it-pdf-a.pdf"
+version: "2005-03-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1139_1139_1139/20050304/it/pdf-a/fedlex-data-admin-ch-eli-cc-1976-1139_1139_1139-20050304-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 19 giugno 19752
 Istrumento di ratificazione depositato dalla Svizzera il 16 gennaio 1976
 Entrata in vigore per la Svizzera il 16 maggio 1976
 
-(Stato 6 luglio 2004)
+(Stato 29 marzo 2005)
 
 Le Parti contraenti,
 Riconosciuta l’interdipendenza dell’Uomo e del suo ambiente,
@@ -33,7 +33,8 @@ culturale, scientifico e ricreativo, la cui perdita sarebbe irreparabile,
 Animate dal desiderio di frenare, presentemente e in futuro, le invasioni progressive
 e la perdita di queste zone umide,
 Riconosciuto che gli uccelli acquatici e palustri, nelle loro migrazioni stagionali,
-possono traversare i confini e, conseguentemente, devono essere considerati una risorsa internazionale,
+possono traversare i confini e, conseguentemente, devono essere considerati una
+risorsa internazionale,
 Persuase che la conservazione delle zone umide, della loro flora e della loro fauna
 può essere garantita combinando politiche nazionali previdenti con un’azione internazionale coordinata,
 Hanno convenuto quanto segue:
@@ -181,9 +182,14 @@ Parti contraenti presenti e votanti.7
 6. Ogni Parte contraente contribuisce al bilancio secondo una chiave di ripartizione
 adottata all’unanimità dalle Parti contraenti presenti e votanti a una sessione ordinaria della Conferenza delle Parti contraenti.8
 Art. 7
-1. Le Parti contraenti dovrebbero includere nelle loro rappresentanze a queste conferenze persone esperte nel campo delle zone umide o degli uccelli acquatici e palustri per le loro conoscenze ed esperienza acquisite in funzioni scientifiche, amministrative o in altre funzioni appropriate.
-2. Ogni parte contraente rappresentata a una Conferenza dispone di un voto, le raccomandazioni, le risoluzioni e le decisioni essendo adottate alla maggioranza semplice delle Parti contraenti presenti e votanti. salvo che la presente convenzione non
-preveda altrimenti.9
+1. Le Parti contraenti dovrebbero includere nelle loro rappresentanze a queste
+conferenze persone esperte nel campo delle zone umide o degli uccelli acquatici e
+palustri per le loro conoscenze ed esperienza acquisite in funzioni scientifiche,
+amministrative o in altre funzioni appropriate.
+2. Ogni parte contraente rappresentata a una Conferenza dispone di un voto, le
+raccomandazioni, le risoluzioni e le decisioni essendo adottate alla maggioranza
+semplice delle Parti contraenti presenti e votanti. salvo che la presente convenzione
+non preveda altrimenti.9
 5
 6
 7
@@ -279,16 +285,19 @@ Art. 10bis 11
 2. Qualsiasi Parte contraente può presentare proposte.
 3. Il testo e i motivi di qualsiasi proposta di modificazione sono comunicati all’organizzazione o al governo che assume le funzioni d’Ufficio permanente giusta la
 Convenzione (qui di seguito: «Ufficio») e poi trasmessi senza indugio dall’Ufficio a
-tutte le Parti contraenti. Qualsiasi commento di una Parte riguardante il testo è comunicato all’Ufficio entro tre mesi dalla data in cui quest’ultimo ha comunicato le
+tutte le Parti contraenti. Qualsiasi commento di una Parte riguardante il testo è
+comunicato all’Ufficio entro tre mesi dalla data in cui quest’ultimo ha comunicato le
 modificazioni alle Parti contraenti. L’Ufficio, immediatamente dopo il termine di
 presentazione dei commenti, comunica alle Parti tutti i commenti ricevuti.
-4. A domanda scritta di un terzo delle Parti contraenti, l’Ufficio convoca una riunione di quest’ultime per esaminare una modificazione comunicata secondo il numero 3. L’Ufficio consulta le Parti riguardo alla data e al luogo della riunione.
+4. A domanda scritta di un terzo delle Parti contraenti, l’Ufficio convoca una
+riunione di quest’ultime per esaminare una modificazione comunicata secondo il numero 3. L’Ufficio consulta le Parti riguardo alla data e al luogo della riunione.
 5. Le modificazioni sono adottate alla maggioranza di due terzi delle Parti presenti e
 votanti.
 6. Una modificazione adottata entra in vigore, per le Parti che l’hanno accettata, il
 primo giorno del quarto mese dopo la data in cui due terzi delle Parti contraenti
 hanno depositato uno strumento di accettazione presso il Depositario. Per qualsiasi
-Parte che deposita lo strumento di accettazione dopo la data summenzionata, la modificazione entra in vigore il primo giorno del quarto mese dopo il deposito dello
+Parte che deposita lo strumento di accettazione dopo la data summenzionata, la
+modificazione entra in vigore il primo giorno del quarto mese dopo il deposito dello
 strumento di accettazione di questa parte.
 Art. 11
 1. La Convenzione rimane in vigore per una durata indeterminata.
@@ -350,7 +359,7 @@ Nuovo testo giusta l’art. 2 del Prot. del 3 dic. 1982, in vigore per la Svizze
 
 Protezione della natura e del paesaggio
 
-Campo d'applicazione della convenzione il 19 marzo 2004
+Campo d'applicazione il 4 marzo 2005
 Stati partecipanti
 
 Ratifica
@@ -384,7 +393,7 @@ Canada
 Ciad
 Cile
 Cina
-Hong Konga
+Hong Kong a
 Cipro
 Colombia
 Comore
@@ -398,8 +407,6 @@ Danimarca
 Ecuador
 El Salvador
 Estonia
-Filippine
-Finlandia
 
 31 ottobre
 4 novembre
@@ -439,8 +446,6 @@ Finlandia
 7 settembre
 22 gennaio
 29 marzo
-8 luglio
-28 maggio
 
 8
 
@@ -484,8 +489,6 @@ Entrata in vigore
 1990 A
 1999
 1994
-1994 A
-1974
 
 29 febbraio
 4 marzo
@@ -525,8 +528,6 @@ Entrata in vigore
 7 gennaio
 22 maggio
 29 luglio
-8 novembre
-21 dicembre
 
 1996
 1984
@@ -566,8 +567,6 @@ Entrata in vigore
 1991
 1999
 1994
-1994
-1975
 
 0.451.45
 
@@ -583,6 +582,8 @@ successione (S)
 Firmato senza riserva di
 ratificazione (F)
 
+Filippine
+Finlandia
 Gabon
 Gambia
 Germania
@@ -601,9 +602,11 @@ Indonesia
 Iran
 Irlanda
 Islanda
+Isole Marshall
 Israele
 Italia
 Kenya
+Lesotho
 Lettonia
 Liberia
 Libia
@@ -618,13 +621,9 @@ Mali
 Malta
 Marocco
 Mauritania
-Maurizio
-Messico
-Moldova
-Monaco
-Mongolia
-Namibia
 
+8 luglio
+28 maggio
 30 dicembre
 16 settembre
 25 febbraio
@@ -643,9 +642,11 @@ Namibia
 23 giugno
 15 novembre
 2 dicembre
+13 luglio
 12 novembre
 14 dicembre
 5 giugno
+1° luglio
 25 luglio
 2 luglio
 5 aprile
@@ -660,15 +661,11 @@ Namibia
 30 settembre
 20 giugno
 22 ottobre
-30 maggio
-4 luglio
-20 giugno
-20 agosto
-8 dicembre
-23 agosto
 
 Entrata in vigore
 
+1994 A
+1974
 1986 F
 1996
 1976
@@ -687,9 +684,11 @@ Entrata in vigore
 1975
 1984
 1977 A
+2004 A
 1996
 1976
 1990 A
+2004 A
 1995 A
 2003 A
 2000 A
@@ -704,13 +703,9 @@ Entrata in vigore
 1988 A
 1980 F
 1982 A
-2001
-1986 A
-2000 A
-1997
-1997 A
-1995 A
 
+8 novembre
+21 dicembre
 30 aprile
 16 gennaio
 25 giugno
@@ -729,9 +724,11 @@ Entrata in vigore
 21 dicembre
 15 marzo
 2 aprile
+13 novembre
 12 marzo
 14 aprile
 5 ottobre
+1° novembre
 25 novembre
 2 novembre
 5 agosto
@@ -746,13 +743,9 @@ Entrata in vigore
 30 settembre
 20 ottobre
 22 febbraio
-30 settembre
-4 novembre
-20 ottobre
-20 dicembre
-8 aprile
-23 dicembre
 
+1994
+1975
 1987
 1997
 1976
@@ -771,9 +764,11 @@ Entrata in vigore
 1975
 1985
 1978
+2004
 1997
 1977
 1990
+2004
 1995
 2003
 2000
@@ -788,12 +783,7 @@ Entrata in vigore
 1988
 1980
 1983
-2001
-1986
-2000
-1997
-1998
-1995
+
 9
 
 0.451.45
@@ -809,6 +799,22 @@ successione (S)
 Firmato senza riserva di
 ratificazione (F)
 
+Maurizio
+30 maggio
+Messico
+4 luglio
+Moldova
+20 giugno
+Monaco
+20 agosto
+Mongolia
+8 dicembre
+Mozambico
+3 agosto
+Myanmar
+17 novembre
+Namibia
+23 agosto
 Nepal
 17 dicembre
 Nicaragua
@@ -869,23 +875,19 @@ Isole Vergini britanniche
 15 febbraio
 Jersey
 5 gennaio
-Montserrat
-5 gennaio
-Sant'Elena e dipendenze (Ascension e Tristan da Cunha)
-5 gennaio
-Territorio britannico dell'Oceano Indiano
-8 settembre
-gruppo Pitcairn (Ducie, Oeno, Henderson e Pitcairn) 5 gennaio
-Repubblica Ceca
-26 marzo
-Repubblica Dominicana
-15 maggio
-Romania
-21 maggio
+
 10
 
 Entrata in vigore
 
+2001
+1986 A
+2000 A
+1997
+1997 A
+2004 A
+2004 A
+1995 A
 1987 A
 1997 A
 1987 F
@@ -912,6 +914,14 @@ Entrata in vigore
 1992
 1976
 
+30 settembre
+4 novembre
+20 ottobre
+20 dicembre
+8 aprile
+3 dicembre
+17 marzo
+23 dicembre
 17 aprile
 30 novembre
 30 agosto
@@ -938,6 +948,14 @@ Entrata in vigore
 1° ottobre
 5 maggio
 
+2001
+1986
+2000
+1997
+1998
+2004
+2005
+1995
 1988
 1997
 1987
@@ -968,18 +986,107 @@ Entrata in vigore
 1976
 1991
 1976
-1976
 
 5 maggio
 5 maggio
 15 giugno
-5 maggio
 5 maggio
 
 1976
 1976
 1991
 1976
+
+0.451.45
+
+Zone umide d’importanza internazionale segnatamente
+come habitat degli uccelli acquatici e palustri
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+Firmato senza riserva di
+ratificazione (F)
+
+Montserrat
+5 gennaio
+Sant'Elena e dipendenze
+(Ascension e Tristan da
+Cunha)
+5 gennaio
+Territorio britannico dell'Oceano Indiano
+8 settembre
+gruppo Pitcairn (Ducie, Oeno, Henderson e Pitcairn) 5 gennaio
+Repubblica Ceca
+26 marzo
+Repubblica Dominicana
+15 maggio
+Romania
+21 maggio
+Russia
+11 ottobre
+Saint Lucia
+19 febbraio
+Samoa
+6 ottobre
+Senegal
+11 luglio
+Serbia e Montenegro
+3 luglio
+Sierra Leone
+13 dicembre
+Siria
+5 marzo
+Slovacchia
+31 marzo
+Slovenia
+5 novembre
+Spagna
+4 maggio
+Sri Lanka
+15 giugno
+Stati Uniti
+18 dicembre
+Sudafrica
+12 marzo
+Suriname
+22 luglio
+Svezia
+5 dicembre
+Svizzera
+16 gennaio
+Tagikistan
+18 luglio
+Tanzania
+13 aprile
+Thailandia
+13 maggio
+Togo
+4 luglio
+Trinidad e Tobago
+21 dicembre
+Tunisia
+24 novembre
+Turchia
+13 luglio
+Uganda
+4 marzo
+Ungheria
+11 aprile
+Uruguay
+22 maggio
+Uzbekistan
+8 ottobre
+
+Entrata in vigore
+
+1976
+
+5 maggio
+
 1976
 
 1976
@@ -998,95 +1105,9 @@ Entrata in vigore
 1993 S
 2002 A
 1991 A
-
-5 maggio
-1° gennaio
-15 settembre
-21 settembre
-
-1976
-1993
-2002
-1991
-
-0.451.45
-
-Zone umide d’importanza internazionale segnatamente
-come habitat degli uccelli acquatici e palustri
-
-Stati partecipanti
-
-Ratifica
-Adesione (A)
-Dichiarazione di
-successione (S)
-Firmato senza riserva di
-ratificazione (F)
-
-Russia
-Saint Lucia
-Senegal
-Serbia e Montenegro
-Sierra Leone
-Siria
-Slovacchia
-Slovenia
-Spagna
-Sri Lanka
-Stati Uniti
-Sudafrica
-Suriname
-Svezia
-Svizzera
-Tagikistan
-Tanzania
-Thailandia
-Togo
-Trinidad e Tobago
-Tunisia
-Turchia
-Uganda
-Ungheria
-Uruguay
-Uzbekistan
-Vietnam
-Zambia
-
-11 ottobre
-19 febbraio
-11 luglio
-3 luglio
-13 dicembre
-5 marzo
-31 marzo
-5 novembre
-4 maggio
-15 giugno
-18 dicembre
-12 marzo
-22 luglio
-5 dicembre
-16 gennaio
-18 luglio
-13 aprile
-13 maggio
-4 luglio
-21 dicembre
-24 novembre
-13 luglio
-4 marzo
-11 aprile
-22 maggio
-8 ottobre
-20 settembre
-28 agosto
-
-a
-
-Entrata in vigore
-
 1976
 2002 A
+2004 A
 1977 A
 2001 S
 1999 A
@@ -1111,11 +1132,14 @@ Entrata in vigore
 1979 A
 1984 A
 2001 A
-1988 A
-1991 A
 
+5 maggio
+1° gennaio
+15 settembre
+21 settembre
 11 febbraio
 19 giugno
+6 febbraio
 11 novembre
 27 aprile
 13 aprile
@@ -1140,11 +1164,14 @@ Entrata in vigore
 11 agosto
 22 settembre
 8 febbraio
-20 gennaio
-28 dicembre
 
+1976
+1993
+2002
+1991
 1977
 2002
+2005
 1977
 1992
 2000
@@ -1169,14 +1196,6 @@ Entrata in vigore
 1979
 1984
 2002
-1989
-1991
-
-Dal 10 set. 1979 al 30 giu. 1997 la Conv. era applicabile a Hong Kong in base a una
-dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è
-diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese.
-In virtù della dichiarazione cinese del 1° lug. 1997, la Conv. è applicabile anche alla RAS
-Hong Kong dal 1° lug. 1997.
 
 11
 
@@ -1184,190 +1203,37 @@ Hong Kong dal 1° lug. 1997.
 
 Protezione della natura e del paesaggio
 
-Campo d’applicazione degli emendamenti il 1° ottobre 1994
 Stati partecipanti
 
-Accettazione
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+Firmato senza riserva di
+ratificazione (F)
 
-Armenia
-6 luglio
-Australia
-25 luglio
-Austria
-18 dicembre
-Bangladesh
-21 maggio
-Bulgaria
-21 giugno
-Canada
-8 novembre
-Danimarca
-3 gennaio
-Francia
-1° luglio
-Germania
-20 giugno
-Giappone
-2 giugno
-Giordania
-27 agosto
-Gran Bretagna
-27 giugno
-Jersey, Bermude, Isole
-Cayman, Isole Falkland
-e dipendenze, Gibilterra,
-Hong Kong, Montserrat, Isole
-Pitcairn, Henderson,
-Ducie et Oeno, Sant’Elena
-e dipendenze,
-27 giugno
-Isole Turche e Caïques
-Grecia
-22 maggio
-Indonesia
-8 aprile
-Irlanda
+Vietnam
+Zambia
+
+20 settembre
 28 agosto
-Islanda
-18 giugno
-Liechtenstein
-6 agosto
-Lituania
-20 agosto
-Messico
-2 novembre
-Norvegia
-20 gennaio
-Nuova Zelanda
-7 luglio
-Pakistan
-20 settembre
-Paesi Bassi
-19 novembre
-Polonia
-19 agosto
-Russia
-11 febbraio
-Senegal
-1° aprile
-Sudafrica
-14 febbraio
-Svezia
-6 aprile
-Svizzera
-8 giugno
-Trinidad e Tobago
-21 dicembre
-Tunisia
-26 gennaio
-Ungheria
-20 settembre
 
-12
+a
 
 Entrata in vigore
 
-1993
-1990
-1992
-1992
-1990
-1988
-1994
-1994
-1990
-1988
-1993
-1990
+1988 A
+1991 A
 
-1° maggio
-1° maggio
-1° maggio
-1° maggio
-1° maggio
-1° maggio
-1° maggio
-1° novembre
-1° maggio
-1° maggio
-1° maggio
-1° maggio
+20 gennaio
+28 dicembre
 
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-
-1990
-1992
-1992
-1990
-1993
+1989
 1991
-1993
-1992
-1989
-1993
-1988
-1991
-1993
-1992
-1994
-1992
-1989
-1989
-1992
-1993
-1990
 
-1° maggio
-1° maggio
-1° maggio
-1° maggio
-1° maggio
-1° maggio
-1° maggio
-1° maggio
-1° maggio
-1° maggio
-1° maggio
-1° maggio
-1° maggio
-1° maggio
-1° agosto
-1° maggio
-1° maggio
-1° maggio
-1° maggio
-1° maggio
-1° maggio
+Dal 10 set. 1979 al 30 giu. 1997 la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata
+una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della
+dichiarazione cinese del 1° lug. 1997, la Conv. è applicabile anche alla RAS Hong Kong dal
+1° lug. 1997.
 
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
+12
