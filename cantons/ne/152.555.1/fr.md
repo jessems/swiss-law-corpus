@@ -1,0 +1,65 @@
+---
+jurisdiction: "NE"
+number: "152.555.1"
+title: "Arrêté concernant la mise à la retraite d'office des directeurs et des membres du personnel enseignant des établissements d'enseignement public"
+lang: "fr"
+version: "1993-12-13"
+source: "https://www.lexfind.ch/tolv/53403/fr"
+lexfind: "https://www.lexfind.ch/fe/de/tol/10046"
+format: "pdf"
+---
+
+152.555.1
+13
+décembre
+1993
+
+Arrêté
+concernant la mise à la retraite d'office
+des directeurs et des membres du personnel enseignant
+des établissements d'enseignement public
+
+Le Conseil d'Etat de la République et Canton de Neuchâtel,
+vu la loi concernant le statut général du personnel relevant du budget de l'Etat,
+du 4 février 19811);
+vu le règlement d'application, pour le personnel des établissements
+d'enseignement public, de la loi concernant le statut général du personnel
+relevant du budget de l'Etat, du 14 juillet 19822);
+vu la loi sur la caisse de pensions de l'Etat, du 19 mars 19903);
+vu la loi portant révision de la loi concernant le statut général du personnel
+relevant du budget de l'Etat, du 20 mars 1990, notamment l'article 104a4);
+sur la proposition du conseiller d'Etat, chef du Département de l'instruction
+publique et des affaires culturelles,
+arrête:
+
+Article premier 1Lorsque les directeurs et membres du personnel enseignant
+ou administratif des établissements d'enseignement public sont mis d'office à
+la retraite, au sens de l'article 104 Lst, il leur est versé un supplément
+temporaire, au sens des articles 39 et 40 LCP, dans la mesure où ils n'ont pas
+encore atteint l'âge du droit à une rente AVS.
+2
+
+L'employeur rembourse à la Caisse de pensions de l'Etat le supplément
+temporaire dont cette dernière s'est acquittée.
+Art. 2 Les montants en cause sont portés dans la rubrique 307.00
+"Prestations aux retraités" du service ou de l'école cantonale intéressée.
+Art. 3 1Le présent arrêté est immédiatement applicable. Il abroge l'arrêté du
+1er février 19935).
+2
+
+Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
+neuchâteloise.
+
+FO 1993 No 98
+1)
+RSN 152.510
+2)
+RS 152.511
+3)
+RS 152.551
+4)
+RSN 152.510
+5)
+FO 1993 No 30
+
+1
