@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1990/985_985_985"
 title: "Loi fédérale du 6 octobre 1989 sur les finances de la Confédération (LFC)"
 short: "LFC"
 lang: "fr"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/985_985_985/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1990-985_985_985-20040101-fr-pdf-a.pdf"
+version: "2004-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/985_985_985/20040401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1990-985_985_985-20040401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les finances de la Confédération
 611.0
 
 (LFC)
-du 6 octobre 1989 (Etat le 27 avril 2004)
+du 6 octobre 1989 (Etat le 6 avril 2004)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 85, ch. 1, 2 et 10, de la constitution1,2
@@ -488,7 +488,7 @@ propose à l’Assemblée fédérale les modifications légales qu’impliquent 
 économies supplémentaires, en tenant compte du droit de participation des
 cantons prévu à l’art. 45 de la Constitution.
 
-Nouvelle teneur selon le ch. I 6 de la LF du 19 déc. 2003 sur le programme d’allégement
+Nouvelle teneur selon le ch. I 6 de la LF du 19 déc. 2003 sur le programme d'allégement
 budgétaire 2003, en vigueur depuis le 1er avril 2004 (RO 2004 1633 1647; FF 2003 5091).
 
 7
@@ -697,9 +697,9 @@ Loi fédérale
 
 2 L’Administration fédérale des finances gère les trésoreries centrales de la Confédé-
 
-ration, des Chemins de fer fédéraux et du domaine des EPF.16 Elle veille à assurer en
-tout temps la solvabilité de la Confédération et de ses entreprises et établissements.
-Les prêts et les avances accordés aux entreprises et établissements de la Confédération par la trésorerie centrale de la Confédération doivent être englobés dans la fortune financière.
+ration, des Chemins de fer fédéraux, de la Poste Suisse et du domaine des EPF.16
+Elle veille à assurer en tout temps la solvabilité de la Confédération et de ses entreprises et établissements. Les prêts et les avances accordés aux entreprises et établissements de la Confédération par la trésorerie centrale de la Confédération doivent
+être englobés dans la fortune financière.
 3 Les fonds remis par les entreprises et établissements de la Confédération à l’Ad-
 
 ministration fédérale des finances ainsi que les prêts que celle-ci leur accorde portent
@@ -748,7 +748,7 @@ capitaux pour assurer la solvabilité de la Confédération et des établissemen
 
 Nouvelle teneur selon l’art. 40 al. 2 ch. 1 de la loi du 4 oct. 1991 sur les EPF
 (RS 414.110) dans la teneur de la LF du 21 mars 2003, en vigueur depuis le
-1er janv. 2004 (RO 2003 4265 4277, 2004 2143; FF 2002 3251).
+1er janv. 2004 (RO 2003 4265 4277; FF 2002 3251).
 Nouvelle teneur selon le ch. II de la LF du 7 oct. 1994, en vigueur depuis le
 1er juillet 1995 (RO 1995 836 840; FF 1994 II 709).
 Introduit par le ch. I de la LF du 18 déc. 1998 (RO 1999 2456; FF 1998 2677). Nouvelle

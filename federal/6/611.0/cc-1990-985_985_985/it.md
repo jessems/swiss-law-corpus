@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1990/985_985_985"
 title: "Legge federale del 6 ottobre 1989 sulle finanze della Confederazione (LFC)"
 short: "LFC"
 lang: "it"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/985_985_985/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1990-985_985_985-20040101-it-pdf-a.pdf"
+version: "2004-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/985_985_985/20040401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1990-985_985_985-20040401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle finanze della Confederazione
 611.0
 
 (LFC)
-del 6 ottobre 1989 (Stato 27 aprile 2004)
+del 6 ottobre 1989 (Stato 6 aprile 2004)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 85 numeri 1, 2 e 10 della Costituzione federale1,2
@@ -203,7 +203,7 @@ nati.
 
 7
 
-Testo rettificato dalla Commissione di redazione dell’AF [art. 33 LRC - RU 1974 1051].
+Testo rettificato dalla Commissione di redazione dell'AF [art. 33 LRC - RU 1974 1051].
 
 3
 
@@ -657,19 +657,20 @@ Amministrazione federale delle finanze
 
 al servizio di cassa, di pagamento e di contabilità e amministra gli attivi e i passivi
 della Confederazione e dei fondi speciali.
-2 Essa gestisce la tesoreria centrale della Confederazione, delle Ferrovie federali e
+2 Essa gestisce la tesoreria centrale della Confederazione, delle Ferrovie federali,
 
-del settore dei PF.16 Provvede per la continua solvibilità della Confederazione e
-delle aziende e istituti federali. I prestiti e gli anticipi concessi dalla tesoreria centrale della Confederazione alle aziende e agli istituti federali devono essere inclusi nel
-patrimonio finanziario.
+della Posta svizzera e del settore dei PF.16 Provvede per la continua solvibilità della
+Confederazione e delle aziende e istituti federali. I prestiti e gli anticipi concessi
+dalla tesoreria centrale della Confederazione alle aziende e agli istituti federali
+devono essere inclusi nel patrimonio finanziario.
 
 16
 
 10
 
 Nuovo testo giusta l’art. 40 cpv. 2 n. 1 della LF del 4 ott. 1991 sui PF (RS 414.110), nel
-testo della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265 4276,
-2004 2143; FF 2002 3125).
+testo della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265 4276; FF 2002
+3125).
 
 611.0
 
@@ -737,10 +738,7 @@ Introdotto dal n. I della LF del 18 giu. 1999, in vigore dal 1° gen. 2000
 Gestione finanziaria
 
 Capitolo 7: Compilazione dei conti in casi speciali20
-Art. 37
-
-...21
-
+Art. 37 ...21
 Le finanze e la contabilità delle aziende e degli istituti federali non autonomi devono
 essere conformi, salvi restando i principi generali (art. 2 e 3), alle esigenze dell’esercizio. I conti devono essere compilati in modo che sia possibile verificarne con sicurezza e compiutezza lo stato patrimoniale, i debiti, i crediti e il risultato d’esercizio.
 Art. 3822
