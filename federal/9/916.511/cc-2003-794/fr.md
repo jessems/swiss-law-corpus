@@ -4,8 +4,8 @@ sr: "916.511"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/794"
 title: "Ordonnance de l'OFAG du 2 décembre 2003 concernant les pays exemptés de la déclaration obligatoire selon l'ordonnance agricole sur la déclaration (Liste des pays OAgrD)"
 lang: "fr"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/794/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-794-20040101-fr-pdf-a.pdf"
+version: "2004-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/794/20040601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-794-20040601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance de l’OFAG
 concernant les pays exemptés de la déclaration obligatoire
 selon l’ordonnance agricole sur la déclaration
 (Liste des pays OAgrD)
-du 2 décembre 2003 (Etat le 30 décembre 2003)
+du 2 décembre 2003 (Etat le 22 juin 2004)
 
 L’Office fédéral de l’agriculture,
 vu l’art. 7, al. 1, de l’ordonnance agricole du 26 novembre 2003 sur la déclaration1,
@@ -68,7 +68,7 @@ RS 916.51
 
 Agriculture
 
-Annexe 1
+Annexe 12
 (art. 2)
 Pays
 
@@ -108,7 +108,7 @@ Afrique du Sud
 
 Australie
 
-Botswana
+2
 
 2
 
@@ -175,21 +175,11 @@ volaille domestique
 
 hormones
 
-bovins, chevaux,
-moutons, chèvres,
-porcs, volaille
-domestique, lapins
-domestiques, gibier
-d’élevage à onglons
-
-hormones
-
-Statutory Instrument
-No. 103 of 1987
-
 chèvres, porcs, volaille hormones
 domestique, lapins
 domestiques
+
+Mise à jour selon le ch. I de l'O de l'OFAG du 1er juin 2004 (RO 2004 2977).
 
 916.511
 
@@ -203,6 +193,20 @@ Catégorie animale
 
 Interdiction
 équivalente pour
+
+Botswana
+
+Statutory Instrument
+No. 103 of 1987
+
+bovins, chevaux,
+moutons, chèvres,
+porcs, volaille
+domestique, lapins
+domestiques, gibier
+d’élevage à onglons
+
+hormones
 
 Brésil
 
@@ -278,7 +282,7 @@ chevaux, chèvres,
 gibier d’élevage à
 onglons
 
-hormones
+SPAM
 
 Chine
 
@@ -310,6 +314,21 @@ d’élevage à onglons
 
 hormones
 
+3
+
+916.511
+
+Agriculture
+
+Pays
+
+Base légale
+
+Catégorie animale
+
+Interdiction
+équivalente pour
+
 Etats-Unis
 
 Center for Veterinary
@@ -330,21 +349,6 @@ domestique
 
 hormones
 
-3
-
-916.511
-
-Agriculture
-
-Pays
-
-Base légale
-
-Catégorie animale
-
-Interdiction
-équivalente pour
-
 Hongrie
 
 Annexe 1 du règlement du
@@ -357,19 +361,18 @@ aliments pour animaux et règlement se rapportant à l’exécution
 chevaux, chèvres, gibier hormones et
 d’élevage à onglons
 SPAM
-bovins, moutons, porcs, hormones
-volaille domestique,
-lapins domestiques
 
-Common decree of the Minister bovins, moutons,
-of Agriculture and Rural
-porcs, volaille
-Development and the Minister of domestique,
+Common decree of the Minister
+of Agriculture and Rural Development and the Minister of
 Environmental Protection and
-issus de la production
 Water No: 82/2002. (IX. 4.)
-biologique
 FVM-KvVM
+
+bovins, moutons,
+porcs, volaille
+domestique,
+issus de la production
+biologique
 
 hormones et
 SPAM
@@ -427,7 +430,21 @@ hormones
 
 Paraguay
 
+4
+
 Decree No 19.268/06/66
+
+bovins, moutons, porcs, hormones
+volaille domestique,
+lapins domestiques
+
+916.511
+
+Pays exemptés de la déclaration obligatoire
+
+Pays
+
+Base légale
 
 Pologne
 
@@ -441,11 +458,18 @@ et médicinaux admis dans
 d’élevage, gibier
 l’alimentation animale
 d’élevage à onglons
+
+République
+tchèque
+
+Catégorie animale
+
+Interdiction
+équivalente pour
+
 Article 4 de la loi du
 23 août 2001 sur les aliments
 pour animaux
-
-4
 
 bovins, moutons,
 porcs, poules à
@@ -454,22 +478,6 @@ l’engrais, dindes
 domestiques
 
 hormones
-
-916.511
-
-Pays exemptés de la déclaration obligatoire
-
-Pays
-
-Base légale
-
-Catégorie animale
-
-Interdiction
-équivalente pour
-
-République
-tchèque
 
 Annex No. 14 to Decree
 No. 451/2000 Coll.
@@ -485,8 +493,7 @@ d’élevage, gibier
 d’élevage à onglons
 bovins, porcs, poules à hormones
 l’engrais, dindes à
-l’engrais, lapins
-domestiques
+l’engrais, lapins domestiques
 
 Act No. 242 from 29 July 2000
 
@@ -529,6 +536,40 @@ d’élevage à onglons
 
 SPAM
 
+Uruguay
+
+Decree 915/988
+Decree 328/93
+
+chevaux
+
+hormones
+et SPAM
+
+Decree 915/988
+
+bovins, moutons,
+hormones
+chèvres, porcs, volaille
+domestique, lapins
+domestiques, gibier
+d’élevage à onglons
+
+5
+
+916.511
+
+Agriculture
+
+Pays
+
+Base légale
+
+Catégorie animale
+
+Interdiction
+équivalente pour
+
 Zimbabwe
 
 Control of Goods
@@ -542,11 +583,11 @@ domestique
 
 hormones
 
-5
+6
 
 916.511
 
-Agriculture
+Pays exemptés de la déclaration obligatoire
 
 Annexe 2
 (art. 3)
@@ -555,6 +596,9 @@ Pays
 Base légale
 
 Catégorie animale
+
+Interdiction
+équivalente pour
 
 Allemagne
 Autriche
@@ -588,7 +632,10 @@ batteries
 issues de la production
 biologique
 
-6
+7
 
-Interdiction
-équivalente pour
+916.511
+
+8
+
+Agriculture
