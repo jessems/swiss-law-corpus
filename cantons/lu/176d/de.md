@@ -1,0 +1,32 @@
+---
+jurisdiction: "LU"
+number: "176d"
+title: "Grossratsbeschluss über die Genehmigung der Vereinigung der Bürgergemeinde Werthenstein mit ihrer Einwohnergemeinde"
+lang: "de"
+version: "1994-03-21"
+source: "https://www.lexfind.ch/tolv/56493/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/10639"
+format: "pdf"
+---
+
+Grossratsbeschluss
+über die Genehmigung der Vereinigung der Bürgergemeinde Werthenstein mit ihrer Einwohnergemeinde
+vom 21. März 1994 *
+Der Grosse Rat des Kantons Luzern,
+gestützt auf § 24 a Absatz 2 des Gemeindegesetzes vom 9. Oktober 1962 1,
+nach Einsicht in die Botschaft des Regierungsrates vom 18. Januar 1994 2,
+
+beschliesst:
+
+1. Der Beschluss der Bürgergemeinde Werthenstein über die Vereinigung mit der Einwohnergemeinde wird genehmigt.
+2. Der Grossratsbeschluss ist zu veröffentlichen.
+
+Luzern, 21. März 1994
+
+Im Namen des Grossen Rates
+Der Präsident: Anton F. Steffen
+Der Staatsschreiber: Viktor Baumeler
+
+* K 1994 829 und G 1994 55
+1 SRL Nr. 150
+2 Erscheint in den Verhandlungen des Grossen Rates 1994.
