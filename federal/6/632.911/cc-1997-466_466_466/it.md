@@ -4,8 +4,8 @@ sr: "632.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/466_466_466"
 title: "Ordinanza del 29 gennaio 1997 concernente le aliquote di dazio preferenziali a favore dei Paesi in sviluppo (Ordinanza sulle preferenze tariffali)"
 lang: "it"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/466_466_466/20000101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-466_466_466-20000101-it-pdf-a.pdf"
+version: "2001-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/466_466_466/20010401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-466_466_466-20010401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ a favore dei Paesi in sviluppo
 632.911
 
 (Ordinanza sulle preferenze tariffali)
-del 29 gennaio 1997 (Stato 1° febbraio 2000)
+del 29 gennaio 1997 (Stato 13 marzo 2001)
 
 Il Consiglio federale svizzero,
 visto il decreto del 9 ottobre 1981 sulle preferenze tariffali1,
@@ -26,18 +26,14 @@ Art. 1
 
 Oggetto e campo di applicazione
 
-Per i prodotti originari provenienti da Paesi in sviluppo giusta l'allegato 2 vengono
-applicate le aliquote di dazio preferenziali giusta l'allegato 1.
-Art. 2
+Per i prodotti originari provenienti da Paesi in sviluppo giusta l’allegato 2 vengono
+applicate le aliquote di dazio preferenziali giusta l’allegato 1.
+Art. 22
 
 Esclusione
 
-1 Il 1° marzo 1998 i Paesi elencati nell'allegato 2, parte 3, verranno esclusi dalla
-
-concessione di preferenze tariffali per i Paesi in sviluppo.
-2 Il Segretariato di Stato dell'economia (Seco)2 esterna informa i Paesi in questione
-
-sull'imminente esclusione.
+Dal 1° aprile 2001 al 31 marzo 2004, ai Paesi elencati nell’allegato 2 parte 3 sono
+concesse le stesse preferenze tariffali dei Paesi elencati nell’allegato 2 parte 2.
 Art. 3
 
 Contingenti doganali
@@ -60,7 +56,7 @@ Limitazione
 
 Zucchero di canna greggio
 
-5000
+70004
 
 solo a uso commestibile, non
 per raffinazione
@@ -69,10 +65,13 @@ RU 1997 466
 1
 RS 632.91
 2
-Nuova denominazione giusta l'art. 21 n. 6 dell'O del 17 nov. 1999, in vigore dal 1° lug.
-1999 (RU 2000 187).
+Nuovo testo giusta il n. I dell'O del 31 gen. 2001, in vigore dal 1° apr. 2001 (RU 2001
+720).
 3
 RS 632.10 allegato
+4
+Nuovo testo giusta il n. I dell'O del 31 gen. 2001, in vigore dal 1° apr. 2001 (RU 2001
+720).
 
 1
 
@@ -118,7 +117,7 @@ fino a 5 litri
 
 2 Se la situazione di mercato lo esige e dopo aver sentito il Dipartimento federale
 
-delle finanze, il Dipartimento federale dell’economia4 può modificare i contingenti
+delle finanze, il Dipartimento federale dell’economia5 può modificare i contingenti
 per merci delle voci 1201, 1202, 1203 e 1206 nonché ex 1507, ex 1508, ex 1512 ed
 ex 1513; i contingenti non possono superare complessivamente le 5000 tonnellate.
 Art. 4
@@ -145,7 +144,7 @@ Sdoganamento all'importazione
 
 Per lo sdoganamento all'importazione valgono le disposizioni procedurali della legislazione doganale.
 
-4
+5
 
 2
 
@@ -161,31 +160,36 @@ Art. 6
 Regole d’origine, assistenza amministrativa e cooperazione amministrativa
 
 Per le regole d’origine, l’assistenza amministrativa e la cooperazione amministrativa
-vale l’ordinanza del 17 aprile 19965 sulle regole d’origine.
+vale l’ordinanza del 17 aprile 19966 sulle regole d’origine.
 Art. 7
 
 Abrogazione e modifica del diritto vigente
 
-1. L’ordinanza del 26 maggio 19826 concernente le aliquote di dazio preferenziali a
+1. L’ordinanza del 26 maggio 19827 concernente le aliquote di dazio preferenziali a
 favore dei Paesi in sviluppo è abrogata.
-2. L'ordinanza del 18 ottobre 19957 concernente i contributi all'esportazione di prodotti agricoli trasformati è modificata come segue:
+2. L'ordinanza del 18 ottobre 19958 concernente i contributi all'esportazione di prodotti agricoli trasformati è modificata come segue:
 Art. 1 cpv. 2
 ...
 Art. 8
 
-Entrata in vigore e durata di validità
+Entrata in vigore9
 
 1 La presente ordinanza entra in vigore il 1° marzo 1997.
-2 L'allegato 2, parte 3, è valido fino al 28 febbraio 1998.
+2 ...10
 
-5
 6
 7
+8
+9
+10
 
 RS 946.39
 [RU 1982 1050, 1987 279, 1992 1594, 1993 18 art. 5 n. 2 1482 art. 5 n. 2 2272 art. 5 n.
 2, 1995 2742 4932 art. 3 n. 11 5457]
 RS 632.111.723. Le modificazioni qui appresso sono inserite nell’O menzionata.
+Nuovo testo giusta il n. I dell'O del 31 gen. 2001, in vigore dal 1° apr. 2001 (RU 2001
+720).
+Abrogato dal n. I dell'O del 31 gen. 2001 (RU 2001 720).
 
 3
 
@@ -193,9 +197,9 @@ RS 632.111.723. Le modificazioni qui appresso sono inserite nell’O menzionata.
 
 Ordinamento tariffale a favore dei Paesi in sviluppo
 
-Allegato 18
+Allegato 111
 
-8
+11
 
 4
 
@@ -207,18 +211,17 @@ presso la Direzione generale delle dogane, 3003 Berna.
 
 Ordinanza sulle preferenze tariffali
 
-Allegato 29
+Allegato 212
 
 Parte 1:
 Elenco dei Paesi e territori in sviluppo cui sono accordate
 le aliquote di dazio preferenziali
 Europa
-Albania
-Bosnia-Erzegovina
 Croazia
+Macedonia
+Jugoslavia, Repubblica federale
 
 Gibilterra
-Macedonia
 Malta
 
 Stati della CSI
@@ -259,7 +262,7 @@ Ghana
 Gibuti
 Guinea
 Guinea-Bissau
-9
+12
 
 Kenya
 Lesotho
@@ -288,8 +291,8 @@ Swaziland
 Tanzania
 
 Aggiornato giusta il n. I dell’O del 28 set. 1998 (RU 1998 2679), il n. I dell'O del 14 giu.
-1999 (RU 1999 1694) e il n. I dell'O del 5 ott. 1998, in vigore dal 1° dic. 1999 (RU 1999
-3584).
+1999 (RU 1999 1694), il n. I dell'O del 5 ott. 1998, in vigore dal 1° dic. 1999 (RU 1999
+3584) e il n. II dell'O del 31 gen. 2001, in vigore dal 1° apr. 2001 (RU 2001 720).
 
 5
 
@@ -315,7 +318,7 @@ Bangladesh
 Bhutan
 Brunei
 Campucea
-Cina a)10
+Cina a)13
 Corea (Nord) b)
 Filippine
 Giordania
@@ -363,7 +366,7 @@ Georgia del Sud e Isole Sandwich
 Giamaica
 Grenada
 
-10
+13
 
 6
 
@@ -484,32 +487,14 @@ Tuvalu
 Vanuatu
 
 Parte 3:
-Elenco dei Paesi ai quali a partire dal 1° marzo 1988 non verranno più
-accordate le aliquote di dazio preferenziali nell'ambito dei Paesi in
-sviluppo
-Europa
-Cipro
-Asia
-Emirati arabi uniti
-Brunei
-Hong-Kong c)
-Corea (Sud) c)
-
-Kuwait
-Qatar
-Singapore
-
-America
-Bahamas
-Bermude
-Caiman, Isole
-
-Falkland, Isole
-Messico
-
+Elenco dei Paesi ai quali dal 1° aprile 2001 al 31 marzo 2004 sono
+concesse le stesse preferenze tariffali dei Paesi in sviluppo più poveri
+(PMA)
+Albania
+Bosnia-Erzegovina
 Note
 a) Le aliquote di dazio preferenziali dei capitoli da 50 a 64 della tariffa delle dogane
-svizzere11 (materie tessili, lavori di dette materie e calzature) e 9405.9912 (paralumi) non
+svizzere14 (materie tessili, lavori di dette materie e calzature) e 9405.9912 (paralumi) non
 sono applicabili ai prodotti provenienti da questo Paese, eccettuate le merci delle voci
 5001.0000, 5002.0000, ex 5007.2010 (pongées, hubutai, honan, shantung, corah e tessuti
 simili dell'Estremo Oriente, di seta pura non mista con borra di seta, con cascami di borra
@@ -528,7 +513,7 @@ L'aliquota di dazio preferenziale della voce 2101.1100/1210 (estratti, essenze e
 di caffè e preparazioni a base di questi estratti, essenze e concentrati) della tariffa delle dogane svizzere, ammonta a fr. 144.50 per 100 kg peso lordo per i prodotti provenienti da
 questo paese.
 
-11
+14
 
 8
 
