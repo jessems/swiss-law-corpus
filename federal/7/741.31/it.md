@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1959/1271_1321_1317"
 title: "Ordinanza del 20 novembre 1959 sull'assicurazione dei veicoli (OAV)"
 short: "OAV"
 lang: "it"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/1271_1321_1317/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1959-1271_1321_1317-20050101-it-pdf-a.pdf"
+version: "2005-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/1271_1321_1317/20050301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1959-1271_1321_1317-20050301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’assicurazione dei veicoli
 741.31
 
 (OAV)1
-del 20 novembre 1959 (Stato 3 febbraio 2004)
+del 20 novembre 1959 (Stato 8 marzo 2004)
 
 Il Consiglio federale svizzero,
 visti gli articoli 25, 64, 67 capoverso 3, 70 capoverso 3, 72 capoverso 1,
@@ -189,9 +189,8 @@ a.
 dalle imprese d’assicurazione autorizzate a esercitare in Svizzera l’assicurazione di responsabilità civile per i veicoli a
 motore in virtù della legislazione federale concernente la vigilanza delle imprese d’assicurazione;
 
-b.11 dalla Posta Svizzera per i veicoli della Confederazione muniti
-di licenze di circolazione e di targhe di controllo cantonali e
-non assicurati presso un’impresa d’assicurazioni.
+b.11 dall’Amministrazione federale e dalla Posta svizzera per i veicoli della Confederazione che non sono assicurati presso
+un’impresa di assicurazioni.
 
 9
 10
@@ -199,7 +198,8 @@ non assicurati presso un’impresa d’assicurazioni.
 
 Nuovo testo giusta il n. I del DCF del 5 set. 1967, in vigore dal 1° gen. 1968 (RU 1967 1329).
 Introdotto dal n. I dell’O del 1° lug. 1992 (RU 1992 1338).
-Nuovo testo giusta il n. II 46 dell’O del 1° dic. 1997, in vigore dal 1° gen. 1998 (RU 1997 2779).
+Nuovo testo giusta il n. II 2 dell'all. all’O del 23 feb. 2005 concernente i veicoli della
+Confederazione e i loro conducenti (RS 741.31).
 
 3
 
@@ -1661,6 +1661,7 @@ quella prevista se l’incidente fosse stato cagionato da un veicolo svizzero. �
 101
 102
 103
+104
 105
 106
 107
@@ -1673,7 +1674,8 @@ Nuovo testo giusta il n. I dell’O del 9 dic. 2002, in vigore dal 1° feb. 2003
 (RU 2003 136).
 Nuovo testo giusta il n. I dell’O del 9 dic. 2002, in vigore dal 1° feb. 2003
 (RU 2003 136).
-104 Fussnotentext
+Nuovo testo giusta il n. I dell’O del 9 dic. 2002, in vigore dal 1° feb. 2003
+(RU 2003 136).
 Nuovo testo giusta il n. I dell’O del 9 dic. 2002, in vigore dal 1° feb. 2003
 (RU 2003 136).
 Nuovo testo giusta il n. I dell’O del 9 dic. 2002, in vigore dal 1° feb. 2003
@@ -3181,6 +3183,8 @@ prestazioni supplementari.
 all’assicurato al più 30 giorni prima della loro entrata in vigore. L’assicurato ha
 successivamente il diritto di disdire il contratto. L’assicuratore deve menzionare
 questo diritto dio disdetta nella notifica di aumento dei premi. La disdetta è valida se
+perviene all’assicuratore almeno un giorno prima dell’entrata in vigore dell’aumento
+dei premi.
 
 167
 168
@@ -3194,18 +3198,9 @@ RU 1992 1338
 RU 1967 1329
 RU 2004 649 (in vigore dal 1° nov. 2004).
 
+741.31
+
 Assicurazione dei veicoli
-
-741.31
-
-perviene all’assicuratore almeno un giorno prima dell’entrata in vigore dell’aumento
-dei premi.
-
-49
-
-741.31
-
-Circolazione stradale
 
 Allegato 1171
 
@@ -3234,6 +3229,8 @@ V. sost.
 
 V. mass.
 
+Posti
+
 Osservazioni
 Valido dal
 Data di scadenza
@@ -3254,15 +3251,13 @@ Motivo del cambiamento
 
 171
 
-50
-
 Nuovo testo giusta il n. II dell’O del 1° lug. 1992 (RU 1992 1338).
 
-Posti
+49
 
 741.31
 
-Assicurazione dei veicoli
+Circolazione stradale
 
 3. Le indicazioni seguenti dell’attestato d’assicurazione devono essere compilate
 dall’assicuratore:
@@ -3300,11 +3295,11 @@ dell’assicuratore
 
 – Data dell’entrata in vigore
 
-51
+50
 
 741.31
 
-Circolazione stradale
+Assicurazione dei veicoli
 
 B. Attestato d’assicurazione per imprese e manifestazioni
 1. Gli attestati d’assicurazione sono alti 21 cm e larghi 14,8 cm (formato A5). La
@@ -3431,11 +3426,11 @@ L’assicurazione stipulata in base alla polizza sopra citate è conforme alle
 disposizioni della legge federale del 19 dicembre 1958 sulla circolazione
 stradale.
 
-52
+51
 
 741.31
 
-Assicurazione dei veicoli
+Circolazione stradale
 
 C. Notificazioni agli assicuratori (art. 3a cpv. 4 lett. a e b)
 1. Le autorità d’ammissione trasmettono per scritto o per via elettronica le notificazioni di controllo (art. 3a cpv. 4 lett. a) e le notificazioni di ritiro dalla circolazione
@@ -3479,6 +3474,8 @@ Oltre alla notificazione del ritiro dalla circolazione:
 
 172
 
+52
+
 –
 
 Data del ritiro dalla circolazione
@@ -3490,12 +3487,9 @@ ritiro dalla circolazione)
 
 RU 2002 359
 
-53
+Assicurazione dei veicoli
 
 741.31
-
-Circolazione stradale
-
 Allegato 2173
 
 Immatricolazione provvisoria
@@ -3536,19 +3530,19 @@ n. I delle O del 1° lug. 1992 (RU 1992 1338) e del 22 nov. 1995, in vigore dal
 175 RS 741.51
 176 RU 1987 1388
 
-54
-
-Assicurazione dei veicoli
+53
 
 741.31
 
 3. Le marche di controllo sono rilasciate dei Cantoni.
 
-55
+54
+
+Circolazione stradale
 
 741.31
 
-Circolazione stradale
+Assicurazione dei veicoli
 
 Allegato 3177
 
@@ -3602,8 +3596,6 @@ Appenzello Esterno
 Appenzello Interno
 San Gallo
 
-177
-
 01
 02
 03
@@ -3637,21 +3629,22 @@ Vallese
 22
 23
 
+177
+
 Aggiornato giusta il n. I dell’O del 24 mag. 1989 (RU 1989 1189), il n. II 6 dell’all. 1
-all’O del 19 giu. 1995 conc. le esigenze tecniche per i veicoli stradali (RS 741.41),
-il n. II 46 dell’O del 1° dic. 1997 (RU 1997 2779) e il n. 2 dell’all. 1 all’O del 2 set. 1998
-(RU 1998 2352).
+all’O del 19 giu. 1995 conc. le esigenze tecniche per i veicoli stradali (RS 741.41), il n. 2
+dell’all. 1 all’O del 2 set. 1998 (RU 1998 2352) e il n. II 2 dell'all. all’O del 23 feb. 2005
+concernente i veicoli della Confederazione e i loro conducenti (RS 741.31).
 178 RU 1997 112
 
-56
+55
 
 741.31
-
-Assicurazione dei veicoli
-
 Grigioni
 Argovia
 Turgovia
+
+Circolazione stradale
 
 18
 19
@@ -3687,47 +3680,38 @@ bianca, le cui aste sono lunghe cm 2,3 e larghe cm 0,7 e, sotto di questa, le le
 previste nell’elenco riportato più sotto. Le lettere sono alte cm 1,8 e larghe cm 0,2.
 Nella parte inferiore del contrassegno, larga cm 2 e sprovvista di rivestimento colorato o ricoperta di colore chiaro, non riflettente, è iscritto in rilievo un numero di
 controllo di color nero o è impresso un piccolo numero non colorato (figura 2).
+56
+
+Assicurazione dei veicoli
+
+741.31
+
+Le targhe vengono rilasciate dai seguenti servizi:
+a.
+
+dalla Posta svizzera:
+per i velocipedi della Posta svizzera (targhe con la lettera P);
+per velocipedi delle imprese in regìa e degli uffici federali che non hanno
+contrassegni propri (targhe con le lettere PR).
+
+b.
+
+dalla Base logistica dell’esercito:
+per i velocipedi dell’equipaggiamento di base e per quelli dell’amministrazione militare (lettera M).
+
+c.
+
+dalla Direzione generale delle dogane:
+per i velocipedi dell’Amministrazione delle Dogane (targhe con le lettere
+ZD).
+
 57
 
 741.31
 
 Circolazione stradale
 
-Le targhe vengono rilasciate dai seguenti servizi:
-a.
-
-Unità servizi Trasporti della Posta svizzera:
-per i velocipedi della Posta svizzera (Lettera P);
-per i velocipedi delle imprese in regìa e degli uffici federali che non hanno
-contrassegni propri (lettere PR);
-
-b.
-
-Intendenza del materiale da guerra:
-per i velocipedi militari e quelli compresi nel materiale di corpo (lettera M);
-per i velocipedi dell’amministrazione militare federale e delle formazioni di
-guardie delle fortificazioni (lettere MV);
-
-c.
-
-Direzione generale delle dogane:
-per i velocipedi dell’Amministrazione delle dogane (lettere ZD).
-
-Figura 2
-
-179
-
-179
-
-58
-
-Sostituire PTT con P
-
-741.31
-
-Assicurazione dei veicoli
-
-Allegato 4180
+Allegato 4179
 
 Esigenze minime per il rilascio di licenze
 di circolazione collettive
@@ -3791,18 +3775,18 @@ responsabile nell’azienda:
 5 anni d’attività nel ramo o in un’officina di riparazioni,
 – 6 anni di attività professionale nel ramo o in un’officina di riparazione.
 
-180
+179
+
+58
 
 Abrogato dal n. I dell’O del 24 mag. 1989 (RU 1989 1189). Nuovo testo giusta il n. I
 dell’O del 1° lug. 1992 (RU 1992 1338).Aggiornato giusta il n. II 6 dell’all. 1 all’O del
 19 giu. 1995 conc. le esigenze tecniche per i veicoli stradali (RS 741.41) e giusta l’art. 1
 n. 6 dell’O del 22 giu. 1998, in vigore dal 1° gen. 1998 (RU 1998 1796).
 
-59
-
 741.31
 
-Circolazione stradale
+Assicurazione dei veicoli
 
 2.2
 
@@ -3870,13 +3854,12 @@ vendita annua di almeno
 – 20 quadricicli a motore o
 – 20 quadricicli leggeri a motore
 
-60
+59
 
 741.31
-
-Assicurazione dei veicoli
-
 3.22
+
+Circolazione stradale
 
 ulteriori licenze di circolazione collettive:
 numero di licenze di circolazione collettive ≤
@@ -3933,12 +3916,13 @@ una licenza di circolazione collettiva:
 lavori di riparazione rimunerati, che necessitano di corse di trasferimento di
 veicoli a motore o corse di prova, su almeno 50 veicoli all’anno;
 
-61
+60
 
 741.31
-4.22
 
-Circolazione stradale
+Assicurazione dei veicoli
+
+4.22
 
 licenze di circolazione collettive supplementari:
 numero di licenze di circolazione collettive ≤
@@ -4004,16 +3988,16 @@ necessitano di corse di trasferimento di veicoli a motore o di corse di prova,
 su 20 veicoli supplementari.
 5.3
 
-62
-
 Locali dell’azienda:
 – locale per la riparazione di almeno 2 veicoli,
 – area di stazionamento per almeno 5 altri veicoli e
 – ufficio con telefono.
 
+61
+
 741.31
 
-Assicurazione dei veicoli
+Circolazione stradale
 
 5.4
 
@@ -4083,11 +4067,11 @@ responsabile nell’azienda:
 d’attività nel ramo, o
 – 6 anni d’attività professionale nel ramo.
 
-63
+62
 
 741.31
 
-Circolazione stradale
+Assicurazione dei veicoli
 
 7.2
 
@@ -4160,16 +4144,15 @@ necessitano di corse di trasferimento di veicoli a motore o di corse di prova,
 su 30 veicoli supplementari.
 8.3
 
-64
-
 Locali dell’azienda:
 – locale per la riparazione di almeno 2 veicoli,
 – area di stazionamento per almeno 5 altri veicoli e
 – ufficio con telefono.
+63
 
 741.31
 
-Assicurazione dei veicoli
+Circolazione stradale
 
 8.4
 
@@ -4243,11 +4226,11 @@ meccanico d’automobili o riparatore di autoveicoli e complessivamente
 
 Portata dell’azienda per
 
-65
+64
 
 741.31
 
-Circolazione stradale
+Assicurazione dei veicoli
 
 10.21 una licenza di circolazione collettiva:
 lavori rimunerati che necessitano di corse di trasferimento di veicoli a motore o corse di prova, su almeno 50 veicoli all’anno;
@@ -4308,11 +4291,11 @@ settore veicoli a motore. Inoltre, per ciascuna licenza di circolazione colletti
 corse di trasferimento di veicoli a motore o di corse di prova su 50 veicoli
 supplementari.
 
-66
+65
 
 741.31
 
-Assicurazione dei veicoli
+Circolazione stradale
 
 11.3
 –
@@ -4374,11 +4357,11 @@ Installazioni aziendali:
 installazioni per una selleria di carrozzerie e tutti gli utensili necessari a
 un sellaio di carrozzerie.
 
-67
+66
 
 741.31
 
-Circolazione stradale
+Assicurazione dei veicoli
 
 13
 
@@ -4442,11 +4425,11 @@ Portata dell’azienda per
 14.21 una licenza di circolazione collettiva:
 lavori rimunerati che necessitano di corse di trasferimento di veicoli a motore o corse di prova, su almeno 50 veicoli all’anno;
 
-68
+67
 
 741.31
 
-Assicurazione dei veicoli
+Circolazione stradale
 
 14.22 licenze di circolazione collettive supplementari:
 numero di licenze di circolazione collettive ≤
@@ -4506,16 +4489,18 @@ corse di trasferimento di veicoli a motore o di corse di prova su 50 veicoli
 supplementari.di veicoli a motore o di corse di prova su 50 veicoli supplementari.
 15.3
 
+68
+
 Locali dell’azienda:
 – locale per la riparazione di almeno 2 veicoli,
 – area di stazionamento per almeno 5 altri veicoli e
 – ufficio con telefono.
-69
 
 741.31
-15.4
 
-Circolazione stradale
+Assicurazione dei veicoli
+
+15.4
 
 Installazioni aziendali:
 installazioni e utensili per montare odocronografi.
@@ -4581,11 +4566,11 @@ Portata dell’azienda per
 17.21 una licenza di circolazione collettiva:
 lavori rimunerati che necessitano di corse di trasferimento di veicoli a motore o corse di prova, su almeno 50 veicoli all’anno;
 
-70
+69
 
 741.31
 
-Assicurazione dei veicoli
+Circolazione stradale
 
 17.22 licenze di circolazione collettive supplementari:
 numero di licenze di circolazione collettive ≤
@@ -4646,17 +4631,17 @@ locale per la riparazione di almeno 2 veicoli.
 
 18.4
 
+70
+
 Installazioni aziendali:
 – installazioni e utensili per le riparazioni di veicoli,
 – elevatore o buca, caricabatterie, impianto per saldare, cric, macchina
 per montare e smontare pneumatici, apparecchio di equilibratura, apparecchio per controllare la geometria (piastra graduata), strumento omologato per misurare il gas di scarico, apparecchio ottico per regolare le
 luci.
 
-71
-
 741.31
 
-Circolazione stradale
+Assicurazione dei veicoli
 
 19
 
@@ -4709,13 +4694,13 @@ attività – non raggiunge però quella minima richiesta, può essere rilasciat
 minima prescritta per un solo tipo d’attività e se i locali e le installazioni soddisfano
 globalmente le esigenze fissate per ciascun tipo di attività.
 
-72
+71
 
 741.31
 
-Assicurazione dei veicoli
+Circolazione stradale
 
-Allegato 5181
+Allegato 5180
 (art. 10b)
 
 Autorizzazione provvisoria di circolazione in Svizzera
@@ -4748,7 +4733,9 @@ b.
 
 Data:
 
-181
+180
+
+72
 
 Assicuratore:
 
@@ -4782,11 +4769,9 @@ Firma (detentore):
 Abrogato dal n. II del DCF del 5 set. 1967 (RU 1967 1329). Nuovo testo giusta il n. I
 dell’O del 14 gen. 2004, in vigore dal 1° mar. 2004 (RU 2004 649).
 
-73
+Assicurazione dei veicoli
 
 741.31
-
-Circolazione stradale
 
 Osservazione: Conformemente all’articolo 10b capoverso 1 dell’ordinanza sull’assicurazione dei veicoli, il formulario compilato in modo veritiero deve essere conservato nei veicoli che possono essere utilizzati prima del rilascio della licenza di
 circolazione. L’autorizzazione provvisoria di circolazione è valida per la circolazione in Svizzera sino al rilascio della licenza di circolazione, ma al massimo per
@@ -4794,4 +4779,10 @@ circolazione. L’autorizzazione provvisoria di circolazione è valida per la ci
 veicoli a motore e per i rimorchi immatricolati provvisoriamente o utilizzati con
 licenze temporanee.
 
+73
+
+741.31
+
 74
+
+Circolazione stradale

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1959/1271_1321_1317"
 title: "Ordonnance du 20 novembre 1959 sur l'assurance des véhicules (OAV)"
 short: "OAV"
 lang: "fr"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/1271_1321_1317/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1959-1271_1321_1317-20050101-fr-pdf-a.pdf"
+version: "2005-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/1271_1321_1317/20050301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1959-1271_1321_1317-20050301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’assurance des véhicules
 741.31
 
 (OAV)1
-du 20 novembre 1959 (Etat le 30 mars 2004)
+du 20 novembre 1959 (Etat le 8 mars 2005)
 
 Le Conseil fédéral suisse,
 vu les art. 25, 64, 67, al. 3, 70, al. 3, 72, al. 1, 74, al. 3, 76, al. 3 et 5, 76a, al. 5, 76b,
@@ -36,7 +36,7 @@ applicables à tous les véhicules automobiles, sous réserve des art. 37 et
 2 Sont
 
 réservées les dispositions particulières de la loi fédérale du
-29 mars 19505 sur les entreprises de trolleybus.
+29 mars 1950 sur les entreprises de trolleybus5.
 
 Art. 2
 Remorques
@@ -197,9 +197,8 @@ en Suisse l’assurance-responsabilité civile pour véhicules
 automobiles en vertu de la législation fédérale concernant la
 surveillance des entreprises en matière d’assurance;
 
-b.11 Par La Poste Suisse pour les véhicules de la Confédération qui,
-sans être assurés auprès d’une compagnie d’assurances, sont au
-bénéfice d’un permis cantonal de circulation et munis de plaques cantonales.
+b.11 Par l'administration fédérale et La Poste Suisse pour les véhicules de la Confédération qui ne sont pas assurés auprès d'une
+compagnie d'assurances.
 9
 10
 11
@@ -207,8 +206,8 @@ bénéfice d’un permis cantonal de circulation et munis de plaques cantonales.
 Nouvelle teneur selon le ch. I de l’ACF du 5 sept. 1967, en vigueur depuis le
 1er janv. 1968 (RO 1967 1336 1532).
 Introduit par le ch. I de l’O du 1er juillet 1992 (RO 1992 1338).
-Nouvelle teneur selon le ch. II 46 de l’O du 1er déc. 1997, en vigueur depuis le
-1er janv. 1998 (RO 1997 2779).
+Nouvelle teneur selon le ch. II 2 de l'annexe à l'O du 23 fév. 2005 concernant les véhicules
+automobiles de la Confédération et leurs conducteurs (RS 514.31).
 
 3
 
@@ -375,8 +374,8 @@ suisses ne peut être utilisé pour cause de détérioration, de réparation,
 de revision, de transformation, etc., et que le véhicule de remplacement est en parfait état de fonctionnement.22
 3 Pour le contrôle subséquent des véhicules de remplacement, l’art. 33
 
-de l’ordonnance du 19 juin 199523 concernant les exigences techniques
-requises pour les véhicules routiers (OETV) est applicable par analogie.24
+de l’ordonnance du 19 juin 1995 concernant les exigences techniques
+requises pour les véhicules routiers (OETV)23 est applicable par analogie.24
 4 Seul peut être admis comme véhicule de remplacement:
 
 21
@@ -468,7 +467,7 @@ Procédure, délai
 
 1 L’autorisation d’utiliser un véhicule de remplacement n’est délivrée
 
-que si le permis de circulation du véhicule à remplacer est remis a
+que si le permis de circulation du véhicule à remplacer est remis à
 l’autorité.
 
 25
@@ -1196,7 +1195,7 @@ l’accident ou de la panne à l’atelier de réparation le plus proche ou à l
 
 plaques professionnelles ne peuvent être fixées qu’à des véhicules
 dédouanés et dont l’impôt prélevé conformément à la loi du 21 juin
-199667 sur l’imposition des véhicules automobiles a été acquitté. Dans
+1996 sur l’imposition des véhicules automobiles67 a été acquitté. Dans
 le cas de à l’al. 4, let. a, les plaques professionnelles peuvent être
 fixées à des véhicules non dédouanés ou non imposés dans la mesure
 où les pièces transportées sont destinées à des travaux sur le véhicule.68
@@ -3153,9 +3152,9 @@ Dès leur entrée en vigueur, les dispositions de la présente ordonnance
 abrogent les anciennes prescriptions correspondantes, notamment
 l’art. 28 du règlement d’exécution de la loi fédérale du 15 mars 1932
 sur la circulation des véhicules automobiles et des cycles, du 25 novembre 1932157, de même que l’arrêté du Conseil fédéral du 29 janvier
-1957158 concernant la réparation des dommages causés par des véhicules automobiles étrangers et l’arrêté du Conseil fédéral du 6 juin
-1958159 concernant les permis de circulation collectifs pour véhicules
-automobiles et remorques.
+1957 concernant la réparation des dommages causés par des véhicules
+automobiles étrangers158 et l’arrêté du Conseil fédéral du 6 juin 1958
+concernant les permis de circulation collectifs pour véhicules automobiles et remorques159.
 Art. 76a160
 
 Exceptions,
@@ -3347,9 +3346,8 @@ qui se produisent à partir du 1er janvier 2005.
 2 L’assureur a le droit d’adapter les primes si la présente modification l’oblige à
 
 fournir une prestation supplémentaire.
-3 Les augmentations de primes visés à l’al. 2 doivent être notifiées par écrit à l’assuré
 
-30 jours au plus tard avant leur entrée en vigueur. L’assuré a ensuite le droit de résilier le contrat. L’assureur est tenu de mentionner ce droit de résiliation dans la notifi165
+165
 166
 167
 168
@@ -3365,7 +3363,9 @@ Assurance des véhicules
 
 741.31
 
-cation de l’augmentation de la prime. La résiliation est valable si elle parvient à
+3 Les augmentations de primes visés à l’al. 2 doivent être notifiées par écrit à l’assuré
+
+30 jours au plus tard avant leur entrée en vigueur. L’assuré a ensuite le droit de résilier le contrat. L’assureur est tenu de mentionner ce droit de résiliation dans la notification de l’augmentation de la prime. La résiliation est valable si elle parvient à
 l’assureur au plus tard la veille de l’entrée en vigueur de l’augmentation de la prime.
 
 51
@@ -3514,11 +3514,11 @@ Macchine per la
 costruzione di strade
 
 Gültig ab/
-Valable des/
+Valable dès/
 Valido dal:
 
 Gültig ab/
-Valable des/
+Valable dès/
 Valido dal:
 
 Art. 30
@@ -3531,7 +3531,7 @@ Montants d’assurance:
 Somme assicurate:
 
 Gültig ab:
-Valable des:
+Valable dès:
 Valido dal:
 
 Machines pour la
@@ -3552,7 +3552,7 @@ Veicoli di fabbrica
 circolanti su strade
 pubbliche
 Gültig ab/
-Valable des/
+Valable dès/
 Valido dal:
 
 Rennen – Course de vitesse – Gara di velocità
@@ -3594,7 +3594,8 @@ Lieu et date
 schrift des Versicherers
 Luogo e date
 über den Strassenverkehr.
-L’assurance conlure sur la base de la police indiquée ci-dessus est conformes aux exigences des dispositions de la loi fédérale du 19 décembre 1958
+L’assurance conlue sur la base de la police indiquée ci-dessus est conforme
+aux exigences des dispositions de la loi fédérale du 19 décembre 1958
 sur la circulation routière.
 L’assicurazione stipulata in base alla polizza sopra citate è conforme alle
 disposizioni della legge federale del 19 dicembre 1958 sulla circolazione
@@ -3606,7 +3607,7 @@ stradale.
 
 Assurance des véhicules
 
-C. Avis à l’assureur (art. 3a, 4e al., let. a et b)
+C. Avis à l’assureur (art. 3a, al. 4, let. a et b)
 1. Les autorités d’admission transmettent les avis de contrôle (art. 3a, al. 4, let. a) et
 les avis de retraits de la circulation (art. 3, al. 4, let. b) soit par écrit soit par voie
 électronique. Les données figurant sur ces avis sont reproduites de manière uniforme
@@ -3674,9 +3675,9 @@ les caractères, aux prescriptions en vigueur pour les autres plaques de contrô
 (art. 83 et 85 OAC171). L’Office fédéral des routes peut autoriser l’utilisation
 d’autres matériaux.
 3. Les plaques pour l’immatriculation provisoire des véhicules automobiles sont
-munies, après le numéro de contrôle, d’une bande verticale rouge en relief. Les plaques des véhicules non dédouanés sont en outre munis de la lettre «Z».172 Sur la plaque avant pour voitures automobiles et sur la plaque pour motocycles et motocycles
-légers, la bande rouge a une largeur de 33 mm et une hauteur de 67 mm, sur la
-plaque arrière des voitures automobiles, une largeur de 36 mm et une hauteur
+munies, après le numéro de contrôle, d’une bande verticale rouge en relief. Les plaques des véhicules non dédouanés sont en outre munies de la lettre «Z».172 Sur la
+plaque avant pour voitures automobiles et sur la plaque pour motocycles et motocycles légers, la bande rouge a une largeur de 33 mm et une hauteur de 67 mm, sur
+la plaque arrière des voitures automobiles, une largeur de 36 mm et une hauteur
 de 75 mm.
 4. L’année précédant l’année d’échéance est estampée sur la bande rouge.
 
@@ -3755,8 +3756,9 @@ d’assurance conclu par une association, «6», du contrat individuel d’assur
 
 Mise à jour selon le ch. I de l’O du 24 mai 1989 (RO 1989 1189), le ch. II 6 de l’annexe 1
 à l’O du 19 juin 1995 concernant les exigences techniques requises pour les véhicules
-routiers (RS 741.41), le ch. II 46 de l’O du 1er déc. 1997 (RO 1997 2779) et le ch. 2 de
-l’annexe 1 à l’O du 2 sept. 1998 (RO 1998 2352).
+routiers (RS 741.41), le ch. 2 de l’annexe 1 à l’O du 2 sept. 1998 (RO 1998 2352) et
+le ch. II 2 de l'annexe à l'O du 23 fév. 2005 concernant les véhicules automobiles de
+la Confédération et leurs conducteurs (RS 514.31).
 174 RO 1997 112
 
 58
@@ -3831,53 +3833,47 @@ prévoir un numéro de série distinct pour chaque numéro d’assurance.
 7. L’Office fédéral des routes peut fixer d’autres exigences dans des instructions,
 notamment quant au matériau utilisé pour la fabrication de la vignette.
 
+B. Signes distinctifs pour les cycles de la Confédération
 59
 
 741.31
 
 Circulation routière
 
-B. Signes distinctifs pour les cycles de la Confédération
-Ces signes distinctifs ont 8 cm de hauteur sur 5 cm de largeur. Ils sont en métal. La
+Ces signes distinctifs ont 8 cm de hauteur et 5 cm de largeur. Ils sont en métal. La
 partie supérieure de la plaquette est recouverte sur une hauteur de 6 cm d’une
 matière réfléchissante rouge sur laquelle figure en relief une croix fédérale blanche
 formée de deux bandes longues de 2,3 cm et larges de 0,7 cm. Juste au-dessous de la
 croix figurent, également en relief, les lettres prévues dans la liste qui suit. Ces
 caractères ont une hauteur de 1,8 cm et une largeur de 0,2 cm. La partie inférieure de
-la plaquette comporte une bande de 2 cm de hauteur, dépourvue de couleur ou recouverte d’une couleur claire non réfléchissante, sur laquelle un numéro de contrôle noir
-est marqué en relief ou un plus petit numéro gravé sans couleur (figure 2).
-Les signes distinctifs seront délivrés par les services suivants:
+la plaquette comporte une bande de 2 cm de hauteur, dépourvue de couleur ou recouverte d’une couleur claire non réfléchissante, sur laquelle un numéro de contrôle
+noir est marqué en relief ou un plus petit numéro gravé sans couleur (figure 2).
+Les signes distinctifs sont délivrés par les services suivants:
 a.
 
-Par l’unité de services Transports de La Poste Suisse:
+par La Poste Suisse:
 pour les cycles de La Poste Suisse (lettre P);
 pour les cycles des entreprises de régie et pour les services fédéraux qui
-n’ont pas de signes propres (lettres PR);
+n’ont pas de signe propre (lettres PR).
 
 b.
 
-Intendance du matériel de guerre:
-pour les cycles militaires et les cycles du matériel de corps (lettre M);
-pour les cycles de l’administration militaire et des formations de gardes-fortifications (lettres MV);
+par la Base logistique de l’armée:
+pour les cycles de l’équipement de base et pour les cycles de l’administration
+militaire (lettre M).
 
 c.
 
-Direction générale des douanes:
+par la Direction générale des douanes:
 pour les cycles de l’administration des douanes (lettres ZD).
 
-175
-
-175
-
 60
-
-Actuellement «P».
 
 741.31
 
 Assurance des véhicules
 
-Annexe 4176
+Annexe 4175
 
 Exigences minimales de l’attribution de permis
 de circulation collectifs
@@ -3931,7 +3927,7 @@ Installations de l’entreprise:
 montage de véhicules,
 – chargeur de batteries, cric, appareil optique de réglage des phares.
 
-176
+175
 
 Abrogée par le ch. I de l’O du 24 mai 1989 (RO 1989 1189). Nouvelle teneur selon le
 ch. II de l’O du 1er juillet 1992 (RO 1992 1338). Mise à jour selon le ch. II 6 de l’annexe 1
@@ -4919,7 +4915,7 @@ exigences fixées pour chaque genre d’activité.
 
 Circulation routière
 
-Annexe 5177
+Annexe 5176
 
 Autorisation provisoire de circuler en Suisse
 1.
@@ -4950,9 +4946,7 @@ dès le:
 
 Date:
 
-177
-
-76
+176
 
 Assureur:
 
@@ -4978,8 +4972,7 @@ permis de circulation
 
 f.
 
-Certificat de conformité (art. 16, al. 2, de l’ordonnance relative à une
-redevance sur le trafic des poids lourds, ORPL) ou déclaration de
+Certificat de conformité (art. 16, al. 2, ORPL177) ou déclaration de
 dispense de la Direction générale des douanes, établie au nom du
 détenteur/de la détentrice (art. 15, al. 5, ORPL) pour les véhicules
 soumis à la RPLP
@@ -4988,6 +4981,9 @@ Signature
 
 Abrogée par le ch. II de l’ACF du 5 sept. 1967 (RO 1967 1336). Nouvelle teneur selon le
 ch. II de l’O du 14 janv. 2004, en vigueur depuis le 1er mars 2004 (RO 2004 649).
+177 RS 641.811
+
+76
 
 Assurance des véhicules
 
