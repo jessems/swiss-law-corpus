@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/3716_3716_3716"
 title: "Tierseuchenverordnung vom 27. Juni 1995 (TSV)"
 short: "TSV"
 lang: "de"
-version: "2004-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3716_3716_3716/20040701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3716_3716_3716-20040701-de-pdf-a.pdf"
+version: "2004-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3716_3716_3716/20040901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3716_3716_3716-20040901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Tierseuchenverordnung
 916.401
 
 (TSV)
-vom 27. Juni 1995 (Stand am 29. Juni 2004)
+vom 27. Juni 1995 (Stand am 7. September 2004)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 53 Absatz 1 des Tierseuchengesetzes vom 1. Juli 19661
@@ -1251,10 +1251,10 @@ gelassenen immunbiologischen Erzeugnisse.51
 16
 
 SR 817.02
-Fassung gemäss Ziff. II 15 der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002 (AS 2001
-3294).
-Fassung gemäss Ziff. II 15 der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002 (AS 2001
-3294).
+Fassung gemäss Ziff. II 15 der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002
+(AS 2001 3294).
+Fassung gemäss Ziff. II 15 der V vom 17. Okt. 2001, in Kraft seit 1. Jan. 2002
+(AS 2001 3294).
 
 Tierseuchenverordnung
 
@@ -6682,8 +6682,7 @@ gen für die Koordination. Insbesondere geht es um Aufgaben:
 
 110
 111
-
-92
+112
 
 a.
 
@@ -6693,17 +6692,21 @@ b.
 
 im Vollzug von Artikel 40 Absatz 5 des Lebensmittelgesetzes vom 9. Oktober 1992111;
 
+c.
+
+...112.113
+
 Eingefügt durch Ziff. I der V vom 28. März 2001 (AS 2001 1337).
 SR 817.0
+Aufgehoben durch Anhang 3 Ziff. 3 der Tierarzneimittelverordnung vom 18. Aug. 2004
+(SR 812.212.27).
+113 Fassung gemäss Ziff. I der V vom 28. März 2001 (AS 2001 1337).
+
+92
 
 Tierseuchenverordnung
 
-c.
-
 916.401
-
-bei der Überprüfung der Aufzeichnungen über die Verabreichung von Antibiotika nach Artikel 160 Absatz 8 des Landwirtschaftsgesetzes vom
-29. April 1998112.113
 
 4 Als amtlicher Tierarzt kann ernannt werden, wer den fünftägigen Ausbildungskurs
 
@@ -6766,25 +6769,25 @@ hühner gehalten werden, einen Kontrolltierarzt.
 polizeilichen Überwachung der Tierbestände vorzunehmen sind. Er erledigt im
 weiteren die ihm vom Kantonstierarzt und vom amtlichen Tierarzt zugewiesenen
 Aufgaben.
-
-112
-113
-
-SR 910.1
-Fassung gemäss Ziff. I der V vom 28. März 2001 (AS 2001 1337).
-
-93
-
-916.401
 Art. 305
-
-Landwirtschaft
 
 Viehinspektor
 
 1 Die Kantone sorgen für die Ausbildung der Viehinspektoren und ihrer Stellvertre-
 
 ter.114
+
+114
+
+Fassung gemäss Ziff. I der V vom 15. März 1999, in Kraft seit 1. Juli 1999
+(AS 1999 1523).
+
+93
+
+916.401
+
+Landwirtschaft
+
 2 Der Kantonstierarzt kann gegen die Wahl eines Viehinspektors oder dessen Stell-
 
 vertreters Einsprache erheben. Er hat bei der Wahlbehörde ihre Absetzung zu verlangen, wenn sie sich für die Aufgabe nicht oder nicht mehr eignen.
@@ -6823,24 +6826,13 @@ durch.
 2 Nach Absolvierung der Instruktionskurse sind den Bieneninspektoren und ihren
 
 Stellvertretern kantonale Fähigkeitsausweise auszustellen, wenn sie sich in der Prüfung über hinreichende Kenntnisse auf folgenden Gebieten ausgewiesen haben:
+
+115
+116
+
 a.
 
-114
-
 einschlägige Bestimmungen der eidgenössischen und kantonalen Tierseuchengesetzgebung;
-
-Fassung gemäss Ziff. I der V vom 15. März 1999, in Kraft seit 1. Juli 1999
-(AS 1999 1523).
-115 Aufgehoben durch Ziff. I der V vom 15. März 1999 (AS 1999 1523).
-116 Fassung gemäss Ziff. I der V vom 15. März 1999, in Kraft seit 1. Juli 1999
-(AS 1999 1523).
-117 Aufgehoben durch Ziff. I der V vom 28. März 2001 (AS 2001 1337).
-
-94
-
-Tierseuchenverordnung
-
-916.401
 
 b.
 
@@ -6849,6 +6841,19 @@ Wesen und Merkmale der Bienenseuchen sowie Massnahmen zu deren Bekämpfung;
 c.
 
 Abfassung kurzer Berichte.118
+
+Aufgehoben durch Ziff. I der V vom 15. März 1999 (AS 1999 1523).
+Fassung gemäss Ziff. I der V vom 15. März 1999, in Kraft seit 1. Juli 1999
+(AS 1999 1523).
+117 Aufgehoben durch Ziff. I der V vom 28. März 2001 (AS 2001 1337).
+118 Fassung gemäss Ziff. I der V vom 15. März 1999, in Kraft seit 1. Juli 1999
+(AS 1999 1523).
+
+94
+
+Tierseuchenverordnung
+
+916.401
 
 3 Der Fähigkeitsausweis ist von der zuständigen kantonalen Stelle zu entziehen,
 
@@ -6886,23 +6891,27 @@ an den von den Referenzlaboratorien durchgeführten Ringversuchen teilnehmen.
 3 Das Bundesamt und der Kantonstierarzt können bestimmen, in welche Untersu-
 
 chungslaboratorien das Probematerial für bestimmte Untersuchungen verbracht werden muss.
+4 Die anerkannten Laboratorien sorgen für den Anschluss an die Labor-Datenbank
 
-118
+des Bundesamtes und übermitteln diesem regelmässig die Angaben über die Herkunft und die Ergebnisse aller Proben, die auf meldepflichtige Seuchen untersucht
+worden sind.125
+
 119
 120
 121
 122
 123
 124
+125
 
-Fassung gemäss Ziff. I der V vom 15. März 1999, in Kraft seit 1. Juli 1999
-(AS 1999 1523).
 Fassung gemäss Ziff. I der V vom 23. Juni 2004 (AS 2004 3065).
 Fassung gemäss Ziff. I der V vom 28. März 2001 (AS 2001 1337).
 SR 814.912
 Fassung gemäss Ziff. I der V vom 20. Dez. 2000 (AS 2001 259).
 Fassung gemäss Ziff. I der V vom 28. März 2001 (AS 2001 1337).
 SR 946.512
+Fassung gemäss Ziff. I der V vom 28. März 2001 (AS 2001 1337). Siehe auch Art. 315d
+hiernach.
 
 95
 
@@ -6910,10 +6919,6 @@ SR 946.512
 
 Landwirtschaft
 
-4 Die anerkannten Laboratorien sorgen für den Anschluss an die Labor-Datenbank
-
-des Bundesamtes und übermitteln diesem regelmässig die Angaben über die Herkunft und die Ergebnisse aller Proben, die auf meldepflichtige Seuchen untersucht
-worden sind.125
 4bis Das Bundesamt kann Informationen über unerwartet gehäufte Untersuchungsergebnisse von neuartigen, nicht meldepflichtigen Seuchen sowie über die Resistenzlage einfordern.126
 5 Das Bundesamt meldet die zugelassenen Untersuchungen und den Zeitpunkt der
 
@@ -6936,37 +6941,33 @@ Art. 314
 Aufhebung und Änderung bisherigen Rechts
 
 1. Die Tierseuchenverordnung vom 15. Dezember 1967130 wird aufgehoben.
-
-125
-126
-127
-128
-129
-130
-
-96
-
-Fassung gemäss Ziff. I der V vom 28. März 2001 (AS 2001 1337). Siehe auch Art. 315d
-hiernach.
-Eingefügt durch Ziff. I der V vom 23. Juni 2004 (AS 2004 3065).
-Fassung gemäss Ziff. I der V vom 20. Dez. 2000 (AS 2001 259).
-Eingefügt durch Ziff. I der V vom 20. Dez. 2000 (AS 2001 259). Fassung gemäss Ziff. I
-der V vom 28. März 2001 (AS 2001 1337).
-SR 916.472
-[AS 1967 2042, 1971 371, 1974 840, 1976 1136, 1977 1194 Art. 84 Abs. 1, 1978 325,
-1980 1064, 1981 572 Art. 72 Ziff. 4, 1982 1300, 1084 1039, 1985 1346, 1988 206 800
-Art. 89 Ziff. 4, 1990 375, 1991 370 Anhang Ziff. 22 1333, 1993 920 Art. 29 Ziff. 4 3373]
-
-Tierseuchenverordnung
-
-916.401
-
 2. Die Verordnung vom 20. April 1988131 über die Ein-, Durch- und Ausfuhr von
 Tieren und Tierprodukten wird wie folgt geändert:
 Art. 1 Ziff. 1 Bst. gbis
 ...
 Art. 27 Abs. 1 Bst. d
 ...
+
+126
+127
+128
+
+Eingefügt durch Ziff. I der V vom 23. Juni 2004 (AS 2004 3065).
+Fassung gemäss Ziff. I der V vom 20. Dez. 2000 (AS 2001 259).
+Eingefügt durch Ziff. I der V vom 20. Dez. 2000 (AS 2001 259). Fassung gemäss Ziff. I
+der V vom 28. März 2001 (AS 2001 1337).
+129 SR 916.472
+130 [AS 1967 2042, 1971 371, 1974 840, 1976 1136, 1977 1194 Art. 84 Abs. 1, 1978 325,
+1980 1064, 1981 572 Art. 72 Ziff. 4, 1982 1300, 1084 1039, 1985 1346, 1988 206 800
+Art. 89 Ziff. 4, 1990 375, 1991 370 Anhang Ziff. 22 1333, 1993 920 Art. 29 Ziff. 4 3373]
+131 SR 916.443.11. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
+
+96
+
+Tierseuchenverordnung
+
+916.401
+
 Art. 31
 ...
 Art. 46 Abs. 1 Bst. d
@@ -7002,24 +7003,10 @@ Gültigkeit. Sie müssen während drei Jahren aufbewahrt werden.
 2 Die Vorschriften des Bundesamtes über die Kennzeichnung gelten:
 
 a.
-131
-132
-133
-134
 
 für neugeborene Tiere der Rindergattung ab dem 1. Oktober 1999;
-SR 916.443.11. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-Fassung gemäss Ziff. I der V vom 25. Juni 1997(AS 1997 1568).
-Eingefügt durch Ziff. I der V vom 16. Sept. 1996 (AS 1996 2559)
-Eingefügt durch Ziff. I der V vom 15. März 1999, in Kraft seit 1. Juli 1999
-(AS 1999 1523).
 
-97
-
-916.401
 b.
-
-Landwirtschaft
 
 für neugeborene Tiere der Schaf-, Ziegen- und Schweinegattung sowie für in
 Gehegen gehaltenes Wild der Ordnung Paarhufer, ausgenommen für Zootiere,
@@ -7027,6 +7014,25 @@ ab dem 1. April 2000 (Art. 10);
 
 c.135 ab dem 1. Juni 2001 für alle Tiere der Rindergattung, die vor dem 1. Oktober
 1999 geboren wurden und nicht mit einer anerkannten Herdebuchkennzeichnung oder einer vom Kanton Neuenburg angeordneten Tätowierung versehen sind.136
+
+132
+133
+134
+
+Fassung gemäss Ziff. I der V vom 25. Juni 1997(AS 1997 1568).
+Eingefügt durch Ziff. I der V vom 16. Sept. 1996 (AS 1996 2559)
+Eingefügt durch Ziff. I der V vom 15. März 1999, in Kraft seit 1. Juli 1999
+(AS 1999 1523).
+135 Eingefügt durch Ziff. I der V vom 28. März 2001 (AS 2001 1337).
+136 Fassung gemäss Art. 16 der V vom 18. Aug. 1999 über die Tierverkehr-Datenbank, in
+Kraft seit 1. Okt. 1999 (SR 916.404).
+
+97
+
+916.401
+
+Landwirtschaft
+
 3 Kann das Begleitdokument nicht vollständig ausgefüllt werden, weil die amtliche
 
 Zuteilung der Betriebsnummer oder der Identifikationsnummern noch aussteht
@@ -7068,24 +7074,6 @@ Art. 315d139
 Die Datenübermittlung der anerkannten Laboratorien an die Labor-Datenbank des
 Bundesamtes (Art. 312 Abs. 4) muss spätestens ab 1. Januar 2003 vollständig und
 regelmässig erfolgen. Solange dies nicht der Fall ist, stellen die Laboratorien dem
-
-135
-136
-
-Eingefügt durch Ziff. I der V vom 28. März 2001 (AS 2001 1337).
-Fassung gemäss Art. 16 der V vom 18. Aug. 1999 über die Tierverkehr-Datenbank, in
-Kraft seit 1. Okt. 1999 (SR 916.404).
-137 Eingefügt durch Art. 16 der V vom 18. Aug. 1999 über die Tierverkehr-Datenbank, in
-Kraft seit 1. Okt. 1999 (SR 916.404).
-138 Eingefügt durch Ziff. I der V vom 20. Dez. 2000 (AS 2001 259).
-139 Eingefügt durch Ziff. I der V vom 28. März 2001 (AS 2001 1337).
-
-98
-
-Tierseuchenverordnung
-
-916.401
-
 Bundesamt jährlich einen Bericht zu, der je Tierseuche alle Daten der durchgeführten Untersuchungen enthält.
 Art. 315e140
 
@@ -7096,6 +7084,20 @@ Art. 315e140
 des Kantons oder des Beratungs- und Gesundheitsdienstes in der Schweinehaltung
 noch so wie die nachstehenden Bestimmungen es vorsehen bereits früher untersucht und saniert wurden, finden bis Ende 2004 die nachstehenden Bestimmungen
 Anwendung.
+137
+
+Eingefügt durch Art. 16 der V vom 18. Aug. 1999 über die Tierverkehr-Datenbank, in
+Kraft seit 1. Okt. 1999 (SR 916.404).
+138 Eingefügt durch Ziff. I der V vom 20. Dez. 2000 (AS 2001 259).
+139 Eingefügt durch Ziff. I der V vom 28. März 2001 (AS 2001 1337).
+140 Eingefügt durch Ziff. I der V vom 9. April 2003 (AS 2003 956).
+
+98
+
+Tierseuchenverordnung
+
+916.401
+
 2 Bestände von Zuchtbetrieben und geschlossenen Zuchtmastbetrieben sind serolo-
 
 gisch auf APP Serotyp 2 zu untersuchen. Ergibt diese Untersuchung einen positiven
@@ -7149,18 +7151,6 @@ die vor dem 1. Januar 2006 geboren sind, können noch bis zum
 sein. Sie müssen mindestens mit einer amtlichen Kontrollmarke versehen oder auf
 andere Weise eindeutig gekennzeichnet sein.
 
-140
-141
-
-Eingefügt durch Ziff. I der V vom 9. April 2003 (AS 2003 956).
-Eingefügt durch Ziff. I der V vom 23. Juni 2004 (AS 2004 3065).
-
-99
-
-916.401
-
-Landwirtschaft
-
 2 Hunde, die vor dem 1. Januar 2006 geboren und mit einer deutlich lesbaren Täto-
 
 wierung versehen oder mit einem lesbaren Mikrochip gekennzeichnet sind, der die
@@ -7170,7 +7160,17 @@ der vom Wohnsitzkanton des Tierhalters bestimmten Stelle gemeldet werden.
 3 Mikrochips, welche die Anforderungen von Artikel 16 Absatz 2 nicht erfüllen,
 
 dürfen noch bis zum 31. Dezember 2006 verwendet werden.
+
+141
+
+Eingefügt durch Ziff. I der V vom 23. Juni 2004 (AS 2004 3065).
+
+99
+
+916.401
 Art. 316
+
+Landwirtschaft
 
 Inkrafttreten
 
