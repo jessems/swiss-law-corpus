@@ -4,8 +4,8 @@ sr: "946.207"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/353"
 title: "Ordonnance du 23 juin 1999 instituant des mesures à l'encontre de certaines personnes originaires de l'ancienne République fédérale de Yougoslavie"
 lang: "fr"
-version: "2000-11-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/353/20001128/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-353-20001128-fr-pdf-a.pdf"
+version: "2001-12-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/353/20011220/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-353-20011220-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,31 +15,14 @@ de la République fédérale de Yougoslavie
 
 946.207
 
-du 23 juin 19991 (Etat le 16 janvier 2001)
+du 23 juin 19991 (Etat le 12 février 2002)
 
 Le Conseil fédéral suisse,
 vu l’art. 102, ch. 8, de la constitution2,3
 arrête:
 
-Art. 1
-
-Fourniture, vente et transport de matériel
-
-1 La fourniture, la vente, le transport de matériel de guerre à destination de la Répu-
-
-blique fédérale de Yougoslavie, ainsi que les activités d’intermédiaire en la matière,
-sont interdits. Par matériel de guerre, on entend les armements et le matériel connexe
-de tous types, y compris les armes et les munitions, les véhicules et les équipements
-militaires, et les pièces détachées afférentes.
-2 La fourniture et la vente, à destination de la République fédérale de Yougoslavie,
-
-du matériel cité à l’annexe 1, susceptible d’être utilisé à des fins de répression interne ou de terrorisme, ainsi que les activités d’intermédiaire en la matière, sont
-également interdits.
-3 Les al. 1 et 2 ne s’appliquent que dans la mesure où la loi fédérale du 13 décembre
-
-1996 sur le contrôle des biens4, la loi fédérale du 13 décembre 1996 sur le matériel
-de guerre5 ainsi que leurs ordonnances d’application ne sont pas applicables.
-Art. 26
+Art. 14
+Art. 25
 
 Gel des avoirs et trafic de fonds
 
@@ -47,6 +30,22 @@ Gel des avoirs et trafic de fonds
 2 Il est interdit de fournir des fonds aux personnes physiques mentionnées à l’al. 1,
 ou d’en mettre, directement ou indirectement, à leur disposition.
 3 Le Secrétariat d’Etat à l’économie (seco) peut, pour des motifs humanitaires, autoriser le paiement d’avoirs visés par l’al. 1 ou 2.
+
+Art. 36
+Art. 4
+
+Définitions
+
+Au sens de la présente ordonnance, on entend par:
+a. et b. ...7
+c.
+
+avoirs: les biens en capital, y compris l’argent liquide, les chèques, les
+créances monétaires, les lettres de change, les mandats ou autres moyens de
+paiement, les dépôts, les créances et reconnaissances de dette, les titres et
+titres de dette, les certificats de titres, les obligations, les titres de créance,
+les options, les lettres de gage, les dérivés; les recettes d’intérêts, les dividendes ou autres revenus ou plus-values engendrés par des biens en capital;
+les crédits, les droits à des compensations, les cautions, les garanties d’exécution de contrats ou autres engagements financiers; les accréditifs, les connaissements, les contrats d’assurance, les documents de titrisation de parts à
 
 RO 1999 2224
 1
@@ -57,11 +56,13 @@ Constitution du 18 avril 1999 (RS 101).
 3
 Nouvelle teneur selon le ch. I de l’O du 27 nov. 2000 (RO 2001 110).
 4
-RS 946.202
+Abrogé par le ch. I de l'O du 19 déc. 2001 (RO 2002 238).
 5
-RS 514.51
-6
 Nouvelle teneur selon le ch. I de l’O du 27 nov. 2000 (RO 2001 110).
+6
+Abrogé par le ch. I de l’O du 10 oct. 2000 (RO 2000 2589).
+7
+Abrogées par le ch. I de l’O du 27 nov. 2000 (RO 2001 110).
 
 1
 
@@ -69,23 +70,7 @@ Nouvelle teneur selon le ch. I de l’O du 27 nov. 2000 (RO 2001 110).
 
 Commerce extérieur
 
-Art. 37
-Art. 4
-
-Définitions
-
-Au sens de la présente ordonnance, on entend par:
-a. et b. ...8
-c.
-
-avoirs: les biens en capital, y compris l’argent liquide, les chèques, les
-créances monétaires, les lettres de change, les mandats ou autres moyens de
-paiement, les dépôts, les créances et reconnaissances de dette, les titres et
-titres de dette, les certificats de titres, les obligations, les titres de créance,
-les options, les lettres de gage, les dérivés; les recettes d’intérêts, les dividendes ou autres revenus ou plus-values engendrés par des biens en capital;
-les crédits, les droits à des compensations, les cautions, les garanties d’exécution de contrats ou autres engagements financiers; les accréditifs, les connaissements, les contrats d’assurance, les documents de titrisation de parts à
 des fonds ou à d’autres ressources financières et tout autre instrument de financement des exportations;
-
 d.
 
 gel des avoirs: le fait d’empêcher toute action permettant la gestion ou
@@ -94,10 +79,10 @@ effectuées par des instituts financiers;
 
 e.
 
-...9
+...8
 
-Art. 510
-Art. 611
+Art. 59
+Art. 610
 
 Déclarations obligatoires
 
@@ -118,40 +103,13 @@ Dispositions pénales
 sera puni des arrêts ou d’une amende de 500 000 francs au plus.
 2 En cas d’infraction par négligence, l’amende sera de 50 000 francs au plus.
 3 La tentative est punissable.
-
-7
-8
-9
-10
-11
-
-2
-
-Abrogé par le ch. I de l’O du 10 oct. 2000 (RO 2000 2589).
-Abrogées par le ch. I de l’O du 27 nov. 2000 (RO 2001 110).
-Abrogée par le ch. I de l’O du 27 nov. 2000 (RO 2001 110).
-Abrogé par le ch. I de l’O du 10 oct. 2000 (RO 2000 2589).
-Nouvelle teneur selon le ch. I de l’O du 27 nov. 2000 (RO 2001 110).
-
-Mesures à l'encontre de la République fédérale de Yougoslavie
-
-946.207
-
 4 L’action pénale se prescrit par cinq ans.
-5 La loi fédérale du 22 mars 1974 sur le droit pénal administratif12 est applicable. Le
+5 La loi fédérale du 22 mars 1974 sur le droit pénal administratif11 est applicable. Le
 
 seco est chargé de la poursuite et du jugement des infractions, sous réserve de l’art.
 21, al. 1 et 3, de ladite loi.
-6 Il peut notamment saisir ou confisquer les marchandises visées à l’art. 1 ainsi que
+6 et 7 ... 12
 
-les véhicules ou tout autre moyen de transport servant à leur acheminement.
-7 S’il y a simultanément violation des dispositions de la présente ordonnance et de
-
-celles de la loi fédérale du 1er octobre 1925 sur les douanes13, de la loi fédérale du
-13 décembre 1996 sur le matériel de guerre14, ou de la loi fédérale du 13 décembre
-1996 sur le contrôle des biens15, seules les dispositions pénales de la loi en question
-sont applicables, à l’exception des infractions aux déclarations obligatoires prévus à
-l’art. 6 de la présente ordonnance.
 Art. 8
 
 Collaboration avec des autorités étrangères et les Nations Unies
@@ -163,10 +121,29 @@ avec les Nations Unies.
 2 Elles peuvent notamment demander aux autorités étrangères et aux Nations Unies
 de leur transmettre les renseignements nécessaires. A cette fin, elles sont autorisées à
 leur communiquer des informations concernant la nature, la quantité, les lieux de
-destination et d’utilisation prévus, le but de l’utilisation, les destinataires des marchandises, des composants et des technologies ainsi que les personnes qui ont pris
+destination et d’utilisation prévus, le but de l’utilisation, les destinataires des mar-
+
+8
+9
+10
+11
+12
+
+2
+
+Abrogée par le ch. I de l’O du 27 nov. 2000 (RO 2001 110).
+Abrogé par le ch. I de l’O du 10 oct. 2000 (RO 2000 2589).
+Nouvelle teneur selon le ch. I de l’O du 27 nov. 2000 (RO 2001 110).
+RS 313.0
+Abrogés par le ch. I de l'O du 19 déc. 2001 (RO 2002 238).
+
+Mesures à l'encontre de la République fédérale de Yougoslavie
+
+946.207
+
+chandises, des composants et des technologies ainsi que les personnes qui ont pris
 part à leur fabrication, à leur livraison ou à leur activité d’intermédiaire, lorsque
 l’autorité étrangère ou les Nations Unies:
-
 a.
 
 sont tenues au secret de fonction, et
@@ -183,13 +160,7 @@ des Nations Unies
 
 1 Les autorités compétentes en matière d’exécution, de contrôle, de prévention et de
 poursuite judiciaire sont aussi habilitées à fournir des renseignements aux autorités
-étrangères et aux Nations Unies, conformément à l’art. 8, al. 2, lorsque l’autorité
-requérante:
-
-12
-13
-14
-15
+étrangères et aux Nations Unies, conformément à l’art. 8, al. 2, lorsque l’autorité requérante:
 
 a.
 
@@ -199,17 +170,6 @@ délictueux dans son pays;
 b.
 
 est tenue au secret de fonction;
-
-RS 313.0
-RS 631.0
-RS 514.51
-RS 946.202
-
-3
-
-946.207
-
-Commerce extérieur
 
 c.
 
@@ -226,7 +186,7 @@ e.
 
 assure la réciprocité.
 
-2 La loi du 20 mars 1981 sur l’entraide pénale internationale16 est réservée. Les vio-
+2 La loi du 20 mars 1981 sur l’entraide pénale internationale13 est réservée. Les vio-
 
 lations de l’embargo ne constituent pas des infractions à des mesures monétaires,
 économiques ou commerciales au sens de l’art. 3, al. 3, de cette loi.
@@ -243,231 +203,145 @@ Art. 11
 Abrogation du droit en vigueur
 
 L’ordonnance du 1er juillet 1998 instituant des mesures à l’encontre à l’encontre de
-la République fédérale de Yougoslavie17 est abrogée.
-Art. 11a18
+la République fédérale de Yougoslavie14 est abrogée.
+
+13
+14
+
+RS 351.1
+[RO 1998 1845 2696, 1999 1793]
+
+3
+
+946.207
+
+Art. 11a15
+
+Commerce extérieur
 
 Adaptation des annexes
 
 Le Département fédéral de l’économie peut, après consultation du Département fédéral des affaires étrangères et du Département fédéral de justice et police, adapter
-les annexes 1 et 2.
+l’annexe 2.
 Art. 12
 
-Entrée en vigueur et durée de validité19
+Entrée en vigueur et durée de validité16
 
 1 La présente ordonnance entre en vigueur le 16 juillet 1999, à 12 heures.
-2 Elle a effet jusqu’au 28 novembre 2002.20
+2 Elle a effet jusqu’au 28 novembre 2002.17
 
+15
 16
 17
-18
-19
-20
 
 4
 
-RS 351.1
-[RO 1998 1845 2696, 1999 1793]
-Introduit par le ch. I de l’O du 10 oct. 2000 (RO 2000 2589).
+Introduit par le ch. I de l’O du 10 oct. 2000 (RO 2000 2589). Nouvelle teneur selon le
+ch. I de l'O du 19 déc. 2001 (RO 2002 238).
 Nouvelle teneur selon le ch. I de l’O du 27 nov. 2000 (RO 2001 110).
 Introduit par le ch. I de l’O du 27 nov. 2000 (RO 2001 110).
 
-946.207
-
 Mesures à l'encontre de la République fédérale de Yougoslavie
 
-Annexe 1
-(art. 1, al. 2)
+946.207
 
-Matériel susceptible d’être utilisé à des fins de répression
-interne ou de terrorisme, dont la fourniture, la vente et
-le transport sont interdits
-1.
+Annexe 118
 
-Casques offrant une protection balistique, casques anti-émeutes, boucliers anti-émeutes et balistiques, ainsi que leurs composants spécialement conçus
+18
 
-2.
+Abrogée par le ch. II de l'O du 19 déc. 2001 (RO 2002 238).
 
-Matériel spécialement conçu pour les empreintes digitales
-
-3.
-
-Projecteurs à réglage de puissance
-
-4.
-
-Matériels pour constructions équipés d’une protection balistique
-
-5.
-
-Couteaux de chasse
-
-6.
-
-Matériel spécialement conçu pour la production de fusils
-
-7.
-
-Matériel pour chargement manuel de munitions
-
-8.
-
-Dispositifs d’interception des communications
-
-9.
-
-Détecteurs optiques transistorisés
-
-10.
-
-Tubes intensificateurs d’images
-
-11.
-
-Viseurs d’armes télescopiques
-
-12.
-
-Armes à canon lisse et munitions connexes, autres que celles spécialement
-conçues à des fins militaires, et leurs composants spécialement conçus
-
-13.
-
-Simulateurs pour l’entraînement à l’utilisation d’armes à feu et leurs composants spécialement conçus
-
-14.
-
-Bombes et grenades, autres que celles spécialement conçues à des fins militaires, et leurs composants spécialement conçus
-
-15.
-
-Tenues de protection corporelle, autres que celles fabriquées selon les normes
-ou spécifications militaires, et leurs composants spécialement conçus
-
-16.
-
-Tous véhicules utilitaires à traction à roues, capables d’être utilisés hors route,
-qui ont été équipés d’origine ou a posteriori d’une protection balistique, et les
-armatures profilées pour ces véhicules
-
-17.
-
-Canons à eau et leurs composants spécialement conçus ou modifiés
-
-18.
-
-Véhicules équipés d’un canon à eau
-
-19.
-
-Véhicules spécialement conçus ou modifiés pour être électrifiés en vue de
-repousser des assaillants et leurs composants spécialement conçus ou modifiés
-à cet effet
-
-20.
-
-Appareils acoustiques présentés par le fabricant ou fournisseur comme
-équipement anti-émeute, et leurs composants spécialement conçus
-
-21.
-
-Fers à entraver, chaînes, manilles et ceintures à choc électrique, spécialement
-conçus pour entraver les êtres humains
 5
 
 946.207
 
 Commerce extérieur
 
-22.
+Annexe 219
+(art. 2, al. 1, et art. 6)
+Milosevic, Slobodan
 
-Dispositifs portables conçus ou modifiés à des fins de lutte anti-émeutes ou
-d’autoprotection par l’administration d’une substance incapacitante (telles que
-gaz lacrymogènes ou pulvérisateurs de poivre) et leurs composants
-spécialement conçus
+Ancien président de la République fédérale
+de Yougoslavie, né à Pozarevac, République de Serbie,
+le 20 août 1941
 
-23.
+Gajic-Milosevic, Milica
 
-Dispositifs portables conçus ou modifiés à des fins de lutte anti-émeute ou
-d’autoprotection par l’administration d’un choc électrique (y compris les
-bâtons à choc électrique, les boucliers à choc électrique, les fusils assommoirs
-et les fusils à projectiles électrifiés [tasers]) et leurs composants spécialement
-conçus ou modifiés à cet effet
+Belle-fille, née en 1970
 
-24.
+Markovic, Mirjana
 
-Appareils électroniques capables de détecter des explosifs cachés, et leurs
-composants spécialement conçus
+Epouse, née le 10 juillet 1942
 
-25.
+Milosevic, Borislav
 
-Appareils électroniques de brouillage spécialement conçus pour empêcher la
-détonation par radiotélécommande de dispositifs explosifs de fabrication
-artisanale et leurs composants spécialement conçus
+Frère, né en 1936
 
-26.
+Milosevic, Marija
 
-Appareils et dispositifs spécialement conçus pour déclencher des explosions
-par des moyens électriques ou non électriques, y compris les dispositifs de
-mise à feu, détonateurs, igniteurs, relais de détonation et cordeaux détonants,
-et leurs composants spécialement conçus
+Fille, née en 1965
 
-27.
+Milosevic, Marko
 
-Appareils et dispositifs spécialement conçus pour l’élimination des explosifs
-et munitions
+Fils, né le 2 juillet 1974
 
-28.
+Milutinovic, Milan
 
-Charges explosives à découpage linéaire
+Président de la Serbie, né à Belgrade,
+République de Serbie, le 19 décembre 1942
 
-29.
+Ojdanic, Dragoljub
 
-Explosifs et substances connexes, comme suit:
-29.1 amatol
-29.2 nitrocellulose (contenant plus de 12,5 % d’azote)
-29.3 nitroglycol
-29.4 pentaerythritol tétranitrate (PETN)
-29.5 chlorure de picryle
-29.6 trinitrophénylméthylnitramine (tetryl)
-29.7 2, 4, 6-trinitrotoluène (TNT)
+Ancien ministre de la défense, né à Ravni,
+République de Serbie, le 1er juin 1941
 
-30.
+Sainovic, Nikola
 
-Appareils de vision nocturne et d’image thermique et tubes intensificateurs
-d’image ou senseurs transistorisés conçus à cette fin
+Ancien vice-Premier ministre, né à Bor,
+République de Serbie, le 7 décembre 1948
 
-31.
+Stojilkovic, Vlajko
 
-Logiciels spécialement conçus et technologies requises pour tous les biens
-énumérés ci-dessus
+Ancien ministre de l’intérieur, né à Mala Krsna,
+République de Serbie, en 1937
+
+Mrksic, Mile
+
+Mis en examen par le Tribunal pénal international pour
+l’ex-Yougoslavie (IT-95-13a), né près de Vriginmost,
+en Croatie, le 20 juillet 1947
+
+Radic, Miroslav
+
+Mis en examen par le Tribunal pénal international pour
+l’ex-Yougoslavie (IT-95-13a), né le 1er janvier 1961
+
+Sljivancanin, Veselin
+
+Mis en examen par le Tribunal pénal international
+pour l’ex-Yougoslavie (IT-95-13a), né près de Zabljak,
+République du Monténégro, le 13 juin 1953
+
+19
 
 6
+
+Nouvelle teneur selon le ch. II de l'O du 19 déc. 2001 (RO 2002 238).
 
 Mesures à l'encontre de la République fédérale de Yougoslavie
 
 946.207
 
-Annexe 221
-(art. 2, al. 1)
+Annexe 320
 
-21
+20
 
-Non publiée au RO, cette annexe ne figure pas dans le présent recueil
-(voir RO 2001 110). Le tiré à part de l’annexe peut être obtenu auprès de l’EDMZ,
-3003 Berne. L’annexe peut également être consultée à l’adresse internet qui suit:
-http://www.seco-admin.ch
-Seule la version imprimée fait foi.
+Abrogée par le ch. I de l’O du 10 oct. 2000 (RO 2000 2589).
 
 7
 
 946.207
 
-Commerce extérieur
-
-Annexe 322
-
-22
-
 8
 
-Abrogée par le ch. I de l’O du 10 oct. 2000 (RO 2000 2589).
+Commerce extérieur
