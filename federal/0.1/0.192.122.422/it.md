@@ -1,0 +1,43 @@
+---
+jurisdiction: "CH"
+sr: "0.192.122.422"
+eli: "https://fedlex.data.admin.ch/eli/cc/1974/175_175_175"
+title: "Scambio di lettere del 13 luglio/21 agosto 1973 tra la Svizzera e l'Organizzazione europea per le ricerche nucleari circa l'interpretazione dell'accordo dell'11 giugno 1955, tra le stesse parti, per determinare lo statuto giuridico di questa organizzazione in Svizzera"
+lang: "it"
+version: "1973-08-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/175_175_175/19730821/it/xml/fedlex-data-admin-ch-eli-cc-1974-175_175_175-19730821-it-xml-2.xml"
+format: "akn"
+---
+
+0.192.122.422
+
+RU **1974** 175
+
+Scambio di lettere<br>del 13 luglio/21 agosto 1973 tra la Svizzera <br>e l’Organizzazione europea per le ricerche nucleari <br>circa l’interpretazione dell’Accordo dell’11 giugno 1955, <br>tra le stesse parti, per determinare lo statuto<br>giuridico di questa organizzazione in Svizzera
+
+Entrato in vigore il 21 agosto 1973
+
+(Stato 21 agosto 1973)
+
+*Traduzione dal testo originale francese*[^1]
+
+| CERN | Ginevra, 21 agosto 1973 Signor Ambasciatore René Keller<br>Capo della Direzione<br>delle Organizzazioni internazionali<br>Dipartimento politico federale Berna |
+|---|---|
+
+Signor Ambasciatore,
+
+Ci pregiamo di dichiarare ricevuta la Sua lettera dei 13 luglio 1973, del seguente tenore:
+
+- «Il Consiglio federale è stato invitato, in connessione con la decisione 19 febbraio 1971 del Consiglio dell’Organizzazione europea per le Ricerche nucleari, a mettere a disposizione della medesima nuovi terreni per l’attuazione del programma di 300 GeV.; conseguentemente esso, considerato il nuovo quadro circostanziale nel quale l’Organizzazione eseguisce detto suo programma in territorio svizzero, desidera precisare che intende dare, all’articolo 3 dell’Accordo sullo statuto giuridico dell’Organizzazione, con questa stipulato l’11 giugno 1955[^2] (di seguito semplicemente «Accordo di Statuto»), l’interpretazione specificata qui di seguito:
+- L’articolo 3 si applica ai locali ed alle aree chiuse nonché agli impianti sotterranei dell’Organizzazione.
+- Le sarei grato qualora mi significasse se questa proposta è di Suo gradimento. In tal caso, la presente lettera, in una con la Sua risposta, verrebbero a far parte integrante dell’Accordo di Statuto, entrando in vigore il giorno stesso dell’accettazione da parte Sua ».
+
+Ci pregiamo di comunicarle che la predetta proposta, per la quale Le porgiamo i nostri ringraziamenti, è gradita dall’Organizzazione.
+
+Riceva, Signor Ambasciatore, l’assicurazione della nostra alta considerazione.
+
+| J. B. Adams Direttore generale | W. Jentschke Direttore generale |
+|---|---|
+
+[^1]: Il testo originale è pubblicato sotto lo stesso numero nell’ediz. franc. della presente Raccolta.
+[^2]: RS 0.192.122.42
