@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/2549_2549_2549"
 title: "Ordinanza del 21 settembre 1998 sulle armi, gli accessori di armi e le munizioni (Ordinanza sulle armi, OArm)"
 short: "OArm"
 lang: "it"
-version: "2002-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2549_2549_2549/20020801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2549_2549_2549-20020801-it-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2549_2549_2549/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2549_2549_2549-20040101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle armi, gli accessori di armi e le munizioni
 514.541
 
 (Ordinanza sulle armi, OArm)
-del 21 settembre 1998 (Stato 27 agosto 2002)
+del 21 settembre 1998 (Stato 30 dicembre 2003)
 
 Il Consiglio federale svizzero,
 vista la legge del 20 giugno 19971 sulle armi (LArm, legge);
@@ -54,23 +54,22 @@ RS 514.54
 2
 RS 510.10
 3
-Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002
-319).
+Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
+(RU 2002 319).
 4
-Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002
-319).
+Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
+(RU 2002 319).
 5
 Abrogato dal n. I dell’O del 21 nov. 2001 (RU 2002 319).
 6
-Nuovo testo giusta il n. I dell’O del 16 mar. 2001, in vigore dal 1° mag. 2001 (RU 2001
-1009).
+Nuovo testo giusta il n. I dell’O del 16 mar. 2001, in vigore dal 1° mag. 2001
+(RU 2001 1009).
 7
 RS 813.0
 
 1
 
 514.541
-
 Art. 48
 
 Equipaggiamento
@@ -108,9 +107,11 @@ Art. 5a11
 Parti di armi appositamente costruite
 (art. 1 cpv. 2 lett. a LArm)
 
-Sono considerate parti di armi appositamente costruite le parti di armi da fuoco progettate o modificate appositamente per tali armi e che nella stessa esecuzione non
+Sono considerate parti di armi appositamente costruite le parti di armi da fuoco
+progettate o modificate appositamente per tali armi e che nella stessa esecuzione non
 possono essere utilizzate anche per altri scopi. Non sono considerate appositamente
-costruite le parti di armi quali molle, spine normalizzate, copiglie, viti o parti di legno o di plastica del fusto.
+costruite le parti di armi quali molle, spine normalizzate, copiglie, viti o parti di
+legno o di plastica del fusto.
 
 8
 9
@@ -119,11 +120,11 @@ costruite le parti di armi quali molle, spine normalizzate, copiglie, viti o par
 
 2
 
-Nuovo testo giusta il n. I dell’O del 16 mar. 2001, in vigore dal 1° mag. 2001 (RU 2001
-1009).
+Nuovo testo giusta il n. I dell’O del 16 mar. 2001, in vigore dal 1° mag. 2001
+(RU 2001 1009).
 RS 734.26
-Nuovo testo giusta il n. I dell’O del 16 mar. 2001, in vigore dal 1° mag. 2001 (RU 2001
-1009).
+Nuovo testo giusta il n. I dell’O del 16 mar. 2001, in vigore dal 1° mag. 2001
+(RU 2001 1009).
 Introdotto dal n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 319).
 
 Armi, accessori di armi e munizioni - O
@@ -207,14 +208,14 @@ coltelli che possono essere resi pronti all’uso grazie a un meccanismo non
 automatico azionabile con una sola mano.
 
 Tit. abrogato dal n. I dell’O del 16 mar. 2001 (RU 2001 1009).
-Nuovo testo giusta il n. I dell’O del 16 mar. 2001, in vigore dal 1° mag. 2001 (RU 2001
-1009).
-Nuovo testo giusta il n. I dell’O del 16 mar. 2001, in vigore dal 1° mag. 2001 (RU 2001
-1009).
-Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002
-319).
-Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002
-319).
+Nuovo testo giusta il n. I dell’O del 16 mar. 2001, in vigore dal 1° mag. 2001
+(RU 2001 1009).
+Nuovo testo giusta il n. I dell’O del 16 mar. 2001, in vigore dal 1° mag. 2001
+(RU 2001 1009).
+Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
+(RU 2002 319).
+Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
+(RU 2002 319).
 
 3
 
@@ -229,8 +230,9 @@ Art. 9
 Divieto per i cittadini di determinati Stati
 (art. 7 cpv. 1 LArm)
 
-1 L’acquisto di armi, parti essenziali di armi, accessori di armi, munizioni ed elementi di munizioni nonché il porto di armi sono vietati ai cittadini dei seguenti Stati:
+1 L’acquisto di armi, parti essenziali di armi, accessori di armi, munizioni ed ele-
 
+menti di munizioni nonché il porto di armi sono vietati ai cittadini dei seguenti Stati:
 a.
 
 Repubblica Federale di Jugoslavia;
@@ -299,8 +301,8 @@ con i seguenti allegati:17
 
 4
 
-Nuovo testo giusta il n. I dell’O del 16 mar. 2001, in vigore dal 1° mag. 2001 (RU 2001
-1009).
+Nuovo testo giusta il n. I dell’O del 16 mar. 2001, in vigore dal 1° mag. 2001
+(RU 2001 1009).
 
 Armi, accessori di armi e munizioni - O
 
@@ -329,8 +331,8 @@ solo permesso d’acquisto
 tre armi o tre parti essenziali di armi a condizione che dette armi o parti essenziali di
 armi siano acquistate contemporaneamente presso il medesimo alienante.
 2 L’acquirente deve confermare con la firma sul permesso d’acquisto la ricezione di
-ogni arma o di ogni parte essenziale di arma.
 
+ogni arma o di ogni parte essenziale di arma.
 Art. 12
 
 Rinvio del permesso d’acquisto di armi
@@ -349,6 +351,7 @@ Obbligo di diligenza
 permesso d’acquisto di armi oppure se sono alienate munizioni o elementi di munizioni, l’alienante deve badare che, per l’alienazione, non esista alcun motivo
 d’impedimento giusta l’articolo 8 capoverso 2 della legge.
 2 Se non vi sono indizi contrari, l’alienante è autorizzato a presupporre l’assenza di
+
 un motivo d’impedimento quando l’acquirente:
 
 18
@@ -365,12 +368,12 @@ b.
 presenta un permesso d’acquisto per un’arma che gli è stato rilasciato da
 meno di due anni.
 
-Nuovo testo giusta il n. I dell’O del 16 mar. 2001, in vigore dal 1° mag. 2001 (RU 2001
-1009).
-Nuovo testo giusta il n. I dell’O del 16 mar. 2001, in vigore dal 1° mag. 2001 (RU 2001
-1009).
-Nuovo testo giusta il n. I dell’O del 16 mar. 2001, in vigore dal 1° mag. 2001 (RU 2001
-1009).
+Nuovo testo giusta il n. I dell’O del 16 mar. 2001, in vigore dal 1° mag. 2001
+(RU 2001 1009).
+Nuovo testo giusta il n. I dell’O del 16 mar. 2001, in vigore dal 1° mag. 2001
+(RU 2001 1009).
+Nuovo testo giusta il n. I dell’O del 16 mar. 2001, in vigore dal 1° mag. 2001
+(RU 2001 1009).
 RS 311.0
 
 5
@@ -380,11 +383,13 @@ RS 311.0
 Equipaggiamento
 
 3 Se, considerate le circostanze, dubita che le condizioni per l’alienazione dell’arma
+
 siano adempite, l’alienante deve esigere un estratto del casellario giudiziale centrale
 dall’acquirente o chiedere, con il consenso di questi, le necessarie informazioni
 presso le autorità o persone competenti.
-4 L’estratto del casellario giudiziale centrale deve essere conservato insieme al contratto scritto.
+4 L’estratto del casellario giudiziale centrale deve essere conservato insieme al con-
 
+tratto scritto.
 Art. 14
 
 Fucili a ripetizione
@@ -409,8 +414,8 @@ d.
 fucili da sport ammessi per concorsi nazionali e internazionali di tiro di caccia sportiva.
 
 2 Chiunque intende acquistare in commercio un fucile con sistema di ripetizione a
-pompa o con leva guardamano necessita di un permesso d’acquisto di armi.
 
+pompa o con leva guardamano necessita di un permesso d’acquisto di armi.
 Art. 15
 
 Eccezione all’obbligo di ottenere un permesso d’acquisto
@@ -418,18 +423,21 @@ Eccezione all’obbligo di ottenere un permesso d’acquisto
 
 1 Chiunque fa riparare la propria arma da un negoziante di armi, per la durata della
 
-riparazione non necessita del permesso d’acquisto per un’arma sostitutiva dello stesso tipo.
+riparazione non necessita del permesso d’acquisto per un’arma sostitutiva dello
+stesso tipo.
 2 Non è necessario un permesso d’acquisto per la sostituzione di una parte essenziale
+
 dell’arma qualora la parte sostituita rimanga presso l’alienante.
 3 Il titolare di un’autorizzazione d’importazione di armi o di una parte essenziale di
+
 armi non necessita di un permesso d’acquisto per siffatti oggetti.
 
 22
 
 6
 
-Nuovo testo giusta il n. I dell’O del 16 mar. 2001, in vigore dal 1° mag. 2001 (RU 2001
-1009).
+Nuovo testo giusta il n. I dell’O del 16 mar. 2001, in vigore dal 1° mag. 2001
+(RU 2001 1009).
 
 Armi, accessori di armi e munizioni - O
 
@@ -446,13 +454,16 @@ da fuoco portatili semiautomatiche
 1 Qualora non sia chiaro se un’arma è un’arma vietata giusta l’articolo 5 capoverso 1
 
 lettera a della legge, si deve chiedere all’Ufficio centrale Armi la relativa omologazione.23
-2 L’Ufficio centrale Armi comunica alle autorità esecutive il deposito di una domanda di omologazione per un determinato tipo d’arma; l’importazione, l’acquisto o il
+2 L’Ufficio centrale Armi comunica alle autorità esecutive il deposito di una doman-
+
+da di omologazione per un determinato tipo d’arma; l’importazione, l’acquisto o il
 commercio di armi di tale tipo sono consentiti soltanto dopo che l’esame abbia dimostrato che non si tratta di un’arma per il tiro a raffica vietata.
 3 I risultati dell’esame sono notificati mediante decisione alle persone o ai servizi
-che hanno chiesto l’omologazione e resi noti alle autorità esecutive interessate.
-4 L’Ufficio centrale Armi può ordinare che un’arma omologata sia depositata a sco-
 
-po di confronto, fintanto che ne dura il commercio.
+che hanno chiesto l’omologazione e resi noti alle autorità esecutive interessate.
+4 L’Ufficio centrale Armi può ordinare che un’arma omologata sia depositata a
+
+scopo di confronto, fintanto che ne dura il commercio.
 Art. 17
 
 Munizioni vietate
@@ -474,9 +485,9 @@ c.
 munizioni con uno o più proiettili destinati a liberare veleni delle classi di
 tossicità 1 e 2.
 
-2 Il Dipartimento federale di giustizia e polizia decide a quali altre munizioni spe-
+2 Il Dipartimento federale di giustizia e polizia decide a quali altre munizioni speciali
 
-ciali debba inoltre applicarsi il divieto.
+debba inoltre applicarsi il divieto.
 3 L’Ufficio centrale Armi può autorizzare deroghe al divieto segnatamente per scopi
 
 industriali o per collezioni. L’autorizzazione va limitata nel tempo e può essere vincolata a oneri.24
@@ -484,10 +495,10 @@ industriali o per collezioni. L’autorizzazione va limitata nel tempo e può es
 23
 24
 
-Nuovo testo giusta il n. I dell’O del 16 mar. 2001, in vigore dal 1° mag. 2001 (RU 2001
-1009).
-Nuovo testo giusta il n. I dell’O del 16 mar. 2001, in vigore dal 1° mag. 2001 (RU 2001
-1009).
+Nuovo testo giusta il n. I dell’O del 16 mar. 2001, in vigore dal 1° mag. 2001
+(RU 2001 1009).
+Nuovo testo giusta il n. I dell’O del 16 mar. 2001, in vigore dal 1° mag. 2001
+(RU 2001 1009).
 
 7
 
@@ -501,8 +512,9 @@ Art. 18
 Domanda per il rilascio di una patente di commercio di armi
 (art. 17 LArm)
 
-1 Chiunque chiede una patente di commercio di armi deve compilare l’apposito modulo e inviarlo alla competente autorità cantonale con i seguenti allegati:25
+1 Chiunque chiede una patente di commercio di armi deve compilare l’apposito mo-
 
+dulo e inviarlo alla competente autorità cantonale con i seguenti allegati:25
 a.
 
 copia di un documento ufficiale di legittimazione;
@@ -531,9 +543,8 @@ b.
 
 è titolare di un certificato federale di capacità di armaiolo.
 
-4 Il titolare di una patente di commercio di armi valida all’estero che intende parte-
+4 Il titolare di una patente di commercio di armi valida all’estero che intende partecipare a mercati pubblici di armi in Svizzera, non necessita, per la durata della manifestazione, di una patente di commercio di armi svizzera.28
 
-cipare a mercati pubblici di armi in Svizzera, non necessita, per la durata della manifestazione, di una patente di commercio di armi svizzera.28
 Art. 19
 
 Persone giuridiche
@@ -543,8 +554,8 @@ Persone giuridiche
 
 previste dalla legge dev’essere titolare di una patente di commercio di armi.
 2 Il membro responsabile di direzione deve garantire in ogni momento il rispetto
-delle prescrizioni legali.
 
+delle prescrizioni legali.
 Art. 20
 
 Contabilità
@@ -564,12 +575,12 @@ o a ogni altro commercio di armi, parti essenziali di armi, accessori di armi, m
 
 8
 
-Nuovo testo giusta il n. I dell’O del 16 mar. 2001, in vigore dal 1° mag. 2001 (RU 2001
-1009).
-Nuovo testo giusta il n. I dell’O del 16 mar. 2001, in vigore dal 1° mag. 2001 (RU 2001
-1009).
-Nuovo testo giusta il n. I dell’O del 16 mar. 2001, in vigore dal 1° mag. 2001 (RU 2001
-1009).
+Nuovo testo giusta il n. I dell’O del 16 mar. 2001, in vigore dal 1° mag. 2001
+(RU 2001 1009).
+Nuovo testo giusta il n. I dell’O del 16 mar. 2001, in vigore dal 1° mag. 2001
+RU 2001 1009).
+Nuovo testo giusta il n. I dell’O del 16 mar. 2001, in vigore dal 1° mag. 2001
+(RU 2001 1009).
 Introdotto dal n. I dell’O del 16 mar. 2001, in vigore dal 1° mag. 2001 (RU 2001 1009).
 
 Armi, accessori di armi e munizioni - O
@@ -609,8 +620,13 @@ Autorizzazione d’importazione a titolo professionale30
 (art. 24 LArm)
 
 1 La domanda per un’autorizzazione d’importazione a titolo professionale di armi,
-parti essenziali di armi, munizioni o elementi di munizioni deve essere inoltrata insieme all’apposito modulo e a una copia della patente di commercio di armi all’Ufficio centrale Armi.31
-2 L’Ufficio centrale Armi controlla che le condizioni per il rilascio dell’autorizzazione siano adempite.32
+
+parti essenziali di armi, munizioni o elementi di munizioni deve essere inoltrata
+insieme all’apposito modulo e a una copia della patente di commercio di armi
+all’Ufficio centrale Armi.31
+2 L’Ufficio centrale Armi controlla che le condizioni per il rilascio dell’autorizza-
+
+zione siano adempite.32
 3 L’autorizzazione vale per un anno.
 
 Art. 2333
@@ -621,14 +637,14 @@ Art. 2333
 32
 33
 
-Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002
-319).
-Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002
-319).
-Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002
-319).
-Nuovo testo giusta il n. I dell’O del 16 mar. 2001, in vigore dal 1° mag. 2001 (RU 2001
-1009).
+Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
+(RU 2002 319).
+Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
+(RU 2002 319).
+Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
+(RU 2002 319).
+Nuovo testo giusta il n. I dell’O del 16 mar. 2001, in vigore dal 1° mag. 2001
+(RU 2001 1009).
 Abrogato dal n. I dell’O del 21 nov. 2001 (RU 2002 319).
 
 9
@@ -638,11 +654,11 @@ Abrogato dal n. I dell’O del 21 nov. 2001 (RU 2002 319).
 Equipaggiamento
 
 ...34
-Autorizzazione d’importazione a titolo non professionale35
-
 Art. 24
 
+Autorizzazione d’importazione a titolo non professionale35
 (art. 25 cpv. 1 LArm)
+
 1 La domanda per un’autorizzazione d’importazione a titolo non professionale di
 
 armi, parti essenziali di armi, munizioni o elementi di munizioni deve essere inoltrata con l’apposito modulo e i seguenti allegati all’Ufficio centrale Armi:36
@@ -657,11 +673,12 @@ copia di un documento ufficiale di legittimazione;
 c.37 copia del permesso d’acquisto di armi rilasciato dalla competente autorità
 cantonale se per l’oggetto da importare occorre un tale permesso.
 2 I cittadini stranieri senza permesso di domicilio devono allegare alla domanda
+
 un’attestazione giusta l’articolo 12 capoverso 3 della legge.
 3 ...38
 4 L’autorizzazione consente l’importazione simultanea di al massimo tre armi o parti
-essenziali di armi. È valida per sei mesi e può essere prorogata di tre mesi al massimo.
 
+essenziali di armi. È valida per sei mesi e può essere prorogata di tre mesi al massimo.
 Art. 24a39
 
 Autorizzazione d’importazione per armi che soggiacciono
@@ -672,7 +689,6 @@ La domanda per un’autorizzazione d’eccezione per l’importazione di armi, a
 di armi, parti essenziali di armi o parti di armi appositamente costruite ai sensi
 dell’articolo 5 capoverso 1 lettera a della legge deve essere inoltrata con l’apposito
 modulo e i seguenti allegati all’Ufficio centrale Armi:
-a.
 
 34
 35
@@ -682,6 +698,8 @@ a.
 39
 
 10
+
+a.
 
 estratto del casellario giudiziale centrale, rilasciato da tre mesi al massimo;
 
@@ -694,10 +712,10 @@ c.
 copia di un documento ufficiale di legittimazione.
 
 Abrogato dal n. I dell’O del 21 nov. 2001 (RU 2002 319).
-Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002
-319).
-Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002
-319).
+Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
+(RU 2002 319).
+Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
+(RU 2002 319).
 Introdotta dal n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 319).
 Abrogato dal n. I dell’O del 21 nov. 2001 (RU 2002 319).
 Introdotto dal n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 319).
@@ -711,8 +729,11 @@ Art. 25a
 
 Autorizzazione d’importazione per agenti di scorta41
 
-1 Chiunque, nell’ambito dell’attività di scorta a trasporti di valori o a persone, intende importare e riesportare armi da fuoco portatili con la relativa munizione, necessita unicamente di un’autorizzazione d’importazione.
+1 Chiunque, nell’ambito dell’attività di scorta a trasporti di valori o a persone, in-
+
+tende importare e riesportare armi da fuoco portatili con la relativa munizione, necessita unicamente di un’autorizzazione d’importazione.
 2 L’autorizzazione d’importazione dà diritto all’importazione e alla riesportazione
+
 ripetute di un’unica arma con la relativa munizione. L’autorizzazione è valida per un
 anno.
 3 ...42
@@ -750,17 +771,17 @@ d’istruzione, se riesportano successivamente le loro armi;
 48
 
 Abrogato dal n. I dell’O del 21 nov. 2001 (RU 2002 319).
-Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002
-319).
+Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
+(RU 2002 319).
 Abrogato dal n. I dell’O del 21 nov. 2001 (RU 2002 319).
-Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002
-319).
-Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002
-319).
-Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002
-319).
-Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002
-319).
+Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
+(RU 2002 319).
+Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
+(RU 2002 319).
+Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
+(RU 2002 319).
+Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
+(RU 2002 319).
 Introdotta dal n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 319).
 Introdotta dal n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 319).
 
@@ -814,16 +835,16 @@ matiche dev’essere custodita sotto chiave separatamente dal resto dell’arma.
 12
 
 Introdotta dal n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 319).
-Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002
-319).
+Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
+(RU 2002 319).
 RS 631.0
 RS 0.631.24
-Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002
-319).
-Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002
-319).
-Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002
-319).
+Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
+(RU 2002 319).
+Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
+(RU 2002 319).
+Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
+(RU 2002 319).
 Introdotta dal n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 319).
 
 Armi, accessori di armi e munizioni - O
@@ -856,14 +877,15 @@ due fotografie recenti formato passaporto.
 adempite. Se tali condizioni sono date, i candidati sono ammessi agli esami.
 3 La parte pratica dell’esame è obbligatoria soltanto per le armi da fuoco portatili.
 4 Per il rinnovo del permesso di porto di armi, l’esame pratico va sostenuto soltanto
-se tale permesso è stato rilasciato da più di tre anni. Alle medesime condizioni si può
-rinunciare all’esame teorico, se le prescrizioni legali non hanno subito modifiche significative e non vi sono dubbi che il titolare dispone di conoscenze sufficienti sulle
-condizioni legali per l’uso dell’arma.
 
+se tale permesso è stato rilasciato da più di tre anni. Alle medesime condizioni si può
+rinunciare all’esame teorico, se le prescrizioni legali non hanno subito modifiche
+significative e non vi sono dubbi che il titolare dispone di conoscenze sufficienti
+sulle condizioni legali per l’uso dell’arma.
 Art. 30
 
-Permessi di porto di armi rilasciati a diplomatici, agenti di scorta incaricati dallo Stato e al personale di compagnie di navigazione aerea
-estere
+Permessi di porto di armi rilasciati a diplomatici, agenti di scorta
+incaricati dallo Stato e al personale di compagnie di navigazione aerea estere
 (art. 27 cpv. 5 LArm)
 
 1 L’Ufficio federale di polizia rilascia il permesso di porto di armi ai membri stra-
@@ -896,8 +918,8 @@ d.
 
 la protezione delle succursali.
 
-Nuovo testo giusta il n. I dell’O del 16 mar. 2001, in vigore dal 1° mag. 2001 (RU 2001
-1009).
+Nuovo testo giusta il n. I dell’O del 16 mar. 2001, in vigore dal 1° mag. 2001
+(RU 2001 1009).
 
 13
 
@@ -905,8 +927,10 @@ Nuovo testo giusta il n. I dell’O del 16 mar. 2001, in vigore dal 1° mag. 200
 
 Equipaggiamento
 
-4 Sulla base di un permesso quadro giusta il capoverso 3, l’Ufficio centrale Armi rilascia a dipendenti di tali compagnie di navigazione aerea permessi di porto di armi.
-Prima del rilascio, può richiedere le informazioni necessarie.
+4 Sulla base di un permesso quadro giusta il capoverso 3, l’Ufficio centrale Armi
+
+rilascia a dipendenti di tali compagnie di navigazione aerea permessi di porto di
+armi. Prima del rilascio, può richiedere le informazioni necessarie.
 
 Sezione 3: Trasporto di armi
 Art. 31
@@ -915,6 +939,7 @@ Art. 31
 
 all’attività che ne giustifica l’uso.
 2 Durante il trasporto di armi da fuoco portatili, nessuna munizione deve trovarsi nel
+
 caricatore.
 
 Capitolo 7: Autorizzazioni, controllo e sanzioni amministrative
@@ -947,20 +972,21 @@ e.
 
 fornisce gli attestati di capacità previsti dalla legge.
 
-2 Il Dipartimento federale di giustizia e polizia appronta i moduli per le domande e
+2 Il Dipartimento federale di giustizia e polizia appronta i moduli per le domande e le
 
-le autorizzazioni (art. 10 cpv. 1, 18 cpv. 1, 22 cpv. 1, 23 cpv. 1, 24 cpv. 1, 25 cpv. 1,
+autorizzazioni (art. 10 cpv. 1, 18 cpv. 1, 22 cpv. 1, 23 cpv. 1, 24 cpv. 1, 25 cpv. 1,
 25a cpv. 1, 29 cpv. 1 e 47 cpv. 4). I moduli possono essere richiesti alle autorità
 cantonali competenti o all’Ufficio federale delle costruzioni e della logistica.58
 3 I moduli presentati o rispediti alle competenti autorità devono essere distrutti dopo
+
 quindici anni.
 
 58
 
 14
 
-Nuovo testo giusta il n. I dell’O del 16 mar. 2001, in vigore dal 1° mag. 2001 (RU 2001
-1009).
+Nuovo testo giusta il n. I dell’O del 16 mar. 2001, in vigore dal 1° mag. 2001
+(RU 2001 1009).
 
 Armi, accessori di armi e munizioni - O
 
@@ -971,12 +997,16 @@ Art. 33
 Controllo
 (art. 29 LArm)
 
-1 L’autorità cantonale competente esercita la sorveglianza sulla fabbricazione, l’acquisto, il commercio e la mediazione di armi, parti essenziali di armi e parti di armi
+1 L’autorità cantonale competente esercita la sorveglianza sulla fabbricazione, l’ac-
+
+quisto, il commercio e la mediazione di armi, parti essenziali di armi e parti di armi
 appositamente costruite, accessori di armi, munizioni ed elementi di munizioni.59
 2 In particolare controlla che i negozianti di armi svolgano la loro attività confor-
 
 memente alle disposizioni della legge, della presente ordinanza e delle esigenze minime in materia di locali di commercio stabilite dal Dipartimento federale di giustizia e polizia nonché alle condizioni e agli oneri relativi all’autorizzazione.
-3 L’Ufficio centrale Armi esercita la sorveglianza sull’importazione di armi, parti essenziali di armi, parti di armi appositamente costruite ai sensi dell’articolo 5 capoverso 1 lettera a della legge, munizioni ed elementi di munizioni.60
+3 L’Ufficio centrale Armi esercita la sorveglianza sull’importazione di armi, parti
+essenziali di armi, parti di armi appositamente costruite ai sensi dell’articolo 5
+capoverso 1 lettera a della legge, munizioni ed elementi di munizioni.60
 
 Art. 34
 
@@ -988,6 +1018,7 @@ e la restituzione è impossibile
 
 non sia vietato, l’autorità competente può disporne liberamente.
 2 Nel caso in cui l’acquisto sia vietato, l’autorità competente può custodire l’oggetto,
+
 distruggerlo oppure consegnarlo a un servizio scientifico della polizia criminale o a
 un museo che appartiene a un ente di diritto pubblico.
 3 Nel caso in cui l’oggetto sequestrato sia stato acquistato legalmente, il legittimo
@@ -996,8 +1027,7 @@ proprietario dev’essere indennizzato, se l’oggetto non gli può essere resti
 particolare perché:
 a.
 
-il proprietario non adempie le condizioni di cui all’articolo 8 capoverso 2
-lettere b-d della legge; oppure
+il proprietario non adempie le condizioni di cui all’articolo 8 capoverso 2 lettere b-d della legge; oppure
 
 b.
 
@@ -1013,10 +1043,10 @@ proprietario è sconosciuto o irreperibile, il ricavato è devoluto allo Stato.
 59
 60
 
-Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002
-319).
-Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002
-319).
+Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
+(RU 2002 319).
+Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
+(RU 2002 319).
 
 15
 
@@ -1076,8 +1106,8 @@ nei confronti del debitore.
 
 16
 
-Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002
-319).
+Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
+(RU 2002 319).
 
 Armi, accessori di armi e munizioni - O
 
@@ -1112,9 +1142,12 @@ e.
 
 rilascia attestazioni ai sensi dell’articolo 12 capoverso 4 della legge;
 
-f.63 rilascia e rinnova le autorizzazioni d’importazione di armi, parti essenziali di
+f.63
+
+rilascia e rinnova le autorizzazioni d’importazione di armi, parti essenziali di
 armi, munizioni nonché parti appositamente costruite e accessori di armi ai
 sensi degli articoli 4 e 5 capoverso 1 lettera a della legge, munizioni ed elementi di munizioni (art. 24 cpv. 5 e art. 25 cpv. 3 LArm);
+
 g.
 
 rilascia le autorizzazioni ai sensi dell’articolo 30 capoversi 3 e 4 della presente ordinanza;
@@ -1137,7 +1170,8 @@ effettua controlli ai sensi dell’articolo 33 capoverso 3 della presente ordina
 
 l.
 
-coordina le attività delle autorità cantonali d’esecuzione, in particolare riceve informazioni dalle autorità cantonali sulla loro prassi in materia di autorizzazioni;
+coordina le attività delle autorità cantonali d’esecuzione, in particolare riceve
+informazioni dalle autorità cantonali sulla loro prassi in materia di autorizzazioni;
 
 m. emana direttive ed elabora documenti d’esame per la patente di commercio
 di armi e per il permesso di porto di armi;
@@ -1151,9 +1185,11 @@ mette a disposizione delle autorità cantonali competenti e dell’Ufficio feder
 legalmente previsti.
 
 Nuovo testo giusta il n. I dell’O del 16 mar. 2001, in vigore dal 1° mag. 2001 (RU 2001
-1009). Le disposizioni sulla banca dati DEBBWA, menzionate alla lettera b, valgono fino al 31 dic. 2003 (n. II cpv. 2 della detta modificazione).
-Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002
-319).
+1009). Le disposizioni sulla banca dati DEBBWA, citate al cpv. 1 lett. b, valgono fino
+all’entrata in vigore della revisione della L sulle armi del 20 giu. 1997, ma al più tardi fino
+al 31 dic. 2006 (n. II cpv. 2 di detta modificazione, nel testo del 15 dic. 2003 RU 2003 5143).
+Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
+(RU 2002 319).
 
 17
 
@@ -1180,7 +1216,8 @@ Contenuto della DEWA e della DEBBWA
 
 a.
 
-cognome, nome, cognome alla nascita, data di nascita, indirizzo, cittadinanza e numero di registro dell’acquirente;
+cognome, nome, cognome alla nascita, data di nascita, indirizzo, cittadinanza
+e numero di registro dell’acquirente;
 
 b.
 
@@ -1232,29 +1269,29 @@ ai posti di confine;
 c.
 
 ai Servizi esteri dell’Interpol;
-
-d.
-
-ad altre autorità giudiziarie e amministrative, polizia compresa.
-
 Nuovo testo giusta il n. I dell’O del 16 mar. 2001, in vigore dal 1° mag. 2001 (RU 2001
-1009). Le disposizioni sulla banca dati DEBBWA valgono fino al 31 dic. 2003
-(n. II cpv. 2 della detta modificazione).
+1009). Le disposizioni sulla banca dati DEBBWA valgono fino all’entrata in vigore della
+revisione della L sulle armi del 20 giu. 1997, ma al più tardi fino al 31 dic. 2006 (n. II
+cpv. 2 di detta modificazione, nel testo del 15 dic. 2003 - RU 2003 5143).
 Nuovo testo giusta il n. I dell’O del 16 mar. 2001, in vigore dal 1° mag. 2001 (RU 2001
-1009). Le disposizioni sulla banca dati DEBBWA valgono fino al 31 dic. 2003
-(n. II cpv. 2 della detta modificazione).
-Nuovo testo giusta il n. I dell’O del 16 mar. 2001, in vigore dal 1° mag. 2001 (RU 2001
-1009).
-Nuovo testo giusta il n. I dell’O del 16 mar. 2001, in vigore dal 1° mag. 2001 (RU 2001
-1009). Le disposizioni sulla banca dati DEBBWA valgono fino al 31 dic. 2003
-(n. II cpv. 2 della detta modificazione).
+1009). Le disposizioni sulla banca dati DEBBWA valgono fino all’entrata in vigore della
+revisione della L sulle armi del 20 giu. 1997, ma al più tardi fino al 31 dic. 2006 (n. II
+cpv. 2 di detta modificazione, nel testo del 15 dic. 2003 - RU 2003 5143).
+Nuovo testo giusta il n. I dell’O del 16 mar. 2001, in vigore dal 1° mag. 2001
+(RU 2001 1009).
+Nuovo testo giusta il n. I dell’O del 16 mar. 2001, in vigore dal 1° mag. 2001
+(RU 2001 1009). Le disposizioni sulla banca dati DEBBWA valgono fino all’entrata in
+vigore della revisione della L sulle armi del 20 giu. 1997, ma al più tardi fino al
+31 dic. 2006 (n. II cpv. 2 di detta modificazione, nel testo del 15 dic. 2003 RU 2003 5143).
 
 Armi, accessori di armi e munizioni - O
 
+d.
 Art. 44
 
 514.541
 
+ad altre autorità giudiziarie e amministrative, polizia compresa.
 Diritti degli interessati
 (art. 14 e 39 LArm)
 
@@ -1281,12 +1318,16 @@ Esecuzione da parte delle autorità doganali
 
 1 Lo sdoganamento è retto dalle disposizioni della legislazione doganale.70
 2 Le autorità doganali comunicano all’autorità che rilascia autorizzazioni lo scarico
+
 completo delle autorizzazioni d’importazione. Su richiesta, forniscono a tale autorità
 informazioni sull’importazione di armi.71
 3 Se nel corso di controlli constatano infrazioni secondo l’articolo 33 della legge, le
+
 autorità doganali negano il proseguimento del viaggio e si rivolgono alla competente
 polizia cantonale.72
-4 Se l’intervento della polizia cantonale non è opportuno o possibile, le autorità doganali, d’intesa con essa, stendono il verbale di accertamento e lo trasmettono, insieme agli oggetti sequestrati, al competente giudice istruttore per l’apertura di un
+4 Se l’intervento della polizia cantonale non è opportuno o possibile, le autorità do-
+
+ganali, d’intesa con essa, stendono il verbale di accertamento e lo trasmettono, insieme agli oggetti sequestrati, al competente giudice istruttore per l’apertura di un
 procedimento penale.73
 
 68
@@ -1299,21 +1340,21 @@ procedimento penale.73
 
 RS 235.1
 Nuovo testo giusta il n. I dell’O del 16 mar. 2001, in vigore dal 1° mag. 2001 (RU 2001
-1009). Le disposizioni sulla banca dati DEBBWA valgono fino al 31 dic. 2003
-(n. II cpv. 2 della detta modificazione).
-Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002
-319).
-Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002
-319).
-Nuovo testo giusta il n. I dell’O del 16 mar. 2001, in vigore dal 1° mag. 2001 (RU 2001
-1009).
-Nuovo testo giusta il n. I dell’O del 16 mar. 2001, in vigore dal 1° mag. 2001 (RU 2001
-1009).
+1009). Le disposizioni sulla banca dati DEBBWA valgono fino all’entrata in vigore della
+revisione della L sulle armi del 20 giu. 1997, ma al più tardi fino al 31 dic. 2006 (n. II
+cpv. 2 di detta modificazione, nel testo del 15 dic. 2003 - RU 2003 5143).
+Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
+(RU 2002 319).
+Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
+(RU 2002 319).
+Nuovo testo giusta il n. I dell’O del 16 mar. 2001, in vigore dal 1° mag. 2001
+(RU 2001 1009).
+Nuovo testo giusta il n. I dell’O del 16 mar. 2001, in vigore dal 1° mag. 2001
+(RU 2001 1009).
 
 19
 
 514.541
-
 Art. 47
 
 Equipaggiamento
@@ -1331,8 +1372,8 @@ mediatamente all’Ufficio centrale Armi.74
 mediatamente all’Ufficio centrale Armi. Quest’ultimo informa le autorità federali
 preposte all’esecuzione della legislazione sul materiale bellico.75
 4 Il modulo ufficiale è obbligatorio per le comunicazioni secondo l’articolo 13 della
-legge.76
 
+legge.76
 Art. 48
 
 Permessi eccezionali77
@@ -1340,7 +1381,8 @@ Permessi eccezionali77
 1 I permessi cantonali eccezionali (art. 5 cpv. 3, 19 cpv. 2 e 20 cpv. 2 LArm) posso-
 
 no essere rilasciati soltanto in singoli casi motivati, per una determinata persona e di
-norma per una sola arma, una sola parte essenziale di arma, una sola parte appositamente costruita ai sensi dell’articolo 5 capoverso 1 lettera a della legge o un solo accessorio di un determinato tipo di arma. Tali permessi devono essere limitati nel
+norma per una sola arma, una sola parte essenziale di arma, una sola parte appositamente costruita ai sensi dell’articolo 5 capoverso 1 lettera a della legge o un solo
+accessorio di un determinato tipo di arma. Tali permessi devono essere limitati nel
 tempo e possono essere vincolati a oneri.78
 2 In particolare i Cantoni rilasciano permessi eccezionali per:
 
@@ -1353,9 +1395,11 @@ b.
 coltelli vietati utilizzati da invalidi o determinate categorie professionali.
 
 3 Alle persone titolari di una patente di commercio di armi può essere rilasciata
+
 un’autorizzazione per l’importazione o la mediazione in Svizzera di più di un’arma,
 di più di una parte essenziale di arma, di più di una parte appositamente costruita ai
-sensi dell’articolo 5 capoverso 1 lettera a della legge o di più di un accessorio di arma a condizione che:79
+sensi dell’articolo 5 capoverso 1 lettera a della legge o di più di un accessorio di
+arma a condizione che:79
 
 74
 75
@@ -1377,17 +1421,17 @@ b.
 dette persone possano comprovare che coloro che hanno fatto l’ordinazione
 sono in possesso di un’autorizzazione eccezionale per le armi, parti essenziali o accessori di armi in questione.80
 
-Nuovo testo giusta il n. I dell’O del 16 mar. 2001, in vigore dal 1° mag. 2001 (RU 2001
-1009).
-Nuovo testo giusta il n. I dell’O del 16 mar. 2001, in vigore dal 1° mag. 2001 (RU 2001
-1009).
+Nuovo testo giusta il n. I dell’O del 16 mar. 2001, in vigore dal 1° mag. 2001
+(RU 2001 1009).
+Nuovo testo giusta il n. I dell’O del 16 mar. 2001, in vigore dal 1° mag. 2001
+(RU 2001 1009).
 Introdotto dal n. I dell’O del 16 mar. 2001, in vigore dal 1° mag. 2001 (RU 2001 1009).
-Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002
-319).
-Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002
-319).
-Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002
-319).
+Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
+(RU 2002 319).
+Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
+(RU 2002 319).
+Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
+(RU 2002 319).
 Introdotto dal n. I dell’O del 16 mar. 2001, in vigore dal 1° mag. 2001 (RU 2001 1009).
 
 Armi, accessori di armi e munizioni - O
@@ -1448,7 +1492,7 @@ Art. 21
 [RU 1992 23, 1994 2996, 1996 3118]
 [RU 1996 1861 2432]
 [RU 1997 808]
-RS 814.839.
+RS 813.39
 RS 514.511. Le modificazioni qui appresso sono inserite nel testo menzionato.
 
 21
@@ -1501,22 +1545,18 @@ pirotecnici
 4. altre armi
 5. parti essenziali di armi
 
-b.
-c.
+20.–
+20.–
+50.–
+50.–
+20.–
 
-90
+b.
 
 proroga dell’autorizzazione d’importazione e del permesso
 d’acquisto di armi
 
-Fr.
-
-20.–
-20.–
-50.–
-50.–
-20.–
-10.–
+c.
 
 autorizzazione eccezionale per acquisto, porto, mediazione
 e importazione di:
@@ -1534,11 +1574,6 @@ capoverso 1 lettera a della legge
 120.–
 100.–
 
-20.–
-20.–
-50.–
-150.–
-
 d.
 
 autorizzazione eccezionale per il tiro a raffica (art. 5 cpv. 3 LArm)
@@ -1551,8 +1586,6 @@ autorizzazione eccezionale per la fabbricazione e modifica a titolo
 non professionale (art. 19 LArm)
 
 50.–
-
-f.
 
 autorizzazione eccezionale per trasformazioni vietate
 (art. 20 LArm)
@@ -1576,13 +1609,25 @@ patente di commercio di armi
 150.–
 350.–
 
+f.
+
+90
+
+Fr.
+
+10.–
+
+20.–
+20.–
+50.–
+150.–
+
 Introdotto dal n. II dell’O del 21 nov. 2001 (RU 2002 319). Aggiornato dal n. I
 dell’O del 26 giu. 2002, in vigore dal 1 ago. 2002 (RU 2002 2671).
 
 23
 
 514.541
-
 i.
 
 24
@@ -1615,6 +1660,10 @@ l.
 autorizzazione d’importazione, a titolo non professionale,
 di armi o munizioni
 
+50.–
+
+70.–
+70.–
 50.–
 
 m. autorizzazione d’importazione di armi e munizioni per agenti
@@ -1654,8 +1703,4 @@ r.
 permesso di porto di armi al personale di compagnie
 di navigazione aerea estere (art. 30 cpv. 4)
 
-50.–
-
-70.–
-70.–
 50.–
