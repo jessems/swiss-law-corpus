@@ -4,8 +4,8 @@ sr: "734.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/2499_2499_2499"
 title: "Ordonnance du 7 décembre 1992 sur l'Inspection fédérale des installations à courant fort (Ordonnance sur l'ESTI)"
 lang: "fr"
-version: "1999-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2499_2499_2499/19990101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2499_2499_2499-19990101-fr-pdf-a.pdf"
+version: "2000-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2499_2499_2499/20000301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2499_2499_2499-20000301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur l'Inspection fédérale des installations
 
 734.24
 
-du 7 décembre 1992 (Etat le 12 janvier 1999)
+du 7 décembre 1992 (Etat le 28 mars 2000)
 
 Le Conseil fédéral suisse,
 vu les articles 3 et 21, chiffre 3, de la loi du 24 juin 19021 sur les installations électriques; LIE);
@@ -32,11 +32,9 @@ Inspection fédérale des installations à courant fort
 
 surveillance et de contrôle des installations électriques qui ne relèvent pas de l'Office
 fédéral des transports.4
-2 L'Inspection est un service spécial de l'Association suisse des électriciens (ASE); elle
+2 L'Inspection est un service spécial de l'Association suisse des électriciens (ASE);
 
-tient sa propre comptabilité. Les détails sont réglés par contrat entre le Département
-fédéral de l’environnement, des transports, de l'énergie et de la communication5
-(Département) et l'ASE.
+elle tient sa propre comptabilité. Les détails sont réglés par contrat entre le Département fédéral de l’environnement, des transports, de l'énergie et de la communication5 (Département) et l'ASE.
 3 L'Inspection est soumise à la surveillance du Département. Le Département statue
 
 sur les contestations relatives à la convention.6
@@ -51,10 +49,6 @@ a.
 surveillance et contrôle de la construction, de l’exploitation et de l’entretien
 des installations électriques;
 
-b.
-
-approbation des installations à courant fort;
-
 RO 1992 2499
 1
 RS 734.0
@@ -68,14 +62,16 @@ Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 8 déc. 1997 (RO 1998 5
 Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
 6
 2e phrase introduite par le ch. 14 de l'O du 3 fév. 1993 sur les autorités dont les décisions
-peuvent être déférées au Tribunal fédéral ou au Tribunal fédéral des assurances, en vigueur
-depuis le 1er janv. 1994 (RS 173.51).
+peuvent être déférées au Tribunal fédéral ou au Tribunal fédéral des assurances, en
+vigueur depuis le 1er janv. 1994 (RS 173.51).
 
 1
 
-RREF
-
 Energie
+
+b.
+
+approbation des installations à courant fort;
 
 c.
 
@@ -98,8 +94,8 @@ faible;
 
 g.
 
-enquête et statistique sur les accidents et dommages survenant en rapport avec
-des installations électriques;
+enquête et statistique sur les accidents et dommages survenant en rapport
+avec des installations électriques;
 
 h.
 
@@ -111,14 +107,16 @@ i.
 
 k.
 
-exécution de l’ordonnance du 9 avril 19978 sur la compatibilité électro-magnétique.9
+exécution de l’ordonnance du 9 avril 19978 sur la compatibilité électromagnétique.9
 
-2 L’Inspection soutient le département dans l’accomplissement d’autres tâches liées
+2
 
+L’Inspection soutient le département dans l’accomplissement d’autres tâches liées
 aux installations électriques.10
-3 L'Inspection se tient au courant des développements touchant l'électrotechnique dans
+3 L'Inspection se tient au
 
-le monde. Avec l'accord du Département, elle peut participer à des programmes
+courant des développements touchant l'électrotechnique
+dans le monde. Avec l'accord du Département, elle peut participer à des programmes
 internationaux et représenter la Suisse dans des organismes internationaux de l'électrotechnique. Elle peut contribuer, par un montant atteignant jusqu'à 6 pour cent du
 produit de son activité, à des activités nationales et internationales de normalisation
 dans le domaine de la sécurité des installations et des produits électrotechniques.
@@ -138,16 +136,13 @@ Maintien du secret
 
 Les organes et les collaborateurs de l'ASE sont tenus au secret professionnel sur les
 affaires dont ils ont connaissance dans le cadre de l'Inspection.
-Art. 5
-
-Voies de recours
-
-1 Les décisions de l'Inspection sont susceptibles de recours devant le Département.
+Art. 511
 
 7
 8
 9
 10
+11
 
 2
 
@@ -155,14 +150,9 @@ RS 734.1
 RS 734.5
 Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 8 déc. 1997 (RO 1998 54).
 Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 8 déc. 1997 (RO 1998 54).
+Abrogé par le ch. I 2 de l'O du 2 fév. 2000 (RO 2000 762).
 
 Inspection fédérale des installations à courant fort
-
-RREF
-
-2 Procédure et voies de droit sont régies par les lois fédérales sur la procédure admi-
-
-nistrative11 et d'organisation judiciaire12.
 
 Section 2: Emoluments
 Art. 6
@@ -171,7 +161,7 @@ Activités soumises à des émoluments
 
 1 L'Inspection prélève des émoluments pour ses activités prévues à l'article 2, 1er ali-
 
-néa, lettres a à f et k.13
+néa, lettres a à f et k.12
 2 Les débours sont facturés séparément.
 3 Les débours englobent en particulier:
 
@@ -205,10 +195,8 @@ verser un émolument.
 2 Pour les activités de l'Inspection liées à la haute surveillance sur les installations
 
 électriques, le propriétaire de l'installation ou la personne qui commercialise des
-matériels électriques doit verser un émolument.14
-3 L'émolument dû pour des activités de l'Inspection liées à une procédure d'expro-
-
-priation est fixé dans la décision d'expropriation.
+matériels électriques doit verser un émolument.13
+3 L'émolument dû pour des activités de l'Inspection liées à une procédure d'expropriation est fixé dans la décision d'expropriation.
 4 Les dépenses sont à la charge de la personne qui doit l'émolument.
 
 Art. 8
@@ -218,73 +206,59 @@ Plans
 1 Les émoluments ci-après sont perçus pour l'approbation des plans, selon la valeur
 
 estimée de l'installation; si celle-ci atteint:
+100 000 francs 385 francs + 15 ‰ de la valeur de l'installation;
+
 a.
 
 jusqu'à
 
-100 000 francs
-
-385 francs + 15 ‰ de la valeur de l'installation;
-
 b.
 
-jusqu'à 1 000 000 de fr.
-
-1585 francs + 3,0 ‰ de la valeur de l'installation;
+jusqu'à 1 000 000 de fr. 1585 francs + 3,0 ‰ de la valeur de l'installation;
 
 c.
 
-jusqu'à 2 000 000 de fr.
-
-3785 francs + 0,8 ‰ de la valeur de l'installation;
-
-11
-12
-13
-14
-
-RS 172.021
-RS 173.110
-Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 8 déc. 1997 (RO 1998 54).
-Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 8 déc. 1997 (RO 1998 54).
-
-3
-
-RREF
-
-Energie
+jusqu'à 2 000 000 de fr. 3785 francs + 0,8 ‰ de la valeur de l'installation;
 
 d.
 
-jusqu'à 3 000 000 de fr.
+jusqu'à 3 000 000 de fr. 4185 francs + 0,6 ‰ de la valeur de l'installation;
 
 e.
 
 plus de 3 000 000 de fr.
 
-4185 francs + 0,6 ‰ de la valeur de l'installation;
 2
 
 ‰ de la valeur de l'installation.
 
 2 L'émolument couvre le contrôle de reprise.
-3 La vérification éventuelle de calculs de résistance ainsi que le calcul et le mesurage
 
-de champs électromagnétiques seront facturés spécialement, selon le temps qui y a été
-consacré.
+12
+13
+
+Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 8 déc. 1997 (RO 1998 54).
+Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 8 déc. 1997 (RO 1998 54).
+
+3
+
+Energie
+
+3 La vérification éventuelle de calculs de résistance ainsi que le calcul et le mesurage
+de champs électromagnétiques seront facturés spécialement, selon le temps qui y a
+été consacré.
 4 Le requérant joint à son projet une estimation du coût de l'installation. L'Inspection
 
 n'est pas liée par ce chiffre. Elle édicte des instructions pour l'estimation du coût des
 installations.
 5 Si un projet entraîne un important surcroît de coûts, soit par suite d'une procédure
 
-d'opposition particulièrement onéreuse, soit à cause du nombre élevé d'oppositions ou
-d'autres circonstances extraordinaires, l'Inspection peut prélever un supplément
-atteignant au maximum 100 pour cent de l'émolument fixé au 1er alinéa. Ce supplément
-est calculé en fonction du temps effectivement consacré à l'affaire.
-6 Si la procédure d'approbation s'étend sur plus d'une année, l'Inspection peut facturer
+d'opposition particulièrement onéreuse, soit à cause du nombre élevé d'oppositions
+ou d'autres circonstances extraordinaires, l'Inspection peut prélever un supplément
+atteignant au maximum 100 pour cent de l'émolument fixé au 1er alinéa. Ce supplément est calculé en fonction du temps effectivement consacré à l'affaire.
+6 Si la procédure d'approbation s'étend sur plus d'une année, l'Inspection peut factu-
 
-un acompte annuel sur l'émolument prévu au 1er alinéa, selon ses débours.
+rer un acompte annuel sur l'émolument prévu au 1er alinéa, selon ses débours.
 7 Pour les projets refusés, retirés ou suspendus, l'Inspection peut facturer une partie
 
 des émoluments fixés au 1er alinéa, selon ses débours.
@@ -296,30 +270,31 @@ Autres décisions
 
 fication ou la suppression d'autorisations, pour l'édiction d'interdictions et pour
 d'autres décisions de sa part. Le montant de l'émolument est fixé d'après la charge
-effective que l'acte impose à l'Inspection.15
+effective que l'acte impose à l'Inspection.14
 2 Lorsque l'Inspection intervient en qualité d'autorité de recours, les frais de la pro-
 
-cédure de recours sont fixés sur la base de l'ordonnance du 10 septembre 196916 sur
+cédure de recours sont fixés sur la base de l'ordonnance du 10 septembre 196915 sur
 les frais et indemnités en procédure administrative.
 Art. 10
 
 Autres activités
 
-1 Pour les autres activités de l'Inspection, les émoluments sont calculés en fonction des
+1 Pour les autres activités de l'Inspection, les émoluments sont calculés en fonction
 
-coûts, augmentés d'un supplément de 20 pour cent au maximum.
+des coûts, augmentés d'un supplément de 20 pour cent au maximum.
 2 On se fonde sur les taux appliqués dans le secteur privé pour des travaux du même
-
 genre.
+
 Art. 11
 
 Echéances
 
-Si l'Inspection n'en dispose pas autrement, le montant des émoluments et débours doit
-lui être versé dans les 30 jours à compter de la date à laquelle la décision a force de
-chose jugée. Un intérêt de 5 pour cent est perçu en cas de retard.
+Si l'Inspection n'en dispose pas autrement, le montant des émoluments et débours
+doit lui être versé dans les 30 jours à compter de la date à laquelle la décision a force
+de chose jugée. Un intérêt de 5 pour cent est perçu en cas de retard.
+
+14
 15
-16
 
 4
 
@@ -330,17 +305,15 @@ Inspection fédérale des installations à courant fort
 
 Art. 12
 
-RREF
-
 Recouvrement
 
 1 Les décisions relatives aux émoluments et aux frais qui ont acquis force de chose
 
 jugée valent jugements exécutoires au sens de l'article 80 de la loi fédérale sur la
-poursuite pour dettes et la faillite17.
+poursuite pour dettes et la faillite16.
 2 L'Inspection assume le recouvrement des émoluments et débours; elle a qualité de
-
 partie en cas de procédure de poursuite.
+
 Art. 13
 
 Prescription
@@ -355,17 +328,15 @@ Art. 14
 
 Abrogation du droit en vigueur
 
-L'ordonnance du 24 octobre 196718 sur l'Inspection fédérale des installations à courant
-fort est abrogée.
+L'ordonnance du 24 octobre 196717 sur l'Inspection fédérale des installations à courant fort est abrogée.
 Art. 15
 
 Modification du droit en vigueur
 
-1. L'ordonnance du 6 septembre 198919 sur les installations électriques à basse tension
-est modifiée comme il suit:
+1. L'ordonnance du 6 septembre 198918 sur les installations électriques à basse tension est modifiée comme il suit:
 Art. 38
 ...
-2. L'ordonnance du 26 juin 199120 sur la procédure d'approbation des projets d'installations à courant fort est modifiée comme il suit:
+2. L'ordonnance du 26 juin 199119 sur la procédure d'approbation des projets d'installations à courant fort est modifiée comme il suit:
 Art. 32, let. b
 ...
 Art. 16
@@ -374,21 +345,19 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1993.
 
+16
 17
 18
 19
-20
 
 RS 281.1
-[RO 1967 1591, 1977 1945 2154, 1986 1062, 1989 2126; RS 734.25 art. 34 ch. 1, 734.27
-art. 42 ch. 1]
+[RO 1967 1591, 1977 1945 2154, 1986 1062, 1989 1834 art. 42 ch. 1 2126, 1991 1476
+art. 34 ch. 1]
 RS 734.27. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
 RS 734.25. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
 
 5
 
-RREF
+Energie
 
 6
-
-Energie
