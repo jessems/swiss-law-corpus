@@ -4,8 +4,8 @@ sr: "946.209.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/154"
 title: "Verordnung vom 19. März 2002 über Massnahmen gegenüber Simbabwe"
 lang: "de"
-version: "2002-08-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/154/20020809/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-154-20020809-de-pdf-a.pdf"
+version: "2002-10-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/154/20021023/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-154-20021023-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.209.2
 
-vom 19. März 2002 (Stand am 27. August 2002)
+vom 19. März 2002 (Stand am 10. Dezember 2002)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 184 Absatz 3 der Bundesverfassung1,
@@ -336,8 +336,7 @@ sowie speziell hierfür ausgelegte Bauteile
 26. Geräte und Einrichtungen, die speziell zur Auslösung von Explosionen
 durch elektrische oder sonstige Mittel ausgelegt sind, einschliesslich Zündvorrichtungen, Sprengkapseln, Zünder, Zündverstärker, Sprengschnüre, sowie speziell hierfür ausgelegte Bauteile, ausgenommen:
 – speziell für einen bestimmten gewerblichen Einsatz ausgelegte Geräte
-und Einrichtungen, wobei der Einsatz in der durch Explosivstoffe
-bewirkten Betätigung oder Auslösung von anderen Geräten oder Einrichtungen besteht, deren Funktion nicht die Herbeiführung von Explosionen ist (z.B. Airbag-Füllvorrichtungen, Überspannungsvorrichtungen an Schaltelementen von Sprinkleranlagen)
+und Einrichtungen, wobei der Einsatz in der durch Explosivstoffe bewirkten Betätigung oder Auslösung von anderen Geräten oder Einrichtungen besteht, deren Funktion nicht die Herbeiführung von Explosionen ist (z.B. Airbag-Füllvorrichtungen, Überspannungsvorrichtungen an Schaltelementen von Sprinkleranlagen)
 27. Geräte und Einrichtungen, die speziell für die Beseitigung von Explosivstoffen ausgelegt sind, ausgenommen:
 – Bombenschutzdecken
 – Behälter für die Aufnahme von Gegenständen, bei denen es sich bekanntermassen oder vermutlich um improvisierte Explosivladungen
@@ -379,229 +378,260 @@ Anhang 29
 
 Liste der Personen, gegen die sich die Finanzsanktionen
 und Reiserestriktionen richten
+(*: Änderungen per 22. Oktober 2002)
 1. Mugabe, Robert Gabriel
-2. Utete, Charles
-3. Mnangagwa, Emmerson
-4. Nkomo, John
-5. Goche, Nicholas
-6. Manyika Elliot
-7. Moyo, Jonathan
-8. Charamba, George
-9. Chinamasa, Patrick
-10. Made, Joseph
-11. Chombo, Ignatius
-12. Mudenge, Stan
-13. Chiwewe, Willard
-14. Zvinavashe, Vitalis
-15. Chiwenga, Constantine
-16. Shiri, Perence
-17. Chihuri, Augustine
-18. Muzonzini, Elisha
-19. Zimonte, Paradzai
-20. Sekeramayi, Sidney
-21. Muzenda, Simon Vengesai
-22. Msika, Joseph
-23. Makoni, Simbarashe
-24. Murerwa, Herbert
-25. Mujuru, Joyce
+Präsident, geb. 21.2.1924, Kutama
+2. Buka, Flora
+Staatsministerin für das Landreformprogramm
+(ehemalige Staatsministerin im Amt des Vizepräsidenten Muzenda), geb. 25.2.1968
+3. Charamba, George
+Ständiger Sekretär und Sprecher des Ministers
+für Infomation
+4. *Charumbira, Fortune
+Stellvertretende Ministerin für die Lokalverwaltungen, öffentliche Arbeiten und das
+nationale Wohnungswesen, geb. 10.6.1962
+5. Chigwedere, Aeneas
+Minister für Bildung, Sport und Kultur,
+geb. 25.11.1939
+6. Chihuri, Augustine
+Polizeichef, geb. 10.3.1953
+7. Chikowore, Enos
+Sekretär für Land und Wiederansiedlung,
+geb. 1936
+8. Chinamasa, Patrick
+Minister für Justiz, geb. 25.1.1947
+9. Chindori-Chininga, Edward
+Minister für Bergbau und Energie,
+geb. 14.3.1955
+10. Chiwenga, Constantine
+Generalleutnant der Landstreitkräfte,
+geb. 25.8.1956
+11. Chiwewe, Willard
+Erster Sekretär im Aussenministerium,
+geb. 19.3.1949
+12. Chombo, Ignatius
+Minister für Kommunalverwaltung,
+geb. 1.8.1952
+13. Dabengwa, Dumiso
+Hochrangiges Ausschussmitglied, geb. 1939
+14. Goche, Nicholas
+Minister für Sicherheit, geb. 1.8.1946
+15. Gumbo, Rugare
+Stellvertretender Minister für Inneres,
+geb. 8.3.1940
+16. Hove, Richard
+Sekretär für Wirtschaftsfragen, geb. 1935
+17. Karimanzira, David
+Sekretär für Finanzen, geb. 25.5.1947
+18. Kasukuwere, Saviour
+Stellvertretender Sekretär für Jugendfragen,
+geb. 23.10.1970
+19. Kuruneri, Christopher
+Stellvertretender Minister für Finanzen und
+Wirtschaftsentwicklung, geb. 4.4.1949
 
 9
 
 8
 
-Präsident, geb. 21.2.1924, Kutama
-Kabinettschef, geb. 30.10.1938
-Parlamentssprecher, geb. 15.9.1946
-Minister für Inneres, geb. 22.8.1934
-Minister für Sicherheit, geb. 1.8.1946
-Minister für Jugend, geb. 30.7.1955
-Minister für Information, geb. 12.1.1957
-Ständiger Sekretär und Sprecher des Ministers
-für Infomation
-Minister für Justiz, geb. 25.1.1947
-Minister für Landwirtschaft, geb. 21.11.1954
-Minister für Kommunalverwaltung,
-geb. 1.8.1952
-Aussenminister, geb. 17.12.1941,
-Zimutu Reserve
-Erster Sekretär im Aussenministerium,
-geb. 19.3.1949
-General (CDS), geb. 1943
-Generalleutnant der Landstreitkräfte,
-geb. 25.8.1956
-Generalleutnant der Luftwaffe, geb. 1.11.1955
-Polizeichef, geb. 10.3.1953
-Brigadegeneral (Nachrichtendienst),
-geb. 24.6.1957
-Leiter der Strafvollzugsanstalten
-Minister für Verteidigung, geb. 30.3.1944
-Vizepräsident, geb. 28.10.1922
-Vizepräsident, geb. 6.12.1923
-Finanzminister, geb. 22.3.1950
-Minister für Industrie und Internationalen
-Handel, geb. 31.7.1941
-Ministerin für Ländliche Ressourcen
-und Wasser, geb. 15.4.1955
-
-Fassung gemäss Ziff. I der V des EVD vom 7. Aug. 2002 (AS 2002 2682).
+Fassung gemäss Ziff. I der V des EVD vom 22. Okt. 2002 (AS 2002 3970).
 
 Massnahmen gegenüber Simbabwe
 
-26. Moyo, July
-27. Chigwedere, Aeneas
-28. Stamps, Timothy
-29. Mobeshora, Swithun
-30. Chindori-Chininga, Edward
-31. Nhema, Francis
-32. Mumbengegwi, Samuel
-33. Nyoni, Sithembiso
-34. Muchena, Olivia
-35. Buka, Flora
-36. Dabengwa, Dumiso
-37. Mujuru, Solomon
-38. Nkomo, Stephen
-39. Mugabe, Sabina
-40. Muzenda, Tsitsi
-41. Karimanzira, David
-42. Mutasa, Didymus
-43. Shamuyarira, Nathan
-44. Tungamirai, Josiah
-45. Ndlovu, Naison
-46. Hove, Richard
-47. Muchinguri, Oppah
-48. Masuku, Angeline
-49. Sikhosana Absolom
-50. Lesabe, Thenjiwe
-
 946.209.2
 
-Minister für den öffentlichen Dienst, Arbeit
-und soziale Wohlfahrt, geb. 7.5.1950
-Minister für Bildung, Sport und Kultur,
-geb. 25.11.1939
-Minister für Gesundheitsfragen und Wohlfahrt
-der Kinder, geb. 15.10.1936
+20. Lesabe, Thenjiwe
+21. *Machava, Jaison
+
+Sekretärin für Frauenfragen, geb. 1933
+Minister für Bergwerke und die Entwicklung
+des Bergbaus, geb. 13.6.1952
+22. Made, Joseph
+Minister für Landwirtschaft, geb. 21.11.1954
+23. Madzongwe, Edna
+Stellvertretende Sekretärin für Produktion und
+Arbeit, geb. 11.7.1943
+24. Mahofa, Shuvai
+Stellvertretende Ministerin für Jugendentwicklung, Gleichstellungsfragen und
+Schaffung von Arbeitsplätzen, geb. 4.4.1941
+25. Makoni, Simbarashe
+Finanzminister, geb. 22.3.1950
+26. Malinga, Joshua
+Stellvertretender Sekretär des Politbüros,
+Stellvertretender Sekretär für Behinderte und
+Benachteiligte, geb. 28.4.1944
+27. Mangwana, Paul
+Staatsminister für Unternehmen und halbstaatliche Einrichtungen (ehemaliger Stellvertretender Minister für Justiz-, Rechts- und
+Parlamentsangelegenheiten), geb. 10.8.1961
+28. Mangwende, Witness
+Minister für Verkehr und Kommunikation
+(ehemaliger Stellvertretender Sekretär für
+Verwaltung), geb. 15.10.1946
+29. Manyika Elliot
+Minister für Jugend, geb. 30.7.1955
+30. *Manyonda, Kenneth
+Stellvertretender Minister für Industrie und
+Internationalen Handel, geb. 10.8.1948
+31. *Marumahoko, Reuben
+Stellvertretender Minister für die Entwicklung
+im Bereich Energie und Strom, geb. 4.4.1948
+32. Masuku, Angeline
+Sekretärin des Politbüros, Sekretärin für
+Wohlfahrt behinderter und benachteiligter
+Personen, geb. 14.10.1936
+33. Mathuthu, T
+Stellvertretender Sekretär für Verkehr und
+soziale Wohlfahrt
+34. *Midzi, Amos Bernard Muvenga Minister für die Entwicklung im Bereich
+Energie und Strom, geb. 4.7.1952
+35. Mnangagwa, Emmerson
+Parlamentssprecher, geb. 15.9.1946
+36. Mobeshora, Swithun
 Minister für Verkehr und Kommunikation,
 geb. 20.8.1945
-Minister für Bergbau und Energie,
-geb. 14.3.1955
-Minister für Umwelt und Tourismus,
-geb. 17.4.1959
-Minister für Hochschulbildung
-und Technologie, geb. 23.10.1942
-Staatsministerin, informeller Sektor,
-geb. 20.9.1949
-Staatsministerin im Amt des Vizepräsidenten
-Msika, geb. 18.8.1946
-Staatsministerin im Amt des Vizepräsidenten
-Muzenda, geb. 25.2.1968
-Hochrangiges Ausschussmitglied, geb. 1939
-Hochrangiges Ausschussmitglied, geb. 1949
-Hochrangiges Ausschussmitglied, geb. 1925
-Hochrangiges Ausschussmitglied,
-geb. 14.10.1934
-Hochrangiges Ausschussmitglied
-Sekretär für Finanzen, geb. 25.5.1947
-Sekretär für Aussenbeziehungen,
-geb. 27.7.1935
-Sekretär für Information und
-Öffentlichkeits-arbeit, geb. 29.9.1928
-Sekretär für Beschäftigung und
-Eingeborenen-förderung, geb. 8.10.1948
-Sekretär für Produktion und Arbeit,
-geb. 22.10.1930
-Sekretär für Wirtschaftsfragen, geb. 1935
-Sekretärin für Gleichstellungsfragen
-und Kultur, geb. 14.12.1958
-Sekretärin für Wohlfahrt behinderter
-und benachteiligter Personen
-Sekretär für Jugendfragen
-Sekretärin für Frauenfragen, geb. 1933
+37. Mohadi, Kembo
+Minister für Inneres (ehemaliger Stellvertretender Minister für die Lokalverwaltungen,
+öffentliche Arbeiten und das nationale
+Wohnungswesen), geb. 15.11.1949
+38. Moyo, Jonathan
+Minister für Information, geb. 12.1.1957
+39. Moyo, July
+Minister für den öffentlichen Dienst, Arbeit
+und soziale Wohlfahrt, geb. 7.5.1950
 
 9
 
 946.209.2
 
-51. Chikowore, Enos
-52. Kuruneri, Christopher
-53. Ncube, Abedinico
-54. Mohadi, Kembo
+40. Moyo, Simon Khaya
+41. Mpofu, Obert
+42. Msika, Joseph
+43. Muchena, Olivia
 
-55. Shumba, Isaiah
-56. Parirenyatwa, David
+44. Muchinguri, Oppah
+45. Mudenge, Stan
+46. Mugabe, Grace
+47. Mugabe, Sabina
+48. Mujuru, Joyce
+49. Mujuru, Solomon
+50. Mumbengegwi, Samuel
+51. Murerwa, Herbert
 
-57. Mangwana, Paul
+52. Mushohwe, Christopher
+53. Mutasa, Didymus
+54. *Mutiwekuziva, Kenneth
 
-58. Mushohwe, Christopher
-59. Mahofa, Shuvai
-
-60. Gumbo, Rugare
-61. Mangwende, Witness
-62. Tawengwa, Solomon
-63. Ndlovu, Sikhanyiso
-64. Mpofu, Obert
-65. Moyo, Simon Khaya
-66. Malinga, Joshua
-67. Madzongwe, Edna
-68. Sakupwanya, Stanley
-69. Pote, S M
-70. Kasukuwere, Saviour
+55. Muzenda, Simon Vengesai
+56. Muzenda, Tsitsi
+57. Muzonzini, Elisha
+58. Ncube, Abedinico
+59. Ndlovu, Naison
+60. Ndlovu, Sikhanyiso
 
 10
 
 Aussenhandel
 
-Sekretär für Land und Wiederansiedlung,
-geb. 1936
-Stellvertretender Minister für Finanzen
-und Wirtschaftsentwicklung, geb. 4.4.1949
-Stellvertretender Minister für Auswärtige
-Angelegenheiten, geb. 13.10.1954
-Stellvertretender Minister für die Lokalverwaltungen, öffentliche Arbeiten und das
-nationale Wohnungswesen, geb. 15.11.1949
-Stellvertretender Minister für Bildung, Sport
-und Kultur, geb. 3.1.1949
-Stellvertretender Minister für
-Gesundheits-fragen und Wohlfahrt der Kinder,
-geb. 2.8.1950
-Stellvertretender Minister für Justiz-, Rechtsund Parlamentsangelegenheiten,
-geb. 10.8.1961
-Stellvertretender Minister für Verkehr
-und Kommunikation, geb. 6.2.1954
-Stellvertretende Ministerin für Jugendentwicklung, Gleichstellungsfragen und
-Schaffung von Arbeitsplätzen, geb. 4.4.1941
-Stellvertretender Minister für Inneres,
-geb. 8.3.1940
-Stellvertretender Sekretär für Verwaltung,
-geb. 1946
-Stellvertretender Sekretär für Finanzen
-Stellvertretender Sekretär für Kommissariat,
-geb. 20.9.1949
+Stellvertretender Sekretär für Rechtsangelegenheiten, geb. 1945
 Stellvertretender Sekretär für Nationale
 Sicherheit, geb. 12.10.1951
-Stellvertretender Sekretär
-für Rechts-angelegenheiten, geb. 1945
-Stellvertretender Sekretär für Behinderte
-und Benachteiligte
-Stellvertretende Sekretärin für Produktion
-und Arbeit, geb. 11.7.1943
-Stellvertretender Sekretär für
-Gesundheits-fragen und Wohlfahrt der Kinder
-Stellvertretende Sekretärin
-für Gleichstellungsfragen und Kultur
-Stellvertretender Sekretär für Jugendfragen,
-geb. 23.10.1970
+Vizepräsident, geb. 6.12.1923
+Staatsministerin für Information und Öffentlichkeitsarbeit (ehemalige Staatsministerin im
+Amt des Vizepräsidenten Msika),
+geb. 18.8.1946
+Sekretärin für Gleichstellungsfragen und
+Kultur, geb. 14.12.1958
+Außenminister, geb. 17.12.1941, Zimutu
+Reserve
+Ehefrau von Robert Mugabe, geb. 23.7.1965
+Hochrangiges Ausschussmitglied, Politbüromitglied, geb. 14.10.1934
+Ministerin für Ländliche Ressourcen und
+Wasser, geb. 15.4.1955
+Hochrangiges Ausschussmitglied, geb. 1949
+Minister für Hochschulbildung und
+Technologie, geb. 23.10.1942
+Minister für Finanzen und Wirtschaftsentwicklung (ehemaliger Minister für
+Industrie und Internationalen Handel),
+geb. 31.7.1941
+Stellvertretender Minister für Verkehr und
+Kommunikation, geb. 6.2.1954
+Sekretär für Außenbeziehungen, geb.
+27.7.1935
+Stellvertretender Minister für die Entwicklung
+kleiner und mittlerer Unternehmen,
+geb. 27.5.1948
+Vizepräsident, geb. 28.10.1922
+Hochrangiges Ausschussmitglied, Politbüromitglied, geb. 28.10.1922
+Brigadegeneral (Nachrichtendienst),
+geb. 24.6.1957
+Stellvertretender Minister für Auswärtige
+Angelegenheiten, geb. 13.10.1954
+Sekretär für Produktion und Arbeit,
+geb. 22.10.1930
+Stellvertretender Sekretär für Kommissariat,
+geb. 20.9.1949
 
 Massnahmen gegenüber Simbabwe
 
-71. Mathuthu T
-72. Mugabe, Grace
+61. Nhema, Francis
+62. Nkomo, John
+
+63. Nkomo, Stephen
+64. Nyoni, Sithembiso
+
+65. Parirenyatwa, David
+
+66. Pote, S M
+67. *Rusere, Tinos
+
+68. Sakupwanya, Stanley
+69. Sekeramayi, Sidney
+70. Shamuyarira, Nathan
+71. Shiri, Perence
+72. Shumba, Isaiah
+73. Sikhosana, Absolom
+74. Stamps, Timothy
+75. Tawengwa, Solomon
+
+76. Tungamirai, Josiah
+77. Utete, Charles
+78. Zimonte, Paradzai
+79. Zvinavashe, Vitalis
 
 946.209.2
 
-Stellvertretender Sekretär für Verkehr
-und soziale Wohlfahrt
-Ehefrau von Robert Mugabe, geb. 23.7.1965
+Minister für Umwelt und Tourismus,
+geb. 17.4.1959
+Im Präsidentenamt zuständig für besondere
+Angelegenheiten (ehemaliger Minister für
+Inneres), geb. 22.8.1934
+Hochrangiges Ausschussmitglied, geb. 1925
+Ministerin für kleine und mittlere Unternehmen (ehemalige Staatsministerin,
+informeller Sektor), geb. 20.9.1949
+Minister für Gesundheitsfragen und Wohlfahrt
+der Kinder (ehemaliger Stellvertretender
+Minister), geb. 2.8.1950
+Stellvertretende Sekretärin für
+Gleichstellungsfragen und Kultur
+Stellvertretender Minister für Ländliche
+Ressourcen und Wasserwirtschaft,
+geb. 10.5.1945
+Stellvertretender Sekretär für Gesundheitsfragen und Wohlfahrt der Kinder
+Minister für Verteidigung, geb. 30.3.1944
+Sekretär für Information und Öffentlichkeitsarbeit, geb. 29.9.1928
+Generalleutnant der Luftwaffe, geb. 1.11.1955
+Stellvertretender Minister für Bildung, Sport
+und Kultur, geb. 3.1.1949
+Politbüro-Sekretär, Sekretär für Jugendfragen
+Minister für Gesundheitsfragen und Wohlfahrt
+der Kinder, geb. 15.10.1936
+Stellvertretender Politbüro-Sekretär,
+Stellvertretender Sekretär für Finanzen,
+geb. 15.6.1940
+Sekretär für Beschäftigung und Eingeborenenförderung, geb. 8.10.1948
+Kabinettschef, geb. 30.10.1938
+Leiter der Strafvollzugsanstalten
+General (CDS), geb. 1943
 
 11
 
