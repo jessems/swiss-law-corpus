@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "154.100"
 title: "Gesetz betreffend Wahl und Organisation der Gerichte sowie der Arbeitsverhältnisse des Gerichtspersonals und der Staatsanwaltschaft"
 lang: "de"
-version: "2004-01-04"
-source: "https://www.lexfind.ch/tolv/13442/de"
+version: "2005-01-01"
+source: "https://www.lexfind.ch/tolv/13445/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3257"
 format: "pdf"
 ---
@@ -104,7 +104,7 @@ Gerichtssitzungen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 22
 
 1
-1. 5. 2005 70
+1. 10. 2006 74
 
 154.100
 
@@ -255,7 +255,7 @@ des Gerichtsorganisationsgesetzes . . . . . . . . . . . . . . . . . . . . . . . 
 42
 
 3
-1. 5. 2005 70
+1. 10. 2006 74
 
 leer
 
@@ -269,7 +269,6 @@ der Staatsanwaltschaft (Gerichtsorganisationsgesetz, GOG)1)
 Vom 27. Juni 1895
 Der Grosse Rat des Kantons Basel-Stadt beschliesst in Ausführung
 der Bestimmungen der §§ 27 und 51 der Kantonsverfassung2), was folgt:
-
 I. Die untern Gerichte erster Instanz
 a. bestand und anstellungsverhältnis der gerichte3)
 Bestand der untern Gerichte erster Instanz
@@ -289,6 +288,7 @@ jede Gewerbegruppe.
 5
 Das Gericht für Strafsachen besteht aus 8 Präsidenten und 13 Richtern. Von diesen Personen muss wenigstens eine dem weiblichen und
 eine dem männlichen Geschlecht angehören.
+
 1)
 
 Titel in der Fassung von § 44 lit. d des Personalgesetzes vom 17. 11. 1999 (wirksam seit 1. 7. 2000, SG 162.100). Text in der vom RR am 25. 1. 1966 veröffentlichten Fassung mit den seither ergangenen Abänderungen und Ergänzungen.
@@ -307,7 +307,7 @@ GRB vom 27. 6. 2002 (wirksam seit 1. 7. 2003); Ziff. II dieses GRB enthält folg
 8. 1. 1997.
 
 5
-1. 5. 2005 70
+1. 10. 2006 74
 
 154.100
 
@@ -392,10 +392,8 @@ Wahlvorschlägen mindestens vier Monate vorher bekannt.
 Gleichzeitig werden die Wahlvoraussetzungen und die Zahl der
 Richter pro Gruppe publiziert.
 § 4e.15) Vorschläge zur Wahl von Richtern in die Gewerblichen
-Schiedsgerichte können von Arbeitgeber- und Arbeitnehmerorganisationen zuhanden des Regierungsrates schriftlich beim Polizei- und Militärdepartement auf den vom Regierungsrat festgesetzten Termin eingereicht werden. Die zur Wahl vorgeschlagenen Richter sind geordnet
-nach Gruppen aufzuführen, wobei keiner mehr als einer Gruppe angehören darf. Das Polizei- und Militärdepartement prüft die formelle
-Wahlvoraussetzung und erstattet dem Regierungsrat umgehend Bericht.
-
+Schiedsgerichte können von Arbeitgeber- und Arbeitnehmerorganisationen zuhanden des Regierungsrates schriftlich beim Sicherheitsdepartement15a) auf den vom Regierungsrat festgesetzten Termin eingereicht werden. Die zur Wahl vorgeschlagenen Richter sind geordnet
+nach Gruppen aufzuführen, wobei keiner mehr als einer Gruppe angehören darf. Das Sicherheitsdepartement15a) prüft die formelle Wahlvoraussetzung und erstattet dem Regierungsrat umgehend Bericht.
 11)
 
 § 4a: Siehe Fussnote 9.
@@ -405,11 +403,14 @@ Wahlvoraussetzung und erstattet dem Regierungsrat umgehend Bericht.
 § 4d: Siehe Fussnote 9.
 15)
 § 4e: Siehe Fussnote 9.
+15a)
+§ 4e: Umbenennung «Polizei- und Militärdepartement des Kantons BaselStadt» in «Sicherheitsdepartement des Kantons Basel-Stadt» durch RRB vom
+14. 9. 2004 (wirksam sei 1. 1. 2005).
 12)
 13)
 
 7
-1. 5. 2005 70
+1. 10. 2006 74
 
 154.100
 
@@ -507,7 +508,7 @@ gewählt werden, auch wenn sie nicht Schweizer Bürger sind.
 19)
 
 9
-1. 5. 2005 70
+1. 10. 2006 74
 
 154.100
 
@@ -563,7 +564,7 @@ Gerichtsorganisationsgesetz
 
 Strafbefehlsrichter24)
 § 9b. Der Strafbefehlsrichter wird vom Grossen Rat auf Antrag der
-Wahlvorbereitungskommission (§ 52 des Gesetzes über die Geschäftsordnung des Grossen Rates) gewählt.25)
+Wahlvorbereitungskommission (§ 52 des Gesetzes über die Geschäftsordnung des Grossen Rates24a)) gewählt.25)
 2
 Als Strafbefehlsrichter wählbar sind Personen, die die in § 7 Abs. 1
 und 2 genannten Voraussetzungen erfüllen.
@@ -595,6 +596,8 @@ Statthalter sowie aus vier Richtern.
 
 § 9b samt Titel eingefügt durch § 205 der Strafprozessordnung vom 8. 1. 1997
 (wirksam seit 1. 7. 1997, SG 257.100).
+24a)
+Diese Geschäftsordnung ist aufgehoben. Massgebend ist jetzt die Geschäftsordnung des Grossen Rates (GO) vom 29. 6. 2006 (SG 152.100).
 25)
 § 9b Abs. 1 in der Fassung von Abschn. II des GRB vom 14. 5. 2003 (wirksam
 seit 29. 6. 2003).
@@ -608,7 +611,7 @@ seit 29. 6. 2003).
 (wirksam seit 1. 1. 1998, SG 257.100); Abs. 3 durch denselben GRB gestrichen.
 
 11
-1. 5. 2005 70
+1. 10. 2006 74
 
 154.100
 
@@ -697,7 +700,7 @@ Abs. 3 in der Fassung von § 205 der Strafprozessordnung vom 8. 1. 1997 (wirksam
 Satz 2 von Abs. 3 beigefügt durch Abschn. II des GRB vom 26. 6. 1996 (wirksam seit 1. 1. 1997).
 
 13
-1. 5. 2005 70
+1. 10. 2006 74
 
 154.100
 
@@ -771,7 +774,6 @@ Die Zahl der Gerichtsweibel wird durch Gerichtsbeschluss festgesetzt.
 2
 
 § 26.40) Die Amtsordnungen der Mitarbeiter werden durch die betreffenden Gerichte erlassen.
-
 b. kompetenz der gerichte
 Zivilgericht
 § 27. Die Kammern des Zivilgerichts entscheiden alle Zivilsachen,
@@ -797,7 +799,7 @@ werden sollen.
 37)
 
 15
-1. 5. 2005 70
+1. 10. 2006 74
 
 154.100
 
@@ -854,7 +856,7 @@ Einzelrichter in Zivilsachen
 den Gewerblichen Schiedsgerichten oder den für die Landgemeinden
 gewählten Einzelrichtern zuzuweisen sind. Vorbehalten bleiben anderweitige gesetzlich begründete Kompetenzen des Einzelrichters.
 2
-Die Ziviilgerichtspräsidenten als Einzelrichter entscheiden ferner
+Die Zivilgerichtspräsidenten als Einzelrichter entscheiden ferner
 über Begehren um Gewährung des Gegendarstellungsrechts gemäss
 Art. 28l des Schweizerischen Zivilgesetzbuches. Prorogation und Kompromiss auf eine andere richterliche Instanz sind ausgeschlossen.47)
 3 48)
@@ -896,7 +898,7 @@ um Ziff. 4 ergänzt durch Abschn. II, 2., des GRB vom 8. 12. 1999 (wirksam seit
 47)
 
 17
-1. 5. 2005 70
+1. 10. 2006 74
 
 154.100
 
@@ -987,7 +989,7 @@ SG 257.100); Abs. 3 durch den letztgenannten GRB gestrichen, weshalb der
 bisherige Abs. 4 zu Abs. 3 wurde.
 
 19
-1. 5. 2005 70
+1. 10. 2006 74
 
 154.100
 
@@ -1088,7 +1090,7 @@ vom 17. 11. 1999 (wirksam seit 1. 7. 2000, SG 162.100). Abs. 1 und 5 geändert
 durch denselben GRB.
 
 21
-1. 5. 2005 70
+1. 10. 2006 74
 
 154.100
 
@@ -1179,7 +1181,7 @@ werden.
 15. 5. 2002 (wirksam seit 30. 6. 2002, SG 291.100).
 
 23
-1. 5. 2005 70
+1. 10. 2006 74
 
 154.100
 
@@ -1233,8 +1235,7 @@ Amtsordnung.
 Die Zahl der Stellen wird vom Regierungsrat auf den Vorschlag der
 Geschäftsleitung der Staatsanwaltschaft festgesetzt.
 4
-Der Staatsanwaltschaft wird aufgrund der Beschlüsse des Regierungsrates durch das Polizei- und Militärdepartement das erforderliche
-Detektivpersonal zugeteilt.
+Der Staatsanwaltschaft wird aufgrund der Beschlüsse des Regierungsrates durch das Sicherheitsdepartement69a) das erforderliche Detektivpersonal zugeteilt.
 Geschäftsleitung70)
 § 52.70) Die Geschäftsleitung der Staatsanwaltschaft besteht aus dem
 Ersten Staatsanwalt, der den Vorsitz führt, den Leitenden Staatsanwälten und dem Jugendanwalt.
@@ -1259,16 +1260,19 @@ Lohngesetzes.
 
 § 51: Abs. 1 in der Fassung von § 37 Ziff. 9 des Lohngesetzes vom 12. 11. 1970;
 Abs. 3 in der Fassung von § 205 der Strafprozessordnung vom 8. 1. 1997 (wirksam seit 1. 1. 1998, SG 257.100).
+69a)
+§ 51 Abs. 4: Umbenennung «Polizei- und Militärdepartement des Kantons Basel-Stadt» in «Sicherheitsdepartement des Kantons Basel-Stadt» durch RRB
+vom 14. 9. 2004 (wirksam sei 1. 1. 2005).
 70)
-§ 52 samt Titel in der Fassung von § 205 der Strafprozessordnung vom 8. 1. 1997
-(wirksam seit 1. 1. 1998, SG 257.100).
+§ 52 samt Titel in der Fassung von § 205 der Strafprozessordnung vom 8. 1.
+1997 (wirksam seit 1. 1. 1998, SG 257.100).
 71)
 § 53: Titel sowie Abs. 2–4 in der Fassung von § 44 lit. d des Personalgesetzes
 vom 17. 11. 1999 (wirksam seit 1. 7. 2000, SG 162.100); Abs. 1 in der Fassung
 von Abschn. II des GRB vom 14. 5. 2003 (wirksam seit 29. 6. 2003).
 
 25
-1. 5. 2005 70
+1. 10. 2006 74
 
 154.100
 
@@ -1350,6 +1354,7 @@ vom 25. Juni 198282)
 (Streitigkeiten zwischen Vorsorgeeinrichtungen, Arbeitgebern
 und Anspruchsberechtigten gemäss Art. 73 BVG, Art. 89bis
 Abs. 6 ZGB),
+
 76)
 
 § 56: Abs. 1 geändert durch § 205 der Strafprozessordnung vom 8. 1. 1997
@@ -1375,7 +1380,7 @@ SR 831.30.
 SR 831.40.
 
 27
-1. 5. 2005 70
+1. 10. 2006 74
 
 154.100
 
@@ -1492,7 +1497,7 @@ SG 834.400.
 93)
 
 29
-1. 5. 2005 70
+1. 10. 2006 74
 
 154.100
 
@@ -1579,7 +1584,7 @@ und Abstimmungen.
 106)
 
 31
-1. 5. 2005 70
+1. 10. 2006 74
 
 154.100
 
@@ -1683,7 +1688,7 @@ Strafprozessordnung) (wirksam seit 7. 6. 1992); Abs. 2 in der Fassung von
 SG 257.100); Abs. 4 eingefügt durch den erstgenannten GRB vom 22. 4. 1992.
 
 33
-1. 5. 2005 70
+1. 10. 2006 74
 
 154.100
 
@@ -1758,7 +1763,7 @@ Rate jährlich Bericht über seine Tätigkeit und diejenige der ihm unterstellte
 114)
 
 35
-1. 5. 2005 70
+1. 10. 2006 74
 
 154.100
 
@@ -1852,7 +1857,7 @@ seit 1. 1. 1998, SG 257.100) und durch § 44 lit. d des Personalgesetzes vom
 17. 11. 1999 (wirksam seit 1. 7. 2000, SG 162.100).
 
 37
-1. 5. 2005 70
+1. 10. 2006 74
 
 154.100
 
@@ -1939,7 +1944,7 @@ vom 25. 4. 1968) in der Fassung von § 44 lit. d des Personalgesetzes vom 17. 11
 126a)
 
 39
-1. 5. 2005 70
+1. 10. 2006 74
 
 154.100
 
@@ -2027,7 +2032,7 @@ Erste Amtsdauer des Sozialversicherungsgerichts134)
 133)
 
 41
-1. 5. 2005 70
+1. 10. 2006 74
 
 154.100
 
