@@ -4,30 +4,29 @@ sr: "0.451.46"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/2354_2354_2354"
 title: "Übereinkommen vom 23. Juni 1979 zur Erhaltung der wandernden wildlebenden Tierarten (mit Anhängen)"
 lang: "de"
-version: "2003-06-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2354_2354_2354/20030626/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2354_2354_2354-20030626-de-pdf-a.pdf"
+version: "2004-02-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2354_2354_2354/20040210/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2354_2354_2354-20040210-de-pdf-a.pdf"
 format: "pdf"
 ---
+
+0.451.46
 
 Originaltext
 
 Übereinkommen
 zur Erhaltung der wandernden wildlebenden
 Tierarten
-
-0.451.46
-
 Abgeschlossen in Bonn am 23. Juni 1979
 Von der Bundesversammlung genehmigt am 14. Dezember 19941
 Schweizerische Beitrittsurkunde hinterlegt am 7. April 1995
 In Kraft getreten für die Schweiz am 1. Juli 1995
 
-(Stand am 9. September 2003)
+(Stand am 24. Februar 2004)
 
 Die Vertragsparteien –
 in der Erkenntnis, dass wildlebende Tiere in ihren zahlreichen Erscheinungsformen
-einen unersetzlichen Teil des natürlichen Systems der Erde darstellen, das zum
-Wohl der Menschheit erhalten werden muss;
+einen unersetzlichen Teil des natürlichen Systems der Erde darstellen, das zum Wohl
+der Menschheit erhalten werden muss;
 in dem Bewusstsein, dass jede Menschengeneration die Naturgüter der Erde für die
 kommenden Generationen verwaltet und verpflichtet, ist sicherzustellen, dass dieses
 Vermächtnis bewahrt und dort, wo es genutzt wird, umsichtig genutzt wird;
@@ -38,20 +37,17 @@ in der Erkenntnis, dass die Staaten die Beschützer der wandernden Arten wildleb
 oder diesen durchqueren;
 in der Überzeugung, dass Erhaltung sowie wirksames Management wandernder
 Arten wildlebender Tiere gemeinsame Massnahmen aller Staaten erfordern, in deren
-nationalem Zuständigkeitsbereich diese Arten einen Teil ihres Lebenszyklus verbringen;
+nationalem Zuständigkeitsbereich diese Arten einen Teil ihres Lebenszyklus
+verbringen;
 eingedenk der Empfehlung 32 des von der Konferenz der Vereinten Nationen über
-die Umwelt des Menschen (Stockholm 1972) angenommenen und auf der siebenundzwanzigsten Tagung der Generalversammlung der Vereinten Nationen mit Befriedigung zur Kenntnis genommenen Aktionsprogramms –
+die Umwelt des Menschen (Stockholm 1972) angenommenen und auf der siebenundzwanzigsten Tagung der Generalversammlung der Vereinten Nationen mit
+Befriedigung zur Kenntnis genommenen Aktionsprogramms –
 sind wie folgt übereingekommen:
-
 Art. I
 
 Begriffsbestimmungen
 
 (1) Im Sinne dieses Übereinkommens
-a)
-
-bedeutet «wandernde Art» die Gesamtpopulation oder eine geographisch abgegrenzte Teilpopulation jeder Art oder jedes niedrigeren Taxon wildleben-
-
 AS 1996 2354; BBl 1994 III 929
 1
 AS 1996 2353
@@ -60,12 +56,16 @@ AS 1996 2353
 
 0.451.46
 
-Natur- und Heimatschutz
-
-der Tiere, von denen ein bedeutender Anteil zyklisch und vorhersehbar eine
-oder mehrere nationale Zuständigkeitsgrenzen überquert;
+2
 
 2
+
+Natur- und Heimatschutz
+
+a)
+
+bedeutet «wandernde Art» die Gesamtpopulation oder eine geographisch abgegrenzte Teilpopulation jeder Art oder jedes niedrigeren Taxon wildlebender Tiere, von denen ein bedeutender Anteil zyklisch und vorhersehbar eine
+oder mehrere nationale Zuständigkeitsgrenzen überquert;
 
 b)
 
@@ -82,7 +82,7 @@ behauptet,
 vorhanden ist, um die Population der wandernden Art langfristig zu erhalten, und
 4. die Verbreitung und Populationsgrösse der wandernden Art den historischen Verhältnissen nach Ausdehnung und Umfang in einem Masse
 nahekommen, in dem potentiell geeignete Ökosysteme vorhanden sind
-und das mit einem umsichtigen Management vereinbar ist;
+und das mit einem umsichtigen Management2 vereinbar ist;
 
 d)
 
@@ -118,20 +118,23 @@ j)
 
 bedeutet «Abkommen» eine internationale Übereinkunft zur Erhaltung einer
 oder mehrerer wandernder Arten nach den Artikeln IV und V, und
-
-k)
-
-bedeutet «Vertragspartei» einen Staat oder jede aus souveränen Staaten bestehende Organisation der regionalen Wirtschaftsintegration, die über Befugnisse für die Aushandlung, den Abschluss und die Anwendung internationaler Übereinkünfte in Angelegenheiten, die diesem Übereinkommen
+AS 2004 1039
 
 Erhaltung der wandernden wildlebenden Tierarten
 
+k)
+
 0.451.46
 
-unterliegen, verfügt, soweit das Übereinkommen für den Staat oder die Organisation in Kraft ist.
+bedeutet «Vertragspartei» einen Staat oder jede aus souveränen Staaten bestehende Organisation der regionalen Wirtschaftsintegration, die über Befugnisse für die Aushandlung, den Abschluss und die Anwendung internationaler Übereinkünfte in Angelegenheiten, die diesem Übereinkommen
+unterliegen, verfügt, soweit das Übereinkommen für den Staat oder die
+Organisation in Kraft ist.
+
 (2) In den in ihre Zuständigkeit fallenden Angelegenheiten nehmen die Organisationen der regionalen Wirtschaftsintegration, die Vertragsparteien dieses Übereinkommens sind, im eigenen Namen die Rechte und Pflichten wahr, die dieses Übereinkommen ihren Mitgliedstaaten zuweist. In diesen Fällen können diese
 Mitgliedstaaten diese Rechte nicht einzeln ausüben.
 (3) Wo dieses Übereinkommen vorsieht, dass ein Beschluss von den «anwesenden
-und abstimmenden Vertragsparteien» mit Zweidrittelmehrheit oder einstimmig gefasst wird, bedeutet dies die «Vertragsparteien, die anwesend sind und eine
+und abstimmenden Vertragsparteien» mit Zweidrittelmehrheit oder einstimmig
+gefasst wird, bedeutet dies die «Vertragsparteien, die anwesend sind und eine
 Ja-Stimme oder Nein-Stimme abgeben». Die Vertragsparteien, die sich der Stimme
 enthalten, werden bei der Bestimmung der Mehrheit nicht zu den «anwesenden und
 abstimmenden Vertragsparteien» gezählt.
@@ -170,18 +173,18 @@ Gefährdete wandernde Arten: Anhang I
 (2) Eine wandernde Art kann in Anhang 1 aufgenommen werden, wenn zuverlässige Nachweise, einschliesslich der besten verfügbaren wissenschaftlichen Erkenntnisse, ergeben, dass die Art gefährdet ist.
 (3) Eine wandernde Art kann aus Anhang 1 gestrichen werden, wenn die Konferenz
 der Vertragsparteien bestimmt, dass
+3
+
+0.451.46
+
+Natur- und Heimatschutz
+
 a)
 
 zuverlässige Nachweise, einschliesslich der besten verfügbaren wissenschaftlichen Erkenntnisse, ergeben, dass die Art nicht mehr gefährdet ist,
 und
 
-3
-
-0.451.46
-
 b)
-
-Natur- und Heimatschutz
 
 die Art wahrscheinlich nicht neuerlich gefährdet wird, wenn der Schutz infolge der Streichung aus Anhang 1 entfällt.
 
@@ -205,15 +208,15 @@ und Begrenzung der Einbürgerung nichtheimischer Arten oder der Überwachung, Be
 Arten.
 
 (5) Vertragsparteien, die Arealstaaten einer in Anhang 1 aufgeführten wandernden
-Art sind, verbieten es, Tiere aus der Natur zu entnehmen, die einer solchen Art angehören. Ausnahmen von diesem Verbot sind lediglich dann zulässig, wenn
+Art sind, verbieten es, Tiere aus der Natur zu entnehmen, die einer solchen Art
+angehören. Ausnahmen von diesem Verbot sind lediglich dann zulässig, wenn
 a)
 
 die Entnahme aus der Natur wissenschaftlichen Zwecken dient,
 
 b)
 
-die Entnahme aus der Natur erfolgt, um die Vermehrungsrate oder die
-Überlebenschancen der betreffenden Art zu erhöhen,
+die Entnahme aus der Natur erfolgt, um die Vermehrungsrate oder die Überlebenschancen der betreffenden Art zu erhöhen,
 
 c)
 
@@ -228,23 +231,24 @@ vorausgesetzt, dass derartige Ausnahmen inhaltlich genau bestimmt sowie räumlic
 und zeitlich begrenzt sind. Eine solche Entnahme aus der Natur sollte sich nicht
 nachteilig für diese Art auswirken.
 (6) Die Konferenz der Vertragsparteien kann den Vertragsparteien, die Arealstaaten
-einer in Anhang 1 aufgeführten wandernden Art sind, empfehlen, weitere ihrer Ansicht nach dem Wohl der Art dienende Massnahmen zu ergreifen.
+einer in Anhang 1 aufgeführten wandernden Art sind, empfehlen, weitere ihrer
+Ansicht nach dem Wohl der Art dienende Massnahmen zu ergreifen.
 (7) Die Vertragsparteien unterrichten das Sekretariat so bald wie möglich über alle
 Ausnahmen gemäss Absatz 5.
+
+4
+
+Erhaltung der wandernden wildlebenden Tierarten
+
 Art. IV
+
+0.451.46
 
 Wandernde Arten, für die Abkommen zu schliessen sind: Anhang II
 
 (1) Anhang II enthält wandernde Arten, die sich in einer ungünstigen Erhaltungssituation befinden und für deren Erhaltung und Management internationale Übereinkünfte erforderlich sind oder die sich in einer Erhaltungssituation befinden, für die
 eine internationale Zusammenarbeit, die sich durch eine internationale Übereinkunft
 verwirklichen liesse, von erheblichem Nutzen wäre.
-
-4
-
-Erhaltung der wandernden wildlebenden Tierarten
-
-0.451.46
-
 (2) Falls die Umstände es erfordern, kann eine wandernde Art sowohl in Anhang 1
 als auch in Anhang 11 aufgeführt werden.
 (3) Vertragsparteien, die Arealstaaten von in Anhang 11 aufgeführten wandernden
@@ -252,8 +256,8 @@ Arten sind, bemühen sich, Abkommen zum Wohl dieser Arten zu schliessen; dabei
 sollen sie den Arten, die sich in einer ungünstigen Erhaltungssituation befinden,
 Vorrang einräumen.
 (4) Die Vertragsparteien werden aufgefordert, Massnahmen im Hinblick auf den
-Abschluss von Abkommen über eine Population oder eine geographisch abgegrenzte
-Teilpopulation jeder Art oder jedes niedrigeren Taxon wildlebender Tiere zu ergreifen, sofern Angehörige einer solchen Population periodisch eine oder mehrere
+Abschluss von Abkommen3 über eine Population oder eine geographisch abgegrenzte Teilpopulation jeder Art oder jedes niedrigeren Taxon wildlebender Tiere zu
+ergreifen, sofern Angehörige einer solchen Population periodisch eine oder mehrere
 nationale Zuständigkeitsgrenzen überqueren.
 (5) Das Sekretariat erhält eine Abschrift jedes nach diesem Artikel geschlossenen
 Abkommens.
@@ -262,11 +266,15 @@ Art. V
 Leitlinien für Abkommen
 
 (1) Jedes Abkommen hat zum Ziel, die betreffende wandernde Art wieder in eine
-günstige Erhaltungssituation zu bringen oder in einer solchen zu erhalten. Jedes Abkommen soll alle Gesichtspunkte der Erhaltung und des Managements der betreffenden wandernden Art behandeln, die dazu dienen, dieses Ziel zu erreichen.
+günstige Erhaltungssituation zu bringen oder in einer solchen zu erhalten. Jedes
+Abkommen soll alle Gesichtspunkte der Erhaltung und des Managements der betreffenden wandernden Art behandeln, die dazu dienen, dieses Ziel zu erreichen.
 (2) Jedes Abkommen soll das gesamte Verbreitungsgebiet der betreffenden wandernden Art umfassen und allen Arealstaaten dieser Art zum Beitritt offenstehen,
 mögen sie Vertragsparteien dieses Übereinkommens sein oder nicht.
 (3) Ein Abkommen soll nach Möglichkeit mehr als eine wandernde Art behandeln.
 (4) Jedes Abkommen soll
+
+3
+
 a)
 
 die wandernde Art benennen, die es betrifft,
@@ -284,6 +292,14 @@ d)
 falls erforderlich, geeignete Mechanismen schaffen, die bei der Verwirklichung der Ziele des Abkommens Unterstützung leisten, seine Wirksamkeit
 überwachen und Berichte für die Konferenz der Vertragsparteien erarbeiten;
 
+AS 2004 1039
+
+5
+
+0.451.46
+
+Natur- und Heimatschutz
+
 e)
 
 Verfahren zur Beilegung von Streitigkeiten zwischen den Vertragsparteien
@@ -294,17 +310,15 @@ f)
 für jede wandernde Art aus der Ordnung Cetacea zumindest jede Entnahme
 aus der Natur verbieten, sofern diese nicht durch irgendeine andere mehrseitige Übereinkunft für die betreffende wandernde Art zugelassen ist, und vorsehen, dass Staaten, die nicht Arealstaaten dieser wandernden Art sind, diesem Abkommen beitreten können.
 
-5
-
-0.451.46
-
-Natur- und Heimatschutz
-
 (5) Jedes Abkommen soll, soweit angebracht und durchführbar, ohne jedoch hierauf
 beschränkt zu sein, folgendes vorsehen:
+
+6
+
 a)
 
-eine regelmässig wiederholte Überprüfung der Erhaltungssituation der betreffenden wandernden Art sowie die Feststellung der für diese Situation
+eine regelmässig wiederholte Überprüfung der Erhaltungssituation der
+betreffenden wandernden Art sowie die Feststellung der für diese Situation
 möglicherweise schädlichen Einflüsse;
 
 b)
@@ -337,9 +351,8 @@ Wanderwegen angemessen verteilt sind;
 
 g)
 
-soweit dies wünschenswert erscheint, die Schaffung neuer günstiger Habitate
-für die wandernde Art oder die Wiedereinbürgerung der wandernden Art in
-günstigen Habitaten;
+soweit dies wünschenswert erscheint, die Schaffung neuer günstiger Habitate für die wandernde Art oder die Wiedereinbürgerung der wandernden Art
+in günstigen Habitaten;
 
 h)
 
@@ -349,18 +362,24 @@ solcher Tätigkeiten und Hindernisse;
 
 i)
 
-die Verhütung, Beschränkung oder Überwachung und Begrenzung der Freisetzung von Stoffen, die für die wandernde Art schädlich sind, in deren Habitaten,
+die Verhütung, Beschränkung oder Überwachung und Begrenzung der Freisetzung von Stoffen, die für die wandernde Art schädlich sind, in deren
+Habitaten,
 
 j)
 
 auf vernünftigen ökologischen Grundsätzen beruhende Massnahmen zur
-Überwachung und Regelung der Entnahme der wandernden Art aus der Natur;
+Überwachung und Regelung der Entnahme der wandernden Art aus der
+Natur;
 
 k)
 
 Verfahren zur Koordinierung der Massnahmen zur Bekämpfung gesetzwidriger Entnahmen aus der Natur;
 
+Erhaltung der wandernden wildlebenden Tierarten
+
 l)
+
+0.451.46
 
 Austausch von Informationen über erhebliche Bedrohungen der wandernden
 Art;
@@ -369,15 +388,9 @@ m) Dringlichkeitsverfahren, durch welche die Erhaltungsmassnahmen erheblich
 und rasch verstärkt werden können, sobald die Erhaltungssituation der wandernden Art ernstlich beeinträchtigt ist, und
 n)
 
-6
-
 Aufklärung der breiten Öffentlichkeit über Inhalt und Ziele des Abkommens.
 
-Erhaltung der wandernden wildlebenden Tierarten
-
 Art. VI
-
-0.451.46
 
 Arealstaaten
 
@@ -386,11 +399,13 @@ in den Anhängen 1 und 11 aufgeführt sind, auf dem neuesten Stand; zu diesem
 Zweck benutzt es die ihm von den Vertragsparteien zugeleiteten Informationen.
 (2) Die Vertragsparteien unterrichten das Sekretariat laufend darüber, für welche
 der in den Anhängen 1 und 11 aufgeführten wandernden Arten sie sich als Arealstaaten betrachten; dazu gehören Angaben über Schiffe, die ihre Flagge führen und
-deren Tätigkeit darin besteht, die betreffenden wandernden Arten ausserhalb der nationalen Zuständigkeitsgrenzen der Natur zu entnehmen, und, wenn möglich, über
+deren Tätigkeit darin besteht, die betreffenden wandernden Arten ausserhalb der
+nationalen Zuständigkeitsgrenzen der Natur zu entnehmen, und, wenn möglich, über
 künftige Pläne hinsichtlich einer solchen Entnahme.
 (3) Die Vertragsparteien, die Arealstaaten von wandernden Arten sind, die in den
 Anhängen 1 und 11 aufgeführt sind, sollen die Konferenz der Vertragsparteien über
-das Sekretariat wenigstens sechs Monate vor jeder ordentlichen Tagung der Konferenz über Massnahmen zur Durchführung dieses Übereinkommens in bezug auf diese Arten unterrichten.
+das Sekretariat wenigstens sechs Monate vor jeder ordentlichen Tagung der Konferenz über Massnahmen zur Durchführung dieses Übereinkommens in bezug auf
+diese Arten unterrichten.
 Art. VII
 
 Die Konferenz der Vertragsparteien
@@ -398,13 +413,21 @@ Die Konferenz der Vertragsparteien
 (1) Die Konferenz der Vertragsparteien ist das Beschlussorgan dieses Übereinkommens.
 (2) Das Sekretariat beruft spätestens zwei Jahre nach Inkrafttreten dieses Übereinkommens eine Tagung der Konferenz der Vertragsparteien ein.
 (3) In der Folge beruft das Sekretariat, sofern die Konferenz der Vertragsparteien
-nichts anderes beschliesst, in Abständen von höchstens drei Jahren ordentliche Tagungen der Konferenz der Vertragsparteien und auf schriftliches Ersuchen von mindestens einem Drittel der Vertragsparteien jederzeit ausserordentliche Tagungen der
-Konferenz der Vertragsparteien ein.
+nichts anderes beschliesst, in Abständen von höchstens drei Jahren ordentliche
+Tagungen der Konferenz der Vertragsparteien und auf schriftliches Ersuchen von
+mindestens einem Drittel der Vertragsparteien jederzeit ausserordentliche Tagungen
+der Konferenz der Vertragsparteien ein.
 (4) Die Konferenz der Vertragsparteien legt Finanzbestimmungen für dieses Übereinkommen fest und überprüft sie laufend. Auf jeder ihrer ordentlichen Tagungen
 verabschiedet die Konferenz der Vertragsparteien den Haushalt für die folgende
 Haushaltsperiode. Jede Vertragspartei zahlt einen Beitrag zu diesem Haushalt gemäss einem von der Konferenz vereinbarten Beitragsschlüssel. Die Finanzbestimmungen, zu denen die Bestimmungen über den Haushalt und den Beitragsschlüssel
 sowie deren Änderung gehören, werden durch einstimmigen Beschluss der anwesenden und abstimmenden Vertragsparteien angenommen.
 (5) Auf jeder Tagung überprüft die Konferenz der Vertragsparteien die Durchführung dieses Übereinkommens; sie kann insbesondere
+7
+
+0.451.46
+
+Natur- und Heimatschutz
+
 a)
 
 die Erhaltungssituation wandernder Arten überprüfen und feststellen;
@@ -417,12 +440,6 @@ c)
 
 soweit erforderlich, Vorkehrungen treffen und Richtlinien geben, die dem
 Wissenschaftlichen Rat und dem Sekretariat die Durchführung ihrer Aufgaben ermöglichen;
-
-7
-
-0.451.46
-
-Natur- und Heimatschutz
 
 d)
 
@@ -438,8 +455,9 @@ f)
 
 in Fällen, in denen kein Abkommen geschlossen worden ist, Empfehlungen
 für die Einberufung von Tagungen derjenigen Vertragsparteien geben, die
-Arealstaaten einer wandernden Art oder einer Gruppe von wandernden Arten sind, um dort Massnahmen zur Verbesserung der Erhaltungssituation
-dieser Arten zu erörtern;
+Arealstaaten einer wandernden Art oder einer Gruppe von wandernden Arten
+sind, um dort Massnahmen zur Verbesserung der Erhaltungssituation dieser
+Arten zu erörtern;
 
 g)
 
@@ -454,7 +472,8 @@ jede weitere Massnahme beschliessen, die zur Erreichung der Ziele dieses
 nächsten Tagung bestimmen.
 (7) Auf jeder Tagung bestimmt und verabschiedet die Konferenz der Vertragsparteien die Geschäftsordnung für diese Tagung. Beschlüsse auf einer Tagung der
 Konferenz der Vertragsparteien bedürfen einer Zweidrittelmehrheit der anwesenden
-und abstimmenden Vertragsparteien, soweit in diesem Übereinkommen nichts anderes festgelegt ist.
+und abstimmenden Vertragsparteien, soweit in diesem Übereinkommen nichts
+anderes festgelegt ist.
 (8) Die Vereinten Nationen, ihre Sonderorganisationen, die Internationale Atomenergie-Organisation sowie alle Staaten, die nicht Vertragsparteien dieses Übereinkommens sind, und für jedes Abkommen das Gremium, das von den Vertragsparteien dieses Abkommens bestimmt worden ist, können durch Beobachter an den
 Tagungen der Konferenz der Vertragsparteien teilnehmen.
 (9) Alle Organisationen oder Gremien der nachstehenden Kategorien, die für den
@@ -463,10 +482,16 @@ sind und die dem Sekretariat ihren Wunsch mitgeteilt haben, auf den Tagungen der
 Konferenz der Vertragsparteien durch Beobachter vertreten zu sein, werden zugelassen, sofern sich nicht mindestens ein Drittel der anwesenden Vertragsparteien dagegen ausspricht:
 a)
 
+8
+
 internationale staatliche oder nichtstaatliche Organisationen oder Gremien
 und nationale staatliche Organisationen und Gremien sowie
 
+Erhaltung der wandernden wildlebenden Tierarten
+
 b)
+
+0.451.46
 
 nationale nichtstaatliche Organisationen oder Gremien, denen der Staat, in
 dem sie ihren Sitz haben, dazu seine Zustimmung gegeben hat.
@@ -477,16 +502,10 @@ Art. VIII
 Der Wissenschaftliche Rat
 
 (1) Auf ihrer ersten Tagung setzt die Konferenz der Vertragsparteien einen Wissenschaftlichen Rat zur Beratung in wissenschaftlichen Fragen ein.
-
-8
-
-Erhaltung der wandernden wildlebenden Tierarten
-
-0.451.46
-
 (2) Jede Vertragspartei kann einen qualifizierten Sachverständigen als Mitglied des
 Wissenschaftlichen Rates benennen. Darüber hinaus gehören dem Wissenschaftlichen Rat qualifizierte Sachverständige als Mitglieder an, die von der Konferenz der
-Vertragsparteien ausgewählt und ernannt werden; die Konferenz der Vertragsparteien bestimmt die Anzahl dieser Sachverständigen, die Kriterien für ihre Auswahl sowie die Dauer ihrer Berufung.
+Vertragsparteien ausgewählt und ernannt werden; die Konferenz der Vertragsparteien bestimmt die Anzahl dieser Sachverständigen, die Kriterien für ihre Auswahl
+sowie die Dauer ihrer Berufung.
 (3) Der Wissenschaftliche Rat tagt auf Anforderung des Sekretariats, wenn die
 Konferenz der Vertragsparteien dies verlangt.
 (4) Der Wissenschaftliche Rat gibt sich vorbehaltlich der Zustimmung der Konferenz der Vertragsparteien eine Geschäftsordnung.
@@ -525,21 +544,28 @@ Art. IX
 Das Sekretariat
 
 (1) Für die Zwecke dieses Übereinkommens wird ein Sekretariat eingerichtet.
-(2) Nach Inkrafttreten dieses Übereinkommens stellt der Exekutivdirektor des Umweltprogramms der Vereinten Nationen das Sekretariat. In dem Ausmass und in der
-Weise, die er für angebracht hält, kann er durch geeignete zwischenstaatliche oder
-nichtstaatliche, internationale oder nationale Organisationen und Gremien, die auf
-dem Gebiet des Schutzes, der Erhaltung und des Managements wildlebender Tiere
-fachlich qualifiziert sind, unterstützt werden.
-(3) Falls das Umweltprogramm der Vereinten Nationen nicht mehr in der Lage ist,
-das Sekretariat zu stellen, trifft die Konferenz der Vertragsparteien Vorkehrungen,
-um in anderer Weise für das Sekretariat zu sorgen.
+
 9
 
 0.451.46
 
 Natur- und Heimatschutz
 
+(2) Nach Inkrafttreten dieses Übereinkommens stellt der Exekutivdirektor des
+Umweltprogramms der Vereinten Nationen das Sekretariat. In dem Ausmass und in
+der Weise, die er für angebracht hält, kann er durch geeignete zwischenstaatliche
+oder nichtstaatliche4 internationale oder nationale Organisationen und Gremien, die
+auf dem Gebiet des Schutzes, der Erhaltung und des Managements wildlebender
+Tiere fachlich qualifiziert sind, unterstützt werden.
+(3) Falls das Umweltprogramm der Vereinten Nationen nicht mehr in der Lage ist,
+das Sekretariat zu stellen, trifft die Konferenz der Vertragsparteien Vorkehrungen,
+um in anderer Weise für das Sekretariat zu sorgen.
 (4) Das Sekretariat hat folgende Aufgaben:
+
+4
+
+10
+
 a)
 
 Es organisiert und betreut Tagungen
@@ -569,7 +595,8 @@ des Sekretariats und die Durchführung dieses Übereinkommens aus;
 
 f)
 
-es führt und veröffentlicht ein Verzeichnis der Arealstaaten aller wandernden Arten, die in den Anhängen 1 und 11 aufgeführt sind;
+es führt und veröffentlicht ein Verzeichnis der Arealstaaten aller wandernden
+Arten, die in den Anhängen 1 und 11 aufgeführt sind;
 
 g)
 
@@ -593,12 +620,17 @@ j)
 es unterrichtet die Öffentlichkeit über dieses Übereinkommen und seine
 Ziele, und
 
-k)
+AS 2004 1039
 
-es nimmt alle sonstigen Aufgaben wahr, die ihm im Rahmen dieses Übereinkommens oder von der Konferenz der Vertragsparteien übertragen werden.
+Erhaltung der wandernden wildlebenden Tierarten
+
+k)
 
 Art. X
 
+0.451.46
+
+es nimmt alle sonstigen Aufgaben wahr, die ihm im Rahmen dieses Übereinkommens oder von der Konferenz der Vertragsparteien übertragen werden.
 Änderung des Übereinkommens
 
 (1) Dieses Übereinkommen kann auf jeder ordentlichen oder ausserordentlichen
@@ -607,20 +639,14 @@ Tagung der Konferenz der Vertragsparteien geändert werden.
 (3) Der Wortlaut jeder vorgeschlagenen Änderung samt Begründung wird dem
 Sekretariat mindestens einhundertfünfzig Tage vor der Tagung, auf der sie behandelt
 werden soll, zugeleitet und vom Sekretariat allen Vertragsparteien umgehend mitgeteilt. Stellungnahmen der Vertragsparteien hierzu müssen dem Sekretariat mindestens sechzig Tage vor Beginn der Tagung vorliegen. Das Sekretariat übermittelt bis
-
-10
-
-Erhaltung der wandernden wildlebenden Tierarten
-
-0.451.46
-
 zu diesem Termin eingegangene Stellungnahmen danach unverzüglich den Vertragsparteien.
 (4) Änderungen werden mit Zweidrittelmehrheit der anwesenden und abstimmenden Vertragsparteien beschlossen.
-(5) Eine Änderung tritt für alle Vertragsparteien, die sie angenommen haben, am ersten Tag des dritten Monats nach dem Zeitpunkt, zu dem zwei Drittel der Vertragsparteien eine Annahmeurkunde beim Verwahrer hinterlegt haben, in Kraft. Für jede
-Vertragspartei, die eine Annahmeurkunde nach dem Zeitpunkt hinterlegt, zu dem
-zwei Drittel der Vertragsparteien eine Annahmeurkunde hinterlegt haben, tritt die
-Änderung in bezug auf diese Vertragspartei am ersten Tag des dritten Monats nach
-der Hinterlegung ihrer Annahmeurkunde in Kraft.
+(5) Eine Änderung tritt für alle Vertragsparteien, die sie angenommen haben, am
+ersten Tag des dritten Monats nach dem Zeitpunkt, zu dem zwei Drittel der Vertragsparteien eine Annahmeurkunde beim Verwahrer hinterlegt haben, in Kraft. Für
+jede Vertragspartei, die eine Annahmeurkunde nach dem Zeitpunkt hinterlegt, zu
+dem zwei Drittel der Vertragsparteien eine Annahmeurkunde hinterlegt haben, tritt
+die Änderung in bezug auf diese Vertragspartei am ersten Tag des dritten Monats
+nach der Hinterlegung ihrer Annahmeurkunde in Kraft.
 Art. XI
 
 Änderung der Anhänge
@@ -633,14 +659,23 @@ die besten verfügbaren wissenschaftlichen Erkenntnisse stützt, wird dem Sekret
 mindestens einhundertfünfzig Tage vor der Tagung zugeleitet und von diesem allen
 Vertragsparteien umgehend mitgeteilt. Stellungnahmen der Vertragsparteien hierzu
 müssen dem Sekretariat mindestens sechzig Tage vor Beginn der Tagung vorliegen.
-Das Sekretariat übermittelt bis zu diesem Termin eingegangene Stellungnahmen danach unverzüglich den Vertragsparteien.
+Das Sekretariat übermittelt bis zu diesem Termin eingegangene Stellungnahmen
+danach unverzüglich den Vertragsparteien.
 (4) Änderungen werden mit Zweidrittelmehrheit der anwesenden und abstimmenden Vertragsparteien beschlossen.
 (5) Eine Änderung der Anhänge tritt für alle Vertragsparteien neunzig Tage nach
 der Tagung der Konferenz der Vertragsparteien in Kraft, auf der sie angenommen
 wurde; ausgenommen sind dabei solche Vertragsparteien, die einen Vorbehalt nach
 Absatz 6 anbringen.
+
+11
+
+0.451.46
+
+Natur- und Heimatschutz
+
 (6) Während des in Absatz 5 vorgesehenen Zeitraums von neunzig Tagen kann jede
-Vertragspartei durch schriftliche Notifikation an den Verwahrer hinsichtlich der Änderung einen Vorbehalt anbringen. Ein Vorbehalt zu einer Änderung kann durch
+Vertragspartei durch schriftliche Notifikation an den Verwahrer hinsichtlich der
+Änderung einen Vorbehalt anbringen. Ein Vorbehalt zu einer Änderung kann durch
 schriftliche Notifikation an den Verwahrer zurückgenommen werden; die Änderung
 tritt dann neunzig Tage nach Rücknahme des Vorbehalts für die betreffende Vertragspartei in Kraft.
 Art. XII
@@ -650,13 +685,6 @@ gesetzliche Vorschriften
 
 (1) Dieses Übereinkommen berührt nicht die Kodifizierung und die Weiterentwicklung des Seerechts durch die nach Entschliessung 2750 C (XXV) der Generalversammlung der Vereinten Nationen einberufene Seerechtskonferenz der Vereinten
 Nationen sowie die derzeitigen oder zukünftigen Ansprüche und Rechtsstandpunkte
-
-11
-
-0.451.46
-
-Natur- und Heimatschutz
-
 eines Staates in bezug auf das Seerecht und die Art und den Umfang der Hoheitsrechte von Küsten- und Flaggenstaaten.
 (2) Dieses Übereinkommen berührt nicht die Rechte oder Verpflichtungen einer
 Vertragspartel aufgrund eines derzeit geltenden Vertrags, Übereinkommens oder
@@ -671,8 +699,9 @@ Beilegung von Streitigkeiten
 (1) Jede Streitigkeit zwischen zwei oder mehr Vertragsparteien über die Auslegung
 oder Anwendung dieses Übereinkommens wird durch Verhandlungen zwischen den
 streitenden Vertragsparteien beigelegt.
-(2) Kann die Streitigkeit nicht nach Absatz 1 beigelegt werden, so können die Vertragsparteien sie im gegenseitigen Einvernehmen einem Schiedsgericht, insbesondere dem Haager Ständigen Schiedshof, vorlegen; die Vertragsparteien, welche die
-Streitigkeiten dem Schiedsgericht vorlegen, sind an den Schiedsspruch gebunden.
+(2) Kann die Streitigkeit nicht nach Absatz 1 beigelegt werden, so können die
+Vertragsparteien sie im gegenseitigen Einvernehmen einem Schiedsgericht, insbesondere dem Haager Ständigen Schiedshof, vorlegen; die Vertragsparteien, welche
+die Streitigkeiten dem Schiedsgericht vorlegen, sind an den Schiedsspruch gebunden.
 Art. XIV
 
 Vorbehalte
@@ -683,6 +712,13 @@ bei Hinterlegung der Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkun
 oder gegebenenfalls in beiden Anhängen einen besonderen Vorbehalt machen und
 wird sodann in bezug auf den Gegenstand dieses Vorbehalts nicht vor Ablauf von
 neunzig Tagen seit dem Zeitpunkt, zu dem der Verwahrer den Vertragsparteien die
+
+12
+
+Erhaltung der wandernden wildlebenden Tierarten
+
+0.451.46
+
 Notifikation über die Rücknahme des Vorbehalts übermittelt hat, als Vertragspartei
 angesehen.
 Art. XV
@@ -698,14 +734,7 @@ Ratifikation, Annahme, Genehmigung
 Dieses Übereinkommen bedarf der Ratifikation, Annahme oder Genehmigung. Die
 Ratifikations-, Annahme- oder Genehmigungsurkunden werden bei der Regierung
 der Bundesrepublik Deutschland als dem Verwahrer hinterlegt.
-
-12
-
-Erhaltung der wandernden wildlebenden Tierarten
-
 Art. XVII
-
-0.451.46
 
 Beitritt
 
@@ -716,10 +745,11 @@ Art. XVIII
 Inkrafttreten
 
 (1) Dieses Übereinkommen tritt am ersten Tag des dritten Monats nach Hinterlegung der fünfzehnten Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde beim Verwahrer in Kraft.
-(2) Für jeden Staat oder jede Organisation der regionalen Wirtschaftsintegration,
-die dieses Übereinkommen nach der Hinterlegung der fünfzehnten Ratifikations-,
-Annahme-, Genehmigungs- oder Beitrittsurkunde ratifizieren, annehmen, genehmigen oder ihm beitreten, tritt das Übereinkommen am ersten Tag des dritten Monats
-nach Hinterlegung der Ratifikations-, Annahme-, Genehmigungsoder Beitrittsurkunde durch den Staat oder die Organisation in Kraft.
+(2) Für jeden Staat oder jede Organisation der regionalen Wirtschaftsintegration, die
+dieses Übereinkommen nach der Hinterlegung der fünfzehnten Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde ratifizieren, annehmen, genehmigen
+oder ihm beitreten, tritt das Übereinkommen am ersten Tag des dritten Monats nach
+Hinterlegung der Ratifikations-, Annahme-, Genehmigungsoder Beitrittsurkunde
+durch den Staat oder die Organisation in Kraft.
 Art. XIX
 
 Kündigung
@@ -734,6 +764,13 @@ Verwahrer
 Staaten und allen Organisationen der regionalen Wirtschaftsintegration, die das
 Übereinkommen unterzeichnet oder Beitrittsurkunden hinterlegt haben, beglaubigte
 Abschriften jeder dieser Fassungen.
+
+13
+
+0.451.46
+
+Natur- und Heimatschutz
+
 (2) Der Verwahrer wird nach Beratung mit den beteiligten Regierungen amtliche
 Fassungen des Wortlauts dieses Übereinkommens in arabischer und chinesischer
 Sprache herstellen.
@@ -743,24 +780,20 @@ sowie das Sekretariat über die Unterzeichnung, die Hinterlegung von Ratifikatio
 Annahme-, Genehmigungs- und Beitrittsurkunden, das Inkrafttreten des Übereinkommens, Änderungen des Übereinkommens, besondere Vorbehalte und Kündigungsnotifikationen.
 (4) Sogleich nach Inkrafttreten dieses Übereinkommens übermittelt der Verwahrer
 dem Sekretariat der Vereinten Nationen eine beglaubigte Abschrift zur Registrierung
-und Veröffentlichung gemäss Artikel 102 der Charta der Vereinten Nationen.
-
-13
-
-0.451.46
-
-Natur- und Heimatschutz
-
+und Veröffentlichung gemäss Artikel 102 der Charta der Vereinten Nationen5.
 Zu Urkund dessen haben die hierzu gehörig befugten Unterzeichneten dieses Übereinkommen unterschrieben.
 Geschehen zu Bonn am 23. Juni 1979.
 (Es folgen die Unterschriften)
 
+5
+
 14
+
+SR 0.120
 
 Erhaltung der wandernden wildlebenden Tierarten
 
 0.451.46
-
 Anhang I
 
 Gefährdete wandernde Arten
@@ -776,7 +809,8 @@ als Gesamtheit der wandernden Arten eines höheren Taxon oder eines bestimmten T
 
 2. Sonstige Bezugnahmen auf höhere Taxa als Arten dienen nur der Information
 oder Klassifikation.
-3. Die Abkürzung «(s. 1.)» bedeutet, dass die wissenschaftliche Bezeichnung in ihrer erweiterten Bedeutung verwendet wird.
+3. Die Abkürzung «(s. 1.)» bedeutet, dass die wissenschaftliche Bezeichnung in
+ihrer erweiterten Bedeutung verwendet wird.
 4. Ein Sternchen (*) neben dem Namen einer Art bedeutet, dass die Art oder eine
 abgegrenzte Population dieser Art oder ein höheres Taxon, welches diese Art einschliesst, in Anhang 11 aufgenommen ist.
 
@@ -798,8 +832,8 @@ Balaenidae
 Balaenoptera musculus
 Megaptera novaengliae
 Balaena mysticetus
-Eubalaena glacialis2
-Eubalaena australis3
+Eubalaena glacialis6
+Eubalaena australis7
 
 Carnivora
 Felidae
@@ -809,8 +843,8 @@ Panthera uncia
 Pinnipedia
 Phocidae
 
-2
-3
+6
+7
 
 Monachus monachus*
 
@@ -834,7 +868,7 @@ Cervidae
 Bovidae
 
 Vicugna vicugna* (ausgenommen die peruanische
-Population)4
+Population)8
 Cervus elaphus barbarus
 Bos sauveli
 Bos grunniens
@@ -878,7 +912,7 @@ Chloephaga rubidiceps*
 Falconiformes
 Accipitridae
 
-4
+8
 
 16
 
@@ -975,7 +1009,8 @@ zur Bezeichnung aller wandernden Arten innerhalb dieser Familie oder Gattung
 verwendet.
 3. Sonstige Bezugnahmen auf höhere Taxa als Arten dienen nur der Information
 oder Klassifikation.
-4. Die Abkürzung «(s. 1.)» bedeutet, dass die wissenschaftliche Bezeichnung in ihrer erweiterten Bedeutung verwendet wird.
+4. Die Abkürzung «(s. 1.)» bedeutet, dass die wissenschaftliche Bezeichnung in
+ihrer erweiterten Bedeutung verwendet wird.
 5. Ein Sternchen (*) neben dem Namen einer Art oder neben einem höheren Taxon
 bedeutet, dass die Art oder eine abgegrenzte Population dieser Art oder aber eine
 oder mehrere in dem höheren Taxon eingeschlossene Arten in Anhang I aufgenommen sind.
@@ -1022,8 +1057,7 @@ Sousa teuszii
 Sotalia fluviatilis
 Lagenorhynchus albirostris (nur die Populationen der
 Nord- und Ostsee)
-Lagenorhynchus acutus (nur die Populationen der
-Nord- und Ostsee)
+Lagenorhynchus acutus (nur die Populationen der Nordund Ostsee)
 Lagenorhynchus australis
 Grampus griseus (nur die Populationen der Nord- und
 Ostsee)
@@ -1039,15 +1073,15 @@ Cephalorhynchus commersonii (die südamerikanische
 Population)
 Cephalorhynchus heavisidii
 Orcinus orca (die Populationen des östlichen Nordatlantiks und östlichen Nordpazifiks)
-Globicephala melas (nur die Populationen der Nordund Ostsee)5
+Globicephala melas (nur die Populationen der Nordund Ostsee)9
 Berardius bairdii
 Hyperoodon ampullatus
 
 Pinnipedia
 Phocidae
 
-Phoca vitulina (nur die Populationen der Ostsee und
-des Wattenmeeres)
+Phoca vitulina (nur die Populationen der Ostsee und des
+Wattenmeeres)
 Halichoerus grypus (nur die Ostsee-Populationen)
 Monachus monachus*
 
@@ -1059,7 +1093,7 @@ Loxodonta africana
 Sirenia
 Dugongidae
 
-5
+9
 
 Dugong dugon
 
@@ -1075,7 +1109,7 @@ Artiodactyla
 Camelidae
 Bovidae
 
-Vicugna vicugna*6
+Vicugna vicugna*10
 Oryx dammah
 Gazella gazella (nur die asiatischen Populationen)
 
@@ -1132,7 +1166,7 @@ Phalaropodidae
 Burhinidae
 Glareolidae
 
-6
+10
 
 20
 
@@ -1201,7 +1235,7 @@ Danaus plexippus
 
 Natur- und Heimatschutz
 
-Geltungsbereich des Übereinkommens am 26. Juni 2003
+Geltungsbereich des Übereinkommens am 10. Februar 2004
 Vertragsstaaten
 
 Ratifikation
@@ -1221,9 +1255,10 @@ Burkina Faso
 Chile
 China
 Hongkong
-Côte d'Ivoire
+Côte d’Ivoire
 Dänemark*
 Deutschland
+Ecuador
 Europäische Gemeinschaft
 (EG/EU/EWG)
 Finnland
@@ -1249,7 +1284,6 @@ Libyen
 Liechtenstein
 Litauen
 Luxemburg
-Mali
 
 11. Februar
 25. Mai
@@ -1303,21 +1337,25 @@ Mali
 7. Januar
 5. August
 31. Juli
+21. November
 
 1997
 2003
 1982
 1984
+2003
 
 1. Juli
 1. Juli
 1. November
 1. Oktober
+1. Februar
 
 1997
 2003
 1983
 1984
+2004
 
 1. August
 3. Oktober
@@ -1343,7 +1381,6 @@ Mali
 18. August
 8. Oktober
 30. November
-28. Juli
 
 1983 N
 1988 B
@@ -1369,7 +1406,6 @@ Mali
 1997 B
 2001 B
 1982
-1987 B
 
 1. November
 1. Januar
@@ -1395,7 +1431,6 @@ Mali
 1. November
 1. Februar
 1. November
-1. Oktober
 
 1983
 1989
@@ -1421,7 +1456,6 @@ Mali
 1997
 2002
 1983
-1987
 
 22
 
@@ -1437,6 +1471,7 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Mali
 Malta
 Marokko*
 Mauretanien
@@ -1480,8 +1515,8 @@ Uganda
 Ukraine
 Ungarn
 Uruguay
-Usbekistan
 
+28. Juli
 7. März
 12. August
 7. April
@@ -1525,10 +1560,10 @@ Usbekistan
 2. August
 12. Juli
 1. Februar
-12. Juni
 
 In-Kraft-Treten
 
+1987 B
 2001
 1993
 1998
@@ -1572,8 +1607,8 @@ In-Kraft-Treten
 1999 B
 1983 B
 1990 B
-1998 B
 
+1. Oktober
 1. Juni
 1. November
 1. Juli
@@ -1617,8 +1652,8 @@ In-Kraft-Treten
 1. November
 1. November
 1. Mai
-1. September
 
+1987
 2001
 1993
 1998
@@ -1662,8 +1697,6 @@ In-Kraft-Treten
 1999
 1983
 1990
-1998
-
 23
 
 0.451.46
@@ -1676,10 +1709,12 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Usbekistan
 Vereinigtes Königreich*
 Insel Man
 Zypern
 
+12. Juni
 23. Juli
 20. August
 2. August
@@ -1690,10 +1725,12 @@ Zypern
 
 In-Kraft-Treten
 
+1998 B
 1985
 1992
 2001
 
+1. September
 1. Oktober
 1. November
 1. November
@@ -1702,6 +1739,7 @@ Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht.
 Die französischen und englischen Texte können bei der Direktion für Völkerrecht,
 Sektion Staatsverträge, 3003 Bern, bezogen werden.
 
+1998
 1985
 1992
 2001

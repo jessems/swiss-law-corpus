@@ -4,8 +4,8 @@ sr: "0.451.46"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/2354_2354_2354"
 title: "Convenzione del 23 giugno 1979 sulla conservazione delle specie migratrici della fauna selvatica (con. All.)"
 lang: "it"
-version: "2003-06-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2354_2354_2354/20030626/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2354_2354_2354-20030626-it-pdf-a.pdf"
+version: "2004-02-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2354_2354_2354/20040210/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2354_2354_2354-20040210-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvata dall’Assemblea federale il 14 dicembre 19942
 Strumento d’adesione depositato dalla Svizzera il 7 aprile 1995
 Entrata in vigore per la Svizzera il 1° luglio 1995
 
-(Stato 9 settembre 2003)
+(Stato 24 febbraio 2004)
 
 Le Parti contraenti,
 Riconoscendo che la fauna selvatica, nelle sue innumerevoli forme, costituisce un
@@ -30,7 +30,8 @@ elemento insostituibile dei sistemi naturali della Terra, che va conservato per 
 dell’umanità;
 Consapevoli del fatto che ogni generazione umana amministra le risorse terrestri per
 le generazioni future ed ha per missione di far sì che tale patrimonio naturale sia
-conservato, nonché, quando lo si sfrutti, amministrato con discernimento; Consapevoli del valore che sempre più si annette alla fauna dal profilo mesologico, ecologico, genetico, scientifico, estetico, ricreativo, culturale, educativo, sociale ed economico;
+conservato, nonché, quando lo si sfrutti, amministrato con discernimento; Consapevoli del valore che sempre più si annette alla fauna dal profilo mesologico, ecologico, genetico, scientifico, estetico, ricreativo, culturale, educativo, sociale ed
+economico;
 Preoccupate, in particolare, per le specie animali selvatiche soggette a migrazioni
 che le portano a valicare i confini nazionali, o le cui migrazioni si compiono fuori di
 tali confini;
@@ -43,7 +44,6 @@ delle Nazioni Unite sull’ambiente umano (Stoccolma 1972), del quale è stato p
 atto con soddisfazione nella ventisettesima sessione dell’Assemblea generale delle
 Nazioni Unite,
 hanno convenuto quanto segue:
-
 Art. 1
 
 Definizioni
@@ -55,7 +55,8 @@ per «specie migratrice» s’intende la popolazione complessiva o una parte
 geograficamente distinta della popolazione di qualsiasi specie o di un taxon
 
 RU 1996 2354; FF 1994 III 841
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della presente Raccolta.
+I testi originali francese e tedesco sono pubblicati sotto lo stesso numero nell’ediz. franc.
+e ted. della presente Raccolta.
 2
 RU 1996 2353
 1
@@ -82,8 +83,7 @@ lo «stato di conservazione» si considera «favorevole» quando:
 1) i dati riguardanti la dinamica della popolazione di una data specie
 migratrice indichino che la specie continua, e continuerà a lunga
 scadenza, a costituire un elemento vitale dei suoi ecosistemi;
-2) l’area di ripartizione della specie migratrice non si riduca né rischi di
-ridursi a lunga scadenza;
+2) l’area di ripartizione della specie migratrice non si riduca né rischi di ridursi a lunga scadenza;
 3) esista, e continuerà ad esistere in un futuro prevedibile, un habitat sufficiente a che la popolazione della specie si mantenga a lunga scadenza;
 4) la ripartizione e la consistenza numerica della specie migratrice siano
 vicine a quelle storiche, entro i limiti in cui sussistano ecosistemi capaci
@@ -192,7 +192,6 @@ dimostrino che detta specie non è più minacciata;
 3
 
 0.451.46
-
 b)
 
 Protezione della natura e del paesaggio
@@ -230,8 +229,7 @@ il prelievo persegua lo scopo di accrescere il tasso di riproduzione o le possib
 
 c)
 
-il prelievo sia consono alle esigenze di quanti tradizionalmente utilizzano
-tale specie per il proprio sostentamento;
+il prelievo sia consono alle esigenze di quanti tradizionalmente utilizzano tale specie per il proprio sostentamento;
 
 d)
 
@@ -310,8 +308,7 @@ insorgere tra le Parti contraenti dell’Accordo;
 f)
 
 per qualunque specie migratrice dell’ordine dei Cetacei vietare, come
-minimo, qualsiasi prelievo che non sia consentito da altri accordi multilaterali, e prevedere che possano aderire all’Accordo Stati che non siano Stati
-dell’area di ripartizione della specie migratrice della quale trattasi.
+minimo, qualsiasi prelievo che non sia consentito da altri accordi multilaterali, e prevedere che possano aderire all’Accordo Stati che non siano Stati dell’area di ripartizione della specie migratrice della quale trattasi.
 
 5
 
@@ -421,8 +418,7 @@ dall’entrata in vigore della presente Convenzione.
 3. In seguito il Segretariato convoca riunioni ordinarie della Conferenza delle Parti
 ad intervalli di 3 anni al massimo – sempre che la Conferenza non decida altrimenti –, nonché riunioni straordinarie in qualsiasi momento, a richiesta scritta di
 almeno un terzo delle Parti contraenti.
-4. La Conferenza delle Parti fissa il regolamento finanziario della presente Convenzione e lo rivede regolarmente. In occasione di ciascuna sessione ordinaria la Conferenza delle Parti adotta il preventivo per l’esercizio susseguente. Ciascuna Parte
-contribuisce al preventivo secondo una chiave di ripartizione convenuta dalla Conferenza. Il regolamento finanziario, comprese le disposizioni inerenti al preventivo ed
+4. La Conferenza delle Parti fissa il regolamento finanziario della presente Convenzione e lo rivede regolarmente. In occasione di ciascuna sessione ordinaria la Conferenza delle Parti adotta il preventivo per l’esercizio susseguente. Ciascuna Parte contribuisce al preventivo secondo una chiave di ripartizione convenuta dalla Conferenza. Il regolamento finanziario, comprese le disposizioni inerenti al preventivo ed
 alla chiave di ripartizione dei contributi, nonché le sue modificazioni, sono adottati
 all’unanimità delle Parti presenti e votanti.
 5. In ogni sessione la Conferenza delle Parti procede ad un esame dell’applicazione
@@ -446,7 +442,6 @@ d)
 ricevere ed esaminare qualsiasi rapporto presentato dal Consiglio scientifico,
 dal Segretariato, da qualsivoglia Parte contraente o da qualsivoglia organo
 permanente istituito nell’ambito di un Accordo;
-
 7
 
 0.451.46
@@ -478,10 +473,11 @@ riunione successiva.
 7. Ogni riunione della Conferenza delle Parti contraenti elabora ed adotta un regolamento interno per la riunione stessa. Le decisioni sono adottate a maggioranza dei
 due terzi delle Parti presenti e votanti, sempre che la presente Convenzione non
 statuisca altrimenti.
-8. Le Nazioni Unite, i suoi istituti specializzati, l’Agenzia internazionale per l’energia atomica ed ogni Stato che non sia Parte contraente della Convenzione, nonché
-gli organi designati delle Parti contraenti dei singoli Accordi, possono esser rappresentati da osservatori nelle riunioni della Conferenza.
+8. Le Nazioni Unite, i suoi istituti specializzati, l’Agenzia internazionale per l’energia atomica ed ogni Stato che non sia Parte contraente della Convenzione, nonché gli
+organi designati delle Parti contraenti dei singoli Accordi, possono esser rappresentati da osservatori nelle riunioni della Conferenza.
 9. Qualsiasi ente od organismo tecnicamente qualificato nel campo della protezione,
-della conservazione e della gestione di specie migratrici, che rientri in una delle categorie qui appresso e che abbia informato il Segretariato del proprio desiderio di
+della conservazione e della gestione di specie migratrici, che rientri in una delle
+categorie qui appresso e che abbia informato il Segretariato del proprio desiderio di
 farsi rappresentare da osservatori alle riunioni delle Conferenza delle Parti vi sarà
 ammesso, salvo che almeno un terzo delle parti presenti vi si opponga:
 a)
@@ -580,15 +576,13 @@ Protezione della natura e del paesaggio
 
 b)
 
-mantenere relazioni con le Parti, con gli organismi permanenti costituiti a
-tenore degli Accordi e con gli altri enti internazionali interessati alle specie
+mantenere relazioni con le Parti, con gli organismi permanenti costituiti a tenore degli Accordi e con gli altri enti internazionali interessati alle specie
 migratrici, nonché agevolare le relazioni tra le Parti, come pure tra queste e
 gli organismi e gli enti stessi;
 
 c)
 
-ottenere da ogni fonte competente rapporti ed altre informazioni utili agli
-obiettivi ed all’attuazione della presente Convenzione e provvedere ad
+ottenere da ogni fonte competente rapporti ed altre informazioni utili agli obiettivi ed all’attuazione della presente Convenzione e provvedere ad
 un’adeguata diffusione di tali informazioni;
 
 d)
@@ -602,12 +596,13 @@ redigere per la Conferenza delle Parti rapporti sui lavori svolti dal Segretaria
 
 f)
 
-tenere aggiornato e pubblicare un elenco degli Stati dell’area di distribuzione di tutte le specie migratrici menzionate negli Allegati I e II;
+tenere aggiornato e pubblicare un elenco degli Stati dell’area di distribuzione
+di tutte le specie migratrici menzionate negli Allegati I e II;
 
 g)
 
-promuovere, sotto la direzione della Conferenza delle Parti, la conclusione
-di Accordi;
+promuovere, sotto la direzione della Conferenza delle Parti, la conclusione di
+Accordi;
 
 h)
 
@@ -653,8 +648,7 @@ Conservazione delle specie migratrici della fauna selvatica
 
 0.451.46
 
-5. Qualsiasi emendamento adottato entra in vigore, per tutte le Parti che l’hanno
-approvato, il primo giorno del terzo mese successivo alla data in cui i due terzi delle
+5. Qualsiasi emendamento adottato entra in vigore, per tutte le Parti che l’hanno approvato, il primo giorno del terzo mese successivo alla data in cui i due terzi delle
 Parti avranno depositato presso il depositario lo strumento di approvazione. Per ogni
 Parte che avrà depositato uno strumento di approvazione dopo la data alla quale due
 terzi delle Parti avranno depositato un tale strumento, l’emendamento entra in vigore
@@ -664,8 +658,7 @@ Art. XI
 
 Emendamenti agli Allegati
 
-1. Gli Allegati I e II possono essere emendati in qualsiasi riunione ordinaria o
-straordinaria della Conferenza delle Parti.
+1. Gli Allegati I e II possono essere emendati in qualsiasi riunione ordinaria o straordinaria della Conferenza delle Parti.
 2. Qualsiasi Parte contraente può presentare proposte d’emendamento.
 3. Il testo di ciascuna proposta di emendamento, corredato delle motivazioni, basate
 sulle migliori prove scientifiche disponibili, è comunicato almeno centocinquanta
@@ -728,10 +721,12 @@ Riserve
 1. Per le disposizioni della presente Convenzione non sono ammesse riserve generali. Riserve particolari possono essere avanzate conformemente alle disposizioni del
 presente Articolo e dell’Articolo XI.
 2. Qualsiasi Stato o qualsiasi organizzazione d’integrazione economica regionale
-può presentare, all’atto del deposito del proprio strumento di ratifica, di accettazione, di approvazione o di adesione, una specifica riserva in merito all’inclusione di
-una qualsiasi specie migratrice nell’Allegato I o nell’Allegato II o in entrambi e non
-verrà considerata Parte contraente per quanto concerne l’oggetto di tale riserva
-prima che siano decorsi novanta giorni dal momento in cui il Depositario avrà notificato alle Parti contraenti il ritiro della riserva stessa.
+può presentare, all’atto del deposito del proprio strumento di ratifica, di accettazione,
+di approvazione o di adesione, una specifica riserva in merito all’inclusione di una
+qualsiasi specie migratrice nell’Allegato I o nell’Allegato II o in entrambi e non
+verrà considerata Parte contraente per quanto concerne l’oggetto di tale riserva prima
+che siano decorsi novanta giorni dal momento in cui il Depositario avrà notificato
+alle Parti contraenti il ritiro della riserva stessa.
 Art. XV
 
 Firma
@@ -772,22 +767,21 @@ Art. XIX
 
 Denuncia
 
-Ogni Parte contraente può denunciare in qualsiasi momento la presente Convenzione mediante notificazione scritta al Depositario. La denuncia avrà effetto dodici
-mesi dopo la data di ricezione della notificazione da parte del Depositario.
+Ogni Parte contraente può denunciare in qualsiasi momento la presente Convenzione
+mediante notificazione scritta al Depositario. La denuncia avrà effetto dodici mesi
+dopo la data di ricezione della notificazione da parte del Depositario.
 Art. XX
 
 Depositario
 
 1. L’originale della presente Convenzione, redatta in francese, inglese, russo,
 spagnolo e tedesco, ciascun testo facente ugualmente fede, sarà depositato presso il
-Depositario. Di ciascuna di queste versioni il Depositario trasmetterà copia certificata conforme a tutti gli Stati e a tutte le organizzazioni d’integrazione economica
-regionale che abbiano firmato la Convenzione o abbiano depositato i propri
+Depositario. Di ciascuna di queste versioni il Depositario trasmetterà copia certificata conforme a tutti gli Stati e a tutte le organizzazioni d’integrazione economica regionale che abbiano firmato la Convenzione o abbiano depositato i propri
 strumenti di adesione alla Convenzione stessa.
 2. Il Depositario, previa consultazione dei Governi interessati, è incaricato di preparare la versione ufficiale della presente Convenzione in lingua araba e cinese.
 3. Il Depositario informerà ogni Stato firmatario aderente, ogni organizzazione
 d’integrazione economica regionale firmataria o aderente, nonché il Segretariato, per
-quanto concerne le firme, il deposito di strumenti di ratifica, accettazione, approvazione o adesione, l’entrata in vigore della presente Convenzione, gli eventuali
-emendamenti, le riserve specifiche e la notificazione di denunce.
+quanto concerne le firme, il deposito di strumenti di ratifica, accettazione, approvazione o adesione, l’entrata in vigore della presente Convenzione, gli eventuali emendamenti, le riserve specifiche e la notificazione di denunce.
 4. Non appena la presente Convenzione entrerà in vigore, il Depositario ne
 trasmetterà copia certificata conforme al Segretariato delle Nazioni Unite per la registrazione e la pubblicazione, conformemente all’articolo 102 dello Statuto delle
 Nazioni Unite.
@@ -808,7 +802,6 @@ Fatto a Bonn il 23 giugno 1979.
 Conservazione delle specie migratrici della fauna selvatica
 
 0.451.46
-
 Allegato I
 
 Specie migratrici minacciate
@@ -1126,6 +1119,7 @@ Monachus monachus*
 
 Proboscidea
 Elephantidae
+
 6
 
 Loxodonta africana
@@ -1273,7 +1267,7 @@ Danaus plexippus
 
 Protezione della natura e del paesaggio
 
-Campo di applicazione dell’accordo il 26 giugno 2003
+Campo di applicazione dell’accordo il 10 febbraio 2004
 Stati partecipanti
 
 Ratifica
@@ -1304,6 +1298,7 @@ Croazia
 Côte d'Ivoire
 Danimarca*
 Egitto
+Equador
 Filippine
 Finlandia
 Francia*
@@ -1320,7 +1315,6 @@ Irlanda
 Israele
 Italia
 Kenya
-Lettonia
 
 25 maggio
 17 dicembre
@@ -1397,6 +1391,7 @@ Lettonia
 7 gennaio
 5 agosto
 11 febbraio
+21 novembre
 15 novembre
 3 ottobre
 23 aprile
@@ -1413,7 +1408,6 @@ Lettonia
 17 maggio
 26 agosto
 26 febbraio
-26 aprile
 
 1983 S
 1999 A
@@ -1422,6 +1416,7 @@ Lettonia
 2003
 1982
 1982
+2003
 1993
 1988 A
 1990
@@ -1438,7 +1433,6 @@ Lettonia
 1983 A
 1983
 1999 A
-1999 A
 
 1° novembre
 1° gennaio
@@ -1447,6 +1441,7 @@ Lettonia
 1° luglio
 1° novembre
 1° novembre
+1° febbraio
 1° febbraio
 1° gennaio
 1° luglio
@@ -1463,7 +1458,6 @@ Lettonia
 1° novembre
 1° novembre
 1° maggio
-1° luglio
 
 1983
 2000
@@ -1472,6 +1466,7 @@ Lettonia
 2003
 1983
 1983
+2004
 1994
 1989
 1990
@@ -1488,7 +1483,6 @@ Lettonia
 1983
 1983
 1999
-1999
 
 22
 
@@ -1504,6 +1498,7 @@ Ratifica
 Adesione (A)
 Dichiarazione di successione (S)
 
+Lettonia
 Libia
 Liechtenstein
 Lituania
@@ -1547,8 +1542,8 @@ Tagikistan
 Tanzania
 Togo
 Tunisia
-Ucraina
 
+26 aprile
 24 giugno
 18 agosto
 8 ottobre
@@ -1592,10 +1587,10 @@ Ucraina
 23 aprile
 9 novembre
 27 maggio
-2 agosto
 
 Entrata in vigore
 
+1999 A
 2002 A
 1997 A
 2001 A
@@ -1639,8 +1634,8 @@ Entrata in vigore
 1999 A
 1995
 1987 A
-1999 A
 
+1° luglio
 1° settembre
 1° novembre
 1° febbraio
@@ -1684,8 +1679,8 @@ Entrata in vigore
 1° luglio
 1° febbraio
 1° agosto
-1° novembre
 
+1999
 2002
 1997
 2002
@@ -1729,7 +1724,6 @@ Entrata in vigore
 1999
 1996
 1987
-1999
 23
 
 0.451.46
@@ -1742,11 +1736,13 @@ Ratifica
 Adesione (A)
 Dichiarazione di successione (S)
 
+Ucraina
 Uganda
 Ungheria
 Uruguay
 Uzbekistan
 
+2 agosto
 16 maggio
 12 luglio
 1° febbraio
@@ -1758,16 +1754,19 @@ Uzbekistan
 
 Entrata in vigore
 
+1999 A
 2000
 1983 A
 1990 A
 1998 A
 
+1° novembre
 1° agosto
 1° novembre
 1° maggio
 1° settembre
 
+1999
 2000
 1983
 1990
