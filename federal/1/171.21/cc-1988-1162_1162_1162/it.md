@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/1162_1162_1162"
 title: "Legge federale del 18 marzo 1988 sulla retribuzione e l'infrastruttura dei parlamentari e sui contributi ai gruppi (Legge sulle indennità parlamentari, LI)"
 short: "LI"
 lang: "it"
-version: "2003-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1162_1162_1162/20031201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1162_1162_1162-20031201-it-pdf-a.pdf"
+version: "2004-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1162_1162_1162/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1162_1162_1162-20040101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e sui contributi ai gruppi
 171.21
 
 (Legge sulle indennità parlamentari, LI)1
-del 18 marzo 1988 (Stato 14 ottobre 2003)
+del 18 marzo 1988 (Stato 30 dicembre 2003)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 79 e 83 della Costituzione federale2,3
@@ -33,7 +33,6 @@ Principio
 
 membro dell’Assemblea federale (in seguito: parlamentare) riceve dalla
 Confederazione una retribuzione, imponibile a titolo di reddito lavorativo.
-
 2 Riceve un contributo a copertura delle spese derivanti dall’attività parlamentare.
 
 Art. 26
@@ -68,7 +67,7 @@ Nuovo testo giusta il n. I del D dell’AG, del 21 giu. 2002, in vigore dal 1° 
 (RU 2002 3629; FF 2002 3568 3591).
 6
 Nuovo testo giusta il n. I del D dell’AG, del 21 giu. 2002, in vigore dal 1° dic. 2002
-(RU 2002 3629; FF 2002 3568 3591).
+(RU 2002 3629; FF 2002 3568 3591). Vedere l'art. 15 qui di seguito.
 7
 Nuovo testo giusta il n. I del D dell’AG, del 21 giu. 2002, in vigore dal 1° dic. 2002
 (RU 2002 3629; FF 2002 3568 3591).
@@ -82,6 +81,7 @@ Assemblea federale
 2 Il parlamentare impossibilitato a partecipare a una seduta in seguito a malattia o
 
 infortunio ha diritto a un adeguato importo sostitutivo della diaria persa.8
+
 3 La parlamentare in congedo maternità riceve un importo pari alla diaria persa. Alla
 
 determinazione della durata del congedo maternità si applica per analogia l’articolo 35a della legge del 13 marzo 19649 sul lavoro.10
@@ -154,7 +154,9 @@ b.
 
 171.21
 
-prestazioni in caso di invalidità e decesso, per quanto non possa ottenere indennità equivalenti da altre istituzioni di previdenza professionale o, se esercita un’attività indipendente, da forme di previdenza individuale vincolata riconosciute (pilastro 3a).
+prestazioni in caso di invalidità e decesso, per quanto non possa ottenere
+indennità equivalenti da altre istituzioni di previdenza professionale o, se
+esercita un’attività indipendente, da forme di previdenza individuale vincolata riconosciute (pilastro 3a).
 
 2 L’ordinanza dell’Assemblea federale15 disciplina i dettagli.
 
@@ -189,6 +191,7 @@ si trova in stato di bisogno.
 2 L’aiuto transitorio corrisposto in sostituzione del reddito derivante dall’esercizio
 
 del mandato parlamentare è versato per due anni al massimo.
+
 3 La Delegazione amministrativa dell’Assemblea federale è competente per esamina-
 
 re le domande.
@@ -200,6 +203,7 @@ Indennità ai presidenti delle commissioni e ai relatori
 
 sottocommissione o un gruppo di lavoro riceve la diaria doppia. Sono eccettuate le
 brevi sedute durante le sessioni.
+
 2 Il parlamentare che, su incarico di una commissione, deve presentare una relazione
 
 orale al Consiglio riceve, per ogni relazione, un’indennità pari alla metà della diaria.
@@ -209,10 +213,10 @@ orale al Consiglio riceve, per ogni relazione, un’indennità pari alla metà d
 17
 18
 
-RS 171.21
+RS 171.211
 Nuovo testo giusta il n. I della LF sulle indennità parlamentari del 13 dic. 2002, in vigore
 dal 1° dic. 2003 (RU 2003 3661 3663; FF 2002 6323 6343).
-RS 171.21
+RS 171.211
 Introdotto dal n. I della LF sulle indennità parlamentari del 13 dic. 2002, in vigore dal
 1° dic. 2003 (RU 2003 3661 3663; FF 2002 6323 6343).
 
@@ -229,6 +233,7 @@ Indennità speciale
 
 Consiglio, dell’Ufficio o di una commissione (esame di questioni particolari, di atti
 voluminosi ecc.) riceve un’indennità speciale.
+
 2 L’Ufficio del Consiglio cui appartiene il parlamentare decide circa l’assegnazione e
 l’importo di questa indennità.
 
@@ -258,13 +263,14 @@ Esecuzione della legge
 1 L’esecuzione della presente legge è disciplinata in un’ordinanza dell’Assemblea
 
 federale.
+
 2 All’inizio di ogni periodo di legislatura del Consiglio nazionale, è versata un’ade-
 
 guata indennità di rincaro sulle retribuzioni, sulle indennità e sui contributi disciplinati dalla presente legge; l’importo di tale indennità è stabilito in un’ordinanza
 dell’Assemblea federale20.
-3 In caso di dubbio circa il diritto a una retribuzione o a un’indennità, o di contesta-
 
-zione dell’esattezza di un conteggio, decide definitivamente la Delegazione amministrativa dell’Assemblea federale.
+3 In caso di dubbio circa il diritto a una retribuzione o a un’indennità, o di contestazione dell’esattezza di un conteggio, decide definitivamente la Delegazione amministrativa dell’Assemblea federale.
+
 Art. 15
 
 Diritto previgente: abrogazione
@@ -287,25 +293,36 @@ RS 171.21
 
 Indennità parlamentari – LF
 
-Art. 16
+Art. 15a23
 
 171.21
+
+Disposizione transitoria dell’art. 2
+
+Per ragioni di risparmio, la retribuzione annua dei parlamentari per i lavori preparatori è ridotta di 3000 franchi dal 2004 al 2007 compreso.
+Art. 16
 
 Referendum e entrata in vigore
 
 1 La presente legge sottostà al referendum facoltativo.
 2 Essa entra in vigore il 1° luglio 1988.
 
-Disposizione transitoria della modifica del 13 dicembre 200223
-Il parlamentare che ha diritto a un contributo per la propria previdenza privata conformemente all’articolo 7 della legge del 18 marzo 198824 sulle indennità parlamentari, nella versione del 4 ottobre 1996, continua a ricevere tale contributo fino alla
-fine del suo mandato parlamentare anche dopo l’entrata in vigore della presente
-modifica, sempreché egli eserciti tale mandato ininterrottamente e anche se ha compiuto 65 anni. I contributi versati sono imponibili a titolo di reddito.
+Disposizione transitoria della modifica del 13 dicembre 200224
+Il parlamentare che ha diritto a un contributo per la propria previdenza privata
+conformemente all’articolo 7 della legge del 18 marzo 198825 sulle indennità
+parlamentari, nella versione del 4 ottobre 1996, continua a ricevere tale contributo
+fino alla fine del suo mandato parlamentare anche dopo l’entrata in vigore della
+presente modifica, sempreché egli eserciti tale mandato ininterrottamente e anche se
+ha compiuto 65 anni. I contributi versati sono imponibili a titolo di reddito.
 
 23
 24
+25
 
+Introdotto dal n. I della LF del 19 dic. 2003, con effetto sino al 31 dic. 2007
+(RU 2003 5007; FF 2003 4857).
 RU 2003 3661 3663; FF 2002 6323 6343
-RU 1997 539 540 ; FF 1996 III 129 140
+RU 1997 539 540; FF 1996 III 129 140
 
 5
 
