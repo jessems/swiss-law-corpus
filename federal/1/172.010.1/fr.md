@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Ordonnance du 25 novembre 1998 sur l'organisation du gouvernement et de l'administration (OLOGA)"
 short: "OLOGA"
 lang: "fr"
-version: "2000-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20000401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20000401-fr-pdf-a.pdf"
+version: "2000-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20000701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20000701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,11 +14,11 @@ format: "pdf"
 Ordonnance
 sur l’organisation du gouvernement et de l’administration
 (OLOGA)
-du 25 novembre 1998 (Etat le 9 mai 2000)
+du 25 novembre 1998 (Etat le 25 juillet 2000)
 
 Le Conseil fédéral suisse,
-vu les art. 24, 43 et 47 de la loi sur l’organisation du gouvernement et de
-l’administration1 (LOGA),
+vu les art. 24, 43 et 47 de la loi fédérale du 21 mars 1997 sur l’organisation du
+gouvernement et de l’administration1 (LOGA),
 arrête:
 
 Chapitre 1
@@ -151,9 +151,10 @@ les offices et leurs subdivisions;
 
 e.
 
-les commissions à pouvoir décisionnel (à l’exclusion des commissions de recours visées aux art. 71a à 71d de la loi fédérale sur la procédure administrative 2 et par l’ordonnance du 3 février 1993 concernant l’organisation et la
-procédure des commissions fédérales de recours et d’arbitrage3), ainsi que
-d’autres unités rattachées administrativement;
+les commissions à pouvoir décisionnel (à l’exclusion des commissions de recours visées aux art. 71a à 71d de la LF sur la procédure administrative2 et
+par l’O du 3 fév. 1993 concernant l’organisation et la procédure des
+commissions fédérales de recours et d’arbitrage3), ainsi que d’autres unités
+rattachées administrativement;
 
 f.
 
@@ -839,10 +840,8 @@ Entrée en vigueur
 
 Art. 35
 1 La présente ordonnance entre en vigueur, sous réserve de l’al. 2, le 1er janvier
-
 1999.
 2 Les art. 26 et 27 entrent en vigueur en même temps que l’ordonnance du 5 mai
-
 1999 sur l’organisation de la chancellerie fédérale14.
 
 13
@@ -892,8 +891,9 @@ l'organisation du Département fédéral de l'environnement, des transports, de 
 de la communication (RS 172.217.1), le ch. II 5 de l'annexe à l'O du 17 nov. 1999 sur
 l'organisation du Département fédéral de justice et police (RS 172.213.1), l'art. 18 al. 3 de
 l'O du 13 déc. 1999 sur l'organisation du Département fédéral de la défense, de la
-protection de la population et des sports (RS 172.214.1) et l'art. 19 de l'O du 23 fév. 2000
-sur la météorologie et la climatologie, en vigueur depuis le 1er avril 2000 (RS 429.11).
+protection de la population et des sports (RS 172.214.1), l'art. 19 de l'O du 23 fév. 2000
+sur la météorologie et la climatologie (RS 429.11) et le ch. II de l'O du 28 juin 2000
+(RO 2000 1849).
 
 Organisation du gouvernement et de l’administration. Ordonnance
 
@@ -903,7 +903,6 @@ B. Die Departemente:
 Départements:
 Dipartimenti:
 Departaments:
-
 Eidgenössisches Departement für auswärtige Angelegenheiten
 Département fédéral des affaires étrangères
 Dipartimento federale degli affari esteri
@@ -1053,10 +1052,6 @@ Bundesamt für Privatversicherungen
 Office fédéral des assurances privées
 Ufficio federale delle assicurazioni private
 Uffizi federal d’assicuranzas privatas
-Bundesamt für Raumplanung
-Office fédéral de l’aménagement du territoire
-Ufficio federale della pianificazione del territorio
-Uffizi federal da planisaziun dal territori
 Eidgenössisches Amt für Messwesen
 Office fédéral de métrologie
 Ufficio federale di metrologia
@@ -1065,13 +1060,6 @@ Bundesamt für Flüchtlinge
 Office fédéral des réfugiés
 Ufficio federale dei rifugiati
 Uffizi federal per fugitivs
-
-18
-
-Organisation du gouvernement et de l’administration. Ordonnance
-
-172.010.1
-
 2. Unités de l’administration fédérale décentralisée:
 Schweizerisches Institut für Rechtsvergleichung
 Institut suisse de droit comparé
@@ -1082,15 +1070,16 @@ Institut fédéral de la Propriété Intellectuelle
 Istituto federale della proprietà intellettuale
 Institut federal da proprietad intellectuala
 Bundesanwaltschaft
-Ministère public de la Confédération
-Ministero pubblico della Confederazione
-Procura publica federala
 
-19
+18
+
+Organisation du gouvernement et de l’administration. Ordonnance
 
 172.010.1
 
-Organisation de l'administration fédérale
+Ministère public de la Confédération
+Ministero pubblico della Confederazione
+Procura publica federala
 
 Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport
 Département fédéral de la défense, de la protection de la population
@@ -1131,17 +1120,16 @@ Untergruppe Nachrichtendienst des Generalstabes
 Groupe des renseignements de l’état-major général
 Gruppo servizio informazioni di Stato maggiore generale
 Gruppa d'infurmaziun dal stab general
+19
+
+172.010.1
+
+Organisation de l'administration fédérale
+
 Untergruppe Operationen des Generalstabes
 Groupe des opérations de l’état-major général
 Gruppo operazioni di Stato maggiore generale
 Gruppa d'operaziuns dal stab general
-
-20
-
-Organisation du gouvernement et de l’administration. Ordonnance
-
-172.010.1
-
 Untergruppe Logistik des Generalstabes
 Groupe de la logistique de l’état-major général
 Gruppo della logistica di Stato maggiore generale
@@ -1178,17 +1166,17 @@ Bundesamt für Betriebe des Heeres
 Office fédéral des exploitations des Forces terrestres
 Ufficio federale delle intendenze delle Forze terrestri
 Uffizi federal per manaschis da truppas terrestras
+
+20
+
+Organisation du gouvernement et de l’administration. Ordonnance
+
+172.010.1
+
 Kommando Festungswachtkorps
 Commandement du Corps des gardes-fortifications
 Comando del Corpo della guardia delle fortificazioni
 Commando dal corp da guardiafortezzas
-
-21
-
-172.010.1
-
-Organisation de l'administration fédérale
-
 Untergruppe Lehrpersonal des Heeres
 Groupe du personnel enseignant des Forces terrestres
 Gruppo del personale insegnante delle Forze terrestri
@@ -1225,6 +1213,13 @@ Bundesamt für Betriebe der Luftwaffe
 Office fédéral des exploitations des Forces aériennes
 Ufficio federale degli esercizi delle Forze aeree
 Uffizi federal per manaschis d’aviatica militara
+
+21
+
+172.010.1
+
+Organisation de l'administration fédérale
+
 Gruppe Rüstung
 Groupement de l’armement
 Aggruppamento dell’armamento
@@ -1233,13 +1228,6 @@ Zentralverwaltung der Gruppe Rüstung
 Administration centrale du groupement de l’armement
 Amministrazione centrale dell’aggruppamento dell’armamento
 Administraziun centrala da la gruppa d'armament
-
-22
-
-Organisation du gouvernement et de l’administration. Ordonnance
-
-172.010.1
-
 Bundesamt für Luftwaffen- und Führungssysteme
 Office fédéral des systèmes d’armes des Forces aériennes et des systèmes de
 commandement
@@ -1255,12 +1243,6 @@ Ufficio federale del materiale dell’esercito e delle costruzioni
 Uffizi federal per material d'armada ed edifizis
 2. Unités de l’administration fédérale décentralisée:
 Aucune
-
-23
-
-172.010.1
-
-Organisation de l'administration fédérale
 
 Eidgenössisches Finanzdepartement
 Département fédéral des finances
@@ -1279,6 +1261,13 @@ Eidgenössisches Personalamt
 Office fédéral du personnel
 Ufficio federale del personale
 Uffizi federal dal persunal
+
+22
+
+Organisation du gouvernement et de l’administration. Ordonnance
+
+172.010.1
+
 Eidgenössische Versicherungskasse
 Caisse fédérale d’assurance
 Cassa federale d’assicurazione
@@ -1304,13 +1293,6 @@ Eidgenössische Alkoholverwaltung
 Régie fédérale des alcools
 Regia federale degli alcool
 Administraziun federala d’alcohol
-
-24
-
-Organisation du gouvernement et de l’administration. Ordonnance
-
-172.010.1
-
 Eidgenössische Finanzkontrolle
 Contrôle fédéral des finances
 Controllo federale delle finanze
@@ -1328,7 +1310,7 @@ Commission fédérale des banques
 Commissione federale delle banche
 Cumissiun federala da bancas
 
-25
+23
 
 172.010.1
 
@@ -1377,7 +1359,7 @@ Commission de la concurrence
 Commissione della concorrenza
 Cummissiun da concurrenza
 
-26
+24
 
 Organisation du gouvernement et de l’administration. Ordonnance
 
@@ -1423,8 +1405,12 @@ Bundesamt für Umwelt, Wald und Landschaft
 Office fédéral de l’environnement, des forêts et du paysage
 Ufficio federale dell’ambiente, delle foreste e del paesaggio
 Uffizi federal d’ambient, guaud e cuntrada
+Bundesamt für Raumentwicklung
+Office fédéral du développement territorial
+Ufficio federale dello sviluppo territoriale
+Uffizi federal da svilup dal territori
 
-27
+25
 
 172.010.1
 
@@ -1452,4 +1438,4 @@ Commission d'arbitrage dans le domaine des chemins de fer
 Commissione d’arbitrato in materia ferroviaria
 Cumissiun da cumpromiss per il traffic da viafier
 
-28
+26

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998 (RVOV)"
 short: "RVOV"
 lang: "de"
-version: "2000-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20000401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20000401-de-pdf-a.pdf"
+version: "2000-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20000701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20000701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,11 @@ Verwaltungsorganisationsverordnung
 172.010.1
 
 (RVOV)
-vom 25. November 1998 (Stand am 9. Mai 2000)
+vom 25. November 1998 (Stand am 25. Juli 2000)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 24, 43 und 47 des Regierungs- und
-Verwaltungsorganisationsgesetzes1 (RVOG),
+Verwaltungsorganisationsgesetzes vom 21 März 19971 (RVOG),
 verordnet:
 
 1. Kapitel: Der Bundesrat
@@ -64,6 +64,7 @@ SR 172.010
 1
 
 172.010.1
+
 Art. 3
 
 Organisation der Bundesverwaltung
@@ -190,6 +191,7 @@ SR 173.31
 3
 
 172.010.1
+
 Art. 8
 
 Organisation der Bundesverwaltung
@@ -199,7 +201,10 @@ Die dezentrale Bundesverwaltung
 1 Die Verwaltungseinheiten der dezentralen
 
 Bundesverwaltung sind der Bundeskanzlei oder dem Departement mit dem engsten Sachbezug zugeordnet.
-2 Die administrativ zugewiesenen Einheiten sind, was die Verwaltung der Ressourcen betrifft, in der Regel der zentralen Bundesverwaltung gleichgestellt; in der Erfüllung ihrer Aufgaben sind sie weisungsungebunden.
+
+2 Die administrativ zugewiesenen Einheiten sind, was die Verwaltung der Ressour-
+
+cen betrifft, in der Regel der zentralen Bundesverwaltung gleichgestellt; in der Erfüllung ihrer Aufgaben sind sie weisungsungebunden.
 3 Die selbstständigen Anstalten und Betriebe verfügen in der Regel über eigene
 Rechtspersönlichkeit und eigene Organe und bilden einen eigenen Rechnungskreis.
 
@@ -220,7 +225,9 @@ Art. 10
 
 Herstellung oder Lieferung von Produkten oder mit der Erbringung von Dienstleistungen beauftragen, sofern dies für die Wahrnehmung ihrer gesetzlichen Aufgaben
 geboten ist.
-2 Im Übrigen bedarf die Beteiligung Dritter an Verwaltungsaufgaben einer besonderen Rechtsgrundlage.
+2 Im Übrigen bedarf die Beteiligung Dritter an Verwaltungsaufgaben einer besonde-
+
+ren Rechtsgrundlage.
 
 3. Kapitel: Führung der Regierungs- und Verwaltungstätigkeit
 1. Abschnitt: Grundsätze
@@ -329,9 +336,10 @@ Organisation der Bundesverwaltung
 
 Rechtsgrundlage die Zustimmung vorsieht. Die Anhörung erfolgt grundsätzlich
 schriftlich.
-3 Ist eine Zustimmung erforderlich, werden Differenzen von den beteiligten Einheiten selber bereinigt. Ausnahmsweise können diese eine Differenzbereinigung auf
-nächsthöherer Ebene verlangen.
+3 Ist eine Zustimmung erforderlich, werden Differenzen von den beteiligten Einhei-
 
+ten selber bereinigt. Ausnahmsweise können diese eine Differenzbereinigung auf
+nächsthöherer Ebene verlangen.
 Art. 16
 
 Generalsekretärenkonferenz
@@ -341,7 +349,9 @@ Generalsekretärenkonferenz
 
 einer vorausschauenden, wirksamen und kohärenten Verwaltungstätigkeit bei. Sie
 zieht weitere Personen oder Stellen bei.
-2 Sie wirkt mit bei der Planung, Vorbereitung und beim Vollzug von Bundesratsgeschäften sowie bei der Bereinigung von Differenzen.
+2 Sie wirkt mit bei der Planung, Vorbereitung und beim Vollzug von Bundesratsge-
+
+schäften sowie bei der Bereinigung von Differenzen.
 
 3. Abschnitt: Planung und Controlling
 Art. 17
@@ -355,8 +365,7 @@ Planung
 a.
 
 Gesamtplanungen, die alle Politikbereiche des Bundes umfassen; dazu gehören die Richtlinien der Regierungspolitik nach Artikel 18 und die Jahresziele
-des Bundesrates nach Artikel 19 als Sachplanungen sowie die Finanzplanungen nach Finanzhaushaltsgesetz4 und nach Finanzhaushaltsverordnung
-vom 11. Juni 19905;
+des Bundesrates nach Artikel 19 als Sachplanungen sowie die Finanzplanungen nach Finanzhaushaltsgesetz vom 6. Okt. 19894 und nach Finanzhaushaltsverordnung vom 11. Juni 19905;
 
 b.
 
@@ -409,7 +418,7 @@ Jahresziele des Bundesrates
 keit für das nächste Jahr, bestimmen Ziele und Massnahmen und bezeichnen die zuhanden der eidgenössischen Räte zu verabschiedenden Geschäfte.
 2 Die Jahresziele bilden eine Grundlage für die Geschäftsplanung des Bundesrates
 
-nach Artikel 2, für das Controlling nach Artikel 21, für die Aufsicht nach Abschnitt 5 sowie für die jährliche Geschäftsberichterstattung nach Artikel 45 des Geschäftsverkehrsgesetzes7 (GVG).
+nach Artikel 2, für das Controlling nach Artikel 21, für die Aufsicht nach Abschnitt 5 sowie für die jährliche Geschäftsberichterstattung nach Artikel 45 des Geschäftsverkehrsgesetzes vom 23. März 19627 (GVG).
 Art. 20
 
 Jahresziele der Departemente und der Bundeskanzlei
@@ -475,9 +484,13 @@ Entscheide, Absichten und Vorkehren des Bundesrates. Sie sorgt für die nötige 
 
 und externe Information und Kommunikation über ihre Geschäfte. Sie stellen diese
 in den Gesamtzusammenhang der Kommunikationspolitik des Bundesrates. Sie regeln die Informationsaufgaben der ihnen untergeordneten Einheiten.
-3 Die Bundeskanzlei ist, in Zusammenarbeit mit der Konferenz der Informationsdienste, für die Koordination der Information und Kommunikation zuständig und
+3 Die Bundeskanzlei ist, in Zusammenarbeit mit der Konferenz der Informations-
+
+dienste, für die Koordination der Information und Kommunikation zuständig und
 kann zu diesem Zweck Weisungen erlassen.
-4 Bei Bedarf kann der Bundesrat die Information und Kommunikation bei der Bundespräsidentin oder dem Bundespräsidenten, bei der Bundeskanzlei, einem Departement oder einer anderen bezeichneten Stelle zentralisieren. Die bezeichnete Stelle
+4 Bei Bedarf kann der Bundesrat die Information und Kommunikation bei der Bun-
+
+despräsidentin oder dem Bundespräsidenten, bei der Bundeskanzlei, einem Departement oder einer anderen bezeichneten Stelle zentralisieren. Die bezeichnete Stelle
 erhält entsprechende Weisungsbefugnisse.
 
 5. Abschnitt: Aufsicht
@@ -490,6 +503,7 @@ Aufsicht über die Verwaltung
 
 die Erfüllung der verfassungsmässigen und gesetzlichen Aufgaben sicher.
 2 Die Aufsicht über die zentrale Bundesverwaltung ist umfassend. Sie richtet sich
+
 nach den in den Artikeln 11 und 12 aufgeführten Grundsätzen.
 3 Die Aufsicht über die dezentrale Bundesverwaltung sowie über die Organisationen
 
@@ -719,8 +733,9 @@ Führen mit Leistungsauftrag und Globalbudget (FLAG)
 (Art. 44 RVOG)
 
 Art. 33
-1 Für FLAG-Einheiten nach Artikel 7 Absatz 3 gelten folgende minimale Rahmenbedingungen:
+1 Für FLAG-Einheiten nach Artikel 7 Absatz 3 gelten folgende minimale Rahmen-
 
+bedingungen:
 a.
 
 Gestützt auf den Leistungsauftrag des Bundesrates schliessen die Departemente mit jeder FLAG-Einheit eine jährliche Leistungsvereinbarung ab.
@@ -736,8 +751,12 @@ c.
 Die FLAG-Einheiten führen eine Kosten- und Leistungsrechnung, definieren
 Produkte und Produktegruppen sowie Leistungsindikatoren.
 
-2 Der Bundesrat bestimmt im Leistungsauftrag, ob die Leistungen zu Gunsten anderer Verwaltungseinheiten pro forma oder effektiv in Rechnung gestellt werden.
-3 FLAG-Einheiten können untereinander und mit anderen Verwaltungseinheiten besondere Vereinbarungen abschliessen. Streitigkeiten aus diesen Vereinbarungen
+2 Der Bundesrat bestimmt im Leistungsauftrag, ob die Leistungen zu Gunsten ande-
+
+rer Verwaltungseinheiten pro forma oder effektiv in Rechnung gestellt werden.
+3 FLAG-Einheiten können untereinander und mit anderen Verwaltungseinheiten be-
+
+sondere Vereinbarungen abschliessen. Streitigkeiten aus diesen Vereinbarungen
 werden von dem in der Sachfrage federführenden Departement nach Anhörung der
 andern betroffenen Departemente entschieden. Die Beschlussfassung durch den
 Bundesrat bleibt vorbehalten.
@@ -763,7 +782,7 @@ Regierungs- und Verwaltungsorganisationsverordnung
 Art. 35
 1 Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. Januar 1999 in Kraft.
 2 Die Artikel 26 und 27 treten gleichzeitig mit der Organisationsverordnung für die
-Bundeskanzlei14 in Kraft.
+Bundeskanzlei vom 5. Mai 199914 in Kraft.
 
 14
 
@@ -800,11 +819,6 @@ Services du Parlement
 Servizi del Parlamento
 Servetschs dal parlament
 
-B. Die Departemente
-Départements
-Dipartimenti
-Departaments
-
 15
 
 14
@@ -814,13 +828,18 @@ Volkswirtschaftsdepartement vom 14. Juni 1999 (SR 172.216.1), Anhang Ziff. 2 der
 Organisationsverordnung vom 6. Dez. 1999 für das Eidgenössische Departement für
 Umwelt, Verkehr, Energie und Kommunikation (SR 172.217.1), Anhang Ziff. II 5 der
 Organisationsverordnung EJPD vom 17. Nov. 1999 (SR 172.213.1), Art. 18 Abs. 3 der
-Organisationsverordnung VBS vom 13. Dez. 1999 (SR 172.214.1) und Art. 19 der V
-vom 23. Febr. 2000 über die Meteorologie und Klimatologie, in Kraft seit 1. April 2000
-(SR 429.11).
+Organisationsverordnung VBS vom 13. Dez. 1999 (SR 172.214.1), Art. 19 der V vom
+23. Febr. 2000 über die Meteorologie und Klimatologie (SR 429.11) und Ziff II der V
+vom 28. Juni 2000 (AS 2000 1849).
 
 Regierungs- und Verwaltungsorganisationsverordnung
 
 172.010.1
+
+B. Die Departemente
+Départements
+Dipartimenti
+Departaments
 
 Eidgenössisches Departement für auswärtige Angelegenheiten
 Département fédéral des affaires étrangères
@@ -971,10 +990,6 @@ Bundesamt für Privatversicherungen
 Office fédéral des assurances privées
 Ufficio federale delle assicurazioni private
 Uffizi federal d’assicuranzas privatas
-Bundesamt für Raumplanung
-Office fédéral de l’aménagement du territoire
-Ufficio federale della pianificazione del territorio
-Uffizi federal da planisaziun dal territori
 Eidgenössisches Amt für Messwesen
 Office fédéral de métrologie
 Ufficio federale di metrologia
@@ -988,6 +1003,10 @@ Bundesanwaltschaft
 Ministère public de la Confédération
 Ministero pubblico della Confederazione
 Procura publica federala
+Schweizerisches Institut für Rechtsvergleichung
+Institut suisse de droit comparé
+Istituto svizzero di diritto comparato
+Institut svizzer da dretg cumparativ
 
 18
 
@@ -995,10 +1014,6 @@ Regierungs- und Verwaltungsorganisationsverordnung
 
 172.010.1
 
-Schweizerisches Institut für Rechtsvergleichung
-Institut suisse de droit comparé
-Istituto svizzero di diritto comparato
-Institut svizzer da dretg cumparativ
 Eidgenössisches Institut für Geistiges Eigentum
 Institut fédéral de la Propriété Intellectuelle
 Istituto federale della proprietà intellettuale
@@ -1344,6 +1359,10 @@ Bundesamt für Umwelt, Wald und Landschaft
 Office fédéral de l’environnement, des forêts et du paysage
 Ufficio federale dell’ambiente, delle foreste e del paesaggio
 Uffizi federal d’ambient, guaud e cuntrada
+Bundesamt für Raumentwicklung
+Office fédéral du développement territorial
+Ufficio federale dello sviluppo territoriale
+Uffizi federal da svilup dal territori
 
 27
 
