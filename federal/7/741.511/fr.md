@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997"
 title: "Ordonnance du 19 juin 1995 sur la réception par type des véhicules routiers (ORT)"
 short: "ORT"
 lang: "fr"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997/20030101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3997_3997_3997-20030101-fr-pdf-a.pdf"
+version: "2003-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997/20030401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3997_3997_3997-20030401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,8 +22,10 @@ Le Conseil fédéral suisse,
 vu les art. 12, 103 et 106 de la loi fédérale sur la circulation routière1 (LCR),
 arrête:
 
-Chapitre premier: Dispositions générales
+Chapitre premier
 Art. 1
+
+Dispositions générales
 
 Objet et champ d’application
 
@@ -153,10 +155,10 @@ Dispense de la réception par type
 
 certificat de conformité de la CE sont généralement dispensés de la réception par
 type et peuvent être annoncés directement à l’autorité cantonale d’immatriculation.10
-1bis Ils peuvent être dispensés de la réception par type, sur demande, par l’Office fé-
+1bis Ils peuvent être dispensés de la réception par type, sur demande, par l’Office
 
-déral des routes (office fédéral), lorsqu’il n’existe pas de certificat de conformité de
-la CE.11
+fédéral des routes (office fédéral), lorsqu’il n’existe pas de certificat de conformité
+de la CE.11
 2 Sont dispensés de la réception par type, par personne et par année, au maximum
 
 une voiture automobile de transport, un motocycle, un quadricycle à moteur, un
@@ -373,11 +375,10 @@ Inscription
 1 Le requérant remettra à l’office fédéral les documents mentionnés à l’art. 13, avec
 
 la formule d’inscription correspondante26 et les autres documents selon l’annexe 4.
-2 Les
+2 Les documents seront présentés en allemand, français, italien ou anglais. Des docu-
 
-documents seront présentés en allemand, français, italien ou anglais. Des
-documents rédigés dans une autre langue peuvent être agréés si une traduction, certifiée conforme, est en outre fournie dans l’une des langues précitées.
-
+ments rédigés dans une autre langue peuvent être agréés si une traduction, certifiée
+conforme, est en outre fournie dans l’une des langues précitées.
 3 Un objet est réputé annoncé pour la réception par type, si la formule d’inscription
 et tous les documents sont en possession de l’office fédéral.
 
@@ -385,8 +386,7 @@ Art. 16a27
 
 Conservation des documents d’inscription
 
-Les documents sont conservés par l’office fédéral pendant quinze ans après
-l’établissement de la réception par type.
+Les documents sont conservés par l’office fédéral pendant quinze ans après l’établissement de la réception par type.
 
 Section 3
 
@@ -434,9 +434,10 @@ Expertise
 
 requérant doit charger un organe d’expertise indiqué à l’annexe 2, ch. 2,
 d’expertiser l’objet.
-2 Pour chaque expertise technique, il est établi un procès-verbal qui contient les
+2 Pour chaque expertise technique, il est établi un procès-verbal qui contient les don-
 
-données nécessaires à l’immatriculation des véhicules et les renseignements importants pour déterminer les causes d’accidents.
+nées nécessaires à l’immatriculation des véhicules et les renseignements importants
+pour déterminer les causes d’accidents.
 Art. 1931
 Art. 20
 
@@ -516,10 +517,9 @@ Art. 26
 
 Principes
 
-1 L’office
+1 L’office fédéral peut, de son propre chef ou sur demande des autorités d’immatri-
 
-fédéral peut, de son propre chef ou sur demande des autorités
-d’immatriculation, ordonner en tout temps des vérifications de conformité.
+culation, ordonner en tout temps des vérifications de conformité.
 2 La vérification de conformité sera effectuée par l’organe d’expertise compétent.
 3 Les frais résultant de la vérification de conformité et des mesures y relatives sont à
 
@@ -903,19 +903,22 @@ Véhicules, châssis et systèmes de véhicules
 1.1
 
 Les voitures automobiles et leurs châssis, les motocycles, les motocycles
-légers, les quadricycles légers à moteur, les quadricycles à moteur, les
-tricycles à moteur, les cyclomoteurs, les remorques et leurs châssis ainsi
-que les systèmes desdits véhicules.
+légers, les quadricycles légers à moteur, les quadricycles à moteur, les tricycles à moteur, les cyclomoteurs, les remorques et leurs châssis ainsi que
+les systèmes desdits véhicules.
 
 1.2
 
 Font exception:
 – les trolleybus;
 – les véhicules militaires selon l’ordonnance du 17 août 199446 sur la circulation militaire (OCM);
-– les véhicules des personnes qui bénéficient de privilèges et d’immunités diplomatiques;
-– les remorques agricoles
+– les véhicules des personnes qui bénéficient de privilèges et d’immunités
+diplomatiques;
+– les remorques agricoles;
 – les monoaxes et leurs remorques;
 – les voitures à bras équipées d’un moteur.
+– les cyclomoteurs légers;
+– les chaises d’invalide à propulsion électrique dont la vitesse maximale
+n’excède pas 10 km/h.
 
 2
 
@@ -932,30 +935,28 @@ feux;
 – les dispositifs de protection contre l’éblouissement et ceux permettant
 de modifier l’effet de la lumière;
 – les catadioptres prescrits.
-Font exception:
-– les feux, les dynamos et les catadioptres des cycles;
-– les lampes de travail;
-– les feux orientables selon l’art. 110, al. 3, let. a, OETV47.
 
 45
 
 46
-47
 
 14
 
-Mise à jour selon le ch. II al. 1 de l’O du 2 sept. 1998 (RO 1998 2501), le ch. II al. 2
-de l’O du 6 sept. 2000 (RO 2000 2291), le ch. II de l’O du 21 août 2002
-(RO 2002 3310) et l'art. 29 al. 2 ch. 5 de l'O du 29 nov. 2002 relative au transport des
-marchandises dangereuses par route (SDR), en vigueur depuis le 1er janv. 2003
-(RS 741.621).
+Mise à jour selon le ch. II al. 1 de l’O du 2 sept. 1998 (RO 1998 2501), le ch. II al. 2 de
+l’O du 6 sept. 2000 (RO 2000 2291), le ch. I de l’O du 3 juillet 2002, en vigueur depuis
+le 1er avril 2003 (RO 2002 3309), le ch. II de l’O du 21 août 2002 (RO 2002 3310) et
+l’art. 29 al. 2 ch. 5 de l’O du 29 nov. 2002 relative au transport des marchandises
+dangereuses par route (SDR), en vigueur depuis le 1er janv. 2003 (RS 741.621).
 RS 510.710
-RS 741.41
 
 Réception par type des véhicules routiers
 
 741.511
 
+Font exception:
+– les feux, les dynamos et les catadioptres des cycles;
+– les lampes de travail;
+– les feux orientables selon l’art. 110, al. 3, let. a, OETV47.
 2.2
 
 Dispositifs de signalisation:
@@ -965,9 +966,8 @@ Dispositifs de signalisation:
 
 2.3
 
-Autres objets d’équipement et composants de véhicules, objets
-d’équipement et dispositifs de protection pour les utilisateurs d’un
-véhicule
+Autres objets d’équipement et composants de véhicules, objets d’équipement
+et dispositifs de protection pour les utilisateurs d’un véhicule
 – les tachygraphes selon l’art. 100 et les enregistreurs de fin de parcours,
 selon l’art. 101 OETV;
 – les disques d’enregistrement pour tachygraphes;
@@ -975,6 +975,7 @@ selon l’art. 101 OETV;
 – les points d’ancrage des ceintures de sécurité;
 – les casques pour motocyclistes et cyclomotoristes;
 – les extincteurs prescrits;
+– ...
 – les limiteurs de vitesse obligatoires;
 – les silencieux d’échappement de rechange (silencieux d’échappement
 de remplacement) qui n’ont pas déjà été réceptionnés avec le véhicule;
@@ -987,6 +988,10 @@ les fixations pour le fonctionnement du véhicule;
 – les dispositifs antidérapants reconnus comme chaînes à neige;
 – les sièges d’enfants et les dispositifs de retenue pour enfants;
 – les télécommandes.
+
+47
+
+RS 741.41
 
 15
 
@@ -1009,9 +1014,8 @@ véhicules
 3003 Berne
 
 Véhicules, châssis, systèmes et composants
-de véhicules, objets d’équipement et
-dispositifs de protection pour les utilisateurs
-d’un véhicule, selon l’annexe 1, exceptés les
+de véhicules, objets d’équipement et dispositifs de protection pour les utilisateurs d’un
+véhicule, selon l’annexe 1, exceptés les
 extincteurs
 
 Office fédéral de la
@@ -1038,8 +1042,7 @@ de Tänikon (FAT)
 8356 Tänikon
 
 Cabines de sécurité, arceaux de sécurité,
-cadres de sécurité (dispositifs antirenversement) pour véhicules automobiles
-agricoles
+cadres de sécurité (dispositifs anti-renversement) pour véhicules automobiles agricoles
 
 Association des
 établissements cantonaux
@@ -1070,14 +1073,14 @@ Dynamic Test Center (DTC)
 2537 Vauffelin
 
 Véhicules, châssis, systèmes et composants
-de véhicules, objets d’équipement et
-dispositifs de protection pour les utilisateurs
-d’un véhicule, selon l’annexe 1, pour autant
-qu’ils ne soient pas expertisés par un autre
-organe mentionné ci-après, de même pour les
+de véhicules, objets d’équipement et dispositifs de protection pour les utilisateurs d’un
+véhicule, selon l’annexe 1, pour autant qu’ils
+ne soient pas expertisés par un autre organe
+mentionné ci-après, de même pour les
 expertises selon l’art. 41, al. 4 et 5, OETV49
 
-Office fédéral de la communication (OFCOM)
+Office fédéral de la
+communication (OFCOM)
 Rue de l’Avenir 44
 2501 Bienne
 
@@ -1126,6 +1129,19 @@ Récipients à gaz, soupapes comprises,
 dispositifs de sécurité et fixations pour le
 fonctionnement du véhicule
 
+Haute Ecole Spécialisée Bernoise
+(HES Bernoise)
+Ecole d’Ingénieurs de Bienne
+(EI Bienne)
+Organe d’expertise des émissions
+de gaz d’échappement
+Gwerdtstrasse 5
+2560 Nidau
+
+Mesurages de la puissance des moteurs,
+expertise des émissions de gaz
+d’échappement et de fumées
+
 49
 
 RS 741.41
@@ -1139,19 +1155,6 @@ Circulation routière
 Organes d’expertise
 
 Compétents pour:
-
-Haute Ecole Spécialisée Bernoise
-(HES Bernoise)
-Ecole d’Ingénieurs de Bienne
-(EI Bienne)
-Organe d’expertise des émissions
-de gaz d’échappement
-Gwerdtstrasse 5
-2560 Nidau
-
-Mesurages de la puissance des moteurs,
-expertise des émissions de gaz
-d’échappement et de fumées
 
 Station fédérale de recherche en
 économie et technologie agricole
@@ -1189,8 +1192,8 @@ Grütlistrasse 44
 8002 Zurich
 
 Installation de gaz sur les véhicules
-fonctionnant au gaz naturel (GN), à
-l’exception du récipient à gaz, de ses
+fonctionnant au gaz naturel (GN),
+à l’exception du récipient à gaz, de ses
 soupapes et des dispositifs de sécurité, ainsi
 que des éléments de fixation
 
@@ -1222,9 +1225,9 @@ Expertise électrotechnique des véhicules
 
 18
 
-741.511
-
 Réception par type des véhicules routiers
+
+741.511
 
 Annexe 350
 (art. 32)
@@ -1232,10 +1235,9 @@ Annexe 350
 Emoluments
 1
 
-Emoluments pour la réception par type de véhicules et
-de châssis
+Emoluments pour la réception par type de véhicules
+et de châssis
 L’émolument est fixé comme il suit:
-
 Francs
 
 1.1
@@ -1257,12 +1259,13 @@ corrections
 
 200.––
 
+1.4
+
 Pour l’octroi du droit d’utiliser une réception par type existante
 (art. 6, al. 1), par réception
 
 300.––
 
-1.4
 2
 
 ...
@@ -1274,40 +1277,35 @@ de véhicules et de châssis
 Pour chaque véhicule immatriculé, l’émolument additionnel est
 fixé comme il suit:
 
-Francs
-
 3.1
 
 Pour les voitures automobiles
 
-5.50
-
 3.2
 
-Pour les remorques les motocycles et autres véhicules
-automobiles
-
-4.––
+Pour les remorques les motocycles et autres véhicules automobiles
 
 3.3
 
-50
-
 Pour les cyclomoteurs
 Le justificatif du paiement de l’émolument additionnel, perçu
-pour les véhicules automobiles et les remorques, est un timbre
-de contrôle que le titulaire de la réception par type doit coller
-sur les rapports d’expertise des véhicules. Les rapports
-d’expertise sans timbres de contrôle seront renvoyés.
-L’émolument additionnel pour les cyclomoteurs est perçu par
-l’organe de réception auprès du titulaire de la réception par
-type, conformément à des listes ad hoc. L’Office fédéral des
-routes peut consulter la déclaration de douane.
+pour les véhicules automobiles et les remorques, est un timbre de
+contrôle que le titulaire de la réception par type doit coller sur les
+rapports d’expertise des véhicules. Les rapports d’expertise sans
+timbres de contrôle seront renvoyés. L’émolument additionnel
+pour les cyclomoteurs est perçu par l’organe de réception auprès
+du titulaire de la réception par type, conformément à des listes ad
+hoc. L’Office fédéral des routes peut consulter la déclaration de
+douane.
 
+50
+
+5.50
+4.––
 1.50
 
-Mise à jour selon le ch. II al. 1 de l’O du 2 sept. 1998 (RO 1998 2501), le ch. II al. 2
-de l’O du 6 sept. 2000 (RO 2000 2291) et le ch. II de l’O du 21 août 2002, en vigueur
+Mise à jour selon le ch. II al. 1 de l’O du 2 sept. 1998 (RO 1998 2501), le ch. II al. 2 de
+l’O du 6 sept. 2000 (RO 2000 2291) et le ch. II de l’O du 21 août 2002, en vigueur
 depuis le 1er janv. 2003 (RO 2002 3310).
 
 19
@@ -1318,37 +1316,31 @@ depuis le 1er janv. 2003 (RO 2002 3310).
 
 Circulation routière
 
-Emoluments pour la réception par type de composants et
-de systèmes de véhicules, d’objets d’équipement et de
-dispositifs de protection
+Emoluments pour la réception par type de composants et de
+systèmes de véhicules, d’objets d’équipement et de dispositifs
+de protection
 L’émolument est fixé comme il suit:
-
 Francs
 
 4.1
 
 Pour les réceptions par type ayant une validité nationale
 
-100.––
+100.—
 
 4.2
 
 Pour les réceptions par type ayant une validité internationale
 
-300.––
-
-4.3
-
-...
+300.—
 
 5
 
 Emoluments en fonction du temps consacré
-Pour l’expertise administrative des documents, l’émolument
-varie entre 70 et 120 francs par heure de travail. Il dépend de
-l’ampleur et de la difficulté du travail et s’applique aux
-prestations qui ne correspondent pas à l’étendue ordinaire de
-l’expertise.
+Pour l’expertise administrative des documents, l’émolument varie
+entre 70 et 120 francs par heure de travail. Il dépend de l’ampleur
+et de la difficulté du travail et s’applique aux prestations qui ne
+correspondent pas à l’étendue ordinaire de l’expertise.
 
 6
 
@@ -1357,46 +1349,45 @@ l’expertise.
 7
 
 Emoluments pour la dispense de la réception par type
-Selon l’art. 4, al. 2 et 3, l’émolument par véhicule est fixé
-comme il suit:
-
-Francs
+Selon l’art. 4, al. 2 et 3, l’émolument par véhicule est fixé comme
+il suit:
 
 7.1
 
 Pour les voitures automobiles lourdes de transport et de travail
 
-150.––
+150.—
 
 7.2
 
 Pour les voitures automobiles légères de transport et de travail
 
-100.––
+100.—
 
 7.3
 
 Pour les autres véhicules
 
-75.––
+75.—
 
 8
 
 Autres émoluments
 L’émolument est fixé comme il suit:
+Francs
 
 8.1
 
-Francs
+8.2
 
 Remise de formules sur CD-ROM:
 Par CD avec gestion d’adresses
+
+30.—
+
 Par mise à jour
 
-30––.
-20––.
-
-8.2
+20.—
 
 Remises de données relatives aux émissions et à la
 consommation de carburant sur des listes ou des
@@ -1404,38 +1395,42 @@ supports informatiques
 Par liste ou support de données, en fonction du
 volume de celles-ci
 
-20––. à 100––.
-
 8.3
 
-CD-ROM des données relatives à la réception par
-type
+20
+
+20.— à 100.—
+
+CD-ROM des données relatives à la réception
+par type
 Emolument de base pour la préparation de la
 banque de données
-Par CD en fonction du volume des données
 
 Selon le volume
 du travail
-120––. à 600––.
+
+Par CD en fonction du volume des données
+
+120.— à 600.—
+
+741.511
+
+Réception par type des véhicules routiers
+
+Francs
+
+8.4
+
+8.5
 
 Bases de données de l’ensemble du TARGA sur
 CD-ROM à l’autorité cantonale, par année
 (y compris 6 mise à jour)
 
-150––.
-
-8.4
-
-20
-
-Réception par type des véhicules routiers
-
-8.5
+150.—
 
 Exploitations spéciales sur des listes ou des
 supports de données
-
-741.511
 
 Selon le volume
 du travail
@@ -1450,32 +1445,11 @@ Annexe 451
 (art. 16 et 18)
 
 Annexes à la demande de réception par type
-…
-4.
-
-Réception quant aux gaz d’échappement (pour moteurs diesel, inclus les
-fumées) et données concernant la fiche d’entretien du système antipollution52 des voitures automobiles, selon l’art. 59a, OCR53
-…
-
 A. Inscription pour des véhicules avec réception générale CE
-
-51
-
-52
-
-53
-54
-55
-
-56
-57
-
-22
-
 1.
 
 Données sur la fiche de réception par type avec feuille d’accompagnement
-(formule54)
+(formule52)
 
 2.
 
@@ -1489,12 +1463,12 @@ Réception quant au niveau sonore
 4.
 
 Réception quant aux gaz d’échappement (pour moteurs diesel, inclus les
-fumées) et données concernant la fiche d’entretien du système antipollution55 des voitures automobiles, selon l’art. 59a, OCR56
+fumées) et données concernant la fiche d’entretien du système antipollution53 des voitures automobiles, selon l’art. 59a, OCR54
 
 5.
 
 Attestation d’une mesure de consommation de carburant pour les voitures de
-tourisme de la classe M1, conformément à l’art. 97, al. 4 et 5, OETV57
+tourisme de la classe M1, conformément à l’art. 97, al. 4 et 5, OETV55
 
 6.
 
@@ -1507,17 +1481,22 @@ ne figure pas dans la réception quant au niveau sonore)
 
 8.
 
-Diagramme de la courbe de puissance nette du moteur et de la courbe
-caractéristique du couple avec désignation du type de moteur et indication
-de la norme de mesure
+Diagramme de la courbe de puissance nette du moteur et de la courbe caractéristique du couple avec désignation du type de moteur et indication de la
+norme de mesure
 
-Mise à jour selon le ch. II al. 1 de l’O du 2 sept. 1998 (RO 1998 2501), le ch. II al. 2
-de l’O du 6 sept. 2000 (RO 2000 2291) et le ch. II de l’O du 21 août 2002, en vigueur
+51
+
+52
+53
+
+54
+55
+
+22
+
+Mise à jour selon le ch. II al. 1 de l’O du 2 sept. 1998 (RO 1998 2501), le ch. II al. 2 de
+l’O du 6 sept. 2000 (RO 2000 2291) et le ch. II de l’O du 21 août 2002, en vigueur
 depuis le 1er janv. 2003 (RO 2002 3310).
-O du 21 août 2002 relative à l’entretien et au contrôle subséquent des voitures
-automobiles en ce qui concerne les émissions de gaz d’échappement et de fumées
-(RS 741.437).
-O du 13 novembre 1962 sur les règles de la circulation routière (RS 741.11).
 La formule peut être obtenue auprès de l’Office fédéral des routes, Réception par type,
 3003 Berne
 O du 21 août 2002 relative à l’entretien et au contrôle subséquent des voitures
@@ -1534,67 +1513,99 @@ B. Autres inscriptions pour les véhicules avec réception partielle CE,
 déclaration de conformité, réception selon le droit étranger ou
 international
 1
+
+Données générales, selon annexe 556
+
 1.1
+
+Marque de fabrique
+
 1.2
+
+Désignation du type
+
 1.3
+
+Désignation technique
+
 1.4
+
+Catégorie de véhicule de la CE
+
 1.5
+
+Constructeur et pays de montage
+
 1.6
+
+Requérant
+
 1.7
+
+Garantie du constructeur pour le poids total
+
 1.8
 
-1.9
-1.10
-1.11
-1.12
-1.13
-1.14
-2
-2.1
-2.2
-2.3
-
-2.4
-2.5
-2.6
-
-58
-
-Données générales, selon annexe 558
-Marque de fabrique
-Désignation du type
-Désignation technique
-Catégorie de véhicule de la CE
-Constructeur et pays de montage
-Requérant
-Garantie du constructeur pour le poids total
 Roues et pneumatiques, y compris les variantes éventuelles (les pneumatiques qui ne sont pas mentionnés dans les normes ETRTO ou dans les
-manuels concernant les pneumatiques requièrent une garantie du fabricant
-de pneumatiques)
+manuels concernant les pneumatiques requièrent une garantie du fabricant de
+pneumatiques)
+
+1.9
+
 Prospectus illustrés ou photographies (prise de vue frontale, latérale et
 arrière)
+
+1.10
+
 Représentation graphique des dimensions principales, avec les cotes
+
+1.11
+
 Variantes d’exécution éventuelles
-Représentation graphique de l’emplacement de tous les feux, avec les
-cotes (distance du sol, distance du bord)
-Modifications et compléments effectués pour la Suisse par le constructeur
-ou l’importateur
+
+1.12
+
+Représentation graphique de l’emplacement de tous les feux, avec les cotes
+(distance du sol, distance du bord)
+
+1.13
+
+Modifications et compléments effectués pour la Suisse par le constructeur ou
+l’importateur
+
+1.14
+
 Autres documents, dans des cas spéciaux
+
+2
+
 Autres données pour les voitures de tourisme, les autocars,
 les voitures automobiles de transport
-Données permettant de décoder la désignation du type, le numéro du
-châssis et l’identification du moteur
-Caractéristiques du moteur telles que genre de construction, cylindrée,
-alésage, course, compression, nature du carburant, suralimentation, etc.
-Diagramme de la courbe de puissance du moteur et de la courbe
-caractéristique du couple avec désignation du type de moteur et de la
-norme de mesure
-Données concernant le genre de déparasitage, selon l’annexe 12 de
-l’OETV
-Représentations graphiques du dispositif d’échappement et schéma du
-système d’admission, avec les cotes
-Transmission: rapport de la boîte de vitesses et du pont, embrayage,
-vitesse maximale
+
+2.1
+
+Données permettant de décoder la désignation du type, le numéro du châssis
+et l’identification du moteur
+
+2.2
+
+Caractéristiques du moteur telles que genre de construction, cylindrée, alésage, course, compression, nature du carburant, suralimentation, etc.
+
+2.3
+
+Diagramme de la courbe de puissance du moteur et de la courbe caractéristique du couple avec désignation du type de moteur et de la norme de
+mesure
+
+2.4
+
+Données concernant le genre de déparasitage, selon l’annexe 12 de l’OETV
+
+2.5
+
+Représentations graphiques du dispositif d’échappement et schéma du système d’admission, avec les cotes
+
+56
+
 La formule peut être obtenue auprès de l’Office fédéral des routes, Domaine réception par
 type, 3000 Berne.
 
@@ -1602,187 +1613,264 @@ type, 3000 Berne.
 
 741.511
 
-2.7
-
-2.8
-2.9
-2.10
-2.11
-2.12
-2.13
-2.14
-2.15
-3
-3.1
-
-3.2
-3.3
-3.4
-
-3.5
-3.6
-3.7
-3.8
-
-3.9
-
-24
-
 Circulation routière
 
-Schéma du frein de service, du frein auxiliaire et du frein de
-stationnement avec l’indication des démultiplications et des surfaces
-effectives de freinage ou réception partielle–CE, selon l’annexe 7 de
-l’OETV
-Représentation graphique ou description de la suspension, de la direction,
-du réservoir de carburant (nombre, matériau, capacité)
+2.6
+
+Transmission: rapport de la boîte de vitesses et du pont, embrayage, vitesse
+maximale
+
+2.7
+
+Schéma du frein de service, du frein auxiliaire et du frein de stationnement
+avec l’indication des démultiplications et des surfaces effectives de freinage
+ou réception partielle-CE, selon l’annexe 7 de l’OETV
+
+2.8
+
+Représentation graphique ou description de la suspension, de la direction, du
+réservoir de carburant (nombre, matériau, capacité)
+
+2.9
+
 Attestation d’une expertise relative aux points d’ancrage des ceintures de
 sécurité, selon l’annexe 2 de l’OETV
+
+2.10
+
 Attestation d’une expertise du niveau sonore, selon l’annexe 6 de l’OETV
+
+2.11
+
 Attestation d’une expertise des gaz d’échappement, selon l’annexe 5 de
 l’OETV
-Attestation d’une expertise de la fumée produite par les moteurs diesel,
-selon l’annexe 5 de l’OETV
-Attestation d’une mesure de consommation de carburant pour les voitures
-de tourisme de la classe M1, conformément à l’art. 97, al. 4 et 5, OETV
+
+2.12
+
+Attestation d’une expertise de la fumée produite par les moteurs diesel, selon
+l’annexe 5 de l’OETV
+
+2.13
+
+Attestation d’une mesure de consommation de carburant pour les voitures de
+tourisme de la classe M1, conformément à l’art. 97, al. 4 et 5, OETV
+
+2.14
+
 Données destinées à la fiche d’entretien du système antipollution
-Attestation de l’homologation des télécommandes radio-électriques,
-conformément à l’art. 85, al. 3, OETV
+
+2.15
+
+Attestation de l’homologation des télécommandes radio-électriques, conformément à l’art. 85, al. 3, OETV
+
+3
+
 Autres données pour les motocycles, cyclomoteurs, quadricycles légers
 à moteur, quadricycles à moteur et tricycles à moteur
-Déclaration du constructeur attestant que le véhicule se prête à
-l’utilisation avec un side-car ou une remorque et indiquant les poids totaux ou les poids remorquables autorisés à cet effet
-Données permettant de décoder la désignation du type, le numéro du
-châssis et l’identification du moteur
-Caractéristiques du moteur, telles que genre de construction, cylindrée,
-alésage, course, compression, nature du carburant, suralimentation, etc.
-Diagramme de la courbe de puissance du moteur et de la courbe
-caractéristique du couple avec désignation du type de moteur et de la
-norme de mesure
-Cyclomoteurs avec le diagramme de la courbe de puissance nette du
-moteur établi par l’EMPA, à Dübendorf
-Données concernant le genre de déparasitage, selon l’annexe 12 de
-l’OETV
-Représentations graphiques du dispositif d’échappement et schéma du
-système d’admission, avec les cotes
+
+3.1
+
+Déclaration du constructeur attestant que le véhicule se prête à l’utilisation
+avec un side-car ou une remorque et indiquant les poids totaux ou les poids
+remorquables autorisés à cet effet
+
+3.2
+
+Données permettant de décoder la désignation du type, le numéro du châssis
+et l’identification du moteur
+
+3.3
+
+Caractéristiques du moteur, telles que genre de construction, cylindrée, alésage, course, compression, nature du carburant, suralimentation, etc.
+
+3.4
+
+Diagramme de la courbe de puissance du moteur et de la courbe caractéristique du couple avec désignation du type de moteur et de la norme de
+mesure
+Cyclomoteurs avec le diagramme de la courbe de puissance nette du moteur
+établi par l’EMPA, à Dübendorf
+
+3.5
+
+Données concernant le genre de déparasitage, selon l’annexe 12 de l’OETV
+
+3.6
+
+Représentations graphiques du dispositif d’échappement et schéma du système d’admission, avec les cotes
+
+3.7
+
 Transmission de la puissance: rapports de la boîte de vitesses et du pont,
 embrayage, vitesse maximale
-Schéma du frein de service, du frein auxiliaire et du frein de stationnement avec l’indication des démultiplications et des surfaces effectives de
-freinage ou réception partielle–CE, selon l’annexe 7 de l’OETV
-Représentation graphique ou description de la suspension, de la direction,
-du réservoir de carburant (nombre, matériau, capacité)
+
+24
 
 Réception par type des véhicules routiers
 
 741.511
 
+3.8
+
+Schéma du frein de service, du frein auxiliaire et du frein de stationnement
+avec l’indication des démultiplications et des surfaces effectives de freinage
+ou réception partielle-CE, selon l’annexe 7 de l’OETV
+
+3.9
+
+Représentation graphique ou description de la suspension, de la direction, du
+réservoir de carburant (nombre, matériau, capacité)
+
 3.10
-3.11
 
 Attestation d’une expertise du niveau sonore, selon l’annexe 6 de l’OETV
+
+3.11
+
 Attestation des gaz d’échappement selon l’annexe 5 de l’OETV
 
 4
 
-Autres données pour les voitures automobiles de travail, les chariots
-à moteur et les tracteurs agricoles
-Garantie pour le poids total autorisé de l’ensemble ou pour le poids
-remorquable autorisé, freiné ou non freiné
-Données permettant de décoder la désignation du type, le numéro du
-châssis et l’identification du moteur
-Caractéristiques du moteur, telles que genre de construction, cylindrée,
-alésage, course, compression, nature du carburant, suralimentation, etc.
-Diagramme de la courbe de puissance du moteur et de la courbe
-caractéristique du couple avec désignation du type de moteur et de la
-norme de mesure
-Données concernant le genre de déparasitage, selon l’annexe 12 de
-l’OETV
-Représentations graphiques du dispositif d’échappement et schéma du
-système d’admission, avec les cotes
-Transmission: rapport de la boîte de vitesses et du pont, embrayage,
-vitesse maximale
-Schéma du frein de service, du frein auxiliaire et du frein de stationnement avec l’indication des démultiplications et des surfaces effectives de
-freinage ou réception partielle–CE, selon l’annexe 7 de l’OETV
-Représentation graphique ou description de la suspension, de la direction,
-du réservoir de carburant (nombre, matériau, capacité)
-Attestation concernant l’arceau, le cadre ou la cabine de sécurité pour les
-véhicules agricoles, selon l’art. 153 de l’OETV
-Attestation d’une expertise du niveau sonore, selon l’annexe 6 de l’OETV
-Attestation d’une expertise de la fumée produite par les moteurs diesel,
-selon l’annexe 5 de l’OETV
-Attestation d’une expertise des gaz d’échappement selon l’annexe 5 de
-l’OETV (sauf pour les chariots à moteur et les tracteurs agricoles)
-Données destinées à la fiche d’entretien du système antipollution des
-moteurs à allumage par compression (sauf pour les chariots de travail
-agricoles)
+Autres données pour les voitures automobiles de travail,
+les chariots à moteur et les tracteurs agricoles
 
 4.1
+
+Garantie pour le poids total autorisé de l’ensemble ou pour le poids remorquable autorisé, freiné ou non freiné
+
 4.2
+
+Données permettant de décoder la désignation du type, le numéro du châssis
+et l’identification du moteur
+
 4.3
+
+Caractéristiques du moteur, telles que genre de construction, cylindrée, alésage, course, compression, nature du carburant, suralimentation, etc.
+
 4.4
 
+Diagramme de la courbe de puissance du moteur et de la courbe caractéristique du couple avec désignation du type de moteur et de la norme de mesure
+
 4.5
+
+Données concernant le genre de déparasitage, selon l’annexe 12 de l’OETV
+
 4.6
+
+Représentations graphiques du dispositif d’échappement et schéma du système d’admission, avec les cotes
+
 4.7
+
+Transmission: rapport de la boîte de vitesses et du pont, embrayage, vitesse
+maximale
+
 4.8
 
+Schéma du frein de service, du frein auxiliaire et du frein de stationnement
+avec l’indication des démultiplications et des surfaces effectives de freinage
+ou réception partielle-CE, selon l’annexe 7 de l’OETV
+
 4.9
+
+Représentation graphique ou description de la suspension, de la direction, du
+réservoir de carburant (nombre, matériau, capacité)
+
 4.10
+
+Attestation concernant l’arceau, le cadre ou la cabine de sécurité pour les
+véhicules agricoles, selon l’art. 153 de l’OETV
+
 4.11
+
+Attestation d’une expertise du niveau sonore, selon l’annexe 6 de l’OETV
+
 4.12
+
+Attestation d’une expertise de la fumée produite par les moteurs diesel, selon
+l’annexe 5 de l’OETV
+
 4.13
+
+Attestation d’une expertise des gaz d’échappement selon l’annexe 5 de
+l’OETV (sauf pour les chariots à moteur et les tracteurs agricoles)
+
 4.14
 
-5
-5.1
-5.2
-5.3
-5.4
-
-Autres données pour les remorques
-Garantie quant à la capacité de charge des essieux
-Charge du timon et force de traction du timon, de la fourche d’attelage et
-du dispositif d’attelage (boule/anneau)
-Vitesse maximale autorisée
-Données permettant de décoder la désignation du type et le numéro du
-châssis
+Données destinées à la fiche d’entretien du système antipollution des
+moteurs à allumage par compression (sauf pour les chariots de travail agricoles)
 
 25
 
 741.511
 
-5.5
-
-5.6
-5.7
-6
-6.1
-6.2
-6.3
-
-6.4
-6.5
-6.6
-6.7
-
 Circulation routière
 
+5
+
+Autres données pour les remorques
+
+5.1
+
+Garantie quant à la capacité de charge des essieux
+
+5.2
+
+Charge du timon et force de traction du timon, de la fourche d’attelage et du
+dispositif d’attelage (boule/anneau)
+
+5.3
+
+Vitesse maximale autorisée
+
+5.4
+
+Données permettant de décoder la désignation du type et le numéro du châssis
+
+5.5
+
 Schéma du frein de service et du frein de stationnement, avec l’indication
-des démultiplications et des surfaces effectives de freinage ou réception
-partielle–CE, selon l’annexe 2 de l’OETV
+des démultiplications et des surfaces effectives de freinage ou réception partielle–CE, selon l’annexe 2 de l’OETV
+
+5.6
+
 Représentation graphique ou description de la suspension
-Attestation d’une expertise des gaz d’échappement pour les moteurs de
-travail construits selon l’annexe 5 de l’OETV
+
+5.7
+
+Attestation d’une expertise des gaz d’échappement pour les moteurs de travail construits selon l’annexe 5 de l’OETV
+
+6
+
 Véhicules électriques
+
+6.1
+
 Puissance du moteur: diagramme de la puissance continue
-Transmission: rapports de la boîte de vitesses et du pont, embrayage,
-vitesse maximale
-Schéma du frein de service, du frein auxiliaire et du frein de stationnement avec l’indication des démultiplications et des surfaces effectives de
-freinage ou réception partielle–CE, selon l’annexe 7 de l’OETV
+
+6.2
+
+Transmission: rapports de la boîte de vitesses et du pont, embrayage, vitesse
+maximale
+
+6.3
+
+Schéma du frein de service, du frein auxiliaire et du frein de stationnement
+avec l’indication des démultiplications et des surfaces effectives de freinage
+ou réception partielle-CE, selon l’annexe 7 de l’OETV
+
+6.4
+
 Représentation graphique ou description de la suspension, de la direction
-Attestation d’une expertise des ceintures de sécurité et de leurs points
-d’ancrage, selon l’annexe 2 de l’OETV
+
+6.5
+
+Attestation d’une expertise des ceintures de sécurité et de leurs points d’ancrage, selon l’annexe 2 de l’OETV
+
+6.6
+
 Attestation d’une expertise du niveau sonore, selon l’annexe 6 de l’OETV
+
+6.7
+
 Attestation quant à la sécurité électrique des dispositions OMBT, selon
 l’art. 51 de l’OETV
 
@@ -1796,10 +1884,10 @@ Réception par type des véhicules routiers
 
 741.511
 
-Annexe 559
+Annexe 557
 (art. 8)
 
-59
+57
 
 Abrogée par le ch. II al. 3 de l’O du 6 sept. 2000 (RO 2000 2291).
 
