@@ -4,8 +4,8 @@ sr: "172.221.105"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/307_307_307"
 title: "Ordinanza del 18 dicembre 1996 sullo stipendio dei funzionari fuori classe"
 lang: "it"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/307_307_307/20000101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-307_307_307-20000101-it-pdf-a.pdf"
+version: "2001-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/307_307_307/20010101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-307_307_307-20010101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinanza
 sullo stipendio dei funzionari fuori classe
-del 18 dicembre 1996 (Stato 8 febbraio 2000)
+del 18 dicembre 1996 (Stato 28 dicembre 2000)
 
 Il Consiglio federale svizzero,
 visto l’articolo 36 capoverso 2 dell’ordinamento dei funzionari1,
@@ -94,16 +94,16 @@ Aumento ordinario dello stipendio
 L’aumento ordinario dello stipendio ammonta a 5628 franchi l’anno, sino al raggiungimento dell’importo massimo della categoria corrispondente.
 Art. 53
 
-Deroghe valide per il 2000 per gli effettivi dell’amministrazione
+Deroghe valide per il 2001 per gli effettivi dell’amministrazione
 generale della Confederazione
 
-1 La deduzione conformemente all’articolo 2 capoverso 1 lettera a è di 20 262 fran-
+1 La deduzione conformemente all’articolo 2 capoverso 1 lettera a è di 20 667 fran-
 
 chi.
-2 L’aumento conformemente all’articolo 2 capoverso 1 lettera b è di 9473 franchi.
-3 Per il 2000, l’aumento ordinario dello stipendio conformemente all’articolo 4 è di
+2 L’aumento conformemente all’articolo 2 capoverso 1 lettera b è di 9663 franchi.
+3 Per il 2001, l’aumento ordinario dello stipendio conformemente all’articolo 4 è di
+4362 franchi.
 
-4276 franchi.
 Art. 6
 
 Diritto previgente: abrogazione
@@ -120,5 +120,5 @@ La presente ordinanza entra in vigore il 1° gennaio 1997.
 
 2
 
-Nuovo testo giusta il n. I dell’O del 20 dic. 1999 (RU 2000 267).
+Nuovo testo giusta il n. I dell’O dell’11 dic. 2000 (RU 2000 2959).
 [RU 1991 1407 1642]
