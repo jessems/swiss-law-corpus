@@ -4,8 +4,8 @@ sr: "632.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/466_466_466"
 title: "Ordonnance du 29 janvier 1997 fixant les droits de douane préférentiels en faveur des pays en développement (Ordonnance sur les préférences tarifaires)"
 lang: "fr"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/466_466_466/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-466_466_466-20020101-fr-pdf-a.pdf"
+version: "2002-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/466_466_466/20020501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-466_466_466-20020501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ en faveur des pays en développement
 632.911
 
 (Ordonnance sur les préférences tarifaires)
-du 29 janvier 1997 (Etat le 28 décembre 2001)
+du 29 janvier 1997 (Etat le 7 mai 2002)
 
 Le Conseil fédéral suisse,
 vu l’arrêté fédéral du 9 octobre 19811, sur les préférences tarifaires,
@@ -225,8 +225,7 @@ Régime tarifaire en faveur des pays en voie de développement
 
 Abrogation et modification du droit en vigueur
 
-1. L’ordonnance du 26 mai 198212 fixant les droits de douane préférentiels en
-faveur des pays en développement est abrogée.
+1. L’ordonnance du 26 mai 198212 fixant les droits de douane préférentiels en faveur des pays en développement est abrogée.
 2. L’ordonnance du 18 octobre 199513 réglant les contributions à l’exportation de
 produits agricoles transformés est modifiée comme suit:
 Art. 1, al. 214
@@ -263,9 +262,9 @@ Annexe 117
 17
 
 Cette annexe et ses modifications ne sont pas reproduites au RS. Des tirés à part peuvent
-être obtenus auprès de l’Office fédéral des constructions et de la logistique, 3000 Berne
-(voir RO 1997 469, 1998 1592 art. 4, 1999 314 art. 7 1514 art. 4 3582 art. 1er,
-2001 2091 annexe ch. 12).
+être obtenus auprès de la Direction générale des douanes ou de l’Office fédéral des
+constructions et de la logistique, diffusion des publications, 3003 Berne (voir RO 1997
+469, 1998 1592 art. 4, 1999 314 art. 7 1514 art. 4 3582 art. 1, 2001 2091 annexe ch. 12).
 
 5
 
@@ -278,9 +277,8 @@ Annexe 218
 Partie 1: Répertoire des pays et territoires en développement
 Europe
 Gibraltar
-Macédoine
-
 Malte
+
 Yougoslavie, République fédérale
 
 Etats de la CEI
@@ -318,6 +316,7 @@ Gabon
 Gambie
 Ghana
 Guinée
+
 18
 
 6
@@ -347,8 +346,8 @@ Somalie
 
 Mise à jour selon le ch. I des O du 28 sept. 1998 (RO 1998 2679), du 14 juin 1999
 (RO 1999 1694), du 5 oct. 1998 (RO 1999 3584), le ch. II de l’O du 31 janv. 2001
-(RO 2001 720) et le ch. I de l'O du 21 nov. 2001, en vigueur depuis le 1er janv. 2002
-(RO 2001 3380).
+(RO 2001 720), le ch. I de l’O du 21 nov. 2001 (RO 2001 3380) et le ch. III de l'O du 15
+juin 2001, en vigueur depuis le 1er mai 2002 (RO 2002 740).
 
 632.911
 
@@ -849,8 +848,7 @@ Sucres et sucreries
 1701.9100
 1701.9991
 
-Dans les échanges, avec la Bosnie et Herzégovine et l’Albanie, de produits des
-numéros du tarif mentionnés dans l’annexe 3, partie 2, les tarifs valables avant le
+Dans les échanges, avec la Bosnie et Herzégovine et l’Albanie, de produits des numéros du tarif mentionnés dans l’annexe 3, partie 2, les tarifs valables avant le
 1er janvier 2002 restent applicables.
 
 12

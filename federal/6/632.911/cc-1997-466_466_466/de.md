@@ -4,8 +4,8 @@ sr: "632.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/466_466_466"
 title: "Verordnung vom 29. Januar 1997 über die Präferenz-Zollansätze zugunsten der Entwicklungsländer (Zollpräferenzenverordnung)"
 lang: "de"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/466_466_466/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-466_466_466-20020101-de-pdf-a.pdf"
+version: "2002-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/466_466_466/20020501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-466_466_466-20020501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ zugunsten der Entwicklungsländer
 632.911
 
 (Zollpräferenzenverordnung)
-vom 29. Januar 1997 (Stand am 28. Dezember 2001)
+vom 29. Januar 1997 (Stand am 7. Mai 2002)
 
 Der Schweizerische Bundesrat,
 gestützt auf den Zollpräferenzenbeschluss vom 9. Oktober 19811,
@@ -265,7 +265,6 @@ Gibraltar
 Jugoslawien, Bundesrepublik
 
 Malta
-Mazedonien
 
 GUS-Staaten
 Armenien
@@ -337,8 +336,8 @@ Tansania
 
 Bereinigt gemäss Ziff. I der V vom 28. Sept. 1998 (AS 1998 2679), der V vom
 14. Juni 1999 (AS 1999 1694), der V vom 5. Okt. 1999 (AS 1999 3584), Ziff. II
-der V vom 31. Jan. 2001 (AS 2001 720) und Ziff. I der V vom 21. Nov. 2001, in Kraft
-seit 1. Jan. 2002 (AS 2001 3380).
+der V vom 31. Jan. 2001 (AS 2001 720), Ziff. I der V vom 21. Nov. 2001(AS 2001
+3380) und Ziff. III 2 der V vom 15. Juni 2002, in Kraft seit 1. Mai 2002 (AS 2002 740).
 
 632.911
 
