@@ -4,8 +4,8 @@ sr: "916.357.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/215"
 title: "Ordinanza dell'UFAG del 30 marzo 1999 concernente l'importazione di burro"
 lang: "it"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/215/20000101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-215-20000101-it-pdf-a.pdf"
+version: "2000-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/215/20000715/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-215-20000715-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,10 +14,10 @@ concernente l’importazione di burro
 
 916.357.1
 
-del 30 marzo 1999 (Stato 25 gennaio 2000)
+del 30 marzo 1999 (Stato 25 luglio 2000)
 
 L’Ufficio federale dell’agricoltura,
-visto l’articolo 42 capoversi 1 e 3 della legge sull’agricoltura 1,
+visto l’articolo 42 capoversi 1 e 3 della legge sull’agricoltura1,
 ordina:
 
 Art. 1
@@ -26,7 +26,7 @@ Attribuzione di quote di contingente doganale ai produttori di burro
 
 1 Ai produttori di burro è assegnata una quota di 1000 tonnellate del contingente
 
-doganale parziale n. 07.41. 2
+doganale parziale n. 07.41.2
 2 Sono attribuite quote di contingente doganale parziale ai produttori di burro che
 ritirano panna o burro da centri locali di valorizzazione al fine della fabbricazione di
 mescolanze di burro e burro disidratato.
@@ -66,7 +66,7 @@ RU 1999 1440
 1
 RS 910.1
 2
-Nuovo testo giusta il n. II dell’O dell’UFAG del 17 dic. 1999 (RU2000 180).
+Nuovo testo giusta il n. II dell’O dell’UFAG del 17 dic. 1999 (RU 2000 180).
 
 1
 
@@ -81,10 +81,9 @@ Inoltro delle domande
 1 Le domande vanno inoltrate entro il 30 novembre precedente l’inizio del periodo
 
 di contingentamento all’Ufficio federale dell’agricoltura (Ufficio federale), indicando la prestazione fornita all’interno del Paese.
-2 La
-
-notifica delle prestazioni all’interno del Paese può aver luogo attraverso
+2 La notifica delle prestazioni all’interno del Paese può aver luogo attraverso
 l’organizzazione dei fabbricanti di burro.
+
 Art. 6
 
 Importazione di altre materie grasse del latte
@@ -101,13 +100,14 @@ Art. 8
 
 Modifica del diritto vigente
 
-L’allegato 4 cifra 4 del disciplinamento del mercato: latticini, numero 07.4 dell’ordinanza del 7 dicembre 1998 3 sulle importazioni agricole è modificato come segue:
-...
-Art. 9
+L’allegato 4 cifra 4 del disciplinamento del mercato: latticini, numero 07.4 dell’ordinanza del 7 dicembre 19983 sulle importazioni agricole è modificato come segue:
+...4
+Art. 95
 
 Disposizione transitoria
 
-Le domande relative al 1999 vanno inoltrate entro il 31 maggio 1999 all’Ufficio federale, indicando la prestazione fornita all’interno del Paese.
+L’aumento di 2000 tonnellate del contingente doganale 07.41 applicabile dal 15
+luglio 2000 è assegnato ai produttori di burro giusta l’articolo 1 capoverso 3.
 Art. 10
 
 Entrata in vigore
@@ -115,7 +115,11 @@ Entrata in vigore
 La presente ordinanza entra in vigore il 1° maggio 1999.
 
 3
+4
+5
 
 2
 
 RS 916.01. La modificazione qui appresso è inserita nel testo menzionato.
+Questo numero ha ora un nuovo testo.
+Nuovo testo giusta il n. II dell'O dell'UFAG del 6 lug. 2000 (RU 2000 1885).
