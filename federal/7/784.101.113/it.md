@@ -4,8 +4,8 @@ sr: "784.101.113"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/480_480_480"
 title: "Ordinanza dell'UFCOM del 9 dicembre 1997 sui servizi di telecomunicazione e gli elementi d'indirizzo"
 lang: "it"
-version: "1999-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/19991001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-480_480_480-19991001-it-pdf-a.pdf"
+version: "2000-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20000501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20000501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,15 +13,16 @@ format: "pdf"
 Ordinanza
 dell’Ufficio federale delle comunicazioni sui servizi
 di telecomunicazione e gli elementi d’indirizzo
-del 9 dicembre 1997 (Stato 5 ottobre 1999)
+del 9 dicembre 1997 (Stato 25 aprile 2000)
 
 L’Ufficio federale delle comunicazioni,
-visto l’articolo 11 capoversi 2 e 28 della legge del 30 aprile 19971 sulle telecomunicazioni;
+visto l’articolo 11 capoverso 2 e 28 della legge del 30 aprile 19971 sulle telecomunicazioni;
 visti gli articoli 19 capoverso 4, 21 capoverso 2, 35 capoverso 1 e 63 capoverso 1
 dell’ordinanza del 6 ottobre 19972 sui servizi di telecomunicazione;
 visti gli articoli 2 capoverso 1, 18 capoverso 1, 32 e 52 capoverso 1 dell’ordinanza
 del 6 ottobre 19973 concernente gli elementi d’indirizzo nel settore delle telecomunicazioni,
 ordina:
+
 Art. 1
 La lista delle prescrizioni tecniche e amministrative relative ai servizi di telecomunicazione figura nell’allegato 1.
 Art. 2
@@ -53,6 +54,7 @@ telecomunicazione5
 2.
 
 3.
+4.
 
 4
 5
@@ -63,13 +65,14 @@ Technische Vorschriften für Zugang zu und Interkonnektion von elektronischen Ve
 Technische und administrative Vorschriften zur Dienstqualität der
 Grundversorgung / Prescriptions techniques et administratives concernant la
 qualité du service universel
-Prescrizioni tecniche e amministrative sull’istradamento e sull’identificazione
-dell’ubicazione delle chiamate d'emergenza
+Prescrizioni tecniche e amministrative sull’istradamento e sull’identificazione dell’ubicazione delle chiamate d'emergenza
+Prescrizioni tecniche e amministrative relative alle interfacce delle reti di
+telecomunicazione
 
-Aggiornato dal n. I dell'O dell’UFCOM del 15 dic. 1998, in vigore dal 1° febbraio 1999
-(RU 1999 600).
+Aggiornato dal n. I dell'O dell’UFCOM del 15 dic. 1998 (RU 1999 600) e del 17 apr.
+2000 (RU 2000 1056).
 Il testo delle prescrizioni tecniche e amministrative non è pubblicato nella RU. Può essere
-ottenuto presso l'Ufficio federale delle comunicazioni, Zukunftsstrasse 44, Casella
+ottenuto presso l’Ufficio federale delle comunicazioni, Rue de l'Avenir 44, casella
 postale, 2501 Bienne.
 
 Servizi di telecomunicazione e elementi d’indirizzo
@@ -78,18 +81,40 @@ Servizi di telecomunicazione e elementi d’indirizzo
 Allegato 26
 (art. 2)
 
-Piani nazionali di numerazione e prescrizioni tecniche e
-amministrative relative agli elementi d’indirizzo7
+Piani nazionali di numerazione e prescrizioni tecniche
+e amministrative relative agli elementi d’indirizzo7
 1.
+
+Piano di numerazione E.164/1998 (3a edizione)8
+
 2.
 3.
 4.
 5.
 
+Piano di numerazione E.164/2002 (3a edizione)9
+Piano di numerazione F.6910
+Piano di numerazione X.12111
+Technische und administrative Vorschriften betreffend die Verwendung von
+Kennzahlen ohne formelle Zuteilung / Prescriptions techniques et administratives concernant l’utilisation d’indicatifs sans attribution formelle
+
 6.
 
+Technische und administrative Vorschriften betreffend die Verwendung von
+Kurznummern ohne formelle Zuteilung / Prescriptions techniques et administratives concernant l’utilisation de numéros courts sans attribution formelle
+
 7.
+
+Vorschriften über die Verwaltung der Kommunikationsparameter / Prescriptions de gestion des paramètres de communication (2a edizione)
+
 8.
+
+Technische und administrative Vorschriften für die Aufteilung der E.164
+Nummern / Prescriptions techniques et administratives concernant la répartition des numéros E.164 (3a edizione)
+Prescrizioni tecniche e amministrative relative all'utilizzazione di numeri di
+chiamata senza attribuzione formale
+
+9.
 
 6
 7
@@ -99,25 +124,13 @@ amministrative relative agli elementi d’indirizzo7
 10
 11
 
-Piano di numerazione E.164/19988
-Piano di numerazione E.164/20019
-Piano di numerazione F.6910
-Piano di numerazione X.12111
-Technische und administrative Vorschriften betreffend die Verwendung von
-Kennzahlen ohne formelle Zuteilung / Prescriptions techniques et administratives concernant l’utilisation d’indicatifs sans attribution formelle
-Technische und administrative Vorschriften betreffend die Verwendung von
-Kurznummern ohne formelle Zuteilung / Prescriptions techniques et administratives concernant l’utilisation de numéros courts sans attribution formelle
-Vorschriften über die Verwaltung der Kommunikationsparameter / Prescriptions de gestion des paramètres de communication
-Technische und administrative Vorschriften für die Aufteilung der E.164
-Nummern / Prescriptions techniques et administratives concernant la
-répartition des numéros E.164
-
-Aggiornato dal n. I dell'O dell’UFCOM del 15 dic. 1998 (RU 1999 600) e del 1° sett.
-1999, in vigore dal 1° ott. 1999 (RU 1999 2470).
+Aggiornato dal n. I dell'O dell’UFCOM del 15 dic. 1998 (RU 1999 600), del 1° sett. 1999
+(RU 1999 2470), del 5 nov. 1999 (RU 1999 3589) e del 17 apr. 2000 (RU 2000 1056).
 Il testo dei piani nazionali di numerazione e delle prescrizioni tecniche e amministrative
-non è pubblicato nella RU. Può essere ottenuto presso l'Ufficio federale delle comunicazioni, Zukunftsstrasse 44, Casella postale, 2501 Bienne.
-Approvato dalla Commissione federale delle comunicazioni il 9 dic. 1998.
-Approvato dalla Commissione federale delle comunicazioni il 9 dic. 1998.
+non è pubblicato nella RU. Può essere ottenuto presso l’Ufficio federale delle
+comunicazioni, Rue de l'Avenir 44, casella postale, 2501 Bienne.
+Approvato dalla Commissione federale delle comunicazioni il 25 ottobre 1999.
+Approvato dalla Commissione federale delle comunicazioni il 25 ottobre 1999.
 Approvato dalla Commissione federale delle comunicazioni il 9 dic. 1997.
 Approvato dalla Commissione federale delle comunicazioni il 9 dic. 1997.
 
