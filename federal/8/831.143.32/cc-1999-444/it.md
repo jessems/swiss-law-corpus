@@ -4,8 +4,8 @@ sr: "831.143.32"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/444"
 title: "Ordinanza del 1° ottobre 1999 sull'Ufficio centrale di compensazione, sulla Cassa federale di compensazione, sulla Cassa svizzera di compensazione e sull'Ufficio AI per assicurati all'estero (Ordinanza UCC)"
 lang: "it"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/444/20000101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-444-20000101-it-pdf-a.pdf"
+version: "2001-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/444/20010701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-444-20010701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,12 +18,13 @@ e sull’Ufficio AI per assicurati all’estero
 831.143.32
 
 (Ordinanza UCC)
-del 1° ottobre 1999 (Stato 23 novembre 1999)
+del 1° ottobre 1999 (Stato 26 giugno 2001)
 
 Il Dipartimento federale delle finanze,
 visti gli articoli 110 capoverso 2, 113 capoverso 2 e 175 capoverso 1 dell’ordinanza
 del 31 ottobre 19471 sull’assicurazione per la vecchiaia e per i superstiti (OAVS);
-visto l’articolo 43 dell’ordinanza del 17 gennaio 19612 sull’assicurazione per l’invalidità (OAI);
+visto l’articolo 43 dell’ordinanza del 17 gennaio 19612 sull’assicurazione per
+l’invalidità (OAI);
 d’intesa con il Dipartimento federale degli affari esteri e con il Dipartimento federale
 dell’interno,
 ordina:
@@ -41,20 +42,18 @@ Art. 2
 Compiti
 
 I compiti dell’Ufficio centrale di compensazione sono stabiliti nell’articolo 71 della
-legge federale del 20 dicembre 19463 sull’assicurazione per la vecchiaia e per i
-superstiti (LAVS) e nell’articolo 174 OAVS, quelli della CFC e della CSC nell’articolo 62 LAVS e quelli dell’UAI nell’articolo 57 della legge federale del 19
-giugno 1959 4 sull’assicurazione per l’invalidità (LAI) e nell’articolo 41 OAI.
+legge federale del 20 dicembre 19463 sull’assicurazione per la vecchiaia e per i superstiti (LAVS) e nell’articolo 174 OAVS, quelli della CFC e della CSC nell’articolo 62 LAVS e quelli dell’UAI nell’articolo 57 della legge federale del
+19 giugno 19594 sull’assicurazione per l’invalidità (LAI) e nell’articolo 41 OAI.
 
 RU 1999 2822
-RS 831.101
-RS 831.201
-RS 831.10
-RS 831.20
-
 1
+RS 831.101
 2
+RS 831.201
 3
+RS 831.10
 4
+RS 831.20
 
 1
 
@@ -66,13 +65,9 @@ Assicurazione per la vecchaia e i superstiti
 
 Organizzazione
 
-1 L’UCC si articola in Direzione, Unità e Ispettorato interno. La Segreteria del
+1 L’UCC si articola in Direzione, Unità e Ispettorato interno. ...5
+2 La struttura e le competenze delle Unità nonché la collaborazione tra esse sono disciplinate nel regolamento interno dell’UCC.
 
-Consiglio d’amministrazione del Fondo di compensazione dell’AVS dipende
-amministrativamente dall’UCC.
-2 La struttura e le competenze delle Unità nonché la collaborazione tra esse sono
-
-disciplinate nel regolamento interno dell’UCC.
 Art. 4
 
 Supplenza
@@ -84,8 +79,7 @@ Art. 5
 Servizio del personale
 
 L’UCC gestisce un proprio servizio del personale. L’Amministrazione federale delle
-finanze disciplina le competenze dei capi dell’UCC nelle questioni relative al
-personale.
+finanze disciplina le competenze dei capi dell’UCC nelle questioni relative al personale.
 Art. 6
 
 Revisione e vigilanza materiale
@@ -96,8 +90,8 @@ della CSC e dell’UAI da parte dell’Ufficio federale delle assicurazioni soci
 (UFAS).
 
 Sezione 2:
-Disposizioni concernenti l’Ufficio centrale di compensazione, la CSC
-e l’UAI
+Disposizioni concernenti l’Ufficio centrale di compensazione,
+la CSC e l’UAI
 Art. 7
 
 Uffici ausiliari e Servizi AVS/AI
@@ -108,20 +102,20 @@ Svizzeri all’estero, le rappresentanze svizzere all’estero fungono da uffici
 della CSC e dell’UAI. D’intesa con il Dipartimento federale degli affari esteri
 (DFAE), la CSC e l’UAI impartiscono istruzioni generali ai loro uffici ausiliari.
 2 Il Fondo di compensazione si assume le spese amministrative delle rappresentanze
-
 svizzere all’estero, risultanti dalla loro attività di uffici ausiliari. D’intesa con il
 DFAE, l’UFAS fissa l’indennità annua versata a tale titolo.
-3 D’intesa con l’UFAS, l’UCC presenta ogni anno un rendiconto delle spese da
+3 D’intesa con l’UFAS, l’UCC presenta ogni anno un rendiconto delle spese da addebitare al Fondo di compensazione giusta gli articoli 95 LAVS6, 81 LAI7 e 29 della
+legge federale del 25 settembre 19528 sulle indennità di perdita di guadagno in caso
+di servizio militare, servizio civile o servizio di protezione civile (LIPG).
 
-addebitare al Fondo di compensazione giusta gli articoli 95 LAVS5, 81 LAI6 e 29
-della legge federale del 25 settembre 19527 sulle indennità di perdita di guadagno in
-caso di servizio militare, servizio civile o servizio di protezione civile (LIPG).
 5
 6
 7
+8
 
 2
 
+Per. abrogato dal n. I dell’O del 23 mag. 2001 (RU 2001 1579).
 RS 831.10
 RS 831.20
 RS 834.1
@@ -131,12 +125,10 @@ RS 834.1
 Ordinanza UCC
 
 4 La revisione degli uffici della CSC e dell’UAI si conforma alle direttive relative
+all’ispezione delle ambasciate e dei consolati, emanate dal DFAE e dal Controllo federale delle finanze. La revisione dei servizi AVS/AI ai sensi dell’articolo 3 capoverso 2 dell’ordinanza del 26 maggio 19619 concernente l’assicurazione facoltativa
+per la vecchiaia, i superstiti e l’invalidità degli svizzeri all’estero (OAF) è assunta
+dalla CSC.
 
-all’ispezione delle ambasciate e dei consolati, emanate dal DFAE e dal Controllo
-federale delle finanze. La revisione dei servizi AVS/AI ai sensi dell’articolo 3
-capoverso 2 dell’ordinanza del 26 maggio 19618 concernente l’assicurazione
-facoltativa per la vecchiaia, i superstiti e l’invalidità degli svizzeri all’estero (OAF) è
-assunta dalla CSC.
 Art. 8
 
 Uso di edifici della Confederazione; beni mobili
@@ -145,10 +137,9 @@ Uso di edifici della Confederazione; beni mobili
 
 di edifici della Confederazione.
 2 Il Fondo di compensazione è proprietario dei beni mobili in possesso dell’UCC.
-
 L’acquisto, la ripresa e l’alienazione di questi beni avvengono per il tramite degli
 uffici federali competenti secondo l’elenco dei servizi degli acquisti. L’inventario è
-tenuto conformemente agli articoli 9-13 dell’ordinanza dell’11 giugno 19909 sulle
+tenuto conformemente agli articoli 9–13 dell’ordinanza dell’11 giugno 199010 sulle
 finanze della Confederazione (OFC).
 
 Sezione 3: Disposizioni concernenti la CFC
@@ -156,10 +147,9 @@ Art. 9
 
 Affiliazione alla Cassa
 
-1 In virtù dell’articolo 111 primo periodo OAVS e dell’articolo 2 capoversi 1 - 3
+1 In virtù dell’articolo 111 primo periodo OAVS e dell’articolo 2 capoversi 1–3
 
-della legge del 21 marzo 199710 sull’organizzazione del Governo e
-dell’Amministrazione (LOGA) sono affiliati alla Cassa federale di compensazione:
+della legge del 21 marzo 199711 sull’organizzazione del Governo e dell’Amministrazione (LOGA) sono affiliati alla Cassa federale di compensazione:
 a.
 
 il Consiglio federale;
@@ -193,9 +183,9 @@ delle finanze.
 2 D’intesa con il Controllo federale delle finanze e l’UFAS, la CFC può affidare a
 
 uffici di revisione esterni il compito di controllare determinati datori di lavoro.
-8
 9
 10
+11
 
 RS 831.111
 RS 611.01
@@ -214,17 +204,11 @@ Spese amministrative della CFC
 1 Le spese amministrative della CFC sono fissate dall’UCC e iscritte nel preventivo
 
 della CFC.
-2 Le
+2 Le organizzazioni, istituzioni e persone affiliate alla CFC giusta l’articolo 9 capoversi 1 lettera d, 2 e 3 rimborsano alla CFC le spese amministrative da esse causate.
+3 Gli eventuali sussidi del Fondo di compensazione dell’AVS alle spese amministra-
 
-organizzazioni, istituzioni e persone affiliate alla CFC giusta l’articolo 9
-capoversi 1 lettera d, 2 e 3 rimborsano alla CFC le spese amministrative da esse
-causate.
-
-3 Gli
-
-eventuali sussidi del Fondo di compensazione dell’AVS alle spese
-amministrative, versati conformemente all’articolo 158 OAVS, devono essere
-restituiti dalla CFC, via UCC, alla Confederazione.
+tive, versati conformemente all’articolo 158 OAVS, devono essere restituiti dalla
+CFC, via UCC, alla Confederazione.
 
 Sezione 4: Disposizioni finali
 Art. 12
@@ -234,14 +218,13 @@ Diritto previgente: abrogazione
 Sono abrogate:
 a.
 
-l’ordinanza del 24 giugno 199411 sull’organizzazione dell’Ufficio centrale di
+l’ordinanza del 24 giugno 199412 sull’organizzazione dell’Ufficio centrale di
 compensazione, della Cassa svizzera di compensazione e dell’Ufficio AI per
 assicurati all’estero (Ordinanza UCC);
 
 b.
 
-l’ordinanza del 7 maggio 199112 sulla Cassa federale di compensazione
-(Ordinanza CFC).
+l’ordinanza del 7 maggio 199113 sulla Cassa federale di compensazione (Ordinanza CFC).
 
 Art. 13
 
@@ -253,8 +236,8 @@ Entrata in vigore
 2 L’articolo 7 capoverso 4 secondo periodo entra in vigore il 1° novembre 1999.
 3 L’articolo 11 capoverso 3 entra in vigore il 1° gennaio 2000.
 
-11
 12
+13
 
 4
 

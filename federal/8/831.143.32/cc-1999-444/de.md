@@ -4,8 +4,8 @@ sr: "831.143.32"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/444"
 title: "Verordnung vom 1. Oktober 1999 über die Zentrale Ausgleichsstelle, die Eidgenössische Ausgleichskasse, die Schweizerische Ausgleichskasse und die IV-Stelle für Versicherte im Ausland (ZAS-Verordnung)"
 lang: "de"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/444/20000101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-444-20000101-de-pdf-a.pdf"
+version: "2001-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/444/20010701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-444-20010701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,12 +15,13 @@ Verordnung
 Ausgleichskasse, die Schweizerische Ausgleichskasse
 und die IV-Stelle für Versicherte im Ausland
 (ZAS-Verordnung)
-vom 1. Oktober 1999 (Stand am 23. November 1999)
+vom 1. Oktober 1999 (Stand am 26. Juni 2001)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf die Artikel 110 Absatz 2, 113 Absatz 2 und 175 Absatz 1 der Verordnung
 vom 31. Oktober 19471 über die Alters und Hinterlassenenversicherung (AHVV),
-und Artikel 43 der Verordnung vom 17. Januar 19612 über die Invalidenversicherung (IVV);
+und Artikel 43 der Verordnung vom 17. Januar 19612
+über die Invalidenversicherung (IVV);
 sowie im Einvernehmen mit dem Eidgenössischen Departement für auswärtige
 Angelegenheiten und dem Eidgenössischen Departement des Innern,
 verordnet:
@@ -46,21 +47,21 @@ Art. 3
 
 Organisation
 
-1 Die ZAS gliedert sich in die Geschäftsleitung, die Einheiten
+1 Die ZAS gliedert sich in die Geschäftsleitung, die Einheiten und das Interne In-
 
-und das Interne
-Inspektorat. Die Geschäftsstelle des Verwaltungsrates des Ausgleichsfonds der AHV
-ist ihr administrativ zugeordnet.
+spektorat. ...5
+
 AS 1999 2822
-SR 831.101
-SR 831.201
-SR 831.10
-SR 831.20
-
 1
+SR 831.101
 2
+SR 831.201
 3
+SR 831.10
 4
+SR 831.20
+5
+Zweiter Satz aufgehoben durch Ziff. I der V vom 23. Mai 2001 (AS 2001 1579).
 
 1
 
@@ -110,14 +111,15 @@ vertretungen, die durch die Tätigkeit als Hilfsstellen verursacht werden. Das B
 setzt die jährlich zu erbringende Kostenvergütung im Einvernehmen mit dem EDA
 fest.
 3 Die ZAS erstellt im Einvernehmen mit dem BSV jährlich eine Abrechnung über
-die Kosten, die dem Ausgleichsfonds nach Artikel 95 AHVG5, Artikel 81 IVG6 und
-Artikel 29 des Bundesgesetzes vom 25. September 19527 über die Erwerbsersatzordnung für Dienstleistende in Armee, Zivildienst und Zivilschutz (EOG) zu belasten sind.
+
+die Kosten, die dem Ausgleichsfonds nach Artikel 95 AHVG6, Artikel 81 IVG7 und
+Artikel 29 des Bundesgesetzes vom 25. September 19528 über die Erwerbsersatzordnung für Dienstleistende in Armee, Zivildienst und Zivilschutz (EOG) zu belasten sind.
 4 Die Revision der Hilfsstellen der SAK und der IVST richtet sich nach den vom
 EDA und von der Eidgenössischen Finanzkontrolle erlassenen Richtlinien für die
 
-5
 6
 7
+8
 
 2
 
@@ -130,7 +132,7 @@ SR 834.1
 ZAS-Verordnung
 
 Inspektion der Botschaften und Konsulate. Die Revision der AHV/IV-Dienste im
-Sinne von Artikel 3 Abs. 2 der Verordnung vom 26. Mai 19618 über die freiwillige
+Sinne von Artikel 3 Abs. 2 der Verordnung vom 26. Mai 19619 über die freiwillige
 Alters-, Hinterlassenen- und Invalidenversicherung für Auslandschweizer (VFV)
 wird von der SAK wahrgenommen.
 Art. 8
@@ -144,7 +146,7 @@ eine jährliche Entschädigung.
 
 lien. Die Beschaffung, der Rückschub und die Veräusserung erfolgen über die nach
 Einkaufsstellenverzeichnis zuständigen Bundesstellen. Die Inventarführung richtet
-sich nach den Artikeln 9–13 der Finanzhaushaltsverordnung vom 11. Juni 19909
+sich nach den Artikeln 9–13 der Finanzhaushaltsverordnung vom 11. Juni 199010
 (FHV).
 
 3. Abschnitt: Bestimmungen betreffend die EAK
@@ -152,10 +154,10 @@ Art. 9
 
 Kassenzugehörigkeit
 
-1 Der EAK sind gestüzt auf Artikel 111 erster Satz AHVV und Artikel 2 Absätze 1–
+1 Der EAK sind gestützt auf Artikel 111 erster Satz AHVV und Artikel 2 Absätze 1–
 
-3 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 199710
-(RVOG) angeschlossen :
+3 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 199711
+(RVOG) angeschlossen:
 a.
 
 der Bundesrat;
@@ -176,9 +178,9 @@ die selbstständigen Anstalten und Betriebe des Bundes.
 
 schaften, Anstalten und Organisationen des öffentlichen und privaten Rechts angeschlossen werden, die der Oberaufsicht des Bundes unterstellt sind oder zum Bund
 in enger Beziehung stehen.
-3 Der EAK sind auch nichterwerbstätige Versicherte angeschlossen. Artikel 118
+3 Der EAK sind auch nichterwerbstätige Versicherte angeschlossen. Artikel 118 Ab-
 
-Absatz 2 AHVV findet sinngemäss Anwendung.
+satz 2 AHVV findet sinngemäss Anwendung.
 Art. 10
 
 Arbeitgeberkontrolle
@@ -188,11 +190,10 @@ Arbeitgeberkontrolle
 Eidgenössischen Finanzkontrolle kontrolliert.
 2 Die EAK kann im Einvernehmen mit der Eidgenössischen Finanzkontrolle und
 
-dem BSV externe Revisionsstellen mit der Kontrolle bestimmter Arbeitgeber
-betrauen.
-8
+dem BSV externe Revisionsstellen mit der Kontrolle bestimmter Arbeitgeber betrauen.
 9
 10
+11
 
 SR 831.111
 SR 611.01
@@ -211,8 +212,7 @@ Verwaltungskosten der EAK
 1 Die Verwaltungskosten der EAK werden von der ZAS festgelegt und in den Vor-
 
 anschlag der EAK aufgenommen.
-2 Die Organisationen, Institutionen und Personen, die der EAK nach Artikel 9
-Absätze 1 Buchstabe d sowie 2 und 3 angeschlossen sind, vergüten der EAK den auf
+2 Die Organisationen, Institutionen und Personen, die der EAK nach Artikel 9 Absätze 1 Buchstabe d sowie 2 und 3 angeschlossen sind, vergüten der EAK den auf
 sie entfallenden Verwaltungskostenanteil.
 3 Allfällige Verwaltungskostenzuschüsse des Ausgleichsfonds der AHV nach Artikel
 
@@ -226,13 +226,13 @@ Aufhebung bisherigen Rechts
 Es werden aufgehoben:
 a.
 
-die Verordnung vom 24. Juni 199411 über die Organisation der Zentralen
+die Verordnung vom 24. Juni 199412 über die Organisation der Zentralen
 Ausgleichsstelle, der Schweizerischen Ausgleichskasse und der IV-Stelle für
 Versicherte im Ausland (ZAS-Verordnung);
 
 b.
 
-die Verordnung vom 7. Mai 199112 über die Eidgenössische Ausgleichskasse (EAK-Verordnung).
+die Verordnung vom 7. Mai 199113 über die Eidgenössische Ausgleichskasse (EAK-Verordnung).
 
 Art. 13
 
@@ -244,8 +244,8 @@ Kraft.
 2 Artikel 7 Absatz 4 zweiter Satz tritt am 1. November 1999 in Kraft.
 3 Artikel 11 Absatz 3 tritt am 1. Januar 2000 in Kraft.
 
-11
 12
+13
 
 4
 
