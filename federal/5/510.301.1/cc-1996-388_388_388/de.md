@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/388_388_388"
 title: "Verordnung des VBS vom 12. Dezember 1995 über die Verwaltung der Armee (VVA-VBS)"
 short: "VVA-VBS"
 lang: "de"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/388_388_388/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-388_388_388-20020101-de-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/388_388_388/20030101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-388_388_388-20030101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des VBS1
 510.301.1
 
 (VVA-VBS)
-vom 12. Dezember 1995 (Stand am 20. November 2001)
+vom 12. Dezember 1995 (Stand am 24. Dezember 2002)
 
 Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport,
 gestützt auf Artikel 171 der Verordnung vom 29. November 19952
@@ -297,15 +297,8 @@ pro Schuss
 4. Abschnitt:10 ...
 Art. 13
 
-5. Kapitel: Reisen und Transporte
+5. Kapitel:11 ...
 Art. 14
-
-Billettkosten der Auslandstrecken
-(Art. 117 Abs. 2 VVA)
-
-Die Billettkosten der Auslandstrecken für das Einrücken und die Entlassung zu
-Ausbildungsdiensten ausserhalb der Rekrutenschulen dürfen vom Bundesamt für
-Betriebe des Heeres nur bis zu einem Betrag von 800 Franken übernommen werden.
 
 6. Kapitel: Sanitätsdienst
 Art. 15
@@ -328,23 +321,28 @@ Spitalpraktika während den Sanitätsrekrutenschulen (Einzeldienstleistungen).
 2 In der Pauschalentschädigung sind die Kosten für Bereitstellung der Büros, Reinigung der verschiedenen Arbeitsräume, Abgabe, Reinigung und Instandstellung der
 Spitalwäsche und sonstige Nebenauslagen sowie in der Regel die Haftpflichtversicherung inbegriffen.
 
-10
-
-Aufgehoben durch Ziff. I der V des VBS vom 8. Dez. 1998 (AS 1999 882).
-
-5
-
-510.301.1
-
-Art. 1611
-
-Organisation und Verwaltung
+Art. 1612
 
 Gästebeitrag
 (Art. 128 VVA)
 
 Der vom Bund verlangte Beitrag für Verpflegung und Unterkunft im Armeelager für
 Behinderte beträgt 18 Franken pro Person und Tag.
+
+10
+11
+12
+
+Aufgehoben durch Ziff. I der V des VBS vom 8. Dez. 1998 (AS 1999 882).
+Aufgehoben durch Ziff. I der V des VBS vom 21. Nov. 2002 (AS 2002 4203).
+Fassung gemäss Ziff. I der V des VBS vom 29. Okt. 2001, in Kraft seit 1. Jan. 2002
+(AS 2001 2708).
+
+5
+
+510.301.1
+
+Organisation und Verwaltung
 
 7. Kapitel: Armeetiere
 1. Abschnitt: Pferde und Maultiere
@@ -387,18 +385,6 @@ Futter
 
 Die Natural- und Geldverpflegung für Militärhunde beträgt je Tier und Tag
 5 Franken.
-
-11
-
-6
-
-Fassung gemäss Ziff. I der V des VBS vom 29. Okt. 2001, in Kraft seit 1. Jan. 2002
-(AS 2001 2708).
-
-510.301.1
-
-Verwaltung der Armee - V des VBS
-
 Art. 22
 
 Ausserdienstliche Tätigkeit mit Militärhunden
@@ -406,8 +392,14 @@ Ausserdienstliche Tätigkeit mit Militärhunden
 
 Für die ausserdienstliche Tätigkeit mit den Militärhunden wird den Militärhundeführern durch die Untergruppe Logistik im Generalstab eine jährliche Entschädigung von 200 Franken ausgerichtet.
 
+6
+
+510.301.1
+
+Verwaltung der Armee - V des VBS
+
 8. Kapitel: Fahrzeuge
-Art. 23
+Art. 2313
 
 Kilometerentschädigung
 (Art. 145 VVA)
@@ -415,11 +407,11 @@ Kilometerentschädigung
 Die Entschädigung für die dienstliche Verwendung ziviler Fahrzeuge beträgt unabhängig vom Hubraum je dienstlich gefahrenen Kilometer:
 a.
 
-50 Rappen für Personenwagen;
+60 Rappen für Personenwagen;
 
 b.
 
-15 Rappen für Motorräder und Roller (einschliesslich Kleinmotorräder und
+25 Rappen für Motorräder und Roller (einschliesslich Kleinmotorräder und
 Motorfahrräder).
 
 Art. 24
@@ -429,13 +421,14 @@ Garageeinrichtungen
 1 Für die Benützung von privaten Garageeinrichtungen werden bezahlt:
 
 a.
-b.
 
 einmalige Benützung von Waschplatz inkl. Schlauchmaterial und
 Wasser
 Zuschlag für:
 – Benützung des Liftes
 – Verwendung einer Hochdruckwasserpumpe
+
+b.
 
 Motorrad
 Motorfahrzeug
@@ -472,33 +465,33 @@ Fr.
 2 Die Benützung von Hochdruckschmieranlagen sowie von Abdampfgeräten darf
 
 von der Truppe nicht entschädigt werden.
-Art. 2512
-
-12
-
-Aufgehoben durch Ziff. I der V des VBS vom 22. Nov. 2000 (AS 2000 2978).
-
-7
-
-510.301.1
-
-Organisation und Verwaltung
+Art. 2514
 
 9. Kapitel: Schlussbestimmungen
 Art. 26
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung des EMD vom 15. August 198613 über die Verwaltung der Armee
+Die Verordnung des EMD vom 15. August 198615 über die Verwaltung der Armee
 wird aufgehoben.
 Art. 27
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1996 in Kraft.
-
 13
+14
+15
+
+Fassung gemäss Ziff. I der V des VBS vom 21. Nov. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 4203).
+Aufgehoben durch Ziff. I der V des VBS vom 22. Nov. 2000 (AS 2000 2978).
+[AS 1986 1774, 1989 2501, 1990 1745, 1991 2578, 1992 2207, 1993 2827, 1994 2438]
+
+7
+
+510.301.1
 
 8
 
-[AS 1986 1774, 1989 2501, 1990 1745, 1991 2578, 1992 2207, 1993 2827, 1994 2438]
+Organisation und Verwaltung

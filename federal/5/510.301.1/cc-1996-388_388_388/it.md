@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/388_388_388"
 title: "Ordinanza del DDPS del 12 dicembre 1995 concernente l'amministrazione dell'esercito (OAE-DDPS)"
 short: "OAE-DDPS"
 lang: "it"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/388_388_388/20020101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-388_388_388-20020101-it-pdf-a.pdf"
+version: "2003-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/388_388_388/20030101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-388_388_388-20030101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’amministrazione dell’esercito
 510.301.1
 
 (OAE-DDPS)
-del 12 dicembre 1995 (Stato 20 novembre 2001)
+del 12 dicembre 1995 (Stato 24 dicembre 2002)
 
 Il Dipartimento federale della difesa, della protezione della popolazione e
 dello sport,
@@ -80,9 +80,9 @@ Art. 3
 Spese funerarie
 (art. 58 OAE)
 
-1 Per il funerale dei militari morti in servizio, le seguenti spese funerarie possono
+1 Per il funerale dei militari morti in servizio, le seguenti spese funerarie possono es-
 
-essere addebitate alla cassa di servizio:
+sere addebitate alla cassa di servizio:
 a.
 
 la corona o i fiori;
@@ -240,8 +240,7 @@ Presenza del proprietario di capanne e piazze
 
 Al proprietario o al suo mandatario che partecipa alla ricognizione, presa in consegna e restituzione di capanne alpine e rifugi di montagna isolati, nonché di piazze di
 tiro e d’esercitazione, la truppa paga le spese effettive di trasporto in 2a classe per la
-tratta percorsa con mezzi di trasporto pubblici. Su tutti gli altri percorsi la truppa
-deve organizzare il trasporto.
+tratta percorsa con mezzi di trasporto pubblici. Su tutti gli altri percorsi la truppa deve organizzare il trasporto.
 Art. 12
 
 Impianti di tiro
@@ -295,15 +294,8 @@ Amministrazione dell’esercito − O del DMF
 Sezione 4:10...
 Art. 13
 
-Capitolo 5: Viaggi e trasporti
+Capitolo 5:11...
 Art. 14
-
-Prezzo del biglietto per il tratto su territorio estero
-(art. 117 cpv. 2 OAE)
-
-L’Ufficio federale delle intendenze delle forze terrestri può rimborsare, fino a 800
-franchi al massimo, il prezzo del biglietto (andata e ritorno) per il tratto su territorio
-estero ai militari che compiono un servizio d’istruzione fuori della scuola reclute.
 
 Capitolo 6: Servizio sanitario
 Art. 15
@@ -329,7 +321,7 @@ uffici, la pulizia dei locali di lavoro, la fornitura, la pulizia e la riparazio
 biancheria d’ospedale e le altre spese accessorie, come pure, di regola, le spese per
 l’assicurazione di responsabilità civile.
 
-Art. 1611
+Art. 1612
 
 Contributo degli ospiti
 (art. 128 OAE)
@@ -339,8 +331,10 @@ dell’esercito per handicappati è di 18 franchi per persona e giorno.
 
 10
 11
+12
 
 Abrogata dal n. I dell’O del DDPS dell’8 dic. 1998 (RU 1999 882).
+Abrogato dal n. I dell’O del DDPS del 21 nov. 2002 (RU 2002 4203).
 Nuovo testo giusta il n. I dell’O del DDPS del 29 ott. 2001, in vigore dal 1° gen. 2002
 (RU 2001 2708).
 
@@ -409,7 +403,7 @@ Amministrazione dell’esercito − O del DMF
 510.301.1
 
 Capitolo 8: Veicoli
-Art. 23
+Art. 2313
 
 Indennità chilometrica
 (art. 145 OAE)
@@ -417,11 +411,11 @@ Indennità chilometrica
 Per l’uso di veicoli civili in servizio, per ogni chilometro percorso, indipendentemente dalla cilindrata del veicolo, le indennità sono di:
 a.
 
-50 centesimi per le autovetture;
+60 centesimi per le autovetture;
 
 b.
 
-15 centesimi per le motociclette e le motorette (compresi le motociclette leggere e i ciclomotori).
+25 centesimi per le motociclette e le motorette (compresi le motociclette leggere e i ciclomotori).
 
 Art. 24
 
@@ -472,14 +466,14 @@ Fr.
 2 La truppa non indennizza l’uso di installazioni per lubrificare ad alta pressione e di
 apparecchi d’evaporizzazione.
 
-Art. 2512
+Art. 2514
 
 Capitolo 9: Disposizioni finali
 Art. 26
 
 Diritto previgente: abrogazione
 
-L’ordinanza del DDPS del 15 agosto 198613 concernente l’amministrazione
+L’ordinanza del DDPS del 15 agosto 198615 concernente l’amministrazione
 dell’esercito è abrogata.
 Art. 27
 
@@ -487,9 +481,12 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio l996.
 
-12
 13
+14
+15
 
+Nuovo testo giusta il n. I dell’O del DDPS del 21 nov. 2002, in vigore dal 1° gen. 2003
+(RU 2002 4203).
 Abrogato dal n. I dell’O del 22 nov. 2000 (RU 2000 2978).
 [RU 1986 1774, 1989 2501, 1990 1745, 1991 2578, 1992 2207, 1993 2827, 1994 2438]
 
