@@ -4,8 +4,8 @@ sr: "910.181"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519"
 title: "Ordinanza del DEFR del 22 settembre 1997 sull'agricoltura biologica"
 lang: "it"
-version: "1999-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519/19990701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2519_2519_2519-19990701-it-pdf-a.pdf"
+version: "2000-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519/20000701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2519_2519_2519-20000701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,12 +14,13 @@ sull’agricoltura biologica
 
 910.181
 
-del 22 settembre 1997 (Stato 24 agosto 1999)
+del 22 settembre 1997 (Stato 11 luglio 2000)
 
 Il Dipartimento federale dell’economia,
 visti gli articoli 11 capoverso 2, 12 capoverso 2, 18 lettere b, c e d e 23 dell’ordinanza del 22 settembre 19972 sull’agricoltura biologica;
 d’intesa con il Dipartimento federale dell’interno,
 ordina:
+
 Art. 1
 
 Prodotti per il trattamento delle piante
@@ -38,8 +39,9 @@ Ingredienti e sostanze ausiliarie per la lavorazione
 
 1 Gli ingredienti (derrate alimentari e additivi) e le sostanze ausiliarie per la lavora-
 
-zione elencati nell’allegato 3 sono autorizzati nella preparazione delle derrate alimentari menzionate nell’articolo 1 dell’ordinanza del 22 settembre 19973 sull’agricoltura biologica. Sono fatte salve le disposizioni della legislazione relativa alle derrate
-alimentari.
+zione elencati nell’allegato 3 sono autorizzati nella preparazione delle derrate alimentari menzionate nell’articolo 1 dell’ordinanza del 22 settembre 19973
+sull’agricoltura biologica. Sono fatte salve le disposizioni della legislazione relativa
+alle derrate alimentari.
 2 Le disposizioni generali della legislazione relativa alle derrate alimentari sono ap-
 
 plicabili alla preparazione del vino.
@@ -47,8 +49,8 @@ Art. 4
 
 Elenco di Paesi
 
-I prodotti biologici provenienti dai Paesi elencati nell’allegato 4 con le specificazioni
-necessarie possono essere commercializzati con la designazione prevista per l’agricoltura biologica.
+I prodotti biologici provenienti dai Paesi elencati nell’allegato 4 con le specificazioni necessarie possono essere commercializzati con la designazione prevista per
+l’agricoltura biologica.
 Art. 5
 
 Entrata in vigore
@@ -87,14 +89,11 @@ nemici naturali quali vespe solitarie, acari predatori, cimici predatrici, cecid
 
 –
 
-microrganismi naturali quali Bacillus thuringiensis, Granulosis virus e funghi
-patogeni degli insetti (nessun organismo geneticamente modificato) nonché i
-rispettivi prodotti derivati
+microrganismi naturali quali Bacillus thuringiensis, Granulosis virus e funghi patogeni degli insetti (nessun organismo geneticamente modificato) nonché i rispettivi prodotti derivati
 
 –
 
-mezzi di lotta meccanica quali reti di protezione delle colture, barriere contro
-le limacce, trappole in materiale sintetico ricoperte di colla, fasce collose
+mezzi di lotta meccanica quali reti di protezione delle colture, barriere contro le limacce, trappole in materiale sintetico ricoperte di colla, fasce collose
 protettive
 
 –
@@ -154,7 +153,7 @@ olii vegetali, per esempio di menta, di pino, di carvi e di colza
 
 olio di paraffina
 
-Aggiornato dal n. I dell'O del DFE del 7 dic. 1998 (RU 1999 292).
+Aggiornato dal n. I dell’O del DFE del 7 dic. 1998 (RU 1999 292).
 
 Agricoltura biologica – O del DFE
 
@@ -225,20 +224,18 @@ Solfato di potassio*
 
 4
 
-Prodotto con sale grezzo di potassa. Da
-utilizzare soltanto dopo che sia stata
-messa in evidenza una carenza di potassio sulla base di campioni di terreno
-Prodotto con sale grezzo di potassa. Da
-utilizzare soltanto dopo che sia stata
-messa in evidenza una carenza di
+Prodotto con sale grezzo di potassa.
+Da utilizzare soltanto dopo che sia stata messa in evidenza una carenza di
+potassio sulla base di campioni di terreno
+Prodotto con sale grezzo di potassa.
+Da utilizzare soltanto dopo che sia stata messa in evidenza una carenza di
 potassio sulla base di campioni di terreno
 
 Da utilizzare in caso di bisogno comprovato
 
-Aggiornato dal n. I dell'O del DFE del 7 dic. 1998 (RU 1999 292).
+Aggiornato dal n. I dell’O del DFE del 7 dic. 1998 (RU 1999 292).
 Sono salve le disposizioni dell’O del 9 giu. 1986 sulle sostanze (RS 814.013, dell’O del
-26 gen. 1994 sui concimi (RS 916.171) e dell’O dell’8 mag. 1995 sul libro dei fertilizzanti
-(RS 916.171.1). In virtù dell’ordinanza sui concimi, per concimi e prodotti ad essi
+26 gen. 1994 sui concimi (RS 916.171) e dell’O dell’8 mag. 1995 sul libro dei fertilizzanti (RS 916.171.1). In virtù dell’ordinanza sui concimi, per concimi e prodotti ad essi
 equiparati si intendono: i concimi, gli additivi per concimi, i prodotti per la formazione di
 terriccio, i prodotti per rettificare il terreno, le colture di microrganismi per il trattamento
 di terreni, sementi o piante nonché i prodotti che influiscono sui processi biologici nel
@@ -278,21 +275,27 @@ basalto, di argilla, ecc.)
 2.2 Concimi organici o organo-minerali
 Letame*
 
+Letame essiccato e deiezioni avicole disidratate*
+Deiezioni di animali, composte, inclusa la
+pollina e il letame*
+Escrementi liquidi di animali (liquame, urina)*
+Composto di rifiuti domestici organici*
+
 Prodotto costituito dal miscuglio di
 escrementi animali e da materiali vegetali (lettiera). Indicazione delle specie animali
 Indicazione delle specie animali
-
-Letame essiccato e deiezioni avicole disidratate*
-Deiezioni di animali, composte, inclusa la Indicazione delle specie animali
-pollina e il letame*
-Escrementi liquidi di animali (liquame, urina)* Impiego previa fermentazione controllata e/o diluizione adeguata
-Composto di rifiuti domestici organici*
+Indicazione delle specie animali
+Impiego previa fermentazione controllata e/o diluizione adeguata
 Composto di rifiuti domestici raccolti
 separatamente. Unicamente rifiuti vegetali e animali. Prodotti in un sistema
 di raccolta chiuso e controllato. Concentrazione massima di cromo (VI) in
 mg/kg di materia secca: 0**
+
 * Da utilizzare in caso di bisogno comprovato.
 ** Limite di determinazione.
+Designazione
+
+Descrizione; requisiti in materia di composizione; con-
 
 5
 
@@ -300,18 +303,15 @@ mg/kg di materia secca: 0**
 
 Agricoltura
 
-Designazione
-
-Descrizione; requisiti in materia di composizione; condizioni per l’uso
+dizioni per l’uso
 
 Torba
+Residui di fungaie
 
 Unicamente per l’allevamento di piantine e i letturini
 La composizione iniziale del substrato
 deve essere limitata ai prodotti del presente elenco. Il substrato dev’essere
 compostato.
-
-Residui di fungaie
 
 Deiezioni di vermi (Vermicompost) e
 di insetti
@@ -405,8 +405,7 @@ Descrizione; requisiti in materia di composizione; condizioni per l’uso
 
 Borlande ed estratti di borlande
 
-Di origine svizzera, escluse le borlande
-estratte con sali ammoniacali
+Di origine svizzera, escluse le borlande estratte con sali ammoniacali
 
 Alghe e prodotti a base di alghe*
 
@@ -423,7 +422,7 @@ Cortecce compostate
 Cenere di legno
 
 fermentazione
-.
+
 Legname non trattato chimicamente
 Legname non trattato chimicamente
 Legname non trattato chimicamente
@@ -449,8 +448,7 @@ Quota di torba: max. 70% vol.
 Agricoltura
 
 4. Substrati per la produzione di funghi
-Per la produzione di funghi possono essere utilizzati substrati, sempreché siano
-costituiti esclusivamente dalle componenti seguenti:
+Per la produzione di funghi possono essere utilizzati substrati, sempreché siano costituiti esclusivamente dalle componenti seguenti:
 4.1 Letame ed escrementi animali
 Provenienti da aziende biologiche.
 4.2 I substrati seguenti non provenienti da aziende biologiche, composti nella
@@ -459,9 +457,8 @@ sempreché in aziende biologiche non siano disponibili gli stessi substrati e il
 loro bisogno sia riconosciuto dall’ente di certificazione:
 Letame
 Prodotto costituito dal miscuglio di
-escrementi animali e da materiali
-vegetali (lettiera). Indicazione
-obbligatoria delle specie animali.
+escrementi animali e da materiali vegetali (lettiera). Indicazione obbligatoria
+delle specie animali.
 Letame essiccato e deiezioni avicole Indicazione obbligatoria delle specie
 disidratate
 animali.
@@ -500,14 +497,10 @@ Nel presente allegato sono applicabili le definizioni seguenti:
 1.
 
 Ingredienti di origine agricola:
-a. i prodotti agricoli semplici e i prodotti che ne risultano, ottenuti mediante
-lavaggio, pulizia, procedimenti termici e/o meccanici e/o fisici adeguati
-che provocano una riduzione del contenuto di umidità del prodotto in
-questione;
-b. i prodotti derivati dai prodotti menzionati alla lettera a ottenuti mediante
-altri procedimenti utilizzati nella trasformazione delle derrate alimentari,
-a meno che tali prodotti non appartengano alla categoria degli additivi
-alimentari.
+a. i prodotti agricoli semplici e i prodotti che ne risultano, ottenuti mediante lavaggio, pulizia, procedimenti termici e/o meccanici e/o fisici
+adeguati che provocano una riduzione del contenuto di umidità del prodotto in questione;
+b. i prodotti derivati dai prodotti menzionati alla lettera a ottenuti mediante altri procedimenti utilizzati nella trasformazione delle derrate
+alimentari, a meno che tali prodotti non appartengano alla categoria degli additivi alimentari.
 
 2.
 
@@ -549,10 +542,10 @@ Estratti ricchi di tocoferolo
 –
 Antiossidante nei grassi e negli oli
 
-Aggiornato dal n. I dell'O del DFE del 7 dic. 1998 (RU 1999 292) e del'11 giu. 1999 (RU
-1999 2132).
-Vedi anche le disp. fin. della modificazione dell'11 giu. 1999 (RU 1999 2132) alla fine del
-presente allegato.
+Aggiornato dal n. I dell’O del DFE del 7 dic. 1998 (RU 1999 292) e dell’11 giu. 1999
+(RU 1999 2132).
+Vedi anche le disp. fin. della modificazione dell’11 giu. 1999 (RU 1999 2132) alla fine
+del presente allegato.
 
 9
 
@@ -677,10 +670,10 @@ derivati.
 A.4. Minerali (compresi gli oligoelementi) e vitamine
 Queste sostanze sono autorizzate unicamente se la loro utilizzazione nelle derrate
 alimentari in cui sono contenute è prescritta dalla legge.
-Per gli alimenti giusta l’articolo 183 dell’ordinanza del 1° marzo 199511 sulle derrate
-alimentari (ODerr), ai quali vengono aggiunti minerali o vitamine, decide l’Ufficio
-federale della sanità pubblica nel quadro della procedura di autorizzazione giusta
-l’articolo 168 ODerr, sempreché possano essere muniti di un riferimento all’agricoltura biologica. Esso sente precedentemente l’Ufficio federale dell’agricoltura.
+Per gli alimenti giusta l’articolo 183 dell’ordinanza del 1° marzo 199511 sulle derrate alimentari (ODerr), ai quali vengono aggiunti minerali o vitamine, decide
+l’Ufficio federale della sanità pubblica nel quadro della procedura di autorizzazione
+giusta l’articolo 168 ODerr, sempreché possano essere muniti di un riferimento
+all’agricoltura biologica. Esso sente precedentemente l’Ufficio federale dell’agricoltura.
 A.5. Amminoacidi e altri componenti azotati
 Queste sostanze sono autorizzate unicamente se la loro utilizzazione nelle derrate
 alimentari in cui sono contenute è prescritta dalla legge.
@@ -706,7 +699,6 @@ Diossido di carbonio
 Azoto
 Etanolo
 Acido tannico
-Ovalbumina
 11
 
 Osservazione
@@ -717,8 +709,8 @@ Agente coagulante
 Essiccamento dell’uva
 Produzione di zucchero
 Produzione di olio e idrolisi dell’amido
-Produzione di zucchero, fabbricazione di olio
-di colza
+Produzione di zucchero, fabbricazione di
+olio di colza
 Produzione di zucchero
 Solvente
 Ausiliario di filtrazione
@@ -731,6 +723,7 @@ RS 817.02
 
 Denominazione
 
+Ovalbumina
 Caseina
 Gelatina
 Colla di pesce
@@ -757,9 +750,9 @@ Antiagglomerante
 Cera di Carnauba
 Antiagglomerante
 Colture di microrganismi e enzimi:
-Le colture di microrganismi e gli enzimi utilizzati normalmente nella fabbricazione di
-derrate alimentari, ad eccezione degli organismi modificati geneticamente e dei loro
-derivati.
+Le colture di microrganismi e gli enzimi utilizzati normalmente nella fabbricazione
+di derrate alimentari, ad eccezione degli organismi modificati geneticamente e dei
+loro derivati.
 
 Parte C
 Ingredienti di origine agricola che non sono stati prodotti
@@ -832,7 +825,7 @@ Siero di latte disidratato Herasuola
 
 Agricoltura
 
-Disposizioni transitorie della modificazione dell'11 giugno 199912
+Disposizioni transitorie della modificazione dell’11 giugno 199912
 I seguenti prodotti possono essere utilizzati fino al 31 gennaio 2000:
 Mango
 Polvere di fragole seccate
@@ -847,20 +840,19 @@ Amidi di cereali e fecole non modificati chimicamente
 Agricoltura biologica – O del DFE
 
 910.181
+
 Allegato 413
 (art. 4)
 
 Elenco di Paesi
 Argentina
 1. Prodotti: prodotti vegetali e derrate alimentari contenenti essenzialmente tali
-prodotti, conformemente all’articolo 1 dell’ordinanza del 22 settembre 199714
-sull’agricoltura biologica.
+prodotti, conformemente all’articolo 1 dell’ordinanza del 22 settembre
+199714 sull’agricoltura biologica.
 2. Provenienza: i prodotti vegetali e, se sono stati ottenuti secondo i metodi di
 produzione biologica, i componenti delle derrate alimentari contenenti essenzialmente tali prodotti, devono provenire dall’Argentina.
-3. Enti di certificazione: «Instituto Argentino para la Certificación y Promoción
-de Productos Agropecuarios Orgánicos SRL (Argencert)» o «Organisación
-Internacional Agropecuaria (OIA)».
-4. Data limite di ammissione: 30 giugno 2000.
+3. Enti di certificazione: «Instituto Argentino para la Certificación y Promoción de Productos Agropecuarios Orgánicos SRL (Argencert)» o «Organisación Internacional Agropecuaria (OIA)».
+4. Data limite di ammissione: 31 dicembre 2000.
 Australia
 1. Prodotti: prodotti vegetali e derrate alimentari contenenti essenzialmente tali
 prodotti, conformemente all’articolo 1 dell’ordinanza del 22 settembre 1997
@@ -869,7 +861,7 @@ sull’agricoltura biologica.
 produzione biologica, i componenti delle derrate alimentari contenenti essenzialmente tali prodotti, devono provenire dall’Australia.
 3. Ente di certificazione: «Australian Quarantine and Inspection Service
 (AQIS)».
-4. Data limite di ammissione: 30 giugno 2000.
+4. Data limite di ammissione: 31 dicembre 2000.
 Stati membri dell’UE
 1. Prodotti: prodotti vegetali e derrate alimentari contenenti essenzialmente tali
 prodotti, conformemente all’articolo 1 dell’ordinanza del 22 settembre 1997
@@ -884,8 +876,8 @@ Regolamento (CEE) n. 2092/9115 o
 14
 15
 
-Aggiornato dal n. I dell’O del DFE del 16 giu. 1998 (RU 1998 1574) e dell'11 giu. 1999
-(RU 1999 2132).
+Aggiornato dal n. I dell’O del DFE del 16 giu. 1998 (RU 1998 1574), dell'11 giu. 1999
+(RU 1999 2132) e del 14 giu. 2000 (RU 2000 1766).
 RS 910.18
 Ottenibile presso l’Ufficio svizzero per l’espansione commerciale (USEC), Stampfenbachstrasse 85, 8006 Zurigo.
 
@@ -900,13 +892,12 @@ c.
 3.
 4.
 
-da un Paese terzo, se un Paese membro dell’UE ha riconosciuto, in virtù
-dell’articolo 11 capoverso 6 del Regolamento (CEE) n. 2092/91, che in
-tale Paese un prodotto è stato ottenuto e controllato alle condizioni
-riconosciute dal Paese membro in questione.
+da un Paese terzo, se un Paese membro dell’UE ha riconosciuto, in
+virtù dell’articolo 11 capoverso 6 del Regolamento (CEE) n. 2092/91,
+che in tale Paese un prodotto è stato ottenuto e controllato alle condizioni riconosciute dal Paese membro in questione.
 Enti di certificazione: servizi o autorità di controllo previsti nell’articolo 15
 del Regolamento (CEE) n. 2092/91.
-Data limite di ammissione: 30 giugno 2000.
+Data limite di ammissione: 31 dicembre 2000.
 
 Israele
 1. Prodotti: prodotti vegetali e derrate alimentari contenenti essenzialmente tali
@@ -916,14 +907,14 @@ sull’agricoltura biologica.
 produzione biologica, i componenti delle derrate alimentari contenenti essenzialmente tali prodotti, devono provenire da Israele.
 3. Enti di certificazione: «Dipartimento per la protezione e l’ispezione dei vegetali (DPPI) del Ministero dell’agricoltura» o «Servizio d’ispezione delle
 derrate alimentari e dei prodotti vegetali destinati all’esportazione dal Ministero dell’industria e del commercio».
-4. Data limite di ammissione: 30 giugno 2000.
+4. Data limite di ammissione: 31 dicembre 2000.
 Ungheria
 1. Prodotti: prodotti vegetali e derrate alimentari contenenti essenzialmente tali
 prodotti, conformemente all’articolo 1 dell’ordinanza del 22 settembre 1997
 sull’agricoltura biologica.
 2. Provenienza: i prodotti vegetali e, se sono stati ottenuti secondo i metodi di
 produzione biologica, i componenti delle derrate alimentari contenenti essenzialmente tali prodotti, devono provenire dall’Ungheria.
-3. Enti di certificazione: «Biokultura Association» o «SKAL (Ufficio dell’Ungheria)».
-4. Data limite di ammissione: 30 giugno 2000.
+3. Enti di certificazione: «Biokontroll Hungaria Közhasznu Tarsasag (Biokontrol Hungaria Kht.)» o « SKAL (Ufficio dell’Ungheria)».
+4. Data limite di ammissione: 31 dicembre 2000.
 
 16
